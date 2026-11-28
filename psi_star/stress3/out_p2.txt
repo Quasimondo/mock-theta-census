@@ -1,0 +1,69 @@
+(a) Lemma E: C1 = sup_{s<=0} |1/Phi_b|, C2 = sup_{s>=0} |e^{pi i y^2}/Phi_b|, C3 = sup |1/(1+e^{2 pi y/b})| on the line
+   |x|          arg x    line             C1         C2         C3
+   0.30         10       42.50     1.120e+00  9.183e-01  1.086e+00
+   0.30         60       30.00     1.000e+00  6.998e-01  1.227e+00
+   0.30         120      15.00     1.064e+00  7.033e-01  1.783e+00
+   0.30         150      7.50      1.325e+00  8.164e-01  2.966e+00
+   0.30         165      3.75      1.713e+00  1.007e+00  5.383e+00
+   0.30         172      2.00      2.586e+00  1.383e+00  9.629e+00
+   0.30         176      1.00      4.694e+00  2.236e+00  1.874e+01
+   0.30         178      0.50      8.306e+00  3.527e+00  3.694e+01
+   1.00         10       42.50     1.088e+00  1.006e+00  1.086e+00
+   1.00         60       30.00     1.031e+00  1.005e+00  1.227e+00
+   1.00         120      15.00     1.019e+00  1.025e+00  1.782e+00
+   1.00         150      7.50      1.078e+00  1.082e+00  2.967e+00
+   1.00         165      3.75      1.206e+00  1.285e+00  5.383e+00
+   1.00         172      2.00      1.441e+00  1.714e+00  9.630e+00
+   1.00         176      1.00      2.109e+00  3.116e+00  1.874e+01
+   1.00         178      0.50      4.473e+00  1.018e+01  3.695e+01
+   3.00         10       42.50     1.193e+00  1.143e+00  1.086e+00
+   3.00         60       30.00     1.354e+00  1.939e+00  1.227e+00
+   3.00         120      15.00     1.353e+00  2.357e+00  1.784e+00
+   3.00         150      7.50      1.285e+00  2.378e+00  2.969e+00
+   3.00         165      3.75      1.467e+00  2.748e+00  5.380e+00
+   3.00         172      2.00      1.585e+00  3.454e+00  9.626e+00
+   3.00         176      1.00      1.670e+00  4.667e+00  1.874e+01
+   3.00         178      0.50      2.100e+00  6.455e+00  3.697e+01
+   (line angle d = (90 - |arg b|)/2 in degrees; C grows as the zeros/poles close in on the line)
+
+(b) Theorem 20 / det S at the edges (22 digits); Theorem 21; E2^2 = -1; Proposition Q (ii)
+   a = (0.3 + 0.0j) x = (0.5 + 0.01j)    |q| = 0.9391, arg x =   1.15 deg: Thm 20 2.3e-21, det 5.3e-23  [1 s]
+   a = (0.2 + 0.1j) x = (2.0 + 0.003j)   |q| = 0.9813, arg x =   0.09 deg: Thm 20 3.8e-19, det 2.0e-22  [12 s]
+   a = (0.3 + 0.0j) x = (-0.5 + 0.09j)   |q| = 0.5681, arg x = 169.80 deg: Thm 20 8.8e-23, det 8.5e-23  [165 s]
+   a = (0.4 + 0.0j) x = (-2.0 + 0.35j)   |q| = 0.1109, arg x = 170.07 deg: Thm 20 1.6e-22, det 2.1e-22  [129 s]
+   a = (0.25 + 0.0j) x = (0.01 + 0.01j)   |q| = 0.9391, arg x =  45.00 deg: Thm 20 2.0e-22, det 3.5e-22  [202 s]
+   a = (0.3 + 0.0j) x = (5.0 + 5.0j)     |q| = 0.0000, arg x =  45.00 deg: Thm 20 4.1e-22, det 4.6e-22  [0 s]
+   a = (0.6 + 0.0j) x = (-0.9 + 0.16j)   |q| = 0.3659, arg x = 169.92 deg: Thm 20 9.2e-23, det 1.1e-22  [70 s]
+   a = (1.7 + 0.0j) x = (0.3 + 0.2j)     |q| = 0.2846, arg x =  33.69 deg: Thm 20 5.0e-22, det 1.6e-22  [0 s]
+   a = (-0.8 + 0.5j) x = (0.4 + 0.3j)     |q| = 0.1518, arg x =  36.87 deg: Thm 20 9.0e-23, det 1.6e-22  [0 s]
+   Theorem 21 (T): 1.2e-22
+   Theorem 21 (gamma) with Omega = S^{-1} S' and lambda = delta/delta' against its formula: 1.1e-22
+   E2^2 = -1: E2^2 P = (-a, x); J(-a; x) = Lam Lam' C_T^-1.. J Omega Omega'; Lam(E2^2) = diag(1, e^{-2 pi i a}, ..): 1.2e-22
+   Proposition Q (ii): |I(u; x) - I(u; 1/x)| / |I| at four points (two with Im x < 0): 3.0e-23
+
+(c) (R1)-(R4), (A0), (A1): exact power series (integer coefficients)
+   to q^797: (R1) True, (R2) True, (R3) True, (R4) True, (A0) True, (A1) True  [2 s]
+   first coefficients: f0 [1, 1, -1, 1, 0, 0, -1, 1], psi1 [1, 1, 1, 1, 1, 1, 2, 1], chi0 [1, 1, 1, 2, 1, 3, 2, 3]
+   derivation: (A0) & (R1)(q^2) => psi0 - f0 + 2 - chi0(q^2) = 0 ; (A1) & (R2)(q^2)/q => psi1 - f1 - q chi1(q^2) = 0
+
+(d) v31 Proposition 1 at random points (22 digits); Proposition 2's domain
+   8 random (a, x), Re a in [-1, 1.5], Im x in [0.1, 2]: max relative 2.3e-22 at a = (1.09 + 0.236j), x = (0.509 + 0.252j)
+   {x real: x' >= 0} = Union(Interval.open(-oo, -1/2), Interval(0, oo)) (Proposition 2: [0, inf) and (-inf, -1/2))
+
+(e) v33 §4: the trivial series and Proposition T
+   c_k(z) for k <= 8 in 155 s; c0 = -1/(2*z - 1), c1 = 3*z/(2*z - 1)**3, c2 = -z*(16*z**2 + 36*z + 5)/(2*(2*z - 1)**5)
+   at z = -1: [1/3, 1/9, 5/162, 5/486, 29/17496, -1937/262440, -23207/944784]  (v3: 1/3, 1/9, 5/162, 5/486, 29/17496, -1937/262440, -23207/944784)
+   denominators: ['2*z - 1', '(2*z - 1)**3', '2*(2*z - 1)**5', '2*(2*z - 1)**7', '24*(2*z - 1)**9'] ... (only pole z = 1/2)
+   |F(z; e^{-t}) - sum_{k<=8} c_k t^k| at z = 0.3, -0.2+0.25i, t = 0.02, 0.01: 1.2e-01, 3.4e-04, 1.8e-13, 3.1e-16  (t^9 = 5e-16, 1e-18)
+   a = (0.3 + 0.4j) (|1 - 2z| = 1.061): residuals relative to the largest term, orders 0..8: 2e-20 5e-20 7e-20 1e-19 2e-19 2e-19 2e-19 2e-19 2e-19; order-0 closed form 4.2e-25; max |coefficient| 6.1e+07  [108 s]
+   a = (0.1 + 0.0j) (|1 - 2z| = 1.328): residuals relative to the largest term, orders 0..8: 9e-21 5e-21 8e-21 8e-21 8e-21 8e-21 8e-21 8e-21 9e-21; order-0 closed form 4.6e-26; max |coefficient| 2.3e+14  [100 s]
+   a = (0.004 + 0.1103j) (|1 - 2z| = 0.025): residuals relative to the largest term, orders 0..8: 5e-19 5e-19 5e-19 5e-19 5e-19 5e-19 4e-19 8e-16 1e-11; order-0 closed form 1.8e-24; max |coefficient| 2.0e+41  [102 s]
+   a = (0.03 + 0.1103j) (|1 - 2z| = 0.188): residuals relative to the largest term, orders 0..8: 2e-19 3e-19 3e-19 3e-19 3e-19 3e-19 3e-19 3e-19 3e-19; order-0 closed form 1.1e-24; max |coefficient| 2.6e+26  [101 s]
+
+(f) Gamma_0(2): E2 = gamma T^{-1}
+   E2 = [[1, -1], [2, -1]] ; E2^2 = [[-1, 0], [0, -1]] ; E2^4 = 1: True ; E2^2 T = T E2^2: True
+   599184 reduced words (1..6 letters E2 separated by T^n, 0 < |n| <= 4): equal to +-1: 0
+   (every g in Gamma_0(2) with c > 0 is T^n Sigma_m ... by Lemma W, and Sigma_m = -gamma^{-m}, gamma = E2 T: so T and E2 generate; see w_block.py for the exact check of the words)
+   Sigma_m = -gamma^{-m} for m = -3..3: True
+
+run time: (a) about 40 min, (b) 691 s, (c) 9 s, (d)+(f) 380 s, (e) about 8 min (separate runs of the same script)

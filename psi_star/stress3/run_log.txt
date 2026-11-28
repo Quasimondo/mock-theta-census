@@ -1,0 +1,370 @@
+====================================================================================================
+block U (out_u.txt)
+====================================================================================================
+(a) symbolic reduction (sympy)
+   entry (1,1) of A V(zq) - V A equals the stated equation (up to sign): True
+   entry (2,1) of A V(zq) - V A equals the stated equation (up to sign): True
+   entry (1,2) of A V(zq) - V A equals the stated equation (up to sign): True
+   entry (2,2) of A V(zq) - V A equals the stated equation (up to sign): True
+   third entry after substitution == g(z) - g(zq^2) - zq u(z) + zq^2 u(zq): True
+   fourth entry after substitution == u(z/q) - q u(zq) - [g(zq) - g(zq^2) - zq u(z) + zq^2 u(zq)]: True
+   entries (1,1), (2,1) vanish identically after the substitution: True True
+   coefficient recursions g_n(1-q^2n) = q(1-q^n)u_{n-1}, u_n(q^-n - q^{n+1}) = g_n q^n(1-q^n) - q(1-q^n)u_{n-1}, n = -6..7: 0 mismatches
+   combined recursion u_n = -q^{n+1}(1-q^n)u_{n-1}/((1+q^n)(1-q^{2n+1})): True
+   downward u_{-m-1} = -u_{-m}(1+q^-m)(1-q^{1-2m})q^{m-1}/(1-q^-m): True
+   n = 0: third equation reads 0 ; fourth reads -U0*(q - 1)  (so u_0 = 0, g_0 free)
+   row: first component v1_1 - v2_0 = 0; second (times zq^2, v2 eliminated) == -(L v1 - (1 - g0)): True
+   Lemma U0: coefficient of z^n of L y is c_n - q^n(1+q^n)c_{n-1}: 0 mismatches; n = 0 with c_0 = 0: c_{-1} = -c/2
+
+(b) the factors the recursions divide by
+   Lemma U: 1 - q^n (to cancel in the first recursion), 1 + q^n (n != 0), 1 - q^{2n+1}, q^{-n} - q^{n+1}, 1 - q (n = 0); downward 1 - q^{-m}, and the factors 1 + q^{-m}, 1 - q^{1-2m} must not vanish;
+   Lemma U0: 1 + q^n, 1 + q^{-m}.  All are 1 +- q^k with k != 0, and |1 +- q^k| >= ||q|^k - 1| >= 1 - 1/|q| > 0.
+   scan 4000 random q with |q| in (1, 11], 30% near the negative axis, k in [-40, 40]: min |1 +- q^k| / (1 - 1/|q|) = 1.0000 (>= 1 as claimed; attained at k = -1 on the axis)
+
+(c) divergence: log|u_{-m}| / (m^2/2 log|q|) and log|c_{-m}| / (m^2/2 log|q|) (u_{-1} = 1, c = 1)
+   |q| = 1.001, arg q = 0.7000000:  m=501: 0.9935 / 0.9833;  m=1001: 1.0009 / 0.9935;  m=2001: 0.9992 / 0.9983;  m=4001: 0.9994 / 0.9994
+   |q| = 1.010, arg q = 3.1415900:  m=51: 2.6464 / 3.3043;  m=101: 1.6048 / 1.7176;  m=201: 1.1725 / 1.1945;  m=401: 1.0406 / 1.0483
+   |q| = 1.010, arg q = 3.1415926:  m=51: 2.6464 / 3.3043;  m=101: 1.6048 / 1.7176;  m=201: 1.1725 / 1.1945;  m=401: 1.0406 / 1.0483
+   |q| = 1.100, arg q = 2.0000000:  m=51: 0.9387 / 0.9736;  m=101: 0.9696 / 0.9884;  m=201: 0.9849 / 0.9946;  m=401: 0.9925 / 0.9974
+   |q| = 1.500, arg q = 3.1415927:  m=51: 0.9419 / 0.9810;  m=101: 0.9705 / 0.9902;  m=201: 0.9851 / 0.9951;  m=401: 0.9925 / 0.9975
+   |q| = 3.000, arg q = 0.3000000:  m=51: 0.9423 / 0.9796;  m=101: 0.9706 / 0.9899;  m=201: 0.9851 / 0.9950;  m=401: 0.9925 / 0.9975
+   (ratio -> 1: superexponential growth, divergence for every z != 0; slow to set in as |q| -> 1+)
+
+(d) Theorem 22 (i) at Im x < 0 (40 digits; the matrices are badly conditioned for Re a >= 1): V(a) = S^c(a,x)^{-1} R(a',x') S(a,x), R = S^c S^{-1}
+   a = (0.3 + 0.1j), x = (0.3 - 0.2j): |q| = 3.514, |V-1| = 1.5e-38, |R| = 6.0e+03, |S| = 3.2e+00, det S = 3.6e+00
+   a = (0.7 + 0.0j), x = (-0.3 - 0.25j): |q| = 4.810, |V-1| = 6.5e-37, |R| = 1.8e+06, |S| = 3.1e+00, det S = 1.4e+00
+   a = (0.2 - 0.15j), x = (0.5 - 0.25j): |q| = 4.810, |V-1| = 2.5e-39, |R| = 1.6e+00, |S| = 6.3e+00, det S = 1.5e-01
+   a = (0.45 + 0.0j), x = (0.02 - 0.3j): |q| = 6.586, |V-1| = 5.3e-36, |R| = 1.4e+08, |S| = 1.2e+01, det S = 6.1e+00
+   a = (0.6 + 0.2j), x = (-0.6 - 0.1j): |q| = 1.874, |V-1| = 4.2e-41, |R| = 2.9e+00, |S| = 9.1e+00, det S = 2.7e+00
+   a = (0.1 + 0.0j), x = (0.25 - 0.12j): |q| = 2.125, |V-1| = 3.2e-40, |R| = 7.1e+00, |S| = 3.4e+01, det S = 8.4e+00
+   (points 7-9 from a second run, U_START=6; the summary lines below cover points 7-9 and the Im x > 0 dual-shift checks)
+   a = (0.35 + 0.0j), x = (1.2 - 1.2j): |q| = 1881.496, |V-1| = 3.6e-38, |R| = 6.4e+00, |S| = 1.0e+00, det S = 7.1e-05; supporting identities max 4.4e-36
+   a = (0.5 + 0.0j), x = (-0.45 - 0.1j): |q| = 1.874, |V-1| = 1.2e-40, |R| = 1.9e+01, |S| = 1.5e+00, det S = 8.5e-01; supporting identities max 1.9e-36
+   a = (1.25 + 0.1j), x = (-0.3 - 0.2j): |q| = 3.514, |V-1| = 1.0e-35, |R| = 1.7e+09, |S| = 1.6e+01, det S = 2.0e+01; supporting identities max 1.4e-20
+   max |det S / formula - 1|                    3.8e-40
+   max |V - 1| (Theorem 22 (i))                 5.6e-39
+   max |R(a',x') - R(a,x)| / |R|                1.9e-41
+   max |V(a+1) - V(a)|                          1.4e-20
+   max |A V(a+x) - V(a) A| / |A|                1.5e-36
+   max |S^c(a+x) - S^c(a) A| / |S^c|            6.5e-42
+   max |S(a+1) - C S(a)| / |S|                  2.7e-37
+   max |S^c(a+1) - C^c S^c(a)| / |S^c|          1.6e-29
+   max |conj p(-xbar) - p|                      0.0e+00
+   max |conj T(-abar-1,-xbar) - p^4/T|          2.7e-40
+   max |p(x') - p|, |T(a',x') - T|              3.3e-39
+   max |S(a+1) - C S(a)| / |S| (Im x > 0)       8.9e-42
+   symbolic: (a+1)' - (a' + 1 - 2x') = 0 ; 1/x' - 1/x - 2 = 0 ; a'/x' - a/x = 0
+
+
+(e) |q| < 1: the counterexample V = [1, -F(z), -F(zq); 0, 2, 0; 0, 0, 2]; Proposition U; the bilateral sum
+   exact: L F - 1 = 0 up to q^59 (12 terms of F): True
+   numerically |A(z) V(zq) - V(z) A(z)| at two points: 1.3e-29 (so Lemma U fails for |q| < 1, as stated)
+   bilateral sum: |L B| / |B| = 2.9e-31  (so J + kappa B also solves both equations of Prop. U for Im x > 0)
+   Proposition U at Im x < 0, three points: |L J - 1| = 5.1e-23, |J(a) - J(a+1) - i0(a)| = 2.9e-24
+
+run time: part 1 (a-c and the first six points of d) about 75 min; part 2 (points 7-9) 530 s
+
+====================================================================================================
+block T23 (out_t23.txt)
+====================================================================================================
+(a) the word
+   T S T^2 S T = [[1, 0], [2, 1]] (gamma = [[1,0],[2,1]]: equal with sign: True)
+   points: T -> (a, x + 1); S -> (a/(x + 1), -1/(x + 1)); T^2 -> (a/(x + 1), (2*x + 1)/(x + 1)); S -> (a/(2*x + 1), (-x - 1)/(2*x + 1)); T -> (a/(2*x + 1), x/(2*x + 1))
+   final point == (a', x'): True
+   S^{-1}(a', x'-1) == T^2 S (a, x+1): True
+   x'-1 + (x+1)/(2x+1) = 0 ; Im(x'-1) = Im x / |1+2x|^2 > 0 for Im x > 0 (x'-1 is a real Moebius image of x)
+
+(b) J~(-a'; x'-1) = E J~(a; x+1) by series (30 digits)
+   7 points (incl. x near -0.55, -0.9, -1.05, 0 and |x| = 3.6): max relative 3.6e-29
+
+(c) the branch identity sqrt(x'-1)/sqrt(x+1) = i (1+2x)^{-1/2} (principal roots)
+   upper half-plane, 935 points (Re x from -1e4 to 1e4 incl. -1 +- 1e-9, -1/2 +- 1e-9; Im x from 1e-12 to 1e4): max relative error 2.0e-20
+   lower half-plane (not needed by the proof): the identity fails at 935 of 935 points (sign flips to -i)
+   sympy: X1 - X2 - (2 x x' + 2) = 0 ; 1/X1 - 1/X2 - 2 = 0 ; a^2/X1 - a'^2/X2 - 2 a a' = 0 ; -a'/X2 - a/X1 = 0 ; -1/X2 - (-1/X1 + 2) = 0
+   C_T diag(1,d,-d) C_T = [[1, 0, 0], [0, I*d, 0], [0, 0, -I*d]]
+   i d / lambda - 1 at 200 random points (Im x from 1e-6 to 10, |Re a| <= 2): max 1.5e-28
+
+(d) the domain
+   {x real: x+1 <= 0} = Interval(-oo, -1) ; {x real: x'-1 >= 0} = Interval.Ropen(-1, -1/2) ; union = Interval.open(-oo, -1/2)
+   20000 random real x in [-5, 3]: excluded by the two cuts iff x <= -1/2: 0 exceptions
+
+(e) Omega3 against the other formulas (22 digits; first row by quadrature, block also by series)
+   x = (0.3 + 0.2j)           |Omega3 - series| / max(1,|Omega|) = 5.8e-23  (|Omega| = 1.2e+00, 0 s)
+   x = (-0.15 + 0.1j)         |Omega3 - series| / max(1,|Omega|) = 1.4e-22  (|Omega| = 1.4e+00, 0 s)
+   x = (0.05 + 0.05j)         |Omega3 - series| / max(1,|Omega|) = 9.8e-23  (|Omega| = 1.1e+00, 1 s)
+   x = (-0.05 + 0.03j)        |Omega3 - series| / max(1,|Omega|) = 6.1e-22  (|Omega| = 1.0e+00, 1 s)
+   x = (-0.4 + 0.05j)         |Omega3 - series| / max(1,|Omega|) = 7.3e-23  (|Omega| = 1.2e+01, 0 s)
+   x = (-0.55 + 0.05j)        |Omega3 - series| / max(1,|Omega|) = 2.0e-22  (|Omega| = 1.6e+02, 1 s)
+   x = (-0.7 + 0.1j)          |Omega3 - series| / max(1,|Omega|) = 5.2e-23  (|Omega| = 1.6e+00, 1 s)
+   x = (-1.0 + 0.1j)          |Omega3 - series| / max(1,|Omega|) = 1.2e-22  (|Omega| = 1.0e+00, 3 s)
+   x = (-1.2 + 0.1j)          |Omega3 - series| / max(1,|Omega|) = 1.1e-22  (|Omega| = 1.4e+00, 24 s)
+   x = (-2.5 + 0.3j)          |Omega3 - series| / max(1,|Omega|) = 9.3e-23  (|Omega| = 3.2e+00, 85 s)
+   x = (4.0 + 3.0j)           |Omega3 - series| / max(1,|Omega|) = 1.2e-22  (|Omega| = 1.0e+00, 1 s)
+   x = (-0.45 + 0.01j)        |Omega3 - series| / max(1,|Omega|) = 1.5e-22  (|Omega| = 1.9e+01, 1 s)
+   x = (-0.6 + 0.02j)         |Omega3 - series| / max(1,|Omega|) = 1.4e-22  (|Omega| = 1.6e+00, 15 s)
+   below the axis:
+   x = (0.3 - 0.2j)           |Omega3 - Omega1| = 3.6e-23  (|Omega| = 2.9e+00, 1 s)
+   x = (0.5 - 0.3j)           |Omega3 - Omega1| = 4.5e-23  (|Omega| = 5.9e+00, 1 s)
+   x = (-0.2 - 0.3j)          |Omega3 - Omega1| = 1.8e-22, |Omega3 - Omega2| = 9.0e-21  (|Omega| = 4.4e+00, 0 s)
+   x = (-0.4 - 0.15j)         |Omega3 - Omega1| = 2.2e-23, |Omega3 - Omega2| = 2.2e-22  (|Omega| = 1.3e+00, 2 s)
+   x = (-0.6 - 0.2j)          |Omega3 - Omega1| = 3.2e-23  (|Omega| = 1.5e+00, 1 s)
+   x = (-0.8 - 0.3j)          |Omega3 - Omega1| = 3.0e-23  (|Omega| = 3.9e+00, 1 s)
+   x = (-1.0 - 0.2j)          |Omega3 - Omega1| = 6.5e-22  (|Omega| = 2.1e+00, 6 s)
+   x = (-1.5 - 0.4j)          |Omega3 - Omega1| = 4.0e-23  (|Omega| = 9.6e+00, 3 s)
+   x = (0.05 - 0.05j)         |Omega3 - Omega1| = 2.7e-22  (|Omega| = 1.0e+00, 6 s)
+   continuity across (-1/2, 0) and (0, inf) (Omega3 at x0 +- i eps, eps = 0.02, 0.01, 0.005):
+   x0 = -0.40: 2.99e+00 1.29e+00 6.17e-01  (should fall like eps)
+   x0 = -0.25: 3.35e-01 1.68e-01 8.38e-02  (should fall like eps)
+   x0 = -0.10: 1.75e-01 8.73e-02 4.36e-02  (should fall like eps)
+   x0 =  0.30: 2.10e-01 1.05e-01 5.24e-02  (should fall like eps)
+   x0 =  1.00: 2.59e-01 1.29e-01 6.46e-02  (should fall like eps)
+   2x2 block of Omega3 by series, jump |Omega(x0 + i eps) - Omega(x0 - i eps)| (25 digits after cancellation):
+   x0 = -0.30: 2.66e-01 7.99e-02 2.66e-02
+   x0 = -0.45: 1.93e+01 2.66e+00 8.11e-01
+   x0 = -0.55: 1.55e+00 3.70e+00 6.72e+01
+   x0 = -0.70: 1.82e+00 5.59e+00 3.35e+02
+   x0 = -0.97: 2.29e+03 3.63e+03 9.60e+03
+   x0 = -1.30: 3.22e+00 1.01e+01 6.06e+02
+   x0 = -2.20: 8.64e-01 1.11e+01 1.26e+01
+   block of Omega3 (series form) against J^{-1} Lam^{-1} J' near the cut (Im x = 0.01 .. 0.001): 3.0e-26
+
+(f) holomorphy at x = 0
+   Omega(0.3, 0) = S(a,1)^{-1} conj S(-a,1) with S(.,1) from 24-point means over |x-1| = 0.2: first row (1, (0.46127315692 - 0.339560558698j), (0.0197242516337 + 0.483843360144j))  [13 s]
+   v32 table: (1, 0.4612731569 - 0.3395605587i, 0.0197242516 + 0.4838433601i)
+   |x| = 0.10, 24 points: |mean - Omega(0)| = 4.2e-12; max |negative modes k = 1..5| (times r^k) = 2.3e-17 (mode 1 times r: 5.9e-01)  [28 s]
+   |x| = 0.25, 32 points: |mean - Omega(0)| = 1.9e-08; max |negative modes k = 1..5| (times r^k) = 2.1e-09 (mode 1 times r: 1.5e+00)  [18 s]
+   |x| = 0.40, 48 points: |mean - Omega(0)| = 9.9e-03; max |negative modes k = 1..5| (times r^k) = 1.8e-03 (mode 1 times r: 2.4e+00)  [22 s]
+   |x| = 0.40, 128 points: |mean - Omega(0)| = 8.5e-08; max |negative modes k = 1..5| (times r^k) = 1.6e-08 (mode 1 times r: 2.4e+00)  [72 s]
+   Taylor coefficients of Omega_12, Omega_22 at 0 (from 96 points on |x| = 0.4)  [66 s]
+   Omega_12: |c_k|^{1/k} at k = 10, 20, 30, 40, 50, 60: 1.5175  1.7405  1.8239  1.8665  1.8921  1.9094;  arg(c_{k+1}/c_k)/pi at k = 50..54: -0.998  -0.999  -0.999  -0.999  -0.999
+   Omega_22: |c_k|^{1/k} at k = 10, 20, 30, 40, 50, 60: 1.4184  1.6282  1.6849  1.7911  1.8605  1.8987;  arg(c_{k+1}/c_k)/pi at k = 50..54: -0.989  -0.990  -0.990  -0.990  -0.991
+   Omega_33: |c_k|^{1/k} at k = 10, 20, 30, 40, 50, 60: 2.0373  2.1919  2.2217  2.2270  2.2249  2.2203;  arg(c_{k+1}/c_k)/pi at k = 50..54: -0.962  -0.963  -0.963  -0.963  -0.964
+   (1/R = 2 for radius 1/2; arg ratio near +-1 means the singularity sits on the negative axis)
+
+(g) the radius of convergence at 0, from 256 points on |x| = 0.45 (20 digits), a = 0.3
+   [102 s]
+   Omega_12: |c_k|^{1/k}, k = 10..160 step 10: 1.518 1.741 1.824 1.867 1.892 1.909 1.923 1.934 1.945 1.955 1.964 1.971 1.977 1.982 1.986 1.989
+      fit log|c_k| = k s + A sqrt k + B log k + C: 1/R = e^s = 1.9189 (A = 3.15, rms 3.98e-02); without sqrt k: 1/R = 2.0866 (rms 4.95e-02)
+   Omega_22: |c_k|^{1/k}, k = 10..160 step 10: 1.418 1.628 1.685 1.791 1.861 1.899 1.923 1.939 1.951 1.960 1.967 1.972 1.977 1.980 1.983 1.985
+      fit log|c_k| = k s + A sqrt k + B log k + C: 1/R = e^s = 2.1567 (A = -3.34, rms 1.17e-02); without sqrt k: 1/R = 1.9738 (rms 3.32e-02)
+   Omega_33: |c_k|^{1/k}, k = 10..160 step 10: 2.037 2.192 2.222 2.227 2.225 2.220 2.215 2.209 2.204 2.199 2.194 2.190 2.185 2.181 2.178 2.174
+      fit log|c_k| = k s + A sqrt k + B log k + C: 1/R = e^s = 2.0027 (A = 1.54, rms 5.27e-05); without sqrt k: 1/R = 2.0862 (rms 1.43e-02)
+
+run time 805 s
+
+====================================================================================================
+block W (out_w.txt)
+====================================================================================================
+(a) Lemma W exactly: 0 < c <= 300 (c even), d in [-2c, 2c] coprime, 3 representatives (a, b) each
+   word of ((1, 0), (2, 1)): T^1 Sigma_1 T^1
+   word of ((3, 2), (4, 3)): T^1 Sigma_2 T^1
+   word of ((17, 5), (44, 13)): T^1 Sigma_1 T^3 Sigma_2 T^2 Sigma_1 T^1
+   109980 words, longest 150 levels; failed inequalities or reproduction: 0
+   879840 (g, x) pairs with real x, cx + d > 0 (x - (-d/c) = 1e-1, 1e-6, 1e-30, x = 1e6, 1e30, 3 random):
+     linear forms not positive: 0; acted moduli with xi <= 0 or xi' >= 0 at some level: 0; closed forms of xi, xi' wrong: 0; word applied to x != g x: 0
+   [148 s]
+
+(b) Lemma Sigma: J(P') = Delta(P')^{-1} E^m Delta(P) J(P) S(P)^{-1} S^c(P') (22 digits)
+   m = -2..3, two points each: max relative 1.1e-22
+   B(a~; x~ + 2) = E B(a~; x~): 9.5e-23
+
+(c) Theorem 24 (i): |Lambda_g J(P) Omega_g - J(g P)| / |J(g P)| (22 digits)
+   g = ((1, 0), (2, 1))     1 levels, at ((0.3 + 0.0j), (0.2 + 0.3j)): 6.4e-23   (Im gx = 1.3e-01; moduli xi' = (-0.802 + 0.129j))  [0 s]
+   g = ((3, 2), (4, 3))     1 levels, at ((0.2 + 0.1j), (-0.6 + 0.2j)): 8.4e-23   (Im gx = 2.0e-01; moduli xi' = (-0.4 + 0.2j))  [0 s]
+   g = ((5, 2), (12, 5))    2 levels, at ((0.25 + 0.0j), (-0.35 + 0.15j)): 2.1e-22   (Im gx = 3.9e-02; moduli xi' = (-1.33 + 0.833j), (-0.601 + 0.0387j))  [1 s]
+   g = ((1, 0), (4, 1))     2 levels, at ((0.4 + 0.0j), (-0.2 + 0.2j)): 1.5e-22   (Im gx = 2.9e-01; moduli xi' = (-1.08 + 0.385j), (-0.824 + 0.294j))  [1 s]
+   g = ((7, 2), (10, 3))    2 levels, at ((0.3 + 0.0j), (-0.25 + 0.12j)): 5.5e-22   (Im gx = 7.1e-02; moduli xi' = (-1.31 + 0.39j), (-0.33 + 0.071j))  [1 s]
+   g = ((17, 5), (44, 13))  3 levels, at ((0.3 + 0.0j), (-0.2955 + 0.05j)): 1.1e-21   (Im gx = 1.0e-02; moduli xi' = (-1.65 + 0.282j), (-0.318 + 0.198j), (-0.614 + 0.0103j))  [3 s]
+   g = ((17, 5), (44, 13))  3 levels, at ((0.25 + 0.1j), (-0.2 + 0.4j)): 2.6e-21   (Im gx = 1.2e-03; moduli xi' = (-0.8 + 0.4j), (-0.306 + 0.0235j), (-0.614 + 0.00122j))  [18 s]
+   g = ((11, 4), (30, 11))  3 levels, at ((0.15 + 0.0j), (-0.35 + 0.06j)): 3.8e-22   (Im gx = 1.7e-02; moduli xi' = (-1.94 + 0.575j), (-0.717 + 0.222j), (-0.638 + 0.0172j))  [2 s]
+   the point of the v33 check: g = (17 5; 44 13) at (0.3, 0.3 + 0.25i), first row only, 30 digits
+     points: xi = (1.3 + 0.25j), xi' = (-0.784698 + 0.088968j)
+     points: xi = (1.2153 + 0.088968j), xi' = (-0.314201 + 0.00591716j)
+     points: xi = (2.6858 + 0.00591716j), xi' = (-0.614374 + 0.000309621j)
+     |first row of Lambda J Omega - (F(z_g), F(z_g q_g))| / |F| = 8.6e-29  (|F| = 2.7e+00)  [120 s]
+   Theorem 24 (iii), c < 0: Omega_g(a, x) = conj Omega_{g*}(-abar, -xbar), Lambda_g likewise
+   g = ((1, 0), (-2, 1))    at ((0.3 + 0.0j), (0.3 + 0.3j)): 1.1e-22
+   g = ((3, -2), (-4, 3))   at ((0.2 + 0.0j), (0.6 + 0.2j)): 1.2e-22
+   g = ((13, -5), (-44, 17)) at ((0.1 + 0.1j), (0.385 + 0.06j)): 1.1e-22
+
+(d) multiplicativity of Lambda (not proved in v33): |Lambda_{g1 g2}(P) - Lambda_{g1}(g2 P) Lambda_{g2}(P)|
+   600 random pairs with c1, c2, c12 > 0 (|c| up to 40), random P: max relative 8.4e-31  (worst (((35, -38), (12, -13)), ((17, -11), (14, -9))))
+   with g1 or g2 = T^n (200 cases each): max relative 3.0e-31
+
+run time 961 s
+
+====================================================================================================
+block B (out_b.txt)
+====================================================================================================
+(a) tr A(z) at x0 = -h/k, exactly (u = 1/z, coefficients in Q(omega_k))
+   46 pairs (h, k), k <= 12: non-constant traces: 0; formal degree in 1/z <= k/2: True; values: ['-1', '1']
+   value == (-1)^k in every case: True
+   q generic, k <= 10: degree of tr A in 1/z <= k/2: True
+   A(z q0) = A(z)^{-1} A(z) A(z) at three roots of unity: 8.2e-30
+
+(b) tr C(a) for x0 = -h/k: polynomial in T, p generic
+   C_b^{-1} == [[0, -1], [-T/p, -T]]: True
+   h = 1: degree 1, leading coefficient -p**2  (claim (-1)^h p^{h(h+1)}: True)
+   h = 2: degree 2, leading coefficient p**6  (claim (-1)^h p^{h(h+1)}: True)
+   h = 3: degree 3, leading coefficient -p**12  (claim (-1)^h p^{h(h+1)}: True)
+   h = 4: degree 4, leading coefficient p**20  (claim (-1)^h p^{h(h+1)}: True)
+   h = 5: degree 5, leading coefficient -p**30  (claim (-1)^h p^{h(h+1)}: True)
+   h = 6: degree 6, leading coefficient p**42  (claim (-1)^h p^{h(h+1)}: True)
+   h = 7: degree 7, leading coefficient -p**56  (claim (-1)^h p^{h(h+1)}: True)
+   h = 8: degree 8, leading coefficient p**72  (claim (-1)^h p^{h(h+1)}: True)
+   B(a - 1) = C_b(a-1)^{-1}...C_b(a-1)^{-1} B(a) at x = 0.3+0.4i: 3.1e-26;  reversed order: 3.1e-26
+   B(a - 2) = C_b(a-2)^{-1}...C_b(a-1)^{-1} B(a) at x = 0.3+0.4i: 2.7e-26;  reversed order: 1.0e+00
+   B(a - 3) = C_b(a-3)^{-1}...C_b(a-1)^{-1} B(a) at x = 0.3+0.4i: 1.9e-25;  reversed order: 9.2e-06
+
+(c) x0 = +h/k: tr C_b(a+h-1)...C_b(a) exactly in Q(omega_{2h}) (p = e^{-pi i k/h})
+   43 pairs (h, k <= 8): constant: True; value == (-1)^k: True
+   tr C at x0 = -h/k for T = 1, 0.3+0.7i, 2.5:  (1,2): (-1.0 + 2.626e-21j), (-0.3 - 0.7j), (-2.5 + 6.564e-21j);  (2,3): (-1.0 - 4.235e-21j), (0.4 - 0.42j), (-6.25 - 2.711e-20j);  (3,5): (-1.0 + 2.118e-20j), (0.414 + 0.154j), (-15.62 + 3.93e-19j)
+
+(d) the deduction of Theorem 25
+   |det S| from the closed form at real x0 in {-1/3, -2/3, -1, -7/5, -11/2}, three a: min 4.143e-25, max 9.991e+09 (never 0)
+   {x < -1/2} -> x' - 1/2 = -1/(4*x + 2) > 0 there: True
+   J(-a) = diag(1, e^{-2 pi i a}, e^{-2 pi i a}) J(a) Omega_{-1}, Omega_{-1} = S(a,x)^{-1} S^c(-a,x), three points: 1.6e-22
+
+(e) the jump of the 2x2 block of Omega_gamma by series (25 digits after cancellation); |O(x1 + i eps) - O(x1 - i eps)|
+   x1 = -0.52: 8.58e+05 7.12e+03 1.30e+01 1.08e+01
+   x1 = -0.55: 8.33e+00 1.55e+00 1.97e+00 4.84e+00
+   x1 = -0.60: 8.09e-01 2.67e-01 1.29e+00 1.13e+00
+   x1 = -0.70: 1.47e+00 1.82e+00 2.69e+00 8.38e+00
+   x1 = -0.80: 2.58e+00 2.49e-01 4.09e+00 3.73e+00
+   x1 = -0.90: 1.10e+01 1.33e+01 1.70e+01 5.46e+01
+   x1 = -0.97: 3.43e+02 2.29e+03 1.12e+03 4.26e+03
+   x1 = -1.05: 2.74e+01 7.69e+01 1.35e+02 1.67e+02
+   x1 = -1.20: 3.97e+00 4.92e-01 6.17e+00 5.69e+00
+   x1 = -1.50: 3.08e+00 3.91e+00 1.18e+01 7.08e+01
+   x1 = -2.00: 8.27e+00 3.89e+01 9.12e+02 4.90e+05
+   x1 = -3.00: 9.66e+00 4.56e+01 1.07e+03 5.88e+05
+   x1 = -0.30: 5.35e-01 2.66e-01 1.33e-01 6.65e-02
+   x1 = -0.10: 1.75e-01 8.73e-02 4.36e-02 2.18e-02
+   scan over a at x1 = -0.7 and x1 = -1.5, eps = 0.005: min / median / max of the jump
+   x1 = -0.70: relative jump |O+ - O-| / max|O+-|: min 8.15e-01 at a = (0.1, -0.4), median 1.00e+00, max 1.94e+00 (30 values of a)
+   x1 = -1.50: relative jump |O+ - O-| / max|O+-|: min 9.71e-01 at a = (0.3, 0.4), median 1.01e+00, max 1.99e+00 (30 values of a)
+   special a = 0.0 at x1 = -0.7, eps = 0.005: jump 1.09e+00, relative 1.69e+00
+   special a = 0.5 at x1 = -0.7, eps = 0.005: jump 3.91e+00, relative 1.85e+00
+   special a = 0.25 at x1 = -0.7, eps = 0.005: jump 3.32e+00, relative 1.59e+00
+   special a = (0.0 + 1.0j) at x1 = -0.7, eps = 0.005: jump 2.04e+130, relative 9.95e-01
+
+run time 158 s
+
+====================================================================================================
+block P2 (out_p2.txt)
+====================================================================================================
+(a) Lemma E: C1 = sup_{s<=0} |1/Phi_b|, C2 = sup_{s>=0} |e^{pi i y^2}/Phi_b|, C3 = sup |1/(1+e^{2 pi y/b})| on the line
+   |x|          arg x    line             C1         C2         C3
+   0.30         10       42.50     1.120e+00  9.183e-01  1.086e+00
+   0.30         60       30.00     1.000e+00  6.998e-01  1.227e+00
+   0.30         120      15.00     1.064e+00  7.033e-01  1.783e+00
+   0.30         150      7.50      1.325e+00  8.164e-01  2.966e+00
+   0.30         165      3.75      1.713e+00  1.007e+00  5.383e+00
+   0.30         172      2.00      2.586e+00  1.383e+00  9.629e+00
+   0.30         176      1.00      4.694e+00  2.236e+00  1.874e+01
+   0.30         178      0.50      8.306e+00  3.527e+00  3.694e+01
+   1.00         10       42.50     1.088e+00  1.006e+00  1.086e+00
+   1.00         60       30.00     1.031e+00  1.005e+00  1.227e+00
+   1.00         120      15.00     1.019e+00  1.025e+00  1.782e+00
+   1.00         150      7.50      1.078e+00  1.082e+00  2.967e+00
+   1.00         165      3.75      1.206e+00  1.285e+00  5.383e+00
+   1.00         172      2.00      1.441e+00  1.714e+00  9.630e+00
+   1.00         176      1.00      2.109e+00  3.116e+00  1.874e+01
+   1.00         178      0.50      4.473e+00  1.018e+01  3.695e+01
+   3.00         10       42.50     1.193e+00  1.143e+00  1.086e+00
+   3.00         60       30.00     1.354e+00  1.939e+00  1.227e+00
+   3.00         120      15.00     1.353e+00  2.357e+00  1.784e+00
+   3.00         150      7.50      1.285e+00  2.378e+00  2.969e+00
+   3.00         165      3.75      1.467e+00  2.748e+00  5.380e+00
+   3.00         172      2.00      1.585e+00  3.454e+00  9.626e+00
+   3.00         176      1.00      1.670e+00  4.667e+00  1.874e+01
+   3.00         178      0.50      2.100e+00  6.455e+00  3.697e+01
+   (line angle d = (90 - |arg b|)/2 in degrees; C grows as the zeros/poles close in on the line)
+
+(b) Theorem 20 / det S at the edges (22 digits); Theorem 21; E2^2 = -1; Proposition Q (ii)
+   a = (0.3 + 0.0j) x = (0.5 + 0.01j)    |q| = 0.9391, arg x =   1.15 deg: Thm 20 2.3e-21, det 5.3e-23  [1 s]
+   a = (0.2 + 0.1j) x = (2.0 + 0.003j)   |q| = 0.9813, arg x =   0.09 deg: Thm 20 3.8e-19, det 2.0e-22  [12 s]
+   a = (0.3 + 0.0j) x = (-0.5 + 0.09j)   |q| = 0.5681, arg x = 169.80 deg: Thm 20 8.8e-23, det 8.5e-23  [165 s]
+   a = (0.4 + 0.0j) x = (-2.0 + 0.35j)   |q| = 0.1109, arg x = 170.07 deg: Thm 20 1.6e-22, det 2.1e-22  [129 s]
+   a = (0.25 + 0.0j) x = (0.01 + 0.01j)   |q| = 0.9391, arg x =  45.00 deg: Thm 20 2.0e-22, det 3.5e-22  [202 s]
+   a = (0.3 + 0.0j) x = (5.0 + 5.0j)     |q| = 0.0000, arg x =  45.00 deg: Thm 20 4.1e-22, det 4.6e-22  [0 s]
+   a = (0.6 + 0.0j) x = (-0.9 + 0.16j)   |q| = 0.3659, arg x = 169.92 deg: Thm 20 9.2e-23, det 1.1e-22  [70 s]
+   a = (1.7 + 0.0j) x = (0.3 + 0.2j)     |q| = 0.2846, arg x =  33.69 deg: Thm 20 5.0e-22, det 1.6e-22  [0 s]
+   a = (-0.8 + 0.5j) x = (0.4 + 0.3j)     |q| = 0.1518, arg x =  36.87 deg: Thm 20 9.0e-23, det 1.6e-22  [0 s]
+   Theorem 21 (T): 1.2e-22
+   Theorem 21 (gamma) with Omega = S^{-1} S' and lambda = delta/delta' against its formula: 1.1e-22
+   E2^2 = -1: E2^2 P = (-a, x); J(-a; x) = Lam Lam' C_T^-1.. J Omega Omega'; Lam(E2^2) = diag(1, e^{-2 pi i a}, ..): 1.2e-22
+   Proposition Q (ii): |I(u; x) - I(u; 1/x)| / |I| at four points (two with Im x < 0): 3.0e-23
+
+(c) (R1)-(R4), (A0), (A1): exact power series (integer coefficients)
+   to q^797: (R1) True, (R2) True, (R3) True, (R4) True, (A0) True, (A1) True  [2 s]
+   first coefficients: f0 [1, 1, -1, 1, 0, 0, -1, 1], psi1 [1, 1, 1, 1, 1, 1, 2, 1], chi0 [1, 1, 1, 2, 1, 3, 2, 3]
+   derivation: (A0) & (R1)(q^2) => psi0 - f0 + 2 - chi0(q^2) = 0 ; (A1) & (R2)(q^2)/q => psi1 - f1 - q chi1(q^2) = 0
+
+(d) v31 Proposition 1 at random points (22 digits); Proposition 2's domain
+   8 random (a, x), Re a in [-1, 1.5], Im x in [0.1, 2]: max relative 2.3e-22 at a = (1.09 + 0.236j), x = (0.509 + 0.252j)
+   {x real: x' >= 0} = Union(Interval.open(-oo, -1/2), Interval(0, oo)) (Proposition 2: [0, inf) and (-inf, -1/2))
+
+(e) v33 §4: the trivial series and Proposition T
+   c_k(z) for k <= 8 in 155 s; c0 = -1/(2*z - 1), c1 = 3*z/(2*z - 1)**3, c2 = -z*(16*z**2 + 36*z + 5)/(2*(2*z - 1)**5)
+   at z = -1: [1/3, 1/9, 5/162, 5/486, 29/17496, -1937/262440, -23207/944784]  (v3: 1/3, 1/9, 5/162, 5/486, 29/17496, -1937/262440, -23207/944784)
+   denominators: ['2*z - 1', '(2*z - 1)**3', '2*(2*z - 1)**5', '2*(2*z - 1)**7', '24*(2*z - 1)**9'] ... (only pole z = 1/2)
+   |F(z; e^{-t}) - sum_{k<=8} c_k t^k| at z = 0.3, -0.2+0.25i, t = 0.02, 0.01: 1.2e-01, 3.4e-04, 1.8e-13, 3.1e-16  (t^9 = 5e-16, 1e-18)
+   a = (0.3 + 0.4j) (|1 - 2z| = 1.061): residuals relative to the largest term, orders 0..8: 2e-20 5e-20 7e-20 1e-19 2e-19 2e-19 2e-19 2e-19 2e-19; order-0 closed form 4.2e-25; max |coefficient| 6.1e+07  [108 s]
+   a = (0.1 + 0.0j) (|1 - 2z| = 1.328): residuals relative to the largest term, orders 0..8: 9e-21 5e-21 8e-21 8e-21 8e-21 8e-21 8e-21 8e-21 9e-21; order-0 closed form 4.6e-26; max |coefficient| 2.3e+14  [100 s]
+   a = (0.004 + 0.1103j) (|1 - 2z| = 0.025): residuals relative to the largest term, orders 0..8: 5e-19 5e-19 5e-19 5e-19 5e-19 5e-19 4e-19 8e-16 1e-11; order-0 closed form 1.8e-24; max |coefficient| 2.0e+41  [102 s]
+   a = (0.03 + 0.1103j) (|1 - 2z| = 0.188): residuals relative to the largest term, orders 0..8: 2e-19 3e-19 3e-19 3e-19 3e-19 3e-19 3e-19 3e-19 3e-19; order-0 closed form 1.1e-24; max |coefficient| 2.6e+26  [101 s]
+
+(f) Gamma_0(2): E2 = gamma T^{-1}
+   E2 = [[1, -1], [2, -1]] ; E2^2 = [[-1, 0], [0, -1]] ; E2^4 = 1: True ; E2^2 T = T E2^2: True
+   599184 reduced words (1..6 letters E2 separated by T^n, 0 < |n| <= 4): equal to +-1: 0
+   (every g in Gamma_0(2) with c > 0 is T^n Sigma_m ... by Lemma W, and Sigma_m = -gamma^{-m}, gamma = E2 T: so T and E2 generate; see w_block.py for the exact check of the words)
+   Sigma_m = -gamma^{-m} for m = -3..3: True
+
+run time: (a) about 40 min, (b) 691 s, (c) 9 s, (d)+(f) 380 s, (e) about 8 min (separate runs of the same script)
+
+====================================================================================================
+block P3 (out_p3.txt)
+====================================================================================================
+(a) v27, Theorem 15': elementary facts
+   2000 a in (0, 1): max ||W||1+W| - 1| = 3.3e-15; |W| in [0.6180, 1.6180] (claim [0.618, 1.618]); |(1+2W)/(1+W)|^{1/2} in [1.1756, 1.9021] (claim [1.17, 1.91])
+   |Pi| against (X/2)^{1/2} |(1+W)/(1+2W)|^{1/2} e^kappa, 24 pairs (a, X), kappa = X Vol/2 pi with Vol = -Im V(w0): 2.0e-28
+   a = 0.001, X = 800: kappa = 0.385 (claim 0.385), X T_dec = 599.4 (599.4), X T_J = 5827 (5827)
+
+(b) v28 Proposition N, exact to q^399
+   (N1) True / True, (N2) True / True, (N3) True / True, (N4) False / True, (N5) True  [4 s]
+   min exponent in the n-over-Z sums: 0, 0
+
+(c) v28 Theorem 19: slope of log|f| + (1/2) log|t| against 1/|t| on rays arg x = eps
+   psi1* eps =  2.0 deg: slopes 0.8993 (|x| .016-.008), 0.8995 (.008-.004); lambda = 0.8995
+   psi1* eps =  5.0 deg: slopes 0.7241 (|x| .016-.008), 0.7243 (.008-.004); lambda = 0.7243
+   psi1* eps = 10.0 deg: slopes 0.4277 (|x| .016-.008), 0.4281 (.008-.004); lambda = 0.4282
+   psi1* eps = 13.0 deg: slopes 0.2479 (|x| .016-.008), 0.2488 (.008-.004); lambda = 0.2489
+   psi1* eps = 16.0 deg: slopes 0.0645 (|x| .016-.008), 0.0692 (.008-.004); lambda = 0.0688
+   psi1* eps = 20.0 deg: slopes -0.2059 (|x| .016-.008), 0.0100 (.008-.004); lambda = -0.1715
+   psi1* eps = 25.0 deg: slopes -0.0451 (|x| .016-.008), -0.0175 (.008-.004); lambda = -0.4705
+   f1*   eps =  0.5 deg: slopes 0.8120 (|x| .016-.008), 0.8156 (.008-.004); lambda = 0.8139
+   f1*   eps =  1.0 deg: slopes 0.6125 (|x| .016-.008), 0.6129 (.008-.004); lambda = 0.6129
+   f1*   eps =  2.0 deg: slopes 0.2109 (|x| .016-.008), 0.2105 (.008-.004); lambda = 0.2106
+   f1*   eps =  2.5 deg: slopes 0.0154 (|x| .016-.008), 0.0089 (.008-.004); lambda = 0.0095
+   f1*   eps =  3.0 deg: slopes -0.0594 (|x| .016-.008), -0.0289 (.008-.004); lambda = -0.1917
+   f1*   eps =  5.0 deg: slopes -0.0349 (|x| .016-.008), -0.0175 (.008-.004); lambda = -0.9960
+
+(d) v29
+   Rogers: sum (-1)^k q^{k(k+1)/2}/(-q;q)_k == sum q^{n(3n+1)/2}(1 - q^{2n+1}): True
+   s_{-1} == -sigma_-/2 (with the truncation of the tail at m = 40): True
+   f0* psi1* - f1* psi0* == -2q sum q^{n(n+3)/2} s_n: True;  f1 psi0 - f0 psi1 == -2q sum (-1)^n q^{n(n+3)/2} s_n: True  (exact to q^299)  [0 s]
+   reduction f1 psi0 - f0 psi1 = (f1 B0 - f0 B1)/2 = B1 psi0 - B0 psi1: True
+   B0 == 2 th4(-q)G(-q) - th4(q)G(q): True;  B1 == 2 th4(-q)H(-q) + th4(q)H(q): True  (exact to q^399)
+   B0 has a real zero at q = -0.28685627 inside the unit disc (so it is not a product of factors (1 - w q^n), |w| = 1)
+   B0 = 1 * prod (1 - q^n)^{-a_n}: a_n integers: True; period of a_n: None; a_1..a_20 = [3, -7, 14, -34, 102, -304, 894, -2707, 8443, -26557, 84003, -268277, 863814, -2796664, 9097910, -29732434, 97556694, -321199387, 1060776003, -3513025477]
+   B1 = 3 * prod (1 - q^n)^{-a_n}: a_n integers: False; period of a_n: None; a_1..a_20 = [0, 0, 0, 0, 0, 1, -1, 0, 1, 0, 0, 0, 0, 0, -1, 2, 0, -2, 0, 1]
+   W equation                               max relative 5.3e-26  (four points, one with Re a = -1.3)
+   K(a) + K(a+1) = -I(a/b)                  max relative 1.2e-25  (four points, one with Re a = -1.3)
+   K = sum_j (-1)^j I((a-j)/b)              max relative 7.2e-25  (four points, one with Re a = -1.3)
+   J(a/b) + J((a+1)/b) = I(a/b)             max relative 3.5e-25  (four points, one with Re a = -1.3)
+   Theorem Z: F = iP e^{-pi i a}(J + K)     max relative 1.4e-24  (four points, one with Re a = -1.3)
+
+run time 8 s
+(c) ran separately: run time 553 s
+

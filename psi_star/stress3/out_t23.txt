@@ -1,0 +1,84 @@
+(a) the word
+   T S T^2 S T = [[1, 0], [2, 1]] (gamma = [[1,0],[2,1]]: equal with sign: True)
+   points: T -> (a, x + 1); S -> (a/(x + 1), -1/(x + 1)); T^2 -> (a/(x + 1), (2*x + 1)/(x + 1)); S -> (a/(2*x + 1), (-x - 1)/(2*x + 1)); T -> (a/(2*x + 1), x/(2*x + 1))
+   final point == (a', x'): True
+   S^{-1}(a', x'-1) == T^2 S (a, x+1): True
+   x'-1 + (x+1)/(2x+1) = 0 ; Im(x'-1) = Im x / |1+2x|^2 > 0 for Im x > 0 (x'-1 is a real Moebius image of x)
+
+(b) J~(-a'; x'-1) = E J~(a; x+1) by series (30 digits)
+   7 points (incl. x near -0.55, -0.9, -1.05, 0 and |x| = 3.6): max relative 3.6e-29
+
+(c) the branch identity sqrt(x'-1)/sqrt(x+1) = i (1+2x)^{-1/2} (principal roots)
+   upper half-plane, 935 points (Re x from -1e4 to 1e4 incl. -1 +- 1e-9, -1/2 +- 1e-9; Im x from 1e-12 to 1e4): max relative error 2.0e-20
+   lower half-plane (not needed by the proof): the identity fails at 935 of 935 points (sign flips to -i)
+   sympy: X1 - X2 - (2 x x' + 2) = 0 ; 1/X1 - 1/X2 - 2 = 0 ; a^2/X1 - a'^2/X2 - 2 a a' = 0 ; -a'/X2 - a/X1 = 0 ; -1/X2 - (-1/X1 + 2) = 0
+   C_T diag(1,d,-d) C_T = [[1, 0, 0], [0, I*d, 0], [0, 0, -I*d]]
+   i d / lambda - 1 at 200 random points (Im x from 1e-6 to 10, |Re a| <= 2): max 1.5e-28
+
+(d) the domain
+   {x real: x+1 <= 0} = Interval(-oo, -1) ; {x real: x'-1 >= 0} = Interval.Ropen(-1, -1/2) ; union = Interval.open(-oo, -1/2)
+   20000 random real x in [-5, 3]: excluded by the two cuts iff x <= -1/2: 0 exceptions
+
+(e) Omega3 against the other formulas (22 digits; first row by quadrature, block also by series)
+   x = (0.3 + 0.2j)           |Omega3 - series| / max(1,|Omega|) = 5.8e-23  (|Omega| = 1.2e+00, 0 s)
+   x = (-0.15 + 0.1j)         |Omega3 - series| / max(1,|Omega|) = 1.4e-22  (|Omega| = 1.4e+00, 0 s)
+   x = (0.05 + 0.05j)         |Omega3 - series| / max(1,|Omega|) = 9.8e-23  (|Omega| = 1.1e+00, 1 s)
+   x = (-0.05 + 0.03j)        |Omega3 - series| / max(1,|Omega|) = 6.1e-22  (|Omega| = 1.0e+00, 1 s)
+   x = (-0.4 + 0.05j)         |Omega3 - series| / max(1,|Omega|) = 7.3e-23  (|Omega| = 1.2e+01, 0 s)
+   x = (-0.55 + 0.05j)        |Omega3 - series| / max(1,|Omega|) = 2.0e-22  (|Omega| = 1.6e+02, 1 s)
+   x = (-0.7 + 0.1j)          |Omega3 - series| / max(1,|Omega|) = 5.2e-23  (|Omega| = 1.6e+00, 1 s)
+   x = (-1.0 + 0.1j)          |Omega3 - series| / max(1,|Omega|) = 1.2e-22  (|Omega| = 1.0e+00, 3 s)
+   x = (-1.2 + 0.1j)          |Omega3 - series| / max(1,|Omega|) = 1.1e-22  (|Omega| = 1.4e+00, 24 s)
+   x = (-2.5 + 0.3j)          |Omega3 - series| / max(1,|Omega|) = 9.3e-23  (|Omega| = 3.2e+00, 85 s)
+   x = (4.0 + 3.0j)           |Omega3 - series| / max(1,|Omega|) = 1.2e-22  (|Omega| = 1.0e+00, 1 s)
+   x = (-0.45 + 0.01j)        |Omega3 - series| / max(1,|Omega|) = 1.5e-22  (|Omega| = 1.9e+01, 1 s)
+   x = (-0.6 + 0.02j)         |Omega3 - series| / max(1,|Omega|) = 1.4e-22  (|Omega| = 1.6e+00, 15 s)
+   below the axis:
+   x = (0.3 - 0.2j)           |Omega3 - Omega1| = 3.6e-23  (|Omega| = 2.9e+00, 1 s)
+   x = (0.5 - 0.3j)           |Omega3 - Omega1| = 4.5e-23  (|Omega| = 5.9e+00, 1 s)
+   x = (-0.2 - 0.3j)          |Omega3 - Omega1| = 1.8e-22, |Omega3 - Omega2| = 9.0e-21  (|Omega| = 4.4e+00, 0 s)
+   x = (-0.4 - 0.15j)         |Omega3 - Omega1| = 2.2e-23, |Omega3 - Omega2| = 2.2e-22  (|Omega| = 1.3e+00, 2 s)
+   x = (-0.6 - 0.2j)          |Omega3 - Omega1| = 3.2e-23  (|Omega| = 1.5e+00, 1 s)
+   x = (-0.8 - 0.3j)          |Omega3 - Omega1| = 3.0e-23  (|Omega| = 3.9e+00, 1 s)
+   x = (-1.0 - 0.2j)          |Omega3 - Omega1| = 6.5e-22  (|Omega| = 2.1e+00, 6 s)
+   x = (-1.5 - 0.4j)          |Omega3 - Omega1| = 4.0e-23  (|Omega| = 9.6e+00, 3 s)
+   x = (0.05 - 0.05j)         |Omega3 - Omega1| = 2.7e-22  (|Omega| = 1.0e+00, 6 s)
+   continuity across (-1/2, 0) and (0, inf) (Omega3 at x0 +- i eps, eps = 0.02, 0.01, 0.005):
+   x0 = -0.40: 2.99e+00 1.29e+00 6.17e-01  (should fall like eps)
+   x0 = -0.25: 3.35e-01 1.68e-01 8.38e-02  (should fall like eps)
+   x0 = -0.10: 1.75e-01 8.73e-02 4.36e-02  (should fall like eps)
+   x0 =  0.30: 2.10e-01 1.05e-01 5.24e-02  (should fall like eps)
+   x0 =  1.00: 2.59e-01 1.29e-01 6.46e-02  (should fall like eps)
+   2x2 block of Omega3 by series, jump |Omega(x0 + i eps) - Omega(x0 - i eps)| (25 digits after cancellation):
+   x0 = -0.30: 2.66e-01 7.99e-02 2.66e-02
+   x0 = -0.45: 1.93e+01 2.66e+00 8.11e-01
+   x0 = -0.55: 1.55e+00 3.70e+00 6.72e+01
+   x0 = -0.70: 1.82e+00 5.59e+00 3.35e+02
+   x0 = -0.97: 2.29e+03 3.63e+03 9.60e+03
+   x0 = -1.30: 3.22e+00 1.01e+01 6.06e+02
+   x0 = -2.20: 8.64e-01 1.11e+01 1.26e+01
+   block of Omega3 (series form) against J^{-1} Lam^{-1} J' near the cut (Im x = 0.01 .. 0.001): 3.0e-26
+
+(f) holomorphy at x = 0
+   Omega(0.3, 0) = S(a,1)^{-1} conj S(-a,1) with S(.,1) from 24-point means over |x-1| = 0.2: first row (1, (0.46127315692 - 0.339560558698j), (0.0197242516337 + 0.483843360144j))  [13 s]
+   v32 table: (1, 0.4612731569 - 0.3395605587i, 0.0197242516 + 0.4838433601i)
+   |x| = 0.10, 24 points: |mean - Omega(0)| = 4.2e-12; max |negative modes k = 1..5| (times r^k) = 2.3e-17 (mode 1 times r: 5.9e-01)  [28 s]
+   |x| = 0.25, 32 points: |mean - Omega(0)| = 1.9e-08; max |negative modes k = 1..5| (times r^k) = 2.1e-09 (mode 1 times r: 1.5e+00)  [18 s]
+   |x| = 0.40, 48 points: |mean - Omega(0)| = 9.9e-03; max |negative modes k = 1..5| (times r^k) = 1.8e-03 (mode 1 times r: 2.4e+00)  [22 s]
+   |x| = 0.40, 128 points: |mean - Omega(0)| = 8.5e-08; max |negative modes k = 1..5| (times r^k) = 1.6e-08 (mode 1 times r: 2.4e+00)  [72 s]
+   Taylor coefficients of Omega_12, Omega_22 at 0 (from 96 points on |x| = 0.4)  [66 s]
+   Omega_12: |c_k|^{1/k} at k = 10, 20, 30, 40, 50, 60: 1.5175  1.7405  1.8239  1.8665  1.8921  1.9094;  arg(c_{k+1}/c_k)/pi at k = 50..54: -0.998  -0.999  -0.999  -0.999  -0.999
+   Omega_22: |c_k|^{1/k} at k = 10, 20, 30, 40, 50, 60: 1.4184  1.6282  1.6849  1.7911  1.8605  1.8987;  arg(c_{k+1}/c_k)/pi at k = 50..54: -0.989  -0.990  -0.990  -0.990  -0.991
+   Omega_33: |c_k|^{1/k} at k = 10, 20, 30, 40, 50, 60: 2.0373  2.1919  2.2217  2.2270  2.2249  2.2203;  arg(c_{k+1}/c_k)/pi at k = 50..54: -0.962  -0.963  -0.963  -0.963  -0.964
+   (1/R = 2 for radius 1/2; arg ratio near +-1 means the singularity sits on the negative axis)
+
+(g) the radius of convergence at 0, from 256 points on |x| = 0.45 (20 digits), a = 0.3
+   [102 s]
+   Omega_12: |c_k|^{1/k}, k = 10..160 step 10: 1.518 1.741 1.824 1.867 1.892 1.909 1.923 1.934 1.945 1.955 1.964 1.971 1.977 1.982 1.986 1.989
+      fit log|c_k| = k s + A sqrt k + B log k + C: 1/R = e^s = 1.9189 (A = 3.15, rms 3.98e-02); without sqrt k: 1/R = 2.0866 (rms 4.95e-02)
+   Omega_22: |c_k|^{1/k}, k = 10..160 step 10: 1.418 1.628 1.685 1.791 1.861 1.899 1.923 1.939 1.951 1.960 1.967 1.972 1.977 1.980 1.983 1.985
+      fit log|c_k| = k s + A sqrt k + B log k + C: 1/R = e^s = 2.1567 (A = -3.34, rms 1.17e-02); without sqrt k: 1/R = 1.9738 (rms 3.32e-02)
+   Omega_33: |c_k|^{1/k}, k = 10..160 step 10: 2.037 2.192 2.222 2.227 2.225 2.220 2.215 2.209 2.204 2.199 2.194 2.190 2.185 2.181 2.178 2.174
+      fit log|c_k| = k s + A sqrt k + B log k + C: 1/R = e^s = 2.0027 (A = 1.54, rms 5.27e-05); without sqrt k: 1/R = 2.0862 (rms 1.43e-02)
+
+run time 805 s

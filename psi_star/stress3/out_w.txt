@@ -1,0 +1,37 @@
+(a) Lemma W exactly: 0 < c <= 300 (c even), d in [-2c, 2c] coprime, 3 representatives (a, b) each
+   word of ((1, 0), (2, 1)): T^1 Sigma_1 T^1
+   word of ((3, 2), (4, 3)): T^1 Sigma_2 T^1
+   word of ((17, 5), (44, 13)): T^1 Sigma_1 T^3 Sigma_2 T^2 Sigma_1 T^1
+   109980 words, longest 150 levels; failed inequalities or reproduction: 0
+   879840 (g, x) pairs with real x, cx + d > 0 (x - (-d/c) = 1e-1, 1e-6, 1e-30, x = 1e6, 1e30, 3 random):
+     linear forms not positive: 0; acted moduli with xi <= 0 or xi' >= 0 at some level: 0; closed forms of xi, xi' wrong: 0; word applied to x != g x: 0
+   [148 s]
+
+(b) Lemma Sigma: J(P') = Delta(P')^{-1} E^m Delta(P) J(P) S(P)^{-1} S^c(P') (22 digits)
+   m = -2..3, two points each: max relative 1.1e-22
+   B(a~; x~ + 2) = E B(a~; x~): 9.5e-23
+
+(c) Theorem 24 (i): |Lambda_g J(P) Omega_g - J(g P)| / |J(g P)| (22 digits)
+   g = ((1, 0), (2, 1))     1 levels, at ((0.3 + 0.0j), (0.2 + 0.3j)): 6.4e-23   (Im gx = 1.3e-01; moduli xi' = (-0.802 + 0.129j))  [0 s]
+   g = ((3, 2), (4, 3))     1 levels, at ((0.2 + 0.1j), (-0.6 + 0.2j)): 8.4e-23   (Im gx = 2.0e-01; moduli xi' = (-0.4 + 0.2j))  [0 s]
+   g = ((5, 2), (12, 5))    2 levels, at ((0.25 + 0.0j), (-0.35 + 0.15j)): 2.1e-22   (Im gx = 3.9e-02; moduli xi' = (-1.33 + 0.833j), (-0.601 + 0.0387j))  [1 s]
+   g = ((1, 0), (4, 1))     2 levels, at ((0.4 + 0.0j), (-0.2 + 0.2j)): 1.5e-22   (Im gx = 2.9e-01; moduli xi' = (-1.08 + 0.385j), (-0.824 + 0.294j))  [1 s]
+   g = ((7, 2), (10, 3))    2 levels, at ((0.3 + 0.0j), (-0.25 + 0.12j)): 5.5e-22   (Im gx = 7.1e-02; moduli xi' = (-1.31 + 0.39j), (-0.33 + 0.071j))  [1 s]
+   g = ((17, 5), (44, 13))  3 levels, at ((0.3 + 0.0j), (-0.2955 + 0.05j)): 1.1e-21   (Im gx = 1.0e-02; moduli xi' = (-1.65 + 0.282j), (-0.318 + 0.198j), (-0.614 + 0.0103j))  [3 s]
+   g = ((17, 5), (44, 13))  3 levels, at ((0.25 + 0.1j), (-0.2 + 0.4j)): 2.6e-21   (Im gx = 1.2e-03; moduli xi' = (-0.8 + 0.4j), (-0.306 + 0.0235j), (-0.614 + 0.00122j))  [18 s]
+   g = ((11, 4), (30, 11))  3 levels, at ((0.15 + 0.0j), (-0.35 + 0.06j)): 3.8e-22   (Im gx = 1.7e-02; moduli xi' = (-1.94 + 0.575j), (-0.717 + 0.222j), (-0.638 + 0.0172j))  [2 s]
+   the point of the v33 check: g = (17 5; 44 13) at (0.3, 0.3 + 0.25i), first row only, 30 digits
+     points: xi = (1.3 + 0.25j), xi' = (-0.784698 + 0.088968j)
+     points: xi = (1.2153 + 0.088968j), xi' = (-0.314201 + 0.00591716j)
+     points: xi = (2.6858 + 0.00591716j), xi' = (-0.614374 + 0.000309621j)
+     |first row of Lambda J Omega - (F(z_g), F(z_g q_g))| / |F| = 8.6e-29  (|F| = 2.7e+00)  [120 s]
+   Theorem 24 (iii), c < 0: Omega_g(a, x) = conj Omega_{g*}(-abar, -xbar), Lambda_g likewise
+   g = ((1, 0), (-2, 1))    at ((0.3 + 0.0j), (0.3 + 0.3j)): 1.1e-22
+   g = ((3, -2), (-4, 3))   at ((0.2 + 0.0j), (0.6 + 0.2j)): 1.2e-22
+   g = ((13, -5), (-44, 17)) at ((0.1 + 0.1j), (0.385 + 0.06j)): 1.1e-22
+
+(d) multiplicativity of Lambda (not proved in v33): |Lambda_{g1 g2}(P) - Lambda_{g1}(g2 P) Lambda_{g2}(P)|
+   600 random pairs with c1, c2, c12 > 0 (|c| up to 40), random P: max relative 8.4e-31  (worst (((35, -38), (12, -13)), ((17, -11), (14, -9))))
+   with g1 or g2 = T^n (200 cases each): max relative 3.0e-31
+
+run time 961 s
