@@ -39,10 +39,14 @@ part("Part 5. The kernel integral at real x (Lemmas U, J)", "",
      [(23, "§1", r"^## 1\. ", r"^## 2\. "), (27, "§3", r"^## 3\. ", r"^## 4\. ")])
 part("Part 6. Even roots of unity: the exact formula and the volume rule (Theorems 14, 15, 15′)", "Lemmas R1–R3′ are in Part 7 of `docs/psi-star-theorems-v1.md`.",
      [(22, "§4", r"^## 4\. ", r"^## 5\. "), (23, "§2", r"^## 2\. ", r"^## 3\. "), (27, "§1–§2", r"^## 1\. ", r"^## 3\. ")])
-part("Part 7. z = 1 and z = q: the fifth-order mock theta functions (Proposition M, Theorems 16, 17)", "",
-     [(18, "§3.1", r"^### 3\.1 ", r"^### 3\.2 "), (24, "§1–§4", r"^## 1\. ", r"^## 5\. "), (27, "§5", r"^## 5\. ", r"^## 6\. ")])
+part("Part 7. z = 1 and z = q: the fifth-order mock theta functions (Proposition M, Theorems 16, 17)", "v30 §1 proves the series identities (R3), (R4) that v24 uses.",
+     [(18, "§3.1", r"^### 3\.1 ", r"^### 3\.2 "), (24, "§1–§4", r"^## 1\. ", r"^## 5\. "), (27, "§5", r"^## 5\. ", r"^## 6\. "), (30, "§1", r"^## 1\. ", r"^## 2\. ")])
 part("Part 8. Remarks (inference)", "Not used by the theorems above.",
      [(18, "§3.2–§4", r"^### 3\.2 ", r"^## 5\. ")])
+part("Part 9. The matrix of state integrals and Γ₀(2) (Theorems 20–25, Proposition T)",
+     "Uses Theorem Z (Part 1), Theorem C of v12 (Part 1 of `docs/psi-star-theorems-v1.md`) and, for the dual shift, the recursion of v29 §3. The notation paragraph is that of v30. v30 §5 (numerical observations across (−½, 0)) is superseded by v31, v32 and is not included; the numerical tables of v30–v33 are in the addenda. Two names repeat earlier ones: Lemma U here is v31's uniqueness lemma, not Lemma U of Part 5 (|Φ_b| = 1, v23); Lemma B here is v33's monodromy lemma, not Lemma B of the ψ\\* document (v19).",
+     [(30, "notation", r"^Notation as in v18 and v29", r"^(\*\*Later remarks|---)"), (30, "§2–§4", r"^## 2\. ", r"^## 5\. "), (30, "§6", r"^## 6\. ", r"^## 7\. "),
+      (31, "§1–§5", r"^## 1\. ", r"^## 6\. "), (32, "§1", r"^## 1\. ", r"^## 2\. "), (33, "§1–§4", r"^## 1\. ", r"^## 5\. ")])
 out = "\n".join(parts).rstrip() + "\n"
 if "--check" in sys.argv:
     same = os.path.exists(OUT) and open(OUT).read() == out
