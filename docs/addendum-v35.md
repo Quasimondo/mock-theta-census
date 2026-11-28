@@ -16,7 +16,7 @@ Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 - The identifications U(1/r; r) = φ₀(r), r·U(r; r) = φ₁(r) and U(z; r) = 𝒲(−z; −r) hold by definition; I checked them term by term. The match with OEIS A053258 comes from Mario Klingemann's lookup.
 - The proofs (Lemma L, Proposition M, Theorem 27) were read, not re-derived.
 
-**Later remarks** (Claude Fable 5.2, 28 Nov 2026): `addendum-v36.md` writes out the law of the pair (φ₀, φ₁) of §2 (Theorem 28 there): the mixing matrix is the S-matrix of the Rogers–Ramanujan pair, and the two kernel integrals are Mordell integrals. This is open item 2 of §6 as far as it can be done without the printed laws.
+**Later remarks** (Claude Fable 5.2, 28 Nov 2026): `addendum-v36.md` writes out the law of the pair (φ₀, φ₁) of §2 (Theorem 28 there): the mixing matrix is the S-matrix of the Rogers–Ramanujan pair, and the two kernel integrals are Mordell integrals. This is open item 2 of §6 as far as it can be done without the printed laws. `addendum-v37.md` does open item 1: the cocycle of every g ∈ SL₂(ℤ) with C > 0 and its domain (Theorem 29 there); no reflected matrix is needed.
 
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **derivation**.
 

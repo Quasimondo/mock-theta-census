@@ -120,7 +120,7 @@ The volume rule at even X therefore rests on v12 (kernel identity), v16 (Faddeev
 3. **Part 6, uniformity in a.** C(a), C′(a) of Theorems 13 (a) and 7′ are not controlled as a → 0, 1. Measured: the limit K(a) = lim X·(F/Π − 1) exists for every a with 1.15 ≤ |K(a)| ≤ 1.6, but it is reached only once κ ≈ 7 to 32 (stress test v2, T15.1; v27 §1).
 4. **Part 7, Theorem 17.** It is proved by comparison with the known laws, not by evaluating J(1/b) directly. It also uses (R3), (R4); `docs/addendum-v30.md` §1 derives them from relations of Ramanujan's last letter (Watson 1937), which are stated there from memory and confirmed to q³⁰⁰.
 5. **Part 5, Lemma J.** The contour turn uses bounds for |Φ_b| and 1/|Φ_b| in the wedges whose constants grow as x → 0 (pointwise in x, v27 §3); the bound of the lemma itself is uniform.
-6. **Part 9, the cruxes** (stress test v3: all hold; Lemmas U, W, B exactly, Theorem 23 to 10⁻²¹): Lemma U (v31 §3), the domain argument of Theorem 23 (v32 §1, including the branch of √(x′ − 1)/√(x + 1)), Lemma W and the positivity chain behind Theorem 24 (ii) (v33 §2), and Lemma B (v33 §3). The independent check of v31 found that its gluing missed x = 0; v32 closes that gap. Not proved: that Λ_g is multiplicative on Γ₀(2) (v33 §2, last remark); it holds numerically on 1000 pairs to 10⁻³⁰ (stress test v3, W.7).
+6. **Part 9, the cruxes** (stress test v3: all hold; Lemmas U, W, B exactly, Theorem 23 to 10⁻²¹): Lemma U (v31 §3), the domain argument of Theorem 23 (v32 §1, including the branch of √(x′ − 1)/√(x + 1)), Lemma W and the positivity chain behind Theorem 24 (ii) (v33 §2), and Lemma B (v33 §3). The independent check of v31 found that its gluing missed x = 0; v32 closes that gap. That Λ_g is multiplicative on Γ₀(2) (v33 §2, last remark) held numerically on 1000 pairs to 10⁻³⁰ (stress test v3, W.7) and is proved in `docs/addendum-v37.md` (Theorem 30; not yet part of this document, and not stress-tested).
 
 ### 0.7 What is open
 
@@ -130,7 +130,7 @@ The volume rule at even X therefore rests on v12 (kernel identity), v16 (Faddeev
 - **Uniform constants** in a (§0.6, items 2 and 3).
 - **A direct proof of Theorem 17,** which would be a new proof of the fifth-order transformation laws.
 - **Structure:** whether 𝒲(T; p) is an Appell–Lerch sum in T; z = qᵐ for other m.
-- **Part 9 (v33 §6).** The full group SL₂(ℤ): the formula of Theorem Z for 𝔉(z, y; q) with general y and the action of S and T on one frame are in `docs/addendum-v34.md` to `docs/addendum-v36.md` (Theorem Y, Y′, Theorems 26, 27, 28; not yet part of this document); the cocycle of general elements in that setting is open. A proof that Λ_g is multiplicative. Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1. The expansions of Ω_g at other rational points.
+- **Part 9 (v33 §6).** The full group SL₂(ℤ): the formula of Theorem Z for 𝔉(z, y; q) with general y and the action of S and T on one frame are in `docs/addendum-v34.md` to `docs/addendum-v37.md` (Theorem Y, Y′, Theorems 26 to 29; not yet part of this document). Theorem 29 gives the cocycle of every element with positive lower left entry and its domain; its cocycle property for general y is open. A proof that Λ_g is multiplicative. Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1. The expansions of Ω_g at other rational points.
 
 ### 0.8 Relation to the literature
 

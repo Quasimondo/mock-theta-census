@@ -1,0 +1,48 @@
+C <= 120: 52635 matrices, 543327 applications of S, longest word 120 applications; failures: 0
+(a) Theorem 29 (i), 20 digits
+   g = (1, 0, 2, 1), word [1, 2, 1], x = (0.3 + 0.6j), a = (0.3 + 0.05j), y = -q: moduli (1.3 + 0.6j), (1.37 + 0.293j); strips [0, 0]; end point kappa = t x' + s with (t, s) mod 1 = ('0.5', '0.0');  3.89e-20   (max|Omega| 1.23, 26 s)
+   g = (2, 1, 3, 2), word [1, 3, 1], x = (0.3 + 0.6j), a = (0.3 + 0.05j), y = -q: moduli (1.3 + 0.6j), (2.37 + 0.293j); strips [0, 0]; end point kappa = t x' + s with (t, s) mod 1 = ('0.0', '0.5');  2.69e-18   (max|Omega| 1.86, 48 s)
+   g = (1, 0, 3, 1), word [1, 2, 2, 1], x = (0.3 + 0.6j), a = 0.4, generic: moduli (1.3 + 0.6j), (1.37 + 0.293j), (1.3 + 0.15j); strips [0, 0, 0]; end point kappa = t x' + s with (t, s) mod 1 = ('0.2167', '0.15');  1.03e-17   (max|Omega| 9.31, 60 s)
+   g = (0, -1, 1, 0), word [0, 0], x = (-0.2 + 0.7j), a = 0.3, y = -q^(1/2): moduli (-0.2 + 0.7j); strips [0]; end point kappa = t x' + s with (t, s) mod 1 = ('6.413e-22', '1.0');  7.59e-19   (max|Omega| 219.0, 6 s)
+   g = (1, -1, 1, 0), word [0, 1], x = (-0.2 + 0.7j), a = (0.2 - 0.1j), y = -q: moduli (-0.2 + 0.7j); strips [0]; end point kappa = t x' + s with (t, s) mod 1 = ('0.0', '0.0');  2.14e-18   (max|Omega| 558.0, 6 s)
+   g = (3, 1, 5, 2), word [1, 2, 3, 1], x = (0.45 + 0.9j), a = 0.35, y = -q: moduli (1.45 + 0.9j), (1.5 + 0.309j), (2.36 + 0.131j); strips [0, 0, 0]; end point kappa = t x' + s with (t, s) mod 1 = ('1.0', '0.0');  1.58e-16   (max|Omega| 7.21, 113 s)
+   g = (2, -1, 5, -2), word [0, 3, 2, 1], x = (0.45 + 0.9j), a = 0.35, y = -q^(1/2): moduli (0.45 + 0.9j), (2.56 + 0.889j), (1.65 + 0.121j); strips [0, 0, 0]; end point kappa = t x' + s with (t, s) mod 1 = ('0.0', '0.0');  4.81e-19   (max|Omega| 1.92, 71 s)
+   g = (3, 2, 4, 3), word [1, 4, 1], x = (0.3 + 0.6j), a = (0.25 + 0.05j), generic: moduli (1.3 + 0.6j), (3.37 + 0.293j); strips [0, 0]; end point kappa = t x' + s with (t, s) mod 1 = ('0.35', '0.3417');  1.09e-15   (max|Omega| 1.24, 86 s)
+   g = (1, 1, 2, 3), word [2, 2, 1], x = (0.45 + 0.9j), a = 0.3, y = q^(1/2): moduli (2.45 + 0.9j), (1.64 + 0.132j); strips [0, 0]; end point kappa = t x' + s with (t, s) mod 1 = ('0.0', '0.0');  2.21e-18   (max|Omega| 2.55, 62 s)
+(b) Theorem 29 (ii): Omega in double precision on circles around real points; all numbers relative to max|Omega| on the circle
+   g = (1, 0, 2, 1), y = -q, a = 0.3: circle |x - (-0.15)| = 0.12 (the domain is x > -0.5), 48 points, max|Omega| = 281: double precision against 20 digits at x = -0.15+0.36j: 1.6e-12;  |mean - value at the centre| 5.4e-12;  negative Fourier modes 4.0e-12, 4.5e-12, 6.9e-12
+   g = (2, 1, 3, 2), y = -q, a = 0.3: circle |x - (-0.3)| = 0.1 (the domain is x > -0.6667), 32 points, max|Omega| = 53: double precision against 20 digits at x = -0.3+0.3j: 7.8e-12;  |mean - value at the centre| 3.7e-12;  negative Fourier modes 1.3e-11, 3.8e-11, 1.0e-10
+   g = (2, -1, 5, -2), y = -q^(1/2), a = 0.35: circle |x - (0.8)| = 0.1 (the domain is x > 0.4), 32 points, max|Omega| = 19.1: double precision against 20 digits at x = 0.8+0.3j: 2.4e-11;  |mean - value at the centre| 8.7e-12;  negative Fourier modes 8.4e-12, 2.0e-11, 6.6e-11
+   g = (1, 0, 3, 1), kappa = 0.2 + 0.1i, a = 0.4: circle |x - (0.2)| = 0.05 (the domain is x > -0.3333), 32 points, max|Omega| = 140: double precision against 20 digits at x = 0.2+0.15j: 1.6e-08;  |mean - value at the centre| 1.6e-08;  negative Fourier modes 1.0e-08, 1.1e-08, 6.2e-09
+    g = (1, 0, 2, 1), y = -q, a = 0.3: at x = -1/4 the modulus of P_2 is 2/3 and nu(P_2) has a pole; |det Omega| at x = -1/4 + eps:
+    eps = 0.04: 1.636e+00;  eps = 0.02: 4.595e-01;  eps = 0.01: 1.209e-01;  eps = 0.005: 3.092e-02
+(c) y = -q, g = (1 0; 2 1): max|Omega_gamma^-1 Omega - M|, Omega_gamma = J(P)^-1 diag(1, 1/lambda, -1/lambda) J(P') from the frames (v30, Theorem 21)
+   x = (0.3 + 0.6j), a = (0.3 + 0.05j): end point (z, y) = (z' q', -1/q') to 1.6e-20;  first-row law of M 1.33e-21;  max|Omega_gamma^-1 Omega - M| = 5.37e-20   (max|M| 1.92)
+   x = (-0.2 + 0.5j), a = 0.4: end point (z, y) = (z' q', -1/q') to 9.9e-20;  first-row law of M 5.52e-21;  max|Omega_gamma^-1 Omega - M| = 3.67e-19   (max|M| 1.97)
+(1) max|C^c(a' - 1, x') C(a, x) - 1| at P' = Sigma_m P
+   200 random points, m = 1 .. 5: 7.1e-15 relative to max|C^c| max|C| (which is up to 5.5e+10)
+(2) Lemma C (relative to the largest entry)
+   g = (1, 0, 2, 1), a = (0.3+0.05j), x = (0.3+0.25j): (C1) 6.3e-14, (C2) 2.1e-14   (max|Omega| 1.15)
+   g = (1, 0, 2, 1), a = (0.2-0.1j), x = (0.5-0.2j): (C1) 1.9e-12, (C2) 2.3e-12   (max|Omega| 6.63)
+   g = (3, 2, 4, 3), a = (0.3+0.05j), x = (0.3+0.25j): (C1) 5.9e-14, (C2) 3.3e-14   (max|Omega| 1.53)
+   g = (3, 2, 4, 3), a = (0.2-0.1j), x = (0.5-0.2j): (C1) 1.9e-12, (C2) 1.7e-12   (max|Omega| 8.85)
+   g = (5, 2, 12, 5), a = (0.3+0.05j), x = (0.3+0.25j): (C1) 1.8e-14, (C2) 3.8e-14   (max|Omega| 1.87)
+   g = (5, 2, 12, 5), a = (0.2-0.1j), x = (0.5-0.2j): (C1) 1.2e-11, (C2) 1.0e-11   (max|Omega| 18.5)
+   g = (1, 0, 4, 1), a = (0.3+0.05j), x = (0.3+0.25j): (C1) 1.5e-14, (C2) 1.9e-14   (max|Omega| 1)
+   g = (1, 0, 4, 1), a = (0.2-0.1j), x = (0.5-0.2j): (C1) 2.3e-12, (C2) 4.5e-12   (max|Omega| 8.51)
+(3) the cocycle property (relative); pairs for which the word of g1 g2 is not the concatenation of the words of g1 and g2
+    (below the real axis the v33 code works only when no modulus of the word comes close to the axis; two pairs are tested there)
+   g1 = (1, -2, 2, -3), g2 = (7, 5, 4, 3), g1 g2 = (-1, -1, 2, 1): levels of the words 1, 1, 1
+      a = (0.3+0.05j), x = (0.3+0.25j): 1.5e-14   (max|Omega| 1.15)
+      a = 0.3, x = (0.4+0j): 3.3e-14   (max|Omega| 1.29)
+      a = 0.3, x = (0.4-0.15j): 2.8e-12   (max|Omega| 2.88)
+   g1 = (1, -2, 2, -3), g2 = (7, -2, 4, -1), g1 g2 = (-1, 0, 2, -1): levels of the words 1, 1, 1
+      a = (0.3+0.05j), x = (0.8+0.2j): 3.1e-14   (max|Omega| 2.01)
+      a = 0.3, x = (0.9+0j): 2.2e-14   (max|Omega| 1)
+      a = 0.3, x = (0.9-0.15j): 3.1e-12   (max|Omega| 2.28)
+   g1 = (1, -2, 2, -3), g2 = (7, 12, 4, 7), g1 g2 = (-1, -2, 2, 3): levels of the words 1, 1, 1
+      a = (0.3+0.05j), x = (0.3+0.25j): 1.7e-14   (max|Omega| 1.33)
+      a = 0.3, x = (0.4+0j): 2.8e-14   (max|Omega| 1.9)
+   g1 = (-1, 1, 2, -3), g2 = (11, 9, 6, 5), g1 g2 = (-5, -4, 4, 3): levels of the words 1, 1, 1
+      a = (0.3+0.05j), x = (0.3+0.25j): 3.7e-14   (max|Omega| 1.53)
+      a = 0.3, x = (0.4+0j): 3.8e-14   (max|Omega| 2.5)
