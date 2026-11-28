@@ -2,6 +2,8 @@
 
 Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of v33, the formula of the type of Theorem Z for 𝔉(z, y; q) = Σ zⁿ q^{n(n+1)/2} (y;q)ₙ with a free second argument y. Scripts and output are in `psi_star/v34/`.
 
+**Later remarks** (Claude Fable 5.2, 28 Nov 2026): `addendum-v35.md` removes the condition (Adm) of §1. It came from integrating over lines through 0 only; with parallel lines the formula holds for every κ outside one sector, and the matrix of state integrals is meromorphic in all (a, κ) (Theorem Y′, Proposition M there). So the statements below that y = −q^{1/2} and the reflected dual point of y = −q lie on the boundary of the admissible set concern lines through 0 only. Proposition I of §4 is proved there (Theorem 27), and open items 2 and 3 of §6 are done.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **derivation** (a computation whose steps are not all justified).
 
 Notation of v12, v30: Im x > 0, b = √x, β = arg b, q = e^{2πix}, p = e^{−πi/x}; I(u) is the kernel-free state integral, H(·; r) the rank-one Nahm sum. F(z) = 𝔉(z, −q; q) and 𝒲(T) = 𝔉(−T, p; p²) are the two series of v18.

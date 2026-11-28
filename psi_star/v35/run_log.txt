@@ -1,0 +1,41 @@
+E(a, c0, x) - E(-A', -C', -X') = 2*c0
+minus 2 c0: 0
+(a) Theorem Y': |sum_{n >= k} z^n q^(n(n+1)/2) (y;q)_n - nu [J_k - ...]|   (20 digits; the line is  i e^(-i delta) h0 + e^(-i delta) R)
+   x = (0.3 + 0.2j), a = 0.25, kappa = 0.0 y = -q^(1/2), k = 0: in the sector: no;  delta = 0.4, h0 = -0.231, distance to the poles 0.23;  sum = (0.6554766622 - 0.2258119604j),  difference 1.71e-21   (5 s)
+   x = (0.7 + 0.5j), a = (0.3 + 0.1j), kappa = 0.0 y = -q^(1/2), k = 0: in the sector: no;  delta = 0.4, h0 = -0.352, distance to the poles 0.35;  sum = (1.020234641 + 0.003856648003j),  difference 1.83e-21   (3 s)
+   x = (-0.3 + 0.7j), a = 0.4, kappa = 0.0 y = -q^(1/2), Re x < 0, k = 0: in the sector: no;  delta = 0.3, h0 = -0.122, distance to the poles 0.12;  sum = (1.011248905 + 0.006806432374j),  difference 3.18e-22   (3 s)
+   x = (0.3 + 0.2j), a = 0.25, kappa = (0.6 + 0.4j) y = -q^(5/2), k = 0: in the sector: no;  delta = 0.4, h0 = 0.692, distance to the poles 0.23;  sum = (0.7066751162 - 0.06194323773j),  difference 1.46e-18   (6 s)
+   x = (0.3 + 0.2j), a = 0.25, kappa = (-0.075 - 0.05j) y = -q^(1/4), k = 0: in the sector: no;  delta = 0.4, h0 = -0.346, distance to the poles 0.23;  sum = (0.5492460825 - 0.2267651592j),  difference 1.81e-21   (5 s)
+   x = (0.7 + 0.5j), a = 0.3, kappa = 0.5 y = q^(1/2), k = 0: in the sector: no;  delta = 0.4, h0 = 0.185, distance to the poles 0.35;  sum = (1.0484534 - 0.007348752013j),  difference 2.62e-21   (4 s)
+   x = (0.3 + 0.2j), a = 0.25, kappa = (0.15 + 0.1j) y = -q, k = 1: in the sector: no;  delta = 0.4, h0 = 0.462, distance to the poles 0.23;  sum = (-0.2424538896 - 0.1459120444j),  difference 1.48e-21   (6 s)
+   x = (0.3 + 0.2j), a = 0.25, kappa = (0.15 + 0.1j) y = -q, k = 3: in the sector: no;  delta = 0.4, h0 = 1.38, distance to the poles 0.23;  sum = (-0.000410702853 - 0.0002464491909j),  difference 1.26e-19   (6 s)
+   x = (0.3 + 0.2j), a = 0.25, kappa = (0.15 + 0.1j) y = -q, k = -1: in the sector: no;  delta = 0.4, h0 = -0.462, distance to the poles 0.23;  sum = (0.7575461104 - 0.6459120444j),  difference 1.89e-21   (5 s)
+   x = (0.5 + 0.4j), a = 0.6, kappa = (-1.2 + 0.3j) , k = 0: in the sector: yes;  no admissible line (as predicted)
+   x = (0.5 + 0.4j), a = 0.6, kappa = (-1.2 + 0.3j) , k = 1: in the sector: no;  delta = 0.15, h0 = -0.832, distance to the poles 0.14;  sum = (0.06742580928 + 0.04991725637j),  difference 4.48e-12   (10 s)
+   x = (0.5 + 0.4j), a = 0.6, kappa = (-1.2 + 0.3j) , k = 2: in the sector: no;  delta = 0.4, h0 = -0.628, distance to the poles 0.29;  sum = (-0.0001641710206 - 0.0005267876547j),  difference 1.69e-19   (4 s)
+   x = (0.5 + 0.4j), a = 0.6, kappa = (-1.2 + 0.3j) , k = 3: in the sector: no;  delta = 0.4, h0 = -0.0393, distance to the poles 0.3;  sum = (9.389107578e-8 - 2.777681683e-7j),  difference 2.82e-17   (4 s)
+(b) Theorem 26 (S): max|K J(S.Q) W(Q) - Delta_y(Q) J(Q)|;  lattice shift: max|J(Q+) - Lambda_lat J(Q) A_lat|;  scalar: |delta_y(Q) conj delta_y(Q')/(2 k(Q) conj k(Q')) - 1/(1 - q/y)|;
+    Theorem 27: max|conj W(Q') W(Q) A_lat(Q) - 1|,  Q' = rho S~ Q
+   x = (0.3 + 0.2j), a = 0.25, kappa = 0.0 y = -q^(1/2): 1.64e-20;  1.2e-20;  2.71e-21;  1.27e-20  (max entries of W, conj W(Q'): 1.0, 551.0;  kappa(Q') = (1.0 + 0.0j))   (20 s)
+   x = (0.3 + 0.2j), a = 0.25, kappa = (0.15 + 0.1j) y = -q: 1.32e-20;  5.36e-21;  1.82e-21;  1.63e-20  (max entries of W, conj W(Q'): 1.0, 479.0;  kappa(Q') = (0.5 + 0.0j))   (22 s)
+   x = (0.8 + 0.6j), a = (0.4 + 0.1j), kappa = (0.4 + 0.3j) y = -q: 3.69e-19;  1.06e-19;  1.34e-21;  2.56e-19  (max entries of W, conj W(Q'): 19.8, 3.09;  kappa(Q') = (0.5 + 0.0j))   (14 s)
+   x = (-0.3 + 0.7j), a = 0.4, kappa = (-0.15 + 0.35j) y = -q, Re x < 0: 2.44e-19;  6.67e-20;  1.39e-21;  2.9e-19  (max entries of W, conj W(Q'): 16.1, 26.7;  kappa(Q') = (0.5 + 0.0j))   (14 s)
+   x = (0.5 + 0.4j), a = (0.6 - 0.1j), kappa = (0.2 + 0.3j) : 8.47e-20;  3.12e-20;  1.13e-21;  9.8e-20  (max entries of W, conj W(Q'): 3.86, 6.0;  kappa(Q') = (0.4634 + 0.1707j))   (15 s)
+   x = (0.8 + 0.6j), a = 0.3, kappa = 0.5 y = q^(1/2): 4.36e-20;  3.79e-20;  2.54e-21;  1.17e-19  (max entries of W, conj W(Q'): 5.14, 2.16;  kappa(Q') = (0.6 - 0.3j))   (14 s)
+(c) kappa = 0 (y = -q^(1/2)), a = 0.3: the first row of S_y in double precision
+   x = (0.5+0.15j): against the 20-digit quadrature: 1.4e-14
+   x = (0.35+0.05j): against the 20-digit quadrature: 5.7e-15
+   circle |x - 0.5| = 0.15, 32 points: |mean - value at the centre| = 3.5e-15;  negative Fourier modes: 7.8e-16, 5.8e-16, 4.9e-16;  modes 0, 1, 2: 0.36, 0.17, 0.05
+   circle |x - 1.0| = 0.25, 32 points: |mean - value at the centre| = 3.0e-15;  negative Fourier modes: 1.0e-15, 6.4e-16, 2.3e-16;  modes 0, 1, 2: 0.29, 0.25, 0.12
+z = 1/r:  sum r^(n^2) (-r;r^2)_n
+    1, 1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 2, 2, 1, 2, 2, 1, 2, 2, 2, 2, 2, 2, 3, 2, 2, 3
+z = -1/r: sum (-1)^n r^(n^2) (-r;r^2)_n
+    1, -1, -1, 0, 1, 1, 0, 1, 1, -1, -1, 0, -1, -1, -1, -1, 1, 0, -1, 1, 1, 1, 1, 1, 2, 0, 0, 1, 0, 0, -1, 0, 0, -2, -2, -2, 0, -1, -2, 0, -1
+z = 1:    sum r^(n^2+n) (-r;r^2)_n
+    1, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 0, 2, 2, 0, 1, 1, 1, 1, 1, 2, 1, 2, 2, 1, 2, 1, 2, 2, 1, 2, 2, 2
+z = -1:   sum (-1)^n r^(n^2+n) (-r;r^2)_n
+    1, 0, -1, -1, 0, 0, 1, 1, 0, 1, 1, 0, -1, -1, 0, -1, -1, -1, -1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 1, 0, 0, 1, 0, -1, 0, 0, -1, -2, -2, -2
+z = r:    sum r^(n^2+2n) (-r;r^2)_n
+    1, 0, 0, 1, 1, 0, 0, 0, 1, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 2, 1, 0, 1, 1, 1, 1, 1, 2, 1, 1, 2, 2, 1, 1, 2, 2
+z = -r:   sum (-1)^n r^(n^2+2n) (-r;r^2)_n
+    1, 0, 0, -1, -1, 0, 0, 0, 1, 1, 0, 1, 1, 0, 0, -1, -1, 0, -1, -1, -1, -1, 0, -1, 0, 1, 0, 1, 1, 1, 1, 1, 2, 1, 1, 0, 0, 1, -1, 0, 0
