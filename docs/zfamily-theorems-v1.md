@@ -130,7 +130,7 @@ The volume rule at even X therefore rests on v12 (kernel identity), v16 (Faddeev
 - **Uniform constants** in a (§0.6, items 2 and 3).
 - **A direct proof of Theorem 17,** which would be a new proof of the fifth-order transformation laws.
 - **Structure:** whether 𝒲(T; p) is an Appell–Lerch sum in T; z = qᵐ for other m.
-- **Part 9 (v33 §6).** The full group SL₂(ℤ), which needs the formula of Theorem Z for 𝔉(z, y; q) with general y. A proof that Λ_g is multiplicative. Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1. The expansions of Ω_g at other rational points.
+- **Part 9 (v33 §6).** The full group SL₂(ℤ): the formula of Theorem Z for 𝔉(z, y; q) with general y and the action of S and T on one frame are in `docs/addendum-v34.md` (Theorem Y, Theorem 26; not yet part of this document); the cocycle of general elements in that setting is open. A proof that Λ_g is multiplicative. Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1. The expansions of Ω_g at other rational points.
 
 ### 0.8 Relation to the literature
 

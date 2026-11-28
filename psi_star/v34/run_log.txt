@@ -1,0 +1,27 @@
+(a) Theorem Y: |FF(z,y;q) - right side|   (25 digits)
+   x = (0.3 + 0.2j), a = 0.25, c0 = 0.0 y = -q (v18): FF = (0.757546110425 - 0.145912044411j),  difference 1.45e-26
+   x = (0.3 + 0.2j), a = 0.25, c0 = (0.05 + 0.02j) : FF = (0.76929390087 - 0.12163323393j),  difference 1.29e-26
+   x = (0.45 + 0.3j), a = (0.3 + 0.1j), c0 = (-0.08 + 0.03j) : FF = (1.00832215492 - 0.0742423462973j),  difference 5.37e-26
+   x = (0.6 + 0.4j), a = 0.8, c0 = 0.15 : FF = (0.937919550792 + 0.0532641537812j),  difference 4.53e-26
+   x = (-0.3 + 0.7j), a = 0.4, c0 = (0.1 - 0.1j) Re x < 0: FF = (1.0101810596 + 0.00706142841215j),  difference 4.32e-26
+   x = (1.2 + 0.5j), a = 0.3, c0 = (-0.1 - 0.25j) y = q^(1/2): FF = (0.949537358913 - 0.00518762489329j),  difference 1.4e-26
+(b) Theorem 26: max|K J(S.P) R S_y(P) - Delta_y(P) J(P)|;  the dual point: Z = -T, Y = wt p
+   x = (0.3 + 0.2j), a = 0.25, c0 = 0.0: 3.42e-25 (max entry 2.64);  |Z + T| = 0.0, |Y - wt p| = 2.26e-28
+   x = (0.3 + 0.2j), a = 0.25, c0 = (0.05 + 0.02j): 2.58e-25 (max entry 2.57);  |Z + T| = 0.0, |Y - wt p| = 8.96e-28
+   x = (0.45 + 0.3j), a = (0.3 + 0.1j), c0 = (-0.08 + 0.03j): 4.88e-24 (max entry 10.6);  |Z + T| = 4.44e-27, |Y - wt p| = 5.46e-27
+   x = (0.6 + 0.4j), a = 0.8, c0 = 0.15: 6.48e-25 (max entry 2.15);  |Z + T| = 2.58e-25, |Y - wt p| = 1.29e-26
+(c) T-law: max|J(a, c0; x+1) - C_T J(a, c0; x)|;  lattice shift: |first row of J(Q+) - first row of J(Q) A_lat|;  S.S: (z, y) -> (1/z, q/y);  (S o T)^3: (z, y) -> (1/z, 1/y)
+   x = (0.3 + 0.2j), a = 0.25, c0 = (0.05 + 0.02j): 3.73e-25;  8.89e-27;  |z(S.S.P) - 1/z| = 6.35e-26, |y(S.S.P) - q/y| = 2.58e-26;  (S o T)^3: |x' - x| = 1.29e-26, |z' - 1/z| = 6.35e-26, |y' - 1/y| = 2.03e-25
+   x = (-0.2 + 0.6j), a = (0.3 + 0.1j), c0 = 0.4: 4.26e-25;  2.89e-26;  |z(S.S.P) - 1/z| = 7.75e-26, |y(S.S.P) - q/y| = 5.48e-26;  (S o T)^3: |x' - x| = 0.0, |z' - 1/z| = 1.1e-25, |y' - 1/y| = 3.29e-25
+(d) Proposition I: max|conj W(rho S~ Q) W(Q) A_lat(Q) - 1|,  W = R S_y,  S~ Q = ((a-1/2)/x + 1/2, (c0+1/2)/x - 1/2, -1/x),  rho(a, c0, x) = (-conj a, -conj c0, -conj x)
+   x = (0.5 + 1.9j), a = 0.3, kappa = 0.9 x + (-0.5): 4.67e-17   (max entries of W, W^c: 8.41e+4, 1.0;  margins 0.386, 0.0284)
+   x = (1.6 + 1.2j), a = (0.2 + 0.1j), kappa = 0.88 x + (-0.5): 3.44e-20   (max entries of W, W^c: 1.68e+3, 1.12;  margins 0.679, 0.068)
+   x = (-0.4 + 2.0j), a = 0.7, kappa = 0.95 x + (-0.5): 8.13e-14   (max entries of W, W^c: 3.67e+5, 1.0;  margins 0.105, 0.0251)
+(e) c0 = 0.04 + 0.02i, a = 0.3: the first row (Jc(a), Jc(a+x)) of S_y in double precision
+   x = (0.5+0.15j): against the 20-digit quadrature: 1.8e-14
+   x = (0.35+0.05j): against the 20-digit quadrature: 3.8e-15
+   circle |x - 0.5| = 0.15, 32 points: |mean - value at the centre| = 3.7e-15;  negative Fourier modes: 7.5e-16, 7.2e-16, 5.0e-16;  modes 0, 1, 2: 0.35, 0.26, 0.11
+   circle |x - 1.0| = 0.25, 32 points: |mean - value at the centre| = 5.3e-15;  negative Fourier modes: 1.5e-15, 5.7e-16, 4.0e-16;  modes 0, 1, 2: 0.29, 0.43, 0.32
+    y = -q^theta with theta = 1.3 fixed (c0 = 0.3 x), a = 0.3:
+   circle |x - 0.5| = 0.3, 48 points: |mean - value at the centre| = 1.0e-14;  negative Fourier modes: 1.9e-14, 3.2e-14, 5.7e-14
+   circle |x - 0.25| = 0.15, 48 points: |mean - value at the centre| = 9.9e-15;  negative Fourier modes: 1.5e-14, 2.5e-14, 4.5e-14
