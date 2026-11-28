@@ -187,7 +187,7 @@ cd ../v27 && python3 w1_round2.py                # after the second stress test 
 cd ../v28 && python3 x1_kind.py                  # f* as a one-sided Nahm sum; growth along rays (not mock modular)
 python3 check_v28.py                             # independent check: Proposition N exactly, Theorem 19 on rays
 cd ../v29 && python3 y1_casoratian.py a b        # the Casoratian of F with the bilateral sum; Rogers' false theta identity
-python3 y2_reduction.py                          # f₁ψ₀ − f₀ψ₁ through Watson's theta products, exact to q³⁰⁰
+python3 y2_reduction.py                          # f₁ψ₀ − f₀ψ₁ through Watson's theta functions f_j + 2ψ_j, exact to q³⁰⁰
 python3 check_v29.py                             # independent check: Casoratians, the two identities, the dual Casoratian K
 cd ../v30 && python3 r1_letter.py                # (R3), (R4) of v24 from the relations of Ramanujan's last letter, exact to q³⁰⁰
 python3 m1_matrix.py                             # Theorem 20: state integrals = dual frame⁻¹ · Jacobi factor · q-frame

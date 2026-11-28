@@ -107,7 +107,7 @@ Proof. Theorem Z of v18 (for every a ∈ ℂ) at a = 0 and at a = x. In both cas
 Remarks.
 
 - **The mixing matrix.** The coefficients form (2/√5)·[[s₁, s₂], [s₂, −s₁]], the pattern of the matrix in Zwegers' Proposition 4.10 for (f₀, f₁) against (F₀ − 1, F₁) at the nome q^{1/2} of −1/τ, which is our p (quoted; I compared the pattern, not the normalisation). It appears here as the values of two state integrals.
-- **Which integral.** Adding the laws: q^{11/60}·(f₁ + 2ψ₁) and q^{−1/60}·(f₀ + 2ψ₀) contain no integral. They are modular (the known theta-product formulas for f_j + 2ψ_j). In the formula of the family this is J(u) + J(u + 1/b) = I(u): the two choices a and a + 1 of the strip differ by a state integral, which at z = 1 is a pure power. For z ≠ 1 the corresponding difference I((a − 1)/b) is the exponentially large state integral of v22.
+- **Which integral.** Adding the laws: q^{11/60}·(f₁ + 2ψ₁) and q^{−1/60}·(f₀ + 2ψ₀) contain no integral. They are modular (the known formulas for f_j + 2ψ_j, each a sum of two theta products). In the formula of the family this is J(u) + J(u + 1/b) = I(u): the two choices a and a + 1 of the strip differ by a state integral, which at z = 1 is a pure power. For z ≠ 1 the corresponding difference I((a − 1)/b) is the exponentially large state integral of v22.
 
 ---
 

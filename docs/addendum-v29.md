@@ -67,7 +67,7 @@ The second is an identity between Ramanujan's four fifth-order functions f₀, f
 
 **Is the second identity known? (later remark, 28 Nov; a targeted search, not a full literature review)**
 
-- **The left side is a known kind of object (derivation; verified to q³⁰⁰, `y2_reduction.py`).** With Watson's bilateral sums B₀ = f₀ + 2ψ₀ and B₁ = f₁ + 2ψ₁, which are theta products (Watson 1937, §7; in product form Mc Laughlin, arXiv:1906.11997, (4.1), (4.2)),
+- **The left side is a known kind of object (derivation; verified to q³⁰⁰, `y2_reduction.py`).** With Watson's bilateral sums B₀ = f₀ + 2ψ₀ and B₁ = f₁ + 2ψ₁, which are theta functions, each a sum of two theta products (Watson 1937, §7; Mc Laughlin, arXiv:1906.11997, (4.1), (4.2)): B₀ = 4q·(q⁴, q¹⁶, q²⁰; q²⁰)∞/(q²; q⁴)∞ + (q², q³, q⁵; q⁵)∞/(−q; q)∞ and B₁ = 4·(q⁸, q¹², q²⁰; q²⁰)∞/(q²; q⁴)∞ − (q, q⁴, q⁵; q⁵)∞/(−q; q)∞. (Corrected after stress test v3, F5: this remark first called the B_j "theta products". They are not single products: B₀ vanishes at q = −0.2869. In the notation of v30 §1, B₀ = 2θ₄(−q)G(−q) − θ₄(q)G(q) and B₁ = 2θ₄(−q)H(−q) + θ₄(q)H(q), exact to q³⁹⁹ there.) Then
 
     f₁ψ₀ − f₀ψ₁ = ½·(f₁B₀ − f₀B₁) = B₁ψ₀ − B₀ψ₁.
 
@@ -143,7 +143,7 @@ Nothing else in v28 depends on this. The table in v28 §3 should read, in its la
 | D by its two definitions; D(z) + zq²·D(zq) = −B(zq); the Laurent series (ii); the sum over shifts (iii): five pairs (z, q), relative | ≤ 2·10⁻⁴⁰ |
 | the two identities of the Corollary at q = 0.3 + 0.2i, −0.4 + 0.3i, 0.6 | ≤ 2·10⁻⁴⁰ |
 | σ₋ = Σ q^{n(3n+1)/2}(1 − q^{2n+1}) | exact to q³⁰⁰ |
-| later remark: B_j = f_j + 2ψ_j = theta products; f₁ψ₀ − f₀ψ₁ = ½(f₁B₀ − f₀B₁) = −2q·Σ (−1)ⁿq^{n(n+3)/2}sₙ (`y2_reduction.py`) | exact to q³⁰⁰ |
+| later remark: B_j = f_j + 2ψ_j = sums of two theta products; f₁ψ₀ − f₀ψ₁ = ½(f₁B₀ − f₀B₁) = −2q·Σ (−1)ⁿq^{n(n+3)/2}sₙ (`y2_reduction.py`) | exact to q³⁰⁰ |
 | Proposition C3 (i), (iv), (v) and K₀ at z = 1: three x, four a | ≤ 3·10⁻²⁸ |
 | Proposition C3 (ii), (iii), relative (cancellation at the smallest \|p\|) | 2·10⁻²¹, 5·10⁻²⁶ |
 | §4: B(z)y(zq) + B(zq)y(z), relative | 1.4, 0.43, 1.1, 1.4 (z = 1), 9·10⁻⁴¹ (z = −1) |
@@ -154,12 +154,12 @@ Nothing else in v28 depends on this. The table in v28 §3 should read, in its la
 
 1. Whether D(z) (or K) is expressible by classical Appell–Lerch sums for z other than ±1, and whether 𝒲(T) is, as a function of T.
 2. The matrix 𝕁 and its cocycle (question 4 of `docs/related-ggmw.md`): with §2 and §3 both sides of the matrix are now explicit.
-3. The identity f₁ψ₀ − f₀ψ₁ = −2q·Σ (−1)ⁿq^{n(n+3)/2}sₙ: not found in a targeted search (remark after the Corollary in §1); the left side is ½(f₁B₀ − f₀B₁) with Watson's theta products B_j, a mixed mock modular form of weight 1. The coefficients are not in the OEIS. Open: a full check of Watson 1937 (Andrews–Garvan 1989 and Chen–Wang 2019 checked: no such identity), and a modular reading of the sum on the right.
+3. The identity f₁ψ₀ − f₀ψ₁ = −2q·Σ (−1)ⁿq^{n(n+3)/2}sₙ: not found in a targeted search (remark after the Corollary in §1); the left side is ½(f₁B₀ − f₀B₁) with Watson's theta functions B_j (sums of two theta products), a mixed mock modular form of weight 1. The coefficients are not in the OEIS. Open: a full check of Watson 1937 (Andrews–Garvan 1989 and Chen–Wang 2019 checked: no such identity), and a modular reading of the sum on the right.
 
 ---
 
 ## 7. Scripts (`psi_star/v29/`)
 
 - `y1_casoratian.py [a b c] [N]`: the checks of §5 (3 minutes).
-- `y2_reduction.py [N]`: the reduction of the second identity to Watson's theta products, exact series (under a second).
+- `y2_reduction.py [N]`: the reduction of the second identity to Watson's theta functions B_j, exact series (under a second).
 - `common.py`, `a1_formula.py`, `c2_z1.py` (from v18), `run_log.txt`, `README.md`.

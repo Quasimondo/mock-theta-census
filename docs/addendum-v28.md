@@ -99,7 +99,7 @@ Let L·y(z) = y(z) − zq·y(zq) − zq²·y(zq²).
 
 | z | homogeneous solutions (bilateral sum) | inhomogeneous solutions (one-sided sums) |
 |---|---|---|
-| 1 | Rogers–Ramanujan functions times theta functions: modular (ψ₁ + ½f₁ is a theta product) | ψ₁, f₁: Ramanujan's fifth-order mock theta functions |
+| 1 | Rogers–Ramanujan functions times theta functions: modular (ψ₁ + ½f₁ is a sum of two theta products) | ψ₁, f₁: Ramanujan's fifth-order mock theta functions |
 | −1 | θ₄·R₁: a Nahm sum with the non-torsion solution e^{±iπ/3}, volume Cl₂ | ψ₁\*, f₁\* |
 | general, \|z\| = 1 | theta times Nahm sum, volume Vol(z) | F(z), F̌(1/z) |
 

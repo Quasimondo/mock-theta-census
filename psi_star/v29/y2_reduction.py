@@ -78,8 +78,8 @@ d24 = inv(poch([2], 4))                          # 1/(q^2;q^4)_inf
 B0 = add(shift([4*x for x in mul(poch([4, 16, 0], 20), d24)], 1), mul(poch([2, 3, 0], 5), inv(mq)))
 B1 = add([4*x for x in mul(poch([8, 12, 0], 20), d24)], mul(poch([1, 4, 0], 5), inv(mq)), -1)
 print("order N =", N)
-print("(W0) f0 + 2 psi0 = theta products :", add(f0, [2*x for x in p0]) == B0)
-print("(W1) f1 + 2 psi1 = theta products :", add(f1, [2*x for x in p1]) == B1)
+print("(W0) f0 + 2 psi0 = sum of two theta products :", add(f0, [2*x for x in p0]) == B0)
+print("(W1) f1 + 2 psi1 = sum of two theta products :", add(f1, [2*x for x in p1]) == B1)
 
 w = add(mul(f1, p0), mul(f0, p1), -1)
 h = add(mul(f1, B0), mul(f0, B1), -1)
