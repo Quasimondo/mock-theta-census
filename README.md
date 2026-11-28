@@ -108,6 +108,11 @@ In short: ψ\* = ½(f\* ± θ₄·R) splits into a rank-one Nahm part R, which i
 
 Also checked, without overlap: Folsom–Ono–Rhoades and later work on radial limits of mock theta functions, Lovejoy's quantum q-series identities (which contain the unsigned ψ₁, not ψ₁\*), Folsom–Metacarpa on (anti)quantum q-series identities (third order only), Hikami's mock and false theta functions as quantum invariants, and Lovejoy–Osburn's mock theta double sums. Pointers to anything we missed are very welcome.
 
+
+**3-manifold invariants with a second variable.** L. Liles, E. McSpirit, *Infinite families of quantum modular 3-manifold invariants* (arXiv:2306.14765), compute the two-variable series Ẑ̂(t, q) of Akhmechet–Johnson–Krushkal for Brieskorn spheres. For each Brieskorn sphere it is a false theta function q^Δ·(C − Σ φ(n; t)q^{n²/4p}) with coefficients that are Laurent polynomials in t, periodic in n. At t = 1 it is the GPPV series, and for Σ(2,3,5) the Lawrence–Zagier series. For t a root of unity it is a scalar quantum modular form of weight ½ on Γ(4pj²).
+- **Different type from ours.** Their objects are bounded false thetas without a hyperbolic volume, and t enters only at roots of unity. Here z is a continuous Jacobi variable, the law is matrix-valued (Γ₀(2), and SL₂(ℤ) with y), and the growth is governed by a tetrahedron volume.
+- **A contrast worth noting.** Their root-of-unity twists of the Lawrence–Zagier series (t = −1, i in their Table 1) remain quantum modular, because the twist acts on the coefficients of a theta series. The sign twist (−1)ⁿ of Ramanujan's ψ₁ acts inside the q-hypergeometric sum and takes the function out of the modular class (Theorem 19, v28).
+
 ## Layout
 
 | Folder | Contents |
