@@ -1,0 +1,34 @@
+(1) Lemma W
+  3000 random g with c > 0: words reproduce g and the positivity holds; failures = 0
+  examples: [(((1, 0), (2, 1)), [(1, 1)], 1), (((3, 2), (4, 3)), [(1, 2)], 1), (((17, 5), (44, 13)), [(1, 1), (3, 2), (2, 1)], 1)]
+(2) Lemma B: monodromy traces of the lower block at x0 = +-h/k (mpmath, 25 digits)
+  x0 = +1/1: tr A-product (-1.0 + 0.0j), (-1.0 + 0.0j);  tr C-product (-1.0 + 0.0j), (-1.0 + 0.0j)
+  x0 = -1/1: tr A-product (-1.0 + 0.0j), (-1.0 + 0.0j);  tr C-product (1.0627131 - 1.1316745j), (-2.9666185 + 1.8826733j)
+  x0 = +1/2: tr A-product (1.0 + 0.0j), (1.0 + 0.0j);  tr C-product (1.0 + 0.0j), (1.0 + 0.0j)
+  x0 = -1/2: tr A-product (1.0 + 0.0j), (1.0 + 0.0j);  tr C-product (0.15132806 + 2.4052906j), (-5.2563662 + 11.170347j)
+  x0 = +2/3: tr A-product (-1.0 + 2.5849394e-26j), (-1.0 + 2.5849394e-25j);  tr C-product (-1.0 + 0.0j), (-1.0 + 0.0j)
+  x0 = -2/3: tr A-product (-1.0 - 2.5849394e-26j), (-1.0 - 2.5849394e-25j);  tr C-product (-2.8828243 - 2.3848797j), (5.4364809 + 43.034178j)
+  x0 = +3/5: tr A-product (-1.0 - 1.5509636e-25j), (-1.0 - 6.2038546e-25j);  tr C-product (-1.0 + 5.1698788e-25j), (-1.0 + 1.964554e-24j)
+  x0 = -3/5: tr A-product (-1.0 - 5.1698788e-26j), (-1.0 - 6.2038546e-25j);  tr C-product (-5.3000764 + 7.2949294j), (509.28283 + 165.47602j)
+    leading coefficient: tr C-product at x0 = -h/k as a polynomial in T, symbolic, against (-1)^h p^(h(h+1))
+  h = 1: tr = -r*T^1 + ...   (r := T(a-1)/T(a))
+  h = 2: tr = r**3*T^2 + ...   (r := T(a-1)/T(a))
+  h = 3: tr = -r**6*T^3 + ...   (r := T(a-1)/T(a))
+  h = 4: tr = r**10*T^4 + ...   (r := T(a-1)/T(a))
+(3) the trivial series, exact (sympy): n-th term of F at q = e^{-t} is (2z)^n exp(-3t n(n+1)/4 + sum_j log cosh(j t/2))
+  c_0, c_1 in t: -1/(2*z - 1) , 3*z/(2*z - 1)**3
+  c_k(-1), k = 0..6: [1/3, 1/9, 5/162, 5/486, 29/17496, -1937/262440, -23207/944784]
+  addendum: 1/3, 1/9, 5/162, 5/486, 29/17496, -1937/262440, -23207/944784
+(4) Theorem 24 (i): max|J(g.P) - Lambda_g J(P) Omega_g|, Omega_g = prod S(P_j)^-1 S^c(P_j'), Lambda_g = C_T^{n_k} D_k ... D_1 C_T^{n_0}
+  g = ((3, 2), (4, 3)), word T^1 then [(1, 2)], (a, x) = (0.3, (0.3+0.25j)): 2.2e-12  (|J(g.P)| 1.66)
+  g = ((3, 2), (4, 3)), word T^1 then [(1, 2)], (a, x) = ((0.25+0.1j), (-0.2+0.4j)): 2.1e-12  (|J(g.P)| 1.77)
+  g = ((5, 2), (12, 5)), word T^1 then [(4, 1), (1, 1)], (a, x) = (0.3, (0.3+0.25j)): 3.4e-12  (|J(g.P)| 2.45)
+  g = ((5, 2), (12, 5)), word T^1 then [(4, 1), (1, 1)], (a, x) = ((0.25+0.1j), (-0.2+0.4j)): 4.2e-12  (|J(g.P)| 2.28)
+  g = ((17, 5), (44, 13)), word T^1 then [(2, 1), (3, 2), (1, 1)], (a, x) = (0.3, (0.3+0.25j)): 0.0026  (|J(g.P)| 2.69)
+  g = ((17, 5), (44, 13)), word T^1 then [(2, 1), (3, 2), (1, 1)], (a, x) = ((0.25+0.1j), (-0.2+0.4j)): 3.8e-11  (|J(g.P)| 3.82)
+(5) Proposition T at a = 0.3 + 0.4i, orders 0..3
+  order 0: 2.2e-12  4.7e-12   (size of [x^k] F(z';x') 0.942)
+  order 1: 1.2e-12  1.4e-11   (size of [x^k] F(z';x') 0.9)
+  order 2: 1.8e-12  4.3e-11   (size of [x^k] F(z';x') 2.78)
+  order 3: 1.6e-12  1.3e-10   (size of [x^k] F(z';x') 19.5)
+  order 0 in closed form: |(1 - 2z) Om12(0) - 1 + Om22(0) + Om32(0)| = 2.3e-12
