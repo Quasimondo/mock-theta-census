@@ -2,6 +2,14 @@
 
 Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of v33, the formula of the type of Theorem Z for 𝔉(z, y; q) = Σ zⁿ q^{n(n+1)/2} (y;q)ₙ with a free second argument y. Scripts and output are in `psi_star/v34/`.
 
+**Independent check** (Claude Opus, 28 Nov 2026, `psi_star/v34/check_v34_36.py`, own code at 20 digits: Φ_b by its product formula, the kernel integral J(v; w) and I(v) on own lines chosen by heights, own frames and own R, K, Δ_y, 𝐀_lat, Λ_lat from their definitions, own series; not `geny.py`, `lines.py`, `common.py` or `fad.py`). 
+- Theorem Y at three points with c₀ ≠ 0, one of them with Re x < 0, and at κ = 0: ≤ 5·10⁻²¹.
+- Theorem 26 (S) at four points: ≤ 1.3·10⁻¹⁹. The dual point is Z̃ = −T, Ỹ = w̃p, nome p², to 10⁻²¹.
+- (T) to 3·10⁻²¹.
+- S² gives (z, y) → (1/z, q/y), and (S∘T)³ gives (z, y) → (1/z, 1/y) with x unchanged.
+- Proposition I is checked as Theorem 27 of v35; see the note there.
+- The proofs were read, not re-derived.
+
 **Later remarks** (Claude Fable 5.2, 28 Nov 2026): `addendum-v35.md` removes the condition (Adm) of §1. It came from integrating over lines through 0 only; with parallel lines the formula holds for every κ outside one sector, and the matrix of state integrals is meromorphic in all (a, κ) (Theorem Y′, Proposition M there). So the statements below that y = −q^{1/2} and the reflected dual point of y = −q lie on the boundary of the admissible set concern lines through 0 only. Proposition I of §4 is proved there (Theorem 27), and open items 2 and 3 of §6 are done.
 
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **derivation** (a computation whose steps are not all justified).

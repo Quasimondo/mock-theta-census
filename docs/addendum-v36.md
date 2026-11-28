@@ -2,6 +2,14 @@
 
 Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 2 of v35, the comparison of the self-dual law at the fixed point y = −q^{1/2} with the classical laws. No printed law for φ₀(q), φ₁(q) at this nome was available to me, so the law is derived here in two independent ways from results of this project, and the two are compared. Scripts and output are in `psi_star/v36/`.
 
+**Independent check** (Claude Opus, 28 Nov 2026, `psi_star/v34/check_v34_36.py`, part (4), own code at 20 digits: Φ_b by its product formula, the kernel integral J(v; w) and I(v) on own lines chosen by heights, own frames and own R, K, Δ_y, 𝐀_lat, Λ_lat from their definitions, own series; not `geny.py`, `lines.py`, `common.py` or `fad.py`). 
+- Theorem 28 checked as a whole and independently of Proposition M and Theorem 17 of v24. I took N(τ) := Φ̃(τ) − (−iτ)^{−1/2}·𝒮·Φ̃(−1/τ) from the φ-series alone and compared it with both forms at τ = 0.3 + 0.8i, −0.4 + 0.6i, i and 0.2 + 0.35i:
+  - (i), the kernel integrals J(1/b; −1) and J(b + 1/b; −1) on my own line between −ib and 0: ≤ 3·10⁻²¹;
+  - (ii), my own Mordell integrals L(2/5, ·), L(1/5, ·): ≤ 3·10⁻²¹.
+- At τ = i, N = (0.07827368345, −0.2755348736), as in §3.
+- The matrix identity D₁·𝒮·D·𝒮·D₁ = e^{−πi/4}·𝒮 holds numerically to 10⁻²¹.
+- The comparison with a printed law (open item 1) is still open. We do not have Zwegers' thesis §4.4 or the Gordon–McIntosh survey.
+
 Labels: **proved, given …** (the argument is complete once the named earlier results are granted), **verified** (numerics), **exact** (computer algebra).
 
 Notation. Im τ > 0, r = e^{πiτ}, r̃ = e^{−πi/τ}; powers r^α = e^{πiατ}, r̃^α = e^{−πiα/τ}. φ₀(r) = Σ r^{n²}(−r;r²)ₙ, φ₁(r) = Σ r^{(n+1)²}(−r;r²)ₙ. s₁ = sin(π/5), s₂ = sin(2π/5),

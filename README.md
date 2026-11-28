@@ -203,6 +203,7 @@ python3 f1_trivial.py                            # the trivial series, exact; at
 cd ../v34 && python3 h1_geny.py                  # Theorem Y (general y), Theorem 26 (S and T on one frame), Proposition I (8 minutes)
 cd ../v35 && python3 h2_ext.py && python3 e1_scalar.py   # Theorem Y′ (all y, tails), Theorem 27 (the inverse matrix), y = −q^{1/2}
 cd ../v36 && python3 m1_phi.py && python3 e2_matrix.py   # Theorem 28: φ₀, φ₁ into themselves; kernel integrals = Mordell integrals
+cd ../v34 && python3 check_v34_36.py && python3 ../v35/check_v35_coeffs.py   # independent check of v34–v36 (7 minutes)
 cd ../theorems && python3 assemble.py --check     # docs/psi-star-theorems-v1.md is current with the addenda
 python3 assemble_zfamily.py --check               # docs/zfamily-theorems-v1.md likewise
 ```

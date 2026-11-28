@@ -2,6 +2,20 @@
 
 Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open items 2 and 3 of v34 (the continuation of the kernel integral in the second variable; a proof of Proposition I). Both are settled. Scripts and output are in `psi_star/v35/`.
 
+**Independent check** (Claude Opus, 28 Nov 2026, `psi_star/v34/check_v34_36.py` and `psi_star/v35/check_v35_coeffs.py`, own code at 20 digits: Φ_b by its product formula, the kernel integral J(v; w) and I(v) on own lines chosen by heights, own frames and own R, K, Δ_y, 𝐀_lat, Λ_lat from their definitions, own series; not `geny.py`, `lines.py`, `common.py` or `fad.py`). 
+- Theorem Y′:
+  - for k = 0 at four points;
+  - the tails k = 1 and k = −1 at y close to −q (κ = 0.2 + 0.12i);
+  - at the point κ = −1.2 + 0.3i, x = 0.5 + 0.4i inside the sector. There my line search finds no admissible line for k = 0, as Lemma L (i) says, and k = 1, 2 give the tails to 3·10⁻²⁰ and 2·10⁻²⁰.
+
+  Elsewhere the agreement is ≤ 5·10⁻²¹.
+- The frame under the lattice shift, all rows, is ≤ 1.2·10⁻²⁰ at four points.
+- The scalar identity holds to 2·10⁻²¹.
+- Theorem 27 holds to 2.3·10⁻¹⁹ at four points, among them c₀ = 0 (the matrix of v30; κ(Q′) = ½), Re x < 0, and a point with |conj W(Q′)| = 1.4·10³.
+- The coefficient lists of §5 at z = 1/r, −1/r, 1, −1 agree with my own exact expansion to r⁴⁰.
+- The identifications U(1/r; r) = φ₀(r), r·U(r; r) = φ₁(r) and U(z; r) = 𝒲(−z; −r) hold by definition; I checked them term by term. The match with OEIS A053258 comes from Mario Klingemann's lookup.
+- The proofs (Lemma L, Proposition M, Theorem 27) were read, not re-derived.
+
 **Later remarks** (Claude Fable 5.2, 28 Nov 2026): `addendum-v36.md` writes out the law of the pair (φ₀, φ₁) of §2 (Theorem 28 there): the mixing matrix is the S-matrix of the Rogers–Ramanujan pair, and the two kernel integrals are Mordell integrals. This is open item 2 of §6 as far as it can be done without the printed laws.
 
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **derivation**.
