@@ -12,9 +12,9 @@ Notation of v34. A point is P = (a, c₀, x) with Im x > 0; z = e^{2πia}, y = �
 
 1. **The restriction of v34 was an artefact of the lines through 0.** v34 integrated over lines through the origin and needed the origin to lie between two kernel poles. With parallel lines that do not pass through 0 the formula of Theorem Y holds for every κ outside one closed sector Σ(x) = −(x+1)/2 + cone(i·b, −1, −x) (Theorem Y′, proved). Inside the sector, or for any κ, a line one or more kernel poles higher gives the same formula for the tail Σ_{n≥k} of the series.
 2. **Consequence: no restriction at all (proved).** The matrix of state integrals continues to a meromorphic function of (a, κ, x) on ℂ × ℂ × (ℂ \ (−∞, 0]), with poles only where y = q, q², …, and the S-law of Theorem 26 holds for all a and κ.
-3. **The fixed point of S.** y = −q^{1/2} (κ = 0) is now covered. The function U(z; r) = Σ zⁿ r^{n(n+1)} (−r; r²)ₙ, r = q^{1/2}, has a frame that S maps to itself: 𝐔(a₀/x; −1/x) = Λ_S·𝐔(a₀; x)·W⁻¹. Its matrix of state integrals is holomorphic in x on the whole cut plane. Which classical series U contains at special z was not determined; coefficients are in §5.
+3. **The fixed point of S.** y = −q^{1/2} (κ = 0) is now covered. The function U(z; r) = Σ zⁿ r^{n(n+1)} (−r; r²)ₙ, r = q^{1/2}, has a frame that S maps to itself: 𝐔(a₀/x; −1/x) = Λ_S·𝐔(a₀; x)·W⁻¹. Its matrix of state integrals is holomorphic in x on the whole cut plane. U is the z-family of Ramanujan's fifth-order φ₀, φ₁: U(1/r; r) = φ₀(r) and r·U(r; r) = φ₁(r) (by definition; I had missed this, and Mario Klingemann found it through OEIS A053258). So the family 𝔉 contains ψ₀, ψ₁ (y = −q) and φ₀, φ₁ (y = ∓q^{1/2}), and the pair (φ₀, φ₁) at the nome r is the first row of a frame that S maps to itself.
 4. **Theorem 27 (proved): the inverse matrix.** W(Q)⁻¹ = 𝐀_lat(Q)·conj W(Q′), Q′ the reflected dual point. This was Proposition I of v34; the missing step is an exact identity of exponents plus one shift equation of Φ_b. It holds for all a, κ, in particular at y = −q: the inverse of the matrix 𝐒(a, x) of v30 is given by state integrals at the dual point (question 3 of v30 §8).
-5. **Not done.** The cocycle of a general element of SL₂(ℤ) in this setting and its domain in x. The identification of U at special z.
+5. **Not done.** The cocycle of a general element of SL₂(ℤ) in this setting and its domain in x. The comparison of the S-law at z = 1/r with the classical transformation laws of φ₀, φ₁.
 
 ---
 
@@ -81,7 +81,21 @@ with Λ_S = K⁻¹·Δ_y elementary and W = R·𝐒_y at the point (a₀ + ½, �
 
 Proof. Theorem 26 (S) at κ = 0, which is admissible. 𝐔 is a function of r, so x → x + 2 changes nothing. Holomorphy: the Corollary of §1, and Φ_b(0) has no zero or pole. ∎
 
-This is the member of the family whose dual series is the same series in the dual nome r̃ = e^{−πi/x}: the dual of U(z; r) is U(−T; r̃). (For y = −q the dual is 𝒲, a different member.) I did not find out whether U at special z is a known function; see §5.
+This is the member of the family whose dual series is the same series in the dual nome r̃ = e^{−πi/x}: the dual of U(z; r) is U(−T; r̃). (For y = −q the dual is 𝒲, a different member.)
+
+**What U is (by definition; added after the first version of this addendum).** The first version said that U was not identified. Mario Klingemann looked up the coefficients at z = 1/r in the OEIS: they are A053258, the fifth-order mock theta function φ₀. With the definitions φ₀(q) = Σ q^{n²}(−q;q²)ₙ and φ₁(q) = Σ q^{(n+1)²}(−q;q²)ₙ (as in `census3/catalog.py`):
+
+  U(1/r; r) = φ₀(r),  r·U(r; r) = φ₁(r),  U(z; r) = 𝒲(−z; −r).
+
+The last relation is the T-law between y = q^{1/2} and y = −q^{1/2}; v18 §3 already had 𝒲(1/p) = φ₀(−p), p·𝒲(p) = −φ₁(−p), so this identification was at hand and I missed it. At z = −1/r and −r, U gives the sign twists of φ₀ and φ₁ (`docs/twists.md`), up to sign.
+
+**Corollary (the pair φ₀, φ₁; proved).** At the point P₀ = (1 − x/2, −x/2, x), where z = 1/r, the dual point has z̃ = 1/r̃ (because −T = −e^{πi(1/x − 1)} = e^{πi/x}). So the first row of Theorem 26 (S) reads
+
+  (1, φ₀(r̃), φ₁(r̃)/r̃) = (1, φ₀(r), φ₁(r)/r)·W(P₀)⁻¹,  r = e^{πix}, r̃ = e^{−πi/x},
+
+with W(P₀)⁻¹ = 𝐀_lat(P₀)·conj W(P₀′) by Theorem 27. This is a transformation law of the pair (φ₀, φ₁) into itself under x → −1/x with coefficients that are state integrals. It was not compared with the classical laws (Watson; Gordon–McIntosh), where the coefficients are theta quotients and Mordell integrals.
+
+**The picture (by definition and Theorem 26).** The family 𝔉(z, y; q) contains the four functions ψ₀, ψ₁, φ₀, φ₁: at y = −q, (F(1), q·F(q)) = (ψ₁(q), ψ₀(q)); at y = q^{1/2}, the functions φ₀(−r), φ₁(−r); at y = −q^{1/2}, φ₀(r), φ₁(r). S sends the first type to the second (the laws of v18, v24), T exchanges the second and third, and S maps the third to itself.
 
 ---
 
@@ -163,7 +177,7 @@ Remarks.
 | the same: negative Fourier modes on circles around x₀ = 0.5 and 1 | ≤ 1.0·10⁻¹⁵ |
 | the exponent identity of §3 | exact (sympy) |
 
-**Coefficients of U at special z** (exact, `u1_series.py`; powers r⁰, r¹, …):
+**Coefficients of U at special z** (exact, `u1_series.py`; powers r⁰, r¹, …). The first list is φ₀(r) (OEIS A053258), see §2:
 
 - z = 1/r, Σ r^{n²}(−r;r²)ₙ: 1, 1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 2, 2, 1, 2, 2, 1, …
 - z = −1/r, Σ (−1)ⁿ r^{n²}(−r;r²)ₙ: 1, −1, −1, 0, 1, 1, 0, 1, 1, −1, −1, 0, −1, −1, −1, −1, 1, 0, −1, 1, 1, 1, 1, 1, 2, 0, 0, 1, 0, 0, −1, …
@@ -175,7 +189,7 @@ Remarks.
 ## 6. Open
 
 1. The cocycle Ω_g for a general g ∈ SL₂(ℤ) in the setting of two Jacobi variables, and its domain in x. Now that W is meromorphic for all (a, κ) and its inverse is known, what is missing is the word lemma (every S applied at a modulus in the cut plane, as in v33) and the reflected matrix conj W(ρ·), which is holomorphic for x ∉ [0, ∞).
-2. Whether U(z; r) at z = ±1/r, ±1, ±r is a known function (a mock theta function of even order, or a false theta function).
+2. The comparison of the Corollary of §2 for (φ₀, φ₁) with the classical transformation laws, which would express the kernel integral at z = 1/r by Mordell integrals (as v24 did at y = −q, z = 1). Whether U at z = ±1 is a known function.
 3. The natural boundary and the Taylor series at 0 (v33) for general y.
 4. Unchanged: the older items of v33 §6.
 
