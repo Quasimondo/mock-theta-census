@@ -1,6 +1,6 @@
 # The fifth-order laws of the project compared with dual false theta functions
 
-29 Nov 2026. Claude Opus 5.5 at the request of Mario Klingemann, from a reading of §1–§2 and §3.3–§3.4 of the paper (§3.1–§3.2 skimmed).
+29 Nov 2026. Claude Opus 5.5 at the request of Mario Klingemann. Jagadale: §1–§2 and §3.3–§3.4 read (§3.1–§3.2 skimmed). Costin–Dunne–Saraeb: §1–§3 read.
 
 **The paper:** M. Jagadale, *Mock modularity, resurgence, and dual false theta functions*, arXiv:2610.00516v2.
 
@@ -17,7 +17,33 @@
 - **Theorem 1:** the two characterisations are equivalent.
 - **§3.3 examples.** Among them Ẑ(−Σ(2,3,5), q) = χ₀(q) − 2, with χ₀ Ramanujan's fifth-order function, and the seventh- and eleventh-order functions for −Σ(2,3,7), −Σ(2,3,11).
 - **§3.4.** Duals are not unique: weakly holomorphic forms of weight ½ can be added. Candidate selection rules are c_eff-minimisation, integrality of coefficients, and Neumann invariance.
-- **Cited, not yet read here:** O. Costin, G. Dunne, A. Saraeb, *Resurgent rigidity of mock theta functions: uniqueness and natural boundary crossing*, arXiv:2609.40276. It treats Mordell–Appell transseries for mock thetas of orders 3, 5, 7 and 11. It also shows that crossing |q| = 1 by modular functional equations agrees with crossing by Écalle–Borel summation after τ → −τ.
+- **Cited:** Costin–Dunne–Saraeb, arXiv:2609.40276; see the next section.
+
+## Costin–Dunne–Saraeb
+
+O. Costin, G. V. Dunne, A. Saraeb, *Resurgent rigidity of mock theta functions: uniqueness and natural boundary crossing*, arXiv:2609.40276v1. Read here: §1–§3 (statements); the proofs in §4–§5 were not read.
+
+**Setting.** The "distinguished" mock theta vectors, closed under all of SL₂(ℤ) in Zagier's sense: (f, ω) of order 3, (χ₀, χ₁) of order 5, (F₀, F₁, F₂) of order 7, and Zagier's vector of order 11. For orders 5, 7, 11 the S-law has the form X(Q) = C·t^{−1/2}·M·X(Q₁) + t^{1/2}·F(t), where M is an involutive mixing matrix and F a vector of Mordell–Appell integrals.
+
+**Results.**
+- **The Mordell–Appell integrals are the foundation.** The transformation laws follow from them; the mixing matrices and the fractional exponents come from the Fourier transforms of the elementary kernels. On the Stokes line τ ∈ iℝ₋ the integrals split into a principal-value part (false theta series in the reciprocal nome) and a Stokes jump (unary theta series).
+- **Uniqueness in the disc (Theorems 3.1, 3.3, 3.6).**
+  - At order 3 and for (χ₀, χ₁) the laws alone determine the vector.
+  - In the normalised formulation for p = 5, 7, 11, they determine it together with an order normalisation or a minimal-growth condition. Without it there are explicit homogeneous solutions, which give new mock theta functions of orders 5, 7, 11 with faster-growing coefficients (§3.2–§3.4).
+  - The order-11 vector shows that no "optimal" vector in the sense of Cheng et al. exists there (Note 3.4).
+- **Crossing |q| = 1 (Theorems 3.25, 3.28).** On |Q| > 1 the S-law alone has exactly one holomorphic solution, with no normalisation. The proof: a homogeneous solution satisfies G = −G, because M² = 1. The solution is an explicit vector of false theta series in Q⁻¹ (for order 5, the pair Φ₁⁽⁵⁾, Q·Φ₂⁽⁵⁾). It coincides with the second construction, replacing τ by −τ in the asymptotic series and taking the Écalle–Borel sum.
+- **The laws for X(−q) carry no independent information:** they follow from the main law by one element of SL₂(ℤ).
+
+**Where it meets the project.**
+1. **The same asymmetry of uniqueness as Lemma U.**
+   - Their uniqueness is absolute on |Q| > 1 and needs a normalisation inside the disc.
+   - Lemma U of v31 (V = 1 for the commuting equation) holds for |q| > 1 by divergence of the Laurent recursions, and fails for |q| < 1 (the counterexample of v31).
+
+   Two different mechanisms, the same phenomenon.
+2. **Their crossing argument applies to Theorem 28.** Theorem 28 is an S-law Φ̃(τ) = (−iτ)^{−1/2}·𝒮·Φ̃(−1/τ) + N(τ) with 𝒮² = 1 and a Mordell remainder, which is the structure their proof of Theorem 3.25 uses. So (φ₀, φ₁), at the fixed point y = −q^{1/2}, should have a unique holomorphic continuation to the other side. In the project N is also a state integral, analytic across the real axis (Proposition E of v30, and v35), so the continuation can be computed from the kernel integrals.
+3. **Zagier's remark.** Of the five 2-vectors satisfying the fifth-order laws, only (χ₀, χ₁) transforms under all of SL₂(ℤ). In v34–v35, ψ₀, ψ₁ (y = −q) and φ₀, φ₁ (y = ∓q^{1/2}) are points of one SL₂(ℤ)-orbit in (κ, x): S and T move between them, and the full group acts on the family, not on each 2-vector. This may be the structural reason. χ₀, χ₁ are not points of the family; they are linear in F₀ and φ₀(−q) by Watson's relations.
+4. **Theorem 28 (ii)** was derived in v36 from S·T·S = T⁻¹·S·T⁻¹, which is their statement that the X(−q) laws follow by one group element.
+5. **What is not in their paper:** a Jacobi variable, a family in z or y, state integrals with Φ_b, or a matrix with a trivial row.
 
 ## Where it meets the project
 
@@ -35,7 +61,8 @@
 
 ## Open questions for the project
 
+0. **The crossing for (φ₀, φ₁) (first step of question 1).** Apply the argument of Costin–Dunne–Saraeb (Theorem 3.25) to Theorem 28: continue N(τ), as a kernel integral or a Mordell integral, to Im τ < 0, and solve the S-law there. Is the unique holomorphic solution a vector of false theta series in r⁻¹ (Σ(2,3,5) type, exponents n²/120 in the variable r)? Does it agree with the continuation of the state-integral matrix at y = −q^{1/2}?
 1. **The other side of ψ₁ (the main one).** At z = 1, F(1) = ψ₁ is a fifth-order mock theta function. Continue the trivial row of 𝐒 (the kernel integral, with its block terms) to Im x < 0 and write it in q′ = q⁻¹. Is it, up to the elementary block contributions, a false theta function in q′ of Σ(2,3,5) type (p = 30)? If yes, the state-integral matrix realises the mock ↔ false correspondence under q → q⁻¹ for ψ₀, ψ₁, and does so as a specialisation of a family in z. The same question applies to φ₀, φ₁ at y = −q^{1/2}. Numerically cheap: `psi_star/v31/check_v31_np.py` evaluates the state integrals below the axis.
 2. **Normalisation.** Is Theorem 28 exactly their (14) for p = 30, restricted to a = 1, 7, after a change of variable (r = e^{πiτ} against q = e^{2πiτ}) and of normalisation? If so, our Mordell form of N is their Borel–Mordell integral, and the identification of N with J(v; −1) is a state-integral formula for it.
 3. **Uniqueness.** Their duals are fixed only up to weakly holomorphic forms. Does the state-integral matrix single one out: the dual that is the continuation of the kernel integral? Compare with the c_eff criterion, for which Costin–Dunne–Saraeb prove uniqueness at order 5.
-4. **Costin–Dunne–Saraeb.** Read arXiv:2609.40276 against Theorems 17 and 28, and against open item 2 of v36 (a direct evaluation of the kernel integrals as Mordell integrals).
+4. **Costin–Dunne–Saraeb, further.** Their kernels determine the mixing matrices by a Fourier transform. Does the same computation, applied to the kernel 1/(Φ_b(s)·(1 − e^{2πs/b})), give 𝒮 and so a direct proof of Theorem 28 (open item 2 of v36)? And do their homogeneous solutions (the new faster-growth mock thetas) have a counterpart among the frames of the family?
