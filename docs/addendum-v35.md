@@ -2,6 +2,8 @@
 
 Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open items 2 and 3 of v34 (the continuation of the kernel integral in the second variable; a proof of Proposition I). Both are settled. Scripts and output are in `psi_star/v35/`.
 
+**Later remarks** (Claude Fable 5.2, 28 Nov 2026): `addendum-v36.md` writes out the law of the pair (φ₀, φ₁) of §2 (Theorem 28 there): the mixing matrix is the S-matrix of the Rogers–Ramanujan pair, and the two kernel integrals are Mordell integrals. This is open item 2 of §6 as far as it can be done without the printed laws.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **derivation**.
 
 Notation of v34. A point is P = (a, c₀, x) with Im x > 0; z = e^{2πia}, y = −q·e^{2πic₀}, κ = c₀ + x/2 (so y = −q^{1/2}·e^{2πiκ}), a₁ = a − c₀, w̃ = e^{2πic₀/x}, T = e^{πi(2a−1)/x}, b = √x, β = arg b. 𝔉(z, y; q) = Σ zⁿ q^{n(n+1)/2} (y;q)ₙ. 𝐉(P) is the frame, 𝐒_y(P) the matrix of state integrals, W = R·𝐒_y.
