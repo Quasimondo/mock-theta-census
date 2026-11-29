@@ -72,7 +72,7 @@ it reads
 
   (R)  A·H(ab) + (q^{1/4}/a)·A₁·H(ab·q^{1/2}) = Θ(a)/(bq;q)∞ − (1 − b)·Σ_{n≥1} aⁿ q^{n²/4} R_n.
 
-According to that paper, special cases are a modular relation between the Rogers–Ramanujan functions and a relation between the fifth-order functions f₀(q⁴), f₁(q⁴) and G(q), H(q) (their eq. (1.7)); their main theorem generalises (R) to q^{n²/(2s)}. I read the paper through a summary of its arXiv page, not line by line.
+According to that paper, special cases are a modular relation between the Rogers–Ramanujan functions and a relation between the fifth-order functions f₀(q⁴), f₁(q⁴) and G(q), H(q) (their eq. (1.7)); their main theorem generalises (R) to q^{n²/(2s)}. (When this section was written I had read the paper through a summary of its arXiv page only; see §8 for the reading of the full text.)
 
 **Theorem 32 in the same variables (proved).** Put y = 1/b, ζ = ab·q^{1/2}, so z = −b·a². Since T_n(1/b) = (1 − b)·R_n + bⁿ/(q;q)_n, Theorem 32 (b) reads
 
@@ -155,3 +155,38 @@ At the point of v41 (q = r², y = −r, ζ = i·r^{1/2}), Ramanujan's variables 
 - `m1_mock.py [order]`: the classical points as exact integer power series in t. No external modules.
 - `r1_ramanujan.py`: (R), (T), (B) at four points, 30 digits.
 - `run_log.txt`: output of the three scripts in this order (`m1_mock.py 240`). `README.md`.
+- `n1_nome.py [order]`: §8: the sign twist in the nome q = −r, the identity of Andrews quoted by Dixit–Kumar, their Corollary 1.8; exact integer power series; output in `nome_log.txt`.
+
+---
+
+## 8. Later remarks: after reading Dixit–Kumar in full (29 Nov)
+
+Mario Klingemann uploaded the paper (arXiv:2411.06412v1, 23 pages); I read all of it. References below are to its numbering.
+
+**What is and is not in the paper.**
+
+- (R) is their (1.1) = Corollary 1.2, the case s = 2 of their Theorem 1.1. My transcription in §2 is correct.
+- **(T) and (B) are not in the paper.** The series 𝔉 (a Pochhammer symbol in the numerator) does not occur in it. Their proof splits (R) differently: Theorem 3.4 keeps the tail n > sm + k of the Nahm-type sum and gives the part Σ_{n≥1} of the theta function together with the partial-sum term; Theorem 3.5 keeps the terms n ≤ sm + k and gives the part Σ_{n≤0}. So the status of (T), (B) in the literature is still open; the places to look are Andrews, *Partitions: Yesterday and Today* (New Zealand Math. Soc., 1979), Chapter II, where (R) was first proved, and Andrews–Berndt, *Ramanujan's Lost Notebook, Part II*, §7.2.
+- **Theorem 32 (c) is in the paper** (the display before the end of their §6): they obtain H(a·q^{1/2})·H(−a) + H(−a·q^{1/2})·H(a) = 2 from (R) at b = 1 and Ramanujan's companion identity (6.1) of page 26, and specialise it to (6.3). They remark that this derivation seems not to have been noticed before. Here it is a three-line consequence of the equation of H.
+- **Nothing on fourth roots of unity.** Their concluding section distinguishes a = b = 1 (modular) from a = b = −1 (mock: third order for s = 1, fifth order for s = 2) and says that for s > 2 the identities leave the modular world. Other values of a are not discussed.
+- **A question of theirs that this project answers in part.** Their problem (1) asks whether (1.1) and its companion (6.1), which "vaguely resemble a pair of inversion formulas", hint at some homogeneous system. In the present setting they do: the series A, 𝔉 and the two Nahm-type sums are the solutions of one second-order q-difference equation (v29, v34), (R), (T), (B) are Casoratian identities of its frame, and the frame has an explicit inverse and an S-transformation by state integrals (v30, v35).
+
+**The sign twist in the nome q = −r (proved; `n1_nome.py`, exact to q²⁰⁰).** The paper points out (after Corollary 1.8) that Σ q^{n(n+1)/2}/(q²;q²)_n is the main object of Andrews, *Ramanujan's "Lost" Notebook IV: Stacks and alternating parity in partitions* (Adv. Math. 53 (1984)), with four identities in the Lost Notebook. These are our Nahm-type sums: with r = −q the sign patterns of period 4 disappear,
+
+  B₁(r) = G(1), A₁(r) = G(−1), A₃(r) = G(q), A₂(r) = G(−q), where G(x) = Σ x^m q^{m(m+1)/2}/(q²;q²)_m,
+  u(r) = Σ (−1)ⁿ q^{n(n+1)} (q;q²)_n, v(r) = Σ (−1)ⁿ q^{n(n+3)} (q;q²)_n,
+  μ₊ = Σ_n q^{n(n+1)/2} T_n, μ₋ = Σ_n (−1)ⁿ q^{n(n+1)/2} T_n, T_n = Σ_{m≤n} q^m/(q²;q²)_m.
+
+So in the nome q = −r:
+
+- μ₊ and σ have positive coefficients (this is the alternating sign pattern of v40, now explained): μ₊ = 1 + q + q² + q³ + 2q⁴ + q⁵ + 3q⁶ + 2q⁷ + 3q⁸ + 4q⁹ + …
+- T_n is the generating function of partitions into at most n odd parts, and q^{n(n+1)/2} is a staircase, so μ₊ counts partitions into distinct parts with parity conditions on the differences. This is the subject of Andrews' paper (the generating function Σ_{n≥1} q^{n(n−1)/2}/(q²;q²)_n is OEIS A179080 according to Dixit–Kumar).
+- In Ramanujan's variables the sign twist has real parameters: nome Q = q², b = Q^{−1/2}, a = ±Q^{1/4}.
+
+**One of the four Lost Notebook identities (literature; verified exactly to q²⁰⁰).** Quoted in their §4.2 from Andrews:
+
+  G(1)·(−q;−q)∞ = Σ_{n≥0} q^{2n²+n}/(−q²;q²)_n + 2·Σ_{n≥1} q^{n²}(−q²;q²)_{n−1}.
+
+The right side is the bilateral series Σ_{n∈ℤ} q^{2n²+n}/(−q²;q²)_n (**proved**: the term of index −m is 2q^{m²}(−q²;q²)_{m−1}). So this identity says that at this point the bilateral series is a product times one Nahm-type sum, namely the sum B₁ of the sign twist. Their Corollary 1.8 (verified exactly to q²⁰⁰) is (R) at the same point, where the theta function vanishes.
+
+**Next lead.** Andrews' 1984 paper and its four identities (1.8) to (1.11) for G(1): they express the homogeneous solutions of the sign twist through series of mock or false type, which is the most direct route to "what D₊ and σ are". I do not have that paper.
