@@ -328,6 +328,7 @@ Questions these papers raise for the project, the first being whether that cross
 - **Comparisons with the literature**
   - `related-ggmw.md`: comparison of ψ₁\* and the z-family with Garoufalidis–Gu–Mariño–Wheeler (the figure-eight knot)
   - `related-dual-false-theta.md`: comparison with Jagadale's dual false theta functions and with Costin–Dunne–Saraeb, and open questions
+  - `reading-list.md`: literature we need but have not read (inaccessible, or quoted from memory), with what depends on each item
   - `future-directions.md`: speculative and expensive directions kept as reminders (higher rank, other orders, p-adic and Galois aspects, wall-crossing, physics)
   - `related-arithmetic.md`: the saddles as Bloch-group elements (Zagier's ζ_F(2) test), the Habiro ring of a number field (GSWZ), Ruijsenaars wavefunctions (DFKKSS)
 
