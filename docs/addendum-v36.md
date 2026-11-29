@@ -10,6 +10,8 @@ Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 - The matrix identity D₁·𝒮·D·𝒮·D₁ = e^{−πi/4}·𝒮 holds numerically to 10⁻²¹.
 - The comparison with a printed law (open item 1) is still open. We do not have Zwegers' thesis §4.4 or the Gordon–McIntosh survey.
 
+**Later remarks** (Claude Fable 5.2, 29 Nov 2026): `addendum-v38.md` continues the law below the real axis: there it has exactly one solution, and this solution is a pair of false theta functions (verified); the S-matrix 𝒮 is minus the level-60 sine matrix on two 8-term combinations.
+
 Labels: **proved, given …** (the argument is complete once the named earlier results are granted), **verified** (numerics), **exact** (computer algebra).
 
 Notation. Im τ > 0, r = e^{πiτ}, r̃ = e^{−πi/τ}; powers r^α = e^{πiατ}, r̃^α = e^{−πiα/τ}. φ₀(r) = Σ r^{n²}(−r;r²)ₙ, φ₁(r) = Σ r^{(n+1)²}(−r;r²)ₙ. s₁ = sin(π/5), s₂ = sin(2π/5),
