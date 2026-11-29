@@ -47,11 +47,12 @@ A running account for a fresh session (one paragraph per addendum, a status tabl
 - **Its parts.** Parts 1–8 are the exact formula, the state integrals, the volume rule and z = 1. Then come the matrix and Γ₀(2) (Part 9), two Jacobi variables and SL₂(ℤ) (Part 10), the other side of the real axis (Part 11), the single sum (Part 12) and the partitions (Part 13).
 - **The case z = −1** is in [`docs/psi-star-theorems-v1.md`](docs/psi-star-theorems-v1.md), in the same format.
 - **Questions a strict referee would ask,** with where the project stands on each, which parts are conceded, and a proposed minimal core (the exact layer) for a human check: [`docs/referee-questions-v1.md`](docs/referee-questions-v1.md).
-- **Stress tests.** The proofs through v33 were attacked numerically in three adversarial rounds, each inequality and identity on its full stated domain with independent code. No claim was violated in any round. The reports give the implicit constants and list missing hypotheses and wording gaps.
+- **Stress tests.** The proofs through v45 were attacked numerically in four adversarial rounds, each inequality and identity on its full stated domain with independent code. No claim was violated in any round. The reports give the implicit constants and list missing hypotheses and wording gaps.
   - Round 1, [`docs/psi-star-stress-test-v1.md`](docs/psi-star-stress-test-v1.md): addenda v2–v21. Its findings are corrected in `docs/addendum-v26.md`.
   - Round 2, [`docs/psi-star-stress-test-v2.md`](docs/psi-star-stress-test-v2.md): v22–v26, and what round 1 left untested. Its findings are corrected in `docs/addendum-v27.md`. The main point: the O(1/X) term of the volume rule (Theorem 15) is not uniform in z; v27 writes the error out in the parameter X·Vol(z), and a version with constants uniform in z is open.
   - Round 3, [`docs/psi-star-stress-test-v3.md`](docs/psi-star-stress-test-v3.md): the matrix chapter (v30–v33, with v27–v29). It found Λ_g multiplicative numerically (open in v33; proved since in v37, Theorem 30), the radius ½ of the Taylor series of Ω_γ at 0, and one wording correction to v29.
-- **Not yet stress-tested:** addenda v34–v47 (Parts 10–13). The brief for round 4, [`docs/psi-star-stress-test-brief-v4.md`](docs/psi-star-stress-test-brief-v4.md), covers v34–v47 (v46, v47: the theta-weighted sums).
+  - Round 4, [`docs/psi-star-stress-test-v4.md`](docs/psi-star-stress-test-v4.md): Parts 10–13 (v34–v45). It confirmed v45's coefficients by an independent method, identified the Borel singularity of the q = 1 series as −2π²/5, and explained the remainder of OE(n) after M and W: the roots of unity ±i and e^{±2πi/3}, the fourth roots dominating asymptotically (e^{0.504√n} against e^{0.468√n}).
+- **Not yet stress-tested:** addenda v46, v47 (the theta-weighted sums and the second conjecture). Brief for round 4b: [`docs/psi-star-stress-test-brief-v4b.md`](docs/psi-star-stress-test-brief-v4b.md).
 
 ## Main results
 
@@ -189,6 +190,8 @@ Questions these papers raise for the project, the first being whether that cross
 | `docs/` | The documents: overviews, addenda v2–v47, briefs, stress-test reports, comparisons with the literature, and the GitHub Pages site. Listed by topic under [Documents](#documents-docs) below |
 | `psi_star/stress/` | The stress test of the proofs (round 1): one script per block S1–S7, SA, `README.md` with numerical notes, `run_log.txt` |
 | `psi_star/stress2/` | The stress test, round 2 (v22–v26): one script per block (T13a, T13b, T14, J, T15, M, R3′, P3), `README.md` with numerical notes, `run_log.txt` |
+| `psi_star/stress3/` | The stress test, round 3 (v30–v33, with v27–v29): one script per block, `README.md`, `run_log.txt` |
+| `psi_star/stress4/` | The stress test, round 4 (v34–v45): one script per block (Y′, 26/27, 28, W2/29, C/30, X, H, P2, P3), `README.md`, `run_log.txt` |
 | `psi_star/theorems/` | Sources of the two consolidated documents: for `docs/psi-star-theorems-v1.md` the hand-written overview (`overview.md`) and the script that appends the proofs from the addenda (`assemble.py`); for `docs/zfamily-theorems-v1.md` likewise `overview_zfamily.md` and `assemble_zfamily.py` |
 | `psi_star/formulas_check.py` | Checks every equivalent form in `docs/formulas.md` to 50 digits |
 | `psi_star/s12_odd_limits.py` | Radial limits of ψ₁\*, ψ₀\* at odd-order roots vs. the closed form (first period)/3 |
@@ -315,7 +318,8 @@ Questions these papers raise for the project, the first being whether that cross
   - `psi-star-stress-test-brief-v2.md`: brief for the second round: v22–v25 and what round 1 did not test
   - `psi-star-stress-test-v2.md`: its report: v22–v26, no claim violated, findings F1–F5; scripts in `psi_star/stress2/`
   - `psi-star-stress-test-brief-v3.md`, `psi-star-stress-test-v3.md`: third round: the matrix chapter v30–v33, with v27–v29; no claim violated, findings F1–F6; scripts in `psi_star/stress3/`
-  - `psi-star-stress-test-brief-v4.md`: brief for the fourth round: v34–v47 (Parts 10–13 of the z-family document)
+  - `psi-star-stress-test-brief-v4.md`, `psi-star-stress-test-v4.md`: fourth round: v34–v45 (Parts 10–13 of the z-family document); no claim violated, findings F1–F6; scripts in `psi_star/stress4/`
+  - `psi-star-stress-test-brief-v4b.md`: brief for round 4b: v46, v47 (left out of round 4)
   - `referee-questions-v1.md`: seven questions a strict referee would ask, the answers with pointers, and the open tasks that follow
 - **Comparisons with the literature**
   - `related-ggmw.md`: comparison of ψ₁\* and the z-family with Garoufalidis–Gu–Mariño–Wheeler (the figure-eight knot)
