@@ -26,7 +26,7 @@ Two other findings: the same sign twist gives bounded companions for several oth
 
 **Status labels.** Every item or bullet under Main results carries one of four labels: **proved** (a complete argument is written in the cited addendum), **proved in part** (the label says which part), **numerical** (verified, usually to 15–50 digits) or **heuristic** (a derivation or fit not verified to that standard). "Exact to qᴺ" is a series check that accompanies a proof, not a status. From addendum v3 on, the addenda were written by Claude Fable 5.2, and each one was rechecked independently by Claude Opus 5.5 with separate code (the `check_*.py` scripts and the note at the top of each addendum). The analytic estimates in the proofs were read but not checked line by line, and no mathematician has refereed them yet. Computations used Arb ball arithmetic (python-flint) and mpmath at 30–300 digits, and exact integer arithmetic for series identities.
 
-A one-page summary of the state of the ψ\* work, with a status table, is in [`docs/psi-star-handoff.md`](docs/psi-star-handoff.md).
+A running account of the ψ\* work for a fresh session (one paragraph per addendum, a status table, notation, numerical methods; long) is in [`docs/psi-star-handoff.md`](docs/psi-star-handoff.md). For the results in logical order, use the two consolidated documents named below; for the partition result, the note [`docs/odd-even-partitions-note-v2.md`](docs/odd-even-partitions-note-v2.md).
 
 **For referees:** the theorems on ψ₁\*, ψ₀\* and their proofs are collected in one document, in logical order with one statement of the results, a map of the proof and a list of the places most in need of checking: [`docs/psi-star-theorems-v1.md`](docs/psi-star-theorems-v1.md). Its companion for the whole family F(z) (the exact formula for every z, the two state integrals, the kernel bound, the volume rule at roots of unity, the limit z → 1 with the fifth-order laws and the Mordell integral, and, in Part 9, the 3 × 3 matrix of state integrals and the q-frame as a quantum Jacobi form on Γ₀(2)) is [`docs/zfamily-theorems-v1.md`](docs/zfamily-theorems-v1.md). The proofs were attacked numerically in two adversarial stress tests, each inequality and identity on its full stated domain with independent code: [`docs/psi-star-stress-test-v1.md`](docs/psi-star-stress-test-v1.md) (addenda v2–v21) and [`docs/psi-star-stress-test-v2.md`](docs/psi-star-stress-test-v2.md) (v22–v26, and what round 1 left untested). No claim was violated in either round. A third round tested the matrix chapter (v30–v33, with v27–v29): [`docs/psi-star-stress-test-v3.md`](docs/psi-star-stress-test-v3.md). Again no claim was violated; it found Λ_g multiplicative numerically (open in v33), the radius ½ of the Taylor series of Ω_γ at 0, and one wording correction to v29. Addenda v34–v36 have not been stress-tested. The reports give the implicit constants and list missing hypotheses and wording gaps. Those of round 1 are corrected in `docs/addendum-v26.md`, those of round 2 in `docs/addendum-v27.md`. The main point of round 2: the O(1/X) term of the volume rule (Theorem 15) is not uniform in z; v27 writes the error out in the parameter X·Vol(z), and a version with constants uniform in z is open.
 
@@ -158,7 +158,7 @@ Questions these papers raise for the project, the first being whether that cross
 | `census2/` | Rank-2 (double-sum) census: generator (`gen2.py`), evaluators (`sum2_fast.py`, `sum2.py`), staged runner (`run2.py`), report (`report2.py`); results of the first run in `census2/results/`, the analysis of d1151 in `census2/d1151/`; sign-twist scripts are in `census/twist.py` and `census/twist_checks/` |
 | `psi_star/` | Quantum-modularity tests with Kontsevich–Zagier control (`qmf*.py`); exact identities, expansion at q = −1 and large-order analysis (`s1`–`s11`) |
 | `census3/` | One-parameter families F(z), g₂(x,q), g₃(x,q) at all roots of unity of order ≤ 12 (`zfam.py`, `zreport.py`, `zextra.py`, results and `README.md`); `zfamily/`: growth rates of F(z) as tetrahedron volumes; `hecke/`: sparsity test of the bounded twists against eta quotients and an f_{a,b,c} matcher; `qm/`: radial limits of the 1,357 bounded census functions and the q → 1/q duality search |
-| `docs/` | `d1151.md` (the double sum d1151, how it was found), `d1151-identity.md` (its identity and proof), `d1151-brief.md` (the brief that led to it); `twists.md` (sign twists of the catalog functions); GitHub Pages site (`index.html`, `explorer-v4.html`, `fingerprints-v3.html`); `formulas.md` (every formula in LaTeX, Unicode, plain text and Mathematica, with equivalent forms and coefficients), `handoff-v1.md` (full account of method and results), `addendum-v2.md` (identities, proofs, resurgence analysis), `addendum-v3.md` (odd-root rule, identities (III), (IV), resurgence at q = i and q → 1, the law with W), `addendum-v4.md` (the W family, identities (V), (VI), converse and mirror laws), `addendum-v5.md` (the laws inside the disk, the third sector), `addendum-v6.md` (one function H behind both sides, Casoratians), `addendum-v7.md` (the bilinear combinations as state integrals), `addendum-v8.md` (the law for F₀\*, F₁\*, identity (VII)), `addendum-v9.md` (𝒥 back to F₀\*, F₁\*; status table), `addendum-v10.md` (the one-sided law as an exact formula with a Borel sum), `addendum-v11.md` (the trivial sector as a state integral with a kernel), `addendum-v12.md` (proof of the exact formula), `addendum-v13.md` (closed form of Φ, the kernel integral as Borel sum on both sides of the real axis), `addendum-v14.md`, `addendum-v15.md`, `addendum-v16.md` (P·J ~ Φ proved on a 220° sector), `addendum-v17.md` (factorial constants; P·J is the Borel sum of Φ), `addendum-v18.md` (the z-family: exact formula, tetrahedron volumes, the limit z → 1), `addendum-v19.md` (asymptotics of the state integrals; the forward laws as theorems), `addendum-v20.md` (exact formula and asymptotics at even roots of unity), `addendum-v21.md` (the same at odd roots of unity), `addendum-v22.md` (the growing state integral for every z; F(z) at even roots of unity), `addendum-v23.md` (bound for the kernel integral at real x; the volume rule at even roots of unity as a theorem), `addendum-v24.md` (z = 1 and z = q: state integrals as S-matrix entries, the fifth-order laws, the Mordell integral), `addendum-v25.md` (the formulas at roots of unity for X = 1, 2, 3), `addendum-v26.md` (corrections after the stress test: analyticity of P·J, the e^{w}-versions, Theorem 7 for 0 ≤ arg x ≤ 60°, measured constants), `addendum-v27.md` (after the second stress test: Theorem 15 in the parameter X·Vol, the sector of Theorem 13 (b), Lemma J for x ≤ 1, Theorem 17 on the unit circle), `addendum-v28.md` (what kind of object f\* is: not mock modular, a one-sided Nahm sum), `addendum-v29.md` (Casoratians of the trivial series with the homogeneous solutions; the state-integral part of the exact formula as an Appell–Lerch type sum), `addendum-v30.md` (the 3 × 3 matrix of state integrals as dual frame⁻¹ · Jacobi factor · q-frame; the q-frame under Γ₀(2); (R3), (R4) of v24 from Ramanujan's last letter), `addendum-v31.md` (the cocycle continues across (−½, 0): proof), `addendum-v32.md` (the cocycle at x = 0: one formula on the whole domain), `addendum-v33.md` (the cocycle for every element of Γ₀(2), `addendum-v34.md` (𝔉(z, y; q) for general y: the exact formula, one frame under S and T, SL₂(ℤ) with two Jacobi variables), `addendum-v35.md` (the same for all y: shifted lines, meromorphic continuation in y, the fixed point y = −q^{1/2}; Theorem 27, the inverse of the matrix of state integrals), `addendum-v36.md` (Theorem 28: the transformation law of the fifth-order φ₀, φ₁ into themselves, with kernel integrals and with Mordell integrals), `addendum-v37.md` (Theorem 29: the cocycle of SL₂(ℤ) with two Jacobi variables and its domain; Theorem 30: the Γ₀(2) cocycle is a cocycle and Λ_g is multiplicative), `addendum-v38.md` (the other side of the real axis: the unique solution of the continued law of φ₀, φ₁ is a false theta pair; ψ₀, ψ₁ become the false theta functions of the Poincaré sphere), `addendum-v39.md` (the sign twist at the fixed point: one rigid and one free direction on each side of the axis; no selected other side), `addendum-v40.md` (the scalar of the sign twist: the S-average of one integer q-series with a scalar law; the series is not identified), `addendum-v41.md` (Theorem 31: the sign twist as two single sums, one rigid and one free, each with a scalar law), `addendum-v42.md` (Theorem 32: the single-sum formula for the whole family; φ₀, φ₁, ψ₀, ψ₁; the relation to Ramanujan's identity of page 27 of the Lost Notebook), `addendum-v43.md` (the odd-even partition function of Andrews and Jang: state-integral formula near q = 1, oscillation with the tetrahedron volume at q = −1), `addendum-v44.md` (the number of odd-even partitions: a second term for Jang's formula and an oscillating parity term, tested to n = 6000), `addendum-v45.md` (the constants in closed form: the formal expansions at q = ±1 to all orders in ℚ(√5) and ℚ(√−3); the parity term seen by plain subtraction), `addendum-v46.md` (Andrews' 1984 paper read in full: Ramanujan's four identities for the odd-even partition function), `addendum-v47.md` (the paper of Folsom–Males–Rolen–Storzer read in full: relation to the partition result; the theta-weighted sums), `odd-even-partitions-note-v2.md` (standalone note for outside readers: the two conjectures on OE(n), evidence, status, relation to the literature); the natural boundary; the Taylor series at 0 and the perturbative series), `psi-star-handoff.md` (status of v3–v27 for a fresh session, updated in place), `psi-star-theorems-v1.md` (the theorems on ψ₁\*, ψ₀\* and their proofs in one place, for referees), `zfamily-theorems-v1.md` (the same for the z-family F(z)), `psi-star-brief.md`, `psi-star-brief-v2.md` (the briefs that led to them), `psi-star-stress-test-brief-v1.md` (brief for an adversarial numerical test of every inequality in the proofs), `psi-star-stress-test-v1.md` (its report: v2–v21, no claim violated, constants measured, findings F1–F5; scripts in `psi_star/stress/`), `psi-star-stress-test-brief-v2.md` (brief for the second round: v22–v25 and what round 1 did not test), `psi-star-stress-test-v2.md` (its report: v22–v26, no claim violated, findings F1–F5; scripts in `psi_star/stress2/`), `related-dual-false-theta.md` (comparison with Jagadale's dual false theta functions and with Costin–Dunne–Saraeb, and open questions), `psi-star-stress-test-brief-v3.md`, `psi-star-stress-test-v3.md` (third round: the matrix chapter v30–v33, with v27–v29; no claim violated, findings F1–F6; scripts in `psi_star/stress3/`) |
+| `docs/` | The documents: overviews, addenda v2–v47, briefs, stress-test reports, comparisons with the literature, and the GitHub Pages site. Listed by topic under [Documents](#documents-docs) below |
 | `psi_star/stress/` | The stress test of the proofs (round 1): one script per block S1–S7, SA, `README.md` with numerical notes, `run_log.txt` |
 | `psi_star/stress2/` | The stress test, round 2 (v22–v26): one script per block (T13a, T13b, T14, J, T15, M, R3′, P3), `README.md` with numerical notes, `run_log.txt` |
 | `psi_star/theorems/` | Sources of the two consolidated documents: for `docs/psi-star-theorems-v1.md` the hand-written overview (`overview.md`) and the script that appends the proofs from the addenda (`assemble.py`); for `docs/zfamily-theorems-v1.md` likewise `overview_zfamily.md` and `assemble_zfamily.py` |
@@ -210,6 +210,85 @@ Questions these papers raise for the project, the first being whether that cross
 | `psi_star/v5/` | Scripts of `docs/addendum-v5.md`, plus independent checks (`check_M.py`, `check_psi_mod.py`, `check_converse_disk.py`) |
 | `psi_star/v4/` | Scripts of `docs/addendum-v4.md`, plus independent checks (`check_V_VI.py`, `check_laws.py`, `conv_trend.py`, `check_W_stokes.py`) |
 | `psi_star/v3/` | Scripts of `docs/addendum-v3.md` (`run_log.txt` is their output), plus the independent checks `check_III_IV.py` and `check_law.py` |
+
+### Documents (`docs/`)
+
+- **Entry points**
+  - `handoff-v1.md`: full account of method and results
+  - `psi-star-handoff.md`: running account of the ψ\* work for a fresh session: one paragraph per addendum, a status table, notation, numerical methods; updated in place
+  - `psi-star-theorems-v1.md`: the theorems on ψ₁\*, ψ₀\* and their proofs in one place, for referees
+  - `zfamily-theorems-v1.md`: the same for the z-family F(z)
+  - `odd-even-partitions-note-v2.md`: standalone note for outside readers: the two conjectures on OE(n), evidence, status, relation to the literature
+  - `formulas.md`: every formula in LaTeX, Unicode, plain text and Mathematica, with equivalent forms and coefficients
+- **Census and first findings**
+  - `d1151.md`: the double sum d1151, how it was found
+  - `d1151-identity.md`: its identity and proof
+  - `d1151-brief.md`: the brief that led to it
+  - `twists.md`: sign twists of the catalog functions
+  - `index.html`, `explorer-v4.html`, `fingerprints-v3.html`: the GitHub Pages site
+- **Addenda** (`addendum-vN.md`; the scripts of vN are in `psi_star/vN/` from v3 on)
+  - *ψ\*: identities and the three laws*
+    - v2: identities, proofs, resurgence analysis
+    - v3: odd-root rule, identities (III), (IV), resurgence at q = i and q → 1, the law with W
+    - v4: the W family, identities (V), (VI), converse and mirror laws
+    - v5: the laws inside the disk, the third sector
+    - v6: one function H behind both sides, Casoratians
+    - v7: the bilinear combinations as state integrals
+    - v8: the law for F₀\*, F₁\*, identity (VII)
+    - v9: 𝒥 back to F₀\*, F₁\*; status table
+  - *The exact formula and its proof*
+    - v10: the one-sided law as an exact formula with a Borel sum
+    - v11: the trivial sector as a state integral with a kernel
+    - v12: proof of the exact formula
+    - v13: closed form of Φ, the kernel integral as Borel sum on both sides of the real axis
+    - v14, v15, v16: P·J ~ Φ proved on a 220° sector
+    - v17: factorial constants; P·J is the Borel sum of Φ
+  - *The z-family; roots of unity*
+    - v18: the z-family: exact formula, tetrahedron volumes, the limit z → 1
+    - v19: asymptotics of the state integrals; the forward laws as theorems
+    - v20: exact formula and asymptotics at even roots of unity
+    - v21: the same at odd roots of unity
+    - v22: the growing state integral for every z; F(z) at even roots of unity
+    - v23: bound for the kernel integral at real x; the volume rule at even roots of unity as a theorem
+    - v24: z = 1 and z = q: state integrals as S-matrix entries, the fifth-order laws, the Mordell integral
+    - v25: the formulas at roots of unity for X = 1, 2, 3
+  - *Corrections after the stress tests; what kind of object f\* is*
+    - v26: corrections after the stress test: analyticity of P·J, the e^{w}-versions, Theorem 7 for 0 ≤ arg x ≤ 60°, measured constants
+    - v27: after the second stress test: Theorem 15 in the parameter X·Vol, the sector of Theorem 13 (b), Lemma J for x ≤ 1, Theorem 17 on the unit circle
+    - v28: what kind of object f\* is: not mock modular, a one-sided Nahm sum
+    - v29: Casoratians of the trivial series with the homogeneous solutions; the state-integral part of the exact formula as an Appell–Lerch type sum
+  - *The matrix of state integrals and its cocycle*
+    - v30: the 3 × 3 matrix of state integrals as dual frame⁻¹ · Jacobi factor · q-frame; the q-frame under Γ₀(2); (R3), (R4) of v24 from Ramanujan's last letter
+    - v31: the cocycle continues across (−½, 0): proof
+    - v32: the cocycle at x = 0: one formula on the whole domain
+    - v33: the cocycle for every element of Γ₀(2); the natural boundary; the Taylor series at 0 and the perturbative series
+  - *The second variable, SL₂(ℤ), the fixed point φ₀, φ₁, the other side of the axis*
+    - v34: 𝔉(z, y; q) for general y: the exact formula, one frame under S and T, SL₂(ℤ) with two Jacobi variables
+    - v35: the same for all y: shifted lines, meromorphic continuation in y, the fixed point y = −q^{1/2}; Theorem 27, the inverse of the matrix of state integrals
+    - v36: Theorem 28: the transformation law of the fifth-order φ₀, φ₁ into themselves, with kernel integrals and with Mordell integrals
+    - v37: Theorem 29: the cocycle of SL₂(ℤ) with two Jacobi variables and its domain; Theorem 30: the Γ₀(2) cocycle is a cocycle and Λ_g is multiplicative
+    - v38: the other side of the real axis: the unique solution of the continued law of φ₀, φ₁ is a false theta pair; ψ₀, ψ₁ become the false theta functions of the Poincaré sphere
+  - *The sign twist; the single-sum formula*
+    - v39: the sign twist at the fixed point: one rigid and one free direction on each side of the axis; no selected other side
+    - v40: the scalar of the sign twist: the S-average of one integer q-series with a scalar law; the series is not identified
+    - v41: Theorem 31: the sign twist as two single sums, one rigid and one free, each with a scalar law
+    - v42: Theorem 32: the single-sum formula for the whole family; φ₀, φ₁, ψ₀, ψ₁; the relation to Ramanujan's identity of page 27 of the Lost Notebook
+  - *The odd-even partitions*
+    - v43: the odd-even partition function of Andrews and Jang: state-integral formula near q = 1, oscillation with the tetrahedron volume at q = −1
+    - v44: the number of odd-even partitions: a second term for Jang's formula and an oscillating parity term, tested to n = 6000
+    - v45: the constants in closed form: the formal expansions at q = ±1 to all orders in ℚ(√5) and ℚ(√−3); the parity term seen by plain subtraction
+    - v46: Andrews' 1984 paper read in full: Ramanujan's four identities for the odd-even partition function
+    - v47: the paper of Folsom–Males–Rolen–Storzer read in full: relation to the partition result; the theta-weighted sums
+- **Briefs and stress tests**
+  - `psi-star-brief.md`, `psi-star-brief-v2.md`: the two briefs that started the work on ψ₀\*, ψ₁\*
+  - `psi-star-stress-test-brief-v1.md`: brief for an adversarial numerical test of every inequality in the proofs
+  - `psi-star-stress-test-v1.md`: its report: v2–v21, no claim violated, constants measured, findings F1–F5; scripts in `psi_star/stress/`
+  - `psi-star-stress-test-brief-v2.md`: brief for the second round: v22–v25 and what round 1 did not test
+  - `psi-star-stress-test-v2.md`: its report: v22–v26, no claim violated, findings F1–F5; scripts in `psi_star/stress2/`
+  - `psi-star-stress-test-brief-v3.md`, `psi-star-stress-test-v3.md`: third round: the matrix chapter v30–v33, with v27–v29; no claim violated, findings F1–F6; scripts in `psi_star/stress3/`
+- **Comparisons with the literature**
+  - `related-ggmw.md`: comparison of ψ₁\* and the z-family with Garoufalidis–Gu–Mariño–Wheeler (the figure-eight knot)
+  - `related-dual-false-theta.md`: comparison with Jagadale's dual false theta functions and with Costin–Dunne–Saraeb, and open questions
 
 ## Reproducing
 
