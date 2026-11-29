@@ -109,7 +109,7 @@ This is the picture of the stress test's P3.9 and P3.10, now with all constants.
 | −iCl₂/8 | (3(2 − √3))^{−1/4} = 1.0561037 | −(1/3 − 77√3/216)·i | −89449/31104 + 647√3/648 | (1281421/93312 − 1342779241√3/100776960)·i |
 
 - The stress test found the two moduli numerically (C₊, C₋ with C₋² ± |C₊|² = √2, √(2/3)).
-- **Literature.** The two constants are 2γ^∓ of Theorem 1.2 (3) of Folsom–Males–Rolen–Storzer (arXiv:2305.16654) for v₁(q), and c₁/c₀, c₂/c₀ are their two published coefficients with z = −w (reproduced in v47). So the two exponentials of 𝒪 at q = i carry the same series as those of v₁ at fourth roots, as far as these are published. c₃/c₀ and c₄/c₀ (in the run log) are not in their paper.
+- **Literature.** The two constants are 2γ^∓ of Theorem 1.2 (3) of Folsom–Males–Rolen–Storzer (arXiv:2305.16654) for v₁(q), and c₁/c₀, c₂/c₀ are their two published coefficients with z = −w (reproduced in v47). So the two exponentials of 𝒪 at q = i carry the same series as those of v₁ at fourth roots, as far as these are published. c₃/c₀ and c₄/c₀ (in the run log) are not in their paper. Stress test round 4b (`docs/psi-star-stress-test-v4b.md`, written while this addendum was in progress) makes the same identification of the constants from its own fits.
 
 **N = 6, ζ = e(1/6)**:
 
@@ -150,8 +150,8 @@ All limits below are taken by Richardson extrapolation in 1/j (`b1_borel.py`).
 
 | point | series | S | prediction | found |
 |---|---|---|---|---|
-| q = 1 | 70 terms | −2π²/5 | c_j·S^j/(c₀Γ(j)) → 1/π | 0.31830988618379 73 (1/π to 7·10⁻¹⁵) |
-| q = −1 | E = iCl₂/2, 46 terms | iCl₂ | modulus 1/(2π) | to 10⁻¹³ |
+| q = 1 | 70 terms | −2π²/5 | c_j·S^j/(c₀Γ(j)) → 1/π | 0.3183098861837973 (relative 2·10⁻¹⁴) |
+| q = −1 | E = iCl₂/2, 46 terms | iCl₂ | modulus 1/(2π) | to 5·10⁻¹⁵ |
 | q = i | E = −iCl₂/8, 40 terms | −iCl₂/4 | \|c₀′/(2πc₀)\| = 0.0823846607888 | to 2·10⁻¹⁴ |
 | q = i | E = +iCl₂/8, 40 terms | +iCl₂/4 | 0.307463739828 | to 2·10⁻¹⁵ |
 | q = e(1/6) | E = −iCl₂/18 (partner has c₀′ = 0), 34 terms | −iCl₂/9 | c_j·S^{j−1}/(c₀Γ(j−1)) → c₁′/(2πi·c₀) | to 10⁻¹² |
@@ -281,7 +281,7 @@ Checked with the state integrals by quadrature at five x (|p| from 7·10⁻¹⁸
 4. **An exact formula.** With primary and dual terms the sum reproduces OE(n) to within 1 for n ≤ 2001. Whether the full sum converges to OE(n), as Rademacher's series does for p(n), is open. The dual terms show that it cannot be a sum of primary terms only.
 5. **The constants at odd N** as algebraic integers (§3), and a closed formula for c₀(ζ) in general.
 6. **The zero at sixth roots** (§4): a structural reason.
-7. **The theta-weighted sums of v47**: the same sum over roots of unity for c(n) and for the coefficients of P.
+7. **The theta-weighted sums of v47**: the same sum over roots of unity for c(n) and for the coefficients of P. Round 4b finds numerically that P has exponentials only at the orders 6 and 10 (presumably all orders ≡ 2 mod 4), with the exponents ±2iCl₂/N² of §3. By θ₄·𝒪 = v₁(−q) − 2P this fits the picture here: v₁(−q) carries the orders divisible by 4 and P the orders ≡ 2 mod 4. The expansions of §1 times those of θ₄ should give its constants; not done.
 
 ---
 
