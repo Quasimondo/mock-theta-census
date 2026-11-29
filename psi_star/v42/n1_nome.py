@@ -10,6 +10,7 @@
          G(1) (-q;-q)_inf = sum q^(2n^2+n)/(-q^2;q^2)_n + 2 sum_(n >= 1) q^(n^2) (-q^2;q^2)_(n-1)
        and its reading:  the right side is the bilateral series  sum over all integers n of q^(2n^2+n)/(-q^2;q^2)_n
    (4) Dixit-Kumar, Corollary 1.8
+   (5) the coefficients of G(1) (odd-even partitions) and Jang's asymptotic formula
 Usage: python3 n1_nome.py [order]"""
 import sys
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 200
@@ -83,3 +84,8 @@ while m*(m - 1)//2 <= N: Gm = add(Gm, mul(mono(m*(m - 1)//2), IDEN[m])); m += 1
 rhs = [0]*(N + 1); R = [0]*(N + 1); n = 1
 while n*(n - 1)//2 <= N: R = add(R, IDEN[n - 1], (-1)**(n - 1)); rhs = add(rhs, mul(mono(n*(n - 1)//2), R), -2*(-1)**n); n += 1
 print("(4) Dixit-Kumar, Corollary 1.8:", add(mul(b1, Gm), mul(b2, G(1, 0)), -1) == rhs)
+print("(5) G(1) = sum q^(m(m+1)/2)/(q^2;q^2)_m, the generating function of odd-even partitions (Andrews; Jang, arXiv:1703.01837):", G(1, 0)[:30])
+import math
+g = G(1, 0)
+print("    OE(n) against Jang's asymptotic formula e^(pi sqrt(n/5))/(2 sqrt(5) n^(3/4)), ratio at n = 50, 100, 150, 200:",
+      [round(g[n]/(math.exp(math.pi*math.sqrt(n/5))/(2*math.sqrt(5)*n**0.75)), 4) for n in (50, 100, 150, 200) if n <= N])
