@@ -1,0 +1,21 @@
+(a) Lemma W2 exactly: 0 < C <= 300, D in [-2C, 2C] coprime, three (A, B) each
+   328779 matrices, 4498347 applications of S (longest word 300): failed steps 0, reproduction 0, n_j < 1 inside 0, a partial form not positive on x > -D/C 0
+   word of ((1, 0), (2, 1)): [1, 2, 1]
+   word of ((17, 5), (44, 13)): [1, 2, 3, 4, 2, 2, 1]
+   word of ((2, 1), (3, 2)): [1, 3, 1]
+   [24 s]
+
+(b) Theorem 29 (i) along long words, generic kappa (20 digits)
+   g = ((1, 0), (4, 1))   4 S, x = (-0.15 + 0.4j) min Im of the moduli 0.23: 1.7e-19  [2 s]
+   g = ((2, 1), (9, 5))   5 S, x = (-0.456 + 0.1j) min Im of the moduli 0.09: 7.1e-19  [5 s]
+   g = ((1, -1), (5, -4)) 5 S, x = (0.9 + 0.2j)   min Im of the moduli 0.20: 1.4e-19  [3 s]
+   g = ((9, 11), (13, 16)) 5 S, x = (-1.13 + 0.1j) min Im of the moduli 0.10: 7.9e-19  [8 s]
+   g = ((7, -5), (10, -7)) 4 S, x = (0.8 + 0.2j)   min Im of the moduli 0.16: 1.1e-19  [2 s]
+   g = ((2, 1), (3, 2)) at x = (-0.5 + 0.06j) (moduli (0.5 + 0.06j), (1.03 + 0.237j)), 30 digits: 3.8e-30  [3 s]
+
+(c) y = -q, g = (1 0; 2 1): Omega_g^ = Omega_gamma M; det Omega_g^ near x = -1/4 (20 digits)
+   two points: |Omega_g^ - Omega_gamma M| / |Omega_g^| and the end point (z' q', -1/q', x'): 1.5e-19
+   |det Omega| at x = -1/4 + eps + 0.002i: eps=0.040: 1.560e+00, eps=0.020: 4.390e-01, eps=0.010: 1.185e-01, eps=0.005: 3.376e-02  (ratios 3.55, 3.70, 3.51; 4 for a double zero)
+   winding number of det Omega on |x + 1/4| = 0.02 (24 points, both half-planes): 2.000
+
+run time 640 s

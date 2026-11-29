@@ -1,0 +1,25 @@
+(a) the sector: line search (4000 angles, plus angles 1e-4 .. 1e-15 from both ends) against the cone condition
+   504 kappa (144 within 1e-3 or 1e-6 of the boundary) at 6 moduli: mismatches 0
+   h(s_k) - h(-c_b) = Re(e^{i(d-beta)} u)/|b| at 200 random points: 7.9e-31
+   Lemma L (ii): 1800 (x, kappa, d, k): admissible for k but not k + 1: 0
+
+(b) Theorem Y', k = 0, outside the sector, along the outward normal of each boundary ray (20 digits)
+   x = (0.5 + 0.4j)   7e-21 7e-21 (RuntimeError) (RuntimeError) (RuntimeError) 3e-20 9e-21 2e-21 1e-20 (RuntimeError)   (distance 0.3 .. 0.003 on both rays; max 2.6e-20)
+   x = (-0.6 + 0.3j)  6e-21 1e-21 (RuntimeError) (RuntimeError) (RuntimeError) 8e-21 3e-21 6e-21 5e-21 (RuntimeError)   (distance 0.3 .. 0.003 on both rays; max 7.7e-21)
+   x = (0.08 + 0.06j) 2e-20 2e-20 2e-20 (RuntimeError) (RuntimeError) 2e-20 1e-20 1e-20 2e-20 (RuntimeError)   (distance 0.3 .. 0.003 on both rays; max 2.4e-20)
+   x = (3.0 + 4.0j)   2e-20 (RuntimeError) (RuntimeError) (RuntimeError) (RuntimeError) 4e-19 4e-19 3e-19 (RuntimeError) (RuntimeError)   (distance 0.3 .. 0.003 on both rays; max 4.5e-19)
+   12 random (a, kappa, x) outside the sector: max 8.1e-20
+
+(c) the tails k = 1, 2, 3, -1, -2 (20 digits)
+   x = (0.5 + 0.4j) kappa = (-1.2 + 0.3j)  in sector: True  k=0: - k=1: 3e-21 k=2: 2e-21 k=3: 3e-21 k=-1: - k=-2: -
+   x = (0.5 + 0.4j) kappa = (0.2 + 0.12j)  in sector: False k=0: 1e-21 k=1: 1e-21 k=2: 9e-22 k=3: 8e-22 k=-1: 1e-21 k=-2: 2e-21
+   x = (-0.5 + 0.5j) kappa = (0.6 - 0.4j)   in sector: False k=0: 2e-20 k=1: 4e-21 k=2: 5e-21 k=3: 5e-21 k=-1: 2e-20 k=-2: 2e-20
+   x = (0.3 + 0.6j) kappa = (-0.9 - 0.5j)  in sector: True  k=0: - k=1: 1e-21 k=2: 4e-22 k=3: 9e-22 k=-1: - k=-2: -
+
+(d) Proposition M: the poles y = q^{m+1}, kappa0 = (m + 1/2) x + n + 1/2 (20 digits)
+   (m, n) = (0, 0):  eps=1e-03: |res| 2.54e-01, quad/series - 1 = 4e-03, lower 2e-21;  eps=1e-05: |res| 2.54e-01, quad/series - 1 = 4e-05, lower 2e-21;  eps=1e-07: |res| 2.54e-01, quad/series - 1 = 4e-07, lower 1e-22;
+   (m, n) = (0, 1):  eps=1e-03: |res| 2.99e-01, quad/series - 1 = 3e-03, lower 2e-21;  eps=1e-05: |res| 2.98e-01, quad/series - 1 = 3e-05, lower 4e-22;  eps=1e-07: |res| 2.98e-01, quad/series - 1 = 3e-07, lower 0e+00;
+   (m, n) = (1, 0):  eps=1e-03: |res| 2.28e-01, quad/series - 1 = 4e-03, lower 0e+00;  eps=1e-05: |res| 2.27e-01, quad/series - 1 = 4e-05, lower 4e-22;  eps=1e-07: |res| 2.27e-01, quad/series - 1 = 4e-07, lower 0e+00;
+   (the residue tends to a constant: a simple pole, and its value is the one of the dual series)
+
+run time 246 s

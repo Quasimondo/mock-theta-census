@@ -1,0 +1,21 @@
+(a) N three ways (20 digits); relative differences
+   tau = (0.3 + 0.8j)   |N| = 2.94e-01: kernel 1.8e-21, Mordell 4.9e-21  [0 s]
+   tau = (-0.4 + 0.6j)  |N| = 3.15e-01: kernel 4.7e-21, Mordell 3.6e-21  [1 s]
+   tau = (0.0 + 1.0j)   |N| = 2.76e-01: kernel 4.6e-21, Mordell 3.1e-21  [0 s]
+   tau = (0.9 + 0.5j)   |N| = 2.81e-01: kernel 8.4e-22, Mordell 4.1e-21  [0 s]
+   tau = (0.2 + 0.35j)  |N| = 3.87e-01: kernel 2.2e-21, Mordell 4.1e-21  [0 s]
+   tau = (0.3 + 0.1j)   |N| = 4.35e-01: kernel 2.0e-21, Mordell 1.9e-21  [1 s]
+   tau = (-0.6 + 0.05j) |N| = 3.54e-01: kernel 2.0e-20, Mordell 1.9e-21  [201 s]
+   tau = (0.5 + 0.03j)  |N| = 3.79e-01: kernel 1.7e-21, Mordell 3.8e-21  [1 s]
+   tau = (3.0 + 4.0j)   |N| = 1.96e-01: kernel 1.3e-20, Mordell 4.4e-21  [0 s]
+   tau = (0.05 + 0.1j)  |N| = 5.72e-01: kernel 3.5e-21, Mordell 2.8e-21  [1 s]
+   tau = (-2.5 + 0.4j)  |N| = 2.31e-01: kernel 1.4e-20, Mordell 3.1e-21  [18 s]
+
+(b) the period relation N(tau) + (-i tau)^{-1/2} S N(-1/tau) = 0, from the kernel integrals
+   four tau: 8.3e-21
+
+(c) the matrix identity exactly in Q(zeta_240)
+   check sqrt5^2 = 5: True ; S^2 = 1: True ; D1 S D S D1 = e^{-pi i/4} S: True
+   numerically sqrt5 from the Gauss sum: (2.23606797749979+6.776263578034403e-21j)
+
+run time 236 s

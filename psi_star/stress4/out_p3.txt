@@ -1,0 +1,171 @@
+(a) Proposition J: e^{pi i u_k^2/2} I(u_k)/c = sum_n (-1)^n i^n p^{n^2/2+n-kn/2}/(p^2;p^2)_n G((-1)^n i^k; q), q = e^{pi i x}
+    (p^alpha = e^{-pi i alpha/x}; a principal power p**(1/2) gives a wrong sign for even k and odd n, and with it an apparent failure of 0.2 to 1.0 at x = +-0.7 + 0.3i)
+   x = 0.3+0.8i   k = -1 (25 digits): full sum 9.1e-27; one-term error |lhs - G(i^k)|/|lhs| = 8.96e-04, /|n=1 term| = 1.000027; |lhs - two terms|/|n=2 term| = 1.000001  [0 s]
+   x = 0.3+0.8i   k =  0 (25 digits): full sum 2.5e-26; one-term error |lhs - G(i^k)|/|lhs| = 5.22e-03, /|n=1 term| = 0.999991; |lhs - two terms|/|n=2 term| = 1.000005  [0 s]
+   x = 0.3+0.8i   k =  1 (25 digits): full sum 1.7e-26; one-term error |lhs - G(i^k)|/|lhs| = 3.78e-02, /|n=1 term| = 0.999455; |lhs - two terms|/|n=2 term| = 1.000027  [0 s]
+   x = 0.3+0.8i   k =  2 (25 digits): full sum 7.4e-27; one-term error |lhs - G(i^k)|/|lhs| = 2.12e-01, /|n=1 term| = 0.995429; |lhs - two terms|/|n=2 term| = 0.999991  [0 s]
+   x = 0.3+0.8i   k =  3 (25 digits): full sum 6.0e-26; one-term error |lhs - G(i^k)|/|lhs| = 6.19e-01, /|n=1 term| = 0.964214; |lhs - two terms|/|n=2 term| = 0.999455  [0 s]
+   x = 0.7+0.3i   k = -1 (25 digits): full sum 2.4e-26; one-term error |lhs - G(i^k)|/|lhs| = 2.06e-02, /|n=1 term| = 1.015007; |lhs - two terms|/|n=2 term| = 0.999910  [0 s]
+   x = 0.7+0.3i   k =  0 (25 digits): full sum 1.0e-26; one-term error |lhs - G(i^k)|/|lhs| = 1.17e-01, /|n=1 term| = 0.993256; |lhs - two terms|/|n=2 term| = 0.995603  [0 s]
+   x = 0.7+0.3i   k =  1 (25 digits): full sum 1.8e-26; one-term error |lhs - G(i^k)|/|lhs| = 3.31e-01, /|n=1 term| = 0.980278; |lhs - two terms|/|n=2 term| = 1.015025  [0 s]
+   x = 0.7+0.3i   k =  2 (25 digits): full sum 3.4e-26; one-term error |lhs - G(i^k)|/|lhs| = 5.03e-01, /|n=1 term| = 1.005386; |lhs - two terms|/|n=2 term| = 0.993238  [0 s]
+   x = 0.7+0.3i   k =  3 (25 digits): full sum 5.8e-26; one-term error |lhs - G(i^k)|/|lhs| = 5.38e-01, /|n=1 term| = 1.146236; |lhs - two terms|/|n=2 term| = 0.980251  [0 s]
+   x = -0.7+0.3i  k = -1 (25 digits): full sum 1.9e-26; one-term error |lhs - G(i^k)|/|lhs| = 7.24e-02, /|n=1 term| = 0.997311; |lhs - two terms|/|n=2 term| = 1.002435  [0 s]
+   x = -0.7+0.3i  k =  0 (25 digits): full sum 1.3e-26; one-term error |lhs - G(i^k)|/|lhs| = 1.17e-01, /|n=1 term| = 1.006947; |lhs - two terms|/|n=2 term| = 1.004396  [0 s]
+   x = -0.7+0.3i  k =  1 (25 digits): full sum 2.3e-26; one-term error |lhs - G(i^k)|/|lhs| = 1.18e-01, /|n=1 term| = 1.059542; |lhs - two terms|/|n=2 term| = 0.997306  [0 s]
+   x = -0.7+0.3i  k =  2 (25 digits): full sum 1.9e-26; one-term error |lhs - G(i^k)|/|lhs| = 2.56e-01, /|n=1 term| = 1.010771; |lhs - two terms|/|n=2 term| = 1.006964  [0 s]
+   x = -0.7+0.3i  k =  3 (25 digits): full sum 3.6e-26; one-term error |lhs - G(i^k)|/|lhs| = 1.02e+00, /|n=1 term| = 0.911114; |lhs - two terms|/|n=2 term| = 1.059580  [0 s]
+   x = -1.5+0.4i  k = -1 (45 digits): full sum 2.0e-46; one-term error |lhs - G(i^k)|/|lhs| = 1.57e-01, /|n=1 term| = 0.958657; |lhs - two terms|/|n=2 term| = 1.072107  [3 s]
+   x = -1.5+0.4i  k =  0 (45 digits): full sum 2.8e-46; one-term error |lhs - G(i^k)|/|lhs| = 2.28e-01, /|n=1 term| = 0.798163; |lhs - two terms|/|n=2 term| = 1.030980  [2 s]
+   x = -1.5+0.4i  k =  1 (45 digits): full sum 5.2e-47; one-term error |lhs - G(i^k)|/|lhs| = 4.31e-01, /|n=1 term| = 0.925752; |lhs - two terms|/|n=2 term| = 0.898566  [2 s]
+   x = -1.5+0.4i  k =  2 (45 digits): full sum 3.5e-46; one-term error |lhs - G(i^k)|/|lhs| = 4.32e-01, /|n=1 term| = 1.271829; |lhs - two terms|/|n=2 term| = 0.761666  [2 s]
+   x = -1.5+0.4i  k =  3 (45 digits): full sum 3.6e-46; one-term error |lhs - G(i^k)|/|lhs| = 6.00e-01, /|n=1 term| = 1.847708; |lhs - two terms|/|n=2 term| = 0.949027  [2 s]
+   eps = 1        k = -1 (36 digits): full sum 2.0e-37; one-term error |lhs - G(i^k)|/|lhs| = 2.68e-09, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 1        k =  0 (32 digits): full sum 1.0e-33; one-term error |lhs - G(i^k)|/|lhs| = 1.58e-07, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 1        k =  1 (27 digits): full sum 1.8e-28; one-term error |lhs - G(i^k)|/|lhs| = 5.17e-05, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 1        k =  2 (25 digits): full sum 6.2e-26; one-term error |lhs - G(i^k)|/|lhs| = 1.70e-02, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 1        k =  3 (25 digits): full sum 1.7e-25; one-term error |lhs - G(i^k)|/|lhs| = 5.35e-01, /|n=1 term| = 0.999961; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.5      k = -1 (57 digits): full sum 2.7e-58; one-term error |lhs - G(i^k)|/|lhs| = 7.16e-18, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.5      k =  0 (49 digits): full sum 3.3e-51; one-term error |lhs - G(i^k)|/|lhs| = 2.04e-14, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.5      k =  1 (40 digits): full sum 2.2e-41; one-term error |lhs - G(i^k)|/|lhs| = 2.68e-09, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.5      k =  2 (32 digits): full sum 5.3e-33; one-term error |lhs - G(i^k)|/|lhs| = 3.51e-04, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.5      k =  3 (25 digits): full sum 3.3e-25; one-term error |lhs - G(i^k)|/|lhs| = 5.08e-01, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.2      k = -1 (122 digits): full sum 4.1e-123; one-term error |lhs - G(i^k)|/|lhs| = 1.37e-43, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [1 s]
+   eps = 0.2      k =  0 (100 digits): full sum 6.0e-103; one-term error |lhs - G(i^k)|/|lhs| = 5.24e-35, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.2      k =  1 (79 digits): full sum 2.4e-80; one-term error |lhs - G(i^k)|/|lhs| = 3.70e-22, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.2      k =  2 (57 digits): full sum 1.2e-57; one-term error |lhs - G(i^k)|/|lhs| = 2.62e-09, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [1 s]
+   eps = 0.2      k =  3 (36 digits): full sum 9.8e-36; one-term error |lhs - G(i^k)|/|lhs| = 3.23e+00, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [1 s]
+   eps = 0.1      k = -1 (130 digits): full sum 1.7e-130; one-term error |lhs - G(i^k)|/|lhs| = 1.88e-86, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = n=2 term below precision (5e-215)  [4 s]
+   eps = 0.1      k =  0 (130 digits): full sum 8.8e-131; one-term error |lhs - G(i^k)|/|lhs| = 2.65e-69, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = n=2 term below precision (4e-172)  [1 s]
+   eps = 0.1      k =  1 (130 digits): full sum 1.7e-130; one-term error |lhs - G(i^k)|/|lhs| = 1.37e-43, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = n=2 term below precision (3e-129)  [4 s]
+   eps = 0.1      k =  2 (100 digits): full sum 2.9e-100; one-term error |lhs - G(i^k)|/|lhs| = 7.08e-18, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [4 s]
+   eps = 0.1      k =  3 (57 digits): full sum 1.1e-57; one-term error |lhs - G(i^k)|/|lhs| = 1.18e+00, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [4 s]
+   eps = 0.05     k = -1 (130 digits): full sum 8.9e-131; one-term error |lhs - G(i^k)|/|lhs| = 8.88e-131, /|n=1 term| = n=1 term below precision (4e-172); |lhs - two terms|/|n=2 term| = n=2 term below precision (0e+00)  [9 s]
+   eps = 0.05     k =  0 (130 digits): full sum 1.8e-130; one-term error |lhs - G(i^k)|/|lhs| = 1.75e-130, /|n=1 term| = n=1 term below precision (7e-138); |lhs - two terms|/|n=2 term| = n=2 term below precision (0e+00)  [2 s]
+   eps = 0.05     k =  1 (130 digits): full sum 8.9e-131; one-term error |lhs - G(i^k)|/|lhs| = 1.88e-86, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = n=2 term below precision (7e-258)  [8 s]
+   eps = 0.05     k =  2 (130 digits): full sum 2.3e-130; one-term error |lhs - G(i^k)|/|lhs| = 5.09e-35, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = n=2 term below precision (4e-172)  [18 s]
+   eps = 0.05     k =  3 (100 digits): full sum 8.6e-100; one-term error |lhs - G(i^k)|/|lhs| = 5.01e-01, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [54 s]
+
+(b) the coefficients of v45 §0 by polynomial interpolation in eps at Chebyshev nodes: O on [1/1000, 1/250], degree 110, 300 digits; G(i) on [1/2000, 1/500], degree 150, 820 digits (about 430 digits cancel); a second fit on a smaller interval with degree - 10 gives the error
+   O: fitted [8 s]
+   G(i): fitted [101 s]
+   O: coefficient j, agreement of the two fits (digits), the stated value (v45 §0, j <= 4), the identification:
+     j =  0: 176.1 digits; stated: 2.8e-186 field part off by 0e+00; 1/1 (denominator smooth (primes <= 13), 1-digit numerator; residual 3e-186)
+     j =  1: 170.2 digits; stated: 2.7e-180 field part off by 0e+00; sqrt5 * -1/40 (denominator smooth (primes <= 13), 1-digit numerator; residual 3e-180)
+     j =  2: 165.3 digits; stated: 2.0e-175 field part off by 0e+00; 69/3200 (denominator smooth (primes <= 13), 2-digit numerator; residual 2e-175)
+     j =  3: 160.8 digits; stated: 7.9e-171 field part off by 0e+00; sqrt5 * -1669/384000 (denominator smooth (primes <= 13), 4-digit numerator; residual 8e-171)
+     j =  4: 156.5 digits; stated: 1.4e-166 field part off by 0e+00; 155187/20480000 (denominator smooth (primes <= 13), 6-digit numerator; residual 1e-166)
+     j =  5: 152.5 digits;                 field part off by 0e+00; sqrt5 * -42126361/12288000000 (denominator smooth (primes <= 13), 8-digit numerator; residual 1e-162)
+     j =  6: 148.7 digits;                 field part off by 0e+00; 9602784703/983040000000 (denominator smooth (primes <= 13), 10-digit numerator; residual 1e-158)
+     j =  7: 145.1 digits;                 field part off by 0e+00; sqrt5 * -5501862406909/825753600000000 (denominator smooth (primes <= 13), 13-digit numerator; residual 5e-155)
+     j =  8: 141.5 digits;                 field part off by 0e+00; 2334397873693307/88080384000000000 (denominator smooth (primes <= 13), 16-digit numerator; residual 2e-151)
+     j =  9: 138.1 digits;                 field part off by 0e+00; sqrt5 * -2290622213359697521/95126814720000000000 (denominator smooth (primes <= 13), 19-digit numerator; residual 5e-148)
+     j = 10: 134.8 digits;                 field part off by 0e+00; 520072922618440789261/4227858432000000000000 (denominator smooth (primes <= 13), 21-digit numerator; residual 1e-144)
+     j = 11: 131.6 digits;                 field part off by 0e+00; sqrt5 * -2337143880278597132871349/16742319390720000000000000 (denominator smooth (primes <= 13), 25-digit numerator; residual 2e-141)
+     j = 12: 128.4 digits;                 field part off by 0e+00; 2333331578194316198254705027/2678771102515200000000000000 (denominator smooth (primes <= 13), 28-digit numerator; residual 3e-138)
+     j = 13: 125.4 digits;                 field part off by 0e+00; sqrt5 * .../... (denominator smooth (primes <= 13), 31-digit numerator; residual 3e-135)
+     j = 14: 122.4 digits;                 field part off by 0e+00; .../... (denominator smooth (primes <= 13), 34-digit numerator; residual 3e-132)
+     j = 15: 119.5 digits;                 field part off by 0e+00; sqrt5 * .../... (denominator smooth (primes <= 13), 38-digit numerator; residual 3e-129)
+     j = 16: 116.6 digits;                 field part off by 0e+00; .../... (denominator smooth (primes <= 13), 41-digit numerator; residual 2e-126)
+   O: alpha_{j+1}/(j alpha_j) for j = 8..15: -0.25395, -0.25384, -0.25375, -0.25368, -0.25363, -0.25359, -0.25355, -0.25352
+   G(i): coefficient j, agreement of the two fits (digits), the stated value (v45 §0, j <= 4), the identification:
+     j =  0: 180.3 digits; stated: 3.4e-187 field part off by 9e-188; 1/1 (denominator smooth (primes <= 13), 1-digit numerator; residual 3e-187)
+     j =  1: 174.2 digits; stated: 3.8e-181 field part off by 4e-181; i sqrt3 * -17/216 (denominator smooth (primes <= 13), 2-digit numerator; residual 1e-181)
+     j =  2: 169.4 digits; stated: 2.8e-176 field part off by 7e-177; -4321/31104 (denominator smooth (primes <= 13), 4-digit numerator; residual 3e-176)
+     j =  3: 165.0 digits; stated: 6.5e-172 field part off by 6e-172; i sqrt3 * 16874869/100776960 (denominator smooth (primes <= 13), 8-digit numerator; residual 2e-172)
+     j =  4: 161.0 digits; stated: 8.0e-168 field part off by 2e-168; 25218124997/29023764480 (denominator smooth (primes <= 13), 11-digit numerator; residual 8e-168)
+     j =  5: 157.1 digits;                 field part off by 6e-164; i sqrt3 * -87375818709047/43883931893760 (denominator smooth (primes <= 13), 14-digit numerator; residual 2e-164)
+     j =  6: 153.5 digits;                 field part off by 8e-161; -1618073659810121219/94789292890521600 (denominator smooth (primes <= 13), 19-digit numerator; residual 3e-160)
+     j =  7: 150.0 digits;                 field part off by 1e-156; i sqrt3 * 1196923209050283433141/20474487264352665600 (denominator smooth (primes <= 13), 22-digit numerator; residual 3e-157)
+     j =  8: 146.6 digits;                 field part off by 7e-154; 1179506969830500283442963/1684757809181019340800 (denominator smooth (primes <= 13), 25-digit numerator; residual 2e-153)
+     j =  9: 143.3 digits;                 field part off by 5e-150; i sqrt3 * .../1260940134703442115428352000 (denominator smooth (primes <= 13), 31-digit numerator; residual 1e-150)
+     j = 10: 140.2 digits;                 field part off by 2e-147; .../... (denominator smooth (primes <= 13), 35-digit numerator; residual 8e-147)
+     j = 11: 137.1 digits;                 field part off by 1e-143; i sqrt3 * .../... (denominator smooth (primes <= 13), 39-digit numerator; residual 3e-144)
+     j = 12: 134.1 digits;                 field part off by 3e-141; .../... (denominator smooth (primes <= 13), 44-digit numerator; residual 1e-140)
+     j = 13: 131.2 digits;                 field part off by 9e-138; i sqrt3 * .../... (denominator smooth (primes <= 13), 46-digit numerator; residual 3e-138)
+     j = 14: 128.3 digits;                 field part off by 2e-135; .../... (denominator smooth (primes <= 13), 50-digit numerator; residual 7e-135)
+     j = 15: 125.5 digits;                 field part off by 4e-132; i sqrt3 * .../... (denominator NOT smooth, 58-digit numerator; residual 1e-132)
+     j = 16: 122.8 digits;                 field part off by 7e-130; .../... (denominator smooth (primes <= 13), 62-digit numerator; residual 3e-129)
+   G(i): alpha_{j+1}/(j alpha_j) for j = 8..15: (-4.8476e-150 - 0.9872j), (-2.1679e-147 - 0.98681j), (9.7481e-144 - 0.98653j), (2.944e-141 - 0.98632j), (-9.1096e-138 - 0.98616j), (-1.9753e-135 - 0.98603j), (4.4294e-132 - 0.98593j), (7.2076e-130 - 0.98585j)
+   ratios at j = 20, 40, 59 for O: -0.25342968, -0.25333629, -0.25331852; for G(i): (-2.1020281e-116 - 0.98560434j), (-1.8971987e-74 - 0.98536164j), (4.9718858e-45 - 0.98531692j)
+   limits (Richardson in 1/j from j = 45): O: -0.253302959098; G(i): (1.54900497198e-49 - 0.985278358563j)
+   candidates: -1/Cl2 i = (0.0 - 0.985278358562j); -2/(4 pi^2/5) = -5/(2 pi^2) = -0.253302959106; -10/(4 pi^2) = -0.253302959106
+   Borel singularity S = 1/limit: O: -3.94784176055; G(i): (1.59564003506e-49 + 1.01494160641j) (i Cl2 = (0.0 + 1.01494160641j))
+   S(O) against -2 pi^2/5 = -3.94784176044: 1.2e-10; mp.identify(-S(O), [pi^2, log(phi)^2]) = ((2/5)*pi**2)
+
+(c) OE(n) exactly to n = 11999; OE - M = (-1)^n W; the remainder; the contributions of q = e^{+-2 pi i/3} and q = +-i
+   OE(0..19) = [1, 1, 0, 2, 0, 2, 1, 3, 1, 3, 3, 4, 4, 4, 6, 6, 8, 6, 12, 8]; OE(11999) has 64 digits  [0 s]
+   O(zeta3 e^{-eps}) e^{-pi^2/(180 eps)} = C3 (1 + d1 eps + d2 eps^2 + ...): C3 = (1.237991838472663919743791 + 0.5061922459648165762133092j) (two fits agree to 2e-36), |C3| = 1.337480609952844048, arg C3/pi = 0.12354864496091645522; d1 = (-0.614918693812442 - 0.0866025403784439j), d2 = (1.2778125 + 0.411504480535j)  [3 s]
+   Re C3^2  = 1.276393202250021030359083  identify: ((3/2) + (-1/10)*sqrt(5))
+   Im C3^2  = 1.25332373840518033528165  identify: ((1/2)*sqrt(3) + (1/10)*sqrt(15))
+   |C3|^2   = 1.788854381999831757127339  identify: ((4/5)*sqrt(5))
+   Re d1    = -0.6149186938124421665125228  identify: -(((11/40)*sqrt(5)))
+   Im d1    = -0.08660254037844386467637232  identify: -(((1/20)*sqrt(3)))
+   Re d2    = 1.2778125  identify: 4089/3200 ?
+   Im d2    = 0.4115044805345380440502969  identify: ((17/160)*sqrt(15))
+   O(i e^{-w}) = C+ e^{i Cl2/(8w)} (1 + e+_1 w + ...) + C- e^{-i Cl2/(8w)} (1 + e-_1 w + ...):  [18 s]
+      C+ = (6.0241461323445e-34 + 0.54667951372142j), C- = (1.0561037220133 + 3.1154276213598e-34j) (the two rays for C+ agree to 2e-29); e+_1 = (3.307423847e-29 - 0.9507773712j), e-_1 = (8.85030359e-30 + 0.2841107046j)
+      C-^2 + |C+|^2 = (1.4142135623731 + 6.5804294131624e-34j) (sqrt2 = 1.4142135623731); C-^2 - |C+|^2 = (0.81649658092773 + 6.5804294131624e-34j) (sqrt(2/3) = 0.81649658092773)
+   n      OE/M - 1   (OE-M)/((-1)^n W) - 1   R = OE - M - (-1)^n W   log|R|/sqrt(n)   R/(Z4 + Z3) - 1   Z3/Z4      log|R - Z4 - Z3|/sqrt(n)
+   200    -0.00572   0.000447                -4.47463                0.106            -0.161            2.49       -0.01091
+   201    0.00569    -0.000201               -2.09406                0.05213          0.0185            -0.687     -0.2307
+   400    -0.000456  4.77e-6                 -8.54238                0.1073           -0.113            1.79       0.004185
+   800    -3.56e-6   4.68e-6                 -4445.73                0.297            -0.00312          0.308      0.09309
+   1600   -1.62e-7   1.47e-9                 -532206.0               0.3296           -0.000183         0.0515     0.1144
+   1601   1.6e-7     -2.72e-9                -989055.0               0.345            -0.000578         0.183      0.1587
+   3200   -1.4e-11   5.11e-12                -1.22894e+9             0.37             1.73e-5           0.21       0.1762
+   4000   -9.27e-12  -8.07e-15               1.28966e+10             0.3681           6.76e-5           -0.052     0.2163
+   6000   -5.36e-14  8.51e-18                -2.73566e+13            0.3994           -2.39e-6          -0.0923    0.2323
+   6001   5.32e-14   -1.53e-17               -4.93318e+13            0.407            -4.58e-8          0.00834    0.1889
+   8000   -5.77e-16  1.21e-20                -6.9099e+15             0.4078           -4.54e-7          0.0822     0.2445
+   10000  1.56e-18   4.59e-22                1.6628e+18              0.4196           5.54e-8           -0.00638   0.2525
+   11998  6.59e-22   -3.21e-22               -2.81395e+20            0.4299           7.08e-9           0.00289    0.2585
+   11999  -1.57e-21  1.53e-22                -3.22596e+20            0.4311           4.51e-9           0.0149     0.2557
+   growth rates Re 2 sqrt(Phi): q = +-i: 0.50372; q = e(+-1/3): 0.46832; q = e(+-1/6) (exponent +-i Cl2/18, see (d)): 0.33581; fifth roots: 0.28099
+
+(d) radial growth: log|O(zeta e^{-eps})| = B/eps + c0 + c1 eps fitted at eps = 1/100, 1/200, 1/400, 1/800 (as far as precision allows)
+   zeta = e(1/2): eps log|O| at eps = 1/800: -0.00272627; fitted B = -0.0110811; k^2 B = -0.0443245; pi^2/(20 k^2) = 0.12337
+   zeta = e(1/3): eps log|O| at eps = 1/800: 0.0551937; fitted B = 0.0548312; k^2 B = 0.49348; pi^2/(20 k^2) = 0.0548311
+   zeta = e(1/4): eps log|O| at eps = 1/800: -0.000690771; fitted B = -4.62284e-5; k^2 B = -0.000739654; pi^2/(20 k^2) = 0.0308425
+   zeta = e(1/5): eps log|O| at eps = 1/800: 0.01987; fitted B = 0.0197393; k^2 B = 0.493482; pi^2/(20 k^2) = 0.0197392
+   zeta = e(2/5): eps log|O| at eps = 1/800: 0.0204705; fitted B = 0.0197393; k^2 B = 0.493484; pi^2/(20 k^2) = 0.0197392
+   zeta = e(1/6): eps log|O| at eps = 1/800: -0.0001156; fitted B = -1.86182e-5; k^2 B = -0.000670255; pi^2/(20 k^2) = 0.0137078
+   zeta = e(1/7): eps log|O| at eps = 1/800: 0.00958153; fitted B = 0.0100704; k^2 B = 0.493451; pi^2/(20 k^2) = 0.010071
+   zeta = e(2/7): eps log|O| at eps = 1/800: 0.0108453; fitted B = 0.0100715; k^2 B = 0.493502; pi^2/(20 k^2) = 0.010071
+   zeta = e(3/7): eps log|O| at eps = 1/800: 0.0111762; fitted B = 0.0100715; k^2 B = 0.493505; pi^2/(20 k^2) = 0.010071
+   zeta = e(1/8): eps log|O| at eps = 1/800: -0.000197506; fitted B = 0.000187665; k^2 B = 0.0120105; pi^2/(20 k^2) = 0.00771063
+   zeta = e(3/8): eps log|O| at eps = 1/800: 0.000317422; fitted B = -0.000424064; k^2 B = -0.0271401; pi^2/(20 k^2) = 0.00771063
+   zeta = e(1/9): eps log|O| at eps = 1/800: 0.00584602; fitted B = 0.0060925; k^2 B = 0.493493; pi^2/(20 k^2) = 0.00609235
+   zeta = e(2/9): eps log|O| at eps = 1/800: 0.00647177; fitted B = 0.00609322; k^2 B = 0.493551; pi^2/(20 k^2) = 0.00609235
+   zeta = e(4/9): eps log|O| at eps = 1/800: 0.00757701; fitted B = 0.00609371; k^2 B = 0.49359; pi^2/(20 k^2) = 0.00609235
+   zeta = e(1/10): eps log|O| at eps = 1/800: -0.000375216; fitted B = -0.00190241; k^2 B = -0.190241; pi^2/(20 k^2) = 0.0049348
+   zeta = e(3/10): eps log|O| at eps = 1/800: -0.000486918; fitted B = -0.00669894; k^2 B = -0.669894; pi^2/(20 k^2) = 0.0049348
+   zeta = e(1/11): eps log|O| at eps = 1/800: 0.00436569; fitted B = 0.00408025; k^2 B = 0.49371; pi^2/(20 k^2) = 0.00407835
+   zeta = e(2/11): eps log|O| at eps = 1/800: 0.00460668; fitted B = 0.00408069; k^2 B = 0.493764; pi^2/(20 k^2) = 0.00407835
+   zeta = e(3/11): eps log|O| at eps = 1/800: 0.00524074; fitted B = 0.0040808; k^2 B = 0.493777; pi^2/(20 k^2) = 0.00407835
+   zeta = e(4/11): eps log|O| at eps = 1/800: 0.00480398; fitted B = 0.00407988; k^2 B = 0.493666; pi^2/(20 k^2) = 0.00407835
+   zeta = e(5/11): eps log|O| at eps = 1/800: 0.00594691; fitted B = 0.0040812; k^2 B = 0.493826; pi^2/(20 k^2) = 0.00407835
+   zeta = e(1/12): eps log|O| at eps = 1/800: 0.00050628; fitted B = -0.000576335; k^2 B = -0.0829923; pi^2/(20 k^2) = 0.00342695
+   zeta = e(5/12): eps log|O| at eps = 1/800: 0.00132981; fitted B = -0.000576304; k^2 B = -0.0829878; pi^2/(20 k^2) = 0.00342695
+
+(e) off the radius: log|O(zeta e^{-w})| = Re(Phi/w) + ... along rays w = t e^{i theta}, t = 1/200, 1/400, 1/800; fitted max_j Re(Phi_j e^{-i theta}) against a real exponent B cos(theta) or a pair +-iC (C |sin theta|)
+   q = 1       real B = 0.49348       theta -1.2: 0.1788164 (model 0.1788164); theta -0.6: 0.4072868 (model 0.4072868); theta  0.6: 0.4072868 (model 0.4072868); theta  1.2: 0.1788164 (model 0.1788164)
+   q = -1      pair +-i Cl2/2         theta -1.2: 0.4729826 (model 0.4729826); theta -0.6: 0.2865396 (model 0.2865396); theta  0.6: 0.2865396 (model 0.2865396); theta  1.2: 0.4729826 (model 0.4729826)
+   q = i       pair +-i Cl2/8         theta -1.2: 0.1182457 (model 0.1182457); theta -0.6: 0.07163488 (model 0.07163489); theta  0.6: 0.07163486 (model 0.07163489); theta  1.2: 0.1182457 (model 0.1182457)
+   q = e(1/3)  real B = 0.0548311     theta -1.2: 0.01986848 (model 0.01986849); theta -0.6: 0.0452541 (model 0.04525409); theta  0.6: 0.04525409 (model 0.04525409); theta  1.2: 0.01986847 (model 0.01986849)
+   q = e(1/6)  pair +-i Cl2/18        theta -1.2: 0.05255362 (model 0.05255362); theta -0.6: 0.03183774 (model 0.03183773); theta  0.6: 0.03068199 (model 0.03183773); theta  1.2: 0.05140008 (model 0.05255362)
+   q = e(1/5)  real B = 0.0197392     theta -1.2: 0.007152683 (model 0.007152655); theta -0.6: 0.01629161 (model 0.01629147); theta  0.6: 0.01629141 (model 0.01629147); theta  1.2: 0.007152511 (model 0.007152655)
+
+(f) comparison with psi_star/v45/formal.py (run only here, after the independent fit)
+   O, j =  5: |fit - formal.py| / |formal.py| = 1.4e-162
+   O, j = 10: |fit - formal.py| / |formal.py| = 1.0e-144
+   O, j = 14: |fit - formal.py| / |formal.py| = 3.3e-132
+   O, j = 16: |fit - formal.py| / |formal.py| = 2.2e-126
+   G(i), j =  5: |fit - formal.py| / |formal.py| = 5.9e-164
+   G(i), j = 10: |fit - formal.py| / |formal.py| = 8.0e-147
+   G(i), j = 14: |fit - formal.py| / |formal.py| = 7.2e-135
+   G(i), j = 16: |fit - formal.py| / |formal.py| = 2.6e-129
+   O: worst over j = 1..16: 2.2e-126
+   G(i): worst over j = 1..16: 2.6e-129
+
+run time 262 s
