@@ -179,7 +179,7 @@ Mario Klingemann uploaded the paper (arXiv:2411.06412v1, 23 pages); I read all o
 
 So in the nome q = −r:
 
-- μ₊ and σ have positive coefficients (this is the alternating sign pattern of v40, now explained): μ₊ = 1 + q + q² + q³ + 2q⁴ + q⁵ + 3q⁶ + 2q⁷ + 3q⁸ + 4q⁹ + …
+- μ₊ and σ have positive coefficients (this is the alternating sign pattern of v40, now explained): μ₊ = 1 + q + q² + q³ + 2q⁴ + q⁵ + 3q⁶ + 2q⁷ + 3q⁸ + 4q⁹ + … The OEIS has no match for 1, 1, 1, 1, 2, 1, 3, 2, 3, 4, 4, 5, 5, 8, 6, 10, 9, 13, 11, 16, 15, 22 (queried by Mario Klingemann, 29 Nov).
 - T_n is the generating function of partitions into at most n odd parts, and q^{n(n+1)/2} is a staircase, so μ₊ counts partitions into distinct parts with parity conditions on the differences. This is the subject of Andrews' paper (the generating function Σ_{n≥1} q^{n(n−1)/2}/(q²;q²)_n is OEIS A179080 according to Dixit–Kumar).
 - In Ramanujan's variables the sign twist has real parameters: nome Q = q², b = Q^{−1/2}, a = ±Q^{1/4}.
 
