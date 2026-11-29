@@ -11,6 +11,8 @@ This folder holds everything produced in the sessions that wrote addenda v3–v2
 
 The theorems and their proofs in logical order are collected in `docs/psi-star-theorems-v1.md` (built by `psi_star/theorems/assemble.py`); start there for the proofs. For the history, read in this order: this file, then v21 and v20 (odd and even roots of unity), v19 (asymptotics of the state integrals; the forward laws as theorems), v18 (the z-family: everything below is its special case z = −1), v17 (Borel summability; its §7 lists what is open), v16 and v15 (the uniform bound it rests on), v14 and v13 (background for these), v12 (the proof of the kernel identity), v11, v10, v7, v6 (the route to it), then v5 (the laws), then v8, v9 (the F\* family). v3, v4 are background.
 
+**Literature:** `docs/library.md` lists the papers we have (PDFs held by Mario, uploaded on request), who read them, and which are still wanted. Check it before quoting a paper from memory or asking for one, and update it.
+
 ---
 
 ## 1. The task to continue
