@@ -200,4 +200,6 @@ The right side is the bilateral series Σ_{n∈ℤ} q^{2n²+n}/(−q²;q²)_n (*
 
 **What this project has for that function, beyond asymptotics (proved in v39, v41).** With r = −q, the vectors D̂₋ = (B₁, A₃/r) = (G(1), −G(q)/q) and D̂₊ = (A₁, −A₂/r) = (G(−1), G(−q)/q) satisfy M(τ)·D̂_±(−1/τ) = λ_±(τ)·D̂_±(τ), with λ_± elementary and M a matrix of kernel-free state integrals that is holomorphic on the cut plane ℂ ∖ (−∞, 0]. So the non-modular function of Andrews and Jang has an exact law under τ → −1/τ whose "matrix" is not constant but extends across the real axis. This is the pattern of Garoufalidis–Zagier for Nahm sums that are not modular. Jang's exponent π√(n/5) should follow from the asymptotics of these state integrals (v19); not done.
 
+**Later (v43).** Jang's paper has since been read in full, and the test proposed above is done in `docs/addendum-v43.md`: her asymptotic formula is the leading term of an exact state-integral formula, and at q = −1 the function oscillates.
+
 **Next lead.** Andrews' 1984 paper and its four identities (1.8) to (1.11) for G(1): they express the homogeneous solutions of the sign twist through series of mock or false type, which is the most direct route to "what D₊ and σ are". I do not have that paper.

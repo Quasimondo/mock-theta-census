@@ -1,0 +1,22 @@
+(a) Proposition J, 20 digits: the state integral (quadrature) against the series
+   eps = 0.5, p = 2.68e-9:
+      k =  0: G(i^k) = (2.47797902504 + 0.0j);  |formula/G - 1| = 2.04e-14;  first correction term 2.04e-14
+      k =  1: G(i^k) = (0.604925762263 + 0.864745563969j);  |formula/G - 1| = 2.68e-9;  first correction term 2.68e-9
+      k = -1: G(i^k) = (0.604925762263 - 0.864745563969j);  |formula/G - 1| = 7.16e-18;  first correction term 7.16e-18
+   eps = 0.25, p = 7.16e-18:
+      k =  0: G(i^k) = (6.72140477076 + 0.0j);  |formula/G - 1| = 6.81e-21;  first correction term 3.8e-28
+      k =  1: G(i^k) = (-0.443006375623 + 0.97153049694j);  |formula/G - 1| = 7.17e-18;  first correction term 7.16e-18
+      k = -1: G(i^k) = (-0.443006375623 - 0.97153049694j);  |formula/G - 1| = 1.09e-20;  first correction term 5.12e-35
+   eps = 0.125, p = 5.12e-35:
+      k =  0: G(i^k) = (48.684729021 + 0.0j);  |formula/G - 1| = 4.4e-21;  first correction term 1.38e-55
+      k =  1: G(i^k) = (-0.665379674578 - 0.841230794614j);  |formula/G - 1| = 4.48e-19;  first correction term 5.12e-35
+      k = -1: G(i^k) = (-0.665379674578 + 0.841230794614j);  |formula/G - 1| = 1.1e-16;  first correction term 2.62e-69
+(b) q = e^(-eps) -> 1, 60 digits;  Cl2(pi/3) = 1.01494160640965,  sqrt(2/sqrt 3) = 1.07456993182,  sqrt(5)/40 = 0.055901699
+   eps = 1/  2:  O/Jang = 0.9765481378, (1 - O/Jang)/eps = 0.0469037;  |G(i)| - sqrt(2/sqrt 3) = -0.0192;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1091275;  O(-q) = -0.2598198, cosine formula -0.34577533
+   eps = 1/  4:  O/Jang = 0.9872442368, (1 - O/Jang)/eps = 0.0510231;  |G(i)| - sqrt(2/sqrt 3) = -0.0068;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1250576;  O(-q) = -1.4145369, cosine formula -1.4394802
+   eps = 1/  8:  O/Jang = 0.9933318672, (1 - O/Jang)/eps = 0.0533451;  |G(i)| - sqrt(2/sqrt 3) = -0.002;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1326533;  O(-q) = 0.17585112, cosine formula 0.20118295
+   eps = 1/ 16:  O/Jang = 0.9965881084, (1 - O/Jang)/eps = 0.0545903;  |G(i)| - sqrt(2/sqrt 3) = -0.000531;  [arg G(i) - Cl2/(2 eps)]/eps = -0.135302;  O(-q) = -1.3118357, cosine formula -1.3189155
+   eps = 1/ 32:  O/Jang = 0.9982738394, (1 - O/Jang)/eps = 0.0552371;  |G(i)| - sqrt(2/sqrt 3) = -0.000135;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1360563;  O(-q) = -0.38849551, cosine formula -0.38229438
+   eps = 1/ 64:  O/Jang = 0.9991317636, (1 - O/Jang)/eps = 0.0555671;  |G(i)| - sqrt(2/sqrt 3) = -3.4e-5;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1362526;  O(-q) = -0.41217776, cosine formula -0.41530386
+   eps = 1/128:  O/Jang = 0.9995645794, (1 - O/Jang)/eps = 0.0557338;  |G(i)| - sqrt(2/sqrt 3) = -8.5e-6;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1363022;  O(-q) = -1.478648, cosine formula -1.4790323
+   eps = 1/256:  O/Jang = 0.9997819624, (1 - O/Jang)/eps = 0.0558176;  |G(i)| - sqrt(2/sqrt 3) = -2.13e-6;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1363242;  O(-q) = 0.47990617, cosine formula 0.48067488
