@@ -66,7 +66,7 @@ M. C. N. Cheng, I. Coman, P. Kucharski, D. Passaro, G. Sgroi, *3d modularity rev
 
 1. **Theorems 17 and 28 have the shape of the resurgent characterisation.**
    - Theorem 28 (v36): Φ̃(τ) = (−iτ)^{−1/2}·𝒮·Φ̃(−1/τ) + N(τ), with Φ̃ = (r^{−1/120}φ₀(r), r^{−49/120}φ₁(r)), the Rogers–Ramanujan S-matrix 𝒮, and N a combination of Mordell integrals.
-   - The exponents −1/120 and −49/120 are −a²/4p for p = 30, a = 1, 7 in the variable r: the Σ(2,3,5) values.
+   - The exponents are −1/120 and −49/120 in the variable r. (My first guess here, "p = 30, a = 1, 7", was wrong: v38 §4 shows that 𝒮 is the level-60 sine matrix in the variable r² = e^{2πiτ}, restricted to two 8-term combinations.)
    - Theorem 17 (v24) is the same kind of law for χ₀, χ₁.
 
    Not checked: whether 𝒮 is the restriction of ρ₋₃₀(S) to the relevant two-dimensional subspace, and whether our normalisations match theirs.
@@ -77,6 +77,14 @@ M. C. N. Cheng, I. Coman, P. Kucharski, D. Passaro, G. Sgroi, *3d modularity rev
 4. **The sign twists.** By Theorem 19 (v28), ψ₁\*, f₁\* are not mock modular. So, by their Theorem 1, they are not dual false theta functions in either sense.
 
 ## Open questions for the project
+
+**Status (29 Nov 2026):** questions 0–3 are answered in `docs/addendum-v38.md`.
+- **Below the axis.** The unique solution there is ½·(Θ₁, −Θ₇), false theta functions of Poincaré-sphere type (T-twisted). At z = 1, ψ₀ and ψ₁ become −½·A(Q²) and −½·Q·B(Q²) (numerical; independently checked for F1).
+- **Normalisation.** 𝒮 is a level-60 law in the variable r².
+- **Uniqueness.** Below the axis there is nothing to select.
+
+Question 4 and the general-z case remain open.
+
 
 0. **The crossing for (φ₀, φ₁) (first step of question 1).** Apply the argument of Costin–Dunne–Saraeb (Theorem 3.25) to Theorem 28: continue N(τ), as a kernel integral or a Mordell integral, to Im τ < 0, and solve the S-law there. Is the unique holomorphic solution a vector of false theta series in r⁻¹ (Σ(2,3,5) type, exponents n²/120 in the variable r)? Does it agree with the continuation of the state-integral matrix at y = −q^{1/2}?
 1. **The other side of ψ₁ (the main one).** At z = 1, F(1) = ψ₁ is a fifth-order mock theta function. Continue the trivial row of 𝐒 (the kernel integral, with its block terms) to Im x < 0 and write it in q′ = q⁻¹. Is it, up to the elementary block contributions, a false theta function in q′ of Σ(2,3,5) type (p = 30)? If yes, the state-integral matrix realises the mock ↔ false correspondence under q → q⁻¹ for ψ₀, ψ₁, and does so as a specialisation of a family in z. The same question applies to φ₀, φ₁ at y = −q^{1/2}. Numerically cheap: `psi_star/v31/check_v31_np.py` evaluates the state integrals below the axis.

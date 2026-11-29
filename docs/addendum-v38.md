@@ -2,6 +2,13 @@
 
 Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open questions of `docs/related-dual-false-theta.md` (Claude Opus 5.5), which compares the project with Jagadale (arXiv:2610.00516) and Costin–Dunne–Saraeb (arXiv:2609.40276). I did not read the two papers; what I use of them is what that note reports. Scripts and output are in `psi_star/v38/`.
 
+**Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v38/check_v38.py`, own code: the kernel integrals and the line choice of my v34–v36 check; a spot check). Below the axis I take Φ_b from the product formula at 1/b (Φ_b = Φ_{1/b}), a different continuation route from the unitarity used here.
+- (i) Above the axis N(i) agrees with v36 to the 12 digits shown.
+- (ii) Observation F1 at τ = 0.6 − 0.7i, −0.3 − 0.9i, 1.1 − 0.5i: |G₀ − Θ₁/2| and |G₁ + Θ₇/2| ≤ 1.3·10⁻²¹. My own characters and series were used for Θ₁ and Θ₇.
+- (iii) Observation W: the level-60 sine matrix maps span(u₁, u₇) to itself to 8·10⁻¹⁵, and is −𝒮 there to 2·10⁻¹⁵.
+
+Proposition X was read, not re-derived; it is a two-line argument. Observation F2 (ψ₀, ψ₁) was not recomputed.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **from memory**.
 
 Notation of v36. r = e^{πiτ}, R = 1/r = e^{−πiτ}; Φ̃(τ) = (r^{−1/120}φ₀(r), r^{−49/120}φ₁(r))ᵀ; 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂]; N(τ) the pair of kernel integrals of Theorem 28 (i). For the type y = −q: q = e^{2πix}, Q = 1/q.
