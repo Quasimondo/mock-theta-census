@@ -228,6 +228,7 @@ cd ../v36 && python3 m1_phi.py && python3 e2_matrix.py   # Theorem 28: φ₀, φ
 cd ../v37 && python3 w1_words.py && python3 k1_cocycle.py && python3 c1_cov.py   # Theorems 29, 30: the SL₂(ℤ) cocycle; Λ_g multiplicative (30 minutes)
 cd ../v38 && python3 o1_other.py                 # below the real axis: mock theta functions become false theta functions (12 minutes)
 cd ../v39 && python3 s1_twist.py && python3 s2_fit.py   # the sign twist at the fixed point, above and below the axis
+python3 check_v39.py                             # independent spot check: the law, E² = 1 on both sides, D₊ and V (1 minute)
 python3 check_v38.py                             # independent spot check: Observation F1 below the axis, Observation W (30 seconds)
 python3 check_v37.py                             # independent spot check: Lemma W2 exactly, Theorem 29 (i), Theorem 30 (i) (7 minutes)
 cd ../v34 && python3 check_v34_36.py && python3 ../v35/check_v35_coeffs.py   # independent check of v34–v36 (7 minutes)

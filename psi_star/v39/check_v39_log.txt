@@ -1,0 +1,4 @@
+  above, tau = (0.3 + 0.8j): law 2.1e-20;  trace E 8.7e-22, det E + 1 6.0e-21;  |D+ - M D+'| 9.1e-20 (|D+| 15.3)
+  above, tau = (-0.4 + 0.6j): law 7.6e-21;  trace E 1.3e-21, det E + 1 4.0e-21;  |D+ - M D+'| 1.8e-20 (|D+| 7.99)
+  below, tau = (0.6 - 0.7j): trace E 4.0e-21, det E + 1 4.2e-21;  |M V(R~) - rho V(R)| 1.9e-21 (|V| 0.971)
+  below, tau = (-0.3 - 0.9j): trace E 4.6e-21, det E + 1 4.4e-21;  |M V(R~) - rho V(R)| 7.0e-21 (|V| 1.04)

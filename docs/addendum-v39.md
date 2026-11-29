@@ -2,6 +2,17 @@
 
 Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 3 of v38, the other side of the sign twists, where the false–mock frameworks make no prediction (`docs/related-dual-false-theta.md`, section on Cheng et al.). Result: the question "what is the other side" has no single answer here, for a precise structural reason, and that structure also gives new exact statements above the axis. Scripts and output are in `psi_star/v39/`.
 
+**Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v39/check_v39.py`, own code: the kernel and kernel-free integrals, the line choice and the continuation below the axis of my v38 check, own series u, v, A₀, A₁, A₂; a spot check).
+- Above the axis, at τ = 0.3 + 0.8i and −0.4 + 0.6i:
+  - the law w = N + M·w(r̃) to 2·10⁻²⁰;
+  - trace E and det E + 1 to 6·10⁻²¹;
+  - D₊ = M·D₊′ to 9·10⁻²⁰.
+- Below the axis, at τ = 0.6 − 0.7i and −0.3 − 0.9i:
+  - trace E and det E + 1 to 5·10⁻²¹;
+  - M·V(R̃) = ρ·V(R) to 7·10⁻²¹.
+
+Proposition H, the proof of Proposition S and the power-series fit were read, not recomputed.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics).
 
 Notation of v35, v38. Im τ ≠ 0, τ ∈ ℂ \ (−∞, 0]; r = e^{πiτ}, r̃ = e^{−πi/τ}, q = r², p = r̃, b = √τ. Below the axis R = 1/r, R̃ = 1/r̃. A prime means "at −1/τ": N′ = N(−1/τ), M′ = M(−1/τ).
