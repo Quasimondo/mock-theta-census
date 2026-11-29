@@ -598,8 +598,101 @@ def part_g():
           (N - 1, lhs == rhs, ok_bil))
 
 
+
+def part_h():
+    print("\n(h) Dixit-Kumar, arXiv:2411.06412: eq. (1.1) is (R) of v42 term by term (P2.2); their Theorem 1.1 for s = 1..5 at 30 digits;"
+          " the corollaries (1.4) and (1.7) exactly")
+    mp.mp.dps = 30
+    def qp(a, q, n):
+        p_ = mp.mpf(1)
+        for j in range(n):
+            p_ *= 1 - a * q ** j
+        return p_
+    def thm(s_, a, b, x):
+        E = lambda al: mp.exp(2 * PI * I * x * al)
+        q = E(1)
+        L = 0
+        for k in range(s_):
+            j = 0 if k == 0 else 1
+            A = sum(a ** (-s_ * m - k) * E(mp.mpf((s_ * m + k) ** 2) / (2 * s_)) / qp(b * q, q, m) for m in range(60))
+            B = sum((a * b) ** n * E(mp.mpf(n * (n + 2 * j * s_ - 2 * k)) / (2 * s_)) / qp(q, q, n) for n in range(80))
+            L += A * B
+        R = sum(a ** n * E(mp.mpf(n * n) / (2 * s_)) for n in range(-80, 81)) / c_qp(b * q, q)
+        S, Rn = 0, 0
+        for n in range(1, 120):
+            Rn += b ** (n - 1) / qp(q, q, n - 1)
+            S += a ** n * E(mp.mpf(n * n) / (2 * s_)) * Rn
+        return abs(L - (R - (1 - b) * S)) / abs(R - (1 - b) * S)
+    pts = [(mp.mpc(0.7, 0.2), mp.mpc(0.4, -0.3), mp.mpc(0.2, 0.3)), (mp.mpc(1.3, -0.4), mp.mpc(2.5, 0.7), mp.mpc(-0.3, 0.4)),
+           (mp.mpc(1), mp.mpc(-1), mp.mpc(0.1, 0.35))]
+    for s_ in range(1, 6):
+        print("   Theorem 1.1, s = %d: %s" % (s_, ", ".join("%.1e" % float(thm(s_, a, b, x)) for a, b, x in pts)))
+    N = 1200
+    def G_or_H(sh):
+        out = [0] * N
+        v = [1] + [0] * (N - 1)
+        n = 0
+        while n * n + sh * n < N:
+            e = n * n + sh * n
+            for k in range(N - e):
+                out[k + e] += v[k]
+            n += 1
+            v = div_fac(v, n, -1, N)
+        return out
+    sub4 = lambda v: [v[k // 4] if k % 4 == 0 else 0 for k in range(N)]
+    sh1 = lambda v: [0] + v[:N - 1]
+    Gq, Hq = G_or_H(0), G_or_H(1)
+    lhs = [a + b for a, b in zip(iser_mul(Gq, sub4(Gq), N), sh1(iser_mul(Hq, sub4(Hq), N)))]
+    pr = [1] + [0] * (N - 1)
+    for j in range(N):
+        if 2 * j + 1 >= N:
+            break
+        pr = mul_fac(pr, 2 * j + 1, 1, N)
+    ok14 = lhs == iser_mul(pr, pr, N)
+    def f01(sh):
+        out = [0] * N
+        v = [1] + [0] * (N - 1)
+        n = 0
+        while n * n + sh * n < N:
+            e = n * n + sh * n
+            for k in range(N - e):
+                out[k + e] += v[k]
+            n += 1
+            v = div_fac(v, n, 1, N)
+        return out
+    l7 = [a - b for a, b in zip(iser_mul(Gq, sub4(f01(0)), N), sh1(iser_mul(Hq, sub4(f01(1)), N)))]
+    p1 = [1] + [0] * (N - 1)
+    for j in range(N):
+        if 4 * j + 2 >= N:
+            break
+        p1 = mul_fac(p1, 4 * j + 2, 1, N)
+    th = [0] * N
+    for n in range(-40, 41):
+        if n * n < N:
+            th[n * n] += (-1) ** abs(n)
+    p2_ = [1] + [0] * (N - 1)
+    for j in range(1, N):
+        if 2 * j >= N:
+            break
+        p2_ = mul_fac(p2_, 2 * j, 1, N)
+    dbl = [0] * N
+    for l in range(0, 40):
+        inv = [1] + [0] * (N - 1)
+        for j in range(1, l + 1):
+            inv = div_fac(inv, 4 * j, -1, N)
+        for n in range(0, 40):
+            e = (n + l + 1) ** 2
+            if e >= N:
+                break
+            for k in range(N - e):
+                dbl[k + e] += (-1) ** n * inv[k]
+    r7 = [a + 2 * b for a, b in zip(iser_mul(p1, th, N), iser_mul(p2_, dbl, N))]
+    print("   (1.4) G(q)G(q^4) + q H(q)H(q^4) = (-q;q^2)^2 exactly to q^%d: %s;  (1.7) (with the paper's corrections) exactly to q^%d: %s" %
+          (N - 1, ok14, N - 1, l7 == r7))
+
+
 if __name__ == "__main__":
-    parts = sys.argv[1] if len(sys.argv) > 1 else "abcdefg"
+    parts = sys.argv[1] if len(sys.argv) > 1 else "abcdefgh"
     for p in parts:
-        {"a": part_a, "b": part_b, "c": part_c, "d": part_d, "e": part_e, "f": part_f, "g": part_g}[p]()
+        {"a": part_a, "b": part_b, "c": part_c, "d": part_d, "e": part_e, "f": part_f, "g": part_g, "h": part_h}[p]()
     print("\nrun time %.0f s" % (time.time() - T0))

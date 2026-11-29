@@ -72,7 +72,7 @@ What this round adds:
 | P2.2 | [v42 §2] (R), (T), (B) | 4 points (\|b\| < 1, > 1, complex a, a = 1, b = −1), 30 digits | 12 | 1.0·10⁻²⁹ | holds |
 | P2.3 | [v42 §3] φ₀(t²), φ₁(t²), ψ₁(t⁴), ψ₀(t⁴) by the table; Rogers' products; the Casoratian 2(−t²;t²)∞²; the two half identities | exact integer series | to t⁵⁹⁶ | exact | holds |
 | P2.4 | [v42 §8] Andrews' identity G(1)(−q;−q)∞ = (bilateral sum) | exact series | to q¹⁹⁹⁹ | exact | holds |
-| P2.5 | Dixit–Kumar eq. (1.1) against (R) | – | – | the paper could not be read here | could not test |
+| P2.5 | Dixit–Kumar (arXiv:2411.06412) eq. (1.1) against (R); their Theorem 1.1; corollaries (1.4), (1.7) | (1.1) term by term; Theorem 1.1 for s = 1 … 5 at the three points of P2.2's kind, 30 digits; (1.4), (1.7) as exact series | 15 + 2 | (1.1) is (R) exactly (so P2.2 tests it); Theorem 1.1: ≤ 1.9·10⁻³⁰; (1.4) and (1.7), with the paper's corrections to Andrews' book, exact to q¹¹⁹⁹ | holds |
 | P2.6 | [v35 §2] U(1/r; r) = φ₀(r), rU(r; r) = φ₁(r) | exact | to r⁵⁹⁸ | exact | holds |
 | P2.7 | the frame law at κ = 0 with k = 0 (the fixed point is outside Σ); 𝐔(a₀; x + 2) = 𝐔(a₀; x) | 6 points: Re x = −1.3, \|x\| = 0.08 and 5, Im x = 0.08, Re a₀ = 1.6 | 12 | 1.4·10⁻¹⁸ (Re a₀ = 1.6), elsewhere ≤ 3.2·10⁻²⁰ | holds |
 | P2.8 | the (φ₀, φ₁) law (1, φ₀(r̃), φ₁(r̃)/r̃) = (1, φ₀(r), φ₁(r)/r)·W(P₀)⁻¹ | 4 x (Re x = −0.8, 1.1; x = 0.02 + 0.1i), 40 digits | 4 | 2·10⁻³⁹; 4·10⁻²⁸ at x = 0.02 + 0.1i, where 13 digits cancel (|1/r̃| = 10¹³) | holds |
@@ -171,13 +171,13 @@ One pitfall happened here, as the brief warned. With `p**α` as a principal powe
 - **[v37]** det Ω_ĝ at x = −¼ has a double zero: the winding number is 2.000, and the decay is ε² up to the offset of the path (ratios 3.5–3.7 at Im = 0.002, where a pure square gives 3.6–4.0).
 - **[v39 §4]** The non-uniqueness of the power-series solutions below the axis is real. At degree 12 the smallest singular value (6·10⁻¹²) falls with the residual, and moving along it by |g|/2 gives a second solution, valid at fresh points to 5·10⁻⁹ and differing from the first by 84.
 - **[v42 §8]** Andrews' identity for G(1) holds exactly to q¹⁹⁹⁹ (v42: q²⁰⁰), and the bilateral bookkeeping of its right side is correct.
+- **[v42 §8, Dixit–Kumar]** Added after the first push, once the paper could be read: (1.1) of arXiv:2411.06412 is (R) term by term. Their Theorem 1.1 holds for s = 1 … 5 at 30 digits, and the corollaries (1.4) and (1.7) hold exactly to q¹¹⁹⁹ (P2.5).
 - **[Theorem 32]** The test as Laurent polynomials in ζ and y covers every y at once, including |y| > 1 and the sign twist. A negative control (the sign of c flipped in (b)) fails at 1017 coefficients, so the comparison has power.
 
 ---
 
 ## Not tested
 
-- **Dixit–Kumar, eq. (1.1)** (Priority 2): I could not compare (R) with the paper. Fetching arXiv:2411.06412 needed an approval in this session that was not given, so (R) was tested only as an identity (P2.2), not against its source. v42 §8 reports a reading of the full text.
 - **Theorem Y′ closer than normal distance 0.03 to the sector**, at the moduli where the line becomes too long (Y.3). Inside the sector the k = 1 form was tested (Y.4).
 - **Theorem 30 (ii)** (the cocycle relation for the other order of products) and **Theorem 29 (ii)–(iii)**: only (i) of both, and the y = −q statement of §2, were tested.
 - **(ST)³ numerically on the frames**: only exactly on the variables (S.2), and S² on the frames.
