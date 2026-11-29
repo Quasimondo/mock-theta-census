@@ -11,7 +11,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | G. E. Andrews, F. G. Garvan, *Ramanujan's "lost" notebook VI: The mock theta conjectures*, Adv. Math. 73 (1989) 242–255 | Opus, 29 Nov: Watson's identities (2.12)R–(2.21)R against v30 §1 (all four relations confirmed; note in addendum-v30) | also §3: the ten identities M₁…M₁₀ of the Lost Notebook |
 | G. E. Andrews, *Ramanujan's "Lost" Notebook IV: Stacks and alternating parity in partitions*, Adv. Math. 53 (1984) | Fable: v46 | OE(n), Ramanujan's identities for 𝒪 |
 | M.-J. Jang, *Asymptotic behavior of odd-even partitions*, arXiv:1703.01837 | Fable: v43 | |
-| A. Folsom, J. Males, L. Rolen, M. Storzer, *Oscillating asymptotics and conjectures of Andrews*, arXiv:2305.16654 | Fable: v47 | needed again by the round-4b tester |
+| A. Folsom, J. Males, L. Rolen, M. Storzer, *Oscillating asymptotics and conjectures of Andrews*, arXiv:2305.16654 | Fable: v47; round 4b tester (from arXiv): Theorems 1.2 (3), 1.3 compared with the phase | |
 | A. Dixit, G. Kumar, *The Rogers–Ramanujan dissection of a theta function*, arXiv:2411.06412 | Fable: v42 §8; round 4 tester: P2.5 | |
 | arXiv:2604.20034 | Fable: v24 (the law of χ₀, χ₁ as quoted from Gordon–McIntosh, eqs. (5), (6a), (6b)) | secondary source for item A2 below |
 | S. Garoufalidis, D. Zagier, *Knots, perturbative series and quantum modularity*, SIGMA 20 (2024) 055, arXiv:2111.06645 | Fable/Opus: the recipe of §6.3 (`psi_star/knot/gz_recipe.py`) | the definition of holomorphic quantum modular forms (domain cx + d ∉ (−∞, 0]) is quoted from memory in v30, v31: not yet looked up here |
