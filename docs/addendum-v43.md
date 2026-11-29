@@ -86,6 +86,8 @@ The agreement of the measured difference with the predicted correction term in t
 2. **The other roots of unity.** Jang's paper says that bounds at the other roots of unity are what is missing for the circle method. Proposition J handles q = ±1; the cocycle of v37 should give 𝒪 near every rational point through state integrals in the same way, and an asymptotic series for OE(n) with error term could follow. Not done.
 3. Unchanged: v42 §6 and §8 (Andrews' 1984 paper).
 
+**Later remark (v44).** Item 2 is taken up in `docs/addendum-v44.md` for the two points q = ±1: a two-term main term for OE(n) and an oscillating parity term from q = −1, both confirmed against exact values up to n = 6000 (not proved).
+
 ---
 
 ## 5. Scripts (`psi_star/v43/`)

@@ -1,0 +1,35 @@
+OE(0..19): [1, 1, 0, 2, 0, 2, 1, 3, 1, 3, 3, 4, 4, 4, 6, 6, 8, 6, 12, 8] ;  OE(6000) has 44 digits
+(a) the main term: OE(n)/X - 1 for X = Jang's leading term, M with one term, M with two terms;  and W(n)/M(n)
+   n =  100:    -0.022423     0.005041     0.008587    W/M = 0.00828
+   n =  101:    -0.039709    -0.012871    -0.009404    W/M = 0.00958
+   n =  400:     -0.01576   -0.0022918  -0.00043294    W/M = -0.000456
+   n =  401:    -0.014839   -0.0013758    0.0004825    W/M = -0.00046
+   n = 1600:   -0.0076538  -0.00094968    5.9878e-6    W/M = -1.62e-7
+   n = 1601:   -0.0076511  -0.00094907    6.3063e-6    W/M = -1.6e-7
+   n = 6000:   -0.0039524   -0.0004983    1.7033e-6    W/M = -5.36e-14
+   n = 6001:    -0.003952  -0.00049826     1.703e-6    W/M = -5.32e-14
+(b) the alternating part: T(n) = sum_j (-1)^j C(24,j) OE(n+j)  against  P(n) = (-1)^n sum_j C(24,j) W(n+j)
+   n =  200: T =  -2.51154701e+11;  P one term  -2.49789519e+11;  P two terms  -2.51134696e+11;  T/P - 1 =   7.97e-5;  the same differences of M: 5.67e-32
+   n =  400: T =  -4.70217452e+13;  P one term  -4.69195095e+13;  P two terms   -4.7024175e+13;  T/P - 1 =  -5.17e-5;  the same differences of M: 1.4e-30
+   n =  800: T =   5.44518884e+15;  P one term   5.70664972e+15;  P two terms   5.45487243e+15;  T/P - 1 =  -0.00178;  the same differences of M: 4.05e-28
+   n = 1200: T =   6.38163004e+18;  P one term   6.46558193e+18;  P two terms   6.38441548e+18;  T/P - 1 = -0.000436;  the same differences of M: -1.01e-26
+   n = 1600: T =  -6.17348779e+21;  P one term  -6.15243597e+21;  P two terms  -6.17321997e+21;  T/P - 1 =   4.34e-5;  the same differences of M: 1.8e-23
+   n = 2400: T =   4.99762224e+25;  P one term   4.98776957e+25;  P two terms   4.99756203e+25;  T/P - 1 =    1.2e-5;  the same differences of M: -6.1e-17
+   n = 3200: T =  -1.39465812e+28;  P one term  -1.40348974e+28;  P two terms  -1.39484486e+28;  T/P - 1 = -0.000134;  the same differences of M: 3.65e-12
+   n = 4000: T =  -3.45169129e+31;  P one term  -3.45348952e+31;  P two terms  -3.45177917e+31;  T/P - 1 =  -2.55e-5;  the same differences of M: 4.98e-8
+   n = 5000: T =  -9.31444381e+34;  P one term  -9.30316064e+34;  P two terms  -9.31441208e+34;  T/P - 1 =   3.41e-6;  the same differences of M: -0.00168
+   n = 6000: T =   -5.4381689e+37;  P one term  -5.42886268e+37;  P two terms  -5.43811103e+37;  T/P - 1 =   1.06e-5;  the same differences of M: -1.93
+
+pi^2/20 = 0.49348022
+   zeta = e(0/ 1):     0.49168     0.49259     0.49304    k^2 x last = 0.49304
+   zeta = e(1/ 3):    0.063346    0.059228    0.057066    k^2 x last = 0.51359
+   zeta = e(1/ 5):    0.022105    0.021146    0.020503    k^2 x last = 0.51257
+   zeta = e(2/ 5):    0.036639    0.028529    0.024227    k^2 x last = 0.60568
+   zeta = e(1/ 7):  0.00060497   0.0046901   0.0071916    k^2 x last = 0.35239
+   zeta = e(1/ 2):   -0.029546   -0.013848   0.0030557    k^2 x last = 0.012223
+   zeta = e(1/ 4):   -0.019326   0.0053288  -0.0034719    k^2 x last = -0.055551
+   zeta = e(1/ 6):  -0.0039177  -0.0012249  -0.00073025    k^2 x last = -0.026289
+   zeta = e(1/ 8):  -0.00078465   -0.017711  -0.00013755    k^2 x last = -0.0088031
+   zeta = e(3/ 8):   -0.017488    0.012547  -0.0057669    k^2 x last = -0.36908
+   zeta = e(1/10):  -0.0080078  -0.0036604    0.001123    k^2 x last = 0.1123
+   zeta = e(1/12):   -0.011281   -0.027824   0.0027315    k^2 x last = 0.39333
