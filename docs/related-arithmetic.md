@@ -1,0 +1,102 @@
+# The z-family and arithmetic: K₃, the Bloch group and the Habiro ring
+
+Claude Opus, 29 Nov 2026. A literature check of two leads and one numerical test, done after Mario asked whether the
+z-family touches fields we had not looked at. Scripts and output: `psi_star/arith/` (`run_log.txt`).
+
+**Status in one paragraph.** The saddle points of the family at a root of unity z give elements of the Bloch group of
+the field ℚ(W), and Zagier's theorem on ζ_F(2) checks out for them to 25 digits (§1, numerical). This is standard
+mathematics applied to our saddles, not a new result. The Habiro-ring paper (§3) gives a sharp prediction for the
+series at those saddles, but the two cheap tests I could run are not discriminating (both pass for controls too).
+The sharp test needs the saddle series to higher order, which we do not have yet (§3.3, for Fable). Lead 1 (§2) uses
+the same building blocks in a different SL₂(ℤ); no link was found.
+
+---
+
+## 1. The saddle points as elements of the Bloch group (`bloch.py`, numerical)
+
+At z = e^{2πia} the saddle equation of 𝔉 at y → −1 is z·w(1 + w) = 1, i.e. W² + W = 1/z (overview_zfamily §0.1). The
+element ξ = [−W] lies in the Bloch group B(F) of F = ℚ(W), and Vol(z) = |D(−W)| (D the Bloch–Wigner function) is its
+regulator at each complex place. Zagier's theorem (1986; the weight-2 case of his conjecture, which is proved) predicts that ζ_F(2)·√|d_F| / π^{2(r₁+r₂)} divided by the regulator matrix of B(F) ⊗ ℚ is
+rational, *provided ξ and its partner span B(F) ⊗ ℚ*. For the fields of degree 4 the second element is the
+cyclotomic one, [1/(W(W + 1))] or its negative (a root of unity of order 4 or 6).
+
+| z | field of W | (r₁, r₂) | d_F | Vol(z) | ratio |
+|---|---|---|---|---|---|
+| 1 | W² + W − 1 | (2, 0) | 5 | 0 (real) | B(F) is torsion |
+| −1 | W² + W + 1 | (0, 1) | −3 | 1.0149416064 | 2/9 |
+| e^{2πi/3} | W⁴ + 2W³ + 2W² + W + 1 | (0, 2) | 117 | 0.8651291979 | 8/117 |
+| i | W⁴ + 2W³ + W² + 1 | (0, 2) | 272 | 0.6967011391 | 8/51 |
+| e^{2πi/6} | W⁴ + 2W³ − W + 1 | (0, 2) | 189 | 0.4866176041 | 16/63 |
+
+All four ratios are rational to 25 digits (PARI's `lfun` for ζ_F(2)).
+
+- **z = −1** (ψ₁\*, ψ₀\*): −W = e^{∓iπ/3}, the shape of a regular ideal tetrahedron, and Vol = D(e^{iπ/3}) is half
+  the volume of the figure-eight knot complement. This is the arithmetic behind the 4₁ comparison of v18 and
+  `psi_star/knot/` (same field ℚ(√−3), same torsion 3^{−1/4}). It is not new information, only its K-theoretic name.
+- **z = 1:** the field is real quadratic, so B(F) is torsion by Borel (rank r₂ = 0) and the volume vanishes.
+  In the language of §3 the z = 1 members are the "Bloch-torsion" case, where the theory predicts genuine
+  elements of the Habiro ring (their Corollary 1.11(b)). Which members of the family sit at z = 1 with y → −1, and
+  whether that matches their modular behaviour, is not checked here.
+
+## 2. Lead 1: Di Francesco–Kedem–Khoroshkin–Schrader–Shapiro (literature)
+
+P. Di Francesco, R. Kedem, S. Khoroshkin, G. Schrader, A. Shapiro, *Ruijsenaars wavefunctions as modular group
+matrix coefficients* (arXiv:2402.14214).
+
+- They realise the Hallnäs–Ruijsenaars eigenfunctions as matrix coefficients of S ∈ SL₂(ℤ) acting on the Hilbert space
+  of GL(2) quantum Teichmüller theory on the punctured torus. The tools are Faddeev's quantum dilogarithm, cluster
+  structures and the spherical DAHA: the same building blocks as our state integrals.
+- **Different SL₂(ℤ).** Theirs is the mapping class group of the punctured torus acting at fixed b. Ours acts on the
+  modulus, x ↦ −1/x, i.e. b ↦ 1/b combined with the frame matrix. I found no statement that translates one into the
+  other.
+- **A possible bridge, not checked.** The figure-eight complement (§1, z = −1) is a once-punctured torus bundle, with
+  monodromy in their mapping class group. If a link exists, it more likely goes through that, or through the
+  modular double / lattice-shift (Heisenberg) part of their construction, than through their S.
+
+## 3. Lead 2: Garoufalidis–Scholze–Wheeler–Zagier, *The Habiro ring of a number field* (literature + tests)
+
+S. Garoufalidis, P. Scholze, C. Wheeler, D. Zagier, arXiv:2412.04241 (v2, Aug 2025).
+
+What they do (§1.4–1.7). For a number field K they define a ring H_R of collections of power series, one at each
+root of unity, glued by Frobenius, and modules H_{R,ξ} indexed by ξ ∈ K₃(K). The perturbative series of a Nahm sum
+at a non-degenerate solution z of the Nahm equations lie in H_{R,ξ}, with ξ = Σ[z_j] (Theorem 5). For a torsion ξ
+some power is in the ring itself; in general the symmetrisation f(q)f(q⁻¹) is (Corollary 1.11). Their motivating
+example is the figure-eight knot: Φ(h)Φ(−h) has coefficients integral away from 3 when written in q − 1 (their eq. (2)).
+
+Why it touches us: our saddle equation z·w(1 + w) = 1 plays the role of their Nahm equation, and ξ = [−W] is the
+element of §1. At z = −1 it is the 4₁ field, their own main example.
+
+### 3.1 Admissibility in z (`admissible.py`): automatic, so not informative
+
+Their Definition 1.7 (Kontsevich–Soibelman admissible series), applied to 𝔉 as a series in t = z: the Laurent
+polynomials L_n(q) come out integral and finite for ψ (y = −q), ψ\* (z = −1), φ (y = −q^{1/2}) and y = +q, n ≤ 7. But
+a series with random integer polynomial coefficients passes too, so the test says nothing. The informative part is
+**L_n(1) = 0 for all our members**, against 1, 1, 3, 10, 40, 171, 791 for their control A = (3). So in the
+z-direction there is no Nahm equation (z(t) ≡ 1, V ≡ 0); our dilogarithm comes from the y-direction at fixed z.
+Their Theorems 3–4 therefore do not apply to 𝔉 as it stands. Their Remark after Theorem 5 (rational A, generalised
+Nahm sums) is the closer fit: ψ₁\* is a generalised Nahm sum in the sense of Garoufalidis–Zagier, as
+`psi_star/knot/gz_recipe.py` already showed.
+
+### 3.2 The series at q → 1 in q − 1 (`habiro_q1.py`, `habiro_control.py`): integral away from 3, but generically so
+
+The perturbative series Φ of ψ₁\* and ψ₀\* at q → 1 (`psi_star/v13/phi_exact.json`, exact, the termwise expansion of
+½f₁\*, ½f₀\*), re-expanded in q − 1: through order 80 only the prime 3 appears in denominators (3-adic valuation 121
+at order 80). That looks like an element of the Habiro ring of ℤ[1/3]. **But** the control sums
+Σ(−1)ⁿq^{e(n)}/(−q;q)ₙ with e(n) = n, n², 0 behave the same way (no powers of 2, powers of 3 growing alike), so the
+2-integrality is a property of this kind of sum, not of ψ\*. Not evidence.
+
+(The expansions of ψ\* at q = −1 and q = i are terminating sums, so their integrality in q − ζ is trivial.)
+
+### 3.3 The sharp test, open (for Fable)
+
+The prediction that would discriminate is Corollary 1.11(a) at z = −1: take the perturbative series at the growing
+and decaying saddles of ψ₁\* (first coefficients 1/4 ± i/(18√3), v3 §5.3, `gz_recipe.py`), form the product of the
+series at q and at q⁻¹ as in their eq. (2), and write it in q − 1. GSWZ predict coefficients in ℤ[1/6] (or ℤ[1/3],
+as for 4₁). For a generic series with coefficients in ℚ(√−3) the denominators grow factorially, so this is a real
+test. It needs the saddle series to ~20 orders with exact coefficients in ℚ(√−3): the Garoufalidis–Zagier recipe of
+`gz_recipe.py` carried to higher order, or a fit from the v3 radial data. Further, for z = e^{2πi/3}, i, e^{2πi/6} the
+same test lives over the quartic fields of §1.
+
+Also open: whether our state integrals J(v; w) (kernel 1/(1 + e^{2πs/b}/w)) are among the "formal Gaussian
+integration" series of their §2.5, which would make their Theorem 3 the bridge between the state-integral and the
+q-series descriptions of the family.

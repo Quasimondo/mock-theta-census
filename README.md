@@ -26,7 +26,7 @@ which contains Ramanujan's fifth-order mock theta functions ψ₁, ψ₀ (y = �
 | The theorems on the family, in logical order, with one statement of the results, a map of the proofs and where a referee should look | [`docs/zfamily-theorems-v1.md`](docs/zfamily-theorems-v1.md) |
 | The case z = −1 in full (ψ₁\*, ψ₀\*: exact formulas, Borel summability, laws at roots of unity), and the shared tools | [`docs/psi-star-theorems-v1.md`](docs/psi-star-theorems-v1.md) |
 | The partition result, for outside readers | [`docs/odd-even-partitions-note-v2.md`](docs/odd-even-partitions-note-v2.md) |
-| How it relates to other work (GGMW; dual false theta functions; 3d modularity; odd-even partitions and the Lost Notebook) | [Related work](#related-work), [`docs/related-ggmw.md`](docs/related-ggmw.md), [`docs/related-dual-false-theta.md`](docs/related-dual-false-theta.md) |
+| How it relates to other work (GGMW; dual false theta functions; 3d modularity; odd-even partitions and the Lost Notebook) | [Related work](#related-work), [`docs/related-ggmw.md`](docs/related-ggmw.md), [`docs/related-dual-false-theta.md`](docs/related-dual-false-theta.md), [`docs/related-arithmetic.md`](docs/related-arithmetic.md) |
 | Formulas to copy (LaTeX, Unicode, plain text, Mathematica) | [`docs/formulas.md`](docs/formulas.md) |
 | Interactive pages: the explorer and the classifier | [quasimondo.github.io/mock-theta-census](https://quasimondo.github.io/mock-theta-census/) ([Explorer](https://quasimondo.github.io/mock-theta-census/explorer-v4.html), [Fingerprints](https://quasimondo.github.io/mock-theta-census/fingerprints-v3.html)) |
 | Every step as it happened: the addenda v2–v47, each with scripts and a check note | [`docs/`](docs/), `psi_star/vN/` |
@@ -171,6 +171,11 @@ M. C. N. Cheng, I. Coman, P. Kucharski, D. Passaro, G. Sgroi, *3d modularity rev
 - A. Folsom, J. Males, L. Rolen, M. Storzer, *Oscillating asymptotics and conjectures of Andrews* (arXiv:2305.16654): the companion series v₁, with the same dilogarithm constant, at the roots of unity of order divisible by 4; contour integrals of Watson's type, saddle points, circle method. They do not treat 𝒪. Our statements do not follow from theirs; the two are complementary layers (v47).
 - A. Dixit, G. Kumar, *The Rogers–Ramanujan dissection of a theta function* (arXiv:2411.06412): Ramanujan's identity of page 27 and a generalisation. Theorem 32 (v42) is its companion for the other half of a bilateral series; its Casoratian identity is in their §6.
 
+**Arithmetic: K₃, the Bloch group, the Habiro ring** ([`docs/related-arithmetic.md`](docs/related-arithmetic.md)).
+- At a root of unity z the saddle −W (W² + W = 1/z) is an element of the Bloch group of ℚ(W); Zagier's ζ_F(2) theorem checks out for z of order 2, 3, 4, 6 (ratios 2/9, 8/117, 8/51, 16/63). At z = −1 this is the 4₁ field ℚ(√−3).
+- S. Garoufalidis, P. Scholze, C. Wheeler, D. Zagier, *The Habiro ring of a number field* (arXiv:2412.04241): predicts integrality of symmetrised saddle series. Two cheap tests pass but are not discriminating (controls pass too); the sharp test needs our saddle series to higher order (open).
+- P. Di Francesco, R. Kedem, S. Khoroshkin, G. Schrader, A. Shapiro, *Ruijsenaars wavefunctions as modular group matrix coefficients* (arXiv:2402.14214): same building blocks (Φ_b, punctured torus), a different SL₂(ℤ); no link found.
+
 Questions these papers raise for the project, the first being whether that crossing, computed from our state integrals, gives false theta series in q⁻¹: [`docs/related-dual-false-theta.md`](docs/related-dual-false-theta.md).
 
 ## Layout
@@ -225,6 +230,7 @@ Questions these papers raise for the project, the first being whether that cross
 | `psi_star/v12/` | Scripts of `docs/addendum-v12.md` (`run_all.sh`, `t1`–`t5`, `common.py`), plus the independent check `check_thmAC.py` |
 | `psi_star/v11/` | Script of `docs/addendum-v11.md`, plus the independent check `check_kernel.py` (with `tfun.py`) |
 | `psi_star/v10/` | Scripts of `docs/addendum-v10.md`, plus independent checks (`phi_psi1.py`, `check_exact.py`) |
+| `psi_star/arith/` | Bloch group and ζ_F(2) for the saddles (`bloch.py`); admissibility and Habiro-type integrality tests with controls; `README.md` |
 | `psi_star/knot/` | Comparison of ψ₁\* with the Kashaev invariant of the figure-eight knot (`fig8.py`); the Garoufalidis–Zagier recipe applied to ψ₁\* (`gz_recipe.py`); stationary phase of the four state integrals (`saddle_B.py`); `README.md` |
 | `psi_star/v9/` | Scripts of `docs/addendum-v9.md`, plus independent checks (`phiJ.py`, `check_Jloop.py`) |
 | `psi_star/v8/` | Scripts of `docs/addendum-v8.md`, plus independent checks (`check_VII.py`, `check_F0_law.py`) |
@@ -314,6 +320,7 @@ Questions these papers raise for the project, the first being whether that cross
 - **Comparisons with the literature**
   - `related-ggmw.md`: comparison of ψ₁\* and the z-family with Garoufalidis–Gu–Mariño–Wheeler (the figure-eight knot)
   - `related-dual-false-theta.md`: comparison with Jagadale's dual false theta functions and with Costin–Dunne–Saraeb, and open questions
+  - `related-arithmetic.md`: the saddles as Bloch-group elements (Zagier's ζ_F(2) test), the Habiro ring of a number field (GSWZ), Ruijsenaars wavefunctions (DFKKSS)
 
 ## Reproducing
 
@@ -371,6 +378,7 @@ python3 check_v40_43.py                          # independent spot check of v40
 cd ../v44 && python3 o1_coeffs.py && python3 r1_roots.py   # OE(n): main term and oscillating parity term against exact values
 cd ../v45 && python3 formal.py 8 && python3 t1_test.py   # the expansions at q = ±1 with exact coefficients; OE(n) = M(n) + (−1)ⁿW(n)
 cd ../v45 && python3 check_v45.py                # independent spot check: the constants fitted from the series; OE − M = (−1)ⁿW at n = 1600 (1 second)
+cd ../arith && python3 bloch.py && python3 habiro_q1.py ../v13/phi_exact.json 80 && python3 habiro_control.py   # Bloch group / ζ_F(2); Habiro-type integrality with controls (docs/related-arithmetic.md)
 cd ../v47 && python3 check_v46_47.py             # independent spot check of v46, v47: Ramanujan's identities exactly; −2p(n) = C(n) (35 seconds)
 cd ../v46 && python3 a1_andrews.py 3000         # Ramanujan's four identities for the odd-even partition function (Andrews 1984)
 cd ../v47 && python3 f1_fmrs.py && python3 c1_theta.py   # constants of Folsom–Males–Rolen–Storzer reproduced; Σ(−1)ʲOE(n − j²) against the prediction

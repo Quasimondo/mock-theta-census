@@ -1,0 +1,58 @@
+n = 1: field W^2 + W - 1 (deg 2, r1 = 2, r2 = 0, d = 5); Vol(z) over its places = [];  zeta_F(2) sqrt|d| / pi^(2(r1+r2)) / regulator = n/a  ~ 
+n = 2: field W^2 + W + 1 (deg 2, r1 = 0, r2 = 1, d = -3); Vol(z) over its places = ['1.01494160641'];  zeta_F(2) sqrt|d| / pi^(2(r1+r2)) / regulator = 0.2222222222222222222222222  ~ (2/9)
+n = 3: field W^4 + 2*W^3 + 2*W^2 + W + 1 (deg 4, r1 = 0, r2 = 2, d = 117); Vol(z) over its places = ['0.865129197896', '0.865129197896'];  zeta_F(2) sqrt|d| / pi^(2(r1+r2)) / regulator = 0.06837606837606837606837607  ~ (8/117)
+n = 4: field W^4 + 2*W^3 + W^2 + 1 (deg 4, r1 = 0, r2 = 2, d = 272); Vol(z) over its places = ['0.696701139104', '0.696701139104'];  zeta_F(2) sqrt|d| / pi^(2(r1+r2)) / regulator = 0.1568627450980392156862745  ~ (8/51)
+n = 6: field W^4 + 2*W^3 - W + 1 (deg 4, r1 = 0, r2 = 2, d = 189); Vol(z) over its places = ['0.486617604149', '0.486617604149'];  zeta_F(2) sqrt|d| / pi^(2(r1+r2)) / regulator = 0.2539682539682539682539683  ~ (16/63)
+---
+psi: y=-q                    n=1 deg=   3 (finite) integer=True L_n(1)=0
+psi: y=-q                    n=2 deg=   7 (finite) integer=True L_n(1)=0
+psi: y=-q                    n=3 deg=  13 (finite) integer=True L_n(1)=0
+psi: y=-q                    n=4 deg=  21 (finite) integer=True L_n(1)=0
+psi: y=-q                    n=5 deg=  31 (finite) integer=True L_n(1)=0
+psi: y=-q                    n=6 deg=  43 (finite) integer=True L_n(1)=0
+psi: y=-q                    n=7 deg=  57 (finite) integer=True L_n(1)=0
+psi*: z=-1, y=-q             n=1 deg=   3 (finite) integer=True L_n(1)=0
+psi*: z=-1, y=-q             n=2 deg=   7 (finite) integer=True L_n(1)=0
+psi*: z=-1, y=-q             n=3 deg=  13 (finite) integer=True L_n(1)=0
+psi*: z=-1, y=-q             n=4 deg=  21 (finite) integer=True L_n(1)=0
+psi*: z=-1, y=-q             n=5 deg=  31 (finite) integer=True L_n(1)=0
+psi*: z=-1, y=-q             n=6 deg=  43 (finite) integer=True L_n(1)=0
+psi*: z=-1, y=-q             n=7 deg=  57 (finite) integer=True L_n(1)=0
+phi: y=-q^1/2 (q->q^2)       n=1 deg=   5 (finite) integer=True L_n(1)=0
+phi: y=-q^1/2 (q->q^2)       n=2 deg=  13 (finite) integer=True L_n(1)=0
+phi: y=-q^1/2 (q->q^2)       n=3 deg=  25 (finite) integer=True L_n(1)=0
+phi: y=-q^1/2 (q->q^2)       n=4 deg=  41 (finite) integer=True L_n(1)=0
+phi: y=-q^1/2 (q->q^2)       n=5 deg=  61 (finite) integer=True L_n(1)=0
+phi: y=-q^1/2 (q->q^2)       n=6 deg=  85 (finite) integer=True L_n(1)=0
+phi: y=-q^1/2 (q->q^2)       n=7 deg= 113 (finite) integer=True L_n(1)=0
+y=+q                         n=1 deg=   3 (finite) integer=True L_n(1)=0
+y=+q                         n=2 deg=   7 (finite) integer=True L_n(1)=0
+y=+q                         n=3 deg=  13 (finite) integer=True L_n(1)=0
+y=+q                         n=4 deg=  21 (finite) integer=True L_n(1)=0
+y=+q                         n=5 deg=  31 (finite) integer=True L_n(1)=0
+y=+q                         n=6 deg=  43 (finite) integer=True L_n(1)=0
+y=+q                         n=7 deg=  57 (finite) integer=True L_n(1)=0
+control: GSWZ A=3            n=1 deg=   3 (finite) integer=True L_n(1)=1
+control: GSWZ A=3            n=2 deg=   7 (finite) integer=True L_n(1)=1
+control: GSWZ A=3            n=3 deg=  13 (finite) integer=True L_n(1)=3
+control: GSWZ A=3            n=4 deg=  21 (finite) integer=True L_n(1)=10
+control: GSWZ A=3            n=5 deg=  31 (finite) integer=True L_n(1)=40
+control: GSWZ A=3            n=6 deg=  43 (finite) integer=True L_n(1)=171
+control: GSWZ A=3            n=7 deg=  57 (finite) integer=True L_n(1)=791
+control: random polys        n=1 deg=   3 (finite) integer=True L_n(1)=0
+control: random polys        n=2 deg=   5 (finite) integer=True L_n(1)=0
+control: random polys        n=3 deg=   7 (finite) integer=True L_n(1)=0
+control: random polys        n=4 deg=   9 (finite) integer=True L_n(1)=0
+control: random polys        n=5 deg=  11 (finite) integer=True L_n(1)=0
+control: random polys        n=6 deg=  13 (finite) integer=True L_n(1)=0
+control: random polys        n=7 deg=  15 (finite) integer=True L_n(1)=0
+---
+psi1 coeffs in (q-1): ['1/3', '-1/9', '7/81', '-19/243', '160/2187', '-406/6561', '1357/59049', '18827/177147']
+psi1 primes in denominators up to (q-1)^80: [3]  3-adic valuation of denom at K: {3: 121}
+psi0 coeffs in (q-1): ['1/3', '0', '1/81', '-2/81', '100/2187', '-190/2187', '10234/59049', '-7166/19683']
+psi0 primes in denominators up to (q-1)^80: [3]  3-adic valuation of denom at K: {3: 121}
+---
+1/2 f1*: e=n^2+n (3-exp, 2-exp) per coefficient: [(1, 0), (2, 0), (4, 0), (5, 0), (7, 0), (8, 0), (10, 0), (11, 0), (13, 0), (14, 0), (16, 0), (17, 0), (19, 0), (20, 0), (22, 0)]
+control e=n (3-exp, 2-exp) per coefficient: [(1, 0), (3, 0), (4, 0), (5, 0), (8, 0), (9, 0), (10, 0), (12, 0), (13, 0), (14, 0), (16, 0), (17, 0), (18, 0), (22, 0), (23, 0)]
+control e=n^2 (3-exp, 2-exp) per coefficient: [(1, 0), (0, 0), (4, 0), (4, 0), (7, 0), (7, 0), (10, 0), (9, 0), (13, 0), (13, 0), (16, 0), (16, 0), (19, 0), (18, 0), (22, 0)]
+control e=0 (3-exp, 2-exp) per coefficient: [(1, 0), (3, 0), (4, 0), (5, 0), (8, 0), (9, 0), (10, 0), (12, 0), (13, 0), (14, 0), (16, 0), (17, 0), (18, 0), (22, 0), (23, 0)]
