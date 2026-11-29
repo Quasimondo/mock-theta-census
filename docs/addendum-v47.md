@@ -2,6 +2,14 @@
 
 Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: settle how the parity term of v44/v45 relates to A. Folsom, J. Males, L. Rolen, M. Storzer, *Oscillating asymptotics and conjectures of Andrews*, arXiv:2305.16654v5 (uploaded by Mario Klingemann, 36 pages; I read the statements, the proofs of Theorems 1.2 and 1.3 and the circle-method part in full, and skimmed §§5, 6). Results: (1) our statements do not follow from theirs, but the two fit together exactly through Ramanujan's identity, and the fit is visible in the numbers; (2) a cleaner form of the conjecture, without a main term to subtract; (3) our formal expansion reproduces the published constants of their Theorem 1.2. The note is revised: `docs/odd-even-partitions-note-v2.md`. Scripts and output are in `psi_star/v47/`.
 
+**Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v47/check_v46_47.py`, own code; a spot check). - The identity c(n) = (−1)ⁿV₁(n) − 2p(n) holds exactly to q¹⁶¹⁰ (see the note in v46).
+- The conjecture of §3 at n = 400, 800, 1600, with my own exact p(n), c(n) and C(n) from the exact β_k of v45 to order 8:
+  - p/(−C/2) − 1 = −1.32·10⁻⁶, −7.2·10⁻⁹, −7.2·10⁻¹³;
+  - c/C − 1 = 1.63·10⁻⁵, 1.4·10⁻⁶, 1.33·10⁻⁹.
+
+  These agree with §4. The last p-value differs from the table's −1.4·10⁻¹², which uses 15 terms; the difference is within the truncation of my 9-term series.
+- The comparison with the constants of Folsom–Males–Rolen–Storzer and with their Theorem 1.3 was read, not recomputed.
+
 Labels: **literature**, **verified**, **derivation** (formal, as in v45).
 
 Notation of v43 to v46: 𝒪, OE(n); v₁(q) = Σ q^{m(m+1)/2}/(−q²;q²)_m = Σ V₁(n)qⁿ; P(q) = Σ_{m≥1} (−1)^{m−1}q^{2m²}/(−q;q²)_{2m} = Σ p(n)qⁿ; Cl₂ = Cl₂(π/3); A₁ = i·Cl₂/2; β_k the coefficients of v45.

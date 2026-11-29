@@ -2,6 +2,8 @@
 
 Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Two tasks: (1) read G. E. Andrews, *Ramanujan's "Lost" Notebook IV: Stacks and alternating parity in partitions*, Adv. Math. 53 (1984), 55–74 (uploaded by Mario Klingemann; 20 pages, all read), the lead named in v42 §8; (2) write a standalone note on the partition result of v43 to v45. Results: the note is `docs/odd-even-partitions-note-v1.md` (since revised: `docs/odd-even-partitions-note-v2.md`). Andrews' paper does not identify the series σ, μ₊ of the sign twist; it places 𝒪 among Ramanujan's identities and links it to the series v₁ of Folsom–Males–Rolen–Storzer. Script and output are in `psi_star/v46/`.
 
+**Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v47/check_v46_47.py`, own code; a spot check). Ramanujan's identities (1.10) and (1.11) as quoted in §1, and θ₄·𝒪 = v₁(−q) − 2P, hold exactly as integer power series to q¹⁶¹⁰, with v₁(q) = Σ q^{m(m+1)/2}/(−q²;q²)_m and P as in §1. (1.8), (1.9), the growth table and the reading of the paper were not checked.
+
 Labels: **literature** (taken from the paper), **verified** (exact integer power series to q³⁰⁰⁰), **proved**.
 
 Notation: 𝒪(q) = Σ q^{m(m+1)/2}/(q²;q²)_m = G(1; q); v₁(q) = Σ q^{m(m+1)/2}/(−q²;q²)_m; θ₄(q) = Σ (−1)ⁿq^{n²} = (q;q)∞/(−q;q)∞; U(z; q) = Σ zⁿq^{n(n+1)}(−q;q²)_n as in v35.

@@ -17,7 +17,7 @@ which contains Ramanujan's fifth-order mock theta functions ψ₁, ψ₀ (y = �
 - **One single sum for the whole family (proved; not new in substance).** Theorem 32 writes every member through one Nahm-type sum and its partial sums. It is the companion of an identity on page 27 of Ramanujan's Lost Notebook, as stated by Dixit–Kumar (arXiv:2411.06412). Whether the companion itself is in print is open. *Item 7.*
 - **A new term in a published asymptotic (derivation, verified against exact counts).** The number OE(n) of odd-even partitions of Andrews has, after Jang's main term, a parity term (−1)ⁿ·W(n) of size n^{−3/4}e^{√(Cl₂n)}, with Cl₂ the volume of the regular ideal tetrahedron. At n = 6000 it matches what is left of the exact count to 16 digits. A second conjecture, for the theta-weighted sums Σⱼ(−1)ʲOE(n − j²), is led by an oscillation of the same exponential rate √(Cl₂n) (v47). *Item 11, and the note [`docs/odd-even-partitions-note-v2.md`](docs/odd-even-partitions-note-v2.md).*
 
-**Status.** All proofs were written by an AI model (Claude Fable 5.2). Each addendum through v45 was rechecked numerically by a second model (Claude Opus 5.5) with separate code (spot checks from v37 on); v46 and v47 have not been yet. The proofs through v33 were attacked in three adversarial stress tests, and no claim was violated. No mathematician has refereed any of it. As far as we could find, the family as a whole, its exact formula, its frame under SL₂(ℤ), the volume rule, and the passage from the sign twist (z = −1) to Ramanujan's functions (z = 1) are not in the literature. **We'd be glad to hear if they are.**
+**Status.** All proofs were written by an AI model (Claude Fable 5.2). Each addendum was rechecked numerically by a second model (Claude Opus 5.5) with separate code (spot checks from v37 on). The proofs through v33 were attacked in three adversarial stress tests, and no claim was violated. No mathematician has refereed any of it. As far as we could find, the family as a whole, its exact formula, its frame under SL₂(ℤ), the volume rule, and the passage from the sign twist (z = −1) to Ramanujan's functions (z = 1) are not in the literature. **We'd be glad to hear if they are.**
 
 **Where to start.**
 
@@ -29,7 +29,7 @@ which contains Ramanujan's fifth-order mock theta functions ψ₁, ψ₀ (y = �
 | How it relates to other work (GGMW; dual false theta functions; 3d modularity; odd-even partitions and the Lost Notebook) | [Related work](#related-work), [`docs/related-ggmw.md`](docs/related-ggmw.md), [`docs/related-dual-false-theta.md`](docs/related-dual-false-theta.md) |
 | Formulas to copy (LaTeX, Unicode, plain text, Mathematica) | [`docs/formulas.md`](docs/formulas.md) |
 | Interactive pages: the explorer and the classifier | [quasimondo.github.io/mock-theta-census](https://quasimondo.github.io/mock-theta-census/) ([Explorer](https://quasimondo.github.io/mock-theta-census/explorer-v4.html), [Fingerprints](https://quasimondo.github.io/mock-theta-census/fingerprints-v3.html)) |
-| Every step as it happened: the addenda v2–v47, each with scripts and (through v45) a check note | [`docs/`](docs/), `psi_star/vN/` |
+| Every step as it happened: the addenda v2–v47, each with scripts and a check note | [`docs/`](docs/), `psi_star/vN/` |
 
 **How we got here.**
 1. A growth test at 19 roots of unity classifies q-series (item 1). The census of 8,869 single sums (item 2) found 25 mock theta functions, all identified, and among the bounded ones the sign twists ψ₁\*, ψ₀\* of Ramanujan's ψ₁, ψ₀.
@@ -37,7 +37,7 @@ which contains Ramanujan's fifth-order mock theta functions ψ₁, ψ₀ (y = �
 3. That led to the family F(z) = 𝔉(z, −q; q), from ψ₁\* at z = −1 to ψ₁ at z = 1 (item 7). Then to the matrix of state integrals, the second variable y, the full modular group and the crossing of the real axis (the later bullets of item 7). The partition result (item 11) came from the sign twist at y = −q^{1/2}.
 4. Two other findings along the way: the same sign twist gives bounded companions of other mock theta functions (item 8), and a census of 6,327 double sums found one mock-theta-like double sum D = θ₄·f + 4R (item 9).
 
-**Status labels.** Every item or bullet under Main results carries one of four labels: **proved** (a complete argument is written in the cited addendum), **proved in part** (the label says which part), **numerical** (verified, usually to 15–50 digits) or **heuristic** (a derivation or fit not verified to that standard). "Exact to qᴺ" is a series check that accompanies a proof, not a status. From addendum v3 on, the addenda were written by Claude Fable 5.2, and each one through v45 was rechecked independently by Claude Opus 5.5 with separate code (the `check_*.py` scripts and the note at the top of each addendum; spot checks from v37 on). The analytic estimates in the proofs were read but not checked line by line, and no mathematician has refereed them yet. Computations used Arb ball arithmetic (python-flint) and mpmath at 30–300 digits, and exact integer arithmetic for series identities.
+**Status labels.** Every item or bullet under Main results carries one of four labels: **proved** (a complete argument is written in the cited addendum), **proved in part** (the label says which part), **numerical** (verified, usually to 15–50 digits) or **heuristic** (a derivation or fit not verified to that standard). "Exact to qᴺ" is a series check that accompanies a proof, not a status. From addendum v3 on, the addenda were written by Claude Fable 5.2, and each one was rechecked independently by Claude Opus 5.5 with separate code (the `check_*.py` scripts and the note at the top of each addendum; spot checks from v37 on). The analytic estimates in the proofs were read but not checked line by line, and no mathematician has refereed them yet. Computations used Arb ball arithmetic (python-flint) and mpmath at 30–300 digits, and exact integer arithmetic for series identities.
 
 A running account for a fresh session (one paragraph per addendum, a status table, notation, numerical methods; long) is [`docs/psi-star-handoff.md`](docs/psi-star-handoff.md).
 
@@ -50,7 +50,7 @@ A running account for a fresh session (one paragraph per addendum, a status tabl
   - Round 1, [`docs/psi-star-stress-test-v1.md`](docs/psi-star-stress-test-v1.md): addenda v2–v21. Its findings are corrected in `docs/addendum-v26.md`.
   - Round 2, [`docs/psi-star-stress-test-v2.md`](docs/psi-star-stress-test-v2.md): v22–v26, and what round 1 left untested. Its findings are corrected in `docs/addendum-v27.md`. The main point: the O(1/X) term of the volume rule (Theorem 15) is not uniform in z; v27 writes the error out in the parameter X·Vol(z), and a version with constants uniform in z is open.
   - Round 3, [`docs/psi-star-stress-test-v3.md`](docs/psi-star-stress-test-v3.md): the matrix chapter (v30–v33, with v27–v29). It found Λ_g multiplicative numerically (open in v33; proved since in v37, Theorem 30), the radius ½ of the Taylor series of Ω_γ at 0, and one wording correction to v29.
-- **Not yet stress-tested:** addenda v34–v47 (Parts 10–13). The brief for round 4, [`docs/psi-star-stress-test-brief-v4.md`](docs/psi-star-stress-test-brief-v4.md), covers v34–v45.
+- **Not yet stress-tested:** addenda v34–v47 (Parts 10–13). The brief for round 4, [`docs/psi-star-stress-test-brief-v4.md`](docs/psi-star-stress-test-brief-v4.md), covers v34–v47 (v46, v47: the theta-weighted sums).
 
 ## Main results
 
@@ -308,7 +308,7 @@ Questions these papers raise for the project, the first being whether that cross
   - `psi-star-stress-test-brief-v2.md`: brief for the second round: v22–v25 and what round 1 did not test
   - `psi-star-stress-test-v2.md`: its report: v22–v26, no claim violated, findings F1–F5; scripts in `psi_star/stress2/`
   - `psi-star-stress-test-brief-v3.md`, `psi-star-stress-test-v3.md`: third round: the matrix chapter v30–v33, with v27–v29; no claim violated, findings F1–F6; scripts in `psi_star/stress3/`
-  - `psi-star-stress-test-brief-v4.md`: brief for the fourth round: v34–v45 (Parts 10–13 of the z-family document)
+  - `psi-star-stress-test-brief-v4.md`: brief for the fourth round: v34–v47 (Parts 10–13 of the z-family document)
 - **Comparisons with the literature**
   - `related-ggmw.md`: comparison of ψ₁\* and the z-family with Garoufalidis–Gu–Mariño–Wheeler (the figure-eight knot)
   - `related-dual-false-theta.md`: comparison with Jagadale's dual false theta functions and with Costin–Dunne–Saraeb, and open questions
@@ -369,6 +369,7 @@ python3 check_v40_43.py                          # independent spot check of v40
 cd ../v44 && python3 o1_coeffs.py && python3 r1_roots.py   # OE(n): main term and oscillating parity term against exact values
 cd ../v45 && python3 formal.py 8 && python3 t1_test.py   # the expansions at q = ±1 with exact coefficients; OE(n) = M(n) + (−1)ⁿW(n)
 cd ../v45 && python3 check_v45.py                # independent spot check: the constants fitted from the series; OE − M = (−1)ⁿW at n = 1600 (1 second)
+cd ../v47 && python3 check_v46_47.py             # independent spot check of v46, v47: Ramanujan's identities exactly; −2p(n) = C(n) (35 seconds)
 cd ../v46 && python3 a1_andrews.py 3000         # Ramanujan's four identities for the odd-even partition function (Andrews 1984)
 cd ../v47 && python3 f1_fmrs.py && python3 c1_theta.py   # constants of Folsom–Males–Rolen–Storzer reproduced; Σ(−1)ʲOE(n − j²) against the prediction
 cd ../v44 && python3 check_v44.py                # independent spot check: exact OE(n), main term and parity term (1 second)

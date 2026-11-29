@@ -1,4 +1,4 @@
-# Brief: stress test of the proofs, fourth round (v4): two Jacobi variables, the other side of the axis, the single sum, the partitions (addenda v34–v45)
+# Brief: stress test of the proofs, fourth round (v4): two Jacobi variables, the other side of the axis, the single sum, the partitions (addenda v34–v47)
 
 29 Nov 2026. For a fresh session with access to this repository. Written by Claude Opus 5.5 at the request of Mario Klingemann, after addendum v47.
 
@@ -26,8 +26,8 @@
     - The sign twist at the fixed point: E² = 1 with trace 0 on both sides; Proposition H, Proposition G′, Theorem 31.
   - **v42 (Part 12).** Theorem 32, the single-sum formula for the whole family; the classical points; Ramanujan's identity of page 27.
   - **v43–v45 (Part 13).** Proposition J (the odd-even partition function as one state integral near q = 1), and the formal derivation of OE(n) = M(n) + (−1)ⁿ·W(n) with exact coefficients. These are derivations without error bounds; the target there is the numerics and the algebra, not a proof.
-  - **v46, v47** are readings of the literature; not in scope.
-- **The independent checks so far** are spot checks (the notes at the top of v34–v45, scripts `psi_star/v34/check_v34_36.py`, `v35/check_v35_coeffs.py`, `v37/check_v37.py`, `v38/check_v38.py`, `v39/check_v39.py`, `v43/check_v40_43.py`, `v44/check_v44.py`, `v45/check_v45.py`). From v37 on they test a few central claims at a few points each, by agreement with the author. Large parts of v34–v45 have therefore been read by the checker but never recomputed. This round is the first adversarial test of them.
+  - **v46, v47 (Part 13).** Readings of Andrews (1984) and Folsom–Males–Rolen–Storzer, with two testable additions: Ramanujan's identity θ₄·𝒪 = v₁(−q) − 2P (proved in the literature), and the second conjecture of v47 §3. That conjecture says the theta-weighted sums c(n) = Σ_j (−1)ʲ·OE(n − j²) equal C(n) + (−1)ⁿ·V₁(n) + (smaller), and −2·p(n) = C(n) + (smaller), with C(n) the contribution of q = −1.
+- **The independent checks so far** are spot checks (the notes at the top of v34–v47, scripts `psi_star/v34/check_v34_36.py`, `v35/check_v35_coeffs.py`, `v37/check_v37.py`, `v38/check_v38.py`, `v39/check_v39.py`, `v43/check_v40_43.py`, `v44/check_v44.py`, `v45/check_v45.py`, `v47/check_v46_47.py`). From v37 on they test a few central claims at a few points each, by agreement with the author. Large parts of v34–v47 have therefore been read by the checker but never recomputed. This round is the first adversarial test of them.
 
 ## 2. Rules
 
@@ -42,7 +42,7 @@ The same as rounds 1–3 (`docs/psi-star-stress-test-brief-v1.md` §2):
 
 Test the algebraic and series statements exactly (sympy, or integer and rational arithmetic) wherever possible.
 
-## 3. Numerical pitfalls (from the checks of v34–v45)
+## 3. Numerical pitfalls (from the checks of v34–v47)
 
 - **Fractional powers are not principal powers.** q^α = e^{2πixα}, p^α = e^{−πiα/x}, r = e^{πiτ}. A principal power gives wrong signs in ν, δ_y, λ and k.
 - **Φ_b below the axis.** The product formula needs |q| < 1. For Im x < 0, use Φ_b = Φ_{1/b}, the product at x̂ = 1/x with b̂ = 1/b, and keep the kernel with the original b. v38 itself uses unitarity at the conjugate modulus, a different route; agreement of the two routes is a test in itself.
@@ -119,6 +119,13 @@ Test the algebraic and series statements exactly (sympy, or integer and rational
   - the radial growth at other roots of unity (v44 §0 item 4).
 
   If you can find the contribution of q = e^{2πi/3}, say so; it is the expected next term.
+- **The second conjecture [v47 §3]:**
+  - Ramanujan's identity θ₄·𝒪 = v₁(−q) − 2P exactly to high order.
+  - −2·p(n) = C(n) + (smaller), and c(n) = C(n) + (−1)ⁿ·V₁(n) + (smaller), at n up to 10⁴ or more, with C(n) from your own coefficients β_k.
+  - The size of the remainder, and whether it matches the next root of unity.
+  - That V₁(n) satisfies the main term of Folsom–Males–Rolen–Storzer, Theorem 1.3, at the level of its error term.
+  - The claimed reproduction of their constants γ^± (Theorem 1.2 (3)) by the formal expansion of v47 (`gen.py`), by another method.
+  - Since θ₄·𝒪 has no dominant smooth term, this conjecture is the cleaner test of the volume oscillation; give it the same care as OE(n).
 
 ## 5. Deliverables
 
