@@ -136,6 +136,8 @@ Coefficients: μ₊ = 1, −1, 1, −1, 2, −1, 3, −2, 3, −4, 4, −5, 5, �
 3. **The same for other points.** Steps 1 to 6 apply at every point of the family; at the mock points the corresponding single sums would be new formulas for the fifth-order functions. Not done.
 4. Unchanged: items 4 and 5 of v40 §5.
 
+**Later remark (v42).** Item 3 is done in `docs/addendum-v42.md`, for the whole family (Theorem 32). The comparison with the literature in §3 above was the wrong one: the matching result is Ramanujan's identity on page 27 of the Lost Notebook, whose right side has exactly these theta-weighted partial sums. Theorem 31 is its companion for the other half of a bilateral series, at a point with a fourth root of unity.
+
 ---
 
 ## 6. Scripts (`psi_star/v41/`)

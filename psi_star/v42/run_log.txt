@@ -1,0 +1,31 @@
+(a) the finite identity in exact rational arithmetic, n = 0..7
+   q = 1/3, y = 2/5: True
+   q = -2/7, y = -5/3: True
+   q = 3/4, y = -3/4: True
+(b) numerics, 30 digits
+   q = (0.3 + 0.2j), y = (-0.7 + 0.4j), zeta = (1.1 - 0.3j), |q/y| = 0.447: |F| = 3.099;  even-part formula 2.77e-30;  half identity 3.56e-30;  Casoratian 7.4e-32;  equation of TT 3.94e-31
+   q = (-0.4 + 0.35j), y = (0.05 + 0.1j), zeta = (0.6 + 0.9j), |q/y| = 4.75: |F| = 1.118;  even-part formula 4.81e-31;  half identity 9.86e-32;  Casoratian 9.09e-31;  equation of TT 9.94e-32
+   q = (0.2 - 0.5j), y = (2.5 + 1.0j), zeta = (-0.8 + 0.5j), |q/y| = 0.2: |F| = 8.21;  even-part formula 2.49e-30;  half identity 1.58e-30;  Casoratian 4.53e-31;  equation of TT 9.01e-30
+   q = (0.55 + 0.3j), y = (0.1 - 0.2j), zeta = (0.3 + 0.4j), |q/y| = 2.8: |F| = 0.9705;  even-part formula 2.92e-31;  half identity 1.78e-31;  Casoratian 6.51e-31;  equation of TT 2.47e-31
+   q = 0.36, y = -0.6, zeta = (0.0 + 0.7746j), |q/y| = 0.6: |F| = 0.5103;  even-part formula 9.86e-32;  half identity 1.2e-31;  Casoratian 0.0;  equation of TT 9.86e-32
+
+exact integer power series in t up to t^240
+(1) P0 and P1 are Rogers' products: True True
+(2) P0(t) P1(-t) + P0(-t) P1(t) = 2: True
+(3) phi0(t^2) = Ev[P0 S]: True ;  phi1(t^2) = t^2 Ev[P1 sum t^(n^2+2n) T_n]: True
+    phi1(t^2) = t Odd[P1 S]: True ;  F(1, -1; q) = 1 + 2 psi0(q): True
+(4) psi1(t^4) = Ev[P0 sum t^(n^2+2n) T'_n]: True ;  psi0(t^4) = t^4 Ev[P1 sum t^(n^2+4n) T'_n]: True
+(5) P1 phi0(t^2) - P0 phi1(t^2)/t = sum (-1)^n t^(n^2) T_n: True ;  P1 psi1(t^4) - P0 psi0(t^4)/t = sum (-1)^n t^(n^2+2n) T'_n: True
+    phi0: [1, 1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 2, 2, 1, 2, 2]
+    phi1: [0, 1, 0, 0, 1, 1, 0, 0, 0, 1, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 2, 1, 0, 1, 1]
+    psi0: [0, 1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 2, 1, 2, 2, 1, 2, 2, 2, 3, 3, 2, 3, 3, 3, 3, 4, 4]
+    psi1: [1, 1, 1, 1, 1, 1, 2, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6]
+    S(t) = sum t^(n^2) T_n: [1, 1, 0, -1, 1, 0, -1, -1, 1, 1, -1, -2, 1, 1, -1, -3, 3, 1, -2, -3, 3, 2, -3, -4, 5, 3, -3, -6, 6, 4, -4, -8, 8, 5, -5, -10, 11, 7, -7, -13, 14, 8, -9, -16, 17, 11, -12, -20, 23, 14]
+    S'(t) = sum t^(n^2+2n) T'_n: [1, 0, 0, 0, 0, 0, 0, -1, 1, 0, 0, -1, 0, 0, 0, -1, 1, 0, 0, -2, 1, 0, 0, -2, 3, 0, 0, -3, 2, 0, 0, -3, 4, 0, 0, -4, 4, 0, 0, -6, 7, 0, 0, -7, 7, 0, 0, -9, 11, 0]
+    odd part of P0 S (not zero): [2, -1, 3, -3, 6, -6, 10, -12, 17, -20, 27, -33, 45, -53, 68, -83, 103, -123, 153, -183]
+
+30 digits
+   q = (0.3 + 0.2j), a = (1.1 - 0.3j), b = (-0.7 + 0.4j):  (R) 9.86e-32;  (T) 3.94e-31;  (B) 3.97e-31   (|Theta/(bq)_inf| = 2.304)
+   q = (-0.25 + 0.3j), a = (0.6 + 0.9j), b = (0.4 + 0.5j):  (R) 2.1e-31;  (T) 4.47e-31;  (B) 2.47e-31   (|Theta/(bq)_inf| = 1.543)
+   q = (0.2 - 0.45j), a = (-0.8 + 0.5j), b = (1.5 + 1.0j):  (R) 4.41e-31;  (T) 7.11e-31;  (B) 7.83e-31   (|Theta/(bq)_inf| = 0.2518)
+   q = 0.2, a = 1.0, b = -1.0:  (R) 1.97e-31;  (T) 5.92e-31;  (B) 7.89e-31   (|Theta/(bq)_inf| = 2.217)
