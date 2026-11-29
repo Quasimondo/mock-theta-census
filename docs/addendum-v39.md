@@ -26,14 +26,14 @@ Notation of v35, v38. Im τ ≠ 0, τ ∈ ℂ \ (−∞, 0]; r = e^{πiτ}, r̃ 
      u(r) = Σ (−1)ⁿ r^{n²+n} (−r; r²)ₙ,  v(r) = Σ (−1)ⁿ r^{n²+3n} (−r; r²)ₙ,  w = (u, v)ᵀ,
 
    the sign twists of the φ-type; the dual series of ψ₁\* are u(−p), v(−p). Theorem Y′ gives the law w(r) = N(τ) + M(τ)·w(r̃) with N two kernel integrals and M a 2 × 2 matrix of kernel-free state integrals. Unlike at the mock points, M is not elementary.
-2. **The doubled law is a reflection (proved above the axis, verified below).** E = M·M′ satisfies E² = 1 with trace 0, on both sides. For the mock pair of v36, E = +1 above the axis and E = −1 below.
-3. **Consequences on both sides (Proposition H, proved; below the axis its hypotheses are the verified facts of item 2 and §4).** The law is solvable, w_c = ¾N + ¼E·N + ½M·N′ is a solution made of state integrals alone, and the solutions are w_c plus the homogeneous ones, which form a one-function family along the (+1)-eigenvector of E. The component along the (−1)-eigenvector is determined.
+2. **The doubled law is a reflection (proved on both sides).** E = M·M′ satisfies E² = 1 with trace 0, on both sides. For the mock pair of v36, E = +1 above the axis and E = −1 below.
+3. **Consequences on both sides (Proposition H, proved; below the axis its solvability condition is verified, not proved).** The law is solvable, w_c = ¾N + ¼E·N + ½M·N′ is a solution made of state integrals alone, and the solutions are w_c plus the homogeneous ones, which form a one-function family along the (+1)-eigenvector of E. The component along the (−1)-eigenvector is determined.
 4. **Above the axis (proved).** u and v are state integrals up to one scalar:
 
      w(r) = w_c(τ) + f(τ)·D₊(τ),  f(−1/τ) = f(τ),
 
    with an explicit homogeneous solution D₊ = r^{−1/12}·(r²;r²)∞·(A₁(r), −A₂(r)/r) made of two Nahm-type sums, and (1 − E)·w = N + M·N′.
-5. **Below the axis (verified).** The homogeneous direction is V(R) = (A₁(R), R·A₀(R)), with M·V(R̃) = ρ·V(R), ρ = e^{3πi/4}·τ^{−1/2}·R^{1/6}·R̃^{−1/6}. So the continued law has a one-function family of solutions, and the argument of Costin–Dunne–Saraeb does not select one. Power-series solutions in R exist numerically, and they are not unique.
+5. **Below the axis (proved; the solvability condition verified).** The homogeneous direction is V(R) = (A₁(R), R·A₀(R)), with M·V(R̃) = ρ·V(R), ρ = e^{3πi/4}·τ^{−1/2}·R^{1/6}·R̃^{−1/6}. So the continued law has a one-function family of solutions, and the argument of Costin–Dunne–Saraeb does not select one. Power-series solutions in R exist numerically, and they are not unique.
 6. **Reading.** A mock pair is free above the axis (two homogeneous directions) and rigid below (none). The sign twist has one free and one rigid direction on each side. In this sense it is half of each kind, which is a structural form of the remark that ψ₁\* lies outside the false/mock dichotomy.
 7. **Not done.** A normalisation (growth at the other cusps) that would single out one solution below the axis. What the scalar f is.
 
@@ -96,17 +96,39 @@ Remarks.
 
 ## 4. Below the axis
 
-**Observation T (verified, 20 digits, three τ with Im τ < 0).**
+(Revised on the same day: parts (i) and (iii) of the former "Observation T" are now proved, as Proposition T; part (ii) stays an observation.)
 
-- (i) E = M·M′ again has trace 0 and determinant −1 (to 4·10⁻²⁰).
-- (ii) (1 + E)(N + M·N′) = 0, and w_c = ¾N + ¼E·N + ½M·N′ satisfies the continued law (to 10⁻²⁰).
-- (iii) M(τ)·V(R̃) = ρ(τ)·V(R) with V(R) = (A₁(R), R·A₀(R))ᵀ and ρ = e^{3πi/4}·τ^{−1/2}·R^{1/6}·R̃^{−1/6} (to 4·10⁻²¹). Since ρ·ρ′ = 1 below the axis, V spans the (+1)-eigenspace of E.
+Let Im τ < 0 and x = 1/τ, which lies above the axis; b\* = √x = 1/b. The nomes at the modulus x are 𝔮 = e^{2πix} = R̃² and 𝔭 = e^{−πi/x} = R. Fractional powers: R^α = e^{−πiατ}, R̃^α = e^{πiα/τ}, 𝔮^α = R̃^{2α}, 𝔭^α = R^α.
+
+**Proposition T (proved, given Theorem 20 of v30).** For Im τ < 0:
+
+- (i) M(τ)·V(R̃) = ρ(τ)·V(R) with V(t) = (A₁(t), t·A₀(t))ᵀ and ρ = e^{3πi/4}·τ^{−1/2}·R^{1/6}·R̃^{−1/6};
+- (ii) det M(τ) = −x·R^{4/3}·R̃^{−4/3};
+- (iii) E = M·M′ has the eigenvalues +1 and −1 (trace 0, determinant −1), and V(R) spans the (+1)-eigenspace.
+
+Proof. *Step 1: the modulus 1/τ.* The kernel-free integral depends on the modulus only through Φ_b = Φ_{1/b}, and a line admissible for b is admissible for 1/b; so I(u; τ) = I(u; x) (v30, Proposition Q). The four arguments of I in M are (1 − x)/(2b\*), (1 + x)/(2b\*), (3 − x)/(2b\*), (3 + x)/(2b\*): with α = (1 − x)/2 they are α/b\*, (α + x)/b\*, (α + 1)/b\*, (α + 1 + x)/b\*. Also p(τ) = e^{−πix} = 𝔮^{−1/2}. In the notation of v30 at the modulus x, with 𝒾₀(a) = i·P·e^{−πia}·I(a/b\*), 𝒾₁(a) = i·P·e^{−πia}·I((a − 1)/b\*) and B(a) = [𝒾₀(a), 𝒾₀(a + x); 𝒾₁(a), 𝒾₁(a + x)], this is
+
+  M(τ) = c₁·Π·B(α + 1)·σ,  c₁ = ν(τ)/(i·P(x)·e^{−πi(α+1)}),  Π = [0, 1; 1, 0],  σ = diag(1, −1).
+
+*Step 2: Theorem 20.* Its lower right blocks give B(a) = δ(a)·M̃(a)·𝐡(a), with 𝐡(a) = [H(ζ), μH(ζ𝔮^{1/2}); H(−ζ), −μH(−ζ𝔮^{1/2})] (ζ = e^{πia}, μ = 𝔮^{−3/4}/ζ, nome 𝔮) and M̃(a)⁻¹ = [H̃_e(ζ̃𝔭²), ζ̃⁻¹𝔭^{−1/2}H̃_o(ζ̃𝔭); H̃_o(ζ̃𝔭²), ζ̃⁻¹𝔭^{−1/2}H̃_e(ζ̃𝔭)] (ζ̃ = e^{πia/x}, nome 𝔭²). So
+
+  M(τ) = c₁·δ·Π·M̃(α + 1)·𝐡(α + 1)·σ:
+
+a matrix of series in R times a matrix of series in R̃.
+
+*Step 3: the right factor.* At a = α + 1 = (3 − x)/2: ζ = −i·R̃^{−1/2}, μ = i/R̃, ζ𝔮^{1/2} = −i·R̃^{1/2}. Put g_± = H(±ζ) = Σ (∓i)ᵐ·R̃^{m(m−1)/2}/(R̃²;R̃²)_m and h_± = H(±ζ𝔮^{1/2}) = Σ (∓i)ᵐ·R̃^{m(m+1)/2}/(R̃²;R̃²)_m. Since ε_m = Re((1 − i)·iᵐ) and ε′_m = Re((1 + i)·iᵐ): A₁(R̃) = ½[(1 − i)h₋ + (1 + i)h₊], A₀(R̃) = ½[(1 + i)g₋ + (1 − i)g₊]. Then the two entries of 𝐡·σ·V(R̃) are g₊A₁ − i·h₊A₀ = ½(1 − i)(g₊h₋ + g₋h₊) and g₋A₁ + i·h₋A₀ = ½(1 + i)(g₊h₋ + g₋h₊). By det 𝐡 = −2μ (Lemma W of v30), g₊h₋ + g₋h₊ = 2. Hence 𝐡(α + 1)·σ·V(R̃) = (1 − i)·(1, i)ᵀ.
+
+*Step 4: the left factor.* At a = α + 1: ζ̃ = −i·R^{−3/2}, ζ̃𝔭 = −i·R^{−1/2}, ζ̃𝔭² = −i·R^{1/2}, ζ̃⁻¹𝔭^{−1/2} = i·R. With e₁, o₁ the even and odd parts of H(·; R²) at −i·R^{−1/2} and e₂, o₂ at −i·R^{1/2}: M̃⁻¹ = [e₂, iR·o₁; o₂, iR·e₁], of determinant iR·(e₁e₂ − o₁o₂) = iR (Lemma W). So M̃ = [e₁, −o₁; i·o₂/R, −i·e₂/R] and M̃·(1, i)ᵀ = (e₁ − i·o₁, (e₂ + i·o₂)/R)ᵀ. Term by term e₁ − i·o₁ = A₀(R) and e₂ + i·o₂ = A₁(R). Hence Π·M̃(α + 1)·(1, i)ᵀ = V(R)/R.
+
+*Step 5: the constants.* ν(τ) = i·b\*·𝔮^{1/48}·𝔭^{−1/24} and e^{πi(α+1)} = −i·𝔮^{−1/4} give c₁ = −i·√2·x·𝔮^{−1/16}; the formula of v30 for δ at a = (3 − x)/2 gives δ = −i·𝔮^{−1/48}·𝔭^{7/6}/(2b\*). So c₁·δ = −(b\*/√2)·𝔮^{−1/12}·𝔭^{7/6}, and with steps 3, 4: M·V(R̃) = (1 − i)·c₁·δ·R⁻¹·V(R), where (1 − i)·c₁·δ/R = e^{3πi/4}·b\*·𝔮^{−1/12}·𝔭^{1/6} = ρ. This is (i). (ii) det M = (c₁δ)²·det Π·det M̃·det 𝐡·det σ = (c₁δ)²·(−1)·(iR)⁻¹·(−2i/R̃)·(−1) = −x·R^{4/3}·R̃^{−4/3}. (iii) Under τ → −1/τ, x becomes −1/x and R, R̃ are exchanged. So det E = (−x)·(1/x) = −1. Below the axis τ^{1/2}·(−1/τ)^{1/2} = −i, so ρ·ρ′ = e^{3πi/2}·i = 1, and E·V(R) = M·ρ′·V(R̃) = V(R). An eigenvalue +1 and determinant −1 give the eigenvalues ±1. ∎
+
+**Observation T (verified, 20 digits, three τ with Im τ < 0).** (1 + E)(N + M·N′) = 0, and w_c = ¾N + ¼E·N + ½M·N′ satisfies the continued law (to 4·10⁻²⁰). This is a statement about the kernel integrals, for which the route through the modulus 1/τ gives nothing: there is no frame below the axis.
 
 By Proposition H the solutions of the continued law are therefore
 
   G = w_c + s·V(R),  s(τ) = ρ(τ)·s(−1/τ),
 
-a one-function family. (V was found from the structure of the state integrals at the modulus 1/τ, which lies above the axis, and ρ by a fit of three parameters to three points; both are then confirmed at 20 digits.)
+a one-function family. (V was first found from the structure used in the proof, and ρ by a fit of three parameters to three points.)
 
 **No selection by the law.** For the mock pair the continued law has one solution, and that solution is the false theta pair (v38). Here it has many. An exploratory fit (`s2_fit.py`) shows that solutions which are power series in R exist: with polynomials of degree 4, 6, 8 the residual of the law at 14 points is 2·10⁻⁶, 8·10⁻⁹, 2·10⁻¹¹, the size of the truncation; and one singular value of the system goes to zero at the same rate, so such solutions are not unique. What would select one is a condition at the other cusps, as in the minimal-growth normalisations of Costin–Dunne–Saraeb inside the disc. I did not find it.
 
@@ -124,6 +146,8 @@ a one-function family. (V was found from the structure of the state integrals at
 | below (τ = 0.6 − 0.7i, 1.1 − 0.5i, −0.3 − 0.9i): trace E, det E + 1 | ≤ 4·10⁻²⁰ |
 | below: (1 + E)(N + M·N′); w_c − N − M·w_c′ | ≤ 4·10⁻²⁰ |
 | below: M·V(R̃) − ρ·V(R) | ≤ 4.3·10⁻²¹ |
+| proof of Proposition T, steps 3 and 4: the two series identities, 30 digits, three x (`proof_log.txt`) | ≤ 2·10⁻²⁹ |
+| proof, steps 1, 2 and 5: the factorisation of M below the axis; the closed forms of c₁δ and ρ; det M | ≤ 9·10⁻²⁰ (entries of M up to 19) |
 | fit of power series in R below the axis, degrees 4, 6, 8 (16-digit data, double-precision least squares) | residuals 2.2·10⁻⁶, 7.5·10⁻⁹, 1.6·10⁻¹¹; smallest singular value 4·10⁻⁴, 1.4·10⁻⁶, 5·10⁻⁹ |
 
 ---
@@ -132,7 +156,7 @@ a one-function family. (V was found from the structure of the state integrals at
 
 1. **A normalisation below the axis.** Which solution w_c + s·V has the right behaviour at the cusps (finite radial limits at roots of unity, as ψ₁\* has above)? The homogeneous solutions are known explicitly, so this is a question about the growth of w_c and of s·V at rational points.
 2. **The scalar f.** It is S-invariant and has an explicit inhomogeneous law under τ → τ + 2. Is it a known function? Its values are in the log.
-3. **A proof of Observation T.** The structure is available: for Im τ < 0 the state integrals equal those at the modulus 1/τ above the axis (I(u; x) = I(u; 1/x), v30), whose dual frame is a set of series in R.
+3. **A proof of Observation T** (the solvability condition below the axis). The eigenvalue statements are proved; this part concerns the kernel integrals and has no frame to lean on.
 4. **Other fixed points.** The same analysis applies at any point of the family that some element of the group fixes. The mock points and the origin are the first two cases.
 5. Unchanged: the items of v38 §7.
 
@@ -142,5 +166,6 @@ a one-function family. (V was found from the structure of the state integrals at
 
 - `s1_twist.py [a b] [digits]`: the checks above and below the axis (about 3 minutes); output in `run_log.txt`.
 - `s2_fit.py`: the exploratory fit; output in `fit_log.txt` (about 1 minute).
+- `p1_proof.py [a b]`: the steps of the proof of Proposition T; output in `proof_log.txt` (about 1 minute).
 - `twist.py`: the series u, v; N and M at a modulus in either half-plane; the Nahm-type sums; D₊ and V.
 - `other.py` (v38), `common.py`, `a1_formula.py` (v30): unchanged. `README.md`.

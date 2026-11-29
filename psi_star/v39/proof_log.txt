@@ -1,0 +1,8 @@
+(a) series identities, 30 digits
+   x = (0.3 + 0.6j) (|Rt| = 0.152, |R| = 0.0152): |h diag(1,-1) V(Rt) - (1 - i)(1, i)| = 7.89e-31;  |swap Mt (1, i) - V(R)/R| = 1.92e-29
+   x = (-0.7 + 0.4j) (|Rt| = 0.285, |R| = 0.145): |h diag(1,-1) V(Rt) - (1 - i)(1, i)| = 3.56e-31;  |swap Mt (1, i) - V(R)/R| = 8.82e-31
+   x = (1.4 + 0.9j) (|Rt| = 0.0592, |R| = 0.36): |h diag(1,-1) V(Rt) - (1 - i)(1, i)| = 2.2e-31;  |swap Mt (1, i) - V(R)/R| = 9.3e-31
+(b) the factorisation of M(tau) below the axis, 20 digits
+   tau = (0.6 - 0.7j): |M - c1 delta swap Mt h diag(1,-1)| = 6.25e-20 (|M| 8.63);  |c1 delta - closed form| = 6.44e-22;  |(1 - i) c1 delta/R - rho| = 6.78e-21;  |det M + x R^(4/3) Rt^(-4/3)| = 2.54e-21
+   tau = (-0.3 - 0.9j): |M - c1 delta swap Mt h diag(1,-1)| = 8.57e-20 (|M| 19.2);  |c1 delta - closed form| = 5.92e-23;  |(1 - i) c1 delta/R - rho| = 4.24e-21;  |det M + x R^(4/3) Rt^(-4/3)| = 1.02e-20
+   tau = (1.1 - 0.5j): |M - c1 delta swap Mt h diag(1,-1)| = 1.73e-20 (|M| 1.32);  |c1 delta - closed form| = 1.05e-21;  |(1 - i) c1 delta/R - rho| = 4.09e-21;  |det M + x R^(4/3) Rt^(-4/3)| = 1.44e-20
