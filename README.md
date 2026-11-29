@@ -46,6 +46,7 @@ A running account for a fresh session (one paragraph per addendum, a status tabl
 - **The main document** is [`docs/zfamily-theorems-v1.md`](docs/zfamily-theorems-v1.md). It has the results for the whole family in one notation (§0.0 in brief, §0.2 the statements), the map of the proofs and the places most in need of checking (§0.6).
 - **Its parts.** Parts 1–8 are the exact formula, the state integrals, the volume rule and z = 1. Then come the matrix and Γ₀(2) (Part 9), two Jacobi variables and SL₂(ℤ) (Part 10), the other side of the real axis (Part 11), the single sum (Part 12) and the partitions (Part 13).
 - **The case z = −1** is in [`docs/psi-star-theorems-v1.md`](docs/psi-star-theorems-v1.md), in the same format.
+- **Questions a strict referee would ask,** with where the project stands on each, which parts are conceded, and a proposed minimal core (the exact layer) for a human check: [`docs/referee-questions-v1.md`](docs/referee-questions-v1.md).
 - **Stress tests.** The proofs through v33 were attacked numerically in three adversarial rounds, each inequality and identity on its full stated domain with independent code. No claim was violated in any round. The reports give the implicit constants and list missing hypotheses and wording gaps.
   - Round 1, [`docs/psi-star-stress-test-v1.md`](docs/psi-star-stress-test-v1.md): addenda v2–v21. Its findings are corrected in `docs/addendum-v26.md`.
   - Round 2, [`docs/psi-star-stress-test-v2.md`](docs/psi-star-stress-test-v2.md): v22–v26, and what round 1 left untested. Its findings are corrected in `docs/addendum-v27.md`. The main point: the O(1/X) term of the volume rule (Theorem 15) is not uniform in z; v27 writes the error out in the parameter X·Vol(z), and a version with constants uniform in z is open.
@@ -309,6 +310,7 @@ Questions these papers raise for the project, the first being whether that cross
   - `psi-star-stress-test-v2.md`: its report: v22–v26, no claim violated, findings F1–F5; scripts in `psi_star/stress2/`
   - `psi-star-stress-test-brief-v3.md`, `psi-star-stress-test-v3.md`: third round: the matrix chapter v30–v33, with v27–v29; no claim violated, findings F1–F6; scripts in `psi_star/stress3/`
   - `psi-star-stress-test-brief-v4.md`: brief for the fourth round: v34–v47 (Parts 10–13 of the z-family document)
+  - `referee-questions-v1.md`: seven questions a strict referee would ask, the answers with pointers, and the open tasks that follow
 - **Comparisons with the literature**
   - `related-ggmw.md`: comparison of ψ₁\* and the z-family with Garoufalidis–Gu–Mariño–Wheeler (the figure-eight knot)
   - `related-dual-false-theta.md`: comparison with Jagadale's dual false theta functions and with Costin–Dunne–Saraeb, and open questions

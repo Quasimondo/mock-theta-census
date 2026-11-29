@@ -191,6 +191,13 @@ The volume rule at even X therefore rests on v12 (kernel identity), v16 (Faddeev
    - The solvability condition of Proposition H below the axis, which is verified, not proved.
    - In Part 13, the step from the expansions at q = ±1 to the counts is formal: there are no bounds at the other roots of unity. That is the gap named by Jang and by Folsom–Males–Rolen–Storzer.
 
+**Two layers.** For a reader who wants to check the core first:
+- **The exact layer** rests on Theorem C of v12, Lemma E of v30, Lemma L and Proposition M of v35, Lemma U of v31 and the exact lemmas W, W2, C, B. It contains Theorems Z, Y, Y′, 20–27, 29, 30, 32 and Proposition X.
+- **The asymptotic layer** is items 1–3, 5 above, Borel summability, and the radial-limit lemmas behind Theorem 14. It is harder.
+- Part 13 is a formal derivation.
+
+See `docs/referee-questions-v1.md` §7.
+
 ### 0.7 What is open
 
 - **Odd X for z ≠ −1.** By the census (README item 10) F(z) then grows only when z^X is close to 1. The dual nome tends to −1 there, and 𝒲(T) needs the treatment of v21 with the extra variable T.
