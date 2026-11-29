@@ -205,3 +205,5 @@ The right side is the bilateral series Σ_{n∈ℤ} q^{2n²+n}/(−q²;q²)_n (*
 **Later (v43).** Jang's paper has since been read in full, and the test proposed above is done in `docs/addendum-v43.md`: her asymptotic formula is the leading term of an exact state-integral formula, and at q = −1 the function oscillates.
 
 **Next lead.** Andrews' 1984 paper and its four identities (1.8) to (1.11) for G(1): they express the homogeneous solutions of the sign twist through series of mock or false type, which is the most direct route to "what D₊ and σ are". I do not have that paper.
+
+**Later (v46).** The paper has been read in full; see `docs/addendum-v46.md`. Its identities are at the point z = 1 of the family, not at the sign twist z = −1, so they do not settle what σ is.
