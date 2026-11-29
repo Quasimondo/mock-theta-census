@@ -1,0 +1,39 @@
+exact power series with Gaussian-integer coefficients up to r^300
+(1) U_j + r^(2j+2) U_(j+1) + r^(2j+3) U_(j+2) = 1, j = 0..5: True
+    G(i r^j) = G(i r^(j+2)) + i r^(j+1) G(i r^(j+1)), j = 0..5: True
+(2) G(ir) u - i r G(i) v = sum_j (-i)^j r^(j(j+1)/2) G(i r^(j+1)): True ;  = TT(-i): True
+(3) G(i) G(-ir) + G(ir) G(-i) = 2: True
+    A1 = Re (1-i) G(i), B1 = Re (1+i) G(i), A3 = Re (1-i) G(ir), A2 = Re (1+i) G(ir): True
+(4) mu_+ = A3 u - r B1 v = sum e'_n r^(n(n+1)/2) T_n: True ;  mu_- = A2 u + r A1 v = sum e_n r^(n(n+1)/2) T_n: True
+    (1 - i) TT(-i) = mu_+ - i mu_-: True ;  A1 A3 + A2 B1 = 2: True
+(5) 2 u = mu_+ A1 + mu_- B1: True ;  2 r v = mu_- A3 - mu_+ A2: True
+    mu_+: [1, -1, 1, -1, 2, -1, 3, -2, 3, -4, 4, -5, 5, -8, 6, -10, 9, -13, 11, -16, 15, -22, 19, -25, 25, -33, 31, -40, 40, -49, 50, -60, 62, -73, 77, -87, 96, -106, 117, -127]
+    mu_-: [1, 1, -1, -1, 0, -1, -1, 0, -1, 0, 0, -1, -1, -2, 0, 0, -1, -1, -1, 0, -1, 0, 1, 1, 1, 1, 3, 2, 2, 3, 4, 4, 4, 5, 5, 7, 6, 6, 7, 7]
+(6) e'_(-1-n) e'_n: [1, 1, 1, 1] (symmetric: a theta series);  e_(-1-n) e_n: [-1, -1, -1, -1] (antisymmetric: a false theta series)
+(7) largest |coefficient| up to r^300: mu_+ 173542382, mu_- 34434
+    mu_- times or divided by simple products: zero coefficients and largest |coefficient| among the first 201
+    mu_- * (r;r)       zeros  27   max 20
+    mu_- / (r;r)       zeros   0   max 3627658008975
+    mu_- * (r;r^2)     zeros  29   max 65
+    mu_- / (r;r^2)     zeros   2   max 516393470
+    mu_- * (-r;r^2)    zeros   2   max 3559699
+    mu_- / (-r;r^2)    zeros   7   max 18228
+    mu_- * (r^2;r^2)   zeros  17   max 50
+    mu_- / (r^2;r^2)   zeros   7   max 68845108
+    mu_- * (-r^2;r^2)  zeros   5   max 2529033
+    mu_- / (-r^2;r^2)  zeros   7   max 6613
+    mu_- * (r^4;r^4)   zeros   7   max 240
+    mu_- / (r^4;r^4)   zeros   2   max 733577
+    mu_- * (-r;r)      zeros   2   max 516393470
+    mu_- / (-r;r)      zeros  29   max 65
+
+20 digits
+   tau = (0.3 + 0.8j):
+      mu_+ = (0.950796743746592 - 0.0595040635714631j);  |single sum - mu| 5.29e-23;  |m M - lambda m'| 1.71e-21;  |mu - n - lambda mu'| 3.7e-21;  |lambda lambda' - (1)| 2.08e-21
+      mu_- = (1.05014496918097 + 0.0591316040103696j);  |single sum - mu| 1.69e-21;  |m M - lambda m'| 4.32e-21;  |mu - n - lambda mu'| 5.57e-21;  |lambda lambda' - (-1)| 2.0e-21;  |mu_- - (n_- + lambda_- n_-')/2| 5.51e-21
+   tau = (-0.4 + 0.6j):
+      mu_+ = (0.937522339964211 + 0.129774579937334j);  |single sum - mu| 8.73e-22;  |m M - lambda m'| 3.59e-21;  |mu - n - lambda mu'| 2.58e-21;  |lambda lambda' - (1)| 2.51e-21
+      mu_- = (1.06831866798448 - 0.132899580893325j);  |single sum - mu| 1.71e-21;  |m M - lambda m'| 5.99e-21;  |mu - n - lambda mu'| 6.35e-21;  |lambda lambda' - (-1)| 9.3e-22;  |mu_- - (n_- + lambda_- n_-')/2| 2.88e-21
+   tau = (0.9 + 0.5j):
+      mu_+ = (1.23899386856896 - 0.101111111257128j);  |single sum - mu| 1.06e-22;  |m M - lambda m'| 1.13e-21;  |mu - n - lambda mu'| 2.4e-21;  |lambda lambda' - (1)| 1.41e-21
+      mu_- = (0.772641958738809 + 0.0820617950636712j);  |single sum - mu| 0.0;  |m M - lambda m'| 2.12e-21;  |mu - n - lambda mu'| 3.39e-21;  |lambda lambda' - (-1)| 1.26e-21;  |mu_- - (n_- + lambda_- n_-')/2| 9.53e-22

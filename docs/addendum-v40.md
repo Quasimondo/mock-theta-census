@@ -110,6 +110,8 @@ Values: g = 0.385422938790738 + 0.008573245427193i, 0.396986791044157 + 0.007949
 4. **The same below the axis.** There the homogeneous direction is V (Proposition T of v39), and the covector construction applies in the same way; not done.
 5. Unchanged: items 1, 3, 4 of v39 §6.
 
+**Later remark (v41).** Item 2 is done in `docs/addendum-v41.md`: the single-sum formula, the identity A₁·A₃ + A₂·B₁ = 2 and Lemma L are proved there (Theorem 31), so the proviso "given Lemma L" in §0 and in Proposition G can be dropped. The same argument gives a second single sum, for the rigid direction.
+
 ---
 
 ## 6. Scripts (`psi_star/v40/`)
