@@ -1,6 +1,6 @@
 # Mock theta search: addendum v46 (Andrews' paper on odd-even partitions read in full; a note for outside readers)
 
-Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Two tasks: (1) read G. E. Andrews, *Ramanujan's "Lost" Notebook IV: Stacks and alternating parity in partitions*, Adv. Math. 53 (1984), 55–74 (uploaded by Mario Klingemann; 20 pages, all read), the lead named in v42 §8; (2) write a standalone note on the partition result of v43 to v45. Results: the note is `docs/odd-even-partitions-note-v1.md`. Andrews' paper does not identify the series σ, μ₊ of the sign twist; it places 𝒪 among Ramanujan's identities and links it to the series v₁ of Folsom–Males–Rolen–Storzer. Script and output are in `psi_star/v46/`.
+Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Two tasks: (1) read G. E. Andrews, *Ramanujan's "Lost" Notebook IV: Stacks and alternating parity in partitions*, Adv. Math. 53 (1984), 55–74 (uploaded by Mario Klingemann; 20 pages, all read), the lead named in v42 §8; (2) write a standalone note on the partition result of v43 to v45. Results: the note is `docs/odd-even-partitions-note-v1.md` (since revised: `docs/odd-even-partitions-note-v2.md`). Andrews' paper does not identify the series σ, μ₊ of the sign twist; it places 𝒪 among Ramanujan's identities and links it to the series v₁ of Folsom–Males–Rolen–Storzer. Script and output are in `psi_star/v46/`.
 
 Labels: **literature** (taken from the paper), **verified** (exact integer power series to q³⁰⁰⁰), **proved**.
 
@@ -37,7 +37,7 @@ Notation: 𝒪(q) = Σ q^{m(m+1)/2}/(q²;q²)_m = G(1; q); v₁(q) = Σ q^{m(m+1
 
 ## 3. The note
 
-`docs/odd-even-partitions-note-v1.md`: the conjecture OE(n) = M(n) + (−1)ⁿW(n) + (smaller) with the exact coefficients of v45, its leading forms, where it comes from, what is proved (Proposition J of v43 only), the evidence, the relation to Andrews, Jang, Folsom–Males–Rolen–Storzer, Zagier and Garoufalidis–Zagier, three questions, and how to rerun everything.
+`docs/odd-even-partitions-note-v1.md` (now replaced by `docs/odd-even-partitions-note-v2.md`): the conjecture OE(n) = M(n) + (−1)ⁿW(n) + (smaller) with the exact coefficients of v45, its leading forms, where it comes from, what is proved (Proposition J of v43 only), the evidence, the relation to Andrews, Jang, Folsom–Males–Rolen–Storzer, Zagier and Garoufalidis–Zagier, three questions, and how to rerun everything.
 
 New in the note (verified, 40 digits, n = 10³ … 10⁷): the leading form of the parity term,
 
@@ -63,6 +63,10 @@ with (Cl₂/(6π²))^{1/4} = 0.36182; the difference from the full Bessel series
 1. The relation between W(n) and the theorem of Folsom–Males–Rolen–Storzer through θ₄·𝒪 = v₁(−q) − 2P.
 2. Identities of Ramanujan's type at z = −1: the bilateral series of the sign twist (in the nome q = −r: Σ_{m≥0} q^{2m²−m}/(q;q²)_m plus u − 1) as a combination of G(1; q) and G(−1; q) with theta coefficients. This would be the analogue of (1.9) and the most direct statement about u.
 3. Unchanged: v45 §5.
+
+---
+
+**Later remark (v47).** Item 1 of §5 is settled in `docs/addendum-v47.md` after reading the paper of Folsom–Males–Rolen–Storzer in full: W does not follow from their theorem; the identity θ₄·𝒪 = v₁(−q) − 2P separates their layer (roots of order divisible by 4) from ours (q = −1), and c(n) = C(n) + (−1)ⁿV₁(n) to the accuracy of the next layer. The note is now `docs/odd-even-partitions-note-v2.md`.
 
 ---
 
