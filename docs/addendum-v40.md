@@ -24,7 +24,7 @@ Notation of v39. Im τ > 0 throughout; r = e^{πiτ}, r̃ = e^{−πi/τ}; a pri
      A₃·u − r·B₁·v = Σ_{n≥0} ε′_n · r^{n(n+1)/2} · Σ_{m=0}^{n} (−r)^m/(r²;r²)_m,
 
    a theta series divided by (−r;r²)∞ minus a sum of tails.
-5. **Not identified.** σ is not an eta quotient, products with simple infinite products do not make it sparse or bounded, and a web search for its two subsequences found nothing. I stopped there, as agreed.
+5. **Not identified.** σ is not an eta quotient, products with simple infinite products do not make it sparse or bounded, and neither a web search nor an OEIS query for its two subsequences found anything. I stopped there, as agreed.
 
 ---
 
@@ -78,7 +78,7 @@ All statements of this section are exact power-series computations to r²⁰⁰ 
 
 - **Eta quotient: no.** The exponents c_k in σ = Π(1 − r^k)^{−c_k} are −1, 2, 0, 2, 1, 3, 1, 1, −2, −2, −4, −4, −4, 0, 3, 10, 11, 12, 5, −3, −24, −36, …; they are neither periodic nor bounded (2536 in absolute value among the first 40). The same holds for μ.
 - **Simple products: no.** μ times or divided by (r;r)∞, (r;r²)∞, (−r;r²)∞, (r²;r²)∞, (−r²;r²)∞, (r⁴;r⁴)∞, (−r;r)∞ is never sparse or bounded. The smallest is μ·(r²;r²)∞ = σ·(r²;r²)∞², with coefficients up to 14 among the first 121 and up to 728 among the first 401.
-- **Sequence lookup: nothing found.** A web search for the two subsequences of σ returned no matching sequence. This was a search-engine query, not a query of the OEIS itself.
+- **Sequence lookup: nothing found.** A web search for the two subsequences of σ returned no matching sequence. This was a search-engine query, not a query of the OEIS itself. **Later (29 Nov):** Mario Klingemann queried the OEIS with both subsequences: no match for either.
 
 ---
 
@@ -104,7 +104,7 @@ Values: g = 0.385422938790738 + 0.008573245427193i, 0.396986791044157 + 0.007949
 
 ## 5. Open
 
-1. **What σ is.** A proper OEIS query of 1, 2, 5, 10, 18, 31, 52, 83, 132, 203, 309, 461, 682 and of 1, 2, 4, 8, 16, 28, 50, 83, 136, 215, 337, 511, 771 has not been done.
+1. **What σ is.** The OEIS has neither 1, 2, 5, 10, 18, 31, 52, 83, 132, 203, 309, 461, 682 nor 1, 2, 4, 8, 16, 28, 50, 83, 136, 215, 337, 511, 771 (queried by Mario Klingemann, 29 Nov). The numerator μ and the full signed sequence were not queried.
 2. **A proof of the single-sum formula for μ**, and of Lemma L written out (the computation with c₋; the identity A₁·A₃ + A₂·B₁ = 2).
 3. **Is n a period integral?** If n(τ) is an Eichler-type integral of a modular form, g is a mixed mock modular form. The sum-of-tails form of μ points in this direction, but nothing is shown.
 4. **The same below the axis.** There the homogeneous direction is V (Proposition T of v39), and the covector construction applies in the same way; not done.
