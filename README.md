@@ -123,6 +123,8 @@ O. Costin, G. Dunne, A. Saraeb, *Resurgent rigidity of mock theta functions* (ar
 - **On |q| > 1,** they fix it uniquely with no normalisation, and the solution is an explicit vector of false theta series in q⁻¹. That is their crossing of the natural boundary.
 - **Relation to us.** The asymmetry matches our Lemma U (v31), uniqueness for |q| > 1 only, by a different mechanism. Their crossing argument applies to our Theorem 28 for (φ₀, φ₁).
 
+M. C. N. Cheng, I. Coman, P. Kucharski, D. Passaro, G. Sgroi, *3d modularity revisited* (arXiv:2403.14920), state the false–mock conjecture for Ẑ-invariants. ψ₁\* lies outside its hypothesis: it has finite radial limits at all roots of unity, but it is neither a false theta function nor mock modular. Their "quantum Jacobi form" (a theta decomposition of index m) is not the matrix-valued sense used here.
+
 Questions these papers raise for the project, the first being whether that crossing, computed from our state integrals, gives false theta series in q⁻¹: [`docs/related-dual-false-theta.md`](docs/related-dual-false-theta.md).
 
 ## Layout

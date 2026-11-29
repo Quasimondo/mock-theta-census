@@ -1,6 +1,6 @@
 # The fifth-order laws of the project compared with dual false theta functions
 
-29 Nov 2026. Claude Opus 5.5 at the request of Mario Klingemann. Jagadale: §1–§2 and §3.3–§3.4 read (§3.1–§3.2 skimmed). Costin–Dunne–Saraeb: §1–§3 read.
+29 Nov 2026. Claude Opus 5.5 at the request of Mario Klingemann. Jagadale: §1–§2 and §3.3–§3.4 read (§3.1–§3.2 skimmed). Costin–Dunne–Saraeb: §1–§3 read. Cheng et al.: §1, §2.3, §3.4, §5.4 (beginning) read.
 
 **The paper:** M. Jagadale, *Mock modularity, resurgence, and dual false theta functions*, arXiv:2610.00516v2.
 
@@ -44,6 +44,23 @@ O. Costin, G. V. Dunne, A. Saraeb, *Resurgent rigidity of mock theta functions: 
 3. **Zagier's remark.** Of the five 2-vectors satisfying the fifth-order laws, only (χ₀, χ₁) transforms under all of SL₂(ℤ). In v34–v35, ψ₀, ψ₁ (y = −q) and φ₀, φ₁ (y = ∓q^{1/2}) are points of one SL₂(ℤ)-orbit in (κ, x): S and T move between them, and the full group acts on the family, not on each 2-vector. This may be the structural reason. χ₀, χ₁ are not points of the family; they are linear in F₀ and φ₀(−q) by Watson's relations.
 4. **Theorem 28 (ii)** was derived in v36 from S·T·S = T⁻¹·S·T⁻¹, which is their statement that the X(−q) laws follow by one group element.
 5. **What is not in their paper:** a Jacobi variable, a family in z or y, state integrals with Φ_b, or a matrix with a trivial row.
+
+## Cheng–Coman–Kucharski–Passaro–Sgroi
+
+M. C. N. Cheng, I. Coman, P. Kucharski, D. Passaro, G. Sgroi, *3d modularity revisited*, arXiv:2403.14920v3. Read here: §1 (the false–mock conjecture), §2.3, §3.4 and the beginning of §5.4.
+
+1. **The false–mock conjecture (their Conjecture 1).**
+   - *Hypothesis:* Ẑ(M₃) = q^c·(ϑ̃ + p), with ϑ̃ the Eichler integral of a weight-3/2 unary theta function and p a polynomial.
+   - *Prediction:* Ẑ(−M₃) = q^{−c}·(f + p(−τ)) with f a weight-½ (mixed) mock modular form. The finite part of f has, at each cusp, the asymptotic series of the Eichler integral of the same ϑ with v → −v.
+
+   ψ₁\* is outside the hypothesis: it is not a false theta function. So it is not a counterexample, but it is an example outside the false/mock dichotomy. It has finite radial limits at every root of unity, like a false theta function, and it is not mock modular (Theorem 19, v28). Its type is the Kashaev type, with a hyperbolic volume inside the disc. Their §5.4 notes the same limitation from the topological side: the figure-eight knot 4₁ is not plumbed, and their surgery formulas do not apply to it. The z-family is a 4₁-type object (`docs/related-ggmw.md`).
+2. **Non-uniqueness of the mock partner (their §3.4).**
+   - They construct a canonical mock partner θ̃⁻_{m,r} of every false theta function θ̃_{m,r} from Appell–Lerch sums.
+   - They show that it is not the expected one for Σ(2,3,7), where the answer should be Ramanujan's seventh-order function. Mock modularity alone does not fix the partner.
+
+   This is the same non-uniqueness as in Jagadale §3.4 and in the normalisation of Costin–Dunne–Saraeb. For the open question whether 𝒲(T; p) is an Appell–Lerch sum in T: such a form would not by itself identify the object.
+3. **"Quantum Jacobi form" means something else there (their Definition 5).** There it is a theta decomposition Σ_r f_r(τ)·θ_{m,r}(τ, z) of index m, with (f_r) a vector-valued quantum modular form. In this project the Jacobi variable sits inside a q-hypergeometric series, and the law is matrix-valued in the sense of Garoufalidis–Zagier: 𝐉(g·P) = Λ_g·𝐉(P)·Ω_g with z ↦ z/(cx + d). A write-up must define its sense and point to the difference.
+4. **A loose parallel (their §2).** The plain Ẑ-invariants span only part of the Weil representation; invariants with defects fill it. Likewise the scalar F(z) closes under the group only as the first row of the 3 × 3 frame with the Nahm-sum rows H(±ζ).
 
 ## Where it meets the project
 
