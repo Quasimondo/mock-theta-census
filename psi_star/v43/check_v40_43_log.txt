@@ -1,0 +1,11 @@
+(1) v42 Theorem 32
+  zeta = (0.3 + 0.2j), y = (0.6 - 0.5j), x = (0.1 + 0.25j): (a) 0.0 (|F| 0.989);  (d) with c = zeta y q^(-1/4): 0.0
+  zeta = (-0.7 + 0.4j), y = (-1.1 + 0.3j), x = (-0.2 + 0.3j): (a) 4.4e-31 (|F| 1.79);  (d) with c = zeta y q^(-1/4): 1.2e-31
+(2) v40/v41, exact power series in r to r^150
+  A1 A3 + A2 B1 = 2: True
+  mu_+ = sum eps'_n r^{n(n+1)/2} T_n: True    first coefficients of mu_+/(r^2;r^2)_inf: see v40
+(3) v43: O(q) = sum q^{m(m+1)/2}/(q^2;q^2)_m near q = 1 and q = -1
+  eps = 0.04: O(e^-eps)/lead = 0.997797828674;  O(-e^-eps) = 0.94401805, predicted 0.93772554, difference/eps 0.1573
+  eps = 0.02: O(e^-eps)/lead = 0.99889051445;  O(-e^-eps) = 0.79080144, predicted 0.78730426, difference/eps 0.1749
+  eps = 0.01: O(e^-eps)/lead = 0.999443129612;  O(-e^-eps) = 0.45657761, predicted 0.45460761, difference/eps 0.197
+  c1 by Richardson = 0.0558998;  sqrt5/40 = 0.055901699

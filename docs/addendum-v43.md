@@ -2,6 +2,12 @@
 
 Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: test the laws of this project against a published theorem, M.-J. Jang's asymptotic formula for the odd-even partitions (arXiv:1703.01837; found and uploaded by Mario Klingemann; I read all 12 pages). Result: her theorem on the generating function is the leading term of an exact formula that the project already had (Theorem C of v12), and the same formula gives the behaviour at q = −1, which her paper does not treat: a bounded oscillation with the volume of the ideal tetrahedron as frequency. Scripts and output are in `psi_star/v43/`.
 
+**Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v43/check_v40_43.py`, own code; a spot check). With 𝒪(q) = G(1; q) summed directly at 30 digits:
+- Jang's leading term √(2/√5)·e^{π²/(20ε)} at ε = 0.04, 0.02, 0.01. The ratio is 1 − 0.0551·ε, 1 − 0.0555·ε, 1 − 0.0557·ε. Linear extrapolation in ε gives c₁ = 0.055900, against √5/40 = 0.0559017.
+- At q = −e^{−ε}, the difference from (2/3^{1/4})·cos(Cl₂(π/3)/(2ε) + π/4) is 0.16·ε, 0.17·ε, 0.20·ε at these ε. That is O(ε), as stated.
+
+Proposition J and the expansion of G(i; e^{−ε}) were read, not recomputed.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **literature** (taken from the cited paper).
 
 Notation. For a fourth root of unity s and |q| < 1:

@@ -2,6 +2,8 @@
 
 Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 3 of v41, the single-sum construction at the mock points. Result: the formula of v41 holds for the whole family 𝔉(z, y; q) with a three-line proof (Theorem 32); at the classical points it gives uniform formulas for φ₀, φ₁, ψ₀, ψ₁; and it turns out to be the companion of an identity on page 27 of Ramanujan's Lost Notebook. So the general formula is not new in substance. Scripts and output are in `psi_star/v42/`.
 
+**Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v43/check_v40_43.py`, own code; a spot check). Theorem 32 (a) and (d), with c = ζ·y·q^{−1/4} as stated, at two random points (ζ, y, x), one with |y| > 1 and Re x < 0: ≤ 4·10⁻³¹ at 30 digits. The classical points of §3, the bilateral identity of §2 and the comparison with Dixit–Kumar were read, not recomputed.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics or exact power series to a stated order), **literature** (a statement taken from a cited paper; I verified it numerically but did not check its proof).
 
 Notation. |q| < 1, y ≠ 0, ζ ∈ ℂ; fractional powers of q with one fixed branch of log q.

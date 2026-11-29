@@ -2,6 +2,8 @@
 
 Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 2 of v40, a proof of the single-sum formula. Result: the formula is proved, the explicit covector of v40 (Lemma L) is proved with it, and the same argument gives a second single sum for the rigid direction. So the pair (u, v) of the sign twist is equivalent to two scalar single sums, each with its own law. Scripts and output are in `psi_star/v41/`.
 
+**Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v43/check_v40_43.py`, own code; a spot check). The Casoratian A₁·A₃ + A₂·B₁ = 2 and the single sum for μ₊ hold exactly to r¹⁵⁰. Theorem 31 in general is covered by my check of Theorem 32 (v42), which contains it. Proposition G′ was read, not recomputed.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics or exact power series to a stated order), **from memory** (literature not looked up).
 
 Notation of v39, v40. |r| < 1; for the laws r = e^{πiτ}, r̃ = e^{−πi/τ}, Im τ > 0, a prime means "at −1/τ". Signs of period 4: ε = (+, +, −, −), ε′ = (+, −, −, +).

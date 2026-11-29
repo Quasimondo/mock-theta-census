@@ -235,10 +235,11 @@ cd ../v39 && python3 s1_twist.py && python3 s2_fit.py   # the sign twist at the 
 cd ../v40 && python3 sig.py && python3 f1_scalar.py && cd ../v39   # the scalar of the sign twist: the series σ and the scalar law (2 minutes)
 cd ../v41 && python3 t1_series.py 300 && python3 t2_laws.py && cd ../v39   # Theorem 31: the sign twist as two single sums; the two scalar laws (2 minutes)
 cd ../v42 && python3 g1_general.py && python3 m1_mock.py 240 && python3 r1_ramanujan.py && cd ../v39   # Theorem 32: the whole family, the classical points, Ramanujan's identity
-cd ../v43 && python3 j1_jang.py && cd ../v39     # the odd-even partition function of Andrews and Jang near q = 1 and q = −1 (30 seconds)
-python3 check_v39.py                             # independent spot check: the law, E² = 1 on both sides, D₊ and V (1 minute)
-python3 check_v38.py                             # independent spot check: Observation F1 below the axis, Observation W (30 seconds)
-python3 check_v37.py                             # independent spot check: Lemma W2 exactly, Theorem 29 (i), Theorem 30 (i) (7 minutes)
+cd ../v43 && python3 j1_jang.py                 # the odd-even partition function of Andrews and Jang near q = 1 and q = −1 (30 seconds)
+python3 check_v40_43.py                          # independent spot check of v40–v43: Theorem 32, the Casoratian, μ₊, Jang's asymptotics (5 seconds)
+cd ../v39 && python3 check_v39.py                # independent spot check: the law, E² = 1 on both sides, D₊ and V (1 minute)
+cd ../v38 && python3 check_v38.py                # independent spot check: Observation F1 below the axis, Observation W (30 seconds)
+cd ../v37 && python3 check_v37.py                # independent spot check: Lemma W2 exactly, Theorem 29 (i), Theorem 30 (i) (7 minutes)
 cd ../v34 && python3 check_v34_36.py && python3 ../v35/check_v35_coeffs.py   # independent check of v34–v36 (7 minutes)
 cd ../theorems && python3 assemble.py --check     # docs/psi-star-theorems-v1.md is current with the addenda
 python3 assemble_zfamily.py --check               # docs/zfamily-theorems-v1.md likewise
