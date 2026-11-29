@@ -298,7 +298,8 @@ Questions these papers raise for the project, the first being whether that cross
   - `psi-star-stress-test-v1.md`: its report: v2–v21, no claim violated, constants measured, findings F1–F5; scripts in `psi_star/stress/`
   - `psi-star-stress-test-brief-v2.md`: brief for the second round: v22–v25 and what round 1 did not test
   - `psi-star-stress-test-v2.md`: its report: v22–v26, no claim violated, findings F1–F5; scripts in `psi_star/stress2/`
-  - `psi-star-stress-test-brief-v3.md`, `psi-star-stress-test-v3.md`, `psi-star-stress-test-brief-v4.md` (brief for the fourth round: v34–v45): third round: the matrix chapter v30–v33, with v27–v29; no claim violated, findings F1–F6; scripts in `psi_star/stress3/`
+  - `psi-star-stress-test-brief-v3.md`, `psi-star-stress-test-v3.md`: third round: the matrix chapter v30–v33, with v27–v29; no claim violated, findings F1–F6; scripts in `psi_star/stress3/`
+  - `psi-star-stress-test-brief-v4.md`: brief for the fourth round: v34–v45 (Parts 10–13 of the z-family document)
 - **Comparisons with the literature**
   - `related-ggmw.md`: comparison of ψ₁\* and the z-family with Garoufalidis–Gu–Mariño–Wheeler (the figure-eight knot)
   - `related-dual-false-theta.md`: comparison with Jagadale's dual false theta functions and with Costin–Dunne–Saraeb, and open questions
