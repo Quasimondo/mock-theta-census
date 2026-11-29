@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mock-theta-census</title>
-<meta name="description" content="A computational census of Ramanujan-style mock theta functions, and the sign-twisted fifth-order companions ψ₁*, ψ₀*.">
+<meta name="description" content="A census of Ramanujan-style q-series that led to one family containing the fifth-order mock theta functions, with exact state-integral formulas and a quantum Jacobi transformation law under SL₂(ℤ).">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#1a2123;--panel:#222b2e;--ink:#eef0ea;--muted:#a7b1ae;--line:#38454a;--teal:#5fd3c0;--chalk:#f3e9a6}
@@ -26,15 +26,18 @@ a{color:var(--teal)}
 </head>
 <body><div class="wrap">
 <h1>mock-theta-census</h1>
-<p class="lede">A computational search for Ramanujan-style mock theta functions. A growth test at 19 roots of unity classifies q-series; a census of 8,869 functions finds 25 mock theta functions, all identified; and two of them lead to the sign-twisted fifth-order companions ψ₁*, ψ₀*. These have exact formulas in terms of Faddeev's quantum dilogarithm, grow at roots of unity like the volume of an ideal tetrahedron, and sit in a one-parameter family F(z) that runs from ψ₁* at z = −1 to Ramanujan's ψ₁ at z = 1, where the same formula becomes the classical transformation laws of the fifth-order mock theta functions.</p>
+<p class="lede">A census of Ramanujan-style q-series led to one family, 𝔉(z, y; q) = Σ zⁿq<sup>n(n+1)/2</sup>(y;q)<sub>n</sub>. It contains Ramanujan's fifth-order mock theta functions ψ₀, ψ₁, φ₀, φ₁ and their sign twists ψ₁*, ψ₀*. Every member has an exact formula in terms of state integrals of Faddeev's quantum dilogarithm, and its growth at roots of unity is the volume of an ideal tetrahedron. The family's frame of q-series transforms under the full modular group, and at the classical points the formula becomes the transformation laws of the fifth-order functions. Continued across the real axis, the same integrals turn the mock theta functions into false theta functions. Along the way: a new parity term in the count of odd-even partitions. The proofs were written by an AI model and checked numerically by another; they have not been refereed.</p>
 <div class="cards">
 <a href="explorer-v4.html"><b>Explorer</b><span>Mock theta functions on the unit disk: watch f(q) blow up at the roots of unity, compare ψ₁ with ψ₁*, ψ₀*, and see the double sum D split into θ₄·f + 4R.</span></a>
 <a href="fingerprints-v3.html"><b>Fingerprints</b><span>The classifier on 51 known functions, both censuses, the sign twists, and the double sum D.</span></a>
 <a href="https://github.com/Quasimondo/mock-theta-census/blob/main/docs/formulas.md"><b>Formula sheet</b><span>Every formula in LaTeX, Unicode, plain text and Mathematica: the q-series, the identities (I)–(VII), the state integrals and exact formulas, the volume rule and the laws at z = 1.</span></a>
-<a href="https://github.com/Quasimondo/mock-theta-census/blob/main/docs/psi-star-theorems-v1.md"><b>Theorems and proofs</b><span>What is proved about ψ₁*, ψ₀*: exact formulas, Borel summability, the law at roots of unity. One document, written for referees; not yet refereed.</span></a>
-<a href="https://github.com/Quasimondo/mock-theta-census/blob/main/docs/zfamily-theorems-v1.md"><b>The z-family</b><span>F(z) for every z: the exact formula, the tetrahedron-volume rule at roots of unity, and the limit z → 1 with the Mordell integral. Companion document; not yet refereed.</span></a>
+<a href="https://github.com/Quasimondo/mock-theta-census/blob/main/docs/zfamily-theorems-v1.md"><b>Theorems and proofs</b><span>The main document: the exact formula for every member, the volume rule, z = 1, the 3 × 3 matrix and Γ₀(2), two Jacobi variables and SL₂(ℤ), the other side of the real axis, the single sum. Written for referees; not yet refereed.</span></a>
+<a href="https://github.com/Quasimondo/mock-theta-census/blob/main/docs/psi-star-theorems-v1.md"><b>The sign twist z = −1</b><span>ψ₁*, ψ₀* in full: exact formulas, Borel summability, the law at roots of unity, and the tools the family shares.</span></a>
+<a href="https://github.com/Quasimondo/mock-theta-census/blob/main/docs/odd-even-partitions-note-v2.md"><b>Odd-even partitions</b><span>A note for outside readers: the parity term of OE(n), governed by the volume of the regular ideal tetrahedron.</span></a>
+<a href="https://github.com/Quasimondo/mock-theta-census/blob/main/docs/related-dual-false-theta.md"><b>Mock and false</b><span>How the crossing of the real axis relates to dual false theta functions and to the resurgence of mock theta functions.</span></a>
 <a href="https://github.com/Quasimondo/mock-theta-census"><b>Code and data</b><span>The census scripts, results, and the write-ups on GitHub.</span></a>
 </div>
+<p class="law">𝔉(z, y; q) = Σ zⁿ q<sup>n(n+1)/2</sup> (y;q)<sub>n</sub>, &nbsp; 𝐉(S·P) = Λ<sub>S</sub>·𝐉(P)·W(P)<sup>−1</sup></p>
 <p class="law">ψ₁*(q) = Σ (−1)ⁿ q<sup>n(n+1)/2</sup> (−q;q)<sub>n</sub>, &nbsp; 2ψ₁* = f₁* + θ₄·R₁</p>
 <p class="law">lim<sub>X even</sub> (1/X)·log|F(z; e<sup>2πi/X</sup>)| = Vol(z)/2π, &nbsp; W² + W = 1/z</p>
 <p class="small">Mario Klingemann, 2026. Made with Claude. Code MIT, data and documents CC BY 4.0.</p>

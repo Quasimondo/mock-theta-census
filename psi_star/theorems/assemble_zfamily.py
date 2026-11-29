@@ -10,7 +10,7 @@ OUT = os.path.join(D, "zfamily-theorems-v1.md")
 def grab(n, start, end):
     lines = open(D + f"addendum-v{n}.md").read().split("\n")
     i = next(k for k, l in enumerate(lines) if re.match(start, l))
-    j = next(k for k, l in enumerate(lines) if k > i and re.match(end, l))
+    j = len(lines) if end is None else next(k for k, l in enumerate(lines) if k > i and re.match(end, l))
     out = []
     for l in lines[i:j]:
         m = re.match(r"^(#{2,3}) (\d+(?:\.\d+)*)\.? (.*)$", l)
@@ -41,12 +41,24 @@ part("Part 6. Even roots of unity: the exact formula and the volume rule (Theore
      [(22, "§4", r"^## 4\. ", r"^## 5\. "), (23, "§2", r"^## 2\. ", r"^## 3\. "), (27, "§1–§2", r"^## 1\. ", r"^## 3\. ")])
 part("Part 7. z = 1 and z = q: the fifth-order mock theta functions (Proposition M, Theorems 16, 17)", "v30 §1 proves the series identities (R3), (R4) that v24 uses.",
      [(18, "§3.1", r"^### 3\.1 ", r"^### 3\.2 "), (24, "§1–§4", r"^## 1\. ", r"^## 5\. "), (27, "§5", r"^## 5\. ", r"^## 6\. "), (30, "§1", r"^## 1\. ", r"^## 2\. ")])
-part("Part 8. Remarks (inference)", "Not used by the theorems above.",
+part("Part 8. Remarks (inference)", "Not used by the theorems above. (Kept as Part 8 so that the numbers of the later parts, cited elsewhere, stay stable.)",
      [(18, "§3.2–§4", r"^### 3\.2 ", r"^## 5\. ")])
 part("Part 9. The matrix of state integrals and Γ₀(2) (Theorems 20–25, Proposition T)",
      "Uses Theorem Z (Part 1), Theorem C of v12 (Part 1 of `docs/psi-star-theorems-v1.md`) and, for the dual shift, the recursion of v29 §3. The notation paragraph is that of v30. v30 §5 (numerical observations across (−½, 0)) is superseded by v31, v32 and is not included; the numerical tables of v30–v33 are in the addenda. Two names repeat earlier ones: Lemma U here is v31's uniqueness lemma, not Lemma U of Part 5 (|Φ_b| = 1, v23); Lemma B here is v33's monodromy lemma, not Lemma B of the ψ\\* document (v19).",
      [(30, "notation", r"^Notation as in v18 and v29", r"^(\*\*Later remarks|---)"), (30, "§2–§4", r"^## 2\. ", r"^## 5\. "), (30, "§6", r"^## 6\. ", r"^## 7\. "),
       (31, "§1–§5", r"^## 1\. ", r"^## 6\. "), (32, "§1", r"^## 1\. ", r"^## 2\. "), (33, "§1–§4", r"^## 1\. ", r"^## 5\. ")])
+part("Part 10. Two Jacobi variables and the full modular group (Theorems Y, Y′, 26–30)",
+     "The second variable y of 𝔉(z, y; q) = Σ zⁿq^{n(n+1)/2}(y;q)ₙ. With it the dual series of Theorem Z is the same function at the dual point, and S and T act on one frame. Uses Theorem Z (Part 1), Theorem C of v12, the Mordell integrals of v24 (Part 7) and, for Theorem 30, Lemma U of v31 (Part 9). v35 §4 lists what v35 changes in v34. The numerical tables are in the addenda.",
+     [(34, "§1–§4", r"^## 1\. ", r"^## 5\. "), (35, "§1–§4", r"^## 1\. ", r"^## 5\. "), (36, "§1–§2", r"^## 1\. ", r"^## 3\. "), (37, "§1–§4", r"^## 1\. ", r"^## 5\. ")])
+part("Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31)",
+     "Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38; the identification is numerical, the uniqueness proved). For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.",
+     [(38, "§1–§5", r"^## 1\. ", r"^## 6\. "), (39, "§1–§4", r"^## 1\. ", r"^## 5\. "), (40, "§1–§3", r"^## 1\. ", r"^## 4\. "), (41, "§1–§3", r"^## 1\. ", r"^## 4\. ")])
+part("Part 12. The single-sum formula for the whole family (Theorem 32)",
+     "Every 𝔉(z, y; q) as the even part of a Nahm-type sum times theta-weighted partial sums; the companion of an identity on page 27 of Ramanujan's Lost Notebook; the classical points φ₀, φ₁, ψ₀, ψ₁. v42 §8 records what was found after reading Dixit–Kumar in full.",
+     [(42, "§1–§4", r"^## 1\. ", r"^## 5\. "), (42, "§8", r"^## 8\. ", None)])
+part("Part 13. An application: the odd-even partitions of Andrews (Proposition J; the counts)",
+     "Proposition J is proved; the formulas for OE(n) are derived without error bounds and checked against exact counts (conjectures with strong numerical evidence). The standalone account is `docs/odd-even-partitions-note-v2.md`; the readings of Andrews 1984 and of Folsom–Males–Rolen–Storzer are v46, v47.",
+     [(43, "§1", r"^## 1\. ", r"^## 2\. "), (43, "§3", r"^## 3\. ", r"^## 4\. "), (44, "§1", r"^## 1\. ", r"^## 2\. "), (45, "§1", r"^## 1\. ", r"^## 2\. "), (45, "§3–§4", r"^## 3\. ", r"^## 5\. ")])
 out = "\n".join(parts).rstrip() + "\n"
 if "--check" in sys.argv:
     same = os.path.exists(OUT) and open(OUT).read() == out
