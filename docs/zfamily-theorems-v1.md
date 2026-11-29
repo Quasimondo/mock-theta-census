@@ -12,12 +12,12 @@ Consolidated from addenda v18, v19, v22–v24, v26, v27 and v30–v45 of this re
 
 ### 0.0 In brief
 
-- **One family.** 𝔉(z, y; q) = Σ zⁿq^{n(n+1)/2}(y;q)ₙ contains Ramanujan's fifth-order mock theta functions ψ₀, ψ₁ (y = −q), φ₀, φ₁ (y = ∓q^{1/2}), and the sign twists ψ₁\*, ψ₀\* of the census (z = −1).
+- **One family.** 𝔉(z, y; q) = Σ zⁿq^{n(n+1)/2}(y;q)ₙ contains Ramanujan's fifth-order mock theta functions ψ₁, ψ₀ (y = −q; z = 1, q), φ₀, φ₁ (y = −q^{1/2}; z = q^{∓1/2}), and the sign twists ψ₁\*, ψ₀\* of the census (y = −q; z = −1, −q), each up to a power of q.
 - **An exact formula for every member** (Theorems Z, Y, Y′; proved). Each member is a state integral of Faddeev's quantum dilogarithm plus state integrals times the same family at the dual point. Its growth at roots of unity is the volume of an ideal tetrahedron with shape W² + W = 1/z (Theorems 13–15′; proved).
 - **The full modular group** (Theorems 26, 29; proved). The family has one 3 × 3 frame of q-series on which S and T act, with a matrix of state integrals as cocycle. In y = −q this is a matrix-valued holomorphic quantum Jacobi form of weight ½ on Γ₀(2) with an exact domain and a natural boundary (Theorems 20–25, 30; proved).
 - **The classical laws as special cases** (Theorems 16, 17, 28; proved, given classical identities). At the classical points the formula becomes the transformation laws of the fifth-order functions, with Mordell integrals that are also state integrals.
-- **Across the real axis** (Proposition X; proved). The same kernel integrals continue below the axis. There the law has one solution, and it is a pair of false theta functions of Poincaré-sphere type (numerical, 10⁻²¹). So the state integrals realise the mock ↔ false correspondence under q → 1/q. For the sign twist the law is half free and half rigid on both sides (v39–v41).
-- **One single sum for the whole family** (Theorem 32; proved). It is the companion of an identity on page 27 of Ramanujan's Lost Notebook.
+- **Across the real axis** (Proposition X; proved). The same kernel integrals continue below the axis. There the law has one solution, and it is a pair of false theta functions of Poincaré-sphere type (numerical, 10⁻²¹). So the state integrals realise the mock ↔ false correspondence under q → 1/q. For the sign twist at y = −q^{1/2} the law is half free and half rigid on both sides (v39–v41).
+- **One single sum for the whole family** (Theorem 32; proved, not new in substance). It is the companion of an identity on page 27 of Ramanujan's Lost Notebook, as stated by Dixit–Kumar.
 - **An application to a published counting problem** (Part 13; derivation, verified). The number of odd-even partitions has, after Jang's main term, a parity term governed by the volume of the regular ideal tetrahedron.
 
 ### 0.1 The family and the notation
@@ -124,7 +124,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **The counts (derivation without error bounds; verified against exact OE(n) to n = 6000).**
   - OE(n) = M(n) + (−1)ⁿ·W(n) + (remainder), where M has Jang's leading term and W has size n^{−3/4}e^{√(Cl₂n)} with Cl₂ = Cl₂(π/3).
   - The constants are c₁ = √5/40 and κ = 17√3/216, and the coefficients of both expansions are exact to any order (v45).
-  - The standalone account is `docs/odd-even-partitions-note-v2.md`.
+  - The standalone account is `docs/odd-even-partitions-note-v2.md`. It also has the comparison with Andrews (v46) and the second conjecture, for theta-weighted sums, with the constants of Folsom–Males–Rolen–Storzer reproduced (v47); those two addenda are not part of this document.
 
 ### 0.3 The picture
 
