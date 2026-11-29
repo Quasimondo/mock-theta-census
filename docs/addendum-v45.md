@@ -23,7 +23,7 @@ Notation of v43, v44: G(s; q) = Σ s^m q^{m(m+1)/2}/(q²;q²)_m, 𝒪(q) = G(1; 
      W(n) = Re{ (1 + i)·√(2/√3)·Σ_j β_j·(A/n)^{(j+1)/2}·I_{j+1}(2√(An)) },
      OE(n) = M(n) + (−1)ⁿ·W(n) + (remainder).
 
-   With 15 terms of each series the remainder is 5·10⁻¹⁷ of W at n = 6000 (and W is 5·10⁻¹⁴ of M there). For n = 50 … 6000 the remainder has size about e^{c√n} with c between 0.3 and 0.45, slowly increasing; this is the level expected from the roots of unity of order 3 and 4.
+   With 15 terms of each series the remainder is 5·10⁻¹⁷ of W at n = 6000 (and W is 5·10⁻¹⁴ of M there). log|remainder|/√n rises slowly, from 0.1 at n = 200 to 0.42 at n = 6000; this is the level expected from the roots of unity of order 3 and 4.
 4. **Both series diverge factorially (verified from 14 coefficients).** α_{j+1}/α_j ≈ −0.2536·j and β_{j+1}/β_j ≈ −0.986·i·j. The second rate is 1/Cl₂ = 0.985: the Borel singularity of the series at the saddle e^{iCl₂/(2ε)} is the conjugate saddle, at distance i·Cl₂. The first rate is close to 10/(4π²) = 0.2533.
 5. **Checks of the method.** For the Rogers–Ramanujan functions (A = 2) the same program gives a_k = (−1/60)^k/k! and (11/60)^k/k! exactly for k ≤ 6, as it must for q^{1/60} and q^{−11/60} times modular functions.
 
@@ -73,7 +73,7 @@ The coefficients, with K + 1 terms of M and 15 terms of W:
 | 400 | −2.3·10⁻³ | −4.3·10⁻⁴ | −4.6·10⁻⁴ | −4.6·10⁻⁴ | 1.0000048 | 4.8·10⁻⁶ |
 | 1600 | −9.5·10⁻⁴ | 6.0·10⁻⁶ | −2.1·10⁻⁷ | −1.6·10⁻⁷ | 1.0000000015 | 1.5·10⁻⁹ |
 | 3200 | −6.8·10⁻⁴ | 3.2·10⁻⁶ | −1.7·10⁻⁸ | −1.4·10⁻¹¹ | 1.00000000001 | 5.1·10⁻¹² |
-| 6000 | −5.0·10⁻⁴ | 1.7·10⁻⁶ | −6.7·10⁻⁹ | −5.4·10⁻¹⁴ | 1 − 5·10⁻¹⁷ | 4.9·10⁻¹⁷ |
+| 6000 | −5.0·10⁻⁴ | 1.7·10⁻⁶ | −6.7·10⁻⁹ | −5.4·10⁻¹⁴ | 1 + 5·10⁻¹⁷ | 4.9·10⁻¹⁷ |
 
 Once the main term is taken with enough terms, OE/M − 1 stops improving exactly at the level W/M, and the difference is (−1)ⁿ·W(n). The method of v44 (differences of order 24) is no longer needed.
 
