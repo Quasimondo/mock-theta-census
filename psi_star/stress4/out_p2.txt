@@ -27,17 +27,17 @@
    for comparison sigma itself: 1.42e+14; a product with bounded coefficients would show max |coeff| = O(1)
 
 (f) v35 §2, the fixed point kappa = 0 (y = -q^{1/2}), 20 digits
-   a0 = (0.3 + 0.1j)   x = (0.4 + 0.6j): S-law at kappa = 0 with k = 0: 1.2e-20; U(a0; x+2) = U(a0; x): 2.4e-21  [0 s]
-   a0 = (-0.7 + 0.2j)  x = (-1.3 + 0.3j): S-law at kappa = 0 with k = 0: 3.7e-21; U(a0; x+2) = U(a0; x): 4.1e-21  [14 s]
+   a0 = (0.3 + 0.1j)   x = (0.4 + 0.6j): S-law at kappa = 0 with k = 0: 1.2e-20; U(a0; x+2) = U(a0; x): 2.4e-21  [1 s]
+   a0 = (-0.7 + 0.2j)  x = (-1.3 + 0.3j): S-law at kappa = 0 with k = 0: 3.7e-21; U(a0; x+2) = U(a0; x): 4.1e-21  [13 s]
    a0 = (0.2 - 0.1j)   x = (0.05 + 0.06j): S-law at kappa = 0 with k = 0: 3.1e-21; U(a0; x+2) = U(a0; x): 3.4e-20  [2 s]
    a0 = (0.1 + 0.0j)   x = (3.0 + 4.0j): S-law at kappa = 0 with k = 0: 3.2e-20; U(a0; x+2) = U(a0; x): 8.3e-21  [0 s]
    a0 = (0.45 + 0.05j) x = (0.9 + 0.08j): S-law at kappa = 0 with k = 0: 1.5e-20; U(a0; x+2) = U(a0; x): 1.0e-20  [1 s]
    a0 = (1.6 + 0.0j)   x = (0.3 + 0.5j): S-law at kappa = 0 with k = 0: 1.4e-18; U(a0; x+2) = U(a0; x): 3.1e-21  [0 s]
    the pair (phi0, phi1): (1, phi0(r~), phi1(r~)/r~) = (1, phi0(r), phi1(r)/r) W(P0)^-1 at P0 = (1 - x/2, -x/2, x), 40 digits (at x = 0.02 + 0.1i about |1/r~| = 1e13 cancels in the third entry: 8e-14 at 20 digits, 1e-23 at 30)
    x = (0.3 + 0.7j): first row of the frame = (1, phi0, phi1/r): 1.6e-41; the law: 1.8e-40  (|W| 2.3e+00)  [1 s]
-   x = (-0.8 + 0.4j): first row of the frame = (1, phi0, phi1/r): 2.3e-41; the law: 6.6e-41  (|W| 1.2e+00)  [7 s]
+   x = (-0.8 + 0.4j): first row of the frame = (1, phi0, phi1/r): 2.3e-41; the law: 6.6e-41  (|W| 1.2e+00)  [6 s]
    x = (1.1 + 0.25j): first row of the frame = (1, phi0, phi1/r): 1.2e-41; the law: 2.0e-39  (|W| 1.0e+00)  [1 s]
-   x = (0.02 + 0.1j): first row of the frame = (1, phi0, phi1/r): 4.1e-35; the law: 4.0e-28  (|W| 3.4e+00)  [6 s]
+   x = (0.02 + 0.1j): first row of the frame = (1, phi0, phi1/r): 4.1e-35; the law: 4.0e-28  (|W| 3.4e+00)  [5 s]
    W across the positive real axis (holomorphic on C minus (-inf, 0]): W(x0 + i e) - W(x0 - i e) at x0 = 0.7, a0 = 0.2
       e = 0.200: |W(+) - W(-)| / |W| = 1.101e+00  (proportional to e for a function continuous across the axis)
       e = 0.100: |W(+) - W(-)| / |W| = 6.950e-01  (proportional to e for a function continuous across the axis)
@@ -47,4 +47,12 @@
 (g) v42 §8: Andrews' identity G(1) (-q;-q)_inf = sum q^{2n^2+n}/(-q^2;q^2)_n + 2 sum_{n>=1} q^{n^2} (-q^2;q^2)_{n-1}, exactly to q^2000; the right side as one bilateral sum
    identity exact to q^1999: True; index -m term = 2 q^{m^2}(-q^2;q^2)_{m-1} (exponent bookkeeping, m < 12): True
 
-run time 45 s
+(h) Dixit-Kumar, arXiv:2411.06412: eq. (1.1) is (R) of v42 term by term (P2.2); their Theorem 1.1 for s = 1..5 at 30 digits; the corollaries (1.4) and (1.7) exactly
+   Theorem 1.1, s = 1: 5.9e-31, 2.4e-31, 1.3e-30
+   Theorem 1.1, s = 2: 3.3e-31, 1.8e-31, 8.9e-31
+   Theorem 1.1, s = 3: 6.5e-31, 5.4e-31, 1.9e-30
+   Theorem 1.1, s = 4: 2.3e-31, 5.0e-31, 1.4e-30
+   Theorem 1.1, s = 5: 6.0e-31, 1.3e-31, 9.9e-31
+   (1.4) G(q)G(q^4) + q H(q)H(q^4) = (-q;q^2)^2 exactly to q^1199: True;  (1.7) (with the paper's corrections) exactly to q^1199: True
+
+run time 56 s
