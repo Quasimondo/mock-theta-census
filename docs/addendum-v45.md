@@ -2,6 +2,14 @@
 
 Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: derive the two constants of v43 and v44 in closed form. Result: c₁ = √5/40 and κ = 17√3/216, as the first terms of two expansions whose coefficients are computed exactly to any order. With these coefficients the parity term of v44 is visible by plain subtraction: OE(n) minus the main term equals (−1)ⁿ·W(n) to 16 digits at n = 6000. One earlier number is corrected: v43 gave κ = 0.13635 from an extrapolation; the value is 0.1363188… (§4). Scripts and output are in `psi_star/v45/`.
 
+**Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v45/check_v45.py`, own code; a spot check).
+- (i) The first coefficients, fitted (degree 8, ε = 1/40 … 1/120) from 𝒪 and G(i) summed directly. G(i; e^{−ε}) is O(1) but its terms reach e^{π²/(20ε)}, so I summed it at 130 digits.
+  - For 𝒪: −√5/40 and 69/3200 to 12 digits.
+  - For G(i): κ = 17√3/216 to 10 digits and −4321/31104 to 7 digits.
+- (ii) With my own exact OE(n) and the exact coefficients of §0 to order 8, (OE − M)/((−1)ⁿW) − 1 is 4.7·10⁻⁶, 1.5·10⁻⁹ and −2.7·10⁻⁹ at n = 800, 1600, 1601, the values of the run log. The 16-digit statement at n = 6000 needs the coefficients beyond order 8 to more digits than the log prints; I did not repeat it.
+
+`formal.py` (the exact coefficients) and the divergence rates were read, not recomputed. v46 and v47 are readings of the literature and were not checked.
+
 Labels: **derivation** (a formal computation without error bounds: Euler–Maclaurin for the Pochhammer symbol, sum replaced by integral, Laplace expansion at one saddle), **verified** (numerics, or exact arithmetic where stated), **literature**.
 
 Notation of v43, v44: G(s; q) = Σ s^m q^{m(m+1)/2}/(q²;q²)_m, 𝒪(q) = G(1; q), OE(n) its coefficients; q = e^{−ε}; Cl₂ = Cl₂(π/3).

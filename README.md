@@ -243,6 +243,7 @@ cd ../v43 && python3 j1_jang.py                 # the odd-even partition functio
 python3 check_v40_43.py                          # independent spot check of v40–v43: Theorem 32, the Casoratian, μ₊, Jang's asymptotics (5 seconds)
 cd ../v44 && python3 o1_coeffs.py && python3 r1_roots.py   # OE(n): main term and oscillating parity term against exact values
 cd ../v45 && python3 formal.py 8 && python3 t1_test.py   # the expansions at q = ±1 with exact coefficients; OE(n) = M(n) + (−1)ⁿW(n)
+cd ../v45 && python3 check_v45.py                # independent spot check: the constants fitted from the series; OE − M = (−1)ⁿW at n = 1600 (1 second)
 cd ../v46 && python3 a1_andrews.py 3000         # Ramanujan's four identities for the odd-even partition function (Andrews 1984)
 cd ../v47 && python3 f1_fmrs.py && python3 c1_theta.py   # constants of Folsom–Males–Rolen–Storzer reproduced; Σ(−1)ʲOE(n − j²) against the prediction
 cd ../v44 && python3 check_v44.py                # independent spot check: exact OE(n), main term and parity term (1 second)
