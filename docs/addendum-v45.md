@@ -109,6 +109,8 @@ v43 stated κ = 0.13635 "by extrapolation" and the phase data −0.136253, −0.
 2. **The next exponentials** in OE(n): the third and fourth roots of unity, by the same expansion with s a root of unity of higher order.
 3. **The rate 0.2536 of the α_j**: which saddle or Fourier mode is the Borel singularity at distance about 4π²/10.
 
+**Later remark (v48).** Items 2 and 3 are done in `docs/addendum-v48.md`, after the stress test of round 4: the expansions at every root of unity (the fourth roots come before the third), and the Borel singularity −2π²/5 is the second solution x = (3 + √5)/2 of the saddle equation, with Stokes constant 1/π. v48 also finds terms that this addendum does not have: dual terms at q = −1, with exponents ±i·Cl₂/2 − π²T.
+
 ---
 
 ## 6. Scripts (`psi_star/v45/`)

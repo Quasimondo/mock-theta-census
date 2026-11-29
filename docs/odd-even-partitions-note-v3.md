@@ -1,0 +1,197 @@
+# The number of odd-even partitions: a parity term governed by the volume of the ideal tetrahedron, and a sum over all roots of unity
+
+*A note for readers who know the subject. Version 3, 29 November 2026 (version 2 had the first two terms only; §2a, the new table in §4 and question 3 are new).*
+*Mario Klingemann, with Claude (Anthropic). The mathematics and the text were produced by an AI system in a session directed by M. K.; a second AI instance recomputed part of the numbers with its own code: the exact OE(n), the coefficients of M and W to order 16 and 14 by an unrelated method, and the parity term; it also found that the fourth and third roots of unity explain the next remainder (`docs/psi-star-stress-test-v4.md`). §2a has not been rechecked by it yet. No human expert has checked any of it. Repository with all scripts and logs: https://github.com/Quasimondo/mock-theta-census (addenda v43 to v48 in `docs/`).*
+
+**Status in one sentence.** The formulas below are derived formally (no error bounds) and agree with the exact values of OE(n) for n up to 40 001 to all the digits one can hope for; they are conjectures with strong numerical evidence, not theorems.
+
+**In one line.** Σ_j (−1)ʲ·OE(n − j²) ≈ (−1)ⁿ·3^{−1/4}·n^{−1/2}·e^{√(Cl₂·n)}·cos(√(Cl₂·n) + π/4), with Cl₂ = Cl₂(π/3) the volume of the regular ideal tetrahedron; the same oscillation is the second term of OE(n) itself, with the sign (−1)ⁿ.
+
+---
+
+## 1. Setting
+
+OE(n) is the number of partitions of n whose parts alternate in parity, with the smallest part odd (Andrews [A]). Its generating function is
+
+  𝒪(q) = Σ_{n≥0} OE(n)·qⁿ = Σ_{m≥0} q^{m(m+1)/2}/(q²;q²)_m,
+
+a Nahm sum (A = ½, B = ¼ in the nome q²) that is not modular (Zagier's list [Z]). Jang [J] proved
+
+  OE(n) ~ e^{π√(n/5)} / (2√5·n^{3/4}),
+
+by a Tauberian argument, and remarks that the circle method is hard here for lack of bounds at the other roots of unity.
+
+## 2. The claim
+
+Let Cl₂ = Cl₂(π/3) = 1.0149416…, the volume of the regular ideal tetrahedron, and
+
+  A₀ = π²/20, A₁ = i·Cl₂/2.
+
+**Conjecture 1 (the counts).** As n → ∞,
+
+  OE(n) = M(n) + (−1)ⁿ·W(n) + O(e^{c√n}) for some c < √Cl₂ = 1.0075 (by Conjecture 3 below, for every c > √Cl₂/2 = 0.5037),
+
+where M and W are the asymptotic series (I_ν the modified Bessel function)
+
+  M(n) = √(2/√5)·Σ_{j≥0} α_j·(A₀/n)^{(j+1)/2}·I_{j+1}(2√(A₀n)),
+  W(n) = Re{ (1 + i)·√(2/√3)·Σ_{j≥0} β_j·(A₁/n)^{(j+1)/2}·I_{j+1}(2√(A₁n)) },
+
+with
+
+  α = 1, −√5/40, 69/3200, −1669√5/384000, 155187/20480000, …  (in ℚ(√5)),
+  β = 1, −(17√3/216)·i, −4321/31104, (16874869√3/100776960)·i, 25218124997/29023764480, …  (in ℚ(√−3)).
+
+All coefficients are computable exactly; the two series diverge factorially and are meant in the sense of optimal truncation.
+
+In leading order:
+
+- M(n) ~ e^{π√(n/5)}/(2√5·n^{3/4}), which is Jang's theorem;
+- W(n) ~ (Cl₂/(6π²))^{1/4}·n^{−3/4}·e^{√(Cl₂·n)}·cos(√(Cl₂·n) + 3π/8).
+
+So the counts for even and odd n differ by an oscillating term of exponential size e^{1.0075√n}, below the main term e^{1.4050√n} but far above everything else we see.
+
+**Conjecture 2 (the theta-weighted sums; no main term to subtract).** Let c(n) = Σ_{j∈ℤ} (−1)ʲ·OE(n − j²), the coefficients of θ₄(q)·𝒪(q) (the left side of Theorem 4 of [A]), and let p(n) be the coefficients of P(q) = Σ_{m≥1} (−1)^{m−1} q^{2m²}/(−q;q²)_{2m} (in [A], −p(n) is a signed count of a class of partitions, P₊(n) − P₋(n)). With
+
+  C(n) = (−1)ⁿ·√π·Re{ (1 + i)·√(2/√3)·Σ_{k≥0} β_k·(A₁/n)^{(2k+1)/4}·I_{k+1/2}(2√(A₁n)) } ~ (−1)ⁿ·3^{−1/4}·n^{−1/2}·e^{√(Cl₂·n)}·cos(√(Cl₂·n) + π/4),
+
+we expect
+
+  −2·p(n) = C(n) + O(e^{c′√n}) and c(n) = C(n) + (−1)ⁿ·V₁(n) + O(e^{c′√n}), with c′ < √Cl₂/2,
+
+where V₁(n) are the coefficients of v₁(q) = Σ q^{m(m+1)/2}/(−q²;q²)_m, whose main term (of size e^{(√Cl₂/2)·√n}) is Theorem 1.3 of [FMRS]. The two statements are equivalent by Ramanujan's identity θ₄(q)·𝒪(q) = v₁(−q) − 2P(q) ([A], (1.10) + (1.11)).
+
+## 2a. All roots of unity
+
+Write e(t) = e^{2πit}, and let ζ = e(p/N) be a primitive N-th root of unity.
+
+**The expansions.** In every direction |arg w| < π/2,
+
+- N odd: 𝒪(ζ·e^{−w}) ~ e^{π²/(20N²w)}·(c₀ + c₁w + c₂w² + …);
+- N even: 𝒪(ζ·e^{−w}) ~ e^{2i·Cl₂/(N²w)}·(c₀⁺ + c₁⁺w + …) + e^{−2i·Cl₂/(N²w)}·(c₀⁻ + c₁⁻w + …),
+
+with coefficients c_j = c_j(ζ) that our program computes to any order. Examples:
+
+- ζ = e(1/3): c₀² = 3/2 − √5/10 + i·(√3/2 + √15/10), c₁/c₀ = −11√5/40 − i·√3/20, c₂/c₀ = 4089/3200 + 17i√15/160.
+- ζ = i: c₀⁺ = i·(3(2 + √3))^{−1/4}, c₀⁻ = (3(2 − √3))^{−1/4}, c₁^±/c₀^± = −(1/3 ± 77√3/216)·i. These are twice the constants γ^∓ of [FMRS, Theorem 1.2 (3)] for v₁, with the same first two coefficients (z = −w).
+- ζ = e(1/6): c₀⁻ = e^{πi/4}·3^{−1/12}, and c₀⁺ = 0: that exponential starts one order later, with c₁⁺ = e^{πi/4}·3^{1/12}.
+
+**The terms.** Put
+
+  Z_N(n) = Σ_{ζ of order N} ζ^{−n}·Σ_E Σ_{j≥0} c_j(ζ)·(E/n)^{(j+1)/2}·I_{j+1}(2√(E·n)),
+
+the inner sum over the one or two exponents E of ζ. Then Z₁ = M and Z₂ = (−1)ⁿ·W, and Z_N has size e^{ρ_N√n} with
+
+  ρ_N = π/(√5·N) for N odd, ρ_N = 2√Cl₂/N for N even.
+
+In decreasing order: N = 1 (1.405), 2 (1.007), 4 (0.504), 3 (0.468), 6 (0.336), 5 (0.281), 8 (0.252), 10 (0.2015), 7 (0.2007), 12 (0.168), 9 (0.156), …
+
+**Dual terms.** These are not all. Near q = −1 the expansion is multiplied by a power series in p = e^{−π²/w}, which we find numerically to be 𝒪(−p) = 1 − p − 2p³ − 2p⁵ + p⁶ − … as far as we can determine it (the coefficients of p, p², p³). The term b_T·p^T, b_T = (−1)^T·OE(T), contributes
+
+  D_T(n) = b_T·[Z₂(n) with each exponent ±i·Cl₂/2 replaced by ±i·Cl₂/2 − π²T],
+
+of size e^{ρ√n} with ρ = 2·Re√(−π²T + i·Cl₂/2) ≈ Cl₂/(2π√T): 0.1615 for T = 1 and 0.0933 for T = 3. These terms are exponentially small beyond all orders near q = −1 on the radius, and still contribute to the coefficients, because their exponents are not real.
+
+**Conjecture 3 (the sum over roots of unity).** For every ρ > Cl₂/(4π) = 0.0808 that is not one of the rates,
+
+  OE(n) = Σ_{N: ρ_N > ρ} Z_N(n) + Σ_{T ∈ {1, 3}: rate > ρ} D_T(n) + O(e^{ρ√n}).
+
+Below 0.0808 further dual terms enter, first at q = ±i (rate Cl₂/(4π), first coefficient ∓i by a fit), and we have not determined them all. What is proved here is one exact identity (repository, addendum v48, Proposition K): 𝒪(−q) is a combination of two state integrals with coefficients A₃(p) and 𝒪(−p), two q-series in the dual nome. It explains where the dual series comes from, not yet why the factor is 𝒪(−p) for both exponentials.
+
+## 3. Where it comes from
+
+For Conjectures 1 and 2: two singular points of 𝒪 on the unit circle, q = 1 and q = −1. For Conjecture 3 the same procedure is applied at every root of unity (the sum over m is split into residue classes first; which saddles are present was decided numerically).
+
+- **q = 1.** 𝒪(e^{−ε}) = √(2/√5)·e^{π²/(20ε)}·Σ α_j εʲ. The saddle of the Nahm sum is X = (3 − √5)/2, the root of X^{1/2} + X = 1.
+- **q = −1.** For real ε, 𝒪(−e^{−ε}) = Re[(1 + i)·G(ε)] with G(ε) = Σ_m iᵐ·e^{−εm(m+1)/2}/(e^{−2ε};e^{−2ε})_m = √(2/√3)·e^{i·Cl₂/(2ε)}·Σ β_j εʲ. The twist by i moves the saddle to X = e^{−πi/3}, a root of (1 − X)² = −X, and the exponent becomes purely imaginary. On the radius, 𝒪 is bounded at q = −1 and oscillates: 𝒪(−e^{−ε}) ≈ (2/3^{1/4})·cos(Cl₂/(2ε) + π/4). Off the radius each of the two conjugate exponentials is large on one side.
+- **The coefficients of the two expansions** come from the standard formal procedure: Euler–Maclaurin for the q-Pochhammer symbol, the sum over m replaced by an integral (one Fourier mode of the Poisson sum), Laplace expansion at the saddle. Everything is a polynomial in y = X/(1 − X). As a test, the same program returns exactly the coefficients of e^{−h/60} and e^{11h/60} for the two Rogers–Ramanujan functions.
+- **From generating function to coefficients**: (1/2πi)·∫ εʲ·e^{B/ε + nε} dε = (B/n)^{(j+1)/2}·I_{j+1}(2√(Bn)), applied term by term at each of the two points.
+
+**What is proved.** One statement only: near q = 1 and q = −1 the functions 𝒪 and G equal an elementary factor times a state integral of Faddeev's quantum dilogarithm, up to explicit corrections that are exponentially small in 1/ε (repository, addendum v43, Proposition J; it rests on a factorisation theorem for these integrals proved in addendum v12). This is the known pattern for state integrals and Nahm sums (Garoufalidis–Kashaev; Garoufalidis–Zagier [GZ]). The asymptotic expansions of those integrals in sectors, and bounds on the rest of the circle, are not done.
+
+## 4. Evidence
+
+OE(n) was computed exactly (integers) up to n = 6100. With 15 terms of each series, for Conjecture 1:
+
+| n | OE/M₀ − 1 | OE/M₁ − 1 | OE/M₁₄ − 1 | (OE − M₁₄)/((−1)ⁿ·W) |
+|---|---|---|---|---|
+| 100 | 5.0·10⁻³ | 8.6·10⁻³ | 8.5·10⁻³ | 1.029 |
+| 400 | −2.3·10⁻³ | −4.3·10⁻⁴ | −4.6·10⁻⁴ | 1.0000048 |
+| 1600 | −9.5·10⁻⁴ | 6.0·10⁻⁶ | −1.6·10⁻⁷ | 1.0000000015 |
+| 3200 | −6.8·10⁻⁴ | 3.2·10⁻⁶ | −1.4·10⁻¹¹ | 1 + 5·10⁻¹² |
+| 6000 | −5.0·10⁻⁴ | 1.7·10⁻⁶ | −5.4·10⁻¹⁴ | 1 + 5·10⁻¹⁷ |
+
+(M_K is the main series truncated after the term j = K; M₀ is the first Bessel term.) Once M is taken with enough terms, the error stops improving exactly at the level of W, and what is left is (−1)ⁿ·W(n). For small n the effect is visible to the eye: OE(n)/M(n) − 1 is +0.0085 at n = 100 and −0.0095 at n = 101.
+
+For Conjecture 2 nothing has to be subtracted:
+
+| n | c(n) | c(n)/C(n) − 1 | (c(n) − C(n))/((−1)ⁿV₁(n)) | p(n)/(−C(n)/2) − 1 |
+|---|---|---|---|---|
+| 400 | −10487763 | 1.6·10⁻⁵ | 0.925 | −1.3·10⁻⁶ |
+| 800 | −34329452283 | 1.4·10⁻⁶ | 0.9949 | −7.2·10⁻⁹ |
+| 1600 | −5.858·10¹⁵ | 1.3·10⁻⁹ | 0.99898 | −1.4·10⁻¹² |
+| 3000 | 1.067·10²² | −1.9·10⁻¹² | 0.999955 | 8.4·10⁻¹⁷ |
+| 6000 | −7.334·10³¹ | 8.9·10⁻¹⁸ | | |
+
+So after the tetrahedron term, what is left of c(n) is the sequence V₁(n) of [FMRS], and the coefficients of P are given by −C(n)/2 alone to 16 digits at n = 3000.
+
+The generating functions: the truncated expansions agree with the directly summed series to 7·10⁻³¹ (q = 1) and 3·10⁻²² (q = −1) at ε = 1/128.
+
+For Conjecture 3, OE(n) was computed exactly up to n = 40 001 (OE(40 000) has 118 digits). The terms are subtracted in the order of their rates; the table gives log₁₀ of what is left before each term, and of the term, at n = 40 000:
+
+| term | rate | left before | term | left/term − 1 |
+|---|---|---|---|---|
+| Z₁ = M | 1.4050 | 117.931 | 117.931 | −1.7·10⁻³⁶ |
+| Z₂ = (−1)ⁿW | 1.0074 | 82.151 | 82.151 | −2.6·10⁻⁴³ |
+| Z₄ | 0.5037 | 39.572 | 39.572 | −2.2·10⁻⁴ |
+| Z₃ | 0.4683 | 35.918 | 35.918 | 4.3·10⁻¹² |
+| Z₆ | 0.3358 | 24.552 | 24.552 | −1.2·10⁻⁴ |
+| Z₅ | 0.2810 | 20.636 | 20.635 | 2.1·10⁻³ |
+| Z₈ | 0.2519 | 17.959 | 17.959 | −1.0·10⁻⁴ |
+| Z₁₀ | 0.2015 | 13.969 | 13.843 | 0.34 |
+| Z₇ | 0.2007 | 13.372 | 13.373 | −3.2·10⁻³ |
+| Z₁₂ | 0.1679 | 10.880 | 10.844 | 0.086 |
+| D₁ | 0.1615 | 9.778 | 10.049 | −0.46 |
+| Z₉ | 0.1561 | 9.715 | 9.726 | −0.023 |
+| … (22 more terms, down to rate 0.067) | | | | |
+| left after all 34 terms | | 2.728 | | |
+
+The last column is the relative size of everything that follows; it is small whenever the next rate is well separated (Z₁₀ and Z₇, and D₁ and Z₉, are close pairs). The dual term D₁ was found from this table: without it the remainder stays at 10^{10.05}, and X = OE − Σ_{N≤30} Z_N satisfies X/D₁ = 1.0000038 at n = 40 000 and 1.0000036 at n = 40 001. The coefficient of p² is 0 to 0.02 and that of p³ is −2 to 0.03 (n = 40 000).
+
+With all 34 terms of rate ≥ 0.067 (30 layers Z_N, D₁, D₃, D₅ and the first dual term at q = ±i), what is left of OE(n) is
+
+| n | 200 | 201 | 500 | 501 | 1000 | 1001 | 2000 | 2001 | 6000 | 12 000 | 20 000 | 40 000 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| OE(n) − sum | 0.003 | −0.07 | 0.09 | −0.02 | 0.21 | −0.37 | 0.05 | −0.06 | 0.18 | −3.2 | −1.4 | 5.3·10² |
+
+So for these n ≤ 2001 rounding the sum gives OE(n) exactly (OE(2000) has 25 digits), and at n = 40 000 the relative error is 6·10⁻¹¹⁶.
+
+The expansions themselves: truncated at w¹², they agree with the directly summed 𝒪(ζ·e^{−w}) on five rays |arg w| ≤ 1.2 with errors of the size of the first omitted term, for all roots of order N ≤ 12 (for example 10⁻³⁴, 10⁻²⁶, 10⁻²¹, 10⁻¹⁸ at |w| = 1/400 for N = 1, 2, 3, 4).
+
+## 5. Relation to the literature
+
+- **Andrews [A]** introduced OE(n) and proved four identities of Ramanujan for 𝒪. Two of them combine to θ₄(q)·𝒪(q) = v₁(−q) − 2P(q), with v₁(q) = Σ q^{m(m+1)/2}/(−q²;q²)_m and P(q) = Σ_{n≥1} (−1)^{n−1} q^{2n²}/(−q;q²)_{2n}. The paper contains no asymptotics. (In the copy we read, the statement of (1.9) has a sign misprint on the left side; see addendum v46.)
+- **Folsom, Males, Rolen and Storzer [FMRS]** (read in full). They prove that v₁ is bounded at roots of unity of order not divisible by 4 and has two exponentials e^{±16V/(m²z)}, V = i·Cl₂/8, at roots of order m divisible by 4, in cones; from this, by Wright's circle method, the main term of V₁(n) with an error term (their Theorem 1.3), and Andrews' conjecture on the signs. Their method is a contour integral of Watson's type for each residue class, the saddle-point method in the style of Garoufalidis–Zagier, and the circle method. They remark that v₁ is closely related to Jang's 𝒪 and that the method should apply to similar series; they do not treat 𝒪.
+  - *Relation to our statements.* Ramanujan's identity θ₄·𝒪 = v₁(−q) − 2P splits θ₄·𝒪 by the order of the roots of unity: v₁ carries the orders divisible by 4 (their theorem), P the point q = −1 (our expansion; v₁ is bounded there by their Theorem 1.2 (1)). Conjecture 2 says exactly this at the level of coefficients, and the table shows both layers. Our exponent at q = −1 is their 16V/(m²z) with m = 2.
+  - *Our statements do not follow from theirs*: the identity contains P, about which their paper says nothing.
+  - *A check of our program against their paper.* The formal expansion we use (extended to two Pochhammer symbols) reproduces the constants of their Theorem 1.2 (3) to 39 digits: γ^∓ = 1/(2·(3(2 ± √3))^{1/4}), the coefficients (1/3 ± 77√3/216)·i and −89449/31104 ∓ 647√3/648, and the exponents ∓V/z.
+- **Jang [J]**: the leading term of M, and the equal leading behaviour of the four parts of 𝒪 by m mod 4. In our language these four parts are combinations of the four twisted sums Σ sᵐ·q^{m(m+1)/2}/(q²;q²)_m with s⁴ = 1, and the three with s ≠ 1 are of smaller order as q → 1.
+- **Zagier [Z], Garoufalidis–Zagier [GZ]**: asymptotics of Nahm sums at roots of unity. We expect that our two expansions are instances of their theory. A proof of the conjectures should be within reach of the method of [FMRS]: for 𝒪 the terms of negative index vanish, so their power-series terms φ are absent and only the saddle contributions remain, which is what we observe (to 22 digits) at q = −1.
+
+## 6. Questions
+
+1. Is the tetrahedron term in OE(n), or in the coefficients of P, known? It does not follow from [FMRS] as far as we can see. Can the method of [FMRS] be run for 𝒪 at q = ±1 to prove Conjectures 1 and 2?
+2. Is there a combinatorial reason for an oscillation in √n between the counts for even and odd n?
+3. With the terms of all roots of unity and the dual terms at q = −1, the sum reproduces OE(n) to within 1 for n ≤ 2001 (§4). Is there an exact formula of Rademacher type? The dual terms show that it cannot consist of the primary terms alone. Why is the dual series at q = −1 the function 𝒪(−p) itself, and what is it at the other roots of even order?
+4. For N odd the numbers (√5/2)·|c₀(ζ)|² over the roots of order N have integer sum and product for N ≤ 15 (2; 5, 5; 11, 13; 15, 19; …). Is there a closed formula for c₀(ζ), as for the cyclic quantum dilogarithm in [GZ]?
+
+## 7. How to check
+
+`psi_star/v45/formal.py` (exact coefficients, no external modules) and `psi_star/v45/t1_test.py` (the tables above; needs mpmath) run in a few seconds. `psi_star/v43/j1_jang.py` checks the state-integral formula by numerical integration. `psi_star/v46/a1_andrews.py` checks Ramanujan's four identities to q³⁰⁰⁰. `psi_star/v47/c1_theta.py` is the table for Conjecture 2, and `psi_star/v47/f1_fmrs.py` the comparison with the constants of [FMRS]. For §2a: `psi_star/v48/roots.py` computes the expansion at any root of unity (needs python-flint), `s2_rule.py` tests it against direct sums, `c1_closed.py` gives the closed forms, and `n1_counts.py` is the table of §4 (about 20 minutes).
+
+## References
+
+- [A] G. E. Andrews, Ramanujan's "Lost" Notebook IV: Stacks and alternating parity in partitions, Adv. Math. 53 (1984), 55–74.
+- [FMRS] A. Folsom, J. Males, L. Rolen, M. Storzer, Oscillating asymptotics and conjectures of Andrews, arXiv:2305.16654v5 (2026).
+- [GZ] S. Garoufalidis, D. Zagier, Asymptotics of Nahm sums at roots of unity, Ramanujan J. 55 (2021).
+- [J] M.-J. Jang, Asymptotic behavior of odd-even partitions, Electron. J. Combin. 24 (2017), P3.62; arXiv:1703.01837.
+- [Z] D. Zagier, The dilogarithm function, in: Frontiers in Number Theory, Physics, and Geometry II, Springer, 2007, 3–65.

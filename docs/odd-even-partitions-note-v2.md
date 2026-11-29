@@ -1,5 +1,7 @@
 # The number of odd-even partitions: a parity term governed by the volume of the ideal tetrahedron
 
+*Superseded by version 3, `docs/odd-even-partitions-note-v3.md` (the sum over all roots of unity). Kept because the stress-test briefs refer to it.*
+
 *A note for readers who know the subject. Version 2, 29 November 2026 (version 1 of the same day did not yet use the paper [FMRS] in full).*
 *Mario Klingemann, with Claude (Anthropic). The mathematics and the text were produced by an AI system in a session directed by M. K.; a second AI instance recomputed part of the numbers with its own code (the exact OE(n), the first two terms of M, and the parity term). No human expert has checked any of it. Repository with all scripts and logs: https://github.com/Quasimondo/mock-theta-census (addenda v43 to v47 in `docs/`).*
 
