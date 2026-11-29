@@ -160,6 +160,8 @@ a one-function family. (V was first found from the structure used in the proof, 
 4. **Other fixed points.** The same analysis applies at any point of the family that some element of the group fixes. The mock points and the origin are the first two cases.
 5. Unchanged: the items of v38 §7.
 
+**Later remark (v40).** Item 2 is answered in part in `docs/addendum-v40.md`: f = ½[g(τ) + g(−1/τ)] with g = ½·r^{1/12}·σ(r) for one explicit integer q-series σ, and w = ½(N + M·N′) + g·D₊. The series σ itself is not identified.
+
 ---
 
 ## 7. Scripts (`psi_star/v39/`)
