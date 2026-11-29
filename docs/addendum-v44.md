@@ -85,6 +85,10 @@ Radial growth, ε·log|𝒪(ζ·e^{−ε})| at ε = 1/128: 0.4930 at ζ = 1 (π�
 
 ---
 
+**Later remark (v45, 29 Nov).** Items 2 and (in part) 1 of §3 are done in `docs/addendum-v45.md`: c₁ = √5/40 and κ = 17√3/216 = 0.1363188 (not 0.13635, which was a slightly wrong extrapolation in v43), with all further terms of both series in exact form. With them OE(n) − M(n) = (−1)ⁿ·W(n) holds to 16 digits at n = 6000 by plain subtraction. The tables above were computed with κ = 0.13635; the difference is below the last digit shown.
+
+---
+
 ## 4. Scripts (`psi_star/v44/`)
 
 - `o1_coeffs.py`: exact OE(n) to n = 6100; the main term; the differences of order 24 against the prediction (a few seconds).

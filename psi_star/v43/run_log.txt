@@ -11,7 +11,7 @@
       k =  0: G(i^k) = (48.684729021 + 0.0j);  |formula/G - 1| = 4.4e-21;  first correction term 1.38e-55
       k =  1: G(i^k) = (-0.665379674578 - 0.841230794614j);  |formula/G - 1| = 4.48e-19;  first correction term 5.12e-35
       k = -1: G(i^k) = (-0.665379674578 + 0.841230794614j);  |formula/G - 1| = 1.1e-16;  first correction term 2.62e-69
-(b) q = e^(-eps) -> 1, 60 digits;  Cl2(pi/3) = 1.01494160640965,  sqrt(2/sqrt 3) = 1.07456993182,  sqrt(5)/40 = 0.055901699
+(b) q = e^(-eps) -> 1, 140 digits;  Cl2(pi/3) = 1.01494160640965,  sqrt(2/sqrt 3) = 1.07456993182,  sqrt(5)/40 = 0.055901699
    eps = 1/  2:  O/Jang = 0.9765481378, (1 - O/Jang)/eps = 0.0469037;  |G(i)| - sqrt(2/sqrt 3) = -0.0192;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1091275;  O(-q) = -0.2598198, cosine formula -0.34577533
    eps = 1/  4:  O/Jang = 0.9872442368, (1 - O/Jang)/eps = 0.0510231;  |G(i)| - sqrt(2/sqrt 3) = -0.0068;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1250576;  O(-q) = -1.4145369, cosine formula -1.4394802
    eps = 1/  8:  O/Jang = 0.9933318672, (1 - O/Jang)/eps = 0.0533451;  |G(i)| - sqrt(2/sqrt 3) = -0.002;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1326533;  O(-q) = 0.17585112, cosine formula 0.20118295
@@ -19,4 +19,4 @@
    eps = 1/ 32:  O/Jang = 0.9982738394, (1 - O/Jang)/eps = 0.0552371;  |G(i)| - sqrt(2/sqrt 3) = -0.000135;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1360563;  O(-q) = -0.38849551, cosine formula -0.38229438
    eps = 1/ 64:  O/Jang = 0.9991317636, (1 - O/Jang)/eps = 0.0555671;  |G(i)| - sqrt(2/sqrt 3) = -3.4e-5;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1362526;  O(-q) = -0.41217776, cosine formula -0.41530386
    eps = 1/128:  O/Jang = 0.9995645794, (1 - O/Jang)/eps = 0.0557338;  |G(i)| - sqrt(2/sqrt 3) = -8.5e-6;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1363022;  O(-q) = -1.478648, cosine formula -1.4790323
-   eps = 1/256:  O/Jang = 0.9997819624, (1 - O/Jang)/eps = 0.0558176;  |G(i)| - sqrt(2/sqrt 3) = -2.13e-6;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1363242;  O(-q) = 0.47990617, cosine formula 0.48067488
+   eps = 1/256:  O/Jang = 0.9997819624, (1 - O/Jang)/eps = 0.0558176;  |G(i)| - sqrt(2/sqrt 3) = -2.13e-6;  [arg G(i) - Cl2/(2 eps)]/eps = -0.1363147;  O(-q) = 0.47990622, cosine formula 0.48067488

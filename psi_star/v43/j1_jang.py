@@ -3,7 +3,7 @@
    a: Proposition J (Theorem C of v12 at u_k = b/2 + k/(2b), x = i eps/pi, nome of the integral q^2 = e^(2 pi i x), p = e^(-pi i/x)):
         e^(pi i u_k^2/2) I(u_k)/c = G(i^k) - i p^(1 - k/2) ... :  the state integral by quadrature against the series, k = 0, 1, -1,
         with the size of the first correction term  p^(3/2 - k/2) |G(-i^k)/G(i^k)|/(1 - p^2)
-   b: q = e^(-eps) -> 1 (series only, 60 digits):
+   b: q = e^(-eps) -> 1 (series only, 140 digits):
         O(e^(-eps)) against Jang's Corollary 3.3, sqrt(2/sqrt 5) e^(pi^2/(20 eps));  the first correction
         G(i; e^(-eps)):  modulus against sqrt(2/sqrt 3),  phase against Cl2(pi/3)/(2 eps);  O(-e^(-eps)) against (2/3^(1/4)) cos(Cl2(pi/3)/(2 eps) + pi/4)
 Usage: python3 j1_jang.py [a b]"""
@@ -33,9 +33,9 @@ if "a" in parts:
         sys.stdout.flush()
 
 if "b" in parts:
-    mp.dps = 60
+    mp.dps = 140                                  # the terms of the series reach e^(pi^2/(20 eps)) = 10^55 at eps = 1/256 (60 digits were too few there; corrected in v45)
     Cl = clsin(2, pi/3); amp = sqrt(2/sqrt(3))
-    print(f"(b) q = e^(-eps) -> 1, 60 digits;  Cl2(pi/3) = {nstr(Cl, 15)},  sqrt(2/sqrt 3) = {nstr(amp, 12)},  sqrt(5)/40 = {nstr(sqrt(5)/40, 8)}")
+    print(f"(b) q = e^(-eps) -> 1, 140 digits;  Cl2(pi/3) = {nstr(Cl, 15)},  sqrt(2/sqrt 3) = {nstr(amp, 12)},  sqrt(5)/40 = {nstr(sqrt(5)/40, 8)}")
     for k in range(1, 9):
         eps = mpf(1)/2**k; q = exp(-eps); g1 = G(1, q); gi = G(I, q)
         r = g1/(sqrt(2/sqrt(5))*exp(pi**2/(20*eps)))
