@@ -2,6 +2,12 @@
 
 Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the follow-up proposed in v43: use the behaviour of 𝒪(q) = Σ q^{m(m+1)/2}/(q²;q²)_m at q = −1 to say more about its coefficients OE(n) than the leading term of Jang's theorem (arXiv:1703.01837). Result: a prediction with two parts, both confirmed against the exact numbers up to n = 6000. Nothing here is proved. Scripts and output are in `psi_star/v44/`.
 
+**Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v44/check_v44.py`, own code; a spot check). I computed OE(n) exactly by my own recursion; OE(0..19) and the 44-digit length of OE(6000) agree with the log. Using the constants of v43 as stated (κ = 0.13635 as measured there), at n = 400, 1600, 6000:
+- OE/M − 1 = −4.3·10⁻⁴, 6.0·10⁻⁶ and 1.7·10⁻⁶;
+- T/P − 1 = −5.2·10⁻⁵, 4.3·10⁻⁵ and 1.1·10⁻⁵ for the differences of order 24.
+
+These are the values of §2. The derivation of §1 and the radial growth at other roots of unity were read, not recomputed.
+
 Labels: **verified** (numerics against exact integers), **derivation** (a formal computation: a contour integral of an asymptotic expansion, without error bounds), **literature**.
 
 Notation. OE(n) = coefficient of qⁿ in 𝒪(q). Cl₂ = Cl₂(π/3) = 1.0149416…; I_ν the modified Bessel function. Constants from v43:

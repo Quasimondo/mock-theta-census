@@ -239,6 +239,7 @@ cd ../v42 && python3 g1_general.py && python3 m1_mock.py 240 && python3 r1_raman
 cd ../v43 && python3 j1_jang.py                 # the odd-even partition function of Andrews and Jang near q = 1 and q = −1 (30 seconds)
 python3 check_v40_43.py                          # independent spot check of v40–v43: Theorem 32, the Casoratian, μ₊, Jang's asymptotics (5 seconds)
 cd ../v44 && python3 o1_coeffs.py && python3 r1_roots.py   # OE(n): main term and oscillating parity term against exact values
+cd ../v44 && python3 check_v44.py                # independent spot check: exact OE(n), main term and parity term (1 second)
 cd ../v39 && python3 check_v39.py                # independent spot check: the law, E² = 1 on both sides, D₊ and V (1 minute)
 cd ../v38 && python3 check_v38.py                # independent spot check: Observation F1 below the axis, Observation W (30 seconds)
 cd ../v37 && python3 check_v37.py                # independent spot check: Lemma W2 exactly, Theorem 29 (i), Theorem 30 (i) (7 minutes)
