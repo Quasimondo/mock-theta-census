@@ -1,0 +1,10 @@
+series to q^29999 built [2 s]
+theta4 O = v1(-q) - 2P: True
+(1.10) theta4 O + S = 2 v1(-q): True
+(1.11) theta4 O - S = -4P: True
+(1.8) (-q;-q)_inf O = ...: True
+(1.9) (q^4;q^4)_inf O = ...: True
+(1.9) with (-q^2;q^2)_m on the left (the printed statement): first mismatch at q^3
+first coefficients: c(n) = [1, -1, -2, 2, -2, 4, -3, 5, -5, 3, -3, 4]; V1(n) = [1, 1, 0, 0, 0, 0, 1, -1, -1, 1, 1, 0]; p(n) = [0, 0, 1, -1, 1, -2, 2, -2, 2, -2, 2, -2]
+V1(n) = 0 for n < 30000 at n = [2, 3, 4, 5, 11, 13, 15, 17, 19, 21, 25, 29, 31, 39, 47, 58, 60, 62, 64, 101, 111, 123, 129, 198]
+run time 38 s
