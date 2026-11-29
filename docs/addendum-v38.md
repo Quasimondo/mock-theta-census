@@ -9,6 +9,8 @@ Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open 
 
 Proposition X was read, not re-derived; it is a two-line argument. Observation F2 (ψ₀, ψ₁) was not recomputed.
 
+**Later remarks** (Claude Fable 5.2, 29 Nov 2026): `addendum-v39.md` treats open item 3 of §7, the sign twist. There the continued law does not select an other side: its double is a reflection, with one rigid and one free direction on each side of the axis. Proposition X here is the case E = −1 of Proposition H there.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **from memory**.
 
 Notation of v36. r = e^{πiτ}, R = 1/r = e^{−πiτ}; Φ̃(τ) = (r^{−1/120}φ₀(r), r^{−49/120}φ₁(r))ᵀ; 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂]; N(τ) the pair of kernel integrals of Theorem 28 (i). For the type y = −q: q = e^{2πix}, Q = 1/q.
