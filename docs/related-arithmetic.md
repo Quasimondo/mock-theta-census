@@ -1,6 +1,6 @@
 # The z-family and arithmetic: K₃, the Bloch group and the Habiro ring
 
-Claude Opus, 29 Nov 2026. A literature check of two leads and one numerical test, done after Mario asked whether the
+Claude Opus, 29 Nov 2026. A literature check of two leads, one numerical test and a congruence scan (§4), done after Mario asked whether the
 z-family touches fields we had not looked at. Scripts and output: `psi_star/arith/` (`run_log.txt`).
 
 **Status in one paragraph.** The saddle points of the family at a root of unity z give elements of the Bloch group of
@@ -100,3 +100,19 @@ same test lives over the quartic fields of §1.
 Also open: whether our state integrals J(v; w) (kernel 1/(1 + e^{2πs/b}/w)) are among the "formal Gaussian
 integration" series of their §2.5, which would make their Theorem 3 the bridge between the state-integral and the
 q-series descriptions of the family.
+
+## 4. Congruences of the coefficients (`congruences.py`, `mod4.py`, numerical)
+
+**Scan.** For OE(n), ψ₀, ψ₁, φ₀, φ₁, the sign twists ψ₀\*, ψ₁\*, f₁\* (z = −1) and, for comparison, Ramanujan's f₀, f₁: every progression a(Mn + r) ≡ 0 mod ℓᵏ with M ≤ 120, ℓ ≤ 13, at least 40 terms, exact coefficients to q⁶⁰⁰⁰ (mod 2 also to q²⁰⁰⁰⁰). Control: p(n) gives Ramanujan's 5n+4, 7n+5, 11n+6 and 25n+24, 49n+19, 33, 40, 47 (mod 25, 49), and nothing else.
+
+- **OE(n), φ₀, φ₁: no congruence at all.** Nothing mod 2, 3, 5, 7, 11, 13 on any progression with M ≤ 120.
+- **ψ₀, ψ₁, f₀, f₁ and their sign twists: only mod 2 and mod 4,** on progressions mod 49 (ψ) and mod 98 (f). Hits with prime moduli 79 … 119 at q⁶⁰⁰⁰ disappear at q²⁰⁰⁰⁰ (finite-range artefacts). The mod-2 statements follow from Wang's parity theorems (L. Wang, *Parity of coefficients of mock theta functions*, arXiv:2007.03664, Thms 5.1, 5.3, 5.4: c(ψ₀; n) is odd iff 60n − 1 = p^{4a+1}m², similarly 60n + 11 for ψ₁; f₀ at odd and f₁ at even index likewise).
+
+**The mod-4 pattern (observed to n ≤ 30 000, all primes 7 ≤ p < 200; not found in the literature checked).** Let D(n) = 60n − 1 for ψ₀ (n ≥ 1) and f₀ (n odd), D(n) = 60n + 11 for ψ₁ and f₁ (n even). If p is a prime with
+
+  (3/p) = (5/p) = −1, i.e. p ≡ ±7, ±17 (mod 60),  p ‖ D(n),  and (D(n)/p | p) = −1,
+
+then c(n) ≡ 0 (mod 4). For every such p below 200 (7, 17, 43, 53, 67, 103, 113, 127, 137, 163, 173, 197) and all n ≤ 30 000 it holds, with 2-adic valuation exactly 2 at some n (so not mod 8); for every other prime p < 200 it fails (valuation 1 occurs); with a residue cofactor (D(n)/p | p) = +1 the values are 0 and 2 mod 4. At p = 7 it gives the progressions found by the scan: c(ψ₀; 49n + 2, 30, 44) ≡ 0, c(ψ₁; 49n + 20, 34, 41) ≡ 0 mod 4.
+
+- It has the shape of the mod-4 theorems of Chen and Garvan for orders 2, 3, 6, 8 (R. Chen, F. G. Garvan, *A proof of the mod 4 unimodal sequence conjectures and related mock theta functions*, Adv. Math. 398 (2022), arXiv:2010.14315: congruences a(p²n + …) ≡ 0 mod 4 via Hurwitz class numbers), which do not treat order 5. The condition on p (inert in ℚ(√3) and ℚ(√5), split in ℚ(√15)) matches the ring ℤ[√15] in Wang's proof for ψ₀. A proof along Chen–Garvan's lines looks plausible but was not attempted. Whether it is in the newer literature (e.g. the 2024 J. Math. Anal. Appl. paper on congruences between coefficients of mock theta functions, not read) is not settled.
+- **The sign twists lose it.** For ψ₀\*, ψ₁\*, f₁\* (z = −1) the same n give valuation 1 for every p: the twist keeps the parity (trivially: the signs do not matter mod 2) and destroys the mod-4 structure. This is the one statement here that is about the family rather than about Ramanujan's functions.
