@@ -1,0 +1,479 @@
+====================================================================================================
+block Y' (out_y.txt)
+====================================================================================================
+(a) the sector: line search (4000 angles, plus angles 1e-4 .. 1e-15 from both ends) against the cone condition
+   504 kappa (144 within 1e-3 or 1e-6 of the boundary) at 6 moduli: mismatches 0
+   h(s_k) - h(-c_b) = Re(e^{i(d-beta)} u)/|b| at 200 random points: 7.9e-31
+   Lemma L (ii): 1800 (x, kappa, d, k): admissible for k but not k + 1: 0
+
+(b) Theorem Y', k = 0, outside the sector, along the outward normal of each boundary ray (20 digits)
+   x = (0.5 + 0.4j)   7e-21 7e-21 (RuntimeError) (RuntimeError) (RuntimeError) 3e-20 9e-21 2e-21 1e-20 (RuntimeError)   (distance 0.3 .. 0.003 on both rays; max 2.6e-20)
+   x = (-0.6 + 0.3j)  6e-21 1e-21 (RuntimeError) (RuntimeError) (RuntimeError) 8e-21 3e-21 6e-21 5e-21 (RuntimeError)   (distance 0.3 .. 0.003 on both rays; max 7.7e-21)
+   x = (0.08 + 0.06j) 2e-20 2e-20 2e-20 (RuntimeError) (RuntimeError) 2e-20 1e-20 1e-20 2e-20 (RuntimeError)   (distance 0.3 .. 0.003 on both rays; max 2.4e-20)
+   x = (3.0 + 4.0j)   2e-20 (RuntimeError) (RuntimeError) (RuntimeError) (RuntimeError) 4e-19 4e-19 3e-19 (RuntimeError) (RuntimeError)   (distance 0.3 .. 0.003 on both rays; max 4.5e-19)
+   12 random (a, kappa, x) outside the sector: max 8.1e-20
+
+(c) the tails k = 1, 2, 3, -1, -2 (20 digits)
+   x = (0.5 + 0.4j) kappa = (-1.2 + 0.3j)  in sector: True  k=0: - k=1: 3e-21 k=2: 2e-21 k=3: 3e-21 k=-1: - k=-2: -
+   x = (0.5 + 0.4j) kappa = (0.2 + 0.12j)  in sector: False k=0: 1e-21 k=1: 1e-21 k=2: 9e-22 k=3: 8e-22 k=-1: 1e-21 k=-2: 2e-21
+   x = (-0.5 + 0.5j) kappa = (0.6 - 0.4j)   in sector: False k=0: 2e-20 k=1: 4e-21 k=2: 5e-21 k=3: 5e-21 k=-1: 2e-20 k=-2: 2e-20
+   x = (0.3 + 0.6j) kappa = (-0.9 - 0.5j)  in sector: True  k=0: - k=1: 1e-21 k=2: 4e-22 k=3: 9e-22 k=-1: - k=-2: -
+
+(d) Proposition M: the poles y = q^{m+1}, kappa0 = (m + 1/2) x + n + 1/2 (20 digits)
+   (m, n) = (0, 0):  eps=1e-03: |res| 2.54e-01, quad/series - 1 = 4e-03, lower 2e-21;  eps=1e-05: |res| 2.54e-01, quad/series - 1 = 4e-05, lower 2e-21;  eps=1e-07: |res| 2.54e-01, quad/series - 1 = 4e-07, lower 1e-22;
+   (m, n) = (0, 1):  eps=1e-03: |res| 2.99e-01, quad/series - 1 = 3e-03, lower 2e-21;  eps=1e-05: |res| 2.98e-01, quad/series - 1 = 3e-05, lower 4e-22;  eps=1e-07: |res| 2.98e-01, quad/series - 1 = 3e-07, lower 0e+00;
+   (m, n) = (1, 0):  eps=1e-03: |res| 2.28e-01, quad/series - 1 = 4e-03, lower 0e+00;  eps=1e-05: |res| 2.27e-01, quad/series - 1 = 4e-05, lower 4e-22;  eps=1e-07: |res| 2.27e-01, quad/series - 1 = 4e-07, lower 0e+00;
+   (the residue tends to a constant: a simple pole, and its value is the one of the dual series)
+
+run time 246 s
+
+====================================================================================================
+block 26/27 (out_s.txt)
+====================================================================================================
+(a) the S-law and the T-law (20 digits)
+   random: line too long (N = 2281629)
+   just inside the sector a = (0.3 + 0.0j) kappa = (-0.962 + 0.404j) x = (0.5 + 0.4j): 2.1e-20  (|W| 5.4e+00, sector True)  [1 s]
+   just outside the sector: line too long (N = 32646625249)
+   |x| = 0.07             a = (0.3 + 0.0j) kappa = (0.1 + 0.05j)    x = (0.05 + 0.05j): 1.7e-21  (|W| 1.0e+00, sector False)  [3 s]
+   |x| = 8.6              a = (0.3 + 0.0j) kappa = (1.0 + 2.0j)     x = (5.0 + 7.0j): 1.1e-19  (|W| 5.8e+14, sector False)  [1 s]
+   Re x = -1.3            a = (0.2 + 0.1j) kappa = (-0.3 + 0.2j)    x = (-1.3 + 0.25j): 6.6e-21  (|W| 1.7e+01, sector False)  [27 s]
+   Re a = 2.3             a = (2.3 + 0.1j) kappa = (0.3 + 0.1j)     x = (0.4 + 0.5j): 2.7e-19  (|W| 5.5e+01, sector False)  [1 s]
+   max over all 16 points (10 random) 2.7e-19
+   T-law at 6 random points: 3.8e-21
+
+(b) group relations
+   S^2 (a0, kappa, x) = (-a0, -kappa, x) (a0 -> -a0 is z -> 1/z; kappa -> -kappa is y -> q/y)
+   (S T)^3 P == S^2 tau P with tau: kappa -> kappa + 1 + x: True
+   (S T)^3 P = (-a0, -kappa - x - 1, x)
+   y(-kappa) y(kappa) = q, y(kappa + 1 + x) = q y(kappa): exact by y = -q^{1/2} e^{2 pi i kappa}
+   S^2 on the frames (J(S^2 P) from two S-laws) and (z, y) -> (1/z, q/y): 1.5e-20
+   the lattice-shift lemma J(Q+) = Lambda_lat J(Q) A_lat, all rows, 5 random points: 8.1e-21
+
+(c) Theorem 27: conj W(Q') W(Q) A_lat(Q) = 1 (20 digits)
+   y = -q                 kappa = (0.2 + 0.25j)    kappa(Q') = (0.5 + 0.0j)    : 6.6e-20  (|W| 4.6e+00, |W(Q')| 6.2e+01)  [1 s]
+   y = -q, Re x < 0       kappa = (-0.35 + 0.2j)   kappa(Q') = (0.5 + 0.0j)    : 2.2e-19  (|W| 9.0e+00, |W(Q')| 2.6e+00)  [3 s]
+   generic                kappa = (0.35 + 0.2j)    kappa(Q') = (0.5 - 0.3333j) : 1.3e-19  (|W| 1.2e+01, |W(Q')| 1.8e+01)  [0 s]
+   Re x = -1.2            kappa = (-0.8 + 0.4j)    kappa(Q') = (0.3136 - 0.04734j): 2.0e-19  (|W| 8.2e+00, |W(Q')| 1.1e+00)  [7 s]
+   kappa in the sector    kappa = (-1.2 + 0.3j)    kappa(Q') = (2.171 + 1.537j): 2.5e-19  (|W| 5.9e+00, |W(Q')| 3.0e+03)  [1 s]
+   |x| = 0.11             kappa = (0.09 + 0.06j)   kappa(Q') = (0.0625 - 0.1875j): 5.0e-20  (|W| 1.0e+00, |W(Q')| 5.4e+11)  [2 s]
+   y = q^1 + O(1e-03)     kappa = (0.7009 + 0.2504j) kappa(Q') = (0.01082 - 0.6105j): 9.5e-18  (|W| 2.8e+03, |W(Q')| 4.2e+00)  [0 s]
+   y = q^1 + O(1e-06)     kappa = (0.7 + 0.25j)    kappa(Q') = (0.01219 - 0.6098j): 1.1e-14  (|W| 2.8e+06, |W(Q')| 4.2e+00)  [0 s]
+   y = q^2 + O(1e-03)     kappa = (1.101 + 0.7504j) kappa(Q') = (-0.9892 - 0.6105j): 2.6e-16  (|W| 3.9e+03, |W(Q')| 1.0e+00)  [0 s]
+   y = q^2 + O(1e-06)     kappa = (1.1 + 0.75j)    kappa(Q') = (-0.9878 - 0.6098j): 2.1e-13  (|W| 3.9e+06, |W(Q')| 1.0e+00)  [0 s]
+   y = q^1 + O(1e-06) at 35 digits: 7.8e-30
+   y = q^2 + O(1e-06) at 35 digits: 1.1e-27
+   exponent identity E(a, c0, x) - E(-A, -C, -X) - 2 c0 = 0
+   delta_y, 1/k against their closed forms: 7.3e-21, 6.8e-21; scalar identity delta conj delta'/(2 k conj k') = -1/r: 1.5e-20
+
+run time 90 s
+
+====================================================================================================
+block 28 (out_28.txt)
+====================================================================================================
+(a) N three ways (20 digits); relative differences
+   tau = (0.3 + 0.8j)   |N| = 2.94e-01: kernel 1.8e-21, Mordell 4.9e-21  [0 s]
+   tau = (-0.4 + 0.6j)  |N| = 3.15e-01: kernel 4.7e-21, Mordell 3.6e-21  [1 s]
+   tau = (0.0 + 1.0j)   |N| = 2.76e-01: kernel 4.6e-21, Mordell 3.1e-21  [0 s]
+   tau = (0.9 + 0.5j)   |N| = 2.81e-01: kernel 8.4e-22, Mordell 4.1e-21  [0 s]
+   tau = (0.2 + 0.35j)  |N| = 3.87e-01: kernel 2.2e-21, Mordell 4.1e-21  [0 s]
+   tau = (0.3 + 0.1j)   |N| = 4.35e-01: kernel 2.0e-21, Mordell 1.9e-21  [1 s]
+   tau = (-0.6 + 0.05j) |N| = 3.54e-01: kernel 2.0e-20, Mordell 1.9e-21  [201 s]
+   tau = (0.5 + 0.03j)  |N| = 3.79e-01: kernel 1.7e-21, Mordell 3.8e-21  [1 s]
+   tau = (3.0 + 4.0j)   |N| = 1.96e-01: kernel 1.3e-20, Mordell 4.4e-21  [0 s]
+   tau = (0.05 + 0.1j)  |N| = 5.72e-01: kernel 3.5e-21, Mordell 2.8e-21  [1 s]
+   tau = (-2.5 + 0.4j)  |N| = 2.31e-01: kernel 1.4e-20, Mordell 3.1e-21  [18 s]
+
+(b) the period relation N(tau) + (-i tau)^{-1/2} S N(-1/tau) = 0, from the kernel integrals
+   four tau: 8.3e-21
+
+(c) the matrix identity exactly in Q(zeta_240)
+   check sqrt5^2 = 5: True ; S^2 = 1: True ; D1 S D S D1 = e^{-pi i/4} S: True
+   numerically sqrt5 from the Gauss sum: (2.23606797749979+6.776263578034403e-21j)
+
+run time 236 s
+
+====================================================================================================
+block W2/29 (out_w2.txt)
+====================================================================================================
+(a) Lemma W2 exactly: 0 < C <= 300, D in [-2C, 2C] coprime, three (A, B) each
+   328779 matrices, 4498347 applications of S (longest word 300): failed steps 0, reproduction 0, n_j < 1 inside 0, a partial form not positive on x > -D/C 0
+   word of ((1, 0), (2, 1)): [1, 2, 1]
+   word of ((17, 5), (44, 13)): [1, 2, 3, 4, 2, 2, 1]
+   word of ((2, 1), (3, 2)): [1, 3, 1]
+   [24 s]
+
+(b) Theorem 29 (i) along long words, generic kappa (20 digits)
+   g = ((1, 0), (4, 1))   4 S, x = (-0.15 + 0.4j) min Im of the moduli 0.23: 1.7e-19  [2 s]
+   g = ((2, 1), (9, 5))   5 S, x = (-0.456 + 0.1j) min Im of the moduli 0.09: 7.1e-19  [5 s]
+   g = ((1, -1), (5, -4)) 5 S, x = (0.9 + 0.2j)   min Im of the moduli 0.20: 1.4e-19  [3 s]
+   g = ((9, 11), (13, 16)) 5 S, x = (-1.13 + 0.1j) min Im of the moduli 0.10: 7.9e-19  [8 s]
+   g = ((7, -5), (10, -7)) 4 S, x = (0.8 + 0.2j)   min Im of the moduli 0.16: 1.1e-19  [2 s]
+   g = ((2, 1), (3, 2)) at x = (-0.5 + 0.06j) (moduli (0.5 + 0.06j), (1.03 + 0.237j)), 30 digits: 3.8e-30  [3 s]
+
+(c) y = -q, g = (1 0; 2 1): Omega_g^ = Omega_gamma M; det Omega_g^ near x = -1/4 (20 digits)
+   two points: |Omega_g^ - Omega_gamma M| / |Omega_g^| and the end point (z' q', -1/q', x'): 1.5e-19
+   |det Omega| at x = -1/4 + eps + 0.002i: eps=0.040: 1.560e+00, eps=0.020: 4.390e-01, eps=0.010: 1.185e-01, eps=0.005: 3.376e-02  (ratios 3.55, 3.70, 3.51; 4 for a double zero)
+   winding number of det Omega on |x + 1/4| = 0.02 (24 points, both half-planes): 2.000
+
+run time 640 s
+
+====================================================================================================
+block C/30 (out_c30.txt)
+====================================================================================================
+(a) Lemma C (22 digits)
+   g = ((1, 0), (2, 1))    Im x +0.35: (C1) 1e-22 (C2) 7e-22 [min Im 0.35]  Im x -0.35: (C1) 2e-22 (C2) 7e-23 [min Im 0.35]
+   g = ((3, 2), (4, 3))    Im x +0.35: (C1) 1e-21 (C2) 3e-21 [min Im 0.10]  Im x -0.35: (C1) 8e-22 (C2) 2e-23 [min Im 0.10]
+   g = ((5, 2), (12, 5))   (no point with all moduli away from the axis)  (no point with all moduli away from the axis)
+   g = ((1, 0), (4, 1))    Im x +0.35: (C1) 9e-23 (C2) 3e-21 [min Im 0.10]  Im x -0.35: (C1) 2e-22 (C2) 8e-23 [min Im 0.10]
+   g = ((7, 2), (10, 3))   Im x +0.15: (C1) 5e-22 (C2) 2e-19 [min Im 0.02]  Im x -0.15: (C1) 3e-22 (C2) 1e-22 [min Im 0.02]
+
+(b) Theorem 30 (i): Omega_{g1 g2}(P) = Omega_{g2}(P) Omega_{g1}(g2 P) (22 digits)
+   ((1, -2), (2, -3)) x ((7, 5), (4, 3))   = ((-1, -1), (2, 1))   other word:  x = (-0.1 + 0.3j): 6e-23 (min Im 0.037, 1 s)  x = (-0.1 - 0.3j): 7e-23 (min Im 0.037, 1 s)
+   ((-5, -6), (6, 7)) x ((-1, -2), (2, 3)) = ((-7, -8), (8, 9))   concat:  x = (-0.825 + 0.6j): 3e-23 (min Im 0.021, 5 s)  x = (-0.825 - 0.6j): 1e-23 (min Im 0.021, 4 s)
+   ((1, 0), (4, 1))   x ((11, -13), (6, -7)) = ((11, -13), (50, -59)) concat:
+   ((3, -4), (4, -5)) x ((3, 4), (2, 3))   = ((1, 0), (2, 1))     other word:  x = (-0.1 + 0.3j): 7e-23 (min Im 0.037, 1 s)  x = (-0.1 - 0.3j): 3e-23 (min Im 0.037, 1 s)
+   ((7, 6), (8, 7))   x ((-1, -1), (2, 1)) = ((5, -1), (6, -1))   other word:  x = (0.567 + 0.3j): 8e-23 (min Im 0.033, 3 s)  x = (0.567 - 0.3j): 3e-22 (min Im 0.033, 3 s)
+   ((7, -1), (8, -1)) x ((1, 0), (2, 1))   = ((5, -1), (6, -1))   other word:  x = (0.567 + 0.3j): 5e-23 (min Im 0.033, 3 s)  x = (0.567 - 0.3j): 2e-22 (min Im 0.033, 3 s)
+   ((5, -6), (6, -7)) x ((11, -7), (8, -5)) = ((7, -5), (10, -7))  other word:  x = (0.85 + 0.2j): 1e-22 (min Im 0.032, 3 s)  x = (0.85 - 0.2j): 3e-23 (min Im 0.032, 3 s)
+   ((5, -4), (4, -3)) x ((5, -1), (6, -1)) = ((1, -1), (2, -1))   other word:  x = (0.8 + 0.6j): 2e-22 (min Im 0.022, 3 s)  x = (0.8 - 0.6j): 6e-23 (min Im 0.022, 3 s)
+   ((7, -8), (8, -9)) x ((3, -2), (2, -1)) = ((5, -6), (6, -7))   other word:  x = (1.57 + 0.3j): 3e-23 (min Im 0.033, 3 s)  x = (1.57 - 0.3j): 6e-23 (min Im 0.033, 3 s)
+   ((7, -1), (8, -1)) x ((1, -1), (2, -1)) = ((5, -6), (6, -7))   other word:  x = (1.57 + 0.3j): 9e-23 (min Im 0.033, 3 s)  x = (1.57 - 0.3j): 2e-22 (min Im 0.033, 3 s)
+   ((15, -17), (8, -9)) x ((5, 1), (4, 1))   = ((7, -2), (4, -1))   other word:  x = (0.65 + 0.3j): 6e-23 (min Im 0.021, 4 s)  x = (0.65 - 0.3j): 7e-23 (min Im 0.021, 5 s)
+   ((5, 4), (6, 5))   x ((-1, 0), (2, -1)) = ((3, -4), (4, -5))   other word:  x = (1.65 + 0.3j): 6e-23 (min Im 0.053, 2 s)  x = (1.65 - 0.3j): 1e-22 (min Im 0.053, 2 s)
+
+(c) Y below the axis and the hypotheses of Lemma U for it (22 digits)
+   x = (-0.2 - 0.3j): |Y - 1| = 5.3e-22; |Y(a+1) - Y(a)| = 4.2e-22; |Y(a+x) - A^-1 Y A| = 2.2e-21; Y has the block form: True
+   x = (0.3 - 0.8j): |Y - 1| = 4.5e-21; |Y(a+1) - Y(a)| = 6.0e-21; |Y(a+x) - A^-1 Y A| = 4.9e-20; Y has the block form: True
+
+run time 95 s
+
+====================================================================================================
+block X (out_x.txt)
+====================================================================================================
+(a) Proposition X: c(tau) c(-1/tau)
+   40000 points per half-plane, |tau| from 1e-6 to 1e5: |c c' - 1| above 3.7e-31, |c c' + 1| below 3.7e-31
+   above: candidate D = v + c S v(-1/tau): |D - c S D(-1/tau)| = 2.1e-31  (|2 v| = 1.14)
+   below: candidate D = v + c S v(-1/tau): |D - c S D(-1/tau)| = 3.1e+00  (|2 v| = 3.07)
+   below the axis D = c S D' gives D = c c' S^2 D = -D, so D = 0: the law has no homogeneous solution
+
+(b) the false theta pair below the axis (20 digits)
+   tau = (0.6 - 0.7j)   |G| = 5.10e-01: |G - false pair| / |G| = 2.9e-21;  A, B against Theta_1, Theta_7: 4e-22  [0 s]
+   tau = (-0.3 - 0.9j)  |G| = 4.72e-01: |G - false pair| / |G| = 1.7e-21;  A, B against Theta_1, Theta_7: 4e-22  [0 s]
+   tau = (1.1 - 0.5j)   |G| = 5.95e-01: |G - false pair| / |G| = 2.1e-21;  A, B against Theta_1, Theta_7: 5e-22  [1 s]
+   tau = (0.2 - 0.4j)   |G| = 3.96e-01: |G - false pair| / |G| = 1.3e-21;  A, B against Theta_1, Theta_7: 9e-22  [0 s]
+   tau = (2.3 - 0.8j)   |G| = 4.68e-01: |G - false pair| / |G| = 9.5e-22;  A, B against Theta_1, Theta_7: 9e-22  [2 s]
+   tau = (0.5 - 0.1j)   |G| = 4.77e-01: |G - false pair| / |G| = 3.9e-21;  A, B against Theta_1, Theta_7: 2e-21  [3 s]
+   tau = (-0.7 - 0.12j) |G| = 6.50e-01: |G - false pair| / |G| = 4.4e-21;  A, B against Theta_1, Theta_7: 4e-21  [7 s]
+   tau = (1.4 - 0.08j)  |G| = 5.26e-01: |G - false pair| / |G| = 6.5e-21;  A, B against Theta_1, Theta_7: 2e-21  [144 s]
+   tau = (0.08 - 0.06j) |G| = 5.04e-01: |G - false pair| / |G| = 4.5e-21;  A, B against Theta_1, Theta_7: 4e-21  [2 s]
+   tau = (-0.05 - 0.1j) |G| = 4.57e-01: |G - false pair| / |G| = 9.6e-21;  A, B against Theta_1, Theta_7: 8e-22  [1 s]
+   tau = (3.0 - 4.0j)   |G| = 4.50e-01: |G - false pair| / |G| = 3.5e-21;  A, B against Theta_1, Theta_7: 1e-23  [1 s]
+   tau = (-6.0 - 2.0j)  |G| = 4.74e-01: |G - false pair| / |G| = 2.7e-21;  A, B against Theta_1, Theta_7: 3e-22  [3 s]
+
+(c) psi0, psi1 from the formula at z = 1, z = q (20 digits)
+   above, x = (0.3 + 0.4j): |formula - series| = 1.2e-21, 3.6e-21
+   above, x = (-0.4 + 0.5j): |formula - series| = 7.1e-22, 1.5e-21
+   below, x = (0.3 - 0.5j): |psi0 - (-A(Q^2)/2)| = 1.4e-21, |psi1 - (-Q B(Q^2)/2)| = 4.2e-23  [0 s]
+   below, x = (-0.4 - 0.35j): |psi0 - (-A(Q^2)/2)| = 1.7e-21, |psi1 - (-Q B(Q^2)/2)| = 5.9e-22  [1 s]
+   below, x = (1.2 - 0.6j): |psi0 - (-A(Q^2)/2)| = 8.6e-22, |psi1 - (-Q B(Q^2)/2)| = 0.0e+00  [0 s]
+   below, x = (0.7 - 0.25j): |psi0 - (-A(Q^2)/2)| = 1.2e-21, |psi1 - (-Q B(Q^2)/2)| = 7.0e-22  [0 s]
+   below, x = (0.2 - 0.1j): |psi0 - (-A(Q^2)/2)| = 6.0e-22, |psi1 - (-Q B(Q^2)/2)| = 6.8e-22  [1 s]
+   below, x = (-1.1 - 0.15j): |psi0 - (-A(Q^2)/2)| = 3.0e-21, |psi1 - (-Q B(Q^2)/2)| = 6.4e-22  [21 s]
+   below, x = (2.5 - 2.0j): |psi0 - (-A(Q^2)/2)| = 2.6e-21, |psi1 - (-Q B(Q^2)/2)| = 2.0e-23  [0 s]
+
+(d) the level-60 sine matrix (40 digits)
+   residual of the invariant subspace 6.5e-40; |coefficients + S| = 3.4e-41
+   sign patterns u on {1, 11, 19, 29, 31, 41, 49, 59} (128 up to sign) with M u in span(u, a sign pattern on the classes of 49): 1: [(1, -1, -1, -1, -1, -1, -1, 1)]
+
+run time 195 s
+
+====================================================================================================
+block H (out_h.txt)
+====================================================================================================
+(a) the law above; trace E and det E + 1 on both sides (20 digits)
+   law at tau = (0.3 + 0.8j): 2.9e-20
+   law at tau = (-0.4 + 0.6j): 2.4e-20
+   law at tau = (0.9 + 0.5j): 6.1e-21
+   tau = (0.3 + 0.8j)  : |tr E| = 8.3e-22, |det E + 1| = 1.2e-20 (|E| 1.2e+01)  [0 s]
+   tau = (-0.4 + 0.6j) : |tr E| = 1.9e-21, |det E + 1| = 4.0e-21 (|E| 6.6e+00)  [1 s]
+   tau = (0.7 + 0.15j) : |tr E| = 5.9e-21, |det E + 1| = 5.8e-21 (|E| 1.7e+00)  [14 s]
+   tau = (-0.8 + 0.12j): |tr E| = 1.1e-20, |det E + 1| = 2.4e-20 (|E| 1.5e+00)  [47 s]
+   tau = (0.05 + 0.06j): |tr E| = 1.0e-19, |det E + 1| = 7.6e-20 (|E| 8.7e+00)  [6 s]
+   tau = (2.0 + 3.0j)  : |tr E| = 4.2e-21, |det E + 1| = 1.8e-21 (|E| 1.2e+04)  [2 s]
+   tau = (0.6 - 0.7j)  : |tr E| = 2.6e-21, |det E + 1| = 3.4e-21 (|E| 9.1e+00)  [1 s]
+   tau = (-0.3 - 0.9j) : |tr E| = 2.9e-21, |det E + 1| = 4.0e-21 (|E| 1.7e+01)  [1 s]
+   tau = (0.4 - 0.1j)  : |tr E| = 9.3e-21, |det E + 1| = 1.1e-20 (|E| 2.4e+00)  [7 s]
+   tau = (-0.9 - 0.15j): |tr E| = 1.2e-21, |det E + 1| = 4.9e-21 (|E| 1.4e+00)  [20 s]
+   tau = (0.07 - 0.05j): |tr E| = 1.9e-19, |det E + 1| = 4.4e-19 (|E| 1.5e+01)  [6 s]
+   tau = (3.0 - 2.0j)  : |tr E| = 1.1e-20, |det E + 1| = 1.0e-20 (|E| 5.4e+02)  [3 s]
+   tau = (1.5 - 0.3j)  : |tr E| = 1.5e-21, |det E + 1| = 7.1e-21 (|E| 2.9e+00)  [13 s]
+
+(b) Proposition H below the axis: (1 + E)(N + M N') and the solution w_c (20 digits)
+   tau = (0.6 - 0.7j)  : |(1+E)(N+MN')| / |N+MN'| = 1.3e-21, w_c law 3.5e-21 (|N+MN'| 1.15e-01)  [1 s]
+   tau = (-0.3 - 0.9j) : |(1+E)(N+MN')| / |N+MN'| = 1.1e-20, w_c law 2.0e-21 (|N+MN'| 5.72e-02)  [0 s]
+   tau = (1.1 - 0.5j)  : |(1+E)(N+MN')| / |N+MN'| = 2.8e-20, w_c law 8.7e-21 (|N+MN'| 2.50e-01)  [2 s]
+   tau = (0.2 - 0.3j)  : |(1+E)(N+MN')| / |N+MN'| = 5.1e-21, w_c law 1.0e-20 (|N+MN'| 3.12e-01)  [0 s]
+   tau = (-0.5 - 0.2j) : |(1+E)(N+MN')| / |N+MN'| = 9.6e-21, w_c law 6.8e-21 (|N+MN'| 5.64e-01)  [2 s]
+   tau = (0.4 - 0.1j)  : |(1+E)(N+MN')| / |N+MN'| = 1.1e-20, w_c law 7.0e-21 (|N+MN'| 6.85e-01)  [6 s]
+   tau = (-0.8 - 0.12j): |(1+E)(N+MN')| / |N+MN'| = 2.2e-20, w_c law 1.0e-20 (|N+MN'| 1.25e+00)  [18 s]
+   tau = (1.6 - 0.15j) : |(1+E)(N+MN')| / |N+MN'| = 2.8e-20, w_c law 1.2e-20 (|N+MN'| 5.75e-01)  [79 s]
+   tau = (0.08 - 0.06j): |(1+E)(N+MN')| / |N+MN'| = 9.4e-20, w_c law 1.0e-19 (|N+MN'| 4.35e+00)  [3 s]
+   tau = (-0.06 - 0.1j): |(1+E)(N+MN')| / |N+MN'| = 1.9e-20, w_c law 1.6e-20 (|N+MN'| 1.33e+00)  [2 s]
+   tau = (3.0 - 4.0j)  : |(1+E)(N+MN')| / |N+MN'| = 8.0e-17, w_c law 6.8e-21 (|N+MN'| 3.49e-06)  [1 s]
+   tau = (-5.0 - 1.0j) : |(1+E)(N+MN')| / |N+MN'| = 2.9e-20, w_c law 5.6e-21 (|N+MN'| 4.51e-02)  [14 s]
+   tau = (0.95 - 0.06j): |(1+E)(N+MN')| / |N+MN'| = 6.2e-21, w_c law 2.9e-21 (|N+MN'| 2.70e+00)  [166 s]
+
+(c) D+ = M D+' above; M V(R~) = rho V(R) below; (1 - E) w = N + M N' above (20 digits)
+   above tau = (0.3 + 0.8j): D+ 2.7e-21, (1-E)w 2.4e-20
+   above tau = (-0.4 + 0.6j): D+ 4.2e-22, (1-E)w 1.1e-20
+   above tau = (0.8 + 0.2j): D+ 7.2e-21, (1-E)w 1.3e-20
+   below tau = (0.6 - 0.7j): M V(R~) - rho V(R): 2.2e-21; det M against -x R^{4/3} R~^{-4/3}: 9.1e-22
+   below tau = (-0.3 - 0.9j): M V(R~) - rho V(R): 1.8e-21; det M against -x R^{4/3} R~^{-4/3}: 5.1e-21
+   below tau = (0.3 - 0.15j): M V(R~) - rho V(R): 4.9e-21; det M against -x R^{4/3} R~^{-4/3}: 6.9e-21
+   below tau = (2.0 - 1.0j): M V(R~) - rho V(R): 7.1e-22; det M against -x R^{4/3} R~^{-4/3}: 2.0e-20
+
+(d) Theorem 31 exactly: power series in r with Gaussian-integer coefficients, to r^600
+   to r^597: (a) True; (b) True; A1 A3 + A2 B1 = 2: True; mu+ single sum True; mu- single sum True; 2u True; 2rv True  [0 s]
+   mu+ = [1, -1, 1, -1, 2, -1, 3, -2, 3, -4, 4, -5, 5, -8, 6, -10] ...; mu- = [1, 1, -1, -1, 0, -1, -1, 0, -1, 0, 0, -1, -1, -2, 0, 0] ...; max |coeff| to r^600: mu+ 2309240563387, mu- 79040415
+
+(e) Proposition G' (20 digits)
+   tau = (0.3 + 0.8j): mu+ law 2.4e-21, mu- law 4.9e-21, lambda products 2.6e-21, mu- rigid 2.0e-21, m+ M = lambda m+' 1.8e-21
+   tau = (-0.4 + 0.6j): mu+ law 2.4e-21, mu- law 4.4e-21, lambda products 1.6e-21, mu- rigid 1.6e-21, m+ M = lambda m+' 3.6e-21
+   tau = (0.7 + 0.2j): mu+ law 2.1e-21, mu- law 5.5e-21, lambda products 3.0e-21, mu- rigid 4.7e-21, m+ M = lambda m+' 1.4e-21
+
+(f) below the axis: power-series solutions G = sum g_k R^k of G = N + M G(-1/tau), least squares (20 digits)
+   degree  4: residual 4.3e-04 (fresh points 8.0e-04); singular values smallest 3.9e-04, next 8.2e-04; g + (|g|/2) v_min at fresh points 2.2e-03, |difference| 3.91e+00
+   degree  8: residual 5.2e-07 (fresh points 1.8e-06); singular values smallest 5.7e-08, next 1.7e-07; g + (|g|/2) v_min at fresh points 3.2e-06, |difference| 2.30e+01
+   degree 12: residual 4.5e-10 (fresh points 3.1e-09); singular values smallest 5.9e-12, next 3.0e-11; g + (|g|/2) v_min at fresh points 5.1e-09, |difference| 8.41e+01
+
+run time 446 s
+
+====================================================================================================
+block P2 (out_p2.txt)
+====================================================================================================
+(a) Theorem 32 exactly, formal in zeta and y, to Q^96 (q = Q^4)
+   negative control, (b) with -c: 1017 nonzero coefficients (expected > 0)
+   (a) True, (b) True, (c) True, (d) True   (frak F has 92 monomials to this order)  [0 s]
+
+(b) (R), (T), (B) of v42 §2 at 30 digits
+   x = (0.2 + 0.3j) a = (0.7 + 0.2j) b = (0.4 - 0.3j): (R) 3.3e-31, (T) 1.4e-31, (B) 3.4e-31
+   x = (-0.3 + 0.4j) a = (1.3 - 0.4j) b = (2.5 + 0.7j): (R) 2.8e-31, (T) 5.5e-31, (B) 1.0e-30
+   x = (0.1 + 0.25j) a = (-0.6 + 0.5j) b = (-1.7 + 0.2j): (R) 4.3e-31, (T) 4.8e-31, (B) 1.0e-29
+   x = (0.35 + 0.5j) a = (1.0 + 0.0j) b = (-1.0 + 0.0j): (R) 1.2e-30, (T) 1.6e-31, (B) 6.6e-31
+
+(c) the classical points of v42 §3, exactly to t^600
+   phi0(t^2) True, phi1(t^2) True, psi1(t^4) True, psi0(t^4) True; Rogers' products True; Casoratian True; half identities True, True  [0 s]
+
+(d) v35 §2: U(1/r; r) = phi0(r), r U(r; r) = phi1(r), exactly to r^600
+   U(1/r; r) = phi0(r): True;  r U(r; r) = phi1(r): True;  first coefficients of phi0: [1, 1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1]
+
+(e) v40: the series sigma exactly to r^4000
+   sigma = [1, -1, 2, -2, 5, -4, 10, -8, 18, -16, 31, -28, 52, -50, 83, -83] ...  [2 s]
+   sign (-1)^k for all k < 3998: True (zero coefficients at [])
+   Euler exponents c_1..c_20 = [-1, 2, 0, 2, 1, 3, 1, 1, -2, -2, -4, -4, -4, 0, 3, 10, 11, 12, 5, -3]; max |c_k| for k < 400: 972757324434646695163970465663761940832648845 (an eta quotient has periodic, bounded exponents)
+   log|sigma_k| ~ C sqrt(k) + D log k + ...: even k C = 2.294176, D = -0.9915; odd k C = 2.294177, D = -0.9916; pi sqrt(8/15) = 2.294295
+   log|mu_k| ~ C sqrt(k) + D log k + ...: even k C = 1.404904, D = -0.7458; odd k C = 1.404899, D = -0.7456; pi/sqrt(5) = 1.404963
+   sigma times eta quotients prod_{d|8} (r^d;r^d)^{e_d}, |e_d| <= 3 (2401 products): the three smallest max |coefficient| to r^300: 53 at (2, 0, 2, -1), 66 at (1, 2, 0, 0), 72 at (1, 1, 1, 0)
+   exponents (2, 0, 2, -1): max |coefficient| below r^100, 300, 600, 1000, 1500 (exact): [25, 53, 580, 2691, 18693]
+   exponents (1, 2, 0, 0): max |coefficient| below r^100, 300, 600, 1000, 1500 (exact): [11, 66, 461, 4093, 36608]
+   exponents (1, 1, 1, 0): max |coefficient| below r^100, 300, 600, 1000, 1500 (exact): [12, 72, 582, 7034, 68305]
+   for comparison sigma itself: 1.42e+14; a product with bounded coefficients would show max |coeff| = O(1)
+
+(f) v35 §2, the fixed point kappa = 0 (y = -q^{1/2}), 20 digits
+   a0 = (0.3 + 0.1j)   x = (0.4 + 0.6j): S-law at kappa = 0 with k = 0: 1.2e-20; U(a0; x+2) = U(a0; x): 2.4e-21  [0 s]
+   a0 = (-0.7 + 0.2j)  x = (-1.3 + 0.3j): S-law at kappa = 0 with k = 0: 3.7e-21; U(a0; x+2) = U(a0; x): 4.1e-21  [14 s]
+   a0 = (0.2 - 0.1j)   x = (0.05 + 0.06j): S-law at kappa = 0 with k = 0: 3.1e-21; U(a0; x+2) = U(a0; x): 3.4e-20  [2 s]
+   a0 = (0.1 + 0.0j)   x = (3.0 + 4.0j): S-law at kappa = 0 with k = 0: 3.2e-20; U(a0; x+2) = U(a0; x): 8.3e-21  [0 s]
+   a0 = (0.45 + 0.05j) x = (0.9 + 0.08j): S-law at kappa = 0 with k = 0: 1.5e-20; U(a0; x+2) = U(a0; x): 1.0e-20  [1 s]
+   a0 = (1.6 + 0.0j)   x = (0.3 + 0.5j): S-law at kappa = 0 with k = 0: 1.4e-18; U(a0; x+2) = U(a0; x): 3.1e-21  [0 s]
+   the pair (phi0, phi1): (1, phi0(r~), phi1(r~)/r~) = (1, phi0(r), phi1(r)/r) W(P0)^-1 at P0 = (1 - x/2, -x/2, x), 40 digits (at x = 0.02 + 0.1i about |1/r~| = 1e13 cancels in the third entry: 8e-14 at 20 digits, 1e-23 at 30)
+   x = (0.3 + 0.7j): first row of the frame = (1, phi0, phi1/r): 1.6e-41; the law: 1.8e-40  (|W| 2.3e+00)  [1 s]
+   x = (-0.8 + 0.4j): first row of the frame = (1, phi0, phi1/r): 2.3e-41; the law: 6.6e-41  (|W| 1.2e+00)  [7 s]
+   x = (1.1 + 0.25j): first row of the frame = (1, phi0, phi1/r): 1.2e-41; the law: 2.0e-39  (|W| 1.0e+00)  [1 s]
+   x = (0.02 + 0.1j): first row of the frame = (1, phi0, phi1/r): 4.1e-35; the law: 4.0e-28  (|W| 3.4e+00)  [6 s]
+   W across the positive real axis (holomorphic on C minus (-inf, 0]): W(x0 + i e) - W(x0 - i e) at x0 = 0.7, a0 = 0.2
+      e = 0.200: |W(+) - W(-)| / |W| = 1.101e+00  (proportional to e for a function continuous across the axis)
+      e = 0.100: |W(+) - W(-)| / |W| = 6.950e-01  (proportional to e for a function continuous across the axis)
+      e = 0.050: |W(+) - W(-)| / |W| = 3.424e-01  (proportional to e for a function continuous across the axis)
+      e = 0.025: |W(+) - W(-)| / |W| = 1.701e-01  (proportional to e for a function continuous across the axis)
+
+(g) v42 §8: Andrews' identity G(1) (-q;-q)_inf = sum q^{2n^2+n}/(-q^2;q^2)_n + 2 sum_{n>=1} q^{n^2} (-q^2;q^2)_{n-1}, exactly to q^2000; the right side as one bilateral sum
+   identity exact to q^1999: True; index -m term = 2 q^{m^2}(-q^2;q^2)_{m-1} (exponent bookkeeping, m < 12): True
+
+run time 45 s
+
+====================================================================================================
+block P3 (out_p3.txt)
+====================================================================================================
+(a) Proposition J: e^{pi i u_k^2/2} I(u_k)/c = sum_n (-1)^n i^n p^{n^2/2+n-kn/2}/(p^2;p^2)_n G((-1)^n i^k; q), q = e^{pi i x}
+    (p^alpha = e^{-pi i alpha/x}; a principal power p**(1/2) gives a wrong sign for even k and odd n, and with it an apparent failure of 0.2 to 1.0 at x = +-0.7 + 0.3i)
+   x = 0.3+0.8i   k = -1 (25 digits): full sum 9.1e-27; one-term error |lhs - G(i^k)|/|lhs| = 8.96e-04, /|n=1 term| = 1.000027; |lhs - two terms|/|n=2 term| = 1.000001  [0 s]
+   x = 0.3+0.8i   k =  0 (25 digits): full sum 2.5e-26; one-term error |lhs - G(i^k)|/|lhs| = 5.22e-03, /|n=1 term| = 0.999991; |lhs - two terms|/|n=2 term| = 1.000005  [0 s]
+   x = 0.3+0.8i   k =  1 (25 digits): full sum 1.7e-26; one-term error |lhs - G(i^k)|/|lhs| = 3.78e-02, /|n=1 term| = 0.999455; |lhs - two terms|/|n=2 term| = 1.000027  [0 s]
+   x = 0.3+0.8i   k =  2 (25 digits): full sum 7.4e-27; one-term error |lhs - G(i^k)|/|lhs| = 2.12e-01, /|n=1 term| = 0.995429; |lhs - two terms|/|n=2 term| = 0.999991  [0 s]
+   x = 0.3+0.8i   k =  3 (25 digits): full sum 6.0e-26; one-term error |lhs - G(i^k)|/|lhs| = 6.19e-01, /|n=1 term| = 0.964214; |lhs - two terms|/|n=2 term| = 0.999455  [0 s]
+   x = 0.7+0.3i   k = -1 (25 digits): full sum 2.4e-26; one-term error |lhs - G(i^k)|/|lhs| = 2.06e-02, /|n=1 term| = 1.015007; |lhs - two terms|/|n=2 term| = 0.999910  [0 s]
+   x = 0.7+0.3i   k =  0 (25 digits): full sum 1.0e-26; one-term error |lhs - G(i^k)|/|lhs| = 1.17e-01, /|n=1 term| = 0.993256; |lhs - two terms|/|n=2 term| = 0.995603  [0 s]
+   x = 0.7+0.3i   k =  1 (25 digits): full sum 1.8e-26; one-term error |lhs - G(i^k)|/|lhs| = 3.31e-01, /|n=1 term| = 0.980278; |lhs - two terms|/|n=2 term| = 1.015025  [0 s]
+   x = 0.7+0.3i   k =  2 (25 digits): full sum 3.4e-26; one-term error |lhs - G(i^k)|/|lhs| = 5.03e-01, /|n=1 term| = 1.005386; |lhs - two terms|/|n=2 term| = 0.993238  [0 s]
+   x = 0.7+0.3i   k =  3 (25 digits): full sum 5.8e-26; one-term error |lhs - G(i^k)|/|lhs| = 5.38e-01, /|n=1 term| = 1.146236; |lhs - two terms|/|n=2 term| = 0.980251  [0 s]
+   x = -0.7+0.3i  k = -1 (25 digits): full sum 1.9e-26; one-term error |lhs - G(i^k)|/|lhs| = 7.24e-02, /|n=1 term| = 0.997311; |lhs - two terms|/|n=2 term| = 1.002435  [0 s]
+   x = -0.7+0.3i  k =  0 (25 digits): full sum 1.3e-26; one-term error |lhs - G(i^k)|/|lhs| = 1.17e-01, /|n=1 term| = 1.006947; |lhs - two terms|/|n=2 term| = 1.004396  [0 s]
+   x = -0.7+0.3i  k =  1 (25 digits): full sum 2.3e-26; one-term error |lhs - G(i^k)|/|lhs| = 1.18e-01, /|n=1 term| = 1.059542; |lhs - two terms|/|n=2 term| = 0.997306  [0 s]
+   x = -0.7+0.3i  k =  2 (25 digits): full sum 1.9e-26; one-term error |lhs - G(i^k)|/|lhs| = 2.56e-01, /|n=1 term| = 1.010771; |lhs - two terms|/|n=2 term| = 1.006964  [0 s]
+   x = -0.7+0.3i  k =  3 (25 digits): full sum 3.6e-26; one-term error |lhs - G(i^k)|/|lhs| = 1.02e+00, /|n=1 term| = 0.911114; |lhs - two terms|/|n=2 term| = 1.059580  [0 s]
+   x = -1.5+0.4i  k = -1 (45 digits): full sum 2.0e-46; one-term error |lhs - G(i^k)|/|lhs| = 1.57e-01, /|n=1 term| = 0.958657; |lhs - two terms|/|n=2 term| = 1.072107  [3 s]
+   x = -1.5+0.4i  k =  0 (45 digits): full sum 2.8e-46; one-term error |lhs - G(i^k)|/|lhs| = 2.28e-01, /|n=1 term| = 0.798163; |lhs - two terms|/|n=2 term| = 1.030980  [2 s]
+   x = -1.5+0.4i  k =  1 (45 digits): full sum 5.2e-47; one-term error |lhs - G(i^k)|/|lhs| = 4.31e-01, /|n=1 term| = 0.925752; |lhs - two terms|/|n=2 term| = 0.898566  [2 s]
+   x = -1.5+0.4i  k =  2 (45 digits): full sum 3.5e-46; one-term error |lhs - G(i^k)|/|lhs| = 4.32e-01, /|n=1 term| = 1.271829; |lhs - two terms|/|n=2 term| = 0.761666  [2 s]
+   x = -1.5+0.4i  k =  3 (45 digits): full sum 3.6e-46; one-term error |lhs - G(i^k)|/|lhs| = 6.00e-01, /|n=1 term| = 1.847708; |lhs - two terms|/|n=2 term| = 0.949027  [2 s]
+   eps = 1        k = -1 (36 digits): full sum 2.0e-37; one-term error |lhs - G(i^k)|/|lhs| = 2.68e-09, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 1        k =  0 (32 digits): full sum 1.0e-33; one-term error |lhs - G(i^k)|/|lhs| = 1.58e-07, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 1        k =  1 (27 digits): full sum 1.8e-28; one-term error |lhs - G(i^k)|/|lhs| = 5.17e-05, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 1        k =  2 (25 digits): full sum 6.2e-26; one-term error |lhs - G(i^k)|/|lhs| = 1.70e-02, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 1        k =  3 (25 digits): full sum 1.7e-25; one-term error |lhs - G(i^k)|/|lhs| = 5.35e-01, /|n=1 term| = 0.999961; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.5      k = -1 (57 digits): full sum 2.7e-58; one-term error |lhs - G(i^k)|/|lhs| = 7.16e-18, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.5      k =  0 (49 digits): full sum 3.3e-51; one-term error |lhs - G(i^k)|/|lhs| = 2.04e-14, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.5      k =  1 (40 digits): full sum 2.2e-41; one-term error |lhs - G(i^k)|/|lhs| = 2.68e-09, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.5      k =  2 (32 digits): full sum 5.3e-33; one-term error |lhs - G(i^k)|/|lhs| = 3.51e-04, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.5      k =  3 (25 digits): full sum 3.3e-25; one-term error |lhs - G(i^k)|/|lhs| = 5.08e-01, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.2      k = -1 (122 digits): full sum 4.1e-123; one-term error |lhs - G(i^k)|/|lhs| = 1.37e-43, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [1 s]
+   eps = 0.2      k =  0 (100 digits): full sum 6.0e-103; one-term error |lhs - G(i^k)|/|lhs| = 5.24e-35, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.2      k =  1 (79 digits): full sum 2.4e-80; one-term error |lhs - G(i^k)|/|lhs| = 3.70e-22, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [0 s]
+   eps = 0.2      k =  2 (57 digits): full sum 1.2e-57; one-term error |lhs - G(i^k)|/|lhs| = 2.62e-09, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [1 s]
+   eps = 0.2      k =  3 (36 digits): full sum 9.8e-36; one-term error |lhs - G(i^k)|/|lhs| = 3.23e+00, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [1 s]
+   eps = 0.1      k = -1 (130 digits): full sum 1.7e-130; one-term error |lhs - G(i^k)|/|lhs| = 1.88e-86, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = n=2 term below precision (5e-215)  [4 s]
+   eps = 0.1      k =  0 (130 digits): full sum 8.8e-131; one-term error |lhs - G(i^k)|/|lhs| = 2.65e-69, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = n=2 term below precision (4e-172)  [1 s]
+   eps = 0.1      k =  1 (130 digits): full sum 1.7e-130; one-term error |lhs - G(i^k)|/|lhs| = 1.37e-43, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = n=2 term below precision (3e-129)  [4 s]
+   eps = 0.1      k =  2 (100 digits): full sum 2.9e-100; one-term error |lhs - G(i^k)|/|lhs| = 7.08e-18, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [4 s]
+   eps = 0.1      k =  3 (57 digits): full sum 1.1e-57; one-term error |lhs - G(i^k)|/|lhs| = 1.18e+00, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [4 s]
+   eps = 0.05     k = -1 (130 digits): full sum 8.9e-131; one-term error |lhs - G(i^k)|/|lhs| = 8.88e-131, /|n=1 term| = n=1 term below precision (4e-172); |lhs - two terms|/|n=2 term| = n=2 term below precision (0e+00)  [9 s]
+   eps = 0.05     k =  0 (130 digits): full sum 1.8e-130; one-term error |lhs - G(i^k)|/|lhs| = 1.75e-130, /|n=1 term| = n=1 term below precision (7e-138); |lhs - two terms|/|n=2 term| = n=2 term below precision (0e+00)  [2 s]
+   eps = 0.05     k =  1 (130 digits): full sum 8.9e-131; one-term error |lhs - G(i^k)|/|lhs| = 1.88e-86, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = n=2 term below precision (7e-258)  [8 s]
+   eps = 0.05     k =  2 (130 digits): full sum 2.3e-130; one-term error |lhs - G(i^k)|/|lhs| = 5.09e-35, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = n=2 term below precision (4e-172)  [18 s]
+   eps = 0.05     k =  3 (100 digits): full sum 8.6e-100; one-term error |lhs - G(i^k)|/|lhs| = 5.01e-01, /|n=1 term| = 1.000000; |lhs - two terms|/|n=2 term| = 1.000000  [54 s]
+
+(b) the coefficients of v45 §0 by polynomial interpolation in eps at Chebyshev nodes: O on [1/1000, 1/250], degree 110, 300 digits; G(i) on [1/2000, 1/500], degree 150, 820 digits (about 430 digits cancel); a second fit on a smaller interval with degree - 10 gives the error
+   O: fitted [8 s]
+   G(i): fitted [101 s]
+   O: coefficient j, agreement of the two fits (digits), the stated value (v45 §0, j <= 4), the identification:
+     j =  0: 176.1 digits; stated: 2.8e-186 field part off by 0e+00; 1/1 (denominator smooth (primes <= 13), 1-digit numerator; residual 3e-186)
+     j =  1: 170.2 digits; stated: 2.7e-180 field part off by 0e+00; sqrt5 * -1/40 (denominator smooth (primes <= 13), 1-digit numerator; residual 3e-180)
+     j =  2: 165.3 digits; stated: 2.0e-175 field part off by 0e+00; 69/3200 (denominator smooth (primes <= 13), 2-digit numerator; residual 2e-175)
+     j =  3: 160.8 digits; stated: 7.9e-171 field part off by 0e+00; sqrt5 * -1669/384000 (denominator smooth (primes <= 13), 4-digit numerator; residual 8e-171)
+     j =  4: 156.5 digits; stated: 1.4e-166 field part off by 0e+00; 155187/20480000 (denominator smooth (primes <= 13), 6-digit numerator; residual 1e-166)
+     j =  5: 152.5 digits;                 field part off by 0e+00; sqrt5 * -42126361/12288000000 (denominator smooth (primes <= 13), 8-digit numerator; residual 1e-162)
+     j =  6: 148.7 digits;                 field part off by 0e+00; 9602784703/983040000000 (denominator smooth (primes <= 13), 10-digit numerator; residual 1e-158)
+     j =  7: 145.1 digits;                 field part off by 0e+00; sqrt5 * -5501862406909/825753600000000 (denominator smooth (primes <= 13), 13-digit numerator; residual 5e-155)
+     j =  8: 141.5 digits;                 field part off by 0e+00; 2334397873693307/88080384000000000 (denominator smooth (primes <= 13), 16-digit numerator; residual 2e-151)
+     j =  9: 138.1 digits;                 field part off by 0e+00; sqrt5 * -2290622213359697521/95126814720000000000 (denominator smooth (primes <= 13), 19-digit numerator; residual 5e-148)
+     j = 10: 134.8 digits;                 field part off by 0e+00; 520072922618440789261/4227858432000000000000 (denominator smooth (primes <= 13), 21-digit numerator; residual 1e-144)
+     j = 11: 131.6 digits;                 field part off by 0e+00; sqrt5 * -2337143880278597132871349/16742319390720000000000000 (denominator smooth (primes <= 13), 25-digit numerator; residual 2e-141)
+     j = 12: 128.4 digits;                 field part off by 0e+00; 2333331578194316198254705027/2678771102515200000000000000 (denominator smooth (primes <= 13), 28-digit numerator; residual 3e-138)
+     j = 13: 125.4 digits;                 field part off by 0e+00; sqrt5 * .../... (denominator smooth (primes <= 13), 31-digit numerator; residual 3e-135)
+     j = 14: 122.4 digits;                 field part off by 0e+00; .../... (denominator smooth (primes <= 13), 34-digit numerator; residual 3e-132)
+     j = 15: 119.5 digits;                 field part off by 0e+00; sqrt5 * .../... (denominator smooth (primes <= 13), 38-digit numerator; residual 3e-129)
+     j = 16: 116.6 digits;                 field part off by 0e+00; .../... (denominator smooth (primes <= 13), 41-digit numerator; residual 2e-126)
+   O: alpha_{j+1}/(j alpha_j) for j = 8..15: -0.25395, -0.25384, -0.25375, -0.25368, -0.25363, -0.25359, -0.25355, -0.25352
+   G(i): coefficient j, agreement of the two fits (digits), the stated value (v45 §0, j <= 4), the identification:
+     j =  0: 180.3 digits; stated: 3.4e-187 field part off by 9e-188; 1/1 (denominator smooth (primes <= 13), 1-digit numerator; residual 3e-187)
+     j =  1: 174.2 digits; stated: 3.8e-181 field part off by 4e-181; i sqrt3 * -17/216 (denominator smooth (primes <= 13), 2-digit numerator; residual 1e-181)
+     j =  2: 169.4 digits; stated: 2.8e-176 field part off by 7e-177; -4321/31104 (denominator smooth (primes <= 13), 4-digit numerator; residual 3e-176)
+     j =  3: 165.0 digits; stated: 6.5e-172 field part off by 6e-172; i sqrt3 * 16874869/100776960 (denominator smooth (primes <= 13), 8-digit numerator; residual 2e-172)
+     j =  4: 161.0 digits; stated: 8.0e-168 field part off by 2e-168; 25218124997/29023764480 (denominator smooth (primes <= 13), 11-digit numerator; residual 8e-168)
+     j =  5: 157.1 digits;                 field part off by 6e-164; i sqrt3 * -87375818709047/43883931893760 (denominator smooth (primes <= 13), 14-digit numerator; residual 2e-164)
+     j =  6: 153.5 digits;                 field part off by 8e-161; -1618073659810121219/94789292890521600 (denominator smooth (primes <= 13), 19-digit numerator; residual 3e-160)
+     j =  7: 150.0 digits;                 field part off by 1e-156; i sqrt3 * 1196923209050283433141/20474487264352665600 (denominator smooth (primes <= 13), 22-digit numerator; residual 3e-157)
+     j =  8: 146.6 digits;                 field part off by 7e-154; 1179506969830500283442963/1684757809181019340800 (denominator smooth (primes <= 13), 25-digit numerator; residual 2e-153)
+     j =  9: 143.3 digits;                 field part off by 5e-150; i sqrt3 * .../1260940134703442115428352000 (denominator smooth (primes <= 13), 31-digit numerator; residual 1e-150)
+     j = 10: 140.2 digits;                 field part off by 2e-147; .../... (denominator smooth (primes <= 13), 35-digit numerator; residual 8e-147)
+     j = 11: 137.1 digits;                 field part off by 1e-143; i sqrt3 * .../... (denominator smooth (primes <= 13), 39-digit numerator; residual 3e-144)
+     j = 12: 134.1 digits;                 field part off by 3e-141; .../... (denominator smooth (primes <= 13), 44-digit numerator; residual 1e-140)
+     j = 13: 131.2 digits;                 field part off by 9e-138; i sqrt3 * .../... (denominator smooth (primes <= 13), 46-digit numerator; residual 3e-138)
+     j = 14: 128.3 digits;                 field part off by 2e-135; .../... (denominator smooth (primes <= 13), 50-digit numerator; residual 7e-135)
+     j = 15: 125.5 digits;                 field part off by 4e-132; i sqrt3 * .../... (denominator NOT smooth, 58-digit numerator; residual 1e-132)
+     j = 16: 122.8 digits;                 field part off by 7e-130; .../... (denominator smooth (primes <= 13), 62-digit numerator; residual 3e-129)
+   G(i): alpha_{j+1}/(j alpha_j) for j = 8..15: (-4.8476e-150 - 0.9872j), (-2.1679e-147 - 0.98681j), (9.7481e-144 - 0.98653j), (2.944e-141 - 0.98632j), (-9.1096e-138 - 0.98616j), (-1.9753e-135 - 0.98603j), (4.4294e-132 - 0.98593j), (7.2076e-130 - 0.98585j)
+   ratios at j = 20, 40, 59 for O: -0.25342968, -0.25333629, -0.25331852; for G(i): (-2.1020281e-116 - 0.98560434j), (-1.8971987e-74 - 0.98536164j), (4.9718858e-45 - 0.98531692j)
+   limits (Richardson in 1/j from j = 45): O: -0.253302959098; G(i): (1.54900497198e-49 - 0.985278358563j)
+   candidates: -1/Cl2 i = (0.0 - 0.985278358562j); -2/(4 pi^2/5) = -5/(2 pi^2) = -0.253302959106; -10/(4 pi^2) = -0.253302959106
+   Borel singularity S = 1/limit: O: -3.94784176055; G(i): (1.59564003506e-49 + 1.01494160641j) (i Cl2 = (0.0 + 1.01494160641j))
+   S(O) against -2 pi^2/5 = -3.94784176044: 1.2e-10; mp.identify(-S(O), [pi^2, log(phi)^2]) = ((2/5)*pi**2)
+
+(c) OE(n) exactly to n = 11999; OE - M = (-1)^n W; the remainder; the contributions of q = e^{+-2 pi i/3} and q = +-i
+   OE(0..19) = [1, 1, 0, 2, 0, 2, 1, 3, 1, 3, 3, 4, 4, 4, 6, 6, 8, 6, 12, 8]; OE(11999) has 64 digits  [0 s]
+   O(zeta3 e^{-eps}) e^{-pi^2/(180 eps)} = C3 (1 + d1 eps + d2 eps^2 + ...): C3 = (1.237991838472663919743791 + 0.5061922459648165762133092j) (two fits agree to 2e-36), |C3| = 1.337480609952844048, arg C3/pi = 0.12354864496091645522; d1 = (-0.614918693812442 - 0.0866025403784439j), d2 = (1.2778125 + 0.411504480535j)  [3 s]
+   Re C3^2  = 1.276393202250021030359083  identify: ((3/2) + (-1/10)*sqrt(5))
+   Im C3^2  = 1.25332373840518033528165  identify: ((1/2)*sqrt(3) + (1/10)*sqrt(15))
+   |C3|^2   = 1.788854381999831757127339  identify: ((4/5)*sqrt(5))
+   Re d1    = -0.6149186938124421665125228  identify: -(((11/40)*sqrt(5)))
+   Im d1    = -0.08660254037844386467637232  identify: -(((1/20)*sqrt(3)))
+   Re d2    = 1.2778125  identify: 4089/3200 ?
+   Im d2    = 0.4115044805345380440502969  identify: ((17/160)*sqrt(15))
+   O(i e^{-w}) = C+ e^{i Cl2/(8w)} (1 + e+_1 w + ...) + C- e^{-i Cl2/(8w)} (1 + e-_1 w + ...):  [18 s]
+      C+ = (6.0241461323445e-34 + 0.54667951372142j), C- = (1.0561037220133 + 3.1154276213598e-34j) (the two rays for C+ agree to 2e-29); e+_1 = (3.307423847e-29 - 0.9507773712j), e-_1 = (8.85030359e-30 + 0.2841107046j)
+      C-^2 + |C+|^2 = (1.4142135623731 + 6.5804294131624e-34j) (sqrt2 = 1.4142135623731); C-^2 - |C+|^2 = (0.81649658092773 + 6.5804294131624e-34j) (sqrt(2/3) = 0.81649658092773)
+   n      OE/M - 1   (OE-M)/((-1)^n W) - 1   R = OE - M - (-1)^n W   log|R|/sqrt(n)   R/(Z4 + Z3) - 1   Z3/Z4      log|R - Z4 - Z3|/sqrt(n)
+   200    -0.00572   0.000447                -4.47463                0.106            -0.161            2.49       -0.01091
+   201    0.00569    -0.000201               -2.09406                0.05213          0.0185            -0.687     -0.2307
+   400    -0.000456  4.77e-6                 -8.54238                0.1073           -0.113            1.79       0.004185
+   800    -3.56e-6   4.68e-6                 -4445.73                0.297            -0.00312          0.308      0.09309
+   1600   -1.62e-7   1.47e-9                 -532206.0               0.3296           -0.000183         0.0515     0.1144
+   1601   1.6e-7     -2.72e-9                -989055.0               0.345            -0.000578         0.183      0.1587
+   3200   -1.4e-11   5.11e-12                -1.22894e+9             0.37             1.73e-5           0.21       0.1762
+   4000   -9.27e-12  -8.07e-15               1.28966e+10             0.3681           6.76e-5           -0.052     0.2163
+   6000   -5.36e-14  8.51e-18                -2.73566e+13            0.3994           -2.39e-6          -0.0923    0.2323
+   6001   5.32e-14   -1.53e-17               -4.93318e+13            0.407            -4.58e-8          0.00834    0.1889
+   8000   -5.77e-16  1.21e-20                -6.9099e+15             0.4078           -4.54e-7          0.0822     0.2445
+   10000  1.56e-18   4.59e-22                1.6628e+18              0.4196           5.54e-8           -0.00638   0.2525
+   11998  6.59e-22   -3.21e-22               -2.81395e+20            0.4299           7.08e-9           0.00289    0.2585
+   11999  -1.57e-21  1.53e-22                -3.22596e+20            0.4311           4.51e-9           0.0149     0.2557
+   growth rates Re 2 sqrt(Phi): q = +-i: 0.50372; q = e(+-1/3): 0.46832; q = e(+-1/6) (exponent +-i Cl2/18, see (d)): 0.33581; fifth roots: 0.28099
+
+(d) radial growth: log|O(zeta e^{-eps})| = B/eps + c0 + c1 eps fitted at eps = 1/100, 1/200, 1/400, 1/800 (as far as precision allows)
+   zeta = e(1/2): eps log|O| at eps = 1/800: -0.00272627; fitted B = -0.0110811; k^2 B = -0.0443245; pi^2/(20 k^2) = 0.12337
+   zeta = e(1/3): eps log|O| at eps = 1/800: 0.0551937; fitted B = 0.0548312; k^2 B = 0.49348; pi^2/(20 k^2) = 0.0548311
+   zeta = e(1/4): eps log|O| at eps = 1/800: -0.000690771; fitted B = -4.62284e-5; k^2 B = -0.000739654; pi^2/(20 k^2) = 0.0308425
+   zeta = e(1/5): eps log|O| at eps = 1/800: 0.01987; fitted B = 0.0197393; k^2 B = 0.493482; pi^2/(20 k^2) = 0.0197392
+   zeta = e(2/5): eps log|O| at eps = 1/800: 0.0204705; fitted B = 0.0197393; k^2 B = 0.493484; pi^2/(20 k^2) = 0.0197392
+   zeta = e(1/6): eps log|O| at eps = 1/800: -0.0001156; fitted B = -1.86182e-5; k^2 B = -0.000670255; pi^2/(20 k^2) = 0.0137078
+   zeta = e(1/7): eps log|O| at eps = 1/800: 0.00958153; fitted B = 0.0100704; k^2 B = 0.493451; pi^2/(20 k^2) = 0.010071
+   zeta = e(2/7): eps log|O| at eps = 1/800: 0.0108453; fitted B = 0.0100715; k^2 B = 0.493502; pi^2/(20 k^2) = 0.010071
+   zeta = e(3/7): eps log|O| at eps = 1/800: 0.0111762; fitted B = 0.0100715; k^2 B = 0.493505; pi^2/(20 k^2) = 0.010071
+   zeta = e(1/8): eps log|O| at eps = 1/800: -0.000197506; fitted B = 0.000187665; k^2 B = 0.0120105; pi^2/(20 k^2) = 0.00771063
+   zeta = e(3/8): eps log|O| at eps = 1/800: 0.000317422; fitted B = -0.000424064; k^2 B = -0.0271401; pi^2/(20 k^2) = 0.00771063
+   zeta = e(1/9): eps log|O| at eps = 1/800: 0.00584602; fitted B = 0.0060925; k^2 B = 0.493493; pi^2/(20 k^2) = 0.00609235
+   zeta = e(2/9): eps log|O| at eps = 1/800: 0.00647177; fitted B = 0.00609322; k^2 B = 0.493551; pi^2/(20 k^2) = 0.00609235
+   zeta = e(4/9): eps log|O| at eps = 1/800: 0.00757701; fitted B = 0.00609371; k^2 B = 0.49359; pi^2/(20 k^2) = 0.00609235
+   zeta = e(1/10): eps log|O| at eps = 1/800: -0.000375216; fitted B = -0.00190241; k^2 B = -0.190241; pi^2/(20 k^2) = 0.0049348
+   zeta = e(3/10): eps log|O| at eps = 1/800: -0.000486918; fitted B = -0.00669894; k^2 B = -0.669894; pi^2/(20 k^2) = 0.0049348
+   zeta = e(1/11): eps log|O| at eps = 1/800: 0.00436569; fitted B = 0.00408025; k^2 B = 0.49371; pi^2/(20 k^2) = 0.00407835
+   zeta = e(2/11): eps log|O| at eps = 1/800: 0.00460668; fitted B = 0.00408069; k^2 B = 0.493764; pi^2/(20 k^2) = 0.00407835
+   zeta = e(3/11): eps log|O| at eps = 1/800: 0.00524074; fitted B = 0.0040808; k^2 B = 0.493777; pi^2/(20 k^2) = 0.00407835
+   zeta = e(4/11): eps log|O| at eps = 1/800: 0.00480398; fitted B = 0.00407988; k^2 B = 0.493666; pi^2/(20 k^2) = 0.00407835
+   zeta = e(5/11): eps log|O| at eps = 1/800: 0.00594691; fitted B = 0.0040812; k^2 B = 0.493826; pi^2/(20 k^2) = 0.00407835
+   zeta = e(1/12): eps log|O| at eps = 1/800: 0.00050628; fitted B = -0.000576335; k^2 B = -0.0829923; pi^2/(20 k^2) = 0.00342695
+   zeta = e(5/12): eps log|O| at eps = 1/800: 0.00132981; fitted B = -0.000576304; k^2 B = -0.0829878; pi^2/(20 k^2) = 0.00342695
+
+(e) off the radius: log|O(zeta e^{-w})| = Re(Phi/w) + ... along rays w = t e^{i theta}, t = 1/200, 1/400, 1/800; fitted max_j Re(Phi_j e^{-i theta}) against a real exponent B cos(theta) or a pair +-iC (C |sin theta|)
+   q = 1       real B = 0.49348       theta -1.2: 0.1788164 (model 0.1788164); theta -0.6: 0.4072868 (model 0.4072868); theta  0.6: 0.4072868 (model 0.4072868); theta  1.2: 0.1788164 (model 0.1788164)
+   q = -1      pair +-i Cl2/2         theta -1.2: 0.4729826 (model 0.4729826); theta -0.6: 0.2865396 (model 0.2865396); theta  0.6: 0.2865396 (model 0.2865396); theta  1.2: 0.4729826 (model 0.4729826)
+   q = i       pair +-i Cl2/8         theta -1.2: 0.1182457 (model 0.1182457); theta -0.6: 0.07163488 (model 0.07163489); theta  0.6: 0.07163486 (model 0.07163489); theta  1.2: 0.1182457 (model 0.1182457)
+   q = e(1/3)  real B = 0.0548311     theta -1.2: 0.01986848 (model 0.01986849); theta -0.6: 0.0452541 (model 0.04525409); theta  0.6: 0.04525409 (model 0.04525409); theta  1.2: 0.01986847 (model 0.01986849)
+   q = e(1/6)  pair +-i Cl2/18        theta -1.2: 0.05255362 (model 0.05255362); theta -0.6: 0.03183774 (model 0.03183773); theta  0.6: 0.03068199 (model 0.03183773); theta  1.2: 0.05140008 (model 0.05255362)
+   q = e(1/5)  real B = 0.0197392     theta -1.2: 0.007152683 (model 0.007152655); theta -0.6: 0.01629161 (model 0.01629147); theta  0.6: 0.01629141 (model 0.01629147); theta  1.2: 0.007152511 (model 0.007152655)
+
+(f) comparison with psi_star/v45/formal.py (run only here, after the independent fit)
+   O, j =  5: |fit - formal.py| / |formal.py| = 1.4e-162
+   O, j = 10: |fit - formal.py| / |formal.py| = 1.0e-144
+   O, j = 14: |fit - formal.py| / |formal.py| = 3.3e-132
+   O, j = 16: |fit - formal.py| / |formal.py| = 2.2e-126
+   G(i), j =  5: |fit - formal.py| / |formal.py| = 5.9e-164
+   G(i), j = 10: |fit - formal.py| / |formal.py| = 8.0e-147
+   G(i), j = 14: |fit - formal.py| / |formal.py| = 7.2e-135
+   G(i), j = 16: |fit - formal.py| / |formal.py| = 2.6e-129
+   O: worst over j = 1..16: 2.2e-126
+   G(i): worst over j = 1..16: 2.6e-129
+
+run time 262 s
+

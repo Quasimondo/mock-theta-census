@@ -1,0 +1,57 @@
+(a) the law above; trace E and det E + 1 on both sides (20 digits)
+   law at tau = (0.3 + 0.8j): 2.9e-20
+   law at tau = (-0.4 + 0.6j): 2.4e-20
+   law at tau = (0.9 + 0.5j): 6.1e-21
+   tau = (0.3 + 0.8j)  : |tr E| = 8.3e-22, |det E + 1| = 1.2e-20 (|E| 1.2e+01)  [0 s]
+   tau = (-0.4 + 0.6j) : |tr E| = 1.9e-21, |det E + 1| = 4.0e-21 (|E| 6.6e+00)  [1 s]
+   tau = (0.7 + 0.15j) : |tr E| = 5.9e-21, |det E + 1| = 5.8e-21 (|E| 1.7e+00)  [14 s]
+   tau = (-0.8 + 0.12j): |tr E| = 1.1e-20, |det E + 1| = 2.4e-20 (|E| 1.5e+00)  [47 s]
+   tau = (0.05 + 0.06j): |tr E| = 1.0e-19, |det E + 1| = 7.6e-20 (|E| 8.7e+00)  [6 s]
+   tau = (2.0 + 3.0j)  : |tr E| = 4.2e-21, |det E + 1| = 1.8e-21 (|E| 1.2e+04)  [2 s]
+   tau = (0.6 - 0.7j)  : |tr E| = 2.6e-21, |det E + 1| = 3.4e-21 (|E| 9.1e+00)  [1 s]
+   tau = (-0.3 - 0.9j) : |tr E| = 2.9e-21, |det E + 1| = 4.0e-21 (|E| 1.7e+01)  [1 s]
+   tau = (0.4 - 0.1j)  : |tr E| = 9.3e-21, |det E + 1| = 1.1e-20 (|E| 2.4e+00)  [7 s]
+   tau = (-0.9 - 0.15j): |tr E| = 1.2e-21, |det E + 1| = 4.9e-21 (|E| 1.4e+00)  [20 s]
+   tau = (0.07 - 0.05j): |tr E| = 1.9e-19, |det E + 1| = 4.4e-19 (|E| 1.5e+01)  [6 s]
+   tau = (3.0 - 2.0j)  : |tr E| = 1.1e-20, |det E + 1| = 1.0e-20 (|E| 5.4e+02)  [3 s]
+   tau = (1.5 - 0.3j)  : |tr E| = 1.5e-21, |det E + 1| = 7.1e-21 (|E| 2.9e+00)  [13 s]
+
+(b) Proposition H below the axis: (1 + E)(N + M N') and the solution w_c (20 digits)
+   tau = (0.6 - 0.7j)  : |(1+E)(N+MN')| / |N+MN'| = 1.3e-21, w_c law 3.5e-21 (|N+MN'| 1.15e-01)  [1 s]
+   tau = (-0.3 - 0.9j) : |(1+E)(N+MN')| / |N+MN'| = 1.1e-20, w_c law 2.0e-21 (|N+MN'| 5.72e-02)  [0 s]
+   tau = (1.1 - 0.5j)  : |(1+E)(N+MN')| / |N+MN'| = 2.8e-20, w_c law 8.7e-21 (|N+MN'| 2.50e-01)  [2 s]
+   tau = (0.2 - 0.3j)  : |(1+E)(N+MN')| / |N+MN'| = 5.1e-21, w_c law 1.0e-20 (|N+MN'| 3.12e-01)  [0 s]
+   tau = (-0.5 - 0.2j) : |(1+E)(N+MN')| / |N+MN'| = 9.6e-21, w_c law 6.8e-21 (|N+MN'| 5.64e-01)  [2 s]
+   tau = (0.4 - 0.1j)  : |(1+E)(N+MN')| / |N+MN'| = 1.1e-20, w_c law 7.0e-21 (|N+MN'| 6.85e-01)  [6 s]
+   tau = (-0.8 - 0.12j): |(1+E)(N+MN')| / |N+MN'| = 2.2e-20, w_c law 1.0e-20 (|N+MN'| 1.25e+00)  [18 s]
+   tau = (1.6 - 0.15j) : |(1+E)(N+MN')| / |N+MN'| = 2.8e-20, w_c law 1.2e-20 (|N+MN'| 5.75e-01)  [79 s]
+   tau = (0.08 - 0.06j): |(1+E)(N+MN')| / |N+MN'| = 9.4e-20, w_c law 1.0e-19 (|N+MN'| 4.35e+00)  [3 s]
+   tau = (-0.06 - 0.1j): |(1+E)(N+MN')| / |N+MN'| = 1.9e-20, w_c law 1.6e-20 (|N+MN'| 1.33e+00)  [2 s]
+   tau = (3.0 - 4.0j)  : |(1+E)(N+MN')| / |N+MN'| = 8.0e-17, w_c law 6.8e-21 (|N+MN'| 3.49e-06)  [1 s]
+   tau = (-5.0 - 1.0j) : |(1+E)(N+MN')| / |N+MN'| = 2.9e-20, w_c law 5.6e-21 (|N+MN'| 4.51e-02)  [14 s]
+   tau = (0.95 - 0.06j): |(1+E)(N+MN')| / |N+MN'| = 6.2e-21, w_c law 2.9e-21 (|N+MN'| 2.70e+00)  [166 s]
+
+(c) D+ = M D+' above; M V(R~) = rho V(R) below; (1 - E) w = N + M N' above (20 digits)
+   above tau = (0.3 + 0.8j): D+ 2.7e-21, (1-E)w 2.4e-20
+   above tau = (-0.4 + 0.6j): D+ 4.2e-22, (1-E)w 1.1e-20
+   above tau = (0.8 + 0.2j): D+ 7.2e-21, (1-E)w 1.3e-20
+   below tau = (0.6 - 0.7j): M V(R~) - rho V(R): 2.2e-21; det M against -x R^{4/3} R~^{-4/3}: 9.1e-22
+   below tau = (-0.3 - 0.9j): M V(R~) - rho V(R): 1.8e-21; det M against -x R^{4/3} R~^{-4/3}: 5.1e-21
+   below tau = (0.3 - 0.15j): M V(R~) - rho V(R): 4.9e-21; det M against -x R^{4/3} R~^{-4/3}: 6.9e-21
+   below tau = (2.0 - 1.0j): M V(R~) - rho V(R): 7.1e-22; det M against -x R^{4/3} R~^{-4/3}: 2.0e-20
+
+(d) Theorem 31 exactly: power series in r with Gaussian-integer coefficients, to r^600
+   to r^597: (a) True; (b) True; A1 A3 + A2 B1 = 2: True; mu+ single sum True; mu- single sum True; 2u True; 2rv True  [0 s]
+   mu+ = [1, -1, 1, -1, 2, -1, 3, -2, 3, -4, 4, -5, 5, -8, 6, -10] ...; mu- = [1, 1, -1, -1, 0, -1, -1, 0, -1, 0, 0, -1, -1, -2, 0, 0] ...; max |coeff| to r^600: mu+ 2309240563387, mu- 79040415
+
+(e) Proposition G' (20 digits)
+   tau = (0.3 + 0.8j): mu+ law 2.4e-21, mu- law 4.9e-21, lambda products 2.6e-21, mu- rigid 2.0e-21, m+ M = lambda m+' 1.8e-21
+   tau = (-0.4 + 0.6j): mu+ law 2.4e-21, mu- law 4.4e-21, lambda products 1.6e-21, mu- rigid 1.6e-21, m+ M = lambda m+' 3.6e-21
+   tau = (0.7 + 0.2j): mu+ law 2.1e-21, mu- law 5.5e-21, lambda products 3.0e-21, mu- rigid 4.7e-21, m+ M = lambda m+' 1.4e-21
+
+(f) below the axis: power-series solutions G = sum g_k R^k of G = N + M G(-1/tau), least squares (20 digits)
+   degree  4: residual 4.3e-04 (fresh points 8.0e-04); singular values smallest 3.9e-04, next 8.2e-04; g + (|g|/2) v_min at fresh points 2.2e-03, |difference| 3.91e+00
+   degree  8: residual 5.2e-07 (fresh points 1.8e-06); singular values smallest 5.7e-08, next 1.7e-07; g + (|g|/2) v_min at fresh points 3.2e-06, |difference| 2.30e+01
+   degree 12: residual 4.5e-10 (fresh points 3.1e-09); singular values smallest 5.9e-12, next 3.0e-11; g + (|g|/2) v_min at fresh points 5.1e-09, |difference| 8.41e+01
+
+run time 446 s

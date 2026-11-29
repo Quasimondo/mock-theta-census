@@ -1,0 +1,36 @@
+(a) the S-law and the T-law (20 digits)
+   random: line too long (N = 2281629)
+   just inside the sector a = (0.3 + 0.0j) kappa = (-0.962 + 0.404j) x = (0.5 + 0.4j): 2.1e-20  (|W| 5.4e+00, sector True)  [1 s]
+   just outside the sector: line too long (N = 32646625249)
+   |x| = 0.07             a = (0.3 + 0.0j) kappa = (0.1 + 0.05j)    x = (0.05 + 0.05j): 1.7e-21  (|W| 1.0e+00, sector False)  [3 s]
+   |x| = 8.6              a = (0.3 + 0.0j) kappa = (1.0 + 2.0j)     x = (5.0 + 7.0j): 1.1e-19  (|W| 5.8e+14, sector False)  [1 s]
+   Re x = -1.3            a = (0.2 + 0.1j) kappa = (-0.3 + 0.2j)    x = (-1.3 + 0.25j): 6.6e-21  (|W| 1.7e+01, sector False)  [27 s]
+   Re a = 2.3             a = (2.3 + 0.1j) kappa = (0.3 + 0.1j)     x = (0.4 + 0.5j): 2.7e-19  (|W| 5.5e+01, sector False)  [1 s]
+   max over all 16 points (10 random) 2.7e-19
+   T-law at 6 random points: 3.8e-21
+
+(b) group relations
+   S^2 (a0, kappa, x) = (-a0, -kappa, x) (a0 -> -a0 is z -> 1/z; kappa -> -kappa is y -> q/y)
+   (S T)^3 P == S^2 tau P with tau: kappa -> kappa + 1 + x: True
+   (S T)^3 P = (-a0, -kappa - x - 1, x)
+   y(-kappa) y(kappa) = q, y(kappa + 1 + x) = q y(kappa): exact by y = -q^{1/2} e^{2 pi i kappa}
+   S^2 on the frames (J(S^2 P) from two S-laws) and (z, y) -> (1/z, q/y): 1.5e-20
+   the lattice-shift lemma J(Q+) = Lambda_lat J(Q) A_lat, all rows, 5 random points: 8.1e-21
+
+(c) Theorem 27: conj W(Q') W(Q) A_lat(Q) = 1 (20 digits)
+   y = -q                 kappa = (0.2 + 0.25j)    kappa(Q') = (0.5 + 0.0j)    : 6.6e-20  (|W| 4.6e+00, |W(Q')| 6.2e+01)  [1 s]
+   y = -q, Re x < 0       kappa = (-0.35 + 0.2j)   kappa(Q') = (0.5 + 0.0j)    : 2.2e-19  (|W| 9.0e+00, |W(Q')| 2.6e+00)  [3 s]
+   generic                kappa = (0.35 + 0.2j)    kappa(Q') = (0.5 - 0.3333j) : 1.3e-19  (|W| 1.2e+01, |W(Q')| 1.8e+01)  [0 s]
+   Re x = -1.2            kappa = (-0.8 + 0.4j)    kappa(Q') = (0.3136 - 0.04734j): 2.0e-19  (|W| 8.2e+00, |W(Q')| 1.1e+00)  [7 s]
+   kappa in the sector    kappa = (-1.2 + 0.3j)    kappa(Q') = (2.171 + 1.537j): 2.5e-19  (|W| 5.9e+00, |W(Q')| 3.0e+03)  [1 s]
+   |x| = 0.11             kappa = (0.09 + 0.06j)   kappa(Q') = (0.0625 - 0.1875j): 5.0e-20  (|W| 1.0e+00, |W(Q')| 5.4e+11)  [2 s]
+   y = q^1 + O(1e-03)     kappa = (0.7009 + 0.2504j) kappa(Q') = (0.01082 - 0.6105j): 9.5e-18  (|W| 2.8e+03, |W(Q')| 4.2e+00)  [0 s]
+   y = q^1 + O(1e-06)     kappa = (0.7 + 0.25j)    kappa(Q') = (0.01219 - 0.6098j): 1.1e-14  (|W| 2.8e+06, |W(Q')| 4.2e+00)  [0 s]
+   y = q^2 + O(1e-03)     kappa = (1.101 + 0.7504j) kappa(Q') = (-0.9892 - 0.6105j): 2.6e-16  (|W| 3.9e+03, |W(Q')| 1.0e+00)  [0 s]
+   y = q^2 + O(1e-06)     kappa = (1.1 + 0.75j)    kappa(Q') = (-0.9878 - 0.6098j): 2.1e-13  (|W| 3.9e+06, |W(Q')| 1.0e+00)  [0 s]
+   y = q^1 + O(1e-06) at 35 digits: 7.8e-30
+   y = q^2 + O(1e-06) at 35 digits: 1.1e-27
+   exponent identity E(a, c0, x) - E(-A, -C, -X) - 2 c0 = 0
+   delta_y, 1/k against their closed forms: 7.3e-21, 6.8e-21; scalar identity delta conj delta'/(2 k conj k') = -1/r: 1.5e-20
+
+run time 90 s
