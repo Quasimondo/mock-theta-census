@@ -51,3 +51,4 @@ New here: the comparison with FMRS involves √(2πi/(∓z)); v47 compared leadi
 - `docs/addendum-v46.md`, `docs/addendum-v47.md`; Part 13 of `docs/zfamily-theorems-v1.md`.
 - `docs/odd-even-partitions-note-v2.md`: the standalone account of Part 13.
 - `docs/psi-star-stress-test-v4.md`: F2 (the remainder of OE(n)), F3 (v45's coefficients, the Borel singularity −2π²/5), P3.10 (the exponents off the radius at q = ±i).
+- **Priority 2 needs the paper itself:** Folsom–Males–Rolen–Storzer, arXiv:2305.16654 (Theorems 1.2, 1.3, the constants γ^±). Comparing only with v47's quotation of it is not independent. In round 4 the fetch from arXiv needed an approval; ask for it at the start, or ask Mario for the PDF.
