@@ -222,6 +222,7 @@ cd ../v34 && python3 h1_geny.py                  # Theorem Y (general y), Theore
 cd ../v35 && python3 h2_ext.py && python3 e1_scalar.py   # Theorem Y′ (all y, tails), Theorem 27 (the inverse matrix), y = −q^{1/2}
 cd ../v36 && python3 m1_phi.py && python3 e2_matrix.py   # Theorem 28: φ₀, φ₁ into themselves; kernel integrals = Mordell integrals
 cd ../v37 && python3 w1_words.py && python3 k1_cocycle.py && python3 c1_cov.py   # Theorems 29, 30: the SL₂(ℤ) cocycle; Λ_g multiplicative (30 minutes)
+python3 check_v37.py                             # independent spot check: Lemma W2 exactly, Theorem 29 (i), Theorem 30 (i) (7 minutes)
 cd ../v34 && python3 check_v34_36.py && python3 ../v35/check_v35_coeffs.py   # independent check of v34–v36 (7 minutes)
 cd ../theorems && python3 assemble.py --check     # docs/psi-star-theorems-v1.md is current with the addenda
 python3 assemble_zfamily.py --check               # docs/zfamily-theorems-v1.md likewise

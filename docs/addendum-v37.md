@@ -2,6 +2,15 @@
 
 Session of 28–29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Tasks: (1) open item 1 of v35, the cocycle of a general element of SL₂(ℤ) on the frame with two Jacobi variables, and its domain in x; (2) item W.7 of stress test v3: a proof that the elementary factors Λ_g of v33 are multiplicative. Scripts and output are in `psi_star/v37/`.
 
+**Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v37/check_v37.py`, own code: my own word with ceilings, the general-y frames, W and Λ_S of my v34–v36 check, and my v33 cocycle code for Γ₀(2); a spot check, not a full re-run).
+- (i) Lemma W2, exactly: for 8818 matrices with C ≤ 60 the word reproduces g, n_j ≥ 1 inside, and every partial form is positive just above −D/C, at −D/C + 7/3 and at 10⁵.
+- (ii) Theorem 29 (i) at 20 digits:
+  - g = (1 0; 2 1), y = −q: 3·10⁻¹⁷;
+  - g = (1 0; 3 1) at a generic κ: 9·10⁻¹⁴. Its third modulus has imaginary part 0.15, where the product formula is slow, and this point is the least accurate.
+- (iii) Theorem 30 (i) for (1 −2; 2 −3)·(7 5; 4 3) = (−1 −1; 2 1), whose word is not the concatenation, at one point above and one below the axis: 1.0·10⁻¹³ and 1.4·10⁻¹³ relative.
+
+Lemma C, the proof of Theorem 30 and the §3 relation to Ω_γ were read, not recomputed.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **exact** (integer arithmetic).
 
 Notation of v34, v35. A point is P = (a, c₀, x); a₀ = a − ½, κ = c₀ + x/2; z = −e^{2πia₀}, y = −q^{1/2}·e^{2πiκ}. 𝐉(P) is the frame, W(P) = R·𝐒_y(P) the matrix of state integrals, continued to all (a, κ) and to x ∈ ℂ \ (−∞, 0] (Proposition M of v35). The maps are

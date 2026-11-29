@@ -1,0 +1,8 @@
+(1) Lemma W2, exact: g with 1 <= C <= 60, D in [-2C, 2C], two (A, B) each
+  8818 matrices: words reproduce g, n_j >= 1 inside, all partial forms positive at three x > -D/C; failures = 0
+(2) Theorem 29 (i), 20 digits
+  g = ((1, 0), (2, 1)), word [1, 2, 1], a = (0.3 + 0.05j), kappa = (0.15 + 0.3j), x = (0.3 + 0.6j): 2.9e-17  (|Omega| 1.23)
+  g = ((1, 0), (3, 1)), word [1, 2, 2, 1], a = (0.4 + 0.0j), kappa = (0.22 + 0.33j), x = (0.3 + 0.6j): 9.4e-14  (|Omega| 4.52)
+(3) Theorem 30 (i), y = -q, Gamma_0(2) words of v33: Omega_{g1 g2}(P) = Omega_{g2}(P) Omega_{g1}(g2 P)
+  g1 g2 = ((-1, -1), (2, 1)), P = ((0.3+0.05j), (0.3+0.25j)): 1.0e-13 relative  (|Omega| 1.15)
+  g1 g2 = ((-1, -1), (2, 1)), P = (0.3, (0.4-0.15j)): 1.4e-13 relative  (|Omega| 2.88)
