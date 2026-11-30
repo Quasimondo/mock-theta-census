@@ -1,0 +1,11 @@
+(a) exact
+   signs (m < 40): True
+   w_m from the recurrence = its definition (m <= 40): True;  Gauss (N <= 40): True;  (F3) (N <= 40): True
+   power series to p^600:  (p;p^2)_inf (-p;p)_inf = 1: True
+   (P) in base p:  h(-1) = (p;p^2) n_0: True;  h(-1/p) = p (p;p^2) n_1: True
+   t-tails = - sum (-1)^m p^(m(m+1)/2) w_m/(p^2;p^2)_m: True;  (I3): sum p^(2k^2+3k+1)/((p^2;p^2)_k (1 - p^(2k+1))) = t-tails/(p;p^2): True        t-tails = [0, 1, 0, 0, -1, 0, 0, -1, 0, 0, 0, -1] ...
+   (I2-): n_0 sum p^(2j^2+3j) psi_j/(p^2;p^2)_j - n_1 sum p^(2j^2+j) psi_(j-1)/(p^2;p^2)_j = t-tails/p: True   (not proved)
+(b) numerics, 22 digits: |I(a1/b) - form|, |I((a1-1)/b) - form| (relative), |M12 - form|, |M11 - form|
+   tau = (0.3 - 0.6j): 7.17e-23, 6.42e-23, 6.98e-21, 9.54e-23
+   tau = (-0.2 - 0.5j): 7.3e-23, 1.2e-22, 1.4e-20, 2.18e-22
+   tau = (0.7 - 0.9j): 5.3e-23, 3.37e-23, 2.13e-22, 1.32e-23

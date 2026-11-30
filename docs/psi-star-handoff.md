@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v59)
+# Handoff: ψ\* modularity project (state after addendum v60)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -154,6 +154,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Theorem 41 (proved, given Theorem 38, the identities, (L), (L1), (L3)): n₋ = ½[𝔱(R) − ρ₋𝔱(P)], n₊ = ½[W(R) − ρ₊W(P)]; hence N = G(R) − M·G(P), S1 and S2.
 - Open: proofs of (P), (I1)–(I4) (partial-theta type). A route for (I1) not carried out: compare Theorem 37 with Theorem 20 for the entries of M.
 - The consolidated document takes v59 (notation, §1–§3) at the end of Part 11.
+
+**Addendum v60 (30 Nov 2026; three of the five identities of v59 proved).** `docs/addendum-v60.md`, scripts `psi_star/v60/` (`p1_proofs.py`). Not yet checked by the second instance.
+- Base p = −t: A₁ = h(−1), B₁ = h(1), A₀ = h(−1/p), B₀ = h(1/p), h(z) = Σ z^m p^{m(m+1)/2}/(p²;p²)_m; 𝔑(t) = n₀, 𝔑(t³) = n₁, n_i = Σ p^{2j²+(2i+1)j}/(p²;p²)ⱼ; 𝔱 = −Σₙ p^{−n(n+1)/2}Σ_{m>n}(−1)^m p^{m²}/(p²;p²)_m. No signs of period 4 left.
+- Lemma P14 (proved): (−p;p)∞Σ c_m p^{m(m+1)/2}/(p²;p²)_m = Σ_N p^{N(N+1)/2}G_N/(p;p)_N, G_N = Σ_m [N;m]c_m.
+- (P) proved: Gauss's identity (z = −1) and Σ[N;m](−p)^m = (p;p)_N/(p²;p²)_{⌊N/2⌋}.
+- Theorem 42 = (I3) (proved): 𝔱 = (p;p²)∞Σ p^{2k²+3k+1}/((p²;p²)ₖ(1 − p^{2k+1})); finite identity Σ[N;m](−1)^{m−1}w_m = (p;p²)_j (N = 2j+1), 0 (N even), from w_{m+1} = 1 + p^m w_m.
+- Theorem 43 = (I1) (proved, given Theorems 20, 37): Step A: I(a₁/b) = (b/2)R^{1/4}P^{−1/4}[n₀(P)Θ₁(R) − c·n₀(R)Θ₁(P)]/(P²;P²)∞ (Theorem 37 + Lemma P12); Step B: M₁₂ = K[A₁(P)B₁(R) − iA₁(R)B₁(P)], K = −(c/2)R^{1/6}P^{−7/6} (Theorem 20); difference n₀(P)Ξ(R) − c·n₀(R)Ξ(P) = 0, and g = c·g′ forces g = 0 below the axis. Θ₂ from M₁₁.
+- Open: (I2) and (I4). (I2−) in base p: n₀Σp^{2j²+3j}ψ_j/(p²;p²)ⱼ − n₁Σp^{2j²+j}ψ_{j−1}/(p²;p²)ⱼ = 𝔱/p (true to p⁵⁹⁹): all the formula n₋ = ½[𝔱(R) − ρ₋𝔱(P)] still needs. Idea not tried: it is a statement about convergents of the recurrence n_i = n_{i+1} + p^{2i+3}n_{i+2}. Lemma P14 may also reduce (I2), (I4) to finite identities.
+- The consolidated document takes v60 (§1–§3) at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 
