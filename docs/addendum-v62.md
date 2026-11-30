@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of `addendum-v61.md` §5: the identity (I4) of v59, the last of the five. Result: no proof. What is here: the proved solution G\* of Theorem 46 in a form without Wronskians; (I4) with the function B removed, as a relation between two of our series and the single mock theta function μ at two arguments; and a record of what was tried. Scripts and output are in `psi_star/v62/`.
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v63.md` reports a literature search. The identity (B) of §2 follows from a published relation of Gordon and McIntosh and two classical theta identities (Proposition B there; proved, given that relation), so the equivalence of (I4) and (I4′) no longer rests on a power-series check. No source was found for (I4′). With the eighth-order function U₀ it reads s₀ − Δ = 2U₀(t²)/Π² − Π·U₀(−t) − (t;t)²∞(t⁴;t⁴)¹⁰∞/((t²;t²)⁷∞(t⁸;t⁸)⁴∞).
+
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order, or numerics; no proof), **derivation** (a short argument from verified statements), **literature (as read)**.
 
 Notation of v59–v61: variable t; Π = (−t;t²)∞; 𝔱, s₀ the tail series; S[θ]; Δ = S[θ]/(Π·(t²;t²)∞); V_±; 𝐪₀ (the ψ-weighted vector of Theorem 40); Ω₀ = [μ(t²) − 4A(−t²) − 4t·B_o(t)]/(4Π²); W\* = Ω₀ + Δ; W = s₀ + Π·(¼μ(−t) − A(t)); μ, A, B McIntosh's second-order functions.

@@ -1,0 +1,21 @@
+part a, to q^300:
+  (K5) mu(q^4) + 2qB(q) = eta quotient: True
+  (K7) (B(q) + B(-q))/2 = (q^4;q^4)^5/(q^2;q^2)^4: True
+  (AL) mu(q) = 2 (q;q^2)/(q^2;q^2) sum q^(2n^2+n)/(1+q^(2n)): True
+  (T)  theta identity: True
+  U_0 - 2U_1 = mu: True
+  U_0 + 2U_1 = (q^2;q^2)^8/((q;q)^3 (q^4;q^4)^4): True
+  Garvan-Nath: qB(q) = -U_0(q^4) + (q^8)^6 (q^16)/((q^2)^2 (q^4)^2 (q^32)^2) + q (q^4)^5/(q^2)^4: True
+  Andrews: mu(q) + 4A(-q) = (q;q)^5/(q^2;q^2)^4: True
+  (B) of v62 (to t^149): True
+  4 Pi^2 Omega_0 = 4 mu(t^2) - 2 (t^2;t^4)^5 (t^4;t^4) - Pi^8 (t^2;t^2) (to t^149): True
+  phi(q) = phi(q^4) + 2q psi(q^8): True
+  phi(q)^2 + phi(-q)^2 = 2 phi(q^2)^2: True
+  phi(q) = (q^2)^5/((q)^2 (q^4)^2), psi(q) = (q^2)^2/(q): True True
+  Kang: sum q^(2n) (q;q^2)_n/(-q^2;q^2)_n^2 = 2 S_1(q) - (q;q^2)/(-q^2;q^2)^2 S_3(q): True
+  (I4'') s0 - Delta = 2 U_0(t^2)/Pi^2 - Pi U_0(-t) - (t)^2 (t^4)^10/((t^2)^7 (t^8)^4): True
+  (I4') of v62, for comparison: True
+part b: Appell-Lerch forms (Hickerson-Mortenson, as read), |difference|:
+  q = 0.3  A, B, mu, U_0, U_1: 0.0, 7.89e-31, 9.86e-31, 3.94e-31, 4.93e-32
+  q = (0.2 + 0.35j)  A, B, mu, U_0, U_1: 4.93e-32, 9.86e-32, 4.41e-31, 9.86e-32, 2.03e-31
+  q = (-0.4 + 0.1j)  A, B, mu, U_0, U_1: 8.72e-32, 1.23e-31, 1.97e-31, 9.87e-32, 4.97e-32

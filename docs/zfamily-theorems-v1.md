@@ -120,6 +120,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **Three of the five identities are proved (v60).** In the base p = −t the Nahm-type sums of the sign twist are one series h(z) = Σ z^m p^{m(m+1)/2}/(p²;p²)_m at z = ∓1 and ∓1/p. Lemma P14 turns sums over (p²;p²)_m into Gaussian binomial sums; with it the product formulas are Gauss's identity, and Theorem 42 holds: the tail series is t(R) = (p;p²)∞Σ p^{2k²+3k+1}/((p²;p²)ₖ(1 − p^{2k+1})), p = −R. Theorem 43 (given Theorems 20, 37): the sums weighted with partial sums of Σ t^{−n²} are φB₁/(−t;t²)∞ and φB₀/(−t;t²)∞, because the two theorems are two formulas for the same state integrals.
 - **The rigid half is a theorem (v61).** Theorem 44 proves the fourth identity, (I2), by a Wronskian of sequences that satisfy the recurrence n_i = n_{i+1} + p^{2i+3}n_{i+2} with explicit sources. Theorem 45 (given Theorems 20, 37, 38; no literature): for Im τ < 0, n₋ = ½[t(R) − ρ₋t(R̃)] and n₊ + ρ₊n₊′ = 0, so N + M·N′ = t(R)·V₋(R); these are Observation S1 of v57 and Observation T of v39. Theorem 46 (given also two formulas quoted by McIntosh): N = G\*(R) − M·G\*(R̃) with G\* = ½t·V₋ + ½W\*·V₊, W\* = [μ(t²) − 4A(−t²) − 4t·B_odd(t)]/(4(−t;t²)²∞) + S[θ]/((−t;t²)∞(t²;t²)∞). Open: W\* = s₀ + (−t;t²)∞(¼μ(−t) − A(t)), the identity (I4) of v59, which is what Observation S2 in the form of v57, v58 still needs.
 - **The proved solution in simple form; the last identity is open (v62).** G\* = 𝐪₀/(−R;R²)∞ + ½Ω₀·V₊, with 𝐪₀ the vector of ψ-weighted sums of Theorem 40 and Ω₀ = [μ(t²) − 4A(−t²) − 4t·B_odd(t)]/(4(−t;t²)²∞). The open identity (I4), with B removed: s₀ − Δ = μ(t²)/Π² − ½Π·μ(−t) − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² (true to order 400; not proved).
+- **The identity for B from the literature; the open identity with U₀ (v63).** Given Gordon and McIntosh's relation μ(q⁴) + 2q·B(q) = (q²;q²)∞(q⁴;q⁴)³∞(q⁸;q⁸)∞/((q;q)²∞(q¹⁶;q¹⁶)²∞) and Andrews' relation, Ω₀ = μ(t²)/Π² − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² − ¼Π⁶(t²;t²)∞ (Proposition B, Corollary B): the function B drops out. With the eighth-order function U₀ the open identity reads s₀ − Δ = 2U₀(t²)/Π² − Π·U₀(−t) − (t;t)²∞(t⁴;t⁴)¹⁰∞/((t²;t²)⁷∞(t⁸;t⁸)⁴∞) (true to order 300; not proved; no source found).
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -1708,7 +1709,7 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–46)
+## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–46, Proposition B)
 
 Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56 evaluate the kernel integrals of all types and the state integrals below the axis for general z. v57, at the end of this part, uses these entries for the sign twist at the fixed point: an explicit rigid half and a free half that is the mock partner of a false theta function (numerical); v58 identifies the partner as the second-order mock theta function ¼μ(−R) − A(R) (Theorem 39); v59 reduces the two observations of v57 to five identities between power series (Theorems 40, 41), v60 and v61 prove four of them (Theorems 42–44), and with them the rigid half of v57 and the solvability statement of v39 are theorems and the law has a proved q-series solution (Theorems 45, 46); the fifth identity is verified, not proved (v62 gives it a simpler form and the solution in the form 𝐪₀/(−R;R²)∞ + ½Ω₀V₊). For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
@@ -2993,6 +2994,64 @@ This is also what Theorem 40 shows directly: in N = ν·b·{Λ·𝐧 − i·𝐪
 In components, in the base p = −R of v60, v61: G\*₁ = ½Ω₀·A₁ − Ψ₀/Π and G\*₂ = −(p/2)·Ω₀·A₀ + p²·Ψ₁/Π with Ψ₀ = Σ_j p^{2j²+j}ψ_{j−1}/(p²;p²)ⱼ, Ψ₁ = Σ_j p^{2j²+3j}ψ_j/(p²;p²)ⱼ.
 
 Check: §3 line b.
+
+*From `docs/addendum-v63.md`, notation; text unchanged.*
+
+Notation of v59–v62: variable t; Π = (−t;t²)∞; s₀ the tail series with the signs ε; S[θ]; Δ = S[θ]/(Π·(t²;t²)∞); Ω₀ = [μ(t²) − 4A(−t²) − 4t·B_o(t)]/(4Π²); W = s₀ + Π·(¼μ(−t) − A(t)); μ, A, B McIntosh's second-order functions, B(x) = B_e(x²) + x·B_o(x²). In this addendum e_k = (q^k;q^k)∞ (in §2: in the variable t), φ(q) = Σ_{n∈ℤ} q^{n²}, ψ(q) = Σ_{n≥0} q^{n(n+1)/2}, and
+
+  U₀(q) = Σ_{n≥0} q^{n²}(−q;q²)ₙ/(−q⁴;q⁴)ₙ,  U₁(q) = Σ_{n≥0} q^{(n+1)²}(−q;q²)ₙ/(−q²;q⁴)ₙ₊₁
+
+are the eighth-order mock theta functions of Gordon and McIntosh.
+
+*From `docs/addendum-v63.md`, §1–§2; text unchanged.*
+
+### [v63 §1] The identity (B)
+
+**(K5) (literature (as read): Gordon–McIntosh, survey, eq. (5.2), as cited in [K, (2.5)]; corrected as in Summary 2; verified to q³⁰⁰).**
+
+  μ(q⁴) + 2q·B(q) = E(q),  E = e₂·e₄³·e₈/(e₁²·e₁₆²).
+
+**Proposition B (proved, given (K5)).** μ(t²) + 2t·B_o(t) = ½(−t;t²)⁸∞(t²;t²)∞ + ½(t²;t⁴)⁵∞(t⁴;t⁴)∞, and B_e(x) = (x²;x²)⁵∞/(x;x)⁴∞.
+
+*Proof.* Classical: φ(q) = e₂⁵/(e₁²e₄²) and ψ(q) = e₂²/e₁ (Jacobi's triple product). Splitting the sum for φ(q) by the parity of n gives φ(q) = φ(q⁴) + 2q·ψ(q⁸). So
+
+  1/e₁² = φ(q)·e₄²/e₂⁵ = e₈⁵/(e₂⁵e₁₆²) + 2q·e₄²e₁₆²/(e₂⁵e₈),
+
+and E(q) = e₄³e₈⁶/(e₂⁴e₁₆⁴) + 2q·e₄⁵/e₂⁴, the first term even in q and the second odd. Since μ(q⁴) is even, the odd part of (K5) is 2q·B_e(q²) = 2q·e₄⁵/e₂⁴, which is the second statement. The even part is μ(q⁴) + 2q²·B_o(q²) = e₄³e₈⁶/(e₂⁴e₁₆⁴). Put t = q² and write e_k in the variable t:
+
+  μ(t²) + 2t·B_o(t) = e₂³e₄⁶/(e₁⁴e₈⁴) = (e₂⁵/e₄⁴)·φ(t²)²/φ(−t)²,
+
+with φ(t²) = e₄⁵/(e₂²e₈²) and φ(−t) = e₁²/e₂. The substitution a = u + v, b = u − v in Σ_{a+b even} q^{a²+b²} gives φ(q)² + φ(−q)² = 2φ(q²)². So
+
+  μ(t²) + 2t·B_o(t) = ½(e₂⁵/e₄⁴)·[φ(t)²/φ(−t)² + 1] = ½·e₂¹⁷/(e₁⁸e₄⁸) + ½·e₂⁵/e₄⁴,
+
+and (−t;t²)∞ = e₂²/(e₁e₄), (t²;t⁴)∞ = e₂/e₄. ∎
+
+**Corollary B (proved, given (K5) and Andrews' relation μ(q) + 4A(−q) = (q;q²)⁵∞(q²;q²)∞).**
+
+1. (B) of v62: 4t·B_o(t) = (−t;t²)⁸∞(t²;t²)∞ − μ(t²) + 4A(−t²).
+2. Ω₀ = μ(t²)/Π² − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² − ¼Π⁶(t²;t²)∞.
+3. (I4) of v59 is equivalent to (I4′) of v62.
+
+*Proof.* Andrews' relation at q = t² is 4A(−t²) = (t²;t⁴)⁵∞(t⁴;t⁴)∞ − μ(t²); insert it in the Proposition for 1, and 1 in the definition of Ω₀ for 2. For 3: Andrews' relation at q = −t gives Π·(¼μ(−t) − A(t)) = ½Π·μ(−t) − ¼Π⁶(t²;t²)∞; then (I4), W − Δ = Ω₀, reads s₀ − Δ = μ(t²)/Π² − ½Π·μ(−t) − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π². ∎
+
+The second statement of the Proposition is [K, (2.7)]. A second route to (B), not used: the 2-dissection of B in [GN] (as read: q·B(q) = −U₀(q⁴) + e₈⁶e₁₆/(e₂²e₄²e₃₂²) + q·e₄⁵/e₂⁴; verified to q³⁰⁰) with μ = 2U₀ − e₂⁸/(e₁³e₄⁴).
+
+### [v63 §2] The open identity with U₀
+
+**Relations (verified to q³⁰⁰).** U₀ − 2U₁ = μ (McIntosh; from memory) and U₀ + 2U₁ = e₂⁸/(e₁³e₄⁴); so μ = 2U₀ − e₂⁸/(e₁³e₄⁴). The last relation is also the difference of the Appell–Lerch forms of μ and U₀ below (literature (as read)).
+
+**(I4″) (verified to t³⁰⁰; not proved).** s₀ − Δ = 2·U₀(t²)/Π² − Π·U₀(−t) − e₁²e₄¹⁰/(e₂⁷e₈⁴).
+
+*Equivalence with (I4′), given the relation for μ.* At q = t² the theta term of μ is e₄⁸/(e₂³e₈⁴). At q = −t, with (−t;−t)∞ = e₂³/(e₁e₄), it is e₁³e₄³/(e₂·e₄⁴) = e₁³/(e₂e₄). So ½Π·[theta term of μ(−t)] = ½·e₁²e₂/e₄², and this equals ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² = ½(e₂⁵/e₄⁴)(e₁²e₄²/e₂⁴). The two cancel in (I4′), and the term left is −e₄⁸/(e₂³e₈⁴Π²) = −e₁²e₄¹⁰/(e₂⁷e₈⁴). ∎
+
+In the same way W = s₀ + Π·U₀(−t) − ½e₁²e₂/e₄² − ¼Π⁶e₂ and Ω₀ = 2U₀(t²)/Π² − e₁²e₄¹⁰/(e₂⁷e₈⁴) − ½e₁²e₂/e₄² − ¼Π⁶e₂ (given (K5), Andrews' relation and the relation for μ).
+
+**Appell–Lerch forms (literature (as read): [HM] as quoted in [CLY], [M2]; each verified to 30 digits at three q).** With j(z;q) = (z;q)∞(q/z;q)∞(q;q)∞ and m(x,q,z) = −z·j(z;q)^{−1}·Σ_{r∈ℤ} (−1)^r q^{r(r+1)/2} z^r/(1 − x·z·q^r):
+
+  A(q) = −m(q, q⁴, q²),  B(q) = −q^{−1}·m(1, q⁴, q³),  μ(q) = 4m(−q, q⁴, −1) − e₂⁸/(e₁³e₄⁴),  U₀(q) = 2m(−q, q⁴, −1),  U₁(q) = −m(−q, q⁴, −q²).
+
+So U₀(q) = Σ_{r∈ℤ} q^{2r(r+1)}/(1 − q^{4r+1}) / ((−q⁴;q⁴)²∞(q⁴;q⁴)∞), and (I4″) says that s₀ − Δ is 4m(−t², t⁸, −1)/Π² − 2Π·m(t, t⁴, −1) minus a theta quotient. The two Appell–Lerch sums have different bases; this is the statement of v62 §3 that s₀ − Δ has two shadows.
 
 ---
 

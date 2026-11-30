@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v62)
+# Handoff: ψ\* modularity project (state after addendum v63)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -179,6 +179,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Material: s₀ = ΠΣ_N p^{(N+1)(N+2)/2}H_N/((p;p)_N(1 − p^{N+1})) (Galois numbers; to p⁴⁰⁰); everything in v59–v61 is a value or moment of 𝔉(u, v) = Σ p^{(a+b)(a+b+1)/2}uᵃvᵇ/((p;p)_a(p;p)_b): n_I = 𝔉(−pᴵ, pᴵ), 𝔱/Π = Σ pᴵ𝔉(−pᴵ, pᴵ), s₀/Π = Σ pᴵ𝔉(pᴵ, pᴵ), A₁/Π = 𝔉(−1, 1), B₁/Π = 𝔉(1, 1).
 - Tried without result: Lemma P14 / Wronskian (need μ in the same kind of series); s₀ through n_I; splitting into separate identities for s₀ and Δ; the modular route (the law of s₀ − Δ is equivalent to S2; e(R) = ρ₊e(P) does not force e = 0). Not tried: Hecke-type double sums, Appell–Lerch forms with Hickerson–Mortenson, a literature search for (B).
 - The consolidated document takes v62 §1 at the end of Part 11.
+
+**Addendum v63 (30 Nov 2026; literature search for (I4′), (B)).** `docs/addendum-v63.md`, script `psi_star/v63/lit_check.py`. Not yet checked by the second instance.
+- Proved, given (K5) μ(q⁴) + 2qB(q) = e₂e₄³e₈/(e₁²e₁₆²) (Gordon–McIntosh survey (5.2) as cited by Kang, Korean J. Math. 25 (2017), (2.5); e_k = (q^k;q^k)∞) and Andrews' relation: Proposition B, μ(t²) + 2tB_o(t) = ½Π⁸(t²;t²)∞ + ½(t²;t⁴)⁵∞(t⁴;t⁴)∞, hence (B) of v62, Ω₀ = μ(t²)/Π² − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² − ¼Π⁶(t²;t²)∞, and (I4) ⟺ (I4′). The proof uses only φ(q) = φ(q⁴) + 2qψ(q⁸) and φ(q)² + φ(−q)² = 2φ(q²)².
+- Caution: in Kang's paper as read by the page reader, e₈ of (K5) is in the denominator; the power series require the numerator (to q³⁰⁰). Not settled whether misprint or reading error; the survey itself was not read.
+- Verified, not proved: (I4″) s₀ − Δ = 2U₀(t²)/Π² − Π·U₀(−t) − e₁²e₄¹⁰/(e₂⁷e₈⁴) (e_k in t; to t³⁰⁰), equivalent to (I4′) given μ = 2U₀ − e₂⁸/(e₁³e₄⁴). U₀(q) = 2m(−q, q⁴, −1) = Σ_{r∈ℤ} q^{2r(r+1)}/(1 − q^{4r+1})/((−q⁴;q⁴)²∞(q⁴;q⁴)∞).
+- Literature (as read; each formula checked): Appell–Lerch forms of A, B, μ, U₀, U₁ (Hickerson–Mortenson, quoted in arXiv:2601.01848, 2209.13472); the 2-dissection of B (Garvan–Nath, arXiv:2603.24646); μ(q) = 2(q;q²)∞/(q²;q²)∞·Σ q^{2n²+n}/(1 + q^{2n}); Kang's formula for μ at 1/q. Kang's formulas for A, B at 1/q, as read, are not the termwise images of our series (not followed up).
+- Not found: any source for (I4′)/(I4″), for s₀ with Galois numbers, or for sums like S[θ].
+- Not tried: an Appell–Lerch form of s₀ − Δ (Hickerson–Mortenson calculus); reading (K5) at its source.
+- The consolidated document takes v63 §1–§2 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 
