@@ -32,6 +32,10 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | A. Dabholkar, S. Murthy, D. Zagier, *Quantum black holes, wall crossing, and mock modular forms*, arXiv:1208.4074v2 | Opus, 30 Nov: §1.1, §7.1–7.2, §8.2, §9.5 (PDF from Mario); `related-dual-false-theta.md` | Q₃₀'s theta decomposition uses the classes and signs of Garvan's χ₆₀; its coefficients are χ₀, χ₁; physics not read |
 | S. Zwegers, *Mock theta functions*, PhD thesis, Utrecht 2002, arXiv:0807.4834 | Opus, 30 Nov: §4.2 (R_{a,b}), §4.4 (Lemma 4.11, Prop. 4.13, F_{5,2}, G_{5,2}), §4.5; note in addendum-v51 | Prop. 4.13 block (φ₀, φ₁) = Theorem 28 / Corollary B of v51, same normalisation (3·10⁻²⁵); χ₀, χ₁ not treated there |
 | E. T. Mortenson, *On Ramanujan's lost notebook and new tenth-order like identities for second-, sixth-, and eighth-order mock theta functions*, arXiv:2209.13472v3 | Opus, 30 Nov: (1.7), §2 (2.1)–(2.10) (PDF from Mario); note in addendum-v58 | the second-order A, B, μ as Appell functions m(x, z; q⁴); y of v58 is m(q, −1; q⁴) + m(q, q²; q⁴) − ¼ theta quotient |
+| S.-Y. Kang, *Quantum modularity of mock theta functions of order 2*, Korean J. Math. 25 (2017) 87–97 | Fable, v63: (2.5) = Gordon–McIntosh's (K5), (2.7), (4.3), through a page reader | (K5) came back with (q⁸;q⁸)∞ in the denominator; the power series need it in the numerator (confirmed by Opus, `psi_star/v64/check_v62_64.py`); misprint or reading error not settled |
+| F. Garvan, H. Nath, *2- and 3-dissections of second-, sixth-, and eighth-order mock theta functions*, arXiv:2603.24646 | Fable, v63 (page reader): the 2-dissection of B | |
+| X. Cai, E. H. Liu, O. X. M. Yao, *Some identities on the second order mock theta functions*, arXiv:2601.01848 | Fable, v63 (page reader): Appell–Lerch forms of A, B, μ quoted from Hickerson–Mortenson | |
+| arXiv:2112.13482 | Fable, v63, v64 (page reader): the Lambert series (AL) of μ, used by Theorem 48 | (AL) checked to q³⁰⁰ by Fable and Opus |
 | L. Wang, *Parity of coefficients of mock theta functions*, arXiv:2007.03664 | Opus: §5 read online for `related-arithmetic.md` §4 | not uploaded; arXiv is open |
 
 ## 2. Wanted
@@ -40,7 +44,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 
 | # | reference | what depends on it | what reading it settles |
 |---|---|---|---|
-| A2 | B. Gordon, R. J. McIntosh, *A survey of classical mock theta functions* (2012), the fifth-order section around p. 118 | Theorem 17 uses the law of χ₀, χ₁ as quoted in arXiv:2604.20034; Theorem 28 for φ₀, φ₁ | the comparison from the primary source |
+| A2 | B. Gordon, R. J. McIntosh, *A survey of classical mock theta functions* (2012), the fifth-order section around p. 118, and §5 (second and eighth order) | Theorem 17 uses the law of χ₀, χ₁ as quoted in arXiv:2604.20034; Theorem 28 for φ₀, φ₁; Theorem 48 (v64) uses (K5), eq. (5.2) there, as quoted by Kang | the comparison from the primary source; the position of (q⁸;q⁸)∞ in (K5) |
 | A3 | H. Das, *Congruences between the coefficients of certain mock theta functions*, J. Math. Anal. Appl. 543 (2025), doi:10.1016/j.jmaa.2024.128913 | whether the mod-4 pattern of `related-arithmetic.md` §4 is new | reported by a second model to treat orders 2, 3, 6, 8 only (secondhand) |
 
 **B. Accessible in principle; quoted from memory or not yet read**
@@ -57,6 +61,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | B8 | the transformation of the Rogers–Ramanujan pair under τ ↦ −1/τ ((Q1) of v24; classical, from memory; consequences checked to 10⁻³⁰) | Proposition M (v35), Theorem 17 | the formula as printed |
 | B13 | R. J. McIntosh, *Second order mock theta functions*, Canad. Math. Bull. 50 (2007) | Fable read it for v58 through an automatic text extraction (garbled exponents reported); the formula (L) and McIntosh's (2), (9) were then checked numerically | a clean reading of §2 (the three transformation formulas, which McIntosh corrects from Andrews 1981) |
 | B14 | G. E. Andrews, *Mordell integrals and Ramanujan's "lost" notebook*, Lecture Notes in Math. 899 (1981) | the original of (L), used by Theorem 39 (v58) as quoted by McIntosh | (L) as printed (McIntosh says some of Andrews' formulas are stated incorrectly) |
+| B15 | D. Hickerson, E. Mortenson, *Hecke-type double sums, Appell–Lerch sums, and mock theta functions I*, arXiv:1208.1421 | the Appell–Lerch forms of A, B, μ, U₀, U₁ in v63 (quoted secondhand from Cai–Liu–Yao and Mortenson); a natural setting for Theorem 47 of v64 | the forms as printed; whether Theorem 47 is a known Appell–Lerch identity |
 | B9 | G. N. Watson, *The mock theta functions (2)*, Proc. London Math. Soc. (2) 42 (1937) | no longer needed for v30 (Andrews–Garvan quote it) | the original, for completeness |
 
 ## 3. How to update
