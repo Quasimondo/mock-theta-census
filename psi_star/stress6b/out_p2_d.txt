@@ -1,0 +1,15 @@
+
+(d) Corollary H below the axis: F(u) + c(u) F(-1/u) = N2(u), F = sum (-2/m) e^{-pi i m^2 u/8}, Im u < 0; c principal
+    (= continuation across the positive real axis); N2 by Lemma P11 (i) on a turned ray (continued across the positive
+    real axis). Also the q-series y = mu(-q)/4 - A(q) summed outside the disc (|R| > 1) in the same law, as a control.
+   u = (0.4 - 0.7j)   |N2| = 0.915     Cor H vs period integral 5.09e-26  vs ray (angle 1.05) 3.26e-26  [1 s]
+   u = (1.5 - 0.05j)  |N2| = 0.6367    Cor H vs period integral 5.09e-25  vs ray (angle 0.794) 4.82e-25  [1 s]
+   u = (0.3 - 0.02j)  |N2| = 0.8966    Cor H vs period integral 3.97e-25  vs ray (angle 0.802) 3.91e-25  [1 s]
+   u = (4.0 - 3.0j)   |N2| = 0.4574    Cor H vs period integral 4.47e-26  vs ray (angle 0.946) 2.88e-26  [1 s]
+   u = (-0.4 - 0.7j)  |N2| = 1.206     Cor H vs period integral 3.39e-26  vs ray (angle 1.31) 1.56e-26  [1 s]
+   u = (-1.5 - 0.05j) |N2| = 2.883     Cor H vs period integral 9.66e-26  vs ray: angle would exceed pi/2 - 0.02 [0 s]
+   u = (-0.3 - 0.02j) |N2| = 2.31      Cor H vs period integral 1.53e-25  vs ray: angle would exceed pi/2 - 0.02 [0 s]
+   u = (-4.0 - 3.0j)  |N2| = 1.012     Cor H vs period integral 1.43e-26  vs ray (angle 1.41) 9.88e-27  [1 s]
+   u = (0.02 - 0.03j) |N2| = 1.037     Cor H vs period integral 2.94e-26  vs ray (angle 1.03) 1.79e-26  [1 s]
+   u = (-0.02 - 0.03j) |N2| = 1.037     Cor H vs period integral 2.5e-26   vs ray (angle 1.33) 3.58e-26  [1 s]
+   u = (-1.0 - 0.2j)  |N2| = 0.8206    Cor H vs period integral 0.0       vs ray: angle would exceed pi/2 - 0.02 [0 s]

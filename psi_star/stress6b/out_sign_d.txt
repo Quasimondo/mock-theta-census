@@ -1,0 +1,22 @@
+(d) points near the real axis, with N, M from my Theorems 37, 38 (thm3738.py) instead of the round-4 lines
+Priority 1: the sign twist below the axis with my own N, M (round-4 quadratures of the kernel and state integrals,
+independent of Theorems 20, 37, 38). At each tau (Im tau < 0), R = e^{-pi i tau}, P = R~ = e^{pi i/tau}, powers
+R^a = e^{-pi i a tau}, P^a = e^{pi i a/tau}; c(tau) = e^{pi i/4} tau^{-1/2} principal (the branch v57 uses):
+ eig+/-  : |M V+-(P) - rho+- V+-(R)| / |rho V(R)|, rho+ = i c (R/P)^{1/6}, rho- = c (R/P)^{1/6}
+ S1      : |N + M N' - t(R) V-(R)| / |N + M N'|           (Theorem 45)
+ n-      : |n- - (t(R) - rho- t(P))/2| / |n-|             (Theorem 41/45, N = n+ V+ + n- V-)
+ T       : |n+ + rho+ n+'| / |n+|                          (Observation T of v39)
+ S2      : n+ against s0(R)/2 - rho+ s0(P)/2 + R^{1/8}(-R;R^2) k2 Pi2(tau)/2, Pi2 by own quadrature   (v57 S2 / Thm 52)
+ T50     : |N - G(R) + M G(P)| / |N|, G = t V-/2 + [s0 + (-R;R^2) m(1,-R,-1)] V+/2           (Theorem 50)
+ T39     : the same with y = mu(-R)/4 - A(R) (Theorem 39's Y; equal to m(1,-R,-1) by Andrews' relation + (AL))
+ princ   : T50 with principal powers R^{1/6}, P^{1/6} (only where it differs: the branch pitfall)
+
+dps = 20
+   tau = (1.5 - 0.06j)    |R| = 0.828 |P| = 0.920  eig+ 5.04e-21  eig- 1.09e-20  rho-rho-'+1 1.6e-21  S1 9.43e-20  n- 1.38e-18  T 7.65e-20  S2 1.11e-18  T50 1.71e-18  T39 1.51e-18  princ: eig- 1.0  [28 s]
+   tau = (2.0 - 0.1j)     |R| = 0.730 |P| = 0.925  eig+ 9.95e-20  eig- 5.11e-20  rho-rho-'+1 1.1e-22  S1 4.85e-20  n- 4.21e-18  T 4.73e-20  S2 7.91e-18  T50 5.07e-17  T39 4.24e-17  princ: eig- 1.0  [29 s]
+   tau = (0.5 - 0.02j)    |R| = 0.939 |P| = 0.778  eig+ 1.06e-19  eig- 7.32e-20  rho-rho-'+1 2.0e-21  S1 3.24e-18  n- 6.16e-18  T 2.67e-19  S2 5.27e-18  T50 1.8e-16  T39 1.97e-16  princ: eig- 1.0  [33 s]
+   tau = (-0.5 - 0.03j)   |R| = 0.910 |P| = 0.687  eig+ 3.19e-20  eig- 2.01e-20  rho-rho-'+1 1.4e-21  S1 1.44e-19  n- 8.91e-20  T 3.06e-19  S2 1.26e-18  T50 3.73e-18  T39 1.27e-18  princ: eig- 1.0  [29 s]
+   tau = (-2.0 - 0.05j)   |R| = 0.855 |P| = 0.962  eig+ 1.61e-18  eig- 1.36e-18  rho-rho-'+1 2.2e-21  S1 1.39e-18  n- 1.03e-17  T 1.24e-18  S2 1.7e-17  T50 5.4e-14  T39 5.41e-14  princ: eig- 1.0  [33 s]
+   tau = (-1.0 - 0.02j)   |R| = 0.939 |P| = 0.939  eig+ 2.76e-10  eig- 1.33e-10  rho-rho-'+1 2.0e-21  S1 8.91e-11  n- 1.35e-11  T 5.82e-10  S2 2.26e-10  T50 6.86e-11  T39 6.86e-11  [33 s]
+   tau = (0.9 - 0.01j)    |R| = 0.969 |P| = 0.962  eig+ 2.28e-20  eig- 2.73e-20  rho-rho-'+1 2.4e-21  S1 7.26e-19  n- 9.84e-18  T 1.4e-19  S2 1.99e-18  T50 3.55e-18  T39 3.56e-18  princ: eig- 1.0  [42 s]
+   tau = (8.0 - 0.3j)     |R| = 0.390 |P| = 0.985  eig+ 3.16e-20  eig- 2.06e-20  rho-rho-'+1 1.5e-21  S1 5.61e-20  n- 3.84e-18  T 6.91e-20  S2 9.18e-18  T50 1.2e-17  T39 1.19e-17  princ: eig- 1.73  [63 s]

@@ -1,0 +1,21 @@
+Priority 1: the sign twist below the axis with my own N, M (round-4 quadratures of the kernel and state integrals,
+independent of Theorems 20, 37, 38). At each tau (Im tau < 0), R = e^{-pi i tau}, P = R~ = e^{pi i/tau}, powers
+R^a = e^{-pi i a tau}, P^a = e^{pi i a/tau}; c(tau) = e^{pi i/4} tau^{-1/2} principal (the branch v57 uses):
+ eig+/-  : |M V+-(P) - rho+- V+-(R)| / |rho V(R)|, rho+ = i c (R/P)^{1/6}, rho- = c (R/P)^{1/6}
+ S1      : |N + M N' - t(R) V-(R)| / |N + M N'|           (Theorem 45)
+ n-      : |n- - (t(R) - rho- t(P))/2| / |n-|             (Theorem 41/45, N = n+ V+ + n- V-)
+ T       : |n+ + rho+ n+'| / |n+|                          (Observation T of v39)
+ S2      : n+ against s0(R)/2 - rho+ s0(P)/2 + R^{1/8}(-R;R^2) k2 Pi2(tau)/2, Pi2 by own quadrature   (v57 S2 / Thm 52)
+ T50     : |N - G(R) + M G(P)| / |N|, G = t V-/2 + [s0 + (-R;R^2) m(1,-R,-1)] V+/2           (Theorem 50)
+ T39     : the same with y = mu(-R)/4 - A(R) (Theorem 39's Y; equal to m(1,-R,-1) by Andrews' relation + (AL))
+ princ   : T50 with principal powers R^{1/6}, P^{1/6} (only where it differs: the branch pitfall)
+
+dps = 20
+   tau = (0.05 - 0.05j)   |R| = 0.855 |P| = 0.000  eig+ 1.17e-20  eig- 9.66e-21  rho-rho-'+1 1.7e-21  S1 2.36e-19  n- 2.27e-19  T 2.57e-20  S2 2.36e-19  T50 1.22e-17  T39 1.63e-17  princ: eig- 1.0  [7 s]
+   tau = (-0.04 - 0.06j)  |R| = 0.828 |P| = 0.000  eig+ 1.56e-20  eig- 1.58e-20  rho-rho-'+1 1.8e-21  S1 4.77e-19  n- 4.53e-19  T 7.39e-20  S2 4.65e-19  T50 2.91e-17  T39 3.67e-17  princ: eig- 1.73  [6 s]
+   tau = (0.02 - 0.1j)    |R| = 0.730 |P| = 0.000  eig+ 1.04e-20  eig- 1.43e-20  rho-rho-'+1 1.3e-21  S1 2.4e-20  n- 7.15e-21  T 9.96e-20  S2 4.37e-20  T50 3.3e-18  T39 3.9e-18  princ: eig- 1.0  [3 s]
+   tau = (3.0 - 4.0j)     |R| = 0.000 |P| = 0.605  eig+ 7.09e-21  eig- 8.07e-21  rho-rho-'+1 1.0e-21  S1 1.03e-17  n- 8.99e-21  T 1.43e-20  S2 3.71e-21  T50 2.23e-19  T39 1.36e-20  princ: eig- 1.73  [3 s]
+   tau = (-5.0 - 2.0j)    |R| = 0.002 |P| = 0.805  eig+ 3.33e-20  eig- 2.68e-20  rho-rho-'+1 1.0e-21  S1 3.33e-19  n- 2.13e-20  T 6.97e-21  S2 7.65e-21  T50 4.96e-20  T39 3.22e-20  princ: eig- 1.73  [6 s]
+   tau = (8.0 - 1.0j)     |R| = 0.043 |P| = 0.953  eig+ 1.36e-20  eig- 1.36e-20  rho-rho-'+1 2.4e-21  S1 1.95e-20  n- 1.67e-18  T 2.43e-20  S2 1.7e-18  T50 1.98e-17  T39 1.97e-17  princ: eig- 1.73  [504 s]
+   tau = (-8.0 - 1.5j)    |R| = 0.009 |P| = 0.931  eig+ 5.38e-20  eig- 6.02e-20  rho-rho-'+1 2.1e-21  S1 9.6e-20  n- 1.32e-19  T 1.34e-20  S2 1.27e-19  T50 1.29e-19  T39 1.32e-19  princ: eig- 1.73  [104 s]
+   tau = (12.0 - 0.5j)  N, M: line too long (N = 575821)
