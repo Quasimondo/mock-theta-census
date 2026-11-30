@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open items 2 and 3 of `addendum-v69.md` §4. Results: each of the two laws of Theorem 16 of v24 leaves exactly one free constant, with an explicit modular pair (Theorem 59), and one constant term fixes it (Theorem 60). The modular pair is the generator u of v69 (Corollary K). The functions φ₀(r), φ₁(r) stay bounded at r = −1, and this singles out the pair among all solutions of its own law (Theorem 61). Scripts and output are in `psi_star/v70/`.
 
+**Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v71/check_v70_71.py`, own code: Rogers–Ramanujan, η, E₂, the pair of Theorem 59, the series of Theorem 62 implemented from the text; nothing from `psi_star/v57`–`v71`; a spot check, 30 digits). Theorem 59: (H_F) for (A_h, B_h) and (H_Ψ) for (A_h, diag(1, −1)B_h) at τ = 0.3 + 0.8i, −1.2 + 0.7i, 2.1 + 1.1i (≤ 5·10⁻³⁰); the leading coefficients 3, 1 of A_h and 1, 2 of B_h. Theorem 61 numerically: φ₀(r) = 0.958, 0.990 and φ₁(r) = −0.915, −0.981 at r = −e^{−0.05}, −e^{−0.01}, tending to 1 and −1. Not checked: Theorem 60 and Corollary K beyond what the above implies; the proofs not read.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified**, **classical** (a textbook fact, quoted from memory and checked numerically here).
 
 Notation of v24, v69. Im τ > 0, q = e^{2πiτ}, t = −2πiτ, σ = −1/τ, p = e^{πiσ}; q^a = e^{2πiaτ}, p^a = e^{πiaσ}; ps(x) a power series converging for |x| < 1. s_j = sin(jπ/5), K = (2/√5)·[s₂, −s₁; s₁, s₂] (a rotation), 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂] = K·diag(1, −1). Ramanujan's fifth-order functions f₀, f₁, ψ₀, ψ₁, F₀, F₁, φ₀, φ₁ as in v24, and

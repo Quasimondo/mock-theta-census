@@ -1,0 +1,16 @@
+== v70 ==
+tau=(0.3+0.8j): (H_F) |A_h - 2(pi/t)^1/2 K B_h| = 1e-30;  (H_Psi) with diag(1,-1) B_h: 1e-30
+tau=(-1.2+0.7j): (H_F) |A_h - 2(pi/t)^1/2 K B_h| = 5e-30;  (H_Psi) with diag(1,-1) B_h: 5e-30
+tau=(2.1+1.1j): (H_F) |A_h - 2(pi/t)^1/2 K B_h| = 2e-30;  (H_Psi) with diag(1,-1) B_h: 2e-30
+A_h at tau = 6i: (A1/q^(11/60), A2/q^(-1/60)) = (3.000000+0.000000j, 1.000000+0.000000j)  (claimed 3, 1)
+B_h at sigma = 6i: (B1/p^(-1/120), B2/p^(71/120)) = (1.000000+0.000000j, 2.000000+0.000000j)  (claimed 1, 2)
+Thm 61: r = -e^-0.05: phi0 = 0.958374+0.000000j, phi1 = -0.915061+0.000000j  (limits 1, -1)
+Thm 61: r = -e^-0.01: phi0 = 0.990419+0.000000j, phi1 = -0.980747+0.000000j  (limits 1, -1)
+== v71 ==
+Thm 62, m(-R) at R = e^-0.1: m(-R)/prediction = 0.9999969753+0.0000000000j
+Thm 62, m(-R) at R = e^-0.05: m(-R)/prediction = 1.0000000000+0.0000000000j
+Thm 62, s0 at R = -e^-0.05: s0/e^(pi^2/(20 eps)) = 0.57444+0.00000j  (constant claimed sqrt2*phi/5^(1/4) = 0.584500, up to powers of eps)
+Thm 62, s0 at R = -e^-0.025: s0/e^(pi^2/(20 eps)) = 0.57943+0.00000j  (constant claimed sqrt2*phi/5^(1/4) = 0.584500, up to powers of eps)
+== related-tmin (e): sum_{n in Z} z^n q^{n(n+1)/2}(y;q)_n = sum_{k in Z} w^k q^{k^2}/(q/y;q)_k, w = -1/(zy) ==
+  |difference| = 2e-31
+  |difference| = 1e-31

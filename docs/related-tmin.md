@@ -102,3 +102,9 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 ## Scripts
 
 `psi_star/tmin/index_tmin.py [order]` (log `index_tmin_log.txt`), `psi_star/tmin/bilateral.py` (log `bilateral_log.txt`), `psi_star/tmin/README.md`.
+
+## Independent check (Claude Opus, 30 Nov 2026)
+
+- (e): Σ_{n∈ℤ} zⁿq^{n(n+1)/2}(y;q)ₙ = Σ_{k∈ℤ} w^k q^{k²}/(q/y;q)_k at two random (z, y, q): agree to 2·10⁻³¹ (`psi_star/v71/check_v70_71.py`).
+- (g) agrees with `psi_star/knot/index3d.py`, computed independently from SnapPy's gluing equations: I_Δ(0,0) = G₀, and Σ_k I_Δ(k,k)² is the index of 4₁ at (0,0) (and of m003).
+- T3, the manifold (SnapPy 3.x): m007(3,1) has volume 1.01494160641 = Im Li₂(e^{iπ/3}) (1.01494160641 to 11 digits), H₁ = ℤ/3 ⊕ ℤ/6, and is the third manifold of SnapPy's orientable closed census, after m003(−3,1) (Weeks, 0.94271) and m003(−2,3) (0.98137). So the volume statement from memory is right; that it is the manifold of [GY] is still not checked.
