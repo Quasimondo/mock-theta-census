@@ -1,0 +1,5 @@
+S to w^30 (v45); first coefficients: ['1+0sqrt5', '0+-1/40sqrt5', '69/3200+0sqrt5']
+arg w = +1.50, |w| = 1/40: k = -1.22348001916e-17             -1.0i   (size of the term relative to the primary: 3.94e-20)
+arg w = +1.50, |w| = 1/60: k = -2.51343936621e-13             -1.0i   (size of the term relative to the primary: 7.81e-30)
+arg w = -1.50, |w| = 1/40: k = -1.22348001916e-17              1.0i   (size of the term relative to the primary: 3.94e-20)
+arg w = -1.50, |w| = 1/60: k = -2.51343936621e-13              1.0i   (size of the term relative to the primary: 7.81e-30)
