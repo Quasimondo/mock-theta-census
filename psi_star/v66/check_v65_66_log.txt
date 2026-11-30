@@ -1,0 +1,8 @@
+== v65 ==
+sigma=(-0.3+0.8j): P20(a) 7e-40 (b) 9e-41; (J') 1e-41; Prop M (4 w) 5e-41; P22 4e-41, at q^1/2 2e-41; Thm 49 form 2 3e-41, form 3 3e-41; H1 = R^-1/6 f^2 Omega'/2: 3e-41
+sigma=(0.45+1.1j): P20(a) 9e-41 (b) 4e-40; (J') 3e-42; Prop M (4 w) 5e-41; P22 4e-41, at q^1/2 3e-42; Thm 49 form 2 3e-41, form 3 6e-42; H1 = R^-1/6 f^2 Omega'/2: 7e-41
+sigma=(1.2+0.7j): P20(a) 3e-41 (b) 5e-40; (J') 2e-41; Prop M (4 w) 1e-40; P22 3e-41, at q^1/2 2e-41; Thm 49 form 2 3e-41, form 3 2e-41; H1 = R^-1/6 f^2 Omega'/2: 6e-41
+== v66 ==
+u=(-0.3+0.8j): P23(a) 1e-37 (b) 3e-39; P24(i) 1e-42; (J'') 0e+00; Prop M2 (4 w) 4e-39; N2 = sqrt2 K(0) 0e+00; Thm 51 5e-41
+u=(0.45+1.1j): P23(a) 2e-39 (b) 7e-39; P24(i) 1e-42; (J'') 3e-42; Prop M2 (4 w) 1e-38; N2 = sqrt2 K(0) 0e+00; Thm 51 2e-41
+u=(1.4+0.6j): P23(a) 3e-40 (b) 6e-33; P24(i) 1e-42; (J'') 5e-41; Prop M2 (4 w) 8e-40; N2 = sqrt2 K(0) 0e+00; Thm 51 5e-41
