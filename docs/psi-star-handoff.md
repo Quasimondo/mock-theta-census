@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v52)
+# Handoff: ψ\* modularity project (state after addendum v53)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -83,17 +83,25 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 
 **v50 (30 Nov):** the sharp Habiro-ring test of `docs/related-arithmetic.md` §3.3 (Garoufalidis–Scholze–Wheeler–Zagier, arXiv:2412.04241; the paper was not readable in the session, the prediction is taken from the other instance's report). **Tool `psi_star/v50/habiro_lib.py`:** saddle series f(h) = 1 + a₁h + … of Σ sᵏQ^{Ak²/2+Bk}Π(c Q^{a+k};Q)_∞ from `roots.series` (v48) at 6000 bits, exact coefficients in ℚ(√−3) or ℚ(√5) by continued fractions from 1200 digits (denominators ≤ 114 digits at order 30), re-expansion in u = q − 1 (h = −log(1+u)), primes in denominators. **Results (order 30):** figure-eight knot (validation; a₁ = 1/12 + 11√−3/216, f(h)f(−h) = 1 − u²/27 + u³/27 − 4u⁴/243 …, powers of 3 only); R₀, R₁ (ψ₁\*, ψ₀\*; a₁ = −1/24 + √−3/54, 7/24 + √−3/54): f(h)f(−h) ∈ ℤ[√−3][1/3], f itself every prime ≤ 31; G(i), G(ir): powers of 2, 3; golden saddle of 𝒪(q): f itself integral away from 30; f·f̄ (conjugate saddle, same h) also integral away from 6; f(h)f̄(−h) not. **Traces (order 16)** for Σ sᵏq^{k²}/(q;q)_k, s of order N = 2, 3, 4, 6, 5, 8, 12: trace of f(h)f(−h) has primes 3; 13; 17; 3, 7; 5, 41; 257; 241 = primes of N(1 + 4s). **Remark for v49:** S^σ(w) = S(−w), so J₂(w) ~ J₀(−w) to all orders (q → 1/q; fits 𝒪(1/q) = G(−1; q)). Pitfall: compute x₀ after setting `ctx.prec` (a saddle at 53 bits makes the reconstruction return garbage rationals). Not tested: the series at other roots of unity and Frobenius compatibility; the family's own series at z of order 3, 4, 6.
 
-**Addendum v51 (30 Nov 2026; the period integral behind v38).** `docs/addendum-v51.md`, scripts `psi_star/v51/`. Not yet checked by the second instance.
+**Addendum v51 (30 Nov 2026; the period integral behind v38).** `docs/addendum-v51.md`, scripts `psi_star/v51/`. Spot-checked by the second instance (note at the top of the addendum).
 - Theorem 33 (proved, given Theorem 28 (ii) of v36): on ℂ ∖ (−∞, 0], N(τ) = κ∫₀^{i∞} ĝ(z)(z + τ)^{−1/2}dz with κ = e^{−πi/4}/(2√120) and ĝ = Σ n·(χ₁, −χ₇)(n)·e^{πin²z/120}. Proof: Lemma P2 (Mordell integral = period integral of a unary theta series, by partial fractions of 1/cosh), the exact finite identities (F0), (FA), (FB) in ℚ(e^{2πi/240}), the S-law of ĝ (Lemma P1), and Cauchy's theorem on the path 0 → −1 → i∞.
 - Corollary A: Observation F1 of v38 is a theorem; G = κ∫_{−τ}^{i∞} ĝ(z)(z + τ)^{−1/2}dz = ½(Θ₁, −Θ₇) below the axis (Lemma P3 is the Lawrence–Zagier computation). Corollary B: above the axis Φ̃ − κ∫_{−τ̄}^{i∞} ĝ(z)(z + τ)^{−1/2}dz is modular on the theta group; ĝ is the shadow of (φ₀, φ₁). Corollary C: 𝐋(α) of v24 is 𝒮 times the period integral of the untwisted pair g^{AB} at 20πi/α.
 - Open there: Observation F2 (ψ₀, ψ₁) by the same method (the continuation runs on the second sheet of the period integral; needs the law of g^{AB} under z → −1/z, which leads to −4/z); normalisations against Zwegers, Gordon–McIntosh, Dabholkar–Murthy–Zagier; Garvan's b-part; Theorem 28 (ii) without the quoted law of χ₀, χ₁.
 - The consolidated document takes v51 (notation, §1–§4) at the end of Part 11.
 
-**Addendum v52 (30 Nov 2026; the other side of ψ₀, ψ₁).** `docs/addendum-v52.md`, scripts `psi_star/v52/`. Not yet checked by the second instance.
+**Addendum v52 (30 Nov 2026; the other side of ψ₀, ψ₁).** `docs/addendum-v52.md`, scripts `psi_star/v52/`. Spot-checked by the second instance (note at the top of the addendum).
 - Theorem 34 (proved, given Theorems 16, 17 of v24): Observation F2 of v38. For Im x < 0, Ψ̂°(x) = 2κc₀(x)𝒮∫₀^{1/x} g^{AB}(z)(z − 1/x)^{−1/2}dz = −(Θ_B(4x), Θ_A(4x)), c₀(x) = e^{πi/4}/√(2x).
 - Lemma P5: M(x) = 2κc₀𝒮Π(−1/x) above the axis (Theorem 17 with Corollary C of v51) and 2κc₀𝒮(E − Y)(−1/x) below it: the continuation across x > 0 is on the second sheet of the period integral. Lemma P4: g^{AB}(z) = (−iz/2)^{−3/2}𝒮J₀g^{AB}(−4/z), from the exact identity (F3).
 - With v51 open item 1 of v38 §7 is closed. Open: the other side for general z, for F₀ and χ₀, and for the sign twists; normalisations against the literature; Theorems 17 and 28 (ii) without the quoted law of χ₀, χ₁.
 - The consolidated document takes v52 (notation, §1–§3) at the end of Part 11.
+
+**Addendum v53 (30 Nov 2026; all ten fifth-order functions).** `docs/addendum-v53.md`, scripts `psi_star/v53/`. Not yet checked by the second instance.
+- Proposition P7 (proved): for a weight-3/2 theta vector h with h(−1/w) = −(−iw)^{3/2}ρh(w), ρ² = 1, and N = k∫₀^{i∞}h(w)(w + u)^{−1/2}dw, the continued law G = c·ρ·G(−1/u) + N has below the axis the unique solution k∫_{−u}^{i∞}h(w)(w + u)^{−1/2}dw; above the axis k∫_{−ū}^{i∞} completes every solution. The other side is linear in the shadow and 0 on modular forms.
+- Lemma P6 (given Theorem 17): M(x) = 2κJ₀Π(4x) on the cut plane (first sheet in 4x = second sheet in −1/x).
+- Theorem 35: (χ₀ − 2, χ₁) ↦ −(3/2)(A(Q), Q·B(Q)) (unique solution; given (Q2)); (F₀ − 1, F₁) ↦ −½(A(Q), Q·B(Q)) (definition by (R1), (R2)); (f₀, f₁) ↦ (A(Q²), Q·B(Q²)) (formula of the family; given Theorems 16, 17); (R3), (R4) hold for the other sides. The guess of v38 §2 (−A for χ₀ − 2) is corrected.
+- For the second instance: compare with Costin–Dunne–Saraeb's pair outside the disc for (χ₀, χ₁), with Jagadale's normalisation, and with the coefficients of Φ, Ψ in the mock theta conjectures (quoted from memory in v53 §0 item 5).
+- Open: the other side for general z (3 × 3 frame; is the remainder a period integral of a Jacobi theta function?); the sign twists; Theorems 17 and 28 (ii) without the quoted law, now one statement: the two kernel integrals are the components of 2κJ₀∫₀^{i∞}g^{AB}(z)(z + 4x)^{−1/2}dz.
+- The consolidated document takes v53 (notation, §1–§3) at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 

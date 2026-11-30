@@ -1,0 +1,20 @@
+$ python3 x1_chi.py
+22 digits
+(a) |h(-1/w) + (-i w)^(3/2) rho h(w)|: 3.31e-23, 4.77e-23, 5.3e-23
+(b) Lemma P6, M(x) against 2 kappa J0 Pi(4x):
+   x = (0.4 + 0.5j) (M from the q-series): 4.44e-23
+   x = (-0.3 + 0.6j) (M from the q-series): 2.65e-23
+   x = (1.1 + 0.3j) (M from the q-series): 6.1e-23
+   x = (0.6 - 0.5j) (M from the kernel integrals): 4.19e-23
+   x = (0.1 - 0.8j) (M from the kernel integrals): 3.97e-23
+(c) the law of (chi_1, chi_0 - 2) from the q-series against k int_0^(i inf) h(w)(w + u)^(-1/2) dw:
+   u = (0.3 + 0.9j): N = ((-0.897186085379 - 0.121636285322j), (-1.59937801237 - 0.100618377526j)), difference 8.27e-24
+   u = (-0.4 + 0.8j): N = ((-0.913543972621 + 0.178440122315j), (-1.61664972463 + 0.145541988685j)), difference 2.83e-23
+   u = (0.0 + 1.0j): N = ((-0.883135675994 + 0.0j), (-1.58399611669 + 0.0j)), difference 2.65e-23
+(d) below the axis: (1/2)[N + c rho N(-1/u)] against -(3/2)(Theta_B(2u), Theta_A(2u)):
+   u = (0.5 - 0.6j): G = ((-0.0893296212158 + 0.301571747186j), (-1.41959254803 + 0.0371733391229j)), difference 3.63e-23
+   u = (-0.3 - 0.8j): G = ((-0.137206261166 - 0.134629124181j), (-1.43523152806 - 0.0315237189489j)), difference 2.77e-23
+   u = (1.2 - 0.9j): G = ((0.148926877535 + 0.00887148936502j), (-1.42937577652 + 0.0947018948666j)), difference 2.96e-23
+(e) f_1, f_0 below the axis: M(x) - c0 S Theta^AB(-1/x) (kernel integrals) against (Theta_B(4x), Theta_A(4x)):
+   x = (0.6 - 0.5j): 3.46e-23
+   x = (0.1 - 0.8j): 2.77e-23

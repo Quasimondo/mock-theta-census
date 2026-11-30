@@ -16,7 +16,7 @@ Consolidated from addenda v18, v19, v22–v24, v26, v27 and v30–v49 of this re
 - **An exact formula for every member** (Theorems Z, Y, Y′; proved). Each member is a state integral of Faddeev's quantum dilogarithm plus state integrals times the same family at the dual point. Its growth at roots of unity is the volume of an ideal tetrahedron with shape W² + W = 1/z (Theorems 13–15′; proved).
 - **The full modular group** (Theorems 26, 29; proved). The family has one 3 × 3 frame of q-series on which S and T act, with a matrix of state integrals as cocycle. In y = −q this is a matrix-valued holomorphic quantum Jacobi form of weight ½ on Γ₀(2) with an exact domain and a natural boundary (Theorems 20–25, 30; proved).
 - **The classical laws as special cases** (Theorems 16, 17, 28; proved, given classical identities). At the classical points the formula becomes the transformation laws of the fifth-order functions, with Mordell integrals that are also state integrals.
-- **Across the real axis** (Proposition X, Theorems 33, 34; proved, the theorems given the classical laws of Theorems 17, 28). The same kernel integrals continue below the axis. There the law has one solution, and it is a pair of false theta functions of Poincaré-sphere type. The reason: the kernel integrals are the period integral of one weight-3/2 theta pair, which is the shadow of (φ₀, φ₁) above the axis and whose Eichler integral is the false theta pair below it. So the state integrals realise the mock ↔ false correspondence under q → 1/q. For the sign twist at y = −q^{1/2} the law is half free and half rigid on both sides (v39–v41).
+- **Across the real axis** (Proposition X, Theorems 33–35, Proposition P7; proved, the theorems given the classical laws of Theorems 17, 28 and of χ₀, χ₁). The same kernel integrals continue below the axis. There the law has one solution, and it is a pair of false theta functions of Poincaré-sphere type. The reason: the kernel integrals are the period integral of one weight-3/2 theta pair, which is the shadow of (φ₀, φ₁) above the axis and whose Eichler integral is the false theta pair below it. So the state integrals realise the mock ↔ false correspondence under q → 1/q, for all ten fifth-order functions (table in v53). For the sign twist at y = −q^{1/2} the law is half free and half rigid on both sides (v39–v41).
 - **One single sum for the whole family** (Theorem 32; proved, not new in substance). It is the companion of an identity on page 27 of Ramanujan's Lost Notebook, as stated by Dixit–Kumar.
 - **An application to a published counting problem** (Part 13; derivation, verified). The number of odd-even partitions has, after Jang's main term, a parity term governed by the volume of the regular ideal tetrahedron. A sum over all roots of unity, with dual terms at q = −1, reproduces the exact counts to n = 40 001 (relative error 6·10⁻¹¹⁶ at n = 40 000).
 
@@ -111,6 +111,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **The false theta pair (v38; proved in v51 for (φ₀, φ₁) and in v52 for ψ₀, ψ₁).** That solution is (½·R^{1/120}A(−R), −½·R^{49/120}B(−R)), false theta functions of Poincaré-sphere type. The analogous continuation sends ψ₀, ψ₁ to −½A(Q²), −½Q·B(Q²). 𝒮 is minus the level-60 sine matrix on two 8-term combinations (exact: identity (F0) of v51).
 - **Theorem 33 (v51; proved, given Theorem 28 (ii)).** On the whole cut plane N(τ) = κ·∫₀^{i∞} ĝ(z)·(z + τ)^{−1/2} dz, κ = e^{−πi/4}/(2√120), with the theta pair ĝ = Σ n·(χ₁, −χ₇)(n)·e^{πin²z/120} of weight 3/2. Consequences (Corollaries A–C): below the axis the solution of Proposition X is κ·∫_{−τ}^{i∞} ĝ(z)(z + τ)^{−1/2}dz = ½(Θ₁, −Θ₇); above the axis Φ̃ − κ·∫_{−τ̄}^{i∞} ĝ(z)(z + τ)^{−1/2}dz is modular of weight ½ on the theta group, so ĝ is the shadow of (φ₀, φ₁); the Mordell pair of Theorem 17 is 𝒮 times a period integral of the untwisted theta pair g^{AB}.
 - **Theorem 34 (v52; proved, given Theorems 16, 17).** Below the axis ψ₀, ψ₁ continue to −½A(Q²), −½Q·B(Q²) (Observation F2 of v38). There the kernel integrals M are the period integral of g^{AB} at −1/x on its second sheet, and the other side is the piece from 0 to 1/x: Ψ̂°(x) = 2κ·c₀(x)·𝒮·∫₀^{1/x} g^{AB}(z)(z − 1/x)^{−1/2}dz, which the law g^{AB}(z) = (−iz/2)^{−3/2}𝒮J₀g^{AB}(−4/z) turns into the false theta pair at 4x.
+- **Proposition P7 and Theorem 35 (v53).** If the remainder of an S-law of weight ½ is a period integral k·∫₀^{i∞}h(w)(w + u)^{−1/2}dw of a weight-3/2 theta vector, the unique solution below the axis is k·∫_{−u}^{i∞}h(w)(w + u)^{−1/2}dw (proved). The kernel integrals of the type y = −q are M(x) = 2κJ₀·∫₀^{i∞}g^{AB}(z)(z + 4x)^{−1/2}dz (Lemma P6; given Theorem 17). The other sides: (χ₀ − 2, χ₁) ↦ −(3/2)(A(Q), Q·B(Q)) (unique solution of the continued law; given the quoted law of χ₀, χ₁), (F₀ − 1, F₁) ↦ −½(A(Q), Q·B(Q)) (by Ramanujan's relations), (f₀, f₁) ↦ (A(Q²), Q·B(Q²)) (from the formula of the family; given Theorems 16, 17).
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -171,10 +172,11 @@ For 0 < a < 1 the three terms of Theorem Z behave like the three sectors of ψ�
    - Theorem 28 combines the fixed point with Proposition M of v24, or with the laws of ψ₀, ψ₁ (v36).
    - Theorem 29 applies Theorem 26 along the word of Lemma W2 (v37 §1–§2).
    - Theorem 30 reduces to Lemma U of v31 via Lemma C (v37 §4).
-9. **Part 11 → Proposition X, Propositions H, G′, Theorems 31, 33, 34.**
+9. **Part 11 → Proposition X, Propositions H, G′, P7, Theorems 31, 33–35.**
    - Proposition X uses 𝒮² = 1 and the sign of the square roots below the axis (v38 §1).
    - Theorem 33 uses the Mordell form of Theorem 28 (ii), the partial fractions of 1/cosh (Lemma P2), three finite identities in ℚ(e^{2πi/240}) and Cauchy's theorem (v51 §1–§3); Corollary A adds the Lawrence–Zagier computation (Lemma P3) and Proposition X.
    - Theorem 34 uses Theorem 17 with Corollary C of v51, the continuation of the period integral across its cut (Lemma P5) and the law of g^{AB} under z → −4/z (Lemma P4, one more finite identity) (v52 §1–§2).
+   - Proposition P7 repeats the computations of Lemma P3 and Corollary B of v51 for a general theta vector; Theorem 35 applies it to the law of χ₀, χ₁ and then uses Ramanujan's relations (R1), (R2) and lines 1, 3 of Theorem 16 (v53 §1–§3).
    - Proposition H is linear algebra for laws whose double is an involution (v39 §2–§4).
    - Theorem 31 and Lemma L of v40 are q-series identities (v41 §1).
 10. **Part 12 → Theorem 32.** The q-binomial theorem, twice (v42 §1).
@@ -228,7 +230,7 @@ See `docs/referee-questions-v1.md` §7.
   - The cocycle property of Ω_g for general y, which needs Lemma U for general y.
   - C < 0, and the exact domains for general y.
   - Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1.
-  - The other side for general z (the two classical cases are Corollary A of v51 and Theorem 34 of v52), and for F₀, χ₀.
+  - The other side for general z (the classical cases are Corollary A of v51, Theorem 34 of v52 and Theorem 35 of v53).
   - A normalisation that singles out one solution for the sign twist below the axis, and the identification of μ₊ (v39–v41).
   - Whether the half of Theorem 32 is in the literature.
   - Error bounds that would turn the OE(n) formulas into theorems; the selection rule; the dual factor at roots of even order (numerical at N = 2, 4, 6, 8); why q = −1 and q = 1 differ; whether the sum can be made an exact formula (v48 §10, v49 §8).
