@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of `addendum-v38.md` §7 (a proof of F1), and the lead "Shadow side of v38" of the README (from `docs/related-dual-false-theta.md`, Claude Opus 5.5: Garvan's character χ₆₀ and the index-30 form Q₃₀ of Dabholkar–Murthy–Zagier carry the sixteen classes of v38's false theta pair). Scripts and output are in `psi_star/v51/`.
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 1 of §6 (Observation F2, the other side of ψ₀, ψ₁) is done in `addendum-v52.md` (Theorem 34 there).
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named earlier result, which has its own label), **verified** (numerics), **from memory**, **literature (not read here)**.
 
 Notation of v36, v38. r = e^{πiτ}; Φ̃(τ) = (r^{−1/120}φ₀(r), r^{−49/120}φ₁(r))ᵀ; 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂], s_j = sin(jπ/5), 𝒮² = 1; c(τ) = e^{πi/4}·τ^{−1/2} (principal root; equal to (−iτ)^{−1/2} above the axis); N(τ) the pair of kernel integrals of Theorem 28 (i), holomorphic on ℂ ∖ (−∞, 0] (Corollary of v35 §1). χ₁, χ₇ are the odd characters modulo 120 of v38 §2, χ̂ = (χ₁, −χ₇)ᵀ, and Θ̂(τ) = Σ_{n≥1} χ̂(n)·e^{−πin²τ/120} = (Θ₁, −Θ₇)ᵀ for Im τ < 0.

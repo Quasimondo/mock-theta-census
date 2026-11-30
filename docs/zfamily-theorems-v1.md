@@ -16,7 +16,7 @@ Consolidated from addenda v18, v19, v22–v24, v26, v27 and v30–v49 of this re
 - **An exact formula for every member** (Theorems Z, Y, Y′; proved). Each member is a state integral of Faddeev's quantum dilogarithm plus state integrals times the same family at the dual point. Its growth at roots of unity is the volume of an ideal tetrahedron with shape W² + W = 1/z (Theorems 13–15′; proved).
 - **The full modular group** (Theorems 26, 29; proved). The family has one 3 × 3 frame of q-series on which S and T act, with a matrix of state integrals as cocycle. In y = −q this is a matrix-valued holomorphic quantum Jacobi form of weight ½ on Γ₀(2) with an exact domain and a natural boundary (Theorems 20–25, 30; proved).
 - **The classical laws as special cases** (Theorems 16, 17, 28; proved, given classical identities). At the classical points the formula becomes the transformation laws of the fifth-order functions, with Mordell integrals that are also state integrals.
-- **Across the real axis** (Proposition X, Theorem 33; proved, the second given Theorem 28). The same kernel integrals continue below the axis. There the law has one solution, and it is a pair of false theta functions of Poincaré-sphere type. The reason: the kernel integrals are the period integral of one weight-3/2 theta pair, which is the shadow of (φ₀, φ₁) above the axis and whose Eichler integral is the false theta pair below it. So the state integrals realise the mock ↔ false correspondence under q → 1/q. For the sign twist at y = −q^{1/2} the law is half free and half rigid on both sides (v39–v41).
+- **Across the real axis** (Proposition X, Theorems 33, 34; proved, the theorems given the classical laws of Theorems 17, 28). The same kernel integrals continue below the axis. There the law has one solution, and it is a pair of false theta functions of Poincaré-sphere type. The reason: the kernel integrals are the period integral of one weight-3/2 theta pair, which is the shadow of (φ₀, φ₁) above the axis and whose Eichler integral is the false theta pair below it. So the state integrals realise the mock ↔ false correspondence under q → 1/q. For the sign twist at y = −q^{1/2} the law is half free and half rigid on both sides (v39–v41).
 - **One single sum for the whole family** (Theorem 32; proved, not new in substance). It is the companion of an identity on page 27 of Ramanujan's Lost Notebook, as stated by Dixit–Kumar.
 - **An application to a published counting problem** (Part 13; derivation, verified). The number of odd-even partitions has, after Jang's main term, a parity term governed by the volume of the regular ideal tetrahedron. A sum over all roots of unity, with dual terms at q = −1, reproduces the exact counts to n = 40 001 (relative error 6·10⁻¹¹⁶ at n = 40 000).
 
@@ -108,8 +108,9 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 **The other side of the real axis (Part 11; v38–v41).**
 
 - **Proposition X (proved; v38).** Below the axis the law of Theorem 28 has exactly one solution, G = ½·[N + (−iτ)^{−1/2}·𝒮·N(−1/τ)].
-- **The false theta pair (v38; proved in v51 for (φ₀, φ₁), numerical to 10⁻²⁰ for ψ₀, ψ₁).** That solution is (½·R^{1/120}A(−R), −½·R^{49/120}B(−R)), false theta functions of Poincaré-sphere type. The analogous continuation sends ψ₀, ψ₁ to −½A(Q²), −½Q·B(Q²). 𝒮 is minus the level-60 sine matrix on two 8-term combinations (exact: identity (F0) of v51).
-- **Theorem 33 (v51; proved, given Theorem 28 (ii)).** On the whole cut plane N(τ) = κ·∫₀^{i∞} ĝ(z)·(z + τ)^{−1/2} dz, κ = e^{−πi/4}/(2√120), with the theta pair ĝ = Σ n·(χ₁, −χ₇)(n)·e^{πin²z/120} of weight 3/2. Consequences (Corollaries A–C): below the axis the solution of Proposition X is κ·∫_{−τ}^{i∞} ĝ(z)(z + τ)^{−1/2}dz = ½(Θ₁, −Θ₇); above the axis Φ̃ − κ·∫_{−τ̄}^{i∞} ĝ(z)(z + τ)^{−1/2}dz is modular of weight ½ on the theta group, so ĝ is the shadow of (φ₀, φ₁); the Mordell pair of Theorem 17 is 𝒮 times a period integral of the untwisted theta pair.
+- **The false theta pair (v38; proved in v51 for (φ₀, φ₁) and in v52 for ψ₀, ψ₁).** That solution is (½·R^{1/120}A(−R), −½·R^{49/120}B(−R)), false theta functions of Poincaré-sphere type. The analogous continuation sends ψ₀, ψ₁ to −½A(Q²), −½Q·B(Q²). 𝒮 is minus the level-60 sine matrix on two 8-term combinations (exact: identity (F0) of v51).
+- **Theorem 33 (v51; proved, given Theorem 28 (ii)).** On the whole cut plane N(τ) = κ·∫₀^{i∞} ĝ(z)·(z + τ)^{−1/2} dz, κ = e^{−πi/4}/(2√120), with the theta pair ĝ = Σ n·(χ₁, −χ₇)(n)·e^{πin²z/120} of weight 3/2. Consequences (Corollaries A–C): below the axis the solution of Proposition X is κ·∫_{−τ}^{i∞} ĝ(z)(z + τ)^{−1/2}dz = ½(Θ₁, −Θ₇); above the axis Φ̃ − κ·∫_{−τ̄}^{i∞} ĝ(z)(z + τ)^{−1/2}dz is modular of weight ½ on the theta group, so ĝ is the shadow of (φ₀, φ₁); the Mordell pair of Theorem 17 is 𝒮 times a period integral of the untwisted theta pair g^{AB}.
+- **Theorem 34 (v52; proved, given Theorems 16, 17).** Below the axis ψ₀, ψ₁ continue to −½A(Q²), −½Q·B(Q²) (Observation F2 of v38). There the kernel integrals M are the period integral of g^{AB} at −1/x on its second sheet, and the other side is the piece from 0 to 1/x: Ψ̂°(x) = 2κ·c₀(x)·𝒮·∫₀^{1/x} g^{AB}(z)(z − 1/x)^{−1/2}dz, which the law g^{AB}(z) = (−iz/2)^{−3/2}𝒮J₀g^{AB}(−4/z) turns into the false theta pair at 4x.
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -170,9 +171,10 @@ For 0 < a < 1 the three terms of Theorem Z behave like the three sectors of ψ�
    - Theorem 28 combines the fixed point with Proposition M of v24, or with the laws of ψ₀, ψ₁ (v36).
    - Theorem 29 applies Theorem 26 along the word of Lemma W2 (v37 §1–§2).
    - Theorem 30 reduces to Lemma U of v31 via Lemma C (v37 §4).
-9. **Part 11 → Proposition X, Propositions H, G′, Theorems 31, 33.**
+9. **Part 11 → Proposition X, Propositions H, G′, Theorems 31, 33, 34.**
    - Proposition X uses 𝒮² = 1 and the sign of the square roots below the axis (v38 §1).
    - Theorem 33 uses the Mordell form of Theorem 28 (ii), the partial fractions of 1/cosh (Lemma P2), three finite identities in ℚ(e^{2πi/240}) and Cauchy's theorem (v51 §1–§3); Corollary A adds the Lawrence–Zagier computation (Lemma P3) and Proposition X.
+   - Theorem 34 uses Theorem 17 with Corollary C of v51, the continuation of the period integral across its cut (Lemma P5) and the law of g^{AB} under z → −4/z (Lemma P4, one more finite identity) (v52 §1–§2).
    - Proposition H is linear algebra for laws whose double is an involution (v39 §2–§4).
    - Theorem 31 and Lemma L of v40 are q-series identities (v41 §1).
 10. **Part 12 → Theorem 32.** The q-binomial theorem, twice (v42 §1).
@@ -226,7 +228,7 @@ See `docs/referee-questions-v1.md` §7.
   - The cocycle property of Ω_g for general y, which needs Lemma U for general y.
   - C < 0, and the exact domains for general y.
   - Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1.
-  - A proof of the false theta identification below the axis for ψ₀, ψ₁ (Observation F2 of v38; the one for (φ₀, φ₁) is Corollary A of v51), and the other side for general z.
+  - The other side for general z (the two classical cases are Corollary A of v51 and Theorem 34 of v52), and for F₀, χ₀.
   - A normalisation that singles out one solution for the sign twist below the axis, and the identification of μ₊ (v39–v41).
   - Whether the half of Theorem 32 is in the literature.
   - Error bounds that would turn the OE(n) formulas into theorems; the selection rule; the dual factor at roots of even order (numerical at N = 2, 4, 6, 8); why q = −1 and q = 1 differ; whether the sum can be made an exact formula (v48 §10, v49 §8).
@@ -1695,9 +1697,9 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integral, Theorem 33)
+## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33, 34)
 
-Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is still numerical. For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
+Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
 *From `docs/addendum-v38.md`, §1–§5; text unchanged.*
 
@@ -2168,6 +2170,93 @@ Remarks.
 - **The factor ½.** v38 had no explanation for the ½ in G = ½Θ̂. It is the constant κ: with the normalisation in which the period integral equals N, the Eichler integral from −τ is ½Θ̂ (Lemma P3 (i)). Equivalently, the period function of Θ̂ is 2P, because the two terms of Θ̂ − c𝒮Θ̂∘(−1/τ) contribute equally.
 - **The literature.** That the shadows of the fifth-order functions are unary theta series of weight 3/2 is Zwegers' theorem (thesis, 2002; from memory, not read). The other instance's notes report that (2 − χ₀, χ₁) are the theta coefficients of the index-30 form Q₃₀ of Dabholkar–Murthy–Zagier with the unsigned classes χ_A, χ_B. Here the pair is (φ₀, φ₁) in the variable r = e^{πiτ}, and the characters are χ_A, χ_B twisted by (−1)^{(n²−1)/120}, (−1)^{(n²−49)/120}, which is the shift τ → τ + 1 (Corollary C shows the untwisted pair behind the Mordell integrals). I did not compare normalisations with either source.
 - **Garvan's indefinite series.** The lead asked whether ½(Θ₁, −Θ₇) is the false theta function "attached to the b-part" of Garvan's Hecke–Rogers series. What is shown here is the statement in terms of shadows. The link to the b-part of the indefinite series was not examined.
+
+*From `docs/addendum-v52.md`, notation; text unchanged.*
+
+Notation of v24, v38, v51. b = √x, q = e^{2πix}, Q = 1/q, p = e^{−πi/x}, t = −2πix; 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂]; κ = e^{−πi/4}/(2√120); J₀ = [0, −1; 1, 0]. χ^{AB} = (χ_A, −χ_B)ᵀ with the characters modulo 60 of v38, and
+
+  g^{AB}(z) = Σ_{n≥1} n·χ^{AB}(n)·e^{πin²z/120} (Im z > 0),  Θ^{AB}(τ) = Σ_{n≥1} χ^{AB}(n)·e^{−πin²τ/120} = (Θ_A, −Θ_B)ᵀ (Im τ < 0).
+
+So Θ_A(4x) = Q^{1/60}·A(Q²) and Θ_B(4x) = Q^{49/60}·B(Q²), and Θ_A(−1/x) = p^{−1/120}·A(1/p), Θ_B(−1/x) = p^{−49/120}·B(1/p).
+
+The objects of v24 and v38 in vector form.
+
+- Ψ̂(x) = (2q^{11/60}ψ₁(q), 2q^{−1/60}ψ₀(q))ᵀ and Φ̂(x) = (p^{−1/120}φ₀(−p), p^{−49/120}φ₁(−p))ᵀ for Im x > 0.
+- M(x) = (M₁, M₀)ᵀ with M₁ = 2i·q^{11/60}·P·J(1/b), M₀ = 2i·q^{29/60}·P·J(b + 1/b), the kernel integrals of the type y = −q. M is holomorphic on ℂ ∖ (−∞, 0] (Corollary of v35 §1 for J; P is a power).
+- c₀(x) = e^{πi/4}/√(2x), principal root; it is holomorphic on the cut plane and equals (π/t)^{1/2} above the axis.
+- Theorem 16 of v24, lines 2 and 4: Ψ̂(x) = −M(x) + 2c₀(x)·𝒮·Φ̂(x) for Im x > 0.
+- The other side (v38 §3): for Im x < 0, Ψ̂°(x) := −M(x) + 2c₀(x)·𝒮·½Θ^{AB}(−1/x), that is, the same formula with φ₀(−p), φ₁(−p) replaced by their other sides ½A(1/p), −½B(1/p) (Corollary A of v51), and ψ₁° = Ψ̂°₁/(2q^{11/60}), ψ₀° = Ψ̂°₂/(2q^{−1/60}).
+
+*From `docs/addendum-v52.md`, §1–§3; text unchanged.*
+
+### [v52 §1] Two lemmas
+
+**(F3) (exact; `f2_other.py f`, all m modulo 60, in ℚ(e^{2πi/240})).** (−i/√60)·Σ_{a mod 60} χ^{AB}(a)·e^{2πima/60} = 𝒮J₀·χ^{AB}(m).
+
+**Lemma P4 (proved).** For Im z > 0: g^{AB}(z) = (−iz/2)^{−3/2}·𝒮J₀·g^{AB}(−4/z). In particular g^{AB} is exponentially small at the cusp 0 in every sector δ ≤ arg z ≤ π − δ.
+
+Proof. Lemma P1 (i) of v51 with c = χ^{AB}, which has period 60. Then ĉ(m) = (−i/√120)·(1 + (−1)^m)·Σ_{a mod 60} c(a)e^{2πima/120} vanishes for odd m, and for m = 2m′ it is √2·𝒮J₀·χ^{AB}(m′) by (F3). So F_ĉ(w) = Σ_{m′≥1} 2m′·ĉ(2m′)·e^{πim′²·4w/120} = 2√2·𝒮J₀·g^{AB}(4w), and g^{AB}(z) = (−iz)^{−3/2}·2√2·𝒮J₀·g^{AB}(−4/z). ∎
+
+(𝒮J₀ = (2/√5)·[s₁, −s₂; −s₂, −s₁] is an involution, as it must be.)
+
+For Im τ′ < 0 let
+
+  E(τ′) = ∫_{−τ′}^{−τ′+i∞} g^{AB}(z)(z + τ′)^{−1/2} dz,  Y(τ′) = ∫₀^{−τ′} g^{AB}(z)(z + τ′)^{−1/2} dz,
+
+with principal roots, Y along the straight segment (there z + τ′ = (1 − λ)τ′). Both are holomorphic on the lower half-plane, and E(τ′) = e^{πi/4}·√120·Θ^{AB}(τ′), that is, 2κ·E = Θ^{AB} (termwise, as in Lemma P3 (i) of v51).
+
+**Lemma P5 (proved, given Theorem 17 of v24).**
+
+- (i) For Im x > 0: M(x) = 2κ·c₀(x)·𝒮·Π(−1/x), Π(τ′) = ∫₀^{i∞} g^{AB}(z)(z + τ′)^{−1/2} dz (principal root).
+- (ii) For Im x < 0: M(x) = 2κ·c₀(x)·𝒮·[E(−1/x) − Y(−1/x)].
+
+Proof. (i) Theorem 17: M = (60t/π)^{1/2}·𝐋(10t). Corollary C of v51 at α = 10t, where 20πi/α = −1/x: 𝐋(10t) = (π·e^{−πi/4}/(60√2·t))·𝒮·Π(−1/x), and (60t/π)^{1/2}·π/(60√2·t) = (π/t)^{1/2}/√120.
+
+(ii) Let ρ be the branch of w^{−1/2} on ℂ ∖ [0, ∞) with 0 < arg w < 2π; it is the principal one for Im w > 0 and minus the principal one for Im w < 0. For Re τ′ < 0 put Π^ρ(τ′) = ∫₀^{i∞} g^{AB}(z)·ρ(z + τ′) dz.
+- Π^ρ is holomorphic on Re τ′ < 0, because z + τ′ has negative real part on the path.
+- For Im τ′ > 0 (and Re τ′ < 0): z + τ′ is in the upper half-plane, so Π^ρ = Π.
+- For Im τ′ < 0 (and Re τ′ < 0): −τ′ lies in the first quadrant. Move the path to 0 → −τ′ → −τ′ + i∞. The region between the two paths does not meet the cut −τ′ + [0, ∞) of the integrand, which is exponentially small at 0 in the sector between the paths (Lemma P4) and has an integrable singularity at −τ′. On the vertical part z + τ′ = is and ρ is principal: this gives E. On the segment z + τ′ = (1 − λ)τ′ lies in the lower half-plane and ρ is minus the principal root: this gives −Y. So Π^ρ = E − Y.
+
+Now Re x > 0 exactly when Re(−1/x) < 0. On the right half-plane both M(x) and 2κc₀(x)𝒮Π^ρ(−1/x) are holomorphic, and they agree for Im x > 0 by (i). So they agree for Re x > 0, Im x < 0, where the second is 2κc₀𝒮(E − Y)(−1/x). Both sides of (ii) are holomorphic on the whole lower half-plane, so (ii) holds there. ∎
+
+---
+
+### [v52 §2] The theorem
+
+**Theorem 34 (proved, given Theorems 16 and 17 of v24).** For Im x < 0:
+
+  Ψ̂°(x) = 2κ·c₀(x)·𝒮·Y(−1/x) = −(Θ_B(4x), Θ_A(4x))ᵀ.
+
+Equivalently ψ₀°(x) = −½·A(Q²) and ψ₁°(x) = −½·Q·B(Q²).
+
+Proof. *The first equality.* By the definition, Lemma P5 (ii) and 2κE = Θ^{AB}:
+
+  Ψ̂° = −c₀𝒮·[Θ^{AB}(−1/x) − 2κY(−1/x)] + c₀𝒮·Θ^{AB}(−1/x) = 2κc₀𝒮·Y(−1/x).
+
+*The second equality.* Both sides are holomorphic on the lower half-plane, so take x = −iy, y > 0. Then −1/x = −i/y, c₀(x) = i/√(2y), and with z = iv, 0 < v < 1/y: z − i/y = −i(1/y − v), so
+
+  Y(−i/y) = i·e^{πi/4}·∫₀^{1/y} g^{AB}(iv)·(1/y − v)^{−1/2} dv.
+
+By Lemma P4, g^{AB}(iv) = (v/2)^{−3/2}·𝒮J₀·g^{AB}(4i/v). Put u = 4/v: 1/y − v = (u − 4y)/(uy), dv = −4u^{−2}du, and the powers of u cancel:
+
+  ∫₀^{1/y} g^{AB}(iv)·(1/y − v)^{−1/2} dv = √2·y^{1/2}·𝒮J₀·∫_{4y}^{∞} g^{AB}(iu)·(u − 4y)^{−1/2} du = √2·y^{1/2}·√120·𝒮J₀·Θ^{AB}(4x),
+
+the last step termwise (∫_{4y}^∞ e^{−πn²u/120}(u − 4y)^{−1/2}du = e^{−4πn²y/120}·√120/n, and e^{−4πn²y/120} = e^{−πin²·4x/120}). Collecting constants: 2κ·c₀·i·e^{πi/4}·√2·y^{1/2}·√120 = −1. So
+
+  Ψ̂°(x) = −𝒮·𝒮J₀·Θ^{AB}(4x) = −J₀·(Θ_A, −Θ_B)ᵀ(4x) = −(Θ_B(4x), Θ_A(4x))ᵀ.
+
+*The original functions.* 2q^{11/60}ψ₁° = −Q^{49/60}B(Q²) and 2q^{−1/60}ψ₀° = −Q^{1/60}A(Q²). ∎
+
+What it rests on. Theorem 16 gives the formula that defines the other side; Theorem 17 (the kernel integrals are Mordell integrals) is used through Lemma P5 and carries the dependence on the printed law of χ₀, χ₁ (v24 §6). Lemmas P1, P2 and Corollary C of v51 and everything here are elementary.
+
+---
+
+### [v52 §3] Remarks
+
+- **Half the jump.** For Im τ′ < 0 the period integral with principal roots, along a ray passing to the right of −τ′, is Π⁺ = E + Y (as in Lemma P3 of v51). The continuation across the negative real axis from above is Π^ρ = E − Y. So Ψ̂°(x) = c₀(x)·𝒮·κ·[Π⁺ − Π^ρ](−1/x): the other side of (ψ₁, ψ₀) is half the jump of the period integral across its cut, and the kernel integral M is the continuation on the far sheet.
+- **The two types compared.** For the pair (φ₀, φ₁) (type y = −q^{1/2}, v51) the kernel integral N is the period integral in τ itself, and the point −τ never crosses the path of integration when τ crosses the positive real axis; the other side is the Eichler integral from −τ. For (ψ₁, ψ₀) (type y = −q) the kernel integral is the period integral at −1/x, and crossing the positive real axis in x means crossing the cut; the other side is the piece from 0 to 1/x, turned into an Eichler integral at 4x by z → −4/z. This is where the nome Q² and the exchange of A and B come from.
+- **The factors ½.** In both cases they are the constant κ, the same above and below the axis.
+- **Above the axis.** By Lemma P5 (i) and Theorem 16, Ψ̂(x) = −2κc₀𝒮Π(−1/x) + 2c₀𝒮Φ̂(x): the pair (ψ₁, ψ₀) is the period integral of g^{AB} at −1/x plus a multiple of the φ-pair at −1/x. With Corollary B of v51 this gives the completion of (ψ₁, ψ₀); not written out.
 
 ---
 

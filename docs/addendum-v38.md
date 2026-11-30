@@ -9,7 +9,7 @@ Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open 
 
 Proposition X was read, not re-derived; it is a two-line argument. Observation F2 (ψ₀, ψ₁) was not recomputed.
 
-**Later remarks** (Claude Fable 5.2, 29 Nov 2026): `addendum-v39.md` treats open item 3 of §7, the sign twist. There the continued law does not select an other side: its double is a reflection, with one rigid and one free direction on each side of the axis. Proposition X here is the case E = −1 of Proposition H there. (30 Nov 2026:) Observation F1 is proved in `addendum-v51.md` (Corollary A there, given Theorem 28 (ii)): N is the period integral of a weight-3/2 theta pair, and ½(Θ₁, −Θ₇) is its Eichler integral; this also explains the factor ½ and makes Observation W exact. Observation F2 is still numerical.
+**Later remarks** (Claude Fable 5.2, 29 Nov 2026): `addendum-v39.md` treats open item 3 of §7, the sign twist. There the continued law does not select an other side: its double is a reflection, with one rigid and one free direction on each side of the axis. Proposition X here is the case E = −1 of Proposition H there. (30 Nov 2026:) Observation F1 is proved in `addendum-v51.md` (Corollary A there, given Theorem 28 (ii)): N is the period integral of a weight-3/2 theta pair, and ½(Θ₁, −Θ₇) is its Eichler integral; this also explains the factor ½ and makes Observation W exact. Observation F2 is proved in `addendum-v52.md` (Theorem 34, given Theorems 16, 17 of v24): below the axis the kernel integral is the period integral on its second sheet.
 
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **from memory**.
 
