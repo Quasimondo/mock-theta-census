@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v54)
+# Handoff: ψ\* modularity project (state after addendum v55)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -108,6 +108,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - f⋆(1/q) = 2ψ(q) (proved); f⋆ = f inside (verified to q¹⁵⁰; Bringmann–Folsom–Rhoades as reported). So here law and q-series agree.
 - χ₀(1/q) = 2 − A(q), χ₁(1/q) = −q·B(q) from the defining series (verified to q¹⁵⁰, no proof): 2/3 of the law's values of v53. This is the Ẑ pairing; the law's value is the shadow-normalised one (the 3 of −3·Q₃₀).
 - For the second instance: a proof or reference for the two power-series identities; whether g₃ outside the disc (Bringmann–Folsom–Rhoades, Theorems 3.1, 3.2) gives a representation of χ₀ with the law's value; Costin–Dunne–Saraeb's explicit pair for (χ₀, χ₁) against 2 − (3/2)A, −(3/2)Q·B; their laws for orders 7, 11, to which Proposition P7 would apply.
+
+**Addendum v55 (30 Nov 2026; general z below the axis).** `docs/addendum-v55.md`, scripts `psi_star/v55/` (`k1_below.py`, class `Below(x)` with `J_formula`, `I_formula`, `J_direct`). Not yet checked by the second instance.
+- Setting: Im x < 0, Q = 1/q, P = 1/p; Φ_b(y) = (−Pe^{2πy/b};P²)∞/(−Q^{1/2}e^{2πby};Q)∞; s = y/b, w = e^{2πs}; the line L\* = σℝ, σ = −i/(2x), on which e^{2πxs} has modulus 1. Mordell integral μ(c) = ∫_ℝ e^{−πixs²+2πcs}/(1 + e^{2πs})ds with μ(c) + μ(c+1) = γ(c) = (ix)^{−1/2}e^{−πic²/x} and μ(c+x) = Q^{1/2}e^{−2πic}μ(c) + iQ^{3/8}e^{−πic}.
+- Lemma P9: J(a/b) = bΣⱼcⱼ𝒦(a + jx), cⱼ = Q^{j²/2}/(Q;Q)ⱼ (Euler's series term by term on L\*). Lemma P10: partial fractions of 1/((1+w)(−Pw;P²)∞) and the shift s → s + νσ give 𝒦(c) = r₀μ(c) + Σρₖ P^{(k+½)²}e^{−2πic(k+½)/x}μ(c − k − ½).
+- Theorem 37: J(a/b) = b{N_Q(1/z)[r₀μ(a) + C(a)μ(a−½) + E(a)] + r₀𝒬₀(a) + C(a)𝒬₁(a)}, I(a/b) = b{N_Q(1/z)[C″(a)μ(a−½) + E″(a)] + C″(a)𝒬₁(a)}; verified to 10⁻²² at six (x, a).
+- Inference: in the continued formula of Theorem Z, μ(a) occurs only in J with coefficient b·N_Q(1/z)/(P;P²)∞; it is elementary only for a ∈ ℤ + ℤx. So false theta functions on the other side are special to z ∈ q^ℤ. At a = 1 the cancellation of μ(½) is the identity (★) Σq^{2k²+2k}/((q²;q²)ₖ(1−q^{2k+1})) = ½[H(q²)A(q) + G(q²)B(q)] (verified to q²⁰⁰; no proof).
+- Open: the same evaluation for the kernel integrals of the types y = ∓q^{1/2} (the method uses only that the kernel is a function of w), then the continued fixed-point law of the frame and the other side of F(z) for general z; a proof of (★); whether C(a), 𝒬₀, 𝒬₁ are Appell–Lerch and Hecke-type series of known kinds; the turn of the line b·L\* into the line of v38 (numerical here).
+- The consolidated document takes v55 §1–§4 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 

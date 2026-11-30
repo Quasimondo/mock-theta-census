@@ -1,0 +1,18 @@
+$ python3 k1_below.py
+22 digits
+(p) product formula below the axis: 0.0, 1.32e-23, 0.0
+(f) partial fractions: 4.26e-24 , 1.32e-23
+(m) rules for mu: 5.34e-23 , 4.96e-24
+(e) Lemma P10 (K~ by quadrature on L* against the Mordell form) and Lemma P9 (J against b sum_j c_j K~(a + j x)):
+   x = (0.3 - 0.6j), a = (0.37 + 0.0j): P10 8.27e-25;  J = (0.233886542360837 - 0.222550670080505j), P9 0.0
+   x = (-0.2 - 0.5j), a = (0.8 + 0.15j): P10 0.0;  J = (0.283847860613263 - 0.198954183155198j), P9 0.0
+(j) Theorem 37: J and I by quadrature against the formulas:
+   x = (0.3 - 0.6j), a = (0.37 + 0.0j): J = (0.233886542361 - 0.222550670081j), difference 0.0;  I = (0.45009133868 - 0.971296833357j), difference 1.32e-23
+   x = (-0.2 - 0.5j), a = (0.8 + 0.15j): J = (0.283847860613 - 0.198954183155j), difference 0.0;  I = (2.9795611971 + 2.99158631029j), difference 1.5e-22
+   x = (0.7 - 0.4j), a = (-0.3 + 0.1j): J = (0.014127899615 - 0.792624514509j), difference 2.75e-23;  I = (0.23269950595 - 1.02081218705j), difference 4.24e-23
+   x = (0.3 - 0.6j), a = 1.0: J = (0.216165879074 - 0.329712455722j), difference 3.31e-24;  I = (-3.79648424353 - 5.89099039895j), difference 0.0
+   x = (0.3 - 0.6j), a = 0.5: J = (0.216029592497 - 0.214046657352j), difference 4.68e-24;  I = (0.36884892844 - 1.29969962902j), difference 2.65e-23
+   x = (-0.2 - 0.5j), a = (0.8 - 0.5j): J = (0.0161270591189 - 0.259988231512j), difference 4.14e-25;  I = (-5.37441805342 - 8.09549010325j), difference 9.47e-22
+(c) I(0), I(1/b) against the pure powers of Proposition M: 1.87e-23 , 3.35e-22
+    coefficient of mu(1/2) at a = 1 with the other sides A(P)/2, -B(P)/2 of phi_0(-p), phi_1(-p): 3.7e-24
+    the identity as power series to q^200: True   left side = [1, 1, 1, 1, 2, 1, 2, 2, 2, 2, 3, 2] ...

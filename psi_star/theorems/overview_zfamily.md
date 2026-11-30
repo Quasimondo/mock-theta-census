@@ -112,6 +112,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **Theorem 33 (v51; proved, given Theorem 28 (ii)).** On the whole cut plane N(τ) = κ·∫₀^{i∞} ĝ(z)·(z + τ)^{−1/2} dz, κ = e^{−πi/4}/(2√120), with the theta pair ĝ = Σ n·(χ₁, −χ₇)(n)·e^{πin²z/120} of weight 3/2. Consequences (Corollaries A–C): below the axis the solution of Proposition X is κ·∫_{−τ}^{i∞} ĝ(z)(z + τ)^{−1/2}dz = ½(Θ₁, −Θ₇); above the axis Φ̃ − κ·∫_{−τ̄}^{i∞} ĝ(z)(z + τ)^{−1/2}dz is modular of weight ½ on the theta group, so ĝ is the shadow of (φ₀, φ₁); the Mordell pair of Theorem 17 is 𝒮 times a period integral of the untwisted theta pair g^{AB}.
 - **Theorem 34 (v52; proved, given Theorems 16, 17).** Below the axis ψ₀, ψ₁ continue to −½A(Q²), −½Q·B(Q²) (Observation F2 of v38). There the kernel integrals M are the period integral of g^{AB} at −1/x on its second sheet, and the other side is the piece from 0 to 1/x: Ψ̂°(x) = 2κ·c₀(x)·𝒮·∫₀^{1/x} g^{AB}(z)(z − 1/x)^{−1/2}dz, which the law g^{AB}(z) = (−iz/2)^{−3/2}𝒮J₀g^{AB}(−4/z) turns into the false theta pair at 4x.
 - **Proposition P7 and Theorem 35 (v53).** If the remainder of an S-law of weight ½ is a period integral k·∫₀^{i∞}h(w)(w + u)^{−1/2}dw of a weight-3/2 theta vector, the unique solution below the axis is k·∫_{−u}^{i∞}h(w)(w + u)^{−1/2}dw (proved). The kernel integrals of the type y = −q are M(x) = 2κJ₀·∫₀^{i∞}g^{AB}(z)(z + 4x)^{−1/2}dz (Lemma P6; given Theorem 17). The other sides: (χ₀ − 2, χ₁) ↦ −(3/2)(A(Q), Q·B(Q)) (unique solution of the continued law; given the quoted law of χ₀, χ₁), (F₀ − 1, F₁) ↦ −½(A(Q), Q·B(Q)) (by Ramanujan's relations), (f₀, f₁) ↦ (A(Q²), Q·B(Q²)) (from the formula of the family; given Theorems 16, 17). At order 3 the same principle gives f ↦ 2ψ(Q) with Rogers' false theta function, which is also the outside value of a q-series for f; the defining q-series of χ₀, χ₁ give 2/3 of the law's values outside (v54; not part of this document).
+- **Theorem 37 (v55; proved for the integrals along the line where the q-side variable has modulus 1).** For Im x < 0 and every a: J(a/b) = b·{N_Q(1/z)·[r₀μ(a) + C(a)μ(a − ½) + E(a)] + r₀𝒬₀(a) + C(a)𝒬₁(a)} and I(a/b) = b·{N_Q(1/z)·[C″(a)μ(a − ½) + E″(a)] + C″(a)𝒬₁(a)}, with N_Q(v) = ΣQ^{j²}vʲ/(Q;Q)ⱼ, the Mordell integral μ(c) = ∫e^{−πixs²+2πcs}/(1 + e^{2πs})ds, and explicit series in P (r₀, C, C″, E, E″) and in Q (𝒬₀, 𝒬₁). For real a the Mordell integrals are period integrals of theta functions with characteristic a. Consequence (inference): on the other side of the axis F(z) contains the Mordell integral μ(a) unless z ∈ q^ℤ; false theta functions occur only at the classical points.
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -172,11 +173,12 @@ For 0 < a < 1 the three terms of Theorem Z behave like the three sectors of ψ�
    - Theorem 28 combines the fixed point with Proposition M of v24, or with the laws of ψ₀, ψ₁ (v36).
    - Theorem 29 applies Theorem 26 along the word of Lemma W2 (v37 §1–§2).
    - Theorem 30 reduces to Lemma U of v31 via Lemma C (v37 §4).
-9. **Part 11 → Proposition X, Propositions H, G′, P7, Theorems 31, 33–35.**
+9. **Part 11 → Proposition X, Propositions H, G′, P7, Theorems 31, 33–35, 37.**
    - Proposition X uses 𝒮² = 1 and the sign of the square roots below the axis (v38 §1).
    - Theorem 33 uses the Mordell form of Theorem 28 (ii), the partial fractions of 1/cosh (Lemma P2), three finite identities in ℚ(e^{2πi/240}) and Cauchy's theorem (v51 §1–§3); Corollary A adds the Lawrence–Zagier computation (Lemma P3) and Proposition X.
    - Theorem 34 uses Theorem 17 with Corollary C of v51, the continuation of the period integral across its cut (Lemma P5) and the law of g^{AB} under z → −4/z (Lemma P4, one more finite identity) (v52 §1–§2).
    - Proposition P7 repeats the computations of Lemma P3 and Corollary B of v51 for a general theta vector; Theorem 35 applies it to the law of χ₀, χ₁ and then uses Ramanujan's relations (R1), (R2) and lines 1, 3 of Theorem 16 (v53 §1–§3).
+   - Theorem 37 uses Euler's series on the q-side, partial fractions on the p-side, and the two shift rules of the Mordell integral (v55 §1–§3).
    - Proposition H is linear algebra for laws whose double is an involution (v39 §2–§4).
    - Theorem 31 and Lemma L of v40 are q-series identities (v41 §1).
 10. **Part 12 → Theorem 32.** The q-binomial theorem, twice (v42 §1).
@@ -230,7 +232,7 @@ See `docs/referee-questions-v1.md` §7.
   - The cocycle property of Ω_g for general y, which needs Lemma U for general y.
   - C < 0, and the exact domains for general y.
   - Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1.
-  - The other side for general z (the classical cases are Corollary A of v51, Theorem 34 of v52 and Theorem 35 of v53).
+  - The other side of F(z) for general z: the kernel integral and the state integrals below the axis are explicit (Theorem 37 of v55); the dual series below the axis is missing.
   - A normalisation that singles out one solution for the sign twist below the axis, and the identification of μ₊ (v39–v41).
   - Whether the half of Theorem 32 is in the literature.
   - Error bounds that would turn the OE(n) formulas into theorems; the selection rule; the dual factor at roots of even order (numerical at N = 2, 4, 6, 8); why q = −1 and q = 1 differ; whether the sum can be made an exact formula (v48 §10, v49 §8).

@@ -112,6 +112,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **Theorem 33 (v51; proved, given Theorem 28 (ii)).** On the whole cut plane N(τ) = κ·∫₀^{i∞} ĝ(z)·(z + τ)^{−1/2} dz, κ = e^{−πi/4}/(2√120), with the theta pair ĝ = Σ n·(χ₁, −χ₇)(n)·e^{πin²z/120} of weight 3/2. Consequences (Corollaries A–C): below the axis the solution of Proposition X is κ·∫_{−τ}^{i∞} ĝ(z)(z + τ)^{−1/2}dz = ½(Θ₁, −Θ₇); above the axis Φ̃ − κ·∫_{−τ̄}^{i∞} ĝ(z)(z + τ)^{−1/2}dz is modular of weight ½ on the theta group, so ĝ is the shadow of (φ₀, φ₁); the Mordell pair of Theorem 17 is 𝒮 times a period integral of the untwisted theta pair g^{AB}.
 - **Theorem 34 (v52; proved, given Theorems 16, 17).** Below the axis ψ₀, ψ₁ continue to −½A(Q²), −½Q·B(Q²) (Observation F2 of v38). There the kernel integrals M are the period integral of g^{AB} at −1/x on its second sheet, and the other side is the piece from 0 to 1/x: Ψ̂°(x) = 2κ·c₀(x)·𝒮·∫₀^{1/x} g^{AB}(z)(z − 1/x)^{−1/2}dz, which the law g^{AB}(z) = (−iz/2)^{−3/2}𝒮J₀g^{AB}(−4/z) turns into the false theta pair at 4x.
 - **Proposition P7 and Theorem 35 (v53).** If the remainder of an S-law of weight ½ is a period integral k·∫₀^{i∞}h(w)(w + u)^{−1/2}dw of a weight-3/2 theta vector, the unique solution below the axis is k·∫_{−u}^{i∞}h(w)(w + u)^{−1/2}dw (proved). The kernel integrals of the type y = −q are M(x) = 2κJ₀·∫₀^{i∞}g^{AB}(z)(z + 4x)^{−1/2}dz (Lemma P6; given Theorem 17). The other sides: (χ₀ − 2, χ₁) ↦ −(3/2)(A(Q), Q·B(Q)) (unique solution of the continued law; given the quoted law of χ₀, χ₁), (F₀ − 1, F₁) ↦ −½(A(Q), Q·B(Q)) (by Ramanujan's relations), (f₀, f₁) ↦ (A(Q²), Q·B(Q²)) (from the formula of the family; given Theorems 16, 17). At order 3 the same principle gives f ↦ 2ψ(Q) with Rogers' false theta function, which is also the outside value of a q-series for f; the defining q-series of χ₀, χ₁ give 2/3 of the law's values outside (v54; not part of this document).
+- **Theorem 37 (v55; proved for the integrals along the line where the q-side variable has modulus 1).** For Im x < 0 and every a: J(a/b) = b·{N_Q(1/z)·[r₀μ(a) + C(a)μ(a − ½) + E(a)] + r₀𝒬₀(a) + C(a)𝒬₁(a)} and I(a/b) = b·{N_Q(1/z)·[C″(a)μ(a − ½) + E″(a)] + C″(a)𝒬₁(a)}, with N_Q(v) = ΣQ^{j²}vʲ/(Q;Q)ⱼ, the Mordell integral μ(c) = ∫e^{−πixs²+2πcs}/(1 + e^{2πs})ds, and explicit series in P (r₀, C, C″, E, E″) and in Q (𝒬₀, 𝒬₁). For real a the Mordell integrals are period integrals of theta functions with characteristic a. Consequence (inference): on the other side of the axis F(z) contains the Mordell integral μ(a) unless z ∈ q^ℤ; false theta functions occur only at the classical points.
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -172,11 +173,12 @@ For 0 < a < 1 the three terms of Theorem Z behave like the three sectors of ψ�
    - Theorem 28 combines the fixed point with Proposition M of v24, or with the laws of ψ₀, ψ₁ (v36).
    - Theorem 29 applies Theorem 26 along the word of Lemma W2 (v37 §1–§2).
    - Theorem 30 reduces to Lemma U of v31 via Lemma C (v37 §4).
-9. **Part 11 → Proposition X, Propositions H, G′, P7, Theorems 31, 33–35.**
+9. **Part 11 → Proposition X, Propositions H, G′, P7, Theorems 31, 33–35, 37.**
    - Proposition X uses 𝒮² = 1 and the sign of the square roots below the axis (v38 §1).
    - Theorem 33 uses the Mordell form of Theorem 28 (ii), the partial fractions of 1/cosh (Lemma P2), three finite identities in ℚ(e^{2πi/240}) and Cauchy's theorem (v51 §1–§3); Corollary A adds the Lawrence–Zagier computation (Lemma P3) and Proposition X.
    - Theorem 34 uses Theorem 17 with Corollary C of v51, the continuation of the period integral across its cut (Lemma P5) and the law of g^{AB} under z → −4/z (Lemma P4, one more finite identity) (v52 §1–§2).
    - Proposition P7 repeats the computations of Lemma P3 and Corollary B of v51 for a general theta vector; Theorem 35 applies it to the law of χ₀, χ₁ and then uses Ramanujan's relations (R1), (R2) and lines 1, 3 of Theorem 16 (v53 §1–§3).
+   - Theorem 37 uses Euler's series on the q-side, partial fractions on the p-side, and the two shift rules of the Mordell integral (v55 §1–§3).
    - Proposition H is linear algebra for laws whose double is an involution (v39 §2–§4).
    - Theorem 31 and Lemma L of v40 are q-series identities (v41 §1).
 10. **Part 12 → Theorem 32.** The q-binomial theorem, twice (v42 §1).
@@ -230,7 +232,7 @@ See `docs/referee-questions-v1.md` §7.
   - The cocycle property of Ω_g for general y, which needs Lemma U for general y.
   - C < 0, and the exact domains for general y.
   - Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1.
-  - The other side for general z (the classical cases are Corollary A of v51, Theorem 34 of v52 and Theorem 35 of v53).
+  - The other side of F(z) for general z: the kernel integral and the state integrals below the axis are explicit (Theorem 37 of v55); the dual series below the axis is missing.
   - A normalisation that singles out one solution for the sign twist below the axis, and the identification of μ₊ (v39–v41).
   - Whether the half of Theorem 32 is in the literature.
   - Error bounds that would turn the OE(n) formulas into theorems; the selection rule; the dual factor at roots of even order (numerical at N = 2, 4, 6, 8); why q = −1 and q = 1 differ; whether the sum can be made an exact formula (v48 §10, v49 §8).
@@ -1699,9 +1701,9 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7)
+## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorem 37)
 
-Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
+Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55, at the end of this part, evaluates the kernel integral and the state integrals below the axis for general z. For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
 *From `docs/addendum-v38.md`, §1–§5; text unchanged.*
 
@@ -2370,6 +2372,117 @@ Remarks.
 - **Why −3/2.** χ₀ − 2 = 2(F₀ − 1) − φ₀(−q), and the shadows of F₀ − 1 and −φ₀(−q) are equal; so the shadow of χ₀ − 2 is three times that of F₀ − 1. v38 §2 guessed the pairing χ₀ − 2 ↔ −A from the quoted formula for Ẑ(−Σ(2,3,5)) and deduced "1 − ¼A" for F₀; with the law of χ itself the values are −(3/2)A and 1 − ½A.
 - **Two routes to f₀, f₁.** (iii) uses the kernel integrals below the axis; (iv) says that the same values follow from ψ° and χ° by Ramanujan's relations. So the continuation of the formula of the family is compatible with the continued laws.
 - **Definitions.** The status of the ten entries differs: for (φ₀, φ₁) and (χ₀, χ₁) the other side is the unique solution of a continued law of the pair into itself; for ψ and f it is the continued formula of the family, in which the dual series are replaced by their other sides; for F it is defined by linearity. Proposition P7 says that all of these are the Eichler integral of the shadow with the constant of the function, so they are one definition whenever the function has a completion of this kind.
+
+*From `docs/addendum-v55.md`, §1–§4; text unchanged.*
+
+### [v55 §1] Setting
+
+Im x < 0; b = √x (fourth quadrant); Q = e^{−2πix}, P = e^{πi/x}, both of modulus < 1; powers Q^α = e^{−2πixα}, P^α = e^{πiα/x}; z = e^{2πia}.
+
+- **Φ_b below the axis.** Φ_b(y) = (−P·e^{2πy/b}; P²)∞ / (−Q^{1/2}·e^{2πby}; Q)∞. This is the continuation by unitarity used in v38 (Φ_b(y) = 1/conj Φ_{b̄}(ȳ)), written out; checked against that code (§5 line p).
+- **The integrals.** J(u) = ∫ e^{−πiy²+2πuy}/(Φ_b(y)(1 + e^{2πy/b})) dy and I(u) = ∫ e^{−πiy²+2πuy}/Φ_b(y) dy, as in v12, at u = a/b.
+- **The line.** Put s = y/b, w = e^{2πs}, σ = −i/(2x) (Re σ > 0), and L\* = σ·ℝ. On L\*: xs = −it/2 for s = tσ, so e^{2πxs} has modulus 1, and e^{−πixs²} = e^{πit²/(4x)} decays like a Gaussian. The poles of the integrand of J are the kernel poles s = i(n + ½) and the poles s = −i(m − ½) + (2k + 1)σ (m ≥ 1, k ≥ 0) of 1/Φ_b; none lies on L\*, the kernel poles ±i/2 are on opposite sides, and all poles of 1/Φ_b are on the lower side. So b·L\* is a line of the kind used in v35 and v38. The theorem is proved for the integrals along b·L\*; that they agree with the integrals along the line of v38 is verified numerically (§5), and follows by turning the line.
+- **The Mordell integral.** μ(c) = ∫_ℝ e^{−πixs²+2πcs}/(1 + e^{2πs}) ds, entire in c. (In Zwegers' notation μ(c) = ½·h(½ − c; −x); from memory.) With γ(c) = (ix)^{−1/2}·e^{−πic²/x}:
+  - (M1) μ(c) + μ(c + 1) = γ(c) (the two kernels add up to 1);
+  - (M2) μ(c + x) = Q^{1/2}·e^{−2πic}·μ(c) + i·Q^{3/8}·e^{−πic} (shift s → s + i; the residue at s = i/2);
+  - μ(0) = μ(1) = ½·γ(0);
+  - the same integral along L\* instead of ℝ has the same value (both lines pass through 0, the poles are on the imaginary axis, and the Gaussian decays in the sector between them).
+
+---
+
+### [v55 §2] Two lemmas
+
+Put cⱼ = Q^{j²/2}/(Q;Q)ⱼ and
+
+  𝒦(c) = ∫_{L\*} e^{−πixs²+2πcs}/((1 + w)·(−Pw;P²)∞) ds,  𝒦″(c) = ∫_{L\*} e^{−πixs²+2πcs}/(−Pw;P²)∞ ds.
+
+**Lemma P9 (proved).** J(a/b) = b·Σ_{j≥0} cⱼ·𝒦(a + jx) and I(a/b) = b·Σ_{j≥0} cⱼ·𝒦″(a + jx).
+
+Proof. With y = bs: e^{−πiy²+2πuy} = e^{−πixs²+2πas} and e^{2πby} = e^{2πxs}. Euler: (−Q^{1/2}e^{2πxs};Q)∞ = Σ cⱼ·e^{2πjxs}. On L\* the terms have modulus |cⱼ|, the rest of the integrand is bounded by a Gaussian times an exponential (no pole on L\*, and 1/((1 + w)(−Pw;P²)∞) has finite limits at both ends), so the sum can be integrated term by term. ∎
+
+**Lemma P10 (proved).** With r₀ = 1/(P;P²)∞ and
+
+  ρₖ = (−1)^{k+1}·P^{k²+3k+1}/((P²;P²)∞(P²;P²)ₖ(1 − P^{2k+1})),  ρ″ₖ = (−1)ᵏ·P^{k²+k}/((P²;P²)∞(P²;P²)ₖ):
+
+- (i) 1/((1 + w)(−Pw;P²)∞) = r₀/(1 + w) + Σ_{k≥0} ρₖ/(1 + P^{2k+1}w) and 1/(−Pw;P²)∞ = Σ_{k≥0} ρ″ₖ/(1 + P^{2k+1}w);
+- (ii) 𝒦(c) = r₀·μ(c) + Σ_{k≥0} ρₖ·P^{(k+½)²}·e^{−2πic(k+½)/x}·μ(c − k − ½), and 𝒦″(c) is the same sum with ρ″ₖ and without the first term.
+
+Proof. (i) Both functions tend to 0 on the circles |w| = |P|^{−2N}, so they are the sums of their principal parts. At w = −P^{−(2k+1)} the other factors of (−Pw;P²)∞ give (P^{−2k};P²)ₖ(P²;P²)∞ = (−1)ᵏP^{−k(k+1)}(P²;P²)ₖ(P²;P²)∞, and 1/(1 + w) = −P^{2k+1}/(1 − P^{2k+1}).
+
+(ii) P^ν = e^{−2πνσ}, so 1 + P^νw = 1 + e^{2π(s − νσ)}. On L\* this is bounded away from 0 uniformly in ν, and Σ|ρₖ| < ∞, so the sum in (i) can be integrated term by term. Substitute s = s′ + νσ; the line L\* is mapped to itself. With xσ = −i/2:
+
+  −πix(s′ + νσ)² + 2πc(s′ + νσ) = −πixs′² + 2π(c − ν/2)s′ + πiν²/(4x) − πicν/x,
+
+so ∫_{L\*} e^{−πixs²+2πcs}/(1 + P^νw) ds = P^{ν²/4}·e^{−πicν/x}·μ(c − ν/2). Take ν = 2k + 1. ∎
+
+So 𝒦 is a combination of Mordell integrals at the points c, c − ½, c − 3⁄2, …, and J is a Q-series of such combinations at c = a, a + x, a + 2x, …. The rules (M1), (M2) reduce all of them to μ(a) and μ(a − ½).
+
+---
+
+### [v55 §3] The theorem
+
+Notation for the reduced form.
+
+- N_Q(v) = Σ_{j≥0} Q^{j²}·vʲ/(Q;Q)ⱼ.
+- For r = ρ or ρ″: C[r](a) = Σ_{k≥0} (−1)ᵏ·rₖ·P^{(k+½)²}·e^{−2πia(k+½)/x}, E[r](a) = Σ_{k≥1} rₖ·P^{(k+½)²}·e^{−2πia(k+½)/x}·Σ_{i=1}^{k} (−1)^{k−i}·γ(a − ½ − i). Write C = C[ρ], E = E[ρ], C″ = C[ρ″], E″ = E[ρ″]. Explicitly
+
+    C″(a) = (P^{1/4}·e^{−πia/x}/(P²;P²)∞)·Σ_k P^{2k²+2k}·e^{−2πiak/x}/(P²;P²)ₖ,
+    C(a) = −(P^{5/4}·e^{−πia/x}/(P²;P²)∞)·Σ_k P^{2k²+4k}·e^{−2πiak/x}/((P²;P²)ₖ(1 − P^{2k+1})).
+
+  C″ is a Rogers–Ramanujan-type sum in P²; C has in addition the denominators 1 − P^{2k+1}.
+- 𝒬₀(a) = i·Q^{3/8}·e^{−πia}·Σ_{j>m≥0} cⱼ·z^{−m}·Q^{(2jm+j−1−m−m²)/2},  𝒬₁(a) = −Q^{3/8}·e^{−πia}·Σ_{j>m≥0} (−1)ʲ·cⱼ·(−z)^{−m}·Q^{(2jm+j−1−m−m²)/2}. With cⱼ = Q^{j²/2}/(Q;Q)ⱼ the exponent of Q is (j² + 2jm − m² + j − m − 1)/2 over (Q;Q)ⱼ: an indefinite form on the cone j > m ≥ 0.
+
+**Theorem 37 (proved, for the integrals along b·L\*).** For Im x < 0 and all a ∈ ℂ:
+
+  J(a/b) = b·{ N_Q(1/z)·[ r₀·μ(a) + C(a)·μ(a − ½) + E(a) ] + r₀·𝒬₀(a) + C(a)·𝒬₁(a) },
+
+  I(a/b) = b·{ N_Q(1/z)·[ C″(a)·μ(a − ½) + E″(a) ] + C″(a)·𝒬₁(a) }.
+
+Proof. By Lemmas P9, P10, J(a/b)/b = Σⱼ cⱼ·{ r₀·μ(a + jx) + Σₖ ρₖ·P^{(k+½)²}·e^{−2πi(a+jx)(k+½)/x}·μ(a + jx − k − ½) }, and e^{−2πi(a+jx)(k+½)/x} = (−1)ʲ·e^{−2πia(k+½)/x}.
+
+- *The shift by jx.* Iterating (M2): μ(c + jx) = Q^{j²/2}·e^{−2πijc}·μ(c) + εⱼ(c), εⱼ(c) = i·Q^{3/8}·e^{−πic}·Σ_{m=0}^{j−1} e^{−2πimc}·Q^{(2jm+j−1−m−m²)/2}. (Induction: ε_{j+1}(c) = Q^{1/2+j}e^{−2πic}·εⱼ(c) + i·Q^{3/8+j/2}·e^{−πic}.)
+- *The shift by k.* Iterating (M1): μ(c − k) = (−1)ᵏ·μ(c) + Σ_{i=1}^{k} (−1)^{k−i}·γ(c − i).
+- *The first term.* Σⱼ cⱼ·μ(a + jx) = N_Q(1/z)·μ(a) + Σⱼ cⱼεⱼ(a), and Σⱼ cⱼεⱼ(a) = 𝒬₀(a).
+- *The other terms.* At c = a − k − ½: e^{−2πic} = −1/z and e^{−πic} = i·(−1)ᵏ·e^{−πia}. So (−1)ʲ·μ(c + jx) = Q^{j²/2}·z^{−j}·μ(a − ½ − k) + (−1)ʲεⱼ(c), with (−1)ʲεⱼ(c) = −(−1)ᵏ·Q^{3/8}e^{−πia}·(−1)ʲ·Σ_m (−z)^{−m}Q^{…}. Summing over j with cⱼ gives N_Q(1/z)·μ(a − ½ − k) + (−1)ᵏ·𝒬₁(a). Then the shift by k, and the sum over k with ρₖP^{(k+½)²}e^{−2πia(k+½)/x}: the three parts are C(a)·N_Q(1/z)·μ(a − ½), N_Q(1/z)·E(a) and C(a)·𝒬₁(a).
+
+For I the same with ρ″ and without the first term. All series converge absolutely for every a (the factors P^{k²}, Q^{j²/2} dominate). ∎
+
+The structure is bilinear, as for the state integrals above the axis: three functions on the Q-side, N_Q(1/z), 𝒬₀, 𝒬₁, against three on the P-side, [r₀μ(a) + Cμ(a − ½) + E], r₀, C.
+
+---
+
+### [v55 §4] Consequences
+
+**4.1 Period integrals with the Jacobi variable as characteristic (proved).** For real 0 < c < 1, μ(c) = ½·∫_ℝ e^{πi(−x)s²}·cosh(2π(c − ½)s)/cosh(πs) ds, and Lemma P2 of v51 with σ = −x gives
+
+  μ(c) = e^{−πi/4}·∫₀^{i∞} ϑ_{c−½}(z′)·(z′ − x)^{−1/2} dz′.
+
+So for ½ < a < 1 both Mordell integrals of Theorem 37 are period integrals, of ϑ_{a−½} and ϑ_{a−1}; for other real a use (M1) first. The point −x lies above the axis: these period integrals are on their own mock side. ϑ_{±½} = 0, and ϑ₀ = ½·η³.
+
+**4.2 Where the Mordell integrals are elementary.** By (M1), (M2) and μ(0) = ½γ(0), μ(a) is a finite sum of Gaussians for a ∈ ℤ + ℤx. For a ∈ ½ + ℤ + ℤx it reduces to μ(½) = ½·∫_ℝ e^{−πixs²}/cosh(πs) ds.
+
+**4.3 The formula of Theorem Z below the axis (inference).** For Im x > 0, F(z) = i·P·e^{−πia}·[J(a/b) − I((a−1)/b)·𝒲(T) + p·T·I(a/b)·𝒲(p²T)] (v18). Below the axis J and I are given by Theorem 37. The Mordell integrals in the bracket are μ(a), from J only, and μ(a − ½), from all three terms (μ(a − 3⁄2) = γ(a − 3⁄2) − μ(a − ½)). So whatever functions replace 𝒲(T), 𝒲(p²T) on the other side, the bracket contains
+
+  b·N_Q(1/z)·μ(a)/(P;P²)∞.
+
+- At z ∈ q^ℤ (ψ₀, ψ₁) this term is elementary, in agreement with Theorem 34 of v52, where the other side is a false theta function.
+- At every other z it is a Mordell integral: the other side of F(z) is not a false theta function in any of the senses used so far. For z = −1 it is N_Q(−1)/(P;P²)∞ times the period integral of ½η³.
+
+This is an inference, not a theorem: it assumes that μ(a) is not itself a combination of the other terms, and it says nothing about what the other side is.
+
+**4.4 The classical point as a test (verified).** At a = 1 the bracket is J(1/b) − I(0)·φ₀(−p) − I(1/b)·φ₁(−p)/p (v24), and below the axis φ₀(−p), φ₁(−p) are replaced by ½A(P), −½B(P) (v51). The coefficient of μ(½) in the bracket is b·G(Q) times
+
+  C(1) + ½·C″(0)·A(P) + ½·P·C″(1)·B(P),
+
+and C″(0) = P^{1/4}H(P²)/(P²;P²)∞, C″(1) = P^{−3/4}G(P²)/(P²;P²)∞, C(1) = −(P^{1/4}/(P²;P²)∞)·Σ P^{2k²+2k}/((P²;P²)ₖ(1 − P^{2k+1})). So μ(½) cancels exactly when
+
+  (★)  Σ_{k≥0} q^{2k²+2k}/((q²;q²)ₖ(1 − q^{2k+1})) = ½·[ H(q²)·A(q) + G(q²)·B(q) ].
+
+(★) holds as an identity of power series to q²⁰⁰, and numerically at P (§5 line c). I have no proof of it; the left side is 1 + q + q² + q³ + 2q⁴ + q⁵ + 2q⁶ + ….
+
+Also at a = 1: I(0) and I(1/b) below the axis are the pure powers of Proposition M (v24), as v38 assumed (§5 line c). With Theorem 37 each of these is a formula for the classical Mordell integral μ(½) in terms of G(Q), a Rogers–Ramanujan sum in P² and 𝒬₁.
+
+**4.5 Above and below.** Above the axis 1/Φ_b = (−p·w;p²)∞/(−q^{1/2}e^{2πby};q)∞. Expanding the numerator and taking partial fractions of the denominator gives integrals of e^{−πiy²+2πuy}·wᵏ/((1 + w)(1 + q^{m+½}e^{2πby})), with one kernel in each variable; these are not Mordell integrals. Above the axis they carry the hyperbolic volume (Theorem 13). So for general z the two sides of the real axis are of different kinds: volume growth above, Mordell integrals in the Jacobi variable below, and only at z ∈ q^ℤ mock above and false below.
 
 ---
 
