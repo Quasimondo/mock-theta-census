@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v61)
+# Handoff: ψ\* modularity project (state after addendum v62)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -172,6 +172,13 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Theorem 46 (given also (L1), (L3)): W\* = Ω₀ + Δ, Ω₀ = [μ(t²) − 4A(−t²) − 4tB_o(t)]/(4(−t;t²)²∞); n₊ = ½[W\*(R) − ρ₊W\*(P)]; N = G\*(R) − M·G\*(P), G\* = ½𝔱V₋ + ½W\*V₊; all solutions G\* + sV₊, s = ρ₊s′.
 - Open: (I4): W\* = W = s₀ + (−t;t²)∞(¼μ(−t) − A(t)) (true to t²⁹⁹); it is all that S2 in the form of v57 needs (with Theorem 39). Material: s₀ = ΠΣ_N p^{(N+1)(N+2)/2}H_N/((p;p)_N(1 − p^{N+1})), H_N Galois numbers (checked to p¹¹⁹); S[θ] = −Σ_{I≥1}pᴵΥ_I. Note: e(R) = ρ₊e(P) for e = W\* − W does not force e = 0 (free direction).
 - The consolidated document takes v61 (notation, §1–§3) at the end of Part 11.
+
+**Addendum v62 (30 Nov 2026; (I4) not proved).** `docs/addendum-v62.md`, scripts `psi_star/v62/` (`i4_notes.py`). Not yet checked by the second instance.
+- Proved (given Theorems 44, 46): G\* = 𝐪₀/(−t;t²)∞ + ½Ω₀V₊; in the base p: G\*₁ = ½Ω₀A₁ − Ψ₀/Π, G\*₂ = −(p/2)Ω₀A₀ + p²Ψ₁/Π.
+- Verified, not proved: (B) 4tB_o(t) = (−t;t²)⁸∞(t²;t²)∞ − μ(t²) + 4A(−t²) (to t¹⁹⁹; its modular half follows from the proof of Lemma P13); (I4′) s₀ − Δ = μ(t²)/Π² − ½Πμ(−t) − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² (to t⁴⁰⁰); (I4) ⟺ (I4′) given (B) and μ(q) + 4A(−q) = (q;q²)⁵(q²;q²).
+- Material: s₀ = ΠΣ_N p^{(N+1)(N+2)/2}H_N/((p;p)_N(1 − p^{N+1})) (Galois numbers; to p⁴⁰⁰); everything in v59–v61 is a value or moment of 𝔉(u, v) = Σ p^{(a+b)(a+b+1)/2}uᵃvᵇ/((p;p)_a(p;p)_b): n_I = 𝔉(−pᴵ, pᴵ), 𝔱/Π = Σ pᴵ𝔉(−pᴵ, pᴵ), s₀/Π = Σ pᴵ𝔉(pᴵ, pᴵ), A₁/Π = 𝔉(−1, 1), B₁/Π = 𝔉(1, 1).
+- Tried without result: Lemma P14 / Wronskian (need μ in the same kind of series); s₀ through n_I; splitting into separate identities for s₀ and Δ; the modular route (the law of s₀ − Δ is equivalent to S2; e(R) = ρ₊e(P) does not force e = 0). Not tried: Hecke-type double sums, Appell–Lerch forms with Hickerson–Mortenson, a literature search for (B).
+- The consolidated document takes v62 §1 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 

@@ -1,0 +1,7 @@
+(a) exact power series:  (B) to t^199: True
+    (I4') to t^400: True
+    (s0) to p^400: True
+(b) numerics, 22 digits
+   tau = (0.3 - 0.6j):  |G* - ((t/2) V- + (W*/2) V+)| = 3.31e-24;  |G* - N - M G*'| = 2.01e-23
+   tau = (-0.2 - 0.5j):  |G* - ((t/2) V- + (W*/2) V+)| = 3.31e-24;  |G* - N - M G*'| = 2.96e-23
+   tau = (0.7 - 0.9j):  |G* - ((t/2) V- + (W*/2) V+)| = 8.27e-25;  |G* - N - M G*'| = 1.49e-23
