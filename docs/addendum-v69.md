@@ -6,6 +6,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 *Later remark (v70).* Open items 2 and 3 of §4 are done in `addendum-v70.md`. The laws of Theorem 16 of v24 leave one free constant each, and the free solution is the generator u of this addendum (Theorems 59, 60, Corollary K). At r = −1 there is no growth: φ₀ → 1, φ₁ → −1 in the regions |Re w| ≤ c₀, and Φ̃ is the only solution that is bounded there (Theorem 61); the rate (log 2)²/4 of Theorem 58 (a) belongs to r → +1.
 
+*Later remark (v71).* The exact rate of φ₀, φ₁ at r → +1 is π²/120 (Theorem 62 (e) of `addendum-v71.md`); the bound of Theorem 58 (a) has the rate (log 2)²/4.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified**, **classical** (a textbook fact, quoted from memory and checked numerically here).
 
 Notation of v36, v67, v68. Im τ > 0, r = e^{πiτ}, q = r²; r^a = e^{πiaτ}; ε = log(1/|r|); ps(r) a power series converging for |r| < 1. s_j = sin(jπ/5), 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂] (𝒮² = 1, det 𝒮 = −1). The fifth-order functions φ₀(r) = Σ r^{n²}(−r;r²)ₙ, φ₁(r) = Σ r^{(n+1)²}(−r;r²)ₙ and Φ̃ = (r^{−1/120}φ₀(r), r^{−49/120}φ₁(r))ᵀ; Theorem 28 (i) of v36: Φ̃(τ) = (−iτ)^{−1/2}·𝒮·Φ̃(−1/τ) + N(τ). Weber's 𝔣, 𝔣₁, 𝔣₂, θ₃ = φ(r) = Σ r^{n²}, χ₀ = (𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸, Z = 𝔣^{−24} = r/(−r;r²)²⁴∞, η(τ) = q^{1/24}(q;q)∞. The Rogers–Ramanujan functions G(q) = 1/((q;q⁵)∞(q⁴;q⁵)∞), H(q) = 1/((q²;q⁵)∞(q³;q⁵)∞),

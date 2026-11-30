@@ -128,6 +128,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **Freedom and no freedom (v68, Theorems 55, 56).** Scalar laws on the theta group, y(τ) = σ(−iτ)^{−1/2}y(−1/τ) + remainder with y = R^λ·ps(R): the solutions are one of them plus E(Z)·θ₃χ₀^δ𝔣^{−24λ} (δ = (1 − σ)/2), of size |w|^{1/2}e^{π(δ − ¼ + 2λ)Im w} at the cusp 1; a bound O(e^{κ/ε}) with κ ≤ π²(δ − ¼ + 2λ) forces E = 0 (Theorem 55). Applied to Ŷ = R^{−1/8}𝔪(−R) (Corollary I) and to 2q^{1/3}ω(−q^{1/2}) (Corollary J, given (W3)). Without freedom: q^{−1/8}𝔪(q) for the law of Theorem 49, the pair (q^{−1/24}f, 2q^{1/3}ω(q^{1/2})) for (W3), and (q^{71/120}χ₁, q^{−1/120}(χ₀ − 2)) for (Q2) are the only solutions of their shape (Theorem 56; valence formulas, Proposition W).
 - **A law with a 2×2 matrix (v69, Theorems 57, 58).** For the law of (φ₀, φ₁) on the theta group (Theorem 28 of Part 10) the homogeneous solutions of the shape (r^{−1/120}ps(r), r^{71/120}ps(r)) are E₁(Z)·u + E₂(Z)·Z·ũ, E₁, E₂ entire, with u = v⁽⁰⁾ + 60v⁽¹⁾, ũ = −½v⁽⁰⁾ + 60v⁽¹⁾, v⁽⁰⁾ = θ₃χ₀𝔣⁹·(𝔥, −𝔤), v⁽¹⁾ = θ₃^{−3}𝔣⁹·D(𝔥, −𝔤), 𝔤 and 𝔥 the Rogers–Ramanujan functions (Theorem 57). At the cusp 1, u has the size |w|^{1/2}e^{π Im w/30}; a homogeneous solution with a bound O(e^{κ/ε}), κ ≤ π²/30, is 0, and φ₀, φ₁ have the rate (log 2)²/4 at most, so Φ̃ is the only solution below π²/30 (Theorem 58).
 - **Laws between two vectors (v70, Theorems 59–61).** The fifth-order laws of Theorem 16 (Part 7) relate (f₁, f₀) at q to (F₀ − 1, F₁) at p, and (ψ₁, ψ₀) to (φ₀, φ₁) at −p; they see both cusps of Γ₀(2). Each has exactly one homogeneous solution of the right shape, c·(A_h, B_h) with A_h = ⅔h₁[ℰ(−𝔥, 𝔤) − 30D(−𝔥, 𝔤)], h₁ = η(2τ)³/η(τ)⁶, ℰ = 2E₂(2τ) − E₂(τ) (Theorem 59); one constant term fixes c (Theorem 60); B_h is the generator u of v69 at σ + 1 (Corollary K). φ₀(r) → 1, φ₁(r) → −1 at r = −1, and Φ̃ is the only solution of its law that is bounded there (Theorem 61).
+- **Growth rates (v71, Theorem 62).** On the radii, with ε = log(1/|R|): W = ¼ρ₊(1 + O(e^{−1.1/ε})) at R → +1 and W = s₀ + θ, 0 < θ < 1, s₀ = e^{π²/(20ε)} up to powers of ε, at R → −1; 𝔪(−R) has the rate π²/8 at +1 and lies in (0, 1) at −1; ω(−R) is bounded by a power of 1/ε at +1 and has the rate π²/12 at −1; φ₀, φ₁ have the rate π²/120 at +1 and the limits 1, −1 at −1. At R → +1 every solution W + E(Z)s^h has the leading term (¼ + E(0))ρ₊. The rates at −1 come from sums of positive terms (Lemma P34), those at +1 from the law (Theorem 51).
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -1716,7 +1717,7 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–61, Propositions B, M, M₂, W)
+## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–62, Propositions B, M, M₂, W)
 
 Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56 evaluate the kernel integrals of all types and the state integrals below the axis for general z. v57, at the end of this part, uses these entries for the sign twist at the fixed point: an explicit rigid half and a free half that is the mock partner of a false theta function (numerical); v58 identifies the partner as the second-order mock theta function ¼μ(−R) − A(R) (Theorem 39); v59 reduces the two observations of v57 to five identities between power series (Theorems 40, 41), v60 and v61 prove four of them (Theorems 42–44), and with them the rigid half of v57 and the solvability statement of v39 are theorems and the law has a proved q-series solution (Theorems 45, 46); the fifth identity is verified, not proved (v62 gives it a simpler form and the solution in the form 𝐪₀/(−R;R²)∞ + ½Ω₀V₊). For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
@@ -3661,6 +3662,80 @@ Conversely let (A, B) be a solution of the shape, with α_j, β_j as in Lemma P3
 (c) v − Φ̃ satisfies (H) of v69, and by (b) and the hypothesis it is bounded on that set. The proof of Theorem 58 (b) uses the bound only there, in the form |v| ≤ C·e^{π·Im w/30}. ∎
 
 *Remarks.* (1) The limit in (b) gives [s₂(sec(4π/15) + sec(π/15)) + s₁(sec(7π/15) + sec(2π/15))]/(5√3) = 1 and [s₁(sec(4π/15) + sec(π/15)) − s₂(sec(7π/15) + sec(2π/15))]/(5√3) = −1; verified to 25 digits. (2) The approach is slow: 1 − φ₀(−ϱ) ≈ 1 − ϱ, and for r = 1/5 the integral α·L is within 3% of C_r only at α = 10⁴. (3) The bound of Theorem 58 (a), with the rate (log 2)²/4, is attained at r → +1; at r = −1 there is no growth at all.
+
+*From `docs/addendum-v71.md`, notation; text unchanged.*
+
+Notation of v57, v64, v66, v67. ε > 0 and R = e^{−ε} or R = −e^{−ε}; so ε = log(1/|R|). ϕ = (√5 − 1)/2. For R = e^{−ε}: u = iε/π, P = e^{−π²/ε}, c(u) = (π/ε)^{1/2}, ρ₊ = −(π/ε)^{1/2}·e^{−ε/6}·e^{π²/(6ε)}. s₀(R) = −Σ_{n≥0} ε_n·R^{−n(n+1)/2}·Σ_{m>n} R^{m²}/(R²;R²)_m with the signs ε = (+, +, −, −) of period 4; 𝔪(q) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4(−q;q)²∞(q;q)∞); W = s₀ + (−R;R²)∞·𝔪(−R) (v67); ω(q) = Σ q^{2n(n+1)}/(q;q²)²_{n+1}; φ₀(r) = Σ r^{n²}(−r;r²)ₙ, φ₁(r) = Σ r^{(n+1)²}(−r;r²)ₙ. N₂(u) = √2·∫_ℝ e^{2πiux²}·cosh(πx)/cosh(2πx) dx (v66). Li₂ is the dilogarithm. c, C, κ are positive constants, not the same at each place.
+
+*From `docs/addendum-v71.md`, §1–§3; text unchanged.*
+
+### [v71 §1] Sums of positive terms
+
+**Lemma P34 (proved).** Let a > 0, b real, β > 0, 0 < α ≤ β, m ∈ {0, 1}, and let g: (0, ∞) → (0, ∞) be decreasing with ∫₀^∞ g < ∞ and g(s) ≤ C₀(1 + log(1/s)) for s ≤ 1. Put G(ξ) = ∫₀^ξ g, Φ(ξ) = −aξ² + G(βξ)/β, and let Φ\* = Φ(ξ\*) be the maximum of Φ on ξ ≥ 0. For 0 < ε ≤ ε₀ and n ≥ 0 let
+
+  T_n = exp(−aεn² − bεn + Σ_{k=0}^{n−1+m} g((α + kβ)ε)).
+
+Then c·ε^κ·e^{Φ\*/ε} ≤ T_{n\*} ≤ Σ_n T_n ≤ C·ε^{−κ}·e^{Φ\*/ε}, where n\* = ⌊ξ\*/ε⌋.
+
+*Proof.* g decreases, so for N ≥ 1: Σ_{k=0}^{N−1} g((α + kβ)ε) ≤ g(αε) + (βε)^{−1}∫_{αε}^{(α+(N−1)β)ε} g ≤ g(αε) + G(Nβε)/(βε), and ≥ (βε)^{−1}∫_{αε}^{(α+Nβ)ε} g ≥ [G(Nβε) − G(αε)]/(βε). Also 0 ≤ G((n + 1)βε) − G(nβε) ≤ G(βε), and G(s) ≤ C₀s(2 + log(1/s)) for s ≤ 1. So for all n
+
+  |log T_n − Φ(nε)/ε| ≤ |b|nε + C₁(1 + log(1/ε)).
+
+Upper bound: Φ ≤ Φ\* and Φ(ξ) ≤ G(∞)/β − aξ². Choose ξ₁ ≥ 4|b|/a with aξ₁²/2 ≥ G(∞)/β. For nε ≥ ξ₁: aεn² − |b|εn ≥ ¾aεn² ≥ aξ₁²/(2ε) + aξ₁n/4, so T_n ≤ C·ε^{−C₁}e^{−aξ₁n/4}; these add up to at most C·ε^{−C₁}. For nε < ξ₁ there are at most ξ₁/ε + 1 terms, each at most C·ε^{−C₁}e^{Φ\*/ε}. And Φ\* ≥ Φ(0) = 0. Lower bound: ξ\* − ε < n\*ε ≤ ξ\*, and Φ(ξ\*) − Φ(n\*ε) ≤ ∫_{n\*ε}^{ξ\*} g(βξ) dξ ≤ G(βε)/β ≤ C·ε(1 + log(1/ε)). ∎
+
+**The three cases (classical values of the dilogarithm: Li₂(ϕ²) = π²/15 − log²ϕ, Li₂(−ϕ) = −π²/15 + ½log²ϕ, Li₂(½) = π²/12 − ½log²2).**
+
+- (i) g(s) = −log(1 − e^{−s}), G(ξ) = π²/6 − Li₂(e^{−ξ}); a = ½, α = β = 2: Φ(ξ) = −ξ²/2 + [π²/6 − Li₂(e^{−2ξ})]/2. Φ′ = −ξ − log(1 − e^{−2ξ}) vanishes at e^{−ξ} = ϕ, and Φ\* = −½log²ϕ + ½[π²/6 − π²/15 + log²ϕ] = π²/20.
+- (ii) g(s) = −2log(1 − e^{−s}); a = 2, α = 1, β = 2: Φ(ξ) = −2ξ² + π²/6 − Li₂(e^{−2ξ}), maximal at e^{−2ξ} = ½, Φ\* = π²/12.
+- (iii) g(s) = log(1 + e^{−s}), G(ξ) = π²/12 + Li₂(−e^{−ξ}); a = 1, α = 1, β = 2: Φ(ξ) = −ξ² + [π²/12 + Li₂(−e^{−2ξ})]/2. Φ′ = −2ξ + log(1 + e^{−2ξ}) vanishes at e^{−2ξ} = ϕ, and Φ\* = −¼log²ϕ + ½[π²/12 − π²/15 + ½log²ϕ] = π²/120.
+
+In (i) and (ii), g(s) ≤ 2log(2/s) for s ≤ 1, since 1 − e^{−s} ≥ s/2.
+
+### [v71 §2] The law at R = +1
+
+**Lemma P35 (proved, given Theorem 51 of v66 and Weber's 𝔣(−1/u) = 𝔣(u)).** For Im u > 0, R = e^{πiu}, P = e^{−πi/u}:
+
+- (i) |N₂(u)| ≤ 1.
+- (ii) 𝔪(−R) = R^{1/8}·N₂(u) − c(u)·(R/P)^{1/8}·𝔪(−P).
+- (iii) W(R) = ρ₊·(−P;P²)∞·𝔪(−P) + s₀(R) + (−R;R²)∞·R^{1/8}·N₂(u).
+
+*Proof.* (i) |e^{2πiux²}| ≤ 1 and ∫_ℝ cosh(πx)/cosh(2πx) dx = 1/√2. (ii) is Theorem 51. (iii) (−R;R²)∞ = R^{1/24}𝔣(u) = R^{1/24}𝔣(−1/u) = (R/P)^{1/24}(−P;P²)∞. Multiply (ii) with it: the last term becomes −c(u)(R/P)^{1/6}(−P;P²)∞𝔪(−P), and ρ₊ = −c(u)(R/P)^{1/6}. ∎
+
+### [v71 §3] The rates
+
+**Theorem 62.** Let 0 < ε ≤ ε₀.
+
+- (a) (proved) At R = −e^{−ε}: s₀(R) > 0, W(R) = s₀(R) + θ with 0 < θ < 1, and c·ε^κ·e^{π²/(20ε)} ≤ s₀(R) ≤ C·ε^{−κ}·e^{π²/(20ε)}.
+- (b) (proved, given Theorem 51) At R = e^{−ε}: W(R) = ¼ρ₊·(1 + δ) with |δ| ≤ C·e^{−1.1/ε}.
+- (c) (proved; the first part given Theorem 51) 𝔪(−e^{−ε}) = −¼(π/ε)^{1/2}e^{−ε/8}e^{π²/(8ε)}·(1 + δ) with |δ| ≤ C·e^{−π²/(8ε)}; and 0 < 𝔪(q) < 1 for 0 < q < 1.
+- (d) (proved) c·ε^κ·e^{π²/(12ε)} ≤ ω(e^{−ε}) ≤ C·ε^{−κ}·e^{π²/(12ε)}; and 0 < ω(−e^{−ε}) ≤ 1 + (π/(8ε))^{1/2}.
+- (e) (proved) φ₀(e^{−ε}) and φ₁(e^{−ε}) lie between c·ε^κ·e^{π²/(120ε)} and C·ε^{−κ}·e^{π²/(120ε)}.
+- (f) (proved, given Theorem 51 and Theorem 53 of v67) For W₁ = W + E(Z)·s^h with E entire: W₁(e^{−ε})/ρ₊ → ¼ + E(0).
+
+*Proof.* (c), second part. (−q;q)²∞(q;q)∞ = (q²;q²)∞/(q;q²)∞ = ψ(q) = Σ_{n≥0} q^{n(n+1)/2} (Gauss). So 4ψ(q)𝔪(q) = 1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ), which for 0 < q < 1 is positive and smaller than 1 + 4(ψ(q) − 1).
+
+(a) Put p = e^{−ε}, so R = −p. The signs combine to (−1)ⁿ: s₀(−p) = −Σ_{M≥1} (−1)^M p^{M²}σ_M/(p²;p²)_M with σ_M = Σ_{n<M} (−1)ⁿp^{−n(n+1)/2}. With n = M − 1 − j:
+
+  s₀(−p) = Σ_{M≥1} c_M·p^{M(M+1)/2}/(p²;p²)_M,  c_M = Σ_{j=0}^{M−1} (−1)^j·p^{jM − j(j+1)/2}.
+
+The exponents jM − j(j+1)/2 increase with j (by M − j − 1 ≥ 1), so c_M is an alternating sum of decreasing terms: 1 − p^{M−1} ≤ c_M ≤ 1. The terms T_M = p^{M(M+1)/2}/(p²;p²)_M are those of Lemma P34, case (i), with b = ½, m = 0 (the factors are 1 − e^{−2kε}, k = 1 … M). So s₀(−p) ≤ Σ T_M ≤ C·ε^{−κ}e^{π²/(20ε)}, and s₀(−p) ≥ c_{n\*}T_{n\*} with c_{n\*} ≥ 1 − e^{−(n\*−1)ε} ≥ 1 − ϕ·e^{2ε} ≥ 1/5 for ε ≤ 1/10 (e^{−ξ\*} = ϕ). Finally W(−p) − s₀(−p) = (p;p²)∞·𝔪(p), between 0 and 1 by (c).
+
+(b) Lemma P35 (iii) at u = iε/π. (−P;P²)∞𝔪(−P) is a power series in P with the value ¼ at P = 0, and P = e^{−π²/ε}. |σ_M| ≤ M·R^{−M(M−1)/2} and M ≤ ε^{−1}e^{εM}, so |s₀(R)| ≤ ε^{−1}Σ_M e^{εM}R^{M(M+1)/2}/(R²;R²)_M ≤ C·ε^{−κ}e^{π²/(20ε)} by Lemma P34, case (i), with b = −½. (−R;R²)∞ ≤ exp(Σ_k R^{2k+1}) = exp(1/(2 sinh ε)) ≤ e^{1/(2ε)}, and |R^{1/8}N₂| ≤ 1. And |ρ₊| ≥ c·e^{π²/(6ε)}; π²/6 − max(π²/20, ½) > 1.1.
+
+(c), first part. Lemma P35 (ii), (i) at u = iε/π: c(u)(R/P)^{1/8} = (π/ε)^{1/2}e^{−ε/8}e^{π²/(8ε)}, 𝔪(−P) = ¼ + O(P).
+
+(d) The terms q^{2n(n+1)}/(q;q²)²_{n+1} at q = e^{−ε} are those of Lemma P34, case (ii), with b = 2, m = 1 (the factors are 1 − e^{−(2k+1)ε}, k = 0 … n, squared). At q = −e^{−ε} the terms are e^{−2εn(n+1)}/(−e^{−ε};e^{−2ε})²_{n+1}, positive and at most e^{−2εn²}; Σ_{n≥0} e^{−2εn²} ≤ 1 + ½(π/(2ε))^{1/2}.
+
+(e) The terms r^{n²}(−r;r²)ₙ of φ₀ at r = e^{−ε} are those of Lemma P34, case (iii), with b = 0, m = 0; those of φ₁/r have b = 2.
+
+(f) Z(R) = Z(P) and s^h(R) = ρ₊·s^h(P) (Lemmas P25, P26 of v67). As ε → 0, P → 0, Z(P) → 0, s^h(P) → 1. With (b). ∎
+
+*Remarks.*
+
+1. **Constants (verified; the first is a derivation).** W(−e^{−ε})·e^{−π²/(20ε)} → √2·ϕ/5^{1/4} = ((3 − √5)/√5)^{1/2} = 0.584500…. Derivation: at the saddle x = p^{2M} = ϕ², the term T_M is (ε/π)^{1/2}(1 − x)^{−1/2}x^{1/4}e^{Φ/ε} to leading order, c_M → 1/(1 + x^{1/2}), and the Gaussian sum over M gives x^{1/4}/((1 + x^{1/2})·((1 + x)/2)^{1/2}). Also ω(e^{−ε}) = ½e^{2ε/3}(π/ε)^{1/2}e^{π²/(12ε)}·(1 + o(1)) (10 digits at ε = 0.025; this is what (W3) gives), φ₀(e^{−ε}) ≈ (2s₂/√5)(π/ε)^{1/2}e^{π²/(120ε)} and φ₁(e^{−ε}) ≈ (2s₁/√5)(π/ε)^{1/2}e^{π²/(120ε)} (what Theorem 28 of v36 gives; quotients 0.9998 and 0.9948 at ε = 0.0125). Seen: 𝔪(e^{−ε}) → ½, ω(−e^{−ε}) → ⅓.
+2. **The cusp 1.** With R = −e^{−ε} we have u = 1 − 1/w, w = iπ/ε, q_w = e^{2πiw} = e^{−2π²/ε}. So W is of the size |q_w|^{−1/40} there, against |q_w|^{−5/24} for s^h (Lemma P28 of v67). An expansion of W at this cusp in powers of q_w, that is a law for W like (Ψ) of v70 for (φ₀, φ₁), is not derived here.
+3. **The bound of Theorem 58 (a)** of v69 has the rate (log 2)²/4 = 0.120; the exact rate of φ₀, φ₁ at r → +1 is π²/120 = 0.082, and at r → −1 it is 0 (Theorem 61).
+4. **(f).** A solution with E(0) = −¼ grows more slowly at R = +1 than W. So W is not the solution of slowest growth everywhere; it is the one of slowest growth at R = −1 (Theorem 54).
 
 ---
 

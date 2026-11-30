@@ -1,0 +1,41 @@
+1. Dilogarithm values and the maxima of Phi
+  Li2(phi^2) - (pi^2/15 - log^2 phi) = 7.4e-32
+  Li2(-phi) - (-pi^2/15 + log^2(phi)/2) = -3.7e-32
+  Li2(1/2) - (pi^2/12 - log^2(2)/2) = 4.93e-32
+  s0:    -xi^2/2 + [pi^2/6 - Li2(e^{-2 xi})]/2:  maximum at xi = 0.4812118251, value - expected = 0.0
+  omega: -2 xi^2 + pi^2/6 - Li2(e^{-2 xi}):  maximum at xi = 0.3465735903, value - expected = -9.86e-32
+  phi0:  -xi^2 + [pi^2/12 + Li2(-e^{-2 xi})]/2:  maximum at xi = 0.2406059125, value - expected = -2.47e-32
+2. W at R -> -1 (R = -e^{-eps}):  W = s0 + (p;p^2)_inf m(p);  explicit bounds 0.03 h e^(pi^2/(10 h)) <= s0(-p) <= (3/h + 3) e^(pi^2/(10 h)), h = 2 eps;  constant sqrt(2) phi/5^(1/4)
+  sqrt(2) phi/5^(1/4) = 0.584500458939
+  eps = 0.4:  eps*log W = 0.22592814 (pi^2/20 = 0.49348022);  W/(C e^(pi^2/(20 eps))) = 0.87644397;  W - s0 = 0.0808473;  bounds hold: True;  two forms of s0: 4.7e-31
+  eps = 0.2:  eps*log W = 0.37252481 (pi^2/20 = 0.49348022);  W/(C e^(pi^2/(20 eps))) = 0.93446664;  W - s0 = 0.0109316;  bounds hold: True;  two forms of s0: 2.45e-31
+  eps = 0.1:  eps*log W = 0.4363378 (pi^2/20 = 0.49348022);  W/(C e^(pi^2/(20 eps))) = 0.96615938;  W - s0 = 0.000184085;  bounds hold: True;  two forms of s0: 3.21e-31
+  eps = 0.05:  eps*log W = 0.46576234 (pi^2/20 = 0.49348022);  W/(C e^(pi^2/(20 eps))) = 0.98278991;  W - s0 = 5.00411e-8;  bounds hold: True;  two forms of s0: 1.45e-31
+  eps = 0.025:  eps*log W = 0.47983732 (pi^2/20 = 0.49348022);  W/(C e^(pi^2/(20 eps))) = 0.99131947;  W - s0 = 3.61919e-15;  bounds hold: True;  two forms of s0: 0.0
+  eps = 0.0125:  eps*log W = 0.48671314 (pi^2/20 = 0.49348022);  W/(C e^(pi^2/(20 eps))) = 0.99564045;  W - s0 = 1.87272e-29;  bounds hold: True;  two forms of s0: 0.0
+3. W and m(-R) at R -> +1:  W = rho_+ (-P;P^2)_inf m(-P) + s0(R) + (-R;R^2)_inf R^(1/8) N2(u)
+  u = (0.3 + 0.8j):  Theorem 51: 1.16e-31   the decomposition of W: 1.1e-31   |N2| = 0.662307 (<= 1)
+  u = (-1.4 + 0.6j):  Theorem 51: 1.23e-31   the decomposition of W: 1.78e-31   |N2| = 0.60057 (<= 1)
+  u = (0.0 + 0.35j):  Theorem 51: 3.94e-31   the decomposition of W: 5.92e-31   |N2| = 0.786455 (<= 1)
+  eps = 0.4:  |W|/(|rho_+|/4) - 1 = -0.00184;  |m(-R)|/(c (R/P)^(1/8)/4) - 1 = -0.0583;  |s0(R)| = 2.26 <= 3.497;  (-R;R^2)_inf = 2.749 <= e^(1/(2 eps)) = 3.49
+  eps = 0.2:  |W|/(|rho_+|/4) - 1 = 0.000214;  |m(-R)|/(c (R/P)^(1/8)/4) - 1 = -0.00198;  |s0(R)| = 7.858 <= 25.42;  (-R;R^2)_inf = 7.751 <= e^(1/(2 eps)) = 12.18
+  eps = 0.1:  |W|/(|rho_+|/4) - 1 = -2.54e-8;  |m(-R)|/(c (R/P)^(1/8)/4) - 1 = -3.02e-6;  |s0(R)| = 57.56 <= 616.1;  (-R;R^2)_inf = 60.84 <= e^(1/(2 eps)) = 148.4
+  eps = 0.05:  |W|/(|rho_+|/4) - 1 = 1.26e-15;  |m(-R)|/(c (R/P)^(1/8)/4) - 1 = -9.54e-12;  |s0(R)| = 3636.0 <= 1.737e+5;  (-R;R^2)_inf = 3724.0 <= e^(1/(2 eps)) = 2.203e+4
+4. m(-R) at R -> -1:  0 < m(p) < 1
+  m(0.5) = 0.42529091   m(0.9) = 0.48716256   m(0.99) = 0.49874685   m(0.999) = 0.49987497
+5. omega(-R):  at R -> -1 the rate pi^2/12; at R -> +1 bounded by 1 + sqrt(pi/(8 eps))
+  eps = 0.2:  eps*log omega(e^-eps) = 0.98443093 (pi^2/12 = 0.82246703);  omega(e^-eps)/[e^(2 eps/3) (pi/eps)^(1/2) e^(pi^2/(12 eps))/2] = 0.9925771036;  omega(-e^-eps) = 0.365423 <= 2.40125
+  eps = 0.1:  eps*log omega(e^-eps) = 0.93217572 (pi^2/12 = 0.82246703);  omega(e^-eps)/[e^(2 eps/3) (pi/eps)^(1/2) e^(pi^2/(12 eps))/2] = 0.9999098457;  omega(-e^-eps) = 0.348763 <= 2.98166
+  eps = 0.05:  eps*log omega(e^-eps) = 0.89298789 (pi^2/12 = 0.82246703);  omega(e^-eps)/[e^(2 eps/3) (pi/eps)^(1/2) e^(pi^2/(12 eps))/2] = 0.9999999824;  omega(-e^-eps) = 0.340895 <= 3.8025
+  eps = 0.025:  eps*log omega(e^-eps) = 0.86597514 (pi^2/12 = 0.82246703);  omega(e^-eps)/[e^(2 eps/3) (pi/eps)^(1/2) e^(pi^2/(12 eps))/2] = 1.0;  omega(-e^-eps) = 0.337076 <= 4.96333
+  eps = 0.0125:  eps*log omega(e^-eps) = 0.84844909 (pi^2/12 = 0.82246703);  omega(e^-eps)/[e^(2 eps/3) (pi/eps)^(1/2) e^(pi^2/(12 eps))/2] = 1.0;  omega(-e^-eps) = 0.335195 <= 6.60499
+6. phi0, phi1 at r -> +1:  the rate pi^2/120, and the leading term (2/sqrt 5) (pi/eps)^(1/2) e^(pi^2/(120 eps)) (s2, s1)
+  eps = 0.2:  eps*log phi0 = 0.306521, eps*log phi1 = 0.166193 (pi^2/120 = 0.0822467);  phi0/(lead s2) = 0.91031823,  phi1/(lead s1) = 0.73023689
+  eps = 0.1:  eps*log phi0 = 0.232641, eps*log phi1 = 0.174356 (pi^2/120 = 0.0822467);  phi0/(lead s2) = 0.94368382,  phi1/(lead s1) = 0.85248642
+  eps = 0.05:  eps*log phi0 = 0.176586, eps*log phi1 = 0.150617 (pi^2/120 = 0.0822467);  phi0/(lead s2) = 0.97853234,  phi1/(lead s1) = 0.94189819
+  eps = 0.025:  eps*log phi0 = 0.138536, eps*log phi1 = 0.126195 (pi^2/120 = 0.0822467);  phi0/(lead s2) = 0.99652019,  phi1/(lead s1) = 0.9842197
+  eps = 0.0125:  eps*log phi0 = 0.114765, eps*log phi1 = 0.108686 (pi^2/120 = 0.0822467);  phi0/(lead s2) = 0.99980251,  phi1/(lead s1) = 0.99475275
+7. Every solution has the same rate at R -> +1:  [W + E(Z) s^h](R)/rho_+ -> 1/4 + E(0)   (E(Z) = 3 - 2Z + Z^2)
+  eps = 0.4:  Z = 1.924e-11,  [W + E(Z) s^h]/rho_+ = 3.24953919837  (1/4 + E(0) = 3.25)
+  eps = 0.2:  Z = 3.702e-22,  [W + E(Z) s^h]/rho_+ = 3.25005359992  (1/4 + E(0) = 3.25)
+  eps = 0.1:  Z = 1.37e-43,  [W + E(Z) s^h]/rho_+ = 3.24999999366  (1/4 + E(0) = 3.25)

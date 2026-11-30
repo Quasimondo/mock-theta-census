@@ -6,6 +6,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task, chosen by
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 3 of §5 is treated in `addendum-v68.md`: the description of §2–§3 holds for every scalar law on the theta group (Theorem 55 there; it covers Ŷ of order 2 and ω(−q^{1/2}) of order 3), while the laws that see the full modular group or Γ₀(2) leave no freedom (Theorem 56 there).
 
+*Later remark (v71).* Open item 2 of §5 and the remark after Theorem 54 are settled in `addendum-v71.md`, Theorem 62: on the radius to R = −1, W = s₀ + θ with 0 < θ < 1 and s₀ = e^{π²/(20ε)} up to powers of ε (constant √2ϕ/5^{1/4}, by a saddle-point derivation and numerics); on the radius to R = +1, W = ¼ρ₊(1 + O(e^{−1.1/ε})), and every solution W + E(Z)s^h has the leading term (¼ + E(0))ρ₊ there.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified**, **classical** (a textbook fact, quoted from memory and checked numerically here).
 
 Notation of v57–v66. Im u > 0, τ = −u, R = e^{πiu}, P = e^{−πi/u} (the R̃ of v57), R^a = e^{πiau}; ρ₊ = i·c(τ)·(R/P)^{1/6} = −(−iu)^{−1/2}·(R/P)^{1/6}; φ(R) = Σ R^{n²} = θ₃(u); 𝔪(q) = m(1, q, −1); W = s₀ + (−R;R²)∞·𝔪(−R) and G = ½𝔱·V₋ + ½W·V₊ (Theorem 50). Weber's functions

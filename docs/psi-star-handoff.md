@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v70)
+# Handoff: ψ\* modularity project (state after addendum v71)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -238,6 +238,13 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Proved, given Theorem 16 of v24: Theorem 60 (all solutions of (F), (Ψ); one constant term fixes c). Given also Theorem 17 of v24: Theorem 61 (b) (bounded, with the same limits, in τ′ = 1 − 1/w, |Re w| ≤ c₀). Given also Theorem 28 (i) of v36: Theorem 61 (c) (Φ̃ is the only solution of its law that is bounded there).
 - Open: seventh and tenth order; a companion of (F) on the theta group.
 - The consolidated document takes v70 notation and §1–§2 at the end of Part 11.
+
+**Addendum v71 (30 Nov 2026; growth rates at R = ±1).** `docs/addendum-v71.md`, script `psi_star/v71/radial_rates.py`. Not yet checked by the second instance. Prompted by stress test round 7 (items 1.9, 1.15; report on the branch `stress-test-v7`).
+- Proved: Lemma P34 (a sum of positive terms T_n = exp(−aεn² − bεn + Σ g((α + kβ)ε)) is e^{Φ\*/ε} up to powers of ε, Φ = −aξ² + G(βξ)/β); the three values π²/20, π²/12, π²/120. Theorem 62 (a): W(−e^{−ε}) = s₀ + θ, 0 < θ < 1, s₀ = Σ c_M p^{M(M+1)/2}/(p²;p²)_M with 1 − p^{M−1} ≤ c_M ≤ 1, rate π²/20. (c) second part: 0 < 𝔪(q) < 1 on (0, 1) (the denominator of 𝔪 is ψ(q)). (d): ω(e^{−ε}) rate π²/12; ω(−e^{−ε}) ≤ 1 + (π/(8ε))^{1/2}. (e): φ₀, φ₁ at e^{−ε}: rate π²/120.
+- Proved, given Theorem 51 of v66: Lemma P35 (|N₂| ≤ 1; W(R) = ρ₊(−P;P²)∞𝔪(−P) + s₀(R) + (−R;R²)∞R^{1/8}N₂(u)); Theorem 62 (b): W(e^{−ε}) = ¼ρ₊(1 + O(e^{−1.1/ε})); (c): 𝔪(−e^{−ε}) = −¼(π/ε)^{1/2}e^{−ε/8}e^{π²/(8ε)}(1 + O(e^{−π²/(8ε)})); (f) (given also Theorem 53): W₁(e^{−ε})/ρ₊ → ¼ + E(0) for every solution.
+- Derivation and numerics, not proved: the constant √2ϕ/5^{1/4} of W at R = −1; the leading terms of ω(e^{−ε}), φ₀(e^{−ε}), φ₁(e^{−ε}).
+- Open: the expansion of W at the cusp 1 (W is of the size |q_w|^{−1/40} there), i.e. a law like (Ψ) of v70 for the sign twist.
+- The consolidated document takes v71 notation and §1–§3 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 
