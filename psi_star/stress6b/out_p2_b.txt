@@ -1,0 +1,14 @@
+
+(b) Theorem 49: mu(1/2;tau) = R^{-1/4} m(R^2) - i c P^{-1/4} m(P^2) - R^{-1/4} phi(R)^4/(4 (R^2;R^2)^3), Im tau < 0,
+    mu(1/2;tau) = int_0^inf e^{-pi i tau s^2}/cosh(pi s) ds by quadrature; R^a = e^{-pi i a tau}, P^a = e^{pi i a/tau}
+   tau = (0.3 - 0.8j)   |mu| = 0.3498    Thm 49 1.56e-25  (principal powers: 1.51e-25)  [0 s]
+   tau = (0.5 - 0.04j)  |mu| = 0.4339    Thm 49 7.56e-23  (principal powers: 2.08)  [1 s]
+   tau = (-0.5 - 0.04j) |mu| = 0.4339    Thm 49 7.56e-23  (principal powers: 2.08)  [1 s]
+   tau = (2.0 - 0.05j)  |mu| = 0.3097    Thm 49 3.02e-16  (principal powers: 3.39e+7)  [2 s]
+   tau = (-1.7 - 0.03j) |mu| = 0.3274    Thm 49 7.66e-25  (principal powers: 4.64)  [3 s]
+   tau = (0.03 - 0.02j) |mu| = 0.492     Thm 49 9.14e-19  (principal powers: 9.14e-19)  [1 s]
+   tau = (-0.02 - 0.05j) |mu| = 0.4819    Thm 49 1.96e-18  (principal powers: 2.4e+6)  [1 s]
+   tau = (6.0 - 8.0j)   |mu| = 0.1491    Thm 49 1.07e-23  (principal powers: 1.24e-7)  [0 s]
+   tau = (-9.0 - 2.0j)  |mu| = 0.1601    Thm 49 8.44e-25  (principal powers: 0.158)  [1 s]
+   tau = (-1.1 - 0.5j)  |mu| = 0.3412    Thm 49 1.63e-25  (principal powers: 1.53)  [0 s]
+   tau = (3.3 - 0.4j)   |mu| = 0.2525    Thm 49 6.34e-25  (principal powers: 3.6)  [1 s]

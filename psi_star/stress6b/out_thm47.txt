@@ -1,0 +1,41 @@
+v64 Theorem 47 pieces, 30 digits. p = -t; z, zeta as stated.
+  p = (-0.4 + 0.2j) (|p| = 0.447)
+    Step A  z = (-1.0 + 0.0j)                1.04e-27
+    Step A  z = (0.3 + 1.1j)                 1.04e-27
+    Step A  z = (0.12000012 - 0.16000016j)   1.32e-13
+    Step A  z = (-1.99998 - 0.99999j)        2.48e-16
+    Step A  z = (2.5 - 0.7j)                 1.04e-27
+    Step B  1.42e-30
+    Lemma P19: C = (0.0306524 + 0.362998j); max |F(zeta) - C|/|C| over zeta near 1, 1/p, Q, at -1, -1/p, 3 - 2i: 6.14e-14
+    a(-1/p) - a(-1) + e1^7/(4 e2^6): 9.99e-31
+    Theorem 47: 7.5e-28
+  p = (0.55 - 0.3j) (|p| = 0.626)
+    Step A  z = (-1.0 + 0.0j)                2.98e-28
+    Step A  z = (0.3 + 1.1j)                 3.01e-28
+    Step A  z = (0.21250021 - 0.33000033j)   1.07e-12
+    Step A  z = (1.4012599 + 0.76432357j)    6.94e-16
+    Step A  z = (2.5 - 0.7j)                 2.99e-28
+    Step B  1.37e-31
+    Lemma P19: C = (0.351633 + 0.975522j); max |F(zeta) - C|/|C| over zeta near 1, 1/p, Q, at -1, -1/p, 3 - 2i: 1.04e-13
+    a(-1/p) - a(-1) + e1^7/(4 e2^6): 4.7e-30
+    Theorem 47: 1.02e-28
+  p = (-0.8 + 0.05j) (|p| = 0.802)
+    Step A  z = (-1.0 + 0.0j)                4.34e-27
+    Step A  z = (0.3 + 1.1j)                 4.38e-27
+    Step A  z = (0.63750064 - 0.08000008j)   9.54e-13
+    Step A  z = (-1.2451237 - 0.077820233j)  6.35e-16
+    Step A  z = (2.5 - 0.7j)                 4.38e-27
+    Step B  2.5e-30
+    Lemma P19: C = (149.841 + 169.214j); max |F(zeta) - C|/|C| over zeta near 1, 1/p, Q, at -1, -1/p, 3 - 2i: 1.02e-14
+    a(-1/p) - a(-1) + e1^7/(4 e2^6): 2.69e-30
+    Theorem 47: 4.58e-27
+  p = (0.1 + 0.85j) (|p| = 0.856)
+    Step A  z = (-1.0 + 0.0j)                9.59e-25
+    Step A  z = (0.3 + 1.1j)                 9.59e-25
+    Step A  z = (-0.71250071 + 0.17000017j)  3.47e-15
+    Step A  z = (0.13651741 - 1.160398j)     9.59e-19
+    Step A  z = (2.5 - 0.7j)                 9.59e-25
+    Step B  1.66e-29
+    Lemma P19: C = (0.291724 + 0.902911j); max |F(zeta) - C|/|C| over zeta near 1, 1/p, Q, at -1, -1/p, 3 - 2i: 7.61e-15
+    a(-1/p) - a(-1) + e1^7/(4 e2^6): 4.13e-30
+    Theorem 47: 7.99e-25

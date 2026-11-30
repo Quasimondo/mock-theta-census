@@ -1,0 +1,8 @@
+
+(f) the worst points of (a), (b) again at 40 digits (precision of the Lambert series of m near |q| = 1)
+   Thm 51 u = (2.0 + 0.03j)  6.76e-33
+   Thm 51 u = (0.03 + 0.02j) 2.7e-37
+   Thm 51 u = (0.001 + 0.03j) 3.96e-34
+   Thm 49 tau = (2.0 - 0.05j)  9.71e-32
+   Thm 49 tau = (0.03 - 0.02j) 3.01e-34
+   Thm 49 tau = (-0.02 - 0.05j) 4.2e-34

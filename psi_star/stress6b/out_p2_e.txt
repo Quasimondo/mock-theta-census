@@ -1,0 +1,16 @@
+
+(e) the homogeneous solution h of v58 §2: h + c(u) h(-1/u) = 0 (Im u > 0); and G with Y replaced by Y + h in the
+    sign-twist law N = G(R) - M G(P) (own N, M): it must hold again (S2 says Y is free up to such h)
+   u = (0.2 + 0.9j) |h| = 0.9698    |h + c h'|/|h| = 2.61e-25
+   u = (-0.6 + 0.4j) |h| = 6.698     |h + c h'|/|h| = 6.36e-26
+   u = (1.7 + 0.3j) |h| = 2.761     |h + c h'|/|h| = 6.19e-25
+   u = (0.05 + 0.1j) |h| = 69.21     |h + c h'|/|h| = 4.7e-25
+   tau = (0.3 - 0.6j) Y          law residual 4.5e-21
+   tau = (0.3 - 0.6j) Y + h      law residual 5.02e-20
+   tau = (0.3 - 0.6j) Y + 1 (control)  law residual 5.22
+   tau = (-1.6 - 0.5j) Y          law residual 7.93e-21
+   tau = (-1.6 - 0.5j) Y + h      law residual 4.76e-20
+   tau = (-1.6 - 0.5j) Y + 1 (control)  law residual 1.55
+   tau = (1.7 - 0.4j) Y          law residual 5.43e-21
+   tau = (1.7 - 0.4j) Y + h      law residual 1.63e-19
+   tau = (1.7 - 0.4j) Y + 1 (control)  law residual 6.45

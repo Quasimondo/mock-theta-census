@@ -1,0 +1,8 @@
+
+(b2) refinement at kappa-hat = -0.49, 1.49 (line 0.005 from poles on both sides)
+   kh = -0.49     41 pieces: Thm 38 vs quadrature 1.17e-11
+   kh = -0.49    401 pieces: Thm 38 vs quadrature 8.37e-26
+   kh = -0.49   2001 pieces: Thm 38 vs quadrature 8.37e-26
+   kh = 1.49      41 pieces: Thm 38 vs quadrature 3.29e-13
+   kh = 1.49     401 pieces: Thm 38 vs quadrature 1.76e-25
+   kh = 1.49    2001 pieces: Thm 38 vs quadrature 1.76e-25

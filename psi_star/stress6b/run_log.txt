@@ -1,0 +1,230 @@
+=== Priority 1: the sign twist below the axis (sign.py, sign_hp.py) ===
+Priority 1: the sign twist below the axis with my own N, M (round-4 quadratures of the kernel and state integrals,
+independent of Theorems 20, 37, 38). At each tau (Im tau < 0), R = e^{-pi i tau}, P = R~ = e^{pi i/tau}, powers
+R^a = e^{-pi i a tau}, P^a = e^{pi i a/tau}; c(tau) = e^{pi i/4} tau^{-1/2} principal (the branch v57 uses):
+ eig+/-  : |M V+-(P) - rho+- V+-(R)| / |rho V(R)|, rho+ = i c (R/P)^{1/6}, rho- = c (R/P)^{1/6}
+ S1      : |N + M N' - t(R) V-(R)| / |N + M N'|           (Theorem 45)
+ n-      : |n- - (t(R) - rho- t(P))/2| / |n-|             (Theorem 41/45, N = n+ V+ + n- V-)
+ T       : |n+ + rho+ n+'| / |n+|                          (Observation T of v39)
+ S2      : n+ against s0(R)/2 - rho+ s0(P)/2 + R^{1/8}(-R;R^2) k2 Pi2(tau)/2, Pi2 by own quadrature   (v57 S2 / Thm 52)
+ T50     : |N - G(R) + M G(P)| / |N|, G = t V-/2 + [s0 + (-R;R^2) m(1,-R,-1)] V+/2           (Theorem 50)
+ T39     : the same with y = mu(-R)/4 - A(R) (Theorem 39's Y; equal to m(1,-R,-1) by Andrews' relation + (AL))
+ princ   : T50 with principal powers R^{1/6}, P^{1/6} (only where it differs: the branch pitfall)
+
+dps = 20
+   tau = (0.3 - 0.6j)     |R| = 0.152 |P| = 0.015  eig+ 3.55e-21  eig- 2.04e-21  rho-rho-'+1 2.1e-21  S1 5.9e-21  n- 5.73e-21  T 2.1e-21  S2 9.54e-22  T50 4.5e-21  T39 3.35e-21  [1 s]
+   tau = (-0.2 - 0.5j)    |R| = 0.208 |P| = 0.004  eig+ 1.12e-21  eig- 3.85e-21  rho-rho-'+1 1.4e-21  S1 3.8e-21  n- 1.56e-21  T 1.52e-21  S2 1.85e-21  T50 3.43e-21  T39 9.95e-22  [1 s]
+   tau = (0.7 - 0.9j)     |R| = 0.059 |P| = 0.114  eig+ 1.04e-21  eig- 9.74e-22  rho-rho-'+1 1.8e-21  S1 5.04e-21  n- 7.08e-21  T 9.39e-22  S2 3.79e-21  T50 6.22e-21  T39 3.79e-21  [1 s]
+   tau = (0.5 - 0.05j)    |R| = 0.855 |P| = 0.537  eig+ 2.85e-21  eig- 5.29e-21  rho-rho-'+1 2.0e-21  S1 1.19e-19  n- 2.03e-19  T 7.82e-21  S2 5.29e-19  T50 1.53e-18  T39 8.02e-19  princ: eig- 1.0  [79 s]
+   tau = (1.5 - 0.06j)  N, M: line too long (N = 203345)
+   tau = (2.0 - 0.1j)   N, M: line too long (N = 164831)
+   tau = (-0.5 - 0.1j)    |R| = 0.730 |P| = 0.299  eig+ 4.66e-21  eig- 2.73e-21  rho-rho-'+1 1.4e-21  S1 4.74e-21  n- 1.42e-21  T 6.69e-21  S2 2.7e-20  T50 2.84e-20  T39 1.96e-20  princ: eig- 1.0  [19 s]
+   tau = (-2.0 - 0.15j)   |R| = 0.624 |P| = 0.889  eig+ 7.35e-21  eig- 8.71e-21  rho-rho-'+1 1.5e-21  S1 9.24e-21  n- 3.19e-20  T 3.95e-20  S2 6.32e-19  T50 3.4e-19  T39 2.95e-19  princ: eig- 1.0  [219 s]
+   tau = (-1.0 - 0.08j)   |R| = 0.778 |P| = 0.779  eig+ 3.0e-20  eig- 1.49e-20  rho-rho-'+1 1.2e-21  S1 5.86e-20  n- 2.97e-20  T 2.78e-20  S2 3.13e-20  T50 3.42e-20  T39 3.42e-20  [296 s]
+   tau = (0.02 - 0.1j)    |R| = 0.730 |P| = 0.000  eig+ 1.04e-20  eig- 1.43e-20  rho-rho-'+1 1.3e-21  S1 2.4e-20  n- 7.15e-21  T 9.96e-20  S2 4.37e-20  T50 3.3e-18  T39 3.9e-18  princ: eig- 1.0  [3 s]
+   tau = (3.0 - 4.0j)     |R| = 0.000 |P| = 0.605  eig+ 7.09e-21  eig- 8.07e-21  rho-rho-'+1 1.0e-21  S1 1.03e-17  n- 8.99e-21  T 1.43e-20  S2 3.71e-21  T50 2.23e-19  T39 1.36e-20  princ: eig- 1.73  [3 s]
+   tau = (-5.0 - 2.0j)    |R| = 0.002 |P| = 0.805  eig+ 3.33e-20  eig- 2.68e-20  rho-rho-'+1 1.0e-21  S1 3.33e-19  n- 2.13e-20  T 6.97e-21  S2 7.65e-21  T50 4.96e-20  T39 3.22e-20  princ: eig- 1.73  [6 s]
+   tau = (8.0 - 1.0j)     |R| = 0.043 |P| = 0.953  eig+ 1.36e-20  eig- 1.36e-20  rho-rho-'+1 2.4e-21  S1 1.95e-20  n- 1.67e-18  T 2.43e-20  S2 1.7e-18  T50 1.98e-17  T39 1.97e-17  princ: eig- 1.73  [504 s]
+   tau = (-8.0 - 1.5j)    |R| = 0.009 |P| = 0.931  eig+ 5.38e-20  eig- 6.02e-20  rho-rho-'+1 2.1e-21  S1 9.6e-20  n- 1.32e-19  T 1.34e-20  S2 1.27e-19  T50 1.29e-19  T39 1.32e-19  princ: eig- 1.73  [104 s]
+   tau = (12.0 - 0.5j)  N, M: line too long (N = 575821)
+   tau = (-3.2 - 0.8j)    |R| = 0.081 |P| = 0.794  eig+ 6.72e-21  eig- 4.25e-21  rho-rho-'+1 1.5e-21  S1 1.35e-20  n- 1.09e-19  T 5.62e-21  S2 6.65e-20  T50 6.2e-20  T39 5.24e-20  princ: eig- 1.73  [11 s]
+   tau = (2.5 - 0.3j)     |R| = 0.390 |P| = 0.862  eig+ 2.32e-21  eig- 7.14e-21  rho-rho-'+1 2.1e-21  S1 4.81e-21  n- 5.07e-20  T 4.04e-21  S2 2.5e-20  T50 6.55e-20  T39 4.05e-20  princ: eig- 1.0  [94 s]
+   tau = (-1.2 - 0.3j)    |R| = 0.390 |P| = 0.540  eig+ 3.92e-21  eig- 6.76e-21  rho-rho-'+1 2.0e-21  S1 4.15e-21  n- 3.69e-21  T 3.94e-21  S2 7.46e-21  T50 3.19e-21  T39 3.47e-21  princ: eig- 1.0  [8 s]
+   tau = (4.5 - 2.0j)     |R| = 0.002 |P| = 0.772  eig+ 6.07e-21  eig- 4.36e-21  rho-rho-'+1 2.0e-21  S1 5.94e-20  n- 4.77e-20  T 5.01e-21  S2 4.87e-20  T50 1.96e-19  T39 1.53e-19  princ: eig- 1.73  [9 s]
+   tau = (-0.9 - 1.4j)    |R| = 0.012 |P| = 0.204  eig+ 3.53e-21  eig- 3.86e-21  rho-rho-'+1 2.0e-21  S1 3.15e-20  n- 6.19e-21  T 8.07e-22  S2 1.18e-21  T50 8.78e-21  T39 2.48e-21  [1 s]
+   tau = (0.1 - 3.0j)     |R| = 0.000 |P| = 0.351  eig+ 1.58e-21  eig- 3.15e-21  rho-rho-'+1 1.6e-21  S1 8.52e-19  n- 7.86e-21  T 6.33e-21  S2 8.09e-21  T50 2.63e-20  T39 4.3e-21  [1 s]
+
+(d) points near the real axis, with N, M from my Theorems 37, 38 (thm3738.py) instead of the round-4 lines
+Priority 1: the sign twist below the axis with my own N, M (round-4 quadratures of the kernel and state integrals,
+independent of Theorems 20, 37, 38). At each tau (Im tau < 0), R = e^{-pi i tau}, P = R~ = e^{pi i/tau}, powers
+R^a = e^{-pi i a tau}, P^a = e^{pi i a/tau}; c(tau) = e^{pi i/4} tau^{-1/2} principal (the branch v57 uses):
+ eig+/-  : |M V+-(P) - rho+- V+-(R)| / |rho V(R)|, rho+ = i c (R/P)^{1/6}, rho- = c (R/P)^{1/6}
+ S1      : |N + M N' - t(R) V-(R)| / |N + M N'|           (Theorem 45)
+ n-      : |n- - (t(R) - rho- t(P))/2| / |n-|             (Theorem 41/45, N = n+ V+ + n- V-)
+ T       : |n+ + rho+ n+'| / |n+|                          (Observation T of v39)
+ S2      : n+ against s0(R)/2 - rho+ s0(P)/2 + R^{1/8}(-R;R^2) k2 Pi2(tau)/2, Pi2 by own quadrature   (v57 S2 / Thm 52)
+ T50     : |N - G(R) + M G(P)| / |N|, G = t V-/2 + [s0 + (-R;R^2) m(1,-R,-1)] V+/2           (Theorem 50)
+ T39     : the same with y = mu(-R)/4 - A(R) (Theorem 39's Y; equal to m(1,-R,-1) by Andrews' relation + (AL))
+ princ   : T50 with principal powers R^{1/6}, P^{1/6} (only where it differs: the branch pitfall)
+
+dps = 20
+   tau = (1.5 - 0.06j)    |R| = 0.828 |P| = 0.920  eig+ 5.04e-21  eig- 1.09e-20  rho-rho-'+1 1.6e-21  S1 9.43e-20  n- 1.38e-18  T 7.65e-20  S2 1.11e-18  T50 1.71e-18  T39 1.51e-18  princ: eig- 1.0  [28 s]
+   tau = (2.0 - 0.1j)     |R| = 0.730 |P| = 0.925  eig+ 9.95e-20  eig- 5.11e-20  rho-rho-'+1 1.1e-22  S1 4.85e-20  n- 4.21e-18  T 4.73e-20  S2 7.91e-18  T50 5.07e-17  T39 4.24e-17  princ: eig- 1.0  [29 s]
+   tau = (0.5 - 0.02j)    |R| = 0.939 |P| = 0.778  eig+ 1.06e-19  eig- 7.32e-20  rho-rho-'+1 2.0e-21  S1 3.24e-18  n- 6.16e-18  T 2.67e-19  S2 5.27e-18  T50 1.8e-16  T39 1.97e-16  princ: eig- 1.0  [33 s]
+   tau = (-0.5 - 0.03j)   |R| = 0.910 |P| = 0.687  eig+ 3.19e-20  eig- 2.01e-20  rho-rho-'+1 1.4e-21  S1 1.44e-19  n- 8.91e-20  T 3.06e-19  S2 1.26e-18  T50 3.73e-18  T39 1.27e-18  princ: eig- 1.0  [29 s]
+   tau = (-2.0 - 0.05j)   |R| = 0.855 |P| = 0.962  eig+ 1.61e-18  eig- 1.36e-18  rho-rho-'+1 2.2e-21  S1 1.39e-18  n- 1.03e-17  T 1.24e-18  S2 1.7e-17  T50 5.4e-14  T39 5.41e-14  princ: eig- 1.0  [33 s]
+   tau = (-1.0 - 0.02j)   |R| = 0.939 |P| = 0.939  eig+ 2.76e-10  eig- 1.33e-10  rho-rho-'+1 2.0e-21  S1 8.91e-11  n- 1.35e-11  T 5.82e-10  S2 2.26e-10  T50 6.86e-11  T39 6.86e-11  [33 s]
+   tau = (0.9 - 0.01j)    |R| = 0.969 |P| = 0.962  eig+ 2.28e-20  eig- 2.73e-20  rho-rho-'+1 2.4e-21  S1 7.26e-19  n- 9.84e-18  T 1.4e-19  S2 1.99e-18  T50 3.55e-18  T39 3.56e-18  princ: eig- 1.0  [42 s]
+   tau = (8.0 - 0.3j)     |R| = 0.390 |P| = 0.985  eig+ 3.16e-20  eig- 2.06e-20  rho-rho-'+1 1.5e-21  S1 5.61e-20  n- 3.84e-18  T 6.91e-20  S2 9.18e-18  T50 1.2e-17  T39 1.19e-17  princ: eig- 1.73  [63 s]
+
+--- sign_hp.py (32 digits)
+
+=== Priority 1: Theorem 47 (thm47.py) ===
+v64 Theorem 47 pieces, 30 digits. p = -t; z, zeta as stated.
+  p = (-0.4 + 0.2j) (|p| = 0.447)
+    Step A  z = (-1.0 + 0.0j)                1.04e-27
+    Step A  z = (0.3 + 1.1j)                 1.04e-27
+    Step A  z = (0.12000012 - 0.16000016j)   1.32e-13
+    Step A  z = (-1.99998 - 0.99999j)        2.48e-16
+    Step A  z = (2.5 - 0.7j)                 1.04e-27
+    Step B  1.42e-30
+    Lemma P19: C = (0.0306524 + 0.362998j); max |F(zeta) - C|/|C| over zeta near 1, 1/p, Q, at -1, -1/p, 3 - 2i: 6.14e-14
+    a(-1/p) - a(-1) + e1^7/(4 e2^6): 9.99e-31
+    Theorem 47: 7.5e-28
+  p = (0.55 - 0.3j) (|p| = 0.626)
+    Step A  z = (-1.0 + 0.0j)                2.98e-28
+    Step A  z = (0.3 + 1.1j)                 3.01e-28
+    Step A  z = (0.21250021 - 0.33000033j)   1.07e-12
+    Step A  z = (1.4012599 + 0.76432357j)    6.94e-16
+    Step A  z = (2.5 - 0.7j)                 2.99e-28
+    Step B  1.37e-31
+    Lemma P19: C = (0.351633 + 0.975522j); max |F(zeta) - C|/|C| over zeta near 1, 1/p, Q, at -1, -1/p, 3 - 2i: 1.04e-13
+    a(-1/p) - a(-1) + e1^7/(4 e2^6): 4.7e-30
+    Theorem 47: 1.02e-28
+  p = (-0.8 + 0.05j) (|p| = 0.802)
+    Step A  z = (-1.0 + 0.0j)                4.34e-27
+    Step A  z = (0.3 + 1.1j)                 4.38e-27
+    Step A  z = (0.63750064 - 0.08000008j)   9.54e-13
+    Step A  z = (-1.2451237 - 0.077820233j)  6.35e-16
+    Step A  z = (2.5 - 0.7j)                 4.38e-27
+    Step B  2.5e-30
+    Lemma P19: C = (149.841 + 169.214j); max |F(zeta) - C|/|C| over zeta near 1, 1/p, Q, at -1, -1/p, 3 - 2i: 1.02e-14
+    a(-1/p) - a(-1) + e1^7/(4 e2^6): 2.69e-30
+    Theorem 47: 4.58e-27
+  p = (0.1 + 0.85j) (|p| = 0.856)
+    Step A  z = (-1.0 + 0.0j)                9.59e-25
+    Step A  z = (0.3 + 1.1j)                 9.59e-25
+    Step A  z = (-0.71250071 + 0.17000017j)  3.47e-15
+    Step A  z = (0.13651741 - 1.160398j)     9.59e-19
+    Step A  z = (2.5 - 0.7j)                 9.59e-25
+    Step B  1.66e-29
+    Lemma P19: C = (0.291724 + 0.902911j); max |F(zeta) - C|/|C| over zeta near 1, 1/p, Q, at -1, -1/p, 3 - 2i: 7.61e-15
+    a(-1/p) - a(-1) + e1^7/(4 e2^6): 4.13e-30
+    Theorem 47: 7.99e-25
+
+=== Priority 1: Theorems 51, 49 (p2.py a, b, f) ===
+(a) Theorem 51: R^{-1/8} m(-R) + c(u) P^{-1/8} m(-P) = N2(u), Im u > 0, R = e^{pi i u}, P = e^{-pi i/u}; N2 by the
+    period integral (own) and by Lemma P11 (i) (own); m = m(1, q, -1) by its Lambert series.  dps = 25
+   u = (0.2 + 0.9j)   |R| = 0.059 |P| = 0.036  |N2| = 0.6481    vs period 4.99e-27  vs P11(i) 2.14e-26  periods agree 2.34e-26  [3 s]
+   u = (0.5 + 0.05j)  |R| = 0.855 |P| = 0.537  |N2| = 0.8094    vs period 2.15e-24  vs P11(i) 2.13e-24  periods agree 1.72e-26  [3 s]
+   u = (-0.5 + 0.05j) |R| = 0.855 |P| = 0.537  |N2| = 0.8094    vs period 2.22e-24  vs P11(i) 2.21e-24  periods agree 2.68e-26  [3 s]
+   u = (2.0 + 0.03j)  |R| = 0.910 |P| = 0.977  |N2| = 0.5793    vs period 1.89e-17  vs P11(i) 1.89e-17  periods agree 1.26e-26  [3 s]
+   u = (-1.7 + 0.04j) |R| = 0.882 |P| = 0.957  |N2| = 0.6086    vs period 9.12e-25  vs P11(i) 9.25e-25  periods agree 1.38e-26  [3 s]
+   u = (0.03 + 0.02j) |R| = 0.939 |P| = 0.000  |N2| = 0.9757    vs period 7.49e-22  vs P11(i) 7.49e-22  periods agree 2.03e-26  [2 s]
+   u = (-0.02 + 0.05j) |R| = 0.855 |P| = 0.000  |N2| = 0.9489    vs period 2.58e-22  vs P11(i) 2.58e-22  periods agree 1.55e-26  [2 s]
+   u = (6.0 + 8.0j)   |R| = 0.000 |P| = 0.778  |N2| = 0.2912    vs period 1.96e-24  vs P11(i) 1.95e-24  periods agree 1.46e-26  [2 s]
+   u = (-9.0 + 2.0j)  |R| = 0.002 |P| = 0.929  |N2| = 0.3137    vs period 4.81e-25  vs P11(i) 4.59e-25  periods agree 2.31e-26  [2 s]
+   u = (1.3 + 0.2j)   |R| = 0.533 |P| = 0.695  |N2| = 0.6444    vs period 1.3e-25   vs P11(i) 1.45e-25  periods agree 1.66e-26  [2 s]
+   u = (-2.6 + 0.5j)  |R| = 0.208 |P| = 0.799  |N2| = 0.5163    vs period 2.8e-25   vs P11(i) 2.71e-25  periods agree 1.59e-26  [2 s]
+   u = (0.001 + 0.03j) |R| = 0.910 |P| = 0.000  |N2| = 0.968     vs period 1.01e-18  vs P11(i) 1.01e-18  periods agree 1.48e-26  [2 s]
+
+(b) Theorem 49: mu(1/2;tau) = R^{-1/4} m(R^2) - i c P^{-1/4} m(P^2) - R^{-1/4} phi(R)^4/(4 (R^2;R^2)^3), Im tau < 0,
+    mu(1/2;tau) = int_0^inf e^{-pi i tau s^2}/cosh(pi s) ds by quadrature; R^a = e^{-pi i a tau}, P^a = e^{pi i a/tau}
+   tau = (0.3 - 0.8j)   |mu| = 0.3498    Thm 49 1.56e-25  (principal powers: 1.51e-25)  [0 s]
+   tau = (0.5 - 0.04j)  |mu| = 0.4339    Thm 49 7.56e-23  (principal powers: 2.08)  [1 s]
+   tau = (-0.5 - 0.04j) |mu| = 0.4339    Thm 49 7.56e-23  (principal powers: 2.08)  [1 s]
+   tau = (2.0 - 0.05j)  |mu| = 0.3097    Thm 49 3.02e-16  (principal powers: 3.39e+7)  [2 s]
+   tau = (-1.7 - 0.03j) |mu| = 0.3274    Thm 49 7.66e-25  (principal powers: 4.64)  [3 s]
+   tau = (0.03 - 0.02j) |mu| = 0.492     Thm 49 9.14e-19  (principal powers: 9.14e-19)  [1 s]
+   tau = (-0.02 - 0.05j) |mu| = 0.4819    Thm 49 1.96e-18  (principal powers: 2.4e+6)  [1 s]
+   tau = (6.0 - 8.0j)   |mu| = 0.1491    Thm 49 1.07e-23  (principal powers: 1.24e-7)  [0 s]
+   tau = (-9.0 - 2.0j)  |mu| = 0.1601    Thm 49 8.44e-25  (principal powers: 0.158)  [1 s]
+   tau = (-1.1 - 0.5j)  |mu| = 0.3412    Thm 49 1.63e-25  (principal powers: 1.53)  [0 s]
+   tau = (3.3 - 0.4j)   |mu| = 0.2525    Thm 49 6.34e-25  (principal powers: 3.6)  [1 s]
+
+(f) the worst points of (a), (b) again at 40 digits (precision of the Lambert series of m near |q| = 1)
+   Thm 51 u = (2.0 + 0.03j)  6.76e-33
+   Thm 51 u = (0.03 + 0.02j) 2.7e-37
+   Thm 51 u = (0.001 + 0.03j) 3.96e-34
+   Thm 49 tau = (2.0 - 0.05j)  9.71e-32
+   Thm 49 tau = (0.03 - 0.02j) 3.01e-34
+   Thm 49 tau = (-0.02 - 0.05j) 4.2e-34
+
+=== Priority 2: (L), (L1), (L3); Corollary H; h (p2.py c, d, e) ===
+
+(c) (L), (L1), (L3) of McIntosh/Andrews at many alpha (q = e^{-alpha}, q1 = e^{-beta}, alpha beta = pi^2); K, J by
+    quadrature on the ray where alpha x^2 is real; B from memory, checked against its second form
+   B forms agree: 1.2e-25; A forms agree: 6.15e-26
+   alpha = (1.0 + 0.0j)           |q| = 0.368 |q1| = 0.000  (L) 1.7e-26   (L1) 7.02e-27  (L3) 5.27e-27  [2 s]
+   alpha = (2.5 + 0.0j)           |q| = 0.082 |q1| = 0.019  (L) 4.14e-26  (L1) 1.25e-26  (L3) 7.8e-28   [2 s]
+   alpha = (0.6 + 0.0j)           |q| = 0.549 |q1| = 0.000  (L) 2.31e-26  (L1) 6.9e-27   (L3) 1.72e-27  [2 s]
+   alpha = (0.05 + 0.0j)          |q| = 0.951 |q1| = 0.000  (L) 4.79e-24  (L1) 0.0       (L3) 1.63e-27  [2 s]
+   alpha = (0.15 + 0.0j)          |q| = 0.861 |q1| = 0.000  (L) 4.46e-25  (L1) 6.58e-27  (L3) 4.94e-27  [2 s]
+   alpha = (12.0 + 0.0j)          |q| = 0.000 |q1| = 0.439  (L) 1.99e-28  (L1) 4.1e-26   (L3) 9.53e-28  [2 s]
+   alpha = (40.0 + 0.0j)          |q| = 0.000 |q1| = 0.781  (L) 2.78e-26  (L1) 0.0       (L3) 5.69e-29  [7 s]
+   alpha = (1.3 + 0.8j)           |q| = 0.273 |q1| = 0.004  (L) 1.1e-26   (L1) 1.53e-26  (L3) 2.0e-27   [3 s]
+   alpha = (0.9 - 1.1j)           |q| = 0.407 |q1| = 0.012  (L) 1.75e-27  (L1) 1.84e-26  (L3) 4.25e-27  [3 s]
+   alpha = (0.241 + 1.985j)       |q| = 0.786 |q1| = 0.552  (L) 1.02e-25  (L1) 4.23e-26  (L3) 1.32e-26  [3 s]
+   alpha = (0.241 - 1.985j)       |q| = 0.786 |q1| = 0.552  (L) 1.02e-25  (L1) 4.23e-26  (L3) 1.32e-26  [2 s]
+   alpha = (0.03537 + 0.4987j)    |q| = 0.965 |q1| = 0.248  (L) 2.74e-26  (L1) 2.86e-25  (L3) 1.11e-26  [2 s]
+   alpha = (0.5659 - 7.98j)       |q| = 0.568 |q1| = 0.916  (L) 3.67e-26  (L1) 3.54e-25  (L3) 2.05e-26  [18 s]
+   alpha = (0.02 + 0.3j)          |q| = 0.980 |q1| = 0.113  (L) 2.13e-25  (L1) 3.44e-25  (L3) 7.63e-26  [1 s]
+
+(d) Corollary H below the axis: F(u) + c(u) F(-1/u) = N2(u), F = sum (-2/m) e^{-pi i m^2 u/8}, Im u < 0; c principal
+    (= continuation across the positive real axis); N2 by Lemma P11 (i) on a turned ray (continued across the positive
+    real axis). Also the q-series y = mu(-q)/4 - A(q) summed outside the disc (|R| > 1) in the same law, as a control.
+   u = (0.4 - 0.7j)   |N2| = 0.915     Cor H vs period integral 5.09e-26  vs ray (angle 1.05) 3.26e-26  [1 s]
+   u = (1.5 - 0.05j)  |N2| = 0.6367    Cor H vs period integral 5.09e-25  vs ray (angle 0.794) 4.82e-25  [1 s]
+   u = (0.3 - 0.02j)  |N2| = 0.8966    Cor H vs period integral 3.97e-25  vs ray (angle 0.802) 3.91e-25  [1 s]
+   u = (4.0 - 3.0j)   |N2| = 0.4574    Cor H vs period integral 4.47e-26  vs ray (angle 0.946) 2.88e-26  [1 s]
+   u = (-0.4 - 0.7j)  |N2| = 1.206     Cor H vs period integral 3.39e-26  vs ray (angle 1.31) 1.56e-26  [1 s]
+   u = (-1.5 - 0.05j) |N2| = 2.883     Cor H vs period integral 9.66e-26  vs ray: angle would exceed pi/2 - 0.02 [0 s]
+   u = (-0.3 - 0.02j) |N2| = 2.31      Cor H vs period integral 1.53e-25  vs ray: angle would exceed pi/2 - 0.02 [0 s]
+   u = (-4.0 - 3.0j)  |N2| = 1.012     Cor H vs period integral 1.43e-26  vs ray (angle 1.41) 9.88e-27  [1 s]
+   u = (0.02 - 0.03j) |N2| = 1.037     Cor H vs period integral 2.94e-26  vs ray (angle 1.03) 1.79e-26  [1 s]
+   u = (-0.02 - 0.03j) |N2| = 1.037     Cor H vs period integral 2.5e-26   vs ray (angle 1.33) 3.58e-26  [1 s]
+   u = (-1.0 - 0.2j)  |N2| = 0.8206    Cor H vs period integral 0.0       vs ray: angle would exceed pi/2 - 0.02 [0 s]
+
+(e) the homogeneous solution h of v58 §2: h + c(u) h(-1/u) = 0 (Im u > 0); and G with Y replaced by Y + h in the
+    sign-twist law N = G(R) - M G(P) (own N, M): it must hold again (S2 says Y is free up to such h)
+   u = (0.2 + 0.9j) |h| = 0.9698    |h + c h'|/|h| = 2.61e-25
+   u = (-0.6 + 0.4j) |h| = 6.698     |h + c h'|/|h| = 6.36e-26
+   u = (1.7 + 0.3j) |h| = 2.761     |h + c h'|/|h| = 6.19e-25
+   u = (0.05 + 0.1j) |h| = 69.21     |h + c h'|/|h| = 4.7e-25
+   tau = (0.3 - 0.6j) Y          law residual 4.5e-21
+   tau = (0.3 - 0.6j) Y + h      law residual 5.02e-20
+   tau = (0.3 - 0.6j) Y + 1 (control)  law residual 5.22
+   tau = (-1.6 - 0.5j) Y          law residual 7.93e-21
+   tau = (-1.6 - 0.5j) Y + h      law residual 4.76e-20
+   tau = (-1.6 - 0.5j) Y + 1 (control)  law residual 1.55
+   tau = (1.7 - 0.4j) Y          law residual 5.43e-21
+   tau = (1.7 - 0.4j) Y + h      law residual 1.63e-19
+   tau = (1.7 - 0.4j) Y + 1 (control)  law residual 6.45
+
+=== Priority 3: Theorems 37, 38, Corollaries E, F (p3.py) ===
+(a) Theorem 37 (J, I) and Corollary F against quadrature along b L*.  dps = 25
+   x = (0.3 - 0.8j)   a = (0.37 + 0.0j)          |J| 0.324     J 1.9e-26   |I| 0.968     I 6.69e-26   Cor F 4.95e-26  [16 s]
+   x = (0.3 - 0.8j)   a = (1.3 - 0.8j)           |J| 0.161     J 4.55e-26  |I| 1.53      I 1.8e-25    Cor F 8.67e-26  [20 s]
+   x = (0.3 - 0.8j)   a = (0.8 - 0.8j)           |J| 0.111     J 1.0e-26   |I| 0.306     I 9.17e-26   Cor F 4.3e-26   [20 s]
+   x = (0.3 - 0.8j)   a = (2.0 + 0.0j)           |J| 4.0       J 6.56e-26  |I| 745.0     I 2.39e-26   Cor F 1.64e-26  [18 s]
+   x = (0.3 - 0.8j)   a = (0.5 + 0.0j)           |J| 0.305     J 1.05e-26  |I| 1.16      I 2.22e-26   Cor F 3.81e-26  [16 s]
+   x = (-0.5 - 0.6j)  a = (-2.3 + 0.4j)          |J| 9.79e+8   J 3.28e-25  |I| 9.79e+8   I 3.06e-25   Cor F 6.99e-25  [36 s]
+   x = (0.3 - 0.8j)   a = (3.1 + 1.2j)           |J| 3.29e+3   J 8.8e-19   |I| 1.19e+8   I 7.58e-19   Cor F 1.31e-20  [17 s]
+   x = (0.05 - 0.08j) a = (0.37 + 0.0j)          |J| 0.469     J 2.6e-26   |I| 14.1      I 1.12e-25   Cor F 2.68e-25  [84 s]
+   x = (4.0 - 3.0j)   a = (0.37 + 0.0j)          |J| 0.305     J 3.45e-25  |I| 0.537     I 1.1e-25    Cor F 8.95e-26  [63 s]
+   x = (2.0 - 0.25j)  a = (0.6 + 0.0j)           |J| 0.35      J 3.01e-25  |I| 0.629     I 4.39e-25   Cor F 3.68e-25  [384 s]
+   x = (-1.5 - 0.25j) a = (0.2 + 0.1j)           |J| 0.529     J 4.34e-26  |I| 0.926     I 3.42e-26   Cor F 2.76e-26  [190 s]
+   x = (0.8 - 0.15j)  a = (1.3 + 0.0j)           |J| 0.417     J 1.3e-25   |I| 1.15      I 1.8e-25    Cor F 1.28e-25  [164 s]
+
+(a2) the point a = 3.1 + 1.2i of (a) again at 40 digits (|I| ~ 1e8: cancellation in the formula?)
+   J 2.13e-34  I 1.52e-34
+
+(b) Theorem 38 and Corollary E at kappa-hat = Im kappa/Im x near -1/2 and 3/2, kappa = c0 + x/2; quadrature along
+    b(L* + i eta) with max(kh - 1, -1/2) < eta < min(kh, 1/2) (midpoint).  dps = 25
+   x = (0.3 - 0.8j) kh = 0.0    eta = -0.25   a = (0.37 + 0.0j) |J| 0.176     Thm 38 2.6e-26   Cor E 6.32e-26  [16 s]
+   x = (0.3 - 0.8j) kh = -0.45  eta = -0.475  a = (0.37 + 0.0j) |J| 0.0236    Thm 38 4.63e-26  Cor E 9.56e-26  [24 s]
+   x = (0.3 - 0.8j) kh = -0.49  eta = -0.495  a = (0.2 + 0.1j) |J| 0.0553    Thm 38 1.17e-11  Cor E 1.17e-11  [22 s]
+   x = (0.3 - 0.8j) kh = 1.45   eta = 0.475   a = (0.37 + 0.0j) |J| 0.395     Thm 38 1.62e-25  Cor E 1.01e-25  [16 s]
+   x = (0.3 - 0.8j) kh = 1.49   eta = 0.495   a = (0.6 + 0.0j) |J| 2.48      Thm 38 3.29e-13  Cor E 3.29e-13  [18 s]
+   x = (-0.5 - 0.6j) kh = 1.3    eta = 0.4     a = (0.1 + 0.2j) |J| 3.59      Thm 38 4.58e-26  Cor E 5.21e-26  [23 s]
+   x = (2.0 - 0.25j) kh = 0.5    eta = 0.0     a = (0.4 + 0.0j) |J| 0.324     Thm 38 2.48e-25  Cor E 7.73e-25  [412 s]
+   x = (0.05 - 0.08j) kh = 0.3    eta = -0.1    a = (0.37 + 0.0j) |J| 0.376     Thm 38 2.98e-26  Cor E 1.01e-26  [75 s]
+   x = (4.0 - 3.0j) kh = -0.3   eta = -0.4    a = (0.37 + 0.0j) |J| 0.00246   Thm 38 2.01e-25  Cor E 2.2e-25   [70 s]
+
+(b2) refinement at kappa-hat = -0.49, 1.49 (line 0.005 from poles on both sides)
+   kh = -0.49     41 pieces: Thm 38 vs quadrature 1.17e-11
+   kh = -0.49    401 pieces: Thm 38 vs quadrature 8.37e-26
+   kh = -0.49   2001 pieces: Thm 38 vs quadrature 8.37e-26
+   kh = 1.49      41 pieces: Thm 38 vs quadrature 3.29e-13
+   kh = 1.49     401 pieces: Thm 38 vs quadrature 1.76e-25
+   kh = 1.49    2001 pieces: Thm 38 vs quadrature 1.76e-25
