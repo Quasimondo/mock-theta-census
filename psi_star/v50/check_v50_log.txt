@@ -1,0 +1,9 @@
+R0: a1 = -1/12 + 1/54*sqrt(-3)
+   primes in denominators, coefficients in u to u^16:  f: [2, 3, 5, 7, 11, 13, 17];  f(h)f(-h): [3]
+   f(h)f(-h) = (1 + 0*sqrt(-3))u^0 + (-1/27 + -1/27*sqrt(-3))u^2 + (1/27 + 1/27*sqrt(-3))u^3 + (5/243 + 5/243*sqrt(-3))u^4
+R1: a1 = 1/4 + 1/54*sqrt(-3)
+   primes in denominators, coefficients in u to u^16:  f: [2, 3, 5, 7, 11, 13, 17];  f(h)f(-h): [3]
+   f(h)f(-h) = (1 + 0*sqrt(-3))u^0 + (-1/27 + 1/27*sqrt(-3))u^2 + (1/27 + -1/27*sqrt(-3))u^3 + (5/243 + -5/243*sqrt(-3))u^4
+control: Rogers-Ramanujan: a1 = -1/60 + 0*sqrt(5)
+   primes in denominators, coefficients in u to u^16:  f: [2, 3, 5];  f(h)f(-h): []
+   f(h)f(-h) = (1 + 0*sqrt(5))u^0
