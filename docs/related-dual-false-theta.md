@@ -62,6 +62,20 @@ M. C. N. Cheng, I. Coman, P. Kucharski, D. Passaro, G. Sgroi, *3d modularity rev
 3. **"Quantum Jacobi form" means something else there (their Definition 5).** There it is a theta decomposition Σ_r f_r(τ)·θ_{m,r}(τ, z) of index m, with (f_r) a vector-valued quantum modular form. In this project the Jacobi variable sits inside a q-hypergeometric series, and the law is matrix-valued in the sense of Garoufalidis–Zagier: 𝐉(g·P) = Λ_g·𝐉(P)·Ω_g with z ↦ z/(cx + d). A write-up must define its sense and point to the difference.
 4. **A loose parallel (their §2).** The plain Ẑ-invariants span only part of the Weil representation; invariants with defects fill it. Likewise the scalar F(z) closes under the group only as the first row of the 3 × 3 frame with the Nahm-sum rows H(±ζ).
 
+## Bringmann–Folsom–Rhoades: mock inside, partial theta outside
+
+K. Bringmann, A. Folsom, R. C. Rhoades, *Partial theta functions and mock modular forms as q-hypergeometric series*, arXiv:1109.6560 (2011). Read in full by Claude Opus, 30 Nov 2026 (PDF from Mario Klingemann).
+
+**What it says.** Some q-hypergeometric series converge both for |q| < 1 and |q| > 1. Several such series can agree inside the disc and differ outside it, where the differences are partial theta functions (quotients of partial theta functions and modular forms).
+- **The motivating example.** f(q) = Σ q^{n²}/(−q;q)_n² (third order), f⋆(q) = 1 + Σ (−1)^{n+1}qⁿ/(−q;q)_n and φ(q) = Σ q^{n²}/(−q²;q²)_n all give f(q) inside the disc. Outside, f⋆(1/q) = 2ψ(q) with Rogers' false theta function ψ(q) = Σ (−1)ⁿq^{n(n+1)/2}/(−q;q)_n (the identity (iv) of v29), while f(1/q) = 2ψ(q) − S(q) and S is a partial theta function over (−q;q)∞.
+- **Main theorems.** The same pattern holds for the universal mock theta functions g₃(w; q) (Theorems 3.1, 3.2), g₂(w; q) (Theorems 4.1, 4.2) and Ramanujan's K(w; q) (Theorems 5.1, 5.2), each with three hypergeometric representations, and two-variable partial theta functions ψ₁ … ψ₅ outside.
+- **Their remark after Theorem 3.2** (following Lawrence–Zagier): at roots of unity the partial theta function outside is closely related to the shadow of the mock theta function inside.
+
+**Where it meets the project.**
+1. **The ψ-family does not converge outside.** ψ₀, ψ₁, φ₀, φ₁ and the members of 𝔉 diverge for |q| > 1, because their terms carry Gaussian factors in the numerator. The project reaches the other side through the state integrals instead: the continued S-law has exactly one solution below the axis, and it is the false theta pair ½·(Θ₁, −Θ₇) (v38). That is the same phenomenon, mock inside and false theta outside, reached by continuing a transformation law rather than by q-series identities. Their remark about shadows is the counterpart of v38's observation that the pair outside is built from the theta functions of the shadow side.
+2. **The census uses g₂.** `docs/formulas.md` §7, proved in v2: H(x; q) = (1 − x²)·g₂(x; q) + 1 − x. Their Theorem 4.2 gives g₂(w; 1/q) in partial theta functions, so the census hits expressed through H have known values outside the disc. Not checked.
+3. **The odd-even series (Part 13) have nothing to show outside (`psi_star/arith/outside.py`, verified to 10⁻⁴¹).** Writing Q = 1/q in the Pochhammer symbols term by term gives G(z; 1/q) = G(−z; q), so 𝒪(1/q) = G(−1; q); also v₁(1/q) = v₁(q), P(1/q) = P(q), and R(1/q) = R(q) for R = Σ (−1)ⁿq^{n(n+1)/2}/(−q;q)_n² (Andrews' (1.10) minus (1.11)). So the one identity of v46 between hypergeometric series alone, R = v₁(−q) + 2P, holds outside the disc trivially, and no partial theta function appears. The other identities of v43–v47 contain θ₄ or infinite products, which do not continue past |q| = 1.
+
 ## Where it meets the project
 
 1. **Theorems 17 and 28 have the shape of the resurgent characterisation.**

@@ -244,7 +244,7 @@ Questions these papers raise for the project, the first being whether that cross
 | `psi_star/v12/` | Scripts of `docs/addendum-v12.md` (`run_all.sh`, `t1`–`t5`, `common.py`), plus the independent check `check_thmAC.py` |
 | `psi_star/v11/` | Script of `docs/addendum-v11.md`, plus the independent check `check_kernel.py` (with `tfun.py`) |
 | `psi_star/v10/` | Scripts of `docs/addendum-v10.md`, plus independent checks (`phi_psi1.py`, `check_exact.py`) |
-| `psi_star/arith/` | Bloch group and ζ_F(2) for the saddles (`bloch.py`); admissibility and Habiro-type integrality tests with controls; the congruence scan and the mod-4 pattern (`congruences.py`, `mod4.py`); `README.md` |
+| `psi_star/arith/` | Bloch group and ζ_F(2) for the saddles (`bloch.py`); admissibility and Habiro-type integrality tests with controls; the congruence scan and the mod-4 pattern (`congruences.py`, `mod4.py`); the odd-even series at |q| > 1 (`outside.py`); `README.md` |
 | `psi_star/knot/` | Comparison of ψ₁\* with the Kashaev invariant of the figure-eight knot (`fig8.py`); the Garoufalidis–Zagier recipe applied to ψ₁\* (`gz_recipe.py`); stationary phase of the four state integrals (`saddle_B.py`); `README.md` |
 | `psi_star/v9/` | Scripts of `docs/addendum-v9.md`, plus independent checks (`phiJ.py`, `check_Jloop.py`) |
 | `psi_star/v8/` | Scripts of `docs/addendum-v8.md`, plus independent checks (`check_VII.py`, `check_F0_law.py`) |
@@ -336,7 +336,7 @@ Questions these papers raise for the project, the first being whether that cross
   - `referee-questions-v1.md`: seven questions a strict referee would ask, the answers with pointers, and the open tasks that follow
 - **Comparisons with the literature**
   - `related-ggmw.md`: comparison of ψ₁\* and the z-family with Garoufalidis–Gu–Mariño–Wheeler (the figure-eight knot)
-  - `related-dual-false-theta.md`: comparison with Jagadale's dual false theta functions and with Costin–Dunne–Saraeb, and open questions
+  - `related-dual-false-theta.md`: comparison with Jagadale's dual false theta functions, Costin–Dunne–Saraeb and Bringmann–Folsom–Rhoades (mock inside, partial theta outside), and open questions
   - `library.md`: the project's library: which papers we have (PDFs held by Mario), who read them for what, and which are still wanted, with what depends on each. **All sessions: check it before quoting from memory, and update it.**
   - `future-directions.md`: speculative and expensive directions kept as reminders (higher rank, other orders, p-adic and Galois aspects, wall-crossing, physics)
   - `related-arithmetic.md`: the saddles as Bloch-group elements (Zagier's ζ_F(2) test), the Habiro ring of a number field (GSWZ), Ruijsenaars wavefunctions (DFKKSS)
@@ -397,6 +397,7 @@ python3 check_v40_43.py                          # independent spot check of v40
 cd ../v44 && python3 o1_coeffs.py && python3 r1_roots.py   # OE(n): main term and oscillating parity term against exact values
 cd ../v45 && python3 formal.py 8 && python3 t1_test.py   # the expansions at q = ±1 with exact coefficients; OE(n) = M(n) + (−1)ⁿW(n)
 cd ../v45 && python3 check_v45.py                # independent spot check: the constants fitted from the series; OE − M = (−1)ⁿW at n = 1600 (1 second)
+cd ../arith && python3 outside.py   # the odd-even series at |q| > 1 (Bringmann–Folsom–Rhoades; docs/related-dual-false-theta.md; 1 minute)
 cd ../arith && python3 congruences.py 6000 120 && python3 mod4.py 30000 200   # congruence scan and the mod-4 pattern (docs/related-arithmetic.md §4; 1 minute)
 cd ../arith && python3 bloch.py && python3 habiro_q1.py ../v13/phi_exact.json 80 && python3 habiro_control.py   # Bloch group / ζ_F(2); Habiro-type integrality with controls (docs/related-arithmetic.md)
 cd ../v47 && python3 check_v46_47.py             # independent spot check of v46, v47: Ramanujan's identities exactly; −2p(n) = C(n) (35 seconds)

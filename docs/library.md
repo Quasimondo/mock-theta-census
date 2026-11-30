@@ -26,6 +26,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | R. Chen, F. G. Garvan, *A proof of the mod 4 unimodal sequence conjectures and related mock theta functions*, arXiv:2010.14315 (Adv. Math. 398, 2022) | Opus: `related-arithmetic.md` §4 | no order 5; §5 asks for mod-4 extensions of Wang's parity results |
 | D. Chen, L. Wang, *Representations of mock theta functions*, arXiv:1811.07686 | | definitions of the fifth-order functions (§6) |
 | A. D. Sokal, *An improvement of Watson's theorem on Borel summability*, J. Math. Phys. 21 (1980) 261 | Fable: v13–v17 (Nevanlinna–Sokal theorem, quoted) | the v17 check note says the theorem is quoted, not compared with the original |
+| K. Bringmann, A. Folsom, R. C. Rhoades, *Partial theta functions and mock modular forms as q-hypergeometric series*, arXiv:1109.6560 | Opus, 30 Nov: all; `related-dual-false-theta.md` (section on it) | the odd-even series are invariant under q → 1/q (up to z → −z): nothing new outside; the ψ-family's outside is v38 |
 | L. Wang, *Parity of coefficients of mock theta functions*, arXiv:2007.03664 | Opus: §5 read online for `related-arithmetic.md` §4 | not uploaded; arXiv is open |
 
 ## 2. Wanted
@@ -50,7 +51,6 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | B6 | Garoufalidis–Zagier 2024 (have): the definition of holomorphic quantum modular forms | v30, v31 (from memory) | the domain condition as printed |
 | B7 | a standard reference for the presentation of Γ₀(2) by E₂ and T (E₂⁴ = 1, E₂²T = TE₂², from memory in v33) | the Λ consistency in v33 | that the relations present the group |
 | B8 | the transformation of the Rogers–Ramanujan pair under τ ↦ −1/τ ((Q1) of v24; classical, from memory; consequences checked to 10⁻³⁰) | Proposition M (v35), Theorem 17 | the formula as printed |
-| B10 | K. Bringmann, A. Folsom, R. C. Rhoades, *Partial theta functions and mock modular forms as q-hypergeometric series*, arXiv:1109.6560 (abstract only read) | q-series that converge both for \|q\| < 1 and \|q\| > 1 are equal inside (mock theta identities) and differ by partial theta functions outside. The odd-even series is of this kind: G(z; 1/q) = G(−z; q) termwise, so 𝒪(1/q) = G(−1; q) | whether the identities of v43–v47 (Proposition J, Ramanujan's θ₄𝒪 = v₁(−q) − 2P, Andrews' (1.8)–(1.11)) hold for \|q\| > 1 or pick up partial theta terms; their relation to the false theta side of v38 |
 | B9 | G. N. Watson, *The mock theta functions (2)*, Proc. London Math. Soc. (2) 42 (1937) | no longer needed for v30 (Andrews–Garvan quote it) | the original, for completeness |
 
 ## 3. How to update
