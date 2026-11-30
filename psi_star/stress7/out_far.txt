@@ -1,0 +1,16 @@
+Priority 1: the sign twist below the axis with my own N, M (round-4 quadratures of the kernel and state integrals,
+independent of Theorems 20, 37, 38). At each tau (Im tau < 0), R = e^{-pi i tau}, P = R~ = e^{pi i/tau}, powers
+R^a = e^{-pi i a tau}, P^a = e^{pi i a/tau}; c(tau) = e^{pi i/4} tau^{-1/2} principal (the branch v57 uses):
+ eig+/-  : |M V+-(P) - rho+- V+-(R)| / |rho V(R)|, rho+ = i c (R/P)^{1/6}, rho- = c (R/P)^{1/6}
+ S1      : |N + M N' - t(R) V-(R)| / |N + M N'|           (Theorem 45)
+ n-      : |n- - (t(R) - rho- t(P))/2| / |n-|             (Theorem 41/45, N = n+ V+ + n- V-)
+ T       : |n+ + rho+ n+'| / |n+|                          (Observation T of v39)
+ S2      : n+ against s0(R)/2 - rho+ s0(P)/2 + R^{1/8}(-R;R^2) k2 Pi2(tau)/2, Pi2 by own quadrature   (v57 S2 / Thm 52)
+ T50     : |N - G(R) + M G(P)| / |N|, G = t V-/2 + [s0 + (-R;R^2) m(1,-R,-1)] V+/2           (Theorem 50)
+ T39     : the same with y = mu(-R)/4 - A(R) (Theorem 39's Y; equal to m(1,-R,-1) by Andrews' relation + (AL))
+ princ   : T50 with principal powers R^{1/6}, P^{1/6} (only where it differs: the branch pitfall)
+
+dps = 24
+   tau = (12.0 - 0.5j)    |R| = 0.208 |P| = 0.989  eig+ 1.49e-23  eig- 1.4e-23  rho-rho-'+1 9.9e-26  S1 1.41e-23  n- 4.02e-20  T 2.29e-23  S2 4.16e-20  T50 1.46e-19  T39 1.46e-19  [90 s]
+   tau = (-15.0 - 0.8j)   |R| = 0.081 |P| = 0.989  eig+ 2.21e-23  eig- 1.94e-23  rho-rho-'+1 2.3e-25  S1 5.75e-23  n- 1.82e-20  T 5.82e-24  S2 1.41e-20  T50 1.26e-20  T39 1.26e-20  princ: eig- 1.73  [96 s]
+   tau = (11.0 - 0.15j)   |R| = 0.624 |P| = 0.996  eig+ 1.34e-22  eig- 1.28e-22  rho-rho-'+1 4.8e-26  S1 7.52e-23  n- 2.63e-19  T 2.87e-22  S2 6.29e-20  T50 2.05e-19  T39 2.05e-19  princ: eig- 1.0  [245 s]
