@@ -1,0 +1,10 @@
+(a) exact power series to t^600
+   (P)  A1 = (-t;t^2) N3(t): True;  A0 = -t (-t;t^2) N3(t^3): True;  A1 B0 + A0 B1 = 2: True
+   (I1) sum (-1)^j t^(2j^2+j) theta_j/(t^2;t^2)_j = phi B1/(-t;t^2): True;  sum (-1)^j t^(2j^2+3j+1) theta_(j+1)/(t^2;t^2)_j = phi B0/(-t;t^2): True
+   (I3) S[1] = -t/(-t;t^2): True        t = [0, -1, 0, 0, -1, 0, 0, 1, 0, 0, 0, 1, 1, 1, 2, 1] ...
+   (I2) q0 = (1/2)[S[theta]/(t^2;t^2)] V+ + (1/2) t (-t;t^2) V-:  first component True, second True
+   (I4) 4 (-t;t^2)^2 Omega = mu(t^2) - 4A(-t^2) - 4 t B_odd(t)  (to t^299): True        left side = [1, -8, -21, -56, -119, -216, -378, -672, -1149, -1840] ...
+(b) numerics, 22 digits
+   tau = (0.3 - 0.6j):  Lemma P12 7.59e-24;  Theorem 40 1.19e-23;  (M) 9.36e-24;  n- 2.3e-24;  n+ 7.91e-24
+   tau = (-0.2 - 0.5j):  Lemma P12 6.62e-24;  Theorem 40 4.4e-24;  (M) 2.39e-23;  n- 5.94e-24;  n+ 4.39e-24
+   tau = (0.7 - 0.9j):  Lemma P12 6.67e-24;  Theorem 40 7.4e-24;  (M) 1.33e-23;  n- 4.44e-24;  n+ 9.44e-24

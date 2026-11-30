@@ -116,6 +116,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **Theorem 38 (v56; proved likewise).** The same for the kernel integral J(a₁/b; w̃) of the family with two Jacobi variables (general y, in particular y = ∓q^{1/2}): N_Q(1/z₁)·[r̂₀μ(a) + C_{w̃}(a₁)μ(a₁ − ½) + E_{w̃}(a₁)] plus explicit series. So every entry of the matrix of state integrals is explicit below the axis. Corollaries: the kernel integral is a combination of two state integrals with quotients of series as coefficients, plus series; two neighbouring state integrals satisfy one linear relation. At the classical point of (φ₀, φ₁) the formula reproduces the false theta form of Theorem 33 (numerically). For |q| > 1 there is no function of z with the functional equation of F (Lemma U0), so for general z the object on the other side is this matrix, not a function F(z).
 - **The sign twist at the fixed point below the axis (v57; verified to 10⁻²³, not proved).** The continued law of the pair (u, v) of v39 splits along V₋(R) and V₊(R), the termwise images under r → 1/R of the free and the rigid direction above the axis. The rigid component of every solution is ½t(R)V₋(R), t(R) = −Σ ε′_n R^{−n(n+1)/2}Σ_{m>n} R^{m²}/(R²;R²)_m = −R − R⁴ + R⁷ + …. The free component is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y(τ)]V₊(R), where s₀ is the same series with the signs ε and Y is any mock modular form of weight ½ (in −τ) with shadow g₂ = Σ m(−2/m)e^{πim²w/8}; its Eichler integral is the false theta function Σ ε_n r^{n(n+1)/2} that leads μ₋. So the other side is the termwise image of w = ½μ₊d₊ + ½μ₋d₋ with the theta part sent to 0 and the false theta part to its mock partner; the freedom found in v39 is that of a mock partner.
 - **The mock partner is a second-order mock theta function (v58; Theorem 39, proved given a transformation formula of Andrews and McIntosh that was checked numerically).** Y(τ) = R^{−1/8}·[¼μ(−R) − A(R)] with McIntosh's μ and A. The sum μ(−q) + 4A(q) is a theta function; the difference is the mock theta function of the sign twist. With it G = ½tV₋ + ½[s₀ + (−R;R²)∞(¼μ(−R) − A(R))]V₊ is a q-series solution of the law (verified to 3·10⁻²³, given the two observations of v57), and N = G(R) − M·G(R̃). Under the continued law ¼μ(−q) − A(q) ↦ Σ ε_n Q^{n(n+1)/2}, Q = 1/q (Corollary H). Y is not unique.
+- **The two observations of v57 reduced to power-series identities (v59; a reduction, not a proof).** Theorem 40 (given Theorem 38): the kernel integrals at the fixed point are explicit single sums in R (Rogers–Ramanujan type at the half-step, weighted with partial sums of two theta series), sums in R̃ with the denominators 1 + R̃^{2k+1}, and the one Mordell integral ∫ e^{−πiτs²}/cosh(πs)ds, which is the coboundary of ⅛R^{−1/4}[μ(R²) − 4A(−R²) − 4R·B_odd(R)] (Lemma P13, from two formulas quoted by McIntosh). Theorem 41: with five identities between power series in one variable (true to order 600), n₋ = ½[t(R) − ρ₋t(R̃)] and n₊ = ½[W(R) − ρ₊W(R̃)], so N = G(R) − M·G(R̃) and both observations hold. Proposition T′ proves the second eigen-relation M·V₋(R̃) = ρ₋V₋(R).
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -235,7 +236,7 @@ See `docs/referee-questions-v1.md` §7.
   - The cocycle property of Ω_g for general y, which needs Lemma U for general y.
   - C < 0, and the exact domains for general y.
   - Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1.
-  - Below the axis for general z: all entries of the matrix of state integrals are explicit (Theorems 37, 38); the sign twist at the fixed point is described in v57 (numerically), with the mock partner ¼μ(−R) − A(R) of v58; proofs, a canonical partner, and other finite sets of points closed under the law are open.
+  - Below the axis for general z: all entries of the matrix of state integrals are explicit (Theorems 37, 38); the sign twist at the fixed point is described in v57 (numerically), with the mock partner ¼μ(−R) − A(R) of v58 and the reduction of v59; proofs of the five identities of v59, a canonical partner, and other finite sets of points closed under the law are open.
   - A normalisation that singles out one solution for the sign twist below the axis, and the identification of μ₊ (v39–v41).
   - Whether the half of Theorem 32 is in the literature.
   - Error bounds that would turn the OE(n) formulas into theorems; the selection rule; the dual factor at roots of even order (numerical at N = 2, 4, 6, 8); why q = −1 and q = 1 differ; whether the sum can be made an exact formula (v48 §10, v49 §8).
@@ -1704,9 +1705,9 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorem 39)
+## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–41)
 
-Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56 evaluate the kernel integrals of all types and the state integrals below the axis for general z. v57, at the end of this part, uses these entries for the sign twist at the fixed point: an explicit rigid half and a free half that is the mock partner of a false theta function (numerical); v58 identifies the partner as the second-order mock theta function ¼μ(−R) − A(R) (Theorem 39). For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
+Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56 evaluate the kernel integrals of all types and the state integrals below the axis for general z. v57, at the end of this part, uses these entries for the sign twist at the fixed point: an explicit rigid half and a free half that is the mock partner of a false theta function (numerical); v58 identifies the partner as the second-order mock theta function ¼μ(−R) − A(R) (Theorem 39); v59 reduces the two observations of v57 to five identities between power series (Theorems 40, 41; the identities are verified, not proved). For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
 *From `docs/addendum-v38.md`, §1–§5; text unchanged.*
 
@@ -2684,6 +2685,106 @@ Check: §3 line f. In the form of the tables of v53 and v54: y(q) ↦ Σ ε_n Q^
 **Consequence for the sign twist (derivation, given S1, S2 of v57).** In v57 §3 the free component of a solution is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y(τ)], and R^{1/8}·Y(τ) = y(R). So G of item 3 of the summary solves G = N + M·G′; and since M·V₊(R̃) = ρ₊V₊(R), M·V₋(R̃) = ρ₋V₋(R), the law read backwards is N = G(R) − M·G(R̃): the V₊-component of N is ½[W(R) − ρ₊·W(R̃)] with W = s₀ + (−R;R²)∞·y, and the V₋-component is ½[t(R) − ρ₋·t(R̃)].
 
 Check: §3 line e.
+
+*From `docs/addendum-v59.md`, notation; text unchanged.*
+
+Notation of v57, v58. Im τ < 0; R = e^{−πiτ}, P = e^{πi/τ} (the R̃ of v57), fractional powers R^α = e^{−πiατ}, P^α = e^{πiα/τ}; c = c(τ) = e^{πi/4}·τ^{−1/2}, so (iτ)^{−1/2} = −i·c; ν·b = i·R^{−1/24}·P^{1/24}; ρ₊ = i·c·(R/P)^{1/6}, ρ₋ = c·(R/P)^{1/6}. u = −τ, 𝔣(u) = R^{−1/24}(−R;R²)∞ = P^{−1/24}(−P;P²)∞ (Weber's function, invariant under u → −1/u). ε = (+, +, −, −), ε′ = (+, −, −, +); for a variable t:
+
+- A₁, B₁ = Σ ε_m, ε′_m·t^{m(m+1)/2}/(t²;t²)_m; A₀, B₀ = Σ ε′_m, ε_m·t^{m(m−1)/2}/(t²;t²)_m; V₊ = (A₁, t·A₀)ᵀ, V₋ = (B₁, −t·B₀)ᵀ;
+- 𝔑(v) = Σ_j (−1)ʲ t^{2j²} vʲ/(t²;t²)ⱼ (so 𝔑(t), 𝔑(t³) are the N_Q(−R), N_Q(−R³) of v57 at t = R); φ = Σ_{n∈ℤ} t^{n²};
+- partial sums: θ_j = Σ_{|n|≤j} t^{−n²}, ψ_j = Σ_{n=0}^{j} (−1)ⁿ t^{−n(n+1)} (ψ₋₁ = 0);
+- for a sequence g: S[g] = Σ_{k≥0} (−1)ᵏ t^{2k²+3k+1}·g_k/((t²;t²)ₖ(1 + t^{2k+1})). With the ρₖ = ρₖ(−1) of Theorem 38: S[g] = (t²;t²)∞·Σ_k ρₖ·t^{k²}·g_k;
+- the tails 𝔱 = 𝔗_{ε′} and s₀ = 𝔗_ε of v57 §2 (the function t(R) of v57 is 𝔱(R); the letter t is the variable here); μ, A, B McIntosh's second-order functions (v58), B(x) = B_e(x²) + x·B_o(x²); y = ¼μ(−t) − A(t), W = s₀ + (−t;t²)∞·y.
+
+The Mordell integral of v55: μ(c) = μ(c; τ) = ∫_ℝ e^{−πiτs²+2πcs}/(1 + e^{2πs}) ds; μ(½; τ) = ∫₀^∞ e^{−πiτs²}/cosh(πs) ds.
+
+*From `docs/addendum-v59.md`, §1–§3; text unchanged.*
+
+### [v59 §1] Elementary pieces
+
+**Lemma P12 (proved).** For j ≥ 0 and Im τ < 0: μ((j + ½)τ) = ½·R^{(j+½)²}·[(iτ)^{−1/2} + i·θ_j(R)].
+
+Proof. With α = j + ½: −πiτs² + 2πατs = −πiτ(s + iα)² − πiτα², and e^{−2πiα} = −1. So μ(ατ) = R^{α²}·∫_{ℝ+iα} g(s)/(1 − e^{2πs}) ds with g(s) = e^{−πiτs²}. Between the lines ℝ − iα and ℝ + iα the integrand has the poles s = in, |n| ≤ j, with residue −R^{−n²}/(2π); so ∫_{ℝ+iα} = ∫_{ℝ−iα} + i·θ_j. The map s → −s turns ∫_{ℝ−iα} g/(1 − e^{2πs}) into ∫_{ℝ+iα} g/(1 − e^{−2πs}), and 1/(1 − e^{2πs}) + 1/(1 − e^{−2πs}) = 1; so ∫_{ℝ+iα} + ∫_{ℝ−iα} = ∫_{ℝ+iα} g = (iτ)^{−1/2}. ∎
+
+In particular μ(τ/2) = ½R^{1/4}·[(iτ)^{−1/2} + i]: the Mordell integral μ(τ/2) of v57 §3 is elementary. (Check: §4 line b.)
+
+**The values at the fixed point.** (a, c₀) = (½, −τ/2) and (½ + τ, −τ/2), w̃ = −1, a₁ = (1 + τ)/2 and a₁ + τ. From the definitions of v55, v56:
+
+- r̂₀ = −i·R^{1/4}/(−P;P²)∞ at a₁ and R times this at a₁ + τ; N_Q(1/z₁) = 𝔑(R) and 𝔑(R³);
+- e^{−2πia₁(k+½)/τ} = −i·(−1)ᵏ·P^{−(k+½)}, so C(a₁) = −i·P^{−1/4}·Σ_k ρₖP^{k²} =: C(P), and C(a₁ + τ) = −C(P);
+- γ(a₁ − ½ − i) = γ(τ/2 − i) = −i·c·R^{1/4}·(−1)ⁱ·P^{−i²}, so E(a₁) = −c·R^{1/4}·P^{−1/4}·Σ_{k≥1} ρₖP^{k²}·Σ_{i=1}^{k} P^{−i²}, and E(a₁ + τ) = −R²·E(a₁);
+- the shift rule (M2): μ(½ + τ) = −R·μ(½) + R^{3/4}, μ(3τ/2) = R²·μ(τ/2) + i·R^{5/4};
+- 𝒬₀(½), 𝒬₀(½ + τ), 𝒬₁(a₁), 𝒬₁(a₁ + τ) are double sums Σ_{j>m≥0}; summing over m first gives single sums with the weights ψ and θ: for example R^{1/4}𝒬₀(½) = Σ_j (−1)ʲR^{2j²+j}·(−ψ_{j−1})/(R²;R²)ⱼ and −i·R^{−1/4}𝒬₁(a₁) = ½·Σ_j (−1)ʲR^{2j²+j}·(θ_j − 1)/(R²;R²)ⱼ.
+
+**Theorem 40 (proved, given Theorem 38).** For Im τ < 0
+
+  N = ν·b·{ Λ·𝐧(R) − i·𝐪₀(R)/(−P;P²)∞ + i·R^{1/4}·C(P)·𝐪₁(R) },
+
+- 𝐧 = (𝔑(R), −R²·𝔑(R³))ᵀ,
+- 𝐪₀ = (−Σ_j (−1)ʲR^{2j²+j}ψ_{j−1}/(R²;R²)ⱼ, R²·Σ_j (−1)ʲR^{2j²+3j}ψ_j/(R²;R²)ⱼ)ᵀ,
+- 𝐪₁ = ½·(Σ_j (−1)ʲR^{2j²+j}(θ_j − 1)/(R²;R²)ⱼ, −R²·Σ_j (−1)ʲR^{2j²+3j}(θ_{j+1} − 1)/(R²;R²)ⱼ)ᵀ,
+- Λ = −i·R^{1/4}·μ(½; τ)/(−P;P²)∞ + ½·R^{1/4}P^{−1/4}·[S_P[1] − c·S_P[θ]]/(P²;P²)∞.
+
+Proof. Insert the values above into Theorem 38 at the two points. The terms with μ(½), μ(τ/2) and E are multiples of 𝐧, except for the constants of the shift rule in the second component, which go into 𝐪₀ and 𝐪₁. With Lemma P12, C(P)·μ(τ/2) + E(a₁) = ½R^{1/4}P^{−1/4}·[Σ_k ρₖP^{k²} − c·Σ_k ρₖP^{k²}θ_k(P)], because ½ + Σ_{i=1}^{k} P^{−i²} = ½θ_k(P). ∎
+
+Check: against N from Theorem 38 as coded in v57, §4 line b.
+
+---
+
+### [v59 §2] The second eigen-relation and the Mordell integral μ(½)
+
+**Proposition T′ (proved, given Theorem 20 of v30).** For Im τ < 0: M(τ)·V₋(P) = ρ₋·V₋(R), ρ₋ = c(τ)·(R/P)^{1/6}.
+
+Proof. As Proposition T of v39 §4, whose notation is used (R̃ = P): M = c₁δ·Π·M̃·𝐡·σ.
+
+- *Step 3 for V₋.* B₁(P) = ½[(1 + i)h₋ + (1 − i)h₊], B₀(P) = ½[(1 − i)g₋ + (1 + i)g₊]. The two entries of 𝐡·σ·V₋(P) are g₊B₁ + i·h₊B₀ = ½(1 + i)(g₊h₋ + g₋h₊) = 1 + i and g₋B₁ − i·h₋B₀ = ½(1 − i)(g₊h₋ + g₋h₊) = 1 − i. So 𝐡·σ·V₋(P) = (1 + i)·(1, −i)ᵀ.
+- *Step 4.* M̃·(1, −i)ᵀ = (e₁ + i·o₁, −(e₂ − i·o₂)/R)ᵀ, and term by term e₁ + i·o₁ = B₀(R), e₂ − i·o₂ = B₁(R). So Π·M̃·(1, −i)ᵀ = −V₋(R)/R.
+- *Step 5.* M·V₋(P) = −(1 + i)·c₁δ·R⁻¹·V₋(R), and (1 − i)·c₁δ/R = ρ₊ (Proposition T). So the multiplier is −[(1 + i)/(1 − i)]·ρ₊ = −i·ρ₊ = ρ₋. ∎
+
+The same computation gives A₁B₀ + A₀B₁ = g₊h₋ + g₋h₊ = 2 (Lemma W of v30), so det(V₊, V₋) = −2t.
+
+**The formulas used (literature (as read); checked to 30 digits in v58).** For q = e^{−α}, q₁ = e^{−β}, αβ = π², with J(α) = ∫₀^∞ e^{−αx²}/cosh(αx) dx:
+
+  (L1) q^{−1/8}μ(q) = √(8π/α)·q₁^{1/2}B(q₁) + √(2α/π)·J(α/2),  (L3) q^{−1/8}A(−q) = √(π/(2α))·q₁^{1/2}B(−q₁) − √(α/(8π))·J(α/2).
+
+**Lemma P13 (proved, given (L1), (L3)).** For Im τ < 0:
+
+  μ(½; τ) = H₀(τ) − i·c(τ)·H₀(−1/τ),  H₀(τ) = ⅛·R^{−1/4}·[μ(R²) − 4A(−R²) − 4R·B_o(R)].
+
+Proof. (L1) − 4·(L3), with B(q₁) − B(−q₁) = 2q₁B_o(q₁²) and ϰ = α/2: J(ϰ) = ¼·√(π/ϰ)·e^{ϰ/4}·[μ(e^{−2ϰ}) − 4A(−e^{−2ϰ})] − (π/ϰ)·e^{−3π²/(4ϰ)}·B_o(e^{−π²/ϰ}). Both sides are holomorphic in Re ϰ > 0. At ϰ = πiτ: e^{−2ϰ} = R², e^{−π²/ϰ} = P, and J(πiτ) = (iτ)⁻¹·μ(½; −1/τ) (substitute x = πs/ϰ and turn the ray, as in Lemma P11). With X(t) = ¼t^{−1/4}[μ(t²) − 4A(−t²)] and Y(t) = t^{3/4}B_o(t) this reads μ(½; −1/τ) = (iτ)^{1/2}·X(R) − Y(P). The same at −1/τ: μ(½; τ) = −i·c·X(P) − Y(R). Mordell's reciprocity μ(½; τ) = (iτ)^{−1/2}·μ(½; −1/τ) (classical; it is Lemma P2 of v51 at c = 0 with the argument of Lemma P11 (ii)) turns the first form into μ(½; τ) = X(R) + i·c·Y(P). Half the sum of the two expressions for μ(½; τ) is the claim, with H₀ = ½[X − Y]. ∎
+
+Check: §4 line b (the final formula, by quadrature of μ(½; τ)).
+
+---
+
+### [v59 §3] The reduction
+
+**Theorem 41 (proved, given Theorem 38, (P), (I1)–(I4), (L1), (L3)).** For Im τ < 0, N = n₊·V₊(R) + n₋·V₋(R) with
+
+  n₋ = ½·[𝔱(R) − ρ₋·𝔱(P)],  n₊ = ½·[W(R) − ρ₊·W(P)].
+
+Proof. In Theorem 40 use (P): 𝐧 = V₊/(−R;R²)∞; (I1) with (P): 𝐪₁ = [φ·V₋ − V₊]/(2(−R;R²)∞); (I2) for 𝐪₀; (I3) at P: C(P) = i·P^{−1/4}·𝔱(P)/((P²;P²)∞(−P;P²)∞).
+
+*The V₋-component.* n₋ = ν·b·{ −(i/2)·𝔱(R)·(−R;R²)∞/(−P;P²)∞ + (i/2)·R^{1/4}·C(P)·φ(R)/(−R;R²)∞ }. The first term is ½𝔱(R), because ν·b·(−R;R²)∞/(−P;P²)∞ = i·𝔣(u)/𝔣(−1/u) = i. In the second, φ(R)/(−R;R²)∞ = (R²;R²)∞(−R;R²)∞ = R^{−1/24}·η(u)·𝔣(u) and (P²;P²)∞(−P;P²)∞ = P^{−1/24}·η(−1/u)·𝔣(−1/u); η(u) = (−i/τ)^{1/2}·η(−1/u) = −i·c·η(−1/u). So the second term is −(i/2)·R^{5/24}P^{−5/24}·(R/P)^{−1/24}·(−i·c)·𝔱(P) = −½·c·(R/P)^{1/6}·𝔱(P).
+
+*The V₊-component.* The terms with S_P[1] cancel (the one in Λ against the V₊-part of 𝐪₁). What is left is
+
+  n₊ = R^{1/6}·𝔣(u)^{−2}·μ(½; τ) + ½·Δ(R) − ½·ρ₊·Δ(P),  Δ(t) = S[θ]/((−t;t²)∞(t²;t²)∞),
+
+by the same bookkeeping of the powers of R and P. By (I4), H₀(τ) = ½·R^{−1/4}(−R;R²)²∞·Ω(R) = ½·R^{−1/6}·𝔣(u)²·Ω(R); with Lemma P13, R^{1/6}𝔣^{−2}·μ(½; τ) = ½Ω(R) − ½ρ₊·Ω(P). And Ω + Δ = W. ∎
+
+**Corollary (proved, given the same and Theorem 39, Proposition T′).**
+
+- N = G(R) − M·G(P) with G = ½𝔱·V₋ + ½W·V₊ (the vector of v58 item 3).
+- S1: N + M·N′ = G − M·M′·G = (1 − E)·G = 𝔱(R)·V₋(R), since E·V_± = ±V_±.
+- S2: by Theorem 39 and v57 Corollary (i), (−R;R²)∞y(R) − ρ₊·(−P;P²)∞y(P) = R^{1/8}(−R;R²)∞·k₂Π₂(τ); so n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ).
+
+Remarks.
+
+- **The identities in words.** 𝔑(t) = Σ (−1)ʲt^{2j²+j}/(t²;t²)ⱼ is a Rogers–Ramanujan-type sum Σ Q^{j²}vʲ/(Q;Q)ⱼ at the half-step v = −Q^{1/2}, Q = t². (P) says it is A₁/(−t;t²)∞. Weighting its terms with the partial sums θ_j of the theta series Σ t^{−n²} gives the second solution, φ·B₁/(−t;t²)∞ (I1); weighting with the partial sums ψ_j of Σ (−1)ⁿt^{−n(n+1)} gives a mixture whose V₋-part is the tail series 𝔱 (I2). (I3) is the same statement on the other side: the ρ-sum with weight 1 is the tail series 𝔱. So 𝔱 has three descriptions: tails of Euler's series against the theta series Σ ε′_n t^{−n(n+1)/2} (its definition), a ρ-sum (I3), and the V₋-part of a ψ-weighted sum (I2).
+- **(I4) has no free parameter.** Ω is built from s₀, the ρ-sum S[θ] and y; the right side from μ, A, B at t², −t², and the odd part of B. Both sides start 1 − 8t − 21t² − 56t³ − 119t⁴.
+- **Two levels.** μ(½; τ) is the period integral of η(w)³ at −τ, and N₂ of v58 is that of η((w+1)/2)³. (I4) is where the two meet: y (functions of t and −t) inside Ω on the left, functions of t² and the odd part of B on the right.
+- **A route to (P), (I1) that was not carried out.** Theorem 37 and Theorem 20 are two proved formulas for the entries of M. Applying both to V₋(P) and V₊(P) and projecting on V_∓(R) gives relations of the form "series in R = c·(series in P)", from which (I1) should follow once (P) is known; (P) itself has to be proved separately.
 
 ---
 

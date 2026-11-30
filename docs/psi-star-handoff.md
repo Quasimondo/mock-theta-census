@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v58)
+# Handoff: ψ\* modularity project (state after addendum v59)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -143,6 +143,17 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - How found: least-squares fit of the law over single functions (none), then μ(−R) with one eta quotient of weight ½ and exponent −1/8 (one of twelve fits, coefficients ½, −¼).
 - Y is not unique: h = R^{−1/8}θ(R)(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ solves the homogeneous law. Open: a canonical Y; proofs of S1, S2 (now with (L) as the transcendental input); (L) from Zwegers' Appell–Lerch law; ψ₁\*; above the axis the function B (partner of μ in McIntosh's first formula, checked) for r^{1/6}μ₊.
 - The consolidated document takes v58 §1–§2 at the end of Part 11.
+
+**Addendum v59 (30 Nov 2026; S1, S2 of v57 reduced to power-series identities).** `docs/addendum-v59.md`, scripts `psi_star/v59/` (`r1_reduce.py`). Not yet checked by the second instance. Not a proof of S1, S2.
+- Notation there: P = R̃; 𝔱 = the tail series t of v57; 𝔑(v) = Σ(−1)ʲt^{2j²}vʲ/(t²;t²)ⱼ; θ_j = Σ_{|n|≤j}t^{−n²}, ψ_j = Σ_{n≤j}(−1)ⁿt^{−n(n+1)}; S[g] = Σ(−1)ᵏt^{2k²+3k+1}g_k/((t²;t²)ₖ(1+t^{2k+1})).
+- Lemma P12 (proved): μ((j+½)τ) = ½R^{(j+½)²}[(iτ)^{−1/2} + iθ_j(R)]; so μ(τ/2) is elementary and μ(½;τ) = ∫₀^∞e^{−πiτs²}/cosh(πs)ds is the only Mordell integral in N.
+- Theorem 40 (proved, given Theorem 38): N = νb{Λ𝐧(R) − i𝐪₀(R)/(−P;P²)∞ + iR^{1/4}C(P)𝐪₁(R)}, 𝐧, 𝐪₀, 𝐪₁ single sums of 𝔑-type with weights 1, ψ, θ; C(P) = −iP^{−1/4}S_P[1]/(P²;P²)∞.
+- Proposition T′ (proved, given Theorem 20): M·V₋(R̃) = ρ₋V₋(R).
+- Lemma P13 (proved, given (L1), (L3) of McIntosh): μ(½;τ) = H₀(τ) − ic·H₀(−1/τ), H₀ = ⅛R^{−1/4}[μ(R²) − 4A(−R²) − 4R·B_odd(R)].
+- Identities (verified to t⁶⁰⁰, (I4) to t²⁹⁹; not proved): (P) A₁ = (−t;t²)∞𝔑(t), A₀ = −t(−t;t²)∞𝔑(t³); (I1) θ-weighted 𝔑-sums = φB₁/(−t;t²)∞, φB₀/(−t;t²)∞; (I2) ψ-weighted vector = ½[S[θ]/(t²;t²)∞]V₊ + ½𝔱(−t;t²)∞V₋; (I3) S[1] = −𝔱/(−t;t²)∞; (I4) 4(−t;t²)²∞Ω = μ(t²) − 4A(−t²) − 4tB_odd(t), Ω = W − S[θ]/((−t;t²)∞(t²;t²)∞).
+- Theorem 41 (proved, given Theorem 38, the identities, (L), (L1), (L3)): n₋ = ½[𝔱(R) − ρ₋𝔱(P)], n₊ = ½[W(R) − ρ₊W(P)]; hence N = G(R) − M·G(P), S1 and S2.
+- Open: proofs of (P), (I1)–(I4) (partial-theta type). A route for (I1) not carried out: compare Theorem 37 with Theorem 20 for the entries of M.
+- The consolidated document takes v59 (notation, §1–§3) at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 
