@@ -34,7 +34,7 @@
 - **Where v51–v56 look weakest** (this brief's view):
   6. Square-root branches. Theorems 33, 34 and Lemmas P5, P6 turn on which branch of (z + τ)^{−1/2} is meant on which part of a path, and on continuations across cuts onto a second sheet. A sign error there is invisible at generic points and shows only near the cuts; all checks so far (the author's and the spot checks) are at generic points.
   7. Everything about the fifth order inherits the law (Q2) of χ₀, χ₁ through Theorem 17 (v24). (Q2) is now confirmed by two transcriptions of Gordon–McIntosh (arXiv:2604.20034 and Costin–Dunne–Saraeb (153)) and numerically to 6·10⁻³¹, but nobody in the project has read Gordon–McIntosh's derivation.
-  8. Proposition P7 is stated generally; it is used at three kinds of points (τ, −1/x, 4x). Its uniqueness part relies on the uniqueness theorem of v38 (Proposition X (iii)) in each case; check that its hypotheses hold in each use.
+  8. Proposition P7 is stated generally; it is used at three kinds of points (τ, −1/x, 4x). Its uniqueness part is Proposition X (iii) of v38 and needs a law of a vector into itself (with ρ² = 1); for Ψ̂ (v52) that is not the case and v53 says so, so there the statement is Theorem 34, not uniqueness. Check in each use which of the two is claimed and that the hypotheses (a), (b) of P7 hold.
   9. Theorem 36 rests on the third-order law (W3), quoted from memory.
   10. Theorems 37, 38 are proved for the integrals along the line b·L\*; that this is the same integral as along the line of v38 is claimed "by turning the line" and checked numerically by the author only. The range condition −½ < κ̂ < 3⁄2 of Theorem 38 is an edge to test.
 
