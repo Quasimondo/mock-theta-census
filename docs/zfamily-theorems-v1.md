@@ -125,6 +125,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **The Mordell law of 𝔪; S2 without the literature (v65, Theorems 49, 50).** For Im τ < 0: ∫₀^∞ e^{−πiτs²}/cosh(πs) ds = R^{−1/4}𝔪(R²) − i·c·P^{−1/4}𝔪(P²) − R^{−1/4}φ(R)⁴/(4(R²;R²)³∞) (Theorem 49; proved with classical facts: the Mordell integral h(w) is characterised by two quasi-periodicity relations, Lemma P20; a combination of two Appell-type sums satisfies them and is entire by Jacobi's theta transformation, Proposition M; the change of z at x = 1 is Lemma P22). Hence, given Theorems 20, 37, 38 only: N = G(R) − M·G(R̃), G = ½𝔱·V₋ + ½W·V₊, W = s₀ + (−R;R²)∞·𝔪(−R) (Theorem 50).
 - **The second Mordell law; S2 as stated in v57 (v66, Theorems 51, 52).** For Im u > 0: R^{−1/8}𝔪(−R) + c(u)·P^{−1/8}𝔪(−P) = N₂(u) = √2∫₀^∞ e^{πiuw²/2}cosh(πw/2)/cosh(πw) dw (Theorem 51: Theorem 39 (III) of v58 without the literature; the integral K(w) = ∫ e^{2πiux²−4πwx}cosh(πx)/cosh(2πx) dx is characterised by two relations with two terms each, Lemma P23, and equals a combination of the Appell-type sums in the bases −R and −P, Proposition M₂). Hence n₊ = ½s₀(R) − ½ρ₊s₀(R̃) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ), given Theorems 20, 37, 38 only (Theorem 52). The literature enters this chapter only through the names 𝔪(q) = ¼μ(q) − A(−q).
 - **All solutions; the canonical one (v67, Theorems 53, 54).** A free component W₁, holomorphic in |R| < 1, gives a solution if and only if W₁ = W + E(Z)·s^h with E entire, Z = 1/𝔣²⁴ = R/(−R;R²)²⁴∞ and s^h = R^{1/6}θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁴ (Theorem 53; 𝔣²⁴ maps the quotient by the theta group bijectively to the sphere, Lemma P25). With ε = log(1/|R|): |W| ≤ e^{2/ε} + (5/4)(1 − |R|)^{−2}e^{(1+π²/12)/ε}, and E(Z)s^h with E ≠ 0 is not O(e^{κ/ε}) for any κ < 5π²/12; so W is the only solution below that rate (Theorem 54).
+- **Freedom and no freedom (v68, Theorems 55, 56).** Scalar laws on the theta group, y(τ) = σ(−iτ)^{−1/2}y(−1/τ) + remainder with y = R^λ·ps(R): the solutions are one of them plus E(Z)·θ₃χ₀^δ𝔣^{−24λ} (δ = (1 − σ)/2), of size |w|^{1/2}e^{π(δ − ¼ + 2λ)Im w} at the cusp 1; a bound O(e^{κ/ε}) with κ ≤ π²(δ − ¼ + 2λ) forces E = 0 (Theorem 55). Applied to Ŷ = R^{−1/8}𝔪(−R) (Corollary I) and to 2q^{1/3}ω(−q^{1/2}) (Corollary J, given (W3)). Without freedom: q^{−1/8}𝔪(q) for the law of Theorem 49, the pair (q^{−1/24}f, 2q^{1/3}ω(q^{1/2})) for (W3), and (q^{71/120}χ₁, q^{−1/120}(χ₀ − 2)) for (Q2) are the only solutions of their shape (Theorem 56; valence formulas, Proposition W).
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -1713,7 +1714,7 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–54, Propositions B, M, M₂)
+## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–56, Propositions B, M, M₂, W)
 
 Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56 evaluate the kernel integrals of all types and the state integrals below the axis for general z. v57, at the end of this part, uses these entries for the sign twist at the fixed point: an explicit rigid half and a free half that is the mock partner of a false theta function (numerical); v58 identifies the partner as the second-order mock theta function ¼μ(−R) − A(R) (Theorem 39); v59 reduces the two observations of v57 to five identities between power series (Theorems 40, 41), v60 and v61 prove four of them (Theorems 42–44), and with them the rigid half of v57 and the solvability statement of v39 are theorems and the law has a proved q-series solution (Theorems 45, 46); the fifth identity is verified, not proved (v62 gives it a simpler form and the solution in the form 𝐪₀/(−R;R²)∞ + ½Ω₀V₊). For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
@@ -3453,6 +3454,61 @@ and Z = −𝔣₂(w)^{−24} = −2^{−12}e^{−2πiw}(1 + O(e^{2πiw})).
 *Remarks.* The proof of (b) uses the bound only near R = −1. Near R = +1 (u → 0, equivalent to the cusp ∞) the law gives W₁(R) = ρ₊W₁(P) + 2n₊ with P → 0, and |ρ₊| = |u|^{−1/2}·|R/P|^{1/6} ≈ e^{(π²/6)/ε}; W(0) = ¼. For W this growth is seen numerically (|W(0.95)| = 1.64·10¹⁴ = 1.00·¼·|ρ₊|; verified, not proved: it needs a bound for n₊ near τ = 0). So the exponent 2 in (a) cannot be lowered below π²/6 = 1.64…. On the radius to −1 the growth of W is much smaller than the bound (§4).
 
 **The mock partner.** With W₁ = s₀ + R^{1/8}(−R;R²)∞·Ŷ₁ (v57): Ŷ₁ = Ŷ + s/(R^{1/8}(−R;R²)∞) = Ŷ + Ŝ/𝔣 with s = W₁ − W, Ŷ = R^{−1/8}𝔪(−R). So the solutions of the law of Theorem 51 with R^{1/8}Ŷ₁ holomorphic in the disc are Ŷ + E(Z)·𝔣³θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸, and Theorem 54 selects E = 0.
+
+*From `docs/addendum-v68.md`, notation; text unchanged.*
+
+Notation of v67. Im τ > 0, R = e^{πiτ}, q = R² = e^{2πiτ}, R^a = e^{πiaτ}; Weber's 𝔣, 𝔣₁, 𝔣₂; θ₃ = φ(R); χ₀ = (𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ = [(R;R²)⁸∞ − 16R(−R²;R²)⁸∞]/(−R;R²)⁸∞; Z = 𝔣^{−24}; for real a, 𝔣^a = R^{−a/24}·(−R;R²)^a∞ with the branch of the power that is 1 at R = 0; ε = log(1/|R|); "ps(x)" stands for a power series in x that converges for |x| < 1. A function y has the shape R^λ·ps(R) if R^{−λ}y is such a series.
+
+*From `docs/addendum-v68.md`, §1–§2; text unchanged.*
+
+### [v68 §1] Scalar laws on the theta group
+
+**Theorem 55 (proved, given (W), (Γ), Lemma P25 of v67).** Let λ ∈ ℝ, σ ∈ {1, −1}, δ = (1 − σ)/2, e = δ − ¼ + 2λ, and y_{λ,σ} = θ₃·χ₀^δ·𝔣^{−24λ}.
+
+- (a) R^{−λ}y_{λ,σ} = φ(R)·χ₀(R)^δ·(−R;R²)^{−24λ}∞ = 1 + O(R), and y_{λ,σ}(τ) = σ·(−iτ)^{−1/2}·y_{λ,σ}(−1/τ).
+- (b) A function y of the shape R^λ·ps(R) satisfies y(τ) = σ·(−iτ)^{−1/2}·y(−1/τ) if and only if y = E(Z)·y_{λ,σ} with E entire.
+- (c) For τ = 1 − 1/w, Im w ≥ 1: |y_{λ,σ}(τ)| = 2·8^{−δ}·2^{−12λ}·|w|^{1/2}·e^{πe·Im w}·(1 + O(e^{−2π·Im w})).
+- (d) If y = E(Z)·y_{λ,σ} and |R^{−λ}y| ≤ C·e^{κ/ε} for all |R| < 1, then E is a polynomial of degree at most (κ/π² − e)/2; E = 0 if κ ≤ π²e.
+
+*Proof.* (a) The first statement is the definition of 𝔣 and χ₀. By (W), θ₃(−1/τ) = (−iτ)^{1/2}θ₃(τ), χ₀(−1/τ) = −χ₀(τ), and 𝔣^a is invariant: 𝔣^a(−1/τ)/𝔣^a(τ) is holomorphic, of modulus 1 (𝔣 is invariant and has no zeros), hence constant, and it is 1 at τ = i.
+
+(b) As Theorem 53 of v67. If y has the shape and satisfies the law, Φ = y/y_{λ,σ} is invariant under τ → −1/τ and is a power series in R, holomorphic at R = 0. For σ = 1 the denominator has no zeros. For σ = −1 it has simple zeros exactly on Γ_θ·i (Lemma P26 of v67), and y(i) = −y(i) = 0. So Φ is holomorphic and Γ_θ-invariant, Φ = E(Z) with E entire by Lemma P25. The converse is clear.
+
+(c) By (W), for τ = 1 − 1/w: θ₃(τ) = (−iw)^{1/2}θ₂(w), χ₀(τ) = [𝔣(w)⁸ + 𝔣₁(w)⁸]/𝔣₂(w)⁸, |𝔣(τ)| = |𝔣₂(w)|. With q_w = e^{2πiw}: |θ₂(w)| = 2|q_w|^{1/8}(1 + O(q_w)), |χ₀| = ⅛|q_w|^{−1/2}(1 + O(q_w)), |𝔣₂(w)| = √2·|q_w|^{1/24}(1 + O(q_w)).
+
+(d) Take |Re w| ≤ ½, Im w = Y ≥ 1. As in Theorem 54 (b): 1/ε ≤ (Y + 1/(4Y))/π, |R^λ| lies between e^{−π|λ|} and e^{π|λ|}, and by (c) |E(Z)| ≤ C′·Y^{−1/2}·e^{(κ/π − πe)Y}. Since |Z| = |𝔣₂(w)|^{−24} ≥ c·e^{2πY} and these w cover a neighbourhood of Z = ∞, |E(Z)| ≤ C″·|Z|^{(κ/π² − e)/2}·(log|Z|)^{−1/2} for large |Z|. By Cauchy's estimates E is a polynomial of degree at most (κ/π² − e)/2, and E = 0 if this number is ≤ 0. ∎
+
+For λ = −1/6, σ = −1 this is Theorems 53, 54 of v67 (y_{λ,σ} = R^{−1/6}s^h, the constant in (c) is 1).
+
+**Corollary I (order 2; proved).** Let Ŷ(τ) = R^{−1/8}·𝔪(−R). The functions Ŷ₁ of the shape R^{−1/8}·ps(R) with Ŷ₁(τ) + c(τ)·Ŷ₁(−1/τ) = N₂(τ) (the law of Theorem 51; c(τ) = (−iτ)^{−1/2}) are Ŷ + E(Z)·𝔣³θ₃χ₀ with E entire. |𝔪(−R)| ≤ (5/4)(1 − |R|)^{−2}·e^{(½+π²/12)/ε}, and Ŷ is the only solution with |R^{1/8}Ŷ₁| ≤ C·e^{κ/ε} for some κ ≤ π²/2.
+
+*Proof.* The difference of two solutions satisfies the law of Theorem 55 with σ = −1, λ = −1/8; e = ½. For the bound, with p = −R and ϱ = |R|: 𝔪(p) = [1 + 4Σ p^{n(n+1)/2}/(1 + pⁿ)]·(p;p²)∞/(4(p²;p²)∞) (Euler, as in Lemma P27), the bracket is at most 5/(1 − ϱ)², |(p;p²)∞| ≤ (−ϱ;ϱ²)∞ ≤ e^{1/(2ε)} and 1/|(p²;p²)∞| ≤ e^{π²/(12ε)}. Then (d). ∎
+
+**Corollary J (order 3; proved, given (W3) of v54).** Let F₃₃(τ) = 2R^{2/3}·ω(−R), the third component of F₃. By (W3), F₃₃(τ) = −(−iτ)^{−1/2}·F₃₃(−1/τ) + N₃₃(τ). The functions of the shape R^{2/3}·ps(R) with this law are F₃₃ + E(Z)·θ₃χ₀𝔣^{−16}, E entire. |ω(−R)| ≤ (1 − |R|)^{−1}·e^{2/ε}, and F₃₃ is the only solution with |R^{−2/3}y| ≤ C·e^{κ/ε} for some κ ≤ 25π²/12.
+
+*Proof.* σ = −1, λ = 2/3, e = 25/12. |ω(−R)| ≤ Σ ϱ^{2n(n+1)}/(ϱ;ϱ²)²∞ ≤ (1 − ϱ)^{−1}·(−ϱ;ϱ)²∞ ≤ (1 − ϱ)^{−1}e^{2/ε} (Euler's 1/(ϱ;ϱ²)∞ = (−ϱ;ϱ)∞ ≤ e^{ϱ/(1−ϱ)}). ∎
+
+### [v68 §2] Laws without freedom
+
+**(V) (valence formulas; classical).** Let g ≠ 0 be holomorphic on the half-plane with g(γτ) = c_γ·(cτ + d)^k·g(τ), |c_γ| = 1, for the generators γ of a group Γ, and with expansions g = x^ν(a₀ + a₁x + …), a₀ ≠ 0, in the local parameter x at each cusp. Then the sum of the orders ν at the cusps, plus the orders at the points of a fundamental domain (with the weights ½, ⅓ at elliptic points of order 2, 3), is k·μ/12, where μ is the index of Γ in the modular group. For the full modular group (μ = 1): one cusp, x = q. For Γ₀(2), generated by τ → τ + 1 and τ → τ/(1 − 2τ) (μ = 3): the cusps ∞ with x = q and 0 with x = e^{πi(−1/τ)}.
+
+**Proposition W (the Wronskian bound; classical argument, written out).** Let v = (v₁, …, v_d)ᵀ be holomorphic on the half-plane with linearly independent components, v_j of the shape q^{λ_j}·ps(q), and v(−1/τ) = (−iτ)^k·ρ·v(τ) with a constant matrix ρ. Then λ₁ + … + λ_d ≤ d(k + d − 1)/12.
+
+*Proof.* Applying the law twice gives ρ² = 1, so det ρ = ±1. Let 𝒲 = det(v, v′, …, v^{(d−1)}), not identically 0 because the components are independent. Differentiating the law m times: v^{(m)}(−1/τ) = τ^{2m}(−iτ)^k·ρ·v^{(m)}(τ) + (a combination of ρ·v^{(j)}(τ), j < m, with coefficients depending on τ). So 𝒲(−1/τ) = ±τ^{d(d−1)}(−iτ)^{dk}·𝒲(τ), weight K = d(k + d − 1). And 𝒲(τ + 1) = e^{2πi(λ₁+…+λ_d)}𝒲(τ), 𝒲 = q^{λ₁+…+λ_d}·ps(q). By (V) the order of 𝒲 at ∞ is at most K/12. ∎
+
+**Theorem 56.**
+
+- (i) (proved) If y has the shape q^{−1/8}·ps(q) and y(τ) = −(−iτ)^{−1/2}·y(−1/τ), then y = 0. So q^{−1/8}𝔪(q) is the only function of this shape with y(τ) + (−iτ)^{−1/2}y(−1/τ) = ∫₀^∞ e^{πiτs²}/cosh(πs) ds + q^{−1/8}φ(q^{1/2})⁴/(4(q;q)³∞) (Theorem 49, in the variable σ = τ).
+- (ii) (proved) If v₁ has the shape q^{−1/24}·ps(q), v₂ the shape q^{1/3}·ps(q^{1/2}), and v₁(τ) = (−iτ)^{−1/2}v₂(−1/τ), then v₁ = v₂ = 0. So (F₃₁, F₃₂) = (q^{−1/24}f(q), 2q^{1/3}ω(q^{1/2})) is the only pair of these shapes that satisfies the first two lines of (W3).
+- (iii) (proved) If v = (v₁, v₂)ᵀ with v₁ of the shape q^{71/120}·ps(q), v₂ of the shape q^{−1/120}·ps(q), and v(τ) = (−iτ)^{−1/2}·𝒮J₀·v(−1/τ), 𝒮J₀ = (2/√5)·[s₁, −s₂; −s₂, −s₁], then v = 0. So Ξ = (q^{71/120}χ₁(q), q^{−1/120}(χ₀(q) − 2))ᵀ is the only vector of these shapes that satisfies the law of v53 §3.
+
+*Proof.* (i) y(τ + 1) = e^{−πi/4}y(τ) and the law make (V) applicable for the full group with k = ½: the order at ∞ is −1/8 + n with an integer n ≥ 0, and n − 1/8 + ½a + ⅓b + c = 1/24 with integers a, b, c ≥ 0 has no solution (n + ½a + ⅓b + c = 1/6).
+
+(ii) v₁(τ + 1) = e^{−πi/12}v₁(τ). With τ″ = τ/(1 − 2τ), −1/τ″ = −1/τ + 2, so v₁(τ″) = (−iτ″)^{−1/2}v₂(−1/τ + 2) = e^{4πi/3}(−iτ″)^{−1/2}(−iτ)^{1/2}·v₁(τ), and (−iτ″)^{−1/2}(−iτ)^{1/2} is (1 − 2τ)^{1/2} times a constant of modulus 1. So (V) applies to v₁ on Γ₀(2) with k = ½: the sum of the orders is 1/8. At ∞ the order is at least −1/24. At the cusp 0, v₁(τ) = (−iτ)^{−1/2}v₂(−1/τ) with v₂(−1/τ) = x^{2/3}·ps(x), x = e^{πi(−1/τ)}, so the order is at least 2/3. Since −1/24 + 2/3 > 1/8, v₁ = 0, and then v₂ = 0.
+
+(iii) If v₁, v₂ are linearly independent, Proposition W with d = 2, k = ½ gives 71/120 − 1/120 ≤ ¼, which is false. So αv₁ + βv₂ = 0 with (α, β) ≠ 0; replacing τ by τ + 1 gives e^{2πi·71/120}αv₁ + e^{−2πi/120}βv₂ = 0, hence αv₁ = βv₂ = 0, and one component vanishes identically. All four entries of 𝒮J₀ are non-zero: if v₁ = 0, the first line of the law gives v₂ = 0; if v₂ = 0, the second line gives v₁ = 0. ∎
+
+*Remarks.* (1) In (ii) the third component is free in the sense of Corollary J as long as it is treated alone; if it is required to be the second component at −q^{1/2} (as in F₃), it vanishes with v₂. (2) (i) and Corollary I are about the same Lambert series at two arguments, 𝔪(q) and 𝔪(−q^{1/2}): at the nome q the law sees the full modular group, at −q^{1/2} only the theta group. (3) The laws (W3) and (Q2) are from the literature (v54: from memory, verified to 10⁻²²; v24: quoted). Parts (ii), (iii) say that given these laws nothing else has them and the same shape; they do not prove the laws. The third line of (W3) is checked again here to 10⁻³¹.
 
 ---
 

@@ -1,0 +1,28 @@
+base solutions y[lam, sig]:  |y(-1/tau) - sig (-i tau)^(1/2) y(tau)|;  |y R^(-lam) - 1| at tau = 8i;  cusp constant / (2 8^(-delta) 2^(-12 lam)) at w = 0.3 + 7i
+  lam = -0.1667, sig = -1:  1.61e-30, 4.07e-31;  3.16e-10;  1.0
+  lam = -0.125, sig = -1:  1.48e-30, 2.79e-31;  3.28e-10;  1.0
+  lam = 0.6667, sig = -1:  6.89e-32, 2.47e-32;  5.59e-10;  1.0
+  lam = 0.3, sig = +1:  1.23e-32, 5.51e-32;  6.32e-11;  1.0
+  lam = -0.4, sig = +1:  8.82e-31, 8.82e-31;  1.41e-10;  1.0
+order 2, theta group:  bound for m(-R) (value, bound):
+   R = (-0.7 + 0.0j) : 0.45891 <= 566.15
+   R = (0.5 + 0.6j) : 1.1487 <= 5495.3
+   R = (0.0 - 0.9j) : 16.664 <= 3.5326e+7
+   R = (-0.93 + 0.0j) : 0.49109 <= 2.0938e+10
+   R = (0.95 + 0.0j) : 5.4238e+10 <= 7.8731e+13
+order 2: homogeneous part of the law of Theorem 51 for y[-1/8, -] E(Z), E = 1, Z, exp(Z):
+   u = (-0.3 + 0.8j) : 1.54e-30, 3.45e-32, 1.47e-30
+   u = (0.45 + 1.1j) : 9.86e-32, 8.72e-33, 0.0
+order 3:  F33 = 2 R^(2/3) omega(-R):  |F33(tau) + (-i tau)^(-1/2) F33(-1/tau) - N33(tau)|:
+   tau = (0.2 + 0.9j) : 1.1e-31
+   tau = (-0.35 + 1.1j) : 6.97e-32
+   tau = (0.0 + 1.0j) : 1.52e-31
+order 3:  bound for omega(-R) (value, bound):
+   R = (-0.7 + 0.0j) : 17.815 <= 908.07
+   R = (0.5 + 0.6j) : 0.098602 <= 14930.0
+   R = (0.0 - 0.9j) : 0.75487 <= 1.7538e+9
+   R = (-0.93 + 0.0j) : 2.8852e+5 <= 1.3297e+13
+   R = (0.95 + 0.0j) : 0.34109 <= 1.7171e+18
+order 2, full modular group:  y1(sigma) = q^(-1/8) m(q):  |y1(sigma) + (-i sigma)^(-1/2) y1(-1/sigma) - mu - Theta|:
+   sigma = (-0.3 + 0.8j) : 2.03e-31
+   sigma = (0.45 + 1.1j) : 2.01e-31

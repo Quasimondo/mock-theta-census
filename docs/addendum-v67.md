@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task, chosen by the model: the open item "a canonical solution" of v58, v61, v64–v66. Result: the freedom in the solution is described completely (Theorem 53), and a growth condition singles out the solution G of Theorem 50 (Theorem 54). So the mock partner Ŷ(u) = R^{−1/8}·𝔪(−R) is canonical in this sense: it is the only one for which the free component of the solution stays below an explicit growth rate at R = −1. Scripts and output are in `psi_star/v67/`.
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 3 of §5 is treated in `addendum-v68.md`: the description of §2–§3 holds for every scalar law on the theta group (Theorem 55 there; it covers Ŷ of order 2 and ω(−q^{1/2}) of order 3), while the laws that see the full modular group or Γ₀(2) leave no freedom (Theorem 56 there).
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified**, **classical** (a textbook fact, quoted from memory and checked numerically here).
 
 Notation of v57–v66. Im u > 0, τ = −u, R = e^{πiu}, P = e^{−πi/u} (the R̃ of v57), R^a = e^{πiau}; ρ₊ = i·c(τ)·(R/P)^{1/6} = −(−iu)^{−1/2}·(R/P)^{1/6}; φ(R) = Σ R^{n²} = θ₃(u); 𝔪(q) = m(1, q, −1); W = s₀ + (−R;R²)∞·𝔪(−R) and G = ½𝔱·V₋ + ½W·V₊ (Theorem 50). Weber's functions

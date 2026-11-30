@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v67)
+# Handoff: ψ\* modularity project (state after addendum v68)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -219,6 +219,12 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Verified: growth of W on the radius to −1 (y·log|W| = 0.143 at R = −e^{−πy}, y = 0.025); at R → +1, |W| ≈ ¼|ρ₊| ≈ e^{(π²/6)/ε}; the law for E = 1, Z, e^Z − 3Z².
 - Open: the exact rate of W at R = −1; the same description for the other pairs of v53, v54.
 - The consolidated document takes v67 notation and §1–§3 at the end of Part 11.
+
+**Addendum v68 (30 Nov 2026; freedom and no freedom).** `docs/addendum-v68.md`, script `psi_star/v68/scalar_laws.py`. Not yet checked by the second instance.
+- Proved (classical: Weber, theta group, valence formulas): Theorem 55: for λ real, σ = ±1, δ = (1 − σ)/2, the functions R^λ·ps(R) with y(τ) = σ(−iτ)^{−1/2}y(−1/τ) are E(Z)·y_{λ,σ}, y_{λ,σ} = θ₃χ₀^δ𝔣^{−24λ}, χ₀ = (𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸; |y_{λ,σ}(1 − 1/w)| = 2·8^{−δ}2^{−12λ}|w|^{1/2}e^{πe Im w}(1 + …), e = δ − ¼ + 2λ; a bound e^{κ/ε} makes E a polynomial of degree ≤ (κ/π² − e)/2. Corollary I (Ŷ = R^{−1/8}𝔪(−R): λ = −1/8, σ = −, threshold π²/2; |𝔪(−R)| ≤ (5/4)(1 − |R|)^{−2}e^{(½+π²/12)/ε}). Proposition W (Wronskian bound: independent components of shapes q^{λ_j}ps(q) with an S-law of weight k force Σλ_j ≤ d(k + d − 1)/12). Theorem 56 (i) (q^{−1/8}𝔪(q) unique for the law of Theorem 49), (ii) ((q^{−1/24}f, 2q^{1/3}ω(q^{1/2})) unique for (W3): valence on Γ₀(2)), (iii) ((q^{71/120}χ₁, q^{−1/120}(χ₀ − 2)) unique for (Q2): Proposition W).
+- Proved, given (W3): Corollary J (2R^{2/3}ω(−R): λ = 2/3, σ = −, threshold 25π²/12; |ω(−R)| ≤ (1 − |R|)^{−1}e^{2/ε}).
+- Open: laws on the theta group with a 2×2 matrix ((φ₀, φ₁) of v36; Theorem 16 of v24).
+- The consolidated document takes v68 notation and §1–§2 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 
