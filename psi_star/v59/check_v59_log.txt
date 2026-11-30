@@ -1,0 +1,13 @@
+(P) A1 = (-t;t^2) N(t): True;  A0 = -t (-t;t^2) N(t^3): True
+(I3) S[1] = -frakt/(-t;t^2): True
+(I4) 4 (-t;t^2)^2 Omega = mu(t^2) - 4A(-t^2) - 4t B_o(t): True
+(I1) first: True;  second: True
+(I2) first component: True;  second component: True
+(all identities to t^300)
+H0 bracket mu(R^2) - 4A(-R^2) - 4R B_o(R), first terms: [1, -8, -21, -56, -119, -216, -378, -672]
+P12 tau=(0.3-0.8j) j=0: |diff| = 5.7e-42
+P12 tau=(0.3-0.8j) j=1: |diff| = 2.9e-42
+P12 tau=(0.3-0.8j) j=2: |diff| = 4.2e-43
+P12 tau=(-1.1-0.5j) j=0: |diff| = 1.2e-41
+P12 tau=(-1.1-0.5j) j=1: |diff| = 1.7e-37
+P12 tau=(-1.1-0.5j) j=2: |diff| = 1.1e-24
