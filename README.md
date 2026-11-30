@@ -154,6 +154,7 @@ A running account for a fresh session (one paragraph per addendum, a status tabl
   - *Round 4b:* closed forms for the constants at the roots of order 6 and 10 in p(n) (v48 §10 item 7 is the same question from the other side).
 - **Smaller items:** the correction −2πi·s̄₁/X at roots of unity as a theorem; the two series identities ψ₁ − f₁ = q·χ₁(q²), ψ₀ − f₀ + 2 = χ₀(q²) of v24 from Ramanujan's relations; a proof of (VII); W, W₃ and 𝒥 in their bounded directions; identities for the twist T₀\*; a proof of the F(z) threshold rule of item 10.
 - **Further directions (speculative or expensive, kept as reminders):** [`docs/future-directions.md`](docs/future-directions.md).
+- **Notes for a write-up or preprint** (quotes, framing): [`docs/writeup-notes.md`](docs/writeup-notes.md).
 
 ## Related work
 
