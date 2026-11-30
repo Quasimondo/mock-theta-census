@@ -1,0 +1,61 @@
+(a) v48's layers (roots.py) against my own fits: max_j |c_j - c_j(own)| / |c_j(own)| for j < J
+   e(0/1): exponent 0e+00; coefficients j < 40: 1.5e-72
+   e(1/2)(-): exponent 0e+00; coefficients j < 40: 1.7e-32
+   e(1/2)(+): exponent 0e+00; coefficients j < 40: 1.7e-32
+   e(1/3): exponent 6e-123; coefficients j < 30: 2.4e-15
+   e(1/4)(-): exponent 0e+00; coefficients j < 30: 2.1e-13
+   e(1/4)(+): exponent 0e+00; coefficients j < 30: 2.1e-13
+   e(1/5): exponent 3e-123; coefficients j < 12: 1.7e-14
+   e(2/5): exponent 3e-123; coefficients j < 12: 1.7e-14
+   e(1/6)(-): exponent 1e-211; coefficients j < 12: 2.2e-20
+   e(1/6)(+): exponent 0e+00; coefficients j < 12: 6.5e-20
+   e(1/7): exponent 7e-212; coefficients j < 12: 3.1e-12
+   e(2/7): exponent 7e-212; coefficients j < 12: 3.2e-12
+   e(3/7): exponent 1e-211; coefficients j < 12: 3.2e-12
+   e(1/8)(-): exponent 1e-212; coefficients j < 12: 6.5e-20
+   e(1/8)(+): exponent 4e-212; coefficients j < 12: 6.4e-20
+   e(3/8)(-): exponent 1e-212; coefficients j < 12: 6.6e-20
+   e(3/8)(+): exponent 1e-212; coefficients j < 12: 6.6e-20
+   e(1/9): exponent 5e-212; coefficients j < 12: 1.2e-10
+   e(2/9): exponent 8e-212; coefficients j < 12: 1.2e-10
+   e(4/9): exponent 1e-211; coefficients j < 12: 1.2e-10
+   e(1/10)(-): exponent 3e-123; coefficients j < 12: 6.5e-20
+   e(1/10)(+): exponent 3e-123; coefficients j < 12: 6.8e-20
+   e(3/10)(-): exponent 3e-123; coefficients j < 12: 6.6e-20
+   e(3/10)(+): exponent 3e-123; coefficients j < 12: 6.6e-20
+   e(1/11): exponent 9e-212; coefficients j < 12: 2.0e-09
+   e(2/11): exponent 1e-211; coefficients j < 12: 2.0e-09
+   e(3/11): exponent 1e-211; coefficients j < 12: 2.0e-09
+   e(4/11): exponent 1e-211; coefficients j < 12: 2.0e-09
+   e(5/11): exponent 2e-211; coefficients j < 12: 2.0e-09
+   e(1/12)(-): exponent 6e-213; coefficients j < 12: 6.6e-20
+   e(1/12)(+): exponent 6e-213; coefficients j < 12: 6.6e-20
+   e(5/12)(-): exponent 4e-212; coefficients j < 12: 6.6e-20
+   e(5/12)(+): exponent 2e-212; coefficients j < 12: 6.6e-20
+   worst: 2.0e-09
+
+(b) 34 terms (all Z_N, N <= 30; D2_T for the T with rate >= 0.0672; D4_1)
+   my evaluation of the same layers at v48's own n (v48: 0.0026, -0.0707, 0.0935, -0.0211, 0.2138, -0.3733, 0.0543, -0.0580, 0.1786):
+      200: 0.0026, 201: -0.07071, 500: 0.09351, 501: -0.02111, 1000: 0.2138, 1001: -0.3733, 2000: 0.05428, 2001: -0.05801, 6000: 0.1786
+   418 values of n: rounding fails at 31 of them; worst |OE - sum| = 0.802 at n = 5986  [616 s]
+   failures: 24 (0.53), 1785 (0.57), 2253 (0.52), 2254 (-0.55), 2433 (0.59), 2457 (-0.62), 2478 (-0.60), 2931 (-0.51), 2980 (0.50), 3321 (-0.53), 3400 (-0.53), 3801 (-0.52), 3824 (-0.67), 3881 (0.56), 3934 (-0.58), 3963 (-0.55), 4380 (0.58), 4541 (-0.55), 4749 (0.55), 4875 (0.61), 5092 (-0.57), 5112 (0.71), 5119 (-0.51), 5449 (0.67), 5505 (-0.68), 5563 (-0.67), 5667 (0.51), 5807 (0.51), 5986 (-0.80), 5993 (0.50), 5500 (0.60)
+   n in [10, 500): 24 values, max |OE - sum| = 0.528, rms 0.209
+   n in [500, 1000): 17 values, max |OE - sum| = 0.400, rms 0.216
+   n in [1000, 1101): 105 values, max |OE - sum| = 0.476, rms 0.230
+   n in [1101, 2000): 50 values, max |OE - sum| = 0.575, rms 0.204
+   n in [2000, 3000): 70 values, max |OE - sum| = 0.616, rms 0.303
+   n in [3000, 4000): 51 values, max |OE - sum| = 0.671, rms 0.300
+   n in [4000, 5000): 43 values, max |OE - sum| = 0.610, rms 0.285
+   n in [5000, 6002): 58 values, max |OE - sum| = 0.802, rms 0.351
+
+(c) n = 40000, 40001 with the same 34 terms; the first omitted terms, by their size e^{rate sqrt n} n^{-3/4} (constants set to 1, number of classes counted): an order-of-magnitude comparison only
+   n = 40000: OE has 118 digits; OE - sum = 534.64  [5 s]
+   n = 40001: OE has 118 digits; OE - sum = -530.07  [4 s]
+      D2_6   rate 0.0659: size about 2 x e^{rate sqrt n} n^{-3/4} = 3.8e+02
+      Z_32   rate 0.0630: size about 16 x e^{rate sqrt n} n^{-3/4} = 1.7e+03
+      D2_7   rate 0.0611: size about 2 x e^{rate sqrt n} n^{-3/4} = 1.4e+02
+      Z_34   rate 0.0593: size about 16 x e^{rate sqrt n} n^{-3/4} = 7.9e+02
+      Z_36   rate 0.0560: size about 12 x e^{rate sqrt n} n^{-3/4} = 3.1e+02
+      Z_38   rate 0.0530: size about 18 x e^{rate sqrt n} n^{-3/4} = 2.6e+02
+
+run time 637 s
