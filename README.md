@@ -403,6 +403,7 @@ cd ../v47 && python3 check_v46_47.py             # independent spot check of v46
 cd ../v46 && python3 a1_andrews.py 3000         # Ramanujan's four identities for the odd-even partition function (Andrews 1984)
 cd ../v48 && python3 s2_rule.py 12 12 && python3 c1_closed.py && python3 b1_borel.py && python3 k1_dual.py   # 𝒪 at all roots of unity: expansion against direct sums, closed forms, large orders, Proposition K (5 minutes; needs python-flint)
 cd ../v48 && python3 n1_counts.py && python3 d1_dual.py   # exact OE(n), n ≤ 40 001, against the sum over roots of unity with dual terms (30 minutes)
+cd ../v48 && python3 check_v48.py   # independent check of v48 §3–§4: closed forms at N = 3, 4, 6 and the zero at e(1/6) by direct summation (3 s)
 cd ../v47 && python3 f1_fmrs.py && python3 c1_theta.py   # constants of Folsom–Males–Rolen–Storzer reproduced; Σ(−1)ʲOE(n − j²) against the prediction
 cd ../v44 && python3 check_v44.py                # independent spot check: exact OE(n), main term and parity term (1 second)
 cd ../v39 && python3 check_v39.py                # independent spot check: the law, E² = 1 on both sides, D₊ and V (1 minute)
