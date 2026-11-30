@@ -1,4 +1,4 @@
-# Brief: stress test, round 6: the complete expansion at q = 1, Proposition K′, the Habiro-ring test, the period integrals behind v38, and the other sides of all fifth-order functions (addenda v49–v54)
+# Brief: stress test, round 6: the complete expansion at q = 1, Proposition K′, the Habiro-ring test, the period integrals behind v38, and the other sides of all fifth-order functions (addenda v49–v56)
 
 30 Nov 2026. For a fresh session with access to this repository. Written by Claude Opus 5.5 at the request of Mario Klingemann, after round 5. The author of this brief did not write v49 or v50; it spot-checked both (check notes at the top of each addendum).
 
@@ -80,6 +80,11 @@ All of §3 of `docs/psi-star-stress-test-brief-v5.md` applies (precision from th
   - Test Theorem 35 for F₀, F₁, f₀, f₁ and χ₀, χ₁ directly: continue each law below the axis with your own kernel or Mordell integrals and check that the stated vector satisfies it, at points of your choice including near the real axis. v53 tested a few points per pair.
   - Theorem 36: test (W3) against a printed source if you can reach one (Watson 1936, Zwegers 2001; Zwegers' thesis is in the library and has the third-order vector in his ref. [30]), and the solution below the axis independently.
   - The 2/3: confirm that the law's other side and the q-series outside of χ₀, χ₁ really differ (both computed by you), and look for any other q-series representation of χ₀ that converges outside the disc (for example through Ramanujan's relations, or a Hecke-type double sum) and has the law's value.
+
+**Priority 7 (added after v55, v56; lowest priority): the state integrals below the axis for general z and y [v55, v56].**
+- **Claims:** Theorem 37 (v55): below the axis J(a/b) and I(a/b) are a Rogers–Ramanujan-type sum N_Q(1/z) times Mordell integrals μ(a), μ(a − ½) in the Jacobi variable, plus explicit series; Theorem 38 (v56): the same for the kernel integrals of every type y; Corollaries E, F (v56): the kernel integral as a combination of state integrals below the axis; the identity (★) of v55 §0 item 6. v55's first inference about the other side of F(z) was withdrawn in v56.
+- **Already spot-checked** (`psi_star/v56/check_v55_56.py`): Theorems 37 (three points, I and J) and 38 (y = −q^{1/2} and a generic y) by direct quadrature against the typed-in right sides, to 10⁻²⁴–10⁻²⁷; (★) exactly to q¹⁵⁰⁰.
+- **Left:** the proofs (the term-by-term integration on L\*, the partial fractions of Lemma P10, the shifts (M1), (M2)); points near the edges of the range of c₀ (κ̂ near −½ and 3⁄2) and with a near the poles; whether the line b·L\* gives the same integral as the line of v38 (claimed by turning the line; tested numerically by the author only); Corollaries E, F.
 
 ## 5. Deliverables
 

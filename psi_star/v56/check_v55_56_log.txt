@@ -1,0 +1,9 @@
+(a) Theorem 37, I(a/b) at x = (0.3 - 0.8j), a = 0.37: |lhs| = 0.968435, |lhs - rhs| = 5.61e-25
+(a) Theorem 37, J(a/b) at x = (0.3 - 0.8j), a = 0.37: |lhs| = 0.323608, |lhs - rhs| = 7.23e-27
+(a) Theorem 37, I(a/b) at x = (-0.5 - 0.6j), a = (0.2 + 0.1j): |lhs| = 0.761479, |lhs - rhs| = 1.94e-26
+(a) Theorem 37, J(a/b) at x = (-0.5 - 0.6j), a = (0.2 + 0.1j): |lhs| = 0.344909, |lhs - rhs| = 0.0
+(a) Theorem 37, I(a/b) at x = (0.8 - 0.5j), a = 1.0: |lhs| = 1.52573, |lhs - rhs| = 3.97e-24
+(a) Theorem 37, J(a/b) at x = (0.8 - 0.5j), a = 1.0: |lhs| = 0.339649, |lhs - rhs| = 1.33e-26
+(b) identity (*) of v55 to q^1500: holds exactly ; first coefficients [1, 1, 1, 1, 2, 1, 2, 2, 2, 2]
+(c) Theorem 38, y = -q^{1/2}: x = (0.3 - 0.8j), a = 0.37, c0 = (-0.15 + 0.4j), kappa^ = 0.0: |lhs| = 0.175543, |lhs - rhs| = 6.46e-27
+(c) Theorem 38, generic y: x = (0.3 - 0.8j), a = (0.1 + 0.2j), c0 = (0.21 + 0.13j), kappa^ = 0.337: |lhs| = 0.397806, |lhs - rhs| = 2.33e-26
