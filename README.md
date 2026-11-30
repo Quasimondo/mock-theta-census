@@ -53,7 +53,7 @@ A running account for a fresh session (one paragraph per addendum, a status tabl
   - Round 3, [`docs/psi-star-stress-test-v3.md`](docs/psi-star-stress-test-v3.md): the matrix chapter (v30–v33, with v27–v29). It found Λ_g multiplicative numerically (open in v33; proved since in v37, Theorem 30), the radius ½ of the Taylor series of Ω_γ at 0, and one wording correction to v29.
   - Round 4, [`docs/psi-star-stress-test-v4.md`](docs/psi-star-stress-test-v4.md): Parts 10–13 (v34–v45). It confirmed v45's coefficients by an independent method, identified the Borel singularity of the q = 1 series as −2π²/5, and explained the remainder of OE(n) after M and W: the roots of unity ±i and e^{±2πi/3}, the fourth roots dominating asymptotically (e^{0.504√n} against e^{0.468√n}).
   - Round 4b, [`docs/psi-star-stress-test-v4b.md`](docs/psi-star-stress-test-v4b.md): v46, v47. The second conjecture holds (−2p(n)/C(n) − 1 = 1.2·10⁻⁴¹ at n = 20 000), and its remainder comes from the roots of order 6 and 10 (±iCl₂/18, ±iCl₂/50), not from q = ±i, reproduced to 2.4·10⁻¹¹. Folsom–Males–Rolen–Storzer's constants hold with the phase, and they identify round 4's constants at q = ±i in closed form.
-- **Not yet stress-tested:** v48 (the answer to round 4: all roots of unity and the dual terms; no independent check yet). Everything through v47 has been.
+- **Not yet stress-tested:** v48 (the answer to round 4: all roots of unity and the dual terms; no independent check yet). Everything through v47 has been. Brief for round 5: [`docs/psi-star-stress-test-brief-v5.md`](docs/psi-star-stress-test-brief-v5.md).
 
 ## Main results
 
@@ -332,6 +332,7 @@ Questions these papers raise for the project, the first being whether that cross
   - `psi-star-stress-test-brief-v3.md`, `psi-star-stress-test-v3.md`: third round: the matrix chapter v30–v33, with v27–v29; no claim violated, findings F1–F6; scripts in `psi_star/stress3/`
   - `psi-star-stress-test-brief-v4.md`, `psi-star-stress-test-v4.md`: fourth round: v34–v45 (Parts 10–13 of the z-family document); no claim violated, findings F1–F6; scripts in `psi_star/stress4/`
   - `psi-star-stress-test-brief-v4b.md`, `psi-star-stress-test-v4b.md`: round 4b: v46, v47; no claim violated, findings F1–F4; scripts in `psi_star/stress4b/`
+  - `psi-star-stress-test-brief-v5.md`: brief for round 5: v48 (the selection of saddles, the dual factor at q = −1, the counts); not run yet
   - `referee-questions-v1.md`: seven questions a strict referee would ask, the answers with pointers, and the open tasks that follow
 - **Comparisons with the literature**
   - `related-ggmw.md`: comparison of ψ₁\* and the z-family with Garoufalidis–Gu–Mariño–Wheeler (the figure-eight knot)
