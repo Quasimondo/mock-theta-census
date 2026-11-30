@@ -1,0 +1,55 @@
+nu = 0 (printed in the paper: 1 - q + (eta + 1/eta) q^(3/2) - 2 q^2 + (eta + 1/eta) q^(5/2) - 2 q^3)
+  q^0: +1*eta^0
+  q^1: -1*eta^0
+  q^3/2: +1*eta^-1  +1*eta^1
+  q^2: -2*eta^0
+  q^5/2: +1*eta^-1  +1*eta^1
+  q^3: -2*eta^0
+  q^7/2: +1*eta^-1  +1*eta^1
+  q^4: -2*eta^0
+  q^5: +1*eta^-2  +1*eta^2
+  q^11/2: -1*eta^-1  -1*eta^1
+  q^6: +1*eta^-2  +1*eta^0  +1*eta^2
+  q^13/2: -3*eta^-1  -3*eta^1
+  q^7: +2*eta^-2  +5*eta^0  +2*eta^2
+  q^15/2: -5*eta^-1  -5*eta^1
+  q^8: +2*eta^-2  +7*eta^0  +2*eta^2
+  q^17/2: -7*eta^-1  -7*eta^1
+  q^9: +3*eta^-2  +11*eta^0  +3*eta^2
+  q^19/2: -9*eta^-1  -9*eta^1
+  q^10: +2*eta^-2  +13*eta^0  +2*eta^2
+  q^21/2: +1*eta^-3  -10*eta^-1  -10*eta^1  +1*eta^3
+  q^11: +2*eta^-2  +16*eta^0  +2*eta^2
+  q^23/2: +1*eta^-3  -10*eta^-1  -10*eta^1  +1*eta^3
+  q^12: +14*eta^0
+nu = 1 (printed: 1 + (-1 + 1/eta) q + (-2 + eta + 1/eta) q^2 + (-2 + eta + 1/eta) q^3)
+  q^0: +1*eta^0
+  q^1: +1*eta^-1  -1*eta^0
+  q^2: +1*eta^-1  -2*eta^0  +1*eta^1
+  q^3: +1*eta^-1  -2*eta^0  +1*eta^1
+  q^4: +1*eta^-2  -2*eta^0  +1*eta^1
+  q^5: +1*eta^-2  -1*eta^-1
+  q^6: +2*eta^-2  -3*eta^-1  +1*eta^0  -1*eta^1  +1*eta^2
+  q^7: +2*eta^-2  -5*eta^-1  +5*eta^0  -3*eta^1  +1*eta^2
+  q^8: +3*eta^-2  -7*eta^-1  +7*eta^0  -5*eta^1  +2*eta^2
+  q^9: +1*eta^-3  +2*eta^-2  -9*eta^-1  +11*eta^0  -7*eta^1  +2*eta^2
+  q^10: +1*eta^-3  +2*eta^-2  -10*eta^-1  +13*eta^0  -9*eta^1  +3*eta^2
+  q^11: +2*eta^-3  -10*eta^-1  +16*eta^0  -10*eta^1  +2*eta^2
+  q^12: +3*eta^-3  -2*eta^-2  -8*eta^-1  +14*eta^0  -10*eta^1  +2*eta^2  +1*eta^3
+nu = -1 (printed: 1 + (-1 + eta) q + ...)
+  q^0: +1*eta^0
+  q^1: -1*eta^0  +1*eta^1
+  q^2: +1*eta^-1  -2*eta^0  +1*eta^1
+  q^3: +1*eta^-1  -2*eta^0  +1*eta^1
+  q^4: +1*eta^-1  -2*eta^0  +1*eta^2
+  q^5: -1*eta^1  +1*eta^2
+  q^6: +1*eta^-2  -1*eta^-1  +1*eta^0  -3*eta^1  +2*eta^2
+  q^7: +1*eta^-2  -3*eta^-1  +5*eta^0  -5*eta^1  +2*eta^2
+  q^8: +2*eta^-2  -5*eta^-1  +7*eta^0  -7*eta^1  +3*eta^2
+  q^9: +2*eta^-2  -7*eta^-1  +11*eta^0  -9*eta^1  +2*eta^2  +1*eta^3
+  q^10: +3*eta^-2  -9*eta^-1  +13*eta^0  -10*eta^1  +2*eta^2  +1*eta^3
+  q^11: +2*eta^-2  -10*eta^-1  +16*eta^0  -10*eta^1  +2*eta^3
+  q^12: +1*eta^-3  +2*eta^-2  -10*eta^-1  +14*eta^0  -8*eta^1  -2*eta^2  +3*eta^3
+eta^0 part of the index at nu = 0 equals G0 up to q^12: True;  G0 = +1q^0 -1q^1 -2q^2 -2q^3 -2q^4 +0q^5 +1q^6 +5q^7 +7q^8 +11q^9 +13q^10
+constant term of the square: +1q^0 -2q^1 -3q^2 +2q^3 +8q^4 +18q^5 +18q^6 +14q^7 -12q^8 -52q^9 -106q^10;  equals the 4_1 index up to q^10: True
+half-integer powers in the square vanish:  True
