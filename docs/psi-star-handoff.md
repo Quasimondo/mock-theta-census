@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v57)
+# Handoff: ψ\* modularity project (state after addendum v58)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -133,6 +133,16 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - The Mordell integrals μ(½), μ(τ/2) of N lie along V₊ (product formulas A₁ = (−R;R²)∞N_Q(−R), A₀ = −R(−R;R²)∞N_Q(−R³), exact to R¹²⁰).
 - Open: proofs of S1, S2; an explicit Y (second- or eighth-order mock theta function?) and whether periodicity and growth single one out; ψ₁\* itself; the shadow of r^{1/6}μ₊ above the axis.
 - The consolidated document takes v57 §1–§3 at the end of Part 11.
+
+**Addendum v58 (30 Nov 2026; the mock partner Y of v57 identified).** `docs/addendum-v58.md`, scripts `psi_star/v58/` (`y2_identify.py`, `fit_search.py`). Not yet checked by the second instance.
+- Theorem 39 (proved, given the formula (L) of Andrews as quoted by McIntosh 2007, read through an automatic PDF extraction and checked here to 30 digits at five α): with u = −τ, R = e^{πiu}, a = R^{−1/8}A(R), m = ¼R^{−1/8}μ(−R) (McIntosh's second-order functions): a = c·m′ − ½N₂, m = c·a′ + ½N₂, so Ŷ = m − a satisfies Ŷ + c·Ŷ′ = N₂ = k₂∫₀^{i∞}g₂(w)(w + u)^{−1/2}dw. Hence Y(τ) = R^{−1/8}[¼μ(−R) − A(R)].
+- Lemma P11 (proved): N₂(u) = √2∫₀^∞ e^{πiuw²/2}cosh(πw/2)/cosh(πw)dw, N₂ = c·N₂′, √(α/(2π))K(α) = ½N₂ (α = −πiu, K McIntosh's Mordell integral).
+- μ(−q) + 4A(q) = (−q;q²)⁵(q²;q²) (known; exact to q¹²⁰) is the even combination; μ(−q) − 4A(q) = 4y is the mock one. Also μ = U₀ − 2U₁ (McIntosh; exact to q¹²⁰).
+- The q-series vector G = ½tV₋ + ½[s₀ + (−R;R²)∞(¼μ(−R) − A(R))]V₊ solves the continued law to 3·10⁻²³, and N = G(R) − M·G(R̃) (rests on S1, S2 of v57).
+- Corollary H (proved, given Theorem 39 and P7): below the axis the solution is Q^{1/8}Σ εₙQ^{n(n+1)/2}, Q = 1/R; so ¼μ(−q) − A(q) ↦ Σ εₙQ^{n(n+1)/2}. The termwise image of the series at 1/q is not this.
+- How found: least-squares fit of the law over single functions (none), then μ(−R) with one eta quotient of weight ½ and exponent −1/8 (one of twelve fits, coefficients ½, −¼).
+- Y is not unique: h = R^{−1/8}θ(R)(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ solves the homogeneous law. Open: a canonical Y; proofs of S1, S2 (now with (L) as the transcendental input); (L) from Zwegers' Appell–Lerch law; ψ₁\*; above the axis the function B (partner of μ in McIntosh's first formula, checked) for r^{1/6}μ₊.
+- The consolidated document takes v58 §1–§2 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 
