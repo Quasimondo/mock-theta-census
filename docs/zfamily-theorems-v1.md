@@ -127,6 +127,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **All solutions; the canonical one (v67, Theorems 53, 54).** A free component W₁, holomorphic in |R| < 1, gives a solution if and only if W₁ = W + E(Z)·s^h with E entire, Z = 1/𝔣²⁴ = R/(−R;R²)²⁴∞ and s^h = R^{1/6}θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁴ (Theorem 53; 𝔣²⁴ maps the quotient by the theta group bijectively to the sphere, Lemma P25). With ε = log(1/|R|): |W| ≤ e^{2/ε} + (5/4)(1 − |R|)^{−2}e^{(1+π²/12)/ε}, and E(Z)s^h with E ≠ 0 is not O(e^{κ/ε}) for any κ < 5π²/12; so W is the only solution below that rate (Theorem 54).
 - **Freedom and no freedom (v68, Theorems 55, 56).** Scalar laws on the theta group, y(τ) = σ(−iτ)^{−1/2}y(−1/τ) + remainder with y = R^λ·ps(R): the solutions are one of them plus E(Z)·θ₃χ₀^δ𝔣^{−24λ} (δ = (1 − σ)/2), of size |w|^{1/2}e^{π(δ − ¼ + 2λ)Im w} at the cusp 1; a bound O(e^{κ/ε}) with κ ≤ π²(δ − ¼ + 2λ) forces E = 0 (Theorem 55). Applied to Ŷ = R^{−1/8}𝔪(−R) (Corollary I) and to 2q^{1/3}ω(−q^{1/2}) (Corollary J, given (W3)). Without freedom: q^{−1/8}𝔪(q) for the law of Theorem 49, the pair (q^{−1/24}f, 2q^{1/3}ω(q^{1/2})) for (W3), and (q^{71/120}χ₁, q^{−1/120}(χ₀ − 2)) for (Q2) are the only solutions of their shape (Theorem 56; valence formulas, Proposition W).
 - **A law with a 2×2 matrix (v69, Theorems 57, 58).** For the law of (φ₀, φ₁) on the theta group (Theorem 28 of Part 10) the homogeneous solutions of the shape (r^{−1/120}ps(r), r^{71/120}ps(r)) are E₁(Z)·u + E₂(Z)·Z·ũ, E₁, E₂ entire, with u = v⁽⁰⁾ + 60v⁽¹⁾, ũ = −½v⁽⁰⁾ + 60v⁽¹⁾, v⁽⁰⁾ = θ₃χ₀𝔣⁹·(𝔥, −𝔤), v⁽¹⁾ = θ₃^{−3}𝔣⁹·D(𝔥, −𝔤), 𝔤 and 𝔥 the Rogers–Ramanujan functions (Theorem 57). At the cusp 1, u has the size |w|^{1/2}e^{π Im w/30}; a homogeneous solution with a bound O(e^{κ/ε}), κ ≤ π²/30, is 0, and φ₀, φ₁ have the rate (log 2)²/4 at most, so Φ̃ is the only solution below π²/30 (Theorem 58).
+- **Laws between two vectors (v70, Theorems 59–61).** The fifth-order laws of Theorem 16 (Part 7) relate (f₁, f₀) at q to (F₀ − 1, F₁) at p, and (ψ₁, ψ₀) to (φ₀, φ₁) at −p; they see both cusps of Γ₀(2). Each has exactly one homogeneous solution of the right shape, c·(A_h, B_h) with A_h = ⅔h₁[ℰ(−𝔥, 𝔤) − 30D(−𝔥, 𝔤)], h₁ = η(2τ)³/η(τ)⁶, ℰ = 2E₂(2τ) − E₂(τ) (Theorem 59); one constant term fixes c (Theorem 60); B_h is the generator u of v69 at σ + 1 (Corollary K). φ₀(r) → 1, φ₁(r) → −1 at r = −1, and Φ̃ is the only solution of its law that is bounded there (Theorem 61).
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -1715,7 +1716,7 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–58, Propositions B, M, M₂, W)
+## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–61, Propositions B, M, M₂, W)
 
 Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56 evaluate the kernel integrals of all types and the state integrals below the axis for general z. v57, at the end of this part, uses these entries for the sign twist at the fixed point: an explicit rigid half and a free half that is the mock partner of a false theta function (numerical); v58 identifies the partner as the second-order mock theta function ¼μ(−R) − A(R) (Theorem 39); v59 reduces the two observations of v57 to five identities between power series (Theorems 40, 41), v60 and v61 prove four of them (Theorems 42–44), and with them the rigid half of v57 and the solvability statement of v39 are theorems and the law has a proved q-series solution (Theorems 45, 46); the fifth identity is verified, not proved (v62 gives it a simpler form and the solution in the form 𝐪₀/(−R;R²)∞ + ½Ω₀V₊). For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
@@ -3568,6 +3569,98 @@ so E_A, E_B are entire, with E_A(0) = c₁(0)/12 and E_B(0) = 5c₁(0) = 60·E_A
 (c) The difference of two solutions of the law of the shape of Φ̃ satisfies (H); (a) with (log 2)²/4 < π²/30, then (b). ∎
 
 *Remarks.* (1) The bound of (a) is used with any κ > (log 2)²/4 = 0.120; the threshold is π²/30 = 0.329. (2) Without the condition on the shape there is a solution that decays at the cusp 1: ũ, of the size e^{−11πY/30}. Its second component starts with (3/2)r^{−49/120}, one power of r below what the shape allows. (3) For the laws of Theorem 16 of v24, which relate a vector at q to a different vector at p, the same analysis is not done here. (4) The bound of (b) is only used near the cusp 1, on |Re w| ≤ ½, Im w ≥ 1.
+
+*From `docs/addendum-v70.md`, notation; text unchanged.*
+
+Notation of v24, v69. Im τ > 0, q = e^{2πiτ}, t = −2πiτ, σ = −1/τ, p = e^{πiσ}; q^a = e^{2πiaτ}, p^a = e^{πiaσ}; ps(x) a power series converging for |x| < 1. s_j = sin(jπ/5), K = (2/√5)·[s₂, −s₁; s₁, s₂] (a rotation), 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂] = K·diag(1, −1). Ramanujan's fifth-order functions f₀, f₁, ψ₀, ψ₁, F₀, F₁, φ₀, φ₁ as in v24, and
+
+  A^f = (q^{11/60}f₁(q), q^{−1/60}f₀(q))ᵀ,  B^F = (p^{−1/120}(F₀(p) − 1), p^{71/120}F₁(p))ᵀ,
+  A^ψ = (2q^{11/60}ψ₁(q), 2q^{−1/60}ψ₀(q))ᵀ,  B^φ = (p^{−1/120}φ₀(−p), p^{−49/120}φ₁(−p))ᵀ.
+
+Theorem 16 of v24, with M = (M₁, M₀)ᵀ (the kernel integrals; by Theorem 17 of v24, M₁ = (60t/π)^{1/2}L(2/5, 10t), M₀ = (60t/π)^{1/2}L(1/5, 10t)), reads
+
+  (F) A^f(τ) = M(τ) + 2(π/t)^{1/2}·K·B^F(σ),  (Ψ) A^ψ(τ) = −M(τ) + 2(π/t)^{1/2}·𝒮·B^φ(σ).
+
+A pair (A, B) has the shape of these laws if A = (q^{11/60}ps(q), q^{−1/60}ps(q)) and B = (p^{−1/120}ps(p), p^{71/120}ps(p)); all four pairs above have it. The homogeneous laws are (H_F): A(τ) = 2(π/t)^{1/2}·K·B(σ) and (H_Ψ): A(τ) = 2(π/t)^{1/2}·𝒮·B(σ). The Rogers–Ramanujan functions 𝔤(z) = e^{−2πiz/60}G(e^{2πiz}), 𝔥(z) = e^{22πiz/60}H(e^{2πiz}), D = (1/2πi)·d/dz, η, E₂ = 1 − 24Σ nxⁿ/(1 − xⁿ), and
+
+  ℰ(τ) = 2E₂(2τ) − E₂(τ),  h₁(τ) = η(2τ)³/η(τ)⁶,  ℰ̃(σ) = 2E₂(σ) − E₂(σ/2),  h̃₁(σ) = η(σ/2)³/η(σ)⁶.
+
+Φ̃, u, ũ, Z, (H) as in v69, at the point τ′ = σ + 1, so that r = e^{πiτ′} = −p.
+
+*From `docs/addendum-v70.md`, §1–§2; text unchanged.*
+
+### [v70 §1] The homogeneous solutions
+
+**Classical facts used.**
+
+- **(RR)** as in v69: (𝔤, 𝔥)ᵀ(−1/z) = 𝒮·(𝔤, 𝔥)ᵀ(z), 𝔤·D𝔥 − 𝔥·D𝔤 = η⁴/5.
+- **(E)** E₂(−1/z) = z²E₂(z) + 6z/(πi); for γ = (a, b; c, d) in the modular group E₂(γz) = (cz + d)²E₂(z) + 6c(cz + d)/(πi). η(−1/z) = (−iz)^{1/2}η(z).
+- **(Γ₂)** The transformations τ → τ + 1 and τ → τ/(1 − 2τ) generate Γ₀(2) (as a group of transformations). It has index 3, the cusps ∞ and 0, and one class of elliptic points, of order 2, that of τ₀ = (−1 + i)/2. A function on the half-plane that is holomorphic, invariant under Γ₀(2), and holomorphic at both cusps in the local parameters q and p is constant.
+
+**Lemma P31 (proved, given (RR), (E), (Γ₂), (V) of v68).**
+
+- (a) ℰ(τ) = −½σ²·ℰ̃(σ) and h₁(τ) = 2^{−3/2}(−iσ)^{−3/2}·h̃₁(σ).
+- (b) ℰ = 1 + 24q + …, ℰ̃ = 1 + 24p + …, h₁ = 1 + 6q + …, h̃₁ = p^{−3/8}(1 − 3p + …); h₁ has no zeros; ℰ has simple zeros at the points of Γ₀(2)·τ₀ and no others.
+- (c) K·(𝔥, 𝔤)ᵀ(σ) = (−𝔥, 𝔤)ᵀ(τ) and K·(D(𝔥, 𝔤)ᵀ)(σ) = τ²·(D(−𝔥, 𝔤)ᵀ)(τ).
+
+*Proof.* (a) 2E₂(−1/(σ/2)) − E₂(−1/σ) = 2[(σ/2)²E₂(σ/2) + 3σ/(πi)] − σ²E₂(σ) − 6σ/(πi) = −½σ²ℰ̃(σ). η(2τ) = η(−1/(σ/2)) = (−iσ/2)^{1/2}η(σ/2) and η(τ) = (−iσ)^{1/2}η(σ). (b) The expansions are read off. By (E), ℰ(γτ) = (cτ + d)²ℰ(τ) for γ in Γ₀(2) (the two extra terms cancel, because 2γτ = γ′(2τ) with lower left entry c/2). By (V) the orders of ℰ add up to 2·3/12 = ½; ℰ does not vanish at ∞, nor at the cusp 0 by (a); so its only zeros are simple zeros on the elliptic class. (c) (𝔥, 𝔤)ᵀ(σ) = [0, 1; 1, 0]·𝒮·(𝔤, 𝔥)ᵀ(τ), and K·[0, 1; 1, 0]·𝒮 = (4/5)·[0, −(s₁² + s₂²); s₁² + s₂², 0] = [0, −1; 1, 0] since s₁² + s₂² = 5/4. For the second, differentiate the first in τ (dσ/dτ = 1/τ²). ∎
+
+**Lemma P32 (proved, given (RR)).** Let (A, B) have the shape and satisfy (H_F). Then
+
+  A = α₀·(−𝔥, 𝔤)ᵀ + α₁·D(−𝔥, 𝔤)ᵀ (at τ),  B = β₀·(𝔥, 𝔤)ᵀ + β₁·D(𝔥, 𝔤)ᵀ (at σ),
+
+with α₀, α₁ holomorphic on the half-plane and power series in q; β₀ = p^{−3/8}·ps(p), β₁ = p^{−3/8}·ps(p) with leading coefficients b/12 and 5b, where B₁ = p^{−1/120}(b + …); and
+
+  α₀(τ) = √2·(−iτ)^{−1/2}·β₀(σ),  α₁(τ) = √2·(−iτ)^{−1/2}·τ²·β₁(σ).
+
+*Proof.* The determinant of ((−𝔥, 𝔤), D(−𝔥, 𝔤)) is 𝔤D𝔥 − 𝔥D𝔤 = η⁴/5, without zeros. So α₀ = 5(A₁D𝔤 + A₂D𝔥)/η⁴ and α₁ = −5(𝔥A₂ + 𝔤A₁)/η⁴ are holomorphic, and all the products have the exponent 11/60 − 1/60 = 1/6 of η⁴ plus integers. In the same way β₀ = 5(B₂D𝔥 − B₁D𝔤)/η(σ)⁴ and β₁ = 5(𝔤B₁ − 𝔥B₂)/η(σ)⁴; here 𝔤(σ) = p^{−1/30}G(p²), 𝔥(σ) = p^{11/30}H(p²), η(σ)⁴ = p^{1/3}(1 + …), D𝔤 = −(1/60)𝔤(1 + …), so the terms with B₁ have the exponent −1/120 − 1/30 − 1/3 = −3/8 and those with B₂ the exponent 71/120 + 11/30 − 1/3 = 5/8. The leading coefficients follow. By (H_F), 2(π/t)^{1/2} = √2(−iτ)^{−1/2} and Lemma P31 (c): A(τ) = √2(−iτ)^{−1/2}[β₀(σ)·(−𝔥, 𝔤)ᵀ(τ) + τ²β₁(σ)·D(−𝔥, 𝔤)ᵀ(τ)]; compare coefficients. ∎
+
+**Theorem 59 (proved, given (RR), (E), (Γ₂), (V)).** The pairs of the shape with (H_F) are c·(A_h, B_h). The pairs of the shape with (H_Ψ) are c·(A_h, diag(1, −1)·B_h).
+
+*Proof.* (A_h, B_h) is a solution: by Lemma P31 (c), (a), K·B_h(σ) = (1/12)h̃₁(σ)[ℰ̃(σ)·(−𝔥, 𝔤)(τ) + 60τ²·D(−𝔥, 𝔤)(τ)] = (1/12)·2^{3/2}(−iσ)^{3/2}h₁(τ)·τ²·[−2ℰ·(−𝔥, 𝔤) + 60·D(−𝔥, 𝔤)](τ); multiplied with √2(−iτ)^{−1/2} = √2(−iσ)^{1/2} this is ⅓(−iσ)²τ²·h₁[−2ℰ(−𝔥, 𝔤) + 60D(−𝔥, 𝔤)] = A_h, since (−iσ)²τ² = −1. The shapes: A_h = ⅔(1 + …)[(−𝔥, 𝔤) − 30·(−(11/60)𝔥, −(1/60)𝔤)](1 + O(q)) = (3𝔥, 𝔤)(1 + O(q)); B_h = (1/12)p^{−3/8}(1 − 3p + …)·[(1 + 24p + …)(𝔥, 𝔤) + (11𝔥(1 + O(p²)), −𝔤(1 + O(p²)))], whose components are p^{−1/120}(1 + …) and (1/12)p^{−49/120}(24p + …).
+
+Conversely let (A, B) be a solution of the shape, with α_j, β_j as in Lemma P32.
+
+*α₁.* Put φ₁ = α₁/h₁, holomorphic on the half-plane and a power series in q. By Lemma P32 and P31 (a), φ₁ = √2(−iτ)^{−1/2}τ²β₁(σ)/(2^{−3/2}(−iσ)^{−3/2}h̃₁(σ)) = −4β₁(σ)/h̃₁(σ) (since (−iτ)^{−1/2} = (−iσ)^{1/2} and τ² = −(−iσ)^{−2}), a function of p, holomorphic at p = 0. So φ₁ is invariant under τ → τ + 1 and under σ → σ + 2, which is τ → τ/(1 − 2τ); by (Γ₂) it is a constant c₁.
+
+*α₀.* First α₀(τ₀) = 0. Put β₀ as a function of σ; β₀(σ + 2) = e^{−3πi/4}β₀(σ). With σ₀ = −1/τ₀ = 1 + i we have −1/(τ₀ + 1) = σ₀ − 2. So (−iτ₀)^{1/2}α₀(τ₀)/√2 = β₀(σ₀) = e^{−3πi/4}β₀(σ₀ − 2) = e^{−3πi/4}(−i(τ₀ + 1))^{1/2}α₀(τ₀ + 1)/√2, and α₀(τ₀ + 1) = α₀(τ₀). Now (−iτ₀)^{1/2} = 2^{−1/4}e^{πi/8} and (−i(τ₀ + 1))^{1/2} = 2^{−1/4}e^{−πi/8}, and e^{−3πi/4}e^{−πi/8} = −e^{πi/8}. So α₀(τ₀) = −α₀(τ₀). Put φ₀ = α₀/(ℰh₁). It is meromorphic on the half-plane, a function of q, holomorphic at q = 0; and by Lemma P31 (a) φ₀ = 8β₀(σ)/(ℰ̃(σ)h̃₁(σ)), a function of p, holomorphic at p = 0. So φ₀ is invariant under Γ₀(2), holomorphic at both cusps, and its only possible poles are simple poles on Γ₀(2)·τ₀ (Lemma P31 (b)); it has none at τ₀, hence none. By (Γ₂) it is a constant c₀.
+
+*The constants.* β₀ = (c₀/8)ℰ̃h̃₁ and β₁ = −(c₁/4)h̃₁ have the leading coefficients c₀/8 and −c₁/4, and by Lemma P32 these are b/12 and 5b. So c₁ = −30c₀, and (A, B) = (3c₀/2)·(A_h, B_h).
+
+(H_Ψ): 𝒮 = K·diag(1, −1), so (A, B) satisfies (H_Ψ) if and only if (A, diag(1, −1)B) satisfies (H_F), and the shape is the same. ∎
+
+*Remark (why one).* For a solution, 𝒲 = det(B, DB) has weight 3; by (V) on Γ₀(2) its orders add up to 3/4, and the shape forces at least 7/12 at σ = i∞ and 1/6 at τ = i∞. So there is no room for a zero, and both leading coefficients of A and of B are forced to be non-zero. Verified: det(B_h, DB_h) = (3/5)·η(σ)⁸/η(σ/2)².
+
+**Theorem 60 (proved, given Theorem 16 of v24).** The pairs of the shape that satisfy (F) are (A^f + c·A_h, B^F + c·B_h); those that satisfy (Ψ) are (A^ψ + c·A_h, B^φ + c·diag(1, −1)·B_h). The leading coefficients (of q^{11/60}, q^{−1/60}, p^{−1/120}, p^{71/120}) are (1 + 3c, 1 + c, c, 1 + 2c) for (F) and (2 + 3c, c, 1 + c, −1 − 2c) for (Ψ).
+
+*Proof.* The difference of two solutions satisfies the homogeneous law; Theorem 59. The leading coefficients of A^f, B^F are 1, 1, 0, 1 and those of A^ψ, B^φ are 2, 0, 1, −1 (ψ₀(q) = q + …, φ₁(−p) = −p + …). ∎
+
+**Corollary K (proved, given (RR) and the classical relations θ₃ = η𝔣², θ₄ = η𝔣₁², θ₂ = η𝔣₂², 𝔣₁(z) = η(z/2)/η(z), θ₂⁴ + θ₃⁴ = ℰ̃, and the behaviour of 𝔣, 𝔣₁, 𝔣₂, θ₃ under z → z + 1).**
+
+- (a) diag(1, −1)·B_h(σ) = (1/12)·D₀·u(σ + 1) with D₀ = diag(e^{πi/120}, e^{49πi/120}), and B^φ(σ) = D₀·Φ̃(σ + 1).
+- (b) (given Theorems 57 of v69, 16 of v24) Let v = Φ̃ + E₁(Z)u + E₂(Z)Zũ. There is an A of the shape such that (A, D₀·v(σ + 1)) satisfies (Ψ) if and only if E₁ is constant and E₂ = 0.
+
+*Proof.* (a) u = θ₃χ₀𝔣⁹·g̃ + 60θ₃^{−3}𝔣⁹·Dg̃ with g̃ = (𝔥, −𝔤). At σ + 1: g̃(σ + 1) = diag(e^{22πi/60}, e^{−2πi/60})·g̃(σ); θ₃(σ + 1) = θ₄(σ); 𝔣(σ + 1) = e^{−πi/24}𝔣₁(σ), 𝔣₁(σ + 1) = e^{−πi/24}𝔣(σ), 𝔣₂(σ + 1) = e^{πi/12}𝔣₂(σ), so χ₀(σ + 1) = (𝔣⁸ + 𝔣₂⁸)/𝔣₁⁸ = (θ₃⁴ + θ₂⁴)/θ₄⁴ = ℰ̃/θ₄⁴ (at σ). And θ₄^{−3}𝔣₁⁹ = η(σ/2)³/η(σ)⁶ = h̃₁. So u(σ + 1) = e^{−3πi/8}·diag(e^{22πi/60}, e^{−2πi/60})·h̃₁[ℰ̃g̃ + 60Dg̃](σ) = 12·D₀^{−1}·diag(1, −1)·B_h(σ). The second statement: r = −p and r^a = e^{πia}p^a. (b) By Theorem 60 the B of (Ψ) are B^φ + c·diag(1, −1)B_h = D₀[Φ̃ + (c/12)u](σ + 1); u and ũ are independent at every point outside Γ_θ·i. ∎
+
+### [v70 §2] φ₀ and φ₁ at r = −1
+
+**Lemma P33 (proved).** For Re α > 0 and r = 1/5, 2/5: α·L(r, α) = ∫₀^∞ e^{−3y²/(2α)}·[cosh((3r − 2)y) + cosh((3r − 1)y)]/cosh(3y/2) dy. So |α·L(r, α)| ≤ C_r and α·L(r, α) → C_r as |α| → ∞, where C_r = (π/3)[sec((3r − 2)π/3) + sec((3r − 1)π/3)].
+
+*Proof.* In L = ∫₀^∞ e^{−3αx²/2}[cosh((3r − 2)αx) + cosh((3r − 1)αx)]/cosh(3αx/2) dx turn the ray to x = y/α. In the sector between the two rays, Re(αx²) ≥ |α||x|²cos(arg α) and αx has an argument between 0 and arg α, where cosh(3z/2) has no zeros and the quotient is bounded (|3r − 2|, |3r − 1| ≤ 7/5 < 3/2). On the new ray |e^{−3y²/(2α)}| ≤ 1, and ∫₀^∞ cosh(ay)/cosh(3y/2) dy = (π/3)sec(πa/3) for |a| < 3/2; dominated convergence. ∎
+
+**Theorem 61.**
+
+- (a) (proved) φ₀(r) → 1 and φ₁(r) → −1 as r → −1 along the radius.
+- (b) (proved, given Theorems 16 and 17 of v24) Let r = e^{πiτ′}, τ′ = 1 − 1/w, |Re w| ≤ c₀, Im w ≥ 1. Then φ₀(r), φ₁(r) are bounded, and φ₀(r) → 1, φ₁(r) → −1 as Im w → ∞.
+- (c) (proved, given in addition Theorem 28 (i) of v36) Let v have the shape of Φ̃ and satisfy the law of Theorem 28, with r^{1/120}v₁ and r^{−71/120}v₂ bounded on the set |Re w| ≤ ½, Im w ≥ 1. Then v = Φ̃.
+
+*Proof.* (a) r = −ϱ: φ₀(r) = Σ (−1)ⁿϱ^{n²}(ϱ;ϱ²)ₙ, and for n ≥ 1 the term is at most ϱ^{n²}(1 − ϱ) ≤ 1/(n² + 1) and tends to 0; dominated convergence. The same for φ₁(r) = −Σ (−1)ⁿϱ^{(n+1)²}(ϱ;ϱ²)ₙ.
+
+(b) τ = w, σ = τ′ − 1, r = −p. Since 𝒮² = 1, (Ψ) gives B^φ(σ) = ½(t/π)^{1/2}·𝒮·[A^ψ(w) + M(w)]. Here |q| = e^{−2π·Im w} and |t| ≤ 2π(Im w + c₀), so ½(t/π)^{1/2}A^ψ(w) → 0. By Theorem 17, ½(t/π)^{1/2}M = (√15/(10π))·(10t·L(2/5, 10t), 10t·L(1/5, 10t)), bounded by Lemma P33 and convergent to (√15/(10π))(C_{2/5}, C_{1/5}). 𝒮 is orthogonal and |p^a| → 1. So (φ₀(r), φ₁(r)) is bounded and converges to (√15/30)·𝒮·(sec(4π/15) + sec(π/15), sec(7π/15) + sec(2π/15))ᵀ. By (a), on Re w = 0, this vector is (1, −1).
+
+(c) v − Φ̃ satisfies (H) of v69, and by (b) and the hypothesis it is bounded on that set. The proof of Theorem 58 (b) uses the bound only there, in the form |v| ≤ C·e^{π·Im w/30}. ∎
+
+*Remarks.* (1) The limit in (b) gives [s₂(sec(4π/15) + sec(π/15)) + s₁(sec(7π/15) + sec(2π/15))]/(5√3) = 1 and [s₁(sec(4π/15) + sec(π/15)) − s₂(sec(7π/15) + sec(2π/15))]/(5√3) = −1; verified to 25 digits. (2) The approach is slow: 1 − φ₀(−ϱ) ≈ 1 − ϱ, and for r = 1/5 the integral α·L is within 3% of C_r only at α = 10⁴. (3) The bound of Theorem 58 (a), with the rate (log 2)²/4, is attained at r → +1; at r = −1 there is no growth at all.
 
 ---
 

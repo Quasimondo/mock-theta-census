@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v69)
+# Handoff: ψ\* modularity project (state after addendum v70)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -226,11 +226,18 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: laws on the theta group with a 2×2 matrix ((φ₀, φ₁) of v36; Theorem 16 of v24).
 - The consolidated document takes v68 notation and §1–§2 at the end of Part 11.
 
-**Addendum v69 (30 Nov 2026; the 2×2 law of (φ₀, φ₁)).** `docs/addendum-v69.md`, script `psi_star/v69/pair_law.py`. Not yet checked by the second instance.
+**Addendum v69 (30 Nov 2026; the 2×2 law of (φ₀, φ₁)).** `docs/addendum-v69.md`, script `psi_star/v69/pair_law.py`. Spot-checked by the second instance (note in the addendum).
 - Proved (classical: Rogers–Ramanujan S- and T-laws and Wronskian 𝔤D𝔥 − 𝔥D𝔤 = η⁴/5; Weber; theta group): Lemma P29 (v⁽⁰⁾ = θ₃χ₀𝔣⁹·g̃, v⁽¹⁾ = θ₃^{−3}𝔣⁹·Dg̃, g̃ = (𝔥, −𝔤), satisfy v(τ) = (−iτ)^{−1/2}𝒮v(−1/τ); det = θ₃^{−2}χ₀𝔣¹⁸η⁴/5, zeros only on Γ_θ·i). Theorem 57: the solutions of that homogeneous law of the shape (r^{−1/120}ps(r), r^{71/120}ps(r)) are E₁(Z)u + E₂(Z)Zũ, u = v⁽⁰⁾ + 60v⁽¹⁾, ũ = −½v⁽⁰⁾ + 60v⁽¹⁾, E₁, E₂ entire (key step: at τ = i every solution lies in the +1 eigenspace of 𝒮, so the Cramer coefficients have no pole). Lemma P30 (cusp 1, τ = 1 − 1/w: u = κ̂𝒰(−18q_w^{11/60}, −6q_w^{−1/60}), ũ = κ̂𝒰(−24q_w^{11/60}, 0), up to factors 1 + O(q_w)). Theorem 58 (a) |φ₀(r)|, |φ₁(r)/r| ≤ (1 + √(π/ε))e^{(log 2)²/(4ε)}; (b) a homogeneous solution of the shape with a bound e^{κ/ε}, κ ≤ π²/30, is 0.
 - Proved, given Theorem 28 (i) of v36: Theorem 58 (c): Φ̃ is the only solution of its law and shape below the rate π²/30.
 - Open: the laws of Theorem 16 of v24 (two different vectors); the exact growth of Φ̃ at r = −1.
 - The consolidated document takes v69 notation and §1–§2 at the end of Part 11.
+
+**Addendum v70 (30 Nov 2026; the fifth-order laws between two vectors; r = −1).** `docs/addendum-v70.md`, script `psi_star/v70/two_vector_laws.py`. Not yet checked by the second instance.
+- Setting: Theorem 16 of v24 as (F) A^f(τ) = M + 2(π/t)^{1/2}K·B^F(σ) and (Ψ) A^ψ(τ) = −M + 2(π/t)^{1/2}𝒮·B^φ(σ), σ = −1/τ, p = e^{πiσ}; shape A = (q^{11/60}ps(q), q^{−1/60}ps(q)), B = (p^{−1/120}ps(p), p^{71/120}ps(p)).
+- Proved (classical: Rogers–Ramanujan, E₂ and η under S, Γ₀(2), valence formula): Theorem 59: the homogeneous solutions of the shape are c·(A_h, B_h) for (F) and c·(A_h, diag(1, −1)B_h) for (Ψ), A_h = ⅔h₁[ℰ(−𝔥, 𝔤) − 30D(−𝔥, 𝔤)](τ), B_h = (1/12)h̃₁[ℰ̃(𝔥, 𝔤) + 60D(𝔥, 𝔤)](σ), h₁ = η(2τ)³/η(τ)⁶, ℰ = 2E₂(2τ) − E₂(τ), h̃₁ = η(σ/2)³/η(σ)⁶, ℰ̃ = 2E₂(σ) − E₂(σ/2) (proof: Cramer against the Rogers–Ramanujan pair and its derivative gives scalar coefficients of weights ½ and −3/2 on Γ₀(2); the first vanishes at the elliptic point; both are constants times ℰh₁ and h₁). Corollary K (a): diag(1, −1)B_h(σ) = (1/12)diag(e^{πi/120}, e^{49πi/120})u(σ + 1), u of v69. Lemma P33 (|αL(r, α)| ≤ C_r, αL → C_r). Theorem 61 (a): radial limits φ₀ → 1, φ₁ → −1 at r = −1.
+- Proved, given Theorem 16 of v24: Theorem 60 (all solutions of (F), (Ψ); one constant term fixes c). Given also Theorem 17 of v24: Theorem 61 (b) (bounded, with the same limits, in τ′ = 1 − 1/w, |Re w| ≤ c₀). Given also Theorem 28 (i) of v36: Theorem 61 (c) (Φ̃ is the only solution of its law that is bounded there).
+- Open: seventh and tenth order; a companion of (F) on the theta group.
+- The consolidated document takes v70 notation and §1–§2 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 

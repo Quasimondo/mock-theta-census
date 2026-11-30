@@ -1,0 +1,40 @@
+1. Classical facts used
+  tau = (0.3 + 0.2j):  E2 law 1.63e-30   EE(tau) = -sig^2 EEt(sig)/2: 1.12e-30   EEt = th3^4 + th2^4: 3.02e-31   h1 law 5.96e-31   K G(sig) = g(tau), K DG(sig) = tau^2 Dg(tau): 3.2e-31
+  tau = (-0.4 + 0.9j):  E2 law 0.0   EE(tau) = -sig^2 EEt(sig)/2: 4.13e-31   EEt = th3^4 + th2^4: 2.97e-31   h1 law 1.97e-30   K G(sig) = g(tau), K DG(sig) = tau^2 Dg(tau): 3.11e-31
+  tau = (1.7 + 0.6j):  E2 law 1.03e-30   EE(tau) = -sig^2 EEt(sig)/2: 2.66e-30   EEt = th3^4 + th2^4: 1.2e-29   h1 law 9.34e-30   K G(sig) = g(tau), K DG(sig) = tau^2 Dg(tau): 5.34e-31
+  EE at the elliptic point (-1+i)/2: 4.27e-31;  derivative there: 6.09789
+2. The homogeneous laws: A_h(tau) = 2 (pi/t)^{1/2} K B_h(sig)  and  A_h(tau) = 2 (pi/t)^{1/2} S [diag(1,-1) B_h](sig)
+  tau = (0.3 + 0.2j):  (H_F) 2.38e-30   (H_Psi) 2.38e-30   |A_h| = 2.45579
+  tau = (0.0 + 0.3j):  (H_F) 5.65e-30   (H_Psi) 5.65e-30   |A_h| = 2.81737
+  tau = (-0.4 + 0.9j):  (H_F) 3.05e-30   (H_Psi) 3.05e-30   |A_h| = 1.52136
+  tau = (1.7 + 0.6j):  (H_F) 1.82e-29   (H_Psi) 1.82e-29   |A_h| = 1.8243
+   Wronskian (remark to Theorem 59): det(B_h, D B_h) = (3/5) eta(sig)^8/eta(sig/2)^2, D = (1/2 pi i) d/d sig
+  sig = (0.3 + 0.8j):  6.16e-32
+  sig = (-1.4 + 0.6j):  2.23e-31
+3. Leading coefficients
+  A_h at tau = 6i:  q^(-11/60) A_1 = (3.0 + 0.0j),  q^(1/60) A_2 = (1.0 + 0.0j)
+  B_h at sig = 12i: p^(1/120) B_1 = (1.0 + 0.0j),  p^(-71/120) B_2 = (2.0 + 0.0j)
+4. The laws (F), (Psi) of Theorem 16 of v24 with the Mordell integrals, and the same with c times the homogeneous pair added (c = 0.7 - 0.2i)
+  tau = (0.3 + 0.2j):  (F) 2.5e-31   (Psi) 6.9e-31   with c: 2.13e-30, 1.35e-30
+  tau = (0.0 + 0.3j):  (F) 2.35e-31   (Psi) 4.41e-31   with c: 3.82e-30, 3.3e-30
+  tau = (-0.2 + 0.5j):  (F) 2.15e-31   (Psi) 2.09e-31   with c: 4.7e-30, 4.12e-30
+5. Corollary K: diag(1,-1) B_h(sig) = (1/12) diag(e^{pi i/120}, e^{49 pi i/120}) u(sig + 1), u the generator of v69
+  sig = (0.3 + 0.8j):  8.8e-31
+  sig = (-1.4 + 0.6j):  1.17e-30
+  sig = (0.2 + 1.7j):  1.81e-30
+6. Theorem 61: phi0(r), phi1(r) at r = e^{pi i tau'}, tau' = 1 - 1/w
+  (sqrt(15)/30) S (sec(4pi/15) + sec(pi/15), sec(7pi/15) + sec(2pi/15)) = (1.0, -1.0)
+  alpha = 50.0:  3 alpha L(2/5, alpha)/pi - (sec + sec) = 0.164,  the same for 1/5: 5.97;  |alpha L| <= C_r: True
+  alpha = (400.0 + 150.0j):  3 alpha L(2/5, alpha)/pi - (sec + sec) = 0.0235,  the same for 1/5: 2.81;  |alpha L| <= C_r: True
+  alpha = 1.0e+4:  3 alpha L(2/5, alpha)/pi - (sec + sec) = 0.00103,  the same for 1/5: 0.264;  |alpha L| <= C_r: True
+  w = (0.0 + 2.0j), |r| = 0.20788:  phi0(r) = (0.83679972 + 1.9672915e-32j), phi1(r) = (-0.20640091 + 3.4313177e-32j);  |B_phi - inverted law| = 2.2e-31
+  w = (0.5 + 2.0j), |r| = 0.228:  phi0(r) = (0.82625053 + 0.045258998j), phi1(r) = (-0.21218717 + 0.080265789j);  |B_phi - inverted law| = 1.08e-31
+  w = (0.0 + 6.0j), |r| = 0.59238:  phi0(r) = (0.7956735 - 2.766744e-32j), phi1(r) = (-0.54502149 + 8.1944071e-32j);  |B_phi - inverted law| = 2.79e-31
+  w = (-0.5 + 6.0j), |r| = 0.59453:  phi0(r) = (0.79570389 + 0.0071650578j), phi1(r) = (-0.54625019 - 0.020997288j);  |B_phi - inverted law| = 4.19e-31
+  w = (0.0 + 20.0j), |r| = 0.85464:  phi0(r) = (0.89902783 - 7.5494849e-32j), phi1(r) = (-0.78830848 + 1.6536729e-31j);  |B_phi - inverted law| = 3.12e-31
+  w = (0.5 + 20.0j), |r| = 0.85472:  phi0(r) = (0.89905993 - 0.0017477464j), phi1(r) = (-0.78838154 + 0.0038282439j);  |B_phi - inverted law| = 3.12e-31
+  w = (0.0 + 60.0j), |r| = 0.94899:  phi0(r) = (0.95672163 - 1.1795767e-31j), phi1(r) = (-0.91162095 + 2.457621e-31j);  |B_phi - inverted law| = 9.86e-32
+  r = -0.9:  phi0 = 0.92434497882,  phi1 = -0.843180457632
+  r = -0.99:  phi0 = 0.990372790167,  phi1 = -0.980653684032
+  r = -0.999:  phi0 = 0.999003970312,  phi1 = -0.998006949523
+  r = -0.9999:  phi0 = 0.99990003997,  phi1 = -0.999800069949
