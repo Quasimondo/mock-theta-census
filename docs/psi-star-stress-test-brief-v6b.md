@@ -76,7 +76,7 @@ All of §3 of `docs/psi-star-stress-test-brief-v6.md` applies (terms beyond all 
 - Theorem 40 and Theorem 41 at many τ, with your own N (as below): Theorem 40's closed form against N, and the components n± against ½[𝔱(R) − ρ₋𝔱(P)], ½[W(R) − ρ₊W(P)]. v59 used three τ, all with |Re τ| < 1.
 - Lemma P13 at many τ; the proofs of Lemmas P14–P16 and Theorems 42, 44 by reading (they are elementary; spot-checked exactly).
 - v60's proofs: Steps A and B of Theorem 43 against your own Theorems 20, 37 at many τ; Lemma P14 and Theorem 42 are elementary and spot-checked, so lower priority.
-- Branches: v59 sets R^α = e^{−πiατ}; with the principal power the formulas fail for |Re τ| > 1. Test there on purpose.
+- Branches: v59 sets R^α = e^{−πiατ}; with the principal power the formulas fail for |Re τ| > 1. Test there on purpose. (Correction after round 6b: for powers of P they fail already when |Re(1/τ)| > 1, e.g. τ = 0.5 − 0.05i.)
 - Test N + M·N′ = t(R)·V₋(R) and the form of G with your own N, M (round 6's kernel and state integrals, or Theorems 37, 38 implemented by you from the text), at many τ below the axis: near both real half-axes, |τ| small and large, and τ where R̃ is close to the unit circle. v57 used three τ.
 - Test the eigen-relations M·V±(R̃) = ρ±·V±(R) and ρ₋ρ₋′ = −1 at the same points.
 
