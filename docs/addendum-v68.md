@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 3 of `addendum-v67.md` §5: do the other laws of v53, v54, v58 have the description of v67 (freedom E(Z) times one modular form, the known function being the solution of slowest growth)? Answer: the description of v67 holds for every scalar law on the theta group (Theorem 55), and it applies to the mock partner Ŷ of order 2 and to ω(−q^{1/2}) of order 3. For the laws that see the full modular group or Γ₀(2), namely 𝔪 at the nome q, the pair (f, ω) and the pair (χ₀, χ₁), there is no freedom at all: the law and the shape of the q-expansions determine the solution (Theorem 56). Scripts and output are in `psi_star/v68/`.
 
+*Later remark (v69).* Open item 2 of §4 is done for the pair (φ₀, φ₁): `addendum-v69.md`, Theorems 57, 58 (the solutions are Φ̃ + E₁(Z)·u + E₂(Z)·Z·ũ with two explicit generators; Φ̃ is the only one below the rate π²/30). The laws of Theorem 16 of v24 stay open.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified**, **classical** (a textbook fact, quoted from memory).
 
 Notation of v67. Im τ > 0, R = e^{πiτ}, q = R² = e^{2πiτ}, R^a = e^{πiaτ}; Weber's 𝔣, 𝔣₁, 𝔣₂; θ₃ = φ(R); χ₀ = (𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ = [(R;R²)⁸∞ − 16R(−R²;R²)⁸∞]/(−R;R²)⁸∞; Z = 𝔣^{−24}; for real a, 𝔣^a = R^{−a/24}·(−R;R²)^a∞ with the branch of the power that is 1 at R = 0; ε = log(1/|R|); "ps(x)" stands for a power series in x that converges for |x| < 1. A function y has the shape R^λ·ps(R) if R^{−λ}y is such a series.

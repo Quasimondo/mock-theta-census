@@ -126,6 +126,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **The second Mordell law; S2 as stated in v57 (v66, Theorems 51, 52).** For Im u > 0: R^{−1/8}𝔪(−R) + c(u)·P^{−1/8}𝔪(−P) = N₂(u) = √2∫₀^∞ e^{πiuw²/2}cosh(πw/2)/cosh(πw) dw (Theorem 51: Theorem 39 (III) of v58 without the literature; the integral K(w) = ∫ e^{2πiux²−4πwx}cosh(πx)/cosh(2πx) dx is characterised by two relations with two terms each, Lemma P23, and equals a combination of the Appell-type sums in the bases −R and −P, Proposition M₂). Hence n₊ = ½s₀(R) − ½ρ₊s₀(R̃) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ), given Theorems 20, 37, 38 only (Theorem 52). The literature enters this chapter only through the names 𝔪(q) = ¼μ(q) − A(−q).
 - **All solutions; the canonical one (v67, Theorems 53, 54).** A free component W₁, holomorphic in |R| < 1, gives a solution if and only if W₁ = W + E(Z)·s^h with E entire, Z = 1/𝔣²⁴ = R/(−R;R²)²⁴∞ and s^h = R^{1/6}θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁴ (Theorem 53; 𝔣²⁴ maps the quotient by the theta group bijectively to the sphere, Lemma P25). With ε = log(1/|R|): |W| ≤ e^{2/ε} + (5/4)(1 − |R|)^{−2}e^{(1+π²/12)/ε}, and E(Z)s^h with E ≠ 0 is not O(e^{κ/ε}) for any κ < 5π²/12; so W is the only solution below that rate (Theorem 54).
 - **Freedom and no freedom (v68, Theorems 55, 56).** Scalar laws on the theta group, y(τ) = σ(−iτ)^{−1/2}y(−1/τ) + remainder with y = R^λ·ps(R): the solutions are one of them plus E(Z)·θ₃χ₀^δ𝔣^{−24λ} (δ = (1 − σ)/2), of size |w|^{1/2}e^{π(δ − ¼ + 2λ)Im w} at the cusp 1; a bound O(e^{κ/ε}) with κ ≤ π²(δ − ¼ + 2λ) forces E = 0 (Theorem 55). Applied to Ŷ = R^{−1/8}𝔪(−R) (Corollary I) and to 2q^{1/3}ω(−q^{1/2}) (Corollary J, given (W3)). Without freedom: q^{−1/8}𝔪(q) for the law of Theorem 49, the pair (q^{−1/24}f, 2q^{1/3}ω(q^{1/2})) for (W3), and (q^{71/120}χ₁, q^{−1/120}(χ₀ − 2)) for (Q2) are the only solutions of their shape (Theorem 56; valence formulas, Proposition W).
+- **A law with a 2×2 matrix (v69, Theorems 57, 58).** For the law of (φ₀, φ₁) on the theta group (Theorem 28 of Part 10) the homogeneous solutions of the shape (r^{−1/120}ps(r), r^{71/120}ps(r)) are E₁(Z)·u + E₂(Z)·Z·ũ, E₁, E₂ entire, with u = v⁽⁰⁾ + 60v⁽¹⁾, ũ = −½v⁽⁰⁾ + 60v⁽¹⁾, v⁽⁰⁾ = θ₃χ₀𝔣⁹·(𝔥, −𝔤), v⁽¹⁾ = θ₃^{−3}𝔣⁹·D(𝔥, −𝔤), 𝔤 and 𝔥 the Rogers–Ramanujan functions (Theorem 57). At the cusp 1, u has the size |w|^{1/2}e^{π Im w/30}; a homogeneous solution with a bound O(e^{κ/ε}), κ ≤ π²/30, is 0, and φ₀, φ₁ have the rate (log 2)²/4 at most, so Φ̃ is the only solution below π²/30 (Theorem 58).
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -1714,7 +1715,7 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–56, Propositions B, M, M₂, W)
+## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–58, Propositions B, M, M₂, W)
 
 Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56 evaluate the kernel integrals of all types and the state integrals below the axis for general z. v57, at the end of this part, uses these entries for the sign twist at the fixed point: an explicit rigid half and a free half that is the mock partner of a false theta function (numerical); v58 identifies the partner as the second-order mock theta function ¼μ(−R) − A(R) (Theorem 39); v59 reduces the two observations of v57 to five identities between power series (Theorems 40, 41), v60 and v61 prove four of them (Theorems 42–44), and with them the rigid half of v57 and the solvability statement of v39 are theorems and the law has a proved q-series solution (Theorems 45, 46); the fifth identity is verified, not proved (v62 gives it a simpler form and the solution in the form 𝐪₀/(−R;R²)∞ + ½Ω₀V₊). For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
@@ -3509,6 +3510,64 @@ For λ = −1/6, σ = −1 this is Theorems 53, 54 of v67 (y_{λ,σ} = R^{−1/6
 (iii) If v₁, v₂ are linearly independent, Proposition W with d = 2, k = ½ gives 71/120 − 1/120 ≤ ¼, which is false. So αv₁ + βv₂ = 0 with (α, β) ≠ 0; replacing τ by τ + 1 gives e^{2πi·71/120}αv₁ + e^{−2πi/120}βv₂ = 0, hence αv₁ = βv₂ = 0, and one component vanishes identically. All four entries of 𝒮J₀ are non-zero: if v₁ = 0, the first line of the law gives v₂ = 0; if v₂ = 0, the second line gives v₁ = 0. ∎
 
 *Remarks.* (1) In (ii) the third component is free in the sense of Corollary J as long as it is treated alone; if it is required to be the second component at −q^{1/2} (as in F₃), it vanishes with v₂. (2) (i) and Corollary I are about the same Lambert series at two arguments, 𝔪(q) and 𝔪(−q^{1/2}): at the nome q the law sees the full modular group, at −q^{1/2} only the theta group. (3) The laws (W3) and (Q2) are from the literature (v54: from memory, verified to 10⁻²²; v24: quoted). Parts (ii), (iii) say that given these laws nothing else has them and the same shape; they do not prove the laws. The third line of (W3) is checked again here to 10⁻³¹.
+
+*From `docs/addendum-v69.md`, notation; text unchanged.*
+
+Notation of v36, v67, v68. Im τ > 0, r = e^{πiτ}, q = r²; r^a = e^{πiaτ}; ε = log(1/|r|); ps(r) a power series converging for |r| < 1. s_j = sin(jπ/5), 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂] (𝒮² = 1, det 𝒮 = −1). The fifth-order functions φ₀(r) = Σ r^{n²}(−r;r²)ₙ, φ₁(r) = Σ r^{(n+1)²}(−r;r²)ₙ and Φ̃ = (r^{−1/120}φ₀(r), r^{−49/120}φ₁(r))ᵀ; Theorem 28 (i) of v36: Φ̃(τ) = (−iτ)^{−1/2}·𝒮·Φ̃(−1/τ) + N(τ). Weber's 𝔣, 𝔣₁, 𝔣₂, θ₃ = φ(r) = Σ r^{n²}, χ₀ = (𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸, Z = 𝔣^{−24} = r/(−r;r²)²⁴∞, η(τ) = q^{1/24}(q;q)∞. The Rogers–Ramanujan functions G(q) = 1/((q;q⁵)∞(q⁴;q⁵)∞), H(q) = 1/((q²;q⁵)∞(q³;q⁵)∞),
+
+  𝔤 = q^{−1/60}G(q),  𝔥 = q^{11/60}H(q),  g̃ = (𝔥, −𝔤)ᵀ,  D = (1/2πi)·d/dτ.
+
+A pair v = (v₁, v₂)ᵀ has the shape of Φ̃ if v₁ = r^{−1/120}·ps(r) and v₂ = r^{71/120}·ps(r). The homogeneous law is (H): v(τ) = (−iτ)^{−1/2}·𝒮·v(−1/τ).
+
+*From `docs/addendum-v69.md`, §1–§2; text unchanged.*
+
+### [v69 §1] The generators
+
+**(RR) (Rogers–Ramanujan; classical).** (𝔤, 𝔥)ᵀ(−1/τ) = 𝒮·(𝔤, 𝔥)ᵀ(τ); (𝔤, 𝔥)ᵀ(τ + 1) = diag(e^{−2πi/60}, e^{22πi/60})·(𝔤, 𝔥)ᵀ(τ); 𝔤·D𝔥 − 𝔥·D𝔤 = η⁴/5.
+
+Consequences: g̃(−1/τ) = −𝒮·g̃(τ); (D g̃)(−1/τ) = −τ²·𝒮·(D g̃)(τ) (differentiate); det(g̃, D g̃) = η⁴/5.
+
+**Lemma P29 (proved, given (RR), (W)).**
+
+- (a) v⁽⁰⁾ and v⁽¹⁾ satisfy (H).
+- (b) v⁽⁰⁾ = (r^{−1/120}a₁, r^{−49/120}a₂), v⁽¹⁾ = (r^{−1/120}b₁, r^{−49/120}b₂) with power series a_j, b_j in r, a₁(0) = 1, a₂(0) = −1, b₁(0) = 11/60, b₂(0) = 1/60.
+- (c) det(v⁽⁰⁾, v⁽¹⁾) = θ₃^{−2}·χ₀·𝔣¹⁸·η⁴/5. It vanishes exactly at the points of Γ_θ·i, to first order.
+
+*Proof.* (a) α = θ₃χ₀𝔣⁹ satisfies α(−1/τ) = −(−iτ)^{1/2}α(τ), and β = θ₃^{−3}𝔣⁹ satisfies β(−1/τ) = (−iτ)^{−3/2}β(τ) (by (W): 𝔣(−1/τ) = 𝔣(τ), 𝔣₁(−1/τ) = 𝔣₂(τ), so χ₀(−1/τ) = −χ₀(τ); and θ₃(−1/τ) = (−iτ)^{1/2}θ₃(τ)). So v⁽⁰⁾(−1/τ) = (−iτ)^{1/2}𝒮v⁽⁰⁾(τ), and v⁽¹⁾(−1/τ) = −τ²(−iτ)^{−3/2}𝒮v⁽¹⁾(τ) = (−iτ)^{1/2}𝒮v⁽¹⁾(τ) since −τ² = (−iτ)². With 𝒮² = 1 this is (H). (b) 𝔣⁹ = r^{−3/8}(−r;r²)⁹∞, 𝔥 = r^{11/30}H(r²), 𝔤 = r^{−1/30}G(r²), and −3/8 + 11/30 = −1/120, −3/8 − 1/30 = −49/120; θ₃, χ₀ are power series with constant term 1; D𝔥 = (11/60)𝔥(1 + O(q)), D𝔤 = −(1/60)𝔤(1 + O(q)). (c) det(αg̃, βDg̃) = αβ·det(g̃, Dg̃); η, θ₃, 𝔣 have no zeros, χ₀ has simple zeros on Γ_θ·i (Lemma P26 of v67). ∎
+
+**Theorem 57 (proved, given (RR), (W), (Γ), Lemma P25).** A pair v of the shape of Φ̃ satisfies (H) if and only if v = E₁(Z)·u + E₂(Z)·Z·ũ with entire functions E₁, E₂.
+
+*Proof.* The pairs E₁(Z)u + E₂(Z)Zũ satisfy (H), because Z is invariant. Their shape: by Lemma P29 (b), u = (r^{−1/120}(12 + O(r)), r^{−49/120}·O(r)) and ũ = (r^{−1/120}(21/2 + O(r)), r^{−49/120}(3/2 + O(r))), and Z = r(1 + O(r)).
+
+Conversely let v have the shape and satisfy (H). Put A = det(v, v⁽¹⁾)/det(v⁽⁰⁾, v⁽¹⁾), B = det(v⁽⁰⁾, v)/det(v⁽⁰⁾, v⁽¹⁾), so that v = A·v⁽⁰⁾ + B·v⁽¹⁾. For solutions x, y of (H), det(x, y)(−1/τ) = (−iτ)·det 𝒮·det(x, y)(τ), and det(x, y) is r^{−50/120} times a function of r; so A and B are invariant under Γ_θ. They are meromorphic with at most simple poles, on Γ_θ·i. At τ = i, (H) reads x(i) = 𝒮x(i): every solution has its value in the eigenspace of 𝒮 for the eigenvalue 1, which is a line. So det(v, v⁽¹⁾) and det(v⁽⁰⁾, v) vanish at i, A and B are holomorphic at i and hence on the half-plane, and A = E_A(Z), B = E_B(Z) with E_A, E_B holomorphic for Z ≠ 0 (Lemma P25). Near r = 0, with v = (r^{−1/120}c₁, r^{71/120}c₂):
+
+  A = (c₁b₂ − r·c₂b₁)/(a₁b₂ − a₂b₁),  B = (r·a₁c₂ − a₂c₁)/(a₁b₂ − a₂b₁),  (a₁b₂ − a₂b₁)(0) = 1/5,
+
+so E_A, E_B are entire, with E_A(0) = c₁(0)/12 and E_B(0) = 5c₁(0) = 60·E_A(0). Finally v⁽⁰⁾ = ⅔(u − ũ) and v⁽¹⁾ = (u + 2ũ)/180, so v = E₁u + Fũ with E₁ = ⅔E_A + E_B/180 and F = −⅔E_A + E_B/90; F(0) = 0, so F = Z·E₂. ∎
+
+### [v69 §2] Growth
+
+**Lemma P30 (proved, given (RR), (W)).** Let τ = 1 − 1/w, Im w = Y ≥ 1, q_w = e^{2πiw}, κ̂ = e^{−3πi/8}(−iw)^{1/2}√2, and 𝒰 = −diag(e^{22πi/60}, e^{−2πi/60})·𝒮 (a unitary matrix). Then
+
+  u = κ̂·𝒰·(−18q_w^{11/60}(1 + O(q_w)), −6q_w^{−1/60}(1 + O(q_w)))ᵀ,  ũ = κ̂·𝒰·(−24q_w^{11/60}(1 + O(q_w)), O(q_w^{59/60}))ᵀ,
+
+|v⁽⁰⁾|, |v⁽¹⁾| ≤ C·|w|^{1/2}e^{πY/30}, and |det(v⁽⁰⁾, v⁽¹⁾)| ≥ c·|w|·e^{−πY/3}.
+
+*Proof.* g̃(τ) = g̃(1 + (−1/w)) = 𝒰·g̃(w) by (RR), and (D g̃)(τ) = w²·𝒰·(D g̃)(w) (dw/dτ = w²). By (W), as in Theorem 55 (c): α(τ) = e^{−3πi/8}(−iw)^{1/2}·θ₂(w)[𝔣(w)⁸ + 𝔣₁(w)⁸]𝔣₂(w) = 4κ̂(1 + O(q_w)) and β(τ)·w² = −e^{−3πi/8}(−iw)^{1/2}·𝔣₂(w)⁹/θ₂(w)³ = −2κ̂(1 + O(q_w)) (w² = −(−iw)²). With g̃(w) = (q_w^{11/60}(1 + O(q_w)), −q_w^{−1/60}(1 + O(q_w))) and (D g̃)(w) = ((11/60)q_w^{11/60}(1 + O(q_w)), (1/60)q_w^{−1/60}(1 + O(q_w))): u = 𝒰·[α·g̃(w) + 60βw²·(Dg̃)(w)] has the coordinates (4 − 22)κ̂q_w^{11/60} and (−4 − 2)κ̂q_w^{−1/60}; ũ = 𝒰·[−½α·g̃(w) + 60βw²·(Dg̃)(w)] has (−2 − 22)κ̂q_w^{11/60} and (2 − 2)κ̂q_w^{−1/60}. The determinant is α·βw²·det 𝒰·η(w)⁴/5, |det 𝒰| = 1, and |η(w)|⁴ = e^{−πY/3}(1 + O(q_w)). ∎
+
+**Theorem 58.**
+
+- (a) (proved) For |r| < 1: |φ₀(r)| ≤ (1 + √(π/ε))·e^{(log 2)²/(4ε)} and |φ₁(r)/r| ≤ the same.
+- (b) (proved, given (RR), (W), (Γ)) Let v be a solution of (H) of the shape of Φ̃ with |r^{1/120}v₁| + |r^{−71/120}v₂| ≤ C·e^{κ/ε} for all |r| < 1, where κ ≤ π²/30. Then v = 0.
+- (c) (proved, given Theorem 28 (i) of v36) Φ̃ is the only pair of its shape that satisfies the law of Theorem 28 and the bound of (b) with some κ ≤ π²/30.
+
+*Proof.* (a) The coefficients of φ₀ are non-negative, so |φ₀(r)| ≤ φ₀(ϱ), ϱ = |r|, and φ₀(ϱ) ≤ Σ ϱ^{n²}2ⁿ = Σ e^{−εn² + n·log 2} ≤ e^{(log 2)²/(4ε)}·(1 + √(π/ε)): the terms rise and then fall, so the sum is at most the largest value of e^{−εx² + x·log 2} plus its integral over the line. For φ₁(r)/r the exponents are (n + 1)² − 1 ≥ n².
+
+(b) Take |Re w| ≤ ½, Y ≥ 1. As in Theorem 54 (b), 1/ε ≤ (Y + 1/(4Y))/π, and |r^a| is bounded above and below, so |v(τ)| ≤ C′·e^{κY/π} ≤ C′·e^{πY/30}. In the proof of Theorem 57, |E_A(Z)| ≤ 2|v||v⁽¹⁾|/|det(v⁽⁰⁾, v⁽¹⁾)| and |E_B(Z)| ≤ 2|v⁽⁰⁾||v|/|det(v⁽⁰⁾, v⁽¹⁾)|; by Lemma P30 both are at most C″·|w|^{−1/2}·e^{(1/30 + 1/30 + 1/3)πY} = C″·|w|^{−1/2}e^{2πY/5}. Here Z = −𝔣₂(w)^{−24} (Lemma P28 of v67), |Z| = 2^{−12}e^{2πY}(1 + O(q_w)), and the strip covers a punctured neighbourhood of Z = ∞; so E_A, E_B are O(|Z|^{1/5}). So E_A, E_B are constant, E_B = 60E_A, and v = E_A·u. By Lemma P30, |u| ≥ 5√2·|w|^{1/2}e^{πY/30} for large Y, which is not O(e^{πY/30}). So E_A = 0.
+
+(c) The difference of two solutions of the law of the shape of Φ̃ satisfies (H); (a) with (log 2)²/4 < π²/30, then (b). ∎
+
+*Remarks.* (1) The bound of (a) is used with any κ > (log 2)²/4 = 0.120; the threshold is π²/30 = 0.329. (2) Without the condition on the shape there is a solution that decays at the cusp 1: ũ, of the size e^{−11πY/30}. Its second component starts with (3/2)r^{−49/120}, one power of r below what the shape allows. (3) For the laws of Theorem 16 of v24, which relate a vector at q to a different vector at p, the same analysis is not done here. (4) The bound of (b) is only used near the cusp 1, on |Re w| ≤ ½, Im w ≥ 1.
 
 ---
 

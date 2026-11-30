@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v68)
+# Handoff: ψ\* modularity project (state after addendum v69)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -225,6 +225,12 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Proved, given (W3): Corollary J (2R^{2/3}ω(−R): λ = 2/3, σ = −, threshold 25π²/12; |ω(−R)| ≤ (1 − |R|)^{−1}e^{2/ε}).
 - Open: laws on the theta group with a 2×2 matrix ((φ₀, φ₁) of v36; Theorem 16 of v24).
 - The consolidated document takes v68 notation and §1–§2 at the end of Part 11.
+
+**Addendum v69 (30 Nov 2026; the 2×2 law of (φ₀, φ₁)).** `docs/addendum-v69.md`, script `psi_star/v69/pair_law.py`. Not yet checked by the second instance.
+- Proved (classical: Rogers–Ramanujan S- and T-laws and Wronskian 𝔤D𝔥 − 𝔥D𝔤 = η⁴/5; Weber; theta group): Lemma P29 (v⁽⁰⁾ = θ₃χ₀𝔣⁹·g̃, v⁽¹⁾ = θ₃^{−3}𝔣⁹·Dg̃, g̃ = (𝔥, −𝔤), satisfy v(τ) = (−iτ)^{−1/2}𝒮v(−1/τ); det = θ₃^{−2}χ₀𝔣¹⁸η⁴/5, zeros only on Γ_θ·i). Theorem 57: the solutions of that homogeneous law of the shape (r^{−1/120}ps(r), r^{71/120}ps(r)) are E₁(Z)u + E₂(Z)Zũ, u = v⁽⁰⁾ + 60v⁽¹⁾, ũ = −½v⁽⁰⁾ + 60v⁽¹⁾, E₁, E₂ entire (key step: at τ = i every solution lies in the +1 eigenspace of 𝒮, so the Cramer coefficients have no pole). Lemma P30 (cusp 1, τ = 1 − 1/w: u = κ̂𝒰(−18q_w^{11/60}, −6q_w^{−1/60}), ũ = κ̂𝒰(−24q_w^{11/60}, 0), up to factors 1 + O(q_w)). Theorem 58 (a) |φ₀(r)|, |φ₁(r)/r| ≤ (1 + √(π/ε))e^{(log 2)²/(4ε)}; (b) a homogeneous solution of the shape with a bound e^{κ/ε}, κ ≤ π²/30, is 0.
+- Proved, given Theorem 28 (i) of v36: Theorem 58 (c): Φ̃ is the only solution of its law and shape below the rate π²/30.
+- Open: the laws of Theorem 16 of v24 (two different vectors); the exact growth of Φ̃ at r = −1.
+- The consolidated document takes v69 notation and §1–§2 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 
