@@ -10,6 +10,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v64.md` proves the last of the five identities of v59; S2 in the form of this addendum (G = ½𝔱V₋ + ½WV₊) is Theorem 48 there, given the literature formulas named there. Also ¼μ(−t) − A(t) = m(1, −t, −1) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4(−q;q)²∞(q;q)∞) at q = −t.
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v65.md` proves the solution G of this addendum without the literature (Theorem 50; W written with the Lambert series 𝔪(−R) = m(1, −R, −1), which equals ¼μ(−R) − A(R) given the Lambert series of μ and Andrews' relation). Theorem 39 here (given (L)) is not reproved there.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named statement, which has its own label), **verified** (numerics to the stated precision, or exact power series to a stated order; no proof), **derivation** (a short argument from verified statements), **literature (as read)**: taken from a paper through an automatic text extraction of its PDF, or from a search-result excerpt; each such formula that is used here was also checked numerically here.
 
 Notation. In §1–§2 u is in the upper half-plane, R = e^{πiu}, R̃ = e^{−πi/u}, c(u) = e^{πi/4}·u^{−1/2}, and a prime means "at −1/u"; c(u)·c(−1/u) = 1 there. (In v57 the variable is τ = −u with Im τ < 0, R = e^{−πiτ} is the same number, and Y(τ) = Ŷ(−τ).) α = −πiu, β = πi/u, so αβ = π², R = e^{−α}, R̃ = e^{−β}, Re α > 0, and √(π/α) = c(u). As in v57: ε = (+, +, −, −) of period 4,

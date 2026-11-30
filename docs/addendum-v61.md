@@ -8,6 +8,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v64.md` proves (I4) (Theorem 48 there, given three formulas from the literature): W\* = W and G\* = G, the solution of v58.
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v65.md` gives Theorem 46 a form that needs no literature (Theorem 50 there): the Mordell law of Lemma P13 is proved directly for the Lambert series 𝔪 (Theorem 49), and G = ½𝔱V₋ + ½[s₀ + (−R;R²)∞𝔪(−R)]V₊ solves the law given Theorems 20, 37, 38 only.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named statements, which have their own labels), **verified** (exact power series to the stated order, or numerics; no proof), **classical**, **literature (as read)** (the formulas (L), (L1), (L3) quoted by McIntosh, checked numerically in v58).
 
 Notation of v59, v60. In §1–§2 the base is p = −t, Q = p², Π = (p;p²)∞ = (−t;t²)∞, [s; j] = [s; j]_Q; in the base p

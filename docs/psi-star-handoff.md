@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v64)
+# Handoff: ψ\* modularity project (state after addendum v65)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -189,13 +189,21 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Not tried: an Appell–Lerch form of s₀ − Δ (Hickerson–Mortenson calculus); reading (K5) at its source.
 - The consolidated document takes v63 §1–§2 at the end of Part 11.
 
-**Addendum v64 (30 Nov 2026; (I4) proved, S2 of v57 a theorem).** `docs/addendum-v64.md`, script `psi_star/v64/al_proof.py`. Not yet checked by the second instance; the proofs of §2–§4 are new and deserve a line-by-line check.
+**Addendum v64 (30 Nov 2026; (I4) proved, S2 of v57 a theorem).** `docs/addendum-v64.md`, script `psi_star/v64/al_proof.py`. Spot-checked by the second instance (`psi_star/v64/check_v62_64.py`: Theorem 47 exactly to t³⁰⁰, Lemmas P17–P19 and Steps A, B to 40 digits and read; no gap found).
 - Notation: base p = −t, Q = p²; m(x, q, z) = −z·j(z;q)^{−1}Σ_r (−1)^r q^{r(r+1)/2} z^r/(1 − xzq^r); 𝔪(q) = m(1, q, −1) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4(−q;q)²∞(q;q)∞); a(ζ) = −ζ·𝒜(ζ)/j(ζ;Q), 𝒜(ζ) = Σ_r (−1)^r Q^{r(r+1)/2} ζ^r/((1 − ζQ^r)(ζpQ^r;Q)∞).
 - Proved (classical identities only): Lemma P17 (m(p^M, p, z) = (−1)^M p^{M(M−1)/2}[m(1, p, z) − σ_M]; m(p, Q, −1) = ½; θ_j = 2(−1)^j p^{−j²} m(p^{2j+1}, Q, −1)); Lemma P18 (a is Q-periodic, poles of order ≤ 2 at Q^ℤ, ≤ 1 at p^{−1}Q^ℤ, leading coefficient −1/(Π(Q;Q)³∞) at ζ = 1); Lemma P19 (a = C + P/(Π(Q;Q)³∞) + β·[L(ζ) − L(pζ)]; a(−1/p) − a(−1) = −e₁⁷/(4e₂⁶)); Step A: s₀ = −Π·m(1, p, z) + [a(z) + a(z/p)]/Π; Step B: Δ = −2m(1, Q, −1)/Π² + 2a(−1)/Π; Theorem 47: s₀ − Δ = −Π·𝔪(p) + 2𝔪(p²)/Π² − e₁⁶/(4e₂⁵).
 - Proved, given (AL) μ(q) = [(q;q²)∞/(q²;q²)∞][1 + 4Σ q^{2k²+k}/(1 + q^{2k})] (literature): 𝔪(q) = ½μ(q) − (q;q)⁵∞/(4(q²;q²)⁴∞); (I4′). Given also Andrews' relation and (K5): 𝔪(q) = ¼μ(q) − A(−q), (I4), W = W\*. Given also Theorems 20, 37, 38, (L1), (L3): G = G\*, S2 of v57 (Theorem 48).
 - Verified, not used in the proof: β = S[1]/(Π²(Q;Q)²∞); the family T(c) = Σ_{N≥1} p^{N(N+1)/2} h_{N−1}(c)/(p;p)_N (Rogers–Szegő) with T(−1) = 𝔱/Π, T(1) = s₀/Π satisfies T(pc) = −c·T(c) + h(c)/Π − 1.
 - Open: S2 without the literature = one Mordell law for 2𝔪(R²)/(−R;R²)²∞ − ¼(−R;R²)⁶∞(R²;R²)∞ (by Theorem 41 and Theorem 47); (L) of v58; a canonical solution; ψ₁\*.
 - The consolidated document takes v64 notation and §1–§5 at the end of Part 11.
+
+**Addendum v65 (30 Nov 2026; the Mordell law of 𝔪; S2 without the literature).** `docs/addendum-v65.md`, script `psi_star/v65/mordell_law.py`. Not yet checked by the second instance.
+- Notation: σ = −τ in the upper half-plane, q = e^{2πiσ} = R², q̃ = e^{−2πi/σ} = P²; h(w) = ∫_ℝ e^{πiσs²−2πws}/cosh(πs) ds, μ(½;τ) = ½h(0); A(w) = e^{πiw}Σ q^{n(n+1)/2}/(1 − e^{2πiw}qⁿ), B(w) = e^{πiw/σ}Σ (−1)ⁿq̃^{n²/2}/(1 − e^{2πiw/σ}q̃ⁿ); Θ₀ = Σ q^{n(n−1)/2}, Θ₁ = Σ (−1)ⁿq̃^{n²/2}.
+- Proved (classical facts only: Gaussian integral, residue theorem, Jacobi's triple product and imaginary transformation, the four-squares formula, the laws of θ₃, η): Lemma P20 (h(w) + h(w+1) = 2(−iσ)^{−1/2}e^{πi(w+½)²/σ}; h(w) + e^{−2πiw−πiσ}h(w+σ) = 2e^{−πiw−πiσ/4}; uniqueness); Lemma P21 (shifts and residues of A, B); Proposition M: h(w − ½) = −2iq^{−1/8}A(w)/Θ₀ + 2q̃^{1/8}(−iσ)^{−1/2}e^{πi(w−½)²/σ}B(w)/Θ₁; Lemma P22: m(1, q, ζ) = 𝔪(q) + [P(ζ) − P(−1)]/(q;q)³∞, m(1, q, q^{1/2}) = 𝔪(q) − φ(q^{1/2})⁴/(4(q;q)³∞); Theorem 49: μ(½;τ) = R^{−1/4}𝔪(R²) − i·c·P^{−1/4}𝔪(P²) − R^{−1/4}φ(R)⁴/(4(R²;R²)³∞) = H₁(τ) − i·c·H₁(−1/τ), H₁ = ½R^{−1/6}𝔣²Ω′(R), Ω′ = 2𝔪(t²)/Π² − ¼Π⁶(t²;t²)∞.
+- Proved, given Theorems 20, 37, 38 (through Theorem 45 of v61 and Theorem 47): Theorem 50: n₊ = ½[W(R) − ρ₊W(P)], N = G(R) − M·G(P), G = ½𝔱V₋ + ½WV₊, W = s₀ + (−t;t²)∞𝔪(−t).
+- Still given the literature: Theorem 39 of v58 ((L)), i.e. e^{−πiu/8}𝔪(−e^{πiu}) + c(u)·[same at −1/u] = N₂(u) (verified 30 digits); N₂(u) = h(¼;u/2)/√2 (proved). The names 𝔪(q) = ¼μ(q) − A(−q) ((AL), Andrews).
+- Not tried: Theorem 39 by the same method (needs the relation of the Appell-type sums in the bases R and P⁴, from Proposition M at σ = u/2, w = ¾, to 𝔪(−R), 𝔪(−P)).
+- The consolidated document takes v65 notation and §1–§5 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 

@@ -8,6 +8,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): Observation S2 is a theorem, given five formulas from the literature: `addendum-v64.md`, Theorem 48 (the last identity (I4) of v59 is proved there). The function Y is the Appell–Lerch sum m(1, −R, −1) up to the factor R^{−1/8}.
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v65.md`, Theorem 50: N = G(R) − M·G(R̃) with G = ½𝔱V₋ + ½[s₀ + (−R;R²)∞·m(1, −R, −1)]V₊ is proved given Theorems 20, 37, 38 only, with no formula from the literature. The wording of S2 here, with the integral Π₂, is equivalent to it given Theorem 39 of v58, which still uses (L).
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum), **verified** (numerics to the stated precision, or exact power series to a stated order; no proof), **derivation** (a short argument from verified statements).
 
 Notation of v39–v41. u(r) = Σ (−1)ⁿr^{n²+n}(−r;r²)ₙ, v(r) = Σ (−1)ⁿr^{n²+3n}(−r;r²)ₙ, w = (u, v)ᵀ, r = e^{πiτ}. The law w(r) = N(τ) + M(τ)·w(r̃), with N two kernel integrals and M four state integrals (v39 §1), continued to Im τ < 0; there R = 1/r = e^{−πiτ}, R̃ = e^{πi/τ}, and a prime means "at −1/τ". c(τ) = e^{πi/4}·τ^{−1/2}. Signs of period 4: ε = (+, +, −, −), ε′ = (+, −, −, +). Nahm-type sums
