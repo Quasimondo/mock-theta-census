@@ -76,6 +76,22 @@ K. Bringmann, A. Folsom, R. C. Rhoades, *Partial theta functions and mock modula
 2. **The census uses g₂.** `docs/formulas.md` §7, proved in v2: H(x; q) = (1 − x²)·g₂(x; q) + 1 − x. Their Theorem 4.2 gives g₂(w; 1/q) in partial theta functions, so the census hits expressed through H have known values outside the disc. Not checked.
 3. **The odd-even series (Part 13) have nothing to show outside (`psi_star/arith/outside.py`, verified to 10⁻⁴¹).** Writing Q = 1/q in the Pochhammer symbols term by term gives G(z; 1/q) = G(−z; q), so 𝒪(1/q) = G(−1; q); also v₁(1/q) = v₁(q), P(1/q) = P(q), and R(1/q) = R(q) for R = Σ (−1)ⁿq^{n(n+1)/2}/(−q;q)_n² (Andrews' (1.10) minus (1.11)). So the one identity of v46 between hypergeometric series alone, R = v₁(−q) + 2P, holds outside the disc trivially, and no partial theta function appears. The other identities of v43–v47 contain θ₄ or infinite products, which do not continue past |q| = 1.
 
+## Garvan: Hecke–Rogers series for χ₀, χ₁ and the character mod 60
+
+F. G. Garvan, *New fifth and seventh order mock theta function identities* (arXiv:1402.1884; dedicated to Andrews' 80th birthday). Read in full by Claude Opus, 30 Nov 2026 (PDF from Mario Klingemann).
+
+**What it says.** Andrews (1986) gave Hecke–Rogers indefinite binary theta series for all fifth-order functions except χ₀, χ₁. Garvan proves such series for χ₀, χ₁ (Theorem 1.1) and for the three seventh-order functions F₀, F₁, F₂ (Theorem 1.2), with one conjugate Bailey pair and Slater's pairs. In §5 he rewrites them with a character of conductor 60 (Theorem 5.3):
+
+  (q)∞(2 − χ₀(q)) = Σ_{3|b|<5|a|, a≡1 (6), b≡1,11 (30)} (12/a)·sgn(b)·χ₆₀(b)·q^{(5a²−b²)/120 − 1/30},
+
+and the same for (q)∞χ₁(q) with b ≡ 7, 13 (mod 30) and the factor i, where χ₆₀ = 1 on 1, 11, 19, 29, = i on 7, 13, 17, 23, = −1 on 31, 41, 49, 59, = −i on 37, 43, 47, 53 (mod 60). From these he derives coefficient relations (Theorem 5.5): for primes p ≡ ±3 (mod 10), C₀(n) = 0 when p ‖ 30n + 1, and C₀(p²n + (19p² − 1)/30) = −ε_p·C₁(n), and similarly for the seventh order (Theorem 5.6; for example f₀(25n + 8) = f₂(n)).
+
+**Where it meets the project.**
+1. **The false theta pair of v38 carries Garvan's character (verified, exact on the 16 classes).** v38's characters mod 120 satisfy χ₁(n)·(−1)^{(n²−1)/120} = Re χ₆₀(n) and χ₇(n)·(−1)^{(n²−49)/120} = Im χ₆₀(n), i.e. χ_A + i·χ_B = χ₆₀ in v38's notation (Θ₁ = R^{1/120}A(−R), Θ₇ = R^{49/120}B(−R)). So the pair below the axis, ½(Θ₁, −Θ₇), is built on exactly the character that Garvan's Hecke–Rogers series for χ₀ and χ₁ carry in the variable b, with the same exponents b²/120: the real part on the classes of χ₀, the imaginary part on those of χ₁. This is consistent with the shadow question raised under Bringmann–Folsom–Rhoades below (the b-part of an indefinite theta series of this type determines its shadow), but it does not settle it.
+2. **χ₀, χ₁ and Theorem 17.** Theorem 17 (v24) derives the transformation law of χ₀, χ₁ inside the project. Zwegers' indefinite theta functions applied to Garvan's (5.1), (5.2) give a second route to it; not done.
+3. **The mod-4 pattern (`related-arithmetic.md` §4).** Garvan's Theorem 5.5 is the model argument: for primes with (5/p) = −1, 5a² − b² ≡ 0 (mod p) forces p | a, b, so coefficients vanish when p exactly divides the discriminant. The mod-4 pattern for ψ₀, ψ₁, f₀, f₁ has the same shape (p exactly dividing 60n − 1 or 60n + 11, (5/p) = −1 and also (3/p) = −1, a non-residue cofactor) and Andrews' Hecke–Rogers series for these four functions are the natural starting point for a proof.
+4. **Seventh order.** The seventh-order coefficient relations are the first concrete handle for the question in `future-directions.md` whether a family like 𝔉 exists at order 7.
+
 ## Where it meets the project
 
 1. **Theorems 17 and 28 have the shape of the resurgent characterisation.**

@@ -340,7 +340,7 @@ Questions these papers raise for the project, the first being whether that cross
   - `referee-questions-v1.md`: seven questions a strict referee would ask, the answers with pointers, and the open tasks that follow
 - **Comparisons with the literature**
   - `related-ggmw.md`: comparison of ψ₁\* and the z-family with Garoufalidis–Gu–Mariño–Wheeler (the figure-eight knot)
-  - `related-dual-false-theta.md`: comparison with Jagadale's dual false theta functions, Costin–Dunne–Saraeb and Bringmann–Folsom–Rhoades (mock inside, partial theta outside), and open questions
+  - `related-dual-false-theta.md`: comparison with Jagadale's dual false theta functions, Costin–Dunne–Saraeb, Bringmann–Folsom–Rhoades (mock inside, partial theta outside) and Garvan (Hecke–Rogers series for χ₀, χ₁; his character mod 60 is that of v38's false theta pair), and open questions
   - `library.md`: the project's library: which papers we have (PDFs held by Mario), who read them for what, and which are still wanted, with what depends on each. **All sessions: check it before quoting from memory, and update it.**
   - `future-directions.md`: speculative and expensive directions kept as reminders (higher rank, other orders, p-adic and Galois aspects, wall-crossing, physics)
   - `related-arithmetic.md`: the saddles as Bloch-group elements (Zagier's ζ_F(2) test), the Habiro ring of a number field (GSWZ), Ruijsenaars wavefunctions (DFKKSS)
