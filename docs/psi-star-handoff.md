@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v56)
+# Handoff: ψ\* modularity project (state after addendum v57)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -125,6 +125,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Remark: for |q| > 1 there is no function of z with the functional equation of F (Lemma U0 of v31); the object below the axis is the matrix of state integrals, now explicit.
 - Open: finite sets of points closed under the continued law and their unique solutions (the sign twist at the fixed point first); proofs of (★) and of the identity behind the test; the range κ̂ ∉ (−½, 3/2).
 - The consolidated document takes v56 §1–§2 at the end of Part 11.
+
+**Addendum v57 (30 Nov 2026; the sign twist at the fixed point below the axis).** `docs/addendum-v57.md`, scripts `psi_star/v57/` (`w1_twist.py`). Not yet checked by the second instance. All statements verified numerically (10⁻²³; one run with the quadratures of v39), none proved except the termwise images.
+- Directions: V₊(R) = (A₁(R), R·A₀(R)) (free, ρ₊ = i·c·(R/R̃)^{1/6}), V₋(R) = (B₁(R), −R·B₀(R)) (rigid, ρ₋ = c·(R/R̃)^{1/6}); they are the termwise images under r → 1/R of d₋, d₊ (the rigid and the free direction above the axis, v41).
+- Observation S1: N + M·N′ = t(R)·V₋(R), t(R) = −Σ ε′ₙR^{−n(n+1)/2}Σ_{m>n}R^{m²}/(R²;R²)_m (found from 32 sampled points, then verified to full precision).
+- Observation S2: n₊ = ½s₀(R) − ρ₊·½s₀(R̃) + ½R^{1/8}(−R;R²)∞·k₂·∫₀^{i∞}g₂(w)(w − τ)^{−1/2}dw, g₂ = Σ m(−2/m)e^{πim²w/8} = e^{−πi/8}η((w+1)/2)³, k₂ = e^{−πi/4}/(2√2). So the solutions are G = ½tV₋ + ½[s₀ + R^{1/8}(−R;R²)∞Y]V₊ with Y a mock modular form with shadow g₂ (Proposition P7 with ρ = −1, in the variable −τ); the Eichler integral with the constant k₂ is the false theta function Σ εₙr^{n(n+1)/2} of μ₋. Observation T of v39 follows.
+- The Mordell integrals μ(½), μ(τ/2) of N lie along V₊ (product formulas A₁ = (−R;R²)∞N_Q(−R), A₀ = −R(−R;R²)∞N_Q(−R³), exact to R¹²⁰).
+- Open: proofs of S1, S2; an explicit Y (second- or eighth-order mock theta function?) and whether periodicity and growth single one out; ψ₁\* itself; the shadow of r^{1/6}μ₊ above the axis.
+- The consolidated document takes v57 §1–§3 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 

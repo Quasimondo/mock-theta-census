@@ -4,6 +4,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v56/check_v55_56.py`, own code: the left sides by direct quadrature of the integrand along the line of §1, with 1/Φ_b written as the product of v55 §1 (no Euler series, no partial fractions); the right sides typed in from the formulas of the addendum; μ by its own quadrature over ℝ; nothing from `psi_star/v55`, `v56`; 25 digits; a spot check). **Theorem 38** at y = −q^{1/2} (c₀ = −x/2, κ̂ = 0, line at η = −¼; x = 0.3 − 0.8i, a = 0.37) and at a generic y (c₀ = 0.21 + 0.13i, κ̂ = 0.337, a = 0.1 + 0.2i): to 6·10⁻²⁷ and 2·10⁻²⁶. Not checked here: Corollaries E, F and the comparison with N(τ) of v36 (§0 item 3).
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v57.md` does open item 1 of §4 for the sign twist at the fixed point, with the entries of Theorems 37, 38.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (numerics), **remark**.
 
 Notation of v34, v35 and v55. A point is (a, c₀, x); y = −q·e^{2πic₀}, κ = c₀ + x/2, a₁ = a − c₀, w̃ = e^{2πic₀/x}; z = e^{2πia}, z₁ = e^{2πia₁}. The kernel integral is J(a₁/b; w̃) = ∫ e^{−πiy²+2π(a₁/b)y}/(Φ_b(y)·(1 + e^{2πy/b}/w̃)) dy over a line admissible for the strip 0 (v35); the state integral I is that of v55. Im x < 0; Q, P, s = y/b, w = e^{2πs}, σ = −i/(2x), L\*, μ, γ, cⱼ, N_Q, ρ″ₖ, C″, E″, 𝒬₁ as in v55.

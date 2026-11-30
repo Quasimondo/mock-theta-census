@@ -13,6 +13,8 @@ Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 Proposition H, the proof of Proposition S and the power-series fit were read, not recomputed.
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v57.md` describes the solutions below the axis (the "not done" of §0 item 7): the rigid component is ½t(R)·V₋(R) with an explicit series t, and the free component is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y]·V(R) with Y any mock modular form whose shadow is the weight-3/2 theta function of the character (−2/·); the false theta function behind it is the leading term of μ₋ (v41). Observation T follows from this (all of it verified numerically, not proved).
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics).
 
 Notation of v35, v38. Im τ ≠ 0, τ ∈ ℂ \ (−∞, 0]; r = e^{πiτ}, r̃ = e^{−πi/τ}, q = r², p = r̃, b = √τ. Below the axis R = 1/r, R̃ = 1/r̃. A prime means "at −1/τ": N′ = N(−1/τ), M′ = M(−1/τ).

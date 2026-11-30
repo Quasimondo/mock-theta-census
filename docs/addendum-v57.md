@@ -1,0 +1,143 @@
+# Mock theta search: addendum v57 (the sign twist at the fixed point below the real axis: an explicit rigid half, and a free half that is the mock partner of a false theta function)
+
+Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of `addendum-v56.md` §4 and the "not done" of `addendum-v39.md`: what the solutions of the continued law of the sign-twist pair (u, v) are below the axis, now that the entries of the law are explicit there (v55, v56). Scripts and output are in `psi_star/v57/`.
+
+Labels: **proved** (a complete argument is written here or in an earlier addendum), **verified** (numerics to the stated precision, or exact power series to a stated order; no proof), **derivation** (a short argument from verified statements).
+
+Notation of v39–v41. u(r) = Σ (−1)ⁿr^{n²+n}(−r;r²)ₙ, v(r) = Σ (−1)ⁿr^{n²+3n}(−r;r²)ₙ, w = (u, v)ᵀ, r = e^{πiτ}. The law w(r) = N(τ) + M(τ)·w(r̃), with N two kernel integrals and M four state integrals (v39 §1), continued to Im τ < 0; there R = 1/r = e^{−πiτ}, R̃ = e^{πi/τ}, and a prime means "at −1/τ". c(τ) = e^{πi/4}·τ^{−1/2}. Signs of period 4: ε = (+, +, −, −), ε′ = (+, −, −, +). Nahm-type sums
+
+  A₁(t) = Σ ε_m t^{m(m+1)/2}/(t²;t²)_m, B₁ the same with ε′;  A₀(t) = Σ ε′_m t^{m(m−1)/2}/(t²;t²)_m, B₀ the same with ε;  A₂, A₃ with exponent m(m+3)/2 and signs ε′, ε.
+
+Above the axis (Theorem 31 of v41): w = ½μ₊·d₊ + ½μ₋·d₋ with d₊ = (A₁(r), −A₂(r)/r)ᵀ, d₋ = (B₁(r), A₃(r)/r)ᵀ and
+
+  μ₊ = Σ_{n≥0} ε′_n·r^{n(n+1)/2}·T_n,  μ₋ = Σ_{n≥0} ε_n·r^{n(n+1)/2}·T_n,  T_n = Σ_{m=0}^{n} (−r)^m/(r²;r²)_m.
+
+μ₊ is the free direction above the axis, μ₋ the rigid one (Proposition G′ of v41).
+
+---
+
+## 0. Summary
+
+1. **Below the axis the two directions are the termwise images of the two directions above, crosswise (proved, algebra).** Under r → 1/R, term by term, d₊ becomes V₋(R) = (B₁(R), −R·B₀(R))ᵀ and d₋ becomes V₊(R) = (A₁(R), R·A₀(R))ᵀ. V₊ is the free direction below (v39); V₋ is the rigid one (verified): M·V₋(R̃) = ρ₋·V₋(R) with ρ₋ = c(τ)·(R/R̃)^{1/6}, ρ₋ρ₋′ = −1. The multiplier of the free direction above continues to the multiplier of the rigid direction below, and conversely.
+2. **The rigid half is an explicit series (Observation S1; verified to 10⁻²³ at three τ, and with the quadratures of v39).**
+
+     N + M·N′ = t(R)·V₋(R),  t(R) = −Σ_{n≥0} ε′_n·R^{−n(n+1)/2}·Σ_{m>n} R^{m²}/(R²;R²)_m = −R − R⁴ + R⁷ + R¹¹ + R¹² + R¹³ + 2R¹⁴ + ….
+
+   So every solution of the continued law has the V₋-component ½·t(R)·V₋(R). t(R) is the termwise image of μ₊ with its divergent part removed (item 4).
+3. **The free half (Observation S2; verified to 10⁻²³).** The solutions of the continued law are
+
+     G = ½·t(R)·V₋(R) + ½·[ s₀(R) + R^{1/8}·(−R;R²)∞·Y(τ) ]·V₊(R),
+
+   where s₀(R) = −Σ_{n≥0} ε_n·R^{−n(n+1)/2}·Σ_{m>n} R^{m²}/(R²;R²)_m and Y is any solution of
+
+     Y(τ) − i·c(τ)·Y(−1/τ) = k₂·∫₀^{i∞} g₂(w)·(w − τ)^{−1/2} dw,  g₂(w) = Σ_{m odd > 0} m·(−2/m)·e^{πim²w/8},  k₂ = e^{−πi/4}/(2√2).
+
+   In the variable −τ this is the law of a mock modular form of weight ½ whose shadow is g₂ (Proposition P7 of v53, with the sign ρ = −1).
+4. **What Y is the partner of.** With the constant k₂, the Eichler integral of g₂ is exactly Σ_{m odd>0} (−2/m)·r^{m²/8} = r^{1/8}·Σ_{n≥0} ε_n·r^{n(n+1)/2}, the false theta function that leads μ₋ (v41 §3). So the recipe for the other side of w = ½μ₊d₊ + ½μ₋d₋ is:
+   - apply r → 1/R term by term, with T_n = 1/(−r;r²)∞ − (tail) and 1/(−r;r²)∞ ↦ (−R;R²)∞;
+   - the leading theta function of μ₊, Σ ε′_n r^{n(n+1)/2}, is a modular form: replace it by 0;
+   - the leading false theta function of μ₋, Σ ε_n r^{n(n+1)/2}, is replaced by its mock partner R^{1/8}·Y.
+
+   This is the principle of v53 (modular forms go to 0, mock and false are exchanged) applied inside one q-hypergeometric expression.
+5. **The freedom of v39 is the freedom of a mock partner.** v39 found a one-function family of solutions and no selection. The family is: mock modular forms with the shadow g₂, which differ by modular forms. A non-holomorphic member is explicit, Y_nh = k₂·∫_{τ̄}^{i∞} g₂(w)(w − τ)^{−1/2}dw, and with it the law holds to 2·10⁻²³ (§4 line s).
+6. **Where the Mordell integrals of Theorem 38 go (verified).** N contains μ(½) and μ(τ/2). Their coefficient vectors are multiples of V₊: the rigid half is free of Mordell integrals, the free half carries them. Behind this are two product formulas, A₁(R) = (−R;R²)∞·Σ (−1)ʲR^{2j²+j}/(R²;R²)ⱼ and A₀(R) = −R·(−R;R²)∞·Σ (−1)ʲR^{2j²+3j}/(R²;R²)ⱼ (exact to R¹²⁰).
+7. **Observation T of v39 follows (derivation, given S2).** The solvability condition of the continued law, which v39 verified but did not prove, is the antisymmetry of the period integral of g₂ under τ → −1/τ.
+8. **Not done.** Proofs of S1, S2. An explicit mock theta function for Y (its shadow is e^{−πi/8}·η((w+1)/2)³; by Zwegers' theory an Appell–Lerch sum at a quarter-period, which points to the second- or eighth-order functions). The same analysis for ψ₁\* itself (type y = −q, z = −1).
+
+---
+
+## 1. The two directions
+
+**Lemma (proved).** For a sum S(t) = Σ s_m t^{m(m+k)/2}/(t²;t²)_m, the series obtained by putting t = 1/R in every term is Σ (−1)^m s_m R^{m(m+2−k)/2}/(R²;R²)_m; and (−1)^m ε_m = ε′_m. Hence, term by term,
+
+  A₁(1/R) = B₁(R), B₁(1/R) = A₁(R), A₂(1/R) = B₀(R), A₃(1/R) = A₀(R),  d₊ ↦ V₋(R) := (B₁(R), −R·B₀(R))ᵀ,  d₋ ↦ V₊(R) := (A₁(R), R·A₀(R))ᵀ,
+
+and T_n ↦ Σ_{m=0}^{n} R^{m²}/(R²;R²)_m = (−R;R²)∞ − Σ_{m>n} R^{m²}/(R²;R²)_m.
+
+Proof. 1/(R^{−2};R^{−2})_m = (−1)^m R^{m(m+1)}/(R²;R²)_m; (−1/R)^m/(R^{−2};R^{−2})_m = R^{m²}/(R²;R²)_m; Euler's Σ R^{m²}/(R²;R²)_m = (−R;R²)∞. ∎
+
+**The eigen-relations (the first proved in v39, Proposition T; the second verified, §4 line e).**
+
+  M·V₊(R̃) = ρ₊·V₊(R), ρ₊ = i·c(τ)·(R/R̃)^{1/6};  M·V₋(R̃) = ρ₋·V₋(R), ρ₋ = c(τ)·(R/R̃)^{1/6}.
+
+Below the axis c·c′ = −1, so ρ₊ρ₊′ = +1 and ρ₋ρ₋′ = −1: V₊ spans the (+1)-eigenspace of E = M·M′ and V₋ the (−1)-eigenspace. (The second relation should follow as in the proof of Proposition T, with (1, −i) in place of (1, i); not written out.) Above the axis the multipliers are λ₊ = c·(r̃/r)^{1/6} for μ₊ and λ₋ = i·λ₊ for μ₋ (v41), with c·c′ = +1. So ρ₋ is λ₊ and ρ₊ is λ₋, continued: free above ↔ rigid below.
+
+Writing N = n₊V₊(R) + n₋V₋(R) and G = g₊V₊(R) + g₋V₋(R), the continued law splits into
+
+  g₋ = n₋ + ρ₋·g₋′ (rigid: g₋ = ½(n₋ + ρ₋n₋′)),  g₊ = n₊ + ρ₊·g₊′ (free; solvable iff n₊ + ρ₊n₊′ = 0).
+
+---
+
+## 2. The rigid half
+
+For s = ε or ε′ let 𝔗_s(R) = −Σ_{n≥0} s_n·R^{−n(n+1)/2}·Σ_{m>n} R^{m²}/(R²;R²)_m; the inner sum is O(R^{(n+1)²}), so the series converges for |R| < 1. t = 𝔗_{ε′}, s₀ = 𝔗_ε:
+
+  t = −R − R⁴ + R⁷ + R¹¹ + R¹² + R¹³ + 2R¹⁴ + R¹⁵ + R¹⁶ + R¹⁷ + 2R¹⁸ + …,  s₀ = −R − 2R³ − R⁴ − 2R⁵ − 3R⁷ − 2R⁸ − 4R⁹ − 5R¹¹ − ….
+
+**Observation S1 (verified).** For Im τ < 0: n₋ + ρ₋·n₋′ = t(R), that is N + M·N′ = t(R)·V₋(R). The rigid component of every solution is g₋ = ½·t(R).
+
+- How it was found: the V₋-component of N + M·N′, sampled over one period of τ → τ + 2, is 2-periodic and has integer Fourier coefficients (to about R¹⁷), which are those of 𝔗_{ε′}.
+- By the Lemma, the termwise image of μ₊ is (−R;R²)∞·Σ ε′_n R^{−n(n+1)/2} + t(R). The first term is a divergent series; formally it is (−R;R²)∞·R^{1/8} times the theta function Σ_{m odd>0} (2/m)·r^{m²/8} at r = 1/R. Dropping it gives t.
+- The coefficients of t are small (|coefficient| ≤ 5 up to R³⁹), like those of μ₋ in v41.
+
+---
+
+## 3. The free half
+
+**The Mordell integrals lie in the free direction (verified, §4 lines p, m).** By Theorem 38 the two components of N, at (a, a₁) = (½, (1+τ)/2) and (½ + τ, (1+3τ)/2), contain μ(½), μ(τ/2) and, after the shift rule (M2), the same two again. Their coefficient vectors are
+
+  ν·b·r̂₀·(N_Q(−R), −R²·N_Q(−R³))ᵀ and ν·b·C_{−1}(a₁)·(N_Q(−R), −R²·N_Q(−R³))ᵀ,
+
+and (N_Q(−R), −R²N_Q(−R³)) = V₊(R)/(−R;R²)∞ by the two product formulas of §0 item 6 (power series, exact to R¹²⁰). So n₋ contains no Mordell integral.
+
+**Observation S2 (verified).** For Im τ < 0:
+
+  n₊ = ½·s₀(R) − ρ₊·½·s₀(R̃) + ½·R^{1/8}·(−R;R²)∞·k₂·Π₂(τ),  Π₂(τ) = ∫₀^{i∞} g₂(w)·(w − τ)^{−1/2} dw.
+
+**Corollary (derivation, given S1, S2).**
+
+- (i) R^{1/8}(−R;R²)∞ = R^{1/6}·𝔣(−τ) with Weber's function 𝔣(u) = e^{−πiu/24}·(−e^{πiu}; e^{2πiu})∞, and 𝔣(−1/u) = 𝔣(u) (classical; used in v36 §1). So for any function Y, the scalar s₁ = ½R^{1/8}(−R;R²)∞·Y satisfies s₁ − ρ₊s₁′ = ½R^{1/8}(−R;R²)∞·[Y − i·c·Y′].
+- (ii) Hence g₊ solves the free law if and only if g₊ = ½s₀(R) + ½R^{1/8}(−R;R²)∞·Y(τ) with Y(τ) − i·c(τ)·Y(−1/τ) = k₂·Π₂(τ). Together with S1 this is item 3 of the summary.
+- (iii) Put u = −τ (Im u > 0) and Ŷ(u) = Y(−u). Then i·c(τ) = −c(u), and the law reads Ŷ(u) + c(u)·Ŷ(−1/u) = k₂·∫₀^{i∞} g₂(w)(w + u)^{−1/2}dw. The character (−2/·) is odd and primitive modulo 8 with Gauss sum i√8, so by Lemma P1 (i) of v51 (modulus 8) g₂(−1/w) = (−iw)^{3/2}·g₂(w): the hypothesis of Proposition P7 with ρ = −1. Therefore:
+  - the right side N₂(u) satisfies N₂(u) = c(u)·N₂(−1/u) (from Proposition P7 (ii) at u and at −1/u, with c·c′ = 1: N₂ + c·ρ·N₂′ = 0). With (i) this is 𝔶 + i·c(τ)·𝔶′ = 0 for 𝔶 = k₂Π₂, hence n₊ + ρ₊n₊′ = ½s₀(1 − ρ₊ρ₊′) = 0: **Observation T of v39** (the solvability of the continued law);
+  - Ŷ_nh(u) = k₂·∫_{−ū}^{i∞} g₂(w)(w + u)^{−1/2}dw is a non-holomorphic solution, and the holomorphic solutions are the mock modular forms of weight ½ with shadow g₂ and this law;
+  - on the other side of its own axis (Im u < 0, that is τ above the axis) the unique solution is the Eichler integral k₂·∫_{−u}^{−u+i∞} g₂(w)(w + u)^{−1/2}dw = Σ_{m odd>0} (−2/m)·e^{−πim²u/8} = r^{1/8}·Σ_{n≥0} ε_n·r^{n(n+1)/2} (termwise: k₂·e^{πi/4}·√8 = 1).
+
+Remarks.
+
+- **The picture.** Above the axis μ₋ = ϑ_ε(r)/(−r;r²)∞ − (tails) with the false theta function ϑ_ε = Σ ε_n r^{n(n+1)/2}, and μ₊ = ϑ_{ε′}(r)/(−r;r²)∞ − (tails) with the theta function ϑ_{ε′} (v41 §3). Below the axis the tails become s₀ and t, the prefactor becomes (−R;R²)∞, ϑ_{ε′} becomes 0 and ϑ_ε becomes its mock partner. A true theta function has no other side; a false theta function has a mock one, determined up to modular forms. That is why the sign twist is "half rigid, half free" below the axis.
+- **g₂ and η.** By Jacobi's identity g₂(w) = e^{−πi/8}·η((w + 1)/2)³ (checked numerically). The Mordell integrals μ(½) and μ(τ/2) of Theorem 38 are period integrals of ½η³ and of a second image of η³ (v55 §4.1); Π₂ is their combination along V₊.
+- **Periodicity.** t, s₀ and V_± are functions of R. For G to be a function of R one needs Y(τ + 2) = e^{πi/4}·Y(τ), the behaviour of the false theta function Σ (−2/m)r^{m²/8}. With this and a growth condition at the cusps the family of v39 becomes small; whether it becomes a single function was not examined.
+- **Compared with v38–v53.** For the classical pairs the other side is a false theta function because the function inside is mock. Here the function inside is a product-type expression with a theta part and a false theta part, and each part goes its own way.
+
+---
+
+## 4. Numerics (`psi_star/v57/run_log.txt`, 22 digits; τ = 0.3 − 0.6i, −0.2 − 0.5i, 0.7 − 0.9i)
+
+| line | check | result |
+|---|---|---|
+| p | the two product formulas and A₁B₀ + A₀B₁ = 2, as power series | exact to R¹²⁰ |
+| e | M·V₊(R̃) − ρ₊V₊(R), M·V₋(R̃) − ρ₋V₋(R); trace E, det E + 1 | ≤ 3·10⁻²²; ≤ 6·10⁻²⁰ |
+| r | Observation S1: the V₊-component of N + M·N′, and its V₋-component minus t(R) | ≤ 5·10⁻²³; ≤ 3·10⁻²³ |
+| m | the V₋-components of the two coefficient vectors of the Mordell integrals, relative | ≤ 6·10⁻²⁴ |
+| f | Observation S2: both sides; the constant e^{−πi/4}/(2√2) = (1 − i)/4 recovered to 16 digits | ≤ 10⁻²³ |
+| s | the law G = N + M·G′ for the solution with Y_nh, two τ | ≤ 3·10⁻²³ |
+
+In lines e, r, f a fourth run at τ = 0.3 − 0.6i takes N and M from the quadratures of v39 instead of the formulas of v55, v56, with the same results (≤ 2·10⁻²²). At τ = 0.3 − 0.6i: t = −0.08881509020435674 + 0.1225247670167854i.
+
+---
+
+## 5. Open
+
+1. **Proofs** of S1, S2 and of the second eigen-relation. S1 says that a combination of bilinear series in R and R̃ is a function of R alone; a proof from Theorem 38 needs the identities behind it.
+2. **An explicit Y.** A classical mock theta function with shadow e^{−πi/8}η((w+1)/2)³ and the law of Corollary (iii); and whether periodicity and growth at the cusps single one out.
+3. **ψ₁\*** (type y = −q, z = −1): its formula is ψ₁\* = P·[J − I·u(−p) + p·I·v(−p)] (v39 §1). With the other sides of u, v from here and Theorems 37, 38, its other side can be written down; not done.
+4. **Above the axis:** the same splitting suggests that r^{1/6}μ₊ is a mock modular form up to the modular form Σ (2/m)r^{m²/8}/𝔣(τ); its shadow was not determined (a first guess, the Mordell integral ∫ e^{πiτs²}/cosh(πs) ds times a Weber function, fails: it has the wrong symmetry at τ = i).
+5. Unchanged: v56 §4 items 2–4.
+
+---
+
+## 6. Scripts (`psi_star/v57/`)
+
+- `w1_twist.py [p e r m f s] [quad]`: all checks of §4. 12 minutes with `quad`.
+- `run_log.txt`: the complete output. `README.md`: requirements, and how t(R) was found.

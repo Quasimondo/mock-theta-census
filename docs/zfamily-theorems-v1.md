@@ -114,6 +114,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **Proposition P7 and Theorem 35 (v53).** If the remainder of an S-law of weight ½ is a period integral k·∫₀^{i∞}h(w)(w + u)^{−1/2}dw of a weight-3/2 theta vector, the unique solution below the axis is k·∫_{−u}^{i∞}h(w)(w + u)^{−1/2}dw (proved). The kernel integrals of the type y = −q are M(x) = 2κJ₀·∫₀^{i∞}g^{AB}(z)(z + 4x)^{−1/2}dz (Lemma P6; given Theorem 17). The other sides: (χ₀ − 2, χ₁) ↦ −(3/2)(A(Q), Q·B(Q)) (unique solution of the continued law; given the quoted law of χ₀, χ₁), (F₀ − 1, F₁) ↦ −½(A(Q), Q·B(Q)) (by Ramanujan's relations), (f₀, f₁) ↦ (A(Q²), Q·B(Q²)) (from the formula of the family; given Theorems 16, 17). At order 3 the same principle gives f ↦ 2ψ(Q) with Rogers' false theta function, which is also the outside value of a q-series for f; the defining q-series of χ₀, χ₁ give 2/3 of the law's values outside (v54; not part of this document).
 - **Theorem 37 (v55; proved for the integrals along the line where the q-side variable has modulus 1).** For Im x < 0 and every a: J(a/b) = b·{N_Q(1/z)·[r₀μ(a) + C(a)μ(a − ½) + E(a)] + r₀𝒬₀(a) + C(a)𝒬₁(a)} and I(a/b) = b·{N_Q(1/z)·[C″(a)μ(a − ½) + E″(a)] + C″(a)𝒬₁(a)}, with N_Q(v) = ΣQ^{j²}vʲ/(Q;Q)ⱼ, the Mordell integral μ(c) = ∫e^{−πixs²+2πcs}/(1 + e^{2πs})ds, and explicit series in P (r₀, C, C″, E, E″) and in Q (𝒬₀, 𝒬₁). For real a the Mordell integrals are period integrals of theta functions with characteristic a.
 - **Theorem 38 (v56; proved likewise).** The same for the kernel integral J(a₁/b; w̃) of the family with two Jacobi variables (general y, in particular y = ∓q^{1/2}): N_Q(1/z₁)·[r̂₀μ(a) + C_{w̃}(a₁)μ(a₁ − ½) + E_{w̃}(a₁)] plus explicit series. So every entry of the matrix of state integrals is explicit below the axis. Corollaries: the kernel integral is a combination of two state integrals with quotients of series as coefficients, plus series; two neighbouring state integrals satisfy one linear relation. At the classical point of (φ₀, φ₁) the formula reproduces the false theta form of Theorem 33 (numerically). For |q| > 1 there is no function of z with the functional equation of F (Lemma U0), so for general z the object on the other side is this matrix, not a function F(z).
+- **The sign twist at the fixed point below the axis (v57; verified to 10⁻²³, not proved).** The continued law of the pair (u, v) of v39 splits along V₋(R) and V₊(R), the termwise images under r → 1/R of the free and the rigid direction above the axis. The rigid component of every solution is ½t(R)V₋(R), t(R) = −Σ ε′_n R^{−n(n+1)/2}Σ_{m>n} R^{m²}/(R²;R²)_m = −R − R⁴ + R⁷ + …. The free component is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y(τ)]V₊(R), where s₀ is the same series with the signs ε and Y is any mock modular form of weight ½ (in −τ) with shadow g₂ = Σ m(−2/m)e^{πim²w/8}; its Eichler integral is the false theta function Σ ε_n r^{n(n+1)/2} that leads μ₋. So the other side is the termwise image of w = ½μ₊d₊ + ½μ₋d₋ with the theta part sent to 0 and the false theta part to its mock partner; the freedom found in v39 is that of a mock partner.
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -174,7 +175,7 @@ For 0 < a < 1 the three terms of Theorem Z behave like the three sectors of ψ�
    - Theorem 28 combines the fixed point with Proposition M of v24, or with the laws of ψ₀, ψ₁ (v36).
    - Theorem 29 applies Theorem 26 along the word of Lemma W2 (v37 §1–§2).
    - Theorem 30 reduces to Lemma U of v31 via Lemma C (v37 §4).
-9. **Part 11 → Proposition X, Propositions H, G′, P7, Theorems 31, 33–35, 37, 38.**
+9. **Part 11 → Proposition X, Propositions H, G′, P7, Theorems 31, 33–35, 37, 38; Observations S1, S2 (numerical).**
    - Proposition X uses 𝒮² = 1 and the sign of the square roots below the axis (v38 §1).
    - Theorem 33 uses the Mordell form of Theorem 28 (ii), the partial fractions of 1/cosh (Lemma P2), three finite identities in ℚ(e^{2πi/240}) and Cauchy's theorem (v51 §1–§3); Corollary A adds the Lawrence–Zagier computation (Lemma P3) and Proposition X.
    - Theorem 34 uses Theorem 17 with Corollary C of v51, the continuation of the period integral across its cut (Lemma P5) and the law of g^{AB} under z → −4/z (Lemma P4, one more finite identity) (v52 §1–§2).
@@ -233,7 +234,7 @@ See `docs/referee-questions-v1.md` §7.
   - The cocycle property of Ω_g for general y, which needs Lemma U for general y.
   - C < 0, and the exact domains for general y.
   - Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1.
-  - Below the axis for general z: all entries of the matrix of state integrals are explicit (Theorems 37, 38); which finite sets of points close under the continued law, and their solutions, is open (the sign twist first).
+  - Below the axis for general z: all entries of the matrix of state integrals are explicit (Theorems 37, 38); the sign twist at the fixed point is described in v57 (numerically); proofs, an explicit mock partner, and other finite sets of points closed under the law are open.
   - A normalisation that singles out one solution for the sign twist below the axis, and the identification of μ₊ (v39–v41).
   - Whether the half of Theorem 32 is in the literature.
   - Error bounds that would turn the OE(n) formulas into theorems; the selection rule; the dual factor at roots of even order (numerical at N = 2, 4, 6, 8); why q = −1 and q = 1 differ; whether the sum can be made an exact formula (v48 §10, v49 §8).
@@ -1702,9 +1703,9 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38)
+## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis)
 
-Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56, at the end of this part, evaluate the kernel integrals of all types and the state integrals below the axis for general z. For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
+Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56 evaluate the kernel integrals of all types and the state integrals below the axis for general z. v57, at the end of this part, uses these entries for the sign twist at the fixed point: an explicit rigid half and a free half that is the mock partner of a false theta function (numerical). For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
 *From `docs/addendum-v38.md`, §1–§5; text unchanged.*
 
@@ -2538,6 +2539,72 @@ So the two state integrals in the formula of Theorem Z satisfy one linear relati
 **Correction to v55 §0 items 4, 5 and §4.3.** The presence of a Mordell integral with a non-zero coefficient says nothing about the kind of function the whole expression is: the example above is a combination of false theta functions, and by Corollary E the Mordell integrals μ(a₁ − ½), μ(a) are state integrals up to explicit series. The sentences of v55 that concluded "no false theta function unless z ∈ q^ℤ" and "it cannot cancel" (for the sign twist) are withdrawn; v55 has been edited accordingly, with a note at its top. What stands: the formula of Theorem 37; the fact that μ(a) enters the bracket of Theorem Z through J only; and the identity (★), which is true as an identity of power series to q²⁰⁰ whatever its interpretation.
 
 **What the question can mean.** Lemma U0 of v31: for |q| > 1 a Laurent series y(z) with y(z) − zq·y(zq) − zq²·y(zq²) = c exists only for c = 0, y = 0. So on the other side of the axis there is no function of z with the functional equation of F(z). What continues is the matrix of state integrals (v30, v31, v35), and Theorems 37, 38 give all its entries below the axis in closed form: Rogers–Ramanujan-type sums in Q with a Jacobi variable, series in P, and Mordell integrals in the Jacobi variables, tied together by Corollaries E and F. At a classical point the Jacobi variable is tied to x, finitely many functions close under a law, and the law has a unique solution below the axis (v38, v51–v53); that is where "the other side" is a function.
+
+*From `docs/addendum-v57.md`, §1–§3; text unchanged.*
+
+### [v57 §1] The two directions
+
+**Lemma (proved).** For a sum S(t) = Σ s_m t^{m(m+k)/2}/(t²;t²)_m, the series obtained by putting t = 1/R in every term is Σ (−1)^m s_m R^{m(m+2−k)/2}/(R²;R²)_m; and (−1)^m ε_m = ε′_m. Hence, term by term,
+
+  A₁(1/R) = B₁(R), B₁(1/R) = A₁(R), A₂(1/R) = B₀(R), A₃(1/R) = A₀(R),  d₊ ↦ V₋(R) := (B₁(R), −R·B₀(R))ᵀ,  d₋ ↦ V₊(R) := (A₁(R), R·A₀(R))ᵀ,
+
+and T_n ↦ Σ_{m=0}^{n} R^{m²}/(R²;R²)_m = (−R;R²)∞ − Σ_{m>n} R^{m²}/(R²;R²)_m.
+
+Proof. 1/(R^{−2};R^{−2})_m = (−1)^m R^{m(m+1)}/(R²;R²)_m; (−1/R)^m/(R^{−2};R^{−2})_m = R^{m²}/(R²;R²)_m; Euler's Σ R^{m²}/(R²;R²)_m = (−R;R²)∞. ∎
+
+**The eigen-relations (the first proved in v39, Proposition T; the second verified, §4 line e).**
+
+  M·V₊(R̃) = ρ₊·V₊(R), ρ₊ = i·c(τ)·(R/R̃)^{1/6};  M·V₋(R̃) = ρ₋·V₋(R), ρ₋ = c(τ)·(R/R̃)^{1/6}.
+
+Below the axis c·c′ = −1, so ρ₊ρ₊′ = +1 and ρ₋ρ₋′ = −1: V₊ spans the (+1)-eigenspace of E = M·M′ and V₋ the (−1)-eigenspace. (The second relation should follow as in the proof of Proposition T, with (1, −i) in place of (1, i); not written out.) Above the axis the multipliers are λ₊ = c·(r̃/r)^{1/6} for μ₊ and λ₋ = i·λ₊ for μ₋ (v41), with c·c′ = +1. So ρ₋ is λ₊ and ρ₊ is λ₋, continued: free above ↔ rigid below.
+
+Writing N = n₊V₊(R) + n₋V₋(R) and G = g₊V₊(R) + g₋V₋(R), the continued law splits into
+
+  g₋ = n₋ + ρ₋·g₋′ (rigid: g₋ = ½(n₋ + ρ₋n₋′)),  g₊ = n₊ + ρ₊·g₊′ (free; solvable iff n₊ + ρ₊n₊′ = 0).
+
+---
+
+### [v57 §2] The rigid half
+
+For s = ε or ε′ let 𝔗_s(R) = −Σ_{n≥0} s_n·R^{−n(n+1)/2}·Σ_{m>n} R^{m²}/(R²;R²)_m; the inner sum is O(R^{(n+1)²}), so the series converges for |R| < 1. t = 𝔗_{ε′}, s₀ = 𝔗_ε:
+
+  t = −R − R⁴ + R⁷ + R¹¹ + R¹² + R¹³ + 2R¹⁴ + R¹⁵ + R¹⁶ + R¹⁷ + 2R¹⁸ + …,  s₀ = −R − 2R³ − R⁴ − 2R⁵ − 3R⁷ − 2R⁸ − 4R⁹ − 5R¹¹ − ….
+
+**Observation S1 (verified).** For Im τ < 0: n₋ + ρ₋·n₋′ = t(R), that is N + M·N′ = t(R)·V₋(R). The rigid component of every solution is g₋ = ½·t(R).
+
+- How it was found: the V₋-component of N + M·N′, sampled over one period of τ → τ + 2, is 2-periodic and has integer Fourier coefficients (to about R¹⁷), which are those of 𝔗_{ε′}.
+- By the Lemma, the termwise image of μ₊ is (−R;R²)∞·Σ ε′_n R^{−n(n+1)/2} + t(R). The first term is a divergent series; formally it is (−R;R²)∞·R^{1/8} times the theta function Σ_{m odd>0} (2/m)·r^{m²/8} at r = 1/R. Dropping it gives t.
+- The coefficients of t are small (|coefficient| ≤ 5 up to R³⁹), like those of μ₋ in v41.
+
+---
+
+### [v57 §3] The free half
+
+**The Mordell integrals lie in the free direction (verified, §4 lines p, m).** By Theorem 38 the two components of N, at (a, a₁) = (½, (1+τ)/2) and (½ + τ, (1+3τ)/2), contain μ(½), μ(τ/2) and, after the shift rule (M2), the same two again. Their coefficient vectors are
+
+  ν·b·r̂₀·(N_Q(−R), −R²·N_Q(−R³))ᵀ and ν·b·C_{−1}(a₁)·(N_Q(−R), −R²·N_Q(−R³))ᵀ,
+
+and (N_Q(−R), −R²N_Q(−R³)) = V₊(R)/(−R;R²)∞ by the two product formulas of §0 item 6 (power series, exact to R¹²⁰). So n₋ contains no Mordell integral.
+
+**Observation S2 (verified).** For Im τ < 0:
+
+  n₊ = ½·s₀(R) − ρ₊·½·s₀(R̃) + ½·R^{1/8}·(−R;R²)∞·k₂·Π₂(τ),  Π₂(τ) = ∫₀^{i∞} g₂(w)·(w − τ)^{−1/2} dw.
+
+**Corollary (derivation, given S1, S2).**
+
+- (i) R^{1/8}(−R;R²)∞ = R^{1/6}·𝔣(−τ) with Weber's function 𝔣(u) = e^{−πiu/24}·(−e^{πiu}; e^{2πiu})∞, and 𝔣(−1/u) = 𝔣(u) (classical; used in v36 §1). So for any function Y, the scalar s₁ = ½R^{1/8}(−R;R²)∞·Y satisfies s₁ − ρ₊s₁′ = ½R^{1/8}(−R;R²)∞·[Y − i·c·Y′].
+- (ii) Hence g₊ solves the free law if and only if g₊ = ½s₀(R) + ½R^{1/8}(−R;R²)∞·Y(τ) with Y(τ) − i·c(τ)·Y(−1/τ) = k₂·Π₂(τ). Together with S1 this is item 3 of the summary.
+- (iii) Put u = −τ (Im u > 0) and Ŷ(u) = Y(−u). Then i·c(τ) = −c(u), and the law reads Ŷ(u) + c(u)·Ŷ(−1/u) = k₂·∫₀^{i∞} g₂(w)(w + u)^{−1/2}dw. The character (−2/·) is odd and primitive modulo 8 with Gauss sum i√8, so by Lemma P1 (i) of v51 (modulus 8) g₂(−1/w) = (−iw)^{3/2}·g₂(w): the hypothesis of Proposition P7 with ρ = −1. Therefore:
+  - the right side N₂(u) satisfies N₂(u) = c(u)·N₂(−1/u) (from Proposition P7 (ii) at u and at −1/u, with c·c′ = 1: N₂ + c·ρ·N₂′ = 0). With (i) this is 𝔶 + i·c(τ)·𝔶′ = 0 for 𝔶 = k₂Π₂, hence n₊ + ρ₊n₊′ = ½s₀(1 − ρ₊ρ₊′) = 0: **Observation T of v39** (the solvability of the continued law);
+  - Ŷ_nh(u) = k₂·∫_{−ū}^{i∞} g₂(w)(w + u)^{−1/2}dw is a non-holomorphic solution, and the holomorphic solutions are the mock modular forms of weight ½ with shadow g₂ and this law;
+  - on the other side of its own axis (Im u < 0, that is τ above the axis) the unique solution is the Eichler integral k₂·∫_{−u}^{−u+i∞} g₂(w)(w + u)^{−1/2}dw = Σ_{m odd>0} (−2/m)·e^{−πim²u/8} = r^{1/8}·Σ_{n≥0} ε_n·r^{n(n+1)/2} (termwise: k₂·e^{πi/4}·√8 = 1).
+
+Remarks.
+
+- **The picture.** Above the axis μ₋ = ϑ_ε(r)/(−r;r²)∞ − (tails) with the false theta function ϑ_ε = Σ ε_n r^{n(n+1)/2}, and μ₊ = ϑ_{ε′}(r)/(−r;r²)∞ − (tails) with the theta function ϑ_{ε′} (v41 §3). Below the axis the tails become s₀ and t, the prefactor becomes (−R;R²)∞, ϑ_{ε′} becomes 0 and ϑ_ε becomes its mock partner. A true theta function has no other side; a false theta function has a mock one, determined up to modular forms. That is why the sign twist is "half rigid, half free" below the axis.
+- **g₂ and η.** By Jacobi's identity g₂(w) = e^{−πi/8}·η((w + 1)/2)³ (checked numerically). The Mordell integrals μ(½) and μ(τ/2) of Theorem 38 are period integrals of ½η³ and of a second image of η³ (v55 §4.1); Π₂ is their combination along V₊.
+- **Periodicity.** t, s₀ and V_± are functions of R. For G to be a function of R one needs Y(τ + 2) = e^{πi/4}·Y(τ), the behaviour of the false theta function Σ (−2/m)r^{m²/8}. With this and a growth condition at the cusps the family of v39 becomes small; whether it becomes a single function was not examined.
+- **Compared with v38–v53.** For the classical pairs the other side is a false theta function because the function inside is mock. Here the function inside is a product-type expression with a theta part and a false theta part, and each part goes its own way.
 
 ---
 

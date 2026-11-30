@@ -1,0 +1,24 @@
+$ python3 w1_twist.py p e r m f s quad
+22 digits
+(p) to R^120:  A1 = (-R;R^2) N_Q(-R): True;  A0 = -R (-R;R^2) N_Q(-R^3): True;  A1 B0 + A0 B1 = 2: True
+(e) |M V+(Rt) - rho+ V+(R)|, |M V-(Rt) - rho- V-(R)|, |trace E|, |det E + 1|:
+   tau = (0.3 - 0.6j): 9.54e-23, 2.75e-22, 5.5e-21, 7.04e-21
+   tau = (-0.2 - 0.5j): 2.18e-22, 1.35e-22, 1.91e-22, 1.99e-22
+   tau = (0.7 - 0.9j): 1.32e-23, 8.05e-23, 3.72e-20, 5.18e-20
+   tau = (0.3 - 0.6j): 5.29e-23, 1.22e-22, 1.34e-22, 1.43e-22  (N, M by the quadratures of v39)
+(r) the rigid half: N + M N' = x+ V+ + x- V-;  |x+|, x-, |x- - t(R)|:
+   tau = (0.3 - 0.6j): 3.3e-23, (-0.08881509020435674 + 0.1225247670167854j), 1.08e-23
+   tau = (-0.2 - 0.5j): 4.34e-23, (-0.1666724747320252 - 0.1233021330298546j), 2.5e-23
+   tau = (0.7 - 0.9j): 1.4e-23, (0.03478593773102863 + 0.04787229649399895j), 9.15e-24
+   tau = (0.3 - 0.6j): 7.09e-24, (-0.08881509020435674 + 0.1225247670167854j), 7.62e-25  (N, M by the quadratures of v39)
+(m) V- components of the coefficient vectors of mu(1/2) and mu(tau/2) in N (relative to the V+ components):
+   tau = (0.3 - 0.6j): 3.47e-24, 4.68e-24
+   tau = (-0.2 - 0.5j): 4.53e-24, 5.45e-24
+(f) the free half: n+ - [s0(R)/2 - rho+ s0(Rt)/2] against (1/2) R^(1/8) (-R;R^2)_inf k2 Pi2(tau);  also 2 R^(-1/8) (...) /((-R;R^2)_inf Pi2):
+   tau = (0.3 - 0.6j): (0.28655397856101 - 0.098490912402926j), difference 9.93e-24, ratio (0.25 - 0.25j)
+   tau = (-0.2 - 0.5j): (0.33990861536577 + 0.092707079006869j), difference 6.62e-24, ratio (0.25 - 0.25j)
+   tau = (0.7 - 0.9j): (0.18634668724338 - 0.10115091819716j), difference 7.4e-24, ratio (0.25 - 0.25j)
+   tau = (0.3 - 0.6j): (0.28655397856101 - 0.098490912402926j), difference 7.4e-24, ratio (0.25 - 0.25j)  (N, M by the quadratures of v39)
+(s) the law G = N + M G' for G = (t/2) V- + (1/2)[s0 + R^(1/8) (-R;R^2)_inf Ynh] V+:
+   tau = (0.3 - 0.6j): |G - N - M G'| = 2.37e-23
+   tau = (-0.2 - 0.5j): |G - N - M G'| = 1.42e-23
