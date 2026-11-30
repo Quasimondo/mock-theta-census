@@ -36,6 +36,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | F. Garvan, H. Nath, *2- and 3-dissections of second-, sixth-, and eighth-order mock theta functions*, arXiv:2603.24646 | Fable, v63 (page reader): the 2-dissection of B | |
 | X. Cai, E. H. Liu, O. X. M. Yao, *Some identities on the second order mock theta functions*, arXiv:2601.01848 | Fable, v63 (page reader): Appell–Lerch forms of A, B, μ quoted from Hickerson–Mortenson | |
 | arXiv:2112.13482 | Fable, v63, v64 (page reader): the Lambert series (AL) of μ, used by Theorem 48 | (AL) checked to q³⁰⁰ by Fable and Opus |
+| S. Garoufalidis, D. Zagier, *Knots and their related q-series*, SIGMA 19 (2023) 082, arXiv:2304.09377 | Opus, 30 Nov: §2–§4 (PDF from Mario); `psi_star/knot/README.md` | the 4₁ series G₀, G₁ and descendants; ψ₁\*, ψ₀\*, f₁\*, f₀\* are not in their span within the tested space (Laurent-polynomial coefficients of degree ≤ 4, at q and q², eta prefactors) |
 | L. Wang, *Parity of coefficients of mock theta functions*, arXiv:2007.03664 | Opus: §5 read online for `related-arithmetic.md` §4 | not uploaded; arXiv is open |
 
 ## 2. Wanted
@@ -51,7 +52,6 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 
 | # | reference | what depends on it | what reading it settles |
 |---|---|---|---|
-| B1 | S. Garoufalidis, D. Zagier, *Knots and their related q-series* | whether ψ₁\* is one of the weight-½ q-series attached to 4₁ (`psi_star/knot/README.md`; README Open questions) | the identification of the family with a known quantum invariant. **Most valuable item.** |
 | B2 | R. Lawrence, D. Zagier, *Modular forms and quantum invariants of 3-manifolds*, Asian J. Math. 3 (1999) | the false theta pair A, B of v38 (attributed from memory) | that A, B are the Lawrence–Zagier functions of the Poincaré sphere, normalisation included |
 | B3 | the asymptotics of the Kashaev invariant of 4₁ (e.g. Andersen–Hansen) | the figure-eight corollary of v18, v20 (quoted from memory) | the constant 3^{−1/4} and the error term as printed |
 | B4 | G. E. Andrews, J. Jiménez-Urroz, K. Ono, *q-series identities and values of certain L-functions*, Duke Math. J. 108 (2001); Zagier's identity for η | v41 §5, v42: comparison of the weighted sums of tails with the classical ones (from memory) | whether the weighted sums of v41 are known |

@@ -37,3 +37,12 @@ mention, and the recipe applies verbatim:
   with value −S̄ the first correction is **1/4 + i/(18√3)**, exactly the growing-sector constant measured in
   addendum-v3 §5.3 and rechecked in `psi_star/v3/check_law.py`; the other gives its conjugate, the decaying sector of
   addendum-v5 §5. So ψ₁*'s perturbative series are the Garoufalidis–Zagier Φ-series of a rank-1 generalized Nahm sum.
+
+## The 4₁ descendants of Garoufalidis–Zagier (`gz_descendants.py`, `gz_controls.py`; Claude Opus, 30 Nov 2026)
+
+Garoufalidis–Zagier, *Knots and their related q-series*, SIGMA 19 (2023) 082, arXiv:2304.09377 (PDF from Mario), §2–§4: the 4₁ knot has two q-series G₀ = Σ(−1)ⁿq^{n(n+1)/2}/(q;q)ₙ², G₁ = Σ(−1)ⁿq^{n(n+1)/2}/(q;q)ₙ²·(E₁ + 2Σ_{j≤n}(1+q^j)/(1−q^j)) with 2i(q̃/q)^{1/24}Z_{4₁}(τ) = τ^{1/2}G₁(q)G₀(q̃) − τ^{−1/2}G₀(q)G₁(q̃) (their (2.11)), and descendants G_j^{(m)} (§4.1: q^{n(n+1)/2+mn} in the summand, 2m added in G₁) with y_{m+1} − (2 − q^m)y_m + y_{m−1} = 0 and det w_m = 2. By the recursion every descendant is a Laurent-polynomial combination of G_j^{(0)}, G_j^{(1)}.
+
+- **Controls** (`gz_controls.py`, log `gz_controls_log.txt`): G₀, G₁ and Ind₄₁ = G₀G₁ agree with the coefficients printed in (2.4), (2.9), (2.13); the recursion (4.1) holds for j = 0, 1; det w₀ = 2; the search below finds the known relations for G₀^{(2)}(q) and G₁^{(2)}(q²). (Reading note: in the text extraction (q;q)ₙ² looks like (q;q)_{2n}; the page image settles it.)
+- **Search** (`gz_descendants.py 1000 4 [0|1]`, log `gz_descendants_log.txt`): relations p₀(q)·T(q) = Σ_k p_k(q)·B_k(q^s) with Laurent polynomials of degree ≤ 4, B_k = G_j^{(m)}(q^s), j, m ∈ {0, 1}, s ∈ {1, 2} (72 independent columns), T = ψ₁\*, ψ₀\*, f₁\*, f₀\* times (q;q)^a(q²;q²)^b(q⁴;q⁴)^c, a, b, c ∈ {−2, …, 2}, on 1000 coefficients, modulo 1000003 and 999983: **no relation.**
+
+Reading: within this space ψ₁\* is not a 4₁ q-series. s = 2 is the natural scale (ψ₁\*(e^{2πi/X}) grows like the Kashaev invariant at N = X/2), and the eta factors cover the extra real part π²/3 in ψ₁\*'s exponent. Not ruled out: coefficients that are not Laurent polynomials (theta functions, q^{1/2}-powers), higher degree, other manifolds with the same volume and trace field ℚ(√−3) (the figure-eight sister m003 is the obvious one), and a relation at the level of the asymptotic series only. A test of the last: ψ₁\*'s perturbative series to several orders against the span of GZ's Φ (aⱼ = 1, 11, 697, …) and Ψ (bⱼ = −1, 37, 1511, …); `gz_recipe.py` gives only the first order.

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/claude/mock-theta-census/psi_star/knot/gz_controls.py", line 5, in <module>
+    src = open('gz_descendants.py').read()
+          ~~~~^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'gz_descendants.py'
