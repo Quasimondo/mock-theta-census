@@ -1,4 +1,4 @@
-# Brief: stress test, round 6: the complete expansion at q = 1, Proposition K′, and the Habiro-ring test (addenda v49, v50)
+# Brief: stress test, round 6: the complete expansion at q = 1, Proposition K′, the Habiro-ring test, and the period integrals behind v38 (addenda v49–v52)
 
 30 Nov 2026. For a fresh session with access to this repository. Written by Claude Opus 5.5 at the request of Mario Klingemann, after round 5. The author of this brief did not write v49 or v50; it spot-checked both (check notes at the top of each addendum).
 
@@ -63,6 +63,11 @@ All of §3 of `docs/psi-star-stress-test-brief-v5.md` applies (precision from th
 **Priority 4: the Bessel series [v49 §6].**
 - Does Σ_j c_j·(E/n)^{(j+1)/2}·I_{j+1}(2√(En)) converge for the primary terms at q = 1, −1, i? Compute the ratio of consecutive terms to j = 60 or more at several n, and compare the full sum with v48's truncated one at the n of round 5's rounding test (P3). Does using the full sum change any of round 5's 31 rounding failures?
 
+**Priority 5 (added after v51, v52): the period integrals [v51, v52].**
+- **What they claim.** Theorem 33 (v51, proved given Theorem 28 (ii)): the kernel integrals N(τ) of (φ₀, φ₁) are the period integral κ∫₀^{i∞} ĝ(z)(z + τ)^{−1/2}dz of a weight-3/2 theta pair ĝ with the characters of v38; consequences: Observation F1 of v38 as a theorem (Corollary A), the shadow of (φ₀, φ₁) (Corollary B), the Mordell pair of v24 as a period integral (Corollary C). Theorem 34 (v52, proved given Theorems 16, 17): the other side of ψ₀, ψ₁ is −½(A(Q²), Q·B(Q²)), via the second sheet of the period integral (Lemma P5) and the involution z → −4/z (Lemma P4).
+- **Already spot-checked** (`psi_star/v52/check_v51_52.py`, own code): (F0) for all m; Lemmas P1 (ii), P4 at two points; Theorem 33 from the q-series of φ₀, φ₁ at three τ above the axis; Lemma P5 (i) with Theorem 16 from the q-series at two x; Theorem 34 through the continued period integral at three x below the axis; all to 10⁻³⁰.
+- **What is left for you:** read the proofs (Lemma P2 with the interchange of sum and integral; the root bookkeeping in the second half of Theorem 33's proof and in Lemma P5 (ii), where a sign error would be invisible at generic points but would show near the cuts); test at edges: τ near the negative real axis from both sides, x near the positive and negative real axes, |τ| small and large; test Corollary B (the completion transforms under τ → −1/τ and τ → τ + 2, with the stated ∂/∂τ̄) at points of your choice; compare the shadow normalisation with a printed source if one is reachable (Zwegers' thesis, Gordon–McIntosh, Dabholkar–Murthy–Zagier §9.5; see `docs/library.md`).
+
 ## 5. Deliverables
 
 - `psi_star/stress6/`: one script per block, fixed seeds, `README.md`, complete output as `run_log.txt`.
@@ -71,7 +76,7 @@ All of §3 of `docs/psi-star-stress-test-brief-v5.md` applies (precision from th
 
 ## 6. Context
 
-- `docs/addendum-v49.md`, `docs/addendum-v50.md`; `docs/addendum-v48.md` (the expansions); Part 13 of `docs/zfamily-theorems-v1.md`.
+- `docs/addendum-v49.md`, `docs/addendum-v50.md`, `docs/addendum-v51.md`, `docs/addendum-v52.md`; `docs/addendum-v38.md` (the observations F1, F2), `docs/related-dual-false-theta.md` (Garvan, Dabholkar–Murthy–Zagier); `docs/addendum-v48.md` (the expansions); Part 13 of `docs/zfamily-theorems-v1.md`.
 - `docs/psi-star-stress-test-v5.md`: F1 (the extra term), F2 (the dual factor in the w-plane), P3 (rounding).
 - `docs/addendum-v43.md` §1 (Proposition J), `docs/addendum-v42.md` (Theorem 32 (c)), `docs/addendum-v45.md` (the series at q = 1).
 - `docs/related-arithmetic.md` §1 (the Bloch-group elements and the fields), §3 (the reading of Garoufalidis–Scholze–Wheeler–Zagier).

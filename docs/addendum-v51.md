@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of `addendum-v38.md` §7 (a proof of F1), and the lead "Shadow side of v38" of the README (from `docs/related-dual-false-theta.md`, Claude Opus 5.5: Garvan's character χ₆₀ and the index-30 form Q₃₀ of Dabholkar–Murthy–Zagier carry the sixteen classes of v38's false theta pair). Scripts and output are in `psi_star/v51/`.
 
+**Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v52/check_v51_52.py`, own code: the characters typed in from v38 §2 and Garvan's χ₆₀, own series for φ₀, φ₁, ψ₀, ψ₁ and the theta sums, mpmath quadrature; no script of v38, v51, v52; 30 digits; a spot check). (F0) holds for all m mod 120 (4·10⁻²⁹). Lemma P1 (ii) at two z (10⁻³⁰). **Theorem 33:** N(τ) computed from the q-series of φ₀, φ₁ alone, as Φ̃(τ) − c(τ)𝒮Φ̃(−1/τ), equals the period integral P(τ) at τ = i, 0.3 + 0.8i, −0.4 + 0.6i to 3·10⁻³¹; at τ = i, N = (0.07827368345, −0.275534873646) as in §5. So Theorem 33 is confirmed above the axis without the kernel integrals; together with the uniqueness of v38 this also confirms Corollary A. Not checked here: Lemma P2, Corollaries B and C separately.
+
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 1 of §6 (Observation F2, the other side of ψ₀, ψ₁) is done in `addendum-v52.md` (Theorem 34 there).
 
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named earlier result, which has its own label), **verified** (numerics), **from memory**, **literature (not read here)**.

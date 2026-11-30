@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of `addendum-v51.md` §6, which was the second half of open item 1 of `addendum-v38.md` §7. Scripts and output are in `psi_star/v52/`.
 
+**Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v52/check_v51_52.py`, own code: the characters typed in from v38 §2 and Garvan's χ₆₀, own series for φ₀, φ₁, ψ₀, ψ₁ and the theta sums, mpmath quadrature; no script of v38, v51, v52; 30 digits; a spot check). Lemma P4 at two z (4·10⁻³¹). **Lemma P5 (i) with Theorem 16:** M(x) := 2c₀𝒮Φ̂(x) − Ψ̂(x), from the q-series alone, equals 2κc₀𝒮Π(−1/x) at x = 0.4 + 0.5i, −0.3 + 0.6i (4·10⁻³¹). **Theorem 34:** the continuation 2κc₀(x)𝒮Π^ρ(−1/x) (branch 0 < arg < 2π, by quadrature) equals c₀𝒮Θ^{AB}(−1/x) + (Θ_B, Θ_A)(4x) at x = 0.6 − 0.5i, 1.2 − 0.7i, 0.1 − 0.8i (2·10⁻³¹), which is Ψ̂° = −(Θ_B, Θ_A)(4x) with the definition of Ψ̂°. Not checked here: the kernel integrals below the axis themselves (line m of §4); the continuation step of Lemma P5 (ii) is used, not tested.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named earlier result, which has its own label), **verified** (numerics).
 
 Notation of v24, v38, v51. b = √x, q = e^{2πix}, Q = 1/q, p = e^{−πi/x}, t = −2πix; 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂]; κ = e^{−πi/4}/(2√120); J₀ = [0, −1; 1, 0]. χ^{AB} = (χ_A, −χ_B)ᵀ with the characters modulo 60 of v38, and

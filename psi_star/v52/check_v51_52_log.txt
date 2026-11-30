@@ -1,0 +1,11 @@
+(a) (F0), all m mod 120: max difference 4.1e-29
+(c) Lemma P4 at z = (0.5 + 1.2j): 2.66e-31;  (c') Lemma P1 (ii): 5.51e-31
+(c) Lemma P4 at z = (-1.1 + 1.6j): 3.7e-31;  (c') Lemma P1 (ii): 9.31e-31
+(b) Theorem 33 at tau = (0.0 + 1.0j): N = ((0.07827368345 + 6.93449100886e-32j), (-0.275534873646 + 3.00806353591e-32j)), |N - P| = 1.87e-31
+(b) Theorem 33 at tau = (0.3 + 0.8j): N = ((0.0633586307922 - 0.0455363378291j), (-0.29102939178 - 0.0401726101414j)), |N - P| = 1.96e-31
+(b) Theorem 33 at tau = (-0.4 + 0.6j): N = ((0.048030925087 + 0.0812872439509j), (-0.307488459162 + 0.0686464953749j)), |N - P| = 3.19e-31
+(d) Lemma P5 (i) with Theorem 16 at x = (0.4 + 0.5j): |M - 2 kappa c0 S Pi(-1/x)| = 3.43e-31  (|M| = 1.144)
+(d) Lemma P5 (i) with Theorem 16 at x = (-0.3 + 0.6j): |M - 2 kappa c0 S Pi(-1/x)| = 3.74e-31  (|M| = 1.127)
+(e) Theorem 34 at x = (0.6 - 0.5j): |continued M - [c0 S Theta^AB(-1/x) + (Theta_B, Theta_A)(4x)]| = 1.56e-31  (|M| = 1.165)
+(e) Theorem 34 at x = (1.2 - 0.7j): |continued M - [c0 S Theta^AB(-1/x) + (Theta_B, Theta_A)(4x)]| = 1.23e-31  (|M| = 1.012)
+(e) Theorem 34 at x = (0.1 - 0.8j): |continued M - [c0 S Theta^AB(-1/x) + (Theta_B, Theta_A)(4x)]| = 9.88e-32  (|M| = 1.207)
