@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 2 of `addendum-v64.md` §7: prove directly the one transformation law that would free S2 from the literature. Done. Theorem 49 is the law of 𝔪(q) = m(1, q, −1) under τ → −1/τ, with the Mordell integral ∫₀^∞ e^{−πiτs²}/cosh(πs) ds; the proof is written out here and uses classical facts only. Theorem 50: the continued law of the sign twist has the solution G = ½𝔱·V₋ + ½W·V₊, W = s₀ + (−R;R²)∞·𝔪(−R), given Theorems 20, 37, 38 and nothing from the literature. Scripts and output are in `psi_star/v65/`.
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 2 of §7 is done in `addendum-v66.md`: Theorem 51 there is Theorem 39 (III) of v58 without (L), by the method of §1–§2 here with a second pair of Appell-type sums (in the bases −R and −P; the detour through R and P⁴ is not needed). Theorem 52 is S2 in the wording of v57.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics; no proof), **classical** (a textbook fact, quoted from memory and checked numerically here).
 
 Notation of v57–v64. Im τ < 0, σ = −τ (the u of v57), R = e^{−πiτ}, P = e^{πi/τ}, c = e^{πi/4}τ^{−1/2}, so (iτ)^{−1/2} = (−iσ)^{−1/2} = −i·c (principal values); ρ₊ = i·c·(R/P)^{1/6}; 𝔣(σ) = R^{−1/24}(−R;R²)∞; μ(½;τ) = ∫₀^∞ e^{−πiτs²}/cosh(πs) ds; n₊, N, M, V_±, 𝔱, s₀, Δ, Π as before; m(x, q, z), j(z;q), 𝔪(q) = m(1, q, −1), P(ζ) = P(ζ;q), φ(q) = Σ q^{n²} as in v64. In §1–§3: q = e^{2πiσ} and q̃ = e^{−2πi/σ}, with q^a = e^{2πiaσ} and q̃^a = e^{−2πia/σ} for real a; for σ = −τ this is q = R², q̃ = P², q^{1/8} = R^{1/4}, q̃^{1/2} = P.

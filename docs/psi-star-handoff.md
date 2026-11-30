@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v65)
+# Handoff: ψ\* modularity project (state after addendum v66)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -204,6 +204,13 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Still given the literature: Theorem 39 of v58 ((L)), i.e. e^{−πiu/8}𝔪(−e^{πiu}) + c(u)·[same at −1/u] = N₂(u) (verified 30 digits); N₂(u) = h(¼;u/2)/√2 (proved). The names 𝔪(q) = ¼μ(q) − A(−q) ((AL), Andrews).
 - Not tried: Theorem 39 by the same method (needs the relation of the Appell-type sums in the bases R and P⁴, from Proposition M at σ = u/2, w = ¾, to 𝔪(−R), 𝔪(−P)).
 - The consolidated document takes v65 notation and §1–§5 at the end of Part 11.
+
+**Addendum v66 (30 Nov 2026; the second Mordell law; S2 as stated in v57).** `docs/addendum-v66.md`, script `psi_star/v66/second_law.py`. Not yet checked by the second instance.
+- Notation: Im u > 0, R = e^{πiu}, P = e^{−πi/u}; K(w) = ∫_ℝ e^{2πiux²−4πwx}cosh(πx)/cosh(2πx) dx, N₂ = √2K(0); a(v;q) = e^{πiv}Σ q^{n(n+1)/2}/(1 + e^{2πiv}qⁿ); 𝒜(w) = i·a(w;−R), ℬ(w) = a(w/u;−P); Θ(q) = Σ q^{n(n−1)/2}.
+- Proved (classical facts only): Lemma P23 (K(w) + K(w+1) = (−2iu)^{−1/2}[e^{2πi(w+¼)²/u} + e^{2πi(w+¾)²/u}]; K(w) + e^{−4πiw}R^{−2}K(w+u) = 2^{−1/2}[R^{−1/8}e^{−πiw} + R^{−9/8}e^{−3πiw}]; uniqueness); Lemma P24 (shifts of a by 1, s, ±2s; residues); Proposition M₂: K(w) = −iR^{−1/8}𝒜(w)/(√2Θ(−R)) + (−2iu)^{−1/2}P^{−1/8}e^{2πiw²/u}ℬ(w)/Θ(−P), the poles cancel by (J″) P^{1/8}Θ(−P) = (−iu)^{1/2}R^{1/8}Θ(−R) (R^{1/8}Θ(−R) = 2η(u/2)η(2u)/η(u)); Theorem 51: R^{−1/8}𝔪(−R) + c(u)P^{−1/8}𝔪(−P) = N₂(u).
+- Proved, given Theorems 20, 37, 38: Theorem 52: n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞k₂Π₂(τ) (from Theorem 50 and Theorem 51).
+- Literature left in the sign-twist chapter: only the names 𝔪(q) = ¼μ(q) − A(−q) ((AL), Andrews) and the separate laws (I), (II) of Theorem 39 ((L)).
+- The consolidated document takes v66 notation and §1–§4 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 
