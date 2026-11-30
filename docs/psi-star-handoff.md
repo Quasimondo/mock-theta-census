@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v53)
+# Handoff: ψ\* modularity project (state after addendum v54)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -102,6 +102,12 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - For the second instance: compare with Costin–Dunne–Saraeb's pair outside the disc for (χ₀, χ₁), with Jagadale's normalisation, and with the coefficients of Φ, Ψ in the mock theta conjectures (quoted from memory in v53 §0 item 5).
 - Open: the other side for general z (3 × 3 frame; is the remainder a period integral of a Jacobi theta function?); the sign twists; Theorems 17 and 28 (ii) without the quoted law, now one statement: the two kernel integrals are the components of 2κJ₀∫₀^{i∞}g^{AB}(z)(z + 4x)^{−1/2}dz.
 - The consolidated document takes v53 (notation, §1–§3) at the end of Part 11.
+
+**Addendum v54 (30 Nov 2026; order 3 and the q-series outside).** `docs/addendum-v54.md`, scripts `psi_star/v54/` (self-contained). Not yet checked by the second instance.
+- Theorem 36 (proved, given the third-order law (W3), quoted from memory and verified to 10⁻²²): below the axis the continued law of (q^{−1/24}f, 2q^{1/3}ω(q^{1/2}), 2q^{1/3}ω(−q^{1/2})) has the unique solution with f ↦ 2ψ(Q) (Rogers' false theta function) and ω ↦ −Q·Σ(−1)ⁿsgn(3n+1)Q^{n(3n+2)}. Remainder N₃ = −2√3e^{−πi/4}∫₀^{i∞}(g₁, g₀, −g₂)(z)(z + τ)^{−1/2}dz with Zwegers' theta functions; Lemma P8 is their S-law (Poisson, modulus 12).
+- f⋆(1/q) = 2ψ(q) (proved); f⋆ = f inside (verified to q¹⁵⁰; Bringmann–Folsom–Rhoades as reported). So here law and q-series agree.
+- χ₀(1/q) = 2 − A(q), χ₁(1/q) = −q·B(q) from the defining series (verified to q¹⁵⁰, no proof): 2/3 of the law's values of v53. This is the Ẑ pairing; the law's value is the shadow-normalised one (the 3 of −3·Q₃₀).
+- For the second instance: a proof or reference for the two power-series identities; whether g₃ outside the disc (Bringmann–Folsom–Rhoades, Theorems 3.1, 3.2) gives a representation of χ₀ with the law's value; Costin–Dunne–Saraeb's explicit pair for (χ₀, χ₁) against 2 − (3/2)A, −(3/2)Q·B; their laws for orders 7, 11, to which Proposition P7 would apply.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 

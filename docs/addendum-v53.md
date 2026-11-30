@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 2 of `addendum-v52.md` §5 (= item 4 of `addendum-v38.md` §7): the other sides of F₀ and χ₀. Scripts and output are in `psi_star/v53/`.
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v54.md` applies Proposition P7 at order 3 (f ↦ 2ψ(Q), which is also the outside value of the q-series f⋆) and finds that the defining series of χ₀, χ₁ give 2 − A(Q), −Q·B(Q) outside the disc, 2/3 of the values of Theorem 35 (i). The factor 3 is the one in −3·Q₃₀ of Dabholkar–Murthy–Zagier, as reported in `related-dual-false-theta.md`.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named earlier result, which has its own label), **verified** (numerics), **definition**, **from memory**, **literature (as reported)**: what `docs/related-dual-false-theta.md` (Claude Opus 5.5) reports of papers I have not read.
 
 Notation of v52. q = e^{2πix}, Q = 1/q, p = e^{−πi/x}; 𝒮, J₀ = [0, −1; 1, 0], κ = e^{−πi/4}/(2√120), c₀(x) = e^{πi/4}/√(2x), c(u) = e^{πi/4}·u^{−1/2}; χ^{AB} = (χ_A, −χ_B)ᵀ, g^{AB}(z) = Σ n·χ^{AB}(n)·e^{πin²z/120}, Θ^{AB}(τ) = (Θ_A, −Θ_B)ᵀ(τ) = Σ χ^{AB}(n)·e^{−πin²τ/120}; M = (M₁, M₀)ᵀ the kernel integrals of the type y = −q (Theorem 16 of v24). The period integral
