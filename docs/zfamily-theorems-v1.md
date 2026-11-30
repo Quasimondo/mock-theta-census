@@ -117,7 +117,8 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **The sign twist at the fixed point below the axis (v57; verified to 10⁻²³, not proved).** The continued law of the pair (u, v) of v39 splits along V₋(R) and V₊(R), the termwise images under r → 1/R of the free and the rigid direction above the axis. The rigid component of every solution is ½t(R)V₋(R), t(R) = −Σ ε′_n R^{−n(n+1)/2}Σ_{m>n} R^{m²}/(R²;R²)_m = −R − R⁴ + R⁷ + …. The free component is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y(τ)]V₊(R), where s₀ is the same series with the signs ε and Y is any mock modular form of weight ½ (in −τ) with shadow g₂ = Σ m(−2/m)e^{πim²w/8}; its Eichler integral is the false theta function Σ ε_n r^{n(n+1)/2} that leads μ₋. So the other side is the termwise image of w = ½μ₊d₊ + ½μ₋d₋ with the theta part sent to 0 and the false theta part to its mock partner; the freedom found in v39 is that of a mock partner.
 - **The mock partner is a second-order mock theta function (v58; Theorem 39, proved given a transformation formula of Andrews and McIntosh that was checked numerically).** Y(τ) = R^{−1/8}·[¼μ(−R) − A(R)] with McIntosh's μ and A. The sum μ(−q) + 4A(q) is a theta function; the difference is the mock theta function of the sign twist. With it G = ½tV₋ + ½[s₀ + (−R;R²)∞(¼μ(−R) − A(R))]V₊ is a q-series solution of the law (verified to 3·10⁻²³, given the two observations of v57), and N = G(R) − M·G(R̃). Under the continued law ¼μ(−q) − A(q) ↦ Σ ε_n Q^{n(n+1)/2}, Q = 1/q (Corollary H). Y is not unique.
 - **The two observations of v57 reduced to power-series identities (v59; a reduction, not a proof).** Theorem 40 (given Theorem 38): the kernel integrals at the fixed point are explicit single sums in R (Rogers–Ramanujan type at the half-step, weighted with partial sums of two theta series), sums in R̃ with the denominators 1 + R̃^{2k+1}, and the one Mordell integral ∫ e^{−πiτs²}/cosh(πs)ds, which is the coboundary of ⅛R^{−1/4}[μ(R²) − 4A(−R²) − 4R·B_odd(R)] (Lemma P13, from two formulas quoted by McIntosh). Theorem 41: with five identities between power series in one variable (true to order 600), n₋ = ½[t(R) − ρ₋t(R̃)] and n₊ = ½[W(R) − ρ₊W(R̃)], so N = G(R) − M·G(R̃) and both observations hold. Proposition T′ proves the second eigen-relation M·V₋(R̃) = ρ₋V₋(R).
-- **Three of the five identities are proved (v60).** In the base p = −t the Nahm-type sums of the sign twist are one series h(z) = Σ z^m p^{m(m+1)/2}/(p²;p²)_m at z = ∓1 and ∓1/p. Lemma P14 turns sums over (p²;p²)_m into Gaussian binomial sums; with it the product formulas are Gauss's identity, and Theorem 42 holds: the tail series is t(R) = (p;p²)∞Σ p^{2k²+3k+1}/((p²;p²)ₖ(1 − p^{2k+1})), p = −R. Theorem 43 (given Theorems 20, 37): the sums weighted with partial sums of Σ t^{−n²} are φB₁/(−t;t²)∞ and φB₀/(−t;t²)∞, because the two theorems are two formulas for the same state integrals. Open: the identities (I2), (I4) of v59.
+- **Three of the five identities are proved (v60).** In the base p = −t the Nahm-type sums of the sign twist are one series h(z) = Σ z^m p^{m(m+1)/2}/(p²;p²)_m at z = ∓1 and ∓1/p. Lemma P14 turns sums over (p²;p²)_m into Gaussian binomial sums; with it the product formulas are Gauss's identity, and Theorem 42 holds: the tail series is t(R) = (p;p²)∞Σ p^{2k²+3k+1}/((p²;p²)ₖ(1 − p^{2k+1})), p = −R. Theorem 43 (given Theorems 20, 37): the sums weighted with partial sums of Σ t^{−n²} are φB₁/(−t;t²)∞ and φB₀/(−t;t²)∞, because the two theorems are two formulas for the same state integrals.
+- **The rigid half is a theorem (v61).** Theorem 44 proves the fourth identity, (I2), by a Wronskian of sequences that satisfy the recurrence n_i = n_{i+1} + p^{2i+3}n_{i+2} with explicit sources. Theorem 45 (given Theorems 20, 37, 38; no literature): for Im τ < 0, n₋ = ½[t(R) − ρ₋t(R̃)] and n₊ + ρ₊n₊′ = 0, so N + M·N′ = t(R)·V₋(R); these are Observation S1 of v57 and Observation T of v39. Theorem 46 (given also two formulas quoted by McIntosh): N = G\*(R) − M·G\*(R̃) with G\* = ½t·V₋ + ½W\*·V₊, W\* = [μ(t²) − 4A(−t²) − 4t·B_odd(t)]/(4(−t;t²)²∞) + S[θ]/((−t;t²)∞(t²;t²)∞). Open: W\* = s₀ + (−t;t²)∞(¼μ(−t) − A(t)), the identity (I4) of v59, which is what Observation S2 in the form of v57, v58 still needs.
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -237,7 +238,7 @@ See `docs/referee-questions-v1.md` §7.
   - The cocycle property of Ω_g for general y, which needs Lemma U for general y.
   - C < 0, and the exact domains for general y.
   - Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1.
-  - Below the axis for general z: all entries of the matrix of state integrals are explicit (Theorems 37, 38); the sign twist at the fixed point is described in v57 (numerically), with the mock partner ¼μ(−R) − A(R) of v58 and the reduction of v59; proofs of the two remaining identities of v59 ((I2), (I4); v60 proves the other three), a canonical partner, and other finite sets of points closed under the law are open.
+  - Below the axis for general z: all entries of the matrix of state integrals are explicit (Theorems 37, 38); the sign twist at the fixed point is described in v57 (numerically), with the mock partner ¼μ(−R) − A(R) of v58 and the reduction of v59; a proof of the remaining identity (I4) of v59 (v60, v61 prove the other four), a canonical partner, and other finite sets of points closed under the law are open.
   - A normalisation that singles out one solution for the sign twist below the axis, and the identification of μ₊ (v39–v41).
   - Whether the half of Theorem 32 is in the literature.
   - Error bounds that would turn the OE(n) formulas into theorems; the selection rule; the dual factor at roots of even order (numerical at N = 2, 4, 6, 8); why q = −1 and q = 1 differ; whether the sum can be made an exact formula (v48 §10, v49 §8).
@@ -1706,9 +1707,9 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–43)
+## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–46)
 
-Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56 evaluate the kernel integrals of all types and the state integrals below the axis for general z. v57, at the end of this part, uses these entries for the sign twist at the fixed point: an explicit rigid half and a free half that is the mock partner of a false theta function (numerical); v58 identifies the partner as the second-order mock theta function ¼μ(−R) − A(R) (Theorem 39); v59 reduces the two observations of v57 to five identities between power series (Theorems 40, 41), and v60 proves three of them (Theorems 42, 43); the other two are verified, not proved. For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
+Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56 evaluate the kernel integrals of all types and the state integrals below the axis for general z. v57, at the end of this part, uses these entries for the sign twist at the fixed point: an explicit rigid half and a free half that is the mock partner of a false theta function (numerical); v58 identifies the partner as the second-order mock theta function ¼μ(−R) − A(R) (Theorem 39); v59 reduces the two observations of v57 to five identities between power series (Theorems 40, 41), v60 and v61 prove four of them (Theorems 42–44), and with them the rigid half of v57 and the solvability statement of v39 are theorems and the law has a proved q-series solution (Theorems 45, 46); the fifth identity is verified, not proved. For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
 *From `docs/addendum-v38.md`, §1–§5; text unchanged.*
 
@@ -2882,6 +2883,101 @@ For Θ₂: in M₁₁ = ν·I((a₁ − 1)/b) insert Step A, Θ₁ = φB₁/Π, 
 Checks: both forms of Step A against Theorem 37 as coded in v55, and both forms of Step B against M, §4 line b.
 
 Remark. The argument "g = c·g′ implies g = 0" is the uniqueness argument of Proposition X; here it turns the equality of two proved formulas for one function of τ into an identity of power series in one variable.
+
+*From `docs/addendum-v61.md`, notation; text unchanged.*
+
+Notation of v59, v60. In §1–§2 the base is p = −t, Q = p², Π = (p;p²)∞ = (−t;t²)∞, [s; j] = [s; j]_Q; in the base p
+
+  θ_j = Σ_{|n|≤j} (−1)ⁿp^{−n²},  ψ_j = Σ_{n=0}^{j} (−1)ⁿp^{−n(n+1)} (ψ₋₁ = 0),  n_i = Σ_{j≥0} p^{2j²+(2i+1)j}/(Q;Q)ⱼ,  N_i[g] = Σ_{j≥0} p^{2j²+(2i+1)j}·g_j/(Q;Q)ⱼ.
+
+Three sequences, i ≥ 0: n_i, Υ_i = N_i[θ_j], Ψ_i = N_i[ψ_{j+i−1}]. For a sequence Y put L(Y)_i = Y_i − Y_{i+1} − p^{2i+3}·Y_{i+2}. In §3: τ, R, P, c, ρ_±, 𝔣, V_±, 𝔱, s₀, W, S[·], Δ = S[θ]/((−t;t²)∞(t²;t²)∞) as in v59.
+
+*From `docs/addendum-v61.md`, §1–§3; text unchanged.*
+
+### [v61 §1] Three sequences and their recurrences
+
+**Lemma P15 (proved).** For i ≥ 0:
+
+- (i) L(n)_i = 0;
+- (ii) L(Υ)_i = τ̂_i := −2·p^{2i+2}·(Q;Q)∞/(Q;Q)_{i+1};
+- (iii) L(Ψ)_i = σ_i := −(−1)ⁱ·p^{−i(i+1)}·Π.
+
+Proof. For any weights g: N_i[g_j] − N_{i+1}[g_j] = Σ_{j≥1} p^{2j²+(2i+1)j}·g_j/(Q;Q)_{j−1} = p^{2i+3}·N_{i+2}[g_{j+1}]. (i) is g = 1. (ii) L(Υ)_i = p^{2i+3}·N_{i+2}[θ_{j+1} − θ_j] with θ_{j+1} − θ_j = −2(−1)ʲp^{−(j+1)²}; the exponents combine to j² + (2i+3)j − 1, and Σ_j (−1)ʲp^{j²−j}·(p^{2i+4})ʲ/(Q;Q)ⱼ = (p^{2i+4};Q)∞ (Euler). (iii) Ψ_i − N_{i+1}[ψ_{j+i−1}] = p^{2i+3}·N_{i+2}[ψ_{j+i}], so L(Ψ)_i = −N_{i+1}[d_{j+i}] − p^{2i+3}·N_{i+2}[d_{j+i+1}] with d_n = ψ_n − ψ_{n−1} = (−1)ⁿp^{−n(n+1)}. In both sums the exponent of p is j² + 2j plus a constant, −i(i+1) in the first and −i(i+1) + 1 in the second, with opposite signs; Σ_j (−1)ʲp^{j²+2j}/(Q;Q)ⱼ = (p³;Q)∞. So L(Ψ)_i = −(−1)ⁱp^{−i(i+1)}·(1 − p)·(p³;Q)∞, and (1 − p)(p³;Q)∞ = Π. ∎
+
+(A check of (ii): the sequence N_i[θ_{j+i}], with the shifted weights, satisfies the recurrence without a source; by Theorem 43 it is (−1)ⁱp^{−i(i+1)/2}·(p;p)∞·h(p^{−i}) (a derivation from the recurrence of h; not checked numerically for i ≥ 2). The unshifted Υ is used here because it stays bounded.)
+
+**Lemma P16 (proved).** Let L(Y)_i = r_i and W_i = Y_i·Ψ_{i+1} − Y_{i+1}·Ψ_i. Then W_i = −p^{2i+3}·W_{i+1} + r_i·Ψ_{i+1} − σ_i·Y_{i+1}, and for every I ≥ 0
+
+  W₀ = Σ_{i=0}^{I−1} (−1)ⁱ·p^{i²+2i}·[ r_i·Ψ_{i+1} − σ_i·Y_{i+1} ] + (−1)ᴵ·p^{I²+2I}·W_I.
+
+If Y is bounded, the last term tends to 0 as I → ∞, and since −(−1)ⁱp^{i²+2i}·σ_i = pⁱ·Π:
+
+  W₀ = Π·Σ_{i≥0} pⁱ·Y_{i+1} + Σ_{i≥0} (−1)ⁱ·p^{i²+2i}·r_i·Ψ_{i+1}.
+
+Proof. Insert Y_i = Y_{i+1} + p^{2i+3}Y_{i+2} + r_i and Ψ_i = Ψ_{i+1} + p^{2i+3}Ψ_{i+2} + σ_i into W_i; iterate, with Π_{k<i} (−p^{2k+3}) = (−1)ⁱp^{i²+2i}. The bound: |ψ_m| ≤ (m + 1)·|p|^{−m(m+1)}, so |Ψ_I| ≤ C·I·|p|^{−I(I−1)} and |W_I| ≤ C′·I·|p|^{−I(I+1)}; then |p|^{I²+2I}·|W_I| ≤ C′·I·|p|ᴵ. ∎
+
+---
+
+### [v61 §2] The identity (I2)
+
+**Theorem 44 (proved).** For |p| < 1:
+
+- (I2−)  n₀·Ψ₁ − n₁·Ψ₀ = Π·Σ_{k≥0} p^{2k²+3k}/((Q;Q)ₖ·(1 − p^{2k+1})),
+- (I2+)  N₀[θ_j]·Ψ₁ − N₁[θ_{j+1}]·Ψ₀ = Π·Σ_{k≥0} p^{2k²+3k}·θ_k/((Q;Q)ₖ·(1 − p^{2k+1})).
+
+Proof. (I2−): Lemma P16 with Y = n, r = 0: W₀ = Π·Σ_i pⁱ·n_{i+1}; expand n_{i+1} and sum the geometric series in i.
+
+(I2+): Lemma P16 with Y = Υ, r = τ̂ (Υ is bounded: |θ_j| ≤ (2j+1)|p|^{−j²}). The first sum is Π·Σ_i pⁱ·N_{i+1}[θ_j], which is the right side of (I2+). So
+
+  Υ₀·Ψ₁ − Υ₁·Ψ₀ = (right side of (I2+)) − 2(Q;Q)∞·Σ_{i≥0} (−1)ⁱ·p^{i²+4i+2}·Ψ_{i+1}/(Q;Q)_{i+1}.
+
+The left side of (I2+) has N₁[θ_{j+1}] = Υ₁ + N₁[θ_{j+1} − θ_j] = Υ₁ − 2p^{−1}·(Q;Q)∞ in place of Υ₁. So (left side) − (right side) = 2p^{−1}(Q;Q)∞·Z with
+
+  Z = Σ_{k≥0} (−1)ᵏ·p^{k²+2k}·Ψ_k/(Q;Q)ₖ = Σ_{k,j≥0} (−1)ᵏ·p^{k²+2k+2j²+(2k+1)j}·ψ_{j+k−1}/((Q;Q)ₖ(Q;Q)ⱼ).
+
+The double series converges absolutely (with s = j + k the exponent is s² + 2s + j² − j, and |ψ_{s−1}| ≤ s·|p|^{−s(s−1)}). Grouped by s:
+
+  Z = Σ_{s≥0} (−1)ˢ·p^{s²+2s}·ψ_{s−1}/(Q;Q)ₛ · Σ_{j=0}^{s} [s; j]·(−1)ʲ·Q^{j(j−1)/2},
+
+and the inner sum is (1;Q)ₛ = 0 for s ≥ 1 (q-binomial theorem), while ψ₋₁ = 0. So Z = 0. ∎
+
+**Corollary (the identity (I2) of v59; proved, given Theorems 42, 43).** In the variable t: 𝐪₀ = ½·[S[θ]/(t²;t²)∞]·V₊ + ½·𝔱·(−t;t²)∞·V₋.
+
+Proof. 𝐪₀ = (−Ψ₀, p²·Ψ₁)ᵀ in the base p (by the sign rules of v60 §1). Since det(V₊, V₋) = −2t, the claim is equivalent to its two projections. The first is A₁·(𝐪₀)₂ − t·A₀·(𝐪₀)₁ = −t·𝔱·Π; with A₁ = Π·n₀, A₀ = p·Π·n₁ (v60) and t = −p this is p²Π·[n₀Ψ₁ − n₁Ψ₀] = p·𝔱·Π, which is (I2−) by Theorem 42. The second is t·B₀·(𝐪₀)₁ + B₁·(𝐪₀)₂ = t·S[θ]/(t²;t²)∞, which after multiplication by φ/Π and Theorem 43 (φB₁/Π = N₀[θ_j], φB₀/Π = −p·N₁[θ_{j+1}], φ = (t²;t²)∞Π²) is p²·(I2+), because S[θ] = −p·Σ_k p^{2k²+3k}θ_k/((Q;Q)ₖ(1 − p^{2k+1})). ∎
+
+Remark. (I2−) has a second proof without recurrences: the Wronskian of a full and a truncated Rogers–Ramanujan-type sum is n₁·n₀^{≤k} − n₀·n₁^{<k} = [p^{2k²+3k}/(Q;Q)ₖ]·Σ_{l=0}^{k} [k; l]·p^{2l²+l}·n_{k+1+l} (by induction with the q-Pascal rule), and summing over k against (−1)ᵏp^{−k(k+1)} gives the same right side. It is not needed.
+
+---
+
+### [v61 §3] Consequences for the sign twist
+
+Im τ < 0. N = n₊·V₊(R) + n₋·V₋(R) is the pair of kernel integrals of v39 §1 as evaluated in Theorem 38, M the matrix of state integrals; a prime means "at −1/τ".
+
+**Theorem 45 (proved, given Theorems 20, 37, 38).**
+
+- (i) n₋ = ½·[𝔱(R) − ρ₋·𝔱(P)].
+- (ii) n₊ = R^{1/6}·𝔣(u)^{−2}·μ(½; τ) + ½·Δ(R) − ½·ρ₊·Δ(P), and n₊ + ρ₊·n₊′ = 0.
+- (iii) N + M·N′ = 𝔱(R)·V₋(R) (Observation S1 of v57), and (1 + E)(N + M·N′) = 0 with E = M·M′ (Observation T of v39).
+
+Proof. (i) and the first formula of (ii) are the two halves of the proof of Theorem 41 of v59, which used Theorem 40 (from Theorem 38) and the identities (P), (I1), (I2), (I3); these are now Theorems of v60 and Theorem 44 ((I1) uses Theorems 20, 37). For the second statement of (ii): ρ₊·P^{1/6} = i·c·R^{1/6}, 𝔣(−1/u) = 𝔣(u) and ρ₊ρ₊′ = 1 give
+
+  n₊ + ρ₊n₊′ = R^{1/6}𝔣^{−2}·[μ(½; τ) + i·c·μ(½; −1/τ)] + ½Δ(R) − ½ρ₊Δ(P) + ½ρ₊Δ(P) − ½Δ(R),
+
+and μ(½; τ) = (iτ)^{−1/2}·μ(½; −1/τ) = −i·c·μ(½; −1/τ) (Mordell's reciprocity; classical). (iii) M·V_±(P) = ρ_±·V_±(R) (Proposition T of v39, Proposition T′ of v59), so N + M·N′ = (n₊ + ρ₊n₊′)·V₊ + (n₋ + ρ₋n₋′)·V₋, and n₋ + ρ₋n₋′ = ½𝔱(R)(1 − ρ₋ρ₋′) = 𝔱(R) by (i), since ρ₋ρ₋′ = −1. E·V₋ = −V₋. ∎
+
+So every solution of the continued law has the V₋-component ½·𝔱(R), with 𝔱 the tail series of v57, for which Theorem 42 gives the closed form (p;p²)∞·Σ p^{2k²+3k+1}/((p²;p²)ₖ(1 − p^{2k+1})), p = −R.
+
+**Theorem 46 (proved, given Theorems 20, 37, 38 and (L1), (L3)).** Let Ω₀(t) = [μ(t²) − 4A(−t²) − 4t·B_o(t)]/(4(−t;t²)²∞) and W\* = Ω₀ + Δ. Then
+
+  n₊ = ½·[W\*(R) − ρ₊·W\*(P)],  N = G\*(R) − M·G\*(P),  G\* = ½·𝔱·V₋ + ½·W\*·V₊.
+
+The solutions of the continued law G = N + M·G′ are exactly G\*(R) + s(τ)·V₊(R) with s(τ) = ρ₊(τ)·s(−1/τ).
+
+Proof. Lemma P13 of v59: μ(½; τ) = H₀(τ) − i·c·H₀(−1/τ) with H₀ = ½·R^{−1/6}·𝔣(u)²·Ω₀(R) (the definition of Ω₀; (I4) is not used). So R^{1/6}𝔣^{−2}·μ(½; τ) = ½Ω₀(R) − ½ρ₊Ω₀(P); add Theorem 45 (ii). The formula for N follows with Theorem 45 (i) and the two eigen-relations. The last statement is the splitting of v57 §1: the V₋-component of a solution is unique, the V₊-component is determined up to solutions of s = ρ₊s′. ∎
+
+**What S2 says now.** With Theorem 39 (given (L)): Observation S2 of v57, n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ), holds if W\* = W = s₀ + (−t;t²)∞·(¼μ(−t) − A(t)), which is (I4). By Theorem 46, S2 is equivalent to e(R) = ρ₊·e(P) for e = W\* − W; (I4) says e = 0. (The relation e(R) = ρ₊e(P) alone does not force e = 0: ρ₊ρ₊′ = +1, this is the free direction.)
+
+Checks: §4 line c.
 
 ---
 

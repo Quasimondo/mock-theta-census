@@ -1,0 +1,10 @@
+(a) exact power series to p^600:  (I2-): True;  p (I2+): True
+    (Z): sum_j [s;j]_Q (-1)^j Q^(j(j-1)/2) = 0 for 1 <= s <= 30: True
+(b) numerics, 30 digits
+   p = 0.3: Lemma P15 (relative, i <= 5) 2.54e-26;  Lemma P16 with I = 7: Y = n 6.8e-32 (boundary term 0.000212), Y = Ups 2.93e-31 (boundary term 0.000212);  (Z) 1.33e-33
+   p = (-0.2 + 0.35j): Lemma P15 (relative, i <= 5) 2.31e-27;  Lemma P16 with I = 7: Y = n 2.94e-32 (boundary term 0.00163), Y = Ups 1.47e-31 (boundary term 0.00163);  (Z) 2.33e-30
+   p = (0.45 - 0.3j): Lemma P15 (relative, i <= 5) 5.98e-29;  Lemma P16 with I = 7: Y = n 4.79e-31 (boundary term 0.0148), Y = Ups 8.12e-31 (boundary term 0.0148);  (Z) 9.96e-21
+(c) numerics, 22 digits
+   tau = (0.3 - 0.6j):  |n+ + rho+ n+'| = 1.59e-23;  |G* - N - M G*'| = 2.34e-23;  |W* - W| at R, P: 1.48e-23, 0.0
+   tau = (-0.2 - 0.5j):  |n+ + rho+ n+'| = 2.07e-23;  |G* - N - M G*'| = 2.96e-23;  |W* - W| at R, P: 0.0, 1.32e-23
+   tau = (0.7 - 0.9j):  |n+ + rho+ n+'| = 8.31e-24;  |G* - N - M G*'| = 1.19e-23;  |W* - W| at R, P: 0.0, 9.36e-24

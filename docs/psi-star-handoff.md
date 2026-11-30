@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v60)
+# Handoff: ψ\* modularity project (state after addendum v61)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -163,6 +163,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Theorem 43 = (I1) (proved, given Theorems 20, 37): Step A: I(a₁/b) = (b/2)R^{1/4}P^{−1/4}[n₀(P)Θ₁(R) − c·n₀(R)Θ₁(P)]/(P²;P²)∞ (Theorem 37 + Lemma P12); Step B: M₁₂ = K[A₁(P)B₁(R) − iA₁(R)B₁(P)], K = −(c/2)R^{1/6}P^{−7/6} (Theorem 20); difference n₀(P)Ξ(R) − c·n₀(R)Ξ(P) = 0, and g = c·g′ forces g = 0 below the axis. Θ₂ from M₁₁.
 - Open: (I2) and (I4). (I2−) in base p: n₀Σp^{2j²+3j}ψ_j/(p²;p²)ⱼ − n₁Σp^{2j²+j}ψ_{j−1}/(p²;p²)ⱼ = 𝔱/p (true to p⁵⁹⁹): all the formula n₋ = ½[𝔱(R) − ρ₋𝔱(P)] still needs. Idea not tried: it is a statement about convergents of the recurrence n_i = n_{i+1} + p^{2i+3}n_{i+2}. Lemma P14 may also reduce (I2), (I4) to finite identities.
 - The consolidated document takes v60 (§1–§3) at the end of Part 11.
+
+**Addendum v61 (30 Nov 2026; (I2) proved, S1 and T theorems, a proved solution).** `docs/addendum-v61.md`, scripts `psi_star/v61/` (`w1_wronskian.py`). Not yet checked by the second instance.
+- Base p = −t, Q = p². Sequences n_i, Υ_i = N_i[θ_j], Ψ_i = N_i[ψ_{j+i−1}]; L(Y)_i = Y_i − Y_{i+1} − p^{2i+3}Y_{i+2}. Lemma P15: L(n) = 0, L(Υ)_i = −2p^{2i+2}(Q;Q)∞/(Q;Q)_{i+1}, L(Ψ)_i = σ_i = −(−1)ⁱp^{−i(i+1)}Π.
+- Lemma P16: for L(Y) = r bounded Y: Y₀Ψ₁ − Y₁Ψ₀ = ΠΣpⁱY_{i+1} + Σ(−1)ⁱp^{i²+2i}r_iΨ_{i+1}.
+- Theorem 44: (I2−) (Y = n) and (I2+) (Y = Υ; the leftover is Z = Σ(−1)ᵏp^{k²+2k}Ψ_k/(Q;Q)ₖ = 0 by the q-binomial theorem). With Theorems 42, 43 this is (I2) of v59.
+- Theorem 45 (given Theorems 20, 37, 38; no literature): n₋ = ½[𝔱(R) − ρ₋𝔱(P)]; n₊ = R^{1/6}𝔣^{−2}μ(½;τ) + ½Δ(R) − ½ρ₊Δ(P), n₊ + ρ₊n₊′ = 0 (Mordell reciprocity); N + M·N′ = 𝔱(R)V₋(R) = S1; Observation T of v39.
+- Theorem 46 (given also (L1), (L3)): W\* = Ω₀ + Δ, Ω₀ = [μ(t²) − 4A(−t²) − 4tB_o(t)]/(4(−t;t²)²∞); n₊ = ½[W\*(R) − ρ₊W\*(P)]; N = G\*(R) − M·G\*(P), G\* = ½𝔱V₋ + ½W\*V₊; all solutions G\* + sV₊, s = ρ₊s′.
+- Open: (I4): W\* = W = s₀ + (−t;t²)∞(¼μ(−t) − A(t)) (true to t²⁹⁹); it is all that S2 in the form of v57 needs (with Theorem 39). Material: s₀ = ΠΣ_N p^{(N+1)(N+2)/2}H_N/((p;p)_N(1 − p^{N+1})), H_N Galois numbers (checked to p¹¹⁹); S[θ] = −Σ_{I≥1}pᴵΥ_I. Note: e(R) = ρ₊e(P) for e = W\* − W does not force e = 0 (free direction).
+- The consolidated document takes v61 (notation, §1–§3) at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 
