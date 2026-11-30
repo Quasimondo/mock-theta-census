@@ -1,0 +1,24 @@
+
+(d2) Lemma P5 (i) above the axis and continuity across the positive real axis: M from kernel integrals (K) vs
+     2 kappa c0 S Pi(-1/x) (above) and 2 kappa c0 S [E - Y](-1/x) (below), at x = a +- i eps.  dps = 20
+   x = (0.5 + 0.05j)  |M| = 1.082     P6: 5.65e-21  P5(i): 5.65e-21 
+   x = (0.5 - 0.05j)  |M| = 1.088     P6: 4.98e-21  first sheet at -1/x (should differ): 0.944     P5 via Pi^rho: 3.48e-21  P5(ii) Y[4]: 1.35e-5   P5(ii) Y[64]: 8.87e-8  
+   x = (2.0 + 0.1j)   |M| = 0.8253    P6: 2.3e-21   P5(i): 2.05e-21 
+   x = (2.0 - 0.1j)   |M| = 0.8319    P6: 3.56e-21  first sheet at -1/x (should differ): 1.32      P5 via Pi^rho: 3.05e-21  P5(ii) Y[4]: 0.00183   P5(ii) Y[64]: 4.62e-5  
+   x = (0.05 + 0.02j) |M| = 1.581     P6: 2.4e-21   P5(i): 2.29e-21 
+   x = (0.05 - 0.02j) |M| = 1.657     P6: 3.07e-21  first sheet at -1/x (should differ): 0.96      P5 via Pi^rho: 4.16e-21  P5(ii) Y[4]: 3.58e-13  P5(ii) Y[64]: 7.81e-14 
+   (kernel integral failed at (-0.5 + 0.05j): M from the q-series by Theorem 16 instead)
+   x = (-0.5 + 0.05j) |M| = 1.082     P6: 3.23e-21  P5(i): 4.22e-21 
+   x = (-0.5 - 0.05j) |M| = 3.564     P6: 3.04e-21  first sheet at -1/x (should differ): 3.09      P5(ii) Y[4]: 4.14e-6   P5(ii) Y[64]: 2.71e-8  
+   (kernel integral failed at (-2.0 + 0.1j): M from the q-series by Theorem 16 instead)
+   x = (-2.0 + 0.1j)  |M| = 0.8253    P6: 1.32e-20  P5(i): 1.3e-20  
+   x = (-2.0 - 0.1j)  |M| = 1.956     P6: 1.14e-20  first sheet at -1/x (should differ): 3.11      P5(ii) Y[4]: 0.000778  P5(ii) Y[64]: 1.97e-5  
+   x = (0.5 + 0.01j)  |M| = 1.085     P6: 1.56e-21  P5(i): 1.23e-21 
+   x = (0.5 - 0.01j)  |M| = 1.086     P6: 1.56e-21  first sheet at -1/x (should differ): 0.892     P5 via Pi^rho: 1.61e-21  P5(ii) Y[4]: 0.116     P5(ii) Y[64]: 0.0501   
+   (kernel integral failed at (-0.5 + 0.01j): M from the q-series by Theorem 16 instead)
+   x = (-0.5 + 0.01j) |M| = 1.085     P6: 5.91e-21  P5(i): 5.59e-21 
+   x = (-0.5 - 0.01j) |M| = ERR line too long (N P6: n/a       first sheet at -1/x (should differ): n/a       P5(ii) Y[4]: n/a       P5(ii) Y[64]: n/a      
+   x = (0.6 + 0.5j)   |M| = 0.9762    P6: 1.46e-21  P5(i): 1.37e-21 
+   x = (0.6 - 0.5j)   |M| = 1.033     P6: 2.05e-21  first sheet at -1/x (should differ): 1.71      P5 via Pi^rho: 2.87e-21  P5(ii) Y[4]: 1.04e-13  P5(ii) Y[64]: 2.27e-14 
+   x = (-3.0 + 4.0j)  |M| = 0.6152    P6: 4.85e-21  P5(i): 5.34e-21 
+   x = (-3.0 - 4.0j)  |M| = 1.128     P6: 5.04e-21  first sheet at -1/x (should differ): 1.72      P5(ii) Y[4]: 1.46e-13  P5(ii) Y[64]: 3.62e-14 

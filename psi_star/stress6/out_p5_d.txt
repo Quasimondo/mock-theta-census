@@ -1,0 +1,17 @@
+
+(d) Theorem 34 below the axis.  dps = 20
+    T34-2: second equality, 2 kappa c0 S Y(-1/x) = -(Theta_B, Theta_A)(4x), with Y = E - Pi^rho (Re x > 0; E termwise,
+           Pi^rho by quadrature on the imaginary axis with the branch 0 < arg < 2 pi);
+    psi:   psi° from the round-4 kernel/state formula with the other side (A, B)/2 of phi, vs -A(Q^2)/2, -Q B(Q^2)/2
+           (independent of Y, E, Pi; relative errors of psi0, psi1)
+   x = (0.5 - 0.05j) T34-2 2.08e-21  psi 1.1e-20   8.13e-22  [4 s]
+   x = (2.0 - 0.1j) T34-2 5.4e-21   psi 5.62e-21  1.26e-20  [5 s]
+   x = (-0.5 - 0.05j) T34-2 (Re x<0)  psi 7.82e-23  2.94e-21  [173 s]
+   x = (-2.0 - 0.1j) T34-2 (Re x<0)  psi 7.51e-21  1.24e-20  [510 s]
+   x = (0.02 - 0.02j) T34-2 1.98e-21  psi 0.0       5.92e-21  [10 s]
+   x = (-0.02 - 0.02j) T34-2 (Re x<0)  psi 1.4e-20   8.38e-21  [19 s]
+   x = (3.0 - 4.0j) T34-2 2.75e-21  psi 8.4e-21   8.39e-13  [0 s]
+   x = (-3.0 - 4.0j) T34-2 (Re x<0)  psi 3.07e-21  8.45e-13  [0 s]
+   x = (0.6 - 0.5j) T34-2 1.13e-21  psi 2.34e-21  6.12e-21  [0 s]
+   x = (0.5 - 0.01j) T34-2 4.73e-21  psi 5.94e-21  2.23e-21  [6 s]
+   x = (-0.5 - 0.01j) T34-2 (Re x<0)  psi ERR line too long (N = 734804) [0 s]

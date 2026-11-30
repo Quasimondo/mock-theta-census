@@ -1,0 +1,9 @@
+(1) I(a/b) below the axis: along b L* (v55 §1) vs round 4's line through 0 (kfree_integral); 25 digits
+   x = (0.3 - 0.8j) a = 0.37       |I| = 0.9684     rel. diff 1.85e-27  [3 s]
+   x = (-0.5 - 0.6j) a = (0.2 + 0.1j) |I| = 0.7615     rel. diff 1.44e-27  [4 s]
+   x = (0.8 - 0.5j) a = 1.0        |I| = 1.526      rel. diff 4.16e-27  [6 s]
+   x = (2.0 - 0.3j) a = 0.5        |I| = 0.6526     rel. diff 4.69e-27  [39 s]
+   x = (-2.0 - 0.3j) a = 0.25       |I| = 0.4395     rel. diff 3.23e-24  [38 s]
+   x = (0.05 - 0.1j) a = 0.7        |I| = 2951.0     rel. diff 5.59e-27  [7 s]
+   x = (0.3 - 0.8j) a = (0.3 + 0.6j) |I| = 0.613      rel. diff 9.77e-27  [2 s]
+   x = (4.0 - 3.0j) a = 0.1        |I| = 0.5983     rel. diff 8.9e-27  [5 s]

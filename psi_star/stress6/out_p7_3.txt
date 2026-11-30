@@ -1,0 +1,3 @@
+
+(3) (star): sum_k q^{2k^2+2k}/((q^2;q^2)_k (1 - q^{2k+1})) = 1/2 [H(q^2) A(q) + G(q^2) B(q)], integer series to q^1500
+   coefficients differing: 0 (first: [])

@@ -1,0 +1,13 @@
+
+(b) Theorem 35 (i) below the axis: G = -3/2 (Theta_B, Theta_A)(2u) in G(u) - c(u) S J0 G(-1/u) = N_chi(u),
+    N_chi continued by the own period integral; and the outside of the q-series, G_qs = (Q^{49/120}(-Q B(Q))..., 
+    Q^{1/120}(-A(Q))) = (2/3) G, in the same law.  dps = 20
+   u = (0.5 - 0.6j)   |N| = 1.732     law: 2.63e-21   q-series outside: residual/N = 0.3333  [5 s]
+   u = (0.4 - 0.02j)  |N| = 1.927     law: 1.37e-20   q-series outside: residual/N = 0.3333  [5 s]
+   u = (-0.4 - 0.02j) |N| = 2.239     law: 1.15e-20   q-series outside: residual/N = 0.3333  [5 s]
+   u = (2.0 - 0.05j)  |N| = 1.434     law: 3.28e-20   q-series outside: residual/N = 0.3333  [5 s]
+   u = (-2.0 - 0.05j) |N| = 5.989     law: 6.6e-21    q-series outside: residual/N = 0.3333  [4 s]
+   u = (0.01 - 0.01j) |N| = 3.206     law: 4.67e-21   q-series outside: residual/N = 0.3333  [4 s]
+   u = (-0.01 - 0.01j) |N| = 4.634     law: 1.94e-21   q-series outside: residual/N = 0.3333  [4 s]
+   u = (5.0 - 7.0j)   |N| = 1.191     law: 1.42e-21   q-series outside: residual/N = 0.3333  [4 s]
+   u = (-1.0 - 0.001j) |N| = 7.0       law: 2.51e-19   q-series outside: residual/N = 0.3333  [4 s]
