@@ -1,0 +1,58 @@
+(a) ratio t_{j+1}/t_j of consecutive Bessel terms (primary term, own coefficients); prediction for j >> 2 sqrt(En):
+    E/S with S the Borel singularity: -1/8 (N odd), modulus 1/2 (N even)
+   q = 1       n = 10    ratios at j = 59, 69, 78: (-0.1208 + 0.0j), (-0.1214 + 0.0j), (-0.1218 + 0.0j)   |t_last| = 1.1e-76
+   q = 1       n = 500   ratios at j = 59, 69, 78: (-0.1139 + 0.0j), (-0.1161 + 0.0j), (-0.1176 + 0.0j)   |t_last| = 2.1e-75
+   q = 1       n = 2000  ratios at j = 59, 69, 78: (-0.09946 + 0.0j), (-0.1042 + 0.0j), (-0.1074 + 0.0j)   |t_last| = 9.7e-72
+   q = 1       n = 5986  ratios at j = 59, 69, 78: (-0.07962 + 0.0j), (-0.08605 + 0.0j), (-0.09085 + 0.0j)   |t_last| = 3.3e-63
+   q = -1 (+)  n = 10    ratios at j = 37, 47, 56: (0.4744 - 0.001543j), (0.4796 - 0.0009934j), (0.4828 - 0.0007159j)   |t_last| = 1.3e-22
+   q = -1 (+)  n = 500   ratios at j = 37, 47, 56: (0.4533 - 0.06915j), (0.4702 - 0.04734j), (0.4777 - 0.0349j)   |t_last| = 1.5e-22
+   q = -1 (+)  n = 2000  ratios at j = 37, 47, 56: (0.3435 - 0.1384j), (0.3955 - 0.1235j), (0.4274 - 0.1061j)   |t_last| = 1.1e-21
+   q = -1 (+)  n = 5986  ratios at j = 37, 47, 56: (0.2235 - 0.1346j), (0.274 - 0.1438j), (0.3142 - 0.1451j)   |t_last| = 1.3e-17
+   q = i (+)   n = 10    ratios at j = 24, 34, 43: (0.4616 - 0.0008342j), (0.4722 - 0.0004489j), (-1.993 - 0.6282j)   |t_last| = 3.9e-17
+   q = i (+)   n = 500   ratios at j = 24, 34, 43: (0.4547 - 0.04025j), (0.4702 - 0.02226j), (-2.009 - 0.5675j)   |t_last| = 4.0e-17
+   q = i (+)   n = 2000  ratios at j = 24, 34, 43: (0.3927 - 0.113j), (0.4448 - 0.07788j), (-2.012 - 0.3838j)   |t_last| = 5.4e-17
+   q = i (+)   n = 5986  ratios at j = 24, 34, 43: (0.2773 - 0.1397j), (0.3564 - 0.1344j), (-1.845 - 0.04579j)   |t_last| = 4.2e-16
+   q = e(1/3)  n = 10    ratios at j = 24, 34, 43: (-0.1153 + 6.754e-6j), (-0.118 + 3.574e-6j), (-0.1193 + 2.279e-6j)   |t_last| = 2.2e-45
+   q = e(1/3)  n = 500   ratios at j = 24, 34, 43: (-0.1112 + 6.513e-6j), (-0.1157 + 3.505e-6j), (-0.1178 + 2.25e-6j)   |t_last| = 3.9e-45
+   q = e(1/3)  n = 2000  ratios at j = 24, 34, 43: (-0.1014 + 5.938e-6j), (-0.1097 + 3.321e-6j), (-0.1136 + 2.17e-6j)   |t_last| = 2.2e-44
+   q = e(1/3)  n = 5986  ratios at j = 24, 34, 43: (-0.08543 + 5.002e-6j), (-0.09792 + 2.965e-6j), (-0.1047 + 2.0e-6j)   |t_last| = 1.7e-42
+   large-order check of the coefficients themselves: c_{j+1}/(j c_j) -> 1/S
+   (1, 0, 1): j = 78: c_{j+1}/(j c_j) = (-0.25331 + 0.0j); E/(that) = (-0.125 + 0.0j)
+   (2, 1, 1): j = 56: c_{j+1}/(j c_j) = (-4.797e-9 - 0.98532j); E/(that) = (0.50002 - 2.4343e-9j)
+   (4, 1, 1): j = 43: c_{j+1}/(j c_j) = (-5.1924 + 16.44j); E/(that) = (-2.0857 - 0.65874j)
+   (3, 1, 1): j = 43: c_{j+1}/(j c_j) = (-2.2771 + 4.3507e-5j); E/(that) = (-0.12486 + 2.3855e-6j)
+
+(b) at round 5's 31 rounding failures: the part of the primary terms Z_1 ... Z_12 beyond v48's number of coefficients
+    (own coefficients; for N >= 5 only 22 are own, so for N = 5-8 the part beyond 27 is a geometric estimate)
+   n = 24    change of the sum: -3.1e-09
+   n = 1785  change of the sum: 5.0e-09
+   n = 2253  change of the sum: 3.6e-09
+   n = 2254  change of the sum: -7.8e-10
+   n = 2433  change of the sum: 3.7e-09
+   n = 2457  change of the sum: 2.0e-09
+   n = 2478  change of the sum: -6.7e-10
+   n = 2931  change of the sum: 7.4e-10
+   n = 2980  change of the sum: 6.2e-09
+   n = 3321  change of the sum: -3.6e-10
+   n = 3400  change of the sum: 6.7e-09
+   n = 3801  change of the sum: -2.6e-09
+   n = 3824  change of the sum: -1.8e-09
+   n = 3881  change of the sum: 2.2e-09
+   n = 3934  change of the sum: 1.1e-09
+   n = 3963  change of the sum: 5.9e-09
+   n = 4380  change of the sum: 9.9e-09
+   n = 4541  change of the sum: 2.3e-09
+   n = 4749  change of the sum: -3.0e-09
+   n = 4875  change of the sum: 3.7e-09
+   n = 5092  change of the sum: -5.3e-09
+   n = 5112  change of the sum: 4.2e-09
+   n = 5119  change of the sum: 7.5e-10
+   n = 5449  change of the sum: 3.1e-09
+   n = 5505  change of the sum: 6.8e-10
+   n = 5563  change of the sum: -6.0e-09
+   n = 5667  change of the sum: 3.1e-09
+   n = 5807  change of the sum: -6.7e-09
+   n = 5986  change of the sum: 5.9e-09
+   n = 5993  change of the sum: -3.1e-09
+   n = 5500  change of the sum: -1.0e-08
+   largest change: 1.0e-08 (round 5's failures exceed 1/2 by 0.00 to 0.30)

@@ -1,0 +1,9 @@
+
+(d) Theorem 35 (iii): f-hat° = M - c0 S Theta^AB(-1/x) with M from the round-4 kernel integrals, against
+    (Theta_B, Theta_A)(4x); (iv) psi° - f° etc. are then algebra.  dps = 20
+   x = (0.6 - 0.5j) 2.79e-21  [1 s]
+   x = (0.5 - 0.05j) 3.56e-21  [3 s]
+   x = (-0.5 - 0.05j) 6.73e-21  [66 s]
+   x = (2.0 - 0.1j) 3.83e-21  [2 s]
+   x = (0.05 - 0.02j) 4.02e-21  [8 s]
+   x = (-3.0 - 4.0j) 1.14e-20  [0 s]

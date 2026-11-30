@@ -1,0 +1,6 @@
+x = (0.5 - 0.05j),   16 pieces: |M - 2 kappa c0 S (E - Y)|/|M| = 0.000722
+x = (0.5 - 0.05j),  128 pieces: |M - 2 kappa c0 S (E - Y)|/|M| = 3.6e-5
+x = (0.5 - 0.05j),  512 pieces: |M - 2 kappa c0 S (E - Y)|/|M| = 7.16e-7
+x = (2.0 - 0.1j),   16 pieces: |M - 2 kappa c0 S (E - Y)|/|M| = 0.0159
+x = (2.0 - 0.1j),  128 pieces: |M - 2 kappa c0 S (E - Y)|/|M| = 0.00116
+x = (2.0 - 0.1j),  512 pieces: |M - 2 kappa c0 S (E - Y)|/|M| = 9.87e-6

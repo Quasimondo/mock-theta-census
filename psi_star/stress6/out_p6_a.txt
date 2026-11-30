@@ -1,0 +1,13 @@
+(a) the law (Q2) of (chi1, chi0 - 2) from the q-series against N_chi = -3 kappa J0 Pi(2u) (own period integral);
+    and h(-1/w) = -(-iw)^{3/2} S J0 h(w), h(w) = J0 g^AB(2w).  dps = 20
+   h-law at w = (0.3 + 0.9j) 9.63e-22
+   h-law at w = (-1.2 + 0.4j) 0.0
+   u = (0.0 + 1.0j) |N_chi| = 1.584     rel. diff 1.29e-21  [4 s]
+   u = (0.3 + 0.9j) |N_chi| = 1.6025    rel. diff 1.4e-21  [3 s]
+   u = (-0.45 + 0.6j) |N_chi| = 1.6825    rel. diff 1.82e-21  [3 s]
+   u = (0.2 + 0.1j) |N_chi| = 2.1058    rel. diff 2.93e-21  [6 s]
+   u = (-0.5 + 0.05j) |N_chi| = 1.8422    rel. diff 3.22e-21  [10 s]
+   u = (0.05 + 0.05j) |N_chi| = 2.469     rel. diff 1.23e-20  [10 s]
+   u = (3.0 + 0.2j) |N_chi| = 1.3149    rel. diff 7.52e-21  [22 s]
+   u = (-7.0 + 0.3j) |N_chi| = 1.0843    rel. diff 3.52e-21  [100 s]
+   u = (0.1 + 2.5j) |N_chi| = 1.306     rel. diff 1.79e-21  [1 s]
