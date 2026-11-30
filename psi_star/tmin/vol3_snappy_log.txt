@@ -1,0 +1,16 @@
+m007(3,1): volume 1.01494160641  H_1 = Z/3 + Z/6
+closure of sigma_1 sigma_2^-1 sigma_1 sigma_2^-2: exterior isometric to the Whitehead link complement m129: True
+  filling [(-6, 1), (-3, 2)] : volume 1.0149416064  H_1 = Z/3 + Z/6  isometric to m007(3,1): True
+  filling [(6, 1), (3, 2)] : volume 3.01933930795  H_1 = Z/3 + Z/6  isometric to m007(3,1): False
+conventions: writhe of the closure of sigma_1^3: 3 ;  covers of degree 5 of its (1,1) and (-1,1) fillings: [1, 0] (the Poincare sphere has one)
+Chern-Simons invariants (SnapPy's normalization, modulo 1/2), through the cusped manifolds:
+  Vol3                 m007(3, 1): volume 1.0149416064, cs = +0.0000000000, 24 cs = +0.000000
+  Weeks                m003(-3, 1): volume 0.9427073628, cs = +0.0600430667, 24 cs = +1.441034
+  Thurston/Meyerhoff   m004(5, 1): volume 0.9813688289, cs = +0.0770381803, 24 cs = +1.848916
+shortest closed geodesics of m007(3,1): complex length l, and 2 cosh(l/2)
+  l = 0.8314429455 -1.9455307595 i  (multiplicity 2):  2 cosh(l/2) = 1.4142135624 * exp(-0.166667 pi i)
+  l = 0.8314429455 +1.9455307595 i  (multiplicity 2):  2 cosh(l/2) = 1.4142135624 * exp(+0.166667 pi i)
+  l = 0.8625546277 -2.6806731878 i  (multiplicity 2):  2 cosh(l/2) = 1.0000000000 * exp(-0.333333 pi i)
+  l = 0.8625546277 +2.6806731878 i  (multiplicity 2):  2 cosh(l/2) = 1.0000000000 * exp(+0.333333 pi i)
+  l = 1.3169578969 +3.1415926536 i  (multiplicity 1):  2 cosh(l/2) = 1.4142135624 * exp(+0.500000 pi i)
+the saddle of the family at z = -1 and z = -q^{1/2}: X = e^{+-2 pi i/3}, -X = e^{-+ i pi/3}, 1 + X = e^{+- i pi/3}

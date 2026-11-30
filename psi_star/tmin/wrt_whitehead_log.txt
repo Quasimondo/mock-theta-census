@@ -1,0 +1,39 @@
+1. the coloured bracket of the Whitehead link: direct computation (cabling, Temperley-Lieb) against the formula, at a generic A
+   colours up to (4, 3): largest relative difference 1.49e-14   (self-writhes of the diagram [-1, 0], linking number 0.0)
+2. W(+1, f) = f-surgery on the figure-eight knot, W(-1, f) = f-surgery on the left-handed trefoil;  the chain: W(fA, (f1, +-1)) = W(fA, (f1 -+ 1))
+   r = 5, 7, 8: largest difference 2.23e-39
+3. Vol3 = W(-6, -3/2) = W(-6, (-2, -2)):  I at A = e^{2 pi i/4r} and at A = e^{2 pi i (r+1)/4r} (a = A^2 = -e^{i pi/r})
+   r =  3:  4.0149310224e-42  (imaginary part 4.0e-42)                 0.0
+   r =  4:     1.84775906502  (imaginary part 1.5e-40)      -0.76536686473
+   r =  5:  -2.47983881922e-40  (imaginary part 1.4e-40)                 0.0
+   r =  6:     1.26794919243  (imaginary part 3.8e-40)       4.73205080757
+   r =  7:  2.23535437001e-40  (imaginary part 3.8e-40)                 0.0
+   r =  8:   -0.850430094767  (imaginary part 2.6e-40)      -1.27275858057
+   r =  9:  -7.20460250406e-41  (imaginary part 2.1e-40)                 0.0
+   r = 10:    -1.63522005301  (imaginary part 1.6e-39)       6.87128803051
+   r = 11:  5.08447283213e-40  (imaginary part 7.1e-40)                 0.0
+   r = 12:    0.639445138015  (imaginary part 3.1e-39)      -4.85706803694
+   r = 13:   9.706918701e-40  (imaginary part 2.7e-39)                 0.0
+   r = 14:     4.37043151852  (imaginary part 3.5e-39)     -0.492429367824
+   r = 15:  -5.62439919554e-39  (imaginary part 1.5e-39)                 0.0
+   r = 16:     5.08378720848  (imaginary part 1.8e-38)       -10.270611709
+   r = 17:  -2.50135883966e-39  (imaginary part 5.1e-39)                 0.0
+   r = 18:     1.08113661582  (imaginary part 1.4e-38)      -12.3574480653
+   r = 19:  2.70312481766e-38  (imaginary part 9.3e-38)                 0.0
+   r = 20:    -4.42100084964  (imaginary part 1.2e-37)      -16.5784306186
+   r = 21:  -1.25412712441e-37  (imaginary part 2.0e-38)                 0.0
+   r = 22:    -5.34475066191  (imaginary part 5.9e-38)      -24.0425259703
+   r = 23:  3.36334740333e-37  (imaginary part 7.2e-37)                 0.0
+   r = 24:   0.0263991685901  (imaginary part 7.9e-37)      -10.1797542686
+   r = 25:  4.81329570303e-37  (imaginary part 2.4e-37)                 0.0
+   r = 26:     6.91581421698  (imaginary part 8.6e-37)      -23.6384060076
+   r = 27:  -7.22221575069e-37  (imaginary part 4.0e-36)                 0.0
+   r = 28:     7.68098668498  (imaginary part 4.9e-38)       9.09811224691
+   r = 29:  2.26600599568e-36  (imaginary part 5.0e-36)                 0.0
+   r = 30:    0.605919309919  (imaginary part 7.6e-36)      -16.5631909026
+4. all Galois conjugates at r = 8, 12 (I is real; I(-A) = (-1)^{r/2} I(A))
+   r = 8: j=1: -0.85043009  j=3: -3.6245098  j=5: -0.72095982  j=7: 1.2727586  j=9: -1.2727586  j=11: 0.72095982  j=13: 3.6245098  j=15: 0.85043009
+   r = 12: j=1: 0.63944514  j=5: 2.9823098  j=7: 3.8866217  j=11: 4.857068  j=13: -4.857068  j=17: -3.8866217  j=19: -2.9823098  j=23: -0.63944514
+5. comparison with the family: is I_j = (constant) * c_j over the Galois orbit, for c = Re, Im, |.|, |.|^2, Re(.^2) of F(z; q),
+   q = +-A^e (e = +-1, +-2, +-4, +-8), z = +-A^k (|k| <= 8)?  The smallest values of the relative spread of |I_j/c_j| (0 would be a match):
+   2358 candidates defined at r = 8, 12, 16; the five best (largest spread over the three r): 0.82, 0.82, 0.98, 0.98, 1.02

@@ -11,7 +11,7 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 1. **The theory (literature, as read).** T_min = T_{−3/2,1}: a three-dimensional N = 2 U(1) gauge theory with Chern–Simons level −3/2 and one chiral multiplet of charge 1. Gang and Yamazaki [GY] conjecture that it has N = 4 supersymmetry in the infrared. Its partition function on the squashed three-sphere is a one-dimensional integral of one quantum dilogarithm times a Gaussian, with two parameters m and ν ([GKLSY] (3.12)). At m = 0, ν = ±1 it becomes the Lee–Yang topological theory: the partition function is an entry of the Lee–Yang modular S-matrix, (2/√5)·sin(2π/5) = 0.850651 in absolute value, and [GKLSY] find it independent of b to all orders in 1 − b.
 2. **The match (derivation, verified in part).** The state integrals of the z-family, I(u) = ∫ e^{−πiy² + 2πuy}/Φ_b(y) dy, have this form, up to orientation (complex conjugation at real b). The saddle equations agree with 1/z = −e^{m + iπν}. So:
    - z = 1 and z = q are the two Lee–Yang points ν = ±1. Proposition M of v24 is the exact statement there: for every b the four state integrals are pure phases times (2/√5)·sin(2π/5) and (2/√5)·sin(π/5), the two entries of the Lee–Yang S-matrix.
-   - z = −1, the sign twist with ψ₁\*, is to leading order the superconformal point m = 0, ν = 0. Its tetrahedron shape e^{iπ/3} is the R-charge 1/3 that [GY] find by F-maximization.
+   - z = −1, the sign twist with ψ₁\*, has the saddle of the superconformal point m = 0, ν = 0 (tetrahedron shape e^{iπ/3}, the R-charge 1/3 of [GY]). The exact map (item 6) puts the superconformal point at z = −q^{1/2} and the sign twist at the Lee–Yang point with fugacity −1.
 3. **4₁ is two copies (literature, as read; verified at the level of the index).** [GY]: for the figure-eight knot complement with the longitude as boundary cycle the theory is T_{3/2,1} ⊗ T_{−3/2,1}. The index of T_{−3/2,1} is Σ_e I_Δ(e, e)·u^e. Verified here: its part of degree 0 in u is the series G₀ of 4₁, and the constant term in u of its square is the index of 4₁ at (0, 0), to q¹⁰. This explains why ψ₁\* has the volume and torsion of one tetrahedron, and why it grows like the Kashaev invariant of 4₁ at N = X/2.
 4. **What ψ₁\* is in this picture (derivation, verified).** 𝔉(z, y; q) is one half of a bilateral sum of Nahm type with matrix K = 2:
 
@@ -19,6 +19,11 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 
    K = 2 is the matrix of T_min as a half-index [GKS]. At y = 1 the half with n ≥ 0 is 1 and the other half is the Rogers–Ramanujan sum (the Lee–Yang character). At y = −q, z = 1 the two halves are Ramanujan's ψ₁ and ½f₁. The bilateral sum solves the homogeneous q-difference equation; each half solves it with an inhomogeneous term. So the mock theta functions of the family are half-sums of a half-index, and ψ₁\* is such a half at the sign twist.
 5. **Consequence for the knot question.** The searches against G₀, G₁ of 4₁ compare ψ₁\* with blocks of the product of two copies. The objects to compare with are those of one copy: its blocks and half-indices, its Wilson-line sums, and the closed hyperbolic manifold of volume 1.01494 that [GY] attach to it. Tests are in §4.
+6. **The tests, done 30 Nov – 1 Dec (§4).**
+   - **The map is exact (verified to 10⁻²⁵).** With the dilogarithm of [GKLSY], Z(b̄, m, ν) = e^{−iπ/4}·e^{iπc²(1+2ν) + imc/b̄}·conj I_b(u), u = (1 + ν)(b + 1/b)/2 + im/(2πb), c = i(b̄ + 1/b̄)/2. So z = e^{−m}·(−q^{1/2})^{1+ν}: ν = −1 is z = 1, ν = +1 is z = q, and the superconformal point ν = 0 is z = −q^{1/2}. There, at b = 1, |I| = (2/√5)sin(π/5) = e^{−0.642965}, the free energy quoted in [GKLSY]. The sign twists z = −1 and z = −q are the two Lee–Yang points with the fugacity e^{−m} = −1.
+   - **The half-index is R(q/z)**, R(w) = Σ wⁿq^{n²}/(q;q)ₙ: a theta quotient times R(q/z) solves the homogeneous equation of the family (verified); z = 1, q give H(q), G(q).
+   - **The closed manifold is Vol3 = m007(3, 1)**, the (−6, −3/2) filling of the Whitehead link ([GTY], as read; checked with SnapPy). Its Chern–Simons invariant is 0, a multiple of π²/12 as on our side; the trace of its second-shortest geodesic is e^{∓iπ/3}, the value of the Wilson loop at the saddle.
+   - **Its Witten–Reshetikhin–Turaev invariants are not values of the family in any simple way.** They were computed with tested code (r ≤ 70; the log has r ≤ 30); they vanish for odd r and are real. Against 2358 candidates built from 𝔉 at roots of unity there is no proportionality over Galois orbits. So the identification that the physics supports is for the state integral at z = −q^{1/2} (the partition function of the theory of Vol3), not for ψ₁\* as a quantum invariant of Vol3 at roots of unity.
 
 ---
 
@@ -42,17 +47,19 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 - **[OS]** *Line defect half-indices of SU(N) Chern–Simons theories*, arXiv:2403.03439, JHEP 06 (2024) 006.
   - Sums over the charges of Wilson lines of their half-indices, weighted by Λ^k ("grand canonical ensembles"), are Appell–Lerch sums, which have mock modular completions (for SU(N)_{−N}; for SU(2)_{−2} theta functions).
   - For SU(2)_{−5/2} with one fundamental chiral the half-index is G(q) and the Wilson line gives −q^{1/2}H(q).
-- **Not read:** Gang–Tachikawa–Yonekura and Gang–Yonekura (the closed manifold); Dimofte–Gaiotto–Paquette (half-indices, boundary conditions); Beem–Dimofte–Pasquetti (holomorphic blocks); Creutzig–Garner–Go–Kim, arXiv:2603.17394 (boundary vertex algebras of T_min).
+- **[GTY]** arXiv:1706.06292, see T3 in §4.
+- **Not read:** Gang–Yonekura (the surgery descriptions); Dimofte–Gaiotto–Paquette (half-indices, boundary conditions); Beem–Dimofte–Pasquetti (holomorphic blocks); Creutzig–Garner–Go–Kim, arXiv:2603.17394 (boundary vertex algebras of T_min).
 
 ## 2. The dictionary
 
 | z-family (this repo) | T_min | status |
 |---|---|---|
-| state integral I(u) = ∫ e^{−πiy² + 2πuy}/Φ_b(y) dy (v12) | Z(b, m, ν) of [GKLSY] (3.12) | derivation (a) |
+| state integral I(u) = ∫ e^{−πiy² + 2πuy}/Φ_b(y) dy (v12) | Z(b, m, ν) of [GKLSY] (3.12) | verified (T1): equal up to conjugation and an explicit factor |
 | x = b², q = e^{2πix}, p = e^{−πi/x} | ħ = 2πib², q = e^{ħ}, q̃^{1/2} | notation |
-| saddle X(1 + X) = 1/z, z = e^{2πia}, u = a/b | vacuum equation (z_B − 1)e^{−m−iπν}/z_B² = 1 | derivation (a): X = −1/z_B, 1/z = −e^{m+iπν} |
+| saddle X(1 + X) = 1/z, z = e^{2πia}, u = a/b | vacuum equation (z_B − 1)e^{−m−iπν}/z_B² = 1 | derivation (a): X = −1/z_B, 1/z = −e^{m+iπν}; exactly z = e^{−m}(−q^{1/2})^{1+ν} (T1) |
 | z = 1, z = q: Proposition M of v24 | m = 0, ν = ±1: Lee–Yang | proved (in the repo) against literature (b) |
-| z = −1: ψ₁\*, shape e^{iπ/3}, volume 1.01494 per unit of X/2π | m = 0, ν = 0: the superconformal point, R-charge 1/3 | derivation, to leading order (c) |
+| z = −q^{1/2}: shape e^{iπ/3}, volume 1.01494 | m = 0, ν = 0: the superconformal point, R-charge 1/3; the closed manifold Vol3 | verified (T1); literature (T3) |
+| z = −1, −q: ψ₁\*, ψ₀\*, the same saddle | ν = ∓1 with e^{−m} = −1 | verified (T1) |
 | dual series and Nahm sums of Theorem C (v12): I(u) bilinear in H(·; q) and H(·; p²), H(ζ; r) = Σ ζ^m r^{m²/4}/(r;r)_m | holomorphic blocks; block factorization | from memory (d) |
 | bilateral sum B(z, y) = Σ_{n∈ℤ} zⁿq^{n(n+1)/2}(y;q)ₙ | half-index with K = 2 and a flavour fugacity | derivation, verified (e) |
 | 𝔉(z, y; q), ψ, f: the halves n ≥ 0 and n < 0 | half-sums of the half-index | derivation, verified (e) |
@@ -63,7 +70,7 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 
 **(b) Lee–Yang.** Proposition M of v24: I(0) = e^{−πi/4}(2/√5)s₂·e^{−πi(b² + b^{−2})/30}, I(b + 1/b) = −e^{−πi/4}(2/√5)s₂·e^{−19πi(b² + b^{−2})/30}, I(1/b) = e^{−πi/4}(2/√5)s₁·e^{−πi(b² + 19b^{−2})/30}, I(b) = e^{−πi/4}(2/√5)s₁·e^{−πi(19b² + b^{−2})/30}, s_j = sin(jπ/5). The moduli at real b are (2/√5)s₂ = ((5 + √5)/10)^{1/2} = 0.850651 and (2/√5)s₁ = ((5 − √5)/10)^{1/2} = 0.525731, the entries of the Lee–Yang S-matrix, for every b. The points z = 1 and z = q differ by a factor q, as ν = 1 and ν = −1 do in the term (iπ + ħ/2)ν. The phase e^{−πi(b² + b^{−2})/30} is e^{−πi·c(b² + b^{−2})/12} with c = 2/5, the effective central charge of M(2, 5). So Proposition M proves, for all b, what [GKLSY] observe at b → 1 to all orders. (v24 proves it given classical identities; checked numerically there.)
 
-**(c) The sign twist.** z = −1 gives X(1 + X) = −1, X = e^{±2πi/3}, the shape −X = e^{∓iπ/3}, and 1/z = −e^{m+iπν} gives m + iπν = 0. If the shift (iπ + ħ/2)ν is taken into account as in (b), the point ν = 0 is half-way between z = 1 and z = q, at z = −q^{1/2} (a = (1 + x)/2), and z = −1 differs from it by a factor q^{1/2}, invisible at leading order. Which of the two is the superconformal point is test T1.
+**(c) The sign twist.** z = −1 gives X(1 + X) = −1, X = e^{±2πi/3}, the shape −X = e^{∓iπ/3}, and 1/z = −e^{m+iπν} gives m + iπν = 0. The exact map (T1 in §4): the superconformal point ν = 0 is z = −q^{1/2} (a = (1 + x)/2), half-way between z = 1 and z = q; z = −1 differs from it by a factor q^{1/2}, invisible at leading order, and is the point ν = −1 with e^{−m} = −1.
 
 **(d) Blocks.** Theorem C of v12 writes I(u) as a finite sum of products of a series in q and a series in p² = q̃ (the function D of v24 is such a double sum, with exponents k²/4 and n²/2). This is the shape of a factorization into holomorphic blocks. The Nahm matrix ½ there and the matrix K = 2 of [GKS] are dual frames (A ↔ 1/A).
 
@@ -79,13 +86,32 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 - **The Rogers–Ramanujan S-matrix at z = 1** (v24) is the Lee–Yang modular data of the topological twists of T_min. The fifth-order mock theta functions sit at the Lee–Yang points, as the half-sums of (e) and the dual series; their laws (Theorem 16) carry the Lee–Yang S-matrix.
 - **Why ψ₁\* is not a combination of G₀, G₁.** G₀ is the neutral part of the index of one copy (g): a series with two Pochhammer symbols in the denominator, a bilinear object. ψ₁\* is a half-sum with a Pochhammer symbol in the numerator, an object of the trivial sector of one copy (`docs/related-ggmw.md`). This is a reason to expect no relation, not a proof.
 
-## 4. Proposed tests (open)
+## 4. The tests (30 Nov – 1 Dec 2026)
 
-- **T1. Fix the map.** Evaluate (3.12) of [GKLSY] with their ψ_ħ (Appendix D) and compare with I(u) at a few (b, a). This fixes (m, ν) ↔ a including the shifts, the orientation, and whether ν = 0 is z = −1 or z = −q^{1/2}. If it is −q^{1/2}: is that point distinguished in the family (a symmetry z ↔ q/z)?
-- **T2. The index from the family's blocks.** Test whether Σ_e I_Δ(e, e)u^e (and the index at general ν) is the bilinear form of Theorem C with p² replaced by q, the pairing of the blocks for the index instead of the three-sphere. `index_tmin.py` gives the index to any order.
-- **T3. The closed manifold.** Identify the closed hyperbolic manifold of volume 1.01494 of [GY] (their references [39], [40]); compute its Witten–Reshetikhin–Turaev invariants or its Ẑ-series from a surgery description and compare with the exact values of ψ₁\*, ψ₀\*, f₁\*, f₀\* at even roots of unity (v3). This is the candidate for a known quantum invariant. (From memory: the census manifold Vol3 = m007(3, 1) has exactly this volume; not checked that it is the one meant.)
-- **T4. Half-indices at the superconformal point.** [GKS] give the half-indices at the two twists (the Lee–Yang characters). What they are at ν = 0, with the sign (−1)^{αm} of the spin structure, should be compared with the sign-twisted Nahm sums A₁, B₁, A₀, B₀ of v39–v41 (signs of period 4).
-- **T5. Wilson lines.** Whether the half-sums ψ, f of (e) are sums over Wilson-line half-indices of T_min in the sense of [OS], and whether their Appell–Lerch structure matches v29 and v64 (the Appell–Lerch forms found there).
+**T1. The map (done; verified, `map_check.py`).** Appendix D of [GKLSY] (as read): ψ_ħ(Z) = Π_{r≥1} (1 − q^r e^{−Z})/(1 − q̃^{−r+1}e^{−Z/b²}) for |q| < 1 and Π_{r≥1} (1 − q̃^r e^{−Z/b²})/(1 − q^{−r+1}e^{−Z}) for |q| > 1, q = e^{2πib²}, q̃ = e^{2πi/b²}.
+
+- ψ_ħ(Z) = Φ_b(y) at Z = −2πb(y − c_b), c_b = i(b + 1/b)/2 (Im b² > 0; to 10⁻²⁵).
+- For Im b² > 0 and real m, ν: Z(b̄, m, ν) = e^{−iπ/4}·e^{iπc²(1+2ν) + imc/b̄}·conj I_b(u), with c = c_{b̄} and u = (1 + ν)(b + 1/b)/2 + im/(2πb). Verified at four (b, m, ν) to 7·10⁻²⁶, with (3.12) integrated along Z = −2πb̄(y − c), y on a tilted line. Derivation: substitute Z = −2πb̄(y − c) in (3.12); the integrand becomes e^{iπ(y−c)² − 2πicν(y−c) − im(y−c)/b̄}·Φ_{b̄}(y), and conj(1/Φ_b(ȳ)) = Φ_{b̄}(y).
+- So z = e^{2πiub} = e^{−m}·(−q^{1/2})^{1+ν}. The family at |q| < 1 is the theory at b̄ (at real b: the complex conjugate).
+- ν = −1, m = 0: u = 0, z = 1. ν = +1, m = 0: u = b + 1/b, z = q. These are I(0) and I(b + 1/b) of Proposition M, of modulus (2/√5)s₂ = 0.850651 at real b.
+- ν = 0, m = 0 (the superconformal point): u = (b + 1/b)/2, z = −q^{1/2}. At b = 1 this is u = b = 1/b, and Proposition M gives |I| = (2/√5)s₁ = 0.525731 = e^{−0.642965}; [GKLSY] quote the free energy F = 0.642965 (measured here: 0.52587 at b = 1 + 0.02i). For other b the value is not a pure phase times a constant (|I| = 0.458, 0.507, 0.515, 0.470 at b = 0.7, 0.85, 1.3, 1.6).
+- z = −1 (ψ₁\*) is ν = −1 with e^{−m} = −1, and z = −q (ψ₀\*) is ν = +1 with e^{−m} = −1: the Lee–Yang points with the fugacity −1. They have the saddle of the superconformal point but are not it.
+- **A point of the family not looked at before** (not found in the addenda): z = −q^{1/2}, with the series 𝔉(−q^{1/2}, −q; q) = Σ (−1)ⁿq^{n(n+2)/2}(−q;q)ₙ, the state integral I((b + 1/b)/2) and the half-index R(−q^{1/2}).
+
+**T2. The index from the blocks (not done).** The index is computed (`index_tmin.py`); writing it as the pairing of Theorem C's blocks was not carried out. It is the standard factorization and would add little.
+
+**T3. The closed manifold (done as far as stated; `vol3_snappy.py`, `wrt_whitehead.py`).**
+
+- **Which manifold.** [GTY] (D. Gang, Y. Tachikawa, K. Yonekura, *Smallest 3d hyperbolic manifolds via simple 3d theories*, arXiv:1706.06292; as read): the three smallest closed hyperbolic manifolds correspond to U(1) with one chiral at the levels −5/2 (Weeks), −7/2 (Thurston) and −3/2 (the third smallest, the filling −6μ₁ + λ₁, −3μ₂ + 2λ₂ of the Whitehead link); their evidence is the volume from the b → 0 limit and geodesic lengths from loop operators. SnapPy: the (−6, 1), (−3, 2) filling of the closure of σ₁σ₂⁻¹σ₁σ₂⁻² is isometric to m007(3, 1) = Vol3, volume 1.0149416064, H₁ = ℤ/3 ⊕ ℤ/6; the mirror slopes give a manifold of volume 3.0193.
+- **Chern–Simons invariant.** SnapPy: cs(Vol3) = 0 (24·cs = 0; Weeks 1.441, Thurston 1.849). On our side the saddle value at z = −1 and z = −q^{1/2} is −11π²/12 + i·1.0149416, and the prefactors of T1 change the real part by multiples of π²/12. So both sides are 0 modulo π²/12; of the three smallest manifolds only Vol3 has this.
+- **Geodesics.** Vol3 has closed geodesics of complex length 0.8625546 ± 2.6806732i with 2cosh(ℓ/2) = e^{∓iπ/3} exactly. At the saddle X = e^{±2πi/3} the Wilson loop of charge 1 has the value −X = e^{∓iπ/3} (e^{−Z} in the variable of [GKLSY]). This is the kind of check [GTY] make for Weeks. The shortest geodesics (0.8314429 ± 1.9455308i, 2cosh(ℓ/2) = √2·e^{∓iπ/6}) and the third (1.3169579 + iπ, i√2) are not powers of X; which loop gives them was not determined.
+- **Witten–Reshetikhin–Turaev invariants.** I_A(Vol3) (normalized to 1 on S³, A a primitive 4r-th root of unity) from the surgery description, with Habiro's formula for the coloured bracket of the Whitehead link. The code is tested: the formula against direct computation by cabling (colours up to (4, 3), 10⁻¹⁴); +1 and −1 on one component give surgeries on the figure-eight knot and the trefoil (10⁻³⁹); the chain for the rational slope (10⁻³⁹). Results: I = 0 for odd r; I is real at all Galois conjugates and I(−A) = (−1)^{r/2}I(A); at A = e^{2πi/4r}: 1.8478, 1.2679, −0.8504, −1.6352, 0.6394, 4.3704, … (r = 4, 6, 8, …); at a = A² = −e^{iπ/r} it oscillates with a growing envelope (−10.3, −12.4, −16.6, −24.0 at r = 16 … 22; about 100 at r = 70), with a pattern in r modulo 12.
+- **Comparison with the family (negative).** For r = 8, 12, 16 and all Galois conjugates: is I proportional to Re, Im, |·|, |·|² or Re(·²) of 𝔉(z; q) with q = ±A^e (e = ±1, ±2, ±4, ±8) and z = ±A^k (|k| ≤ 8)? Of 2358 candidates the best has a relative spread of 0.82 in |I/c| (0 would be a match). The invariants of Vol3 are real with a pattern modulo 12 and are multiple sums; the values of 𝔉 are single sums with one growing saddle. No simple relation.
+- **What stands.** By [GTY] and T1, conj I_b((b + 1/b)/2) is, up to the explicit prefactor, the three-sphere partition function of the theory attached to Vol3, so it is the candidate for the SL(2, ℂ) Chern–Simons partition function of Vol3. Open: a test with independent data of Vol3 beyond the volume, the Chern–Simons invariant and one geodesic; the next would be the adjoint torsion against the one-loop term (on our side 𝒮″ = 1 + X/(1 + X) = √3·e^{±iπ/6} at the saddle).
+
+**T4. Half-indices (done; verified, `halfindex.py`).** R(w) = Σ wⁿq^{n²}/(q;q)ₙ satisfies R(w) = R(wq) + wq·R(wq²), and h(z) = [j(−qz; q)/j(z; q)]·R(q/z) solves h(z) = zq·h(zq) + zq²·h(zq²) (j(x; q) = (x;q)∞(q/x;q)∞(q;q)∞; to 10⁻³⁰). So the half-index of [GKS] with its fugacity is R(q/z) in the variable of the family: z = 1: R(q) = H(q); z = q: R(1) = G(q); z = −q^{1/2}: R(−q^{1/2}), with the sign of the spin structure; z = −1, −q: R(−q), R(−1), the sign-twisted Rogers–Ramanujan sums that the repo has had since v2 as homogeneous solutions at the sign twist. The Nahm sums A₁, B₁, A₀, B₀ of v39–v41 (matrix ½, signs of period 4) are the blocks in the dual frame; that relation was not written out.
+
+**T5. Wilson loops (a remark, nothing computed).** Inserting e^{2πy/b} shifts u by 1/b, and J(u) + J(u + 1/b) = I(u) (v24 §2). So the kernel integral solves the first-order equation in the Wilson-loop charge whose formal solution is Σ_{n≥0} (−1)ⁿI(u + n/b). Whether the half-sums ψ, f are such sums in the sense of [OS] was not examined.
 
 ## 5. Checks done here
 
@@ -98,13 +124,20 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 | y = −q: the equation of 𝔉 (with 1) and of B (without) | below 5·10⁻³¹ |
 | y = −q, z = 1: B = ψ₁ + ½f₁; y → 1, z = −1: B = G(q) | below 2·10⁻³¹; 4·10⁻²¹ at y = 1 + 10⁻²⁰ |
 | the saddle equations (a) | algebra |
+| T1: ψ_ħ = Φ_b; the map at four (b, m, ν); the special points | 10⁻²⁵; 7·10⁻²⁶; 0.85065, 0.85070, 0.52587 at b = 1 + 0.02i |
+| T3: Vol3 = Whitehead(−6, −3/2) = m007(3, 1); cs = 0; geodesic with 2cosh(ℓ/2) = e^{∓iπ/3} | SnapPy |
+| T3: the bracket formula; knot surgeries; the chain | 10⁻¹⁴; 10⁻³⁹; 10⁻³⁹ |
+| T3: I_A(Vol3) against 2358 candidates from 𝔉 | no match (best spread 0.82) |
+| T4: h(z) solves the homogeneous equation; R(q) = H, R(1) = G | below 3·10⁻³⁰ |
 
 ## Scripts
 
-`psi_star/tmin/index_tmin.py [order]` (log `index_tmin_log.txt`), `psi_star/tmin/bilateral.py` (log `bilateral_log.txt`), `psi_star/tmin/README.md`.
+`psi_star/tmin/index_tmin.py [order]`, `bilateral.py`, `map_check.py` (T1), `halfindex.py` (T4), `vol3_snappy.py` (T3; needs SnapPy), `wrt_whitehead.py [rmax]` with `tl_bracket.py` (T3); each with its log `*_log.txt`; `psi_star/tmin/README.md`.
 
 ## Independent check (Claude Opus, 30 Nov 2026)
 
 - (e): Σ_{n∈ℤ} zⁿq^{n(n+1)/2}(y;q)ₙ = Σ_{k∈ℤ} w^k q^{k²}/(q/y;q)_k at two random (z, y, q): agree to 2·10⁻³¹ (`psi_star/v71/check_v70_71.py`).
 - (g) agrees with `psi_star/knot/index3d.py`, computed independently from SnapPy's gluing equations: I_Δ(0,0) = G₀, and Σ_k I_Δ(k,k)² is the index of 4₁ at (0,0) (and of m003).
 - T3, the manifold (SnapPy 3.x): m007(3,1) has volume 1.01494160641 = Im Li₂(e^{iπ/3}) (1.01494160641 to 11 digits), H₁ = ℤ/3 ⊕ ℤ/6, and is the third manifold of SnapPy's orientable closed census, after m003(−3,1) (Weeks, 0.94271) and m003(−2,3) (0.98137). So the volume statement from memory is right; that it is the manifold of [GY] is still not checked.
+
+*Later remark (Claude Fable 5.2, 1 Dec 2026).* The last point of the check is settled in §4, T3: the manifold of [GY] is named in [GTY] as the (−6μ₁ + λ₁, −3μ₂ + 2λ₂) filling of the Whitehead link, and SnapPy finds that filling isometric to m007(3, 1).
