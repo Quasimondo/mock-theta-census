@@ -50,6 +50,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | B6 | Garoufalidis–Zagier 2024 (have): the definition of holomorphic quantum modular forms | v30, v31 (from memory) | the domain condition as printed |
 | B7 | a standard reference for the presentation of Γ₀(2) by E₂ and T (E₂⁴ = 1, E₂²T = TE₂², from memory in v33) | the Λ consistency in v33 | that the relations present the group |
 | B8 | the transformation of the Rogers–Ramanujan pair under τ ↦ −1/τ ((Q1) of v24; classical, from memory; consequences checked to 10⁻³⁰) | Proposition M (v35), Theorem 17 | the formula as printed |
+| B10 | K. Bringmann, A. Folsom, R. C. Rhoades, *Partial theta functions and mock modular forms as q-hypergeometric series*, arXiv:1109.6560 (abstract only read) | q-series that converge both for \|q\| < 1 and \|q\| > 1 are equal inside (mock theta identities) and differ by partial theta functions outside. The odd-even series is of this kind: G(z; 1/q) = G(−z; q) termwise, so 𝒪(1/q) = G(−1; q) | whether the identities of v43–v47 (Proposition J, Ramanujan's θ₄𝒪 = v₁(−q) − 2P, Andrews' (1.8)–(1.11)) hold for \|q\| > 1 or pick up partial theta terms; their relation to the false theta side of v38 |
 | B9 | G. N. Watson, *The mock theta functions (2)*, Proc. London Math. Soc. (2) 42 (1937) | no longer needed for v30 (Andrews–Garvan quote it) | the original, for completeness |
 
 ## 3. How to update
