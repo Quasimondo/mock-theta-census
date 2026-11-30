@@ -4,6 +4,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v66/check_v65_66.py`, own code: the Mordell integrals by quadrature, the Appell-type sums, the Lambert series of 𝔪, m, j and P(ζ) implemented from the text; nothing from `psi_star/v57`–`v66`; a spot check, 40 digits). At u = −0.3 + 0.8i, 0.45 + 1.1i, 1.4 + 0.6i: Lemma P23 (a), (b) (≤ 6·10⁻³³); Lemma P24 (i) for a general q; (J″); Proposition M₂ at w = 0, 0.3 + 0.2i, −0.4 + 0.1i, 1.2 − 0.3i (≤ 10⁻³⁸); N₂ = √2·K(0); Theorem 51 (≤ 5·10⁻⁴¹). Read: Lemmas P23, P24, the Corollary (iii) residues and the pole cancellation in Proposition M₂; no gap found. Not checked: Theorem 52 against an independent N (it rests on Theorems 20, 37, 38 through Theorem 50).
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 3 of §6 (a canonical solution) is done in `addendum-v67.md` (Theorems 53, 54).
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified**, **classical** (a textbook fact, quoted from memory and checked numerically here).
 
 Notation of v57, v58, v64, v65. Im u > 0, R = e^{πiu}, P = e^{−πi/u}, with R^a = e^{πiau} and P^a = e^{−πia/u} for real a; c(u) = e^{πi/4}u^{−1/2} = (−iu)^{−1/2} (principal values). 𝔪(q) = m(1, q, −1) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4(−q;q)²∞(q;q)∞); Θ(q) = Σ_{n∈ℤ} q^{n(n−1)/2} = j(−1;q) = 2(−q;q)²∞(q;q)∞, so Σ_{n∈ℤ} q^{n(n+1)/2}/(1 + qⁿ) = Θ(q)·𝔪(q). N₂(u) = k₂·Π₂(−u) = √2·∫₀^∞ e^{πiuw²/2}·cosh(πw/2)/cosh(πw) dw (the definition of v57 and Lemma P11 (i) of v58). Below the axis τ = −u, and n₊, s₀, ρ₊ as in v57–v65.

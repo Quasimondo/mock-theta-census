@@ -124,6 +124,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **The last identity proved; S2 of v57 is a theorem (v64, Theorems 47, 48).** With 𝔪(q) = m(1, q, −1) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4(−q;q)²∞(q;q)∞): s₀ − Δ = −Π·𝔪(−t) + 2𝔪(t²)/Π² − ¼Π⁶(t²;t²)∞ (Theorem 47; classical identities only). The partial sums σ_M, θ_j are Appell–Lerch values at shifted arguments (Lemma P17); summing with Euler's identities leaves one elliptic function a(ζ), which enters only through a(−1/p) − a(−1) = −φ(−p)⁴/(4Π(p²;p²)³∞) (Lemmas P18, P19). Given the Lambert series of μ: 𝔪(q) = ¼μ(q) − A(−q), hence (I4′), (I4), W = W\*, G = G\*, and N = G(R) − M·G(R̃) with the G of v58 (Theorem 48; given Theorems 20, 37, 38 and the literature formulas (L1), (L3), (K5), Andrews' relation, the Lambert series of μ).
 - **The Mordell law of 𝔪; S2 without the literature (v65, Theorems 49, 50).** For Im τ < 0: ∫₀^∞ e^{−πiτs²}/cosh(πs) ds = R^{−1/4}𝔪(R²) − i·c·P^{−1/4}𝔪(P²) − R^{−1/4}φ(R)⁴/(4(R²;R²)³∞) (Theorem 49; proved with classical facts: the Mordell integral h(w) is characterised by two quasi-periodicity relations, Lemma P20; a combination of two Appell-type sums satisfies them and is entire by Jacobi's theta transformation, Proposition M; the change of z at x = 1 is Lemma P22). Hence, given Theorems 20, 37, 38 only: N = G(R) − M·G(R̃), G = ½𝔱·V₋ + ½W·V₊, W = s₀ + (−R;R²)∞·𝔪(−R) (Theorem 50).
 - **The second Mordell law; S2 as stated in v57 (v66, Theorems 51, 52).** For Im u > 0: R^{−1/8}𝔪(−R) + c(u)·P^{−1/8}𝔪(−P) = N₂(u) = √2∫₀^∞ e^{πiuw²/2}cosh(πw/2)/cosh(πw) dw (Theorem 51: Theorem 39 (III) of v58 without the literature; the integral K(w) = ∫ e^{2πiux²−4πwx}cosh(πx)/cosh(2πx) dx is characterised by two relations with two terms each, Lemma P23, and equals a combination of the Appell-type sums in the bases −R and −P, Proposition M₂). Hence n₊ = ½s₀(R) − ½ρ₊s₀(R̃) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ), given Theorems 20, 37, 38 only (Theorem 52). The literature enters this chapter only through the names 𝔪(q) = ¼μ(q) − A(−q).
+- **All solutions; the canonical one (v67, Theorems 53, 54).** A free component W₁, holomorphic in |R| < 1, gives a solution if and only if W₁ = W + E(Z)·s^h with E entire, Z = 1/𝔣²⁴ = R/(−R;R²)²⁴∞ and s^h = R^{1/6}θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁴ (Theorem 53; 𝔣²⁴ maps the quotient by the theta group bijectively to the sphere, Lemma P25). With ε = log(1/|R|): |W| ≤ e^{2/ε} + (5/4)(1 − |R|)^{−2}e^{(1+π²/12)/ε}, and E(Z)s^h with E ≠ 0 is not O(e^{κ/ε}) for any κ < 5π²/12; so W is the only solution below that rate (Theorem 54).
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -243,7 +244,7 @@ See `docs/referee-questions-v1.md` §7.
   - The cocycle property of Ω_g for general y, which needs Lemma U for general y.
   - C < 0, and the exact domains for general y.
   - Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1.
-  - Below the axis for general z: all entries of the matrix of state integrals are explicit (Theorems 37, 38); the sign twist at the fixed point is described in v57 (numerically), with the mock partner ¼μ(−R) − A(R) of v58 and the reduction of v59; the five identities of v59 are proved (v60, v61, v64), so both observations of v57 are theorems, the second one in the form N = G(R) − M·G(R̃) without formulas from the literature (v65), and in the wording of v57 with the period integral of g₂ (v66); open: a canonical partner, and other finite sets of points closed under the law.
+  - Below the axis for general z: all entries of the matrix of state integrals are explicit (Theorems 37, 38); the sign twist at the fixed point is described in v57 (numerically), with the mock partner ¼μ(−R) − A(R) of v58 and the reduction of v59; the five identities of v59 are proved (v60, v61, v64), so both observations of v57 are theorems, the second one in the form N = G(R) − M·G(R̃) without formulas from the literature (v65), and in the wording of v57 with the period integral of g₂ (v66); the freedom is E(Z)·s^h and the solution of slowest growth is the one of v65 (v67); open: and other finite sets of points closed under the law.
   - A normalisation that singles out one solution for the sign twist below the axis, and the identification of μ₊ (v39–v41).
   - Whether the half of Theorem 32 is in the literature.
   - Error bounds that would turn the OE(n) formulas into theorems; the selection rule; the dual factor at roots of even order (numerical at N = 2, 4, 6, 8); why q = −1 and q = 1 differ; whether the sum can be made an exact formula (v48 §10, v49 §8).
@@ -1712,7 +1713,7 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–52, Propositions B, M, M₂)
+## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–54, Propositions B, M, M₂)
 
 Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56 evaluate the kernel integrals of all types and the state integrals below the axis for general z. v57, at the end of this part, uses these entries for the sign twist at the fixed point: an explicit rigid half and a free half that is the mock partner of a false theta function (numerical); v58 identifies the partner as the second-order mock theta function ¼μ(−R) − A(R) (Theorem 39); v59 reduces the two observations of v57 to five identities between power series (Theorems 40, 41), v60 and v61 prove four of them (Theorems 42–44), and with them the rigid half of v57 and the solvability statement of v39 are theorems and the law has a proved q-series solution (Theorems 45, 46); the fifth identity is verified, not proved (v62 gives it a simpler form and the solution in the form 𝐪₀/(−R;R²)∞ + ½Ω₀V₊). For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
@@ -3381,6 +3382,77 @@ So F is entire, and d = F − K satisfies the hypotheses of Lemma P23 (c). ∎
 *Proof.* Theorem 50 of v65: n₊ = ½[W(R) − ρ₊W(P)] with W = s₀ + (−t;t²)∞𝔪(−t). With (−R;R²)∞ = R^{1/24}𝔣, 𝔣(−1/u) = 𝔣(u) and ρ₊ = i·c(τ)·(R/P)^{1/6}: (−R;R²)∞𝔪(−R) − ρ₊·(−P;P²)∞𝔪(−P) = R^{1/6}𝔣·[R^{−1/8}𝔪(−R) − i·c(τ)·P^{−1/8}𝔪(−P)], and −i·c(τ) = (iτ)^{−1/2} = c(u). By Theorem 51 the bracket is N₂(u), and R^{1/6}𝔣 = R^{1/8}(−R;R²)∞. ∎
 
 **What follows in v57 and v58.** Statement (ii) of v57 §3 (g₊ solves the free law if and only if g₊ = ½s₀ + ½R^{1/8}(−R;R²)∞·Y with Y of the law with k₂Π₂) now has the explicit solution Y = Ŷ(−τ), Ŷ(u) = R^{−1/8}𝔪(−R), proved without the literature. Corollary H of v58 (below the axis the only solution of the continued law of Ŷ is the false theta function Σ εₙQ^{n(n+1)/2}) was proved given Theorem 39 and Proposition P7 of v53; with Theorem 51 in place of Theorem 39 it holds for Ŷ = R^{−1/8}𝔪(−R) without the literature. Parts (I), (II) of Theorem 39 (the laws of A and μ separately) are not reproved; they still rest on (L).
+
+*From `docs/addendum-v67.md`, notation; text unchanged.*
+
+Notation of v57–v66. Im u > 0, τ = −u, R = e^{πiu}, P = e^{−πi/u} (the R̃ of v57), R^a = e^{πiau}; ρ₊ = i·c(τ)·(R/P)^{1/6} = −(−iu)^{−1/2}·(R/P)^{1/6}; φ(R) = Σ R^{n²} = θ₃(u); 𝔪(q) = m(1, q, −1); W = s₀ + (−R;R²)∞·𝔪(−R) and G = ½𝔱·V₋ + ½W·V₊ (Theorem 50). Weber's functions
+
+  𝔣 = R^{−1/24}(−R;R²)∞,  𝔣₁ = R^{−1/24}(R;R²)∞,  𝔣₂ = √2·R^{1/12}(−R²;R²)∞,
+
+and
+
+  X = 𝔣²⁴,  Z = 1/X = R/(−R;R²)²⁴∞ = R − 24R² + …,
+
+  s^h(R) = φ(R)·[(R;R²)⁸∞ − 16R·(−R²;R²)⁸∞]/(−R;R²)⁴∞ = 1 − 26R + 78R² − ….
+
+A solution of the continued law is written ½𝔱·V₋ + ½W₁·V₊; W₁ is its free component (the component along V₋ is the same for all solutions, Theorem 45).
+
+*From `docs/addendum-v67.md`, §1–§3; text unchanged.*
+
+### [v67 §1] Classical facts
+
+- **(W) (Weber's functions; classical).** 𝔣⁸ = 𝔣₁⁸ + 𝔣₂⁸ and 𝔣·𝔣₁·𝔣₂ = √2; hence (𝔣₁⁸ − 𝔣₂⁸)² = 𝔣¹⁶ − 64/𝔣⁸ = (X − 64)/𝔣⁸. Under u → −1/u: 𝔣 → 𝔣, 𝔣₁ ↔ 𝔣₂. Under u → u + 1: 𝔣 → e^{−πi/24}𝔣₁, 𝔣₁ → e^{−πi/24}𝔣, 𝔣₂ → e^{πi/12}𝔣₂. θ₃(−1/u) = (−iu)^{1/2}θ₃(u); θ₃(u + 1) = θ₄(u); θ₄(−1/w) = (−iw)^{1/2}θ₂(w).
+- **(Γ) (the theta group; classical).** Γ_θ is generated by u → u + 2 and u → −1/u. It has the fundamental domain |Re u| ≤ 1, |u| ≥ 1, the cusps ∞ and 1 (= −1), and one class of elliptic points, that of u = i (order 2). The quotient with the cusps added is a compact Riemann surface 𝔛, with the local parameters R at ∞, e^{2πiw} at the cusp 1 (w = −1/(u − 1); the stabiliser of 1 is generated by u → 2 − 1/u, which is w → w − 1), and ((u − i)/(u + i))² at i.
+
+**Lemma P25 (proved, given (W), (Γ)).** X is invariant under Γ_θ and maps 𝔛 bijectively onto the Riemann sphere, with X = ∞ at the cusp ∞, X = 0 at the cusp 1 and X = 64 at u = i. So every Γ_θ-invariant holomorphic function on the upper half-plane is a holomorphic function of Z = 1/X on ℂ∖{0}.
+
+*Proof.* 𝔣(u + 2)²⁴ = (e^{−πi/12})²⁴𝔣²⁴ and 𝔣(−1/u) = 𝔣(u). X is holomorphic on the half-plane; at ∞, X = R^{−1}(1 + O(R)), a simple pole; at the cusp 1, with u = 1 − 1/w: 𝔣(u) = e^{−πi/24}𝔣₁(−1/w) = e^{−πi/24}𝔣₂(w), so X = −𝔣₂(w)²⁴ = −2¹²e^{2πiw}(1 + O(e^{2πiw})), a simple zero. A meromorphic function on a compact Riemann surface with exactly one pole, a simple one, is a bijection onto the sphere. 𝔣₁(i) = 𝔣₂(i) and (W) give 𝔣(i)⁸ = 2𝔣₁(i)⁸ and 𝔣(i)·𝔣₁(i)² = √2, so X(i) = 𝔣(i)²⁴ = 64. ∎
+
+### [v67 §2] The homogeneous law
+
+**Lemma P26 (proved, given (W)).** s^h = R^{1/6}·θ₃·(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁴, and s^h(R) = ρ₊·s^h(P). In the half-plane s^h vanishes exactly at the points of Γ_θ·i, to first order.
+
+*Proof.* The first statement is the definition of 𝔣, 𝔣₁, 𝔣₂. Let Ŝ₀ = θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁴. By (W), Ŝ₀(−1/u) = −(−iu)^{1/2}·Ŝ₀(u), so s^h(R)/s^h(P) = −(−iu)^{−1/2}(R/P)^{1/6} = ρ₊. θ₃ and 𝔣 have no zeros (product formulas). (𝔣₁⁸ − 𝔣₂⁸)² = (X − 64)/𝔣⁸ vanishes exactly on Γ_θ·i by Lemma P25, and X − 64 has a simple zero in the local parameter ((u − i)/(u + i))², a double zero in u. ∎
+
+**Theorem 53 (proved, given Theorems 20, 37, 38 and (W), (Γ)).** Let W₁ be holomorphic in |R| < 1. Then ½𝔱·V₋ + ½W₁·V₊ solves the continued law if and only if W₁ = W + E(Z)·s^h with E entire.
+
+*Proof.* By Theorem 50 and M·V₊(P) = ρ₊·V₊(R), the law for ½𝔱V₋ + ½W₁V₊ is n₊ = ½[W₁(R) − ρ₊W₁(P)], that is s(R) = ρ₊·s(P) for s = W₁ − W.
+
+If s = E(Z)·s^h: Z is invariant under u → −1/u and s^h(R) = ρ₊s^h(P), so s(R) = ρ₊s(P); and Z, s^h are holomorphic in the disc ((−R;R²)∞ has no zero there).
+
+Conversely let s be holomorphic in the disc with s(R) = ρ₊s(P), and Ŝ = R^{−1/6}s. Then Ŝ(−1/u) = −(−iu)^{1/2}Ŝ(u), in particular Ŝ(i) = −Ŝ(i) = 0. The quotient Φ = Ŝ/Ŝ₀ = s/s^h is invariant under u → −1/u and under u → u + 2 (it is a function of R). It is meromorphic in the half-plane with at most simple poles, on Γ_θ·i; it is holomorphic at i because Ŝ(i) = 0, hence at all points of Γ_θ·i by invariance. By Lemma P25, Φ = E(Z) with E holomorphic on ℂ∖{0}. Near R = 0, Φ = s/s^h is holomorphic in R (s^h(0) = 1) and Z = R(1 + O(R)) is a local parameter, so E is holomorphic at Z = 0 too. ∎
+
+**Corollary (proved, given the same).** For k ≥ 0, Zᵏs^h = Rᵏ + O(R^{k+1}) is a power series with integer coefficients. For every n and every choice of the first n coefficients there is a solution whose free component has these coefficients (take E a polynomial of degree less than n).
+
+### [v67 §3] Growth
+
+Write ϱ = |R| and ε = log(1/ϱ); p = −R.
+
+**Lemma P27 (proved).** For |R| < 1: |s₀(R)| ≤ e^{2/ε} and |(−R;R²)∞·𝔪(−R)| ≤ (5/4)·(1 − ϱ)^{−2}·e^{(1+π²/12)/ε}.
+
+*Proof.* s₀ = −Σ_{M≥1}(−1)^M p^{M²}σ_M/(p²;p²)_M with |σ_M| ≤ M·ϱ^{−M(M−1)/2} ≤ 2^M·ϱ^{−M(M−1)/2} and |1/(p²;p²)_M| ≤ 1/(ϱ²;ϱ²)_M ≤ 1/(ϱ;ϱ)_M. So |s₀| ≤ Σ_M (2ϱ)^M ϱ^{M(M−1)/2}/(ϱ;ϱ)_M = (−2ϱ;ϱ)∞ ≤ exp(2ϱ/(1 − ϱ)) ≤ e^{2/ε} (Euler; log(1 + x) ≤ x; e^ε − 1 ≥ ε).
+
+By Euler's (−p;p)∞ = 1/(p;p²)∞: (p;p²)∞·𝔪(p) = [1 + 4Σ_{n≥1} p^{n(n+1)/2}/(1 + pⁿ)]·(p;p²)²∞/(4(p²;p²)∞). The bracket is at most 1 + 4Σ ϱⁿ/(1 − ϱ) ≤ 5/(1 − ϱ)². |(p;p²)∞|² ≤ (−ϱ;ϱ²)²∞ ≤ exp(2ϱ/(1 − ϱ²)) ≤ e^{1/ε}. And 1/|(p²;p²)∞| ≤ 1/(ϱ²;ϱ²)∞ ≤ exp(∫₀^∞ −log(1 − e^{−2xε}) dx) = e^{π²/(12ε)}. ∎
+
+**Lemma P28 (proved, given (W)).** For u = 1 − 1/w with Im w ≥ 1:
+
+  s^h(R) = R^{1/6}·e^{−πi/6}·(−iw)^{1/2}·θ₂(w)·[𝔣(w)⁸ + 𝔣₁(w)⁸]/𝔣₂(w)⁴,  |s^h(R)| ≥ ½·e^{−π/6}·|w|^{1/2}·e^{5π·Im w/12},
+
+and Z = −𝔣₂(w)^{−24} = −2^{−12}e^{−2πiw}(1 + O(e^{2πiw})).
+
+*Proof.* By (W): 𝔣(u) = e^{−πi/24}𝔣₂(w), 𝔣₁(u) = e^{−πi/24}𝔣(w), 𝔣₂(u) = e^{πi/12}𝔣₁(w), θ₃(u) = θ₄(−1/w) = (−iw)^{1/2}θ₂(w); so 𝔣₁(u)⁸ − 𝔣₂(u)⁸ = e^{−πi/3}[𝔣(w)⁸ + 𝔣₁(w)⁸]. With q_w = e^{2πiw}, |q_w| ≤ e^{−2π}: θ₂(w) = 2q_w^{1/8}(1 + O(q_w)), 𝔣(w)⁸ + 𝔣₁(w)⁸ = 2q_w^{−1/6}(1 + O(q_w)), 𝔣₂(w)⁴ = 4q_w^{1/6}(1 + O(q_w)), with explicit products; the quotient is q_w^{−5/24} times a factor between ½ and 2. And |R^{1/6}| = e^{−π·Im u/6} ≥ e^{−π/6} since Im u = Im w/|w|² ≤ 1. ∎
+
+**Theorem 54 (proved, given Theorems 20, 37, 38 and (W), (Γ)).**
+
+- (a) |W(R)| ≤ e^{2/ε} + (5/4)(1 − ϱ)^{−2}e^{(1+π²/12)/ε} for |R| < 1.
+- (b) Let E be entire and s = E(Z)·s^h. If |s(R)| ≤ C·e^{κ/ε} for all |R| < 1 with some κ < 5π²/12, then E = 0.
+- (c) W is the only function W₁, holomorphic in |R| < 1, such that ½𝔱V₋ + ½W₁V₊ solves the continued law and |W₁(R)| ≤ C·e^{κ/ε} for some C and some κ < 5π²/12.
+
+*Proof.* (a) is Lemma P27 (1 + π²/12 < 2). (b) Take w with |Re w| ≤ ½ and Im w = Y ≥ 1, u = 1 − 1/w. Then ε = π·Im u = πY/|w|² ≥ πY/(Y² + ¼), so 1/ε ≤ (Y + 1/(4Y))/π and |s(R)| ≤ C·e^{κ/(4π)}·e^{κY/π}. With Lemma P28: |E(Z)| ≤ C′·Y^{−1/2}·e^{(κ/π − 5π/12)·Y}, which tends to 0 for Y → ∞, uniformly in Re w. As w runs through |Re w| ≤ ½, Im w ≥ Y₀, the point Z = −𝔣₂(w)^{−24} runs through a full neighbourhood of ∞ (Lemma P25: e^{2πiw} is a local parameter at the cusp 1). So E(Z) → 0 for Z → ∞, and E = 0 by Liouville's theorem. (c) By Theorem 53, W₁ − W = E(Z)s^h; by (a) it is O(e^{κ′/ε}) with κ′ = max(κ, 2.1) < 5π²/12; by (b), E = 0. ∎
+
+*Remarks.* The proof of (b) uses the bound only near R = −1. Near R = +1 (u → 0, equivalent to the cusp ∞) the law gives W₁(R) = ρ₊W₁(P) + 2n₊ with P → 0, and |ρ₊| = |u|^{−1/2}·|R/P|^{1/6} ≈ e^{(π²/6)/ε}; W(0) = ¼. For W this growth is seen numerically (|W(0.95)| = 1.64·10¹⁴ = 1.00·¼·|ρ₊|; verified, not proved: it needs a bound for n₊ near τ = 0). So the exponent 2 in (a) cannot be lowered below π²/6 = 1.64…. On the radius to −1 the growth of W is much smaller than the bound (§4).
+
+**The mock partner.** With W₁ = s₀ + R^{1/8}(−R;R²)∞·Ŷ₁ (v57): Ŷ₁ = Ŷ + s/(R^{1/8}(−R;R²)∞) = Ŷ + Ŝ/𝔣 with s = W₁ − W, Ŷ = R^{−1/8}𝔪(−R). So the solutions of the law of Theorem 51 with R^{1/8}Ŷ₁ holomorphic in the disc are Ŷ + E(Z)·𝔣³θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸, and Theorem 54 selects E = 0.
 
 ---
 

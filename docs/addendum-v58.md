@@ -14,6 +14,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): Theorem 39 (III) is proved without (L) in `addendum-v66.md` (Theorem 51), for Ŷ written with the Lambert series: Ŷ(u) = R^{−1/8}·𝔪(−R), 𝔪(q) = m(1, q, −1). Parts (I), (II) still rest on (L).
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 1 of §4 (a canonical Y) is answered in `addendum-v67.md`: the solutions with power-series components are Ŷ + E(Z)·𝔣³θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ with E entire and Z = 𝔣^{−24} (Theorem 53), and Ŷ = R^{−1/8}𝔪(−R) is the one for which the free component of the solution grows slowest at R = −1 (Theorem 54).
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named statement, which has its own label), **verified** (numerics to the stated precision, or exact power series to a stated order; no proof), **derivation** (a short argument from verified statements), **literature (as read)**: taken from a paper through an automatic text extraction of its PDF, or from a search-result excerpt; each such formula that is used here was also checked numerically here.
 
 Notation. In §1–§2 u is in the upper half-plane, R = e^{πiu}, R̃ = e^{−πi/u}, c(u) = e^{πi/4}·u^{−1/2}, and a prime means "at −1/u"; c(u)·c(−1/u) = 1 there. (In v57 the variable is τ = −u with Im τ < 0, R = e^{−πiτ} is the same number, and Y(τ) = Ŷ(−τ).) α = −πiu, β = πi/u, so αβ = π², R = e^{−α}, R̃ = e^{−β}, Re α > 0, and √(π/α) = c(u). As in v57: ε = (+, +, −, −) of period 4,

@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v66)
+# Handoff: ψ\* modularity project (state after addendum v67)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -211,6 +211,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Proved, given Theorems 20, 37, 38: Theorem 52: n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞k₂Π₂(τ) (from Theorem 50 and Theorem 51).
 - Literature left in the sign-twist chapter: only the names 𝔪(q) = ¼μ(q) − A(−q) ((AL), Andrews) and the separate laws (I), (II) of Theorem 39 ((L)).
 - The consolidated document takes v66 notation and §1–§4 at the end of Part 11.
+
+**Addendum v67 (30 Nov 2026; all solutions of the sign-twist law, the canonical one).** `docs/addendum-v67.md`, script `psi_star/v67/canonical.py`. Not yet checked by the second instance.
+- Notation: Weber 𝔣, 𝔣₁, 𝔣₂ in R = e^{πiu}; X = 𝔣²⁴, Z = 1/X = R/(−R;R²)²⁴∞; s^h = φ(R)[(R;R²)⁸∞ − 16R(−R²;R²)⁸∞]/(−R;R²)⁴∞ = R^{1/6}θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁴ = 1 − 26R + …; ε = log(1/|R|).
+- Proved (classical facts on Weber's functions and the theta group): Lemma P25 (X: Γ_θ\ℍ* → sphere bijective; X(i) = 64); Lemma P26 (s^h(R) = ρ₊s^h(P); zeros exactly on Γ_θ·i, simple); Lemma P27 (|s₀| ≤ e^{2/ε}, |(−R;R²)∞𝔪(−R)| ≤ (5/4)(1 − |R|)^{−2}e^{(1+π²/12)/ε}); Lemma P28 (at u = 1 − 1/w: |s^h| ≥ ½e^{−π/6}|w|^{1/2}e^{5π Im w/12}, Z = −𝔣₂(w)^{−24}).
+- Proved, given Theorems 20, 37, 38: Theorem 53 (W₁ holomorphic in the disc is the free component of a solution iff W₁ = W + E(Z)s^h, E entire); Theorem 54 (W is the only one with |W₁| ≤ Ce^{κ/ε}, κ < 5π²/12). For the mock partner: Ŷ₁ = Ŷ + E(Z)𝔣³θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸.
+- Verified: growth of W on the radius to −1 (y·log|W| = 0.143 at R = −e^{−πy}, y = 0.025); at R → +1, |W| ≈ ¼|ρ₊| ≈ e^{(π²/6)/ε}; the law for E = 1, Z, e^Z − 3Z².
+- Open: the exact rate of W at R = −1; the same description for the other pairs of v53, v54.
+- The consolidated document takes v67 notation and §1–§3 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 
