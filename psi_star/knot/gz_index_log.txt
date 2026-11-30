@@ -1,0 +1,3 @@
+M = 500, D = 3; right side ['Ind(q^1)', 'G0(q^1)^2', 'G1(q^1)^2', 'Ind(q^2)', 'G0(q^2)^2', 'G1(q^2)^2']: 42 columns, rank 42
+relations (T1, T2, a, b, c, nullity): none
+(prefactor (q;q)^a (q^2;q^2)^b (q^4;q^4)^c, a, b in -3..3, c in -2..2; mod 1000003)
