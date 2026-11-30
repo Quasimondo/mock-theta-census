@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of `addendum-v59.md` §5: proofs of the identities (P), (I1)–(I4) to which v59 reduced Observations S1, S2 of v57. Done here: (P), (I3), (I1). Open: (I2), (I4). Scripts and output are in `psi_star/v60/`.
 
+**Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v60/check_v60.py`, own code: integer power series and polynomials in p, Gaussian binomials by the Pascal rule; nothing from `psi_star/v57`–`v60`; a spot check). Exact: the four sign rules (m < 100); Gauss's identity and its companion, w_{m+1} = 1 + p^m·w_m and the finite identity of Theorem 42 (N < 30); Lemma P14 with random integer c_m ∈ [−5, 5]; (P) in the base p, Theorem 42, the remark after it (𝔱/(p;p²)∞ = Σ_{i≥1} pⁱn_i and the recurrence of the n_i), and the open identity (I2−), all to p³⁰⁰ (I2− to p²⁹⁹). Numerically (30 digits, four τ, two with |Re τ| > 1): the modular facts of Step C, c·φ(P) = i·φ(R), c(τ)c(−1/τ) = −1, 𝔣(u) = 𝔣(−1/u). Read: the proofs of Lemma P14, Theorem 42 and the uniqueness step of Theorem 43; no gap found. Not checked here: Steps A and B of §3 (they rest on Theorems 20 and 37) and the constant identity of Step C beyond the three facts above.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named statements, which have their own labels), **verified** (exact power series or polynomials to the stated order, or numerics; no proof), **classical** (a standard identity, named).
 
 Notation of v59 (variable t; A₁, B₁, A₀, B₀, V_±, 𝔑, φ, θ_j, ψ_j, S[·], the tail series 𝔱; for the modular part τ, R, P, c, ν·b, 𝔣, u = −τ). In addition

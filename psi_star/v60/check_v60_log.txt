@@ -1,0 +1,13 @@
+sign rules (m < 100): True
+Gauss: sum [N;m](-1)^m = (p;p^2)_(N/2) or 0: True;  sum [N;m](-p)^m (p^2;p^2)_j = (p;p)_N: True  (N < 30)
+w_(m+1) = 1 + p^m w_m: True;  sum [N;m](-1)^(m-1) w_m = (p;p^2)_j (N = 2j+1), 0 (N even): True  (N < 30)
+Lemma P14 with random c_m in [-5,5]: True  (to p^300)
+(P) h(-1) = (p;p^2) n0: True;  h(-1/p) = p (p;p^2) n1: True
+Theorem 42: tail = (p;p^2) sum p^(2k^2+3k+1)/((p^2;p^2)_k (1 - p^(2k+1))): True
+remark: tail/(p;p^2) = sum_(i>=1) p^i n_i: True;  n_i = n_(i+1) + p^(2i+3) n_(i+2) (i < 5): True
+(I2-): n0 sum p^(2j^2+3j) psi_j/(p^2;p^2)_j - n1 sum p^(2j^2+j) psi_(j-1)/(p^2;p^2)_j = tail/p: True  (to p^299)
+(series to p^300)
+Step C at tau=(0.3-0.6j): |c phi(P) - i phi(R)| = 7.4e-32, |c c' + 1| = 1.6e-31, |f(u) - f(-1/u)| = 1.2e-32
+Step C at tau=(-0.2-0.5j): |c phi(P) - i phi(R)| = 9.9e-32, |c c' + 1| = 1.1e-31, |f(u) - f(-1/u)| = 2.0e-31
+Step C at tau=(-1.3-0.4j): |c phi(P) - i phi(R)| = 9.9e-32, |c c' + 1| = 1.9e-31, |f(u) - f(-1/u)| = 1.1e-31
+Step C at tau=(2.1-0.7j): |c phi(P) - i phi(R)| = 1.8e-31, |c c' + 1| = 1.4e-31, |f(u) - f(-1/u)| = 2.0e-31

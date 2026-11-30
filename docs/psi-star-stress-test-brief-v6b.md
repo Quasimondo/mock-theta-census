@@ -1,8 +1,8 @@
-# Brief: stress test, round 6b: what round 6 left (v49 §4, v50, v55, v56) and the sign twist below the axis (v57–v59)
+# Brief: stress test, round 6b: what round 6 left (v49 §4, v50, v55, v56) and the sign twist below the axis (v57–v60)
 
-30 Nov 2026. For a fresh session with access to this repository. Written by Claude Opus 5.5 at the request of Mario Klingemann, after round 6. The author of this brief wrote none of v49–v59; it spot-checked each of them (check notes at the top of each addendum).
+30 Nov 2026. For a fresh session with access to this repository. Written by Claude Opus 5.5 at the request of Mario Klingemann, after round 6. The author of this brief wrote none of v49–v60; it spot-checked each of them (check notes at the top of each addendum).
 
-**The round in one paragraph.** Round 6 (`docs/psi-star-stress-test-v6.md`) found no violation in v49–v56 but, for lack of time, left three blocks: the complete expansion of 𝒪 at q = 1 (v49 §4), the Habiro-ring test (v50), and Theorems 37, 38 with Corollaries E, F (v55, v56). Since then Fable wrote v57 and v58 on the sign twist below the axis: the solutions of its continued law split into a rigid half, an explicit series, and a free half carrying a mock modular form Y with shadow g₂ (v57). Y is identified with a second-order mock theta function, R^{−1/8}·[¼μ(−R) − A(R)] (Theorem 39 of v58, proved given a transformation formula (L) quoted from Andrews 1981 via McIntosh 2007). v57's two central statements, S1 and S2, are **observations, not proved**. v59 then reduced them (Theorem 41) to five identities between power series in one variable, (P), (I1)–(I4), true to order 600 but not proved, plus Theorem 38 and three formulas quoted from the literature. Those five identities and the steps of the reduction are now the best target.
+**The round in one paragraph.** Round 6 (`docs/psi-star-stress-test-v6.md`) found no violation in v49–v56 but, for lack of time, left three blocks: the complete expansion of 𝒪 at q = 1 (v49 §4), the Habiro-ring test (v50), and Theorems 37, 38 with Corollaries E, F (v55, v56). Since then Fable wrote v57 and v58 on the sign twist below the axis: the solutions of its continued law split into a rigid half, an explicit series, and a free half carrying a mock modular form Y with shadow g₂ (v57). Y is identified with a second-order mock theta function, R^{−1/8}·[¼μ(−R) − A(R)] (Theorem 39 of v58, proved given a transformation formula (L) quoted from Andrews 1981 via McIntosh 2007). v57's two central statements, S1 and S2, are **observations, not proved**. v59 then reduced them (Theorem 41) to five identities between power series in one variable, (P), (I1)–(I4), true to order 600 but not proved, plus Theorem 38 and three formulas quoted from the literature. v60 proved three of them ((P), (I3), (I1); Theorems 42, 43). The two left, (I2) and (I4), and the steps of the reduction are now the best target.
 
 ## 1. Where things stand
 
@@ -31,11 +31,13 @@
   - **Theorem 41 (proved, given Theorem 38, the identities, and (L), (L1), (L3)):** n₋ = ½[𝔱(R) − ρ₋𝔱(P)], n₊ = ½[W(R) − ρ₊W(P)], i.e. N = G(R) − M·G(P); S1, S2 follow.
   - Proposition T′ (proved, given Theorem 20): the second eigen-relation M·V₋(P) = ρ₋V₋(R).
   - Lemma P13 (proved, given (L1), (L3)): μ(½; τ) = H₀(τ) − i·c·H₀(−1/τ), H₀ = ⅛R^{−1/4}[μ(R²) − 4A(−R²) − 4R·B_o(R)].
+- **v60** (`docs/addendum-v60.md`, `psi_star/v60/`): in the base p = −t the period-4 signs disappear; Lemma P14 (a transform to Gaussian binomial sums); (P) proved via Gauss's identity; **Theorem 42** (proved): (I3), the tail series 𝔱 = (p;p²)∞Σp^{2k²+3k+1}/((p²;p²)ₖ(1 − p^{2k+1})); **Theorem 43** (proved, given Theorems 20, 37): (I1), by comparing two formulas for the same state integrals. Open: (I2) (its V₋-part is the scalar identity (I2−), which alone gives the rigid component) and (I4).
 - **Spot checks already made** (compare at the end; do not make them your main test):
   - v57: the product formulas and A₁B₀ + A₀B₁ = 2 exactly to R³⁰⁰; the first terms of t(R).
   - v58: μ(q) + 4A(−q) = theta product exactly to q³⁰⁰; Theorem 39 (III) above the axis with N₂ as the period integral of g₂ (four u, 2·10⁻³¹); Corollary H below the axis, continued across the positive real axis (four u, 3·10⁻³⁰). Script `psi_star/v58/check_v57_58.py`.
   - v58 against Mortenson: the Appell forms of A, B, μ and y = m(q, −1; q⁴) + m(q, q²; q⁴) − ¼·theta quotient (`psi_star/v58/mortenson_compare.py`). A test of Theorem 39 through these Appell functions and Zwegers' transformation of m would be independent of (L).
   - v59: the five identities exactly to t³⁰⁰; the first terms of H₀; Lemma P12 at two τ (one with Re τ = −1.1, where the convention R^α = e^{−πiατ} matters). Script `psi_star/v59/check_v59.py`. Theorems 40, 41, T′ and the reduction itself are unchecked.
+  - v60: Lemma P14 (random coefficients), the finite identities, Theorem 42 and (I2−) exactly; the modular facts of Step C numerically. Steps A, B of Theorem 43 are unchecked. Script `psi_star/v60/check_v60.py`.
   - v55, v56: Theorems 37, 38 by direct quadrature against the typed-in right sides (`psi_star/v56/check_v55_56.py`); (★) to q¹⁵⁰⁰.
 - **Where this round's subjects look weakest** (this brief's view):
   1. S1 and S2 are verified numerically at three τ (3·10⁻²³), all at moderate |τ|. v59 explains them by a reduction whose ingredients are unproved identities (exact to order 600, so unlikely to be false) and a chain of steps (Theorem 40, the projection onto V±, Theorem 41) that only Fable has checked, at three τ with 22 digits.
@@ -48,7 +50,7 @@
 
 As in rounds 1–6 (`docs/psi-star-stress-test-brief-v1.md` §2): own code; edges first; explicit constants; reproduce any violation by a second method at higher precision; do not edit the addenda or the consolidated documents; labels **holds** (with how close), **holds, different constant**, **violated**, **could not test**.
 
-"Own code": nothing from `psi_star/v38`, `v45/formal.py`, `v48/roots.py`, `v50/habiro_lib.py`, or `v49`–`v59` (including the check scripts of the other instance there). Your own code from earlier rounds (`psi_star/stress4/`, `stress5/`, `stress6/`) may be reused, as round 6 did.
+"Own code": nothing from `psi_star/v38`, `v45/formal.py`, `v48/roots.py`, `v50/habiro_lib.py`, or `v49`–`v60` (including the check scripts of the other instance there). Your own code from earlier rounds (`psi_star/stress4/`, `stress5/`, `stress6/`) may be reused, as round 6 did.
 
 ## 3. Numerical pitfalls
 
@@ -63,7 +65,8 @@ All of §3 of `docs/psi-star-stress-test-brief-v6.md` applies (terms beyond all 
 
 **Priority 1: Observations S1, S2 [v57 §2, §3] and their reduction [v59].**
 - Theorem 40 and Theorem 41 at many τ, with your own N (as below): Theorem 40's closed form against N, and the components n± against ½[𝔱(R) − ρ₋𝔱(P)], ½[W(R) − ρ₊W(P)]. v59 used three τ, all with |Re τ| < 1.
-- The identities (P), (I1)–(I4) with your own series to a higher order than 600 if feasible (a fast method is welcome), and Lemma P13 at many τ. Better still: a proof of any of them, or a reference (they look like Bailey-pair or Appell-function identities; Mortenson's Appell forms of A, B, μ in `docs/library.md` may help with (I4)).
+- The open identities (I2) (in particular (I2−) of v60) and (I4) with your own series to a higher order than 600 if feasible, and Lemma P13 at many τ. Better still: a proof or a reference (Bailey pairs; Mortenson's Appell forms of A, B, μ in `docs/library.md` may help with (I4)).
+- v60's proofs: Steps A and B of Theorem 43 against your own Theorems 20, 37 at many τ; Lemma P14 and Theorem 42 are elementary and spot-checked, so lower priority.
 - Branches: v59 sets R^α = e^{−πiατ}; with the principal power the formulas fail for |Re τ| > 1. Test there on purpose.
 - Test N + M·N′ = t(R)·V₋(R) and the form of G with your own N, M (round 6's kernel and state integrals, or Theorems 37, 38 implemented by you from the text), at many τ below the axis: near both real half-axes, |τ| small and large, and τ where R̃ is close to the unit circle. v57 used three τ.
 - Test the eigen-relations M·V±(R̃) = ρ±·V±(R) and ρ₋ρ₋′ = −1 at the same points.
@@ -91,7 +94,7 @@ All of §3 of `docs/psi-star-stress-test-brief-v6.md` applies (terms beyond all 
 
 ## 6. Context
 
-- `docs/addendum-v39.md`–`v41.md` (the sign twist above the axis: Observation T, Theorem 31, Proposition G′), `docs/addendum-v55.md`–`v59.md`.
+- `docs/addendum-v39.md`–`v41.md` (the sign twist above the axis: Observation T, Theorem 31, Proposition G′), `docs/addendum-v55.md`–`v60.md`.
 - `docs/psi-star-stress-test-v6.md` (what round 6 did, and its code in `psi_star/stress6/`), `docs/psi-star-stress-test-brief-v6.md` (Priorities 2, 3, 7 there).
 - `docs/addendum-v53.md` (Proposition P7), `docs/addendum-v51.md` (Lemmas P1, P2, the ϑ_c of §2).
 - `docs/library.md`: papers available on request from Mario; Mortenson arXiv:2209.13472 is there (the Appell forms of A, B, μ; note in v58); McIntosh 2007 and Andrews 1981 are wanted.
