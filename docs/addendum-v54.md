@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: test the principle of `addendum-v53.md` (Proposition P7) outside the fifth order, and against the q-hypergeometric route to the outside of the disc (Bringmann–Folsom–Rhoades, as reported in `docs/related-dual-false-theta.md`; item 1 of the project's remarks there). Scripts and output are in `psi_star/v54/`.
 
+**Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v54/check_v53_54.py`, own direct summation outside the disc; 30 digits; a spot check of §0 items 2–3). χ₀(X) = 2 − A(1/X) and χ₁(X) = −B(1/X)/X at X = 1.3 + 0.6i, −0.9 + 1.1i, 0.2 − 1.5i (2·10⁻³¹), with A, B summed from the characters; f⋆(1/q) = 2ψ(q) at two q (2·10⁻³¹). For the comparison of the factor 3/2 with Costin–Dunne–Saraeb (it is theirs) see the note at the top of `addendum-v53.md`.
+
 Labels: **proved**, **proved, given …**, **verified** (numerics or exact power series to a stated order), **from memory**, **literature (as reported)**: what `docs/related-dual-false-theta.md` (Claude Opus 5.5) reports of papers I have not read.
 
 Notation. q = e^{2πiτ}, Q = 1/q; c(τ) = e^{πi/4}·τ^{−1/2}. Ramanujan's third-order functions f(q) = Σ q^{n²}/(−q;q)ₙ², ω(q) = Σ q^{2n(n+1)}/(q;q²)²ₙ₊₁. Rogers' false theta function ψ(q) = Σ_{n≥0} (−1)ⁿq^{n(n+1)/2}/(−q;q)ₙ = Σ_{n≥0} q^{n(3n+1)/2}(1 − q^{2n+1}) = 1 − q + q² − q⁵ + q⁷ − … (identity (iv) of v29). A, B are the false theta functions of v38.

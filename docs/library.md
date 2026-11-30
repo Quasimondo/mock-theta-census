@@ -21,7 +21,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | P. Di Francesco, R. Kedem, S. Khoroshkin, G. Schrader, A. Shapiro, *Ruijsenaars wavefunctions as modular group matrix coefficients*, arXiv:2402.14214 | Opus: `related-arithmetic.md` §2 | |
 | L. Liles, E. McSpirit, *Infinite families of quantum modular 3-manifold invariants*, arXiv:2306.14765 | Opus: README Related work | |
 | M. Jagadale, *Mock modularity, resurgence, and dual false theta functions*, arXiv:2610.00516 | Opus: `related-dual-false-theta.md`; Fable: v38 | |
-| O. Costin, G. V. Dunne, A. Saraeb, *Resurgent rigidity of mock theta functions*, arXiv:2609.40276 | Opus: §1–§3 only (`related-dual-false-theta.md`) | §4–§5 (proofs) not read: item B5 |
+| O. Costin, G. V. Dunne, A. Saraeb, *Resurgent rigidity of mock theta functions*, arXiv:2609.40276 | Opus: §1–§3 (`related-dual-false-theta.md`); 30 Nov: (49), (20)–(24), (43), Theorem 3.28, Note 3.27, §4.4.1 (153) for v53 | the factor −3/2 of v53 is theirs; (153) is a second transcription of Gordon–McIntosh's law of χ₀, χ₁, equal to v24's (Q2); the proofs of §4–§5 not read |
 | M. C. N. Cheng, I. Coman, P. Kucharski, D. Passaro, G. Sgroi, *3d modularity revisited*, arXiv:2403.14920 | Opus: README Related work | |
 | R. Chen, F. G. Garvan, *A proof of the mod 4 unimodal sequence conjectures and related mock theta functions*, arXiv:2010.14315 (Adv. Math. 398, 2022) | Opus: `related-arithmetic.md` §4 | no order 5; §5 asks for mod-4 extensions of Wang's parity results |
 | D. Chen, L. Wang, *Representations of mock theta functions*, arXiv:1811.07686 | | definitions of the fifth-order functions (§6) |
