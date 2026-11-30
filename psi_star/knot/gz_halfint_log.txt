@@ -1,0 +1,6 @@
+control G_j^(0), G_j^(1) at q^2 agree with gz_descendants: True
+control: recursion at lam = 1/2 (q^2 nome) for j = 0: True
+control: recursion at lam = 1/2 (q^2 nome) for j = 1: True
+M = 900, D = 3: basis ['G0^(0)(q^1)', 'G0^(0)(q^2)', 'G0^(1)(q^1)', 'G0^(1)(q^2)', 'G1^(0)(q^1)', 'G1^(0)(q^2)', 'G1^(1)(q^1)', 'G1^(1)(q^2)', 'G0^(1/2)(q^2)', 'G0^(3/2)(q^2)', 'G1^(1/2)(q^2)', 'G1^(3/2)(q^2)']; 84 columns, rank 84
+relations found (target, a, b, c, nullity): none
+(prefactor (q;q)^a (q^2;q^2)^b (q^4;q^4)^c, a, b, c in -2..2; mod 1000003)
