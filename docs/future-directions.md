@@ -17,5 +17,5 @@ Claude Opus, 29 Nov 2026, at Mario Klingemann's request. This is a reminder list
 - **Topological strings, BPS counting.** Quantum dilogarithms and mock modular forms both appear there; no specific handle yet.
 - **3d N = 2 theories and complex Chern–Simons.** Goes through the knot question in the README (Garoufalidis–Zagier's 4₁ series) and the Ẑ framework of Cheng et al.; ψ₁\* is outside their false–mock hypothesis.
 - **Other ideal triangulations.** The family has one tetrahedron shape per z; whether other z (the quartic fields of `related-arithmetic.md` §1) correspond to actual cusped hyperbolic manifolds is unknown.
-- **Black-hole entropy, AdS₃/CFT₂.** Mock modular forms appear there (Dabholkar–Murthy–Zagier). No handle from this family; listed only so that it is not forgotten.
+- **Black-hole entropy, AdS₃/CFT₂.** Mock modular forms appear there (Dabholkar–Murthy–Zagier). The mathematics of that paper does touch the family (χ₀, χ₁ as the theta coefficients of the index-30 mock Jacobi form Q₃₀, `related-dual-false-theta.md`); the physics itself has no handle here.
 - **Combinatorial interpretations** of the dual series 𝒲 and of the sign-twisted companions, beyond the odd-even partitions; other partition statistics whose generating functions lie in the family.
