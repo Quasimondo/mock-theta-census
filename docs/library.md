@@ -52,6 +52,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | B6 | Garoufalidis–Zagier 2024 (have): the definition of holomorphic quantum modular forms | v30, v31 (from memory) | the domain condition as printed |
 | B7 | a standard reference for the presentation of Γ₀(2) by E₂ and T (E₂⁴ = 1, E₂²T = TE₂², from memory in v33) | the Λ consistency in v33 | that the relations present the group |
 | B8 | the transformation of the Rogers–Ramanujan pair under τ ↦ −1/τ ((Q1) of v24; classical, from memory; consequences checked to 10⁻³⁰) | Proposition M (v35), Theorem 17 | the formula as printed |
+| B11 | F. G. Garvan, *New fifth and seventh order mock theta function identities*, arXiv:1402.1884 (cited in `d1151.md` §2 as a Hecke-type reference; one sentence of its introduction quoted in v24, on Watson and the fifth-order transformation laws; not read) | Theorem 17 (v24): the law of χ₀, χ₁ | Hecke–Rogers indefinite theta series for χ₀, χ₁: a second route to their transformation law (Zwegers' indefinite theta functions), and a comparison with the indefinite form of v28 (N5); for seventh order, `future-directions.md` (other orders) |
 | B9 | G. N. Watson, *The mock theta functions (2)*, Proc. London Math. Soc. (2) 42 (1937) | no longer needed for v30 (Andrews–Garvan quote it) | the original, for completeness |
 
 ## 3. How to update
