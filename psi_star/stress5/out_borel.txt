@@ -1,0 +1,6 @@
+q = 1, K -> 1/pi                                 68 agreed coefficients: K = (0.3183098861838 + 0.0j) (start 54: (0.318309886184 + 0.0j)); |K - claim|/claim = 3.9e-14  [18 s]
+q = -1, E = +i Cl2/2, |K| -> 1/(2 pi)            46 agreed coefficients: K = (0.1591549430919 + 8.7633972013955e-18j) (start 32: (0.159154943092 + 1.945755414e-23j)); |K - claim|/claim = 8.3e-15  [59 s]
+q = i, E = -i Cl2/8, |K| -> 0.0823846607888      46 agreed coefficients: K = (0.08238466078878 - 4.5315999918685e-18j) (start 32: (0.0823846607888 - 1.00599780139e-23j)); |K - claim|/claim = 2.4e-13  [111 s]
+q = i, E = +i Cl2/8, |K| -> 0.307463739828       46 agreed coefficients: K = (0.30746373982806 + 1.6940854047683e-17j) (start 32: (0.307463739828 + 3.76180880932e-23j)); |K - claim|/claim = 1.9e-13  [108 s]
+closed forms of v48's two constants at q = i: |c0(+)|/(2 pi |c0(-)|) = 0.08238466078878, |c0(-)|/(2 pi |c0(+)|) = 0.3074637398281
+run time 295 s

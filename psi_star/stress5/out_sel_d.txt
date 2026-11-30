@@ -1,0 +1,8 @@
+
+(d) the small-B cases of (a) again with |w| 16 times smaller: N odd on arg w = +-1.5, and e(1/16)
+   e(1/9): -1.5: B/B_claimed - 1 = +1.3e-08 (a +0.000); +1.5: B/B_claimed - 1 = -2.6e-09 (a -0.000)
+   e(1/11): -1.5: B/B_claimed - 1 = +1.1e-07 (a +0.000); +1.5: B/B_claimed - 1 = +9.0e-08 (a +0.000)
+   e(4/11): -1.5: B/B_claimed - 1 = +7.5e-08 (a +0.000); +1.5: B/B_claimed - 1 = +9.3e-08 (a +0.000)
+   e(1/16): +0.6: B/B_claimed - 1 = -8.7e-08 (a -0.000); +1.2: B/B_claimed - 1 = +1.0e-07 (a +0.000); +1.5: B/B_claimed - 1 = +1.3e-07 (a +0.000)
+
+run time 88 s
