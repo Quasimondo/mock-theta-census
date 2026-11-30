@@ -1,0 +1,32 @@
+== v67 ==
+u=(0.3+0.8j): (W) 1e-35 2e-36; f, f1, f2 under -1/u 5e-36; Z(R) = Z(P) 2e-36; E(Z) s^h(R) = rho+ E(Z) s^h(P) for E = 1, Z, e^Z - 3Z^2: 1e-35
+u=(-1.4+0.6j): (W) 7e-35 9e-36; f, f1, f2 under -1/u 8e-36; Z(R) = Z(P) 1e-35; E(Z) s^h(R) = rho+ E(Z) s^h(P) for E = 1, Z, e^Z - 3Z^2: 2e-34
+u=(2.3+0.9j): (W) 8e-35 3e-36; f, f1, f2 under -1/u 9e-36; Z(R) = Z(P) 8e-37; E(Z) s^h(R) = rho+ E(Z) s^h(P) for E = 1, Z, e^Z - 3Z^2: 4e-35
+X(i) - 64: 2e-33;  s^h(i): 6e-36
+s^h = [1, -26, 78, -300] (claimed 1, -26, 78);  Z = [0, 1, -24] (claimed 0, 1, -24)
+P28 at w=4j: |s^h| e^(pi Im u/6)/(|w|^1/2 e^(5 pi Y/12)) = 1.0000000003;  -2^12 e^(2 pi i w) Z = 0.9999999997+0.0000000000j
+P28 at w=(0.3+6j): |s^h| e^(pi Im u/6)/(|w|^1/2 e^(5 pi Y/12)) = 1.0000000000;  -2^12 e^(2 pi i w) Z = 1.0000000000-0.0000000000j
+P28 at w=(-0.5+9j): |s^h| e^(pi Im u/6)/(|w|^1/2 e^(5 pi Y/12)) = 1.0000000000;  -2^12 e^(2 pi i w) Z = 1.0000000000+0.0000000000j
+== v68 ==
+y_(lambda=-0.167, sigma=-1): law 1e-34
+y_(lambda=-0.125, sigma=-1): law 1e-34
+y_(lambda=0.667, sigma=-1): law 1e-34
+y_(lambda=0.300, sigma=+1): law 1e-35
+y_(lambda=-0.400, sigma=+1): law 2e-34
+Thm 56 (i) law at tau=(0.3+0.8j): 2e-36
+Thm 56 (i) law at tau=(-1.4+0.6j): 1e-36
+Thm 56 (i) law at tau=(2.3+0.9j): 6e-36
+Cor. I bound at R=(0.95+0j): |m(-R)| = 5.42e+10 <= 7.87e+13
+Cor. I bound at R=(-0.9+0j): |m(-R)| = 4.87e-01 <= 3.53e+07
+Cor. I bound at R=0.9j: |m(-R)| = 1.67e+01 <= 3.53e+07
+== v69 ==
+tau=(0.3+0.8j): (RR) S-law 2e-36; g Dh - h Dg - eta^4/5 9e-37
+tau=(-1.4+0.6j): (RR) S-law 4e-36; g Dh - h Dg - eta^4/5 3e-37
+tau=(2.3+0.9j): (RR) S-law 7e-36; g Dh - h Dg - eta^4/5 1e-36
+tau=(0.3+0.8j): (H) for v0, v1, u, u~: 3e-34; for Z u~: 2e-35; det(v0, v1) - theta3^-2 chi0 f^18 eta^4/5: 1e-35
+tau=(-1.4+0.6j): (H) for v0, v1, u, u~: 2e-34; for Z u~: 9e-35; det(v0, v1) - theta3^-2 chi0 f^18 eta^4/5: 3e-36
+tau=(2.3+0.9j): (H) for v0, v1, u, u~: 2e-34; for Z u~: 8e-36; det(v0, v1) - theta3^-2 chi0 f^18 eta^4/5: 1e-35
+tau = 9i: u = (12.000000+0.000000j, 24.000000+0.000000j) (claimed 12, 24);  Z u~ = (10.500000+0.000000j, 1.500000+0.000000j) (claimed 21/2, 3/2)
+Thm 58 (a) at rho=0.5: phi0 = 1.859e+00, phi1/r = 1.194e+00 <= 3.721e+00
+Thm 58 (a) at rho=0.9: phi0 = 9.539e+00, phi1/r = 5.878e+00 <= 2.020e+01
+Thm 58 (a) at rho=0.99: phi0 = 5.386e+04, phi1/r = 3.349e+04 <= 2.895e+06
