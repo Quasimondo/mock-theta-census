@@ -1,0 +1,12 @@
+Lemma P15 (i)   L(n)_i = 0: True
+Lemma P15 (ii)  L(Ups)_i = -2 p^(2i+2) (Q;Q)inf/(Q;Q)_(i+1): True
+Lemma P15 (iii) L(Psi)_i = -(-1)^i p^(-i(i+1)) Pi: True
+Theorem 44 (I2-) n0 Psi1 - n1 Psi0 = Pi sum p^(2k^2+3k)/((Q;Q)_k (1-p^(2k+1))): True
+Theorem 44 (I2+) N0[theta_j] Psi1 - N1[theta_(j+1)] Psi0 = Pi sum p^(2k^2+3k) theta_k/(...): True
+Z = sum (-1)^k p^(k^2+2k) Psi_k/(Q;Q)_k = 0: True
+N1[theta_(j+1)] = Ups_1 - 2 p^-1 (Q;Q)inf: True
+(exact, compared to p^250; Lemma P15 for i < 6)
+tau=(0.3-0.9j): Mordell |mu - (-i c mu')| = 2.2e-32;  Lemma P13 |mu - H0 + i c H0'| = 4.9e-32
+tau=(-0.2-0.6j): Mordell |mu - (-i c mu')| = 5.8e-32;  Lemma P13 |mu - H0 + i c H0'| = 0.0e+00
+tau=(-1.2-0.8j): Mordell |mu - (-i c mu')| = 2.5e-32;  Lemma P13 |mu - H0 + i c H0'| = 1.0e-31
+tau=(1.7-0.5j): Mordell |mu - (-i c mu')| = 1.2e-32;  Lemma P13 |mu - H0 + i c H0'| = 3.0e-19
