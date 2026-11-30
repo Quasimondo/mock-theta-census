@@ -6,5 +6,5 @@ cd "$(dirname "$0")"
   echo; echo "=== Priority 1: Theorem 47 (thm47.py) ==="; cat out_thm47.txt
   echo; echo "=== Priority 1: Theorems 51, 49 (p2.py a, b, f) ==="; cat out_p2_a.txt out_p2_b.txt out_p2_f.txt
   echo; echo "=== Priority 2: (L), (L1), (L3); Corollary H; h (p2.py c, d, e) ==="; cat out_p2_c.txt out_p2_d.txt out_p2_e.txt
-  echo; echo "=== Priority 3: Theorems 37, 38, Corollaries E, F (p3.py) ==="; cat out_p3_37.txt out_p3_37b.txt out_p3_38.txt out_p3_38b.txt
+  echo; echo "=== Priority 3: Theorems 37, 38, Corollaries E, F (thm3738.py) ==="; cat out_p3_37.txt out_p3_37b.txt out_p3_38.txt out_p3_38b.txt
 } > run_log.txt
