@@ -1,0 +1,81 @@
+$ python3 h1_habiro.py 30
+order M = 30
+(a) figure-eight knot: sum (-1)^k q^(k(k+1)/2)/(q;q)_k^2, x0 = e^(pi i/3)
+   a_1 = 1/12 + (11/216) sqrt(-3);  a_2 = -589/31104 + (11/2592) sqrt(-3);  denominator of a_30: 105 digits
+   f in u: primes in the denominators: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u (rational): primes in the denominators: [3];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(h) in u (rational): primes in the denominators: [2, 3];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(-h) in u: primes in the denominators: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u, first coefficients: 1, 0, -1/27, 1/27, -4/243, -1/243, -25/19683
+(b) R_0 = sum (-1)^k q^(k^2)/(q;q)_k, x0 = e^(pi i/3)
+   a_1 = -1/24 + (1/54) sqrt(-3);  a_2 = -565/31104 + (-25/1296) sqrt(-3);  denominator of a_30: 105 digits
+   f in u: primes in the denominators: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u: primes in the denominators: [3];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(h) in u (rational): primes in the denominators: [2, 3];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(-h) in u: primes in the denominators: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u, first coefficients: 1, 0, -1/27 + (-1/27) sqrt(-3), 1/27 + (1/27) sqrt(-3), 5/243 + (5/243) sqrt(-3), -19/243 + (-19/243) sqrt(-3)
+(b) R_1 = sum (-1)^k q^(k^2+k)/(q;q)_k, x0 = e^(pi i/3)
+   a_1 = 7/24 + (1/54) sqrt(-3);  a_2 = 731/31104 + (31/1296) sqrt(-3);  denominator of a_30: 105 digits
+   f in u: primes in the denominators: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u: primes in the denominators: [3];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(h) in u (rational): primes in the denominators: [2, 3];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(-h) in u: primes in the denominators: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u, first coefficients: 1, 0, -1/27 + (1/27) sqrt(-3), 1/27 + (-1/27) sqrt(-3), 5/243 + (-5/243) sqrt(-3), -19/243 + (19/243) sqrt(-3)
+(c) G(i) = sum i^m r^(m(m+1)/2)/(r^2;r^2)_m, x0 = e^(-pi i/3)
+   a_1 = 1/24 + (-17/432) sqrt(-3);  a_2 = -4213/124416 + (-17/10368) sqrt(-3);  denominator of a_30: 114 digits
+   f in u: primes in the denominators: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u (rational): primes in the denominators: [2, 3];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(h) in u (rational): primes in the denominators: [2, 3];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(-h) in u: primes in the denominators: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u, first coefficients: 1, 0, -7/108, 7/108, 707/15552, -1211/7776
+(c) G(ir) = sum i^m r^(m(m+3)/2)/(r^2;r^2)_m, x0 = e^(-pi i/3)
+   a_1 = -1/24 + (19/432) sqrt(-3);  a_2 = 2627/124416 + (221/10368) sqrt(-3);  denominator of a_30: 114 digits
+   f in u: primes in the denominators: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u: primes in the denominators: [2, 3];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(h) in u (rational): primes in the denominators: [2, 3];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(-h) in u: primes in the denominators: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u, first coefficients: 1, 0, 5/108 + (5/108) sqrt(-3), -5/108 + (-5/108) sqrt(-3), -295/15552 + (-295/15552) sqrt(-3), 655/7776 + (655/7776) sqrt(-3)
+(d) G(1) = O(q) = sum q^(m(m+1)/2)/(q^2;q^2)_m, golden saddle x0 = (3 - sqrt 5)/2; conjugate = the second saddle
+   a_1 = 1/24 + (-1/80) sqrt(5);  a_2 = 721/115200 + (-1/1920) sqrt(5);  denominator of a_30: 104 digits
+   f in u: primes in the denominators: [2, 3, 5];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u (rational): primes in the denominators: [2, 5];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(h) in u (rational): primes in the denominators: [2, 3, 5];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(-h) in u: primes in the denominators: [2, 5];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u, first coefficients: 1, 0, 1/100, -1/100, 403/40000
+(e) control: Rogers-Ramanujan, sum q^(k^2)/(q;q)_k, x0 = (sqrt 5 - 1)/2
+   a_1 = 1/40 + (0) sqrt(5);  a_2 = 1/3200 + (0) sqrt(5);  denominator of a_30: 81 digits
+   f in u (rational): primes in the denominators: [2, 5];  largest unexplained cofactor: 0 digits
+   f(h) f(-h) in u (rational): primes in the denominators: [];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(h) in u (rational): primes in the denominators: [2, 5];  largest unexplained cofactor: 0 digits
+   f(h) f^conj(-h) in u (rational): primes in the denominators: [];  largest unexplained cofactor: 0 digits
+
+$ python3 h2_trace.py 16
+order M = 16
+N = 2: 2 saddles; polynomial of x: x**2 - x + 1; discriminant = -3 = {3: 1, -1: 1}
+   trace of f(h) f(-h), in u: primes in the denominators [3]
+   control: trace of f(h), in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17]
+   control: trace of f(h)^2, in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17]
+N = 3: 4 saddles; polynomial of x: x**4 - x**3 + 2*x**2 - 2*x + 1; discriminant = 117 = {3: 2, 13: 1}
+   trace of f(h) f(-h), in u: primes in the denominators [13]
+   control: trace of f(h), in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17]
+   control: trace of f(h)^2, in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17]
+N = 4: 4 saddles; polynomial of x: x**4 + x**2 - 2*x + 1; discriminant = 272 = {2: 4, 17: 1}
+   trace of f(h) f(-h), in u: primes in the denominators [17]
+   control: trace of f(h), in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17]
+   control: trace of f(h)^2, in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17]
+N = 6: 4 saddles; polynomial of x: x**4 + x**3 - 2*x + 1; discriminant = 189 = {3: 3, 7: 1}
+   trace of f(h) f(-h), in u: primes in the denominators [3, 7]
+   control: trace of f(h), in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17]
+   control: trace of f(h)^2, in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17]
+N = 5: 8 saddles; polynomial of x: x**8 - x**7 + 2*x**6 - 3*x**5 + 5*x**4 - 7*x**3 + 7*x**2 - 4*x + 1; discriminant = 3203125 = {5: 7, 41: 1}
+   trace of f(h) f(-h), in u: primes in the denominators [5, 41]
+   control: trace of f(h), in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17, 41]
+   control: trace of f(h)^2, in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17, 41]
+N = 8: 8 saddles; polynomial of x: x**8 + x**4 - 4*x**3 + 6*x**2 - 4*x + 1; discriminant = 16842752 = {2: 16, 257: 1}
+   trace of f(h) f(-h), in u: primes in the denominators [257]
+   control: trace of f(h), in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17, 257]
+   control: trace of f(h)^2, in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17, 257]
+N = 12: 8 saddles; polynomial of x: x**8 - x**6 + 2*x**5 - 4*x**3 + 6*x**2 - 4*x + 1; discriminant = 4997376 = {2: 8, 3: 4, 241: 1}
+   trace of f(h) f(-h), in u: primes in the denominators [241]
+   control: trace of f(h), in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17, 241]
+   control: trace of f(h)^2, in u: primes in the denominators [2, 3, 5, 7, 11, 13, 17, 241]

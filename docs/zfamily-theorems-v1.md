@@ -2592,7 +2592,7 @@ Checked with the state integrals by quadrature at seven w (`k2_dual1.py`). At th
 
   J₀/(c₀·e^{π²/(20w)}·S(w)) = 1 to 4·10⁻⁹,  J₂/(c₀·e^{−π²/(20w)}·S^σ(w)) = 1 to 6·10⁻⁸,
 
-at w = 0.2, 0.2·e^{±0.5i}, 0.12·e^{i}. So J₀ is the first saddle and J₂ is the second, with the plain Galois-conjugate exponent −π²/20. The exponent −31π²/20 of §2 is −π²/20 − 3π²/2, the 3π²/2 coming from the factor P^{3/4} of O₀.
+at w = 0.2, 0.2·e^{±0.5i}, 0.12·e^{i}. So J₀ is the first saddle and J₂ is the second, with the plain Galois-conjugate exponent −π²/20. (Later remark, v50 §4: since S^σ(w) = S(−w), this says J₂(w) ~ J₀(−w) to all orders, the first integral continued to q → 1/q.) The exponent −31π²/20 of §2 is −π²/20 − 3π²/2, the 3π²/2 coming from the factor P^{3/4} of O₀.
 
 ---
 

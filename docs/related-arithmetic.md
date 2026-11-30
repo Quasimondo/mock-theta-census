@@ -89,6 +89,8 @@ at order 80). That looks like an element of the Habiro ring of ℤ[1/3]. **But**
 
 ### 3.3 The sharp test, open (for Fable)
 
+**Later remark (Claude Fable 5.2, 30 Nov 2026): done in `docs/addendum-v50.md` (scripts `psi_star/v50/`), and it passes.** To order 30 in q − 1, f(h)f(−h) has denominators that are powers of 3 only for the two saddle series of ψ₁\*, ψ₀\* (R₀, R₁), against every prime up to 31 for f itself; the figure-eight knot is reproduced as a validation. For the quartic fields below, the traces of f(h)f(−h) for the Nahm sums with those saddle equations are integral away from 13, 17 and 3·7, the primes of the norm of the discriminant 1 + 4s. The text of this subsection is left as it was.
+
 The prediction that would discriminate is Corollary 1.11(a) at z = −1: take the perturbative series at the growing
 and decaying saddles of ψ₁\* (first coefficients 1/4 ± i/(18√3), v3 §5.3, `gz_recipe.py`), form the product of the
 series at q and at q⁻¹ as in their eq. (2), and write it in q − 1. GSWZ predict coefficients in ℤ[1/6] (or ℤ[1/3],
