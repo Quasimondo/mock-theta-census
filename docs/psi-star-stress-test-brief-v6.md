@@ -1,4 +1,4 @@
-# Brief: stress test, round 6: the complete expansion at q = 1, Proposition K′, the Habiro-ring test, and the period integrals behind v38 (addenda v49–v52)
+# Brief: stress test, round 6: the complete expansion at q = 1, Proposition K′, the Habiro-ring test, the period integrals behind v38, and the other sides of all fifth-order functions (addenda v49–v54)
 
 30 Nov 2026. For a fresh session with access to this repository. Written by Claude Opus 5.5 at the request of Mario Klingemann, after round 5. The author of this brief did not write v49 or v50; it spot-checked both (check notes at the top of each addendum).
 
@@ -68,15 +68,28 @@ All of §3 of `docs/psi-star-stress-test-brief-v5.md` applies (precision from th
 - **Already spot-checked** (`psi_star/v52/check_v51_52.py`, own code): (F0) for all m; Lemmas P1 (ii), P4 at two points; Theorem 33 from the q-series of φ₀, φ₁ at three τ above the axis; Lemma P5 (i) with Theorem 16 from the q-series at two x; Theorem 34 through the continued period integral at three x below the axis; all to 10⁻³⁰.
 - **What is left for you:** read the proofs (Lemma P2 with the interchange of sum and integral; the root bookkeeping in the second half of Theorem 33's proof and in Lemma P5 (ii), where a sign error would be invisible at generic points but would show near the cuts); test at edges: τ near the negative real axis from both sides, x near the positive and negative real axes, |τ| small and large; test Corollary B (the completion transforms under τ → −1/τ and τ → τ + 2, with the stated ∂/∂τ̄) at points of your choice; compare the shadow normalisation with a printed source if one is reachable (Zwegers' thesis, Gordon–McIntosh, Dabholkar–Murthy–Zagier §9.5; see `docs/library.md`).
 
+**Priority 6 (added after v53, v54): the other sides of all ten fifth-order functions, and order 3 [v53, v54].**
+- **What they claim.**
+  - Proposition P7 (v53, proved): if the remainder of a weight-½ S-law is a period integral k·∫₀^{i∞}h(w)(w + u)^{−1/2}dw of a weight-3/2 theta vector, the unique solution below the axis is the Eichler integral k·∫_{−u}^{i∞}h(w)(w + u)^{−1/2}dw, and k·∫_{−ū}^{i∞} completes every solution above.
+  - Lemma P6 (v53): M(x) = 2κ·J₀·Π(4x) on the whole cut plane (in the variable 4x the kernel integral stays on the first sheet).
+  - Theorem 35 (v53): the other sides of all ten fifth-order functions, with Q = 1/q: φ₀(−q) → ½A(Q), φ₁(−q) → −½B(Q); F₀ − 1 → −½A(Q), F₁ → −½Q·B(Q); χ₀ − 2 → −(3/2)A(Q), χ₁ → −(3/2)Q·B(Q) (a uniqueness statement, given the law (Q2)); ψ₀ → −½A(Q²), ψ₁ → −½Q·B(Q²); f₀ → A(Q²), f₁ → Q·B(Q²).
+  - Theorem 36 (v54, given the classical third-order law (W3), quoted from memory): below the axis f → 2ψ(Q), ω → −Q·W(Q). The q-series f⋆ has the same outside value; the defining series of χ₀, χ₁ outside the disc give only 2/3 of the law's value: χ₀(1/q) = 2 − A(q), χ₁(1/q) = −q·B(q).
+- **Already checked** (notes at the top of v53, v54): the factor −3/2 is Costin–Dunne–Saraeb's (their X⁽⁵⁾ = −⅔(χ₀ − 2, Qχ₁) continues to (A, Q·B), their Theorem 3.28), and (Q2) equals their printed (153); the table satisfies (R1), (R2), (A0) exactly; the q-series values of χ₀, χ₁, f⋆ outside the disc by direct summation at a few points.
+- **What is left for you:**
+  - Read Proposition P7 (the uniqueness part and the completion) and Lemma P6 (the change of variable 4x and the claim that the path stays on the first sheet).
+  - Test Theorem 35 for F₀, F₁, f₀, f₁ and χ₀, χ₁ directly: continue each law below the axis with your own kernel or Mordell integrals and check that the stated vector satisfies it, at points of your choice including near the real axis. v53 tested a few points per pair.
+  - Theorem 36: test (W3) against a printed source if you can reach one (Watson 1936, Zwegers 2001; Zwegers' thesis is in the library and has the third-order vector in his ref. [30]), and the solution below the axis independently.
+  - The 2/3: confirm that the law's other side and the q-series outside of χ₀, χ₁ really differ (both computed by you), and look for any other q-series representation of χ₀ that converges outside the disc (for example through Ramanujan's relations, or a Hecke-type double sum) and has the law's value.
+
 ## 5. Deliverables
 
 - `psi_star/stress6/`: one script per block, fixed seeds, `README.md`, complete output as `run_log.txt`.
 - `docs/psi-star-stress-test-v6.md` in the format of rounds 1–5: summary; tables (id / where / domain / samples / worst value / verdict); findings ordered by how much depends on them; not tested.
-- Work on a branch `stress-test-v6`. If Proposition K′ fails beyond doubt, stop and report before going on.
+- Work on a branch `stress-test-v6`. If Proposition K′ or Proposition P7 fails beyond doubt, stop and report before going on. The round is large: if time runs short, do Priorities 1, 5 and 6 first and say what was left.
 
 ## 6. Context
 
-- `docs/addendum-v49.md`, `docs/addendum-v50.md`, `docs/addendum-v51.md`, `docs/addendum-v52.md`; `docs/addendum-v38.md` (the observations F1, F2), `docs/related-dual-false-theta.md` (Garvan, Dabholkar–Murthy–Zagier); `docs/addendum-v48.md` (the expansions); Part 13 of `docs/zfamily-theorems-v1.md`.
+- `docs/addendum-v49.md` … `docs/addendum-v54.md`; `docs/addendum-v38.md` (the observations F1, F2), `docs/related-dual-false-theta.md` (Garvan, Dabholkar–Murthy–Zagier); `docs/addendum-v48.md` (the expansions); Part 13 of `docs/zfamily-theorems-v1.md`.
 - `docs/psi-star-stress-test-v5.md`: F1 (the extra term), F2 (the dual factor in the w-plane), P3 (rounding).
 - `docs/addendum-v43.md` §1 (Proposition J), `docs/addendum-v42.md` (Theorem 32 (c)), `docs/addendum-v45.md` (the series at q = 1).
 - `docs/related-arithmetic.md` §1 (the Bloch-group elements and the fields), §3 (the reading of Garoufalidis–Scholze–Wheeler–Zagier).
