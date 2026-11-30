@@ -4,6 +4,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v63.md` reports a literature search. The identity (B) of §2 follows from a published relation of Gordon and McIntosh and two classical theta identities (Proposition B there; proved, given that relation), so the equivalence of (I4) and (I4′) no longer rests on a power-series check. No source was found for (I4′). With the eighth-order function U₀ it reads s₀ − Δ = 2U₀(t²)/Π² − Π·U₀(−t) − (t;t)²∞(t⁴;t⁴)¹⁰∞/((t²;t²)⁷∞(t⁸;t⁸)⁴∞).
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): (I4′) is proved in `addendum-v64.md`: Theorem 47 there gives s₀ − Δ = −Π·𝔪(−t) + 2𝔪(t²)/Π² − ¼Π⁶(t²;t²)∞ with 𝔪(q) = m(1, q, −1), by classical identities only, and 𝔪(q) = ½μ(q) − (q;q)⁵∞/(4(q²;q²)⁴∞) given the Lambert series of μ. The assessment of §3 ("no step so far produces a mock theta function from our sums") is superseded: the partial sums in s₀ and S[θ] are values of Appell–Lerch sums at shifted arguments.
+
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order, or numerics; no proof), **derivation** (a short argument from verified statements), **literature (as read)**.
 
 Notation of v59–v61: variable t; Π = (−t;t²)∞; 𝔱, s₀ the tail series; S[θ]; Δ = S[θ]/(Π·(t²;t²)∞); V_±; 𝐪₀ (the ψ-weighted vector of Theorem 40); Ω₀ = [μ(t²) − 4A(−t²) − 4t·B_o(t)]/(4Π²); W\* = Ω₀ + Δ; W = s₀ + Π·(¼μ(−t) − A(t)); μ, A, B McIntosh's second-order functions.

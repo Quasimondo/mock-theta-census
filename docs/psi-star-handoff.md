@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v63)
+# Handoff: ψ\* modularity project (state after addendum v64)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -188,6 +188,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Not found: any source for (I4′)/(I4″), for s₀ with Galois numbers, or for sums like S[θ].
 - Not tried: an Appell–Lerch form of s₀ − Δ (Hickerson–Mortenson calculus); reading (K5) at its source.
 - The consolidated document takes v63 §1–§2 at the end of Part 11.
+
+**Addendum v64 (30 Nov 2026; (I4) proved, S2 of v57 a theorem).** `docs/addendum-v64.md`, script `psi_star/v64/al_proof.py`. Not yet checked by the second instance; the proofs of §2–§4 are new and deserve a line-by-line check.
+- Notation: base p = −t, Q = p²; m(x, q, z) = −z·j(z;q)^{−1}Σ_r (−1)^r q^{r(r+1)/2} z^r/(1 − xzq^r); 𝔪(q) = m(1, q, −1) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4(−q;q)²∞(q;q)∞); a(ζ) = −ζ·𝒜(ζ)/j(ζ;Q), 𝒜(ζ) = Σ_r (−1)^r Q^{r(r+1)/2} ζ^r/((1 − ζQ^r)(ζpQ^r;Q)∞).
+- Proved (classical identities only): Lemma P17 (m(p^M, p, z) = (−1)^M p^{M(M−1)/2}[m(1, p, z) − σ_M]; m(p, Q, −1) = ½; θ_j = 2(−1)^j p^{−j²} m(p^{2j+1}, Q, −1)); Lemma P18 (a is Q-periodic, poles of order ≤ 2 at Q^ℤ, ≤ 1 at p^{−1}Q^ℤ, leading coefficient −1/(Π(Q;Q)³∞) at ζ = 1); Lemma P19 (a = C + P/(Π(Q;Q)³∞) + β·[L(ζ) − L(pζ)]; a(−1/p) − a(−1) = −e₁⁷/(4e₂⁶)); Step A: s₀ = −Π·m(1, p, z) + [a(z) + a(z/p)]/Π; Step B: Δ = −2m(1, Q, −1)/Π² + 2a(−1)/Π; Theorem 47: s₀ − Δ = −Π·𝔪(p) + 2𝔪(p²)/Π² − e₁⁶/(4e₂⁵).
+- Proved, given (AL) μ(q) = [(q;q²)∞/(q²;q²)∞][1 + 4Σ q^{2k²+k}/(1 + q^{2k})] (literature): 𝔪(q) = ½μ(q) − (q;q)⁵∞/(4(q²;q²)⁴∞); (I4′). Given also Andrews' relation and (K5): 𝔪(q) = ¼μ(q) − A(−q), (I4), W = W\*. Given also Theorems 20, 37, 38, (L1), (L3): G = G\*, S2 of v57 (Theorem 48).
+- Verified, not used in the proof: β = S[1]/(Π²(Q;Q)²∞); the family T(c) = Σ_{N≥1} p^{N(N+1)/2} h_{N−1}(c)/(p;p)_N (Rogers–Szegő) with T(−1) = 𝔱/Π, T(1) = s₀/Π satisfies T(pc) = −c·T(c) + h(c)/Π − 1.
+- Open: S2 without the literature = one Mordell law for 2𝔪(R²)/(−R;R²)²∞ − ¼(−R;R²)⁶∞(R²;R²)∞ (by Theorem 41 and Theorem 47); (L) of v58; a canonical solution; ψ₁\*.
+- The consolidated document takes v64 notation and §1–§5 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 

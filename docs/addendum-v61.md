@@ -6,6 +6,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v62.md` does not prove (I4). It gives the solution of Theorem 46 in the form G\* = 𝐪₀/(−t;t²)∞ + ½Ω₀V₊ and (I4) in a form without B: s₀ − Δ = μ(t²)/Π² − ½Πμ(−t) − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² (true to t⁴⁰⁰).
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v64.md` proves (I4) (Theorem 48 there, given three formulas from the literature): W\* = W and G\* = G, the solution of v58.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named statements, which have their own labels), **verified** (exact power series to the stated order, or numerics; no proof), **classical**, **literature (as read)** (the formulas (L), (L1), (L3) quoted by McIntosh, checked numerically in v58).
 
 Notation of v59, v60. In §1–§2 the base is p = −t, Q = p², Π = (p;p²)∞ = (−t;t²)∞, [s; j] = [s; j]_Q; in the base p

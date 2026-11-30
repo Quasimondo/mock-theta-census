@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: search the literature for the open identity (I4′) of `addendum-v62.md`, for the identity (B) of v62, and for sums of the kind of s₀ and S[θ]. Result: (B) follows from a published relation and is now proved, given that relation. No source was found for (I4′) or for the two sums. The search gave a shorter form of the open identity, (I4″) below, with the eighth-order function U₀ in place of μ. Scripts and output are in `psi_star/v63/`.
 
+**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 1 of §5 is done in `addendum-v64.md`: the Appell–Lerch form of the left side exists (Theorem 47 there) and proves (I4′), hence (I4″), given the Lambert series of μ. The route does not use U₀ or the calculus of Hickerson and Mortenson.
+
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order, or numerics; no proof), **literature (as read)**: a formula taken from a paper through an automated page reader, and then checked by power series or numerically here; the papers' proofs were not checked.
 
 Notation of v59–v62: variable t; Π = (−t;t²)∞; s₀ the tail series with the signs ε; S[θ]; Δ = S[θ]/(Π·(t²;t²)∞); Ω₀ = [μ(t²) − 4A(−t²) − 4t·B_o(t)]/(4Π²); W = s₀ + Π·(¼μ(−t) − A(t)); μ, A, B McIntosh's second-order functions, B(x) = B_e(x²) + x·B_o(x²). In this addendum e_k = (q^k;q^k)∞ (in §2: in the variable t), φ(q) = Σ_{n∈ℤ} q^{n²}, ψ(q) = Σ_{n≥0} q^{n(n+1)/2}, and
