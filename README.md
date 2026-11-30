@@ -457,6 +457,7 @@ cd ../v48 && python3 s2_rule.py 12 12 && python3 c1_closed.py && python3 b1_bore
 cd ../v48 && python3 n1_counts.py && python3 d1_dual.py   # exact OE(n), n ≤ 40 001, against the sum over roots of unity with dual terms (30 minutes)
 cd ../v52 && python3 check_v51_52.py   # independent check of v51 (Theorem 33 from the q-series) and v52 (Lemma P5 (i), Theorem 34) (4 minutes)
 cd ../v58 && python3 check_v57_58.py 300   # independent check of v57 (product formulas, t(R)) and v58 (mu + 4A, Theorem 39, Corollary H) (30 s)
+cd ../v58 && python3 mortenson_compare.py   # Mortenson's Appell forms of the second-order A, B, mu and of y (v58) (10 s)
 cd ../v56 && python3 check_v55_56.py a && python3 check_v55_56.py b 1500 && python3 check_v55_56.py c   # independent check of v55 (Theorem 37, identity (*)) and v56 (Theorem 38) by direct quadrature (20 s)
 cd ../v54 && python3 check_v53_54.py   # independent check of v54 (chi0, chi1, fstar outside the disc) and of v53's table against (R1), (R2), (A0) (20 s)
 cd ../v52 && python3 zwegers_compare.py   # Zwegers' G_{5,2} (block φ₀, φ₁) against v51's R (2 minutes)

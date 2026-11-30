@@ -27,6 +27,7 @@
 - **Spot checks already made** (compare at the end; do not make them your main test):
   - v57: the product formulas and A₁B₀ + A₀B₁ = 2 exactly to R³⁰⁰; the first terms of t(R).
   - v58: μ(q) + 4A(−q) = theta product exactly to q³⁰⁰; Theorem 39 (III) above the axis with N₂ as the period integral of g₂ (four u, 2·10⁻³¹); Corollary H below the axis, continued across the positive real axis (four u, 3·10⁻³⁰). Script `psi_star/v58/check_v57_58.py`.
+  - v58 against Mortenson: the Appell forms of A, B, μ and y = m(q, −1; q⁴) + m(q, q²; q⁴) − ¼·theta quotient (`psi_star/v58/mortenson_compare.py`). A test of Theorem 39 through these Appell functions and Zwegers' transformation of m would be independent of (L).
   - v55, v56: Theorems 37, 38 by direct quadrature against the typed-in right sides (`psi_star/v56/check_v55_56.py`); (★) to q¹⁵⁰⁰.
 - **Where this round's subjects look weakest** (this brief's view):
   1. S1 and S2 are verified at three τ (3·10⁻²³), all at moderate |τ|, and nothing explains them. Everything in v57 §3 and v58 §0 item 3 rests on them.
@@ -82,4 +83,4 @@ All of §3 of `docs/psi-star-stress-test-brief-v6.md` applies (terms beyond all 
 - `docs/addendum-v39.md`–`v41.md` (the sign twist above the axis: Observation T, Theorem 31, Proposition G′), `docs/addendum-v55.md`–`v58.md`.
 - `docs/psi-star-stress-test-v6.md` (what round 6 did, and its code in `psi_star/stress6/`), `docs/psi-star-stress-test-brief-v6.md` (Priorities 2, 3, 7 there).
 - `docs/addendum-v53.md` (Proposition P7), `docs/addendum-v51.md` (Lemmas P1, P2, the ϑ_c of §2).
-- `docs/library.md`: papers available on request from Mario; McIntosh 2007, Andrews 1981 and Mortenson arXiv:2209.13472 are wanted.
+- `docs/library.md`: papers available on request from Mario; Mortenson arXiv:2209.13472 is there (the Appell forms of A, B, μ; note in v58); McIntosh 2007 and Andrews 1981 are wanted.

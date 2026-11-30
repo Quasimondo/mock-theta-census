@@ -31,6 +31,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | F. G. Garvan, *New fifth and seventh order mock theta function identities*, arXiv:1402.1884 | Opus, 30 Nov: all (PDF from Mario); `related-dual-false-theta.md`, `related-arithmetic.md` §4 | χ₆₀ of his Theorem 5.3 is the character of v38's false theta pair; Theorem 5.5 is the model for proving the mod-4 pattern |
 | A. Dabholkar, S. Murthy, D. Zagier, *Quantum black holes, wall crossing, and mock modular forms*, arXiv:1208.4074v2 | Opus, 30 Nov: §1.1, §7.1–7.2, §8.2, §9.5 (PDF from Mario); `related-dual-false-theta.md` | Q₃₀'s theta decomposition uses the classes and signs of Garvan's χ₆₀; its coefficients are χ₀, χ₁; physics not read |
 | S. Zwegers, *Mock theta functions*, PhD thesis, Utrecht 2002, arXiv:0807.4834 | Opus, 30 Nov: §4.2 (R_{a,b}), §4.4 (Lemma 4.11, Prop. 4.13, F_{5,2}, G_{5,2}), §4.5; note in addendum-v51 | Prop. 4.13 block (φ₀, φ₁) = Theorem 28 / Corollary B of v51, same normalisation (3·10⁻²⁵); χ₀, χ₁ not treated there |
+| E. T. Mortenson, *On Ramanujan's lost notebook and new tenth-order like identities for second-, sixth-, and eighth-order mock theta functions*, arXiv:2209.13472v3 | Opus, 30 Nov: (1.7), §2 (2.1)–(2.10) (PDF from Mario); note in addendum-v58 | the second-order A, B, μ as Appell functions m(x, z; q⁴); y of v58 is m(q, −1; q⁴) + m(q, q²; q⁴) − ¼ theta quotient |
 | L. Wang, *Parity of coefficients of mock theta functions*, arXiv:2007.03664 | Opus: §5 read online for `related-arithmetic.md` §4 | not uploaded; arXiv is open |
 
 ## 2. Wanted
@@ -56,7 +57,6 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | B8 | the transformation of the Rogers–Ramanujan pair under τ ↦ −1/τ ((Q1) of v24; classical, from memory; consequences checked to 10⁻³⁰) | Proposition M (v35), Theorem 17 | the formula as printed |
 | B13 | R. J. McIntosh, *Second order mock theta functions*, Canad. Math. Bull. 50 (2007) | Fable read it for v58 through an automatic text extraction (garbled exponents reported); the formula (L) and McIntosh's (2), (9) were then checked numerically | a clean reading of §2 (the three transformation formulas, which McIntosh corrects from Andrews 1981) |
 | B14 | G. E. Andrews, *Mordell integrals and Ramanujan's "lost" notebook*, Lecture Notes in Math. 899 (1981) | the original of (L), used by Theorem 39 (v58) as quoted by McIntosh | (L) as printed (McIntosh says some of Andrews' formulas are stated incorrectly) |
-| B15 | E. Mortenson, arXiv:2209.13472 | v58 §1: μ(q) = 4m(−q, q⁴, −1) − J⁴_{2,4}/J³₁, from a search-result excerpt, not checked | the Appell–Lerch form of μ (v58 §4 item 3) |
 | B9 | G. N. Watson, *The mock theta functions (2)*, Proc. London Math. Soc. (2) 42 (1937) | no longer needed for v30 (Andrews–Garvan quote it) | the original, for completeness |
 
 ## 3. How to update
