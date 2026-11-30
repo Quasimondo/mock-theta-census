@@ -53,6 +53,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | B6 | Garoufalidis–Zagier 2024 (have): the definition of holomorphic quantum modular forms | v30, v31 (from memory) | the domain condition as printed |
 | B7 | a standard reference for the presentation of Γ₀(2) by E₂ and T (E₂⁴ = 1, E₂²T = TE₂², from memory in v33) | the Λ consistency in v33 | that the relations present the group |
 | B8 | the transformation of the Rogers–Ramanujan pair under τ ↦ −1/τ ((Q1) of v24; classical, from memory; consequences checked to 10⁻³⁰) | Proposition M (v35), Theorem 17 | the formula as printed |
+| B12 | A. Dabholkar, S. Murthy, D. Zagier, *Quantum black holes, wall crossing, and mock modular forms*, arXiv:1208.4074 (151 pp.; abstract only read; named in `future-directions.md`) | the open question whether 𝒲(T; p) is an Appell–Lerch sum in T (v18, overview); v29's "Appell–Lerch type one level up"; the poles of the family in y (Proposition M, v35) | the mathematical part (meromorphic Jacobi forms, their canonical split into a mock Jacobi form and an Appell–Lerch polar part, the Appell–Lerch sums μ_{m,ℓ}, mixed mock modular forms): whether 𝒲(T; p) or the y-dependence of 𝔉 fits that split. The physics is not needed |
 | B9 | G. N. Watson, *The mock theta functions (2)*, Proc. London Math. Soc. (2) 42 (1937) | no longer needed for v30 (Andrews–Garvan quote it) | the original, for completeness |
 
 ## 3. How to update

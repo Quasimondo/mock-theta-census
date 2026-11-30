@@ -138,6 +138,7 @@ A running account for a fresh session (one paragraph per addendum, a status tabl
   - *The mod-4 pattern* (`related-arithmetic.md` §4): a proof from Andrews' Hecke–Rogers series for ψ₀, ψ₁, f₀, f₁, along the lines of Garvan's Theorem 5.5.
   - *Antiquantum identities* (Related work below): do the unsigned ψ₀, ψ₁, or 𝔉 at other z, have identities like v3's odd-root theorem? Cheap to test numerically.
   - *The census hits through g₂* (`formulas.md` §7): their values outside the disc from Bringmann–Folsom–Rhoades Theorem 4.2.
+  - *Appell–Lerch structure* (library B12, Dabholkar–Murthy–Zagier): the theory of meromorphic Jacobi forms split into a mock Jacobi form plus an Appell–Lerch polar part, as the tool for the open question whether 𝒲(T; p) is an Appell–Lerch sum in T and for the poles of 𝔉 in y.
   - *Round 4b:* closed forms for the constants at the roots of order 6 and 10 in p(n) (v48 §10 item 7 is the same question from the other side).
 - **Smaller items:** the correction −2πi·s̄₁/X at roots of unity as a theorem; the two series identities ψ₁ − f₁ = q·χ₁(q²), ψ₀ − f₀ + 2 = χ₀(q²) of v24 from Ramanujan's relations; a proof of (VII); W, W₃ and 𝒥 in their bounded directions; identities for the twist T₀\*; a proof of the F(z) threshold rule of item 10.
 - **Further directions (speculative or expensive, kept as reminders):** [`docs/future-directions.md`](docs/future-directions.md).
