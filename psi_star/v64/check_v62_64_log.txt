@@ -1,0 +1,14 @@
+v64 Theorem 47 (original t-definitions of s0, S[theta]): True
+v64 Theorem 48.1: 4m = 2 mu - e1^5/e2^4: True;  4m = mu - 4A(-q): True
+v64 (AL) mu = (q;q^2)/(q^2;q^2) [1 + 4 sum q^(2k^2+k)/(1+q^(2k))]: True
+v64 (G) phi(-q)^2 = 1 + 4 sum (-1)^n q^(n(n+1)/2)/(1+q^n): True;  (F) phi(-p)^4 = 1 + 8 sum (-1)^n p^n/(1+p^n)^2: True;  phi(-p) = e1^2/e2: True
+v62 (I4'): True
+v62 (B) 4t B_o = Pi^8 (t^2;t^2) - mu(t^2) + 4A(-t^2): True
+v63 Prop. B: mu(t^2) + 2t B_o = 1/2 Pi^8 (t^2;t^2) + 1/2 (t^2;t^4)^5 (t^4;t^4): True;  B_e(x) = e2^5/e1^4: True
+v63 (K5) mu(q^4) + 2q B(q) = e2 e4^3 e8/(e1^2 e16^2) (e8 in the numerator): True;  with e8 in the denominator: False
+v63 U0 - 2U1 = mu: True;  U0 + 2U1 = e2^8/(e1^3 e4^4): True
+v63 (I4''): True
+(all exact, in t, to t^300; B_o and statements with B_o likewise, B computed to order 601)
+p=(0.3+0j): P19 |a(-1/p)-a(-1)+e1^7/(4e2^6)| = 1e-41; Step A at z=-1: 2e-41, z=0.3+0.7i: 3e-41; Step B: 0e+00; a(Qz)-a(z): 4e-41; P17.1-3: 1e-40, 2e-41, 6e-41; P18.3 (eps=1e-12): 3e-12
+p=(0.25+0.2j): P19 |a(-1/p)-a(-1)+e1^7/(4e2^6)| = 2e-41; Step A at z=-1: 7e-41, z=0.3+0.7i: 7e-41; Step B: 1e-40; a(Qz)-a(z): 8e-41; P17.1-3: 6e-42, 1e-40, 2e-40; P18.3 (eps=1e-12): 2e-12
+p=(-0.35+0j): P19 |a(-1/p)-a(-1)+e1^7/(4e2^6)| = 4e-40; Step A at z=-1: 2e-40, z=0.3+0.7i: 7e-41; Step B: 4e-41; a(Qz)-a(z): 6e-41; P17.1-3: 9e-41, 1e-41, 2e-41; P18.3 (eps=1e-12): 9e-13
