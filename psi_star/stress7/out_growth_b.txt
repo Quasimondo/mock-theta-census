@@ -1,0 +1,8 @@
+
+(b) the bounds of Lemma P27 (W), Corollary I (m(-R)), Corollary J (omega(-R)), Theorem 58 (a) (phi0, phi1/r) on full
+    circles |R| = rho, 120 angles: max |f|/bound and the angle of the maximum (degrees)
+   rho = 0.8   eps = 0.2231  W 0.0122 at 0 deg (max eps log|f| 1.622)  m 0.0195 at 0 deg (max eps log|f| 1.212)  om 0.0022 at 180 deg (max eps log|f| 0.9934)  phi0 0.514 at 0 deg (max eps log|f| 0.3193)  phi1/r 0.311 at 0 deg (max eps log|f| 0.207)  [5 s]
+   rho = 0.9   eps = 0.1054  W 0.00191 at 0 deg (max eps log|f| 1.676)  m 0.00464 at 0 deg (max eps log|f| 1.265)  om 4.1e-6 at 180 deg (max eps log|f| 0.9357)  phi0 0.472 at 0 deg (max eps log|f| 0.2376)  phi1/r 0.291 at 0 deg (max eps log|f| 0.1866)  [11 s]
+   rho = 0.95  eps = 0.05129 W 0.000115 at 0 deg (max eps log|f| 1.679)  m 0.000689 at 0 deg (max eps log|f| 1.268)  om 2.17e-11 at 180 deg (max eps log|f| 0.8942)  phi0 0.352 at 0 deg (max eps log|f| 0.1783)  phi1/r 0.22 at 0 deg (max eps log|f| 0.1542)  [30 s]
+   rho = 0.97  eps = 0.03046 W 4.3e-6 at 0 deg (max eps log|f| 1.673)  m 9.88e-5 at 0 deg (max eps log|f| 1.262)  om 2.52e-18 at 180 deg (max eps log|f| 0.8726)  phi0 0.222 at 0 deg (max eps log|f| 0.1477)  phi1/r 0.139 at 0 deg (max eps log|f| 0.1335)  [66 s]
+   rho = 0.98  eps = 0.0202  W 4.9e-8 at 0 deg (max eps log|f| 1.668)  m 1.23e-5 at 0 deg (max eps log|f| 1.257)  om 6.14e-27 at 180 deg (max eps log|f| 0.8597)  phi0 0.121 at 0 deg (max eps log|f| 0.1299)  phi1/r 0.0754 at 0 deg (max eps log|f| 0.1204)  [142 s]
