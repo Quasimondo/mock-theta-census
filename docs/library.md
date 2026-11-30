@@ -27,6 +27,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | D. Chen, L. Wang, *Representations of mock theta functions*, arXiv:1811.07686 | | definitions of the fifth-order functions (§6) |
 | A. D. Sokal, *An improvement of Watson's theorem on Borel summability*, J. Math. Phys. 21 (1980) 261 | Fable: v13–v17 (Nevanlinna–Sokal theorem, quoted) | the v17 check note says the theorem is quoted, not compared with the original |
 | K. Bringmann, A. Folsom, R. C. Rhoades, *Partial theta functions and mock modular forms as q-hypergeometric series*, arXiv:1109.6560 | Opus, 30 Nov: all; `related-dual-false-theta.md` (section on it) | the odd-even series are invariant under q → 1/q (up to z → −z): nothing new outside; the ψ-family's outside is v38 |
+| A. Folsom, D. Metacarpa, *Antiquantum q-series identities and mock theta functions*, arXiv:2507.03824 (v2, Jan 2026) | Opus, 30 Nov: definitions and theorem statements, read on arXiv (no PDF uploaded); README Related work | v3's odd-root theorem for ψ₁\*, ψ₀\* is a fifth-order antiquantum identity (constant ⅓). Their 2024 paper, *Quantum q-series and mock theta functions*, Res. Math. Sci. 11 (2024) 41, not read |
 | L. Wang, *Parity of coefficients of mock theta functions*, arXiv:2007.03664 | Opus: §5 read online for `related-arithmetic.md` §4 | not uploaded; arXiv is open |
 
 ## 2. Wanted
