@@ -30,6 +30,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | A. Folsom, D. Metacarpa, *Antiquantum q-series identities and mock theta functions*, arXiv:2507.03824 (v2, Jan 2026) | Opus, 30 Nov: §1 (definitions, Theorems 1.1, 1.3, Corollary 1.2) read in the PDF from Mario; README Related work | v3's odd-root theorem for ψ₁\*, ψ₀\* is a fifth-order antiquantum identity (constant ⅓). Their 2024 paper, *Quantum q-series and mock theta functions*, Res. Math. Sci. 11 (2024) 41, not read |
 | F. G. Garvan, *New fifth and seventh order mock theta function identities*, arXiv:1402.1884 | Opus, 30 Nov: all (PDF from Mario); `related-dual-false-theta.md`, `related-arithmetic.md` §4 | χ₆₀ of his Theorem 5.3 is the character of v38's false theta pair; Theorem 5.5 is the model for proving the mod-4 pattern |
 | A. Dabholkar, S. Murthy, D. Zagier, *Quantum black holes, wall crossing, and mock modular forms*, arXiv:1208.4074v2 | Opus, 30 Nov: §1.1, §7.1–7.2, §8.2, §9.5 (PDF from Mario); `related-dual-false-theta.md` | Q₃₀'s theta decomposition uses the classes and signs of Garvan's χ₆₀; its coefficients are χ₀, χ₁; physics not read |
+| S. Zwegers, *Mock theta functions*, PhD thesis, Utrecht 2002, arXiv:0807.4834 | Opus, 30 Nov: §4.2 (R_{a,b}), §4.4 (Lemma 4.11, Prop. 4.13, F_{5,2}, G_{5,2}), §4.5; note in addendum-v51 | Prop. 4.13 block (φ₀, φ₁) = Theorem 28 / Corollary B of v51, same normalisation (3·10⁻²⁵); χ₀, χ₁ not treated there |
 | L. Wang, *Parity of coefficients of mock theta functions*, arXiv:2007.03664 | Opus: §5 read online for `related-arithmetic.md` §4 | not uploaded; arXiv is open |
 
 ## 2. Wanted
@@ -38,7 +39,6 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 
 | # | reference | what depends on it | what reading it settles |
 |---|---|---|---|
-| A1 | S. Zwegers, *Mock theta functions*, PhD thesis, Utrecht 2002, §4.4 (Propositions 4.10, 4.13) | Theorem 17 (v24), Theorem 28 (v36): the laws of χ₀, χ₁ and φ₀, φ₁ are derived inside the project | open item 1 of v36: comparison with the printed laws (usually freely available from Utrecht; worth one more try) |
 | A2 | B. Gordon, R. J. McIntosh, *A survey of classical mock theta functions* (2012), the fifth-order section around p. 118 | Theorem 17 uses the law of χ₀, χ₁ as quoted in arXiv:2604.20034; Theorem 28 for φ₀, φ₁ | the comparison from the primary source |
 | A3 | H. Das, *Congruences between the coefficients of certain mock theta functions*, J. Math. Anal. Appl. 543 (2025), doi:10.1016/j.jmaa.2024.128913 | whether the mod-4 pattern of `related-arithmetic.md` §4 is new | reported by a second model to treat orders 2, 3, 6, 8 only (secondhand) |
 
