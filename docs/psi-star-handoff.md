@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v55)
+# Handoff: ψ\* modularity project (state after addendum v56)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
@@ -113,9 +113,18 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Setting: Im x < 0, Q = 1/q, P = 1/p; Φ_b(y) = (−Pe^{2πy/b};P²)∞/(−Q^{1/2}e^{2πby};Q)∞; s = y/b, w = e^{2πs}; the line L\* = σℝ, σ = −i/(2x), on which e^{2πxs} has modulus 1. Mordell integral μ(c) = ∫_ℝ e^{−πixs²+2πcs}/(1 + e^{2πs})ds with μ(c) + μ(c+1) = γ(c) = (ix)^{−1/2}e^{−πic²/x} and μ(c+x) = Q^{1/2}e^{−2πic}μ(c) + iQ^{3/8}e^{−πic}.
 - Lemma P9: J(a/b) = bΣⱼcⱼ𝒦(a + jx), cⱼ = Q^{j²/2}/(Q;Q)ⱼ (Euler's series term by term on L\*). Lemma P10: partial fractions of 1/((1+w)(−Pw;P²)∞) and the shift s → s + νσ give 𝒦(c) = r₀μ(c) + Σρₖ P^{(k+½)²}e^{−2πic(k+½)/x}μ(c − k − ½).
 - Theorem 37: J(a/b) = b{N_Q(1/z)[r₀μ(a) + C(a)μ(a−½) + E(a)] + r₀𝒬₀(a) + C(a)𝒬₁(a)}, I(a/b) = b{N_Q(1/z)[C″(a)μ(a−½) + E″(a)] + C″(a)𝒬₁(a)}; verified to 10⁻²² at six (x, a).
-- Inference: in the continued formula of Theorem Z, μ(a) occurs only in J with coefficient b·N_Q(1/z)/(P;P²)∞; it is elementary only for a ∈ ℤ + ℤx. So false theta functions on the other side are special to z ∈ q^ℤ. At a = 1 the cancellation of μ(½) is the identity (★) Σq^{2k²+2k}/((q²;q²)ₖ(1−q^{2k+1})) = ½[H(q²)A(q) + G(q²)B(q)] (verified to q²⁰⁰; no proof).
+- Remark: in the continued formula of Theorem Z, μ(a) occurs only in J with coefficient b·N_Q(1/z)/(P;P²)∞. (The first version inferred from this that false theta functions on the other side are special to z ∈ q^ℤ; withdrawn in v56.) At a = 1 the cancellation of μ(½) is the identity (★) Σq^{2k²+2k}/((q²;q²)ₖ(1−q^{2k+1})) = ½[H(q²)A(q) + G(q²)B(q)] (verified to q²⁰⁰; no proof).
 - Open: the same evaluation for the kernel integrals of the types y = ∓q^{1/2} (the method uses only that the kernel is a function of w), then the continued fixed-point law of the frame and the other side of F(z) for general z; a proof of (★); whether C(a), 𝒬₀, 𝒬₁ are Appell–Lerch and Hecke-type series of known kinds; the turn of the line b·L\* into the line of v38 (numerical here).
 - The consolidated document takes v55 §1–§4 at the end of Part 11.
+
+**Addendum v56 (30 Nov 2026; general y below the axis; a correction to v55).** `docs/addendum-v56.md`, scripts `psi_star/v56/` (`y1_below.py`, class `BelowY(x, c0)`). Not yet checked by the second instance.
+- Theorem 38: for −½ < Im κ/Im x < 3/2, J(a₁/b; w̃) = b{N_Q(1/z₁)[r̂₀μ(a) + C_{w̃}(a₁)μ(a₁−½) + E_{w̃}(a₁)] + r̂₀𝒬₀^{c₀}(a) + C_{w̃}(a₁)𝒬₁(a₁)}, r̂₀ = e^{πic₀²/x+2πia₁c₀/x}/(Pw̃;P²)∞; line L\* + iη with max(κ̂−1, −½) < η < min(κ̂, ½). Verified at y = −q, ∓q^{1/2}, generic.
+- Corollary E: J = [C_{w̃}(a₁)/C″(a₁)]·I(a₁/b) + [r̂₀N_Q(1/z₁)/(N_Q(−1/z)C″(a+½))]·I((a+½)/b) + b·series. Corollary F: C″(a)I((a−1)/b) + C″(a−1)I(a/b) = b·N_Q(1/z)·[series].
+- Test: at the classical point of (φ₀, φ₁) the formula gives N(τ) = ½[Θ̂ − c𝒮Θ̂(−1/τ)] (three independent computations agree to 5·10⁻²³).
+- Correction: the inference of v55 ("no false theta function unless z ∈ q^ℤ") is withdrawn; v55 edited in place with a note at its top.
+- Remark: for |q| > 1 there is no function of z with the functional equation of F (Lemma U0 of v31); the object below the axis is the matrix of state integrals, now explicit.
+- Open: finite sets of points closed under the continued law and their unique solutions (the sign twist at the fixed point first); proofs of (★) and of the identity behind the test; the range κ̂ ∉ (−½, 3/2).
+- The consolidated document takes v56 §1–§2 at the end of Part 11.
 
 **Next tasks (1 and 2 are done: v17 for the Borel directions −120° … −80°, v19–v21 for the forward laws; what is left of each is listed in the item; 3 and 4 are open):**
 

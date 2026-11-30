@@ -1,0 +1,21 @@
+$ python3 y1_below.py
+22 digits
+(a) Theorem 38: J(a1/b; wt) by quadrature on L* + i eta against the formula
+   x = (0.3 - 0.6j), c0 = (0.0 + 0.0j) (y = -q), a = (0.37 + 0.0j), kappa-hat = 0.5: J = (0.233886542361 - 0.222550670081j), difference 0.0
+   x = (0.3 - 0.6j), c0 = (-0.15 + 0.3j) (y = -q^(1/2)), a = (0.37 + 0.0j), kappa-hat = 0.0: J = (-0.084249859138 - 0.169619409701j), difference 1.65e-24
+   x = (-0.2 - 0.5j), c0 = (0.1 + 0.25j) (y = -q^(1/2)), a = (0.8 + 0.15j), kappa-hat = 0.0: J = (-0.362670990182 - 0.058487767107j), difference 8.27e-24
+   x = (0.3 - 0.6j), c0 = (0.35 + 0.3j) (y = q^(1/2)), a = (0.37 + 0.0j), kappa-hat = 0.0: J = (0.116032850652 - 0.0266366158996j), difference 1.71e-24
+   x = (-0.2 - 0.5j), c0 = (0.6 + 0.25j) (y = q^(1/2)), a = (-0.3 + 0.2j), kappa-hat = 0.0: J = (11.0883416612 + 57.2780038614j), difference 9.47e-21
+   x = (0.3 - 0.6j), c0 = (0.21 + 0.1j) (generic), a = (0.6 - 0.1j), kappa-hat = 0.333: J = (0.0984737910825 - 0.0375794596393j), difference 4.14e-24
+   x = (-0.2 - 0.5j), c0 = (-0.4 + 0.3j) (generic), a = (0.1 + 0.3j), kappa-hat = -0.1: J = (1.84804848051 - 1.45722884514j), difference 5.92e-23
+(b) the classical point of (phi_0, phi_1): N(tau) from the formula of Theorem 38 against the kernel integrals of v38 and the false theta form of v51
+   tau = (0.3 - 0.6j): N = ((0.302957997335 - 0.386947535764j), (-0.218871486089 - 0.324999295701j));  against v38: 2.96e-23;  against (Theta^ - c S Theta^(-1/tau))/2: 4.3e-23
+   tau = (-0.2 - 0.5j): N = ((0.534433402785 - 0.578868832269j), (-0.200673010071 - 0.422994606579j));  against v38: 2.73e-23;  against (Theta^ - c S Theta^(-1/tau))/2: 2.65e-23
+(c) J with the two Mordell integrals replaced through state integrals:
+   x = (0.3 - 0.6j), c0 = (0.0 + 0.0j), a = (0.37 + 0.0j): difference 3.31e-24
+   x = (0.3 - 0.6j), c0 = (-0.15 + 0.3j), a = (0.37 + 0.0j): difference 3.7e-24
+   x = (-0.2 - 0.5j), c0 = (-0.4 + 0.3j), a = (0.1 + 0.3j): difference 8.37e-23
+(d) the relation between I((a-1)/b) and I(a/b):
+   x = (0.3 - 0.6j), a = (0.37 + 0.0j): left side (-2.35770979739 - 8.29625850458j), difference 5.21e-22
+   x = (-0.2 - 0.5j), a = (0.8 + 0.15j): left side (8.73344139718 + 13.606530432j), difference 7.64e-22
+   x = (0.3 - 0.6j), a = (1.6 - 0.2j): left side (430.965117909 + 69.8026116788j), difference 7.58e-21
