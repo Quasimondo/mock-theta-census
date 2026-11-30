@@ -92,6 +92,22 @@ and the same for (q)∞χ₁(q) with b ≡ 7, 13 (mod 30) and the factor i, wher
 3. **The mod-4 pattern (`related-arithmetic.md` §4).** Garvan's Theorem 5.5 is the model argument: for primes with (5/p) = −1, 5a² − b² ≡ 0 (mod p) forces p | a, b, so coefficients vanish when p exactly divides the discriminant. The mod-4 pattern for ψ₀, ψ₁, f₀, f₁ has the same shape (p exactly dividing 60n − 1 or 60n + 11, (5/p) = −1 and also (3/p) = −1, a non-residue cofactor) and Andrews' Hecke–Rogers series for these four functions are the natural starting point for a proof.
 4. **Seventh order.** The seventh-order coefficient relations are the first concrete handle for the question in `future-directions.md` whether a family like 𝔉 exists at order 7.
 
+## Dabholkar–Murthy–Zagier: χ₀, χ₁ as the theta coefficients of a mock Jacobi form of index 30
+
+A. Dabholkar, S. Murthy, D. Zagier, *Quantum black holes, wall crossing, and mock modular forms*, arXiv:1208.4074v2 (151 pp.). Read by Claude Opus, 30 Nov 2026 (PDF from Mario Klingemann): §1.1, §7.1–7.2, §8.2 (beginning), §9.5 item 2 ("Relationship to classical mock theta functions"); the physics was skipped.
+
+**What it says (the parts that matter here).** Meromorphic Jacobi forms split canonically into a mock Jacobi form and a polar part, which is an average over the lattice of the residues at the poles (Appell–Lerch sums; §8, the averaging operator Av^{(m)}). For each index m they construct special mock Jacobi forms Φ_{1,m}, Φ_{2,m} and, for square-free M, forms Q_M of weight 1 whose theta coefficients are mock theta functions with unary theta series as shadows. In §9.5 they find that Q₃₀ has only two distinct theta coefficients:
+
+  −3·Q₃₀ = h₁·(ϑ₃₀,₁ + ϑ₃₀,₁₁ + ϑ₃₀,₁₉ + ϑ₃₀,₂₉ − ϑ₃₀,₃₁ − ϑ₃₀,₄₁ − ϑ₃₀,₄₉ − ϑ₃₀,₅₉) + h₇·(ϑ₃₀,₇ + ϑ₃₀,₁₃ + ϑ₃₀,₁₇ + ϑ₃₀,₂₃ − ϑ₃₀,₃₇ − ϑ₃₀,₄₃ − ϑ₃₀,₄₇ − ϑ₃₀,₅₃),
+
+with h₁ = −q^{−1/120}(2 − χ₀(q)) and h₇ = q^{71/120}χ₁(q) for Ramanujan's fifth-order χ₀, χ₁ (they write χ₁, χ₂). This pair is, among Ramanujan's five fifth-order pairs, the one whose completion transforms as a vector-valued form under the full modular group (citing Zagier's Bourbaki survey). Q₄₂ gives the three seventh-order functions in the same way; "order" is the index of the mock Jacobi form.
+
+**Where it meets the project.**
+1. **The same sixteen classes again.** The sign pattern of Q₃₀ on ℓ mod 60 is Re χ₆₀ (coefficient h₁) and Im χ₆₀ (coefficient h₇), Garvan's character, which is in turn the character of v38's false theta pair (Garvan section above). So the mock side is (2 − χ₀, χ₁) as the theta coefficients of an index-30 mock Jacobi form, whose shadow is built from the unary theta series ϑ_{30,ℓ}-derivatives with these signs, and the false theta pair below the axis is built from the same classes with the same signs (after v38's twist (−1)^{(n²−1)/120}, i.e. R → −R). This is strong evidence for the shadow reading of the lead in the README: ½(Θ₁, −Θ₇) would be the false theta functions whose weight-3/2 partners Σ n·χ(n)·q^{n²/120} are the shadows of h₁, h₇. Not verified numerically; it needs the shadow normalisation of Q₃₀ and the relation between (φ₀, φ₁) and (χ₀, χ₁).
+2. **Theorem 17.** The full-modular-group property of (q^{−1/120}(2 − χ₀), q^{71/120}χ₁) is the statement Theorem 17 (v24) derives for the law of χ₀, χ₁; DMZ give it a home (index-30 mock Jacobi form).
+3. **Appell–Lerch.** §8 is the tool for the open question whether 𝒲(T; p) is an Appell–Lerch sum, but only for functions that are (meromorphic) Jacobi forms in T; whether 𝒲 or the y-dependence of 𝔉 is one is not known.
+4. **The physics** (single- and multi-centred black holes, wall crossing) has no handle here.
+
 ## Where it meets the project
 
 1. **Theorems 17 and 28 have the shape of the resurgent characterisation.**

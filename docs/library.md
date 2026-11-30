@@ -29,6 +29,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | K. Bringmann, A. Folsom, R. C. Rhoades, *Partial theta functions and mock modular forms as q-hypergeometric series*, arXiv:1109.6560 | Opus, 30 Nov: all; `related-dual-false-theta.md` (section on it) | the odd-even series are invariant under q → 1/q (up to z → −z): nothing new outside; the ψ-family's outside is v38 |
 | A. Folsom, D. Metacarpa, *Antiquantum q-series identities and mock theta functions*, arXiv:2507.03824 (v2, Jan 2026) | Opus, 30 Nov: §1 (definitions, Theorems 1.1, 1.3, Corollary 1.2) read in the PDF from Mario; README Related work | v3's odd-root theorem for ψ₁\*, ψ₀\* is a fifth-order antiquantum identity (constant ⅓). Their 2024 paper, *Quantum q-series and mock theta functions*, Res. Math. Sci. 11 (2024) 41, not read |
 | F. G. Garvan, *New fifth and seventh order mock theta function identities*, arXiv:1402.1884 | Opus, 30 Nov: all (PDF from Mario); `related-dual-false-theta.md`, `related-arithmetic.md` §4 | χ₆₀ of his Theorem 5.3 is the character of v38's false theta pair; Theorem 5.5 is the model for proving the mod-4 pattern |
+| A. Dabholkar, S. Murthy, D. Zagier, *Quantum black holes, wall crossing, and mock modular forms*, arXiv:1208.4074v2 | Opus, 30 Nov: §1.1, §7.1–7.2, §8.2, §9.5 (PDF from Mario); `related-dual-false-theta.md` | Q₃₀'s theta decomposition uses the classes and signs of Garvan's χ₆₀; its coefficients are χ₀, χ₁; physics not read |
 | L. Wang, *Parity of coefficients of mock theta functions*, arXiv:2007.03664 | Opus: §5 read online for `related-arithmetic.md` §4 | not uploaded; arXiv is open |
 
 ## 2. Wanted
@@ -53,7 +54,6 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | B6 | Garoufalidis–Zagier 2024 (have): the definition of holomorphic quantum modular forms | v30, v31 (from memory) | the domain condition as printed |
 | B7 | a standard reference for the presentation of Γ₀(2) by E₂ and T (E₂⁴ = 1, E₂²T = TE₂², from memory in v33) | the Λ consistency in v33 | that the relations present the group |
 | B8 | the transformation of the Rogers–Ramanujan pair under τ ↦ −1/τ ((Q1) of v24; classical, from memory; consequences checked to 10⁻³⁰) | Proposition M (v35), Theorem 17 | the formula as printed |
-| B12 | A. Dabholkar, S. Murthy, D. Zagier, *Quantum black holes, wall crossing, and mock modular forms*, arXiv:1208.4074 (151 pp.; abstract only read; named in `future-directions.md`) | the open question whether 𝒲(T; p) is an Appell–Lerch sum in T (v18, overview); v29's "Appell–Lerch type one level up"; the poles of the family in y (Proposition M, v35) | the mathematical part (meromorphic Jacobi forms, their canonical split into a mock Jacobi form and an Appell–Lerch polar part, the Appell–Lerch sums μ_{m,ℓ}, mixed mock modular forms): whether 𝒲(T; p) or the y-dependence of 𝔉 fits that split. The physics is not needed |
 | B9 | G. N. Watson, *The mock theta functions (2)*, Proc. London Math. Soc. (2) 42 (1937) | no longer needed for v30 (Andrews–Garvan quote it) | the original, for completeness |
 
 ## 3. How to update
