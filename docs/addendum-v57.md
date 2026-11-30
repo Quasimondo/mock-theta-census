@@ -2,6 +2,8 @@
 
 Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of `addendum-v56.md` §4 and the "not done" of `addendum-v39.md`: what the solutions of the continued law of the sign-twist pair (u, v) are below the axis, now that the entries of the law are explicit there (v55, v56). Scripts and output are in `psi_star/v57/`.
 
+**Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v58/check_v57_58.py`, own code: integer power series, own series for μ, A, own quadratures; nothing from `psi_star/v57`, `v58`; a spot check). Exact as power series to R³⁰⁰: the two product formulas of §0 item 6, A₁(R) = (−R;R²)∞·Σ(−1)ʲR^{2j²+j}/(R²;R²)ⱼ and A₀(R) = −R·(−R;R²)∞·Σ(−1)ʲR^{2j²+3j}/(R²;R²)ⱼ, and A₁B₀ + A₀B₁ = 2; the first terms of t(R) as in §0 item 2. Not checked here: Observations S1, S2 (the rigid and the free half), the eigen-relations M·V±(R̃) = ρ±V±(R), §0 items 6, 7 beyond the product formulas.
+
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 2 of §5 has an answer in `addendum-v58.md`: Y(τ) = R^{−1/8}·[¼μ(−R) − A(R)] with McIntosh's second-order mock theta functions μ, A (Theorem 39 there; proved given a transformation formula from the literature). It is one solution; the freedom of item 5 of the summary remains.
 
 Labels: **proved** (a complete argument is written here or in an earlier addendum), **verified** (numerics to the stated precision, or exact power series to a stated order; no proof), **derivation** (a short argument from verified statements).

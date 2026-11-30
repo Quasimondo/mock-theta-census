@@ -1,0 +1,14 @@
+(a) mu(q) + 4A(-q) = (q;q^2)^5 (q^2;q^2): exact to q^300
+    4 y(q) = [1, -3, -7, -14, -21, -28, -43, -69, -94]
+    A1 = (-R;R^2) sum (-1)^j R^(2j^2+j)/(R^2;R^2)_j: exact;  A0 = -R (-R;R^2) sum (-1)^j R^(2j^2+3j)/(R^2;R^2)_j: exact;  A1 B0 + A0 B1 = 2: exact  (to R^300)
+    t(R) = -1R^1 -1R^4 +1R^7 +1R^11 +1R^12 +1R^13 +2R^14 +1R^15
+(b) g2(iv) = v^(-3/2) g2(i/v) at v = 0.3: 1.97e-31
+(b) g2(iv) = v^(-3/2) g2(i/v) at v = 0.7: 0.0
+(b) u = (0.2 + 0.9j): |Yhat + c Yhat(-1/u) - N2| = 1.08e-31;  Lemma P11 (i) ray against period integral: 1.03e-31
+(b) u = (-0.35 + 1.1j): |Yhat + c Yhat(-1/u) - N2| = 6.78e-32;  Lemma P11 (i) ray against period integral: 6.16e-32
+(b) u = (0.0 + 1.0j): |Yhat + c Yhat(-1/u) - N2| = 2.04e-31;  Lemma P11 (i) ray against period integral: 3.13e-32
+(b) u = (0.5 + 0.8j): |Yhat + c Yhat(-1/u) - N2| = 4.93e-32;  Lemma P11 (i) ray against period integral: 9.94e-32
+(c) u = (0.4 - 0.7j) (ray arg 1.31): |F(u) + c(u) F(-1/u) - N2(u)| = 9.86e-32  (|F| = 0.7907)
+(c) u = (0.9 - 0.5j) (ray arg 1.04): |F(u) + c(u) F(-1/u) - N2(u)| = 9.86e-32  (|F| = 0.6653)
+(c) u = (0.7 - 1.2j) (ray arg 1.31): |F(u) + c(u) F(-1/u) - N2(u)| = 1.39e-31  (|F| = 0.6159)
+(c) u = (1.5 - 0.05j) (ray arg 0.802): |F(u) + c(u) F(-1/u) - N2(u)| = 2.66e-30  (|F| = 1.752)

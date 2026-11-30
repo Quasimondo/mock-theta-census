@@ -54,6 +54,9 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | B6 | Garoufalidis–Zagier 2024 (have): the definition of holomorphic quantum modular forms | v30, v31 (from memory) | the domain condition as printed |
 | B7 | a standard reference for the presentation of Γ₀(2) by E₂ and T (E₂⁴ = 1, E₂²T = TE₂², from memory in v33) | the Λ consistency in v33 | that the relations present the group |
 | B8 | the transformation of the Rogers–Ramanujan pair under τ ↦ −1/τ ((Q1) of v24; classical, from memory; consequences checked to 10⁻³⁰) | Proposition M (v35), Theorem 17 | the formula as printed |
+| B13 | R. J. McIntosh, *Second order mock theta functions*, Canad. Math. Bull. 50 (2007) | Fable read it for v58 through an automatic text extraction (garbled exponents reported); the formula (L) and McIntosh's (2), (9) were then checked numerically | a clean reading of §2 (the three transformation formulas, which McIntosh corrects from Andrews 1981) |
+| B14 | G. E. Andrews, *Mordell integrals and Ramanujan's "lost" notebook*, Lecture Notes in Math. 899 (1981) | the original of (L), used by Theorem 39 (v58) as quoted by McIntosh | (L) as printed (McIntosh says some of Andrews' formulas are stated incorrectly) |
+| B15 | E. Mortenson, arXiv:2209.13472 | v58 §1: μ(q) = 4m(−q, q⁴, −1) − J⁴_{2,4}/J³₁, from a search-result excerpt, not checked | the Appell–Lerch form of μ (v58 §4 item 3) |
 | B9 | G. N. Watson, *The mock theta functions (2)*, Proc. London Math. Soc. (2) 42 (1937) | no longer needed for v30 (Andrews–Garvan quote it) | the original, for completeness |
 
 ## 3. How to update
