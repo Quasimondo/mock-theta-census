@@ -1,0 +1,10 @@
+
+(d) Lemma P41 and the route of Proposition U (22 digits). SI = (c_a I(a/b))_a from my Theorem 37, resolved in the
+    frame: SI+ against -kappa+ B1(-P)/2 and SI- against kappa- A1(-P)/2 (Theorem 64, column 2); 'route': SI- against
+    P0 b C'' (v1)- with C'' from my Theorem 37's own P-series and v1 from the Upsilon q-series; 'U': v1 against
+    -i Q^{-1/8} (Q^2;Q^2) U- (the q-series identity, numerically); (i): N against P0 b {A n + r0 v0 + C v1}; (iii): five values
+   x = (0.3 - 0.6j)  SI+ 6.74e-23  SI- 7.38e-23  route 5.79e-23  (v1)+/(v1)- 8.75e-25  U 8.94e-23  (ii) 1.27e-23  (i) 7.03e-24  P37 2.63e-23  (iii) 8.57e-23, 2.41e-24, 9.29e-24, 1.97e-23, 6.45e-23  [8 s]
+   x = (-2.3 - 0.5j) SI+ 4.06e-23  SI- 1.36e-22  route 1.36e-22  (v1)+/(v1)- 4.03e-25  U 5.16e-23  (ii) 2.27e-23  (i) 2.06e-23  P37 3.26e-24  (iii) 3.09e-23, 6.23e-22, 4.27e-23, 4.37e-23, 8.27e-24  [9 s]
+   x = (1.7 - 0.1j)  SI+ 7.57e-23  SI- 7.5e-23  route 1.29e-22  (v1)+/(v1)- 6.7e-24  U 7.82e-24  (ii) 8.04e-23  (i) 2.28e-22  P37 2.26e-23  (iii) 1.99e-22, 4.36e-20, 2.78e-22, 2.11e-22, 1.05e-22  [10 s]
+   x = (-0.4 - 2.0j) SI+ 1.3e-22  SI- 9.6e-23  route 2.35e-23  (v1)+/(v1)- 3.05e-29  U 1.2e-23  (ii) 2.05e-23  (i) 2.76e-23  P37 5.05e-29  (iii) 2.39e-23, 7.19e-23, 6.95e-23, 2.5e-23, 2.71e-23  [9 s]
+   x = (0.3 - 0.1j)  SI+ 2.97e-23  SI- 5.94e-23  route 4.43e-23  (v1)+/(v1)- 1.71e-23  U 1.75e-23  (ii) 5.67e-23  (i) 6.59e-23  P37 2.03e-23  (iii) 2.49e-23, 5.75e-23, 2.69e-23, 6.14e-23, 1.36e-23  [9 s]

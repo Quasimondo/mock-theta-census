@@ -1,0 +1,17 @@
+(a) W(-e^{-eps}) e^{-pi^2/(20 eps)}/C, C = sqrt2 phi/5^{1/4} = 0.5845, phi = (sqrt5 - 1)/2 (v71, v74): ratio, and Richardson
+    extrapolation of log(ratio)/eps to eps = 0 (v74: b1 = 3/5 - 17 sqrt5/40 = -0.350329)
+   eps = 0.4          ratio 0.876443973526982      Im/Re 0.0       log(ratio)/eps -0.329706243351  [0 s, dps 25]
+   eps = 0.2          ratio 0.9344666449107997     Im/Re 0.0       log(ratio)/eps -0.338896728514  [0 s, dps 26]
+   eps = 0.1          ratio 0.9661593778478923     Im/Re 0.0       log(ratio)/eps -0.344264709584  [0 s, dps 27]
+   eps = 0.05         ratio 0.9827899101088443     Im/Re 0.0       log(ratio)/eps -0.347198097247  [0 s, dps 30]
+   eps = 0.025        ratio 0.9913194687968872     Im/Re 0.0       log(ratio)/eps -0.348737058968  [0 s, dps 35]
+   eps = 0.0125       ratio 0.9956404540010199     Im/Re 0.0       log(ratio)/eps -0.349526122313  [0 s, dps 45]
+   eps = 0.00625      ratio 0.9978153538137036     Im/Re 0.0       log(ratio)/eps -0.349925761123  [1 s, dps 66]
+   eps = 0.003125     ratio 0.9989064518433797     Im/Re 0.0       log(ratio)/eps -0.350126885334  [2 s, dps 108]
+   Richardson order 0: -0.3495261223, -0.3499257611, -0.3501268853
+   Richardson order 1: -0.3503151857, -0.3503253999, -0.3503280095
+   Richardson order 2: -0.3503282406, -0.3503288047, -0.3503288794
+   Richardson order 3: -0.350328818, -0.3503288853, -0.3503288901
+   Richardson order 4: -0.350328874, -0.3503288898, -0.3503288904
+   b1 (v74) = -0.3503288904; last Richardson value - b1 = 2.5e-11
+   (log(ratio)/eps - b1)/eps -> b2 - b1^2/2: raw 0.06422145, 0.06450069, 0.064641633; Richardson 0.06464163305, 0.0647825758, 0.06478345752, 0.06478347137

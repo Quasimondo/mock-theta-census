@@ -1,0 +1,7 @@
+
+(f) the defect of v72 §3 Remark 1: D = M(x+1) - M(x) M(sigma), d = N(x+1) - N(x) - M(x) N(sigma), sigma = -1 - 1/x;
+    N(sigma), M(sigma) of the pair from my round-4 quadratures (h_block) and, second, from my Theorems 37, 38 (round 6b)
+   x = (0.3 - 0.6j)  sigma = (-1.667 - 1.333j) round 4: |det D| 2.6e-24 |D V+| 4.0e-23 |D V-| 0.053 |D G + d| 1.2e-23  |  Thm 37/38: |det D| 1.6e-24 |D V+| 2.4e-23 |D V-| 0.053 |D G + d| 6.1e-24
+   x = (-0.4 - 0.7j) sigma = (-0.3846 - 1.077j) round 4: |det D| 4.5e-24 |D V+| 1.5e-23 |D V-| 0.0478 |D G + d| 1.2e-23  |  Thm 37/38: |det D| 1.7e-23 |D V+| 5.4e-23 |D V-| 0.0478 |D G + d| 1.5e-23
+   x = (-2.3 - 0.5j) sigma = (-0.5848 - 0.09025j) round 4: |det D| 8.2e-24 |D V+| 7.2e-23 |D V-| 0.097 |D G + d| 3.4e-23  |  Thm 37/38: |det D| 1.4e-23 |D V+| 1.3e-22 |D V-| 0.097 |D G + d| 6.0e-23
+   x = (1.7 - 0.4j)  sigma = (-1.557 - 0.1311j) round 4: |det D| 3.3e-24 |D V+| 2.8e-23 |D V-| 0.116 |D G + d| 2.3e-22  |  Thm 37/38: |det D| 3.8e-24 |D V+| 5.0e-23 |D V-| 0.116 |D G + d| 2.7e-22
