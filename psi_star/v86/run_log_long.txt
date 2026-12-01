@@ -1,0 +1,15 @@
+Session run of 1 Dec 2026 for Q -> -1 (scratch script with the class Side of `law_q.py`; eps = 1/(4m), m = 20, 28, 40, 56, 80; 497 digits; 20 minutes).
+Direction sets: d = -1 (C2); d = i, 1/i (C1); d = 1.2 e^(0.5i) and its inverse. "lim" is the extrapolation to eps = 0.
+
+z = 0.7 - 0.4i: member at q = -1: -0.4 + 0.8i
+    d = -1:                       lim = -0.39999688 + 0.79998432i   (difference 1.6e-5)
+    d = i, 1/i:                   lim = -0.39999688 + 0.79998432i   (difference 1.6e-5)
+    d = 1.2 e^(0.5i) and inverse: lim = -0.39999688 + 0.79998432i   (difference 1.6e-5)
+z = e^(0.6i): member at q = -1: -0.65067123 - 1.1292849i
+    d = -1:                       lim = -0.64765795 - 1.1287297i    (difference 3.1e-3)
+    d = i, 1/i:                   lim = -0.64765795 - 1.1287297i    (difference 3.1e-3)
+    d = 1.2 e^(0.5i) and inverse: lim = -0.65068329 - 1.1292873i    (difference 1.2e-5)
+z = 2 + 0.5i: member at q = -1: -3 - i
+    all three: no convergence (values -3.20 - 1.24i, -5.29 - 1.94i at the two smallest eps)
+z = -1: member at q = -1: 3
+    all three: lim = 3.0001785   (difference 1.8e-4)
