@@ -4,6 +4,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): open items 1 and 2 of §4 are taken up in `addendum-v78.md`. The sequence Ψ̂_i continues the two functions to the whole lattice as a solution of the image of the functional equation of F (Remark 4 of §2). The rigid component Y is forced by the two divergent expansions of that equation (Theorem 76 there). The constant ĉ is not: the solutions that remain differ by terms beyond all orders, and 2(−Q;Q)²∞σ^h = −4ĉ, so the constants of the candidates are ĉ·(1 + 4E(Z)) (Proposition V there).
+
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order, or numerics), **from memory** (a statement of the literature that was not looked up; not used in any proof).
 
 Notation of v76 (base q, |q| < 1; j(x; q); ν_i; Υ_i; the signed sums Ψ_i = Σ_j (−1)ʲq^{j²+ij}α_{j+i−1}/(q;q)_j with α_n = Σ_{m=0}^{n} (−1)^mq^{−m(m+1)/2}, α₋₁ = 0, α_{−n−2} = α_n; m(x, q, z) as in v64). In addition:
