@@ -1,0 +1,6 @@
+
+(a) exact Laurent series. Theorem 72 (a) nu_i, (d) Ups_i: definition (j-sum with beta on Z) against the closed form;
+    Theorem 73 (a) N_I, (c) Theta^(I) in t. Compared below LIM = (lowest exponent of either side) + 150 (q) / + 200 (t).
+   integer lattice, i = -30 .. 30: 0 coefficient mismatches; []; e.g. q^(i(i-1)/2) Ups_i starts at i = -30 with [(256, 1), (257, 1), (260, -1)], at i = 30 with [(0, 1), (1, -1), (2, -1), (5, 1)] [0 s]
+   half-integer lattice, I = -30 .. 30: 0 mismatches [] [2 s]
+   L(nu)_i = 0, L(Ups)_i = 0, L(Psi)_i = -2(-1)^i q^{-i(i+1)/2}(-q;q): nonzero coefficients below q^80 over -30 <= i <= 30: {'nu': 0, 'Ups': 0, 'Psi': 0} [3 s]

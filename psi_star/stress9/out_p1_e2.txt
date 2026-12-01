@@ -1,0 +1,2 @@
+
+(e2) x = 1.7 - 0.1i at 34 digits, direction nu = -R (mu = -1): identity 1.94e-12; eps(-R) + s^h/8: 1.94e-12; V- component 1.8e-12
