@@ -81,6 +81,20 @@ class Timeout(BaseException):
 def _alarm(*a):
     raise Timeout()
 
+class Killed(BaseException):
+    """SIGTERM inside a probe, normally from earlyoom when memory runs low: the probe is given up and recorded as an
+    error (so --retry redoes it), its memory is freed, and the worker lives on. Without this the pool lost the job and
+    the run waited for it forever."""
+    def __str__(self):
+        return "killed by SIGTERM (out of memory? use fewer --workers)"
+
+IN_PROBE = False
+
+def _term(*a):
+    if IN_PROBE:
+        raise Killed()
+    os._exit(0)                              # idle worker (end of a stage, pool shut down): leave quietly
+
 DEAD = None  # shared flags, one per function id: set by the parent when the function got an X
 
 def init_worker(dead=None):
@@ -91,6 +105,7 @@ def init_worker(dead=None):
     except OSError:
         pass
     signal.signal(signal.SIGINT, signal.SIG_IGN)
+    signal.signal(signal.SIGTERM, _term)
 
 def work(job):
     cid, h, m, tlim = job
@@ -104,13 +119,19 @@ def work(job):
     signal.alarm(tlim)
     t0 = time.time()
     _inflight(f"start {name} {h}/{m} pid {os.getpid()}")
+    global IN_PROBE
+    IN_PROBE = True
     try:
         out = probe.probe((name, h, m))
     except Timeout:
         out = dict(name=name, h=h, m=m, error="timeout")
+    except Killed as ex:
+        out = dict(name=name, h=h, m=m, error=str(ex))
+        print(f"  ! {name} at {h}/{m}: {ex}", flush=True)
     except Exception as ex:
         out = dict(name=name, h=h, m=m, error=str(ex)[:80])
     finally:
+        IN_PROBE = False
         signal.alarm(0)
         _inflight(f"end   {name} {h}/{m} pid {os.getpid()} after {time.time() - t0:.0f} s")
     out["secs"] = round(time.time() - t0, 1)
@@ -187,6 +208,11 @@ def run_stage(stage, workers):
                       f"   | E {tally['E']} Q {tally['Q']} R {tally['R']} X {tally['X']} ? {tally['?']} skipped {skipped}"
                       f" | eta {el/k*left/3600:.2f} h", flush=True)
         except KeyboardInterrupt:
+            for p in pool._pool:            # SIGKILL: SIGTERM is caught by the workers (see Killed)
+                try:
+                    os.kill(p.pid, signal.SIGKILL)
+                except OSError:
+                    pass
             pool.terminate()
             print("stopped; rerun the same command to continue", flush=True)
             sys.exit(1)
