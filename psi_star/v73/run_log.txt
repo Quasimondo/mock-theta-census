@@ -1,0 +1,30 @@
+(a) exact power series in Q to order 240
+   Lemma W at Q: h_e h'_e + h_o h'_o = 1: True
+   Lemma P37: nu_0 = (Q;Q^2) h_e: True ;  nu_1 = (Q;Q^2) Q^(-1/4) h'_o: True
+   Lemma P38: L(nu)_i = 0, L(Ups)_i = 0 for i < 4: True True
+              Q^(i(i+1)/2) L(Psi)_i = -2 (-1)^i (-Q;Q) for i < 4: True
+              nu_0 Ups_1 - nu_1 Ups_0 = (Q;Q): True ;  nu_0 Psi_1 - nu_1 Psi_0 = (-Q;Q)(1 + 2 Lam): True ;  Ups_0 Psi_1 - Ups_1 Psi_0 = 2 (-Q;Q) S: True
+              sum_i Q^(i(i+1)/2) Psi_i/(Q;Q)_i = 0 (to order 90; the terms decay like Q^i): True
+   Lemma P39: kk = -(-Q;Q) Lam: True ;  hence nu_0 Psi_1 - nu_1 Psi_0 = 2Y = (-Q;Q) - 2 kk: True
+   Proposition U: Ups_0 = -(Q^2;Q^2) Q^(1/4) h_o: True ;  Ups_1 = (Q^2;Q^2) h'_e: True
+   Theorem 66: 8X = 8 S/(Q^2;Q^2) + (Q;Q^2)^2 [4 m(Q) - phi_ev/(Q;Q)^3]: True
+       X = [0, -3, -9, -24, -53, -114, -228, -432] ...,  8 S/(Q^2;Q^2) = [0, 0, -8, 0, -16, 8] ...
+   classical: odd part of phi(u)^4 = 8 u psi(u^2)^4: True ;  psi(Q) = (Q;Q)(-Q;Q)^2: True
+       phi_ev = 1 + 8 sum_k Q^k/(1+Q^k)^2 + 16 sum_{n odd} Q^n/(1-Q^n)^2: True
+   finite identities (polynomials, n <= 22): sum_k [n;k]_(Q^2) Q^k = (-Q;Q)_n: True ;  omega_k = sum_(l<k) (-1)^l Q^(2kl - l^2): True ;  sum_k [n;k]_(Q^2) Q^(n-k) omega_k = (-Q;Q)_(n-1): True
+(b) the Appell-Lerch steps of Theorem 66 (30 digits)
+   q = 0.2, z = (0.6 + 0.5j): MM = m(1,q^2,q) 4.9e-31; P17.1 (base q^2) 3.0e-31; unsigned sums 4.4e-31; Lemma P40 9.9e-32; Step A 1.9e-30; Step B 2.5e-31; 1/2 + Lam = Y/(-q;q) 0.0; Lemma P22 1.2e-30; P(z)+P(-z) = 4P(z^2;q^2) 5.3e-31; constant 3.0e-31; Theorem 66 0.0; X = sum_k (-1)^k q^(k^2) m(q^(2k),q^2,q)/(q;q)_(2k) 0.0
+   q = (0.1 + 0.25j), z = (-0.3 + 1.1j): MM = m(1,q^2,q) 4.9e-32; P17.1 (base q^2) 2.0e-31; unsigned sums 2.0e-31; Lemma P40 2.5e-31; Step A 3.0e-31; Step B 1.1e-31; 1/2 + Lam = Y/(-q;q) 1.2e-32; Lemma P22 3.0e-31; P(z)+P(-z) = 4P(z^2;q^2) 5.0e-31; constant 5.6e-31; Theorem 66 6.9e-31; X = sum_k (-1)^k q^(k^2) m(q^(2k),q^2,q)/(q;q)_(2k) 1.1e-31
+   q = (-0.35 + 0.2j), z = (1.7 - 0.4j): MM = m(1,q^2,q) 5.5e-32; P17.1 (base q^2) 5.8e-31; unsigned sums 4.3e-31; Lemma P40 9.9e-32; Step A 8.2e-31; Step B 2.5e-31; 1/2 + Lam = Y/(-q;q) 4.9e-32; Lemma P22 3.6e-31; P(z)+P(-z) = 4P(z^2;q^2) 3.1e-31; constant 4.4e-31; Theorem 66 4.4e-31; X = sum_k (-1)^k q^(k^2) m(q^(2k),q^2,q)/(q;q)_(2k) 2.0e-31
+(c) Theorem 64 (Observation E): the steps of the proof
+   x = (0.3 - 0.6j): M = (P^(-1/2)/(i P*)) D Pi B sigma 2.54e-21; B = delta Mt h 2.28e-21; V+-(-P) and g+h- + g-h+ = 2 8.3e-25; K 1.7e-23; kappa+- 1.6e-22; M V+- = kappa+- U+- 4.87e-23
+   x = (-0.4 - 0.7j): M = (P^(-1/2)/(i P*)) D Pi B sigma 8.22e-22; B = delta Mt h 1.27e-21; V+-(-P) and g+h- + g-h+ = 2 8.3e-25; K 1.5e-23; kappa+- 8.6e-23; M V+- = kappa+- U+- 6.62e-23
+   x = (1.3 - 0.9j): M = (P^(-1/2)/(i P*)) D Pi B sigma 2.39e-23; B = delta Mt h 2.13e-22; V+-(-P) and g+h- + g-h+ = 2 1.3e-23; K 7.8e-24; kappa+- 4.3e-23; M V+- = kappa+- U+- 1.32e-23
+(d) Lemma P41: Theorem 37 at a = 1/2, 1/2 + x
+   x = (0.3 - 0.6j): v0 1.65e-24; v1 8.29e-25; C, E at 1/2+x 1.45e-22; mu rules 1.03e-23; N = Pf b (A n + r0 v0 + C v1) 8.27e-25; I-column = Pf b (A'' n + C'' v1) 6.62e-24; = P M_(.,2) 9.36e-24; eta laws 8.43e-24; C(1/2) = -P^(-1/4) t/(P;P), C''(1/2) = P^(-1/4) A1/(P;P) 1.07e-22; brackets: Delta, N0[theta], (I1) 8.58e-23; W = Delta + 2m(P^2)/Pi^2 - Pi^6 (P^2;P^2)/4 6.62e-24
+   x = (-0.4 - 0.7j): v0 2.07e-25; v1 0.0; C, E at 1/2+x 6.09e-23; mu rules 2.26e-23; N = Pf b (A n + r0 v0 + C v1) 1.85e-24; I-column = Pf b (A'' n + C'' v1) 9.36e-24; = P M_(.,2) 7.4e-24; eta laws 1.66e-23; C(1/2) = -P^(-1/4) t/(P;P), C''(1/2) = P^(-1/4) A1/(P;P) 2.83e-23; brackets: Delta, N0[theta], (I1) 4.01e-23; W = Delta + 2m(P^2)/Pi^2 - Pi^6 (P^2;P^2)/4 6.82e-24
+   x = (1.3 - 0.9j): v0 3.73e-25; v1 2.92e-25; C, E at 1/2+x 6.39e-23; mu rules 1.89e-23; N = Pf b (A n + r0 v0 + C v1) 4.14e-25; I-column = Pf b (A'' n + C'' v1) 2.34e-24; = P M_(.,2) 2.34e-24; eta laws 4.41e-23; C(1/2) = -P^(-1/4) t/(P;P), C''(1/2) = P^(-1/4) A1/(P;P) 8.27e-25; brackets: Delta, N0[theta], (I1) 4.61e-23; W = Delta + 2m(P^2)/Pi^2 - Pi^6 (P^2;P^2)/4 6.62e-24
+(e) Theorems 65 and 67
+   x = (0.3 - 0.6j): n = (Q;Q^2) U+ 5.85e-25; v1 = -i Q^(-1/8)(Q^2;Q^2) U- 4.33e-24; (v0)- = 2 Q^(-1/8)(-Q;Q) Y 2.73e-23; (v0)+ = 2 Q^(-1/8)(-Q;Q) S/(Q^2;Q^2) 5.56e-24; n- = Y - kappa- t/2 6.73e-24; mu(1/2) by two quadratures 0.0; n+ = Q^(1/8)(Q;Q^2)^2 mu(1/2)/2 - kappa+ Delta/2 + S/(Q^2;Q^2) 5.03e-24; Mordell law, first form 4.96e-24; third form 6.62e-24; eta law of Pi^6 (P^2;P^2) 1.65e-24; n+ = Xt - kappa+ W/2 4.96e-24; Xt = X 1.65e-24; Psi = X U+ + Y U- 7.08e-24
+   x = (-0.4 - 0.7j): n = (Q;Q^2) U+ 2.65e-23; v1 = -i Q^(-1/8)(Q^2;Q^2) U- 1.39e-24; (v0)- = 2 Q^(-1/8)(-Q;Q) Y 1.32e-23; (v0)+ = 2 Q^(-1/8)(-Q;Q) S/(Q^2;Q^2) 1.7e-24; n- = Y - kappa- t/2 1.35e-23; mu(1/2) by two quadratures 0.0; n+ = Q^(1/8)(Q;Q^2)^2 mu(1/2)/2 - kappa+ Delta/2 + S/(Q^2;Q^2) 8.91e-24; Mordell law, first form 3.31e-24; third form 1.65e-23; eta law of Pi^6 (P^2;P^2) 4.14e-25; n+ = Xt - kappa+ W/2 8.91e-24; Xt = X 2.11e-24; Psi = X U+ + Y U- 4.82e-24
+   x = (1.3 - 0.9j): n = (Q;Q^2) U+ 2.65e-23; v1 = -i Q^(-1/8)(Q^2;Q^2) U- 4.39e-25; (v0)- = 2 Q^(-1/8)(-Q;Q) Y 2.65e-23; (v0)+ = 2 Q^(-1/8)(-Q;Q) S/(Q^2;Q^2) 5.03e-25; n- = Y - kappa- t/2 2.17e-23; mu(1/2) by two quadratures 0.0; n+ = Q^(1/8)(Q;Q^2)^2 mu(1/2)/2 - kappa+ Delta/2 + S/(Q^2;Q^2) 4.14e-25; Mordell law, first form 2.32e-23; third form 3.64e-23; eta law of Pi^6 (P^2;P^2) 3.41e-24; n+ = Xt - kappa+ W/2 4.45e-24; Xt = X 3.68e-24; Psi = X U+ + Y U- 1.75e-24
