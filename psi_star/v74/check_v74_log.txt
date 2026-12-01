@@ -1,0 +1,14 @@
+Theorem 68 on the radius: W/(C rho0_hat) - 1 against the bound 2.1 e^{-pi^2/eps}
+  eps = 2: W = 0.421760539552, W/(C rho0) - 1 = 0.00514, bound 0.015
+  eps = 1: W = 0.702445996928, W/(C rho0) - 1 = 2.09e-6, bound 0.00011
+  eps = 0.5: W = 1.33257012854, W/(C rho0) - 1 = 2.77e-13, bound 5.6e-9
+b1..b3 from the stated closed forms: ['-0.3503289', '0.1261486', '-0.07539452']  (stated -0.350329, 0.126149, -0.075395)
+Theorem 69: T(eps) = W e^{-pi^2/(20 eps)}/C0 against the table of section 3 d and against b0 + ... + b3 eps^3 (remainder / eps^4 -> b4 = 0.0691)
+  eps = 0.4: T = 0.876444, (T - S3)/eps^4 = 0.0475389
+  eps = 0.2: T = 0.9344666, (T - S3)/eps^4 = 0.056021
+  eps = 0.1: T = 0.9661594, (T - S3)/eps^4 = 0.0617503
+  eps = 0.05: T = 0.9827899, (T - S3)/eps^4 = 0.0651762
+  eps = 0.025: T = 0.9913195, (T - S3)/eps^4 = 0.0670685
+  eps = 0.0125: T = 0.9956405, (T - S3)/eps^4 = 0.068066
+saddle of f: e^u0 = 0.618033988749895 (phi = 0.618033988749895), f(u0) + pi^2/15 = 7.7e-34
+(f(i pi) - f(u0))/2 - 11 pi^2/30 = 0.0
