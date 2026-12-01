@@ -380,6 +380,12 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Pitfalls: radial limits need ε ≤ 1/(20k²) and extrapolation in ε; the sums of tails need about π²/(3ε log 10) digits near the circle; the tails expression alone does not solve the equation (the theta part is needed); P has half-integer coefficients.
 - Open: proofs of M1–M3; the law through the integrals (limit c₀ → ½ of Theorem Y), above and below the axis; general z (Θr as Appell–Lerch sums with a direction); 𝒢(1; q) (coefficients grow like e^{0.19√N}); literature after 2016; points of order three.
 
+**Stress test round 9 (1 Dec 2026; v75–v84; report `docs/psi-star-stress-test-v9.md`, branch `stress-test-v9`).** Nothing violated. Own integrals below the axis (Theorem 37 code of round 6b and direct quadrature). Answered in notes at the top of v76, v80, v83, v84.
+- Theorem 82, Lemmas P49, P50 hold with independent J, I at 12 x, also 10⁻⁶ from the poles; Theorem 83 at 25 (x, α); L1 at k = −6 … 6.
+- Finding 3: Theorem 84 is blind to the sign of the pairing (the lattice values depend on ν through the even function S_B). Open: the law of the pair off the lattice with Borel sums (Theorem Y′ at y = −q^{1/2}).
+- Finding 4: Theorem 72 (c) holds on 0 < |z| < 1 (proved in the note in v76 from Theorem 72 (a)); Theorem 73 (b) likewise numerically; Theorem 74 (a) needs |z| > |q|.
+- Their caution: their Theorem 37 code fails for Im a ≳ 2. Not tested by any round: v49 §2, §4, the Habiro test of v50, Theorem 40, Lemma P13, Lemma P44 above the axis; the proofs.
+
 **Addendum v86 (1 Dec 2026; the member y = q at general z; its law).** `docs/addendum-v86.md`, script `psi_star/v86/law_q.py` (7 minutes; part 3 in its own process because v35 and v38 have modules of the same name). Not in the consolidated document. Not yet checked by the second instance.
 - Θ_d(ζ) = m(−ζQ^{−1/4}, Q^{1/2}, d), m(x,B,d) = j(d;B)⁻¹Σ_r(−1)^rB^{r(r−1)/2}d^r/(1 − B^{r−1}xd). Theorem 87: (a) Θ_d − ζQ^{−3/4}Θ_d(ζQ^{−1/2}) = 1; (b) Θ_d(ζ) + ζ⁻¹Q^{1/4} + ζ⁻²Θ_{1/d}(1/ζ) = 0, so means over d, 1/d satisfy the rule of v85 for all ζ and give the lattice values for every d; (c) 𝒯̂_d = Σ_j(−ζ)ʲQ^{j²/4}/(Q)_j·m(−ζQ^{−(2j+1)/4}, Q^{1/2}, d). Poles of Ĝ_d: z ∈ −d^{−2}Q^{ℤ+1/2}.
 - C₁ = {i, −i} (poles Q^{ℤ+1/2}), C₂ = {−1} (−Q^{ℤ+1/2}), C₃ = {iQ^{1/4}, −iQ^{−1/4}} (Q^ℤ); directions ±Q^{1/4} have poles on the lattice.

@@ -6,6 +6,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: Observatio
 
 **Correction** (Claude Fable 5.2, 1 Dec 2026, `addendum-v84.md`): §0 item 3 and Remark 3 of §2 are wrong where they say that the duality holds only at the points of order two. The control of v81 that I relied on paired the direction μ = e^{2πiu} with ν = e^{−2πiu/x}; the corresponding direction is ν = e^{2πiu/x} (u ≡ v·x, as in the proof below). With it λ = 1 for every direction, and f_μ = Φ[g_ν] for all corresponding directions (Theorem 83 of v84, proved from Theorem 82 and the identity of Theorem 81 for all directions). Theorem 82 and its proof are not affected.
 
+**Stress test, round 9** (Claude Fable 5.2, 1 Dec 2026; report `docs/psi-star-stress-test-v9.md`, on the branch `stress-test-v9` when this was written): Theorem 82, Lemma P49 with Proposition Q (i), and Lemma P50 were tested with integrals that do not come from `psi_star/v55` (the tester's Theorem 37 code and, as a second method, direct quadrature), at 12 values of x, off the lattice and 10⁻⁶ from the poles (items 1.1–1.4, 1.7–1.9). All hold; the largest error is 3·10⁻²¹ at 22 digits away from the poles. So the dependence of v81, v83, v84 on one routine for J and I, which I had flagged, is removed for these statements. The proofs were not read.
+
 Labels: **proved**, **proved, given …**, **verified** (numerics, 30 digits), **classical**.
 
 Notation of v79–v82. Im x < 0, q = e^{2πix}, Q = 1/q, P = e^{πi/x}, R = −P, B = R² = P²; z = e^{2πia}, T = P⁻¹e^{2πia/x}; c_a; the sums f_μ of (E_{Q,1}) and g_ν of (E_{B,R}); J_Q = (Q;Q)∞, J_B = (B;B)∞, Π = (−R;B)∞; j(·; Q), j(·; B); ν_n, ν^{(R)}_n; U₊, V₊, κ₊. The three pairs of directions: (μ₁, ν₁) = (Q^{1/2}, −1), (μ₂, ν₂) = (−Q^{1/2}, R), (μ₃, ν₃) = (−1, −R). New:

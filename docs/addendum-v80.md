@@ -2,7 +2,7 @@
 
 Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 2 of `addendum-v79.md` §3: compare F° = ½(f_{Q^{1/2}} + f_{−Q^{1/2}}) with the other side defined by the integrals at other z. Result: at every lattice point z = −qᵏ that was tested (k = −3 … 4, two x) the two agree to the accuracy of the integrals, 10⁻²² relative where the values are not small. For z off the lattice the comparison is not a test of F°: there the integrals involve the other side of the dual function at an argument T ≠ 1, which has not been constructed, and any solution of the functional equation can be matched by a choice of two dual values. What can be tested there is stated in §2. Script and output are in `psi_star/v80/`.
 
-Not yet checked by the second instance.
+**Stress test, round 9** (Claude Fable 5.2, 1 Dec 2026; report `docs/psi-star-stress-test-v9.md`, on the branch `stress-test-v9` when this was written): Observation L1 was tested with the tester's own integrals (its Theorem 37 code and direct quadrature), its own Borel sums and its own G, at 12 values of x and k = −6, …, 6 (item 1.12): it holds to 7·10⁻²⁰ at 22 digits and to 5·10⁻³² at 32 digits. This is the first independent check of this addendum. Since `addendum-v83.md` the statement is a consequence of Theorem 82.
 
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): the construction asked for in §2 is carried out numerically in `addendum-v81.md`: the q-Borel sums exist for the dual pair too (Theorem 78 there); its canonical solution G is the mean of the sums in the directions −1 and R; and the formula of Theorem Z holds below the axis for all z with F° on one side and that mean on the other (verified to 30 digits at general a), direction by direction at the three points of order two.
 
