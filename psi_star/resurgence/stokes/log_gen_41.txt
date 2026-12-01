@@ -1,0 +1,5 @@
+41 160 rel. error of a_N: 3.277641530943359e-292
+
+real	5m0.084s
+user	4m56.016s
+sys	0m0.084s

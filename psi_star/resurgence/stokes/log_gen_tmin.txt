@@ -1,0 +1,5 @@
+tmin 160 rel. error of a_N: 0.0
+
+real	3m32.467s
+user	3m29.643s
+sys	0m0.052s
