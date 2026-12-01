@@ -103,13 +103,13 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: the other side for general z (3 × 3 frame; is the remainder a period integral of a Jacobi theta function?); the sign twists; Theorems 17 and 28 (ii) without the quoted law, now one statement: the two kernel integrals are the components of 2κJ₀∫₀^{i∞}g^{AB}(z)(z + 4x)^{−1/2}dz.
 - The consolidated document takes v53 (notation, §1–§3) at the end of Part 11.
 
-**Addendum v54 (30 Nov 2026; order 3 and the q-series outside).** `docs/addendum-v54.md`, scripts `psi_star/v54/` (self-contained). Not yet checked by the second instance.
+**Addendum v54 (30 Nov 2026; order 3 and the q-series outside).** `docs/addendum-v54.md`, scripts `psi_star/v54/` (self-contained). Spot-checked by the second instance since (note at the top of the addendum).
 - Theorem 36 (proved, given the third-order law (W3), quoted from memory and verified to 10⁻²²): below the axis the continued law of (q^{−1/24}f, 2q^{1/3}ω(q^{1/2}), 2q^{1/3}ω(−q^{1/2})) has the unique solution with f ↦ 2ψ(Q) (Rogers' false theta function) and ω ↦ −Q·Σ(−1)ⁿsgn(3n+1)Q^{n(3n+2)}. Remainder N₃ = −2√3e^{−πi/4}∫₀^{i∞}(g₁, g₀, −g₂)(z)(z + τ)^{−1/2}dz with Zwegers' theta functions; Lemma P8 is their S-law (Poisson, modulus 12).
 - f⋆(1/q) = 2ψ(q) (proved); f⋆ = f inside (verified to q¹⁵⁰; Bringmann–Folsom–Rhoades as reported). So here law and q-series agree.
 - χ₀(1/q) = 2 − A(q), χ₁(1/q) = −q·B(q) from the defining series (verified to q¹⁵⁰, no proof): 2/3 of the law's values of v53. This is the Ẑ pairing; the law's value is the shadow-normalised one (the 3 of −3·Q₃₀).
 - For the second instance: a proof or reference for the two power-series identities; whether g₃ outside the disc (Bringmann–Folsom–Rhoades, Theorems 3.1, 3.2) gives a representation of χ₀ with the law's value; Costin–Dunne–Saraeb's explicit pair for (χ₀, χ₁) against 2 − (3/2)A, −(3/2)Q·B; their laws for orders 7, 11, to which Proposition P7 would apply.
 
-**Addendum v55 (30 Nov 2026; general z below the axis).** `docs/addendum-v55.md`, scripts `psi_star/v55/` (`k1_below.py`, class `Below(x)` with `J_formula`, `I_formula`, `J_direct`). Not yet checked by the second instance.
+**Addendum v55 (30 Nov 2026; general z below the axis).** `docs/addendum-v55.md`, scripts `psi_star/v55/` (`k1_below.py`, class `Below(x)` with `J_formula`, `I_formula`, `J_direct`). Spot-checked by the second instance since (note at the top of the addendum).
 - Setting: Im x < 0, Q = 1/q, P = 1/p; Φ_b(y) = (−Pe^{2πy/b};P²)∞/(−Q^{1/2}e^{2πby};Q)∞; s = y/b, w = e^{2πs}; the line L\* = σℝ, σ = −i/(2x), on which e^{2πxs} has modulus 1. Mordell integral μ(c) = ∫_ℝ e^{−πixs²+2πcs}/(1 + e^{2πs})ds with μ(c) + μ(c+1) = γ(c) = (ix)^{−1/2}e^{−πic²/x} and μ(c+x) = Q^{1/2}e^{−2πic}μ(c) + iQ^{3/8}e^{−πic}.
 - Lemma P9: J(a/b) = bΣⱼcⱼ𝒦(a + jx), cⱼ = Q^{j²/2}/(Q;Q)ⱼ (Euler's series term by term on L\*). Lemma P10: partial fractions of 1/((1+w)(−Pw;P²)∞) and the shift s → s + νσ give 𝒦(c) = r₀μ(c) + Σρₖ P^{(k+½)²}e^{−2πic(k+½)/x}μ(c − k − ½).
 - Theorem 37: J(a/b) = b{N_Q(1/z)[r₀μ(a) + C(a)μ(a−½) + E(a)] + r₀𝒬₀(a) + C(a)𝒬₁(a)}, I(a/b) = b{N_Q(1/z)[C″(a)μ(a−½) + E″(a)] + C″(a)𝒬₁(a)}; verified to 10⁻²² at six (x, a).
@@ -117,7 +117,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: the same evaluation for the kernel integrals of the types y = ∓q^{1/2} (the method uses only that the kernel is a function of w), then the continued fixed-point law of the frame and the other side of F(z) for general z; a proof of (★); whether C(a), 𝒬₀, 𝒬₁ are Appell–Lerch and Hecke-type series of known kinds; the turn of the line b·L\* into the line of v38 (numerical here).
 - The consolidated document takes v55 §1–§4 at the end of Part 11.
 
-**Addendum v56 (30 Nov 2026; general y below the axis; a correction to v55).** `docs/addendum-v56.md`, scripts `psi_star/v56/` (`y1_below.py`, class `BelowY(x, c0)`). Not yet checked by the second instance.
+**Addendum v56 (30 Nov 2026; general y below the axis; a correction to v55).** `docs/addendum-v56.md`, scripts `psi_star/v56/` (`y1_below.py`, class `BelowY(x, c0)`). Spot-checked by the second instance since (note at the top of the addendum).
 - Theorem 38: for −½ < Im κ/Im x < 3/2, J(a₁/b; w̃) = b{N_Q(1/z₁)[r̂₀μ(a) + C_{w̃}(a₁)μ(a₁−½) + E_{w̃}(a₁)] + r̂₀𝒬₀^{c₀}(a) + C_{w̃}(a₁)𝒬₁(a₁)}, r̂₀ = e^{πic₀²/x+2πia₁c₀/x}/(Pw̃;P²)∞; line L\* + iη with max(κ̂−1, −½) < η < min(κ̂, ½). Verified at y = −q, ∓q^{1/2}, generic.
 - Corollary E: J = [C_{w̃}(a₁)/C″(a₁)]·I(a₁/b) + [r̂₀N_Q(1/z₁)/(N_Q(−1/z)C″(a+½))]·I((a+½)/b) + b·series. Corollary F: C″(a)I((a−1)/b) + C″(a−1)I(a/b) = b·N_Q(1/z)·[series].
 - Test: at the classical point of (φ₀, φ₁) the formula gives N(τ) = ½[Θ̂ − c𝒮Θ̂(−1/τ)] (three independent computations agree to 5·10⁻²³).
@@ -126,7 +126,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: finite sets of points closed under the continued law and their unique solutions (the sign twist at the fixed point first); proofs of (★) and of the identity behind the test; the range κ̂ ∉ (−½, 3/2).
 - The consolidated document takes v56 §1–§2 at the end of Part 11.
 
-**Addendum v57 (30 Nov 2026; the sign twist at the fixed point below the axis).** `docs/addendum-v57.md`, scripts `psi_star/v57/` (`w1_twist.py`). Not yet checked by the second instance. All statements verified numerically (10⁻²³; one run with the quadratures of v39), none proved except the termwise images.
+**Addendum v57 (30 Nov 2026; the sign twist at the fixed point below the axis).** `docs/addendum-v57.md`, scripts `psi_star/v57/` (`w1_twist.py`). Spot-checked by the second instance since (note at the top of the addendum). All statements verified numerically (10⁻²³; one run with the quadratures of v39), none proved except the termwise images.
 - Directions: V₊(R) = (A₁(R), R·A₀(R)) (free, ρ₊ = i·c·(R/R̃)^{1/6}), V₋(R) = (B₁(R), −R·B₀(R)) (rigid, ρ₋ = c·(R/R̃)^{1/6}); they are the termwise images under r → 1/R of d₋, d₊ (the rigid and the free direction above the axis, v41).
 - Observation S1: N + M·N′ = t(R)·V₋(R), t(R) = −Σ ε′ₙR^{−n(n+1)/2}Σ_{m>n}R^{m²}/(R²;R²)_m (found from 32 sampled points, then verified to full precision).
 - Observation S2: n₊ = ½s₀(R) − ρ₊·½s₀(R̃) + ½R^{1/8}(−R;R²)∞·k₂·∫₀^{i∞}g₂(w)(w − τ)^{−1/2}dw, g₂ = Σ m(−2/m)e^{πim²w/8} = e^{−πi/8}η((w+1)/2)³, k₂ = e^{−πi/4}/(2√2). So the solutions are G = ½tV₋ + ½[s₀ + R^{1/8}(−R;R²)∞Y]V₊ with Y a mock modular form with shadow g₂ (Proposition P7 with ρ = −1, in the variable −τ); the Eichler integral with the constant k₂ is the false theta function Σ εₙr^{n(n+1)/2} of μ₋. Observation T of v39 follows.
@@ -134,7 +134,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: proofs of S1, S2; an explicit Y (second- or eighth-order mock theta function?) and whether periodicity and growth single one out; ψ₁\* itself; the shadow of r^{1/6}μ₊ above the axis.
 - The consolidated document takes v57 §1–§3 at the end of Part 11.
 
-**Addendum v58 (30 Nov 2026; the mock partner Y of v57 identified).** `docs/addendum-v58.md`, scripts `psi_star/v58/` (`y2_identify.py`, `fit_search.py`). Not yet checked by the second instance.
+**Addendum v58 (30 Nov 2026; the mock partner Y of v57 identified).** `docs/addendum-v58.md`, scripts `psi_star/v58/` (`y2_identify.py`, `fit_search.py`). Spot-checked by the second instance since (note at the top of the addendum).
 - Theorem 39 (proved, given the formula (L) of Andrews as quoted by McIntosh 2007, read through an automatic PDF extraction and checked here to 30 digits at five α): with u = −τ, R = e^{πiu}, a = R^{−1/8}A(R), m = ¼R^{−1/8}μ(−R) (McIntosh's second-order functions): a = c·m′ − ½N₂, m = c·a′ + ½N₂, so Ŷ = m − a satisfies Ŷ + c·Ŷ′ = N₂ = k₂∫₀^{i∞}g₂(w)(w + u)^{−1/2}dw. Hence Y(τ) = R^{−1/8}[¼μ(−R) − A(R)].
 - Lemma P11 (proved): N₂(u) = √2∫₀^∞ e^{πiuw²/2}cosh(πw/2)/cosh(πw)dw, N₂ = c·N₂′, √(α/(2π))K(α) = ½N₂ (α = −πiu, K McIntosh's Mordell integral).
 - μ(−q) + 4A(q) = (−q;q²)⁵(q²;q²) (known; exact to q¹²⁰) is the even combination; μ(−q) − 4A(q) = 4y is the mock one. Also μ = U₀ − 2U₁ (McIntosh; exact to q¹²⁰).
@@ -144,7 +144,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Y is not unique: h = R^{−1/8}θ(R)(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ solves the homogeneous law. Open: a canonical Y; proofs of S1, S2 (now with (L) as the transcendental input); (L) from Zwegers' Appell–Lerch law; ψ₁\*; above the axis the function B (partner of μ in McIntosh's first formula, checked) for r^{1/6}μ₊.
 - The consolidated document takes v58 §1–§2 at the end of Part 11.
 
-**Addendum v59 (30 Nov 2026; S1, S2 of v57 reduced to power-series identities).** `docs/addendum-v59.md`, scripts `psi_star/v59/` (`r1_reduce.py`). Not yet checked by the second instance. Not a proof of S1, S2.
+**Addendum v59 (30 Nov 2026; S1, S2 of v57 reduced to power-series identities).** `docs/addendum-v59.md`, scripts `psi_star/v59/` (`r1_reduce.py`). Spot-checked by the second instance since (note at the top of the addendum). Not a proof of S1, S2.
 - Notation there: P = R̃; 𝔱 = the tail series t of v57; 𝔑(v) = Σ(−1)ʲt^{2j²}vʲ/(t²;t²)ⱼ; θ_j = Σ_{|n|≤j}t^{−n²}, ψ_j = Σ_{n≤j}(−1)ⁿt^{−n(n+1)}; S[g] = Σ(−1)ᵏt^{2k²+3k+1}g_k/((t²;t²)ₖ(1+t^{2k+1})).
 - Lemma P12 (proved): μ((j+½)τ) = ½R^{(j+½)²}[(iτ)^{−1/2} + iθ_j(R)]; so μ(τ/2) is elementary and μ(½;τ) = ∫₀^∞e^{−πiτs²}/cosh(πs)ds is the only Mordell integral in N.
 - Theorem 40 (proved, given Theorem 38): N = νb{Λ𝐧(R) − i𝐪₀(R)/(−P;P²)∞ + iR^{1/4}C(P)𝐪₁(R)}, 𝐧, 𝐪₀, 𝐪₁ single sums of 𝔑-type with weights 1, ψ, θ; C(P) = −iP^{−1/4}S_P[1]/(P²;P²)∞.
@@ -155,7 +155,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: proofs of (P), (I1)–(I4) (partial-theta type). A route for (I1) not carried out: compare Theorem 37 with Theorem 20 for the entries of M.
 - The consolidated document takes v59 (notation, §1–§3) at the end of Part 11.
 
-**Addendum v60 (30 Nov 2026; three of the five identities of v59 proved).** `docs/addendum-v60.md`, scripts `psi_star/v60/` (`p1_proofs.py`). Not yet checked by the second instance.
+**Addendum v60 (30 Nov 2026; three of the five identities of v59 proved).** `docs/addendum-v60.md`, scripts `psi_star/v60/` (`p1_proofs.py`). Spot-checked by the second instance since (note at the top of the addendum).
 - Base p = −t: A₁ = h(−1), B₁ = h(1), A₀ = h(−1/p), B₀ = h(1/p), h(z) = Σ z^m p^{m(m+1)/2}/(p²;p²)_m; 𝔑(t) = n₀, 𝔑(t³) = n₁, n_i = Σ p^{2j²+(2i+1)j}/(p²;p²)ⱼ; 𝔱 = −Σₙ p^{−n(n+1)/2}Σ_{m>n}(−1)^m p^{m²}/(p²;p²)_m. No signs of period 4 left.
 - Lemma P14 (proved): (−p;p)∞Σ c_m p^{m(m+1)/2}/(p²;p²)_m = Σ_N p^{N(N+1)/2}G_N/(p;p)_N, G_N = Σ_m [N;m]c_m.
 - (P) proved: Gauss's identity (z = −1) and Σ[N;m](−p)^m = (p;p)_N/(p²;p²)_{⌊N/2⌋}.
@@ -164,7 +164,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: (I2) and (I4). (I2−) in base p: n₀Σp^{2j²+3j}ψ_j/(p²;p²)ⱼ − n₁Σp^{2j²+j}ψ_{j−1}/(p²;p²)ⱼ = 𝔱/p (true to p⁵⁹⁹): all the formula n₋ = ½[𝔱(R) − ρ₋𝔱(P)] still needs. Idea not tried: it is a statement about convergents of the recurrence n_i = n_{i+1} + p^{2i+3}n_{i+2}. Lemma P14 may also reduce (I2), (I4) to finite identities.
 - The consolidated document takes v60 (§1–§3) at the end of Part 11.
 
-**Addendum v61 (30 Nov 2026; (I2) proved, S1 and T theorems, a proved solution).** `docs/addendum-v61.md`, scripts `psi_star/v61/` (`w1_wronskian.py`). Not yet checked by the second instance.
+**Addendum v61 (30 Nov 2026; (I2) proved, S1 and T theorems, a proved solution).** `docs/addendum-v61.md`, scripts `psi_star/v61/` (`w1_wronskian.py`). Spot-checked by the second instance since (note at the top of the addendum).
 - Base p = −t, Q = p². Sequences n_i, Υ_i = N_i[θ_j], Ψ_i = N_i[ψ_{j+i−1}]; L(Y)_i = Y_i − Y_{i+1} − p^{2i+3}Y_{i+2}. Lemma P15: L(n) = 0, L(Υ)_i = −2p^{2i+2}(Q;Q)∞/(Q;Q)_{i+1}, L(Ψ)_i = σ_i = −(−1)ⁱp^{−i(i+1)}Π.
 - Lemma P16: for L(Y) = r bounded Y: Y₀Ψ₁ − Y₁Ψ₀ = ΠΣpⁱY_{i+1} + Σ(−1)ⁱp^{i²+2i}r_iΨ_{i+1}.
 - Theorem 44: (I2−) (Y = n) and (I2+) (Y = Υ; the leftover is Z = Σ(−1)ᵏp^{k²+2k}Ψ_k/(Q;Q)ₖ = 0 by the q-binomial theorem). With Theorems 42, 43 this is (I2) of v59.
@@ -173,14 +173,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: (I4): W\* = W = s₀ + (−t;t²)∞(¼μ(−t) − A(t)) (true to t²⁹⁹); it is all that S2 in the form of v57 needs (with Theorem 39). Material: s₀ = ΠΣ_N p^{(N+1)(N+2)/2}H_N/((p;p)_N(1 − p^{N+1})), H_N Galois numbers (checked to p¹¹⁹); S[θ] = −Σ_{I≥1}pᴵΥ_I. Note: e(R) = ρ₊e(P) for e = W\* − W does not force e = 0 (free direction).
 - The consolidated document takes v61 (notation, §1–§3) at the end of Part 11.
 
-**Addendum v62 (30 Nov 2026; (I4) not proved).** `docs/addendum-v62.md`, scripts `psi_star/v62/` (`i4_notes.py`). Not yet checked by the second instance.
+**Addendum v62 (30 Nov 2026; (I4) not proved).** `docs/addendum-v62.md`, scripts `psi_star/v62/` (`i4_notes.py`). Spot-checked by the second instance since (note at the top of the addendum).
 - Proved (given Theorems 44, 46): G\* = 𝐪₀/(−t;t²)∞ + ½Ω₀V₊; in the base p: G\*₁ = ½Ω₀A₁ − Ψ₀/Π, G\*₂ = −(p/2)Ω₀A₀ + p²Ψ₁/Π.
 - Verified, not proved: (B) 4tB_o(t) = (−t;t²)⁸∞(t²;t²)∞ − μ(t²) + 4A(−t²) (to t¹⁹⁹; its modular half follows from the proof of Lemma P13); (I4′) s₀ − Δ = μ(t²)/Π² − ½Πμ(−t) − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² (to t⁴⁰⁰); (I4) ⟺ (I4′) given (B) and μ(q) + 4A(−q) = (q;q²)⁵(q²;q²).
 - Material: s₀ = ΠΣ_N p^{(N+1)(N+2)/2}H_N/((p;p)_N(1 − p^{N+1})) (Galois numbers; to p⁴⁰⁰); everything in v59–v61 is a value or moment of 𝔉(u, v) = Σ p^{(a+b)(a+b+1)/2}uᵃvᵇ/((p;p)_a(p;p)_b): n_I = 𝔉(−pᴵ, pᴵ), 𝔱/Π = Σ pᴵ𝔉(−pᴵ, pᴵ), s₀/Π = Σ pᴵ𝔉(pᴵ, pᴵ), A₁/Π = 𝔉(−1, 1), B₁/Π = 𝔉(1, 1).
 - Tried without result: Lemma P14 / Wronskian (need μ in the same kind of series); s₀ through n_I; splitting into separate identities for s₀ and Δ; the modular route (the law of s₀ − Δ is equivalent to S2; e(R) = ρ₊e(P) does not force e = 0). Not tried: Hecke-type double sums, Appell–Lerch forms with Hickerson–Mortenson, a literature search for (B).
 - The consolidated document takes v62 §1 at the end of Part 11.
 
-**Addendum v63 (30 Nov 2026; literature search for (I4′), (B)).** `docs/addendum-v63.md`, script `psi_star/v63/lit_check.py`. Not yet checked by the second instance.
+**Addendum v63 (30 Nov 2026; literature search for (I4′), (B)).** `docs/addendum-v63.md`, script `psi_star/v63/lit_check.py`. Spot-checked by the second instance since (note at the top of the addendum).
 - Proved, given (K5) μ(q⁴) + 2qB(q) = e₂e₄³e₈/(e₁²e₁₆²) (Gordon–McIntosh survey (5.2) as cited by Kang, Korean J. Math. 25 (2017), (2.5); e_k = (q^k;q^k)∞) and Andrews' relation: Proposition B, μ(t²) + 2tB_o(t) = ½Π⁸(t²;t²)∞ + ½(t²;t⁴)⁵∞(t⁴;t⁴)∞, hence (B) of v62, Ω₀ = μ(t²)/Π² − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² − ¼Π⁶(t²;t²)∞, and (I4) ⟺ (I4′). The proof uses only φ(q) = φ(q⁴) + 2qψ(q⁸) and φ(q)² + φ(−q)² = 2φ(q²)².
 - Caution: in Kang's paper as read by the page reader, e₈ of (K5) is in the denominator; the power series require the numerator (to q³⁰⁰). Not settled whether misprint or reading error; the survey itself was not read.
 - Verified, not proved: (I4″) s₀ − Δ = 2U₀(t²)/Π² − Π·U₀(−t) − e₁²e₄¹⁰/(e₂⁷e₈⁴) (e_k in t; to t³⁰⁰), equivalent to (I4′) given μ = 2U₀ − e₂⁸/(e₁³e₄⁴). U₀(q) = 2m(−q, q⁴, −1) = Σ_{r∈ℤ} q^{2r(r+1)}/(1 − q^{4r+1})/((−q⁴;q⁴)²∞(q⁴;q⁴)∞).
@@ -197,7 +197,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: S2 without the literature = one Mordell law for 2𝔪(R²)/(−R;R²)²∞ − ¼(−R;R²)⁶∞(R²;R²)∞ (by Theorem 41 and Theorem 47); (L) of v58; a canonical solution; ψ₁\*.
 - The consolidated document takes v64 notation and §1–§5 at the end of Part 11.
 
-**Addendum v65 (30 Nov 2026; the Mordell law of 𝔪; S2 without the literature).** `docs/addendum-v65.md`, script `psi_star/v65/mordell_law.py`. Not yet checked by the second instance.
+**Addendum v65 (30 Nov 2026; the Mordell law of 𝔪; S2 without the literature).** `docs/addendum-v65.md`, script `psi_star/v65/mordell_law.py`. Spot-checked by the second instance since (note at the top of the addendum).
 - Notation: σ = −τ in the upper half-plane, q = e^{2πiσ} = R², q̃ = e^{−2πi/σ} = P²; h(w) = ∫_ℝ e^{πiσs²−2πws}/cosh(πs) ds, μ(½;τ) = ½h(0); A(w) = e^{πiw}Σ q^{n(n+1)/2}/(1 − e^{2πiw}qⁿ), B(w) = e^{πiw/σ}Σ (−1)ⁿq̃^{n²/2}/(1 − e^{2πiw/σ}q̃ⁿ); Θ₀ = Σ q^{n(n−1)/2}, Θ₁ = Σ (−1)ⁿq̃^{n²/2}.
 - Proved (classical facts only: Gaussian integral, residue theorem, Jacobi's triple product and imaginary transformation, the four-squares formula, the laws of θ₃, η): Lemma P20 (h(w) + h(w+1) = 2(−iσ)^{−1/2}e^{πi(w+½)²/σ}; h(w) + e^{−2πiw−πiσ}h(w+σ) = 2e^{−πiw−πiσ/4}; uniqueness); Lemma P21 (shifts and residues of A, B); Proposition M: h(w − ½) = −2iq^{−1/8}A(w)/Θ₀ + 2q̃^{1/8}(−iσ)^{−1/2}e^{πi(w−½)²/σ}B(w)/Θ₁; Lemma P22: m(1, q, ζ) = 𝔪(q) + [P(ζ) − P(−1)]/(q;q)³∞, m(1, q, q^{1/2}) = 𝔪(q) − φ(q^{1/2})⁴/(4(q;q)³∞); Theorem 49: μ(½;τ) = R^{−1/4}𝔪(R²) − i·c·P^{−1/4}𝔪(P²) − R^{−1/4}φ(R)⁴/(4(R²;R²)³∞) = H₁(τ) − i·c·H₁(−1/τ), H₁ = ½R^{−1/6}𝔣²Ω′(R), Ω′ = 2𝔪(t²)/Π² − ¼Π⁶(t²;t²)∞.
 - Proved, given Theorems 20, 37, 38 (through Theorem 45 of v61 and Theorem 47): Theorem 50: n₊ = ½[W(R) − ρ₊W(P)], N = G(R) − M·G(P), G = ½𝔱V₋ + ½WV₊, W = s₀ + (−t;t²)∞𝔪(−t).
@@ -205,14 +205,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Not tried: Theorem 39 by the same method (needs the relation of the Appell-type sums in the bases R and P⁴, from Proposition M at σ = u/2, w = ¾, to 𝔪(−R), 𝔪(−P)).
 - The consolidated document takes v65 notation and §1–§5 at the end of Part 11.
 
-**Addendum v66 (30 Nov 2026; the second Mordell law; S2 as stated in v57).** `docs/addendum-v66.md`, script `psi_star/v66/second_law.py`. Not yet checked by the second instance.
+**Addendum v66 (30 Nov 2026; the second Mordell law; S2 as stated in v57).** `docs/addendum-v66.md`, script `psi_star/v66/second_law.py`. Spot-checked by the second instance since (note at the top of the addendum).
 - Notation: Im u > 0, R = e^{πiu}, P = e^{−πi/u}; K(w) = ∫_ℝ e^{2πiux²−4πwx}cosh(πx)/cosh(2πx) dx, N₂ = √2K(0); a(v;q) = e^{πiv}Σ q^{n(n+1)/2}/(1 + e^{2πiv}qⁿ); 𝒜(w) = i·a(w;−R), ℬ(w) = a(w/u;−P); Θ(q) = Σ q^{n(n−1)/2}.
 - Proved (classical facts only): Lemma P23 (K(w) + K(w+1) = (−2iu)^{−1/2}[e^{2πi(w+¼)²/u} + e^{2πi(w+¾)²/u}]; K(w) + e^{−4πiw}R^{−2}K(w+u) = 2^{−1/2}[R^{−1/8}e^{−πiw} + R^{−9/8}e^{−3πiw}]; uniqueness); Lemma P24 (shifts of a by 1, s, ±2s; residues); Proposition M₂: K(w) = −iR^{−1/8}𝒜(w)/(√2Θ(−R)) + (−2iu)^{−1/2}P^{−1/8}e^{2πiw²/u}ℬ(w)/Θ(−P), the poles cancel by (J″) P^{1/8}Θ(−P) = (−iu)^{1/2}R^{1/8}Θ(−R) (R^{1/8}Θ(−R) = 2η(u/2)η(2u)/η(u)); Theorem 51: R^{−1/8}𝔪(−R) + c(u)P^{−1/8}𝔪(−P) = N₂(u).
 - Proved, given Theorems 20, 37, 38: Theorem 52: n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞k₂Π₂(τ) (from Theorem 50 and Theorem 51).
 - Literature left in the sign-twist chapter: only the names 𝔪(q) = ¼μ(q) − A(−q) ((AL), Andrews) and the separate laws (I), (II) of Theorem 39 ((L)).
 - The consolidated document takes v66 notation and §1–§4 at the end of Part 11.
 
-**Addendum v67 (30 Nov 2026; all solutions of the sign-twist law, the canonical one).** `docs/addendum-v67.md`, script `psi_star/v67/canonical.py`. Not yet checked by the second instance.
+**Addendum v67 (30 Nov 2026; all solutions of the sign-twist law, the canonical one).** `docs/addendum-v67.md`, script `psi_star/v67/canonical.py`. Spot-checked by the second instance since (note at the top of the addendum).
 - Notation: Weber 𝔣, 𝔣₁, 𝔣₂ in R = e^{πiu}; X = 𝔣²⁴, Z = 1/X = R/(−R;R²)²⁴∞; s^h = φ(R)[(R;R²)⁸∞ − 16R(−R²;R²)⁸∞]/(−R;R²)⁴∞ = R^{1/6}θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁴ = 1 − 26R + …; ε = log(1/|R|).
 - Proved (classical facts on Weber's functions and the theta group): Lemma P25 (X: Γ_θ\ℍ* → sphere bijective; X(i) = 64); Lemma P26 (s^h(R) = ρ₊s^h(P); zeros exactly on Γ_θ·i, simple); Lemma P27 (|s₀| ≤ e^{2/ε}, |(−R;R²)∞𝔪(−R)| ≤ (5/4)(1 − |R|)^{−2}e^{(1+π²/12)/ε}); Lemma P28 (at u = 1 − 1/w: |s^h| ≥ ½e^{−π/6}|w|^{1/2}e^{5π Im w/12}, Z = −𝔣₂(w)^{−24}).
 - Proved, given Theorems 20, 37, 38: Theorem 53 (W₁ holomorphic in the disc is the free component of a solution iff W₁ = W + E(Z)s^h, E entire); Theorem 54 (W is the only one with |W₁| ≤ Ce^{κ/ε}, κ < 5π²/12). For the mock partner: Ŷ₁ = Ŷ + E(Z)𝔣³θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸.
@@ -220,7 +220,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: the exact rate of W at R = −1; the same description for the other pairs of v53, v54.
 - The consolidated document takes v67 notation and §1–§3 at the end of Part 11.
 
-**Addendum v68 (30 Nov 2026; freedom and no freedom).** `docs/addendum-v68.md`, script `psi_star/v68/scalar_laws.py`. Not yet checked by the second instance.
+**Addendum v68 (30 Nov 2026; freedom and no freedom).** `docs/addendum-v68.md`, script `psi_star/v68/scalar_laws.py`. Spot-checked by the second instance since (note at the top of the addendum).
 - Proved (classical: Weber, theta group, valence formulas): Theorem 55: for λ real, σ = ±1, δ = (1 − σ)/2, the functions R^λ·ps(R) with y(τ) = σ(−iτ)^{−1/2}y(−1/τ) are E(Z)·y_{λ,σ}, y_{λ,σ} = θ₃χ₀^δ𝔣^{−24λ}, χ₀ = (𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸; |y_{λ,σ}(1 − 1/w)| = 2·8^{−δ}2^{−12λ}|w|^{1/2}e^{πe Im w}(1 + …), e = δ − ¼ + 2λ; a bound e^{κ/ε} makes E a polynomial of degree ≤ (κ/π² − e)/2. Corollary I (Ŷ = R^{−1/8}𝔪(−R): λ = −1/8, σ = −, threshold π²/2; |𝔪(−R)| ≤ (5/4)(1 − |R|)^{−2}e^{(½+π²/12)/ε}). Proposition W (Wronskian bound: independent components of shapes q^{λ_j}ps(q) with an S-law of weight k force Σλ_j ≤ d(k + d − 1)/12). Theorem 56 (i) (q^{−1/8}𝔪(q) unique for the law of Theorem 49), (ii) ((q^{−1/24}f, 2q^{1/3}ω(q^{1/2})) unique for (W3): valence on Γ₀(2)), (iii) ((q^{71/120}χ₁, q^{−1/120}(χ₀ − 2)) unique for (Q2): Proposition W).
 - Proved, given (W3): Corollary J (2R^{2/3}ω(−R): λ = 2/3, σ = −, threshold 25π²/12; |ω(−R)| ≤ (1 − |R|)^{−1}e^{2/ε}).
 - Open: laws on the theta group with a 2×2 matrix ((φ₀, φ₁) of v36; Theorem 16 of v24).
@@ -232,14 +232,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: the laws of Theorem 16 of v24 (two different vectors); the exact growth of Φ̃ at r = −1.
 - The consolidated document takes v69 notation and §1–§2 at the end of Part 11.
 
-**Addendum v70 (30 Nov 2026; the fifth-order laws between two vectors; r = −1).** `docs/addendum-v70.md`, script `psi_star/v70/two_vector_laws.py`. Not yet checked by the second instance.
+**Addendum v70 (30 Nov 2026; the fifth-order laws between two vectors; r = −1).** `docs/addendum-v70.md`, script `psi_star/v70/two_vector_laws.py`. Spot-checked by the second instance since (note at the top of the addendum).
 - Setting: Theorem 16 of v24 as (F) A^f(τ) = M + 2(π/t)^{1/2}K·B^F(σ) and (Ψ) A^ψ(τ) = −M + 2(π/t)^{1/2}𝒮·B^φ(σ), σ = −1/τ, p = e^{πiσ}; shape A = (q^{11/60}ps(q), q^{−1/60}ps(q)), B = (p^{−1/120}ps(p), p^{71/120}ps(p)).
 - Proved (classical: Rogers–Ramanujan, E₂ and η under S, Γ₀(2), valence formula): Theorem 59: the homogeneous solutions of the shape are c·(A_h, B_h) for (F) and c·(A_h, diag(1, −1)B_h) for (Ψ), A_h = ⅔h₁[ℰ(−𝔥, 𝔤) − 30D(−𝔥, 𝔤)](τ), B_h = (1/12)h̃₁[ℰ̃(𝔥, 𝔤) + 60D(𝔥, 𝔤)](σ), h₁ = η(2τ)³/η(τ)⁶, ℰ = 2E₂(2τ) − E₂(τ), h̃₁ = η(σ/2)³/η(σ)⁶, ℰ̃ = 2E₂(σ) − E₂(σ/2) (proof: Cramer against the Rogers–Ramanujan pair and its derivative gives scalar coefficients of weights ½ and −3/2 on Γ₀(2); the first vanishes at the elliptic point; both are constants times ℰh₁ and h₁). Corollary K (a): diag(1, −1)B_h(σ) = (1/12)diag(e^{πi/120}, e^{49πi/120})u(σ + 1), u of v69. Lemma P33 (|αL(r, α)| ≤ C_r, αL → C_r). Theorem 61 (a): radial limits φ₀ → 1, φ₁ → −1 at r = −1.
 - Proved, given Theorem 16 of v24: Theorem 60 (all solutions of (F), (Ψ); one constant term fixes c). Given also Theorem 17 of v24: Theorem 61 (b) (bounded, with the same limits, in τ′ = 1 − 1/w, |Re w| ≤ c₀). Given also Theorem 28 (i) of v36: Theorem 61 (c) (Φ̃ is the only solution of its law that is bounded there).
 - Open: seventh and tenth order; a companion of (F) on the theta group.
 - The consolidated document takes v70 notation and §1–§2 at the end of Part 11.
 
-**Addendum v71 (30 Nov 2026; growth rates at R = ±1).** `docs/addendum-v71.md`, script `psi_star/v71/radial_rates.py`. Not yet checked by the second instance. Prompted by stress test round 7 (items 1.9, 1.15; report on the branch `stress-test-v7`).
+**Addendum v71 (30 Nov 2026; growth rates at R = ±1).** `docs/addendum-v71.md`, script `psi_star/v71/radial_rates.py`. Spot-checked by the second instance since (note at the top of the addendum). Prompted by stress test round 7 (items 1.9, 1.15; report on the branch `stress-test-v7`).
 - Proved: Lemma P34 (a sum of positive terms T_n = exp(−aεn² − bεn + Σ g((α + kβ)ε)) is e^{Φ\*/ε} up to powers of ε, Φ = −aξ² + G(βξ)/β); the three values π²/20, π²/12, π²/120. Theorem 62 (a): W(−e^{−ε}) = s₀ + θ, 0 < θ < 1, s₀ = Σ c_M p^{M(M+1)/2}/(p²;p²)_M with 1 − p^{M−1} ≤ c_M ≤ 1, rate π²/20. (c) second part: 0 < 𝔪(q) < 1 on (0, 1) (the denominator of 𝔪 is ψ(q)). (d): ω(e^{−ε}) rate π²/12; ω(−e^{−ε}) ≤ 1 + (π/(8ε))^{1/2}. (e): φ₀, φ₁ at e^{−ε}: rate π²/120.
 - Proved, given Theorem 51 of v66: Lemma P35 (|N₂| ≤ 1; W(R) = ρ₊(−P;P²)∞𝔪(−P) + s₀(R) + (−R;R²)∞R^{1/8}N₂(u)); Theorem 62 (b): W(e^{−ε}) = ¼ρ₊(1 + O(e^{−1.1/ε})); (c): 𝔪(−e^{−ε}) = −¼(π/ε)^{1/2}e^{−ε/8}e^{π²/(8ε)}(1 + O(e^{−π²/(8ε)})); (f) (given also Theorem 53): W₁(e^{−ε})/ρ₊ → ¼ + E(0) for every solution.
 - Derivation and numerics, not proved: the constant √2ϕ/5^{1/4} of W at R = −1; the leading terms of ω(e^{−ε}), φ₀(e^{−ε}), φ₁(e^{−ε}).
@@ -257,7 +257,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - (S3, E and Proposition L are proved in v73; the expansion at x → −i∞ is in v74.) Open (v72 numbering): the expansion of n₊ at x → −i∞ [done in v74] (W(−e^{−ε}) = C·e^{π²/(20ε)}(1 − 0.350ε + …)); the halves F̌ and the bilateral sum below the axis.
 - The consolidated document takes v72 notation and §1–§4 at the end of Part 11.
 
-**Addendum v73 (1 Dec 2026; Observations E and S3 of v72 proved).** `docs/addendum-v73.md`, script `psi_star/v73/proofs.py` (a: exact series to Q²⁴⁰; b–e: numerics of every step). Not yet checked by the second instance.
+**Addendum v73 (1 Dec 2026; Observations E and S3 of v72 proved).** `docs/addendum-v73.md`, script `psi_star/v73/proofs.py` (a: exact series to Q²⁴⁰; b–e: numerics of every step). Spot-checked by the second instance since (note at the top of the addendum).
 - New notation (series in Q): N_i[g] = Σ(−1)ʲQ^{j²+ij}g_j/(Q;Q)_j, ν_i = N_i[1]; α_n = Σ_{m≤n}(−1)^mQ^{−m(m+1)/2}, β_n = Σ_{m≤n}Q^{−m(m+1)/2}; Ψ_i = N_i[α_{j+i−1}], Υ_i = N_i[β_{j+i−1}]; Λ = Σ_{j≥1}(−1)ʲQ^{j²+j}/((Q;Q)_j(1+Qʲ)), 𝒮 the same with the weight β_{j−1}; φ_ev = even part of φ(Q^{1/2})⁴.
 - Theorem 64 = Observation E (given Theorem 20, Proposition Q): Proposition T of v39 at the modulus 1/x, a = 1 − 1/(2x); A₁, B₁, A₀, B₀ at −P are h₊, h₋, g₊, g₋; 𝐡σV₊ = (0, 2), 𝐡σV₋ = (2, 0); M̃ = [h′_e, ih′_o; Q^{−1/4}h_o, −iQ^{−1/4}h_e]; K = −i·c\_\*Q^{1/4}P^{−1/8}.
 - Lemma P41 (Theorem 37 at a = ½, ½+x): 𝒩 = P₀b{𝒜𝐧 + r₀𝐯₀ + C𝐯₁}, 𝐧 = (ν₀, −Qν₁), 𝐯₀ = Q^{−1/8}(−Ψ₀, QΨ₁), 𝐯₁ = iQ^{−1/8}(Υ₀, −QΥ₁); C = C(½) = −P^{−1/4}𝔱(−P)/(P;P)∞ (Theorem 42), 𝒜 = r₀μ(½) + ½(ix)^{−1/2}P^{−1/4}ΠΔ(−P); P₀br₀ = Q^{1/8}/(2(−Q;Q)∞). The I-column: P₀b{𝒜″𝐧 + C″𝐯₁}, C″ = P^{−1/4}A₁(−P)/(P;P)∞, 𝒜″ = ½(ix)^{−1/2}P^{−1/4}ΠB₁(−P) (Theorem 43).
