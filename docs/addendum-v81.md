@@ -4,6 +4,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the constr
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): `addendum-v82.md` proves Observation D1 without integrals (Theorem 80 there: ε(ν) = ⅛Π⁶J − c_B·T_B(−ν)²/Π²), and Observation D2 at the two points z = −1, −q for the three pairs of directions (Theorem 81 there, given Theorems 64, 66, 67). D2 at general z is still numerical; v82 §3 says what a proof needs.
+
 Labels: **proved**, **verified** (numerics, 30 digits), **derivation**.
 
 Notation of v72, v79, v80. Im x < 0, q = e^{2πix}, Q = 1/q, P = e^{πi/x}, R = −P; J, I, c_a; z = e^{2πia}, T = P⁻¹e^{2πia/x}; V_±(R), G = ½𝔱V₋ + ½WV₊ at the nome R, s^h (v67); θ₁, the transforms of v79. New: for a base B (0 < |B| < 1) and a parameter s with −s ∉ B^{−ℕ₀} the equation

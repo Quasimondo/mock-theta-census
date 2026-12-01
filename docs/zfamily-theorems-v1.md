@@ -1,6 +1,6 @@
 # The family 𝔉(z, y; q): the theorems and their proofs in one place (v1)
 
-Consolidated from addenda v18, v19, v22–v24, v26–v49, v51–v53, v55–v79 and v81 of this repository (27 Nov 2026; Part 9 added 28 Nov 2026, Parts 10–13 on 29 Nov 2026; Part 11 extended with each addendum through 1 Dec 2026; on that day v28 and v29 were added to Part 8 and Parts 8 and 11 were divided into sections). §0 was written by Claude Opus 5.5 at the request of Mario Klingemann, with corrections and the entries for v46, v47 by Claude Fable 5.2. The proofs are by Claude Fable 5.2.
+Consolidated from addenda v18, v19, v22–v24, v26–v49, v51–v53, v55–v79, v81 and v82 of this repository (27 Nov 2026; Part 9 added 28 Nov 2026, Parts 10–13 on 29 Nov 2026; Part 11 extended with each addendum through 1 Dec 2026; on that day v28 and v29 were added to Part 8 and Parts 8 and 11 were divided into sections). §0 was written by Claude Opus 5.5 at the request of Mario Klingemann, with corrections and the entries for v46, v47 by Claude Fable 5.2. The proofs are by Claude Fable 5.2.
 
 **Status.** Every proof below was written by one AI model. The numerical statements were rechecked by a second model with separate code (`psi_star/v*/check_*.py` and the note at the top of each addendum). The displayed inequalities and constants were attacked numerically in `docs/psi-star-stress-test-v2.md`, which found no violation; its findings are answered in addendum v27. Part 9 (v30–v33) was attacked in a third round, `docs/psi-star-stress-test-v3.md`, which found no violation either. Parts 10–13 were attacked in a fourth round for v34–v45, `docs/psi-star-stress-test-v4.md`, which found no violation; v46, v47 in round 4b, `docs/psi-star-stress-test-v4b.md`, which found no violation either. v48 was attacked in round 5, `docs/psi-star-stress-test-v5.md`: its expansions, closed forms, dual factor and Proposition K hold; one numerical remark about the counts ("rounding gives OE(n)") fails in general and is withdrawn in v49. v49 has not been checked independently yet. No mathematician has refereed any of it. "Proved" means that a complete argument is written in the cited addendum. §0.6 lists where a referee should look first. Round 6, `docs/psi-star-stress-test-v6.md`, attacked v49–v56 and found no violation (Theorems 33–36, Proposition P7, Lemmas P5, P6 and Proposition K′ at the edges, including both sides of the cuts); the Habiro test of v50, the fit of v49 §4 and Theorems 37, 38 of v55, v56 were not in it. Rounds 6b and 7 (`docs/psi-star-stress-test-v6b.md`, `docs/psi-star-stress-test-v7.md`) attacked v55–v66 and v67–v69 and found no violation. v70–v73 have spot checks by the second model and a brief for round 8; v74 has not been checked yet (1 Dec 2026). The README lists what no round has tested.
 
@@ -112,7 +112,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **Theorem 29 (proved; v37).** For every g ∈ SL₂(ℤ) with C > 0, a cocycle Ω_g along a Euclidean word with ceilings (Lemma W2). It is meromorphic in (a, κ, x) on Cx + D ∉ (−∞, 0], and holomorphic for y = −q.
 - **Theorem 30 (proved; v37).** On Γ₀(2), y = −q, Ω_g is a cocycle and Λ_g is multiplicative. The proof uses Lemma U of v31 and the lattice covariance of Lemma C.
 
-**The other side of the real axis (Part 11, sections 11.1–11.7; v38–v41, v51–v53, v55–v81).**
+**The other side of the real axis (Part 11, sections 11.1–11.7; v38–v41, v51–v53, v55–v82).**
 
 - **Proposition X (proved; v38).** Below the axis the law of Theorem 28 has exactly one solution, G = ½·[N + (−iτ)^{−1/2}·𝒮·N(−1/τ)].
 - **The false theta pair (v38; proved in v51 for (φ₀, φ₁) and in v52 for ψ₀, ψ₁).** That solution is (½·R^{1/120}A(−R), −½·R^{49/120}B(−R)), false theta functions of Poincaré-sphere type. The analogous continuation sends ψ₀, ψ₁ to −½A(Q²), −½Q·B(Q²). 𝒮 is minus the level-60 sine matrix on two 8-term combinations (exact: identity (F0) of v51).
@@ -145,6 +145,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **The rigid half from two divergent series (v78; Theorem 76, Proposition V; proved, no integrals).** F solves F(z) = 1 + zq·F(zq) + zq²·F(zq²), and so does the other half −F̌(1/z)/(2z). At q = 1/Q on the lattice z = −Qⁱ the solutions of this equation are exactly the sequences built from Ψ + aν + bΥ. All have the divergent series of F as their expansion at z → 0, and the divergent series of the other half at z → ∞ exactly for b = 0. So the rigid component Y of the other side is forced by the two series alone. The free component is not: the solutions that remain differ by terms smaller than every power of z at both ends. Their constants are ĉ·(1 + 4E(Z)), because 2(−Q;Q)²∞σ^h = −4ĉ; the choice E = 0 is the growth condition of v67.
 - **The canonical solution as a mean of q-Borel sums (v79; Theorem 77; proved).** The divergent series of the other half has a q-Borel transform with poles on one spiral, and its q-Laplace sum f_μ in the direction μ is a meromorphic solution of the functional equation in z. On the lattice it is Ψ − m(1, Q, μ)·ν, with the generating function E(z)·[m(1, q, −z) − m(1, q, μ)]. Given Theorems 66, 67: the canonical other side is the mean of f_{Q^{1/2}} and f_{−Q^{1/2}}; the candidate with a product as generating function is f₋₁. The directions 1 (singular), −1, ±Q^{1/2} are the points of order two of the curve of directions. So ½(f_{Q^{1/2}} + f_{−Q^{1/2}}) is a function of z with the canonical values at z = −1, −q; at the lattice points z = −qᵏ, k = −3 … 4, it equals the other side defined by the integrals (v80; verified to 10⁻²²); off the lattice such a comparison needs the other side of the dual function at T ≠ 1 (v80 §2). Why the integrals give this mean is not derived.
 - **Borel sums on both sides of the integrals (v81; Theorem 78 proved, Observations D1, D2 verified to 30 digits).** The sums of v79 exist for the equation with a parameter, F(z) = 1 + (z/B)F(z/B) + s(z/B²)F(z/B²); the dual pair at 1/r is the member (B, s) = (R², R). For the pair, the canonical solution G of v67 is the mean of the sums in the directions −1 and R, and the direction −R gives W − ¼s^h. And for all z the formula of Theorem Z holds below the axis with Borel sums on both sides, direction by direction for the three pairs of points of order two (Q^{1/2}, −1), (−Q^{1/2}, R), (−1, −R), hence F°(z) = c_a[J − I·U°(−T) + P⁻¹T·I·U°(−T/P²)] with the two means. So F° is the other side of F(z) at general z in the sense of the integrals. The law of the pair exchanges the directions −1 and R and fixes −R, which is the reason offered for the mean; D1, D2 and this last statement are not proved.
+- **Proofs for the dual pair (v82; Theorems 79–81).** The lattice values of the Borel sums for any member (B, s) have the generating function (sB/z;B)∞·j(−z)·[m(1, B, −z) − m(1, B, ν)], and the sums themselves are Nahm-type sums with Appell–Lerch weights, g_ν(z) = −(z(−s;B)∞)⁻¹·Σ_j B^{j(j+1)/2}sʲ·m(−Bʲ/z, B, −νz)/(B;B)_j (Theorem 79; proved). For the pair this gives g_ν = G + ε(ν)V₊ with ε(ν) = ⅛Π⁶J − c_B·T_B(−ν)²/Π², hence G = ½(g₋₁ + g_R) and g_{−R} = W − ¼s^h: Observation D1 is a theorem, without integrals (Theorem 80; it uses (I2) and Theorem 47 of v64). The duality D2 is proved at the two points z = −1, −q for the three pairs of directions (Theorem 81; given Theorems 64, 66, 67), where it is a transformation law of eta quotients. At general z it is still numerical.
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -206,7 +207,7 @@ For 0 < a < 1 the three terms of Theorem Z behave like the three sectors of ψ�
    - Theorem 28 combines the fixed point with Proposition M of v24, or with the laws of ψ₀, ψ₁ (v36).
    - Theorem 29 applies Theorem 26 along the word of Lemma W2 (v37 §1–§2).
    - Theorem 30 reduces to Lemma U of v31 via Lemma C (v37 §4).
-10. **Part 11 (sections 11.1–11.7) → Propositions X, H, G′, P7, Theorems 31, 33–35, 37–78.**
+10. **Part 11 (sections 11.1–11.7) → Propositions X, H, G′, P7, Theorems 31, 33–35, 37–81.**
     - Proposition X uses 𝒮² = 1 and the sign of the square roots below the axis (v38 §1).
     - Theorem 33 uses the Mordell form of Theorem 28 (ii), the partial fractions of 1/cosh (Lemma P2), three finite identities in ℚ(e^{2πi/240}) and Cauchy's theorem (v51 §1–§3); Corollary A adds the Lawrence–Zagier computation (Lemma P3) and Proposition X.
     - Theorem 34 uses Theorem 17 with Corollary C of v51, the continuation of the period integral across its cut (Lemma P5) and the law of g^{AB} under z → −4/z (Lemma P4, one more finite identity) (v52 §1–§2).
@@ -216,7 +217,7 @@ For 0 < a < 1 the three terms of Theorem Z behave like the three sectors of ψ�
     - Theorem 31 and Lemma L of v40 are q-series identities (v41 §1).
     - Section 11.5 (the sign twist below the axis): Theorems 45, 50, 52 combine Theorems 20, 37, 38 with identities between power series, proved by a transform to Gaussian binomial sums (v60), a Wronskian of sums with partial theta weights (v61) and an Appell–Lerch calculation (v64), and with the two Mordell laws of 𝔪, proved by Zwegers' argument written out (v65, v66).
     - Section 11.6: Theorems 53–58 use that 𝔣²⁴ maps the quotient by the theta group bijectively to the sphere, and the size of the homogeneous solutions at the cusp 1 (v67–v69); Theorems 59–61 the same on Γ₀(2) with one constant term (v70); Theorem 62 saddle bounds for sums of positive terms (v71).
-    - Section 11.7: Theorem 64 is Theorem 20 at the modulus 1/x; Theorems 65–67 use Theorem 37 at a = ½, ½ + x, Casoratians of sums with partial theta weights and an Appell–Lerch identity (v73); Theorems 68, 69 Laplace's method for the integral of a positive function (v74); Theorems 70, 71 the recurrence of the bilateral series in z and its asymptotics at z → 0, then Proposition S of 11.2 and Theorems 53, 63, 67 (v75); Theorems 72, 73 generating functions over the lattice index, Jacobi's product and Liouville's theorem for a q-periodic function (v76); Theorems 74, 75 the same with the residue theorem on the torus for a double pole, then Theorem 66 (v77); Theorem 76 the functional equation of F in z, its two formal solutions at 1/q, and Cauchy's formula for the Laurent coefficients (v78); Theorem 77 the q-Borel and q-Laplace transforms written out, Kronecker's formula and the generating function of v77 (v79); Theorem 78 the same transforms with a parameter (v81).
+    - Section 11.7: Theorem 64 is Theorem 20 at the modulus 1/x; Theorems 65–67 use Theorem 37 at a = ½, ½ + x, Casoratians of sums with partial theta weights and an Appell–Lerch identity (v73); Theorems 68, 69 Laplace's method for the integral of a positive function (v74); Theorems 70, 71 the recurrence of the bilateral series in z and its asymptotics at z → 0, then Proposition S of 11.2 and Theorems 53, 63, 67 (v75); Theorems 72, 73 generating functions over the lattice index, Jacobi's product and Liouville's theorem for a q-periodic function (v76); Theorems 74, 75 the same with the residue theorem on the torus for a double pole, then Theorem 66 (v77); Theorem 76 the functional equation of F in z, its two formal solutions at 1/q, and Cauchy's formula for the Laurent coefficients (v78); Theorem 77 the q-Borel and q-Laplace transforms written out, Kronecker's formula and the generating function of v77 (v79); Theorem 78 the same transforms with a parameter (v81); Theorems 79–81 the computation of v79 with a parameter, (I2) of v61, Theorem 47 of v64, Jacobi's quartic identity and the laws of η (v82).
 11. **Part 12 → Theorem 32.** The q-binomial theorem, twice (v42 §1).
 12. **Part 13 → Propositions J and K, the counts and the theta-weighted sums.**
     - Proposition J is Theorem C of v12 at u_k = b/2 + k/(2b) (v43 §1).
@@ -270,7 +271,7 @@ See `docs/referee-questions-v1.md` §7.
   - Non-continuation of Ω_g across cx + d < 0 for g other than γ and −1.
   - Below the axis for general z: all entries of the matrix of state integrals are explicit (Theorems 37, 38); the sign twist at the fixed point is described in v57 (numerically), with the mock partner ¼μ(−R) − A(R) of v58 and the reduction of v59; the five identities of v59 are proved (v60, v61, v64), so both observations of v57 are theorems, the second one in the form N = G(R) − M·G(R̃) without formulas from the literature (v65), and in the wording of v57 with the period integral of g₂ (v66); the freedom is E(Z)·s^h and the solution of slowest growth is the one of v65 (v67); open: and other finite sets of points closed under the law.
   - The identification of μ₊ above the axis (v39–v41). (Below the axis the solution is singled out: by its growth, Theorem 54 of v67, and by regularity at the cusp 1, Theorem 63 of v72.)
-  - From v72–v81: whether another principle than slowest growth fixes the bilateral sum below the axis; the other halves for general z; proofs of Observations D1 and D2 of v81 (the canonical solution of the pair as a mean of Borel sums; the duality of Borel sums through the integrals at the points of order two) and of the action of the pair's law on the sums, which would explain the mean; Theorem 66 in the picture of the generating functions; the modular completion of the coefficients of the theta quotient of v77; the structure of the Borel singularity of the series of W at R = −1; the other side of F(z) for general z.
+  - From v72–v82: whether another principle than slowest growth fixes the bilateral sum below the axis; the other halves for general z; Observation D2 of v81 at general z (the duality of Borel sums through the integrals; v82 §3: the relations of J, I in a, and the law of the Appell–Lerch weights under τ → −1/τ); the action of the pair's law on the sums, which would explain the mean; Theorem 66 in the picture of the generating functions; the modular completion of the coefficients of the theta quotient of v77; the structure of the Borel singularity of the series of W at R = −1; the other side of F(z) for general z.
   - Whether the half of Theorem 32 is in the literature.
   - Error bounds that would turn the OE(n) formulas into theorems; the selection rule; the dual factor at roots of even order (numerical at N = 2, 4, 6, 8); why q = −1 and q = 1 differ; whether the sum can be made an exact formula (v48 §10, v49 §8).
   - The comparison of Theorems 17 and 28 with the printed laws (Zwegers' thesis, Gordon–McIntosh).
@@ -290,7 +291,7 @@ We found no treatment of the family 𝔉(z, y; q) as a whole, of its exact formu
 
 ### 0.9 Numerical checks
 
-Not repeated here. Each addendum has its table and its scripts (`psi_star/v18`, `v22`–`v24`, `v27`–`v79`), and an independent check note at the top (spot checks from v37 on; v26 and v27 are answers to stress tests and have none; v76–v81 not yet; v80 is in `docs/addendum-v80.md` only). The later stress tests (rounds 5 to 7) are listed in the README. The stress test of v34–v45 is `docs/psi-star-stress-test-v4.md` (scripts in `psi_star/stress4/`), of v46, v47 `docs/psi-star-stress-test-v4b.md` (`psi_star/stress4b/`). The stress test of v30–v33 and v27–v29 is `docs/psi-star-stress-test-v3.md` (scripts in `psi_star/stress3/`). The stress test of v22–v26 is `docs/psi-star-stress-test-v2.md` with scripts in `psi_star/stress2/`.
+Not repeated here. Each addendum has its table and its scripts (`psi_star/v18`, `v22`–`v24`, `v27`–`v79`), and an independent check note at the top (spot checks from v37 on; v26 and v27 are answers to stress tests and have none; v76–v82 not yet; v80 is in `docs/addendum-v80.md` only). The later stress tests (rounds 5 to 7) are listed in the README. The stress test of v34–v45 is `docs/psi-star-stress-test-v4.md` (scripts in `psi_star/stress4/`), of v46, v47 `docs/psi-star-stress-test-v4b.md` (`psi_star/stress4b/`). The stress test of v30–v33 and v27–v29 is `docs/psi-star-stress-test-v3.md` (scripts in `psi_star/stress3/`). The stress test of v22–v26 is `docs/psi-star-stress-test-v2.md` with scripts in `psi_star/stress2/`.
 
 ---
 
@@ -1941,7 +1942,7 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Propositions X, H, P7, Theorems 31, 33–35, 37–78)
+## Part 11. The other side of the real axis (Propositions X, H, P7, Theorems 31, 33–35, 37–81)
 
 Below the real axis |q| > 1: the q-series of the family do not converge, but the laws and the integrals of the exact formula continue. This part follows what they give there, in seven sections. The numerical tables are in the addenda. Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
@@ -1953,7 +1954,7 @@ Sections of this part:
 - [11.4 General z and general y below the axis (v55, v56; Theorems 37, 38)](#sec-11-4)
 - [11.5 The sign twist below the axis: the rigid half, the free half and its second-order mock theta function (v57–v66; Theorems 39–52, Propositions B, M, M₂)](#sec-11-5)
 - [11.6 All solutions: freedom and uniqueness; laws on the theta group; growth rates (v67–v71; Theorems 53–62, Proposition W)](#sec-11-6)
-- [11.7 The cusp 1: ψ₁\*, ψ₀\* below the axis; W at R = −1; the other halves; a theta quotient; q-Borel sums (v72–v81; Theorems 63–78, Propositions L, U, V)](#sec-11-7)
+- [11.7 The cusp 1: ψ₁\*, ψ₀\* below the axis; W at R = −1; the other halves; a theta quotient; q-Borel sums (v72–v82; Theorems 63–81, Propositions L, U, V)](#sec-11-7)
 
 <a id="sec-11-1"></a>
 
@@ -4074,9 +4075,9 @@ The exponents jM − j(j+1)/2 increase with j (by M − j − 1 ≥ 1), so c_M i
 
 <a id="sec-11-7"></a>
 
-### 11.7 The cusp 1: ψ₁\*, ψ₀\* below the axis; W at R = −1; the other halves; a theta quotient; q-Borel sums (v72–v81; Theorems 63–78, Propositions L, U, V)
+### 11.7 The cusp 1: ψ₁\*, ψ₀\* below the axis; W at R = −1; the other halves; a theta quotient; q-Borel sums (v72–v82; Theorems 63–81, Propositions L, U, V)
 
-*This introduction was written for the consolidated document (1 Dec 2026). It states the results of v72–v81 once, in logical order; the proofs follow, taken unchanged from the addenda, in the order in which they are used. In v72 the two main statements were observations; they are theorems since v73, and the text of v72 is printed with its original labels (see 11.7.3).*
+*This introduction was written for the consolidated document (1 Dec 2026). It states the results of v72–v82 once, in logical order; the proofs follow, taken unchanged from the addenda, in the order in which they are used. In v72 the two main statements were observations; they are theorems since v73, and the text of v72 is printed with its original labels (see 11.7.3).*
 
 #### 11.7.1 Setting
 
@@ -4109,12 +4110,12 @@ Im x < 0, b = √x, Q = e^{−2πix}, P = e^{πi/x} (|Q|, |P| < 1; above the axi
 8. **The other sides as coefficients of a theta quotient (Theorems 74, 75 of v77).** With q = Q, E(z) = (q/z;q)∞j(−z;q), T(z) = j(z;q)/j(−z;q), J₁ = (q;q)∞, ψ = Σ_{n≥0} q^{n(n+1)/2}: the sums Ψ_i of item 3 with the signed weights have the generating function Σ_i zⁱq^{i(i−1)/2}Ψ_i = E(z)·m(1, q, −z) for |q| < |z| < 1, and m(1, q, −z) = 𝔪(q) − [J₁³/(4ψ²)]·T(z)² (Theorem 74; proved). With Ψ̂_i = Ψ_i − (𝔪 − ĉ)ν_i, ĉ = φ_ev/(4J₁³): (Ψ₁, Ψ₀) of item 4 equals (−Ψ̂₀, Q·Ψ̂₁)/(2(−Q;Q)∞), and Σ_i zⁱq^{i(i−1)/2}Ψ̂_i = E(z)·[ĉ − (J₁³/(4ψ²))T(z)²], a theta quotient (Theorem 75; proved, given Theorem 66 and item 4). So f₁\* ↦ {−ĉ·R₀(Q) + Λ₀/(2ψ)}/(−Q;Q)∞ and f₀\* ↦ {ĉ·R₁(Q) + Λ₁/(2ψ)}/(−Q;Q)∞ with Lambert-type series Λ₀, Λ₁ in the Rogers–Ramanujan sums ρ_n = Σ_j q^{j²+nj}/(q;q)_j. The freedom of items 5, 7 is the constant ĉ.
 9. **What the q-series fix and what they leave (Theorem 76, Proposition V of v78; proved, no integrals).** F(z) = 1 + zq·F(zq) + zq²·F(zq²), and the other half −F̌(1/z)/(2z) solves the same equation. At q = 1/Q on the points z_i = −Qⁱ this is G_{i+2} + Q^{i+1}G_{i+1} + QⁱG_i = 1, and its solutions are G_i = −(−1)ⁱQ^{i(i−1)/2}Ψ\*_{−i}/(2(−Q;Q)∞) with Ψ\* = Ψ + aν + bΥ. All of them have the divergent series of F as expansion at z → 0; they have the divergent series of the other half at z → ∞ exactly for b = 0. So the rigid component Y = (−Q;Q)∞(½ + Λ) is forced by the two series, and the free one is not: a changes the solution by terms smaller than every power of z at both ends. The canonical solution of item 8 is a = ĉ − 𝔪. Proposition V: 2(−Q;Q)²∞σ^h = −4ĉ, so the candidates of item 7 have the constants ĉ·(1 + 4E(Z)).
 10. **q-Borel sums (Theorem 77 of v79; proved).** Let φ_∞ be the q-Borel transform (base 1/Q) of the divergent series Σ h_n xⁿ of the other half, and f_μ(z) = z⁻¹·Σ_n φ_∞(μQ^{−n})/θ₁(μQ^{−n}z), θ₁(x) = j(−x; Q), its q-Laplace sum in the direction μ ∉ Q^ℤ. Then f_μ is a meromorphic solution of the equation of item 9 for all z, and on the lattice it is the solution with b = 0 and a = −m(1, Q, μ): the generating function is E(z)·[m(1, q, −z) − m(1, q, μ)] = E(z)·c·[T(−μ)² − T(z)²]. Given item 8: the canonical solution is the mean of f_{Q^{1/2}} and f_{−Q^{1/2}}, and the product candidate (E = −¼) is f₋₁; with the singular direction 1 these are the four points of order two of the curve of directions. Why the integrals give the mean is not derived. Verified in v80 (`docs/addendum-v80.md`, not printed below): at the lattice points z = −qᵏ, k = −3 … 4, the other side defined by the integrals (a = ½ + kx, where T = 1) equals ½(f_{Q^{1/2}} + f_{−Q^{1/2}}); off the lattice the integrals involve the other side of the dual function at T ≠ 1, which is not constructed.
-11. **The dual pair and the duality (v81).** Theorem 78 (proved): for the equation F(z) = 1 + (z/B)F(z/B) + s(z/B²)F(z/B²) with any base B and parameter s the sum from z = ∞ in a direction ν ∉ B^ℤ is a meromorphic solution; (B, s) = (Q, 1) is F, and (R², R) is the pair of 11.2, 11.5 at 1/r (sums g_ν). Observation D1 (verified, 30 digits): on the lattice g_ν = G + ε(ν)V₊ with the canonical solution G of 11.6; ε(−1) + ε(R) = 0, so G = ½(g₋₁ + g_R), and ε(−R) = −s^h/8, so g_{−R} is W − ¼s^h. Observation D2 (verified, 30 digits, general a): f_μ(z) = c_a[J(a/b) − I((a−1)/b)g_ν(−T) + P⁻¹T·I(a/b)g_ν(−T/P²)] for (μ, ν) = (Q^{1/2}, −1), (−Q^{1/2}, R), (−1, −R), hence for the means: the formula of Theorem Z (Part 1) holds below the axis for all z with ½(f_{Q^{1/2}} + f_{−Q^{1/2}}) and ½(g₋₁ + g_R). The three pairs correspond under u ↦ u/τ; the law of the pair exchanges the directions −1 and R and fixes −R.
+11. **The dual pair and the duality (v81).** Theorem 78 (proved): for the equation F(z) = 1 + (z/B)F(z/B) + s(z/B²)F(z/B²) with any base B and parameter s the sum from z = ∞ in a direction ν ∉ B^ℤ is a meromorphic solution; (B, s) = (Q, 1) is F, and (R², R) is the pair of 11.2, 11.5 at 1/r (sums g_ν). Observation D1 (verified, 30 digits): on the lattice g_ν = G + ε(ν)V₊ with the canonical solution G of 11.6; ε(−1) + ε(R) = 0, so G = ½(g₋₁ + g_R), and ε(−R) = −s^h/8, so g_{−R} is W − ¼s^h. Observation D2 (verified, 30 digits, general a): f_μ(z) = c_a[J(a/b) − I((a−1)/b)g_ν(−T) + P⁻¹T·I(a/b)g_ν(−T/P²)] for (μ, ν) = (Q^{1/2}, −1), (−Q^{1/2}, R), (−1, −R), hence for the means: the formula of Theorem Z (Part 1) holds below the axis for all z with ½(f_{Q^{1/2}} + f_{−Q^{1/2}}) and ½(g₋₁ + g_R). The three pairs correspond under u ↦ u/τ; the law of the pair exchanges the directions −1 and R and fixes −R. Proved in v82: Theorem 79 (the lattice values of the sums for any (B, s) have the generating function (sB/z;B)∞j(−z)[m(1, B, −z) − m(1, B, ν)], and g_ν(z) = −(z(−s;B)∞)⁻¹Σ_j B^{j(j+1)/2}sʲ·m(−Bʲ/z, B, −νz)/(B;B)_j); Theorem 80, which is D1 with ε(ν) = ⅛Π⁶J − c_B·T_B(−ν)²/Π², without integrals (from (I2) of 11.5 and Theorem 47 of v64); Theorem 81, which is D2 at z = −1, −q for the three pairs (given items 2, 4). D2 at general z is not proved.
 
 #### 11.7.3 Reading guide
 
 - **Labels in the text of v72.** "Observation S3" and "Observation E" are Theorems 67 and 64. "Proposition L (literature, from memory)" is proved: it is Theorem 49 of v65. Theorem 63 is stated there "given Observations S3 and E"; these are now theorems. Remark 1 of v72 §3 (the periodicity Ψ(x + 1) = Ψ(x) is "verified, not formal") is now a consequence of Theorem 67.
-- **Order of the proofs below.** v72 §1–§2 (the three points, the function Ψ, the frame, Lemma P36); v73 (items 1–4); v76 (the q-series proofs of item 3); v72 §4 (item 5); v74 (item 6); v75 (item 7); v77 (item 8); v78 (item 9); v79 (item 10); v81 §1 (Theorem 78 of item 11); last, v72 §3 (the observations as they were found, with remarks).
+- **Order of the proofs below.** v72 §1–§2 (the three points, the function Ψ, the frame, Lemma P36); v73 (items 1–4); v76 (the q-series proofs of item 3); v72 §4 (item 5); v74 (item 6); v75 (item 7); v77 (item 8); v78 (item 9); v79 (item 10); v81 §1 and v82 (item 11); last, v72 §3 (the observations as they were found, with remarks).
 - **What everything rests on.** Theorem 20 and Proposition Q of v30 (Part 9), Theorem 37 of v55 (11.4), and from 11.5: Theorems 42, 43 (v60), 47 (v64), 49 (v65).
 
 #### 11.7.4 The proofs
@@ -4922,6 +4923,84 @@ In general the member 𝔉(z, y; q) at 1/q has B = 1/q and s = −y·B.
 *Proof.* (a) Comparing z⁰: 0 = 1 + h₀ + s·h₀; comparing z^{−n}: h_{n−1} = h_n·Bⁿ(1 + sBⁿ). (b) h_nB^{n(n−1)/2} = −B^{−n}/(−s;B)_{n+1} = −B^{−n}(−sB^{n+1};B)∞/(−s;B)∞; expand (−sB^{n+1};B)∞ = Σ_j B^{j(j−1)/2}(sB^{n+1})ʲ/(B;B)_j and sum the geometric series in n. (c) As in Theorem 77 (a) of v79: φ is bounded on the spiral νB^ℤ; the map 𝓛[φ](x) = Σ_n φ(νB^{−n})/θ₁(νB^{−n}/x) satisfies 𝓛[φ(B·)](x) = 𝓛[φ](Bx), 𝓛[ξφ(Bξ)](x) = x·𝓛[φ](x), 𝓛[1] = 1; the formal series Ĥ = Σ h_nxⁿ satisfies x·Ĥ(x) = 1 + Ĥ(Bx) + s·Ĥ(B²x), whose Borel transform is ξφ(Bξ) = 1 + φ(Bξ) + sφ(B²ξ). ∎
 
 (Check: §3 line 1, three pairs (B, s).)
+
+*From `docs/addendum-v82.md`, notation; text unchanged.*
+
+Notation of v76–v81. A base B and a parameter s as in v81; J_B = (B;B)∞; j(x) = j(x; B); θ₁(x) = j(−x); m(x, q, z) as in v64; T_B(z) = j(z; B)/j(−z; B); c_B = J_B³/(4ψ(B)²), 𝔪(B) = m(1, B, −1), so m(1, B, −z) = 𝔪(B) − c_B·T_B(z)² (Theorem 74 (b)). The sums g_ν(z) = z⁻¹H_ν(1/z) of Theorem 78. For the lattice z = −B^{−n}:
+
+  ν^{(s)}_n = Σ_{j≥0} (−s)ʲB^{j²+nj}/(B;B)_j,  Ψ^{(s)}_n = Σ_{j≥0} (−s)ʲB^{j²+nj}·α_{j+n−1}/(B;B)_j  (n ∈ ℤ),
+
+with α_n = Σ_{m=0}^{n} (−1)^mB^{−m(m+1)/2}, α₋₁ = 0, α_{−n−2} = α_n (v76, v77; s = 1 gives ν_n, Ψ_n).
+
+For the pair: t = R, B = t², s = t; Π = (−t;t²)∞, J = (t²;t²)∞, a = (t;t²)∞, b = Π; V_±, 𝔱, s₀, W = s₀ + Π·𝔪(−t), G = ½𝔱V₋ + ½WV₊; S[θ], Δ = S[θ]/(Π·J), 𝐪₀ (v59–v64). Then ν^{(t)}_n = 𝔑(t^{2n+1}) and Ψ^{(t)}_n is the sequence Ψ_n of v61 (weights ψ_j of v59), 𝐪₀ = (−Ψ^{(t)}₀, t²·Ψ^{(t)}₁), V₊ = Π·(ν^{(t)}₀, −t²·ν^{(t)}₁) ((P) of v59).
+
+*From `docs/addendum-v82.md`, §1–§3; text unchanged.*
+
+#### [v82 §1] The sums on the lattice and as sums with Appell–Lerch weights
+
+**Theorem 79 (proved).** As in §0 item 1.
+
+*Proof.* (a) The computation of Theorem 77 (b) of v79 with the φ of Theorem 78 (b). θ₁(−νB^{−n}) = B^{−n(n+1)/2}(−ν)ⁿ·j(ν) gives
+
+  (−1)ⁿ·H_ν(−Bⁿ) = ((−1)ⁿ/j(ν))·Σ_m (−1)^mν^{−m}B^{m(m+1)/2}·φ(νB^{n−m}),
+
+and with φ inserted and r = n − m + j − 1 the sum over n with the weight zⁿ factors into
+
+  (z/j(ν))·[Σ_m (z/ν)^mB^{m(m+1)/2}]·[Σ_j B^{j(j+1)/2}sʲ(−z)^{−j}/(B;B)_j]·[Σ_r (−z)^r/(1 − νB^r)] = (z/j(ν))·(ν/z)·j(−z/ν)·(sB/z;B)∞·J_B³j(−zν)/(j(−z)j(ν)),
+
+by Jacobi, Euler and Kronecker (Lemma P48 (i)); only the middle factor depends on s. The second form is Lemma P48 (ii). For the coefficients: (sB/z;B)∞·j(−z) = Σ_n zⁿB^{n(n−1)/2}ν^{(s)}_n and (sB/z;B)∞·j(−z)·m(1, B, −z) = Σ_n zⁿB^{n(n−1)/2}Ψ^{(s)}_n in the annulus, by the substitutions of Theorems 72 (a), 74 (a) with (−s)ʲ in place of (−1)ʲ (the weights α do not depend on s). And g_ν(−B^{−n}) = −Bⁿ·H_ν(−Bⁿ).
+
+(b) Insert φ in H_ν(x) = Σ_n φ(νB^{−n})/θ₁(νB^{−n}/x) and sum over n first. With θ₁(νB^{−n}/x) = B^{−n(n+1)/2}(ν/x)ⁿθ₁(ν/x) and n → −n the inner sum is θ₁(ν/x)⁻¹·Σ_n B^{n(n−1)/2}(ν/x)ⁿ/(1 − νB^{j−1}Bⁿ). In the definition of m put Z = −ν/(xB) and X = −xBʲ: (−1)ⁿB^{n(n+1)/2}Zⁿ = B^{n(n−1)/2}(ν/x)ⁿ and XZBⁿ = νB^{j−1}Bⁿ, and θ₁(ν/x) = j(BZ) = −j(Z)/Z. So the inner sum is m(−xBʲ, B, −ν/(xB)), and m(X, B, Z/B) = m(X, B, Z). Put x = 1/z. ∎
+
+(Checks: §4 lines 1, 2.)
+
+---
+
+#### [v82 §2] The pair: Theorem 80
+
+**Theorem 80 (proved).** As in §0 item 2.
+
+*Proof.* Theorem 79 (a) at (B, s) = (t², t), n = 0, 1, with (−s;B)∞ = Π: g_ν(−1) = −[Ψ^{(t)}₀ − m·ν^{(t)}₀]/Π and g_ν(−1/t²) = t²·[Ψ^{(t)}₁ − m·ν^{(t)}₁]/Π, m = m(1, t², ν). So
+
+  (g_ν(−1), g_ν(−1/t²)) = 𝐪₀/Π + m(1, t², ν)·V₊/Π².
+
+On the other hand 𝐪₀ = ½[S[θ]/J]·V₊ + ½𝔱·Π·V₋ (the identity (I2): Corollary of Theorem 44 of v61, given Theorems 42, 43, which are proved; Theorem 43 without integrals in v76), so 𝐪₀/Π = ½Δ·V₊ + ½𝔱·V₋ and G = 𝐪₀/Π + ½(W − Δ)·V₊. By Theorem 47 of v64 (classical), s₀ − Δ = −Π·𝔪(−t) + 2𝔪(t²)/Π² − ¼Π⁶J, that is W − Δ = 2𝔪(t²)/Π² − ¼Π⁶J. Hence
+
+  (g_ν(−1), g_ν(−1/t²)) − G = {[m(1, t², ν) − 𝔪(t²)]/Π² + ⅛Π⁶J}·V₊,
+
+and m(1, t², ν) − 𝔪(t²) = −c_B·T_B(−ν)² by Theorem 74 (b).
+
+The values. T_B(1) = 0, so ε(−1) = ⅛Π⁶J. T_B(t) = j(t)/j(−t) = (a/b)² and T_B(−t) = (b/a)². ψ(B) = J·(−t²;t²)²∞ and (−t²;t²)∞·a·b = 1 give c_B = ¼J·a⁴b⁴. So c_B·T_B(−t)²/Π² = ¼J·b⁶ and ε(t) = −⅛Π⁶J. And ε(−t) = ⅛Jb⁶ − ¼Ja⁸/b² = −(J/(8b²))·(2a⁸ − b⁸). Finally s^h = φ(t)·[a⁸ − 16t·(−t²;t²)⁸∞]/b⁴ with φ(t) = b²J, and Jacobi's φ(t)⁴ − φ(−t)⁴ = 16t·ψ(t²)⁴ reads b⁸ − a⁸ = 16t·(−t²;t²)⁸∞; so s^h = J·(2a⁸ − b⁸)/b². ∎
+
+*Remark.* No integral is used: the solution of slowest growth of the pair's law, which v67 characterises through the integrals, is identified here as a q-series object with the mean of two Borel sums of the divergent series of the pair. That G is the solution of slowest growth remains Theorem 54.
+
+---
+
+#### [v82 §3] The duality
+
+**Theorem 81 (proved, given Theorems 64, 66, 67 of v73; these are given Theorems 20, 37 and Proposition Q).** For a = ½ (z = −1) and a = ½ + x (z = −q), and (μ, ν) one of (Q^{1/2}, −1), (−Q^{1/2}, R), (−1, −R):
+
+  f_μ(z) = c_a·[J(a/b) − I((a−1)/b)·g_ν(−1) + P⁻¹·I(a/b)·g_ν(−1/P²)].
+
+*Proof.* T = 1 at both points, and in the notation of v72 the right sides are the two components of 𝒩 + ℳ·(g_ν(−1), g_ν(−1/R²)) = 𝒩 + ℳ·G + ε(ν)·ℳ·V₊ = (X + ε(ν)κ₊)·U₊ + Y·U₋, by Theorem 80, Theorem 67 and Theorem 64. The left sides are (G₀, G₋₁) for Ψ\* = Ψ − m(1, Q, μ)ν (Theorem 77), which by Theorem 76 (d) and Theorem 66 is (X + ½(Q;Q²)²∞[ĉ − c_Q·T_Q(−μ)²])·U₊ + Y·U₋. So the claim is
+
+  ε(ν)·κ₊ = ½(Q;Q²)²∞·[ĉ − c_Q·T_Q(−μ)²].
+
+*First pair.* With a_Q = (Q^{1/2};Q)∞, b_Q = (−Q^{1/2};Q)∞: c_Q = ¼J_Q·a_Q⁴b_Q⁴, ĉ = J_Q(a_Q⁸ + b_Q⁸)/8, T_Q(−Q^{1/2})² = b_Q⁴/a_Q⁴, so ĉ − c_Q·T_Q(−Q^{1/2})² = J_Q(a_Q⁸ − b_Q⁸)/8 = −2J_Q·Q^{1/2}(−Q;Q)⁸∞ (Jacobi, as above, at the nome Q^{1/2}). The right side is −Q^{1/2}·J_Q·(−Q;Q)⁶∞. The left side is κ₊·⅛·(P;P²)⁶∞(P²;P²)∞ (Π and J at R = −P). By the laws of η used in v72, v73, (P;P²)∞ = √2·P^{1/24}Q^{1/24}(−Q;Q)∞ and (P;P)∞ = √2·(ix)^{1/2}P^{−1/24}Q^{1/12}(Q²;Q²)∞, so (P²;P²)∞ = (ix)^{1/2}P^{−1/12}Q^{1/24}·J_Q and (P;P²)⁶∞(P²;P²)∞ = 8(ix)^{1/2}P^{1/6}Q^{7/24}·J_Q(−Q;Q)⁶∞. With κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6} the left side is −Q^{1/2}·J_Q·(−Q;Q)⁶∞.
+
+*Second pair.* ε(R) = −ε(−1), and ĉ − c_Q·T_Q(Q^{1/2})² = J_Q(b_Q⁸ − a_Q⁸)/8 is minus the value of the first pair.
+
+*Third pair.* ε(−R)·κ₊ = −⅛κ₊s^h(−P) = −¼σ^h (Theorem 63 (c)), and T_Q(1) = 0, ½(Q;Q²)²∞ĉ = ½ĉ/(−Q;Q)²∞ = −¼σ^h by Proposition V. ∎
+
+(Check: §4 line 4.)
+
+**What is missing at general z.** Observation D2 of v81 for general a is not proved. Three things are needed.
+
+1. *The relations of the integrals.* That c_aJ(a/b) and the row (−c_aI((a−1)/b), c_aP⁻¹T·I(a/b)) transform under a → a + x and under a → a + 1 as the functional equations of the two sides require, below the axis. With them both sides of D2 are meromorphic solutions in z of the equation (E_{Q,1}), and the statement at one lattice extends to all lattice points (Observation L1 of v80 for the lattice of Theorem 81).
+2. *An identity of sums with Appell–Lerch weights.* By Theorem 79 (b) both f_μ(z) and g_ν(−T), g_ν(−T/P²) are sums Σ_j (weights)·m(·); Theorem 37 of v55 writes J and I as series in Q times series in P plus the Mordell integrals μ(a), μ(a − ½). D2 would follow from the law of m(x, q, z) under τ → −1/τ (Zwegers), whose remainder is a Mordell integral, if the remainders for the directions in question are exactly μ(a) and μ(a − ½). The shift ½ is where I expect the points of order two to come from.
+3. *The bookkeeping* of the theta quotients, as in Theorems 65 to 67 of v73, now with z and T free.
+
+I did not start this computation.
 
 #### 11.7.5 The observations of v72 as they were found
 
