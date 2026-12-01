@@ -1,0 +1,31 @@
+1. w = S_r e^{-2 pi i (4 - r)/12}/TV_r at h = e^{2 pi i/r}:  (1 - Re w) r  and  -(Im w) r   [pi/2 = 1.5708]
+   r =  31:    0.902    1.51059
+   r =  33:  0.99378    1.54618
+   r =  35:   1.0066    1.58869
+   r =  37:   0.9699    1.59935
+   r =  39:  0.94405    1.58264
+   r =  41:  0.95161    1.56375
+   r =  43:   0.9727    1.55869
+   r =  45:  0.98271    1.56518
+   r =  47:  0.97772    1.57254
+   r =  49:  0.96871    1.57424
+   r =  51:  0.96458    1.57132
+   r =  53:  0.96521    1.56819
+   r = 101:  0.93846    1.56957
+   r = 201:  0.92224    1.57009
+2. J_{(r-1)/2 - l}/(r TV_r), l = 0..7, at h = e^{2 pi i/r}
+   r = 41: 0.297, -0.05802, 0.01339, -0.002822, 0.0006035, -0.0001528, 6.227e-5, -1.317e-5
+   r = 81: 0.3075, -0.07806, 0.02756, -0.009184, 0.002735, -0.0007302, 0.000179, -4.164e-5
+   r = 161: 0.3129, -0.091, 0.04163, -0.01989, 0.009117, -0.003899, 0.001541, -0.0005619
+3. scan, r = 17, 19, 23: L = sum_N w_N J_N, w_N = h^(a N^2 + b N/2) [a = k/d, d in 1, 2, 3, 4, 5, 15, |k| <= 4, or a = 0; |b| <= 12],
+   over all N, over odd N, or with the sign (-1)^N;  targets S(z; Q), Q = h^(+-1), h^(+-2), z = +-h^(k/2), |k| <= 8;  relation T = c h^(s/2) L, |s| <= 16
+   2775 sums, 136 targets.  Largest correlation^2 holding at all three r: 0.809  [a = 1/5, b = 0, alt; Q = h^1, z = -h^(6/2); s = 1]
+   smallest spread of the ratio L/(h^(s/2) T) over the orbits (relative to its mean), holding at all three r: 2.31
+4. even order X, zeta = e^{2 pi i j/X}: J_{X/2}(4_1; zeta) = sum_n (-1)^n |(-zeta;zeta)_n|^2 against (1/X) sum_k F(zeta^k; zeta) conj F(-zeta^k; zeta)
+   X = 8, j = 1: J = 0.414213562373,  difference 3.15e-30
+   X = 10, j = 3: J = 3.2360679775,  difference 9.34e-30
+   X = 14, j = 1: J = -2.04891733952,  difference 1.14e-29
+   X = 20, j = 1: J = -1.87430539648,  difference 6.55e-29
+   X = 20, j = 7: J = -0.59492601033,  difference 5.9e-29
+   X = 40, j = 1: J = -2.76308702251,  difference 5.91e-26
+   X = 80, j = 1: J = -4.01040351639,  difference 1.25e-20
