@@ -1,0 +1,13 @@
+(P) S(nu B) - S(nu): 6.16e-32   S(1/nu) - S(nu): 2.51e-31
+P52 (a) m(1,B,nu) - m(1,B,nu') = [S(nu') - S(nu)]/J^3: 1.25e-30
+P52 (b) eps(nu) at nu = (-1.0 + 0.0j): 6.36e-31
+P52 (b) eps(nu) at nu = (0.143 + 0.1968j): 1.31e-30
+P52 (b) eps(nu) at nu = (-0.143 - 0.1968j): 5.75e-31
+P52 (b) eps(nu) at nu = (0.6 - 0.9j): 7.18e-31
+P52 (c) delta(mu) at mu = (0.5339 + 0.1873j): 2.46e-29  (delta = (3.674 - 4.534j) )
+P52 (c) delta(mu) at mu = (-0.5339 - 0.1873j): 3.64e-30  (delta = (-3.674 + 4.534j) )
+P52 (c) delta(mu) at mu = (-1.0 + 0.0j): 3.64e-30  (delta = (-3.674 + 4.535j) )
+P52 (c) delta(mu) at mu = (0.6 - 0.9j): 5.65e-30  (delta = (-2.797 + 4.095j) )
+consistency of the two forms of eps: eps(nu) = Pi^6 J/8 - c_B T_B(-nu)^2/Pi^2 at nu1: 6.24e-31
+Thm 85 (b) at u = (0.3+0.45j), w = 1.0108+0.6498j: 1/4 Pi^6 J_B = 1/4 s^h f2(w)^8/(f(w)^8 + f1(w)^8): 2.66e-31  (|Pi^6 J/4| = 0.573 )
+Thm 85 (a): (g_-1 - G) + (g_R - G) = 0 by construction; the ratio (g_-1 - g_-R)/(g_R - g_-R) per component: (0.1192870891 - 0.009029290772j) (0.1192870891 - 0.009029290772j) ; [eps(-1) - eps(-R)]/[eps(R) - eps(-R)] = (0.1192870891 - 0.009029290772j)
