@@ -8,6 +8,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the last o
 
 **Stress test, round 9** (Claude Fable 5.2, 1 Dec 2026; report `docs/psi-star-stress-test-v9.md`, on the branch `stress-test-v9` when this was written): Theorem 83 holds at 25 pairs (x, α) with the tester's integrals, also 0.003 from the lattice of directions, and the pairing of v81 fails at all of them (1.5, 1.6); Lemma P52 and Theorem 80 hold down to |Q| = 5·10⁻¹³ (1.10, 1.11); Theorem 84 holds with the N, M of round 4 (1.13). Finding 3 is a limit of Theorem 84 that I had not seen: the theorem is a statement about the two lattice values g_ν(−1), g_ν(−1/R²), and these depend on ν only through S_B(ν), which is even (S_B(1/ν) = S_B(ν)). So the law holds equally with the direction β/u and with −β/u on the other side, and Theorem 84 does not determine the sign of the pairing. At the points of order two, which is what Theorem 85 uses, the sign does not matter. To fix it one needs the law of the pair at other z, that is the formula of Theorem Y′ at y = −q^{1/2} with Borel sums on both sides, tested off the lattice as Theorem 83 was; this is not done. (For the member y = q the corresponding test off the lattice is in `addendum-v86.md` §3.)
 
+**Correction of the sign** (Claude Fable 5.2, 1 Dec 2026, `addendum-v87.md`): Theorem 84 is written with the direction β/u on the other side. On the lattice, where it is stated and proved, the sign does not matter. Off the lattice the law of the pair holds with −β/u (Theorem 88 of v87, for all z and all directions) and fails with β/u. In the variable x = −u this is the map α ↦ α/x of Theorem 83. Wherever this addendum says that the direction is moved to β/u, read −β/u; the statements about the points of order two and Theorem 85 are not affected.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics, 30 digits), **classical**.
 
 Notation of v67, v72–v83. Below the axis: Im x < 0, q = e^{2πix}, Q = 1/q, P = e^{πi/x}; z = e^{2πia}, T = P⁻¹e^{2πia/x}; f_μ the sums of v79 for F (base Q), g_ν the sums of v81 for the pair (base B = R², parameter R); Φ[g](a) = c_a·[J(a/b) − I((a−1)/b)·g(−T) + P⁻¹T·I(a/b)·g(−T/P²)] (v83); κ₊, U₊, ĉ, c_Q, T_Q (v72, v77); Π = (−R;R²)∞, J_B = (R²;R²)∞, J_Q = (Q;Q)∞; ε(ν), V₊, G, W, 𝔱 (v67, v82). For the law of the pair (v67): Im u > 0, R = e^{πiu}, R̃ = e^{−πi/u} (the P of v67), ρ₊ = −(−iu)^{−1/2}(R/R̃)^{1/6}, 𝔣, 𝔣₁, 𝔣₂ Weber's functions, Z = 1/𝔣²⁴, s^h. In Theorem Z below the axis the nome of the pair is R = −P, that is u = 1 + 1/x. New:
@@ -106,6 +108,8 @@ with e_Q for the directions (μ, μ₁) and e_P for (ν, ν₁). As functions of
 **Theorem 84 (proved, given Theorem 50 of v65 and Theorem 80 of v82; Theorem 50 is given Theorems 20, 37, 38).** Let Im u > 0, R = e^{πiu}, R̃ = e^{−πi/u}, β ∉ ℤ + uℤ, ν = e^{2πiβ}, ν̃ = e^{2πiβ/u}. Let 𝐠_ν(R) = (g_ν(−1), g_ν(−1/R²)) for the pair at the nome R, and 𝐠_ν̃(R̃) the same at the nome R̃. Then the continued law of the pair holds for them:
 
   N = 𝐠_ν(R) − M·𝐠_ν̃(R̃),  that is  n₊ = ½[W_{[β]}(u) − ρ₊·W_{[β/u]}(−1/u)].
+
+*[Sign: see the correction at the top. The statement is about the two lattice values, which do not see the sign of the direction; off the lattice the pairing is ν̃ = e^{−2πiβ/u} (Theorem 88 of v87).]*
 
 *Proof.* By Theorem 80, 𝐠_ν(R) = G(R) + ε·V₊(R) and 𝐠_ν̃(R̃) = G(R̃) + ε̃·V₊(R̃). By Theorem 50, N = G(R) − M·G(R̃), and M·V₊(R̃) = ρ₊·V₊(R) (v67, proof of Theorem 53). So the claim is ε = ρ₊·ε̃.
 

@@ -397,6 +397,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Not found: a proof of M2 (the dual Bailey pair gives a definite form); a quotable two-sided theorem for Maass cusp forms (Li–Ngo–Rhoades treat σ and an Eisenstein case).
 - Open: the other side off the lattice; proofs of M1–M5; the law for general directions; 𝒢(1; q); points of order three.
 
+**Addendum v87 (1 Dec 2026; the law of the pair off the lattice; the sign).** `docs/addendum-v87.md`, script `psi_star/v87/pair_law.py` (25 digits, 3 minutes). In the consolidated document (11.7, after v84). Not yet checked by the second instance.
+- Setting: Im x < 0, R = Q^{1/2} = e^{−πix}, P = e^{πi/x} (v67: u = −x, R̃ = P); Theorem Y at y = −q^{1/2} is c₀ = −x/2, w̃ = −1, a₁ = a + x/2, ν(a) = ν_c = iΦ_b(0)/b, Φ_b(0) = (−P;P²)∞/(−R;R²)∞; dual member = the pair at P. Code: `BelowY(x, -x/2).Jy_formula(a)` is J(a₁/b; −1).
+- Theorem 88: g^R_μ(z) = ν_c[J(a₁/b;−1) + I((a₁−1)/b)g^P_ν(−T) − P⁻¹T·I(a₁/b)g^P_ν(−T/P²)], μ = e^{2πiα}, ν = e^{2πiα/x}. In v84's variables: β ↦ −β/u. The sign of Theorem 84 (β/u) fails off the lattice (0.3 … 4); on the lattice both hold.
+- Lemma P54: L_R y = y(a) − (z/Q)y(a+x) − R(z/Q²)y(a+2x); L_R j₀ = 1 (above the axis from Theorem Y′; below taken as continuation, verified 10⁻²⁵), L_R i = 0 (Proposition Q (i) at a₁); a → a+1: j₀(a+1) + i₀(a+1) = j₀(a), −T i₀(a+1) + i₁(a+1) = i₀(a), −(T/P) i₀(a+1) = i₁(a).
+- Lemma P55: 𝒦♮[n_P] = κ♮n_R, κ♮ = xρ₊Π_RJ_Q³/(Π_PJ_{P²}³) (from M·V₊(P) = ρ₊V₊(R)).
+- Proof: D_μ = g^R_μ − Φ♮[g^P_ν]; lattice points by Theorems 50, 80 and ε_R(μ) = ρ₊ε_P(ν) (Theorem 84); D_μ − D_μ′ = (1 − λ)(g_μ − g_μ′), λ = 1; poles on −μ⁻¹Q^ℤ for every μ ⇒ none ⇒ D = 0 (Laurent coefficients c_n = c_{n−1}Q^{−n}(1 + RQ^{−n})).
+- Corollary: U°_R = Φ♮[U°_P] for all z (means over the directions −1 and the nome); 2-torsion: −1, R, −R ↦ P, −1, −P.
+- Open: a written proof of L_R j₀ = 1 below the axis (shift of the line by ib across one kernel pole); the same theorem for general y.
+
 **Housekeeping (1 Dec 2026): sections in `docs/zfamily-theorems-v1.md`.** At the suggestion of the second instance. No part was renumbered and no text of the addenda changed.
 - `assemble_zfamily.py`: an entry `("sec", number, title, intro)` in a part's list of blocks starts a numbered section; in a part with sections the inherited headings are demoted by two levels instead of one, and the part begins with a linked list of its sections (anchors `sec-11-1` etc.).
 - Part 11 (half of the document) now has 11.1 uniqueness below the axis (v38), 11.2 the sign twist at the fixed point (v39–v41), 11.3 the period integrals (v51–v53), 11.4 general z, y below the axis (v55, v56), 11.5 the sign twist below the axis (v57–v66), 11.6 freedom, uniqueness, theta-group laws, growth (v67–v71), 11.7 the cusp 1 (v72–v74). Its long introduction was replaced by a short one plus one per section (status of each section as of v74). So "at the end of Part 11" in the entries above now means: at the end of the last fitting section; a new topic gets a new `("sec", …)` entry.
