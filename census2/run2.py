@@ -61,6 +61,15 @@ def ct(r):
         return "R"
     return "X"
 
+def _inflight(msg):
+    """One line per probe start and end in inflight.log, so that a probe that hangs can be identified
+    (a 'start' without an 'end'); the progress lines only show finished probes."""
+    try:
+        with open("inflight.log", "a") as f:
+            f.write(time.strftime("%H:%M:%S ") + msg + "\n")
+    except OSError:
+        pass
+
 class Timeout(BaseException):
     def __str__(self):
         return "timeout"
@@ -90,6 +99,7 @@ def work(job):
     signal.signal(signal.SIGALRM, _alarm)
     signal.alarm(tlim)
     t0 = time.time()
+    _inflight(f"start {name} {h}/{m} pid {os.getpid()}")
     try:
         out = probe.probe((name, h, m))
     except Timeout:
@@ -98,6 +108,7 @@ def work(job):
         out = dict(name=name, h=h, m=m, error=str(ex)[:80])
     finally:
         signal.alarm(0)
+        _inflight(f"end   {name} {h}/{m} pid {os.getpid()} after {time.time() - t0:.0f} s")
     out["secs"] = round(time.time() - t0, 1)
     return out
 
