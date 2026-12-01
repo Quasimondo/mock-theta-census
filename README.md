@@ -149,6 +149,7 @@ A running account for a fresh session (one paragraph per addendum, a status tabl
 ## Open questions
 
 - **Is f\* a Nahm-type or indefinite-theta object?** Answered in part in `docs/addendum-v28.md`. Not mock modular and not an indefinite theta series of Zwegers' type: along rays near the unit circle f\* and ψ\* grow with an exponent Cl₂·cos ε that no modular, mock modular or false theta object can have (Theorem 19). Not a Nahm sum of the family of R either: (−q;q)∞·f₁\* = Σ_{n,k≥0} (−1)ⁿ q^{n²+n+nk+k(k+1)/2}/(q;q)ₖ is a Nahm-type sum over a half-lattice, θ₄R₁ is the same sum with the character (−1)ᵏ, and the sum over all n ∈ ℤ is θ₄ times a rank-one Nahm sum. So f\* is to the non-modular Nahm sum R what a mock theta function is to a modular form (at z = 1 the same construction gives Ramanujan's ψ₁, f₁). The Casoratians of the trivial series with the homogeneous solutions are Appell–Lerch type sums one level up, on the q-side and on the dual side, where they are the state-integral part of the exact formula (`docs/addendum-v29.md`; comparison with knots in `docs/related-ggmw.md`). Still open: whether a positive definite Nahm sum of higher rank equals f\*.
+- **Are the Stokes series of ψ₁\* T_min index data?** From Theorem I the trivial-sector Stokes series are integral and positive (`psi_star/resurgence/`), but they are not T_min half-indices, blocks or products in the space tested. Open: a Borel–Padé check from the exact Φ₁ coefficients, and a comparison with Σ_e I_Δ(e,e)uᵉ.
 - **Is any of this known?** ψ₀\*, ψ₁\*, the family F(z), the dual sums W, W₃, 𝒥, 𝒦, the identities (I)–(VII), the laws of items 5–7, the general-z identity for Σ q^{m²−mn+n²}/((zq)ₘ(q/z)ₙ) (`docs/d1151-identity.md` §3).
 - **An independent reader** for the proofs: addenda v12, v14–v17, v19–v27 and v30–v42, and the formulas of v18. The two consolidated documents are meant as the starting point: `docs/zfamily-theorems-v1.md` for the family (v18, v19, v22–v24, v26, v27, v30–v47; its §0.6 lists where to look first) and `docs/psi-star-theorems-v1.md` for ψ₁\*, ψ₀\* (its §0.5).
 - **From exact formulas to asymptotic laws:** the tetrahedron-volume rule of item 7 at odd roots of unity for z ≠ −1 (even ones are done, v23); radial limits at the other roots of unity e^{2πih/k}, h ≠ 1 (e^{2πi/X} is done for every X, v20, v21, v25); the converse and mirror laws of item 5; Borel summability in directions outside −120° … −80°, and the Stokes jump at arg t = −17.1°.
@@ -550,6 +551,7 @@ cd ../v37 && python3 check_v37.py                # independent spot check: Lemma
 cd ../v34 && python3 check_v34_36.py && python3 ../v35/check_v35_coeffs.py   # independent check of v34–v36 (7 minutes)
 cd ../theorems && python3 assemble.py --check     # docs/psi-star-theorems-v1.md is current with the addenda
 python3 assemble_zfamily.py --check               # docs/zfamily-theorems-v1.md likewise
+cd ../resurgence && python3 stokes_vs_tmin.py 400 2 && python3 stokes_products.py   # Stokes series of ψ₁* against T_min
 ```
 
 Each `psi_star/vN/` folder has the scripts of `docs/addendum-vN.md` with a `README.md` and `run_log.txt`, plus the independent `check_*.py` scripts.
