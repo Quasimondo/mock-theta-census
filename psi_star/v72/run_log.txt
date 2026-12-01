@@ -1,0 +1,38 @@
+22 digits
+(a) Psi(x + 1) - Psi(x), Psi(x + 2) - Psi(x):
+   x = (0.3 - 0.6j): Psi = ((0.0210438659131 + 0.0521785324847j), (-0.00474561494338 - 0.00995862322902j));  1.32e-23, 3.29e-20
+   x = (-0.4 - 0.7j): Psi = ((0.0244904370182 - 0.016957872922j), (-0.00482939011826 + 0.00320116911285j));  3.7e-24, 2.98e-24
+(b) exact series:  X = 0 -3 -9 -24 -53 -114 -228 -432 -789 -1399 ...;  Y = 1/2 1/2 -1/2 0 -1 -3/2 -1 -3/2 -2 -2 ...
+    MM = 0 -2 -6 -14 -28 -54 -98 -168 -282 -460 -728 -1134 ...
+    2 Psi^(1/2), exact series, Q^0 .. Q^16: 0 -5 -16 -41 -82 -153 -260 -396 -550 -679 -654 -266 878 3488 8672 18238 35056
+       Fourier coefficients of the law minus the exact ones, largest difference: 4.87e-6;  coefficients of Q^-3 .. Q^-1: 1.78e-25
+    2 Psi^(1/2+x), exact series, Q^0 .. Q^16: 0 1 6 21 64 150 326 655 1230 2196 3778 6258 10046 15696 23882 35485 51570
+       Fourier coefficients of the law minus the exact ones, largest difference: 1.48e-6;  coefficients of Q^-3 .. Q^-1: 7.44e-26
+(c) Observation S3 and E, the scalar laws:
+   x = (0.3 - 0.6j): Psi - (X U+ + Y U-): 7.08e-24;  M V+ - kappa+ U+: 1.32e-23;  M V- - kappa- U-: 4.87e-23;  X - n+ - kappa+ W/2: 6.62e-24;  Y - n- - kappa- t/2: 7.14e-24
+        sizes: |Psi| = 0.0563, |X| = 0.0676, |Y| = 0.497, |W(-P)| = 0.24, |n+| = 0.117
+   x = (-0.4 - 0.7j): Psi - (X U+ + Y U-): 4.82e-24;  M V+ - kappa+ U+: 6.62e-23;  M V- - kappa- U-: 1.0e-23;  X - n+ - kappa+ W/2: 9.25e-24;  Y - n- - kappa- t/2: 1.43e-23
+        sizes: |Psi| = 0.0298, |X| = 0.0358, |Y| = 0.495, |W(-P)| = 0.239, |n+| = 0.103
+   x = (0.1 - 0.45j): Psi - (X U+ + Y U-): 7.4e-24;  M V+ - kappa+ U+: 5.96e-24;  M V- - kappa- U-: 7.16e-23;  X - n+ - kappa+ W/2: 7.4e-24;  Y - n- - kappa- t/2: 3.57e-23
+        sizes: |Psi| = 0.173, |X| = 0.206, |Y| = 0.524, |W(-P)| = 0.25, |n+| = 0.124
+(d) the law of m at the cusp:
+   tau = (0.2 + 0.9j): 1.52e-23
+   tau = (-0.3 + 0.6j): 4.96e-24
+   tau = (0.0 + 0.35j): 6.62e-24
+(e) n+ against ss(Q) - (kappa+/2) s0(-P) - (kappa+/4) P^(1/8) (P;P^2)_inf h:
+   x = (0.3 - 0.6j): 5.03e-24
+   x = (-0.4 - 0.7j): 8.31e-24
+   x = (0.1 - 0.45j): 3.75e-24
+(f) (kappa+/2) s^h(-P) against sigma^h(Q):
+   x = (0.3 - 0.6j): 2.09e-23   (sigma^h = (-0.40087632 + 0.26520061j))
+   x = (-0.4 - 0.7j): 2.89e-23   (sigma^h = (-0.37689859 - 0.086818021j))
+   x = (0.1 - 0.45j): 3.74e-23   (sigma^h = (-1.1172298 + 0.54425691j))
+(g) the cocycle on the two directions:
+   x = (0.3 - 0.6j): pair law at sigma: 1.12e-14;  |D| = 0.0807, det D = 7.95e-14;  D V+: 1.14e-12;  D V-: 0.053;  D G + d: 3.87e-13
+   x = (-0.4 - 0.7j): pair law at sigma: 1.23e-23;  |D| = 0.333, det D = 2.75e-23;  D V+: 8.88e-23;  D V-: 0.0478;  D G + d: 1.26e-23
+(h) log[W(-e^(-eps)) e^(-pi^2/(20 eps))/C]/eps:
+   eps = 0.4: -0.329706243351
+   eps = 0.2: -0.338896728514
+   eps = 0.1: -0.344264709584
+   eps = 0.05: -0.347198097247
+   eps = 0.025: -0.348737058968

@@ -129,6 +129,7 @@ So along the family one kernel integral passes from "Borel sum of a divergent se
 - **A law with a 2×2 matrix (v69, Theorems 57, 58).** For the law of (φ₀, φ₁) on the theta group (Theorem 28 of Part 10) the homogeneous solutions of the shape (r^{−1/120}ps(r), r^{71/120}ps(r)) are E₁(Z)·u + E₂(Z)·Z·ũ, E₁, E₂ entire, with u = v⁽⁰⁾ + 60v⁽¹⁾, ũ = −½v⁽⁰⁾ + 60v⁽¹⁾, v⁽⁰⁾ = θ₃χ₀𝔣⁹·(𝔥, −𝔤), v⁽¹⁾ = θ₃^{−3}𝔣⁹·D(𝔥, −𝔤), 𝔤 and 𝔥 the Rogers–Ramanujan functions (Theorem 57). At the cusp 1, u has the size |w|^{1/2}e^{π Im w/30}; a homogeneous solution with a bound O(e^{κ/ε}), κ ≤ π²/30, is 0, and φ₀, φ₁ have the rate (log 2)²/4 at most, so Φ̃ is the only solution below π²/30 (Theorem 58).
 - **Laws between two vectors (v70, Theorems 59–61).** The fifth-order laws of Theorem 16 (Part 7) relate (f₁, f₀) at q to (F₀ − 1, F₁) at p, and (ψ₁, ψ₀) to (φ₀, φ₁) at −p; they see both cusps of Γ₀(2). Each has exactly one homogeneous solution of the right shape, c·(A_h, B_h) with A_h = ⅔h₁[ℰ(−𝔥, 𝔤) − 30D(−𝔥, 𝔤)], h₁ = η(2τ)³/η(τ)⁶, ℰ = 2E₂(2τ) − E₂(τ) (Theorem 59); one constant term fixes c (Theorem 60); B_h is the generator u of v69 at σ + 1 (Corollary K). φ₀(r) → 1, φ₁(r) → −1 at r = −1, and Φ̃ is the only solution of its law that is bounded there (Theorem 61).
 - **Growth rates (v71, Theorem 62).** On the radii, with ε = log(1/|R|): W = ¼ρ₊(1 + O(e^{−1.1/ε})) at R → +1 and W = s₀ + θ, 0 < θ < 1, s₀ = e^{π²/(20ε)} up to powers of ε, at R → −1; 𝔪(−R) has the rate π²/8 at +1 and lies in (0, 1) at −1; ω(−R) is bounded by a power of 1/ε at +1 and has the rate π²/12 at −1; φ₀, φ₁ have the rate π²/120 at +1 and the limits 1, −1 at −1. At R → +1 every solution W + E(Z)s^h has the leading term (¼ + E(0))ρ₊. The rates at −1 come from sums of positive terms (Lemma P34), those at +1 from the law (Theorem 51).
+- **The cusp 1 and ψ₁\*, ψ₀\* below the axis (v72; Observations S3, E; Theorem 63).** The cusp R = −1 of the pair is the point Q = 0 of the law of ψ₁\*, ψ₀\* continued below the axis (Q = 1/q). With the solution G of the pair at R = −P that law gives X(Q)·U₊(Q) + Y(Q)·U₋(Q): X = 𝔰 + (−Q;Q)∞·𝔐 with a sum of tails 𝔰 and the second-order mock theta function 𝔐 = −2[Σ(−1)ⁿQ^{(n+1)²}/(1 − Q^{2n+1})]/θ₄(Q), Y a sum of tails plus ½(−Q;Q)∞ (verified to 10⁻²³, not proved). The matrix of the law maps V± at −P to multiples κ± of U± at Q (verified), so X = n₊ + ½κ₊W(−P): the law for W at the cusp 1. Given these, the solutions W + E(Z)s^h have X + E(Z)σ^h(Q), and W is the only one for which this is a power series without constant term (Theorem 63). 𝔪 and 𝔐 are exchanged by the modular transformation at this cusp (Proposition L, from the literature).
 - **The sign twist at the fixed point (v39–v41).**
   - For z = −1, y = −q^{1/2} the doubled matrix E satisfies E² = 1 with trace 0 on both sides (proved).
   - So one direction is free and one rigid on each side (Proposition H; proved above the axis, and below it with the solvability condition verified).
@@ -1717,7 +1718,7 @@ Remarks.
 
 ---
 
-## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–62, Propositions B, M, M₂, W)
+## Part 11. The other side of the real axis (Proposition X; the sign twist at the fixed point, Propositions H, G′, Theorem 31; the period integrals, Theorems 33–35, Proposition P7; general z below the axis, Theorems 37, 38; the sign twist below the axis and its second-order mock theta function, Theorems 39–63, Propositions B, M, M₂, W, L)
 
 Below the real axis the kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions (v38: the uniqueness proved, the identification numerical there; it is proved in v51, at the end of this part, where the kernel integrals are shown to be the period integral of a weight-3/2 theta pair, given Theorem 28 (ii)). The identification for ψ₀, ψ₁ (Observation F2) is proved in v52, given Theorems 16, 17: there the kernel integral below the axis is the period integral on its second sheet. v53 states the principle once (Proposition P7: the other side is the Eichler integral of the shadow) and gives the other sides of χ₀, χ₁, F₀, F₁, f₀, f₁. Not included here: v54, which applies the principle at order 3 (f ↦ 2ψ(1/q), equal to the outside value of the q-series f⋆) and compares with the q-series outside of χ₀, χ₁ (2 − A, −Q·B: 2/3 of the law's values). v55 and v56 evaluate the kernel integrals of all types and the state integrals below the axis for general z. v57, at the end of this part, uses these entries for the sign twist at the fixed point: an explicit rigid half and a free half that is the mock partner of a false theta function (numerical); v58 identifies the partner as the second-order mock theta function ¼μ(−R) − A(R) (Theorem 39); v59 reduces the two observations of v57 to five identities between power series (Theorems 40, 41), v60 and v61 prove four of them (Theorems 42–44), and with them the rigid half of v57 and the solvability statement of v39 are theorems and the law has a proved q-series solution (Theorems 45, 46); the fifth identity is verified, not proved (v62 gives it a simpler form and the solution in the form 𝐪₀/(−R;R²)∞ + ½Ω₀V₊). For the sign twist at the fixed point the law is half free and half rigid on both sides (v39–v41). Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.
 
@@ -3736,6 +3737,97 @@ The exponents jM − j(j+1)/2 increase with j (by M − j − 1 ≥ 1), so c_M i
 2. **The cusp 1.** With R = −e^{−ε} we have u = 1 − 1/w, w = iπ/ε, q_w = e^{2πiw} = e^{−2π²/ε}. So W is of the size |q_w|^{−1/40} there, against |q_w|^{−5/24} for s^h (Lemma P28 of v67). An expansion of W at this cusp in powers of q_w, that is a law for W like (Ψ) of v70 for (φ₀, φ₁), is not derived here.
 3. **The bound of Theorem 58 (a)** of v69 has the rate (log 2)²/4 = 0.120; the exact rate of φ₀, φ₁ at r → +1 is π²/120 = 0.082, and at r → −1 it is 0 (Theorem 61).
 4. **(f).** A solution with E(0) = −¼ grows more slowly at R = +1 than W. So W is not the solution of slowest growth everywhere; it is the one of slowest growth at R = −1 (Theorem 54).
+
+*From `docs/addendum-v72.md`, notation; text unchanged.*
+
+Notation. Im x < 0, b = √x, Q = e^{−2πix}, P = e^{πi/x}, so |Q| < 1 and |P| < 1; Q^α = e^{−2πixα}, P^α = e^{πiα/x}. (Above the axis q = 1/Q and p = 1/P.) J(a/b) and I(a/b) are the kernel integral and the state integral of the type y = −q, continued across x > 0 (Theorem 37 of v55). 𝔉(z, y; q) = Σ zⁿq^{n(n+1)/2}(y;q)ₙ; ψ₁\*, ψ₀\* stand for F(−1) = 𝔉(−1, −q; q) and F(−q) = 𝔉(−q, −q; q). The pair of v39 is u(r) = 𝔉(−1, −r; r²), v(r) = 𝔉(−r², −r; r²). Below the axis (v57–v67): V₊(R) = (A₁, R·A₀), V₋(R) = (B₁, −R·B₀) with the sums A₁, A₀, B₁, B₀ of v57; 𝔱 and s₀ the sums of tails of v57; 𝔪(q) = m(1, q, −1); W = s₀ + (−R;R²)∞·𝔪(−R); G = ½𝔱·V₋ + ½W·V₊ (Theorem 50 of v65, the solution of Theorem 54 of v67); s^h and Z as in v67. θ₄(Q) = Σ_{n∈ℤ} (−1)ⁿQ^{n²}, ψ(Q) = Σ_{n≥0} Q^{n(n+1)/2}.
+
+*From `docs/addendum-v72.md`, §1–§4; text unchanged.*
+
+### [v72 §1] The three points and the functions Ψ
+
+**Theorem Z at a = ½ and a = ½ + x (proved in v12, v18).** For Im x > 0, with p = e^{−πi/x}, T = p·e^{2πia/x} = 1 at both a, and the prefactor P₀ = (−q;q)∞/(b·q^{1/8}(p;p²)∞):
+
+  F(e^{2πia}) = i·P₀·e^{−πia}·[J(a/b) − I((a−1)/b)·u(−p) + p·I(a/b)·v(−p)],
+
+since 𝒲(1; p) = u(−p) and 𝒲(p²; p) = v(−p).
+
+**The prefactor (proved, given Weber's 𝔣₁(−1/τ) = 𝔣₂(τ)).** (p;p²)∞ = √2·p^{1/24}q^{1/24}(−q;q)∞, so P₀ = 2^{−1/2}b^{−1}q^{−1/6}p^{−1/24}. It continues to Im x < 0 as 2^{−1/2}b^{−1}Q^{1/6}P^{1/24}. The same identity with (P, Q) in place of (p, q) is used in §4: (P;P²)∞ = √2·P^{1/24}Q^{1/24}(−Q;Q)∞.
+
+**Definition.** For Im x < 0 and a ∈ {½, ½ + x} let c_a = i·P₀·e^{−πia} and
+
+  𝒩 = (c_a·J(a/b))_a,  ℳ = (−c_a·I((a−1)/b), c_a·P^{−1}·I(a/b))_a (the rows a = ½, a = ½ + x),  Ψ = (Ψ₁, Ψ₀) = 𝒩 + ℳ·G(−P).
+
+Below the axis the pair at r = −p is represented by G at R = 1/r = −P, as in the continued law of the pair itself (v57).
+
+**The cusp.** −P = e^{πi(1 + 1/x)} = e^{πiu} with u = 1 − 1/w, w = −x: the point of the cusp 1 in the notation of v67, v71, and e^{2πiw} = Q. On the radius R = −e^{−ε}: x = −iπ/ε and Q = e^{−2π²/ε}.
+
+### [v72 §2] The frame at Q and Lemma P36
+
+Let H_Q(ζ) = Σ_m ζ^m Q^{m²/4}/(Q;Q)_m and
+
+  h_e ± i·h_o = H_Q(±iQ^{1/2}) = Σ_m (±i)^m Q^{m(m+2)/4}/(Q;Q)_m,  h′_e ± i·h′_o = H_Q(±i) = Σ_m (±i)^m Q^{m²/4}/(Q;Q)_m.
+
+h_e, h′_e are power series in Q; h_o ∈ Q^{3/4}ℤ[[Q]], h′_o ∈ Q^{1/4}ℤ[[Q]]. U₊ = (h_e, −Q^{3/4}h′_o), U₋ = (Q^{1/4}h_o, Q·h′_e).
+
+**Lemma P36 (proved).**
+
+- (i) h_e·h′_e + h_o·h′_o = 1; so det[U₊, U₋] = Q.
+- (ii) Let 𝔰′ = Σ_{k≥0} (−1)ᵏQ^{−(k+1)(k+2)}τ_{2k+1} and 𝔨′ = −Σ_{k≥0} (−1)ᵏQ^{−(k+1)²}τ_{2k}. Then 𝔰 − 𝔰′ = h′_e − (−Q;Q)∞ and −𝔨 − 𝔨′ = Q^{−1/4}h′_o.
+- (iii) For any 𝔐, with X = 𝔰 + (−Q;Q)∞𝔐 and Y = −𝔨 + ½(−Q;Q)∞:
+
+    (X·U₊ + Y·U₋)₁ = ½·[H_Q(iQ^{1/2})·𝒯₁(i) + H_Q(−iQ^{1/2})·𝒯₁(−i)],  𝒯₁(±i) = X ∓ i·Q^{1/4}·Y,
+    (X·U₊ + Y·U₋)₂ = ½·[H_Q(i)·𝒯₀(i) + H_Q(−i)·𝒯₀(−i)],  𝒯₀(±i) = Q·(Y − Q^{−1/4}h′_o) ± i·Q^{3/4}·(X − h′_e),
+
+  and 𝒯₁(±i) = Σ_n (∓i)ⁿQ^{−n(n+2)/4}·(−τ_n) + (−Q;Q)∞·[𝔐 ∓ (i/2)Q^{1/4}], 𝒯₀(±i) = Σ_n (∓i)ⁿQ^{−n(n+4)/4}·(−τ_n) + (−Q;Q)∞·[½Q ∓ i·Q^{3/4}(1 − 𝔐)].
+
+*Proof.* (i) Theorem 32 (c) of v42 in the base Q at ζ = i: H(ζ)H(−ζ′) + H(ζ′)H(−ζ) = 2 with ζ′ = iQ^{1/2}, that is (h′_e + ih′_o)(h_e − ih_o) + (h_e + ih_o)(h′_e − ih′_o) = 2. (ii) 𝔰′ = −Σ_{j≥1} (−1)ʲQ^{−j(j+1)}τ_{2j−1}, so 𝔰 − 𝔰′ = −τ₀ − Σ_{j≥1} (−1)ʲQ^{−j(j+1)}(τ_{2j} − τ_{2j−1}); τ_{2j−1} − τ_{2j} = Q^{j(2j+1)}/(Q;Q)_{2j} and τ₀ = (−Q;Q)∞ − 1 (Euler), which gives Σ_{j≥0} (−1)ʲQ^{j²}/(Q;Q)_{2j} − (−Q;Q)∞ = h′_e − (−Q;Q)∞. In the same way −𝔨 − 𝔨′ = Σ_k (−1)ᵏQ^{−(k+1)²}(τ_{2k} − τ_{2k+1}) = Σ_k (−1)ᵏQ^{k(k+1)}/(Q;Q)_{2k+1} = Q^{−1/4}h′_o. (iii) The first line is ½[(h_e + ih_o)(X − iQ^{1/4}Y) + (h_e − ih_o)(X + iQ^{1/4}Y)] = h_eX + Q^{1/4}h_oY. The second is Q·h′_e(Y − Q^{−1/4}h′_o) − Q^{3/4}h′_o(X − h′_e) = Q·h′_eY − Q^{3/4}h′_oX. The expansions of 𝒯₁, 𝒯₀ are the definitions of 𝔰, 𝔨 (terms n = 2k and n = 2k + 1) and, for 𝒯₀, of 𝔰′, 𝔨′ with (ii). ∎
+
+**Reading of (iii).** Theorem 32 of v42 at y = −q: F(z) = ½[H(−ζ)𝒯(ζ) + H(ζ)𝒯(−ζ)] with ζ² = z, 𝒯(ζ) = Σ (−ζ)ⁿq^{n(n+2)/4}T_n, T_n = Σ_{m≤n} (−1)^m/(q;q)_m. Term by term at q = 1/Q: H(−ζ) becomes H_Q(ζQ^{1/2}), and T_n becomes Σ_{m≤n} Q^{m(m+1)/2}/(Q;Q)_m = (−Q;Q)∞ − τ_n. The part with −τ_n converges. The part with (−Q;Q)∞ has the weights Σ (−ζ)ⁿq^{n(n+2)/4}, which for ζ = ±i are Σ_k (−1)ᵏq^{k(k+1)} ∓ i·q^{−1/4}Σ_k (−1)ᵏq^{(k+1)²} (and the analogous series for ζ = ±iq^{1/2}, which contain the same two sums and constants). By (iii), X·U₊ + Y·U₋ is the result of replacing Σ_{k≥0} (−1)ᵏq^{k(k+1)} by 𝔐(Q), Σ_{k≥0} (−1)ᵏq^{(k+1)²} = (1 − θ₄(q))/2 by ½, and the constants and monomials by themselves.
+
+### [v72 §3] The observations
+
+**Observation S3 (verified).** For Im x < 0: Ψ = 𝒩 + ℳ·G(−P) = X(Q)·U₊(Q) + Y(Q)·U₋(Q), with X, Y of §0 item 2.
+
+- At x = 0.3 − 0.6i, −0.4 − 0.7i, 0.1 − 0.45i the two sides agree to 8·10⁻²⁴ (22 digits; J and I from the formulas of Theorem 37).
+- Ψ(x + 1) = Ψ(x) to 10⁻²³. The Fourier coefficients of Ψ, from 36 points on Im x = −0.4, agree with the exact coefficients of X·U₊ + Y·U₋ up to Q¹⁶ (largest difference 5·10⁻⁶, at Q¹⁶), and the coefficients of Q⁻³, Q⁻², Q⁻¹ vanish to 10⁻²⁵.
+- X = −3Q − 9Q² − 24Q³ − 53Q⁴ − 114Q⁵ − 228Q⁶ − 432Q⁷ − …, Y = ½ + ½Q − ½Q² − Q⁴ − (3/2)Q⁵ − Q⁶ − ….
+
+How it was found: the Fourier coefficients of Ψ₁, Ψ₀ are half-integers; the termwise image of Theorem 32 with tails accounts for a small part; the rest, divided by (−Q;Q)∞ and resolved in the frame, is ½ in one component and a series in the other whose product with θ₄ has the coefficients of a Lambert series.
+
+**Observation E (verified).** ℳ(x)·V₊(−P) = κ₊(x)·U₊(Q) and ℳ(x)·V₋(−P) = κ₋(x)·U₋(Q), κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, κ₋ = i·Q^{−1/4}·κ₊ (below 8·10⁻²³ at the three x). These are the analogues of the eigen-relations M·V±(R̃) = ρ±·V±(R) of v57 for a law between two different points. They should follow from the matrix form of Theorem Z (Theorem 20 of v30); not done.
+
+*Remarks.*
+
+1. **Periodicity is not formal (verified).** Above the axis Ψ(x + 1) = Ψ(x) is trivial, and it would follow below from the pair's law at σ = −1 − 1/x if the cocycle relation ℳ(x+1) = ℳ(x)·M(σ) held (M, N the matrix and vector of the pair's law, v57). Below the axis D = ℳ(x+1) − ℳ(x)·M(σ) is not 0: it has rank one, D·V₊ = 0 and D·V₋ ≠ 0 at R = −P(x+1), and D·G + d = 0 with d = 𝒩(x+1) − 𝒩(x) − ℳ(x)·N(σ) (10⁻²³ at one x, 10⁻¹² at another, where the class of v56 is less accurate). This is the sign c·c′ = −1 of v57 on the rigid direction. So on the free direction the periodicity of Ψ follows from the laws, and on the rigid direction it is an identity that involves 𝔱.
+2. **𝔐 in Zwegers' notation (from memory).** 𝔪(q) = i·q^{1/8}μ(½, ½; τ) for q = e^{2πiτ}, and 𝔐(X) = i·X^{1/4}μ(τ′/2, τ′/2; τ′) for X = e^{πiτ′}: the Appell–Lerch sum at the other half-period. Both are second-order mock theta functions in McIntosh's sense; which of his functions 𝔐 is was not looked up.
+3. **Integrality.** 2Ψ₁, 2Ψ₀, 2Y and X have integer coefficients as far as computed. The coefficients of Ψ₁ change sign at Q¹² and then grow.
+
+### [v72 §4] Proposition L and Theorem 63
+
+**Proposition L (literature, from memory; verified).** For Im τ > 0, q = e^{2πiτ}, X = e^{−πi/τ}:
+
+  q^{−1/8}·𝔪(q) + (−iτ)^{−1/2}·X^{−1/4}·𝔐(X) = ½·∫_ℝ e^{πiτy²}/cosh(πy) dy.
+
+It is Zwegers' transformation of μ(u, v; τ) under τ → −1/τ at u = v = ½ (Remark 2). Verified at τ = 0.2 + 0.9i, −0.3 + 0.6i, 0.35i to 2·10⁻²³. A proof by the method of v66 (two shift relations for an integral, two Appell-type sums) was not written. It is a different law from Theorem 51 of v66, which is the law of 𝔪(−R) under the theta group.
+
+**Theorem 63 (proved, given Observations S3 and E; (b) also given Proposition L; (c) also given Lemma P28 and Theorem 53 of v67).** Let Im x < 0 and 𝒩 = n₊·U₊ + n₋·U₋.
+
+- (a) X(Q) = n₊(x) + ½κ₊(x)·W(−P) and Y(Q) = n₋(x) + ½κ₋(x)·𝔱(−P).
+- (b) n₊(x) = 𝔰(Q) − ½κ₊(x)·s₀(−P) − ¼κ₊(x)·P^{1/8}(P;P²)∞·∫_ℝ e^{πiy²/(2x)}/cosh(πy) dy.
+- (c) Let W₁ = W + E(Z)·s^h with E entire (the solutions of Theorem 53) and G₁ = ½𝔱V₋ + ½W₁V₊. Then 𝒩 + ℳ·G₁(−P) = X₁·U₊ + Y·U₋ with
+
+    X₁ = X + E(Z)·σ^h(Q),  σ^h(Q) = −¼·ψ(Q)·[(−Q^{1/2};Q)⁸∞ + (Q^{1/2};Q)⁸∞]/(−Q;Q)⁴∞ = −½ − (25/2)Q − …,  Z = −2^{−12}Q^{−1}(−Q;Q)∞^{−24}.
+
+  X₁ is holomorphic at Q = 0 if and only if E is constant, and then X₁(0) = −½E. So W is the only solution of the continued law of the pair for which X₁ is a power series in Q without constant term.
+
+*Proof.* (a) By E, ℳ·G(−P) = ½𝔱(−P)κ₋U₋ + ½W(−P)κ₊U₊; compare with S3 in the basis U₊, U₋ (Lemma P36 (i)). (b) W(−P) = s₀(−P) + (P;P²)∞𝔪(P). Proposition L at τ = 1/(2x) (Im τ > 0), where q = P and X = Q: 𝔪(P) = P^{1/8}·[½𝔥 − (2ix)^{1/2}Q^{−1/4}𝔐(Q)] with 𝔥 the integral. With (P;P²)∞ = √2·P^{1/24}Q^{1/24}(−Q;Q)∞ (§1): ½κ₊·(P;P²)∞·P^{1/8}·(−(2ix)^{1/2}Q^{−1/4}𝔐) = (−Q;Q)∞·𝔐, because ½·(−(ix)^{−1/2}Q^{5/24}P^{−1/6})·√2·P^{1/6}Q^{1/24}·(−√2(ix)^{1/2}Q^{−1/4}) = 1. So (a) reads 𝔰 + (−Q;Q)∞𝔐 = n₊ + ½κ₊s₀(−P) + (−Q;Q)∞𝔐 + ¼κ₊P^{1/8}(P;P²)∞𝔥. (c) ℳ·(G₁ − G)(−P) = ½E(Z)s^h(−P)·κ₊U₊ by E. Lemma P28 of v67 at w = −x: s^h(−P) = P^{1/6}(ix)^{1/2}θ₂(w)[𝔣(w)⁸ + 𝔣₁(w)⁸]/𝔣₂(w)⁴ and Z = −𝔣₂(w)^{−24}; with θ₂(w) = 2Q^{1/8}ψ(Q), 𝔣(w)⁸ + 𝔣₁(w)⁸ = Q^{−1/6}[(−Q^{1/2};Q)⁸∞ + (Q^{1/2};Q)⁸∞] and 𝔣₂(w) = √2·Q^{1/24}(−Q;Q)∞ this gives ½κ₊s^h(−P) = σ^h(Q) and the formula for Z. σ^h(0) = −½ ≠ 0 and Z has a simple pole at Q = 0, so E(Z)σ^h is bounded near Q = 0 only if E is bounded near ∞, that is constant (Liouville). ∎
+
+*Remarks.*
+
+1. **(b) is S2 at the cusp 1.** Theorem 52 of v66 writes the free component of the pair's own kernel integrals as ½s₀(R) − ½ρ₊s₀(P) plus a multiple of a Mordell integral. (b) is the same statement for the kernel integrals of ψ₁\*, ψ₀\*: a sum of tails in each of the two variables and a Mordell integral, with no mock theta function.
+2. **Where the growth of W at R = −1 is.** By (a), W(−P) = (2/κ₊)·(X − n₊) with 2/κ₊ = −2(ix)^{1/2}Q^{−5/24}P^{1/6}. On the radius, x = −iπ/ε, Theorem 62 (a) of v71 gives |n₊ − X| = ½|κ₊|·W between c·ε^{κ}·Q^{11/60} and C·ε^{−κ}·Q^{11/60}, and X = O(Q). So n₊ decays like Q^{11/60} up to powers of ε, and the quotient W·e^{−π²/(20ε)} is a function of ε with the expansion 1 − 0.350ε + … times the constant (numerics of §5), not a series in Q. An expansion of n₊ by steepest descent would give the constant √2ϕ/5^{1/4} of v71 and this series; not done.
+3. **(c) against Theorem 54.** Theorem 54 of v67 selects W by its growth at R = −1 among all E. Here the condition is on the other side of the law: regularity of X at Q = 0 leaves the constants E, and X(0) = 0 removes them. A constant E ≠ 0 changes W by a multiple of s^h, which grows like Q^{−5/24} at this cusp, but changes X only by the power series E·σ^h.
 
 ---
 
