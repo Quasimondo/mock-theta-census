@@ -12,6 +12,6 @@ else:
     z0 = -2*I*pi/3; V0, V1, A, a = series(z0, [(2, 0)], [z0*z0/2, z0, acb(1)/2], N, prec=prec)
 out = {'V0': [V0.real.mid().str(60, radius=False), V0.imag.mid().str(60, radius=False)],
        'A': [A.real.mid().str(60, radius=False), A.imag.mid().str(60, radius=False)],
-       'a': [[x.real.mid().str(120, radius=False), x.imag.mid().str(120, radius=False), x.rad().str(3)] for x in a]}
+       'a': [[x.real.mid().str(320, radius=False), x.imag.mid().str(320, radius=False), x.rad().str(3)] for x in a]}
 json.dump(out, open(f'coeffs_{which}_{N}.json', 'w'))
-print(which, N, 'rel. error of a_N:', float((a[-1].rad()/abs(a[-1])).mid()) if True else '')
+print(which, N, prec, "max relative radius:", max(float((x.rad()/abs(x)).mid()) for x in a[1:]))

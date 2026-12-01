@@ -1,0 +1,16 @@
+exact to Q^40:
+ P37  (nu0, -Q nu1) = (Q;Q^2) U+ : True True
+ P38  Y_0 = Y_1 - Q Y_2 for nu, Upsilon: True True ; for Psi the source Y_0 - Y_1 + Q Y_2 = [-2, -2, -2, -4, -4, -6]
+ P38  nu0 Ups1 - nu1 Ups0 = (Q;Q)          : True
+ P38  nu0 Psi1 - nu1 Psi0 = (-Q;Q)(1 + 2 Lam): True
+ P38  Ups0 Psi1 - Ups1 Psi0 = 2 (-Q;Q) S     : True
+ P39  k = -(-Q;Q) Lam  (to Q^20): True
+ U    Ups0 = -(Q^2;Q^2) Q^(1/4) ho, Ups1 = (Q^2;Q^2) h'e : True True
+ Y = (-Q;Q)(1/2 + Lam)  (to Q^20): True
+ phi_ev = [1, 24, 24, 96, 24]  (claimed 1, 24, 24, 96, ...)
+ Thm 66  X = S/(Q^2;Q^2) + (Q;Q^2)^2/2 [m(Q) - phi_ev/(4(Q;Q)^3)]  (to Q^20): True   X = [0, -3, -9, -24, -53, -114, -228, -432]
+ Prop L / item 3: |M(X) - m(1, X^2, X)| at X = (0.3+0.2j): 8.13e-31
+ Prop L / item 3: |M(X) - m(1, X^2, X)| at X = (-0.25+0.4j): 1.33e-31
+ P40  |m(-1,q,-z) + m(-1,q,z)| at q = (0.2+0.1j): 2.03e-31
+ P40  |m(-1,q,-z) + m(-1,q,z)| at q = (-0.3+0.25j): 3.5e-31
+ second form of X at Q = (0.15+0.1j): |sum_k ... - X| = 6.11e-23 (X from the series of Theorem 66 to Q^40)

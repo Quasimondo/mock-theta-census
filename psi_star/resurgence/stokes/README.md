@@ -26,3 +26,14 @@
 - more coefficients (N ≈ 300; about an hour at this cost, longer than a foreground run here);
 - a conformal map that opens the cross cuts;
 - or the trans-series fit of [GGM] (48) at finite ħ, which avoids resolving the singularities.
+
+## Running the long computation locally
+
+Needs Python 3 with `python-flint` and `mpmath` (`pip install python-flint mpmath`). In this folder:
+
+```bash
+python3 gen_coeffs.py tmin 300 2000    # psi_1*'s saddle, 300 coefficients (about an hour)  -> coeffs_tmin_300.json
+python3 gen_coeffs.py 41 300 2000      # control, 4_1 at u = 0 (can run in parallel)          -> coeffs_41_300.json
+```
+
+Each prints the largest relative error radius of the coefficients at the end; it should be far below 1e-100. Commit the two JSON files (about 200 kB each) or send them; the analysis (`tower.py`, `borel_pade.py`) runs here.
