@@ -1,0 +1,36 @@
+1. Vol3, even r: the surgery sum by parities of the colours on (A, B, meridian of B); only the nonzero ones are listed
+   r = 8: (0, 0, 0): (-0.4252150474 + 0.6363792903j);  (1, 0, 0): (-0.4252150474 - 0.6363792903j);   sum - full invariant: 2.36e-30
+   r = 10: (0, 0, 0): 2.618033989;  (1, 0, 0): -4.253254042;   sum - full invariant: 6.51e-30
+   r = 12: (0, 0, 0): (0.319722569 + 2.428534018j);  (1, 0, 0): (0.319722569 - 2.428534018j);   sum - full invariant: 4.11e-29
+   r = 14: (0, 0, 0): 1.939001075;  (1, 0, 0): 2.431430443;   sum - full invariant: 7.48e-29
+   r = 16: (0, 0, 0): (2.541893604 + 5.135305855j);  (1, 0, 0): (2.541893604 - 5.135305855j);   sum - full invariant: 2.0e-29
+2. the two refined invariants against the calibrated form  (q - 1)^h T = a1 A^s1 + a2 A^s2 F(z; zeta), zeta = +-A^e (e = +-2, +-4),
+   z = +-A^k (|k| <= 8), |s1|, |s2| <= 16, the same (s1, s2) for all r of a set; smallest value of the largest relative residual
+   r in (10, 14, 22), parities (0, 0, 0): h = 0: 0.53;  h = 1: 0.70
+   r in (10, 14, 22), parities (1, 0, 0): h = 0: 0.54;  h = 1: 0.71
+   r in (8, 16, 20), parities (0, 0, 0): h = 0: 0.67;  h = 1: 0.62
+   r in (8, 16, 20), parities (1, 0, 0): h = 0: 0.67;  h = 1: 0.64
+3. odd r.  The regularised value against the radial limit of psi_1* = F(-1; q) at q = e^{4 pi i/r} e^{-eps}:
+   r = 5: |radial - S_r/3|: eps = 1/200: 0.0172, eps = 1/800: 0.00419, eps = 1/3200: 0.00104
+   r = 7: |radial - S_r/3|: eps = 1/200: 0.04, eps = 1/800: 0.00965, eps = 1/3200: 0.00239
+   control of the SO(3) code: the Poincare sphere W(-1; -1), SO(3) against the full invariant at the same q (r = 5, 7, 9, 11): 1.53e-29
+   SO(3) invariant of Vol3 and the family at q = e^{2 pi i j/r};  V/(4 pi) = 0.0807665 , V/(2 pi) = 0.161533
+     r    SO(3), j = 1    log|psi_1*|, j = 1    SO(3), j = 2    log|SO(3)| - rV/(4 pi) - (3/2) log r    log|psi_1*|, j = 2
+     11      4.3578723       1.238649       7.71695272     -2.44185       1.034672
+     21   (-18.308402 + 7.40145e-28j)       3.196769   (-33.9059031 - 1.41819838e-27j)     -2.73929       1.970964
+     31   (-21.456652 - 5.7013513e-26j)       5.012278   (136.518875 - 8.71239329e-27j)     -2.73828       2.998301
+     41   (34.110373 + 1.7211001e-23j)       6.765578   (-452.078074 - 5.67938846e-25j)     -2.76793       3.918374
+   the family alone at the principal root, increments of log|.| per unit of the order:
+     odd order 21 -> 41: psi_1*: 0.17844, psi_0*: 0.1774
+     odd order 41 -> 61: psi_1*: 0.17135, psi_0*: 0.17137
+     odd order 61 -> 81: psi_1*: 0.16858, psi_0*: 0.16858
+     even order 20 -> 40: psi_1*: 0.17866
+     even order 40 -> 60: psi_1*: 0.17156
+     even order 60 -> 80: psi_1*: 0.16868
+   the family near -1: log|F(z; Q)| at Q = -e^{2 pi i j/r} (order 2r, finite sums), z = -1 and z = -Q
+     j = 1: r = 21: 1.9443, 2.0434;  r = 41: 2.2613, 2.3701;  r = 61: 2.4491, 2.5362;  r = 81: 2.5982, 2.6448;  r = 101: 2.731, 2.7326
+     j = 2: r = 21: 2.3302, 2.5061;  r = 41: 2.2197, 2.2499;  r = 61: 2.7696, 2.9994;  r = 81: 2.5817, 2.5846;  r = 101: 2.9997, 3.2609
+4. SO(3)(Vol3) on Galois orbits, r = 11, 13, 17, 19, 23, against  a1 h^s1 + a2 h^s2 P F(z; Q),  h = q^(1/2) = q^((r+1)/2),
+   Q = h^e (regularised) or -h^e (finite sum), e = +-1, +-2, +-4, z = +-h^k (|k| <= 8), P from a list, T or (q - 1) T; control: the Poincare sphere
+   Poincare sphere W(-1; -1): smallest largest residual 1.4e-08  [(q - 1)^1 T, Q = h^-1, z = h^-1, P = 1, s1 = -2, s2 = -3]
+   Vol3: smallest largest residual 6.2e-01

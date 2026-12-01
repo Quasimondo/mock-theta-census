@@ -25,6 +25,7 @@ Labels: **literature (as read)**: taken from the papers through automated summar
    - **The closed manifold is Vol3 = m007(3, 1)**, the (−6, −3/2) filling of the Whitehead link ([GTY], as read; checked with SnapPy). Its Chern–Simons invariant is 0, a multiple of π²/12 as on our side; the trace of its second-shortest geodesic is e^{∓iπ/3}, the value of the Wilson loop at the saddle.
    - **Its Witten–Reshetikhin–Turaev invariants are not values of the family in any simple way.** They were computed with tested code (r ≤ 70; the log has r ≤ 30); they vanish for odd r and are real. Against 2358 candidates built from 𝔉 at roots of unity there is no proportionality over Galois orbits. A second scan uses the form of the one known case, the Poincaré sphere, where 1 + ψ₀(ζ) = ξ(ξ − 1)·I(ξ), ξ = ζ^{−2} (checked): among 43 surgeries on the Whitehead link it finds the Poincaré sphere and nothing else. So the identification that the physics supports is for the state integral at z = −q^{1/2} (the partition function of the theory of Vol3), not for ψ₁\* as a quantum invariant of Vol3 at roots of unity.
    - **The adjoint torsion of Vol3 is the one-loop term of the family (T6; verified numerically).** From the gluing equations (three surgery descriptions) the adjoint Reidemeister torsion of Vol3 is ±√−3. On our side, at z = −q^{1/2}, I ~ e^{−iπ/4}·τ^{−1/2}·e^{S₀/ħ} with S₀ = 5π²/12 − iV and τ = 𝒮″/X = √−3 at the saddle X = e^{−2πi/3} (ratio 0.9975 − 0.025i at b² = 0.03 + 0.015i, the difference linear in ħ). So volume, Chern–Simons invariant and torsion of Vol3 are the first three terms of the family's expansion. The same holds for the integrals with Gaussian coefficient 2 and 3 against the Weeks and Thurston manifolds, with 2τ in place of τ. In all three cases the one-loop term is the derivative of the saddle polynomial at the saddle (for Vol3: 2X + 1, the derivative of X² + X + 1), and the multiple of τ is 2/|H¹(M; ℤ/2)|: the handle-gluing rule of Benini–Gang–Pando Zayas (arXiv:1909.11612, as read), whose printed examples for Weeks, Thurston and a surgery with ℤ/2 in the homology are reproduced by the torsions computed here. By the same paper the two saddles X = e^{±2πi/3} are all the vacua for Vol3.
+   - **ψ₁\*, ψ₀\* are not refined or SO(3) invariants of Vol3 either, and growth explains why (T7).** The two refined invariants of Vol3 (one per class in H¹(M; ℤ/2)) and its SO(3) invariants at odd level were computed and scanned: no match (residuals above 0.5; the Poincaré sphere is found by the same scan). At q = e^{2πi/r} the family grows like e^{rV/(2π)}, where the invariants of a closed manifold are bounded by a power of r. That is the growth of a Kashaev invariant: ψ₁\* is a Kashaev-type sum with one q-factorial where the figure-eight knot has two.
 
 ---
 
@@ -165,6 +166,26 @@ Labels: **literature (as read)**: taken from the papers through automated summar
   A correction: an earlier version of this paragraph reported the prefactor of [GKY] (20), read through a summary, as |Hom|/N. [BGP] (2.34), (2.35) have N/|Hom| for the twisted index (and |Hom|/N for the superconformal index); with N/|Hom| the examples above come out as printed. I take the earlier reading to be an error of the summary; the printed page of [GKY] was not checked.
   Open: p divisible by 4, where a character is fixed by m → −m (not treated here).
 
+**T7. Refined and SO(3) invariants of Vol3 (done 1 Dec; negative, with a reason; `refined_vol3.py`).**
+
+- **Why.** The scans of T3 used the full invariant. Vol3 has H¹(M; ℤ/2) = ℤ/2, so the surgery sum splits by the parity of the colours (refined invariants; Kirby–Melvin, Blanchet, from memory), and for odd r there is the SO(3) invariant (all colours even), which depends on q = A⁴ only. The hyperbolic points of the family are the sign-twisted ones, so these were the candidates left.
+- **The pieces (verified).** Vol3 = W(−6; −2, −2): the Whitehead link with framing −6 on one component, −2 on the other and −2 on a meridian of the latter. The linking matrix is even; the admissible parities are (even, even, even) and (odd, even, even), odd on the component with framing −6. For r = 8, …, 16 these two sums are the only nonzero ones of the eight, and they add up to the full invariant (10⁻²⁹). For r ≡ 0 mod 4 they are complex conjugates; for r ≡ 2 mod 4 both are real. For odd r the full invariant vanishes (T3) and the SO(3) invariant does not; it is real.
+- **Scans (negative).**
+  - Each refined piece against the calibrated form of T3, for r ∈ {10, 14, 22} and for r ∈ {8, 16, 20}: smallest residual 0.53.
+  - The SO(3) invariant on the Galois orbits for r = 11, 13, 17, 19, 23 against a₁h^{s₁} + a₂h^{s₂}·P·𝔉(z; Q), h = q^{1/2}, Q = ±h^e (e = ±1, ±2, ±4), z = ±h^k, P from a short list, T or (q − 1)T: smallest residual 0.62. Control: the same scan finds the Poincaré sphere (1.4·10⁻⁸), through the regularised value of ψ₀ at the odd-order root q^{−1/2}.
+  - The regularised value: at Q of odd order r and z^r = ±1 the terms satisfy a_{n+r} = 2z^r·a_n, and S_r/(1 − 2z^r) is the radial limit (ψ₁\* at e^{4πi/r}, r = 5, 7: the difference is 10⁻³ at ε = 1/3200 and linear in ε).
+- **The reason is growth (verified numerically; the general bound from memory).**
+
+  | | at q → 1: e^{2πi/r} | at the second root e^{4πi/r} | near −1: −e^{2πij/r} |
+  |---|---|---|---|
+  | ψ₁\*, ψ₀\* | exponential: log grows by 0.1787, 0.1714, 0.1686 per unit (order 20 → 80), tending to V/(2π) = 0.1615; fits r^{1/2}e^{rV/(2π)} | exponential, rate V/(4π) | no exponential growth (log between 1.9 and 3.3 for r = 21, …, 101, j = 1, 2) |
+  | SO(3) invariant of Vol3 | no exponential growth: 4.36, −18.3, −21.5, 34.1 for r = 11, 21, 31, 41 | exponential: log\|·\| = rV/(4π) + (3/2)log r − 2.74 (r = 21, 31, 41: −2.739, −2.738, −2.768), sign −(−1)^{(r−1)/2} | |
+
+  A unitary theory is bounded polynomially in r at the principal root (by the Heegaard genus; from memory); this covers the SU(2), the SO(3) and the refined invariants of every closed manifold. The second row at e^{4πi/r} is the growth of the Chen–Yang volume conjecture with the volume of Vol3 (observed here for r ≤ 41).
+  So an identity compatible with the Galois action cannot hold: with a substitution ζ = q^e the family is exponentially large at the principal root where the invariant is not, for any closed manifold; with ζ = −q^e the family stays bounded by a power at the second root where the invariant of Vol3 is exponentially large. For Ramanujan's ψ₀ (the Lee–Yang point z = q) there is no such obstruction, and there the Poincaré sphere is found.
+- **What kind of object ψ₁\* is (a remark).** Exponential growth at the principal root with rate vol/(2π) is the growth of Kashaev's invariant of a cusped manifold. Here the volume is V = 1.01494, that of one regular ideal tetrahedron. Kashaev's invariant of 4₁ is Σ_n |(q;q)_n|² = Σ_n (−1)ⁿq^{−n(n+1)/2}(q;q)_n², with two q-factorials and volume 2V; ψ₁\* = Σ_n (−1)ⁿq^{n(n+1)/2}(−q;q)_n has one. This is "one copy, of which 4₁ is two" at roots of unity, and it agrees with the observation of the knot thread that ψ₁\*(e^{2πi/X}) grows like J_N(4₁) at N = X/2. The cusped manifold made of one regular ideal tetrahedron is the Gieseking manifold, non-orientable and double covered by the complement of 4₁ (from memory). Whether ψ₁\* is an invariant of it in an established sense I do not know.
+- **Where this leaves the question.** Vol3 is the manifold of the state integral: volume, Chern–Simons invariant and torsion (T6). The values of ψ₁\*, ψ₀\* at roots of unity are not Witten–Reshetikhin–Turaev invariants of Vol3, refined or not, nor of another closed manifold under the substitutions above; they are of Kashaev type.
+
 ## 5. Checks done here
 
 | check | result |
@@ -192,10 +213,13 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 | T6: 4₁(5): H·X^{−2} = 2τ at all four characters | 10⁻⁴⁰ |
 | T6: Σ (2τ)^{g−1}, g = 0, 2, 3, 4, p = 5, 7, 9, 11; Σ τ^{g−1} over ℤ/2-orbits, p = 6, 10 | integers to 14 digits |
 | T6: the examples of [BGP]: 4₁(5) (indices 0, 4, −1, 65, −97; product 283), Weeks (w³ − 3w² − 23), 4₁(6) (0, 3, 6, 36, 39 up to sign) | reproduced; w = ∓H·X^{−2} at z = −1/X to 10⁻⁴⁰ |
+| T7: Vol3, r = 8, …, 16: nonzero parity sums; their sum against the full invariant | (0,0,0) and (1,0,0) only; 10⁻²⁹ |
+| T7: scans of the refined pieces and of the SO(3) invariant | ≥ 0.53; ≥ 0.62; the Poincaré sphere: 1.4·10⁻⁸ |
+| T7: growth at e^{2πi/r}, e^{4πi/r}, −e^{2πij/r} | table in T7 |
 
 ## Scripts
 
-`psi_star/tmin/index_tmin.py [order]`, `bilateral.py`, `map_check.py` (T1), `halfindex.py` (T4), `vol3_snappy.py` (T3; needs SnapPy), `wrt_whitehead.py [rmax]` and `wrt_scan.py` with `wrt_lib.py`, `tl_bracket.py` (T3), `torsion_gluing.py` (T6; needs SnapPy), `one_loop_check.py` and `twisted_index_41.py [snappy]` (T6); each with its log `*_log.txt`; `psi_star/tmin/README.md`.
+`psi_star/tmin/index_tmin.py [order]`, `bilateral.py`, `map_check.py` (T1), `halfindex.py` (T4), `vol3_snappy.py` (T3; needs SnapPy), `wrt_whitehead.py [rmax]` and `wrt_scan.py` with `wrt_lib.py`, `tl_bracket.py` (T3), `torsion_gluing.py` (T6; needs SnapPy), `one_loop_check.py` and `twisted_index_41.py [snappy]` (T6), `refined_vol3.py` (T7); each with its log `*_log.txt`; `psi_star/tmin/README.md`.
 
 ## Independent check (Claude Opus, 30 Nov 2026)
 
