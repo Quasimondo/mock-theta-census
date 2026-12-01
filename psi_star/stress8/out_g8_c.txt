@@ -1,0 +1,10 @@
+
+(c) the other rows of Theorem 62 on the radii: m(-R) at +1 against -(1/4)(pi/eps)^{1/2} e^{-eps/8} e^{pi^2/(8 eps)};
+    m(-R) at -1 in (0, 1); omega(-R) at +1 in (0, 1 + (pi/(8 eps))^{1/2}); eps log omega(-R) at -1 -> pi^2/12 = 0.822;
+    eps log phi0, phi1 at +1 -> pi^2/120 = 0.0822; phi0, phi1 at -1 -> 1, -1
+   eps = 0.2      m(-R)/pred at +1: 0.998017168442 m(-R) at -1: 0.47615742   omega(-R) at +1: 0.365423   (bound 2.401) eps log omega at -1: 0.984431  eps log phi0, phi1 at +1: 0.306521, 0.166193  phi0, phi1 at -1: 0.88118139, -0.7489328
+   eps = 0.1      m(-R)/pred at +1: 0.999996975329 m(-R) at -1: 0.48780026   omega(-R) at +1: 0.348763   (bound 2.982) eps log omega at -1: 0.932176  eps log phi0, phi1 at +1: 0.232641, 0.174356  phi0, phi1 at -1: 0.92727308, -0.84945066
+   eps = 0.05     m(-R)/pred at +1: 0.99999999999  m(-R) at -1: 0.49382655   omega(-R) at +1: 0.340895   (bound 3.802) eps log omega at -1: 0.892988  eps log phi0, phi1 at +1: 0.176586, 0.150617  phi0, phi1 at -1: 0.95837409, -0.91506124
+   eps = 0.025    m(-R)/pred at +1: 1.0            m(-R) at -1: 0.49689433   omega(-R) at +1: 0.337076   (bound 4.963) eps log omega at -1: 0.865975  eps log phi0, phi1 at +1: 0.138536, 0.126195  phi0, phi1 at -1: 0.97738585, -0.95426911
+   eps = 0.0125   m(-R)/pred at +1: 1.0            m(-R) at -1: 0.49844236   omega(-R) at +1: 0.335195   (bound 6.605) eps log omega at -1: 0.848449  eps log phi0, phi1 at +1: 0.114765, 0.108686  phi0, phi1 at -1: 0.988144, -0.97614887
+   eps = 0.00625  m(-R)/pred at +1: 1.0            m(-R) at -1: 0.49921997   omega(-R) at +1: 0.334262   (bound 8.927) eps log omega at -1: 0.837598  eps log phi0, phi1 at +1: 0.100673, 0.0976494  phi0, phi1 at -1: 0.99391795, -0.98779912

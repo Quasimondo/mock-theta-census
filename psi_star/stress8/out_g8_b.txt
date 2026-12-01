@@ -1,0 +1,15 @@
+
+(b) W at R = +1: delta = |W(e^{-eps})/(rho+/4) - 1| against e^{-1.1/eps} (v71 Thm 62): -eps log delta
+   eps = 2.0    delta = 0.959847     -eps log delta = 0.081963203  -eps log(delta/sqrt(eps)) = 0.77511038   (pi^2/6 = 1.6449)
+   eps = 1.5    delta = 0.613504     -eps log delta = 0.73285347   -eps log(delta/sqrt(eps)) = 1.0369523    (pi^2/6 = 1.6449)
+   eps = 1.0    delta = 0.265829     -eps log delta = 1.3249022    -eps log(delta/sqrt(eps)) = 1.3249022    (pi^2/6 = 1.6449)
+   eps = 0.7    delta = 0.0892813    -eps log delta = 1.6911742    -eps log(delta/sqrt(eps)) = 1.566338     (pi^2/6 = 1.6449)
+   eps = 0.5    delta = 0.0171523    -eps log delta = 2.032812     -eps log(delta/sqrt(eps)) = 1.8595252    (pi^2/6 = 1.6449)
+   eps = 0.35   delta = 0.000929977  -eps log delta = 2.4431228    -eps log(delta/sqrt(eps)) = 2.2594039    (pi^2/6 = 1.6449)
+   eps = 0.25   delta = 0.000837416  -eps log delta = 1.7712974    -eps log(delta/sqrt(eps)) = 1.5980106    (pi^2/6 = 1.6449)
+   eps = 0.18   delta = 8.74366e-5   -eps log delta = 1.6820274    -eps log(delta/sqrt(eps)) = 1.5276955    (pi^2/6 = 1.6449)
+   eps = 0.12   delta = 1.77023e-7   -eps log delta = 1.8656384    -eps log(delta/sqrt(eps)) = 1.7384226    (pi^2/6 = 1.6449)
+   eps = 0.08   delta = 6.18723e-10  -eps log delta = 1.6962691    -eps log(delta/sqrt(eps)) = 1.5952399    (pi^2/6 = 1.6449)
+   eps = 0.05   delta = 1.2621e-15   -eps log delta = 1.7153       -eps log(delta/sqrt(eps)) = 1.6404067    (pi^2/6 = 1.6449)
+   eps = 0.03   delta = 5.52358e-26  -eps log delta = 1.7447456    -eps log(delta/sqrt(eps)) = 1.6921472    (pi^2/6 = 1.6449)
+   eps = 0.02   delta = 4.6751e-37   -eps log delta = 1.6730679    -eps log(delta/sqrt(eps)) = 1.6339477    (pi^2/6 = 1.6449)

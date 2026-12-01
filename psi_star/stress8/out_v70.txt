@@ -1,0 +1,10 @@
+v70 search: the homogeneous laws, 30 digits, 42 points
+   (H_F): 84 equations, 44 unknowns; smallest singular values: 1.83e-15, 1.12e-5, 4.64e-5, 0.000162, 0.000682
+      null vector, leading coefficients / that of B1: A1 (3.0 - 2.567440362e-28j), A2 (1.0 + 1.837247565e-28j), B1 (1.0 + 0.0j), B2 (2.0 + 1.522018134e-27j)
+      next coefficients: A1: (2.0 + 1.1840856e-26j), (3.0 - 4.6090274e-25j), (1.0000002 + 1.7569006e-23j)  B2: (1.0 - 2.5742833e-26j), (1.0 + 4.7409325e-25j), (-1.7915382e-7 - 7.7616093e-24j)
+   (H_Psi): 84 equations, 44 unknowns; smallest singular values: 1.83e-15, 1.12e-5, 4.64e-5, 0.000162, 0.000682
+      null vector, leading coefficients / that of B1: A1 (3.0 - 2.567440362e-28j), A2 (1.0 + 1.837247565e-28j), B1 (1.0 + 0.0j), B2 (-2.0 - 1.522018134e-27j)
+      next coefficients: A1: (2.0 + 1.1840856e-26j), (3.0 - 4.6090274e-25j), (1.0000002 + 1.7569006e-23j)  B2: (-1.0 + 2.5742833e-26j), (-1.0 - 4.7409325e-25j), (1.7915382e-7 + 7.7616093e-24j)
+   (H_F), larger truncation: 84 equations, 56 unknowns; smallest singular values: 3.74e-20, 4.74e-8, 2.53e-7, 1.02e-6, 5.22e-6
+      null vector, leading coefficients / that of B1: A1 (3.0 + 1.684753007e-26j), A2 (1.0 - 1.571618935e-26j), B1 (1.0 + 0.0j), B2 (2.0 - 1.229980265e-25j)
+      next coefficients: A1: (2.0 - 6.4960426e-25j), (3.0 + 1.996556e-23j), (1.0 - 6.4191178e-22j)  B2: (1.0 + 2.0808779e-24j), (1.0 - 4.0263257e-23j), (-2.6678898e-10 + 7.1565346e-22j)

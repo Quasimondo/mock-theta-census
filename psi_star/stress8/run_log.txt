@@ -1,0 +1,151 @@
+=== Priority 1: the law at the cusp 1 (s3.py) ===
+(a) S3, E and the components, 22 digits; J, I from my Theorem 37
+   x = (-2.3 - 0.1j) |Q| = 0.533 |P| = 0.942 |Psi| = 0.44     S3 1.53e-20  E+ 1.7e-22  E- 3.51e-22  E- with principal Q^{-1/4}: 2.0  X=X2 1.16e-22 Y=Y2 2.37e-23  63a: X 1.62e-20 Y 2.69e-20  [11 s]
+   x = (-0.4 - 0.1j) |Q| = 0.533 |P| = 0.158 |Psi| = 0.455    S3 9.31e-23  E+ 9.38e-23  E- 3.67e-23  X=X2 1.14e-22 Y=Y2 1.57e-23  63a: X 9.24e-23 Y 9.57e-23  [8 s]
+   x = (0.3 - 0.1j)  |Q| = 0.533 |P| = 0.043 |Psi| = 0.44     S3 9.34e-23  E+ 1.04e-22  E- 1.44e-22  X=X2 1.12e-22 Y=Y2 1.06e-23  63a: X 3.79e-23 Y 6.8e-23  [8 s]
+   x = (1.7 - 0.1j)  |Q| = 0.533 |P| = 0.897 |Psi| = 0.44     S3 1.86e-20  E+ 1.28e-22  E- 1.1e-22  E- with principal Q^{-1/4}: 2.0  X=X2 4.47e-23 Y=Y2 1.06e-23  63a: X 2.26e-20 Y 3.05e-20  [9 s]
+   x = (-2.3 - 0.5j) |Q| = 0.043 |P| = 0.753 |Psi| = 0.103    S3 1.42e-21  E+ 5.88e-23  E- 2.56e-22  E- with principal Q^{-1/4}: 2.0  X=X2 1.1e-22 Y=Y2 1.34e-23  63a: X 1.23e-21 Y 5.93e-22  [9 s]
+   x = (-0.4 - 0.5j) |Q| = 0.043 |P| = 0.022 |Psi| = 0.0968   S3 3.82e-23  E+ 4.82e-23  E- 4.38e-22  X=X2 8.28e-23 Y=Y2 0.0  63a: X 4.0e-23 Y 1.48e-23  [8 s]
+   x = (0.3 - 0.5j)  |Q| = 0.043 |P| = 0.010 |Psi| = 0.103    S3 4.01e-23  E+ 3.71e-23  E- 3.89e-22  X=X2 9.27e-23 Y=Y2 1.34e-23  63a: X 1.89e-23 Y 2.72e-23  [7 s]
+   x = (1.7 - 0.5j)  |Q| = 0.043 |P| = 0.606 |Psi| = 0.103    S3 3.31e-22  E+ 1.06e-22  E- 2.26e-22  E- with principal Q^{-1/4}: 2.0  X=X2 7.46e-23 Y=Y2 1.34e-23  63a: X 1.94e-22 Y 1.07e-22  [8 s]
+   x = (-2.3 - 2.0j) |Q| = 0.000 |P| = 0.508 |Psi| = 8.72e-6  S3 2.79e-19  E+ 1.09e-22  E- 2.75e-19  E- with principal Q^{-1/4}: 2.0  X=X2 6.81e-19 Y=Y2 0.0  63a: X 3.93e-19 Y 2.25e-22  [8 s]
+   x = (-0.4 - 2.0j) |Q| = 0.000 |P| = 0.221 |Psi| = 8.72e-6  S3 7.51e-20  E+ 9.17e-23  E- 1.14e-18  X=X2 4.58e-19 Y=Y2 0.0  63a: X 8.87e-20 Y 4.08e-23  [8 s]
+   x = (0.3 - 2.0j)  |Q| = 0.000 |P| = 0.215 |Psi| = 8.72e-6  S3 4.66e-19  E+ 5.58e-23  E- 6.03e-19  X=X2 6.4e-20 Y=Y2 5.05e-29  63a: X 2.86e-19 Y 2.6e-23  [8 s]
+   x = (1.7 - 2.0j)  |Q| = 0.000 |P| = 0.402 |Psi| = 8.72e-6  S3 1.27e-20  E+ 1.13e-22  E- 4.97e-19  E- with principal Q^{-1/4}: 2.0  X=X2 4.91e-19 Y=Y2 5.05e-29  63a: X 1.82e-19 Y 5.74e-23  [8 s]
+
+
+(a2) the same with J, I by direct quadrature along b L* (second method), 22 digits
+   x = (0.3 - 0.6j)  |Q| = 0.023 |P| = 0.015 |Psi| = 0.0563   S3 2.39e-22  E+ 3.34e-23  E- 3.4e-22  X=X2 2.31e-22 Y=Y2 1.33e-23  63a: X 1.64e-22 Y 6.66e-24  [61 s]
+   x = (-2.3 - 0.5j) |Q| = 0.043 |P| = 0.753 |Psi| = 0.103    S3 1.31e-21  E+ 5.66e-23  E- 4.14e-22  E- with principal Q^{-1/4}: 2.0  X=X2 1.1e-22 Y=Y2 1.34e-23  63a: X 1.12e-21 Y 4.77e-22  [333 s]
+
+
+(a3) the row Im x = -2 at 32 digits
+   x = (-2.3 - 2.0j) S3 3.44e-28  E- 2.92e-29  X=X2 2.06e-29
+   x = (-0.4 - 2.0j) S3 7.34e-30  E- 1.05e-29  X=X2 2.74e-29
+
+
+(b) periodicity below the axis (not formal, v72 §3 Remark 1)
+   x = (0.3 - 0.6j)  Psi(x+1) - Psi(x): 3.18e-22   Psi(x+2) - Psi(x): 2.85e-22
+   x = (-2.3 - 0.5j) Psi(x+1) - Psi(x): 1.46e-21   Psi(x+2) - Psi(x): 1.16e-21
+   x = (1.7 - 0.1j)  Psi(x+1) - Psi(x): 8.45e-20   Psi(x+2) - Psi(x): 1.75e-19
+   x = (-0.4 - 2.0j) Psi(x+1) - Psi(x): 3.45e-19   Psi(x+2) - Psi(x): 2.37e-19
+
+
+(c) Fourier coefficients of 2 Psi from 64 points on Im x = -0.15 (|Q| = 0.390), against the exact series to Q^30
+   (64 evaluations, 746 s)
+   2Psi1: n=-3: 2.537518832e-16 (exact 0, diff 2.5e-16); n=-1: 3.617842935e-16 (exact 0, diff 3.6e-16); n=0: 4.28703395e-16 (exact 0, diff 4.3e-16); n=1: -5.0 (exact -5, diff 5.1e-16); n=13: 3488.0 (exact 3488, diff 1.7e-15); n=16: 35056.0 (exact 35056, diff 9.2e-16); n=17: 63408.0 (exact 63408, diff 2.5e-16); n=20: 299124.0 (exact 299124, diff 4.3e-15); n=24: 1718178.0 (exact 1718178, diff 1.8e-14); n=28: 7871252.0 (exact 7871252, diff 9.2e-13); n=30: 15835748.0 (exact 15835748, diff 5.6e-12)
+   2Psi1: largest relative difference over n = -3 .. 30: 4.3e-16
+   2Psi0: n=-3: -3.46714262e-16 (exact 0, diff 3.5e-16); n=-1: -5.508183338e-16 (exact 0, diff 5.5e-16); n=0: -6.910942244e-16 (exact 0, diff 6.9e-16); n=1: 1.0 (exact 1, diff 8.6e-16); n=13: 15696.0 (exact 15696, diff 1.0e-14); n=16: 51570.0 (exact 51570, diff 1.8e-14); n=17: 73275.0 (exact 73275, diff 2.2e-14); n=20: 183968.0 (exact 183968, diff 3.7e-14); n=24: 421970.0 (exact 421970, diff 7.7e-14); n=28: 108768.0 (exact 108768, diff 5.7e-13); n=30: -1241580.0 (exact -1241580, diff 4.5e-12)
+   2Psi0: largest relative difference over n = -3 .. 30: 8.6e-16
+   exact 2Psi1 to Q^30: [0, -5, -16, -41, -82, -153, -260, -396, -550, -679, -654, -266, 878, 3488, 8672, 18238, 35056, 63408, 109764, 183724, 299124, 475884, 742334, 1138075, 1718178, 2558588, 3762756, 5470814, 7871252, 11215244, 15835748]
+   exact 2Psi0 to Q^30: [0, 1, 6, 21, 64, 150, 326, 655, 1230, 2196, 3778, 6258, 10046, 15696, 23882, 35485, 51570, 73275, 101866, 138526, 183968, 238160, 299514, 363646, 421970, 459236, 449910, 353694, 108768, -377699, -1241580]
+True
+
+
+(d) Lemma P41 and the route of Proposition U (22 digits). SI = (c_a I(a/b))_a from my Theorem 37, resolved in the
+    frame: SI+ against -kappa+ B1(-P)/2 and SI- against kappa- A1(-P)/2 (Theorem 64, column 2); 'route': SI- against
+    P0 b C'' (v1)- with C'' from my Theorem 37's own P-series and v1 from the Upsilon q-series; 'U': v1 against
+    -i Q^{-1/8} (Q^2;Q^2) U- (the q-series identity, numerically); (i): N against P0 b {A n + r0 v0 + C v1}; (iii): five values
+   x = (0.3 - 0.6j)  SI+ 6.74e-23  SI- 7.38e-23  route 5.79e-23  (v1)+/(v1)- 8.75e-25  U 8.94e-23  (ii) 1.27e-23  (i) 7.03e-24  P37 2.63e-23  (iii) 8.57e-23, 2.41e-24, 9.29e-24, 1.97e-23, 6.45e-23  [8 s]
+   x = (-2.3 - 0.5j) SI+ 4.06e-23  SI- 1.36e-22  route 1.36e-22  (v1)+/(v1)- 4.03e-25  U 5.16e-23  (ii) 2.27e-23  (i) 2.06e-23  P37 3.26e-24  (iii) 3.09e-23, 6.23e-22, 4.27e-23, 4.37e-23, 8.27e-24  [9 s]
+   x = (1.7 - 0.1j)  SI+ 7.57e-23  SI- 7.5e-23  route 1.29e-22  (v1)+/(v1)- 6.7e-24  U 7.82e-24  (ii) 8.04e-23  (i) 2.28e-22  P37 2.26e-23  (iii) 1.99e-22, 4.36e-20, 2.78e-22, 2.11e-22, 1.05e-22  [10 s]
+   x = (-0.4 - 2.0j) SI+ 1.3e-22  SI- 9.6e-23  route 2.35e-23  (v1)+/(v1)- 3.05e-29  U 1.2e-23  (ii) 2.05e-23  (i) 2.76e-23  P37 5.05e-29  (iii) 2.39e-23, 7.19e-23, 6.95e-23, 2.5e-23, 2.71e-23  [9 s]
+   x = (0.3 - 0.1j)  SI+ 2.97e-23  SI- 5.94e-23  route 4.43e-23  (v1)+/(v1)- 1.71e-23  U 1.75e-23  (ii) 5.67e-23  (i) 6.59e-23  P37 2.03e-23  (iii) 2.49e-23, 5.75e-23, 2.69e-23, 6.14e-23, 1.36e-23  [9 s]
+
+
+(e) Theorem 63 (b): n+ = s - kappa+ s0(-P)/2 - kappa+ P^{1/8} (P;P^2) int e^{pi i y^2/(2x)}/cosh(pi y) dy/4;
+    (c): sigma^h = kappa+ s^h(-P)/2, Z = -2^{-12} Q^{-1} (-Q;Q)^{-24}, and X1 = X + E(Z) sigma^h from the law itself
+   x = (0.3 - 0.6j)  (b) 1.61e-22  sigma^h 2.24e-22  Z 1.76e-21  E=Z^2: X1 1.99e-22 Y1 5.36e-23  E=e^Z: X1 2.69e-22 Y1 7.66e-23  E=3: X1 2.7e-22 Y1 1.64e-22
+   x = (-2.3 - 0.5j) (b) 1.26e-21  sigma^h 1.9e-22  Z 2.42e-22  E=Z^2: X1 1.24e-21 Y1 4.69e-22  E=e^Z: X1 4.03e-22 Y1 4.23e-22  E=3: X1 2.73e-22 Y1 4.22e-22
+   x = (1.7 - 0.1j)  (b) 8.34e-20  sigma^h 7.25e-7  Z 5.84e-21  E=Z^2: X1 2.26e-20 Y1 3.06e-20  E=e^Z: X1 2.15e-20 Y1 3.06e-20  E=3: X1 1.96e-20 Y1 3.06e-20
+   x = (-0.4 - 2.0j) (b) 4.45e-23  sigma^h 2.61e-22  Z 1.08e-21  E=Z^2: X1 1.69e-22 Y1 6.37e-19  E=e^Z: X1 1.63e-22 Y1 1.0  E=3: X1 1.97e-22 Y1 3.58e-22
+   pole at Q = 0: |Z^d sigma^h| |Q|^d as Im x -> -inf (x = 0.3 - iy)
+      y = 1: d=1 0.00012209632  d=2 3.0225404e-8  (2^{-12d}/2 = 0.00012207, 2.98023e-8); sigma^h(Q) = (-0.49271383 + 0.022146829j)
+      y = 2: d=1 0.00012207018  d=2 2.9803061e-8  (2^{-12d}/2 = 0.00012207, 2.98023e-8); sigma^h(Q) = (-0.49998653 + 4.145806e-5j)
+      y = 3: d=1 0.00012207031  d=2 2.9802324e-8  (2^{-12d}/2 = 0.00012207, 2.98023e-8); sigma^h(Q) = (-0.49999997 + 7.7420899e-8j)
+      y = 4: d=1 0.00012207031  d=2 2.9802322e-8  (2^{-12d}/2 = 0.00012207, 2.98023e-8); sigma^h(Q) = (-0.5 + 1.445791e-10j)
+
+
+(f) the defect of v72 §3 Remark 1: D = M(x+1) - M(x) M(sigma), d = N(x+1) - N(x) - M(x) N(sigma), sigma = -1 - 1/x;
+    N(sigma), M(sigma) of the pair from my round-4 quadratures (h_block) and, second, from my Theorems 37, 38 (round 6b)
+   x = (0.3 - 0.6j)  sigma = (-1.667 - 1.333j) round 4: |det D| 2.6e-24 |D V+| 4.0e-23 |D V-| 0.053 |D G + d| 1.2e-23  |  Thm 37/38: |det D| 1.6e-24 |D V+| 2.4e-23 |D V-| 0.053 |D G + d| 6.1e-24
+   x = (-0.4 - 0.7j) sigma = (-0.3846 - 1.077j) round 4: |det D| 4.5e-24 |D V+| 1.5e-23 |D V-| 0.0478 |D G + d| 1.2e-23  |  Thm 37/38: |det D| 1.7e-23 |D V+| 5.4e-23 |D V-| 0.0478 |D G + d| 1.5e-23
+   x = (-2.3 - 0.5j) sigma = (-0.5848 - 0.09025j) round 4: |det D| 8.2e-24 |D V+| 7.2e-23 |D V-| 0.097 |D G + d| 3.4e-23  |  Thm 37/38: |det D| 1.4e-23 |D V+| 1.3e-22 |D V-| 0.097 |D G + d| 6.0e-23
+   x = (1.7 - 0.4j)  sigma = (-1.557 - 0.1311j) round 4: |det D| 3.3e-24 |D V+| 2.8e-23 |D V-| 0.116 |D G + d| 2.3e-22  |  Thm 37/38: |det D| 3.8e-24 |D V+| 5.0e-23 |D V-| 0.116 |D G + d| 2.7e-22
+
+
+(g) Theorem 64 Step 1, Proposition Q (ii): I(a'/b; x) (my Theorem 37, below) = I(a'/b; x* = 1/x) (round-4 quadrature,
+    above the axis; b* = 1/b, a' x*/b* = a'/b)
+   x = (0.3 - 0.6j)  -0.5: 5.99e-23  0.5: 5.39e-23  (-0.2 - 0.6j): 4.76e-23  (0.8 - 0.6j): 4.55e-23
+   x = (-2.3 - 0.5j) -0.5: 4.16e-23  0.5: 2.93e-23  (-2.8 - 0.5j): 8.03e-23  (-1.8 - 0.5j): 1.03e-22
+   x = (1.7 - 0.4j)  -0.5: 4.67e-23  0.5: 1.96e-23  (1.2 - 0.4j): 1.21e-22  (2.2 - 0.4j): 7.24e-23
+
+=== Priority 2: growth (growth8.py) and v70 (v70search.py) ===
+(a) W(-e^{-eps}) e^{-pi^2/(20 eps)}/C, C = sqrt2 phi/5^{1/4} = 0.5845, phi = (sqrt5 - 1)/2 (v71, v74): ratio, and Richardson
+    extrapolation of log(ratio)/eps to eps = 0 (v74: b1 = 3/5 - 17 sqrt5/40 = -0.350329)
+   eps = 0.4          ratio 0.876443973526982      Im/Re 0.0       log(ratio)/eps -0.329706243351  [0 s, dps 25]
+   eps = 0.2          ratio 0.9344666449107997     Im/Re 0.0       log(ratio)/eps -0.338896728514  [0 s, dps 26]
+   eps = 0.1          ratio 0.9661593778478923     Im/Re 0.0       log(ratio)/eps -0.344264709584  [0 s, dps 27]
+   eps = 0.05         ratio 0.9827899101088443     Im/Re 0.0       log(ratio)/eps -0.347198097247  [0 s, dps 30]
+   eps = 0.025        ratio 0.9913194687968872     Im/Re 0.0       log(ratio)/eps -0.348737058968  [0 s, dps 35]
+   eps = 0.0125       ratio 0.9956404540010199     Im/Re 0.0       log(ratio)/eps -0.349526122313  [0 s, dps 45]
+   eps = 0.00625      ratio 0.9978153538137036     Im/Re 0.0       log(ratio)/eps -0.349925761123  [1 s, dps 66]
+   eps = 0.003125     ratio 0.9989064518433797     Im/Re 0.0       log(ratio)/eps -0.350126885334  [2 s, dps 108]
+   Richardson order 0: -0.3495261223, -0.3499257611, -0.3501268853
+   Richardson order 1: -0.3503151857, -0.3503253999, -0.3503280095
+   Richardson order 2: -0.3503282406, -0.3503288047, -0.3503288794
+   Richardson order 3: -0.350328818, -0.3503288853, -0.3503288901
+   Richardson order 4: -0.350328874, -0.3503288898, -0.3503288904
+   b1 (v74) = -0.3503288904; last Richardson value - b1 = 2.5e-11
+   (log(ratio)/eps - b1)/eps -> b2 - b1^2/2: raw 0.06422145, 0.06450069, 0.064641633; Richardson 0.06464163305, 0.0647825758, 0.06478345752, 0.06478347137
+
+
+(b) W at R = +1: delta = |W(e^{-eps})/(rho+/4) - 1| against e^{-1.1/eps} (v71 Thm 62): -eps log delta
+   eps = 2.0    delta = 0.959847     -eps log delta = 0.081963203  -eps log(delta/sqrt(eps)) = 0.77511038   (pi^2/6 = 1.6449)
+   eps = 1.5    delta = 0.613504     -eps log delta = 0.73285347   -eps log(delta/sqrt(eps)) = 1.0369523    (pi^2/6 = 1.6449)
+   eps = 1.0    delta = 0.265829     -eps log delta = 1.3249022    -eps log(delta/sqrt(eps)) = 1.3249022    (pi^2/6 = 1.6449)
+   eps = 0.7    delta = 0.0892813    -eps log delta = 1.6911742    -eps log(delta/sqrt(eps)) = 1.566338     (pi^2/6 = 1.6449)
+   eps = 0.5    delta = 0.0171523    -eps log delta = 2.032812     -eps log(delta/sqrt(eps)) = 1.8595252    (pi^2/6 = 1.6449)
+   eps = 0.35   delta = 0.000929977  -eps log delta = 2.4431228    -eps log(delta/sqrt(eps)) = 2.2594039    (pi^2/6 = 1.6449)
+   eps = 0.25   delta = 0.000837416  -eps log delta = 1.7712974    -eps log(delta/sqrt(eps)) = 1.5980106    (pi^2/6 = 1.6449)
+   eps = 0.18   delta = 8.74366e-5   -eps log delta = 1.6820274    -eps log(delta/sqrt(eps)) = 1.5276955    (pi^2/6 = 1.6449)
+   eps = 0.12   delta = 1.77023e-7   -eps log delta = 1.8656384    -eps log(delta/sqrt(eps)) = 1.7384226    (pi^2/6 = 1.6449)
+   eps = 0.08   delta = 6.18723e-10  -eps log delta = 1.6962691    -eps log(delta/sqrt(eps)) = 1.5952399    (pi^2/6 = 1.6449)
+   eps = 0.05   delta = 1.2621e-15   -eps log delta = 1.7153       -eps log(delta/sqrt(eps)) = 1.6404067    (pi^2/6 = 1.6449)
+   eps = 0.03   delta = 5.52358e-26  -eps log delta = 1.7447456    -eps log(delta/sqrt(eps)) = 1.6921472    (pi^2/6 = 1.6449)
+   eps = 0.02   delta = 4.6751e-37   -eps log delta = 1.6730679    -eps log(delta/sqrt(eps)) = 1.6339477    (pi^2/6 = 1.6449)
+
+
+(c) the other rows of Theorem 62 on the radii: m(-R) at +1 against -(1/4)(pi/eps)^{1/2} e^{-eps/8} e^{pi^2/(8 eps)};
+    m(-R) at -1 in (0, 1); omega(-R) at +1 in (0, 1 + (pi/(8 eps))^{1/2}); eps log omega(-R) at -1 -> pi^2/12 = 0.822;
+    eps log phi0, phi1 at +1 -> pi^2/120 = 0.0822; phi0, phi1 at -1 -> 1, -1
+   eps = 0.2      m(-R)/pred at +1: 0.998017168442 m(-R) at -1: 0.47615742   omega(-R) at +1: 0.365423   (bound 2.401) eps log omega at -1: 0.984431  eps log phi0, phi1 at +1: 0.306521, 0.166193  phi0, phi1 at -1: 0.88118139, -0.7489328
+   eps = 0.1      m(-R)/pred at +1: 0.999996975329 m(-R) at -1: 0.48780026   omega(-R) at +1: 0.348763   (bound 2.982) eps log omega at -1: 0.932176  eps log phi0, phi1 at +1: 0.232641, 0.174356  phi0, phi1 at -1: 0.92727308, -0.84945066
+   eps = 0.05     m(-R)/pred at +1: 0.99999999999  m(-R) at -1: 0.49382655   omega(-R) at +1: 0.340895   (bound 3.802) eps log omega at -1: 0.892988  eps log phi0, phi1 at +1: 0.176586, 0.150617  phi0, phi1 at -1: 0.95837409, -0.91506124
+   eps = 0.025    m(-R)/pred at +1: 1.0            m(-R) at -1: 0.49689433   omega(-R) at +1: 0.337076   (bound 4.963) eps log omega at -1: 0.865975  eps log phi0, phi1 at +1: 0.138536, 0.126195  phi0, phi1 at -1: 0.97738585, -0.95426911
+   eps = 0.0125   m(-R)/pred at +1: 1.0            m(-R) at -1: 0.49844236   omega(-R) at +1: 0.335195   (bound 6.605) eps log omega at -1: 0.848449  eps log phi0, phi1 at +1: 0.114765, 0.108686  phi0, phi1 at -1: 0.988144, -0.97614887
+   eps = 0.00625  m(-R)/pred at +1: 1.0            m(-R) at -1: 0.49921997   omega(-R) at +1: 0.334262   (bound 8.927) eps log omega at -1: 0.837598  eps log phi0, phi1 at +1: 0.100673, 0.0976494  phi0, phi1 at -1: 0.99391795, -0.98779912
+
+
+(d) off the radius at R = -1: u = 1 - 1/w, w = s + iY; log|W|/Y against pi/20 = 0.1571 (the rate on the radius,
+    e^{pi^2/(20 eps)} = e^{pi Y/20} there), for s = 0, 0.5, 3, 10; and phi0, phi1 at these points (Theorem 61)
+   Y = 10.0 s=0: 0.0929047 (phi0 (0.84292 + 5.4535e-27j), phi1 (-0.6626 - 1.2527e-26j))  s=0.5: 0.0929288 (phi0 (0.84307 - 0.0045507j), phi1 (-0.66296 + 0.01045j))  s=3: 0.0937058 (phi0 (0.84799 - 0.026369j), phi1 (-0.67489 + 0.060039j))  s=10: 0.097903 (phi0 (0.8828 - 0.064329j), phi1 (-0.75619 + 0.14281j))  s=30: 0.102232 (phi0 (0.95369 - 0.06648j), phi1 (-0.90962 + 0.13902j))
+   Y = 20.0 s=0: 0.127551 (phi0 (0.89903 - 2.5857e-28j), phi1 (-0.78831 + 5.6638e-28j))  s=0.5: 0.127552 (phi0 (0.89906 - 0.0017477j), phi1 (-0.78838 + 0.0038282j))  s=3: 0.127607 (phi0 (0.90017 - 0.010359j), phi1 (-0.7909 + 0.022669j))  s=10: 0.128066 (phi0 (0.91019 - 0.030713j), phi1 (-0.81351 + 0.066662j))  s=30: 0.129375 (phi0 (0.94992 - 0.048774j), phi1 (-0.89964 + 0.10226j))
+   Y = 40.0 s=0: 0.142976 (phi0 (0.93971 + 1.5254e-29j), phi1 (-0.8759 - 3.2268e-29j))  s=0.5: 0.142976 (phi0 (0.93971 - 0.00059717j), phi1 (-0.87591 + 0.0012633j))  s=3: 0.14298 (phi0 (0.93993 - 0.0035698j), phi1 (-0.87637 + 0.0075504j))  s=10: 0.143015 (phi0 (0.94204 - 0.011461j), phi1 (-0.88094 + 0.024197j))  s=30: 0.143216 (phi0 (0.95545 - 0.026113j), phi1 (-0.90962 + 0.05447j))
+   Y = 80.0 s=0: 0.150196 (phi0 (0.96618 - 1.6255e-32j), phi1 (-0.93124 + 3.3577e-32j))  s=0.5: 0.150196 (phi0 (0.96618 - 0.00018421j), phi1 (-0.93124 + 0.00038051j))  s=3: 0.150197 (phi0 (0.96621 - 0.0011041j), phi1 (-0.93131 + 0.0022805j))  s=10: 0.150199 (phi0 (0.96658 - 0.0036399j), phi1 (-0.93208 + 0.0075157j))  s=30: 0.150217 (phi0 (0.96946 - 0.009961j), phi1 (-0.9381 + 0.020513j))
+
+
+(e) Theorem 61 at large |Re w|: phi0, phi1 at r = e^{pi i (1 - 1/w)}, w = s + iY (the theorem: |Re w| <= c0 fixed)
+   s = 10    Y=1: |r|=0.969374 phi0 (0.618543 - 1.32581j) phi1 (-1.00004 - 0.370436j)  Y=5: |r|=0.881911 phi0 (0.871466 - 0.112927j) phi1 (-0.738137 + 0.21778j)  Y=30: |r|=0.910057 phi0 (0.929281 - 0.0176752j) phi1 (-0.854031 + 0.0377365j)  Y=100: |r|=0.969374 phi0 (0.972439 - 0.00245724j) phi1 (-0.944139 + 0.00504625j)
+   s = 100   Y=1: |r|=0.999686 phi0 (1.9679 + 3.6684j) phi1 (-0.371674 + 2.30582j)  Y=5: |r|=0.998434 phi0 (1.00336 + 0.00686387j) phi1 (-0.983952 + 0.0831028j)  Y=30: |r|=0.991391 phi0 (0.988688 - 0.0262306j) phi1 (-0.977917 + 0.0530555j)  Y=100: |r|=0.984415 phi0 (0.984486 - 0.0137404j) phi1 (-0.968917 + 0.0279007j)
+
+v70 search: the homogeneous laws, 30 digits, 42 points
+   (H_F): 84 equations, 44 unknowns; smallest singular values: 1.83e-15, 1.12e-5, 4.64e-5, 0.000162, 0.000682
+      null vector, leading coefficients / that of B1: A1 (3.0 - 2.567440362e-28j), A2 (1.0 + 1.837247565e-28j), B1 (1.0 + 0.0j), B2 (2.0 + 1.522018134e-27j)
+      next coefficients: A1: (2.0 + 1.1840856e-26j), (3.0 - 4.6090274e-25j), (1.0000002 + 1.7569006e-23j)  B2: (1.0 - 2.5742833e-26j), (1.0 + 4.7409325e-25j), (-1.7915382e-7 - 7.7616093e-24j)
+   (H_Psi): 84 equations, 44 unknowns; smallest singular values: 1.83e-15, 1.12e-5, 4.64e-5, 0.000162, 0.000682
+      null vector, leading coefficients / that of B1: A1 (3.0 - 2.567440362e-28j), A2 (1.0 + 1.837247565e-28j), B1 (1.0 + 0.0j), B2 (-2.0 - 1.522018134e-27j)
+      next coefficients: A1: (2.0 + 1.1840856e-26j), (3.0 - 4.6090274e-25j), (1.0000002 + 1.7569006e-23j)  B2: (-1.0 + 2.5742833e-26j), (-1.0 - 4.7409325e-25j), (1.7915382e-7 + 7.7616093e-24j)
+   (H_F), larger truncation: 84 equations, 56 unknowns; smallest singular values: 3.74e-20, 4.74e-8, 2.53e-7, 1.02e-6, 5.22e-6
+      null vector, leading coefficients / that of B1: A1 (3.0 + 1.684753007e-26j), A2 (1.0 - 1.571618935e-26j), B1 (1.0 + 0.0j), B2 (2.0 - 1.229980265e-25j)
+      next coefficients: A1: (2.0 - 6.4960426e-25j), (3.0 + 1.996556e-23j), (1.0 - 6.4191178e-22j)  B2: (1.0 + 2.0808779e-24j), (1.0 - 4.0263257e-23j), (-2.6678898e-10 + 7.1565346e-22j)

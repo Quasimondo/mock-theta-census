@@ -1,0 +1,6 @@
+
+(b) periodicity below the axis (not formal, v72 §3 Remark 1)
+   x = (0.3 - 0.6j)  Psi(x+1) - Psi(x): 3.18e-22   Psi(x+2) - Psi(x): 2.85e-22
+   x = (-2.3 - 0.5j) Psi(x+1) - Psi(x): 1.46e-21   Psi(x+2) - Psi(x): 1.16e-21
+   x = (1.7 - 0.1j)  Psi(x+1) - Psi(x): 8.45e-20   Psi(x+2) - Psi(x): 1.75e-19
+   x = (-0.4 - 2.0j) Psi(x+1) - Psi(x): 3.45e-19   Psi(x+2) - Psi(x): 2.37e-19

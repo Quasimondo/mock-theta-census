@@ -1,0 +1,4 @@
+
+(a2) the same with J, I by direct quadrature along b L* (second method), 22 digits
+   x = (0.3 - 0.6j)  |Q| = 0.023 |P| = 0.015 |Psi| = 0.0563   S3 2.39e-22  E+ 3.34e-23  E- 3.4e-22  X=X2 2.31e-22 Y=Y2 1.33e-23  63a: X 1.64e-22 Y 6.66e-24  [61 s]
+   x = (-2.3 - 0.5j) |Q| = 0.043 |P| = 0.753 |Psi| = 0.103    S3 1.31e-21  E+ 5.66e-23  E- 4.14e-22  E- with principal Q^{-1/4}: 2.0  X=X2 1.1e-22 Y=Y2 1.34e-23  63a: X 1.12e-21 Y 4.77e-22  [333 s]
