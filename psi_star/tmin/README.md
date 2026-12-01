@@ -13,6 +13,8 @@ Requirements: Python 3; mpmath; numpy for `wrt_whitehead.py`; SnapPy (`pip insta
 | `halfindex.py` | T4: h(z) = [j(−qz)/j(z)]·R(q/z) solves the homogeneous q-difference equation of the family; R(q) = H(q), R(1) = G(q). | 1 s |
 | `vol3_snappy.py` | T3, geometry: the Whitehead-link filling (−6, 1), (−3, 2) is m007(3, 1); sign conventions; Chern–Simons invariants of the three smallest closed manifolds; the shortest geodesics of Vol3 and 2cosh(ℓ/2). | 5 s |
 | `wrt_whitehead.py [rmax]` | T3: Witten–Reshetikhin–Turaev invariants of surgeries on the Whitehead link (one integer framing, one chain of integer framings). Tests: the coloured bracket formula against cabling (`tl_bracket.py`); knot surgeries; the chain. The invariants of Vol3 for r ≤ rmax (default 30) at two roots; all Galois conjugates at r = 8, 12; the comparison with 2358 candidates from 𝔉. 40 digits. | 40 s |
+| `wrt_scan.py` | T3: calibration on the Poincaré sphere (q(q − 1)I = 1 − ½A(q) with the Lawrence–Zagier function; ψ₀(ζ) = −½A(ζ^{−2})); then 43 surgeries on the Whitehead link against (q − 1)^h I = a₁A^{s₁} + a₂A^{s₂}𝔉(z; ζ) at r = 14, 16, 22. | 5 min |
+| `wrt_lib.py` | The invariants of surgeries on the Whitehead link (library for the two scripts above). | |
 | `tl_bracket.py` | Kauffman bracket of cabled braid closures in the Temperley–Lieb representation (used by `wrt_whitehead.py`). | |
 
 `*_log.txt`: complete output of each script.
