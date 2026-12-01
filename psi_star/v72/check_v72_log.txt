@@ -1,0 +1,18 @@
+Lemma P36 (i): he h'e + ho h'o = 1 : True
+Lemma P36 (ii), to Q^19: s - s' = h'e - (-Q;Q)  : True
+Lemma P36 (ii), to Q^19: -k - k' = Q^(-1/4) h'o : True
+M (Q^0..Q^7): ['0', '-2', '-6', '-14', '-28', '-54', '-98', '-168']  (claimed 0, -2, -6, -14, -28, -54, ...)
+X  : ['0', '-3', '-9', '-24', '-53', '-114', '-228', '-432']  (claimed 0, -3, -9, -24, -53, -114, -228, -432)
+Y  : ['1/2', '1/2', '-1/2', '0', '-1', '-3/2', '-1']  (claimed 1/2, 1/2, -1/2, 0, -1, -3/2, -1)
+2Psi1: only integer powers of Q to Q^19: True; integer coefficients to Q^19: True
+    [0, -5, -16, -41, -82, -153, -260, -396, -550, -679, -654, -266, 878, 3488]
+2Psi0: only integer powers of Q to Q^19: True; integer coefficients to Q^19: True
+    [0, 1, 6, 21, 64, 150, 326, 655, 1230, 2196, 3778, 6258, 10046, 15696]
+claimed 2Psi1: 0, -5, -16, -41, -82, -153, -260, -396, -550, -679, -654, -266, 878, 3488
+claimed 2Psi0: 0, 1, 6, 21, 64, 150, 326, 655, 1230, 2196, 3778
+sigma^h: ['-1/2', '0', '0', '0', '-25/2', '0', '0', '0']  (claimed -1/2 - 25/2 Q - ..., in powers of Q^(1/4))
+Prop L at tau = (0.2+0.9j): |lhs - rhs| = 5.5e-32  (|rhs| = 0.342)
+Prop L at tau = (-0.3+0.6j): |lhs - rhs| = 2.5e-31  (|rhs| = 0.371)
+Prop L at tau = 0.35j: |lhs - rhs| = 9.9e-32  (|rhs| = 0.412)
+(h) log[W(-e^-eps) e^(-pi^2/(20 eps))/C]/eps at eps = 0.4 ... 0.025: [-0.3297, -0.3389, -0.3443, -0.3472, -0.3487]  imag max 0.0
+    claimed: -0.3297, -0.3389, -0.3443, -0.3472, -0.3487; Richardson limit from the last two: -0.3503
