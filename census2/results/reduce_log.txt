@@ -1,0 +1,7 @@
+normalized coefficients agree with the catalog (whose canonical form also identifies q -> -q) for 216 of 274 (disagree: [292, 321, 352, 443, 449, 463, 483, 503, 509, 586])
+v2 identity 2psi0* = f0* - th4 R0: True
+known basis ['1', 'theta4', 'psi1', 'psi0', 'f0', 'f1', 'psi1*', 'psi0*', 'f0*', 'f1*', 'R0', 'R1', 'G', 'H', 'th4R0', 'th4R1', 'theta4(-q)', 'psi1(-q)', 'psi0(-q)', 'f0(-q)', 'f1(-q)', 'psi1*(-q)', 'psi0*(-q)', 'f0*(-q)', 'f1*(-q)', 'R0(-q)', 'R1(-q)', 'G(-q)', 'H(-q)', 'th4R0(-q)', 'th4R1(-q)']: 155 columns, rank 124
+reducible to the known basis (degree <= 2, 520 coefficients): 4 of 274
+   [(351, 'Σ (−1)^m q^((1m²+2mn+2n²+3m+0n)/2) · 1/(q)_m · 1/(q)_n'), (352, 'Σ (−1)^m q^((2m²+2mn+1n²+4m+1n)/2) · 1/(q)_m · 1/(q)_n'), (2341, 'Σ (−1)^m q^((2m²+4mn+3n²+0m+1n)/2) · 1/(q)_m · 1/(q)_n'), (2587, 'Σ (−1)^m q^((2m²+4mn+3n²+4m+5n)/2) · 1/(q)_m · 1/(q)_n')]
+the other 270: rank of their span (constant coefficients) = 267
+   together with the known basis: rank 390 (basis alone 124); so 266 independent new directions

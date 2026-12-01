@@ -40,6 +40,8 @@ STAGES = {
     "A": ([(0, 1)], 120),
     "B": ([(1, 2), (1, 3), (1, 4), (1, 5), (2, 5)], 600),
     "C": ([r for r in probe.ROOTS if r not in [(0, 1), (1, 2), (1, 3), (1, 4), (1, 5), (2, 5)]], 1800),
+    # stage D: the orders 9, 11, 13 that the 19 roots of A-C skip, for the functions listed in shortlist.json only
+    "D": ([(h, m) for m in (9, 11, 13) for h in range(1, m // 2 + 1) if __import__("math").gcd(h, m) == 1], 3600),
 }
 REPS = {r["id"]: r for r in json.load(open("cands2.json"))}
 RETRY = "--retry" in sys.argv
@@ -163,8 +165,11 @@ def survivors(upto):
 
 def run_stage(stage, workers):
     roots, tlim = STAGES[stage]
-    prev = {"A": None, "B": "A", "C": "B"}[stage]
-    ids = sorted(REPS) if prev is None else sorted(survivors(prev))
+    prev = {"A": None, "B": "A", "C": "B", "D": None}[stage]
+    if stage == "D":
+        ids = sorted(json.load(open("shortlist.json"))["ids"])
+    else:
+        ids = sorted(REPS) if prev is None else sorted(survivors(prev))
     if RETRY:
         keep = [r for r in load(stage) if ct(r) != "?"]
         dropped = len(load(stage)) - len(keep)

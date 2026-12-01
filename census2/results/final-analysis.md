@@ -1,0 +1,62 @@
+# census2, final run: analysis (Claude Opus, 1 Dec 2026)
+
+The final stage files (`stageA.jsonl`, `stageB.jsonl`, `stageC.jsonl`, run by Mario Klingemann, finished 1 Dec 2026) are classified by `report2.py` in `report2.md` and `report2.json`. Every one of the 4,843 functions now has a verdict: no errors and no pending probes remain.
+
+| class | first run (Nov 25) | final |
+|---|---|---|
+| mock (E and Q cells) | 1 | 4 |
+| modular (E at every root) | 0 | 19 |
+| quantum type (Q at every root, no E) | 0 | 270 |
+| R type (rational exponent, inexact law) | 1,593 | 1,667 |
+| neither (an X somewhere) | 2,670 | 2,883 |
+| undecided / pending with errors | 6 / 573 | 0 / 0 |
+
+The 573 functions parked in the first run (time limits of the old evaluator) and the timeouts and kills of the final days (see `run2.py`: `--tlim`, the SIGTERM handling) are all resolved.
+
+## The mock class
+
+- **d1151** stays the one genuine candidate. It is described in `../../docs/d1151.md`, and its identity in `../../docs/d1151-identity.md`.
+- **d2341** = Σ_{n≥0} (−1)ⁿq^{n²} = (1 + θ₄)/2 and **d2587** = Σ_{n≥0} (−1)ⁿq^{n²+2n}. These are halves of θ₄, so a constant plus a theta function: the E cells come from θ₄ and the Q cells from the constant. Both reduce to the known basis (`reduce_log.txt`).
+- **d1130** = Σ_{n≥0} q^{n(n+3)/2}, exactly (to q³⁰⁰), a partial theta function. Partial theta functions are quantum modular (Lawrence–Zagier; from memory), and this one is not new.
+
+So the final run adds no new mock candidate.
+
+## The 19 modular functions
+
+Several are recognised in the table of `report2.md`:
+- η (d55);
+- Euler's (−q;q)∞ (d1080);
+- the Rogers–Ramanujan G and H (d3555, d3623);
+- a product match with the single-sum census (d280).
+
+The others (for example d50, d252, d1148, d1149, d1349, d1457) have exact laws at every root with the κ values listed. They are modular in the classifier's sense but not yet identified. They are not mock candidates.
+
+## The 270 functions of quantum type
+
+These are bounded at all 19 roots, with power-series corrections and no exponential term. In the first run this class was empty, because these were mostly the parked functions.
+
+- **Shape.** 12 have all coefficients in {−1, 0, 1} to q³⁰⁰ (partial-theta-like). Two have coefficients up to 100. The other 256 have coefficients that grow beyond 100 (sub-exponentially, as boundedness at q → 1 requires).
+- **Structure.** Almost all carry factors 1/(−q)_m or (−q)_m, the sign-twist type.
+- **Reduction test** (`../reduce.py`, exact over F_p, 520 coefficients, Laurent-polynomial coefficients of degree ≤ 2).
+  - The known basis has 31 series: θ₄, the fifth-order ψ₀, ψ₁, f₀, f₁, their sign twists ψ₀\*, ψ₁\*, f₀\*, f₁\*, R₀, R₁, G, H, θ₄R₀, θ₄R₁, and all of these at −q.
+  - Only d351 (= 1 + q) and d352 (= 1/(1 − q)) reduce, together with the halves of θ₄ above.
+  - The other 270 span a space of rank 267, and together with the known basis rank 390 (basis alone 124). **So 266 independent directions are not explained by the known q-series.**
+  - The span test only rules out the tested basis. It does not rule out partial theta functions, eta quotients or other Nahm sums, which were not in the basis.
+
+## Shortlist for the orders 9, 11, 13 (`../shortlist.json`, `run2.py --stage D`)
+
+The 19 roots of stages A–C skip the orders 9, 11 and 13. A function that is quantum or mock at all 19 could still show an exponential at those orders. Stage D runs the 14 roots of orders 9, 11 and 13 for six functions:
+- **d1151**, the mock candidate, as a control: it should stay mock;
+- **d900, d429, d2613, d3711, d3538**: the simplest quantum-type function (by a + |b| + c, then |d| + |e|) from five different quadratic forms. They cover the three factor types: (−q)_m/(−q)_n, 1/(−q)_m(−q)_n, and the coupled 1/(q)_m(q)_n(q)_{m+n}.
+
+Cost: 84 probes at about 25 minutes and up to 6 GB each. With 2 workers that is about 17 hours.
+
+```bash
+cd census2
+python3 run2.py --stage D --workers 2      # writes stageD.jsonl
+```
+
+## Next
+
+- **The wider reduction test:** add partial theta functions Σ_{n≥0} (±1)ⁿq^{(an²+bn)/2} (a ≤ 4), eta quotients up to weight ½, and the rank-1 Nahm sums of the single-sum census to the basis, and repeat on the 270.
+- **The volume-growth test:** at the roots where a quantum-type function has its largest power-series correction, does the correction carry a tetrahedron volume as ψ₁\* does (the volume rule, item 7 of the main README)? A candidate test: fit the first correction at e^{2πi/X} for X = 20 … 200.

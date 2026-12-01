@@ -32,3 +32,6 @@ Rough timing for `small` on 4 workers: stage A a few hours, then roughly 1–2 d
 - `run2.py`: staged runner (`stageA.jsonl`, `stageB.jsonl`, `stageC.jsonl`, one line per probe).
 - `report2.py`: classification (mock, modular, quantum type, R type, neither), with matches to the single-sum census marked. R type: a rational exponent κ at some root but no exact law there (power-series corrections, as for R₀, R₁ at q = −1). Such functions are not modular or mock, so they leave the mock search, but they are kept as their own class. A κ counts as rational if it lies within 10⁻⁸ of a fraction with denominator ≤ 500, so a few irrational values may be misfiled.
 - `catalog.py`, `probe.py`: copies from `../census`.
+- `series2.py`, `reduce.py`: exact series of the sums (mod p) and the reduction test against the known q-series (`python3 reduce.py 520 2`).
+- `shortlist.json`, `run2.py --stage D`: the orders 9, 11, 13 for a shortlist (see `results/final-analysis.md`).
+- `inflight.py`: which probes are running now, from `inflight.log`.

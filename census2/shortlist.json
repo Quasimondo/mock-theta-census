@@ -1,0 +1,11 @@
+{
+ "note": "Stage D (orders 9, 11, 13) for a shortlist from the final census2 run (Claude Opus, 1 Dec 2026): d1151 (the mock candidate, as a control) and one quantum-type function from each of five quadratic forms, the simplest of each, all independent of the known basis. Run: python3 run2.py --stage D --workers 2",
+ "ids": [
+  1151,
+  900,
+  429,
+  2613,
+  3711,
+  3538
+ ]
+}
