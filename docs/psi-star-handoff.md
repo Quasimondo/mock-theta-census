@@ -254,7 +254,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Proposition L (literature, from memory; verified): q^{−1/8}𝔪(q) + (−iτ)^{−1/2}X^{−1/4}𝔐(X) = ½∫e^{πiτy²}/cosh(πy)dy, X = e^{−πi/τ}.
 - Theorem 63 (given S3, E, L, Lemma P28): (b) n₊ = 𝔰(Q) − ½κ₊s₀(−P) − ¼κ₊P^{1/8}(P;P²)∞∫e^{πiy²/(2x)}/cosh(πy)dy; (c) for W + E(Z)s^h: X + E(Z)σ^h(Q), σ^h = −¼ψ(Q)[(−Q^{1/2};Q)⁸∞ + (Q^{1/2};Q)⁸∞]/(−Q;Q)⁴∞; W is the only solution with X a power series without constant term.
 - Pitfalls: the cocycle ℳ(x+1) = ℳ(x)M(σ) fails below the axis by a rank-one matrix on V₋ (the sign c·c′ = −1); periodicity of Ψ in x is verified, not formal. The class `Below` loses accuracy for |P| near 1 (the radius ε < 0.5 is out of reach with it).
-- (S3, E and Proposition L are proved in v73; the expansion at x → −i∞ is in v74.) Open (v72 numbering): the expansion of n₊ at x → −i∞ [done in v74] (W(−e^{−ε}) = C·e^{π²/(20ε)}(1 − 0.350ε + …)); the halves F̌ and the bilateral sum below the axis.
+- (S3, E and Proposition L are proved in v73; the expansion at x → −i∞ is in v74.) Open (v72 numbering): the expansion of n₊ at x → −i∞ [done in v74] (W(−e^{−ε}) = C·e^{π²/(20ε)}(1 − 0.350ε + …)); the halves F̌ and the bilateral sum below the axis [done in v75].
 - The consolidated document takes v72 notation and §1–§4 at the end of Part 11.
 
 **Addendum v73 (1 Dec 2026; Observations E and S3 of v72 proved).** `docs/addendum-v73.md`, script `psi_star/v73/proofs.py` (a: exact series to Q²⁴⁰; b–e: numerics of every step). Spot-checked by the second instance since (note at the top of the addendum).
@@ -281,6 +281,16 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - For the resurgence thread: `expansion(40)` gives 40 exact coefficients in 45 seconds; Borel–Padé of Σb_kεᵏ not done.
 - Open: the Borel structure; error bounds for (b); the halves F̌ below the axis; Proposition U among q-series.
 - The consolidated document takes v74 notation and §1–§2 at the end of Part 11.
+
+**Addendum v75 (1 Dec 2026; the other halves f₁\*, f₀\* and the bilateral sum below the axis).** `docs/addendum-v75.md`, script `psi_star/v75/halves.py` (parts a–d; uses `v39/twist.py`, `v38/other.py`, `v72/cusp1.py`). Not yet checked by the second instance.
+- Above the axis (notation of v39–v41, nome r): bilateral 𝒰(z) = Σ_{n∈ℤ} zⁿr^{n(n+1)}(−r;r²)ₙ, 𝔟 = (𝒰(−1), 𝒰(−r²)); other halves ǔ = Σ(−1)ᵏr^{2k²+3k+1}/(−r;r²)_{k+1}, v̌ = Σ(−1)ᵏr^{2k²+k−1}/(−r;r²)_{k+1}, w̌ = w − 𝔟.
+- Lemma P43 (proved; exact to r³⁰⁰): 𝔟 = ϑ̂·(A₁, −A₂/r) = 𝔣^{−2}D₊, ϑ̂ = (r;r²)∞(r⁴;r⁴)∞/(−r;r²)∞. Proof: 𝒰(z) = zr²𝒰(zr²) + zr³𝒰(zr⁴) (no constant), so 𝒰(−r^{2j}) solves the recurrence of h_j, h̄_j of v41; the constants from j → +∞.
+- Theorem 70 (given Theorem 26 via Proposition S (ii)): 𝔟 = M𝔟′, so w̌ = N + M·w̌′. In Theorem 31's form: same μ₋, and μ̌₊ = μ₊ − 2ϑ̂.
+- Lemma P44 (given Theorem Z, (B3) of v12): −F̌(1/z)/(2z) = iPe^{−πia}[J(a/b) − I((a−1)/b)ǔ(−p) + pI(a/b)v̌(−p)] at T = 1; so (½f₁\*, f₀\*/(2q)) = 𝒩 + ℳ·w̌(−p) and ℳ·𝔟(−p) = ½θ₄(R₁, −R₀/q).
+- Theorem 71 (below; given Theorems 20, 37, 38, Q): the candidates for both halves are (X + E(Z)σ^h)U₊ + Y·U₋; Y common; difference of two = (E − Ě)(Z)σ^h(Q)U₊, U₊ = (−Q;Q)∞(R₀(Q), −Q·R₁(Q)); canonical for both: f₁\* ↦ 2Ψ₁, f₀\* ↦ 2Ψ₀/Q, bilateral ↦ 0 (the same relation as f° = −2ψ° at z = 1, v53).
+- The sum of tails alone, ±(𝔰U₊ − 𝔨U₋), is not a candidate (its U₋-component is not Y).
+- Open: whether another principle fixes E − Ě; the other halves for general z (T ≠ 1); unchanged: Proposition U among q-series, the Borel structure of v74.
+- The consolidated document takes v75 notation and §1–§3 in section 11.7 (item 7 of `sec_11_7.md`).
 
 **Housekeeping (1 Dec 2026): sections in `docs/zfamily-theorems-v1.md`.** At the suggestion of the second instance. No part was renumbered and no text of the addenda changed.
 - `assemble_zfamily.py`: an entry `("sec", number, title, intro)` in a part's list of blocks starts a numbered section; in a part with sections the inherited headings are demoted by two levels instead of one, and the part begins with a linked list of its sections (anchors `sec-11-1` etc.).

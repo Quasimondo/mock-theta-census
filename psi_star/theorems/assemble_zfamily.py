@@ -72,7 +72,7 @@ part("Part 9. The matrix of state integrals and Γ₀(2) (Theorems 20–25, Prop
 part("Part 10. Two Jacobi variables and the full modular group (Theorems Y, Y′, 26–30)",
      "The second variable y of 𝔉(z, y; q) = Σ zⁿq^{n(n+1)/2}(y;q)ₙ. With it the dual series of Theorem Z is the same function at the dual point, and S and T act on one frame. Uses Theorem Z (Part 1), Theorem C of v12, the Mordell integrals of v24 (Part 7) and, for Theorem 30, Lemma U of v31 (Part 9). v35 §4 lists what v35 changes in v34. The numerical tables are in the addenda.",
      [(34, "§1–§4", r"^## 1\. ", r"^## 5\. "), (35, "§1–§4", r"^## 1\. ", r"^## 5\. "), (36, "§1–§2", r"^## 1\. ", r"^## 3\. "), (37, "§1–§4", r"^## 1\. ", r"^## 5\. ")])
-part("Part 11. The other side of the real axis (Propositions X, H, P7, Theorems 31, 33–35, 37–69)",
+part("Part 11. The other side of the real axis (Propositions X, H, P7, Theorems 31, 33–35, 37–71)",
      "Below the real axis |q| > 1: the q-series of the family do not converge, but the laws and the integrals of the exact formula continue. This part follows what they give there, in seven sections. The numerical tables are in the addenda. Comparison with the literature (Jagadale; Costin–Dunne–Saraeb; Cheng et al.) is in `docs/related-dual-false-theta.md`.",
      [("sec", "11.1", "Uniqueness below the axis (v38; Proposition X)", "Below the axis the law of Theorem 28 has exactly one solution. The kernel integrals turn the mock theta pair (φ₀, φ₁) into a pair of false theta functions; in v38 this identification is numerical, and it is proved in 11.3."),
       (38, "§1–§5", r"^## 1\. ", r"^## 6\. "), ("sec", "11.2", "The sign twist at the fixed point: half free, half rigid (v39–v41; Propositions H, T, Theorem 31)", "The pair u, v of the sign twist (z = −1, y = −q^{1/2}). The doubled matrix of its law is an involution with trace 0, so one direction is free and one rigid, on both sides of the axis. Theorem 31 writes the pair as two single sums."),
@@ -103,12 +103,13 @@ part("Part 11. The other side of the real axis (Propositions X, H, P7, Theorems 
       (69, "notation", r"^Notation of v36, v67, v68\.", r"^---"), (69, "§1–§2", r"^## 1\. ", r"^## 3\. "),
       (70, "notation", r"^Notation of v24, v69\.", r"^---"), (70, "§1–§2", r"^## 1\. ", r"^## 3\. "),
       (71, "notation", r"^Notation of v57, v64, v66, v67\.", r"^---"), (71, "§1–§3", r"^## 1\. ", r"^## 4\. "),
-      ("sec", "11.7", "The cusp 1: ψ₁\\*, ψ₀\\* below the axis; W at R = −1 (v72–v74; Theorems 63–69, Propositions L, U)", layer("sec_11_7.md")),
+      ("sec", "11.7", "The cusp 1: ψ₁\\*, ψ₀\\* below the axis; W at R = −1; the other halves (v72–v75; Theorems 63–71, Propositions L, U)", layer("sec_11_7.md")),
       ("note", "#### 11.7.4 The proofs"),
       (72, "notation", r"^Notation\. Im x < 0, b = √x", r"^---"), (72, "§1–§2", r"^## 1\. ", r"^## 3\. "),
       (73, "notation", r"^Notation of v72\. Im x < 0", r"^---"), (73, "§1–§4", r"^## 1\. ", r"^## 5\. "),
       (72, "§4", r"^## 4\. ", r"^## 5\. "),
       (74, "notation", r"^Notation of v71–v73\. ε > 0", r"^---"), (74, "§1–§2", r"^## 1\. ", r"^## 3\. "),
+      (75, "notation", r"^Notation of v39–v41 and v72, v73\.", r"^---"), (75, "§1–§3", r"^## 1\. ", r"^## 4\. "),
       ("note", "#### 11.7.5 The observations of v72 as they were found\n\nKept for the remarks and for the record of how the series were found. The two observations are Theorems 67 and 64."),
       (72, "§3", r"^## 3\. ", r"^## 4\. ")])
 part("Part 12. The single-sum formula for the whole family (Theorem 32)",
