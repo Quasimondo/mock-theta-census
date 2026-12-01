@@ -1,0 +1,9 @@
+
+(b) Theorem 83: mu = e^{2 pi i alpha}, nu = e^{2 pi i alpha/x}; control: nu = e^{-2 pi i alpha/x} (v81's pairing)
+    columns per alpha: dist(alpha, Z + xZ), dist(alpha/x, Z + Z/x); max rel. difference over a in {0.45 - 0.1i, 0.62 + 0.08i,
+    0.21 + 0.37i}; the same with the control
+   x = (0.3 - 0.6j) alpha=(0.2 + 0.1j) (d 0.22, 0.33): 2.17e-22 / control 3.0  alpha=(-0.33 + 0.27j) (d 0.33, 0.49): 3.37e-22 / control 2.3  alpha=(0.71 - 0.05j) (d 0.29, 0.44): 1.42e-22 / control 0.58  alpha=(0.01 + 0.003j) (d 0.01, 0.016): 1.7e-22 / control 2.1  alpha=(0.0024 - 0.0018j) (d 0.003, 0.0045): 6.27e-22 / control 2.0
+   x = (-0.4 - 0.7j) alpha=(0.2 + 0.1j) (d 0.22, 0.28): 9.06e-23 / control 3.0  alpha=(-0.33 + 0.27j) (d 0.43, 0.53): 4.28e-22 / control 2.0  alpha=(0.71 - 0.05j) (d 0.29, 0.37): 1.84e-22 / control 1.5  alpha=(0.01 + 0.003j) (d 0.01, 0.013): 2.37e-22 / control 2.1  alpha=(-0.0002 - 0.0036j) (d 0.0036, 0.0045): 2.8e-22 / control 2.1
+   x = (-2.3 - 0.5j) alpha=(0.2 + 0.1j) (d 0.22, 0.095): 9.81e-22 / control 3.4  alpha=(-0.33 + 0.27j) (d 0.43, 0.18): 5.03e-22 / control 0.45  alpha=(0.71 - 0.05j) (d 0.29, 0.13): 6.09e-22 / control 2.1  alpha=(0.01 + 0.003j) (d 0.01, 0.0044): 3.9e-22 / control 2.1  alpha=(-0.0082 - 0.0066j) (d 0.011, 0.0045): 2.2e-22 / control 2.2
+   x = (1.7 - 0.1j) alpha=(0.2 + 0.1j) (d 0.1, 0.059): 2.17e-21 / control 1.7  alpha=(-0.33 + 0.27j) (d 0.099, 0.058): 3.54e-21 / control 2.5  alpha=(0.71 - 0.05j) (d 0.051, 0.03): 3.1e-21 / control 2.8  alpha=(0.01 + 0.003j) (d 0.01, 0.0061): 5.14e-21 / control 5.1  alpha=(0.007 + 0.003j) (d 0.0076, 0.0045): 3.54e-21 / control 3.5
+   x = (0.3 - 2.0j) alpha=(0.2 + 0.1j) (d 0.22, 0.11): 4.5e-23 / control 3.0  alpha=(-0.33 + 0.27j) (d 0.43, 0.21): 7.83e-23 / control 10.0  alpha=(0.71 - 0.05j) (d 0.29, 0.15): 1.21e-22 / control 1.2  alpha=(0.01 + 0.003j) (d 0.01, 0.0052): 2.78e-22 / control 2.1  alpha=(0.0052 - 0.0074j) (d 0.009, 0.0045): 1.83e-22 / control 2.1

@@ -1,0 +1,251 @@
+=== Priority 1: the steps through the integrals, v80-v84 (p1.py) ===
+(a) Theorem 82: f_mu(e^{2 pi i a}) = Phi[g_nu](a) for the three pairs; and F° = Phi[U°]. 22 digits.
+    a off the lattice (0.45 - 0.1i, 0.62 + 0.08i, 0.21 + 0.37i) and next to the poles of f_{Q^1/2}: a = 1/2 + x/2 + 1e-6,
+    a = 1/2 + x/2 - x + 1e-6 (z next to -mu^{-1} Q^k, k = 0, 1). Distances of alpha from Z + xZ: x/2, 1/2 + x/2, 1/2 -> |x|/2 etc.
+   x = (-2.3 - 0.1j) a=(0.45 - 0.1j): 4.99e-22, 3.62e-22, 1.06e-21, mean 4.67e-22 (|F°|=0.361)  a=(0.62 + 0.08j): 6.86e-22, 9.99e-22, 1.37e-21, mean 7.26e-22 (|F°|=1.26)  a=(0.21 + 0.37j): 2.71e-21, 1.11e-21, 2.54e-21, mean 1.65e-21 (|F°|=0.959)  a=(-0.65 - 0.05j): 5.24e-18, 6.84e-22, 7.69e-22, mean 5.24e-18 (|F°|=2.65e+4)  a=(1.65 + 0.05j): 7.21e-18, 3.78e-22, 3.59e-22, mean 7.21e-18 (|F°|=3.23e+4)  [90 s]
+   x = (-0.4 - 0.1j) a=(0.45 - 0.1j): 3.52e-23, 2.54e-23, 1.77e-23, mean 1.59e-23 (|F°|=0.312)  a=(0.62 + 0.08j): 7.11e-23, 8.83e-22, 2.18e-23, mean 1.18e-22 (|F°|=0.561)  a=(0.21 + 0.37j): 1.54e-21, 2.8e-22, 7.81e-22, mean 7.68e-22 (|F°|=0.877)  a=(0.3 - 0.05j): 1.56e-18, 3.6e-22, 9.8e-23, mean 1.56e-18 (|F°|=2.48e+4)  a=(0.7 + 0.05j): 5.95e-18, 1.22e-22, 2.85e-22, mean 5.95e-18 (|F°|=2.95e+4)  [29 s]
+   x = (0.3 - 0.1j) a=(0.45 - 0.1j): 5.8e-23, 1.59e-22, 1.3e-22, mean 4.02e-22 (|F°|=0.0805)  a=(0.62 + 0.08j): 6.72e-23, 3.92e-22, 1.19e-22, mean 3.3e-23 (|F°|=0.567)  a=(0.21 + 0.37j): 4.43e-22, 6.51e-22, 5.31e-22, mean 5.72e-22 (|F°|=0.936)  a=(0.65 - 0.05j): 6.28e-18, 4.45e-23, 1.91e-22, mean 6.28e-18 (|F°|=2.65e+4)  a=(0.35 + 0.05j): 3.84e-18, 4.7e-23, 6.66e-23, mean 3.84e-18 (|F°|=3.23e+4)  [29 s]
+   x = (1.7 - 0.1j) a=(0.45 - 0.1j): 1.74e-22, 1.29e-22, 2.36e-22, mean 1.69e-22 (|F°|=0.361)  a=(0.62 + 0.08j): 4.01e-22, 2.92e-22, 3.47e-22, mean 3.99e-22 (|F°|=1.26)  a=(0.21 + 0.37j): 2.89e-21, 2.6e-21, 2.68e-21, mean 2.74e-21 (|F°|=0.959)  a=(1.35 - 0.05j): 8.25e-18, 3.53e-22, 3.37e-22, mean 8.25e-18 (|F°|=2.65e+4)  a=(-0.35 + 0.05j): 1.02e-17, 3.5e-22, 3.14e-22, mean 1.02e-17 (|F°|=3.23e+4)  [57 s]
+   x = (-2.3 - 0.5j) a=(0.45 - 0.1j): 3.83e-22, 1.78e-22, 1.34e-22, mean 5.07e-22 (|F°|=0.0983)  a=(0.62 + 0.08j): 2.63e-22, 1.59e-22, 1.71e-22, mean 4.34e-22 (|F°|=0.117)  a=(0.21 + 0.37j): 6.87e-22, 1.42e-23, 7.93e-22, mean 2.02e-22 (|F°|=0.576)  a=(-0.65 - 0.25j): 1.75e-17, 7.15e-23, 5.59e-23, mean 1.75e-17 (|F°|=1.03e+4)  a=(1.65 + 0.25j): 2.3e-17, 2.19e-22, 1.07e-22, mean 2.3e-17 (|F°|=4.41e+4)  [34 s]
+   x = (-0.4 - 0.5j) a=(0.45 - 0.1j): 7.33e-23, 9.38e-23, 9.09e-23, mean 8.58e-23 (|F°|=0.0867)  a=(0.62 + 0.08j): 1.04e-22, 3.38e-23, 1.54e-22, mean 1.04e-22 (|F°|=0.112)  a=(0.21 + 0.37j): 1.24e-22, 1.28e-22, 1.03e-22, mean 1.33e-22 (|F°|=0.634)  a=(0.3 - 0.25j): 5.66e-18, 1.64e-23, 1.64e-23, mean 5.66e-18 (|F°|=8.99e+3)  a=(0.7 + 0.25j): 5.51e-18, 5.08e-23, 2.97e-23, mean 5.51e-18 (|F°|=4.13e+4)  [25 s]
+   x = (0.3 - 0.5j) a=(0.45 - 0.1j): 8.76e-23, 3.69e-23, 7.29e-23, mean 6.57e-23 (|F°|=0.0845)  a=(0.62 + 0.08j): 1.7e-22, 4.48e-23, 3.35e-23, mean 1.7e-22 (|F°|=0.104)  a=(0.21 + 0.37j): 4.18e-23, 6.26e-24, 2.33e-23, mean 2.89e-23 (|F°|=0.461)  a=(0.65 - 0.25j): 4.11e-18, 1.11e-22, 4.52e-23, mean 4.11e-18 (|F°|=1.03e+4)  a=(0.35 + 0.25j): 1.11e-17, 4.67e-23, 5.32e-23, mean 1.11e-17 (|F°|=4.41e+4)  [25 s]
+   x = (1.7 - 0.5j) a=(0.45 - 0.1j): 6.19e-23, 6.46e-23, 3.65e-22, mean 6.78e-23 (|F°|=0.0983)  a=(0.62 + 0.08j): 8.85e-23, 3.93e-22, 5.6e-23, mean 2.79e-22 (|F°|=0.117)  a=(0.21 + 0.37j): 1.54e-22, 5.04e-22, 2.45e-22, mean 4.02e-22 (|F°|=0.576)  a=(1.35 - 0.25j): 6.24e-18, 7.99e-23, 1.13e-22, mean 6.24e-18 (|F°|=1.03e+4)  a=(-0.35 + 0.25j): 9.83e-18, 2.9e-23, 1.16e-22, mean 9.83e-18 (|F°|=4.41e+4)  [32 s]
+   x = (-2.3 - 2.0j) a=(0.45 - 0.1j): 2.51e-22, 8.68e-22, 1.03e-22, mean 1.03e-19 (|F°|=7.89e-6)  a=(0.62 + 0.08j): 1.09e-21, 1.34e-21, 4.89e-23, mean 2.54e-19 (|F°|=8.97e-6)  a=(0.21 + 0.37j): 1.06e-22, 5.12e-22, 1.6e-22, mean 1.72e-20 (|F°|=0.000176)  a=(-0.65 - 1.0j): 1.27e-17, 1.77e-22, 8.86e-23, mean 1.27e-17 (|F°|=74.5)  a=(1.65 + 1.0j): 1.01e-17, 1.72e-22, 6.42e-23, mean 1.01e-17 (|F°|=3.98e+4)  [36 s]
+   x = (-0.4 - 2.0j) a=(0.45 - 0.1j): 9.78e-22, 2.78e-22, 2.1e-23, mean 9.09e-20 (|F°|=7.89e-6)  a=(0.62 + 0.08j): 1.09e-21, 3.61e-22, 1.24e-22, mean 2.13e-19 (|F°|=8.97e-6)  a=(0.21 + 0.37j): 2.33e-22, 3.81e-22, 5.31e-23, mean 1.47e-20 (|F°|=0.000176)  a=(0.3 - 1.0j): 1.46e-17, 9.79e-23, 2.08e-23, mean 1.46e-17 (|F°|=74.4)  a=(0.7 + 1.0j): 4.71e-18, 5.88e-23, 3.73e-23, mean 4.71e-18 (|F°|=3.98e+4)  [33 s]
+   x = (0.3 - 2.0j) a=(0.45 - 0.1j): 1.52e-21, 1.44e-21, 4.7e-24, mean 2.78e-19 (|F°|=7.89e-6)  a=(0.62 + 0.08j): 4.31e-22, 9.12e-22, 1.22e-22, mean 1.85e-19 (|F°|=8.97e-6)  a=(0.21 + 0.37j): 3.47e-22, 1.13e-21, 5.2e-23, mean 3.48e-20 (|F°|=0.000176)  a=(0.65 - 1.0j): 6.59e-18, 3.1e-23, 1.01e-22, mean 6.59e-18 (|F°|=74.5)  a=(0.35 + 1.0j): 1.56e-17, 2.66e-23, 8.16e-23, mean 1.56e-17 (|F°|=3.98e+4)  [27 s]
+   x = (1.7 - 2.0j) a=(0.45 - 0.1j): 8.54e-22, 6.79e-22, 3.79e-23, mean 1.22e-19 (|F°|=7.89e-6)  a=(0.62 + 0.08j): 1.03e-21, 1.28e-21, 4.0e-23, mean 2.09e-19 (|F°|=8.97e-6)  a=(0.21 + 0.37j): 1.08e-21, 6.64e-22, 3.08e-23, mean 4.51e-20 (|F°|=0.000176)  a=(1.35 - 1.0j): 6.83e-18, 5.54e-23, 8.42e-23, mean 6.83e-18 (|F°|=74.5)  a=(-0.35 + 1.0j): 4.7e-18, 5.37e-23, 4.7e-23, mean 4.7e-18 (|F°|=3.98e+4)  [30 s]
+
+
+(a2) the same with J, I by direct quadrature along b L* (second method), x = 0.3 - 0.6i and -2.3 - 0.5i, 22 digits
+   x = (0.3 - 0.6j) (Q^1/2,-1) 3.48e-23  (-Q^1/2,R) 4.56e-23  (-1,-R) 2.91e-23  (Q^1/2,-1) 1.01e-22  (-Q^1/2,R) 5.45e-23  (-1,-R) 1.91e-23
+   x = (-2.3 - 0.5j) (Q^1/2,-1) 3.14e-22  (-Q^1/2,R) 1.49e-22  (-1,-R) 5.99e-23  (Q^1/2,-1) 5.96e-22  (-Q^1/2,R) 1.08e-22  (-1,-R) 8.56e-22
+
+(a) Theorem 82: f_mu(e^{2 pi i a}) = Phi[g_nu](a) for the three pairs; and F° = Phi[U°]. 32 digits.
+    a off the lattice (0.45 - 0.1i, 0.62 + 0.08i, 0.21 + 0.37i) and next to the poles of f_{Q^1/2}: a = 1/2 + x/2 + 1e-6,
+    a = 1/2 + x/2 - x + 1e-6 (z next to -mu^{-1} Q^k, k = 0, 1). Distances of alpha from Z + xZ: x/2, 1/2 + x/2, 1/2 -> |x|/2 etc.
+   x = (-0.4 - 0.5j) a=(0.45 - 0.1j): 9.39e-33, 4.97e-33, 7.94e-33, mean 1.11e-32 (|F°|=0.0867)  a=(0.62 + 0.08j): 1.02e-32, 7.28e-33, 6.38e-33, mean 1.73e-32 (|F°|=0.112)  a=(0.21 + 0.37j): 7.33e-33, 5.66e-33, 6.46e-33, mean 6.08e-33 (|F°|=0.634)  a=(0.3 - 0.25j): 2.08e-28, 1.03e-32, 6.02e-33, mean 2.08e-28 (|F°|=8.99e+3)  a=(0.7 + 0.25j): 2.12e-28, 7.02e-33, 3.41e-33, mean 2.12e-28 (|F°|=4.13e+4)  [64 s]
+   x = (1.7 - 2.0j) a=(0.45 - 0.1j): 6.49e-32, 4.25e-32, 3.39e-33, mean 3.16e-30 (|F°|=7.89e-6)  a=(0.62 + 0.08j): 9.54e-32, 2.9e-32, 1.28e-32, mean 1.51e-29 (|F°|=8.97e-6)  a=(0.21 + 0.37j): 4.98e-32, 2.2e-32, 6.25e-33, mean 1.82e-30 (|F°|=0.000176)  a=(1.35 - 1.0j): 1.66e-28, 1.05e-32, 2.28e-33, mean 1.66e-28 (|F°|=74.5)  a=(-0.35 + 1.0j): 5.09e-28, 8.89e-33, 1.54e-33, mean 5.09e-28 (|F°|=3.98e+4)  [71 s]
+
+
+(b) Theorem 83: mu = e^{2 pi i alpha}, nu = e^{2 pi i alpha/x}; control: nu = e^{-2 pi i alpha/x} (v81's pairing)
+    columns per alpha: dist(alpha, Z + xZ), dist(alpha/x, Z + Z/x); max rel. difference over a in {0.45 - 0.1i, 0.62 + 0.08i,
+    0.21 + 0.37i}; the same with the control
+   x = (0.3 - 0.6j) alpha=(0.2 + 0.1j) (d 0.22, 0.33): 2.17e-22 / control 3.0  alpha=(-0.33 + 0.27j) (d 0.33, 0.49): 3.37e-22 / control 2.3  alpha=(0.71 - 0.05j) (d 0.29, 0.44): 1.42e-22 / control 0.58  alpha=(0.01 + 0.003j) (d 0.01, 0.016): 1.7e-22 / control 2.1  alpha=(0.0024 - 0.0018j) (d 0.003, 0.0045): 6.27e-22 / control 2.0
+   x = (-0.4 - 0.7j) alpha=(0.2 + 0.1j) (d 0.22, 0.28): 9.06e-23 / control 3.0  alpha=(-0.33 + 0.27j) (d 0.43, 0.53): 4.28e-22 / control 2.0  alpha=(0.71 - 0.05j) (d 0.29, 0.37): 1.84e-22 / control 1.5  alpha=(0.01 + 0.003j) (d 0.01, 0.013): 2.37e-22 / control 2.1  alpha=(-0.0002 - 0.0036j) (d 0.0036, 0.0045): 2.8e-22 / control 2.1
+   x = (-2.3 - 0.5j) alpha=(0.2 + 0.1j) (d 0.22, 0.095): 9.81e-22 / control 3.4  alpha=(-0.33 + 0.27j) (d 0.43, 0.18): 5.03e-22 / control 0.45  alpha=(0.71 - 0.05j) (d 0.29, 0.13): 6.09e-22 / control 2.1  alpha=(0.01 + 0.003j) (d 0.01, 0.0044): 3.9e-22 / control 2.1  alpha=(-0.0082 - 0.0066j) (d 0.011, 0.0045): 2.2e-22 / control 2.2
+   x = (1.7 - 0.1j) alpha=(0.2 + 0.1j) (d 0.1, 0.059): 2.17e-21 / control 1.7  alpha=(-0.33 + 0.27j) (d 0.099, 0.058): 3.54e-21 / control 2.5  alpha=(0.71 - 0.05j) (d 0.051, 0.03): 3.1e-21 / control 2.8  alpha=(0.01 + 0.003j) (d 0.01, 0.0061): 5.14e-21 / control 5.1  alpha=(0.007 + 0.003j) (d 0.0076, 0.0045): 3.54e-21 / control 3.5
+   x = (0.3 - 2.0j) alpha=(0.2 + 0.1j) (d 0.22, 0.11): 4.5e-23 / control 3.0  alpha=(-0.33 + 0.27j) (d 0.43, 0.21): 7.83e-23 / control 10.0  alpha=(0.71 - 0.05j) (d 0.29, 0.15): 1.21e-22 / control 1.2  alpha=(0.01 + 0.003j) (d 0.01, 0.0052): 2.78e-22 / control 2.1  alpha=(0.0052 - 0.0074j) (d 0.009, 0.0045): 1.83e-22 / control 2.1
+
+
+(c) Lemma P49 and Proposition Q (i): L y = y(a) - zq y(a+x) - zq^2 y(a+2x) (q = 1/Q); L j0 = 1, L i0 = L i1 = 0;
+    (b): j0(a+1) + i0(a+1) = j0(a), -T i0(a+1) + i1(a+1) = i0(a), (T/P) i0(a+1) = i1(a);
+    (c): Phi[g] for g = g_{-1} + 0.7 n_P and g = g_nu (generic nu): period 1 and (E_{Q,1}) in z.  24 digits
+   x = (0.3 - 0.6j) a=(0.45 - 0.1j): Lj0-1 1.9e-25 Li0 8.7e-25 Li1 2.7e-24 | (b) 2.41e-24 8.4e-25 6.2e-25 | (c) per 2.45e-24 E_Q 2.41e-24; per 8.05e-25 E_Q 2.4e-24  a=(0.21 + 0.37j): Lj0-1 4.1e-25 Li0 4.9e-25 Li1 6.1e-25 | (b) 8.94e-25 3.15e-25 2.27e-25 | (c) per 7.71e-25 E_Q 2.93e-25; per 6.51e-25 E_Q 5.87e-25
+   x = (-2.3 - 0.5j) a=(0.45 - 0.1j): Lj0-1 1.1e-24 Li0 3.3e-24 Li1 3.9e-24 | (b) 6.32e-25 6.68e-25 4.33e-25 | (c) per 8.64e-24 E_Q 1.46e-23; per 3.0e-24 E_Q 3.47e-24  a=(0.21 + 0.37j): Lj0-1 2.5e-24 Li0 3.9e-25 Li1 1.9e-24 | (b) 4.35e-25 3.83e-25 2.3e-25 | (c) per 1.41e-23 E_Q 1.37e-23; per 3.2e-24 E_Q 6.77e-24
+   x = (1.7 - 0.1j) a=(0.45 - 0.1j): Lj0-1 1.4e-24 Li0 8.1e-25 Li1 2.7e-24 | (b) 9.75e-25 4.0e-25 4.35e-25 | (c) per 4.15e-25 E_Q 4.89e-24; per 1.94e-24 E_Q 3.1e-24  a=(0.21 + 0.37j): Lj0-1 3.9e-23 Li0 2.5e-23 Li1 1.3e-23 | (b) 5.03e-23 2.18e-23 2.89e-25 | (c) per 3.34e-23 E_Q 2.21e-23; per 3.81e-23 E_Q 2.52e-23
+   x = (-0.4 - 2.0j) a=(0.45 - 0.1j): Lj0-1 4.6e-25 Li0 1.1e-24 Li1 1.2e-23 | (b) 1.85e-24 4.07e-25 5.83e-25 | (c) per 1.52e-24 E_Q 3.66e-24; per 1.99e-24 E_Q 4.04e-23  a=(0.21 + 0.37j): Lj0-1 3.2e-25 Li0 3.5e-25 Li1 1.6e-24 | (b) 1.03e-24 4.3e-25 3.68e-25 | (c) per 8.06e-25 E_Q 3.55e-24; per 1.75e-25 E_Q 1.02e-24
+
+
+(d) Lemma P50: K[n_P](a) = kappa n_Q(z), kappa = x kappa+ (-Q;Q) J_Q^3/(Pi J_B^3); generic a, and next to the poles
+    z = -Q^k (a = 1/2 - kx + 1e-7, k = 0, 1, -1, 2): there both sides ~1e7 and the quotient is the ratio of residues
+   x = (0.3 - 0.6j) |kappa| = 0.7566    1.96e-24 (|.| 0.75)  1.72e-24 (|.| 1.1)  6.94e-25 (|.| 0.62)  5.66e-19 (|.| 1.2e+6)  3.91e-19 (|.| 2.7e+4)  4.46e-19 (|.| 2.7e+4)  2.96e-19 (|.| 1.2e+6)
+   x = (-2.3 - 0.5j) |kappa| = 0.2605    1.88e-24 (|.| 0.26)  1.48e-24 (|.| 0.36)  1.91e-24 (|.| 0.23)  7.25e-19 (|.| 4.0e+5)  1.1e-17 (|.| 1.7e+4)  8.03e-19 (|.| 1.7e+4)  3.42e-18 (|.| 4.0e+5)
+   x = (1.7 - 0.1j) |kappa| = 0.4027    3.64e-24 (|.| 0.16)  1.11e-24 (|.| 0.32)  4.09e-24 (|.| 0.3)  3.24e-19 (|.| 3.0e+5)  2.38e-19 (|.| 1.1e+5)  1.08e-18 (|.| 1.4e+5)  9.85e-19 (|.| 2.7e+5)
+   x = (-0.4 - 2.0j) |kappa| = 0.1928    2.61e-25 (|.| 0.2)  9.33e-26 (|.| 0.28)  2.36e-25 (|.| 0.16)  4.25e-19 (|.| 3.1e+5)  1.85e-13 (|.| 0.97)  2.28e-18 (|.| 1.1)  7.41e-19 (|.| 3.1e+5)
+   x = (-0.4 - 0.1j) |kappa| = 1.547     2.44e-24 (|.| 0.6)  1.59e-24 (|.| 1.0)  2.26e-24 (|.| 1.0)  4.1e-19 (|.| 1.2e+6)  3.47e-19 (|.| 4.9e+5)  4.07e-19 (|.| 4.4e+5)  1.43e-19 (|.| 1.3e+6)
+
+
+(d2) Lemma P50 at x = -0.4 - 2i next to z = -Q^k, k = 1, 2 (Im a = 2, 4): Theorem 37 at 24 / 34 digits, quadrature at 24
+   k=1: 1.85e-13 / 2.93e-23 / 1.85e-13   k=2: 7.41e-19 / 1.31e-28 / 6.53e-19
+
+
+(e) Theorem 81 / Lemma P52 (b)-(e): eps(nu) kappa+ = (Q;Q^2)^2 [chat - c_Q T_Q(-mu)^2]/2 for nu = e^{2 pi i alpha/x},
+    mu = e^{2 pi i alpha}; eps from the Borel sums and my G; the S-forms; and towards the cusp (Im x -> -inf)
+   x = (0.3 - 0.6j) |Q| = 0.0231   P52e 1.15e-24  Q^1/2: id 6.18e-25 P52b 5.93e-25 P52c 2.1e-24 V- 8.5e-27  -Q^1/2: id 1.97e-25 P52b 5.96e-25 P52c 8.01e-25 V- 8.5e-27  -1: id 1.52e-25 P52b 6.14e-25 P52c 6.9e-25 V- 1.5e-26  gen: id 3.05e-25 P52b 2.37e-25 P52c 1.31e-24 V- 4.9e-27
+   x = (-2.3 - 0.5j) |Q| = 0.0432   P52e 3.9e-24  Q^1/2: id 1.79e-24 P52b 3.05e-24 P52c 6.46e-25 V- 2.6e-24  -Q^1/2: id 2.65e-24 P52b 4.88e-24 P52c 1.3e-24 V- 3.2e-24  -1: id 3.51e-24 P52b 6.58e-24 P52c 2.05e-24 V- 4.6e-24  gen: id 6.8e-25 P52b 2.77e-24 P52c 4.32e-24 V- 1.8e-24
+   x = (1.7 - 0.1j) |Q| = 0.533    P52e 2.15e-24  Q^1/2: id 1.54e-21 P52b 1.55e-21 P52c 8.27e-24 V- 1.6e-21  -Q^1/2: id 1.54e-21 P52b 1.53e-21 P52c 6.86e-24 V- 1.6e-21  -1: id 1.57e-6 P52b 1.57e-6 P52c 4.09e-9 V- 1.6e-6  gen: id 1.02e-21 P52b 1.03e-21 P52c 7.87e-24 V- 1.0e-21
+   x = (-0.4 - 2.0j) |Q| = 3.49e-6  P52e 6.21e-25  Q^1/2: id 1.06e-23 P52b 7.69e-24 P52c 1.53e-25 V- 2.4e-24  -Q^1/2: id 1.06e-22 P52b 5.75e-24 P52c 1.04e-22 V- 1.7e-24  -1: id 3.99e-25 P52b 5.85e-25 P52c 2.07e-25 V- 1.2e-25  gen: id 5.23e-25 P52b 1.46e-25 P52c 2.62e-25 V- 6.9e-26
+   x = (0.3 - 3.0j) |Q| = 6.51e-9  P52e 1.76e-24  Q^1/2: id 1.32e-22 P52b 8.27e-23 P52c 1.52e-22 V- 2.0e-23  -Q^1/2: id 9.86e-23 P52b 6.98e-23 P52c 1.52e-22 V- 1.1e-23  -1: id 2.39e-24 P52b 3.68e-25 P52c 6.2e-25 V- 8.1e-26  gen: id 1.03e-24 P52b 1.34e-24 P52c 7.23e-25 V- 4.2e-26
+   x = (0.1 - 4.5j) |Q| = 5.26e-13 P52e 1.24e-24  Q^1/2: id 5.67e-20 P52b 2.84e-21 P52c 5.49e-20 V- 3.3e-21  -Q^1/2: id 6.98e-20 P52b 4.34e-21 P52c 6.99e-20 V- 3.5e-21  -1: id 1.03e-24 P52b 1.55e-25 P52c 2.07e-25 V- 1.7e-26  gen: id 3.93e-25 P52b 3.74e-25 P52c 9.25e-26 V- 2.9e-26
+
+
+(e2) x = 1.7 - 0.1i at 34 digits, direction nu = -R (mu = -1): identity 1.94e-12; eps(-R) + s^h/8: 1.94e-12; V- component 1.8e-12
+
+
+(e3) x = 1.7 - 0.1i, direction -R: eps(-R) against -s^h/8 at 24, 34, 50 digits (|eps(-R)| = 6e-16, a small number)
+   24 digits: eps(-R) = (4.84573858847e-16 + 3.64366563959e-16j), -s^h/8 = (4.84574811318e-16 + 3.64366556746e-16j), relative difference 1.57e-6, absolute 9.5e-22; V- component 9.6e-22
+   34 digits: eps(-R) = (4.84574808628e-16 + 3.64366560945e-16j), -s^h/8 = (4.84574808629e-16 + 3.64366560945e-16j), relative difference 1.94e-12, absolute 1.2e-27; V- component 1.1e-27
+   50 digits: eps(-R) = (4.84574808629e-16 + 3.64366560945e-16j), -s^h/8 = (4.84574808629e-16 + 3.64366560945e-16j), relative difference 6.15e-21, absolute 3.7e-36; V- component 3.9e-36
+
+
+(f) Observation L1: Phi[G](1/2 + kx) (T = 1, G at -P) = F°(-q^k), k = -6 .. 6, at the 12 points (22 digits)
+   x = (-2.3 - 0.1j) -6:1.9e-19 -5:1.1e-17 -4:2.5e-12 -3:8.3e-21 -2:1.9e-20 -1:3.5e-20 0:1.1e-20 1:7.2e-20 2:3.5e-20 3:2.9e-20 4:4.7e-20 5:4.2e-20 6:3.7e-20  [357 s]
+   x = (-0.4 - 0.1j) -6:2.9e-20 -5:1.1e-17 -4:3.5e-12 -3:8.4e-23 -2:2.0e-22 -1:9.2e-23 0:1.3e-22 1:2.1e-22 2:8.2e-23 3:3.7e-23 4:8.1e-23 5:1.2e-22 6:2.0e-22  [79 s]
+   x = (0.3 - 0.1j) -6:1.4e-20 -5:1.1e-17 -4:2.5e-12 -3:1.6e-22 -2:1.5e-22 -1:3.6e-23 0:1.7e-22 1:2.1e-22 2:8.0e-23 3:6.0e-23 4:3.7e-23 5:1.0e-22 6:6.0e-23  [72 s]
+   x = (1.7 - 0.1j) -6:1.8e-19 -5:1.1e-17 -4:2.5e-12 -3:1.0e-20 -2:2.6e-20 -1:4.1e-20 0:1.9e-20 1:6.9e-20 2:4.1e-20 3:3.2e-20 4:5.4e-20 5:4.7e-20 6:4.2e-20  [186 s]
+   x = (-2.3 - 0.5j) -6:9.9e-10 -5:6.7e-15 -4:3.7e-18 -3:2.0e-21 -2:1.8e-21 -1:4.1e-22 0:1.3e-21 1:5.0e-22 2:6.1e-22 3:7.0e-22 4:7.2e-22 5:7.3e-22 6:3.6e-22  [183 s]
+   x = (-0.4 - 0.5j) -6:1.5e-10 -5:7.7e-15 -4:5.6e-18 -3:5.6e-21 -2:1.1e-21 -1:2.2e-23 0:1.0e-22 1:5.3e-23 2:4.3e-23 3:2.5e-23 4:1.1e-22 5:2.7e-23 6:7.7e-23  [73 s]
+   x = (0.3 - 0.5j) -6:1.8e-10 -5:1.5e-14 -4:1.3e-18 -3:9.5e-21 -2:3.6e-22 -1:2.8e-23 0:4.8e-23 1:2.3e-23 2:4.3e-23 3:4.1e-23 4:7.4e-23 5:6.6e-23 6:3.1e-23  [111 s]
+   x = (1.7 - 0.5j) -6:9.0e-10 -5:3.6e-14 -4:4.5e-17 -3:3.1e-20 -2:1.6e-21 -1:1.7e-23 0:3.1e-22 1:1.5e-22 2:1.3e-22 3:3.0e-22 4:5.5e-22 5:5.7e-22 6:3.8e-22  [210 s]
+   x = (-2.3 - 2.0j) -6:6.7e+27 -5:1.2e+11 -4:0.36 -3:6.8e-13 -2:8.8e-18 -1:1.8e-22 0:2.6e-19 1:1.4e-22 2:1.8e-22 3:3.3e-22 4:1.3e-22 5:5.2e-22 6:5.7e-22  [277 s]
+   x = (-0.4 - 2.0j) -6:4.3e+27 -5:1.2e+11 -4:0.6 -3:1.2e-12 -2:1.4e-17 -1:3.6e-24 0:4.4e-20 1:8.2e-23 2:6.8e-23 3:1.8e-22 4:6.9e-23 5:2.7e-22 6:1.4e-22  [200 s]
+   x = (0.3 - 2.0j) -6:4.3e+27 -5:1.3e+11 -4:0.62 -3:1.3e-12 -2:6.3e-18 -1:3.7e-23 0:4.6e-19 1:1.6e-23 2:3.5e-23 3:1.1e-22 4:1.8e-22 5:1.9e-22 6:1.1e-23  [192 s]
+   x = (1.7 - 2.0j) -6:7.5e+27 -5:1.6e+11 -4:1.1 -3:4.2e-12 -2:2.3e-17 -1:6.7e-23 0:2.7e-20 1:1.1e-22 2:1.4e-22 3:3.9e-22 4:3.7e-22 5:4.6e-22 6:3.1e-22  [247 s]
+
+
+(f2) Observation L1 at k = -6 .. -4 again (the cells that lost digits in f): Theorem 37 at 22 / 34 digits, quadrature at 22
+   x = (-0.4 - 0.1j) k=-6: 2.9e-20 / 3.1e-24 / 2.1e-22   k=-5: 1.1e-17 / 1.1e-17 / 1.2e-22   k=-4: 3.5e-12 / 3.5e-12 / 1.6e-23
+   x = (0.3 - 0.1j) k=-6: 1.4e-20 / 2.6e-24 / 8.9e-23   k=-5: 1.1e-17 / 1.1e-17 / 9.9e-23   k=-4: 2.5e-12 / 2.5e-12 / 5.6e-23
+   x = (-2.3 - 0.5j) k=-6: 9.9e-10 / 6.6e-22 / 7.0e-22   k=-5: 6.7e-15 / 2.9e-26 / 3.7e-22   k=-4: 3.7e-18 / 5.5e-29 / 8.6e-23
+
+
+(f3) Observation L1 at k = -6 .. -3 with J, I by direct quadrature only, 22 / 32 digits (Im a = -k Im x up to 12)
+   x = (-0.4 - 0.5j) k=-6: 2.2e-23 / 1.4e-32   k=-5: 4.0e-23 / 8.1e-33   k=-4: 9.2e-23 / 3.9e-33   k=-3: 1.4e-22 / 5.4e-33
+   x = (1.7 - 0.5j) k=-6: 1.4e-22 / 1.0e-32   k=-5: 2.7e-23 / 1.1e-32   k=-4: 2.4e-22 / 1.3e-32   k=-3: 5.3e-23 / 4.5e-32
+   x = (0.3 - 2.0j) k=-6: 4.4e-22 / 1.9e-32   k=-5: 3.5e-22 / 8.0e-33   k=-4: 3.4e-22 / 9.0e-33   k=-3: 1.6e-22 / 1.7e-32
+   x = (-2.3 - 2.0j) k=-6: 2.9e-22 / 4.1e-32   k=-5: 2.2e-22 / 2.4e-32   k=-4: 5.1e-22 / 9.7e-33   k=-3: 1.8e-22 / 3.7e-33
+
+
+(g) Theorem 80 (D1) completely, my own G: (g_nu(-1), g_nu(-1/R^2)) = G + eps(nu) V+ (V- component), eps(-1) + eps(R),
+    eps(-R) + s^h/8 (s^h at u = 1 + 1/x, round 7), eps(-1) = Pi^6 J_B/8, Theorem 85 (b); nome R = -P
+   x = (0.3 - 0.6j) |R| = 0.015 V- comps 8.5e-27, 1.3e-26, 1.5e-26, 8.1e-27; eps(-1)+eps(R) 9.9e-25; eps(-R)+s^h/8 7.61e-25; eps(-1) vs Pi^6 J_B/8 5.93e-25
+   x = (-2.3 - 0.5j) |R| = 0.753 V- comps 2.6e-24, 3.1e-24, 4.6e-24, 1.8e-24; eps(-1)+eps(R) 3.3e-24; eps(-R)+s^h/8 3.15e-24; eps(-1) vs Pi^6 J_B/8 4.93e-24
+   x = (1.7 - 0.1j) |R| = 0.897 V- comps 1.6e-21, 1.6e-21, 1.6e-6, 1.4e-21; eps(-1)+eps(R) 3.1e-21; eps(-R)+s^h/8 1.57e-6; eps(-1) vs Pi^6 J_B/8 1.53e-21
+   x = (-0.4 - 2.0j) |R| = 0.221 V- comps 2.4e-24, 1.8e-24, 1.2e-25, 3.3e-25; eps(-1)+eps(R) 1.3e-23; eps(-R)+s^h/8 2.16e-24; eps(-1) vs Pi^6 J_B/8 1.04e-23
+   x = (-0.4 - 0.1j) |R| = 0.158 V- comps 6.9e-25, 8.2e-25, 1.7e-25, 3.6e-25; eps(-1)+eps(R) 4.5e-24; eps(-R)+s^h/8 1.16e-24; eps(-1) vs Pi^6 J_B/8 3.69e-24
+
+
+(h) Theorem 84 with my own N, M of the pair (round 4, tau = -u below the axis): N = g_nu(R) - M g_nu~(R~),
+    nu = e^{2 pi i beta} at R = e^{pi i u}, nu~ = e^{2 pi i beta/u} at R~ = e^{-pi i/u}; the wrong pairing nu~ = e^{-2 pi i beta/u}
+    as control; 20 digits
+   u = (0.3 + 0.8j) beta=0.5: 1.04e-20 (ctl 9.5e-21)  beta=(0.15 + 0.4j): 1.01e-20 (ctl 7.2e-21)  beta=(0.65 + 0.4j): 1.27e-21 (ctl 1.3e-21)  beta=(0.23 + 0.11j): 7.35e-21 (ctl 1.0e-20)  beta=(-0.4 + 0.3j): 2.05e-21 (ctl 2.0e-21)
+   u = (-0.6 + 0.9j) beta=0.5: 9.93e-21 (ctl 1.0e-20)  beta=(-0.3 + 0.45j): 8.09e-21 (ctl 1.1e-20)  beta=(0.2 + 0.45j): 4.22e-21 (ctl 4.2e-21)  beta=(0.23 + 0.11j): 2.2e-20 (ctl 2.0e-20)  beta=(-0.4 + 0.3j): 4.39e-21 (ctl 3.7e-21)
+   u = (1.6 + 0.5j) beta=0.5: 3.38e-21 (ctl 3.9e-21)  beta=(0.8 + 0.25j): 4.69e-21 (ctl 3.7e-21)  beta=(1.3 + 0.25j): 1.52e-20 (ctl 6.6e-21)  beta=(0.23 + 0.11j): 8.25e-21 (ctl 8.3e-21)  beta=(-0.4 + 0.3j): 1.32e-20 (ctl 4.3e-21)
+   u = (-0.2 + 0.5j) beta=0.5: 6.81e-21 (ctl 6.8e-21)  beta=(-0.1 + 0.25j): 2.67e-20 (ctl 2.4e-20)  beta=(0.4 + 0.25j): 2.12e-21 (ctl 2.0e-21)  beta=(0.23 + 0.11j): 1.86e-21 (ctl 2.0e-21)  beta=(-0.4 + 0.3j): 1.04e-21 (ctl 9.8e-22)
+
+=== Priority 1, v75 (p3.py) ===
+
+(a) Lemma P43 exactly to r^300: the bilateral sum U(z) = sum_{n in Z} z^n r^{n(n+1)} (-r;r^2)_n with
+    (-r;r^2)_{-m} = r^{m^2}/(-r;r^2)_m, against th^ = th/(-r;r^2), th = (r;r^2)(r^4;r^4), A1, A2 from their definitions
+   U(-1) - th^ A1: mismatches [];  r U(-r^2) + th^ A2: mismatches [] (first coefficients of U(-1): [1, -1, 0, -2, 1, -1, 3, -1]) [0 s]
+   u~ = u - U(-1) and r v~ = r (v - U(-r^2)) against the single sums of v75: mismatches [], [] [0 s]
+
+
+(b) Theorem 70 above the axis, round 4's N, M of the pair (quadrature), 20 digits: |b - M b'|/|b|, |w~ - N - M w~'|/|w~|,
+    and the sanity check |w - N - M w'|/|w| (round 4); r = e^{pi i tau}, r~ = e^{-pi i/tau}
+   tau = (0.3 + 0.8j) |r~| = 0.032: b law 7.6e-21, w~ law 9.0e-21, w law 2.9e-20, |w~ - (w - b)| 6.8e-21 [0 s]
+   tau = (-0.4 + 0.6j) |r~| = 0.027: b law 4.6e-21, w~ law 4.4e-21, w law 2.4e-20, |w~ - (w - b)| 3.9e-21 [0 s]
+   tau = (0.9 + 0.5j) |r~| = 0.227: b law 5.7e-21, w~ law 6.0e-21, w law 6.1e-21, |w~ - (w - b)| 1.7e-21 [1 s]
+   tau = (0.7 + 0.15j) |r~| = 0.399: b law 5.6e-21, w~ law 8.3e-21, w law 3.8e-21, |w~ - (w - b)| 3.6e-21 [1 s]
+   tau = (-0.8 + 0.12j) |r~| = 0.562: b law 2.2e-21, w~ law 3.1e-21, w law 2.6e-21, |w~ - (w - b)| 3.4e-21 [43 s]
+   tau = (2.0 + 3.0j) |r~| = 0.484: b law 4.4e-21, w~ law 8.1e-21, w law 1.4e-16, |w~ - (w - b)| 2.4e-38 [43 s]
+   tau = (0.05 + 0.3j) |r~| = 0.000: b law 4.7e-21, w~ law 3.0e-21, w law 1.4e-21, |w~ - (w - b)| 1.2e-21 [44 s]
+
+
+(c) Theorem 71 (a)-(c) below the axis, 24 digits: M (1/2 s^h V+)(R) against sigma^h(Q) U+(Q) (relative), its U- component
+    (relative), and U+ against (-Q;Q)(R0, -Q R1); M from Theorem 37 (round 6b) and, second method, direct quadrature
+    (quadrature only where |P| < 0.8: at 1.7 - 0.1i, |P| = 0.90, it is too slow)
+   x = (0.3 - 0.6j) |sigma^h| 4.81e-01: thm37: 1.5e-25, U- 1.6e-25;  quad: 3.4e-25, U- 2.1e-25; |U+ - (-Q;Q)(R0, -Q R1)| 4.8e-27 [56 s]
+   x = (-2.3 - 0.5j) |sigma^h| 5.67e-01: thm37: 1.9e-24, U- 9.3e-25;  quad: 2.6e-24, U- 1.0e-24; |U+ - (-Q;Q)(R0, -Q R1)| 2.1e-25 [441 s]
+   x = (1.7 - 0.1j) |sigma^h| 1.66e-15: thm37: 4.3e-9, U- 1.1e-24; |U+ - (-Q;Q)(R0, -Q R1)| 1.1e-24 [452 s]
+   x = (-0.4 - 2.0j) |sigma^h| 5.00e-01: thm37: 2.4e-24, U- 1.6e-24;  quad: 2.5e-24, U- 1.0e-24; |U+ - (-Q;Q)(R0, -Q R1)| 7.5e-31 [505 s]
+   x = (-0.4 - 0.1j) |sigma^h| 4.24e+00: thm37: 4.9e-24, U- 5.3e-25;  quad: 4.6e-24, U- 5.8e-25; |U+ - (-Q;Q)(R0, -Q R1)| 2.9e-25 [882 s]
+   x = (0.3 - 0.1j) |sigma^h| 4.60e-16: thm37: 7.7e-9, U- 4.7e-25;  quad: 7.7e-9, U- 2.1e-25; |U+ - (-Q;Q)(R0, -Q R1)| 2.5e-25 [1198 s]
+
+=== Priority 2: the q-series statements at their edges, v76-v79 (p2.py) ===
+
+(a) exact Laurent series. Theorem 72 (a) nu_i, (d) Ups_i: definition (j-sum with beta on Z) against the closed form;
+    Theorem 73 (a) N_I, (c) Theta^(I) in t. Compared below LIM = (lowest exponent of either side) + 150 (q) / + 200 (t).
+   integer lattice, i = -30 .. 30: 0 coefficient mismatches; []; e.g. q^(i(i-1)/2) Ups_i starts at i = -30 with [(256, 1), (257, 1), (260, -1)], at i = 30 with [(0, 1), (1, -1), (2, -1), (5, 1)] [0 s]
+   half-integer lattice, I = -30 .. 30: 0 mismatches [] [2 s]
+   L(nu)_i = 0, L(Ups)_i = 0, L(Psi)_i = -2(-1)^i q^{-i(i+1)/2}(-q;q): nonzero coefficients below q^80 over -30 <= i <= 30: {'nu': 0, 'Ups': 0, 'Psi': 0} [3 s]
+
+
+(b) generating functions over the whole lattice, numerically. Columns: |z|/|q|; truncation; |sum - closed form|/|closed|;
+    size of the last terms kept (the truncation error). The closed forms of nu, Ups, Theta are holomorphic in
+    0 < |z| < 1 (their poles are at z in q^{-N}), so the identities should hold below |z| = |q| as well; Psi's has poles at -q^k.
+   t = 0.25 + 0.2i, q = t^2 (|q| = 0.1025)
+   nu   |z| = 0.5|q|   i =  -40 ..   28:  9.96e-80  (last terms 1.3e-327) [0 s]
+   nu   |z| = 1.02|q|  i =  -40 ..   36:  1.32e-80  (last terms 2.2e-339) [0 s]
+   nu   |z| = 1.25|q|  i =  -40 ..   40:  1.07e-79  (last terms 9.5e-343) [0 s]
+   nu   |z| = 0.5      i =  -40 ..  117:  5.26e-80  (last terms 3.2e-365) [0 s]
+   nu   |z| = 0.8      i =  -40 ..  362:  5.27e-81  (last terms 5.6e-373) [0 s]
+   nu   |z| = 0.9      i =  -40 ..  600:  3.89e-80  (last terms 6.4e-375) [1 s]
+   Ups  |z| = 0.5|q|   i =  -40 ..   28:   1.4e-38  (last terms 2.8e-34) [1 s]
+   Ups  |z| = 1.02|q|  i =  -40 ..   36:  5.33e-37  (last terms 4.5e-34) [1 s]
+   Ups  |z| = 1.25|q|  i =  -40 ..   40:  3.57e-37  (last terms 1.2e-34) [1 s]
+   Ups  |z| = 0.5      i =  -40 ..  117:  9.94e-36  (last terms 2.4e-35) [2 s]
+   Ups  |z| = 0.8      i =  -40 ..  362:  9.49e-36  (last terms 1.3e-35) [2 s]
+   Ups  |z| = 0.9      i =  -40 ..  600:  3.83e-28  (last terms 4.3e-28) [3 s]
+   Psi  |z| = 1.02|q|  i = -160 ..   36:     0.119  (last terms 0.089); with the geometric tail of the i < -160 side added (ratio -q/z): 1.3e-36 [6 s]
+   Psi  |z| = 1.25|q|  i = -160 ..   40:  8.61e-16  (last terms 9.9e-16); with the geometric tail of the i < -160 side added (ratio -q/z): 6.92e-37 [9 s]
+   Psi  |z| = 0.5      i =  -51 ..  117:  8.19e-36  (last terms 3.8e-34) [10 s]
+   Psi  |z| = 0.8      i =  -40 ..  362:  8.56e-36  (last terms 2.5e-34) [11 s]
+   Psi  |z| = 0.9      i =  -38 ..  600:  3.53e-28  (last terms 4.4e-28) [12 s]
+   N     |z| = 0.5|q|   I =  -30 ..   28: 2.73e-207  (last terms 1.6e-165); closed form of Lemma P45 (b): 2.73e-207 [12 s]
+   N     |z| = 1.02|q|  I =  -30 ..   36: 3.15e-216  (last terms 3.5e-174); closed form of Lemma P45 (b): 3.15e-216 [13 s]
+   N     |z| = 1.25|q|  I =  -30 ..   40:  7.2e-219  (last terms 1.2e-176); closed form of Lemma P45 (b): 7.2e-219 [14 s]
+   N     |z| = 0.5      I =  -30 ..  117: 5.45e-237  (last terms 3.2e-193); closed form of Lemma P45 (b): 5.45e-237 [14 s]
+   N     |z| = 0.8      I =  -30 ..  362: 2.77e-243  (last terms 6.2e-199); closed form of Lemma P45 (b): 2.77e-243 [15 s]
+   N     |z| = 0.9      I =  -30 ..  600: 7.29e-245  (last terms 2.3e-200); closed form of Lemma P45 (b): 7.29e-245 [16 s]
+   Theta |z| = 0.5|q|   I =  -30 ..   28:  3.14e-39  (last terms 5.6e-34); closed form of Lemma P45 (b): 3.14e-39 [18 s]
+   Theta |z| = 1.02|q|  I =  -30 ..   36:  1.71e-37  (last terms 9.0e-34); closed form of Lemma P45 (b): 1.71e-37 [21 s]
+   Theta |z| = 1.25|q|  I =  -30 ..   40:  1.27e-37  (last terms 2.4e-34); closed form of Lemma P45 (b): 1.27e-37 [24 s]
+   Theta |z| = 0.5      I =  -30 ..  117:  7.08e-36  (last terms 4.8e-35); closed form of Lemma P45 (b): 7.08e-36 [27 s]
+   Theta |z| = 0.8      I =  -30 ..  362:  8.47e-36  (last terms 2.6e-35); closed form of Lemma P45 (b): 8.47e-36 [32 s]
+   Theta |z| = 0.9      I =  -30 ..  600:  3.62e-28  (last terms 8.6e-28); closed form of Lemma P45 (b): 3.62e-28 [38 s]
+   Lemma P45 (a) B(z) and (b) K(z): bilateral series against the theta quotients (30 digits; rel. error B / K)
+     t = (0.55 + 0.0j) (|t| = 0.55): 5.2e-31/2.4e-30  2.0e-31/3.3e-30  9.6e-31/3.1e-30  2.0e-23/6.7e-23  1.2e-22/1.3e-30  5.8e-31/1.8e-22  2.9e-23/5.6e-23  2.6e-31/1.7e-30  1.3e-30/3.9e-31  9.1e-31/2.1e-30
+     t = (0.3 + 0.5j) (|t| = 0.583): 3.9e-31/2.4e-30  4.2e-31/2.5e-30  3.8e-31/4.1e-30  4.0e-23/3.7e-23  3.4e-23/3.1e-31  2.7e-30/8.6e-23  2.7e-23/2.7e-23  4.5e-31/2.7e-30  4.8e-31/1.6e-30  3.4e-31/2.0e-30
+     t = (-0.2 + 0.6j) (|t| = 0.632): 6.6e-31/8.1e-31  2.7e-30/1.4e-30  4.9e-31/3.7e-31  9.9e-23/8.1e-31  1.3e-22/4.7e-23  2.0e-30/3.7e-23  8.9e-23/6.4e-23  7.9e-31/1.4e-30  1.4e-30/1.9e-31  2.8e-30/3.2e-31
+     t = (0.05 - 0.93j) (|t| = 0.931): 1.0e-29/3.4e-30  1.1e-29/2.4e-30  2.8e-30/3.2e-30  2.6e-18/1.8e-22  2.6e-18/4.3e-30  1.1e-30/2.9e-23  2.7e-18/8.6e-23  4.2e-31/1.9e-30  1.1e-30/7.0e-30  1.2e-30/5.2e-30
+     points: 2.3+0.4i, -0.03+0.02i, q(0.4+0.3i), next to the zeros +-q^1/2 of B and -1, t of K, next to the poles 1, q^-2, 0.6+0.2i
+     the four points next to zeros again at 50 digits, t = 0.05 - 0.93i: 1.9e-38/3.0e-42  4.6e-38/5.5e-50  5.8e-50/7.8e-43  5.3e-38/3.3e-42 (the 30-digit losses were cancellation) [55 s]
+
+
+(c) Theorem 75 (c) as exact power series to q^60 (rational coefficients), for i = -8 .. 8:
+    q^{i(i-1)/2} Psi^_i = chat q^{i(i-1)/2} nu_i - ((-1)^i/(2 psi)) Lambda_i, Psi^ = Psi - (m - chat) nu, from the definitions
+    checks: m = ['1/4', '3/4', '-7/4', '7/2', '-21/4', '7'] ...; chat = ['1/4', '27/4', '105/4', '203/2', '1107/4', '735'] ...
+    mismatching coefficients below q^60 for i = -8 .. 8: [(-8, 0), (-7, 0), (-6, 0), (-5, 0), (-4, 0), (-3, 0), (-2, 0), (-1, 0), (0, 0), (1, 0), (2, 0), (3, 0), (4, 0), (5, 0), (6, 0), (7, 0), (8, 0)] [0 s]
+    corollary: 2Psi1° = (-chat R0 + Lambda0/(2psi))/(-Q;Q), 2Psi0° = Q (chat R1 + Lambda1/(2psi))/(-Q;Q) against round 8's
+    exact X U+ + Y U- (stress8/series8.py) to Q^30: mismatches [], []
+    2Psi1° = ['0', '-5', '-16', '-41', '-82', '-153', '-260', '-396', '-550', '-679'] ...
+    2Psi0° = ['0', '1', '6', '21', '64', '150', '326', '655', '1230', '2196'] ... [0 s]
+
+
+(d) Theorem 76 at Q = 0.15 + 0.1i (|Q| = 0.18). G_i = -(-1)^i Q^{i(i-1)/2} Psi*_{-i}/(2(-Q;Q)), Psi* = Psi + a nu + b Ups,
+    from the definitions (lattice sums), a = 0.37 - 0.2i, b = -0.21 + 0.1i unless stated
+   (R) G_{i+2} + Q^{i+1} G_{i+1} + Q^i G_i = 1 for -20 <= i <= 18: max error 2.61e-198
+   (b) i -> +inf: [G_i - sum_{n<N} c_n z^n]/(c_N z^N), z = z_i = -Q^i (-> 1 means the expansion holds to that order)
+     a = (0.37 - 0.2j), b = (-0.21 + 0.1j):  N=1: |ratio-1| 0.0011, 1.1e-6, 1.2e-9, 1.3e-12;  N=2: |ratio-1| 0.031, 3.4e-5, 3.6e-8, 3.8e-11;  N=3: |ratio-1| 0.19, 0.001, 1.1e-6, 1.2e-9;  N=4: |ratio-1| 0.97, 0.031, 3.4e-5, 3.6e-8
+     a = (0.37 - 0.2j), b = 0:  N=1: |ratio-1| 0.0011, 1.1e-6, 1.2e-9, 1.3e-12;  N=2: |ratio-1| 0.031, 3.4e-5, 3.6e-8, 3.8e-11;  N=3: |ratio-1| 0.19, 0.001, 1.1e-6, 1.2e-9;  N=4: |ratio-1| 0.97, 0.031, 3.4e-5, 3.6e-8
+     a = 0, b = (-0.21 + 0.1j):  N=1: |ratio-1| 0.0011, 1.1e-6, 1.2e-9, 1.3e-12;  N=2: |ratio-1| 0.028, 3.4e-5, 3.6e-8, 3.8e-11;  N=3: |ratio-1| 0.16, 0.001, 1.1e-6, 1.2e-9;  N=4: |ratio-1| 0.87, 0.028, 3.4e-5, 3.6e-8
+   (c) i -> -inf: z_i G_i + 1/2 - (-1)^i b J1/(2(-Q;Q)) (should be O(|Q|^|i|)); for b = 0 the ratio test of the other half
+     a = (0.37 - 0.2j), b = (-0.21 + 0.1j): 6.7e-5 (|Q|^|i| 3.4e-5), 7.1e-8 (|Q|^|i| 3.6e-8), 7.5e-11 (|Q|^|i| 3.8e-11), 7.9e-14 (|Q|^|i| 4.0e-14), 8.3e-17 (|Q|^|i| 4.3e-17)
+       b != 0: z_i G_i at i = -15 .. -18 alternates: (-0.43658119 - 0.055768079j), (-0.56341881 + 0.055768079j), (-0.43658119 - 0.055768079j), (-0.56341881 + 0.055768079j) (no limit, so no expansion in 1/z)
+     a = 0, b = (-0.21 + 0.1j): 6.7e-5 (|Q|^|i| 3.4e-5), 7.1e-8 (|Q|^|i| 3.6e-8), 7.5e-11 (|Q|^|i| 3.8e-11), 7.9e-14 (|Q|^|i| 4.0e-14), 8.3e-17 (|Q|^|i| 4.3e-17)
+       b != 0: z_i G_i at i = -15 .. -18 alternates: (-0.43658119 - 0.055768079j), (-0.56341881 + 0.055768079j), (-0.43658119 - 0.055768079j), (-0.56341881 + 0.055768079j) (no limit, so no expansion in 1/z)
+     a = (0.37 - 0.2j), b = 0: 8.3e-5 (|Q|^|i| 3.4e-5), 8.7e-8 (|Q|^|i| 3.6e-8), 9.2e-11 (|Q|^|i| 3.8e-11), 9.7e-14 (|Q|^|i| 4.0e-14), 1.0e-16 (|Q|^|i| 4.3e-17)
+       other half, N=1: |ratio-1| 1.1e-6, 1.2e-9, 1.2e-12, 1.3e-15;  N=2: |ratio-1| 6.2e-6, 6.5e-9, 6.9e-12, 7.3e-15;  N=3: |ratio-1| 3.4e-5, 3.6e-8, 3.8e-11, 4.0e-14
+   (d) (G0, G-1) = X_a U+ + Y_a U- with U+- from the v72 frame sums (round 8's definitions), b = 0:
+     a = (0.37 - 0.2j): |Y_a - Y_0| = 9.7e-202;  |X_a - X_0 + a (Q;Q^2)^2/2| = 1.4e-201
+     a = (-1.3 + 0.4j): |Y_a - Y_0| = 2.0e-201;  |X_a - X_0 + a (Q;Q^2)^2/2| = 5.1e-201
+     a = (0.72896 + 2.1884j): |Y_a - Y_0| = 3.5e-201;  |X_a - X_0 + a (Q;Q^2)^2/2| = 7.5e-201
+     a = chat - m (the canonical solution) against round 8's exact X, Y (to Q^120, |Q|^121 = 9.3e-91): |X - X8| = 1.9e-75, |Y - Y8| = 3.1e-86  [6 s]
+
+
+(e) v79 Remark 2 at Q = 0.2 e^{0.3i}: the series at z = 0, sum c_n z^n, c_n = Q^{-n(n+1)}(-Q;Q)_n, summed in base Q^2:
+    S_lam(z) = sum_m phi0(lam Q^{2m})/Theta(lam Q^{2m}/z), Theta(y) = j(-y; Q^2) (my normalisation: S[xi^n] = Q^{-n(n-1)} z^n),
+    G_i = S_{lam Q^i}(z_i); then Psi* - Psi = a nu + b Ups
+   phi0 closed form against sum c_n Q^{n(n-1)} xi^n at xi = 0.004 + 0.01i (|xi| < |Q|^2): 1.23e-50
+   S_lam[xi^n] = Q^{-n(n-1)} z^n, n = 0 .. 3: 2.1e-50, 1.6e-50, 1.4e-50, 1.1e-50
+   lam = (0.37 + 0.52j)   (R): 2.4e-50; a, b fit at n = 0, 1, residual at n = -4 .. 4: 1.4e-50; |b - T(-lam)| = 2.0e-50 (|b| = 3.66); (a + m)/c = (-36.62092402 + 18.1676288492j)
+   lam = (-0.9 + 0.3j)    (R): 1.2e-50; a, b fit at n = 0, 1, residual at n = -4 .. 4: 3.6e-50; |b - T(-lam)| = 1.9e-50 (|b| = 0.0689); (a + m)/c = (-1.20428162189 - 0.00500739336653j)
+   lam = (0.0 + 1.0j)     (R): 6.3e-51; a, b fit at n = 0, 1, residual at n = -4 .. 4: 2.2e-50; |b - T(-lam)| = 3.0e-50 (|b| = 1.0); (a + m)/c = (-9.32848217296 - 5.02459156389j)
+   lam = (0.7 + 0.1j)     (R): 3.1e-49; a, b fit at n = 0, 1, residual at n = -4 .. 4: 7.8e-50; |b - T(-lam)| = 3.5e-49 (|b| = 14.6); (a + m)/c = (28.1707529222 + 376.498626693j)
+   lam = (0.05 - 0.31j)   (R): 2.4e-50; a, b fit at n = 0, 1, residual at n = -4 .. 4: 1.4e-49; |b - T(-lam)| = 6.2e-50 (|b| = 0.896); (a + m)/c = (8.3457248532 - 2.1728767516j)
+   lam = -1.0             (R): 1.1e-50; a, b fit at n = 0, 1, residual at n = -4 .. 4: 4.0e-50; |b - T(-lam)| = 2.4e-50 (|b| = 2.36e-50); (a + m)/c = (-1.0 + 9.85446178389e-51j)
+   lam = (-0.1911 - 0.0591j) (R): 2.7e-50; a, b fit at n = 0, 1, residual at n = -4 .. 4: 8.3e-50; |b - T(-lam)| = 5.3e-50 (|b| = 5.28e-50); (a + m)/c = (1.0 - 5.3268796245e-51j)
+   lam = (-1.02 + 0.01j)  (R): 1.4e-50; a, b fit at n = 0, 1, residual at n = -4 .. 4: 4.8e-50; |b - T(-lam)| = 2.8e-50 (|b| = 0.00439); (a + m)/c = (-0.999231900868 - 0.00048996991414j)
+   [90 s]
+

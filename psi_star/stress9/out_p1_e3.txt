@@ -1,0 +1,5 @@
+
+(e3) x = 1.7 - 0.1i, direction -R: eps(-R) against -s^h/8 at 24, 34, 50 digits (|eps(-R)| = 6e-16, a small number)
+   24 digits: eps(-R) = (4.84573858847e-16 + 3.64366563959e-16j), -s^h/8 = (4.84574811318e-16 + 3.64366556746e-16j), relative difference 1.57e-6, absolute 9.5e-22; V- component 9.6e-22
+   34 digits: eps(-R) = (4.84574808628e-16 + 3.64366560945e-16j), -s^h/8 = (4.84574808629e-16 + 3.64366560945e-16j), relative difference 1.94e-12, absolute 1.2e-27; V- component 1.1e-27
+   50 digits: eps(-R) = (4.84574808629e-16 + 3.64366560945e-16j), -s^h/8 = (4.84574808629e-16 + 3.64366560945e-16j), relative difference 6.15e-21, absolute 3.7e-36; V- component 3.9e-36

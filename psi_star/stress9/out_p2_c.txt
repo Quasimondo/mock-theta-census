@@ -1,0 +1,9 @@
+
+(c) Theorem 75 (c) as exact power series to q^60 (rational coefficients), for i = -8 .. 8:
+    q^{i(i-1)/2} Psi^_i = chat q^{i(i-1)/2} nu_i - ((-1)^i/(2 psi)) Lambda_i, Psi^ = Psi - (m - chat) nu, from the definitions
+    checks: m = ['1/4', '3/4', '-7/4', '7/2', '-21/4', '7'] ...; chat = ['1/4', '27/4', '105/4', '203/2', '1107/4', '735'] ...
+    mismatching coefficients below q^60 for i = -8 .. 8: [(-8, 0), (-7, 0), (-6, 0), (-5, 0), (-4, 0), (-3, 0), (-2, 0), (-1, 0), (0, 0), (1, 0), (2, 0), (3, 0), (4, 0), (5, 0), (6, 0), (7, 0), (8, 0)] [0 s]
+    corollary: 2Psi1° = (-chat R0 + Lambda0/(2psi))/(-Q;Q), 2Psi0° = Q (chat R1 + Lambda1/(2psi))/(-Q;Q) against round 8's
+    exact X U+ + Y U- (stress8/series8.py) to Q^30: mismatches [], []
+    2Psi1° = ['0', '-5', '-16', '-41', '-82', '-153', '-260', '-396', '-550', '-679'] ...
+    2Psi0° = ['0', '1', '6', '21', '64', '150', '326', '655', '1230', '2196'] ... [0 s]

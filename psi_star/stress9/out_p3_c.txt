@@ -1,0 +1,10 @@
+
+(c) Theorem 71 (a)-(c) below the axis, 24 digits: M (1/2 s^h V+)(R) against sigma^h(Q) U+(Q) (relative), its U- component
+    (relative), and U+ against (-Q;Q)(R0, -Q R1); M from Theorem 37 (round 6b) and, second method, direct quadrature
+    (quadrature only where |P| < 0.8: at 1.7 - 0.1i, |P| = 0.90, it is too slow)
+   x = (0.3 - 0.6j) |sigma^h| 4.81e-01: thm37: 1.5e-25, U- 1.6e-25;  quad: 3.4e-25, U- 2.1e-25; |U+ - (-Q;Q)(R0, -Q R1)| 4.8e-27 [56 s]
+   x = (-2.3 - 0.5j) |sigma^h| 5.67e-01: thm37: 1.9e-24, U- 9.3e-25;  quad: 2.6e-24, U- 1.0e-24; |U+ - (-Q;Q)(R0, -Q R1)| 2.1e-25 [441 s]
+   x = (1.7 - 0.1j) |sigma^h| 1.66e-15: thm37: 4.3e-9, U- 1.1e-24; |U+ - (-Q;Q)(R0, -Q R1)| 1.1e-24 [452 s]
+   x = (-0.4 - 2.0j) |sigma^h| 5.00e-01: thm37: 2.4e-24, U- 1.6e-24;  quad: 2.5e-24, U- 1.0e-24; |U+ - (-Q;Q)(R0, -Q R1)| 7.5e-31 [505 s]
+   x = (-0.4 - 0.1j) |sigma^h| 4.24e+00: thm37: 4.9e-24, U- 5.3e-25;  quad: 4.6e-24, U- 5.8e-25; |U+ - (-Q;Q)(R0, -Q R1)| 2.9e-25 [882 s]
+   x = (0.3 - 0.1j) |sigma^h| 4.60e-16: thm37: 7.7e-9, U- 4.7e-25;  quad: 7.7e-9, U- 2.1e-25; |U+ - (-Q;Q)(R0, -Q R1)| 2.5e-25 [1198 s]

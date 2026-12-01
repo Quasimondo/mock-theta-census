@@ -1,0 +1,41 @@
+
+(b) generating functions over the whole lattice, numerically. Columns: |z|/|q|; truncation; |sum - closed form|/|closed|;
+    size of the last terms kept (the truncation error). The closed forms of nu, Ups, Theta are holomorphic in
+    0 < |z| < 1 (their poles are at z in q^{-N}), so the identities should hold below |z| = |q| as well; Psi's has poles at -q^k.
+   t = 0.25 + 0.2i, q = t^2 (|q| = 0.1025)
+   nu   |z| = 0.5|q|   i =  -40 ..   28:  9.96e-80  (last terms 1.3e-327) [0 s]
+   nu   |z| = 1.02|q|  i =  -40 ..   36:  1.32e-80  (last terms 2.2e-339) [0 s]
+   nu   |z| = 1.25|q|  i =  -40 ..   40:  1.07e-79  (last terms 9.5e-343) [0 s]
+   nu   |z| = 0.5      i =  -40 ..  117:  5.26e-80  (last terms 3.2e-365) [0 s]
+   nu   |z| = 0.8      i =  -40 ..  362:  5.27e-81  (last terms 5.6e-373) [0 s]
+   nu   |z| = 0.9      i =  -40 ..  600:  3.89e-80  (last terms 6.4e-375) [1 s]
+   Ups  |z| = 0.5|q|   i =  -40 ..   28:   1.4e-38  (last terms 2.8e-34) [1 s]
+   Ups  |z| = 1.02|q|  i =  -40 ..   36:  5.33e-37  (last terms 4.5e-34) [1 s]
+   Ups  |z| = 1.25|q|  i =  -40 ..   40:  3.57e-37  (last terms 1.2e-34) [1 s]
+   Ups  |z| = 0.5      i =  -40 ..  117:  9.94e-36  (last terms 2.4e-35) [2 s]
+   Ups  |z| = 0.8      i =  -40 ..  362:  9.49e-36  (last terms 1.3e-35) [2 s]
+   Ups  |z| = 0.9      i =  -40 ..  600:  3.83e-28  (last terms 4.3e-28) [3 s]
+   Psi  |z| = 1.02|q|  i = -160 ..   36:     0.119  (last terms 0.089); with the geometric tail of the i < -160 side added (ratio -q/z): 1.3e-36 [6 s]
+   Psi  |z| = 1.25|q|  i = -160 ..   40:  8.61e-16  (last terms 9.9e-16); with the geometric tail of the i < -160 side added (ratio -q/z): 6.92e-37 [9 s]
+   Psi  |z| = 0.5      i =  -51 ..  117:  8.19e-36  (last terms 3.8e-34) [10 s]
+   Psi  |z| = 0.8      i =  -40 ..  362:  8.56e-36  (last terms 2.5e-34) [11 s]
+   Psi  |z| = 0.9      i =  -38 ..  600:  3.53e-28  (last terms 4.4e-28) [12 s]
+   N     |z| = 0.5|q|   I =  -30 ..   28: 2.73e-207  (last terms 1.6e-165); closed form of Lemma P45 (b): 2.73e-207 [12 s]
+   N     |z| = 1.02|q|  I =  -30 ..   36: 3.15e-216  (last terms 3.5e-174); closed form of Lemma P45 (b): 3.15e-216 [13 s]
+   N     |z| = 1.25|q|  I =  -30 ..   40:  7.2e-219  (last terms 1.2e-176); closed form of Lemma P45 (b): 7.2e-219 [14 s]
+   N     |z| = 0.5      I =  -30 ..  117: 5.45e-237  (last terms 3.2e-193); closed form of Lemma P45 (b): 5.45e-237 [14 s]
+   N     |z| = 0.8      I =  -30 ..  362: 2.77e-243  (last terms 6.2e-199); closed form of Lemma P45 (b): 2.77e-243 [15 s]
+   N     |z| = 0.9      I =  -30 ..  600: 7.29e-245  (last terms 2.3e-200); closed form of Lemma P45 (b): 7.29e-245 [16 s]
+   Theta |z| = 0.5|q|   I =  -30 ..   28:  3.14e-39  (last terms 5.6e-34); closed form of Lemma P45 (b): 3.14e-39 [18 s]
+   Theta |z| = 1.02|q|  I =  -30 ..   36:  1.71e-37  (last terms 9.0e-34); closed form of Lemma P45 (b): 1.71e-37 [21 s]
+   Theta |z| = 1.25|q|  I =  -30 ..   40:  1.27e-37  (last terms 2.4e-34); closed form of Lemma P45 (b): 1.27e-37 [24 s]
+   Theta |z| = 0.5      I =  -30 ..  117:  7.08e-36  (last terms 4.8e-35); closed form of Lemma P45 (b): 7.08e-36 [27 s]
+   Theta |z| = 0.8      I =  -30 ..  362:  8.47e-36  (last terms 2.6e-35); closed form of Lemma P45 (b): 8.47e-36 [32 s]
+   Theta |z| = 0.9      I =  -30 ..  600:  3.62e-28  (last terms 8.6e-28); closed form of Lemma P45 (b): 3.62e-28 [38 s]
+   Lemma P45 (a) B(z) and (b) K(z): bilateral series against the theta quotients (30 digits; rel. error B / K)
+     t = (0.55 + 0.0j) (|t| = 0.55): 5.2e-31/2.4e-30  2.0e-31/3.3e-30  9.6e-31/3.1e-30  2.0e-23/6.7e-23  1.2e-22/1.3e-30  5.8e-31/1.8e-22  2.9e-23/5.6e-23  2.6e-31/1.7e-30  1.3e-30/3.9e-31  9.1e-31/2.1e-30
+     t = (0.3 + 0.5j) (|t| = 0.583): 3.9e-31/2.4e-30  4.2e-31/2.5e-30  3.8e-31/4.1e-30  4.0e-23/3.7e-23  3.4e-23/3.1e-31  2.7e-30/8.6e-23  2.7e-23/2.7e-23  4.5e-31/2.7e-30  4.8e-31/1.6e-30  3.4e-31/2.0e-30
+     t = (-0.2 + 0.6j) (|t| = 0.632): 6.6e-31/8.1e-31  2.7e-30/1.4e-30  4.9e-31/3.7e-31  9.9e-23/8.1e-31  1.3e-22/4.7e-23  2.0e-30/3.7e-23  8.9e-23/6.4e-23  7.9e-31/1.4e-30  1.4e-30/1.9e-31  2.8e-30/3.2e-31
+     t = (0.05 - 0.93j) (|t| = 0.931): 1.0e-29/3.4e-30  1.1e-29/2.4e-30  2.8e-30/3.2e-30  2.6e-18/1.8e-22  2.6e-18/4.3e-30  1.1e-30/2.9e-23  2.7e-18/8.6e-23  4.2e-31/1.9e-30  1.1e-30/7.0e-30  1.2e-30/5.2e-30
+     points: 2.3+0.4i, -0.03+0.02i, q(0.4+0.3i), next to the zeros +-q^1/2 of B and -1, t of K, next to the poles 1, q^-2, 0.6+0.2i
+     the four points next to zeros again at 50 digits, t = 0.05 - 0.93i: 1.9e-38/3.0e-42  4.6e-38/5.5e-50  5.8e-50/7.8e-43  5.3e-38/3.3e-42 (the 30-digit losses were cancellation) [55 s]

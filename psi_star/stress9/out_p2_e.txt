@@ -1,0 +1,15 @@
+
+(e) v79 Remark 2 at Q = 0.2 e^{0.3i}: the series at z = 0, sum c_n z^n, c_n = Q^{-n(n+1)}(-Q;Q)_n, summed in base Q^2:
+    S_lam(z) = sum_m phi0(lam Q^{2m})/Theta(lam Q^{2m}/z), Theta(y) = j(-y; Q^2) (my normalisation: S[xi^n] = Q^{-n(n-1)} z^n),
+    G_i = S_{lam Q^i}(z_i); then Psi* - Psi = a nu + b Ups
+   phi0 closed form against sum c_n Q^{n(n-1)} xi^n at xi = 0.004 + 0.01i (|xi| < |Q|^2): 1.23e-50
+   S_lam[xi^n] = Q^{-n(n-1)} z^n, n = 0 .. 3: 2.1e-50, 1.6e-50, 1.4e-50, 1.1e-50
+   lam = (0.37 + 0.52j)   (R): 2.4e-50; a, b fit at n = 0, 1, residual at n = -4 .. 4: 1.4e-50; |b - T(-lam)| = 2.0e-50 (|b| = 3.66); (a + m)/c = (-36.62092402 + 18.1676288492j)
+   lam = (-0.9 + 0.3j)    (R): 1.2e-50; a, b fit at n = 0, 1, residual at n = -4 .. 4: 3.6e-50; |b - T(-lam)| = 1.9e-50 (|b| = 0.0689); (a + m)/c = (-1.20428162189 - 0.00500739336653j)
+   lam = (0.0 + 1.0j)     (R): 6.3e-51; a, b fit at n = 0, 1, residual at n = -4 .. 4: 2.2e-50; |b - T(-lam)| = 3.0e-50 (|b| = 1.0); (a + m)/c = (-9.32848217296 - 5.02459156389j)
+   lam = (0.7 + 0.1j)     (R): 3.1e-49; a, b fit at n = 0, 1, residual at n = -4 .. 4: 7.8e-50; |b - T(-lam)| = 3.5e-49 (|b| = 14.6); (a + m)/c = (28.1707529222 + 376.498626693j)
+   lam = (0.05 - 0.31j)   (R): 2.4e-50; a, b fit at n = 0, 1, residual at n = -4 .. 4: 1.4e-49; |b - T(-lam)| = 6.2e-50 (|b| = 0.896); (a + m)/c = (8.3457248532 - 2.1728767516j)
+   lam = -1.0             (R): 1.1e-50; a, b fit at n = 0, 1, residual at n = -4 .. 4: 4.0e-50; |b - T(-lam)| = 2.4e-50 (|b| = 2.36e-50); (a + m)/c = (-1.0 + 9.85446178389e-51j)
+   lam = (-0.1911 - 0.0591j) (R): 2.7e-50; a, b fit at n = 0, 1, residual at n = -4 .. 4: 8.3e-50; |b - T(-lam)| = 5.3e-50 (|b| = 5.28e-50); (a + m)/c = (1.0 - 5.3268796245e-51j)
+   lam = (-1.02 + 0.01j)  (R): 1.4e-50; a, b fit at n = 0, 1, residual at n = -4 .. 4: 4.8e-50; |b - T(-lam)| = 2.8e-50 (|b| = 0.00439); (a + m)/c = (-0.999231900868 - 0.00048996991414j)
+   [90 s]
