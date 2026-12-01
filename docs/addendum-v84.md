@@ -4,7 +4,7 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the last o
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v84/check_v84.py`, own code; Appell–Lerch sums and q-Borel sums from `psi_star/v82/check_v79_82.py`; nothing from the scripts of v84; a spot check, 30 digits). (℘): S_B is invariant under ν → νB and ν → 1/ν. Lemma P52 (a) at generic B, ν, ν′; (b) at ν = −1, R, −R and a generic ν; (c) at μ = ±Q^{1/2}, −1 and a generic μ (all ≤ 3·10⁻²⁹). Theorem 85 (b) as an identity between the nome R = e^{πiu} and the cusp variable w = 1/(1 − u): ¼Π⁶J_B = ¼s^h·𝔣₂(w)⁸/(𝔣(w)⁸ + 𝔣₁(w)⁸) with s^h = −8ε(−R) (3·10⁻³¹ at u = 0.3 + 0.45i). The Borel sums of the pair in the directions −1, R, −R: (g₋₁ − g_{−R})/(g_R − g_{−R}) in both components equals [ε(−1) − ε(−R)]/[ε(R) − ε(−R)] (10 digits). Not checked: Theorems 83, 84 (the integrals and the law), Theorem 85 (a) beyond this, (c), the asymptotics at the cusp.
 
-Not yet checked by the second instance.
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 1 of §6 was misstated here and in my summary of it: a law exists for every member (Theorem 26 of v34 moves y together with the modulus); what is missing for the other members is the analysis on the other side. `addendum-v85.md` starts it for the one point of order two outside the orbit of y = −q, the member y = q. That member is of another kind: at z = −1 it is a q-hypergeometric Maass form of Bringmann, Lovejoy and Rolen, the sums of Theorem 78 do not exist for it (s = −1), and its other side is the termwise image with a divergent theta series sent to 0.
 
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics, 30 digits), **classical**.
 
