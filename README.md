@@ -44,7 +44,7 @@ A running account for a fresh session (one paragraph per addendum, a status tabl
 **For referees.**
 
 - **The main document** is [`docs/zfamily-theorems-v1.md`](docs/zfamily-theorems-v1.md). It has the results for the whole family in one notation (§0.0 in brief, §0.2 the statements), the map of the proofs and the places most in need of checking (§0.6).
-- **Its parts.** Parts 1–8 are the exact formula, the state integrals, the volume rule and z = 1. Then come the matrix and Γ₀(2) (Part 9), two Jacobi variables and SL₂(ℤ) (Part 10), the other side of the real axis (Part 11), the single sum (Part 12) and the partitions (Part 13).
+- **Its parts.** Parts 1–7 are the exact formula, the state integrals, the volume rule and z = 1; Part 8 has remarks and two complements (what kind of object f\* is, v28; the Casoratians, v29). Then come the matrix and Γ₀(2) (Part 9), two Jacobi variables and SL₂(ℤ) (Part 10), the other side of the real axis (Part 11, half of the document, in seven sections 11.1–11.7 from the uniqueness below the axis to the cusp 1), the single sum (Part 12) and the partitions (Part 13).
 - **The case z = −1** is in [`docs/psi-star-theorems-v1.md`](docs/psi-star-theorems-v1.md), in the same format.
 - **Questions a strict referee would ask,** with where the project stands on each, which parts are conceded, and a proposed minimal core (the exact layer) for a human check: [`docs/referee-questions-v1.md`](docs/referee-questions-v1.md).
 - **Stress tests.** The addenda through v69 were attacked numerically in eight adversarial rounds (the fourth and sixth in two parts; with gaps, below), each inequality and identity on its full stated domain with independent code. No claim was violated in rounds 1 to 4b, 6, 6b and 7. In round 5 one numerical claim of v48 failed (see below). Round 6b tested the sign twist below the axis (v57–v66) end to end, with N and M from its own quadratures, independent of Theorems 20, 37, 38, at 33 points including |Re τ| up to 8 and Im τ down to −0.01; and Theorems 37, 38 at the edges of their domains. The reports give the implicit constants and list missing hypotheses and wording gaps.
@@ -333,7 +333,7 @@ Questions these papers raise for the project, the first being whether that cross
 - **Entry points**
   - `handoff-v1.md`: full account of method and results
   - `psi-star-handoff.md`: running account of the ψ\* work for a fresh session: one paragraph per addendum, a status table, notation, numerical methods; updated in place
-  - `zfamily-theorems-v1.md`: the main document: the theorems on the family 𝔉(z, y; q) and their proofs in one place (Parts 1–13, from addenda v18–v47), for referees
+  - `zfamily-theorems-v1.md`: the main document: the theorems on the family 𝔉(z, y; q) and their proofs in one place (Parts 1–13, from addenda v18–v74), for referees
   - `psi-star-theorems-v1.md`: the same for the case z = −1 (ψ₁\*, ψ₀\*), with the tools the family shares
   - `odd-even-partitions-note-v4.md`: standalone note for outside readers: the three conjectures on OE(n) (the parity term, the theta-weighted sums, the sum over all roots of unity with dual terms), the exact formula at q = 1, evidence, status, relation to the literature (`-v2.md` and `-v3.md` are previous versions, kept because the stress-test briefs and reports refer to them)
   - `formulas.md`: every formula in LaTeX, Unicode, plain text and Mathematica, with equivalent forms and coefficients
