@@ -1,0 +1,10 @@
+BLR Prop. 3.2 (k = l = 1) as quoted, to q^1500: True
+coefficients of G(-1; q) to q^6000: max |c| = 4 , zero fraction = 0.558 , mean square = 0.792   (stated to q^40000: 6, 60 %, 0.80)
+2P(Q) starts (Q^0..Q^8): [0, -1, -2, -1, -2, 1, -2, 2, 0]  (stated P = -1/2 Q - Q^2 - 1/2 Q^3 - Q^4 + 1/2 Q^5 - Q^6 + Q^7 ...)
+boundary: Q sum_m (Q^{15m^2+7m} - Q^{15m^2+13m+2}) = Q (Q^2;Q^2)/(Q^8, Q^12; Q^20): True
+M2: 2P = [Hi(-1) Tt(1) + Hi(1) Tt(-1)] + boundary, to Q^60: True
+functional equation G(z) = 1 + zq G(zq) - zq^2 G(zq^2): 1.17e-26
+M1 at h/k = 0: P(zeta e^-t) at t = 0.008, 0.004, 0.002: (-1.00823 + 0.0j), (-1.00406 + 0.0j), (-1.00201 + 0.0j); extrapolated (-1.0 + 0.0j);  -G(-1; 1/zeta) = (-1.0 + 0.0j)
+M1 at h/k = 0.5: P(zeta e^-t) at t = 0.008, 0.004, 0.002: (-3.1343 + 0.0j), (-3.06326 + 0.0j), (-3.03078 + 0.0j); extrapolated (-3.00033 + 0.0j);  -G(-1; 1/zeta) = (-3.0 + 0.0j)
+M1 at h/k = 0.333: P(zeta e^-t) at t = 0.008, 0.004, 0.002: (-4.53696 - 1.92346j), (-4.22236 - 1.81095j), (-4.10392 - 1.76885j); extrapolated (-4.01138 - 1.73619j);  -G(-1; 1/zeta) = (-4.0 - 1.73205j)
+M1 at h/k = 0.25: P(zeta e^-t) at t = 0.008, 0.004, 0.002: (-2.78039 - 3.75722j), (-2.2898 - 3.27801j), (-2.12459 - 3.11864j); extrapolated (-2.01278 - 3.01278j);  -G(-1; 1/zeta) = (-2.0 - 3.0j)
