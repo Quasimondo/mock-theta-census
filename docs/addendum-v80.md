@@ -4,6 +4,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): the construction asked for in §2 is carried out numerically in `addendum-v81.md`: the q-Borel sums exist for the dual pair too (Theorem 78 there); its canonical solution G is the mean of the sums in the directions −1 and R; and the formula of Theorem Z holds below the axis for all z with F° on one side and that mean on the other (verified to 30 digits at general a), direction by direction at the three points of order two.
+
 Labels: **verified** (numerics), **derivation**.
 
 Notation of v72, v75, v79. Im x < 0, q = e^{2πix}, Q = 1/q, P = e^{πi/x}; J, I, c_a = i·P₀·e^{−πia}; G = (G₁, G₂) = ½𝔱V₋ + ½WV₊ at the nome −P, the canonical solution of the pair; F°; Ψ̂_k; z = e^{2πia}, T = P⁻¹·e^{2πia/x} (the argument of the dual series in Theorem Z of v18, written with P = 1/p).

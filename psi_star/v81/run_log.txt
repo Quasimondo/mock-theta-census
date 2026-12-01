@@ -1,0 +1,30 @@
+1. Theorem 78: defect of the equation for the sum, z = -0.8 + 0.45i, direction 0.37 + 0.52i
+   B = 0.2, s = 1.0: 9.17e-31
+   B = (0.1 + 0.15j), s = (0.3 - 0.4j): 4.93e-31
+   B = (0.0021 - 0.002j), s = (0.05 - 0.02j): 3.07e-31
+x = (0.3 - 0.6j):  |Q| = 0.0231, |P| = 0.0152
+2. the pair on the lattice: (g_nu(-1), g_nu(-1/R^2)) - G = eps(nu) V_+ + eta(nu) V_-
+   nu = -1          eps = (0.130476682096818 - 0.010198026321263j) |eta| = 2.2e-33
+   nu = R           eps = (-0.130476682096818 + 0.010198026321263j) |eta| = 3.1e-34
+   nu = -R          eps = (-0.0993648717425573 - 0.0407440144988449j) |eta| = 9.0e-34
+   nu = 0.37+0.52i  eps = (0.551869401391112 - 0.680545969998642j) |eta| = 1.6e-32
+   |eps(-1) + eps(R)| = 1.23e-31 (so G is the mean of the directions -1 and R);  |eps(-R) + s^h(R)/8| = 4.13e-32
+3. the duality at general a (relative differences)
+   mu = Q^(1/2)   nu = -1 : 7.0e-31, 3.7e-31, 6.0e-31, 1.7e-30, 6.5e-31
+   mu = -Q^(1/2)  nu = R  : 2.7e-31, 1.9e-31, 3.0e-31, 5.9e-31, 5.2e-32
+   mu = -1        nu = -R : 4.1e-31, 2.9e-31, 1.6e-31, 5.0e-31, 3.5e-31
+   the means (F° and U°): 1.1e-30, 2.6e-31, 1.3e-30, 5.2e-30, 5.9e-31
+   control, mu = e^(2 pi i u), nu = e^(-2 pi i u/x), u = 0.2 + 0.1i: 0.41, 0.59, 2.7
+x = (-0.4 - 0.7j):  |Q| = 0.0123, |P| = 0.0339
+2. the pair on the lattice: (g_nu(-1), g_nu(-1/R^2)) - G = eps(nu) V_+ + eta(nu) V_-
+   nu = -1          eps = (0.132431585138578 + 0.0250839060337163j) |eta| = 3.5e-33
+   nu = R           eps = (-0.132431585138578 - 0.0250839060337163j) |eta| = 2.8e-33
+   nu = -R          eps = (-0.0787859143948007 + 0.0951081617338327j) |eta| = 4.9e-33
+   nu = 0.37+0.52i  eps = (0.492008910541742 - 0.674376790160195j) |eta| = 6.2e-34
+   |eps(-1) + eps(R)| = 6.16e-33 (so G is the mean of the directions -1 and R);  |eps(-R) + s^h(R)/8| = 1.23e-32
+3. the duality at general a (relative differences)
+   mu = Q^(1/2)   nu = -1 : 4.2e-31, 8.7e-31, 6.4e-31, 1.0e-30, 2.0e-31
+   mu = -Q^(1/2)  nu = R  : 6.6e-31, 3.5e-31, 4.3e-31, 9.9e-31, 1.1e-30
+   mu = -1        nu = -R : 3.7e-31, 1.6e-31, 2.8e-31, 2.6e-31, 6.5e-31
+   the means (F° and U°): 1.9e-30, 2.0e-30, 2.5e-30, 8.5e-30, 1.4e-30
+   control, mu = e^(2 pi i u), nu = e^(-2 pi i u/x), u = 0.2 + 0.1i: 0.44, 0.63, 3.0

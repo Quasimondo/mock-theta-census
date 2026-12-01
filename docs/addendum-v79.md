@@ -6,6 +6,8 @@ Not yet checked by the second instance.
 
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 2 of §3 is taken up in `addendum-v80.md`. At the lattice points z = −qᵏ, k = −3 … 4, the other side defined by the integrals equals F° (verified, 10⁻²²). Off the lattice the comparison is not a test of F°, because the integrals then involve the other side of the dual function at T ≠ 1; with F° they define it.
 
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): open items 1 and 2 of §3 are taken up in `addendum-v81.md`: the q-Borel sums exist for the dual pair too (Theorem 78 there); its canonical solution G is the mean of the sums in the directions −1 and R; and the formula of Theorem Z holds below the axis for all z with F° on one side and that mean on the other (verified to 30 digits at general a), direction by direction at the three points of order two.
+
 Labels: **proved**, **proved, given …**, **verified** (numerics, 40 digits), **classical**, **from memory** (not looked up; not used in a proof).
 
 Notation of v76–v78 (q = Q, 0 < |Q| < 1; j(x) = j(x; Q); J₁; E(z); T(z) = j(z)/j(−z); c = J₁³/(4ψ²); 𝔪; ĉ; m(x, q, z) as in v64; z_i = −Qⁱ; the equation (R) and the map Ψ\* ↦ G of Theorem 76 (a); h_n = −½Q^{−n(n+1)/2}/(−Q;Q)_n, so that z⁻¹Σ h_n z^{−n} is the divergent series of the other half). New:
