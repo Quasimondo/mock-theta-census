@@ -8,7 +8,7 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 Labels: **proved**, **proved, given …**, **derivation** (a chain of standard steps that is not written out in full), **verified** (numerics to the stated precision), **classical**.
 
-Notation of v71–v73. ε > 0, R = −e^{−ε}; in the notation of v72 this is x = −iπ/ε, P = e^{−ε}, Q = e^{−2π²/ε}, R = −P. ϕ = (√5 − 1)/2 (as in v71). W = s₀ + (−R;R²)∞𝔪(−R); X, the frame h_e, h_o, h′_e, h′_o, κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, P₀, 𝒩, n₊ as in v72, v73; c_j = Q^{j²/2}/(Q;Q)_j and K̃(c) = ∫_{L\*} e^{−πixs²+2πcs}/((1 + w)(−Pw;P²)∞) ds, w = e^{2πs}, as in v55 (Lemma P9). New here:
+Notation of v71–v73. ε > 0, R = −e^{−ε}; in the notation of v72 this is x = −iπ/ε, P = e^{−ε}, Q = e^{−2π²/ε}, R = −P. ϕ = (√5 − 1)/2 = 0.618… (as in v71: the reciprocal of the golden ratio, not the golden ratio itself). W = s₀ + (−R;R²)∞𝔪(−R); X, the frame h_e, h_o, h′_e, h′_o, κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, P₀, 𝒩, n₊ as in v72, v73; c_j = Q^{j²/2}/(Q;Q)_j and K̃(c) = ∫_{L\*} e^{−πixs²+2πcs}/((1 + w)(−Pw;P²)∞) ds, w = e^{2πs}, as in v55 (Lemma P9). New here:
 
   ρ_ε(s) = e^{−π²s²/ε+πs}/((1 + e^{2πs})·(−e^{2πs−ε}; e^{−2ε})∞)  (a positive function on ℝ),  ρ̂_j = ∫_ℝ ρ_ε(s)·e^{−2π²ijs/ε} ds,
   𝒞(ε) = √2·(π/ε)^{1/2}·e^{π²/(12ε)−5ε/24},

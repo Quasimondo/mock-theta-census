@@ -289,7 +289,7 @@ The third point has |Re x| > 1; the powers are Q^α = e^{−2πixα}, P^α = e^{
 ## 6. Open items
 
 1. A proof of Proposition U among q-series: Σ_j (−1)ʲQ^{j²+j}β_j/(Q;Q)_j = (Q²;Q²)∞·Σ_k (−1)ᵏQ^{k²}/(Q;Q)_{2k}. The method of Theorem 66 leads to a bilateral sum Σ_r (−1)^rq^{r(r+1)/2}z^r/(−zq^{r+1};q)∞ that I could not evaluate.
-2. Items 3, 4 of v72 §6: the expansion of n₊ at x → −i∞ (the constant √2ϕ/5^{1/4} and the series of W at R = −1); the other halves F̌(−1), F̌(−q) below the axis.
+2. Items 3, 4 of v72 §6: the expansion of n₊ at x → −i∞ (the constant √2ϕ/5^{1/4}, ϕ = (√5 − 1)/2, and the series of W at R = −1); the other halves F̌(−1), F̌(−q) below the axis.
 3. Whether 𝒮, or X − ½(Q;Q²)²∞𝔪(Q), is a known function; whether 2Ψ₁, 2Ψ₀ are in the literature.
 4. The analogous law for the other types (y = ∓q^{1/2}, Theorem 38 of v56) at their cusps was not looked at.
 5. An independent check.

@@ -10,7 +10,7 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the two n
 
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified**, **derivation** (an argument that is not made rigorous), **classical**.
 
-Notation of v57, v64, v66, v67. ε > 0 and R = e^{−ε} or R = −e^{−ε}; so ε = log(1/|R|). ϕ = (√5 − 1)/2. For R = e^{−ε}: u = iε/π, P = e^{−π²/ε}, c(u) = (π/ε)^{1/2}, ρ₊ = −(π/ε)^{1/2}·e^{−ε/6}·e^{π²/(6ε)}. s₀(R) = −Σ_{n≥0} ε_n·R^{−n(n+1)/2}·Σ_{m>n} R^{m²}/(R²;R²)_m with the signs ε = (+, +, −, −) of period 4; 𝔪(q) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4(−q;q)²∞(q;q)∞); W = s₀ + (−R;R²)∞·𝔪(−R) (v67); ω(q) = Σ q^{2n(n+1)}/(q;q²)²_{n+1}; φ₀(r) = Σ r^{n²}(−r;r²)ₙ, φ₁(r) = Σ r^{(n+1)²}(−r;r²)ₙ. N₂(u) = √2·∫_ℝ e^{2πiux²}·cosh(πx)/cosh(2πx) dx (v66). Li₂ is the dilogarithm. c, C, κ are positive constants, not the same at each place.
+Notation of v57, v64, v66, v67. ε > 0 and R = e^{−ε} or R = −e^{−ε}; so ε = log(1/|R|). ϕ = (√5 − 1)/2 = 0.618…: the reciprocal of the golden ratio (1 + √5)/2, not the golden ratio itself. For R = e^{−ε}: u = iε/π, P = e^{−π²/ε}, c(u) = (π/ε)^{1/2}, ρ₊ = −(π/ε)^{1/2}·e^{−ε/6}·e^{π²/(6ε)}. s₀(R) = −Σ_{n≥0} ε_n·R^{−n(n+1)/2}·Σ_{m>n} R^{m²}/(R²;R²)_m with the signs ε = (+, +, −, −) of period 4; 𝔪(q) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4(−q;q)²∞(q;q)∞); W = s₀ + (−R;R²)∞·𝔪(−R) (v67); ω(q) = Σ q^{2n(n+1)}/(q;q²)²_{n+1}; φ₀(r) = Σ r^{n²}(−r;r²)ₙ, φ₁(r) = Σ r^{(n+1)²}(−r;r²)ₙ. N₂(u) = √2·∫_ℝ e^{2πiux²}·cosh(πx)/cosh(2πx) dx (v66). Li₂ is the dilogarithm. c, C, κ are positive constants, not the same at each place.
 
 ---
 
@@ -26,7 +26,7 @@ Notation of v57, v64, v66, v67. ε > 0 and R = e^{−ε} or R = −e^{−ε}; so
    | φ₀(R), φ₁(R) | e^{π²/(120ε)} up to powers of ε: rate π²/120 | limits 1 and −1 (Theorem 61): rate 0 | π²/30 |
 
    "Up to powers of ε" means between c·ε^κ and C·ε^{−κ} times the exponential.
-2. **The observations of round 7.** Its item 1.9, |W(e^{−ε})| = ¼|ρ₊| to 12 digits, is part (b). Its item 1.15, W ≈ 0.58·e^{π/(20y)} at R = −e^{−πy}, is part (a) for the rate; the constant is √2·ϕ/5^{1/4} = 0.584500 (derivation by the saddle point; verified: the quotient is 0.9956 at ε = 0.0125). Its rates 1.27 for 𝔪(−R) and 0.13 for φ₀, measured at finite ε, belong to the exact rates π²/8 = 1.234 and π²/120 = 0.082; its guess π²/12 for ω is right.
+2. **The observations of round 7.** Its item 1.9, |W(e^{−ε})| = ¼|ρ₊| to 12 digits, is part (b). Its item 1.15, W ≈ 0.58·e^{π/(20y)} at R = −e^{−πy}, is part (a) for the rate; the constant is √2·ϕ/5^{1/4} = 0.584500 with ϕ = (√5 − 1)/2 (derivation by the saddle point; verified: the quotient is 0.9956 at ε = 0.0125). Its rates 1.27 for 𝔪(−R) and 0.13 for φ₀, measured at finite ε, belong to the exact rates π²/8 = 1.234 and π²/120 = 0.082; its guess π²/12 for ω is right.
 3. **At R = +1 all solutions grow alike.** For every solution W₁ = W + E(Z)s^h of Theorem 53: W₁(e^{−ε})/ρ₊ → ¼ + E(0) (part (f)). The growth at +1 is the multiplier of the law and does not select W; only the cusp R = −1 does.
 4. **How.** At R = +1 the law itself gives the growth (Theorem 51 for 𝔪, and a decomposition of W that follows from it). At R = −1, and for ω and φ₀ at the point where they grow, all terms of the series are positive, and the rate is the maximum of a function built from the dilogarithm (Lemma P34): π²/20, π²/12, π²/120 are the values for the matrices A = ½, 1 and for (−r;r²)ₙ.
 
@@ -108,7 +108,7 @@ The exponents jM − j(j+1)/2 increase with j (by M − j − 1 ≥ 1), so c_M i
 |---|---|
 | the three dilogarithm values; the maxima of Φ in the cases (i), (ii), (iii) | below 10⁻³¹; π²/20, π²/12, π²/120 to 30 digits |
 | (a): ε·log W(−e^{−ε}) at ε = 0.4 … 0.0125 | 0.226, 0.373, 0.436, 0.466, 0.480, 0.487 (π²/20 = 0.4935) |
-| W(−e^{−ε})/(√2ϕ5^{−1/4}e^{π²/(20ε)}) | 0.876, 0.934, 0.966, 0.983, 0.9913, 0.9956 |
+| W(−e^{−ε})/(√2ϕ5^{−1/4}e^{π²/(20ε)}), ϕ = (√5 − 1)/2 | 0.876, 0.934, 0.966, 0.983, 0.9913, 0.9956 |
 | W − s₀ at R = −e^{−ε}; the two forms of s₀(−p) | 0.081 … 2·10⁻²⁹, in (0, 1); agree to 5·10⁻³¹ |
 | Theorem 51 and Lemma P35 (iii) at three u; \|N₂\| | below 6·10⁻³¹; 0.60 … 0.79 |
 | (b): \|W(e^{−ε})\|/(¼\|ρ₊\|) − 1 at ε = 0.4, 0.2, 0.1, 0.05 | −1.8·10⁻³, 2.1·10⁻⁴, −2.5·10⁻⁸, 1.3·10⁻¹⁵ |
