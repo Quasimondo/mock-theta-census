@@ -4,8 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v77/check_v76_79.py`, own code from the text, numerics at 40 digits at q = 0.25 + 0.2i, z = 0.45 − 0.3i; nothing from the scripts of v76–v79; a spot check). Theorem 77 (b) at two directions μ: Σ zⁿQ^{n(n−1)/2}Ψ\*_n = E(z)[m(1, q, −z) − m(1, q, μ)] = E(z)c[T(−μ)² − T(z)²] = the product form (≤ 2·10⁻²⁹). Not checked: the q-Borel transform and the sums f_μ themselves, Theorem 77 (a), the corollary F°(−1) = Ψ₁°, Remark 2. Further (`psi_star/v82/check_v79_82.py`): the sums f_μ themselves, built from the q-Borel transform of §1 and θ₁, take on the lattice n = −3 … 3 the values of Theorem 77 (b), at μ = ±Q^{1/2} and a generic μ (≤ 8·10⁻³⁰).
 
-Not yet checked by the second instance.
-
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 2 of §3 is taken up in `addendum-v80.md`. At the lattice points z = −qᵏ, k = −3 … 4, the other side defined by the integrals equals F° (verified, 10⁻²²). Off the lattice the comparison is not a test of F°, because the integrals then involve the other side of the dual function at T ≠ 1; with F° they define it.
 
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): open items 1 and 2 of §3 are taken up in `addendum-v81.md`: the q-Borel sums exist for the dual pair too (Theorem 78 there); its canonical solution G is the mean of the sums in the directions −1 and R; and the formula of Theorem Z holds below the axis for all z with F° on one side and that mean on the other (verified to 30 digits at general a), direction by direction at the three points of order two.

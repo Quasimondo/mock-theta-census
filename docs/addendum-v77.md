@@ -4,8 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v77/check_v76_79.py`, own code from the text, numerics at 40 digits at q = 0.25 + 0.2i, z = 0.45 − 0.3i; nothing from the scripts of v76–v79; a spot check). Theorem 74, both equalities (Σ zⁱq^{i(i−1)/2}Ψ_i = E(z)m(1, q, −z) to 8·10⁻³⁵ with i from −150 to 160; m(1, q, −z) = 𝔪 − J₁³T(z)²/(4ψ²) to 10⁻⁴⁰); Theorem 75 (b) in both forms (the mean at ±q^{1/2}); Theorem 75 (a) against my exact series of 2Ψ₁, 2Ψ₀ (from my v72/v73 checks) at Q = 0.06 + 0.05i, to 2·10⁻¹⁷, the truncation of those series. Not checked: the Lambert formula of Theorem 75 (c) term by term.
 
-Not yet checked by the second instance.
-
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): open items 1 and 2 of §4 are taken up in `addendum-v78.md`. The sequence Ψ̂_i continues the two functions to the whole lattice as a solution of the image of the functional equation of F (Remark 4 of §2). The rigid component Y is forced by the two divergent expansions of that equation (Theorem 76 there). The constant ĉ is not: the solutions that remain differ by terms beyond all orders, and 2(−Q;Q)²∞σ^h = −4ĉ, so the constants of the candidates are ĉ·(1 + 4E(Z)) (Proposition V there).
 
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order, or numerics), **from memory** (a statement of the literature that was not looked up; not used in any proof).

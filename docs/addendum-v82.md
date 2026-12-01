@@ -4,7 +4,7 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: proofs of 
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v82/check_v79_82.py`, own code from the text, 30 digits; nothing from `qborel.py`, `duality.py` or the scripts of v82; a spot check). Theorem 79 (b) (g_ν as a sum of Appell–Lerch functions) at two z, generic B, s, ν (≤ 8·10⁻³¹); Theorem 79 (a) at s = 1 on the lattice n = −3 … 3 against Ψ_n − m(1, B, ν)ν_n from their definitions, at ν = ±Q^{1/2} and a generic ν (≤ 8·10⁻³⁰); for the pair, Theorem 80 in the form (g_ν − g₋₁)(−1) = [ε(ν) − ε(−1)]·const with ε(ν) − ε(ν′) = [m(1, R², ν) − m(1, R², ν′)]/Π² (constant to 12 digits over three ν), and ε(−1) + ε(R) = 0 in the closed form m(1, R², R) − 𝔪(R²) = −¼Π⁸J (8·10⁻³⁰). Not checked: ε(−R) = −s^h/8 and G = ½(g₋₁ + g_R) against W, 𝔱 and V₊ themselves, Theorem 81.
 
-Not yet checked by the second instance.
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): Observation D2 at general z, left open in §3, is proved in `addendum-v83.md` (Theorem 82 there), by a different route from the one sketched in §3: the difference equations of the integrals (Proposition Q (i) of v30), Lemma U0 of v31 and Theorem 81, with the observation that the three differences are equal and have disjoint poles.
 
 Labels: **proved**, **proved, given …**, **verified** (numerics, 30 digits), **classical**.
 

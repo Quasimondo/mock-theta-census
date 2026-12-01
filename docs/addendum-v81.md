@@ -4,9 +4,9 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the constr
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v82/check_v79_82.py`, own code from the text, 30 digits; nothing from `qborel.py`, `duality.py` or the scripts of v82; a spot check). Theorem 78: g_ν solves (E_{B,s}) at generic complex B, s, ν and two z (residual ≤ 9·10⁻³⁰); for the pair (B, s) = (R², R), the differences (g_ν − g₋₁)(−1), (g_ν − g₋₁)(−1/R²) for three ν are proportional to one fixed vector (Observation D1, the V₊ structure, to 12 digits). Not checked: Observation D2 (it needs the integrals), the sums from z = 0.
 
-Not yet checked by the second instance.
-
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): `addendum-v82.md` proves Observation D1 without integrals (Theorem 80 there: ε(ν) = ⅛Π⁶J − c_B·T_B(−ν)²/Π²), and Observation D2 at the two points z = −1, −q for the three pairs of directions (Theorem 81 there, given Theorems 64, 66, 67). D2 at general z is still numerical; v82 §3 says what a proof needs.
+
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): Observation D2 at general z is proved in `addendum-v83.md` (Theorem 82 there; given Theorems 64, 66, 67). D1 and D2 are theorems; the statement about the action of the pair's law on the sums (§0 item 4) is not.
 
 Labels: **proved**, **verified** (numerics, 30 digits), **derivation**.
 

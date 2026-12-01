@@ -4,8 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open i
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v77/check_v76_79.py`, own code from the text, numerics at 40 digits at q = 0.25 + 0.2i, z = 0.45 − 0.3i; nothing from the scripts of v76–v79; a spot check). Theorem 72 (a) for ν_i and Υ_i at i = −6 … 6 (to 10⁻⁴⁰, with β_n extended to n < −1 as stated); the generating functions Σ zⁱq^{i(i−1)/2}ν_i = E(z) and Σ zⁱq^{i(i−1)/2}Υ_i = z(q/z;q)∞B(z) (Theorem 72 (c)); Lemma P45 (a). Not checked: Theorem 73 (the half-integer lattice), Lemma P45 (b).
 
-Not yet checked by the second instance.
-
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): the signed weights of Remark 3 in §3 and open item 1 of §5 are treated in `addendum-v77.md`: m(1, q, −z) = 𝔪(q) − [J₁³/(4ψ²)]·j(z;q)²/j(−z;q)² (Theorem 74 there), and the canonical other side of ψ₁\*, ψ₀\* has the generating function with the modular constant φ_ev/(4J₁³) in place of 𝔪 (Theorem 75 there, given Theorem 66 of v73). Theorem 66 and Lemma P39 are not rederived.
 
 Labels: **proved** (a complete argument is written here; not checked by anyone else), **verified** (exact Laurent series to the stated order, or numerics), **classical**, **derivation**.

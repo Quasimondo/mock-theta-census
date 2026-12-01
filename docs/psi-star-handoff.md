@@ -292,7 +292,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: whether another principle fixes E − Ě; the other halves for general z (T ≠ 1); unchanged: Proposition U among q-series [done in v76], the Borel structure of v74.
 - The consolidated document takes v75 notation and §1–§3 in section 11.7 (item 7 of `sec_11_7.md`).
 
-**Addendum v76 (1 Dec 2026; Proposition U of v73 and (I1) of v60 among q-series).** `docs/addendum-v76.md`, script `psi_star/v76/lattice.py` (a exact, b and c numerics). Not yet checked by the second instance.
+**Addendum v76 (1 Dec 2026; Proposition U of v73 and (I1) of v60 among q-series).** `docs/addendum-v76.md`, script `psi_star/v76/lattice.py` (a exact, b and c numerics). Spot-checked by the second instance (note at the top of the addendum).
 - Idea: do not attack one index; sum over the lattice. ν_i, Υ_i are defined for all i ∈ ℤ with β_{−n−2} = −β_n (β_n − β_{n−1} = q^{−n(n+1)/2} for all n), and L(Υ) = 0 for all i.
 - Theorem 72: Σ_i zⁱq^{i(i−1)/2}Υ_i = z(q/z;q)∞B(z) for |q| < |z| < 1, B(z) = Σ_r z^rq^{r(r+1)/2}/(1 − zq^r) (substitution n = i + j − 1; the partial sums become geometric series). Lemma P45 (a): B = (q;q)∞(q²;q²)∞j(qz²;q²)/j(z;q) (B(qz) = B(z)/(qz), B(q/z) = −(z²/q)B(z), so zeros at ±q^{1/2}; Liouville; residue at 1). Coefficients: Υ_i = (q²;q²)∞q^{−i(i−1)/2}Σ_k(−1)ᵏq^{k²}/(q;q)_{i−1+2k}; likewise ν_i = (q;q²)∞q^{−i(i−1)/2}Σ_k(−1)ᵏq^{k²+k}/(q;q)_{i+2k}. i = 0, 1: P37 and Proposition U.
 - Theorem 73 (base t, q = t²): Θ^{(I)} = Σ_j(−1)ʲt^{2j²+(2I+1)j}θ_{j+I}/(t²;t²)_j with θ_{−k−1} = −θ_k; Σ_I z^It^{I²}Θ^{(I)} = (q/z;q)∞K(z), K(z) = Σ_r z^rt^{r²}(1+zq^r)/(1−zq^r) = c_K j(−z;q)j(tz;q)/j(z;q) (zeros at −1 and t from K(1/z) = −K(z), K(qz) = K(z)/(tz)); j(−z;q)j(tz;q) = ϑ(t)Σ_N ε_Nt^{N(N−1)/2}z^N. Result Θ^{(I)} = (φt^{−I²}/Π)Σ_m ε_{I−m}t^{(I−m)(I−m−1)/2}/(t²;t²)_m; I = 0, 1: (I1) = Theorem 43 of v60 (Θ₁ = Θ^{(0)}, Θ₂ = tΘ^{(1)}). Also 𝔑(t^{2I+1}) with ε′ (contains (P)).
@@ -302,14 +302,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Pitfall in the exact check: a product truncated at order N and then multiplied by q^{j²+ij} with a negative exponent loses the top orders; truncate after the shift.
 - The consolidated document takes v76 notation and §1–§3 in section 11.7 after v73.
 
-**Addendum v77 (1 Dec 2026; the signed weights; the other sides as coefficients of a theta quotient).** `docs/addendum-v77.md`, script `psi_star/v77/signed.py` (a exact with Fractions, b numerics). Not yet checked by the second instance.
+**Addendum v77 (1 Dec 2026; the signed weights; the other sides as coefficients of a theta quotient).** `docs/addendum-v77.md`, script `psi_star/v77/signed.py` (a exact with Fractions, b numerics). Spot-checked by the second instance (note at the top of the addendum).
 - Theorem 74 (proved): Σ_i zⁱq^{i(i−1)/2}Ψ_i = E(z)m(1,q,−z), E = (q/z;q)∞j(−z;q); m(1,q,−z) = 𝔪(q) − [J₁³/(4ψ²)]T(z)², T = j(z;q)/j(−z;q) (q-periodic, double pole at −1, residue theorem; T(1) = 0, m(1,q,−1) = 𝔪). T = (2ψ/J₁³)[½ + Σ_k(−1)ᵏ(zᵏ + qᵏz^{−k})/(1+qᵏ)] in the annulus. (q/z;q)∞j(z;q) = Σ_n(−1)ⁿq^{n(n−1)/2}ρ_nzⁿ with ρ_n = Σ_jq^{j²+nj}/(q;q)_j (ρ₀ = G, ρ₁ = H).
 - Theorem 75 (given Theorems 66, 67): Ψ̂_i = Ψ_i − (𝔪 − ĉ)ν_i, ĉ = φ_ev/(4J₁³) = (J₁³/(4ψ²))·½[T(q^{1/2})² + T(−q^{1/2})²]; (Ψ₁, Ψ₀) of v72 = (−Ψ̂₀, QΨ̂₁)/(2(−Q;Q)∞); q^{i(i−1)/2}Ψ̂_i = ĉq^{i(i−1)/2}ν_i − ((−1)ⁱ/(2ψ))Λ_i, Λ_i = ½q^{i(i−1)/2}ρ_i + Σ_k[q^{(i−k)(i−k−1)/2}ρ_{i−k} + q^{k+(i+k)(i+k−1)/2}ρ_{i+k}]/(1+qᵏ).
 - So f₁\* ↦ 2Ψ₁ = {−ĉR₀ + Λ₀/(2ψ)}/(−Q;Q)∞, f₀\* ↦ 2Ψ₀/Q = {ĉR₁ + Λ₁/(2ψ)}/(−Q;Q)∞; exact to Q⁴⁰, integers. Freedom of Theorem 71: ĉ → ĉ − 2(−Q;Q)²∞E(Z)σ^h.
 - Not done: Theorem 66 and Lemma P39 in this picture (would need the generating function of the sums of tails of v72); Ψ̂_i for i ≠ 0, 1; the modular completion of the coefficients.
 - The consolidated document takes v77 notation and §1–§2 in section 11.7 after v75 (item 8 of `sec_11_7.md`).
 
-**Addendum v78 (1 Dec 2026; what the q-series fix on the other side and what they leave).** `docs/addendum-v78.md`, script `psi_star/v78/image.py` (300 digits: sums at negative indices cancel from Q^{−i²/2}). Not yet checked by the second instance.
+**Addendum v78 (1 Dec 2026; what the q-series fix on the other side and what they leave).** `docs/addendum-v78.md`, script `psi_star/v78/image.py` (300 digits: sums at negative indices cancel from Q^{−i²/2}). Spot-checked by the second instance (note at the top of the addendum).
 - Lemma P47: F(z) = 1 + zqF(zq) + zq²F(zq²); the other half O(z) = −F̌(1/z)/(2z) solves the same; F − O the homogeneous one. Image at q = 1/Q on z_i = −Qⁱ: (R) G_{i+2} + Q^{i+1}G_{i+1} + QⁱG_i = 1.
 - Theorem 76: (a) solutions of (R) ⟺ Ψ\*_n = −2(−Q;Q)∞(−1)ⁿQ^{−n(n+1)/2}G_{−n} with L(Ψ\*) = σ, i.e. Ψ\* = Ψ + aν + bΥ. (b) all have G_i ~ Σc_nz_iⁿ, c_n = Q^{−n(n+1)}(−Q;Q)_n (i → +∞; boundedness from the simple pole of E(z)m(1,q,−z) at z = −Q). (c) z_iG_i = −½ + (−1)ⁱbJ₁/(2(−Q;Q)∞) + O(Q^{|i|}) (i → −∞); expansion Σh_nz^{−n}, h_n = −½Q^{−n(n+1)/2}/(−Q;Q)_n iff b = 0. (d) both expansions ⟺ Ψ + aν: (G₀, G₋₁) = X_aU₊ + YU₋, Y = (−Q;Q)∞(½+Λ) for all a, X_a = 𝒮/(Q²;Q²)∞ − ½a(Q;Q²)²∞.
 - So Y is forced by the two divergent series (no integrals); a is beyond all orders at both ends. Canonical a = ĉ − 𝔪 (v77). (G₀, G₋₁) = (Ψ₁, Ψ₀) of v72 for Ψ\* = Ψ̂.
@@ -318,7 +318,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: a q-series condition that fixes the constant (q-Borel/q-Laplace summation of Σc_nzⁿ and an average over two directions was not examined); that the integral-defined other side at all lattice points is Ψ̂_i.
 - The consolidated document takes v78 notation and §1–§2 in section 11.7 after v77 (item 9 of `sec_11_7.md`).
 
-**Addendum v79 (1 Dec 2026; q-Borel sums on the other side).** `docs/addendum-v79.md`, script `psi_star/v79/qborel.py` (Q = 0.2, 40 digits). Not yet checked by the second instance.
+**Addendum v79 (1 Dec 2026; q-Borel sums on the other side).** `docs/addendum-v79.md`, script `psi_star/v79/qborel.py` (Q = 0.2, 40 digits). Spot-checked by the second instance (note at the top of the addendum).
 - Series at ∞: Σh_nxⁿ (x = 1/z), base 1/Q. θ₁(x) = ΣQ^{n(n−1)/2}xⁿ = j(−x;Q). φ_∞(ξ) = Σh_nQ^{n(n−1)/2}ξⁿ = −(1/(2(−Q;Q)∞))Σ_jQ^{j(j+1)/2}/((Q;Q)_j(1−ξQ^{j−1})): poles Q^{1−j}; one singular direction [1] on ℂ\*/Q^ℤ. H_μ(x) = Σ_nφ_∞(μQ^{−n})/θ₁(μQ^{−n}/x); f_μ(z) = H_μ(1/z)/z.
 - Theorem 77 (proved): f_μ solves the image equation for all z (poles on −μ⁻¹Q^ℤ); on the lattice Ψ\* = Ψ − m(1,Q,μ)ν, b = 0; Σ_nzⁿQ^{n(n−1)/2}Ψ\*_n = E(z)[m(1,q,−z) − m(1,q,μ)] = E(z)c[T(−μ)² − T(z)²] = μ(Q/z;Q)∞J₁³j(−zμ)j(−z/μ)/(j(−z)j(μ)²). Proof: insert φ_∞, the triple sum factors into θ₁, Euler, Kronecker (Σ_rx^r/(1−yQ^r) = J₁³j(xy)/(j(x)j(y))).
 - Corollary (given Theorems 66, 67): canonical = ½(f_{Q^{1/2}} + f_{−Q^{1/2}}) (F°(−1) = Ψ₁, F°(−1/Q) = Ψ₀ of v72); product candidate (E = −¼) = f₋₁. Constants cT(−μ)²: ∞, 0, c/t, ct at μ = 1, −1, Q^{1/2}, −Q^{1/2}.
@@ -332,7 +332,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Next step if wanted: the dual pair U(z) = Σzⁿr^{n(n+1)}(−r;r²)_n (member y = −q^{1/2}) at 1/r for general argument: functional equation, lattice sums, generating functions, q-Borel sums of the series at ∞; then the duality through Theorem Z. On the dual side the canonical choice at T = 1 is known (slowest growth, v67), so this may explain the mean of ±Q^{1/2}.
 - Not in the consolidated document (an observation and a reduction); mentioned in item 10 of `sec_11_7.md` and in the overview.
 
-**Addendum v81 (1 Dec 2026; the dual pair and the duality of Borel sums).** `docs/addendum-v81.md`, script `psi_star/v81/duality.py` (class `Sum(B, s)`: `phi`, `H(x, mu)`, `f(z, mu)`; 30 digits, 2 minutes). Not yet checked by the second instance.
+**Addendum v81 (1 Dec 2026; the dual pair and the duality of Borel sums).** `docs/addendum-v81.md`, script `psi_star/v81/duality.py` (class `Sum(B, s)`: `phi`, `H(x, mu)`, `f(z, mu)`; 30 digits, 2 minutes). Spot-checked by the second instance (note at the top of the addendum).
 - Equation with a parameter: F(z) = 1 + (z/B)F(z/B) + s(z/B²)F(z/B²); member 𝔉(z,y;q) at 1/q: B = 1/q, s = −yB. F: (Q, 1). Pair U(z) = Σzⁿr^{n(n+1)}(−r;r²)_n at r = 1/R: (R², R); 𝒲(T) = U(−T); G ↔ (U(−1), U(−1/R²)).
 - Theorem 78 (proved): h_n = −B^{−n(n+1)/2}/(−s;B)_{n+1}; φ(ξ) = −(1/(−s;B)∞)Σ_jB^{j(j+1)/2}sʲ/((B;B)_j(1−ξB^{j−1})); the sum in direction ν ∉ B^ℤ solves the equation for all z.
 - D1 (verified): (g_ν(−1), g_ν(−1/R²)) = G + ε(ν)V₊; ε(−1) = −ε(R) ⇒ G = ½(g₋₁ + g_R); ε(−R) = −s^h(R)/8 ⇒ g_{−R} ↔ W − ¼s^h. Fits ε(ν) = β[1 − 2t·T(−ν)²] with T in the base R², t = T(R)² (rough check only).
@@ -341,13 +341,23 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Not proved: D1, D2, the action of the law on the sums. Suggested proofs: D1 by the method of v76–v79 for (R², R); D2 by relating the two Borel transforms through the kernel.
 - The consolidated document takes v81 notation and §1 (Theorem 78) in section 11.7 after v79 (item 11 of `sec_11_7.md`).
 
-**Addendum v82 (1 Dec 2026; proofs for v81).** `docs/addendum-v82.md`, script `psi_star/v82/proofs.py` (30 digits, 3 minutes). Not yet checked by the second instance.
+**Addendum v82 (1 Dec 2026; proofs for v81).** `docs/addendum-v82.md`, script `psi_star/v82/proofs.py` (30 digits, 3 minutes). Spot-checked by the second instance (note at the top of the addendum).
 - Theorem 79 (any B, s): Σ_nzⁿ(−1)ⁿ(−s;B)∞H_ν(−Bⁿ) = (sB/z;B)∞j(−z)[m(1,B,−z) − m(1,B,ν)] (the computation of v79; only Euler's factor depends on s), so g_ν(−B^{−n}) = −(−1)ⁿB^{n(n+1)/2}[Ψ^{(s)}_n − m(1,B,ν)ν^{(s)}_n]/(−s;B)∞ with ν^{(s)}_n = Σ(−s)ʲB^{j²+nj}/(B;B)_j, Ψ^{(s)}_n the same with the weights α (independent of s). And g_ν(z) = −(z(−s;B)∞)⁻¹Σ_jB^{j(j+1)/2}sʲm(−Bʲ/z, B, −νz)/(B;B)_j.
 - Pair: B = t², s = t = R: ν^{(t)}_n = 𝔑(t^{2n+1}), Ψ^{(t)}_n = Ψ_n of v61, 𝐪₀ = (−Ψ₀, t²Ψ₁), V₊ = Π(ν₀, −t²ν₁). So (g_ν(−1), g_ν(−1/t²)) = 𝐪₀/Π + m(1,t²,ν)V₊/Π². With (I2) (𝐪₀/Π = ½ΔV₊ + ½𝔱V₋) and Theorem 47 of v64 (W − Δ = 2𝔪(t²)/Π² − ¼Π⁶J): G = 𝐪₀/Π + [𝔪(t²)/Π² − ⅛Π⁶J]V₊.
 - Theorem 80 (= D1, no integrals): ε(ν) = ⅛Π⁶J − c_BT_B(−ν)²/Π², c_B = ¼Ja⁴b⁴ (a = (t;t²)∞, b = Π); ε(−1) = ⅛Π⁶J = −ε(t); ε(−t) = −(J/(8b²))(2a⁸ − b⁸) = −s^h/8 (Jacobi: b⁸ − a⁸ = 16t(−t²;t²)⁸).
 - Theorem 81 (D2 at a = ½, ½ + x; given Theorems 64, 66, 67): reduces to ε(ν)κ₊ = ½(Q;Q²)²∞[ĉ − c_QT_Q(−μ)²]; first pair: both sides −Q^{1/2}J_Q(−Q;Q)⁶∞ by the η laws; second: antisymmetry; third: −¼σ^h on both sides (Proposition V).
 - Not proved: D2 at general z. Needs (1) the relations of J, I under a → a + x, a → a + 1 below the axis; (2) the law of m(x,q,z) under τ → −1/τ with remainders μ(a), μ(a − ½) (Theorem 37 has exactly these two Mordell integrals; expected origin of the points of order two); (3) bookkeeping as in Theorems 65–67. Not started.
 - The consolidated document takes v82 notation and §1–§3 in section 11.7 after v81.
+
+**Addendum v83 (1 Dec 2026; the duality at every z, proved).** `docs/addendum-v83.md`, script `psi_star/v83/general_z.py` (30 digits, 30 seconds). Not yet checked by the second instance.
+- Notation: j₀ = c_aJ(a/b), i₀ = −c_aI((a−1)/b), i₁ = c_aP⁻¹T·I(a/b) (v30: 𝒥, −𝒾₁, P⁻¹T𝒾₀); Φ[g] = j₀ + i₀g(−T) + i₁g(−T/P²); 𝒦[n] the same without j₀.
+- Lemma P49 (Proposition Q (i) of v30): L-relations in a → a + x; j₀(a+1) + i₀(a+1) = j₀(a), −Ti₀(a+1) + i₁(a+1) = i₀(a), (T/P)i₀(a+1) = i₁(a). Hence Φ[g] has period 1 and solves (E_{Q,1}) in z for every solution g of the pair's equation.
+- Lemma P50 (given Theorem 64): flat solutions n_Q(z) = ρ(1/z)/j(−z;Q), n_P(w) = ρ_R(1/w)/j(−w;R²); 𝒦[n_P] = κn_Q, κ = xκ₊(−Q;Q)∞J_Q³/(ΠJ_B³). Proof: residues on −Q^ℤ agree at z = −1, −1/Q (Theorem 64), the residue recurrence r_k = z_k(r_{k−1} + r_{k−2}), then Lemma U0 of v31.
+- Lemma P51: change of the third variable of m (Hickerson–Mortenson 3.3; proof by Liouville); f_μ − f_μ′ = e_Qn_Q, g_ν − g_ν′ = e_Pn_P with explicit elliptic e_Q, e_P.
+- Theorem 82: D_k = f_{μ_k} − Φ[g_{ν_k}]; D_l − D_k = [κe_P(−T) − e_Q(z)]n_Q = (λ − 1)(f_{μ_k} − f_{μ_l}) (same poles and one common zero as elliptic functions of a; u ≡ vx for the three pairs); Theorem 81 ⇒ λ = 1; poles of D_k on −μ_k⁻¹Q^ℤ, three disjoint sets ⇒ D entire ⇒ D = 0 (Lemma U0).
+- Caution: Lemma U0 needs holomorphy on an annulus that contains z, zq, zq² together; a pole-free thin annulus is not enough. That is why single differences cannot be killed directly and why general directions fail.
+- Open: the action of the pair's law on g₋₁, g_R, g_{−R}; other members of the family; Theorem 67 by the same pole argument (might avoid Theorem 66).
+- The consolidated document takes v83 notation and §1–§2 in section 11.7 after v82.
 
 **Housekeeping (1 Dec 2026): sections in `docs/zfamily-theorems-v1.md`.** At the suggestion of the second instance. No part was renumbered and no text of the addenda changed.
 - `assemble_zfamily.py`: an entry `("sec", number, title, intro)` in a part's list of blocks starts a numbered section; in a part with sections the inherited headings are demoted by two levels instead of one, and the part begins with a linked list of its sections (anchors `sec-11-1` etc.).

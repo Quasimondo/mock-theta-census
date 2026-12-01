@@ -4,8 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v77/check_v76_79.py`, own code from the text, numerics at 40 digits at q = 0.25 + 0.2i, z = 0.45 − 0.3i; nothing from the scripts of v76–v79; a spot check). the recurrence (R) for G_i built from Ψ\* = Ψ, and from Ψ\* = Ψ + aν + bΥ with complex a, b, at i = −6 … 6 (6·10⁻³¹); Proposition V (10⁻²⁸). Not checked: Theorem 76 (b)–(d) (the two expansions).
 
-Not yet checked by the second instance.
-
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 1 of §4 is taken up in `addendum-v79.md`. The q-Borel sum of the divergent series of the other half in the direction μ is the solution Ψ − m(1, Q, μ)·ν (Theorem 77 there). The canonical solution is the mean of the sums in the directions ±Q^{1/2}, and the product candidate of §2 is the sum in the direction −1. The symmetric condition of Remark 3 in §1 is that mean. Why the integrals give it is still Theorem 66.
 
 Labels: **proved**, **proved, given …**, **verified** (numerics).
