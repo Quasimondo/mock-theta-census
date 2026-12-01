@@ -4,6 +4,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 2 of §3 is taken up in `addendum-v80.md`. At the lattice points z = −qᵏ, k = −3 … 4, the other side defined by the integrals equals F° (verified, 10⁻²²). Off the lattice the comparison is not a test of F°, because the integrals then involve the other side of the dual function at T ≠ 1; with F° they define it.
+
 Labels: **proved**, **proved, given …**, **verified** (numerics, 40 digits), **classical**, **from memory** (not looked up; not used in a proof).
 
 Notation of v76–v78 (q = Q, 0 < |Q| < 1; j(x) = j(x; Q); J₁; E(z); T(z) = j(z)/j(−z); c = J₁³/(4ψ²); 𝔪; ĉ; m(x, q, z) as in v64; z_i = −Qⁱ; the equation (R) and the map Ψ\* ↦ G of Theorem 76 (a); h_n = −½Q^{−n(n+1)/2}/(−Q;Q)_n, so that z⁻¹Σ h_n z^{−n} is the divergent series of the other half). New:
