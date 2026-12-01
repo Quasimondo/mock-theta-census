@@ -24,6 +24,7 @@ Labels: **literature (as read)**: taken from the papers through automated summar
    - **The half-index is R(q/z)**, R(w) = Σ wⁿq^{n²}/(q;q)ₙ: a theta quotient times R(q/z) solves the homogeneous equation of the family (verified); z = 1, q give H(q), G(q).
    - **The closed manifold is Vol3 = m007(3, 1)**, the (−6, −3/2) filling of the Whitehead link ([GTY], as read; checked with SnapPy). Its Chern–Simons invariant is 0, a multiple of π²/12 as on our side; the trace of its second-shortest geodesic is e^{∓iπ/3}, the value of the Wilson loop at the saddle.
    - **Its Witten–Reshetikhin–Turaev invariants are not values of the family in any simple way.** They were computed with tested code (r ≤ 70; the log has r ≤ 30); they vanish for odd r and are real. Against 2358 candidates built from 𝔉 at roots of unity there is no proportionality over Galois orbits. A second scan uses the form of the one known case, the Poincaré sphere, where 1 + ψ₀(ζ) = ξ(ξ − 1)·I(ξ), ξ = ζ^{−2} (checked): among 43 surgeries on the Whitehead link it finds the Poincaré sphere and nothing else. So the identification that the physics supports is for the state integral at z = −q^{1/2} (the partition function of the theory of Vol3), not for ψ₁\* as a quantum invariant of Vol3 at roots of unity.
+   - **The adjoint torsion of Vol3 is the one-loop term of the family (T6; verified numerically).** From the gluing equations (three surgery descriptions) the adjoint Reidemeister torsion of Vol3 is ±√−3. On our side, at z = −q^{1/2}, I ~ e^{−iπ/4}·τ^{−1/2}·e^{S₀/ħ} with S₀ = 5π²/12 − iV and τ = 𝒮″/X = √−3 at the saddle X = e^{−2πi/3} (ratio 0.9975 − 0.025i at b² = 0.03 + 0.015i, the difference linear in ħ). So volume, Chern–Simons invariant and torsion of Vol3 are the first three terms of the family's expansion. The same holds for the integrals with Gaussian coefficient 2 and 3 against the Weeks and Thurston manifolds, with a factor 2 in the torsion that is not explained.
 
 ---
 
@@ -113,11 +114,34 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 
   at the Lee–Yang point z = q the family computes the Witten–Reshetikhin–Turaev invariant of the Poincaré homology sphere. (The statement that mock theta functions give this invariant at roots of unity is in the literature, Lawrence–Zagier and Hikami, from memory; the check with independent code is new here.)
 - **The scan with the calibrated form (negative).** For 43 surgeries M on the Whitehead link (integer and half- and third-integer slopes, among them Σ(2,3,7), surgeries on the figure-eight knot, Vol3 and its neighbours): is (q − 1)^h·I_M(q) = a₁A^{s₁} + a₂A^{s₂}·𝔉(z; ζ) on Galois orbits, with ζ = ±A^e (e = ±2, ±4), z = ±A^k (|k| ≤ 8), |s₁|, |s₂| ≤ 14, h = 0, 1, and the same (s₁, s₂) at r = 14, 16, 22? The Poincaré sphere is found (residual 4·10⁻⁸ in double precision, at ζ = A^{−2}, z = ζ, s₁ = −4, s₂ = −6, as it must). No other manifold matches any candidate; the smallest residual is 0.29. In particular ψ₁\* and ψ₀\* (z = −1, −ζ) are not the invariant of any of these manifolds in this form, and Vol3 matches nothing.
-- **What stands.** By [GTY] and T1, conj I_b((b + 1/b)/2) is, up to the explicit prefactor, the three-sphere partition function of the theory attached to Vol3, so it is the candidate for the SL(2, ℂ) Chern–Simons partition function of Vol3. Open: a test with independent data of Vol3 beyond the volume, the Chern–Simons invariant and one geodesic; the next would be the adjoint torsion against the one-loop term (on our side 𝒮″ = 1 + X/(1 + X) = √3·e^{±iπ/6} at the saddle).
+- **What stands.** By [GTY] and T1, conj I_b((b + 1/b)/2) is, up to the explicit prefactor, the three-sphere partition function of the theory attached to Vol3, so it is the candidate for the SL(2, ℂ) Chern–Simons partition function of Vol3. A test with independent data of Vol3 beyond the volume, the Chern–Simons invariant and one geodesic is the adjoint torsion against the one-loop term: done in T6, positive.
 
 **T4. Half-indices (done; verified, `halfindex.py`).** R(w) = Σ wⁿq^{n²}/(q;q)ₙ satisfies R(w) = R(wq) + wq·R(wq²), and h(z) = [j(−qz; q)/j(z; q)]·R(q/z) solves h(z) = zq·h(zq) + zq²·h(zq²) (j(x; q) = (x;q)∞(q/x;q)∞(q;q)∞; to 10⁻³⁰). So the half-index of [GKS] with its fugacity is R(q/z) in the variable of the family: z = 1: R(q) = H(q); z = q: R(1) = G(q); z = −q^{1/2}: R(−q^{1/2}), with the sign of the spin structure; z = −1, −q: R(−q), R(−1), the sign-twisted Rogers–Ramanujan sums that the repo has had since v2 as homogeneous solutions at the sign twist. The Nahm sums A₁, B₁, A₀, B₀ of v39–v41 (matrix ½, signs of period 4) are the blocks in the dual frame; that relation was not written out.
 
 **T5. Wilson loops (a remark, nothing computed).** Inserting e^{2πy/b} shifts u by 1/b, and J(u) + J(u + 1/b) = I(u) (v24 §2). So the kernel integral solves the first-order equation in the Wilson-loop charge whose formal solution is Σ_{n≥0} (−1)ⁿI(u + n/b). Whether the half-sums ψ, f are such sums in the sense of [OS] was not examined.
+
+**T6. The adjoint torsion (done 1 Dec; verified numerically, `torsion_gluing.py`, `one_loop_check.py`).**
+
+- **Our side (derivation, verified).** Take I_κ(u) = ∫ e^{−κπiy² + 2πuy}/Φ_b(y) dy at u = c(b + 1/b); the family is κ = 1, and c = ½ is the superconformal point z = −q^{1/2}. With Y = 2πby and ħ = 2πib² the integrand is exp(𝒮(Y)/ħ)·e^{cY}·(1 + O(ħ)), 𝒮(Y) = κY²/2 − Li₂(−e^Y) + 2πicY. Saddles: X^κ(1 + X) = e^{−2πic}, X = e^Y. The Gaussian integral gives
+  I_κ ~ ±e^{−iπ/4}·τ^{−1/2}·e^{S₀/ħ}, τ = H·X^{−2c}, H = 𝒮″ = κ + X/(1 + X), S₀ = 𝒮(log X).
+  For κ = 1, c = ½: X = e^{−2πi/3}, S₀ = 5π²/12 − iV (V = 1.0149416), H = √3·e^{−iπ/6}, τ = H/X = √−3. Numerically I·e^{−S₀/ħ}/(e^{−iπ/4}τ^{−1/2}) = 0.9908 − 0.1542i, 0.9940 − 0.0796i, 0.9962 − 0.0411i, 0.9975 − 0.0251i at b² = 0.2 + 0.1i, 0.1 + 0.05i, 0.05 + 0.025i, 0.03 + 0.015i; (ratio − 1)/ħ stays near −0.10 + 0.06i.
+- **The torsion from gluing equations (formulas from memory, validated below).** For a cusped manifold with a curve γ on the cusp, Dimofte–Garoufalidis (arXiv:1202.6268): τ_γ = ±½·det(A·Δ_{z″} + B·Δ_z^{−1})·Π z_j^{f″_j} z″_j^{−f_j}, with A, B from the gluing equations (all edges but one, and the row of γ) and an integer flattening (f, f′, f″): f + f′ + f″ = 1, edge sums 2, meridian and longitude sums 0. For the closed manifold M(p, q): τ(M(p, q)) = τ_α/(4sinh²(ℓ/2)), where τ_α is the same expression for α = pμ + qλ at the shapes of the filled structure and ℓ is the complex length of the core geodesic (the surgery formula for the torsion; Porti). SnapPy supplies gluing equations, shapes and holonomies. Validation:
+  - the figure-eight knot with the meridian: τ = ±√−3/2 (the value of Dimofte–Garoufalidis, from memory), for either choice of the dropped edge;
+  - τ_λ/τ_μ = dv/du (u, v the logarithmic holonomies of μ, λ) at six incomplete structures of m004, m003, m007: agreement to 6 digits, the accuracy of the finite difference;
+  - independence of the surgery description: Vol3 from m007(3, 1), m010(−1, 2), m207(1, 1); Weeks from m003(−3, 1), m003(2, 1); Thurston from m004(5, 1), m003(−2, 3) (SnapPy confirms the isometries). The values agree to 10 digits up to sign and complex conjugation (orientation).
+  The version for parents with two cusps (the Whitehead link) gave inconsistent values and is not used.
+- **Result.**
+
+  | M | H₁ | τ(M) | (κ, c) | saddle X | D(−X) | Re S₀/π² | H·X^{−2c} |
+  |---|---|---|---|---|---|---|---|
+  | Vol3 | ℤ/3 ⊕ ℤ/6 | ±1.7320508076·i = ±√−3 | (1, ½) | e^{−2πi/3} | 1.0149416064 | 5/12 (cs = 0) | τ |
+  | Weeks | ℤ/5 ⊕ ℤ/5 | 0.3161582497 ∓ 1.1172926499i | (2, 1) | −0.87743883 − 0.74486177i | 0.9427073628 | 1 − 2cs, cs = 0.06004307 | 2τ |
+  | Thurston | ℤ/5 | ±(1.9053809827 + 0.5689947597i) | (3, 1) | −0.21944747 − 0.91447366i | 0.9813688289 | ½ + 2cs, cs = 0.07703818 | 2τ |
+
+  The last column holds up to sign and conjugation, to 10⁻¹³; cs is SnapPy's Chern–Simons invariant (defined modulo ½), D the Bloch–Wigner function. For κ = 2, 3 the one-loop term was also checked on the integral: ratio → −1, the sign being the branch of the square root (−1.0110 + 0.0739i and −1.0158 + 0.0476i at b² = 0.05 + 0.025i, the difference linear in ħ). This fits the levels of [GTY], −(κ + ½) = −3/2, −5/2, −7/2 for Vol3, Weeks, Thurston; the map of T1 to the partition function was checked for κ = 1 only.
+- **So:** for the family at z = −q^{1/2}, the expansion I ~ e^{−iπ/4}·τ^{−1/2}·exp(S₀/ħ) has −Im S₀ = vol(Vol3), Re S₀ = 5π²/12 with cs(Vol3) = 0, and τ = the adjoint Reidemeister torsion of Vol3 (verified; no derivation of the equality is given here, it is what the 3d–3d correspondence predicts). This is the test left open in T3, and it is positive.
+- **The factor 2 (open).** The ½ in the formula for τ_γ is a convention, so the absolute factor is one too; the relative factor 2 between Vol3 and the other two manifolds is not. A guess: the factor is 2/|H¹(M; ℤ/2)|, the number of lifts of the holonomy to SL(2, ℂ) being 2 for Vol3 and 1 for the other two. Three manifolds, one of them with 2-torsion in H₁, do not decide this; c = ½ against c = 1 would explain it as well.
+- **An observation (verified to 10 digits, not explained).** τ(Weeks) equals the torsion τ_μ of the 5₂ knot (m015) with its meridian: 0.3161582497 − 1.1172926499i. Both manifolds have the cubic trace field of discriminant −23 (from memory).
 
 ## 5. Checks done here
 
@@ -137,10 +161,14 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 | T4: h(z) solves the homogeneous equation; R(q) = H, R(1) = G | below 3·10⁻³⁰ |
 | T3: q(q − 1)I = 1 − ½A(q) for the Poincaré sphere; ψ₀(ζ) = −½A(ζ^{−2}) | 5·10⁻²⁸; 10⁻²⁸ |
 | T3: 43 surgeries on the Whitehead link against the calibrated form | only the Poincaré sphere (4·10⁻⁸); otherwise ≥ 0.29 |
+| T6: τ_μ(4₁) = √−3/2; τ_λ/τ_μ = dv/du at six incomplete structures | 10 digits; 6 digits |
+| T6: closed torsions from 3, 2, 2 surgery descriptions | equal to 10 digits up to sign and conjugation |
+| T6: H·X^{−2c} against τ, 2τ, 2τ (Vol3, Weeks, Thurston); D(−X) against the volume; Re S₀/π² against cs | 10⁻¹³; 10 digits; 5/12, 1 − 2cs, ½ + 2cs to 6 digits |
+| T6: I_κ·e^{−S₀/ħ}/(e^{−iπ/4}τ^{−1/2}) → ±1 for κ = 1, 2, 3 | 0.9975 − 0.0251i (b² = 0.03 + 0.015i); −1.0110 + 0.0739i, −1.0158 + 0.0476i (b² = 0.05 + 0.025i); difference linear in ħ |
 
 ## Scripts
 
-`psi_star/tmin/index_tmin.py [order]`, `bilateral.py`, `map_check.py` (T1), `halfindex.py` (T4), `vol3_snappy.py` (T3; needs SnapPy), `wrt_whitehead.py [rmax]` and `wrt_scan.py` with `wrt_lib.py`, `tl_bracket.py` (T3); each with its log `*_log.txt`; `psi_star/tmin/README.md`.
+`psi_star/tmin/index_tmin.py [order]`, `bilateral.py`, `map_check.py` (T1), `halfindex.py` (T4), `vol3_snappy.py` (T3; needs SnapPy), `wrt_whitehead.py [rmax]` and `wrt_scan.py` with `wrt_lib.py`, `tl_bracket.py` (T3), `torsion_gluing.py` (T6; needs SnapPy) and `one_loop_check.py` (T6); each with its log `*_log.txt`; `psi_star/tmin/README.md`.
 
 ## Independent check (Claude Opus, 30 Nov 2026)
 

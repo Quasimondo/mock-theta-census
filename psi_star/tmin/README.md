@@ -2,7 +2,7 @@
 
 The z-family compared with the minimal theory T_min (U(1) Chern–Simons theory at level −3/2 with one chiral multiplet).
 
-Requirements: Python 3; mpmath; numpy for `wrt_whitehead.py`; SnapPy (`pip install snappy`) for `vol3_snappy.py` only.
+Requirements: Python 3; mpmath; numpy for `wrt_whitehead.py`; SnapPy (`pip install snappy`) for `vol3_snappy.py` and `torsion_gluing.py`.
 
 | script | what it does | run time |
 |---|---|---|
@@ -14,6 +14,8 @@ Requirements: Python 3; mpmath; numpy for `wrt_whitehead.py`; SnapPy (`pip insta
 | `vol3_snappy.py` | T3, geometry: the Whitehead-link filling (−6, 1), (−3, 2) is m007(3, 1); sign conventions; Chern–Simons invariants of the three smallest closed manifolds; the shortest geodesics of Vol3 and 2cosh(ℓ/2). | 5 s |
 | `wrt_whitehead.py [rmax]` | T3: Witten–Reshetikhin–Turaev invariants of surgeries on the Whitehead link (one integer framing, one chain of integer framings). Tests: the coloured bracket formula against cabling (`tl_bracket.py`); knot surgeries; the chain. The invariants of Vol3 for r ≤ rmax (default 30) at two roots; all Galois conjugates at r = 8, 12; the comparison with 2358 candidates from 𝔉. 40 digits. | 40 s |
 | `wrt_scan.py` | T3: calibration on the Poincaré sphere (q(q − 1)I = 1 − ½A(q) with the Lawrence–Zagier function; ψ₀(ζ) = −½A(ζ^{−2})); then 43 surgeries on the Whitehead link against (q − 1)^h I = a₁A^{s₁} + a₂A^{s₂}𝔉(z; ζ) at r = 14, 16, 22. | 5 min |
+| `torsion_gluing.py` | T6: the adjoint Reidemeister torsion from SnapPy's gluing equations (one-loop formula of Dimofte–Garoufalidis for a cusp curve; division by 4sinh²(ℓ/2) for the filled manifold; one-cusped parents only). Checks: 4₁; τ_λ/τ_μ = dv/du; independence of the surgery description. Vol3, Weeks, Thurston against H·X^{−2c}, the volume and the Chern–Simons invariant from the saddles of the one-chiral integrals. | 10 s |
+| `one_loop_check.py` | T6: the integrals I_κ(c(b + 1/b)) for (κ, c) = (1, ½), (2, 1), (3, 1) against e^{−iπ/4}τ^{−1/2}e^{S₀/ħ} at small b². 25 digits. | 5 min |
 | `wrt_lib.py` | The invariants of surgeries on the Whitehead link (library for the two scripts above). | |
 | `tl_bracket.py` | Kauffman bracket of cabled braid closures in the Temperley–Lieb representation (used by `wrt_whitehead.py`). | |
 

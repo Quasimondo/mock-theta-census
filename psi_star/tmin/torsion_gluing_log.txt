@@ -1,0 +1,25 @@
+1. checks of the one-loop formula on cusped manifolds
+   figure-eight knot, meridian: tau = -0.0000000000+0.8660254038j (dropping the other edge: 0.0000000000-0.8660254038j);  sqrt(-3)/2 = 0.0000000000+0.8660254038j
+   5_2 knot (m015), meridian: tau = 0.3161582497-1.1172926499j   [compare the Weeks manifold in 2.]
+   m004, incomplete structure (5.0, 1.0):  tau_lambda/tau_mu = -2.3397021-0.8512833j,  dv/du (finite difference) = -2.3396970-0.8512871j
+   m004, incomplete structure (7.3, 2.1):  tau_lambda/tau_mu = -1.4355195-3.2828421j,  dv/du (finite difference) = -1.4355181-3.2828412j
+   m003, incomplete structure (5.0, 1.0):  tau_lambda/tau_mu = 0.4433765-0.6374597j,  dv/du (finite difference) = 0.4433766-0.6374600j
+   m003, incomplete structure (7.3, 2.1):  tau_lambda/tau_mu = 0.4589935-0.7642884j,  dv/du (finite difference) = 0.4589935-0.7642885j
+   m007, incomplete structure (5.0, 1.0):  tau_lambda/tau_mu = -0.1462605-0.9749179j,  dv/du (finite difference) = -0.1462601-0.9749194j
+   m007, incomplete structure (7.3, 2.1):  tau_lambda/tau_mu = -0.3155154-1.5540951j,  dv/du (finite difference) = -0.3155150-1.5540956j
+2. closed manifolds: the torsion from different surgery descriptions
+   Vol3 (1.0149416064)      m007(3,1)   H_1 = Z/3 + Z/6    isometric to the first: True   tau = +0.0000000000 +1.7320508076 i   |tau| = 1.7320508076   core length 0.831443 -39.644643 i
+   Vol3 (1.0149416064)      m010(-1,2)  H_1 = Z/3 + Z/6    isometric to the first: True   tau = +0.0000000000 -1.7320508076 i   |tau| = 1.7320508076   core length 0.862555 +59.229341 i
+   Vol3 (1.0149416064)      m207(1,1)   H_1 = Z/3 + Z/6    isometric to the first: True   tau = -0.0000000000 -1.7320508076 i   |tau| = 1.7320508076   core length 1.316958 -122.522113 i
+   Weeks (0.9427073627)     m003(-3,1)  H_1 = Z/5 + Z/5    isometric to the first: True   tau = +0.3161582497 -1.1172926499 i   |tau| = 1.1611627381   core length 0.584604 +40.194482 i
+   Weeks (0.9427073627)     m003(2,1)   H_1 = Z/5 + Z/5    isometric to the first: True   tau = +0.3161582497 +1.1172926499 i   |tau| = 1.1611627381   core length 0.584604 -59.044038 i
+   Thurston (0.9813688289)  m004(5,1)   H_1 = Z/5          isometric to the first: True   tau = -1.9053809827 -0.5689947597 i   |tau| = 1.9885250126   core length 0.721568 -20.000769 i
+   Thurston (0.9813688289)  m003(-2,3)  H_1 = Z/5          isometric to the first: True   tau = +1.9053809827 +0.5689947597 i   |tau| = 1.9885250126   core length 0.578082 +39.831542 i
+3. the one-chiral integrals I_kappa(u) = int e^{-kappa pi i y^2 + 2 pi u y}/Phi_b(y) dy, u = c (b + 1/b): saddles X^kappa (1 + X) = e^{-2 pi i c},
+   H = kappa + X/(1 + X), one-loop term e^{-i pi/4} (H X^{-2c})^{-1/2}; D = Bloch-Wigner function
+   kappa = 1, c = 0.5: X = -0.50000000-0.86602540j, D(-X) = 1.0149416064, H X^(-2c) = -0.00000000+1.73205081j;   1 tau(Vol3) = 0.00000000+1.73205081j;   difference up to sign and conjugation: 2.4e-14
+      S0 = kappa Y0^2/2 - Li2(-X) + 2 pi i c Y0, Y0 = log X:  S0 = 4.1123351671-1.0149416064j;  Re S0/pi^2 = 0.41666667;  SnapPy cs = 0.00000000;  12 (Re S0/pi^2 + 2 cs) = 5.000000,  12 (Re S0/pi^2 - 2 cs) = 5.000000
+   kappa = 2, c = 1.0: X = -0.87743883-0.74486177j, D(-X) = 0.9427073628, H X^(-2c) = -0.63231650-2.23458530j;   2 tau(Weeks) = 0.63231650-2.23458530j;   difference up to sign and conjugation: 7.9e-15
+      S0 = kappa Y0^2/2 - Li2(-X) + 2 pi i c Y0, Y0 = log X:  S0 = 8.6844017708-0.9427073628j;  Re S0/pi^2 = 0.87991387;  SnapPy cs = 0.06004307;  12 (Re S0/pi^2 + 2 cs) = 12.000000,  12 (Re S0/pi^2 - 2 cs) = 9.117933
+   kappa = 3, c = 1.0: X = -0.21944747-0.91447366j, D(-X) = 0.9813688289, H X^(-2c) = -3.81076197-1.13798952j;   2 tau(Thurston) = -3.81076197-1.13798952j;   difference up to sign and conjugation: 3.5e-14
+      S0 = kappa Y0^2/2 - Li2(-X) + 2 pi i c Y0, Y0 = log X:  S0 = 6.4554749265-0.9813688289j;  Re S0/pi^2 = 0.65407636;  SnapPy cs = 0.07703818;  12 (Re S0/pi^2 + 2 cs) = 9.697833,  12 (Re S0/pi^2 - 2 cs) = 6.000000
