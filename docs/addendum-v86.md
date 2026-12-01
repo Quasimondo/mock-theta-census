@@ -4,6 +4,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open i
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v88.md` proves the law below the axis for every member y ∉ {q, q², …} with q-Borel sums in single directions on both sides (Theorem 89). The member y = q of this addendum is the limit c₀ → ½ there, where both sides have a pole; M4 (the law for means over a direction and its inverse) should be that limit. Not worked out.
+
 Labels: **proved**, **classical** (quoted from memory, checked numerically here), **derivation** (a limit of a proved formula, not written as a proof), **verified** (numerics to the stated accuracy).
 
 Notation of v85. 𝒢(z; q) = Σ zⁿq^{n(n+1)/2}(q;q)ₙ; on the other side Q = 1/q, B = Q^{1/2}, Hi, t_n, Tt; Theorem 86: for Θr with Θr(ζ) − ζQ^{−3/4}Θr(ζQ^{−1/2}) = 1, the function Ĝ(z) = ½[Hi(−ζ)𝒯̂(ζ) + Hi(ζ)𝒯̂(−ζ)], 𝒯̂ = (Q;Q)∞Θr − Tt, z = −ζ², solves Ĝ(z) = 1 + (z/Q)Ĝ(z/Q) − (z/Q²)Ĝ(z/Q²). New:

@@ -6,6 +6,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v57.md` does open item 1 of §4 for the sign twist at the fixed point, with the entries of Theorems 37, 38.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): §4 item 4 is done. The integral along b·(L\* + iη) is the kernel integral J₀ of v35 (Lemma P58 of `addendum-v88.md`), so Theorem 38 holds for the continuation, without the restriction "for the integral along the line of §1". `addendum-v88.md` also proves the relation of J₀ under a → a + x below the axis for every member (Lemma P56) and the formula of Theorem Y below the axis with q-Borel sums on both sides (Theorem 89).
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (numerics), **remark**.
 
 Notation of v34, v35 and v55. A point is (a, c₀, x); y = −q·e^{2πic₀}, κ = c₀ + x/2, a₁ = a − c₀, w̃ = e^{2πic₀/x}; z = e^{2πia}, z₁ = e^{2πia₁}. The kernel integral is J(a₁/b; w̃) = ∫ e^{−πiy²+2π(a₁/b)y}/(Φ_b(y)·(1 + e^{2πy/b}/w̃)) dy over a line admissible for the strip 0 (v35); the state integral I is that of v55. Im x < 0; Q, P, s = y/b, w = e^{2πs}, σ = −i/(2x), L\*, μ, γ, cⱼ, N_Q, ρ″ₖ, C″, E″, 𝒬₁ as in v55.

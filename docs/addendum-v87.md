@@ -4,6 +4,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: finding 3 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): both items of §4 are done in `addendum-v88.md`. Theorem 88 is the case c₀ = −x/2 of Theorem 89 there, whose proof uses no lattice points; so Theorem 88 no longer needs Theorems 50, 80, 84, and the relation L_R·j₀ = 1 below the axis is proved for every member (Lemma P56 there), by the shift of the line across one kernel pole proposed in §4 item 1, and a second time by continuation on a connected domain. Conversely, the law N = G(R) − M·G(P) of Theorem 50 now follows from Theorem 88 with Theorem 80 (v88 §4).
+
 Labels: **proved**, **proved, given …**, **verified** (numerics, 25 digits).
 
 Notation of v67, v81–v84. Im x < 0; Q = e^{−2πix}, R = Q^{1/2} = e^{−πix}, P = e^{πi/x}, b = √x; z = e^{2πia}, T = e^{πi(2a−1)/x}. In the notation of v67 this is u = −x, R = e^{πiu}, R̃ = P, ρ₊ = −(ix)^{−1/2}(R/P)^{1/6}. The pair at a nome t is the member (B, s) = (t², t) of the equation (E_{B,s}) of v81; its sums in the direction μ are written g^R_μ on this side (base Q) and g^P_ν on the dual side (base P²). Π_t = (−t;t²)∞, J_Q = (Q;Q)∞, J_{P²} = (P²;P²)∞; G(t), V₊(t), ε_t(·) as in v67, v82; S_B as in v84. The integrals J(v; w), I(u) of v34 with w = −1, which is the point c₀ = −x/2, y = −q^{1/2} of the family; a₁ = a + x/2. New:

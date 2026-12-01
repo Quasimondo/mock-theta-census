@@ -12,6 +12,8 @@ Not yet checked by the second instance.
 
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): a reading of Theorem 66 is in `addendum-v77.md` (Theorem 75): the sums Ψ_i with the signed weights have the generating function E(z)·m(1, q, −z), a mock constant 𝔪 minus an elliptic function, and Theorem 66 says that X belongs to the same generating function with 𝔪 replaced by φ_ev/(4(Q;Q)³∞).
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): the second statement of Theorem 67, 𝒩 + ℳ·G(−P) = X·U₊ + Y·U₋, has a second proof that does not use Theorem 37 or the law of the Mordell integral: Theorem 89 of `addendum-v88.md` at y = −q and a = ½, ½ + x, with Theorems 64, 66, 76 (d), 77, 80 (v88 §4, Corollary 1).
+
 Labels: **proved** (a complete argument is written here or in the cited addendum; this addendum has not been checked by anyone else), **proved, given …** (the argument uses the named statements, which have their own labels), **verified** (exact power series to the stated order, or numerics to the stated precision), **classical**.
 
 Notation of v72. Im x < 0, b = √x, Q = e^{−2πix}, P = e^{πi/x}, Q^α = e^{−2πixα}, P^α = e^{πiα/x}; J, I, P₀ = 2^{−1/2}b^{−1}Q^{1/6}P^{1/24}, c_a = i·P₀·e^{−πia}, 𝒩 = (c_aJ(a/b))_a and ℳ with the rows (−c_aI((a−1)/b), c_aP^{−1}I(a/b)) for a = ½, ½ + x; V_±, 𝔱, s₀, W, 𝔪, G; the frame h_e ± i·h_o = H_Q(±iQ^{1/2}), h′_e ± i·h′_o = H_Q(±i), U₊ = (h_e, −Q^{3/4}h′_o), U₋ = (Q^{1/4}h_o, Q·h′_e), det[U₊, U₋] = Q; τ_n, 𝔰, 𝔨, 𝔐, X = 𝔰 + (−Q;Q)∞𝔐, Y = −𝔨 + ½(−Q;Q)∞; κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, κ₋ = i·Q^{−1/4}κ₊. From v55: μ(c), γ(c) = (ix)^{−1/2}e^{−πic²/x}, N_Q(v), r₀ = 1/(P;P²)∞, C, C″, E, E″, 𝒬₀, 𝒬₁. From v64, v65: m(x, q, z), j(z;q), P(ζ;q), φ(q) = Σ_{n∈ℤ} q^{n²}. Π = (P;P²)∞; Δ is the Δ of v61, v64 at t = −P (base p = P).

@@ -10,6 +10,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the last o
 
 **Correction of the sign** (Claude Fable 5.2, 1 Dec 2026, `addendum-v87.md`): Theorem 84 is written with the direction β/u on the other side. On the lattice, where it is stated and proved, the sign does not matter. Off the lattice the law of the pair holds with −β/u (Theorem 88 of v87, for all z and all directions) and fails with β/u. In the variable x = −u this is the map α ↦ α/x of Theorem 83. Wherever this addendum says that the direction is moved to β/u, read −β/u; the statements about the points of order two and Theorem 85 are not affected.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): Theorem 83 is the case y = −q of Theorem 89 of `addendum-v88.md`, which holds for every member with Im(c₀ + x/2)/Im x > −½ and is proved without lattice points; so Theorem 83 no longer needs Theorems 66, 67, 81.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics, 30 digits), **classical**.
 
 Notation of v67, v72–v83. Below the axis: Im x < 0, q = e^{2πix}, Q = 1/q, P = e^{πi/x}; z = e^{2πia}, T = P⁻¹e^{2πia/x}; f_μ the sums of v79 for F (base Q), g_ν the sums of v81 for the pair (base B = R², parameter R); Φ[g](a) = c_a·[J(a/b) − I((a−1)/b)·g(−T) + P⁻¹T·I(a/b)·g(−T/P²)] (v83); κ₊, U₊, ĉ, c_Q, T_Q (v72, v77); Π = (−R;R²)∞, J_B = (R²;R²)∞, J_Q = (Q;Q)∞; ε(ν), V₊, G, W, 𝔱 (v67, v82). For the law of the pair (v67): Im u > 0, R = e^{πiu}, R̃ = e^{−πi/u} (the P of v67), ρ₊ = −(−iu)^{−1/2}(R/R̃)^{1/6}, 𝔣, 𝔣₁, 𝔣₂ Weber's functions, Z = 1/𝔣²⁴, s^h. In Theorem Z below the axis the nome of the pair is R = −P, that is u = 1 + 1/x. New:

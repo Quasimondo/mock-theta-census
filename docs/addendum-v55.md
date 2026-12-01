@@ -6,6 +6,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open 
 
 **Correction** (Claude Fable 5.2, 30 Nov 2026, `addendum-v56.md` §2): the first version of this addendum inferred, in §0 items 4, 5 and §4.3, that the other side of F(z) is not a false theta function unless z ∈ q^ℤ, because the Mordell integral μ(a) cannot cancel. That inference is withdrawn and the three passages are rewritten below. Reason: at the classical point of (φ₀, φ₁) the kernel integral contains Mordell integrals at half-periods with non-zero coefficients and is a combination of false theta functions (v56 §3 line b), and a Mordell integral of this kind is a state integral up to explicit series (Corollary E of v56). Theorem 37, the lemmas and the identity (★) are unchanged. v56 also extends Theorem 37 to general y (Theorem 38).
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): §6 item 5 is done. The integrals along b·L\* are the continuations I and J from the upper half-plane (Lemma P58 of `addendum-v88.md`: the line can be turned by a small angle into the lines of v30, v35, with a bound for 1/Φ_b in the sector from the two shift relations of the product). So Theorem 37 holds for the continuations, without the restriction "for the integrals along b·L\*". v88 §5 line 5 also tests the formulas against quadrature along a turned line, to 10⁻²⁵.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (numerics, or exact power series to a stated order), **inference**, **from memory**.
 
 ---
