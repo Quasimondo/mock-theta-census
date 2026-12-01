@@ -4,7 +4,7 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v75/check_v75.py`, own code from the text; nothing from `halves.py`; a spot check). Exact to r⁸⁰: ϑ = (r;r²)∞(r⁴;r⁴)∞ = (r²;r²)∞/(−r;r²)∞ (the Weber form of Lemma P43); Lemma P43, 𝒰(−1) = ϑ̂A₁ and r𝒰(−r²) = −ϑ̂A₂, with the bilateral sums and A₁, A₂ of v39 from their definitions; ǔ = u − 𝒰(−1) and v̌ = v − 𝒰(−r²) from the stated single sums. Exact to Q⁴⁰: U₊ = (−Q;Q)∞·(R₀(Q), −Q·R₁(Q)) (Theorem 71). From my v72 series: 2Ψ₀/Q = 1 + 6Q + 21Q² + 64Q³ + … with integer coefficients (to Q¹⁸). Not checked: Theorem 70 (the law), Lemma P44 and the identities (I), (II) in the form ℳ·𝔟(−p), Theorem 71 beyond the frame identity; the proofs not read.
 
-Not yet checked by the second instance.
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): the first part of open item 3 of §5 (a proof of Proposition U among q-series) is done in `addendum-v76.md`.
 
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order, or numerics), **definition**.
 

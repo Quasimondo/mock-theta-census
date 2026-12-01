@@ -1,0 +1,22 @@
+(a) integer lattice, exact to q^160, i = -6..8:
+    nu_i = (q;q^2) q^{-i(i-1)/2} sum_k (-1)^k q^{k^2+k}/(q;q)_{i+2k}  and
+    Upsilon_i = (q^2;q^2) q^{-i(i-1)/2} sum_k (-1)^k q^{k^2}/(q;q)_{i-1+2k}: True
+    Proposition U of v73: Upsilon_0 = -(Q^2;Q^2) Q^{1/4} h_o, Upsilon_1 = (Q^2;Q^2) h'_e: True
+    Upsilon_1 = [1, -1, -2, -1, -1, 1, 1, 3, 3, 3, 4, 3]
+    half-integer lattice, exact to t^160, I = -6..8:
+    N(t^{2I+1}) = t^{-I^2}/(-t;t^2) sum_m eps'_{I-m} t^{(I-m)(I-m-1)/2}/(t^2;t^2)_m  and
+    Theta_I = phi t^{-I^2}/(-t;t^2) sum_m eps_{I-m} t^{(I-m)(I-m-1)/2}/(t^2;t^2)_m: True
+    (P) of v59: A_1 = (-t;t^2) N(t), A_0 = -t (-t;t^2) N(t^3): True
+    (I1) of v59 (Theorem 43 of v60): Theta_1 = phi B_1/(-t;t^2), Theta_2 = phi B_0/(-t;t^2): True
+    Theta_1 = [1, 0, -2, -1, -2, -1, 0, -1, 0, 1, 3, 1]
+    all of (a): True
+(b) Lemma P45 (30 digits):
+    t = 0.55, z = (0.6 + 0.2j): B 5.58e-31, K 3.94e-31, the symmetries 3.78e-30, m(-1,q,z) in closed form 3.35e-31
+    t = (0.3 + 0.5j), z = (-0.5 + 0.3j): B 7.89e-31, K 5.58e-31, the symmetries 3.12e-30, m(-1,q,z) in closed form 1.39e-31
+    t = (-0.2 + 0.6j), z = (1.7 - 0.4j): B 0.00e+00, K 1.72e-30, the symmetries 5.08e-30, m(-1,q,z) in closed form 4.41e-31
+    generating functions at t = 0.45, z = 0.45 + 0.2i (sums over -22 <= i < 110 from the definitions):
+    sum z^i q^{i(i-1)/2} Upsilon_i = z (q/z;q) B(z): 1.11e-31;  = (q^2;q^2) z j(q z^2;q^2)/(z;q): 9.95e-32
+    sum z^I t^{I^2} Theta_I = (t^2/z;t^2) K(z): 2.74e-31
+(c) signed weights (alpha_{-n-2} = alpha_n), q = 0.1, z = 0.3 + 0.1i:
+    sum_{-34 <= i < 40} z^i q^{i(i-1)/2} Psi_i - z (q/z;q) sum_r z^r q^{r(r+1)/2}/(1 + z q^r): 5.39e-18 (tails of the sum: about 1e-17)
+    L(Psi)_i = -2(-1)^i q^{-i(i+1)/2}(-q;q) for -8 <= i < 8, relative: 0.00e+00

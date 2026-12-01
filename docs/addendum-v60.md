@@ -6,6 +6,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v61.md` proves (I2), both parts (Theorem 44 there), by a Wronskian of sequences that satisfy the recurrence n_i = n_{i+1} + p^{2i+3}n_{i+2} with sources. With it S1 of v57 and T of v39 are theorems (Theorem 45), and the law has a proved q-series solution (Theorem 46). Open: (I4) only.
 
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): (I1), that is Theorem 43, has a proof among q-series in `addendum-v76.md` (Theorem 73 there): the generating function of the θ-weighted sums over the lattice index is an Appell–Lerch sum that is a theta quotient. Theorems 20 and 37 are no longer needed for it. The same theorem contains (P) and gives both for all indices I ∈ ℤ.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named statements, which have their own labels), **verified** (exact power series or polynomials to the stated order, or numerics; no proof), **classical** (a standard identity, named).
 
 Notation of v59 (variable t; A₁, B₁, A₀, B₀, V_±, 𝔑, φ, θ_j, ψ_j, S[·], the tail series 𝔱; for the modular part τ, R, P, c, ν·b, 𝔣, u = −τ). In addition

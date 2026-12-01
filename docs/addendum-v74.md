@@ -4,9 +4,7 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v74/check_v74.py`, own code from the text: W from its definition s₀ + (−R;R²)∞𝔪(−R), ρ_ε and ρ̂₀ by my own quadrature; nothing from `radial.py`, `laplace.py`, `cusp1.py`; a spot check, 32 digits). Theorem 68 on the radius: W/(𝒞ρ̂₀) − 1 = 5.1·10⁻³, 2.1·10⁻⁶, 2.8·10⁻¹³ at ε = 2, 1, ½, below the bound 2.1e^{−π²/ε} and equal to line b of §3. Theorem 69: T(ε) at the six ε of §3 d reproduces that table to all digits printed; the closed forms of b₁, b₂, b₃ give −0.3503289, 0.1261486, −0.0753945; (T − b₀ − … − b₃ε³)/ε⁴ = 0.0475, 0.0560, 0.0618, 0.0652, 0.0671, 0.0681 at ε = 0.4 … 0.0125, approaching b₄ = 0.0691 with the slope of b₅. The saddle of f at e^u = ϕ with f = −π²/15 (to 10⁻³³) and [f(iπ) − f(u₀)]/2 = 11π²/30. Not checked: Theorem 68 for general x, b_k beyond k = 4 except through this fit, the Borel analysis (item 4 of §0), the statement on 𝔱; the proofs not read.
 
-Not yet checked by the second instance.
-
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): the first part of open item 3 of §4 (the other halves below the axis) is treated in `addendum-v75.md`.
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): the first part of open item 3 of §4 (the other halves below the axis) is treated in `addendum-v75.md`. Proposition U is proved among q-series in `addendum-v76.md`.
 
 Labels: **proved**, **proved, given …**, **derivation** (a chain of standard steps that is not written out in full), **verified** (numerics to the stated precision), **classical**.
 

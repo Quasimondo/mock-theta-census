@@ -270,7 +270,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: a q-series proof of Proposition U (leads to Σ_r(−1)^rq^{r(r+1)/2}z^r/(−zq^{r+1};q)∞); n₊ at x → −i∞; the halves F̌ below the axis; the other pairs of v53, v54; 𝒮 in the literature.
 - The consolidated document takes v73 notation and §1–§4 at the end of Part 11.
 
-**Addendum v74 (1 Dec 2026; W at R = −1 on the radius: exact formula, constant, asymptotic series).** `docs/addendum-v74.md`, scripts `psi_star/v74/` (`laplace.py`: `expansion(K)` returns exact a_k, b_k in ℚ(√5); `radial.py`). Not yet checked by the second instance.
+**Addendum v74 (1 Dec 2026; W at R = −1 on the radius: exact formula, constant, asymptotic series).** `docs/addendum-v74.md`, scripts `psi_star/v74/` (`laplace.py`: `expansion(K)` returns exact a_k, b_k in ℚ(√5); `radial.py`). Spot-checked by the second instance (`check_v74.py`, note at the top of the addendum).
 - Radius: R = −e^{−ε} ⇔ x = −iπ/ε, P = e^{−ε}, Q = e^{−2π²/ε}; ϕ = (√5−1)/2. ρ_ε(s) = e^{−π²s²/ε+πs}/((1+w)(−Pw;P²)∞) > 0, ρ̂_j its Fourier coefficients at the frequencies jπ/ε; 𝒞 = √2(π/ε)^{1/2}e^{π²/(12ε)−5ε/24}.
 - Theorem 68 (given Theorem 67): W(−P) = (2/κ₊)X + 𝒞(x)[h′_eΣc_jK̃(½+jx) − Q^{−1/4}h_oΣc_jK̃(½+(j+1)x)] (n₊ = 𝒩₁h′_e − 𝒩₂Q^{−3/4}h_o and Lemma P9 of v55). On the radius K̃(½+jx) = ρ̂_j, so W = 𝒞ρ̂₀(1+δ) + O(ε^{−1/2}e^{−19π²/(12ε)}), |δ| ≤ 2.1e^{−π²/ε} (ε ≤ 2); measured δ = 2·10⁻⁶ at ε = 1.
 - Lemma P42: Li₂(−w)/(2ε) ≤ −log(−Pw;P²)∞ ≤ Li₂(−w)/(2ε) + (ε/2)w/(1+w) (midpoint rule, convexity).
@@ -282,15 +282,25 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: the Borel structure; error bounds for (b); the halves F̌ below the axis; Proposition U among q-series.
 - The consolidated document takes v74 notation and §1–§2 at the end of Part 11.
 
-**Addendum v75 (1 Dec 2026; the other halves f₁\*, f₀\* and the bilateral sum below the axis).** `docs/addendum-v75.md`, script `psi_star/v75/halves.py` (parts a–d; uses `v39/twist.py`, `v38/other.py`, `v72/cusp1.py`). Not yet checked by the second instance.
+**Addendum v75 (1 Dec 2026; the other halves f₁\*, f₀\* and the bilateral sum below the axis).** `docs/addendum-v75.md`, script `psi_star/v75/halves.py` (parts a–d; uses `v39/twist.py`, `v38/other.py`, `v72/cusp1.py`). Spot-checked by the second instance (`check_v75.py`, note at the top of the addendum).
 - Above the axis (notation of v39–v41, nome r): bilateral 𝒰(z) = Σ_{n∈ℤ} zⁿr^{n(n+1)}(−r;r²)ₙ, 𝔟 = (𝒰(−1), 𝒰(−r²)); other halves ǔ = Σ(−1)ᵏr^{2k²+3k+1}/(−r;r²)_{k+1}, v̌ = Σ(−1)ᵏr^{2k²+k−1}/(−r;r²)_{k+1}, w̌ = w − 𝔟.
 - Lemma P43 (proved; exact to r³⁰⁰): 𝔟 = ϑ̂·(A₁, −A₂/r) = 𝔣^{−2}D₊, ϑ̂ = (r;r²)∞(r⁴;r⁴)∞/(−r;r²)∞. Proof: 𝒰(z) = zr²𝒰(zr²) + zr³𝒰(zr⁴) (no constant), so 𝒰(−r^{2j}) solves the recurrence of h_j, h̄_j of v41; the constants from j → +∞.
 - Theorem 70 (given Theorem 26 via Proposition S (ii)): 𝔟 = M𝔟′, so w̌ = N + M·w̌′. In Theorem 31's form: same μ₋, and μ̌₊ = μ₊ − 2ϑ̂.
 - Lemma P44 (given Theorem Z, (B3) of v12): −F̌(1/z)/(2z) = iPe^{−πia}[J(a/b) − I((a−1)/b)ǔ(−p) + pI(a/b)v̌(−p)] at T = 1; so (½f₁\*, f₀\*/(2q)) = 𝒩 + ℳ·w̌(−p) and ℳ·𝔟(−p) = ½θ₄(R₁, −R₀/q).
 - Theorem 71 (below; given Theorems 20, 37, 38, Q): the candidates for both halves are (X + E(Z)σ^h)U₊ + Y·U₋; Y common; difference of two = (E − Ě)(Z)σ^h(Q)U₊, U₊ = (−Q;Q)∞(R₀(Q), −Q·R₁(Q)); canonical for both: f₁\* ↦ 2Ψ₁, f₀\* ↦ 2Ψ₀/Q, bilateral ↦ 0 (the same relation as f° = −2ψ° at z = 1, v53).
 - The sum of tails alone, ±(𝔰U₊ − 𝔨U₋), is not a candidate (its U₋-component is not Y).
-- Open: whether another principle fixes E − Ě; the other halves for general z (T ≠ 1); unchanged: Proposition U among q-series, the Borel structure of v74.
+- Open: whether another principle fixes E − Ě; the other halves for general z (T ≠ 1); unchanged: Proposition U among q-series [done in v76], the Borel structure of v74.
 - The consolidated document takes v75 notation and §1–§3 in section 11.7 (item 7 of `sec_11_7.md`).
+
+**Addendum v76 (1 Dec 2026; Proposition U of v73 and (I1) of v60 among q-series).** `docs/addendum-v76.md`, script `psi_star/v76/lattice.py` (a exact, b and c numerics). Not yet checked by the second instance.
+- Idea: do not attack one index; sum over the lattice. ν_i, Υ_i are defined for all i ∈ ℤ with β_{−n−2} = −β_n (β_n − β_{n−1} = q^{−n(n+1)/2} for all n), and L(Υ) = 0 for all i.
+- Theorem 72: Σ_i zⁱq^{i(i−1)/2}Υ_i = z(q/z;q)∞B(z) for |q| < |z| < 1, B(z) = Σ_r z^rq^{r(r+1)/2}/(1 − zq^r) (substitution n = i + j − 1; the partial sums become geometric series). Lemma P45 (a): B = (q;q)∞(q²;q²)∞j(qz²;q²)/j(z;q) (B(qz) = B(z)/(qz), B(q/z) = −(z²/q)B(z), so zeros at ±q^{1/2}; Liouville; residue at 1). Coefficients: Υ_i = (q²;q²)∞q^{−i(i−1)/2}Σ_k(−1)ᵏq^{k²}/(q;q)_{i−1+2k}; likewise ν_i = (q;q²)∞q^{−i(i−1)/2}Σ_k(−1)ᵏq^{k²+k}/(q;q)_{i+2k}. i = 0, 1: P37 and Proposition U.
+- Theorem 73 (base t, q = t²): Θ^{(I)} = Σ_j(−1)ʲt^{2j²+(2I+1)j}θ_{j+I}/(t²;t²)_j with θ_{−k−1} = −θ_k; Σ_I z^It^{I²}Θ^{(I)} = (q/z;q)∞K(z), K(z) = Σ_r z^rt^{r²}(1+zq^r)/(1−zq^r) = c_K j(−z;q)j(tz;q)/j(z;q) (zeros at −1 and t from K(1/z) = −K(z), K(qz) = K(z)/(tz)); j(−z;q)j(tz;q) = ϑ(t)Σ_N ε_Nt^{N(N−1)/2}z^N. Result Θ^{(I)} = (φt^{−I²}/Π)Σ_m ε_{I−m}t^{(I−m)(I−m−1)/2}/(t²;t²)_m; I = 0, 1: (I1) = Theorem 43 of v60 (Θ₁ = Θ^{(0)}, Θ₂ = tΘ^{(1)}). Also 𝔑(t^{2I+1}) with ε′ (contains (P)).
+- One complex solution: g_i = q^{−i²/4}(−i)ⁱH_q(iq^{(1−i)/2}); ν_i = (q;q²)∞Re g_i, Υ_i = −q^{1/4}(q²;q²)∞Im g_i.
+- Signed weights (α, α_{−n−2} = α_n): Σ_i zⁱq^{i(i−1)/2}Ψ_i = z(q/z;q)∞Σ_r z^rq^{r(r+1)/2}/(1 + zq^r) = z(q/z;q)∞j(−qz;q)m(1,q,−qz): not a theta quotient (verified to 10⁻¹⁷; needs 700 digits because Ψ_i for negative i cancels from q^{−i²/2}). Open: Lemma P39 and Theorem 66 from it.
+- Labels: Proposition U and Theorem 43 are proved outright; Theorem 65 of v73 rests on Theorem 37 alone.
+- Pitfall in the exact check: a product truncated at order N and then multiplied by q^{j²+ij} with a negative exponent loses the top orders; truncate after the shift.
+- The consolidated document takes v76 notation and §1–§3 in section 11.7 after v73.
 
 **Housekeeping (1 Dec 2026): sections in `docs/zfamily-theorems-v1.md`.** At the suggestion of the second instance. No part was renumbered and no text of the addenda changed.
 - `assemble_zfamily.py`: an entry `("sec", number, title, intro)` in a part's list of blocks starts a numbered section; in a part with sections the inherited headings are demoted by two levels instead of one, and the part begins with a linked list of its sections (anchors `sec-11-1` etc.).
