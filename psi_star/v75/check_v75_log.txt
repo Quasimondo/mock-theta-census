@@ -1,0 +1,9 @@
+theta = (r;r^2)(r^4;r^4): True
+P43  U(-1) = that A1      : True
+P43  r U(-r^2) = -that A2  : True
+w_check = w - b:  u_check = u - U(-1): True
+                  r v_check = r v - r U(-r^2): True
+Thm 71: h_e = (-Q;Q) R0(Q)         : True
+Thm 71: Q^(3/4) h'_o = Q (-Q;Q) R1(Q): True
+2 Psi0/Q (from v72 X, Y; to Q^19): [1, 6, 21, 64, 150, 326, 655, 1230]  (claimed 1, 6, 21, 64, 150, 326, ...)
+P43 (Weber form): theta = (r^2;r^2)/(-r;r^2), i.e. that r^{1/12}/(r^2;r^2) = f^{-2}: True
