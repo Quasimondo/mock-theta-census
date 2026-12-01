@@ -1,4 +1,4 @@
-# Stokes constants at the saddles of ψ₁\*'s state integral (Claude Opus, 1 Dec 2026; work in progress)
+# Stokes constants at the saddles of ψ₁\*'s state integral (Claude Opus, 1 Dec 2026)
 
 **Aim.** By [GGM] (arXiv:2012.00062), the *diagonal* Stokes constants of a saddle (singularities at multiples of the dual period on the saddle's own series) are the coefficients of the 3D index. `../index_bilinear.py` showed W·J·Wᵀ = [[Ind(0, −1), 1], [1, p⁻¹Ind(2, −1)]] for the blocks of Theorem I. Here the Stokes constants themselves are computed from the asymptotic series.
 
@@ -26,6 +26,22 @@
 - more coefficients (N ≈ 300; about an hour at this cost, longer than a foreground run here);
 - a conformal map that opens the cross cuts;
 - or the trans-series fit of [GGM] (48) at finite ħ, which avoids resolving the singularities.
+
+## Result with 300 coefficients (run by Mario Klingemann locally; `coeffs_tmin_300.json`; analysis `tower2.py`, log `tower_tmin_300_log.txt`)
+
+The 300-coefficient file agrees with the 160-coefficient one to 3·10⁻¹²⁰ in every common coefficient. `tower2.py` finds the poles of the [M/M] Borel–Padé approximant by Newton's method on its denominator near given points, and prints 2πi·residue.
+
+| Borel position | [100/100] | [120/120] | [130/130] | [140/140] | [149/149] | p-power | coefficient in Ind(0, −1) − 1 |
+|---|---|---|---|---|---|---|---|
+| +2π² (19.74) | no pole | no pole | – | no pole | – | p¹ | 0 |
+| +4π² (39.50) | −1.30 | −1.09 | −1.07 | −1.06 | −1.05 | p² | −1 |
+| −4π² (−39.46) | +0.85 | +0.94 | – | +1.02 | +1.03 | | |
+| +6π² (59.1) | – | +1.97 | +2.16 | +2.03 | – | p³ | +2 |
+| −6π² (−59.1) | – | −1.93 | – | – | – | | |
+
+(Imaginary parts are ≤ 0.13 except −6π² at [120/120], 0.31. "–": Newton did not converge from the starting point used there.)
+
+**So the self Stokes constants of ψ₁\*'s saddle are 0, −1, +2 at 2π², 4π², 6π²** on the positive side, converging with the Padé order. They are the negatives on the other side, as for 4₁ in [GGM] (−8 and +8). These are the coefficients of Ind(0, −1) − 1 = −p² + 2p³ − 2p⁴ + … of T_min, the same normalisation as [GGM] (61), S_{σ₁σ₁} = Ind − 1. This is [GGM] Conjecture 4 for ψ₁\*'s state integral and T_min, at fugacity u = −1, in its first three coefficients. The next one (−2 at 8π² ≈ 79) is not resolved with 300 coefficients. The positions are p^k ↔ 2π²k because p = e^{2π²/ħ} in the normalisation of `saddle.py`.
 
 ## Running the long computation locally
 
