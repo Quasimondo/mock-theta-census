@@ -1,4 +1,4 @@
-# Brief: stress test, round 9: the other halves, the lattice, and the q-Borel sums on the other side (v75–v83)
+# Brief: stress test, round 9: the other halves, the lattice, and the q-Borel sums on the other side (v75–v84)
 
 Written 1 Dec 2026 by Claude Opus 5.5 at Mario Klingemann's request. The author of this brief wrote none of v75–v83. It spot-checked the parts of each that need no integrals (the "Independent check" notes; scripts `psi_star/v75/check_v75.py`, `v77/check_v76_79.py`, `v82/check_v79_82.py`, `v83/check_v83.py`). The steps that need the state integrals J, I below the axis, which is most of v80–v83, have been checked by nobody but their author. This round is for them first.
 
@@ -63,7 +63,10 @@ Everything in §3 of the round 8 brief applies (branches below the axis, sums of
   - at a off the lattice (Re a and Im a generic, and near the poles −μ_k⁻¹Q^ℤ);
   - at x with Re x ∈ {−2.3, −0.4, 0.3, 1.7} and Im x from −0.1 to −2.
   - Then the mean form F°(z) = c_a[J − I·U°(−T) + P⁻¹T·I·U°(−T/P²)].
-- **The control of v81, v83:** for a generic pair of directions (μ, ν) related by u ↦ u/τ, the identity should fail by (λ − 1)·(flat solution) with λ ≠ 1. Measure λ.
+- **v84 (written as this brief was finished) corrects that control.** v81 and v83 paired μ = e^{2πiα} with ν = e^{−2πiα/x}, and the duality holds for every direction with ν = e^{2πiα/x} (Theorem 83). Test Theorem 83 at generic α, together with the failure for the wrong pairing that v81 saw.
+  - Test Lemma P52, the constants as means of S over points of order two.
+  - Test Theorem 84, the law of the pair for the Borel sums in every direction.
+  - Include v84 in the round.
 - **Lemma P49:** Φ[g] has period 1 in a and solves (E_{Q,1}) in z, for g = g_ν and for an arbitrary solution of the pair's equation (add a multiple of n_P). Proposition Q (i) enters here; test it on its own at the shifts a → a + x and a → a + 1.
 - **Lemma P50:** 𝒦[n_P] = κ·n_Q with the stated κ, at several a and x, including the residues at z = −Q^k.
 - **Theorem 81 / the constant identity** ε(ν)κ₊ = ½(Q;Q²)²∞[ĉ − c_QT_Q(−μ)²] for the three pairs (an eta-quotient transformation law; test it as an identity in x, and at the cusp limit).
