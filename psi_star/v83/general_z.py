@@ -5,7 +5,7 @@ Im x < 0; j0(a) = c_a J(a/b), i0(a) = -c_a I((a-1)/b), i1(a) = c_a P^-1 T I(a/b)
  1  the relations of the integrals (Proposition Q (i) of v30) in this normalisation:
       j0(a) = 1 + (z/Q) j0(a+x) + (z/Q^2) j0(a+2x), the same without the 1 for i0, i1;
       j0(a+1) + i0(a+1) = j0(a),  -T i0(a+1) + i1(a+1) = i0(a),  (T/P) i0(a+1) = i1(a)
- 2  Lemma P49: K_fl(a) := i0(a) n_P(-T) + i1(a) n_P(-T/P^2) = kappa n_Q(z),
+ 2  Lemma P50: K_fl(a) := i0(a) n_P(-T) + i1(a) n_P(-T/P^2) = kappa n_Q(z),
       n_Q(z) = rho(1/z)/j(-z;Q), n_P(w) = rho_R(1/w)/j(-w;R^2), kappa = x kappa_+ (-Q;Q) J_Q^3/(Pi(R) J_B^3)
  3  kappa e_P(-T) = e_Q(z) for the pairs of directions (1,2) and (1,3)   (e_P, e_Q: the elliptic factors of g_nu1 - g_nu2, f_mu1 - f_mu2)
  4  f_mu1 - f_mu2 = e_Q n_Q at a general z
@@ -64,7 +64,7 @@ for x in (mpc('0.3', '-0.6'), mpc('-0.4', '-0.7')):
         z = exp(2*pi*I*a); T = T_(a)
         K = i0(a)*nP(-T) + i1(a)*nP(-T/P**2)
         out.append(nstr(abs(K - kappa*nQ(z))/abs(K), 2))
-    print("2. Lemma P49 (relative): " + ", ".join(out))
+    print("2. Lemma P50 (relative): " + ", ".join(out))
     sQ = p.Qp(H)
     mus = (sQ, -sQ, mpf(-1)); nus = (mpf(-1), R, -R)
     def eQ(z, m1, m2): return m2*JQ**3*jj(m1/m2, Q)*jj(-m1*m2*z, Q)*jj(-z, Q)/(2*qp(-Q, Q)*jj(-m1*z, Q)*jj(-m2*z, Q)*jj(m1, Q)*jj(m2, Q))
