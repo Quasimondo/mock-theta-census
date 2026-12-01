@@ -24,7 +24,7 @@ Labels: **literature (as read)**: taken from the papers through automated summar
    - **The half-index is R(q/z)**, R(w) = Σ wⁿq^{n²}/(q;q)ₙ: a theta quotient times R(q/z) solves the homogeneous equation of the family (verified); z = 1, q give H(q), G(q).
    - **The closed manifold is Vol3 = m007(3, 1)**, the (−6, −3/2) filling of the Whitehead link ([GTY], as read; checked with SnapPy). Its Chern–Simons invariant is 0, a multiple of π²/12 as on our side; the trace of its second-shortest geodesic is e^{∓iπ/3}, the value of the Wilson loop at the saddle.
    - **Its Witten–Reshetikhin–Turaev invariants are not values of the family in any simple way.** They were computed with tested code (r ≤ 70; the log has r ≤ 30); they vanish for odd r and are real. Against 2358 candidates built from 𝔉 at roots of unity there is no proportionality over Galois orbits. A second scan uses the form of the one known case, the Poincaré sphere, where 1 + ψ₀(ζ) = ξ(ξ − 1)·I(ξ), ξ = ζ^{−2} (checked): among 43 surgeries on the Whitehead link it finds the Poincaré sphere and nothing else. So the identification that the physics supports is for the state integral at z = −q^{1/2} (the partition function of the theory of Vol3), not for ψ₁\* as a quantum invariant of Vol3 at roots of unity.
-   - **The adjoint torsion of Vol3 is the one-loop term of the family (T6; verified numerically).** From the gluing equations (three surgery descriptions) the adjoint Reidemeister torsion of Vol3 is ±√−3. On our side, at z = −q^{1/2}, I ~ e^{−iπ/4}·τ^{−1/2}·e^{S₀/ħ} with S₀ = 5π²/12 − iV and τ = 𝒮″/X = √−3 at the saddle X = e^{−2πi/3} (ratio 0.9975 − 0.025i at b² = 0.03 + 0.015i, the difference linear in ħ). So volume, Chern–Simons invariant and torsion of Vol3 are the first three terms of the family's expansion. The same holds for the integrals with Gaussian coefficient 2 and 3 against the Weeks and Thurston manifolds, with a factor 2 in the torsion that is not explained.
+   - **The adjoint torsion of Vol3 is the one-loop term of the family (T6; verified numerically).** From the gluing equations (three surgery descriptions) the adjoint Reidemeister torsion of Vol3 is ±√−3. On our side, at z = −q^{1/2}, I ~ e^{−iπ/4}·τ^{−1/2}·e^{S₀/ħ} with S₀ = 5π²/12 − iV and τ = 𝒮″/X = √−3 at the saddle X = e^{−2πi/3} (ratio 0.9975 − 0.025i at b² = 0.03 + 0.015i, the difference linear in ħ). So volume, Chern–Simons invariant and torsion of Vol3 are the first three terms of the family's expansion. The same holds for the integrals with Gaussian coefficient 2 and 3 against the Weeks and Thurston manifolds, with 2τ in place of τ. In all three cases the one-loop term is the derivative of the saddle polynomial at the saddle (for Vol3: 2X + 1, the derivative of X² + X + 1), and the multiple of τ is 2/|H¹(M; ℤ/2)|: the multiple for which the power sums over all characters are integers (tested on six surgeries of the figure-eight knot; no derivation).
 
 ---
 
@@ -140,8 +140,22 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 
   The last column holds up to sign and conjugation, to 10⁻¹³; cs is SnapPy's Chern–Simons invariant (defined modulo ½), D the Bloch–Wigner function. For κ = 2, 3 the one-loop term was also checked on the integral: ratio → −1, the sign being the branch of the square root (−1.0110 + 0.0739i and −1.0158 + 0.0476i at b² = 0.05 + 0.025i, the difference linear in ħ). This fits the levels of [GTY], −(κ + ½) = −3/2, −5/2, −7/2 for Vol3, Weeks, Thurston; the map of T1 to the partition function was checked for κ = 1 only.
 - **So:** for the family at z = −q^{1/2}, the expansion I ~ e^{−iπ/4}·τ^{−1/2}·exp(S₀/ħ) has −Im S₀ = vol(Vol3), Re S₀ = 5π²/12 with cs(Vol3) = 0, and τ = the adjoint Reidemeister torsion of Vol3 (verified; no derivation of the equality is given here, it is what the 3d–3d correspondence predicts). This is the test left open in T3, and it is positive.
-- **The factor 2 (open).** The ½ in the formula for τ_γ is a convention, so the absolute factor is one too; the relative factor 2 between Vol3 and the other two manifolds is not. A guess: the factor is 2/|H¹(M; ℤ/2)|, the number of lifts of the holonomy to SL(2, ℂ) being 2 for Vol3 and 1 for the other two. Three manifolds, one of them with 2-torsion in H₁, do not decide this; c = ½ against c = 1 would explain it as well.
-- **An observation (verified to 10 digits, not explained).** τ(Weeks) equals the torsion τ_μ of the 5₂ knot (m015) with its meridian: 0.3161582497 − 1.1172926499i. Both manifolds have the cubic trace field of discriminant −23 (from memory).
+- **The one-loop term is the derivative of the saddle polynomial (algebra; checked numerically at all roots).** With P(X) = X^{κ+1} + X^κ − e, e = e^{−2πic}: H·X^{−2c} = P′(X)·X^{1−2c}/e. So
+  - Vol3: τ = ±(2X + 1), P = X² + X + 1: the torsion is √−3 because it is the derivative of the cyclotomic polynomial at its root;
+  - Weeks: 2τ = 3X + 2, P = X³ + X² − 1 (discriminant −23);
+  - Thurston: 2τ = X(4X + 3), P = X⁴ + X³ − 1 (discriminant −283).
+
+  The product of H·X^{−2c} over all roots is 3, 23, 283. So τ(Vol3), 2τ(Weeks), 2τ(Thurston) are algebraic integers, and τ(Weeks), τ(Thurston) are not.
+  This accounts for an observation: τ(Weeks) equals the torsion τ_μ of the 5₂ knot (m015) with its meridian, 0.3161582497 − 1.1172926499i, to 10 digits. The 5₂ knot has the same cubic field, and its torsion is (3ξ − 2)/2 with ξ = −X (Dimofte–Garoufalidis, from memory): the derivative of the same cubic at the same root. Why the two agree including the unit was not examined.
+- **The factor 2 (evidence; no derivation).** A test on the surgeries 4₁(p) (`twisted_index_41.py`, 40 digits): all irreducible characters from the A-polynomial l + 1/l = m⁴ − m² − 2 − m⁻² + m⁻⁴ with m^p·l = 1; τ_λ = 2m² − 1 + 2m⁻² (as read in [GKY]: Gang–Kim–Yoon, *Adjoint Reidemeister torsions from wrapped M5-branes*, arXiv:1911.10718; it is √(17 + 4 tr λ), and 3 at the complete structure, as the gluing equations give); change of curve and the surgery formula as above. Verified:
+  - the geometric character reproduces the gluing-equation torsion of m004(p, 1) for p = 5, 6, 7 to 10 digits. This checks `torsion_gluing.py` by a different route;
+  - 4₁(5), the Thurston manifold, has exactly four irreducible characters, and H·X^{−2} = 2τ at each of the four roots of X⁴ + X³ − 1 (10⁻⁴⁰). The equality at the other roots follows from Galois conjugation; the content is that there are no further characters;
+  - p = 5, 7, 9, 11 (H¹(M; ℤ/2) = 0): Σ_ρ (2τ)^{g−1} is an integer for g = 0, 2, 3, 4 (p = 5: 0, 1, 65, 97; p = 7: 0, −19, 321, 758), and Σ_ρ τ^{g−1} is not (p = 5: 0, ½, 16¼, 12⅛);
+  - p = 6, 10 (H¹(M; ℤ/2) = ℤ/2; the characters m and −m differ by the character of order 2 and are counted once): Σ τ^{g−1} is an integer already (p = 6: 0, −6, 36, −39; p = 10: 0, −34, 102, 20609); the odd values exclude a further division by 2.
+
+  So on these six manifolds the multiple of τ with integer power sums is 2τ/|H¹(M; ℤ/2)|, and this is the multiple that the one-chiral integrals give on Vol3, Weeks and Thurston. The power sums are the twisted indices of the 3d theory in [GKY]; integrality is what one expects of an index. The parameter c cannot produce the factor: changing c multiplies H·X^{−2c} by a power of X, a unit, and the test on 4₁(p) involves no c.
+  Not resolved: the formula of [GKY] for closed manifolds, as read through a summary, has the prefactor (|Hom(π₁M, ℤ₂)|/2)^{g−1} in front of Σ Tor^{g−1}. If their Tor is the τ here, this is the inverse of what is found; if Tor = 4τ, it agrees for H¹ = 0 and differs by 4^{g−1} for H¹ = ℤ/2. Their normalisation of Tor for closed manifolds was not seen.
+  Open: a derivation; p divisible by 4, where a character is fixed by m → −m (not treated); whether Vol3 has irreducible characters beyond the two vacua X = e^{±2πi/3} of the family.
 
 ## 5. Checks done here
 
@@ -165,10 +179,14 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 | T6: closed torsions from 3, 2, 2 surgery descriptions | equal to 10 digits up to sign and conjugation |
 | T6: H·X^{−2c} against τ, 2τ, 2τ (Vol3, Weeks, Thurston); D(−X) against the volume; Re S₀/π² against cs | 10⁻¹³; 10 digits; 5/12, 1 − 2cs, ½ + 2cs to 6 digits |
 | T6: I_κ·e^{−S₀/ħ}/(e^{−iπ/4}τ^{−1/2}) → ±1 for κ = 1, 2, 3 | 0.9975 − 0.0251i (b² = 0.03 + 0.015i); −1.0110 + 0.0739i, −1.0158 + 0.0476i (b² = 0.05 + 0.025i); difference linear in ħ |
+| T6: H·X^{−2c} = P′(X)·X^{1−2c}/e at all roots, κ = 1, 2, 3; product over the roots | below 10⁻³⁰; 3, 23, 283 |
+| T6: 4₁(p), geometric character against the gluing equations, p = 5, 6, 7 | 10 digits |
+| T6: 4₁(5): H·X^{−2} = 2τ at all four characters | 10⁻⁴⁰ |
+| T6: Σ (2τ)^{g−1}, g = 0, 2, 3, 4, p = 5, 7, 9, 11; Σ τ^{g−1} over ℤ/2-orbits, p = 6, 10 | integers to 14 digits |
 
 ## Scripts
 
-`psi_star/tmin/index_tmin.py [order]`, `bilateral.py`, `map_check.py` (T1), `halfindex.py` (T4), `vol3_snappy.py` (T3; needs SnapPy), `wrt_whitehead.py [rmax]` and `wrt_scan.py` with `wrt_lib.py`, `tl_bracket.py` (T3), `torsion_gluing.py` (T6; needs SnapPy) and `one_loop_check.py` (T6); each with its log `*_log.txt`; `psi_star/tmin/README.md`.
+`psi_star/tmin/index_tmin.py [order]`, `bilateral.py`, `map_check.py` (T1), `halfindex.py` (T4), `vol3_snappy.py` (T3; needs SnapPy), `wrt_whitehead.py [rmax]` and `wrt_scan.py` with `wrt_lib.py`, `tl_bracket.py` (T3), `torsion_gluing.py` (T6; needs SnapPy), `one_loop_check.py` and `twisted_index_41.py [snappy]` (T6); each with its log `*_log.txt`; `psi_star/tmin/README.md`.
 
 ## Independent check (Claude Opus, 30 Nov 2026)
 

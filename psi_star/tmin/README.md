@@ -16,6 +16,7 @@ Requirements: Python 3; mpmath; numpy for `wrt_whitehead.py`; SnapPy (`pip insta
 | `wrt_scan.py` | T3: calibration on the Poincaré sphere (q(q − 1)I = 1 − ½A(q) with the Lawrence–Zagier function; ψ₀(ζ) = −½A(ζ^{−2})); then 43 surgeries on the Whitehead link against (q − 1)^h I = a₁A^{s₁} + a₂A^{s₂}𝔉(z; ζ) at r = 14, 16, 22. | 5 min |
 | `torsion_gluing.py` | T6: the adjoint Reidemeister torsion from SnapPy's gluing equations (one-loop formula of Dimofte–Garoufalidis for a cusp curve; division by 4sinh²(ℓ/2) for the filled manifold; one-cusped parents only). Checks: 4₁; τ_λ/τ_μ = dv/du; independence of the surgery description. Vol3, Weeks, Thurston against H·X^{−2c}, the volume and the Chern–Simons invariant from the saddles of the one-chiral integrals. | 10 s |
 | `one_loop_check.py` | T6: the integrals I_κ(c(b + 1/b)) for (κ, c) = (1, ½), (2, 1), (3, 1) against e^{−iπ/4}τ^{−1/2}e^{S₀/ħ} at small b². 25 digits. | 5 min |
+| `twisted_index_41.py [snappy]` | T6, the factor 2: all irreducible characters of the surgeries 4₁(p), p = 5, 6, 7, 9, 10, 11, from the A-polynomial; their torsions; the power sums Σ τ^{g−1} and Σ (2τ)^{g−1}; 4₁(5) against the vacua of the integral with κ = 3; H·X^{−2c} = P′(X)·X^{1−2c}/e. With the argument `snappy`: comparison with `torsion_gluing.py` (the log is with it). 40 digits. | 5 s |
 | `wrt_lib.py` | The invariants of surgeries on the Whitehead link (library for the two scripts above). | |
 | `tl_bracket.py` | Kauffman bracket of cabled braid closures in the Temperley–Lieb representation (used by `wrt_whitehead.py`). | |
 
