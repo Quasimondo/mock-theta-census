@@ -4,6 +4,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 1 of §4 is taken up in `addendum-v79.md`. The q-Borel sum of the divergent series of the other half in the direction μ is the solution Ψ − m(1, Q, μ)·ν (Theorem 77 there). The canonical solution is the mean of the sums in the directions ±Q^{1/2}, and the product candidate of §2 is the sum in the direction −1. The symmetric condition of Remark 3 in §1 is that mean. Why the integrals give it is still Theorem 66.
+
 Labels: **proved**, **proved, given …**, **verified** (numerics).
 
 Notation of v76, v77 (q = Q; ν_i, Υ_i, Ψ_i for i ∈ ℤ; L(Y)_i = Y_i − Y_{i+1} + Q^{i+1}Y_{i+2}; σ_i = −2(−1)ⁱQ^{−i(i+1)/2}(−Q;Q)∞, so L(ν) = L(Υ) = 0 and L(Ψ) = σ; E(z), T(z), J₁, ψ, 𝔪, ĉ, Ψ̂_i; X, Y, U_±, 𝒮, Λ, σ^h, Z as in v72, v73). F(z) = Σ_{n≥0} zⁿq^{n(n+1)/2}(−q;q)_n and F̌(v) = Σ_{n≥0} vⁿq^{n²+n}/(−q;q)_n (v75); O(z) = −F̌(1/z)/(2z) is called the other half, so that F − O is the bilateral sum. New:

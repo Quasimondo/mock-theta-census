@@ -1,0 +1,22 @@
+1. sums from infinity
+   f_mu(z) = 1 + (z/Q) f_mu(z/Q) + (z/Q^2) f_mu(z/Q^2) at z = -0.8 + 0.45i, mu = 0.37 + 0.52i: 4.11e-41
+   mu = (0.37 + 0.52j)   |b| = 1.3e-40   |a + m(1,Q,mu)| = 3.5e-41   |(a + m)/c - T(-mu)^2| = 5.5e-40
+   mu = (0.074 + 0.104j) |b| = 1.0e-40   |a + m(1,Q,mu)| = 2.4e-41   |(a + m)/c - T(-mu)^2| = 5.6e-40
+   mu = (-0.9 + 0.3j)    |b| = 6.3e-41   |a + m(1,Q,mu)| = 5.8e-42   |(a + m)/c - T(-mu)^2| = 8.5e-41
+   mu = 1j               |b| = 6.9e-41   |a + m(1,Q,mu)| = 5.8e-42   |(a + m)/c - T(-mu)^2| = 7.7e-41
+   mu = (0.7 + 0.1j)     |b| = 2.3e-39   |a + m(1,Q,mu)| = 4.1e-40   |(a + m)/c - T(-mu)^2| = 1.9e-38
+2. special directions
+   mu = +Q^(1/2): (a+m)/c = 115.129145814;  mu = -Q^(1/2): 0.00868589784912;  their mean - c^/c = 2.44e-39  (c^/c = 57.5689158561)
+   mu = -1: |a + m| = 4.59e-41 (the product candidate)
+3. Lemma P48 and the product form
+   m(1,Q,-z) - m(1,Q,mu) = mu J1^3 j(-z mu) j(-z/mu)/(j(-z)^2 j(mu)^2) = c [T(-mu)^2 - T(z)^2]: 1.28e-41, 1.18e-41
+   sum_r x^r/(1 - y Q^r) = J1^3 j(xy)/(j(x) j(y)) at x = -z, y = mu: 1.28e-41
+4. sums from zero
+   (R) at i = -3, -1, 0, 2: 1.1e-40, 2.3e-41, 6.9e-41, 4.8e-41
+   lambda = (0.37 + 0.52j)   |b - T(-lambda)| = 4.6e-41
+   lambda = 1j               |b - T(-lambda)| = 1.6e-40
+   lambda = (0.0 + 0.4472j)  |b - T(-lambda)| = 5.5e-41
+   lambda = 0.4472           |b - T(-lambda)| = 3.7e-40
+   lambda = (0.7 + 0.1j)     |b - T(-lambda)| = 4.0e-39
+   lambda = -1.0   |b| = 7.5e-42, (a + m)/c = -1.0
+   lambda = -0.2   |b| = 2.3e-41, (a + m)/c = 1.0
