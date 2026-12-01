@@ -6,6 +6,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): the first part of open item 3 of §5 (a proof of Proposition U among q-series) is done in `addendum-v76.md`.
 
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): the two series of Theorem 71 (d) have closed forms in `addendum-v77.md` (Theorem 75 and its corollary): they are the Laurent coefficients at z⁰, z¹ of a theta quotient in z, and Lambert-type series in the Rogers–Ramanujan sums. The freedom E(Z) of Theorem 71 is the constant of that quotient.
+
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order, or numerics), **definition**.
 
 Notation of v39–v41 and v72, v73. Above the axis: Im τ > 0, r = e^{πiτ}, r̃ = e^{−πi/τ}, a prime means "at −1/τ"; U(z) = Σ_{n≥0} zⁿr^{n(n+1)}(−r;r²)ₙ, u = U(−1), v = U(−r²), w = (u, v)ᵀ; the law w(r) = N(τ) + M(τ)·w(r̃) (v39 §1); G(x) = Σ x^mr^{m(m+1)/2}/(r²;r²)_m; A₁, B₁, A₂, A₃ with the signs ε, ε′ of period 4; D₊ = r^{−1/12}(r²;r²)∞·(A₁, −A₂/r)ᵀ (v39 §3); 𝔣(τ) = r^{−1/24}(−r;r²)∞. For the functions of the census: F(z) = Σ zⁿq^{n(n+1)/2}(−q;q)ₙ, F̌(v) = Σ vⁿq^{n²+n}/(−q;q)ₙ, so F(−1) = ψ₁\*, q·F(−q) = ψ₀\*, F̌(−1) = f₁\*, F̌(−1/q) = f₀\*; R₀ = Σ (−1)ⁿq^{n²}/(q;q)ₙ, R₁ = Σ (−1)ⁿq^{n²+n}/(q;q)ₙ. Below the axis: x, Q, P, 𝒩, ℳ, U_±, X, Y, κ_±, σ^h, Z as in v72; G = ½𝔱V₋ + ½WV₊, s^h as in v67. New here:

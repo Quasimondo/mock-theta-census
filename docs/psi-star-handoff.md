@@ -302,6 +302,13 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Pitfall in the exact check: a product truncated at order N and then multiplied by q^{j²+ij} with a negative exponent loses the top orders; truncate after the shift.
 - The consolidated document takes v76 notation and §1–§3 in section 11.7 after v73.
 
+**Addendum v77 (1 Dec 2026; the signed weights; the other sides as coefficients of a theta quotient).** `docs/addendum-v77.md`, script `psi_star/v77/signed.py` (a exact with Fractions, b numerics). Not yet checked by the second instance.
+- Theorem 74 (proved): Σ_i zⁱq^{i(i−1)/2}Ψ_i = E(z)m(1,q,−z), E = (q/z;q)∞j(−z;q); m(1,q,−z) = 𝔪(q) − [J₁³/(4ψ²)]T(z)², T = j(z;q)/j(−z;q) (q-periodic, double pole at −1, residue theorem; T(1) = 0, m(1,q,−1) = 𝔪). T = (2ψ/J₁³)[½ + Σ_k(−1)ᵏ(zᵏ + qᵏz^{−k})/(1+qᵏ)] in the annulus. (q/z;q)∞j(z;q) = Σ_n(−1)ⁿq^{n(n−1)/2}ρ_nzⁿ with ρ_n = Σ_jq^{j²+nj}/(q;q)_j (ρ₀ = G, ρ₁ = H).
+- Theorem 75 (given Theorems 66, 67): Ψ̂_i = Ψ_i − (𝔪 − ĉ)ν_i, ĉ = φ_ev/(4J₁³) = (J₁³/(4ψ²))·½[T(q^{1/2})² + T(−q^{1/2})²]; (Ψ₁, Ψ₀) of v72 = (−Ψ̂₀, QΨ̂₁)/(2(−Q;Q)∞); q^{i(i−1)/2}Ψ̂_i = ĉq^{i(i−1)/2}ν_i − ((−1)ⁱ/(2ψ))Λ_i, Λ_i = ½q^{i(i−1)/2}ρ_i + Σ_k[q^{(i−k)(i−k−1)/2}ρ_{i−k} + q^{k+(i+k)(i+k−1)/2}ρ_{i+k}]/(1+qᵏ).
+- So f₁\* ↦ 2Ψ₁ = {−ĉR₀ + Λ₀/(2ψ)}/(−Q;Q)∞, f₀\* ↦ 2Ψ₀/Q = {ĉR₁ + Λ₁/(2ψ)}/(−Q;Q)∞; exact to Q⁴⁰, integers. Freedom of Theorem 71: ĉ → ĉ − 2(−Q;Q)²∞E(Z)σ^h.
+- Not done: Theorem 66 and Lemma P39 in this picture (would need the generating function of the sums of tails of v72); Ψ̂_i for i ≠ 0, 1; the modular completion of the coefficients.
+- The consolidated document takes v77 notation and §1–§2 in section 11.7 after v75 (item 8 of `sec_11_7.md`).
+
 **Housekeeping (1 Dec 2026): sections in `docs/zfamily-theorems-v1.md`.** At the suggestion of the second instance. No part was renumbered and no text of the addenda changed.
 - `assemble_zfamily.py`: an entry `("sec", number, title, intro)` in a part's list of blocks starts a numbered section; in a part with sections the inherited headings are demoted by two levels instead of one, and the part begins with a linked list of its sections (anchors `sec-11-1` etc.).
 - Part 11 (half of the document) now has 11.1 uniqueness below the axis (v38), 11.2 the sign twist at the fixed point (v39–v41), 11.3 the period integrals (v51–v53), 11.4 general z, y below the axis (v55, v56), 11.5 the sign twist below the axis (v57–v66), 11.6 freedom, uniqueness, theta-group laws, growth (v67–v71), 11.7 the cusp 1 (v72–v74). Its long introduction was replaced by a short one plus one per section (status of each section as of v74). So "at the end of Part 11" in the entries above now means: at the end of the last fitting section; a new topic gets a new `("sec", …)` entry.

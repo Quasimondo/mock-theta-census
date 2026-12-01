@@ -4,6 +4,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open i
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): the signed weights of Remark 3 in §3 and open item 1 of §5 are treated in `addendum-v77.md`: m(1, q, −z) = 𝔪(q) − [J₁³/(4ψ²)]·j(z;q)²/j(−z;q)² (Theorem 74 there), and the canonical other side of ψ₁\*, ψ₀\* has the generating function with the modular constant φ_ev/(4J₁³) in place of 𝔪 (Theorem 75 there, given Theorem 66 of v73). Theorem 66 and Lemma P39 are not rederived.
+
 Labels: **proved** (a complete argument is written here; not checked by anyone else), **verified** (exact Laurent series to the stated order, or numerics), **classical**, **derivation**.
 
 Notation. |q| < 1. j(x; q) = (x;q)∞(q/x;q)∞(q;q)∞ = Σ_{k∈ℤ} (−1)ᵏq^{k(k−1)/2}xᵏ (Jacobi), so j(qx; q) = −j(x; q)/x. 1/(q;q)_n = 0 for n < 0. ε = (1, 1, −1, −1), ε′ = (1, −1, −1, 1), both of period 4 and defined for all integers. (E1) Σ_j (−1)ʲq^{j(j−1)/2}yʲ/(q;q)_j = (y;q)∞ and (E2) Σ_m z^m/(q;q)_m = 1/(z;q)∞ (Euler).

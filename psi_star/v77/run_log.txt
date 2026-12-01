@@ -1,0 +1,10 @@
+(a) exact to q^40:
+    hatPsi_i = Psi_i - (m - phi_ev/(4 J1^3)) nu_i from the definitions = the formula with the Rogers-Ramanujan sums, i = 0..3: True
+    -hatPsi_0/(-q;q) = 2 Psi_1 of v72 (14 coefficients): True   hatPsi_1/(-q;q) = 2 Psi_0/Q of v72 (10 coefficients): True
+    all coefficients integers: True
+    2 Psi_1   = [0, -5, -16, -41, -82, -153, -260, -396, -550, -679, -654, -266, 878, 3488, 8672, 18238, 35056, 63408, 109764, 183724]
+    2 Psi_0/Q = [1, 6, 21, 64, 150, 326, 655, 1230, 2196, 3778, 6258, 10046, 15696, 23882, 35485, 51570, 73275, 101866, 138526, 183968]
+(b) 30 digits:
+    q = 0.3, z = (0.6 + 0.2j): m(1,q,-1) = m(q) 9.9e-32; Theorem 74 5.0e-32; the constant as a mean 1.3e-29, 6.3e-30; Laurent series of T 1.2e-30
+    q = (0.1 + 0.35j), z = (-0.4 + 0.5j): m(1,q,-1) = m(q) 0.0e+00; Theorem 74 1.5e-31; the constant as a mean 3.9e-31, 1.4e-31; Laurent series of T 4.6e-31
+    q = (-0.3 + 0.2j), z = (1.7 - 0.4j): m(1,q,-1) = m(q) 1.2e-31; Theorem 74 2.2e-31; the constant as a mean 9.9e-32, 2.2e-31
