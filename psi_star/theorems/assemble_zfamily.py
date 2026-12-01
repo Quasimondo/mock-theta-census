@@ -3,7 +3,9 @@ proofs for the z-family, taken unchanged from docs/addendum-v*.md in logical ord
 headings of the inherited sections are demoted by one level and prefixed with their source, e.g. "[v22 §2]".
 Long parts are divided into numbered sections (Part 8: 8.1-8.3, Part 11: 11.1-11.7): an entry ("sec", number, title, intro)
 in the list of blocks starts a section; in such a part the inherited headings are demoted by two levels, so that they sit
-below the section headings, and the part begins with a list of its sections.
+below the section headings, and the part begins with a list of its sections. An entry ("note", text) puts a paragraph or
+a heading between two blocks. Sections 11.5-11.7 begin with a hand-written introduction (sec_11_5.md, sec_11_6.md,
+sec_11_7.md: setting, the results in logical order, a reading guide); their blocks are in logical, not chronological, order.
 Usage (from anywhere):  python3 psi_star/theorems/assemble_zfamily.py            writes docs/zfamily-theorems-v1.md
                         python3 psi_star/theorems/assemble_zfamily.py --check    only reports whether it is up to date"""
 import os, re, sys
@@ -23,6 +25,7 @@ def grab(n, start, end, extra=0):
         out.append(l)
     while out and out[-1].strip() in ("", "---"): out.pop()
     return "\n".join(out)
+def layer(name): return open(os.path.join(HERE, name)).read()
 def src(n, what): return f"*From `docs/addendum-v{n}.md`, {what}; text unchanged.*\n\n"
 parts = [open(os.path.join(HERE, "overview_zfamily.md")).read()]
 def part(title, intro, blocks):
@@ -33,7 +36,9 @@ def part(title, intro, blocks):
     for b in blocks:
         if b[0] == "sec":
             _, num, t, sintro = b
-            s += f'<a id="sec-{num.replace(".", "-")}"></a>\n\n### {num} {t}\n\n' + (sintro + "\n\n" if sintro else "")
+            s += f'<a id="sec-{num.replace(".", "-")}"></a>\n\n### {num} {t}\n\n' + (sintro.strip() + "\n\n" if sintro else "")
+        elif b[0] == "note":
+            s += b[1].strip() + "\n\n"
         else:
             n, what, a, e = b
             s += src(n, what) + grab(n, a, e, 1 if secs else 0) + "\n\n"
@@ -79,26 +84,33 @@ part("Part 11. The other side of the real axis (Propositions X, H, P7, Theorems 
       ("sec", "11.4", "General z and general y below the axis (v55, v56; Theorems 37, 38)", "The kernel integral and the state integrals below the axis as Nahm-type sums in 1/q times series in 1/p, with Mordell integrals in the Jacobi variable. Proved for the integrals along the line on which the q-side variable has modulus 1."),
       (55, "§1–§4", r"^## 1\. ", r"^## 5\. "),
       (56, "§1–§2", r"^## 1\. ", r"^## 3\. "),
-      ("sec", "11.5", "The sign twist below the axis: the rigid half, the free half and its second-order mock theta function (v57–v66; Theorems 39–52, Propositions B, M, M₂)", "v57 finds the two halves numerically (Observations S1, S2). v58 identifies the mock partner. v59 reduces the observations to five identities between power series; v60, v61 and v64 prove them. v65 and v66 prove the two Mordell laws of the Appell–Lerch sum 𝔪 directly. At the end S1 and S2 are theorems, given Theorems 20, 37, 38 (Theorems 45, 50, 52); the names of 𝔪 among the second-order mock theta functions rest on the literature quoted in v58, v63, v64. v62 and v63 record intermediate forms."),
+      ("sec", "11.5", "The sign twist below the axis: the rigid half, the free half and its second-order mock theta function (v57–v66; Theorems 39–52, Propositions B, M, M₂)", layer("sec_11_5.md")),
+      ("note", "#### 11.5.4 The proofs"),
       (57, "§1–§3", r"^## 1\. ", r"^## 4\. "),
-      (58, "notation", r"^Notation\. In §1–§2 u is", r"^---"), (58, "§1–§2", r"^## 1\. ", r"^## 3\. "),
       (59, "notation", r"^Notation of v57, v58\.", r"^---"), (59, "§1–§3", r"^## 1\. ", r"^## 4\. "),
       (60, "notation", r"^Notation of v59 \(variable t;", r"^---"), (60, "§1–§3", r"^## 1\. ", r"^## 4\. "),
       (61, "notation", r"^Notation of v59, v60\.", r"^---"), (61, "§1–§3", r"^## 1\. ", r"^## 4\. "),
-      (62, "§1", r"^## 1\. ", r"^## 2\. "), (63, "notation", r"^Notation of v59–v62: variable t;", r"^---"), (63, "§1–§2", r"^## 1\. ", r"^## 3\. "),
       (64, "notation", r"^Notation of v59–v63, in the base p", r"^---"), (64, "§1–§5", r"^## 1\. ", r"^## 6\. "),
       (65, "notation", r"^Notation of v57–v64\. Im τ < 0", r"^---"), (65, "§1–§5", r"^## 1\. ", r"^## 6\. "),
       (66, "notation", r"^Notation of v57, v58, v64, v65\. Im u > 0", r"^---"), (66, "§1–§4", r"^## 1\. ", r"^## 5\. "),
-      ("sec", "11.6", "All solutions: freedom and uniqueness; laws on the theta group; growth rates (v67–v71; Theorems 53–62, Proposition W)", "The solutions of the continued law are W + E(Z)·s^h with E entire, and a growth bound singles out W (v67). The same description for scalar laws and for the 2×2 law of (φ₀, φ₁) on the theta group (v68, v69), for the fifth-order laws between two vectors (v70), and the exact exponential rates on the radii R → ±1 (v71)."),
+      ("note", "#### 11.5.5 Earlier forms\n\nNot needed for items 1–7 of 11.5.2. v58 identifies the mock partner from a formula of the literature (Theorem 39; superseded by Theorem 51, see item 8). v62 and v63 give intermediate forms of the fifth identity of v59 and the identity (B) for McIntosh's function B, which Theorem 48 (3) uses."),
+      (58, "notation", r"^Notation\. In §1–§2 u is", r"^---"), (58, "§1–§2", r"^## 1\. ", r"^## 3\. "),
+      (62, "§1", r"^## 1\. ", r"^## 2\. "), (63, "notation", r"^Notation of v59–v62: variable t;", r"^---"), (63, "§1–§2", r"^## 1\. ", r"^## 3\. "),
+      ("sec", "11.6", "All solutions: freedom and uniqueness; laws on the theta group; growth rates (v67–v71; Theorems 53–62, Proposition W)", layer("sec_11_6.md")),
+      ("note", "#### 11.6.3 The proofs"),
       (67, "notation", r"^Notation of v57–v66\. Im u > 0", r"^---"), (67, "§1–§3", r"^## 1\. ", r"^## 4\. "),
       (68, "notation", r"^Notation of v67\. Im τ > 0", r"^---"), (68, "§1–§2", r"^## 1\. ", r"^## 3\. "),
       (69, "notation", r"^Notation of v36, v67, v68\.", r"^---"), (69, "§1–§2", r"^## 1\. ", r"^## 3\. "),
       (70, "notation", r"^Notation of v24, v69\.", r"^---"), (70, "§1–§2", r"^## 1\. ", r"^## 3\. "),
       (71, "notation", r"^Notation of v57, v64, v66, v67\.", r"^---"), (71, "§1–§3", r"^## 1\. ", r"^## 4\. "),
-      ("sec", "11.7", "The cusp 1: ψ₁\\*, ψ₀\\* below the axis; W at R = −1 (v72–v74; Theorems 63–69, Propositions L, U)", "The cusp R = −1 of the pair is the point Q = 0 of the law of ψ₁\\*, ψ₀\\* continued below the axis. v72 finds the two power series and the frames (Observations S3, E); v73 proves them, given Theorems 20, 37 and Proposition Q; v74 derives from them the constant and the asymptotic series of W on the radius R → −1."),
-      (72, "notation", r"^Notation\. Im x < 0, b = √x", r"^---"), (72, "§1–§4", r"^## 1\. ", r"^## 5\. "),
+      ("sec", "11.7", "The cusp 1: ψ₁\\*, ψ₀\\* below the axis; W at R = −1 (v72–v74; Theorems 63–69, Propositions L, U)", layer("sec_11_7.md")),
+      ("note", "#### 11.7.4 The proofs"),
+      (72, "notation", r"^Notation\. Im x < 0, b = √x", r"^---"), (72, "§1–§2", r"^## 1\. ", r"^## 3\. "),
       (73, "notation", r"^Notation of v72\. Im x < 0", r"^---"), (73, "§1–§4", r"^## 1\. ", r"^## 5\. "),
-      (74, "notation", r"^Notation of v71–v73\. ε > 0", r"^---"), (74, "§1–§2", r"^## 1\. ", r"^## 3\. ")])
+      (72, "§4", r"^## 4\. ", r"^## 5\. "),
+      (74, "notation", r"^Notation of v71–v73\. ε > 0", r"^---"), (74, "§1–§2", r"^## 1\. ", r"^## 3\. "),
+      ("note", "#### 11.7.5 The observations of v72 as they were found\n\nKept for the remarks and for the record of how the series were found. The two observations are Theorems 67 and 64."),
+      (72, "§3", r"^## 3\. ", r"^## 4\. ")])
 part("Part 12. The single-sum formula for the whole family (Theorem 32)",
      "Every 𝔉(z, y; q) as the even part of a Nahm-type sum times theta-weighted partial sums; the companion of an identity on page 27 of Ramanujan's Lost Notebook; the classical points φ₀, φ₁, ψ₀, ψ₁. v42 §8 records what was found after reading Dixit–Kumar in full.",
      [(42, "§1–§4", r"^## 1\. ", r"^## 5\. "), (42, "§8", r"^## 8\. ", None)])
