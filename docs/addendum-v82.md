@@ -2,6 +2,8 @@
 
 Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: proofs of Observations D1 and D2 of `addendum-v81.md`. Done: D1 completely, without integrals (Theorem 80). D2 at the two points z = −1, −q where the other side is defined in v72, for all three pairs of directions (Theorem 81, given the theorems on the integrals that v73 uses). Not done: D2 at general z. For that I give the form of both sides that a proof would start from (Theorem 79 (b): the sums are Nahm-type sums with Appell–Lerch weights) and say what is missing. Scripts and output are in `psi_star/v82/`.
 
+**Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v82/check_v79_82.py`, own code from the text, 30 digits; nothing from `qborel.py`, `duality.py` or the scripts of v82; a spot check). Theorem 79 (b) (g_ν as a sum of Appell–Lerch functions) at two z, generic B, s, ν (≤ 8·10⁻³¹); Theorem 79 (a) at s = 1 on the lattice n = −3 … 3 against Ψ_n − m(1, B, ν)ν_n from their definitions, at ν = ±Q^{1/2} and a generic ν (≤ 8·10⁻³⁰); for the pair, Theorem 80 in the form (g_ν − g₋₁)(−1) = [ε(ν) − ε(−1)]·const with ε(ν) − ε(ν′) = [m(1, R², ν) − m(1, R², ν′)]/Π² (constant to 12 digits over three ν), and ε(−1) + ε(R) = 0 in the closed form m(1, R², R) − 𝔪(R²) = −¼Π⁸J (8·10⁻³⁰). Not checked: ε(−R) = −s^h/8 and G = ½(g₋₁ + g_R) against W, 𝔱 and V₊ themselves, Theorem 81.
+
 Not yet checked by the second instance.
 
 Labels: **proved**, **proved, given …**, **verified** (numerics, 30 digits), **classical**.
