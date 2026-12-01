@@ -26,6 +26,7 @@ Labels: **literature (as read)**: taken from the papers through automated summar
    - **Its Witten–Reshetikhin–Turaev invariants are not values of the family in any simple way.** They were computed with tested code (r ≤ 70; the log has r ≤ 30); they vanish for odd r and are real. Against 2358 candidates built from 𝔉 at roots of unity there is no proportionality over Galois orbits. A second scan uses the form of the one known case, the Poincaré sphere, where 1 + ψ₀(ζ) = ξ(ξ − 1)·I(ξ), ξ = ζ^{−2} (checked): among 43 surgeries on the Whitehead link it finds the Poincaré sphere and nothing else. So the identification that the physics supports is for the state integral at z = −q^{1/2} (the partition function of the theory of Vol3), not for ψ₁\* as a quantum invariant of Vol3 at roots of unity.
    - **The adjoint torsion of Vol3 is the one-loop term of the family (T6; verified numerically).** From the gluing equations (three surgery descriptions) the adjoint Reidemeister torsion of Vol3 is ±√−3. On our side, at z = −q^{1/2}, I ~ e^{−iπ/4}·τ^{−1/2}·e^{S₀/ħ} with S₀ = 5π²/12 − iV and τ = 𝒮″/X = √−3 at the saddle X = e^{−2πi/3} (ratio 0.9975 − 0.025i at b² = 0.03 + 0.015i, the difference linear in ħ). So volume, Chern–Simons invariant and torsion of Vol3 are the first three terms of the family's expansion. The same holds for the integrals with Gaussian coefficient 2 and 3 against the Weeks and Thurston manifolds, with 2τ in place of τ. In all three cases the one-loop term is the derivative of the saddle polynomial at the saddle (for Vol3: 2X + 1, the derivative of X² + X + 1), and the multiple of τ is 2/|H¹(M; ℤ/2)|: the handle-gluing rule of Benini–Gang–Pando Zayas (arXiv:1909.11612, as read), whose printed examples for Weeks, Thurston and a surgery with ℤ/2 in the homology are reproduced by the torsions computed here. By the same paper the two saddles X = e^{±2πi/3} are all the vacua for Vol3.
    - **ψ₁\*, ψ₀\* are not refined or SO(3) invariants of Vol3 either, and growth explains why (T7).** The two refined invariants of Vol3 (one per class in H¹(M; ℤ/2)) and its SO(3) invariants at odd level were computed and scanned: no match (residuals above 0.5; the Poincaré sphere is found by the same scan). At q = e^{2πi/r} the family grows like e^{rV/(2π)}, where the invariants of a closed manifold are bounded by a power of r. That is the growth of a Kashaev invariant: ψ₁\* is a Kashaev-type sum with one q-factorial where the figure-eight knot has two.
+   - **The Gieseking manifold (T8).** The manifold made of one ideal tetrahedron has established invariants with this growth, the Turaev–Viro invariants at the root of Chen and Yang. They are reproduced, and brought into three exact forms: a surgery on the figure-eight knot with two meridians; an average of the coloured Jones polynomials of 4₁ over all colours; and −1 + Σ_n (−1)ⁿt^{−n(n+1)/2}Σ_j [n j]_t² t^{j(j+1)}, which has the shape of ψ₁\* with the q-binomial coefficient squared. At e^{2πi/r}, 3ψ₁\* and TV_r agree in rate, power and constant, up to the phase e^{2πi(r+14)/60}; they differ at order 1/r, and there is no exact identity of the kinds tested.
 
 ---
 
@@ -50,6 +51,7 @@ Labels: **literature (as read)**: taken from the papers through automated summar
   - Sums over the charges of Wilson lines of their half-indices, weighted by Λ^k ("grand canonical ensembles"), are Appell–Lerch sums, which have mock modular completions (for SU(N)_{−N}; for SU(2)_{−2} theta functions).
   - For SU(2)_{−5/2} with one fundamental chiral the half-index is G(q) and the Wilson line gives −q^{1/2}H(q).
 - **[GTY]** arXiv:1706.06292, see T3 in §4.
+- **[CY]** Q. Chen, T. Yang, *Volume conjectures for the Reshetikhin–Turaev and the Turaev–Viro invariants*, arXiv:1503.02547 (as read): the Turaev–Viro invariants of the Gieseking manifold, see T8 in §4.
 - **[BGP]** F. Benini, D. Gang, L. A. Pando Zayas, *Rotating black hole entropy from M5-branes*, arXiv:1909.11612 (as read): the handle-gluing rule for closed manifolds and worked examples, see T6 in §4. **[GKY]** D. Gang, S. Kim, S. Yoon, *Adjoint Reidemeister torsions from wrapped M5-branes*, arXiv:1911.10718 (as read): the torsion of the figure-eight knot, see T6.
 - **Not read:** Gang–Yonekura (the surgery descriptions); Dimofte–Gaiotto–Paquette (half-indices, boundary conditions); Beem–Dimofte–Pasquetti (holomorphic blocks); Creutzig–Garner–Go–Kim, arXiv:2603.17394 (boundary vertex algebras of T_min).
 
@@ -186,6 +188,26 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 - **What kind of object ψ₁\* is (a remark).** Exponential growth at the principal root with rate vol/(2π) is the growth of Kashaev's invariant of a cusped manifold. Here the volume is V = 1.01494, that of one regular ideal tetrahedron. Kashaev's invariant of 4₁ is Σ_n |(q;q)_n|² = Σ_n (−1)ⁿq^{−n(n+1)/2}(q;q)_n², with two q-factorials and volume 2V; ψ₁\* = Σ_n (−1)ⁿq^{n(n+1)/2}(−q;q)_n has one. This is "one copy, of which 4₁ is two" at roots of unity, and it agrees with the observation of the knot thread that ψ₁\*(e^{2πi/X}) grows like J_N(4₁) at N = X/2. The cusped manifold made of one regular ideal tetrahedron is the Gieseking manifold, non-orientable and double covered by the complement of 4₁ (from memory). Whether ψ₁\* is an invariant of it in an established sense I do not know.
 - **Where this leaves the question.** Vol3 is the manifold of the state integral: volume, Chern–Simons invariant and torsion (T6). The values of ψ₁\*, ψ₀\* at roots of unity are not Witten–Reshetikhin–Turaev invariants of Vol3, refined or not, nor of another closed manifold under the substitutions above; they are of Kashaev type.
 
+**T8. The Gieseking manifold (done 1 Dec; `gieseking_tv.py`).**
+
+- **The established invariant (literature, as read; reproduced).** The Gieseking manifold G is one ideal tetrahedron with one edge. Its Turaev–Viro invariants at the root of Chen and Yang (r odd, q = h, t = h² of order r) are TV_r(G) = Σ_a [2a+1]·|a a a; a a a|, 0 ≤ a ≤ (r − 2)/3, with the quantum 6j-symbol ([CY]: Q. Chen, T. Yang, arXiv:1503.02547, §3.4.1). Their table of (2π/(r − 2))·log TV_r, which tends to vol(G) = V, is reproduced to 6 digits at r = 7, 11, 21, 101, 201.
+- **Three exact forms of TV_r(G) (derivation; verified at all primitive roots for r = 7, 9, 11, 13, 17 to 10⁻³⁷).**
+  1. *Surgery.* TV_r(G) = η⁴·⟨Ω₀, Ω₀, Ω₀⟩ on the figure-eight knot with framing 0 and two of its meridians with framings −2 and +2 (even colours; η⁻² = Σ_{n even} Δ_n²). The surgered manifold is Y = E(4₁) ∪ K ×~ I, the exterior of the figure-eight knot with the twisted I-bundle over the Klein bottle glued in; it is the boundary of the orientation I-bundle over G. (That the Turaev–Viro invariant is the Reshetikhin–Turaev invariant of this boundary: from memory. The identification of Y is by hand: the orientation cover of G is E(4₁); on the Klein bottle cusp a² = μ, b = λ; K ×~ I is Seifert fibred over the disc with two fibres of order 2 and fibre μ, which is the surgery (1/2, 2) on the knot and a meridian, 1/2 = 0 − 1/(−2); H₁(Y) = ℤ. The numerical agreement confirms it, with the normalisation η⁴.)
+  2. *Colours.* The sums over the two meridians are Gauss sums; they give the weight (2 − h^N − h^{−N})/r. So
+     TV_r(G) = (1/2r)·Σ_{N mod r} (2 − h^N − h^{−N})·J_N(4₁; t), J_N = Σ_{n≥0} Π_{k=1}^{n} (t^N + t^{−N} − t^k − t^{−k}),
+     J_N the coloured Jones polynomial of the figure-eight knot in Habiro's form. The invariant of G is an average of the coloured Jones polynomials of 4₁ over all colours, with weight |h^{N/2} − h^{−N/2}|².
+  3. *Constant terms.* Summing over N first: TV_r(G) = −1 + Σ_{n=0}^{(r−1)/2} c_n(t), where c_n is the constant term in u of Π_{k=1}^{n} (u + u⁻¹ − t^k − t^{−k}):
+     c_n = (−1)ⁿ t^{−n(n+1)/2} Σ_{j=0}^{n} [n j]_t² t^{j(j+1)}.
+     For comparison, by the q-binomial theorem ψ₁\*(q) = Σ_n (−1)ⁿ q^{n(n+1)/2}(−q;q)_n = Σ_n (−1)ⁿ q^{n(n+1)/2} Σ_j [n j]_q q^{j(j+1)/2}: the same shape, with a q-binomial coefficient where TV_r(G) has its square, and t = h².
+
+  Whether these forms are in the literature I do not know.
+- **Against ψ₁\* (verified numerically).** At h = e^{2πi/r} let S_r = Σ_{n<r} (−1)ⁿ h^{n(n+1)/2}(−h;h)_n = 3ψ₁\*(h) (T7). Then
+  S_r = e^{2πi(r+14)/60}·TV_r(G)·(1 − (α + iβ)/r + O(r⁻²)):
+  with w = S_r e^{−2πi(r+14)/60}/TV_r, (1 − Re w)·r = 0.902, 0.960, 0.938, 0.922 and −(Im w)·r = 1.5106, 1.5700, 1.5696, 1.5701 at r = 31, 61, 101, 201. So β = π/2 to four digits, and α ≈ 0.906 (extrapolated; π/(2√3) = 0.9069 is a guess). In words: 3ψ₁\* and TV_r(G) have the same exponential rate V/(2π), the same power r^{1/2}, the same constant, and a phase e^{2πi(r+14)/60}; they differ from the first correction on.
+- **No identity on Galois orbits (r = 17, 19, 23).** TV_r(G) against a₀ + a₁·P·S(z; Q) + a₂·(conjugate term) over the candidates of T7: smallest residual 0.24; the ratio TV_r/|S| varies by more than its mean over every orbit.
+- **So.** The established invariant of G with this growth is TV_r(G). ψ₁\* is not equal to it and is not a linear image of it of the kind tested; the two agree in the leading asymptotics including the constant, and they are sums of the same shape. TV_r(G) itself is exactly an average of the coloured Jones polynomials of 4₁. This puts the observation of the knot thread (growth of J_N(4₁) at N = X/2) in a frame: the colours that dominate the average are those near N = r/2.
+- **Open.** An exact relation, for instance ψ₁\*(h) as another linear functional of the J_N(4₁; h²); the constants α and 14/60.
+
 ## 5. Checks done here
 
 | check | result |
@@ -216,10 +238,14 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 | T7: Vol3, r = 8, …, 16: nonzero parity sums; their sum against the full invariant | (0,0,0) and (1,0,0) only; 10⁻²⁹ |
 | T7: scans of the refined pieces and of the SO(3) invariant | ≥ 0.53; ≥ 0.62; the Poincaré sphere: 1.4·10⁻⁸ |
 | T7: growth at e^{2πi/r}, e^{4πi/r}, −e^{2πij/r} | table in T7 |
+| T8: TV_r(G) against the table of [CY], r = 7, 11, 21, 101, 201 | 6 digits |
+| T8: surgery form, sum over colours, constant terms against the 6j form, all primitive roots, r = 7, 9, 11, 13, 17 | below 10⁻³⁷ |
+| T8: S_r e^{−2πi(r+14)/60}/TV_r → 1, r ≤ 201 | 1 − (0.92 + 1.5701i)/r at r = 201 |
+| T8: Galois orbits r = 17, 19, 23 | no relation (≥ 0.24) |
 
 ## Scripts
 
-`psi_star/tmin/index_tmin.py [order]`, `bilateral.py`, `map_check.py` (T1), `halfindex.py` (T4), `vol3_snappy.py` (T3; needs SnapPy), `wrt_whitehead.py [rmax]` and `wrt_scan.py` with `wrt_lib.py`, `tl_bracket.py` (T3), `torsion_gluing.py` (T6; needs SnapPy), `one_loop_check.py` and `twisted_index_41.py [snappy]` (T6), `refined_vol3.py` (T7); each with its log `*_log.txt`; `psi_star/tmin/README.md`.
+`psi_star/tmin/index_tmin.py [order]`, `bilateral.py`, `map_check.py` (T1), `halfindex.py` (T4), `vol3_snappy.py` (T3; needs SnapPy), `wrt_whitehead.py [rmax]` and `wrt_scan.py` with `wrt_lib.py`, `tl_bracket.py` (T3), `torsion_gluing.py` (T6; needs SnapPy), `one_loop_check.py` and `twisted_index_41.py [snappy]` (T6), `refined_vol3.py` (T7), `gieseking_tv.py` (T8); each with its log `*_log.txt`; `psi_star/tmin/README.md`.
 
 ## Independent check (Claude Opus, 30 Nov 2026)
 

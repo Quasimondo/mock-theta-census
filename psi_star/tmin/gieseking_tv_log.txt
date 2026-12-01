@@ -1,0 +1,20 @@
+1. Chen-Yang's table, QV_r = 2 pi/(r - 2) log TV_r at h = e^{2 pi i/r}: printed 7: 1.81736, 11: 1.62276, 21: 1.43255, 101: 1.14319, 201: 1.08943
+   here: 7: 1.81736, 11: 1.62276, 21: 1.43255, 101: 1.14319, 201: 1.08943
+2.-4. the three other forms against the 6j form, largest difference over all primitive roots (relative)
+   r = 7: surgery form 4.04e-39, sum over colours 1.34e-40, constant terms 4.69e-40
+   r = 9: surgery form 1.23e-38, sum over colours 3.47e-40, constant terms 8.39e-40
+   r = 11: surgery form 1.95e-38, sum over colours 1.59e-39, constant terms 1.78e-39
+   r = 13: surgery form 2.0e-38, sum over colours 8.06e-40, constant terms 2.91e-39
+   r = 17: surgery form 7.86e-38, sum over colours 6.92e-39, constant terms 1.21e-38
+5. at h = e^{2 pi i/r}: S_r = sum_{n<r} (-1)^n h^{n(n+1)/2} (-h;h)_n = 3 psi_1*(h);  w = S_r e^{-2 pi i (r + 14)/60}/TV_r
+   pi/(2 sqrt 3) = 0.9069 , pi/2 = 1.5708
+   r =  31: TV_r =      463.6644396   |S_r|/TV_r = 0.97212532   (1 - Re w) r = 0.901999   -(Im w) r = 1.51059
+   r =  41: TV_r =      2662.210525   |S_r|/TV_r = 0.97753427   (1 - Re w) r = 0.951613   -(Im w) r = 1.56375
+   r =  61: TV_r =      81370.59513   |S_r|/TV_r = 0.98459703   (1 - Re w) r = 0.960106   -(Im w) r = 1.57004
+   r =  81: TV_r =      2360405.263   |S_r|/TV_r = 0.98850062   (1 - Re w) r = 0.946831   -(Im w) r = 1.56938
+   r = 101: TV_r =      66482418.75   |S_r|/TV_r = 0.9908302   (1 - Re w) r = 0.938459   -(Im w) r = 1.56957
+   r = 151: TV_r =  2.606300356e+11   |S_r|/TV_r = 0.9939113   (1 - Re w) r = 0.927605   -(Im w) r = 1.56989
+   r = 201: TV_r =  9.659593515e+14   |S_r|/TV_r = 0.99544239   (1 - Re w) r = 0.922241   -(Im w) r = 1.57009
+6. Galois orbits, r = 17, 19, 23: TV_r against a0 + a1 P S(z; Q) + a2 (conjugate term), Q = h^(e/2), e = +-1, +-2, +-4, z = +-h^(k/2), |k| <= 12,
+   P in {1, 1/(1-h), 1/(h-1/h), 1-h, 1/|1-h|^2}; and the ratio TV_r/|S(z; Q)|
+   smallest largest residual of the linear fit: 0.24;  smallest largest spread of TV_r/|S| over an orbit: 1.12

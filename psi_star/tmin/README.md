@@ -18,6 +18,7 @@ Requirements: Python 3; mpmath; numpy for `wrt_whitehead.py`; SnapPy (`pip insta
 | `one_loop_check.py` | T6: the integrals I_κ(c(b + 1/b)) for (κ, c) = (1, ½), (2, 1), (3, 1) against e^{−iπ/4}τ^{−1/2}e^{S₀/ħ} at small b². 25 digits. | 5 min |
 | `twisted_index_41.py [snappy]` | T6, the factor 2: all irreducible characters of the surgeries 4₁(p), p = 5, 6, 7, 9, 10, 11, from the A-polynomial; their torsions; the power sums Σ τ^{g−1} and Σ (2τ)^{g−1}; 4₁(5) against the vacua of the integral with κ = 3; H·X^{−2c} = P′(X)·X^{1−2c}/e; the printed examples of arXiv:1909.11612. With the argument `snappy`: comparison with `torsion_gluing.py` (the log is with it). 40 digits. | 5 s |
 | `refined_vol3.py` | T7: the surgery sum of Vol3 by parities of the colours (refined invariants) and the SO(3) invariants at odd r; scans of both against the family (regularised values at odd order; control: the Poincaré sphere); growth at e^{2πi/r}, e^{4πi/r} and near −1. | 15 min |
+| `gieseking_tv.py` | T8: the Turaev–Viro invariants of the Gieseking manifold (6j form, against the table of arXiv:1503.02547); three exact forms (surgery on 4₁ with two meridians; average of coloured Jones polynomials; constant terms); comparison with 3ψ₁\* at e^{2πi/r} for r ≤ 201; Galois orbits. 40 digits. | 10 min |
 | `wrt_lib.py` | The invariants of surgeries on the Whitehead link (library for the two scripts above). | |
 | `tl_bracket.py` | Kauffman bracket of cabled braid closures in the Temperley–Lieb representation (used by `wrt_whitehead.py`). | |
 
