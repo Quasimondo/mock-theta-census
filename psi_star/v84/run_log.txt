@@ -1,0 +1,38 @@
+x = (0.3 - 0.6j):  |Q| = 0.0231, |P| = 0.0152
+1. Theorem 83, relative differences at a = 0.5 + 0.05i, 0.45 - 0.1i, 0.62 + 0.08i
+   al = (0.2 + 0.1j)    nu = e^(2 pi i al/x) : 3.6e-31, 3.2e-31, 4.4e-31
+   al = (0.2 + 0.1j)    nu = e^(-2 pi i al/x): 0.41, 0.59, 2.7
+   al = (-0.33 + 0.27j) nu = e^(2 pi i al/x) : 2.9e-30, 4.3e-31, 1.1e-30
+   al = (-0.33 + 0.27j) nu = e^(-2 pi i al/x): 0.94, 2.3, 1.1
+   al = (0.71 - 0.05j)  nu = e^(2 pi i al/x) : 9.6e-31, 4.3e-31, 1.2e-30
+   al = (0.71 - 0.05j)  nu = e^(-2 pi i al/x): 0.23, 0.58, 0.55
+2. the constants
+   pair: eps from the sums against the S-form; Theorem 80 against the S-form; |V_- component|:  3.6e-31, 1.1e-32, 3.1e-33;  7.5e-31, 8.0e-31, 3.4e-33;  3.1e-31, 2.8e-31, 1.7e-33
+   F: chat - c T_Q(-mu)^2 against the S-form: 2.5e-31, 9.9e-31, 7.6e-31
+   S_B(nu) - S_B(-1) = x^2 [S_Q(mu) - S_Q(Q^(1/2))]: 6.2e-31, 2.0e-31, 8.1e-31
+   kappa_+ x^2/(Pi^2 J_B^3) = (Q;Q^2)^2/(2 J_Q^3): 6.5e-32
+x = (-0.4 - 0.7j):  |Q| = 0.0123, |P| = 0.0339
+1. Theorem 83, relative differences at a = 0.5 + 0.05i, 0.45 - 0.1i, 0.62 + 0.08i
+   al = (0.2 + 0.1j)    nu = e^(2 pi i al/x) : 3.0e-31, 3.2e-31, 1.9e-31
+   al = (0.2 + 0.1j)    nu = e^(-2 pi i al/x): 0.44, 0.63, 3.0
+   al = (-0.33 + 0.27j) nu = e^(2 pi i al/x) : 5.3e-31, 2.9e-31, 3.3e-31
+   al = (-0.33 + 0.27j) nu = e^(-2 pi i al/x): 0.14, 0.27, 0.34
+   al = (0.71 - 0.05j)  nu = e^(2 pi i al/x) : 3.2e-31, 4.6e-31, 1.1e-30
+   al = (0.71 - 0.05j)  nu = e^(-2 pi i al/x): 0.25, 0.7, 0.57
+2. the constants
+   pair: eps from the sums against the S-form; Theorem 80 against the S-form; |V_- component|:  3.1e-31, 1.7e-31, 7.1e-33;  3.8e-31, 4.9e-31, 2.4e-33;  5.9e-32, 2.3e-31, 2.2e-33
+   F: chat - c T_Q(-mu)^2 against the S-form: 2.2e-31, 6.8e-31, 4.5e-31
+   S_B(nu) - S_B(-1) = x^2 [S_Q(mu) - S_Q(Q^(1/2))]: 1.7e-31, 1.0e-30, 4.4e-31
+   kappa_+ x^2/(Pi^2 J_B^3) = (Q;Q^2)^2/(2 J_Q^3): 1.4e-31
+3. Theorem 84: the law of the pair in every direction
+   u = (0.3 + 0.8j), |R| = 0.081, |P| = 0.032; be = 0.23 + 0.11i, -0.4 + 0.3i, 1/2, u/2, 1/2 + u/2:
+     |eps[be](u) - rho_+ eps[be/u](-1/u)|/|eps|, from the sums (from the S-form): 3.4e-31 (4.1e-31), 4.0e-31 (4.4e-31), 1.8e-31 (1.8e-31), 1.1e-31 (1.5e-31), 1.9e-31 (4.2e-31)
+     |e(R) + rho_+ e(P)|/|e| = 1.5e-31;  |s^h(R) - rho_+ s^h(P)|/|s^h| = 7.6e-32
+   u = (-0.6 + 0.9j), |R| = 0.0592, |P| = 0.0892; be = 0.23 + 0.11i, -0.4 + 0.3i, 1/2, u/2, 1/2 + u/2:
+     |eps[be](u) - rho_+ eps[be/u](-1/u)|/|eps|, from the sums (from the S-form): 2.2e-31 (1.2e-31), 6.4e-31 (4.0e-31), 2.4e-31 (3.5e-31), 7.7e-31 (3.4e-31), 3.1e-31 (2.8e-31)
+     |e(R) + rho_+ e(P)|/|e| = 4.6e-31;  |s^h(R) - rho_+ s^h(P)|/|s^h| = 2.2e-31
+4. the cusp 1: u = 1 - 1/w
+   w = (0.0 + 1.5j)   Pi^6 J/(8 p s^h) = (0.998389013 + 3.79687616e-31j) s^h/lead = (1.00201783 - 2.15684161e-31j) |Pi^6 J/s^h - f2^8/(f^8 + f1^8)(w)| = 6.7e-32;  |Pi^6 J/4| = 0.111, |s^h/4| = 1.54
+   w = (0.3 + 2.0j)   Pi^6 J/(8 p s^h) = (1.00002155 - 6.63364957e-5j) s^h/lead = (0.999973058 + 8.29161201e-5j) |Pi^6 J/s^h - f2^8/(f^8 + f1^8)(w)| = 2.2e-32;  |Pi^6 J/4| = 0.0564, |s^h/4| = 3.77
+   w = (-0.45 + 2.5j) Pi^6 J/(8 p s^h) = (1.00000287 + 9.31394065e-7j) s^h/lead = (0.999996417 - 1.16423418e-6j) |Pi^6 J/s^h - f2^8/(f^8 + f1^8)(w)| = 2.8e-33;  |Pi^6 J/4| = 0.0266, |s^h/4| = 8.58
+   w = (0.0 + 3.0j)   Pi^6 J/(8 p s^h) = (0.99999987 + 1.52611638e-30j) s^h/lead = (1.00000016 - 7.20623383e-31j) |Pi^6 J/s^h - f2^8/(f^8 + f1^8)(w)| = 1.8e-33;  |Pi^6 J/4| = 0.0119, |s^h/4| = 18.5

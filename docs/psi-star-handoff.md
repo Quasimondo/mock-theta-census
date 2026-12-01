@@ -336,7 +336,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Equation with a parameter: F(z) = 1 + (z/B)F(z/B) + s(z/B²)F(z/B²); member 𝔉(z,y;q) at 1/q: B = 1/q, s = −yB. F: (Q, 1). Pair U(z) = Σzⁿr^{n(n+1)}(−r;r²)_n at r = 1/R: (R², R); 𝒲(T) = U(−T); G ↔ (U(−1), U(−1/R²)).
 - Theorem 78 (proved): h_n = −B^{−n(n+1)/2}/(−s;B)_{n+1}; φ(ξ) = −(1/(−s;B)∞)Σ_jB^{j(j+1)/2}sʲ/((B;B)_j(1−ξB^{j−1})); the sum in direction ν ∉ B^ℤ solves the equation for all z.
 - D1 (verified): (g_ν(−1), g_ν(−1/R²)) = G + ε(ν)V₊; ε(−1) = −ε(R) ⇒ G = ½(g₋₁ + g_R); ε(−R) = −s^h(R)/8 ⇒ g_{−R} ↔ W − ¼s^h. Fits ε(ν) = β[1 − 2t·T(−ν)²] with T in the base R², t = T(R)² (rough check only).
-- D2 (verified, general a, two x): f_μ(z) = c_a[J − I((a−1)/b)g_ν(−T) + P⁻¹T·I(a/b)g_ν(−T/P²)] for (μ, ν) = (Q^{1/2}, −1), (−Q^{1/2}, R), (−1, −R); fails (0.4 … 3) for general u with μ = e^{2πiu}, ν = e^{−2πiu/x}. So F° = ½(f_{Q^{1/2}} + f_{−Q^{1/2}}) ↔ U° = ½(g₋₁ + g_R) for all z.
+- D2 (verified, general a, two x): f_μ(z) = c_a[J − I((a−1)/b)g_ν(−T) + P⁻¹T·I(a/b)g_ν(−T/P²)] for (μ, ν) = (Q^{1/2}, −1), (−Q^{1/2}, R), (−1, −R); the control with μ = e^{2πiu}, ν = e^{−2πiu/x} fails (0.4 … 3), but that is the inverse direction: with ν = e^{2πiu/x} D2 holds for every direction (v84, Theorem 83). So F° = ½(f_{Q^{1/2}} + f_{−Q^{1/2}}) ↔ U° = ½(g₋₁ + g_R) for all z.
 - Picture: τ_F = −x, base of the pair e^{−2πi/τ_F}; u ↦ u/τ_F maps the points of order two as in D2. Pair's nome R = e^{πiτ_p}; its law τ_p → −1/τ_p exchanges directions −1 ↔ R, fixes −R. Fixed: g_{−R} = W − ¼s^h ↔ f₋₁ (product candidate, E = −¼). Mean of the exchanged pair = W ↔ F°. Rule: directions B^{1/2} and y·B^{1/2}.
 - Not proved: D1, D2, the action of the law on the sums. Suggested proofs: D1 by the method of v76–v79 for (R², R); D2 by relating the two Borel transforms through the kernel.
 - The consolidated document takes v81 notation and §1 (Theorem 78) in section 11.7 after v79 (item 11 of `sec_11_7.md`).
@@ -349,15 +349,26 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Not proved: D2 at general z. Needs (1) the relations of J, I under a → a + x, a → a + 1 below the axis; (2) the law of m(x,q,z) under τ → −1/τ with remainders μ(a), μ(a − ½) (Theorem 37 has exactly these two Mordell integrals; expected origin of the points of order two); (3) bookkeeping as in Theorems 65–67. Not started.
 - The consolidated document takes v82 notation and §1–§3 in section 11.7 after v81.
 
-**Addendum v83 (1 Dec 2026; the duality at every z, proved).** `docs/addendum-v83.md`, script `psi_star/v83/general_z.py` (30 digits, 30 seconds). Not yet checked by the second instance.
+**Addendum v83 (1 Dec 2026; the duality at every z, proved).** `docs/addendum-v83.md`, script `psi_star/v83/general_z.py` (30 digits, 30 seconds). Spot-checked by the second instance in its q-series parts (`psi_star/v83/check_v83.py`); Lemmas P49, P50 and Theorem 82 itself not (they need the integrals).
 - Notation: j₀ = c_aJ(a/b), i₀ = −c_aI((a−1)/b), i₁ = c_aP⁻¹T·I(a/b) (v30: 𝒥, −𝒾₁, P⁻¹T𝒾₀); Φ[g] = j₀ + i₀g(−T) + i₁g(−T/P²); 𝒦[n] the same without j₀.
 - Lemma P49 (Proposition Q (i) of v30): L-relations in a → a + x; j₀(a+1) + i₀(a+1) = j₀(a), −Ti₀(a+1) + i₁(a+1) = i₀(a), (T/P)i₀(a+1) = i₁(a). Hence Φ[g] has period 1 and solves (E_{Q,1}) in z for every solution g of the pair's equation.
 - Lemma P50 (given Theorem 64): flat solutions n_Q(z) = ρ(1/z)/j(−z;Q), n_P(w) = ρ_R(1/w)/j(−w;R²); 𝒦[n_P] = κn_Q, κ = xκ₊(−Q;Q)∞J_Q³/(ΠJ_B³). Proof: residues on −Q^ℤ agree at z = −1, −1/Q (Theorem 64), the residue recurrence r_k = z_k(r_{k−1} + r_{k−2}), then Lemma U0 of v31.
 - Lemma P51: change of the third variable of m (Hickerson–Mortenson 3.3; proof by Liouville); f_μ − f_μ′ = e_Qn_Q, g_ν − g_ν′ = e_Pn_P with explicit elliptic e_Q, e_P.
 - Theorem 82: D_k = f_{μ_k} − Φ[g_{ν_k}]; D_l − D_k = [κe_P(−T) − e_Q(z)]n_Q = (λ − 1)(f_{μ_k} − f_{μ_l}) (same poles and one common zero as elliptic functions of a; u ≡ vx for the three pairs); Theorem 81 ⇒ λ = 1; poles of D_k on −μ_k⁻¹Q^ℤ, three disjoint sets ⇒ D entire ⇒ D = 0 (Lemma U0).
-- Caution: Lemma U0 needs holomorphy on an annulus that contains z, zq, zq² together; a pole-free thin annulus is not enough. That is why single differences cannot be killed directly and why general directions fail.
+- Caution: Lemma U0 needs holomorphy on an annulus that contains z, zq, zq² together; a pole-free thin annulus is not enough. That is why single differences cannot be killed directly. (General directions do not fail: see v84. Once Theorem 82 is known for one pair, every other pair follows from the identity of the constants.)
 - Open: the action of the pair's law on g₋₁, g_R, g_{−R}; other members of the family; Theorem 67 by the same pole argument (might avoid Theorem 66).
 - The consolidated document takes v83 notation and §1–§2 in section 11.7 after v82.
+
+**Addendum v84 (1 Dec 2026; every direction; why the mean).** `docs/addendum-v84.md`, script `psi_star/v84/directions.py` (30 digits, 4 minutes). Not yet checked by the second instance.
+- Correction to v81, v83: the duality is not restricted to the points of order two. Corresponding directions: μ = e^{2πiα} (α mod ℤ + xℤ) ↔ ν = e^{2πiα/x}. The old control used e^{−2πiα/x}.
+- S_B(ν) = Σ_{n∈ℤ} νBⁿ/(1 − νBⁿ)² = ℘(β)/(2πi)² + const. Lemma P52: m(1,B,ν) − m(1,B,ν′) = [S_B(ν′) − S_B(ν)]/J_B³; ε(ν) = [½S_B(−1) + ½S_B(R) − S_B(ν)]/(Π²J_B³); δ(μ) = ĉ − c_QT_Q(−μ)² = [½S_Q(Q^{1/2}) + ½S_Q(−Q^{1/2}) − S_Q(μ)]/J_Q³; S_B(e^{2πiα/x}) − S_B(e^{2πiα′/x}) = x²[S_Q(e^{2πiα}) − S_Q(e^{2πiα′})]; κ₊x²/(Π²J_B³) = (Q;Q²)²/(2J_Q³). Together: ε(ν)κ₊ = ½(Q;Q²)²δ(μ) for all corresponding directions.
+- Theorem 83: f_μ = Φ[g_ν] for every α. Proof: lattice points by the identity above; then D = (1 − λ)(f_μ − f_{μ₁}) against the reference pair (Q^{1/2}, −1) of Theorem 82, and λ = 1 from the lattice points.
+- Theorem 84 (v67 notation, R = e^{πiu}, R̃ = e^{−πi/u}): ε[β](u) = ρ₊ε[β/u](−1/u). Proof: ε = e·[2℘(β) − e₁ − e₃]/[e₁ − e₃], e = ⅛Π⁶J = ⅛R^{1/6}𝔣⁶η; the quotient changes sign under S (e₁ ↔ e₃), and e(R) = −ρ₊e(R̃). Points of order two: ½ ↔ u/2, ½ + u/2 fixed.
+- Theorem 85: (a) λ₁g₋₁ + λ₂g_R + λ₃g_{−R} solves the law iff λ₁ = λ₂; free component W − ¼λ₃s^h. (b) Lemma P53: at u = 1 − 1/w, p = e^{πiw}: Π⁶J/s^h = 𝔣₂(w)⁸/(𝔣(w)⁸ + 𝔣₁(w)⁸) = 8p(1 − 20p² + …), s^h ≈ R^{1/6}e^{−πi/6}(−iw)^{1/2}p^{−5/12}. (c) bounded distance to g₋₁ at the cusp 1 ⇒ E = 0 (Liouville in Z). For R = −P: w = −x, p = Q^{1/2}; F-side constants ĉ(1 ± ϑ) for μ = ±Q^{1/2}, ϑ = Π⁶J/s^h.
+- Not canonical: the mean of all three sums (E = −1/12), the mean over a circle of directions (constant ĉ − 4J_Q⁻³Σ_{n odd}Qⁿ/(1 − Qⁿ)²), g_{−R} (E = −¼).
+- Sign conventions: the constant of f_μ in the generating function of Theorem 75 is c_QT_Q(−μ)² = ĉ − δ(μ); on the lattice vectors f_μ = F° + ½(Q;Q²)²δ(μ)U₊.
+- Open: a law for other members of the family; the completion in the elliptic variable; an independent check of Theorem 83 with other code for J, I.
+- The consolidated document takes v84 notation and §1–§4 in section 11.7 after v83.
 
 **Housekeeping (1 Dec 2026): sections in `docs/zfamily-theorems-v1.md`.** At the suggestion of the second instance. No part was renumbered and no text of the addenda changed.
 - `assemble_zfamily.py`: an entry `("sec", number, title, intro)` in a part's list of blocks starts a numbered section; in a part with sections the inherited headings are demoted by two levels instead of one, and the part begins with a linked list of its sections (anchors `sec-11-1` etc.).

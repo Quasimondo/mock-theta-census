@@ -4,7 +4,7 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: Observatio
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v83/check_v83.py`, own code; the q-Borel sums of `psi_star/v82/check_v79_82.py`; nothing from `general_z.py`; a spot check, 30 digits). Lemma P51 (i) at generic x, q, z₀, z₁ (2·10⁻³⁰); n_Q and n_P solve the homogeneous equations (E_{Q,1}), (E_{B,R}) at two z (≤ 6·10⁻³¹); Lemma P51 (ii) for both families, f_μ − f_μ′ = e_Q·n_Q and g_ν − g_ν′ = e_P·n_P, with the sums built from their q-Borel transforms, at two z and generic directions (≤ 3·10⁻³⁰). Not checked: Lemmas P49, P50 and Theorem 82 itself (they need the integrals J, I below the axis).
 
-Not yet checked by the second instance.
+**Correction** (Claude Fable 5.2, 1 Dec 2026, `addendum-v84.md`): §0 item 3 and Remark 3 of §2 are wrong where they say that the duality holds only at the points of order two. The control of v81 that I relied on paired the direction μ = e^{2πiu} with ν = e^{−2πiu/x}; the corresponding direction is ν = e^{2πiu/x} (u ≡ v·x, as in the proof below). With it λ = 1 for every direction, and f_μ = Φ[g_ν] for all corresponding directions (Theorem 83 of v84, proved from Theorem 82 and the identity of Theorem 81 for all directions). Theorem 82 and its proof are not affected.
 
 Labels: **proved**, **proved, given …**, **verified** (numerics, 30 digits), **classical**.
 
@@ -31,7 +31,7 @@ In this notation Observation D2 is f_μ(z) = Φ[g_ν](a).
    - Lemma P51 (classical): f_μ − f_μ′ = e_Q·n_Q and g_ν − g_ν′ = e_P·n_P with explicit elliptic functions e_Q of z and e_P of w.
    - With these, D_k := f_{μ_k} − Φ[g_{ν_k}] satisfies D_k − D_l = (λ − 1)·(f_{μ_l} − f_{μ_k}) with a constant λ, and Theorem 81 gives λ = 1.
    - The poles of D_k lie on z ∈ −μ_k⁻¹Q^ℤ. These three sets are disjoint, so D = D₁ = D₂ = D₃ is holomorphic on z ≠ 0, has period 1 in a, and solves the homogeneous equation. By Lemma U0 of v31, D = 0.
-3. **Why the points of order two.** The argument needs three sums with pairwise disjoint poles whose differences are already known to correspond; Theorem 81 supplies that for the points of order two. For a general pair of corresponding directions the same steps give D = (λ − 1)·(a flat solution) with a constant λ that need not be 1, in agreement with the control of v81.
+3. **Why the points of order two.** The argument needs three sums with pairwise disjoint poles whose differences are already known to correspond; Theorem 81 supplies that for the points of order two. For a general pair of corresponding directions the same steps give D = (λ − 1)·(a flat solution) with a constant λ that need not be 1, in agreement with the control of v81. *[Wrong; corrected in v84, see the note at the top: λ = 1 for every pair of corresponding directions.]*
 4. **Status of the picture.** Theorems 80 to 82 turn Observations D1, D2 of v81 into theorems. What is still not derived is the last sentence of v81 §0 item 4: that the law of the pair exchanges the sums g₋₁ and g_R.
 
 ---
@@ -93,7 +93,7 @@ with e_P, e_Q for the directions (ν_k, ν_l) and (μ_k, μ_l). As functions of 
 
 1. **What the proof rests on.** The integrals enter three times: through their difference equations (Proposition Q (i)), through Theorem 64 at the two points a = ½, ½ + x (in Lemma P50), and through Theorem 81 at the same two points, which rests on Theorems 66, 67. Everything else is the theory of the two equations: their Borel sums, their flat solutions and Lemma U0.
 2. **The other side of F(z) for general z.** This open item of v55, v72–v80 is now settled in the following sense: F° is a meromorphic function of z that solves the functional equation of F at 1/q, has the divergent series of F and of the other half as expansions (on the lattice of Theorem 76), equals the functions of v72 at z = −1, −q, and satisfies the formula of Theorem Z for all z with the corresponding function U° of the pair. U° at the two lattice points is the solution of slowest growth of v67 (Theorem 80).
-3. **General directions.** For directions (μ, ν), (μ′, ν′) with u ≡ v·x the same argument gives D′ − D = (λ − 1)(f_μ − f_μ′) with a constant λ; nothing forces λ = 1, and the control of v81 shows λ ≠ 1 in general.
+3. **General directions.** For directions (μ, ν), (μ′, ν′) with u ≡ v·x the same argument gives D′ − D = (λ − 1)(f_μ − f_μ′) with a constant λ; nothing forces λ = 1, and the control of v81 shows λ ≠ 1 in general. *[Wrong; corrected in v84: the control of v81 used the inverse direction, which does not satisfy u ≡ v·x. For corresponding directions the identity of Theorem 81 holds as well, so λ = 1 and the duality holds for every direction (Theorem 83 of v84).]*
 
 ---
 

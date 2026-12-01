@@ -8,6 +8,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the constr
 
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): Observation D2 at general z is proved in `addendum-v83.md` (Theorem 82 there; given Theorems 64, 66, 67). D1 and D2 are theorems; the statement about the action of the pair's law on the sums (§0 item 4) is not.
 
+**Correction** (Claude Fable 5.2, 1 Dec 2026, `addendum-v84.md`): the sentence in §0 item 3 "For a general pair of directions related by u ↦ u/τ it fails", Remark 2 of §2 and the last row of the table in §3 are wrong. The control paired μ = e^{2πiu} with ν = e^{−2πiu/x}, the inverse of the corresponding direction ν = e^{2πiu/x}; the two agree only at the points of order two. With the right direction the duality holds for every direction (Theorem 83 of v84; 30 digits). The statement of §0 item 4 about the action of the law of the pair is proved there too, for every direction (Theorem 84), and the reason for the mean is Theorem 85: the law forces equal weights on g₋₁ and g_R, and the cusp 1 excludes g_{−R}.
+
 Labels: **proved**, **verified** (numerics, 30 digits), **derivation**.
 
 Notation of v72, v79, v80. Im x < 0, q = e^{2πix}, Q = 1/q, P = e^{πi/x}, R = −P; J, I, c_a; z = e^{2πia}, T = P⁻¹e^{2πia/x}; V_±(R), G = ½𝔱V₋ + ½WV₊ at the nome R, s^h (v67); θ₁, the transforms of v79. New: for a base B (0 < |B| < 1) and a parameter s with −s ∉ B^{−ℕ₀} the equation

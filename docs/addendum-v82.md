@@ -6,6 +6,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: proofs of 
 
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): Observation D2 at general z, left open in §3, is proved in `addendum-v83.md` (Theorem 82 there), by a different route from the one sketched in §3: the difference equations of the integrals (Proposition Q (i) of v30), Lemma U0 of v31 and Theorem 81, with the observation that the three differences are equal and have disjoint poles.
 
+**Later remark** (Claude Fable 5.2, 1 Dec 2026): `addendum-v84.md` writes ε(ν) of Theorem 80 as [½S_B(−1) + ½S_B(R) − S_B(ν)]/(Π²J_B³) with S_B(ν) = Σ_n νBⁿ/(1 − νBⁿ)² (Lemma P52 there), proves the identity of Theorem 81 for every pair of corresponding directions, and with it the duality for every direction (Theorem 83). The points of order two are not special for the duality (against the expectation in §0 item 4 and §3); they are special for the law of the pair (Theorems 84, 85 there).
+
 Labels: **proved**, **proved, given …**, **verified** (numerics, 30 digits), **classical**.
 
 Notation of v76–v81. A base B and a parameter s as in v81; J_B = (B;B)∞; j(x) = j(x; B); θ₁(x) = j(−x); m(x, q, z) as in v64; T_B(z) = j(z; B)/j(−z; B); c_B = J_B³/(4ψ(B)²), 𝔪(B) = m(1, B, −1), so m(1, B, −z) = 𝔪(B) − c_B·T_B(z)² (Theorem 74 (b)). The sums g_ν(z) = z⁻¹H_ν(1/z) of Theorem 78. For the lattice z = −B^{−n}:
