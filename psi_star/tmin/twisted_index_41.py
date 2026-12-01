@@ -49,6 +49,13 @@ if __name__ == "__main__":
             lhs = (kappa + X/(1 + X))*X**(-2*c); rhs = ((kappa + 1)*X**kappa + kappa*X**(kappa - 1))*X**(1 - 2*c)/e
             assert abs(lhs - rhs) < 1e-30
         print(f"   kappa = {kappa}, c = {nstr(c, 2)}: checked at all roots;  product over the roots of H X^(-2c) = {nstr(chop(fprod((kappa + X/(1 + X))*X**(-2*c) for X in polyroots([1, 1] + [0]*(kappa - 1) + [-e]))), 12)}")
+    print("the examples printed in arXiv:1909.11612 (as read): Bethe equation in z, w = 2 e^(-2 S_1); here z = -1/X, w = -+ H X^-2")
+    for name, P, w, k in (("4_1(5): z^4 + z - 1, w = (3z - 4)/z^2; printed indices 0, 4, -1, 65, -97 for g = 0..4", [1, 0, 0, 1, -1], lambda z: (3*z - 4)/z**2, 3),
+                          ("Weeks: z^3 - z + 1, w = (2z - 3)/z; printed w^3 - 3 w^2 - 23 = 0", [1, 0, -1, 1], lambda z: (2*z - 3)/z, 2)):
+        zs = polyroots(P); ws = [w(z) for z in zs]; Xs = [-1/z for z in zs]
+        print("   " + name)
+        print("      sum of w^(g-1), g = 0, 1, 2, 3, 4:", ", ".join(nstr(chop(fsum(x**(g - 1) for x in ws)), 12) for g in range(5)), ";  product of the w:", nstr(chop(fprod(ws)), 12))
+        print("      X = -1/z solves X^kappa (1 + X) = 1:", nstr(max(abs(X**k*(1 + X) - 1) for X in Xs), 3), ";  max | |w| - |H X^-2| | =", nstr(max(abs(abs(w(z)) - abs((k + X/(1 + X))/X**2)) for z, X in zip(zs, Xs)), 3))
     if len(sys.argv) > 1 and sys.argv[1] == "snappy":
         from torsion_gluing import closed_tau
         for p in (5, 6, 7):

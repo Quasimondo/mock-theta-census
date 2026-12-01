@@ -31,6 +31,13 @@ the one-loop term is the derivative of the saddle polynomial: P = X^(kappa+1) + 
    kappa = 1, c = 0.5: checked at all roots;  product over the roots of H X^(-2c) = 3.0
    kappa = 2, c = 1.0: checked at all roots;  product over the roots of H X^(-2c) = 23.0
    kappa = 3, c = 1.0: checked at all roots;  product over the roots of H X^(-2c) = 283.0
+the examples printed in arXiv:1909.11612 (as read): Bethe equation in z, w = 2 e^(-2 S_1); here z = -1/X, w = -+ H X^-2
+   4_1(5): z^4 + z - 1, w = (3z - 4)/z^2; printed indices 0, 4, -1, 65, -97 for g = 0..4
+      sum of w^(g-1), g = 0, 1, 2, 3, 4: 0.0, 4.0, -1.0, 65.0, -97.0 ;  product of the w: 283.0
+      X = -1/z solves X^kappa (1 + X) = 1: 5.74e-41 ;  max | |w| - |H X^-2| | = 1.38e-40
+   Weeks: z^3 - z + 1, w = (2z - 3)/z; printed w^3 - 3 w^2 - 23 = 0
+      sum of w^(g-1), g = 0, 1, 2, 3, 4: 0.0, 3.0, 3.0, 9.0, 96.0 ;  product of the w: 23.0
+      X = -1/z solves X^kappa (1 + X) = 1: 2.3e-41 ;  max | |w| - |H X^-2| | = 9.18e-41
    gluing equations, m004(5,1): tau = -1.9053809827-0.5689947597j;  A-polynomial, geometric character: (-1.9053809827 + 0.56899475971j)
    gluing equations, m004(6,1): tau = -4.3083541456-1.9963708535j;  A-polynomial, geometric character: (-4.3083541456 + 1.9963708535j)
    gluing equations, m004(7,1): tau = -7.1807474908-4.2723131532j;  A-polynomial, geometric character: (-7.1807474908 + 4.2723131532j)
