@@ -6,6 +6,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the two n
 
 *Later remark (v72).* Remark 2 of §3 and open item 2 of §5 are treated in `addendum-v72.md`: the cusp 1 is the point Q = 0 of the law of ψ₁\*, ψ₀\* below the axis, and W(−P) = (2/κ₊)·[X(Q) − n₊(x)] with an explicit power series X and a component n₊ of two kernel integrals (Observations S3, E there; verified, not proved). W is not q_w^{−1/40} times a power series in q_w: the quotient W·e^{−π²/(20ε)} has an expansion in powers of ε, 1 − 0.350ε + … times the constant.
 
+*Later remark (v74).* The constant √2ϕ/5^{1/4} of Remark 1 in §3 is proved in `addendum-v74.md` (Theorem 69 (a), given the theorems on the integrals), together with the complete asymptotic series W(−e^{−ε}) ~ (√2ϕ/5^{1/4})e^{π²/(20ε)}(1 + (3/5 − 17√5/40)ε + …), whose coefficients lie in ℚ(√5).
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified**, **derivation** (an argument that is not made rigorous), **classical**.
 
 Notation of v57, v64, v66, v67. ε > 0 and R = e^{−ε} or R = −e^{−ε}; so ε = log(1/|R|). ϕ = (√5 − 1)/2. For R = e^{−ε}: u = iε/π, P = e^{−π²/ε}, c(u) = (π/ε)^{1/2}, ρ₊ = −(π/ε)^{1/2}·e^{−ε/6}·e^{π²/(6ε)}. s₀(R) = −Σ_{n≥0} ε_n·R^{−n(n+1)/2}·Σ_{m>n} R^{m²}/(R²;R²)_m with the signs ε = (+, +, −, −) of period 4; 𝔪(q) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4(−q;q)²∞(q;q)∞); W = s₀ + (−R;R²)∞·𝔪(−R) (v67); ω(q) = Σ q^{2n(n+1)}/(q;q²)²_{n+1}; φ₀(r) = Σ r^{n²}(−r;r²)ₙ, φ₁(r) = Σ r^{(n+1)²}(−r;r²)ₙ. N₂(u) = √2·∫_ℝ e^{2πiux²}·cosh(πx)/cosh(2πx) dx (v66). Li₂ is the dilogarithm. c, C, κ are positive constants, not the same at each place.
