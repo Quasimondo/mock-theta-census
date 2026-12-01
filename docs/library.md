@@ -38,6 +38,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | arXiv:2112.13482 | Fable, v63, v64 (page reader): the Lambert series (AL) of μ, used by Theorem 48 | (AL) checked to q³⁰⁰ by Fable and Opus |
 | S. Garoufalidis, D. Zagier, *Knots and their related q-series*, SIGMA 19 (2023) 082, arXiv:2304.09377 | Opus, 30 Nov: §2–§4 (PDF from Mario); `psi_star/knot/README.md` | the 4₁ series G₀, G₁ and descendants; ψ₁\*, ψ₀\*, f₁\*, f₀\* are not in their span within the tested space (Laurent-polynomial coefficients of degree ≤ 4, at q and q², eta prefactors) |
 | S. Garoufalidis, R. Kashaev, *From state integrals to q-series*, arXiv:1304.2705 | Opus, 30 Nov: §1 (Theorem 1.1, Corollary 1.7, 1.8) (PDF from Mario); `psi_star/knot/README.md` | the factorization of I_{A,B} = ∫Φ_b^B e^{−Aπix²}; for 4₁ the series g, G = GZ's G₀, G₁; used to argue that m003 shares them |
+| S. Garoufalidis, J. Gu, M. Mariño, *Peacock patterns and resurgence in complex Chern–Simons theory*, arXiv:2012.00062 | Opus, 1 Dec: §1.4 (Conj. 3, 4), §3.1 (4₁ at u = 0) (PDF from Mario); `psi_star/resurgence/README.md` | Stokes matrix bilinear in the dual blocks, diagonal entry = rotated 3D index; used for the T_min test (W·J·Wᵀ = index matrix) |
 | L. Wang, *Parity of coefficients of mock theta functions*, arXiv:2007.03664 | Opus: §5 read online for `related-arithmetic.md` §4 | not uploaded; arXiv is open |
 
 ## 2. Wanted
