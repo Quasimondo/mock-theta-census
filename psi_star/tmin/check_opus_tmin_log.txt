@@ -1,0 +1,20 @@
+1. Poincare sphere: 1 + psi0(zeta) against xi (xi - 1) W(xi^s), xi = zeta^-2
+   s = +1: max |1 + psi0(zeta) - xi(xi-1) W(xi^s)| over 94 roots (orders 4..30) = 7.6e-28
+   s = -1: max |1 + psi0(zeta) - xi(xi-1) W(xi^s)| over 94 roots (orders 4..30) = 7.6e+00
+2. T4: h(z) = zq h(zq) + zq^2 h(zq^2)
+   |h(z) - zq h(zq) - zq^2 h(zq^2)| = 2e-29
+   |h(z) - zq h(zq) - zq^2 h(zq^2)| = 3e-31
+   R(q) - H(q) = 2e-31,  R(1) - G(q) = 2e-31
+4. (2/sqrt5) sin(pi/5) = 0.5257311121191336  e^-0.642965 = 0.5257313174898958
+3. SnapPy:
+   m007(3,1): volume 1.01494160641  H1 Z/3 + Z/6
+   m007(3, 1): volume 1.01494160641, cs 0
+   m003(-3, 1): volume 0.94270736278, cs 0.06004306668
+   m003(-2, 3): volume 0.98136882889, cs 0.077038180264
+   L5a1(-6,1)(-3,2) (the Whitehead filling of [GTY]) isometric to m007(3,1): True
+   geodesic length 0.831442945529311 - 1.945530759503639*I: 2cosh(l/2) = 1.2247448714-0.7071067812j
+   geodesic length 0.831442945529311 + 1.945530759503636*I: 2cosh(l/2) = 1.2247448714+0.7071067812j
+   geodesic length 0.862554627662062 - 2.680673187849126*I: 2cosh(l/2) = 0.5000000000-0.8660254038j
+   geodesic length 0.862554627662061 + 2.680673187849122*I: 2cosh(l/2) = 0.5000000000+0.8660254038j
+   geodesic length 1.316957896924819 + 3.141592653589792*I: 2cosh(l/2) = 0.0000000000+1.4142135624j
+   e^{-i pi/3} = (0.5-0.8660254037844386j)

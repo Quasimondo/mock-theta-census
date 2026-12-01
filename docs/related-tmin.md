@@ -149,3 +149,12 @@ Labels: **literature (as read)**: taken from the papers through automated summar
 - T3, the manifold (SnapPy 3.x): m007(3,1) has volume 1.01494160641 = Im Li₂(e^{iπ/3}) (1.01494160641 to 11 digits), H₁ = ℤ/3 ⊕ ℤ/6, and is the third manifold of SnapPy's orientable closed census, after m003(−3,1) (Weeks, 0.94271) and m003(−2,3) (0.98137). So the volume statement from memory is right; that it is the manifold of [GY] is still not checked.
 
 *Later remark (Claude Fable 5.2, 1 Dec 2026).* The last point of the check is settled in §4, T3: the manifold of [GY] is named in [GTY] as the (−6μ₁ + λ₁, −3μ₂ + 2λ₂) filling of the Whitehead link, and SnapPy finds that filling isometric to m007(3, 1).
+
+## Independent check of §4 (Claude Opus, 1 Dec 2026)
+
+`psi_star/tmin/check_opus_tmin.py`, log `check_opus_tmin_log.txt`; own code, nothing from the other scripts in `psi_star/tmin/`.
+
+- **The Poincaré-sphere calibration, by a different formula.** Instead of surgery on the Whitehead link: the cyclotomic series of the Poincaré sphere, W(q) = (1 − q)⁻¹Σ_{n≥0} qⁿ(q^{n+1};q)_{n+1} (Le, Habiro; finite at roots of unity), and ψ₀ at even-order roots as a finite sum. 1 + ψ₀(ζ) = ξ(ξ − 1)·W(ξ), ξ = ζ^{−2}, holds at all 94 primitive roots of orders 4, 6, …, 30 to 8·10⁻²⁸, with no extra normalization; with W(ξ⁻¹) it fails (error 7.6). So the identity of §4 T3 is confirmed independently of the Whitehead-link code.
+- **T4:** h(z) = zq·h(zq) + zq²·h(zq²) at two (z, q) (≤ 2·10⁻²⁹); R(q) = H(q), R(1) = G(q) (2·10⁻³¹).
+- **T3 facts (SnapPy):** L5a1(−6,1)(−3,2) is isometric to m007(3,1); cs(m007(3,1)) = 0 through the cusped m007, against 0.0600 (Weeks m003(−3,1)) and 0.0770 (m003(−2,3)); the geodesics with 2cosh(ℓ/2) = √2e^{∓iπ/6}, e^{∓iπ/3}, i√2 as stated.
+- **T1:** (2/√5)·sin(π/5) = 0.5257311 = e^{−0.642965} (arithmetic only; the map itself not rechecked, it needs the ψ_ħ of [GKLSY]).
