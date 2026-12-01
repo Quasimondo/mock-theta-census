@@ -2,6 +2,8 @@
 
 Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: Observation D2 of `addendum-v81.md` at general z, left open in v82. Done (Theorem 82). The proof does not use the route sketched in v82 §3 (the law of the Appell–Lerch sums). It uses three things that were already in the repository: the two difference equations of the kernel and state integrals below the axis (Proposition Q (i) of v30), the fact that a solution of the homogeneous equation that is holomorphic for all z ≠ 0 vanishes (Lemma U0 of v31), and the duality at the two points of v72 (Theorem 81). The idea: for each of the three pairs of directions the difference D of the two sides is a meromorphic solution of the homogeneous equation; the three differences are equal; and their possible poles lie on three disjoint sets. So D has no poles, and vanishes. Scripts and output are in `psi_star/v83/`.
 
+**Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v83/check_v83.py`, own code; the q-Borel sums of `psi_star/v82/check_v79_82.py`; nothing from `general_z.py`; a spot check, 30 digits). Lemma P51 (i) at generic x, q, z₀, z₁ (2·10⁻³⁰); n_Q and n_P solve the homogeneous equations (E_{Q,1}), (E_{B,R}) at two z (≤ 6·10⁻³¹); Lemma P51 (ii) for both families, f_μ − f_μ′ = e_Q·n_Q and g_ν − g_ν′ = e_P·n_P, with the sums built from their q-Borel transforms, at two z and generic directions (≤ 3·10⁻³⁰). Not checked: Lemmas P49, P50 and Theorem 82 itself (they need the integrals J, I below the axis).
+
 Not yet checked by the second instance.
 
 Labels: **proved**, **proved, given …**, **verified** (numerics, 30 digits), **classical**.
