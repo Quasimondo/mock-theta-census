@@ -12,6 +12,7 @@ Usage:
     python3 run2.py --workers 4 --stage A  # one stage only
     python3 run2.py --bench                # time a few probes and estimate the total run time
     python3 run2.py --workers 4 --retry    # also redo earlier errors/timeouts
+    python3 run2.py --workers 4 --retry --tlim 5400   # the same with a longer time limit per probe (seconds)
     python3 run2.py --workers 4 --old-eval # use the original sum2.py evaluator instead of sum2_fast.py
 
 Within a stage the roots are run in order of increasing m (cheap first), and as soon as a function
@@ -42,6 +43,9 @@ STAGES = {
 }
 REPS = {r["id"]: r for r in json.load(open("cands2.json"))}
 RETRY = "--retry" in sys.argv
+if "--tlim" in sys.argv:                     # override the time limit (seconds per probe) of every stage, e.g. for a --retry pass
+    _t = int(sys.argv[sys.argv.index("--tlim") + 1])
+    STAGES = {k: (v[0], _t) for k, v in STAGES.items()}
 
 LIMITS = (120, 600, 1800)
 RDEN = 500  # largest denominator accepted as a 'rational' kappa for the R class
