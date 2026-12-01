@@ -1,0 +1,7 @@
+Vol3: P = X**2 + X + 1; H X^(-2c) - P'(X) X^(1-2c)/e = 0 mod P: True; one-loop term = -2*X - 1
+   norm over the roots = 3; its minimal polynomial (w = term): [1, 0, 3]; power sums sum w^(g-1), g = 0..4: [0, 2, 0, -6, 0]
+Weeks: P = X**3 + X**2 - 1; H X^(-2c) - P'(X) X^(1-2c)/e = 0 mod P: True; one-loop term = 3*X + 2
+   norm over the roots = 23; its minimal polynomial (w = term): [1, -3, 0, -23]; power sums sum w^(g-1), g = 0..4: [0, 3, 3, 9, 96]
+Thurston: P = X**4 + X**3 - 1; H X^(-2c) - P'(X) X^(1-2c)/e = 0 mod P: True; one-loop term = X*(4*X + 3)
+   norm over the roots = 283; its minimal polynomial (w = term): [1, -1, -32, 0, 283]; power sums sum w^(g-1), g = 0..4: [0, 4, 1, 65, 97]
+Weeks: tau = (3X + 2)/2 at the complex root of X^3 + X^2 - 1: [(2.132316499370063+0j), (-0.3161582496850315-1.1172926499295954j), (-0.3161582496850315+1.1172926499295954j)]
