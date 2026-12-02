@@ -93,3 +93,17 @@ All 84 probes finished, with no errors and no time limits hit. Every cell is Q (
 
 - **d1151, the control, behaves as predicted.** In stages A–C its exact cells (E, κ = 1/24) are exactly the roots of even order (2, 4, 6, 8, 10, 12, 14), and its bounded cells are the roots of odd order (1, 3, 5, 7). The orders 9, 11, 13 are odd, and all its cells there are Q. So its mock pattern, "exact at even order, bounded at odd order", holds at 33 roots.
 - **The five quantum-type functions stay bounded at all 33 roots** (19 + 14). The verdict "quantum type" is not an artefact of the orders that A–C skipped.
+
+## The shifted reduction test (2 Dec 2026; `../reduce_shifted.py 4000`, log `reduce_shifted_log.txt`)
+
+- **Basis.**
+  - The pieces of bilateral Appell–Lerch sums in the form they actually take: half sums q^d·Σ_{n≥n₀} (±1)ⁿq^{(An²+cn)/2}/(1 ∓ q^{kn+a}), with A ≤ 6, step k ≤ 4, a from −k+1 to k, c from −A to 2A, and shifts d = 0, 1, 2.
+  - The geometric pieces q^d/(1 ∓ q^a).
+  - The partial theta functions and the 31 known series.
+
+  That is 8,905 columns of rank 3,349. The test is exact on 4,001 coefficients, with python-flint and the same 15 multipliers as before.
+- **Controls: all four found.** Third-order f and φ (multiplier (q;q)), ω ((q²;q²)), and the second-order A(q) (j(q²;q⁴)), which the unshifted test had missed.
+- **Result: unchanged.** The same 8 of 274 reduce, all with multiplier 1 (d292, d351, d352, d409, d1130, d2341, d2463, d2587). The other 266 add 260 independent directions.
+- **So none of the 266 is an eta or theta quotient times a combination of Appell–Lerch sums of these shapes, partial theta functions and the known series.**
+
+**A correction to the two earlier tests.** `series2.py`, used by `reduce.py` and `reduce_wide.py`, stopped its loops too early for forms with a negative cross term b. For such a form the minimum over n at fixed m lies inside the range, not at n = 0, so terms with large m and small exponent were missed. That made the highest coefficients wrong for those functions. Fixed in `series2.py` on 2 Dec; the fixed series agree between truncations at q¹⁵⁰ and q³⁰⁰ for all 274. `reduce_shifted.py` computes the series afresh with the corrected loops and checks them against the fixed `series2.py`. It confirms the earlier conclusions (8 reducible, the rest not), so the logs of `reduce.py` and `reduce_wide.py` stand as records but are superseded by this one. The census classification itself (`probe.py`, `sum2_fast.py`) bounds the double sum by a scan of the whole rectangle and was not affected.

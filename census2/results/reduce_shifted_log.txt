@@ -1,0 +1,42 @@
+274 census series to q^4000 (379 s)
+self-check against series2.py to q^200 on 40 functions: mismatches []
+basis: 8905 columns (31 known, 2958 new pieces x 3 shifts) (452 s)
+rank of the basis: 3349 on 4001 coefficients (479 s)
+  rref rows listed (484 s)
+  pivots and Rm (485 s)
+  multipliers ... (485 s)
+  controls built (573 s)
+  after multiplier 1: 8 targets found (576 s)
+control third-order f: found with multiplier (q;q)
+control third-order phi: found with multiplier (q;q)
+  after multiplier (q;q): 8 targets found (578 s)
+  after multiplier (q;q)^2: 8 targets found (581 s)
+  after multiplier (q;q)^3: 8 targets found (583 s)
+control third-order omega: found with multiplier (q2;q2)
+  after multiplier (q2;q2): 8 targets found (586 s)
+  after multiplier (q;q2): 8 targets found (588 s)
+  after multiplier (q;q2)^2: 8 targets found (591 s)
+  after multiplier (-q;q): 8 targets found (594 s)
+  after multiplier (-q;q)^2: 8 targets found (597 s)
+  after multiplier theta4: 8 targets found (599 s)
+  after multiplier psi(q): 8 targets found (601 s)
+control second-order A: found with multiplier j(q2;q4)
+  after multiplier j(q2;q4): 8 targets found (604 s)
+  after multiplier (q;q)(q2;q2): 8 targets found (607 s)
+  after multiplier (q4;q4): 8 targets found (609 s)
+  after multiplier (q3;q3): 8 targets found (612 s)
+targets in the span for some multiplier: 8 of 274
+  by multiplier: {'1': 8}
+    292 1 Σ (−1)^m q^((1m²+2mn+2n²+1m+2n)/2) · 1/(q)_m · 1/(q)_n
+    351 1 Σ (−1)^m q^((1m²+2mn+2n²+3m+0n)/2) · 1/(q)_m · 1/(q)_n
+    352 1 Σ (−1)^m q^((2m²+2mn+1n²+4m+1n)/2) · 1/(q)_m · 1/(q)_n
+    409 1 Σ (−1)^m q^((1m²+2mn+2n²+3m+4n)/2) · 1/(q)_m · 1/(q)_n
+    1130 1 Σ (−1)^m q^((2m²+2mn+1n²+4m+3n)/2) · 1/(q)_m · 1/(q)_n
+    2341 1 Σ (−1)^m q^((2m²+4mn+3n²+0m+1n)/2) · 1/(q)_m · 1/(q)_n
+    2463 1 Σ (−1)^m q^((2m²+4mn+3n²+2m+3n)/2) · 1/(q)_m · 1/(q)_n
+    2587 1 Σ (−1)^m q^((2m²+4mn+3n²+4m+5n)/2) · 1/(q)_m · 1/(q)_n
+the other 266 add 260 independent directions (multiplier 1) (641 s)
+
+real	10m42.023s
+user	10m34.924s
+sys	0m3.019s

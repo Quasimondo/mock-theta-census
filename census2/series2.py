@@ -26,12 +26,14 @@ def run(M):
     def S(r):
         a, b, c, d, e = r['a'], r['b'], r['c'], r['d'], r['e']
         s = np.zeros(M + 1, dtype=np.int64)
-        for m in range(0, 200):
-            if (a*m*m + d*m)//2 - 0 > 3*M and m > 3: break
-            for n in range(0, 200):
+        for m in range(0, 2000):
+            nv = max(0.0, -(2*b*m + e)/(2*c))
+            exmin = min(a*m*m + 2*b*m*k + c*k*k + d*m + e*k for k in (int(nv), int(nv) + 1))
+            if exmin > 2*M + 10 and m > 3: break
+            for n in range(0, 2000):
                 ex2 = a*m*m + 2*b*m*n + c*n*n + d*m + e*n
                 if ex2 > 2*M:
-                    if n > 2 and ex2 > 2*M + 10: break
+                    if n > nv + 1 and ex2 > 2*M + 10: break
                     continue
                 if ex2 < 0: raise ValueError('negative exponent')
                 ex = ex2//2
