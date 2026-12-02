@@ -1,0 +1,6 @@
+
+(d) M6: radial limits of Ghat^(1), Ghat^(2), Ghat^(3) at Q = zeta e^{-eps} against the member at q = 1/zeta (finite sum)
+   zeta = e(0/1), z = (0.7 - 0.4j), target (1.0 + 0.0j): G1: |lim - target| 1.3e+18 (|G| at the smallest eps 1.17e+17); G2: |lim - target| 3.8e-7 (|G| at the smallest eps 0.994); G3: |lim - target| 1.3e+18 (|G| at the smallest eps 1.17e+17) [140 s]
+   zeta = e(0/1), z = (0.825 + 0.565j), target (1.0 + 0.0j): G1: |lim - target| 8.2e+16 (|G| at the smallest eps 7.51e+15); G2: |lim - target| 7.8e-7 (|G| at the smallest eps 0.993); G3: |lim - target| 8.2e+16 (|G| at the smallest eps 7.51e+15) [282 s]
+   zeta = e(0/1), z = (-0.5 + 0.3j), target (1.0 + 0.0j): G1: |lim - target| 1.4e-6 (|G| at the smallest eps 1.0); G2: |lim - target| 1.4e-6 (|G| at the smallest eps 1.0); G3: |lim - target| 1.4e-6 (|G| at the smallest eps 1.0) [425 s]
+   zeta = e(0/1), z = (2.0 + 0.5j), target (1.0 + 0.0j): G1: |lim - target| 2.8e+28 (|G| at the smallest eps 2.6e+27); G2: |lim - target| 3.4e-6 (|G| at the smallest eps 0.983); G3: |lim - target| 2.8e+28 (|G| at the smallest eps 2.6e+27) [566 s]

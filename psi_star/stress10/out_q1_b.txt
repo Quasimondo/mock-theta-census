@@ -1,0 +1,13 @@
+
+(b) R = O/(c0 e^{E/w}) - S A(P) - kappa e^{-8 pi^2/(5w)} S^s B(P), exact A, B, kappa = -i sign(arg w); 120 digits.
+    columns: |w|; |P|; size of the extra term |e^{-8pi^2/(5w)}|; truncation of S (smallest term); |R|
+   arg w = +1.4500: 1/40: |P| 5e-42, extra 9e-34, trunc 3e-68, |R| 2.1e-68; 1/60: |P| 1e-62, extra 3e-50, trunc 2e-89, |R| 1.7e-89; 1/80: |P| 2e-83, extra 8e-67, trunc 2e-104, |R| 1.9e-104; 1/100: |P| 5e-104, extra 2e-83, trunc 5e-116, |R| 4.5e-116 [0 s]
+   arg w = +1.5000: 1/40: |P| 6e-25, extra 4e-20, trunc 3e-68, |R| 2.1e-68; 1/60: |P| 4e-37, extra 8e-30, trunc 2e-89, |R| 1.8e-89; 1/80: |P| 3e-49, extra 2e-39, trunc 2e-104, |R| 1.9e-104; 1/100: |P| 2e-61, extra 3e-49, trunc 5e-116, |R| 4.6e-116 [0 s]
+   arg w = +1.5300: 1/40: |P| 1e-14, extra 6e-12, trunc 3e-68, |R| 2.1e-68; 1/60: |P| 1e-21, extra 2e-17, trunc 2e-89, |R| 1.8e-89; 1/80: |P| 1e-28, extra 4e-23, trunc 2e-104, |R| 1.9e-104; 1/100: |P| 1e-35, extra 1e-28, trunc 5e-116, |R| 4.6e-116 [0 s]
+   arg w = +1.5500: 1/40: |P| 7e-08, extra 2e-06, trunc 3e-68, |R| 2.2e-68; 1/60: |P| 2e-11, extra 3e-09, trunc 2e-89, |R| 1.8e-89; 1/80: |P| 5e-15, extra 4e-12, trunc 2e-104, |R| 1.9e-104; 1/100: |P| 1e-18, extra 5e-15, trunc 5e-116, |R| 4.6e-116 [1 s]
+   arg w = +1.5600: 1/40: |P| 2e-04, extra 1e-03, trunc 3e-68, |R| 2.2e-68; 1/60: |P| 3e-06, extra 4e-05, trunc 2e-89, |R| 1.8e-89; 1/80: |P| 4e-08, extra 1e-06, trunc 2e-104, |R| 1.9e-104; 1/100: |P| 6e-10, extra 4e-08, trunc 5e-116, |R| 4.6e-116 [1 s]
+   arg w = +1.5655: 1/40: |P| 2e-02, extra 4e-02, trunc 3e-68, |R| 2.1e-68; 1/60: |P| 2e-03, extra 7e-03, trunc 2e-89, |R| 1.8e-89; 1/80: |P| 2e-04, extra 1e-03, trunc 2e-104, |R| 1.9e-104; 1/100: |P| 3e-05, extra 2e-04, trunc 5e-116, |R| 4.6e-116 [2 s]
+   arg w = -1.4500: 1/40: |P| 5e-42, extra 9e-34, trunc 3e-68, |R| 2.1e-68; 1/60: |P| 1e-62, extra 3e-50, trunc 2e-89, |R| 1.7e-89; 1/80: |P| 2e-83, extra 8e-67, trunc 2e-104, |R| 1.9e-104; 1/100: |P| 5e-104, extra 2e-83, trunc 5e-116, |R| 4.5e-116 [3 s]
+   arg w = -1.5000: 1/40: |P| 6e-25, extra 4e-20, trunc 3e-68, |R| 2.1e-68; 1/60: |P| 4e-37, extra 8e-30, trunc 2e-89, |R| 1.8e-89; 1/80: |P| 3e-49, extra 2e-39, trunc 2e-104, |R| 1.9e-104; 1/100: |P| 2e-61, extra 3e-49, trunc 5e-116, |R| 4.6e-116 [3 s]
+   arg w = -1.5500: 1/40: |P| 7e-08, extra 2e-06, trunc 3e-68, |R| 2.2e-68; 1/60: |P| 2e-11, extra 3e-09, trunc 2e-89, |R| 1.8e-89; 1/80: |P| 5e-15, extra 4e-12, trunc 2e-104, |R| 1.9e-104; 1/100: |P| 1e-18, extra 5e-15, trunc 5e-116, |R| 4.6e-116 [3 s]
+   arg w = -1.5655: 1/40: |P| 2e-02, extra 4e-02, trunc 3e-68, |R| 2.1e-68; 1/60: |P| 2e-03, extra 7e-03, trunc 2e-89, |R| 1.8e-89; 1/80: |P| 2e-04, extra 1e-03, trunc 2e-104, |R| 1.9e-104; 1/100: |P| 3e-05, extra 2e-04, trunc 5e-116, |R| 4.6e-116 [4 s]

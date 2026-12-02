@@ -1,0 +1,5 @@
+(a) Theorem 86 (b), (c) and the rule on the lattice z = -Q^k, |k| <= 6, at Q = 0.3 e^{0.7i} and Q = -0.42 + 0.1i (60 digits)
+   Q = (0.2295 + 0.1933j): (b) 1.9e-62, 1.9e-61; Theta_r relation along the lattice 8.0e-62; (c) the equation of G at 1/Q for k = -6 .. 6: 1.1e-45
+      Ghat(-Q^k), k = -2 .. 2: (-0.066583151 - 0.093800149j), (-0.12981799 + 0.028806747j), (0.11630509 + 0.1996923j), (0.61458672 + 0.1525199j), (1.0047633 + 0.045917914j)
+   Q = (-0.42 + 0.1j): (b) 3.1e-61, 1.9e-61; Theta_r relation along the lattice 3.9e-62; (c) the equation of G at 1/Q for k = -6 .. 6: 1.2e-49
+      Ghat(-Q^k), k = -2 .. 2: (-0.29819202 + 0.13783871j), (0.29950555 - 0.067600028j), (-0.050219919 - 0.052417855j), (0.33910224 + 0.044056569j), (1.0966087 - 0.067824319j)

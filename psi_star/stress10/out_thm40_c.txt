@@ -1,0 +1,8 @@
+Theorem 40 (v59) against N of the sign twist from (i) round 4's quadrature and (ii) my Theorems 37, 38; Lemma P13 against
+mu(1/2; tau) by quadrature; 30 digits. Columns: |R|, |P|; |N40 - N|/|N| for (i) and (ii); |mu - H0(tau) + i c H0(-1/tau)|/|mu|
+   tau = (12.0 - 0.5j)  |R| 0.208 |P| 0.989: Theorem 40: quad: (skipped, |tau| > 5), thm37/38: 2.18e-30; Lemma P13: 5.27e-28 (|mu| 1.43e-01) [243 s]
+   tau = (-12.0 - 0.4j) |R| 0.285 |P| 0.991: Theorem 40: quad: (skipped, |tau| > 5), thm37/38: 3.28e-30; Lemma P13: 7.56e-28 (|mu| 1.43e-01) [254 s]
+   tau = (15.0 - 0.3j)  |R| 0.390 |P| 0.996: Theorem 40: quad: (skipped, |tau| > 5), thm37/38: 9.02e-30; Lemma P13: 7.8e-27 (|mu| 1.28e-01) [386 s]
+   tau = (-20.0 - 0.5j) |R| 0.208 |P| 0.996: Theorem 40: quad: (skipped, |tau| > 5), thm37/38: 4.5e-30; Lemma P13: 5.95e-25 (|mu| 1.11e-01) [586 s]
+   tau = (8.0 - 1.0j)   |R| 0.043 |P| 0.953: Theorem 40: quad: (skipped, |tau| > 5), thm37/38: 2.43e-30; Lemma P13: 9.93e-30 (|mu| 1.72e-01) [73 s]
+   tau = (11.0 - 0.15j) |R| 0.624 |P| 0.996: Theorem 40: quad: (skipped, |tau| > 5), thm37/38: 4.02e-29; Lemma P13: 3.84e-28 (|mu| 1.49e-01) [549 s]

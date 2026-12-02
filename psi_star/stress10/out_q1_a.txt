@@ -1,0 +1,5 @@
+(a) S and S^s on the real axis: Chebyshev fits of degree D on w in [1/t1, 1/t2] at high precision (round 5's rayfit)
+   O: c_0 - sqrt(2/sqrt5) = (-2.62e-186 + 0.0j); c_1/c_0 + sqrt5/40 = (1.54e-181 + 0.0j); c_2/c_0 - 69/3200 = (-4.22e-177 + 0.0j) [8 s]
+   G(-1): its constant c^s_0 = (0.945741609003175813301696119887 + 0.0j); c^s_0 - sqrt(2/sqrt5) = (3.62e-155 + 0.0j) [19 s]
+   S^s_j against (-1)^j S_j (relative): j=1: 2.6e-149, j=2: 1.3e-144, j=3: 3.4e-140, j=5: 2.8e-132, j=10: 2.9e-115, j=20: 1.1e-87, j=30: 2.8e-65, j=40: 1.6e-46, j=50: 9.4e-31, j=60: 1.1e-17
+   so S^s(w) = S(-w): the odd coefficients are in sqrt5 Q, the even ones in Q, and sigma flips the odd ones

@@ -1,0 +1,17 @@
+(a) Theorem 87 at Q = 0.21 + 0.13i and Q = -0.35 + 0.3i (30 digits). (a): Theta_d(zeta) - zeta Q^{-3/4} Theta_d(zeta Q^{-1/2}) - 1;
+    (b): Theta_d(zeta) + zeta^{-1} Q^{1/4} + zeta^{-2} Theta_{1/d}(1/zeta); (c): Ttilde_d against the Nahm sum with Appell-Lerch weights;
+    the equation of Ghat_d at general z; next to the poles z = -d^{-2} Q^{1/2} (1 + 1e-9); d next to B = Q^{1/2} (d = B (1 + 1e-8))
+   Q = (0.21 + 0.13j):
+      d = (-1.0 + 0.0j): (a) 7.9e-31 (b) 9.5e-31 (c) 2.8e-31; equation 2.7e-30, 6.0e-30, 2.9e-22
+      d = (0.4 + 0.9j): (a) 5.0e-31 (b) 6.1e-31 (c) 1.6e-31; equation 1.1e-30, 4.4e-30, 4.0e-22
+      d = (-0.09738 + 0.6982j): (a) 1.1e-30 (b) 4.5e-31 (c) 4.5e-31; equation 6.0e-31, 6.9e-30, 4.1e-22
+      d = (0.478 + 0.136j): (a) 4.9e-30 (b) 1.9e-24 (c) 1.2e-30; equation 1.0e-30, 1.1e-30, 2.1e-23
+      d = (1.7 - 0.6j): (a) 2.3e-30 (b) 1.5e-30 (c) 1.8e-31; equation 8.2e-30, 1.5e-30, 2.1e-22
+      Ghat^(1) = Ghat^(2) = Ghat^(3) on z = -Q^k, k = -1, 0, 1: 6.3e-31 [15 s]
+   Q = (-0.35 + 0.3j):
+      d = (-1.0 + 0.0j): (a) 1.9e-30 (b) 2.8e-30 (c) 4.5e-31; equation 6.0e-30, 4.7e-30, 7.8e-22
+      d = (0.4 + 0.9j): (a) 1.1e-30 (b) 1.8e-30 (c) 5.0e-31; equation 2.5e-30, 4.9e-30, 2.6e-22
+      d = (-0.4708 + 0.6762j): (a) 8.0e-31 (b) 4.0e-30 (c) 4.1e-31; equation 3.6e-30, 5.8e-30, 1.0e-30
+      d = (0.2356 + 0.6368j): (a) 7.1e-31 (b) 7.5e-26 (c) 3.3e-31; equation 7.4e-31, 8.1e-31, 7.7e-23
+      d = (1.7 - 0.6j): (a) 2.4e-30 (b) 1.8e-30 (c) 9.8e-31; equation 8.4e-30, 1.3e-29, 2.7e-22
+      Ghat^(1) = Ghat^(2) = Ghat^(3) on z = -Q^k, k = -1, 0, 1: 1.9e-30 [40 s]
