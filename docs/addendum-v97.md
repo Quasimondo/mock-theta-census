@@ -2,7 +2,7 @@
 
 Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the two observations of `addendum-v85.md` that were still open after v96. Both follow from the period function of v95. M1 needs neither the state integrals nor Theorem 103; M3 is M1 together with Theorem 103 and the three-term relation. Scripts and output are in `psi_star/v97/`.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v97/check_v97.py`, own code from the text; nothing from `limits.py`). Theorem 104 with Lemma P76 at x₀ = 0, 1/2, 1/3, −2/5, 3/4: F on the vertical lines x₀ ± it (q-series above, cone sums below, both exact to q¹⁷⁰⁰⁰⁰), extrapolated to t = 0 by polynomial fits on t ∈ [t_max/2, t_max], t_max = 0.004/k², against the finite sums: from above 1.2·10⁻¹⁰ … 7·10⁻¹⁰, from below 2·10⁻⁸ … 10⁻⁷, each within the difference of two node sets. Theorem 105 at x₀ = 0 for k = 1, 2, −2, with u_k evaluated from the double sums of Theorem 94 (b) of v92 (not through the three-term relation): limits 1 to 5·10⁻⁹ … 1.3·10⁻⁸; the recurrence of the finite sums used in its proof at ξ = e(1/5), e(2/7), k = −6 … 8 (10⁻²⁹). Lemmas P75, P76 and the induction of Theorem 104 read (they are short); not checked: Remark 3 (the L-values).
 
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics to the stated accuracy), **literature (read)**.
 
