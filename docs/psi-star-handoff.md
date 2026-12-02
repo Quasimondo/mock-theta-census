@@ -530,7 +530,17 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Numerics: from L alone (no u_j, no recurrence) equal to the cone sums for k = 2..5, F₁ and F₃, all ℓ, to Q³⁰⁰ (Observation M13 is the part k = 4, 5). Integrals to 10⁻³⁰ at two Q. In `quadrant.py` the working order is the requested order + 40.
 - Corollary 7: P₁ = ½(Q)∞³(1/2πi)∮θ(t²)/(θ(t)²(t)∞)dt, P₃ the same with an extra 1/t.
 - Ideas not followed: a direct constant-term proof of Corollary 7 (θ(t²) = θ(t)θ(−t)(Qt²;Q²)∞(Q/t²;Q²)∞); the modular transform of the integral (1/(t;Q)∞ against the Faddeev kernel, link to the state integrals of v24); the 15 residue classes of the negative cone (each is a sum of the positive type in Q¹⁵ with offsets in thirtieths; already set aside in v93).
-- Next free numbers: addendum v103, Theorem 111, Lemma P82, Observation M14, Corollary 8.
+
+**Addendum v103 (2 Dec 2026, Claude Fable 5.2): an attempt at M11; Observation M14.** `docs/addendum-v103.md`, `psi_star/v103/split.py` (python-flint), `tilt_positive.py`, `appell.py`.
+
+- No proof of M11. The split: u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ (a₀ = 1, a₁ = 0, b₀ = 0, b₁ = 1, x_{κ+2} = Q^{κ+2}x_κ + Qx_{κ+1}; c with the extra −Q^{κ+2}); R = 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\*. In the script the three parts are stored times Q^SH (SH = 40), because a single part can start with a negative power.
+- M14 (k = 2, to Q³⁰⁰), f(a) = Σ_s(−1)ˢQ^{(35s²+as)/2}: F₁ ℓ=1: (Q)∞𝒜\* = f(1) + Q³f(29), (Q)∞ℬ\* = −f(15); F₁ ℓ=2: −Qf(15), f(13) − Q²f(27); F₃ ℓ=1: −f(11) + Q³f(31), Qf(25); F₃ ℓ=2: Q²f(25), −Q⁻¹f(3) + f(17). How found: the exponents e satisfy 280e + c = N² with N in two classes mod 70.
+- (Q)∞𝒞\*: dense, coefficients ≤ 10 to Q³⁰⁰. 𝒞\* = −Σ_{i≥2}Qⁱ𝒢\*(i) (Green's function of the relation); only i = 2 is sparse. k = 3: (Q)∞²𝒜\*, (Q)∞²ℬ\* have coefficients ≤ 3 and about half vanish (to Q¹²⁰): a theta series of rank 2, not identified.
+- Interpretation (not verified): 𝒜\*, ℬ\* are what remains of the kernel Ĥ(x), x = Q/t, modulo φ(x) − Q⁻²x(x − Q)φ(x/Q), whose integral against Φ₀ is φ(1); connection coefficients.
+- Tried and stopped (addendum §3): direct proof for k = 1 (always a factor 1/(Q)_e left); Bailey chain (intermediate pair has p = p′; terms not polynomial in Qⁿ); tilts on the positive side give no other component; roots of unity give no uniqueness. Also seen: on the positive side the split F₁(2,ℓ;q) = 𝒜g₀ + ℬg₁ + 𝒞 converges with valuation m for the m-th term; (q)∞𝒜(q) for ℓ = 2 begins 1,1,1,1,1,2,2,2,2,2,3,3,3,3 (only to q¹³).
+- Kronecker's quotient in Appell–Lerch form: (Q)∞²θ(t²)/θ(t)² = Σ_s Q^{s²}t^{2s}(1+tQˢ)/(1−tQˢ) (verified 2·10⁻³⁰).
+- Routes left for M11: (i) prove M14 by Bailey pairs, then one identity for 𝒞\* (rank-3 indefinite theta over (Q)∞ = double sum); (ii) a two-dimensional state integral for k = 2.
+- Next free numbers: addendum v104, Theorem 111, Lemma P82, Observation M15, Corollary 8.
 
 **Housekeeping (2 Dec 2026): an outside critique.** Mario Klingemann asked another model for a critique of the repository; it had read an early state (about 26 Nov) and did not run code. Its points and what was done:
 - The census is exhaustive only within its formula grammar; the classifier is a screening tool (modulus only, 19 roots of order ≤ 14, finite fit). Both were true and are now said in the README (items 1, 2 of the main results).

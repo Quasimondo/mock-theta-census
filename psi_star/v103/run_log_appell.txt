@@ -1,0 +1,1 @@
+Appell-Lerch form, 2 values of Q, 4 values of t: max relative error 2.36e-30

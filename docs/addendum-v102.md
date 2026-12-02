@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: test the i
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v103.md` tries to prove M11 in the form of Theorem 110 (c) and does not succeed (open item 1 of §5). It finds that for k = 2 the rule splits into theta quotients of modulus 35 times u₀ and u₋₁, plus a remainder (Observation M14 there).
+
 Labels: **proved**, **verified** (exact power series to the stated order, or numerically to the stated error), **derivation**, **classical (from memory)**.
 
 Notation of v99 to v101: 0 < |Q| < 1; p = 2k + 3, p′ = 2k + 1; N_a^−(Q) the series of negative coefficients of the component (α, β); P₁, P₃ the cone sums of k = 1; u_j = Ĝ(−Qʲ), j ∈ ℤ, the lattice values of the member y = q at 1/q (Theorem 94 (b) of v92; u₀ = −P₁ and u₋₁ = −Q·P₃ by Theorem 103 of v96; u_j = 1 − Q^{j−1}u_{j−1} + Q^{j−2}u_{j−2}). [A; B] is the Gaussian binomial in Q, (x)ₙ = (x;Q)ₙ, 1/(Q)ₙ = 0 for n < 0, θ(x) = (x;Q)∞(Q/x;Q)∞. R_{k,ℓ}, R^{(3)}_{k,ℓ}, e₀, e₀′, c_i, c = c_{k−1}, m = n_{k−1}, χ_r as in v101 §1.

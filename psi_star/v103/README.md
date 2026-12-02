@@ -1,0 +1,12 @@
+# psi_star/v103
+
+Scripts of `docs/addendum-v103.md`.
+
+- `split.py [order] [3]` — exact power series (python-flint). The rule of v101 with u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ, split into 𝒜\*, ℬ\*, 𝒞\*.
+  - A: 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\* against the cone sums, k = 2.
+  - B: Observation M14, the eight theta series of modulus 35.
+  - D: the remainder split by the steps of the three-term relation.
+  - C (with a second argument): k = 3, statistics of (Q)∞𝒜\*, (Q)∞²𝒜\* and so on.
+- `run_log.txt` — complete output of `python3 split.py 300`. `run_log_k3.txt` — of `python3 split.py 120 3` (parts A, B, D at order 120 and part C).
+- `tilt_positive.py [k]` — the tilted series on the positive side against the positive cone sums of all components (a negative result). `run_log_tilt.txt` — output for k = 2 and k = 3.
+- `appell.py` — the Appell–Lerch form of (Q)∞²θ(t²)/θ(t)² (mpmath). `run_log_appell.txt`.
