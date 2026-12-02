@@ -1,0 +1,5 @@
+Thm 94 (a): C(zeta) against the double sum: 4.14e-41   (|C| = 0.47)
+Thm 94 (b) at k = 0: G^(-1) = M/2: 4.38e-41   C(1) = -(M + D)/2: 4.14e-41
+Thm 95 (i) at Q1, (ii)-(iv) at Q, against M: ['6.97e-43', '0.0', '4.48e-41', '5.41e-41']  sum of w_m - 1: 9.19e-41
+Thm 96: F(1) = M: 0.0   F(xQ) = Q x^2 F(x) + Q x (Q)[1/(1/x;Q) - 1/(xQ;Q)]: 1.28e-40
+Observation M8 exactly to Q^500: 2P = -M: True
