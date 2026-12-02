@@ -73,7 +73,19 @@ As the order grows, the pole moves onto the axis at 8π² = 78.96, and its const
 
 **The control at the same singularity.** [GGM] (61) gives −9 for 4₁ at 8π² (S⁺₁₁ − 1 = −8q − 9q² + 18q³ + …). The same script on the 300-coefficient 4₁ file gives −11.4, −11.5 at +8π² and +9.5, +9.6 at −8π² ([140/140], [149/149]). That is 25 % and 6 % off, in a case where the integer is known. So at 8π² this method is good to roughly ±25 %. It confirms the integer only together with the expected pattern: the sign, a size near 2 (not 1 or 3), and the opposite constant on the other side.
 
-**So ψ₁\*'s self Stokes constants at 2π², 4π², 6π², 8π² are 0, −1, +2, −2.** These are the first four coefficients of Ind(0, −1) − 1 = −p² + 2p³ − 2p⁴ + … of T_min, all as [GGM] Conjecture 4 predicts. The values are in the same normalisation as GGM's (61), which the 4₁ control reproduces (−8, −9). They are not the coefficients of log Ind, which would give −5/2 at 8π².
+**The control with 450 coefficients** (`coeffs_41_450.json`, run by Mario Klingemann; log `tower_roots_41_450_log.txt`; [224/224] is numerically singular at 320 digits):
+
+| [M/M] | 4₁ at +4π² | 4₁ at +8π² | 4₁ at −8π² |
+|---|---|---|---|
+| 180 | −8.049 | −11.45 + 0.90i | +10.01 + 2.28i |
+| 200 | −8.052 | −11.41 + 1.08i | +9.74 + 2.21i |
+| 210 | −8.038 | −13.23 + 0.20i | +8.92 + 2.06i |
+
+At 4π² the control is good to 0.5 %. At 8π² it does not tighten: more coefficients leave 4₁'s value at about −11.4, not −9. So the method has a bias at 8π² that more coefficients do not remove.
+
+A plausible source, not proved: a pole at 2ω on the Borel plane also receives the term of the singularity at ω continued through its own logarithm. That term is ±½·S_ω², depending on the sheet (log(1 − ξ/ω) = ±iπ at ξ = 2ω), and a Padé approximant mixes the two sheets. For 4₁ it is ±½·64 = ±32 around −9, and −11.4 means a 7 % imbalance. For ψ₁\* it is ±½·1 around −2, and the same imbalance gives −2.04, which is what is seen (−2.03, −2.06). If this is right, ψ₁\*'s −2 is far less exposed than 4₁'s −9, because its first constant is −1, not −8. But the control can then no longer calibrate the 8π² value. A clean test would subtract the continued 4π² singularity explicitly before reading off 8π².
+
+**So ψ₁\*'s self Stokes constants at 2π², 4π², 6π², 8π² are 0, −1, +2, −2** (the last with the caveat of the control just above). These are the first four coefficients of Ind(0, −1) − 1 = −p² + 2p³ − 2p⁴ + … of T_min, all as [GGM] Conjecture 4 predicts. The values are in the same normalisation as GGM's (61), which the 4₁ control reproduces (−8, −9). They are not the coefficients of log Ind, which would give −5/2 at 8π².
 
 ### The 4₁ control at 300 coefficients (run by Mario Klingemann locally; `coeffs_41_300.json`; `tower_41_300_log.txt`)
 
