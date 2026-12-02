@@ -1,0 +1,7 @@
+
+(e2) z = 1 at eps = 0.0025 .. 0.0003125: max |G(1; q)| on |q| = e^{-eps}, arg q in [20 eps, 60 eps]; the value at the maximum
+    recomputed at 40 digits; local slopes d log max / d(1/eps)
+   eps = 0.0025000: max 7391.58 (mpmath 7391.58) at arg q/eps = 37.12; eps log max = 0.0223
+   eps = 0.0012500: max 2.15752e+06 (mpmath 2.15752e+06) at arg q/eps = 38.70; eps log max = 0.0182; slope 0.0142
+   eps = 0.0006250: max 9.51405e+10 (mpmath 9.51405e+10) at arg q/eps = 39.58; eps log max = 0.0158; slope 0.0134
+   eps = 0.0003125: max 9.42449e+19 (mpmath 9.42449e+19) at arg q/eps = 40.04; eps log max = 0.0144; slope 0.0129

@@ -1,0 +1,2 @@
+
+(c) the golden saddle of O to order 120 (exact, sexact.py): primes in f: [2, 5]; in f(h)f(-h): [2, 5] [3 s]

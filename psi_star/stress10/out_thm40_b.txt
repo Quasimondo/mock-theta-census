@@ -1,0 +1,6 @@
+Theorem 40 (v59) against N of the sign twist from (i) round 4's quadrature and (ii) my Theorems 37, 38; Lemma P13 against
+mu(1/2; tau) by quadrature; 24 digits. Columns: |R|, |P|; |N40 - N|/|N| for (i) and (ii); |mu - H0(tau) + i c H0(-1/tau)|/|mu|
+   tau = (0.5 - 0.05j)  |R| 0.855 |P| 0.537: Theorem 40: quad: 1.5e-24, thm37/38: 1.21e-24; Lemma P13: 9.95e-23 (|mu| 4.32e-01) [21 s]
+   tau = (-0.5 - 0.1j)  |R| 0.730 |P| 0.299: Theorem 40: quad: 2.05e-25, thm37/38: 2.89e-25; Lemma P13: 3.38e-24 (|mu| 4.25e-01) [84 s]
+   tau = (1.5 - 0.06j)  |R| 0.828 |P| 0.920: Theorem 40: quad: 8.89e-24, thm37/38: 2.88e-24; Lemma P13: 2.24e-22 (|mu| 3.39e-01) [57 s]
+   tau = (-2.0 - 0.15j) |R| 0.624 |P| 0.889: Theorem 40: quad: 2.23e-24, thm37/38: 1.58e-24; Lemma P13: 1.44e-21 (|mu| 3.07e-01) [607 s]

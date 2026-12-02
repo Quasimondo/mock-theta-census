@@ -1,0 +1,1 @@
+exact S to w^120 in 2386 s; S_1 = -1/40 sqrt5, S_2 = 69/3200, S_3 = -1669/384000 sqrt5, S_4 = 155187/20480000; parity: even coefficients rational, odd in sqrt5 Q: True

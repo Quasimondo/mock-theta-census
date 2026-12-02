@@ -1,0 +1,10 @@
+(W3) against Zwegers 2001, Theorem 3.6 (as printed in arXiv:1003.4433, Theorem 4.1, with its definitions of G_1, G_2, G_3); 25 digits
+   (1) S-law |H(-1/tau)/sqrt(-i tau) - rho3 H(tau)|/|H| and (2) T-law |H(tau+1) - T H(tau)|/|H|, H = F - G, with G as printed,
+       and (1'), (2') with the sign of G_3 reversed; (3) v54's N3 (round 6's quadrature) against G(tau) - (-i tau)^{-1/2} rho3 G(-1/tau)
+       for both signs; (4) v54's (W3) from the q-series
+   tau = (0.3 + 0.9j) G as printed: (1) (2) (3) = 1.79 1.06 0.874;  G_3 reversed: (1') (2') (3') = 3.79e-26 6.27e-26 1.85e-26;  (4) 7.69e-27
+   tau = (-0.2 + 1.1j) G as printed: (1) (2) (3) = 1.52 0.706 0.869;  G_3 reversed: (1') (2') (3') = 3.37e-26 4.5e-26 2.65e-26;  (4) 3.17e-26
+   tau = (0.0 + 1.0j) G as printed: (1) (2) (3) = 1.79 0.938 0.877;  G_3 reversed: (1') (2') (3') = 7.65e-26 5.45e-26 2.72e-26;  (4) 8.37e-27
+   tau = (0.45 + 0.7j) G as printed: (1) (2) (3) = 1.43 1.08 0.867;  G_3 reversed: (1') (2') (3') = 1.16e-25 4.41e-26 4.69e-26;  (4) 2.72e-26
+   tau = (0.1 + 0.45j) G as printed: (1) (2) (3) = 0.572 0.665 0.823;  G_3 reversed: (1') (2') (3') = 1.73e-26 3.48e-26 2.15e-26;  (4) 2.59e-26
+   tau = (-0.6 + 0.5j) G as printed: (1) (2) (3) = 0.986 1.03 0.865;  G_3 reversed: (1') (2') (3') = 8.04e-26 4.84e-26 6.71e-26;  (4) 2.94e-26

@@ -1,0 +1,2 @@
+Theorem 33 below the negative real axis (digits per point: the loss near the axis is cancellation, see the 20-digit run in the report). N by T (Theorem 38) and Q (quadrature along b L*); P by round 6's (the second routes Q and P at the validation point only)
+period integral (P) and by Lemma P3 (L); K = round 4's kernel integrals where they converge (validation rows)

@@ -1,0 +1,6 @@
+
+(e) z = 1 and z = -1: max |G(z; q)| on |q| = e^{-eps} (grid of 4001 arguments, refined around the maximum)
+   eps = 0.0200: z = +1: max 16.95 at arg q/2pi = 0.0912 (arg q/eps = 28.6); z = -1: max 8.448 at arg q/2pi = 0.2291 (arg q/eps = 72.0); eps log max(z=1) = 0.0566
+   eps = 0.0100: z = +1: max 49.88 at arg q/2pi = 0.0485 (arg q/eps = 30.5); z = -1: max 12.6 at arg q/2pi = 0.2172 (arg q/eps = 136.5); eps log max(z=1) = 0.0391
+   eps = 0.0050: z = +1: max 316.4 at arg q/2pi = 0.0278 (arg q/eps = 34.9); z = -1: max 17.85 at arg q/2pi = 0.1854 (arg q/eps = 233.0); eps log max(z=1) = 0.0288
+   eps = 0.0025: z = +1: max 7392 at arg q/2pi = 0.0148 (arg q/eps = 37.1); z = -1: max 25.71 at arg q/2pi = 0.1041 (arg q/eps = 261.7); eps log max(z=1) = 0.0223

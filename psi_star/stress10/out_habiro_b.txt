@@ -1,0 +1,30 @@
+
+(b) traces of f(h)f(-h) for f_s = sum s^k q^{k^2}/(q;q)_k over all saddles and all primitive N-th roots s, to order 16
+    (the field Q(x), x a root of the norm of s x^2 + x - 1; Tr over Q(x) sums over all pairs (s, x)); controls Tr f, Tr f^2
+   N =  2: degree 2 (irreducible: True), discriminant of the field poly {3: 1, -1: 1}; Norm(1 + 4s) = -3 = {3: 1, -1: 1}
+      Tr f(h)f(-h): [3];  controls Tr f: [2, 3, 5, 7, 11, 13, 17], Tr f^2: [2, 3, 5, 7, 11, 13, 17] [0 s]
+      Tr f(h)f(-h) = 2, 0, -2/27, 2/27, 10/243, -38/243 + ...
+   N =  3: degree 4 (irreducible: True), discriminant of the field poly {3: 2, 13: 1}; Norm(1 + 4s) = 13 = {13: 1}
+      Tr f(h)f(-h): [13];  controls Tr f: [2, 3, 5, 7, 11, 13, 17], Tr f^2: [2, 3, 5, 7, 11, 13, 17] [3 s]
+      Tr f(h)f(-h) = 4, 0, 108/2197, -108/2197, 78411/4826809, 80454/4826809 + ...
+   N =  4: degree 4 (irreducible: True), discriminant of the field poly {2: 4, 17: 1}; Norm(1 + 4s) = 17 = {17: 1}
+      Tr f(h)f(-h): [17];  controls Tr f: [2, 3, 5, 7, 11, 13, 17], Tr f^2: [2, 3, 5, 7, 11, 13, 17] [5 s]
+      Tr f(h)f(-h) = 4, 0, 198/4913, -198/4913, 1218782/24137569, -1464790/24137569 + ...
+   N =  6: degree 4 (irreducible: True), discriminant of the field poly {3: 3, 7: 1}; Norm(1 + 4s) = 21 = {3: 1, 7: 1}
+      Tr f(h)f(-h): [3, 7];  controls Tr f: [2, 3, 5, 7, 11, 13, 17], Tr f^2: [2, 3, 5, 7, 11, 13, 17] [8 s]
+      Tr f(h)f(-h) = 4, 0, 6/343, -6/343, 3329/151263, -4012/151263 + ...
+   N =  5: degree 8 (irreducible: True), discriminant of the field poly {5: 7, 41: 1}; Norm(1 + 4s) = 205 = {5: 1, 41: 1}
+      Tr f(h)f(-h): [5, 41];  controls Tr f: [2, 3, 5, 7, 11, 13, 17, 41], Tr f^2: [2, 3, 5, 7, 11, 13, 17, 41] [18 s]
+      Tr f(h)f(-h) = 8, 0, 1152/68921, -1152/68921, -2134348663/23750521205, 4665682286/23750521205 + ...
+   N =  8: degree 8 (irreducible: True), discriminant of the field poly {2: 16, 257: 1}; Norm(1 + 4s) = 257 = {257: 1}
+      Tr f(h)f(-h): [257];  controls Tr f: [2, 3, 5, 7, 11, 13, 17, 257], Tr f^2: [2, 3, 5, 7, 11, 13, 17, 257] [28 s]
+      Tr f(h)f(-h) = 8, 0, 554112/16974593, -554112/16974593, -17528634119660/288136807515649, 44463093915736/288136807515649 + ...
+   N = 10: degree 8 (irreducible: True), discriminant of the field poly {5: 6, 11: 1, 31: 1}; Norm(1 + 4s) = 341 = {11: 1, 31: 1}
+      Tr f(h)f(-h): [11, 31];  controls Tr f: [2, 3, 5, 7, 11, 13, 17, 31], Tr f^2: [2, 3, 5, 7, 11, 13, 17, 31] [38 s]
+      Tr f(h)f(-h) = 8, 0, 2268846/39651821, -2268846/39651821, 8067165755455/142933355328731, -7955797377404/142933355328731 + ...
+   N = 12: degree 8 (irreducible: True), discriminant of the field poly {2: 8, 3: 4, 241: 1}; Norm(1 + 4s) = 241 = {241: 1}
+      Tr f(h)f(-h): [241];  controls Tr f: [2, 3, 5, 7, 11, 13, 17, 241], Tr f^2: [2, 3, 5, 7, 11, 13, 17, 241] [48 s]
+      Tr f(h)f(-h) = 8, 0, -460422/13997521, 460422/13997521, -25159992091118/195930594145441, 43875217568374/195930594145441 + ...
+   N =  7: degree 12 (irreducible: True), discriminant of the field poly {7: 10, 29: 1, 113: 1}; Norm(1 + 4s) = 3277 = {29: 1, 113: 1}
+      Tr f(h)f(-h): [29, 113];  controls Tr f: [2, 3, 5, 7, 11, 13, 17, 29, 113], Tr f^2: [2, 3, 5, 7, 11, 13, 17, 29, 113] [72 s]
+      Tr f(h)f(-h) = 12, 0, 105219072/35190814933, -105219072/35190814933, -65469783681891326416/1238393455648655794489, 134642312253956655008/1238393455648655794489 + ...
