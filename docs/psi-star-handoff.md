@@ -427,8 +427,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Proof: D = difference. L₋₁D = 0 in z; D(rd, z) = D(d, z); poles only on 𝓛 = {μz ∈ −Q^ℤ} after two cancellations: at d = 1 by Lemma P65 (R_{Q^{1/2}} = ½J[Hi(−ζ)/j_r(−ζQ^{−1/4}) + Hi(ζ)/j_r(ζQ^{−1/4})], Laurent coefficients in ζ², Euler) with the residue 1/j(x;q) of m(x, q, d) at d = 1; at μ = 1 by Res R_μ = n/J, Res K₁ = (z∂_z + λ(−z))n/J and λ_r(±r^{−1/2}) = 1. Lemma P66: such a D is 0 (on d²rz = −w: d²D̃(d) = −(w/(rQ))D̃(rd) + (w/(rQ²))D̃(r²d), Laurent coefficients c_k = (w/(rQ))r^{k+2}(rᵏ − 1)c_{k+2}).
 - Lemma P64: R_μ = −μΨ(μ, μz)/(θ₁(μz)(μ;Q)∞), Ψ(μ, w) = Σ_{m∈ℤ}(μ;Q)_mQ^{m(m+1)/2}wᵐ.
 - Consequences: M5 proved; M4 proved given Theorem 89; [λ_r(d) − λ_r(−d)]R_μ = Ĝ_d − Ĝ_{−d}.
-- Idea not tried: Lemma P66 (direction as a second variable) for the comparison of two directions in Theorems 82, 83, 89.
+- Idea not tried: Lemma P66 (direction as a second variable) for the comparison of two directions in Theorems 82, 83, 89. [Tried in v91.]
 - Open: the other side of 𝒢(z; q) off the lattice; M1–M3 of v85.
+
+**Addendum v91 (2 Dec 2026; the direction as a second variable for the family).** `docs/addendum-v91.md`, script `psi_star/v91/two_variables.py` (25 digits, 1 minute). Not in the consolidated document (one sentence in 11.7 item 12). Not yet checked by the second instance.
+- Lemma P67: D(α, a) meromorphic with poles only on α + a ∈ ½ + ℤ + xℤ, elliptic in α (ℤ + xℤ), period 1 in a, L_E·D = 0, −E ∉ Q^ℤ ⟹ D = 0 (on a = c − α: μD̃(μ) = (C/Q)D̃(Qμ) + (EC/Q²)D̃(Q²μ), c_{k−1} = CQ^{k−1}(1 + EQ^{k−1})c_k).
+- Theorem 93: D = f_μ − Φ_y[g_ν] has all this except simple poles on α ∈ ℤ + xℤ with Res_{α=0}D = (2πi)⁻¹[n_Q/(−E;Q)∞ − x𝒦_y[n_P]/(w̃P;P²)∞]. So Theorem 89 ⟺ 𝒦_y[n_P] = κ_y n_Q, κ_y = (w̃P;P²)∞/(x(−E;Q)∞); κ₀ = (P;P²)∞/(2x(−Q;Q)∞) agrees with Lemma P50 by the laws of η.
+- Verdict: a second, shorter proof of steps 2–4 of Theorem 89, but with the constant as input; Theorem 64 is not removed. Proposition W: for |E| > 1, U = Σ r_k/(z − CQᵏ) with r_k = z_k(r_{k−1} + Er_{k−2}), Σ r_k = 0 solves L_E·U = 0 (single-spiral solutions exist), so the residue cannot be removed by the equation and the poles alone.
+- Open: 𝒦_y[n_P] ∝ n_Q without the lattice points needs the growth of the state integral along a + xℤ (what Theorem 64 uses).
 
 **Housekeeping (1 Dec 2026): sections in `docs/zfamily-theorems-v1.md`.** At the suggestion of the second instance. No part was renumbered and no text of the addenda changed.
 - `assemble_zfamily.py`: an entry `("sec", number, title, intro)` in a part's list of blocks starts a numbered section; in a part with sections the inherited headings are demoted by two levels instead of one, and the part begins with a linked list of its sections (anchors `sec-11-1` etc.).

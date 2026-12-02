@@ -6,6 +6,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the proof 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): §3 Remark 3 and §5 item 2 are tried in `addendum-v91.md`. The method works for the family (Lemma P67, Theorem 93) and gives a second proof of the comparison of directions in Theorem 89, with the constant of the image of the flat solution as an input; it does not remove Theorem 64.
+
 Labels: **proved**, **proved, given …**, **classical** (quoted from memory, checked numerically here), **verified** (numerics, 30 digits).
 
 Notation of v85, v86 and v89, at the base Q (the B of v89 is Q here): J = (Q;Q)∞, j(t) = j(t; Q), θ₁(x) = j(−x), λ(t) = t·(d/dt) log j(t; Q), L₋₁u = u − (z/Q)σu + (z/Q²)σ²u with (σu)(z) = u(z/Q), the flat solution n, the parts R_μ and K₁ of the sums at E = −1, and 𝒰_μ = K₁ − (z∂_z + λ(−μz) − λ(μ) + ½)·R_μ. From v86: z = −ζ², Hi(ζ) = Σ_{n≥0} (−ζ)ⁿQ^{(n²+2n)/4}/(Q;Q)ₙ, Θ_d(ζ) = m(−ζQ^{−1/4}, Q^{1/2}, d), and Ĝ_d = ½[Hi(−ζ)𝒯̂_d(ζ) + Hi(ζ)𝒯̂_d(−ζ)] with 𝒯̂_d = J·Θ_d − Tt. New: r = Q^{1/2}, j_r(t) = j(t; r), J_r = (r;r)∞, λ_r(t) = t·(d/dt) log j(t; r); and the bilateral series

@@ -1,0 +1,13 @@
+x = (0.3 - 0.6j)
+   c0 = (0.13 + 0.1j)    1. residue at mu = 1 (step 1e-10): 1.2e-10;   2. kappa_y against the closed form, relative: 1.6e-25
+   c0 = (-0.21 + 0.05j)  1. residue at mu = 1 (step 1e-10): 1.3e-10;   2. kappa_y against the closed form, relative: 3.3e-26
+   c0 = (0.0 + 0.0j)     1. residue at mu = 1 (step 1e-10): 8.6e-11;   2. kappa_y against the closed form, relative: 7.0e-26;   kappa_0 against Lemma P50: 0.0
+   c0 = (-0.15 + 0.3j)   1. residue at mu = 1 (step 1e-10): 1.6e-10;   2. kappa_y against the closed form, relative: 6.0e-26
+x = (-0.4 - 0.7j)
+   c0 = (0.13 + 0.1j)    1. residue at mu = 1 (step 1e-10): 1.3e-10;   2. kappa_y against the closed form, relative: 1.5e-25
+   c0 = (-0.21 + 0.05j)  1. residue at mu = 1 (step 1e-10): 1.3e-10;   2. kappa_y against the closed form, relative: 7.4e-26
+   c0 = (0.0 + 0.0j)     1. residue at mu = 1 (step 1e-10): 9.2e-11;   2. kappa_y against the closed form, relative: 7.3e-26;   kappa_0 against Lemma P50: 2.3e-26
+   c0 = (0.2 + 0.35j)    1. residue at mu = 1 (step 1e-10): 1.7e-10;   2. kappa_y against the closed form, relative: 1.8e-25
+3. a solution with poles on one spiral
+   |E| = 1.66, z = (0.7 - 0.4j):  U = (2.222887 + 8.5204076j),  L_E U = 2.6e-24,  sum r_k = 6.6e-26
+   |E| = 1.66, z = (-1.3 + 0.6j):  U = (-0.0010702315 - 0.05078095j),  L_E U = 1.9e-25,  sum r_k = 6.6e-26
