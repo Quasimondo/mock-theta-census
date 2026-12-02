@@ -1,0 +1,11 @@
+
+(c) Theorem 102 (a) above the axis: |G+(x) - x^{-1} N G+(-1/x) - psi(x)| (max norm), psi with B0' by Cauchy (r, M) = (0.02, 16)
+    and (0.05, 24); control: N replaced by its transpose-with-sign diag(1,-1) N diag(1,-1)
+   x = (0.3 + 0.8j) |x| = 0.85: 1.27e-27, 3.24e-31 (|psi| 0.555); control 0.35 [17 s]
+   x = (-0.45 + 1.1j) |x| = 1.19: 3.87e-29, 5.67e-31 (|psi| 0.672); control 0.369 [47 s]
+   x = (1.0 + 0.5j) |x| = 1.12: 3.11e-27, 9.33e-31 (|psi| 0.479); control 0.656 [69 s]
+   x = (-1.6 + 0.9j) |x| = 1.84: 3.07e-28, 3.69e-31 (|psi| 0.997); control 0.616 [224 s]
+   x = (0.12 + 0.27j) |x| = 0.30: 7.0e-23, 4.95e-27 (|psi| 0.798); control 0.101 [261 s]
+   x = (-0.2 + 0.22j) |x| = 0.30: 1.05e-21, 5.15e-25 (|psi| 1.12); control 0.201 [387 s]
+   x = (2.4 + 1.6j) |x| = 2.88: 1.27e-30, 2.51e-31 (|psi| 0.279); control 0.434 [410 s]
+   x = (-0.3 + 2.9j) |x| = 2.92: 8.49e-31, 1.09e-30 (|psi| 0.312); control 0.262 [435 s]

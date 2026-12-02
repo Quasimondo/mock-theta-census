@@ -1,0 +1,9 @@
+
+(c) u_a for a1 or a2 in 1/2 + Z, from the lattice definition (rho weights; phase e(B(r, b)) with b = (1/10, 1/6)), tau = (0.21 + 0.83j)
+   a = (1/2, 1/6): |Phi_{a,b}| = 1.77e-32 (largest term 0.0461)
+   a = (3/10, 1/2): |Phi_{a,b}| = 4.17e-32 (largest term 0.29)
+   a = (1/2, 1/2): |Phi_{a,b}| = 5.08e-32 (largest term 0.138)
+   a = (7/10, -1/2): |Phi_{a,b}| = 1.09e-31 (largest term 0.29)
+   a = (1/2, 5/6): |Phi_{a,b}| = 3.66e-32 (largest term 0.0461)
+   a = (3/10, 1/6): |Phi_{a,b}| = 0.407 (largest term 0.448)
+   a = (-1/10, 1/6): |Phi_{a,b}| = 1.17 (largest term 1.28)

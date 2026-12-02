@@ -1,0 +1,10 @@
+
+(b) Theorem 98 from the K0-series (40 digits; coefficients from G(-1;q), G(-q;q) and the double sums, to |m| < 70)
+    |U(-1/tau) - N U(tau)|/|U|, |U(tau+1) - D U(tau)|/|U|; control: negative halves with the other sign; N^2 - 1
+    |N^2 - 1| = 1.15e-41
+   tau = (0.0 + 1.0j) v = 1.000, v(-1/tau) = 1.000: S 3.75e-42, T 7.51e-42; control S 1.05 (|U| 1.53)
+   tau = (0.3 + 0.8j) v = 0.800, v(-1/tau) = 1.096: S 4.02e-41, T 4.72e-41; control S 1.05 (|U| 1.59)
+   tau = (-0.45 + 1.1j) v = 1.100, v(-1/tau) = 0.779: S 2.1e-41, T 1.73e-41; control S 1.05 (|U| 1.51)
+   tau = (0.25 + 0.6j) v = 0.600, v(-1/tau) = 1.420: S 2.55e-41, T 5.26e-42; control S 1.06 (|U| 1.64)
+   tau = (-0.6 + 0.8j) v = 0.800, v(-1/tau) = 0.800: S 2.63e-41, T 3.46e-41; control S 1.04 (|U| 1.59)
+   tau = (0.1 + 0.62j) v = 0.620, v(-1/tau) = 1.572: S 5.71e-41, T 9.25e-41; control S 1.07 (|U| 1.62)

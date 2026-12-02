@@ -1,0 +1,5 @@
+(a) exact series to Q^400 (coefficients of 2x the series, integers)
+   M8: 2 P1 (cone sum) against the double sum -(Q)_inf sum Q^{ab}/(Q)_{a+b-1}: mismatches [] [1 s]
+   M9: 2 P3 (cone sum) against -2 Q^{-1} Ghat(-1/Q) (v93 §1): mismatches []; 2P3 = [1, -2, -3, -2, -2, 0, -1, 2, 0, 2] ... [1 s]
+   j = 1, a = (3/10, 1/6): positive half against q^11/60 G(-q^0; q): 0 mismatches, 0 off-class, 0 missing; negative half against Q^-11/60 P1 (cone sums): 0 mismatches, 0 off-class, 0 missing (to |m| = 118) [1 s]
+   j = 3, a = (-1/10, 1/6): positive half against q^59/60 G(-q^1; q): 0 mismatches, 0 off-class, 0 missing; negative half against Q^1/60 P3 (cone sums): 0 mismatches, 0 off-class, 0 missing (to |m| = 118) [2 s]
