@@ -1100,7 +1100,7 @@ Check: check note, `psi_star/v96/check_v93_96.py`; 1 later remark. In the consol
 | Theorem 98 | proved, given | the T-relation: proved; the S-relation: proved, given (S) and Φ̂ = Φ of §1, which are quoted; verified to 10⁻³⁰ at three points |  |  |
 | Theorem 99 | proved, given | proved, given (A) and (B) of v94 §3 and Theorem 98 | Theorem 98 (v95) | a note at the top of v95 |
 | Lemma P74 | proved | proved from the definitions quoted in §1; the positive halves are literature |  |  |
-| Corollary 3 | proved, given | proved, given Theorem 98 and Lemma P71 of v94; verified to 2·10⁻¹⁵ | Theorem 98 (v95), Lemma P71 (v94) |  |
+| Corollary 3 | proved, given | proved, given Theorem 98 and Lemma P71 of v94; verified to 2·10⁻¹⁵ | Theorem 98 (v95), Lemma P71 (v94) | a note at the top of v95 |
 
 ### v96. addendum v96 (Observation M10 is a theorem, and so are the two period relations; with v94 and v95 this is a proof of M8 and M9, the closed forms for the negative halves of the two Maass forms of the member y = q, given the results it rests on)
 
