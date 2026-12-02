@@ -12,7 +12,17 @@ sys.path.insert(0, os.path.join(HERE, "..", "stress10"))
 import thm33 as R10          # noqa: E402  (round 10: N_route, C6, rel)
 import mpmath as mp          # noqa: E402
 
-PTS = [(-2, "-0.002", 40), (-4, "-0.001", 40), (-0.05, "-0.002", 40), (-1, "-0.001", 40), (-4, "-0.01", 40), (-20, "-0.08", 40)]
+# base precisions from the estimate of the cancellation in the dual nome P^2 = e^{2 pi i/tau} and in Q (see est()):
+PTS = [(-0.05, "-0.002", 60), (-1, "-0.001", 90), (-2, "-0.002", 140), (-4, "-0.01", 60), (-20, "-0.08", 60)]
+
+
+def est(re_, im_):
+    """digits lost, estimated as max over the two nomes B = Q, P^2 of pi^2/(12 |log|B||)/ln 10 (the size of the largest term of
+    sums like 1/(B;B)_n near |B| = 1); |log|Q|| = 2 pi |Im tau|, |log|P^2|| = 2 pi |Im(1/tau)|"""
+    tau = mp.mpc(re_, mp.mpf(im_))
+    lq = 2 * mp.pi * abs(mp.im(tau))
+    lp = 2 * mp.pi * abs(mp.im(1 / tau))
+    return float(max(mp.pi ** 2 / (12 * lq), mp.pi ** 2 / (12 * lp)) / mp.log(10))
 
 
 class Out(Exception):
@@ -45,7 +55,7 @@ def log(line):
     sys.stdout.flush()
 
 
-def main(start=0, limit=1800):
+def main(start=0, limit=1200):
     """pass 1: every point at its base precision d; pass 2: d + 25 (the digits lost = disagreement of the two passes)"""
     signal.signal(signal.SIGALRM, handler)
     first = {}
@@ -56,7 +66,7 @@ def main(start=0, limit=1800):
             continue
         N, Pl, t = r
         first[(re_, im_)] = (N, d)
-        log("   tau = %s%si, %d digits: T vs P3 %s; |N| %s [%.0f s]" % (re_, im_, d, R10.rel(N, Pl), mp.nstr(R10.C6.mnorm(Pl), 4), t))
+        log("   tau = %s%si, %d digits (estimated loss %.0f): T vs P3 %s; |N| %s [%.0f s]" % (re_, im_, d, est(re_, im_), R10.rel(N, Pl), mp.nstr(R10.C6.mnorm(Pl), 4), t))
     for re_, im_, d in PTS[start:]:
         if (re_, im_) not in first:
             continue

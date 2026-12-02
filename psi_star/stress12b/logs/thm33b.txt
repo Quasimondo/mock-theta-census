@@ -1,1 +1,8 @@
    tau = -2-0.002i: DROPPED after 1800 s (limit 1800 s); finished precisions: [40]
+   tau = -2-0.002i, 40 digits: T vs P3 5.45e+68; |N| 2.358 [861 s]
+   tau = -0.05-0.002i, 60 digits (estimated loss 28): T vs P3 2.49e-60; |N| 3.02 [23 s]
+   tau = -1-0.001i, 90 digits (estimated loss 57): T vs P3 8.76e+126; |N| 2.124 [1068 s]
+   tau = -2-0.002i, 140 digits: DROPPED after 1200 s
+   tau = -4-0.01i, 60 digits (estimated loss 91): T vs P3 1.12e-39; |N| 3.071 [883 s]
+   tau = -20-0.08i, 60 digits: DROPPED after 1200 s
+   tau = -0.05-0.002i, 85 digits: T vs P3 2.43e-85; T(60) vs T(85) 2.77e-60 [33 s]

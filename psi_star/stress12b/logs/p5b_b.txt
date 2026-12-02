@@ -1,3 +1,6 @@
 
 (b) near the cut of -1/x: 2 kappa c0 S [E - Y](-1/x) (Y on the straight segment, 64 and 256 pieces) against M by kernel
     integrals (graded adaptive quadrature); and the first sheet 2 kappa c0 S Pi(-1/x) (principal root) as control; 20 digits
+   x = (-0.3 - 0.05j) E - Y vs kernel: 9.1e-12 (64), 8.71e-14 (256); first sheet vs kernel 0.977; |M| 1.54 [938 s]
+   x = (-2.0 - 0.1j) kernel integrals: DROPPED after 1200 s (the dual nome |e^{-pi i x}| = 0.73 is close to 1 on the nearly flat lines)
+   x = (-0.5 - 0.01j): not attempted (stopped after the two points above; the same cost: admissible angles below 0.01)

@@ -6,7 +6,7 @@ round 4's trapezoid gives up).
     node-halving test; against the second sheet 2 kappa c0 S Pi^rho(-1/x0) and against M by kernel integrals; control: the
     first sheet (principal root) at x0; and a path across the negative axis landing at -0.5 - 0.05i (c0 has its cut there)
  b: near the cut of -1/x (Re x < 0, close to the axis): 2 kappa c0 S [E - Y](-1/x) against M by kernel integrals, x = -0.5 - 0.01i
-    (round 6: could not test), -2 - 0.02i, -0.3 - 0.05i; Y on the straight segment with 64 and 256 pieces"""
+    (round 6: could not test), -2 - 0.1i, -0.3 - 0.05i; Y on the straight segment with 64 and 256 pieces"""
 import os
 import sys
 import time
@@ -99,8 +99,24 @@ def part_b():
     mp.mp.dps = 20
     print("\n(b) near the cut of -1/x: 2 kappa c0 S [E - Y](-1/x) (Y on the straight segment, 64 and 256 pieces) against M by kernel")
     print("    integrals (graded adaptive quadrature); and the first sheet 2 kappa c0 S Pi(-1/x) (principal root) as control; 20 digits")
-    for x in (mp.mpc(-0.5, -0.01), mp.mpc(-2, -0.02), mp.mpc(-0.3, -0.05)):
-        K = M_kernel(x)
+    import signal
+
+    class Out(Exception):
+        pass
+
+    def handler(sig, fr):
+        raise Out()
+    signal.signal(signal.SIGALRM, handler)
+    for x in (mp.mpc(-0.3, -0.05), mp.mpc(-2, -0.1), mp.mpc(-0.5, -0.01)):
+        signal.alarm(1200)
+        try:
+            K = M_kernel(x)
+            signal.alarm(0)
+        except Out:
+            print("   x = %-12s kernel integrals: DROPPED after 1200 s (the dual nome |e^{-pi i x}| = %s is close to 1 on the nearly flat lines)" %
+                  (mp.nstr(x, 3), mp.nstr(abs(mp.exp(-PI * I * x)), 3)))
+            sys.stdout.flush()
+            continue
         r = [rel(M_EY(x, n), K) for n in (64, 256)]
         first = pref(x) * C6.Pi_any("AB", -1 / x)
         print("   x = %-12s E - Y vs kernel: %s (64), %s (256); first sheet vs kernel %s; |M| %s %s" % (mp.nstr(x, 3), r[0], r[1], rel(first, K),

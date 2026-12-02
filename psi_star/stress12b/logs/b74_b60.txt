@@ -1,0 +1,15 @@
+
+(b) Borel analysis of b_k (from logs/b74_coeffs.txt)
+   r_k = b_k (-A)^k / Gamma(k + 1/2), A = 11 pi^2/30:
+   k=10: 0.99869885, k=16: 1.0134658, k=22: 1.0217279, k=28: 1.0254414, k=34: 1.0267256, k=40: 1.0268036
+   least squares r_k = C + sum_{j<=5} a_j/k^j over k = 30..60: C = 1.01712351706572, a1 = -0.11027803 (residual 3.6e-7)
+   least squares r_k = C + sum_{j<=5} a_j/k^j over k = 40..60: C = 1.01791357795632, a1 = -0.28995775 (residual 3.2e-9)
+   ratio estimates A_k = (k + 1/2)/(-b_{k+1}/b_k): k=10: 3.608782084, k=20: 3.614861233, k=30: 3.618044403, k=38: 3.618929944
+   Richardson limit of A_k (k = 56..59): 3.61855336423137; 11 pi^2/30 = 3.6188549470661
+   Richardson limit of A_k (k = 54..59): 3.61954899197851; 11 pi^2/30 = 3.6188549470661
+   Pade [12/12] of the Borel transform: nearest poles not cancelled by a zero (distance to the nearest zero): -3.61905353265 (0.14), -3.75866738788 (0.0033), -4.01201936265 (0.075)
+   Pade [16/16] of the Borel transform: nearest poles not cancelled by a zero (distance to the nearest zero): -3.61892370224 (0.1), -3.72397355479 (0.0025), -4.02027003329 (0.076)
+   Pade [20/20] of the Borel transform: nearest poles not cancelled by a zero (distance to the nearest zero): -3.61894559214 (0.11), -3.73087864019 (0.0027), -4.01486541263 (0.072)
+   Pade [29/29] of the Borel transform: nearest poles not cancelled by a zero (distance to the nearest zero): -3.60310215019 (9.3e-5), -3.61910695805 (0.016), -3.73728869717 (0.0027)
+   -A = -3.61885494707; the type: r_k -> C means b_k ~ C Gamma(k + 1/2) (-1/A)^k, i.e. a singularity (1 + zeta/A)^{-1/2} type in
+   the Borel variable with Gamma(k + 1/2) weights: a simple pole of sum b_k zeta^k/Gamma(k + 1/2) at zeta = -A
