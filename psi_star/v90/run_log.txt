@@ -1,0 +1,12 @@
+x = (0.3 - 0.6j) (Q = e^(-2 pi i x))
+   1. partial fractions: 3.9e-31;   residue of m at d = 1 against 1/j: 5.0e-12 (step 1e-12)
+   2. Lemma P64: 1.0e-31;   3. Lemma P65: 5.4e-32
+   4. mu -> 1 (step 1e-10): (mu - 1) R_mu - n/J: 3.4e-11;   (mu - 1) K1 - (z d_z + lam(-z)) n/J: 2.0e-12
+   5. D at two generic d: 7.2e-25, 6.3e-25;   D(rd) - D(d): 3.0e-25;   |D| at d = 1 + 1e-6, 1 + 1e-8: 3.6e-21, 1.3e-17 (|Ghat_d| there: 7.8e+6);   at d = r^(-1/2)(1 + 1e-6), (1 + 1e-8): 4.2e-19, 5.3e-17 (|K1| there: 8.1e+5)
+   6. corollary: 6.7e-31
+x = (-0.4 - 0.7j) (Q = e^(-2 pi i x))
+   1. partial fractions: 2.0e-31;   residue of m at d = 1 against 1/j: 3.3e-12 (step 1e-12)
+   2. Lemma P64: 6.4e-32;   3. Lemma P65: 1.0e-31
+   4. mu -> 1 (step 1e-10): (mu - 1) R_mu - n/J: 3.1e-11;   (mu - 1) K1 - (z d_z + lam(-z)) n/J: 1.1e-12
+   5. D at two generic d: 3.4e-25, 3.5e-25;   D(rd) - D(d): 8.1e-25;   |D| at d = 1 + 1e-6, 1 + 1e-8: 2.9e-21, 1.8e-17 (|Ghat_d| there: 8.1e+6);   at d = r^(-1/2)(1 + 1e-6), (1 + 1e-8): 2.7e-19, 2.2e-17 (|K1| there: 4.3e+5)
+   6. corollary: 1.1e-30

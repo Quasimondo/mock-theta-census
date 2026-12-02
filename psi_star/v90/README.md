@@ -1,0 +1,15 @@
+# psi_star/v90
+
+Script for `docs/addendum-v90.md`: the steps of the proof of Theorem 92 (Observation M7 of v89: Ĝ_d = 𝒰_μ + τ(d)R_μ).
+
+- `connection.py` (mpmath, 30 digits, 2 minutes), output `run_log.txt`:
+  1. the partial fractions of 1/j and the residue of the Appell–Lerch sum in its direction;
+  2. Lemma P64: R_μ as a bilateral series;
+  3. Lemma P65: the connection formula at μ = Q^{1/2};
+  4. the residues of R_μ and K₁ at μ = 1;
+  5. the function D of the proof: its period in d, its values near the two sets where its terms have poles, and D itself;
+  6. the connection formula in a general direction.
+
+The theorem itself is tested in `psi_star/v89/limit_q.py` (line 5 of its log). The classes `Reg` and `Side` are the ones of v89, copied.
+
+Run: `python3 connection.py > run_log.txt`.

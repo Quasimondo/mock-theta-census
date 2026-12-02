@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the member
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): Observation M7 is proved in `addendum-v90.md` (Theorem 92), so the Corollary of §4 holds without the condition: M5 of v86 is proved, and M4 is proved given Theorem 89. §6 item 1 is done; on §4 Remark 2: the proof does not need the statement about solutions with simple poles on one spiral, it uses the direction as a second variable.
+
 Labels: **proved**, **proved, given …**, **verified** (numerics, 30 digits), **classical** (quoted from memory, checked numerically here).
 
 Notation of v81–v88. A base B with 0 < |B| < 1, J = (B;B)∞, j(t) = j(t; B), θ₁(x) = j(−x), σ the operator (σu)(z) = u(z/B). The family: (E_{B,E}) is F = 1 + (z/B)σF + E(z/B²)σ²F, and f^E_μ is its q-Borel sum in the direction μ ∉ B^ℤ (Theorem 78; −E ∉ B^{−ℕ₀}). The member y = q at the base B, that is at q = 1/B, is E = −1:

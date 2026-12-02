@@ -10,6 +10,8 @@ Not yet checked by the second instance.
 
 **Stress test (round 10)** (Claude Fable 5.2, 2 Dec 2026; report `docs/psi-star-stress-test-v10.md`): nothing violated. Theorem 87, M5, M6 at Q → 1 and the law above the axis were confirmed with own code; M4 holds to 3·10⁻⁴⁰ at 16 points with an eight-point derivative (the 10⁻⁷ here was the error of the five-point quotient). One correction: in §0 item 9 the growth constant at z = 1 is about 0.013 and still falling in the range tested (local slopes 0.0142, 0.0134, 0.0129), not 0.02, which was ε·log(max) at one ε; the maximum lies at arg q ≈ 40ε. Not reached: M6 at Q → −1 and Q → i, and part of M4.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): Observations M4 and M5 are theorems: `addendum-v90.md` proves Ĝ_d = 𝒰_μ + τ(d)·R_μ (Theorem 92), and with Theorem 91 of v89 this gives M4 (given Theorem 89 of v88) and M5.
+
 Labels: **proved**, **classical** (quoted from memory, checked numerically here), **derivation** (a limit of a proved formula, not written as a proof), **verified** (numerics to the stated accuracy).
 
 Notation of v85. 𝒢(z; q) = Σ zⁿq^{n(n+1)/2}(q;q)ₙ; on the other side Q = 1/q, B = Q^{1/2}, Hi, t_n, Tt; Theorem 86: for Θr with Θr(ζ) − ζQ^{−3/4}Θr(ζQ^{−1/2}) = 1, the function Ĝ(z) = ½[Hi(−ζ)𝒯̂(ζ) + Hi(ζ)𝒯̂(−ζ)], 𝒯̂ = (Q;Q)∞Θr − Tt, z = −ζ², solves Ĝ(z) = 1 + (z/Q)Ĝ(z/Q) − (z/Q²)Ĝ(z/Q²). New:

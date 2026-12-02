@@ -420,7 +420,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Theorem 91 (proved, given Theorem 89): with 𝒦^♯[u] = P⁻¹T·I((a₁−1)/b)u(−T/P²) − P⁻⁴T²·I(a₁/b)u(−T/P⁴), a₁ = a − ½, N = ν₀^♭ of v86, L[g] = N{ℬ₀′(½) − (2πi/x)𝒦^♯[g]}, L_h[g] = −(2πi/x)N𝒦^♯[g]: R^Q_μ = x·L_h[R^P_ν]; 𝒰^Q_μ = L[𝒰^P_ν]; 𝒢̃^Q_μ = L[𝒢̃^P_ν]; L_h[n^P] = J_{P²}n^Q/(x²J_Q); ν = e^{2πiα/x}. Proof: c₀ = ½ + δ in Theorem 89, orders δ⁻¹ and δ⁰, with Lemma P61 (g^s_ν(z) = 1 + (1 + s/B)(z/B)g^{s/B}_ν(z/B)) for the dual sums near the trivial member, Lemma P63 (ℬ₀(½) = 0) and Jacobi's transformation for λ.
 - Observation M7 (10⁻³¹): Ĝ_d (v86) = 𝒰_μ + τ(d)R_μ, μ = d²Q^{1/2}, τ(d) = λ_{Q^{1/2}}(d) − ½ − λ_Q(μ); τ(1/d) = −τ(d), τ(−1) = 0. Given M7: Ĝ^{(k)} = 𝒰_{μ_k} (μ = −Q^{1/2}, Q^{1/2}, −1), and M4, M5 of v86 follow from Theorem 91.
 - Code notes: `Reg(B)` in `limit_q.py` has `R, K1, Gt, U, fam, nfl, S, mudR`; ℬ₀′(½) by the trapezoidal rule on |c₀ − ½| = 0.12 with 24 points (`BelowY(x, c0)` works on that circle), which limits Theorem 91 (b) to 10⁻²⁰.
-- Open: a proof of M7 (connection formula between Hi(±ζ) at z = 0 and R_μ, n at z = ∞; also: solutions of L₋₁u = 0 with simple poles on S_μ only are multiples of R_μ?); the other side off the lattice; M1–M3 of v85.
+- Open: a proof of M7 (connection formula between Hi(±ζ) at z = 0 and R_μ, n at z = ∞; also: solutions of L₋₁u = 0 with simple poles on S_μ only are multiples of R_μ?); the other side off the lattice; M1–M3 of v85. [M7: proved in v90.]
+
+**Addendum v90 (2 Dec 2026; Theorem 92 = M7 of v89; M4, M5 of v86 are theorems).** `docs/addendum-v90.md`, script `psi_star/v90/connection.py` (30 digits, 2 minutes). Not in the consolidated document. Not yet checked by the second instance.
+- Theorem 92 (proved): Ĝ_d = 𝒰_μ + τ(d)R_μ = K₁ − (z∂_z + λ(−μz) − λ_r(d) + 1)R_μ, μ = d²r, r = Q^{1/2}.
+- Proof: D = difference. L₋₁D = 0 in z; D(rd, z) = D(d, z); poles only on 𝓛 = {μz ∈ −Q^ℤ} after two cancellations: at d = 1 by Lemma P65 (R_{Q^{1/2}} = ½J[Hi(−ζ)/j_r(−ζQ^{−1/4}) + Hi(ζ)/j_r(ζQ^{−1/4})], Laurent coefficients in ζ², Euler) with the residue 1/j(x;q) of m(x, q, d) at d = 1; at μ = 1 by Res R_μ = n/J, Res K₁ = (z∂_z + λ(−z))n/J and λ_r(±r^{−1/2}) = 1. Lemma P66: such a D is 0 (on d²rz = −w: d²D̃(d) = −(w/(rQ))D̃(rd) + (w/(rQ²))D̃(r²d), Laurent coefficients c_k = (w/(rQ))r^{k+2}(rᵏ − 1)c_{k+2}).
+- Lemma P64: R_μ = −μΨ(μ, μz)/(θ₁(μz)(μ;Q)∞), Ψ(μ, w) = Σ_{m∈ℤ}(μ;Q)_mQ^{m(m+1)/2}wᵐ.
+- Consequences: M5 proved; M4 proved given Theorem 89; [λ_r(d) − λ_r(−d)]R_μ = Ĝ_d − Ĝ_{−d}.
+- Idea not tried: Lemma P66 (direction as a second variable) for the comparison of two directions in Theorems 82, 83, 89.
+- Open: the other side of 𝒢(z; q) off the lattice; M1–M3 of v85.
 
 **Housekeeping (1 Dec 2026): sections in `docs/zfamily-theorems-v1.md`.** At the suggestion of the second instance. No part was renumbered and no text of the addenda changed.
 - `assemble_zfamily.py`: an entry `("sec", number, title, intro)` in a part's list of blocks starts a numbered section; in a part with sections the inherited headings are demoted by two levels instead of one, and the part begins with a linked list of its sections (anchors `sec-11-1` etc.).
