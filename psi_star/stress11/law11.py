@@ -10,8 +10,8 @@ of B0 in c0. Each line is reported with two (r, M) so the derivative error is vi
  c: Theorem 102 (a): G+(x) - x^{-1} N G+(-1/x) - psi(x) above the axis, |x| from 0.3 to 3, Re x of both signs
  d: Theorem 102 (b) / Corollary 3 / Theorem 99 below the axis: psi(x) (round 6 integrals) against -f(x) + x^{-1} N f(-1/x) with f
     from the cone sums (exact integer series of maass11.py); control +f; Lemma P70: 2g = psi + x^{-1} N psi(-1/x)
- e: the law below the axis on the lattice, a = 1/2 and a = 1/2 + x, against g (Theorem 102 (b) is this law; here directly
-    with v96's formula, B0' by Cauchy)"""
+ (the law below the axis on the lattice at a = 1/2, 1/2 + x is part (d): Theorem 102 (b) is that law multiplied by Q^{-e_j},
+    and g = -f exactly by maass11.py part a)"""
 import os
 import sys
 import time
@@ -235,19 +235,5 @@ def part_d():
         sys.stdout.flush()
 
 
-def part_e():
-    """the law below the axis at a = 1/2, 1/2 + x (v96 Thm 102 (b) proof: u = psi^raw + A u~0 + B u~-1) is part (d) up to the factor
-    Q^{-e_j}; here the r-dependence of B0' below the axis alone, at x = 0.3 - 0.8i: (r, M) = (0.01, 12), (0.02, 16), (0.05, 24), (0.1, 32)"""
-    mp.mp.dps = 30
-    x = mp.mpc(0.3, -0.8)
-    print("\n(e) B0'(1/2) below the axis by Cauchy's formula, dependence on (r, M), x = %s" % mp.nstr(x, 3))
-    for a in (mp.mpf(1) / 2, mp.mpf(1) / 2 + x):
-        vals = [(r, Mn, dB_cauchy(B0_dn, x, a, mp.mpf(r), Mn)) for r, Mn in (("0.01", 12), ("0.02", 16), ("0.05", 24), ("0.1", 32))]
-        ref = vals[-1][2]
-        print("   a = %-12s B0'(1/2) = %s; differences to (0.1, 32): %s %s" % (mp.nstr(a, 3), mp.nstr(ref, 8),
-              ", ".join("(%s, %d) %s" % (r, Mn, mp.nstr(abs(v - ref), 2)) for r, Mn, v in vals[:-1]), el()))
-        sys.stdout.flush()
-
-
 if __name__ == "__main__":
-    {"a": part_a, "b": part_b, "c": part_c, "d": part_d, "e": part_e}[sys.argv[1]]()
+    {"a": part_a, "b": part_b, "c": part_c, "d": part_d}[sys.argv[1]]()
