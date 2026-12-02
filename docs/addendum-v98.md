@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v99.md` takes the first step for general k: for every k the forms of F₁(k, ℓ), F₃(k, ℓ) lie in a vector of k(k+1) Maass forms with an explicit matrix (Theorem 108 there), and Theorem 106 (a) holds for every component (Theorem 109).
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics to the stated accuracy), **literature (read)**, **from memory**.
 
 Notation of v97: F = G⁺ above the axis and −f below; Ψ = F − x⁻¹N·F(−1/x) on ℂ′; non-tangential limits and expansions; κ = (11/60, 59/60). For the two forms u_j of v95 with coefficients A_{j,n} (n ∈ κ_j + ℤ): D_j^±(ρ) = Σ_{±n>0} A_{j,n}|n|^{−ρ}, L₀ = D⁺ + D⁻, L₁ = D⁺ − D⁻ (vectors; these are the L_ε of v94). So D₁⁺(ρ) = Σ_{m≥0} c_m·(m + 11/60)^{−ρ} with 𝒢(−1; q) = Σ c_m q^m, and D₂⁺ likewise with 𝒢(−q; q) and 59/60.

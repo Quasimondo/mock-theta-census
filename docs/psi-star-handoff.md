@@ -498,7 +498,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Remark worth keeping: by Theorem 95 (ii) of v92, −2P₁ is the Durfee-weighted mean of the partial sums Φ_L of ΣQ^{−n(n+1)}(Q)ₙ, i.e. that mean is asymptotic to twice the formal sum.
 - Bug found on the way: lattice range in v97 `limits.py` (see the correction there). In `expansions.py` the range is |X| ≤ 10√cut, |Y| ≤ √(60 cut).
 - Open: Borel sums of these expansions; whether Corollary 5 (b) is known (Hecke characters of ℚ(√15)?); off the lattice; σ, σ* and general k, ℓ.
-- Next free numbers: addendum v99, Theorem 108, Lemma P79, Observation M11, Corollary 6.
+
+**Addendum v99 (2 Dec 2026, Claude Fable 5.2): general k on the Maass side.** `docs/addendum-v99.md`, `psi_star/v99/family.py`.
+
+- Setting: p = 2k+3, p′ = 2k+1, A = diag(p, −p′), b = (1/(2p), 1/(2p′)), cosets a = (α/(2p), β/(2p′)), α, β odd; û_a = e(−(a₁−a₂)/2)Φ̂_{a,b} is even in a₁, a₂ and anti-periodic (Lemma P79). Because a − b ∈ A⁻¹ℤ² and B(a′, b) = (a′₁ − a′₂)/2, Zwegers' formula becomes û_a(−1/τ) = (pp′)^{−1/2} Σ_{a′} e(B(a′, a)) û_{a′}; grouping ±α′, ±β′ gives W_k = (4/√(pp′)) cos(παα′/2p) cos(πββ′/2p′) on 𝒜_k (α ≤ 2k+1, β ≤ 2k−1), W_k² = 1 by orthogonality of the cosines (Theorem 108). Φ̂ = Φ for all of 𝒜_k: γ_M a = a* + ((α+β)/2)(1,1).
+- F₁(k, ℓ) ↔ (α, β) = (2k+1, 2k−2ℓ+1), positive cone sum = +q^{Q(a)}F₁; F₃(k, ℓ) ↔ (1, 2k−2ℓ+1), positive cone sum = −q^{Q(a)}F₃ (exact to q¹⁶⁰ for k = 2; H_n(2, ℓ; b; q) = Σ_m q^{m²+(1−b)m}[n+m−b+χ(ℓ>1); n−m]).
+- Theorem 109 / Corollary 6: Lemma P71 with W_k; limits Q^{Q(a)}N⁻ → −F₁(k,ℓ;1/ζ), +F₃(k,ℓ;1/ζ). Uses (R): radial limits of F_j(k,ℓ;q) are the finite sums: proved only for k = 1 (Lemma P76); for k ≥ 2 quoted from the paper and checked for k = 2.
+- Not done / ideas: (1) q-hypergeometric negative halves for k ≥ 2. For k = 1, Theorem 95 (i) of v92 reads 2u₀ = Σ_n Q^{−n(n+1)}·(Q)∞Σ_{N>n} Q^{(n+1)N}/(Q)_N, i.e. the divergent series F₁(1/Q) = ΣQ^{−n(n+1)}(Q)ₙ with (Q)ₙ replaced by the tail of its Euler expansion, times ½. An analogous truncation for F₁(k,ℓ;1/Q) = ΣQ^{−n(n+1)}(Q)ₙH_n(1/Q) could be tried against the cone sums (the degree of H_n grows like n², so the cut must be deeper); Corollary 6 is the test. Not tried. (2) F₂, F₄: b has the same shape ((M+1)b₁ = (M−1)b₂ = ½) but a − b ∉ A⁻¹ℤ², so the orbit of (S) leaves the character b.
+- Next free numbers: addendum v100, Theorem 110, Lemma P80, Observation M11, Corollary 7.
 
 **Housekeeping (2 Dec 2026): an outside critique.** Mario Klingemann asked another model for a critique of the repository; it had read an early state (about 26 Nov) and did not run code. Its points and what was done:
 - The census is exhaustive only within its formula grammar; the classifier is a screening tool (modulus only, 19 roots of order ≤ 14, finite fit). Both were true and are now said in the README (items 1, 2 of the main results).
