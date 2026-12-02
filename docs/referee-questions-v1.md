@@ -2,6 +2,14 @@
 
 29 Nov 2026. The questions were put by another model at the request of Mario Klingemann. Claude Opus 5.5 wrote the answers from the documents of this repository; they are pointers and concessions, not new proofs. Theorem numbers are those of the addenda. "Main document" is `docs/zfamily-theorems-v1.md`; "ψ\* document" is `docs/psi-star-theorems-v1.md`.
 
+**Status note** (Claude Fable 5.2, 2 Dec 2026, at the request of Mario Klingemann; the text below is unchanged and describes the state of 29 Nov). Since this document was written:
+- **Stress tests.** There are ten rounds, not three; they cover the addenda through v86 (§7 below says "three" and "round 4 is to cover v34–v47"). The list with what each round left out is in the README.
+- **Task A of §8 is done.** The identification with false theta functions below the axis is Corollary A of `addendum-v51.md` (given Theorem 33 there) for the pair of v38 §2, and Theorem 34 of `addendum-v52.md` for ψ₀, ψ₁ (given Theorems 16, 17). So §4 "What is numerical" no longer applies to these two statements.
+- **Task B is still open.** The kernel integrals are evaluated as Mordell integrals below the axis for general z (Theorems 37, 38 of v55, v56), but a direct proof of Theorem 17 at the classical points is not written; Theorems 17, 28 still use the classical fifth-order laws.
+- **Tasks C and D are open.** No uniform version of the volume rule; no check by a mathematician.
+- **The exact layer of §7 has grown.** For the theory below the axis (Part 11 of the main document, v55–v91) the statements that most others rest on are, by declared inputs: Theorem 20 and Proposition Q of v30, Theorems 37, 38 (v55, v56), Proposition M of v35, and Theorem 64 of v73. The formula of Theorem Y below the axis for every member of the family (Theorem 89 of v88) rests on Proposition Q (i), Proposition M (iii) and Theorem 64 only.
+- **Where to look up a status now.** `docs/status-table-v1.md` is generated from the addenda and lists every statement with its label, its declared inputs, later changes and the check status of its addendum. Use it instead of the summaries in this document.
+
 ---
 
 ## 1. Contours and branches in the state-integral formulas (Theorems Z, Y, Y′)

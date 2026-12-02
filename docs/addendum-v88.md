@@ -182,7 +182,7 @@ The pole sets S₁, S₂, S₃ are disjoint and each f_k has a pole on its own s
 
 - **The law of Theorem 50 (proved, given Theorem 80 and M·V₊(P) = ρ₊·V₊(R) of v67).** At a = ½, ½ + x the two sides of Theorem 88 are G(R) + ε_R(μ)·V₊(R) and N + M·G(P) + ε_P(ν)·ρ₊·V₊(R), and ε_R(μ) = ρ₊·ε_P(ν) by the computation in the proof of Theorem 84 (the Weierstrass function of the direction). So N = G(R) − M·G(P). The proof in v65 used Theorems 37, 38 and the law of the Mordell integral; this one uses none of them.
 
-**Corollary 3 (the third point of order two).** At c₀ = ½ − x/2: y = q^{1/2}, the member (Q, −Q^{1/2}), κ̂ = 0, w̃ = −P, and the dual member is (P², P²), which is y = −1 at the base p². Theorem 89 holds there (§5).
+**Corollary 3 (the third point of order two; proved, given what Theorem 89 is given).** At c₀ = ½ − x/2: y = q^{1/2}, the member (Q, −Q^{1/2}), κ̂ = 0, w̃ = −P, and the dual member is (P², P²), which is y = −1 at the base p². Theorem 89 holds there (§5).
 
 **What the corollaries change.** The dualities of the sums at every z (Theorems 82, 83, 88) no longer rest on the closed forms of the canonical solutions. The dependence now runs the other way: the laws of the canonical solutions on the lattice (Theorems 50, 67) follow from the duality of the sums and the lattice values of the sums (Theorems 77, 80). The closed forms themselves (Theorem 66 for X, the function W of Theorem 50) are still needed to say what the lattice values are.
 

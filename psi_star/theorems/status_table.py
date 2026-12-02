@@ -14,7 +14,7 @@ D = os.path.join(ROOT, "docs")
 OUT = os.path.join(D, "status-table-v1.md")
 KINDS = ("Theorem", "Lemma", "Proposition", "Observation", "Corollary")
 HEAD = re.compile(r"\*\*((?:%s))\s+([^\s(*.:,;]+)\s*(\((?:[ivx]+|[a-z])\))?\s*(?:\(((?:[^*])*?)\))?\s*\.?\*\*" % "|".join(KINDS))
-STATUS_WORDS = ("proved", "verified", "numerical", "classical", "literature", "derivation", "inference", "from memory", "conjecture", "observed", "exact to")
+STATUS_WORDS = ("proved", "verified", "numerical", "classical", "literature", "derivation", "inference", "from memory", "conjecture", "observed", "exact to", "measured")
 
 def vnum(path): return int(re.search(r"addendum-v(\d+)\.md$", path).group(1))
 def classify(label):
@@ -24,7 +24,7 @@ def classify(label):
     if "proved" in l and "given" in l: return "proved, given"
     if "proved" in l: return "proved"
     if "derivation" in l: return "derivation"
-    if "verified" in l or "numerical" in l or "observed" in l or "exact to" in l: return "numerical"
+    if "verified" in l or "numerical" in l or "observed" in l or "exact to" in l or "measured" in l: return "numerical"
     if "classical" in l or "literature" in l or "from memory" in l: return "classical / literature"
     if "inference" in l or "conjecture" in l: return "inference"
     return "no label in the header"
@@ -67,14 +67,32 @@ for f in files:
             if it["label"] is None or (RANK[classify(label)], len(label)) > (RANK[classify(it["label"])], len(it["label"])): it["label"] = label
         if v not in where[(kind, name)]: where[(kind, name)].append(v)
 texts = {vnum(f): open(f, encoding="utf-8").read() for f in files}
-for it in items.values():
-    it["from_text"] = False
-    if it["label"] is None:
-        pat = re.compile(r"%s\s+%s\*{0,2}\s*(?:\((?:[ivx]+|[a-z])\))?[\s:,]*\(((?:proved|verified|derivation|classical|numerical)[^()]*(?:\([^()]*\)[^()]*)*)\)" % (it["kind"], re.escape(it["name"])))
-        m = pat.search(texts[it["v"]])
-        if m: it["label"] = m.group(1); it["from_text"] = True
-    it["cls"] = classify(it["label"])
-
+PART = re.compile(r"\((?P<p>[ivx]+|[a-z])\)\s*\**\s*\(\**(?P<l>[^()]*?(?:proved|verified|derivation|classical)[^()]*(?:\([^()]*\)[^()]*)*?)\**[.)]")
+for key in sorted(items):
+    it = items[key]; it["basis"] = "header"
+    if it["label"] is not None: continue
+    t = texts[it["v"]]
+    segs = []
+    for m in HEAD.finditer(t):
+        if m.group(1) == it["kind"] and m.group(2) == it["name"]:
+            nxt = HEAD.search(t, m.end()); segs.append(t[m.end():nxt.start() if nxt else len(t)])
+    # (1) labels of the parts inside the statement: "(i) (proved) ...", "(a) (proved, given Theorem 68) ..."
+    parts = []
+    for seg in segs:
+        head = re.split(r"\*Proof|\nProof\.", seg)[0]
+        for m in PART.finditer(head):
+            if m.group("p") not in [p for p, _ in parts]: parts.append((m.group("p"), m.group("l").strip(" *;")))
+        if parts: break
+    if parts:
+        it["label"] = "; ".join("(%s) %s" % pl for pl in parts); it["basis"] = "parts"; continue
+    # (2) a proof follows the statement, or a section "Proof of ..." exists
+    if any(re.search(r"\bProof\b|∎", seg) for seg in segs) or re.search(r"^#+ .*Proof of %s %s\b" % (it["kind"], re.escape(it["name"])), t, re.M):
+        it["label"] = "proved"; it["basis"] = "proof"; continue
+    # (3) a bold mention of a statement of an earlier addendum, not a new statement
+    if any(v < it["v"] for v in where[(it["kind"], it["name"])]): it["basis"] = "mention"
+for key in [k for k, it in items.items() if it["basis"] == "mention"]:
+    del items[key]; where[(key[1], key[2])].remove(key[0])
+for it in items.values(): it["cls"] = classify(it["label"])
 # ---------------------------------------------------------------- declared inputs
 NAME = r"(?:[A-Z]{1,2}\d+|\d+[′']?|[A-Z][′']?\d?)(?![A-Za-z])(?:\s*\([a-z]+\))?"
 REF = re.compile(r"(Theorem|Lemma|Proposition|Observation)s?\s+(" + NAME + r"(?:\s*(?:,|and|–)\s*" + NAME + r")*)(?:\s+of\s+v(\d+))?")
@@ -148,7 +166,8 @@ def check_text(v):
     return "; ".join(parts)
 def row(it, with_v=True):
     key = (it["v"], it["kind"], it["name"])
-    lab = (it["label"] + (" [from the text, not the header]" if it["from_text"] else "")) if it["label"] else ("— (" + it["descr"] + ")" if it["descr"] else "—")
+    note = {"header": "", "parts": " [labels of the parts, from the statement]", "proof": " [no label in the header; a proof follows the statement]"}.get(it["basis"], "")
+    lab = ((it["descr"] + ": " if it["descr"] and it["basis"] != "header" else "") + it["label"] + note) if it["label"] else ("— (" + it["descr"] + ")" if it["descr"] else "—")
     giv = ", ".join(nm(g) for g in it["given"])
     lat = [nm(k) for k in later_refs.get(key, [])]
     if mentioned_in_notes(it): lat.append("a note at the top of v%d" % it["v"])
@@ -163,7 +182,7 @@ o.append("**What it does not show.**\n"
          "- A label is the author's. \"Proved\" means that a complete argument is written in the addendum. All arguments were written by an AI model; the checks by the second model are numerical. No statement has been verified by a mathematician.\n"
          "- \"Given\" lists only what the label declares. A proof labelled \"proved\" without \"given\" may still use earlier statements in its text.\n"
          "- The status is the one in the header of the addendum that introduces the statement. Where a later addendum changes it (an observation that is proved later, an input that is no longer needed, a correction), the last column points there; read that before quoting a status.\n"
-         "- \"No label in the header\" means that the bold header gives a title only. The status is then stated in the text of the addendum; in v12–v23 every theorem and lemma is meant as proved unless marked otherwise (the \"Labels\" line of the addendum).\n"
+         "- Where the bold header gives a title only (mostly in v12–v29), the label column says how the status was read: from the labels of the parts (i), (ii), … inside the statement, or from the fact that a proof follows the statement; the \"Labels\" line of those addenda defines \"proved\" as \"a complete argument is written here\". \"No label in the header\" is left where neither applies.\n"
          "- The early addenda (v2–v11) state most results as numbered identities without such headers; they are not listed. The consolidated documents `psi-star-theorems-v1.md` and `zfamily-theorems-v1.md` have them.\n")
 # 1 counts
 o.append("## 1. Counts\n")

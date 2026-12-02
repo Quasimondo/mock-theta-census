@@ -1,4 +1,4 @@
-# Handoff: ψ\* modularity project (state after addendum v71)
+# Handoff: ψ\* modularity project (updated in place after every addendum; the blocks further down are in the order of the addenda)
 
 *This file was `docs/psi-star-handoff-v21.md` until 27 Nov 2026; it now has a name without a version and is updated in place.*
 
