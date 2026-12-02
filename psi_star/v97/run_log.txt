@@ -1,0 +1,19 @@
+A. max |Psi(x) - (1, 1)| for x = t e^{i theta}, t = 0.02, 0.01, 0.005, 0.0025, 0.00125
+   theta =  0.25 pi:  1.96e-01, 1.10e-01, 5.83e-02, 3.01e-02, 1.53e-02
+   theta =  0.50 pi:  1.87e-01, 1.06e-01, 5.71e-02, 2.98e-02, 1.52e-02
+   theta =  0.75 pi:  1.96e-01, 1.10e-01, 5.83e-02, 3.01e-02, 1.53e-02
+   theta =  0.90 pi:  2.10e-01, 1.15e-01, 6.02e-02, 3.07e-02, 1.55e-02
+   theta = -0.25 pi:  2.92e-01, 1.40e-01, 6.65e-02, 3.22e-02, 1.58e-02
+   theta = -0.50 pi:  4.49e-01, 1.61e-01, 6.93e-02, 3.27e-02, 1.60e-02
+   theta = -0.75 pi:  1.34e+00, 1.18e-01, 6.65e-02, 3.22e-02, 1.58e-02
+   theta = -0.90 pi:  8.65e+00, 3.45e+00, 1.99e-01, 3.12e-02, 1.57e-02
+B. at x0 = h/k: |limit from above - finite sum|, |limit from below - finite sum| (Richardson, 6 heights from 0.004/k^2 down);
+   raw: |F(x0 + i eps) - F(x0 - i eps)| at the largest and the smallest height
+   x0 =     0: 6.1e-07, 1.7e-10;   raw 1.0e-01, 3.1e-03   (|finite sums| = 1.000, 1.000)
+   x0 =   1/2: 1.8e-06, 3.6e-10;   raw 2.0e-01, 6.1e-03   (|finite sums| = 3.000, 1.000)
+   x0 =   1/3: 3.5e-06, 6.3e-10;   raw 3.0e-01, 9.2e-03   (|finite sums| = 4.359, 2.000)
+   x0 =   2/5: 7.8e-06, 1.5e-09;   raw 5.9e-01, 1.8e-02   (|finite sums| = 8.119, 1.669)
+   x0 =  -3/7: 9.8e-06, 3.4e-09;   raw 7.0e-01, 2.2e-02   (|finite sums| = 9.177, 6.555)
+C. u_k at Q -> e^{-2 pi i x0}, Richardson in eps (5 heights from 0.016/k^2 down), minus the member at q = e^{2 pi i x0}, z = -q^{-k}:
+   x0 = 0: k = -1: 2.2e-5, k = 0: 1.3e-5, k = 1: 7.3e-6, k = 2: 4.4e-6
+   x0 = 1/2: k = -1: 2.6e-5, k = 0: 4.1e-5, k = 1: 1.6e-5, k = 2: 2.4e-5

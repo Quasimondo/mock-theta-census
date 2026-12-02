@@ -480,7 +480,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Theorem 102: (A) above (tested to 10⁻¹³ at two x; derivative of ℬ₀ in c₀ by Cauchy's formula, 8 points, radius 0.02, line chosen at c₀ = ½ and kept), (B) below (v93 + Theorem 101), one ψ holomorphic on ℂ′ (J₀ = (νJ₀)/ν with Proposition M (iii) of v35).
 - Theorem 103: M8, M9 (so M2 of v85) by Theorem 99 of v95. The chain with labels and check status is the table in v96 §4. Weakest points for a reader: Lemma P71 of v94 (vector version of Lewis–Zagier; tested numerically in v95 part D), Zwegers' theorem only as quoted, Theorem 89 of v88 (not yet checked by the second instance), and v90 §0 item 2 (the lattice law below the axis).
 - Open: M1, M3 of v85; off the lattice (v86 §0 item 8); general k, ℓ and σ, σ*.
-- Next free numbers: addendum v97, Theorem 104, Lemma P75, Observation M11, Corollary 5.
+
+**Addendum v97 (2 Dec 2026, Claude Fable 5.2): M1 and M3 of v85.** `docs/addendum-v97.md`, `psi_star/v97/limits.py`.
+
+- Lemma P75: Ψ(z) = 2L*₁(0) + O(|z|^c), c < 1, in |arg z| ≤ π − δ (move the line of the Mellin integral of Lemma P71 across the simple pole of Γ(ρ/2) at ρ = 0; Lewis–Zagier say this after their (1.17)). Lemma P76: uniform convergence of Σ(−qʲ)ⁿq^{n(n+1)/2}(q)ₙ on a radius to a root of unity (blocks of k factors: |(q)ₙ| ≤ C_k Π_{l≤m}(1 − r^{lk²})).
+- Theorem 104 (M1): R(x₀) = "F has equal non-tangential limits from above and below at x₀". R(0) from F = Ψ + x⁻¹N F(−1/x) and Lemma P75; R is invariant under T; R(−1/x₀) ⟹ R(x₀) because Ψ is continuous on the positive axis (for x₀ < 0 use the relation at −1/x); induction on the denominator. No state integrals. Values: P₁(Q) → −𝒢(−1; ζ⁻¹), P₃(Q) → −ζ⁻¹𝒢(−ζ⁻¹; ζ⁻¹).
+- Theorem 105 (M3): k = 0, −1 from Theorem 103 and Theorem 104; other k by the three-term relation, which the finite sums satisfy too (the two missing terms cancel at q^k = 1).
+- Numerics: convergence is linear in the height with large coefficients; Richardson with heights ∝ 1/k² gives 10⁻⁹ from below and 10⁻⁵ from above (the positive side has the larger coefficients). Below the axis near θ = −0.9π the approach to Ψ(0) sets in only for t ≤ 0.005. Part C (double sums, mpmath 150 digits; (Q;Q)∞ is of size e^{−0.26/ε} near Q = 1) reaches 10⁻⁵ and is slow: x₀ = 1/3 was dropped from the script for time.
+- Open after this: off the lattice (v86 §0 items 8, 9); the full expansions at the rational points; general k, ℓ and σ, σ*; Zwegers' paper in the source.
+- Next free numbers: addendum v98, Theorem 106, Lemma P77, Observation M11, Corollary 5.
 
 **Housekeeping (2 Dec 2026): an outside critique.** Mario Klingemann asked another model for a critique of the repository; it had read an early state (about 26 Nov) and did not run code. Its points and what was done:
 - The census is exhaustive only within its formula grammar; the classifier is a screening tool (modulus only, 19 roots of order ≤ 14, finite fit). Both were true and are now said in the README (items 1, 2 of the main results).
