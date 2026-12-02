@@ -542,6 +542,13 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Routes left for M11: (i) prove M14 by Bailey pairs, then one identity for 𝒞\* (rank-3 indefinite theta over (Q)∞ = double sum); (ii) a two-dimensional state integral for k = 2.
 - Next free numbers: addendum v104, Theorem 111, Lemma P82, Observation M15, Corollary 8.
 
+**Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
+
+- To do in the text: (1) v35 Proposition M (iii) is a sketch (the constants of the extended Lemma E of v30 are not written out); one paragraph would close it. (2) v74: the constant is 1.017 to 1.018, not 1.03 (a Correction note is in v74; the body still prints 1.03 in §0 item 4, §3 Remark 1, §4 item 1).
+- New facts: M6 at the cusps −1 and i glues with Ĝ^{(3)} (at 1 with Ĝ^{(2)}); the Borel singularity of v74 is a simple pole of the Γ(k + ½)-transform; b₄ … b₁₀ of v74 are in ℚ(√5).
+- Dropped by the tester (reasons in the report): Theorem 33 at |Im τ| ≤ 0.002 with |Re τ| ≥ 1; Lemma P5 (ii) at −2 − 0.1i and −0.5 − 0.01i; 𝔱 on the radius (v74 §0 item 5); the sign rule at even N (it needs a statement first). Not reached: Zwegers 2012.
+- Spot check `psi_star/v103/check_v98_103.py` (Claude Opus): v98 to v102 passed in the parts tried (Theorem 106 at ζ = ±1, Corollary 5, Theorem 108 for k = 2, M11 for k = 2 and F₁ to Q¹⁵⁰ from the double sums, M12 to q⁴⁰⁰, Theorem 110 for j = 0, −1, 2). Not checked: Theorem 109, k = 3 and F₃ of M11, M13, the proof of Lemma P81, and all of v103 (M14).
+
 **Housekeeping (2 Dec 2026): an outside critique.** Mario Klingemann asked another model for a critique of the repository; it had read an early state (about 26 Nov) and did not run code. Its points and what was done:
 - The census is exhaustive only within its formula grammar; the classifier is a screening tool (modulus only, 19 roots of order ≤ 14, finite fit). Both were true and are now said in the README (items 1, 2 of the main results).
 - Deduplication by 25 coefficients is a finite test. New script `census/dedupe_check.py` (exact coefficients to q³⁹⁹, python-flint, 10 seconds; log `census/dedupe_check_log.txt`): 951 merged groups, none splits at 300 coefficients. Note for later work: `search.py` uses int64 in `mul`, which is exact at 40 coefficients but overflows near q³⁰⁰ (coefficients reach 10²²); use `dedupe_check.exact_coeffs` for longer expansions.

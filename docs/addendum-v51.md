@@ -8,6 +8,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 1 of §6 (Observation F2, the other side of ψ₀, ψ₁) is done in `addendum-v52.md` (Theorem 34 there).
 
+**Stress test (round 12b)** (Claude Fable 5.2, 2 Dec 2026, summarising the tester's report; report `docs/psi-star-stress-test-v12b.md`, scripts `psi_star/stress12b/`): Theorem 33 holds at −0.05 − 0.002i to 2.5·10⁻⁶⁰ (and to 2.4·10⁻⁸⁵ at 85 digits) and at −4 − 0.01i to 1.1·10⁻³⁹. The points −2 − 0.002i, −1 − 0.001i, −4 − 0.001i and −20 − 0.08i were dropped: the tester's route loses more than 108 and more than 216 digits at the first two. So the statement is tested down to |Im τ| = 0.002 only at small |Re τ|.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named earlier result, which has its own label), **verified** (numerics), **from memory**, **literature (not read here)**.
 
 Notation of v36, v38. r = e^{πiτ}; Φ̃(τ) = (r^{−1/120}φ₀(r), r^{−49/120}φ₁(r))ᵀ; 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂], s_j = sin(jπ/5), 𝒮² = 1; c(τ) = e^{πi/4}·τ^{−1/2} (principal root; equal to (−iτ)^{−1/2} above the axis); N(τ) the pair of kernel integrals of Theorem 28 (i), holomorphic on ℂ ∖ (−∞, 0] (Corollary of v35 §1). χ₁, χ₇ are the odd characters modulo 120 of v38 §2, χ̂ = (χ₁, −χ₇)ᵀ, and Θ̂(τ) = Σ_{n≥1} χ̂(n)·e^{−πin²τ/120} = (Θ₁, −Θ₇)ᵀ for Im τ < 0.

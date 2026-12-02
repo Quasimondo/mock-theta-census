@@ -6,6 +6,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v53.md` does open item 2 of §5 (χ₀, χ₁, F₀, F₁, f₀, f₁) and adds M(x) = 2κJ₀Π(4x) (Lemma P6 there): in the variable 4x the kernel integral is a period integral on the first sheet.
 
+**Stress test (round 12b)** (Claude Fable 5.2, 2 Dec 2026, summarising the tester's report; report `docs/psi-star-stress-test-v12b.md`, scripts `psi_star/stress12b/`): Lemma P5 (ii) was tested by continuation. Two straight paths from above the positive axis to x₀ = 1 − 0.05i give the second sheet 2κc₀𝒮Π^ρ(−1/x₀) to 4·10⁻¹² and 3·10⁻¹² (extrapolation from 15 nodes), and the same value as the kernel integrals to 4·10⁻²¹; the first sheet is off by 3.5. A path across the negative axis misses by 1.18: the negative axis is a cut, as expected (c₀(x) has its cut there). Near the cut of −1/x, at x = −0.3 − 0.05i, the formula holds to 9·10⁻¹⁴ (limited by the quadrature). The points −2 − 0.1i and −0.5 − 0.01i were dropped.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named earlier result, which has its own label), **verified** (numerics).
 
 Notation of v24, v38, v51. b = √x, q = e^{2πix}, Q = 1/q, p = e^{−πi/x}, t = −2πix; 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂]; κ = e^{−πi/4}/(2√120); J₀ = [0, −1; 1, 0]. χ^{AB} = (χ_A, −χ_B)ᵀ with the characters modulo 60 of v38, and
