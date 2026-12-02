@@ -1,0 +1,17 @@
+A. The halves (q = Q = 0.37)
+  positive, coset 3/10 : 8.9e-31
+  positive, coset -1/10: 2.5e-31
+  negative, coset 3/10 : 1.6e-30
+  negative, coset -1/10: 9.9e-32
+  N^2 - 1: 0.0e+00
+B. The matrix of S from the quoted formula
+  row for coset 3/10: 7 of 15 terms vanish
+  row for coset -1/10: 7 of 15 terms vanish
+  |S-matrix from the formula - N|: 2.0e-31
+C. The Maass forms
+  tau = (0.3 + 0.8j): |U(-1/tau) - N U(tau)| = 5.9e-31, |U(tau+1) - diag U(tau)| = 7.5e-31, |U| = 1.16
+  tau = (-0.45 + 1.1j): |U(-1/tau) - N U(tau)| = 3.9e-31, |U(tau+1) - diag U(tau)| = 6.4e-31, |U| = 1.20
+  tau = (0.17 + 0.6j): |U(-1/tau) - N U(tau)| = 2.5e-31, |U(tau+1) - diag U(tau)| = 8.3e-31, |U| = 1.12
+D. The period function across the positive real axis (double precision)
+  F = minus the negative halves below: max |contour integral of Psi (x-1)^k|, k = 0, 1, 2: 2.2e-15   (max |Psi| on the circle 0.43; smallest |Im x| 0.0024)
+  control: plus the negative halves: max |contour integral of Psi (x-1)^k|, k = 0, 1, 2: 6.0e-01   (max |Psi| on the circle 0.43; smallest |Im x| 0.0024)

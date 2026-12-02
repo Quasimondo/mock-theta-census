@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who supplied the 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): the paper of Bringmann, Lovejoy and Rolen has been read (`addendum-v95.md`). Input (Z) of §3 is replaced: by Zwegers' transformation formula, as quoted in that paper, the two forms are by themselves a vector with U(−1/τ) = N·U(τ) (Theorem 98 there; also verified numerically to 10⁻³⁰ from the Bessel series). So Lemma P71 applies with W = N, and Theorem 99 of v95 gives M8 and M9 from (A) and (B) alone, besides Zwegers' theorem. Theorem 97 is superseded by it: (Z) in the form stated here (coefficients in D⁻¹ℤ in all components of an abstract vector) was not verified and is not needed, and Lemmas P72, P73 are not used any more. The continuation claimed by Lemma P71 was tested numerically in this case (contour integrals around x = 1: 2·10⁻¹⁵, control 0.6).
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **literature (read)** (read today in the PDF: J. Lewis and D. Zagier, *Period functions for Maass wave forms. I*, Ann. of Math. 153 (2001), 191–258, arXiv:math/0101270v1), **literature (not read)**.
 
 Notation of v93 (g, f, N, ψ, P₁, P₃, Q). In §1 and §2 the variable is z as in the paper; in §3, z = x.
