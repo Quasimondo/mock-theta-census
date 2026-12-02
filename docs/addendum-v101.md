@@ -6,7 +6,7 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: after the 
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v102.md` runs k = 4 and k = 5 (open item 2 of §4): the rule holds there too, to Q³⁰⁰ (Observation M13). It also writes the rule as one formula: u_j is a contour integral of a theta quotient divided by (t;Q)∞, and the terms of the divergent series Σ_n Q^{jn}Q^{−n(n+1)}(Q;Q)ₙ are the residues of the integrand inside the contour (Theorem 110 there). M11 is still not proved.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): for k = 2 the double sum of the rule of this addendum collapses to two single sums over the u_{−κ} (`addendum-v104.md`, Theorem 111), and Observation M11 for k = 2 becomes two identities between single sums (§2 there). Not proved.
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): for k = 2 the double sum of the rule of this addendum collapses to two single sums over the u_{−κ} (`addendum-v104.md`, Theorem 111), and Observation M11 for k = 2 becomes two identities between single sums (§2 there). Not proved. `addendum-v105.md` extends the rule to all components of the vector (Observation M15 there, k = 2, 3, 4; M11 is the cases α = 2k + 1 and α = 1).
 
 Labels: **proved**, **verified** (exact power series to the stated order), **derivation** (formal manipulation of divergent series), **literature (read)**.
 

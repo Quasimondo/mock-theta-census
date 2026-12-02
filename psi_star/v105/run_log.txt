@@ -1,0 +1,67 @@
+weights of family 1:
+   phi_1 = (+1 q^0) x^1
+   phi_3 = (+1 q^0) x^0
+   phi_5 = (+1 q^0) x^-1 + (+1 q^-1) x^0 + (-1 q^-1) x^1
+   phi_7 = (+1 q^0) x^-2 + (+1 q^-2 +1 q^-1) x^-1 + (-1 q^-1) x^0 + (-1 q^-2) x^1
+weights of family 2:
+   psi_1 = (+1 q^0) x^0
+   psi_2 = (+1 q^0) x^-1 + (+1 q^0) x^0
+   psi_3 = (+1 q^0) x^-2 + (+1 q^-1 +1 q^0) x^-1
+   psi_4 = (+1 q^0) x^-3 + (+1 q^-2 +1 q^-1 +1 q^0) x^-2 + (+1 q^-2) x^-1 + (-1 q^-1) x^0
+k = 2
+   l = 1, component (1, 3):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (+2 q^0) (Corollary 9): equal to Q^300 | rule = -N- + (+2 Q^0) (Observation M15): equal to Q^300
+   l = 1, component (3, 3):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (+1 q^0) (Corollary 9): equal to Q^300 | rule = -N- + (+1 Q^0) (Observation M15): equal to Q^300
+   l = 1, component (5, 3):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (0) (Corollary 9): equal to Q^300 | rule = -N- + (0) (Observation M15): equal to Q^300
+   l = 2, component (1, 1):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (+1 q^0) (Corollary 9): equal to Q^300 | rule = -N- + (+1 Q^0) (Observation M15): equal to Q^300
+   l = 2, component (3, 1):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (0) (Corollary 9): equal to Q^300 | rule = -N- + (0) (Observation M15): equal to Q^300
+   l = 2, component (5, 1):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (-1 q^-1) (Corollary 9): equal to Q^300 | rule = +N- + (-1 Q^1) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (0) (Corollary 9): equal to Q^300 | rule = -N- + (0) (Observation M15): equal to Q^300
+k = 3
+   l = 1, component (1, 5):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (+1 q^-1 +2 q^0) (Corollary 9): equal to Q^300 | rule = -N- + (+2 Q^0 +1 Q^1) (Observation M15): equal to Q^300
+   l = 1, component (3, 5):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (+2 q^0) (Corollary 9): equal to Q^300 | rule = -N- + (+2 Q^0) (Observation M15): equal to Q^300
+   l = 1, component (5, 5):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (+1 q^0) (Corollary 9): equal to Q^300 | rule = -N- + (+1 Q^0) (Observation M15): equal to Q^300
+   l = 1, component (7, 5):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (0) (Corollary 9): equal to Q^300 | rule = -N- + (0) (Observation M15): equal to Q^300
+   l = 2, component (1, 3):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (+2 q^0) (Corollary 9): equal to Q^300 | rule = -N- + (+2 Q^0) (Observation M15): equal to Q^300
+   l = 2, component (3, 3):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (+1 q^0) (Corollary 9): equal to Q^300 | rule = -N- + (+1 Q^0) (Observation M15): equal to Q^300
+   l = 2, component (5, 3):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (0) (Corollary 9): equal to Q^300 | rule = -N- + (0) (Observation M15): equal to Q^300
+   l = 2, component (7, 3):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (-1 q^-1) (Corollary 9): equal to Q^300 | rule = +N- + (-1 Q^1) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (0) (Corollary 9): equal to Q^300 | rule = -N- + (0) (Observation M15): equal to Q^300
+   l = 3, component (1, 1):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (+1 q^0) (Corollary 9): equal to Q^300 | rule = -N- + (+1 Q^0) (Observation M15): equal to Q^300
+   l = 3, component (3, 1):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (0) (Corollary 9): equal to Q^300 | rule = +N- + (0) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (0) (Corollary 9): equal to Q^300 | rule = -N- + (0) (Observation M15): equal to Q^300
+   l = 3, component (5, 1):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (-1 q^-1) (Corollary 9): equal to Q^300 | rule = +N- + (-1 Q^1) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (0) (Corollary 9): equal to Q^300 | rule = -N- + (0) (Observation M15): equal to Q^300
+   l = 3, component (7, 1):
+      family 1: Hecke form (Theorem 113): equal to Q^300 | series = -N+ + (-2 q^-2) (Corollary 9): equal to Q^300 | rule = +N- + (-2 Q^2) (Observation M15): equal to Q^300
+      family 2: Hecke form (Theorem 113): equal to Q^300 | series = +N+ + (0) (Corollary 9): equal to Q^300 | rule = -N- + (0) (Observation M15): equal to Q^300
+all equal

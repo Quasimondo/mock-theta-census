@@ -1,0 +1,14 @@
+A. the components with al = 3 (k = 2), order 300
+   Q N-(3,3) = z01 (Q w+) - z00 w-          : equal to Q^300
+   Q N-(3,1) = -z10 (Q w+) + Q z11 w-       : equal to Q^300
+   Q w+ = -Q^2 z11 N-(3,3) - Q z00 N-(3,1)  : equal to Q^300
+   w-  = -Q z10 N-(3,3) - Q z01 N-(3,1)     : equal to Q^300
+B. the pairings (Theorem 115)
+   (Q)_inf sum Q^{i^2-2i} a_{2i}/(Q)_{2i}     = N(1,2)     : equal to Q^300
+   (Q)_inf sum Q^{i^2-2i} b_{2i}/(Q)_{2i}     = N(3,2)     : equal to Q^300
+   (Q)_inf sum Q^{i^2-i} a_{2i+1}/(Q)_{2i+1}  = Q^3 N(4,2) : equal to Q^300
+   (Q)_inf sum Q^{i^2-i} b_{2i+1}/(Q)_{2i+1}  = N(2,2)     : equal to Q^300
+C. the finite identities (Lemma P84), a_kappa = Q^kappa e_kappa, b_kappa = Q^{kappa-1} D_kappa
+   (E1'), (E2'), (O1'), (O2') hold for kappa <= 45 (as series to Q^300): True
+D. the weights as Taylor coefficients of dilates of omega (exponents in units of 1/4), kappa <= 40
+   True

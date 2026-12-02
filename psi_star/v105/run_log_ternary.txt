@@ -1,0 +1,10 @@
+0. P(1,8) and P(3,4) as theta series, to Q^300: True True
+1. isometry and common wall on 1000 random points: True
+2. box |M|, |Y|, |X| <= 60: (sign of the A measure, sign of the B measure): number of points
+    (-1, -1) 3072
+    (-1, 0) 3072
+    (0, -1) 3456
+    (0, 1) 3456
+    (1, 0) 3072
+    (1, 1) 3072
+   both nonzero: 6144, of these with opposite signs: 0; A only: 6144; B only: 6912

@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: prove Obse
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v105.md` tried to prove (★) of §2, without success. It adds the two components with α = 3 (open item 5 of §6 led to them): sums with the weights Q^{(κ−2)²/4}/(Q)_κ, whose pairings are the characters χ_{r,2} of M(5,7), so the three values of the second index are the three values of α. The products in the theta identities of §4 and in (★) are put into one ternary quadratic space there (§5 of v105).
+
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order), **classical (from memory)**.
 
 Notation of v101 to v103: u_j the lattice values of k = 1; T_{2,ℓ} = −Q^{Q(a)}N_a^− for F₁(2, ℓ), T^{(3)}_{2,ℓ} = +Q^{Q(a)}N_a^− for F₃(2, ℓ); R_{2,ℓ}, R^{(3)}_{2,ℓ} the double sums of v101 §1; a_κ, b_κ, c_κ, 𝒜\*, ℬ\*, 𝒞\* of v103; χ = ℓ − 1. [A; B] is the Gaussian binomial in Q, zero unless 0 ≤ B ≤ A. (x)ₙ = (x;Q)ₙ.
