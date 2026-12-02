@@ -1,0 +1,7 @@
+9936 formulas, 8869 groups under the 25-coefficient test of search.py
+951 groups contain more than one formula (2008 formulas; sizes up to 4)
+exact coefficients to q^399, 300 coefficients compared from the first nonzero one, 5 s
+largest coefficient met: about 10^22 (exact integers; int64 would overflow beyond 10^18)
+formulas whose first 40 exact coefficients differ from search.py: 0
+formulas with fewer than 300 coefficients available after the first nonzero one: 0
+groups that split: 0
