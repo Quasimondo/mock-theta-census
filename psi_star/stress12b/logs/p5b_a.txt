@@ -1,0 +1,6 @@
+(a) continuation of M across the real axis by extrapolation from above (nodes s0 + k h along the path, 8 nodes h = 0.04 and
+    15 nodes h = 0.02, s0 chosen so that the first node is at Im x = 0.05); 20 digits
+   x0 = (1.0 - 0.05j): second sheet Pi^rho vs kernel integrals 3.96e-21; first sheet (principal root) vs kernel 3.52 [160 s]
+   path at 90 degrees (crosses the axis at 1.0): extrapolation vs kernel 2.95e-7 (8 nodes), 4.28e-12 (15 nodes); halving 2.95e-7; vs Pi^rho 4.28e-12 [206 s]
+   path at 60 degrees (crosses the axis at 1.03): extrapolation vs kernel 2.41e-7 (8 nodes), 2.74e-12 (15 nodes); halving 2.41e-7; vs Pi^rho 2.74e-12 [254 s]
+   control: vertical path across the negative axis to (-0.5 - 0.05j): extrapolation vs kernel 1.18 (8), 1.18 (15); halving 4.47e-5 [1892 s]

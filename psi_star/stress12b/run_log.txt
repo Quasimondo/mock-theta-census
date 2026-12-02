@@ -1,0 +1,93 @@
+=== Item 1: M6 (m6.py fit; values in logs/m6_values.txt) ===
+M6: radial limits at Q = zeta e^{-eps}, extrapolated from eps in [eps_max/2, eps_max] (5 and 9 nodes); target: the member at q = 1/zeta
+   zeta = e(0/1), z = (0.7 - 0.4j)   target (1.0 + 0.0j)             G1: lim (5.9506415e+16 + 6.5854255e+16j) (|lim - target| 8.9e+16, 5 vs 9 nodes 8.8e+16; |G| at eps_max/2 4.83e+12); G2: lim (1.0 - 5.3579779e-12j) (|lim - target| 6.9e-12, 5 vs 9 nodes 5.4e-8; |G| at eps_max/2 0.991); G3: lim (5.9506415e+16 + 6.5854255e+16j) (|lim - target| 8.9e+16, 5 vs 9 nodes 8.8e+16; |G| at eps_max/2 4.83e+12)
+   zeta = e(0/1), z = (0.825 + 0.565j) target (1.0 + 0.0j)             G1: lim (8.0810472e+14 + 1.0650954e+16j) (|lim - target| 1.1e+16, 5 vs 9 nodes 1.1e+16; |G| at eps_max/2 6.62e+11); G2: lim (1.0 + 1.3345255e-11j) (|lim - target| 3.1e-11, 5 vs 9 nodes 1.4e-7; |G| at eps_max/2 0.99); G3: lim (8.0810472e+14 + 1.0650954e+16j) (|lim - target| 1.1e+16, 5 vs 9 nodes 1.1e+16; |G| at eps_max/2 6.62e+11)
+   zeta = e(0/1), z = (-0.5 + 0.3j)  target (1.0 + 0.0j)             G1: lim (1.0 + 5.8045685e-10j) (|lim - target| 6.2e-10, 5 vs 9 nodes 3.8e-7; |G| at eps_max/2 1.01); G2: lim (1.0 + 5.1643464e-10j) (|lim - target| 5.6e-10, 5 vs 9 nodes 3.8e-7; |G| at eps_max/2 1.01); G3: lim (1.0 + 5.8045685e-10j) (|lim - target| 6.2e-10, 5 vs 9 nodes 3.8e-7; |G| at eps_max/2 1.01)
+   zeta = e(0/1), z = (2.0 + 0.5j)   target (1.0 + 0.0j)             G1: lim (2.2796262e+23 + 1.316408e+24j) (|lim - target| 1.3e+24, 5 vs 9 nodes 1.3e+24; |G| at eps_max/2 9.79e+19); G2: lim (1.0 + 4.9196834e-10j) (|lim - target| 5.0e-10, 5 vs 9 nodes 7.3e-7; |G| at eps_max/2 0.976); G3: lim (2.2796262e+23 + 1.316408e+24j) (|lim - target| 1.3e+24, 5 vs 9 nodes 1.3e+24; |G| at eps_max/2 9.79e+19)
+   zeta = e(1/2), z = (0.7 - 0.4j)   target (-0.4 + 0.8j)            G1: lim (-0.39999966 + 0.80000014j) (|lim - target| 3.7e-7, 5 vs 9 nodes 6.8e-7; |G| at eps_max/2 0.905); G2: lim (-0.39999966 + 0.80000014j) (|lim - target| 3.7e-7, 5 vs 9 nodes 6.8e-7; |G| at eps_max/2 0.905); G3: lim (-0.4 + 0.8j) (|lim - target| 4.6e-10, 5 vs 9 nodes 4.6e-7; |G| at eps_max/2 0.905)
+   zeta = e(1/2), z = (0.825 + 0.565j) target (-0.65067123 - 1.1292849j) G1: lim (-0.6573649 - 1.1078123j) (|lim - target| 0.022, 5 vs 9 nodes 0.023; |G| at eps_max/2 1.32); G2: lim (-0.6573649 - 1.1078123j) (|lim - target| 0.022, 5 vs 9 nodes 0.023; |G| at eps_max/2 1.32); G3: lim (-0.65067123 - 1.1292849j) (|lim - target| 6.1e-9, 5 vs 9 nodes 2.4e-6; |G| at eps_max/2 1.32)
+   zeta = e(1/2), z = (-0.5 + 0.3j)  target (2.0 - 0.6j)             G1: lim (2.0 - 0.6j) (|lim - target| 1.4e-11, 5 vs 9 nodes 9.0e-8; |G| at eps_max/2 2.1); G2: lim (2.0 - 0.6j) (|lim - target| 1.4e-11, 5 vs 9 nodes 9.0e-8; |G| at eps_max/2 2.1); G3: lim (2.0 - 0.6j) (|lim - target| 1.4e-11, 5 vs 9 nodes 9.0e-8; |G| at eps_max/2 2.1)
+   zeta = e(1/2), z = (2.0 + 0.5j)   target (-3.0 - 1.0j)            G1: lim (-3.1550184 + 0.55050011j) (|lim - target| 1.6, 5 vs 9 nodes 1.3; |G| at eps_max/2 3.35); G2: lim (-3.1550184 + 0.55050011j) (|lim - target| 1.6, 5 vs 9 nodes 1.3; |G| at eps_max/2 3.35); G3: lim (-3.0026141 - 1.0007048j) (|lim - target| 0.0027, 5 vs 9 nodes 0.0095; |G| at eps_max/2 3.35)
+   zeta = e(1/4), z = (0.7 - 0.4j)   target (1.732 + 2.776j)         G1: lim (1.7308882 + 2.7756523j) (|lim - target| 0.0012, 4 vs 5 nodes 0.0022; |G| at eps_max/2 3.28); G2: lim (1.7308882 + 2.7756523j) (|lim - target| 0.0012, 4 vs 5 nodes 0.0022; |G| at eps_max/2 3.28); G3: lim (1.732 + 2.7760001j) (|lim - target| 7.8e-8, 4 vs 5 nodes 1.8e-6; |G| at eps_max/2 3.28)
+   zeta = e(1/4), z = (0.825 + 0.565j) target (0.70999279 - 5.2954463j) G1: lim (4.1957849e+10 + 3.3899517e+10j) (|lim - target| 5.4e+10, 4 vs 5 nodes 5.6e+10; |G| at eps_max/2 6.69e+8); G2: lim (4.1957849e+10 + 3.3899517e+10j) (|lim - target| 5.4e+10, 4 vs 5 nodes 5.6e+10; |G| at eps_max/2 6.69e+8); G3: lim (0.70999292 - 5.2954454j) (|lim - target| 9.1e-7, 4 vs 5 nodes 1.5e-5; |G| at eps_max/2 5.32)
+   zeta = e(1/4), z = (-0.5 + 0.3j)  target (1.04 + 0.928j)          G1: lim (1.04 + 0.928j) (|lim - target| 7.4e-10, 4 vs 5 nodes 4.2e-8; |G| at eps_max/2 1.39); G2: lim (1.04 + 0.928j) (|lim - target| 7.4e-10, 4 vs 5 nodes 4.2e-8; |G| at eps_max/2 1.39); G3: lim (1.04 + 0.928j) (|lim - target| 7.4e-10, 4 vs 5 nodes 4.2e-8; |G| at eps_max/2 1.39)
+   zeta = e(1/4), z = (2.0 + 0.5j)   target (-34.0 - 21.5j)          G1: lim (49.658695 + 715.34683j) (|lim - target| 7.4e+2, 4 vs 5 nodes 7.2e+2; |G| at eps_max/2 80.7); G2: lim (49.658695 + 715.34683j) (|lim - target| 7.4e+2, 4 vs 5 nodes 7.2e+2; |G| at eps_max/2 80.7); G3: lim (-34.273029 - 19.43016j) (|lim - target| 2.1, 4 vs 5 nodes 2.8; |G| at eps_max/2 42.9)
+
+=== Item 1: the rest of M4 (m4rest.py) ===
+   x = (-1.1 - 0.4j) a = (0.6 - 0.05j)  |B0(1/2)| 2.6e-46; 1->1 1.1e-40  2->3 1.1e-40  3->2 1.1e-40  2->2 0.019  1->2 0.19  3->3 0.019; |G1 - G2| 0.2 [220 s]
+   x = (-1.1 - 0.4j) a = (0.45 + 0.2j)  |B0(1/2)| 1.8e-45; 1->1 1.3e-40  2->3 1.3e-40  3->2 1.3e-40  2->2 0.054  1->2 0.77  3->3 0.054; |G1 - G2| 0.74 [230 s]
+   x = (-1.1 - 0.4j) a = 0.5            |B0(1/2)| 4.5e-46; 1->1 2.1e-40  2->3 2.1e-40  3->2 2.1e-40  2->2 2.1e-40  1->2 2.1e-40  3->3 2.1e-40; |G1 - G2| 7.2e-47 [214 s]
+   x = (-1.1 - 0.4j) a = (-0.6 - 0.4j)  |B0(1/2)| 1.7e-46; 1->1 3.5e-41  2->3 3.5e-41  3->2 3.5e-41  2->2 3.5e-41  1->2 3.5e-41  3->3 3.5e-41; |G1 - G2| 1.2e-46 [225 s]
+   x = (0.25 - 0.35j) a = (0.37 + 0.1j)  |B0(1/2)| 2.0e-45; 1->1 8.5e-39  2->3 1.2e-38  3->2 1.2e-38  2->2 0.75  1->2 0.084  3->3 0.75; |G1 - G2| 0.74 [210 s]
+   x = (0.25 - 0.35j) a = (0.6 - 0.05j)  |B0(1/2)| 9.0e-47; 1->1 4.8e-40  2->3 4.7e-40  3->2 6.2e-40  2->2 0.29  1->2 0.037  3->3 0.29; |G1 - G2| 0.27 [204 s]
+   x = (0.25 - 0.35j) a = (0.45 + 0.2j)  |B0(1/2)| 1.4e-46; 1->1 7.0e-40  2->3 5.8e-40  3->2 7.8e-40  2->2 1.0  1->2 0.13  3->3 1.0; |G1 - G2| 0.92 [210 s]
+   x = (0.25 - 0.35j) a = 0.5            |B0(1/2)| 6.2e-46; 1->1 4.6e-39  2->3 4.6e-39  3->2 4.7e-39  2->2 4.7e-39  1->2 4.7e-39  3->3 4.6e-39; |G1 - G2| 2.7e-47 [188 s]
+   x = (0.25 - 0.35j) a = (0.75 - 0.35j) |B0(1/2)| 1.3e-46; 1->1 5.0e-40  2->3 5.0e-40  3->2 5.1e-40  2->2 5.1e-40  1->2 5.1e-40  3->3 5.0e-40; |G1 - G2| 1.1e-46 [191 s]
+
+=== Item 2: Theorem 33 at |Im tau| < 0.005 (thm33b.py; the first line is from a first version that logged only finished pairs) ===
+   tau = -2-0.002i: DROPPED after 1800 s (limit 1800 s); finished precisions: [40]
+   tau = -2-0.002i, 40 digits: T vs P3 5.45e+68; |N| 2.358 [861 s]
+   tau = -0.05-0.002i, 60 digits (estimated loss 28): T vs P3 2.49e-60; |N| 3.02 [23 s]
+   tau = -1-0.001i, 90 digits (estimated loss 57): T vs P3 8.76e+126; |N| 2.124 [1068 s]
+   tau = -2-0.002i, 140 digits: DROPPED after 1200 s
+   tau = -4-0.01i, 60 digits (estimated loss 91): T vs P3 1.12e-39; |N| 3.071 [883 s]
+   tau = -20-0.08i, 60 digits: DROPPED after 1200 s
+   tau = -0.05-0.002i, 85 digits: T vs P3 2.43e-85; T(60) vs T(85) 2.77e-60 [33 s]
+
+=== Item 3: Lemma P5 (ii) (p5b.py) ===
+(a) continuation of M across the real axis by extrapolation from above (nodes s0 + k h along the path, 8 nodes h = 0.04 and
+    15 nodes h = 0.02, s0 chosen so that the first node is at Im x = 0.05); 20 digits
+   x0 = (1.0 - 0.05j): second sheet Pi^rho vs kernel integrals 3.96e-21; first sheet (principal root) vs kernel 3.52 [160 s]
+   path at 90 degrees (crosses the axis at 1.0): extrapolation vs kernel 2.95e-7 (8 nodes), 4.28e-12 (15 nodes); halving 2.95e-7; vs Pi^rho 4.28e-12 [206 s]
+   path at 60 degrees (crosses the axis at 1.03): extrapolation vs kernel 2.41e-7 (8 nodes), 2.74e-12 (15 nodes); halving 2.41e-7; vs Pi^rho 2.74e-12 [254 s]
+   control: vertical path across the negative axis to (-0.5 - 0.05j): extrapolation vs kernel 1.18 (8), 1.18 (15); halving 4.47e-5 [1892 s]
+
+(b) near the cut of -1/x: 2 kappa c0 S [E - Y](-1/x) (Y on the straight segment, 64 and 256 pieces) against M by kernel
+    integrals (graded adaptive quadrature); and the first sheet 2 kappa c0 S Pi(-1/x) (principal root) as control; 20 digits
+   x = (-0.3 - 0.05j) E - Y vs kernel: 9.1e-12 (64), 8.71e-14 (256); first sheet vs kernel 0.977; |M| 1.54 [938 s]
+   x = (-2.0 - 0.1j) kernel integrals: DROPPED after 1200 s (the dual nome |e^{-pi i x}| = 0.73 is close to 1 on the nearly flat lines)
+   x = (-0.5 - 0.01j): not attempted (stopped after the two points above; the same cost: admissible angles below 0.01)
+
+=== Item 4: v74's b_k and the Borel analysis (b74.py, K = 60) ===
+(a) b_k from my own Laplace expansion (D = 200 digits, K = 60)
+   series set up [260 s]
+   Laplace coefficients done [287 s]
+   b1 = -0.3503288904374106209738988; v74's closed form -0.3503288904374106209738988; difference 8.17e-202
+   b2 = 0.1261486376878522585146341; v74's closed form 0.1261486376878522585146341; difference 2.65e-201
+   b3 = -0.07539451825663058728128808; v74's closed form -0.07539451825663058728128808; difference 6.53e-201
+   b4 = 0.0691008110658 (v74: 0.069101)
+   b5 = -0.0843428685478 (v74: -0.084343)
+   b6 = 0.12737901609 (v74: 0.127379)
+   b20 = 3714556.94845 (v74: 3.7e6)
+   b40 = 5.99650593958e+24 (v74: 6.0e24)
+   exactness: b_k in Q(sqrt5)? integer relation [b_k, 1, sqrt5] (coefficients up to 10^40):
+     b4 = 314.224207698567708333333333333 + -140.494434895833333333333333333 sqrt5   (check 3.8e-199)
+        as fractions: (-19305935321 + 8631978080 sqrt5)/-61440000
+     b5 = 4312.439777150390625 + -1928.61941739396158854166666667 sqrt5   (check 3.28e-198)
+        as fractions: (52991259981624 + -23698875400937 sqrt5)/12288000000
+     b6 = 72255.3049614108171251085069444 + -32313.4977601107042100694444444 sqrt5   (check 2.69e-197)
+        as fractions: (213089564967795869 + -95296382514297680 sqrt5)/2949120000000
+     b8 = 32631615.4170396479690076472267 + -14593301.8455731656642162989056 sqrt5   (check 2.91e-194)
+        as fractions: (-8622615649419517009005041 + 3856150891157979395399360 sqrt5)/-264241152000000000
+     b10 = 24383251568.5876836635738631589 + -10904521602.6541507307118893778 sqrt5   (check 3.42e-191)
+        as fractions: (-927800421694475982375504677500949 + 414924962442367542719753005818800 sqrt5)/-38050725888000000000000
+
+(b) Borel analysis of b_k (from logs/b74_coeffs.txt)
+   r_k = b_k (-A)^k / Gamma(k + 1/2), A = 11 pi^2/30:
+   k=10: 0.99869885, k=16: 1.0134658, k=22: 1.0217279, k=28: 1.0254414, k=34: 1.0267256, k=40: 1.0268036
+   least squares r_k = C + sum_{j<=5} a_j/k^j over k = 30..60: C = 1.01712351706572, a1 = -0.11027803 (residual 3.6e-7)
+   least squares r_k = C + sum_{j<=5} a_j/k^j over k = 40..60: C = 1.01791357795632, a1 = -0.28995775 (residual 3.2e-9)
+   ratio estimates A_k = (k + 1/2)/(-b_{k+1}/b_k): k=10: 3.608782084, k=20: 3.614861233, k=30: 3.618044403, k=38: 3.618929944
+   Richardson limit of A_k (k = 56..59): 3.61855336423137; 11 pi^2/30 = 3.6188549470661
+   Richardson limit of A_k (k = 54..59): 3.61954899197851; 11 pi^2/30 = 3.6188549470661
+   Pade [12/12] of the Borel transform: nearest poles not cancelled by a zero (distance to the nearest zero): -3.61905353265 (0.14), -3.75866738788 (0.0033), -4.01201936265 (0.075)
+   Pade [16/16] of the Borel transform: nearest poles not cancelled by a zero (distance to the nearest zero): -3.61892370224 (0.1), -3.72397355479 (0.0025), -4.02027003329 (0.076)
+   Pade [20/20] of the Borel transform: nearest poles not cancelled by a zero (distance to the nearest zero): -3.61894559214 (0.11), -3.73087864019 (0.0027), -4.01486541263 (0.072)
+   Pade [29/29] of the Borel transform: nearest poles not cancelled by a zero (distance to the nearest zero): -3.60310215019 (9.3e-5), -3.61910695805 (0.016), -3.73728869717 (0.0027)
+   -A = -3.61885494707; the type: r_k -> C means b_k ~ C Gamma(k + 1/2) (-1/A)^k, i.e. a singularity (1 + zeta/A)^{-1/2} type in
+   the Borel variable with Gamma(k + 1/2) weights: a simple pole of sum b_k zeta^k/Gamma(k + 1/2) at zeta = -A
+
+=== Item 5: v86 §3 Remark 1 (remark1.py) ===
+v86 §3 Remark 1 at x = (0.3 - 0.6j), a = (0.37 + 0.1j) (45 digits). Reference M4 (set C1 -> C1): 2.56e-40
+   alpha = (0.13 + 0.05j): alpha/x: single 0.526, mean {d,1/d} 2.62; alpha/x + 1/4 - 1/(4x) (v86): single 1.73, mean {d,1/d} 1.38; -alpha/x: single 3.6, mean {d,1/d} 2.62; -(alpha/x + 1/4 - 1/(4x)): single 1.32, mean {d,1/d} 1.38
+   alpha = (-0.31 + 0.12j): alpha/x: single 1.4, mean {d,1/d} 16.5; alpha/x + 1/4 - 1/(4x) (v86): single 6.2, mean {d,1/d} 11.1; -alpha/x: single 3.1, mean {d,1/d} 16.5; -(alpha/x + 1/4 - 1/(4x)): single 6.2, mean {d,1/d} 11.1
