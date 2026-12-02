@@ -29,6 +29,7 @@ which contains Ramanujan's fifth-order mock theta functions ψ₁, ψ₀ (y = �
 | How it relates to other work (GGMW; dual false theta functions; 3d modularity; odd-even partitions and the Lost Notebook) | [Related work](#related-work), [`docs/related-ggmw.md`](docs/related-ggmw.md), [`docs/related-dual-false-theta.md`](docs/related-dual-false-theta.md), [`docs/related-arithmetic.md`](docs/related-arithmetic.md) |
 | Formulas to copy (LaTeX, Unicode, plain text, Mathematica) | [`docs/formulas.md`](docs/formulas.md) |
 | Interactive pages: the explorer and the classifier | [quasimondo.github.io/mock-theta-census](https://quasimondo.github.io/mock-theta-census/) ([Explorer](https://quasimondo.github.io/mock-theta-census/explorer-v4.html), [Fingerprints](https://quasimondo.github.io/mock-theta-census/fingerprints-v3.html)) |
+| The status of every statement: its label, its declared inputs, later changes, the check status of its addendum. Generated from the addenda by `psi_star/theorems/status_table.py`; this is the one place to look up a status | [`docs/status-table-v1.md`](docs/status-table-v1.md) |
 | Every step as it happened: the addenda v2–v91, each with scripts and (through v90, except v80, v86–v88) a check note | [`docs/`](docs/), `psi_star/vN/` |
 
 **How we got here.**

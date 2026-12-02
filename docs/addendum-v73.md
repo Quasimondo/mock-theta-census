@@ -4,8 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open items
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v73/check_v73.py`, own code from the text; nothing from `proofs.py` or v55–v65; a spot check). Exact, as series in Q^{1/4} with rational coefficients: Lemma P37 (both components) to Q⁴⁰; Lemma P38: the recursion Y₀ = Y₁ − QY₂ for ν and Υ, and the three Casoratians, to Q⁴⁰; Proposition U (both identities) to Q⁴⁰; Lemma P39, the closed form Y = (−Q;Q)∞(½ + Λ) and Theorem 66 against 𝔰, 𝔨, 𝔐 of v72 built from their definitions, to Q²⁰ (the limit of the sums of tails with negative shifts at this length); φ_ev = 1 + 24Q + 24Q² + 96Q³ + …. Numerically (30 digits): 𝔐(X) = m(1, X², X) at two X (8·10⁻³¹); Lemma P40 at two (q, z) (4·10⁻³¹); the second form X = Σ (−1)ᵏQ^{k²}m(Q^{2k}, Q², Q)/(Q;Q)_{2k} at one Q (6·10⁻²³, the truncation of the series side). Not checked: Theorem 64, Lemma P41, Theorems 65 and 67 (they need the state integrals); the proofs not read.
 
-Not yet checked by the second instance.
-
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 2 of §6 (the expansion of n₊ at x → −i∞) is treated in `addendum-v74.md` (Theorems 68, 69).
 
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 1 of §6 is done in `addendum-v76.md`: Proposition U is proved among q-series (Theorem 72 there; Υ_i in closed form for all i ∈ ℤ), without Theorems 20, 37 and Proposition Q. With Theorem 73 there (Theorem 43 of v60 without the integrals), Theorem 65 below rests on Theorem 37 alone.
