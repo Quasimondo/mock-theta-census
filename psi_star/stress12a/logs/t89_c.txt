@@ -1,0 +1,6 @@
+
+(c) Lemma P58 at a new x: J0(a1/b; wt) and I(a1/b) by my Theorems 38, 37 (series), along b(L* + i eta) (round 6 line quadrature),
+    and on round 4's tilted straight line of v35 below the axis; relative differences to the series; 25 digits
+   x = (1.1 - 0.35j) c0 = (0.23 - 0.05j) khat = 0.643: J0 along b(L*+i eta), eta = -0.0238, 0.31: 6.49e-26, 6.49e-26; tilted line 6.69e-26;  I along eta = -0.25, 0.6: 1.41e-25, 1.41e-25; tilted line 1.41e-25 [119 s]
+   x = (-0.7 - 0.45j) c0 = (0.6 + 0.3j) khat = -0.167: J0 along b(L*+i eta), eta = -0.389, -0.278: 5.84e-26, 5.84e-26; tilted line 6.02e-26;  I along eta = -0.25, 0.6: 2.89e-26, 2.89e-26; tilted line 2.89e-26 [175 s]
+   x = (0.2 - 1.6j) c0 = (0.3 + 1.0j) khat = -0.125: J0 along b(L*+i eta), eta = -0.375, -0.25: 6.29e-26, 6.29e-26; tilted line 5.79e-26;  I along eta = -0.25, 0.6: 2.92e-26, 2.92e-26; tilted line 2.92e-26 [206 s]
