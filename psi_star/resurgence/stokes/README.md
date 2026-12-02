@@ -43,6 +43,18 @@ The 300-coefficient file agrees with the 160-coefficient one to 3·10⁻¹²⁰ 
 
 **So the self Stokes constants of ψ₁\*'s saddle are 0, −1, +2 at 2π², 4π², 6π²** on the positive side, converging with the Padé order. They are the negatives on the other side, as for 4₁ in [GGM] (−8 and +8). These are the coefficients of Ind(0, −1) − 1 = −p² + 2p³ − 2p⁴ + … of T_min, the same normalisation as [GGM] (61), S_{σ₁σ₁} = Ind − 1. This is [GGM] Conjecture 4 for ψ₁\*'s state integral and T_min, at fugacity u = −1, in its first three coefficients. The next one (−2 at 8π² ≈ 79) is not resolved with 300 coefficients. The positions are p^k ↔ 2π²k because p = e^{2π²/ħ} in the normalisation of `saddle.py`.
 
+### The 4₁ control at 300 coefficients (run by Mario Klingemann locally; `coeffs_41_300.json`; `tower_41_300_log.txt`)
+
+Same method, same orders as for ψ₁\*:
+
+| Borel position | [100/100] | [140/140] | [149/149] | [GGM] |
+|---|---|---|---|---|
+| +4π² | −8.17 | −8.08 | −8.07 | −8 |
+| −4π² | +8.06 | +8.03 | +8.03 | +8 |
+| 4π² + 2i·Vol | 0.07 − 8.96i | 0.18 − 9.13i | 0.15 − 9.12i | 9 (up to the phase of the normalisation) |
+
+At [149/149] the published integers are reproduced to 0.4–1.3 %, and the error falls with the order. For ψ₁\* the same orders give −1.05, +1.03 (4π²) and +2.03 (6π²): an accuracy of 3–5 %, comparable once one allows for ψ₁\*'s cross singularities lying closer to the real axis (2.03 against 4.06). This supports reading those values as the integers −1, +1, +2.
+
 ## Running the long computation locally
 
 Needs Python 3 with `python-flint` and `mpmath` (`pip install python-flint mpmath`). In this folder:
