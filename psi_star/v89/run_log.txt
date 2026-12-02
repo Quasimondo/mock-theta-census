@@ -1,0 +1,28 @@
+1. Lemma P61: g^s_nu(z) = 1 + (1 + s/B) (z/B) g^(s/B)_nu(z/B)
+   s = (0.7 - 0.4j): 1.5e-30
+   s = (-0.2 + 0.9j): 3.2e-31
+2., 3. the regular parts at E = -1 (base Q = e^(-2 pi i x))
+   x = (0.3 - 0.6j):  L R = 3.5e-31;  L Gt - 1 = 9.9e-31;  L U - 1 = 7.1e-31;  finite part of the family - (K1 - c1 R) = 2.6e-12 (step 1e-10)
+      Gt_mu - Gt_(1/mu) = 1.8e-31;  Gt_mu - Gt_mu' - [S(mu') - S(mu)] n/J = 1.6e-31;  z d_z R - (z d_z - mu d_mu) R - [closed form of mu d_mu R] = 8.2e-22 (quotient)
+      at z0 = -1/mu: t U(z0(1+t)) at t = 1e-8, 1e-9 differ by 5.8e-9 (relative: a simple pole);  t Gt(z0(1+t)) at t = 1e-8: 5.8e-9 (no pole)
+   x = (-0.4 - 0.7j):  L R = 4.2e-31;  L Gt - 1 = 1.8e-30;  L U - 1 = 7.1e-31;  finite part of the family - (K1 - c1 R) = 2.4e-12 (step 1e-10)
+      Gt_mu - Gt_(1/mu) = 1.1e-31;  Gt_mu - Gt_mu' - [S(mu') - S(mu)] n/J = 5.5e-32;  z d_z R - (z d_z - mu d_mu) R - [closed form of mu d_mu R] = 7.5e-22 (quotient)
+      at z0 = -1/mu: t U(z0(1+t)) at t = 1e-8, 1e-9 differ by 1.2e-9 (relative: a simple pole);  t Gt(z0(1+t)) at t = 1e-8: 3.2e-9 (no pole)
+4. Theorem 91:  L[g] = N { B0'(1/2) - (2 pi i/x) K#[g] },  K#[g] = P^-1 T I((a1-1)/b) g(-T/P^2) - P^-4 T^2 I(a1/b) g(-T/P^4),  a1 = a - 1/2
+   x = (0.3 - 0.6j): |Q| = 0.0231, |P^2| = 0.00023
+     a = (0.37 + 0.1j):  |B0(1/2)| = 3.9e-30
+        al = (0.2 + 0.1j)   R (relative), pairing +/-: 1.6e-29/1.1;   U: 1.0e-20/0.57  (|U| = 0.4);   Gt: 1.0e-20
+        al = (-0.33 + 0.27j) R (relative), pairing +/-: 1.2e-28/6.0;   U: 1.0e-20/0.4  (|U| = 0.25);   Gt: 1.0e-20
+     a = (0.6 - 0.05j):  |B0(1/2)| = 1.2e-30
+        al = (0.2 + 0.1j)   R (relative), pairing +/-: 7.2e-30/0.94;   U: 1.5e-20/0.48  (|U| = 0.25);   Gt: 1.5e-20
+        al = (-0.33 + 0.27j) R (relative), pairing +/-: 1.1e-29/0.97;   U: 1.5e-20/0.25  (|U| = 0.14);   Gt: 1.5e-20
+   x = (-0.4 - 0.7j): |Q| = 0.0123, |P^2| = 0.00115
+     a = (0.37 + 0.1j):  |B0(1/2)| = 6.0e-30
+        al = (0.2 + 0.1j)   R (relative), pairing +/-: 7.4e-30/0.96;   U: 1.5e-22/0.68  (|U| = 0.41);   Gt: 1.5e-22
+        al = (-0.33 + 0.27j) R (relative), pairing +/-: 3.3e-29/0.62;   U: 1.5e-22/0.14  (|U| = 0.11);   Gt: 1.5e-22
+     a = (0.6 - 0.05j):  |B0(1/2)| = 7.5e-31
+        al = (0.2 + 0.1j)   R (relative), pairing +/-: 3.7e-30/0.99;   U: 1.9e-22/0.55  (|U| = 0.25);   Gt: 1.9e-22
+        al = (-0.33 + 0.27j) R (relative), pairing +/-: 8.6e-30/0.28;   U: 1.9e-22/0.078  (|U| = 0.04);   Gt: 1.9e-22
+5. Observation M7:  Ghat_d = U_mu + tau(d) R_mu,  mu = d^2 Q^(1/2),  tau(d) = lam_B(d) - 1/2 - lam_Q(mu),  B = Q^(1/2)
+   x = (0.3 - 0.6j):  three generic d: 1.4e-31, 1.1e-31, 1.1e-31;   Ghat^(k) - U_(mu_k), k = 1, 2, 3: 1.0e-31, 7.4e-32, 3.5e-31;   tau at d = -1, i, -i: 3.9e-31, 0.72, 0.72
+   x = (-0.4 - 0.7j):  three generic d: 1.5e-31, 9.5e-32, 8.7e-32;   Ghat^(k) - U_(mu_k), k = 1, 2, 3: 6.6e-32, 1.2e-31, 4.6e-31;   tau at d = -1, i, -i: 5.2e-32, 0.59, 0.59

@@ -6,6 +6,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the member
 
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): `addendum-v86.md` takes up open items 2, 3 and 4 of §6. General z: Θr is an Appell–Lerch sum with a direction, and the rule of §4 holds for all z for the means over a direction and its inverse (Theorem 87 there). The law through the integrals is written out and tested: on the lattice the Ĝ of §4 satisfies it; off the lattice there are three solutions, which the modular group permutes, and no single other side is established. z = 1 is not of the type of z = −1. Open item 1 (proofs of M1 to M3) is unchanged.
 
+**Stress test (round 10)** (Claude Fable 5.2, 2 Dec 2026; report `docs/psi-star-stress-test-v10.md`): nothing violated. M1 holds at thirteen roots of unity to 10⁻⁸, Theorem 86 and the rule on the lattice |k| ≤ 6 to 10⁻⁴⁵ at 60 digits, M3 at three ζ to 2·10⁻⁵ (the extrapolation). The comparison with the text of Bringmann, Lovejoy and Rolen was not attempted. See also `addendum-v89.md` for the solutions off the lattice.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **verified** (numerics or exact series to the stated order), **literature** (quoted; read today from the arXiv text through a summarising tool, not from the journal), **from memory**.
 
 Notation. (a;q)ₙ, (q)ₙ = (q;q)ₙ. The member:
