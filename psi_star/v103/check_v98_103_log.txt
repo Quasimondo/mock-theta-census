@@ -1,0 +1,22 @@
+A. Theorem 106 (v98): P1(zeta e^-s) against the formal -G(-1; zeta^-1 e^s) to s^K
+   zeta = +1: formal coefficients ['-1.0', '-1.0', '-3.5', '-16.166667', '-99.291667'] ...;  max over s in [0.0125, 0.025] of |P1 - formal to s^K|: K=0: 0.0275, K=2: 0.000301, K=4: 9.78e-6, K=6: 6.71e-7, K=8: 8.03e-8 (0 s)
+   zeta = -1: formal coefficients ['-3.0', '-15.0', '-188.5', '-3450.5', '-84124.708'] ...;  max over s in [0.00315, 0.0063] of |P1 - formal to s^K|: K=0: 0.103, K=2: 0.00103, K=4: 3.36e-5, K=6: 2.33e-6, K=8: 2.84e-7 (1 s)
+B. Corollary 5 (v98)
+   D1+(-k): ['1', '71/60', '26641/3600', '21806711/216000', '31824197281/12960000']
+   D2+(-k): ['1', '119/60', '42961/3600', '35294759/216000', '51491202721/12960000']
+   (b) k = 2: N L_1(3) = ['-56916.37668', '-91782.7581'], right side ['-56916.37668', '-91782.7581'], |diff| = 3.75e-13 (series to q^30000; tail ~ 30000^-2.5)
+   (b) k = 3: N L_0(4) = ['3405986.069', '5512681.736'], right side ['3405986.069', '5512681.736'], |diff| = 2.44e-17 (series to q^30000; tail ~ 30000^-3.5)
+C. Theorem 108 (v99), k = 2
+   |W^2 - 1| = 3.37e-31
+   tau = (0.2 + 1.15j): |U(-1/tau) - W U(tau)| = 5.64e-31 (|U| = 1.82); control, boundary weight 1: 1.12  (8 s)
+   tau = (-0.35 + 0.9j): |U(-1/tau) - W U(tau)| = 4.4e-31 (|U| = 1.82); control, boundary weight 1: 1.12  (13 s)
+D. Observation M11 (v101), k = 2, F1; Observation M12
+   l = 1: R (= 2x, from u_j) against -2 Q^Q(a) N^- (cone), modulo 2147483629, to Q^150: True (m up to 19, u_j down to j = -38); T starts [mpf('0.0'), mpf('1.0'), mpf('0.0'), mpf('-1.0'), mpf('0.5'), mpf('0.0'), mpf('1.0'), mpf('0.0')]  (17 s)
+   l = 2: R (= 2x, from u_j) against -2 Q^Q(a) N^- (cone), modulo 2147483629, to Q^150: True (m up to 18, u_j down to j = -38); T starts [mpf('0.0'), mpf('-0.5'), mpf('0.0'), mpf('1.5'), mpf('0.0'), mpf('1.0'), mpf('0.0'), mpf('0.0')]  (19 s)
+   M12: sigma*(q) = -2 (q)_inf sum q^(c(2d-1))/(q)_(c+d-1) exactly to q^400: True  (sigma* starts [0, -2, -2, -2, 0, 0, 0, 2] )
+E. v102: Kronecker; Theorem 110
+   Kronecker at x = y = (0.5 + 0.3j): 4.29e-30
+   Kronecker at x = y = (-0.3 + 0.6j): 1.65e-30
+   u_0: contour integral against the double sums: 2.66e-31 (|u| = 0.233)  (66 s)
+   u_-1: contour integral against the double sums: 2.24e-31 (|u| = 0.103)  (110 s)
+   u_2: contour integral against the double sums: 1.42e-30 (|u| = 1.02)  (157 s)

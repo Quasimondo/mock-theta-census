@@ -2,7 +2,7 @@
 
 Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of `addendum-v99.md`: generalise the double sum of v92, which is the negative half for k = 1 (Theorem 103 of v96), to k = 2. No formula was found. This addendum records the target series, one recipe that reproduces the case k = 1 exactly and fails for k = 2, and two repairs of it that were tested and fail. Scripts and output are in `psi_star/v100/`.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v103/check_v98_103.py`, one script for v98–v103, own code from the text; nothing from the scripts of v98–v103). The targets T₂,₁, T₂,₂ of §0 item 1, from my own cone sums, begin as printed. The negative searches were not repeated.
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): found in `addendum-v101.md`, by a different rule. The divergent variable is n, not the index r of the Bailey pair: summing over n first and using the lattice values u_j of the case k = 1 gives the negative halves for k = 2, 3 exactly to Q⁶⁰⁰ (Observation M11 there). The recipe of this addendum also fails for σ; its agreement at k = 1 is the finite identity of §1.
 

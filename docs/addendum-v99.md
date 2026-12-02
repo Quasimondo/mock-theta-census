@@ -2,7 +2,7 @@
 
 Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the first step towards general k, ℓ (open item of v96 to v98). What v95, v97 and v98 did for k = 1 needs, on the side of the Maass forms, only Zwegers' transformation formula. For every k it gives a vector of k(k+1) forms that the modular group maps to itself, with the matrix W_k = (4/√(pp′))·cos(παα′/2p)·cos(πββ′/2p′), p = 2k + 3, p′ = 2k + 1. So Lemma P71 applies, and for every k and ℓ the negative coefficients of the forms with positive halves F₁(k, ℓ; q) and F₃(k, ℓ; q) have, at every root of unity, the limits −F₁(k, ℓ; 1/ζ) and +F₃(k, ℓ; 1/ζ). No state integrals are used, and no q-hypergeometric form of the negative halves is found here; that is the open question of the paper for k ≥ 2. Scripts and output are in `psi_star/v99/`.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v103/check_v98_103.py`, one script for v98–v103, own code from the text; nothing from the scripts of v98–v103). Theorem 108 for k = 2: the six K₀-series of Lemma P79 (iii) from my own enumeration of the lattice, 30 digits: |U(−1/τ) − W₂U(τ)| ≤ 6·10⁻³¹ at two τ (|U| = 1.8), W₂² = 1 to 3·10⁻³¹; with weight 1 instead of ½ on the boundary the relation fails by 1.1. Not checked: Theorem 109, Corollary 6 for k ≥ 2.
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v100.md` is a first search for open item 1 of §5 at k = 2. Nothing was found; the recipe that gives the double sum at k = 1 from the Bailey pair of the paper fails at k = 2. `addendum-v101.md`: a form was then found for k = 2, 3 (Observation M11 there, exact to Q⁶⁰⁰, not proved): F₁(k, ℓ; 1/Q) and F₃(k, ℓ; 1/Q) with the sum over n replaced by the lattice values of the case k = 1.
 

@@ -2,7 +2,7 @@
 
 Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: prove Observation M11 of `addendum-v101.md` in the form of `addendum-v102.md` (the contour integral equals the negative cone sum). Result: no proof, and no route that I could finish in one session; §3 lists what was tried and why it stops. One thing was found. Splitting the rule along the three-term relation of the case k = 1 writes each negative half of k = 2 as 𝒜\*·u₀ + ℬ\*·u₋₁ + 𝒞\*, and (Q;Q)∞·𝒜\*, (Q;Q)∞·ℬ\* are theta series of modulus 35 = 5·7 with coefficients ±1, in all eight cases, exactly to Q³⁰⁰. So 𝒜\* and ℬ\* are modular functions, and the part of M11 that is not understood is the remainder 𝒞\*. Scripts and output are in `psi_star/v103/`.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v103/check_v98_103.py`, one script for v98–v103, own code from the text; nothing from the scripts of v98–v103). Nothing of this addendum itself: Observation M14 and the split were not checked. (The check of v98–v102 is in this folder.)
 
 Labels: **proved**, **verified** (exact power series to the stated order), **derivation**, **classical**.
 

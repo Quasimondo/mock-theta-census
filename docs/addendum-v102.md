@@ -2,7 +2,7 @@
 
 Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: test the idea that the lattice values u_j of the case k = 1 are sums over the negative cone with a tilted weight, so that the rule of `addendum-v101.md` becomes a statement inside the cone. Result: in the coordinates of the cone this is false. In the coordinates (a, B) of the double sum of v92 it is true and exact: all u_j are one functional L applied to t^j/(t;Q)∞, where L sums over two opposite quadrants. L is a contour integral against Kronecker's theta quotient. So the rule of v101 is one formula, and the terms of the divergent series are the residues of the integrand. Observation M11 itself stays unproved; the new form was computed without the lattice values and agrees with the cone sums for k = 2, …, 5. Scripts and output are in `psi_star/v102/`.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v103/check_v98_103.py`, one script for v98–v103, own code from the text; nothing from the scripts of v98–v103). Kronecker's identity at x = y, two points (4·10⁻³⁰). Theorem 110: u_j as the contour integral on |t| = 0.6 at Q = 0.25 + 0.15i against the double sums of v92, j = 0, −1, 2 (≤ 1.4·10⁻³⁰). Not checked: M13 (k = 4, 5), the proof of Lemma P81.
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v103.md` tries to prove M11 in the form of Theorem 110 (c) and does not succeed (open item 1 of §5). It finds that for k = 2 the rule splits into theta quotients of modulus 35 times u₀ and u₋₁, plus a remainder (Observation M14 there).
 
