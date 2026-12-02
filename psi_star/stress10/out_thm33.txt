@@ -1,2 +1,10 @@
 Theorem 33 below the negative real axis (digits per point: the loss near the axis is cancellation, see the 20-digit run in the report). N by T (Theorem 38) and Q (quadrature along b L*); P by round 6's (the second routes Q and P at the validation point only)
 period integral (P) and by Lemma P3 (L); K = round 4's kernel integrals where they converge (validation rows)
+   tau = (-2.0 - 0.3j)    (20 digits) |N| 0.754: T vs P3 3.42e-21; Q vs P3 2.9e-21; T vs Q 4.8e-21; P(period) vs P3 1.88e-21; K vs P3 2.9e-21 [T 3 s, total 228 s]
+   tau = (-0.5 - 0.1j)    (20 digits) |N| 0.9804: T vs P3 2.1e-21; Q -; P -; K vs P3 2.44e-21 [T 3 s, total 9 s]
+   tau = (-2.0 - 0.05j)   (30 digits) |N| 1.764: T vs P3 1.55e-27; Q -; P - [T 6 s, total 6 s]
+   tau = (-2.0 - 0.02j)   (35 digits) |N| 2.78: T vs P3 3.35e-26; Q -; P - [T 14 s, total 14 s]
+   tau = (-0.5 - 0.01j)   (35 digits) |N| 3.526: T vs P3 1.04e-31; Q -; P - [T 6 s, total 6 s]
+   tau = (-8.0 - 0.05j)   (35 digits) |N| 1.546: T vs P3 5.67e-33; Q -; P - [T 142 s, total 142 s]
+   tau = (-0.3 - 0.03j)   (35 digits) |N| 1.972: T vs P3 9.36e-36; Q -; P - [T 5 s, total 5 s]
+   tau = (-1.5 - 0.005j)  (40 digits) |N| 5.47: T vs P3 2.2e-30; Q -; P - [T 44 s, total 44 s]

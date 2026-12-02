@@ -16,6 +16,6 @@ python3 w3.py 18 > out_w3.txt 2>&1
 python3 m1.py > out_m1.txt 2>&1
 python3 m3.py a2 > out_m3_a.txt 2>&1
 python3 m3.py b > out_m3_b.txt 2>&1
-for p in a b c d e e2; do python3 v86.py $p > out_v86_$p.txt 2>&1; done
+for p in a b c d e e2; do python3 v86.py $p > out_v86_$p.txt 2>&1; done   # (c, d were completed in the session with "c 3", "d 1" into out_v86_c2, out_v86_d2 after a restart)
 for p in a b; do python3 law_up.py $p > out_law_$p.txt 2>&1; done
 ./merge.sh
