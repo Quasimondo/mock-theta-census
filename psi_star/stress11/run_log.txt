@@ -1,0 +1,104 @@
+=== Lemma P74, Theorem 98, M8, M9 (maass11.py) ===
+(a) exact series to Q^400 (coefficients of 2x the series, integers)
+   M8: 2 P1 (cone sum) against the double sum -(Q)_inf sum Q^{ab}/(Q)_{a+b-1}: mismatches [] [1 s]
+   M9: 2 P3 (cone sum) against -2 Q^{-1} Ghat(-1/Q) (v93 §1): mismatches []; 2P3 = [1, -2, -3, -2, -2, 0, -1, 2, 0, 2] ... [1 s]
+   j = 1, a = (3/10, 1/6): positive half against q^11/60 G(-q^0; q): 0 mismatches, 0 off-class, 0 missing; negative half against Q^-11/60 P1 (cone sums): 0 mismatches, 0 off-class, 0 missing (to |m| = 118) [1 s]
+   j = 3, a = (-1/10, 1/6): positive half against q^59/60 G(-q^1; q): 0 mismatches, 0 off-class, 0 missing; negative half against Q^1/60 P3 (cone sums): 0 mismatches, 0 off-class, 0 missing (to |m| = 118) [2 s]
+
+
+(b) Theorem 98 from the K0-series (40 digits; coefficients from G(-1;q), G(-q;q) and the double sums, to |m| < 70)
+    |U(-1/tau) - N U(tau)|/|U|, |U(tau+1) - D U(tau)|/|U|; control: negative halves with the other sign; N^2 - 1
+    |N^2 - 1| = 1.15e-41
+   tau = (0.0 + 1.0j) v = 1.000, v(-1/tau) = 1.000: S 3.75e-42, T 7.51e-42; control S 1.05 (|U| 1.53)
+   tau = (0.3 + 0.8j) v = 0.800, v(-1/tau) = 1.096: S 4.02e-41, T 4.72e-41; control S 1.05 (|U| 1.59)
+   tau = (-0.45 + 1.1j) v = 1.100, v(-1/tau) = 0.779: S 2.1e-41, T 1.73e-41; control S 1.05 (|U| 1.51)
+   tau = (0.25 + 0.6j) v = 0.600, v(-1/tau) = 1.420: S 2.55e-41, T 5.26e-42; control S 1.06 (|U| 1.64)
+   tau = (-0.6 + 0.8j) v = 0.800, v(-1/tau) = 0.800: S 2.63e-41, T 3.46e-41; control S 1.04 (|U| 1.59)
+   tau = (0.1 + 0.62j) v = 0.620, v(-1/tau) = 1.572: S 5.71e-41, T 9.25e-41; control S 1.07 (|U| 1.62)
+
+
+(c) u_a for a1 or a2 in 1/2 + Z, from the lattice definition (rho weights; phase e(B(r, b)) with b = (1/10, 1/6)), tau = (0.21 + 0.83j)
+   a = (1/2, 1/6): |Phi_{a,b}| = 1.77e-32 (largest term 0.0461)
+   a = (3/10, 1/2): |Phi_{a,b}| = 4.17e-32 (largest term 0.29)
+   a = (1/2, 1/2): |Phi_{a,b}| = 5.08e-32 (largest term 0.138)
+   a = (7/10, -1/2): |Phi_{a,b}| = 1.09e-31 (largest term 0.29)
+   a = (1/2, 5/6): |Phi_{a,b}| = 3.66e-32 (largest term 0.0461)
+   a = (3/10, 1/6): |Phi_{a,b}| = 0.407 (largest term 0.448)
+   a = (-1/10, 1/6): |Phi_{a,b}| = 1.17 (largest term 1.28)
+
+=== Theorems 100, 101, 102 (a) (law11.py a-c) ===
+(a) Theorem 101 / Proposition M: |I(v) - closed form|/|closed form| at v = 0, 1/b, b, b + 1/b (30 digits)
+   above, x = (0.3 + 0.8j)  round 4         1.57e-31  1.72e-31  3.87e-31  6.24e-32 [0 s]
+   above, x = (-0.45 + 1.1j) round 4         1.57e-31  3.79e-31  2.69e-31  2.35e-31 [0 s]
+   above, x = (1.2 + 0.5j)  round 4         1.99e-32  3.6e-31  3.38e-32  3.68e-31 [1 s]
+   above, x = (-0.15 + 0.25j) round 4         4.15e-32  3.25e-31  4.35e-32  9.29e-31 [1 s]
+   below, x = (0.3 - 0.8j)  round 6 series  1.59e-31  1.27e-31  5.13e-31  2.88e-31 [54 s]
+   below, x = (0.3 - 0.8j)  round 6 line    6.93e-32  1.45e-31  3.07e-31  9.1e-32 [54 s]
+   below, x = (-0.45 - 1.1j) round 6 series  1.2e-31  3.04e-31  2.56e-31  2.2e-31 [99 s]
+   below, x = (-0.45 - 1.1j) round 6 line    1.76e-31  2.77e-31  3.1e-31  2.43e-31 [99 s]
+   below, x = (1.2 - 0.5j)  round 6 series  6.91e-31  6.21e-31  7.34e-31  2.23e-30 [205 s]
+   below, x = (1.2 - 0.5j)  round 6 line    1.24e-31  3.39e-31  3.25e-31  2.34e-31 [205 s]
+   below, x = (-1.5 - 0.3j) round 6 series  5.28e-31  7.5e-31  1.17e-30  3.29e-31 [492 s]
+   below, x = (-1.5 - 0.3j) round 6 line    1.01e-31  4.05e-31  3.02e-31  6.0e-31 [492 s]
+   control: the same with eps -> -eps would give 2; with s1 <-> s2 at v = 0: 0.382 (x = 0.3+0.8i)
+   relation (R): |I(v - 1/b) - p e^{2 pi i v/b}[I(v) + I(v + 1/b)/p]| / |I(v - 1/b)| at generic v
+   above, x = (0.3 + 0.8j) v = (0.37 + 0.21j) (R) 1.97e-31; control (sign of the second term flipped) 1.78 [492 s]
+   above, x = (-0.6 + 0.7j) v = (-0.5 + 0.3j) (R) 1.2e-31; control (sign of the second term flipped) 1.97 [493 s]
+   above, x = (1.4 + 0.4j) v = (0.2 - 0.4j) (R) 3.24e-31; control (sign of the second term flipped) 0.321 [493 s]
+   below, x = (0.3 - 0.8j) v = (0.37 + 0.21j) (R) 8.48e-31; control (sign of the second term flipped) 0.81 [510 s]
+   below, x = (-0.9 - 0.5j) v = (0.1 + 0.6j) (R) 6.36e-31; control (sign of the second term flipped) 1.3 [526 s]
+
+
+(b) Theorem 100 above the axis, B0'(1/2) by Cauchy's formula: |G(z;q) - law|/|G| for (r, M) = (0.02, 16) and (0.05, 24) (30 digits)
+   x = (0.3 + 0.8j) a = (0.37 + 0.1j) law 4.85e-30, 1.15e-30; |B0(1/2)| 2.6e-31 [10 s]
+   x = (0.3 + 0.8j) a = (0.8 - 0.15j) law 1.73e-28, 4.11e-31; |B0(1/2)| 1.8e-30 [20 s]
+   x = (0.3 + 0.8j) a = (-0.2 + 0.25j) law 1.29e-29, 1.6e-30; |B0(1/2)| 3.6e-32 [31 s]
+   x = (-0.5 + 0.9j) a = (0.37 + 0.1j) law 2.98e-28, 1.64e-30; |B0(1/2)| 2.3e-31 [49 s]
+   x = (-0.5 + 0.9j) a = (0.8 - 0.15j) law 4.91e-27, 1.06e-30; |B0(1/2)| 8.8e-31 [69 s]
+   x = (-0.5 + 0.9j) a = (-0.2 + 0.25j) law 1.15e-27, 3.04e-30; |B0(1/2)| 1.9e-31 [88 s]
+   x = (1.1 + 0.6j) a = (0.37 + 0.1j) law 7.09e-30, 9.92e-31; |B0(1/2)| 3.7e-32 [98 s]
+   x = (1.1 + 0.6j) a = (0.8 - 0.15j) law 1.26e-29, 1.01e-30; |B0(1/2)| 8.9e-31 [110 s]
+   x = (1.1 + 0.6j) a = (-0.2 + 0.25j) law 1.14e-29, 3.95e-32; |B0(1/2)| 2.8e-32 [121 s]
+
+
+(c) Theorem 102 (a) above the axis: |G+(x) - x^{-1} N G+(-1/x) - psi(x)| (max norm), psi with B0' by Cauchy (r, M) = (0.02, 16)
+    and (0.05, 24); control: N replaced by its transpose-with-sign diag(1,-1) N diag(1,-1)
+   x = (0.3 + 0.8j) |x| = 0.85: 1.27e-27, 3.24e-31 (|psi| 0.555); control 0.35 [17 s]
+   x = (-0.45 + 1.1j) |x| = 1.19: 3.87e-29, 5.67e-31 (|psi| 0.672); control 0.369 [47 s]
+   x = (1.0 + 0.5j) |x| = 1.12: 3.11e-27, 9.33e-31 (|psi| 0.479); control 0.656 [69 s]
+   x = (-1.6 + 0.9j) |x| = 1.84: 3.07e-28, 3.69e-31 (|psi| 0.997); control 0.616 [224 s]
+   x = (0.12 + 0.27j) |x| = 0.30: 7.0e-23, 4.95e-27 (|psi| 0.798); control 0.101 [261 s]
+   x = (-0.2 + 0.22j) |x| = 0.30: 1.05e-21, 5.15e-25 (|psi| 1.12); control 0.201 [387 s]
+   x = (2.4 + 1.6j) |x| = 2.88: 1.27e-30, 2.51e-31 (|psi| 0.279); control 0.434 [410 s]
+   x = (-0.3 + 2.9j) |x| = 2.92: 8.49e-31, 1.09e-30 (|psi| 0.312); control 0.262 [435 s]
+
+=== Theorem 102 (b), Corollary 3, Lemma P70 below the axis (law11.py d) ===
+
+(d) below the axis: psi(x) from round 6's integrals (B0' by Cauchy (0.02, 16)) against -f(x) + x^{-1} N f(-1/x) (Corollary 3 with
+    Theorem 99 g = -f, i.e. Theorem 102 (b)); f from the cone sums; control +f(x) + x^{-1} N f(-1/x); Lemma P70 |2g - psi - x^{-1} N psi(-1/x)|
+   x = (0.3 - 0.8j) |x| = 0.85: Thm 102 (b) 4.86e-25 (|psi| 0.805); control 0.94; Lemma P70 4.85e-25 [593 s]
+    Theorem 99 g = -f, i.e. Theorem 102 (b)); f from the cone sums; control +f(x) + x^{-1} N f(-1/x); Lemma P70 |2g - psi - x^{-1} N psi(-1/x)|
+   x = (-0.45 - 1.1j) |x| = 1.19: Thm 102 (b) 7.26e-28 (|psi| 0.844); control 0.896; Lemma P70 6.07e-25 [623 s]
+   x = (1.2 - 0.5j) |x| = 1.30: Thm 102 (b) 3.8e-27 (|psi| 0.508); control 1.01; Lemma P70 3.45e-22 [1253 s]
+   x = (-1.5 - 0.3j) |x| = 1.53: Thm 102 (b) 7.42e-24 (|psi| 1.33); control 1.35; Lemma P70 1.03e-23 [1882 s]
+    Theorem 99 g = -f, i.e. Theorem 102 (b)); f from the cone sums; control +f(x) + x^{-1} N f(-1/x); Lemma P70 |2g - psi - x^{-1} N psi(-1/x)|
+   x = (0.15 - 0.25j) |x| = 0.29: Thm 102 (b) 1.36e-17 (|psi| 1.35); control 1.27; Lemma P70 1.36e-17 [657 s]
+   x = (-0.2 - 0.2j) |x| = 0.28: Thm 102 (b) 1.85e-17 (|psi| 2.61); control 1.65; Lemma P70 1.85e-17 [1315 s]
+   x = (2.6 - 1.2j) |x| = 2.86: Thm 102 (b) 4.57e-30 (|psi| 0.328); control 0.885; Lemma P70 6.84e-20 [1928 s]
+   x = (-0.8 - 0.15j) |x| = 0.81: Thm 102 (b) 2.57e-18 (|psi| 2.04); control 2.08; Lemma P70 2.57e-18 [2541 s]
+
+=== Corollary 3 near the real axis, the cut (cut11.py) ===
+(a) |Psi_up(r + i eps) - Psi_dn(r - i eps)| (max norm); control with +f at eps = 0.05
+   r =   0.4: eps = 0.2, 0.1, 0.05, 0.025: 0.441, 0.238, 0.121, 0.061; control 3.03; |Psi_dn(r - 0.025i)| 0.852
+   r =   1.0: eps = 0.2, 0.1, 0.05, 0.025: 0.133, 0.0677, 0.034, 0.017; control 5.54; |Psi_dn(r - 0.025i)| 0.54
+   r =   2.5: eps = 0.2, 0.1, 0.05, 0.025: 0.0347, 0.0174, n/a (Im(-1/x) too small for the cone sums to Q^900), n/a (Im(-1/x) too small for the cone sums to Q^900)
+   r =  -0.7: eps = 0.2, 0.1, 0.05, 0.025: 3.32, 4.81, 6.49, 8.24; control 5.74; |Psi_dn(r - 0.025i)| 4.35
+   r =  -1.0: eps = 0.2, 0.1, 0.05, 0.025: 1.34, 0.556, 2.66, 2.47; control 2.88; |Psi_dn(r - 0.025i)| 5.71
+   r =  -2.5: eps = 0.2, 0.1, 0.05, 0.025: 3.09, 3.43, n/a (Im(-1/x) too small for the cone sums to Q^900), n/a (Im(-1/x) too small for the cone sums to Q^900)
+
+(b) extrapolation of Psi_up from m nodes Im x = 0.1 + k h to Im x = -0.1, against Psi_dn(r - 0.1i); node halving (m, h) -> (2m-1, h/2)
+   r =   0.7: |extrap - Psi_dn| 1.72e-5 (12 nodes), 4.36e-9 (23 nodes); halving test 1.72e-5
+   r =   1.0: |extrap - Psi_dn| 4.56e-7 (12 nodes), 4.64e-12 (23 nodes); halving test 4.56e-7
+   r =   1.6: |extrap - Psi_dn| 2.41e-9 (12 nodes), 2.31e-16 (23 nodes); halving test 2.41e-9
+   r =  -0.7: |extrap - Psi_dn| 68.3 (12 nodes), 2.77e+3 (23 nodes); halving test 2.71e+3
+   r =  -1.6: |extrap - Psi_dn| 94.1 (12 nodes), 2.01e+3 (23 nodes); halving test 1.92e+3

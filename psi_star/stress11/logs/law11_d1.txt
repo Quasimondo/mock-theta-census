@@ -1,3 +1,6 @@
 
 (d) below the axis: psi(x) from round 6's integrals (B0' by Cauchy (0.02, 16)) against -f(x) + x^{-1} N f(-1/x) (Corollary 3 with
     Theorem 99 g = -f, i.e. Theorem 102 (b)); f from the cone sums; control +f(x) + x^{-1} N f(-1/x); Lemma P70 |2g - psi - x^{-1} N psi(-1/x)|
+   x = (-0.45 - 1.1j) |x| = 1.19: Thm 102 (b) 7.26e-28 (|psi| 0.844); control 0.896; Lemma P70 6.07e-25 [623 s]
+   x = (1.2 - 0.5j) |x| = 1.30: Thm 102 (b) 3.8e-27 (|psi| 0.508); control 1.01; Lemma P70 3.45e-22 [1253 s]
+   x = (-1.5 - 0.3j) |x| = 1.53: Thm 102 (b) 7.42e-24 (|psi| 1.33); control 1.35; Lemma P70 1.03e-23 [1882 s]
