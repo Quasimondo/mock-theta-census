@@ -561,7 +561,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Tried and dropped: Bailey dual γ_ρ of the c-part (not sparse; γ_ρ ≈ 2Q^{ρ−1}(1 − 2Q + 2Q³ + …) at low order); residues outside the contour (Φ₀(Q^{−j}s) = (−1)^jQ^{−C(j,2)}s^jΦ₀(s)/(Q/s)_j, divergent); Hickerson–Mortenson (wrong sign type); c_κ = a_κB_κ − b_κA_κ with A_κ = Σ_{j<κ}(−1)^jQ^{1−j(j+1)/2}a_j (variation of constants; Casoratian a_{i−1}b_i − a_ib_{i−1} = (−1)^{i−1}Q^{i(i+1)/2−1}).
 - The kernels K_ℓ(x) of F₁(2,ℓ) are the entire solutions of Q²K(x/Q) − (x²+Q+Q²)K(x) + QK(Qx) = 0 with K₁(Q) = 1, K₂(Q) = 0, K₂(Q²) = −Q; K_ℓ(Q^{−n}) = H_n(2,ℓ;0;1/Q).
 - Next: (i) the intertwining check of §4; (ii) the transformation of the six remainders 𝔠 (the real gap); (iii) k = 3 collapse; (iv) closed form of φ_α.
-- Next free numbers: addendum v106, Theorem 116, Lemma P86, Observation M16, Corollary 10.
+
+**Addendum v106 (2 Dec 2026, night, Claude Fable 5.2): M14 proved.** `docs/addendum-v106.md`, `psi_star/v106/m14.py`.
+
+- Input from another model (via Mario): valence bound Q¹⁸⁴³² on Γ(840) (index 185794560), check to Q¹⁸⁴³³, exponents equal, residue classes of Rogers' products.
+- Mine: (Q)∞z = T_a = Σ_n(Q^{15n²+(5−3a)n} − Q^{15n²+(5+3a)n+a}) by the quintuple product identity at q = Q¹⁰, z = Q^a (a = 2, 3, 1, 4 for z₀₀, z₀₁, z₁₀, z₁₁); all factors unary theta series, so each term is a coset theta series of 15m²+35s² (level 420) or 6m²+70s² (level 840): weight 1 on Γ(840), trivial multiplier, holomorphic at cusps (Schoeneberg; from memory: θ_{ρ+L}|A = (Δ/d)e(abQ(ρ))θ_{aρ+L} on Γ₀(N)). No modular units left, no cusp computation.
+- Weak points to check: the statement of Schoeneberg's theorem as quoted; Rogers' identities (quoted; they follow from the finite identity Σ_λ(−1)^λq^{λ(3λ+1)/2}[n; ⌊(n−3λ)/2⌋] = 1 and its companions by Bailey's lemma, not written).
+- Not done: the same for α = 3 (are z₀₁N(1,2) − Q²z₀₀N(4,2) etc. single theta series over (Q)∞?).
+- Next free numbers: addendum v107, Theorem 117, Lemma P86, Observation M16, Corollary 10.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
