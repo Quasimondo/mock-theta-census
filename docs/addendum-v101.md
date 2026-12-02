@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: after the 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v102.md` runs k = 4 and k = 5 (open item 2 of §4): the rule holds there too, to Q³⁰⁰ (Observation M13). It also writes the rule as one formula: u_j is a contour integral of a theta quotient divided by (t;Q)∞, and the terms of the divergent series Σ_n Q^{jn}Q^{−n(n+1)}(Q;Q)ₙ are the residues of the integrand inside the contour (Theorem 110 there). M11 is still not proved.
+
 Labels: **proved**, **verified** (exact power series to the stated order), **derivation** (formal manipulation of divergent series), **literature (read)**.
 
 Notation of v99, v100: p = 2k + 3, p′ = 2k + 1; N_a^−(Q) the series of negative coefficients of the component (α, β); T_{k,ℓ} = −Q^{Q(a)}N_a^− for (α, β) = (2k + 1, 2k − 2ℓ + 1) (the form of F₁(k, ℓ)); T^{(3)}_{k,ℓ} = +Q^{Q(a)}N_a^− for (α, β) = (1, 2k − 2ℓ + 1) (the form of F₃(k, ℓ)); u_j = Ĝ(−Qʲ), j ∈ ℤ, the lattice values of the member y = q at 1/q: u₀ = ½(Q;Q)∞Σ_{a,b≥1} Q^{ab}/(Q;Q)_{a+b−1}, u_j for j < 0 in Theorem 94 (b) of v92, and u_j = 1 − Q^{j−1}u_{j−1} + Q^{j−2}u_{j−2}. [A; B] is the Gaussian binomial in Q. χ_r = 1 if ℓ > r, else 0.

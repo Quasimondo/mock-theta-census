@@ -519,8 +519,18 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - The rule for general k: at 1/Q the n-dependence of F₁(k,ℓ) is Q^{−n(n+1)}(Q)ₙ·Q^{−(n−m)c}(Q^{n−m+1};Q)_c/(Q)_c (m = n_{k−1}, c = c_{k−1} ≥ m), a Laurent polynomial in Qⁿ times Q^{−n(n+1)}(Q)ₙ; replace Σ_n Q^{jn}Q^{−n(n+1)}(Q)ₙ by u_j. For F₃: Σ_{n≥1}Q^{jn}Q^{−n²}(Q)_{n−1} := Q^{j−1}u_{j−1}, overall sign −. Observation M11: equal to the cone sums to Q⁶⁰⁰ for k = 2, 3, all ℓ, F₁ and F₃ (ten identities).
 - In the script the u_j come from the cone sums of k = 1 and u_{j−2} = Q^{2−j}(u_j − 1) + Qu_{j−1}; working order = requested order + 8 because terms are shifted down.
 - Consistent with Theorem 107 (each u_j has the formal expansion) and Corollary 6; no proof. Proof ideas: a chain for the negative cone sums (5,3) → (2k+3, 2k+1); or the period relation with W_k and Lemma P70 (needs all components).
-- Not run: k ≥ 4; F₂, F₄ for k ≥ 2.
-- Next free numbers: addendum v102, Theorem 110, Lemma P80, Observation M13, Corollary 7.
+- Not run: k ≥ 4 (done in v102); F₂, F₄ for k ≥ 2.
+
+**Addendum v102 (2 Dec 2026, Claude Fable 5.2): the rule as a contour integral; k = 4, 5.** `docs/addendum-v102.md`, `psi_star/v102/quadrant.py` (python-flint; `300 5` in a few minutes), `contour.py` (mpmath, 90 seconds).
+
+- How it came about: Mario looked at the picture of the two cones and read off the staircase 2, 2, 1 of the negative cone. The idea to test was "u_j = sum over the negative cone with the weight Q^{jn}". False in the cone coordinates: with the cone moved along the sums are ±P₁, ±P₃, 0 (α = 3 − 2j, period 10), with the cone fixed an infinite edge series remains, and u_{−j} = A_jP₁ + B_jP₃ + C_j has growing polynomials.
+- True in the coordinates (a, B) of v92 (a = n + 1): Lemma P80, u_k = ½Q^{−k}(Q)∞[Σ_{a,B≥1} − Σ_{a,B≤0}]Q^{aB}/(Q)_{a+B−k−1} for all k ∈ ℤ. Proof from Theorem 94 (b) by the symmetry a ↔ B. As a functional: L[g] = Σ_{s≥1}g_sD⁺_s − Σ_{s≤−1}g_sD⁻_s, D⁺_s = Σ_{a=1}^{s}Q^{a(s+1−a)}, D⁻_s = Σ_{a=s+1}^{0}Q^{a(s+1−a)}; u_k = ½Q^{−k}(Q)∞L[tᵏ/(t)∞].
+- Lemma P81: L[g] = −(Q)∞²(1/2πi)∮θ(t²)/θ(t)²·g dt, |Q| < |t| < 1 (Kronecker's identity at x = y = t, from memory, verified). Theorem 110: u_j = (1/2πi)∮Φ_j, Res_{t=Q^{n+1}}Φ_j = Q^{jn}Q^{−n(n+1)}(Q)ₙ. So the rule Q^{−n} ↦ Q/t turns the n-dependence of any term into a kernel g(t); the residues inside the circle are the terms of the divergent series, the circle cannot be shrunk (integrand of size |Q|^{−n(n+1)} on |t| = |Q|^{n+1/2}).
+- M11 in this form (equivalence proved, M11 not): the inner sum over j of v101 is ½(Q)∞(Q^c/(Q)_c)L[t^{−c}(tQ^{−m})_m/(tQ^{c−m})∞]; for F₃: L[t^{−c−1}(tQ^{1−m})_c/(t)∞] and overall sign −. k = 2: one kernel 𝒦_{2,ℓ}(t) = Σ_m(−1)ᵐQ^{m(m+1)/2+χ(m+1)}t^{−m−χ}(Q/t)_m/((Q)_{2m+χ}(tQ^{m+χ})∞).
+- Numerics: from L alone (no u_j, no recurrence) equal to the cone sums for k = 2..5, F₁ and F₃, all ℓ, to Q³⁰⁰ (Observation M13 is the part k = 4, 5). Integrals to 10⁻³⁰ at two Q. In `quadrant.py` the working order is the requested order + 40.
+- Corollary 7: P₁ = ½(Q)∞³(1/2πi)∮θ(t²)/(θ(t)²(t)∞)dt, P₃ the same with an extra 1/t.
+- Ideas not followed: a direct constant-term proof of Corollary 7 (θ(t²) = θ(t)θ(−t)(Qt²;Q²)∞(Q/t²;Q²)∞); the modular transform of the integral (1/(t;Q)∞ against the Faddeev kernel, link to the state integrals of v24); the 15 residue classes of the negative cone (each is a sum of the positive type in Q¹⁵ with offsets in thirtieths; already set aside in v93).
+- Next free numbers: addendum v103, Theorem 111, Lemma P82, Observation M14, Corollary 8.
 
 **Housekeeping (2 Dec 2026): an outside critique.** Mario Klingemann asked another model for a critique of the repository; it had read an early state (about 26 Nov) and did not run code. Its points and what was done:
 - The census is exhaustive only within its formula grammar; the classifier is a screening tool (modulus only, 19 roots of order ≤ 14, finite fit). Both were true and are now said in the README (items 1, 2 of the main results).

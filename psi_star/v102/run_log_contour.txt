@@ -1,0 +1,16 @@
+Q = (0.25 + 0.15j), r = 0.53995, 160 points
+   A. u_k, k = -4..4: max |integral - u_k| = 1.82e-30
+   B. F_1(2,1): |integral - (-Q^{Q(a)} N^-)| = 1.56e-31   (value (0.248620233333 + 0.128147136963j))
+   B. F_1(2,2): |integral - (-Q^{Q(a)} N^-)| = 6.16e-33   (value (-0.128801355554 - 0.037014885995j))
+   C. F_3(2,1): |integral - Q^{Q(a)} N^-| = 2.01e-31   (value (0.88510420138 - 0.112286813189j))
+   C. F_3(2,2): |integral - Q^{Q(a)} N^-| = 3.08e-31   (value (0.464255631757 - 0.100349756457j))
+   D. residues at t = Q^{n+1}, n = 0..3, j = 0, -2, 3: max relative error 5.93e-31
+   E. Kronecker's identity at two points: max error 3.0e-30
+Q = (-0.2 + 0.3j), r = 0.60046, 160 points
+   A. u_k, k = -4..4: max |integral - u_k| = 1.78e-30
+   B. F_1(2,1): |integral - (-Q^{Q(a)} N^-)| = 1.79e-31   (value (-0.249845506672 + 0.297748380557j))
+   B. F_1(2,2): |integral - (-Q^{Q(a)} N^-)| = 1.02e-31   (value (0.167658527114 - 0.142781488876j))
+   C. F_3(2,1): |integral - Q^{Q(a)} N^-| = 2.62e-31   (value (1.07769849 - 0.179644083663j))
+   C. F_3(2,2): |integral - Q^{Q(a)} N^-| = 4.79e-31   (value (0.502825973323 + 0.11585259894j))
+   D. residues at t = Q^{n+1}, n = 0..3, j = 0, -2, 3: max relative error 7.54e-31
+   E. Kronecker's identity at two points: max error 8.01e-31
