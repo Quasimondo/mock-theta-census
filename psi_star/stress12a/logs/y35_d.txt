@@ -1,0 +1,10 @@
+
+(d) Proposition M (iii): G(x) = nu(x) J0(x) for fixed a, c0 (J0 by round 4's straight line, which works on both sides of
+    the axis); (1/2 pi i) closed integral of G over circles in x (Gauss-Legendre in the angle, 40 and 64 nodes)
+   a = (0.31 + 0.12j), c0 = (0.85 + 0.1j); predicted pole of nu at x* = c0 - 1/2 = (0.35 + 0.1j) (y = q^2)
+   circle |x - (0.35 + 0.1j)| = 0.05 (around x*): (1/2 pi i) oint G dx = (-0.05868185939 - 0.10335239j) (40 nodes), (-0.05868185939 - 0.10335239j) (64 nodes) [34 s]
+   circle |x - (0.5 + 0.2j)| = 0.05 (no pole inside): (1/2 pi i) oint G dx = (-2.05373818e-23 - 3.528216873e-23j) (40 nodes), (-1.553468623e-23 + 6.845793933e-24j) (64 nodes) [52 s]
+   circle |x - (1.2 + 0.0j)| = 0.3 (crossing the positive real axis, no pole inside): (1/2 pi i) oint G dx = (-6.225670322e-20 + 3.746439719e-20j) (40 nodes), (1.158518973e-22 + 8.425592532e-24j) (64 nodes) [81 s]
+   at |x - x*| = 1e-3: |J0| = 0.212744, 0.214858 (finite); (x - x*) nu = (0.46383832 + 0.30765754j), (0.46439998 + 0.3044554j)
+   at |x - x*| = 1e-5: |J0| = 0.213197, 0.213218 (finite); (x - x*) nu = (0.46571199 + 0.30636162j), (0.46571783 + 0.30632938j)
+   J0(x*) by the straight line next to x*: (-0.1898339606 - 0.09704540515j); predicted residue lim (x - x*) nu J0 = (-0.05868185941 - 0.1033523899j) (compare the first circle) [82 s]

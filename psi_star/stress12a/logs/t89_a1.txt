@@ -1,0 +1,8 @@
+(a) Theorem 89: |f_mu(z) - Phi_y[g_nu](a)|/|f_mu(z)|, mu = e^{2 pi i alpha}, nu = e^{2 pi i alpha/x}; control nu -> 1/nu; max over
+    a in {0.45 - 0.1i, 0.21 + 0.37i}; 30 digits
+   x = (-0.4 - 0.7j) khat = -0.45  c0 = (0.2 + 0.665j)         (khat = -0.45, |y/q - 1| = 1.0, |y/q^2 - 1| = 1.0): alpha = (0.2 + 0.1j): 2.27e-30 / control 1.88; alpha = (-0.33 + 0.27j): 4.08e-30 / control 2.05 [17 s]
+   x = (-0.4 - 0.7j) khat = -0.48  c0 = (-0.35 + 0.686j)       (khat = -0.48, |y/q - 1| = 0.992, |y/q^2 - 1| = 1.0): alpha = (0.2 + 0.1j): 2.99e-30 / control 1.89; alpha = (-0.33 + 0.27j): 3.25e-30 / control 2.04 [34 s]
+   x = (-0.4 - 0.7j) y near q      c0 = (0.501 + 0.0005j)      (khat = 0.4993, |y/q - 1| = 0.00701, |y/q^2 - 1| = 1.01): alpha = (0.2 + 0.1j): 2.82e-30 / control 2.2; alpha = (-0.33 + 0.27j): 4.03e-30 / control 2.1 [51 s]
+   x = (-0.4 - 0.7j) y near q^2    c0 = (0.101 - 0.6995j)      (khat = 1.499, |y/q - 1| = 81.9, |y/q^2 - 1| = 0.00701): alpha = (0.2 + 0.1j): 4.24e-30 / control 1.17; alpha = (-0.33 + 0.27j): 2.88e-30 / control 1.28 [69 s]
+   x = (-0.4 - 0.7j) edge khat     c0 = (0.1 + 0.6993j)        (khat = -0.499, |y/q - 1| = 1.01, |y/q^2 - 1| = 1.0): alpha = (0.2 + 0.1j): 1.34e-30 / control 1.88; alpha = (-0.33 + 0.27j): 1.62e-30 / control 2.05 [87 s]
+   x = (-0.4 - 0.7j) edge y ~ q    c0 = (0.50001 + 5.0e-6j)    (khat = 0.5, |y/q - 1| = 7.02e-5, |y/q^2 - 1| = 1.01): alpha = (0.2 + 0.1j): 2.99e-30 / control 2.2; alpha = (-0.33 + 0.27j): 3.82e-30 / control 2.1 [105 s]
