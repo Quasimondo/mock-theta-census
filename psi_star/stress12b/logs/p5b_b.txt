@@ -1,5 +1,3 @@
-Traceback (most recent call last):
-  File "/home/claude/mock-theta-census/psi_star/stress12b/p5b.py", line 18, in <module>
-    import y35                   # noqa: E402
-    ^^^^^^^^^^
-ModuleNotFoundError: No module named 'y35'
+
+(b) near the cut of -1/x: 2 kappa c0 S [E - Y](-1/x) (Y on the straight segment, 64 and 256 pieces) against M by kernel
+    integrals (graded adaptive quadrature); and the first sheet 2 kappa c0 S Pi(-1/x) (principal root) as control; 20 digits

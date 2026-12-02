@@ -246,5 +246,5 @@ def part_b(K=40, D=120):
 
 if __name__ == "__main__":
     K = int(sys.argv[2]) if len(sys.argv) > 2 else 40
-    D = 120 if K <= 40 else 240
+    D = 120 if K <= 40 else 200
     {"a": lambda: part_a(K, D), "b": lambda: part_b(K, D)}[sys.argv[1]]()
