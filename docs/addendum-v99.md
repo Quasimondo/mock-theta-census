@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the first 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v100.md` is a first search for open item 1 of §5 at k = 2. Nothing was found; the recipe that gives the double sum at k = 1 from the Bailey pair of the paper fails at k = 2.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics, or exact power series to the stated order), **literature (read)** (Bringmann, Lovejoy, Rolen, arXiv:1603.01783v3), **literature (quoted there)** (Zwegers' theorem as quoted in its Section 2.3; see v95 §1), **from memory**.
 
 Notation. k ≥ 1, p = 2k + 3, p′ = 2k + 1, M = 2k + 2 (the M of the paper), A = diag(p, −p′), Q(r) = (p·r₁² − p′·r₂²)/2, B(r, s) = p·r₁s₁ − p′·r₂s₂, b = (1/(2p), 1/(2p′)). 𝒜_k is the set of pairs (α, β) of odd integers with 1 ≤ α ≤ 2k + 1, 1 ≤ β ≤ 2k − 1; it has k(k+1) elements. For (α, β) ∈ 𝒜_k: a = (α/(2p), β/(2p′)), and for r = a + (n, ν): X = 2pn + α, Y = 2p′ν + β, so Q(r) = X²/(8p) − Y²/(8p′). F_j(k, ℓ; q) and H_n(k, ℓ; b; q) as in (1.1), (1.4) of the paper. Otherwise as in v95, v97, v98.

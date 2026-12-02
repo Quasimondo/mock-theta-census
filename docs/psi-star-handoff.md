@@ -505,7 +505,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - F₁(k, ℓ) ↔ (α, β) = (2k+1, 2k−2ℓ+1), positive cone sum = +q^{Q(a)}F₁; F₃(k, ℓ) ↔ (1, 2k−2ℓ+1), positive cone sum = −q^{Q(a)}F₃ (exact to q¹⁶⁰ for k = 2; H_n(2, ℓ; b; q) = Σ_m q^{m²+(1−b)m}[n+m−b+χ(ℓ>1); n−m]).
 - Theorem 109 / Corollary 6: Lemma P71 with W_k; limits Q^{Q(a)}N⁻ → −F₁(k,ℓ;1/ζ), +F₃(k,ℓ;1/ζ). Uses (R): radial limits of F_j(k,ℓ;q) are the finite sums: proved only for k = 1 (Lemma P76); for k ≥ 2 quoted from the paper and checked for k = 2.
 - Not done / ideas: (1) q-hypergeometric negative halves for k ≥ 2. For k = 1, Theorem 95 (i) of v92 reads 2u₀ = Σ_n Q^{−n(n+1)}·(Q)∞Σ_{N>n} Q^{(n+1)N}/(Q)_N, i.e. the divergent series F₁(1/Q) = ΣQ^{−n(n+1)}(Q)ₙ with (Q)ₙ replaced by the tail of its Euler expansion, times ½. An analogous truncation for F₁(k,ℓ;1/Q) = ΣQ^{−n(n+1)}(Q)ₙH_n(1/Q) could be tried against the cone sums (the degree of H_n grows like n², so the cut must be deeper); Corollary 6 is the test. Not tried. (2) F₂, F₄: b has the same shape ((M+1)b₁ = (M−1)b₂ = ½) but a − b ∉ A⁻¹ℤ², so the orbit of (S) leaves the character b.
-- Next free numbers: addendum v100, Theorem 110, Lemma P80, Observation M11, Corollary 7.
+
+**Addendum v100 (2 Dec 2026, Claude Fable 5.2): search at k = 2, nothing found.** `docs/addendum-v100.md`, `psi_star/v100/search.py`. No new statement numbers.
+
+- Targets T_{k,ℓ} = −Q^{Q(a)}N⁻_a for (α, β) = (2k+1, 2k−2ℓ+1), exact to Q⁴⁶ (function `target`). T_{2,1}/(Q)∞ ≥ 0 coefficientwise to Q⁴⁶; T_{2,2}/(Q)∞ starts −½Q − ½Q².
+- Formal series from the paper's Bailey pair at base 1/Q: F₁(k,ℓ;1/Q) "=" Σ_r Q^{−kr²−(k+1)r}(1−Q^{2r+1})θ_r c_r, c_r = Σ_{n≥r} Qⁿ(Q)ₙ/((Q)_{n−r}(Q)_{n+r+1}) universal. k = 1: −½Σ_r(…)c_r·(tail of θ) = T exactly (equivalent to Theorem 95 (i) of v92 through (Q)ₙκ_n = Σ_{N≤n}Q^{(n+1)N}/(Q)_N, verified only). k = 2: fails; (T − cand)/θ_∞ nearly but not ℓ-independent; offset-weight fits fail (also for the ℓ-difference).
+- Also looked at and dropped in the session: expanding (Q)ₙ and the binomials of H_n(1/Q) in powers of Qⁿ and truncating (leads to doubly divergent sums); dividing T by the Rogers–Ramanujan functions (nothing recognisable); a 4-fold Euler expansion with a symmetric chamber (too many choices without a principle).
+- The principle at k = 1 worth remembering: with s(a,b) = Q^{ab}/(Q)_{a+b−1} on a + b ≥ 1, the formal series is quadrant + one wedge, the answer is ½·quadrant, i.e. "the sum over the whole half-plane is 0"; the reflection (a,b) ↦ (b+k, a−k) is the symmetry for the lattice point z = −Qᵏ (Theorem 94 (b)).
+- Next free numbers: addendum v101, Theorem 110, Lemma P80, Observation M11, Corollary 7.
 
 **Housekeeping (2 Dec 2026): an outside critique.** Mario Klingemann asked another model for a critique of the repository; it had read an early state (about 26 Nov) and did not run code. Its points and what was done:
 - The census is exhaustive only within its formula grammar; the classifier is a screening tool (modulus only, 19 roots of order ≤ 14, finite fit). Both were true and are now said in the README (items 1, 2 of the main results).
