@@ -107,3 +107,14 @@ All 84 probes finished, with no errors and no time limits hit. Every cell is Q (
 - **So none of the 266 is an eta or theta quotient times a combination of Appell–Lerch sums of these shapes, partial theta functions and the known series.**
 
 **A correction to the two earlier tests.** `series2.py`, used by `reduce.py` and `reduce_wide.py`, stopped its loops too early for forms with a negative cross term b. For such a form the minimum over n at fixed m lies inside the range, not at n = 0, so terms with large m and small exponent were missed. That made the highest coefficients wrong for those functions. Fixed in `series2.py` on 2 Dec; the fixed series agree between truncations at q¹⁵⁰ and q³⁰⁰ for all 274. `reduce_shifted.py` computes the series afresh with the corrected loops and checks them against the fixed `series2.py`. It confirms the earlier conclusions (8 reducible, the rest not), so the logs of `reduce.py` and `reduce_wide.py` stand as records but are superseded by this one. The census classification itself (`probe.py`, `sum2_fast.py`) bounds the double sum by a scan of the whole rectangle and was not affected.
+
+## The Nahm reduction test (2 Dec 2026; `../reduce_nahm.py 6000`, run by Mario Klingemann locally, log `reduce_nahm_log.txt`)
+
+- **Basis.**
+  - The rank-1 sums of the single-sum census that are bounded at every root probed there: 1,357 sums, read from `../census/quantum_followup.jsonl` and `search_filter_results.jsonl` (|κ| < 10⁻⁴, no error). Each one is checked against the coefficients stored in `../census/cands.json`: 300 of 300 agree.
+  - Each with shifts q⁰, q¹, q², plus the 31 known series. That is 4,102 columns of rank 3,944, on 6,001 coefficients (no saturation).
+  - The same 15 multipliers as before, exact over F_p.
+- **Result.** 2 of 274 reduce, d351 and d2341, both with multiplier 1. Both were already among the 8 explained by the shifted Appell–Lerch test. The other 272 add 262 independent directions.
+- **With the shifted test:** still 8 reducible, and none of the 266 is a combination of bounded rank-1 Nahm sums (with these shifts and multipliers). Neither is it a combination of the Appell–Lerch pieces, partial theta functions and known series of the shifted test. The two bases were tested separately, not together.
+- **Caveat: no positive control in this run.** `reduce_nahm.py` reuses the basis and multipliers of `reduce_shifted.py` but not its control loop. The rank-1 sums are verified against the census (300 of 300). The span test itself is the one whose controls were all found in the shifted run.
+- **What is left untested:** rank-1 sums that are not bounded (the mock and "neither" classes of the single census), rank-2 sums against each other, false theta functions of higher rank, and indefinite theta series of other signatures.
