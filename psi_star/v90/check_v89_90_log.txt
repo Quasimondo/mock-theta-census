@@ -1,0 +1,10 @@
+Thm 90 (a): (1+E) = 1.0e-6: |f - R/(1+E) - (K1 - c1 R)| = 2.72e-7  (|R/(1+E)| = 3.76e+5)
+Thm 90 (a): (1+E) = 1.0e-8: |f - R/(1+E) - (K1 - c1 R)| = 2.72e-9  (|R/(1+E)| = 3.76e+7)
+Thm 90 (b): L R = 3.0e-31   L G~ - 1 = 6.24e-31   L U - 1 = 1.02e-30
+Thm 90 (c): |G~_mu - G~_{1/mu}| = 7.85e-31   |G°(mu1) - G°(mu2)| = 1.02e-30   (|G~| = 0.285)
+Thm 90 (d): mu d/dmu R_mu against the closed form: 4.79e-31   (|mu dR| = 0.351)
+Thm 90 (d): U = G~ + [lam(-z) - lam(-mu z) + lam(mu) - 1/2] R - mu dR: 9.86e-32
+Thm 92 (M7), d = (0.8 + 0.5j): |Ghat_d - U_mu - tau(d) R_mu| = 4.01e-30   (|Ghat| = 2.11)
+Thm 92 (M7), d = (-1.2 + 0.3j): |Ghat_d - U_mu - tau(d) R_mu| = 0.0   (|Ghat| = 0.52)
+Thm 92 (M7), d = (0.3 - 1.1j): |Ghat_d - U_mu - tau(d) R_mu| = 2.39e-29   (|Ghat| = 10.5)
+Lemma P65: R_{Q^1/2} = J/2 [Hi(-zeta)/j_r(-zeta Q^-1/4) + Hi(zeta)/j_r(zeta Q^-1/4)]: 1.91e-30

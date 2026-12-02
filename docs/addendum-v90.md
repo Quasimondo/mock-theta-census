@@ -2,6 +2,8 @@
 
 Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the proof of Observation M7 of `addendum-v89.md`. Done (Theorem 92). The proof does not compute the connection between the solutions at z = 0 and z = ∞ in general. It uses the direction as a second variable: the difference D of the two sides solves the equation without the 1 in z and is an elliptic function of d, and a function with these two properties and poles only where the spiral of the direction passes through z is 0 (Lemma P66). What remains is to show that D has no other poles. In the direction this needs one connection formula, at the single direction μ = Q^{1/2}, and that one is a comparison of Laurent coefficients which reduces to Euler's product (Lemma P65). So Observations M4 and M5 of v86 are theorems, M4 given Theorem 89 of v88. Scripts and output are in `psi_star/v90/`.
 
+**Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v90/check_v89_90.py`, own code from the text; q-Borel sums as in my v82 check, Hi and Tt as in my v85 check; nothing from `limit_q.py`, `flat_q.py` or the scripts of v90; a spot check, 30 digits at B = Q = 0.3 + 0.25i, z = 0.7 − 0.4i, generic directions). Theorem 92 (M7) at three d, Ĝ_d from Hi, Tt and Θ_d = m(−ζQ^{−1/4}, Q^{1/2}, d) against 𝒰_μ + τ(d)R_μ with μ = d²Q^{1/2} (≤ 2.4·10⁻²⁹, and 4·10⁻³⁰ at a second z); Lemma P65, the connection formula at μ = Q^{1/2} (1.9·10⁻³⁰). Not checked: Lemma P66 and the proof itself; the consequences for M4 go through Theorem 91 (integrals).
+
 Not yet checked by the second instance.
 
 Labels: **proved**, **proved, given …**, **classical** (quoted from memory, checked numerically here), **verified** (numerics, 30 digits).
