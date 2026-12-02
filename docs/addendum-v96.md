@@ -2,7 +2,7 @@
 
 Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: Observation M10 of `addendum-v93.md` with a proof, and input (A) of `addendum-v94.md` (the law of v86 above the axis as a theorem). Both are short. The four state integrals that enter M10 are the four values of Proposition M of v24, pure powers times entries of the matrix N; and the law above the axis is the limit c₀ → ½ that Theorem Y′ of v35 already contains. So the two period relations (A) and (B) hold with one function ψ, and Theorem 99 of v95 gives Observations M8 and M9. The identity that was open since v85 (Observation M2 there) is thereby proved, through a chain of results of these notes and two results of the literature; the chain is listed in §4. Scripts and output are in `psi_star/v96/`.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v96/check_v93_96.py`, one script for v93–v96, own code from the text; nothing from `m9.py`, `period.py`, `zwegers.py`, `law_lattice.py`; only q-series, no state or kernel integrals). Only the consequences that need no integrals: the identity of Theorem 103 and its companion (M8, M9 exactly to Q⁶⁹⁹) and the continuation of the period function (note in v95). Not checked: Theorems 100, 101, 102 and Corollary 4, which rest on the state and kernel integrals, Theorem Y′ of v35 and Proposition M of v24.
 
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …** (the named results are used as stated in their addenda; each is itself labelled there), **verified** (numerics to the stated accuracy).
 

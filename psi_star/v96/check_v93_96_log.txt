@@ -1,0 +1,7 @@
+A. exactly to Q^699: M8 (P1 = -G^(-1)): True;  M9 (P3 = -Q^-1 G^(-1/Q)): True;  G^(-Q) = 1 + P1 - P3: True
+B. tau = (0.3 + 1.1j): |U(-1/tau) - N U(tau)| = 6.11e-41 (|U| = 1.24);  control, negative halves with the other sign: 1.3
+B. tau = (-0.45 + 0.95j): |U(-1/tau) - N U(tau)| = 4.74e-41 (|U| = 1.24);  control, negative halves with the other sign: 1.3
+B. tau = (0.12 + 1.3j): |U(-1/tau) - N U(tau)| = 2.3e-41 (|U| = 1.24);  control, negative halves with the other sign: 1.31
+C. x = 1.0 + -0.08i: Psi continued from above against -f + x^-1 N f(-1/x): 1.53e-15 (|Psi| = 0.388; extrapolation error, half the nodes: 1.07e-8);  control +f: 0.776
+C. x = 0.7 + -0.08i: Psi continued from above against -f + x^-1 N f(-1/x): 2.09e-12 (|Psi| = 0.466; extrapolation error, half the nodes: 4.16e-7);  control +f: 0.932
+C. x = 1.6 + -0.08i: Psi continued from above against -f + x^-1 N f(-1/x): 7.42e-20 (|Psi| = 0.304; extrapolation error, half the nodes: 6.9e-11);  control +f: 0.608
