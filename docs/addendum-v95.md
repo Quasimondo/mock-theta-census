@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who supplied the 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v96.md` closes the two inputs (A) and (B) of Theorem 99. The law of v86 above the axis is the limit c₀ → ½ of Theorem Y′ of v35 (Theorem 100 there), and the constants of Observation M10 are the four state integrals of Proposition M of v24 (Theorem 101). So M8 and M9 are proved, given the chain listed in v96 §4 (Theorem 103 there), and ψ = Ψ (Corollary 4 there).
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics to the stated accuracy), **literature (read)** (read today in the PDF: K. Bringmann, J. Lovejoy, L. Rolen, *On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783v3), **literature (quoted there)** (S. Zwegers, *Mock Maass theta functions*, Q. J. Math. 63 (2012), 753–770, as quoted in Section 2.3 of that paper; Zwegers' paper itself was not read).
 
 Notation of v93, v94 (g, f, G⁺, N, ψ, P₁, P₃; s_j = sin(jπ/5)). τ = u + iv in the upper half-plane, e(t) = e^{2πit}. For r = (r₁, r₂): Q(r) = (5r₁² − 3r₂²)/2 and B(r, s) = 5r₁s₁ − 3r₂s₂ (the case M = 4 of the paper, A = diag(5, −3)). r* = (−r₁, r₂). b = (1/10, 1/6) throughout.

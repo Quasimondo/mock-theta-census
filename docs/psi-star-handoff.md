@@ -472,7 +472,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Corollary 3 (uses Lemma P71 of v94): Ψ = G⁺ − x⁻¹N G⁺(−1/x) continues to ℂ′ and is −f + x⁻¹N f(−1/x) below. Contour integrals around x = 1 with radius ½: 2·10⁻¹⁵ (control with the other sign 0.6). This is the first numerical test of Lemma P71.
 - Theorem 99: M8, M9 given (A), (B) of v94. Theorem 97 and (Z) of v94 are superseded; Lemmas P72, P73 unused.
 - Left: (A) as a theorem; M10 with a proof. Idea not tried: now that Ψ is known without state integrals, (A) is ψ = Ψ above the axis, an identity between kernel integrals and q-series of the kind of Theorem Y′.
-- Next free numbers: addendum v96, Theorem 100, Lemma P75, Observation M11, Corollary 4.
+
+**Addendum v96 (2 Dec 2026, Claude Fable 5.2): M10, (A), (B); M8 and M9 proved through a chain.** `docs/addendum-v96.md`, `psi_star/v96/law_lattice.py`.
+
+- Theorem 100: the law of v86 §0 item 3 above the axis = Theorem Y′ of v35 at the pole c₀ = ½ of ν (κ = (x+1)/2 is outside Σ(x): the vector from the apex is x + 1, of argument below 2β < π/2 + β). ν = ν₀/δ + O(1); 𝔉(Z, 1 + η; r) = 1 − ηZr𝒢(Zr; r) + O(η²).
+- Theorem 101 (= M10): at a = ½ and ½ + x the integrals in the law are I(0), I(1/b) and I(b), I(b + 1/b) (Proposition M of v24; valid on the cut plane by continuation), after I(v − 1/b) = p·I(v) + I(v + 1/b) ((B1) of v12 with e^{2πiv/b} = 1). ν₀ = ν₀^♭ = −(e^{πi/4}/2π)e^{−πia − πia/x + πi/(6x) − πix/3} by the η law. I had planned to go through Theorem 37 of v55; not needed.
+- Theorem 102: (A) above (tested to 10⁻¹³ at two x; derivative of ℬ₀ in c₀ by Cauchy's formula, 8 points, radius 0.02, line chosen at c₀ = ½ and kept), (B) below (v93 + Theorem 101), one ψ holomorphic on ℂ′ (J₀ = (νJ₀)/ν with Proposition M (iii) of v35).
+- Theorem 103: M8, M9 (so M2 of v85) by Theorem 99 of v95. The chain with labels and check status is the table in v96 §4. Weakest points for a reader: Lemma P71 of v94 (vector version of Lewis–Zagier; tested numerically in v95 part D), Zwegers' theorem only as quoted, Theorem 89 of v88 (not yet checked by the second instance), and v90 §0 item 2 (the lattice law below the axis).
+- Open: M1, M3 of v85; off the lattice (v86 §0 item 8); general k, ℓ and σ, σ*.
+- Next free numbers: addendum v97, Theorem 104, Lemma P75, Observation M11, Corollary 5.
 
 **Housekeeping (2 Dec 2026): an outside critique.** Mario Klingemann asked another model for a critique of the repository; it had read an early state (about 26 Nov) and did not run code. Its points and what was done:
 - The census is exhaustive only within its formula grammar; the classifier is a screening tool (modulus only, 19 roots of order ≤ 14, finite fit). Both were true and are now said in the README (items 1, 2 of the main results).
