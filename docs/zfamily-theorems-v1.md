@@ -300,7 +300,7 @@ We found no treatment of the family 𝔉(z, y; q) as a whole, of its exact formu
 
 ### 0.9 Numerical checks
 
-Not repeated here. Each addendum has its table and its scripts (`psi_star/v18`, `v22`–`v24`, `v27`–`v91`), and an independent check note at the top (spot checks from v37 on; v26 and v27 are answers to stress tests and have none; v80 and v86–v91 not yet; v83, v84 only in their parts without integrals; v80, v85, v86 and v89–v91 are in their addenda only). The later stress tests (rounds 5 to 7) are listed in the README. The stress test of v34–v45 is `docs/psi-star-stress-test-v4.md` (scripts in `psi_star/stress4/`), of v46, v47 `docs/psi-star-stress-test-v4b.md` (`psi_star/stress4b/`). The stress test of v30–v33 and v27–v29 is `docs/psi-star-stress-test-v3.md` (scripts in `psi_star/stress3/`). The stress test of v22–v26 is `docs/psi-star-stress-test-v2.md` with scripts in `psi_star/stress2/`.
+Not repeated here. Each addendum has its table and its scripts (`psi_star/v18`, `v22`–`v24`, `v27`–`v91`), and an independent check note at the top (spot checks from v37 on; v26 and v27 are answers to stress tests and have none; v80, v86–v88 and v91 not yet; v83, v84, v89, v90 only in their parts without integrals; v80, v85, v86 and v89–v91 are in their addenda only). The later stress tests (rounds 5 to 7) are listed in the README. The stress test of v34–v45 is `docs/psi-star-stress-test-v4.md` (scripts in `psi_star/stress4/`), of v46, v47 `docs/psi-star-stress-test-v4b.md` (`psi_star/stress4b/`). The stress test of v30–v33 and v27–v29 is `docs/psi-star-stress-test-v3.md` (scripts in `psi_star/stress3/`). The stress test of v22–v26 is `docs/psi-star-stress-test-v2.md` with scripts in `psi_star/stress2/`.
 
 ---
 

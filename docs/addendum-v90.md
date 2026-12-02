@@ -4,8 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the proof 
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v90/check_v89_90.py`, own code from the text; q-Borel sums as in my v82 check, Hi and Tt as in my v85 check; nothing from `limit_q.py`, `flat_q.py` or the scripts of v90; a spot check, 30 digits at B = Q = 0.3 + 0.25i, z = 0.7 − 0.4i, generic directions). Theorem 92 (M7) at three d, Ĝ_d from Hi, Tt and Θ_d = m(−ζQ^{−1/4}, Q^{1/2}, d) against 𝒰_μ + τ(d)R_μ with μ = d²Q^{1/2} (≤ 2.4·10⁻²⁹, and 4·10⁻³⁰ at a second z); Lemma P65, the connection formula at μ = Q^{1/2} (1.9·10⁻³⁰). Not checked: Lemma P66 and the proof itself; the consequences for M4 go through Theorem 91 (integrals).
 
-Not yet checked by the second instance.
-
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): §3 Remark 3 and §5 item 2 are tried in `addendum-v91.md`. The method works for the family (Lemma P67, Theorem 93) and gives a second proof of the comparison of directions in Theorem 89, with the constant of the image of the flat solution as an input; it does not remove Theorem 64.
 
 Labels: **proved**, **proved, given …**, **classical** (quoted from memory, checked numerically here), **verified** (numerics, 30 digits).
