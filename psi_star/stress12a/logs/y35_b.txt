@@ -1,0 +1,9 @@
+
+(b) inside Sigma(x): F against nu[J1 + dual] (control, must fail), the tail sum_{n>=1} against it (must hold), and F against
+    the tail with the adaptive quadrature of (a); and whether round 4's line search finds a line for k = 0; a = 0.31 + 0.12i
+   x = (0.5 + 0.4j) kappa = (-1.04 - 0.117j) (signed distance -0.24): first k with a line: 1; |F - formula_k| = 1.0 (= |sum_{n<k} t_n| = 1.0); tail_k vs formula_k 9.84e-21 (round 4), 1.11e-20 (adaptive); line for k=0: none [8 s]
+   x = (0.5 + 0.4j) kappa = (-1.9 + 0.131j) (signed distance -0.98): first k with a line: 2; |F - formula_k| = 1.02 (= |sum_{n<k} t_n| = 1.02); tail_k vs formula_k 6.2e-17 (round 4), 6.07e-17 (adaptive); line for k=0: none [20 s]
+   x = (-0.6 + 0.5j) kappa = (-0.349 - 0.51j) (signed distance -0.3): first k with a line: 2; |F - formula_k| = 1.09 (= |sum_{n<k} t_n| = 1.09); tail_k vs formula_k 1.42e-17 (round 4), 1.62e-17 (adaptive); line for k=0: none [43 s]
+   x = (-0.6 + 0.5j) kappa = (-0.797 - 1.29j) (signed distance -1.2): first k with a line: 5; |F - formula_k| = 13.0 (= |sum_{n<k} t_n| = 13.0); tail_k vs formula_k 0.406 (round 4), 2.86e+7 (adaptive); line for k=0: none [132 s]
+   x = (1.8 + 1.6j) kappa = (-1.69 - 0.729j) (signed distance -0.25): first k with a line: 1; |F - formula_k| = 1.0 (= |sum_{n<k} t_n| = 1.0); tail_k vs formula_k 5.61e-17 (round 4), 5.61e-17 (adaptive); line for k=0: none [140 s]
+   x = (1.8 + 1.6j) kappa = (-2.57 - 0.514j) (signed distance -0.99): first k with a line: 1; |F - formula_k| = 1.0 (= |sum_{n<k} t_n| = 1.0); tail_k vs formula_k 4.81e-16 (round 4), 4.83e-16 (adaptive); line for k=0: none [150 s]
