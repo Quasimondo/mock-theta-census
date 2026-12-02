@@ -1,0 +1,119 @@
+A  Lemma P68: sum_{m+j<=L} (-1)^j Q^{m(N+1)+j(j+1)/2}/((Q)_m (Q)_j) = (Q)_N for L >= N (exact)
+  all cases N <= 5, N <= L <= 2N+2, two rational Q: True
+B  Theorem 94 (a): C(zeta) = -(Q)_inf sum_{b>=a>=1} zeta^{2(a-1)} Q^{ab}/(Q)_{a+b-1}
+  Q = (0.21 + 0.13j), zeta = 1.0                             6.75e-56
+  Q = (0.21 + 0.13j), zeta = (0.7 - 0.4j)                    6.75e-56
+  Q = (0.21 + 0.13j), zeta = -1.3                            6.75e-56
+  Q = (0.21 + 0.13j), zeta = (0.0 + 2.1j)                    6.75e-56
+  Q = (-0.3 + 0.25j), zeta = 1.0                             5.21e-38
+  Q = (-0.3 + 0.25j), zeta = (0.7 - 0.4j)                    5.21e-38
+  Q = (-0.3 + 0.25j), zeta = -1.3                            5.21e-38
+  Q = (-0.3 + 0.25j), zeta = (0.0 + 2.1j)                    5.21e-38
+  Q = 0.35, zeta = 1.0                                       4.98e-42
+  Q = 0.35, zeta = (0.7 - 0.4j)                              4.98e-42
+  Q = 0.35, zeta = -1.3                                      4.98e-42
+  Q = 0.35, zeta = (0.0 + 2.1j)                              4.98e-42
+C  Theorem 94 (b), (c): lattice values Ghat(-Q^k) of the rule against the double sum
+  Q = (0.21 + 0.13j), k = -3                                 6.75e-56
+  Q = (0.21 + 0.13j), k = -2                                 6.75e-56
+  Q = (0.21 + 0.13j), k = -1                                 6.75e-56
+  Q = (0.21 + 0.13j), k = 0                                  6.75e-56
+  Q = (0.21 + 0.13j), k = 1                                  6.75e-56
+  Q = (0.21 + 0.13j), k = 2                                  6.75e-56
+  Q = (0.21 + 0.13j), k = 3                                  6.75e-56
+  Q = (0.21 + 0.13j), k = 4                                  6.75e-56
+     three-term relation at k = -1                           2.02e-59
+     three-term relation at k = 0                            1.0e-60
+     three-term relation at k = 1                            1.7e-61
+     three-term relation at k = 2                            3.12e-61
+     three-term relation at k = 3                            1.62e-61
+     three-term relation at k = 4                            0.0
+     Ghat(-1) = M/2                                          2.73e-55
+     C(1) = -(M + D)/2                                       2.73e-55
+  Q = (-0.3 + 0.25j), k = -3                                 5.21e-38
+  Q = (-0.3 + 0.25j), k = -2                                 5.21e-38
+  Q = (-0.3 + 0.25j), k = -1                                 5.21e-38
+  Q = (-0.3 + 0.25j), k = 0                                  5.21e-38
+  Q = (-0.3 + 0.25j), k = 1                                  5.21e-38
+  Q = (-0.3 + 0.25j), k = 2                                  5.21e-38
+  Q = (-0.3 + 0.25j), k = 3                                  5.21e-38
+  Q = (-0.3 + 0.25j), k = 4                                  5.21e-38
+     three-term relation at k = -1                           1.08e-59
+     three-term relation at k = 0                            2.04e-60
+     three-term relation at k = 1                            5.69e-61
+     three-term relation at k = 2                            1.07e-61
+     three-term relation at k = 3                            1.6e-61
+     three-term relation at k = 4                            1.56e-61
+     Ghat(-1) = M/2                                          1.33e-37
+     C(1) = -(M + D)/2                                       1.33e-37
+  Q = 0.35, k = -3                                           4.98e-42
+  Q = 0.35, k = -2                                           4.98e-42
+  Q = 0.35, k = -1                                           4.98e-42
+  Q = 0.35, k = 0                                            4.98e-42
+  Q = 0.35, k = 1                                            4.98e-42
+  Q = 0.35, k = 2                                            4.98e-42
+  Q = 0.35, k = 3                                            4.98e-42
+  Q = 0.35, k = 4                                            4.98e-42
+     three-term relation at k = -1                           5.04e-59
+     three-term relation at k = 0                            1.4e-60
+     three-term relation at k = 1                            1.56e-61
+     three-term relation at k = 2                            0.0
+     three-term relation at k = 3                            1.56e-61
+     three-term relation at k = 4                            1.56e-61
+     Ghat(-1) = M/2                                          1.42e-41
+     C(1) = -(M + D)/2                                       1.42e-41
+D  Theorem 95: forms of M
+  Q = (0.21 + 0.13j), M = (0.2590231236031304338 + 0.25980586678099366759j)
+  (i) the bracket is the tail (n <= 7, relative)             6.75e-56
+  (i) regularised series, brackets as tails (100 terms)      4.9e-55
+  (ii) Durfee mean of the partial sums                       5.46e-55
+       the weights sum to 1                                  7.89e-62
+  (iii) truncated divisor sums                               4.9e-55
+  (iv) Lambert form with partial Rogers-Ramanujan sums       5.46e-55
+       D = sum Q^{A^2} H_{A-1}                               4.86e-62
+       C(1) = -sum Q^{A^2} H_{A-1}/(1-Q^A)                   4.35e-62
+  (v) partial sums of Jacobi's series                        5.46e-55
+  Q = (-0.3 + 0.25j), M = (-0.2708565628373003351 - 0.0030026931646304377694j)
+  (i) the bracket is the tail (n <= 7, relative)             5.21e-38
+  (i) regularised series, brackets as tails (100 terms)      3.09e-37
+  (ii) Durfee mean of the partial sums                       2.67e-37
+       the weights sum to 1                                  1.77e-62
+  (iii) truncated divisor sums                               3.09e-37
+  (iv) Lambert form with partial Rogers-Ramanujan sums       2.67e-37
+       D = sum Q^{A^2} H_{A-1}                               4.35e-62
+       C(1) = -sum Q^{A^2} H_{A-1}/(1-Q^A)                   4.86e-62
+  (v) partial sums of Jacobi's series                        2.67e-37
+  Q = 0.35, M = 0.66491116069683031245
+  (i) the bracket is the tail (n <= 7, relative)             4.98e-42
+  (i) regularised series, brackets as tails (100 terms)      2.35e-41
+  (ii) Durfee mean of the partial sums                       2.85e-41
+       the weights sum to 1                                  1.56e-61
+  (iii) truncated divisor sums                               2.35e-41
+  (iv) Lambert form with partial Rogers-Ramanujan sums       2.85e-41
+       D = sum Q^{A^2} H_{A-1}                               7.78e-62
+       C(1) = -sum Q^{A^2} H_{A-1}/(1-Q^A)                   3.89e-62
+  (v) partial sums of Jacobi's series                        2.85e-41
+E  Theorem 96: F(x) = sum x^{a-b} Q^{ab} (Q^{a+b})_inf
+  F(xQ) = Q x^2 F(x) + Q x (Q)_inf [1/(1/x)_inf - 1/(xQ)_inf] 3.17e-38
+  F~(y) = sum_k f_k (y^k - y^{-k-1})                         1.63e-61
+  F~(1/y) = -y F~(y)                                         3.07e-62
+  F(1) = M                                                   5.46e-55
+  M = sum (2k+1) f_k / (Q)_inf^2                             2.09e-61
+  F~(Q^i) = (-1)^i Q^{i(i-1)/2} (Q)_inf^2 H_{i-1}, i <= 6 (relative) 4.84e-52
+  coefficients of x^d, d <= 7, as tails                      9.72e-63
+  (Q)_inf sum Q^{i^2+i}/(Q)_{2i} = (Q,Q^9,Q^10;Q^10)(Q^8,Q^12;Q^20) 2.37e-61
+  F(xQ) = Q x^2 F(x) + Q x (Q)_inf [1/(1/x)_inf - 1/(xQ)_inf] 4.75e-41
+  F~(y) = sum_k f_k (y^k - y^{-k-1})                         3.99e-61
+  F~(1/y) = -y F~(y)                                         7.49e-61
+  F(1) = M                                                   2.67e-37
+  M = sum (2k+1) f_k / (Q)_inf^2                             3.92e-61
+  F~(Q^i) = (-1)^i Q^{i(i-1)/2} (Q)_inf^2 H_{i-1}, i <= 6 (relative) 2.08e-55
+  coefficients of x^d, d <= 7, as tails                      7.29e-63
+  (Q)_inf sum Q^{i^2+i}/(Q)_{2i} = (Q,Q^9,Q^10;Q^10)(Q^8,Q^12;Q^20) 1.56e-61
+F  the diagonal: (Q)_inf sum Q^{a^2}/(Q)_{2a-1} = Q (Q^2;Q^2)_inf/(Q^8,Q^12;Q^20)_inf = boundary series
+  Q = (0.21 + 0.13j): diagonal - product                     1.94e-62
+               product - boundary series                     0.0
+  Q = (-0.3 + 0.25j): diagonal - product                     7.78e-62
+               product - boundary series                     4.35e-62
+  Q = 0.35: diagonal - product                               3.89e-62
+               product - boundary series                     0.0

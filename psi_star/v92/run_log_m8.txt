@@ -1,0 +1,12 @@
+order 6000
+2P = [0, -1, -2, -1, -2, 1, -2, 2, 0, 1, 0, 4, -2, 2, 2, 0] ...
+2P/(Q)_inf = -(2 sum_{a<b} + sum_{a=b}) Q^{ab}/(Q)_{a+b-1}   : True
+open cone/(Q)_inf = -(sum_{a<=b}) Q^{ab}/(Q)_{a+b-1}         : True
+boundary/(Q)_inf = sum_a Q^{a^2}/(Q)_{2a-1}                  : True
+coefficients of 2P up to Q^5999: largest |c| = 8, zeros 55.5%
+largest coefficient of sum Q^{ab}/(Q)_{a+b-1} in this range has 82 digits
+time 68 s
+
+real	1m8.003s
+user	1m7.063s
+sys	0m0.011s

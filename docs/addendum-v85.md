@@ -8,6 +8,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the member
 
 **Stress test (round 10)** (Claude Fable 5.2, 2 Dec 2026; report `docs/psi-star-stress-test-v10.md`): nothing violated. M1 holds at thirteen roots of unity to 10⁻⁸, Theorem 86 and the rule on the lattice |k| ≤ 6 to 10⁻⁴⁵ at 60 digits, M3 at three ζ to 2·10⁻⁵ (the extrapolation). The comparison with the text of Bringmann, Lovejoy and Rolen was not attempted. See also `addendum-v89.md` for the solutions off the lattice.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v92.md` takes up open item 1 of §6 for M2. The triple sum of M2 (i) is a double sum: ½[Hi(−ζ)Tt(ζ) + Hi(ζ)Tt(−ζ)] = −(Q;Q)∞·Σ_{b≥a≥1} ζ^{2(a−1)}Q^{ab}/(Q;Q)_{a+b−1} (Theorem 94 there, proved), and Ĝ(−1) = ½(Q;Q)∞·Σ_{a,b≥1} Q^{ab}/(Q;Q)_{a+b−1}. So M2 is equivalent to P = −½(Q;Q)∞·Σ_{a,b≥1} Q^{ab}/(Q;Q)_{a+b−1} (Observation M8 there), which holds exactly to Q⁵⁹⁹⁹. M2 is still not proved; §5 there says what stands in the way.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **verified** (numerics or exact series to the stated order), **literature** (quoted; read today from the arXiv text through a summarising tool, not from the journal), **from memory**.
 
 Notation. (a;q)ₙ, (q)ₙ = (q;q)ₙ. The member:
