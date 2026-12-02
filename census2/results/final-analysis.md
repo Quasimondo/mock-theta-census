@@ -60,3 +60,20 @@ python3 run2.py --stage D --workers 2      # writes stageD.jsonl
 
 - **The wider reduction test:** add partial theta functions Σ_{n≥0} (±1)ⁿq^{(an²+bn)/2} (a ≤ 4), eta quotients up to weight ½, and the rank-1 Nahm sums of the single-sum census to the basis, and repeat on the 270.
 - **The volume-growth test:** at the roots where a quantum-type function has its largest power-series correction, does the correction carry a tetrahedron volume as ψ₁\* does (the volume rule, item 7 of the main README)? A candidate test: fit the first correction at e^{2πi/X} for X = 20 … 200.
+
+## The wider reduction test (2 Dec 2026; `../reduce_wide.py`, log `reduce_wide_log.txt`)
+
+- **Basis.** The 31 known series, plus 1,386 more:
+  - 48 partial theta functions Σ_{n≥0} (±1)ⁿq^{n(an+b)/2}, a ≤ 6;
+  - 1,338 half Appell–Lerch sums Σ_{n≥0} (±1)ⁿq^{(An²+cn)/2}/(1 ∓ q^{kn+a}), A ≤ 6, step k = 1, 2, 4.
+
+  A bilateral Appell–Lerch sum, and so a classical mock theta function or a μ-function of Folsom–Garthwaite–Kang–Swisher–Treneer (arXiv:1604.00941), is a sum of two such half sums, times an eta or theta quotient in front. The test allows 15 multipliers: (q;q)^{1,2,3}, (q²;q²), (q;q²)^{1,2}, (−q;q)^{1,2}, θ₄, ψ(q), j(q²;q⁴), (q;q)(q²;q²), (q⁴;q⁴), (q³;q³).
+- **Method.** Exact over F_p on 1,501 coefficients, constant coefficients only. The basis has rank 1,101.
+- **Controls.**
+  - Ramanujan's third-order f is found (multiplier (q;q)), and so is ω (multiplier (q²;q²)).
+  - The second-order A(q) is **not** found. As m(q, q⁴, q²) it needs its half sums shifted by q and q², and this run has no shifts.
+  - So the test covers Appell–Lerch sums whose pieces need no extra power of q. It is not complete for the others.
+- **Result.** 7 of the 274 lie in the span with multiplier 1: d292, d352, d409, d1130, d2341, d2463, d2587. These are the partial-theta-like ones and the halves of θ₄, three more than the first test. d351 = 1 + q needs a shift and is not counted here.
+  - The other 267 add 262 independent directions to the wide basis.
+  - **So the quantum-type class is not explained by partial theta functions or by Appell–Lerch sums of this shape.**
+- **Not covered.** Shifted Appell–Lerch pieces (the case of A(q)) need about 4,000 columns, so the series would have to be computed to about q⁵⁰⁰⁰, which takes hours here. Also not covered: indefinite theta series of other signatures, false theta functions of higher rank, and Nahm sums of rank 1 and 2.

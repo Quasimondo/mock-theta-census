@@ -1,0 +1,19 @@
+basis: 1417 series (31 known, 1386 new) (20 s)
+span of the basis: 1417 columns, rank 1101 on 1501 coefficients (33 s)
+control third-order f: found with multiplier (q;q)
+control third-order omega: found with multiplier (q2;q2)
+control second-order A: found with multiplier None
+targets in the span for some multiplier: 7 of 274 (268 s)
+  by multiplier: {'1': 7}
+    292 1 Σ (−1)^m q^((1m²+2mn+2n²+1m+2n)/2) · 1/(q)_m · 1/(q)_n
+    352 1 Σ (−1)^m q^((2m²+2mn+1n²+4m+1n)/2) · 1/(q)_m · 1/(q)_n
+    409 1 Σ (−1)^m q^((1m²+2mn+2n²+3m+4n)/2) · 1/(q)_m · 1/(q)_n
+    1130 1 Σ (−1)^m q^((2m²+2mn+1n²+4m+3n)/2) · 1/(q)_m · 1/(q)_n
+    2341 1 Σ (−1)^m q^((2m²+4mn+3n²+0m+1n)/2) · 1/(q)_m · 1/(q)_n
+    2463 1 Σ (−1)^m q^((2m²+4mn+3n²+2m+3n)/2) · 1/(q)_m · 1/(q)_n
+    2587 1 Σ (−1)^m q^((2m²+4mn+3n²+4m+5n)/2) · 1/(q)_m · 1/(q)_n
+the other 267 add 262 independent directions to the wide basis (multiplier 1)
+
+real	4m33.731s
+user	4m32.191s
+sys	0m0.127s
