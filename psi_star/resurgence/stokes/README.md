@@ -55,7 +55,25 @@ The 300-coefficient file agrees with the 160-coefficient one to 3·10⁻¹²⁰ 
 | −6π² | −1.91 + 0.30i | no pole | – | −2 |
 | ±8π² | no pole | no pole | no pole | ∓2 |
 
-At 4π² the error falls further, from 5 % at [149/149] to 1.5 % at [224/224], now the accuracy of the 4₁ control. At 6π² the values scatter around ±2 as before. **8π² is still not resolved:** the approximant has no pole within distance 2 of ±8π² at any order. More coefficients will probably not change this. The diagonal Padé approximant places poles first near the dominant singularities and the cuts that start there, and the tower beyond 6π² is shadowed by the cross singularities 2.03 off the axis. A method that removes the known singularities first (subtract the 4π² and 6π² contributions, or map the plane conformally to separate the cuts) is the next step, not a larger file.
+At 4π² the error falls further, from 5 % at [149/149] to 1.5 % at [224/224], now the accuracy of the 4₁ control. At 6π² the values scatter around ±2 as before. **With Newton's method 8π² was not found:** no pole converged within distance 2 of ±8π² from the starting points used; see the next section, where all poles are computed and it is found. More coefficients will probably not change this. The diagonal Padé approximant places poles first near the dominant singularities and the cuts that start there, and the tower beyond 6π² is shadowed by the cross singularities 2.03 off the axis. A method that removes the known singularities first (subtract the 4π² and 6π² contributions, or map the plane conformally to separate the cuts) is the next step, not a larger file.
+
+### 8π² resolved: all poles of the approximant (`tower_roots.py`; logs `tower_roots_tmin_450_log.txt`, `tower_roots_41_300_log.txt`)
+
+The Newton searches of `tower2.py`, `tower3.py` missed the pole at 8π² because it sits a little off the axis at some orders (Im up to 0.8). `tower_roots.py` factors the Padé denominator completely (python-flint, `acb_poly.roots`) and lists every pole within 1.5 of ±2π²k.
+
+| [M/M] | +8π² (pole: 2πi·Res) | −8π² | +6π² | +4π² |
+|---|---|---|---|---|
+| 180 | 79.26 − 0.66i: −1.76 + 0.42i | none | +1.85 | −1.041 |
+| 190 | 79.40 + 0.80i: −2.67 + 0.53i | none | +2.13 | −1.027 |
+| 200 | 79.24 + 0.46i: −2.40 + 0.36i | none | +2.16 | −1.024 |
+| 210 | 78.75 + 0.02i: **−2.03 + 0.06i** | −78.39 − 0.22i: +1.64 − 0.56i | +2.08 | −1.018 |
+| 224 | 78.88 + 0.01i: **−2.06 + 0.16i** | −79.40 − 0.31i: +1.96 + 0.15i | +2.11 | −1.015 |
+
+As the order grows, the pole moves onto the axis at 8π² = 78.96, and its constant settles near −2. On the other side it is near +2.
+
+**The control at the same singularity.** [GGM] (61) gives −9 for 4₁ at 8π² (S⁺₁₁ − 1 = −8q − 9q² + 18q³ + …). The same script on the 300-coefficient 4₁ file gives −11.4, −11.5 at +8π² and +9.5, +9.6 at −8π² ([140/140], [149/149]). That is 25 % and 6 % off, in a case where the integer is known. So at 8π² this method is good to roughly ±25 %. It confirms the integer only together with the expected pattern: the sign, a size near 2 (not 1 or 3), and the opposite constant on the other side.
+
+**So ψ₁\*'s self Stokes constants at 2π², 4π², 6π², 8π² are 0, −1, +2, −2.** These are the first four coefficients of Ind(0, −1) − 1 = −p² + 2p³ − 2p⁴ + … of T_min, all as [GGM] Conjecture 4 predicts. The values are in the same normalisation as GGM's (61), which the 4₁ control reproduces (−8, −9). They are not the coefficients of log Ind, which would give −5/2 at 8π².
 
 ### The 4₁ control at 300 coefficients (run by Mario Klingemann locally; `coeffs_41_300.json`; `tower_41_300_log.txt`)
 
