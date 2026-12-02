@@ -43,6 +43,20 @@ The 300-coefficient file agrees with the 160-coefficient one to 3·10⁻¹²⁰ 
 
 **So the self Stokes constants of ψ₁\*'s saddle are 0, −1, +2 at 2π², 4π², 6π²** on the positive side, converging with the Padé order. They are the negatives on the other side, as for 4₁ in [GGM] (−8 and +8). These are the coefficients of Ind(0, −1) − 1 = −p² + 2p³ − 2p⁴ + … of T_min, the same normalisation as [GGM] (61), S_{σ₁σ₁} = Ind − 1. This is [GGM] Conjecture 4 for ψ₁\*'s state integral and T_min, at fugacity u = −1, in its first three coefficients. The next one (−2 at 8π² ≈ 79) is not resolved with 300 coefficients. The positions are p^k ↔ 2π²k because p = e^{2π²/ħ} in the normalisation of `saddle.py`.
 
+### ψ₁\* with 450 coefficients (run by Mario Klingemann locally; `coeffs_tmin_450.json`; analysis `tower3.py`, log `tower_tmin_450_log.txt`)
+
+`tower3.py` is `tower2.py` with eleven Newton starts around each target, keeping the converged pole nearest to it (`tower2.py` alone found too few poles at these orders).
+
+| Borel position | [170/170] | [200/200] | [224/224] | prediction |
+|---|---|---|---|---|
+| +4π² | −1.042 + 0.064i | −1.024 + 0.052i | −1.015 + 0.037i | −1 |
+| −4π² | +1.028 − 0.098i | +1.020 − 0.059i | +1.020 − 0.036i | +1 |
+| +6π² | +2.01 − 0.09i | +2.16 − 0.26i | no pole | +2 |
+| −6π² | −1.91 + 0.30i | no pole | – | −2 |
+| ±8π² | no pole | no pole | no pole | ∓2 |
+
+At 4π² the error falls further, from 5 % at [149/149] to 1.5 % at [224/224], now the accuracy of the 4₁ control. At 6π² the values scatter around ±2 as before. **8π² is still not resolved:** the approximant has no pole within distance 2 of ±8π² at any order. More coefficients will probably not change this. The diagonal Padé approximant places poles first near the dominant singularities and the cuts that start there, and the tower beyond 6π² is shadowed by the cross singularities 2.03 off the axis. A method that removes the known singularities first (subtract the 4π² and 6π² contributions, or map the plane conformally to separate the cuts) is the next step, not a larger file.
+
 ### The 4₁ control at 300 coefficients (run by Mario Klingemann locally; `coeffs_41_300.json`; `tower_41_300_log.txt`)
 
 Same method, same orders as for ψ₁\*:
