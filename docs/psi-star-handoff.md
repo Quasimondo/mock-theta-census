@@ -567,8 +567,8 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Input from another model (via Mario): valence bound Q¹⁸⁴³² on Γ(840) (index 185794560), check to Q¹⁸⁴³³, exponents equal, residue classes of Rogers' products.
 - Mine: (Q)∞z = T_a = Σ_n(Q^{15n²+(5−3a)n} − Q^{15n²+(5+3a)n+a}) by the quintuple product identity at q = Q¹⁰, z = Q^a (a = 2, 3, 1, 4 for z₀₀, z₀₁, z₁₀, z₁₁); all factors unary theta series, so each term is a coset theta series of 15m²+35s² (level 420) or 6m²+70s² (level 840): weight 1 on Γ(840), trivial multiplier, holomorphic at cusps (Schoeneberg; from memory: θ_{ρ+L}|A = (Δ/d)e(abQ(ρ))θ_{aρ+L} on Γ₀(N)). No modular units left, no cusp computation.
 - Weak points to check: the statement of Schoeneberg's theorem as quoted; Rogers' identities (quoted; they follow from the finite identity Σ_λ(−1)^λq^{λ(3λ+1)/2}[n; ⌊(n−3λ)/2⌋] = 1 and its companions by Bailey's lemma, not written).
-- Not done: the same for α = 3 (are z₀₁N(1,2) − Q²z₀₀N(4,2) etc. single theta series over (Q)∞?).
-- Next free numbers: addendum v107, Theorem 117, Lemma P86, Observation M16, Corollary 10.
+- Theorem 117 (same night): α = 3: (Q)∞𝒜\* = f(9) + Qf(19), (Q)∞ℬ\* = −Q⁻¹f(5) (ℓ = 1); −f(5), Qf(23) + Q³f(33) (ℓ = 2); same proof, four more identities in `m14.py`. The fifteen a's of k = 2 are the odd residues mod 70 up to sign without the multiples of 7; 15, 5, 25 occur twice (ℬ\* of ℓ = 1 = 𝒜\* of ℓ = 2 up to a power of Q).
+- Next free numbers: addendum v107, Theorem 118, Lemma P86, Observation M16, Corollary 10.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

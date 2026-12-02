@@ -1,4 +1,5 @@
-"""Addendum v106: Observation M14 of v103 is true (Theorem 116). The finite computation of the proof.
+"""Addendum v106: Observation M14 of v103 is true (Theorem 116), and the same for the components with al = 3 (Theorem 117).
+The finite computation of the proofs.
 
 Every factor is a unary theta series (a power of Q times a difference of two sums over residue classes):
   Rogers' series:  (Q)_inf z = T_a := sum_n (Q^{15n^2+(5-3a)n} - Q^{15n^2+(5+3a)n+a}),  a = 2, 3, 1, 4 for z_00, z_01, z_10, z_11
@@ -14,7 +15,8 @@ Parts:
     T_a against (Q)_inf times Rogers' series, order 3000 (needs python-flint).
  2. For each identity: the exponents c of all terms (exact fractions) are equal.
  3. The levels of the two lattices; the index of Gamma(840) and the bound of the valence formula.
- 4. The eight identities, exact integer coefficients, up to Q^ORD (default 18500 > 18432 + 1), from the theta series only.
+ 4. The eight identities of Theorem 116 and the four of Theorem 117 (the components with al = 3), exact integer
+    coefficients, up to Q^ORD (default 18500 > 18432 + 1), from the theta series only.
 
 python3 m14.py [order]      (default 18500; a few seconds)
 """
@@ -53,7 +55,7 @@ def conv(x, y, N, shift=0, sign=1, acc=None):
             if 0 <= e <= N: acc[e] += sign*c1*c2
     return acc
 
-# the eight identities: left terms (sign, power of Q, a of T_a, (r, s)); right terms (sign, power of Q, a of f(a))
+# the identities (eight of Theorem 116, four of Theorem 117): left terms (sign, power of Q, a of T_a, (r, s)); right terms (sign, power of Q, a of f(a))
 IDS = [("F_1, l=1, A*", [(1, 0, 2, (1, 1)), (-1, 4, 3, (4, 1))], [(1, 0, 1), (1, 3, 29)]),
        ("F_1, l=1, B*", [(1, 1, 2, (3, 1)), (-1, 0, 3, (2, 1))], [(-1, 0, 15)]),
        ("F_1, l=2, A*", [(-1, 1, 4, (1, 1)), (1, 4, 1, (4, 1))], [(-1, 1, 15)]),
@@ -61,7 +63,12 @@ IDS = [("F_1, l=1, A*", [(1, 0, 2, (1, 1)), (-1, 4, 3, (4, 1))], [(1, 0, 1), (1,
        ("F_3, l=1, A*", [(-1, 0, 2, (1, 3)), (1, 1, 3, (1, 4))], [(-1, 0, 11), (1, 3, 31)]),
        ("F_3, l=1, B*", [(-1, 0, 2, (2, 4)), (1, 0, 3, (2, 3))], [(1, 2, 25)]),
        ("F_3, l=2, A*", [(1, 1, 4, (1, 3)), (-1, 1, 1, (1, 4))], [(1, 2, 25)]),
-       ("F_3, l=2, B*", [(1, 1, 4, (2, 4)), (-1, 0, 1, (2, 3))], [(-1, 0, 3), (1, 1, 17)])]
+       ("F_3, l=2, B*", [(1, 1, 4, (2, 4)), (-1, 0, 1, (2, 3))], [(-1, 0, 3), (1, 1, 17)]),
+       # Theorem 117: the components with al = 3 (v105, Theorems 114, 115); the second multiplied by Q
+       ("al=3, l=1, A*", [(1, 0, 3, (1, 2)), (-1, 2, 2, (4, 2))], [(1, 0, 9), (1, 1, 19)]),
+       ("al=3, l=1, B*", [(1, 1, 3, (3, 2)), (-1, 0, 2, (2, 2))], [(-1, 0, 5)]),
+       ("al=3, l=2, A*", [(-1, 0, 1, (1, 2)), (1, 3, 4, (4, 2))], [(-1, 0, 5)]),
+       ("al=3, l=2, B*", [(-1, 0, 1, (3, 2)), (1, 0, 4, (2, 2))], [(1, 1, 23), (1, 3, 33)])]
 
 print("1. the unary theta series T_a (order 3000)")
 try:
@@ -108,7 +115,7 @@ print("   levels %d and %d; index of Gamma(%d) in PSL_2(Z): %d; a nonzero form o
       % (lev1, lev2, Nlev, mu, mu, mu//12, Nlev, bound))
 assert ORD >= bound + 1, "order too small for the proof"
 
-print("4. the eight identities to Q^%d (exact)" % ORD)
+print("4. the twelve identities to Q^%d (exact)" % ORD)
 allok = True
 for name, left, right in IDS:
     acc = [0]*(ORD + 1)
@@ -117,4 +124,4 @@ for name, left, right in IDS:
     ok = not any(acc)
     allok = allok and ok
     print("   %s: %s" % (name, "all coefficients of the difference vanish up to Q^%d" % ORD if ok else "FAILS at Q^%d" % next(i for i, v in enumerate(acc) if v)))
-print("all eight hold to Q^%d, beyond the bound Q^%d" % (ORD, bound) if allok else "FAILURE")
+print("all twelve hold to Q^%d, beyond the bound Q^%d" % (ORD, bound) if allok else "FAILURE")

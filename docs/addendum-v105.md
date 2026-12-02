@@ -4,6 +4,8 @@ Session of 2 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Task: pro
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v106.md` proves that the coefficients 𝒜\*, ℬ\* of §3 are single theta series over (Q)∞ (Theorem 117 there), as for F₁ and F₃ (Theorem 116 there, Observation M14 of v103).
+
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order), **literature (read)**, **classical**.
 
 Notation. p = 2k + 3, p′ = 2k + 1, β = 2k − 2ℓ + 1 (1 ≤ ℓ ≤ k), α odd. H_n(k, ℓ; b; q) the polynomials of the paper (v101 §1). For a component (α, β), with X = 2pn + α, Y = 2p′ν + β and Q(a) = α²/(8p) − β²/(8p′):

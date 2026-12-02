@@ -12,9 +12,13 @@
    F_3, l=1, B*: c = -23/84 for all 3 terms
    F_3, l=2, A*: c = -23/84 for all 3 terms
    F_3, l=2, B*: c = -31/420 for all 4 terms
+   al=3, l=1, A*: c = -139/420 for all 4 terms
+   al=3, l=1, B*: c = -11/84 for all 3 terms
+   al=3, l=2, A*: c = -11/84 for all 3 terms
+   al=3, l=2, B*: c = -391/420 for all 4 terms
 3. levels and the valence bound
    levels 420 and 840; index of Gamma(840) in PSL_2(Z): 185794560; a nonzero form of weight 1 has order at infinity at most 185794560/12 = 15482880 in q^{1/840}, that is Q^18432
-4. the eight identities to Q^18500 (exact)
+4. the twelve identities to Q^18500 (exact)
    F_1, l=1, A*: all coefficients of the difference vanish up to Q^18500
    F_1, l=1, B*: all coefficients of the difference vanish up to Q^18500
    F_1, l=2, A*: all coefficients of the difference vanish up to Q^18500
@@ -23,8 +27,8 @@
    F_3, l=1, B*: all coefficients of the difference vanish up to Q^18500
    F_3, l=2, A*: all coefficients of the difference vanish up to Q^18500
    F_3, l=2, B*: all coefficients of the difference vanish up to Q^18500
-all eight hold to Q^18500, beyond the bound Q^18432
-
-real	0m0.750s
-user	0m0.729s
-sys	0m0.016s
+   al=3, l=1, A*: all coefficients of the difference vanish up to Q^18500
+   al=3, l=1, B*: all coefficients of the difference vanish up to Q^18500
+   al=3, l=2, A*: all coefficients of the difference vanish up to Q^18500
+   al=3, l=2, B*: all coefficients of the difference vanish up to Q^18500
+all twelve hold to Q^18500, beyond the bound Q^18432

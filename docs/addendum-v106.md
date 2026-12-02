@@ -1,4 +1,4 @@
-# Mock theta search: addendum v106 (Observation M14 of v103 is true: the eight theta identities of v104, by the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰)
+# Mock theta search: addendum v106 (Observation M14 of v103 is true: the eight theta identities of v104, by the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰; the same for the components with α = 3)
 
 Session of 2 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a note by another model on the eight theta identities of `addendum-v104.md` §4. The note computes the bound of the valence formula for Γ(840) exactly (Q¹⁸⁴³²), reports its own exact check of the eight identities to Q¹⁸⁴³³, checks that the powers of Q in front of the theta series agree in each identity, and finds Rogers' four products as differences of sums over residue classes. It leaves three steps open: to prove these theta representations, to find the common multiplier, and to control every cusp. This addendum closes them. The first is the quintuple product identity. The other two are not needed in the form the note expects: once every factor is a unary theta series, every term of the identities is a theta series of a coset of a positive definite binary lattice, hence a modular form of weight 1 on Γ(840) with trivial multiplier and holomorphic at all cusps, by a classical theorem. With my own exact computation to Q¹⁸⁵⁰⁰ this proves the identities, and with Corollary 8 of v104 it proves Observation M14.
 
@@ -22,7 +22,15 @@ Notation of v103, v104: z₀₀, z₀₁, z₁₀, z₁₁ Rogers' series; N(r, 
    | F₃, ℓ = 2 | Q²·f(25) | −Q⁻¹f(3) + f(17) |
 
    So in R = 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\* the first two coefficients are single theta series of modulus 35 divided by (Q)∞.
-2. This does not touch Observation M11 (R = T): M14 is a statement about the rule, not about the cone sums of k = 2.
+2. **Theorem 117 (proved, given Theorems 114, 115 of v105 and the same classical theorems and computation).** The same for the two components with α = 3 of v105: in rule(A₃(2, ℓ)) = 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\*,
+
+   | | (Q)∞𝒜\* | (Q)∞ℬ\* |
+   |---|---|---|
+   | ℓ = 1 | f(9) + Q·f(19) | −Q⁻¹f(5) |
+   | ℓ = 2 | −f(5) | Q·f(23) + Q³f(33) |
+
+   So for all six components of k = 2 the homogeneous coefficients are single theta series of modulus 35 over (Q)∞: the values of a are 1, 29, 15, 13, 27 (α = 5), 9, 19, 5, 23, 33 (α = 3), 11, 31, 25, 3, 17 (α = 1). Together these are exactly the odd numbers from 1 to 33 that are not multiples of 7 (the odd residues modulo 70 up to sign, without the multiples of 7); 15, 5 and 25 occur twice, in ℬ\* of ℓ = 1 and 𝒜\* of ℓ = 2.
+3. This does not touch Observation M11 (R = T): M14 is a statement about the rule, not about the cone sums of k = 2.
 
 ---
 
@@ -70,6 +78,17 @@ By Corollary 8 of v104 and Rogers' identities, M14 is equivalent to the eight id
 
 *Proof.* By §1 every term on a left side is ±Q^c times Σ_{(M,S)} ±Q^{M²/60+S²/140} over two or four classes of (M, S) modulo 30ℤ × 70ℤ. With M = 30(m + γ₁), S = 70(s + γ₂) this is a combination of the series θ_{L+γ} for L = ℤ², Q_L = 15m² + 35s², γ ∈ L′ = (1/30)ℤ × (1/70)ℤ. On L′ the form is a²/60 + b²/140, so the level is 420. Every term on a right side is ±Q^c times a combination of θ_{L+γ} for Q_L = 6m² + 70s² (from M²/24 with M modulo 12 and M²/280 with M modulo 140), of level 840. In each identity the exponent c is the same for all terms (§3, part 2; exact fractions). So the difference of the two sides is Q^c·Θ with Θ a holomorphic modular form of weight 1 on Γ(840) by (S). The index of Γ(840) in PSL₂(ℤ) is (840³/2)·Π_{p|840}(1 − p⁻²) = 185 794 560, so by (V) a nonzero Θ has order at most 15 482 880 in e^{2πiτ/840}, that is at most 18 432 in Q. The computation shows that the difference of the two sides, a power series in Q, has no term up to Q¹⁸⁵⁰⁰; since c ≤ 13/84, Θ has order above 18 432 and is zero. ∎
 
+**Theorem 117 (proved, given Theorems 114, 115 of v105, Rogers' identities, the quintuple product identity, (S), (V), and the computation of §3).** The table of §0 item 2 holds.
+
+*Proof.* By Theorems 114 and 115 of v105, (Q)∞𝒜\* = z₀₁N(1,2) − Q²z₀₀N(4,2) and (Q)∞ℬ\* = z₀₁N(3,2) − Q⁻¹z₀₀N(2,2) for ℓ = 1, and −z₁₀N(1,2) + Q³z₁₁N(4,2), −z₁₀N(3,2) + z₁₁N(2,2) for ℓ = 2. Multiplied by (Q)∞ (the second also by Q) the claims are
+
+  T₃N(1,2) − Q²T₂N(4,2) = (Q)∞·(f(9) + Q·f(19)),   Q·T₃N(3,2) − T₂N(2,2) = −(Q)∞·f(5),
+  −T₁N(1,2) + Q³T₄N(4,2) = −(Q)∞·f(5),   −T₁N(3,2) + T₄N(2,2) = (Q)∞·(Q·f(23) + Q³f(33)).
+
+They are of the same kind as the eight (the same two lattices), the exponents c agree in each (−139/420, −11/84, −11/84, −391/420), and the differences vanish up to Q¹⁸⁵⁰⁰. ∎
+
+The right sides were found from the first coefficients of the left sides divided by (Q)∞.
+
 *Remarks.*
 
 1. **What made the cusps and the multiplier disappear.** The products (Q^b, Q^{20−b}; Q^{20})∞ are modular units, with zeros and poles at cusps; the note planned to compute their orders at all cusps of Γ(840). After the quintuple product identity no modular unit is left: all four kinds of factors are theta series of weight ½, and products of two of them are theta series of binary lattices, to which (S) applies term by term. No common multiplier has to be found either, because each term is by itself a form on Γ(840); only the powers of Q in front have to agree, which the note had checked and §3 checks again.
@@ -85,9 +104,9 @@ By Corollary 8 of v104 and Rogers' identities, M14 is equivalent to the eight id
 | part | statement | result |
 |---|---|---|
 | 1 | T_a = the product = (Q)∞ times Rogers' series, a = 1, 2, 3, 4 | equal to Q³⁰⁰⁰ |
-| 2 | the exponent c of every term, as a fraction | equal within each identity: −19/420, −71/84, 13/84, −271/420, −199/420, −23/84, −23/84, −31/420 |
+| 2 | the exponent c of every term, as a fraction | equal within each identity: −19/420, −71/84, 13/84, −271/420, −199/420, −23/84, −23/84, −31/420; for Theorem 117: −139/420, −11/84, −11/84, −391/420 |
 | 3 | levels; index of Γ(840); bound | 420, 840; 185 794 560; Q¹⁸⁴³² |
-| 4 | the eight identities from the theta series only | all coefficients of the differences vanish up to Q¹⁸⁵⁰⁰ |
+| 4 | the eight identities of Theorem 116 and the four of Theorem 117, from the theta series only | all coefficients of the differences vanish up to Q¹⁸⁵⁰⁰ |
 
 The committed script of v104 (products instead of theta series) gives the same to Q²⁰⁰⁰⁰ (`python3 theta_identities.py 20000`).
 
@@ -98,7 +117,7 @@ The committed script of v104 (products instead of theta series) gives the same t
 1. An independent check, in particular of the statement (S) as quoted and of the level 840.
 2. Rogers' identities and Schur's identities are still quoted, not proved in these notes (v104).
 3. The remainder 𝒞\* and Observation M11 for k = 2 (v105 §4, §6) are untouched.
-4. The same for the components with α = 3 (v105, Theorem 115): whether (Q)∞𝒜\*, (Q)∞ℬ\* are single theta series there too. Not yet looked at.
+4. Why the fifteen values of a are what they are (§0 item 2), and the analogue for k = 3.
 
 ---
 
