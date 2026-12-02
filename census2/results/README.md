@@ -1,6 +1,7 @@
 # Results of census2
 
 - `stageA.jsonl`, `stageB.jsonl`, `stageC.jsonl`: one line per probe, as written by `run2.py`. These are the final files of 1 Dec 2026: every function has a verdict.
+- `stageD.jsonl`: the orders 9, 11, 13 for the shortlist (`../shortlist.json`); all cells Q (see `final-analysis.md`).
 - `report2.md`, `report2.json`: the classification by `report2.py` (mock 4, modular 19, quantum type 270, R type 1,667, neither 2,883).
 - `final-analysis.md`: what the classes contain (no new mock candidate beyond d1151; 266 quantum-type directions not explained by the known q-series), and the shortlist for stage D (orders 9, 11, 13).
 - `reduce_log.txt`: output of `../reduce.py 520 2` (the reduction test against the known basis).

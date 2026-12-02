@@ -77,3 +77,19 @@ python3 run2.py --stage D --workers 2      # writes stageD.jsonl
   - The other 267 add 262 independent directions to the wide basis.
   - **So the quantum-type class is not explained by partial theta functions or by Appell–Lerch sums of this shape.**
 - **Not covered.** Shifted Appell–Lerch pieces (the case of A(q)) need about 4,000 columns, so the series would have to be computed to about q⁵⁰⁰⁰, which takes hours here. Also not covered: indefinite theta series of other signatures, false theta functions of higher rank, and Nahm sums of rank 1 and 2.
+
+## Stage D: the orders 9, 11, 13 (run 2 Dec 2026; `stageD.jsonl`)
+
+All 84 probes finished, with no errors and no time limits hit. Every cell is Q (bounded, κ = 0 within 2·10⁻⁶) for all six functions:
+
+| function | 1/9 2/9 4/9 | 1/11 … 5/11 | 1/13 … 6/13 | max \|κ\| |
+|---|---|---|---|---|
+| d1151 | Q Q Q | Q Q Q Q Q | Q Q Q Q Q Q | 6·10⁻⁷ |
+| d900 | Q Q Q | Q Q Q Q Q | Q Q Q Q Q Q | 2·10⁻⁷ |
+| d429 | Q Q Q | Q Q Q Q Q | Q Q Q Q Q Q | 9·10⁻⁷ |
+| d2613 | Q Q Q | Q Q Q Q Q | Q Q Q Q Q Q | 3·10⁻⁷ |
+| d3711 | Q Q Q | Q Q Q Q Q | Q Q Q Q Q Q | 2·10⁻⁶ |
+| d3538 | Q Q Q | Q Q Q Q Q | Q Q Q Q Q Q | 7·10⁻¹² |
+
+- **d1151, the control, behaves as predicted.** In stages A–C its exact cells (E, κ = 1/24) are exactly the roots of even order (2, 4, 6, 8, 10, 12, 14), and its bounded cells are the roots of odd order (1, 3, 5, 7). The orders 9, 11, 13 are odd, and all its cells there are Q. So its mock pattern, "exact at even order, bounded at odd order", holds at 33 roots.
+- **The five quantum-type functions stay bounded at all 33 roots** (19 + 14). The verdict "quantum type" is not an artefact of the orders that A–C skipped.
