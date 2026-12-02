@@ -27,7 +27,7 @@ def lattice(cut):
     3|X| > 5|Y| and of the negative cone |X| <= |Y| (weight 1/2 on the boundary), Q(r) = (3 X^2 - 5 Y^2)/120"""
     out = []
     for x0 in (3, -1):
-        Rn = int(np.sqrt(cut*40)/10) + 3; Rv = int(np.sqrt(cut*24*2.6)/6) + 3
+        Rn = int(np.sqrt(cut)) + 3; Rv = int(np.sqrt(cut*60)/6) + 3      # |X| <= 10 sqrt(cut), |Y| <= sqrt(60 cut) on the cones
         n = np.arange(-Rn, Rn + 1)[:, None]; v = np.arange(-Rv, Rv + 1)[None, :]
         X = 10*n + x0; Y = 6*v + 1
         Qr = (3*X.astype(float)**2 - 5*Y.astype(float)**2)/120

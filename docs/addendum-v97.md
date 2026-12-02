@@ -4,6 +4,10 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the two ob
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v97/check_v97.py`, own code from the text; nothing from `limits.py`). Theorem 104 with Lemma P76 at x₀ = 0, 1/2, 1/3, −2/5, 3/4: F on the vertical lines x₀ ± it (q-series above, cone sums below, both exact to q¹⁷⁰⁰⁰⁰), extrapolated to t = 0 by polynomial fits on t ∈ [t_max/2, t_max], t_max = 0.004/k², against the finite sums: from above 1.2·10⁻¹⁰ … 7·10⁻¹⁰, from below 2·10⁻⁸ … 10⁻⁷, each within the difference of two node sets. Theorem 105 at x₀ = 0 for k = 1, 2, −2, with u_k evaluated from the double sums of Theorem 94 (b) of v92 (not through the three-term relation): limits 1 to 5·10⁻⁹ … 1.3·10⁻⁸; the recurrence of the finite sums used in its proof at ξ = e(1/5), e(2/7), k = −6 … 8 (10⁻²⁹). Lemmas P75, P76 and the induction of Theorem 104 read (they are short); not checked: Remark 3 (the L-values).
 
+**Correction** (Claude Fable 5.2, 2 Dec 2026, found while writing `addendum-v98.md`): in the first version of `psi_star/v97/limits.py` the lattice of the cone sums was cut too early in the direction of n (|X| ≤ 6.3·√cut instead of 10·√cut). This removed terms of relative size 10⁻⁶ from the positive halves, and the limits from above came out only to 10⁻⁵ … 10⁻⁷; I had put this down to larger coefficients on the positive side, which was wrong. With the lattice corrected the limits from above agree with the finite sums to 6·10⁻¹¹ … 3·10⁻⁹, like those from below. §0 item 5, the table of §5 and the run log are corrected; the statements and proofs are not affected, and parts A and C of the script do not change in the digits shown.
+
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v98.md` does open item 2 of §6: the two halves agree to all orders at every rational point (Theorem 106 there), and so do the lattice values and the member (Theorem 107).
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics to the stated accuracy), **literature (read)**.
 
 Notation of v93 to v96: F(x) is the vector G⁺(x) = (q^{11/60}𝒢(−1; q), q^{59/60}𝒢(−q; q)) for Im x > 0 and −f(x) = −(Q^{−11/60}P₁(Q), Q^{1/60}P₃(Q)) for Im x < 0 (q = e^{2πix}, Q = 1/q); Ψ(x) = F(x) − x⁻¹N·F(−1/x), holomorphic on ℂ′ = ℂ ∖ (−∞, 0] (Corollary 3 of v95); D = diag(e(11/60), e(59/60)), so F(x + 1) = D·F(x) in both half-planes; u_k = Ĝ(−Qᵏ). For a root of unity ξ of order k, 𝒢(z; ξ) denotes the finite sum Σ_{n=0}^{k−1} zⁿξ^{n(n+1)/2}(ξ;ξ)ₙ (the later terms vanish). A **non-tangential limit** at a real point x₀ from above is a limit for x → x₀ with δ ≤ arg(x − x₀) ≤ π − δ, for every δ > 0; from below, with −π + δ ≤ arg(x − x₀) ≤ −δ.
@@ -20,7 +24,7 @@ Notation of v93 to v96: F(x) is the vector G⁺(x) = (q^{11/60}𝒢(−1; q), q^
 
    So the cone sums of the negative cone, at a root of unity, are minus the q-hypergeometric series at the inverse root: "𝒢(−1; 1/q) = −P₁(q)" in the sense in which σ(1/q) = −σ*(q).
 4. **Theorem 105 (Observation M3 of v85, for all k; proved, given Theorems 103 of v96 and 104).** For every k ∈ ℤ and every root of unity ζ: Ĝ(−Qᵏ) → 𝒢(−ζᵏ; ζ⁻¹) as Q → ζ. The solution of v85 on the lattice at 1/q has, at the roots of unity, the values of the member itself.
-5. **Numerically.** Ψ → (1, 1) at 0 in eight directions, also in the left half-plane; the limits of F at x₀ = 0, 1/2, 1/3, 2/5, −3/7 from below agree with the finite sums to between 2·10⁻¹⁰ and 3·10⁻⁹ and from above to 10⁻⁵ or better (Richardson extrapolation in the height); the lattice values from the double sums of v92, without Theorem 103, to 10⁻⁵ (§4).
+5. **Numerically.** Ψ → (1, 1) at 0 in eight directions, also in the left half-plane; the limits of F at x₀ = 0, 1/2, 1/3, 2/5, −3/7 from below and from above agree with the finite sums to between 6·10⁻¹¹ and 4·10⁻⁹ (Richardson extrapolation in the height); the lattice values from the double sums of v92, without Theorem 103, to 10⁻⁵ (§4).
 
 ---
 
@@ -109,7 +113,7 @@ the finite sum of the member at q = ζ⁻¹ and z = −q^{−k}.
 | | statement | result |
 |---|---|---|
 | A | max \|Ψ(te^{iθ}) − (1, 1)\| at t = 0.02, 0.01, 0.005, 0.0025, 0.00125, for θ/π = ±0.25, ±0.5, ±0.75, ±0.9 | at the smallest t: between 1.52·10⁻² and 1.60·10⁻² for all eight θ, halving with t (above the axis from the start; below the axis at θ = −0.9π only from t = 0.005 on: 8.6, 3.5, 0.20, 0.031, 0.016) |
-| B | limits of F at x₀ = 0, 1/2, 1/3, 2/5, −3/7 against the finite sums; six heights from 0.004/k² down, Richardson | from above 6·10⁻⁷ … 10⁻⁵; from below 2·10⁻¹⁰ … 3·10⁻⁹; raw difference of the two sides at the smallest height 3·10⁻³ … 2·10⁻² |
+| B | limits of F at x₀ = 0, 1/2, 1/3, 2/5, −3/7 against the finite sums; six heights from 0.004/k² down, Richardson | from above 6·10⁻¹¹ … 3·10⁻⁹; from below 2·10⁻¹⁰ … 4·10⁻⁹; raw difference of the two sides at the smallest height 3·10⁻³ … 2·10⁻² |
 | C | u_k, k = −1, 0, 1, 2, from the double sums of Theorem 94 of v92 and the three-term relation (not from the cone sums), at x₀ = 0 and 1/2, five heights from 0.016/k² down, Richardson, against 𝒢(−ξ^{−k}; ξ) | x₀ = 0: 4·10⁻⁶ … 2·10⁻⁵; x₀ = 1/2: 2·10⁻⁵ … 4·10⁻⁵ |
 
 The convergence is linear in the height, with large coefficients (the expansions at the rational points are asymptotic); this is why v85 saw only 4 to 12 digits.
