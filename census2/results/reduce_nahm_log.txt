@@ -1,0 +1,28 @@
+274 census series to q^6000 (948 s)
+self-check against series2.py to q^200 on 40 functions: mismatches []
+check against the normalised coefficients stored in cands.json: 300 of 300 agree
+1357 bounded rank-1 sums of the single-sum census as basis (1071 s)
+basis: 4102 columns (1071 s)
+rank of the basis: 3944 on 6001 coefficients (1107 s)
+  multipliers ... (1124 s)
+  controls built (1300 s)
+  after multiplier 1: 2 found (1305 s)
+  after multiplier (q;q): 2 found (1310 s)
+  after multiplier (q;q)^2: 2 found (1315 s)
+  after multiplier (q;q)^3: 2 found (1320 s)
+  after multiplier (q2;q2): 2 found (1326 s)
+  after multiplier (q;q2): 2 found (1331 s)
+  after multiplier (q;q2)^2: 2 found (1336 s)
+  after multiplier (-q;q): 2 found (1341 s)
+  after multiplier (-q;q)^2: 2 found (1346 s)
+  after multiplier theta4: 2 found (1352 s)
+  after multiplier psi(q): 2 found (1357 s)
+  after multiplier j(q2;q4): 2 found (1362 s)
+  after multiplier (q;q)(q2;q2): 2 found (1367 s)
+  after multiplier (q4;q4): 2 found (1372 s)
+  after multiplier (q3;q3): 2 found (1378 s)
+targets in the span for some multiplier: 2 of 274
+  by multiplier: {'1': 2}
+    351 1 Σ (−1)^m q^((1m²+2mn+2n²+3m+0n)/2) · 1/(q)_m · 1/(q)_n
+    2341 1 Σ (−1)^m q^((2m²+4mn+3n²+0m+1n)/2) · 1/(q)_m · 1/(q)_n
+the other 272 add 262 independent directions (multiplier 1) (1402 s)
