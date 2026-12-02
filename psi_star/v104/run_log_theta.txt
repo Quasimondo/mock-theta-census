@@ -1,0 +1,9 @@
+F_1, l=1, A*: +Q^0 P(2,6) N(1,1) -Q^4 P(3,4) N(4,1) = (Q)_inf * [Q^0 * claim of M14]: equal to Q^3000
+F_1, l=1, B*: +Q^1 P(2,6) N(3,1) -Q^0 P(3,4) N(2,1) = (Q)_inf * [Q^0 * claim of M14]: equal to Q^3000
+F_1, l=2, A*: -Q^1 P(4,2) N(1,1) +Q^4 P(1,8) N(4,1) = (Q)_inf * [Q^0 * claim of M14]: equal to Q^3000
+F_1, l=2, B*: -Q^2 P(4,2) N(3,1) +Q^0 P(1,8) N(2,1) = (Q)_inf * [Q^0 * claim of M14]: equal to Q^3000
+F_3, l=1, A*: -Q^0 P(2,6) N(1,3) +Q^1 P(3,4) N(1,4) = (Q)_inf * [Q^0 * claim of M14]: equal to Q^3000
+F_3, l=1, B*: -Q^0 P(2,6) N(2,4) +Q^0 P(3,4) N(2,3) = (Q)_inf * [Q^1 * claim of M14]: equal to Q^3000
+F_3, l=2, A*: +Q^1 P(4,2) N(1,3) -Q^1 P(1,8) N(1,4) = (Q)_inf * [Q^0 * claim of M14]: equal to Q^3000
+F_3, l=2, B*: +Q^1 P(4,2) N(2,4) -Q^0 P(1,8) N(2,3) = (Q)_inf * [Q^1 * claim of M14]: equal to Q^3000
+all eight hold to Q^3000

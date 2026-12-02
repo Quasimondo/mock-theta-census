@@ -540,7 +540,17 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Tried and stopped (addendum §3): direct proof for k = 1 (always a factor 1/(Q)_e left); Bailey chain (intermediate pair has p = p′; terms not polynomial in Qⁿ); tilts on the positive side give no other component; roots of unity give no uniqueness. Also seen: on the positive side the split F₁(2,ℓ;q) = 𝒜g₀ + ℬg₁ + 𝒞 converges with valuation m for the m-th term; (q)∞𝒜(q) for ℓ = 2 begins 1,1,1,1,1,2,2,2,2,2,3,3,3,3 (only to q¹³).
 - Kronecker's quotient in Appell–Lerch form: (Q)∞²θ(t²)/θ(t)² = Σ_s Q^{s²}t^{2s}(1+tQˢ)/(1−tQˢ) (verified 2·10⁻³⁰).
 - Routes left for M11: (i) prove M14 by Bailey pairs, then one identity for 𝒞\* (rank-3 indefinite theta over (Q)∞ = double sum); (ii) a two-dimensional state integral for k = 2.
-- Next free numbers: addendum v104, Theorem 111, Lemma P82, Observation M15, Corollary 8.
+
+**Addendum v104 (2 Dec 2026, late, Claude Fable 5.2): the collapse for k = 2.** `docs/addendum-v104.md`, `psi_star/v104/collapse.py`, `theta_identities.py`.
+
+- Key computation: in R_{2,ℓ} put κ = c − j, s = j; then [c; s]/(Q)_c = 1/((Q)_s(Q)_κ) and the exponent separates: (κ−χ)(κ+χ−2)/4 + s²/4 + χs/2. So h_κ = (−1)^{κ−χ}Q^{((κ−1)²−(χ−1)²)/4}Z_{χ,[κ−χ]}/(Q)_κ with Z = Σ_{s of one parity} Q^{s²/4+χs/2}/(Q)_s (Rogers). F₃: (κ−3)² and (Q)_{κ−1}, same Z.
+- Theorem 111: R_{2,1} = z₀₀𝔲₊ − z₀₁𝔲₋, R_{2,2} = z₁₀𝔲₋ − Qz₁₁𝔲₊, R³_{2,1} = −Q⁻²(z₀₀𝔳₊ − z₀₁𝔳₋), R³_{2,2} = Q⁻²(Qz₁₁𝔳₊ − z₁₀𝔳₋). Lemma P83: z₀₀z₁₀ − Qz₀₁z₁₁ = 1 (Casoratian of ω(x) − ω(Qx) = xQ^{1/4}ω(Q^{1/2}x)). M11 at k = 2 ⟺ (★): 𝔲₊ = z₁₀T₂₁ + z₀₁T₂₂, 𝔲₋ = Qz₁₁T₂₁ + z₀₀T₂₂.
+- Theorem 112: the sums with a_κ, b_κ are N(r,s)/(Q)∞, characters of M(5,7) (table in the addendum). Proof: Schur's identities in Andrews' form (from memory, verified κ ≤ 51) + one Pascal step ([L;m] − [L;m−1] = Q^m[L−1;m] − Q^{L−m+1}[L−1;m−2]) give (E1)–(O2) with tops κ; then Σ_i Q^{i²}[2i;i−ρ]/(Q)_{2i} = Q^{ρ²}/(Q)∞ and the odd analogue. How found: Bailey inversion of x_{2i}Q^{−i}/(Q)_{2i} relative to a = 1 is sparse (not relative to Q); for odd index relative to Q.
+- Rogers' products: (Q)∞z₀₀ = P(2,6), z₀₁: P(3,4), z₁₀: P(1,8), z₁₁: P(4,2), P(a,b) = (Qᵃ,Q^{10−a},Q¹⁰;Q¹⁰)∞(Qᵇ,Q^{20−b};Q²⁰)∞ (found by trying all sixteen).
+- M14 = eight theta identities P·N − Q^e P′N′ = (Q)∞·(f-combination), to Q³⁰⁰⁰. Proof route: valence formula on Γ(840), bound about Q¹⁸⁰⁰⁰; level and multiplier need care. Forms 14N² + 24n² and 35M² + 3K²: fields ℚ(√−21), ℚ(√−105), quotient ℚ(√5).
+- Also seen, not in the addendum: H_n(2,1;0;1/Q) = Q^{−n²−n}e_{2n+2}(Q); the plain Bailey inversion of Λ_a[π_m]/(Q)_{2m+χ} in m is dense (so the single-theta form does not come from one Bailey pair in m); the basis P_{2j} = xʲΠ(x − Qⁱ), P_{2j+1} = x^{j+1}Π(x − Qⁱ) has Λ[P_{2j}] = Q^{j(j+1)}Λ[1], Λ[P_{2j+1}] = Q^{j(j+2)}Λ[x] for homogeneous Λ, but the expansion of the kernel in it is not of product form; the minimal solution of the homogeneous relation is v_κ = (−1)^κQ^{κ(κ+1)/2}Σ_n Q^{n²+κn}/(Q)ₙ = G·a_κ − Q·H·b_κ.
+- Next: (★) (two lines; 𝔲_± = ∮Φ₀W_±(Q/t)dt); the theta identities; k = 3 collapse; 𝒞\*.
+- Next free numbers: addendum v105, Theorem 113, Lemma P84, Observation M15, Corollary 9.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
