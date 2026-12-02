@@ -212,7 +212,7 @@ def part_c():
                 F = c4.F2(S["z"], S["y"], S["q"])
                 Js = c4.kernel_integral(S["a1"] / S["b"], S["wt"], S["kappa"], x, 0)
                 out.append("%s: %s (|nu| %s)" % (dl, mp.nstr(abs(F - S["nu"] * (Js + S["dual"])) / abs(F), 3), mp.nstr(abs(S["nu"]), 2)))
-        print("   x = %-12s distance of (x+1)/2 to Sigma(x) = %s (= |x + 1| > 0); %s %s" % (mp.nstr(x, 3), mp.nstr(sd, 4), "; ".join(out), el()))
+        print("   x = %-12s distance of (x+1)/2 to Sigma(x) = %s (> 0); %s %s" % (mp.nstr(x, 3), mp.nstr(sd, 4), "; ".join(out), el()))
         sys.stdout.flush()
 
 
