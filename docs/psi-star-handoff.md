@@ -512,7 +512,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Formal series from the paper's Bailey pair at base 1/Q: F₁(k,ℓ;1/Q) "=" Σ_r Q^{−kr²−(k+1)r}(1−Q^{2r+1})θ_r c_r, c_r = Σ_{n≥r} Qⁿ(Q)ₙ/((Q)_{n−r}(Q)_{n+r+1}) universal. k = 1: −½Σ_r(…)c_r·(tail of θ) = T exactly (equivalent to Theorem 95 (i) of v92 through (Q)ₙκ_n = Σ_{N≤n}Q^{(n+1)N}/(Q)_N, verified only). k = 2: fails; (T − cand)/θ_∞ nearly but not ℓ-independent; offset-weight fits fail (also for the ℓ-difference).
 - Also looked at and dropped in the session: expanding (Q)ₙ and the binomials of H_n(1/Q) in powers of Qⁿ and truncating (leads to doubly divergent sums); dividing T by the Rogers–Ramanujan functions (nothing recognisable); a 4-fold Euler expansion with a symmetric chamber (too many choices without a principle).
 - The principle at k = 1 worth remembering: with s(a,b) = Q^{ab}/(Q)_{a+b−1} on a + b ≥ 1, the formal series is quadrant + one wedge, the answer is ½·quadrant, i.e. "the sum over the whole half-plane is 0"; the reflection (a,b) ↦ (b+k, a−k) is the symmetry for the lattice point z = −Qᵏ (Theorem 94 (b)).
-- Next free numbers: addendum v101, Theorem 110, Lemma P80, Observation M11, Corollary 7.
+
+**Addendum v101 (2 Dec 2026, Claude Fable 5.2): the negative halves for k = 2, 3.** `docs/addendum-v101.md`, `psi_star/v101/chain.py` (python-flint; order 600 in two minutes).
+
+- How it was found: Mario asked to test the recipe of v100 on σ. It fails there too. What works for σ is the quadrant rule of the double sum (Euler's expansion of (Q²;Q²)ₙ, sum over n first, "bilateral series = 0"): σ*(q) = −2(q)∞Σ_{c,d≥1}q^{c(2d−1)}/(q)_{c+d−1} (Observation M12, to q⁶⁰⁰). The lesson: the divergent variable is n.
+- The rule for general k: at 1/Q the n-dependence of F₁(k,ℓ) is Q^{−n(n+1)}(Q)ₙ·Q^{−(n−m)c}(Q^{n−m+1};Q)_c/(Q)_c (m = n_{k−1}, c = c_{k−1} ≥ m), a Laurent polynomial in Qⁿ times Q^{−n(n+1)}(Q)ₙ; replace Σ_n Q^{jn}Q^{−n(n+1)}(Q)ₙ by u_j. For F₃: Σ_{n≥1}Q^{jn}Q^{−n²}(Q)_{n−1} := Q^{j−1}u_{j−1}, overall sign −. Observation M11: equal to the cone sums to Q⁶⁰⁰ for k = 2, 3, all ℓ, F₁ and F₃ (ten identities).
+- In the script the u_j come from the cone sums of k = 1 and u_{j−2} = Q^{2−j}(u_j − 1) + Qu_{j−1}; working order = requested order + 8 because terms are shifted down.
+- Consistent with Theorem 107 (each u_j has the formal expansion) and Corollary 6; no proof. Proof ideas: a chain for the negative cone sums (5,3) → (2k+3, 2k+1); or the period relation with W_k and Lemma P70 (needs all components).
+- Not run: k ≥ 4; F₂, F₄ for k ≥ 2.
+- Next free numbers: addendum v102, Theorem 110, Lemma P80, Observation M13, Corollary 7.
 
 **Housekeeping (2 Dec 2026): an outside critique.** Mario Klingemann asked another model for a critique of the repository; it had read an early state (about 26 Nov) and did not run code. Its points and what was done:
 - The census is exhaustive only within its formula grammar; the classifier is a screening tool (modulus only, 19 roots of order ≤ 14, finite fit). Both were true and are now said in the README (items 1, 2 of the main results).

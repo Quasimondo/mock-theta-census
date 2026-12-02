@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): found in `addendum-v101.md`, by a different rule. The divergent variable is n, not the index r of the Bailey pair: summing over n first and using the lattice values u_j of the case k = 1 gives the negative halves for k = 2, 3 exactly to Q⁶⁰⁰ (Observation M11 there). The recipe of this addendum also fails for σ; its agreement at k = 1 is the finite identity of §1.
+
 Labels: **proved**, **verified** (exact power series to the stated order), **derivation** (formal manipulation of divergent series), **not found**.
 
 Notation of v99. T_{k,ℓ}(Q) = −Q^{Q(a)}·N_a^−(Q) for the component (α, β) = (2k + 1, 2k − 2ℓ + 1): by Corollary 6 of v99 it tends to F₁(k, ℓ; 1/ζ) at every root of unity, and T_{1,1} = −P₁ = ½(Q;Q)∞·Σ_{a,b≥1} Q^{ab}/(Q;Q)_{a+b−1}. p′ = 2k + 1.

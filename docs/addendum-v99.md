@@ -4,7 +4,7 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the first 
 
 Not yet checked by the second instance.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v100.md` is a first search for open item 1 of §5 at k = 2. Nothing was found; the recipe that gives the double sum at k = 1 from the Bailey pair of the paper fails at k = 2.
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v100.md` is a first search for open item 1 of §5 at k = 2. Nothing was found; the recipe that gives the double sum at k = 1 from the Bailey pair of the paper fails at k = 2. `addendum-v101.md`: a form was then found for k = 2, 3 (Observation M11 there, exact to Q⁶⁰⁰, not proved): F₁(k, ℓ; 1/Q) and F₃(k, ℓ; 1/Q) with the sum over n replaced by the lattice values of the case k = 1.
 
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics, or exact power series to the stated order), **literature (read)** (Bringmann, Lovejoy, Rolen, arXiv:1603.01783v3), **literature (quoted there)** (Zwegers' theorem as quoted in its Section 2.3; see v95 §1), **from memory**.
 
