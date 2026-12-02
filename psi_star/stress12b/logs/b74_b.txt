@@ -1,0 +1,14 @@
+
+(b) Borel analysis of b_k (from logs/b74_coeffs.txt)
+   r_k = b_k (-A)^k / Gamma(k + 1/2), A = 11 pi^2/30:
+   k=10: 0.99869885, k=16: 1.0134658, k=22: 1.0217279, k=28: 1.0254414, k=34: 1.0267256, k=40: 1.0268036
+   Richardson limit of r_k from k = 37..40: C = 1.00716256555894
+   Richardson limit of r_k from k = 35..40: C = 1.01550025397053
+   Richardson limit of r_k from k = 33..40: C = 1.02054602794344
+   ratio estimates A_k = (k + 1/2)/(-b_{k+1}/b_k): k=10: 3.608782084, k=20: 3.614861233, k=30: 3.618044403, k=38: 3.618929944
+   Richardson limit of A_k (k = 36..39): 3.61630434656973; 11 pi^2/30 = 3.6188549470661
+   Richardson limit of A_k (k = 34..39): 3.6190091089377; 11 pi^2/30 = 3.6188549470661
+   Pade [16/16] of the Borel transform: nearest poles -3.61892370224, -3.72397355479, 3.89888186102, -4.02027003329
+   Pade [20/20] of the Borel transform: nearest poles (-0.659607663096 + 1.71662725143j), (-0.659607663096 - 1.71662725143j), 2.98697868884, (2.5934226985 - 2.33288514299j)
+   -A = -3.61885494707; the type: r_k -> C means b_k ~ C Gamma(k + 1/2) (-1/A)^k, i.e. a singularity (1 + zeta/A)^{-1/2} type in
+   the Borel variable with Gamma(k + 1/2) weights: a simple pole of sum b_k zeta^k/Gamma(k + 1/2) at zeta = -A

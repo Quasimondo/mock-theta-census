@@ -65,7 +65,9 @@ def run(N, h, zidx):
     zeta = mp.exp(2 * PI * I * h / N)
     for iz in zidx:
         z = ZS[iz]
-        for j, eps in enumerate(nodes(N, 9)):
+        for j, eps in reversed(list(enumerate(nodes(N, 9)))):
+            if N >= 4 and j % 2:
+                continue                  # N = 4: only the 5 even nodes (cost: 150 s at eps_max, ~10 min at eps_max/2)
             if all((N, h, iz, j, k) in have for k in (1, 2, 3)):
                 continue
             mp.mp.dps = int(60 + mp.mpf("0.54") / eps)
@@ -87,18 +89,20 @@ def fit():
     for N, h in ((1, 0), (2, 1), (4, 1)):
         zeta = mp.exp(2 * PI * I * h / N)
         for iz, z in enumerate(ZS):
-            if not all((N, h, iz, j, k) in have for j in range(9) for k in (1, 2, 3)):
+            full = all((N, h, iz, j, k) in have for j in range(9) for k in (1, 2, 3))
+            even = all((N, h, iz, j, k) in have for j in range(0, 9, 2) for k in (1, 2, 3))
+            if not (full or even):
                 continue
             tgt = member_at_root(z, 1 / zeta)
             e9 = nodes(N, 9)
+            sets = (list(range(0, 9, 2)), list(range(9))) if full else (list(range(2, 9, 2)), list(range(0, 9, 2)))
+            labs = ("5 vs 9 nodes", "") if full else ("4 vs 5 nodes", "")
             out = []
             for k in (1, 2, 3):
-                v9 = [have[(N, h, iz, j, k)] for j in range(9)]
-                lim = []
-                for idx in (list(range(0, 9, 2)), list(range(9))):
-                    lim.append(mp.polyfit if False else lagr([e9[j] for j in idx], [v9[j] for j in idx]))
-                out.append("G%d: lim %s (|lim - target| %s, 5 vs 9 nodes %s; |G| at eps_max/2 %s)" % (k, mp.nstr(lim[1], 8),
-                           mp.nstr(abs(lim[1] - tgt), 2), mp.nstr(abs(lim[1] - lim[0]), 2), mp.nstr(abs(v9[0]), 3)))
+                v9 = {j: have[(N, h, iz, j, k)] for j in sets[1]}
+                lim = [lagr([e9[j] for j in idx], [v9[j] for j in idx]) for idx in sets]
+                out.append("G%d: lim %s (|lim - target| %s, %s %s; |G| at eps_max/2 %s)" % (k, mp.nstr(lim[1], 8),
+                           mp.nstr(abs(lim[1] - tgt), 2), labs[0], mp.nstr(abs(lim[1] - lim[0]), 2), mp.nstr(abs(v9[0]), 3)))
             print("   zeta = e(%d/%d), z = %-14s target %-24s %s" % (h, N, mp.nstr(z, 3), mp.nstr(tgt, 8), "; ".join(out)))
 
 

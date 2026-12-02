@@ -1,0 +1,2 @@
+(a) continuation of M across the real axis by extrapolation from above (nodes s0 + k h along the path, 8 nodes h = 0.04 and
+    15 nodes h = 0.02, s0 chosen so that the first node is at Im x = 0.05); 20 digits

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/claude/mock-theta-census/psi_star/stress12b/p5b.py", line 18, in <module>
+    import y35                   # noqa: E402
+    ^^^^^^^^^^
+ModuleNotFoundError: No module named 'y35'
