@@ -10,6 +10,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the member
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v92.md` takes up open item 1 of §6 for M2. The triple sum of M2 (i) is a double sum: ½[Hi(−ζ)Tt(ζ) + Hi(ζ)Tt(−ζ)] = −(Q;Q)∞·Σ_{b≥a≥1} ζ^{2(a−1)}Q^{ab}/(Q;Q)_{a+b−1} (Theorem 94 there, proved), and Ĝ(−1) = ½(Q;Q)∞·Σ_{a,b≥1} Q^{ab}/(Q;Q)_{a+b−1}. So M2 is equivalent to P = −½(Q;Q)∞·Σ_{a,b≥1} Q^{ab}/(Q;Q)_{a+b−1} (Observation M8 there), which holds exactly to Q⁵⁹⁹⁹. M2 is still not proved; §5 there says what stands in the way.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v93.md`: the lattice point k = −1 gives the cone sum of the coset X = 10n + 1 in the same way (Observation M9 there, exact to Q³⁰⁰⁰), and M1 to M3 are put on one route: the law of the integrals on the lattice is a period relation with at most one solution, and the two cone sums satisfy it if and only if M2 holds (Corollary 2 there). This is the two-sided statement for cusp forms that open item 1 of §6 asks for; it is not proved there.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **verified** (numerics or exact series to the stated order), **literature** (quoted; read today from the arXiv text through a summarising tool, not from the journal), **from memory**.
 
 Notation. (a;q)ₙ, (q)ₙ = (q;q)ₙ. The member:

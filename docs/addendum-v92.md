@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v93.md` follows open item 1 of §7. The lead of the 15 residue classes was set aside. A second identity of the same kind holds for the lattice point k = −1 (Observation M9 there, exact to Q³⁰⁰⁰). The law of v86 on the lattice is a period relation g(x) = x⁻¹N·g(−1/x) + ψ(x) with the matrix N of the Rogers–Ramanujan functions, N² = 1, which has at most one solution; so M8 and M9 are equivalent to the same relation for the two cone sums (Corollary 2 there), the statement of Lewis and Zagier for the two halves of a Maass cusp form. Not proved; §4 there lists what is missing.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **verified** (numerics or exact series to the stated order), **classical** (a known identity, quoted from memory and verified numerically here), **literature** (as quoted in v85).
 
 Notation of v85. |Q| < 1, (Q)ₙ = (Q;Q)ₙ, (Q)∞ = (Q;Q)∞, and 1/(Q)ₙ = 0 for n < 0.

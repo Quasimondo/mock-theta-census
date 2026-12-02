@@ -1,0 +1,5 @@
+order 3000
+2 P3 = [1, -2, -3, -2, -2, 0, -1, 2, 0, 2, 2, 2, 0, 4] ...
+Q * 2 P3/(Q)_inf = -2 Ghat(-1/Q)/(Q)_inf, all coefficients up to Q^3000: True
+largest |coefficient| of 2 P3 below Q^3000: 8;  zeros 53.5%
+time 11 s
