@@ -1,0 +1,17 @@
+x = (0.9 + 0.5j)
+   1. the equation of omega: 5.51e-32; the two determinants: 1.18e-30; the sums of k = 2 recovered from the rule term at u_(1,0), u_(1,1): 1.17e-31;
+      the rules built from them against the cone sums (M11): 1.48e-31   (|N^-_(5,3)| = 0.04319)
+      the six sums of k = 2 as values of Lambda[E], Lambda[O] at Y = Q^(-1/2), Q^(-1), Q^(-3/2) (Lemma P92 (iv)): 2.48e-32
+   2. (*) in the language of the integral, N = 0, 1: 2.99e-31
+   3. the corrections at u_(j,N), j = 1, 2, N = 0, 1 (k = 1: N = 0), against the sums over the poles: relative difference at most 3.5e-30 (sizes 0.0174 to 13.9)
+   4. Theorem 121 at u_(1,0) = (-0.129088 + 0.975182j), Gamma(1/4, 1/4): rule term (0.0351037402 + 0.1126956051j)
+      k = 1: integral (0.1301748052 - 0.04156465978j); correction (0.09507106503 - 0.1542602649j); integral - rule - correction: 1.58e-31   (167 s)
+      k = 2: integral (0.07603623933 - 0.1036754961j); correction (0.04093249914 - 0.2163711012j); integral - rule - correction: 3.59e-31   (85 s)
+      k = 3: integral (0.04061765826 + 0.09616965486j); correction (0.005513918066 - 0.01652595021j); integral - rule - correction: 8.16e-32   (165 s)
+x = (0.3 + 0.8j)
+   1. the equation of omega: 2.96e-31; the two determinants: 1.76e-30; the sums of k = 2 recovered from the rule term at u_(1,0), u_(1,1): 1.18e-32;
+      the rules built from them against the cone sums (M11): 1.38e-32   (|N^-_(5,3)| = 0.006562)
+      the six sums of k = 2 as values of Lambda[E], Lambda[O] at Y = Q^(-1/2), Q^(-1), Q^(-3/2) (Lemma P92 (iv)): 3.09e-33
+   2. (*) in the language of the integral, N = 0, 1: 1.61e-31
+   3. the corrections at u_(j,N), j = 1, 2, N = 0, 1 (k = 1: N = 0), against the sums over the poles: relative difference at most 1.09e-29 (sizes 0.00352 to 348.0)
+as stated (446 s)

@@ -610,7 +610,17 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Sizes: x = 0.9+0.5i, u = 0.2+0.1i: |ℛ| = 0.0072, |𝒞_k| = 0.0030, 0.0048, 0.0019 (Γ(¼,¼)); 0.44, 0.21, 0.017 (Γ(¾,¾)). One direction d alone is off the lattice values by 0.002–0.07.
 - Evaluation of Ĝ^{(k)}: formulas of v86 for |Q|^{1/2} ≤ |z| < |Q|^{−1/2}, then the equation in its stable direction (up: u(W) = Qu(QW) − (u(Q²W) − 1)/W; down: the equation itself); RR = 18 terms of the Appell–Lerch sums suffice at |Q| ≤ 0.05.
 - Not examined: 𝒰_μ in a general direction on the lattice; a kernel Φ_b(y)/Φ_b(y − ω_k) with zeros on the poles of G_k (no Gaussian left).
-- Next free numbers: addendum v111, Theorem 122, Lemma P92, Observation M19, Corollary 10.
+
+**Addendum v111 (3 Dec 2026, Claude Fable 5.2): the special points; tenth order mock theta functions in the corrections; averages.** `docs/addendum-v111.md`, `psi_star/v111/special.py`, `series.py`, `average.py`. In `docs/blr-components-theorems-v1.md`, Part 7.
+
+- After a third note by ChatGPT (via Mario): study the correction instead of removing it; test averages of the regularised sums.
+- Special points u_{j,N} = i(1−4N)/(4b) + i(2j+1)b/4: Y = Q^{−j/2}, Ỹ = (−1)^{j+1}Q̃^{1/2−N}; e^{−2πub} = −iQ^{−j/2−1/4}, e^{−2πu/b} = −i(−1)^jQ̃^{1/4−N}. ℛ/pref = 𝔈ω̃(Ỹ) + 𝔒ω̃(−Ỹ). ω(Y) = ω(YQ) + Q^{1/4}Yω(YQ^{1/2}); det of the N = 0, 1 system = −2εQ̃^{−1/4}. 𝔈(Q^{−1/2}) = 𝔲₊, 𝔒 = Q^{−1/4}𝔲₋; 𝔈(Q⁻¹) = 𝔴₊, 𝔒 = Q^{−3/4}𝔴₋; Q^{1/4}𝔳₊ = Q^{9/4}[𝔈(Q^{−3/2}) − 𝔈(Q^{−1/2})], 𝔳₋ likewise with 𝔒.
+- (★) ⟺ Λ[ω(sQ^{−1/2}x)] = −ω(sQ^{1/2})𝒩⁻_{(5,3)} − sQ^{−1/4}ω(s)𝒩⁻_{(5,1)} ⟺ ℛ(u_{1,N})/pref = −𝒩⁻_{(5,3)}Z(u_{−1,N})/pref − Q^{−1/4}𝒩⁻_{(5,1)}Z(u_{0,N})/pref.
+- P93 (p = Q̃^{1/2}): k = 2: 𝔇_± = D_e ∓ i(−1)^jD_o; N = 0: D_e = X₁(Q̃), D_o = Q̃^{−1/4}χ(Q̃); N = 1: 2 − χ₁ − X₁, Q̃^{−1/4}(X − χ). k = 3: Φ₊(±p^{1/2}) = ψ(p), ψ^♭(p); Φ₊(±p^{−3/2}) = (1+φ+ψ)/p, (ψ^♭−1−φ^♭)/p. k = 1: Φ₋(±ip^{1/2}) = (ψ(−p) ± iψ^♭(−p))/(1 ± i). (C₁), (C₃) in v111 §2.
+- M19: X₁ = Σq^{n(5n+1)/2} − Σ_{n≥1}q^{n(5n−1)/2}; χ₁ = Σq^{n(5n+3)/2} − Σ_{n≥1}q^{n(5n−3)/2}; ψ^♭ = Σ_{n≥1}(−1)ⁿ(q^{5n²−6n+2} + q^{5n²−4n+1}); φ^♭ = Σ_{n≥0}(−1)^{n+1}(q^{5n²+2n} + q^{5n²+8n+3}). M20: 𝒰_μ + 𝒰_{Q/μ} = 2u_j on the lattice; 𝒰_{μQ} = 𝒰_μ.
+- Series in Q for k = 2, j = 1 (in Q^{1/2}): ΣA_t = 1,1,2,3,1,8,5,9,11,16,…; Σ(−1)^tA_t = −1,−1,2,−1,1,0,−1,−1,1,0,−2,…; A_t = Q^{t²/2−jt/2}ω(Q^{3/4−t/2})/(Q^{3/2};Q)_{t−1}. Not identified: this is the next question if the line continues.
+- Branch trap again: Y₀^{m+½} = exp(−2πub(m+½)), not the principal power.
+- Next free numbers: addendum v112, Theorem 122, Lemma P94, Observation M21, Corollary 10.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
