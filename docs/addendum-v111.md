@@ -4,6 +4,8 @@ Session of 3 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Mario Kli
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 3 Dec 2026): the two series in Q of §2 Remark 4 (open item 2) are analysed in `addendum-v113.md`: they are the values at ±1 of one double sum, and split into products of modulus 14 times third order mock theta functions ν(−Q^{1/2}), ψ(Q^{1/2}) (resp. false theta functions) plus remainders that are not identified.
+
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order, or numerically to the stated precision), **derivation**, **literature (read)**, **literature (seen in a search result)**, **from memory**.
 
 Notation of v110: Im x > 0, b = √x, Q = e(x), Q̃ = e(−1/x), c_b = i(b + 1/b)/2; F(y) = Φ_b(y)e^{−πiy²/2+2πiuy}; Z(u) = ∫F dy (Theorem 120) with prefactor pref(u) = −ib·e^{−πic_b²/2+2πiuc_b}(Q)∞/(Q̃)∞; ℛ(u), 𝒞_k(u) the rule term and the corrections of Theorem 121; G_k, ω_k, Γ(δ₁, δ₂) as there; ω(Y; q) = Σ q^{s²/4}Y^s/(q)_s = E + O; ω̃(Y) = ω(Y; Q̃); Λ[x^κ] = u_{−κ}. Here: Y₀ = e^{−2πub}, Ỹ₀ = e^{−2πu/b}, p = Q̃^{1/2} = e(−1/(2x)); ρ^{(k)}_m the residue of G_k at c_b + ω_k + i(mb + n/b) (the same for all n). From v104: Rogers' series z₀₀, z₀₁, z₁₀, z₁₁, the sums 𝔲_± of k = 2, the relation (★); 𝒩⁻_{(α,β)} the negative cone sums of k = 2. The tenth order mock theta functions (**literature (read):** arXiv:2502.03074, (5.3)–(5.6); arXiv:2007.03664, §9):

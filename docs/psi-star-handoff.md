@@ -626,7 +626,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - After an audit by ChatGPT, confirmed by Grok (via Mario), of "hypotheses of P70 for k = 2 not rechecked" in v108 §2: nothing to recheck. P g = g + z⁻¹W₂g(−1/z) is injective by W₂² = 1 (Theorem 108 (c) of v99): PΔ = 0 ⇒ Δ = −W₂²Δ. PR̂ = −mΨ₁(−z) + Pĉ (Theorem 119), PN₂ = −Ψ₂(−z) (definition of Ψ₂ below the axis). So (†) ⟺ R̂ = N₂ (Corollary 10). No cusp condition, no use of T.
 - General: (Sg)(z) = z⁻¹Ng(−1/z) has S² = −N²; g = Sg + ψ ⇒ (1 + N²)g = ψ + Sψ.
 - Consequence for strategy: (†) is the conjecture restated, not a weaker statement; a proof needs Ψ₂ below the axis from another source (continuation from above, where Theorem 113 gives the positive halves).
-- Next free numbers: addendum v113, Theorem 122, Lemma P94, Observation M21, Corollary 11.
+
+**Addendum v113 (3 Dec 2026, Claude Fable 5.2): the series in Q of the correction.** `docs/addendum-v113.md`, `psi_star/v113/qside.py`. In `docs/blr-components-theorems-v1.md`, Part 7.
+
+- After a note by ChatGPT (via Mario): S_± of v111 are G(1), −G(−1), G(x) = Σ x^r p^{r²+r−rs+s(s+1)/2}/((p³;p²)_r(p²;p²)_s), p = Q^{1/2}; quadratic form A = (1,−½;−½,½) = (2,2;2,4)⁻¹ (Andrews–Gordon mod 7).
+- P94: ℱ(y) = Σ y^r p^{r²+r}/(p³;p²)_r = (1−p) + p(1+yp)ℱ(yp²); G(ε) = Σ_s w_sℱ(εp^{−s}) = α_εℱ(ε) + β_εℱ(ε/p) + γ_ε; α_ε = Σ ε^lp^{l²+2l}(−εp;p²)_l/(p²;p²)_{2l}, β_ε = Σ ε^lp^{l²+3l+1}(−εp²;p²)_l/(p²;p²)_{2l+1}; c_{s+2} = (1−p) + (p+εp^{−s})c_s. ℱ(1) = (1−p)ν(−p), ℱ(1/p) = (1−p)(1+2ψ(p)), ℱ(−1/p) = 1−p.
+- M21: α₊ = (p¹⁴;p²⁸)∞/Π_{n≡±3,±4,±5,±7,±8,±9,±11 (28)}(1−pⁿ); β₊ = Q^{1/2}/[Π_{m≢0,±4 (14)}(1−Q^m)Π_{m≡±5 (14)}(1−Q^m)]; α₋(p) = α₊(−p); β₋ = Σ(−1)^j(p^{21j²+11j+1} + p^{21j²+17j+3} + p^{21j²+25j+7} + p^{21j²+31j+11}); ℱ(−1) = (1−p)Σ(−1)^jp^{j(3j+2)}(1+p^{2j+1}).
+- γ₊ = 0,0,0,1,−1,1,0,1,0,0,2,0,3,−3,6,−2,8,…; γ₋ = 0,0,0,1,−1,1,0,1,−2,2,0,2,−3,3,−2,6,… (in p): not identified; they depend on the base values chosen. Idea not tried: another particular solution of the recurrence (the one regular for s → +∞ is −(1−p)Σ_{k≥1}(εp^s)^kp^{k(k−1)}/(−εp^{s+1};p²)_k; at s = 0, ε = 1 it is −(1−p)ν(p)), and the same idea for the remainders 𝒞\* of k = 2.
+- Next free numbers: addendum v114, Theorem 122, Lemma P95, Observation M22, Corollary 11.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
