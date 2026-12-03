@@ -6,7 +6,7 @@ later statements that refer to it, and the check status of its addendum.
   python3 psi_star/theorems/status_table.py --check    exits 1 if the table is not up to date
 
 The addenda are the only source. Nothing is typed in by hand here except the wording of the page.
-Run it after every new addendum and after every note added to an old one (like assemble.py and assemble_zfamily.py).
+Run it after every new addendum and after every note added to an old one (like assemble.py, assemble_zfamily.py and assemble_blr.py).
 """
 import re, glob, os, sys, collections
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
@@ -36,7 +36,8 @@ def short(t, n=230): return t if len(t) <= n else t[:n - 1].rstrip() + "…"
 # ---------------------------------------------------------------- read
 files = sorted(glob.glob(os.path.join(D, "addendum-v*.md")), key=vnum)
 consolidated = {"ψ*": open(os.path.join(D, "psi-star-theorems-v1.md"), encoding="utf-8").read(),
-                "family": open(os.path.join(D, "zfamily-theorems-v1.md"), encoding="utf-8").read()}
+                "family": open(os.path.join(D, "zfamily-theorems-v1.md"), encoding="utf-8").read(),
+                "BLR": open(os.path.join(D, "blr-components-theorems-v1.md"), encoding="utf-8").read()}
 add = {}                 # v -> info
 items = {}               # (v, kind, name) -> dict
 where = collections.defaultdict(list)   # (kind, name) -> [v, ...]

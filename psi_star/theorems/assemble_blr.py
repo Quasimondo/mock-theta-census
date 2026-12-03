@@ -1,0 +1,65 @@
+"""Builds docs/blr-components-theorems-v1.md: the hand-written overview (overview_blr.md, section 0) followed by the
+proofs for the Maass forms of Bringmann, Lovejoy and Rolen (two q-series for every component; the negative halves
+for k = 2), taken unchanged from docs/addendum-v101.md, -v103 ... -v109 in logical order. Same conventions as
+assemble.py and assemble_zfamily.py: headings of the inherited sections are demoted by one level and prefixed with
+their source, e.g. "[v105 §1]"; an entry ("note", text) puts a paragraph between two blocks.
+Usage (from anywhere):  python3 psi_star/theorems/assemble_blr.py            writes docs/blr-components-theorems-v1.md
+                        python3 psi_star/theorems/assemble_blr.py --check    only reports whether it is up to date"""
+import os, re, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+D = os.path.join(HERE, "..", "..", "docs") + os.sep
+NAME = "blr-components-theorems-v1.md"
+OUT = os.path.join(D, NAME)
+def grab(n, start, end):
+    lines = open(D + f"addendum-v{n}.md", encoding="utf-8").read().split("\n")
+    i = next(k for k, l in enumerate(lines) if re.match(start, l))
+    j = len(lines) if end is None else next(k for k, l in enumerate(lines) if k > i and re.match(end, l))
+    out = []
+    for l in lines[i:j]:
+        m = re.match(r"^(#{2,3}) (\d+(?:\.\d+)*)\.? (.*)$", l)
+        if m: l = "#" + m.group(1) + f" [v{n} §{m.group(2)}] " + m.group(3)
+        elif l.startswith("### "): l = "####" + l[3:]
+        elif l.startswith("## "): l = "###" + l[2:]
+        out.append(l)
+    while out and out[-1].strip() in ("", "---"): out.pop()
+    return "\n".join(out)
+def src(n, what): return f"*From `docs/addendum-v{n}.md`, {what}; text unchanged.*\n\n"
+parts = [open(os.path.join(HERE, "overview_blr.md"), encoding="utf-8").read()]
+def part(title, intro, blocks):
+    s = f"## {title}\n\n{intro}\n\n"
+    for b in blocks:
+        if b[0] == "note": s += b[1].strip() + "\n\n"
+        else:
+            n, what, a, e = b
+            s += src(n, what) + grab(n, a, e) + "\n\n"
+    parts.append(s + "---\n")
+part("Part 1. The setting: the rule and the split (v101 §1, v103 §1)",
+     "The formulas of the rule for F₁ and F₃ are a computation and are used by Theorem 111. Observation M11 is the case of the forms of the paper of the conjecture of §0.2 B. The split u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ is proved; Observation M14, stated here as it was found, is Theorem 116 of Part 6. The notation u_j, T_{k,ℓ}, R_{k,ℓ} is explained in §0.1 and §0.8; Theorem 103 of v96 and the contour integral of v102, which the remarks mention, are not in this document.",
+     [(101, "§1", r"^## 1\. ", r"^## 2\. "), (103, "§1", r"^## 1\. ", r"^## 2\. ")])
+part("Part 2. Two q-series for every component; the conjecture (Theorem 113, Corollary 9, Observation M15)",
+     "For all k. Theorem 113 and Corollary 9 are proved, given Lemma 3.1 of the paper and Bailey's lemma; the details (D1)–(D4) were added after a review. Observation M15 is the conjecture: verified, not proved.",
+     [(105, "notation", r"^Notation\. p = 2k \+ 3", r"^---"), (105, "§1–§2", r"^## 1\. ", r"^## 3\. ")])
+part("Part 3. k = 2: the collapse (Theorem 111, Lemma P83, the form (★))",
+     "Proved. The components with α = 3 (Theorem 114) follow in Part 5 with their pairings.",
+     [(104, "notation", r"^Notation of v101 to v103", r"^---"), (104, "§1–§2", r"^## 1\. ", r"^## 3\. ")])
+part("Part 4. The classical identities, proved (Lemmas P87, P88, Theorem 118)",
+     "Schur's polynomial identities and Rogers' four identities in the form (Q)∞z = T_a, by Pascal's rule; only Cauchy's summation is quoted. Parts 5 and 6 were written before this part and cite these identities as classical; §4 here says what rests on what now.",
+     [(107, "notation", r"^Notation\. \[L; m\]", r"^---"), (107, "§1–§4", r"^## 1\. ", r"^## 5\. ")])
+part("Part 5. k = 2: the pairings are characters of M(5,7) (Lemmas P82, P84, Theorems 112, 114, 115, Corollary 8)",
+     "Proved, given Cauchy's summation (with Lemma P88 of Part 4 for the identities called \"Schur's identities, classical\" in the text, and Theorem 118 for Rogers' identities). \"Observation M14 in this form\" at the end of [v104 §4] is proved in Part 6.",
+     [(104, "§3–§4", r"^## 3\. ", r"^## 5\. "), (105, "§3", r"^## 3\. ", r"^## 4\. ")])
+part("Part 6. k = 2: the coefficients are theta series of modulus 35 (Lemma P86, Theorems 116, 117)",
+     "Proved, given the theorem on theta series of lattice cosets, Serre's valence formula and the exact computation of [v106 §3]. Where the text uses Rogers' identities and the quintuple product identity to write (Q)∞z as T_a, Theorem 118 of Part 4 gives this directly.",
+     [(106, "notation", r"^Notation of v103, v104", r"^---"), (106, "§1–§3", r"^## 1\. ", r"^## 4\. ")])
+part("Part 7. k = 2: the transformation of the homogeneous part, the remaining relation (†), and what was tried (Theorem 119, Lemmas P85, P89, Observations M16, M17)",
+     "Theorem 119 is proved, given classical formulas, by an exact computation. (†) is a derivation and is not proved. [v105 §4–§6] and [v109 §1–§3] record the attempts: one ternary space for the two cones (Lemma P85, proved), the list of what was tried for (★), a test that turned out to carry no information, and the kernel ω as a block of a state integral (Observation M17, verified; Lemma P89, proved).",
+     [(108, "notation", r"^Notation\. z in the upper", r"^---"), (108, "§1–§2", r"^## 1\. ", r"^## 3\. "),
+      (105, "§4–§6", r"^## 4\. ", r"^## 7\. "),
+      (109, "notation", r"^Notation\. ω\(Y; q\)", r"^---"), (109, "§1–§3", r"^## 1\. ", r"^## 4\. ")])
+out = "\n".join(parts).rstrip() + "\n"
+if "--check" in sys.argv:
+    same = os.path.exists(OUT) and open(OUT, encoding="utf-8").read() == out
+    print("docs/" + NAME + " is", "up to date" if same else "NOT up to date")
+    sys.exit(0 if same else 1)
+open(OUT, "w", encoding="utf-8").write(out)
+print(len(out), "characters;", out.count("\n"), "lines written to docs/" + NAME)

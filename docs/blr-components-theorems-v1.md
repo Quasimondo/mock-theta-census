@@ -1,0 +1,865 @@
+# The Maass forms of Bringmann, Lovejoy and Rolen: two q-series for every component, and the negative halves for k = 2 (v1)
+
+Consolidated from addenda v104–v109 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106) and two reviews by another model (v105, v107), all passed on by Mario Klingemann, are credited where they enter.
+
+**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109. "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
+
+**What this document is.** One account of what was found between 1 and 3 Dec 2026 about the vector-valued Maass forms that K. Bringmann, J. Lovejoy and L. Rolen attach to their series F₁(k, ℓ; q) and F₃(k, ℓ; q) (*On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783; "the paper" below). §0 states the results once, in one notation, with the chain of dependencies, the one conjecture, and the step that is missing for its proof at k = 2. Parts 1–7 are the proofs, taken unchanged from the addenda and put in logical order; headings are demoted and prefixed with their source, e.g. "[v105 §1]". The main document of the repository is `docs/zfamily-theorems-v1.md`; this one continues its topic "the member y = q" (addenda v85–v103, not consolidated) and can be read without it, given the three facts listed in §0.1.
+
+---
+
+## 0. Results and map
+
+### 0.0 In brief
+
+- **Two q-series for every component (all k; Theorem 113, Corollary 9; proved, given Lemma 3.1 of the paper and Bailey's lemma).** The vector of Maass forms for F₁(k, ·) and F₃(k, ·) has k(k+1) components (α, β). The paper gives q-hypergeometric series for the positive coefficients of 2k of them (α = 2k + 1: F₁; α = 1: F₃). Here every component gets two: A_α and B_α, the series of F₃ and F₁ with one more Laurent polynomial in qⁿ in the summand. Each equals ∓ the series of positive coefficients up to an explicit Laurent polynomial in q.
+- **A conjecture for the negative coefficients (all k; Observation M15, which contains M11).** Read the same series at q = 1/Q, sum over n first, and replace the divergent sums over n by the lattice values u_j of the case k = 1. The result is ± the series of negative coefficients of the same component, up to the same Laurent polynomial read at 1/Q. Verified as exact power series for all 38 components with k = 2, 3, 4, each with both series: 76 identities (to Q³⁰⁰ for k = 2, 3, to Q¹⁰⁰ for k = 4). For k = 1 it is a theorem (v96). Not proved for k ≥ 2.
+- **k = 2: the rule collapses (Theorems 111, 114, Lemma P83; proved).** For each of the six components the multiple sum of the rule is a combination of two single sums over the lattice values, with Rogers' four series z₀₀, z₀₁, z₁₀, z₁₁ as coefficients; the 2 × 2 matrix of these coefficients has determinant 1.
+- **k = 2: the homogeneous part is modular (Theorems 112, 115–118, Corollary 8; proved, given three classical inputs and an exact computation).** Along the three-term relation of k = 1 the rule is 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\*. The pairings behind 𝒜\*, ℬ\* are characters of the Virasoro minimal model M(5,7), and (Q)∞𝒜\*, (Q)∞ℬ\* are single theta series of modulus 35, for all six components (twelve identities, proved through the valence formula on Γ(840)). The classical identities of Schur and Rogers that enter are proved in the notes.
+- **k = 2: the homogeneous part has the right transformation (Theorem 119; proved, given classical formulas, by an exact computation in ℚ(ζ₁₄₀)).** The 6 × 2 matrix m of theta quotients built from 𝒜\*, ℬ\* intertwines the transformation matrices of the vectors of k = 1 and k = 2: m(z)W₁ = W₂m(−1/z).
+- **What is missing for k = 2.** One relation, (†) of §0.2 E, for the six remainders 𝒞\*. Given (†) and a uniqueness argument whose hypotheses were not rechecked for k = 2, the conjecture for k = 2 follows. (†) is not proved, and I see no short route to it (§0.5).
+
+### 0.1 Setting and notation
+
+**The paper's objects (literature, read).** k ≥ 1, 1 ≤ ℓ ≤ k, χ = ℓ − 1. H_n(k, ℓ; b; q), b ∈ {0, 1}, are the polynomials of (1.1) of the paper (written out in Part 1; H_n(1, 1; b; q) = 1), and
+
+  F₁(k, ℓ; q) = Σ_{n≥0} (−1)ⁿ q^{n(n+1)/2} (q)ₙ H_n(k, ℓ; 0; q),   F₃(k, ℓ; q) = Σ_{n≥1} (−1)ⁿ q^{n(n+1)/2} (q)_{n−1} H_n(k, ℓ; 1; q).
+
+**Components and cone sums.** p = 2k + 3, p′ = 2k + 1, β = 2k − 2ℓ + 1. A component is a pair (α, β) of odd integers with 1 ≤ α ≤ 2k + 1, 1 ≤ β ≤ 2k − 1. With X = 2pn + α, Y = 2p′ν + β (n, ν ∈ ℤ) and Q(a) = α²/(8p) − β²/(8p′):
+
+  𝒩⁺(q) = Σ_{p′|X| > p|Y|} (−1)^{n+ν} q^{X²/(8p) − Y²/(8p′) − Q(a)},   𝒩⁻(Q) = Σ_{|X| ≤ |Y|} w·(−1)^{n+ν} Q^{Y²/(8p′) − X²/(8p) + Q(a)}   (w = ½ on |X| = |Y|, else 1).
+
+Both have integer exponents. q is the variable of the positive coefficients and Q that of the negative ones: in the period picture of v99, 𝒩⁺ is read at q = e(x) for Im x > 0 and 𝒩⁻ at Q = e(−x) for Im x < 0, so Q plays the role of 1/q. (x)ₙ = (x; q)ₙ or (x; Q)ₙ according to the side.
+
+**Three facts from earlier addenda, used as given.**
+
+- (F1) *The vector (Theorem 108 of v99; proved there, given Zwegers' theorem as quoted in the paper and the paper's criterion).* q^{Q(a)}𝒩⁺ and Q^{−Q(a)}𝒩⁻ are the series of positive and of negative coefficients of a Maass form u_{α,β} of eigenvalue ¼, and the vector U_k = (u_{α,β}) satisfies U_k(−1/τ) = W_k·U_k(τ) with W_k = (4/√(pp′))·cos(παα′/(2p))·cos(πββ′/(2p′)). The forms of the paper are α = 2k + 1 (𝒩⁺ = F₁(k, ℓ; q)) and α = 1 (𝒩⁺ = −F₃(k, ℓ; q)).
+- (F2) *The lattice values of k = 1 (Theorems 94, 103 of v92, v96; proved there, given the chain of v96 §4).* Power series u_j ∈ ℚ[[Q]], j ∈ ℤ (the coefficients are half-integers: u₀ = Q/2 + Q² + Q³/2 + …), with u₀ = ½(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1}, the three-term relation u_j = 1 − Q^{j−1}u_{j−1} + Q^{j−2}u_{j−2}, and u₀ = −𝒩⁻_{(3,1)}, u₋₁ = −Q·𝒩⁻_{(1,1)} for k = 1. So u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ for κ ≥ 0 with polynomials a_κ, b_κ, c_κ in Q (Part 1), and Λ denotes the functional Λ[x^κ] = u_{−κ} on power series in x.
+- (F3) *The period relation (Theorem 109 of v99 and Lemma P71 of v94; proved there, given (F1)).* Used only in §0.2 E and §0.5.
+
+**The rule (definition; v101).** At q = 1/Q the summands of the series below are Q^{−n(n+1)}(Q)ₙ, resp. Q^{−n²}(Q)_{n−1}, times a Laurent polynomial in Qⁿ with coefficients in ℤ[Q, Q⁻¹]. The rule sums over n first and puts, for all j ∈ ℤ,
+
+  Σ_{n≥0} Q^{jn}·Q^{−n(n+1)}(Q)ₙ := u_j,   Σ_{n≥1} Q^{jn}·Q^{−n²}(Q)_{n−1} := Q^{j−1}u_{j−1}.
+
+For a series S of the two families below, rule(S) is the resulting sum over the remaining indices; it is a formal power series in Q in all cases computed (for k = 2 this is part of the proof of Theorem 111; for k ≥ 3 the convergence is verified, not proved).
+
+**Further notation for k = 2.** Rogers' series z₀₀ = Σ_j Q^{j²}/(Q)_{2j}, z₀₁ = Σ_j Q^{j²+j}/(Q)_{2j+1}, z₁₀ = Σ_j Q^{j²+j}/(Q)_{2j}, z₁₁ = Σ_j Q^{j²+2j}/(Q)_{2j+1}; N(r, s) = Σ_n (Q^{35n²+(7r−5s)n} − Q^{35n²+(7r+5s)n+rs}), so that N(r, s)/(Q)∞ is a character of M(5,7) up to a power of Q; f(a) = Σ_s (−1)ˢQ^{(35s²+as)/2}; T_a = Σ_n (Q^{15n²+(5−3a)n} − Q^{15n²+(5+3a)n+a}); ω(x) = Σ_{s≥0} Q^{s²/4}xˢ/(Q)_s.
+
+### 0.2 The statements
+
+**A. Two series for every component (all k).** Let 𝒯₁, 𝒯₂ be the linear maps on Laurent polynomials in x with 𝒯₁x = x, 𝒯₁[x^{−j}(x)_{j+1}] = x^{−j}(1 − x)(xq^{−j})_{2j+1} and 𝒯₂[x^{−j}(qx)_j] = x^{−j}(xq^{1−j})_{2j} (j ≥ 0). For α = 2j + 3 (j ≥ −1) let φ_α be the Laurent polynomial with 𝒯₁φ_α = x^{−j}(1 + x^α)/(1 + x), and for m ≥ 1 let ψ_m be the one with exponents in [1 − m, 0] and 𝒯₂ψ_m = x^{1−m}(1 − q^m x^{2m})/(1 − qx²); they exist and are unique. The first ones: φ₁ = x, φ₃ = 1, φ₅ = x⁻¹ + q⁻¹(1 − x), φ₇ = x⁻² + (q⁻¹ + q⁻²)x⁻¹ − q⁻¹ − q⁻²x; ψ₁ = 1, ψ₂ = 1 + x⁻¹, ψ₃ = x⁻² + (1 + q⁻¹)x⁻¹. Put
+
+  A_α(k, ℓ; q) = Σ_{n≥1} (−1)ⁿ q^{n(n−1)/2} (q)_{n−1} φ_α(qⁿ) H_n(k, ℓ; 1; q),   B_α(k, ℓ; q) = Σ_{n≥0} (−1)ⁿ q^{n(n+1)/2} (q)ₙ ψ_m(qⁿ) H_n(k, ℓ; 0; q)   (α = p − 2m).
+
+So A₁ = F₃ and B_{2k+1} = F₁.
+
+- **Theorem 113 (proved, given Lemma 3.1 of the paper and Bailey's lemma).** For |q| < 1: A_α = −Σ_{n≥1} Σ_{ν=−n}^{n−1} (−1)^{n+ν} q^{pn²/2 − αn/2 − (p′ν²+βν)/2}(1 + q^{αn}) for odd α ≥ 1, and B_α = Σ_{n≥0} Σ_{|ν|≤n} (−1)^{n+ν} q^{pn²/2 + αn/2 − (p′ν²+βν)/2}(1 − q^{m(2n+1)}) for α = p − 2m.
+- **Corollary 9 (proved, given Theorem 113).** For odd 1 ≤ α ≤ 2k + 1, with d = (α − β)/2 and e = (β − α)/2 (empty sums are 0):
+
+    A_α = −𝒩⁺ − Σ_{i=1}^{d−1} q^{−i(d−i)},   B_α = +𝒩⁺ + Σ_{i=0}^{e} q^{−i(e−i)}.
+
+**B. The conjecture (all k).**
+
+- **Observation M15 (verified exactly: k = 2, 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; 76 identities; not proved).** For every k ≥ 2, every ℓ and every odd 1 ≤ α ≤ 2k + 1:
+
+    rule(A_α(k, ℓ)) = +𝒩⁻(Q) − Σ_{i=1}^{d−1} Q^{i(d−i)},   rule(B_α(k, ℓ)) = −𝒩⁻(Q) + Σ_{i=0}^{e} Q^{i(e−i)}.
+
+  The cases B_{2k+1} and A₁ are Observation M11 of v101 (the forms of the paper; there verified to Q⁶⁰⁰ for k = 2, 3, and in the contour form of v102 to Q³⁰⁰ for k = 4, 5). With Corollary 9: the pair (series, rule of the series) is (∓𝒩⁺, ±𝒩⁻) up to one Laurent polynomial read at q and at 1/Q.
+- **k = 1 (proved, given (F2)).** H_n = 1, the components are (3, 1) and (1, 1), and the four series are B₃ = F₁, A₁ = F₃, A₃ and B₁. The rule gives rule(B₃) = u₀ = −𝒩⁻_{(3,1)}, rule(A₁) = −Q⁻¹u₋₁ = 𝒩⁻_{(1,1)}, rule(A₃) = −u₀ = 𝒩⁻_{(3,1)}, and rule(B₁) = u₀ + u₁ = 1 + Q⁻¹u₋₁ = 1 − 𝒩⁻_{(1,1)} by the three-term relation at j = 1. These are the four formulas of M15 (the Laurent polynomial is 1 in the last and 0 in the others). So for k = 1 the statement is Theorem 103 of v96.
+- **What supports it besides the 76 identities.** (i) At every root of unity both sides have the same limit, formally term by term (v101 §0 item 3, given Theorem 107 of v98 and Corollary 6 of v99). (ii) The rule respects the linear relation between the two families: rule(A_α) + rule(B_α) is the Laurent polynomial of A_α + B_α at 1/Q, although the two families use different polynomials H_n. (iii) For k = 2 the homogeneous part of the rule transforms as the conjecture requires (Theorem 119). None of these is a proof.
+
+**C. k = 2: the collapse.** Six single sums over the lattice values:
+
+  𝔲₊ = Σ_{i≥0} Q^{i²−i}u_{−2i}/(Q)_{2i},  𝔲₋ = Σ_{i≥0} Q^{i²}u_{−2i−1}/(Q)_{2i+1}   (α = 5);
+  𝔴₊ = Σ_{i≥0} Q^{i²−2i}u_{−2i}/(Q)_{2i},  𝔴₋ = Σ_{i≥0} Q^{i²−i}u_{−2i−1}/(Q)_{2i+1}   (α = 3);
+  𝔳₊ = Σ_{i≥1} Q^{(i−1)(i−2)}u_{−2i}/(Q)_{2i−1},  𝔳₋ = Σ_{i≥0} Q^{(i−1)²}u_{−2i−1}/(Q)_{2i}   (α = 1).
+
+- **Theorem 111 (proved).** As formal power series in Q: rule(F₁(2, 1)) = z₀₀𝔲₊ − z₀₁𝔲₋, rule(F₁(2, 2)) = z₁₀𝔲₋ − Q·z₁₁𝔲₊, rule(F₃(2, 1)) = −Q⁻²(z₀₀𝔳₊ − z₀₁𝔳₋), rule(F₃(2, 2)) = Q⁻²(Q·z₁₁𝔳₊ − z₁₀𝔳₋).
+- **Theorem 114 (proved, given Theorem 111).** rule(A₃(2, 1)) = z₀₁𝔴₊ − Q⁻¹z₀₀𝔴₋, rule(A₃(2, 2)) = −z₁₀𝔴₊ + z₁₁𝔴₋.
+- **Lemma P83 (proved).** With E, O the even and odd parts of ω and r = Q^{1/2}: E(x)E(rx) − O(x)O(rx) = 1 for all x. At x = 1: z₀₀z₁₀ − Q·z₀₁z₁₁ = 1.
+- **One kernel (proved; a comparison of exponents).** The weights of the three pairs of sums are the Taylor coefficients of Q^{1/4}ω(x/Q^{1/2}), Q·ω(x/Q) and Q·x·ω(x/Q). So all six rules are Rogers' series times values of y ↦ Λ[ω(xy)] and of its tilt at y = Q^{−1/2}, Q⁻¹.
+- **Equivalent form of the conjecture for k = 2 (proved equivalence).** By Lemma P83 the matrix of Theorem 111 is invertible over ℤ[[Q]], and M11 for F₁(2, 1), F₁(2, 2) is equivalent to
+
+    (★)  𝔲₊ = −z₁₀·𝒩⁻_{(5,3)} − z₀₁·𝒩⁻_{(5,1)},   𝔲₋ = −Q·z₁₁·𝒩⁻_{(5,3)} − z₀₀·𝒩⁻_{(5,1)},
+
+  single sums over the lattice values of k = 1 on the left, the two negative cone sums of k = 2 on the right. The analogues for α = 3 are (★₃) of v105 §3, and for α = 1 the same with 𝔳_±.
+- **Lemma P89 (proved).** On the positive side the polynomials are bilinear in the same function at the nome q: H_n(2, 1; 0; q) = E(r)E(−q^{n+1}) + O(r)O(−q^{n+1}) and q^{1/4}H_n(2, 2; 0; q) = O(1)E(−q^{n+1}) + E(1)O(−q^{n+1}).
+
+**D. k = 2: the homogeneous part.** By linearity, rule(S) = 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\* for each of the six series S = F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ), where 𝒜\*, ℬ\*, 𝒞\* are the formulas of C with a_κ, b_κ, c_κ in place of u_{−κ}.
+
+- **Theorems 112, 115 (proved, given Cauchy's summation).** The six sums of C with a_κ, resp. b_κ, in place of u_{−κ} are, times (Q)∞:
+
+  | α | sums | even κ: with a, with b | odd κ: with a, with b |
+  |---|---|---|---|
+  | 5 | 𝔲_± | N(1,1), Q·N(3,1) | Q⁴N(4,1), N(2,1) |
+  | 3 | 𝔴_± | N(1,2), N(3,2) | Q³N(4,2), N(2,2) |
+  | 1 | 𝔳_± | Q²N(1,3), Q·N(3,3) | Q³N(4,3), Q·N(2,3) |
+
+  (The last row uses N(r, s) = N(5 − r, 7 − s).) The second index is s = (7 − α)/2 throughout, and the first is r = 1, 3 for even κ and r = 4, 2 for odd κ: the three values of α are the three values of the second index of the characters χ_{r,s} of M(5,7). (Lemmas P82, P84 are the finite identities behind this; the label "given Schur's identities" in the addenda is discharged by Lemma P88.)
+- **Corollary 8 (proved, given Cauchy's summation).** (Q)∞𝒜\* and (Q)∞ℬ\* are combinations z·N − Q^e·z′·N′ of two products of a Rogers series and a character (the table is in Part 5).
+- **Theorem 118 (proved, given Cauchy's summation).** Rogers' identities as theta series: (Q)∞z₀₀ = T₂, (Q)∞z₀₁ = T₃, (Q)∞z₁₀ = T₁, (Q)∞z₁₁ = T₄. **Lemmas P87, P88 (proved).** The finite identity Σ_λ (−1)^λ Q^{λ(3λ+1)/2}[N; ⌊(N − 3λ)/2⌋] = 1 and Schur's two polynomial identities for the Rogers–Ramanujan polynomials, all by Pascal's rule.
+- **Theorems 116, 117 (proved, given Cauchy's summation, the theorem on theta series of lattice cosets, Serre's valence formula, and an exact computation to Q¹⁸⁵⁰⁰).** For the six components of k = 2:
+
+  | series | (Q)∞𝒜\* | (Q)∞ℬ\* |
+  |---|---|---|
+  | F₁(2, 1) | f(1) + Q³f(29) | −f(15) |
+  | F₁(2, 2) | −Q·f(15) | f(13) − Q²f(27) |
+  | A₃(2, 1) | f(9) + Q·f(19) | −Q⁻¹f(5) |
+  | A₃(2, 2) | −f(5) | Q·f(23) + Q³f(33) |
+  | F₃(2, 1) | −f(11) + Q³f(31) | Q·f(25) |
+  | F₃(2, 2) | Q²·f(25) | −Q⁻¹f(3) + f(17) |
+
+  The rows of F₁ and F₃ are Observation M14 of v103. The values of a are exactly the odd numbers from 1 to 33 that are not multiples of 7; 15, 5 and 25 occur twice. **Lemma P86 (proved, given Serre's valence formula for the full modular group)** is the bound used: a form of weight 1 on Γ(840) whose translates are holomorphic at ∞ and that vanishes beyond Q¹⁸⁴³² is zero.
+
+**E. k = 2: the transformation, and what remains.** Let Q = e(z), Im z > 0; N_k(z) = (Q^{−Q_k(a)}𝒩⁻_a)_a the vector of negative halves (2 components for k = 1, 6 for k = 2), D_k = diag(e(−Q_k(a))), ε_a = −1 for α = 5 and +1 for α = 3, 1. Define the 6 × 2 matrix and the vector
+
+  m(z)_{a,(3,1)} = −ε_a·e((Q₁(3,1) − Q₂(a))z)·𝒜\*_a,   m(z)_{a,(1,1)} = −ε_a·e((Q₁(1,1) + 1 − Q₂(a))z)·ℬ\*_a,   ĉ(z)_a = ε_a·e(−Q₂(a)z)·𝒞\*_a.
+
+By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²/280) divided by η(z). The conjecture for k = 2 says N₂ = m·N₁ + ĉ.
+
+- **Theorem 119 (proved, given the classical transformation formulas of η and of unary theta series, and an exact computation).** m(z)·W₁ = W₂·m(−1/z) and m(z + 1) = D₂·m(z)·D₁⁻¹. The first is an identity of 204 constants in ℚ(ζ₁₄₀), computed exactly. (As Observation M16 it was first verified to 80 digits.)
+- **The remaining relation (derivation, v108 §2; not proved).** Given Theorem 119 and (F3), the relation of the conjecture is equivalent to
+
+    (†)  ĉ(z) + z⁻¹W₂·ĉ(−1/z) = m(z)·Ψ₁(−z) − Ψ₂(−z)   (Im z > 0),
+
+  with Ψ_k the period function of the vector of k. If (†) is proved for the ĉ defined by the rule, then m·N₁ + ĉ and N₂ satisfy the same two relations, and the uniqueness argument used for k = 1 (Lemma P70 of v93) would give equality; its hypotheses for k = 2 were not rechecked.
+
+**F. Complements.**
+
+- **Lemma P85 (proved; a computation).** The exponents of the four products in (★)×(Q)∞ are one ternary quadratic form in two coordinate systems: 14M² + 21Y² − 15X² = 6S² + 35Y′² − 21X′², and one wall of the cone of k = 2 is a wall of the cone of k = 1. On the half of the lattice points where both measures are supported they have the same sign (verified on a box).
+- **Observation M17 (verified to 10⁻³⁰; the residue computation is a derivation).** ω is a block of a state integral: ∫_C Φ_b(y)e^{−πiy²/2+2πiuy}dy is an explicit factor times EẼ + EÕ + OẼ − OÕ, with E, O at the nome q and Ẽ, Õ at the dual nome.
+
+### 0.3 The chain of dependencies
+
+| statement | rests on | from outside the notes |
+|---|---|---|
+| Theorem 113, Corollary 9 | the two Bailey pairs of the paper | Lemma 3.1 of the paper (read; rechecked for k = 2, n ≤ 6 by the second model), Bailey's lemma in the limit ρ₂ → ∞ |
+| Theorems 111, 114, Lemmas P83, P89 | the definition of the rule (v101 §1) | none |
+| Lemmas P87, P88 | Pascal's rule | none |
+| Theorem 118 | Lemma P87 | Cauchy's summation Σ Q^{n(n+N)}/((Q)ₙ(Q)_{n+N}) = 1/(Q)∞ |
+| Lemmas P82, P84, Theorems 112, 115, Corollary 8 | Lemma P88 | Cauchy's summation |
+| Lemma P86 | the norm over the cosets of Γ(N) | Serre, *A Course in Arithmetic*, ch. VII §3.1, Theorem 3 (read) |
+| Theorems 116, 117 | Theorems 111, 112, 114, 115, 118, Lemma P86, the computation to Q¹⁸⁵⁰⁰ | the theorem on theta series of lattice cosets (B. Schoeneberg 1939; not read; checked against the statement in arXiv:2512.15334, Theorem 7.2, and tested numerically on Γ(840)) |
+| Theorem 119 | Theorems 116, 117 (they define m), W_k of (F1) | η(−1/z) = √(z/i)·η(z) and Poisson summation for Σ_{M≡c (140)} e(zM²/280) (classical, from memory; both checked to 30 digits) |
+| k = 1 of the conjecture | (F2) | the chain of v96 §4 |
+| Observation M15 (k ≥ 2), (†) | not proved | |
+
+Theorems 111–118 concern the rule only: they hold whether or not the conjecture does. Theorem 119 uses the matrices W₁, W₂ of (F1), which know nothing of the rule; this is why it is a test of the conjecture.
+
+### 0.4 Where a referee should look first
+
+1. **Theorem 113, the specialisations of ρ₁** (Part 2, details (D1), (D2)): Bailey's lemma is used at ρ₁ = q^{1+j}, where a factor of the infinite product vanishes; the argument is analytic continuation in ρ₁. The bijectivity of 𝒯₁, 𝒯₂ on the stated spaces carries the definition of φ_α, ψ_m.
+2. **Corollary 9, the boundary of the cone** (Part 2, (D4)): the comparison of the summation set of the Hecke form with the cone, including the diagonal families that give the Laurent polynomials.
+3. **Theorems 116, 117, the hypotheses of the valence bound** (Part 6): that each term is by itself a form on Γ(840) with trivial multiplier (level 420 for the lattice 15m² + 35s², 840 for 6m² + 70s²), that all SL₂(ℤ)-translates are holomorphic at ∞ (Lemma P86 needs this), and that the fractional powers of Q in front agree within each identity. A reviewer (another model) singled out this point; the numerical test of Part 6 was added in reply.
+4. **Theorem 119, the reduction to constants** (Part 7): the linear independence of the 17 theta series, and the classical formulas quoted from memory.
+5. **The convergence of rule(S) as a formal power series** for k ≥ 3: verified, not proved.
+
+### 0.5 What is open
+
+1. **The conjecture (M15) for k ≥ 2**, in particular M11, the statement for the forms of the paper.
+2. **(†)** for k = 2, and the hypotheses of the uniqueness argument for k = 2. The six remainders are sums of polynomials (nothing divergent enters them), and above the axis the same series of rational functions satisfy the analogous relation (by Theorem 113 and the paper); a proof would have to carry this from q to 1/q. A first test that I proposed carries no information (Part 7, [v109 §1]). The route through a two-dimensional state integral (Part 7, [v109 §3]) has three steps, none done; my estimate is that it is of the size of v85–v96, not of a session.
+3. **Closing the contour in Observation M17.**
+4. **The positive-side counterparts of 𝒜\*, ℬ\*** are not theta series over (q)∞; not identified.
+5. **A closed form for φ_α, ψ_m**; whether the series A_α, B_α are known.
+6. **The collapse for k = 3** (twelve components). For k = 3, (Q)∞²𝒜\* and (Q)∞²ℬ\* look like theta series in two variables (v103 §0 item 5); not identified.
+7. **Independent checks** of the items listed under "Status".
+
+### 0.6 Relation to the literature
+
+The paper has F₁ and F₃ (and F₂, F₄ for a second family, not treated here). In its §4, question 1) asks for q-hypergeometric interpretations of the negative coefficients of its forms and says that the authors could not find suitable Bailey pairs; question 2) asks the same for the positive or negative coefficients of the other components of the vector-valued forms **(literature, read)**. Theorem 113 with Corollary 9 answers question 2) for the positive coefficients, with the paper's own pairs. Observation M15 would answer both questions for the negative coefficients, in the form: the same multiple sums at 1/q with the lattice values of k = 1, which are double sums. A search by another model found no earlier statement of the series A_α, B_α; I have not searched further, and this is no claim of priority. That sums over Rogers–Ramanujan polynomials give characters of M(5,7) (Theorems 112, 115) is, I believe, in the literature on the Bailey flow between minimal models (Foda–Quano; Berkovich–McCoy–Schilling; from memory, not looked up); the proofs here do not use it. Schur's and Rogers' identities are classical; they are proved here only to make the chain self-contained.
+
+### 0.7 Numerical checks
+
+Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
+
+### 0.8 Concordance
+
+| statement | addendum | here |
+|---|---|---|
+| the rule, the formulas for R_{k,ℓ}, R^{(3)}_{k,ℓ} (rule(F₁), rule(F₃)); Observation M11 | v101 §1 | Part 1 |
+| the split, a_κ, b_κ, c_κ; Observation M14 as found | v103 §1 | Part 1 |
+| Theorem 113, Corollary 9; Observation M15 | v105 §1, §2 | Part 2 |
+| Theorem 111, Lemma P83, (★) | v104 §1, §2 | Part 3 |
+| Lemma P87, Theorem 118, Lemma P88 | v107 §1–§3 | Part 4 |
+| Lemma P82, Theorem 112, Corollary 8 | v104 §3, §4 | Part 5 |
+| Theorem 114, Lemma P84, Theorem 115 | v105 §3 | Part 5 |
+| Lemma P86, Theorems 116, 117 | v106 §1–§3 | Part 6 |
+| Observation M16, Theorem 119, (†) | v108 §1, §2 | Part 7 |
+| Lemma P85; what was tried for (★) | v105 §4–§6 | Part 7 |
+| Observation M17, Lemma P89; the empty test | v109 §1–§3 | Part 7 |
+
+In the addenda, T_{2,ℓ} = −𝒩⁻_{(5,β)} and T^{(3)}_{2,ℓ} = +𝒩⁻_{(1,β)}, R_{k,ℓ} = rule(F₁(k, ℓ)), R^{(3)}_{k,ℓ} = rule(F₃(k, ℓ)), and N_a^± are the cone sums with the fractional powers q^{Q(a)}, Q^{−Q(a)}. The later remarks at the top of v104–v106 record how the labels changed when v106 and v107 were written; the labels in §0.2 are the current ones.
+
+---
+
+## Part 1. The setting: the rule and the split (v101 §1, v103 §1)
+
+The formulas of the rule for F₁ and F₃ are a computation and are used by Theorem 111. Observation M11 is the case of the forms of the paper of the conjecture of §0.2 B. The split u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ is proved; Observation M14, stated here as it was found, is Theorem 116 of Part 6. The notation u_j, T_{k,ℓ}, R_{k,ℓ} is explained in §0.1 and §0.8; Theorem 103 of v96 and the contour integral of v102, which the remarks mention, are not in this document.
+
+*From `docs/addendum-v101.md`, §1; text unchanged.*
+
+### [v101 §1] The formulas
+
+**The series at 1/Q (proved; a computation).** By (1.1) of the paper, H_n(k, ℓ; b; q) = Σ_{n=n_k≥n_{k−1}≥…≥n₁≥0} Π_{i=1}^{k−1} q^{n_i²+(1−b)n_i}·[n_{i+1} − n_i + c_i; n_{i+1} − n_i]_q with c_i = Σ_{r≤i} (2n_r + χ_r) − b·i. Only the factor i = k − 1 contains n. With [A; B]_{1/Q} = Q^{−B(A−B)}[A; B]_Q and (1/Q; 1/Q)ₙ = (−1)ⁿQ^{−n(n+1)/2}(Q;Q)ₙ, writing m = n_{k−1}, c = c_{k−1}:
+
+  (−1)ⁿq^{n(n+1)/2}(q)ₙ·[n − m + c; n − m]_q at q = 1/Q  =  Q^{−n(n+1)}(Q)ₙ·Q^{−(n−m)c}·(Q^{n−m+1}; Q)_c/(Q;Q)_c,
+
+and (Q^{n−m+1}; Q)_c = Σ_{j=0}^{c} (−1)ʲ[c; j]Q^{j(j−1)/2}Q^{(n−m+1)j}. This polynomial in Qⁿ vanishes for m − c ≤ n < m, and c ≥ m in all cases used, so the sum over n ≥ m is the sum over n ≥ 0.
+
+**The rule for F₁ (b = 0).**
+
+  R_{k,ℓ}(Q) = Σ_{0≤n₁≤…≤n_{k−1}} Q^{e₀}·Π_{i≤k−2} [n_{i+1} − n_i + c_i; c_i]·(1/(Q;Q)_c)·Σ_{j=0}^{c} (−1)ʲ[c; j]·Q^{j(j−1)/2 + (1−m)j}·u_{j−c},
+
+  e₀ = −Σ_{i≤k−1} (n_i² + n_i) − Σ_{i≤k−2} (n_{i+1} − n_i)c_i + m·c.
+
+For k = 2 (one index m, c = 2m + χ, e₀ = m² + (χ − 1)m) this is the formula of §0 item 2. For k = 3: e₀ = n₁² + n₂² + linear terms.
+
+**The rule for F₃ (b = 1).** F₃(k, ℓ; q) = Σ_{n≥1} (q)_{n−1}(−1)ⁿq^{n(n+1)/2}H_n(k, ℓ; 1; q), and (−1)ⁿq^{n(n+1)/2}(q)_{n−1} at 1/Q is −Q^{−n²}(Q)_{n−1}. Since Σ_{n≥1} zⁿq^{n(n+1)/2}(q)_{n−1} = zq·𝒢(zq; q), the rule is Σ_{n≥1} Q^{jn}Q^{−n²}(Q;Q)_{n−1} := Q^{j−1}u_{j−1}, and
+
+  R^{(3)}_{k,ℓ}(Q) = −Σ Q^{e₀′}·Π_{i≤k−2} [n_{i+1} − n_i + c_i; c_i]·(1/(Q;Q)_c)·Σ_{j=0}^{c} (−1)ʲ[c; j]·Q^{j(j−1)/2 + (1−m)j + j − c − 1}·u_{j−c−1},
+
+with e₀′ = −Σ n_i² − Σ_{i≤k−2} (n_{i+1} − n_i)c_i + m·c and the c_i for b = 1; tuples with some c_i < 0 do not occur (the binomial is 0).
+
+**Observation M11 (verified exactly to Q⁶⁰⁰).** R_{2,ℓ} = T_{2,ℓ} (ℓ = 1, 2), R_{3,ℓ} = T_{3,ℓ} (ℓ = 1, 2, 3), R^{(3)}_{2,ℓ} = T^{(3)}_{2,ℓ}, R^{(3)}_{3,ℓ} = T^{(3)}_{3,ℓ}: ten identities between a multiple sum and a cone sum with weights 1 and ½.
+
+*Remarks.*
+
+1. **k = 1.** The rule gives R_{1,1} = u₀ and R^{(3)}_{1,1} = −Q⁻¹u₋₁, which are T_{1,1} = −P₁ and T^{(3)}_{1,1} = P₃ by Theorem 103 of v96. So M11 at k = 1 is that theorem.
+2. **A chain.** In terms of cone sums, M11 expresses the negative cone sum of the lattice with (p, p′) = (2k + 3, 2k + 1) through the two negative cone sums of the lattice (5, 3) (u₀ = −P₁, u₋₁ = −Q·P₃ and the three-term relation). On the positive side the same step is the Bailey chain. A proof of M11 might be found as a chain for the negative cone; I have not looked.
+3. **Convergence.** In the cases computed the terms have valuations that grow quadratically in the indices (for k = 2 like m²/2). u_j is of order Q^{−j} for j → −∞ (from the three-term relation). Not written as a proof.
+4. **The question of the paper** (its Section 4, item 1) asks for "nice hypergeometric representations" of the negative coefficients and their relation to the F_j. Given M11, for k = 2, 3: the same multiple sum as F_j(k, ℓ; q), read at 1/q, with the innermost sum replaced by the lattice values of 𝒢 at 1/q, which are double sums.
+
+*From `docs/addendum-v103.md`, §1; text unchanged.*
+
+### [v103 §1] The split
+
+From u_k = 1 − Q^{k−1}u_{k−1} + Q^{k−2}u_{k−2}: u_{−κ−2} = Q^{κ+2}(u_{−κ} − 1) + Q·u_{−κ−1}. So with
+
+  a₀ = 1, a₁ = 0;  b₀ = 0, b₁ = 1;  c₀ = c₁ = 0;
+  x_{κ+2} = Q^{κ+2}x_κ + Q·x_{κ+1} (x = a, b),  c_{κ+2} = Q^{κ+2}(c_κ − 1) + Q·c_{κ+1},
+
+u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ for κ ≥ 0 **(proved)**. With x_κ = Q^κe_κ the homogeneous relation is e_{κ+2} = e_{κ+1} + Q^κe_κ, the relation of Schur's polynomials for the Rogers–Ramanujan identities **(classical)**.
+
+For each tuple of the outer indices the inner sum of v101 §1 is finite, so it splits exactly. 𝒜\*, ℬ\*, 𝒞\* are the sums of the three parts over the outer indices. That these three sums converge separately is **verified** (the terms have growing valuations in the cases computed), not proved; a single part can begin with a negative power of Q (for F₃(2, 2): ℬ\* begins with −Q⁻¹).
+
+**Observation M14 (verified to Q³⁰⁰).** For k = 2 the eight series (Q)∞𝒜\*, (Q)∞ℬ\* are the theta series of §0 item 2.
+
+*Remarks.*
+
+1. **Why theta series are plausible (derivation).** In the contour integral of v102, u₀ and u₋₁ are the integrals of Φ₀ and Φ₀·(Q/t). For an entire function φ of x = Q/t, the quasi-periodicity Φ₀(Qt)·Q = t⁻²(1 − t)Φ₀(t) gives ∮ [φ(x) − Q⁻²x(x − Q)φ(x/Q)]·Φ₀ dt = φ(1), the residue at t = Q. So 𝒜\*, ℬ\* are what is left of the kernel Ĥ(x) = Σ_κ h_κx^κ after subtracting such terms: Ĥ(x) = 𝒜\* + ℬ\*x + φ(x) − Q⁻²x(x − Q)φ(x/Q), 𝒞\* = φ(1). They are connection coefficients between the q-difference equation of Ĥ and that of the case k = 1, and connection coefficients of q-difference equations are typically theta quotients (Birkhoff; from memory). The formula with φ was not verified numerically.
+2. **Without M11** the observation is a statement about the multiple sums only: an identity of Rogers–Ramanujan type (Schur's polynomials of modulus 5 summed against the polynomials of modulus 7). It should be provable with Bailey pairs; I have not tried.
+3. **On the positive side** the same split, F₁(2, ℓ; q) = 𝒜(q)·𝒢(−1; q) + ℬ(q)·𝒢(−q; q) + 𝒞(q), converges too, slowly (the m-th term begins at qᵐ). Its coefficients were computed only to q¹³ and not identified.
+
+---
+
+## Part 2. Two q-series for every component; the conjecture (Theorem 113, Corollary 9, Observation M15)
+
+For all k. Theorem 113 and Corollary 9 are proved, given Lemma 3.1 of the paper and Bailey's lemma; the details (D1)–(D4) were added after a review. Observation M15 is the conjecture: verified, not proved.
+
+*From `docs/addendum-v105.md`, notation; text unchanged.*
+
+Notation. p = 2k + 3, p′ = 2k + 1, β = 2k − 2ℓ + 1 (1 ≤ ℓ ≤ k), α odd. H_n(k, ℓ; b; q) the polynomials of the paper (v101 §1). For a component (α, β), with X = 2pn + α, Y = 2p′ν + β and Q(a) = α²/(8p) − β²/(8p′):
+
+  𝒩⁺(q) = Σ_{p′|X| > p|Y|} (−1)^{n+ν} q^{X²/(8p) − Y²/(8p′) − Q(a)},  𝒩⁻(Q) = Σ_{|X| ≤ |Y|} w·(−1)^{n+ν} Q^{Y²/(8p′) − X²/(8p) + Q(a)}  (w = ½ on |X| = |Y|, else 1),
+
+the series of positive and of negative coefficients of the Maass form u_{α,β} of v99 (Lemma P79 there), with integer exponents: 𝒩⁺ = q^{−Q(a)}N_a⁺, 𝒩⁻ = Q^{Q(a)}N_a⁻. So T_{k,ℓ} = −𝒩⁻ for α = 2k + 1 and T^{(3)}_{k,ℓ} = +𝒩⁻ for α = 1. u_j (j ∈ ℤ) the lattice values of k = 1, a_κ, b_κ, c_κ, z₀₀, z₀₁, z₁₀, z₁₁, 𝔲_±, 𝔳_±, N(r, s) as in v104. Λ is the functional Λ[x^κ] = u_{−κ} on power series in x. (x)ₙ = (x; q)ₙ or (x; Q)ₙ according to the side.
+
+*From `docs/addendum-v105.md`, §1–§2; text unchanged.*
+
+### [v105 §1] Theorem 113: the series and their Hecke forms
+
+**The pairs (literature, read: Lemma 3.1 of the paper).** Relative to a = 1: β_n = H_n(k, ℓ; 1; q) for n ≥ 1, β₀ = 0, α_n = −q^{(k+1)n²−n}(1 − q^{2n})·Σ_{ν=−n}^{n−1} (−1)^ν q^{−(p′ν²+βν)/2}. Relative to a = q: β_n = H_n(k, ℓ; 0; q), α_n = ((1 − q^{2n+1})/(1 − q))·q^{(k+1)n²+kn}·Σ_{|ν|≤n} (−1)^ν q^{−(p′ν²+βν)/2}.
+
+**Bailey's lemma (classical), ρ₂ → ∞.** Σ_n (ρ₁)ₙ(−aq/ρ₁)ⁿq^{n(n−1)/2}β_n = ((aq/ρ₁)∞/(aq)∞)·Σ_n (ρ₁)ₙ(−aq/ρ₁)ⁿq^{n(n−1)/2}α_n/(aq/ρ₁)ₙ. Since (y)∞/(y)ₙ = (yqⁿ)∞, the right side is Σ_n ((aq^{n+1}/ρ₁)∞/(aq)∞)(ρ₁)ₙ(−aq/ρ₁)ⁿq^{n(n−1)/2}α_n, which is analytic in ρ₁ also where aq/ρ₁ is a power q^{−i}.
+
+**Family 1 (a = 1).** Write A[φ] = Σ_{n≥1} (−1)ⁿq^{n(n−1)/2}(q)_{n−1}φ(qⁿ)β_n for a Laurent polynomial φ, and x = qⁿ.
+
+- ρ₁ → 1, after division by 1 − ρ₁ ((2.2) of the paper): A[x] = Σ_{n≥1} (−1)ⁿq^{n(n−1)/2}·(x/(1 − x))·α_n.
+- ρ₁ = q^{1+j}, j ≥ 0: (q^{1+j})ₙ = (q)_{n+j}/(q)_j and (q^{n−j})∞/(q)∞ = 1/(q)_{n−j−1} for n > j, zero for n ≤ j. Multiplied by (q)_j: Σ_{n≥1} (−1)ⁿq^{n(n−1)/2−jn}(q)_{n+j}β_n = Σ_{n>j} (−1)ⁿq^{n(n−1)/2−jn}(q^{n−j})_{2j+1}α_n. Since (q)_{n+j} = (q)_{n−1}(x)_{j+1}, this is A[x^{−j}(x)_{j+1}] = Σ_n (−1)ⁿq^{n(n−1)/2}·x^{−j}(xq^{−j})_{2j+1}·α_n.
+
+So A[φ] = Σ_{n≥1} (−1)ⁿq^{n(n−1)/2}·(𝒯₁φ)(qⁿ)·α_n/(1 − qⁿ), with the linear map 𝒯₁x = x, 𝒯₁[x^{−j}(x)_{j+1}] = x^{−j}(1 − x)(xq^{−j})_{2j+1}. The images g satisfy g(1/x) = x⁻²g(x); the functions x, x^{−j}(x)_{j+1} (0 ≤ j ≤ J) are a basis of the Laurent polynomials with exponents in [−J, 1], and their images are a basis of those with exponents in [−J, J + 2] and this symmetry (dimension J + 2; leading exponents). The function x^{−j}(1 + x^{2j+3})/(1 + x) = x^{−j} − x^{1−j} + … + x^{j+2} is one of them. **Definition:** for α = 2j + 3 (j ≥ −1), φ_α is the Laurent polynomial with 𝒯₁φ_α = x^{−j}(1 + x^α)/(1 + x). The first ones:
+
+  φ₁ = x,  φ₃ = 1,  φ₅ = x⁻¹ + q⁻¹(1 − x),  φ₇ = x⁻² + (q⁻¹ + q⁻²)x⁻¹ − q⁻¹ − q⁻²x,  φ₉ = x⁻³ + (q⁻¹ + q⁻² + q⁻³)x⁻² + (q⁻⁴ − q⁻¹)x⁻¹ − q⁻² − q⁻³ − q⁻⁴.
+
+(φ₃ = 1 because (q)_{n−1} = (q)ₙ + qⁿ(q)_{n−1}: 𝒯₁1 = (1 − x)² + x.)
+
+**Family 2 (a = q).** Write B[ψ] = Σ_{n≥0} (−1)ⁿq^{n(n+1)/2}(q)ₙψ(qⁿ)β_n. With ρ₁ = q^{1+j}, j ≥ 0, multiplied by (q)_j: B[x^{−j}(qx)_j] = (1 − q)·Σ_n (−1)ⁿq^{n(n+1)/2}·x^{−j}(xq^{1−j})_{2j}·α_n (the factor is (q)_{n+j}/(q)_{n−j}, zero for n < j). Let 𝒯₂[x^{−j}(qx)_j] = x^{−j}(xq^{1−j})_{2j}; the images are the Laurent polynomials with g(1/(qx)) = g(x). **Definition:** ψ_m (m ≥ 1) is the Laurent polynomial with exponents in [1 − m, 0] and 𝒯₂ψ_m = x^{1−m}(1 − q^m x^{2m})/(1 − qx²). The first ones:
+
+  ψ₁ = 1,  ψ₂ = 1 + x⁻¹,  ψ₃ = x⁻² + (1 + q⁻¹)x⁻¹,  ψ₄ = x⁻³ + (1 + q⁻¹ + q⁻²)x⁻² + q⁻²x⁻¹ − q⁻¹.
+
+**Theorem 113 (proved, given Lemma 3.1 of the paper and Bailey's lemma).** For k ≥ 1, 1 ≤ ℓ ≤ k, |q| < 1:
+
+- (i) for odd α ≥ 1:  A_α(k, ℓ; q) = −Σ_{n≥1} Σ_{ν=−n}^{n−1} (−1)^{n+ν} q^{pn²/2 − αn/2 − (p′ν²+βν)/2}·(1 + q^{αn});
+- (ii) for α = p − 2m, m ≥ 1:  B_α(k, ℓ; q) = Σ_{n≥0} Σ_{|ν|≤n} (−1)^{n+ν} q^{pn²/2 + αn/2 − (p′ν²+βν)/2}·(1 − q^{m(2n+1)}).
+
+*Proof.* (i) A_α = A[φ_α] = Σ_n (−1)ⁿq^{n(n−1)/2−jn}(1 + q^{αn})α_n/(1 − q^{2n}), and α_n/(1 − q^{2n}) = −q^{(k+1)n²−n}Σ_ν; the exponent of q in n is (k+1)n² − n + n(n−1)/2 − jn = pn²/2 − αn/2. (ii) B_α = B[ψ_m] = (1 − q)Σ_n (−1)ⁿq^{n(n+1)/2+(1−m)n}((1 − q^{m(2n+1)})/(1 − q^{2n+1}))α_n, and the exponent is (k+1)n² + kn + n(n+1)/2 + (1 − m)n = pn²/2 + αn/2. All series converge absolutely for |q| < 1. ∎
+
+For α = 1 and α = 2k + 1 these are the formulas for F₃ and F₁ in Proposition 3.2 of the paper.
+
+**Corollary 9 (proved, given Theorem 113).** For odd 1 ≤ α ≤ 2k + 1 the formulas of §0 item 3 hold.
+
+*Proof.* In (i) the term with q^{αn} is the term of the point −n. So A_α = −Σ_{(n,ν)∈D} (−1)^{n+ν}q^{e(n,ν)} with e(n, ν) = pn²/2 − αn/2 − (p′ν² + βν)/2 = X²/(8p) − Y²/(8p′) − Q(a) for X = 2pn − α, Y = 2p′ν + β (the coset (−α, β); the cone sum of (α, β) equals that of (−α, β) by (n, ν) ↦ (−n, −ν) and ν ↦ −ν), and D = {n ≥ 1, −n ≤ ν ≤ n − 1} ∪ {n ≤ −1, n ≤ ν ≤ −n − 1}. The cone is C = {|n − α/(2p)| > |ν + β/(2p′)|}. For n ≥ 1 it contains ν ∈ [1 − n, n − 1], and ν = −n exactly if αp′ < βp; for n = −m ≤ −1 it contains ν ∈ [−m, m − 1], and ν = m exactly if αp′ > βp; for n = 0 it contains ν = 0 exactly if αp′ > βp. So D = C if αp′ < βp, and otherwise D∖C = {(n, −n): n ≥ 1}, C∖D = {(−m, m): m ≥ 0}, all with sign +, with exponents n² − dn and m² + dm. Σ_{n≥1} q^{n²−dn} − Σ_{m≥0} q^{m²+dm} = Σ_{m=1−d}^{−1} q^{m²+dm} = Σ_{i=1}^{d−1} q^{−i(d−i)}, which is empty for d ≤ 1; and α > β implies αp′ > βp. For (ii): the term with q^{m(2n+1)} is the term of the point −n − 1 with the opposite sign of (−1)ⁿ, so B_α = Σ_{D₂} (−1)^{n+ν}q^{e₂} with X = 2pn + α and D₂ = {n ≥ 0, |ν| ≤ n} ∪ {n ≤ −1, |ν| ≤ −n − 1}. For n ≥ 0 the cone contains ν ∈ [−n, n − 1], and ν = n exactly if αp′ > βp; for n = −m ≤ −1 it contains ν ∈ [1 − m, m − 1], and ν = −m exactly if αp′ < βp. So D₂ = C if αp′ > βp, and otherwise D₂∖C = {(n, n): n ≥ 0}, C∖D₂ = {(−m, −m): m ≥ 1}, with exponents n² − en and m² + em; the difference of the two sums is Σ_{i=0}^{e} q^{−i(e−i)}; and α ≤ β implies αp′ < βp. ∎
+
+*Remarks.*
+
+1. **Consequences.** A_α + B_α is a Laurent polynomial. For instance F₁(k, ℓ; q) = −A_{2k+1}(k, ℓ; q) − Σ_{i=1}^{ℓ−1} q^{−i(ℓ−i)}: a second series for F₁, with the polynomials H_n(k, ℓ; 1; q).
+2. **Against v103.** v103 §3 item 3 found that no single tilt q^{in} of the series of F₁ is a component. The components are sums of tilts: B_{2k−1} is the series of F₁ plus its tilt by q^{−n}, and A₃ is the series of F₃ tilted by q^{−n}; the tilts of F₃ were not tried there.
+3. **Roots of unity.** A_α and B_α terminate at every root of unity. The argument of Corollary 6 of v99 (not repeated here) then gives for every component: 𝒩⁻(Q) tends to −B_α(ζ⁻¹) + Σ_{i=0}^{e} ζ^{i(e−i)} as Q → ζ. This is what Observation M15 predicts at the roots of unity, as in v101 §0 item 3.
+4. **Novelty (literature, read: §4 of the paper).** The paper has F₁ and F₃ only (and F₂, F₄ for its other family). Its question 2) in §4 asks whether there are q-hypergeometric interpretations for the positive or negative coefficients of the other components of the vector-valued forms; its question 1) asks the same for the negative coefficients of the forms of F₁, …, F₄ and says that the authors could not find suitable Bailey pairs for it. Theorem 113 answers question 2) for the positive coefficients, with the paper's own pairs; Observation M15 would answer both questions for the negative coefficients. A search by another model (passed on by Mario Klingemann, 3 Dec 2026) found no earlier statement of these families; I have not searched further, and this is no claim of priority.
+
+**Details of the proof (added 3 Dec 2026, after a review by another model passed on by Mario Klingemann; the points it asked for).**
+
+- (D1) *The specialisations of ρ₁.* For a ∈ {1, q}, r ≥ 0 and ρ ≠ 0 let δ_n(ρ) = (ρ)ₙ(−aq/ρ)ⁿq^{n(n−1)/2} and γ_r(ρ) = Σ_{n≥r} δ_n(ρ)/((q)_{n−r}(aq)_{n+r}). For a Bailey pair, Σ_n δ_n(ρ)β_n = Σ_r α_rγ_r(ρ) by inserting β_n = Σ_{r≤n} α_r/((q)_{n−r}(aq)_{n+r}) and interchanging the sums; this is allowed for our two pairs for every ρ ≠ 0, since |α_r| ≤ 4(r + 1)|q|^{r²/2 − cr} (the exponent (k+1)r² minus p′r²/2 is r²/2), |δ_n(ρ)| ≤ Cⁿ|q|^{n(n−1)/2}, and the denominators are bounded below. The limiting form (2.1) of the paper with ρ₂ → ∞, applied to the pair α_n = δ_{n,r}, says γ_r(ρ) = E_r(ρ) := ((aq^{r+1}/ρ; q)∞/(aq)∞)·(ρ)_r(−aq/ρ)^r q^{r(r−1)/2} for generic ρ. Both sides are analytic in ρ ≠ 0 (the terms of γ_r are Laurent polynomials in ρ, and the series converges uniformly on compact sets), so the equality holds for all ρ ≠ 0, in particular at ρ = q^{1+j}, where a factor of the product may vanish. This gives the two families of identities of §1 without a limit in the final formulas. Each of them is checked separately as a power series (`audit.py`, part 1: k = 2, 3, j ≤ 3).
+- (D2) *The bases.* x has lowest term x¹, and x^{−j}(x)_{j+1} has lowest term x^{−j} with coefficient 1 and highest term x¹. So x, x^{−j}(x)_{j+1} (0 ≤ j ≤ J) are J + 2 elements of the space V_J of Laurent polynomials with exponents in [−J, 1] (dimension J + 2) with different lowest exponents: a basis. 𝒯₁ is defined on this basis. The images x and x^{−j}(1 − x)(xq^{−j})_{2j+1} again have the lowest terms x¹ and x^{−j}, so they are independent; they have exponents in [−J, J + 2] and satisfy g(1/x) = x^{−2}g(x) (for the second: (xq^{−j})_{2j+1} = Π_{i=−j}^{j}(1 − xq^i), and x ↦ 1/x maps the product to −x^{−2j−1} times itself). The space W_J of such g has dimension J + 2 (x^{−1}g is a symmetric Laurent polynomial with exponents in [−J−1, J+1]). So 𝒯₁: V_J → W_J is bijective. The target x^{−j} − x^{1−j} + … + x^{j+2} lies in W_j, so φ_α exists and is unique in V_j. For the second family: x^{−j}(qx)_j (0 ≤ j ≤ J) is a basis of the Laurent polynomials with exponents in [−J, 0] (lowest terms x^{−j}); the images x^{−j}Π_{i=1−j}^{j}(1 − xq^i) have lowest terms x^{−j}, exponents in [−J, J], and are invariant under x ↦ 1/(qx); the space of such functions has dimension J + 1; the target x^{1−m}(1 + qx² + … + q^{m−1}x^{2m−2}) lies in it for J = m − 1. Checked symbolically for J ≤ 6 (`audit.py`, part 2).
+- (D3) *The end cases.* A₁ and B_{2k+1} are the formulas of Proposition 3.2 of the paper for F₃ and F₁ (φ₁ = x, ψ₁ = 1).
+- (D4) *The boundary of the cone.* αp′ = βp does not occur: p and p′ are coprime (odd, difference 2) and 0 < α < p. The comparison of the set D of the Hecke form with the cone in the proof of Corollary 9 is checked on the level of sets for all components with k ≤ 8 (`audit.py`, part 3): D equals the cone, or differs from it exactly by the two diagonal families of the proof.
+
+---
+
+### [v105 §2] Observation M15: the rule on all components
+
+At q = 1/Q: (−1)ⁿq^{n(n+1)/2}(q)ₙ = Q^{−n(n+1)}(Q)ₙ and (−1)ⁿq^{n(n−1)/2}(q)_{n−1} = −Qⁿ·Q^{−n²}(Q)_{n−1}; the weights and the polynomials H_n are Laurent polynomials in Qⁿ with coefficients in ℤ[Q, Q⁻¹] (v101 §1). **The rule of v101:** sum over n first and put
+
+  Σ_{n≥0} Q^{jn}Q^{−n(n+1)}(Q)ₙ := u_j  (family 2),   Σ_{n≥1} Q^{jn}Q^{−n²}(Q)_{n−1} := Q^{j−1}u_{j−1}  (family 1),
+
+for all j ∈ ℤ (for j > 0: u₁ = 1 − u₀ + Q⁻¹u₋₁ and u_j = 1 − Q^{j−1}u_{j−1} + Q^{j−2}u_{j−2}).
+
+**Observation M15 (verified exactly: k = 2 and 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰).** For every k, ℓ and odd 1 ≤ α ≤ 2k + 1:
+
+  rule(A_α(k, ℓ)) = 𝒩⁻(Q) − Σ_{i=1}^{d−1} Q^{i(d−i)},   rule(B_α(k, ℓ)) = −𝒩⁻(Q) + Σ_{i=0}^{e} Q^{i(e−i)}.
+
+*Remarks.*
+
+1. Together with Corollary 9: the pair (series, rule of the series) is, up to one Laurent polynomial read at q and at 1/Q, (∓𝒩⁺, ±𝒩⁻). In particular rule(A_α) + rule(B_α) is the Laurent polynomial of A_α + B_α at 1/Q: the rule respects the linear relation between the two families. This is not obvious from the rule (the two families use different polynomials H_n) and is a test of it.
+2. For k = 2 this gives all six components, each twice.
+
+---
+
+## Part 3. k = 2: the collapse (Theorem 111, Lemma P83, the form (★))
+
+Proved. The components with α = 3 (Theorem 114) follow in Part 5 with their pairings.
+
+*From `docs/addendum-v104.md`, notation; text unchanged.*
+
+Notation of v101 to v103: u_j the lattice values of k = 1; T_{2,ℓ} = −Q^{Q(a)}N_a^− for F₁(2, ℓ), T^{(3)}_{2,ℓ} = +Q^{Q(a)}N_a^− for F₃(2, ℓ); R_{2,ℓ}, R^{(3)}_{2,ℓ} the double sums of v101 §1; a_κ, b_κ, c_κ, 𝒜\*, ℬ\*, 𝒞\* of v103; χ = ℓ − 1. [A; B] is the Gaussian binomial in Q, zero unless 0 ≤ B ≤ A. (x)ₙ = (x;Q)ₙ.
+
+Rogers' four series, and four sums over the lattice values:
+
+  z₀₀ = Σ_j Q^{j²}/(Q)_{2j},  z₀₁ = Σ_j Q^{j²+j}/(Q)_{2j+1},  z₁₀ = Σ_j Q^{j²+j}/(Q)_{2j},  z₁₁ = Σ_j Q^{j²+2j}/(Q)_{2j+1};
+
+  𝔲₊ = Σ_{i≥0} Q^{i²−i}·u_{−2i}/(Q)_{2i},  𝔲₋ = Σ_{i≥0} Q^{i²}·u_{−2i−1}/(Q)_{2i+1},
+  𝔳₊ = Σ_{i≥1} Q^{(i−1)(i−2)}·u_{−2i}/(Q)_{2i−1},  𝔳₋ = Σ_{i≥0} Q^{(i−1)²}·u_{−2i−1}/(Q)_{2i}.
+
+*From `docs/addendum-v104.md`, §1–§2; text unchanged.*
+
+### [v104 §1] The collapse
+
+**Theorem 111 (proved).** The four formulas of §0 item 1 hold in ℚ[[Q]].
+
+*Proof.* By v101 §1, R_{2,ℓ} = Σ_{m≥0} [Q^{m²+(χ−1)m}/(Q)_c]·Σ_{j=0}^{c} (−1)ʲ[c; j]·Q^{j(j+1)/2−mj}·u_{j−c}, c = 2m + χ. Put κ = c − j and s = j. Then [c; s]/(Q)_c = 1/((Q)_s(Q)_κ), and with m = (s + κ − χ)/2 the exponent is
+
+  m² + (χ − 1)m − ms + s(s+1)/2 = (κ − χ)(κ + χ − 2)/4 + s²/4 + χs/2,
+
+because m² − ms = ((κ − χ)² − s²)/4. For fixed κ ≥ 0 the pairs (m, s) with m ≥ 0, s = 2m + χ − κ ≥ 0 are exactly the s ≥ 0 with s ≡ κ − χ mod 2, and (−1)ˢ = (−1)^{κ−χ}. So the coefficient of u_{−κ} is
+
+  h_κ = (−1)^{κ−χ}·Q^{(κ−χ)(κ+χ−2)/4}/(Q)_κ · Σ_{s≥0, s≡κ−χ (2)} Q^{s²/4+χs/2}/(Q)_s.
+
+The exponent of every term is at least −¼ and tends to infinity with κ + s, and the u_{−κ} are power series, so every power of Q receives finitely many terms and the double sum may be summed by κ first. For χ = 0: the sum over even s is z₀₀ and that over odd s is Q^{1/4}z₀₁; (κ)(κ−2)/4 is i² − i at κ = 2i and i² − ¼ at κ = 2i + 1. For χ = 1: the sum over even s is z₁₀, over odd s it is Q^{3/4}z₁₁; (κ−1)²/4 is i² − i + ¼ at κ = 2i and i² at κ = 2i + 1. This gives the first two formulas.
+
+For F₃, v101 gives R^{(3)}_{2,ℓ} = −Σ_m [Q^{mc−m²}/(Q)_c]·Σ_{j=0}^{c} (−1)ʲ[c; j]·Q^{j(j−1)/2+(2−m)j−c−1}·u_{j−c−1} with c = 2m + χ − 1 ≥ 0. Put κ = c + 1 − j ≥ 1, s = j; [c; s]/(Q)_c = 1/((Q)_s(Q)_{κ−1}), m = (s + κ − χ)/2, and the exponent is ((κ − 3)² − (χ − 1)² − 8)/4 + s²/4 + χs/2. So the coefficient of u_{−κ} is −(−1)^{κ−χ}·Q^{((κ−3)²−(χ−1)²−8)/4}/(Q)_{κ−1} times the same sum over s, and (κ − 3)²/4 is (i−1)(i−2) + ¼ at κ = 2i and (i−1)² at κ = 2i + 1. ∎
+
+*Remarks.*
+
+1. **In the language of v102.** The kernel is Ĥ_{2,ℓ}(x) = Σ_κ h_κx^κ, an explicit entire function: its even and odd parts are those of Σ_κ Q^{(κ−1)²/4}x^κ/(Q)_κ, multiplied by Rogers' series. It satisfies Q²Ĥ(x/Q) − (x² + Q + Q²)Ĥ(x) + Q·Ĥ(Qx) = 0 (from h_κ(1 − Q^{κ−1})(1 − Q^κ) = Q^{κ−2}h_{κ−2}).
+2. **The polynomials themselves.** At q = 1/Q, H_n(2, 1; 0; 1/Q) = Q^{−n²−n}·e_{2n+2}(Q), where e_κ are Schur's polynomials (a_κ = Q^κe_κ): the substitution r = n − m turns Σ_m q^{m²+m}[n+m; 2m] into Σ_r q^{(n−r)(n−r+1)}[2n−r; r]. So the polynomial of level k = 2 is the Rogers–Ramanujan polynomial of level k = 1 at the inverse base **(derivation**, with e_κ = Σ_r Q^{r²+r}[κ−2−r; r] for κ ≥ 2 and [A; B] at 1/q equal to q^{−B(A−B)}[A; B]; checked by hand at n = 1**)**.
+3. The same computation on the positive side gives F₁(2, ℓ; q) as two single sums over the values 𝒢(−q^κ; q) with coefficients of Rogers' type in q. Not written out or verified.
+
+---
+
+### [v104 §2] The determinant, and M11 for k = 2
+
+**Lemma P83 (proved).** Let r = Q^{1/2}, ω(x) = Σ_{s≥0} Q^{s²/4}xˢ/(Q)_s, and let E, O be its even and odd parts in x. Then E(x)·E(rx) − O(x)·O(rx) = 1 for all x. At x = 1: z₀₀z₁₀ − Q·z₀₁z₁₁ = 1.
+
+*Proof.* Σ_s Q^{s²/4}xˢ(1 − Qˢ)/(Q)_s = Σ_{s≥1} Q^{s²/4}xˢ/(Q)_{s−1} = x·Q^{1/4}·ω(rx), so ω(x) − ω(Qx) = xQ^{1/4}ω(rx). Its even and odd parts: E(x) = E(Qx) + xQ^{1/4}O(rx), O(x) = O(Qx) + xQ^{1/4}E(rx). Let C(x) = E(x)E(rx) − O(x)O(rx). Inserting both, C(x) = E(Qx)E(rx) − O(Qx)O(rx) = C(rx). So C(x) = C(rⁿx) → C(0) = 1 (ω is entire). At x = 1: E(1) = z₀₀, O(1) = Q^{1/4}z₀₁, E(r) = z₁₀, O(r) = Q^{3/4}z₁₁. ∎
+
+**Consequence (proved).** The matrix of the first two formulas of Theorem 111, [z₀₀, −z₀₁; −Q·z₁₁, z₁₀], has determinant 1 and the inverse [z₁₀, z₀₁; Q·z₁₁, z₀₀]. So the pair of statements R_{2,1} = T_{2,1}, R_{2,2} = T_{2,2} (Observation M11 for k = 2 and F₁) is equivalent to
+
+  𝔲₊ = z₁₀·T_{2,1} + z₀₁·T_{2,2},  𝔲₋ = Q·z₁₁·T_{2,1} + z₀₀·T_{2,2}.   (★)
+
+In the contour integral of v102, 𝔲_± = (1/2πi)∮ Φ₀(t)·W_±(Q/t) dt with W₊(x) = Σ_i Q^{i²−i}x^{2i}/(Q)_{2i}, W₋(x) = Σ_i Q^{i²}x^{2i+1}/(Q)_{2i+1}. For F₃ the same holds with 𝔳_± and T^{(3)}.
+
+(★) is not proved. It replaces the double sums of M11 by single sums, and it is the form in which a proof for k = 2 should be attempted.
+
+---
+
+## Part 4. The classical identities, proved (Lemmas P87, P88, Theorem 118)
+
+Schur's polynomial identities and Rogers' four identities in the form (Q)∞z = T_a, by Pascal's rule; only Cauchy's summation is quoted. Parts 5 and 6 were written before this part and cite these identities as classical; §4 here says what rests on what now.
+
+*From `docs/addendum-v107.md`, notation; text unchanged.*
+
+Notation. [L; m] is the Gaussian binomial coefficient in Q, zero unless 0 ≤ m ≤ L. ⌊·⌋ is the floor. z₀₀ = Σ_j Q^{j²}/(Q)_{2j}, z₀₁ = Σ_j Q^{j²+j}/(Q)_{2j+1}, z₁₀ = Σ_j Q^{j²+j}/(Q)_{2j}, z₁₁ = Σ_j Q^{j²+2j}/(Q)_{2j+1}; T_a = Σ_n (Q^{15n²+(5−3a)n} − Q^{15n²+(5+3a)n+a}) (v106 §1). Sums over n, m, λ run over all integers; they are finite.
+
+*From `docs/addendum-v107.md`, §1–§4; text unchanged.*
+
+### [v107 §1] Pascal's rules and Lemma P87
+
+**Pascal's rules (classical).** For L ≥ 1 and every integer c:
+
+  (P1) [L; c] = [L−1; c] + Q^{L−c}[L−1; c−1],   (P2) [L; c] = [L−1; c−1] + Q^c[L−1; c].
+
+Consequence: (P3) [L; m] − [L; m−1] = Q^m[L−1; m] − Q^{L−m+1}[L−1; m−2].
+
+**Cauchy's summation (classical).** For N ≥ 0: Σ_{n≥0} Q^{n(n+N)}/((Q)ₙ(Q)_{n+N}) = 1/(Q)∞. (Every partition contains a largest rectangle with n rows and n + N columns; to its right is a partition with at most n parts, below it one with parts at most n + N.) With i = n + ρ resp. the same for ρ and −ρ−1 this gives, for every integer ρ,
+
+  (C0) Σ_i Q^{i²}[2i; i−ρ]/(Q)_{2i} = Q^{ρ²}/(Q)∞,   (C1) Σ_i Q^{i²+i}[2i+1; i−ρ]/(Q)_{2i+1} = Q^{ρ²+ρ}/(Q)∞,
+
+since [2i; i−ρ]/(Q)_{2i} = 1/((Q)_{i−ρ}(Q)_{i+ρ}) and [2i+1; i−ρ]/(Q)_{2i+1} = 1/((Q)_{i−ρ}(Q)_{i+ρ+1}).
+
+**Lemma P87 (proved).**
+
+(a) P(N) := Σ_λ (−1)^λ Q^{λ(3λ+1)/2}[N; ⌊(N−3λ)/2⌋] = 1 for N ≥ 0.
+
+(b) For j ≥ 0:
+
+- (R00) 1 = Σ_n (Q^{6n²−n}[2j; j−3n] − Q^{6n²+5n+1}[2j; j−3n−1]),
+- (R01) 1 = Σ_n (Q^{6n²−n}[2j+1; j−3n+1] − Q^{6n²+5n+1}[2j+1; j−3n−1]),
+- (R10) Q^j = Σ_n Q^{6n²+2n}([2j; j−3n] − [2j; j−3n−1]),
+- (R11) Q^j = Σ_n (Q^{6n²−4n}[2j+1; j−3n+1] − Q^{6n²+8n+2}[2j+1; j−3n−1]).
+
+*Proof.* (a) P(0) = 1 (only λ = 0 contributes). P(N+1) = P(N): write λ = 2m or 2m + 1; the exponents are 6m² + m and 6m² + 7m + 2.
+
+N = 2j. For λ = 2m the lower indices are j − 3m for both N + 1 and N, and by (P1) [2j+1; j−3m] − [2j; j−3m] = Q^{j+3m+1}[2j; j−3m−1]. For λ = 2m + 1 they are j − 3m − 1 and j − 3m − 2, and by (P2) [2j+1; j−3m−1] − [2j; j−3m−2] = Q^{j−3m−1}[2j; j−3m−1]. The two contributions to P(N+1) − P(N) are +Q^{6m²+4m+1+j}[2j; j−3m−1] and −Q^{6m²+4m+1+j}[2j; j−3m−1].
+
+N = 2j + 1. For λ = 2m the lower indices are j + 1 − 3m and j − 3m, and by (P2) [2j+2; j+1−3m] − [2j+1; j−3m] = Q^{j+1−3m}[2j+1; j+1−3m]. For λ = 2m + 1 they are j − 3m − 1 for both, and by (P1) [2j+2; j−3m−1] − [2j+1; j−3m−1] = Q^{j+3m+3}[2j+1; j−3m−2]. The contributions are +Q^{6m²−2m+1+j}[2j+1; j+1−3m] and −Q^{6m²+10m+5+j}[2j+1; j−3m−2]; the second at m − 1 is −Q^{6m²−2m+1+j}[2j+1; j+1−3m].
+
+(b) (R00) is P(2j) = 1 with n = −m in the terms λ = 2m and n = −m − 1 in the terms λ = 2m + 1 (using [L; c] = [L; L−c]); (R01) is P(2j+1) = 1 in the same way. (R10): for j = 0 both sides are 1. For j ≥ 1, by (P3) with L = 2j, m = j − 3n the right side is Q^j·Σ_n (Q^{6n²−n}[2j−1; j−3n] − Q^{6n²+5n+1}[2j−1; j−3n−2]), which is Q^j times the right side of (R01) for j − 1. (R11): after n ↦ n + 1 in the first terms the right side is −Σ_n Q^{6n²+8n+2}([2j+1; j−3n−1] − [2j+1; j−3n−2]), and by (P3) with L = 2j + 1, m = j − 3n − 1 this is −Q^j·Σ_n (Q^{6n²+5n+1}[2j; j−3n−1] − Q^{6n²+11n+5}[2j; j−3n−3]); with n ↦ n − 1 in the second terms this is Q^j times the right side of (R00). ∎
+
+---
+
+### [v107 §2] Theorem 118: Rogers' identities
+
+**Theorem 118 (proved, given Cauchy's summation).** (Q)∞z₀₀ = T₂, (Q)∞z₀₁ = T₃, (Q)∞z₁₀ = T₁, (Q)∞z₁₁ = T₄.
+
+*Proof.* Insert Lemma P87 (b) into the series and sum over j by (C0), (C1).
+
+- z₀₀ = Σ_j Q^{j²}·1/(Q)_{2j} with (R00) and (C0) (ρ = 3n, 3n + 1): (Q)∞z₀₀ = Σ_n (Q^{6n²−n+9n²} − Q^{6n²+5n+1+(3n+1)²}) = Σ_n (Q^{15n²−n} − Q^{15n²+11n+2}) = T₂.
+- z₁₀ = Σ_j Q^{j²}·Q^j/(Q)_{2j} with (R10) and (C0): (Q)∞z₁₀ = Σ_n (Q^{15n²+2n} − Q^{15n²+8n+1}) = T₁.
+- z₀₁ = Σ_j Q^{j²+j}·1/(Q)_{2j+1} with (R01) and (C1) (ρ = 3n − 1, 3n + 1; ρ² + ρ = 9n² − 3n, 9n² + 9n + 2): (Q)∞z₀₁ = Σ_n (Q^{15n²−4n} − Q^{15n²+14n+3}) = T₃.
+- z₁₁ = Σ_j Q^{j²+j}·Q^j/(Q)_{2j+1} with (R11) and (C1): (Q)∞z₁₁ = Σ_n (Q^{15n²−7n} − Q^{15n²+17n+4}) = T₄.
+
+The interchange of the two sums is justified by absolute convergence for |Q| < 1 (all terms are power series with non-negative coefficients up to sign, and the exponents grow quadratically in n). ∎
+
+With the quintuple product identity (v106 §2, from Carlitz and Subbarao) T_a is the product (Q^a, Q^{10−a}, Q^{10}; Q^{10})∞(Q^{10−2a}, Q^{10+2a}; Q^{20})∞, the usual form of Rogers' identities; this is not needed below.
+
+---
+
+### [v107 §3] Lemma P88: Schur's polynomial identities
+
+**Lemma P88 (proved).** The two identities of §0 item 3.
+
+*Proof.* For s = 0, 1 and L ≥ 0 let X_s(L) = Σ_n (−1)ⁿ Q^{c_s(n)}[L; ⌊(L−5n)/2⌋ + s], c_s(n) = n(5n+1)/2 − 2sn. The claim is D_κ = X₀(κ−1), e_κ = X₁(κ−1). Initial values: X₀(0) = X₀(1) = 1 = D₁ = D₂ and X₁(0) = 0 = e₁, X₁(1) = 1 = e₂ (only n = 0 contributes). It remains to show X_s(L+1) = X_s(L) + Q^L·X_s(L−1) for L ≥ 1. Write n = 2m or 2m + 1; c_s(2m) = 10m² + m − 4sm, c_s(2m+1) = 10m² + 11m + 3 − 4sm − 2s.
+
+Case A, L = 2j (j ≥ 1). Lower indices for the tops (2j+1, 2j, 2j−1): n = 2m: (a, a, a − 1) with a = j − 5m + s; n = 2m + 1: (b + 1, b, b) with b = j − 5m − 3 + s.
+
+- n = 2m: by (P1), then (P2): [2j+1; a] − [2j; a] − Q^{2j}[2j−1; a−1] = Q^{2j+1−a}[2j; a−1] − Q^{2j}[2j−1; a−1] = Q^{2j+1−a}[2j−1; a−2].
+- n = 2m + 1: by (P2), then (P1): [2j+1; b+1] − [2j; b] − Q^{2j}[2j−1; b] = Q^{b+1}[2j; b+1] − Q^{2j}[2j−1; b] = Q^{b+1}[2j−1; b+1].
+
+Since a − 2 = b + 1 = j − 5m − 2 + s and c_s(2m) + 2j + 1 − a = c_s(2m+1) + b + 1 = 10m² + 6m + 1 − 4sm − s + j, the two contributions cancel for every m.
+
+Case B, L = 2j + 1 (j ≥ 0). Lower indices for the tops (2j+2, 2j+1, 2j): n = 2m: (a + 1, a, a) with a = j − 5m + s; n = 2m + 1: (b, b, b − 1) with b = j − 5m − 2 + s.
+
+- n = 2m: by (P2), then (P1): [2j+2; a+1] − [2j+1; a] − Q^{2j+1}[2j; a] = Q^{a+1}[2j+1; a+1] − Q^{2j+1}[2j; a] = Q^{a+1}[2j; a+1].
+- n = 2m + 1: by (P1), then (P2): [2j+2; b] − [2j+1; b] − Q^{2j+1}[2j; b−1] = Q^{2j+2−b}[2j+1; b−1] − Q^{2j+1}[2j; b−1] = Q^{2j+2−b}[2j; b−2].
+
+The second at m − 1 has the lower index j − 5m + 1 + s = a + 1 and the exponent c_s(2m−1) + j + 5m − 1 − s = 10m² − 4m + 1 − 4sm + s + j = c_s(2m) + a + 1. So the contribution of n = 2m − 1 cancels that of n = 2m. ∎
+
+---
+
+### [v107 §4] What now rests on what
+
+| statement | before | now |
+|---|---|---|
+| Lemma P82, Theorem 112 (v104); Lemma P84, Theorem 115 (v105) | given Schur's identities | proved, given Cauchy's summation (Lemma P88) |
+| Corollary 8 (v104) | given Schur's and Rogers' identities | proved, given Cauchy's summation (Lemma P88, Theorem 118) |
+| Theorems 116, 117 (v106) | given these, the quintuple product, the theorem on theta series of cosets, the valence formula, a computation | given the theorem on theta series of cosets (source check in v106), Serre's valence formula (Lemma P86), the computation; Rogers' series enter as (Q)∞z = T_a by Theorem 118 |
+
+The chain for Observation M14: Theorem 111 (the collapse) → Theorem 112 (characters, by Lemma P88) → Theorem 118 → the twelve identities between theta series → the theorem on theta series of cosets and the valence bound → the computation to Q¹⁸⁵⁰⁰.
+
+---
+
+## Part 5. k = 2: the pairings are characters of M(5,7) (Lemmas P82, P84, Theorems 112, 114, 115, Corollary 8)
+
+Proved, given Cauchy's summation (with Lemma P88 of Part 4 for the identities called "Schur's identities, classical" in the text, and Theorem 118 for Rogers' identities). "Observation M14 in this form" at the end of [v104 §4] is proved in Part 6.
+
+*From `docs/addendum-v104.md`, §3–§4; text unchanged.*
+
+### [v104 §3] The pairings
+
+**Schur's identities (classical, from memory; in Andrews' form; verified here for κ ≤ 51).** Let e_κ, D_κ be defined by y_{κ+2} = y_{κ+1} + Q^κy_κ with e₀ = 1, e₁ = 0 and D₀ = 0, D₁ = 1 (so a_κ = Q^κe_κ, b_κ = Q^{κ−1}D_κ). Then for κ ≥ 1
+
+  D_κ = Σ_n (−1)ⁿQ^{n(5n+1)/2}[κ−1; ⌊(κ−1−5n)/2⌋],  e_κ = Σ_n (−1)ⁿQ^{n(5n−3)/2}[κ−1; ⌊(κ−1−5n)/2⌋ + 1].
+
+Split by the parity of n and reflected ([A; B] = [A; A − B]) they read
+
+  e_{2i} = Σ_j {Q^{10j²+3j}[2i−1; i−1−5j] − Q^{10j²+7j+1}[2i−1; i−2−5j]},  e_{2i+1} = the same with [2i; i−1−5j], [2i; i−2−5j];
+  D_{2i} = Σ_j {Q^{10j²+j}[2i−1; i−1−5j] − Q^{10j²+9j+2}[2i−1; i−3−5j]},  D_{2i+1} = the same with [2i; i−5j], [2i; i−2−5j].
+
+**Lemma P82 (proved, given Schur's identities).** For i ≥ 0:
+
+- (E1) a_{2i} = Qⁱ·Σ_j Q^{10j²+2j}·([2i; i−5j] − [2i; i−5j−1]);
+- (E2) b_{2i} = Qⁱ·Σ_j Q^{10j²+6j}·([2i; i−5j−1] − [2i; i−5j−2]);
+- (O1) a_{2i+1} = Q^{i+2}·Σ_j Q^{10j²+8j}·([2i+1; i−5j−1] − [2i+1; i−5j−2]);
+- (O2) b_{2i+1} = Qⁱ·Σ_j Q^{10j²+4j}·([2i+1; i−5j] − [2i+1; i−5j−1]).
+
+*Proof.* By the two forms of Pascal's rule, [L; m] − [L; m−1] = Q^m[L−1; m] − Q^{L−m+1}[L−1; m−2] (the terms [L−1; m−1] cancel).
+
+(E1) With L = 2i, m = i − 5j the right side is Q^{2i}·Σ_j {Q^{10j²−3j}[2i−1; i−5j] − Q^{10j²+7j+1}[2i−1; i−5j−2]}. In the first sum replace j by −j and reflect: Q^{10j²+3j}[2i−1; i−1−5j]. This is Q^{2i}e_{2i} = a_{2i}.
+
+(E2) With L = 2i, m = i − 5j − 1: Q^{2i−1}·Σ_j {Q^{10j²+j}[2i−1; i−1−5j] − Q^{10j²+11j+3}[2i−1; i−5j−3]}. In the second sum j ↦ −j − 1 and reflection give Q^{10j²+9j+2}[2i−1; i−3−5j]. This is Q^{2i−1}D_{2i} = b_{2i}.
+
+(O1) With L = 2i + 1, m = i − 5j − 1: Q^{2i+1}·Σ_j {Q^{10j²+3j}[2i; i−5j−1] − Q^{10j²+13j+4}[2i; i−5j−3]}, and j ↦ −j − 1 with reflection turns the second term into Q^{10j²+7j+1}[2i; i−5j−2]. This is Q^{2i+1}e_{2i+1}.
+
+(O2) With L = 2i + 1, m = i − 5j: Q^{2i}·Σ_j {Q^{10j²−j}[2i; i−5j] − Q^{10j²+9j+2}[2i; i−5j−2]}, and j ↦ −j in the first term. This is Q^{2i}D_{2i+1}. ∎
+
+**The summation used (classical; Cauchy).** Σ_{n≥0} Q^{n(n+N)}/((Q)ₙ(Q)_{n+N}) = 1/(Q)∞ for N ≥ 0. Hence for every integer ρ
+
+  Σ_i Q^{i²}[2i; i−ρ]/(Q)_{2i} = Q^{ρ²}/(Q)∞,  Σ_i Q^{i²+i}[2i+1; i−ρ]/(Q)_{2i+1} = Q^{ρ²+ρ}/(Q)∞.
+
+**Theorem 112 (proved, given Schur's identities).** The eight evaluations of §0 item 4.
+
+*Proof.* Insert Lemma P82 (first two rows) or Schur's identities (last two rows) and sum over i with the summation above.
+
+- Σ_i Q^{i²−i}a_{2i}/(Q)_{2i} = Σ_j Q^{10j²+2j}(Q^{25j²} − Q^{(5j+1)²})/(Q)∞ = Σ_j (Q^{35j²+2j} − Q^{35j²+12j+1})/(Q)∞ = N(1,1)/(Q)∞.
+- Σ_i Q^{i²−i}b_{2i}/(Q)_{2i} = Σ_j Q^{10j²+6j}(Q^{(5j+1)²} − Q^{(5j+2)²})/(Q)∞ = Q·N(3,1)/(Q)∞.
+- Σ_i Q^{i²}a_{2i+1}/(Q)_{2i+1} = Q²·Σ_j Q^{10j²+8j}(Q^{(5j+1)(5j+2)} − Q^{(5j+2)(5j+3)})/(Q)∞ = Q⁴·N(4,1)/(Q)∞.
+- Σ_i Q^{i²}b_{2i+1}/(Q)_{2i+1} = Σ_j Q^{10j²+4j}(Q^{5j(5j+1)} − Q^{(5j+1)(5j+2)})/(Q)∞ = N(2,1)/(Q)∞.
+- Σ_{i≥1} Q^{(i−1)(i−2)}a_{2i}/(Q)_{2i−1} = Q²·Σ_L Q^{L²+L}e_{2L+2}/(Q)_{2L+1} = Q²·Σ_j (Q^{35j²+8j} − Q^{35j²+22j+3})/(Q)∞ = Q²·N(1,3)/(Q)∞.
+- Σ_i Q^{(i−1)²}a_{2i+1}/(Q)_{2i} = Q²·Σ_i Q^{i²}e_{2i+1}/(Q)_{2i} = Q²·Σ_j (Q^{35j²+13j+1} − Q^{35j²+27j+5})/(Q)∞ = Q³·N(1,4)/(Q)∞.
+- Σ_{i≥1} Q^{(i−1)(i−2)}b_{2i}/(Q)_{2i−1} = Q·Σ_L Q^{L²+L}D_{2L+2}/(Q)_{2L+1} = Q·Σ_j (Q^{35j²+6j} − Q^{35j²+34j+8})/(Q)∞ = Q·N(2,4)/(Q)∞.
+- Σ_i Q^{(i−1)²}b_{2i+1}/(Q)_{2i} = Q·Σ_i Q^{i²}D_{2i+1}/(Q)_{2i} = Q·Σ_j (Q^{35j²+j} − Q^{35j²+29j+6})/(Q)∞ = Q·N(2,3)/(Q)∞.
+
+In each line the exponents are those of N(r, s) after j ↦ −j where needed. ∎
+
+*Remark.* N(r, s)/(Q)∞ is, up to a power of Q, the character χ_{r,s} of the minimal model M(5,7) (Rocha-Caridi's formula; classical, from memory). The first two rows give the column s = 1 (r = 1, 3, 4, 2), the last two the column s = 3 (r = 1, 2, 3, 4, using χ_{r,s} = χ_{5−r,7−s}). That sums of this kind over Rogers–Ramanujan polynomials give characters of M(5,7) is, I believe, in the literature on the Bailey flow between minimal models (Foda and Quano; Berkovich, McCoy and Schilling); I have not looked it up, and the proof above does not use it.
+
+---
+
+### [v104 §4] The coefficients of v103
+
+**Rogers' identities (classical, from memory as to their source; verified here to Q⁴⁰⁰, the pair (a, b) found by trying all sixteen).** With P(a, b) = (Qᵃ, Q^{10−a}, Q¹⁰; Q¹⁰)∞·(Qᵇ, Q^{20−b}; Q²⁰)∞:
+
+  (Q)∞z₀₀ = P(2, 6),  (Q)∞z₀₁ = P(3, 4),  (Q)∞z₁₀ = P(1, 8),  (Q)∞z₁₁ = P(4, 2).
+
+**Corollary 8 (proved, given Schur's identities; the last sentence also given Rogers' identities).** By linearity, 𝒜\*, ℬ\*, 𝒞\* are the right sides of Theorem 111 with a_κ, b_κ, c_κ in place of u_{−κ}. With Theorem 112:
+
+| | (Q)∞·𝒜\* | (Q)∞·ℬ\* |
+|---|---|---|
+| F₁, ℓ = 1 | z₀₀N(1,1) − Q⁴z₀₁N(4,1) | Q·z₀₀N(3,1) − z₀₁N(2,1) |
+| F₁, ℓ = 2 | Q⁴z₁₀N(4,1) − Q·z₁₁N(1,1) | z₁₀N(2,1) − Q²z₁₁N(3,1) |
+| F₃, ℓ = 1 | −z₀₀N(1,3) + Q·z₀₁N(1,4) | Q⁻¹·(−z₀₀N(2,4) + z₀₁N(2,3)) |
+| F₃, ℓ = 2 | Q·z₁₁N(1,3) − Q·z₁₀N(1,4) | z₁₁N(2,4) − Q⁻¹z₁₀N(2,3) |
+
+So 𝒜\* and ℬ\* are sums of two products (theta series)·(theta series)/(Q)∞², hence modular functions.
+
+**Observation M14 in this form (verified to Q³⁰⁰⁰).** Each entry of the table equals the theta series of M14: for instance P(2,6)·N(1,1) − Q⁴·P(3,4)·N(4,1) = (Q)∞·(f(1) + Q³f(29)), f(a) = Σ_s (−1)ˢQ^{(35s²+as)/2}.
+
+*Remarks.*
+
+1. **How a proof of the eight identities would go.** Both sides are modular forms of weight 1 on a congruence subgroup (products of two theta series in one variable, with the exponents N²/60, n²/35 on the left and M²/24, K²/280 on the right), so each identity follows from finitely many coefficients by the valence formula. With the principal congruence subgroup of level 840 the bound is of the order of Q¹⁸⁰⁰⁰, which is within reach by machine since all series are sparse; the level and the multiplier have to be written down with care. Not done.
+2. **Three quadratic fields (derivation).** The left sides are theta series of the binary form 14N² + 24n², the right sides of 35M² + 3K² (both over 840). Their discriminants belong to ℚ(√−21) and ℚ(√−105), which differ by ℚ(√5). So the forms on the two sides are of the kind that has descriptions by two imaginary quadratic fields and a real one; the real field ℚ(√5) is that of the indefinite lattice of k = 1.
+3. **What M14 means now.** For k = 2 the homogeneous part of each negative half is (Rogers' series)·(character of M(5,7))·u₀ plus the same with u₋₁. The moduli 20, 35 and the single theta series of modulus 35·(1/2) of v103 are three descriptions of the same modular functions.
+
+*From `docs/addendum-v105.md`, §3; text unchanged.*
+
+### [v105 §3] k = 2: the components with α = 3
+
+**Theorem 114 (proved, given Theorem 111 of v104).** The two formulas of §0 item 5.
+
+*Proof.* By v104 (proof of Theorem 111), rule(F₃(2, ℓ)) = Σ_{κ≥1} h⁽³⁾_κ u_{−κ} with h⁽³⁾_κ = −(−1)^{κ−χ}Q^{((κ−3)²−(χ−1)²−8)/4}·Z_{χ,[κ−χ]}/(Q)_{κ−1}, where Z_{χ,ε} = Σ_{s≡ε (2)} Q^{s²/4+χs/2}/(Q)_s and χ = ℓ − 1. A₃ is the series of F₃ with qⁿ removed, that is with one more factor Qⁿ at 1/Q; so where the rule for F₃ gives Q^{j−1}u_{j−1} it now gives Q^j u_j, and rule(A₃(2, ℓ)) = Q·Σ_{κ≥0} h⁽³⁾_{κ+1} u_{−κ}. The coefficient is (−1)^{κ−χ}Q^{((κ−2)²−(χ−1)²−4)/4}·Z_{χ,[κ+1−χ]}/(Q)_κ. For χ = 0: Z_{0,1} = Q^{1/4}z₀₁, Z_{0,0} = z₀₀, and the coefficient is Q^{i²−2i}z₀₁/(Q)_{2i} for κ = 2i and −Q^{i²−i−1}z₀₀/(Q)_{2i+1} for κ = 2i + 1. For χ = 1: Z_{1,0} = z₁₀, Z_{1,1} = Q^{3/4}z₁₁, and the coefficient is −Q^{i²−2i}z₁₀/(Q)_{2i} and +Q^{i²−i}z₁₁/(Q)_{2i+1}. ∎
+
+**With Observation M15 (verified to Q³⁰⁰):** 𝒩⁻_{(3,3)} = z₀₁𝔴₊ − Q⁻¹z₀₀𝔴₋ and 𝒩⁻_{(3,1)} = −z₁₀𝔴₊ + z₁₁𝔴₋. The matrix has determinant −Q⁻¹ (Lemma P83 of v104), so equivalently
+
+  𝔴₊ = −Q·z₁₁·𝒩⁻_{(3,3)} − z₀₀·𝒩⁻_{(3,1)},   𝔴₋ = −Q·z₁₀·𝒩⁻_{(3,3)} − Q·z₀₁·𝒩⁻_{(3,1)}.   (★₃)
+
+**One kernel (proved; a comparison of exponents).** Let ω(x) = Σ_{s≥0} Q^{s²/4}xˢ/(Q)_s (v104 §2). The weights of the three pairs of sums are Taylor coefficients:
+
+  Q^{(κ−1)²/4}/(Q)_κ of Q^{1/4}·ω(x/Q^{1/2})  (𝔲_±, α = 5);   Q^{(κ−2)²/4}/(Q)_κ of Q·ω(x/Q)  (𝔴_±, α = 3);   Q^{(κ−3)²/4}/(Q)_{κ−1} of Q·x·ω(x/Q)  (𝔳_±, α = 1).
+
+So Q^{1/4}𝔲₊ + 𝔲₋ = Q^{1/4}Λ[ω(x/Q^{1/2})], Q𝔴₊ + Q^{1/4}𝔴₋ = QΛ[ω(x/Q)], Q^{1/4}𝔳₊ + 𝔳₋ = QΛ[x·ω(x/Q)]: the sums of F₃ are Λ of x times the kernel of α = 3. All six components are Rogers' series (values of the even and odd parts of ω at 1 and Q^{1/2}) times values of the one function y ↦ Λ[ω(xy)] and of its tilt, at y = Q^{−1/2} and Q⁻¹.
+
+**Schur's identities (classical; as in v104 §3).** e_κ = Σ_n (−1)ⁿQ^{n(5n−3)/2}[κ−1; ⌊(κ−1−5n)/2⌋+1], D_κ = Σ_n (−1)ⁿQ^{n(5n+1)/2}[κ−1; ⌊(κ−1−5n)/2⌋], with a_κ = Q^κ e_κ, b_κ = Q^{κ−1}D_κ.
+
+**Lemma P84 (proved, given Schur's identities).** For i ≥ 0, sums over n ∈ ℤ:
+
+- (E1′) e_{2i} = Σ_n (Q^{10n²−3n}[2i; i−5n] − Q^{10n²+7n+1}[2i; i−5n−1]),
+- (E2′) D_{2i} = Σ_n (Q^{10n²+n}[2i; i−5n−1] − Q^{10n²+11n+3}[2i; i−5n−2]),
+- (O1′) e_{2i+1} = Σ_n (Q^{10n²−3n}[2i+1; i−5n+2] − Q^{10n²+7n+1}[2i+1; i−5n−2]),
+- (O2′) D_{2i+1} = Σ_n (Q^{10n²+n}[2i+1; i−5n+1] − Q^{10n²+11n+3}[2i+1; i−5n−3]).
+
+*Proof.* Schur's sums, split by the parity of the summation index, are the same four expressions with the upper index lowered by 1 and the lower indices (i−5n, i−5n−2), (i−5n−1, i−5n−3), (i−5n+1, i−5n−2), (i−5n, i−5n−3). Use [L; m] = [L−1; m] + Q^{L−m}[L−1; m−1] or [L; m] = [L−1; m−1] + Q^m[L−1; m]. (E1′): the differences are Q^{i+5n}[2i−1; i−5n−1] and Q^{i−5n−1}[2i−1; i−5n−1], with the factors Q^{10n²−3n} and Q^{10n²+7n+1}: both Q^{10n²+2n+i}, and they cancel. (E2′): Q^{i+5n+1}[2i−1; i−5n−2] and Q^{i−5n−2}[2i−1; i−5n−2], both with total exponent 10n²+6n+1+i. (O1′): Q^{i−5n+2}[2i; i−5n+2] with total exponent 10n²−8n+2+i, and Q^{i+5n+3}[2i; i−5n−3] with 10n²+12n+4+i, equal after n ↦ n−1. (O2′): Q^{i−5n+1}[2i; i−5n+1] with 10n²−4n+1+i, and Q^{i+5n+4}[2i; i−5n−4] with 10n²+16n+7+i, equal after n ↦ n−1. ∎
+
+**Theorem 115 (proved, given Schur's identities).**
+
+  Σ_i Q^{i²−2i}a_{2i}/(Q)_{2i} = N(1,2)/(Q)∞,  Σ_i Q^{i²−2i}b_{2i}/(Q)_{2i} = N(3,2)/(Q)∞,
+  Σ_i Q^{i²−i}a_{2i+1}/(Q)_{2i+1} = Q³N(4,2)/(Q)∞,  Σ_i Q^{i²−i}b_{2i+1}/(Q)_{2i+1} = N(2,2)/(Q)∞.
+
+*Proof.* As for Theorem 112 of v104: insert Lemma P84 and use Σ_i Q^{i²}[2i; i−ρ]/(Q)_{2i} = Q^{ρ²}/(Q)∞, Σ_i Q^{i²+i}[2i+1; i−ρ]/(Q)_{2i+1} = Q^{ρ²+ρ}/(Q)∞. For instance Σ_i Q^{i²}e_{2i}/(Q)_{2i} = (Q)∞⁻¹Σ_n (Q^{25n²+10n²−3n} − Q^{(5n+1)²+10n²+7n+1}) = N(1,2)/(Q)∞; the other three in the same way, the last two after writing the lower indices as i − ρ with ρ = 5n − 2, 5n + 2 and ρ = 5n − 1, 5n + 3 (by [L; m] = [L; L − m] where needed). ∎
+
+So rule(A₃(2, ℓ)) = 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\* with (Q)∞𝒜\* = z₀₁N(1,2) − Q²z₀₀N(4,2), (Q)∞ℬ\* = z₀₁N(3,2) − Q⁻¹z₀₀N(2,2) for ℓ = 1, and −z₁₀N(1,2) + Q³z₁₁N(4,2), −z₁₀N(3,2) + z₁₁N(2,2) for ℓ = 2.
+
+**The pattern (proved, given Schur's identities; from Theorems 112 and 115).** N(r, s) = N(5 − r, 7 − s). For the component α of k = 2 put s = (7 − α)/2. The sums over even κ pair with a, b to the characters with r = 1, 3; the sums over odd κ to r = 4, 2; the second index is s throughout:
+
+| α | sums | even κ: a, b | odd κ: a, b |
+|---|---|---|---|
+| 5 (F₁) | 𝔲_± | N(1,1), Q·N(3,1) | Q⁴N(4,1), N(2,1) |
+| 3 | 𝔴_± | N(1,2), N(3,2) | Q³N(4,2), N(2,2) |
+| 1 (F₃) | 𝔳_± | Q²N(1,3), Q·N(3,3) | Q³N(4,3), Q·N(2,3) |
+
+The matrix W₂ of v99 acts on α through cos(παα′/14), and the S-matrix of M(5,7) acts on s through sin(5πss′/7) (the S-matrix of the minimal models from memory): the index s of the characters is the index α of the components.
+
+---
+
+## Part 6. k = 2: the coefficients are theta series of modulus 35 (Lemma P86, Theorems 116, 117)
+
+Proved, given the theorem on theta series of lattice cosets, Serre's valence formula and the exact computation of [v106 §3]. Where the text uses Rogers' identities and the quintuple product identity to write (Q)∞z as T_a, Theorem 118 of Part 4 gives this directly.
+
+*From `docs/addendum-v106.md`, notation; text unchanged.*
+
+Notation of v103, v104: z₀₀, z₀₁, z₁₀, z₁₁ Rogers' series; N(r, s) = Σ_n (Q^{35n²+(7r−5s)n} − Q^{35n²+(7r+5s)n+rs}); f(a) = Σ_s (−1)ˢQ^{(35s²+as)/2}; 𝒜\*, ℬ\* the coefficients of u₀, u₋₁ in the split of the rule for k = 2 (v103 §1).
+
+*From `docs/addendum-v106.md`, §1–§3; text unchanged.*
+
+### [v106 §1] The unary theta series
+
+**Rogers' series (classical; verified to Q³⁰⁰⁰).** For a = 2, 3, 1, 4 and z = z₀₀, z₀₁, z₁₀, z₁₁ respectively:
+
+  (Q)∞·z = (Q^a, Q^{10−a}, Q^{10}; Q^{10})∞·(Q^{10−2a}, Q^{10+2a}; Q^{20})∞ = T_a := Σ_n (Q^{15n²+(5−3a)n} − Q^{15n²+(5+3a)n+a}).
+
+The first equality is Rogers' identity (v104 §4). The second is the quintuple product identity Σ_n q^{n(3n+1)/2}(z^{−3n} − z^{3n+1}) = (q, z, q/z; q)∞(qz², q/z²; q²)∞ at q ↦ Q^{10}, z = Q^a. (As a check of the form quoted: the terms of order q on both sides are z³ − z⁻².)
+
+Completing squares:
+
+  T_a = Q^{−(5−3a)²/60}·[Σ_{M≡5−3a (30)} − Σ_{M≡5+3a (30)}] Q^{M²/60},   N(r, s) = Q^{−(7r−5s)²/140}·[Σ_{S≡7r−5s (70)} − Σ_{S≡7r+5s (70)}] Q^{S²/140},
+
+  (Q)∞ = Q^{−1/24}·[Σ_{M≡−1 (12)} − Σ_{M≡5 (12)}] Q^{M²/24},   f(a) = Q^{−a²/280}·[Σ_{M≡a (140)} − Σ_{M≡a+70 (140)}] Q^{M²/280}.
+
+(The residue classes modulo 60 of the note are these classes modulo 30 together with their negatives; they are also in v105 §5.)
+
+---
+
+### [v106 §2] Theorem 116
+
+By Corollary 8 of v104 and Rogers' identities, M14 is equivalent to the eight identities
+
+| | identity |
+|---|---|
+| F₁, ℓ = 1, 𝒜\* | T₂N(1,1) − Q⁴T₃N(4,1) = (Q)∞·(f(1) + Q³f(29)) |
+| F₁, ℓ = 1, ℬ\* | Q·T₂N(3,1) − T₃N(2,1) = −(Q)∞·f(15) |
+| F₁, ℓ = 2, 𝒜\* | −Q·T₄N(1,1) + Q⁴T₁N(4,1) = −Q·(Q)∞·f(15) |
+| F₁, ℓ = 2, ℬ\* | −Q²T₄N(3,1) + T₁N(2,1) = (Q)∞·(f(13) − Q²f(27)) |
+| F₃, ℓ = 1, 𝒜\* | −T₂N(1,3) + Q·T₃N(1,4) = (Q)∞·(−f(11) + Q³f(31)) |
+| F₃, ℓ = 1, ℬ\* | −T₂N(2,4) + T₃N(2,3) = Q²·(Q)∞·f(25) |
+| F₃, ℓ = 2, 𝒜\* | Q·T₄N(1,3) − Q·T₁N(1,4) = Q²·(Q)∞·f(25) |
+| F₃, ℓ = 2, ℬ\* | Q·T₄N(2,4) − T₁N(2,3) = (Q)∞·(−f(3) + Q·f(17)) |
+
+(the table of v104 §4 with T_a for the products; the sixth and eighth multiplied by Q).
+
+**Classical theorems used (from memory).**
+
+- (S) Schoeneberg: let L be a positive definite even lattice of even rank 2k, with quadratic form Q_L and dual L′, and let N be its level (the least N with N·Q_L(x) ∈ ℤ for all x ∈ L′). Then for every γ ∈ L′ the series θ_{L+γ}(τ) = Σ_{x∈L+γ} e^{2πiτQ_L(x)} is a holomorphic modular form of weight k on Γ(N), with trivial multiplier, holomorphic at all cusps. (Stated like this for instance in Ebeling's book on lattices and codes, as a step to the theorem on Γ₀(N); I have not looked it up now.)
+  **Source check (3 Dec 2026, Claude Fable 5.2; literature, read in part).** The paper is B. Schoeneberg, *Das Verhalten von mehrfachen Thetareihen bei Modulsubstitutionen*, Math. Ann. 116 (1939), 511–523 (not read). A recent statement, read: arXiv:2512.15334, Theorem 7.2 with (1.6) and Remark 7.3 (which attributes it to Schoeneberg's equation (16)): for A = (a b; c d) ∈ SL₂(ℤ) with c > 0 and N | c the Weil representation of the lattice has the entries ρ(A)_{w,v} = δ_{aw,v}·μ(a, c)·e(abQ_L(w)), where for odd a and rank n: μ(a, c) = (−sgn(a)c/|a|)ⁿ·(D/a)·e(n·sgn(a)(1 − a)/8), D the determinant of the Gram matrix; the level is defined there as in (S). For A ∈ Γ(840) and our two lattices (n = 2, D = 2100 and 1680): a ≡ 1 (840) gives aw = w in L′/L, 840 | b gives e(abQ_L(w)) = 1, the first factor is 1 since n is even, e(2·sgn(a)(1 − a)/8) = 1 since 4 | 1 − a, and (D/a) = (21/|a|) resp. (105/|a|) = 1 by reciprocity since |a| ≡ ±1 modulo 840 (and (−1/21) = (−1/105) = 1). So ρ(A) fixes every coset, for c > 0; c < 0 follows by passing to A⁻¹, c = 0 is τ ↦ τ + 840b′. Holomorphy at the cusps: every SL₂(ℤ)-translate of a θ_{L+γ} is a combination of the θ_{L+γ′}. So (S) as used here is confirmed against this source. The quintuple product identity **(literature, read)**: L. Carlitz and M. V. Subbarao, *A simple proof of the quintuple product identity*, Proc. Amer. Math. Soc. 32 (1972), 42–44, formula (1.1): Π_{n≥1}(1 − sⁿ)(1 − sⁿt)(1 − s^{n−1}t⁻¹)(1 − s^{2n−1}t²)(1 − s^{2n−1}t⁻²) = Σ_n s^{(3n²+n)/2}(t^{3n} − t^{−3n−1}) for |s| < 1, t ≠ 0, proved there from Jacobi's triple product identity. With s = q, t = 1/z this is the form of §1; it is used at s = Q¹⁰, t = Q^{−a}. The valence formula: Lemma P86 below.
+  **Numerical test of the two outside inputs (3 Dec 2026; verified, `modularity_test.py`, 40 digits).** (a) For 16 random matrices A of Γ(840) (general ones, with lower left entries up to 12 600, not only products of conjugates of τ ↦ τ + 840) and 6 random cosets of each of the two lattices: |θ_{L+γ}(Aτ) − (cτ + d)θ_{L+γ}(τ)| < 2·10⁻²⁹, where the values themselves are of size 0.06 to 50. (b) θ_{L+γ}(−1/τ) = (τ/i)·|L′/L|^{−1/2}·Σ_δ e^{−2πiB(γ,δ)}θ_{L+δ}(τ) (Poisson summation; classical) to 10⁻⁴⁰ for 36 cosets of each lattice; with θ_{L+γ}(τ + 1) = e^{2πiQ_L(γ)}θ_{L+γ}(τ) this is the hypothesis of Lemma P86 on the translates f|δ: each is a combination of series θ_{L+δ}, whose exponents are ≥ 0. (c) Control: matrices of Γ(420) outside Γ(840) leave the series of the first lattice invariant (2·10⁻³¹) and not those of the second (error 34); matrices of Γ(210) leave neither invariant (errors 14 and 33). So the levels 420 and 840 are the right ones.
+- (V) The valence formula: a nonzero holomorphic modular form of weight k on a subgroup Γ of index μ in PSL₂(ℤ) has kμ/12 zeros on the compactified quotient, counted in local parameters. For Γ(N) the parameter at infinity is e^{2πiτ/N}.
+
+**Lemma P86 (proved, given Serre's valence formula for the full modular group; added 3 Dec 2026).** (V) holds in the form used: let N ≥ 3, k ≥ 1, and let f ≠ 0 be holomorphic on the upper half plane with f|_kγ = f for γ ∈ Γ(N), such that for every δ ∈ SL₂(ℤ) the function f|_kδ is a series in non-negative powers of e^{2πiτ/N}. Then the least exponent of Q = e^{2πiτ} in f is at most kμ/(12N), μ = [PSL₂(ℤ) : Γ(N)].
+
+*Proof.* **Serre's theorem (literature, read; J.-P. Serre, A Course in Arithmetic, chapter VII, §3.1, p. 85):** for a modular function F ≠ 0 of weight 2κ for SL₂(ℤ), v_∞(F) + ½v_i(F) + ⅓v_ρ(F) + Σ* v_p(F) = κ/6; so v_∞(F) ≤ κ/6 if F is holomorphic. Since −1 ∉ Γ(N), the index of Γ(N) in SL₂(ℤ) is m = 2μ. Put F = Π_δ f|_kδ over representatives δ of Γ(N)∖SL₂(ℤ). Each factor depends only on the coset, right multiplication by g ∈ SL₂(ℤ) permutes the cosets, and the slash operators are multiplicative, so F|_{km}g = F; F is holomorphic on the upper half plane, a series in non-negative powers of e^{2πiτ/N} that is invariant under τ ↦ τ + 1, hence a power series in Q, and F ≠ 0. Its weight km = 2kμ is even. So v_∞(F) ≤ kμ/6. The 2N cosets of ±Tʲ, 0 ≤ j < N, are distinct, and f|_k(±Tʲ)(τ) = (±1)^k f(τ + j) has the same least exponent e₀ as f; the other factors have least exponent ≥ 0. So 2N·e₀ ≤ v_∞(F) ≤ kμ/6. ∎
+
+For N = 840, k = 1: e₀ ≤ 185 794 560/(12·840) = 18 432. The hypothesis on f|_kδ holds for the differences Θ of the proof below because every SL₂(ℤ)-translate of a theta series of a coset is a combination of such series (the source check above).
+
+**Theorem 116 (proved, given Corollary 8 of v104, Rogers' identities, the quintuple product identity, (S), (V), and the computation of §3).** The eight identities hold. Hence Observation M14 holds.
+
+*Proof.* By §1 every term on a left side is ±Q^c times Σ_{(M,S)} ±Q^{M²/60+S²/140} over two or four classes of (M, S) modulo 30ℤ × 70ℤ. With M = 30(m + γ₁), S = 70(s + γ₂) this is a combination of the series θ_{L+γ} for L = ℤ², Q_L = 15m² + 35s², γ ∈ L′ = (1/30)ℤ × (1/70)ℤ. On L′ the form is a²/60 + b²/140, so the level is 420. Every term on a right side is ±Q^c times a combination of θ_{L+γ} for Q_L = 6m² + 70s² (from M²/24 with M modulo 12 and M²/280 with M modulo 140), of level 840. In each identity the exponent c is the same for all terms (§3, part 2; exact fractions). So the difference of the two sides is Q^c·Θ with Θ a holomorphic modular form of weight 1 on Γ(840) by (S). The index of Γ(840) in PSL₂(ℤ) is (840³/2)·Π_{p|840}(1 − p⁻²) = 185 794 560, so by (V) a nonzero Θ has order at most 15 482 880 in e^{2πiτ/840}, that is at most 18 432 in Q. The computation shows that the difference of the two sides, a power series in Q, has no term up to Q¹⁸⁵⁰⁰; since c ≤ 13/84, Θ has order above 18 432 and is zero. ∎
+
+**Theorem 117 (proved, given Theorems 114, 115 of v105, Rogers' identities, the quintuple product identity, (S), (V), and the computation of §3).** The table of §0 item 2 holds.
+
+*Proof.* By Theorems 114 and 115 of v105, (Q)∞𝒜\* = z₀₁N(1,2) − Q²z₀₀N(4,2) and (Q)∞ℬ\* = z₀₁N(3,2) − Q⁻¹z₀₀N(2,2) for ℓ = 1, and −z₁₀N(1,2) + Q³z₁₁N(4,2), −z₁₀N(3,2) + z₁₁N(2,2) for ℓ = 2. Multiplied by (Q)∞ (the second also by Q) the claims are
+
+  T₃N(1,2) − Q²T₂N(4,2) = (Q)∞·(f(9) + Q·f(19)),   Q·T₃N(3,2) − T₂N(2,2) = −(Q)∞·f(5),
+  −T₁N(1,2) + Q³T₄N(4,2) = −(Q)∞·f(5),   −T₁N(3,2) + T₄N(2,2) = (Q)∞·(Q·f(23) + Q³f(33)).
+
+They are of the same kind as the eight (the same two lattices), the exponents c agree in each (−139/420, −11/84, −11/84, −391/420), and the differences vanish up to Q¹⁸⁵⁰⁰. ∎
+
+The right sides were found from the first coefficients of the left sides divided by (Q)∞.
+
+*Remarks.*
+
+1. **What made the cusps and the multiplier disappear.** The products (Q^b, Q^{20−b}; Q^{20})∞ are modular units, with zeros and poles at cusps; the note planned to compute their orders at all cusps of Γ(840). After the quintuple product identity no modular unit is left: all four kinds of factors are theta series of weight ½, and products of two of them are theta series of binary lattices, to which (S) applies term by term. No common multiplier has to be found either, because each term is by itself a form on Γ(840); only the powers of Q in front have to agree, which the note had checked and §3 checks again.
+2. **The bound could be made much smaller** (the differences are forms on a group between Γ(840) and Γ₀(840) with a character), but there is no need.
+3. **Credit.** The exact bound, the first check beyond it, the agreement of the exponents and the residue classes of Rogers' products are in the note of the other model. The proof of the theta representations, the reduction to (S) and the computation here are from this session.
+
+---
+
+### [v106 §3] The computation
+
+`psi_star/v106/m14.py` (exact integers; part 1 uses python-flint).
+
+| part | statement | result |
+|---|---|---|
+| 1 | T_a = the product = (Q)∞ times Rogers' series, a = 1, 2, 3, 4 | equal to Q³⁰⁰⁰ |
+| 2 | the exponent c of every term, as a fraction | equal within each identity: −19/420, −71/84, 13/84, −271/420, −199/420, −23/84, −23/84, −31/420; for Theorem 117: −139/420, −11/84, −11/84, −391/420 |
+| 3 | levels; index of Γ(840); bound | 420, 840; 185 794 560; Q¹⁸⁴³² |
+| 4 | the eight identities of Theorem 116 and the four of Theorem 117, from the theta series only | all coefficients of the differences vanish up to Q¹⁸⁵⁰⁰ |
+
+The committed script of v104 (products instead of theta series) gives the same to Q²⁰⁰⁰⁰ (`python3 theta_identities.py 20000`).
+
+`psi_star/v106/modularity_test.py` (mpmath, 40 digits; added 3 Dec 2026): the invariance of the coset theta series under random matrices of Γ(840), their transformation under τ ↦ −1/τ, and a control with Γ(420) and Γ(210); results in §2. Log: `run_log_modularity.txt`.
+
+---
+
+## Part 7. k = 2: the transformation of the homogeneous part, the remaining relation (†), and what was tried (Theorem 119, Lemmas P85, P89, Observations M16, M17)
+
+Theorem 119 is proved, given classical formulas, by an exact computation. (†) is a derivation and is not proved. [v105 §4–§6] and [v109 §1–§3] record the attempts: one ternary space for the two cones (Lemma P85, proved), the list of what was tried for (★), a test that turned out to carry no information, and the kernel ω as a block of a state integral (Observation M17, verified; Lemma P89, proved).
+
+*From `docs/addendum-v108.md`, notation; text unchanged.*
+
+Notation. z in the upper half plane, Q = e(z) = e^{2πiz}. Components a = (α, β); Q_k(a) = α²/(8p) − β²/(8p′) with p = 2k + 3, p′ = 2k + 1. N_a^−(Q) = Q^{−Q_k(a)}𝒩⁻_a(Q) the series of negative coefficients of v99 §3 (𝒩⁻ the negative cone sum with integer exponents, v105). N₁(z) = (N⁻_{(3,1)}, N⁻_{(1,1)}) for k = 1 and N₂(z) = (N⁻_a)_a for the six components of k = 2. W_k = (4/√(pp′))·cos(παα′/(2p))·cos(πββ′/(2p′)) and D_k = diag(e(−Q_k(a))) (v99). f(a) = Σ_s (−1)ˢQ^{(35s²+as)/2}. u₀ = −𝒩⁻_{(3,1)}, u₋₁ = −Q·𝒩⁻_{(1,1)} (k = 1; Theorem 103 of v96).
+
+*From `docs/addendum-v108.md`, §1–§2; text unchanged.*
+
+### [v108 §1] Observation M16
+
+**Observation M16 (verified).** For z = (√(1 − y²)·σ + iy) with (y, σ) = (0.3, +), (0.4, −), (0.6, +): the largest entry of m(z)W₁ − W₂m(−1/z) is below 5·10⁻⁸¹, with entries of m of size up to 1.3 (`intertwine.py`, 80 digits). m(z + 1) = D₂m(z)D₁⁻¹ to 7·10⁻⁸¹ (this one is clear from the exponents).
+
+The points lie on the unit circle, so that Im z = Im(−1/z) is small on both sides: |Q| = 0.15, 0.08, 0.02, and at 80 digits the terms up to Q⁹⁷, Q⁷³, Q⁴⁹ of the theta series are tested. (A first test with Im z about 1 was nearly blind to the theta characteristics: only the first terms matter there.) Controls: with the sign of the two rows α = 3 changed the difference is 2.2; with f(9) replaced by f(11) in one entry it is 7·10⁻¹¹, the size of the first term that changes.
+
+**Theorem 119 (proved, given the two classical formulas below and the exact computation of `exact.py`).** m(z)·W₁ = W₂·m(−1/z) for all z in the upper half plane.
+
+*Proof.* Let ϑ_a(z) = Σ_s (−1)ˢe(z(70s + a)²/280) for odd a, so that f(a) = Q^{−a²/280}ϑ_a and (Q)∞ = Q^{−1/24}η. Then ϑ_{−a} = ϑ_a, ϑ_{a+70} = −ϑ_a, hence ϑ_{70−a} = −ϑ_a and ϑ₃₅ = 0: the 17 series with a = 1, 3, …, 33 span all of them, and they are linearly independent, because the exponents M²/280 with M ≡ ±a modulo 70 are pairwise different for different a. In every term of m the powers of Q cancel (exact fractions, part 1 of the script), so m = C·ϑ/η with a 6 × 2 × 17 array C with entries 0, ±1 (18 nonzero).
+
+**Classical (from memory; both checked numerically to 30 digits in part 3 of the script):** η(−1/z) = √(z/i)·η(z); and for the series θ_c(z) = Σ_{M≡c (140)} e(zM²/280): θ_c(−1/z) = √(z/i)·140^{−1/2}·Σ_{k mod 140} e(−ck/140)θ_k(z) (Poisson summation). Since ϑ_a = θ_a − θ_{a+70}, only odd k contribute, the classes k and k + 70 combine to e(−ak/140)ϑ_k, and k and 70 − k combine to 2cos(πak/70)ϑ_k:
+
+  ϑ_a(−1/z) = √(z/i)·Σ_{k odd, 1≤k≤33} S_{ak}ϑ_k(z),   S_{ak} = (2/√35)·cos(πak/70).
+
+So m(−1/z) = C·S·ϑ(z)/η(z), and by the independence of the ϑ_k the claim is the identity of constant arrays
+
+  Σ_{j′} C[a, j′, k]·W₁[j′, j] = Σ_{a′,b} W₂[a, a′]·C[a′, j, b]·S[b, k]   for the 6 rows a, 2 columns j and 17 values of k,
+
+with W₁ = (2/√5)cos(παα′/10) (α, α′ ∈ {3, 1}; the factor cos(π/6) of β = β′ = 1 is included) and W₂ = (4/√35)cos(παα′/14)cos(πββ′/10). All entries lie in ℚ(ζ), ζ = e(1/140): the cosines are ½(ζⁿ + ζ⁻ⁿ), √5 = ζ²⁸ − ζ⁵⁶ − ζ⁸⁴ + ζ¹¹², and √35·√35 = 35. Both sides are computed in ℚ[x]/(x¹⁴⁰ − 1) with rational coefficients and the difference is reduced modulo the 140th cyclotomic polynomial: it is zero in all 204 cases. ∎
+
+*Remarks.*
+
+1. Control in the exact computation: with f(9) replaced by f(11) the identity fails.
+2. **What it tests.** M16 involves all fifteen theta characteristics of Theorems 116, 117, the signs ε_a, and the matrices W₁, W₂ of v99, which come from Zwegers' formula and know nothing of the rule. So it is a test of the whole description of k = 2, independent of the power series comparisons.
+3. **The positive side is different.** The corresponding coefficients above the axis (the same series of rational functions read at q) are not theta series over (q)∞: (q)∞ times the coefficient of g₀ in F₁(2, 1; q) is 1 + q² + q³ + … with slowly growing positive coefficients (scratch computation; not identified).
+
+---
+
+### [v108 §2] What remains
+
+**(derivation.)** By v99 (Theorem 109 and its proof), F_k(x) = −N_k(−x) for Im x < 0 satisfies F_k(x) − x⁻¹W_kF_k(−1/x) = Ψ_k(x). With x = −z:
+
+  N_k(z) + z⁻¹W_k·N_k(−1/z) = −Ψ_k(−z)   (Im z > 0, k = 1, 2).
+
+Insert N₂ = mN₁ + ĉ and use M16:
+
+  N₂(z) + z⁻¹W₂N₂(−1/z) = m(z)·[N₁(z) + z⁻¹W₁N₁(−1/z)] + ĉ(z) + z⁻¹W₂ĉ(−1/z) = −m(z)Ψ₁(−z) + ĉ(z) + z⁻¹W₂ĉ(−1/z).
+
+So the relation for k = 2 holds if and only if (†) holds. Conversely, if (†) is proved for the remainders defined by the rule (ĉ from 𝒞\* = Σ_κ h_κc_κ, six explicit series in Q with polynomial c_κ), then the vector R̂ = mN₁ + ĉ built from the rule satisfies the same two relations (under z ↦ −1/z and z ↦ z + 1) as N₂, and the difference is a vector Δ with Δ(z) = −z⁻¹W₂Δ(−1/z), Δ(z + 1) = D₂Δ(z); the uniqueness argument used for k = 1 (Lemma P70 of v93, as in the proof of Theorem 103 of v96) would then give Δ = 0. Its hypotheses for k = 2 are not rechecked here.
+
+*Remarks.*
+
+1. (†) says that the six series ĉ are, in the language of mock modular forms, objects whose failure of modularity is the explicit function mΨ₁ − Ψ₂. The remainders are sums of polynomials: nothing divergent enters them (v104 §6 item 3).
+2. Above the axis the analogous relation holds (it follows from Theorem 113 and the paper), for the same series of rational functions read at q. A proof of (†) would have to explain why the relation survives the passage from q to 1/q for these series. This is the same question as for k = 1, where it was answered by the state integrals; here the series are more explicit.
+3. A numerical test of (†) would be a test of M15 in another form and adds nothing to the power series comparisons.
+
+*From `docs/addendum-v105.md`, §4–§6; text unchanged.*
+
+### [v105 §4] What this gives for a proof of M11 at k = 2
+
+The proof for k = 1 (v94 to v96) needs the whole vector on both sides: the period relation mixes the components. For k = 2 the vector below the axis is now explicit:
+
+  (𝒩⁻_{(5,3)}, 𝒩⁻_{(5,1)}, 𝒩⁻_{(3,3)}, 𝒩⁻_{(3,1)}, 𝒩⁻_{(1,3)}, 𝒩⁻_{(1,1)}) = (fixed matrix of Rogers' series)·(𝔲₊, 𝔲₋, 𝔴₊, 𝔴₋, 𝔳₊, 𝔳₋)   (given M15),
+
+and (𝔲₊, …, 𝔳₋) = (matrix of characters of M(5,7))·(u₀, u₋₁) + 𝔠, with 𝔠 the six sums with c_κ in place of u_{−κ}. The transformation under τ ↦ −1/τ of Rogers' series, of the characters and of (u₀, u₋₁) (Theorem 102 of v96) is known. So the statement to be proved is the transformation of the six functions 𝔠 below the axis; above the axis the same six series of rational functions (terms at q and at 1/Q correspond) have the transformation that Theorem 113 and the paper give them. This is the missing step; I have no proof of it. A necessary condition that can be checked without it: W₂·(Z·Ch)(−1/τ) = (Z·Ch)(τ)·N for the 6 × 2 matrix Z·Ch of modular functions. Done in `addendum-v108.md` (Observation M16: it holds to 80 digits; the remaining statement is (†) there).
+
+---
+
+### [v105 §5] One ternary space
+
+(★)×(Q)∞, with Theorem 112 of v104 and u₀ = −P₁, u₋₁ = −QP₃, reads
+
+  P(1,8)·T_{2,1} + P(3,4)·T_{2,2} + N(1,1)·P₁ + Q²·N(3,1)·P₃ = (Q)∞·Σ_i Q^{i²−i}c_{2i}/(Q)_{2i}.
+
+Rogers' products are theta series **(verified to Q³⁰⁰ in `ternary.py`; classical)**: P(1,8) = Σ_{M≡2 (30)} Q^{(M²−4)/60} − Σ_{M≡22 (30)} Q^{(M²−4)/60}, P(3,4) = Σ_{M≡4 (30)} Q^{(M²−16)/60} − Σ_{M≡16 (30)} Q^{(M²−16)/60}; N(r, s) = Σ_{S≡7r−5s (70)} Q^{(S²−(7r−5s)²)/140} − Σ_{S≡7r+5s (70)} (the same). So the four products are, up to sign, Q^{13/84} times sums over points (M; Y, X), resp. (S; Y′, X′), with exponents
+
+  M²/60 + Y²/40 − X²/56  (Y = 10ν + 3 or 1, X = 14n + 5, |X| ≤ |Y|),   S²/140 + Y′²/24 − X′²/40  (Y′ = 6ν + 1, X′ = 10n + 3 or 1, |X′| ≤ |Y′|).
+
+**Lemma P85 (proved; a computation).** With Y′ = M − 3(X − Y)/2, X′ = 5(X − Y)/2 − M, S = (7Y − 5X)/2 (inverse: M = (5Y′ + 3X′)/2, Y = S + 5(Y′ + X′)/2, X = S + 7(Y′ + X′)/2; determinant ±1):
+
+  14M² + 21Y² − 15X² = 6S² + 35Y′² − 21X′²,   Y − X = −(Y′ + X′).
+
+So the two ternary forms (840 times the exponents) are equivalent over ℚ; the axis of the second cone, (M, Y, X) = (0, 1, 1), lies on the wall Y = X of the first, and that wall is the wall Y′ = −X′ of the second. *Proof:* expand. ∎
+
+**Verified (a box of 121³ points, `ternary.py`).** Symmetrise each of the two lattice measures (signs (−1)^{n+ν} times the signs of the theta series) over the sign changes of its three coordinates, which do not change the four functions. The two supports have the same density (32 classes modulo a lattice of covolume 30·10·14 = 70·6·10 = 4200 on either side, and the map has determinant ±1). Under the map of Lemma P85, half of the support of the first measure lies in the support of the second, and there the two measures have the same sign at every point. The other halves are disjoint. (A search over isometries with entries of denominator at most 2 and numerators up to 12 found only this one, up to the sign changes; scratch computation, not in the scripts.)
+
+*Remarks.*
+
+1. In the picture of the hyperbolic plane (vectors of negative norm are points, vectors of positive norm are geodesics): the two cone sums count, with signs, the lattice geodesics that cross a segment [p₁, p₂] of the closed geodesic of ℚ(√35), resp. a segment [p₁, p₃] of that of ℚ(√15), and the two segments start at the same point p₁. On the common half of the lattice the difference of the two indicator functions is ±1 on the geodesics that cross the third side [p₂, p₃] of the triangle and 0 elsewhere. The right side of (★)×(Q)∞ would have to account for this and for the two disjoint halves; I could not carry this through.
+2. The ternary form is anisotropic exactly at 2 and 3 (**classical computation**, by hand: both forms are isotropic at 5 and 7 and anisotropic at 3): it is the norm form on the trace-zero part of the quaternion algebra of discriminant 6, up to scaling. With (Q)∞ in place of Rogers' products the discriminants do not match (v103 §2); Rogers' series are what puts the two sides into one space.
+
+---
+
+### [v105 §6] What was tried for (★), and what is missing
+
+1. **A Bailey pair for the remainder.** The sequence dual to Q^{−i}c_{2i}/(Q)_{2i} relative to a = 1 was computed for ρ ≤ 9: polynomials with coefficients of absolute value at most 5, not sparse (for a and b they are monomials). So (Q)∞Σ_i Q^{i²−i}c_{2i}/(Q)_{2i} = Σ_ρ Q^{ρ²}γ_ρ with γ_ρ of no visible form.
+2. **Residues.** In the contour integral of v102 the residues inside the contour are the terms of the divergent series; those outside, at t = Q^{−j}, grow like Q^{−j(j−1)/2}, since Φ₀(Q^{−j}s) = (−1)^j Q^{−j(j−1)/2} s^j Φ₀(s)/(Q/s)_j **(derivation)**. Neither sum converges.
+3. **Appell–Lerch sums.** The cone sums here have the weight ½(1 + sgn·sgn) of Zwegers' Maass case, not the difference of signs of the mock case, so the formulas that express Hecke-type double sums by Appell–Lerch sums do not apply.
+4. **The ternary lattice** (§5): half of the picture.
+5. **The period route** (§4): needs the transformation of the six remainders.
+
+So (★) and M11 for k = 2 remain open. What the session adds for a proof: the vector is complete (§3, §4), and M15 is a much stronger test of the rule than M11 was (76 identities, with two independent series for each component).
+
+*From `docs/addendum-v109.md`, notation; text unchanged.*
+
+Notation. ω(Y; q) = Σ_{s≥0} q^{s²/4}Y^s/(q)_s (v104 §2), E and O its even and odd parts in Y; r = q^{1/2}. For Im x > 0: b² = x, q = e(x), q̃ = e(−1/x), c_b = i(b + 1/b)/2, and Faddeev's quantum dilogarithm Φ_b(y) = (−q^{1/2}e^{2πby}; q)∞/(−q̃^{1/2}e^{2πy/b}; q̃)∞.
+
+*From `docs/addendum-v109.md`, §1–§3; text unchanged.*
+
+### [v109 §1] Why the proposed test is empty
+
+By v93 §2 the law of k = 1 holds at every lattice point: u_{−κ}(Q) = ψ^{raw}_κ + A_κũ₀ + B_κũ₋₁ with coefficients given by state integrals at the argument κx. But u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ with polynomials in Q (v103), and ũ₀, ũ₋₁ are independent of them, so A_κ = a_κA₀ + b_κA₁, B_κ = a_κB₀ + b_κB₁ and ψ^{raw}_κ = a_κψ^{raw}₀ + b_κψ^{raw}₁ + c_κ. Hence Σ_κ h_κψ^{raw}_κ = 𝒜\*ψ^{raw}₀ + ℬ\*ψ^{raw}₁ + 𝒞\* identically. The sum over κ can be carried under the integral sign and gives an integral with the kernel K_ℓ in the integrand; its value is known in advance. What (†) needs is the passage from the nome Q to Q̃ for the sum Σ_κ h_κ(Q)c_κ(Q), and the law of k = 1 does not see c_κ. I proposed this test in the previous reply and withdraw it.
+
+---
+
+### [v109 §2] Observation M17 and Lemma P89
+
+**Observation M17.** The statement of §0 item 2; C runs from ∞·e^{i(π−φ)} through 0 to ∞·e^{iφ} (0 < φ < π/4), below the poles of Φ_b.
+
+*Derivation.* Φ_b has simple poles at y = c_b + i(mb + n/b), m, n ≥ 0, with residue −(b/2π)·((q)∞/(q̃)∞)·(−1)ⁿq̃^{n(n+1)/2}/((q)_m(q̃)_n). At such a point e^{−πiy²/2} = e^{−πic_b²/2}·q^{m²/4+m/4}·q̃^{−n²/4−n/4}·i^{m+n}·(−1)^{mn}, and e^{2πiuy} = e^{2πiuc_b}·e^{−2πubm}·e^{−2πun/b}. The sum of the residues is the product of the two series up to the sign (−1)^{mn}, which is −1 exactly for m and n both odd. That the integral equals 2πi times the sum of the residues (the contour can be moved to infinity in the upper sector) is not proved here; it is what the numerical comparison tests.
+
+**Verified** (`double.py`, 30 digits): for (x, u) = (0.9 + 0.5i, 0.2 + 0.1i), (1.3 + 0.8i, −0.15 + 0.25i), (0.6 + 0.4i, 0): the integral, the sum of residues and the closed form agree to 3·10⁻³⁰.
+
+**Lemma P89 (proved).** The two identities of §0 item 3.
+
+*Proof.* H_n(2, ℓ; 0; q) = Σ_{m≥0} q^{m²+m}[n+m+χ; 2m+χ], χ = ℓ − 1 (the terms with m > n vanish). With c = 2m + χ: [n+m+χ; c] = (q^{n−m+1})_c/(q)_c = Σ_{j+s=c} (−1)^j q^{j(j−1)/2+(n−m+1)j}/((q)_j(q)_s). The exponent m² + m + j(j−1)/2 + (1−m)j with m = (s + j − χ)/2 is (s + 1 − χ)²/4 + (j² + 4j − 1)/4. So H_n = q^{−1/4}·Σ_{j,s≥0, j+s≡χ (2)} [q^{(s+1−χ)²/4}/(q)_s]·[q^{j²/4}(−q^{n+1})^j/(q)_j], an absolutely convergent double series. For χ = 1 the first factor is the term of ω(1), for χ = 0 it is q^{1/4} times the term of ω(r). ∎
+
+*Remarks.*
+
+1. With b² = −x for x in the lower half plane the two nomes of M17 are Q and Q̃ of (†). The even and odd parts of ω at special arguments are Rogers' series (v104: z₀₀ = E(1), z₁₀ = E(r), and z₀₁, z₁₁ from O), and the matrix ((1, 1), (1, −1)) is the shape in which their transformation under z ↦ −1/z has to appear. This is consistent with Theorems 116 to 119 and is not a new proof of them.
+2. Integrals ∫Φ_b(y)^B e^{−πiAy²}dy are the state integrals attached to Nahm sums; A = ½, B = 1 is the modular Nahm sum Σ q^{n²/4}/(q)ₙ. So the appearance of a factorisation is expected; the point here is the variable u, which carries the argument of the kernel.
+
+---
+
+### [v109 §3] Where this leaves (†)
+
+What a proof along this route would need, in order:
+
+1. **The kernel through the double.** Write K_ℓ(·; Q), a bilinear expression in ω at one nome (Lemma P89 and Theorem 111), through the integral of M17 with the dual argument at special values. This needs the transformation of Rogers' series, which is known.
+2. **The family of k = 1 off the lattice.** Then R_{2,ℓ} becomes an integral over y of Φ_b(y)e^{−πiy²/2} times the function of k = 1 at the point −Q^{s(y)} with a complex s(y): the family of v86 off the lattice. Above the axis this is the series 𝒢(z; q), with its law for all z (Theorem 100 of v96). Below the axis three solutions exist off the lattice (v86), and which one enters is open.
+3. **The double integral.** Insert the law of the family; the result is a two-dimensional state integral, and (†) would be the statement that it can be evaluated in two ways.
+
+None of the three is done. Step 2 below the axis is the unsettled question of v86 §0 item 8 again. My estimate: this is of the size of v85 to v96, not of a session.
+
+---

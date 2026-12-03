@@ -1171,7 +1171,7 @@ No statement headers.
 
 ### v101. addendum v101 (the negative halves for k = 2 and k = 3 found: sum over n first, with the lattice values of the case k = 1 in place of the divergent sums; exact to Q⁶⁰⁰ for F₁ and F₃ and all ℓ; a double sum for σ\*)
 
-Check: check note, `psi_star/v103/check_v98_103.py`; 2 later remarks. In the consolidated documents: no.
+Check: check note, `psi_star/v103/check_v98_103.py`; 2 later remarks. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1192,7 +1192,7 @@ Check: check note, `psi_star/v103/check_v98_103.py`; 1 later remark. In the cons
 
 ### v103. addendum v103 (an attempt at a proof of Observation M11, without success; a new structure found on the way: for k = 2 the negative halves are theta quotients of modulus 35 times the two negative halves of k = 1, plus a remainder)
 
-Check: check note, `psi_star/v103/check_v98_103.py`; 1 later remark. In the consolidated documents: no.
+Check: check note, `psi_star/v103/check_v98_103.py`; 1 later remark. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1200,7 +1200,7 @@ Check: check note, `psi_star/v103/check_v98_103.py`; 1 later remark. In the cons
 
 ### v104. addendum v104 (for k = 2 the rule of v101 collapses to single sums over the lattice values of k = 1, with Rogers' four series as coefficients; the coefficients 𝒜\*, ℬ\* of v103 are these series times characters of the minimal model M(5,7))
 
-Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: no.
+Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1212,7 +1212,7 @@ Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the con
 
 ### v105. addendum v105 (an attempt at Observation M11 for k = 2, without a proof; found on the way: two q-series for every component of the vector of Bringmann, Lovejoy and Rolen, and the rule of v101 gives the negative halves of all of them)
 
-Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: no.
+Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1226,7 +1226,7 @@ Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the con
 
 ### v106. addendum v106 (Observation M14 of v103 is true: the eight theta identities of v104, by the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰; the same for the components with α = 3)
 
-Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: no.
+Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1236,7 +1236,7 @@ Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the con
 
 ### v107. addendum v107 (Schur's polynomial identities and Rogers' four identities proved in the notes, by Pascal's rule; Theorems 112 and 115 to 117 no longer rest on identities quoted from memory)
 
-Check: check note, `psi_star/v107/check_v107.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v107/check_v107.py`. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1246,7 +1246,7 @@ Check: check note, `psi_star/v107/check_v107.py`. In the consolidated documents:
 
 ### v108. addendum v108 (the consistency test for the period route to M11 at k = 2: the matrix of theta quotients intertwines the transformation matrices of k = 1 and k = 2; what remains is one relation for the six remainders)
 
-Check: check note, `psi_star/v108/check_v108.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v108/check_v108.py`. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1255,7 +1255,7 @@ Check: check note, `psi_star/v108/check_v108.py`. In the consolidated documents:
 
 ### v109. addendum v109 (a first step towards the relation (†) of v108: the test proposed there carries no information; the kernel function ω of k = 2 has a modular double, a Faddeev integral that factorises into its even and odd parts at the two nomes)
 
-Check: **not yet checked**. In the consolidated documents: no.
+Check: **not yet checked**. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|

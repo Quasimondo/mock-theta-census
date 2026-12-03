@@ -26,6 +26,7 @@ which contains Ramanujan's fifth-order mock theta functions ψ₁, ψ₀ (y = �
 |---|---|
 | The theorems on the family, in logical order, with one statement of the results, a map of the proofs and where a referee should look | [`docs/zfamily-theorems-v1.md`](docs/zfamily-theorems-v1.md) |
 | The case z = −1 in full (ψ₁\*, ψ₀\*: exact formulas, Borel summability, laws at roots of unity), and the shared tools | [`docs/psi-star-theorems-v1.md`](docs/psi-star-theorems-v1.md) |
+| The Maass forms of Bringmann, Lovejoy and Rolen: two q-series for every component (proved), a conjecture for the negative coefficients (76 identities verified), and what is proved towards it for k = 2 | [`docs/blr-components-theorems-v1.md`](docs/blr-components-theorems-v1.md) |
 | The partition result, for outside readers | [`docs/odd-even-partitions-note-v4.md`](docs/odd-even-partitions-note-v4.md) |
 | How it relates to other work (GGMW; dual false theta functions; 3d modularity; odd-even partitions and the Lost Notebook) | [Related work](#related-work), [`docs/related-ggmw.md`](docs/related-ggmw.md), [`docs/related-dual-false-theta.md`](docs/related-dual-false-theta.md), [`docs/related-arithmetic.md`](docs/related-arithmetic.md) |
 | Formulas to copy (LaTeX, Unicode, plain text, Mathematica) | [`docs/formulas.md`](docs/formulas.md) |
@@ -48,6 +49,7 @@ A running account for a fresh session (one paragraph per addendum, a status tabl
 - **The main document** is [`docs/zfamily-theorems-v1.md`](docs/zfamily-theorems-v1.md). It has the results for the whole family in one notation (§0.0 in brief, §0.2 the statements), the map of the proofs and the places most in need of checking (§0.6).
 - **Its parts.** Parts 1–7 are the exact formula, the state integrals, the volume rule and z = 1; Part 8 has remarks and two complements (what kind of object f\* is, v28; the Casoratians, v29). Then come the matrix and Γ₀(2) (Part 9), two Jacobi variables and SL₂(ℤ) (Part 10), the other side of the real axis (Part 11, half of the document, in seven sections 11.1–11.7 from the uniqueness below the axis to the cusp 1), the single sum (Part 12) and the partitions (Part 13).
 - **The case z = −1** is in [`docs/psi-star-theorems-v1.md`](docs/psi-star-theorems-v1.md), in the same format.
+- **The Maass forms of Bringmann, Lovejoy and Rolen** (addenda v104–v109, with the definitions of v101 and v103) are in [`docs/blr-components-theorems-v1.md`](docs/blr-components-theorems-v1.md), in the same format: Theorems 111–119 with one chain of dependencies, the conjecture (Observations M11, M15) stated as a conjecture, and the one relation (†) that is missing for k = 2. Its §0.4 lists where to look first. The addenda v85–v103 on the member y = q, which it continues, are not consolidated.
 - **Questions a strict referee would ask,** with where the project stands on each, which parts are conceded, and a proposed minimal core (the exact layer) for a human check: [`docs/referee-questions-v1.md`](docs/referee-questions-v1.md).
 - **Stress tests.** The addenda through v86 were attacked numerically in eleven adversarial rounds (the fourth and sixth in two parts; with gaps, below), each inequality and identity on its full stated domain with independent code. No claim was violated in rounds 1 to 4b, 6, 6b, 7, 8, 9 and 10. In round 5 one numerical claim of v48 failed (see below). Round 6b tested the sign twist below the axis (v57–v66) end to end, with N and M from its own quadratures, independent of Theorems 20, 37, 38, at 33 points including |Re τ| up to 8 and Im τ down to −0.01; and Theorems 37, 38 at the edges of their domains. The reports give the implicit constants and list missing hypotheses and wording gaps.
   - Round 1, [`docs/psi-star-stress-test-v1.md`](docs/psi-star-stress-test-v1.md): addenda v2–v21. Its findings are corrected in `docs/addendum-v26.md`.
@@ -300,7 +302,7 @@ Questions these papers raise for the project, the first being whether that cross
 | `psi_star/stress12b/` | The stress test, round 12b: M6 at −1 and i, the rest of M4, Theorem 33 near the negative axis, Lemma P5 (ii), v74's b_k exact and its Borel singularity, v86 §3 Remark 1 |
 | `psi_star/stress6b/` | The stress test, round 6b (v55–v66): the sign twist below the axis with own N, M; Theorem 39 and (L); Theorems 37, 38 at the edges; `README.md`, `run_log.txt` |
 | `psi_star/stress4/` | The stress test, round 4 (v34–v45): one script per block (Y′, 26/27, 28, W2/29, C/30, X, H, P2, P3), `README.md`, `run_log.txt` |
-| `psi_star/theorems/` | Sources of the two consolidated documents: for `docs/psi-star-theorems-v1.md` the hand-written overview (`overview.md`) and the script that appends the proofs from the addenda (`assemble.py`); for `docs/zfamily-theorems-v1.md` likewise `overview_zfamily.md` and `assemble_zfamily.py` |
+| `psi_star/theorems/` | Sources of the three consolidated documents: for `docs/psi-star-theorems-v1.md` the hand-written overview (`overview.md`) and the script that appends the proofs from the addenda (`assemble.py`); for `docs/zfamily-theorems-v1.md` likewise `overview_zfamily.md` and `assemble_zfamily.py`; for `docs/blr-components-theorems-v1.md` likewise `overview_blr.md` and `assemble_blr.py` |
 | `psi_star/formulas_check.py` | Checks every equivalent form in `docs/formulas.md` to 50 digits |
 | `psi_star/s12_odd_limits.py` | Radial limits of ψ₁\*, ψ₀\* at odd-order roots vs. the closed form (first period)/3 |
 | `psi_star/v29/` | Scripts of `docs/addendum-v29.md` (the Casoratians on the q-side and on the dual side) |
@@ -420,6 +422,7 @@ Questions these papers raise for the project, the first being whether that cross
   - `psi-star-handoff.md`: running account of the ψ\* work for a fresh session: one paragraph per addendum, a status table, notation, numerical methods; updated in place
   - `zfamily-theorems-v1.md`: the main document: the theorems on the family 𝔉(z, y; q) and their proofs in one place (Parts 1–13, from addenda v18–v84, v87 and v88), for referees
   - `psi-star-theorems-v1.md`: the same for the case z = −1 (ψ₁\*, ψ₀\*), with the tools the family shares
+  - `blr-components-theorems-v1.md`: the same for the Maass forms of Bringmann, Lovejoy and Rolen (Parts 1–7, from addenda v101, v103–v109): two q-series for every component, the conjecture for the negative coefficients, the results for k = 2
   - `odd-even-partitions-note-v4.md`: standalone note for outside readers: the three conjectures on OE(n) (the parity term, the theta-weighted sums, the sum over all roots of unity with dual terms), the exact formula at q = 1, evidence, status, relation to the literature (`-v2.md` and `-v3.md` are previous versions, kept because the stress-test briefs and reports refer to them)
   - `formulas.md`: every formula in LaTeX, Unicode, plain text and Mathematica, with equivalent forms and coefficients
 - **Census and first findings**
@@ -740,6 +743,7 @@ cd ../v37 && python3 check_v37.py                # independent spot check: Lemma
 cd ../v34 && python3 check_v34_36.py && python3 ../v35/check_v35_coeffs.py   # independent check of v34–v36 (7 minutes)
 cd ../theorems && python3 assemble.py --check     # docs/psi-star-theorems-v1.md is current with the addenda
 python3 assemble_zfamily.py --check               # docs/zfamily-theorems-v1.md likewise
+python3 assemble_blr.py --check                   # docs/blr-components-theorems-v1.md likewise
 cd ../resurgence && python3 stokes_vs_tmin.py 400 2 && python3 stokes_products.py   # Stokes series of ψ₁* against T_min
 python3 index_bilinear.py                         # the T_min index as a Gram matrix of the blocks (2 minutes)
 ```

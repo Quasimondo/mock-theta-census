@@ -593,6 +593,12 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - M17: ∫_CΦ_b(y)e^{−πiy²/2+2πiuy}dy = −ib·e^{−πic_b²/2+2πiuc_b}((q)∞/(q̃)∞)[EẼ + EÕ + OẼ − OÕ], Y = iq^{1/4}e^{−2πub}, Ỹ = −iq̃^{1/4}e^{−2πu/b}; Res Φ_b at c_b + i(mb+n/b) = −(b/2π)(q)∞/(q̃)∞·(−1)ⁿq̃^{n(n+1)/2}/((q)_m(q̃)_n); contour: two rays at angles π − π/7 and π/7 from 0; Φ_b from `psi_star/v25/fad.py` conventions (product formula).
 - P89: H_n(2,1;0;q) = E(r)E(−q^{n+1}) + O(r)O(−q^{n+1}); q^{1/4}H_n(2,2;0;q) = O(1)E(−q^{n+1}) + E(1)O(−q^{n+1}).
 - Idea not carried out: Λ on non-integer powers Y^{−iy/b} = the family of k = 1 off the lattice (v86: three solutions below the axis); then R = ∫Φ_b e^{−πiy²/2}·(family) and the law of the family gives a 2D state integral. Also seen: Theorem 110's integrand is (Jacobi form of index 1)/(t;Q)∞ and 1/(t;Q)∞ = 1/(Φ_b(y)(t̃;Q̃)∞).
+
+**Housekeeping (3 Dec 2026, Claude Fable 5.2): a third consolidated document, `docs/blr-components-theorems-v1.md`.** At Mario's request ("consolidate first"), before any further attempt at (†).
+
+- Built by `psi_star/theorems/assemble_blr.py` from `overview_blr.md` (§0, hand-written) and the unchanged text of v101 §1, v103 §1, v104–v109 in seven parts: 1 the rule and the split; 2 Theorem 113, Corollary 9, M15 (all k); 3 the collapse (Theorem 111, P83, (★)); 4 the classical identities (v107); 5 the characters of M(5,7) (v104 §3–§4, v105 §3); 6 the theta series (v106); 7 Theorem 119, (†), and what was tried (v108, v105 §4–§6, v109). No text of the addenda changed, no new numbered statement.
+- §0 writes everything with rule(S) and 𝒩^± (so T_{2,ℓ} = −𝒩⁻_{(5,β)}, R = rule(F₁), R^{(3)} = rule(F₃)); it states M11 and M15 as one conjecture, with k = 1 as a theorem: rule(B₃) = u₀, rule(A₁) = −Q⁻¹u₋₁, rule(A₃) = −u₀, rule(B₁) = u₀ + u₁ = 1 + Q⁻¹u₋₁ (three-term relation), which are the four formulas of M15 by Theorem 103 of v96. This k = 1 remark is new in the overview (two lines; not in an addendum).
+- `status_table.py` now reads the third document (column "In the consolidated documents": BLR). After editing v101, v103–v109 or `overview_blr.md` run `python3 psi_star/theorems/assemble_blr.py` and `--check` as well.
 - Next free numbers: addendum v110, Theorem 120, Lemma P90, Observation M18, Corollary 10.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
