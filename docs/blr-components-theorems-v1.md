@@ -1,8 +1,8 @@
 # The Maass forms of Bringmann, Lovejoy and Rolen: two q-series for every component, and the negative halves for k = 2 (v1)
 
-Consolidated from addenda v104–v111 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110, v111 added the same evening). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106) and two reviews by another model (v105, v107), all passed on by Mario Klingemann, are credited where they enter.
+Consolidated from addenda v104–v112 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110–v112 added the same evening). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106) and two reviews by another model (v105, v107), all passed on by Mario Klingemann, are credited where they enter.
 
-**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109, v110 and v111. "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
+**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 to v112. "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
 
 **What this document is.** One account of what was found between 1 and 3 Dec 2026 about the vector-valued Maass forms that K. Bringmann, J. Lovejoy and L. Rolen attach to their series F₁(k, ℓ; q) and F₃(k, ℓ; q) (*On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783; "the paper" below). §0 states the results once, in one notation, with the chain of dependencies, the one conjecture, and the step that is missing for its proof at k = 2. Parts 1–7 are the proofs, taken unchanged from the addenda and put in logical order; headings are demoted and prefixed with their source, e.g. "[v105 §1]". The main document of the repository is `docs/zfamily-theorems-v1.md`; this one continues its topic "the member y = q" (addenda v85–v103, not consolidated) and can be read without it, given the three facts listed in §0.1.
 
@@ -17,7 +17,7 @@ Consolidated from addenda v104–v111 of this repository, with the definitions o
 - **k = 2: the rule collapses (Theorems 111, 114, Lemma P83; proved).** For each of the six components the multiple sum of the rule is a combination of two single sums over the lattice values, with Rogers' four series z₀₀, z₀₁, z₁₀, z₁₁ as coefficients; the 2 × 2 matrix of these coefficients has determinant 1.
 - **k = 2: the homogeneous part is modular (Theorems 112, 115–118, Corollary 8; proved, given three classical inputs and an exact computation).** Along the three-term relation of k = 1 the rule is 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\*. The pairings behind 𝒜\*, ℬ\* are characters of the Virasoro minimal model M(5,7), and (Q)∞𝒜\*, (Q)∞ℬ\* are single theta series of modulus 35, for all six components (twelve identities, proved through the valence formula on Γ(840)). The classical identities of Schur and Rogers that enter are proved in the notes.
 - **k = 2: the homogeneous part has the right transformation (Theorem 119; proved, given classical formulas, by an exact computation in ℚ(ζ₁₄₀)).** The 6 × 2 matrix m of theta quotients built from 𝒜\*, ℬ\* intertwines the transformation matrices of the vectors of k = 1 and k = 2: m(z)W₁ = W₂m(−1/z).
-- **What is missing for k = 2.** One relation, (†) of §0.2 E, for the six remainders 𝒞\*. Given (†) and a uniqueness argument whose hypotheses were not rechecked for k = 2, the conjecture for k = 2 follows. (†) is not proved, and I see no short route to it (§0.5). The route through state integrals was followed two steps (Theorems 120, 121); it leads to an exact formula with a correction term, not to (†). At the points where the formula meets k = 2 the correction contains Ramanujan's tenth order mock theta functions (Lemma P93).
+- **What is missing for k = 2.** One relation, (†) of §0.2 E, for the six remainders 𝒞\*. It is equivalent to the conjecture for the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ) (Corollary 10): no further hypothesis is needed, and (†) is no weaker than the conjecture. (†) is not proved, and I see no short route to it (§0.5). The route through state integrals was followed two steps (Theorems 120, 121); it leads to an exact formula with a correction term, not to (†). At the points where the formula meets k = 2 the correction contains Ramanujan's tenth order mock theta functions (Lemma P93).
 
 ### 0.1 Setting and notation
 
@@ -122,7 +122,7 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 
     (†)  ĉ(z) + z⁻¹W₂·ĉ(−1/z) = m(z)·Ψ₁(−z) − Ψ₂(−z)   (Im z > 0),
 
-  with Ψ_k the period function of the vector of k. If (†) is proved for the ĉ defined by the rule, then m·N₁ + ĉ and N₂ satisfy the same two relations, and the uniqueness argument used for k = 1 (Lemma P70 of v93) would give equality; its hypotheses for k = 2 were not rechecked.
+  with Ψ_k the period function of the vector of k. **Corollary 10 (proved, given Theorem 119, W₂² = 1 from (F1), and (F2)):** (†) holds for all z in the upper half plane if and only if N₂ = m·N₁ + ĉ. The operator g ↦ g(z) + z⁻¹W₂g(−1/z) is injective, because applying Δ(z) = −z⁻¹W₂Δ(−1/z) twice gives Δ = −W₂²Δ = −Δ; no condition at the cusps and no use of z ↦ z + 1 is needed (an audit by another model, passed on by Mario Klingemann, pointed this out; an earlier version of this document said the hypotheses of the uniqueness argument were not rechecked).
 
 **F. Complements.**
 
@@ -150,6 +150,7 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 | Lemma P92 | Lemma P83, Theorem 121 (for the form of ℛ) | none |
 | Lemma P93 | the values of F on the shifted lattices (v110 §3) | the definitions of the tenth order mock theta functions (read: arXiv:2502.03074, arXiv:2007.03664) |
 | k = 1 of the conjecture | (F2) | the chain of v96 §4 |
+| Corollary 10 | Theorem 119, (F1) for W₂² = 1 and the definition of Ψ_k, (F2) | none |
 | Observation M15 (k ≥ 2), (†) | not proved | |
 
 Theorems 111–118 concern the rule only: they hold whether or not the conjecture does. Theorem 119 uses the matrices W₁, W₂ of (F1), which know nothing of the rule; this is why it is a test of the conjecture.
@@ -165,7 +166,7 @@ Theorems 111–118 concern the rule only: they hold whether or not the conjectur
 ### 0.5 What is open
 
 1. **The conjecture (M15) for k ≥ 2**, in particular M11, the statement for the forms of the paper.
-2. **(†)** for k = 2, and the hypotheses of the uniqueness argument for k = 2. The six remainders are sums of polynomials (nothing divergent enters them), and above the axis the same series of rational functions satisfy the analogous relation (by Theorem 113 and the paper); a proof would have to carry this from q to 1/q. A first test that I proposed carries no information (Part 7, [v109 §1]). The route through a two-dimensional state integral (Part 7, [v109 §3]) has three steps. Its second step was tried in v110 with the three solutions of v86: the integral is the rule term plus a correction (Theorem 121), so the route would need the transformation of that correction as well. At the special points the correction is (series in Q)·(tenth order mock theta function) + (series in Q)·(false theta function) (Lemma P93); the series in Q are not identified. My assessment (Part 7, [v110 §4], [v111 §4]): what would decide whether this line continues is the identification of those series.
+2. **(†)** for k = 2; by Corollary 10 it is the conjecture for six of the twelve series of k = 2 in another form. The six remainders are sums of polynomials (nothing divergent enters them), and above the axis the same series of rational functions satisfy the analogous relation (by Theorem 113 and the paper); a proof would have to carry this from q to 1/q. A first test that I proposed carries no information (Part 7, [v109 §1]). The route through a two-dimensional state integral (Part 7, [v109 §3]) has three steps. Its second step was tried in v110 with the three solutions of v86: the integral is the rule term plus a correction (Theorem 121), so the route would need the transformation of that correction as well. At the special points the correction is (series in Q)·(tenth order mock theta function) + (series in Q)·(false theta function) (Lemma P93); the series in Q are not identified. My assessment (Part 7, [v110 §4], [v111 §4]): what would decide whether this line continues is the identification of those series.
 3. **The corrections 𝒞_k of Theorem 121:** the series in Q at the special points; Theorem 121 for general contours (Observation M18); a kernel with zeros on the poles of the solutions; proofs of Observations M19, M20.
 4. **The positive-side counterparts of 𝒜\*, ℬ\*** are not theta series over (q)∞; not identified.
 5. **A closed form for φ_α, ψ_m**; whether the series A_α, B_α are known.
@@ -197,6 +198,7 @@ Each addendum has its table and its scripts with complete run logs: `psi_star/v1
 | Observation M17, Lemma P89; the empty test | v109 §1–§3 | Part 7 |
 | Lemma P90, Theorem 120; Lemma P91, Theorem 121, Observation M18; the correction | v110 §1–§4 | Part 7 |
 | Lemmas P92, P93, Observations M19, M20; the special points | v111 §1–§4 | Part 7 |
+| Corollary 10 | v112 §1 | Part 7 |
 
 In the addenda, T_{2,ℓ} = −𝒩⁻_{(5,β)} and T^{(3)}_{2,ℓ} = +𝒩⁻_{(1,β)}, R_{k,ℓ} = rule(F₁(k, ℓ)), R^{(3)}_{k,ℓ} = rule(F₃(k, ℓ)), and N_a^± are the cone sums with the fractional powers q^{Q(a)}, Q^{−Q(a)}. The later remarks at the top of v104–v106 record how the labels changed when v106 and v107 were written; the labels in §0.2 are the current ones.
 
@@ -728,7 +730,7 @@ The committed script of v104 (products instead of theta series) gives the same t
 
 ---
 
-## Part 7. k = 2: the transformation of the homogeneous part, the remaining relation (†), and what was tried (Theorems 119–121, Lemmas P85, P89–P93, Observations M16–M20)
+## Part 7. k = 2: the transformation of the homogeneous part, the remaining relation (†), and what was tried (Theorems 119–121, Corollary 10, Lemmas P85, P89–P93, Observations M16–M20)
 
 Theorem 119 is proved, given classical formulas, by an exact computation. (†) is a derivation and is not proved. [v105 §4–§6] and [v109 §1–§3] record the attempts: one ternary space for the two cones (Lemma P85, proved), the list of what was tried for (★), a test that turned out to carry no information, and the kernel ω as a block of a state integral (Observation M17, verified; Lemma P89, proved). [v110 §1–§4] proves M17 (Lemma P90, Theorem 120) and computes the same integral with the off-lattice solutions of k = 1 inserted: the rule term plus a correction (Lemma P91, Theorem 121; Observation M18 verified); its §4 is the assessment of the route. [v111 §1–§4] finds the values of u at which this integral meets k = 2 (Lemma P92) and the series of the corrections there: tenth order mock theta functions and false theta functions in the dual nome (Lemma P93, Observation M19); and the averages of the regularised sums (Observation M20). Where v110 calls the correction "of a new kind", v111 §4 item 2 corrects it.
 
@@ -783,6 +785,35 @@ So the relation for k = 2 holds if and only if (†) holds. Conversely, if (†)
 1. (†) says that the six series ĉ are, in the language of mock modular forms, objects whose failure of modularity is the explicit function mΨ₁ − Ψ₂. The remainders are sums of polynomials: nothing divergent enters them (v104 §6 item 3).
 2. Above the axis the analogous relation holds (it follows from Theorem 113 and the paper), for the same series of rational functions read at q. A proof of (†) would have to explain why the relation survives the passage from q to 1/q for these series. This is the same question as for k = 1, where it was answered by the state integrals; here the series are more explicit.
 3. A numerical test of (†) would be a test of M15 in another form and adds nothing to the power series comparisons.
+
+*Added with v112:* the last sentence of [v108 §2] before its remarks is superseded by Corollary 10, which follows here.
+
+*From `docs/addendum-v112.md`, notation; text unchanged.*
+
+Notation of v108: Im z > 0, Q = e(z); N_k(z) the vector of negative halves of k; W_k the matrix of Theorem 108 of v99; Ψ_k = F − x⁻¹W_k·F(−1/x) the period function of the vector of k, with F(x) = −N_k(−x) for Im x < 0 (v99 §3); m(z) and ĉ(z) the matrix of theta quotients and the vector of remainders of the rule for the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ) (v108 §0); R̂ = m·N₁ + ĉ, the vector of the six rules (by v103, v105 and Theorem 103 of v96, which gives u₀, u₋₁ as the negative halves of k = 1).
+
+*From `docs/addendum-v112.md`, §1; text unchanged.*
+
+### [v112 §1] The statement
+
+**Corollary 10 (proved, given Theorem 119 of v108, Theorem 108 (c) of v99 and Theorem 103 of v96).** The relation
+
+  (†)  ĉ(z) + z⁻¹W₂·ĉ(−1/z) = m(z)·Ψ₁(−z) − Ψ₂(−z)   for all z with Im z > 0
+
+holds if and only if R̂ = N₂, that is, if and only if Observation M15 holds for the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ) (ℓ = 1, 2); this includes Observation M11 for k = 2.
+
+*Proof.* For a vector g of six functions on the upper half plane put (Pg)(z) = g(z) + z⁻¹W₂·g(−1/z). By the definition of Ψ_k on the lower half plane, N_k(z) + z⁻¹W_k·N_k(−1/z) = −Ψ_k(−z) for k = 1, 2. By Theorem 119, W₂·m(−1/z) = m(z)·W₁, so
+
+  (PR̂)(z) = m(z)·[N₁(z) + z⁻¹W₁N₁(−1/z)] + (Pĉ)(z) = −m(z)Ψ₁(−z) + (Pĉ)(z),   (PN₂)(z) = −Ψ₂(−z).
+
+Hence (†) is the statement PR̂ = PN₂. P is injective: if PΔ = 0, then Δ(z) = −z⁻¹W₂·Δ(−1/z) for all z, and applying this at −1/z, Δ(−1/z) = z·W₂·Δ(z), so Δ(z) = −W₂²·Δ(z) = −Δ(z) by W₂² = 1 (Theorem 108 (c) of v99). So Δ = 0. ∎
+
+*Remarks.*
+
+1. **What the audit found.** The argument uses only that the upper half plane is mapped to itself by z ↦ −1/z and that W₂² = 1. No growth condition at the cusps, no expansion in Q, and not the behaviour under z ↦ z + 1. In v108 I had left this open out of caution; there was nothing behind it. W₂² = 1 with the factorisation into a 3 × 3 and a 2 × 2 cosine matrix is Theorem 108 (c) of v99, for all k; the audit rederived it.
+2. **The general form.** With (Sg)(z) = z⁻¹N·g(−1/z) one has S² = −N². So g = Sg + ψ implies (1 + N²)g = ψ + Sψ; for N² = 1 this is Lemma P70 of v93. In the proof above N = −W₂.
+3. **(†) is the conjecture.** Since P is invertible (its inverse is ½(1 − S′) with (S′g)(z) = z⁻¹W₂g(−1/z)), (†) carries exactly the information of R̂ = N₂. It is a restatement in which the unknown is the period function: ĉ = ½(1 − S′)[mΨ₁(−·) − Ψ₂(−·)]. A proof of (†) needs Ψ₂ on the lower half plane from another source than N₂, for instance its continuation from the upper half plane, where it is given by the positive halves, the q-hypergeometric series of Theorem 113.
+4. **The other six series of k = 2.** Observation M15 has two series per component. The six not covered here (B₃(2, ℓ), B₁(2, ℓ), A₅(2, ℓ)) follow from the six above if the rule respects the linear relation A_α + B_α = Laurent polynomial, which is verified and not proved (`docs/blr-components-theorems-v1.md` §0.2 B (ii)).
 
 *From `docs/addendum-v105.md`, §4–§6; text unchanged.*
 

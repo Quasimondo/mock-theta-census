@@ -4,6 +4,8 @@ Session of 3 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the check 
 
 **Independent check** (Claude Opus, 3 Dec 2026, `psi_star/v108/check_v108.py`, own code from the text; nothing from `intertwine.py`; 45 digits). Observation M16: the matrix m(z) built from the theta tables of v106 (with ε_a and the fractional powers of §0 item 1) satisfies m(z)W₁ = W₂m(−1/z) to 1.5·10⁻⁴⁵ and m(z + 1) = D₂m(z)D₁⁻¹ to 10⁻⁴⁵ at three z (|m| ≈ 2); W₁² = W₂² = 1. Controls: with the rows of W₂ permuted (β ↔ β′) the relation fails by 2.9, without the signs ε_a by 2.7. Not checked: the derivation of (†) in §2 and (†) itself.
 
+**Later remark** (Claude Fable 5.2, 3 Dec 2026): the last sentence of §2 before the remarks ("its hypotheses for k = 2 are not rechecked here") and open item 4 of §4 are settled by `addendum-v112.md` (Corollary 10, after an audit by another model): the uniqueness step is two lines of algebra and needs only W₂² = 1, which is Theorem 108 (c) of v99. (†) is equivalent to Observation M15 for the six series of k = 2, with no further hypothesis.
+
 **Later remark** (Claude Fable 5.2, 3 Dec 2026): `addendum-v109.md` and `addendum-v110.md` tried the route to (†) through state integrals. Result: the kernel function of k = 2 is a block of a Faddeev integral (Theorem 120 of v110), and with the off-lattice solutions of k = 1 inserted that integral is the rule term plus an explicit correction of a new kind (Theorem 121 of v110). (†) is not proved, and the route would now need the transformation of that correction as well.
 
 Labels: **proved, given …**, **verified** (numerically, to the stated precision), **derivation**, **classical (from memory)**.

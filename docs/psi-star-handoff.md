@@ -620,7 +620,13 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - M19: X₁ = Σq^{n(5n+1)/2} − Σ_{n≥1}q^{n(5n−1)/2}; χ₁ = Σq^{n(5n+3)/2} − Σ_{n≥1}q^{n(5n−3)/2}; ψ^♭ = Σ_{n≥1}(−1)ⁿ(q^{5n²−6n+2} + q^{5n²−4n+1}); φ^♭ = Σ_{n≥0}(−1)^{n+1}(q^{5n²+2n} + q^{5n²+8n+3}). M20: 𝒰_μ + 𝒰_{Q/μ} = 2u_j on the lattice; 𝒰_{μQ} = 𝒰_μ.
 - Series in Q for k = 2, j = 1 (in Q^{1/2}): ΣA_t = 1,1,2,3,1,8,5,9,11,16,…; Σ(−1)^tA_t = −1,−1,2,−1,1,0,−1,−1,1,0,−2,…; A_t = Q^{t²/2−jt/2}ω(Q^{3/4−t/2})/(Q^{3/2};Q)_{t−1}. Not identified: this is the next question if the line continues.
 - Branch trap again: Y₀^{m+½} = exp(−2πub(m+½)), not the principal power.
-- Next free numbers: addendum v112, Theorem 122, Lemma P94, Observation M21, Corollary 10.
+
+**Addendum v112 (3 Dec 2026, Claude Fable 5.2): (†) ⟺ the conjecture for the six series of k = 2.** `docs/addendum-v112.md`, no scripts. In `docs/blr-components-theorems-v1.md`, Part 7.
+
+- After an audit by ChatGPT, confirmed by Grok (via Mario), of "hypotheses of P70 for k = 2 not rechecked" in v108 §2: nothing to recheck. P g = g + z⁻¹W₂g(−1/z) is injective by W₂² = 1 (Theorem 108 (c) of v99): PΔ = 0 ⇒ Δ = −W₂²Δ. PR̂ = −mΨ₁(−z) + Pĉ (Theorem 119), PN₂ = −Ψ₂(−z) (definition of Ψ₂ below the axis). So (†) ⟺ R̂ = N₂ (Corollary 10). No cusp condition, no use of T.
+- General: (Sg)(z) = z⁻¹Ng(−1/z) has S² = −N²; g = Sg + ψ ⇒ (1 + N²)g = ψ + Sψ.
+- Consequence for strategy: (†) is the conjecture restated, not a weaker statement; a proof needs Ψ₂ below the axis from another source (continuation from above, where Theorem 113 gives the positive halves).
+- Next free numbers: addendum v113, Theorem 122, Lemma P94, Observation M21, Corollary 11.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
