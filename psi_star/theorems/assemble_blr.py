@@ -1,6 +1,6 @@
 """Builds docs/blr-components-theorems-v1.md: the hand-written overview (overview_blr.md, section 0) followed by the
 proofs for the Maass forms of Bringmann, Lovejoy and Rolen (two q-series for every component; the negative halves
-for k = 2), taken unchanged from docs/addendum-v101.md, -v103 ... -v109 in logical order. Same conventions as
+for k = 2), taken unchanged from docs/addendum-v101.md, -v103 ... -v110 in logical order. Same conventions as
 assemble.py and assemble_zfamily.py: headings of the inherited sections are demoted by one level and prefixed with
 their source, e.g. "[v105 §1]"; an entry ("note", text) puts a paragraph between two blocks.
 Usage (from anywhere):  python3 psi_star/theorems/assemble_blr.py            writes docs/blr-components-theorems-v1.md
@@ -51,11 +51,12 @@ part("Part 5. k = 2: the pairings are characters of M(5,7) (Lemmas P82, P84, The
 part("Part 6. k = 2: the coefficients are theta series of modulus 35 (Lemma P86, Theorems 116, 117)",
      "Proved, given the theorem on theta series of lattice cosets, Serre's valence formula and the exact computation of [v106 §3]. Where the text uses Rogers' identities and the quintuple product identity to write (Q)∞z as T_a, Theorem 118 of Part 4 gives this directly.",
      [(106, "notation", r"^Notation of v103, v104", r"^---"), (106, "§1–§3", r"^## 1\. ", r"^## 4\. ")])
-part("Part 7. k = 2: the transformation of the homogeneous part, the remaining relation (†), and what was tried (Theorem 119, Lemmas P85, P89, Observations M16, M17)",
-     "Theorem 119 is proved, given classical formulas, by an exact computation. (†) is a derivation and is not proved. [v105 §4–§6] and [v109 §1–§3] record the attempts: one ternary space for the two cones (Lemma P85, proved), the list of what was tried for (★), a test that turned out to carry no information, and the kernel ω as a block of a state integral (Observation M17, verified; Lemma P89, proved).",
+part("Part 7. k = 2: the transformation of the homogeneous part, the remaining relation (†), and what was tried (Theorems 119–121, Lemmas P85, P89–P91, Observations M16–M18)",
+     "Theorem 119 is proved, given classical formulas, by an exact computation. (†) is a derivation and is not proved. [v105 §4–§6] and [v109 §1–§3] record the attempts: one ternary space for the two cones (Lemma P85, proved), the list of what was tried for (★), a test that turned out to carry no information, and the kernel ω as a block of a state integral (Observation M17, verified; Lemma P89, proved). [v110 §1–§4] proves M17 (Lemma P90, Theorem 120) and computes the same integral with the off-lattice solutions of k = 1 inserted: the rule term plus a correction (Lemma P91, Theorem 121; Observation M18 verified); its §4 is the assessment of the route.",
      [(108, "notation", r"^Notation\. z in the upper", r"^---"), (108, "§1–§2", r"^## 1\. ", r"^## 3\. "),
       (105, "§4–§6", r"^## 4\. ", r"^## 7\. "),
-      (109, "notation", r"^Notation\. ω\(Y; q\)", r"^---"), (109, "§1–§3", r"^## 1\. ", r"^## 4\. ")])
+      (109, "notation", r"^Notation\. ω\(Y; q\)", r"^---"), (109, "§1–§3", r"^## 1\. ", r"^## 4\. "),
+      (110, "notation", r"^Notation\. Im x > 0, b = √x", r"^---"), (110, "§1–§4", r"^## 1\. ", r"^## 5\. ")])
 out = "\n".join(parts).rstrip() + "\n"
 if "--check" in sys.argv:
     same = os.path.exists(OUT) and open(OUT, encoding="utf-8").read() == out

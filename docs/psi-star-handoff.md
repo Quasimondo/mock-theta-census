@@ -599,7 +599,18 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Built by `psi_star/theorems/assemble_blr.py` from `overview_blr.md` (§0, hand-written) and the unchanged text of v101 §1, v103 §1, v104–v109 in seven parts: 1 the rule and the split; 2 Theorem 113, Corollary 9, M15 (all k); 3 the collapse (Theorem 111, P83, (★)); 4 the classical identities (v107); 5 the characters of M(5,7) (v104 §3–§4, v105 §3); 6 the theta series (v106); 7 Theorem 119, (†), and what was tried (v108, v105 §4–§6, v109). No text of the addenda changed, no new numbered statement.
 - §0 writes everything with rule(S) and 𝒩^± (so T_{2,ℓ} = −𝒩⁻_{(5,β)}, R = rule(F₁), R^{(3)} = rule(F₃)); it states M11 and M15 as one conjecture, with k = 1 as a theorem: rule(B₃) = u₀, rule(A₁) = −Q⁻¹u₋₁, rule(A₃) = −u₀, rule(B₁) = u₀ + u₁ = 1 + Q⁻¹u₋₁ (three-term relation), which are the four formulas of M15 by Theorem 103 of v96. This k = 1 remark is new in the overview (two lines; not in an addendum).
 - `status_table.py` now reads the third document (column "In the consolidated documents": BLR). After editing v101, v103–v109 or `overview_blr.md` run `python3 psi_star/theorems/assemble_blr.py` and `--check` as well.
-- Next free numbers: addendum v110, Theorem 120, Lemma P90, Observation M18, Corollary 10.
+
+**Addendum v110 (3 Dec 2026, Claude Fable 5.2): M17 proved; the integral with the off-lattice solutions of k = 1.** `docs/addendum-v110.md`, `psi_star/v110/family.py`, `factor.py`. In `docs/blr-components-theorems-v1.md`, Part 7.
+
+- After a second note by ChatGPT (via Mario): insert the family of v89, v90 into the integral of M17 and let the contour select the continuation. Done for the three solutions Ĝ^{(k)} of v86; the hope is not met.
+- Conventions: Im x > 0, b = √x, β = arg b, Q = e(x), Q̃ = e(−1/x); z(y) = −e^{−2πb(y−c_b)} (so z = −Q^{−m} at c_b + i(mb + n/b)); G_k(y) = Ĝ^{(k)}(z(y)); Γ(δ₁, δ₂) = boundary of the cone y₀ + i(bℝ₊ + ℝ₊/b), y₀ = c_b − i(δ₁b + δ₂/b). Branch trap: half-integer powers of Q must be exp((m+½)·2πix), not Q**(m+½).
+- P90: |(v;q)∞| ≥ δ²|q|^{1/2}(|q|;|q|)∞²exp((log⁺|v|)²/(2 log(1/|q|))), δ = min(1, inf|1 − vqⁿ|); |F| ≤ Cρ⁻²exp(−c₁|y|² + c₂|y|), c₁ = (π/2)min(sin 2ψ, sin 2β, tan β); in the cone the bracket is (1 − cos 2β cos 2t)/(2 sin 2β). Inversion relation Φ_b(y)Φ_b(−y) = Φ_b(0)²e^{πiy²} used outside the cone only.
+- Theorem 120 = M17 (angle range φ < π/2 − β). P91: poles of G_k on c_b + ω_k + Λ, ω = i(b+1/b)/2, ib/2, i/(2b); G_k = u_{−m} on c_b + Λ; |G_k| ≤ C3^{|μ|}/dist. Theorem 121: ∫_Γ F·G_k = ℛ + 𝒞_k for 0 < δ < ½. M18: same for δ = ¾ with all poles in the cone.
+- Res_z Ĝ_d at z = −Q^{1/2−t}/d²: −(Q)∞Q^{1/2}(−1)^tB^{t(t−3)/2}d^{t−1}Hi(Q^{1/4}B^{−t}/d)/j(d;B); Hi(ζ) = ω(−ζQ^{1/2}); k = 3 gets t = m from d = iQ^{1/4} and t = m+1 from d = −iQ^{−1/4}. (C₂) in §0 item 5.
+- Sizes: x = 0.9+0.5i, u = 0.2+0.1i: |ℛ| = 0.0072, |𝒞_k| = 0.0030, 0.0048, 0.0019 (Γ(¼,¼)); 0.44, 0.21, 0.017 (Γ(¾,¾)). One direction d alone is off the lattice values by 0.002–0.07.
+- Evaluation of Ĝ^{(k)}: formulas of v86 for |Q|^{1/2} ≤ |z| < |Q|^{−1/2}, then the equation in its stable direction (up: u(W) = Qu(QW) − (u(Q²W) − 1)/W; down: the equation itself); RR = 18 terms of the Appell–Lerch sums suffice at |Q| ≤ 0.05.
+- Not examined: 𝒰_μ in a general direction on the lattice; a kernel Φ_b(y)/Φ_b(y − ω_k) with zeros on the poles of G_k (no Gaussian left).
+- Next free numbers: addendum v111, Theorem 122, Lemma P92, Observation M19, Corollary 10.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

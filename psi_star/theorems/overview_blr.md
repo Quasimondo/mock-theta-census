@@ -1,8 +1,8 @@
 # The Maass forms of Bringmann, Lovejoy and Rolen: two q-series for every component, and the negative halves for k = 2 (v1)
 
-Consolidated from addenda v104–v109 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106) and two reviews by another model (v105, v107), all passed on by Mario Klingemann, are credited where they enter.
+Consolidated from addenda v104–v110 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110 added the same evening). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106) and two reviews by another model (v105, v107), all passed on by Mario Klingemann, are credited where they enter.
 
-**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109. "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
+**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 and v110. "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
 
 **What this document is.** One account of what was found between 1 and 3 Dec 2026 about the vector-valued Maass forms that K. Bringmann, J. Lovejoy and L. Rolen attach to their series F₁(k, ℓ; q) and F₃(k, ℓ; q) (*On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783; "the paper" below). §0 states the results once, in one notation, with the chain of dependencies, the one conjecture, and the step that is missing for its proof at k = 2. Parts 1–7 are the proofs, taken unchanged from the addenda and put in logical order; headings are demoted and prefixed with their source, e.g. "[v105 §1]". The main document of the repository is `docs/zfamily-theorems-v1.md`; this one continues its topic "the member y = q" (addenda v85–v103, not consolidated) and can be read without it, given the three facts listed in §0.1.
 
@@ -17,7 +17,7 @@ Consolidated from addenda v104–v109 of this repository, with the definitions o
 - **k = 2: the rule collapses (Theorems 111, 114, Lemma P83; proved).** For each of the six components the multiple sum of the rule is a combination of two single sums over the lattice values, with Rogers' four series z₀₀, z₀₁, z₁₀, z₁₁ as coefficients; the 2 × 2 matrix of these coefficients has determinant 1.
 - **k = 2: the homogeneous part is modular (Theorems 112, 115–118, Corollary 8; proved, given three classical inputs and an exact computation).** Along the three-term relation of k = 1 the rule is 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\*. The pairings behind 𝒜\*, ℬ\* are characters of the Virasoro minimal model M(5,7), and (Q)∞𝒜\*, (Q)∞ℬ\* are single theta series of modulus 35, for all six components (twelve identities, proved through the valence formula on Γ(840)). The classical identities of Schur and Rogers that enter are proved in the notes.
 - **k = 2: the homogeneous part has the right transformation (Theorem 119; proved, given classical formulas, by an exact computation in ℚ(ζ₁₄₀)).** The 6 × 2 matrix m of theta quotients built from 𝒜\*, ℬ\* intertwines the transformation matrices of the vectors of k = 1 and k = 2: m(z)W₁ = W₂m(−1/z).
-- **What is missing for k = 2.** One relation, (†) of §0.2 E, for the six remainders 𝒞\*. Given (†) and a uniqueness argument whose hypotheses were not rechecked for k = 2, the conjecture for k = 2 follows. (†) is not proved, and I see no short route to it (§0.5).
+- **What is missing for k = 2.** One relation, (†) of §0.2 E, for the six remainders 𝒞\*. Given (†) and a uniqueness argument whose hypotheses were not rechecked for k = 2, the conjecture for k = 2 follows. (†) is not proved, and I see no short route to it (§0.5). The route through state integrals was followed two steps (Theorems 120, 121); it leads to an exact formula with a correction term of a new kind, not to (†).
 
 ### 0.1 Setting and notation
 
@@ -127,7 +127,8 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 **F. Complements.**
 
 - **Lemma P85 (proved; a computation).** The exponents of the four products in (★)×(Q)∞ are one ternary quadratic form in two coordinate systems: 14M² + 21Y² − 15X² = 6S² + 35Y′² − 21X′², and one wall of the cone of k = 2 is a wall of the cone of k = 1. On the half of the lattice points where both measures are supported they have the same sign (verified on a box).
-- **Observation M17 (verified to 10⁻³⁰; the residue computation is a derivation).** ω is a block of a state integral: ∫_C Φ_b(y)e^{−πiy²/2+2πiuy}dy is an explicit factor times EẼ + EÕ + OẼ − OÕ, with E, O at the nome q and Ẽ, Õ at the dual nome.
+- **Theorem 120 (Observation M17 of v109; proved, given the inversion relation of Faddeev's quantum dilogarithm Φ_b).** ω is a block of a state integral: for Im x > 0, b² = x, Q = e(x), Q̃ = e(−1/x) and all u, ∫ Φ_b(y)e^{−πiy²/2+2πiuy}dy is an explicit factor times EẼ + EÕ + OẼ − OÕ, with E, O the even and odd parts of ω at the nome Q and Ẽ, Õ at the nome Q̃. **Lemma P90 (proved)** is the estimate that closes the contour.
+- **Theorem 121 (proved, given Theorem 87 of v86 and the inversion relation).** Insert one of the three off-lattice solutions Ĝ^{(k)} of the equation of k = 1 (v86; all three take the values u_j on the lattice) at z = −e^{−2πb(y−c_b)}. Then the integral, over the boundary of a cone along the two lattice directions, is the same expression with Λ applied to E and O (the rule term ℛ) plus a correction 𝒞_k: the sum over the poles of the solution inside the cone. **Lemma P91 (proved, given Theorem 87 of v86):** in the plane of y the poles of the three solutions lie on the three half-period shifts of the lattice of poles of Φ_b. Their residues are values of ω (derivation, verified): the function Hi of v85, v86 is ω, which is the function H of Theorem 32 of v42. 𝒞_k is not zero for any k, is as large as ℛ or larger, and changes with the contour (verified; **Observation M18**).
 
 ### 0.3 The chain of dependencies
 
@@ -141,6 +142,8 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 | Lemma P86 | the norm over the cosets of Γ(N) | Serre, *A Course in Arithmetic*, ch. VII §3.1, Theorem 3 (read) |
 | Theorems 116, 117 | Theorems 111, 112, 114, 115, 118, Lemma P86, the computation to Q¹⁸⁵⁰⁰ | the theorem on theta series of lattice cosets (B. Schoeneberg 1939; not read; checked against the statement in arXiv:2512.15334, Theorem 7.2, and tested numerically on Γ(840)) |
 | Theorem 119 | Theorems 116, 117 (they define m), W_k of (F1) | η(−1/z) = √(z/i)·η(z) and Poisson summation for Σ_{M≡c (140)} e(zM²/280) (classical, from memory; both checked to 30 digits) |
+| Lemma P90, Theorem 120 | the residues of Φ_b | the inversion relation Φ_b(y)Φ_b(−y) = Φ_b(0)²e^{πiy²} (classical, from memory; checked to 30 digits) |
+| Lemma P91, Theorem 121 | Lemma P90, Theorem 120 | Theorem 87 of v86 (the three solutions; proved there given three classical properties of Appell–Lerch sums) |
 | k = 1 of the conjecture | (F2) | the chain of v96 §4 |
 | Observation M15 (k ≥ 2), (†) | not proved | |
 
@@ -157,8 +160,8 @@ Theorems 111–118 concern the rule only: they hold whether or not the conjectur
 ### 0.5 What is open
 
 1. **The conjecture (M15) for k ≥ 2**, in particular M11, the statement for the forms of the paper.
-2. **(†)** for k = 2, and the hypotheses of the uniqueness argument for k = 2. The six remainders are sums of polynomials (nothing divergent enters them), and above the axis the same series of rational functions satisfy the analogous relation (by Theorem 113 and the paper); a proof would have to carry this from q to 1/q. A first test that I proposed carries no information (Part 7, [v109 §1]). The route through a two-dimensional state integral (Part 7, [v109 §3]) has three steps, none done; my estimate is that it is of the size of v85–v96, not of a session.
-3. **Closing the contour in Observation M17.**
+2. **(†)** for k = 2, and the hypotheses of the uniqueness argument for k = 2. The six remainders are sums of polynomials (nothing divergent enters them), and above the axis the same series of rational functions satisfy the analogous relation (by Theorem 113 and the paper); a proof would have to carry this from q to 1/q. A first test that I proposed carries no information (Part 7, [v109 §1]). The route through a two-dimensional state integral (Part 7, [v109 §3]) has three steps. Its second step was tried in v110 with the three solutions of v86: the integral is the rule term plus a correction (Theorem 121), so the route would need the transformation of that correction as well. My assessment (Part 7, [v110 §4]): not to be pursued without a new idea.
+3. **The corrections 𝒞_k of Theorem 121:** whether they have a transformation of their own or a relation to known series; Theorem 121 for general contours (Observation M18); a kernel with zeros on the poles of the solutions.
 4. **The positive-side counterparts of 𝒜\*, ℬ\*** are not theta series over (q)∞; not identified.
 5. **A closed form for φ_α, ψ_m**; whether the series A_α, B_α are known.
 6. **The collapse for k = 3** (twelve components). For k = 3, (Q)∞²𝒜\* and (Q)∞²ℬ\* look like theta series in two variables (v103 §0 item 5); not identified.
@@ -170,7 +173,7 @@ The paper has F₁ and F₃ (and F₂, F₄ for a second family, not treated her
 
 ### 0.7 Numerical checks
 
-Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
+Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`), `psi_star/v110` (`family.py`: Theorems 120, 121, Observation M18; `factor.py`: the correction for k = 2 in closed form). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
 
 ### 0.8 Concordance
 
@@ -187,6 +190,7 @@ Each addendum has its table and its scripts with complete run logs: `psi_star/v1
 | Observation M16, Theorem 119, (†) | v108 §1, §2 | Part 7 |
 | Lemma P85; what was tried for (★) | v105 §4–§6 | Part 7 |
 | Observation M17, Lemma P89; the empty test | v109 §1–§3 | Part 7 |
+| Lemma P90, Theorem 120; Lemma P91, Theorem 121, Observation M18; the correction | v110 §1–§4 | Part 7 |
 
 In the addenda, T_{2,ℓ} = −𝒩⁻_{(5,β)} and T^{(3)}_{2,ℓ} = +𝒩⁻_{(1,β)}, R_{k,ℓ} = rule(F₁(k, ℓ)), R^{(3)}_{k,ℓ} = rule(F₃(k, ℓ)), and N_a^± are the cone sums with the fractional powers q^{Q(a)}, Q^{−Q(a)}. The later remarks at the top of v104–v106 record how the labels changed when v106 and v107 were written; the labels in §0.2 are the current ones.
 

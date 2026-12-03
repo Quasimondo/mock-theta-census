@@ -1,0 +1,9 @@
+x = (0.9 + 0.5j), u = (0.2 + 0.1j)
+   1. d = 0.4 + 0.9i, m = 0, 1, 2: |Ghat_d(-Q^(-m)) - u_(-m)| = 0.0654, 0.0362, 0.00163;  for the mean over d, 1/d: at most 5.86e-32
+   2. the residue of G_2, m = -2, ..., 5: 1.74e-32
+   3. (C2) = (0.00479484015855 + 0.00043678526464j); against the sum over the lattice: 3.38e-33
+x = (0.3 + 0.8j), u = (-0.15 + 0.25j)
+   1. d = 0.4 + 0.9i, m = 0, 1, 2: |Ghat_d(-Q^(-m)) - u_(-m)| = 0.0367, 0.00503, 3.34e-5;  for the mean over d, 1/d: at most 2.04e-32
+   2. the residue of G_2, m = -2, ..., 5: 6.43e-32
+   3. (C2) = (-0.032360840654 + 0.0287904699997j); against the sum over the lattice: 2.54e-32
+as stated

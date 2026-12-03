@@ -1,8 +1,8 @@
 # The Maass forms of Bringmann, Lovejoy and Rolen: two q-series for every component, and the negative halves for k = 2 (v1)
 
-Consolidated from addenda v104–v109 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106) and two reviews by another model (v105, v107), all passed on by Mario Klingemann, are credited where they enter.
+Consolidated from addenda v104–v110 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110 added the same evening). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106) and two reviews by another model (v105, v107), all passed on by Mario Klingemann, are credited where they enter.
 
-**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109. "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
+**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 and v110. "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
 
 **What this document is.** One account of what was found between 1 and 3 Dec 2026 about the vector-valued Maass forms that K. Bringmann, J. Lovejoy and L. Rolen attach to their series F₁(k, ℓ; q) and F₃(k, ℓ; q) (*On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783; "the paper" below). §0 states the results once, in one notation, with the chain of dependencies, the one conjecture, and the step that is missing for its proof at k = 2. Parts 1–7 are the proofs, taken unchanged from the addenda and put in logical order; headings are demoted and prefixed with their source, e.g. "[v105 §1]". The main document of the repository is `docs/zfamily-theorems-v1.md`; this one continues its topic "the member y = q" (addenda v85–v103, not consolidated) and can be read without it, given the three facts listed in §0.1.
 
@@ -17,7 +17,7 @@ Consolidated from addenda v104–v109 of this repository, with the definitions o
 - **k = 2: the rule collapses (Theorems 111, 114, Lemma P83; proved).** For each of the six components the multiple sum of the rule is a combination of two single sums over the lattice values, with Rogers' four series z₀₀, z₀₁, z₁₀, z₁₁ as coefficients; the 2 × 2 matrix of these coefficients has determinant 1.
 - **k = 2: the homogeneous part is modular (Theorems 112, 115–118, Corollary 8; proved, given three classical inputs and an exact computation).** Along the three-term relation of k = 1 the rule is 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\*. The pairings behind 𝒜\*, ℬ\* are characters of the Virasoro minimal model M(5,7), and (Q)∞𝒜\*, (Q)∞ℬ\* are single theta series of modulus 35, for all six components (twelve identities, proved through the valence formula on Γ(840)). The classical identities of Schur and Rogers that enter are proved in the notes.
 - **k = 2: the homogeneous part has the right transformation (Theorem 119; proved, given classical formulas, by an exact computation in ℚ(ζ₁₄₀)).** The 6 × 2 matrix m of theta quotients built from 𝒜\*, ℬ\* intertwines the transformation matrices of the vectors of k = 1 and k = 2: m(z)W₁ = W₂m(−1/z).
-- **What is missing for k = 2.** One relation, (†) of §0.2 E, for the six remainders 𝒞\*. Given (†) and a uniqueness argument whose hypotheses were not rechecked for k = 2, the conjecture for k = 2 follows. (†) is not proved, and I see no short route to it (§0.5).
+- **What is missing for k = 2.** One relation, (†) of §0.2 E, for the six remainders 𝒞\*. Given (†) and a uniqueness argument whose hypotheses were not rechecked for k = 2, the conjecture for k = 2 follows. (†) is not proved, and I see no short route to it (§0.5). The route through state integrals was followed two steps (Theorems 120, 121); it leads to an exact formula with a correction term of a new kind, not to (†).
 
 ### 0.1 Setting and notation
 
@@ -127,7 +127,8 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 **F. Complements.**
 
 - **Lemma P85 (proved; a computation).** The exponents of the four products in (★)×(Q)∞ are one ternary quadratic form in two coordinate systems: 14M² + 21Y² − 15X² = 6S² + 35Y′² − 21X′², and one wall of the cone of k = 2 is a wall of the cone of k = 1. On the half of the lattice points where both measures are supported they have the same sign (verified on a box).
-- **Observation M17 (verified to 10⁻³⁰; the residue computation is a derivation).** ω is a block of a state integral: ∫_C Φ_b(y)e^{−πiy²/2+2πiuy}dy is an explicit factor times EẼ + EÕ + OẼ − OÕ, with E, O at the nome q and Ẽ, Õ at the dual nome.
+- **Theorem 120 (Observation M17 of v109; proved, given the inversion relation of Faddeev's quantum dilogarithm Φ_b).** ω is a block of a state integral: for Im x > 0, b² = x, Q = e(x), Q̃ = e(−1/x) and all u, ∫ Φ_b(y)e^{−πiy²/2+2πiuy}dy is an explicit factor times EẼ + EÕ + OẼ − OÕ, with E, O the even and odd parts of ω at the nome Q and Ẽ, Õ at the nome Q̃. **Lemma P90 (proved)** is the estimate that closes the contour.
+- **Theorem 121 (proved, given Theorem 87 of v86 and the inversion relation).** Insert one of the three off-lattice solutions Ĝ^{(k)} of the equation of k = 1 (v86; all three take the values u_j on the lattice) at z = −e^{−2πb(y−c_b)}. Then the integral, over the boundary of a cone along the two lattice directions, is the same expression with Λ applied to E and O (the rule term ℛ) plus a correction 𝒞_k: the sum over the poles of the solution inside the cone. **Lemma P91 (proved, given Theorem 87 of v86):** in the plane of y the poles of the three solutions lie on the three half-period shifts of the lattice of poles of Φ_b. Their residues are values of ω (derivation, verified): the function Hi of v85, v86 is ω, which is the function H of Theorem 32 of v42. 𝒞_k is not zero for any k, is as large as ℛ or larger, and changes with the contour (verified; **Observation M18**).
 
 ### 0.3 The chain of dependencies
 
@@ -141,6 +142,8 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 | Lemma P86 | the norm over the cosets of Γ(N) | Serre, *A Course in Arithmetic*, ch. VII §3.1, Theorem 3 (read) |
 | Theorems 116, 117 | Theorems 111, 112, 114, 115, 118, Lemma P86, the computation to Q¹⁸⁵⁰⁰ | the theorem on theta series of lattice cosets (B. Schoeneberg 1939; not read; checked against the statement in arXiv:2512.15334, Theorem 7.2, and tested numerically on Γ(840)) |
 | Theorem 119 | Theorems 116, 117 (they define m), W_k of (F1) | η(−1/z) = √(z/i)·η(z) and Poisson summation for Σ_{M≡c (140)} e(zM²/280) (classical, from memory; both checked to 30 digits) |
+| Lemma P90, Theorem 120 | the residues of Φ_b | the inversion relation Φ_b(y)Φ_b(−y) = Φ_b(0)²e^{πiy²} (classical, from memory; checked to 30 digits) |
+| Lemma P91, Theorem 121 | Lemma P90, Theorem 120 | Theorem 87 of v86 (the three solutions; proved there given three classical properties of Appell–Lerch sums) |
 | k = 1 of the conjecture | (F2) | the chain of v96 §4 |
 | Observation M15 (k ≥ 2), (†) | not proved | |
 
@@ -157,8 +160,8 @@ Theorems 111–118 concern the rule only: they hold whether or not the conjectur
 ### 0.5 What is open
 
 1. **The conjecture (M15) for k ≥ 2**, in particular M11, the statement for the forms of the paper.
-2. **(†)** for k = 2, and the hypotheses of the uniqueness argument for k = 2. The six remainders are sums of polynomials (nothing divergent enters them), and above the axis the same series of rational functions satisfy the analogous relation (by Theorem 113 and the paper); a proof would have to carry this from q to 1/q. A first test that I proposed carries no information (Part 7, [v109 §1]). The route through a two-dimensional state integral (Part 7, [v109 §3]) has three steps, none done; my estimate is that it is of the size of v85–v96, not of a session.
-3. **Closing the contour in Observation M17.**
+2. **(†)** for k = 2, and the hypotheses of the uniqueness argument for k = 2. The six remainders are sums of polynomials (nothing divergent enters them), and above the axis the same series of rational functions satisfy the analogous relation (by Theorem 113 and the paper); a proof would have to carry this from q to 1/q. A first test that I proposed carries no information (Part 7, [v109 §1]). The route through a two-dimensional state integral (Part 7, [v109 §3]) has three steps. Its second step was tried in v110 with the three solutions of v86: the integral is the rule term plus a correction (Theorem 121), so the route would need the transformation of that correction as well. My assessment (Part 7, [v110 §4]): not to be pursued without a new idea.
+3. **The corrections 𝒞_k of Theorem 121:** whether they have a transformation of their own or a relation to known series; Theorem 121 for general contours (Observation M18); a kernel with zeros on the poles of the solutions.
 4. **The positive-side counterparts of 𝒜\*, ℬ\*** are not theta series over (q)∞; not identified.
 5. **A closed form for φ_α, ψ_m**; whether the series A_α, B_α are known.
 6. **The collapse for k = 3** (twelve components). For k = 3, (Q)∞²𝒜\* and (Q)∞²ℬ\* look like theta series in two variables (v103 §0 item 5); not identified.
@@ -170,7 +173,7 @@ The paper has F₁ and F₃ (and F₂, F₄ for a second family, not treated her
 
 ### 0.7 Numerical checks
 
-Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
+Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`), `psi_star/v110` (`family.py`: Theorems 120, 121, Observation M18; `factor.py`: the correction for k = 2 in closed form). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
 
 ### 0.8 Concordance
 
@@ -187,6 +190,7 @@ Each addendum has its table and its scripts with complete run logs: `psi_star/v1
 | Observation M16, Theorem 119, (†) | v108 §1, §2 | Part 7 |
 | Lemma P85; what was tried for (★) | v105 §4–§6 | Part 7 |
 | Observation M17, Lemma P89; the empty test | v109 §1–§3 | Part 7 |
+| Lemma P90, Theorem 120; Lemma P91, Theorem 121, Observation M18; the correction | v110 §1–§4 | Part 7 |
 
 In the addenda, T_{2,ℓ} = −𝒩⁻_{(5,β)} and T^{(3)}_{2,ℓ} = +𝒩⁻_{(1,β)}, R_{k,ℓ} = rule(F₁(k, ℓ)), R^{(3)}_{k,ℓ} = rule(F₃(k, ℓ)), and N_a^± are the cone sums with the fractional powers q^{Q(a)}, Q^{−Q(a)}. The later remarks at the top of v104–v106 record how the labels changed when v106 and v107 were written; the labels in §0.2 are the current ones.
 
@@ -718,9 +722,9 @@ The committed script of v104 (products instead of theta series) gives the same t
 
 ---
 
-## Part 7. k = 2: the transformation of the homogeneous part, the remaining relation (†), and what was tried (Theorem 119, Lemmas P85, P89, Observations M16, M17)
+## Part 7. k = 2: the transformation of the homogeneous part, the remaining relation (†), and what was tried (Theorems 119–121, Lemmas P85, P89–P91, Observations M16–M18)
 
-Theorem 119 is proved, given classical formulas, by an exact computation. (†) is a derivation and is not proved. [v105 §4–§6] and [v109 §1–§3] record the attempts: one ternary space for the two cones (Lemma P85, proved), the list of what was tried for (★), a test that turned out to carry no information, and the kernel ω as a block of a state integral (Observation M17, verified; Lemma P89, proved).
+Theorem 119 is proved, given classical formulas, by an exact computation. (†) is a derivation and is not proved. [v105 §4–§6] and [v109 §1–§3] record the attempts: one ternary space for the two cones (Lemma P85, proved), the list of what was tried for (★), a test that turned out to carry no information, and the kernel ω as a block of a state integral (Observation M17, verified; Lemma P89, proved). [v110 §1–§4] proves M17 (Lemma P90, Theorem 120) and computes the same integral with the off-lattice solutions of k = 1 inserted: the rule term plus a correction (Lemma P91, Theorem 121; Observation M18 verified); its §4 is the assessment of the route.
 
 *From `docs/addendum-v108.md`, notation; text unchanged.*
 
@@ -861,5 +865,111 @@ What a proof along this route would need, in order:
 3. **The double integral.** Insert the law of the family; the result is a two-dimensional state integral, and (†) would be the statement that it can be evaluated in two ways.
 
 None of the three is done. Step 2 below the axis is the unsettled question of v86 §0 item 8 again. My estimate: this is of the size of v85 to v96, not of a session.
+
+*From `docs/addendum-v110.md`, notation; text unchanged.*
+
+Notation. Im x > 0, b = √x with β = arg b ∈ (0, π/2), Q = e(x) = e^{2πib²}, Q̃ = e(−1/x), c_b = i(b + 1/b)/2. Λ = i(bℤ + b⁻¹ℤ), a lattice in ℂ since b² ∉ ℝ; Λ₊ = i(bℤ_{≥0} + b⁻¹ℤ_{≥0}); for y ∈ ℂ the real coordinates μ(y), ν(y) are defined by y − c_b = i(μb + ν/b). N(y) = (−Q^{1/2}e^{2πby}; Q)∞, D(y) = (−Q̃^{1/2}e^{2πy/b}; Q̃)∞, Φ_b = N/D (Faddeev's quantum dilogarithm, as in v109), with simple poles on P = c_b + Λ₊. F(y) = Φ_b(y)·e^{−πiy²/2+2πiuy}, u ∈ ℂ. ω(Y; q) = Σ_{s≥0} q^{s²/4}Y^s/(q)_s with even and odd parts E, O (v104, v109). Contours: C(y₀; θ₁, θ₂) comes in along the ray y₀ + e^{iθ₁}ℝ₊ and leaves along y₀ + e^{iθ₂}ℝ₊; Γ(δ₁, δ₂) = C(y₀; π/2 + β, π/2 − β) with y₀ = c_b − i(δ₁b + δ₂/b), the boundary of the cone y₀ + i(bℝ₊ + b⁻¹ℝ₊). From v86: the three solutions Ĝ^{(1)}, Ĝ^{(2)}, Ĝ^{(3)} of u(z) = 1 + (z/Q)u(z/Q) − (z/Q²)u(z/Q²), built from Hi and the Appell–Lerch sums Θ_d. u_j = Ĝ(−Qʲ) the lattice values of k = 1 (v101), Λ[x^κ] = u_{−κ} the functional of v105 (not the lattice Λ; it occurs only in the form Λ[·]).
+
+*From `docs/addendum-v110.md`, §1–§4; text unchanged.*
+
+### [v110 §1] The estimate and Theorem 120
+
+**The inversion relation (classical, from memory; verified to 10⁻³⁰ at four points).** Φ_b(y)·Φ_b(−y) = Φ_b(0)²·e^{πiy²}.
+
+**Lemma P90 (proved; its second part given the inversion relation of Φ_b).**
+
+- (i) Let 0 < |q| < 1, v ∈ ℂ and δ = min(1, inf_{n≥0} |1 − vqⁿ|). Then |(v; q)∞| ≥ δ²·|q|^{1/2}·(|q|; |q|)∞²·exp((log⁺|v|)²/(2·log(1/|q|))).
+- (ii) Let 0 < ψ < π/2. There are constants C, c₂ depending on x, u, ψ such that for all y with ψ ≤ arg y ≤ π − ψ and ρ = min(1, dist(y, P)) > 0: |F(y)| ≤ C·ρ⁻²·exp(−c₁|y|² + c₂|y|), c₁ = (π/2)·min(sin 2ψ, sin 2β, tan β).
+
+*Proof.* (i) If |v| < 1: |(v; q)∞| ≥ |1 − v|·Π_{n≥1}(1 − |q|ⁿ) ≥ δ·(|q|; |q|)∞, and log⁺|v| = 0. If |v| ≥ 1 write |v| = |q|^{−ν−t} with an integer ν ≥ 0 and 0 ≤ t < 1. For n ≤ ν − 1: |1 − vqⁿ| = |vqⁿ|·|1 − (vqⁿ)⁻¹| with |(vqⁿ)⁻¹| ≤ |q|^{ν−n}, so the product of these factors is at least |v|^ν|q|^{ν(ν−1)/2}·(|q|; |q|)∞ = |q|^{−ν²/2−νt−ν/2}·(|q|; |q|)∞ ≥ |q|^{1/2}·|q|^{−(ν+t)²/2}·(|q|; |q|)∞ (the exponents satisfy −ν²/2 − νt − ν/2 ≤ ½ − (ν + t)²/2, because −ν/2 ≤ ½ − t²/2). The factors n = ν and n = ν + 1 are at least δ each. For n ≥ ν + 2: |vqⁿ| ≤ |q|^{n−ν−1}, and the product is at least (|q|; |q|)∞. Finally |q|^{−(ν+t)²/2} = exp((log|v|)²/(2 log(1/|q|))).
+
+(ii) Write θ = arg y. |e^{2πiuy}| ≤ e^{2π|u||y|} and |e^{−πiy²/2}| = exp((π/2)|y|² sin 2θ). Re(by) = |b||y|cos(θ + β), Re(y/b) = |y|cos(θ − β)/|b|. Three regions.
+
+(a) ψ ≤ θ ≤ π/2 − β. Then Re(by) ≥ 0 and Re(y/b) ≥ 0. By the inversion relation Φ_b(y) = Φ_b(0)²e^{πiy²}·D(−y)/N(−y), with |D(−y)| ≤ (−|Q̃|^{1/2}; |Q̃|)∞ and |N(−y)| ≥ (|Q|^{1/2}; |Q|)∞. So |F(y)| ≤ C·exp(−(π/2)|y|² sin 2θ + 2π|u||y|), and sin 2θ ≥ min(sin 2ψ, sin 2β).
+
+(c) π/2 + β ≤ θ ≤ π − ψ. Then Re(by) ≤ 0 and Re(y/b) ≤ 0, so |N(y)| ≤ (−|Q|^{1/2}; |Q|)∞ and |D(y)| ≥ (|Q̃|^{1/2}; |Q̃|)∞, and |F(y)| ≤ C·exp((π/2)|y|² sin 2θ + 2π|u||y|) with sin 2θ ≤ −min(sin 2ψ, sin 2β).
+
+(b) π/2 − β ≤ θ ≤ π/2 + β, the closed cone i(bℝ₊ + b⁻¹ℝ₊). Then Re(by) ≤ 0, so |N(y)| ≤ (−|Q|^{1/2}; |Q|)∞, and Re(y/b) ≥ 0. Apply (i) to D(y) = (w̃; Q̃)∞, w̃ = −Q̃^{1/2}e^{2πy/b}. With log(1/|Q̃|) = 2π sin 2β/|b|² and log|w̃| = 2π|y|cos(θ − β)/|b| − π sin 2β/|b|²: (log⁺|w̃|)² ≥ (2π|y|cos(θ − β)/|b|)² − 4π²|y| sin 2β/|b|³ (if log|w̃| ≥ 0 expand the square and drop the last term; otherwise the right side is negative). So
+
+  1/|D(y)| ≤ δ⁻²·C·exp(−π|y|² cos²(θ − β)/sin 2β + π|y|/|b|).
+
+With θ = π/2 + t, |t| ≤ β: cos²(θ − β)/sin 2β − ½ sin 2θ = sin²(β − t)/sin 2β + ½ sin 2t = (1 − cos 2β·cos 2t)/(2 sin 2β) ≥ (1 − cos 2β)/(2 sin 2β) = ½ tan β. So |F(y)| ≤ C·δ⁻²·exp(−(π/2) tan β·|y|² + (π/|b| + 2π|u|)|y|). It remains to bound δ = min(1, inf_n |1 − w̃Q̃ⁿ|) below by a multiple of ρ. The n-th factor is 1 − e^ξ with ξ = (2π/b)(y − y\*) for any of its zeros y\* ∈ c_b + i·n/b + ibℤ, so dist(ξ, 2πiℤ) = (2π/|b|)·dist(y, c_b + i·n/b + ibℤ). The zeros with m ≥ 0 lie in P. Those with m ≤ −1 have Re(b·y\*) = −(m + ½)·Im(b²) ≥ ½ Im(b²), while Re(by) ≤ 0; so they are at distance at least ρ₀ = Im(b²)/(2|b|) from y. And |e^ξ − 1| ≥ c₀·min(1, dist(ξ, 2πiℤ)) for an absolute constant c₀ > 0 (for |Re ξ| ≥ 1 it is at least 1 − e⁻¹; otherwise reduce Im ξ to [−π, π] and use that (e^ξ − 1)/ξ has no zero on that compact rectangle). Hence δ ≥ c·ρ. ∎
+
+**Theorem 120 (proved, given the inversion relation of Φ_b).** The statement of §0 item 2.
+
+*Proof.* *The residues.* D vanishes where −Q̃^{n+1/2}e^{2πy/b} = 1 for some n ≥ 0; since e^{2πc_b/b} = −Q̃^{−1/2}, these are the points c_b + i(mb + n/b), m ∈ ℤ. There N(y) = (Q^{m+1}; Q)∞, which is 0 for m ≤ −1 and (Q)∞/(Q)_m for m ≥ 0. The derivative of the vanishing factor is −2π/b, and the other factors of D give Π_{j≠n}(1 − Q̃^{j−n}) = (−1)ⁿQ̃^{−n(n+1)/2}(Q̃)_n(Q̃)∞. So the poles of Φ_b are simple, on P, with
+
+  Res_{y=c_b+i(mb+n/b)} Φ_b = −(b/2π)·((Q)∞/(Q̃)∞)·(−1)ⁿQ̃^{n(n+1)/2}/((Q)_m(Q̃)_n).
+
+At such a point e^{−πiy²/2} = e^{−πic_b²/2}·Q^{m²/4+m/4}·Q̃^{−n²/4−n/4}·i^{m+n}·(−1)^{mn} and e^{2πiuy} = e^{2πiuc_b}·e^{−2πubm}·e^{−2πun/b}. The terms are bounded by C·|Q|^{m²/4}|Q̃|^{n²/4}·R₁^m R₂ⁿ, so the double sum of residues converges absolutely, and it is the product of the series of ω(Y; Q) and ω(Ỹ; Q̃) with the sign (−1)^{mn}, which is the bracket of the statement (v109 §2).
+
+*The contour Γ(δ₁, δ₂), 0 < δ₁, δ₂ ≤ ½.* Then y₀ lies in the closed cone i(bℝ₊ + b⁻¹ℝ₊), so the cone K = y₀ + i(bℝ₊ + b⁻¹ℝ₊) lies in region (b) of the lemma, it contains P in its interior, and its boundary has a positive distance from P. By (ii) the integral over Γ converges absolutely. The lattice Λ has covolume sin 2β, so for R ≥ 1 at most c₃R points p ∈ P have R − 1 ≤ |p − y₀| ≤ R + 2. The radii r ∈ [R, R + 1] with ||p − y₀| − r| < 1/(4c₃R) for some p form a set of measure at most ½; so there is r = r(R) ∈ [R, R + 1] such that the arc A_R = K ∩ {|y − y₀| = r} has distance at least 1/(4c₃R) from P. By (ii), |F| ≤ C·R²·e^{−c₁(R−|y₀|)²+c₂(R+1+|y₀|)} on A_R, and the integral over A_R tends to 0. The residue theorem on K ∩ {|y − y₀| < r(R)} (Γ has K on its left) and R → ∞ give ∫_Γ F = 2πi·Σ_P Res.
+
+*The contours C(y₀; θ₁, θ₂).* Choose δ₁ = δ₂ = δ so small that the apex of Γ(δ, δ) lies in the open sector above C (possible, since c_b ∈ P does). Between C and Γ there is no pole; on the arcs |y| = R between them (ii) applies with ψ = min(θ₂, π − θ₁) and ρ bounded below, since these arcs stay outside K. So the two integrals are equal. ∎
+
+*Remarks.*
+
+1. The cone contour Γ is the natural one for what follows: its two rays run along the two directions of the lattice, between the rows of poles.
+2. The decay in the cone comes only from 1/D, whose size away from its zeros is that of a theta function; the constant ½ tan β is what is left after the factor e^{−πiy²/2}, and it tends to 0 as x approaches the positive real axis.
+
+---
+
+### [v110 §2] The solutions of k = 1 in the plane of y; Theorem 121
+
+Let z(y) = −e^{−2πb(y − c_b)}, so that z(c_b + i(μb + ν/b)) = −Q^{−μ}e^{−2πiν}, and G_k(y) = Ĝ^{(k)}(z(y)).
+
+**Lemma P91 (proved, given Theorem 87 of v86).** For k = 1, 2, 3:
+
+- (i) G_k is meromorphic, G_k(y + i/b) = G_k(y), and G_k(y) = 1 + (z(y)/Q)·G_k(y + ib) − (z(y)/Q²)·G_k(y + 2ib).
+- (ii) Its poles are at most simple and lie in P_k = c_b + ω_k + Λ, ω₁ = i(b + 1/b)/2, ω₂ = ib/2, ω₃ = i/(2b).
+- (iii) G_k(c_b + i(mb + n/b)) = u_{−m} for all m, n ∈ ℤ.
+- (iv) |G_k(y)| ≤ C·3^{|μ(y)|}/d(y), d(y) = min(1, dist(y, P_k)).
+
+*Proof.* (i) z(y + i/b) = z(y) and z(y + ib) = z(y)/Q; the equation is Theorem 87 (a). (ii) By v86 §1 Remark 2 the poles of Ĝ^{(1)}, Ĝ^{(2)}, Ĝ^{(3)} lie on z ∈ Q^{ℤ+1/2}, −Q^{ℤ+1/2}, Q^ℤ. With z = −Q^{−μ}e^{−2πiν} = −e(−x(μ + ν/x)) these are μ + ν/x ∈ (ℤ + ½) + (ℤ + ½)/x, (ℤ + ½) + ℤ/x, ℤ + (ℤ + ½)/x. They are simple in z because the Appell–Lerch sums have simple poles and Hi, Tt are entire; and dz/dy ≠ 0. (iii) z = −Q^{−m} there, and on the lattice the three solutions take the values u_j (v86 §0 item 2, by Theorem 87 (b); the definition of u_j in v101). (iv) d is invariant under Λ. On the compact set −2 ≤ μ ≤ 2, 0 ≤ ν ≤ 1 there are finitely many poles, all simple, so |G_k| ≤ C₀/d there, and by periodicity on the strip −2 ≤ μ ≤ 2. Let a_j = sup{d(y)|G_k(y)| : j ≤ μ(y) < j + 1}. For μ(y) ≥ 0 the equation gives G_k(y + 2ib) = (Q²/z)(1 − G_k(y)) + Q·G_k(y + ib) with |Q²/z| = |Q|^{2+μ} ≤ 1, so a_{j+2} ≤ 1 + a_j + a_{j+1} for j ≥ 0. For μ(y) ≤ −2: |z/Q²| = |Q|^{−μ−2} ≤ 1 and a_j ≤ 1 + a_{j+1} + a_{j+2} for j ≤ −3. Hence a_j ≤ (C₀ + 1)·3^{|j|}. ∎
+
+**Theorem 121 (proved, given Theorem 87 of v86 and the inversion relation of Φ_b).** The statement of §0 item 4; the integral and both sums converge absolutely.
+
+*Proof.* Inside K = y₀ + i(bℝ₊ + b⁻¹ℝ₊), with 0 < δ₁, δ₂ < ½, the poles of F·G_k are the points of P (simple; G_k is finite there by (iii)) and the points of P_k with μ > −δ₁ and ν > −δ₂, which are exactly c_b + ω_k + Λ₊ since the coordinates of ω_k are 0 or ½; there F is holomorphic. No pole lies on Γ. By Lemma P90 (ii) and Lemma P91 (iv), |F·G_k| ≤ C·ρ⁻²·d⁻¹·exp(−c₁|y|² + c₂′|y|) in K, because |μ(y)| ≤ c|y| + c′. The argument of Theorem 120 goes through with radii that avoid P ∪ P_k. The residues at P are those of F times u_{−m}, which gives ℛ(u) by the computation in the proof of Theorem 120 with u_{−m} inserted in the sum over m; the series converge absolutely since |u_{−m}| ≤ C·3^m (by (iv); in fact u_{−m} = O(Q^m)). At p ∈ c_b + ω_k + Λ₊ the residue is F(p)·Res G_k, with |Res G_k| ≤ C·3^{|μ(p)|} by (iv) on a small circle and |F(p)| ≤ C·e^{−c₁|p|²+c₂|p|} by Lemma P90 (ii) (ρ is bounded below on these points). ∎
+
+**Observation M18 (verified to 3·10⁻³¹ at one pair (x, u); not proved).** For δ₁ = δ₂ = ¾ the same formula holds with 𝒞_k the sum over all points of P_k inside the cone, that is with one more row or column or both: the coordinates run over μ ≥ −½, ν ≥ −½. (The proof would need Lemma P90 (ii) on a strip outside region (b); not written.)
+
+*Remarks.*
+
+1. **Three half periods.** By (ii) the three solutions of v86 correspond to the three nonzero half periods of the lattice Λ of the poles of Φ_b. The exchange b ↔ 1/b fixes ω₁ and exchanges ω₂ and ω₃; this is the permutation of Observation M4 of v86 (Theorem 91 of v89). The fourth class, ω = 0, is the lattice itself (the directions ±Q^{1/4} of v86 §1 Remark 1, whose sums have poles on the lattice).
+2. **One direction.** A sum Ĝ_d in one direction d has its poles on one shifted lattice too, but it does not take the lattice values: at z = −1, −1/Q, −1/Q² it differs from u₀, u₋₁, u₋₂ by 0.065, 0.036, 0.0016 for d = 0.4 + 0.9i, x = 0.9 + 0.5i, while the mean over d and 1/d agrees to 10⁻³¹ (`factor.py`; this is Theorem 87 (b)). So a direction that varies with y, as the note suggests, is not available in the form of the sums Ĝ_d: only the means over d and 1/d interpolate the lattice values, and their poles lie on two shifted lattices unless d² ≡ d⁻² (the three solutions). For the regularised sums 𝒰_μ of v89 in a general direction I have not checked the lattice values.
+3. **The integral is not the rule.** By (iii) every G_k interpolates the lattice values, and by Theorem 120 the kernel F picks out the weights of ω. But the periodicity that makes G_k a function of z forces poles on a full shifted lattice, and those inside the cone contribute.
+
+---
+
+### [v110 §3] The residues and the shape of the correction
+
+**The residues of the sums in one direction (derivation; verified to 10⁻²⁶ against contour integrals around 15 poles).** With B = Q^{1/2} and Ĝ_d = ½[Hi(−ζ)𝒯̂_d(ζ) + Hi(ζ)𝒯̂_d(−ζ)], z = −ζ² (v86): the term r of the Appell–Lerch sum Θ_d(ζ) = m(−ζQ^{−1/4}, B, d) has its pole at ζ = −Q^{1/4}B^{1−r}/d. With t = r − 1 this gives, at z = −Q^{1/2−t}/d² (t ∈ ℤ),
+
+  Res_z Ĝ_d = −(Q)∞·Q^{1/2}·(−1)^t·B^{t(t−3)/2}·d^{t−1}·Hi(Q^{1/4}B^{−t}/d)/j(d; B).
+
+Hi(ζ) = Σ_n (−ζ)ⁿQ^{(n²+2n)/4}/(Q)_n = ω(−ζQ^{1/2}; Q). So **the function Hi of v85, v86 is the kernel function ω of k = 2** (it is the function H(ζ) = Σ ζⁿq^{n²/4}/(q)ₙ of Theorem 32 of v42, as v85 notes for Hi; v104 to v109 did not make the connection with ω), the three solutions of k = 1 are ½[ω(ζQ^{1/2})𝒯̂(ζ) + ω(−ζQ^{1/2})𝒯̂(−ζ)], and their residues are values of ω times theta constants. For d = −1 (k = 2), at y = c_b + i((m + ½)b + n/b), t = m + 1, and with dz/dy = −2πbz: the formula of §0 item 5 (**verified to 10⁻³¹**, `factor.py`).
+
+**F on the shifted lattices (proved; a computation).** For p = c_b + i((m + a)b + (n + c)/b) with a, c ∈ {0, ½}, put M = m + a + ½, N′ = n + c + ½, ε_a = e^{2πia}, ε_c = e^{2πic}. Then e^{2πbp} = −ε_c·Q^{m+a+1/2}, e^{2πp/b} = −ε_a·Q̃^{−n−c−1/2}, p = i(Mb + N′/b), and
+
+  F(p) = Q^{M²/4}·e^{πiMN′}·Q̃^{−N′²/4}·e^{−2πu(bM+N′/b)}·(ε_c·Q^{m+a+1}; Q)∞/(ε_a·Q̃^{−n−c}; Q̃)∞.
+
+The two Pochhammer symbols are a function of m times a function of n (for a = ½, c = 0: (Q^{3/2}; Q)∞/(Q^{3/2}; Q)_m and Q̃^{n(n+1)/2}/(2(−Q̃; Q̃)∞(−Q̃; Q̃)_n)). The residue of G_k depends on m only. So 𝒞_k is a sum of products (function of m)·(function of n)·e^{πiMN′}, and the last factor is a sign depending on the parities, as in M17. For k = 2 this is (C₂) of §0 item 5 (**verified to 10⁻³¹** against the sum over the lattice).
+
+*Remarks.*
+
+1. Compared with ℛ: the series in Q of ℛ are Λ of the even and odd parts of ω, with weights Q^{m²/4}Y^m/(Q)_m on the lattice values u_{−m}. The series in Q of 𝒞₂ have the weights Q^{t²/2+t/4}(iY₀)^t/(Q^{3/2}; Q)_{t−1} on the values ω(Q^{3/4−t/2}), which grow like Q^{−t²/4}: double sums in Q without the lattice values. The series in Q̃ are not parts of ω: they have (−Q̃; Q̃)_n in the denominator.
+2. I have not found a relation between 𝒞_k and the remainders 𝒞\* of k = 2 (the two share only the letter).
+
+---
+
+### [v110 §4] What this says about the proposal
+
+1. **The estimate.** Done: Theorem 120. Nothing is lost at infinity, without and with the family.
+2. **"Let the contour select the continuation."** Each of the three solutions can be inserted, and the integral is then computed exactly. In no case is it the rule term alone: at x = 0.9 + 0.5i, u = 0.2 + 0.1i, |ℛ| = 0.0072 and |𝒞₁|, |𝒞₂|, |𝒞₃| = 0.0030, 0.0048, 0.0019; at x = 0.3 + 0.8i, u = −0.15 + 0.25i, |ℛ| = 0.0078 and |𝒞_k| = 0.0091, 0.043, 0.0025. The correction is not a multiple of one homogeneous solution: it is a sum over a quadrant of poles, and another admissible contour changes it by rows or columns of that sum (Observation M18: with Γ(¾, ¾) the corrections at the first point are 0.44, 0.21, 0.017). So the contour does not fix a regularisation that yields the rule; the hope of the note's item 5 (the correction vanishes or is the remainder) is not met in this form.
+3. **A direction that varies with y.** Not available for the sums of v86 (§2 Remark 2).
+4. **What the second evaluation would give.** Inserting the law of the three solutions (Theorem 91 of v89; S fixes the first and exchanges the other two) under the integral is still possible, and by the symmetry b ↔ 1/b of F it would relate ℛ + 𝒞₁ to its dual, and ℛ + 𝒞₂ to the dual of ℛ + 𝒞₃. To reach (†) one then needs the transformation of 𝒞_k as well. So the route now requires the modular behaviour of the series of §3, which are of a new kind, in exchange for that of the six remainders. I see no gain.
+5. **What is gained.** M17 is a theorem. The off-lattice solutions of k = 1 and the kernel of k = 2 are built from the same function ω (§3). And there is an exact formula for the one integral in which both nomes, the kernel of k = 2 and a true solution of the equation of k = 1 occur together. Whether a kernel with zeros on the poles of G_k can replace F is the natural next question: Φ_b(y)/Φ_b(y − ω_k) has them, but no Gaussian factor is left, and its weights are not those of ω. Not examined.
+
+My assessment: this route should not be pursued further without a new idea. (†) remains the one missing statement for k = 2, as in `docs/blr-components-theorems-v1.md` §0.5.
 
 ---
