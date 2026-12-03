@@ -1224,7 +1224,7 @@ Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the con
 
 ### v106. addendum v106 (Observation M14 of v103 is true: the eight theta identities of v104, by the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰; the same for the components with α = 3)
 
-Check: check note, `psi_star/v106/check_v104_106.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
