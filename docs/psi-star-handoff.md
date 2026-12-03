@@ -586,7 +586,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Positive side: (q)∞ × (coefficient of g₀ in F₁(2,1;q)) = 1 + q² + q³ + q⁴ + … (coefficients 1,0,1,1,1,1,1,1,1,1,2,2,2,2,3), not a theta series; h⁺_j = (−1)^jq^{(j²+4j−1)/4}/(q)_j · Σ_{s≡j+χ} q^{(s−χ+1)²/4}/(q)_s, g_j = a_j(1/q)g₀ + b_j(1/q)g₁ + c_j(1/q). Not identified; scratch /tmp/w/pos_split.py.
 - Theorem 119 (same day): M16 exactly. ϑ_a = Σ(−1)ˢe(z(70s+a)²/280), a odd 1..33 (17 independent series; ϑ_{70−a} = −ϑ_a), ϑ_a(−1/z) = √(z/i)(2/√35)Σ_k cos(πak/70)ϑ_k; m = Cϑ/η; 204 identities in ℚ[x]/(x¹⁴⁰−1) reduced mod Φ₁₄₀ (`exact.py`). W₁ = (2/√5)cos(παα′/10), √5 = ζ²⁸ − ζ⁵⁶ − ζ⁸⁴ + ζ¹¹².
 - Next: (†) (no idea yet); identify the positive coefficients.
-- Next free numbers: addendum v109, Theorem 120, Lemma P89, Observation M17, Corollary 10.
+
+**Addendum v109 (3 Dec 2026, Claude Fable 5.2): towards (†).** `docs/addendum-v109.md`, `psi_star/v109/double.py`.
+
+- ChatGPT (via Mario) recommended the state-integral route; my proposed first test (lattice law summed with h_κ) is a tautology: ψ^{raw}_κ = a_κψ₀ + b_κψ₁ + c_κ.
+- M17: ∫_CΦ_b(y)e^{−πiy²/2+2πiuy}dy = −ib·e^{−πic_b²/2+2πiuc_b}((q)∞/(q̃)∞)[EẼ + EÕ + OẼ − OÕ], Y = iq^{1/4}e^{−2πub}, Ỹ = −iq̃^{1/4}e^{−2πu/b}; Res Φ_b at c_b + i(mb+n/b) = −(b/2π)(q)∞/(q̃)∞·(−1)ⁿq̃^{n(n+1)/2}/((q)_m(q̃)_n); contour: two rays at angles π − π/7 and π/7 from 0; Φ_b from `psi_star/v25/fad.py` conventions (product formula).
+- P89: H_n(2,1;0;q) = E(r)E(−q^{n+1}) + O(r)O(−q^{n+1}); q^{1/4}H_n(2,2;0;q) = O(1)E(−q^{n+1}) + E(1)O(−q^{n+1}).
+- Idea not carried out: Λ on non-integer powers Y^{−iy/b} = the family of k = 1 off the lattice (v86: three solutions below the axis); then R = ∫Φ_b e^{−πiy²/2}·(family) and the law of the family gives a 2D state integral. Also seen: Theorem 110's integrand is (Jacobi form of index 1)/(t;Q)∞ and 1/(t;Q)∞ = 1/(Φ_b(y)(t̃;Q̃)∞).
+- Next free numbers: addendum v110, Theorem 120, Lemma P90, Observation M18, Corollary 10.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
