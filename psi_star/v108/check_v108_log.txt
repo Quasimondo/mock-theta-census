@@ -1,0 +1,4 @@
+|W1^2 - 1| = 4.95e-46  |W2^2 - 1| = 4.76e-46
+z = (0.13 + 1.05j): |m(z) W1 - W2 m(-1/z)| = 9.39e-46 (|m| = 1.98); |m(z+1) - D2 m D1^-1| = 4.7e-46;  controls: rows of W2 permuted 2.9, eps dropped 2.69
+z = (-0.31 + 0.92j): |m(z) W1 - W2 m(-1/z)| = 1.46e-45 (|m| = 1.97); |m(z+1) - D2 m D1^-1| = 6.14e-46;  controls: rows of W2 permuted 2.91, eps dropped 2.68
+z = (0.47 + 0.88j): |m(z) W1 - W2 m(-1/z)| = 9.56e-46 (|m| = 1.97); |m(z+1) - D2 m D1^-1| = 1.09e-45;  controls: rows of W2 permuted 2.89, eps dropped 2.68

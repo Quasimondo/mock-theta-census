@@ -2,7 +2,7 @@
 
 Session of 3 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the check announced in `addendum-v105.md` §4, as a gate before another attempt at Observation M11 for k = 2. Result: it passes, to 80 digits. So the period route is consistent, and the statement that would prove M11 and M15 for k = 2 is now one explicit relation (†) for the six remainder series. (†) is not proved.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 3 Dec 2026, `psi_star/v108/check_v108.py`, own code from the text; nothing from `intertwine.py`; 45 digits). Observation M16: the matrix m(z) built from the theta tables of v106 (with ε_a and the fractional powers of §0 item 1) satisfies m(z)W₁ = W₂m(−1/z) to 1.5·10⁻⁴⁵ and m(z + 1) = D₂m(z)D₁⁻¹ to 10⁻⁴⁵ at three z (|m| ≈ 2); W₁² = W₂² = 1. Controls: with the rows of W₂ permuted (β ↔ β′) the relation fails by 2.9, without the signs ε_a by 2.7. Not checked: the derivation of (†) in §2 and (†) itself.
 
 Labels: **verified** (numerically, to the stated precision), **derivation**.
 
