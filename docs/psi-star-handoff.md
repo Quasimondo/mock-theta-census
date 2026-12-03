@@ -569,7 +569,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Weak points to check: the statement of Schoeneberg's theorem as quoted; Rogers' identities (quoted; they follow from the finite identity Σ_λ(−1)^λq^{λ(3λ+1)/2}[n; ⌊(n−3λ)/2⌋] = 1 and its companions by Bailey's lemma, not written).
 - Theorem 117 (same night): α = 3: (Q)∞𝒜\* = f(9) + Qf(19), (Q)∞ℬ\* = −Q⁻¹f(5) (ℓ = 1); −f(5), Qf(23) + Q³f(33) (ℓ = 2); same proof, four more identities in `m14.py`. The fifteen a's of k = 2 are the odd residues mod 70 up to sign without the multiples of 7; 15, 5, 25 occur twice (ℬ\* of ℓ = 1 = 𝒜\* of ℓ = 2 up to a power of Q).
 - 3 Dec 2026, sources: (S) checked against arXiv:2512.15334 Thm 7.2 (attributed there to B. Schoeneberg, Math. Ann. 116 (1939), eq. (16)); quintuple product = Carlitz–Subbarao (1972) (1.1) with t = 1/z; valence bound on Γ(N) from Serre, Course in Arithmetic VII Thm 3, by the norm Π f|δ (Lemma P86 in v106). Still from memory: Rogers' four identities, Schur's identities.
-- Next free numbers: addendum v107, Theorem 118, Lemma P87, Observation M16, Corollary 10.
+
+**Addendum v107 (3 Dec 2026, Claude Fable 5.2): Schur and Rogers proved.** `docs/addendum-v107.md`, `psi_star/v107/finite.py`.
+
+- Lemma P87: P(N) = Σ_λ(−1)^λQ^{λ(3λ+1)/2}[N; ⌊(N−3λ)/2⌋] = 1 by P(N+1) = P(N) (Pascal, terms λ = 2m and 2m+1 cancel, for odd N after m ↦ m−1); (R00), (R01) are P(2j), P(2j+1); (R10) from (R01) at j−1 and (R11) from (R00) by [L;m] − [L;m−1] = Q^m[L−1;m] − Q^{L−m+1}[L−1;m−2].
+- Theorem 118: (Q)∞z₀₀ = T₂, z₀₁: T₃, z₁₀: T₁, z₁₁: T₄ via (C0), (C1) (Cauchy/Durfee rectangles).
+- Lemma P88: X_s(L) = Σ(−1)ⁿQ^{n(5n+1)/2−2sn}[L; ⌊(L−5n)/2⌋+s] satisfies X(L+1) = X(L) + Q^LX(L−1); case A (L even): n = 2m and 2m+1 cancel; case B (L odd): n = 2m and 2m−1 cancel.
+- The Boulet–Pak paper Mario sent (math/0411072) proves the infinite Schur identity only; not used.
+- Next free numbers: addendum v108, Theorem 119, Lemma P89, Observation M16, Corollary 10.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

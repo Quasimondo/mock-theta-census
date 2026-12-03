@@ -1,0 +1,23 @@
+1. Lemma P87 (a)
+   P(N) = 1 for N <= 80                                                           holds
+   the residual identities of the proof, j <= 14                                  holds
+2. Lemma P87 (b)
+   (R00), j <= 40                                                                 holds
+   (R01)                                                                          holds
+   (R10)                                                                          holds
+   (R11)                                                                          holds
+3. Lemma P88 (Schur's polynomial identities)
+   D_k = the sum, 1 <= k <= 80                                                    holds
+   e_k = the sum, 1 <= k <= 80                                                    holds
+   the residual identities of the proof (cases A, B; s = 0, 1), j <= 14           holds
+4. Theorem 118 and Cauchy's summation, to Q^3000
+   (Q)_inf z_00 = T_2                                                             holds
+   (Q)_inf z_01 = T_3                                                             holds
+   (Q)_inf z_10 = T_1                                                             holds
+   (Q)_inf z_11 = T_4                                                             holds
+   Cauchy: sum_n Q^{n(n+N)}/((Q)_n (Q)_{n+N}) = 1/(Q)_inf, N <= 12                holds
+all hold
+
+real	0m10.164s
+user	0m8.690s
+sys	0m0.062s

@@ -4,7 +4,7 @@ Session of 2 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Task: pro
 
 **Independent check** (Claude Opus, 3 Dec 2026, `psi_star/v106/check_v104_106.py`, one script for v104–v106, own code from the text; nothing from the scripts of v104–v106). Theorem 114 in its consequence: rule(A₃(2, ℓ)) in collapsed form with the lattice values equals 𝒩⁻ of the components (3, 3) and (3, 1), exactly to Q¹⁵⁰ (modulo a 31-bit prime), so M15 holds for k = 2, α = 3 by an independent route. Theorem 115: the four sums 𝔴_± with a_κ, b_κ times (Q)∞ are N(1, 2), N(3, 2), Q³N(4, 2), N(2, 2), exactly to Q¹⁰⁸⁸. Not checked: Theorem 113, Corollary 9, M15 for k = 3, 4, the ternary space of §5.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v106.md` proves that the coefficients 𝒜\*, ℬ\* of §3 are single theta series over (Q)∞ (Theorem 117 there), as for F₁ and F₃ (Theorem 116 there, Observation M14 of v103).
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v106.md` proves that the coefficients 𝒜\*, ℬ\* of §3 are single theta series over (Q)∞ (Theorem 117 there), as for F₁ and F₃ (Theorem 116 there, Observation M14 of v103). `addendum-v107.md` proves Schur's identities (Lemma P88 there), so Lemma P84 and Theorem 115 are proved given Cauchy's summation only.
 
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order), **literature (read)**, **classical**.
 
