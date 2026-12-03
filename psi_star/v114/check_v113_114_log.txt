@@ -1,0 +1,13 @@
+v113 Lemma P94 (ii) at y = +-p^k, k = -6..6: True (3 s)
+v113 Lemma P94 (iv): F(1) = (1-p) nu(-p): True  F(1/p) = (1-p)(1 + 2 psi(p)): True  F(-1/p) = 1 - p: True
+v113 Observation M21: alpha+ = True  beta+ = True  beta- = True  F(-1) = (1-p) theta-flat: True
+v114 Lemma P95: F~(1) = -(1-p) nu(p): True  F~(1/p) = -(1-p)(phi - 1): True  F~(p) = -(1-p) phi/(2p): True
+v114 Lemma P95 (iii) at y = +1 p^0: F - F~ = (1-p) j(-y p^2; p^2)/((p; p^2)(-p/y; p^2)): True
+v114 Lemma P95 (iii) at y = +1 p^-1: F - F~ = (1-p) j(-y p^2; p^2)/((p; p^2)(-p/y; p^2)): True
+v114 Lemma P95 (iii) at y = -1 p^0: F - F~ = (1-p) j(-y p^2; p^2)/((p; p^2)(-p/y; p^2)): True
+v114 Lemma P95 (iii) at y = -1 p^-1: F - F~ = (1-p) j(-y p^2; p^2)/((p; p^2)(-p/y; p^2)): True
+v114: nu(p) + nu(-p) = 2(-p^2;p^2)^2(p^2;p^2)/(p^2;p^4): True   phi(p) + 2 psi(p) = product: True
+v114 Lemma P95 (iv), eps = +1: G = alpha H(eps) + beta H(eps/p) + G': True   G' starts [-1, 2, -4, 5, -4, 3, -6, 8, -7] (14 s)
+v114 Lemma P95 (iv), eps = -1: G = alpha H(eps) + beta H(eps/p) + G': True   G' starts [1, 0, 0, -1, 2, -3, 4, -4, 5] (15 s)
+v113 Lemma P94 (iii), eps = +1: G = alpha F(eps) + beta F(eps/p) + gamma, to p^100 (c_s down to p^-100, w_s to p^260): True (10 s)
+v113 Lemma P94 (iii), eps = -1: G = alpha F(eps) + beta F(eps/p) + gamma, to p^100 (c_s down to p^-100, w_s to p^260): True (10 s)
