@@ -1,0 +1,12 @@
+1. the exponents: every term of m(z) is +-theta_a(z)/eta(z)
+   all exponents are 0; entries of C: 18 nonzero, all +-1: True
+2. the identity of arrays in Q(zeta_140)
+   204 identities (6 rows, 2 columns, 17 theta series): all hold exactly
+   control, f(9) replaced by f(11): fails, as it must
+3. the classical formulas, numerically (30 digits)
+   eta: 9.94e-32;  theta_a, all 17: 1.79e-31;  S^2 - 1: 1.38e-30
+as stated
+
+real	0m3.714s
+user	0m2.803s
+sys	0m0.096s

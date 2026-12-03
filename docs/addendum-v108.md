@@ -1,10 +1,10 @@
 # Mock theta search: addendum v108 (the consistency test for the period route to M11 at k = 2: the matrix of theta quotients intertwines the transformation matrices of k = 1 and k = 2; what remains is one relation for the six remainders)
 
-Session of 3 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the check announced in `addendum-v105.md` §4, as a gate before another attempt at Observation M11 for k = 2. Result: it passes, to 80 digits. So the period route is consistent, and the statement that would prove M11 and M15 for k = 2 is now one explicit relation (†) for the six remainder series. (†) is not proved.
+Session of 3 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the check announced in `addendum-v105.md` §4, as a gate before another attempt at Observation M11 for k = 2. Result: it passes, to 80 digits, and then exactly: Theorem 119 (an exact computation in the field of 140th roots of unity, added the same day at Mario Klingemann's request). So the period route is consistent, and the statement that would prove M11 and M15 for k = 2 is now one explicit relation (†) for the six remainder series. (†) is not proved.
 
 **Independent check** (Claude Opus, 3 Dec 2026, `psi_star/v108/check_v108.py`, own code from the text; nothing from `intertwine.py`; 45 digits). Observation M16: the matrix m(z) built from the theta tables of v106 (with ε_a and the fractional powers of §0 item 1) satisfies m(z)W₁ = W₂m(−1/z) to 1.5·10⁻⁴⁵ and m(z + 1) = D₂m(z)D₁⁻¹ to 10⁻⁴⁵ at three z (|m| ≈ 2); W₁² = W₂² = 1. Controls: with the rows of W₂ permuted (β ↔ β′) the relation fails by 2.9, without the signs ε_a by 2.7. Not checked: the derivation of (†) in §2 and (†) itself.
 
-Labels: **verified** (numerically, to the stated precision), **derivation**.
+Labels: **proved, given …**, **verified** (numerically, to the stated precision), **derivation**, **classical (from memory)**.
 
 Notation. z in the upper half plane, Q = e(z) = e^{2πiz}. Components a = (α, β); Q_k(a) = α²/(8p) − β²/(8p′) with p = 2k + 3, p′ = 2k + 1. N_a^−(Q) = Q^{−Q_k(a)}𝒩⁻_a(Q) the series of negative coefficients of v99 §3 (𝒩⁻ the negative cone sum with integer exponents, v105). N₁(z) = (N⁻_{(3,1)}, N⁻_{(1,1)}) for k = 1 and N₂(z) = (N⁻_a)_a for the six components of k = 2. W_k = (4/√(pp′))·cos(παα′/(2p))·cos(πββ′/(2p′)) and D_k = diag(e(−Q_k(a))) (v99). f(a) = Σ_s (−1)ˢQ^{(35s²+as)/2}. u₀ = −𝒩⁻_{(3,1)}, u₋₁ = −Q·𝒩⁻_{(1,1)} (k = 1; Theorem 103 of v96).
 
@@ -17,7 +17,7 @@ Notation. z in the upper half plane, Q = e(z) = e^{2πiz}. Components a = (α, �
      m(z)_{a,(3,1)} = −ε_a·e((Q₁(3,1) − Q₂(a))z)·𝒜\*_a(Q),   m(z)_{a,(1,1)} = −ε_a·e((Q₁(1,1) + 1 − Q₂(a))z)·ℬ\*_a(Q),
 
    and ĉ(z)_a = ε_a·e(−Q₂(a)z)·𝒞\*_a(Q). The fractional powers cancel: every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²/280) divided by η(z) (for instance m_{(5,3),(3,1)} = (ϑ₁ + ϑ₂₉)/η).
-2. **Observation M16 (verified to 80 digits at three points; not proved).** m(z)·W₁ = W₂·m(−1/z), and m(z + 1) = D₂·m(z)·D₁⁻¹.
+2. **Observation M16 (verified to 80 digits at three points).** m(z)·W₁ = W₂·m(−1/z), and m(z + 1) = D₂·m(z)·D₁⁻¹. **Theorem 119 (proved, given the classical transformation formulas of η and of the theta series ϑ_a, and an exact computation):** Observation M16 holds.
 3. **What remains (derivation, §2).** Given M16, Observation M15 for k = 2 (all six components, in particular M11) is equivalent, up to the uniqueness argument of v96, to
 
      (†)  ĉ(z) + z⁻¹W₂·ĉ(−1/z) = m(z)·Ψ₁(−z) − Ψ₂(−z)   for Im z > 0,
@@ -32,9 +32,23 @@ Notation. z in the upper half plane, Q = e(z) = e^{2πiz}. Components a = (α, �
 
 The points lie on the unit circle, so that Im z = Im(−1/z) is small on both sides: |Q| = 0.15, 0.08, 0.02, and at 80 digits the terms up to Q⁹⁷, Q⁷³, Q⁴⁹ of the theta series are tested. (A first test with Im z about 1 was nearly blind to the theta characteristics: only the first terms matter there.) Controls: with the sign of the two rows α = 3 changed the difference is 2.2; with f(9) replaced by f(11) in one entry it is 7·10⁻¹¹, the size of the first term that changes.
 
+**Theorem 119 (proved, given the two classical formulas below and the exact computation of `exact.py`).** m(z)·W₁ = W₂·m(−1/z) for all z in the upper half plane.
+
+*Proof.* Let ϑ_a(z) = Σ_s (−1)ˢe(z(70s + a)²/280) for odd a, so that f(a) = Q^{−a²/280}ϑ_a and (Q)∞ = Q^{−1/24}η. Then ϑ_{−a} = ϑ_a, ϑ_{a+70} = −ϑ_a, hence ϑ_{70−a} = −ϑ_a and ϑ₃₅ = 0: the 17 series with a = 1, 3, …, 33 span all of them, and they are linearly independent, because the exponents M²/280 with M ≡ ±a modulo 70 are pairwise different for different a. In every term of m the powers of Q cancel (exact fractions, part 1 of the script), so m = C·ϑ/η with a 6 × 2 × 17 array C with entries 0, ±1 (18 nonzero).
+
+**Classical (from memory; both checked numerically to 30 digits in part 3 of the script):** η(−1/z) = √(z/i)·η(z); and for the series θ_c(z) = Σ_{M≡c (140)} e(zM²/280): θ_c(−1/z) = √(z/i)·140^{−1/2}·Σ_{k mod 140} e(−ck/140)θ_k(z) (Poisson summation). Since ϑ_a = θ_a − θ_{a+70}, only odd k contribute, the classes k and k + 70 combine to e(−ak/140)ϑ_k, and k and 70 − k combine to 2cos(πak/70)ϑ_k:
+
+  ϑ_a(−1/z) = √(z/i)·Σ_{k odd, 1≤k≤33} S_{ak}ϑ_k(z),   S_{ak} = (2/√35)·cos(πak/70).
+
+So m(−1/z) = C·S·ϑ(z)/η(z), and by the independence of the ϑ_k the claim is the identity of constant arrays
+
+  Σ_{j′} C[a, j′, k]·W₁[j′, j] = Σ_{a′,b} W₂[a, a′]·C[a′, j, b]·S[b, k]   for the 6 rows a, 2 columns j and 17 values of k,
+
+with W₁ = (2/√5)cos(παα′/10) (α, α′ ∈ {3, 1}; the factor cos(π/6) of β = β′ = 1 is included) and W₂ = (4/√35)cos(παα′/14)cos(πββ′/10). All entries lie in ℚ(ζ), ζ = e(1/140): the cosines are ½(ζⁿ + ζ⁻ⁿ), √5 = ζ²⁸ − ζ⁵⁶ − ζ⁸⁴ + ζ¹¹², and √35·√35 = 35. Both sides are computed in ℚ[x]/(x¹⁴⁰ − 1) with rational coefficients and the difference is reduced modulo the 140th cyclotomic polynomial: it is zero in all 204 cases. ∎
+
 *Remarks.*
 
-1. **This could be proved** by a finite exact computation: η and the series ϑ_a have explicit transformation matrices under z ↦ −1/z with entries in a cyclotomic field, and M16 is then an identity between constant matrices. Not done.
+1. Control in the exact computation: with f(9) replaced by f(11) the identity fails.
 2. **What it tests.** M16 involves all fifteen theta characteristics of Theorems 116, 117, the signs ε_a, and the matrices W₁, W₂ of v99, which come from Zwegers' formula and know nothing of the rule. So it is a test of the whole description of k = 2, independent of the power series comparisons.
 3. **The positive side is different.** The corresponding coefficients above the axis (the same series of rational functions read at q) are not theta series over (q)∞: (q)∞ times the coefficient of g₀ in F₁(2, 1; q) is 1 + q² + q³ + … with slowly growing positive coefficients (scratch computation; not identified).
 
@@ -67,13 +81,16 @@ So the relation for k = 2 holds if and only if (†) holds. Conversely, if (†)
 | `psi_star/v108/intertwine.py` | m(z)W₁ = W₂m(−1/z) at three points on the unit circle, 80 digits | differences below 5·10⁻⁸¹ |
 | | m(z + 1) = D₂m(z)D₁⁻¹ | 7·10⁻⁸¹ |
 | | controls: sign of the rows α = 3 changed; f(9) replaced by f(11) | 2.2; 7·10⁻¹¹ |
+| `psi_star/v108/exact.py` | the powers of Q in the 18 terms of m | all zero (exact fractions) |
+| | the 204 identities of constant arrays in ℚ(ζ₁₄₀) (Theorem 119) | all hold exactly; the control fails |
+| | η(−1/z) and ϑ_a(−1/z) (all 17), S² = 1, numerically | 10⁻³⁰ |
 
 ---
 
 ## 4. Open
 
 1. (†). No idea yet that I would rely on.
-2. An exact proof of M16 (Remark 1 of §1).
+2. The two classical transformation formulas used in Theorem 119 are quoted from memory (and checked numerically).
 3. The positive counterparts of 𝒜\*, ℬ\* (Remark 3 of §1).
 4. The hypotheses of Lemma P70 for the vector of k = 2.
 
@@ -81,4 +98,4 @@ So the relation for k = 2 holds if and only if (†) holds. Conversely, if (†)
 
 ## 5. Scripts
 
-`psi_star/v108/intertwine.py`, `run_log.txt`, `README.md`.
+`psi_star/v108/intertwine.py`, `run_log.txt`; `exact.py`, `run_log_exact.txt`; `README.md`.

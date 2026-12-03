@@ -584,8 +584,9 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - m(z)_{a,(3,1)} = −ε_a e((Q₁(3,1) − Q₂(a))z)𝒜\*_a, m(z)_{a,(1,1)} = −ε_a e((Q₁(1,1) + 1 − Q₂(a))z)ℬ\*_a, ε = −1 for α = 5, +1 for α = 3, 1; entries are ϑ/η with no stray power. M16: m(z)W₁ = W₂m(−1/z), 80 digits, three points with |z| = 1 (with Im z ≈ 1 the test is nearly blind to the characteristics: all f(a) ≈ 1).
 - Below the axis in the variable z = −x: N_k(z) + z⁻¹W_kN_k(−1/z) = −Ψ_k(−z). Remaining: (†) ĉ(z) + z⁻¹W₂ĉ(−1/z) = m(z)Ψ₁(−z) − Ψ₂(−z), ĉ_a = ε_a e(−Q₂(a)z)𝒞\*_a.
 - Positive side: (q)∞ × (coefficient of g₀ in F₁(2,1;q)) = 1 + q² + q³ + q⁴ + … (coefficients 1,0,1,1,1,1,1,1,1,1,2,2,2,2,3), not a theta series; h⁺_j = (−1)^jq^{(j²+4j−1)/4}/(q)_j · Σ_{s≡j+χ} q^{(s−χ+1)²/4}/(q)_s, g_j = a_j(1/q)g₀ + b_j(1/q)g₁ + c_j(1/q). Not identified; scratch /tmp/w/pos_split.py.
-- Next: (†) (no idea yet); exact proof of M16 by cyclotomic matrices; identify the positive coefficients.
-- Next free numbers: addendum v109, Theorem 119, Lemma P89, Observation M17, Corollary 10.
+- Theorem 119 (same day): M16 exactly. ϑ_a = Σ(−1)ˢe(z(70s+a)²/280), a odd 1..33 (17 independent series; ϑ_{70−a} = −ϑ_a), ϑ_a(−1/z) = √(z/i)(2/√35)Σ_k cos(πak/70)ϑ_k; m = Cϑ/η; 204 identities in ℚ[x]/(x¹⁴⁰−1) reduced mod Φ₁₄₀ (`exact.py`). W₁ = (2/√5)cos(παα′/10), √5 = ζ²⁸ − ζ⁵⁶ − ζ⁸⁴ + ζ¹¹².
+- Next: (†) (no idea yet); identify the positive coefficients.
+- Next free numbers: addendum v109, Theorem 120, Lemma P89, Observation M17, Corollary 10.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
