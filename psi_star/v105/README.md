@@ -11,4 +11,6 @@ Scripts of `docs/addendum-v105.md`.
 - `alpha3.py [order]` — k = 2, the components with α = 3: A. the two components as Rogers' series times the single sums 𝔴_± (Theorem 114 with Observation M15) and the inverse form; B. Theorem 115 (the pairings as characters of M(5,7) with second index 2); C. the finite identities of Lemma P84; D. the weights as Taylor coefficients of one function. `run_log_alpha3.txt` — output at order 300.
 - `ternary.py [R]` — §5: Rogers' products as theta series, the isometry of Lemma P85, and the comparison of the two lattice measures on the box |M|, |Y|, |X| ≤ R. `run_log_ternary.txt` — output for R = 60.
 
+- `audit.py [ORD] [JMAX]` — audit of the proof of Theorem 113 and Corollary 9 (added 3 Dec 2026): 1. each specialised Bailey step separately as a power series, with the pairs of Lemma 3.1 of the paper; 2. the two bases and the symmetries of images and targets, symbolically; 3. the sets of Corollary 9 against the cones, for all components with k ≤ 8. `run_log_audit.txt` — output at the defaults.
+
 Needs python-flint and sympy.

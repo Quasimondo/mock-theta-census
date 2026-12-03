@@ -1,0 +1,15 @@
+1. the Bailey steps one by one, to q^150
+   k = 2, l = 1: (2.2) and (L_j), (M_j) for j = 0..3: all hold
+   k = 2, l = 2: (2.2) and (L_j), (M_j) for j = 0..3: all hold
+   k = 3, l = 1: (2.2) and (L_j), (M_j) for j = 0..3: all hold
+   k = 3, l = 2: (2.2) and (L_j), (M_j) for j = 0..3: all hold
+   k = 3, l = 3: (2.2) and (L_j), (M_j) for j = 0..3: all hold
+2. the two bases (J <= 6)
+   lowest terms x^{-j} with coefficient 1 for the basis elements and their images; symmetries of images and targets: hold
+3. Corollary 9 on the level of sets (k <= 8)
+   D against the cone, both families, all components: as in the proof
+all hold
+
+real	0m3.975s
+user	0m3.086s
+sys	0m0.152s
