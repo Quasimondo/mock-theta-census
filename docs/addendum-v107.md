@@ -2,7 +2,7 @@
 
 Session of 3 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). v104 to v106 used two groups of classical identities quoted from memory: Schur's two polynomial identities (v104 §3) and Rogers' four identities for the series z₀₀, z₀₁, z₁₀, z₁₁ (v104 §4). Both are proved here by elementary means: the two sides of Schur's identities satisfy the same recurrence, and Rogers' identities follow from one finite identity of the same kind with 3 in place of 5. Every step is two applications of Pascal's rule for Gaussian binomial coefficients and a comparison of exponents; all steps are also checked by machine as exact polynomial identities. The only summation used is Cauchy's (Durfee rectangles), with its one-line proof.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 3 Dec 2026, `psi_star/v107/check_v107.py`, own code from the text; nothing from the scripts of v107; exact integer polynomials and series). Lemma P87 (a) for N ≤ 80; (R00), (R01), (R10), (R11) for j ≤ 40; Theorem 118, (Q)∞z_ab = T_a for all four, with z summed as q-series, exactly to Q⁴⁰⁰⁰; Lemma P88, D_κ and e_κ from the recurrence against the two Gaussian-binomial sums, κ ≤ 60. Controls (a wrong exponent, a wrong T_a, 5n − 1 for 5n + 1) fail. The derivations by Pascal's rules were read, not checked line by line; Cauchy's summation is classical.
 
 Labels: **proved**, **proved, given …**, **classical**.
 
