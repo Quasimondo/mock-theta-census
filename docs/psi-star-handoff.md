@@ -633,7 +633,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - P94: ℱ(y) = Σ y^r p^{r²+r}/(p³;p²)_r = (1−p) + p(1+yp)ℱ(yp²); G(ε) = Σ_s w_sℱ(εp^{−s}) = α_εℱ(ε) + β_εℱ(ε/p) + γ_ε; α_ε = Σ ε^lp^{l²+2l}(−εp;p²)_l/(p²;p²)_{2l}, β_ε = Σ ε^lp^{l²+3l+1}(−εp²;p²)_l/(p²;p²)_{2l+1}; c_{s+2} = (1−p) + (p+εp^{−s})c_s. ℱ(1) = (1−p)ν(−p), ℱ(1/p) = (1−p)(1+2ψ(p)), ℱ(−1/p) = 1−p.
 - M21: α₊ = (p¹⁴;p²⁸)∞/Π_{n≡±3,±4,±5,±7,±8,±9,±11 (28)}(1−pⁿ); β₊ = Q^{1/2}/[Π_{m≢0,±4 (14)}(1−Q^m)Π_{m≡±5 (14)}(1−Q^m)]; α₋(p) = α₊(−p); β₋ = Σ(−1)^j(p^{21j²+11j+1} + p^{21j²+17j+3} + p^{21j²+25j+7} + p^{21j²+31j+11}); ℱ(−1) = (1−p)Σ(−1)^jp^{j(3j+2)}(1+p^{2j+1}).
 - γ₊ = 0,0,0,1,−1,1,0,1,0,0,2,0,3,−3,6,−2,8,…; γ₋ = 0,0,0,1,−1,1,0,1,−2,2,0,2,−3,3,−2,6,… (in p): not identified; they depend on the base values chosen. Idea not tried: another particular solution of the recurrence (the one regular for s → +∞ is −(1−p)Σ_{k≥1}(εp^s)^kp^{k(k−1)}/(−εp^{s+1};p²)_k; at s = 0, ε = 1 it is −(1−p)ν(p)), and the same idea for the remainders 𝒞\* of k = 2.
-- Next free numbers: addendum v114, Theorem 122, Lemma P95, Observation M22, Corollary 11.
+
+**Addendum v114 (3 Dec 2026, Claude Fable 5.2): the second solution of the recurrence of v113.** `docs/addendum-v114.md`, `psi_star/v114/second.py`. In `docs/blr-components-theorems-v1.md`, Part 7.
+
+- Mario asked whether the second particular solution (value −(1−p)ν(p) at y = 1) was defined anywhere: it was not (only the one line in the v113 block above).
+- P95: ℱ̃(y) = −(1−p)Σ_{k≥1}y^{−k}p^{k(k−1)}/(−p/y;p²)_k, the unique solution → 0 at ∞; poles at −p^{2i+1}; ℱ̃(1) = −(1−p)ν(p), ℱ̃(1/p) = −(1−p)(φ(p)−1), ℱ̃(p) = −(1−p)φ(p)/(2p), ℱ̃(−1/p) = −(1−p)((p;p²)∞−1). ℱ − ℱ̃ = (1−p)j(−yp²;p²)/((p;p²)∞(−p/y;p²)∞) (Liouville on ℂ*/p^{2ℤ}; constant from y = −1/p). ℱ(−1) = ℱ̃(−1).
+- G(ε) = α_εℋ(ε) + β_εℋ(ε/p) + G′(ε), G′(ε) = −(1−p)Σ_{s≥0,k≥1}ε^kp^{s(s+1)/2+sk+k(k−1)}/((p²;p²)_s(−εp^{s+1};p²)_k). G′(1) = −1,2,−4,5,−4,3,−6,8,−7,6,…; G′(−1) = 1,0,0,−1,2,−3,4,−4,5,−6,9,…: not identified.
+- For k = 2: the equation of k = 1 has no solution in powers of 1/z (c₀ = 0 and c₀ = 1): the resonance of v89; a regularised second solution was not examined.
+- Next free numbers: addendum v115, Theorem 122, Lemma P96, Observation M22, Corollary 11.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

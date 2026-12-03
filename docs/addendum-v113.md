@@ -4,6 +4,8 @@ Session of 3 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Mario Kli
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 3 Dec 2026): the idea of §3 item 5 is carried out in `addendum-v114.md`. The second solution is defined there (the solution of the recurrence that is a power series in 1/y); its difference to ℱ is a theta quotient, so G(ε) is modular plus one double sum G′(ε). The double sum is not identified.
+
 Labels: **proved**, **verified** (exact power series to the stated order), **literature (read)**, **literature (seen in a search result)**, **from memory**.
 
 Notation. p = Q^{1/2}. From v111: A_t = Q^{t²/2−t/2}·ω(Q^{3/4−t/2}; Q)/(Q^{3/2}; Q)_{t−1} (the case j = 1), S₊ = Σ_{t≥1} A_t, S₋ = Σ_{t≥1} (−1)^t A_t, so that 𝒞₂(u_{1,0}) = c·[S₊·X₁(Q̃) + i·Q̃^{−1/4}S₋·χ(Q̃)] (Lemma P93). Here:

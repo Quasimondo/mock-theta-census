@@ -1,0 +1,19 @@
+1. the recurrence for Ft
+   p^s Ft(eps p^(-s-2)) = p^s (1-p) + (p^(s+1) + eps) Ft(eps p^(-s)),  eps = +-1, s = 0, 1, 2 holds
+2. the values
+   Ft(1) = -(1-p) nu(p)                                                                     holds
+   Ft(1/p) = -(1-p)(phi(p) - 1)                                                             holds
+3. Lemma P95
+   F(1) - Ft(1) = (1-p) 2 (-p^2;p^2)^2 (p^2;p^2)/((p;p^2)(-p;p^2))                          holds
+   nu(p) + nu(-p) = 2 (-p^2;p^2)^2 (p^2;p^2)/(p^2;p^4)                                      holds
+   F(1/p) - Ft(1/p) = (1-p) (-p;p^2)^2 (p^2;p^2)/((p;p^2)(-p^2;p^2))                        holds
+   phi(p) + 2 psi(p) = (-p;p^2)^2 (p^2;p^2)/((p;p^2)(-p^2;p^2))                             holds
+   F(-1) = Ft(-1)                                                                           holds
+   F(-1/p) - Ft(-1/p) = (1-p)(p;p^2)_inf                                                    holds
+4. the decomposition
+   eps =  1: G(eps) = alpha H(eps) + beta H(eps/p) + G'(eps)                                holds
+   eps = -1: G(eps) = alpha H(eps) + beta H(eps/p) + G'(eps)                                holds
+5. the new remainders
+   G'(1) : [-1, 2, -4, 5, -4, 3, -6, 8, -7, 6, -9, 10, -10, 9, -12, 13, -12, 10, -15, 17, -19, 17, -22, 23, -24, 23, -32, 32, -34, 31, -44, 46, -51, 49, -63, 64, -74, 70, -90, 91, -105, 101, -129, 130]
+   G'(-1): [1, 0, 0, -1, 2, -3, 4, -4, 5, -6, 9, -10, 12, -13, 16, -17, 22, -24, 27, -29, 35, -35, 42, -47, 54, -55, 64, -68, 80, -81, 92, -98, 113, -115, 133, -140, 162, -164, 186, -195, 225, -229, 261, -272]
+all hold
