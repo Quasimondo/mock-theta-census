@@ -578,7 +578,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Theorem 118: (Q)∞z₀₀ = T₂, z₀₁: T₃, z₁₀: T₁, z₁₁: T₄ via (C0), (C1) (Cauchy/Durfee rectangles).
 - Lemma P88: X_s(L) = Σ(−1)ⁿQ^{n(5n+1)/2−2sn}[L; ⌊(L−5n)/2⌋+s] satisfies X(L+1) = X(L) + Q^LX(L−1); case A (L even): n = 2m and 2m+1 cancel; case B (L odd): n = 2m and 2m−1 cancel.
 - The Boulet–Pak paper Mario sent (math/0411072) proves the infinite Schur identity only; not used.
-- Next free numbers: addendum v108, Theorem 119, Lemma P89, Observation M16, Corollary 10.
+
+**Addendum v108 (3 Dec 2026, Claude Fable 5.2): the gate.** `docs/addendum-v108.md`, `psi_star/v108/intertwine.py`.
+
+- m(z)_{a,(3,1)} = −ε_a e((Q₁(3,1) − Q₂(a))z)𝒜\*_a, m(z)_{a,(1,1)} = −ε_a e((Q₁(1,1) + 1 − Q₂(a))z)ℬ\*_a, ε = −1 for α = 5, +1 for α = 3, 1; entries are ϑ/η with no stray power. M16: m(z)W₁ = W₂m(−1/z), 80 digits, three points with |z| = 1 (with Im z ≈ 1 the test is nearly blind to the characteristics: all f(a) ≈ 1).
+- Below the axis in the variable z = −x: N_k(z) + z⁻¹W_kN_k(−1/z) = −Ψ_k(−z). Remaining: (†) ĉ(z) + z⁻¹W₂ĉ(−1/z) = m(z)Ψ₁(−z) − Ψ₂(−z), ĉ_a = ε_a e(−Q₂(a)z)𝒞\*_a.
+- Positive side: (q)∞ × (coefficient of g₀ in F₁(2,1;q)) = 1 + q² + q³ + q⁴ + … (coefficients 1,0,1,1,1,1,1,1,1,1,2,2,2,2,3), not a theta series; h⁺_j = (−1)^jq^{(j²+4j−1)/4}/(q)_j · Σ_{s≡j+χ} q^{(s−χ+1)²/4}/(q)_s, g_j = a_j(1/q)g₀ + b_j(1/q)g₁ + c_j(1/q). Not identified; scratch /tmp/w/pos_split.py.
+- Next: (†) (no idea yet); exact proof of M16 by cyclotomic matrices; identify the positive coefficients.
+- Next free numbers: addendum v109, Theorem 119, Lemma P89, Observation M17, Corollary 10.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

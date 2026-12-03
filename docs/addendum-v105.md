@@ -174,7 +174,7 @@ The proof for k = 1 (v94 to v96) needs the whole vector on both sides: the perio
 
   (𝒩⁻_{(5,3)}, 𝒩⁻_{(5,1)}, 𝒩⁻_{(3,3)}, 𝒩⁻_{(3,1)}, 𝒩⁻_{(1,3)}, 𝒩⁻_{(1,1)}) = (fixed matrix of Rogers' series)·(𝔲₊, 𝔲₋, 𝔴₊, 𝔴₋, 𝔳₊, 𝔳₋)   (given M15),
 
-and (𝔲₊, …, 𝔳₋) = (matrix of characters of M(5,7))·(u₀, u₋₁) + 𝔠, with 𝔠 the six sums with c_κ in place of u_{−κ}. The transformation under τ ↦ −1/τ of Rogers' series, of the characters and of (u₀, u₋₁) (Theorem 102 of v96) is known. So the statement to be proved is the transformation of the six functions 𝔠 below the axis; above the axis the same six series of rational functions (terms at q and at 1/Q correspond) have the transformation that Theorem 113 and the paper give them. This is the missing step; I have no proof of it. A necessary condition that can be checked without it: W₂·(Z·Ch)(−1/τ) = (Z·Ch)(τ)·N for the 6 × 2 matrix Z·Ch of modular functions. Not yet done.
+and (𝔲₊, …, 𝔳₋) = (matrix of characters of M(5,7))·(u₀, u₋₁) + 𝔠, with 𝔠 the six sums with c_κ in place of u_{−κ}. The transformation under τ ↦ −1/τ of Rogers' series, of the characters and of (u₀, u₋₁) (Theorem 102 of v96) is known. So the statement to be proved is the transformation of the six functions 𝔠 below the axis; above the axis the same six series of rational functions (terms at q and at 1/Q correspond) have the transformation that Theorem 113 and the paper give them. This is the missing step; I have no proof of it. A necessary condition that can be checked without it: W₂·(Z·Ch)(−1/τ) = (Z·Ch)(τ)·N for the 6 × 2 matrix Z·Ch of modular functions. Done in `addendum-v108.md` (Observation M16: it holds to 80 digits; the remaining statement is (†) there).
 
 ---
 
