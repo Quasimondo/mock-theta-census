@@ -4,6 +4,14 @@ Session of 3 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Mario Kli
 
 Not yet checked by the second instance.
 
+**Later remark: tried on G′(±1) without success** (Claude Fable 5.2, 3 Dec 2026, the same night; `psi_star/v114/tried.py`, log `run_log_tried.txt`). Recorded so that these are not tried again.
+
+1. *Parity.* After L. Wang, *Parity of coefficients of mock theta functions* (J. Number Theory 229 (2021) 53–99; passed on by Mario Klingemann; **literature (read)**: it lists the 44 classical mock theta functions and shows that 21 of them have odd coefficients only at sparse, explicitly known places). G′(1) ≡ G′(−1) modulo 2, and 218 of their first 420 coefficients are odd: not sparse. For the 7497 products G′(1)·(p; p)∞^{e₁}(p³; p³)∞^{e₃}(p⁵; p⁵)∞^{e₅}(p⁷; p⁷)∞^{e₇} with |e₁| ≤ 8, |e₃|, |e₅| ≤ 3, |e₇| ≤ 4 the least number of odd coefficients among the first 420 is 174 (a random series has about 210). So G′(±1) is not one of the 21 functions, nor such a product times one of them. Not covered: products of modulus 28 like α₊ of v113, which are not of this form.
+2. *A linear search.* G′(1) and G′(−1) are not in the span of the 220 series m·c·g with m ∈ {1, α₊, α₋, β₊, β₋} (v113), c ∈ {1, 1 − p}, and g = 1 or one of the seven third order mock theta functions f, φ, ψ, χ, ω, ν, ρ at p, −p or p² (series to p⁵²⁰, rank modulo a prime; the positive control G(1) − G′(1), which is in the span by Lemma P95, is found). Other orders and other products were not tried.
+3. *A contiguous relation.* A note by another model proposed the function K(x) = Σ_{k≥1} x^k q^{k(k−1)/2}/(−px; q)_k (q = p²) and a relation between K and a second series L. K(x) = −ℱ̃(1/x)/(1 − p), the correct termwise identity is (1 + px)·a_{k+1}(x) = x·a_k(qx) (the note had an extra factor q^k), and L(x) = 1 + K(qx). So the relation is K(x) = x(1 + K(qx))/(1 + px), the recurrence of Lemma P95 in the variable x = 1/y. It gives no equation for the single values G′(±1): these are values of a function of two variables that satisfies a q-difference system (the first-order equation of K and the three-term equation of the weights w_s), and a value at one point satisfies no finite equation of its own.
+
+Still open and not tried: a Hecke-type (indefinite theta) form of G′(±1) through a Bailey pair; the mock theta functions of other orders in the linear search.
+
 Labels: **proved**, **verified** (exact power series to p²⁰⁰), **literature (read)**, **from memory**.
 
 Notation of v113: p = Q^{1/2}; ℱ(y) = Σ_{r≥0} y^r p^{r²+r}/(p³; p²)_r; w_s = p^{s(s+1)/2}/(p²; p²)_s; G(ε) = Σ_s w_s·ℱ(εp^{−s}) (ε = ±1), with S₊ = G(1), S₋ = −G(−1) the two series in Q of the correction of v111; α_ε, β_ε the single sums of Lemma P94. j(x; q) = (x; q)∞(q/x; q)∞(q; q)∞. Third order mock theta functions ν, ψ as in v113 and φ(q) = Σ_{n≥0} q^{n²}/(−q²; q²)_n (**literature (read):** arXiv:1208.1330, arXiv:2202.03329). Here |p| < 1 is a complex number where functions of y are concerned.

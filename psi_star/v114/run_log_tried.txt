@@ -1,0 +1,11 @@
+1. parity
+   G'(1) = G'(-1) modulo 2 (first 420 coefficients): True;  odd coefficients: 218 of 420
+   first 80 coefficients modulo 2: 10010100101001010011110101000100111000011110010000011011100011110100110001101010
+   G'(1) * (p;p)^e1 (p^3;p^3)^e3 (p^5;p^5)^e5 (p^7;p^7)^e7 modulo 2, |e1| <= 8, |e3|, |e5| <= 3, |e7| <= 4 (7497 products):
+   the five lowest numbers of odd coefficients among the first 420 (count, e1, e3, e5, e7): [(174, 7, -2, -1, 1), (175, -3, -2, -2, -4), (176, -1, 0, -2, -4), (176, 3, 3, 1, 4), (176, 7, 0, -3, 4)];  a random series has about 210
+2. linear search
+   f(q) = [1, 1, -2, 3, -3, 3, -5, 7, -6] ...   rho(q) = [1, -1, 0, 1, 0, -1, 1, -1, 0] ...
+   220 candidate series to p^520, rank 195 modulo 1000003
+   positive control, G(1) - G'(1) in the span: True
+   G'( 1) in the span: False
+   G'(-1) in the span: False

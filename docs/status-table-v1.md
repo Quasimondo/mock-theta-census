@@ -1306,7 +1306,7 @@ Check: **not yet checked**; 1 later remark. In the consolidated documents: BLR.
 
 ### v114. addendum v114 (the second solution of the recurrence of v113: the one that is a power series in 1/y; the difference of the two solutions is a theta quotient, so the homogeneous part of the series in Q becomes modular and everything else is one double sum, which is not identified)
 
-Check: **not yet checked**. In the consolidated documents: BLR.
+Check: **not yet checked**; 1 later remark. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
