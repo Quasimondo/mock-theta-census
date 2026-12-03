@@ -1,0 +1,27 @@
+(a) invariance under Gamma(840), weight 1. Per matrix, over 6 random cosets of each lattice:
+    largest |theta(A tau) - (c tau + d) theta(tau)|, and largest |theta(tau)| (the terms of the series have modulus <= 1)
+   A = (-1679 -3360; 840 1681): error 2.47e-34, size 12.5
+   A = (3361 2816520; 1680 1407841): error 6.32e-32, size 29.0
+   A = (-3359 -945000; 2520 708961): error 5.27e-31, size 28.8
+   A = (-2519 -530880; 3360 708121): error 7.13e-32, size 22.4
+   A = (-1679 -471240; 2520 707281): error 1.96e-31, size 22.5
+   A = (5041 4204200; 840 700561): error 5.98e-31, size 16.8
+   A = (-7559 -22680; 2520 7561): error 3.03e-33, size 37.5
+   A = (-1679 -705600; 6720 2824081): error 1.13e-31, size 51.8
+   A = (5881 544320; 7560 699721): error 8.36e-31, size 36.5
+   A = (-7559 -1604400; 3360 713161): error 1.13e-30, size 50.0
+   A = (841 352800; 1680 704761): error 5.65e-32, size 25.9
+   A = (9241 7660800; 840 696361): error 5.97e-31, size 16.8
+   A = (2521 527520; 3360 703081): error 7.11e-32, size 22.4
+   A = (-10919 -8268960; 8400 6361321): error 1.4e-29, size 19.7
+   A = (-2519 -1270080; 12600 6352921): error 8.72e-32, size 0.0569
+   A = (-2519 -605640; 5880 1413721): error 9.57e-31, size 33.1
+   worst error: 1.4e-29; smallest size: 0.0569
+(b) tau -> -1/tau at tau = 0.13 + 0.8 i, all cosets with 0 <= c1 < 6, 0 <= c2 < 6 of each lattice: largest error and smallest |theta(-1/tau)|
+   worst error: 6.91e-41; smallest size: 0.000174
+(c) control: the same test with matrices of Gamma(420) and of Gamma(210) (largest error over 6 cosets and 4 matrices)
+   Gamma(420), not in Gamma(840), lattice 15 m^2 + 35 s^2: 2.04e-31
+   Gamma(420), not in Gamma(840), lattice 6 m^2 + 70 s^2: 34.2
+   Gamma(210), not in Gamma(840), lattice 15 m^2 + 35 s^2: 13.7
+   Gamma(210), not in Gamma(840), lattice 6 m^2 + 70 s^2: 32.5
+both tests pass
