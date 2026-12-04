@@ -721,7 +721,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 
 - g(1) = arctan(sqrt3 tanh(1/2)) = 0.674991 (had been rounded upwards as a lower bound): constants of Thm 122 Step 5 are 0.3374, 0.2124, 0.0874. Clausen constant of Thm 123 Step 5: 3 ln2/(16 pi) = 0.04137, text has 0.0413. In P102 (ii): 0.3374, 0.1137, 0.0413; the bound 0.0371 stands.
 - Thm 123 Step 6: on v = -i pi + s the kernel has xi^2 LARGE; |chi| <= (1 - e^{-pi})^{-1} e^{-2 pi s cos/|t|}; now written out.
-- LESSON: when a proof uses a numerical value as a lower (upper) bound, round it down (up) and say which way; the slip was an equality sign over a rounded number.
+- LESSON: when a proof uses a numerical value as a lower (upper) bound, round it down (up) and say which way; the slip was an equality sign over a rounded number. Negative numbers: an upper bound is rounded towards zero. A constant taken from another addendum into an inequality is recomputed where it is used (v127).
 - The audit's remark on Step 3 of Thm 122 (distance from the poles) was a misreading: the arcs lie in Re w >= 1/tau.
 - Not audited by anyone line by line: Theorem 120 (v110), Lemmas Phi, S, F (v16), B, L (v19).
 
@@ -762,7 +762,13 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Step 5: tail beyond a = 6 written out (sum_{l>=L} e^{-c l^2} <= e^{-c L^2}/(1 - e^{-2cL})).
 - Corollary 14: remark on scope added (mock modular = depth one, as in the Lemma of v28; higher depth not excluded).
 - Fourth rounding slip of the same kind found by the audits; texts written before the rounding rule of v123.
-- Next free numbers: addendum v127, Theorem 126, Lemma P104, Observation M27, Corollary 15.
+
+**Addendum v127 (4 Dec 2026, evening, Claude Fable 5.2): a fourth note by ChatGPT, on v126.** `docs/addendum-v127.md`, `psi_star/v127/step5.py`. No new statements.
+
+- P103 (e) of v122: tail exponents with T = e^{-6s}/(s(1 - e^{-6s})) = 0.16402 are -7.7218 (< -7.72) and -6.6183 (< -6.61); the second had been rounded the wrong way in the text (script and log were right). Better: Li_2(x) <= x/(1-x) gives T* = e^{-6s}/(1 - e^{-6s}) = 0.07335, exponents -7.9031 (< -7.90), -6.7996 (< -6.79).
+- Step 5 tail in v121, v126: the factor rho^{-C} of P102 (i) restored: tail <= rho^{-C} e^{-6.79/rho}.
+- LESSON (added to the rounding rule): a constant taken from another addendum into an inequality is recomputed where it is used; v126 copied a wrongly rounded number from v122 after the rule existed.
+- Next free numbers: addendum v128, Theorem 126, Lemma P104, Observation M27, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

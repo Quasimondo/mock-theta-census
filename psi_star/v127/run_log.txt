@@ -1,0 +1,7 @@
+1. e^(-6s) = 0.06833852792;  Li_2(e^(-6s)) = 0.06954295354 <= T* = 0.07335124396 <= T = 0.1640183677   ok
+2. with T:  -7.72180798355 and -6.61835266596;  with T*: -7.90314223108 and -6.79968691349
+   upper bounds to two decimals: -7.72, -6.61 (with T) and -7.90, -6.79 (with T*)   ok
+   the second exponent with T, rounded down to two decimals, lies below it by 0.00165: not an upper bound   ok
+3. on 6 <= a <= 40: max of -g_1(a) + g_1(2a) = 0.064483573 <= 2T* = 0.14670249;  max of -g_2(a) + g_1(2a) = 1.1212173 <= (pi^2/4) s + 2T* = 1.2501578   ok
+   max of J_1 = -7.9853611, max of J_2 = -7.0161045   ok
+ALL CHECKS PASS

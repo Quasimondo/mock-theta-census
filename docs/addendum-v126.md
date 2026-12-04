@@ -4,6 +4,8 @@ Session of 4 Dec 2026, evening (Claude Fable 5.2 with Mario Klingemann). Mario K
 
 Not yet checked by the second instance. No new statements.
 
+**Correction** (4 Dec 2026, `docs/addendum-v127.md`; after a further note by another model). In Step 5 of §1 the first version took the tail exponent from Lemma P103 (e) of v122 as it was printed there, rounded in the wrong direction, and left out the factor ρ^{−C} of Lemma P102 (i). The text now has the bound with T\* = e^{−6s}/(1 − e^{−6s}), the exponents −7.90 and −6.79, and the factor. The earlier wording is in the git history of this file.
+
 Labels: **proved** (the corrected step is written out below), **verified** (numerics).
 
 Notation of v121: the ray arg x = ε₁ = arctan ½, s = sin ε₁ = 1/√5, ρ = |t|, a = rρ, b = sρ for the indices r, s of the double sum, Λ(a, b) = −(s/2)(a² − ab + b²/2) + g₂(a) + g₁(b), Z = exp(Cl₂·cos ε₁/ρ).
@@ -33,7 +35,7 @@ Notation of v121: the ray arg x = ε₁ = arctan ½, s = sin ε₁ = 1/√5, ρ 
 
 Together with the factor ρ^{−C} of Lemma P102 (i): |Σ_{r>0.4/ρ}| ≤ ρ^{−C}·(e^{0.82/ρ} + e^{0.684/ρ}) = o(Z).
 
-*Step 5.* For a ≥ 6, by Lemma P103 (e): −(s/2)a² − g₁(a) + g₁(2a) ≤ −(s/2)a² + 2T and −(s/2)a² − g₂(a) + g₁(2a) ≤ −(s/2)a² + (π²/4)s + 2T, with T = e^{−6s}/(s(1 − e^{−6s})). With c = sρ/2, L = ⌈6/ρ⌉ and l² ≥ L² + 2L(l − L): Σ_{l≥L} e^{−cl²} ≤ e^{−cL²}/(1 − e^{−2cL}) ≤ e^{−18s/ρ}/(1 − e^{−6s}). So the terms with a ≥ 6 add up to at most C·e^{−6.62/ρ}, and the at most C/ρ terms with a ≤ 6 are bounded by (I′).
+*Step 5.* For a ≥ 6, |g_i(a) − g_i(∞)| ≤ Li₂(e^{−sa}) ≤ T\* := e^{−6s}/(1 − e^{−6s}) = 0.07336, because Li₂(x) ≤ x/(1 − x). So −(s/2)a² − g₁(a) + g₁(2a) ≤ −(s/2)a² + 2T\* and −(s/2)a² − g₂(a) + g₁(2a) ≤ −(s/2)a² + (π²/4)s + 2T\*. With c = sρ/2, L = ⌈6/ρ⌉ and l² ≥ L² + 2L(l − L): Σ_{l≥L} e^{−cl²} ≤ e^{−cL²}/(1 − e^{−2cL}) ≤ e^{−18s/ρ}/(1 − e^{−6s}). Each term carries the factor ρ^{−C} of Lemma P102 (i). So the terms with a ≥ 6 add up to at most ρ^{−C}·exp((−18s + 2T\*)/ρ), resp. ρ^{−C}·exp((−18s + (π²/4)s + 2T\*)/ρ), and the exponents are −7.9031 < −7.90 and −6.7996 < −6.79. The at most C/ρ terms with a ≤ 6 are bounded by (I′).
 
 ---
 

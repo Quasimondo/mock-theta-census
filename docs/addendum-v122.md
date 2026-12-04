@@ -4,6 +4,8 @@ Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann
 
 Not yet checked by the second instance.
 
+**Correction** (4 Dec 2026, `docs/addendum-v127.md`; after a note by another model). In (e) of §1 the second of the two tail exponents had been rounded downwards in the second decimal, where an upper bound is stated. The text now gives both exponents with four decimals and the bounds −7.72 and −6.61, and adds the sharper values that Li₂(x) ≤ x/(1 − x) gives. The script and its log, which print the exponents with twelve decimals, were right and are unchanged; Lemma P103 is unchanged. The earlier wording is in the git history of this file.
+
 Labels: **proved, given …** (complete once the named software is trusted; nobody else has checked it), **verified** (numerics).
 
 Notation of v121 on the ray tan ε = ½: s = sin ε = 5^{−1/2}, z = t̂ = (1 − 2i)/√5, |z| = 1; g₁(b) = −∫₀^b log|1 − e^{−uz}| du, g₂(a) = −∫₀^a log|1 + e^{−uz}| du; Λ(a, b) = −(s/2)(a² − ab + b²/2) + g₂(a) + g₁(b). New: J₁(a) = −(s/2)a² − g₁(a) + g₁(2a), J₂(a) = −(s/2)a² − g₂(a) + g₁(2a); D(u) = −log(1 − e^{−su}), D̄(u) = −log(su) + su/2, G(x) = ∫₀^x D̄ = x(1 − log(sx)) + sx²/4.
@@ -43,7 +45,7 @@ Since |B_{2n}|/(2n)! = 2ζ(2n)/(2π)^{2n} ≤ (π²/3)/(2π)^{2n}, the terms aft
 
 *(d) Outside the square of (I).* The form a² − ab + b²/2 has the smaller eigenvalue (3 − √5)/4. If a > 12.51 or b > 12.51 then a² + b² > 12.5², and Λ ≤ π²/(3s) − (s/2)·((3 − √5)/4)·12.5² = 0.6837.
 
-*(e) (I′).* J_i′(a) ≤ −sa + D(a) + 2D(2a) ≤ −s·a₀ + 3D̄(a₀) on [a₀, a₀ + h], a₀ > 0, for i = 1, 2, by (b). On the first cell [0, h]: J_i(a) ≤ a·log 2 + G(2a) ≤ h·log 2 + G(2h) ≤ 3G(h), the last because 3G(h) − G(2h) − h·log 2 = h(1 − log(sh) + log 2) − sh²/4 > 0. For a ≥ 6: |g_i(a) − g_i(∞)| ≤ Li₂(e^{−sa}) ≤ T := e^{−6s}/(s(1 − e^{−6s})), so J₁ ≤ −18s + 2T = −7.72 and J₂ ≤ −18s + (π²/4)s + 2T = −6.62.
+*(e) (I′).* J_i′(a) ≤ −sa + D(a) + 2D(2a) ≤ −s·a₀ + 3D̄(a₀) on [a₀, a₀ + h], a₀ > 0, for i = 1, 2, by (b). On the first cell [0, h]: J_i(a) ≤ a·log 2 + G(2a) ≤ h·log 2 + G(2h) ≤ 3G(h), the last because 3G(h) − G(2h) − h·log 2 = h(1 − log(sh) + log 2) − sh²/4 > 0. For a ≥ 6: |g_i(a) − g_i(∞)| ≤ Li₂(e^{−sa}) ≤ T := e^{−6s}/(s(1 − e^{−6s})) = 0.16402 (the bound of the script), so J₁(a) ≤ −(s/2)a² + 2T ≤ −18s + 2T = −7.7218 < −7.72 and J₂(a) ≤ −(s/2)a² + (π²/4)s + 2T ≤ −18s + (π²/4)s + 2T = −6.6183 < −6.61. Since Li₂(x) ≤ x/(1 − x) for 0 < x < 1, the smaller T\* := e^{−6s}/(1 − e^{−6s}) = 0.07336 serves as well and gives −7.9031 < −7.90 and −6.7996 < −6.79.
 
 *(f) The computation.* The script encloses g₁, g₂ at the nodes by (a) in interval arithmetic with 40 digits (`mpmath.iv`), rounds the endpoints outwards to double precision by one further unit in the last place, and evaluates the cell bounds of (c), (e) in extended precision (64-bit mantissa), adding 10⁻⁸ to each. For (I): step 0.01 on [0.4, 12.51] × [0, 12.51]; 117 cells have a bound above 0.82, all inside [0.40, 0.44] × [0.92, 1.34]; on [0.4, 0.442] × [0.9, 1.352] with step 0.002 the largest bound is 0.81671763, at the cell of (0.4, 1.128). For (I′): step 0.005 on [0, 6.005]; for J₁, 45 cells have a bound above 0.27, all inside [0.15, 0.375]; with step 0.001 there the largest bound is 0.26495286; for J₂ the largest bound on the first grid is 1.51159922. Every cell of the first grids either has a bound below the threshold or lies in a refined region, and the script asserts both. ∎
 
