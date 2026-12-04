@@ -1,0 +1,11 @@
+1. g(1) = 0.674991133244 (the proof of v118 had 0.675)
+   largest second derivative of g on (0, 12]: -5.43e-6 (concave)
+   smallest value of int_0^r g - 0.3374 min(r^2, r) on (0, 12]: 9.56e-6
+   0.3374 - 1/8 = 0.2124, and -0.6749 r + 0.3375 + r/4 <= -0.0874 r for r >= 1: at r = 1 the two sides are -0.0874 and -0.0874
+2. 3 log 2/(16 pi) = 0.04136917503 (the proof of v120 had 0.0414)
+   largest value of Cl2(theta) - Cl2(pi/3) + 0.0413 (theta - pi/3)^2 on [0, 5 pi/3]: 1.61e-63
+3. as first printed: smallest value of int_0^r g - 0.3375 min(r^2, r): 9.55e-6; largest value of the Clausen expression with 0.0414: 1.61e-63
+   (the true constants are larger: int_0^1 g = 0.378945, and (Cl2(pi/3) - Cl2(5 pi/3))/(4 pi/3)^2 = 0.115689)
+4. max of 0.2237 r - 0.3374 r^2 = 0.037078905 (Lemma P102 uses 0.0371); 0.3374 - 0.2237 = 0.1137
+5. sup of |chi| e^(2 pi s cos/|t|) on v = -i pi + s, four angles, three |t|: 1.0075893; 1/(1 - e^-pi) = 1.0451657
+ALL CHECKS PASS

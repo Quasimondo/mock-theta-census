@@ -716,7 +716,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Checked: enclosures against mp.polylog (400 nodes) and quadrature; cell bounds at 75 000 random points; three imprecise comments in the script (D-bar not monotone beyond 2/s; a spare factor 1/s; the first cell of (I′) unexplained), none affecting it.
 - PITFALL for such checks: pass grid nodes as rationals, not floats (0.4 as a double is off by 2e-17, more than the enclosure allows).
 - So Theorem 124, Corollary 14 rest on: Corollary 13, Lemma P102 (estimates inside Thms 122, 123), P95, P101, P103, Lemma of v28. NOT DONE: O(|t|) error; M22 elsewhere; (†).
-- Next free numbers: addendum v123, Theorem 125, Lemma P104, Observation M26, Corollary 15.
+
+**Addendum v123 (4 Dec 2026, Claude Fable 5.2): corrections after an audit by ChatGPT of Theorems 122, 123, Lemma P102.** `docs/addendum-v123.md`, `psi_star/v123/constants.py`. No new statements; not in the consolidated document except through the corrected text of v118, v120, v121.
+
+- g(1) = arctan(sqrt3 tanh(1/2)) = 0.674991 < 0.675: constants of Thm 122 Step 5 now 0.3374, 0.2124, 0.0874 (were 0.3375, 0.2125, 0.0875). Clausen constant of Thm 123 Step 5: 3 ln2/(16 pi) = 0.04137, text now 0.0413 (was 0.0414). In P102 (ii): 0.3374, 0.1137, 0.0413; the bound 0.0371 stands.
+- Thm 123 Step 6: on v = -i pi + s the kernel has xi^2 LARGE; |chi| <= (1 - e^{-pi})^{-1} e^{-2 pi s cos/|t|}; now written out.
+- LESSON: when a proof uses a numerical value as a lower (upper) bound, round it down (up) and say which way; "g(1) = 0.675" was an equality sign over a rounded number.
+- The audit's remark on Step 3 of Thm 122 (distance from the poles) was a misreading: the arcs lie in Re w >= 1/tau.
+- Not audited by anyone line by line: Theorem 120 (v110), Lemmas Phi, S, F (v16), B, L (v19).
+- Next free numbers: addendum v124, Theorem 125, Lemma P104, Observation M26, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
