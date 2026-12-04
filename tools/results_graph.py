@@ -186,8 +186,20 @@ for f in sorted(glob.glob('docs/psi-star-stress-test-v*.md')):
     for nid, n in nodes.items():
         pat = r'\b' + re.escape(n['kind']) + r' ' + re.escape(n['label']) + r'\b'
         if re.search(pat, t): n['stress'].append(rnd)
+# Topic lanes for the map: consecutive ranges of addenda (edit when a new strand starts; later addenda fall into the last lane)
+TOPICS = [(2, 9, 'ψ*: identities and laws'), (10, 17, 'The exact formula'), (18, 29, 'The z-family, roots of unity'),
+          (30, 42, 'State-integral matrix, SL₂(ℤ), sign twist'), (43, 50, 'Odd-even partitions'),
+          (51, 56, 'The other side: false theta functions'), (57, 67, 'The sign twist below the axis'),
+          (68, 78, 'Laws on the theta group, cusps'), (79, 91, 'q-Borel sums: the family below the axis'),
+          (92, 98, 'The Maass forms of BLR, k = 1'), (99, 108, 'BLR for general k: the components'),
+          (109, 10**6, 'The remaining relation: double sums, tetrahedron')]
+def topic_of(v):
+    for a, b, name in TOPICS:
+        if a <= v <= b: return name
+    return TOPICS[-1][2]
+for n in nodes.values(): n['topic'] = topic_of(n['v'])
 out = dict(built=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), repo='https://github.com/Quasimondo/mock-theta-census',
-           addenda={v: titles[v] for v in titles}, nodes=[nodes[i] for i in order])
+           addenda={v: titles[v] for v in titles}, topics=[t[2] for t in TOPICS], nodes=[nodes[i] for i in order])
 for n in out['nodes']:
     n['deps'] = sorted(set(n['deps']), key=order.index); n['guess'] = sorted(set(n['guess']), key=order.index); n.pop('_from_summary', None)
 json.dump(out, open('docs/results-graph.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

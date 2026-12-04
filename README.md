@@ -30,7 +30,7 @@ which contains Ramanujan's fifth-order mock theta functions ψ₁, ψ₀ (y = �
 | The partition result, for outside readers | [`docs/odd-even-partitions-note-v4.md`](docs/odd-even-partitions-note-v4.md) |
 | How it relates to other work (GGMW; dual false theta functions; 3d modularity; odd-even partitions and the Lost Notebook) | [Related work](#related-work), [`docs/related-ggmw.md`](docs/related-ggmw.md), [`docs/related-dual-false-theta.md`](docs/related-dual-false-theta.md), [`docs/related-arithmetic.md`](docs/related-arithmetic.md) |
 | Formulas to copy (LaTeX, Unicode, plain text, Mathematica) | [`docs/formulas.md`](docs/formulas.md) |
-| Interactive pages: the explorer, the classifier and the map of results | [quasimondo.github.io/mock-theta-census](https://quasimondo.github.io/mock-theta-census/) ([Explorer](https://quasimondo.github.io/mock-theta-census/explorer-v4.html), [Fingerprints](https://quasimondo.github.io/mock-theta-census/fingerprints-v3.html), [Results map](https://quasimondo.github.io/mock-theta-census/results-v2.html)) |
+| Interactive pages: the explorer, the classifier and the map of results | [quasimondo.github.io/mock-theta-census](https://quasimondo.github.io/mock-theta-census/) ([Explorer](https://quasimondo.github.io/mock-theta-census/explorer-v4.html), [Fingerprints](https://quasimondo.github.io/mock-theta-census/fingerprints-v3.html), [Results map](https://quasimondo.github.io/mock-theta-census/results-v3.html)) |
 | The status of every statement: its label, its declared inputs, later changes, the check status of its addendum. Generated from the addenda by `psi_star/theorems/status_table.py`; this is the one place to look up a status | [`docs/status-table-v1.md`](docs/status-table-v1.md) |
 | Every step as it happened: the addenda v2–v121, each with scripts (v94 and v112 have none) and (through v108, except v2, v26, v27, v80, v86–v88) a check note | [`docs/`](docs/), `psi_star/vN/` |
 
@@ -454,7 +454,7 @@ Questions these papers raise for the project, the first being whether that cross
   - `d1151-identity.md`: its identity and proof
   - `d1151-brief.md`: the brief that led to it
   - `twists.md`: sign twists of the catalog functions
-  - `index.html`, `explorer-v4.html`, `fingerprints-v3.html`, `results-v2.html`: the GitHub Pages site. `results-v2.html` draws `results-graph.json`, the labelled results of the addenda with the results each proof cites, which `tools/results_graph.py` extracts from the addenda (rerun it after each new addendum: `python3 tools/results_graph.py`)
+  - `index.html`, `explorer-v4.html`, `fingerprints-v3.html`, `results-v3.html`: the GitHub Pages site. `results-v3.html` draws `results-graph.json`, the labelled results of the addenda with the results each proof cites, which `tools/results_graph.py` extracts from the addenda (rerun it after each new addendum: `python3 tools/results_graph.py`)
 - **Addenda** (`addendum-vN.md`; the scripts of vN are in `psi_star/vN/` from v3 on)
   - *ψ\*: identities and the three laws*
     - v2: identities, proofs, resurgence analysis
