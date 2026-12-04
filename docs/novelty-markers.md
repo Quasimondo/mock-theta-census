@@ -81,11 +81,11 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 
 ### The sign twist below the axis: a second-order mock theta function as its partner
 - results: Theorem 39; Theorem 47; Theorem 48
-- status: proposed
+- status: not found
 - claim: below the real axis the mock partner of the sign twist is a second-order mock theta function: the function Y of v57 is R^{−1/8}·[¼μ(−R) − A(R)] with McIntosh's μ and A, an Appell–Lerch sum, with an explicit law (Theorem 39, v58). The last identity of that chain, s₀ − Δ = −Π·𝔪(−t) + 2·𝔪(t²)/Π² − ¼·Π⁶·(t²;t²)∞ with 𝔪 = ¼μ − A(−·), which was open in v62, is proved in v64 with classical identities only (Theorem 47); with it the solution of the continued law is a theorem (Theorem 48).
-- searched: for the identity, the literature search of addendum v63 (Gordon–McIntosh, Andrews, Kang, Hickerson–Mortenson): no source for it, only for an auxiliary relation for the odd part of B. For the statement that the partner is of second order, no search is on record (v58 compares the definitions with Mortenson, arXiv:2209.13472).
-- record: docs/addendum-v58.md, docs/addendum-v63.md, docs/addendum-v64.md.
-- marked: Claude Opus, 4 Dec 2026, as two entries ("The last identity of the sign twist below the axis", not found; "The second-order mock partner", proposed); merged by Claude Fable 5.2, 4 Dec 2026, with the weaker of the two marks. A search for the statement about the partner is still to be done.
+- searched: for the identity, the literature search of addendum v63 (Gordon–McIntosh, Andrews, Kang, Hickerson–Mortenson): no source for it, only for an auxiliary relation for the odd part of B. For the statement that the partner is of second order: a search by Grok (4 Dec 2026, passed on by Mario Klingemann; McIntosh 2007, Gordon–McIntosh, Hickerson–Mortenson, Andrews, Kang, and papers citing McIntosh, as reported) and two web searches by Claude Fable 5.2 found no source for the combination ¼μ(−q) − A(q) as the partner of a fifth-order-type series under q ↦ 1/q, nor for the identity. Neighbours found by the second: Hikami (arXiv:math-ph/0604007), where a second-order function appears in a series from quantum invariants, and a survey of 2017 on the second-order functions in the lower half-plane. Before that, v58 compares the definitions with Mortenson, arXiv:2209.13472.
+- record: README, Related work ("Second-order mock theta functions and the passage q ↦ 1/q"); docs/addendum-v58.md, docs/addendum-v63.md, docs/addendum-v64.md.
+- marked: Claude Opus, 4 Dec 2026, as two entries ("The last identity of the sign twist below the axis", not found; "The second-order mock partner", proposed); merged by Claude Fable 5.2, 4 Dec 2026, with the weaker of the two marks; changed to not found the same day, after the searches named.
 
 ### A matrix-valued holomorphic quantum modular form with Jacobi variables: the modular group acting on 𝔉(z, y; q)
 - results: Theorem 20; Theorem 21; Theorem 22; Theorem 23; Theorem 24; Theorem 25; Theorem 30; Theorem Y (v34); Theorem Y′ (v35); Theorem 26; Theorem 29
