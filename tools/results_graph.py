@@ -14,7 +14,8 @@ HEAD = re.compile(r"^#{1,4} ")
 def norm(lab): return lab.replace("'", "′")
 def status_of(paren, kind):
     p = paren.lower()
-    for key, st in (('conjecture', 'conjecture'), ('proved, given', 'proved-given'), ('proved', 'proved'), ('classical', 'classical'),
+    p = re.sub(r'\b(not|un)\s*proved\b|\bnot yet proved\b|\bwithout (?:a )?proof\b', 'unproved', p)   # "verified; not proved" is not "proved"
+    for key, st in (('conjecture', 'conjecture'), ('unproved', 'verified'), ('proved, given', 'proved-given'), ('proved', 'proved'), ('classical', 'classical'),
                     ('literature', 'literature'), ('from memory', 'from-memory'), ('derivation', 'derivation'), ('heuristic', 'heuristic'),
                     ('verified', 'verified'), ('not proved', 'verified'), ('numerical', 'verified')):
         if key in p: return st
