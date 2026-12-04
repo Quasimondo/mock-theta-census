@@ -17,6 +17,7 @@ a{color:var(--teal)}
 header{grid-column:1/3;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--panel2)}
 header h1{font:600 22px/1.1 Newsreader,Georgia,serif;margin:0 8px 0 0;letter-spacing:-.01em}
 header h1 a{color:var(--ink);text-decoration:none}
+.ctls{display:contents}
 .ctl{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:13px}
 input[type=search]{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:6px 9px;width:210px;font:inherit}
 input[type=search]:focus{outline:none;border-color:var(--teal)}
@@ -43,7 +44,9 @@ svg:active{cursor:grabbing}
 .axis line,.axis path{stroke:var(--line)}
 .lane rect{fill:#ffffff;fill-opacity:.025}
 .lane text{fill:var(--muted);font:600 15px 'IBM Plex Sans';letter-spacing:.01em;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
-aside{border-left:1px solid var(--line);background:var(--panel2);overflow-y:auto;padding:16px 18px 40px}
+#sheet{min-height:0;display:flex;flex-direction:column;border-left:1px solid var(--line);background:var(--panel2)}
+#grip{display:none}
+aside{overflow-y:auto;padding:16px 18px 40px;min-height:0;flex:1}
 aside h2{font:600 24px/1.15 Newsreader,Georgia,serif;margin:0 0 4px}
 aside h3{font:600 13px "IBM Plex Sans";text-transform:uppercase;letter-spacing:.06em;color:var(--faint);margin:18px 0 6px}
 .badge{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;margin:2px 4px 2px 0;border:1px solid var(--line);color:var(--muted)}
@@ -70,7 +73,27 @@ button.marks.on{border-color:#ffd36b;color:#ffd36b}
 #tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:12px;max-width:340px;display:none;z-index:5}
 .stat{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
 .stat b{color:var(--ink);font-weight:600}
-@media(max-width:900px){#app{grid-template-columns:1fr;grid-template-rows:auto 60vh auto;height:auto}aside{border-left:none;border-top:1px solid var(--line)}}
+@media(max-width:900px){
+  #app{display:flex;flex-direction:column;height:100vh;height:100dvh}
+  header{gap:8px 10px;padding:8px 10px}
+  header h1{font-size:17px;white-space:nowrap}
+  header > .ctl{flex:1}
+  input[type=search]{width:100%}
+  .ctls{display:flex;gap:8px 12px;width:100%;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  .ctls::-webkit-scrollbar{display:none}
+  .ctl{flex:none;white-space:nowrap}
+  #graph{flex:1}
+  #sheet{position:fixed;left:0;right:0;bottom:0;height:88dvh;border-left:none;border-top:1px solid var(--line);border-radius:14px 14px 0 0;
+    box-shadow:0 -8px 24px rgba(0,0,0,.45);z-index:10;transition:transform .28s ease;transform:translateY(calc(88dvh - 64px))}
+  #sheet.half{transform:translateY(44dvh)}
+  #sheet.full{transform:none}
+  #grip{display:flex;justify-content:center;align-items:center;height:22px;flex:none;cursor:pointer;touch-action:none}
+  #grip span{width:44px;height:5px;border-radius:3px;background:var(--faint)}
+  aside{padding:2px 16px 60px}
+  aside h2{font-size:21px}
+  #tip{display:none!important}
+  .ref{padding:4px 9px;font-size:13px}
+}
 </style>
 </head>
 <body>
@@ -78,6 +101,7 @@ button.marks.on{border-color:#ffd36b;color:#ffd36b}
 <header>
   <h1><a href="index.html">mock-theta-census</a> · results</h1>
   <div class="ctl"><input type="search" id="q" placeholder="Find: Theorem 103, P71, M8 …" autocomplete="off"></div>
+  <div class="ctls">
   <div class="ctl">On click, show
     <select id="mode">
       <option value="both">what it rests on and what rests on it</option>
@@ -95,11 +119,12 @@ button.marks.on{border-color:#ffd36b;color:#ffd36b}
   </div>
   <div class="ctl">depth <input type="range" id="depth" min="1" max="12" value="12"><span id="depthv">all</span></div>
   <div class="ctl"><button id="guess" class="on" title="References to a letter label (Lemma L, Proposition M) without “of vNN” are resolved to the nearest earlier declaration">guessed links</button>
-  <button id="marks" class="marks" title="Show only the results marked as not found in the literature (and those proposed for a search)">☆ prove us wrong</button>
+  <button id="marks" class="marks" title="Show only the results marked as not found in the literature (and those proposed for a search)">★ not found in the literature</button>
   <button id="labels">labels</button><button id="reset">reset</button></div>
+  </div>
 </header>
 <div id="graph"><svg id="svg"></svg><div id="tip"></div></div>
-<aside id="side"></aside>
+<div id="sheet"><div id="grip" role="button" aria-label="Show more or less of the panel"><span></span></div><aside id="side"></aside></div>
 </div>
 <script>
 const COL = {'proved':'var(--c-proved)','proved-given':'var(--c-given)','verified':'var(--c-verified)','derivation':'var(--c-derivation)','heuristic':'var(--c-derivation)',
@@ -110,7 +135,16 @@ let data, nodes, byId, ups, downs, showGuess = true, sel = null, showLabels = fa
 const STARPATH = r => { const R = r*0.75 + 2.6, q = R*0.45; let d = ''; for (let i = 0; i < 10; i++){ const a = -Math.PI/2 + i*Math.PI/5, rr = i % 2 ? q : R; d += (i ? 'L' : 'M') + (rr*Math.cos(a)).toFixed(2) + ',' + (rr*Math.sin(a)).toFixed(2); } return d + 'Z'; };
 const markOf = n => { if (!n.novel || !n.novel.length) return null; const st = n.novel.map(i => data.novelty[i].status); return st.includes('not found') ? 'not found' : st.includes('proposed') ? 'proposed' : st.includes('found') ? 'found' : null; };
 const svg = d3.select('#svg'), g = svg.append('g'), gLane = g.append('g'), gAxis = g.append('g').attr('class','axis'), gE = g.append('g'), gN = g.append('g');
-const tip = document.getElementById('tip'), side = document.getElementById('side');
+const tip = document.getElementById('tip'), side = document.getElementById('side'), sheet = document.getElementById('sheet');
+const mobile = () => matchMedia('(max-width:900px)').matches;
+function setSheet(st){ sheet.classList.toggle('half', st === 'half'); sheet.classList.toggle('full', st === 'full'); if (st !== 'peek') side.scrollTop = 0; }
+const sheetState = () => sheet.classList.contains('full') ? 'full' : sheet.classList.contains('half') ? 'half' : 'peek';
+(() => { const grip = document.getElementById('grip'); let y0 = null, st0;
+  grip.addEventListener('pointerdown', e => { y0 = e.clientY; st0 = sheetState(); grip.setPointerCapture(e.pointerId); });
+  grip.addEventListener('pointerup', e => { const dy = e.clientY - y0; y0 = null;
+    if (Math.abs(dy) < 12){ setSheet({peek:'half', half:'full', full:'peek'}[st0]); return; }
+    const order = ['full', 'half', 'peek'], i = order.indexOf(st0); setSheet(order[Math.max(0, Math.min(2, i + (dy > 0 ? 1 : -1)))]); });
+})();
 const zoom = d3.zoom().scaleExtent([0.15, 8]).on('zoom', e => { g.attr('transform', e.transform); updateLabels(e.transform.k); });
 svg.call(zoom).on('dblclick.zoom', null);
 fetch('results-graph.json', {cache:'no-store'}).then(r => r.json()).then(init);
@@ -139,6 +173,7 @@ function init(d){
     .attr('class', n => 'node' + (n.checked ? ' checked' : '') + (isUp(n) ? ' upgraded' : ''))
     .on('click', (e, n) => { e.stopPropagation(); select(n.id, true); })
     .on('mouseenter', (e, n) => showTip(e, n)).on('mousemove', (e, n) => moveTip(e)).on('mouseleave', () => tip.style.display = 'none');
+  if (matchMedia('(pointer:coarse)').matches) ng.append('circle').attr('r', n => n.r + 7).attr('fill', 'transparent').style('stroke', 'none');
   ng.append('circle').attr('r', n => n.r).attr('fill', n => COL[n.status] || 'var(--c-stated)');
   ng.filter(n => n.status === 'mixed').append('path').attr('d', n => `M0,${-n.r}A${n.r},${n.r} 0 0,1 0,${n.r}Z`).attr('fill', 'var(--c-derivation)').style('pointer-events','none');
   ng.filter(n => markOf(n) === 'not found' || markOf(n) === 'proposed').append('path').attr('class', n => 'star' + (markOf(n) === 'proposed' ? ' open' : ''))
@@ -150,7 +185,7 @@ function init(d){
   arrange(document.getElementById('layout').value, false);
   fit(false);
   const h = decodeURIComponent(location.hash.slice(1)); if (h && byId.has(h)) select(h, true); else overview();
-  if (new URLSearchParams(location.search).get('marks') || h === 'prove-us-wrong'){ onlyMarks = true; document.getElementById('marks').classList.add('on'); applyMarks(); }
+  if (new URLSearchParams(location.search).get('marks') || h === 'not-found'){ onlyMarks = true; document.getElementById('marks').classList.add('on'); applyMarks(); }
 }
 let W, X, vmin, vmax, links; const layouts = {}; let lanes = [];
 const STATUS_BANDS = [['proved','proved'],['proved-given','proved, given …'],['classical','classical, literature, from memory'],['stated','no status in the label'],
@@ -228,8 +263,11 @@ function select(id, center){
   updateLabels(d3.zoomTransform(svg.node()).k);
   gN.selectAll('g').filter(n => keep.has(n.id)).classed('show-label', true).select('text').style('display', null);
   panel(byId.get(id), up, down);
+  if (mobile() && sheetState() === 'peek') setSheet('half');
   if (center){ const n = byId.get(id), t = d3.zoomTransform(svg.node()), el = document.getElementById('graph');
-    svg.transition().duration(450).call(zoom.translateTo, n.x, n.y); }
+    const el2 = document.getElementById('graph'), py = mobile() && sheetState() !== 'peek' ? el2.clientHeight*0.25 : el2.clientHeight/2;
+    const k = mobile() ? Math.max(t.k, 1) : t.k;
+    svg.transition().duration(450).call(zoom.transform, d3.zoomIdentity.translate(el2.clientWidth/2 - n.x*k, py - n.y*k).scale(k)); }
 }
 function refChip(id, guess){ const n = byId.get(id); if (!n) return ''; return `<span class="ref${guess ? ' g' : ''}" data-id="${esc(id)}" title="${esc(STNAME[n.status]||'')}${guess ? ' · resolved by guess' : ''}"><span class="dot" style="background:${COL[n.status]}"></span>${esc(shortName(n))}</span>`; }
 function panel(n, up, down){
@@ -255,7 +293,7 @@ function panel(n, up, down){
   side.querySelectorAll('.ref').forEach(el => el.onclick = () => select(el.dataset.id, true));
 }
 function claimBox(e){
-  const lab = e.status === 'not found' ? '★ Not found in the literature: prove us wrong' : e.status === 'proposed' ? '☆ Proposed: possibly new, no search on record yet' : 'Found in the literature';
+  const lab = e.status === 'not found' ? '★ Not found in the literature' : e.status === 'proposed' ? '☆ Possibly new: not yet searched' : 'Found in the literature';
   return `<div class="claim"><b>${lab}</b><div style="margin:6px 0 2px;color:var(--ink)">${esc(e.title)}</div>
   ${e.claim ? `<div class="k">claim</div><div>${esc(e.claim)}</div>` : ''}
   ${e.searched ? `<div class="k" style="margin-top:6px">searched</div><div class="muted">${esc(e.searched)}</div>` : ''}
@@ -280,24 +318,24 @@ function overview(){
   const ne = nodes.reduce((s, n) => s + ups.get(n.id).length, 0), ng = nodes.reduce((s, n) => s + n.guess.length, 0);
   const top = [...nodes].sort((a, b) => b.nDown - a.nDown).slice(0, 14);
   side.innerHTML = `<h2>Results and what they rest on</h2>
-  <p class="muted">Every labelled result of the addenda v${d3.min(nodes, n => n.v)}–v${d3.max(nodes, n => n.v)} is a dot, placed left to right by the addendum that states it. Top to bottom it is arranged by topic (a strand of the project, a range of addenda), by the depth of the chain below it (foundations at the bottom), or by status; choose with “Arrange by”. The layout is the same on every visit. A line joins a result to each earlier result its statement or proof cites by name. Where a theorem's label names an observation it proves (“Theorem 34 (Observation F2 of v38; proved …)”), that is not a citation: the observation is marked as proved later. Click a dot to see the chain below it (teal) and above it (pink); drag to pan, scroll to zoom.</p>
+  <p class="muted">Every labelled result of the addenda v${d3.min(nodes, n => n.v)}–v${d3.max(nodes, n => n.v)} is a dot, placed left to right by the addendum that states it. Top to bottom it is arranged by topic (a strand of the project, a range of addenda), by the depth of the chain below it (foundations at the bottom), or by status; choose with “Arrange by”. The layout is the same on every visit. A line joins a result to each earlier result its statement or proof cites by name. Where a theorem's label names an observation it proves (“Theorem 34 (Observation F2 of v38; proved …)”), that is not a citation: the observation is marked as proved later. Click a dot to see the chain below it (teal) and above it (pink); drag to pan, scroll or pinch to zoom. On a phone the panel slides up from the bottom; tap or drag its handle.</p>
   <div class="stat"><span><b>${nodes.length}</b> results</span><span><b>${ne}</b> citations</span><span><b>${nodes.filter(n => n.checked).length}</b> named in a check note</span><span><b>${nodes.filter(n => n.stress.length).length}</b> in a stress report</span></div>
   <h3>Colour: status as labelled in the text</h3>
   <div class="legend">${Object.entries({'proved':'proved','proved-given':'proved, given other results or the literature','verified':'verified numerically (observations)','derivation':'derivation or heuristic','classical':'classical, literature, from memory','mixed':'mixed: some parts proved, some only verified or derived (half orange)','stated':'no status in the label','conjecture':'conjecture'}).map(([k, t]) => `<span class="sw" style="background:${COL[k]}"></span><span>${t} <span class="small">${(c.get(k)||0) + (k==='derivation'?(c.get('heuristic')||0):0) + (k==='classical'?(c.get('literature')||0)+(c.get('from-memory')||0):0)}</span></span>`).join('')}
   <span class="sw ring"></span><span>white ring: named in a check note of the second model</span>
   <span class="sw up"></span><span>dashed teal ring: an observation that was proved later (${nodes.filter(isUp).length})</span>
-  <span class="sw star-sw">★</span><span>not found in the literature: an invitation to prove us wrong (${nodes.filter(n => markOf(n) === 'not found').length})</span>
-  <span class="sw star-sw">☆</span><span>proposed as possibly new; no search on record yet (${nodes.filter(n => markOf(n) === 'proposed').length})</span></div>
+  <span class="sw star-sw">★</span><span>not found in the literature, in the searches on record (${nodes.filter(n => markOf(n) === 'not found').length})</span>
+  <span class="sw star-sw">☆</span><span>possibly new; not yet searched (${nodes.filter(n => markOf(n) === 'proposed').length})</span></div>
   <p class="small">Size: how many results cite it directly. Dashed lines: ${ng} citations of a letter label (Lemma L, Proposition M) without “of vNN”, resolved to the nearest earlier declaration.</p>
-  <h3>Prove us wrong</h3>
-  <p class="small" style="margin-top:0">Results we think are important if true and did not find in the literature, marked by hand in <a href="${data.repo}/blob/main/docs/novelty-markers.md" target="_blank" rel="noopener">docs/novelty-markers.md</a>. Our searches are recorded with each mark; they can miss things. If you know a source, please tell us.</p>
+  <h3>Not found in the literature</h3>
+  <p class="small" style="margin-top:0">Results we think are important if true and did not find in the literature, marked by hand in <a href="${data.repo}/blob/main/docs/novelty-markers.md" target="_blank" rel="noopener">docs/novelty-markers.md</a>. Each mark records what was searched; searches can miss things. If you know a source for one of them, please tell us.</p>
   ${(data.novelty || []).filter(e => e.section === 'Marked').map(e => `<div class="claim" style="padding:7px 10px"><b>${e.status === 'not found' ? '★' : '☆'}</b> ${esc(e.title)}<div class="reflist" style="margin-top:4px">${e.results.map(x => refChip(x)).join('') || '<span class="small">no labelled result</span>'}</div></div>`).join('')}
   <h3>Most cited</h3><div class="reflist">${top.map(n => refChip(n.id)).join('')}</div>
   <h3>How this is made</h3>
   <p class="small">The graph is extracted from the prose of the addenda by <a href="${data.repo}/blob/main/tools/results_graph.py" target="_blank" rel="noopener">tools/results_graph.py</a>, last run ${esc(data.built)}. It finds a citation only where a result is named (“by Theorem 89 of v88”); “the lemma above” is missed. “Named in a check note” means the label occurs in the note of the independent check, which usually but not always means it was tested; read the note. The status comes from the project's <a href="${data.repo}/blob/main/docs/status-table-v1.md" target="_blank" rel="noopener">status table</a> (generated from the addenda by psi_star/theorems/status_table.py), which reads the labels, the labels of the parts and whether a proof follows. Two additions here: a result whose parts include one that is only verified or derived is shown as mixed, and an observation that a later theorem proves is marked as proved later.</p>`;
   side.querySelectorAll('.ref').forEach(el => el.onclick = () => select(el.dataset.id, true));
 }
-function showTip(e, n){ tip.innerHTML = `<b>${esc(n.kind)} ${esc(n.label)}</b> · v${n.v}<br><span class="muted">${esc(STNAME[n.status]||'')}${n.checked ? ' · checked' : ''}${n.stress.length ? ' · stress round ' + n.stress.join(', ') : ''}</span>${markOf(n) === 'not found' ? '<br><span style="color:#ffd36b">★ not found in the literature</span>' : markOf(n) === 'proposed' ? '<br><span style="color:#ffd36b">☆ proposed as possibly new</span>' : ''}<br>cites ${ups.get(n.id).length} · cited by ${n.nDown}`; tip.style.display = 'block'; moveTip(e); }
+function showTip(e, n){ tip.innerHTML = `<b>${esc(n.kind)} ${esc(n.label)}</b> · v${n.v}<br><span class="muted">${esc(STNAME[n.status]||'')}${n.checked ? ' · checked' : ''}${n.stress.length ? ' · stress round ' + n.stress.join(', ') : ''}</span>${markOf(n) === 'not found' ? '<br><span style="color:#ffd36b">★ not found in the literature</span>' : markOf(n) === 'proposed' ? '<br><span style="color:#ffd36b">☆ possibly new, not yet searched</span>' : ''}<br>cites ${ups.get(n.id).length} · cited by ${n.nDown}`; tip.style.display = 'block'; moveTip(e); }
 function moveTip(e){ const r = document.getElementById('graph').getBoundingClientRect(); tip.style.left = (e.clientX - r.left + 14) + 'px'; tip.style.top = (e.clientY - r.top + 12) + 'px'; }
 function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 document.getElementById('mode').onchange = () => sel && select(sel);
@@ -315,6 +353,9 @@ function applyMarks(){
 document.getElementById('labels').onclick = e => { showLabels = !showLabels; e.target.classList.toggle('on', showLabels); updateLabels(d3.zoomTransform(svg.node()).k); };
 function fit(anim){ const el = document.getElementById('graph'), b1 = gN.node().getBBox(), b2 = gLane.node().getBBox();
   const x0 = Math.min(b1.x, ...gLane.selectAll('text').nodes().map(t => t.getBBox().x)), bb = {x:x0, y:b1.y, width:b1.x + b1.width - x0, height:b1.height};
+  if (mobile()){ // fit the height above the peeking panel; pan sideways along the addenda
+    const k = Math.min((el.clientHeight - 110)/(bb.height + 40), 1.1), t = d3.zoomIdentity.translate(12 - bb.x*k, 24 - bb.y*k).scale(k);
+    (anim ? svg.transition().duration(400) : svg).call(zoom.transform, t); return; }
   const k = Math.min((el.clientWidth - 40)/(bb.width + 40), (el.clientHeight - 60)/(bb.height + 60), 1.1);
   const t = d3.zoomIdentity.translate((el.clientWidth - bb.width*k)/2 - bb.x*k, (el.clientHeight - bb.height*k)/2 - bb.y*k + 12).scale(k);
   (anim ? svg.transition().duration(400) : svg).call(zoom.transform, t); }

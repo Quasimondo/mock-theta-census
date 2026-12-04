@@ -1,12 +1,12 @@
-# Not found in the literature: prove us wrong
+# Not found in the literature
 
-This file lists results of the project that we think are important if true and that we did not find in the literature. They are marked with a star on the [results map](results-v7.html). The marks are set by hand, here; the map only reads this file (`tools/results_graph.py`).
+This file lists results of the project that we think are important if true and that we did not find in the literature. They are marked with a star on the [results map](results-v8.html). The marks are set by hand, here; the map only reads this file (`tools/results_graph.py`).
 
-A mark is an invitation, not a claim of priority. Searches by AI models miss things, and so do people. If you know a source for one of these results, or for a special case of it, please open an issue or write to Mario Klingemann. We will record it here, with the reference, and move the entry to the section "Found".
+A mark records the state of our search, not a claim of priority. Searches by AI models miss things, and so do people. If you know a source for one of these results, or for a special case of it, please open an issue or write to Mario Klingemann. We will record it here, with the reference, and move the entry to the section "Found".
 
 **Two kinds of mark.**
 - **not found**: a search is on record (in the README or an addendum), and it did not find the result. The entry says what was searched and where the record is.
-- **proposed**: we think the result is important and possibly new, but no search for it is on record yet. These entries are drawn on the map with an open ring instead of a star.
+- **proposed**: we think the result is important and possibly new, but no search for it is on record yet. These entries are drawn on the map with an open star.
 
 **Format** (read by the tool; one entry per `###` heading):
 - `results:` node ids of the results map, separated by `;` (as shown in the side panel of the map, e.g. `Theorem 103` or `Theorem A (v12)`), or `none` if the result has no label.
