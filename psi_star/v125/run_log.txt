@@ -1,0 +1,46 @@
+1. Theorem 125: the coefficient of u_{-kappa}, double sum of v101 against the product formula, kappa = 0 .. 10
+   F_1(3,1): equal to Q^100 for all eleven kappa
+   F_1(3,2): equal to Q^100 for all eleven kappa
+   F_1(3,3): equal to Q^100 for all eleven kappa
+   F_3(3,1): equal to Q^100 for all eleven kappa
+   F_3(3,2): equal to Q^100 for all eleven kappa
+   F_3(3,3): equal to Q^100 for all eleven kappa
+2. the collapsed rule against the cone sums
+   rule(F_1(3,1)) = -N^-_(7,5): equal to Q^100
+   rule(F_1(3,2)) = -N^-_(7,3): equal to Q^100
+   rule(F_1(3,3)) = -N^-_(7,1): equal to Q^100
+   rule(F_3(3,1)) = +N^-_(1,5): equal to Q^100
+   rule(F_3(3,2)) = +N^-_(1,3): equal to Q^100
+   rule(F_3(3,3)) = +N^-_(1,1): equal to Q^100
+3. Observation M26 (a): the determinant
+   det [Z_{l,e}, Z_{l,o}, zeta_l] = -1: equal to Q^100
+   constant terms of the matrix: [[1, 0, 1], [0, 1, 1], [0, 1, 0]]
+4. Observation M26 (b): theta series
+   (Q)_inf Z_1(r) = sum (-1)^floor(n/2) r^(n(7n-1)/2): equal to Q^100
+   (Q)_inf Z_2(r) = r sum (-1)^floor(n/2) r^(n(7n-5)/2): equal to Q^100
+   (Q)_inf Z_3(r) = r sum (-1)^floor(n/2) r^(n(7n+3)/2): equal to Q^100
+   (Q)_inf zeta_1 = sum (-1)^n Q^(7n^2+3n) = (Q^4, Q^10, Q^14; Q^14)_inf: equal to Q^100
+   (Q)_inf zeta_2 = sum (-1)^n Q^(7n^2+n) = (Q^6, Q^8, Q^14; Q^14)_inf: equal to Q^100
+   (Q)_inf zeta_3 = Q sum (-1)^n Q^(7n^2+5n) = Q (Q^2, Q^12, Q^14; Q^14)_inf: equal to Q^100
+   Z_1(r) as a product of period 28: equal to Q^100
+   Z_2(r) as r times a product of period 28: equal to Q^100
+   Z_3(r) as r times a product of period 28: equal to Q^100
+5. Observation M26 (c): the homogeneous parts are characters of M(5,9) at the nome r
+   (Q)_inf U[a] = (-r;Q)_inf r^0 N(1,1): equal to Q^100
+   (Q)_inf U[b] = (-r;Q)_inf r^1 N(3,1): equal to Q^100
+   (Q)_inf U0[a] = (-Q;Q)_inf r^6 N(4,1): equal to Q^100
+   (Q)_inf U0[b] = (-Q;Q)_inf r^0 N(2,1): equal to Q^100
+   (Q)_inf V[a] = (-r;Q)_inf r^3 N(4,4): equal to Q^100
+   (Q)_inf V[b] = (-r;Q)_inf r^0 N(2,4): equal to Q^100
+   (Q)_inf V0[a] = (-Q;Q)_inf r^0 N(1,4): equal to Q^100
+   (Q)_inf V0[b] = (-Q;Q)_inf r^-2 N(3,4): equal to Q^100
+6. the middle components: rule(B_5(3,l)) = sum h_kappa (u_{-kappa} + u_{1-kappa}), rule(B_3(3,l)) = sum h_kappa (u_{2-kappa} + (1+Q) u_{1-kappa})
+   rule(B_5(3,1)) = -N^-_(5,5) + (the polynomial of M15): equal to Q^100
+   rule(B_5(3,2)) = -N^-_(5,3) + (the polynomial of M15): equal to Q^100
+   rule(B_5(3,3)) = -N^-_(5,1) + (the polynomial of M15): equal to Q^100
+   rule(B_3(3,1)) = -N^-_(3,5) + (the polynomial of M15): equal to Q^100
+   rule(B_3(3,2)) = -N^-_(3,3) + (the polynomial of M15): equal to Q^100
+   rule(B_3(3,3)) = -N^-_(3,1) + (the polynomial of M15): equal to Q^100
+7. general k: e_0 = sum_i (n_i^2 + (chi_i - 1) n_i), and the binomials are [(c_{i-1} + c_{i+1} + chi_i - chi_{i+1})/2; c_i]
+   2000 random tuples with k <= 7: ok
+ALL CHECKS PASS

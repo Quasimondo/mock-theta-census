@@ -1,6 +1,6 @@
 """Builds docs/blr-components-theorems-v1.md: the hand-written overview (overview_blr.md, section 0) followed by the
 proofs for the Maass forms of Bringmann, Lovejoy and Rolen (two q-series for every component; the negative halves
-for k = 2), taken unchanged from docs/addendum-v101.md, -v103 ... -v122 in logical order. Same conventions as
+for k = 2), taken unchanged from docs/addendum-v101.md, -v103 ... -v122 and -v125 in logical order. Same conventions as
 assemble.py and assemble_zfamily.py: headings of the inherited sections are demoted by one level and prefixed with
 their source, e.g. "[v105 §1]"; an entry ("note", text) puts a paragraph between two blocks.
 Usage (from anywhere):  python3 psi_star/theorems/assemble_blr.py            writes docs/blr-components-theorems-v1.md
@@ -70,6 +70,9 @@ part("Part 7. k = 2: the transformation of the homogeneous part, the remaining r
       (120, "notation", r"^Notation of v118: Im x > 0", r"^---"), (120, "§1–§3", r"^## 1\. ", r"^## 4\. "),
       (121, "notation", r"^Notation of v118, v120: Im x > 0", r"^---"), (121, "§1–§6", r"^## 1\. ", r"^## 7\. "),
       (122, "notation", r"^Notation of v121 on the ray", r"^---"), (122, "§1", r"^## 1\. ", r"^## 2\. ")])
+part("Part 8. k = 3: the collapse, the matrix and the homogeneous parts (Theorem 125, Observation M26)",
+     "Theorem 125 and the equivalence with (★₃) are proved. Observation M26 is verified (exact series to Q¹⁰⁰; part (d) numerically) and not proved. [v125 §4] says what this means for k = 2.",
+     [(125, "notation", r"^Notation of `docs/blr-components-theorems-v1.md`", r"^---"), (125, "§1–§4", r"^## 1\. ", r"^## 5\. ")])
 out = "\n".join(parts).rstrip() + "\n"
 if "--check" in sys.argv:
     same = os.path.exists(OUT) and open(OUT, encoding="utf-8").read() == out
