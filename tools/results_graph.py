@@ -109,7 +109,7 @@ for nid, v, text in blocks:
             for lab in re.split(r', | and | or |–', m.group(2)):
                 if lab and not re.search(r'\d', lab): alias.setdefault(v, {})[(KPL[m.group(1)], norm(lab))] = m.group(3)
 # statuses of the parts: "(a) (proved, given Theorem 68) …  (b) (derivation; verified) …" inside the statement
-PART = re.compile(r"(?:^|[\s—–-])\(([a-h]|i{1,3}|iv|v|vi{0,3})\)\s*\(((?:proved|derivation|verified|heuristic|classical|conjecture|from memory|literature|not proved)[^()]{0,200})\)")
+PART = re.compile(r"(?:^|[\s—–-])\(([a-h]|i{1,3}|iv|v|vi{0,3})\)\s*(?:\*\*)?\((?:[^;()]{0,40};\s*)?((?:proved|derivation|verified|heuristic|classical|conjecture|from memory|literature|not proved)[^()]{0,200}?(?:\([^()]*\)[^()]{0,100}?)*)\.?\)")
 for nid, v, text in blocks:
     if v != nodes[nid]['v']: continue
     head = text[:2500]
@@ -126,6 +126,11 @@ for n in nodes.values():
     elif len(sts) > 1: n['status'] = max(sts, key=lambda x: RANK.get(x, 4))
     elif len(sts) == 1 and n['status'] == 'stated': n['status'] = sts.pop()
     elif n['status'] in ('proved', 'proved-given') and re.search(r'\bverified (?:below|above|only|at)\b', n['paren']): n['status'] = 'mixed'
+# no status in the label: if a proof follows the statement in the same block, record "proved" as inferred
+for nid, v, text in blocks:
+    n = nodes[nid]
+    if n['status'] == 'stated' and v == n['v'] and re.search(r'\*Proof[.*]|\*\*Proof[.*]|^Proof\.', text, re.M):
+        n['status'] = 'proved'; n['inferred'] = True
 edges = set(); guesses = set()
 for nid, v, text in blocks:
     refs = []
