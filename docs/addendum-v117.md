@@ -4,6 +4,8 @@ Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). While v116 was w
 
 Not yet checked by the second instance.
 
+**Later remark** (4 Dec 2026, `docs/addendum-v119.md`). (1) §5 item 3 is answered: U = ½[ω₀(−1)F(T, p) + ω₀(1)F(−T, −p)], V = ½[ω₀(−p)F(T, p) − ω₀(p)F(−T, −p)], and X_n, Y_n, U, V have closed forms with Gaussian binomial coefficients (Lemma P100). (2) The sentence of §2 that U(±1), V(±1) "must carry the real exponents" says too little: they grow with the real exponent of (p; p²)∞ and with the tetrahedron at once (Observation M24), so the two terms of F₁ = Ω₁U + Ω₀V cancel to leading order and the split is not a way to step (R2) of v116.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it; all of it also verified as exact power series to p¹²⁰), **interpretation**.
 
 Notation of v115: q = p², |p| < 1; ω₀(Y) = Σ_{s≥0} p^{s(s+1)/2}Y^s/(q; q)_s, with ω₀(Y) = ω₀(qY) + pY·ω₀(pY); f(z) = Σ_n (p; q)_n zⁿ; a_n = ω₀(p^{n+1}); G′(ε) of v114. New: Ω_m = ω₀(p^m), so Ω₀ = a_{−1} and Ω₁ = a₀.

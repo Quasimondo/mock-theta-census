@@ -679,7 +679,13 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Corollary 12 (proved, given the Lemma of v28): max(|B_n|,|B_{n+1}|) ≥ κ⁻¹e^{Cl₂cos ε/|t|}(1+O(|t|)); ω₀(±p^{n+1}), ω₀(±p^{n+2}) not all of modular growth at p = −1 (n = −1: ω₀(±1), ω₀(±p)).
 - CORRECTION to v116 M23 (a): the decaying block A_c follows the formula only for tan ε > Cl₂/π² (ε > 5.87°); below, A_c ≈ −B_cÕ. Later remark added to v116.
 - NOT DONE: the growing block B_c (integral with odd k: factor e^{−iπkw/t}, stationary points at ±4πi/3 mod 4πi, behind the first row of poles; no stationary point for the continuation to the right of the poles). Idea: a contour between the rows of poles gives B_cÕ exactly. Also not done: uniformity in c; (R2) = U(±1), V(±1) of Lemma P98.
-- Next free numbers: addendum v119, Theorem 123, Lemma P100, Observation M24, Corollary 13.
+
+**Addendum v119 (4 Dec 2026, Claude Fable 5.2): U, V explicitly, after a fifth note by ChatGPT.** `docs/addendum-v119.md`, `psi_star/v119/` (`companion.py`, `growth.py`). In `docs/blr-components-theorems-v1.md`, Part 7.
+
+- All identities of the note correct. P100: U = ½[ω₀(−1)F(T,p) + ω₀(1)F(−T,−p)], V = ½[ω₀(−p)F(T,p) − ω₀(p)F(−T,−p)] (determinant −2 = P99 (i)); X_n = (−1)ⁿΣ_m p^{(n−2m)(n−2m+1)/2}[n−m,m]_q, Y_n = (−1)^{n−1}Σ_m p^{(n−2m)(n−2m+1)/2−1}[n−1−m,m]_q; U = Σ T^{r+2m}p^{r(r+3)/2+2m}(p;q)_{r+2m}[r+m,m]; (1−z²)X(z) + pzX(pz) = 1; L at T = 0: slopes 1/3 (×3), 1; 1 + p²λ³ = 0, μ = 1.
+- NOT SUPPORTED: the note's bridge "roots of 1 + p²λ³ = 0 ↔ Cl₂(π/3)": same roots at p → +1. The equation that sees the saddle: A_n = A_{n+2} + i p₀^{n+2}A_{n+1}, λ² + iλ − 1 = 0, λ = e^{−iπ/6}, e^{−5iπ/6}, λ² = e^{∓iπ/3}.
+- M24 (numerical): U(±1), V(±1) at p = −e^{−t}: slope cos α + 1.23402 sin α (α = 0.6 … 1.4), i.e. (p;p²)∞ × growing block. So Ω₁U and Ω₀V cancel to leading order: DO NOT use the split F₁ = Ω₁U + Ω₀V for bounds (later remark in v117).
+- Next free numbers: addendum v120, Theorem 123, Lemma P101, Observation M25, Corollary 13.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
