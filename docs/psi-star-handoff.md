@@ -686,7 +686,16 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - NOT SUPPORTED: the note's bridge "roots of 1 + p²λ³ = 0 ↔ Cl₂(π/3)": same roots at p → +1. The equation that sees the saddle: A_n = A_{n+2} + i p₀^{n+2}A_{n+1}, λ² + iλ − 1 = 0, λ = e^{−iπ/6}, e^{−5iπ/6}, λ² = e^{∓iπ/3}.
 - M24 (numerical): U(±1), V(±1) at p = −e^{−t}: slope cos α + 1.23402 sin α (α = 0.6 … 1.4), i.e. (p;p²)∞ × growing block. So Ω₁U and Ω₀V cancel to leading order: DO NOT use the split F₁ = Ω₁U + Ω₀V for bounds (later remark in v117).
 - Later the same day (sixth note by ChatGPT, checked; later remark at the top of v119, `factor.py`): L has NO factor of order one over rational functions of T, right or left (q-hypergeometric solution search: needs p^{2D} = p^{−3}, p^{−5} resp. p^{−1}, p^{−3}); so the slopes 3 + 1 are not a factorisation. Order-two factors not examined. ChatGPT withdrew its λ³ bridge.
-- Next free numbers: addendum v120, Theorem 123, Lemma P101, Observation M25, Corollary 13.
+
+**Addendum v120 (4 Dec 2026, Claude Fable 5.2): Theorem 123, the growing block; step (R1) of v116 complete.** `docs/addendum-v120.md`, `psi_star/v120/growing.py`. In `docs/blr-components-theorems-v1.md`, Part 7.
+
+- Notation of v118. N_c = B_cẼ(Q̃^{1/2}Ỹ_c) + A_cÕ(Q̃^{1/2}Ỹ_c) = bracket of Theorem 120 at u = (ct + iπ)/(2πb); prefactor −i·e^{iπc − 11π²/(12t) − t(1/48+c/2)}.
+- THE TRICK: w = v + 2πi and Φ_b(v+2πi) = Φ_b(v)/(1 + ξ²), ξ² = e^{−2πi(v+iπ)/t}: ∫F dy = (2πb)⁻¹e^{2πic−π²/t}∫_Λ E₀(v)/(1+ξ²) dv with E₀ the integrand of Theorem 122; Λ = line Im v = −π to Re v = 1/τ, then up. Split at −iπ: T₁ = ∫_{left}E₀ (moved by Cauchy to: line Im v = 2π/3, then the imaginary axis down to −iπ; Laplace at v₋ = −2πi/3, V = π²/12 − iCl₂, V″ = −i√3/2), T₂ = −∫_{left}E₀ξ²/(1+ξ²), T₃ = ∫_{right}E₀/(1+ξ²), both exponentially smaller. On the axis V(iη) = π²/12 − iCl₂(π+η).
+- Theorem 123: N_c = κe^{iπc/3}e^{−iCl₂/t}(1+O(|t|)), 0 < arg x ≤ arctan ½, uniform. Corollary 13 (rays): B_c same formula; A_c = κe^{−iπc/3}e^{iCl₂/t} + iκe^{7πic/3}Q̃^{1/2}e^{−iCl₂/t}; each ω₀(±p^{n+1}) not of modular growth at p = −1.
+- Numerics: the identity to 27–30 digits at three points; N_c against the formula 0.14 % (c = 0), 0.23 % (c = ½) at |t| = 0.02.
+- Pitfall: a reference integral over the line Im v = −π must not be cut at Re v = −12 (not decayed there); compare with the series side.
+- NOT DONE: (R2), i.e. terms with |n| ~ 1/|t| in G(ε) = Σ ε^r c_r a_{−r−1} and G′(ε) (needs Theorem 123 uniform in c up to 1/|t|: the saddle then moves with ct; or a bound for the bulk). S_± is the easier case (first terms a convergent geometric series). Range arg x > arctan ½; radial directions; cusps k = 4, 6.
+- Next free numbers: addendum v121, Theorem 124, Lemma P101, Observation M25, Corollary 14.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
