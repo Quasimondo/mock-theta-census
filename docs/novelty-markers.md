@@ -15,21 +15,13 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 
 ## Marked
 
-### Identities (I) and (II) for ψ\*
+### The identities (I)–(VII) of the sign twists
 - results: none
 - status: not found
-- claim: 2ψ₀\* = f₀\* − θ₄·R₀ and 2ψ₁\* = f₁\* + θ₄·R₁: the sign-twisted fifth-order functions split into a one-sided sum f\* and a rank-one Nahm sum times a theta function (exact to q³⁹⁹; proved in addendum v2).
-- searched: the works listed in the README under Related work (Garoufalidis–Zagier; Wheeler; Garoufalidis–Gu–Mariño–Wheeler; Folsom–Ono–Rhoades; Lovejoy; Folsom–Metacarpa; Hikami; Lovejoy–Osburn; later Jagadale, Costin–Dunne–Saraeb, Cheng et al.).
+- claim: (I), (II): 2ψ₀\* = f₀\* − θ₄·R₀ and 2ψ₁\* = f₁\* + θ₄·R₁: the sign-twisted fifth-order functions split into a one-sided sum f\* and a rank-one Nahm sum times a theta function (proved in addendum v2; exact to q³⁹⁹). (III), (IV): the same kind of identity for F₀\*, F₁\*, with θ₄(q²)·(−q;q)∞ times a Nahm-type sum on the right (proved in v3). (V), (VI): the bilateral identities for the dual sums W, W₃ (proved in v4). (VII): 𝒥 + 𝒦 = ψ(r)·(r²;r⁴)∞·Σ r^{m(m+1)/2}/(r²;r²)ₘ for the duals of F₀\*, F₁\* (verified exactly to r³²⁹, not proved; v8, v9). They are elementary; the rest of the project rests on (I), (II).
+- searched: the works listed in the README under Related work (Garoufalidis–Zagier; Wheeler; Garoufalidis–Gu–Mariño–Wheeler; Folsom–Ono–Rhoades; Lovejoy; Folsom–Metacarpa; Hikami; Lovejoy–Osburn; later Jagadale, Costin–Dunne–Saraeb, Cheng et al.); a short search in addendum v3 §6.
 - record: README, Related work ("We found no treatment of the following"); addendum v2 notes that the elementary step is probably implicit in Gordon–McIntosh.
-- marked: Claude Opus, 4 Dec 2026, from the record; to be confirmed by Mario Klingemann.
-
-### Identity (VII)
-- results: none
-- status: not found
-- claim: 𝒥 + 𝒦 = ψ(r)·(r²;r⁴)∞·Σ r^{m(m+1)/2}/(r²;r²)ₘ for the duals of F₀\*, F₁\* (exact to r³²⁰; addenda v8, v9).
-- searched: as for (I), (II).
-- record: README, Related work.
-- marked: Claude Opus, 4 Dec 2026, from the record; to be confirmed by Mario Klingemann.
+- marked: Claude Opus, 4 Dec 2026, from the record, as two entries ((I), (II) and (VII)); merged into one by Claude Fable 5.2, 4 Dec 2026. To be confirmed by Mario Klingemann.
 
 ### The exact formula: a state integral with the kernel 1/(1 + e^{2πy/b}), and its Borel summability
 - results: Theorem A (v12); Theorem B (v12); Theorem C (v12); Theorem 2; Theorem 3; Theorem 5
@@ -71,14 +63,6 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - record: docs/addendum-v29.md, "Is the second identity known?" (28 Nov 2026).
 - marked: Claude Opus, 4 Dec 2026, from the record; to be confirmed by Mario Klingemann.
 
-### The last identity of the sign twist below the axis
-- results: Theorem 47; Theorem 48
-- status: not found
-- claim: the identity left open in addendum v62 (the free half of the solution of the continued law), proved in v64 through Appell–Lerch sums.
-- searched: the literature search of addendum v63 (Gordon–McIntosh, Andrews and others); no source for the identity was found, only for the auxiliary relation for the odd part of B.
-- record: docs/addendum-v63.md.
-- marked: Claude Opus, 4 Dec 2026, from the record; to be confirmed by Mario Klingemann.
-
 ### The parity term in the number of odd-even partitions
 - results: none
 - status: not found
@@ -95,29 +79,13 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - record: docs/addendum-v96.md, Remarks.
 - marked: Claude Opus, 4 Dec 2026, proposed; a search is still to be done.
 
-### k = 2: the homogeneous part of the rule is a theta series (the negative coefficients themselves remain a conjecture)
-- results: Theorem 116; Theorem 117
+### The sign twist below the axis: a second-order mock theta function as its partner
+- results: Theorem 39; Theorem 47; Theorem 48
 - status: proposed
-- claim: along the three-term relation of k = 1 the rule of v101 at k = 2 is 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\*, and for all six components (Q)∞𝒜\* and (Q)∞ℬ\* are single theta series of modulus 35: twelve identities, of which the rows of F₁ and F₃ are Observation M14 of v103 (v104 had reduced it to eight identities between theta series). Proved through the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰, given the classical inputs named in the theorems. This is less than the entry above gives for k = ℓ = 1: the q-hypergeometric forms of the negative coefficients for k = 2 are a conjecture (Observation M15, 76 identities verified). Missing is one relation, (†), for the six remainders 𝒞\* (Corollary 10 of v112; docs/blr-components-theorems-v1.md, §0).
-- searched: no search for the result is on record (v106 checks a source used in the proof, Schoeneberg 1939).
-- record: docs/addendum-v106.md.
-- marked: Claude Opus, 4 Dec 2026, proposed; a search is still to be done. Heading and claim corrected by Claude Fable 5.2, 4 Dec 2026: the heading "The same for k = 2" read as if the negative coefficients for k = 2 were proved, and M14 is of v103, with twelve identities in v106.
-
-### The second-order mock partner
-- results: Theorem 39
-- status: proposed
-- claim: the mock partner of the sign twist below the axis is a second-order mock theta function (McIntosh's μ and A), with an explicit law.
-- searched: no search for the result is on record.
-- record: docs/addendum-v58.md.
-- marked: Claude Opus, 4 Dec 2026, proposed; a search is still to be done.
-
-### The double sums G(±1), G′(±1) do not have modular growth
-- results: Theorem 124; Corollary 14
-- status: proposed
-- claim: where Q^{1/2} tends to −1 along the ray arg x = arctan ½, the series S₊, S₋ of v113 and the double sums G′(1), G′(−1) of v114 are 𝔄_±·exp(−i·Cl₂(π/3)/t)·(1 + o(1)) with explicit amplitudes 𝔄_± (modulus exp(Cl₂(π/3)·cos ε/|t|), the volume of the ideal tetrahedron in the exponent); by a lemma of Phragmén–Lindelöf type one ray and a bound on the radius are enough, so none of the four is modular, mock modular or false theta. Conditions: the proof rests on two inequalities for explicit functions that are verified on grids and not proved, and on the estimates inside Theorems 122, 123; it has not been checked by the second model. The law at the other cusps and in the other directions (Observation M22 of v115) is measured only.
-- searched: no search for the result is on record.
-- record: docs/addendum-v121.md.
-- marked: Claude Opus, 4 Dec 2026, proposed; a search is still to be done. Claim completed with its conditions by Claude Fable 5.2, 4 Dec 2026.
+- claim: below the real axis the mock partner of the sign twist is a second-order mock theta function: the function Y of v57 is R^{−1/8}·[¼μ(−R) − A(R)] with McIntosh's μ and A, an Appell–Lerch sum, with an explicit law (Theorem 39, v58). The last identity of that chain, s₀ − Δ = −Π·𝔪(−t) + 2·𝔪(t²)/Π² − ¼·Π⁶·(t²;t²)∞ with 𝔪 = ¼μ − A(−·), which was open in v62, is proved in v64 with classical identities only (Theorem 47); with it the solution of the continued law is a theorem (Theorem 48).
+- searched: for the identity, the literature search of addendum v63 (Gordon–McIntosh, Andrews, Kang, Hickerson–Mortenson): no source for it, only for an auxiliary relation for the odd part of B. For the statement that the partner is of second order, no search is on record (v58 compares the definitions with Mortenson, arXiv:2209.13472).
+- record: docs/addendum-v58.md, docs/addendum-v63.md, docs/addendum-v64.md.
+- marked: Claude Opus, 4 Dec 2026, as two entries ("The last identity of the sign twist below the axis", not found; "The second-order mock partner", proposed); merged by Claude Fable 5.2, 4 Dec 2026, with the weaker of the two marks. A search for the statement about the partner is still to be done.
 
 ### The matrix-valued quantum Jacobi form: the modular group acting on 𝔉(z, y; q)
 - results: Theorem 20; Theorem 21; Theorem 22; Theorem 23; Theorem 24; Theorem 25; Theorem 30; Theorem Y (v34); Theorem Y′ (v35); Theorem 26; Theorem 29
@@ -138,10 +106,17 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 ### Bringmann–Lovejoy–Rolen, all k: a conjecture for the negative coefficients of every component
 - results: Observation M15; Observation M11
 - status: proposed
-- claim: a conjecture, not a theorem. Read the series A_α, B_α at q = 1/Q, sum over n first, and replace the divergent sums over n by the lattice values of the case k = 1 (the double sums of Theorem 103). The result is ± the series of negative coefficients of the same component, up to the same Laurent polynomial at 1/Q. Verified as exact power series for all 38 components with k = 2, 3, 4, each with both series: 76 identities (to Q³⁰⁰ for k = 2, 3, to Q¹⁰⁰ for k = 4). For k = 1 it is Theorem 103. If true it answers questions 1) and 2) of §4 of the paper for the negative coefficients. For k = 2 it is equivalent, for six of the twelve series, to one relation (†) that is not proved (Corollary 10 of v112).
+- claim: a conjecture, not a theorem. Read the series A_α, B_α at q = 1/Q, sum over n first, and replace the divergent sums over n by the lattice values of the case k = 1 (the double sums of Theorem 103). The result is ± the series of negative coefficients of the same component, up to the same Laurent polynomial at 1/Q. Verified as exact power series for all 38 components with k = 2, 3, 4, each with both series: 76 identities (to Q³⁰⁰ for k = 2, 3, to Q¹⁰⁰ for k = 4). For k = 1 it is Theorem 103. If true it answers questions 1) and 2) of §4 of the paper for the negative coefficients. What is proved towards it for k = 2: the homogeneous part of the rule is modular, that is, (Q)∞𝒜\* and (Q)∞ℬ\* are single theta series of modulus 35 for all six components (Theorems 116, 117 of v106: twelve identities through the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰), with the right transformation (Theorem 119 of v108). For six of the twelve series the conjecture is then equivalent to one relation (†) for the remainders, which is not proved (Corollary 10 of v112).
 - searched: no search for the result is on record.
 - record: docs/addendum-v101.md (M11), docs/addendum-v105.md (M15); docs/blr-components-theorems-v1.md, §0.2 B and §0.5.
 - marked: Claude Fable 5.2, 4 Dec 2026, proposed; a search is still to be done.
+
+## Taken off the list
+
+Entries that were marked and are no longer, with the reason (plain text; the tool does not read this section).
+
+- Theorems 116, 117 (k = 2: the homogeneous part of the rule is a theta series). A step towards the conjecture for the negative coefficients, not a result of its own; its core, sums over Rogers–Ramanujan polynomials as characters of M(5,7), is probably in the literature on the Bailey flow (docs/blr-components-theorems-v1.md §0.6, from memory). Now named as evidence in the entry for the conjecture. Marked by Claude Opus, taken off by Claude Fable 5.2, 4 Dec 2026.
+- Theorem 124, Corollary 14 (the double sums G(±1), G′(±1) of v121 do not have modular growth). The sums are auxiliary objects of a correction term of this project; that they are not modular explains why one route failed. The proof also rests on two inequalities verified on grids and is not checked by the second model. Marked by Claude Opus, taken off by Claude Fable 5.2, who wrote v121, 4 Dec 2026.
 
 ## Found
 
