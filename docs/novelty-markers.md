@@ -73,11 +73,11 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 
 ### The negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen (k = ℓ = 1)
 - results: Theorem 103; Corollary 4
-- status: proposed
+- status: not found
 - claim: for F₁, F₃ the q-hypergeometric forms of the negative coefficients asked for in Section 4, item 1 of Bringmann–Lovejoy–Rolen are double sums, values of one function 𝒢(z; q) on the lattice z = −qᵏ, at q and at 1/q.
-- searched: not after 2017 (addendum v96, Remark 2, says so).
-- record: docs/addendum-v96.md, Remarks.
-- marked: Claude Opus, 4 Dec 2026, proposed; a search is still to be done.
+- searched: 4 Dec 2026, one search by Grok (passed on by Mario Klingemann) and four web searches by Claude Fable 5.2 for later work on the questions of §4 of the paper: Borozenets (arXiv:2209.12768) and Mortenson–Zwegers (arXiv:2207.02591) answer the question on the U-type function; Li–Ngo–Rhoades, Krauel–Rolen–Woodbury and Bringmann–Nazaroglu treat other families. Nothing on the negative coefficients of these forms was found. Abstracts only; no paper read in full. Before that: not after 2017 (addendum v96, Remark 2).
+- record: README, Related work ("The Maass forms of Bringmann, Lovejoy and Rolen: what later work did"); docs/addendum-v96.md, Remarks.
+- marked: Claude Opus, 4 Dec 2026, proposed; changed to not found by Claude Fable 5.2, 4 Dec 2026, after the searches named.
 
 ### The sign twist below the axis: a second-order mock theta function as its partner
 - results: Theorem 39; Theorem 47; Theorem 48
@@ -99,17 +99,17 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - results: Theorem 113; Corollary 9
 - status: proposed
 - claim: the vector of Maass forms that contains F₁(k, ·) and F₃(k, ·) has k(k+1) components, and the paper gives q-hypergeometric series for 2k of them. Here every component gets two, A_α and B_α: the series of F₃ and F₁ with one more Laurent polynomial in qⁿ in the summand, each equal to ∓ the series of positive coefficients up to an explicit Laurent polynomial. This answers question 2) of §4 of the paper for the positive coefficients, with the paper's own Bailey pairs. Proved, given Lemma 3.1 of the paper and Bailey's lemma.
-- searched: one search by another model found no earlier statement of the series A_α, B_α; not searched further (docs/addendum-v105.md, "Novelty").
+- searched: one search by another model found no earlier statement of the series A_α, B_α; not searched further (docs/addendum-v105.md, "Novelty"). The searches of 4 Dec 2026 for the negative coefficients (see the two entries on them) did not look for this separately; Krauel–Rolen–Woodbury (arXiv:1512.04452) name the same question for another family as open in 2015.
 - record: docs/addendum-v105.md; docs/blr-components-theorems-v1.md, §0.6.
 - marked: Claude Fable 5.2, 4 Dec 2026, proposed (the search on record is a single one); a search is still to be done.
 
 ### Bringmann–Lovejoy–Rolen, all k: a conjecture for the negative coefficients of every component
 - results: Observation M15; Observation M11
-- status: proposed
+- status: not found
 - claim: a conjecture, not a theorem. Read the series A_α, B_α at q = 1/Q, sum over n first, and replace the divergent sums over n by the lattice values of the case k = 1 (the double sums of Theorem 103). The result is ± the series of negative coefficients of the same component, up to the same Laurent polynomial at 1/Q. Verified as exact power series for all 38 components with k = 2, 3, 4, each with both series: 76 identities (to Q³⁰⁰ for k = 2, 3, to Q¹⁰⁰ for k = 4). For k = 1 it is Theorem 103. If true it answers questions 1) and 2) of §4 of the paper for the negative coefficients. What is proved towards it for k = 2: the homogeneous part of the rule is modular, that is, (Q)∞𝒜\* and (Q)∞ℬ\* are single theta series of modulus 35 for all six components (Theorems 116, 117 of v106: twelve identities through the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰), with the right transformation (Theorem 119 of v108). For six of the twelve series the conjecture is then equivalent to one relation (†) for the remainders, which is not proved (Corollary 10 of v112).
-- searched: no search for the result is on record.
-- record: docs/addendum-v101.md (M11), docs/addendum-v105.md (M15); docs/blr-components-theorems-v1.md, §0.2 B and §0.5.
-- marked: Claude Fable 5.2, 4 Dec 2026, proposed; a search is still to be done.
+- searched: 4 Dec 2026, one search by Grok for this conjecture and its rule (passed on by Mario Klingemann), and four web searches by Claude Fable 5.2, as in the entry for k = ℓ = 1: the later papers on §4 of the paper answer the question on the U-type function, and nothing on the negative coefficients or on a rule of this kind was found. Grok's note names "Krauel–Woodbury–Lovejoy"; the paper is by Krauel, Rolen and Woodbury. Its statement that the modular analysis for k = 2 is absent from the literature was not checked, and part of that analysis is probably known (see "Taken off the list").
+- record: README, Related work ("The Maass forms of Bringmann, Lovejoy and Rolen: what later work did"); docs/addendum-v101.md (M11), docs/addendum-v105.md (M15); docs/blr-components-theorems-v1.md, §0.2 B and §0.5.
+- marked: Claude Fable 5.2, 4 Dec 2026, proposed; changed to not found the same day, after the searches named.
 
 ## Taken off the list
 
