@@ -34,6 +34,7 @@ svg:active{cursor:grabbing}
 .node{cursor:pointer}
 .node circle{stroke:var(--bg);stroke-width:1}
 .node.checked circle{stroke:#ffffff;stroke-width:1.6}
+.node.upgraded circle{stroke:var(--teal);stroke-width:2.4;stroke-dasharray:2 1.5}
 .node.dim{opacity:.12}
 .node.sel circle{stroke:#fff;stroke-width:3}
 .node text{fill:var(--muted);font-size:9px;pointer-events:none;paint-order:stroke;stroke:var(--bg);stroke-width:3px}
@@ -56,6 +57,7 @@ aside h3{font:600 13px "IBM Plex Sans";text-transform:uppercase;letter-spacing:.
 .legend{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:center;font-size:13px;color:var(--muted)}
 .legend .sw{width:12px;height:12px;border-radius:50%}
 .legend .sw.ring{background:transparent;border:1.6px solid #fff}
+.legend .sw.up{background:var(--c-verified);border:2.4px dashed var(--teal)}
 #tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:12px;max-width:340px;display:none;z-index:5}
 .stat{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
 .stat b{color:var(--ink);font-weight:600}
@@ -120,7 +122,7 @@ function init(d){
   gE.selectAll('line').data(links).join('line').attr('class', l => 'edge' + (l.guess ? ' guess' : ''))
     .attr('x1', l => l.source.x).attr('y1', l => l.source.y).attr('x2', l => l.target.x).attr('y2', l => l.target.y);
   const ng = gN.selectAll('g').data(nodes, n => n.id).join('g')
-    .attr('class', n => 'node' + (n.checked ? ' checked' : '')).attr('transform', n => `translate(${n.x},${n.y})`)
+    .attr('class', n => 'node' + (n.checked ? ' checked' : '') + (isUp(n) ? ' upgraded' : '')).attr('transform', n => `translate(${n.x},${n.y})`)
     .on('click', (e, n) => { e.stopPropagation(); select(n.id, true); })
     .on('mouseenter', (e, n) => showTip(e, n)).on('mousemove', (e, n) => moveTip(e)).on('mouseleave', () => tip.style.display = 'none');
   ng.append('circle').attr('r', n => n.r).attr('fill', n => COL[n.status] || 'var(--c-stated)');
@@ -130,6 +132,7 @@ function init(d){
   fit(false);
   const h = decodeURIComponent(location.hash.slice(1)); if (h && byId.has(h)) select(h, true); else overview();
 }
+function isUp(n){ return (n.provedBy && n.provedBy.length) || (n.provedIn && n.provedIn.length); }
 function shortName(n){ const k = {Theorem:'Thm',Lemma:'Lem',Corollary:'Cor',Proposition:'Prop',Observation:'Obs',Conjecture:'Conj'}[n.kind]; return k + ' ' + n.label + (/\d/.test(n.label) ? '' : ' v' + n.v); }
 function updateLabels(k){ gN.selectAll('g').classed('show-label', n => showLabels || k > 1.6 || n.nDown >= 6 || (sel && n.id === sel)).select('text').style('display', function(n){ return (showLabels || k > 1.6 || n.nDown >= 6 || (sel && n.id === sel)) ? null : 'none'; }); }
 function closure(id, dir, depth){
@@ -164,6 +167,8 @@ function panel(n, up, down){
   const stressTxt = n.stress.length ? 'named in the report of round' + (n.stress.length > 1 ? 's ' : ' ') + n.stress.join(', ') : '';
   side.innerHTML = `<h2>${esc(n.kind)} ${esc(n.label)}</h2>
   <div><span class="badge st" style="background:${COL[n.status]}">${esc(STNAME[n.status]||n.status)}</span>${n.checked ? '<span class="badge">named in a check note of the second model</span>' : ''}${stressTxt ? `<span class="badge">${esc(stressTxt)}</span>` : ''}</div>
+  ${isUp(n) ? `<h3>Proved later</h3><div class="muted" style="margin-bottom:4px">This ${esc(n.kind.toLowerCase())} became a theorem${n.provedBy && n.provedBy.length ? ':' : ' in ' + n.provedIn.map(v => `<a href="${data.repo}/blob/main/docs/addendum-v${v}.md" target="_blank" rel="noopener">v${v}</a>`).join(', ') + '.'}</div><div class="reflist">${(n.provedBy||[]).map(x => refChip(x)).join('')}</div>` : ''}
+  ${n.proves && n.proves.length ? `<h3>Turns into a theorem</h3><div class="reflist">${n.proves.map(x => refChip(x)).join('')}</div>` : ''}
   <p class="muted" style="margin:10px 0 4px">Stated in <a href="${gh}" target="_blank" rel="noopener">addendum v${n.v}</a>${n.also.length ? ', restated or revised in ' + n.also.map(v => `<a href="${data.repo}/blob/main/docs/addendum-v${v}.md" target="_blank" rel="noopener">v${v}</a>`).join(', ') : ''}.</p>
   <p class="small" style="margin:0 0 10px">${esc(data.addenda[n.v]||'')}</p>
   ${n.paren ? `<h3>Label in the text</h3><div class="muted">(${esc(n.paren)})</div>` : ''}
@@ -177,9 +182,11 @@ function panel(n, up, down){
 function weak(up, id){
   const w = [...up.keys()].filter(x => x !== id).map(x => byId.get(x)).filter(m => ['verified','derivation','heuristic','stated','from-memory','conjecture'].includes(m.status) || (!m.checked && !m.stress.length));
   if (!w.length) return '';
-  const unchecked = w.filter(m => !m.checked && !m.stress.length), soft = w.filter(m => ['verified','derivation','heuristic','from-memory','conjecture'].includes(m.status));
+  const unchecked = w.filter(m => !m.checked && !m.stress.length), soft = w.filter(m => ['verified','derivation','heuristic','from-memory','conjecture'].includes(m.status) && !isUp(m)),
+        softUp = w.filter(m => ['verified','derivation','heuristic','from-memory','conjecture'].includes(m.status) && isUp(m));
   return `<h3>In the chain below it</h3>
   ${soft.length ? `<div class="muted" style="margin-bottom:4px">not proved (numerics, derivations, conjectures): ${soft.length}</div><div class="reflist">${soft.map(m => refChip(m.id)).join('')}</div>` : ''}
+  ${softUp.length ? `<div class="muted" style="margin:8px 0 4px">observations cited here that were proved later (check that the citing result uses the proved form): ${softUp.length}</div><div class="reflist">${softUp.map(m => refChip(m.id)).join('')}</div>` : ''}
   ${unchecked.length ? `<div class="muted" style="margin:8px 0 4px">neither named in a check note nor in a stress report: ${unchecked.length}</div><div class="reflist">${unchecked.map(m => refChip(m.id)).join('')}</div>` : ''}`;
 }
 function overview(){
@@ -187,11 +194,12 @@ function overview(){
   const ne = nodes.reduce((s, n) => s + ups.get(n.id).length, 0), ng = nodes.reduce((s, n) => s + n.guess.length, 0);
   const top = [...nodes].sort((a, b) => b.nDown - a.nDown).slice(0, 14);
   side.innerHTML = `<h2>Results and what they rest on</h2>
-  <p class="muted">Every labelled result of the addenda v${d3.min(nodes, n => n.v)}–v${d3.max(nodes, n => n.v)} is a dot, placed left to right by the addendum that states it. A line joins a result to each earlier result its statement or proof cites by name. Click a dot to see the chain below it (teal) and above it (pink); drag to pan, scroll to zoom.</p>
+  <p class="muted">Every labelled result of the addenda v${d3.min(nodes, n => n.v)}–v${d3.max(nodes, n => n.v)} is a dot, placed left to right by the addendum that states it. A line joins a result to each earlier result its statement or proof cites by name. Where a theorem's label names an observation it proves (“Theorem 34 (Observation F2 of v38; proved …)”), that is not a citation: the observation is marked as proved later. Click a dot to see the chain below it (teal) and above it (pink); drag to pan, scroll to zoom.</p>
   <div class="stat"><span><b>${nodes.length}</b> results</span><span><b>${ne}</b> citations</span><span><b>${nodes.filter(n => n.checked).length}</b> named in a check note</span><span><b>${nodes.filter(n => n.stress.length).length}</b> in a stress report</span></div>
   <h3>Colour: status as labelled in the text</h3>
   <div class="legend">${Object.entries({'proved':'proved','proved-given':'proved, given other results or the literature','verified':'verified numerically (observations)','derivation':'derivation or heuristic','classical':'classical, literature, from memory','stated':'no status in the label','conjecture':'conjecture'}).map(([k, t]) => `<span class="sw" style="background:${COL[k]}"></span><span>${t} <span class="small">${(c.get(k)||0) + (k==='derivation'?(c.get('heuristic')||0):0) + (k==='classical'?(c.get('literature')||0)+(c.get('from-memory')||0):0)}</span></span>`).join('')}
-  <span class="sw ring"></span><span>white ring: named in a check note of the second model</span></div>
+  <span class="sw ring"></span><span>white ring: named in a check note of the second model</span>
+  <span class="sw up"></span><span>dashed teal ring: an observation that was proved later (${nodes.filter(isUp).length})</span></div>
   <p class="small">Size: how many results cite it directly. Dashed lines: ${ng} citations of a letter label (Lemma L, Proposition M) without “of vNN”, resolved to the nearest earlier declaration.</p>
   <h3>Most cited</h3><div class="reflist">${top.map(n => refChip(n.id)).join('')}</div>
   <h3>How this is made</h3>

@@ -26,9 +26,12 @@ nodes, order = {}, []                          # id -> node
 decl_index = {}                                # (kind, label) -> list of (vnum, id) in order
 blocks = []                                    # (id, vnum, text) to scan for references
 check_text, titles = {}, {}
+upgrades = []                                  # (id, v, text): a result whose label names an earlier result it turns into a theorem
+fulltext = {}
 for f in files:
     v = int(re.search(r'v(\d+)', f).group(1))
-    lines = open(f, encoding='utf-8').read().split('\n')
+    raw = open(f, encoding='utf-8').read(); fulltext[v] = raw
+    lines = raw.split('\n')
     titles[v] = re.sub(r'^# Mock theta search: addendum v?\d* ?', '', lines[0]).strip(' ()')[:300] if lines else ''
     ck = [l for l in lines if l.startswith('**Independent check**')]
     check_text[v] = ' '.join(ck)
@@ -62,6 +65,9 @@ for f in files:
                 if v != nodes[nid]['v'] and v not in nodes[nid]['also']: nodes[nid]['also'].append(v)
                 st = status_of(paren, kind)
                 if v == nodes[nid]['v'] and nodes[nid]['status'] in ('stated', 'verified') and st not in ('stated',): nodes[nid]['status'] = st
+            seg = paren.split(';')[0]
+            if re.match(r'\s*' + KINDS + r's? ', seg + ' ') or re.match(r'\s*(Observations|Conjectures|Propositions|Lemmas|Theorems) ', seg):
+                upgrades.append((nid, v, seg))
             flush(); cur = nid; buf = [line]
             if not nodes[nid]['text'] or (not in_summary and nodes[nid].get('_from_summary') and v == nodes[nid]['v']):
                 if nodes[nid]['text'] and not in_summary: nodes[nid]['paren'] = paren.strip(' ).')[:300]
@@ -113,6 +119,30 @@ for nid, v, text in blocks:
         if nodes[tgt]['v'] == nodes[nid]['v'] and order.index(tgt) > order.index(nid): continue
         edges.add((nid, tgt))
         if guess: guesses.add((nid, tgt))
+proves = set()
+for nid, v, seg in upgrades:
+    refs = [(m.group(1), m.group(2), m.group(4)) for m in REF1.finditer(seg)]
+    for m in REFN.finditer(seg):
+        refs += [(KPL[m.group(1)], lab, m.group(3)) for lab in re.split(r', | and | or |–', m.group(2))]
+    for kind, lab, ofv in refs:
+        tgt, _ = resolve(kind, lab, ofv, v)
+        if tgt and tgt != nid and nodes[tgt]['v'] <= v: proves.add((nid, tgt))
+# "Observation X (of vNN) is a theorem / becomes a theorem / proved ... (Theorem N" in the text of a later addendum
+for v, raw in fulltext.items():
+    for m in re.finditer(r"\b(Observation|Conjecture) ([A-Z]?[0-9]+[′']?)(?: of (v\d+))? (?:is a theorem|becomes a theorem|proved)([^.\n]{0,120})", raw):
+        tgt, _ = resolve(m.group(1), m.group(2), m.group(3), v)
+        if not tgt or nodes[tgt]['v'] > v: continue
+        t = re.search(r"Theorem (\d+[′']?)(?: of (v\d+))?", m.group(4))
+        thm = resolve('Theorem', t.group(1), t.group(2), v)[0] if t else None
+        if thm and thm != tgt: proves.add((thm, tgt))
+        elif not thm and v != nodes[tgt]['v']: nodes[tgt].setdefault('provedIn', [])
+        if not thm and v != nodes[tgt]['v'] and v not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(v)
+SOFT = ('verified', 'derivation', 'heuristic', 'conjecture', 'stated')
+proves = {(a, b) for a, b in proves if nodes[a]['kind'] not in ('Observation', 'Conjecture')
+          and (nodes[b]['kind'] in ('Observation', 'Conjecture') or nodes[b]['status'] in SOFT)}
+for a, b in proves:
+    edges.discard((a, b)); guesses.discard((a, b))
+    nodes[a].setdefault('proves', []).append(b); nodes[b].setdefault('provedBy', []).append(a)
 for a, b in edges:
     nodes[a]['deps'].append(b)
     if (a, b) in guesses: nodes[a]['guess'].append(b)
@@ -134,7 +164,7 @@ for n in out['nodes']:
     n['deps'] = sorted(set(n['deps']), key=order.index); n['guess'] = sorted(set(n['guess']), key=order.index); n.pop('_from_summary', None)
 json.dump(out, open('docs/results-graph.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 from collections import Counter
-print(len(out['nodes']), 'results,', len(edges), 'references (', len(guesses), 'resolved by guess ),',
+print(len(out['nodes']), 'results,', len(edges), 'references (', len(guesses), 'resolved by guess ),', len(proves), 'upgrades,',
       sum(n['checked'] for n in out['nodes']), 'named in a check note,', sum(bool(n['stress']) for n in out['nodes']), 'named in a stress report')
 print(Counter(n['status'] for n in out['nodes']).most_common())
 print(Counter(n['kind'] for n in out['nodes']).most_common())
