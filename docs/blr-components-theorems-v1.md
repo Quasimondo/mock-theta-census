@@ -1,8 +1,8 @@
 # The Maass forms of Bringmann, Lovejoy and Rolen: two q-series for every component, and the negative halves for k = 2 (v1)
 
-Consolidated from addenda v104–v122 and v125 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110–v114 added the same evening, v115–v122 and v125 on 4 Dec). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106), two reviews by another model (v105, v107) and the notes by another model that contain the statements of v117 and v119, all passed on by Mario Klingemann, are credited where they enter.
+Consolidated from addenda v104–v122, v125 and v128 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110–v114 added the same evening, v115–v122, v125 and v128 on 4 Dec). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106), two reviews by another model (v105, v107) and the notes by another model that contain the statements of v117 and v119, all passed on by Mario Klingemann, are credited where they enter.
 
-**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 to v112, v121, v122 and v125 (v113 to v120 it spot-checked on 4 Dec, see the notes there). A third model (ChatGPT) read the proofs of Theorems 122, 123 and of Lemma P102, and then of Lemma P90, Theorem 120 and the lemmas of v16, v19 underneath; it found two constants rounded the wrong way and a missing case in the proof of Lemma P90 (ii), which are corrected in the text reproduced here (v123, v124); it then read v121 to v124 as a whole and found a gap in Step 3 of the proof of Theorem 124, which is repaired in the text reproduced here (v126), and then two slips in the tail of Step 5 as written out there (v127). "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
+**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 to v112, v121, v122, v125 and v128 (v113 to v120 it spot-checked on 4 Dec, see the notes there). A third model (ChatGPT) read the proofs of Theorems 122, 123 and of Lemma P102, and then of Lemma P90, Theorem 120 and the lemmas of v16, v19 underneath; it found two constants rounded the wrong way and a missing case in the proof of Lemma P90 (ii), which are corrected in the text reproduced here (v123, v124); it then read v121 to v124 as a whole and found a gap in Step 3 of the proof of Theorem 124, which is repaired in the text reproduced here (v126), and then two slips in the tail of Step 5 as written out there (v127). "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
 
 **What this document is.** One account of what was found between 1 and 3 Dec 2026 about the vector-valued Maass forms that K. Bringmann, J. Lovejoy and L. Rolen attach to their series F₁(k, ℓ; q) and F₃(k, ℓ; q) (*On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783; "the paper" below). §0 states the results once, in one notation, with the chain of dependencies, the one conjecture, and the step that is missing for its proof at k = 2. Parts 1–7 are the proofs, taken unchanged from the addenda and put in logical order; headings are demoted and prefixed with their source, e.g. "[v105 §1]". The main document of the repository is `docs/zfamily-theorems-v1.md`; this one continues its topic "the member y = q" (addenda v85–v103, not consolidated) and can be read without it, given the three facts listed in §0.1.
 
@@ -55,6 +55,7 @@ For a series S of the two families below, rule(S) is the resulting sum over the 
 So A₁ = F₃ and B_{2k+1} = F₁.
 
 - **Theorem 113 (proved, given Lemma 3.1 of the paper and Bailey's lemma).** For |q| < 1: A_α = −Σ_{n≥1} Σ_{ν=−n}^{n−1} (−1)^{n+ν} q^{pn²/2 − αn/2 − (p′ν²+βν)/2}(1 + q^{αn}) for odd α ≥ 1, and B_α = Σ_{n≥0} Σ_{|ν|≤n} (−1)^{n+ν} q^{pn²/2 + αn/2 − (p′ν²+βν)/2}(1 − q^{m(2n+1)}) for α = p − 2m.
+- **Lemma P104 (proved; v128, after a note by another model).** φ₁ = x, φ_{2j+3}(x) = x + Σ_{r=0}^{j} q^{−(r+1)(j−r)}[j + r + 2; 2r + 2]·x^{−r}(x)_{r+1} for j ≥ 0, and ψ_m(x) = Σ_{r=0}^{m−1} q^{−r(m−1−r)}[m + r; 2r + 1]·x^{−r}(qx)_r, with Gaussian binomial coefficients. (In the variables x + x⁻¹ and x⁻¹ + qx the images under 𝒯₁, 𝒯₂ are a Newton basis and the targets are polynomials of Chebyshev type.) Hence A_{2j+3} = Σ_{n≥1} (−1)ⁿq^{n(n−1)/2}H_n(k, ℓ; 1; q)·[qⁿ(q)_{n−1} + Σ_r q^{−(r+1)(j−r)−rn}[j + r + 2; 2r + 2](q)_{n+r}] and B_{p−2m} = Σ_{n≥0} (−1)ⁿq^{n(n+1)/2}H_n(k, ℓ; 0; q)·Σ_r q^{−r(m−1−r)−rn}[m + r; 2r + 1](q)_{n+r}.
 - **Corollary 9 (proved, given Theorem 113).** For odd 1 ≤ α ≤ 2k + 1, with d = (α − β)/2 and e = (β − α)/2 (empty sums are 0):
 
     A_α = −𝒩⁺ − Σ_{i=1}^{d−1} q^{−i(d−i)},   B_α = +𝒩⁺ + Σ_{i=0}^{e} q^{−i(e−i)}.
@@ -183,6 +184,7 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 | Theorem 124 | Corollary 13, Lemma P102, Lemma P95; Lemma P103 for the inequalities (I), (I′) | — |
 | Lemma P103 | the definitions of v121 §4 | the interval arithmetic of mpmath, IEEE extended precision |
 | Theorem 125, the matrix and (★₃) | the definition of the rule (v101 §1) | the q-binomial theorem |
+| Lemma P104 | the definitions of 𝒯₁, 𝒯₂, φ_α, ψ_m | Pascal's rule for Gaussian binomial coefficients |
 | Corollary 14 | Theorem 124, Lemmas P101, P102 | the Lemma of v28 §1 |
 | k = 1 of the conjecture | (F2) | the chain of v96 §4 |
 | Corollary 10 | Theorem 119, (F1) for W₂² = 1 and the definition of Ψ_k, (F2) | none |
@@ -204,7 +206,7 @@ Theorems 111–118 concern the rule only: they hold whether or not the conjectur
 2. **(†)** for k = 2; by Corollary 10 it is the conjecture for six of the twelve series of k = 2 in another form. The six remainders are sums of polynomials (nothing divergent enters them), and above the axis the same series of rational functions satisfy the analogous relation (by Theorem 113 and the paper); a proof would have to carry this from q to 1/q. A first test that I proposed carries no information (Part 7, [v109 §1]). The route through a two-dimensional state integral (Part 7, [v109 §3]) has three steps. Its second step was tried in v110 with the three solutions of v86: the integral is the rule term plus a correction (Theorem 121), so the route would need the transformation of that correction as well. At the special points the correction is (series in Q)·(tenth order mock theta function) + (series in Q)·(false theta function) (Lemma P93); the series in Q split into modular products times third order mock theta functions or false theta functions, plus remainders (Lemma P94, Observation M21). The remainders are not mock theta objects: they grow with the volume of the ideal tetrahedron as an imaginary exponent where Q^{1/2} tends to −1 (Observation M22, Corollary 11; Part 7, [v115 §2–§3]; proved from one ray at Q^{1/2} = −1 in [v121 §4–§5], Theorem 124 and Corollary 14). My assessment (Part 7, [v113 §3]): the structure is recognisable, but the remainders block a transformation law here just as they do in (†).
 3. **The corrections 𝒞_k of Theorem 121:** the double sums G′(±1) of Lemma P95 carry everything in the series in Q that is not modular. They are not mock theta objects (Corollary 14: proved from the asymptotics on one ray at Q^{1/2} = −1, Theorem 124, whose two inequalities are certified by interval arithmetic, Lemma P103; Corollary 11 had derived it from the measured law of Observation M22), so the attempts listed in the later remark at the top of v114 could not succeed, and the fit of v115 §4 confirms it. Open: the law of Observation M22 in the other directions and at the other cusps (both steps of [v116 §4] are done on the ray arg x = arctan ½ only; near the tangent no bound by absolute values exists, Observation M25, and the split of Lemma P98 into U(±1), V(±1) does not help, Observation M24); whether G′(±1) or S_± belong to a third order analogue of the family 𝔉(z, y; q) of this project (Lemma P98 gives the two-variable function and its equations; a state integral for it and the series U(±1), V(±1) are open); what the tetrahedron volume in S_± means for (†); Theorem 121 for general contours (Observation M18); a kernel with zeros on the poles of the solutions; proofs of Observations M19, M20, M21.
 4. **The positive-side counterparts of 𝒜\*, ℬ\*** are not theta series over (q)∞; not identified.
-5. **A closed form for φ_α, ψ_m**; whether the series A_α, B_α are known.
+5. **Whether the series A_α, B_α are known.** (The closed form for φ_α, ψ_m that stood here is Lemma P104.)
 6. **k ≥ 3.** The collapse for k = 3 is Theorem 125 (Part 8), and the homogeneous parts are identified (Observation M26 (b), (c): differences of products of two theta series, which is what v103 §0 item 5 saw). Open: proofs of Observation M26; the remainders 𝒞\* of k = 3 and the analogue of (†); the six middle components as single sums of their own; the kernels of k = 4, 5 in closed form and a proof that the collapse holds for every k.
 7. **Independent checks** of the items listed under "Status".
 
@@ -214,7 +216,7 @@ The paper has F₁ and F₃ (and F₂, F₄ for a second family, not treated her
 
 ### 0.7 Numerical checks
 
-Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`), `psi_star/v110` (`family.py`: Theorems 120, 121, Observation M18; `factor.py`: the correction for k = 2 in closed form), `psi_star/v111` (`special.py`: Lemmas P92, P93; `series.py`: Observation M19; `average.py`: Observation M20), `psi_star/v113` (`qside.py`: Lemma P94, Observation M21), `psi_star/v114` (`second.py`: Lemma P95), `psi_star/v115` (`forms.py`: Lemma P96; `cusps.py`, `splus.py`: Observation M22; `coeffs.py`, `hecke.py`: the growth of the coefficients and the fit), `psi_star/v116` (`blocks.py`: Lemma P97, Observation M23 (a); `sums.py`: Observation M23 (b), (c) and the heptagonal point), `psi_star/v117` (`family.py`: Lemma P98), `psi_star/v118` (`theorem.py`: Lemma P99, Theorem 122, Corollary 12), `psi_star/v119` (`companion.py`: Lemma P100; `growth.py`: Observation M24), `psi_star/v120` (`growing.py`: Theorem 123, Corollary 13), `psi_star/v121` (`ray.py`: Theorem 124, Lemma P102, the inequalities (I), (I′), Observation M25; `spiral.py`: the sum in the other order), `psi_star/v122` (`prove_v121_inequalities.py`: the certificate of Lemma P103, by another model; `check_certificate.py`: its check), `psi_star/v125` (`collapse3.py`: Theorem 125, the matrix, Observation M26 (a) to (c), the middle components, to Q¹⁰⁰; `rank.py`: Observation M26 (d)). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
+Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`), `psi_star/v110` (`family.py`: Theorems 120, 121, Observation M18; `factor.py`: the correction for k = 2 in closed form), `psi_star/v111` (`special.py`: Lemmas P92, P93; `series.py`: Observation M19; `average.py`: Observation M20), `psi_star/v113` (`qside.py`: Lemma P94, Observation M21), `psi_star/v114` (`second.py`: Lemma P95), `psi_star/v115` (`forms.py`: Lemma P96; `cusps.py`, `splus.py`: Observation M22; `coeffs.py`, `hecke.py`: the growth of the coefficients and the fit), `psi_star/v116` (`blocks.py`: Lemma P97, Observation M23 (a); `sums.py`: Observation M23 (b), (c) and the heptagonal point), `psi_star/v117` (`family.py`: Lemma P98), `psi_star/v118` (`theorem.py`: Lemma P99, Theorem 122, Corollary 12), `psi_star/v119` (`companion.py`: Lemma P100; `growth.py`: Observation M24), `psi_star/v120` (`growing.py`: Theorem 123, Corollary 13), `psi_star/v121` (`ray.py`: Theorem 124, Lemma P102, the inequalities (I), (I′), Observation M25; `spiral.py`: the sum in the other order), `psi_star/v122` (`prove_v121_inequalities.py`: the certificate of Lemma P103, by another model; `check_certificate.py`: its check), `psi_star/v125` (`collapse3.py`: Theorem 125, the matrix, Observation M26 (a) to (c), the middle components, to Q¹⁰⁰; `rank.py`: Observation M26 (d)), `psi_star/v128` (`closed_forms.py`: Lemma P104 and the steps of its proof, exactly). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
 
 ### 0.8 Concordance
 
@@ -245,6 +247,7 @@ Each addendum has its table and its scripts with complete run logs: `psi_star/v1
 | Lemmas P101, P102, Theorem 124, Corollary 14, Observation M25; the sums on one ray | v121 §1–§6 | Part 7 |
 | Lemma P103; the two inequalities certified | v122 §1 | Part 7 |
 | Theorem 125, the form (★₃), Observation M26; k = 3 | v125 §1–§4 | Part 8 |
+| Lemma P104; closed forms for φ_α, ψ_m | v128 §1–§2 | Part 2 |
 
 In the addenda, T_{2,ℓ} = −𝒩⁻_{(5,β)} and T^{(3)}_{2,ℓ} = +𝒩⁻_{(1,β)}, R_{k,ℓ} = rule(F₁(k, ℓ)), R^{(3)}_{k,ℓ} = rule(F₃(k, ℓ)), and N_a^± are the cone sums with the fractional powers q^{Q(a)}, Q^{−Q(a)}. The later remarks at the top of v104–v106 record how the labels changed when v106 and v107 were written; the labels in §0.2 are the current ones.
 
@@ -310,7 +313,7 @@ For each tuple of the outer indices the inner sum of v101 §1 is finite, so it s
 
 ---
 
-## Part 2. Two q-series for every component; the conjecture (Theorem 113, Corollary 9, Observation M15)
+## Part 2. Two q-series for every component; the conjecture (Theorem 113, Corollary 9, Lemma P104, Observation M15)
 
 For all k. Theorem 113 and Corollary 9 are proved, given Lemma 3.1 of the paper and Bailey's lemma; the details (D1)–(D4) were added after a review. Observation M15 is the conjecture: verified, not proved.
 
@@ -390,6 +393,63 @@ for all j ∈ ℤ (for j > 0: u₁ = 1 − u₀ + Q⁻¹u₋₁ and u_j = 1 − 
 
 1. Together with Corollary 9: the pair (series, rule of the series) is, up to one Laurent polynomial read at q and at 1/Q, (∓𝒩⁺, ±𝒩⁻). In particular rule(A_α) + rule(B_α) is the Laurent polynomial of A_α + B_α at 1/Q: the rule respects the linear relation between the two families. This is not obvious from the rule (the two families use different polynomials H_n) and is a test of it.
 2. For k = 2 this gives all six components, each twice.
+
+*Added with v128:* the polynomials φ_α, ψ_m of Theorem 113 in closed form.
+
+*From `docs/addendum-v128.md`, notation; text unchanged.*
+
+Notation of `docs/blr-components-theorems-v1.md` §0.2 A: 𝒯₁, 𝒯₂ are the linear maps with 𝒯₁x = x, 𝒯₁[x^{−j}(x)_{j+1}] = x^{−j}(1 − x)(xq^{−j})_{2j+1} and 𝒯₂[x^{−j}(qx)_j] = x^{−j}(xq^{1−j})_{2j} (j ≥ 0); φ_α for α = 2j + 3, j ≥ −1, is defined by 𝒯₁φ_α = x^{−j}(1 + x^α)/(1 + x), and ψ_m for m ≥ 1 by 𝒯₂ψ_m = x^{1−m}(1 − q^m x^{2m})/(1 − qx²). (x)ₙ = (x; q)ₙ, and [N; K] is the Gaussian binomial coefficient in q, zero unless 0 ≤ K ≤ N. New: y = x + x⁻¹, z = x⁻¹ + qx, s_r = q^r + q^{−r}, t_r = q^r + q^{1−r}, P_j(y) = Π_{r=1}^{j} (y − s_r), Q_j(z) = Π_{r=1}^{j} (z − t_r).
+
+*From `docs/addendum-v128.md`, §1–§2; text unchanged.*
+
+### [v128 §1] The closed forms
+
+**Lemma P104 (proved).** The two formulas of §0 item 1 hold. Moreover φ_α and ψ_m are the only elements of the domains of 𝒯₁ and 𝒯₂ with the stated images.
+
+*Proof.* *Step 1 (the note): the images.* For j ≥ 0, x^{−j}(1 − x)(xq^{−j})_{2j+1} = x^{−j}(1 − x)²·Π_{r=1}^{j} (1 − xq^r)(1 − xq^{−r}), and (1 − xq^r)(1 − xq^{−r}) = x·(y − s_r). So
+
+  𝒯₁[x^{−j}(x)_{j+1}] = (1 − x)²·P_j(y) = x·(y − 2)·P_j(y).
+
+In the same way x^{−j}(xq^{1−j})_{2j} = x^{−j}·Π_{r=1}^{j} (1 − xq^r)(1 − xq^{1−r}) and (1 − xq^r)(1 − xq^{1−r}) = x·(z − t_r), so 𝒯₂[x^{−j}(qx)_j] = Q_j(z).
+
+*Step 2 (the note): the targets.* Let C₀ = 1, C₁ = y − 1, C_{n+1} = y·C_n − C_{n−1}. Then C_n(y) = x^{−n}(1 + x^{2n+1})/(1 + x) (both sides satisfy the recurrence and agree for n = 0, 1). So the target of φ_{2j+3} is x·C_{j+1}(y). Since C_{j+1}(2) = 1, R_j := (C_{j+1} − 1)/(y − 2) is a polynomial of degree j, and
+
+  x·C_{j+1}(y) = x + x·(y − 2)·R_j(y).
+
+Let D₀ = 0, D₁ = 1, D_m = z·D_{m−1} − q·D_{m−2}. The roots of λ² − zλ + q are x⁻¹ and qx, so D_m(z) = (x^{−m} − (qx)^m)/(x⁻¹ − qx) = x^{1−m}(1 − q^m x^{2m})/(1 − qx²), the target of ψ_m.
+
+*Step 3 (the note): Newton expansions.* The domain of 𝒯₁ is spanned by x and the x^{−r}(x)_{r+1}, r ≥ 0; an element x·c + Σ_r a_r·x^{−r}(x)_{r+1} has the image x·[c + (y − 2)·Σ_r a_rP_r(y)]. The polynomials 1 and (y − 2)P_r(y), r ≥ 0, have different degrees, so they are linearly independent: 𝒯₁ is injective on its domain, and by Step 2 the image is the target of φ_{2j+3} exactly if c = 1 and R_j = Σ_r a_rP_r. The P_r, r ≥ 0, are a basis of the polynomials in y, so the a_r exist and are unique; call them A_{j,r}. In the same way ψ_m = Σ_r B_{m,r}·x^{−r}(qx)_r with D_m = Σ_r B_{m,r}Q_r, uniquely. (The coefficients are the divided differences of R_j at s₁, …, s_{r+1}, resp. of D_m at t₁, …, t_{r+1}; this form is not needed below.)
+
+*Step 4 (the note): recurrences.* From C_{j+1} = yC_j − C_{j−1}: R_j = 1 + y·R_{j−1} − R_{j−2} for j ≥ 1, with R₀ = 1 and R₋₁ = 0. From the definitions y·P_r = P_{r+1} + s_{r+1}P_r and z·Q_r = Q_{r+1} + t_{r+1}Q_r. Comparing coefficients in the Newton bases:
+
+  A_{j,r} = δ_{r,0} + A_{j−1,r−1} + (q^{r+1} + q^{−r−1})·A_{j−1,r} − A_{j−2,r},   A_{0,0} = 1, A_{−1,r} = 0;
+  B_{m,r} = B_{m−1,r−1} + (q^{r+1} + q^{−r})·B_{m−1,r} − q·B_{m−2,r},   B_{1,0} = 1, B_{0,r} = 0,
+
+with coefficients outside 0 ≤ r ≤ j, resp. 0 ≤ r ≤ m − 1, equal to 0. These recurrences determine all A_{j,r} and B_{m,r}.
+
+*Step 5: the q-binomial coefficients satisfy them.* For N ≥ 2 and all K:
+
+  (∗)  [N; K] = q^{N−K}·[N − 2; K − 2] + (1 + q^K)·[N − 1; K] − q^K·[N − 2; K].
+
+Indeed, by the two forms of Pascal's rule, [N; K] − [N − 1; K] = q^{N−K}[N − 1; K − 1], [N − 1; K] − [N − 2; K] = q^{N−1−K}[N − 2; K − 1] and [N − 1; K − 1] = [N − 2; K − 2] + q^{K−1}[N − 2; K − 1]; so the right side of (∗) minus [N − 1; K] is q^{N−K}([N − 2; K − 2] + q^{K−1}[N − 2; K − 1]) = q^{N−K}[N − 1; K − 1].
+
+Put B′_{m,r} = q^{−r(m−1−r)}[m + r; 2r + 1]. Multiplying the recurrence for B by q^{r(m−1−r)} turns it into (∗) with N = m + r, K = 2r + 1 (note m − 1 − r = N − K). The initial values agree: B′_{1,0} = 1, B′_{0,r} = [r; 2r + 1] = 0, and B′_{m,r} = 0 for r < 0 and for r > m − 1. So B = B′.
+
+Put A′_{j,r} = q^{−(r+1)(j−r)}[j + r + 2; 2r + 2]. Multiplying the recurrence for A by q^{(r+1)(j−r)} gives, for r ≥ 1, (∗) with N = j + r + 2, K = 2r + 2. For r = 0 the term A_{j−1,−1} is absent and δ_{r,0} stands in its place; after the multiplication it is q^j = q^{N−K}[N − 2; 0], the first term of (∗) with K = 2. The initial values agree: A′_{0,0} = 1, A′_{−1,r} = [r + 1; 2r + 2] = 0, A′_{j,r} = 0 for r > j. So A = A′. ∎
+
+*Remarks.*
+
+1. **The first cases.** j = 1: φ₅ = x + q⁻¹[3; 2](1 − x) + x⁻¹(1 − x)(1 − qx) = x⁻¹ + q⁻¹(1 − x). m = 3: ψ₃ = [3; 1] + q⁻¹[4; 3]·x⁻¹(1 − qx) + x⁻²(1 − qx)(1 − q²x) = x⁻² + (1 + q⁻¹)x⁻¹. These are the polynomials printed in §0.2 A of the consolidated document.
+2. **At q = 1** the coefficients are the binomial coefficients C(j + r + 2, 2r + 2) and C(m + r, 2r + 1), and the two expansions are those of Chebyshev polynomials in powers of y − 2 and z − 2 (classical).
+3. **In the literature (from memory).** The basis P_r(y) = Π (y − q^r − q^{−r}) is, up to factors, the basis (qx, q/x; q)_r of the Askey–Wilson calculus, and expansions of polynomials in it are the q-Taylor expansions of Ismail and Stanton. So Lemma P104 is an instance of a known kind of expansion; I have not looked for the two formulas themselves.
+
+---
+
+### [v128 §2] The series
+
+By definition A_α = Σ_{n≥1} (−1)ⁿq^{n(n−1)/2}(q)_{n−1}φ_α(qⁿ)H_n(k, ℓ; 1; q) and B_α = Σ_{n≥0} (−1)ⁿq^{n(n+1)/2}(q)ₙψ_m(qⁿ)H_n(k, ℓ; 0; q) with α = p − 2m. At x = qⁿ: x^{−r}(x)_{r+1} = q^{−rn}(qⁿ)_{r+1} and x^{−r}(qx)_r = q^{−rn}(q^{n+1})_r, and (q)_{n−1}(qⁿ)_{r+1} = (q)_{n+r} = (q)ₙ(q^{n+1})_r. With Lemma P104 this gives the two formulas of §0 item 3 **(proved, a substitution)**.
+
+*Remark.* In these formulas the weight of the n-th term is a combination of the (q)_{n+r}, 0 ≤ r ≤ j or m − 1, where the series of the paper have (q)_{n−1} or (q)ₙ alone. At q = 1/Q, (q)_{n+r} becomes (−1)^{n+r}Q^{−(n+r)(n+r+1)/2}(Q)_{n+r}, so in the rule of v101 the middle components are sums over n of terms with (Q)_{n+r}; whether this gives their single sums directly (the sums 𝔴_± of k = 2, and the missing ones of k = 3, v125 §6 item 3) was not examined.
 
 ---
 

@@ -1,6 +1,6 @@
 """Builds docs/blr-components-theorems-v1.md: the hand-written overview (overview_blr.md, section 0) followed by the
 proofs for the Maass forms of Bringmann, Lovejoy and Rolen (two q-series for every component; the negative halves
-for k = 2), taken unchanged from docs/addendum-v101.md, -v103 ... -v122 and -v125 in logical order. Same conventions as
+for k = 2), taken unchanged from docs/addendum-v101.md, -v103 ... -v122, -v125 and -v128 in logical order. Same conventions as
 assemble.py and assemble_zfamily.py: headings of the inherited sections are demoted by one level and prefixed with
 their source, e.g. "[v105 §1]"; an entry ("note", text) puts a paragraph between two blocks.
 Usage (from anywhere):  python3 psi_star/theorems/assemble_blr.py            writes docs/blr-components-theorems-v1.md
@@ -36,9 +36,11 @@ def part(title, intro, blocks):
 part("Part 1. The setting: the rule and the split (v101 §1, v103 §1)",
      "The formulas of the rule for F₁ and F₃ are a computation and are used by Theorem 111. Observation M11 is the case of the forms of the paper of the conjecture of §0.2 B. The split u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ is proved; Observation M14, stated here as it was found, is Theorem 116 of Part 6. The notation u_j, T_{k,ℓ}, R_{k,ℓ} is explained in §0.1 and §0.8; Theorem 103 of v96 and the contour integral of v102, which the remarks mention, are not in this document.",
      [(101, "§1", r"^## 1\. ", r"^## 2\. "), (103, "§1", r"^## 1\. ", r"^## 2\. ")])
-part("Part 2. Two q-series for every component; the conjecture (Theorem 113, Corollary 9, Observation M15)",
+part("Part 2. Two q-series for every component; the conjecture (Theorem 113, Corollary 9, Lemma P104, Observation M15)",
      "For all k. Theorem 113 and Corollary 9 are proved, given Lemma 3.1 of the paper and Bailey's lemma; the details (D1)–(D4) were added after a review. Observation M15 is the conjecture: verified, not proved.",
-     [(105, "notation", r"^Notation\. p = 2k \+ 3", r"^---"), (105, "§1–§2", r"^## 1\. ", r"^## 3\. ")])
+     [(105, "notation", r"^Notation\. p = 2k \+ 3", r"^---"), (105, "§1–§2", r"^## 1\. ", r"^## 3\. "),
+      ("note", "*Added with v128:* the polynomials φ_α, ψ_m of Theorem 113 in closed form."),
+      (128, "notation", r"^Notation of `docs/blr-components-theorems-v1.md` §0\.2 A", r"^---"), (128, "§1–§2", r"^## 1\. ", r"^## 3\. ")])
 part("Part 3. k = 2: the collapse (Theorem 111, Lemma P83, the form (★))",
      "Proved. The components with α = 3 (Theorem 114) follow in Part 5 with their pairings.",
      [(104, "notation", r"^Notation of v101 to v103", r"^---"), (104, "§1–§2", r"^## 1\. ", r"^## 3\. ")])

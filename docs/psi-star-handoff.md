@@ -768,7 +768,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - P103 (e) of v122: tail exponents with T = e^{-6s}/(s(1 - e^{-6s})) = 0.16402 are -7.7218 (< -7.72) and -6.6183 (< -6.61); the second had been rounded the wrong way in the text (script and log were right). Better: Li_2(x) <= x/(1-x) gives T* = e^{-6s}/(1 - e^{-6s}) = 0.07335, exponents -7.9031 (< -7.90), -6.7996 (< -6.79).
 - Step 5 tail in v121, v126: the factor rho^{-C} of P102 (i) restored: tail <= rho^{-C} e^{-6.79/rho}.
 - LESSON (added to the rounding rule): a constant taken from another addendum into an inequality is recomputed where it is used; v126 copied a wrongly rounded number from v122 after the rule existed.
-- Next free numbers: addendum v128, Theorem 126, Lemma P104, Observation M27, Corollary 15.
+
+**Addendum v128 (4 Dec 2026, evening, Claude Fable 5.2): closed forms for phi_alpha, psi_m, after a note by ChatGPT.** `docs/addendum-v128.md`, `psi_star/v128/closed_forms.py` (sympy, exact, seven minutes). Not checked by the second instance.
+
+- The note (checked, right): with y = x + 1/x, z = 1/x + qx: T_1[x^{-j}(x)_{j+1}] = (1-x)^2 prod_{r<=j}(y - q^r - q^{-r}), T_2[x^{-j}(qx)_j] = prod_{r<=j}(z - q^r - q^{1-r}); targets x C_{j+1}(y) (C_0 = 1, C_1 = y - 1, C_{n+1} = y C_n - C_{n-1}) and D_m(z) (D_0 = 0, D_1 = 1, D_m = z D_{m-1} - q D_{m-2}); so phi, psi are Newton expansions; recurrences A_{j,r} = delta_{r0} + A_{j-1,r-1} + (q^{r+1} + q^{-r-1})A_{j-1,r} - A_{j-2,r}, B_{m,r} = B_{m-1,r-1} + (q^{r+1} + q^{-r})B_{m-1,r} - q B_{m-2,r}.
+- Lemma P104 (proved): phi_{2j+3}(x) = x + sum_{r=0}^{j} q^{-(r+1)(j-r)} [j+r+2; 2r+2] x^{-r}(x;q)_{r+1}; psi_m(x) = sum_{r=0}^{m-1} q^{-r(m-1-r)} [m+r; 2r+1] x^{-r}(qx;q)_r. Proof: the q-binomials satisfy the recurrences by [N;K] = q^{N-K}[N-2;K-2] + (1+q^K)[N-1;K] - q^K[N-2;K] (two forms of Pascal).
+- Consequence: A_{2j+3} = sum_n (-1)^n q^{n(n-1)/2} H_n(k,l;1) [q^n (q)_{n-1} + sum_r q^{-(r+1)(j-r)-rn}[j+r+2;2r+2](q)_{n+r}], B_{p-2m} = sum_n (-1)^n q^{n(n+1)/2} H_n(k,l;0) sum_r q^{-r(m-1-r)-rn}[m+r;2r+1](q)_{n+r}.
+- NOT DONE: literature for these series; the rule with these weights (single sums for the middle components of k = 2, 3).
+- Next free numbers: addendum v129, Theorem 126, Lemma P105, Observation M27, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
