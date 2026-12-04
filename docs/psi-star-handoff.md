@@ -651,6 +651,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Coefficients of M·G′ for eta products M: rate 2Re√c with c = (π²/6)(3/10 − f(k))/k² (odd k), (−(π²/6)f(k) + 2iCl₂)/k² (even k), f(k) = Σe_d gcd(d,k)²/d; matches the measured slopes for six M. Never zero: no eta multiplier can work.
 - NOT TO BE TRIED AGAIN on G′(±1) or S_±: mock theta identities of any order, Hecke-type or Appell–Lerch forms, Bailey pairs aiming at those, eta multipliers.
 - Evaluation trap: complex ball arithmetic (flint acb) blows up over 10³ multiplications (wrapping); take midpoints after each step.
+- Assessed after v115 (item 6 of the later remark in v114): ChatGPT's leads Hao–Xu (Bailey transformation with (−aq;q²)_{n+1}; its β was wrong, and the inner sum for fixed s is known anyway) and Lovejoy–Osburn (mixed mock modular: excluded by Corollary 11). Higher depth is not covered by the Lemma of v28 as written. Bailey pairs remain useful only for proving M21.
 - Open: proof of the law (method of v19, v20 on form (iii) or (v)); a third order analogue of 𝔉(z, y; q) containing G′ or S_± (the pieces ℱ̃(εp^{−s}) are ν, φ, a false theta function); the irregular cusps and the 5/7 of G′(1) at even k; what the volume in S_± means for (†).
 - Next free numbers: addendum v116, Theorem 122, Lemma P97, Observation M23, Corollary 12.
 
