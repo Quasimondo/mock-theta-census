@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Results and their dependencies · mock-theta-census</title>
 <meta name="description" content="Every labelled result of the mock-theta-census addenda as a graph: what each proof cites, what rests on it, its status, and whether it was checked independently or stress-tested, and which results we did not find in the literature.">
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <style>
 :root{color-scheme:dark;--bg:#1a2123;--panel:#222b2e;--panel2:#1e2629;--ink:#eef0ea;--muted:#a7b1ae;--faint:#6f7c79;--line:#38454a;--teal:#5fd3c0;--chalk:#f3e9a6;
@@ -51,7 +51,11 @@ aside h2{font:600 24px/1.15 Newsreader,Georgia,serif;margin:0 0 4px}
 aside h3{font:600 13px "IBM Plex Sans";text-transform:uppercase;letter-spacing:.06em;color:var(--faint);margin:18px 0 6px}
 .badge{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;margin:2px 4px 2px 0;border:1px solid var(--line);color:var(--muted)}
 .badge.st{color:var(--bg);border:none;font-weight:600}
-.stmt{font-size:13px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;white-space:pre-wrap;word-wrap:break-word}
+.stmt sup,.stmt sub,.claim sup,.claim sub{font-size:.78em;line-height:0}
+sup.nw,sub.nw{white-space:nowrap}
+.stmt b{color:var(--ink);font-weight:600}
+.stmt code{font-size:.92em;color:var(--muted)}
+.stmt{font-family:'STIX Two Text','Cambria Math',Georgia,serif;font-size:15px;line-height:1.55;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;white-space:pre-wrap;word-wrap:break-word}
 .reflist{display:flex;flex-wrap:wrap;gap:4px}
 .ref{font-size:12px;border:1px solid var(--line);border-radius:5px;padding:1px 7px;cursor:pointer;color:var(--ink);background:var(--panel)}
 .ref:hover{border-color:var(--teal)}
@@ -285,7 +289,7 @@ function panel(n, up, down){
   <h3>Status</h3><div class="muted">${n.status_src === 'table'
      ? `as read by the <a href="${data.repo}/blob/main/docs/status-table-v1.md" target="_blank" rel="noopener">status table</a>${n.table_label ? ': “' + esc(n.table_label) + '”' : ''}${n.table_basis === 'parts' ? ' (from the labels of the parts)' : n.table_basis === 'proof' ? ' (no label; a proof follows)' : ''}`
      : 'not in the status table; read by this map from the label' + (n.paren ? ': “' + esc(n.paren) + '”' : '')}${n.mixed_note ? `<br><span style="color:var(--c-derivation)">shown as mixed: ${esc(n.mixed_note)}</span>` : ''}</div>
-  <h3>Statement (start)</h3><div class="stmt">${esc(n.text.replace(/\*\*/g,''))}</div>
+  <h3>Statement (start)</h3><div class="stmt">${fmt(n.text)}</div>
   <h3>Cites directly (${direct.length})</h3><div class="reflist">${direct.map(x => refChip(x, n.guess.includes(x))).join('') || '<span class="muted">nothing by name</span>'}</div>
   <h3>Cited directly by (${dd.length})</h3><div class="reflist">${dd.map(x => refChip(x, byId.get(x).guess.includes(n.id))).join('') || '<span class="muted">nothing</span>'}</div>
   <h3>Chain</h3><div class="stat"><span>rests on <b>${up.size - 1}</b> results</span><span>carries <b>${down.size - 1}</b> results</span></div>
@@ -295,7 +299,7 @@ function panel(n, up, down){
 function claimBox(e){
   const lab = e.status === 'not found' ? '★ Not found in the literature' : e.status === 'proposed' ? '☆ Possibly new: not yet searched' : 'Found in the literature';
   return `<div class="claim"><b>${lab}</b><div style="margin:6px 0 2px;color:var(--ink)">${esc(e.title)}</div>
-  ${e.claim ? `<div class="k">claim</div><div>${esc(e.claim)}</div>` : ''}
+  ${e.claim ? `<div class="k">claim</div><div>${fmt(e.claim)}</div>` : ''}
   ${e.searched ? `<div class="k" style="margin-top:6px">searched</div><div class="muted">${esc(e.searched)}</div>` : ''}
   ${e.record ? `<div class="k" style="margin-top:6px">record</div><div class="muted">${esc(e.record)}</div>` : ''}
   ${e.marked ? `<div class="small" style="margin-top:6px">marked: ${esc(e.marked)}</div>` : ''}
@@ -337,6 +341,38 @@ function overview(){
 }
 function showTip(e, n){ tip.innerHTML = `<b>${esc(n.kind)} ${esc(n.label)}</b> · v${n.v}<br><span class="muted">${esc(STNAME[n.status]||'')}${n.checked ? ' · checked' : ''}${n.stress.length ? ' · stress round ' + n.stress.join(', ') : ''}</span>${markOf(n) === 'not found' ? '<br><span style="color:#ffd36b">★ not found in the literature</span>' : markOf(n) === 'proposed' ? '<br><span style="color:#ffd36b">☆ possibly new, not yet searched</span>' : ''}<br>cites ${ups.get(n.id).length} · cited by ${n.nDown}`; tip.style.display = 'block'; moveTip(e); }
 function moveTip(e){ const r = document.getElementById('graph').getBoundingClientRect(); tip.style.left = (e.clientX - r.left + 14) + 'px'; tip.style.top = (e.clientY - r.top + 12) + 'px'; }
+// Light formatting of the addenda's plain-text mathematics: ^{...} and _{...} (nested), ^X and _n, **bold**, *italic*, `code`.
+function fmt(src){
+  const s = String(src).replace(/\\\*/g, '\u0001').replace(/ \\ /g, ' ∖ ');            // \* is a literal star
+  function run(str){
+    let out = '', k = 0;
+    while (k < str.length){
+      const c = str[k];
+      if ((c === '^' || c === '_') && k + 1 < str.length){
+        const tag = c === '^' ? 'sup' : 'sub';
+        if (str[k + 1] === '{'){
+          let depth = 1, j = k + 2;
+          while (j < str.length && depth){ if (str[j] === '{') depth++; else if (str[j] === '}') depth--; j++; }
+          const inner = str.slice(k + 2, depth ? j : j - 1);
+          out += `<${tag}${inner.length <= 24 ? ' class="nw"' : ''}>${run(inner)}</${tag}>`; k = j; continue;
+        }
+        const m = str.slice(k + 1).match(/^(?:[−-]?[0-9A-Za-zα-ωΑ-Ωϑϱϕ]|[*′∞ℤℕℚℝℂ½±⊥+−])/);
+        if (m && (c === '^' || /[\w)\]}²³ⁿ′]$/.test(str.slice(0, k)))){ out += `<${tag}>${esc(m[0])}</${tag}>`; k += 1 + m[0].length; continue; }
+      }
+      out += esc(c); k++;
+    }
+    return out;
+  }
+  let h = '';
+  // split off `code`, then **bold** and *italic* around the math
+  for (const part of s.split(/(`[^`]*`)/)){
+    if (part.startsWith('`') && part.endsWith('`') && part.length > 1){ h += `<code>${esc(part.slice(1, -1))}</code>`; continue; }
+    h += part.split(/(\*\*[^*]+?\*\*)/).map(b => b.startsWith('**') && b.endsWith('**') && b.length > 4
+        ? `<b>${italics(b.slice(2, -2))}</b>` : italics(b)).join('');
+  }
+  function italics(t){ return t.split(/((?:^|(?<=[\s(]))\*[^*\s][^*]*?\*(?=[\s.,;:)]|$))/).map(x => /^\*[^*].*\*$/.test(x) ? `<i>${run(x.slice(1, -1))}</i>` : run(x)).join(''); }
+  return h.replace(/\u0001/g, '*').replace(/(^|\. )(Proof\.)/g, '$1<i>$2</i>');
+}
 function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 document.getElementById('mode').onchange = () => sel && select(sel);
 document.getElementById('layout').onchange = e => { arrange(e.target.value, true); setTimeout(() => fit(true), 650); };
