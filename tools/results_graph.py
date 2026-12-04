@@ -40,6 +40,14 @@ for f in files:
     ck = [l for l in lines if l.startswith('**Independent check**')]
     check_text[v] = ' '.join(ck)
     in_summary = False; cur = None; buf = []; seen_head = False
+    # letter labels restated in this addendum: '**Lemma L (v19 §2), completed.**', '**Theorem Z at a = ½ (proved in v12, v18).**'
+    restated = {}
+    for mm in DECL.finditer(raw):
+        if re.search(r'\d', mm.group(2)): continue
+        rv = re.match(r"\s*\((v\d+)", mm.group(3)) or re.search(r"\(proved in (?:v\d+, )*(v\d+)\)", mm.group(3))
+        if not rv: continue
+        cands = [x for w, x in decl_index.get((mm.group(1), norm(mm.group(2))), []) if w <= int(rv.group(1)[1:])]
+        if cands and nodes[cands[-1]]['v'] < v: restated[(mm.group(1), norm(mm.group(2)))] = cands[-1]
     def flush():
         if cur is not None: blocks.append((cur, v, '\n'.join(buf)))
     for i, line in enumerate(lines):
@@ -52,6 +60,11 @@ for f in files:
         if line.startswith('**Independent check**') or line.startswith('**Later remark'):
             flush(); cur = None; buf = []; continue
         m = DECL.search(line) if seen_head else None
+        if m and re.match(r"\s*(?:\((?:[ivx]+|[a-e])\)\s*)?of v\d+", m.group(3)): m = None   # '**Lemma F of v16, ...**' refers to an earlier result
+        if m and (m.group(1), norm(m.group(2))) in restated:   # a restatement of an earlier result (pre-scan below)
+            tgt = restated[(m.group(1), norm(m.group(2)))]
+            if v not in nodes[tgt]['also']: nodes[tgt]['also'].append(v)
+            m = None
         if m and (line.lstrip().startswith('**') or re.match(r'^\s*(\d+\.|-)\s+\*\*', line)) and '.' not in m.group(2):
             kind, lab, rest = m.group(1), norm(m.group(2)), m.group(3)
             if lab == '' or re.match(r'^\d+\.\d', lab): continue
@@ -166,6 +179,13 @@ for v, raw in fulltext.items():
         if thm and thm != tgt: proves.add((thm, tgt))
         elif not thm and v != nodes[tgt]['v']: nodes[tgt].setdefault('provedIn', [])
         if not thm and v != nodes[tgt]['v'] and v not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(v)
+# "Lemma L of v40 is proved", "**Proposition L of v72 (proved).**" (any kind) in a later addendum: proved later, unless a theorem proves it by name
+for v, raw in fulltext.items():
+    for m in re.finditer(r"\b" + KINDS + r" (" + LAB + r") of (v\d+)(?: (?:is|are) (?:now )?proved\b|\*{0,2} \(proved\b)", raw):
+        tgt, _ = resolve(m.group(1), norm(m.group(2)), m.group(3), v)
+        if tgt and nodes[tgt]['v'] < v and nodes[tgt]['status'] in ('verified', 'derivation', 'heuristic', 'conjecture', 'stated', 'from-memory', 'literature'):
+            nodes[tgt].setdefault('provedIn', [])
+            if v not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(v)
 # lists in the label: "Theorem 103 (Observations M8 of v92 and M9 of v93, hence M2 of v85; ...)"
 for nid, v, seg in upgrades:
     if re.match(r'\s*(Observations|Observation)\b', seg):
