@@ -663,7 +663,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - 5/7: interior stationary points on y⁴ − 3y² ± y + 1 = (y ∓ 1)(y³ ± y² − 2y ∓ 1), y = x^{1/2}, z = ±1/y − 1; at y = 2cos(2π/7): V = (5/14)π²/6 (50 digits). Other branches: 3/14, 13/14 mod 1.
 - A PROOF NEEDS: (R1) the W-formula at c = 0, ½ via Theorem 120 (Y = σiQ^{c+1/4}, Ẽ → 1, Õ → 0 for |α| < 1.468) and Laplace as in v19 (bounds for Φ_b in the numerator to be redone); (R2) a bound exp(D cos α/|t|) for the terms r ~ 1/|t| of G: absolute values give exp(D/(|t|cos α)), useless. Missing.
 - Precision trap: G′ on tilted rays at r = 0.0025 needs thousands of bits (terms grow like 2ⁿ before cancelling); v115's 300 bits fail there.
-- Next free numbers: addendum v117, Theorem 122, Lemma P98, Observation M24, Corollary 12.
+
+**Addendum v117 (4 Dec 2026, Claude Fable 5.2): the two-variable function behind G′, after notes by ChatGPT.** `docs/addendum-v117.md`, `psi_star/v117/family.py`. In `docs/blr-components-theorems-v1.md`, Part 7.
+
+- Mario passed on four notes by ChatGPT on question 2 of v115 §6 and asked for a thorough check. Result: all identities correct, one printed coefficient wrong (h₂: middle term −p²ω₀(pY), the note had −p²(1−p)ω₀(pY)).
+- P98 (proved): F(T,Y) = Σ(−T)ⁿpⁿ(p;q)_nω₀(Ypⁿ) = Σ_s p^{s(s+1)/2}Y^s/(q)_s f(−Tp^{s+1}), q = p²; G′(ε) = −ε(1−p)F(ε,p). (A) F(T,Y) = F(T,qY) + pY F(pT,pY); (B) F(T,Y) = ω₀(Y) − pT F(T,pY) + p²T F(p²T,pY) (determines F). F₁(T) = F(T,p): (1−p²T²)F₁(T) − p²T F₁(pT) + p³(1+p²)T²F₁(p²T) + p³T F₁(p³T) − p⁶T²F₁(p⁴T) = Ω₁ + (p²−p)TΩ₀, Ω_m = ω₀(p^m). F₁ = Ω₁U + Ω₀V, U, V ∈ ℤ[p][[T]]. F = Σ_r C_r(Y)/(1+Tp^r), ΣC_r u^{r−1} = (p;q)∞ω₀(Yu)/(pu²;q)∞; ℋ = (−Tp;p)∞F entire; parity split ℋ_e, ℋ_o with a 2×2 system.
+- My assessment: exact frame, but the resemblance to 𝔉 is weak (order 4 + 2 inhomogeneous terms vs order 2 + 1; the Gaussian weights come from the pole-clearing product). (R2) of v116 becomes a statement about U(±1), V(±1). The test of the family hypothesis (state integral, x → −1/x) is not done.
+- python-flint trap: fmpq_series(coeffs, N) takes N as a DENOMINATOR, not a precision; use fmpq_series(coeffs) with ctx.cap.
+- Next free numbers: addendum v118, Theorem 122, Lemma P99, Observation M24, Corollary 12.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

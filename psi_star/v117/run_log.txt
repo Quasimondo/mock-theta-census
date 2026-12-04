@@ -1,0 +1,33 @@
+1. the two equations and the specialisation
+   (A)                                                          holds
+   (B)                                                          holds
+   G'(eps) = -eps (1-p) F(eps, p)                               holds
+2. the orbit Y = p^m
+   (C), m = 0..3                                                holds
+   (D)                                                          holds
+   (E)                                                          holds
+   (F)                                                          holds
+3. the partial fractions
+   (G)                                                          holds
+   (H)                                                          holds
+   (I)                                                          holds
+4. H = (-Tp;p)_inf F
+   (J)                                                          holds
+   (K)                                                          holds
+   (1) h_N, N = 0..5                                            holds
+   h_1 as printed                                               holds
+   h_2, corrected: middle term -p^2 omega_0(pY)                 holds
+   h_2 as printed in the note (middle term -p^2 (1-p) omega_0(pY)): does not hold, as expected
+5. the parity split
+   (2)                                                          holds
+   (5)                                                          holds
+   (6)                                                          holds
+   (3) e_N, N = 0..5                                            holds
+   (4) o_N, N = 0..5                                            holds
+   the system on the coefficients                               holds
+6. F_1(T) = Omega_1 U(T) + Omega_0 V(T) with U, V in Z[p][[T]]:  a_n = X_n a_0 + Y_n a_(-1),  L U = 1,  L V = (p^2 - p) T
+   F_1 = Omega_1 U + Omega_0 V                                  holds
+   L U = 1                                                      holds
+   L V = (p^2 - p) T                                            holds
+   U(T) = (1) T^0 + (x^2 + (-1)*x^3) T^1 + (x^2 + (-1)*x^3 + (-1)*x^8 + x^9) T^2 + (x^4 + (-1)*x^5 + x^6 + (-2)*x^7 + x^8 + (-1)*x^9 + x^10 + (-) T^3
+ALL CHECKS PASS
