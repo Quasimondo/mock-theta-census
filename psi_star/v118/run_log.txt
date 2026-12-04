@@ -7,11 +7,11 @@
 3. the integral over the contour of the proof
    arg x = 20 deg, |t| = 0.5, c = 0.5: |integral/(prefactor M_c) - 1| = 5.44e-30
    arg x = 25 deg, |t| = 0.6, c = 0.0: |integral/(prefactor M_c) - 1| = 5.83e-26
-4. (L1) on the contour: the largest value of H - H(w*) + 0.0875 min(|w - w*|^2, |w - w*|)
-   tau = 0.01: -0.0003109
+4. (L1) on the contour: the largest value of H - H(w*) + 0.0874 min(|w - w*|^2, |w - w*|)
+   tau = 0.01: -0.000311
    tau = 0.10: -0.0002157
-   tau = 0.30: -3.841e-6
-   tau = 0.50: -8.627e-6
+   tau = 0.30: -3.842e-6
+   tau = 0.50: -8.63e-6
 5. Theorem 122: M_c/prediction - 1 | A_c/prediction - 1 | |B_c O~|/|A_c E~|
    arg x =  3 deg  |t| = 0.08  c = 0.0 | 5.247e-03 | 2.505e+05 | 1.000e+00
    arg x =  3 deg  |t| = 0.08  c = 0.5 | 8.791e-03 | 2.474e+05 | 1.000e+00

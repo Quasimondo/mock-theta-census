@@ -6,7 +6,7 @@ Not yet checked by the second instance.
 
 **Later remark** (4 Dec 2026, `docs/addendum-v122.md`). The inequalities (I), (I′) of §4 are certified there (Lemma P103: interval enclosures at grid nodes and analytic bounds on the cells; a script by another model, checked): Λ ≤ 0.8168, and the two functions of (I′) are at most 0.2650 and 1.5116. So in the labels of Theorem 124 and Corollary 14 "the inequalities (I), (I′), which are verified on grids" can be read as "Lemma P103 of v122", and §8 item 1 is done.
 
-**Correction** (4 Dec 2026, `docs/addendum-v123.md`). In the proof of Lemma P102 (ii) the constants 0.3375 and 0.0414 taken from v118 and v120 are replaced by the corrected 0.3374 and 0.0413 (and 0.1138 by 0.1137). The bound 0.0371 stands: 0.2237²/(4·0.3374) = 0.03708. Nothing in the statements changes, and the certificate of v122 is not affected.
+**Correction** (4 Dec 2026, `docs/addendum-v123.md`). In the proof of Lemma P102 (ii) the two constants taken from v118 and v120 have their corrected values 0.3374 and 0.0413, and the constant derived from the first is 0.1137 (each one unit lower in the last decimal than in the first version). The bound 0.0371 stands: 0.2237²/(4·0.3374) = 0.03708. Nothing in the statements changes, and the certificate of v122 is not affected.
 
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **proved, given …** (complete once the named results are granted), **classical**, **verified** (numerics), **derivation** (a computation without error bounds).
 

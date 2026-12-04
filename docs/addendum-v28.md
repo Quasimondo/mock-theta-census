@@ -12,7 +12,7 @@ The q-difference equations of §3 were not rechecked.
 
 Labels: **proved** (a complete argument is written here or in the addenda cited; nobody else has checked it), **proved, given …** (complete once the named standard facts are granted), **verified** (numerics), **interpretation** (a way of reading the results, not a theorem), **from memory** (literature not rechecked).
 
-**Later remarks:** `addendum-v29.md` §4 corrects one sentence of §3: the bilateral sum B(z) is a theta function times a rank-one Nahm sum at z = −1 only; for general z it is a combination of the two Nahm-type solutions with elliptic coefficients. `addendum-v29.md` §1–§3 treat the Casoratians of F with the homogeneous solutions.
+**Later remarks:** `addendum-v29.md` §4 corrects the description of the bilateral sum B(z) in §3: it is a theta function times a rank-one Nahm sum at z = −1 only; for general z it is a combination of the two Nahm-type solutions with elliptic coefficients. The text was corrected in place on 4 Dec 2026 (§0 item 4, the second bullet of §3 and the last row of its table); the earlier wording is in the git history of this file. `addendum-v29.md` §1–§3 treat the Casoratians of F with the homogeneous solutions.
 
 ---
 
@@ -25,7 +25,7 @@ Labels: **proved** (a complete argument is written here or in the addenda cited;
 
    So f₁\* and θ₄R₁ are the two characters of one double sum, over a positive definite form of determinant 1, in which only the variable k carries a Pochhammer symbol. Identity (II), ψ₁\* = ½(f₁\* + θ₄R₁), is the splitting by the parity of k. If n runs over ℤ instead of n ≥ 0, the sum is θ₄ times a rank-one Nahm sum. So f\* is a Nahm-type sum restricted to a half-lattice, as a partial theta function is a theta function restricted to n ≥ 0.
 3. **A generalised Nahm sum with an indefinite form (proved; §2).** ψ₁\* = (q²;q²)∞·Σ_{n,j≥0} (−1)ⁿ·q^{n(n+1)/2 + 2nj + 2j}/((q;q)ₙ(q²;q²)ⱼ). Its Nahm equations reduce to X² + X + 1 = 0, the tetrahedron equation of ψ₁\*. This is the wide sense of "Nahm sum" used for knot invariants, not the positive definite one.
-4. **The picture (interpretation; §3).** In the variable z, F(z) and −F̌(1/z)/(2z) both solve the inhomogeneous equation y(z) − zq·y(zq) − zq²·y(zq²) = 1, and their difference, the bilateral sum, solves the homogeneous one and is a theta function times a rank-one Nahm sum. At z = 1 this is: fifth-order mock theta functions against Rogers–Ramanujan functions. At z = −1: ψ₁\*, f₁\* against the Nahm sum R₁ with volume Cl₂. So f\* is to the non-modular Nahm sum R what a mock theta function is to a modular form.
+4. **The picture (interpretation; §3).** In the variable z, F(z) and −F̌(1/z)/(2z) both solve the inhomogeneous equation y(z) − zq·y(zq) − zq²·y(zq²) = 1, and their difference, the bilateral sum, solves the homogeneous one: it is a combination of the two Nahm-type solutions with elliptic coefficients, and at z = −1 a single theta function times a rank-one Nahm sum (v29 §4). At z = 1 this is: fifth-order mock theta functions against Rogers–Ramanujan functions. At z = −1: ψ₁\*, f₁\* against the Nahm sum R₁ with volume Cl₂. So f\* is to the non-modular Nahm sum R what a mock theta function is to a modular form.
 5. **Answer to the question.** f\* is not an indefinite theta series and not a Nahm sum of the family of R; it is the one-sided companion of that Nahm sum. Objects of this kind are known for knots (the series of the trivial connection, from memory); the instance, and its continuous link to Ramanujan's mock theta functions through z, I have not seen. Not excluded by a proof: a positive definite Nahm sum of higher rank equal to f\*.
 
 ---
@@ -94,14 +94,14 @@ What they say.
 Let L·y(z) = y(z) − zq·y(zq) − zq²·y(zq²).
 
 - **L·F = 1** (from (−q;q)ₙ = (−q;q)ₙ₋₁·(1 + qⁿ)), and **L·[F̌(1/z)/z] = −2** (from F̌(v) + F̌(vq) − vq²·F̌(vq²) = 2). So F(z) and −F̌(1/z)/(2z) solve the same inhomogeneous equation, one regular at z = 0 and the other at z = ∞. (proved; elementary)
-- Their difference B(z) = F(z) + F̌(1/z)/(2z) = Σ_{n∈ℤ} zⁿq^{n(n+1)/2}(−q;q)ₙ solves L·y = 0. It is a theta function in z times a rank-one Nahm sum with the Jacobi variable z (v2, proof of (I), (II); v18, bilateral identity). The homogeneous equation is the one of the Rogers–Ramanujan sums Σ vⁿq^{n²+n}/(q;q)ₙ up to the multiplier θ(−v)/θ(v).
+- Their difference B(z) = F(z) + F̌(1/z)/(2z) = Σ_{n∈ℤ} zⁿq^{n(n+1)/2}(−q;q)ₙ solves L·y = 0. It is a combination of the two Nahm-type solutions of that equation with coefficients that are elliptic functions of z, and at z = −1 it is a single product, θ₄ times a rank-one Nahm sum (v2, proof of (I), (II); v18, bilateral identity; v29 §4). The homogeneous equation is the one of the Rogers–Ramanujan sums Σ vⁿq^{n²+n}/(q;q)ₙ up to the multiplier θ(−v)/θ(v).
 - The power-series solution of L·y = 1 at z = 0 is unique (cₙ = (qⁿ + q^{2n})·cₙ₋₁, c₀ = 1), so F is not a rational function of z plus a solution of the homogeneous equation: the extension of the Nahm module by the constant is not trivial in that sense.
 
 | z | homogeneous solutions (bilateral sum) | inhomogeneous solutions (one-sided sums) |
 |---|---|---|
 | 1 | Rogers–Ramanujan functions times theta functions: modular (ψ₁ + ½f₁ is a sum of two theta products) | ψ₁, f₁: Ramanujan's fifth-order mock theta functions |
 | −1 | θ₄·R₁: a Nahm sum with the non-torsion solution e^{±iπ/3}, volume Cl₂ | ψ₁\*, f₁\* |
-| general, \|z\| = 1 | theta times Nahm sum, volume Vol(z) | F(z), F̌(1/z) |
+| general, \|z\| = 1 | a combination of Nahm-type solutions with elliptic coefficients, volume Vol(z) | F(z), F̌(1/z) |
 
 So the same construction that produces a mock theta function from a modular form at z = 1 produces f\* and ψ\* from a non-modular Nahm sum at z = −1. In the exact formulas this is visible as well: at z = 1 the kernel integral is a Mordell integral (v24), at z = −1 the Borel sum of a divergent series (v17).
 

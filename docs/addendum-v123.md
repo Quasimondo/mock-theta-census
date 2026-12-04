@@ -12,12 +12,12 @@ Notation of v118, v120, v121.
 
 ## 0. Summary
 
-1. **Theorem 122, Step 5 (correct; fixed).** g(1) = arctan(√3·tanh ½) = 0.674991, not 0.675. The proof used it as a lower bound. The constants 0.3375, 0.2125, 0.0875 become 0.3374, 0.2124, 0.0874.
-2. **Theorem 123, Step 5 (correct; fixed).** The chords give 3 ln 2/(16π) = 0.04137, not 0.0414. The text now has 0.0413. The final constant 0.04 of that step is not affected.
+1. **Theorem 122, Step 5 (correct; fixed).** g(1) = arctan(√3·tanh ½) = 0.674991. The proof used it as a lower bound, with a value rounded upwards. The three constants derived from it are now 0.3374, 0.2124, 0.0874, each one unit lower in the last decimal than before.
+2. **Theorem 123, Step 5 (correct; fixed).** The chords give 3 ln 2/(16π) = 0.04137, which the proof had rounded upwards. The text now has 0.0413. The final constant 0.04 of that step is not affected.
 3. **Theorem 123, Step 6 (correct; written out).** The bound |χ| ≤ 1.05·e^{−2πs·cos ε/|t|} on the right part of the line Im v = −π was given with the words "as before", but there ξ² is large, while before it was small. The reason is two lines (§1).
 4. **Theorem 122, Step 3 (not an error).** The note reads the proof as claiming that the right half-plane is at distance at least 1 from the poles. The claim is about the arcs at infinity, which lie in Re w ≥ 1/τ ≥ 2. The sentence now says so.
 5. **Lemma P102 (ii) (stands).** With 0.3374 the bound 0.0371 still holds (0.2237²/(4·0.3374) = 0.03708), as the note says. The certificate of v122 does not use these constants.
-6. **The inequalities as first printed are true.** On grids, ∫₀^r g ≥ 0.3375·min(r², r) and the Clausen inequality with 0.0414 hold; the true constants are far larger (∫₀¹ g = 0.3789; 0.1157 at the right end). What was wrong was the derivation, by 4·10⁻⁷ and 3·10⁻⁵.
+6. **The inequalities as first printed are true.** On grids the bound for ∫₀^r g and the Clausen inequality hold also with the constants of the first version, one unit higher in the last decimal; the true constants are far larger (∫₀¹ g = 0.3789; 0.1157 at the right end). What was wrong was the derivation, by 4·10⁻⁷ and 3·10⁻⁵.
 
 ---
 
@@ -37,7 +37,7 @@ Notation of v118, v120, v121.
 
 ## 2. Numerics
 
-`psi_star/v123/constants.py`, log. g(1) = 0.674991133; g″ < 0 on (0, 12]; ∫₀^r g − 0.3374·min(r², r) > 0 on (0, 12]. 3 ln 2/(16π) = 0.0413692; the Clausen expression with 0.0413 is ≤ 0 on [0, 5π/3]. The same two tests with 0.3375 and 0.0414 pass as well. The maximum of 0.2237·r − 0.3374·r² is 0.0370789. The supremum of |χ|·e^{2πs·cos ε/|t|} on the right part of the line, at four angles and three values of |t|, is 1.0076, below 1.0452.
+`psi_star/v123/constants.py`, log. g(1) = 0.674991133; g″ < 0 on (0, 12]; ∫₀^r g − 0.3374·min(r², r) > 0 on (0, 12]. 3 ln 2/(16π) = 0.0413692; the Clausen expression with 0.0413 is ≤ 0 on [0, 5π/3]. The same two tests with the constants of the first version (one unit higher in the last decimal) pass as well. The maximum of 0.2237·r − 0.3374·r² is 0.0370789. The supremum of |χ|·e^{2πs·cos ε/|t|} on the right part of the line, at four angles and three values of |t|, is 1.0076, below 1.0452.
 
 ---
 

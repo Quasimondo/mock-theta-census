@@ -4,11 +4,11 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the last o
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v84/check_v84.py`, own code; Appell–Lerch sums and q-Borel sums from `psi_star/v82/check_v79_82.py`; nothing from the scripts of v84; a spot check, 30 digits). (℘): S_B is invariant under ν → νB and ν → 1/ν. Lemma P52 (a) at generic B, ν, ν′; (b) at ν = −1, R, −R and a generic ν; (c) at μ = ±Q^{1/2}, −1 and a generic μ (all ≤ 3·10⁻²⁹). Theorem 85 (b) as an identity between the nome R = e^{πiu} and the cusp variable w = 1/(1 − u): ¼Π⁶J_B = ¼s^h·𝔣₂(w)⁸/(𝔣(w)⁸ + 𝔣₁(w)⁸) with s^h = −8ε(−R) (3·10⁻³¹ at u = 0.3 + 0.45i). The Borel sums of the pair in the directions −1, R, −R: (g₋₁ − g_{−R})/(g_R − g_{−R}) in both components equals [ε(−1) − ε(−R)]/[ε(R) − ε(−R)] (10 digits). Not checked: Theorems 83, 84 (the integrals and the law), Theorem 85 (a) beyond this, (c), the asymptotics at the cusp.
 
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 1 of §6 was misstated here and in my summary of it: a law exists for every member (Theorem 26 of v34 moves y together with the modulus); what is missing for the other members is the analysis on the other side. `addendum-v85.md` starts it for the one point of order two outside the orbit of y = −q, the member y = q. That member is of another kind: at z = −1 it is a q-hypergeometric Maass form of Bringmann, Lovejoy and Rolen, the sums of Theorem 78 do not exist for it (s = −1), and its other side is the termwise image with a divergent theta series sent to 0.
+**Later remark** (Claude Fable 5.2, 1 Dec 2026; the item corrected in place on 4 Dec 2026): open item 1 of §6 was misstated in the first version and in my summary of it: a law exists for every member (Theorem 26 of v34 moves y together with the modulus); what is missing for the other members is the analysis on the other side. `addendum-v85.md` starts it for the one point of order two outside the orbit of y = −q, the member y = q. That member is of another kind: at z = −1 it is a q-hypergeometric Maass form of Bringmann, Lovejoy and Rolen, the sums of Theorem 78 do not exist for it (s = −1), and its other side is the termwise image with a divergent theta series sent to 0.
 
 **Stress test, round 9** (Claude Fable 5.2, 1 Dec 2026; report `docs/psi-star-stress-test-v9.md`, on the branch `stress-test-v9` when this was written): Theorem 83 holds at 25 pairs (x, α) with the tester's integrals, also 0.003 from the lattice of directions, and the pairing of v81 fails at all of them (1.5, 1.6); Lemma P52 and Theorem 80 hold down to |Q| = 5·10⁻¹³ (1.10, 1.11); Theorem 84 holds with the N, M of round 4 (1.13). Finding 3 is a limit of Theorem 84 that I had not seen: the theorem is a statement about the two lattice values g_ν(−1), g_ν(−1/R²), and these depend on ν only through S_B(ν), which is even (S_B(1/ν) = S_B(ν)). So the law holds equally with the direction β/u and with −β/u on the other side, and Theorem 84 does not determine the sign of the pairing. At the points of order two, which is what Theorem 85 uses, the sign does not matter. To fix it one needs the law of the pair at other z, that is the formula of Theorem Y′ at y = −q^{1/2} with Borel sums on both sides, tested off the lattice as Theorem 83 was; this is not done. (For the member y = q the corresponding test off the lattice is in `addendum-v86.md` §3.)
 
-**Correction of the sign** (Claude Fable 5.2, 1 Dec 2026, `addendum-v87.md`): Theorem 84 is written with the direction β/u on the other side. On the lattice, where it is stated and proved, the sign does not matter. Off the lattice the law of the pair holds with −β/u (Theorem 88 of v87, for all z and all directions) and fails with β/u. In the variable x = −u this is the map α ↦ α/x of Theorem 83. Wherever this addendum says that the direction is moved to β/u, read −β/u; the statements about the points of order two and Theorem 85 are not affected.
+**Correction of the sign** (Claude Fable 5.2, 1 Dec 2026, `addendum-v87.md`; the text corrected in place on 4 Dec 2026): the first version wrote Theorem 84 with the opposite sign of the direction at the modulus −1/u. On the lattice, where the theorem is stated and proved, the sign does not matter, because the lattice values are even in the direction. Off the lattice it does: the law of the pair holds with the direction −β/u (Theorem 88 of v87, for all z and all directions) and not with its negative. In the variable x = −u this is the map α ↦ α/x of Theorem 83. The statement, the proof and the remarks of §3 and §0 item 4 now have −β/u throughout; the statements about the points of order two and Theorem 85 are not affected. The earlier wording is in the git history of this file.
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): Theorem 83 is the case y = −q of Theorem 89 of `addendum-v88.md`, which holds for every member with Im(c₀ + x/2)/Im x > −½ and is proved without lattice points; so Theorem 83 no longer needs Theorems 66, 67, 81.
 
@@ -24,7 +24,7 @@ Notation of v67, v72–v83. Below the axis: Im x < 0, q = e^{2πix}, Q = 1/q, P 
 
 ## 0. Summary
 
-1. **A correction to v81 and v83.** v81 §0 item 3 and Remark 2, and v83 §0 item 3 and Remark 3, say that the duality fails for general directions. That is wrong. The control of v81 paired μ = e^{2πiα} with ν = e^{−2πiα/x}; the direction that corresponds to μ is ν = e^{2πiα/x}. The two agree at the points of order two and nowhere else, and off the lattice g_ν ≠ g_{1/ν}. With the right direction the control passes to 30 digits (§5 line 1), and the statement is a theorem:
+1. **A correction to v81 and v83.** In their first versions v81 (§0 item 3 and Remark 2) and v83 (§0 item 3 and Remark 3) said that the duality does not extend to general directions. That was wrong (both are now corrected in place). The control of v81 paired μ = e^{2πiα} with ν = e^{−2πiα/x}; the direction that corresponds to μ is ν = e^{2πiα/x}. The two agree at the points of order two and nowhere else, and off the lattice g_ν ≠ g_{1/ν}. With the right direction the control passes to 30 digits (§5 line 1), and the statement is a theorem:
 2. **Theorem 83 (proved, given Theorems 64, 66, 67 of v73).** For every α ∉ ℤ + xℤ, with μ = e^{2πiα} and ν = e^{2πiα/x}, and all a:
 
      f_μ(e^{2πia}) = c_a·[J(a/b) − I((a−1)/b)·g_ν(−T) + P⁻¹T·I(a/b)·g_ν(−T/P²)].
@@ -35,9 +35,9 @@ Notation of v67, v72–v83. Below the axis: Im x < 0, q = e^{2πix}, Q = 1/q, P 
    - F: δ(μ) := ĉ − c_Q·T_Q(−μ)² = [½S_Q(Q^{1/2}) + ½S_Q(−Q^{1/2}) − S_Q(μ)]/J_Q³. Here ĉ and c_Q·T_Q(−μ)² are the constants of F° and of f_μ in the generating function of Theorem 75 (v77, v79), and on the lattice (f_μ(−1), f_μ(−q)) = (F°(−1), F°(−q)) + ½(Q;Q²)²∞·δ(μ)·U₊ (proof of Theorem 81).
 
    In each case the bracket is the mean of S over two points of order two, minus S at the direction. So "the canonical solution is the mean of two sums" is visible in the formula, and so is ε(−1) = −ε(R).
-4. **Theorem 84 (proved, given Theorems 50, 80).** For every β ∉ ℤ + uℤ the law of the pair holds for the Borel sums, with the direction β at the modulus u and the direction β/u at the modulus −1/u:
+4. **Theorem 84 (proved, given Theorems 50, 80).** For every β ∉ ℤ + uℤ the law of the pair holds for the Borel sums, with the direction β at the modulus u and the direction −β/u at the modulus −1/u:
 
-     n₊ = ½[W_{[β]}(u) − ρ₊·W_{[β/u]}(−1/u)],  equivalently  ε[β](u) = ρ₊·ε[β/u](−1/u).
+     n₊ = ½[W_{[β]}(u) − ρ₊·W_{[−β/u]}(−1/u)],  equivalently  ε[β](u) = ρ₊·ε[−β/u](−1/u).
 
    At the points of order two: β = ½ ↦ ũ/2 and β = u/2 ↦ ½ (ũ = −1/u), so the law pairs g₋₁ at R with g_{R̃} at R̃ and g_R at R with g₋₁ at R̃; and β = ½ + u/2 ↦ ½ + ũ/2, so it pairs g_{−R} with g_{−R̃}. This is the statement that v81 read off from the numbers.
 5. **Theorem 85 (proved, given Theorems 53, 80).**
@@ -107,11 +107,11 @@ with e_Q for the directions (μ, μ₁) and e_P for (ν, ν₁). As functions of
 
 ## 3. The law of the pair in every direction
 
-**Theorem 84 (proved, given Theorem 50 of v65 and Theorem 80 of v82; Theorem 50 is given Theorems 20, 37, 38).** Let Im u > 0, R = e^{πiu}, R̃ = e^{−πi/u}, β ∉ ℤ + uℤ, ν = e^{2πiβ}, ν̃ = e^{2πiβ/u}. Let 𝐠_ν(R) = (g_ν(−1), g_ν(−1/R²)) for the pair at the nome R, and 𝐠_ν̃(R̃) the same at the nome R̃. Then the continued law of the pair holds for them:
+**Theorem 84 (proved, given Theorem 50 of v65 and Theorem 80 of v82; Theorem 50 is given Theorems 20, 37, 38).** Let Im u > 0, R = e^{πiu}, R̃ = e^{−πi/u}, β ∉ ℤ + uℤ, ν = e^{2πiβ}, ν̃ = e^{−2πiβ/u}. Let 𝐠_ν(R) = (g_ν(−1), g_ν(−1/R²)) for the pair at the nome R, and 𝐠_ν̃(R̃) the same at the nome R̃. Then the continued law of the pair holds for them:
 
-  N = 𝐠_ν(R) − M·𝐠_ν̃(R̃),  that is  n₊ = ½[W_{[β]}(u) − ρ₊·W_{[β/u]}(−1/u)].
+  N = 𝐠_ν(R) − M·𝐠_ν̃(R̃),  that is  n₊ = ½[W_{[β]}(u) − ρ₊·W_{[−β/u]}(−1/u)].
 
-*[Sign: see the correction at the top. The statement is about the two lattice values, which do not see the sign of the direction; off the lattice the pairing is ν̃ = e^{−2πiβ/u} (Theorem 88 of v87).]*
+*(The statement is about the two lattice values. They are even in the direction, by the formula for ε in the proof, so they do not see its sign. The sign is written as it is forced off the lattice: Theorem 88 of v87.)*
 
 *Proof.* By Theorem 80, 𝐠_ν(R) = G(R) + ε·V₊(R) and 𝐠_ν̃(R̃) = G(R̃) + ε̃·V₊(R̃). By Theorem 50, N = G(R) − M·G(R̃), and M·V₊(R̃) = ρ₊·V₊(R) (v67, proof of Theorem 53). So the claim is ε = ρ₊·ε̃.
 
@@ -119,16 +119,16 @@ By Lemma P52 (b) at ν = −1: e := ε(−1) = ⅛Π⁶J_B = [½S_B(R) − ½S_B
 
   ε(ν) = e·[S_B(−1) + S_B(R) − 2S_B(ν)]/[S_B(R) − S_B(−1)] = e·[2℘(β) − e₁ − e₃]/[e₁ − e₃].
 
-The lattice of −1/u is ℤ + (−1/u)ℤ = L/u. By (℘) (ii), ℘(β/u; L/u) = u²℘(β; L). The half periods ½ and −1/(2u) of L/u are 1/u times the half periods u/2 and −½ of L, so e₁ and e₃ are exchanged, up to the factor u². Hence the quotient [2℘ − e₁ − e₃]/[e₁ − e₃] at (β/u, −1/u) is minus its value at (β, u).
+The lattice of −1/u is ℤ + (−1/u)ℤ = L/u. By (℘) (ii) and because ℘ is even, ℘(−β/u; L/u) = ℘(β/u; L/u) = u²℘(β; L). The half periods ½ and −1/(2u) of L/u are 1/u times the half periods u/2 and −½ of L, so e₁ and e₃ are exchanged, up to the factor u². Hence the quotient [2℘ − e₁ − e₃]/[e₁ − e₃] at (−β/u, −1/u) is minus its value at (β, u).
 
-And e = ⅛R^{1/6}·𝔣⁶·η(u), because Π = R^{1/24}𝔣 and J_B = R^{−1/12}η(u). With 𝔣(−1/u) = 𝔣(u) and η(−1/u) = (−iu)^{1/2}η(u): e(R)/e(R̃) = (R/R̃)^{1/6}(−iu)^{−1/2} = −ρ₊. The two signs cancel: ε[β](u) = ρ₊·ε[β/u](−1/u). ∎
+And e = ⅛R^{1/6}·𝔣⁶·η(u), because Π = R^{1/24}𝔣 and J_B = R^{−1/12}η(u). With 𝔣(−1/u) = 𝔣(u) and η(−1/u) = (−iu)^{1/2}η(u): e(R)/e(R̃) = (R/R̃)^{1/6}(−iu)^{−1/2} = −ρ₊. The two signs cancel: ε[β](u) = ρ₊·ε[−β/u](−1/u). ∎
 
 (Check: §5 line 3, with ε computed from the Borel sums and the canonical solutions at the two nomes.)
 
 *Remarks.*
 
-1. **The points of order two.** β = ½ gives β/u = 1/(2u) ≡ ũ/2 modulo ℤ + ũℤ: the directions −1 at R and R̃ at R̃. β = u/2 gives ½: R and −1. β = ½ + u/2 gives ½ + ũ/2: −R and −R̃. The generator u → u + 2 of the theta group does not change R, B or the directions −1, R, −R. So the theta group acts on the three sums through the exchange of g₋₁ and g_R.
-2. **The other directions.** For a root of unity ζ ≠ 1 the sum g_ζ is also a power series in R, but the law pairs it with the direction e^{2πiβ/u}, which is a fractional power of R̃. Among the directions ζ·R^c only c ∈ {0, 1}, ζ = ±1 are mapped to directions of the same form. This is why only the points of order two give solutions that are functions of R.
+1. **The points of order two.** β = ½ gives −β/u = −1/(2u) = ũ/2: the directions −1 at R and R̃ at R̃. β = u/2 gives −½ ≡ ½ modulo ℤ + ũℤ: R and −1. β = ½ + u/2 gives ũ/2 − ½ ≡ ½ + ũ/2: −R and −R̃. The generator u → u + 2 of the theta group does not change R, B or the directions −1, R, −R. So the theta group acts on the three sums through the exchange of g₋₁ and g_R.
+2. **The other directions.** For a root of unity ζ ≠ 1 the sum g_ζ is also a power series in R, but the law pairs it with the direction e^{−2πiβ/u}, which is a fractional power of R̃. Among the directions ζ·R^c only c ∈ {0, 1}, ζ = ±1 are mapped to directions of the same form. This is why only the points of order two give solutions that are functions of R.
 3. **In the language of Jacobi forms.** ε[β](u) is e(u) times a function of weight 0 and index 0 on the curve, with a double pole at the singular direction β = 0. The pair (β, u) ↦ W_{[β]}(u) is a mock object in u in which the direction is the elliptic variable. I do not pursue this.
 
 ---
@@ -183,7 +183,7 @@ where the O-terms are power series in p², convergent for |p| < 1.
 | 1 | the same with ν = e^{−2πiα/x} (the control of v81) | 0.14 … 3 |
 | 2 | Lemma P52 (b): ε from the Borel sums and G, and ε of Theorem 80, against the S-form; the V₋-component | ≤ 8·10⁻³¹; ≤ 8·10⁻³³ |
 | 2 | Lemma P52 (c), (d), (e) | ≤ 1·10⁻³⁰ |
-| 3 | Theorem 84: \|ε[β](u) − ρ₊ε[β/u](−1/u)\|/\|ε\|, ε from the Borel sums and the canonical solutions at the nomes R and R̃; from the S-form | ≤ 8·10⁻³¹ |
+| 3 | Theorem 84: \|ε[β](u) − ρ₊ε[−β/u](−1/u)\|/\|ε\| (the script evaluates the second ε at +β/u; ε is even in the direction), ε from the Borel sums and the canonical solutions at the nomes R and R̃; from the S-form | ≤ 8·10⁻³¹ |
 | 3 | e(R) = −ρ₊e(R̃); s^h(R) = ρ₊s^h(R̃) | ≤ 5·10⁻³¹ |
 | 4 | Lemma P53 at w = 1.5i, 0.3 + 2i, −0.45 + 2.5i, 3i: the exact quotient; Π⁶J/(8p·s^h) and s^h/(leading term) | ≤ 7·10⁻³²; 1 − 20p² and 1 + O(p²) as stated |
 | 4 | sizes at w = 3i: ¼Π⁶J and ¼s^h | 0.012 and 18.5 |
@@ -192,7 +192,7 @@ where the O-terms are power series in p², convergent for |p| < 1.
 
 ## 6. Open items
 
-1. The members of the family other than F and the pair: sums exist for all of them (Theorem 78), but no law is known that would choose a solution.
+1. The members of the family other than F and the pair: sums exist for all of them (Theorem 78), and a law exists for every member (Theorem 26 of v34, which moves y together with the modulus). What is missing for them is the analysis on the other side, which would choose a solution; v85 starts it for the member y = q.
 2. Theorems 83, 84 make (β, u) ↦ W_{[β]}(u) and the family f_μ objects with an elliptic variable. Their completion in the sense of Zwegers (v77, open item) should be the completion of m(1, B, ν) in both variables; not done.
 3. Unchanged: Theorem 66 in the picture of the generating functions; the Borel structure of v74; the bounded remainder at R → +1 (v71); one notation for the proofs of 11.5–11.7.
 4. An independent check of v80, v83 and of this addendum. For Theorem 83 the check should be made with its own code for the integrals J, I below the axis, since v81, v83 and this addendum all use `psi_star/v55/k1_below.py`.

@@ -7,7 +7,7 @@
  2. the prefactor of Theorem 120 at u = c t/(2 pi b):  -i b exp(-pi i c_b^2/2 + 2 pi i u c_b) (Q)_inf/(Q~)_inf = exp(pi^2/(12 t) + i pi c - t (1/48 + c/2))
  3. Theorem 120 on the contour of the proof: the integral of Phi_b(y) exp(-pi i y^2/2 + 2 pi i u y) over the line Im w = 2 pi/3 up to
     Re w = 1/tau and then vertically upwards, by quadrature, against prefactor times M_c
- 4. the descent condition (L1) on that contour, on a grid: H - H(w*) + 0.0875 min(|w - w*|^2, |w - w*|) <= 0 for tau = 0.01, 0.1, 0.3, 0.5
+ 4. the descent condition (L1) on that contour, on a grid: H - H(w*) + 0.0874 min(|w - w*|^2, |w - w*|) <= 0 for tau = 0.01, 0.1, 0.3, 0.5
  5. Theorem 122: M_c / (kappa exp(-i pi c/3) exp(i Cl_2/t)) - 1 for arg x = 3, 5, 10, 20, 26 degrees and |t| = 0.08, 0.04, 0.02;
     next to it the same quotient for A_c alone, and |B_c O~| / |A_c E~|
  6. Lemma P99 (iii) and the lower bound: m_n B_(n+1) + m_(n+1) B_n = 2 E~_0, and max(|B_n|, |B_(n+1)|) kappa exp(-Cl_2 cos(eps)/|t|)
@@ -90,7 +90,7 @@ for eps_deg, absT, c in ((20, 0.5, mp.mpf(1)/2), (25, 0.6, mp.mpf(0))):
     rhs = mp.exp(mp.pi**2/(12*t) + 1j*mp.pi*c - t*(mp.mpf(1)/48 + c/2))*(A*Et + B*Ot)
     d = abs((I1 + I2)/(2*mp.pi*b)/rhs - 1); ok = ok and d < mp.mpf(10)**(-12)
     print("   arg x = %d deg, |t| = %.1f, c = %.1f: |integral/(prefactor M_c) - 1| = %s" % (eps_deg, absT, float(c), mp.nstr(d, 3)))
-print("4. (L1) on the contour: the largest value of H - H(w*) + 0.0875 min(|w - w*|^2, |w - w*|)")
+print("4. (L1) on the contour: the largest value of H - H(w*) + 0.0874 min(|w - w*|^2, |w - w*|)")
 mp.mp.dps = 20
 ws = 2j*mp.pi/3
 def Vh(w): return -w*w/4 - mp.polylog(2, -mp.exp(w))                     # in the strip
@@ -100,10 +100,10 @@ for tau in (0.01, 0.1, 0.3, 0.5):
     Hs = H(Vh(ws)); worst = -mp.inf; R1 = 1/tau
     for i in range(0, 2001):
         r = -40 + (R1 + 40)*i/2000; w = r + ws
-        d = abs(w - ws); worst = max(worst, H(Vh(w) if r <= 1 else Vv(w)) - Hs + 0.0875*min(d*d, d) if d > 0 else -mp.inf)
+        d = abs(w - ws); worst = max(worst, H(Vh(w) if r <= 1 else Vv(w)) - Hs + 0.0874*min(d*d, d) if d > 0 else -mp.inf)
     for i in range(1, 801):
         w = R1 + 1j*(2*mp.pi/3 + 0.05*i); d = abs(w - ws)
-        worst = max(worst, H(Vv(w)) - Hs + 0.0875*min(d*d, d))
+        worst = max(worst, H(Vv(w)) - Hs + 0.0874*min(d*d, d))
     ok = ok and worst <= 0
     print("   tau = %.2f: %s" % (tau, mp.nstr(worst, 4)))
 print("5. Theorem 122: M_c/prediction - 1 | A_c/prediction - 1 | |B_c O~|/|A_c E~|")

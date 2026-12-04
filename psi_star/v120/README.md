@@ -6,3 +6,5 @@ Script of `docs/addendum-v120.md`.
 - `run_log.txt` — complete output (about eight minutes).
 
 A first version of part 1 compared against the integral over the line Im v = −π cut off at Re v = −12. That fails: on that line the integrand has not decayed there. The reference is the series side.
+
+Changed on 4 Dec 2026: the Clausen test of `growing.py` uses the constant 0.0413 of the corrected Step 5 of Theorem 123 (see the note at the top of the addendum), and `run_log.txt` is regenerated; all checks pass.

@@ -12,7 +12,7 @@ Labels: **verified** (numerics against exact integers), **derivation** (a formal
 
 Notation. OE(n) = coefficient of qⁿ in 𝒪(q). Cl₂ = Cl₂(π/3) = 1.0149416…; I_ν the modified Bessel function. Constants from v43:
 
-  λ = √(2/√5), A₀ = π²/20, c₁ = √5/40 (verified to 5 digits);  α = √(2/√3), A = i·Cl₂/2, κ = 0.13635 (measured).
+  λ = √(2/√5), A₀ = π²/20, c₁ = √5/40 (verified to 5 digits);  α = √(2/√3), A = i·Cl₂/2, κ = 17√3/216 = 0.136319 (closed form of v45; in v43 it was measured to four digits).
 
 ---
 
@@ -28,7 +28,7 @@ Notation. OE(n) = coefficient of qⁿ in 𝒪(q). Cl₂ = Cl₂(π/3) = 1.014941
      W(n) = Re{ (1 + i)·α·[ (A/n)^{1/2}·I₁(2√(An)) − i·κ·(A/n)·I₂(2√(An)) ] }.
 
    Its size is about n^{−3/4}·e^{√(Cl₂·n)}, and it oscillates in n like cos(√(Cl₂·n) + phase). So the difference between the counts for even and odd n is governed by the volume of the regular ideal tetrahedron.
-3. **How it was tested.** W is far below the truncation error of M (W/M = 5·10⁻¹⁴ at n = 6000), so it cannot be seen by subtracting M. Differences of order 24 remove every smooth term and keep the alternating one: T(n) = Σ_j (−1)^j·C(24, j)·OE(n + j) agrees with (−1)ⁿ·Σ_j C(24, j)·W(n + j) to between 3·10⁻⁶ and 2·10⁻³ for n from 200 to 6000, with values from 10¹¹ to 10³⁷.
+3. **How it was tested.** W is far below the truncation error of M (W/M = 5·10⁻¹⁴ at n = 6000), so it cannot be seen by subtracting M. Differences of order 24 remove every smooth term and keep the alternating one: T(n) = Σ_j (−1)^j·C(24, j)·OE(n + j) agrees with (−1)ⁿ·Σ_j C(24, j)·W(n + j) to between 4·10⁻⁶ and 2·10⁻³ for n from 200 to 6000, with values from 10¹¹ to 10³⁷.
 4. **Other roots of unity (verified, radial growth only).** At roots of unity of odd order k = 3, 5 the growth exponent of 𝒪 is consistent with π²/(20k²); at even order (2, 4, 6, 8, 10, 12) it tends to 0. So after q = 1, the point q = −1 gives the next largest contribution to OE(n), which is the term W.
 
 ---
@@ -63,12 +63,12 @@ For n = 100, 101, 400, 401 the remaining error of M has the size and the alterna
 
 | n | T(n) | prediction, two terms of W | T/prediction − 1 |
 |---|---|---|---|
-| 200 | −2.51154701·10¹¹ | −2.51134696·10¹¹ | 8.0·10⁻⁵ |
-| 400 | −4.70217452·10¹³ | −4.7024175·10¹³ | −5.2·10⁻⁵ |
-| 800 | 5.44518884·10¹⁵ | 5.45487243·10¹⁵ | −1.8·10⁻³ |
-| 1600 | −6.17348779·10²¹ | −6.17321997·10²¹ | 4.3·10⁻⁵ |
-| 3200 | −1.39465812·10²⁸ | −1.39484486·10²⁸ | −1.3·10⁻⁴ |
-| 6000 | −5.4381689·10³⁷ | −5.43811103·10³⁷ | 1.1·10⁻⁵ |
+| 200 | −2.51154701·10¹¹ | −2.51134388·10¹¹ | 8.1·10⁻⁵ |
+| 400 | −4.70217452·10¹³ | −4.70241511·10¹³ | −5.1·10⁻⁵ |
+| 800 | 5.44518884·10¹⁵ | 5.45493001·10¹⁵ | −1.8·10⁻³ |
+| 1600 | −6.17348779·10²¹ | −6.17321521·10²¹ | 4.4·10⁻⁵ |
+| 3200 | −1.39465812·10²⁸ | −1.39484684·10²⁸ | −1.35·10⁻⁴ |
+| 6000 | −5.4381689·10³⁷ | −5.43810891·10³⁷ | 1.1·10⁻⁵ |
 
 The one-term prediction (without κ) is off by 10⁻³ to 5·10⁻². The same differences applied to the two-term main term M, as an estimate of what the smooth part leaves, are below 2 in absolute value for all these n. The larger relative errors (n = 800, 3200) occur near zeros of the oscillation.
 
@@ -85,7 +85,9 @@ Radial growth, ε·log|𝒪(ζ·e^{−ε})| at ε = 1/128: 0.4930 at ζ = 1 (π�
 
 ---
 
-**Later remark (v45, 29 Nov).** Items 2 and (in part) 1 of §3 are done in `docs/addendum-v45.md`: c₁ = √5/40 and κ = 17√3/216 = 0.1363188 (not 0.13635, which was a slightly wrong extrapolation in v43), with all further terms of both series in exact form. With them OE(n) − M(n) = (−1)ⁿ·W(n) holds to 16 digits at n = 6000 by plain subtraction. The tables above were computed with κ = 0.13635; the difference is below the last digit shown.
+**Later remark (v45, 29 Nov).** Items 2 and (in part) 1 of §3 are done in `docs/addendum-v45.md`: c₁ = √5/40 and κ = 17√3/216 = 0.1363188, with all further terms of both series in exact form. With them OE(n) − M(n) = (−1)ⁿ·W(n) holds to 16 digits at n = 6000 by plain subtraction.
+
+**Correction (4 Dec 2026; the text corrected in place).** The first version of this addendum and of `o1_coeffs.py` used for κ the value extrapolated in v43, which was wrong in the fifth digit. The script now has the closed form, the log is regenerated, and the notation line, the table of the alternating part in §2 and the range quoted in §0 item 3 are those of the new log. Against the first version the two-term prediction changes from the sixth digit on, and T/prediction − 1 by at most one unit in the second digit in the rows of the table (at n = 5000, which sets the lower end of the range in §0 item 3, from 3.4·10⁻⁶ to 3.7·10⁻⁶); nothing else changes. The independent check at the top was made with the earlier value of κ, so two of its three figures for T/P − 1 differ from the table by one unit in the second digit. The earlier wording is in the git history of this file.
 
 ---
 

@@ -10,7 +10,7 @@
     T2 = - integral of E_0 xi^2/(1 + xi^2) over the left half of the line Im v = -pi;
     T3 = integral of E_0/(1 + xi^2) over the right half of that line up to Re v = 1/tau and then vertically upwards.
     Printed also: |T2/T1|, |T3/T1|, and T1 against its saddle-point value -2 pi i kappa b exp(-2 pi i c/3) exp((pi^2/12 - i Cl_2)/t)
- 3. the inequalities of the proof on grids: on the axis Cl_2(pi + eta) - Cl_2(pi/3) + 0.0414 (eta + 2 pi/3)^2 <= 0;
+ 3. the inequalities of the proof on grids: on the axis Cl_2(pi + eta) - Cl_2(pi/3) + 0.0413 (eta + 2 pi/3)^2 <= 0;
     on the lower edge the exponents of T2 and T3 against cos(eps) (tau pi^2/12 - 4.46 |s|)
  4. Theorem 123: N_c/(kappa exp(i pi c/3) exp(-i Cl_2/t)) - 1, and the same for B_c alone, at five angles and three radii
  5. Corollary 13: A_c against kappa e^(-i pi c/3) e^(i Cl_2/t) + i kappa e^(7 pi i c/3) Q~^(1/2) e^(-i Cl_2/t), at 3, 5, 10 degrees
@@ -78,8 +78,8 @@ for eps_deg, absT, c in ((20, 0.5, mp.mpf(1)/2), (25, 0.6, mp.mpf(0)), (15, 0.3,
         eps_deg, absT, float(c), mp.nstr(d1, 3), mp.nstr(abs(T2/T1), 3), mp.nstr(abs(T3/T1), 3), mp.nstr(abs(T1/sad - 1), 3)), flush=True)
 print("3. the inequalities on grids")
 mp.mp.dps = 20
-worst = max(mp.clsin(2, mp.pi + eta) - Cl + 0.0414*(eta + 2*mp.pi/3)**2 for eta in [(-mp.pi + (5*mp.pi/3)*i/4000) for i in range(4001)])
-print("   axis: largest value of Cl_2(pi + eta) - Cl_2(pi/3) + 0.0414 (eta + 2 pi/3)^2 on [-pi, 2 pi/3]: %s" % mp.nstr(worst, 4)); ok = ok and worst <= mp.mpf(10)**(-15)
+worst = max(mp.clsin(2, mp.pi + eta) - Cl + 0.0413*(eta + 2*mp.pi/3)**2 for eta in [(-mp.pi + (5*mp.pi/3)*i/4000) for i in range(4001)])
+print("   axis: largest value of Cl_2(pi + eta) - Cl_2(pi/3) + 0.0413 (eta + 2 pi/3)^2 on [-pi, 2 pi/3]: %s" % mp.nstr(worst, 4)); ok = ok and worst <= mp.mpf(10)**(-15)
 for tau in (0.01, 0.1, 0.3, 0.5):
     w2 = -mp.inf; w3 = -mp.inf
     for i in range(0, 3001):

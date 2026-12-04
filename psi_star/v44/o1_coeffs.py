@@ -1,7 +1,7 @@
 """Addendum v44: the coefficients OE(n) of O(q) = sum q^(m(m+1)/2)/(q^2;q^2)_m (odd-even partitions): main term and oscillating secondary term.
    From the two singular points of v43:
      q -> 1:    O(e^(-eps))  = lam e^(A0/eps) (1 - c1 eps + ...),            lam = sqrt(2/sqrt 5), A0 = pi^2/20, c1 = sqrt(5)/40
-     q -> -1:   O(-e^(-eps)) = Re[(1+i) amp e^(A/eps) (1 - i kap eps + ...)],  amp = sqrt(2/sqrt 3), A = i Cl2(pi/3)/2, kap = 0.13635
+     q -> -1:   O(-e^(-eps)) = Re[(1+i) amp e^(A/eps) (1 - i kap eps + ...)],  amp = sqrt(2/sqrt 3), A = i Cl2(pi/3)/2, kap = 17 sqrt(3)/216 (closed form of v45)
    and  (1/(2 pi i)) int eps^j e^(A/eps + n eps) d eps = (A/n)^((j+1)/2) I_(j+1)(2 sqrt(A n)):
      M(n) = lam [ (A0/n)^(1/2) I_1(2 sqrt(A0 n)) - c1 (A0/n) I_2(2 sqrt(A0 n)) ]
      W(n) = Re{ (1+i) amp [ (A/n)^(1/2) I_1(2 sqrt(A n)) - i kap (A/n) I_2(2 sqrt(A n)) ] }
@@ -25,7 +25,7 @@ def oe(N):
         for i in range(2*m, N + 1): new[i] += new[i - 2*m]          # divide by 1 - q^(2m)
         cur = new
 
-I = mpc(0, 1); Cl = clsin(2, pi/3); amp = sqrt(2/sqrt(3)); kap = mpf("0.13635")
+I = mpc(0, 1); Cl = clsin(2, pi/3); amp = sqrt(2/sqrt(3)); kap = 17*sqrt(3)/216
 A0 = pi**2/20; lam = sqrt(2/sqrt(5)); c1 = sqrt(5)/40; A = I*Cl/2
 def Bes(A, n, j): return (A/n)**(mpf(j + 1)/2)*besseli(j + 1, 2*sqrt(A*n))
 def M(n, order=1): return lam*(Bes(A0, n, 0) - (c1*Bes(A0, n, 1) if order >= 1 else 0))

@@ -34,7 +34,7 @@ Notation: L·y(z) = y(z) − zq·y(zq) − zq²·y(zq²); F(z) = Σ_{n≥0} zⁿ
 3. **The inverse matrix (proved; §2).** The first row of the inverse of the 3 × 3 matrix is (1, D_{h₂}/C, −D_{h₁}/C), Casoratians over a theta function, as in GGMW's Theorem 4.
 4. **The dual side: yes, it explains Theorem C (proved; §3).** The state-integral part of Theorem Z, K(a) = −I((a−1)/b)·𝒲(T) + pT·I(a/b)·𝒲(p²T), is a Casoratian in the shift a → a + 1 of the dual trivial series 𝒲 with the dual homogeneous solutions I((a+m)/b). The products H(·;p²)·𝒲 are its two cross terms. It satisfies the first-order equation K(a) + K(a+1) = −I(a/b) and is the sum over shifts K(a) = Σ_{j≥1} (−1)ʲ·I((a−j)/b). So 𝒲 is the dual *trivial* series (it solves a second-order inhomogeneous equation), and the Appell–Lerch type object is K.
 5. **Kernel integral and Casoratian are a pair (proved; §3).** J(a/b) + J((a+1)/b) = +I(a/b) and K(a) + K(a+1) = −I(a/b): −J and K solve the same first-order equation, and Theorem Z says that their difference from each other is the function e^{πia}·F(z)/(iP), which only changes sign under a → a + 1. At z = 1 this is Zwegers' pair: K becomes fifth-order mock theta functions (Appell–Lerch sums) with pure-power coefficients, J the Mordell integral (v24).
-6. **A correction to v28 §3.** B(z) is not "a theta function times a rank-one Nahm sum" for general z. It is a combination of the two Nahm-type solutions with elliptic coefficients; it is a single product at z = −1 (verified: exactly there, not at z = 1 or at generic z).
+6. **A correction to v28 §3.** For general z the bilateral sum B(z) is not a single theta function times a rank-one Nahm sum, as the first version of v28 had it. It is a combination of the two Nahm-type solutions with elliptic coefficients; it is a single product at z = −1 (verified: exactly there, not at z = 1 or at generic z).
 
 ---
 
@@ -128,11 +128,11 @@ Proof. (i): 𝒲(T; p) = 𝔉(−T, p; p²) with 𝔉(z, y; q) = Σ zⁿq^{n(n+1
 
 ## 4. Correction to v28 §3: the bilateral sum for general z
 
-v28 §3 said that B(z) "is a theta function in z times a rank-one Nahm sum". That is right at z = −1 (identities (I), (II)) and wrong in general. By the formula in the proof of (I), (II) in v2, B(z) = ((−q;q)∞/(q;q)∞)·{A(z)·z⁻¹·r(1/z) + Θ₀(z)·(a Hecke-type double sum)}, with r(v) = Σ q^{n²+n}vⁿ/(q;q)ₙ, the Appell–Lerch sum A(z) = Σₙ zⁿq^{n(n−1)/2}/(1 + qⁿ) and Θ₀(z) = Σₙ zⁿq^{n(n−1)/2}. Correct is: B solves L·y = 0, so it is a combination of two Nahm-type solutions with coefficients that are elliptic functions of z.
+The first version of v28 §3 described B(z) as a single theta function in z times a rank-one Nahm sum. That is right at z = −1 (identities (I), (II)) and wrong in general. By the formula in the proof of (I), (II) in v2, B(z) = ((−q;q)∞/(q;q)∞)·{A(z)·z⁻¹·r(1/z) + Θ₀(z)·(a Hecke-type double sum)}, with r(v) = Σ q^{n²+n}vⁿ/(q;q)ₙ, the Appell–Lerch sum A(z) = Σₙ zⁿq^{n(n−1)/2}/(1 + qⁿ) and Θ₀(z) = Σₙ zⁿq^{n(n−1)/2}. Correct is: B solves L·y = 0, so it is a combination of two Nahm-type solutions with coefficients that are elliptic functions of z.
 
 **Verified:** if B were (multiplier)·r(1/z)/z with a multiplier that changes sign under z → zq, then B(z)·y(zq) + B(zq)·y(z) would vanish for y(z) = r(1/z)/z. Relative to its terms this quantity is 1.4, 0.43, 1.1 at three generic z, 1.4 at z = 1, and 9·10⁻⁴¹ at z = −1. So B is a single product at z = −1 and not at z = 1 (where B(1) = ψ₁ + ½f₁ is a sum of two theta products) or elsewhere.
 
-Nothing else in v28 depends on this. The table in v28 §3 should read, in its last row: "a combination of Nahm-type solutions with elliptic coefficients".
+Nothing else in v28 depends on this. The text of v28 was corrected in place on 4 Dec 2026: §0 item 4, the second bullet of §3, and the last row of the table in §3, which now reads "a combination of Nahm-type solutions with elliptic coefficients".
 
 ---
 

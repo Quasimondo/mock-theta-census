@@ -30,7 +30,7 @@ The four Nahm-type sums of v39, v40 are the real and imaginary parts of G at ±i
    - μ₋ is rigid: μ₋ = ½(n₋ + λ₋·n₋′), kernel integrals alone.
    - μ₊ is free: its law has the shape of a mock theta law of weight ½.
 4. **The two series differ only in the sign pattern.** The leading term of μ₊ is a theta series over (−r;r²)∞, the leading term of μ₋ is a false theta series over (−r;r²)∞ (§3). The rigid direction is the one with the false theta leading term. Coefficients of μ₊ grow much faster (up to 1.7·10⁸ at order 300) than those of μ₋ (up to 3.4·10⁴).
-5. **Not done.** Neither series is identified with a known function. The sums of tails here carry the weights r^{n(n+1)/2}, so the known results on unweighted sums of tails do not apply directly.
+5. **Not done.** Neither series is identified with a known function. The sums of tails here carry the weights r^{n(n+1)/2}, so the known results on unweighted sums of tails do not apply directly; the result in the literature that does match is Ramanujan's identity of page 27 of the Lost Notebook (v42).
 
 ---
 
@@ -110,7 +110,7 @@ The exponent n(n+1)/2 is invariant under n → −1 − n. The signs ε′ are s
 
 So the free direction has a modular leading term and the rigid direction a false theta leading term. This matches the picture of v38 and v39 (free and mock-like on one hand, rigid and false-like on the other), now inside one pair and on the same side of the axis. It is a description of the series, not an identification.
 
-**Comparison with the literature (from memory, not looked up).** The classical sums of tails (Zagier; Andrews, Jiménez-Urroz and Ono) are unweighted sums Σ [(product)∞ − (product)_n]. The sums here are weighted by a character times r^{n(n+1)/2}, and the tails are those of the series 1/(−r;r²)∞ = Σ (−r)^m/(r²;r²)_m, not of a product. I do not know a result that covers them.
+**Comparison with the literature (rewritten on 4 Dec 2026 after v42; see the remark at the end).** The matching result is Ramanujan's identity on page 27 of the Lost Notebook, as stated by Dixit and Kumar (arXiv:2411.06412, eq. (1.1); literature, quoted in `docs/addendum-v42.md` §2): its right side has theta-weighted partial sums of exactly this kind, and Theorem 31 is its companion for the other half of a bilateral series. The classical sums of tails (Zagier; Andrews, Jiménez-Urroz and Ono; from memory) are unweighted sums Σ [(product)∞ − (product)_n] and are not the right comparison: the sums here are weighted by a character times r^{n(n+1)/2}, and the tails are those of the series 1/(−r;r²)∞ = Σ (−r)^m/(r²;r²)_m, not of a product.
 
 ---
 
@@ -138,7 +138,7 @@ Coefficients: μ₊ = 1, −1, 1, −1, 2, −1, 3, −2, 3, −4, 4, −5, 5, �
 3. **The same for other points.** Steps 1 to 6 apply at every point of the family; at the mock points the corresponding single sums would be new formulas for the fifth-order functions. Not done.
 4. Unchanged: items 4 and 5 of v40 §5.
 
-**Later remark (v42).** Item 3 is done in `docs/addendum-v42.md`, for the whole family (Theorem 32). The comparison with the literature in §3 above was the wrong one: the matching result is Ramanujan's identity on page 27 of the Lost Notebook, whose right side has exactly these theta-weighted partial sums. Theorem 31 is its companion for the other half of a bilateral series, at a point with a fourth root of unity.
+**Later remark (v42).** Item 3 is done in `docs/addendum-v42.md`, for the whole family (Theorem 32). The first version of the comparison with the literature in §3 named only the classical sums of tails and said that no covering result was known to me; the matching result is Ramanujan's identity on page 27 of the Lost Notebook, whose right side has exactly these theta-weighted partial sums. Theorem 31 is its companion for the other half of a bilateral series, at a point with a fourth root of unity. The paragraph in §3 was rewritten in place on 4 Dec 2026, and §0 item 5 has a pointer; the earlier wording is in the git history of this file.
 
 ---
 

@@ -4,10 +4,10 @@ Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: answer th
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v48/check_v48.py`, own code: direct summation of 𝒪(ζe^{−w}) with the precision set from the largest term; nothing from `roots.py`; a spot check of §3–§4, while stress test round 5 runs). (a) N = 3: with v48's closed forms (c₀² and c₁/c₀ … c₄/c₀), (𝒪e^{−π²/(180w)}/series)²/c₀² − 1 is 2.6·10⁻⁹ at |w| = 1/200 and 8.5·10⁻¹¹ at 1/400 on arg w = 0, ±0.6, 1.2, falling by 2⁵ as the first omitted term w⁵ does; |c₀|² = 4/√5. (b) N = 6, the vanishing constant (§4): on arg w = +0.6 the sum is w·c₁e^{iCl₂/(18w)}(1 + c₂/c₁·w + c₃/c₁·w²) + c₀e^{−iCl₂/(18w)}(…) with c₁ = e^{πi/4}3^{1/12}, to 6.5·10⁻⁴, 8·10⁻⁵, 1·10⁻⁵ at |w| = 1/200, 1/400, 1/800 (falling as w³, the truncation); |𝒪| = 3.285 at 1/200 as in §4; on arg w = −0.6, c₀ = e^{πi/4}3^{−1/12} with the series to w² holds to 1.2·10⁻⁶ … 1.8·10⁻⁸, and |𝒪| = 531.5. (c) N = 4: the constants i(3(2+√3))^{−1/4} and (3(2−√3))^{−1/4} with c₁/c₀ on the rays where each dominates, to 2.9·10⁻⁵ → 7.2·10⁻⁶ and 7.2·10⁻⁶ → 1.8·10⁻⁶ (falling as w²). Not checked here: the selection rule beyond these three roots, the large orders (§5), the counts and the dual terms (§6, §7), Proposition K; these are the subject of round 5 (`docs/psi-star-stress-test-brief-v5.md`).
 
-**Corrections (v49, after stress test round 5, `docs/psi-star-stress-test-v5.md`).** Three statements below need a qualification; see `docs/addendum-v49.md` §1.
-- §0 item 7 and §8, "rounding gives OE(n) exactly": true at the eight n listed, false in general (the 34-term sum is off by ½ or more at 31 of 418 tested n ≤ 6001).
+**Corrections (v49, after stress test round 5, `docs/psi-star-stress-test-v5.md`; the text corrected in place on 4 Dec 2026).** Three statements were too wide in the first version of this addendum; details are in `docs/addendum-v49.md` §1. Each now carries its qualification where it stands, and the earlier wording is in the git history of this file.
+- §0 item 7, §8 and §10 item 4, the 34-term sum: it gives OE(n) by rounding at the eight n listed in §8, not in general (it is off by ½ or more at 31 of 418 further n ≤ 6001).
 - §2, the selection rule: it describes the expansion to all orders in w. At odd N a second exponential is present beyond all orders (the second saddle; v49 §2–§5).
-- §7, the dual factor: it is the factor seen in directions near the imaginary axis of w. At real w the dual coefficients depend on the resummation. Round 5 confirms the factor 𝒪(ζ̄·e^{−4π²/(N²w)}) at N = 2, 4, 6, 8 in those directions.
+- §0 item 6 and §7, the dual factor: it is the factor seen in directions near the imaginary axis of w. At real w the dual coefficients depend on the resummation. Round 5 confirms the factor 𝒪(ζ̄·e^{−4π²/(N²w)}) at N = 2, 4, 6, 8 in those directions.
 
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **derivation** (formal, no error bounds), **verified** (numerics), **literature**.
 
@@ -32,9 +32,9 @@ Notation. 𝒪(q) = Σ_{m≥0} q^{m(m+1)/2}/(q²;q²)_m = Σ OE(n)qⁿ, the gene
 5. **The counts: a sum over all roots of unity (derivation; verified against exact OE(n) to n = 40 001; §6).** Each root contributes Bessel sums Z_N(n), of size e^{ρ_N√n} with ρ_N = π/(√5·N) for N odd and 2√Cl₂/N for N even. So after N = 1, 2 the order is N = 4, 3, 6, 5, 8, 10, 7, 12, …, as the stress test found for 4 and 3.
 6. **Dual terms (§7).** After all Z_N with N ≤ 30 a remainder of size e^{0.16√n} is left. It is −1 times the N = 2 term with the exponents ±iCl₂/2 replaced by ±iCl₂/2 − π².
    - **Proposition K (proved, given Proposition J of v43 and Theorem 31 of v41):** an exact formula for 𝒪(−q) as two state integrals times two q-series in the dual nome p = e^{−π²/w}, one of which is 𝒪(−p).
-   - **Numerically** the whole expansion at q = −1 is multiplied by 𝒪(−p) = 1 − p − 2p³ − …: the coefficient of p is −1 to 4·10⁻⁶, that of p² is 0 to 0.02, that of p³ is −2 to 0.03.
+   - **Numerically**, in directions near the imaginary axis of w, the whole expansion at q = −1 is multiplied by 𝒪(−p) = 1 − p − 2p³ − …: the coefficient of p is −1 to 4·10⁻⁶, that of p² is 0 to 0.02, that of p³ is −2 to 0.03.
    - At q = ±i the first dual coefficient is ∓i (fitted: −0.12 − 1.01i and −0.04 − 1.05i).
-7. **With all 34 terms of rate ≥ 0.067** the formula gives OE(40 000), a 118-digit number, up to 5·10², and OE(n) up to less than 0.4 for the eight tested n ≤ 2001 (§6, §8).
+7. **With all 34 terms of rate ≥ 0.067** the formula gives OE(40 000), a 118-digit number, up to 5·10², and OE(n) up to less than 0.4 for the eight tested n ≤ 2001 (§6, §8). At other n the difference reaches ½ and more (v49 §1), so the sum is an approximation with an error of order 1 there, not a formula for OE(n) by rounding.
 
 What is not done: error bounds (everything in §1–§7 except Proposition K is formal or numerical), a derivation of the selection rule of §2, the dual series at roots of order ≥ 4, and a proof that the factor at q = −1 is 𝒪(−p).
 
@@ -78,7 +78,7 @@ Checks of the machinery: at q = 1 it gives √(2/√5), π²/20 and −√5/40; 
 
 The derivation does not say which saddles each Poisson integral passes through. I decided it numerically.
 
-**Rule.** In every direction |arg w| < π/2 the expansion consists of the principal saddles only: x₀ = y^{1/N′} with the principal root, y = (3 − √5)/2 for N odd and y = e^{±πi/3} for N even.
+**Rule.** In every direction |arg w| < π/2 the asymptotic expansion in powers of w consists of the principal saddles only: x₀ = y^{1/N′} with the principal root, y = (3 − √5)/2 for N odd and y = e^{±πi/3} for N even. This is a statement about the expansion to all orders in w, not about everything that is present: at odd N a second exponential, with exponent E′ = E − 8π²/(5N²), is there beyond all orders and is visible near the imaginary axis (the second saddle; v49 §2–§5).
 
 - For N odd each residue r has one such saddle.
 - For N ≡ 2 (mod 4) each residue has both, x₀ = e^{±πi/(3N′)}.
@@ -225,11 +225,11 @@ So the stress test's F2 is confirmed and extended: the remainder after M and W i
 
 (At n = 12 000 the terms Y₂ and Y₃ are of the same size, so the column for Y₂ is not informative there.) So X = −Y₁ − 2Y₃ + (smaller). Y_T has rate 2·Re√(−π²T + iCl₂/2) ≈ Cl₂/(2π√T): 0.1615 for T = 1, 0.0933 for T = 3.
 
-In terms of the expansion: near q = −1,
+In terms of the expansion: near q = −1, in directions near the imaginary axis of w (arg w close to ±π/2; these are the directions that the transfer to the coefficients uses),
 
   𝒪(−e^{−w}) ~ (1 − p − 2p³ + …)·[e^{iCl₂/(2w)}·(c₀⁺ + c₁⁺w + …) + e^{−iCl₂/(2w)}·(c₀⁻ + c₁⁻w + …)],  p = e^{−π²/w}.
 
-The factor agrees with 𝒪(−p) = 1 − p − 2p³ − 2p⁵ + p⁶ − … as far as it is determined. These terms are exponentially small beyond all orders in the w-plane on the radius. They matter for the coefficients because the exponent −π²T ± iCl₂/2 is not real: I_ν(2√(En)) still grows.
+The factor agrees with 𝒪(−p) = 1 − p − 2p³ − 2p⁵ + p⁶ − … as far as it is determined. At real w the dual coefficients depend on how the primary series is resummed (v49 §1), so the factor is defined by the directions near the imaginary axis. These terms are exponentially small beyond all orders in the w-plane on the radius. They matter for the coefficients because the exponent −π²T ± iCl₂/2 is not real: I_ν(2√(En)) still grows.
 
 **Proposition K (proved, given Proposition J of v43 and Theorem 31 of v41).** Let Im x > 0, q = e^{πix}, p = e^{−πi/x}, u_k = b/2 + k/(2b), and J_k = e^{πiu_k²/2}·I(u_k)/c, the state integral of Proposition J. Then
 
@@ -263,7 +263,7 @@ Checked with the state integrals by quadrature at five x (|p| from 7·10⁻¹⁸
 | c₀ = 0 at e(1/6), E = +iCl₂/18 | \|c₀\| < 10⁻²⁷⁰ |
 | Large orders (`b1_borel.py`) | six limits, 10⁻¹² to 10⁻¹⁵ (§5) |
 | Proposition K with state integrals (`k1_dual.py`) | ≤ 1.3·10⁻²⁰ at five x; with A₃ = B₁ = 1 the error is of order p |
-| OE(n) − all 34 terms, n = 200, 201, 500, 501, 1000, 1001, 2000, 2001 | 0.003, −0.07, 0.09, −0.02, 0.21, −0.37, 0.05, −0.06 (so rounding gives OE(n) exactly) |
+| OE(n) − all 34 terms, n = 200, 201, 500, 501, 1000, 1001, 2000, 2001 | 0.003, −0.07, 0.09, −0.02, 0.21, −0.37, 0.05, −0.06 (rounding gives OE(n) at these eight n; not in general, see v49 §1) |
 | the same at n = 6000, 6001, 12 000, 12 001, 20 000, 20 001 | 0.18, −0.67, −3.2, 3.8, −1.4, −5.8 |
 | the same at n = 40 000, 40 001 (OE ≈ 10¹¹⁸) | 5.3·10², 5.3·10²: relative 6·10⁻¹¹⁶ |
 | Dual coefficients at q = −1 (`d1_dual.py`) | −1 (4·10⁻⁶), 0 (0.02), −2 (0.03 to 0.12) |
@@ -285,7 +285,7 @@ Checked with the state integrals by quadrature at five x (|p| from 7·10⁻¹⁸
 1. **Error bounds.** A proof of the expansions of §1–§3 and of the transfer to the coefficients. For v₁ the first is done at orders divisible by 4 by Folsom–Males–Rolen–Storzer; the methods should carry over.
 2. **The selection rule of §2**, from the steepest-descent geometry of the Poisson integrals.
 3. **The dual factor.** A proof that the expansion at q = −1 is multiplied by 𝒪(−p): this is a statement about the exponentially small terms of the state integrals J₁, J₋₁ of Proposition K. The analogue at every even N, and whether the pattern 𝒪(ζ̄·e^{−4π²/(N²w)}) is right.
-4. **An exact formula.** With primary and dual terms the sum reproduces OE(n) to within 1 for n ≤ 2001. Whether the full sum converges to OE(n), as Rademacher's series does for p(n), is open. The dual terms show that it cannot be a sum of primary terms only.
+4. **An exact formula.** With primary and dual terms the sum reproduces OE(n) to within 1 at the n tested up to 6001 (the eight n of §8, and 418 further n in v49 §1, where the largest difference is 0.80). Whether the full sum converges to OE(n), as Rademacher's series does for p(n), is open. The dual terms show that it cannot be a sum of primary terms only.
 5. **The constants at odd N** as algebraic integers (§3), and a closed formula for c₀(ζ) in general.
 6. **The zero at sixth roots** (§4): a structural reason.
 7. **The theta-weighted sums of v47**: the same sum over roots of unity for c(n) and for the coefficients of P. Round 4b finds numerically that P has exponentials only at the orders 6 and 10 (presumably all orders ≡ 2 mod 4), with the exponents ±2iCl₂/N² of §3. By θ₄·𝒪 = v₁(−q) − 2P this fits the picture here: v₁(−q) carries the orders divisible by 4 and P the orders ≡ 2 mod 4. The expansions of §1 times those of θ₄ should give its constants; not done.

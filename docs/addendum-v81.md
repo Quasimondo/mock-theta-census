@@ -8,7 +8,7 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the constr
 
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): Observation D2 at general z is proved in `addendum-v83.md` (Theorem 82 there; given Theorems 64, 66, 67). D1 and D2 are theorems; the statement about the action of the pair's law on the sums (§0 item 4) is not.
 
-**Correction** (Claude Fable 5.2, 1 Dec 2026, `addendum-v84.md`): the sentence in §0 item 3 "For a general pair of directions related by u ↦ u/τ it fails", Remark 2 of §2 and the last row of the table in §3 are wrong. The control paired μ = e^{2πiu} with ν = e^{−2πiu/x}, the inverse of the corresponding direction ν = e^{2πiu/x}; the two agree only at the points of order two. With the right direction the duality holds for every direction (Theorem 83 of v84; 30 digits). The statement of §0 item 4 about the action of the law of the pair is proved there too, for every direction (Theorem 84), and the reason for the mean is Theorem 85: the law forces equal weights on g₋₁ and g_R, and the cusp 1 excludes g_{−R}.
+**Correction** (Claude Fable 5.2, 1 Dec 2026, `addendum-v84.md`; the text corrected in place on 4 Dec 2026): the first version of this addendum concluded from a control that the duality of Observation D2 does not extend from the points of order two to general directions (§0 item 3, Observation D2 and Remark 2 of §2, the last row of the table in §3, open item 1). That conclusion was wrong. The control paired μ = e^{2πiu} with ν = e^{−2πiu/x}, the inverse of the corresponding direction ν = e^{2πiu/x}; the two agree only at the points of order two. With the right direction the duality holds for every direction (Theorem 83 of v84; 30 digits). The passages named now say this, and the earlier wording is in the git history of this file. The statement of §0 item 4 about the action of the law of the pair is proved there too, for every direction (Theorem 84), and the reason for the mean is Theorem 85: the law forces equal weights on g₋₁ and g_R, and the cusp 1 excludes g_{−R}.
 
 Labels: **proved**, **verified** (numerics, 30 digits), **derivation**.
 
@@ -34,7 +34,7 @@ In general the member 𝔉(z, y; q) at 1/q has B = 1/q and s = −y·B.
 
      f_μ(z) = c_a·[J(a/b) − I((a−1)/b)·g_ν(−T) + P⁻¹T·I(a/b)·g_ν(−T/P²)]
 
-   for (μ, ν) = (Q^{1/2}, −1), (−Q^{1/2}, R) and (−1, −R). For a general pair of directions related by u ↦ u/τ it fails. Adding the first two:
+   for (μ, ν) = (Q^{1/2}, −1), (−Q^{1/2}, R) and (−1, −R). These are the points of order two of a correspondence that holds for every direction: μ = e^{2πiα} with ν = e^{2πiα/x} (Theorem 83 of v84). Adding the first two:
 
      F°(z) = c_a·[J(a/b) − I((a−1)/b)·U°(−T) + P⁻¹T·I(a/b)·U°(−T/P²)],  F° = ½(f_{Q^{1/2}} + f_{−Q^{1/2}}),  U° = ½(g₋₁ + g_R).
 
@@ -62,12 +62,12 @@ In general the member 𝔉(z, y; q) at 1/q has B = 1/q and s = −y·B.
 
 **Observation D1 (verified).** As in §0 item 2. The values at x = 0.3 − 0.6i: ε(−1) = 0.130477 − 0.010198i = −ε(R); ε(−R) = −0.099365 − 0.040744i = −s^h(R)/8; at a general direction ε = 0.5519 − 0.6805i, and the component along V₋ is below 2·10⁻³² in all cases.
 
-**Observation D2 (verified).** As in §0 item 3, at a = 0.5 + 0.05i, 0.45 − 0.1i, 0.62 + 0.08i, 0.3, 0.8 − 0.3i and x = 0.3 − 0.6i, −0.4 − 0.7i: all relative differences are below 10⁻²⁹. The control with u = 0.2 + 0.1i, μ = e^{2πiu}, ν = e^{−2πiu/x} differs by 0.4 to 3.
+**Observation D2 (verified).** As in §0 item 3, at a = 0.5 + 0.05i, 0.45 − 0.1i, 0.62 + 0.08i, 0.3, 0.8 − 0.3i and x = 0.3 − 0.6i, −0.4 − 0.7i: all relative differences are below 10⁻²⁹. A control with the inverse direction, u = 0.2 + 0.1i, μ = e^{2πiu}, ν = e^{−2πiu/x}, differs by 0.4 to 3; this is not the corresponding direction (that is ν = e^{2πiu/x}, for which the identity holds: v84).
 
 *Remarks.*
 
 1. **Consistency of the poles.** g₋₁ has its poles at w ∈ R^{2ℤ}. For w = −T this is e^{2πia/x} = −P^{2k+1}, that is z = e^{2πia} ∈ −q^{ℤ+1/2}: the poles of f_{Q^{1/2}} (v79, Remark 3). The pairs of D2 are the ones for which the poles on the two sides agree.
-2. **Why only the points of order two.** On the lattice −Q^ℤ all f_μ lie on one line (they differ by multiples of ν, Theorem 77). At a general z they do not: f_μ(z) has a pole that moves with μ, and two sums differ by a combination of both homogeneous solutions on the lattice z·Q^ℤ. So a correspondence of single directions cannot be read off from the line, and the numerics say that u ↦ u/τ is not one, except at the points of order two.
+2. **Other directions.** On the lattice −Q^ℤ all f_μ lie on one line (they differ by multiples of ν, Theorem 77). At a general z they do not: f_μ(z) has a pole that moves with μ, and two sums differ by a combination of both homogeneous solutions on the lattice z·Q^ℤ. So a correspondence of single directions cannot be read off from the line. It exists all the same: μ = e^{2πiα} corresponds to ν = e^{2πiα/x} for every α (Theorem 83 of v84), and the three pairs of D2 are its values at the points of order two.
 3. **What is proved.** Theorem 78. On the lattice, D2 for the means at T = 1 is Theorem 67 with Theorem 75 and D1. Everything else in D1, D2 is numerical. A proof of D1 should be possible by the method of v76–v79 for the member (R², R): the generating functions of its lattice sums and the constant of g_ν as an Appell–Lerch sum; then G, which is defined by series in v58, v67, would have to be identified.
 4. **What this does to the question of v79.** The mean of the directions ±Q^{1/2} on the side of F is the image of the mean of the directions −1, R on the side of the pair. There the mean is the solution of slowest growth, a theorem of v67, and it is the only combination besides g_{−R} that is compatible with the exchange of −1 and R. A derivation would be: show that the law of the pair exchanges g₋₁ and g_R.
 
@@ -81,13 +81,13 @@ In general the member 𝔉(z, y; q) at 1/q has B = 1/q and s = −y·B.
 | 2 | D1 at the two x: the V₋-component at four ν; \|ε(−1) + ε(R)\|; \|ε(−R) + s^h(R)/8\| | ≤ 2·10⁻³²; ≤ 1.3·10⁻³¹; ≤ 5·10⁻³² |
 | 3 | D2: the three pairs of directions, five a, two x | ≤ 2·10⁻³⁰ |
 | 3 | D2 for the means F°, U° | ≤ 9·10⁻³⁰ |
-| 3 | control with general directions | 0.4 … 3 |
+| 3 | control with the inverse direction ν = e^{−2πiu/x}, which is not the corresponding one (see the correction at the top) | 0.4 … 3 |
 
 ---
 
 ## 4. Open items
 
-1. Proofs of D1 and D2. For D1: the lattice sums of the member (R², R) and their generating functions. For D2: the q-Borel transforms on the two sides are related by the kernel of the integrals; a proof would explain why the points of order two are special.
+1. Proofs of D1 and D2. For D1: the lattice sums of the member (R², R) and their generating functions. For D2: the q-Borel transforms on the two sides are related by the kernel of the integrals. (Both are theorems by v82 to v84, and D2 holds for every pair of corresponding directions.)
 2. The action of the law of the pair on the sums g_ν (Remark 4), which would turn the choice of the mean into a statement about S.
 3. The rule of §0 item 5 for other members y of the family.
 4. Unchanged: Theorem 66 in the picture of the generating functions; the modular completion (v77); the Borel structure of v74; the bounded remainder at R → +1 (v71).

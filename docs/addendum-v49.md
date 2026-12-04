@@ -34,15 +34,17 @@ What is not done: any proof besides Proposition K′; the extra term at N ≥ 5 
 
 ## 1. Corrections to v48, and what round 5 added
 
-**Correction 1: rounding (F3).** v48 §0 item 7 and §8 say that with the 34 terms of rate ≥ 0.067 the sum is within 0.4 of OE(n) at eight values n ≤ 2001, "so rounding gives OE(n) exactly". At those eight n this is true, and round 5 reproduces the numbers. As a general statement it is false:
+(On 4 Dec 2026 the text of v48 was corrected in place and now carries the three qualifications below. What is said here about v48 refers to its first version, which is in the git history.)
+
+**Correction 1: rounding (F3).** The first version of v48 (§0 item 7 and §8) said that with the 34 terms of rate ≥ 0.067 the sum is within 0.4 of OE(n) at eight values n ≤ 2001, and that rounding therefore gives OE(n). At those eight n this is true, and round 5 reproduces the numbers. As a general statement it is false:
 - at 418 other n ≤ 6001 the difference is ≥ ½ at 31 of them (first at n = 24 with 0.53, then from n = 1785 on; worst 0.80 at n = 5986);
 - all n from 1000 to 1100 round correctly (largest difference 0.48).
 
 The size is that of the omitted terms, as it should be for a truncated sum. Open item 4 of v48 ("whether the full sum converges to OE(n)") stands, with this as a caution: the 34-term sum is an approximation with error of order 1 at n ≤ 6000, not an exact formula by rounding.
 
-**Correction 2: the selection rule (F1).** v48 §2 says "the expansion consists of the principal saddles only". This is right for the asymptotic expansion in powers of w, in every direction tested by round 5 (38 classes with N ≤ 20, rays up to arg w = ±1.5). It must not be read as "nothing else is present". At odd N a second exponential is present, with exponent E′ = E − 8π²/(5N²) = −31π²/(20N²). It is smaller than every power of w times the primary term, and visible near the imaginary axis. §2–§5 below identify it.
+**Correction 2: the selection rule (F1).** The rule of v48 §2, that only the principal saddles occur, is right for the asymptotic expansion in powers of w, in every direction tested by round 5 (38 classes with N ≤ 20, rays up to arg w = ±1.5). It must not be read as "nothing else is present". At odd N a second exponential is present, with exponent E′ = E − 8π²/(5N²) = −31π²/(20N²). It is smaller than every power of w times the primary term, and visible near the imaginary axis. §2–§5 below identify it.
 
-**Correction 3: in which directions the dual factor holds (F2).** v48 §7 states the factor 𝒪(−p) at q = −1 without saying where. Round 5 shows:
+**Correction 3: in which directions the dual factor holds (F2).** The first version of v48 §7 stated the factor 𝒪(−p) at q = −1 without saying where. Round 5 shows:
 - near the imaginary axis (arg w ≈ ±1.56) the factor is 𝒪(−p) through p⁹, on both exponentials;
 - at real w a Borel–Padé sum of the primary series leaves −p + p² + …, and the O(p) term changes by order 1 when the Laplace contour is moved past the singularity near π² + iCl₂.
 

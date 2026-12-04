@@ -3,7 +3,7 @@
    arg x = 25 deg, |t| = 0.6, c = 0.0: |(T1+T2+T3)/(2 pi b) e(c) exp(-pi^2/t) / (prefactor N_c) - 1| = 2.54e-27; |T2/T1| = 0.0112, |T3/T1| = 0.00927; |T1/saddle - 1| = 0.0468
    arg x = 15 deg, |t| = 0.3, c = 0.5: |(T1+T2+T3)/(2 pi b) e(c) exp(-pi^2/t) / (prefactor N_c) - 1| = 2.52e-30; |T2/T1| = 0.00133, |T3/T1| = 0.00127; |T1/saddle - 1| = 0.11
 3. the inequalities on grids
-   axis: largest value of Cl_2(pi + eta) - Cl_2(pi/3) + 0.0414 (eta + 2 pi/3)^2 on [-pi, 2 pi/3]: -2.135e-22
+   axis: largest value of Cl_2(pi + eta) - Cl_2(pi/3) + 0.0413 (eta + 2 pi/3)^2 on [-pi, 2 pi/3]: -2.135e-22
    tau = 0.01: left edge, exponent - (1.81 tau - (3 pi/2) s): -5.758e-6;  right edge, exponent - (tau pi^2/12 - 4.46 s): 2.647e-23
    tau = 0.10: left edge, exponent - (1.81 tau - (3 pi/2) s): -5.758e-5;  right edge, exponent - (tau pi^2/12 - 4.46 s): 1.059e-22
    tau = 0.30: left edge, exponent - (1.81 tau - (3 pi/2) s): -0.0001727;  right edge, exponent - (tau pi^2/12 - 4.46 s): 6.353e-22
