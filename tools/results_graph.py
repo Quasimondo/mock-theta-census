@@ -256,7 +256,29 @@ def topic_of(v):
         if a <= v <= b: return name
     return TOPICS[-1][2]
 for n in nodes.values(): n['topic'] = topic_of(n['v'])
-out = dict(built=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), repo='https://github.com/Quasimondo/mock-theta-census',
+# Hand-set marks: results not found in the literature (docs/novelty-markers.md; edited by hand, only read here)
+novelty = []
+try:
+    sec = None
+    for line in open('docs/novelty-markers.md', encoding='utf-8'):
+        line = line.rstrip('\n')
+        if line.startswith('## '): sec = line[3:].strip(); continue
+        if line.startswith('### ') and sec in ('Marked', 'Found'):
+            novelty.append(dict(title=line[4:].strip(), section=sec, results=[])); continue
+        m = re.match(r'- (results|status|claim|searched|record|marked): (.*)', line)
+        if m and novelty and sec in ('Marked', 'Found'):
+            k, val = m.groups()
+            if k == 'results': novelty[-1]['results'] = [] if val.strip() == 'none' else [x.strip() for x in val.split(';') if x.strip()]
+            else: novelty[-1][k] = val.strip()
+    for i, e in enumerate(novelty):
+        e['n'] = i
+        for rid in e['results']:
+            if rid in nodes: nodes[rid].setdefault('novel', []).append(i)
+            else: print('novelty-markers.md: no result', repr(rid), 'in the map')
+    print(len(novelty), 'novelty marks,', sum(len(e['results']) for e in novelty), 'results marked')
+except FileNotFoundError:
+    pass
+out = dict(novelty=novelty,built=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), repo='https://github.com/Quasimondo/mock-theta-census',
            addenda={v: titles[v] for v in titles}, topics=[t[2] for t in TOPICS], nodes=[nodes[i] for i in order])
 for n in out['nodes']:
     n['deps'] = sorted(set(n['deps']), key=order.index); n['guess'] = sorted(set(n['guess']), key=order.index); n.pop('_from_summary', None)
