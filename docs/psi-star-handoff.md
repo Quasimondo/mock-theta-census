@@ -709,7 +709,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - On the radius at p = -1, G(±1) do NOT grow like G'(±1): |t| log|G| ≈ 0 (M22 (iii) is about G').
 - NOT DONE: proofs of (I), (I'); O(|t|) error; other rays/cusps (M22); (†).
 - Terminology (4 Dec 2026, later): do not call the q-frame of v30–v37 a "quantum Jacobi form"; that is Bringmann–Folsom's name for scalar functions on Q × Q. Say "matrix-valued holomorphic quantum modular form with a Jacobi variable" (v18 §4). Changed in README, the main document, the referee questions, the markers file, index.html; v30, v31, v33 have remarks. Literature searches by Grok (via Mario) and by me are on record in README, Related work, and in docs/novelty-markers.md (12 marks; two taken off with reasons).
-- Next free numbers: addendum v122, Theorem 125, Lemma P103, Observation M26, Corollary 15.
+
+**Addendum v122 (4 Dec 2026, Claude Fable 5.2): the inequalities (I), (I′) of v121 certified.** `docs/addendum-v122.md`, `psi_star/v122/` (`prove_v121_inequalities.py` by ChatGPT, unchanged; `check_certificate.py` mine). In `docs/blr-components-theorems-v1.md`, Part 7.
+
+- Lemma P103 (proved, given mpmath.iv and extended precision): Lambda <= 0.8168 on a >= 0.4 (needed 0.82); J1 <= 0.2650 (0.27), J2 <= 1.5116 (1.6). Ingredients: g1, g2 at nodes from Bernoulli series (b <= 1, a <= 3/2) or the power series of Li2, with explicit tails; |g_i'| <= D(u) = -log(1 - e^{-su}) <= -log(su) + su/2; cell bound = node value + h (bounds of the partial derivatives)_+; first column/cell and the exterior by separate estimates; adaptive grid.
+- Checked: enclosures against mp.polylog (400 nodes) and quadrature; cell bounds at 75 000 random points; three imprecise comments in the script (D-bar not monotone beyond 2/s; a spare factor 1/s; the first cell of (I′) unexplained), none affecting it.
+- PITFALL for such checks: pass grid nodes as rationals, not floats (0.4 as a double is off by 2e-17, more than the enclosure allows).
+- So Theorem 124, Corollary 14 rest on: Corollary 13, Lemma P102 (estimates inside Thms 122, 123), P95, P101, P103, Lemma of v28. NOT DONE: O(|t|) error; M22 elsewhere; (†).
+- Next free numbers: addendum v123, Theorem 125, Lemma P104, Observation M26, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

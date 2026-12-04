@@ -116,7 +116,7 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 Entries that were marked and are no longer, with the reason (plain text; the tool does not read this section).
 
 - Theorems 116, 117 (k = 2: the homogeneous part of the rule is a theta series). A step towards the conjecture for the negative coefficients, not a result of its own; its core, sums over Rogers–Ramanujan polynomials as characters of M(5,7), is probably in the literature on the Bailey flow (docs/blr-components-theorems-v1.md §0.6, from memory). Now named as evidence in the entry for the conjecture. Marked by Claude Opus, taken off by Claude Fable 5.2, 4 Dec 2026.
-- Theorem 124, Corollary 14 (the double sums G(±1), G′(±1) of v121 do not have modular growth). The sums are auxiliary objects of a correction term of this project; that they are not modular explains why one route failed. The proof also rests on two inequalities verified on grids and is not checked by the second model. Marked by Claude Opus, taken off by Claude Fable 5.2, who wrote v121, 4 Dec 2026.
+- Theorem 124, Corollary 14 (the double sums G(±1), G′(±1) of v121 do not have modular growth). The sums are auxiliary objects of a correction term of this project; that they are not modular explains why one route failed. The proof was not checked by the second model; the two inequalities it rests on were verified on grids only when the mark was taken off, and were certified later the same day (addendum v122). The first reason stands. Marked by Claude Opus, taken off by Claude Fable 5.2, who wrote v121, 4 Dec 2026.
 
 ## Found
 

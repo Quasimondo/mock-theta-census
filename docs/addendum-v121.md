@@ -4,6 +4,8 @@ Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann
 
 Not yet checked by the second instance.
 
+**Later remark** (4 Dec 2026, `docs/addendum-v122.md`). The inequalities (I), (I′) of §4 are certified there (Lemma P103: interval enclosures at grid nodes and analytic bounds on the cells; a script by another model, checked): Λ ≤ 0.8168, and the two functions of (I′) are at most 0.2650 and 1.5116. So in the labels of Theorem 124 and Corollary 14 "the inequalities (I), (I′), which are verified on grids" can be read as "Lemma P103 of v122", and §8 item 1 is done.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **proved, given …** (complete once the named results are granted), **classical**, **verified** (numerics), **derivation** (a computation without error bounds).
 
 Notation of v118, v120: Im x > 0, ε = arg x, τ = tan ε, t = −2πix, 1/t = i·e^{−iε}/|t|, Q = e^{−t}, p₀ = e^{−t/2}, p = −p₀ = Q^{1/2}, Q̃ = e^{−4π²/t}; W = ω₀ at the nome p₀, A_c = W(i·Q^c), B_c = W(−i·Q^c), M_c, N_c the combinations of Theorems 122, 123; κ = 2^{1/2}3^{−1/4}; Cl₂ = Cl₂(π/3) = 1.01494. From v113–v116: c_r = p^{r²+r}/(p³; p²)_r, w_s = p^{s(s+1)/2}/(p²; p²)_s, a_n = ω₀(p^{n+1}), G(ε) = Σ_{r≥0} ε^r c_r a_{−r−1} (S₊ = G(1), S₋ = −G(−1)), G′(ε) = −ε(1 − p)·Σ_{n≥0} (−εp)ⁿ(p; p²)_n a_n, ℋ = ℱ − ℱ̃, α_ε, β_ε (Lemma P94); in these, ε = ±1 is the sign, not the angle. New: t̂ = t/|t| = sin ε − i·cos ε;

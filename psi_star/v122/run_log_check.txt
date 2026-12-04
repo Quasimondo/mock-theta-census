@@ -1,0 +1,14 @@
+1. the enclosures at nodes
+   400 random nodes, g1 and g2: values outside their enclosure: 0; widest enclosure 4.4e-16
+   quadrature of the defining integrals at 12 nodes (both sides of the switches at 1 and 3/2): outside: 0
+2. the elementary inequalities
+   smallest margins on 0 < u <= 13: Dbar - D: 2.08e-7; D - |log|1 -+ e^(-uz)||: 6.48e-10; first cell of (I'): 0.00941
+3. the cell bounds against the function inside the cells
+   (I): 1500 cells, 25 points each: points above the bound of their cell: 0; smallest distance 0.000156
+   (I'): 1500 cells, 25 points each: points above the bound of their cell: 0; smallest distance 4.61e-7
+4. the certified bounds against the largest values found
+   (I): certified 0.816718 (cells), 0.6837 (outside); largest value on a grid of step 0.001: 0.811401; required 0.82
+   (I') first: certified 0.264953, tail -7.722; largest value found 0.258520; required 0.27
+   (I') second: certified 1.511599, tail -6.618; largest value found 1.495311; required 1.6
+   long double: eps = 1.08e-19 (the script requires < 2e-18)
+ALL CHECKS PASS
