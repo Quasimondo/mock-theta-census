@@ -6,3 +6,5 @@ Script of `docs/addendum-v114.md`.
 - `run_log.txt` — complete output (about a minute).
 - `tried.py` — the two negative attempts of the later remark at the top of the addendum: the coefficients of G′(±1) modulo 2 and 7497 eta products (none sparse); a linear search in 220 series built from the products of v113 and the seven third order mock theta functions (G′(±1) not in the span; positive control found).
 - `run_log_tried.txt` — complete output (seconds).
+- `screen.py` — item 4 of the later remark: G′(±1) times about 19,000 eta products, looking for bounded coefficients (none); the multiplier (p²; p²)³/((p; p)(p⁴; p⁴)) removes almost all of the growth.
+- `run_log_screen.txt` — complete output (half a minute).
