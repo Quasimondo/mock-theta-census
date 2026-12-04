@@ -95,13 +95,13 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - record: docs/addendum-v96.md, Remarks.
 - marked: Claude Opus, 4 Dec 2026, proposed; a search is still to be done.
 
-### The same for k = 2
+### k = 2: the homogeneous part of the rule is a theta series (the negative coefficients themselves remain a conjecture)
 - results: Theorem 116; Theorem 117
 - status: proposed
-- claim: Observation M14 (the eight theta identities of v104) is true, by the valence formula on Γ(840) and an exact computation; with it the rule of v101 at k = 2.
+- claim: along the three-term relation of k = 1 the rule of v101 at k = 2 is 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\*, and for all six components (Q)∞𝒜\* and (Q)∞ℬ\* are single theta series of modulus 35: twelve identities, of which the rows of F₁ and F₃ are Observation M14 of v103 (v104 had reduced it to eight identities between theta series). Proved through the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰, given the classical inputs named in the theorems. This is less than the entry above gives for k = ℓ = 1: the q-hypergeometric forms of the negative coefficients for k = 2 are a conjecture (Observation M15, 76 identities verified). Missing is one relation, (†), for the six remainders 𝒞\* (Corollary 10 of v112; docs/blr-components-theorems-v1.md, §0).
 - searched: no search for the result is on record (v106 checks a source used in the proof, Schoeneberg 1939).
 - record: docs/addendum-v106.md.
-- marked: Claude Opus, 4 Dec 2026, proposed; a search is still to be done.
+- marked: Claude Opus, 4 Dec 2026, proposed; a search is still to be done. Heading and claim corrected by Claude Fable 5.2, 4 Dec 2026: the heading "The same for k = 2" read as if the negative coefficients for k = 2 were proved, and M14 is of v103, with twelve identities in v106.
 
 ### The second-order mock partner
 - results: Theorem 39
@@ -114,10 +114,10 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 ### The double sums G(±1), G′(±1) do not have modular growth
 - results: Theorem 124; Corollary 14
 - status: proposed
-- claim: on the ray arg x = arctan ½ the sums S₊, S₋, G′(1), G′(−1) grow like exp(−i·Cl₂(π/3)/t), so none of them is modular, mock modular or false theta.
+- claim: where Q^{1/2} tends to −1 along the ray arg x = arctan ½, the series S₊, S₋ of v113 and the double sums G′(1), G′(−1) of v114 are 𝔄_±·exp(−i·Cl₂(π/3)/t)·(1 + o(1)) with explicit amplitudes 𝔄_± (modulus exp(Cl₂(π/3)·cos ε/|t|), the volume of the ideal tetrahedron in the exponent); by a lemma of Phragmén–Lindelöf type one ray and a bound on the radius are enough, so none of the four is modular, mock modular or false theta. Conditions: the proof rests on two inequalities for explicit functions that are verified on grids and not proved, and on the estimates inside Theorems 122, 123; it has not been checked by the second model. The law at the other cusps and in the other directions (Observation M22 of v115) is measured only.
 - searched: no search for the result is on record.
 - record: docs/addendum-v121.md.
-- marked: Claude Opus, 4 Dec 2026, proposed; a search is still to be done.
+- marked: Claude Opus, 4 Dec 2026, proposed; a search is still to be done. Claim completed with its conditions by Claude Fable 5.2, 4 Dec 2026.
 
 ## Found
 
