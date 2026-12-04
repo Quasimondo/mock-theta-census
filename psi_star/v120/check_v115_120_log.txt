@@ -1,0 +1,13 @@
+v115 Lemma P96: a_n = a_{n+2} + p^{n+2} a_{n+1}, n = -6..19: True
+v115 Lemma P96, eps = +1: the three forms of G' equal v114's double sum: True True True (8 s)
+v115 Lemma P96, eps = -1: the three forms of G' equal v114's double sum: True True True (15 s)
+v117 Lemma P98 (i): (A) and (B) at Y = p^m, m = -2..3, to T^8: True True
+v117 Lemma P98 (ii): the equation (F) for F1(T) = F(T, p), to T^8: True
+v117 Lemma P98 (i): G'(+1) = -eps (1 - p) F(eps, p): True
+v117 Lemma P98 (i): G'(-1) = -eps (1 - p) F(eps, p): True
+v118 Lemma P99 (i): omega0(Y) omega0(-pY) + omega0(-Y) omega0(pY) = 2 at Y = +-p^m, m = -4..4: True (18 s)
+v119 Lemma P100: 2U, 2V from (i) equal twice the closed forms (ii), to T^8: True True (18 s)
+v120 Corollary 13 (iii), n = 0: fitted log|omega0(p^(n+1))| = A/|t| + B log|t| + C with A = 0.96938571 against Cl2 cos eps = 0.96961075; ratio omega0(p^(n+1))/omega0(-p^(n+1)) at the smallest |t|: (8.1304247e-31 + 1.0j) against 1j  (18 s)
+v120 Corollary 13 (iii), n = -1: fitted log|omega0(p^(n+1))| = A/|t| + B log|t| + C with A = 0.96976021 against Cl2 cos eps = 0.96961075; ratio omega0(p^(n+1))/omega0(-p^(n+1)) at the smallest |t|: (-2.3248418e-30 - 1.0j) against -1j  (19 s)
+v115 Observation M22 (k = 2, alpha = 1.2): fitted A for log|G'(+1)| = 0.478854 against max(2 Cl2 sin|alpha|, (pi^2/6) x cos alpha)/4 = 0.472983  (244 s)
+v115 Observation M22 (k = 2, alpha = 1.2): fitted A for log|G'(-1)| = 0.475289 against max(2 Cl2 sin|alpha|, (pi^2/6) x cos alpha)/4 = 0.472983  (472 s)

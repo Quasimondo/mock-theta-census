@@ -2,7 +2,7 @@
 
 Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). While v116 was written, another model (ChatGPT) worked on the second question of v115 §6: keep the argument of ω in Lemma P96 as a variable and look for a family. Mario Klingemann passed on its four notes and asked for a thorough check. The definitions and identities of §1 are from those notes. I checked each one by hand and as an exact power series; the proofs written below are mine. All identities are correct except one printed coefficient (§3). §2 is my assessment of what they give.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 4 Dec 2026, `psi_star/v120/check_v115_120.py`, one script for v115–v120, own code from the text; nothing from the scripts there). Lemma P98 (i): G′(ε) = −ε(1 − p)F(ε, p) exactly to p²⁰⁰; (A) and (B) at Y = p^m, m = −2 … 3; (ii) the equation (F) for F₁(T) to T⁸, all exactly to p¹⁶⁰. Not checked: (iii), (iv).
 
 **Later remark** (4 Dec 2026, `docs/addendum-v119.md`). (1) §5 item 3 is answered: U = ½[ω₀(−1)F(T, p) + ω₀(1)F(−T, −p)], V = ½[ω₀(−p)F(T, p) − ω₀(p)F(−T, −p)], and X_n, Y_n, U, V have closed forms with Gaussian binomial coefficients (Lemma P100). (2) The sentence of §2 that U(±1), V(±1) "must carry the real exponents" says too little: they grow with the real exponent of (p; p²)∞ and with the tetrahedron at once (Observation M24), so the two terms of F₁ = Ω₁U + Ω₀V cancel to leading order and the split is not a way to step (R2) of v116.
 

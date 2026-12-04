@@ -2,7 +2,7 @@
 
 Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann asked for a first attempt at a proof of the growth law of Observation M22 of v115. This addendum finds the mechanism and turns the law into precise asymptotic formulas, with constants, which agree with direct summation up to corrections of the order of t. It does not prove them. §4 says what a proof still needs.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 4 Dec 2026, `psi_star/v120/check_v115_120.py`, one script for v115–v120, own code from the text; nothing from the scripts there). Nothing of this addendum directly: Lemma P97 and Observation M23 were not checked. (Its part (a) is a theorem by v118 and v120; see the note there.)
 
 **Later remark** (4 Dec 2026, `docs/addendum-v118.md`). (1) Observation M23 (a) is wrong as a general statement for the decaying block (σ = sign α): it holds only for tan|α| < π²/Cl₂, |α| < 1.468. Nearer to the tangent the decaying block is, to leading order, minus the growing block times the odd part of a dual series, and what has the asymptotics of (a) is a combination of the two blocks with dual series (Theorem 122 of v118, proved). The numbers recorded below are at |α| ≤ 1.4 and stand; (b) and (c) are not affected. (2) Step (R1) of §4 is done for that combination, and it gives a proved lower bound for the growing blocks (Corollary 12 of v118); the asymptotics of the growing block itself are still open.
 

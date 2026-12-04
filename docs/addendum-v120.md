@@ -2,7 +2,7 @@
 
 Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann asked to try the contour between the rows of poles for the growing block (v118 §6 item 1). The idea leads to the proof, in a simpler form than a contour between the rows: a shift of the variable by 2πi turns the integral of Theorem 120 with odd parameter into the integrand of v118 times the kernel 1/(1 + ξ²), and the part of the contour where the kernel is 1 can be moved through the second saddle point of v118, the one with the action π²/12 − i·Cl₂.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 4 Dec 2026, `psi_star/v120/check_v115_120.py`, one script for v115–v120, own code from the text; nothing from the scripts there). Corollary 13 (iii) for n = 0, −1 at ε = 0.3 (60 digits, |x| = 0.0045 … 0.012, fit A/|t| + B·log|t| + C): A = 0.96939 and 0.96976 for log|ω₀(p^{n+1})| against Cl₂(π/3)·cos ε = 0.96961; the ratio ω₀(p^{n+1})/ω₀(−p^{n+1}) is (1 − si)/(1 + si) to 10⁻³⁰ at the smallest |t|. Not checked: Theorem 123 itself (Laplace's method on the integral of Theorem 120, read only in outline), the constants κ and e^{iπ(n+1)/6}.
 
 Labels: **proved, given …** (complete once the named results are granted; nobody else has checked it), **verified** (numerics), **interpretation**.
 
