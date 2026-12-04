@@ -109,7 +109,7 @@ for nid, v, text in blocks:
             for lab in re.split(r', | and | or |–', m.group(2)):
                 if lab and not re.search(r'\d', lab): alias.setdefault(v, {})[(KPL[m.group(1)], norm(lab))] = m.group(3)
 # statuses of the parts: "(a) (proved, given Theorem 68) …  (b) (derivation; verified) …" inside the statement
-PART = re.compile(r"(?:^|[\s—–-])\(([a-h]|i{1,3}|iv|v|vi{0,3})\)\s*(?:\*\*)?\((?:[^;()]{0,40};\s*)?((?:proved|derivation|verified|heuristic|classical|conjecture|from memory|literature|not proved)[^()]{0,200}?(?:\([^()]*\)[^()]{0,100}?)*)\.?\)")
+PART = re.compile(r"(?:^|[\s—–-])\(([a-h]|i{1,3}|iv|v|vi{0,3})\)\s*(?:\*\*)?\((?:(?:(?!proved|derivation|verified|heuristic|classical)[^;()]){0,40};\s*)?((?:proved|derivation|verified|heuristic|classical|conjecture|from memory|literature|not proved)[^()]{0,200}?(?:\([^()]*\)[^()]{0,100}?)*)\.?\)")
 for nid, v, text in blocks:
     if v != nodes[nid]['v']: continue
     head = text[:2500]
@@ -215,6 +215,35 @@ for f in sorted(glob.glob('docs/psi-star-stress-test-v*.md')):
     for nid, n in nodes.items():
         pat = r'\b' + re.escape(n['kind']) + r' ' + re.escape(n['label']) + r'\b'
         if re.search(pat, t): n['stress'].append(rnd)
+# ---------------- status from the status table (psi_star/theorems/status_table.py, maintained with the addenda): the authority
+# for how a label is read. Its reading part is executed here (not the part that writes docs/status-table-v1.md).
+ST = {}
+try:
+    src = open('psi_star/theorems/status_table.py', encoding='utf-8').read()
+    src = src[:src.index('# ---------------------------------------------------------------- write')]
+    ns = {'__file__': os.path.abspath('psi_star/theorems/status_table.py'), '__name__': 'status_table_read'}
+    exec(compile(src, 'status_table.py', 'exec'), ns)
+    for (vv, kind, name), it in ns['items'].items(): ST[(vv, kind, norm(name))] = it
+except Exception as e:
+    print('status table not read:', e)
+CLS = {'proved': 'proved', 'proved, given': 'proved-given', 'proved in part': 'mixed', 'derivation': 'derivation', 'numerical': 'verified',
+       'classical / literature': 'classical', 'inference': 'heuristic', 'no label in the header': 'stated'}
+nfrom = 0
+for n in nodes.values():
+    it = ST.get((n['v'], n['kind'], n['label']))
+    if not it: n['status_src'] = 'map'; continue
+    nfrom += 1
+    own = n['status']; n['status'] = CLS.get(it['cls'], 'stated'); n['status_src'] = 'table'
+    n['table_label'] = (it.get('label') or '')[:300]; n['table_basis'] = it.get('basis', '')
+    # where the parts carry different statuses and one of them is not proved, show that on top of the table's reading
+    sts = {pp[1] for pp in (n.get('parts') or [])}
+    if n['status'] in ('proved', 'proved-given') and sts & {'verified', 'derivation', 'heuristic', 'conjecture', 'from-memory'}:
+        n['status'] = 'mixed'; n['mixed_note'] = 'status table: ' + it['cls'] + '; one part is not proved'
+    if own == 'mixed' and n['status'] in ('proved', 'proved-given') and not n.get('parts'):
+        n['status'] = 'mixed'; n['mixed_note'] = 'status table: ' + it['cls'] + '; the label limits a part'
+    n.pop('inferred', None)
+    if it.get('basis') == 'proof': n['inferred'] = True
+print('status taken from the status table for', nfrom, 'of', len(nodes), 'results')
 # Topic lanes for the map: consecutive ranges of addenda (edit when a new strand starts; later addenda fall into the last lane)
 TOPICS = [(2, 9, 'ψ*: identities and laws'), (10, 17, 'The exact formula'), (18, 29, 'The z-family, roots of unity'),
           (30, 42, 'State-integral matrix, SL₂(ℤ), sign twist'), (43, 50, 'Odd-even partitions'),
