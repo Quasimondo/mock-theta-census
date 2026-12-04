@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Results and their dependencies · mock-theta-census</title>
+<meta name="description" content="Every labelled result of the mock-theta-census addenda as a graph: what each proof cites, what rests on it, its status, and whether it was checked independently or stress-tested.">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<style>
+:root{color-scheme:dark;--bg:#1a2123;--panel:#222b2e;--panel2:#1e2629;--ink:#eef0ea;--muted:#a7b1ae;--faint:#6f7c79;--line:#38454a;--teal:#5fd3c0;--chalk:#f3e9a6;
+--c-proved:#5fd3c0;--c-given:#7fa8e8;--c-verified:#f3e9a6;--c-derivation:#f0a35e;--c-classical:#9aa5a2;--c-stated:#c9c3b6;--c-conjecture:#e88fb4}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:14px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--teal)}
+#app{display:grid;grid-template-columns:minmax(0,1fr) 380px;grid-template-rows:auto minmax(0,1fr);height:100vh}
+header{grid-column:1/3;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--panel2)}
+header h1{font:600 22px/1.1 Newsreader,Georgia,serif;margin:0 8px 0 0;letter-spacing:-.01em}
+header h1 a{color:var(--ink);text-decoration:none}
+.ctl{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:13px}
+input[type=search]{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:6px 9px;width:210px;font:inherit}
+input[type=search]:focus{outline:none;border-color:var(--teal)}
+select,button{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:5px 8px;font:inherit;font-size:13px;cursor:pointer}
+button:hover,select:hover{border-color:var(--teal)}
+button.on{border-color:var(--teal);color:var(--teal)}
+input[type=range]{accent-color:var(--teal);width:90px}
+#graph{position:relative;overflow:hidden;min-height:0}
+svg{width:100%;height:100%;display:block;cursor:grab}
+svg:active{cursor:grabbing}
+.edge{stroke:#7c8a87;stroke-opacity:.09;fill:none}
+.edge.guess{stroke-dasharray:3 3}
+.edge.hi-up{stroke:var(--teal);stroke-opacity:.75}
+.edge.hi-down{stroke:#e88fb4;stroke-opacity:.75}
+.node{cursor:pointer}
+.node circle{stroke:var(--bg);stroke-width:1}
+.node.checked circle{stroke:#ffffff;stroke-width:1.6}
+.node.dim{opacity:.12}
+.node.sel circle{stroke:#fff;stroke-width:3}
+.node text{fill:var(--muted);font-size:9px;pointer-events:none;paint-order:stroke;stroke:var(--bg);stroke-width:3px}
+.node.show-label text{fill:var(--ink)}
+.axis text{fill:var(--faint);font-size:10px}
+.axis line,.axis path{stroke:var(--line)}
+aside{border-left:1px solid var(--line);background:var(--panel2);overflow-y:auto;padding:16px 18px 40px}
+aside h2{font:600 24px/1.15 Newsreader,Georgia,serif;margin:0 0 4px}
+aside h3{font:600 13px "IBM Plex Sans";text-transform:uppercase;letter-spacing:.06em;color:var(--faint);margin:18px 0 6px}
+.badge{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;margin:2px 4px 2px 0;border:1px solid var(--line);color:var(--muted)}
+.badge.st{color:var(--bg);border:none;font-weight:600}
+.stmt{font-size:13px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;white-space:pre-wrap;word-wrap:break-word}
+.reflist{display:flex;flex-wrap:wrap;gap:4px}
+.ref{font-size:12px;border:1px solid var(--line);border-radius:5px;padding:1px 7px;cursor:pointer;color:var(--ink);background:var(--panel)}
+.ref:hover{border-color:var(--teal)}
+.ref .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:0}
+.ref.g{border-style:dashed}
+.muted{color:var(--muted)}
+.small{font-size:12px;color:var(--faint)}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:center;font-size:13px;color:var(--muted)}
+.legend .sw{width:12px;height:12px;border-radius:50%}
+.legend .sw.ring{background:transparent;border:1.6px solid #fff}
+#tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:12px;max-width:340px;display:none;z-index:5}
+.stat{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.stat b{color:var(--ink);font-weight:600}
+@media(max-width:900px){#app{grid-template-columns:1fr;grid-template-rows:auto 60vh auto;height:auto}aside{border-left:none;border-top:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+  <h1><a href="index.html">mock-theta-census</a> · results</h1>
+  <div class="ctl"><input type="search" id="q" placeholder="Find: Theorem 103, P71, M8 …" autocomplete="off"></div>
+  <div class="ctl">Show
+    <select id="mode">
+      <option value="both">what it rests on and what rests on it</option>
+      <option value="up">what it rests on</option>
+      <option value="down">what rests on it</option>
+    </select>
+  </div>
+  <div class="ctl">depth <input type="range" id="depth" min="1" max="12" value="12"><span id="depthv">all</span></div>
+  <div class="ctl"><button id="guess" class="on" title="References to a letter label (Lemma L, Proposition M) without “of vNN” are resolved to the nearest earlier declaration">guessed links</button>
+  <button id="labels">labels</button><button id="reset">reset</button></div>
+</header>
+<div id="graph"><svg id="svg"></svg><div id="tip"></div></div>
+<aside id="side"></aside>
+</div>
+<script>
+const COL = {'proved':'var(--c-proved)','proved-given':'var(--c-given)','verified':'var(--c-verified)','derivation':'var(--c-derivation)','heuristic':'var(--c-derivation)',
+  'classical':'var(--c-classical)','literature':'var(--c-classical)','from-memory':'var(--c-classical)','stated':'var(--c-stated)','conjecture':'var(--c-conjecture)'};
+const STNAME = {'proved':'proved','proved-given':'proved, given …','verified':'verified (numerics)','derivation':'derivation','heuristic':'heuristic','classical':'classical',
+  'literature':'literature','from-memory':'from memory','stated':'no status given','conjecture':'conjecture'};
+let data, nodes, byId, ups, downs, showGuess = true, sel = null, showLabels = false;
+const svg = d3.select('#svg'), g = svg.append('g'), gAxis = g.append('g').attr('class','axis'), gE = g.append('g'), gN = g.append('g');
+const tip = document.getElementById('tip'), side = document.getElementById('side');
+const zoom = d3.zoom().scaleExtent([0.15, 8]).on('zoom', e => { g.attr('transform', e.transform); updateLabels(e.transform.k); });
+svg.call(zoom).on('dblclick.zoom', null);
+fetch('results-graph.json', {cache:'no-store'}).then(r => r.json()).then(init);
+
+function init(d){
+  data = d; nodes = d.nodes; byId = new Map(nodes.map(n => [n.id, n]));
+  ups = new Map(nodes.map(n => [n.id, n.deps.filter(x => byId.has(x))]));
+  downs = new Map(nodes.map(n => [n.id, []]));
+  nodes.forEach(n => ups.get(n.id).forEach(x => downs.get(x).push(n.id)));
+  nodes.forEach(n => { n.nDown = downs.get(n.id).length; n.r = 3 + 2.2*Math.sqrt(n.nDown); });
+  const vs = nodes.map(n => n.v), vmin = d3.min(vs), vmax = d3.max(vs);
+  const W = Math.max(1800, (vmax - vmin + 1)*17), H = 1100;
+  const x = d3.scaleLinear().domain([vmin, vmax]).range([60, W - 60]);
+  nodes.forEach(n => { n.x = x(n.v) + (Math.random() - .5)*4; n.y = H/2 + (Math.random() - .5)*H*.6; });
+  const links = []; nodes.forEach(n => ups.get(n.id).forEach(t => links.push({source:n.id, target:t, guess:n.guess.includes(t)})));
+  const sim = d3.forceSimulation(nodes)
+    .force('x', d3.forceX(n => x(n.v)).strength(1))
+    .force('y', d3.forceY(H/2).strength(.012))
+    .force('link', d3.forceLink(links).id(n => n.id).strength(.02).distance(60))
+    .force('collide', d3.forceCollide(n => n.r + 2))
+    .force('charge', d3.forceManyBody().strength(-30).distanceMax(220))
+    .stop();
+  for (let i = 0; i < 320; i++) sim.tick();
+  // axis: addendum numbers
+  const ticks = d3.range(Math.ceil(vmin/5)*5, vmax + 1, 5);
+  gAxis.selectAll('line').data(ticks).join('line').attr('x1', t => x(t)).attr('x2', t => x(t)).attr('y1', -2000).attr('y2', 4000).attr('stroke-opacity', .35);
+  const ylab = d3.min(nodes, n => n.y) - 30;
+  gAxis.selectAll('text').data(ticks).join('text').attr('x', t => x(t)).attr('y', ylab).attr('text-anchor','middle').text(t => 'v' + t);
+  gE.selectAll('line').data(links).join('line').attr('class', l => 'edge' + (l.guess ? ' guess' : ''))
+    .attr('x1', l => l.source.x).attr('y1', l => l.source.y).attr('x2', l => l.target.x).attr('y2', l => l.target.y);
+  const ng = gN.selectAll('g').data(nodes, n => n.id).join('g')
+    .attr('class', n => 'node' + (n.checked ? ' checked' : '')).attr('transform', n => `translate(${n.x},${n.y})`)
+    .on('click', (e, n) => { e.stopPropagation(); select(n.id, true); })
+    .on('mouseenter', (e, n) => showTip(e, n)).on('mousemove', (e, n) => moveTip(e)).on('mouseleave', () => tip.style.display = 'none');
+  ng.append('circle').attr('r', n => n.r).attr('fill', n => COL[n.status] || 'var(--c-stated)');
+  ng.append('text').attr('x', n => n.r + 2).attr('y', 3).text(n => shortName(n));
+  svg.on('click', () => select(null));
+  // initial view: fit height
+  fit(false);
+  const h = decodeURIComponent(location.hash.slice(1)); if (h && byId.has(h)) select(h, true); else overview();
+}
+function shortName(n){ const k = {Theorem:'Thm',Lemma:'Lem',Corollary:'Cor',Proposition:'Prop',Observation:'Obs',Conjecture:'Conj'}[n.kind]; return k + ' ' + n.label + (/\d/.test(n.label) ? '' : ' v' + n.v); }
+function updateLabels(k){ gN.selectAll('g').classed('show-label', n => showLabels || k > 1.6 || n.nDown >= 6 || (sel && n.id === sel)).select('text').style('display', function(n){ return (showLabels || k > 1.6 || n.nDown >= 6 || (sel && n.id === sel)) ? null : 'none'; }); }
+function closure(id, dir, depth){
+  const m = dir === 'up' ? ups : downs, seen = new Map([[id, 0]]), q = [id];
+  while (q.length){ const a = q.shift(), da = seen.get(a); if (da >= depth) continue;
+    for (const b of m.get(a)){ if (!showGuess && dir === 'up' && byId.get(a).guess.includes(b)) continue; if (!showGuess && dir === 'down' && byId.get(b).guess.includes(a)) continue;
+      if (!seen.has(b)){ seen.set(b, da + 1); q.push(b); } } }
+  return seen;
+}
+function select(id, center){
+  sel = id; location.hash = id ? encodeURIComponent(id) : '';
+  if (!id){ gN.selectAll('g').classed('dim', false).classed('sel', false); gE.selectAll('line').classed('hi-up', false).classed('hi-down', false).style('display', l => (!showGuess && l.guess) ? 'none' : null); updateLabels(d3.zoomTransform(svg.node()).k); overview(); return; }
+  const mode = document.getElementById('mode').value, depth = +document.getElementById('depth').value;
+  const D = depth >= 12 ? 1e9 : depth;
+  const up = mode !== 'down' ? closure(id, 'up', D) : new Map([[id, 0]]), down = mode !== 'up' ? closure(id, 'down', D) : new Map([[id, 0]]);
+  const keep = new Set([...up.keys(), ...down.keys()]);
+  gN.selectAll('g').classed('dim', n => !keep.has(n.id)).classed('sel', n => n.id === id);
+  gE.selectAll('line').classed('hi-up', l => up.has(l.source.id) && up.has(l.target.id) && mode !== 'down')
+    .classed('hi-down', l => down.has(l.source.id) && down.has(l.target.id) && mode !== 'up')
+    .style('display', l => (!showGuess && l.guess) ? 'none' : null);
+  gN.selectAll('g').filter(n => keep.has(n.id)).raise();
+  updateLabels(d3.zoomTransform(svg.node()).k);
+  gN.selectAll('g').filter(n => keep.has(n.id)).classed('show-label', true).select('text').style('display', null);
+  panel(byId.get(id), up, down);
+  if (center){ const n = byId.get(id), t = d3.zoomTransform(svg.node()), el = document.getElementById('graph');
+    svg.transition().duration(450).call(zoom.translateTo, n.x, n.y); }
+}
+function refChip(id, guess){ const n = byId.get(id); if (!n) return ''; return `<span class="ref${guess ? ' g' : ''}" data-id="${esc(id)}" title="${esc(STNAME[n.status]||'')}${guess ? ' · resolved by guess' : ''}"><span class="dot" style="background:${COL[n.status]}"></span>${esc(shortName(n))}</span>`; }
+function panel(n, up, down){
+  const gh = data.repo + '/blob/main/docs/addendum-v' + n.v + '.md';
+  const direct = ups.get(n.id), dd = downs.get(n.id);
+  const stressTxt = n.stress.length ? 'named in the report of round' + (n.stress.length > 1 ? 's ' : ' ') + n.stress.join(', ') : '';
+  side.innerHTML = `<h2>${esc(n.kind)} ${esc(n.label)}</h2>
+  <div><span class="badge st" style="background:${COL[n.status]}">${esc(STNAME[n.status]||n.status)}</span>${n.checked ? '<span class="badge">named in a check note of the second model</span>' : ''}${stressTxt ? `<span class="badge">${esc(stressTxt)}</span>` : ''}</div>
+  <p class="muted" style="margin:10px 0 4px">Stated in <a href="${gh}" target="_blank" rel="noopener">addendum v${n.v}</a>${n.also.length ? ', restated or revised in ' + n.also.map(v => `<a href="${data.repo}/blob/main/docs/addendum-v${v}.md" target="_blank" rel="noopener">v${v}</a>`).join(', ') : ''}.</p>
+  <p class="small" style="margin:0 0 10px">${esc(data.addenda[n.v]||'')}</p>
+  ${n.paren ? `<h3>Label in the text</h3><div class="muted">(${esc(n.paren)})</div>` : ''}
+  <h3>Statement (start)</h3><div class="stmt">${esc(n.text.replace(/\*\*/g,''))}</div>
+  <h3>Cites directly (${direct.length})</h3><div class="reflist">${direct.map(x => refChip(x, n.guess.includes(x))).join('') || '<span class="muted">nothing by name</span>'}</div>
+  <h3>Cited directly by (${dd.length})</h3><div class="reflist">${dd.map(x => refChip(x, byId.get(x).guess.includes(n.id))).join('') || '<span class="muted">nothing</span>'}</div>
+  <h3>Chain</h3><div class="stat"><span>rests on <b>${up.size - 1}</b> results</span><span>carries <b>${down.size - 1}</b> results</span></div>
+  ${weak(up, n.id)}`;
+  side.querySelectorAll('.ref').forEach(el => el.onclick = () => select(el.dataset.id, true));
+}
+function weak(up, id){
+  const w = [...up.keys()].filter(x => x !== id).map(x => byId.get(x)).filter(m => ['verified','derivation','heuristic','stated','from-memory','conjecture'].includes(m.status) || (!m.checked && !m.stress.length));
+  if (!w.length) return '';
+  const unchecked = w.filter(m => !m.checked && !m.stress.length), soft = w.filter(m => ['verified','derivation','heuristic','from-memory','conjecture'].includes(m.status));
+  return `<h3>In the chain below it</h3>
+  ${soft.length ? `<div class="muted" style="margin-bottom:4px">not proved (numerics, derivations, conjectures): ${soft.length}</div><div class="reflist">${soft.map(m => refChip(m.id)).join('')}</div>` : ''}
+  ${unchecked.length ? `<div class="muted" style="margin:8px 0 4px">neither named in a check note nor in a stress report: ${unchecked.length}</div><div class="reflist">${unchecked.map(m => refChip(m.id)).join('')}</div>` : ''}`;
+}
+function overview(){
+  const c = d3.rollup(nodes, v => v.length, n => n.status);
+  const ne = nodes.reduce((s, n) => s + ups.get(n.id).length, 0), ng = nodes.reduce((s, n) => s + n.guess.length, 0);
+  const top = [...nodes].sort((a, b) => b.nDown - a.nDown).slice(0, 14);
+  side.innerHTML = `<h2>Results and what they rest on</h2>
+  <p class="muted">Every labelled result of the addenda v${d3.min(nodes, n => n.v)}–v${d3.max(nodes, n => n.v)} is a dot, placed left to right by the addendum that states it. A line joins a result to each earlier result its statement or proof cites by name. Click a dot to see the chain below it (teal) and above it (pink); drag to pan, scroll to zoom.</p>
+  <div class="stat"><span><b>${nodes.length}</b> results</span><span><b>${ne}</b> citations</span><span><b>${nodes.filter(n => n.checked).length}</b> named in a check note</span><span><b>${nodes.filter(n => n.stress.length).length}</b> in a stress report</span></div>
+  <h3>Colour: status as labelled in the text</h3>
+  <div class="legend">${Object.entries({'proved':'proved','proved-given':'proved, given other results or the literature','verified':'verified numerically (observations)','derivation':'derivation or heuristic','classical':'classical, literature, from memory','stated':'no status in the label','conjecture':'conjecture'}).map(([k, t]) => `<span class="sw" style="background:${COL[k]}"></span><span>${t} <span class="small">${(c.get(k)||0) + (k==='derivation'?(c.get('heuristic')||0):0) + (k==='classical'?(c.get('literature')||0)+(c.get('from-memory')||0):0)}</span></span>`).join('')}
+  <span class="sw ring"></span><span>white ring: named in a check note of the second model</span></div>
+  <p class="small">Size: how many results cite it directly. Dashed lines: ${ng} citations of a letter label (Lemma L, Proposition M) without “of vNN”, resolved to the nearest earlier declaration.</p>
+  <h3>Most cited</h3><div class="reflist">${top.map(n => refChip(n.id)).join('')}</div>
+  <h3>How this is made</h3>
+  <p class="small">The graph is extracted from the prose of the addenda by <a href="${data.repo}/blob/main/tools/results_graph.py" target="_blank" rel="noopener">tools/results_graph.py</a>, last run ${esc(data.built)}. It finds a citation only where a result is named (“by Theorem 89 of v88”); “the lemma above” is missed. “Named in a check note” means the label occurs in the note of the independent check, which usually but not always means it was tested; read the note. The status is the one written in the label, at the place where the result is first stated.</p>`;
+  side.querySelectorAll('.ref').forEach(el => el.onclick = () => select(el.dataset.id, true));
+}
+function showTip(e, n){ tip.innerHTML = `<b>${esc(n.kind)} ${esc(n.label)}</b> · v${n.v}<br><span class="muted">${esc(STNAME[n.status]||'')}${n.checked ? ' · checked' : ''}${n.stress.length ? ' · stress round ' + n.stress.join(', ') : ''}</span><br>cites ${ups.get(n.id).length} · cited by ${n.nDown}`; tip.style.display = 'block'; moveTip(e); }
+function moveTip(e){ const r = document.getElementById('graph').getBoundingClientRect(); tip.style.left = (e.clientX - r.left + 14) + 'px'; tip.style.top = (e.clientY - r.top + 12) + 'px'; }
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+document.getElementById('mode').onchange = () => sel && select(sel);
+document.getElementById('depth').oninput = e => { document.getElementById('depthv').textContent = e.target.value >= 12 ? 'all' : e.target.value; if (sel) select(sel); };
+document.getElementById('guess').onclick = e => { showGuess = !showGuess; e.target.classList.toggle('on', showGuess); select(sel); };
+document.getElementById('labels').onclick = e => { showLabels = !showLabels; e.target.classList.toggle('on', showLabels); updateLabels(d3.zoomTransform(svg.node()).k); };
+function fit(anim){ const el = document.getElementById('graph'), bb = gN.node().getBBox();
+  const k = Math.min((el.clientWidth - 40)/(bb.width + 40), (el.clientHeight - 60)/(bb.height + 60), 1.1);
+  const t = d3.zoomIdentity.translate((el.clientWidth - bb.width*k)/2 - bb.x*k, (el.clientHeight - bb.height*k)/2 - bb.y*k + 12).scale(k);
+  (anim ? svg.transition().duration(400) : svg).call(zoom.transform, t); }
+document.getElementById('reset').onclick = () => { select(null); fit(true); };
+document.getElementById('q').addEventListener('keydown', e => {
+  if (e.key !== 'Enter') return;
+  const s = e.target.value.trim().toLowerCase().replace(/\s+/g, ' '); if (!s) return;
+  const norm = x => x.toLowerCase();
+  let hit = nodes.find(n => norm(n.id) === s) || nodes.find(n => norm(n.kind + ' ' + n.label) === s) || nodes.find(n => norm(n.label) === s.replace(/^(thm|lem|cor|prop|obs|theorem|lemma|corollary|proposition|observation) /, '')) || nodes.find(n => norm(n.id).includes(s)) || nodes.find(n => norm(n.text).includes(s));
+  if (hit) select(hit.id, true);
+});
+</script>
+</body>
+</html>

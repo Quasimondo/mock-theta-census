@@ -1,0 +1,140 @@
+"""Build docs/results-graph.json: every labelled result of the addenda (Theorem, Lemma, Corollary, Proposition, Observation,
+Conjecture), where it is stated, its status, and the earlier results its statement and proof cite.
+Written by Claude Opus 5.5 (4 Dec 2026). Run from the repository root:  python3 tools/results_graph.py
+The extraction reads prose, so it is approximate: a reference that is not by name ("the lemma above") is missed, and a letter label
+(Lemma L, Proposition M) without "of vNN" is resolved to the nearest earlier declaration and marked as a guess."""
+import re, json, glob, os, datetime
+KINDS = r'(Theorem|Lemma|Corollary|Proposition|Observation|Conjecture)'
+KPL = {'Theorems': 'Theorem', 'Lemmas': 'Lemma', 'Corollaries': 'Corollary', 'Propositions': 'Proposition', 'Observations': 'Observation', 'Conjectures': 'Conjecture'}
+LAB = r"[A-Za-zΑ-Ωα-ωΦΨ]?[0-9]*[A-Za-z]?[′']?"        # 89, P56, M8, L, Y′, 15′, 3.1 is excluded below
+DECL = re.compile(r"\*\*" + KINDS + r" (" + LAB + r")(?=[ .*(:,])(.{0,400}?)\*\*")
+REF1 = re.compile(r"\b" + KINDS + r" (" + LAB + r")(?=[\s.,;:)(]|$)(?: \(([ivx]+|[a-e])\))?(?: of (v\d+))?")
+REFN = re.compile(r"\b(Theorems|Lemmas|Corollaries|Propositions|Observations|Conjectures) ((?:" + LAB + r")(?:(?:, | and | or |–)" + LAB + r")*)(?: of (v\d+))?")
+HEAD = re.compile(r"^#{1,4} ")
+def norm(lab): return lab.replace("'", "′")
+def status_of(paren, kind):
+    p = paren.lower()
+    for key, st in (('conjecture', 'conjecture'), ('proved, given', 'proved-given'), ('proved', 'proved'), ('classical', 'classical'),
+                    ('literature', 'literature'), ('from memory', 'from-memory'), ('derivation', 'derivation'), ('heuristic', 'heuristic'),
+                    ('verified', 'verified'), ('not proved', 'verified'), ('numerical', 'verified')):
+        if key in p: return st
+    if kind == 'Observation': return 'verified'
+    if kind == 'Conjecture': return 'conjecture'
+    return 'stated'
+files = sorted(glob.glob('docs/addendum-v*.md'), key=lambda f: int(re.search(r'v(\d+)', f).group(1)))
+nodes, order = {}, []                          # id -> node
+decl_index = {}                                # (kind, label) -> list of (vnum, id) in order
+blocks = []                                    # (id, vnum, text) to scan for references
+check_text, titles = {}, {}
+for f in files:
+    v = int(re.search(r'v(\d+)', f).group(1))
+    lines = open(f, encoding='utf-8').read().split('\n')
+    titles[v] = re.sub(r'^# Mock theta search: addendum v?\d* ?', '', lines[0]).strip(' ()')[:300] if lines else ''
+    ck = [l for l in lines if l.startswith('**Independent check**')]
+    check_text[v] = ' '.join(ck)
+    in_summary = False; cur = None; buf = []
+    def flush():
+        if cur is not None: blocks.append((cur, v, '\n'.join(buf)))
+    for i, line in enumerate(lines):
+        if HEAD.match(line):
+            in_summary = bool(re.match(r'^## 0\.', line)) or 'Summary' in line
+            flush(); cur = None; buf = []
+            continue
+        if line.startswith('**Independent check**') or line.startswith('**Later remark'):
+            flush(); cur = None; buf = []; continue
+        m = DECL.search(line)
+        if m and (line.lstrip().startswith('**') or re.match(r'^\s*(\d+\.|-)\s+\*\*', line)) and '.' not in m.group(2):
+            kind, lab, rest = m.group(1), norm(m.group(2)), m.group(3)
+            if lab == '' or re.match(r'^\d+\.\d', lab): continue
+            paren = rest[rest.find('(') + 1:] if '(' in rest else ''
+            key = (kind, lab)
+            numbered = bool(re.search(r'\d', lab))
+            nid = None
+            if key in decl_index and (numbered or any(vv == v for vv, _ in decl_index[key])):
+                nid = decl_index[key][0][1] if numbered else [x for vv, x in decl_index[key] if vv == v][0]
+            if nid is None:
+                nid = f'{kind} {lab}' + ('' if numbered else f' (v{v})')
+                if nid in nodes: nid = f'{kind} {lab} (v{v})'
+                nodes[nid] = dict(id=nid, kind=kind, label=lab, v=v, status=status_of(paren, kind), paren=paren.strip(' ).')[:300],
+                                  text='', also=[], deps=[], guess=[], checked=False, stress=[])
+                decl_index.setdefault(key, []).append((v, nid)); order.append(nid)
+            else:
+                if v != nodes[nid]['v'] and v not in nodes[nid]['also']: nodes[nid]['also'].append(v)
+                st = status_of(paren, kind)
+                if v == nodes[nid]['v'] and nodes[nid]['status'] in ('stated', 'verified') and st not in ('stated',): nodes[nid]['status'] = st
+            flush(); cur = nid; buf = [line]
+            if not nodes[nid]['text'] or (not in_summary and nodes[nid].get('_from_summary') and v == nodes[nid]['v']):
+                if nodes[nid]['text'] and not in_summary: nodes[nid]['paren'] = paren.strip(' ).')[:300]
+                nodes[nid]['_from_summary'] = in_summary
+                body = [line] + [l for l in lines[i + 1:i + 6] if l.strip() and not HEAD.match(l)][:3]
+                t = re.sub(r'\s+', ' ', ' '.join(body))
+                nodes[nid]['text'] = t[:900]
+            continue
+        if cur is not None: buf.append(line)
+    flush()
+def resolve(kind, lab, ofv, here_v):
+    lab = norm(lab); key = (kind, lab)
+    if key not in decl_index: return None, False
+    cands = decl_index[key]
+    if ofv:
+        vv = int(ofv[1:]); c = [x for w, x in cands if w == vv]
+        if c: return c[0], False
+        c = [x for w, x in cands if w <= vv]
+        return (c[-1], True) if c else (None, False)
+    numbered = bool(re.search(r'\d', lab))
+    if numbered: return cands[0][1], False
+    c = [x for w, x in cands if w == here_v]
+    if c: return c[0], False
+    c = [x for w, x in cands if w < here_v]
+    return (c[-1], True) if c else (None, False)
+# within one addendum, a letter label that is cited once with "of vNN" means that addendum wherever it is cited without it
+alias = {}
+for nid, v, text in blocks:
+    for m in REF1.finditer(text):
+        if m.group(4) and not re.search(r'\d', m.group(2)): alias.setdefault(v, {})[(m.group(1), norm(m.group(2)))] = m.group(4)
+    for m in REFN.finditer(text):
+        if m.group(3):
+            for lab in re.split(r', | and | or |–', m.group(2)):
+                if lab and not re.search(r'\d', lab): alias.setdefault(v, {})[(KPL[m.group(1)], norm(lab))] = m.group(3)
+edges = set(); guesses = set()
+for nid, v, text in blocks:
+    refs = []
+    for m in REF1.finditer(text): refs.append((m.group(1), m.group(2), m.group(4)))
+    for m in REFN.finditer(text):
+        kind = KPL[m.group(1)]
+        for lab in re.split(r', | and | or |–', m.group(2)): refs.append((kind, lab, m.group(3)))
+    for kind, lab, ofv in refs:
+        if not lab or re.match(r'^\d+\.\d', lab): continue
+        if not ofv and not re.search(r'\d', lab) and (kind, norm(lab)) not in [(k, l) for (k, l) in decl_index if any(w == v for w, _ in decl_index[(k, l)])]:
+            ofv = alias.get(v, {}).get((kind, norm(lab)))
+        tgt, guess = resolve(kind, lab, ofv, v)
+        if tgt is None or tgt == nid: continue
+        if nodes[tgt]['v'] > nodes[nid]['v']: continue          # forward mentions (later remarks, "see v120") are not dependencies
+        if nodes[tgt]['v'] == nodes[nid]['v'] and order.index(tgt) > order.index(nid): continue
+        edges.add((nid, tgt))
+        if guess: guesses.add((nid, tgt))
+for a, b in edges:
+    nodes[a]['deps'].append(b)
+    if (a, b) in guesses: nodes[a]['guess'].append(b)
+# checks and stress tests
+for nid, n in nodes.items():
+    for v in [n['v']] + n['also']:
+        t = check_text.get(v, '')
+        if t and re.search(r'\b' + re.escape(n['kind']) + r's? (?:[^.]{0,40}?\b)?' + re.escape(n['label']) + r'\b', t): n['checked'] = True
+for f in sorted(glob.glob('docs/psi-star-stress-test-v*.md')):
+    if 'brief' in f: continue
+    rnd = re.search(r'-v(\w+)\.md', f).group(1)
+    t = open(f, encoding='utf-8').read()
+    for nid, n in nodes.items():
+        pat = r'\b' + re.escape(n['kind']) + r' ' + re.escape(n['label']) + r'\b'
+        if re.search(pat, t): n['stress'].append(rnd)
+out = dict(built=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), repo='https://github.com/Quasimondo/mock-theta-census',
+           addenda={v: titles[v] for v in titles}, nodes=[nodes[i] for i in order])
+for n in out['nodes']:
+    n['deps'] = sorted(set(n['deps']), key=order.index); n['guess'] = sorted(set(n['guess']), key=order.index); n.pop('_from_summary', None)
+json.dump(out, open('docs/results-graph.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+from collections import Counter
+print(len(out['nodes']), 'results,', len(edges), 'references (', len(guesses), 'resolved by guess ),',
+      sum(n['checked'] for n in out['nodes']), 'named in a check note,', sum(bool(n['stress']) for n in out['nodes']), 'named in a stress report')
+print(Counter(n['status'] for n in out['nodes']).most_common())
+print(Counter(n['kind'] for n in out['nodes']).most_common())
