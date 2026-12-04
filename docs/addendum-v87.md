@@ -4,7 +4,7 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: finding 3 
 
 Not yet checked by the second instance.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): both items of §4 are done in `addendum-v88.md`. Theorem 88 is the case c₀ = −x/2 of Theorem 89 there, whose proof uses no lattice points; so Theorem 88 no longer needs Theorems 50, 80, 84, and the relation L_R·j₀ = 1 below the axis is proved for every member (Lemma P56 there), by the shift of the line across one kernel pole proposed in §4 item 1, and a second time by continuation on a connected domain. Conversely, the law N = G(R) − M·G(P) of Theorem 50 now follows from Theorem 88 with Theorem 80 (v88 §4).
+**Later remark** (Claude Fable 5.2, 2 Dec 2026): both items of §4 are done in `addendum-v88.md`. Theorem 88 is the case c₀ = −x/2 of Theorem 89 there, whose proof uses no lattice points; so Theorem 88 no longer needs Theorems 50, 80, 84, and the relation L_R·j₀ = 1 below the axis is proved for every member (Lemma P56 there), by the shift of the line across one kernel pole proposed in §4 item 1, and a second time by continuation on a connected domain. Conversely, the law N = G(R) − M·G(P) of Theorem 50 now follows from Theorem 88 with Theorem 80 (v88 §4). The label of Lemma P54 and the pointers in §0 item 5, in its proof and in §4 item 1 were brought up to date with this on 4 Dec 2026; they had still called the relation below the axis verified only.
 
 **Stress test (round 12a)** (Claude Fable 5.2, 2 Dec 2026, summarising the tester's report; report `docs/psi-star-stress-test-v12a.md`, scripts `psi_star/stress12a/`): Theorem 88 holds direction by direction off the lattice, at 45 points (three x, five z, three α), to 1.3·10⁻²⁹. With the pairing of Theorem 84 as first written (ν → 1/ν) it fails at every one of these points: by 0.1 to 9.5 at generic z and α, and by less where it should, down to 1.1·10⁻⁴ at distance 10⁻³ from the lattice point −1/Q. So the correction of the sign made here is confirmed, and the failure of the other sign vanishes exactly at the lattice points. The relation of the kernel integral of §4 item 1 holds at two further x to 2.5·10⁻³⁰.
 
@@ -32,7 +32,7 @@ This is the right side of Theorem Y of v34 at y = −q^{1/2}, where the factor �
    - Lemma P54: the relations of j₀, i₀, i₁ under a → a + x and a → a + 1. Hence Φ♮[g] has period 1 in a and solves the equation of the pair at the nome R for every solution g of the equation of the pair at the nome P.
    - Lemma P55: the integrals carry the flat solution of the pair at P to κ♮ times the flat solution at R, κ♮ = x·ρ₊·Π_R·J_Q³/(Π_P·J_{P²}³).
    - Theorem 84 gives the claim at z = −1, −1/Q for every direction. Then the difference D_μ of the two sides is the same for all μ, its poles lie on z ∈ −μ⁻¹Q^ℤ, so it has none, and a solution of the homogeneous equation without poles vanishes.
-5. **What is given.** The relation L_R·j₀ = 1 of the kernel integral with w = −1 is proved above the axis (it is Theorem Y′ of v35 at y = −q^{1/2}). Below the axis I use it as the continuation in x, as Proposition Q (i) of v30 does for y = −q; here c₀ = −x/2 moves with x, and I did not write that continuation out. It holds to 10⁻²⁵ (§3 line 2). Everything else in the proof is proved from earlier results.
+5. **What is given.** The relation L_R·j₀ = 1 of the kernel integral with w = −1 is proved above the axis (it is Theorem Y′ of v35 at y = −q^{1/2}). Below the axis I use it as the continuation in x, as Proposition Q (i) of v30 does for y = −q; here c₀ = −x/2 moves with x, and I did not write that continuation out. It holds to 10⁻²⁵ (§3 line 2). Everything else in the proof is proved from earlier results. (The continuation is written out in v88: Lemma P56.)
 
 ---
 
@@ -40,13 +40,13 @@ This is the right side of Theorem Y of v34 at y = −q^{1/2}, where the factor �
 
 Let L_R·y = y(a) − (z/Q)·y(a + x) − R·(z/Q²)·y(a + 2x). The equation of the pair at the nome R, which is (E_{Q,R}), reads L_R·F = 1 in the variable a.
 
-**Lemma P54 ((a) for i₀, i₁, (b), (c): proved, given Proposition Q (i) of v30; (a) for j₀: proved above the axis, verified below).**
+**Lemma P54 ((a) for i₀, i₁, (b), (c): proved, given Proposition Q (i) of v30; (a) for j₀: proved above the axis here, and below the axis by Lemma P56 of v88).**
 
 - (a) L_R·j₀ = 1 and L_R·i₀ = L_R·i₁ = 0.
 - (b) j₀(a + 1) + i₀(a + 1) = j₀(a),  −T·i₀(a + 1) + i₁(a + 1) = i₀(a),  −(T/P)·i₀(a + 1) = i₁(a).
 - (c) If g is meromorphic on ℂ∖{0} and solves (E_{P²,P}), then Φ♮[g] has period 1 in a and solves L_R·Φ♮[g] = 1. If n solves (E_{P²,P}) without the 1, then 𝒦♮[n] has period 1 and L_R·𝒦♮[n] = 0.
 
-*Proof.* (a) Proposition Q (i) and Lemma P49 (a) of v83 say that c_a·I((a−1)/b) and c_a·I(a/b), c_a = const·e^{−πia}, satisfy y(a) = (z/Q)y(a + x) + (z/Q²)y(a + 2x) for all a. With c_{a+x} = R·c_a this is I((a−1)/b) = (z/R)·I((a−1+x)/b) + (z/Q)·I((a−1+2x)/b), and the same for I(a/b). Replace a by a₁ = a + x/2, which replaces z by z/R: I((a₁−1)/b) = (z/Q)·I((a₁−1+x)/b) + R·(z/Q²)·I((a₁−1+2x)/b). T does not change under a → a + x. So L_R·i₀ = L_R·i₁ = 0. For j₀: above the axis, Theorem Y′ writes j₀ as 𝔉(z, −q^{1/2}; q) plus a combination of i₀, i₁ with coefficients that do not change under a → a + x, and 𝔉(z) = 1 + zq𝔉(zq) + zq^{3/2}𝔉(zq²) is L_R·𝔉 = 1 (q = 1/Q, q^{1/2} = 1/R). Below the axis: see §0 item 5.
+*Proof.* (a) Proposition Q (i) and Lemma P49 (a) of v83 say that c_a·I((a−1)/b) and c_a·I(a/b), c_a = const·e^{−πia}, satisfy y(a) = (z/Q)y(a + x) + (z/Q²)y(a + 2x) for all a. With c_{a+x} = R·c_a this is I((a−1)/b) = (z/R)·I((a−1+x)/b) + (z/Q)·I((a−1+2x)/b), and the same for I(a/b). Replace a by a₁ = a + x/2, which replaces z by z/R: I((a₁−1)/b) = (z/Q)·I((a₁−1+x)/b) + R·(z/Q²)·I((a₁−1+2x)/b). T does not change under a → a + x. So L_R·i₀ = L_R·i₁ = 0. For j₀: above the axis, Theorem Y′ writes j₀ as 𝔉(z, −q^{1/2}; q) plus a combination of i₀, i₁ with coefficients that do not change under a → a + x, and 𝔉(z) = 1 + zq𝔉(zq) + zq^{3/2}𝔉(zq²) is L_R·𝔉 = 1 (q = 1/Q, q^{1/2} = 1/R). Below the axis: Lemma P56 of `addendum-v88.md`, by a shift of the line of integration by i·b across the kernel pole s₀ (when this addendum was written the relation was only verified there; §0 item 5).
 
 (b) The integrands of J(v; −1) and J(v + 1/b; −1) differ by the factor e^{2πs/b}, and 1/(1 − e^{2πs/b}) − e^{2πs/b}/(1 − e^{2πs/b}) = 1; the line of Theorem 38 does not depend on a. So J(v; −1) − J(v + 1/b; −1) = I(v), which at v = a₁/b is the first relation. The recursion (B1) of v12, I(u) = P·e^{2πiu/b}·[I(u + 1/b) + P·I(u + 2/b)], at u = (a₁ − 1)/b has P·e^{2πiu/b} = −T (because e^{2πia₁/x} = −e^{2πia/x}); with T(a + 1) = T·P² this is the second relation. The third is the definition.
 
@@ -109,7 +109,7 @@ x = 0.3 − 0.6i and −0.4 − 0.7i, 25 digits.
 
 ## 4. Open items
 
-1. The continuation behind Lemma P54 (a) for j₀ (§0 item 5): a written proof that L_R·j₀ = 1 below the axis. A direct proof is a shift of the line of integration by ib across one pole of the kernel.
+1. The continuation behind Lemma P54 (a) for j₀ (§0 item 5): a written proof that L_R·j₀ = 1 below the axis. A direct proof is a shift of the line of integration by ib across one pole of the kernel. (Done: Lemma P56 of v88.)
 2. The same theorem for a general member y, and for y = q (v86, where it is numerical and holds for means over a direction and its inverse).
 3. An independent check, with other code for J(·; −1) and I below the axis.
 

@@ -5290,13 +5290,13 @@ This is the right side of Theorem Y of v34 at y = −q^{1/2}, where the factor �
 
 Let L_R·y = y(a) − (z/Q)·y(a + x) − R·(z/Q²)·y(a + 2x). The equation of the pair at the nome R, which is (E_{Q,R}), reads L_R·F = 1 in the variable a.
 
-**Lemma P54 ((a) for i₀, i₁, (b), (c): proved, given Proposition Q (i) of v30; (a) for j₀: proved above the axis, verified below).**
+**Lemma P54 ((a) for i₀, i₁, (b), (c): proved, given Proposition Q (i) of v30; (a) for j₀: proved above the axis here, and below the axis by Lemma P56 of v88).**
 
 - (a) L_R·j₀ = 1 and L_R·i₀ = L_R·i₁ = 0.
 - (b) j₀(a + 1) + i₀(a + 1) = j₀(a),  −T·i₀(a + 1) + i₁(a + 1) = i₀(a),  −(T/P)·i₀(a + 1) = i₁(a).
 - (c) If g is meromorphic on ℂ∖{0} and solves (E_{P²,P}), then Φ♮[g] has period 1 in a and solves L_R·Φ♮[g] = 1. If n solves (E_{P²,P}) without the 1, then 𝒦♮[n] has period 1 and L_R·𝒦♮[n] = 0.
 
-*Proof.* (a) Proposition Q (i) and Lemma P49 (a) of v83 say that c_a·I((a−1)/b) and c_a·I(a/b), c_a = const·e^{−πia}, satisfy y(a) = (z/Q)y(a + x) + (z/Q²)y(a + 2x) for all a. With c_{a+x} = R·c_a this is I((a−1)/b) = (z/R)·I((a−1+x)/b) + (z/Q)·I((a−1+2x)/b), and the same for I(a/b). Replace a by a₁ = a + x/2, which replaces z by z/R: I((a₁−1)/b) = (z/Q)·I((a₁−1+x)/b) + R·(z/Q²)·I((a₁−1+2x)/b). T does not change under a → a + x. So L_R·i₀ = L_R·i₁ = 0. For j₀: above the axis, Theorem Y′ writes j₀ as 𝔉(z, −q^{1/2}; q) plus a combination of i₀, i₁ with coefficients that do not change under a → a + x, and 𝔉(z) = 1 + zq𝔉(zq) + zq^{3/2}𝔉(zq²) is L_R·𝔉 = 1 (q = 1/Q, q^{1/2} = 1/R). Below the axis: see §0 item 5.
+*Proof.* (a) Proposition Q (i) and Lemma P49 (a) of v83 say that c_a·I((a−1)/b) and c_a·I(a/b), c_a = const·e^{−πia}, satisfy y(a) = (z/Q)y(a + x) + (z/Q²)y(a + 2x) for all a. With c_{a+x} = R·c_a this is I((a−1)/b) = (z/R)·I((a−1+x)/b) + (z/Q)·I((a−1+2x)/b), and the same for I(a/b). Replace a by a₁ = a + x/2, which replaces z by z/R: I((a₁−1)/b) = (z/Q)·I((a₁−1+x)/b) + R·(z/Q²)·I((a₁−1+2x)/b). T does not change under a → a + x. So L_R·i₀ = L_R·i₁ = 0. For j₀: above the axis, Theorem Y′ writes j₀ as 𝔉(z, −q^{1/2}; q) plus a combination of i₀, i₁ with coefficients that do not change under a → a + x, and 𝔉(z) = 1 + zq𝔉(zq) + zq^{3/2}𝔉(zq²) is L_R·𝔉 = 1 (q = 1/Q, q^{1/2} = 1/R). Below the axis: Lemma P56 of `addendum-v88.md`, by a shift of the line of integration by i·b across the kernel pole s₀ (when this addendum was written the relation was only verified there; §0 item 5).
 
 (b) The integrands of J(v; −1) and J(v + 1/b; −1) differ by the factor e^{2πs/b}, and 1/(1 − e^{2πs/b}) − e^{2πs/b}/(1 − e^{2πs/b}) = 1; the line of Theorem 38 does not depend on a. So J(v; −1) − J(v + 1/b; −1) = I(v), which at v = a₁/b is the first relation. The recursion (B1) of v12, I(u) = P·e^{2πiu/b}·[I(u + 1/b) + P·I(u + 2/b)], at u = (a₁ − 1)/b has P·e^{2πiu/b} = −T (because e^{2πia₁/x} = −e^{2πia/x}); with T(a + 1) = T·P² this is the second relation. The third is the definition.
 

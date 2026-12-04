@@ -35,9 +35,9 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 37 (v55) | proved | 24 | — |
 | Proposition M (v24) | proved, given | 18 | — |
 | Theorem 38 (v56) | proved | 14 | — |
+| Proposition M (v35) | proved | 12 | — |
 | Theorem 64 (v73) | proved, given | 11 | Theorem 20 (v30), Proposition Q (v30) |
 | Theorem 17 (v24) | proved, given | 10 | — |
-| Proposition M (v35) | proved | 10 | — |
 | Theorem 98 (v95) | proved, given | 10 | — |
 | Theorem 16 (v24) | proved, given | 9 | Proposition M (v24) |
 | Lemma P71 (v94) | proved | 9 | — |
@@ -51,6 +51,7 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Lemma B (v19) | proved | 5 | — |
 | Theorem 28 (v36) | proved, given | 5 | Theorem 16 (v24), Theorem 17 (v24) |
 | Theorem 66 (v73) | proved | 5 | — |
+| Lemma P56 (v88) | proved, given | 5 | Proposition M (v35) |
 | Theorem 89 (v88) | proved, given | 5 | Proposition Q (v30), Proposition M (v35), Theorem 64 (v73) |
 | Theorem 99 (v95) | proved, given | 5 | Theorem 98 (v95) |
 | Theorem 122 (v118) | proved, given | 5 | Theorem 120 (v110), Lemma L (v19) |
@@ -58,7 +59,6 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 103 (v96) | proved, given | 4 | Theorem 102 (v96), Theorem 99 (v95) |
 | Theorem 123 (v120) | proved, given | 4 | Theorem 120 (v110), Lemma B (v19), Lemma L (v19) |
 | Theorem 53 (v67) | proved, given | 3 | Theorem 20 (v30), Theorem 37 (v55), Theorem 38 (v56) |
-| Lemma P56 (v88) | proved, given | 3 | Proposition M (v35) |
 | Theorem 108 (v99) | proved, given | 3 | — |
 
 ## 3. The numbered theorems
@@ -1023,7 +1023,7 @@ Check: **not yet checked**; stress-test note; 1 later remark. In the consolidate
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Theorem 88 | proved, given | proved, given Theorems 50, 80 and Lemma P54 (a) for j₀ | Theorem 50 (v65), Theorem 80 (v82), Lemma P54 (v87) | a note at the top of v87 |
-| Lemma P54 | proved, given | (a) for i₀, i₁, (b), (c): proved, given Proposition Q (i) of v30; (a) for j₀: proved above the axis, verified below | Proposition Q (v30) |  |
+| Lemma P54 | proved, given | (a) for i₀, i₁, (b), (c): proved, given Proposition Q (i) of v30; (a) for j₀: proved above the axis here, and below the axis by Lemma P56 of v88 | Proposition Q (v30), Lemma P56 (v88) | a note at the top of v87 |
 | Lemma P55 | proved, given | proved, given M·V₊(P) = ρ₊·V₊(R) of v67 |  |  |
 
 ### v88. addendum v88 (every member of the family below the axis: the formula of Theorem Y with q-Borel sums on both sides; the relation of the kernel integral below the axis; the turn of the line)
