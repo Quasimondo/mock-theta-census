@@ -1,0 +1,19 @@
+1. lambda_0 = (3 - sqrt 5)/4 = 0.190983005625
+   characteristic polynomial x^2 - (3/2) x + 1/4 at lambda_0: -5.74e-42   ok
+   min over 20000 directions of (form - lambda_0) on the unit circle: 7.4e-10   ok
+   the same with lambda_0 rounded up to three decimals: -1.7e-5 (negative: that constant is not a lower bound)   ok
+2. pi^2/(3s) = 7.35636878, gamma = 0.0427050983, exponent outside: 0.683697173   ok
+3. representations r^2 + s^2 = n with r, s >= 0
+   n <= 40000: the largest number is 16; cases above sqrt(n) + 1: 0   ok
+4. the sum outside the disc
+   rho = 0.2: sum = exp(E/rho) * 90.1688;  rho * that factor = 18.0338;  rho log(sum) = 1.584034
+   rho = 0.1: sum = exp(E/rho) * 187.279;  rho * that factor = 18.7279;  rho log(sum) = 1.206957
+   rho = 0.05: sum = exp(E/rho) * 375.992;  rho * that factor = 18.7996;  rho log(sum) = 0.9801756
+   rho = 0.025: sum = exp(E/rho) * 750.362;  rho * that factor = 18.7591;  rho log(sum) = 0.8492111
+   rho * factor stays bounded: the sum is of the size rho^-1 exp(E/rho), within the proved bound C rho^-2 exp(E/rho); (pi/4)/gamma = 18.391   ok
+5. the one-dimensional tail of Step 5
+   rho = 0.2: sum_{l >= L} exp(-c (l^2 - L^2)) = 1.0694794 <= 1/(1 - exp(-2cL)) = 1.0733512
+   rho = 0.05: sum_{l >= L} exp(-c (l^2 - L^2)) = 1.0723527 <= 1/(1 - exp(-2cL)) = 1.0733512
+   rho = 0.0125: sum_{l >= L} exp(-c (l^2 - L^2)) = 1.0730996 <= 1/(1 - exp(-2cL)) = 1.0733512
+   ok
+ALL CHECKS PASS

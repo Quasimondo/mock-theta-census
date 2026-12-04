@@ -755,7 +755,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - General k (proved computation): with c_i = sum_{r<=i}(2n_r + chi_r): e_0 = sum(n_i^2 + (chi_i - 1)n_i), binomials [(c_{i-1} + c_{i+1} + chi_i - chi_{i+1})/2; c_i], c_{k-1} = s + kappa: fermionic form of a finitized character of M(k,k+1) (interpretation, from memory); k = 3 = Ising = free fermion.
 - Meaning: the structure of k = 2 (collapse, determinant +-1, characters of M(5,2k+3) with second index (2k+3-alpha)/2, missing relation for the remainder) is a feature of the family; k = 3 gives no way around (dagger).
 - NOT DONE: proofs of M26 (a)-(c) (method of Theorems 112, 115 should apply); remainders C* of k = 3; middle components as single sums; kernels for k >= 4; a proof of the rank statement for all k (difference equation of the kernels in the lattice variable).
-- Next free numbers: addendum v126, Theorem 126, Lemma P104, Observation M27, Corollary 15.
+
+**Addendum v126 (4 Dec 2026, evening, Claude Fable 5.2): a third audit by ChatGPT, of v121-v124.** `docs/addendum-v126.md`, `psi_star/v126/tail.py`. No new statements.
+
+- Theorem 124 Step 3 repaired IN THE TEXT of v121: the form a^2 - ab + b^2/2 has smaller eigenvalue lambda_0 = (3 - sqrt 5)/4 = 0.190983 (the text had it rounded upwards); Lambda <= pi^2/(3s) - gamma(a^2 + b^2), gamma = lambda_0 s/2. Pairs with a, b <= 12.51: C/rho^2 of them, (I). Other pairs: n = r^2 + s^2 > 12.5^2/rho^2, at most sqrt(n) + 1 pairs per n, sum <= C rho^-2 exp(0.6837/rho). The far sum is NOT bounded (true size rho^-1 e^{0.6837/rho}); only o(Z) is needed.
+- Step 5: tail beyond a = 6 written out (sum_{l>=L} e^{-c l^2} <= e^{-c L^2}/(1 - e^{-2cL})).
+- Corollary 14: remark on scope added (mock modular = depth one, as in the Lemma of v28; higher depth not excluded).
+- Fourth rounding slip of the same kind found by the audits; texts written before the rounding rule of v123.
+- Next free numbers: addendum v127, Theorem 126, Lemma P104, Observation M27, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
