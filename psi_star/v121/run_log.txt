@@ -1,0 +1,44 @@
+1. the note: c_{r+1}/c_r = p0^{2r+2}/(1 + p0^{2r+3}); |c_{r+1}/c_r| <= 1/sqrt 2 while (2r+3)|t| cos(eps)/2 <= pi/2
+   arg x = 26.565 deg, |t| = 0.05: identity 4.35e-62; largest ratio for r <= 33: 0.4974225 (1/sqrt 2 = 0.70710678); largest ratio for r <= 132: 0.497422
+   arg x = 10.000 deg, |t| = 0.05: identity 8.7e-62; largest ratio for r <= 30: 0.59203481 (1/sqrt 2 = 0.70710678); largest ratio for r <= 120: 1.39296
+   arg x =  3.000 deg, |t| = 0.02: identity 1.1e-61; largest ratio for r <= 77: 0.6706237 (1/sqrt 2 = 0.70710678); largest ratio for r <= 308: 5.59499
+   arg x =  1.000 deg, |t| = 0.02: identity 1.23e-61; largest ratio for r <= 77: 0.690382 (1/sqrt 2 = 0.70710678); largest ratio for r <= 308: 17.5166
+2. Theorem 124 on the ray arg x = arctan(1/2): G(e)/(A_e exp(-i Cl2/t)) - 1; the parts r < 6, 6 <= r <= 0.4/|t|, r > 0.4/|t| over |A_e| exp(Cl2 cos/|t|)
+   |t| =   0.2, e = +1: |G/pred - 1| =   0.08942;  head 1.01944, middle 0.0, bulk 0.00215;  |t| log|bulk| = -0.2985
+   |t| =   0.2, e = -1: |G/pred - 1| =    0.1388;  head 1.09609, middle 0.0, bulk 0.0038;  |t| log|bulk| = -0.2695
+   |t| =   0.1, e = +1: |G/pred - 1| =   0.04423;  head 1.01842, middle 0.0, bulk 0.00603;  |t| log|bulk| = 0.4076
+   |t| =   0.1, e = -1: |G/pred - 1| =   0.06779;  head 1.05685, middle 0.0, bulk 0.00801;  |t| log|bulk| = 0.3937
+   |t| =  0.05, e = +1: |G/pred - 1| =    0.0217;  head 1.01715, middle 0.0093, bulk 0.00056;  |t| log|bulk| = 0.5389
+   |t| =  0.05, e = -1: |G/pred - 1| =   0.03302;  head 1.03656, middle 0.0117, bulk 0.00107;  |t| log|bulk| = 0.5499
+   |t| = 0.025, e = +1: |G/pred - 1| =   0.01071;  head 1.01641, middle 0.0124, bulk 1.0e-6;  |t| log|bulk| = 0.5652
+   |t| = 0.025, e = -1: |G/pred - 1| =   0.01625;  head 1.02619, middle 0.0133, bulk 1.95e-6;  |t| log|bulk| = 0.5712
+   A_+ = (0.85684763 - 0.71367765j), A_- = (0.014041569 - 0.72989146j); Cl2 cos(eps) = 0.907791
+3. Lemma P102 (ii) on the same ray: for c = -r/2, 0 <= r <= 0.4/|t|
+   the determinant E(Y)E(q^(1/2)Y) - O(Y)O(q^(1/2)Y) - 1 at q = (0.3 + 0.4j), Y = (0.7 - 0.2j): 2.61e-61
+   the determinant E(Y)E(q^(1/2)Y) - O(Y)O(q^(1/2)Y) - 1 at q = (-0.5 + 0.1j), Y = (0.2 + 1.1j): 1.58e-61
+   |t| =   0.1: sup |N_c| e^(-Cl2 cos/|t|) = 1.08136; sup |M_c| e^((Cl2 - 0.0371) cos/|t|) = 0.9632; sup |a_(-r-1)| e^(-Cl2 cos/|t|) = 0.764633; the inversion A = E2 M - O1 N, B = E1 N - O2 M: 0.0
+   |t| =  0.05: sup |N_c| e^(-Cl2 cos/|t|) = 1.0779; sup |M_c| e^((Cl2 - 0.0371) cos/|t|) = 0.8665; sup |a_(-r-1)| e^(-Cl2 cos/|t|) = 0.762193; the inversion A = E2 M - O1 N, B = E1 N - O2 M: 0.0
+   |t| = 0.025: sup |N_c| e^(-Cl2 cos/|t|) = 1.07622; sup |M_c| e^((Cl2 - 0.0371) cos/|t|) = 0.6974; sup |a_(-r-1)| e^(-Cl2 cos/|t|) = 0.761004; the inversion A = E2 M - O1 N, B = E1 N - O2 M: 0.0
+4. the inequality (I) at tan(eps) = 1/2: Lambda(a, b) = -(sin/2)(a^2 - ab + b^2/2) + g2(a) + g1(b)
+   g1(3), g2(3) by quadrature of -log|1 -+ e^(-u t^)|: 0.928906, -0.595036; closed forms: 0.928869, -0.595036
+   grid step 0.002, 0.4 <= a <= 12.9, 0 <= b <= 12.5: largest value 0.81140 at (a, b) = (0.400, 1.128); upper bound over all cells 0.81669; outside the square Lambda <= 0.684; Cl2 cos(eps) = 0.90779
+5. the radial ray arg x = 90 deg: |t| log|G(e)| and |t| log|G'(e)| (the bounds of Lemma P102 (iii) are pi^2/6 = 1.6449 and 11 pi^2/60 = 1.8094)
+   the maximum of -b^2/4 + pi^2/6 - Li2(e^-b): 0.986960440108936 at b = 0.96242365; pi^2/10 = 0.986960440108936
+   |t| =   0.2:  e = +1: G 0.11554, G' 1.0057;  e = -1: G 0.064869, G' 1.1278;
+   |t| =   0.1:  e = +1: G -0.094066, G' 0.83283;  e = -1: G -0.01416, G' 0.98723;
+   |t| =  0.05:  e = +1: G 0.0075954, G' 0.72759;  e = -1: G 0.017915, G' 0.90004;
+6. sup of Lambda over a >= 0.4 (bulk) and over a >= 0 on other rays (grid step 0.01); the bound by absolute values needs the first below Cl2 cos(eps)
+   arg x =  2.000 deg: Cl2 cos = 1.0143; sup over a >= 0.4: 1.6228 at (4.12, 1.13); sup over a >= 0: 1.6228; (pi^2/6) sin = 0.0574  ->  does not work
+   arg x =  5.000 deg: Cl2 cos = 1.0111; sup over a >= 0.4: 1.0696 at (4.00, 1.27); sup over a >= 0: 1.0696; (pi^2/6) sin = 0.1434  ->  does not work
+   arg x = 10.000 deg: Cl2 cos = 0.9995; sup over a >= 0.4: 0.7692 at (0.40, 1.08); sup over a >= 0: 1.0140; (pi^2/6) sin = 0.2856  ->  works
+   arg x = 15.000 deg: Cl2 cos = 0.9804; sup over a >= 0.4: 0.7829 at (0.40, 1.10); sup over a >= 0: 1.0128; (pi^2/6) sin = 0.4257  ->  works
+   arg x = 20.000 deg: Cl2 cos = 0.9537; sup over a >= 0.4: 0.7958 at (0.40, 1.11); sup over a >= 0: 1.0112; (pi^2/6) sin = 0.5626  ->  works
+   arg x = 26.565 deg: Cl2 cos = 0.9078; sup over a >= 0.4: 0.8114 at (0.40, 1.13); sup over a >= 0: 1.0086; (pi^2/6) sin = 0.7356  ->  works
+   arg x = 35.000 deg: Cl2 cos = 0.8314; sup over a >= 0.4: 0.8290 at (0.40, 1.14); sup over a >= 0: 1.0048; (pi^2/6) sin = 0.9435  ->  does not work
+7. G'(e) = -e(1 - p) sum_n (-e p)^n (p; p^2)_n a_n on the ray arg x = arctan(1/2), and the theta part G - G'
+   sup_a of the profile of the terms of alpha_+ (= beta_-): 0.2585; of alpha_- (= beta_+): 1.4953; largest step of the grid values 1.9e-02; (pi^2/12) sin(eps) = 0.3678; so the theta part has exponent at most 0.6263 (e = +1) and 0.6263 (e = -1)
+   |t| =  0.1, e = +1: |G'/pred - 1| = 0.05998;  G - G' against alpha H(e) + beta H(e/p): 4.01e-57;  |t| log|G - G'| = 0.5083
+   |t| =  0.1, e = -1: |G'/pred - 1| = 0.1173;  G - G' against alpha H(e) + beta H(e/p): 2.68e-57;  |t| log|G - G'| = 0.576
+   |t| = 0.05, e = +1: |G'/pred - 1| = 0.02167;  G - G' against alpha H(e) + beta H(e/p): 4.16e-52;  |t| log|G - G'| = 0.4029
+   |t| = 0.05, e = -1: |G'/pred - 1| = 0.03307;  G - G' against alpha H(e) + beta H(e/p): 6.39e-52;  |t| log|G - G'| = 0.4346
+ALL CHECKS PASS

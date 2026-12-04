@@ -4,6 +4,8 @@ Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann
 
 **Independent check** (Claude Opus, 4 Dec 2026, `psi_star/v120/check_v115_120.py`, one script for v115–v120, own code from the text; nothing from the scripts there). Corollary 13 (iii) for n = 0, −1 at ε = 0.3 (60 digits, |x| = 0.0045 … 0.012, fit A/|t| + B·log|t| + C): A = 0.96939 and 0.96976 for log|ω₀(p^{n+1})| against Cl₂(π/3)·cos ε = 0.96961; the ratio ω₀(p^{n+1})/ω₀(−p^{n+1}) is (1 − si)/(1 + si) to 10⁻³⁰ at the smallest |t|. Not checked: Theorem 123 itself (Laplace's method on the integral of Theorem 120, read only in outline), the constants κ and e^{iπ(n+1)/6}.
 
+**Later remark** (4 Dec 2026, `docs/addendum-v121.md`). §3 is carried out on the ray arg x = arctan ½ (Theorem 124), and that ray is enough for Corollary 11 of v115 (Lemma P101, Corollary 14). In the proof of Corollary 13 the determinant of the system for A_c, B_c is exactly 1 (Lemma P102 (iv) there).
+
 Labels: **proved, given …** (complete once the named results are granted; nobody else has checked it), **verified** (numerics), **interpretation**.
 
 Notation of v118: Im x > 0, ε = arg x, τ = tan ε, t = −2πix, 1/t = i·e^{−iε}/|t|, b = √x, Q = e^{−t}, Q̃ = e^{−4π²/t}; A_c = W(i·Q^c), B_c = W(−i·Q^c); Ẽ, Õ the even and odd parts of ω(·; Q̃); Ỹ_c = −i·e^{2πic}·Q̃^{1/4}; M_c = A_c·Ẽ(Ỹ_c) + B_c·Õ(Ỹ_c); κ = 2^{1/2}3^{−1/4}; Cl₂ = Cl₂(π/3); Φ_b, Λ = log Φ_b; V(v) = −v²/4 − Li₂(−e^{v}); H_τ = −Im V + τ·Re V; E₀(v) = Φ_b(v)·e^{−v²/(4t)}·e^{cv}, the integrand of Theorem 122 in the variable there called w. New: N_c = B_c·Ẽ(Q̃^{1/2}Ỹ_c) + A_c·Õ(Q̃^{1/2}Ỹ_c); ξ(v)² = e^{−2πi(v+iπ)/t}; χ = 1/(1 + ξ²); v_± = ±2πi/3.

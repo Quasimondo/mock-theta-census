@@ -695,7 +695,20 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Numerics: the identity to 27–30 digits at three points; N_c against the formula 0.14 % (c = 0), 0.23 % (c = ½) at |t| = 0.02.
 - Pitfall: a reference integral over the line Im v = −π must not be cut at Re v = −12 (not decayed there); compare with the series side.
 - NOT DONE: (R2), i.e. terms with |n| ~ 1/|t| in G(ε) = Σ ε^r c_r a_{−r−1} and G′(ε) (needs Theorem 123 uniform in c up to 1/|t|: the saddle then moves with ct; or a bound for the bulk). S_± is the easier case (first terms a convergent geometric series). Range arg x > arctan ½; radial directions; cusps k = 4, 6.
-- Next free numbers: addendum v121, Theorem 124, Lemma P101, Observation M25, Corollary 14.
+
+**Addendum v121 (4 Dec 2026, Claude Fable 5.2): (R2) on one ray; one ray is enough; Corollary 11 of v115 with a proof.** `docs/addendum-v121.md`, `psi_star/v121/` (`ray.py`, `spiral.py`). In `docs/blr-components-theorems-v1.md`, Part 7.
+
+- Seventh note by ChatGPT (ratio c_{r+1}/c_r = p0^{2r+2}/(1+p0^{2r+3}); resonance; |ratio| <= 2^{-1/2} while arg p0^{2r+3} <= pi/2; plan in three regions): all correct; the bound is used.
+- P101 (Phragmén–Lindelöf): modular growth + |f| <= C|x|^{-B}e^{K/|t|} on arg x = 90° ⇒ limsup |t| log|f| <= K sin(eps) on every ray. Proof: zeta = 1/t, g = f zeta^{-B} exp(-(K - i mu) zeta), mu = (4 pi D - K) tan(eps0), sector 0 <= arg zeta <= pi/2 - eps0, then eps0 -> 0. USE THIS instead of rays near the tangent whenever a radial bound is available.
+- P102: (i) |finite or infinite products| against exp(-g1/|t|), exp(-g2/|t|), g1(b) = -∫_0^b log|1 - e^{-u t^}|, g2 with +, t^ = t/|t|, error |t|^{-C} (bounded variation). (ii) for REAL c in [-0.2/|t|, 0]: |N_c| <= C e^{Cl2 cos/|t|}, |M_c| <= C|t|^{-1/2}e^{(-Cl2+0.0371)cos/|t|} on the contours of Thms 122, 123 (|e^{cv}| = 1 on the imaginary axis; the line Im v = 2 pi/3 is lower by 2 Cl2). (iii) radius: |G| <= C|t|^{-1}e^{pi^2/(6|t|)}, |G'| <= C|t|^{-2}e^{11 pi^2/(60|t|)} (pi^2/12 from (-p0;Q)_inf, pi^2/10 = max of -b^2/4 + pi^2/6 - Li2(e^{-b})). (iv) determinant of the system (M_c, N_c) -> (A_c, B_c) is exactly 1.
+- Theorem 124 (ray arg x = arctan 1/2): G(e), G'(e) = A_e exp(-i Cl2/t)(1 + o(1)), A_e = (kappa/2)[1/(1 - (e/2)e^{-i pi/6}) - i/(1 + (e/2)e^{-i pi/6})]. Split of sum over r: r < R fixed (Corollary 13 (iii), c_r -> 2^{-r}); R <= r <= 0.4/|t| (P102 (ii) + |c_r| <= 2^{-r/2}); r > 0.4/|t| by absolute values: needs (I): Lambda(a,b) = -(sin/2)(a^2 - ab + b^2/2) + g2(a) + g1(b) <= 0.82 for a >= 0.4 (grid 0.002 with derivative bound: 0.8167; Cl2 cos = 0.9078). G' via G - G' = alpha H(e) + beta H(e/p) (P95) and (I').
+- Corollary 14: S_+, S_-, G'(1), G'(-1) not of modular growth at p = -1.
+- (I), (I') are VERIFIED, NOT PROVED (double precision, scipy spence). Interval arithmetic would settle them.
+- M25: sup of Lambda over a >= 0.4: 1.62 (2°), 1.07 (5°), 0.77 (10°), 0.80 (20°), 0.81 (26.565°), 0.83 (35°). Near the tangent NO bound by absolute values: terms up to e^{2 Cl2/|t|}. Do not try termwise bounds there.
+- Tried and dropped: the sum over r under the integrals of Thms 122/123 (would put script F under the integral): the interchange is not absolutely convergent on horizontal contours for sin^2(eps) < 1/2. With s outside (spiral.py): terms smaller, single peak at 5°, but fails below about 3.7° too; script-F-tilde is about -(1/2) script-H on the odd spiral beyond the peak (Stokes-like); the turning point of the recurrence of script F is y = 2 with action pi^2/12 (not written up).
+- On the radius at p = -1, G(±1) do NOT grow like G'(±1): |t| log|G| ≈ 0 (M22 (iii) is about G').
+- NOT DONE: proofs of (I), (I'); O(|t|) error; other rays/cusps (M22); (†).
+- Next free numbers: addendum v122, Theorem 125, Lemma P103, Observation M26, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
