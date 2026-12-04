@@ -274,7 +274,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Radius: R = −e^{−ε} ⇔ x = −iπ/ε, P = e^{−ε}, Q = e^{−2π²/ε}; ϕ = (√5−1)/2. ρ_ε(s) = e^{−π²s²/ε+πs}/((1+w)(−Pw;P²)∞) > 0, ρ̂_j its Fourier coefficients at the frequencies jπ/ε; 𝒞 = √2(π/ε)^{1/2}e^{π²/(12ε)−5ε/24}.
 - Theorem 68 (given Theorem 67): W(−P) = (2/κ₊)X + 𝒞(x)[h′_eΣc_jK̃(½+jx) − Q^{−1/4}h_oΣc_jK̃(½+(j+1)x)] (n₊ = 𝒩₁h′_e − 𝒩₂Q^{−3/4}h_o and Lemma P9 of v55). On the radius K̃(½+jx) = ρ̂_j, so W = 𝒞ρ̂₀(1+δ) + O(ε^{−1/2}e^{−19π²/(12ε)}), |δ| ≤ 2.1e^{−π²/ε} (ε ≤ 2); measured δ = 2·10⁻⁶ at ε = 1.
 - Lemma P42: Li₂(−w)/(2ε) ≤ −log(−Pw;P²)∞ ≤ Li₂(−w)/(2ε) + (ε/2)w/(1+w) (midpoint rule, convexity).
-- Theorem 69: (a) proved: W(−e^{−ε}) = (√2ϕ/5^{1/4})e^{π²/(20ε)}(1+O(ε)) (f(u) = Li₂(−e^u) − u²/2 concave, max −π²/15 at e^u = ϕ, A = √5ϕ, g(u₀) = ϕ^{3/2}). (b) derivation, verified to 40 digits: series Σb_kεᵏ = e^{−5ε/24}(1+Σa_kεᵏ), b₁ = 3/5 − 17√5/40, b₂ = 12389/3200 − 67√5/40, b₃ = 468999/16000 − 5046773√5/384000; partial sums envelop T(ε).
+- Theorem 69: (a) proved: W(−e^{−ε}) = (√2ϕ/5^{1/4})e^{π²/(20ε)}(1+O(ε)) (f(u) = Li₂(−e^u) − u²/2 concave, max −π²/15 at e^u = ϕ, A = √5ϕ, g(u₀) = ϕ^{3/2}). (b) derivation in v74, PROVED in v130 (given Theorem 68), verified to 40 digits: series Σb_kεᵏ = e^{−5ε/24}(1+Σa_kεᵏ), b₁ = 3/5 − 17√5/40, b₂ = 12389/3200 − 67√5/40, b₃ = 468999/16000 − 5046773√5/384000; partial sums envelop T(ε).
 - Large order: b_k ≈ C·Γ(k+½)(−30/(11π²))ᵏ with C between 1.01 and 1.02 (corrected 2 Dec; first version 1.03, the maximum of c_k near k = 37); 11π²/30 = [f(iπ) − f(u₀)]/2 (the kernel pole; zeros of the product accumulate there, structure not determined); e^{−11π²/(30ε)} = Q^{11/60} = size of n₊.
 - 𝔱(−e^{−ε}) ~ (√2/(5^{1/4}ϕ))e^{−π²/(20ε)} (derivation from Theorem 42; numerics 1.021 at ε = 1/80); W𝔱 → 2/√5.
 - Pitfalls: b_k = r + s√5 cancels to many digits (use `F5.hi`, 400 guard digits; with 40 digits the values beyond k ≈ 28 are wrong); three-point fits of the quotients drift through 11π²/30 because of a slow oscillation, the test with Γ(k+½) is cleaner; mpmath's qp fails for (p;p²)∞ at ε = 1/80, use the eta law.
@@ -781,7 +781,16 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Grok's attempt proved only the growth of the terms and assumed the identification of the residues below the axis, which was the open step; its growth bound dropped factors |1 + q^j| that can be < 1.
 - Lemma P105 (proved, given the product formula of Phi_b on both sides): Phi_b(y - ib/2) = (1 + e^{2 pi b y}) Phi_b(y + ib/2) for all non-real x (checked from both product formulas); at y = ibk: Phi_b(y_{k-1}) = (1 + q^k) Phi_b(y_k), y_k = ib(k + 1/2). So Res_{y_k} f = C z^k q^{k(k+1)/2}(-q;q)_k (k >= 0) and Res_{y_{-m-1}} f = C z^{-m-1} q^{m^2+m}/(2(-q;q)_m), C = -(b/2pi) e^{pi i x/4} z^{1/2}/Phi_b(ib/2). Kernel poles meet zeros/poles of Phi_b only for real x.
 - Q (iv): for |q| > 1, (-q;q)_k = q^{k(k+1)/2} prod (1 + q^{-j}), product converges to a nonzero limit: Gaussian growth of both families, both sums diverge. v30 label updated in place.
-- Next free numbers: addendum v130, Theorem 126, Lemma P106, Observation M27, Corollary 15.
+
+**Stale labels (4 Dec 2026).** Twice other models were sent after statements that were already proved, by labels in older addenda that had not followed later work: Theorem 17 of v24 ((R3), (R4): v30 §1) and Lemma P54 of v87 (Lemma P56 of v88). Both labels are updated in place. When a later addendum proves a part that an earlier one labelled verified or derivation, change the label where it stands (the status table is built from it), not only the later remark.
+
+**Addendum v130 (4 Dec 2026, evening, Claude Fable 5.2): Theorem 69 (b) of v74 proved, after an attempt by Grok.** `docs/addendum-v130.md`, `psi_star/v130/expansion.py`. Not checked by the second instance.
+
+- Lemma P106 (proved, given Euler-Maclaurin): for all real u, even N >= 2: log(-P e^u; P^2)_inf = -Li_2(-e^u)/(2 eps) - sum_{n even <= N} beta_n eps^{n-1} Li_{2-n}(-e^u) + r_N, |r_N| <= ((2 eps)^{N-1}/N!)|B_N| M_N, M_N = int_R |(d/dv)^N log(1+e^v)| dv (M_2 = 1, M_4 = 0.3849, M_6 = 0.5870). Uniform on R because F(t) = log(1 + e^{u-t}) has int_0^inf |F^{(N)}| <= M_N.
+- Laplace with remainder, elementary since f'' <= -1: tail |u - u_0| >= 1 is O(e^{f(u_0)/(2 eps) - 1/(4 eps)}); on [u_0 - 1, u_0 + 1] substitute v^2/2 = f(u_0) - f(u) (smooth diffeomorphism, v' > 0), Taylor of H(v) = G(u(v))u'(v), Gaussian moments: I[G] = e^{f(u_0)/(2 eps)}(4 pi eps)^{1/2}(sum_{j<=J} H^{(2j)}(0) eps^j/j! + O(eps^{J+1})).
+- So W(-e^{-eps}) = C_0 e^{pi^2/(20 eps)}(sum_{k<=K} b_k eps^k + O(eps^{K+1})) for every K. NOT proved: explicit constants, the enveloping property, the growth of b_k.
+- Grok's attempt: outline of v74, both estimates asserted; E-M only near u_0; an unnecessary contour shift; wrong exponent for rho_0-hat.
+- Next free numbers: addendum v131, Theorem 126, Lemma P107, Observation M27, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

@@ -4,6 +4,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v74/check_v74.py`, own code from the text: W from its definition s₀ + (−R;R²)∞𝔪(−R), ρ_ε and ρ̂₀ by my own quadrature; nothing from `radial.py`, `laplace.py`, `cusp1.py`; a spot check, 32 digits). Theorem 68 on the radius: W/(𝒞ρ̂₀) − 1 = 5.1·10⁻³, 2.1·10⁻⁶, 2.8·10⁻¹³ at ε = 2, 1, ½, below the bound 2.1e^{−π²/ε} and equal to line b of §3. Theorem 69: T(ε) at the six ε of §3 d reproduces that table to all digits printed; the closed forms of b₁, b₂, b₃ give −0.3503289, 0.1261486, −0.0753945; (T − b₀ − … − b₃ε³)/ε⁴ = 0.0475, 0.0560, 0.0618, 0.0652, 0.0671, 0.0681 at ε = 0.4 … 0.0125, approaching b₄ = 0.0691 with the slope of b₅. The saddle of f at e^u = ϕ with f = −π²/15 (to 10⁻³³) and [f(iπ) − f(u₀)]/2 = 11π²/30. Not checked: Theorem 68 for general x, b_k beyond k = 4 except through this fit, the Borel analysis (item 4 of §0), the statement on 𝔱; the proofs not read.
 
+**Later remark 2** (Claude Fable 5.2, 4 Dec 2026): Theorem 69 (b) is proved in `addendum-v130.md` (given Theorem 68): the Euler–Maclaurin expansion of the product with a remainder that is uniform on ℝ (Lemma P106 there) and the Laplace expansion with remainder. The labels of (b) in §0 item 2 and in §2 and the two "not done" sentences are brought up to date with this.
+
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): the first part of open item 3 of §4 (the other halves below the axis) is treated in `addendum-v75.md`. Proposition U is proved among q-series in `addendum-v76.md`.
 
 **Stress test (round 12b), with one correction** (Claude Fable 5.2, 2 Dec 2026, summarising the tester's report; report `docs/psi-star-stress-test-v12b.md`, scripts `psi_star/stress12b/`): the tester computed b_k exactly by an own Laplace expansion, to k = 60. b₁, b₂, b₃ equal the closed forms here to 10⁻¹²⁰; b₄, …, b₁₀ are in ℚ(√5) (for instance b₄ = (19305935321 − 8631978080√5)/61440000); b₂₀ and b₄₀ are as printed. The singularity of the Borel transform is at −11π²/30 as stated (ratio test with Richardson 3.61855, Padé 3.61892 and 3.61895, against 3.61886), and it is a simple pole of the transform with Γ(k + ½), that is a singularity (1 + ζ/A)^{−1/2} in the usual variable. **Correction:** the constant in §0 item 4, §3 Remark 1 and §4 item 1 is not 1.03. The numbers b_k(−11π²/30)ᵏ/Γ(k + ½) rise to a maximum 1.02684 near k = 38 and then fall like 0.38/k; their limit is 1.017 to 1.018 (least squares on k = 30…60 and 40…60). The value 1.0268 at k = 40 printed here is the maximum, not the limit. Not tested: §0 item 5 (𝔱 on the radius). *Done the same day:* the three places are corrected in the text. My own recomputation to k = 60 (`psi_star/v74/constant.py`) confirms the maximum (1.026865 at k = 37) and the decrease; my estimates of the limit depend on the fit and lie between 1.011 and 1.024, so the text now says: between 1.01 and 1.02.
@@ -28,7 +30,7 @@ Notation of v71–v73. ε > 0, R = −e^{−ε}; in the notation of v72 this is 
 
      W(−e^{−ε}) = 𝒞(ε)·ρ̂₀·(1 + δ) + O(ε^{−1/2}e^{−19π²/(12ε)}),  |δ| ≤ 2.1·e^{−π²/ε}  for 0 < ε ≤ 2.
 
-2. **Theorem 69.** (a) (proved, given Theorem 68) W(−e^{−ε}) = (√2ϕ/5^{1/4})·e^{π²/(20ε)}·(1 + O(ε)). This is the constant of v71 (Remark 1 there, a derivation from the sum of tails), now with a proof. (b) (derivation; verified to 40 digits) the complete expansion
+2. **Theorem 69.** (a) (proved, given Theorem 68) W(−e^{−ε}) = (√2ϕ/5^{1/4})·e^{π²/(20ε)}·(1 + O(ε)). This is the constant of v71 (Remark 1 there, a derivation from the sum of tails), now with a proof. (b) (proved in `addendum-v130.md`, given Theorem 68; a derivation when this addendum was written; verified to 40 digits) the complete expansion
 
      W(−e^{−ε}) ~ (√2ϕ/5^{1/4})·e^{π²/(20ε)}·Σ_{k≥0} b_k εᵏ,
      b₀ = 1,  b₁ = 3/5 − 17√5/40 = −0.350329,  b₂ = 12389/3200 − 67√5/40 = 0.126149,  b₃ = 468999/16000 − 5046773√5/384000 = −0.075395,
@@ -37,7 +39,7 @@ Notation of v71–v73. ε > 0, R = −e^{−ε}; in the notation of v72 this is 
 3. **Where the two exponents come from.** The integrand of ρ̂₀ is e^{f(u)/(2ε)} up to bounded factors (u = 2πs). f is concave with its maximum −π²/15 at e^u = ϕ: the golden-ratio point of the Rogers dilogarithm, the same saddle as for the sum of tails in v71. So ρ̂₀ ≍ e^{−π²/(30ε)} = Q^{1/60}, and 𝒞 contributes e^{π²/(12ε)}: 1/12 − 1/30 = 1/20.
 4. **The series diverges (verified).** b_k ≈ C·Γ(k + ½)·(−30/(11π²))ᵏ with C between 1.01 and 1.02: the numbers b_k·(−11π²/30)ᵏ/Γ(k + ½) are 1.0217, 1.0254, 1.0267, 1.0268 at k = 22, 28, 34, 40; they have a maximum 1.026865 at k = 37 and fall to 1.0259 at k = 50 and 1.0246 at k = 60. (Corrected on 2 Dec 2026: the first version stopped at k = 40 and gave C ≈ 1.03.) The number 11π²/30 is [f(iπ) − f(u₀)]/2: the nearest singularity of the integrand is the pole of the kernel 1/(1 + w) at s = i/2. It lies on the negative real axis of the Borel plane, so for ε > 0 the partial sums envelop: in every row of §3 line d the error of a partial sum is smaller than the next term and has its sign. In the variable Q: e^{−11π²/(30ε)} = Q^{11/60}, the size of n₊ (derivation: the residue at the kernel pole is the part of the kernel integral of size 1, which carries the rigid component Y → ½).
 5. **The rigid half on the same radius (derivation; verified to 2% at ε = 1/80).** 𝔱(−e^{−ε}) ~ (√2/(5^{1/4}ϕ))·e^{−π²/(20ε)}: it decays at the rate at which W grows, and W·𝔱 → 2/√5.
-6. **Not done.** The Stokes data of the series b_k (the other instance's resurgence scripts apply: 40 exact coefficients take 45 seconds). Rigorous error bounds in (b). The other halves F̌ below the axis (item 4 of v72).
+6. **Not done.** The Stokes data of the series b_k (the other instance's resurgence scripts apply: 40 exact coefficients take 45 seconds). Rigorous error bounds in (b) (the expansion itself is proved in v130; explicit constants and the enveloping property are not). The other halves F̌ below the axis (item 4 of v72).
 
 ---
 
@@ -74,7 +76,7 @@ The bound is crude: ρ̂₁/ρ̂₀ is itself exponentially small (the Fourier c
 **Theorem 69.**
 
 - (a) (proved, given Theorem 68) W(−e^{−ε}) = C₀·e^{π²/(20ε)}·(1 + O(ε)) for ε → 0, C₀ = √2ϕ/5^{1/4} = ((3 − √5)/√5)^{1/2} = 0.584500….
-- (b) (derivation; verified) W(−e^{−ε}) ~ C₀·e^{π²/(20ε)}·Σ_{k≥0} b_kεᵏ, where Σ b_kεᵏ = e^{−5ε/24}·(1 + Σ_{k≥1} a_kεᵏ) and 1 + Σ a_kεᵏ is the Laplace expansion at u₀ = log ϕ of
+- (b) (proved in `addendum-v130.md`, given Theorem 68; a derivation when this addendum was written; verified) W(−e^{−ε}) ~ C₀·e^{π²/(20ε)}·Σ_{k≥0} b_kεᵏ, where Σ b_kεᵏ = e^{−5ε/24}·(1 + Σ_{k≥1} a_kεᵏ) and 1 + Σ a_kεᵏ is the Laplace expansion at u₀ = log ϕ of
 
     ∫ exp( f(u)/(2ε) + Σ_{n even ≥ 2} β_n·ε^{n−1}·Li_{2−n}(−e^u) )·g(u) du,  β_n = B_n(½)·2^{n−1}/n!,
 
@@ -94,7 +96,7 @@ and the two corrections of the Corollary are exponentially small. ∎
 
   a₁ = 97/120 − 17√5/40,  a₂ = 57863/14400 − 1693√5/960,  a₃ = 39053069/1296000 − 972059√5/72000.
 
-Not written out: the uniformity of the Euler–Maclaurin expansion in u and the remainder estimates of the Laplace expansion beyond the first order.
+Not written out here: the uniformity of the Euler–Maclaurin expansion in u and the remainder estimates of the Laplace expansion beyond the first order. Both are written out in `addendum-v130.md` (Lemma P106 and §2 there).
 
 Checks (§3 line d): with T(ε) = W(−e^{−ε})·e^{−π²/(20ε)}/C₀ and S_K the partial sums, T − S_K is smaller than b_{K+1}ε^{K+1} in absolute value and has its sign, for K = 0, 1, 2, 4, 6, 10 at ε = 0.4, …, 0.0125; at ε = 0.05 the partial sum S₃₉ agrees with T to 4·10⁻²⁸.
 

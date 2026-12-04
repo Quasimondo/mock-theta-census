@@ -1,0 +1,19 @@
+1. Lemma P106: the Euler-Maclaurin remainder, uniformly in u
+   N = 2, eps = 0.2: largest |r_N| = 7.392e-6, bound 0.03333 (M_N = 1.0)   ok
+   N = 2, eps = 0.1: largest |r_N| = 9.218e-7, bound 0.01667 (M_N = 1.0)   ok
+   N = 2, eps = 0.05: largest |r_N| = 1.151e-7, bound 0.008333 (M_N = 1.0)   ok
+   N = 4, eps = 0.2: largest |r_N| = 4.09e-8, bound 3.421e-5 (M_N = 0.384899)   ok
+   N = 4, eps = 0.1: largest |r_N| = 1.269e-9, bound 4.277e-6 (M_N = 0.384899)   ok
+   N = 4, eps = 0.05: largest |r_N| = 3.959e-11, bound 5.346e-7 (M_N = 0.384899)   ok
+   N = 6, eps = 0.2: largest |r_N| = 5.381e-10, bound 1.988e-7 (M_N = 0.586997)   ok
+   N = 6, eps = 0.1: largest |r_N| = 4.124e-12, bound 6.212e-9 (M_N = 0.586997)   ok
+   N = 6, eps = 0.05: largest |r_N| = 3.207e-14, bound 1.941e-10 (M_N = 0.586997)   ok
+2. the expansion of rho_0-hat
+   eps = 0.2: quotient = 0.97422530865503;  (quotient - S_K)/eps^(K+1), K = 0..3: -0.1288735, 0.0656105, -0.0462717, 0.04468719
+   eps = 0.1: quotient = 0.98649883188055;  (quotient - S_K)/eps^(K+1), K = 0..3: -0.1350117, 0.06983876, -0.05026082, 0.04948315
+   eps = 0.05: quotient = 0.99308081039211;  (quotient - S_K)/eps^(K+1), K = 0..3: -0.1383838, 0.0722353, -0.05259084, 0.05236584
+   eps = 0.025: quotient = 0.99649606003456;  (quotient - S_K)/eps^(K+1), K = 0..3: -0.1401576, 0.07351834, -0.05386006, 0.0539628
+   the first three columns tend to a_1, a_2, a_3 = -0.1419956, 0.07486484, -0.05520913; the fourth stays bounded   ok
+3. f(u) <= f(u_0) - (u - u_0)^2/2
+   f(u_0) + pi^2/15 = 0.0; largest value of f(u) - f(u_0) + (u - u_0)^2/2 on -30 <= u <= 30: -6.72e-5   ok
+ALL CHECKS PASS
