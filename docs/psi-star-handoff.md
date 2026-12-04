@@ -653,7 +653,17 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Evaluation trap: complex ball arithmetic (flint acb) blows up over 10³ multiplications (wrapping); take midpoints after each step.
 - Assessed after v115 (item 6 of the later remark in v114): ChatGPT's leads Hao–Xu (Bailey transformation with (−aq;q²)_{n+1}; its β was wrong, and the inner sum for fixed s is known anyway) and Lovejoy–Osburn (mixed mock modular: excluded by Corollary 11). Higher depth is not covered by the Lemma of v28 as written. Bailey pairs remain useful only for proving M21.
 - Open: proof of the law (method of v19, v20 on form (iii) or (v)); a third order analogue of 𝔉(z, y; q) containing G′ or S_± (the pieces ℱ̃(εp^{−s}) are ν, φ, a false theta function); the irregular cusps and the 5/7 of G′(1) at even k; what the volume in S_± means for (†).
-- Next free numbers: addendum v116, Theorem 122, Lemma P97, Observation M23, Corollary 12.
+
+**Addendum v116 (4 Dec 2026, Claude Fable 5.2): where the tetrahedron comes from; first attempt at a proof of M22.** `docs/addendum-v116.md`, `psi_star/v116/` (`blocks.py`, `sums.py`). In `docs/blr-components-theorems-v1.md`, Part 7.
+
+- Mario chose option 1 (prove the growth law). Result: mechanism and exact constants, no proof.
+- P97 (proved): at p = −p₀, p₀ = e^{−t}, Q = e^{−T}, T = 2t: a_n = ½Σ_σ(1 − σi(−1)ⁿ)W(σi p₀^{n+1}), W(Y) = Σ p₀^{s(s+1)/2}Y^s/(Q)_s = ω(YQ^{1/4};Q); G(ε) = Σ_r ε^r c_r a_{−r−1}, c_r = p^{r²+r}/(p³;p²)_r → 2^{−r}.
+- Saddle (derivation): Φ_σ(ℓ) = −ℓ²/4 − σ(iπ/2)ℓ + π²/6 − Li₂(e^ℓ); (1−x)² = −x; x_σ = e^{−σiπ/3}; Φ = σi Cl₂ exactly; Φ″ = −(1+x)/(2(1−x)).
+- M23 (numerical, corrections O(t), halving): W(σi Q^c) = κ e^{−σiπc/3}e^{σiCl₂/T}, κ = 2^{1/2}3^{−1/4}; on rays |α| ≥ 0.9 with σ = −sign α: G(ε), G′(ε) = 𝔄 e^{σiCl₂/T}, 𝔄 = (κ/2)[1/(1 − (ε/2)e^{σiπ/6}) + σi/(1 + (ε/2)e^{σiπ/6})] (for G a convergent geometric series, ratio ½; for G′ the divergent series Σ(2ε)ⁿ… summed as a rational function gives the same 𝔄, as it must since G − G′ is modular).
+- 5/7: interior stationary points on y⁴ − 3y² ± y + 1 = (y ∓ 1)(y³ ± y² − 2y ∓ 1), y = x^{1/2}, z = ±1/y − 1; at y = 2cos(2π/7): V = (5/14)π²/6 (50 digits). Other branches: 3/14, 13/14 mod 1.
+- A PROOF NEEDS: (R1) the W-formula at c = 0, ½ via Theorem 120 (Y = σiQ^{c+1/4}, Ẽ → 1, Õ → 0 for |α| < 1.468) and Laplace as in v19 (bounds for Φ_b in the numerator to be redone); (R2) a bound exp(D cos α/|t|) for the terms r ~ 1/|t| of G: absolute values give exp(D/(|t|cos α)), useless. Missing.
+- Precision trap: G′ on tilted rays at r = 0.0025 needs thousands of bits (terms grow like 2ⁿ before cancelling); v115's 300 bits fail there.
+- Next free numbers: addendum v117, Theorem 122, Lemma P98, Observation M24, Corollary 12.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

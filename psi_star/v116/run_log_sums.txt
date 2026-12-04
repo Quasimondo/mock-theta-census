@@ -1,0 +1,24 @@
+1. G'(eps) against the endpoint term: |quotient - 1| at r = 0.01, 0.005, 0.0025
+   alpha  0.90  eps +1 | 6.523e-03  3.268e-03  1.635e-03
+   alpha  0.90  eps -1 | 1.312e-02  6.542e-03  3.266e-03
+   alpha  1.20  eps +1 | 6.577e-03  3.281e-03  1.639e-03
+   alpha  1.20  eps -1 | 1.319e-02  6.560e-03  3.271e-03
+   alpha  1.40  eps +1 | 6.612e-03  3.290e-03  1.641e-03
+   alpha  1.40  eps -1 | 1.324e-02  6.571e-03  3.273e-03
+   alpha  1.50  eps +1 | 6.629e-03  3.294e-03  1.642e-03
+   alpha  1.50  eps -1 | 1.326e-02  6.576e-03  3.275e-03
+   alpha -1.20  eps +1 | 6.577e-03  3.281e-03  1.639e-03
+   alpha -1.20  eps -1 | 1.319e-02  6.560e-03  3.271e-03
+2. G(eps) against its endpoint term: |quotient - 1| at r = 0.01, 0.005, 0.0025
+   alpha  1.20  eps +1 | 8.563e-03  4.254e-03  2.120e-03
+   alpha  1.20  eps -1 | 1.298e-02  6.438e-03  3.207e-03
+   alpha  1.40  eps +1 | 8.595e-03  4.261e-03  2.122e-03
+   alpha  1.40  eps -1 | 1.302e-02  6.448e-03  3.209e-03
+   alpha  1.50  eps +1 | 8.608e-03  4.265e-03
+   alpha  1.50  eps -1 | 1.303e-02  6.452e-03
+   alpha -1.20  eps +1 | 8.563e-03  4.254e-03  2.120e-03
+   alpha -1.20  eps -1 | 1.298e-02  6.438e-03  3.207e-03
+3. the stationary point on the cubic
+   y^3 + y^2 - 2y - 1 = 5.35e-51;  x = 1.55495813209, z = -0.198062264195
+   V = 0.5874764524457951558830054,  (5/14) pi^2/6 = 0.5874764524457951558830054,  difference 2.99e-51
+ALL CHECKS PASS
