@@ -315,7 +315,7 @@ For Re b > 0 and |Im z| < Re(b + 1/b)/2 let
 
 Proof. (i) Let Ψ denote the exponential of the integral and let Im b² > 0.
 
-- The exponents of Ψ(z − ib/2) and Ψ(z + ib/2) differ by −∫_{ℝ+i0} e^{−2izξ}/(2ξ·sinh(ξ/b)) dξ, which is log(1 + e^{2πbz}) by the classical Fourier integral ∫_{ℝ+i0} e^{−iuσ}/(2σ·sinh πσ) dσ = −log(1 + e^{u}), |Im u| < π. (Both sides of the latter vanish as Re u → −∞ and have the same derivative, by ∫ e^{−iuσ}/sinh(πσ) dσ = −i·tanh(u/2) as a principal value.) The integral is symmetric under b → 1/b, so the same holds with 1/b.
+- The exponents of Ψ(z − ib/2) and Ψ(z + ib/2) differ by −∫_{ℝ+i0} e^{−2izξ}/(2ξ·sinh(ξ/b)) dξ, which is log(1 + e^{2πbz}) by the classical Fourier integral ∫_{ℝ+i0} e^{−iuσ}/(2σ·sinh πσ) dσ = −log(1 + e^{u}), |Im u| < π. (Both sides of the latter vanish as Re u → −∞ and have the same derivative: the principal value of ∫ e^{−iuσ}/sinh(πσ) dσ is −i·tanh(u/2), and the contour ℝ + i0 passes above the pole at 0, which adds −πi times the residue 1/π; so ∫_{ℝ+i0} e^{−iuσ}/sinh(πσ) dσ = −i·(1 + tanh(u/2)), and the derivative of the left side is −(i/2) times this, −e^{u}/(1 + e^{u}).) The integral is symmetric under b → 1/b, so the same holds with 1/b.
 - The product formula satisfies the same two equations (v12 §3), and it has no zero or pole in the strip |Im z| < Re(b + 1/b)/2.
 - So R = Ψ/(product) is analytic and non-vanishing in the strip and invariant under z → z + ib and z → z + i/b wherever both points are in the strip. The strip is higher than Re b, so R extends to an entire function with these two periods. They are independent over ℝ because b² is not real. An entire doubly periodic function is constant, and R → 1 as Re z → −∞ in the strip. So R = 1.
 
@@ -455,7 +455,7 @@ Let ℓ = X + i·Y be
 
 (iii) cos γ > 0 and π ∓ Y ≥ π/2 bound the first term by −(π/2)·cos γ; |X| ≤ max(ln 2, −λ_α) bounds the second.
 
-(iv) Here γ ∈ [−50°, 60°] and α ∈ [−70°, 40°]. For γ ≥ 0 we have |α| ≤ 40° < 66.2°, where −λ_α ≤ ln 2, so κ ≥ (π/2)·cos 60° − ln 2·sin 60° = 0.185. For γ < 0: −λ_α ≤ −λ_{70°} = 0.831 and κ ≥ (π/2)·cos 50° − 0.831·sin 50° = 0.373. ∎
+(iv) Here γ ∈ [−50°, 60°] and α ∈ [−70°, 40°]. For γ ≥ 0 we have |α| ≤ 40° < 66.2°, where −λ_α ≤ ln 2, so κ ≥ (π/2)·cos 60° − ln 2·sin 60° = 0.185. For γ < 0: −λ_α ≤ −λ_{70°} < 0.832 and κ ≥ (π/2)·cos 50° − 0.832·sin 50° > 0.372. ∎
 
 Remarks.
 
@@ -809,7 +809,7 @@ The two valley conditions used above, −2πa < η₁ < −πa, are automatic: t
 
 ### [v19 §5] The growing integrals at z = −1 (proof of the second half of Theorem 6)
 
-a′ = −½: V(w) = −w²/2 + iπw + Li₂(−e^{w}), saddle w₀ = 2πi/3 (W = e^{2πi/3}), V(w₀) = −5π²/12 − i·Cl₂, H_τ(w₀) = Cl₂ − τ·5π²/12 ≥ 0.19 for τ ≤ 0.2.
+a′ = −½: V(w) = −w²/2 + iπw + Li₂(−e^{w}), saddle w₀ = 2πi/3 (W = e^{2πi/3}), V(w₀) = −5π²/12 − i·Cl₂, H_τ(w₀) = Cl₂ − τ·5π²/12 ≥ Cl₂ − π²/12 > 0.19 for τ ≤ 0.2 (Cl₂ = 1.01494, π²/12 = 0.82247; a bound from four terms of the series of Cl₂ is in v124).
 
 **Contour Γ** = Γ₁ ∪ Γ₂ ∪ Γ₃:
 
@@ -821,7 +821,7 @@ a′ = −½: V(w) = −w²/2 + iπw + Li₂(−e^{w}), saddle w₀ = 2πi/3 (W 
 
 - Γ₃: Li₂(−e^{r}) is real and ≤ −π²/12, so Im V = π·r and Re V ≤ −π²/12 − r²/2. Hence H_τ ≤ −π·r.
 - Γ₂: Im V(iη) = −Cl₂(π − η) and Re V(iη) = ¾η² − πη − π²/12 (Re Li₂ on the unit circle is a quadratic). So H_τ(iη) = g(η) := Cl₂(π − η) + τ·(¾η² − πη − π²/12), and g′(η) = f(η) − τ·(π − 3η/2) with f(η) = ln(2cos(η/2)). f is concave with f(0) = ln 2, f(2π/3) = 0, f′(2π/3) = −√3/2. A concave function lies above its chord and below its tangent: f(η) ≥ (ln 2/π)·(π − 3η/2) on [0, 2π/3] and f(η) ≤ −(1/√3)·(3η/2 − π) on [2π/3, π). So for τ ≤ 0.2 < ln 2/π = 0.2206: g′ ≥ 0.0206·(π − 3η/2) below 2π/3 and g′ ≤ −0.377·(3η/2 − π) above, hence g(η) − g(2π/3) ≤ −0.015·(η − 2π/3)².
-- Γ₁: Im Q = ρ²·sin(π/6)·cos(π/6) = 0.433·ρ² and Re Q = −π²/2 − ρ²/4. Further −e^{w} = e^{−ρcos(π/6)}·e^{iρ/2} has modulus < 1 and, for ρ ≤ 2π, argument in [0, π], where Im Li₂ ≥ 0; for ρ ≥ 2π, |Li₂(−e^{w})| ≤ (π²/6)·e^{−2π·cos(π/6)} < 0.01. And |Re Li₂| ≤ π²/6. So Im V ≥ 0.433·ρ² − 0.01, Re V ≤ −π²/3, and H_τ ≤ 0.01 − 0.433·ρ².
+- Γ₁: Im Q = ρ²·sin(π/6)·cos(π/6) = 0.433·ρ² and Re Q = −π²/2 − ρ²/4. Further −e^{w} = e^{−ρcos(π/6)}·e^{iρ/2} has modulus < 1 and, for ρ ≤ 2π, argument in [0, π], where Im Li₂ ≥ 0 (for 0 < r < 1 the function θ ↦ Im Li₂(re^{iθ}) vanishes at 0 and π and has the derivative −log|1 − re^{iθ}|, which is positive up to θ = arccos(r/2) and negative after); for ρ ≥ 2π, |Li₂(−e^{w})| ≤ (π²/6)·e^{−2π·cos(π/6)} < 0.01. And |Re Li₂| ≤ π²/6. So Im V ≥ 0.433·ρ² − 0.01, Re V ≤ −π²/3, and H_τ ≤ 0.01 − 0.433·ρ².
 
 Together with H_τ(w₀) ≥ 0.19 this is (L1) on all of Γ for 0 ≤ τ ≤ 0.2, that is 0 ≤ arg x ≤ 11.3°.
 

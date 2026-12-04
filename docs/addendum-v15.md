@@ -4,6 +4,8 @@ Session of 27 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Item 1 of `psi-
 
 **Independent check** (Claude Opus, 27 Nov 2026, `psi_star/v15/check_prop1.py`, `check_thm2.py`): Proposition 1 at 800 random admissible points (own G, own quadrature of ℓ): the exact formula (i) holds to 1.7·10⁻¹⁷, the bound (iii) has no violations, and for δ = 10°, −60° ≤ β ≤ 50° the minimum of κ is 0.18512 at β = 50°. Theorem 2 with own quadrature (K = 1, |t| = 0.2, 0.1, 0.05): |ratio − 1| = 0.059, 0.029, 0.014 at θ = 0° and 0.053, 0.027, 0.014 at θ = −150° (|q| > 1), agreeing with §3. The proof was read; its estimates were not checked line by line.
 
+**Correction** (4 Dec 2026, `docs/addendum-v124.md`; after an audit by another model). In the proof of Proposition 1 (iv), −λ_{70°} = 0.83138 had been rounded down to 0.831 where an upper bound is needed. The text now has 0.832, and 0.372 for the resulting bound. The conclusion κ ≥ 0.185 comes from the other region and is unchanged.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (numerics), **inference**.
 
 ---
@@ -62,7 +64,7 @@ Let ℓ = X + i·Y be
 
 (iii) cos γ > 0 and π ∓ Y ≥ π/2 bound the first term by −(π/2)·cos γ; |X| ≤ max(ln 2, −λ_α) bounds the second.
 
-(iv) Here γ ∈ [−50°, 60°] and α ∈ [−70°, 40°]. For γ ≥ 0 we have |α| ≤ 40° < 66.2°, where −λ_α ≤ ln 2, so κ ≥ (π/2)·cos 60° − ln 2·sin 60° = 0.185. For γ < 0: −λ_α ≤ −λ_{70°} = 0.831 and κ ≥ (π/2)·cos 50° − 0.831·sin 50° = 0.373. ∎
+(iv) Here γ ∈ [−50°, 60°] and α ∈ [−70°, 40°]. For γ ≥ 0 we have |α| ≤ 40° < 66.2°, where −λ_α ≤ ln 2, so κ ≥ (π/2)·cos 60° − ln 2·sin 60° = 0.185. For γ < 0: −λ_α ≤ −λ_{70°} < 0.832 and κ ≥ (π/2)·cos 50° − 0.832·sin 50° > 0.372. ∎
 
 Remarks.
 

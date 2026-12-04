@@ -4,6 +4,8 @@ Session of 27 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Items 1 and 2 o
 
 **Independent check** (Claude Opus, 27 Nov 2026, `psi_star/v16/check_faddeev.py`, own implementation of Faddeev's integral from the formula in §1): (a) Lemma Φ (i): the integral equals the logarithm of the product formula to 5·10⁻²⁶ … 2·10⁻²⁵ at |x| = 0.2, arg x = ±20° (|q| < 1 and |q| > 1), two values of w each. (b) At real x = 0.0477 the inversion relation holds to 10⁻²⁶ … 10⁻²⁵. (c) An independent Padé–Laplace Borel sum of Φ at t = −0.3i agrees with the value of P·J at real x quoted in §6 to 4.6·10⁻¹⁴, the double-precision limit stated there. Lemmas S, F, D and Theorem 3 were read; their estimates were not checked line by line.
 
+**Correction** (4 Dec 2026, `docs/addendum-v124.md`; after an audit by another model). In the proof of Lemma Φ (i) the derivative of the Fourier integral was justified with the principal value −i·tanh(u/2) alone. On the contour ℝ + i0 the half residue at 0 has to be added, which gives −i·(1 + tanh(u/2)); only with it do the derivatives agree. The text now says so. The Fourier integral itself, the functional equations and the rest of the proof are unchanged.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (numerics), **inference**.
 
 **Later remarks:** `addendum-v26.md` §1 (the proof of analyticity in §4, written in the variable y), §4 (the numerical remark after Lemma F holds near real x only), §5 (the constants, measured).
@@ -37,7 +39,7 @@ For Re b > 0 and |Im z| < Re(b + 1/b)/2 let
 
 Proof. (i) Let Ψ denote the exponential of the integral and let Im b² > 0.
 
-- The exponents of Ψ(z − ib/2) and Ψ(z + ib/2) differ by −∫_{ℝ+i0} e^{−2izξ}/(2ξ·sinh(ξ/b)) dξ, which is log(1 + e^{2πbz}) by the classical Fourier integral ∫_{ℝ+i0} e^{−iuσ}/(2σ·sinh πσ) dσ = −log(1 + e^{u}), |Im u| < π. (Both sides of the latter vanish as Re u → −∞ and have the same derivative, by ∫ e^{−iuσ}/sinh(πσ) dσ = −i·tanh(u/2) as a principal value.) The integral is symmetric under b → 1/b, so the same holds with 1/b.
+- The exponents of Ψ(z − ib/2) and Ψ(z + ib/2) differ by −∫_{ℝ+i0} e^{−2izξ}/(2ξ·sinh(ξ/b)) dξ, which is log(1 + e^{2πbz}) by the classical Fourier integral ∫_{ℝ+i0} e^{−iuσ}/(2σ·sinh πσ) dσ = −log(1 + e^{u}), |Im u| < π. (Both sides of the latter vanish as Re u → −∞ and have the same derivative: the principal value of ∫ e^{−iuσ}/sinh(πσ) dσ is −i·tanh(u/2), and the contour ℝ + i0 passes above the pole at 0, which adds −πi times the residue 1/π; so ∫_{ℝ+i0} e^{−iuσ}/sinh(πσ) dσ = −i·(1 + tanh(u/2)), and the derivative of the left side is −(i/2) times this, −e^{u}/(1 + e^{u}).) The integral is symmetric under b → 1/b, so the same holds with 1/b.
 - The product formula satisfies the same two equations (v12 §3), and it has no zero or pole in the strip |Im z| < Re(b + 1/b)/2.
 - So R = Ψ/(product) is analytic and non-vanishing in the strip and invariant under z → z + ib and z → z + i/b wherever both points are in the strip. The strip is higher than Re b, so R extends to an entire function with these two periods. They are independent over ℝ because b² is not real. An entire doubly periodic function is constant, and R → 1 as Re z → −∞ in the strip. So R = 1.
 

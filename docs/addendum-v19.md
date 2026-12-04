@@ -4,6 +4,8 @@ Session of 27 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). The main gap na
 
 **Independent check** (Claude Opus, 27 Nov 2026, `psi_star/v19/check_thm68.py`, own code without `common.py`): Theorem 8 tested directly against the q-series. ψ₁\* and ψ₀\* summed from their definitions at arg x = 1°, 5°, 10° and |x| = 1/50 … 1/400 (|ψ₁\*| up to 10²⁷), divided by the growing term A·t^{−1/2}·e^{5πi/12}·e^{−S̄/t}·W(p) (for ψ₀\*: −A·e^{iπ/12}·…): (ratio − 1)/t converges to 0.2507 + 0.0320i, i.e. the first correction s̄₁ = 1/4 + i√3/54 of v5, in all three directions, and for ψ₀\* to about −0.084 + 0.032i. Theorem 6 for the growing integral I(−1/(2b)) by direct quadrature with an own Φ_b at arg x = 10°, |x| = 1/6, 1/12, 1/24: (I/asymptotic − 1)/t stays at 0.07 … 0.10 + 0.04 … 0.09i, consistent with O(t) and with the 0.055·|t| of §7 after the factor c·p^{1/8}. The Γ₂ inequality of §5 holds with constant −0.082 (claim −0.015) on a grid of 41 values of τ ∈ [0, 0.2]. The contour estimates themselves were read, not rechecked line by line.
 
+**Later remark** (4 Dec 2026, `docs/addendum-v124.md`; after an audit by another model). Two assertions in §5 that were stated without a reason now have one in the text: Im Li₂(re^{iθ}) ≥ 0 for 0 < r < 1, 0 ≤ θ ≤ π, and H_τ(w₀) > 0.19. Nothing else is changed.
+
 Labels: **proved** (a complete argument is written here or in the addenda cited; nobody else has checked it), **verified** (numerics), **inference**.
 
 **Later remarks:** `addendum-v26.md` §2 (Lemma L holds for |t| ≤ t₁; the integrals with the factor e^{w} on the descent contours at real x), §3 (Theorem 7 holds for 0 ≤ arg x ≤ 60° for every a).
@@ -98,7 +100,7 @@ The two valley conditions used above, −2πa < η₁ < −πa, are automatic: t
 
 ## 5. The growing integrals at z = −1 (proof of the second half of Theorem 6)
 
-a′ = −½: V(w) = −w²/2 + iπw + Li₂(−e^{w}), saddle w₀ = 2πi/3 (W = e^{2πi/3}), V(w₀) = −5π²/12 − i·Cl₂, H_τ(w₀) = Cl₂ − τ·5π²/12 ≥ 0.19 for τ ≤ 0.2.
+a′ = −½: V(w) = −w²/2 + iπw + Li₂(−e^{w}), saddle w₀ = 2πi/3 (W = e^{2πi/3}), V(w₀) = −5π²/12 − i·Cl₂, H_τ(w₀) = Cl₂ − τ·5π²/12 ≥ Cl₂ − π²/12 > 0.19 for τ ≤ 0.2 (Cl₂ = 1.01494, π²/12 = 0.82247; a bound from four terms of the series of Cl₂ is in v124).
 
 **Contour Γ** = Γ₁ ∪ Γ₂ ∪ Γ₃:
 
@@ -110,7 +112,7 @@ a′ = −½: V(w) = −w²/2 + iπw + Li₂(−e^{w}), saddle w₀ = 2πi/3 (W 
 
 - Γ₃: Li₂(−e^{r}) is real and ≤ −π²/12, so Im V = π·r and Re V ≤ −π²/12 − r²/2. Hence H_τ ≤ −π·r.
 - Γ₂: Im V(iη) = −Cl₂(π − η) and Re V(iη) = ¾η² − πη − π²/12 (Re Li₂ on the unit circle is a quadratic). So H_τ(iη) = g(η) := Cl₂(π − η) + τ·(¾η² − πη − π²/12), and g′(η) = f(η) − τ·(π − 3η/2) with f(η) = ln(2cos(η/2)). f is concave with f(0) = ln 2, f(2π/3) = 0, f′(2π/3) = −√3/2. A concave function lies above its chord and below its tangent: f(η) ≥ (ln 2/π)·(π − 3η/2) on [0, 2π/3] and f(η) ≤ −(1/√3)·(3η/2 − π) on [2π/3, π). So for τ ≤ 0.2 < ln 2/π = 0.2206: g′ ≥ 0.0206·(π − 3η/2) below 2π/3 and g′ ≤ −0.377·(3η/2 − π) above, hence g(η) − g(2π/3) ≤ −0.015·(η − 2π/3)².
-- Γ₁: Im Q = ρ²·sin(π/6)·cos(π/6) = 0.433·ρ² and Re Q = −π²/2 − ρ²/4. Further −e^{w} = e^{−ρcos(π/6)}·e^{iρ/2} has modulus < 1 and, for ρ ≤ 2π, argument in [0, π], where Im Li₂ ≥ 0; for ρ ≥ 2π, |Li₂(−e^{w})| ≤ (π²/6)·e^{−2π·cos(π/6)} < 0.01. And |Re Li₂| ≤ π²/6. So Im V ≥ 0.433·ρ² − 0.01, Re V ≤ −π²/3, and H_τ ≤ 0.01 − 0.433·ρ².
+- Γ₁: Im Q = ρ²·sin(π/6)·cos(π/6) = 0.433·ρ² and Re Q = −π²/2 − ρ²/4. Further −e^{w} = e^{−ρcos(π/6)}·e^{iρ/2} has modulus < 1 and, for ρ ≤ 2π, argument in [0, π], where Im Li₂ ≥ 0 (for 0 < r < 1 the function θ ↦ Im Li₂(re^{iθ}) vanishes at 0 and π and has the derivative −log|1 − re^{iθ}|, which is positive up to θ = arccos(r/2) and negative after); for ρ ≥ 2π, |Li₂(−e^{w})| ≤ (π²/6)·e^{−2π·cos(π/6)} < 0.01. And |Re Li₂| ≤ π²/6. So Im V ≥ 0.433·ρ² − 0.01, Re V ≤ −π²/3, and H_τ ≤ 0.01 − 0.433·ρ².
 
 Together with H_τ(w₀) ≥ 0.19 this is (L1) on all of Γ for 0 ≤ τ ≤ 0.2, that is 0 ≤ arg x ≤ 11.3°.
 

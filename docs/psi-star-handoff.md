@@ -724,7 +724,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - LESSON: when a proof uses a numerical value as a lower (upper) bound, round it down (up) and say which way; "g(1) = 0.675" was an equality sign over a rounded number.
 - The audit's remark on Step 3 of Thm 122 (distance from the poles) was a misreading: the arcs lie in Re w >= 1/tau.
 - Not audited by anyone line by line: Theorem 120 (v110), Lemmas Phi, S, F (v16), B, L (v19).
-- Next free numbers: addendum v124, Theorem 125, Lemma P104, Observation M26, Corollary 15.
+
+**Addendum v124 (4 Dec 2026, Claude Fable 5.2): corrections after a second audit by ChatGPT (v110, v16, v19, v15).** `docs/addendum-v124.md`, `psi_star/v124/constants.py`. No new statements.
+
+- P90 (ii) of v110, region (b): A = (1 - cos 2b cos 2t)/(2 sin 2b) >= (1/2) min(tan b, sin 2b), NOT (1/2) tan b for b > pi/4 (b = arg of the modulus b = sqrt x). Statement of P90 already had the min. All uses so far have b < pi/4. If a later proof takes arg x > 90°, this matters.
+- Lemma Phi of v16: int over R + i0 of e^{-ius}/sinh(pi s) = -i(1 + tanh(u/2)) (principal value plus half residue). The identity with 1/(2 s sinh) = -log(1 + e^u) was right.
+- v19 §5: reasons for Im Li2(r e^{i th}) >= 0 and for Cl2 - pi^2/12 > 0.19 (four brackets of the series).
+- v15 Prop 1 (iv): -lambda_70° = 0.83138, use 0.832; local bound 0.372; kappa >= 0.185 unchanged.
+- Corrected IN THE TEXT of v110, v16, v19, v15 (they are reproduced in the consolidated documents), each with a note at the top.
+- Next free numbers: addendum v125, Theorem 125, Lemma P104, Observation M26, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

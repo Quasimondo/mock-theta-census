@@ -1,0 +1,9 @@
+1. A_beta(t) at beta = t = pi/3: 0.4330127; tan(beta)/2 = 0.8660254; sin(2 beta)/2 = 0.4330127
+   smallest value of A - tan(beta)/2 on the grid: -63.65 (negative: the bound as printed fails for beta > pi/4); for beta <= pi/4 only: -1.23e-31; of A - min(tan beta, sin 2 beta)/2: -4.62e-31
+2. the Fourier integrals over the line Im sigma = 0.3 (which is R + i0 moved up, below the pole at i)
+   int e^(-i u s)/sinh(pi s) + i (1 + tanh(u/2)): 3.7e-32; int e^(-i u s)/(2 s sinh(pi s)) + log(1 + e^u): 4.93e-32; the first integral against -i tanh(u/2) alone: 1.0
+3. smallest value of Im Li_2(r e^(i theta)), 0 < r < 1, 0 <= theta <= pi, on a grid: 0.0
+   four brackets of the series of Cl_2(pi/3): 414173156523019011/353923048141062400 = 1.170235052; the note's fraction: True
+   0.866 * 1.1702 - 0.8225 = 0.1908932; Cl_2(pi/3) - pi^2/12 = 0.19247457 (the proof of v19 needs 0.19)
+4. -lambda at 70 degrees = 0.831379472 (the proof of v15 had 0.831 as an upper bound); with 0.832: kappa >= 0.372339; the other region: 0.185115
+ALL CHECKS PASS
