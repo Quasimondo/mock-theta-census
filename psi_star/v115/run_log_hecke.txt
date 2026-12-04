@@ -1,0 +1,6 @@
+targets: 40, rank 40
+H. Hecke type: 1308 families, at most 378 generators each; families in which a combination of the targets lies: none   (86 s)
+   control (p;p) f_0(p) found at (A, C) = (5, 2), sigma = (-1)^j, |j| <= n: True
+L. Appell-Lerch type: 220 families, at most 198 generators each; families in which a combination of the targets lies: none   (7 s)
+   control (p;p) f(p) found at (A, C) = (3, 1), sigma = tau = -1: True
+RESULT: no fit; both controls found

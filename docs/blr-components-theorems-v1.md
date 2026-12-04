@@ -1,8 +1,8 @@
 # The Maass forms of Bringmann, Lovejoy and Rolen: two q-series for every component, and the negative halves for k = 2 (v1)
 
-Consolidated from addenda v104–v114 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110–v114 added the same evening). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106) and two reviews by another model (v105, v107), all passed on by Mario Klingemann, are credited where they enter.
+Consolidated from addenda v104–v115 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110–v114 added the same evening, v115 on 4 Dec). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106) and two reviews by another model (v105, v107), all passed on by Mario Klingemann, are credited where they enter.
 
-**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 to v114. "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
+**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 to v112 and v115 (v113, v114 it spot-checked on 4 Dec, see the notes there). "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
 
 **What this document is.** One account of what was found between 1 and 3 Dec 2026 about the vector-valued Maass forms that K. Bringmann, J. Lovejoy and L. Rolen attach to their series F₁(k, ℓ; q) and F₃(k, ℓ; q) (*On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783; "the paper" below). §0 states the results once, in one notation, with the chain of dependencies, the one conjecture, and the step that is missing for its proof at k = 2. Parts 1–7 are the proofs, taken unchanged from the addenda and put in logical order; headings are demoted and prefixed with their source, e.g. "[v105 §1]". The main document of the repository is `docs/zfamily-theorems-v1.md`; this one continues its topic "the member y = q" (addenda v85–v103, not consolidated) and can be read without it, given the three facts listed in §0.1.
 
@@ -132,7 +132,8 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 - **Lemma P92 (proved).** At the special points u_{j,N} = i(1 − 4N)/(4b) + i(2j + 1)b/4 the arguments are Y = Q^{−j/2}, Ỹ = ±Q̃^{1/2−N}; the factors of ℛ in Q̃ are then Rogers' series at Q̃, and ℛ at N = 0, 1 determines the sums of k = 2 (j = 1: 𝔲_±; j = 2: 𝔴_±; j = 1, 3: 𝔳_±). The relation (★) is equivalent to Λ[ω(sQ^{−1/2}x)] = −ω(sQ^{1/2})·𝒩⁻_{(5,3)} − s·Q^{−1/4}ω(s)·𝒩⁻_{(5,1)} (s = ±1), and to a relation between ℛ at u_{1,N} and the integral of Theorem 120 at u_{−1,N}, u_{0,N} with the two negative cone sums as coefficients (proved equivalence).
 - **Lemma P93 (proved; a computation) and Observation M19 (verified to q³⁰⁰).** At the special points the series of 𝒞_k in the nome Q̃ are: for k = 2 the tenth order mock theta functions χ, X at Q̃ and the false theta functions X₁, χ₁; for k = 3 the tenth order functions ψ, φ at Q̃^{1/2} and their sign-twisted companions, which are false theta functions; for k = 1 the same at −Q̃^{1/2}. So 𝒞_k = (series in Q)·(mock) + (series in Q)·(false) there, against ℛ = (sums of k = 2)·(Rogers).
 - **Lemma P94 (proved) and Observation M21 (verified to Q¹²⁰).** For k = 2 and j = 1 the two series in Q are the values at ±1 of one double sum, with the inverse of the Andrews–Gordon matrix of modulus 7 as quadratic form. With p = Q^{1/2}: S₊ = (1 − p)[α₊ν(−p) + β₊(1 + 2ψ(p))] + γ₊ with the third order mock theta functions ν, ψ and products α₊, β₊ of modulus 14 in Q; S₋ is the same with false theta functions. The remainders γ_± are sums of Laurent polynomials against the weights of ω and are not identified. This is the pattern rule = 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\* of k = 2 once more, with third order mock theta functions in the place of the lattice values of k = 1.
-- **Lemma P95 (proved).** The recurrence behind this split has a second distinguished solution ℱ̃, the one that is a power series in 1/y, with ℱ̃(1) = −(1 − p)ν(p) and ℱ̃(1/p) = −(1 − p)(φ(p) − 1). ℱ − ℱ̃ = (1 − p)·j(−yp²; p²)/((p; p²)∞(−p/y; p²)∞), a theta quotient; at y = 1, 1/p this gives ν(p) + ν(−p) and φ(p) + 2ψ(p) as products. So S_± = (modular) + G′(±1) with one explicit double sum G′, which is not identified. For the equation of k = 1 there is no solution in powers of 1/z (the resonance of v89), so this move does not carry over to (†) as it stands.
+- **Lemma P95 (proved).** The recurrence behind this split has a second distinguished solution ℱ̃, the one that is a power series in 1/y, with ℱ̃(1) = −(1 − p)ν(p) and ℱ̃(1/p) = −(1 − p)(φ(p) − 1). ℱ − ℱ̃ = (1 − p)·j(−yp²; p²)/((p; p²)∞(−p/y; p²)∞), a theta quotient; at y = 1, 1/p this gives ν(p) + ν(−p) and φ(p) + 2ψ(p) as products. So S_± = (modular) + G′(±1) with one explicit double sum G′. For the equation of k = 1 there is no solution in powers of 1/z (the resonance of v89), so this move does not carry over to (†) as it stands.
+- **Lemma P96 (proved), Observation M22 (verified) and Corollary 11 (derivation).** G′(ε) = (1 − p)·Σ_{n,s≥0} (−ε)^{n+1}p^{n+sn+s(s+3)/2}(p; p²)_n/(p²; p²)_s, a sum over values of ω off the lattice. At roots of unity of odd order G′(±1) grows with the real exponent (π²/6)(3/10)/(k²t). At those of even order, on rays tilted by α against the radius, G′(±1) and S_± grow like exp(2Cl₂(π/3)·sin|α|/(k²|t|)): an imaginary exponent, the volume of the ideal tetrahedron, measured to four digits. Near x = 1 this is the law of ψ₁\* near x = 0 (Theorem 19 of v28). Given the measured law, S_± and G′(±1) are not modular, mock modular or false theta objects, nor finite sums of products of such. A fit to Hecke-type and Appell–Lerch sums, run for the record, finds nothing.
 - **Observation M20 (verified to 10⁻²⁴).** The regularised sums 𝒰_μ of v89 take the lattice values on average over the directions μ and Q/μ; the three solutions of v86 are the self-paired members of this family.
 
 ### 0.3 The chain of dependencies
@@ -153,6 +154,8 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 | Lemma P93 | the values of F on the shifted lattices (v110 §3) | the definitions of the tenth order mock theta functions (read: arXiv:2502.03074, arXiv:2007.03664) |
 | Lemma P94 | Lemma P93 for the form of the series | the definitions of the third order mock theta functions ν, ψ (read: arXiv:1709.03213, arXiv:1208.1330) |
 | Lemma P95 | Lemma P94 | Euler's identity; the definition of φ (read: arXiv:1208.1330) |
+| Lemma P96 | Lemma P95 | the q-binomial theorem, Euler's identity |
+| Corollary 11 | Observation M22 (verified, not proved) | the Lemma of v28 §1 (growth of modular, mock modular and false theta objects) |
 | k = 1 of the conjecture | (F2) | the chain of v96 §4 |
 | Corollary 10 | Theorem 119, (F1) for W₂² = 1 and the definition of Ψ_k, (F2) | none |
 | Observation M15 (k ≥ 2), (†) | not proved | |
@@ -170,8 +173,8 @@ Theorems 111–118 concern the rule only: they hold whether or not the conjectur
 ### 0.5 What is open
 
 1. **The conjecture (M15) for k ≥ 2**, in particular M11, the statement for the forms of the paper.
-2. **(†)** for k = 2; by Corollary 10 it is the conjecture for six of the twelve series of k = 2 in another form. The six remainders are sums of polynomials (nothing divergent enters them), and above the axis the same series of rational functions satisfy the analogous relation (by Theorem 113 and the paper); a proof would have to carry this from q to 1/q. A first test that I proposed carries no information (Part 7, [v109 §1]). The route through a two-dimensional state integral (Part 7, [v109 §3]) has three steps. Its second step was tried in v110 with the three solutions of v86: the integral is the rule term plus a correction (Theorem 121), so the route would need the transformation of that correction as well. At the special points the correction is (series in Q)·(tenth order mock theta function) + (series in Q)·(false theta function) (Lemma P93); the series in Q split into modular products times third order mock theta functions or false theta functions, plus remainders that are not identified (Lemma P94, Observation M21). My assessment (Part 7, [v113 §3]): the structure is recognisable, but the remainders block a transformation law here just as they do in (†).
-3. **The corrections 𝒞_k of Theorem 121:** the double sums G′(±1) of Lemma P95, which carry everything in the series in Q that is not modular (tried without success, see the later remark at the top of v114: a parity fingerprint modulo 2, a linear search among products times third order mock theta functions, a contiguous relation, a screen of eta products for a Hecke-type form; one multiplier, (p²; p²)³/((p; p)(p⁴; p⁴)), removes almost all of the growth of the coefficients); Theorem 121 for general contours (Observation M18); a kernel with zeros on the poles of the solutions; proofs of Observations M19, M20, M21.
+2. **(†)** for k = 2; by Corollary 10 it is the conjecture for six of the twelve series of k = 2 in another form. The six remainders are sums of polynomials (nothing divergent enters them), and above the axis the same series of rational functions satisfy the analogous relation (by Theorem 113 and the paper); a proof would have to carry this from q to 1/q. A first test that I proposed carries no information (Part 7, [v109 §1]). The route through a two-dimensional state integral (Part 7, [v109 §3]) has three steps. Its second step was tried in v110 with the three solutions of v86: the integral is the rule term plus a correction (Theorem 121), so the route would need the transformation of that correction as well. At the special points the correction is (series in Q)·(tenth order mock theta function) + (series in Q)·(false theta function) (Lemma P93); the series in Q split into modular products times third order mock theta functions or false theta functions, plus remainders (Lemma P94, Observation M21). The remainders are not mock theta objects: they grow with the volume of the ideal tetrahedron as an imaginary exponent where Q^{1/2} tends to −1 (Observation M22, Corollary 11; Part 7, [v115 §2–§3]). My assessment (Part 7, [v113 §3]): the structure is recognisable, but the remainders block a transformation law here just as they do in (†).
+3. **The corrections 𝒞_k of Theorem 121:** the double sums G′(±1) of Lemma P95 carry everything in the series in Q that is not modular. They are not mock theta objects (Corollary 11, given the measured law of Observation M22), so the attempts listed in the later remark at the top of v114 could not succeed, and the fit of v115 §4 confirms it. Open: a proof of the law of Observation M22; whether G′(±1) or S_± belong to a third order analogue of the family 𝔉(z, y; q) of this project; what the tetrahedron volume in S_± means for (†); Theorem 121 for general contours (Observation M18); a kernel with zeros on the poles of the solutions; proofs of Observations M19, M20, M21.
 4. **The positive-side counterparts of 𝒜\*, ℬ\*** are not theta series over (q)∞; not identified.
 5. **A closed form for φ_α, ψ_m**; whether the series A_α, B_α are known.
 6. **The collapse for k = 3** (twelve components). For k = 3, (Q)∞²𝒜\* and (Q)∞²ℬ\* look like theta series in two variables (v103 §0 item 5); not identified.
@@ -183,7 +186,7 @@ The paper has F₁ and F₃ (and F₂, F₄ for a second family, not treated her
 
 ### 0.7 Numerical checks
 
-Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`), `psi_star/v110` (`family.py`: Theorems 120, 121, Observation M18; `factor.py`: the correction for k = 2 in closed form), `psi_star/v111` (`special.py`: Lemmas P92, P93; `series.py`: Observation M19; `average.py`: Observation M20), `psi_star/v113` (`qside.py`: Lemma P94, Observation M21), `psi_star/v114` (`second.py`: Lemma P95). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
+Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`), `psi_star/v110` (`family.py`: Theorems 120, 121, Observation M18; `factor.py`: the correction for k = 2 in closed form), `psi_star/v111` (`special.py`: Lemmas P92, P93; `series.py`: Observation M19; `average.py`: Observation M20), `psi_star/v113` (`qside.py`: Lemma P94, Observation M21), `psi_star/v114` (`second.py`: Lemma P95), `psi_star/v115` (`forms.py`: Lemma P96; `cusps.py`, `splus.py`: Observation M22; `coeffs.py`, `hecke.py`: the growth of the coefficients and the fit). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
 
 ### 0.8 Concordance
 
@@ -205,6 +208,7 @@ Each addendum has its table and its scripts with complete run logs: `psi_star/v1
 | Corollary 10 | v112 §1 | Part 7 |
 | Lemma P94, Observation M21; the series in Q of the correction | v113 §1–§3 | Part 7 |
 | Lemma P95; the second solution and the new remainder | v114 §1–§2 | Part 7 |
+| Lemma P96, Observation M22, Corollary 11; the growth of the double sums | v115 §1–§3 | Part 7 |
 
 In the addenda, T_{2,ℓ} = −𝒩⁻_{(5,β)} and T^{(3)}_{2,ℓ} = +𝒩⁻_{(1,β)}, R_{k,ℓ} = rule(F₁(k, ℓ)), R^{(3)}_{k,ℓ} = rule(F₃(k, ℓ)), and N_a^± are the cone sums with the fractional powers q^{Q(a)}, Q^{−Q(a)}. The later remarks at the top of v104–v106 record how the labels changed when v106 and v107 were written; the labels in §0.2 are the current ones.
 
@@ -736,9 +740,9 @@ The committed script of v104 (products instead of theta series) gives the same t
 
 ---
 
-## Part 7. k = 2: the transformation of the homogeneous part, the remaining relation (†), and what was tried (Theorems 119–121, Corollary 10, Lemmas P85, P89–P95, Observations M16–M21)
+## Part 7. k = 2: the transformation of the homogeneous part, the remaining relation (†), and what was tried (Theorems 119–121, Corollaries 10, 11, Lemmas P85, P89–P96, Observations M16–M21)
 
-Theorem 119 is proved, given classical formulas, by an exact computation. (†) is a derivation and is not proved. [v105 §4–§6] and [v109 §1–§3] record the attempts: one ternary space for the two cones (Lemma P85, proved), the list of what was tried for (★), a test that turned out to carry no information, and the kernel ω as a block of a state integral (Observation M17, verified; Lemma P89, proved). [v110 §1–§4] proves M17 (Lemma P90, Theorem 120) and computes the same integral with the off-lattice solutions of k = 1 inserted: the rule term plus a correction (Lemma P91, Theorem 121; Observation M18 verified); its §4 is the assessment of the route. [v111 §1–§4] finds the values of u at which this integral meets k = 2 (Lemma P92) and the series of the corrections there: tenth order mock theta functions and false theta functions in the dual nome (Lemma P93, Observation M19); and the averages of the regularised sums (Observation M20). Where v110 calls the correction "of a new kind", v111 §4 item 2 corrects it. [v113 §1–§3] analyses the series in Q that v111 left open: products of modulus 14 times third order mock theta functions and false theta functions, plus remainders (Lemma P94, Observation M21). [v114 §1–§2] defines the second solution of the recurrence of v113 and rewrites those series as a modular part plus one double sum (Lemma P95).
+Theorem 119 is proved, given classical formulas, by an exact computation. (†) is a derivation and is not proved. [v105 §4–§6] and [v109 §1–§3] record the attempts: one ternary space for the two cones (Lemma P85, proved), the list of what was tried for (★), a test that turned out to carry no information, and the kernel ω as a block of a state integral (Observation M17, verified; Lemma P89, proved). [v110 §1–§4] proves M17 (Lemma P90, Theorem 120) and computes the same integral with the off-lattice solutions of k = 1 inserted: the rule term plus a correction (Lemma P91, Theorem 121; Observation M18 verified); its §4 is the assessment of the route. [v111 §1–§4] finds the values of u at which this integral meets k = 2 (Lemma P92) and the series of the corrections there: tenth order mock theta functions and false theta functions in the dual nome (Lemma P93, Observation M19); and the averages of the regularised sums (Observation M20). Where v110 calls the correction "of a new kind", v111 §4 item 2 corrects it. [v113 §1–§3] analyses the series in Q that v111 left open: products of modulus 14 times third order mock theta functions and false theta functions, plus remainders (Lemma P94, Observation M21). [v114 §1–§2] defines the second solution of the recurrence of v113 and rewrites those series as a modular part plus one double sum (Lemma P95). [v115 §1–§3] simplifies the double sum (Lemma P96), measures its growth at roots of unity (Observation M22, verified) and concludes that it is not a mock modular object (Corollary 11, a derivation from the measured law).
 
 *From `docs/addendum-v108.md`, notation; text unchanged.*
 
@@ -1189,5 +1193,86 @@ Notation of v113: p = Q^{1/2}; ℱ(y) = Σ_{r≥0} y^r p^{r²+r}/(p³; p²)_r; w
 1. **The question asked.** A second solution cannot be fixed by its value at y = 1 alone; the recurrence leaves the orbit of y = p free. The condition "a power series in 1/y", equivalently "tends to 0 at infinity", fixes it everywhere. It is the mirror image of the condition that defines ℱ ("a power series in y").
 2. **The remainder.** In the normalisation of v113 the non-modular part of S₊ was (1 − p)[α₊ν(−p) + β₊(1 + 2ψ(p))] + γ₊, three pieces of two kinds. Now it is the single double sum G′(1). That is a simpler object to study. Its quadratic form is k² + ks + s²/2, the form of v113 with the opposite sign of the mixed term, and its denominators are not of Nahm's type: the second Pochhammer symbol depends on s. I do not recognise it.
 3. **The remainders of k = 2.** There the role of ℱ is played by the solutions of u(z) = 1 + (z/Q)u(z/Q) − (z/Q²)u(z/Q²), whose values on the lattice are the u_j. The mirror condition would be a solution that is a power series in 1/z. There is none: with u = Σ_{n≥0} c_n z^{−n} the coefficient of z gives c₀ = 0 and the constant term gives c₀ = 1. This is the resonance of the member y = q that v89 treats by a regularisation. So the move of this addendum does not carry over to (†) as it stands; whether a regularised version does, I have not examined.
+
+*From `docs/addendum-v115.md`, notation; text unchanged.*
+
+Notation of v113, v114: p = Q^{1/2}, Q = e(x); w_s = p^{s(s+1)/2}/(p²; p²)_s; ℱ̃(y) = −(1 − p)·Σ_{k≥1} y^{−k}p^{k(k−1)}/(−p/y; p²)_k the second solution of Lemma P95; G′(ε) = Σ_{s≥0} w_s·ℱ̃(εp^{−s}) for ε = ±1; G(ε) = Σ_{r,s≥0} ε^r p^{r²+r−rs+s(s+1)/2}/((p³; p²)_r(p²; p²)_s), with S₊ = G(1), S₋ = −G(−1) the two series in Q of the correction of v111, and G(ε) = α_εℋ(ε) + β_εℋ(ε/p) + G′(ε) (Lemma P95 (iv)). New here: f(z) = Σ_{n≥0} (p; p²)_n zⁿ; ω₀(Y) = Σ_{s≥0} p^{s(s+1)/2}Y^s/(p²; p²)_s, which is ω(YQ^{1/4}; Q) of v111; a_n = ω₀(p^{n+1}). Cl₂ = Cl₂(π/3) = 1.0149416…, the volume of the regular ideal tetrahedron. For the growth: p = e(h/k)·e^{−t} with t = |t|·e^{−iα}, |α| < π/2, so α = 0 is the radius and |α| → π/2 is a ray tangent to the unit circle.
+
+*From `docs/addendum-v115.md`, §1–§3; text unchanged.*
+
+### [v115 §1] Lemma P96
+
+**Lemma P96 (proved).** Three forms of the second solution and of the double sums. Let |p| < 1 and f(z) = Σ_{n≥0} (p; p²)_n zⁿ for |z| < 1.
+
+- (i) (1 − z)·f(z) = 1 − pz·f(p²z), and f(z) = (p; p²)∞·Σ_{j≥0} p^j/((p²; p²)_j(1 − zp^{2j})).
+- (ii) ℱ̃(y) = −(1 − p)·y^{−1}·f(−p/y) = (1 − p)·Σ_{n≥1} (−1)ⁿp^{n−1}(p; p²)_{n−1}·y^{−n} for |y| > |p|.
+- (iii) G′(ε) = (1 − p)·Σ_{n,s≥0} (−ε)^{n+1}·p^{n+sn+s(s+3)/2}·(p; p²)_n/(p²; p²)_s.
+- (iv) G′(ε) = (1 − p)·Σ_{n≥0} (−ε)^{n+1}·pⁿ·(p; p²)_n·a_n with a_n = ω₀(p^{n+1}), and a_n = a_{n+2} + p^{n+2}·a_{n+1}, a_n → 1.
+- (v) G′(ε) = −ε·(1 − p)·(p; p²)∞·Σ_{s,j≥0} p^{s(s+3)/2+j}/((p²; p²)_s(p²; p²)_j(1 + εp^{s+2j+1})).
+
+Proof. (i) (p; p²)_{n+1} = (p; p²)_n·(1 − p^{2n+1}) gives f(z) = 1 + z·f(z) − pz·f(p²z). For the second formula, (p; p²)_n = (p; p²)∞/(p^{2n+1}; p²)∞ = (p; p²)∞·Σ_j p^{(2n+1)j}/(p²; p²)_j by Euler's identity, and Σ_n zⁿp^{2nj} = 1/(1 − zp^{2j}); the double series converges absolutely for |z| < 1.
+
+(ii) For |y| > |p| put u = −p/y, |u| < 1. By the q-binomial series, 1/(u; p²)_k = Σ_{m≥0} [k+m−1, m]·u^m with Gaussian binomial coefficients in base p². The double series over k ≥ 1, m ≥ 0 converges absolutely, so the terms with k + m = n can be collected: the coefficient of y^{−n} in ℱ̃(y) is
+
+  −(1 − p)·Σ_{k=1}^{n} p^{k(k−1)}·(−p)^{n−k}·[n−1, k−1] = −(1 − p)·(−p)^{n−1}·Σ_{i=0}^{n−1} (−1)^i p^{i²}·[n−1, i] = −(1 − p)·(−p)^{n−1}·(p; p²)_{n−1},
+
+with i = k − 1, since p^{i(i+1)}·(−p)^{−i} = (−1)^i p^{i²}, and by the q-binomial theorem Σ_i (−1)^i q^{i(i−1)/2}·[N, i]_q·X^i = (X; q)_N at q = p², X = p. This is the second expression, and the first is the same series written with f.
+
+(iii) In G′(ε) = Σ_s w_s·ℱ̃(εp^{−s}) the argument has modulus |p|^{−s} ≥ 1 > |p|, so (ii) applies with y^{−n} = εⁿp^{sn}. With n − 1 in place of n: w_s·p^{s(n+1)+n} = p^{n+sn+s(s+3)/2}/(p²; p²)_s. The double series converges absolutely.
+
+(iv) Sum over s first: Σ_s p^{s(s+1)/2+s(n+1)}/(p²; p²)_s = ω₀(p^{n+1}). The recurrence: ω₀(Y) − ω₀(Yp²) = Σ_{s≥1} p^{s(s+1)/2}Y^s/(p²; p²)_{s−1} = pY·ω₀(Yp), at Y = p^{n+1}. This is the recurrence of Lemma P92 (i) of v111.
+
+(v) Sum over n first: Σ_n (−ε)^{n+1}·p^{n(s+1)}·(p; p²)_n = −ε·f(−εp^{s+1}), and (i). ∎
+
+Remarks.
+
+- **Two values.** f(p) = ℱ(−1)/(1 − p) (proved: (ii) at y = −1 and ℱ̃(−1) = ℱ(−1), Lemma P95), which is Σ_j (−1)^j p^{j(3j+2)}(1 + p^{2j+1}), a false theta function, by Observation M21 (verified). And p·f(p²) = 1 − (p; p²)∞ (proved), by telescoping: (p; p²)_n·p^{2n+1} = (p; p²)_n − (p; p²)_{n+1}. With (i), every f(p^{s+1}), s ≥ 0, is a combination of 1 and one of these two with Laurent polynomials as coefficients. So for ε = −1 form (iii) is again a split of the kind of Lemma P94, with another remainder. It was not pursued.
+- **What form (iv) shows.** G′(ε) is a sum over the values of ω at the points Q^{(2n+3)/4}, the same values that enter A_t of v113. They are not modular: the modular values of ω are at the powers of Q^{1/2} (Rogers' series z₀₀, …, z₁₁).
+
+---
+
+### [v115 §2] Observation M22
+
+**Observation M22 (verified by direct summation; not proved).** The growth of G′(±1) and of S_± at roots of unity. Let p = e(h/k)·e^{−t}, t = |t|·e^{−iα}.
+
+- (i) *Odd k, radial.* For h/k = 0/1, 1/3, 1/5, 2/5, 1/7, 2/7, 3/7, 1/9, 1/15 and ε = ±1: log|G′(ε)| = (π²/6)·x/(k²t) + b·log t + c with x = 0.2998 … 0.3001; b = 0.97, 1.02 at k = 1 (the factor 1 − p) and |b| ≤ 0.03 otherwise.
+- (ii) *Odd k, tilted.* At h/k = 1/3 the slope v(α) = (6/π²)·k²·d log|G′|/d(1/|t|) is 0.2868, 0.2478, 0.1866, 0.1088, 0.0511, 0.0213 at α = 0.3, 0.6, 0.9, 1.2, 1.4, 1.5, against (3/10)·cos α = 0.2866, 0.2476, 0.1865, 0.1087, 0.0510, 0.0212. So the exponent is real.
+- (iii) *Even k, radial.* For ε = −1: x = 1.0000 … 1.0004 and |b| ≤ 0.06 at h/k = 1/2, 1/4, 1/6, 1/8, 3/8, 1/10, 3/10, 1/12, 1/14, 3/14, 5/14, 1/16, 1/20, 1/28, 5/28. For ε = +1: x = 0.7143, b = −0.50 at 1/2, 1/4, 1/6, 1/8, 3/8, 1/10, 3/10, 1/12, 5/14, 1/16, 1/20, 5/28, the same numbers to four digits at all of these; at 1/14, 3/14, 1/28 the three-parameter fit fails (the slopes change sign).
+- (iv) *Even k, tilted.* At h/k = 1/2, 1/4, 1/6 and for both ε: v(α) = 0.9666, 1.1501, 1.2160, 1.2309 at α = 0.9, 1.2, 1.4, 1.5, against (6/π²)·2Cl₂·sin α = 0.9666, 1.1502, 1.2161, 1.2309 (the last measured value is 1.2308 for ε = −1 at k = 2, 4). For ε = −1 and α = 0.3, 0.6: v = 0.955, 0.825 against cos α = 0.9553, 0.8253.
+- (v) *The full series.* For G(1) = S₊ and G(−1) = −S₋, summed directly from the definition, at h/k = 1/2 and 1/4: v(α) = 0.9666, 1.1501, 1.2160 at α = 0.9, 1.2, 1.4, for both. At p → 1 radially the slope is 0.707 for G(1) and 0.285 for G(−1).
+
+Remarks.
+
+- **The even cusps (interpretation).** Near an even cusp there are two kinds of terms: one with a real exponent, (π²/6)·x_ε/(k²t), and a pair with the imaginary exponents ±2i·Cl₂/(k²t). On the radius the pair only oscillates. On a tilted ray one of the two grows like exp(2Cl₂·sin|α|/(k²|t|)) and wins for |α| above 0.68 (ε = −1). No real part of that exponent is visible: at α = 1.4 the measured 1.2160 leaves room for less than 0.001·(π²/6).
+- **Where x₋ = 1 comes from (heuristic).** For n → ∞ the terms of form (iv) tend to pⁿ·(p; p²)∞, and (p; p²)∞ has x = 1 at every even k.
+- **The numbers 3/10 and 5/7 (from memory).** ω₀ is a Nahm sum of rank one with A = 1/2 in the base Q; its effective central charge is 3/5, which is 3/10 in p. G(1) is a Nahm sum of rank two whose matrix is the inverse of the matrix (2, 2; 2, 4) of the Andrews–Gordon identities modulo 7; for inverse matrices the effective central charges add up to the rank, so G(1) has 2 − 4/7 = 10/7 in Q, which is 5/7 in p. The measured 0.707 (a two-point slope, without the correction for a power of t) fits. The same 0.7143 appears for G′(1) at the even cusps; why is not known.
+- **In the variable x.** For even k = 2k′ the point is Q = e(h/k′)·e^{−2t} with Q^{1/2} on the branch that tends to a root of unity of even order. At k = 2: x − 1 = it/π, so arg(x − 1) = π/2 − α =: ε′ and the law (iv) reads |G′| ≈ exp(Cl₂·cos ε′/(2π|x − 1|)). Theorem 19 (a) of v28 is |ψ₁\*(e(x))| ≈ exp((Cl₂·cos ε − (π²/3)·sin ε)/(2π|x|)) on arg x = ε.
+
+---
+
+### [v115 §3] Corollary 11 and the growth of the coefficients
+
+**Corollary 11 (derivation, given Observation M22 and the Lemma of v28).** The double sums and the series in Q are not mock modular. Suppose that the law of Observation M22 (iv), (v) holds: at p = −e^{−t}, on every ray with 0.9 ≤ |α| < π/2, |t|·log|F| → (Cl₂/2)·sin|α| for F = G′(1), G′(−1), G(1), G(−1). Then none of the four, as a function of x/2 (so that p is the nome), is a weakly holomorphic modular form, a mock modular form in the sense of the Lemma of v28 §1, a false or partial theta function, or a finite sum of products of these, for any weight, level and multiplier system. In particular none is a Hecke-type double sum over a cone with rational data, or an Appell–Lerch sum, divided by a modular form, nor a finite sum of such.
+
+Derivation. The Lemma of v28 §1 says that every function of the classes named has modular growth at 0: |F| ≤ C·|X|^{−B}·exp(D·sin(arg X)/|X|) in every cone, with one D for all cones. The classes are mapped to themselves by SL₂(ℤ) (with a change of group and multiplier), and the bound for partial theta functions depends on the imaginary part only, so the same holds at every cusp; here at X = x/2 − 1/2, where arg X = π/2 − α and |X| = |t|/(2π). So |t|·log|F| ≤ 2πD·cos α + o(1) on the ray, which tends to 0 for |α| → π/2. The law gives (Cl₂/2)·sin|α| → Cl₂/2 > 0. ∎
+
+Remarks.
+
+- **What is assumed.** The law is measured at |α| ≤ 1.5 and |t| ≥ 0.005, to four digits. It is not proved, and the Corollary is not a theorem. A proof would start from form (iii) or (v) of Lemma P96 by the method of v19, v20.
+- **Consistency.** G − G′ = α_εℋ(ε) + β_εℋ(ε/p) is a theta quotient times a product, if Observation M21 holds, so G and G′ must have the same imaginary exponent. They do, and the two were summed from different formulas.
+- **Series over cones with irrational data** are not excluded, as in v28.
+
+**The screen of v114 explained (heuristic, with a check).** For an eta product M = Π (p^d; p^d)∞^{e_d} put f(k) = Σ_d e_d·gcd(d, k)²/d, so that log|M| = −(π²/6)·f(k)·cos α/(k²|t|) + … at the cusp h/k. A term exp(c/t) at a cusp gives coefficients of size exp(2·Re√(cn)) (circle method, not carried out). For M·G′ this is c = (π²/6)·(3/10 − f(k))/k² at odd k, which is harmless if f(k) ≥ 3/10, and c = (−(π²/6)·f(k) + 2i·Cl₂)/k² at even k, for which Re√c = √((|c| + Re c)/2) is positive whatever f(k) is. So for every eta product M the coefficients of M·G′ should grow like exp(κ√n) with some κ = κ(M) > 0, and the multiplier m of v114, which has f = 1/4 at odd k, is short by 1/20 there. The predicted rates against the measured slopes of log(max|c_n|) in √n, from blocks of 500 coefficients up to p⁴⁰⁰⁰ (the slope lies below the rate because of the power of n):
+
+| M | predicted rate (k) | slope, G′(1) | slope, G′(−1) |
+|---|---|---|---|
+| 1 | 1.405 (1) | 1.306 | 1.270 |
+| m = (p²; p²)³/((p; p)(p⁴; p⁴)) | 0.574 (1) | 0.516 | 0.514 |
+| (p; p) | 0.696 (2) | 0.634 | 0.679 |
+| (p; p)(p²; p²) | 0.448 (2) | 0.397 | 0.430 |
+| (p; p)² | 0.537 (2) | 0.508 | 0.507 |
+| (p; p)³ | 0.448 (2) | 0.423 | 0.404 |
+
+The order of the six is reproduced, including that (p; p)² is worse than (p; p)(p²; p²). On the circle |p| = e^{−0.02} the largest values of (p; p)∞·G′(±1) are next to p = −1 and off the radius, at the angle 29/59 of the full turn.
 
 ---
