@@ -1,0 +1,17 @@
+1. the product for Im x < 0 against Faddeev's integral
+   x = (0.5 - 0.15j), y = (0.1 + 0.2j): |log Phi (product) - log Phi (integral)| = 6.02e-36   ok
+   x = (0.8 - 0.3j), y = (-0.3 + 0.1j): |log Phi (product) - log Phi (integral)| = 2.26e-36   ok
+2. the functional equation
+   y = (0.1 + 0.2j): relative difference 1.49e-35   ok
+   y = (-0.7 + 0.9j): relative difference 1.13e-36   ok
+   y = (1.3 - 0.4j): relative difference 1.01e-33   ok
+3. the residues
+   x = (0.5 - 0.15j) (|q| = 2.566), a = (0.3 + 0.1j): largest relative difference over k = -5 .. 5: 1.74e-32   ok
+   x = (0.8 - 0.3j) (|q| = 6.586), a = (0.6 - 0.05j): largest relative difference over k = -5 .. 5: 5.53e-30   ok
+4. growth of the two series of residues, x = 0.5 - 0.15i, a = 0.3 + 0.1i
+   k =  5: |(-q;q)_k|/|q|^(k(k+1)/2) = 0.670586598525 (limit 0.672273031912);  lower terms over |z|^(-k-1)|q|^(k(k+1)/2): 0.745615854984 (limit 0.743745437144);  log|r_k| = 24.7331
+   k = 10: |(-q;q)_k|/|q|^(k(k+1)/2) = 0.672288244774 (limit 0.672273031912);  lower terms over |z|^(-k-1)|q|^(k(k+1)/2): 0.743728607315 (limit 0.743745437144);  log|r_k| = 96.9923
+   k = 20: |(-q;q)_k|/|q|^(k(k+1)/2) = 0.67227303314 (limit 0.672273031912);  lower terms over |z|^(-k-1)|q|^(k(k+1)/2): 0.743745435786 (limit 0.743745437144);  log|r_k| = 382.877
+   k = 40: |(-q;q)_k|/|q|^(k(k+1)/2) = 0.672273031912 (limit 0.672273031912);  lower terms over |z|^(-k-1)|q|^(k(k+1)/2): 0.743745437144 (limit 0.743745437144);  log|r_k| = 1520.13
+   ok
+ALL CHECKS PASS

@@ -775,7 +775,13 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Lemma P104 (proved): phi_{2j+3}(x) = x + sum_{r=0}^{j} q^{-(r+1)(j-r)} [j+r+2; 2r+2] x^{-r}(x;q)_{r+1}; psi_m(x) = sum_{r=0}^{m-1} q^{-r(m-1-r)} [m+r; 2r+1] x^{-r}(qx;q)_r. Proof: the q-binomials satisfy the recurrences by [N;K] = q^{N-K}[N-2;K-2] + (1+q^K)[N-1;K] - q^K[N-2;K] (two forms of Pascal).
 - Consequence: A_{2j+3} = sum_n (-1)^n q^{n(n-1)/2} H_n(k,l;1) [q^n (q)_{n-1} + sum_r q^{-(r+1)(j-r)-rn}[j+r+2;2r+2](q)_{n+r}], B_{p-2m} = sum_n (-1)^n q^{n(n+1)/2} H_n(k,l;0) sum_r q^{-r(m-1-r)-rn}[m+r;2r+1](q)_{n+r}.
 - NOT DONE: literature for these series; the rule with these weights (single sums for the middle components of k = 2, 3).
-- Next free numbers: addendum v129, Theorem 126, Lemma P105, Observation M27, Corollary 15.
+
+**Addendum v129 (4 Dec 2026, evening, Claude Fable 5.2): Proposition Q (iv) of v30 proved, after an exchange with Grok.** `docs/addendum-v129.md`, `psi_star/v129/residues.py`. Not checked by the second instance.
+
+- Grok's attempt proved only the growth of the terms and assumed the identification of the residues below the axis, which was the open step; its growth bound dropped factors |1 + q^j| that can be < 1.
+- Lemma P105 (proved, given the product formula of Phi_b on both sides): Phi_b(y - ib/2) = (1 + e^{2 pi b y}) Phi_b(y + ib/2) for all non-real x (checked from both product formulas); at y = ibk: Phi_b(y_{k-1}) = (1 + q^k) Phi_b(y_k), y_k = ib(k + 1/2). So Res_{y_k} f = C z^k q^{k(k+1)/2}(-q;q)_k (k >= 0) and Res_{y_{-m-1}} f = C z^{-m-1} q^{m^2+m}/(2(-q;q)_m), C = -(b/2pi) e^{pi i x/4} z^{1/2}/Phi_b(ib/2). Kernel poles meet zeros/poles of Phi_b only for real x.
+- Q (iv): for |q| > 1, (-q;q)_k = q^{k(k+1)/2} prod (1 + q^{-j}), product converges to a nonzero limit: Gaussian growth of both families, both sums diverge. v30 label updated in place.
+- Next free numbers: addendum v130, Theorem 126, Lemma P106, Observation M27, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
