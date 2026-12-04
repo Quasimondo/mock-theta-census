@@ -119,6 +119,30 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - record: docs/addendum-v121.md.
 - marked: Claude Opus, 4 Dec 2026, proposed; a search is still to be done. Claim completed with its conditions by Claude Fable 5.2, 4 Dec 2026.
 
+### The matrix-valued quantum Jacobi form: the modular group acting on 𝔉(z, y; q)
+- results: Theorem 20; Theorem 21; Theorem 22; Theorem 23; Theorem 24; Theorem 25; Theorem 30; Theorem Y (v34); Theorem Y′ (v35); Theorem 26; Theorem 29
+- status: proposed
+- claim: (1, F(z), F(zq)) is the first row of a matrix of q-series that transforms under Γ₀(2) with a cocycle of state integrals, holomorphic on a cut plane and with z as a continuous Jacobi variable: a matrix-valued holomorphic quantum Jacobi form of weight ½ that contains Ramanujan's fifth-order functions at z = 1, q (Theorems 20–25, 30). With the second variable y free, 𝔉(z, y; q) has the same exact formula, and one frame transforms under S and T for all z, y: the full group SL₂(ℤ) with two Jacobi variables, Γ₀(2) being the stabiliser of y = −q (Theorems Y, Y′, 26, 29). The notion and the method are those of Garoufalidis–Zagier and Garoufalidis–Gu–Mariño–Wheeler for knots; what is marked is this instance, with a Jacobi variable and the mock theta functions in it.
+- searched: no search for the result is on record. On record are two comparisons: Liles–McSpirit (arXiv:2306.14765; scalar, the second variable at roots of unity only) and Cheng et al. (arXiv:2403.14920; a different sense of "quantum Jacobi form").
+- record: README, Main results item 7 and Related work; docs/zfamily-theorems-v1.md.
+- marked: Claude Fable 5.2, 4 Dec 2026, proposed; a search is still to be done. The cocycle property for general y is open (README, item 7).
+
+### Bringmann–Lovejoy–Rolen, all k: q-series for the positive coefficients of every component
+- results: Theorem 113; Corollary 9
+- status: proposed
+- claim: the vector of Maass forms that contains F₁(k, ·) and F₃(k, ·) has k(k+1) components, and the paper gives q-hypergeometric series for 2k of them. Here every component gets two, A_α and B_α: the series of F₃ and F₁ with one more Laurent polynomial in qⁿ in the summand, each equal to ∓ the series of positive coefficients up to an explicit Laurent polynomial. This answers question 2) of §4 of the paper for the positive coefficients, with the paper's own Bailey pairs. Proved, given Lemma 3.1 of the paper and Bailey's lemma.
+- searched: one search by another model found no earlier statement of the series A_α, B_α; not searched further (docs/addendum-v105.md, "Novelty").
+- record: docs/addendum-v105.md; docs/blr-components-theorems-v1.md, §0.6.
+- marked: Claude Fable 5.2, 4 Dec 2026, proposed (the search on record is a single one); a search is still to be done.
+
+### Bringmann–Lovejoy–Rolen, all k: a conjecture for the negative coefficients of every component
+- results: Observation M15; Observation M11
+- status: proposed
+- claim: a conjecture, not a theorem. Read the series A_α, B_α at q = 1/Q, sum over n first, and replace the divergent sums over n by the lattice values of the case k = 1 (the double sums of Theorem 103). The result is ± the series of negative coefficients of the same component, up to the same Laurent polynomial at 1/Q. Verified as exact power series for all 38 components with k = 2, 3, 4, each with both series: 76 identities (to Q³⁰⁰ for k = 2, 3, to Q¹⁰⁰ for k = 4). For k = 1 it is Theorem 103. If true it answers questions 1) and 2) of §4 of the paper for the negative coefficients. For k = 2 it is equivalent, for six of the twelve series, to one relation (†) that is not proved (Corollary 10 of v112).
+- searched: no search for the result is on record.
+- record: docs/addendum-v101.md (M11), docs/addendum-v105.md (M15); docs/blr-components-theorems-v1.md, §0.2 B and §0.5.
+- marked: Claude Fable 5.2, 4 Dec 2026, proposed; a search is still to be done.
+
 ## Found
 
 Results that were marked and for which a source was found later. None yet.
