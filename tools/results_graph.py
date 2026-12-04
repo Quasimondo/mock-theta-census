@@ -137,6 +137,34 @@ for v, raw in fulltext.items():
         if thm and thm != tgt: proves.add((thm, tgt))
         elif not thm and v != nodes[tgt]['v']: nodes[tgt].setdefault('provedIn', [])
         if not thm and v != nodes[tgt]['v'] and v not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(v)
+# lists in the label: "Theorem 103 (Observations M8 of v92 and M9 of v93, hence M2 of v85; ...)"
+for nid, v, seg in upgrades:
+    if re.match(r'\s*(Observations|Observation)\b', seg):
+        for m in re.finditer(r"\b([A-Z]\d+[′']?)(?: of (v\d+))?", seg):
+            tgt, _ = resolve('Observation', m.group(1), m.group(2), v)
+            if tgt and tgt != nid and nodes[tgt]['v'] <= v: proves.add((nid, tgt))
+for v, raw in fulltext.items():
+    # "M4 and M5 of v86 are theorems", "Observations S1, S2 are theorems"
+    for m in re.finditer(r"(?:Observations? )?((?:[A-Z]\d+[′']?)(?:(?:, | and )[A-Z]\d+[′']?)*)(?: of (v\d+))? (?:are|is|become|becomes) (?:now )?(?:a )?theorems?", raw):
+        for lab in re.split(r', | and ', m.group(1)):
+            tgt, _ = resolve('Observation', lab, m.group(2), v)
+            if tgt and nodes[tgt]['v'] < v:
+                nodes[tgt].setdefault('provedIn', [])
+                if v not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(v)
+    # sentences that end in "are theorems" or "is exact": every "Observation X of vNN" in them
+    for sent in re.split(r'(?<=[.;:])\s', raw):
+        if re.search(r"\b(?:are|is|become|becomes) (?:now )?(?:a )?theorems?\b|\bis exact\b", sent):
+            for m in re.finditer(r"Observation ([A-Z]?\d+[′']?|[A-Z][′']?) of (v\d+)", sent):
+                tgt, _ = resolve('Observation', m.group(1), m.group(2), v)
+                if tgt and nodes[tgt]['v'] < v:
+                    nodes[tgt].setdefault('provedIn', [])
+                    if v not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(v)
+    # "**Observation M16 (...)** ... **Theorem 119 (proved" on one line: the theorem proves the observation
+    for line in raw.split('\n'):
+        mo = re.search(r"\*\*Observation ([A-Z]?\d+[′']?) \(", line); mt = re.search(r"\*\*Theorem (\d+[′']?) \(proved", line)
+        if mo and mt and mo.start() < mt.start():
+            a, _ = resolve('Theorem', mt.group(1), None, v); b, _ = resolve('Observation', mo.group(1), None, v)
+            if a and b: proves.add((a, b))
 SOFT = ('verified', 'derivation', 'heuristic', 'conjecture', 'stated')
 proves = {(a, b) for a, b in proves if nodes[a]['kind'] not in ('Observation', 'Conjecture')
           and (nodes[b]['kind'] in ('Observation', 'Conjecture') or nodes[b]['status'] in SOFT)}
