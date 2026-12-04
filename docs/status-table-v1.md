@@ -1352,9 +1352,9 @@ Check: **not yet checked**. In the consolidated documents: BLR.
 
 ### v119. addendum v119 (the series U, V of Lemma P98: explicit formulas through the companion F(−T, −p), closed forms with Gaussian binomials, the local structure of the operator of order four; after a fifth note by another model, every identity checked; U(±1), V(±1) themselves grow with the tetrahedron, so the split F₁ = Ω₁U + Ω₀V hides a large cancellation)
 
-Check: **not yet checked**. In the consolidated documents: BLR.
+Check: **not yet checked**; 1 later remark. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Lemma P100 | proved | proved |  |  |
+| Lemma P100 | proved | proved |  | a note at the top of v119 |
 | Observation M24 | numerical | verified by direct summation; not proved |  |  |

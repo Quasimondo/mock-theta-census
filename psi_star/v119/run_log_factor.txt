@@ -1,0 +1,34 @@
+1. the note's Riccati identity for r = A/T + B + C T (right factors of L with polynomial coefficients)
+   [T^8] = -C**4*p**18   [T^0] = -A**3*p**6*(A - 1)   [T^1] = -A**2*B*p**6*(A*p**3 + A*p**2 + A*p + A - p**2 - p - 1)
+   with C = 0, A = 1, B = 0:  [T^2] = p**6*(p**4 + 1)
+   Lhat = (-T**2*p**4) s^0 + (T*p**3) s^1 + (T**2*p**5*(p**2 + 1)) s^2 + (-T*p**4) s^3 + (-(T*p**4 - 1)*(T*p**4 + 1)) s^4
+2. all rational r
+   L (right factors): candidates a: [1, T*p + 1, T*p - 1, T**2*p**2 - 1];  b: [1, T, T**2]
+      a = 1, b = 1: lowest coefficient 1: no z
+      a = 1, b = T: lowest coefficient -p**6*z**3*(z - 1); z = 1; highest coefficient with w = p^D: -p**8; admissible D: none
+      a = 1, b = T**2: lowest coefficient -p**6*z**4: no z
+      a = T*p + 1, b = 1: lowest coefficient 1: no z
+      a = T*p + 1, b = T: lowest coefficient -p**6*z**3*(z - 1); z = 1; highest coefficient with w = p^D: -p**8*(p**3*w**2 - 1)*(p**5*w**2 - 1); admissible D: none
+      a = T*p + 1, b = T**2: lowest coefficient -p**6*z**4: no z
+      a = T*p - 1, b = 1: lowest coefficient 1: no z
+      a = T*p - 1, b = T: lowest coefficient -p**6*z**3*(z + 1); z = -1; highest coefficient with w = p^D: -p**8*(p**3*w**2 - 1)*(p**5*w**2 - 1); admissible D: none
+      a = T*p - 1, b = T**2: lowest coefficient -p**6*z**4: no z
+      a = T**2*p**2 - 1, b = 1: lowest coefficient 1: no z
+      a = T**2*p**2 - 1, b = T: lowest coefficient -p**6*z**3*(z + 1); z = -1; highest coefficient with w = p^D: -p**26*w**4; admissible D: none
+      a = T**2*p**2 - 1, b = T**2: lowest coefficient -p**6*z**4: no z
+   L (right factors): factors of order one found: none
+   Lhat (left factors of L): candidates a: [1, T, T**2];  b: [1, T*p + 1, T*p - 1, T**2*p**2 - 1]
+      a = 1, b = 1: lowest coefficient z**4: no z
+      a = 1, b = T*p + 1: lowest coefficient z**4: no z
+      a = 1, b = T*p - 1: lowest coefficient z**4: no z
+      a = 1, b = T**2*p**2 - 1: lowest coefficient z**4: no z
+      a = T, b = 1: lowest coefficient p**3*(-p + z); z = p; highest coefficient with w = p^D: -p**18*w**4; admissible D: none
+      a = T, b = T*p + 1: lowest coefficient p**3*(-p + z); z = p; highest coefficient with w = p^D: -p**14*(p*w**2 - 1)*(p**3*w**2 - 1); admissible D: none
+      a = T, b = T*p - 1: lowest coefficient -p**3*(p + z); z = -p; highest coefficient with w = p^D: -p**14*(p*w**2 - 1)*(p**3*w**2 - 1); admissible D: none
+      a = T, b = T**2*p**2 - 1: lowest coefficient -p**3*(p + z); z = -p; highest coefficient with w = p^D: -p**24; admissible D: none
+      a = T**2, b = 1: lowest coefficient -p**4: no z
+      a = T**2, b = T*p + 1: lowest coefficient -p**4: no z
+      a = T**2, b = T*p - 1: lowest coefficient -p**4: no z
+      a = T**2, b = T**2*p**2 - 1: lowest coefficient -p**4: no z
+   Lhat (left factors of L): factors of order one found: none
+ALL CHECKS PASS

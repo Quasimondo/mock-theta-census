@@ -6,3 +6,5 @@ Scripts of `docs/addendum-v119.md`.
 - `run_log.txt` — complete output (seconds).
 - `growth.py` — Observation M24: U(±1), V(±1) at p = −e^{−t} on tilted rays, summed directly with 4000 bits; the slopes against cos α + 1.23402·sin α.
 - `run_log_growth.txt` — complete output (half a minute).
+- `factor.py` — the later remark at the top of the addendum (sympy): the coefficients of a note by another model for polynomial factors of order one of the operator L, and the search for all rational factors of order one on both sides. None.
+- `run_log_factor.txt` — complete output (seconds).
