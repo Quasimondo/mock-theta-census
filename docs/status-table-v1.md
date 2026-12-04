@@ -436,7 +436,7 @@ Check: check note, `psi_star/v29/check_v29.py`. In the consolidated documents: f
 
 ### v30. addendum v30 (the 3 × 3 matrix: state integrals = dual frame⁻¹ · Jacobi factor · q-frame; the q-frame under Γ₀(2); the relations (R3), (R4))
 
-Check: check note, `psi_star/v30/check_v30.py`. In the consolidated documents: family.
+Check: check note, `psi_star/v30/check_v30.py`; 1 later remark. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -449,7 +449,7 @@ Check: check note, `psi_star/v30/check_v30.py`. In the consolidated documents: f
 
 ### v31. addendum v31 (the cocycle Ω_γ continues across (−½, 0): proof)
 
-Check: check note, `psi_star/v31/check_v31.py`; 1 later remark. In the consolidated documents: family.
+Check: check note, `psi_star/v31/check_v31.py`; 2 later remarks. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -470,7 +470,7 @@ Check: check note, `psi_star/v32/check_v32.py`; 1 later remark. In the consolida
 
 ### v33. addendum v33 (the cocycle on all of Γ₀(2), the natural boundary, and the Taylor series at 0)
 
-Check: check note, `psi_star/v33/check_v33_exact.py`; 1 later remark. In the consolidated documents: family.
+Check: check note, `psi_star/v33/check_v33_exact.py`; 2 later remarks. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|

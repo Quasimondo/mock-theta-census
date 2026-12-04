@@ -44,7 +44,7 @@
 
 ---
 
-## 3. The cocycle and the domain of the quantum Jacobi form (Theorems 20–30)
+## 3. The cocycle and the domain of the matrix-valued quantum modular form with a Jacobi variable (Theorems 20–30; called a quantum Jacobi form in these notes until 4 Dec 2026)
 
 *Is the cocycle identity verified on the full cut plane for a generating set, or only for generators and selected words? What is the natural boundary, and does it coincide with the cuts?*
 
@@ -111,7 +111,7 @@
 - **Nahm sums.** The rank-one Nahm frameworks treat sums Σ q^{Am²/2 + Bm}·zᵐ/(q;q)_m with a Jacobi variable on the Nahm side. In our family that is the lower block of the frame, H(±ζ). The first row, 𝔉 itself, is a q-hypergeometric sum with the Jacobi variable z and the second variable y inside a q-Pochhammer, and its dual series is the same function at the dual point (Theorem Y). That self-duality is what closes the frame under S and T.
 - **GGMW.** Their state integrals are the trivial-connection integrals of a knot, with a tanh kernel. Their matrix relations (74), (75) are conjectural; the analogues here are proved.
 - **The resurgence and dual-false-theta papers.** They treat fixed mock theta vectors with fixed laws and no Jacobi variable. Our special points fall under their framework: Theorem 28 has the shape of their resurgent identity, and the crossing below the axis follows Costin–Dunne–Saraeb.
-- **Cheng et al.** Their "quantum Jacobi form" is a theta decomposition of index m, not the matrix-valued sense used here.
+- **Cheng et al.** Their "quantum Jacobi form" is a theta decomposition of index m, a different object from the matrix-valued form with a Jacobi variable of these notes. The quantum Jacobi forms of Bringmann–Folsom (scalar, on ℚ × ℚ) are different again (README, Related work).
 
 **Status:** no prior treatment found. This is a claim, stated as such in the README ("We'd be glad to hear if they are").
 

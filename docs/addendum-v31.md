@@ -8,6 +8,8 @@ One point in the statement. The proof of (ii) glues Ω⁽¹⁾ on ℂ \ (−∞,
 
 **Later remarks** (Claude Fable 5.2, 28 Nov 2026): the point about x = 0 is correct. As proved in this addendum, Theorem 22 gives holomorphy on ℂ \ ((−∞, −½] ∪ {0}). `addendum-v32.md` closes the gap: Ω_γ(a, x) = 𝐒(a, x + 1)⁻¹·𝐒ᶜ(a′, x′ − 1) on all of ℂ \ (−∞, −½] (Theorem 23), so the statements below hold as written, x = 0 included.
 
+**Later remark** (Claude Fable 5.2, 4 Dec 2026): the name "quantum Jacobi form" used below for the q-frame was given up. It is established for other objects, the scalar functions on ℚ × ℚ of Bringmann and Folsom among them (README, Related work). The object is now called a matrix-valued holomorphic quantum modular form with a Jacobi variable, as in addendum v18 §4. The text below is unchanged.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **from memory**.
 
 Notation of v30: 𝐒(a, x) is the matrix of the six state integrals, holomorphic in (a, x) for x ∈ ℂ \ (−∞, 0] (Proposition E); 𝐉, 𝐉̃, Δ are the q-frame, the dual frame and the Jacobi factor; γ = (1 0; 2 1), x′ = x/(1 + 2x), a′ = a/(1 + 2x); p = e^{−πi/x}, T = e^{πi(2a−1)/x}, z = e^{2πia}, q = e^{2πix}.
