@@ -4,6 +4,8 @@ Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann
 
 Not yet checked by the second instance.
 
+**Later remark** (4 Dec 2026, `docs/addendum-v118.md`). (1) Observation M23 (a) is wrong as a general statement for the decaying block (σ = sign α): it holds only for tan|α| < π²/Cl₂, |α| < 1.468. Nearer to the tangent the decaying block is, to leading order, minus the growing block times the odd part of a dual series, and what has the asymptotics of (a) is a combination of the two blocks with dual series (Theorem 122 of v118, proved). The numbers recorded below are at |α| ≤ 1.4 and stand; (b) and (c) are not affected. (2) Step (R1) of §4 is done for that combination, and it gives a proved lower bound for the growing blocks (Corollary 12 of v118); the asymptotics of the growing block itself are still open.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (direct summation with 400 digits or 4000 bits), **derivation** (a saddle-point computation without error bounds), **interpretation**, **from memory**.
 
 Notation of v115: p = Q^{1/2}; ω₀(Y) = Σ_{s≥0} p^{s(s+1)/2}Y^s/(p²; p²)_s; a_n = ω₀(p^{n+1}), now for every n ∈ ℤ; G(ε), G′(ε) for ε = ±1, with S₊ = G(1), S₋ = −G(−1). Here always p = −p₀ with p₀ = e^{−t}, Re t > 0, t = |t|·e^{−iα}; Q = p₀² = e^{−T} with T = 2t. W(Y) = Σ_{s≥0} p₀^{s(s+1)/2}Y^s/(Q; Q)_s is ω₀ at the nome p₀, so W(Y) = ω(YQ^{1/4}; Q) with ω of v111. σ = ±1; x_σ = e^{−σiπ/3}; κ = 2^{1/2}·3^{−1/4} = 1.0745699…; Cl₂ = Cl₂(π/3).

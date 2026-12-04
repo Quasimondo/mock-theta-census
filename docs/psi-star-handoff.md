@@ -670,7 +670,16 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - P98 (proved): F(T,Y) = Σ(−T)ⁿpⁿ(p;q)_nω₀(Ypⁿ) = Σ_s p^{s(s+1)/2}Y^s/(q)_s f(−Tp^{s+1}), q = p²; G′(ε) = −ε(1−p)F(ε,p). (A) F(T,Y) = F(T,qY) + pY F(pT,pY); (B) F(T,Y) = ω₀(Y) − pT F(T,pY) + p²T F(p²T,pY) (determines F). F₁(T) = F(T,p): (1−p²T²)F₁(T) − p²T F₁(pT) + p³(1+p²)T²F₁(p²T) + p³T F₁(p³T) − p⁶T²F₁(p⁴T) = Ω₁ + (p²−p)TΩ₀, Ω_m = ω₀(p^m). F₁ = Ω₁U + Ω₀V, U, V ∈ ℤ[p][[T]]. F = Σ_r C_r(Y)/(1+Tp^r), ΣC_r u^{r−1} = (p;q)∞ω₀(Yu)/(pu²;q)∞; ℋ = (−Tp;p)∞F entire; parity split ℋ_e, ℋ_o with a 2×2 system.
 - My assessment: exact frame, but the resemblance to 𝔉 is weak (order 4 + 2 inhomogeneous terms vs order 2 + 1; the Gaussian weights come from the pole-clearing product). (R2) of v116 becomes a statement about U(±1), V(±1). The test of the family hypothesis (state integral, x → −1/x) is not done.
 - python-flint trap: fmpq_series(coeffs, N) takes N as a DENOMINATOR, not a precision; use fmpq_series(coeffs) with ctx.cap.
-- Next free numbers: addendum v118, Theorem 122, Lemma P99, Observation M24, Corollary 12.
+
+**Addendum v118 (4 Dec 2026, Claude Fable 5.2): Theorem 122, the first proved statement with the tetrahedron for the kernel series.** `docs/addendum-v118.md`, `psi_star/v118/theorem.py`. In `docs/blr-components-theorems-v1.md`, Part 7.
+
+- Mario asked for step (R1) of v116. Notation there: t = −2πix (= T of v116), Q = e^{−t}, Q̃ = e^{−4π²/t}, A_c = W(iQ^c), B_c = W(−iQ^c), Ỹ_c = −ie^{2πic}Q̃^{1/4}, M_c = A_cẼ(Ỹ_c) + B_cÕ(Ỹ_c).
+- P99: (i) ω₀(Y)ω₀(−pY) + ω₀(−Y)ω₀(pY) = 2 (Wronskian; C(Y) = C(pY) → C(0)); (ii) Theorem 120 at u = ct/(2πb): ∫F dy = e^{π²/(12t)+iπc−t(1/48+c/2)}M_c; (iii) m_nB_{n+1} + m_{n+1}B_n = 2Ẽ(iQ̃^{1/4}) (the B·B terms cancel).
+- Theorem 122 (proved, given T120, Lemmas Φ, S, F of v16, Lemma L of v19): M_c = κe^{−iπc/3}e^{iCl₂/t}(1+O(|t|)), 0 < arg x ≤ arctan ½. Proof: in w = 2πby the integrand is Φ_b e^{−w²/(4t)}e^{cw}; V = −w²/4 − Li₂(−e^w); saddle w* = 2πi/3, V = π²/12 + iCl₂, V″ = i√3/2; contour Im w = 2π/3 up to Re w = 1/τ, then vertically up; on the line Im V′ = arctan(√3 tanh(r/2)), Re V′ = ½ln(2cosh r − 1); bound for Φ_b at Re w ≥ 2 by inversion + functional equation + Lemma F.
+- Corollary 12 (proved, given the Lemma of v28): max(|B_n|,|B_{n+1}|) ≥ κ⁻¹e^{Cl₂cos ε/|t|}(1+O(|t|)); ω₀(±p^{n+1}), ω₀(±p^{n+2}) not all of modular growth at p = −1 (n = −1: ω₀(±1), ω₀(±p)).
+- CORRECTION to v116 M23 (a): the decaying block A_c follows the formula only for tan ε > Cl₂/π² (ε > 5.87°); below, A_c ≈ −B_cÕ. Later remark added to v116.
+- NOT DONE: the growing block B_c (integral with odd k: factor e^{−iπkw/t}, stationary points at ±4πi/3 mod 4πi, behind the first row of poles; no stationary point for the continuation to the right of the poles). Idea: a contour between the rows of poles gives B_cÕ exactly. Also not done: uniformity in c; (R2) = U(±1), V(±1) of Lemma P98.
+- Next free numbers: addendum v119, Theorem 123, Lemma P100, Observation M24, Corollary 13.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
