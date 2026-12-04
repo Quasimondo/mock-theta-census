@@ -122,7 +122,7 @@ Proof. The series converge absolutely for |p| < 1 (Lemma P94 of v113, Lemma P96 
 
 Remarks.
 
-- **Corollary 11 of v115** stated this as a derivation from the measured law of Observation M22. Its conclusion is now proved from the single cusp p = −1 and a single ray, given the results named in Theorem 124 and the two inequalities. Observation M22 itself (the law at all cusps and in all directions) is not proved.
+- **The earlier derivation.** Corollary 11 of v115 stated this as a derivation from the measured law of Observation M22. Its conclusion is now proved from the single cusp p = −1 and a single ray, given the results named in Theorem 124 and the two inequalities. Observation M22 itself (the law at all cusps and in all directions) is not proved.
 - **For the corrections of Theorem 121:** by Lemma P93 of v111, 𝒞₂ at the special points is S₊·X₁(Q̃) + i·Q̃^{−1/4}·S₋·χ(Q̃) up to a factor. The corollary says that the two series in Q in it are outside the classes named. It says nothing about the relation (†).
 
 ---
@@ -152,10 +152,10 @@ Remark (the other order; `spiral.py`, verified at one point, and a derivation). 
 `psi_star/v121/ray.py`, complete log (60 digits; direct summation of the double series).
 
 - **The note.** The identity for the ratio to 10⁻⁶¹; the largest ratio on the range of the bound is 0.497, 0.592, 0.671, 0.690 at arg x = 26.565°, 10°, 3°, 1°, below 2^{−1/2}; beyond the range it reaches 1.39, 5.6, 17.5 at 10°, 3°, 1°.
-- **Theorem 124.** |G(ε)/(𝔄_ε·exp(−i·Cl₂/t)) − 1| on the ray at |t| = 0.2, 0.1, 0.05, 0.025: 0.0894, 0.0442, 0.0217, 0.0107 for ε = 1 and 0.1388, 0.0678, 0.0330, 0.0163 for ε = −1. For G′ at |t| = 0.1, 0.05: 0.0600, 0.0217 and 0.1173, 0.0331. The bulk r > 0.4/|t| is 10⁻⁶ of the sum at |t| = 0.025, and |t|·log|bulk| is at most 0.57, below the bound 0.82.
-- **Lemma P102 (ii).** The supremum over 0 ≤ r ≤ 0.4/|t| of |N_c|·exp(−Cl₂·cos ε/|t|) is 1.081, 1.078, 1.076 at |t| = 0.1, 0.05, 0.025 (κ = 1.0746); of |a_{−r−1}|·exp(−Cl₂·cos ε/|t|): 0.765, 0.762, 0.761 (κ/√2 = 0.7599); of |M_c|·exp((Cl₂ − 0.0371)·cos ε/|t|): below 1. (iv) at two generic points to 10⁻⁶¹.
-- **Lemma P102 (iii).** max h = π²/10 to 40 digits. On the radius at |t| = 0.2, 0.1, 0.05: |t|·log|G(±1)| is between −0.1 and 0.12; |t|·log|G′(1)| = 1.006, 0.833, 0.728 and |t|·log|G′(−1)| = 1.128, 0.987, 0.900, falling towards the values (5/7)·π²/12 = 0.587 and π²/12 = 0.822 of Observation M22 (iii).
-- **Lemma P95 (iv)** on the ray: G − G′ against α_ε·ℋ(ε) + β_ε·ℋ(ε/p), to 10⁻⁵²; |t|·log|G − G′| = 0.40 to 0.58, below the bound 0.64.
+- **The sums on the ray (Theorem 124).** |G(ε)/(𝔄_ε·exp(−i·Cl₂/t)) − 1| on the ray at |t| = 0.2, 0.1, 0.05, 0.025: 0.0894, 0.0442, 0.0217, 0.0107 for ε = 1 and 0.1388, 0.0678, 0.0330, 0.0163 for ε = −1. For G′ at |t| = 0.1, 0.05: 0.0600, 0.0217 and 0.1173, 0.0331. The bulk r > 0.4/|t| is 10⁻⁶ of the sum at |t| = 0.025, and |t|·log|bulk| is at most 0.57, below the bound 0.82.
+- **The blocks at real c (Lemma P102 (ii)).** The supremum over 0 ≤ r ≤ 0.4/|t| of |N_c|·exp(−Cl₂·cos ε/|t|) is 1.081, 1.078, 1.076 at |t| = 0.1, 0.05, 0.025 (κ = 1.0746); of |a_{−r−1}|·exp(−Cl₂·cos ε/|t|): 0.765, 0.762, 0.761 (κ/√2 = 0.7599); of |M_c|·exp((Cl₂ − 0.0371)·cos ε/|t|): below 1. (iv) at two generic points to 10⁻⁶¹.
+- **The radius (Lemma P102 (iii)).** max h = π²/10 to 40 digits. On the radius at |t| = 0.2, 0.1, 0.05: |t|·log|G(±1)| is between −0.1 and 0.12; |t|·log|G′(1)| = 1.006, 0.833, 0.728 and |t|·log|G′(−1)| = 1.128, 0.987, 0.900, falling towards the values (5/7)·π²/12 = 0.587 and π²/12 = 0.822 of Observation M22 (iii).
+- **The theta part (Lemma P95 (iv) of v114)** on the ray: G − G′ against α_ε·ℋ(ε) + β_ε·ℋ(ε/p), to 10⁻⁵²; |t|·log|G − G′| = 0.40 to 0.58, below the bound 0.64.
 - **(I), (I′), Observation M25:** as stated. g₁, g₂ are evaluated in closed form with the dilogarithm of scipy (double precision) and compared with quadrature of the integrals at one point.
 
 ---

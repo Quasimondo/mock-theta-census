@@ -1687,7 +1687,7 @@ Proof. The series converge absolutely for |p| < 1 (Lemma P94 of v113, Lemma P96 
 
 Remarks.
 
-- **Corollary 11 of v115** stated this as a derivation from the measured law of Observation M22. Its conclusion is now proved from the single cusp p = −1 and a single ray, given the results named in Theorem 124 and the two inequalities. Observation M22 itself (the law at all cusps and in all directions) is not proved.
+- **The earlier derivation.** Corollary 11 of v115 stated this as a derivation from the measured law of Observation M22. Its conclusion is now proved from the single cusp p = −1 and a single ray, given the results named in Theorem 124 and the two inequalities. Observation M22 itself (the law at all cusps and in all directions) is not proved.
 - **For the corrections of Theorem 121:** by Lemma P93 of v111, 𝒞₂ at the special points is S₊·X₁(Q̃) + i·Q̃^{−1/4}·S₋·χ(Q̃) up to a factor. The corollary says that the two series in Q in it are outside the classes named. It says nothing about the relation (†).
 
 ---
