@@ -14,6 +14,9 @@ HEAD = re.compile(r"^#{1,4} ")
 def norm(lab): return lab.replace("'", "′")
 def status_of(paren, kind):
     p = paren.lower()
+    lead = p.strip()
+    if lead.startswith('proved, given') or lead.startswith('proved given'): return 'proved-given'
+    if lead.startswith('proved'): return 'proved'
     p = re.sub(r'\b(not|un)\s*proved\b|\bnot yet proved\b|\bwithout (?:a )?proof\b', 'unproved', p)   # "verified; not proved" is not "proved"
     for key, st in (('conjecture', 'conjecture'), ('unproved', 'verified'), ('proved, given', 'proved-given'), ('proved', 'proved'), ('classical', 'classical'),
                     ('literature', 'literature'), ('from memory', 'from-memory'), ('derivation', 'derivation'), ('heuristic', 'heuristic'),
@@ -36,17 +39,19 @@ for f in files:
     titles[v] = re.sub(r'^# Mock theta search: addendum v?\d* ?', '', lines[0]).strip(' ()')[:300] if lines else ''
     ck = [l for l in lines if l.startswith('**Independent check**')]
     check_text[v] = ' '.join(ck)
-    in_summary = False; cur = None; buf = []
+    in_summary = False; cur = None; buf = []; seen_head = False
     def flush():
         if cur is not None: blocks.append((cur, v, '\n'.join(buf)))
     for i, line in enumerate(lines):
+        if HEAD.match(line) and not line.startswith('# '):
+            seen_head = True
         if HEAD.match(line):
             in_summary = bool(re.match(r'^## 0\.', line)) or 'Summary' in line
             flush(); cur = None; buf = []
             continue
         if line.startswith('**Independent check**') or line.startswith('**Later remark'):
             flush(); cur = None; buf = []; continue
-        m = DECL.search(line)
+        m = DECL.search(line) if seen_head else None
         if m and (line.lstrip().startswith('**') or re.match(r'^\s*(\d+\.|-)\s+\*\*', line)) and '.' not in m.group(2):
             kind, lab, rest = m.group(1), norm(m.group(2)), m.group(3)
             if lab == '' or re.match(r'^\d+\.\d', lab): continue
@@ -103,6 +108,24 @@ for nid, v, text in blocks:
         if m.group(3):
             for lab in re.split(r', | and | or |–', m.group(2)):
                 if lab and not re.search(r'\d', lab): alias.setdefault(v, {})[(KPL[m.group(1)], norm(lab))] = m.group(3)
+# statuses of the parts: "(a) (proved, given Theorem 68) …  (b) (derivation; verified) …" inside the statement
+PART = re.compile(r"(?:^|[\s—–-])\(([a-h]|i{1,3}|iv|v|vi{0,3})\)\s*\(((?:proved|derivation|verified|heuristic|classical|conjecture|from memory|literature|not proved)[^()]{0,200})\)")
+for nid, v, text in blocks:
+    if v != nodes[nid]['v']: continue
+    head = text[:2500]
+    for m in PART.finditer(head):
+        lab = m.group(1); st = status_of(m.group(2), nodes[nid]['kind'])
+        if not any(p[0] == lab for p in nodes[nid].setdefault('parts', [])): nodes[nid]['parts'].append([lab, st, m.group(2)[:120]])
+RANK = {'proved': 0, 'classical': 1, 'literature': 1, 'proved-given': 2, 'from-memory': 3, 'verified': 4, 'derivation': 5, 'heuristic': 5, 'conjecture': 6}
+for n in nodes.values():
+    ps = n.get('parts') or []
+    sts = {p[1] for p in ps}
+    soft = {'verified', 'derivation', 'heuristic', 'conjecture', 'from-memory'}
+    if len(sts) > 1 and sts & soft and sts - soft: n['status'] = 'mixed'
+    elif len(sts) > 1 and not sts & soft: n['status'] = 'proved-given' if 'proved-given' in sts else 'proved'
+    elif len(sts) > 1: n['status'] = max(sts, key=lambda x: RANK.get(x, 4))
+    elif len(sts) == 1 and n['status'] == 'stated': n['status'] = sts.pop()
+    elif n['status'] in ('proved', 'proved-given') and re.search(r'\bverified (?:below|above|only|at)\b', n['paren']): n['status'] = 'mixed'
 edges = set(); guesses = set()
 for nid, v, text in blocks:
     refs = []

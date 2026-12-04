@@ -9,7 +9,7 @@
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <style>
 :root{color-scheme:dark;--bg:#1a2123;--panel:#222b2e;--panel2:#1e2629;--ink:#eef0ea;--muted:#a7b1ae;--faint:#6f7c79;--line:#38454a;--teal:#5fd3c0;--chalk:#f3e9a6;
---c-proved:#5fd3c0;--c-given:#7fa8e8;--c-verified:#f3e9a6;--c-derivation:#f0a35e;--c-classical:#9aa5a2;--c-stated:#c9c3b6;--c-conjecture:#e88fb4}
+--c-proved:#5fd3c0;--c-given:#7fa8e8;--c-verified:#f3e9a6;--c-derivation:#f0a35e;--c-classical:#9aa5a2;--c-stated:#c9c3b6;--c-conjecture:#e88fb4;--c-mixed:#5fd3c0}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:14px/1.5 "IBM Plex Sans",system-ui,sans-serif}
 a{color:var(--teal)}
@@ -95,9 +95,9 @@ aside h3{font:600 13px "IBM Plex Sans";text-transform:uppercase;letter-spacing:.
 </div>
 <script>
 const COL = {'proved':'var(--c-proved)','proved-given':'var(--c-given)','verified':'var(--c-verified)','derivation':'var(--c-derivation)','heuristic':'var(--c-derivation)',
-  'classical':'var(--c-classical)','literature':'var(--c-classical)','from-memory':'var(--c-classical)','stated':'var(--c-stated)','conjecture':'var(--c-conjecture)'};
+  'classical':'var(--c-classical)','literature':'var(--c-classical)','from-memory':'var(--c-classical)','stated':'var(--c-stated)','conjecture':'var(--c-conjecture)','mixed':'var(--c-proved)'};
 const STNAME = {'proved':'proved','proved-given':'proved, given …','verified':'verified (numerics)','derivation':'derivation','heuristic':'heuristic','classical':'classical',
-  'literature':'literature','from-memory':'from memory','stated':'no status given','conjecture':'conjecture'};
+  'literature':'literature','from-memory':'from memory','stated':'no status given','conjecture':'conjecture','mixed':'mixed: some parts proved, some only verified or derived'};
 let data, nodes, byId, ups, downs, showGuess = true, sel = null, showLabels = false;
 const svg = d3.select('#svg'), g = svg.append('g'), gLane = g.append('g'), gAxis = g.append('g').attr('class','axis'), gE = g.append('g'), gN = g.append('g');
 const tip = document.getElementById('tip'), side = document.getElementById('side');
@@ -130,6 +130,7 @@ function init(d){
     .on('click', (e, n) => { e.stopPropagation(); select(n.id, true); })
     .on('mouseenter', (e, n) => showTip(e, n)).on('mousemove', (e, n) => moveTip(e)).on('mouseleave', () => tip.style.display = 'none');
   ng.append('circle').attr('r', n => n.r).attr('fill', n => COL[n.status] || 'var(--c-stated)');
+  ng.filter(n => n.status === 'mixed').append('path').attr('d', n => `M0,${-n.r}A${n.r},${n.r} 0 0,1 0,${n.r}Z`).attr('fill', 'var(--c-derivation)').style('pointer-events','none');
   ng.append('text').attr('x', n => n.r + 2).attr('y', 3).text(n => shortName(n));
   svg.on('click', () => select(null));
   const want = new URLSearchParams(location.search).get('by');
@@ -140,8 +141,8 @@ function init(d){
 }
 let W, X, vmin, vmax, links; const layouts = {}; let lanes = [];
 const STATUS_BANDS = [['proved','proved'],['proved-given','proved, given …'],['classical','classical, literature, from memory'],['stated','no status in the label'],
-  ['verified','verified numerically'],['derivation','derivation, heuristic'],['conjecture','conjecture']];
-const bandOfStatus = st => ({'literature':2,'from-memory':2,'heuristic':5}[st] ?? STATUS_BANDS.findIndex(b => b[0] === st));
+  ['mixed','mixed'],['verified','verified numerically'],['derivation','derivation, heuristic'],['conjecture','conjecture']];
+const bandOfStatus = st => ({'literature':2,'from-memory':2,'heuristic':6}[st] ?? STATUS_BANDS.findIndex(b => b[0] === st));
 function run(yTarget, ystrength, charge){
   const rnd = d3.randomLcg(0.37);
   const P = nodes.map(n => ({id:n.id, v:n.v, r:n.r, x:X(n.v) + (rnd() - .5)*4, y:yTarget(n) + (rnd() - .5)*40}));
@@ -227,6 +228,7 @@ function panel(n, up, down){
   ${n.proves && n.proves.length ? `<h3>Turns into a theorem</h3><div class="reflist">${n.proves.map(x => refChip(x)).join('')}</div>` : ''}
   <p class="muted" style="margin:10px 0 4px">Stated in <a href="${gh}" target="_blank" rel="noopener">addendum v${n.v}</a>${n.also.length ? ', restated or revised in ' + n.also.map(v => `<a href="${data.repo}/blob/main/docs/addendum-v${v}.md" target="_blank" rel="noopener">v${v}</a>`).join(', ') : ''}.</p>
   <p class="small" style="margin:0 0 10px">${esc(data.addenda[n.v]||'')}</p>
+  ${n.parts && n.parts.length ? `<h3>Status of the parts</h3><div class="legend">${n.parts.map(p => `<span class="sw" style="background:${COL[p[1]]}"></span><span>(${esc(p[0])}) ${esc(p[2])}</span>`).join('')}</div>` : ''}
   ${n.paren ? `<h3>Label in the text</h3><div class="muted">(${esc(n.paren)})</div>` : ''}
   <h3>Statement (start)</h3><div class="stmt">${esc(n.text.replace(/\*\*/g,''))}</div>
   <h3>Cites directly (${direct.length})</h3><div class="reflist">${direct.map(x => refChip(x, n.guess.includes(x))).join('') || '<span class="muted">nothing by name</span>'}</div>
@@ -236,12 +238,12 @@ function panel(n, up, down){
   side.querySelectorAll('.ref').forEach(el => el.onclick = () => select(el.dataset.id, true));
 }
 function weak(up, id){
-  const w = [...up.keys()].filter(x => x !== id).map(x => byId.get(x)).filter(m => ['verified','derivation','heuristic','stated','from-memory','conjecture'].includes(m.status) || (!m.checked && !m.stress.length));
+  const w = [...up.keys()].filter(x => x !== id).map(x => byId.get(x)).filter(m => ['verified','derivation','heuristic','stated','from-memory','conjecture','mixed'].includes(m.status) || (!m.checked && !m.stress.length));
   if (!w.length) return '';
-  const unchecked = w.filter(m => !m.checked && !m.stress.length), soft = w.filter(m => ['verified','derivation','heuristic','from-memory','conjecture'].includes(m.status) && !isUp(m)),
+  const unchecked = w.filter(m => !m.checked && !m.stress.length), soft = w.filter(m => ['verified','derivation','heuristic','from-memory','conjecture','mixed'].includes(m.status) && !isUp(m)),
         softUp = w.filter(m => ['verified','derivation','heuristic','from-memory','conjecture'].includes(m.status) && isUp(m));
   return `<h3>In the chain below it</h3>
-  ${soft.length ? `<div class="muted" style="margin-bottom:4px">not proved (numerics, derivations, conjectures): ${soft.length}</div><div class="reflist">${soft.map(m => refChip(m.id)).join('')}</div>` : ''}
+  ${soft.length ? `<div class="muted" style="margin-bottom:4px">not proved, or proved only in part (numerics, derivations, conjectures, mixed): ${soft.length}</div><div class="reflist">${soft.map(m => refChip(m.id)).join('')}</div>` : ''}
   ${softUp.length ? `<div class="muted" style="margin:8px 0 4px">observations cited here that were proved later (check that the citing result uses the proved form): ${softUp.length}</div><div class="reflist">${softUp.map(m => refChip(m.id)).join('')}</div>` : ''}
   ${unchecked.length ? `<div class="muted" style="margin:8px 0 4px">neither named in a check note nor in a stress report: ${unchecked.length}</div><div class="reflist">${unchecked.map(m => refChip(m.id)).join('')}</div>` : ''}`;
 }
@@ -253,7 +255,7 @@ function overview(){
   <p class="muted">Every labelled result of the addenda v${d3.min(nodes, n => n.v)}–v${d3.max(nodes, n => n.v)} is a dot, placed left to right by the addendum that states it. Top to bottom it is arranged by topic (a strand of the project, a range of addenda), by the depth of the chain below it (foundations at the bottom), or by status; choose with “Arrange by”. The layout is the same on every visit. A line joins a result to each earlier result its statement or proof cites by name. Where a theorem's label names an observation it proves (“Theorem 34 (Observation F2 of v38; proved …)”), that is not a citation: the observation is marked as proved later. Click a dot to see the chain below it (teal) and above it (pink); drag to pan, scroll to zoom.</p>
   <div class="stat"><span><b>${nodes.length}</b> results</span><span><b>${ne}</b> citations</span><span><b>${nodes.filter(n => n.checked).length}</b> named in a check note</span><span><b>${nodes.filter(n => n.stress.length).length}</b> in a stress report</span></div>
   <h3>Colour: status as labelled in the text</h3>
-  <div class="legend">${Object.entries({'proved':'proved','proved-given':'proved, given other results or the literature','verified':'verified numerically (observations)','derivation':'derivation or heuristic','classical':'classical, literature, from memory','stated':'no status in the label','conjecture':'conjecture'}).map(([k, t]) => `<span class="sw" style="background:${COL[k]}"></span><span>${t} <span class="small">${(c.get(k)||0) + (k==='derivation'?(c.get('heuristic')||0):0) + (k==='classical'?(c.get('literature')||0)+(c.get('from-memory')||0):0)}</span></span>`).join('')}
+  <div class="legend">${Object.entries({'proved':'proved','proved-given':'proved, given other results or the literature','verified':'verified numerically (observations)','derivation':'derivation or heuristic','classical':'classical, literature, from memory','mixed':'mixed: some parts proved, some only verified or derived (half orange)','stated':'no status in the label','conjecture':'conjecture'}).map(([k, t]) => `<span class="sw" style="background:${COL[k]}"></span><span>${t} <span class="small">${(c.get(k)||0) + (k==='derivation'?(c.get('heuristic')||0):0) + (k==='classical'?(c.get('literature')||0)+(c.get('from-memory')||0):0)}</span></span>`).join('')}
   <span class="sw ring"></span><span>white ring: named in a check note of the second model</span>
   <span class="sw up"></span><span>dashed teal ring: an observation that was proved later (${nodes.filter(isUp).length})</span></div>
   <p class="small">Size: how many results cite it directly. Dashed lines: ${ng} citations of a letter label (Lemma L, Proposition M) without “of vNN”, resolved to the nearest earlier declaration.</p>
