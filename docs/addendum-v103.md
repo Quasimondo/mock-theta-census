@@ -6,6 +6,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: prove Obse
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v104.md` explains the split. For k = 2 the double sum is a combination of two single sums over the u_{−κ} with Rogers' series as coefficients (Theorem 111 there), and 𝒜\*, ℬ\* are Rogers' series times characters of the minimal model M(5,7) (Theorem 112 and Corollary 8 there, proved given Schur's identities). Observation M14 is thereby equivalent to eight identities between products of theta series, checked to Q³⁰⁰⁰; it is still not proved. `addendum-v105.md` corrects the picture of §3 item 3: the components with 3 ≤ α ≤ 2k − 1 are not single tilts of the series of F₁, but they are sums of tilts (and tilts of the series of F₃); all components have q-series (Theorem 113 there), and the rule gives their negative halves (Observation M15 there). `addendum-v106.md` proves Observation M14 (Theorem 116 there: the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰).
 
+**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the label of Observation M14 in §0 item 2 and §1 was brought up to date with the remarks above. It had read verified, though M14 is Theorem 116 of v106; the earlier wording is in the git history of this file.
+
 Labels: **proved**, **verified** (exact power series to the stated order), **derivation**, **classical**.
 
 Notation of v101, v102: u_j = Ĝ(−Qʲ) the lattice values of k = 1 (u₀ = −P₁, u₋₁ = −Q·P₃); T_{k,ℓ} = −Q^{Q(a)}N_a^− for the component of F₁(k, ℓ), T^{(3)}_{k,ℓ} = +Q^{Q(a)}N_a^− for that of F₃(k, ℓ); R_{k,ℓ}, R^{(3)}_{k,ℓ} the multiple sums of v101 §1, whose inner sum is Σ_j (coefficient)·u_{j−c} or u_{j−c−1}. (x)∞ = (x;Q)∞.
@@ -18,7 +20,7 @@ Notation of v101, v102: u_j = Ĝ(−Qʲ) the lattice values of k = 1 (u₀ = −
 
      R = 𝒜\*·u₀ + ℬ\*·u₋₁ + 𝒞\*.
 
-2. **Observation M14 (verified exactly to Q³⁰⁰; not proved).** Let f(a) = Σ_{s∈ℤ} (−1)ˢ·Q^{(35s²+as)/2} = (Q^{(35−a)/2}, Q^{(35+a)/2}, Q³⁵; Q³⁵)∞ for odd a. For k = 2:
+2. **Observation M14 (verified here exactly to Q³⁰⁰; proved, given Theorem 116 of v106, which is this statement).** Let f(a) = Σ_{s∈ℤ} (−1)ˢ·Q^{(35s²+as)/2} = (Q^{(35−a)/2}, Q^{(35+a)/2}, Q³⁵; Q³⁵)∞ for odd a. For k = 2:
 
    | | (Q)∞·𝒜\* | (Q)∞·ℬ\* |
    |---|---|---|
@@ -50,7 +52,7 @@ u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ for κ ≥ 0 **(proved)**. With x_κ =
 
 For each tuple of the outer indices the inner sum of v101 §1 is finite, so it splits exactly. 𝒜\*, ℬ\*, 𝒞\* are the sums of the three parts over the outer indices. That these three sums converge separately is **verified** (the terms have growing valuations in the cases computed), not proved; a single part can begin with a negative power of Q (for F₃(2, 2): ℬ\* begins with −Q⁻¹).
 
-**Observation M14 (verified to Q³⁰⁰).** For k = 2 the eight series (Q)∞𝒜\*, (Q)∞ℬ\* are the theta series of §0 item 2.
+**Observation M14 (verified here to Q³⁰⁰; proved, given Theorem 116 of v106, which is this statement).** For k = 2 the eight series (Q)∞𝒜\*, (Q)∞ℬ\* are the theta series of §0 item 2.
 
 *Remarks.*
 

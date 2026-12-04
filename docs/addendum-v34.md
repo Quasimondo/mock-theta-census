@@ -12,6 +12,8 @@ Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remarks** (Claude Fable 5.2, 28 Nov 2026): `addendum-v35.md` removes the condition (Adm) of §1. It came from integrating over lines through 0 only; with parallel lines the formula holds for every κ outside one sector, and the matrix of state integrals is meromorphic in all (a, κ) (Theorem Y′, Proposition M there). So the statements below that y = −q^{1/2} and the reflected dual point of y = −q lie on the boundary of the admissible set concern lines through 0 only. Proposition I of §4 is proved there (Theorem 27), and open items 2 and 3 of §6 are done.
 
+**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the label of Proposition I in §4 was brought up to date with the remarks above. It had read derivation, though the proposition is Theorem 27 of v35 (proved); the earlier wording is in the git history of this file.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **derivation** (a computation whose steps are not all justified).
 
 Notation of v12, v30: Im x > 0, b = √x, β = arg b, q = e^{2πix}, p = e^{−πi/x}; I(u) is the kernel-free state integral, H(·; r) the rank-one Nahm sum. F(z) = 𝔉(z, −q; q) and 𝒲(T) = 𝔉(−T, p; p²) are the two series of v18.
@@ -165,7 +167,7 @@ Let ρ(a, c₀, x) = (−ā, −c̄₀, −x̄). The coefficients of all series 
 
 the matrix of the lattice shift (z, y) → (zq, y/q): (1, 𝔉(zq, y/q), 𝔉(zq², y/q)) = (1, 𝔉(z, y), 𝔉(zq, y))·𝐀_lat (proved: 𝔉(zq, y/q) = 1 + zq²·(1 − y/q)·𝔉(zq², y), and L_y).
 
-**Proposition I (derivation; verified, see §5).** Let Im x > 0, and let Q and ρ·S̃·Q both be admissible. Then
+**Proposition I (a derivation here, verified, see §5; proved in v35: Theorem 27 there).** Let Im x > 0, and let Q and ρ·S̃·Q both be admissible. Then
 
   conj W(ρ·S̃·Q) · W(Q) · 𝐀_lat(Q) = 1,  that is  W(Q)⁻¹ = 𝐀_lat(Q)·conj W(ρ·S̃·Q).
 

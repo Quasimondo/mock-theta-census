@@ -6,6 +6,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the member
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): Observation M7 is proved in `addendum-v90.md` (Theorem 92), so the Corollary of §4 holds without the condition: M5 of v86 is proved, and M4 is proved given Theorem 89. §6 item 1 is done; on §4 Remark 2: the proof does not need the statement about solutions with simple poles on one spiral, it uses the direction as a second variable.
 
+**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the label of Observation M7 in §0 item 3 and §4 was brought up to date with the remark above. It had read verified, though M7 is Theorem 92 of v90; the earlier wording is in the git history of this file.
+
 Labels: **proved**, **proved, given …**, **verified** (numerics, 30 digits), **classical** (quoted from memory, checked numerically here).
 
 Notation of v81–v88. A base B with 0 < |B| < 1, J = (B;B)∞, j(t) = j(t; B), θ₁(x) = j(−x), σ the operator (σu)(z) = u(z/B). The family: (E_{B,E}) is F = 1 + (z/B)σF + E(z/B²)σ²F, and f^E_μ is its q-Borel sum in the direction μ ∉ B^ℤ (Theorem 78; −E ∉ B^{−ℕ₀}). The member y = q at the base B, that is at q = 1/B, is E = −1:
@@ -41,7 +43,7 @@ The lattice is −B^ℤ; the spiral of μ is S_μ = −μ⁻¹B^ℤ. The flat so
    - (c) L_h[n^P] = J_{P²}·n^Q/(x²·J_Q), and 𝒢^∘_Q = L[𝒢^∘_P] + (i/(2πx·J_Q))·n^Q (the constant uses the law of E₂, classical).
 
    So the member y = q follows the same rule as every other member: one direction on each side, paired by α ↦ α/x. With ν = e^{−2πiα/x} (a) fails by order 1 and (b) for 𝒰 by 0.08 to 0.7.
-3. **Observation M7 (verified to 10⁻³¹; not proved).** The solutions of v86 are
+3. **Observation M7 (verified here to 10⁻³¹; proved in v90: Theorem 92 there).** The solutions of v86 are
 
      Ĝ_d = 𝒰_μ + τ(d)·R_μ,  μ = d²Q^{1/2},  τ(d) = λ_{Q^{1/2}}(d) − ½ − λ_Q(μ).
 
@@ -175,7 +177,7 @@ So 𝒰^Q_μ = L[𝒰^P_ν].
 
 ## 4. The solutions of v86
 
-**Observation M7 (verified).** As in §0 item 3.
+**Observation M7 (verified here; proved in v90: Theorem 92 there).** As in §0 item 3.
 
 **Corollary (proved, given M7).** M4 and M5 of v86, as in §0 item 4.
 

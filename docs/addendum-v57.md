@@ -12,6 +12,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): Observation S2, in the wording of §3 with the integral Π₂, is Theorem 52 of `addendum-v66.md`: proved given Theorems 20, 37, 38 and no formula from the literature. The mock partner is Y(τ) = Ŷ(−τ), Ŷ(u) = R^{−1/8}·m(1, −R, −1) (Theorem 51 there).
 
+**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the labels of Observations S1 and S2 in §2, §3 were brought up to date with the remarks above. They had read verified only, though S1 is Theorem 45 (iii) of v61 and S2 is Theorem 52 of v66; the earlier wording is in the git history of this file.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum), **verified** (numerics to the stated precision, or exact power series to a stated order; no proof), **derivation** (a short argument from verified statements).
 
 Notation of v39–v41. u(r) = Σ (−1)ⁿr^{n²+n}(−r;r²)ₙ, v(r) = Σ (−1)ⁿr^{n²+3n}(−r;r²)ₙ, w = (u, v)ᵀ, r = e^{πiτ}. The law w(r) = N(τ) + M(τ)·w(r̃), with N two kernel integrals and M four state integrals (v39 §1), continued to Im τ < 0; there R = 1/r = e^{−πiτ}, R̃ = e^{πi/τ}, and a prime means "at −1/τ". c(τ) = e^{πi/4}·τ^{−1/2}. Signs of period 4: ε = (+, +, −, −), ε′ = (+, −, −, +). Nahm-type sums
@@ -84,7 +86,7 @@ For s = ε or ε′ let 𝔗_s(R) = −Σ_{n≥0} s_n·R^{−n(n+1)/2}·Σ_{m>n}
 
   t = −R − R⁴ + R⁷ + R¹¹ + R¹² + R¹³ + 2R¹⁴ + R¹⁵ + R¹⁶ + R¹⁷ + 2R¹⁸ + …,  s₀ = −R − 2R³ − R⁴ − 2R⁵ − 3R⁷ − 2R⁸ − 4R⁹ − 5R¹¹ − ….
 
-**Observation S1 (verified).** For Im τ < 0: n₋ + ρ₋·n₋′ = t(R), that is N + M·N′ = t(R)·V₋(R). The rigid component of every solution is g₋ = ½·t(R).
+**Observation S1 (verified here; proved, given Theorem 45 of v61, whose part (iii) is this statement).** For Im τ < 0: n₋ + ρ₋·n₋′ = t(R), that is N + M·N′ = t(R)·V₋(R). The rigid component of every solution is g₋ = ½·t(R).
 
 - How it was found: the V₋-component of N + M·N′, sampled over one period of τ → τ + 2, is 2-periodic and has integer Fourier coefficients (to about R¹⁷), which are those of 𝔗_{ε′}.
 - By the Lemma, the termwise image of μ₊ is (−R;R²)∞·Σ ε′_n R^{−n(n+1)/2} + t(R). The first term is a divergent series; formally it is (−R;R²)∞·R^{1/8} times the theta function Σ_{m odd>0} (2/m)·r^{m²/8} at r = 1/R. Dropping it gives t.
@@ -100,7 +102,7 @@ For s = ε or ε′ let 𝔗_s(R) = −Σ_{n≥0} s_n·R^{−n(n+1)/2}·Σ_{m>n}
 
 and (N_Q(−R), −R²N_Q(−R³)) = V₊(R)/(−R;R²)∞ by the two product formulas of §0 item 6 (power series, exact to R¹²⁰). So n₋ contains no Mordell integral.
 
-**Observation S2 (verified).** For Im τ < 0:
+**Observation S2 (verified here; proved, given Theorem 52 of v66, which is this statement).** For Im τ < 0:
 
   n₊ = ½·s₀(R) − ρ₊·½·s₀(R̃) + ½·R^{1/8}·(−R;R²)∞·k₂·Π₂(τ),  Π₂(τ) = ∫₀^{i∞} g₂(w)·(w − τ)^{−1/2} dw.
 

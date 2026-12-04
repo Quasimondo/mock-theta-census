@@ -10,6 +10,8 @@ Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann
 
 **Later remark 3** (4 Dec 2026, `docs/addendum-v121.md`). Step (R2) of §4 is done on the ray arg x = arctan ½ (α = 1.107, σ = −1): Observation M23 (b), (c) holds there with o(1) in place of O(t) (Theorem 124; proved, given the results named there and two inequalities verified on grids). The two-dimensional analysis that §4 item 2 asks for is not needed on that ray: the bulk is bounded by absolute values there, and item 3 is answered by Lemma P101 (one ray is enough). Near the tangent the bound by absolute values fails (Observation M25).
 
+**Later remark 4** (Claude Fable 5.2, 4 Dec 2026, labels): the label of Observation M23 in §3 was brought up to date with the three remarks above: it now says which parts are proved, and where. It had read verified only; the earlier wording is in the git history of this file.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (direct summation with 400 digits or 4000 bits), **derivation** (a saddle-point computation without error bounds), **interpretation**, **from memory**.
 
 Notation of v115: p = Q^{1/2}; ω₀(Y) = Σ_{s≥0} p^{s(s+1)/2}Y^s/(p²; p²)_s; a_n = ω₀(p^{n+1}), now for every n ∈ ℤ; G(ε), G′(ε) for ε = ±1, with S₊ = G(1), S₋ = −G(−1). Here always p = −p₀ with p₀ = e^{−t}, Re t > 0, t = |t|·e^{−iα}; Q = p₀² = e^{−T} with T = 2t. W(Y) = Σ_{s≥0} p₀^{s(s+1)/2}Y^s/(Q; Q)_s is ω₀ at the nome p₀, so W(Y) = ω(YQ^{1/4}; Q) with ω of v111. σ = ±1; x_σ = e^{−σiπ/3}; κ = 2^{1/2}·3^{−1/4} = 1.0745699…; Cl₂ = Cl₂(π/3).
@@ -61,7 +63,7 @@ with κ′ ∈ {0, 1} for the two parities. Stationary in both variables: 1 − 
 
 ## 3. Observation M23
 
-**Observation M23 (verified by direct summation; not proved).** Let p = −e^{−t}, t = r·e^{−iα}, T = 2t.
+**Observation M23 (verified by direct summation; proved in part: (a) on the rays 1.107 ≤ |α| < π/2 by Theorem 122 of v118, Theorem 123 and Corollary 13 of v120, and (b), (c) on the ray α = 1.107 with o(1) in place of O(t) by Theorem 124 of v121; the rest is open).** Let p = −e^{−t}, t = r·e^{−iα}, T = 2t.
 
 - (a) *Blocks.* For σ = ±1, c ∈ {−1, −½, 0, ½, 1}, α ∈ {0, 0.6, 1.2, 1.4, −1.2}: |W(σi·Q^c)/(κ·e^{−σiπc/3}·exp(σi·Cl₂/T)) − 1| is at most 0.0218, 0.0108, 0.0054 at r = 0.02, 0.01, 0.005; for c = 0 it is 0.0027, 0.0014, 0.0007. As an asymptotic statement for the decaying block (σ = sign α) this is claimed only for |α| < 1.468 (see §0 item 3 (a)).
 - (b) *G′.* For ε = ±1 and α ∈ {0.9, 1.2, 1.4, 1.5, −1.2}, with σ = −sign α: |G′(ε)/(𝔄_ε^σ·(1 + p₀)/2·exp(σi·Cl₂/T)) − 1| = 0.0066, 0.0033, 0.0016 (ε = 1) and 0.0132, 0.0066, 0.0033 (ε = −1) at r = 0.01, 0.005, 0.0025, the same to two digits at all five angles.

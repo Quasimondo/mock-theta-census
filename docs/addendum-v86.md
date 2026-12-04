@@ -16,6 +16,8 @@ Not yet checked by the second instance.
 
 **Stress test (round 12b)** (Claude Fable 5.2, 2 Dec 2026, summarising the tester's report; report `docs/psi-star-stress-test-v12b.md`, scripts `psi_star/stress12b/`): nothing violated; Observation M6 is extended. At the roots Q → −1 and Q → i the solution that tends to the value of the member is Ĝ^{(3)} (to between 6·10⁻⁹ and 10⁻¹¹ at −1 and between 9·10⁻⁷ and 7·10⁻¹⁰ at i, at three z; at z = 2 + 0.5i it has not converged at the ε reached), while Ĝ^{(1)} and Ĝ^{(2)} coincide exactly on these radii. At Q → 1 it is Ĝ^{(2)}, as here, and Ĝ^{(1)} = Ĝ^{(3)}. So at each of the three cusps tested exactly one solution glues to the member, the one fixed by the stabiliser of the cusp, and the other two coincide on the radius: the pattern of §0 item 8 and Remark 2. At −1 the two differ from Ĝ^{(3)} only by a term exponentially small in 1/ε, which is why §0 item 7 found the same limit for all three there. The rest of M4 holds to 1.2·10⁻³⁸ at nine further pairs (x, a); the wrong assignments fail by 0.02 to 1.0. §3 Remark 1 holds as stated: single directions fail by 0.5 to 6.2, the means over {d, 1/d} by 1.4 to 17, for four candidate pairings.
 
+**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the labels of Observations M4 and M5 in §0 and §3 were brought up to date with the remark of 2 Dec 2026 above. They had read verified only, though both follow from Theorem 92 of v90 (M4 with Theorem 91 (b) of v89, hence given Theorem 89 of v88); the earlier wording is in the git history of this file. Observation M6 is still numerical.
+
 Labels: **proved**, **classical** (quoted from memory, checked numerically here), **derivation** (a limit of a proved formula, not written as a proof), **verified** (numerics to the stated accuracy).
 
 Notation of v85. 𝒢(z; q) = Σ zⁿq^{n(n+1)/2}(q;q)ₙ; on the other side Q = 1/q, B = Q^{1/2}, Hi, t_n, Tt; Theorem 86: for Θr with Θr(ζ) − ζQ^{−3/4}Θr(ζQ^{−1/2}) = 1, the function Ĝ(z) = ½[Hi(−ζ)𝒯̂(ζ) + Hi(ζ)𝒯̂(−ζ)], 𝒯̂ = (Q;Q)∞Θr − Tt, z = −ζ², solves Ĝ(z) = 1 + (z/Q)Ĝ(z/Q) − (z/Q²)Ĝ(z/Q²). New:
@@ -39,12 +41,12 @@ Notation of v85. 𝒢(z; q) = Σ zⁿq^{n(n+1)/2}(q;q)ₙ; on the other side Q =
      𝒢(z; q) = ν₀·{ℬ₀′(½) + (2πi/x)·[−pT·I((a₁−1)/b)·𝒢(−p²T; p²) + p⁴T²·I(a₁/b)·𝒢(−p⁴T; p²)]},
 
    ν₀ = −(b/2π)·(q;q)∞·e^{−πia + πi/(4x) − πia/x}/(q^{1/8}(p²;p²)∞). The member is its own dual: the same series appears on the right at the nome p².
-4. **Observation M4 (verified to 10⁻⁷, the accuracy of the numerical derivative).** Below the axis let L[g] = ν₀^♭·{ℬ₀′(½) + (2πi/x)·[−P⁻¹T·I((a₁−1)/b)·g(−T/P²) + P⁻⁴T²·I(a₁/b)·g(−T/P⁴)]} with ν₀^♭ = −(1/(2πb))·(P²;P²)∞·e^{−πia + πi/(4x) − πia/x}/(q^{1/8}(Q;Q)∞). Then, with the functions on the right taken at the nome P²,
+4. **Observation M4 (verified here to 10⁻⁷, the accuracy of the numerical derivative; proved, given Theorem 92 of v90 and Theorem 91 of v89: the Corollary of v89 §4).** Below the axis let L[g] = ν₀^♭·{ℬ₀′(½) + (2πi/x)·[−P⁻¹T·I((a₁−1)/b)·g(−T/P²) + P⁻⁴T²·I(a₁/b)·g(−T/P⁴)]} with ν₀^♭ = −(1/(2πb))·(P²;P²)∞·e^{−πia + πi/(4x) − πia/x}/(q^{1/8}(Q;Q)∞). Then, with the functions on the right taken at the nome P²,
 
      Ĝ^{(1)} = L[Ĝ^{(1)}],  Ĝ^{(2)} = L[Ĝ^{(3)}],  Ĝ^{(3)} = L[Ĝ^{(2)}]
 
    at five values of a (two of them on the lattice) and two x. The controls Ĝ^{(2)} = L[Ĝ^{(2)}], Ĝ^{(1)} = L[Ĝ^{(2)}] fail by 0.03 to 0.4 off the lattice.
-5. **Observation M5 (verified to 30 digits).** Under x → x + 1, which leaves Q unchanged and changes Q^{1/4} to −iQ^{1/4}: Ĝ^{(1)} ↔ Ĝ^{(2)}, and Ĝ^{(3)} is unchanged.
+5. **Observation M5 (verified here to 30 digits; proved, given Theorem 92 of v90: the Corollary of v89 §4).** Under x → x + 1, which leaves Q unchanged and changes Q^{1/4} to −iQ^{1/4}: Ĝ^{(1)} ↔ Ĝ^{(2)}, and Ĝ^{(3)} is unchanged.
 6. **The picture.** S acts as the transposition (2 3) and T as (1 2): the modular group permutes the three solutions through its quotient of order six, as it permutes the three points of order two of a curve. For F in v84 the group was smaller and left one sum fixed and exchanged two; here all three are in one orbit. Consequences:
    - On the lattice z = −qᵏ the three coincide. So there the other side is a single function of Q, it is the one of v85 (the negative half of the Maass waveform at z = −1), and it satisfies the law of the integrals (the rows a = ½ and a = ½ + x of M4). In this sense the rule of v85 is what the integrals give.
    - Off the lattice, a combination λ₁Ĝ^{(1)} + λ₂Ĝ^{(2)} + λ₃Ĝ^{(3)} with λ₁ + λ₂ + λ₃ = 1 is respected by S if and only if λ₂ = λ₃ and by T if and only if λ₁ = λ₂. Only the mean of all three is respected by both.
@@ -95,7 +97,7 @@ Notation of v85. 𝒢(z; q) = Σ zⁿq^{n(n+1)/2}(q;q)ₙ; on the other side Q =
 
 Below the axis the integrals are given by Theorems 37, 38 (the code of v55, v56; the kernel integral for general c₀ needs −½ < Im(c₀ + x/2)/Im x < 3/2, which holds at c₀ = ½). The factor Φ_b(iκ/b) = (Pw̃; P²)∞/(−e^{2πic₀}; Q)∞ has its pole at c₀ = ½ in the denominator now, which gives ν₀^♭. The dual series near the trivial member is taken as 1 − η·Zr·g(Zr) with g an other side of the member at the nome P²; this is the relation (b) of v85 §1 applied to whatever continues the family.
 
-**Observation M4 (verified).** As in §0 item 4. Table of |Ĝ^{(j)}(z; Q) − L[Ĝ^{(k)}(·; P²)](a)|:
+**Observation M4 (verified here; proved, given Theorem 92 of v90 and Theorem 91 of v89: the Corollary of v89 §4).** As in §0 item 4. Table of |Ĝ^{(j)}(z; Q) − L[Ĝ^{(k)}(·; P²)](a)|:
 
 | x | a | 1 → 1 | 2 → 3 | 3 → 2 | control 2 → 2 | \|Ĝ^{(1)} − Ĝ^{(2)}\| |
 |---|---|---|---|---|---|---|
@@ -112,7 +114,7 @@ Below the axis the integrals are given by Theorems 37, 38 (the code of v55, v56;
 
 The three differences in a row are equal because the same numerical ℬ₀′ enters; its error is the 10⁻⁷. The values of Ĝ are of size 0.01 to 0.3.
 
-**Observation M5 (verified).** As in §0 item 5: at x = 0.3 − 0.6i, −0.4 − 0.7i and z = 0.7 − 0.4i, 1.07 + 0.73i, with every fractional power of Q computed from log Q and log Q − 2πi: |Ĝ^{(1)}(x + 1) − Ĝ^{(2)}(x)|, |Ĝ^{(2)}(x + 1) − Ĝ^{(1)}(x)|, |Ĝ^{(3)}(x + 1) − Ĝ^{(3)}(x)| ≤ 9·10⁻³¹; the other six differences are between 0.07 and 0.33.
+**Observation M5 (verified here; proved, given Theorem 92 of v90: the Corollary of v89 §4).** As in §0 item 5: at x = 0.3 − 0.6i, −0.4 − 0.7i and z = 0.7 − 0.4i, 1.07 + 0.73i, with every fractional power of Q computed from log Q and log Q − 2πi: |Ĝ^{(1)}(x + 1) − Ĝ^{(2)}(x)|, |Ĝ^{(2)}(x + 1) − Ĝ^{(1)}(x)|, |Ĝ^{(3)}(x + 1) − Ĝ^{(3)}(x)| ≤ 9·10⁻³¹; the other six differences are between 0.07 and 0.33.
 
 *Remarks.*
 

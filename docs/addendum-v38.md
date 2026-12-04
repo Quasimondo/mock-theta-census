@@ -11,6 +11,8 @@ Proposition X was read, not re-derived; it is a two-line argument. Observation F
 
 **Later remarks** (Claude Fable 5.2, 29 Nov 2026): `addendum-v39.md` treats open item 3 of §7, the sign twist. There the continued law does not select an other side: its double is a reflection, with one rigid and one free direction on each side of the axis. Proposition X here is the case E = −1 of Proposition H there. (30 Nov 2026:) Observation F1 is proved in `addendum-v51.md` (Corollary A there, given Theorem 28 (ii)): N is the period integral of a weight-3/2 theta pair, and ½(Θ₁, −Θ₇) is its Eichler integral; this also explains the factor ½ and makes Observation W exact. Observation F2 is proved in `addendum-v52.md` (Theorem 34, given Theorems 16, 17 of v24): below the axis the kernel integral is the period integral on its second sheet. Open item 4 of §7 is done in `addendum-v53.md`: (χ₀ − 2)° = −(3/2)A(1/q) and (F₀ − 1)° = −½A(1/q), not −A and −¼A as guessed in the last remark of §2. Open item 2 of §7 (𝒥(a) below the axis for general a) is answered in `addendum-v55.md` (Theorem 37).
 
+**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the labels of Observations F1, F2 and W in §2 to §4 were brought up to date with the remarks above. They had read verified only, though F1 is Corollary A of v51, F2 is Theorem 34 of v52, and W is the identity (F0) of v51, which holds by exact arithmetic in the 240th cyclotomic field; the earlier wording is in the git history of this file.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **from memory**.
 
 Notation of v36. r = e^{πiτ}, R = 1/r = e^{−πiτ}; Φ̃(τ) = (r^{−1/120}φ₀(r), r^{−49/120}φ₁(r))ᵀ; 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂]; N(τ) the pair of kernel integrals of Theorem 28 (i). For the type y = −q: q = e^{2πix}, Q = 1/q.
@@ -65,7 +67,7 @@ Put Θ₁(τ) = Σ_{n≥1} χ₁(n)·R^{n²/120} and Θ₇(τ) = Σ_{n≥1} χ�
 
 Since χ₁(n) = χ_A(n)·(−1)^{(n²−1)/120} and χ₇(n) = χ_B(n)·(−1)^{(n²−49)/120}: Θ₁ = R^{1/120}·A(−R), Θ₇ = R^{49/120}·B(−R).
 
-**Observation F1 (verified, 20 digits, five τ with Im τ < 0, real parts from −0.3 to 2.3).** G = ½·(Θ₁, −Θ₇), to 2·10⁻²¹.
+**Observation F1 (verified here, 20 digits, five τ with Im τ < 0, real parts from −0.3 to 2.3; proved, given Theorem 33 of v51: Corollary A there is this statement).** G = ½·(Θ₁, −Θ₇), to 2·10⁻²¹.
 
 Equivalent forms, for Im τ < 0:
 
@@ -90,7 +92,7 @@ For the type y = −q there is no law of a pair into itself; the other side is d
 
 with the kernel integral J of the type y = −q and the four values of I of Proposition M (v24), which are pure powers. Below the axis all terms continue: J and P are holomorphic on the cut plane, the powers too, and φ₀(−p), φ₁(−p) are replaced by their other sides ½·A(1/p), −½·B(1/p) (§2 with r = −p; below the axis |p| > 1). Call the results ψ₁°, ψ₀°.
 
-**Observation F2 (verified, 20 digits).** For Im x < 0:
+**Observation F2 (verified here, 20 digits; proved, given Theorem 34 of v52, which is this statement).** For Im x < 0:
 
   ψ₀°(x) = −½·A(Q²),  ψ₁°(x) = −½·Q·B(Q²),  Q = e^{−2πix}.
 
@@ -117,7 +119,7 @@ Let e_a, 1 ≤ a ≤ 59, be the standard basis and M = (√(2/60)·sin(πab/60))
 
   u₁ = e₁ − e₁₁ − e₁₉ − e₂₉ − e₃₁ − e₄₁ − e₄₉ + e₅₉,  u₇ = e₇ − e₁₃ + e₁₇ + e₂₃ + e₃₇ + e₄₃ − e₄₇ + e₅₃.
 
-**Observation W (verified to 10⁻¹⁴; a finite identity).** M maps span(u₁, u₇) to itself, and in the basis (u₁, −u₇) it is −𝒮.
+**Observation W (verified here to 10⁻¹⁴; a finite identity, proved by exact arithmetic in v51: identity (F0) there).** M maps span(u₁, u₇) to itself, and in the basis (u₁, −u₇) it is −𝒮.
 
 The coefficients of u₁, u₇ are the characters χ₁, χ₇ of §2 on 1 ≤ a ≤ 59, so Θ₁ and Θ₇ are the false theta functions Σ_a (u_j)_a·ψ_{60,a} in the variable r⁻² (exponents n²/240 there). Among sign patterns on the eight classes with a² ≡ 1 (mod 120), u₁ is the only one, up to sign, whose image is again of this form (a search over the 128 patterns, in the log).
 

@@ -6,6 +6,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: a proof of
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): the paper of Lewis and Zagier has been read (`addendum-v94.md`). The statement quoted from memory in §4 is their Theorem 1 with (1.11), for the full modular group and Re s > 0, with the minus sign and s = ½ as stated here. Congruence subgroups and vector-valued forms are not in the paper; the direction that is needed is proved for vectors in Lemma P71 of v94 by their argument. Theorem 97 there: M8 and M9 follow from three named inputs (the period relation above the axis, the same below, and the waveform of Zwegers and of Bringmann, Lovejoy and Rolen with the cone sums as its halves). Item 1 of "What is missing" in §4 is thereby done, and the second part of item 2 (closure under S) is not needed. `addendum-v95.md`: the paper of Bringmann, Lovejoy and Rolen has been read as well. Item 2 of §4 is done (Lemma P74 there: P₁, P₃ are the negative halves in the normalisation of Zwegers' functions; Theorem 98: the pair is closed under S with the matrix N). The 15 residue classes of §5 are the 15 terms of Zwegers' formula for S; 7 vanish and 8 give the two forms back. What remains for M8 and M9 are items 3 and 4 of §4. `addendum-v96.md`: items 3 and 4 are done as well. Observation M10 is Theorem 101 there (the integrals are I(0), I(1/b), I(b), I(b + 1/b) of Proposition M of v24; the route through Theorem 37 of v55 suggested in §2 Remark 1 was not needed), the law above the axis is Theorem 100, and M8, M9 are Theorem 103 (proved, given the chain of v96 §4).
 
+**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the labels of Observations M9 and M10 were brought up to date with the remarks above. They had read verified only, though M9 is the second formula of Theorem 103 of v96 and M10 is Theorem 101 of v96; the earlier wording is in the git history of this file.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics or exact series to the stated order), **literature** / **from memory** (not read today unless stated).
 
 Notation of v85, v86, v92. Im x < 0, Q = e^{−2πix}, Q̃ = e^{2πi/x} (the nome at −1/x; it is P² of v86), u_k = Ĝ(−Qᵏ) (the solution of v85 on the lattice; double sums in Theorem 94 of v92), ũ_k the same at the nome Q̃. P₁ = P of v85. s_j = sin(jπ/5).
@@ -37,7 +39,7 @@ P₃ is the cone sum of P₁ on the coset X = 10n + 1 in place of 10n + 3; its e
 
 ## 1. The companion
 
-**Observation M9 (verified exactly to Q³⁰⁰⁰).** P₃(Q) = −Q⁻¹·Ĝ(−1/Q), where by Theorem 94 (b) of v92
+**Observation M9 (verified here exactly to Q³⁰⁰⁰; proved, given Theorem 103 of v96, whose second formula is this statement).** P₃(Q) = −Q⁻¹·Ĝ(−1/Q), where by Theorem 94 (b) of v92
 
   Ĝ(−1/Q) = (Q)∞·{Σ_{a≥1} Q^{1−a}·[½Σ_{b=a}^{a+2} + Σ_{b≥a+3}] Q^{ab}/(Q)_{a+b−1} − ½Q − ½Q/(1 − Q)}.
 
@@ -57,7 +59,7 @@ in the notation of v86 §0 item 4 (ν₀^♭, ℬ₀ and I depend on a and x; th
 
   u₋ₖ(Q) = ψ^{raw} + A·ũ₀ + B·ũ₋₁,  A = ν₀^♭(2πi/x)·I(a₁),  B = ν₀^♭(2πi/x)·[Q̃^{−1}I(a₁) − Q̃^{−1/2}I(a₁ − 1)],  ψ^{raw} = ν₀^♭·{ℬ₀′(½) − (2πi/x)·I(a₁)}.
 
-**Observation M10 (verified to 3·10⁻²¹ at two x).**
+**Observation M10 (verified here to 3·10⁻²¹ at two x; proved, given Theorem 101 of v96, which is this statement).**
 
 - at a = ½ (k = 0): x·A = −(2/√5)s₂·Q^{11/60}Q̃^{−11/60} and x·B = (2/√5)s₁·Q^{11/60}Q̃^{−59/60};
 - at a = ½ + x (k = 1, the value u₋₁): x·A = (2/√5)s₁·Q^{59/60}Q̃^{−11/60} and x·B = (2/√5)s₂·Q^{59/60}Q̃^{−59/60}.

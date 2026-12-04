@@ -10,6 +10,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the constr
 
 **Correction** (Claude Fable 5.2, 1 Dec 2026, `addendum-v84.md`; the text corrected in place on 4 Dec 2026): the first version of this addendum concluded from a control that the duality of Observation D2 does not extend from the points of order two to general directions (§0 item 3, Observation D2 and Remark 2 of §2, the last row of the table in §3, open item 1). That conclusion was wrong. The control paired μ = e^{2πiu} with ν = e^{−2πiu/x}, the inverse of the corresponding direction ν = e^{2πiu/x}; the two agree only at the points of order two. With the right direction the duality holds for every direction (Theorem 83 of v84; 30 digits). The passages named now say this, and the earlier wording is in the git history of this file. The statement of §0 item 4 about the action of the law of the pair is proved there too, for every direction (Theorem 84), and the reason for the mean is Theorem 85: the law forces equal weights on g₋₁ and g_R, and the cusp 1 excludes g_{−R}.
 
+**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the labels of Observations D1 and D2 in §0 and §2 were brought up to date with the remarks above. They had read verified only, though D1 is Theorem 80 of v82 and D2 is Theorem 82 of v83; the earlier wording is in the git history of this file.
+
 Labels: **proved**, **verified** (numerics, 30 digits), **derivation**.
 
 Notation of v72, v79, v80. Im x < 0, q = e^{2πix}, Q = 1/q, P = e^{πi/x}, R = −P; J, I, c_a; z = e^{2πia}, T = P⁻¹e^{2πia/x}; V_±(R), G = ½𝔱V₋ + ½WV₊ at the nome R, s^h (v67); θ₁, the transforms of v79. New: for a base B (0 < |B| < 1) and a parameter s with −s ∉ B^{−ℕ₀} the equation
@@ -27,10 +29,10 @@ In general the member 𝔉(z, y; q) at 1/q has B = 1/q and s = −y·B.
 ## 0. Summary
 
 1. **Theorem 78 (proved).** For every (B, s) as above: the series at z = ∞ is z⁻¹Σ h_n z^{−n} with h_n = −B^{−n(n+1)/2}/(−s;B)_{n+1}; its q-Borel transform is φ(ξ) = −(1/(−s;B)∞)·Σ_j B^{j(j+1)/2}sʲ/((B;B)_j(1 − ξB^{j−1})), with poles on the one spiral B^{1−ℕ₀}; and for a direction ν ∉ B^ℤ the sum g_ν(z) = z⁻¹·Σ_n φ(νB^{−n})/θ₁(νB^{−n}z) (θ₁ in the base B) is a meromorphic solution of (E_{B,s}) on ℂ∖{0}.
-2. **Observation D1 (verified; the pair).** On the lattice, (g_ν(−1), g_ν(−1/R²)) = G + ε(ν)·V₊(R): the rigid component is that of G for every ν. And
+2. **Observation D1 (verified here; proved in v82: Theorem 80 there; the pair).** On the lattice, (g_ν(−1), g_ν(−1/R²)) = G + ε(ν)·V₊(R): the rigid component is that of G for every ν. And
    - ε(−1) + ε(R) = 0, so **G = ½(g₋₁ + g_R)**: the solution of slowest growth is the mean of the sums in the directions −1 and R;
    - ε(−R) = −s^h(R)/8, so g_{−R} is the solution W − ¼s^h (E ≡ −¼ in Theorem 53).
-3. **Observation D2 (verified; the duality).** For general a:
+3. **Observation D2 (the duality; verified here; proved, given Theorem 82 of v83, which is this statement).** For general a:
 
      f_μ(z) = c_a·[J(a/b) − I((a−1)/b)·g_ν(−T) + P⁻¹T·I(a/b)·g_ν(−T/P²)]
 
@@ -60,9 +62,9 @@ In general the member 𝔉(z, y; q) at 1/q has B = 1/q and s = −y·B.
 
 ## 2. The pair, and the duality
 
-**Observation D1 (verified).** As in §0 item 2. The values at x = 0.3 − 0.6i: ε(−1) = 0.130477 − 0.010198i = −ε(R); ε(−R) = −0.099365 − 0.040744i = −s^h(R)/8; at a general direction ε = 0.5519 − 0.6805i, and the component along V₋ is below 2·10⁻³² in all cases.
+**Observation D1 (verified here; proved in v82: Theorem 80 there).** As in §0 item 2. The values at x = 0.3 − 0.6i: ε(−1) = 0.130477 − 0.010198i = −ε(R); ε(−R) = −0.099365 − 0.040744i = −s^h(R)/8; at a general direction ε = 0.5519 − 0.6805i, and the component along V₋ is below 2·10⁻³² in all cases.
 
-**Observation D2 (verified).** As in §0 item 3, at a = 0.5 + 0.05i, 0.45 − 0.1i, 0.62 + 0.08i, 0.3, 0.8 − 0.3i and x = 0.3 − 0.6i, −0.4 − 0.7i: all relative differences are below 10⁻²⁹. A control with the inverse direction, u = 0.2 + 0.1i, μ = e^{2πiu}, ν = e^{−2πiu/x}, differs by 0.4 to 3; this is not the corresponding direction (that is ν = e^{2πiu/x}, for which the identity holds: v84).
+**Observation D2 (verified here; proved, given Theorem 82 of v83, which is this statement).** As in §0 item 3, at a = 0.5 + 0.05i, 0.45 − 0.1i, 0.62 + 0.08i, 0.3, 0.8 − 0.3i and x = 0.3 − 0.6i, −0.4 − 0.7i: all relative differences are below 10⁻²⁹. A control with the inverse direction, u = 0.2 + 0.1i, μ = e^{2πiu}, ν = e^{−2πiu/x}, differs by 0.4 to 3; this is not the corresponding direction (that is ν = e^{2πiu/x}, for which the identity holds: v84).
 
 *Remarks.*
 

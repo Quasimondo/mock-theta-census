@@ -6,6 +6,8 @@ Not yet checked by the second instance.
 
 **Later remark** (Claude Fable 5.2, 3 Dec 2026): `addendum-v110.md` proves Observation M17 (Theorem 120 there), with the estimate that closes the contour. The range of the angle in §2 has to be 0 < φ < π/2 − arg b, not 0 < φ < π/4 (for Re x < 0 the cone of the poles is wider than π/2); the three test points satisfy it. The function ω is the function H of Theorem 32 of v42, and Hi of v85, v86 is ω(−ζQ^{1/2}; Q): the off-lattice solutions of k = 1 are built from the kernel function of k = 2. Step 2 of §3 was tried in v110 with the three solutions of v86: the integral then equals the rule term plus a correction, a sum over the poles of the solution (Theorem 121 there), and the correction does not vanish for any of the three.
 
+**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the label of Observation M17 in §0 item 2 was brought up to date with the remark above. It had read verified, with the residue computation as a derivation, though M17 is Theorem 120 of v110; the earlier wording is in the git history of this file.
+
 Labels: **proved**, **verified**, **derivation**.
 
 Notation. ω(Y; q) = Σ_{s≥0} q^{s²/4}Y^s/(q)_s (v104 §2), E and O its even and odd parts in Y; r = q^{1/2}. For Im x > 0: b² = x, q = e(x), q̃ = e(−1/x), c_b = i(b + 1/b)/2, and Faddeev's quantum dilogarithm Φ_b(y) = (−q^{1/2}e^{2πby}; q)∞/(−q̃^{1/2}e^{2πy/b}; q̃)∞.
@@ -15,7 +17,7 @@ Notation. ω(Y; q) = Σ_{s≥0} q^{s²/4}Y^s/(q)_s (v104 §2), E and O its even 
 ## 0. Summary
 
 1. **The proposed test is empty (§1).** The law of k = 1 at the lattice point −κ is the law at 0 and −1 combined with the polynomials a_κ, b_κ, c_κ. Summed with the weights h_κ it gives back R = 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\* term by term. The integral that results is correct for a trivial reason and says nothing about the transformation of 𝒞\*.
-2. **Observation M17 (verified to 10⁻³⁰ at three pairs (x, u); the residue computation is a derivation).**
+2. **Observation M17 (verified here to 10⁻³⁰ at three pairs (x, u), the residue computation a derivation; proved, given Theorem 120 of v110, which is this statement).**
 
      ∫_C Φ_b(y)·e^{−πiy²/2 + 2πiuy} dy = −ib·e^{−πic_b²/2 + 2πiuc_b}·((q)∞/(q̃)∞)·[E·Ẽ + E·Õ + O·Ẽ − O·Õ],
 

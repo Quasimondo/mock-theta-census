@@ -12,6 +12,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Later remark** (Claude Fable 5.2, 1 Dec 2026, after round 8 of the stress test): the larger defect in §3 Remark 1 and §5 line (g), 10⁻¹² at x = 0.3 − 0.6i, was numerical and came from the N, M of the pair used here. `docs/psi-star-stress-test-v8.md` (item 1.17) finds det D, D·V₊ and D·G + d below 3·10⁻²² at four x, this one included, with two independent sets of N, M, and D·V₋ = 0.05 … 0.12. So D has rank one, as stated. The periodicity Ψ(x + 1) = Ψ(x) itself is a consequence of Theorem 67 of v73.
 
+**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the labels of Observations S3 and E and of Proposition L (§0 item 2, §3, §4) were brought up to date with the remark above. They had read verified only, though the three statements are Theorems 67 and 64 of v73 and the first form of Theorem 49 of v65; the earlier wording is in the git history of this file.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics to the stated precision, or exact power series to a stated order; no proof), **derivation**, **literature (from memory)**.
 
 Notation. Im x < 0, b = √x, Q = e^{−2πix}, P = e^{πi/x}, so |Q| < 1 and |P| < 1; Q^α = e^{−2πixα}, P^α = e^{πiα/x}. (Above the axis q = 1/Q and p = 1/P.) J(a/b) and I(a/b) are the kernel integral and the state integral of the type y = −q, continued across x > 0 (Theorem 37 of v55). 𝔉(z, y; q) = Σ zⁿq^{n(n+1)/2}(y;q)ₙ; ψ₁\*, ψ₀\* stand for F(−1) = 𝔉(−1, −q; q) and F(−q) = 𝔉(−q, −q; q). The pair of v39 is u(r) = 𝔉(−1, −r; r²), v(r) = 𝔉(−r², −r; r²). Below the axis (v57–v67): V₊(R) = (A₁, R·A₀), V₋(R) = (B₁, −R·B₀) with the sums A₁, A₀, B₁, B₀ of v57; 𝔱 and s₀ the sums of tails of v57; 𝔪(q) = m(1, q, −1); W = s₀ + (−R;R²)∞·𝔪(−R); G = ½𝔱·V₋ + ½W·V₊ (Theorem 50 of v65, the solution of Theorem 54 of v67); s^h and Z as in v67. θ₄(Q) = Σ_{n∈ℤ} (−1)ⁿQ^{n²}, ψ(Q) = Σ_{n≥0} Q^{n(n+1)/2}.
@@ -21,7 +23,7 @@ Notation. Im x < 0, b = √x, Q = e^{−2πix}, P = e^{πi/x}, so |Q| < 1 and |P
 ## 0. Summary
 
 1. **Where the cusp 1 is.** The three half-period points of the family are permuted by the modular group: the pair (u, v) (fixed by the theta group), the pair at −r, and ψ₁\*, ψ₀\*. The strip form of Theorem Z of v18 at a = ½ and a = ½ + x is the law between the last two: (ψ₁\*, ψ₀\*)(q) = 𝒩(x) + ℳ(x)·(u, v)(−p). Below the axis −P = e^{πi(1+1/x)}, so R = −P is the point u = 1 − 1/w of the cusp 1 with w = −x, and the local parameter q_w of v71 is Q.
-2. **Observation S3 (verified to 10⁻²³ at three x; the first 17 coefficients against exact series).** For Im x < 0
+2. **Observation S3 (verified here to 10⁻²³ at three x, the first 17 coefficients against exact series; proved, given Theorem 67 of v73, which is this statement).** For Im x < 0
 
      𝒩(x) + ℳ(x)·G(−P) = X(Q)·U₊(Q) + Y(Q)·U₋(Q),
 
@@ -92,7 +94,7 @@ h_e, h′_e are power series in Q; h_o ∈ Q^{3/4}ℤ[[Q]], h′_o ∈ Q^{1/4}�
 
 ## 3. The observations
 
-**Observation S3 (verified).** For Im x < 0: Ψ = 𝒩 + ℳ·G(−P) = X(Q)·U₊(Q) + Y(Q)·U₋(Q), with X, Y of §0 item 2.
+**Observation S3 (verified here; proved, given Theorem 67 of v73, which is this statement).** For Im x < 0: Ψ = 𝒩 + ℳ·G(−P) = X(Q)·U₊(Q) + Y(Q)·U₋(Q), with X, Y of §0 item 2.
 
 - At x = 0.3 − 0.6i, −0.4 − 0.7i, 0.1 − 0.45i the two sides agree to 8·10⁻²⁴ (22 digits; J and I from the formulas of Theorem 37).
 - Ψ(x + 1) = Ψ(x) to 10⁻²³. The Fourier coefficients of Ψ, from 36 points on Im x = −0.4, agree with the exact coefficients of X·U₊ + Y·U₋ up to Q¹⁶ (largest difference 5·10⁻⁶, at Q¹⁶), and the coefficients of Q⁻³, Q⁻², Q⁻¹ vanish to 10⁻²⁵.
@@ -100,7 +102,7 @@ h_e, h′_e are power series in Q; h_o ∈ Q^{3/4}ℤ[[Q]], h′_o ∈ Q^{1/4}�
 
 How it was found: the Fourier coefficients of Ψ₁, Ψ₀ are half-integers; the termwise image of Theorem 32 with tails accounts for a small part; the rest, divided by (−Q;Q)∞ and resolved in the frame, is ½ in one component and a series in the other whose product with θ₄ has the coefficients of a Lambert series.
 
-**Observation E (verified).** ℳ(x)·V₊(−P) = κ₊(x)·U₊(Q) and ℳ(x)·V₋(−P) = κ₋(x)·U₋(Q), κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, κ₋ = i·Q^{−1/4}·κ₊ (below 8·10⁻²³ at the three x). These are the analogues of the eigen-relations M·V±(R̃) = ρ±·V±(R) of v57 for a law between two different points. They should follow from the matrix form of Theorem Z (Theorem 20 of v30); not done.
+**Observation E (verified here; proved, given Theorem 64 of v73, which is this statement).** ℳ(x)·V₊(−P) = κ₊(x)·U₊(Q) and ℳ(x)·V₋(−P) = κ₋(x)·U₋(Q), κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, κ₋ = i·Q^{−1/4}·κ₊ (below 8·10⁻²³ at the three x). These are the analogues of the eigen-relations M·V±(R̃) = ρ±·V±(R) of v57 for a law between two different points. They should follow from the matrix form of Theorem Z (Theorem 20 of v30); not done.
 
 *Remarks.*
 
@@ -110,7 +112,7 @@ How it was found: the Fourier coefficients of Ψ₁, Ψ₀ are half-integers; th
 
 ## 4. Proposition L and Theorem 63
 
-**Proposition L (literature, from memory; verified).** For Im τ > 0, q = e^{2πiτ}, X = e^{−πi/τ}:
+**Proposition L (literature, from memory, verified here; proved in v73: it is the first form of Theorem 49 of v65).** For Im τ > 0, q = e^{2πiτ}, X = e^{−πi/τ}:
 
   q^{−1/8}·𝔪(q) + (−iτ)^{−1/2}·X^{−1/4}·𝔐(X) = ½·∫_ℝ e^{πiτy²}/cosh(πy) dy.
 

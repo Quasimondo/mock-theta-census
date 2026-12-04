@@ -6,6 +6,8 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Later remark** (Claude Fable 5.2, 1 Dec 2026): the construction asked for in §2 is carried out numerically in `addendum-v81.md`: the q-Borel sums exist for the dual pair too (Theorem 78 there); its canonical solution G is the mean of the sums in the directions −1 and R; and the formula of Theorem Z holds below the axis for all z with F° on one side and that mean on the other (verified to 30 digits at general a), direction by direction at the three points of order two.
 
+**Later remark 2** (Claude Fable 5.2, 4 Dec 2026, after a question about a proof attempt by another model): Observation L1 is a theorem, for every k ∈ ℤ and every x with Im x < 0, and has been since `addendum-v83.md`. *The first equality.* At a = ½ + kx one has T = 1, so Theorem 82 of v83 reads F°(−qᵏ) = c_a·[J(a/b) − I((a−1)/b)·U°(−1) + P⁻¹·I(a/b)·U°(−1/P²)] with U° = ½(g₋₁ + g_R), and (U°(−1), U°(−1/P²)) = G by Theorem 80 of v82 (ε(−1) + ε(R) = 0). The right side is Ψ°_k. The lattice points are not poles of F°, which lie on ±Q^{ℤ+1/2}. *The second equality* does not need the integrals: by Theorem 77 (b) of v79, f_μ(−Q^{−k}) = −(−1)ᵏQ^{k(k+1)/2}·[Ψ_k − m(1, Q, μ)·ν_k]/(2(−Q;Q)∞), and the mean over μ = ±Q^{1/2} has Ψ̂_k in the bracket by Theorem 75 (b) of v77. So L1 is proved, given Theorem 82 (given Theorems 64, 66, 67 of v73 as stated there, and fewer by the remark of 2 Dec 2026 at the top of v83) and Theorem 75 (given Theorems 66, 67 of v73). *A second proof* is the induction over k sketched after the table in §1: the relations of the integrals under a → a + x that it asks for are Lemma P49 (a) of v83, so Ψ°_k solves the recurrence (R) of v78, and the values at k = 0, 1 are Theorem 67 with Theorem 75 (a). These relations have three terms. The attempt mentioned above was this induction with relations of two terms for c_a·J and c_a·I, which do not hold, and with a growth condition, which a recurrence of order two with two given neighbouring values does not need. The label in §1 was brought up to date on this day (it had read verified only; the earlier wording is in the git history of this file).
+
 Labels: **verified** (numerics), **derivation**.
 
 Notation of v72, v75, v79. Im x < 0, q = e^{2πix}, Q = 1/q, P = e^{πi/x}; J, I, c_a = i·P₀·e^{−πia}; G = (G₁, G₂) = ½𝔱V₋ + ½WV₊ at the nome −P, the canonical solution of the pair; F°; Ψ̂_k; z = e^{2πia}, T = P⁻¹·e^{2πia/x} (the argument of the dual series in Theorem Z of v18, written with P = 1/p).
@@ -20,7 +22,7 @@ For a = ½ + kx, k ∈ ℤ: z = −qᵏ and T = 1. So the formula of Theorem Z, 
 
 Ψ°₀ = Ψ₁° and Ψ°₁ = Ψ₀° are the two functions of v72 (Theorem 67).
 
-**Observation L1 (verified).** Ψ°_k = F°(−qᵏ) = −(−1)ᵏQ^{k(k+1)/2}·Ψ̂_k/(2(−Q;Q)∞) for k = −3, …, 4, at x = 0.3 − 0.6i and −0.4 − 0.7i.
+**Observation L1 (verified here; for all k and all x with Im x < 0 proved, given Theorem 82 of v83 and Theorem 75 of v77: see the remark of 4 Dec 2026 at the top).** Ψ°_k = F°(−qᵏ) = −(−1)ᵏQ^{k(k+1)/2}·Ψ̂_k/(2(−Q;Q)∞) for k = −3, …, 4, at x = 0.3 − 0.6i and −0.4 − 0.7i.
 
 | k | −3 | −2 | −1 | 0 | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|---|---|---|---|

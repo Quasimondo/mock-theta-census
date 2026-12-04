@@ -1681,7 +1681,7 @@ Let ρ(a, c₀, x) = (−ā, −c̄₀, −x̄). The coefficients of all series 
 
 the matrix of the lattice shift (z, y) → (zq, y/q): (1, 𝔉(zq, y/q), 𝔉(zq², y/q)) = (1, 𝔉(z, y), 𝔉(zq, y))·𝐀_lat (proved: 𝔉(zq, y/q) = 1 + zq²·(1 − y/q)·𝔉(zq², y), and L_y).
 
-**Proposition I (derivation; verified, see §5).** Let Im x > 0, and let Q and ρ·S̃·Q both be admissible. Then
+**Proposition I (a derivation here, verified, see §5; proved in v35: Theorem 27 there).** Let Im x > 0, and let Q and ρ·S̃·Q both be admissible. Then
 
   conj W(ρ·S̃·Q) · W(Q) · 𝐀_lat(Q) = 1,  that is  W(Q)⁻¹ = 𝐀_lat(Q)·conj W(ρ·S̃·Q).
 
@@ -2060,7 +2060,7 @@ Put Θ₁(τ) = Σ_{n≥1} χ₁(n)·R^{n²/120} and Θ₇(τ) = Σ_{n≥1} χ�
 
 Since χ₁(n) = χ_A(n)·(−1)^{(n²−1)/120} and χ₇(n) = χ_B(n)·(−1)^{(n²−49)/120}: Θ₁ = R^{1/120}·A(−R), Θ₇ = R^{49/120}·B(−R).
 
-**Observation F1 (verified, 20 digits, five τ with Im τ < 0, real parts from −0.3 to 2.3).** G = ½·(Θ₁, −Θ₇), to 2·10⁻²¹.
+**Observation F1 (verified here, 20 digits, five τ with Im τ < 0, real parts from −0.3 to 2.3; proved, given Theorem 33 of v51: Corollary A there is this statement).** G = ½·(Θ₁, −Θ₇), to 2·10⁻²¹.
 
 Equivalent forms, for Im τ < 0:
 
@@ -2085,7 +2085,7 @@ For the type y = −q there is no law of a pair into itself; the other side is d
 
 with the kernel integral J of the type y = −q and the four values of I of Proposition M (v24), which are pure powers. Below the axis all terms continue: J and P are holomorphic on the cut plane, the powers too, and φ₀(−p), φ₁(−p) are replaced by their other sides ½·A(1/p), −½·B(1/p) (§2 with r = −p; below the axis |p| > 1). Call the results ψ₁°, ψ₀°.
 
-**Observation F2 (verified, 20 digits).** For Im x < 0:
+**Observation F2 (verified here, 20 digits; proved, given Theorem 34 of v52, which is this statement).** For Im x < 0:
 
   ψ₀°(x) = −½·A(Q²),  ψ₁°(x) = −½·Q·B(Q²),  Q = e^{−2πix}.
 
@@ -2112,7 +2112,7 @@ Let e_a, 1 ≤ a ≤ 59, be the standard basis and M = (√(2/60)·sin(πab/60))
 
   u₁ = e₁ − e₁₁ − e₁₉ − e₂₉ − e₃₁ − e₄₁ − e₄₉ + e₅₉,  u₇ = e₇ − e₁₃ + e₁₇ + e₂₃ + e₃₇ + e₄₃ − e₄₇ + e₅₃.
 
-**Observation W (verified to 10⁻¹⁴; a finite identity).** M maps span(u₁, u₇) to itself, and in the basis (u₁, −u₇) it is −𝒮.
+**Observation W (verified here to 10⁻¹⁴; a finite identity, proved by exact arithmetic in v51: identity (F0) there).** M maps span(u₁, u₇) to itself, and in the basis (u₁, −u₇) it is −𝒮.
 
 The coefficients of u₁, u₇ are the characters χ₁, χ₇ of §2 on 1 ≤ a ≤ 59, so Θ₁ and Θ₇ are the false theta functions Σ_a (u_j)_a·ψ_{60,a} in the variable r⁻² (exponents n²/240 there). Among sign patterns on the eight classes with a² ≡ 1 (mod 120), u₁ is the only one, up to sign, whose image is again of this form (a search over the 128 patterns, in the log).
 
@@ -2219,7 +2219,7 @@ a matrix of series in R times a matrix of series in R̃.
 
 *Step 5: the constants.* ν(τ) = i·b\*·𝔮^{1/48}·𝔭^{−1/24} and e^{πi(α+1)} = −i·𝔮^{−1/4} give c₁ = −i·√2·x·𝔮^{−1/16}; the formula of v30 for δ at a = (3 − x)/2 gives δ = −i·𝔮^{−1/48}·𝔭^{7/6}/(2b\*). So c₁·δ = −(b\*/√2)·𝔮^{−1/12}·𝔭^{7/6}, and with steps 3, 4: M·V(R̃) = (1 − i)·c₁·δ·R⁻¹·V(R), where (1 − i)·c₁·δ/R = e^{3πi/4}·b\*·𝔮^{−1/12}·𝔭^{1/6} = ρ. This is (i). (ii) det M = (c₁δ)²·det Π·det M̃·det 𝐡·det σ = (c₁δ)²·(−1)·(iR)⁻¹·(−2i/R̃)·(−1) = −x·R^{4/3}·R̃^{−4/3}. (iii) Under τ → −1/τ, x becomes −1/x and R, R̃ are exchanged. So det E = (−x)·(1/x) = −1. Below the axis τ^{1/2}·(−1/τ)^{1/2} = −i, so ρ·ρ′ = e^{3πi/2}·i = 1, and E·V(R) = M·ρ′·V(R̃) = V(R). An eigenvalue +1 and determinant −1 give the eigenvalues ±1. ∎
 
-**Observation T (verified, 20 digits, three τ with Im τ < 0).** (1 + E)(N + M·N′) = 0, and w_c = ¾N + ¼E·N + ½M·N′ satisfies the continued law (to 4·10⁻²⁰). This is a statement about the kernel integrals, for which the route through the modulus 1/τ gives nothing: there is no frame below the axis.
+**Observation T (verified here, 20 digits, three τ with Im τ < 0; proved, given Theorem 45 of v61: see the remark of 4 Dec 2026 at the top).** (1 + E)(N + M·N′) = 0, and w_c = ¾N + ¼E·N + ½M·N′ satisfies the continued law (to 4·10⁻²⁰). This is a statement about the kernel integrals, for which the route through the modulus 1/τ gives nothing: there is no frame below the axis.
 
 By Proposition H the solutions of the continued law are therefore
 
@@ -2235,7 +2235,7 @@ a one-function family. (V was first found from the structure used in the proof, 
 
 By Proposition S of v39, E has the simple eigenvalues +1 and −1, and D₊ spans the (+1)-eigenspace. So there is exactly one row vector ℓ(τ) with ℓ·E = ℓ and ℓ·D₊ = 1.
 
-**Lemma L (derivation; verified to 20 digits, and exactly to r²⁰⁰ for the normalisation).**
+**Lemma L (a derivation here, verified to 20 digits, and exactly to r²⁰⁰ for the normalisation; proved in v41: the Corollary of Theorem 31 there).**
 
   ℓ(τ) = ½·r^{1/12}·(A₃(r), −r·B₁(r)) / (r²;r²)∞.
 
@@ -2967,7 +2967,7 @@ For s = ε or ε′ let 𝔗_s(R) = −Σ_{n≥0} s_n·R^{−n(n+1)/2}·Σ_{m>n}
 
   t = −R − R⁴ + R⁷ + R¹¹ + R¹² + R¹³ + 2R¹⁴ + R¹⁵ + R¹⁶ + R¹⁷ + 2R¹⁸ + …,  s₀ = −R − 2R³ − R⁴ − 2R⁵ − 3R⁷ − 2R⁸ − 4R⁹ − 5R¹¹ − ….
 
-**Observation S1 (verified).** For Im τ < 0: n₋ + ρ₋·n₋′ = t(R), that is N + M·N′ = t(R)·V₋(R). The rigid component of every solution is g₋ = ½·t(R).
+**Observation S1 (verified here; proved, given Theorem 45 of v61, whose part (iii) is this statement).** For Im τ < 0: n₋ + ρ₋·n₋′ = t(R), that is N + M·N′ = t(R)·V₋(R). The rigid component of every solution is g₋ = ½·t(R).
 
 - How it was found: the V₋-component of N + M·N′, sampled over one period of τ → τ + 2, is 2-periodic and has integer Fourier coefficients (to about R¹⁷), which are those of 𝔗_{ε′}.
 - By the Lemma, the termwise image of μ₊ is (−R;R²)∞·Σ ε′_n R^{−n(n+1)/2} + t(R). The first term is a divergent series; formally it is (−R;R²)∞·R^{1/8} times the theta function Σ_{m odd>0} (2/m)·r^{m²/8} at r = 1/R. Dropping it gives t.
@@ -2983,7 +2983,7 @@ For s = ε or ε′ let 𝔗_s(R) = −Σ_{n≥0} s_n·R^{−n(n+1)/2}·Σ_{m>n}
 
 and (N_Q(−R), −R²N_Q(−R³)) = V₊(R)/(−R;R²)∞ by the two product formulas of §0 item 6 (power series, exact to R¹²⁰). So n₋ contains no Mordell integral.
 
-**Observation S2 (verified).** For Im τ < 0:
+**Observation S2 (verified here; proved, given Theorem 52 of v66, which is this statement).** For Im τ < 0:
 
   n₊ = ½·s₀(R) − ρ₊·½·s₀(R̃) + ½·R^{1/8}·(−R;R²)∞·k₂·Π₂(τ),  Π₂(τ) = ∫₀^{i∞} g₂(w)·(w − τ)^{−1/2} dw.
 
@@ -4187,7 +4187,7 @@ Im x < 0, b = √x, Q = e^{−2πix}, P = e^{πi/x} (|Q|, |P| < 1; above the axi
 
 #### 11.7.3 Reading guide
 
-- **Labels in the text of v72.** "Observation S3" and "Observation E" are Theorems 67 and 64. "Proposition L (literature, from memory)" is proved: it is Theorem 49 of v65. Theorem 63 is stated there "given Observations S3 and E"; these are now theorems. Remark 1 of v72 §3 (the periodicity Ψ(x + 1) = Ψ(x) is "verified, not formal") is now a consequence of Theorem 67.
+- **The observations of v72.** Observation S3 and Observation E are Theorems 67 and 64 of v73, and Proposition L is the first form of Theorem 49 of v65; since 4 Dec 2026 the labels in v72 say so. Theorem 63 is stated there "given Observations S3 and E"; these are theorems. Remark 1 of v72 §3 (the periodicity Ψ(x + 1) = Ψ(x) is "verified, not formal") is now a consequence of Theorem 67.
 - **Order of the proofs below.** v72 §1–§2 (the three points, the function Ψ, the frame, Lemma P36); v73 (items 1–4); v76 (the q-series proofs of item 3); v72 §4 (item 5); v74 (item 6); v75 (item 7); v77 (item 8); v78 (item 9); v79 (item 10); v81 §1, v82, v83, v84 and v87 (item 11); v88 (item 12); last, v72 §3 (the observations as they were found, with remarks).
 - **What everything rests on.** Theorem 20 and Proposition Q of v30 (Part 9), Theorem 37 of v55 (11.4), and from 11.5: Theorems 42, 43 (v60), 47 (v64), 49 (v65).
 
@@ -4614,7 +4614,7 @@ Compare the coefficients of z^I in the annulus. ∎
 
 #### [v72 §4] Proposition L and Theorem 63
 
-**Proposition L (literature, from memory; verified).** For Im τ > 0, q = e^{2πiτ}, X = e^{−πi/τ}:
+**Proposition L (literature, from memory, verified here; proved in v73: it is the first form of Theorem 49 of v65).** For Im τ > 0, q = e^{2πiτ}, X = e^{−πi/τ}:
 
   q^{−1/8}·𝔪(q) + (−iτ)^{−1/2}·X^{−1/4}·𝔐(X) = ½·∫_ℝ e^{πiτy²}/cosh(πy) dy.
 
@@ -5506,7 +5506,7 @@ Kept for the remarks and for the record of how the series were found. The two ob
 
 #### [v72 §3] The observations
 
-**Observation S3 (verified).** For Im x < 0: Ψ = 𝒩 + ℳ·G(−P) = X(Q)·U₊(Q) + Y(Q)·U₋(Q), with X, Y of §0 item 2.
+**Observation S3 (verified here; proved, given Theorem 67 of v73, which is this statement).** For Im x < 0: Ψ = 𝒩 + ℳ·G(−P) = X(Q)·U₊(Q) + Y(Q)·U₋(Q), with X, Y of §0 item 2.
 
 - At x = 0.3 − 0.6i, −0.4 − 0.7i, 0.1 − 0.45i the two sides agree to 8·10⁻²⁴ (22 digits; J and I from the formulas of Theorem 37).
 - Ψ(x + 1) = Ψ(x) to 10⁻²³. The Fourier coefficients of Ψ, from 36 points on Im x = −0.4, agree with the exact coefficients of X·U₊ + Y·U₋ up to Q¹⁶ (largest difference 5·10⁻⁶, at Q¹⁶), and the coefficients of Q⁻³, Q⁻², Q⁻¹ vanish to 10⁻²⁵.
@@ -5514,7 +5514,7 @@ Kept for the remarks and for the record of how the series were found. The two ob
 
 How it was found: the Fourier coefficients of Ψ₁, Ψ₀ are half-integers; the termwise image of Theorem 32 with tails accounts for a small part; the rest, divided by (−Q;Q)∞ and resolved in the frame, is ½ in one component and a series in the other whose product with θ₄ has the coefficients of a Lambert series.
 
-**Observation E (verified).** ℳ(x)·V₊(−P) = κ₊(x)·U₊(Q) and ℳ(x)·V₋(−P) = κ₋(x)·U₋(Q), κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, κ₋ = i·Q^{−1/4}·κ₊ (below 8·10⁻²³ at the three x). These are the analogues of the eigen-relations M·V±(R̃) = ρ±·V±(R) of v57 for a law between two different points. They should follow from the matrix form of Theorem Z (Theorem 20 of v30); not done.
+**Observation E (verified here; proved, given Theorem 64 of v73, which is this statement).** ℳ(x)·V₊(−P) = κ₊(x)·U₊(Q) and ℳ(x)·V₋(−P) = κ₋(x)·U₋(Q), κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, κ₋ = i·Q^{−1/4}·κ₊ (below 8·10⁻²³ at the three x). These are the analogues of the eigen-relations M·V±(R̃) = ρ±·V±(R) of v57 for a law between two different points. They should follow from the matrix form of Theorem Z (Theorem 20 of v30); not done.
 
 *Remarks.*
 
