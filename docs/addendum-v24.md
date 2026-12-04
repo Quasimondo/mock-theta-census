@@ -14,7 +14,7 @@ Labels: **proved** (a complete argument is written here; nobody else has checked
 
 Notation: Im x > 0, b = √x, t = −2πix (Re t > 0), q = e^{2πix} = e^{−t}, p = e^{−πi/x} = e^{−2π²/t}, r = p^{1/2}; powers q^α = e^{2πixα}, p^α = e^{−πiα/x}. Φ_b, L, I(u), J(u), P, c, D(u), F(z), F̌, 𝒲, 𝒢₀, 𝒢₁ as in v12/v18. G, H are the Rogers–Ramanujan functions; s₁ = sin(π/5), s₂ = sin(2π/5); c₋ = (2/√5)·s₁·(π/t)^{1/2}, c₊ = (2/√5)·s₂·(π/t)^{1/2}, that is c± = (π(5 ± √5)/(10t))^{1/2}.
 
-**Later remarks:** `addendum-v27.md` §5 (Theorem 17 on the unit circle, for real 0 < x ≤ 1). `addendum-v30.md` §1 derives (R3), (R4) from relations of Ramanujan's last letter, so they are no longer only verified.
+**Later remarks:** `addendum-v27.md` §5 (Theorem 17 on the unit circle, for real 0 < x ≤ 1). `addendum-v30.md` §1 derives (R3), (R4) from relations of Ramanujan's last letter, so they are no longer only verified. The label of Theorem 17 in §0 item 3 and the row for (R3), (R4) in the table of §4 were brought up to date with this on 4 Dec 2026 (they had still described the two identities as verified only; the earlier wording is in the git history of this file).
 
 ---
 
@@ -33,7 +33,7 @@ Notation: Im x > 0, b = √x, t = −2πix (Re t > 0), q = e^{2πix} = e^{−t},
    q^{−1/60}·f₀(q) = M₀ + 2c₋·p^{−1/120}·(F₀(p) − 1) + 2c₊·p^{71/120}·F₁(p),
    2q^{−1/60}·ψ₀(q) = −M₀ + 2c₋·p^{−1/120}·φ₀(−p) − 2c₊·p^{−49/120}·φ₁(−p).
 
-3. **Theorem 17 (proved, given in addition the known transformation law of χ₀, χ₁ and two series identities that are checked to q³⁰⁰ but not proved here; §3).** The kernel integrals are Mordell integrals:
+3. **Theorem 17 (proved, given in addition the known transformation law of χ₀, χ₁ and four relations of Ramanujan's last letter, from which the two series identities (R3), (R4) used here follow by v30 §1; §3).** The kernel integrals are Mordell integrals:
 
    M₁ = (60t/π)^{1/2}·L(2/5, 10t),  M₀ = (60t/π)^{1/2}·L(1/5, 10t),
 
@@ -146,7 +146,7 @@ Remarks.
 | (S1)–(S6) | Σ qⁿ²/(q⁴;q⁴)ₙ = G(q)/(−q²;q²)∞, Σ q^{n²+2n}/(q⁴;q⁴)ₙ = H(q)/(−q²;q²)∞, Σ q^{m²}/(q)₂ₘ = G(q⁴)/(q;q²)∞, Σ q^{m²+m}/(q)₂ₘ₊₁ = H(−q)/(q;q²)∞, Σ q^{m²+m}/(q)₂ₘ = G(−q)/(q;q²)∞, Σ q^{m²+2m}/(q)₂ₘ₊₁ = H(q⁴)/(q;q²)∞ | Rogers; in Slater's list (numbers not looked up); exact to q³⁰⁰ |
 | (R5) | G(q)H(−q) + G(−q)H(q) = 2/(q²;q⁴)∞² | one of Ramanujan's forty identities; exact to q³⁰⁰ |
 | (R1), (R2) | χ₀(q) = 2F₀(q) − φ₀(−q), q·χ₁(q) = 2q·F₁(q) + φ₁(−q) | Ramanujan, proved by Watson (1937); exact to q³⁰⁰ |
-| (R3), (R4) | ψ₁(q) − f₁(q) = q·χ₁(q²), ψ₀(q) − f₀(q) + 2 = χ₀(q²) | exact to q³⁰⁰; they should follow from Ramanujan's relations in Watson (1937), which I did not look up, so within this addendum they are **verified**, not proved |
+| (R3), (R4) | ψ₁(q) − f₁(q) = q·χ₁(q²), ψ₀(q) − f₀(q) + 2 = χ₀(q²) | exact to q³⁰⁰; **proved** in `addendum-v30.md` §1, given four relations of Ramanujan's last letter (Watson 1937), which are stated there from memory and confirmed to q³⁰⁰ |
 | (Q2) | the law of χ₀, χ₁ with L(1/5, 5α), L(2/5, 5α) | Gordon–McIntosh (2012), p. 118, quoted as printed in arXiv:2604.20034, eqs. (5), (6a), (6b); tested here on its own (q-series against the Mordell integrals) to 10⁻³⁰ at six points |
 
 So: Proposition M and Theorem 16 are proved given (Q1), (S1)–(S6), (R5); Theorem 17 is proved given in addition (R1)–(R4) and (Q2). The laws of Theorem 16 with M_j replaced by the Mordell integrals are also verified directly, without any of these (§5, lines b and c together).

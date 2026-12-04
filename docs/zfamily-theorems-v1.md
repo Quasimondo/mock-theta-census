@@ -839,7 +839,7 @@ Remarks.
 | (S1)–(S6) | Σ qⁿ²/(q⁴;q⁴)ₙ = G(q)/(−q²;q²)∞, Σ q^{n²+2n}/(q⁴;q⁴)ₙ = H(q)/(−q²;q²)∞, Σ q^{m²}/(q)₂ₘ = G(q⁴)/(q;q²)∞, Σ q^{m²+m}/(q)₂ₘ₊₁ = H(−q)/(q;q²)∞, Σ q^{m²+m}/(q)₂ₘ = G(−q)/(q;q²)∞, Σ q^{m²+2m}/(q)₂ₘ₊₁ = H(q⁴)/(q;q²)∞ | Rogers; in Slater's list (numbers not looked up); exact to q³⁰⁰ |
 | (R5) | G(q)H(−q) + G(−q)H(q) = 2/(q²;q⁴)∞² | one of Ramanujan's forty identities; exact to q³⁰⁰ |
 | (R1), (R2) | χ₀(q) = 2F₀(q) − φ₀(−q), q·χ₁(q) = 2q·F₁(q) + φ₁(−q) | Ramanujan, proved by Watson (1937); exact to q³⁰⁰ |
-| (R3), (R4) | ψ₁(q) − f₁(q) = q·χ₁(q²), ψ₀(q) − f₀(q) + 2 = χ₀(q²) | exact to q³⁰⁰; they should follow from Ramanujan's relations in Watson (1937), which I did not look up, so within this addendum they are **verified**, not proved |
+| (R3), (R4) | ψ₁(q) − f₁(q) = q·χ₁(q²), ψ₀(q) − f₀(q) + 2 = χ₀(q²) | exact to q³⁰⁰; **proved** in `addendum-v30.md` §1, given four relations of Ramanujan's last letter (Watson 1937), which are stated there from memory and confirmed to q³⁰⁰ |
 | (Q2) | the law of χ₀, χ₁ with L(1/5, 5α), L(2/5, 5α) | Gordon–McIntosh (2012), p. 118, quoted as printed in arXiv:2604.20034, eqs. (5), (6a), (6b); tested here on its own (q-series against the Mordell integrals) to 10⁻³⁰ at six points |
 
 So: Proposition M and Theorem 16 are proved given (Q1), (S1)–(S6), (R5); Theorem 17 is proved given in addition (R1)–(R4) and (Q2). The laws of Theorem 16 with M_j replaced by the Mordell integrals are also verified directly, without any of these (§5, lines b and c together).

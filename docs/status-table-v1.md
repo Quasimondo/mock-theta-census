@@ -81,7 +81,7 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 14 | v22 | proved | proved; §4 |  |  |
 | Theorem 15 | v23 | proved | proved; §2 |  |  |
 | Theorem 16 | v24 | proved, given | proved, given Proposition M; §2 | Proposition M (v24) |  |
-| Theorem 17 | v24 | proved, given | proved, given in addition the known transformation law of χ₀, χ₁ and two series identities that are checked to q³⁰⁰ but not proved here; §3 |  |  |
+| Theorem 17 | v24 | proved, given | proved, given in addition the known transformation law of χ₀, χ₁ and four relations of Ramanujan's last letter, from which the two series identities (R3), (R4) used here follow by v30 §1; §3 |  |  |
 | Theorem 18 | v25 | proved | proved; §1 |  |  |
 | Theorem 19 | v28 | proved | a), (b: proved [no label in the header; a proof follows the statement] |  |  |
 | Theorem 20 | v30 | proved | proved |  |  |
@@ -385,7 +385,7 @@ Check: check note, `psi_star/v24/check_thm17.py`. In the consolidated documents:
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Theorem 16 | proved, given | proved, given Proposition M; §2 | Proposition M (v24) |  |
-| Theorem 17 | proved, given | proved, given in addition the known transformation law of χ₀, χ₁ and two series identities that are checked to q³⁰⁰ but not proved here; §3 |  |  |
+| Theorem 17 | proved, given | proved, given in addition the known transformation law of χ₀, χ₁ and four relations of Ramanujan's last letter, from which the two series identities (R3), (R4) used here follow by v30 §1; §3 |  |  |
 | Proposition M | proved, given | proved, given classical identities; §1 |  |  |
 
 ### v25. addendum v25 (the formulas at roots of unity hold for X = 1, 2, 3 as well)
