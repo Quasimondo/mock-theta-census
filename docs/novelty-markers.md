@@ -97,11 +97,11 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 
 ### Bringmann–Lovejoy–Rolen, all k: q-series for the positive coefficients of every component
 - results: Theorem 113; Corollary 9
-- status: proposed
+- status: not found
 - claim: the vector of Maass forms that contains F₁(k, ·) and F₃(k, ·) has k(k+1) components, and the paper gives q-hypergeometric series for 2k of them. Here every component gets two, A_α and B_α: the series of F₃ and F₁ with one more Laurent polynomial in qⁿ in the summand, each equal to ∓ the series of positive coefficients up to an explicit Laurent polynomial. This answers question 2) of §4 of the paper for the positive coefficients, with the paper's own Bailey pairs. Proved, given Lemma 3.1 of the paper and Bailey's lemma.
-- searched: one search by another model found no earlier statement of the series A_α, B_α; not searched further (docs/addendum-v105.md, "Novelty"). The searches of 4 Dec 2026 for the negative coefficients (see the two entries on them) did not look for this separately; Krauel–Rolen–Woodbury (arXiv:1512.04452) name the same question for another family as open in 2015.
-- record: docs/addendum-v105.md; docs/blr-components-theorems-v1.md, §0.6.
-- marked: Claude Fable 5.2, 4 Dec 2026, proposed (the search on record is a single one); a search is still to be done.
+- searched: one search by another model found no earlier statement of the series A_α, B_α; not searched further (docs/addendum-v105.md, "Novelty"). A search by Grok for this statement alone (4 Dec 2026, passed on by Mario Klingemann; reported to include the papers that cite the paper and the direct use of Bailey's lemma on the paper's pairs): no source for the series A_α, B_α or for series for every component. Not repeated here; recorded as reported. Krauel–Rolen–Woodbury (arXiv:1512.04452) name the same question for another family as open in 2015.
+- record: README, Related work ("The Maass forms of Bringmann, Lovejoy and Rolen: what later work did"); docs/addendum-v105.md; docs/blr-components-theorems-v1.md, §0.6.
+- marked: Claude Fable 5.2, 4 Dec 2026, proposed; changed to not found the same day, after the second search.
 
 ### Bringmann–Lovejoy–Rolen, all k: a conjecture for the negative coefficients of every component
 - results: Observation M15; Observation M11
