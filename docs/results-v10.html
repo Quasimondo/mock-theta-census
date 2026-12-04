@@ -69,6 +69,16 @@ sup.nw,sub.nw{white-space:nowrap}
 .star{fill:#ffd36b;stroke:var(--bg);stroke-width:.8;pointer-events:none}
 .star.open{fill:var(--bg);stroke:#ffd36b;stroke-width:1.4}
 .legend .sw.star-sw{border-radius:0;background:none;color:#ffd36b;font-size:15px;line-height:12px;text-align:center;width:12px}
+.qm circle{fill:var(--bg);stroke:#c4a7ff;stroke-width:1.3}
+.qm text{fill:#c4a7ff;font:700 9px 'IBM Plex Sans',sans-serif;text-anchor:middle;dominant-baseline:central}
+.qm.gap circle{fill:#ff8a65;stroke:var(--bg)} .qm.gap text{fill:#1b1f22}
+.qm{pointer-events:none}
+.oq{border:1px solid #4c3f6b;background:#211f2a;border-radius:8px;padding:10px 12px;margin:8px 0;font-size:13px}
+.oq b{color:#c4a7ff} .oq.gap{border-color:#7a4535;background:#2a1f1c} .oq.gap b{color:#ff8a65}
+.oq .k{color:var(--faint);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.legend .sw.q-sw{border-radius:50%;background:var(--bg);border:1.3px solid #c4a7ff;color:#c4a7ff;font:700 9px/10px 'IBM Plex Sans',sans-serif;text-align:center;width:11px;height:11px}
+.legend .sw.q-sw.gap{background:#ff8a65;border-color:#ff8a65;color:#1b1f22}
+button.openm.on{border-color:#c4a7ff;color:#c4a7ff}
 .claim{border:1px solid #6b5a2a;background:#2a2a1f;border-radius:8px;padding:10px 12px;margin:8px 0;font-size:13px}
 .claim b{color:#ffd36b}
 .claim .k{color:var(--faint);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
@@ -124,6 +134,7 @@ button.marks.on{border-color:#ffd36b;color:#ffd36b}
   <div class="ctl">depth <input type="range" id="depth" min="1" max="12" value="12"><span id="depthv">all</span></div>
   <div class="ctl"><button id="guess" class="on" title="References to a letter label (Lemma L, Proposition M) without “of vNN” are resolved to the nearest earlier declaration">guessed links</button>
   <button id="marks" class="marks" title="Show only the results marked as not found in the literature (and those proposed for a search)">★ not found in the literature</button>
+  <button id="openm" class="openm" title="Show only the results with an open question or a gap marked on them">? open questions</button>
   <button id="labels">labels</button><button id="reset">reset</button></div>
   </div>
 </header>
@@ -135,8 +146,9 @@ const COL = {'proved':'var(--c-proved)','proved-given':'var(--c-given)','verifie
   'classical':'var(--c-classical)','literature':'var(--c-classical)','from-memory':'var(--c-classical)','stated':'var(--c-stated)','conjecture':'var(--c-conjecture)','mixed':'var(--c-proved)'};
 const STNAME = {'proved':'proved','proved-given':'proved, given …','verified':'verified (numerics)','derivation':'derivation','heuristic':'heuristic','classical':'classical',
   'literature':'literature','from-memory':'from memory','stated':'no status given','conjecture':'conjecture','mixed':'mixed: some parts proved, some only verified or derived'};
-let data, nodes, byId, ups, downs, showGuess = true, sel = null, showLabels = false, onlyMarks = false;
+let data, nodes, byId, ups, downs, showGuess = true, sel = null, showLabels = false, onlyMarks = false;   // false | 'novel' | 'open'
 const STARPATH = r => { const R = r*0.75 + 2.6, q = R*0.45; let d = ''; for (let i = 0; i < 10; i++){ const a = -Math.PI/2 + i*Math.PI/5, rr = i % 2 ? q : R; d += (i ? 'L' : 'M') + (rr*Math.cos(a)).toFixed(2) + ',' + (rr*Math.sin(a)).toFixed(2); } return d + 'Z'; };
+const openOf = n => { if (!n.open || !n.open.length) return null; const st = n.open.map(i => data.openq[i]).filter(e => e.section === 'Open').map(e => e.status); return st.includes('gap') ? 'gap' : st.includes('open question') ? 'open' : null; };
 const markOf = n => { if (!n.novel || !n.novel.length) return null; const st = n.novel.map(i => data.novelty[i].status); return st.includes('not found') ? 'not found' : st.includes('proposed') ? 'proposed' : st.includes('found') ? 'found' : null; };
 const svg = d3.select('#svg'), g = svg.append('g'), gLane = g.append('g'), gAxis = g.append('g').attr('class','axis'), gE = g.append('g'), gN = g.append('g');
 const tip = document.getElementById('tip'), side = document.getElementById('side'), sheet = document.getElementById('sheet');
@@ -180,6 +192,8 @@ function init(d){
   if (matchMedia('(pointer:coarse)').matches) ng.append('circle').attr('r', n => n.r + 7).attr('fill', 'transparent').style('stroke', 'none');
   ng.append('circle').attr('r', n => n.r).attr('fill', n => COL[n.status] || 'var(--c-stated)');
   ng.filter(n => n.status === 'mixed').append('path').attr('d', n => `M0,${-n.r}A${n.r},${n.r} 0 0,1 0,${n.r}Z`).attr('fill', 'var(--c-derivation)').style('pointer-events','none');
+  const qg = ng.filter(n => openOf(n)).append('g').attr('class', n => 'qm' + (openOf(n) === 'gap' ? ' gap' : '')).attr('transform', n => `translate(${n.r*0.78},${n.r*0.78})`);
+  qg.append('circle').attr('r', n => Math.max(4.6, n.r*0.42)); qg.append('text').attr('font-size', n => Math.max(7, n.r*0.62).toFixed(1)).text('?');
   ng.filter(n => markOf(n) === 'not found' || markOf(n) === 'proposed').append('path').attr('class', n => 'star' + (markOf(n) === 'proposed' ? ' open' : ''))
     .attr('d', n => STARPATH(n.r)).attr('transform', n => `translate(${n.r*0.75},${-n.r*0.75})`);
   ng.append('text').attr('x', n => n.r + 2).attr('y', 3).text(n => shortName(n));
@@ -189,7 +203,8 @@ function init(d){
   arrange(document.getElementById('layout').value, false);
   fit(false);
   const h = decodeURIComponent(location.hash.slice(1)); if (h && byId.has(h)) select(h, true); else overview();
-  if (new URLSearchParams(location.search).get('marks') || h === 'not-found'){ onlyMarks = true; document.getElementById('marks').classList.add('on'); applyMarks(); }
+  const qs = new URLSearchParams(location.search);
+  if (qs.get('marks') || h === 'not-found') setMarks('novel'); else if (qs.get('open') || h === 'open') setMarks('open');
 }
 let W, X, vmin, vmax, links; const layouts = {}; let lanes = [];
 const STATUS_BANDS = [['proved','proved'],['proved-given','proved, given …'],['classical','classical, literature, from memory'],['stated','no status in the label'],
@@ -252,7 +267,7 @@ function closure(id, dir, depth){
   return seen;
 }
 function select(id, center){
-  if (onlyMarks){ onlyMarks = false; document.getElementById('marks').classList.remove('on'); }
+  if (onlyMarks){ onlyMarks = false; document.getElementById('marks').classList.remove('on'); document.getElementById('openm').classList.remove('on'); }
   sel = id; location.hash = id ? encodeURIComponent(id) : '';
   if (!id){ gN.selectAll('g').classed('dim', false).classed('sel', false); gE.selectAll('line').classed('hi-up', false).classed('hi-down', false).style('display', l => (!showGuess && l.guess) ? 'none' : null); updateLabels(d3.zoomTransform(svg.node()).k); overview(); return; }
   const mode = document.getElementById('mode').value, depth = +document.getElementById('depth').value;
@@ -281,6 +296,7 @@ function panel(n, up, down){
   side.innerHTML = `<h2>${esc(n.kind)} ${esc(n.label)}</h2>
   <div><span class="badge st" style="background:${COL[n.status]}">${esc(STNAME[n.status]||n.status)}</span>${n.inferred ? '<span class="badge" title="The label has no status; a proof follows the statement in the text">status inferred: a proof follows</span>' : ''}${n.checked ? '<span class="badge">named in a check note of the second model</span>' : ''}${stressTxt ? `<span class="badge">${esc(stressTxt)}</span>` : ''}</div>
   ${claimsOf(n)}
+  ${opensOf(n)}
   ${isUp(n) ? `<h3>Proved later</h3><div class="muted" style="margin-bottom:4px">This ${esc(n.kind.toLowerCase())} became a theorem${n.provedBy && n.provedBy.length ? ':' : ' in ' + n.provedIn.map(v => `<a href="${data.repo}/blob/main/docs/addendum-v${v}.md" target="_blank" rel="noopener">v${v}</a>`).join(', ') + '.'}</div><div class="reflist">${(n.provedBy||[]).map(x => refChip(x)).join('')}</div>` : ''}
   ${n.proves && n.proves.length ? `<h3>Turns into a theorem</h3><div class="reflist">${n.proves.map(x => refChip(x)).join('')}</div>` : ''}
   <p class="muted" style="margin:10px 0 4px">Stated in <a href="${gh}" target="_blank" rel="noopener">addendum v${n.v}</a>${n.also.length ? ', restated or revised in ' + n.also.map(v => `<a href="${data.repo}/blob/main/docs/addendum-v${v}.md" target="_blank" rel="noopener">v${v}</a>`).join(', ') : ''}.</p>
@@ -306,6 +322,17 @@ function claimBox(e){
   ${e.results.length ? `<div class="reflist" style="margin-top:6px">${e.results.map(x => refChip(x)).join('')}</div>` : '<div class="small" style="margin-top:6px">not a labelled result: no dot on the map</div>'}
   <div class="small" style="margin-top:6px">Know a source? <a href="${data.repo}/issues/new?title=${encodeURIComponent('Literature: ' + e.title)}" target="_blank" rel="noopener">open an issue</a> · <a href="${data.repo}/blob/main/docs/novelty-markers.md" target="_blank" rel="noopener">all marks</a></div></div>`;
 }
+function openBox(e){
+  const gap = e.status === 'gap', lab = e.section === 'Closed' ? 'Closed' : gap ? '? Gap: rests on something not proved' : '? Open question';
+  return `<div class="oq${gap ? ' gap' : ''}"><b>${lab}</b><div style="margin:6px 0 2px;color:var(--ink)">${esc(e.title)}</div>
+  ${e.question ? `<div class="k">open</div><div>${fmt(e.question)}</div>` : ''}
+  ${e.known ? `<div class="k" style="margin-top:6px">known</div><div class="muted">${fmt(e.known)}</div>` : ''}
+  ${e.record ? `<div class="k" style="margin-top:6px">record</div><div class="muted">${esc(e.record)}</div>` : ''}
+  ${e.marked ? `<div class="small" style="margin-top:6px">marked: ${esc(e.marked)}</div>` : ''}
+  ${e.results.length > 1 ? `<div class="reflist" style="margin-top:6px">${e.results.map(x => refChip(x)).join('')}</div>` : ''}
+  <div class="small" style="margin-top:6px"><a href="${data.repo}/blob/main/docs/open-markers.md" target="_blank" rel="noopener">all open marks</a> · <a href="${data.repo}#open-questions" target="_blank" rel="noopener">README, Open questions</a></div></div>`;
+}
+function opensOf(n){ return (n.open || []).map(i => openBox(data.openq[i])).join(''); }
 function claimsOf(n){ return (n.novel || []).map(i => claimBox(data.novelty[i])).join(''); }
 function weak(up, id){
   const w = [...up.keys()].filter(x => x !== id).map(x => byId.get(x)).filter(m => ['verified','derivation','heuristic','stated','from-memory','conjecture','mixed'].includes(m.status) || (!m.checked && !m.stress.length));
@@ -329,17 +356,22 @@ function overview(){
   <span class="sw ring"></span><span>white ring: named in a check note of the second model</span>
   <span class="sw up"></span><span>dashed teal ring: an observation that was proved later (${nodes.filter(isUp).length})</span>
   <span class="sw star-sw">★</span><span>not found in the literature, in the searches on record (${nodes.filter(n => markOf(n) === 'not found').length})</span>
-  <span class="sw star-sw">☆</span><span>possibly new; not yet searched (${nodes.filter(n => markOf(n) === 'proposed').length})</span></div>
+  <span class="sw star-sw">☆</span><span>possibly new; not yet searched (${nodes.filter(n => markOf(n) === 'proposed').length})</span>
+  <span class="sw q-sw">?</span><span>an open question belongs to it: a stronger form, more cases, a further term (${nodes.filter(n => openOf(n) === 'open').length})</span>
+  <span class="sw q-sw gap">?</span><span>a gap: it rests on something not proved (${nodes.filter(n => openOf(n) === 'gap').length})</span></div>
   <p class="small">Size: how many results cite it directly. Dashed lines: ${ng} citations of a letter label (Lemma L, Proposition M) without “of vNN”, resolved to the nearest earlier declaration.</p>
   <h3>Not found in the literature</h3>
   <p class="small" style="margin-top:0">Results we think are important if true and did not find in the literature, marked by hand in <a href="${data.repo}/blob/main/docs/novelty-markers.md" target="_blank" rel="noopener">docs/novelty-markers.md</a>. Each mark records what was searched; searches can miss things. If you know a source for one of them, please tell us.</p>
   ${(data.novelty || []).filter(e => e.section === 'Marked').map(e => `<div class="claim" style="padding:7px 10px"><b>${e.status === 'not found' ? '★' : '☆'}</b> ${esc(e.title)}<div class="reflist" style="margin-top:4px">${e.results.map(x => refChip(x)).join('') || '<span class="small">no labelled result</span>'}</div></div>`).join('')}
+  <h3>Open questions on the map</h3>
+  <p class="small" style="margin-top:0">Open questions and gaps that belong to a labelled result, marked by hand in <a href="${data.repo}/blob/main/docs/open-markers.md" target="_blank" rel="noopener">docs/open-markers.md</a>. The full list, with the questions that belong to no single result, is in the <a href="${data.repo}#open-questions" target="_blank" rel="noopener">README</a>.</p>
+  ${(data.openq || []).filter(e => e.section === 'Open').map(e => `<div class="oq${e.status === 'gap' ? ' gap' : ''}" style="padding:7px 10px"><b>?</b> ${esc(e.title)}<div class="reflist" style="margin-top:4px">${e.results.map(x => refChip(x)).join('') || '<span class="small">no labelled result</span>'}</div></div>`).join('')}
   <h3>Most cited</h3><div class="reflist">${top.map(n => refChip(n.id)).join('')}</div>
   <h3>How this is made</h3>
   <p class="small">The graph is extracted from the prose of the addenda by <a href="${data.repo}/blob/main/tools/results_graph.py" target="_blank" rel="noopener">tools/results_graph.py</a>, last run ${esc(data.built)}. It finds a citation only where a result is named (“by Theorem 89 of v88”); “the lemma above” is missed. “Named in a check note” means the label occurs in the note of the independent check, which usually but not always means it was tested; read the note. The status comes from the project's <a href="${data.repo}/blob/main/docs/status-table-v1.md" target="_blank" rel="noopener">status table</a> (generated from the addenda by psi_star/theorems/status_table.py), which reads the labels, the labels of the parts and whether a proof follows. Two additions here: a result whose parts include one that is only verified or derived is shown as mixed, and an observation that a later theorem proves is marked as proved later.</p>`;
   side.querySelectorAll('.ref').forEach(el => el.onclick = () => select(el.dataset.id, true));
 }
-function showTip(e, n){ tip.innerHTML = `<b>${esc(n.kind)} ${esc(n.label)}</b> · v${n.v}<br><span class="muted">${esc(STNAME[n.status]||'')}${n.checked ? ' · checked' : ''}${n.stress.length ? ' · stress round ' + n.stress.join(', ') : ''}</span>${markOf(n) === 'not found' ? '<br><span style="color:#ffd36b">★ not found in the literature</span>' : markOf(n) === 'proposed' ? '<br><span style="color:#ffd36b">☆ possibly new, not yet searched</span>' : ''}<br>cites ${ups.get(n.id).length} · cited by ${n.nDown}`; tip.style.display = 'block'; moveTip(e); }
+function showTip(e, n){ tip.innerHTML = `<b>${esc(n.kind)} ${esc(n.label)}</b> · v${n.v}<br><span class="muted">${esc(STNAME[n.status]||'')}${n.checked ? ' · checked' : ''}${n.stress.length ? ' · stress round ' + n.stress.join(', ') : ''}</span>${markOf(n) === 'not found' ? '<br><span style="color:#ffd36b">★ not found in the literature</span>' : markOf(n) === 'proposed' ? '<br><span style="color:#ffd36b">☆ possibly new, not yet searched</span>' : ''}${openOf(n) === 'gap' ? '<br><span style="color:#ff8a65">? a gap: rests on something not proved</span>' : openOf(n) === 'open' ? '<br><span style="color:#c4a7ff">? an open question belongs to it</span>' : ''}<br>cites ${ups.get(n.id).length} · cited by ${n.nDown}`; tip.style.display = 'block'; moveTip(e); }
 function moveTip(e){ const r = document.getElementById('graph').getBoundingClientRect(); tip.style.left = (e.clientX - r.left + 14) + 'px'; tip.style.top = (e.clientY - r.top + 12) + 'px'; }
 // Light formatting of the addenda's plain-text mathematics: ^{...} and _{...} (nested), ^X and _n, **bold**, *italic*, `code`.
 function fmt(src){
@@ -378,10 +410,12 @@ document.getElementById('mode').onchange = () => sel && select(sel);
 document.getElementById('layout').onchange = e => { arrange(e.target.value, true); setTimeout(() => fit(true), 650); };
 document.getElementById('depth').oninput = e => { document.getElementById('depthv').textContent = e.target.value >= 12 ? 'all' : e.target.value; if (sel) select(sel); };
 document.getElementById('guess').onclick = e => { showGuess = !showGuess; e.target.classList.toggle('on', showGuess); select(sel); };
-document.getElementById('marks').onclick = e => { onlyMarks = !onlyMarks; e.target.classList.toggle('on', onlyMarks); applyMarks(); };
+function setMarks(m){ onlyMarks = m; document.getElementById('marks').classList.toggle('on', m === 'novel'); document.getElementById('openm').classList.toggle('on', m === 'open'); applyMarks(); }
+document.getElementById('marks').onclick = () => setMarks(onlyMarks === 'novel' ? false : 'novel');
+document.getElementById('openm').onclick = () => setMarks(onlyMarks === 'open' ? false : 'open');
 function applyMarks(){
   if (!onlyMarks){ select(sel); return; }
-  const keep = new Set(nodes.filter(n => markOf(n) === 'not found' || markOf(n) === 'proposed').map(n => n.id));
+  const keep = new Set(nodes.filter(n => onlyMarks === 'open' ? openOf(n) : (markOf(n) === 'not found' || markOf(n) === 'proposed')).map(n => n.id));
   gN.selectAll('g').classed('dim', n => !keep.has(n.id)).classed('sel', false).filter(n => keep.has(n.id)).raise().classed('show-label', true).select('text').style('display', null);
   gE.selectAll('line').classed('hi-up', false).classed('hi-down', false).style('display', l => keep.has(l.source.id) && keep.has(l.target.id) ? null : 'none');
   sel = null; overview();
