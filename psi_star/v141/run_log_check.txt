@@ -1,0 +1,10 @@
+ok   Theorem 136 (a): the exponent of each term of the rule is E, and E >= 0 (n2 <= 8, m <= 11, all j, all l)
+ok   Theorem 136 (c) with M28 (a): h_kappa(1) from the rule = the formula with the characters, kappa <= 20, below Q^298
+ok   Theorem 136 (c) with M28 (a): h_kappa(2) from the rule = the formula with the characters, kappa <= 20, below Q^298
+ok   Theorem 136 (c) with M28 (a): h_kappa(3) from the rule = the formula with the characters, kappa <= 20, below Q^298
+ok   Theorem 136 (c) with M28 (a): h_kappa(4) from the rule = the formula with the characters, kappa <= 20, below Q^298
+ok   control: one character of the table replaced (Lambda_{2,4}: N(4,4) -> N(3,4)) must fail
+ok   M28 (b): det (Lambda_l,j) = 1/Q below Q^298
+ok   Theorem 136 (d): Lambda_11 Lambda_22 - Lambda_12 Lambda_21 = 1 + O(Q), Lambda_13 Lambda_24 - Lambda_14 Lambda_23 = -1 + O(Q)
+
+ALL OK

@@ -2,7 +2,7 @@
 
 Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v140.md`, which with v137 to v139 (joint work with another model, ChatGPT) had left of Observation M27 only the convergence of the sums over s. This addendum was written here without the other model: the convergence (formal, in powers of Q), the coefficients as functions of s in one table, and a numerical identification of the coefficient series.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 5 Dec 2026, `psi_star/v141/check_v141.py`, own code written from v101, v136–v138 and this text; nothing from `coeffs.py` or the scripts of v136–v140; exact power series in Q with python-flint). End to end, without the coefficients a_m, b_m, g_m, G_n of Theorems 131–134: h_κ(ℓ) = Σ_s T_ℓ[s, κ] summed from the triple sum of the rule equals the right side of Theorem 136 (c), with K(i, 0), J(i, 0), U_i, V_i from their defining sums and the Λ_{ℓ,j} replaced by the characters of the table of Observation M28 (a), for ℓ = 1, …, 4, κ ≤ 20, below Q²⁹⁸; so Theorem 136 (c) and M28 (a) hold together against the rule. M28 (b), det Λ = Q⁻¹, below Q²⁹⁸; the two minors of Theorem 136 (d) mod Q; Theorem 136 (a): the exponent of every term of the rule is E ≥ 0 (n₂ ≤ 8, m ≤ 11, all j, ℓ). All agree. Control: N(4, 4) replaced by N(3, 4) in Λ_{2,4} fails.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **verified** (exact power series to the stated order; no proof), **interpretation**.
 
