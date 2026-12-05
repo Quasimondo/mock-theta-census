@@ -1,2 +1,3 @@
 Theorem 124: |f/(A_e exp(-i Cl2/t)) - 1| on the ray arg x = 0.1 degrees; f = G(+-1) (= S+, -S-), G'(+-1); two precisions
    A_+ = (0.85684763 - 0.71367765j), A_- = (0.014041569 - 0.72989146j), Cl2(pi/3) = 1.01494160641, Cl2 cos eps = 1.0149401
+   (stopped after about 75 minutes without finishing |t| = 0.5: |p0| = 1 - 4e-4, about 1e6 terms per sum and precision)
