@@ -1,0 +1,18 @@
+1. Lemma P108, -7 <= a <= 7 (to r^99)
+D_a = r^(a^2) (-r;Q)_inf/(Q)_inf                                                             true
+V_a = (r^(a^2) + r^((a+1)^2)) (-r;Q)_inf/(Q)_inf                                             true
+H_a = r^-1 (r^((a-1)^2) + r^(a^2) + r^((a+1)^2) + r^((a+2)^2)) (-r;Q)_inf/(Q)_inf            true
+S_a = Q^(a(a+1)/2) (-Q;Q)_inf/(Q)_inf                                                        true
+E_a = (Q^(a(a-1)/2) + Q^(a(a+1)/2)) (-Q;Q)_inf/(Q)_inf                                       true
+K_a = Q^-1 (Q^((a-1)(a-2)/2) + Q^(a(a-1)/2) + Q^(a(a+1)/2) + Q^((a+1)(a+2)/2)) (-Q;Q)_inf/(Q)_inf true
+
+2. Lemma P82 of v104
+(E1), (E2), (O1), (O2) for kappa <= 23                                                       true
+
+3. The eight pairings (to r^99)
+U[a]  = (-r;Q)_inf/(Q)_inf N(1,1),      U[b]  = (-r;Q)_inf/(Q)_inf r N(3,1)                  true
+U°[a] = (-Q;Q)_inf/(Q)_inf Q^3 N(4,1),  U°[b] = (-Q;Q)_inf/(Q)_inf N(2,1)                    true
+V[a]  = (-r;Q)_inf/(Q)_inf r^3 N(4,4),  V[b]  = (-r;Q)_inf/(Q)_inf N(2,4)                    true
+V°[a] = (-Q;Q)_inf/(Q)_inf N(1,4),      V°[b] = (-Q;Q)_inf/(Q)_inf Q^-1 N(3,4)               true
+
+ALL CHECKS PASS

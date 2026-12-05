@@ -840,7 +840,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - (Q)_inf G_0 = Theta_1, G_1: Theta_1 - Q Theta_5, G_2: (1+Q)(Theta_1 - Q Theta_5) - Q Theta_3. zeta_2 = G_0, zeta_3 = G_0 - G_1, zeta_1 = (1 + 1/Q) G_1 - G_2 / Q (from C(Q^c) - Q C(Q^{c+2}) = G_c and (e3): G_c - G_{c+1} = Q^{c+1} C(Q^{c+2})).
 - State of k = 3: Theorem 125 (collapse), 126 (det = -1), 127-129 (all nine entries theta quotients) proved from the definitions. M26 (c) (M(5,9) pairings) verified only; (d) numerical; (star_3) open.
 - The method (recurrence of the summand -> one identity for the alpha side via Lemma P107) may apply to M26 (c); not examined.
-- Next free numbers: addendum v135, Theorem 130, Lemma P108, Observation M27, Corollary 15.
+
+**Addendum v135 (5 Dec 2026, Claude Fable 5.2): the eight pairings of k = 3 (Lemma P108, Theorem 130); M26 (c); joint work with ChatGPT.** `docs/addendum-v135.md`, `psi_star/v135/pairings.py`. Not checked by the second instance; ChatGPT has seen only the rows U, U° (its own).
+
+- q-Gauss limit (from memory): sum_n (b;Q)_n (-1)^n Q^{n(n-1)/2} (c/b)^n / ((Q)_n (c;Q)_n) = (c/b;Q)_inf/(c;Q)_inf.
+- Lemma P108, all integers a, Pi_r = (-r;Q)_inf/(Q)_inf, Pi_Q = (-Q;Q)_inf/(Q)_inf: D_a = sum r^{i^2}(-r;Q)_i/((Q)_{i-a}(Q)_{i+a}) = r^{a^2} Pi_r; S_a = sum Q^{i(i+1)/2}(-Q;Q)_i/((Q)_{i-a}(Q)_{i+a+1}) = Q^{a(a+1)/2} Pi_Q; H_a = sum r^{i^2-2i}(1-Q^{2i+1})(-r;Q)_i/((Q)_{i-a}(Q)_{i+a+1}) = r^{-1}(r^{(a-1)^2}+r^{a^2}+r^{(a+1)^2}+r^{(a+2)^2}) Pi_r; K_a = sum Q^{i(i-3)/2}(1-Q^i)(-Q;Q)_i/((Q)_{i-a}(Q)_{i+a}) = Q^{-1}(Q^{(a-1)(a-2)/2}+Q^{a(a-1)/2}+Q^{a(a+1)/2}+Q^{(a+1)(a+2)/2}) Pi_Q.
+- H, K: three-term relation in the weight y from multiplying by (1-Q^{i-a})(1-Q^{i+a(+1)}); its last coefficient vanishes at the needed y (y = 1/Q resp. Q^{-3/2}).
+- Theorem 130: U[a], U[b] = Pi_r {N(1,1), r N(3,1)}; U°: Pi_Q {Q^3 N(4,1), N(2,1)}; V: Pi_r {r^3 N(4,4), N(2,4)}; V°: Pi_Q {N(1,4), N(3,4)/Q}. Each = sum_j Q^{10j^2+..}(X_{5j+m} - X_{5j+m+1}) with X = D, S, H, K via Lemma P82 (E1, E2, O1, O2).
+- State of k = 3: Theorems 125-130 = collapse, det, nine theta entries, eight pairings. M26 (a)-(c) proved; (d) numerical. Open: (star_3) itself (the remainders C*), kernels for k >= 4.
+- Next free numbers: addendum v136, Theorem 131, Lemma P109, Observation M27, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

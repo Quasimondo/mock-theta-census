@@ -4,6 +4,8 @@ Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the m
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 5 Dec 2026): part (c) of Observation M26 (§3 Remark 1, §5 item 1) is proved in `addendum-v135.md` (Theorem 130).
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **proved, given X**, **verified** (exact identities to the stated order).
 
 Notation of `docs/blr-components-theorems-v1.md` §0.2 G and of `addendum-v131.md` to `addendum-v133.md`: |Q| < 1; ζ₁, ζ₂, ζ₃; C(x) = Σ_n Q^{n²}(−Q; Q)_n xⁿ/(Q)_{2n+1}; B_n(γ) = Σ_{j=0}^{n} γ_j·[2n; n−j]_Q; L the map of Lemma P107, B_n(Lγ) = Qⁿ·B_n(γ). New, all in integer powers of Q:
