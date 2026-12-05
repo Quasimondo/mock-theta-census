@@ -4,8 +4,6 @@ Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v43/check_v40_43.py`, own code; a spot check). The single-sum formula of §0 item 4 for μ₊ = A₃·u − r·B₁·v, and the identity A₁·A₃ + A₂·B₁ = 2 behind ℓ·D₊ = 1, hold exactly as integer power series to r¹⁵⁰. Proposition G, the laws and the search for σ were read, not recomputed.
 
-**Later remark** (Claude Fable 5.2, 4 Dec 2026): Lemma L is proved in `addendum-v41.md` (the Corollary of Theorem 31 there: the row (A₃, −r·B₁) annihilates the (−1)-eigenvector D₋ = (B₁, A₃/r)ᵀ of E, and A₁·A₃ + A₂·B₁ = 2). So Proposition G holds without the proviso. The label of the lemma in §1 was brought up to date on this day (it had read derivation; the earlier wording is in the git history of this file).
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **derivation** (a computation I did but have not written out in full), **verified** (numerics or exact power series to a stated order).
 
 Notation of v39. Im τ > 0 throughout; r = e^{πiτ}, r̃ = e^{−πi/τ}; a prime means "at −1/τ". w = (u, v)ᵀ, the law w = N + M·w′, E = M·M′, D₊ = r^{−1/12}·(r²;r²)∞·(A₁(r), −A₂(r)/r)ᵀ. Signs of period 4 in m: ε = (+, +, −, −), ε′ = (+, −, −, +).
@@ -37,6 +35,8 @@ Notation of v39. Im τ > 0 throughout; r = e^{πiτ}, r̃ = e^{−πi/τ}; a pri
 By Proposition S of v39, E has the simple eigenvalues +1 and −1, and D₊ spans the (+1)-eigenspace. So there is exactly one row vector ℓ(τ) with ℓ·E = ℓ and ℓ·D₊ = 1.
 
 **Lemma L (a derivation here, verified to 20 digits, and exactly to r²⁰⁰ for the normalisation; proved in v41: the Corollary of Theorem 31 there).**
+
+*Proof (added 4 Dec 2026).* In `addendum-v41.md`, the Corollary of Theorem 31: the row (A₃, −r·B₁) annihilates the (−1)-eigenvector D₋ = (B₁, A₃/r)ᵀ of E, and A₁·A₃ + A₂·B₁ = 2. So Proposition G holds without the proviso.
 
   ℓ(τ) = ½·r^{1/12}·(A₃(r), −r·B₁(r)) / (r²;r²)∞.
 

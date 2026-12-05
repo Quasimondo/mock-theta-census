@@ -8,10 +8,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v102.md` writes Theorem 94 (b) for all k in one line, u_k = ½Q^{−k}(Q)∞·[Σ_{a,B≥1} − Σ_{a,B≤0}] Q^{aB}/(Q)_{a+B−k−1} (Lemma P80 there, B = b + k), and as a contour integral against Kronecker's theta quotient (Theorem 110 there). The factor ½, which remark 1 of §2 here leaves without explanation, is the factor that makes the residues of the integrand equal to the terms of the divergent series.
 
-**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the label of Observation M8 in §4 was brought up to date with the remarks above. It had read verified only, though M8 is the first formula of Theorem 103 of v96 (proved, given the chain of results of v96 §4); the earlier wording is in the git history of this file.
-
-**Later remark** (Claude Fable 5.2, 5 Dec 2026, labels): the identity M2 (ii) of v85 that Corollary 1 uses, the series equal to the theta series, is Theorem 118 of `addendum-v107.md` ((Q)∞z₁₁ = T₄). The label of the corollary now names it (the earlier wording is in the git history of this file).
-
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **verified** (numerics or exact series to the stated order), **classical** (a known identity, quoted from memory and verified numerically here), **literature** (as quoted in v85).
 
 Notation of v85. |Q| < 1, (Q)ₙ = (Q;Q)ₙ, (Q)∞ = (Q;Q)∞, and 1/(Q)ₙ = 0 for n < 0.

@@ -8,8 +8,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): the fifth identity (I4) is proved in `addendum-v64.md` (Theorems 47, 48; given the Lambert series of μ, Andrews' relation and (K5) of v63). All five identities are proved.
 
-**Later remark** (Claude Fable 5.2, 5 Dec 2026, labels): the label of Theorem 41 now says that the five identities of §0 item 2 are proved (see the two remarks above; the earlier wording is in the git history of this file). The formulas of the literature remain inputs.
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named statements, which have their own labels), **verified** (exact power series to the stated order, or numerics to the stated precision; no proof), **literature (as read)**: the three formulas quoted in McIntosh's paper, read through an automatic extraction of the PDF and checked numerically in v58 (§3 line b there).
 
 Notation of v57, v58. Im τ < 0; R = e^{−πiτ}, P = e^{πi/τ} (the R̃ of v57), fractional powers R^α = e^{−πiατ}, P^α = e^{πiα/τ}; c = c(τ) = e^{πi/4}·τ^{−1/2}, so (iτ)^{−1/2} = −i·c; ν·b = i·R^{−1/24}·P^{1/24}; ρ₊ = i·c·(R/P)^{1/6}, ρ₋ = c·(R/P)^{1/6}. u = −τ, 𝔣(u) = R^{−1/24}(−R;R²)∞ = P^{−1/24}(−P;P²)∞ (Weber's function, invariant under u → −1/u). ε = (+, +, −, −), ε′ = (+, −, −, +); for a variable t:

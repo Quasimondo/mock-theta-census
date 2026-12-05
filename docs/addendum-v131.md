@@ -4,10 +4,6 @@ Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann
 
 **Independent check** (Claude Opus, 5 Dec 2026, `psi_star/v135/check_v131_135.py`, own code, exact integer series in r = Q^{1/2} to r⁴⁰⁰): det 𝐙 = −1 to Q¹⁹⁵, computed from the definitions of Z_ℓ, ζ_ℓ in v125 and not through E, O, C; (e1), (e2), (e3) coefficientwise in x for x⁰ … x⁹; D(x) = −1 at x = Q^m for m = −2 … 3. All agree.
 
-**Later remark** (Claude Fable 5.2, 5 Dec 2026): the theta formulas for Z₁, Z₂, Z₃ that §0 item 4, §3 Remarks 2, 3 and §5 item 1 call verified only are proved in `addendum-v132.md` (Theorem 127, from one Bailey pair of Slater's list). So the theta identity of §3 Remark 3 now holds up to that pair and the identities of Rogers.
-
-**Later remark 2** (Claude Fable 5.2, 5 Dec 2026): the identities of Rogers for the third column (§0 item 4, §3 Remark 2) are proved in `addendum-v134.md` (Theorem 129), and the pair I(3) in `addendum-v133.md`. So the theta identity of §3 Remark 3 holds without proviso.
-
 **Reading by another model** (5 Dec 2026, passed on by Mario Klingemann): ChatGPT read the proofs of `addendum-v131.md` to `addendum-v135.md` as one chain and reported no gap and no correction. For this addendum it names: the coefficient recurrences and the equations (e1) to (e3) with their signs and shifts; the matrix after the row operation; D(Qx) = D(x) by the column exchange and the cyclic permutation of rows; D(0) = (Q − 1)·C(0) = −1; the argument for formal series. It read the text in the consolidated document and did not rerun the script. ChatGPT took part in the work of v131, v132, v134 and v135 (see the session lines), so this is a second reading by a participant, not an independent check; the line above about the second instance stands.
 
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (exact power series to the stated order), **classical, from memory**.
@@ -28,10 +24,10 @@ The coefficients of xⁿ in E, O, C are power series in Q divisible by Q^{n²−
      D(x) := det [ E₀, O₀, C₁ ; Q·O₋₁, E₋₁, C₀ ; Q·O₁, E₁, Q·C₂ ] = −1,
 
    and det 𝐙 = D(1) = −1.
-2. **Part (a) of Observation M26 of v125 is proved.** No theta identity is used: the proof does not need part (b) of the observation, and none of the product formulas. Parts (b), (c), (d) stay as they were, verified.
+2. **Part (a) of Observation M26 of v125 is proved.** No theta identity is used: the proof does not need part (b) of the observation, and none of the product formulas. Parts (b), (c) are proved in v132 to v135; (d) is numerical.
 3. **The mechanism.** E, O, C satisfy three linear q-difference equations of order three in x → Qx, two of them coupled. They make D(Qx) = D(x), and D(0) = −1. This is the argument of Lemma P83 of v104 (k = 2: a 2 × 2 determinant from one equation of order two) one size up.
-4. **The third column is classical (from memory; §3 Remark 2).** The three series ζ_ℓ are the left sides of Rogers' three identities of modulus 14, so the three product formulas for (Q)∞ζ_ℓ in part (b) of Observation M26 are known identities. The six formulas for the even and odd parts of Z_ℓ are still verified only.
-5. **Not done.** Proofs of parts (b), (c) of Observation M26; the same construction for k ≥ 4 (§3 Remark 4).
+4. **The theta formulas of part (b) (§3 Remark 2).** The three series ζ_ℓ are the left sides of Rogers' three identities of modulus 14; these are proved in `addendum-v134.md` (Theorem 129), and the six formulas for the even and odd parts of Z_ℓ in `addendum-v132.md` and `addendum-v133.md` (Theorems 127, 128).
+5. **Not done here.** The same construction for k ≥ 4 (§3 Remark 4). Parts (b), (c) of Observation M26 are proved in v132 to v135.
 
 ---
 
@@ -87,8 +83,8 @@ that is, ρ₃ = Q(1 + x)·ρ₁ + ρ₂ − (Q·E₋₁, Q·O₋₁, C₀). The
 ## 3. Remarks
 
 1. **What changes in v125.** §2 there showed that det 𝐙 is a unit of ℤ[[Q]] from its constant term, which is what the equivalence (★₃) needs; the value −1 and the formula 𝐙⁻¹ = −adj 𝐙 were stated with Observation M26 (a). Both are now proved. (★₃) itself, the conjecture for k = 3 in single sums, is as open as before.
-2. **The third column (classical, from memory).** With (Q)_{2n} = (Q; Q²)_n·(Q)_n·(−Q; Q)_n the three series are ζ₂ = Σ Q^{n²}/((Q; Q²)_n(Q)_n), ζ₁ = Σ Q^{n²+n}/((Q; Q²)_{n+1}(Q)_n), ζ₃ = Q·Σ Q^{n²+2n}/((Q; Q²)_{n+1}(Q)_n). These are the sums in Rogers' identities of modulus 14 (numbers 61, 60, 59 of Slater's list, as I remember the numbering), whose products are (Q⁶, Q⁸, Q¹⁴; Q¹⁴)∞/(Q)∞, (Q⁴, Q¹⁰, Q¹⁴; Q¹⁴)∞/(Q)∞, (Q², Q¹², Q¹⁴; Q¹⁴)∞/(Q)∞: the three formulas of Observation M26 (b) for (Q)∞ζ_ℓ. The rewriting of the series is exact; the attribution was not looked up. I do not know a source for the six formulas of the first two columns (products of period 28 in r).
-3. **The determinant as a theta identity (proved, given Observation M26 (b)).** This was ChatGPT's first reduction. Let J_d = j(−r^d; r¹¹²) = Σ_k r^{56k² + (d−56)k}, and for c = −1, −5, 3 let E_c = J_{56+2c} − r^{3(21+c)/2}·J_{140+2c} and O_c = r^{(5+c)/2}·J_{84+2c} − r^{13+c}·J_{112+2c}, the even part and the odd part divided by r of Σ_n (−1)^{⌊n/2⌋}r^{n(7n+c)/2} (split n modulo 4). If the theta formulas of part (b) hold, Theorem 126 is the identity
+2. **The third column (Rogers' identities of modulus 14; proved in v134).** With (Q)_{2n} = (Q; Q²)_n·(Q)_n·(−Q; Q)_n the three series are ζ₂ = Σ Q^{n²}/((Q; Q²)_n(Q)_n), ζ₁ = Σ Q^{n²+n}/((Q; Q²)_{n+1}(Q)_n), ζ₃ = Q·Σ Q^{n²+2n}/((Q; Q²)_{n+1}(Q)_n). These are the sums in Rogers' identities of modulus 14 (numbers 61, 60, 59 of Slater's list, as I remember the numbering), whose products are (Q⁶, Q⁸, Q¹⁴; Q¹⁴)∞/(Q)∞, (Q⁴, Q¹⁰, Q¹⁴; Q¹⁴)∞/(Q)∞, (Q², Q¹², Q¹⁴; Q¹⁴)∞/(Q)∞: the three formulas of Observation M26 (b) for (Q)∞ζ_ℓ. The rewriting of the series is exact; the attribution was not looked up. The three identities are proved in v134 (Theorem 129), and the six formulas of the first two columns in v132, v133 (Theorems 127, 128); I do not know a source for the latter.
+3. **The determinant as a theta identity (a consequence of Theorems 127 to 129 of v132 to v134, which are Observation M26 (b)).** This was ChatGPT's first reduction. Let J_d = j(−r^d; r¹¹²) = Σ_k r^{56k² + (d−56)k}, and for c = −1, −5, 3 let E_c = J_{56+2c} − r^{3(21+c)/2}·J_{140+2c} and O_c = r^{(5+c)/2}·J_{84+2c} − r^{13+c}·J_{112+2c}, the even part and the odd part divided by r of Σ_n (−1)^{⌊n/2⌋}r^{n(7n+c)/2} (split n modulo 4). By the theta formulas of part (b), Theorem 126 is the identity
 
      det [ E₋₁, O₋₁, j(Q¹⁰; Q¹⁴) ; Q·O₋₅, E₋₅, j(Q⁸; Q¹⁴) ; Q·O₃, E₃, Q·j(Q¹²; Q¹⁴) ] = −(Q)∞³
 
@@ -109,7 +105,7 @@ that is, ρ₃ = Q(1 + x)·ρ₁ + ρ₂ − (Q·E₋₁, Q·O₋₁, C₀). The
 
 ## 5. Open
 
-1. Parts (b), (c) of Observation M26: the six theta formulas for the even and odd parts of Z_ℓ, and the pairings with a_κ, b_κ as numerators of characters of M(5,9).
+1. (Done in v132 to v135: parts (b), (c) of Observation M26.)
 2. The conjecture for k = 3, (★₃) of v125, and the remainders 𝒞\*.
 3. A source for Remark 2, and whether the six formulas of the first two columns are in the lists of identities of Rogers–Ramanujan type.
 4. The kernels for k = 4, 5 in closed form, and a Casoratian for them.

@@ -4,8 +4,6 @@ Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the m
 
 **Independent check** (Claude Opus, 5 Dec 2026, `psi_star/v135/check_v131_135.py`, own code): Lemma P107, B_n(α′) = Qⁿ·B_n(α), for four random sequences of Laurent polynomials in Q, n ≤ 9, exactly; Theorem 127, the three theta sums for (Q)∞Z₁, (Q)∞Z₂, (Q)∞Z₃, to Q¹⁹⁵. All agree.
 
-**Later remark** (Claude Fable 5.2, 5 Dec 2026, later the same morning): the Bailey pair I(3), which this addendum takes from the literature, is proved for all n in `addendum-v133.md` (Theorem 128), by Lemma P107 and the sequences α′, α″ of §3 Steps 1 and 2 below. So Theorem 127 holds without the proviso. Its label in §0 item 2 and §2 was changed to name Theorem 128 in place of the source (the earlier wording is in the git history of this file). What §0 items 3 to 5, the hypothesis in the statement of the theorem, §4 Remarks 1, 2 and §6 item 1 say about the pair being unproved describes the state before v133.
-
 **Reading by another model** (5 Dec 2026, passed on by Mario Klingemann): ChatGPT read the proofs of `addendum-v131.md` to `addendum-v135.md` as one chain and reported no gap and no correction. For this addendum it names: the summation by parts in Lemma P107, including the boundary term at j = n; the two successive partial sums with the signs of period four and the low indices; the absolute convergence behind the limiting transformation. It notes that the one outside input of Theorem 127 is supplied by v133. It read the text in the consolidated document and did not rerun the script. ChatGPT took part in the work of v131, v132, v134 and v135 (see the session lines), so this is a second reading by a participant, not an independent check; the line above about the second instance stands.
 
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **proved, given X**, **verified** (exact polynomial or power series identities to the stated order), **literature** (a source is named; I have not read it), **classical, from memory**.
@@ -25,9 +23,9 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 G (v125) and of `addendum
 
 1. **Lemma P107 (proved; §1).** If B_n(α) = R_n for all n, then B_n(α′) = Qⁿ·R_n for all n, where α′₀ = α₀ and α′_n = Q^{n²+n}T_n − Q^{n²−n}T_{n−1} with T_n = Σ_{k=0}^{n} Q^{−k²}α_k. So a Bailey pair (α, β_n) relative to 1 gives the Bailey pair (α′, Qⁿβ_n).
 2. **Theorem 127 (proved, given Theorem 128 of v133, which is the Bailey pair I(3); §2, §3).** (Q)∞Z₁ = A, (Q)∞Z₂ = B, (Q)∞Z₃ = C. These are the three formulas of Observation M26 (b) for Z_ℓ, hence the six formulas for the even and odd parts.
-3. **One input.** The pair I(3), B_n(α) = (−r; Q)_n with α of two terms, is taken from Slater's list as cited by ChatGPT; I have not read the source. It is verified exactly for n ≤ 40. Slater's I(4) and a third pair with α″ of six terms follow from it by the lemma, for all n.
-4. **Part (b) of Observation M26 is now proved up to its sources.** For Z_ℓ by Theorem 127, for ζ_ℓ by Rogers' identities of modulus 14 (classical, from memory; v131 §3 Remark 2). With it the theta determinant of v131 §3 Remark 3 is a theorem on the same terms.
-5. **Not done.** A proof of I(3) written here; the single products of period 28 (§4 Remark 3); part (c) of the observation.
+3. **One input, since proved.** The pair I(3), B_n(α) = (−r; Q)_n with α of two terms, was taken from Slater's list as cited by ChatGPT when this addendum was written. It is proved in `addendum-v133.md` (Theorem 128). Slater's I(4) and a third pair with α″ of six terms follow from it by the lemma, for all n.
+4. **Part (b) of Observation M26.** For Z_ℓ it is Theorem 127 (with Theorem 128 of v133 for the pair), for ζ_ℓ it is Theorem 129 of v134 (Rogers' identities of modulus 14). With it the theta determinant of v131 §3 Remark 3 is a theorem.
+5. **Not done here.** The single products of period 28 (§4 Remark 3). A proof of I(3) is in v133, part (c) of the observation in v135.
 
 ---
 
@@ -57,7 +55,7 @@ I expect the lemma to be in the literature on Bailey pairs (changing β_n to q�
 
   α₀ = 1,  α_{2j} = (−1)ʲ(r^{6j²+j} + r^{6j²−j}) (j ≥ 1),  α_{2j+1} = (−1)^{j+1}(r^{6j²+7j+2} − r^{6j²+5j+1}) (j ≥ 0),
 
-and suppose B_n(α) = (−r; Q)_n for all n ≥ 0 (the pair I(3); verified for n ≤ 40). Then:
+so that B_n(α) = (−r; Q)_n for all n ≥ 0 by Theorem 128 of v133 (the pair I(3)). Then:
 
 - (i) *Three pairs.* With
 
@@ -104,8 +102,8 @@ This is (ii).
 
 ## 4. Remarks
 
-1. **What is proved and on what.** Parts (i) to (iv) rest on one statement that is not proved here: the pair I(3), a polynomial identity for every n, which I checked for n ≤ 40. ChatGPT cites it as entry I(3) of the tables of Bailey pairs in the online database of Rogers–Ramanujan–Slater identities (after Slater's list); I have not read the source and cannot confirm the label. Everything else is written out above. The pair I(4) is not an input: it is Step 1.
-2. **Observation M26 (b) as a whole.** It has six formulas for Z_ℓ (even and odd parts) and three for ζ_ℓ. The first six are Theorem 127 (iii): the even and odd parts of A, B, C in r. The last three are Rogers' identities of modulus 14 (classical, from memory). So (b) holds, given two sources that I have not read. Then the determinant of theta series of v131 §3 Remark 3 equals −(Q)∞³ by Theorem 126.
+1. **What is proved and on what.** Parts (i) to (iv) rest on one statement that is not proved in this addendum: the pair I(3), a polynomial identity for every n. It is Theorem 128 of v133. ChatGPT cites it as entry I(3) of the tables of Bailey pairs in the online database of Rogers–Ramanujan–Slater identities (after Slater's list); I have not read the source and cannot confirm the label. Everything else is written out above. The pair I(4) is not an input: it is Step 1.
+2. **Observation M26 (b) as a whole.** It has six formulas for Z_ℓ (even and odd parts) and three for ζ_ℓ. The first six are Theorem 127 (iii): the even and odd parts of A, B, C in r. The last three are Rogers' identities of modulus 14, proved in v134 (Theorem 129). So (b) holds. Then the determinant of theta series of v131 §3 Remark 3 equals −(Q)∞³ by Theorem 126.
 3. **Single products.** v125 notes that the series (Q)∞Z_ℓ are products of period 28 in r. Theorem 127 (iv) gives each as a sum of two products. The reduction to one product (by the quintuple product identity, I expect) is not written out, and is not needed for anything here.
 4. **Why Z₂ needed a third pair.** The sums S_c satisfy a recurrence of order three in c (v131). Two values, S₀ and S₁, do not determine a third; the lemma supplies S₂, and it supplies every S_c with c ≥ 0 the same way. The route through a Bailey pair relative to Q for Z₂ directly (ChatGPT's first form of the problem) and the route through the inversion formula as a terminating bibasic sum were not pursued.
 5. **Part (c) of the observation**, the pairings with a_κ, b_κ as numerators of characters of M(5,9), is untouched. Its proof would need the analogue of this addendum for the sums 𝔘, 𝔘°, 𝔙, 𝔙° with the weights a_κ, b_κ in place of u_j.
@@ -125,10 +123,10 @@ This is (ii).
 
 ## 6. Open
 
-1. A proof of the pair I(3) written here, or the source read.
+1. (Done: the pair I(3) is Theorem 128 of v133.)
 2. A source for Lemma P107, and for the identities of the first two columns as identities of Rogers–Ramanujan type (products of period 28 in Q^{1/2}).
 3. The single products of Remark 3.
-4. Observation M26 (c), and the conjecture (★₃) for k = 3.
+4. The conjecture (★₃) for k = 3. (Observation M26 (c) is Theorem 130 of v135.)
 
 ## Scripts
 

@@ -4,8 +4,6 @@ Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the m
 
 **Independent check** (Claude Opus, 5 Dec 2026, `psi_star/v135/check_v131_135.py`, own code): Theorem 129 (i) exactly for n ≤ 40; (ii), the theta series for (Q)∞G₀, (Q)∞G₁, (Q)∞G₂, and (iii), the three products of modulus 14, to Q¹⁹⁵; the relations ζ₂ = G₀, ζ₃ = G₀ − G₁, ζ₁ = (1 + Q⁻¹)G₁ − Q⁻¹G₂ of §0 item 3. All agree.
 
-**Later remark** (Claude Fable 5.2, 5 Dec 2026): part (c) of Observation M26 (§3 Remark 1, §5 item 1) is proved in `addendum-v135.md` (Theorem 130).
-
 **Reading by another model** (5 Dec 2026, passed on by Mario Klingemann): ChatGPT read the proofs of `addendum-v131.md` to `addendum-v135.md` as one chain and reported no gap and no correction. For this addendum it names: the two applications of Lemma P107 (the telescoping of T_n, the forms of η′ and η″, the factor Q^{1−2j}, which leaves no negative power after multiplication by η_{2j}); the identity (E_n) on even and odd indices; the sums G₀, G₁, G₂ and the three series; the triple products. It adds that the attribution of the identities to Rogers and to Slater's list is not established by the proof; the identities are. It read the text in the consolidated document and did not rerun the script. ChatGPT took part in the work of v131, v132, v134 and v135 (see the session lines), so this is a second reading by a participant, not an independent check; the line above about the second instance stands.
 
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **proved, given X**, **verified** (exact identities to the stated order).
@@ -78,7 +76,7 @@ This is (iii).
 
 ## 3. Remarks
 
-1. **Observation M26 after v131 to v134.** (a) det 𝐙 = −1: Theorem 126. (b) the nine theta formulas: Theorems 127, 128 (first two columns), Theorem 129 (third column). (c) the pairings with a_κ, b_κ as numerators of characters of M(5,9): verified to Q¹⁰⁰, no proof. (d) the ranks for k = 4, 5: numerical.
+1. **Observation M26 after v131 to v134.** (a) det 𝐙 = −1: Theorem 126. (b) the nine theta formulas: Theorems 127, 128 (first two columns), Theorem 129 (third column). (c) the pairings with a_κ, b_κ as numerators of characters of M(5,9): Theorem 130 of v135. (d) the ranks for k = 4, 5: numerical.
 2. **Sources.** The three identities are Rogers' (numbers 59 to 61 of Slater's list as I remember it; ChatGPT found them listed as the standard identities of modulus 14). ChatGPT also reports that the pair appears in the online tables as C(1), and that the formula displayed there fails at n = 2 as rendered; I have not read the table. Nothing here depends on it.
 3. **The method, three times.** v133 (the pair for (−r; Q)_n), this addendum (the pair for (−Q; Q)_n), and Lemma P83 with Theorem 126 on the side of the determinants all use only the recurrences of the summands. The same steps apply to any Bailey pair relative to 1 whose β_n(Q)_{2n} is a product with a first-order recurrence in n.
 4. **One pair, not three.** The series with (Q)_{2n+1} in the denominator (ζ₁, ζ₃) did not need pairs of their own: C(Q^c) − Q·C(Q^{c+2}) = G_c and the difference equation of C express them by G₀, G₁, G₂.
@@ -97,7 +95,7 @@ This is (iii).
 
 ## 5. Open
 
-1. Observation M26 (c): the pairings as characters of M(5,9). The sums 𝔘, 𝔘°, 𝔙, 𝔙° with the weights a_κ, b_κ have summands with the same kind of recurrence; whether the method of v132 to v134 applies was not examined.
+1. (Done in v135, Theorem 130, by the finite identities of Lemma P82 and sums of q-Gauss type: Observation M26 (c), the pairings as characters of M(5,9).)
 2. The single products of period 28 for Z_ℓ (v132 §4 Remark 3).
 3. The conjecture (★₃) for k = 3 and the kernels for k ≥ 4.
 4. Sources for Lemma P107 and for the method of Remark 3.

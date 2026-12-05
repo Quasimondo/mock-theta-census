@@ -15,8 +15,6 @@ Proposition H, the proof of Proposition S and the power-series fit were read, no
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v57.md` describes the solutions below the axis (the "not done" of §0 item 7): the rigid component is ½t(R)·V₋(R) with an explicit series t, and the free component is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y]·V(R) with Y any mock modular form whose shadow is the weight-3/2 theta function of the character (−2/·); the false theta function behind it is the leading term of μ₋ (v41). Observation T follows from this (all of it verified numerically, not proved).
 
-**Later remark 2** (Claude Fable 5.2, 4 Dec 2026): Observation T is a theorem since `addendum-v61.md`. Its first statement is Theorem 45 (iii) there (proved, given Theorems 20, 37, 38). The second follows from the first by a computation that uses only E = M·M′ and E′ = M′·M, hence M·E′ = E·M: with w_c = ¾N + ¼E·N + ½M·N′, N + M·w_c′ − w_c = ¼(1 + E)(N + M·N′). The last sentence of the remark above described the state of 30 Nov 2026. The label of the observation in §4 was brought up to date on this day (it had read verified only; the earlier wording is in the git history of this file).
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics).
 
 Notation of v35, v38. Im τ ≠ 0, τ ∈ ℂ \ (−∞, 0]; r = e^{πiτ}, r̃ = e^{−πi/τ}, q = r², p = r̃, b = √τ. Below the axis R = 1/r, R̃ = 1/r̃. A prime means "at −1/τ": N′ = N(−1/τ), M′ = M(−1/τ).
@@ -126,7 +124,9 @@ a matrix of series in R times a matrix of series in R̃.
 
 *Step 5: the constants.* ν(τ) = i·b\*·𝔮^{1/48}·𝔭^{−1/24} and e^{πi(α+1)} = −i·𝔮^{−1/4} give c₁ = −i·√2·x·𝔮^{−1/16}; the formula of v30 for δ at a = (3 − x)/2 gives δ = −i·𝔮^{−1/48}·𝔭^{7/6}/(2b\*). So c₁·δ = −(b\*/√2)·𝔮^{−1/12}·𝔭^{7/6}, and with steps 3, 4: M·V(R̃) = (1 − i)·c₁·δ·R⁻¹·V(R), where (1 − i)·c₁·δ/R = e^{3πi/4}·b\*·𝔮^{−1/12}·𝔭^{1/6} = ρ. This is (i). (ii) det M = (c₁δ)²·det Π·det M̃·det 𝐡·det σ = (c₁δ)²·(−1)·(iR)⁻¹·(−2i/R̃)·(−1) = −x·R^{4/3}·R̃^{−4/3}. (iii) Under τ → −1/τ, x becomes −1/x and R, R̃ are exchanged. So det E = (−x)·(1/x) = −1. Below the axis τ^{1/2}·(−1/τ)^{1/2} = −i, so ρ·ρ′ = e^{3πi/2}·i = 1, and E·V(R) = M·ρ′·V(R̃) = V(R). An eigenvalue +1 and determinant −1 give the eigenvalues ±1. ∎
 
-**Observation T (verified here, 20 digits, three τ with Im τ < 0; proved, given Theorem 45 of v61: see the remark of 4 Dec 2026 at the top).** (1 + E)(N + M·N′) = 0, and w_c = ¾N + ¼E·N + ½M·N′ satisfies the continued law (to 4·10⁻²⁰). This is a statement about the kernel integrals, for which the route through the modulus 1/τ gives nothing: there is no frame below the axis.
+**Observation T (verified here, 20 digits, three τ with Im τ < 0; proved, given Theorem 45 of v61: see the proof below).** (1 + E)(N + M·N′) = 0, and w_c = ¾N + ¼E·N + ½M·N′ satisfies the continued law (to 4·10⁻²⁰). This is a statement about the kernel integrals, for which the route through the modulus 1/τ gives nothing: there is no frame below the axis.
+
+*Proof (added 4 Dec 2026).* The first statement is Theorem 45 (iii) of `addendum-v61.md` (proved, given Theorems 20, 37, 38). The second follows from the first by a computation that uses only E = M·M′ and E′ = M′·M, hence M·E′ = E·M: with w_c = ¾N + ¼E·N + ½M·N′, N + M·w_c′ − w_c = ¼(1 + E)(N + M·N′).
 
 By Proposition H the solutions of the continued law are therefore
 

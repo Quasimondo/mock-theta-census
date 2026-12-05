@@ -12,8 +12,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Later remark** (Claude Fable 5.2, 30 Nov 2026): Observation S2, in the wording of §3 with the integral Π₂, is Theorem 52 of `addendum-v66.md`: proved given Theorems 20, 37, 38 and no formula from the literature. The mock partner is Y(τ) = Ŷ(−τ), Ŷ(u) = R^{−1/8}·m(1, −R, −1) (Theorem 51 there).
 
-**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the labels of Observations S1 and S2 in §2, §3 were brought up to date with the remarks above. They had read verified only, though S1 is Theorem 45 (iii) of v61 and S2 is Theorem 52 of v66; the earlier wording is in the git history of this file.
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum), **verified** (numerics to the stated precision, or exact power series to a stated order; no proof), **derivation** (a short argument from verified statements).
 
 Notation of v39–v41. u(r) = Σ (−1)ⁿr^{n²+n}(−r;r²)ₙ, v(r) = Σ (−1)ⁿr^{n²+3n}(−r;r²)ₙ, w = (u, v)ᵀ, r = e^{πiτ}. The law w(r) = N(τ) + M(τ)·w(r̃), with N two kernel integrals and M four state integrals (v39 §1), continued to Im τ < 0; there R = 1/r = e^{−πiτ}, R̃ = e^{πi/τ}, and a prime means "at −1/τ". c(τ) = e^{πi/4}·τ^{−1/2}. Signs of period 4: ε = (+, +, −, −), ε′ = (+, −, −, +). Nahm-type sums

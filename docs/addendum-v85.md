@@ -12,8 +12,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the member
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v93.md`: the lattice point k = −1 gives the cone sum of the coset X = 10n + 1 in the same way (Observation M9 there, exact to Q³⁰⁰⁰), and M1 to M3 are put on one route: the law of the integrals on the lattice is a period relation with at most one solution, and the two cone sums satisfy it if and only if M2 holds (Corollary 2 there). This is the two-sided statement for cusp forms that open item 1 of §6 asks for; it is not proved there.
 
-**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the labels of Observations M1, M2 and M3 were brought up to date with the remarks above. They had read verified only, though M1 and M3 are Theorems 104 and 105 of v97, and M2 (i) follows from Theorem 103 of v96 with Theorem 94 of v92 and the identity of M2 (ii). In the form that is used, the series equal to the theta series, that identity is Theorem 118 of `addendum-v107.md` ((Q)∞z₁₁ = T₄, proved given Cauchy's summation); only its product form is quoted from memory. (This sentence was corrected on 5 Dec 2026: the remark had overlooked v107.) The earlier wording is in the git history of this file.
-
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **verified** (numerics or exact series to the stated order), **literature** (quoted; read today from the arXiv text through a summarising tool, not from the journal), **from memory**.
 
 Notation. (a;q)ₙ, (q)ₙ = (q;q)ₙ. The member:

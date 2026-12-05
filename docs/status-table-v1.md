@@ -192,7 +192,7 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 124 | v121 | proved, given | proved, given Corollary 13 of v120, Lemma P102, Lemma P95 of v114 and the inequalities (I), (I′) | Lemma P102 (v121), Lemma P95 (v114) | a note at the top of v121 |
 | Theorem 125 | v125 | proved | proved |  |  |
 | Theorem 126 | v131 | proved | proved; after a proof by another model; §1, §2 |  |  |
-| Theorem 127 | v132 | proved, given | proved, given Theorem 128 of v133, which is the Bailey pair I(3); with another model | Theorem 128 (v133) | a note at the top of v132 |
+| Theorem 127 | v132 | proved, given | proved, given Theorem 128 of v133, which is the Bailey pair I(3); with another model | Theorem 128 (v133) |  |
 | Theorem 128 | v133 | proved | proved; §1, §2 |  |  |
 | Theorem 129 | v134 | proved | proved; with another model |  |  |
 | Theorem 130 | v135 | proved, given | proved, given Lemma P82 of v104 and the q-Gauss sum; with another model | Lemma P82 (v104) |  |
@@ -490,7 +490,7 @@ Check: check note, `psi_star/v33/check_v33_exact.py`; 2 later remarks. In the co
 
 ### v34. addendum v34 (the second Jacobi variable: 𝔉(z, y; q) for general y, and the full modular group)
 
-Check: check note, `psi_star/v34/check_v34_36.py`; 2 later remarks. In the consolidated documents: family.
+Check: check note, `psi_star/v34/check_v34_36.py`; 1 later remark. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -532,7 +532,7 @@ Check: check note (spot check), `psi_star/v37/check_v37.py`. In the consolidated
 
 ### v38. addendum v38 (the other side of the real axis: the kernel integrals turn mock theta functions into false theta functions)
 
-Check: check note (spot check), `psi_star/v38/check_v38.py`; 2 later remarks. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v38/check_v38.py`; 1 later remark. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -543,23 +543,23 @@ Check: check note (spot check), `psi_star/v38/check_v38.py`; 2 later remarks. In
 
 ### v39. addendum v39 (the sign twist at the fixed point: half determined, on both sides of the real axis)
 
-Check: check note (spot check), `psi_star/v39/check_v39.py`; 2 later remarks. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v39/check_v39.py`; 1 later remark. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Proposition H | proved | proved |  |  |
 | Proposition S | proved, given | proved, given Theorem 26 | Theorem 26 (v34) |  |
 | Proposition T | proved, given | proved, given Theorem 20 of v30 | Theorem 20 (v30) |  |
-| Observation T | proved, given | verified here, 20 digits, three τ with Im τ < 0; proved, given Theorem 45 of v61: see the remark of 4 Dec 2026 at the top | Theorem 45 (v61) | a note at the top of v39 |
+| Observation T | proved, given | verified here, 20 digits, three τ with Im τ < 0; proved, given Theorem 45 of v61: see the proof below | Theorem 45 (v61) | a note at the top of v39 |
 
 ### v40. addendum v40 (the scalar of the sign twist: one integer q-series with a scalar law)
 
-Check: check note (spot check), `psi_star/v43/check_v40_43.py`; 1 later remark. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v43/check_v40_43.py`. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Lemma L | proved | a derivation here, verified to 20 digits, and exactly to r²⁰⁰ for the normalisation; proved in v41: the Corollary of Theorem 31 there |  | a note at the top of v40 |
-| Proposition G | proved, given | proved, given Lemma L for the explicit form of ℓ | Lemma L (v40) | a note at the top of v40 |
+| Lemma L | proved | a derivation here, verified to 20 digits, and exactly to r²⁰⁰ for the normalisation; proved in v41: the Corollary of Theorem 31 there |  |  |
+| Proposition G | proved, given | proved, given Lemma L for the explicit form of ℓ | Lemma L (v40) |  |
 
 ### v41. addendum v41 (the sign twist as two single sums: a proof, and two scalar laws)
 
@@ -697,7 +697,7 @@ Check: check note (spot check), `psi_star/v56/check_v55_56.py`; 2 later remarks.
 
 ### v57. addendum v57 (the sign twist at the fixed point below the real axis: an explicit rigid half, and a free half that is the mock partner of a false theta function)
 
-Check: check note (spot check), `psi_star/v58/check_v57_58.py`; 5 later remarks. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v58/check_v57_58.py`; 4 later remarks. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -716,7 +716,7 @@ Check: check note (spot check), `psi_star/v58/check_v57_58.py`; 5 later remarks.
 
 ### v59. addendum v59 (Observations S1, S2 of v57 reduced to five power-series identities in one variable)
 
-Check: check note (spot check), `psi_star/v59/check_v59.py`; 3 later remarks. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v59/check_v59.py`; 2 later remarks. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -862,7 +862,7 @@ Check: check note (spot check), `psi_star/v71/check_v70_71.py`. In the consolida
 
 ### v72. addendum v72 (the sign twist at the cusp 1: ψ₁\*, ψ₀\* on the other side of the real axis)
 
-Check: check note (spot check), `psi_star/v72/check_v72.py`; 5 later remarks. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v72/check_v72.py`; 4 later remarks. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -951,15 +951,15 @@ Check: check note (spot check), `psi_star/v77/check_v76_79.py`; 2 later remarks.
 
 ### v80. addendum v80 (the test of F° against the integrals: all lattice points agree; what a test at general z would need)
 
-Check: no check note; stress-test note; 2 later remarks. In the consolidated documents: family.
+Check: no check note; stress-test note; 1 later remark. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Observation L1 | proved, given | verified here; for all k and all x with Im x < 0 proved, given Theorem 82 of v83 and Theorem 75 of v77: see the remark of 4 Dec 2026 at the top | Theorem 82 (v83), Theorem 75 (v77) | a note at the top of v80 |
+| Observation L1 | proved, given | verified here; for all k and all x with Im x < 0 proved, given Theorem 82 of v83 and Theorem 75 of v77: see the proof below | Theorem 82 (v83), Theorem 75 (v77) | a note at the top of v80 |
 
 ### v81. addendum v81 (the dual pair: its canonical solution is also a mean of two q-Borel sums, and the integrals carry Borel sums to Borel sums at every z)
 
-Check: check note (spot check), `psi_star/v82/check_v79_82.py`; 1 correction; 3 later remarks. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v82/check_v79_82.py`; 1 correction; 2 later remarks. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1002,18 +1002,18 @@ Check: check note (spot check), `psi_star/v84/check_v84.py`; stress-test note; 1
 
 ### v85. addendum v85 (the member y = q: at the sign twist it is a q-hypergeometric Maass form, and its other side is the termwise image with the theta series sent to 0)
 
-Check: check note (spot check), `psi_star/v85/check_v85.py`; stress-test note; 4 later remarks. In the consolidated documents: no.
+Check: check note (spot check), `psi_star/v85/check_v85.py`; stress-test note; 3 later remarks. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Theorem 86 | proved | proved |  | a note at the top of v85 |
-| Observation M1 | proved, given | verified here; proved at every root of unity, given Theorem 104 of v97, which is this statement | Theorem 104 (v97) | Theorem 104 (v97); a note at the top of v85 |
+| Observation M1 | proved, given | verified here; proved at every root of unity, given Theorem 104 of v97, which is this statement | Theorem 104 (v97) | Theorem 104 (v97) |
 | Observation M2 | proved, given | verified here; (i) proved, given Theorem 103 of v96, Theorem 94 of v92 and (ii); in (ii) the equality of the series with the theta series is Theorem 118 of v107, and the product form is classical, from memory | Theorem 103 (v96), Theorem 94 (v92), Theorem 118 (v107) | a note at the top of v85 |
-| Observation M3 | proved, given | verified here; proved for every k, given Theorem 105 of v97, which is this statement | Theorem 105 (v97) | Theorem 105 (v97); a note at the top of v85 |
+| Observation M3 | proved, given | verified here; proved for every k, given Theorem 105 of v97, which is this statement | Theorem 105 (v97) | Theorem 105 (v97) |
 
 ### v86. addendum v86 (the member y = q for general z: three other sides, permuted by the modular group; the law through the integrals)
 
-Check: **not yet checked**; stress-test notes; 5 later remarks. In the consolidated documents: no.
+Check: **not yet checked**; stress-test notes; 4 later remarks. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1050,7 +1050,7 @@ Check: **not yet checked**; stress-test note; 2 later remarks. In the consolidat
 
 ### v89. addendum v89 (the member y = q below the axis: the limit of Theorem 89; regularised sums; the law in every direction; why v86 needed means)
 
-Check: check note (spot check), `psi_star/v90/check_v89_90.py`; 2 later remarks. In the consolidated documents: no.
+Check: check note (spot check), `psi_star/v90/check_v89_90.py`; 1 later remark. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1084,7 +1084,7 @@ Check: check note (spot check), `psi_star/v91/check_v91.py`. In the consolidated
 
 ### v92. addendum v92 (the member y = q at z = −1: the closed form of v85 for the negative half of the Maass waveform is a double sum; Observation M2 becomes one identity, exact for all coefficients below Q⁶⁰⁰⁰, and is still not proved)
 
-Check: check note, `psi_star/v92/check_v92.py`; 4 later remarks. In the consolidated documents: no.
+Check: check note, `psi_star/v92/check_v92.py`; 2 later remarks. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1094,22 +1094,22 @@ Check: check note, `psi_star/v92/check_v92.py`; 4 later remarks. In the consolid
 | Lemma P68 | proved | proved |  |  |
 | Lemma P69 | proved | proved |  |  |
 | Observation M8 | proved, given | verified here exactly to Q⁵⁹⁹⁹; proved, given Theorem 103 of v96, which is this statement | Theorem 103 (v96) | Theorem 103 (v96); a note at the top of v92 |
-| Corollary 1 | proved, given | proved; the second sentence given Theorem 118 of v107, which contains the identity M2 (ii) of v85 | Theorem 118 (v107) | a note at the top of v92 |
+| Corollary 1 | proved, given | proved; the second sentence given Theorem 118 of v107, which contains the identity M2 (ii) of v85 | Theorem 118 (v107) |  |
 
 ### v93. addendum v93 (the member y = q on the lattice: a second cone sum, and the law of the integrals as a period relation with the matrix of the Rogers–Ramanujan functions; what a proof of M8 needs is the theorem of Lewis and Zagier for this waveform)
 
-Check: check note, `psi_star/v96/check_v93_96.py`; 2 later remarks. In the consolidated documents: no.
+Check: check note, `psi_star/v96/check_v93_96.py`; 1 later remark. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Lemma P70 | proved | proved |  |  |
-| Observation M9 | proved, given | verified here exactly to Q³⁰⁰⁰; proved, given Theorem 103 of v96, whose second formula is this statement | Theorem 103 (v96) | a note at the top of v93 |
+| Observation M9 | proved, given | verified here exactly to Q³⁰⁰⁰; proved, given Theorem 103 of v96, whose second formula is this statement | Theorem 103 (v96) |  |
 | Observation M10 | proved, given | verified here to 3·10⁻²¹ at two x; proved, given Theorem 101 of v96, which is this statement | Theorem 101 (v96) | Theorem 101 (v96); a note at the top of v93 |
 | Corollary 2 | proved, given | proved, given the relation of §2, that is: the law of v90 on the lattice, which is proved given Theorem 89 of v88, and Observation M10 | Theorem 89 (v88), Observation M10 (v93) |  |
 
 ### v94. addendum v94 (the theorem of Lewis and Zagier, read in the source, in the form needed for the member y = q; a conditional proof of M8 and M9 with three named inputs)
 
-Check: check note, `psi_star/v96/check_v93_96.py`; 2 later remarks. In the consolidated documents: no.
+Check: check note, `psi_star/v96/check_v93_96.py`; 1 later remark. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1120,7 +1120,7 @@ Check: check note, `psi_star/v96/check_v93_96.py`; 2 later remarks. In the conso
 
 ### v95. addendum v95 (the paper of Bringmann, Lovejoy and Rolen read: the two Maass forms of the member y = q are one vector with the matrix of the Rogers–Ramanujan functions; M8 and M9 now rest on the two period relations of our side and on Zwegers' theorem)
 
-Check: check note, `psi_star/v96/check_v93_96.py`; 2 later remarks. In the consolidated documents: no.
+Check: check note, `psi_star/v96/check_v93_96.py`; 1 later remark. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1204,7 +1204,7 @@ Check: check note, `psi_star/v103/check_v98_103.py`; 1 later remark. In the cons
 
 ### v103. addendum v103 (an attempt at a proof of Observation M11, without success; a new structure found on the way: for k = 2 the negative halves are theta quotients of modulus 35 times the two negative halves of k = 1, plus a remainder)
 
-Check: check note, `psi_star/v103/check_v98_103.py`; 2 later remarks. In the consolidated documents: BLR.
+Check: check note, `psi_star/v103/check_v98_103.py`; 1 later remark. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1212,7 +1212,7 @@ Check: check note, `psi_star/v103/check_v98_103.py`; 2 later remarks. In the con
 
 ### v104. addendum v104 (for k = 2 the rule of v101 collapses to single sums over the lattice values of k = 1, with Rogers' four series as coefficients; the coefficients 𝒜\*, ℬ\* of v103 are these series times characters of the minimal model M(5,7))
 
-Check: check note, `psi_star/v106/check_v104_106.py`; 2 later remarks. In the consolidated documents: BLR.
+Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1224,7 +1224,7 @@ Check: check note, `psi_star/v106/check_v104_106.py`; 2 later remarks. In the co
 
 ### v105. addendum v105 (an attempt at Observation M11 for k = 2, without a proof; found on the way: two q-series for every component of the vector of Bringmann, Lovejoy and Rolen, and the rule of v101 gives the negative halves of all of them)
 
-Check: check note, `psi_star/v106/check_v104_106.py`; 2 later remarks. In the consolidated documents: BLR.
+Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1238,7 +1238,7 @@ Check: check note, `psi_star/v106/check_v104_106.py`; 2 later remarks. In the co
 
 ### v106. addendum v106 (Observation M14 of v103 is true: the eight theta identities of v104, by the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰; the same for the components with α = 3)
 
-Check: check note, `psi_star/v106/check_v104_106.py`; 2 later remarks. In the consolidated documents: BLR.
+Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1267,7 +1267,7 @@ Check: check note, `psi_star/v108/check_v108.py`; 2 later remarks. In the consol
 
 ### v109. addendum v109 (a first step towards the relation (†) of v108: the test proposed there carries no information; the kernel function ω of k = 2 has a modular double, a Faddeev integral that factorises into its even and odd parts at the two nomes)
 
-Check: **not yet checked**; 2 later remarks. In the consolidated documents: BLR.
+Check: **not yet checked**; 1 later remark. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1334,7 +1334,7 @@ Check: check note, `psi_star/v120/check_v115_120.py`; 2 later remarks. In the co
 
 ### v116. addendum v116 (where the tetrahedron in G′(±1) and S_± comes from: at p = −e^{−t} the blocks are values of ω at imaginary argument, whose saddle point is a sixth root of unity with action ±i·Cl₂(π/3); asymptotic formulas with amplitudes for the blocks, for S_± and for G′(±1), verified; the real exponent 5/7 from a saddle on the cubic of the heptagon; not yet a proof)
 
-Check: check note, `psi_star/v120/check_v115_120.py`; 4 later remarks. In the consolidated documents: BLR.
+Check: check note, `psi_star/v120/check_v115_120.py`; 3 later remarks. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1411,12 +1411,12 @@ No statement headers.
 
 ### v125. addendum v125 (k = 3: the rule collapses as it does for k = 2, to three single sums over the lattice values of k = 1 with a 3 × 3 matrix of theta quotients; the homogeneous parts are characters of M(5,9); numerically the collapse persists for k = 4, 5)
 
-Check: **not yet checked**; 6 later remarks. In the consolidated documents: BLR.
+Check: **not yet checked**. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Theorem 125 | proved | proved |  |  |
-| Observation M26 | proved in part | proved in part: (a) is Theorem 126 of v131; (b) is Theorem 127 of v132 with Theorem 128 of v133 (first two columns) and Theorem 129 of v134 (third column); (c) is Theorem 130 of v135; (d) is numerical to 40 digits; §3 |  | a note at the top of v125 |
+| Observation M26 | proved in part | proved in part: (a) is Theorem 126 of v131; (b) is Theorem 127 of v132 with Theorem 128 of v133 (first two columns) and Theorem 129 of v134 (third column); (c) is Theorem 130 of v135; (d) is numerical to 40 digits; §3 |  |  |
 
 ### v126. addendum v126 (a third audit by another model, of v121 to v124: one step in the proof of Theorem 124 repaired; the statements are unchanged)
 
@@ -1456,7 +1456,7 @@ Check: **not yet checked**. In the consolidated documents: family.
 
 ### v131. addendum v131 (k = 3: the determinant of the matrix of v125 is −1, by a Casoratian of three q-difference equations of order three; a proof by another model, read and checked here)
 
-Check: check note, `psi_star/v135/check_v131_135.py`; 2 later remarks. In the consolidated documents: BLR.
+Check: check note, `psi_star/v135/check_v131_135.py`. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1464,16 +1464,16 @@ Check: check note, `psi_star/v135/check_v131_135.py`; 2 later remarks. In the co
 
 ### v132. addendum v132 (k = 3: the theta formulas for Z₁, Z₂, Z₃ proved from one Bailey pair of Slater's list, with an elementary lemma that multiplies β_n by Qⁿ; joint work with another model)
 
-Check: check note, `psi_star/v135/check_v131_135.py`; 1 later remark. In the consolidated documents: BLR.
+Check: check note, `psi_star/v135/check_v131_135.py`. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Theorem 127 | proved, given | proved, given Theorem 128 of v133, which is the Bailey pair I(3); with another model | Theorem 128 (v133) | a note at the top of v132 |
-| Lemma P107 | proved | proved; §1 |  | a note at the top of v132 |
+| Theorem 127 | proved, given | proved, given Theorem 128 of v133, which is the Bailey pair I(3); with another model | Theorem 128 (v133) |  |
+| Lemma P107 | proved | proved; §1 |  |  |
 
 ### v133. addendum v133 (the Bailey pair I(3) proved for all n by Lemma P107 and a six-term identity; Theorem 127 of v132 holds without a source)
 
-Check: check note, `psi_star/v135/check_v131_135.py`; 1 later remark. In the consolidated documents: BLR.
+Check: check note, `psi_star/v135/check_v131_135.py`. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1481,7 +1481,7 @@ Check: check note, `psi_star/v135/check_v131_135.py`; 1 later remark. In the con
 
 ### v134. addendum v134 (k = 3: the third column proved from the definitions; Rogers' three identities of modulus 14 by one Bailey pair, with the method of v133; joint work with another model)
 
-Check: check note, `psi_star/v135/check_v131_135.py`; 1 later remark. In the consolidated documents: BLR.
+Check: check note, `psi_star/v135/check_v131_135.py`. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|

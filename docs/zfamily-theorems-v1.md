@@ -2219,7 +2219,9 @@ a matrix of series in R times a matrix of series in R̃.
 
 *Step 5: the constants.* ν(τ) = i·b\*·𝔮^{1/48}·𝔭^{−1/24} and e^{πi(α+1)} = −i·𝔮^{−1/4} give c₁ = −i·√2·x·𝔮^{−1/16}; the formula of v30 for δ at a = (3 − x)/2 gives δ = −i·𝔮^{−1/48}·𝔭^{7/6}/(2b\*). So c₁·δ = −(b\*/√2)·𝔮^{−1/12}·𝔭^{7/6}, and with steps 3, 4: M·V(R̃) = (1 − i)·c₁·δ·R⁻¹·V(R), where (1 − i)·c₁·δ/R = e^{3πi/4}·b\*·𝔮^{−1/12}·𝔭^{1/6} = ρ. This is (i). (ii) det M = (c₁δ)²·det Π·det M̃·det 𝐡·det σ = (c₁δ)²·(−1)·(iR)⁻¹·(−2i/R̃)·(−1) = −x·R^{4/3}·R̃^{−4/3}. (iii) Under τ → −1/τ, x becomes −1/x and R, R̃ are exchanged. So det E = (−x)·(1/x) = −1. Below the axis τ^{1/2}·(−1/τ)^{1/2} = −i, so ρ·ρ′ = e^{3πi/2}·i = 1, and E·V(R) = M·ρ′·V(R̃) = V(R). An eigenvalue +1 and determinant −1 give the eigenvalues ±1. ∎
 
-**Observation T (verified here, 20 digits, three τ with Im τ < 0; proved, given Theorem 45 of v61: see the remark of 4 Dec 2026 at the top).** (1 + E)(N + M·N′) = 0, and w_c = ¾N + ¼E·N + ½M·N′ satisfies the continued law (to 4·10⁻²⁰). This is a statement about the kernel integrals, for which the route through the modulus 1/τ gives nothing: there is no frame below the axis.
+**Observation T (verified here, 20 digits, three τ with Im τ < 0; proved, given Theorem 45 of v61: see the proof below).** (1 + E)(N + M·N′) = 0, and w_c = ¾N + ¼E·N + ½M·N′ satisfies the continued law (to 4·10⁻²⁰). This is a statement about the kernel integrals, for which the route through the modulus 1/τ gives nothing: there is no frame below the axis.
+
+*Proof (added 4 Dec 2026).* The first statement is Theorem 45 (iii) of `addendum-v61.md` (proved, given Theorems 20, 37, 38). The second follows from the first by a computation that uses only E = M·M′ and E′ = M′·M, hence M·E′ = E·M: with w_c = ¾N + ¼E·N + ½M·N′, N + M·w_c′ − w_c = ¼(1 + E)(N + M·N′).
 
 By Proposition H the solutions of the continued law are therefore
 
@@ -2236,6 +2238,8 @@ a one-function family. (V was first found from the structure used in the proof, 
 By Proposition S of v39, E has the simple eigenvalues +1 and −1, and D₊ spans the (+1)-eigenspace. So there is exactly one row vector ℓ(τ) with ℓ·E = ℓ and ℓ·D₊ = 1.
 
 **Lemma L (a derivation here, verified to 20 digits, and exactly to r²⁰⁰ for the normalisation; proved in v41: the Corollary of Theorem 31 there).**
+
+*Proof (added 4 Dec 2026).* In `addendum-v41.md`, the Corollary of Theorem 31: the row (A₃, −r·B₁) annihilates the (−1)-eigenvector D₋ = (B₁, A₃/r)ᵀ of E, and A₁·A₃ + A₂·B₁ = 2. So Proposition G holds without the proviso.
 
   ℓ(τ) = ½·r^{1/12}·(A₃(r), −r·B₁(r)) / (r²;r²)∞.
 

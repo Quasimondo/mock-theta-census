@@ -1969,7 +1969,7 @@ with the h_κ of Theorem 125 (u₁, u₂ by the three-term relation). These agre
      (Q)∞²·𝒜\* = (−1)^χ·(⟨Θ_ℓ(r)·(−r; Q)∞·N(1,1)⟩ − θ_ℓ·(−Q; Q)∞·Q³·N(4,1)),  Θ_ℓ = (Q)∞Z_ℓ, θ_ℓ = (Q)∞ζ_ℓ,
 
    and the same for ℬ\* with r·N(3,1) and N(2,1). This is what v103 §0 item 5 saw: (Q)∞²𝒜\* has small coefficients and looks like a theta series in two variables. It is a difference of products of two theta series, times a product. So 𝒜\*, ℬ\* are modular functions for k = 3 as well (given (b), (c)).
-4. **How (a), (b), (c) could be proved.** (b) for ζ_ℓ is classical. (c) is the analogue of Theorems 112, 115, which were proved from finite identities for Schur's polynomials (Lemmas P82, P84); the same method should apply, with the finite products of Theorem 125 in the weights. (a) is then an identity between theta series of level 28, or follows from a relation between the three kernels as Lemma P83 did for k = 2. None of this was tried.
+4. **Proofs of (a), (b), (c) (added 5 Dec 2026).** (a) is Theorem 126 of v131: a Casoratian of three q-difference equations, without any theta identity. (b) is Theorems 127 and 128 of v132, v133 for Z_ℓ and Theorem 129 of v134 for ζ_ℓ (Bailey pairs and Lemma P107). (c) is Theorem 130 of v135, by the method of Theorems 112, 115 (the finite identities of Lemma P82) with six sums of q-Gauss type. (d) is numerical; for k = 4 it is sharpened by Observation M27 of v136.
 5. **On (d).** A rank below k on a parity class is a statement: with k rows the rank on all κ is k. It says that each parity class has ⌈k/2⌉ or ⌊k/2⌋ kernels, which is what a difference equation of order k in the lattice variable with the exponents 0, 1, …, k − 1 at the origin would give. It does not give weights in closed form; any ⌈k/2⌉ independent rows can serve as kernels.
 
 ---
@@ -2046,8 +2046,8 @@ that is, ρ₃ = Q(1 + x)·ρ₁ + ρ₂ − (Q·E₋₁, Q·O₋₁, C₀). The
 ### [v131 §3] Remarks
 
 1. **What changes in v125.** §2 there showed that det 𝐙 is a unit of ℤ[[Q]] from its constant term, which is what the equivalence (★₃) needs; the value −1 and the formula 𝐙⁻¹ = −adj 𝐙 were stated with Observation M26 (a). Both are now proved. (★₃) itself, the conjecture for k = 3 in single sums, is as open as before.
-2. **The third column (classical, from memory).** With (Q)_{2n} = (Q; Q²)_n·(Q)_n·(−Q; Q)_n the three series are ζ₂ = Σ Q^{n²}/((Q; Q²)_n(Q)_n), ζ₁ = Σ Q^{n²+n}/((Q; Q²)_{n+1}(Q)_n), ζ₃ = Q·Σ Q^{n²+2n}/((Q; Q²)_{n+1}(Q)_n). These are the sums in Rogers' identities of modulus 14 (numbers 61, 60, 59 of Slater's list, as I remember the numbering), whose products are (Q⁶, Q⁸, Q¹⁴; Q¹⁴)∞/(Q)∞, (Q⁴, Q¹⁰, Q¹⁴; Q¹⁴)∞/(Q)∞, (Q², Q¹², Q¹⁴; Q¹⁴)∞/(Q)∞: the three formulas of Observation M26 (b) for (Q)∞ζ_ℓ. The rewriting of the series is exact; the attribution was not looked up. I do not know a source for the six formulas of the first two columns (products of period 28 in r).
-3. **The determinant as a theta identity (proved, given Observation M26 (b)).** This was ChatGPT's first reduction. Let J_d = j(−r^d; r¹¹²) = Σ_k r^{56k² + (d−56)k}, and for c = −1, −5, 3 let E_c = J_{56+2c} − r^{3(21+c)/2}·J_{140+2c} and O_c = r^{(5+c)/2}·J_{84+2c} − r^{13+c}·J_{112+2c}, the even part and the odd part divided by r of Σ_n (−1)^{⌊n/2⌋}r^{n(7n+c)/2} (split n modulo 4). If the theta formulas of part (b) hold, Theorem 126 is the identity
+2. **The third column (Rogers' identities of modulus 14; proved in v134).** With (Q)_{2n} = (Q; Q²)_n·(Q)_n·(−Q; Q)_n the three series are ζ₂ = Σ Q^{n²}/((Q; Q²)_n(Q)_n), ζ₁ = Σ Q^{n²+n}/((Q; Q²)_{n+1}(Q)_n), ζ₃ = Q·Σ Q^{n²+2n}/((Q; Q²)_{n+1}(Q)_n). These are the sums in Rogers' identities of modulus 14 (numbers 61, 60, 59 of Slater's list, as I remember the numbering), whose products are (Q⁶, Q⁸, Q¹⁴; Q¹⁴)∞/(Q)∞, (Q⁴, Q¹⁰, Q¹⁴; Q¹⁴)∞/(Q)∞, (Q², Q¹², Q¹⁴; Q¹⁴)∞/(Q)∞: the three formulas of Observation M26 (b) for (Q)∞ζ_ℓ. The rewriting of the series is exact; the attribution was not looked up. The three identities are proved in v134 (Theorem 129), and the six formulas of the first two columns in v132, v133 (Theorems 127, 128); I do not know a source for the latter.
+3. **The determinant as a theta identity (a consequence of Theorems 127 to 129 of v132 to v134, which are Observation M26 (b)).** This was ChatGPT's first reduction. Let J_d = j(−r^d; r¹¹²) = Σ_k r^{56k² + (d−56)k}, and for c = −1, −5, 3 let E_c = J_{56+2c} − r^{3(21+c)/2}·J_{140+2c} and O_c = r^{(5+c)/2}·J_{84+2c} − r^{13+c}·J_{112+2c}, the even part and the odd part divided by r of Σ_n (−1)^{⌊n/2⌋}r^{n(7n+c)/2} (split n modulo 4). By the theta formulas of part (b), Theorem 126 is the identity
 
      det [ E₋₁, O₋₁, j(Q¹⁰; Q¹⁴) ; Q·O₋₅, E₋₅, j(Q⁸; Q¹⁴) ; Q·O₃, E₃, Q·j(Q¹²; Q¹⁴) ] = −(Q)∞³
 
@@ -2094,7 +2094,7 @@ I expect the lemma to be in the literature on Bailey pairs (changing β_n to q�
 
   α₀ = 1,  α_{2j} = (−1)ʲ(r^{6j²+j} + r^{6j²−j}) (j ≥ 1),  α_{2j+1} = (−1)^{j+1}(r^{6j²+7j+2} − r^{6j²+5j+1}) (j ≥ 0),
 
-and suppose B_n(α) = (−r; Q)_n for all n ≥ 0 (the pair I(3); verified for n ≤ 40). Then:
+so that B_n(α) = (−r; Q)_n for all n ≥ 0 by Theorem 128 of v133 (the pair I(3)). Then:
 
 - (i) *Three pairs.* With
 
@@ -2141,8 +2141,8 @@ This is (ii).
 
 ### [v132 §4] Remarks
 
-1. **What is proved and on what.** Parts (i) to (iv) rest on one statement that is not proved here: the pair I(3), a polynomial identity for every n, which I checked for n ≤ 40. ChatGPT cites it as entry I(3) of the tables of Bailey pairs in the online database of Rogers–Ramanujan–Slater identities (after Slater's list); I have not read the source and cannot confirm the label. Everything else is written out above. The pair I(4) is not an input: it is Step 1.
-2. **Observation M26 (b) as a whole.** It has six formulas for Z_ℓ (even and odd parts) and three for ζ_ℓ. The first six are Theorem 127 (iii): the even and odd parts of A, B, C in r. The last three are Rogers' identities of modulus 14 (classical, from memory). So (b) holds, given two sources that I have not read. Then the determinant of theta series of v131 §3 Remark 3 equals −(Q)∞³ by Theorem 126.
+1. **What is proved and on what.** Parts (i) to (iv) rest on one statement that is not proved in this addendum: the pair I(3), a polynomial identity for every n. It is Theorem 128 of v133. ChatGPT cites it as entry I(3) of the tables of Bailey pairs in the online database of Rogers–Ramanujan–Slater identities (after Slater's list); I have not read the source and cannot confirm the label. Everything else is written out above. The pair I(4) is not an input: it is Step 1.
+2. **Observation M26 (b) as a whole.** It has six formulas for Z_ℓ (even and odd parts) and three for ζ_ℓ. The first six are Theorem 127 (iii): the even and odd parts of A, B, C in r. The last three are Rogers' identities of modulus 14, proved in v134 (Theorem 129). So (b) holds. Then the determinant of theta series of v131 §3 Remark 3 equals −(Q)∞³ by Theorem 126.
 3. **Single products.** v125 notes that the series (Q)∞Z_ℓ are products of period 28 in r. Theorem 127 (iv) gives each as a sum of two products. The reduction to one product (by the quintuple product identity, I expect) is not written out, and is not needed for anything here.
 4. **Why Z₂ needed a third pair.** The sums S_c satisfy a recurrence of order three in c (v131). Two values, S₀ and S₁, do not determine a third; the lemma supplies S₂, and it supplies every S_c with c ≥ 0 the same way. The route through a Bailey pair relative to Q for Z₂ directly (ChatGPT's first form of the problem) and the route through the inversion formula as a terminating bibasic sum were not pursued.
 5. **Part (c) of the observation**, the pairings with a_κ, b_κ as numerators of characters of M(5,9), is untouched. Its proof would need the analogue of this addendum for the sums 𝔘, 𝔘°, 𝔙, 𝔙° with the weights a_κ, b_κ in place of u_j.
@@ -2203,7 +2203,7 @@ and 2α′_n − r⁻¹α″_n is (3), term by term. ∎
 2. **What the argument is.** β_n = (−r; Q)_n/(Q)_{2n} satisfies a recurrence of order one in n with coefficients that are polynomials in Qⁿ. Lemma P107 turns multiplication by Qⁿ into the map L on the α side, and (2) turns the shift n → n − 1 into α → α − L(κα) + L²α. So a Bailey pair relative to 1 whose β has such a recurrence can be proved by checking one identity for its α. I expect this to be known; I have not looked for it.
 3. **The other pairs.** The pair for Qⁿβ_n (I(4) of the list) and the six-term pair for Q^{2n}β_n of Theorem 127 (i) now hold for all n without any source.
 4. **Sources.** ChatGPT reports that the online tables of Bailey pairs give I(3) with exactly this α and β and derive it from Bailey's ₆ψ₆ summation (a = Q, d = Q^{3/2}, e → ∞). I have not read them. They are no longer an input.
-5. **The third column** of the matrix of k = 3 still rests on Rogers' identities of modulus 14 (classical, from memory; v131 §3 Remark 2). The same method should prove them here (the sums are Σ Q^{n²+cn}/((Q; Q²)_{n+ε}(Q)_n)); this was not done.
+5. **The third column** of the matrix of k = 3 rests on Rogers' identities of modulus 14. The same method proves them: `addendum-v134.md` (Theorem 129).
 
 *From `docs/addendum-v134.md`, notation; text unchanged.*
 
@@ -2266,7 +2266,7 @@ This is (iii).
 
 ### [v134 §3] Remarks
 
-1. **Observation M26 after v131 to v134.** (a) det 𝐙 = −1: Theorem 126. (b) the nine theta formulas: Theorems 127, 128 (first two columns), Theorem 129 (third column). (c) the pairings with a_κ, b_κ as numerators of characters of M(5,9): verified to Q¹⁰⁰, no proof. (d) the ranks for k = 4, 5: numerical.
+1. **Observation M26 after v131 to v134.** (a) det 𝐙 = −1: Theorem 126. (b) the nine theta formulas: Theorems 127, 128 (first two columns), Theorem 129 (third column). (c) the pairings with a_κ, b_κ as numerators of characters of M(5,9): Theorem 130 of v135. (d) the ranks for k = 4, 5: numerical.
 2. **Sources.** The three identities are Rogers' (numbers 59 to 61 of Slater's list as I remember it; ChatGPT found them listed as the standard identities of modulus 14). ChatGPT also reports that the pair appears in the online tables as C(1), and that the formula displayed there fails at n = 2 as rendered; I have not read the table. Nothing here depends on it.
 3. **The method, three times.** v133 (the pair for (−r; Q)_n), this addendum (the pair for (−Q; Q)_n), and Lemma P83 with Theorem 126 on the side of the determinants all use only the recurrences of the summands. The same steps apply to any Bailey pair relative to 1 whose β_n(Q)_{2n} is a product with a first-order recurrence in n.
 4. **One pair, not three.** The series with (Q)_{2n+1} in the denominator (ζ₁, ζ₃) did not need pairs of their own: C(Q^c) − Q·C(Q^{c+2}) = G_c and the difference equation of C express them by G₀, G₁, G₂.

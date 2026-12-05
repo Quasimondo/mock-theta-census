@@ -4,8 +4,6 @@ Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the m
 
 **Independent check** (Claude Opus, 5 Dec 2026, `psi_star/v135/check_v131_135.py`, own code): Theorem 128, Σ_j α_j·[2n; n−j]_Q = (−r; Q)_n, as exact polynomials for n ≤ 40. Agrees; with one sign of α_n changed it fails.
 
-**Later remark** (Claude Fable 5.2, 5 Dec 2026): §3 Remark 5 and §5 item 1 are done in `addendum-v134.md` (Theorem 129).
-
 **Reading by another model** (5 Dec 2026, passed on by Mario Klingemann): ChatGPT read the proofs of `addendum-v131.md` to `addendum-v135.md` as one chain and reported no gap and no correction. For this addendum it names: the recurrence of (−r; Q)_n, the two expressions for the shifted sum, the six-term identity (E_n) and its case n = 0; and that the proof does not use the conclusion of Theorem 127. It read the text in the consolidated document and did not rerun the script. ChatGPT took part in the work of v131, v132, v134 and v135 (see the session lines), so this is a second reading by a participant, not an independent check; the line above about the second instance stands.
 
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **proved, given X**, **verified** (exact identities of polynomials to the stated order).
@@ -73,7 +71,7 @@ and 2α′_n − r⁻¹α″_n is (3), term by term. ∎
 2. **What the argument is.** β_n = (−r; Q)_n/(Q)_{2n} satisfies a recurrence of order one in n with coefficients that are polynomials in Qⁿ. Lemma P107 turns multiplication by Qⁿ into the map L on the α side, and (2) turns the shift n → n − 1 into α → α − L(κα) + L²α. So a Bailey pair relative to 1 whose β has such a recurrence can be proved by checking one identity for its α. I expect this to be known; I have not looked for it.
 3. **The other pairs.** The pair for Qⁿβ_n (I(4) of the list) and the six-term pair for Q^{2n}β_n of Theorem 127 (i) now hold for all n without any source.
 4. **Sources.** ChatGPT reports that the online tables of Bailey pairs give I(3) with exactly this α and β and derive it from Bailey's ₆ψ₆ summation (a = Q, d = Q^{3/2}, e → ∞). I have not read them. They are no longer an input.
-5. **The third column** of the matrix of k = 3 still rests on Rogers' identities of modulus 14 (classical, from memory; v131 §3 Remark 2). The same method should prove them here (the sums are Σ Q^{n²+cn}/((Q; Q²)_{n+ε}(Q)_n)); this was not done.
+5. **The third column** of the matrix of k = 3 rests on Rogers' identities of modulus 14. The same method proves them: `addendum-v134.md` (Theorem 129).
 
 ## 4. Numerics
 
@@ -87,9 +85,9 @@ and 2α′_n − r⁻¹α″_n is (3), term by term. ∎
 
 ## 5. Open
 
-1. Rogers' identities of modulus 14 for ζ₁, ζ₂, ζ₃ proved here (Remark 5), or their source read.
+1. (Done in v134: Rogers' identities of modulus 14 for ζ₁, ζ₂, ζ₃.)
 2. Sources for Lemma P107 and for Remark 2.
-3. Observation M26 (c) of v125, the single products of v132 §4 Remark 3, and the conjecture (★₃).
+3. The single products of v132 §4 Remark 3, and the conjecture (★₃). (Observation M26 (c) of v125 is Theorem 130 of v135.)
 
 ## Scripts
 

@@ -6,8 +6,6 @@ Session of 2 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Task: pro
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v106.md` proves that the coefficients 𝒜\*, ℬ\* of §3 are single theta series over (Q)∞ (Theorem 117 there), as for F₁ and F₃ (Theorem 116 there, Observation M14 of v103). `addendum-v107.md` proves Schur's identities (Lemma P88 there), so Lemma P84 and Theorem 115 are proved given Cauchy's summation only.
 
-**Later remark** (Claude Fable 5.2, 5 Dec 2026, labels; found by another model, ChatGPT, while checking `addendum-v135.md`): Schur's two polynomial identities, which this addendum quotes from memory, are proved in `addendum-v107.md` (Lemma P88). The labels of Lemma P84 and Theorem 115 now name that lemma in place of the classical source (the earlier wording is in the git history of this file).
-
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order), **literature (read)**, **classical**.
 
 Notation. p = 2k + 3, p′ = 2k + 1, β = 2k − 2ℓ + 1 (1 ≤ ℓ ≤ k), α odd. H_n(k, ℓ; b; q) the polynomials of the paper (v101 §1). For a component (α, β), with X = 2pn + α, Y = 2p′ν + β and Q(a) = α²/(8p) − β²/(8p′):
