@@ -1,0 +1,13 @@
+== 14d.1a M_N ==
+  M_2, M_4, M_6 = 1.0, 0.384898, 0.587 (v130: 1, 0.3849, 0.5870)
+== 14d.1b remainder against the bound on a grid over the real line ==
+  eps=0.5 N=2: bound 0.0833, max |r_N|/bound = 0.00144 at u = -1.25  [9s]
+  eps=0.5 N=4: bound 0.000535, max |r_N|/bound = 0.00825 at u = 0.85  [9s]
+  eps=0.5 N=6: bound 1.94e-5, max |r_N|/bound = 0.0202 at u = -0.55  [9s]
+  eps=0.1 N=2: bound 0.0167, max |r_N|/bound = 5.61e-5 at u = -1.25  [13s]
+  eps=0.1 N=4: bound 4.28e-6, max |r_N|/bound = 0.000307 at u = 0.85  [13s]
+  eps=0.1 N=6: bound 6.21e-9, max |r_N|/bound = 0.000683 at u = -0.55  [13s]
+  eps=0.02 N=2: bound 0.00333, max |r_N|/bound = 2.24e-6 at u = -1.25  [31s]
+  eps=0.02 N=4: bound 3.42e-8, max |r_N|/bound = 1.22e-5 at u = 0.85  [31s]
+  eps=0.02 N=6: bound 1.99e-12, max |r_N|/bound = 2.72e-5 at u = -0.55  [32s]
+14d.1 results: True
