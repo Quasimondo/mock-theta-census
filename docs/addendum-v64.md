@@ -4,8 +4,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v64/check_v62_64.py`, own code: the series s₀, S[θ], μ, A, B in the original variable t and definitions of v57, v59 from my own `psi_star/v59/check_v59.py`, B to order 601; eta quotients, U₀, U₁, the Lambert series, j, m and a(ζ) implemented here from the text; nothing from `psi_star/v57`–`v64`; a spot check). Exact to t³⁰⁰, with s₀ and S[θ] from their original definitions in t (not the base-p forms of this addendum): Theorem 47 (times 4); Theorem 48.1 in both forms; (AL), (G), (F) as used, φ(−p) = e₁²/e₂. Numerically (40 digits, p = 0.3, 0.25 + 0.2i, −0.35, with my own m, j, 𝒜, a): Lemma P17.1–3 (M = 3, j = 2); a(Qζ) = a(ζ); Lemma P18.3 (to the expected O(ε)); Lemma P19, a(−1/p) − a(−1) = −e₁⁷/(4e₂⁶); Step A at z = −1 and z = 0.3 + 0.7i and Step B against my series for s₀ and Δ: all ≤ 4·10⁻⁴⁰. Read: Lemmas P17–P19 (including the residue argument and the values of ℓ and P) and Steps A, B; no gap found. Not checked: Theorem 48 parts 3, 4 beyond (I4′) (they rest on v58–v63 and Theorems 20, 37, 38), and the remark on T(c).
 
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 2 of §7 is done in `addendum-v65.md`: Theorem 49 there is the Mordell law for 𝔪 (proved with classical facts only), and Theorem 50 is S2 in the form of v58 given Theorems 20, 37, 38 and no formula from the literature.
-
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (exact power series to the stated order, or numerics; no proof), **derivation**, **classical** (a textbook identity, quoted from memory and checked here by power series), **literature (as read)**.
 
 Notation of v59–v63, in the base p of v60: p = −t, Q = p², Π = (−t;t²)∞ = (p;Q)∞, (a;q)∞ and (a;q)ₙ as usual, e_k = (p^k;p^k)∞. In this base
@@ -163,7 +161,7 @@ and Δ = S[θ]/(Π·(Q;Q)∞).
 
 **Corollary (proved, given (AL) and Andrews' relation).** The function of v58 is an Appell–Lerch sum: ¼μ(−t) − A(t) = 𝔪(−t) = m(1, −t, −1), so Ŷ(u) = R^{−1/8}·𝔪(−R). And W = s₀ + Π·𝔪(−t) = Δ + 2𝔪(t²)/Π² − ¼Π⁶(t²;t²)∞ (the second equality is Theorem 47, proved without the literature).
 
-**What S2 rests on now.** Theorems 20, 37, 38 (own proofs) and five formulas from the literature: (L1), (L3) (the transformation laws of μ, A, B used in Lemma P13), (K5), Andrews' relation, (AL). A way to need fewer (not done): by Theorem 41 of v59 and Theorem 47, S2 is equivalent to one transformation law, with a Mordell integral, for the function 2𝔪(R²)/(−R;R²)²∞ − ¼(−R;R²)⁶∞(R²;R²)∞; this is a statement about the single Lambert series 𝔪 (derivation).
+**What S2 rests on now.** Theorems 20, 37, 38 (own proofs) and five formulas from the literature: (L1), (L3) (the transformation laws of μ, A, B used in Lemma P13), (K5), Andrews' relation, (AL). A way to need fewer (not done): by Theorem 41 of v59 and Theorem 47, S2 is equivalent to one transformation law, with a Mordell integral, for the function 2𝔪(R²)/(−R;R²)²∞ − ¼(−R;R²)⁶∞(R²;R²)∞; this is a statement about the single Lambert series 𝔪 (derivation). Done in v65 (see §7 item 2).
 
 ## 6. Numerics
 
@@ -183,7 +181,7 @@ and Δ = S[θ]/(Π·(Q;Q)∞).
 ## 7. Open items
 
 1. An independent check of §2–§4 (the second instance has not seen this addendum).
-2. S2 without the five literature formulas: the Mordell law for 𝔪 named at the end of §5.
+2. S2 without the five literature formulas: the Mordell law for 𝔪 named at the end of §5. Done in v65: Theorem 49 there is the Mordell law for 𝔪 (proved with classical facts only), and Theorem 50 is S2 in the form of v58 given Theorems 20, 37, 38 and no formula from the literature.
 3. Unchanged: (L) of v58 without the literature (Theorem 39); a canonical solution (the freedom G + s·V₊ of v61); ψ₁\*.
 4. Not needed any more for S2, still open as statements about the literature: the position of (q⁸;q⁸)∞ in Kang's (2.5) (v63).
 

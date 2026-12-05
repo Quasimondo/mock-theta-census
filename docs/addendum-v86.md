@@ -4,15 +4,7 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open i
 
 Not yet checked by the second instance.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v88.md` proves the law below the axis for every member y ∉ {q, q², …} with q-Borel sums in single directions on both sides (Theorem 89). The member y = q of this addendum is the limit c₀ → ½ there, where both sides have a pole; M4 (the law for means over a direction and its inverse) should be that limit. Not worked out. `addendum-v96.md`: the law above the axis of §0 item 3 and §2 is Theorem 100 there (the limit of Theorem Y′ of v35 at c₀ = ½, which lies outside the sector Σ(x)); on the lattice it was tested to 10⁻¹³ with the derivative by Cauchy's formula.
-
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v89.md` derives the law of this member from Theorem 89 of v88 by expanding at c₀ = ½. The functions that satisfy it in every direction are regularised q-Borel sums 𝒰_μ, not the Ĝ_d of this addendum: Ĝ_d = 𝒰_μ + τ(d)·R_μ with μ = d²Q^{1/2}, R_μ a solution of the equation without the 1, and τ(d) = λ_{Q^{1/2}}(d) − ½ − λ_Q(μ), τ(1/d) = −τ(d) (Observation M7 there; 10⁻³¹; not proved). This answers §3 Remark 1: the pairing of directions is α ↦ α/x as for all members, but a single Ĝ_d carries the term τ(d)R_μ, which the law does not preserve; for the three sets the means are 𝒰_μ at the three points of order two. Given M7, M4 and M5 are consequences of Theorem 91 of v89.
-
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): on the lattice the law of M4 has elementary coefficients (`addendum-v93.md`, Observation M10; 21 digits): with g = (Q^{−11/60}Ĝ(−1), Q^{−59/60}Ĝ(−1/Q)) it reads g(x) = x⁻¹N·g(−1/x) + ψ(x), N = (2/√5)[−s₂, s₁; s₁, s₂], ψ made of kernel integrals only. Since N² = 1, g is ½[ψ(x) + x⁻¹Nψ(−1/x)].
-
 **Stress test (round 10)** (Claude Fable 5.2, 2 Dec 2026; report `docs/psi-star-stress-test-v10.md`): nothing violated. Theorem 87, M5, M6 at Q → 1 and the law above the axis were confirmed with own code; M4 holds to 3·10⁻⁴⁰ at 16 points with an eight-point derivative (the 10⁻⁷ here was the error of the five-point quotient). One correction: in §0 item 9 the growth constant at z = 1 is about 0.013 and still falling in the range tested (local slopes 0.0142, 0.0134, 0.0129), not 0.02, which was ε·log(max) at one ε; the maximum lies at arg q ≈ 40ε. Not reached: M6 at Q → −1 and Q → i, and part of M4.
-
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): Observations M4 and M5 are theorems: `addendum-v90.md` proves Ĝ_d = 𝒰_μ + τ(d)·R_μ (Theorem 92), and with Theorem 91 of v89 this gives M4 (given Theorem 89 of v88) and M5.
 
 **Stress test (round 12b)** (Claude Fable 5.2, 2 Dec 2026, summarising the tester's report; report `docs/psi-star-stress-test-v12b.md`, scripts `psi_star/stress12b/`): nothing violated; Observation M6 is extended. At the roots Q → −1 and Q → i the solution that tends to the value of the member is Ĝ^{(3)} (to between 6·10⁻⁹ and 10⁻¹¹ at −1 and between 9·10⁻⁷ and 7·10⁻¹⁰ at i, at three z; at z = 2 + 0.5i it has not converged at the ε reached), while Ĝ^{(1)} and Ĝ^{(2)} coincide exactly on these radii. At Q → 1 it is Ĝ^{(2)}, as here, and Ĝ^{(1)} = Ĝ^{(3)}. So at each of the three cusps tested exactly one solution glues to the member, the one fixed by the stabiliser of the cusp, and the other two coincide on the radius: the pattern of §0 item 8 and Remark 2. At −1 the two differ from Ĝ^{(3)} only by a term exponentially small in 1/ε, which is why §0 item 7 found the same limit for all three there. The rest of M4 holds to 1.2·10⁻³⁸ at nine further pairs (x, a); the wrong assignments fail by 0.02 to 1.0. §3 Remark 1 holds as stated: single directions fail by 0.5 to 6.2, the means over {d, 1/d} by 1.4 to 17, for four candidate pairings.
 
@@ -38,7 +30,7 @@ Notation of v85. 𝒢(z; q) = Σ zⁿq^{n(n+1)/2}(q;q)ₙ; on the other side Q =
 
      𝒢(z; q) = ν₀·{ℬ₀′(½) + (2πi/x)·[−pT·I((a₁−1)/b)·𝒢(−p²T; p²) + p⁴T²·I(a₁/b)·𝒢(−p⁴T; p²)]},
 
-   ν₀ = −(b/2π)·(q;q)∞·e^{−πia + πi/(4x) − πia/x}/(q^{1/8}(p²;p²)∞). The member is its own dual: the same series appears on the right at the nome p².
+   ν₀ = −(b/2π)·(q;q)∞·e^{−πia + πi/(4x) − πia/x}/(q^{1/8}(p²;p²)∞). The member is its own dual: the same series appears on the right at the nome p². This law is proved in v96 (Theorem 100 there; see §2).
 4. **Observation M4 (verified here to 10⁻⁷, the accuracy of the numerical derivative; proved, given Theorem 92 of v90 and Theorem 91 of v89: the Corollary of v89 §4).** Below the axis let L[g] = ν₀^♭·{ℬ₀′(½) + (2πi/x)·[−P⁻¹T·I((a₁−1)/b)·g(−T/P²) + P⁻⁴T²·I(a₁/b)·g(−T/P⁴)]} with ν₀^♭ = −(1/(2πb))·(P²;P²)∞·e^{−πia + πi/(4x) − πia/x}/(q^{1/8}(Q;Q)∞). Then, with the functions on the right taken at the nome P²,
 
      Ĝ^{(1)} = L[Ĝ^{(1)}],  Ĝ^{(2)} = L[Ĝ^{(3)}],  Ĝ^{(3)} = L[Ĝ^{(2)}]
@@ -46,7 +38,7 @@ Notation of v85. 𝒢(z; q) = Σ zⁿq^{n(n+1)/2}(q;q)ₙ; on the other side Q =
    at five values of a (two of them on the lattice) and two x. The controls Ĝ^{(2)} = L[Ĝ^{(2)}], Ĝ^{(1)} = L[Ĝ^{(2)}] fail by 0.03 to 0.4 off the lattice.
 5. **Observation M5 (verified here to 30 digits; proved, given Theorem 92 of v90: the Corollary of v89 §4).** Under x → x + 1, which leaves Q unchanged and changes Q^{1/4} to −iQ^{1/4}: Ĝ^{(1)} ↔ Ĝ^{(2)}, and Ĝ^{(3)} is unchanged.
 6. **The picture.** S acts as the transposition (2 3) and T as (1 2): the modular group permutes the three solutions through its quotient of order six, as it permutes the three points of order two of a curve. For F in v84 the group was smaller and left one sum fixed and exchanged two; here all three are in one orbit. Consequences:
-   - On the lattice z = −qᵏ the three coincide. So there the other side is a single function of Q, it is the one of v85 (the negative half of the Maass waveform at z = −1), and it satisfies the law of the integrals (the rows a = ½ and a = ½ + x of M4). In this sense the rule of v85 is what the integrals give.
+   - On the lattice z = −qᵏ the three coincide. So there the other side is a single function of Q, it is the one of v85 (the negative half of the Maass waveform at z = −1), and it satisfies the law of the integrals (the rows a = ½ and a = ½ + x of M4). In this sense the rule of v85 is what the integrals give. On the lattice the law of M4 has elementary coefficients (v93, Observation M10; 21 digits): with g = (Q^{−11/60}Ĝ(−1), Q^{−59/60}Ĝ(−1/Q)) it reads g(x) = x⁻¹N·g(−1/x) + ψ(x), N = (2/√5)[−s₂, s₁; s₁, s₂], ψ made of kernel integrals only. Since N² = 1, g is ½[ψ(x) + x⁻¹Nψ(−1/x)].
    - Off the lattice, a combination λ₁Ĝ^{(1)} + λ₂Ĝ^{(2)} + λ₃Ĝ^{(3)} with λ₁ + λ₂ + λ₃ = 1 is respected by S if and only if λ₂ = λ₃ and by T if and only if λ₁ = λ₂. Only the mean of all three is respected by both.
 7. **Observation M6 (verified).** For Q = e^{−ε} → 1 and z = 0.7 − 0.4i, e^{0.6i}, 2 + 0.5i, −0.5 + 0.3i: Ĝ^{(2)}(z) → 1, the value of the member at q = 1, to 10⁻⁸ and better. Ĝ^{(1)} and Ĝ^{(3)} grow like e^{c/ε} at the first three z (10²³ to 10³⁸ at ε = 1/160) and agree with Ĝ^{(2)} at the fourth. For Q → −1 and z = 0.7 − 0.4i all three have the limit −0.4 + 0.8i, the value of the member at q = −1 (2·10⁻⁵).
 8. **What is not settled off the lattice.** The solution that glues to the member at Q^{1/2} → 1 is Ĝ^{(2)}, the one fixed by the stabiliser of that cusp; it is moved by T. The mean of the three is respected by the group and does not glue there. I do not know which, if any, should be called the other side of 𝒢(z; q) for general z. For F the same question was decided by a growth condition (v67, v84); no analogue is examined here.
@@ -87,6 +79,8 @@ Notation of v85. 𝒢(z; q) = Σ zⁿq^{n(n+1)/2}(q;q)ₙ; on the other side Q =
 
 **Verified.** At x = 0.25 + 0.9i, −0.2 + 1.1i, 0.3 + 0.45i with a = 0.37 + 0.1i, 0.6 − 0.05i, 0.45 + 0.15i: |ℬ₀(½)| ≤ 2·10⁻²⁰, and the two sides agree to 5·10⁻⁹, 5·10⁻⁹, 5·10⁻⁸; ℬ₀′ is a five-point difference quotient with step 0.004 of integrals computed by quadrature with the code of v35.
 
+The derivation is made a proof in v96: the law above the axis of §0 item 3 is Theorem 100 there, the limit of Theorem Y′ of v35 at c₀ = ½, which lies outside the sector Σ(x). On the lattice v96 tested it to 10⁻¹³ with the derivative by Cauchy's formula.
+
 *Remark.* The kernel of J at c₀ = ½ has its poles for k ≥ 0 at the zeros of 1/Φ_b, which is why the residues of the dual series disappear and the dual member is trivial. In the derivative the kernel is squared and the poles return; they carry 𝒢 at the dual point.
 
 ---
@@ -116,10 +110,10 @@ The three differences in a row are equal because the same numerical ℬ₀′ en
 
 *Remarks.*
 
-1. **Single directions.** With one direction on each side the law failed in every combination I tried, also for d = i. The means over d and 1/d are needed, that is the rule of Theorem 87 (b). For a general direction I did not find the set that corresponds to it on the dual side (the pole sets suggest α ↦ α/x + ¼ − 1/(4x) for d = e^{2πiα}, and this fails for general α). So the analogue of Theorem 83 of v84 is open.
+1. **Single directions.** With one direction on each side the law failed in every combination I tried, also for d = i. The means over d and 1/d are needed, that is the rule of Theorem 87 (b). For a general direction I did not find the set that corresponds to it on the dual side (the pole sets suggest α ↦ α/x + ¼ − 1/(4x) for d = e^{2πiα}, and this fails for general α). So the analogue of Theorem 83 of v84 is open here. v89 answers this remark. It derives the law of this member from Theorem 89 of v88 by expanding at c₀ = ½. The functions that satisfy it in every direction are regularised q-Borel sums 𝒰_μ, not the Ĝ_d of this addendum: Ĝ_d = 𝒰_μ + τ(d)·R_μ with μ = d²Q^{1/2}, R_μ a solution of the equation without the 1, and τ(d) = λ_{Q^{1/2}}(d) − ½ − λ_Q(μ), τ(1/d) = −τ(d) (Observation M7 of v89, to 10⁻³¹; proved in v90, Theorem 92). The pairing of directions is α ↦ α/x as for all members, but a single Ĝ_d carries the term τ(d)R_μ, which the law does not preserve; for the three sets the means are 𝒰_μ at the three points of order two.
 2. **Why three.** The poles of Ĝ_D in the variable a lie on ½ − 2α − x/2 + ℤ + xℤ. For the law to map a set of directions to a set of the same kind, this point has to be of order two on ℂ/(ℤ + xℤ): 0, ½, x/2, ½ + x/2. The second is the lattice z ∈ −Q^ℤ; the other three are C₃, C₁, C₂ in this order.
 3. **Comparison with v84.** There the sums f_{±Q^{1/2}}, f₋₁ of F corresponded to g₋₁, g_R, g_{−R} of the pair, and the law of the pair exchanged two and fixed one. Here the member is its own dual and the full modular group acts: no solution is fixed by the whole group.
-4. **Proofs.** M4 should be provable by the method of Theorems 82, 83: the difference equations of the integrals, the flat solutions, and the lattice points. For that the law at the lattice points has to be proved first, which is M1 to M3 in the language of the integrals. M5 is an identity between Appell–Lerch sums at the bases B and −B; I did not look for its proof.
+4. **Proofs.** M4 should be provable by the method of Theorems 82, 83: the difference equations of the integrals, the flat solutions, and the lattice points. For that the law at the lattice points has to be proved first, which is M1 to M3 in the language of the integrals. M5 is an identity between Appell–Lerch sums at the bases B and −B; I did not look for its proof. Both are proved by another route in v89 and v90; see §7 item 2.
 
 ---
 
@@ -179,8 +173,8 @@ In all rows Ĝ^{(1)} and Ĝ^{(3)} agree with each other to the digits computed. 
 ## 7. Open items
 
 1. Which solution, or which mean, is the other side of 𝒢(z; q) off the lattice (§0 item 8). A criterion of the kind of Theorem 54 or Theorem 85 (c) for this member.
-2. Proofs: M1 to M3 of v85; M4 (the method of Theorems 82, 83); M5.
-3. The law for general directions (§3 Remark 1).
+2. Proofs: M1 to M3 of v85; M4 (the method of Theorems 82, 83); M5. For M4 and M5 this is done in v88, v89 and v90. v88 proves the law below the axis for every member y ∉ {q, q², …} with q-Borel sums in single directions on both sides (Theorem 89); the member y = q is the limit c₀ → ½ there, where both sides have a pole. v89 derives the law of this member from Theorem 89 by expanding at c₀ = ½ (see §3 Remark 1); given its Observation M7, M4 and M5 are consequences of Theorem 91 of v89. v90 proves M7, Ĝ_d = 𝒰_μ + τ(d)·R_μ (Theorem 92), and with Theorem 91 of v89 this gives M4 (given Theorem 89 of v88) and M5.
+3. The law for general directions (§3 Remark 1). Done in v89, with Theorem 92 of v90; see §3 Remark 1.
 4. z = 1: the nature of 𝒢(1; q); its asymptotics at q → 1 along tilted directions.
 5. The literature: a statement on the two halves of a Maass cusp form at the roots of unity that covers the waveform of Bringmann, Lovejoy and Rolen; work after 2016 on their question.
 6. The points of order three of the family.

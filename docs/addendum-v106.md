@@ -2,9 +2,7 @@
 
 Session of 2 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a note by another model on the eight theta identities of `addendum-v104.md` §4. The note computes the bound of the valence formula for Γ(840) exactly (Q¹⁸⁴³²), reports its own exact check of the eight identities to Q¹⁸⁴³³, checks that the powers of Q in front of the theta series agree in each identity, and finds Rogers' four products as differences of sums over residue classes. It leaves three steps open: to prove these theta representations, to find the common multiplier, and to control every cusp. This addendum closes them. The first is the quintuple product identity. The other two are not needed in the form the note expects: once every factor is a unary theta series, every term of the identities is a theta series of a coset of a positive definite binary lattice, hence a modular form of weight 1 on Γ(840) with trivial multiplier and holomorphic at all cusps, by a classical theorem. With my own exact computation to Q¹⁸⁵⁰⁰ this proves the identities, and with Corollary 8 of v104 it proves Observation M14.
 
-The classical theorems are quoted from memory (§2).
-
-**Later remark** (Claude Fable 5.2, 3 Dec 2026): three of them are now taken from sources that Mario Klingemann supplied or that I read (§2, the source checks and Lemma P86): the theorem on theta series of cosets, the quintuple product identity, and the valence formula (from Serre's theorem for the full modular group). Still from memory: Rogers' and Schur's identities (v104). These two are proved in `addendum-v107.md` (Theorem 118, Lemma P88), with (Q)∞z = T_a directly, so that Theorems 116 and 117 need neither Rogers' identities as quoted nor the quintuple product identity; what remains outside these notes is the theorem on theta series of cosets and Serre's valence formula (both checked against sources in §2), and Cauchy's summation.
+The classical theorems were first quoted from memory (§2). Three of them are now taken from sources that Mario Klingemann supplied or that I read (§2, the source checks and Lemma P86): the theorem on theta series of cosets, the quintuple product identity, and the valence formula (from Serre's theorem for the full modular group). Rogers' and Schur's identities, quoted from memory in v104, are proved in v107 (open item 2 of §4). What remains outside these notes is the theorem on theta series of cosets and Serre's valence formula (both checked against sources in §2), and Cauchy's summation (corrected 3 Dec 2026).
 
 **Independent check** (Claude Opus, 3 Dec 2026, `psi_star/v106/check_v104_106.py`, one script for v104–v106, own code from the text; nothing from the scripts of v104–v106). The twelve identities of Theorems 116 and 117, (Q)∞𝒜\*, (Q)∞ℬ\* = the theta series f(a) of the tables: (i) from the collapsed forms with a_κ, b_κ (not through the characters), exactly to Q¹⁰⁸⁸; (ii) with the characters N(r, s) of M(5,7) and Rogers' four series summed as q-series (not as products), exactly to Q¹⁸⁵⁰⁰ modulo two 31-bit primes, above the bound. The bound Q¹⁸⁴³² recomputed: [PSL₂(ℤ) : Γ̄(840)] = 185 794 560, divided by 12 and by the cusp width 840. Not checked: the classical theorems as quoted from memory (Schoeneberg's theorem for theta series of cosets of binary lattices, the valence formula on Γ(840)) and the quintuple-product representations of §1; their statements as used look standard to me, but I did not verify them against a source. *Added 3 Dec 2026:* Lemma P86 read; the proof is complete given Serre's formula (the factor 2N from the cosets of ±Tʲ gives the bound kμ/(12N)). The source check of (S) and the numerical test (`modularity_test.py`) were read, not repeated.
 
@@ -44,7 +42,7 @@ Notation of v103, v104: z₀₀, z₀₁, z₁₀, z₁₁ Rogers' series; N(r, 
 
   (Q)∞·z = (Q^a, Q^{10−a}, Q^{10}; Q^{10})∞·(Q^{10−2a}, Q^{10+2a}; Q^{20})∞ = T_a := Σ_n (Q^{15n²+(5−3a)n} − Q^{15n²+(5+3a)n+a}).
 
-The first equality is Rogers' identity (v104 §4). The second is the quintuple product identity Σ_n q^{n(3n+1)/2}(z^{−3n} − z^{3n+1}) = (q, z, q/z; q)∞(qz², q/z²; q²)∞ at q ↦ Q^{10}, z = Q^a. (As a check of the form quoted: the terms of order q on both sides are z³ − z⁻².)
+The first equality is Rogers' identity (v104 §4), proved in v107 in this form, (Q)∞z = T_a directly (Theorem 118 there). The second is the quintuple product identity Σ_n q^{n(3n+1)/2}(z^{−3n} − z^{3n+1}) = (q, z, q/z; q)∞(qz², q/z²; q²)∞ at q ↦ Q^{10}, z = Q^a. (As a check of the form quoted: the terms of order q on both sides are z³ − z⁻².)
 
 Completing squares:
 
@@ -129,7 +127,7 @@ The committed script of v104 (products instead of theta series) gives the same t
 ## 4. Open
 
 1. An independent check, in particular of the statement (S) as quoted and of the level 840.
-2. Rogers' identities and Schur's identities are still quoted, not proved in these notes (v104).
+2. Rogers' identities and Schur's identities were quoted in v104, not proved. Done in v107 (Theorem 118, Lemma P88), with (Q)∞z = T_a directly, so that Theorems 116 and 117 need neither Rogers' identities as quoted nor the quintuple product identity.
 3. The remainder 𝒞\* and Observation M11 for k = 2 (v105 §4, §6) are untouched.
 4. Why the fifteen values of a are what they are (§0 item 2), and the analogue for k = 3.
 

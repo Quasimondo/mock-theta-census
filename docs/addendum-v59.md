@@ -4,10 +4,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v59/check_v59.py`, own code: integer power series, own series for 𝔑, θ_j, ψ_j, S[·], the tails 𝔱, s₀ and McIntosh's μ, A, B, own quadrature; nothing from `psi_star/v57`–`v59`; a spot check). Exact as power series to t³⁰⁰: all five identities of §0 item 2, (P), (I1) (both), (I2) (both components), (I3), (I4); (I4) needs B to order 2N + 1 for B_o to order N, which explains the order 299 of §4 line a. The first terms of the bracket in H₀ (Lemma P13), 1 − 8R − 21R² − 56R³ − 119R⁴, agree. Lemma P12 by quadrature for j = 0, 1, 2 at τ = 0.3 − 0.8i (4·10⁻⁴²) and τ = −1.1 − 0.5i (10⁻²⁴, cancellation at j = 2), with R^α = e^{−πiατ} as in the notation; with the principal power of R instead the lemma fails for |Re τ| > 1, so the convention matters there. (Correction, 30 Nov 2026: the same holds for powers of P = e^{πi/τ} as soon as |Re(1/τ)| > 1, e.g. at τ = 0.5 − 0.05i; round 6b found the eigen-relation off by 1.0 or 1.73 at such points with principal powers. So the convention matters for |Re τ| > 1 or |Re(1/τ)| > 1, which includes points near 0 with small Re τ.) Not checked here: Theorems 40, 41, Proposition T′, Lemma P13 beyond its first terms, and the reduction of §3 itself.
 
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v60.md` proves three of the five identities of §0 item 2: (P) and (I3) by a transform to Gaussian binomial sums, (I1) from Theorems 20 and 37. `addendum-v61.md` proves (I2). So Theorem 41 now rests on (I4), Theorems 20, 37, 38 and the three formulas of the literature; S1 and Observation T are theorems without (I4) and without the literature (Theorem 45 of v61), and N = G\*(R) − M·G\*(P) holds with W\* = Ω + Δ computed from the right side of (I4) (Theorem 46 of v61).
-
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): the fifth identity (I4) is proved in `addendum-v64.md` (Theorems 47, 48; given the Lambert series of μ, Andrews' relation and (K5) of v63). All five identities are proved.
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named statements, which have their own labels), **verified** (exact power series to the stated order, or numerics to the stated precision; no proof), **literature (as read)**: the three formulas quoted in McIntosh's paper, read through an automatic extraction of the PDF and checked numerically in v58 (§3 line b there).
 
 Notation of v57, v58. Im τ < 0; R = e^{−πiτ}, P = e^{πi/τ} (the R̃ of v57), fractional powers R^α = e^{−πiατ}, P^α = e^{πiα/τ}; c = c(τ) = e^{πi/4}·τ^{−1/2}, so (iτ)^{−1/2} = −i·c; ν·b = i·R^{−1/24}·P^{1/24}; ρ₊ = i·c·(R/P)^{1/6}, ρ₋ = c·(R/P)^{1/6}. u = −τ, 𝔣(u) = R^{−1/24}(−R;R²)∞ = P^{−1/24}(−P;P²)∞ (Weber's function, invariant under u → −1/u). ε = (+, +, −, −), ε′ = (+, −, −, +); for a variable t:
@@ -25,12 +21,14 @@ The Mordell integral of v55: μ(c) = μ(c; τ) = ∫_ℝ e^{−πiτs²+2πcs}/(
 ## 0. Summary
 
 1. **The kernel integrals at the fixed point in closed form (Theorem 40; proved, given Theorem 38).** N = ν·b·{ Λ·𝐧(R) − i·𝐪₀(R)/(−P;P²)∞ + i·R^{1/4}·C(P)·𝐪₁(R) } with three explicit vectors of single sums in R (𝔑-type sums weighted by 1, by ψ_j and by θ_j), the P-series C(P) = −i·P^{−1/4}·S_P[1]/(P²;P²)∞, and a scalar Λ that contains the only transcendental piece, μ(½; τ). The second Mordell integral of v57, μ(τ/2), is elementary (Lemma P12).
-2. **The five identities (verified as exact power series to t⁶⁰⁰; (I4) to t²⁹⁹; not proved).**
+2. **The five identities (verified as exact power series to t⁶⁰⁰; (I4) to t²⁹⁹; proved since in v60, v61, v64, the last with three formulas of the literature).**
    - (P) A₁ = (−t;t²)∞·𝔑(t), A₀ = −t·(−t;t²)∞·𝔑(t³) (the two product formulas of v57);
    - (I1) Σ_j (−1)ʲ t^{2j²+j}·θ_j/(t²;t²)ⱼ = φ·B₁/(−t;t²)∞ and Σ_j (−1)ʲ t^{2j²+3j+1}·θ_{j+1}/(t²;t²)ⱼ = φ·B₀/(−t;t²)∞;
    - (I2) (−Σ_j (−1)ʲ t^{2j²+j}·ψ_{j−1}/(t²;t²)ⱼ, t²·Σ_j (−1)ʲ t^{2j²+3j}·ψ_j/(t²;t²)ⱼ)ᵀ = ½·[S[θ]/(t²;t²)∞]·V₊ + ½·𝔱(t)·(−t;t²)∞·V₋;
    - (I3) Σ_k (−1)ᵏ t^{2k²+3k+1}/((t²;t²)ₖ(1 + t^{2k+1})) = −𝔱(t)/(−t;t²)∞;
    - (I4) 4·(−t;t²)²∞·Ω = μ(t²) − 4A(−t²) − 4t·B_o(t), where Ω = W − S[θ]/((−t;t²)∞(t²;t²)∞).
+
+   All five are proved later, in v60, v61 and v64 (see §5 item 1).
 3. **Theorem 41 (proved, given Theorem 38, the identities of item 2 (proved since in v60, v61, v64, the last with three formulas of the literature), and the formulas (L), (L1), (L3) quoted by McIntosh).** For Im τ < 0
 
      n₋ = ½·[𝔱(R) − ρ₋·𝔱(P)],  n₊ = ½·[W(R) − ρ₊·W(P)],
@@ -38,7 +36,7 @@ The Mordell integral of v55: μ(c) = μ(c; τ) = ∫_ℝ e^{−πiτs²+2πcs}/(
    that is N = G(R) − M·G(P) with the q-series vector G of v58. Observations S1 and S2 of v57 follow (S1 with the second eigen-relation, item 4).
 4. **The second eigen-relation is proved (Proposition T′; given Theorem 20 of v30, as Proposition T).** M·V₋(P) = ρ₋·V₋(R).
 5. **A second mock theta function is behind the Mordell integral μ(½; τ) (Lemma P13; proved, given (L1), (L3)).** μ(½; τ) = H₀(τ) − i·c·H₀(−1/τ) with H₀ = ⅛·R^{−1/4}·[μ(R²) − 4A(−R²) − 4R·B_o(R)] = ⅛R^{−1/4}(1 − 8R − 21R² − 56R³ − 119R⁴ − …). (I4) says that this combination of second-order functions is 4(−R;R²)²∞·Ω(R).
-6. **What the reduction shows.** Each side of N = G(R) − M·G(P) is made of the same four kinds of sums, once in R and once in P: the tails 𝔱 and s₀, the ρ-sums S[1] and S[θ], and second-order mock theta functions. (I3) identifies the tail series 𝔱 with a ρ-sum; (I1), (I2) do the same for the sums that Theorem 38 produces on the R-side. The evidence for S1, S2 is now exact arithmetic to order 600 instead of three points to 23 digits; a proof needs proofs of (P), (I1)–(I4).
+6. **What the reduction shows.** Each side of N = G(R) − M·G(P) is made of the same four kinds of sums, once in R and once in P: the tails 𝔱 and s₀, the ρ-sums S[1] and S[θ], and second-order mock theta functions. (I3) identifies the tail series 𝔱 with a ρ-sum; (I1), (I2) do the same for the sums that Theorem 38 produces on the R-side. The evidence for S1, S2 is now exact arithmetic to order 600 instead of three points to 23 digits; a proof needs proofs of (P), (I1)–(I4). These proofs are in v60, v61 and v64 (§5 item 1).
 
 ---
 
@@ -149,7 +147,7 @@ How the identities were found: the five parts of Theorem 38 were projected numer
 
 ## 5. Open
 
-1. **Proofs of (P), (I1)–(I4).** They are identities of the partial-theta type (sums of Rogers–Ramanujan type weighted with partial sums of theta series; sums with the denominators 1 + t^{2k+1}). With them S1, S2 and N = G(R) − M·G(P) are theorems, given Theorem 38 and the three formulas of the literature.
+1. **Proofs of (P), (I1)–(I4).** They are identities of the partial-theta type (sums of Rogers–Ramanujan type weighted with partial sums of theta series; sums with the denominators 1 + t^{2k+1}). With them S1, S2 and N = G(R) − M·G(P) are theorems, given Theorem 38 and the three formulas of the literature. Done in later addenda. v60 proves (P) and (I3) by a transform to Gaussian binomial sums, and (I1) from Theorems 20 and 37; v61 proves (I2). With these, Theorem 41 rests on (I4), Theorems 20, 37, 38 and the three formulas of the literature; S1 and Observation T are theorems without (I4) and without the literature (Theorem 45 of v61), and N = G\*(R) − M·G\*(P) holds with W\* = Ω + Δ computed from the right side of (I4) (Theorem 46 of v61). v64 proves (I4) (Theorems 47, 48; given the Lambert series of μ, Andrews' relation and (K5) of v63). All five identities are proved.
 2. **(L), (L1), (L3) without the literature** (v58 §4 item 3).
 3. **The same reduction for ψ₁\*** and for the classical point of (φ₀, φ₁), where Theorem 33 is already proved by another route: there the reduction would give identities of the same type as consequences of a theorem.
 4. Unchanged: v58 §4 items 1, 4, 5.

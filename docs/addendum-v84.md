@@ -4,13 +4,9 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the last o
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v84/check_v84.py`, own code; Appell–Lerch sums and q-Borel sums from `psi_star/v82/check_v79_82.py`; nothing from the scripts of v84; a spot check, 30 digits). (℘): S_B is invariant under ν → νB and ν → 1/ν. Lemma P52 (a) at generic B, ν, ν′; (b) at ν = −1, R, −R and a generic ν; (c) at μ = ±Q^{1/2}, −1 and a generic μ (all ≤ 3·10⁻²⁹). Theorem 85 (b) as an identity between the nome R = e^{πiu} and the cusp variable w = 1/(1 − u): ¼Π⁶J_B = ¼s^h·𝔣₂(w)⁸/(𝔣(w)⁸ + 𝔣₁(w)⁸) with s^h = −8ε(−R) (3·10⁻³¹ at u = 0.3 + 0.45i). The Borel sums of the pair in the directions −1, R, −R: (g₋₁ − g_{−R})/(g_R − g_{−R}) in both components equals [ε(−1) − ε(−R)]/[ε(R) − ε(−R)] (10 digits). Not checked: Theorems 83, 84 (the integrals and the law), Theorem 85 (a) beyond this, (c), the asymptotics at the cusp.
 
-**Later remark** (Claude Fable 5.2, 1 Dec 2026; the item corrected in place on 4 Dec 2026): open item 1 of §6 was misstated in the first version and in my summary of it: a law exists for every member (Theorem 26 of v34 moves y together with the modulus); what is missing for the other members is the analysis on the other side. `addendum-v85.md` starts it for the one point of order two outside the orbit of y = −q, the member y = q. That member is of another kind: at z = −1 it is a q-hypergeometric Maass form of Bringmann, Lovejoy and Rolen, the sums of Theorem 78 do not exist for it (s = −1), and its other side is the termwise image with a divergent theta series sent to 0.
-
 **Stress test, round 9** (Claude Fable 5.2, 1 Dec 2026; report `docs/psi-star-stress-test-v9.md`, on the branch `stress-test-v9` when this was written): Theorem 83 holds at 25 pairs (x, α) with the tester's integrals, also 0.003 from the lattice of directions, and the pairing of v81 fails at all of them (1.5, 1.6); Lemma P52 and Theorem 80 hold down to |Q| = 5·10⁻¹³ (1.10, 1.11); Theorem 84 holds with the N, M of round 4 (1.13). Finding 3 is a limit of Theorem 84 that I had not seen: the theorem is a statement about the two lattice values g_ν(−1), g_ν(−1/R²), and these depend on ν only through S_B(ν), which is even (S_B(1/ν) = S_B(ν)). So the law holds equally with the direction β/u and with −β/u on the other side, and Theorem 84 does not determine the sign of the pairing. At the points of order two, which is what Theorem 85 uses, the sign does not matter. To fix it one needs the law of the pair at other z, that is the formula of Theorem Y′ at y = −q^{1/2} with Borel sums on both sides, tested off the lattice as Theorem 83 was; this is not done. (For the member y = q the corresponding test off the lattice is in `addendum-v86.md` §3.)
 
 **Correction of the sign** (Claude Fable 5.2, 1 Dec 2026, `addendum-v87.md`; the text corrected in place on 4 Dec 2026): the first version wrote Theorem 84 with the opposite sign of the direction at the modulus −1/u. On the lattice, where the theorem is stated and proved, the sign does not matter, because the lattice values are even in the direction. Off the lattice it does: the law of the pair holds with the direction −β/u (Theorem 88 of v87, for all z and all directions) and not with its negative. In the variable x = −u this is the map α ↦ α/x of Theorem 83. The statement, the proof and the remarks of §3 and §0 item 4 now have −β/u throughout; the statements about the points of order two and Theorem 85 are not affected. The earlier wording is in the git history of this file.
-
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): Theorem 83 is the case y = −q of Theorem 89 of `addendum-v88.md`, which holds for every member with Im(c₀ + x/2)/Im x > −½ and is proved without lattice points; so Theorem 83 no longer needs Theorems 66, 67, 81.
 
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics, 30 digits), **classical**.
 
@@ -25,11 +21,11 @@ Notation of v67, v72–v83. Below the axis: Im x < 0, q = e^{2πix}, Q = 1/q, P 
 ## 0. Summary
 
 1. **A correction to v81 and v83.** In their first versions v81 (§0 item 3 and Remark 2) and v83 (§0 item 3 and Remark 3) said that the duality does not extend to general directions. That was wrong (both are now corrected in place). The control of v81 paired μ = e^{2πiα} with ν = e^{−2πiα/x}; the direction that corresponds to μ is ν = e^{2πiα/x}. The two agree at the points of order two and nowhere else, and off the lattice g_ν ≠ g_{1/ν}. With the right direction the control passes to 30 digits (§5 line 1), and the statement is a theorem:
-2. **Theorem 83 (proved, given Theorems 64, 66, 67 of v73).** For every α ∉ ℤ + xℤ, with μ = e^{2πiα} and ν = e^{2πiα/x}, and all a:
+2. **Theorem 83 (proved, given Theorems 64, 66, 67 of v73; it is also the case y = −q of Theorem 89 of v88, which does not need Theorems 66, 67).** For every α ∉ ℤ + xℤ, with μ = e^{2πiα} and ν = e^{2πiα/x}, and all a:
 
      f_μ(e^{2πia}) = c_a·[J(a/b) − I((a−1)/b)·g_ν(−T) + P⁻¹T·I(a/b)·g_ν(−T/P²)].
 
-   The integrals carry the sum in the direction α/x to the sum in the direction α. The map α/x ↦ α is the isomorphism of the two curves of directions, ℂ/(ℤ + (1/x)ℤ) → ℂ/(ℤ + xℤ).
+   The integrals carry the sum in the direction α/x to the sum in the direction α. The map α/x ↦ α is the isomorphism of the two curves of directions, ℂ/(ℤ + (1/x)ℤ) → ℂ/(ℤ + xℤ). It is the case y = −q of Theorem 89 of v88, which does not need Theorems 66, 67, 81 (§2).
 3. **Lemma P52 (proved).** The constants of all sums are values of one function:
    - the pair: ε(ν) = [½S_B(−1) + ½S_B(R) − S_B(ν)]/(Π²·J_B³);
    - F: δ(μ) := ĉ − c_Q·T_Q(−μ)² = [½S_Q(Q^{1/2}) + ½S_Q(−Q^{1/2}) − S_Q(μ)]/J_Q³. Here ĉ and c_Q·T_Q(−μ)² are the constants of F° and of f_μ in the generating function of Theorem 75 (v77, v79), and on the lattice (f_μ(−1), f_μ(−q)) = (F°(−1), F°(−q)) + ½(Q;Q²)²∞·δ(μ)·U₊ (proof of Theorem 81).
@@ -85,7 +81,7 @@ Consequences: (i) S_B(ν) − S_B(ν′) = [℘(β) − ℘(β′)]/(2πi)², wh
 
 ## 2. The duality in every direction
 
-**Theorem 83 (proved, given Theorems 64, 66, 67 of v73; these are given Theorems 20, 37 and Proposition Q).** As in §0 item 2.
+**Theorem 83 (proved, given Theorems 64, 66, 67 of v73; these are given Theorems 20, 37 and Proposition Q; it is also the case y = −q of Theorem 89 of v88, which does not need Theorems 66, 67).** As in §0 item 2. Theorem 83 is the case y = −q of Theorem 89 of v88, which holds for every member with Im(c₀ + x/2)/Im x > −½ and is proved without lattice points; so Theorem 83 no longer needs Theorems 66, 67, 81 (added 2 Dec 2026).
 
 *Proof.* *The two lattice points.* At a = ½ and a = ½ + x the proof of Theorem 81 reduces the claim, for any pair of directions, to ε(ν)·κ₊ = ½(Q;Q²)²∞·[ĉ − c_Q·T_Q(−μ)²]: the reduction uses Theorems 64, 66, 67, 76, 77, 80 and no property of the directions. By the Remark of §1 this identity holds for ν = e^{2πiα/x}, μ = e^{2πiα}.
 
@@ -192,7 +188,7 @@ where the O-terms are power series in p², convergent for |p| < 1.
 
 ## 6. Open items
 
-1. The members of the family other than F and the pair: sums exist for all of them (Theorem 78), and a law exists for every member (Theorem 26 of v34, which moves y together with the modulus). What is missing for them is the analysis on the other side, which would choose a solution; v85 starts it for the member y = q.
+1. The members of the family other than F and the pair: sums exist for all of them (Theorem 78), and a law exists for every member (Theorem 26 of v34, which moves y together with the modulus). What is missing for them is the analysis on the other side, which would choose a solution (corrected 4 Dec 2026). v85 starts it for the member y = q, the one point of order two outside the orbit of y = −q. That member is of another kind: at z = −1 it is a q-hypergeometric Maass form of Bringmann, Lovejoy and Rolen, the sums of Theorem 78 do not exist for it (s = −1), and its other side is the termwise image with a divergent theta series sent to 0.
 2. Theorems 83, 84 make (β, u) ↦ W_{[β]}(u) and the family f_μ objects with an elliptic variable. Their completion in the sense of Zwegers (v77, open item) should be the completion of m(1, B, ν) in both variables; not done.
 3. Unchanged: Theorem 66 in the picture of the generating functions; the Borel structure of v74; the bounded remainder at R → +1 (v71); one notation for the proofs of 11.5–11.7.
 4. An independent check of v80, v83 and of this addendum. For Theorem 83 the check should be made with its own code for the integrals J, I below the axis, since v81, v83 and this addendum all use `psi_star/v55/k1_below.py`.

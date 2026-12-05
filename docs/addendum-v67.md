@@ -4,8 +4,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task, chosen by
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v69/check_v67_69.py`, own code: Weber's functions, θ₃, η, the Rogers–Ramanujan functions, the Lambert series of 𝔪 and the generators implemented from the text, with r^a = e^{πiaτ}; exact power series for leading coefficients; nothing from `psi_star/v57`–`v69`; a spot check, 35 digits). At u = 0.3 + 0.8i, −1.4 + 0.6i, 2.3 + 0.9i: (W) and the transformation of 𝔣, 𝔣₁, 𝔣₂; Z(R) = Z(P); E(Z)·s^h(R) = ρ₊·E(Z)·s^h(P) for E = 1, Z, e^Z − 3Z² (the homogeneous law of Theorem 53): ≤ 2·10⁻³⁴. X(i) = 64, s^h(i) = 0. As exact series s^h = 1 − 26R + 78R² − 300R³ …, Z = R − 24R² …. Lemma P28 at w = 4i, 0.3 + 6i, −0.5 + 9i: both constants equal 1 to 9 digits and more. Read: Lemma P25, the converse of Theorem 53 (the sign at u = i, invariance under u → u + 2, holomorphy at Z = 0), Theorem 54 (b) (Liouville at Z = ∞); no gap found. Not checked: the law for W₁ with the kernel integrals (it is Theorem 50 plus the homogeneous law), Lemma P27 numerically.
 
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 3 of §5 is treated in `addendum-v68.md`: the description of §2–§3 holds for every scalar law on the theta group (Theorem 55 there; it covers Ŷ of order 2 and ω(−q^{1/2}) of order 3), while the laws that see the full modular group or Γ₀(2) leave no freedom (Theorem 56 there).
-
 *Later remark (v71).* Open item 2 of §5 and the remark after Theorem 54 are settled in `addendum-v71.md`, Theorem 62: on the radius to R = −1, W = s₀ + θ with 0 < θ < 1 and s₀ = e^{π²/(20ε)} up to powers of ε (constant √2ϕ/5^{1/4}, by a saddle-point derivation and numerics); on the radius to R = +1, W = ¼ρ₊(1 + O(e^{−1.1/ε})), and every solution W + E(Z)s^h has the leading term (¼ + E(0))ρ₊ there.
 
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified**, **classical** (a textbook fact, quoted from memory and checked numerically here).
@@ -114,7 +112,7 @@ and Z = −𝔣₂(w)^{−24} = −2^{−12}e^{−2πiw}(1 + O(e^{2πiw})).
 
 1. An independent check.
 2. The exact growth rate of W on the radius to R = −1 (measured: y·log|W| rises to 0.143 at y = 0.025; not determined), and an asymptotic expansion there.
-3. Whether the same description holds for the other pairs of v53, v54 (the continued laws with a free direction): the freedom is again a space E(Z)·(one modular form) for the group of the pair, and the question is whether the solution written there is the one of slowest growth.
+3. Whether the same description holds for the other pairs of v53, v54 (the continued laws with a free direction): the freedom is again a space E(Z)·(one modular form) for the group of the pair, and the question is whether the solution written there is the one of slowest growth. Treated in v68: the description of §2–§3 holds for every scalar law on the theta group (Theorem 55 there; it covers Ŷ of order 2 and ω(−q^{1/2}) of order 3), while the laws that see the full modular group or Γ₀(2) leave no freedom (Theorem 56 there).
 4. Unchanged: ψ₁\*; other finite sets of points closed under the continued law.
 
 ## Scripts

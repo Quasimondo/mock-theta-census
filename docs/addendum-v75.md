@@ -4,10 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v75/check_v75.py`, own code from the text; nothing from `halves.py`; a spot check). Exact to r⁸⁰: ϑ = (r;r²)∞(r⁴;r⁴)∞ = (r²;r²)∞/(−r;r²)∞ (the Weber form of Lemma P43); Lemma P43, 𝒰(−1) = ϑ̂A₁ and r𝒰(−r²) = −ϑ̂A₂, with the bilateral sums and A₁, A₂ of v39 from their definitions; ǔ = u − 𝒰(−1) and v̌ = v − 𝒰(−r²) from the stated single sums. Exact to Q⁴⁰: U₊ = (−Q;Q)∞·(R₀(Q), −Q·R₁(Q)) (Theorem 71). From my v72 series: 2Ψ₀/Q = 1 + 6Q + 21Q² + 64Q³ + … with integer coefficients (to Q¹⁸). Not checked: Theorem 70 (the law), Lemma P44 and the identities (I), (II) in the form ℳ·𝔟(−p), Theorem 71 beyond the frame identity; the proofs not read.
 
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): the first part of open item 3 of §5 (a proof of Proposition U among q-series) is done in `addendum-v76.md`.
-
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): the two series of Theorem 71 (d) have closed forms in `addendum-v77.md` (Theorem 75 and its corollary): they are the Laurent coefficients at z⁰, z¹ of a theta quotient in z, and Lambert-type series in the Rogers–Ramanujan sums. The freedom E(Z) of Theorem 71 is the constant of that quotient.
-
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order, or numerics), **definition**.
 
 Notation of v39–v41 and v72, v73. Above the axis: Im τ > 0, r = e^{πiτ}, r̃ = e^{−πi/τ}, a prime means "at −1/τ"; U(z) = Σ_{n≥0} zⁿr^{n(n+1)}(−r;r²)ₙ, u = U(−1), v = U(−r²), w = (u, v)ᵀ; the law w(r) = N(τ) + M(τ)·w(r̃) (v39 §1); G(x) = Σ x^mr^{m(m+1)/2}/(r²;r²)_m; A₁, B₁, A₂, A₃ with the signs ε, ε′ of period 4; D₊ = r^{−1/12}(r²;r²)∞·(A₁, −A₂/r)ᵀ (v39 §3); 𝔣(τ) = r^{−1/24}(−r;r²)∞. For the functions of the census: F(z) = Σ zⁿq^{n(n+1)/2}(−q;q)ₙ, F̌(v) = Σ vⁿq^{n²+n}/(−q;q)ₙ, so F(−1) = ψ₁\*, q·F(−q) = ψ₀\*, F̌(−1) = f₁\*, F̌(−1/q) = f₀\*; R₀ = Σ (−1)ⁿq^{n²}/(q;q)ₙ, R₁ = Σ (−1)ⁿq^{n²+n}/(q;q)ₙ. Below the axis: x, Q, P, 𝒩, ℳ, U_±, X, Y, κ_±, σ^h, Z as in v72; G = ½𝔱V₋ + ½WV₊, s^h as in v67. New here:
@@ -40,7 +36,7 @@ Notation of v39–v41 and v72, v73. Above the axis: Im τ > 0, r = e^{πiτ}, r�
 
        f₁\* ↦ 2Ψ₁ = −5Q − 16Q² − 41Q³ − 82Q⁴ − 153Q⁵ − 260Q⁶ − …,  f₀\* ↦ 2Ψ₀/Q = 1 + 6Q + 21Q² + 64Q³ + 150Q⁴ + 326Q⁵ + ….
 
-   So the series 2Ψ₁, 2Ψ₀ of v72, which have integer coefficients as far as computed while Ψ₁, Ψ₀ have half-integers, are the other sides of f₁\*, f₀\*.
+   So the series 2Ψ₁, 2Ψ₀ of v72, which have integer coefficients as far as computed while Ψ₁, Ψ₀ have half-integers, are the other sides of f₁\*, f₀\*. The two series have closed forms in v77 (Theorem 75 and its corollary): they are the Laurent coefficients at z⁰, z¹ of a theta quotient in z, and Lambert-type series in the Rogers–Ramanujan sums.
 5. **The same at z = 1 (v53; proved there).** ψ₀° = −½A(Q²), f₀° = A(Q²), ψ₁° = −½Q·B(Q²), f₁° = Q·B(Q²): the bilateral sums f₀ + 2ψ₀, f₁ + 2ψ₁ of the classical points are modular forms, and their other side is 0. Theorem 71 says the same for the sign twist, where the bilateral sum θ₄·R is not modular.
 6. **What this does not give.** A function "f₁\* below the axis" that is independent of a choice: as for ψ₁\*, the other side is the set of solutions of a law, with one canonical member. And the termwise image at 1/q of the single sum for the other half is not a solution (§3, Remark 2).
 
@@ -118,7 +114,7 @@ Im x < 0. The pair's law and its solutions below the axis are those of 11.5, 11.
 
 *Remarks.*
 
-1. **Above and below.** Above the axis the bilateral vector is ½θ₄(q)·(R₁(q), −R₀(q)/q): one fixed theta function times Nahm sums. Below it is (E − Ě)(Z)·σ^h(Q)·(−Q;Q)∞·(R₀(Q), −Q·R₁(Q)), with σ^h(Q)(−Q;Q)∞ = −¼ψ(Q)[(−Q^{1/2};Q)⁸∞ + (Q^{1/2};Q)⁸∞]/(−Q;Q)³∞: a form of weight ½ times an arbitrary entire function of the Hauptmodul Z, times the same Nahm sums with the two indices exchanged. No choice of E − Ě is "the continuation" of θ₄: θ₄ has the unit circle as natural boundary, and the law does not prefer one. The value 0 is the one that the canonical solution gives, and the one that holds at z = 1.
+1. **Above and below.** Above the axis the bilateral vector is ½θ₄(q)·(R₁(q), −R₀(q)/q): one fixed theta function times Nahm sums. Below it is (E − Ě)(Z)·σ^h(Q)·(−Q;Q)∞·(R₀(Q), −Q·R₁(Q)), with σ^h(Q)(−Q;Q)∞ = −¼ψ(Q)[(−Q^{1/2};Q)⁸∞ + (Q^{1/2};Q)⁸∞]/(−Q;Q)³∞: a form of weight ½ times an arbitrary entire function of the Hauptmodul Z, times the same Nahm sums with the two indices exchanged. No choice of E − Ě is "the continuation" of θ₄: θ₄ has the unit circle as natural boundary, and the law does not prefer one. The value 0 is the one that the canonical solution gives, and the one that holds at z = 1. In v77 (Theorem 75 and its corollary) the freedom E(Z) of Theorem 71 is the constant of the theta quotient in z whose Laurent coefficients at z⁰, z¹ are the two series of (d).
 2. **The sum of tails alone is not a candidate (proved).** Lemma P36 of v72 obtained X·U₊ + Y·U₋ as the termwise image at 1/q of the single sum of Theorem 32, with the two divergent theta sums replaced by 𝔐 and ½. One may ask whether the other half is the same image without these two replacements, that is, ±(𝔰·U₊ − 𝔨·U₋), a sum of tails alone. It is not: the U₋-component would be ∓𝔨 = ±(−Q;Q)∞Λ, and by (b) it must be Y = (−Q;Q)∞(½ + Λ); Λ = O(Q²), so neither sign fits. The term ½(−Q;Q)∞ of the rigid component is forced by the law, for both halves.
 3. **Integrality.** 2Y = (−Q;Q)∞(1 + 2Λ) has integer coefficients (Lemma P39; proved), and X has integer coefficients as far as computed (v72 §3). The series ψ₁\*, f₁\* have integer coefficients; below the axis f₁\* goes to the integer series 2Ψ₁ (as far as computed) and ψ₁\* to half of it.
 4. **The classical points.** At z = 1, q (v52, v53): ψ₀ ↦ −½A(Q²), f₀ ↦ A(Q²), ψ₁ ↦ −½Q·B(Q²), f₁ ↦ Q·B(Q²), with the false theta functions A, B of the Poincaré sphere. There the bilateral sums are modular forms, the law has one solution, and "the other half goes to −2z times the first half" is a theorem without a choice. (d) is the same relation for the sign twist.
@@ -140,7 +136,7 @@ Im x < 0. The pair's law and its solutions below the axis are those of 11.5, 11.
 
 1. Whether another principle selects E − Ě: for instance a law in the other variable (a → a + 1, where K and Ǩ of v29 solve the same first-order equation), or the behaviour of the bilateral sum at the cusps of the theta group.
 2. The other halves for general z: (Z↓) of v18 holds for every a, but for T ≠ 1 the dual series 𝒢₀(T), 𝒢₁(T) are not at a fixed point of the law.
-3. Unchanged: a proof of Proposition U among q-series; the Borel structure of the series of W at R = −1; whether the series 2Ψ₁, 2Ψ₀/Q are in the literature.
+3. Unchanged: a proof of Proposition U among q-series (done in v76); the Borel structure of the series of W at R = −1; whether the series 2Ψ₁, 2Ψ₀/Q are in the literature (closed forms are in v77, Theorem 75 and its corollary).
 4. An independent check.
 
 ## Scripts

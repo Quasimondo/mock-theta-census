@@ -4,8 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v77/check_v76_79.py`, own code from the text, numerics at 40 digits at q = 0.25 + 0.2i, z = 0.45 − 0.3i; nothing from the scripts of v76–v79; a spot check). the recurrence (R) for G_i built from Ψ\* = Ψ, and from Ψ\* = Ψ + aν + bΥ with complex a, b, at i = −6 … 6 (6·10⁻³¹); Proposition V (10⁻²⁸). Not checked: Theorem 76 (b)–(d) (the two expansions).
 
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 1 of §4 is taken up in `addendum-v79.md`. The q-Borel sum of the divergent series of the other half in the direction μ is the solution Ψ − m(1, Q, μ)·ν (Theorem 77 there). The canonical solution is the mean of the sums in the directions ±Q^{1/2}, and the product candidate of §2 is the sum in the direction −1. The symmetric condition of Remark 3 in §1 is that mean. Why the integrals give it is still Theorem 66.
-
 Labels: **proved**, **proved, given …**, **verified** (numerics).
 
 Notation of v76, v77 (q = Q; ν_i, Υ_i, Ψ_i for i ∈ ℤ; L(Y)_i = Y_i − Y_{i+1} + Q^{i+1}Y_{i+2}; σ_i = −2(−1)ⁱQ^{−i(i+1)/2}(−Q;Q)∞, so L(ν) = L(Υ) = 0 and L(Ψ) = σ; E(z), T(z), J₁, ψ, 𝔪, ĉ, Ψ̂_i; X, Y, U_±, 𝒮, Λ, σ^h, Z as in v72, v73). F(z) = Σ_{n≥0} zⁿq^{n(n+1)/2}(−q;q)_n and F̌(v) = Σ_{n≥0} vⁿq^{n²+n}/(−q;q)_n (v75); O(z) = −F̌(1/z)/(2z) is called the other half, so that F − O is the bilateral sum. New:
@@ -68,7 +66,7 @@ If β ≠ 0 the term (−1)^Iβ is not a function of 1/z_{−I} = −Q^I with an
 
      Σ_i Q^{i²/2}Ψ\*_i / Σ_i Q^{i²/2}ν_i + Σ_i (−1)ⁱQ^{i²/2}Ψ\*_i / Σ_i (−1)ⁱQ^{i²/2}ν_i = 0.
 
-   In terms of G: Σ_i Q^{i²/2}Ψ\*_{−i} is a multiple of Σ_i (−1)ⁱQ^{i/2}·G_i, a sum of the values G(z_i) against z^{1/2} over the lattice, which converges because of the two expansions (G → 1 and z·G → −½). So the canonical solution is singled out by a symmetric condition at the middle exponent ½. I do not have a reason for this condition other than Theorem 66.
+   In terms of G: Σ_i Q^{i²/2}Ψ\*_{−i} is a multiple of Σ_i (−1)ⁱQ^{i/2}·G_i, a sum of the values G(z_i) against z^{1/2} over the lattice, which converges because of the two expansions (G → 1 and z·G → −½). So the canonical solution is singled out by a symmetric condition at the middle exponent ½. I do not have a reason for this condition other than Theorem 66. In v79 this condition is the mean of the q-Borel sums of the divergent series of the other half in the directions ±Q^{1/2} (Theorem 77 there); why the integrals give it is still Theorem 66.
 
 ---
 
@@ -80,7 +78,7 @@ If β ≠ 0 the term (−1)^Iβ is not a function of 1/z_{−I} = −Q^I with an
 
 *Remarks.*
 
-1. **The product candidate.** For E ≡ −¼ the generating function is −(q/z;q)∞·J₁³·j(z; q)²/(4ψ²·j(−z; q)), a quotient of products without an added constant. Its coefficients are −((−1)ⁱ/(2ψ))·Λ_i (Theorem 74 (d)): the Lambert series in the Rogers–Ramanujan sums alone. It belongs to the solution W − ¼s^h, for which X − ¼σ^h has the constant term ⅛. So Theorem 75 (c) is the sum of a candidate and of ĉ times the free homogeneous solution ν.
+1. **The product candidate.** For E ≡ −¼ the generating function is −(q/z;q)∞·J₁³·j(z; q)²/(4ψ²·j(−z; q)), a quotient of products without an added constant. Its coefficients are −((−1)ⁱ/(2ψ))·Λ_i (Theorem 74 (d)): the Lambert series in the Rogers–Ramanujan sums alone. It belongs to the solution W − ¼s^h, for which X − ¼σ^h has the constant term ⅛. So Theorem 75 (c) is the sum of a candidate and of ĉ times the free homogeneous solution ν. In v79 this product candidate is the q-Borel sum in the direction −1.
 2. **What selects E = 0.** Within the family ĉ·(1 + 4E(Z)): a non-constant E has a pole at Q = 0; among constants, E = 0 is the one for which the other side of f₁\* vanishes at Q = 0. Whether the family is all there is, is Theorem 53 of v67 (given the integrals). A selection inside q-series would need a second condition on the solutions of (R) that sees terms beyond all orders, as the condition of Remark 3 of §1 does.
 
 ---
@@ -102,7 +100,7 @@ Q = 0.2, 300 digits (Ψ_i, Υ_i, ν_i at negative i are differences of terms of 
 
 ## 4. Open items
 
-1. A condition on the solutions of (R) that fixes the constant without the theta group: the reason for the symmetric condition of Remark 3 of §1, or a summation of the divergent series Σ c_n zⁿ (in the sense of q-Borel and q-Laplace transforms, where sums over a lattice with theta weights occur) whose average over two directions is the canonical solution. Not examined.
+1. A condition on the solutions of (R) that fixes the constant without the theta group: the reason for the symmetric condition of Remark 3 of §1, or a summation of the divergent series Σ c_n zⁿ (in the sense of q-Borel and q-Laplace transforms, where sums over a lattice with theta weights occur) whose average over two directions is the canonical solution. Not examined here. Taken up in v79: the q-Borel sum of the divergent series of the other half in the direction μ is the solution Ψ − m(1, Q, μ)·ν (Theorem 77 there). The canonical solution is the mean of the sums in the directions ±Q^{1/2}, and the product candidate of §2 is the sum in the direction −1. The symmetric condition of Remark 3 in §1 is that mean. Why the integrals give it is still Theorem 66.
 2. That the other side defined by the integrals has the two expansions for all lattice points, i.e. that Ψ̂_i is the other side of F at z = −q^{−i} for every i.
 3. Unchanged: Theorem 66 and Lemma P39 in the picture of the generating functions; the modular completion of the coefficients (v77); the Borel structure of v74; the bounded remainder at R → +1 (later remark of v71).
 4. An independent check.

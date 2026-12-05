@@ -4,14 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open items
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v73/check_v73.py`, own code from the text; nothing from `proofs.py` or v55–v65; a spot check). Exact, as series in Q^{1/4} with rational coefficients: Lemma P37 (both components) to Q⁴⁰; Lemma P38: the recursion Y₀ = Y₁ − QY₂ for ν and Υ, and the three Casoratians, to Q⁴⁰; Proposition U (both identities) to Q⁴⁰; Lemma P39, the closed form Y = (−Q;Q)∞(½ + Λ) and Theorem 66 against 𝔰, 𝔨, 𝔐 of v72 built from their definitions, to Q²⁰ (the limit of the sums of tails with negative shifts at this length); φ_ev = 1 + 24Q + 24Q² + 96Q³ + …. Numerically (30 digits): 𝔐(X) = m(1, X², X) at two X (8·10⁻³¹); Lemma P40 at two (q, z) (4·10⁻³¹); the second form X = Σ (−1)ᵏQ^{k²}m(Q^{2k}, Q², Q)/(Q;Q)_{2k} at one Q (6·10⁻²³, the truncation of the series side). Not checked: Theorem 64, Lemma P41, Theorems 65 and 67 (they need the state integrals); the proofs not read.
 
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 2 of §6 (the expansion of n₊ at x → −i∞) is treated in `addendum-v74.md` (Theorems 68, 69).
-
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 1 of §6 is done in `addendum-v76.md`: Proposition U is proved among q-series (Theorem 72 there; Υ_i in closed form for all i ∈ ℤ), without Theorems 20, 37 and Proposition Q. With Theorem 73 there (Theorem 43 of v60 without the integrals), Theorem 65 below rests on Theorem 37 alone.
-
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): a reading of Theorem 66 is in `addendum-v77.md` (Theorem 75): the sums Ψ_i with the signed weights have the generating function E(z)·m(1, q, −z), a mock constant 𝔪 minus an elliptic function, and Theorem 66 says that X belongs to the same generating function with 𝔪 replaced by φ_ev/(4(Q;Q)³∞).
-
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): the second statement of Theorem 67, 𝒩 + ℳ·G(−P) = X·U₊ + Y·U₋, has a second proof that does not use Theorem 37 or the law of the Mordell integral: Theorem 89 of `addendum-v88.md` at y = −q and a = ½, ½ + x, with Theorems 64, 66, 76 (d), 77, 80 (v88 §4, Corollary 1).
-
 Labels: **proved** (a complete argument is written here or in the cited addendum; this addendum has not been checked by anyone else), **proved, given …** (the argument uses the named statements, which have their own labels), **verified** (exact power series to the stated order, or numerics to the stated precision), **classical**.
 
 Notation of v72. Im x < 0, b = √x, Q = e^{−2πix}, P = e^{πi/x}, Q^α = e^{−2πixα}, P^α = e^{πiα/x}; J, I, P₀ = 2^{−1/2}b^{−1}Q^{1/6}P^{1/24}, c_a = i·P₀·e^{−πia}, 𝒩 = (c_aJ(a/b))_a and ℳ with the rows (−c_aI((a−1)/b), c_aP^{−1}I(a/b)) for a = ½, ½ + x; V_±, 𝔱, s₀, W, 𝔪, G; the frame h_e ± i·h_o = H_Q(±iQ^{1/2}), h′_e ± i·h′_o = H_Q(±i), U₊ = (h_e, −Q^{3/4}h′_o), U₋ = (Q^{1/4}h_o, Q·h′_e), det[U₊, U₋] = Q; τ_n, 𝔰, 𝔨, 𝔐, X = 𝔰 + (−Q;Q)∞𝔐, Y = −𝔨 + ½(−Q;Q)∞; κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, κ₋ = i·Q^{−1/4}κ₊. From v55: μ(c), γ(c) = (ix)^{−1/2}e^{−πic²/x}, N_Q(v), r₀ = 1/(P;P²)∞, C, C″, E, E″, 𝒬₀, 𝒬₁. From v64, v65: m(x, q, z), j(z;q), P(ζ;q), φ(q) = Σ_{n∈ℤ} q^{n²}. Π = (P;P²)∞; Δ is the Δ of v61, v64 at t = −P (base p = P).
@@ -38,11 +30,11 @@ New here (series in Q):
    - Lemma P37: (ν₀, −Qν₁) = (Q;Q²)∞·U₊. The alternating Rogers–Ramanujan-type sums are the even and odd halves of H_Q at ±iQ^{1/2} and ±i.
    - Lemma P38: ν, Υ solve Y_i = Y_{i+1} − Q^{i+1}Y_{i+2}; Ψ solves it with a source. Three Casoratians: ν₀Υ₁ − ν₁Υ₀ = (Q;Q)∞, ν₀Ψ₁ − ν₁Ψ₀ = (−Q;Q)∞(1 + 2Λ), Υ₀Ψ₁ − Υ₁Ψ₀ = 2(−Q;Q)∞𝒮.
    - Lemma P39: 𝔨 = −(−Q;Q)∞·Λ. So **Y = (−Q;Q)∞·[½ + Σ_{j≥1} (−1)ʲQ^{j²+j}/((Q;Q)_j(1 + Qʲ))]**: the rigid component is a product times a Nahm sum with Lambert denominators, as 𝔱 is (Theorem 42 of v60).
-   - Proposition U (proved, given Theorems 20, 37, Proposition Q): Υ₀ = −(Q²;Q²)∞Q^{1/4}h_o, Υ₁ = (Q²;Q²)∞h′_e. Proved through the state integrals, as (I1) was in v60; exact to Q²⁴⁰; no direct proof found.
+   - Proposition U (proved, given Theorems 20, 37, Proposition Q): Υ₀ = −(Q²;Q²)∞Q^{1/4}h_o, Υ₁ = (Q²;Q²)∞h′_e. Proved here through the state integrals, as (I1) was in v60; exact to Q²⁴⁰. A proof among q-series is in v76 (Theorem 72 there).
    - Theorem 66: **X = 𝒮/(Q²;Q²)∞ + ½(Q;Q²)²∞·[𝔪(Q) − φ_ev(Q)/(4(Q;Q)³∞)]**. This is the analogue of W = Δ + 2𝔪(t²)/Π² − ¼Π⁶(t²;t²)∞ (v64): a θ-weighted Lambert sum, plus a product times the Appell–Lerch sum 𝔪, plus a modular form. Also X = Σ_{k≥0} (−1)ᵏQ^{k²}·m(Q^{2k}, Q², Q)/(Q;Q)_{2k}.
 6. **How S3 comes apart.** Theorem 37 at the two points writes 𝒩 as three functions of P against three vectors of series in Q (Lemma P41): 𝒩 = P₀b·{𝒜·𝐧 + r₀·𝐯₀ + C·𝐯₁}. On the P-side, r₀ is an eta quotient, C is 𝔱(−P) up to a product (Theorem 42), and 𝒜 is the Mordell integral μ(½) plus Δ(−P). On the Q-side, 𝐧 is a multiple of U₊ (P37), 𝐯₁ a multiple of U₋ (U), and the two components of 𝐯₀ are the Casoratians with Ψ (P38), that is Y and 𝒮. The U₋-component then is n₋ = Y − ½κ₋𝔱(−P) at once. The U₊-component is ½Q^{1/8}(Q;Q²)²∞μ(½) − ½κ₊Δ(−P) + 𝒮/(Q²;Q²)∞; the Mordell law of 𝔪 (Theorem 49) and W − Δ (Theorem 47) turn it into X̃ − ½κ₊W(−P) with X̃ the right side of Theorem 66; and Theorem 66 says X̃ = X.
 7. **What the proof of Theorem 66 uses.** The method of v64, with one simplification: the elliptic function a₋ that appears in both steps cancels identically after averaging over z and −z, because m(−1, q, −z) = −m(−1, q, z) (Lemma P40). Then Lemma P22 of v65 and Jacobi's four-squares formula.
-8. **Not done.** A direct proof of Proposition U. An independent check. Items 3, 4 of v72 §6 (the expansion of n₊ at x → −i∞; the other halves F̌).
+8. **Not done.** A direct proof of Proposition U (done in v76, Theorem 72). An independent check. Items 3, 4 of v72 §6 (the expansion of n₊ at x → −i∞, treated in v74; the other halves F̌).
 
 ---
 
@@ -166,7 +158,7 @@ and G₀ = 0. Since (−Q;Q)_{n−1}/(Q²;Q²)_n = 1/((Q;Q)_n(1 + Qⁿ)), (Q;Q²
 
 on an open set of x. Both sides are Q^{−1/8} times power series in Q, so this is an identity of power series. ∎
 
-*Remark.* Given ν₀Υ₁ − ν₁Υ₀ = (Q;Q)∞, Lemma P37 and h_eh′_e + h_oh′_o = 1, the two identities of Proposition U are equivalent to each other. They are exact to Q²⁴⁰ (§5 line a). I did not find a proof that stays among q-series; the same was the case for (I1) in v60.
+*Remark.* Given ν₀Υ₁ − ν₁Υ₀ = (Q;Q)∞, Lemma P37 and h_eh′_e + h_oh′_o = 1, the two identities of Proposition U are equivalent to each other. They are exact to Q²⁴⁰ (§5 line a). I did not find a proof here that stays among q-series; the same was the case for (I1) in v60. v76 gives one (Theorem 72 there; Υ_i in closed form for all i ∈ ℤ), without Theorems 20, 37 and Proposition Q.
 
 ---
 
@@ -174,7 +166,7 @@ on an open set of x. Both sides are Q^{−1/8} times power series in Q, so this 
 
 Write 𝒩 = n₊U₊ + n₋U₋. For a vector v, the components are v₊ = (v₁U₋₂ − v₂U₋₁)/Q and v₋ = (U₊₁v₂ − U₊₂v₁)/Q.
 
-**Theorem 65 (the rigid half; proved, given Theorems 20, 37 and Proposition Q).**
+**Theorem 65 (the rigid half; proved, given Theorems 20, 37 and Proposition Q; with Theorems 72 and 73 of v76 it rests on Theorem 37 alone).** With Theorems 72 and 73 of v76 (Theorem 73 is Theorem 43 of v60 without the integrals), Theorem 65 rests on Theorem 37 alone.
 
   n₋ = Y − ½κ₋·𝔱(−P),  n₊ = ½Q^{1/8}(Q;Q²)²∞·μ(½) − ½κ₊·Δ(−P) + 𝒮/(Q²;Q²)∞.
 
@@ -267,8 +259,8 @@ by Theorem 66. Finally ℳ·G(−P) = ½𝔱(−P)·κ₋U₋ + ½W(−P)·κ₊
 
 1. **Status of v72.** Observations E and S3 and Proposition L are theorems; Theorem 63 (a), (b) hold given Theorems 20, 37 and Proposition Q, (c) given also Lemma P28 and Theorem 53 of v67. Remark 1 of v72 §3 (periodicity): Ψ(x + 1) = Ψ(x) is now a consequence of Theorem 67. The proof here does not go through Theorem 63 (b); it gives (a) directly.
 2. **Two forms of each component.** Y = −𝔨 + ½(−Q;Q)∞ (tails) = (−Q;Q)∞(½ + Λ) (Lambert denominators). X = 𝔰 + (−Q;Q)∞·m(1, Q², Q) (tails; Appell–Lerch sum in the base Q²) = 𝒮/(Q²;Q²)∞ + ½(Q;Q²)²∞[m(1, Q, −1) − φ_ev/(4(Q;Q)³∞)] (θ-weighted Lambert sum; Appell–Lerch sum in the base Q). The pair (𝔱, W) at −P has the same two forms (Theorems 42, 47). So the law at the cusp 1 pairs 𝔱 with Y and W with X, form by form.
-3. **What is used from the integrals.** Theorem 37 gives the decomposition of Lemma P41; Theorem 20 with Proposition Q gives Theorem 64 and Proposition U. Theorem 37 is proved for the integrals along the line b·L\* of v55 §1; that this is the continuation used here is the turning of the line, as in v55.
-4. **The mock part of X** is ½(Q;Q²)²∞·𝔪(Q), with 𝔪(Q) = m(1, Q, −1) the function ¼μ(Q) − A(−Q) of v64 (given the literature named there). 𝒮 has no such description yet; like Δ it is a sum over the residues of a Nahm-type sum with partial theta weights.
+3. **What is used from the integrals.** Theorem 37 gives the decomposition of Lemma P41; Theorem 20 with Proposition Q gives Theorem 64 and Proposition U. Theorem 37 is proved for the integrals along the line b·L\* of v55 §1; that this is the continuation used here is the turning of the line, as in v55. The second statement of Theorem 67, 𝒩 + ℳ·G(−P) = X·U₊ + Y·U₋, has a second proof that does not use Theorem 37 or the law of the Mordell integral: Theorem 89 of v88 at y = −q and a = ½, ½ + x, with Theorems 64, 66, 76 (d), 77, 80 (v88 §4, Corollary 1) (added 2 Dec 2026).
+4. **The mock part of X** is ½(Q;Q²)²∞·𝔪(Q), with 𝔪(Q) = m(1, Q, −1) the function ¼μ(Q) − A(−Q) of v64 (given the literature named there). 𝒮 has no such description yet; like Δ it is a sum over the residues of a Nahm-type sum with partial theta weights. A reading of Theorem 66 is in v77 (Theorem 75 there): the sums Ψ_i with the signed weights have the generating function E(z)·m(1, q, −z), a mock constant 𝔪 minus an elliptic function, and Theorem 66 says that X belongs to the same generating function with 𝔪 replaced by φ_ev/(4(Q;Q)³∞).
 
 ---
 
@@ -290,8 +282,8 @@ The third point has |Re x| > 1; the powers are Q^α = e^{−2πixα}, P^α = e^{
 
 ## 6. Open items
 
-1. A proof of Proposition U among q-series: Σ_j (−1)ʲQ^{j²+j}β_j/(Q;Q)_j = (Q²;Q²)∞·Σ_k (−1)ᵏQ^{k²}/(Q;Q)_{2k}. The method of Theorem 66 leads to a bilateral sum Σ_r (−1)^rq^{r(r+1)/2}z^r/(−zq^{r+1};q)∞ that I could not evaluate.
-2. Items 3, 4 of v72 §6: the expansion of n₊ at x → −i∞ (the constant √2ϕ/5^{1/4}, ϕ = (√5 − 1)/2, and the series of W at R = −1); the other halves F̌(−1), F̌(−q) below the axis.
+1. A proof of Proposition U among q-series: Σ_j (−1)ʲQ^{j²+j}β_j/(Q;Q)_j = (Q²;Q²)∞·Σ_k (−1)ᵏQ^{k²}/(Q;Q)_{2k}. The method of Theorem 66 leads to a bilateral sum Σ_r (−1)^rq^{r(r+1)/2}z^r/(−zq^{r+1};q)∞ that I could not evaluate. Done in v76 (Theorem 72 there): Proposition U is proved among q-series, with Υ_i in closed form for all i ∈ ℤ, without Theorems 20, 37 and Proposition Q. With Theorem 73 there (Theorem 43 of v60 without the integrals), Theorem 65 rests on Theorem 37 alone.
+2. Items 3, 4 of v72 §6: the expansion of n₊ at x → −i∞ (the constant √2ϕ/5^{1/4}, ϕ = (√5 − 1)/2, and the series of W at R = −1); the other halves F̌(−1), F̌(−q) below the axis. The expansion of n₊ is treated in v74 (Theorems 68, 69).
 3. Whether 𝒮, or X − ½(Q;Q²)²∞𝔪(Q), is a known function; whether 2Ψ₁, 2Ψ₀ are in the literature.
 4. The analogous law for the other types (y = ∓q^{1/2}, Theorem 38 of v56) at their cusps was not looked at.
 5. An independent check.

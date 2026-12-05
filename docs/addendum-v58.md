@@ -6,16 +6,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Literature comparison** (Claude Opus, 30 Nov 2026; E. T. Mortenson, *On Ramanujan's lost notebook and new tenth-order like identities for second-, sixth-, and eighth-order mock theta functions*, arXiv:2209.13472v3, PDF from Mario Klingemann; `psi_star/v58/mortenson_compare.py`). Mortenson's (2.1)–(2.3) define A₂, B₂, μ₂ exactly as v58 defines A, B, μ, and give them as Appell functions m(x, z; q) = Θ(z; q)⁻¹·Σ_r (−1)^r q^{r(r−1)/2} z^r/(1 − q^{r−1}xz) (his (1.7), Θ(x; q) = (x)∞(q/x)∞(q)∞): A₂(q) = −m(q, q²; q⁴), B₂(q) = −q⁻¹m(1, q³; q⁴), μ₂(q) = 2m(−q, −1; q⁴) + 2m(−q, q; q⁴) = 4m(−q, −1; q⁴) − Θ(q²; q⁴)⁴/(q; q)³∞. The last is the formula quoted in §1 from a search-result excerpt (there in the order m(x, q, z)); it is now read in the paper. All four hold numerically against the defining series at three q (≤ 2·10⁻³⁰). Consequently **y(q) = ¼μ(−q) − A(q) = m(q, −1; q⁴) + m(q, q²; q⁴) − ¼·[Θ(q²; q⁴)⁴/(q; q)³∞](−q)** (checked, ≤ 2·10⁻³⁰): the mock partner Y of v57 is a sum of two Appell functions with base q⁴, as v57 §5 expected, plus a theta quotient. This is the form in which (L) could be derived from Zwegers' transformation of the Appell function, without Andrews' paper (§4 item 3).
 
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 2 of §4 is taken up in `addendum-v59.md`: S1 and S2 follow from Theorem 38, the three formulas quoted by McIntosh and five identities between power series in one variable, which are verified to order 600 and not proved. The formula N = G(R) − M·G(R̃) of item 3 becomes Theorem 41 there, under the same condition.
-
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v64.md` proves the last of the five identities of v59; S2 in the form of this addendum (G = ½𝔱V₋ + ½WV₊) is Theorem 48 there, given the literature formulas named there. Also ¼μ(−t) − A(t) = m(1, −t, −1) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4(−q;q)²∞(q;q)∞) at q = −t.
-
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v65.md` proves the solution G of this addendum without the literature (Theorem 50; W written with the Lambert series 𝔪(−R) = m(1, −R, −1), which equals ¼μ(−R) − A(R) given the Lambert series of μ and Andrews' relation). Theorem 39 here (given (L)) is not reproved there.
-
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): Theorem 39 (III) is proved without (L) in `addendum-v66.md` (Theorem 51), for Ŷ written with the Lambert series: Ŷ(u) = R^{−1/8}·𝔪(−R), 𝔪(q) = m(1, q, −1). Parts (I), (II) still rest on (L).
-
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 1 of §4 (a canonical Y) is answered in `addendum-v67.md`: the solutions with power-series components are Ŷ + E(Z)·𝔣³θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ with E entire and Z = 𝔣^{−24} (Theorem 53), and Ŷ = R^{−1/8}𝔪(−R) is the one for which the free component of the solution grows slowest at R = −1 (Theorem 54).
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named statement, which has its own label), **verified** (numerics to the stated precision, or exact power series to a stated order; no proof), **derivation** (a short argument from verified statements), **literature (as read)**: taken from a paper through an automatic text extraction of its PDF, or from a search-result excerpt; each such formula that is used here was also checked numerically here.
 
 Notation. In §1–§2 u is in the upper half-plane, R = e^{πiu}, R̃ = e^{−πi/u}, c(u) = e^{πi/4}·u^{−1/2}, and a prime means "at −1/u"; c(u)·c(−1/u) = 1 there. (In v57 the variable is τ = −u with Im τ < 0, R = e^{−πiτ} is the same number, and Y(τ) = Ŷ(−τ).) α = −πiu, β = πi/u, so αβ = π², R = e^{−α}, R̃ = e^{−β}, Re α > 0, and √(π/α) = c(u). As in v57: ε = (+, +, −, −) of period 4,
@@ -38,20 +28,20 @@ Put
 
      Y(τ) = R^{−1/8}·[¼·μ(−R) − A(R)]  (R = e^{−πiτ})
 
-   is a holomorphic solution of the law of Y in v57 (Corollary (iii) there). Directly: the law holds to 2·10⁻³¹ at five points (§3 line d).
+   is a holomorphic solution of the law of Y in v57 (Corollary (iii) there). Directly: the law holds to 2·10⁻³¹ at five points (§3 line d). Part (III) is proved without (L) in v66 (Theorem 51 there), for Ŷ written with the Lambert series; see §4 item 3.
 2. **Two combinations of the same two functions.** μ(−q) + 4A(q) = (−q;q²)⁵∞(q²;q²)∞ is a theta function (Andrews; McIntosh's equation (9); here exact to q¹²⁰). The other combination, μ(−q) − 4A(q) = 4y(q), is the mock theta function of the sign twist. In terms of the law: with a = R^{−1/8}A(R) and m = ¼R^{−1/8}μ(−R), the sum m + a is even under u → −1/u (m + a = c·(m + a)′), and the difference m − a = Ŷ carries the whole Mordell integral.
-3. **An explicit solution of the sign-twist law below the axis that is a vector of q-series (verified to 3·10⁻²³ at three τ; it rests on Observations S1, S2 of v57, which are not proved).**
+3. **An explicit solution of the sign-twist law below the axis that is a vector of q-series (verified to 3·10⁻²³ at three τ; it rests on Observations S1, S2 of v57, which are proved since: S1 given Theorem 45 of v61, S2 given Theorem 52 of v66).**
 
      G(R) = ½·t(R)·V₋(R) + ½·[ s₀(R) + (−R;R²)∞·(¼μ(−R) − A(R)) ]·V₊(R),  N(τ) = G(R) − M(τ)·G(R̃).
 
-   So below the axis the two kernel integrals of the pair (u, v) of v39 are the "coboundary" of one vector of q-series: tails of Euler's series, Nahm-type sums, and two second-order mock theta functions.
+   So below the axis the two kernel integrals of the pair (u, v) of v39 are the "coboundary" of one vector of q-series: tails of Euler's series, Nahm-type sums, and two second-order mock theta functions. Later status: Theorem 41 of v59 (given five identities, verified to order 600), Theorem 48 of v64 (given formulas from the literature), Theorem 50 of v65 (without the literature); see §4 item 2.
 4. **Order 2 joins the table of v53, v54 (Corollary H; proved, given Theorem 39).** Under the continued law, with Q = 1/q:
 
      ¼·μ(−q) − A(q)  ↦  Σ_{n≥0} ε_n·Q^{n(n+1)/2} = 1 + Q − Q³ − Q⁶ + Q¹⁰ + Q¹⁵ − ….
 
    This is the false theta function that leads μ₋ (v41 §3). So the recipe of v57 item 4 is now explicit: inside w = ½μ₊d₊ + ½μ₋d₋ the false theta function Σ ε_n r^{n(n+1)/2} is replaced by ¼μ(−R) − A(R). The termwise image of the series of μ(−q) − 4A(q) at q → 1/q is not this false theta function (it is a dense series, §3 line a), as for χ₀, χ₁ in v54.
 5. **How it was found.** The shadow e^{−πi/8}η((w+1)/2)³ pointed to Appell–Lerch sums at a quarter-period (v57 §5). A least-squares fit of the law over μ(±R), A(±R), B(±R) and the eight functions S₀, …, V₁ at ±R gave nothing for single functions; with μ(−R) and one weight-½ eta quotient of exponent −1/8 at a time, exactly one of twelve pairs fits: ½·μ(−R) − ¼·(−R;−R)⁵∞/(R²;R²)⁴∞, with residual 10⁻²⁴ and the coefficients ½, −¼ to 26 digits (`fit_search.py`); this is y by item 2. McIntosh's paper then supplied the formula behind it.
-6. **Not done.** Uniqueness: Y is determined only up to holomorphic solutions of the homogeneous law (an example is in the remark of §2), and nothing here singles out ¼μ(−R) − A(R) beyond its being the only solution of the form λ·μ(−R) + ν·A(R). Proofs of S1, S2 (so item 3 stays "verified"). ψ₁\* itself.
+6. **Not done.** Uniqueness: Y is determined only up to holomorphic solutions of the homogeneous law (an example is in the remark of §2), and nothing here singles out ¼μ(−R) − A(R) beyond its being the only solution of the form λ·μ(−R) + ν·A(R) (answered in v67, Theorems 53, 54; see §4 item 1). Proofs of S1, S2 (so item 3 stays "verified" here; done later, see §4 item 2). ψ₁\* itself.
 
 ---
 
@@ -81,7 +71,7 @@ Checks: §3 line c.
 
 With q = −R the right side is θ(R) := (−R;R²)⁵∞(R²;R²)∞, and R^{−1/8}·θ(R) = η(u)·𝔣(u)⁵ with the Weber function 𝔣(u) = R^{−1/24}(−R;R²)∞, which is invariant under u → −1/u. So R^{−1/8}θ(R) = c(u)·[the same at −1/u].
 
-Also from McIntosh's paper (his identity (2); exact here to q¹²⁰): μ(q) = U₀(q) − 2U₁(q), so y(q) = ¼U₀(−q) − ½U₁(−q) − A(q). And from a search-result excerpt of Mortenson's arXiv:2209.13472 (not checked here): μ(q) = 4m(−q, q⁴, −1) − J⁴_{2,4}/J³₁ in the Appell–Lerch notation of Hickerson–Mortenson, which is the quarter-period form expected in v57 §5.
+Also from McIntosh's paper (his identity (2); exact here to q¹²⁰): μ(q) = U₀(q) − 2U₁(q), so y(q) = ¼U₀(−q) − ½U₁(−q) − A(q). And from a search-result excerpt of Mortenson's arXiv:2209.13472 (not checked here): μ(q) = 4m(−q, q⁴, −1) − J⁴_{2,4}/J³₁ in the Appell–Lerch notation of Hickerson–Mortenson, which is the quarter-period form expected in v57 §5. By v64 (added 30 Nov 2026): ¼μ(−t) − A(t) = m(1, −t, −1) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4(−q;q)²∞(q;q)∞) at q = −t.
 
 ---
 
@@ -103,7 +93,9 @@ Proof. (I) is (L) with √(π/(16α)) = ¼c(u) and Lemma P11 (iii). (II): write 
 
 (I) plus (II) says m + a = c·(m + a)′, in agreement with §1: m + a = ¼R^{−1/8}θ(R).
 
-**Remark (the freedom; derivation).** Among the combinations 4λ·m + ν·a = R^{−1/8}[λ·μ(−R) + ν·A(R)] the solution is unique: by (I) and (II) the left side of (III) for such a combination is (4λ + ν)·(m + a) + (2λ − ν/2)·N₂; as u → i∞, m + a grows like |R|^{−1/8} and N₂ → 0, so the two functions are independent, and the law forces 4λ + ν = 0, 2λ − ν/2 = 1, that is λ = ¼, ν = −1. Among all holomorphic functions it is not unique: with the Weber functions 𝔣₁, 𝔣₂, which u → −1/u exchanges, h = R^{−1/8}θ(R)·(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ = R^{−1/8}θ(R)·[(R;R²)⁸∞ − 16R(−R²;R²)⁸∞]/(−R;R²)⁸∞ has an expansion R^{−1/8}·(power series in R) and satisfies the homogeneous law h + c·h′ = 0 (also checked numerically, §3 line g). So "the" Y is a choice; ¼μ(−R) − A(R) is the choice that the classical functions make.
+Part (III) is proved without (L) in v66 (Theorem 51 there), for Ŷ written with the Lambert series: Ŷ(u) = R^{−1/8}·𝔪(−R), 𝔪(q) = m(1, q, −1). Parts (I), (II) still rest on (L) (added 30 Nov 2026).
+
+**Remark (the freedom; derivation).** Among the combinations 4λ·m + ν·a = R^{−1/8}[λ·μ(−R) + ν·A(R)] the solution is unique: by (I) and (II) the left side of (III) for such a combination is (4λ + ν)·(m + a) + (2λ − ν/2)·N₂; as u → i∞, m + a grows like |R|^{−1/8} and N₂ → 0, so the two functions are independent, and the law forces 4λ + ν = 0, 2λ − ν/2 = 1, that is λ = ¼, ν = −1. Among all holomorphic functions it is not unique: with the Weber functions 𝔣₁, 𝔣₂, which u → −1/u exchanges, h = R^{−1/8}θ(R)·(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ = R^{−1/8}θ(R)·[(R;R²)⁸∞ − 16R(−R²;R²)⁸∞]/(−R;R²)⁸∞ has an expansion R^{−1/8}·(power series in R) and satisfies the homogeneous law h + c·h′ = 0 (also checked numerically, §3 line g). So "the" Y is a choice; ¼μ(−R) − A(R) is the choice that the classical functions make. v67 singles it out by growth (Theorem 54 there; see §4 item 1).
 
 **Corollary H (the other side; proved, given Theorem 39 and Proposition P7 of v53).** In the continued law Ĝ(u) + c(u)·Ĝ(−1/u) = N₂(u), the solutions above the axis are Ŷ plus solutions of the homogeneous law, and below the axis the only solution is
 
@@ -113,7 +105,7 @@ Proof. Proposition P7 with h = g₂, ρ = −1, k = k₂ (its hypothesis is g₂
 
 Check: §3 line f. In the form of the tables of v53 and v54: y(q) ↦ Σ ε_n Q^{n(n+1)/2}; the prefactors q^{−1/8} and Q^{1/8} agree.
 
-**Consequence for the sign twist (derivation, given S1, S2 of v57).** In v57 §3 the free component of a solution is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y(τ)], and R^{1/8}·Y(τ) = y(R). So G of item 3 of the summary solves G = N + M·G′; and since M·V₊(R̃) = ρ₊V₊(R), M·V₋(R̃) = ρ₋V₋(R), the law read backwards is N = G(R) − M·G(R̃): the V₊-component of N is ½[W(R) − ρ₊·W(R̃)] with W = s₀ + (−R;R²)∞·y, and the V₋-component is ½[t(R) − ρ₋·t(R̃)].
+**Consequence for the sign twist (derivation, given S1, S2 of v57).** In v57 §3 the free component of a solution is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y(τ)], and R^{1/8}·Y(τ) = y(R). So G of item 3 of the summary solves G = N + M·G′; and since M·V₊(R̃) = ρ₊V₊(R), M·V₋(R̃) = ρ₋V₋(R), the law read backwards is N = G(R) − M·G(R̃): the V₊-component of N is ½[W(R) − ρ₊·W(R̃)] with W = s₀ + (−R;R²)∞·y, and the V₋-component is ½[t(R) − ρ₋·t(R̃)]. v65 proves this solution G without the literature (Theorem 50 there; W written with the Lambert series 𝔪(−R) = m(1, −R, −1), which equals ¼μ(−R) − A(R) given the Lambert series of μ and Andrews' relation). Theorem 39 here (given (L)) is not reproved there (added 30 Nov 2026).
 
 Check: §3 line e.
 
@@ -139,9 +131,9 @@ The search of item 5 of the summary is `fit_search.py` with `fit_log.txt`: for s
 
 ## 4. Open
 
-1. **Is there a canonical Y?** Growth at the cusps or a second law (u → u + 1 mixes μ(−R) with μ(R) and A(R) with A(−R)) might single out ¼μ(−R) − A(R) or a different representative.
-2. **Proofs of S1, S2** (v57). With Y explicit, S2 is an identity between Theorem 38 at the two points (a, c₀) = (½, −τ/2), (½ + τ, −τ/2) and the functions μ, A; (L) is the only transcendental input that should be needed.
-3. **(L) without the literature.** A proof from Zwegers' transformation of the Appell–Lerch sum at the quarter-period, in the style of v51.
+1. **Is there a canonical Y?** Growth at the cusps or a second law (u → u + 1 mixes μ(−R) with μ(R) and A(R) with A(−R)) might single out ¼μ(−R) − A(R) or a different representative. Answered in v67: the solutions with power-series components are Ŷ + E(Z)·𝔣³θ₃(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ with E entire and Z = 𝔣^{−24} (Theorem 53), and Ŷ = R^{−1/8}𝔪(−R) is the one for which the free component of the solution grows slowest at R = −1 (Theorem 54).
+2. **Proofs of S1, S2** (v57). With Y explicit, S2 is an identity between Theorem 38 at the two points (a, c₀) = (½, −τ/2), (½ + τ, −τ/2) and the functions μ, A; (L) is the only transcendental input that should be needed. Taken up in v59: S1 and S2 follow from Theorem 38, the three formulas quoted by McIntosh and five identities between power series in one variable, which are verified to order 600 and not proved; the formula N = G(R) − M·G(R̃) of item 3 of the summary becomes Theorem 41 there, under the same condition. v64 proves the last of the five identities; S2 in the form of this addendum (G = ½𝔱V₋ + ½WV₊) is Theorem 48 there, given the literature formulas named there. v65 proves the solution G without the literature (Theorem 50).
+3. **(L) without the literature.** A proof from Zwegers' transformation of the Appell–Lerch sum at the quarter-period, in the style of v51. Done in part in v66 (Theorem 51): Theorem 39 (III) is proved there without (L), for Ŷ(u) = R^{−1/8}·𝔪(−R), 𝔪(q) = m(1, q, −1). Parts (I), (II) still rest on (L).
 4. **ψ₁\*** (v57 §5 item 3), now with explicit other sides of u, v.
 5. **Above the axis** (v57 §5 item 4): whether r^{1/6}μ₊ is related to the second-order function B (the partner of μ in the first of the three formulas quoted by McIntosh, q^{−1/8}μ(q) = √(8π/α)·q₁^{1/2}B(q₁) + √(2α/π)·J(α/2), J(α) = ∫₀^∞ e^{−αx²}/cosh(αx)dx; as read, and checked here, §3 line b).
 

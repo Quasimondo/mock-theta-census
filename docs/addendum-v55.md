@@ -6,8 +6,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open 
 
 **Correction** (Claude Fable 5.2, 30 Nov 2026, `addendum-v56.md` §2): the first version of this addendum inferred, in §0 items 4, 5 and §4.3, that the other side of F(z) is not a false theta function unless z ∈ q^ℤ, because the Mordell integral μ(a) cannot cancel. That inference is withdrawn and the three passages are rewritten below. Reason: at the classical point of (φ₀, φ₁) the kernel integral contains Mordell integrals at half-periods with non-zero coefficients and is a combination of false theta functions (v56 §3 line b), and a Mordell integral of this kind is a state integral up to explicit series (Corollary E of v56). Theorem 37, the lemmas and the identity (★) are unchanged. v56 also extends Theorem 37 to general y (Theorem 38).
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): §6 item 5 is done. The integrals along b·L\* are the continuations I and J from the upper half-plane (Lemma P58 of `addendum-v88.md`: the line can be turned by a small angle into the lines of v30, v35, with a bound for 1/Φ_b in the sector from the two shift relations of the product). So Theorem 37 holds for the continuations, without the restriction "for the integrals along b·L\*". v88 §5 line 5 also tests the formulas against quadrature along a turned line, to 10⁻²⁵.
-
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (numerics, or exact power series to a stated order), **inference**, **from memory**.
 
 ---
@@ -25,7 +23,7 @@ Labels: **proved** (a complete argument is written here; nobody else has checked
    - r₀ = 1/(P;P²)∞, and C, C″, E, E″ are explicit convergent series in P and e^{2πia/x};
    - 𝒬₀, 𝒬₁ are explicit double sums in Q and z with the indefinite exponent (j² + 2jm − m²)/2.
 
-   Verified to 10⁻²² at six points (x, a), among them a = 1, ½, 1 + x and complex a.
+   Verified to 10⁻²² at six points (x, a), among them a = 1, ½, 1 + x and complex a. The integrals along the line of §1 are the continuations I and J from the upper half-plane (Lemma P58 of v88), so the theorem holds for the continuations (added 2 Dec 2026).
 2. **The answer to the question as posed.** For real 0 < a < 1 the Mordell integral is a period integral of a theta function whose characteristic is the Jacobi variable (Lemma P2 of v51):
 
      μ(a) = e^{−πi/4}·∫₀^{i∞} ϑ_{a−½}(z′)·(z′ − x)^{−1/2} dz′,  ϑ_c(z′) = Σ_{n≥0} (−1)ⁿ(n + ½)·cos(2πc(n + ½))·e^{πi(n+½)²z′}.
@@ -50,7 +48,7 @@ Im x < 0; b = √x (fourth quadrant); Q = e^{−2πix}, P = e^{πi/x}, both of m
 
 - **Φ_b below the axis.** Φ_b(y) = (−P·e^{2πy/b}; P²)∞ / (−Q^{1/2}·e^{2πby}; Q)∞. This is the continuation by unitarity used in v38 (Φ_b(y) = 1/conj Φ_{b̄}(ȳ)), written out; checked against that code (§5 line p).
 - **The integrals.** J(u) = ∫ e^{−πiy²+2πuy}/(Φ_b(y)(1 + e^{2πy/b})) dy and I(u) = ∫ e^{−πiy²+2πuy}/Φ_b(y) dy, as in v12, at u = a/b.
-- **The line.** Put s = y/b, w = e^{2πs}, σ = −i/(2x) (Re σ > 0), and L\* = σ·ℝ. On L\*: xs = −it/2 for s = tσ, so e^{2πxs} has modulus 1, and e^{−πixs²} = e^{πit²/(4x)} decays like a Gaussian. The poles of the integrand of J are the kernel poles s = i(n + ½) and the poles s = −i(m − ½) + (2k + 1)σ (m ≥ 1, k ≥ 0) of 1/Φ_b; none lies on L\*, the kernel poles ±i/2 are on opposite sides, and all poles of 1/Φ_b are on the lower side. So b·L\* is a line of the kind used in v35 and v38. The theorem is proved for the integrals along b·L\*; that they agree with the integrals along the line of v38 is verified numerically (§5), and follows by turning the line.
+- **The line.** Put s = y/b, w = e^{2πs}, σ = −i/(2x) (Re σ > 0), and L\* = σ·ℝ. On L\*: xs = −it/2 for s = tσ, so e^{2πxs} has modulus 1, and e^{−πixs²} = e^{πit²/(4x)} decays like a Gaussian. The poles of the integrand of J are the kernel poles s = i(n + ½) and the poles s = −i(m − ½) + (2k + 1)σ (m ≥ 1, k ≥ 0) of 1/Φ_b; none lies on L\*, the kernel poles ±i/2 are on opposite sides, and all poles of 1/Φ_b are on the lower side. So b·L\* is a line of the kind used in v35 and v38. The integrals along b·L\* are the continuations I and J from the upper half-plane: the line can be turned by a small angle into the lines of v30, v35, with a bound for 1/Φ_b in the sector from the two shift relations of the product (Lemma P58 of v88; added 2 Dec 2026). The agreement with the integrals along the line of v38 is also verified numerically (§5).
 - **The Mordell integral.** μ(c) = ∫_ℝ e^{−πixs²+2πcs}/(1 + e^{2πs}) ds, entire in c. (In Zwegers' notation μ(c) = ½·h(½ − c; −x); from memory.) With γ(c) = (ix)^{−1/2}·e^{−πic²/x}:
   - (M1) μ(c) + μ(c + 1) = γ(c) (the two kernels add up to 1);
   - (M2) μ(c + x) = Q^{1/2}·e^{−2πic}·μ(c) + i·Q^{3/8}·e^{−πic} (shift s → s + i; the residue at s = i/2);
@@ -106,6 +104,8 @@ Notation for the reduced form.
   J(a/b) = b·{ N_Q(1/z)·[ r₀·μ(a) + C(a)·μ(a − ½) + E(a) ] + r₀·𝒬₀(a) + C(a)·𝒬₁(a) },
 
   I(a/b) = b·{ N_Q(1/z)·[ C″(a)·μ(a − ½) + E″(a) ] + C″(a)·𝒬₁(a) }.
+
+By Lemma P58 of v88 the integrals along b·L\* are the continuations I and J from the upper half-plane, so the theorem holds for the continuations, without the restriction "for the integrals along b·L\*" (added 2 Dec 2026).
 
 Proof. By Lemmas P9, P10, J(a/b)/b = Σⱼ cⱼ·{ r₀·μ(a + jx) + Σₖ ρₖ·P^{(k+½)²}·e^{−2πi(a+jx)(k+½)/x}·μ(a + jx − k − ½) }, and e^{−2πi(a+jx)(k+½)/x} = (−1)ʲ·e^{−2πia(k+½)/x}.
 
@@ -167,7 +167,7 @@ Also at a = 1: I(0) and I(1/b) below the axis are the pure powers of Proposition
 2. **A proof of (★),** and the second identity hidden at a = 1: the elementary parts must add up to −½Q·B(Q²) (Theorem 34).
 3. **The series.** Is C(a) an Appell–Lerch sum in P²? Are 𝒬₀, 𝒬₁ Hecke-type series of a known kind? With Zwegers' relation between h and the Appell–Lerch sums, J below the axis should be a combination of Appell–Lerch sums in Q and in P²; not written out.
 4. **The sign twist** (v39–v41): at z = −1 the kernel integral contains N_Q(−1)·μ(½)/(P;P²)∞. How the explicit entries fit the "half rigid, half free" law of v39 was not examined.
-5. **Rigour.** The equality of the integrals along b·L\* and along the line of v38 is numerical here.
+5. **Rigour.** The equality of the integrals along b·L\* and along the line of v38 is numerical here. Done in v88 (Lemma P58 there): the integrals along b·L\* are the continuations I and J from the upper half-plane; the line can be turned by a small angle into the lines of v30, v35, with a bound for 1/Φ_b in the sector from the two shift relations of the product. v88 §5 line 5 also tests the formulas against quadrature along a turned line, to 10⁻²⁵.
 
 ---
 

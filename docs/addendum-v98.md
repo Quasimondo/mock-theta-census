@@ -4,8 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v103/check_v98_103.py`, one script for v98–v103, own code from the text; nothing from the scripts of v98–v103). Theorem 106 at ζ = 1 and −1: P₁(ζe^{−s}) from the cone sums at s in [0.0125, 0.025] resp. [0.0032, 0.0063], against the formal series of −𝒢(−1; ζ⁻¹e^s) truncated at s^K: the difference falls with K as an asymptotic series should (ζ = 1: 2.8·10⁻², 3·10⁻⁴, 10⁻⁵, 7·10⁻⁷, 8·10⁻⁸ for K = 0, 2, 4, 6, 8; ζ = −1 likewise). Corollary 5: the rationals D₁⁺(−k), D₂⁺(−k) for k ≤ 4 as printed; (b) for k = 2, 3 from the series coefficients of both halves summed directly to q³⁰⁰⁰⁰ (4·10⁻¹³ and 2·10⁻¹⁷ against values of size 10⁵, 10⁶). Lemma P77's proof not read in detail.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v99.md` takes the first step for general k: for every k the forms of F₁(k, ℓ), F₃(k, ℓ) lie in a vector of k(k+1) Maass forms with an explicit matrix (Theorem 108 there), and Theorem 106 (a) holds for every component (Theorem 109).
-
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics to the stated accuracy), **literature (read)**, **from memory**.
 
 Notation of v97: F = G⁺ above the axis and −f below; Ψ = F − x⁻¹N·F(−1/x) on ℂ′; non-tangential limits and expansions; κ = (11/60, 59/60). For the two forms u_j of v95 with coefficients A_{j,n} (n ∈ κ_j + ℤ): D_j^±(ρ) = Σ_{±n>0} A_{j,n}|n|^{−ρ}, L₀ = D⁺ + D⁻, L₁ = D⁺ − D⁻ (vectors; these are the L_ε of v94). So D₁⁺(ρ) = Σ_{m≥0} c_m·(m + 11/60)^{−ρ} with 𝒢(−1; q) = Σ c_m q^m, and D₂⁺ likewise with 𝒢(−q; q) and 59/60.
@@ -140,7 +138,7 @@ The coefficients grow factorially (at x₀ = 0: |C_m| = 1, 7.4, 146, 4.2·10³, 
 
 1. The Borel sums of these expansions. The exponentially small terms are explicit here (x⁻¹N·F(−1/x), with the frequencies of the two forms), so the Borel plane should have its singularities at multiples of 4π²·(11/60 + ℤ) and 4π²·(59/60 + ℤ) and their negatives; not looked at.
 2. Whether Corollary 5 (b) is new, and the Hecke characters behind it.
-3. Unchanged: off the lattice; general k, ℓ and σ, σ\*; Zwegers' paper in the source.
+3. Unchanged: off the lattice; general k, ℓ and σ, σ\*; Zwegers' paper in the source. For general k, v99 takes the first step: for every k the forms of F₁(k, ℓ), F₃(k, ℓ) lie in a vector of k(k+1) Maass forms with an explicit matrix (Theorem 108 there), and Theorem 106 (a) holds for every component (Theorem 109).
 
 ---
 

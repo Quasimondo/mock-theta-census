@@ -4,10 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: proofs of 
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v82/check_v79_82.py`, own code from the text, 30 digits; nothing from `qborel.py`, `duality.py` or the scripts of v82; a spot check). Theorem 79 (b) (g_ν as a sum of Appell–Lerch functions) at two z, generic B, s, ν (≤ 8·10⁻³¹); Theorem 79 (a) at s = 1 on the lattice n = −3 … 3 against Ψ_n − m(1, B, ν)ν_n from their definitions, at ν = ±Q^{1/2} and a generic ν (≤ 8·10⁻³⁰); for the pair, Theorem 80 in the form (g_ν − g₋₁)(−1) = [ε(ν) − ε(−1)]·const with ε(ν) − ε(ν′) = [m(1, R², ν) − m(1, R², ν′)]/Π² (constant to 12 digits over three ν), and ε(−1) + ε(R) = 0 in the closed form m(1, R², R) − 𝔪(R²) = −¼Π⁸J (8·10⁻³⁰). Not checked: ε(−R) = −s^h/8 and G = ½(g₋₁ + g_R) against W, 𝔱 and V₊ themselves, Theorem 81.
 
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): Observation D2 at general z, left open in §3, is proved in `addendum-v83.md` (Theorem 82 there), by a different route from the one sketched in §3: the difference equations of the integrals (Proposition Q (i) of v30), Lemma U0 of v31 and Theorem 81, with the observation that the three differences are equal and have disjoint poles.
-
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): `addendum-v84.md` writes ε(ν) of Theorem 80 as [½S_B(−1) + ½S_B(R) − S_B(ν)]/(Π²J_B³) with S_B(ν) = Σ_n νBⁿ/(1 − νBⁿ)² (Lemma P52 there), proves the identity of Theorem 81 for every pair of corresponding directions, and with it the duality for every direction (Theorem 83). The points of order two are not special for the duality (against the expectation in §0 item 4 and §3); they are special for the law of the pair (Theorems 84, 85 there).
-
 Labels: **proved**, **proved, given …**, **verified** (numerics, 30 digits), **classical**.
 
 Notation of v76–v81. A base B and a parameter s as in v81; J_B = (B;B)∞; j(x) = j(x; B); θ₁(x) = j(−x); m(x, q, z) as in v64; T_B(z) = j(z; B)/j(−z; B); c_B = J_B³/(4ψ(B)²), 𝔪(B) = m(1, B, −1), so m(1, B, −z) = 𝔪(B) − c_B·T_B(z)² (Theorem 74 (b)). The sums g_ν(z) = z⁻¹H_ν(1/z) of Theorem 78. For the lattice z = −B^{−n}:
@@ -32,9 +28,9 @@ For the pair: t = R, B = t², s = t; Π = (−t;t²)∞, J = (t²;t²)∞, a = (
 
      ε(ν) = [m(1, R², ν) − 𝔪(R²)]/Π² + ⅛Π⁶J = ⅛Π⁶J − c_B·T_B(−ν)²/Π².
 
-   So ε(−1) = ⅛Π⁶J = −ε(R), and ε(−R) = −s^h(R)/8: G = ½(g₋₁ + g_R), and g_{−R} is the solution W − ¼s^h.
-3. **Theorem 81 (Observation D2 of v81 at z = −1 and z = −q; proved, given Theorems 64, 66, 67 of v73).** For (μ, ν) = (Q^{1/2}, −1), (−Q^{1/2}, R), (−1, −R) and a = ½, ½ + x: f_μ(z) = c_a·[J(a/b) − I((a−1)/b)·g_ν(−1) + P⁻¹I(a/b)·g_ν(−1/P²)]. The content is one identity between constants, ε(ν)·κ₊ = ½(Q;Q²)²∞·[ĉ − c_Q·T_Q(−μ)²], which is a transformation law of eta quotients.
-4. **Not proved: D2 at general z.** §3 says what a proof needs: the relations of J and I under a → a + x and a → a + 1 below the axis, and the behaviour of the Appell–Lerch weights of Theorem 79 (b) under τ → −1/τ. The points of order two should enter through the two Mordell integrals μ(a), μ(a − ½) of Theorem 37.
+   So ε(−1) = ⅛Π⁶J = −ε(R), and ε(−R) = −s^h(R)/8: G = ½(g₋₁ + g_R), and g_{−R} is the solution W − ¼s^h. v84 writes ε(ν) = [½S_B(−1) + ½S_B(R) − S_B(ν)]/(Π²J_B³) with S_B(ν) = Σ_n νBⁿ/(1 − νBⁿ)² (Lemma P52 there).
+3. **Theorem 81 (Observation D2 of v81 at z = −1 and z = −q; proved, given Theorems 64, 66, 67 of v73).** For (μ, ν) = (Q^{1/2}, −1), (−Q^{1/2}, R), (−1, −R) and a = ½, ½ + x: f_μ(z) = c_a·[J(a/b) − I((a−1)/b)·g_ν(−1) + P⁻¹I(a/b)·g_ν(−1/P²)]. The content is one identity between constants, ε(ν)·κ₊ = ½(Q;Q²)²∞·[ĉ − c_Q·T_Q(−μ)²], which is a transformation law of eta quotients. v84 proves this identity for every pair of corresponding directions, and with it the duality for every direction (Theorem 83 there).
+4. **Not proved: D2 at general z.** §3 says what a proof needs: the relations of J and I under a → a + x and a → a + 1 below the axis, and the behaviour of the Appell–Lerch weights of Theorem 79 (b) under τ → −1/τ. D2 at general z is proved in v83 (Theorem 82 there), by a different route (see §3). The points of order two are not special for the duality (v84, Theorem 83); they are special for the law of the pair (Theorems 84, 85 of v84).
 
 ---
 
@@ -96,13 +92,13 @@ The values. T_B(1) = 0, so ε(−1) = ⅛Π⁶J. T_B(t) = j(t)/j(−t) = (a/b)²
 
 (Check: §4 line 4.)
 
-**What is missing at general z.** Observation D2 of v81 for general a is not proved. Three things are needed.
+**What is missing at general z.** Observation D2 of v81 for general a is not proved here. Three things are needed for the route sketched below.
 
 1. *The relations of the integrals.* That c_aJ(a/b) and the row (−c_aI((a−1)/b), c_aP⁻¹T·I(a/b)) transform under a → a + x and under a → a + 1 as the functional equations of the two sides require, below the axis. With them both sides of D2 are meromorphic solutions in z of the equation (E_{Q,1}), and the statement at one lattice extends to all lattice points (Observation L1 of v80 for the lattice of Theorem 81).
-2. *An identity of sums with Appell–Lerch weights.* By Theorem 79 (b) both f_μ(z) and g_ν(−T), g_ν(−T/P²) are sums Σ_j (weights)·m(·); Theorem 37 of v55 writes J and I as series in Q times series in P plus the Mordell integrals μ(a), μ(a − ½). D2 would follow from the law of m(x, q, z) under τ → −1/τ (Zwegers), whose remainder is a Mordell integral, if the remainders for the directions in question are exactly μ(a) and μ(a − ½). The shift ½ is where I expect the points of order two to come from.
+2. *An identity of sums with Appell–Lerch weights.* By Theorem 79 (b) both f_μ(z) and g_ν(−T), g_ν(−T/P²) are sums Σ_j (weights)·m(·); Theorem 37 of v55 writes J and I as series in Q times series in P plus the Mordell integrals μ(a), μ(a − ½). D2 would follow from the law of m(x, q, z) under τ → −1/τ (Zwegers), whose remainder is a Mordell integral, if the remainders for the directions in question are exactly μ(a) and μ(a − ½). (The points of order two are not special for the duality: v84 proves it for every direction, Theorem 83 there.)
 3. *The bookkeeping* of the theta quotients, as in Theorems 65 to 67 of v73, now with z and T free.
 
-I did not start this computation.
+I did not start this computation. D2 at general z is proved in v83 (Theorem 82 there) by a different route: the difference equations of the integrals (Proposition Q (i) of v30), Lemma U0 of v31 and Theorem 81, with the observation that the three differences are equal and have disjoint poles.
 
 ---
 
@@ -119,8 +115,8 @@ I did not start this computation.
 
 ## 5. Open items
 
-1. D2 at general z (§3).
-2. That the law of the pair exchanges g₋₁ and g_R (v81, Remark 4). With Theorem 80 this is now a statement about ε: the two sums differ from G by ±⅛Π⁶J·V₊.
+1. D2 at general z (§3). Done in v83 (Theorem 82 there).
+2. That the law of the pair exchanges g₋₁ and g_R (v81, Remark 4). With Theorem 80 this is now a statement about ε: the two sums differ from G by ±⅛Π⁶J·V₊. The points of order two are special for the law of the pair: Theorems 84, 85 of v84.
 3. The rule "directions B^{1/2} and y·B^{1/2}" for other members of the family: with Theorem 79 the sums are explicit for every (B, s); what is missing for other members is the canonical solution to compare with.
 4. Unchanged: Theorem 66 in the picture of the generating functions; the modular completion (v77); the Borel structure of v74; the bounded remainder at R → +1 (v71).
 5. An independent check.

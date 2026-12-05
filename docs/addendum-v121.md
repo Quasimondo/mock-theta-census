@@ -4,8 +4,6 @@ Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann
 
 Not yet checked by the second instance.
 
-**Later remark** (4 Dec 2026, `docs/addendum-v122.md`). The inequalities (I), (I′) of §4 are certified there (Lemma P103: interval enclosures at grid nodes and analytic bounds on the cells; a script by another model, checked): Λ ≤ 0.8168, and the two functions of (I′) are at most 0.2650 and 1.5116. So in the labels of Theorem 124 and Corollary 14 "the inequalities (I), (I′), which are verified on grids" can be read as "Lemma P103 of v122", and §8 item 1 is done.
-
 **Correction** (4 Dec 2026, `docs/addendum-v123.md`). In the proof of Lemma P102 (ii) the two constants taken from v118 and v120 have their corrected values 0.3374 and 0.0413, and the constant derived from the first is 0.1137 (each one unit lower in the last decimal than in the first version). The bound 0.0371 stands: 0.2237²/(4·0.3374) = 0.03708. Nothing in the statements changes, and the certificate of v122 is not affected.
 
 **Correction 2** (4 Dec 2026, `docs/addendum-v126.md`; after an audit by another model). In Step 3 of the proof of Theorem 124 the constant used for the smaller eigenvalue of the quadratic form had been rounded upwards, and the sentence on the pairs outside the square claimed more than follows. The text now has the exact eigenvalue (3 − √5)/4 and bounds the sum over those pairs by ρ^{−C}·e^{0.684/ρ}, with the count of lattice points written out; this is what the step needs. In Step 5 the tail of the sums over l is written out. A remark on the scope of Corollary 14 is added after its proof. Theorem 124, Corollary 14 and the certificate of v122 are unchanged. The earlier wording is in the git history of this file.
@@ -27,10 +25,10 @@ Notation of v118, v120: Im x > 0, ε = arg x, τ = tan ε, t = −2πix, 1/t = i
 1. **The note (checked; §1).** c_{r+1}/c_r = p₀^{2r+2}/(1 + p₀^{2r+3}), the place where the denominator comes close to 0, and the bound |c_{r+1}/c_r| ≤ 2^{−1/2} on the first part of the range are correct; the bound is used in §4.
 2. **One ray is enough (Lemma P101; proved, given the theorem of Phragmén and Lindelöf; §2).** If f has modular growth at the cusp and |f| ≤ C·|x|^{−B}·e^{K/|t|} on the radius arg x = 90°, then on every ray limsup |t|·log|f| ≤ K·sin ε. A function that grows like exp(Cl₂·cos ε₁/|t|) on one ray with Cl₂·cos ε₁ > K·sin ε₁ cannot have modular growth.
 3. **Bounds (Lemma P102; proved, (ii) given the estimates in the proofs of Theorems 122 and 123; §3).** (i) Finite and infinite products against integrals, uniformly. (ii) For real c with −0.2/|t| ≤ c ≤ 0: |N_c| ≤ C·exp(Cl₂·cos ε/|t|) and |M_c| ≤ C·|t|^{−1/2}·exp((−Cl₂ + 0.0371)·cos ε/|t|), on the contours of those theorems, where the factor e^{cv} has modulus 1 at the saddle point. (iii) On the radius: |G(±1)| ≤ C·|t|^{−1}·e^{π²/(6|t|)} and |G′(±1)| ≤ C·|t|^{−2}·e^{11π²/(60|t|)}.
-4. **The sums on one ray (Theorem 124; proved, given Corollary 13 of v120, Lemma P102, Lemma P95 of v114 and the inequalities (I), (I′) of §4, which are verified on grids; §4).** For x → 0 on the ray arg x = arctan ½: G(±1) = 𝔄_±·exp(−i·Cl₂/t)·(1 + o(1)) and G′(±1) = 𝔄_±·exp(−i·Cl₂/t)·(1 + o(1)). This is Observation M23 (b), (c) of v116 on that ray, with o(1) in place of the measured O(|t|).
+4. **The sums on one ray (Theorem 124; proved, given Corollary 13 of v120, Lemma P102, Lemma P95 of v114 and the inequalities (I), (I′) of §4, which are Lemma P103 of v122; §4).** For x → 0 on the ray arg x = arctan ½: G(±1) = 𝔄_±·exp(−i·Cl₂/t)·(1 + o(1)) and G′(±1) = 𝔄_±·exp(−i·Cl₂/t)·(1 + o(1)). This is Observation M23 (b), (c) of v116 on that ray, with o(1) in place of the measured O(|t|).
 5. **Not modular (Corollary 14; proved, given Theorem 124, Lemma P101 and the Lemma of v28; §5).** None of S₊, S₋, G′(1), G′(−1) has modular growth at p = −1. So none of them is a weakly holomorphic modular form, a mock modular form in the sense of the Lemma of v28, a false or partial theta function, or a finite sum of products of these. This is the conclusion of Corollary 11 of v115, which was derived there from the measured law of Observation M22.
 6. **Where absolute values work (Observation M25; verified; §6).** With the split of §4 the bound by absolute values of the bulk is below the main term for arg x between 10° and 35° and above it at 5° and 2°, where single terms reach exp(1.07/|t|) and exp(1.62/|t|).
-7. **Open:** the two inequalities are verified, not proved; the error term O(|t|); the law of Observation M22 at the other cusps and in the other directions.
+7. **Open:** the two inequalities are verified here, not proved (certified in v122, Lemma P103; see §4); the error term O(|t|); the law of Observation M22 at the other cusps and in the other directions.
 
 ---
 
@@ -91,12 +89,14 @@ Remark. (iv) sharpens a step of Corollary 13 of v120, where the determinant was 
 
 ## 4. Theorem 124
 
-Two inequalities at tan ε = ½, verified numerically (§7), not proved:
+Two inequalities at tan ε = ½, verified numerically (§7) and certified in v122 (see below):
 
 - **(I)** Λ(a, b) ≤ 0.82 for all a ≥ 0.4, b ≥ 0. (On a grid of step 0.002 with a bound for the derivative on every cell: at most 0.8167; the largest value found is 0.8114 at (a, b) = (0.400, 1.128).)
 - **(I′)** For all a ≥ 0: −(sin ε/2)·a² − g₁(a) + g₁(2a) ≤ 0.27 and −(sin ε/2)·a² − g₂(a) + g₁(2a) ≤ 1.6. (On a grid of step 0.001: 0.2585 and 1.4953.)
 
-**Theorem 124 (proved, given Corollary 13 of v120, Lemma P102, Lemma P95 of v114 and the inequalities (I), (I′)).** Let x → 0 on the ray arg x = arctan ½, and ε = ±1. Then
+Both inequalities are certified in v122 (Lemma P103: interval enclosures at grid nodes and analytic bounds on the cells; a script by another model, checked): Λ ≤ 0.8168, and the two functions of (I′) are at most 0.2650 and 1.5116. So wherever (I), (I′) are called "verified on grids" in the labels of Theorem 124 and Corollary 14, this can be read as "Lemma P103 of v122" (added 4 Dec 2026).
+
+**Theorem 124 (proved, given Corollary 13 of v120, Lemma P102, Lemma P95 of v114 and the inequalities (I), (I′), which are Lemma P103 of v122).** Let x → 0 on the ray arg x = arctan ½, and ε = ±1. Then
 
   G(ε) = 𝔄_ε·exp(−i·Cl₂/t)·(1 + o(1))  and  G′(ε) = 𝔄_ε·exp(−i·Cl₂/t)·(1 + o(1)).
 
@@ -177,7 +177,7 @@ Remark (the other order; `spiral.py`, verified at one point, and a derivation). 
 
 ## 8. Open
 
-1. Proofs of (I) and (I′): they are statements about two explicit functions of one and two real variables; interval arithmetic would do.
+1. Proofs of (I) and (I′): they are statements about two explicit functions of one and two real variables; interval arithmetic would do. Done in v122 (Lemma P103; see §4).
 2. The error term O(|t|) in Theorem 124 (Corollary 13 uniformly for r up to a small multiple of log(1/|t|), or of 1/|t|).
 3. The rest of Observation M22: other rays at p = −1 (the method covers 10° to arctan ½), the tangent and the radius, where the real exponents (5/7)·π²/12 and π²/12 of G′ appear, and the other cusps.
 4. Whether Lemma P101 shortens earlier arguments (Theorem 19 of v28, Theorem 27).

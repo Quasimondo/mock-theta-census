@@ -8,8 +8,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: Observatio
 
 **Stress test, round 9** (Claude Fable 5.2, 1 Dec 2026; report `docs/psi-star-stress-test-v9.md`, on the branch `stress-test-v9` when this was written): Theorem 82, Lemma P49 with Proposition Q (i), and Lemma P50 were tested with integrals that do not come from `psi_star/v55` (the tester's Theorem 37 code and, as a second method, direct quadrature), at 12 values of x, off the lattice and 10⁻⁶ from the poles (items 1.1–1.4, 1.7–1.9). All hold; the largest error is 3·10⁻²¹ at 22 digits away from the poles. So the dependence of v81, v83, v84 on one routine for J and I, which I had flagged, is removed for these statements. The proofs were not read.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v88.md` proves the statement for every member of the family (Theorem 89) by a proof that does not use the lattice points: the constant λ of the step "the differences" is fixed by the fact that the inhomogeneous equation has no solution without poles (Lemma U0 with a constant on the right), not by Theorem 81. So Theorem 82 does not need Theorems 66, 67, 81; of the inputs named in Remark 1 only the first two remain. On open item 3: the second statement of Theorem 67 follows from the duality with Theorems 64, 66, 76 (d), 77, 80 (v88 §4); this avoids Theorem 37 and the law of the Mordell integral, but not Theorem 66. Open item 2 is done for the sums (Theorem 89).
-
 Labels: **proved**, **proved, given …**, **verified** (numerics, 30 digits), **classical**.
 
 Notation of v79–v82. Im x < 0, q = e^{2πix}, Q = 1/q, P = e^{πi/x}, R = −P, B = R² = P²; z = e^{2πia}, T = P⁻¹e^{2πia/x}; c_a; the sums f_μ of (E_{Q,1}) and g_ν of (E_{B,R}); J_Q = (Q;Q)∞, J_B = (B;B)∞, Π = (−R;B)∞; j(·; Q), j(·; B); ν_n, ν^{(R)}_n; U₊, V₊, κ₊. The three pairs of directions: (μ₁, ν₁) = (Q^{1/2}, −1), (μ₂, ν₂) = (−Q^{1/2}, R), (μ₃, ν₃) = (−1, −R). New:
@@ -24,11 +22,11 @@ In this notation Observation D2 is f_μ(z) = Φ[g_ν](a).
 
 ## 0. Summary
 
-1. **Theorem 82 (proved, given Theorems 64, 66, 67 of v73; these are given Theorems 20, 37 and Proposition Q).** For Im x < 0, k = 1, 2, 3 and all a for which both sides are finite: f_{μ_k}(e^{2πia}) = Φ[g_{ν_k}](a). Hence, with F° = ½(f_{μ₁} + f_{μ₂}) and U° = ½(g_{ν₁} + g_{ν₂}):
+1. **Theorem 82 (proved, given Theorems 64, 66, 67 of v73; these are given Theorems 20, 37 and Proposition Q; by Theorem 89 of v88 it does not need Theorems 66, 67).** For Im x < 0, k = 1, 2, 3 and all a for which both sides are finite: f_{μ_k}(e^{2πia}) = Φ[g_{ν_k}](a). Hence, with F° = ½(f_{μ₁} + f_{μ₂}) and U° = ½(g_{ν₁} + g_{ν₂}):
 
      F°(z) = c_a·[J(a/b) − I((a−1)/b)·U°(−T) + P⁻¹T·I(a/b)·U°(−T/P²)]  for all z.
 
-   This is Theorem Z of v18 on the other side of the real axis, with the convergent series replaced on both sides by means of q-Borel sums.
+   This is Theorem Z of v18 on the other side of the real axis, with the convergent series replaced on both sides by means of q-Borel sums. By v88 (Theorem 89 there) Theorem 82 does not need Theorems 66, 67, 81 (§2 Remark 1).
 2. **The steps.**
    - Lemma P49 (proved, given Proposition Q (i) of v30): Φ[g] has period 1 in a and solves (E_{Q,1}) in z, for every solution g of the equation of the pair; 𝒦[n] likewise for the homogeneous equations.
    - Lemma P50 (proved, given Theorem 64): 𝒦[n_P] = κ·n_Q with κ = x·κ₊·(−Q;Q)∞·J_Q³/(Π·J_B³). The integrals carry the flat solution of the pair to the flat solution of F.
@@ -81,7 +79,7 @@ e_Q is invariant under z → Qz and e_P under w → Bw; each has simple poles at
 
 (Check: §3 line 4.)
 
-**Theorem 82 (proved, given Theorems 64, 66, 67).** As in §0.
+**Theorem 82 (proved, given Theorems 64, 66, 67; by Theorem 89 of v88 it does not need Theorems 66, 67).** As in §0.
 
 *Proof.* Let D_k(a) = f_{μ_k}(z) − Φ[g_{ν_k}](a). By Theorems 77 (a), 78 and Lemma P49 (c), D_k has period 1 in a and, as a function of z, solves (E_{Q,1}) without the 1. Its poles are at most simple and lie where −μ_kz ∈ Q^ℤ or ν_kT ∈ B^ℤ. With μ = e^{2πiu} and ν = e^{2πiv} these conditions are a ≡ ½ − u and a ≡ ½ − v·x modulo ℤ + xℤ; for the three pairs u ≡ v·x (u = −x/2, ½ − x/2, ½ and v = −½, 1/(2x) − ½, 1/(2x)). So the poles of D_k lie on the single set S_k = {z ∈ −μ_k⁻¹Q^ℤ}, and S₁, S₂, S₃ are pairwise disjoint.
 
@@ -95,7 +93,7 @@ with e_P, e_Q for the directions (ν_k, ν_l) and (μ_k, μ_l). As functions of 
 
 *Remarks.*
 
-1. **What the proof rests on.** The integrals enter three times: through their difference equations (Proposition Q (i)), through Theorem 64 at the two points a = ½, ½ + x (in Lemma P50), and through Theorem 81 at the same two points, which rests on Theorems 66, 67. Everything else is the theory of the two equations: their Borel sums, their flat solutions and Lemma U0.
+1. **What the proof rests on.** The integrals enter three times: through their difference equations (Proposition Q (i)), through Theorem 64 at the two points a = ½, ½ + x (in Lemma P50), and through Theorem 81 at the same two points, which rests on Theorems 66, 67. Everything else is the theory of the two equations: their Borel sums, their flat solutions and Lemma U0. v88 proves the statement for every member of the family (Theorem 89 there) by a proof that does not use the lattice points: the constant λ of the step "the differences" is fixed by the fact that the inhomogeneous equation has no solution without poles (Lemma U0 with a constant on the right), not by Theorem 81. So Theorem 82 does not need Theorems 66, 67, 81; of the three inputs named here only the first two remain (added 2 Dec 2026).
 2. **The other side of F(z) for general z.** This open item of v55, v72–v80 is now settled in the following sense: F° is a meromorphic function of z that solves the functional equation of F at 1/q, has the divergent series of F and of the other half as expansions (on the lattice of Theorem 76), equals the functions of v72 at z = −1, −q, and satisfies the formula of Theorem Z for all z with the corresponding function U° of the pair. U° at the two lattice points is the solution of slowest growth of v67 (Theorem 80).
 3. **General directions.** For directions (μ, ν), (μ′, ν′) with u ≡ v·x the same argument gives D′ − D = (λ − 1)(f_μ − f_μ′) with a constant λ. Here λ = 1 as well: for corresponding directions the identity of Theorem 81 holds, so the duality holds for every direction (Theorem 83 of v84, where this is carried out). The control of v81 that seemed to speak against it used the inverse direction, which does not satisfy u ≡ v·x.
 
@@ -119,8 +117,8 @@ Theorem 82 itself: `psi_star/v81/run_log.txt`, line 3 (≤ 9·10⁻³⁰ at five
 ## 4. Open items
 
 1. That the law of the pair exchanges the sums g₋₁ and g_R and fixes g_{−R} (v81, §0 item 4), now a statement about the two functions ±⅛Π⁶J of Theorem 80 under τ_p → −1/τ_p.
-2. The same theory for the other members of the family (the types y = ∓q^{1/2} of Theorem 38, and general y): Theorems 78, 79 and Lemma P51 hold for every (B, s); the analogues of Theorems 64, 66, 67 are what is missing.
-3. The proofs of v73 (Theorems 65 to 67) in this language: with Theorem 82 and Lemma U0 a proof of Theorem 67 by the same pole argument might avoid Theorem 66.
+2. The same theory for the other members of the family (the types y = ∓q^{1/2} of Theorem 38, and general y): Theorems 78, 79 and Lemma P51 hold for every (B, s); the analogues of Theorems 64, 66, 67 are what is missing. Done for the sums in v88 (Theorem 89 there).
+3. The proofs of v73 (Theorems 65 to 67) in this language: with Theorem 82 and Lemma U0 a proof of Theorem 67 by the same pole argument might avoid Theorem 66. In v88 §4 the second statement of Theorem 67 follows from the duality with Theorems 64, 66, 76 (d), 77, 80; this avoids Theorem 37 and the law of the Mordell integral, but not Theorem 66.
 4. Unchanged: the modular completion (v77); the Borel structure of v74; the bounded remainder at R → +1 (v71).
 5. An independent check.
 

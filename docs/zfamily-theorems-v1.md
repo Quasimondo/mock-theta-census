@@ -2717,7 +2717,7 @@ Proof. (i) Proposition P7 with h, ρ = 𝒮J₀, k = −3√2κ. Termwise, ∫_{
 
 Remarks.
 
-- **Why −3/2.** χ₀ − 2 = 2(F₀ − 1) − φ₀(−q), and the shadows of F₀ − 1 and −φ₀(−q) are equal; so the shadow of χ₀ − 2 is three times that of F₀ − 1. v38 §2 guessed the pairing χ₀ − 2 ↔ −A from the quoted formula for Ẑ(−Σ(2,3,5)) and deduced "1 − ¼A" for F₀; with the law of χ itself the values are −(3/2)A and 1 − ½A.
+- **Why −3/2.** χ₀ − 2 = 2(F₀ − 1) − φ₀(−q), and the shadows of F₀ − 1 and −φ₀(−q) are equal; so the shadow of χ₀ − 2 is three times that of F₀ − 1. v38 §2 guessed the pairing χ₀ − 2 ↔ −A from the quoted formula for Ẑ(−Σ(2,3,5)) and deduced "1 − ¼A" for F₀; with the law of χ itself the values are −(3/2)A and 1 − ½A. (Added 30 Nov 2026.) v54 applies Proposition P7 at order 3 (f ↦ 2ψ(Q), which is also the outside value of the q-series f⋆) and finds that the defining series of χ₀, χ₁ give 2 − A(Q), −Q·B(Q) outside the disc, 2/3 of the values of Theorem 35 (i). The factor 3 is the one in −3·Q₃₀ of Dabholkar–Murthy–Zagier, as reported in `related-dual-false-theta.md`.
 - **Two routes to f₀, f₁.** (iii) uses the kernel integrals below the axis; (iv) says that the same values follow from ψ° and χ° by Ramanujan's relations. So the continuation of the formula of the family is compatible with the continued laws.
 - **Definitions.** The status of the ten entries differs: for (φ₀, φ₁) and (χ₀, χ₁) the other side is the unique solution of a continued law of the pair into itself; for ψ and f it is the continued formula of the family, in which the dual series are replaced by their other sides; for F it is defined by linearity. Proposition P7 says that all of these are the Eichler integral of the shadow with the constant of the function, so they are one definition whenever the function has a completion of this kind.
 
@@ -2735,7 +2735,7 @@ Im x < 0; b = √x (fourth quadrant); Q = e^{−2πix}, P = e^{πi/x}, both of m
 
 - **Φ_b below the axis.** Φ_b(y) = (−P·e^{2πy/b}; P²)∞ / (−Q^{1/2}·e^{2πby}; Q)∞. This is the continuation by unitarity used in v38 (Φ_b(y) = 1/conj Φ_{b̄}(ȳ)), written out; checked against that code (§5 line p).
 - **The integrals.** J(u) = ∫ e^{−πiy²+2πuy}/(Φ_b(y)(1 + e^{2πy/b})) dy and I(u) = ∫ e^{−πiy²+2πuy}/Φ_b(y) dy, as in v12, at u = a/b.
-- **The line.** Put s = y/b, w = e^{2πs}, σ = −i/(2x) (Re σ > 0), and L\* = σ·ℝ. On L\*: xs = −it/2 for s = tσ, so e^{2πxs} has modulus 1, and e^{−πixs²} = e^{πit²/(4x)} decays like a Gaussian. The poles of the integrand of J are the kernel poles s = i(n + ½) and the poles s = −i(m − ½) + (2k + 1)σ (m ≥ 1, k ≥ 0) of 1/Φ_b; none lies on L\*, the kernel poles ±i/2 are on opposite sides, and all poles of 1/Φ_b are on the lower side. So b·L\* is a line of the kind used in v35 and v38. The theorem is proved for the integrals along b·L\*; that they agree with the integrals along the line of v38 is verified numerically (§5), and follows by turning the line.
+- **The line.** Put s = y/b, w = e^{2πs}, σ = −i/(2x) (Re σ > 0), and L\* = σ·ℝ. On L\*: xs = −it/2 for s = tσ, so e^{2πxs} has modulus 1, and e^{−πixs²} = e^{πit²/(4x)} decays like a Gaussian. The poles of the integrand of J are the kernel poles s = i(n + ½) and the poles s = −i(m − ½) + (2k + 1)σ (m ≥ 1, k ≥ 0) of 1/Φ_b; none lies on L\*, the kernel poles ±i/2 are on opposite sides, and all poles of 1/Φ_b are on the lower side. So b·L\* is a line of the kind used in v35 and v38. The integrals along b·L\* are the continuations I and J from the upper half-plane: the line can be turned by a small angle into the lines of v30, v35, with a bound for 1/Φ_b in the sector from the two shift relations of the product (Lemma P58 of v88; added 2 Dec 2026). The agreement with the integrals along the line of v38 is also verified numerically (§5).
 - **The Mordell integral.** μ(c) = ∫_ℝ e^{−πixs²+2πcs}/(1 + e^{2πs}) ds, entire in c. (In Zwegers' notation μ(c) = ½·h(½ − c; −x); from memory.) With γ(c) = (ix)^{−1/2}·e^{−πic²/x}:
   - (M1) μ(c) + μ(c + 1) = γ(c) (the two kernels add up to 1);
   - (M2) μ(c + x) = Q^{1/2}·e^{−2πic}·μ(c) + i·Q^{3/8}·e^{−πic} (shift s → s + i; the residue at s = i/2);
@@ -2791,6 +2791,8 @@ Notation for the reduced form.
   J(a/b) = b·{ N_Q(1/z)·[ r₀·μ(a) + C(a)·μ(a − ½) + E(a) ] + r₀·𝒬₀(a) + C(a)·𝒬₁(a) },
 
   I(a/b) = b·{ N_Q(1/z)·[ C″(a)·μ(a − ½) + E″(a) ] + C″(a)·𝒬₁(a) }.
+
+By Lemma P58 of v88 the integrals along b·L\* are the continuations I and J from the upper half-plane, so the theorem holds for the continuations, without the restriction "for the integrals along b·L\*" (added 2 Dec 2026).
 
 Proof. By Lemmas P9, P10, J(a/b)/b = Σⱼ cⱼ·{ r₀·μ(a + jx) + Σₖ ρₖ·P^{(k+½)²}·e^{−2πi(a+jx)(k+½)/x}·μ(a + jx − k − ½) }, and e^{−2πi(a+jx)(k+½)/x} = (−1)ʲ·e^{−2πia(k+½)/x}.
 
@@ -2850,6 +2852,8 @@ Also at a = 1: I(0) and I(1/b) below the axis are the pure powers of Proposition
 **Theorem 38 (proved, for the integral along b·(L\* + iη)).** Let Im x < 0, a ∈ ℂ, −½ < κ̂ < 3⁄2, and w̃P^{2k+1} ≠ 1 for all k ≥ 0 (where this fails, y is a power of q). Then
 
   J(a₁/b; w̃) = b·{ N_Q(1/z₁)·[ r̂₀·μ(a) + C_{w̃}(a₁)·μ(a₁ − ½) + E_{w̃}(a₁) ] + r̂₀·𝒬₀^{c₀}(a) + C_{w̃}(a₁)·𝒬₁(a₁) },  r̂₀ = e^{πic₀²/x + 2πia₁c₀/x}/(Pw̃;P²)∞.
+
+The integral along b·(L\* + iη) is the kernel integral J₀ of v35 (Lemma P58 of v88), so the theorem holds for the continuation, without the restriction "for the integral along the line of §1" (added 2 Dec 2026).
 
 Proof. As for Theorem 37, with these changes.
 
@@ -2960,7 +2964,7 @@ Proof. 1/(R^{−2};R^{−2})_m = (−1)^m R^{m(m+1)}/(R²;R²)_m; (−1/R)^m/(R^
 
   M·V₊(R̃) = ρ₊·V₊(R), ρ₊ = i·c(τ)·(R/R̃)^{1/6};  M·V₋(R̃) = ρ₋·V₋(R), ρ₋ = c(τ)·(R/R̃)^{1/6}.
 
-Below the axis c·c′ = −1, so ρ₊ρ₊′ = +1 and ρ₋ρ₋′ = −1: V₊ spans the (+1)-eigenspace of E = M·M′ and V₋ the (−1)-eigenspace. (The second relation should follow as in the proof of Proposition T, with (1, −i) in place of (1, i); not written out.) Above the axis the multipliers are λ₊ = c·(r̃/r)^{1/6} for μ₊ and λ₋ = i·λ₊ for μ₋ (v41), with c·c′ = +1. So ρ₋ is λ₊ and ρ₊ is λ₋, continued: free above ↔ rigid below.
+Below the axis c·c′ = −1, so ρ₊ρ₊′ = +1 and ρ₋ρ₋′ = −1: V₊ spans the (+1)-eigenspace of E = M·M′ and V₋ the (−1)-eigenspace. (The second relation should follow as in the proof of Proposition T, with (1, −i) in place of (1, i); it is proved in v59, Proposition T′ there.) Above the axis the multipliers are λ₊ = c·(r̃/r)^{1/6} for μ₊ and λ₋ = i·λ₊ for μ₋ (v41), with c·c′ = +1. So ρ₋ is λ₊ and ρ₊ is λ₋, continued: free above ↔ rigid below.
 
 Writing N = n₊V₊(R) + n₋V₋(R) and G = g₊V₊(R) + g₋V₋(R), the continued law splits into
 
@@ -2973,6 +2977,8 @@ Writing N = n₊V₊(R) + n₋V₋(R) and G = g₊V₊(R) + g₋V₋(R), the con
 For s = ε or ε′ let 𝔗_s(R) = −Σ_{n≥0} s_n·R^{−n(n+1)/2}·Σ_{m>n} R^{m²}/(R²;R²)_m; the inner sum is O(R^{(n+1)²}), so the series converges for |R| < 1. t = 𝔗_{ε′}, s₀ = 𝔗_ε:
 
   t = −R − R⁴ + R⁷ + R¹¹ + R¹² + R¹³ + 2R¹⁴ + R¹⁵ + R¹⁶ + R¹⁷ + 2R¹⁸ + …,  s₀ = −R − 2R³ − R⁴ − 2R⁵ − 3R⁷ − 2R⁸ − 4R⁹ − 5R¹¹ − ….
+
+With (I3) of v59: t(R)/(−R;R²)∞ = −Σ_k (−1)ᵏR^{2k²+3k+1}/((R²;R²)ₖ(1 + R^{2k+1})) (added 30 Nov 2026).
 
 **Observation S1 (verified here; proved, given Theorem 45 of v61, whose part (iii) is this statement).** For Im τ < 0: n₋ + ρ₋·n₋′ = t(R), that is N + M·N′ = t(R)·V₋(R). The rigid component of every solution is g₋ = ½·t(R).
 
@@ -3192,7 +3198,7 @@ Proof. M = c₁δ·Π′·M̃·𝐡·σ with Π′ = [0, 1; 1, 0] (the matrix ca
 
 (Both sides are −(c/2)·R^{5/24}·P^{−27/24}·𝔣(u)² divided by Π(R)Π(P).)
 
-**Theorem 43 (proved, given Theorems 20, 37).** Θ₁ = φ·B₁/(−t;t²)∞ and Θ₂ = φ·B₀/(−t;t²)∞: the identities (I1) of v59.
+**Theorem 43 (proved here with Theorems 20, 37 as inputs; proved without them in v76: Theorem 73 there).** Θ₁ = φ·B₁/(−t;t²)∞ and Θ₂ = φ·B₀/(−t;t²)∞: the identities (I1) of v59.
 
 Proof. Put Ξ(t) = Θ₁(t) − φ(t)B₁(t)/Π(t), a power series convergent in |t| < 1. In M₁₂ = −ν·P⁻¹·I(a₁/b) insert Step A and write Θ₁ = φB₁/Π + Ξ, n₀ = A₁/Π (the product formula). By Step C the terms with φ are K·[A₁(P)B₁(R) − (c·φ(P)/φ(R))·A₁(R)B₁(P)] = K·[A₁(P)B₁(R) − i·A₁(R)B₁(P)], which is Step B. So
 
@@ -3205,6 +3211,8 @@ For Θ₂: in M₁₁ = ν·I((a₁ − 1)/b) insert Step A, Θ₁ = φB₁/Π, 
 Checks: both forms of Step A against Theorem 37 as coded in v55, and both forms of Step B against M, §4 line b.
 
 Remark. The argument "g = c·g′ implies g = 0" is the uniqueness argument of Proposition X; here it turns the equality of two proved formulas for one function of τ into an identity of power series in one variable.
+
+(Added 1 Dec 2026.) (I1), that is Theorem 43, has a proof among q-series in v76 (Theorem 73 there): the generating function of the θ-weighted sums over the lattice index is an Appell–Lerch sum that is a theta quotient. Theorems 20 and 37 are no longer needed for it. The same theorem contains (P) and gives both for all indices I ∈ ℤ.
 
 *From `docs/addendum-v61.md`, notation; text unchanged.*
 
@@ -3297,7 +3305,7 @@ The solutions of the continued law G = N + M·G′ are exactly G\*(R) + s(τ)·V
 
 Proof. Lemma P13 of v59: μ(½; τ) = H₀(τ) − i·c·H₀(−1/τ) with H₀ = ½·R^{−1/6}·𝔣(u)²·Ω₀(R) (the definition of Ω₀; (I4) is not used). So R^{1/6}𝔣^{−2}·μ(½; τ) = ½Ω₀(R) − ½ρ₊Ω₀(P); add Theorem 45 (ii). The formula for N follows with Theorem 45 (i) and the two eigen-relations. The last statement is the splitting of v57 §1: the V₋-component of a solution is unique, the V₊-component is determined up to solutions of s = ρ₊s′. ∎
 
-**What S2 says now.** With Theorem 39 (given (L)): Observation S2 of v57, n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ), holds if W\* = W = s₀ + (−t;t²)∞·(¼μ(−t) − A(t)), which is (I4). By Theorem 46, S2 is equivalent to e(R) = ρ₊·e(P) for e = W\* − W; (I4) says e = 0. (The relation e(R) = ρ₊e(P) alone does not force e = 0: ρ₊ρ₊′ = +1, this is the free direction.)
+**What S2 says now.** With Theorem 39 (given (L)): Observation S2 of v57, n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ), holds if W\* = W = s₀ + (−t;t²)∞·(¼μ(−t) − A(t)), which is (I4). By Theorem 46, S2 is equivalent to e(R) = ρ₊·e(P) for e = W\* − W; (I4) says e = 0. (The relation e(R) = ρ₊e(P) alone does not force e = 0: ρ₊ρ₊′ = +1, this is the free direction.) v64 proves (I4) (Theorem 48 there, given three formulas from the literature): W\* = W and G\* = G, the solution of v58 (added 30 Nov 2026).
 
 Checks: §4 line c.
 
@@ -3440,7 +3448,7 @@ and Δ = S[θ]/(Π·(Q;Q)∞).
 
 **Corollary (proved, given (AL) and Andrews' relation).** The function of v58 is an Appell–Lerch sum: ¼μ(−t) − A(t) = 𝔪(−t) = m(1, −t, −1), so Ŷ(u) = R^{−1/8}·𝔪(−R). And W = s₀ + Π·𝔪(−t) = Δ + 2𝔪(t²)/Π² − ¼Π⁶(t²;t²)∞ (the second equality is Theorem 47, proved without the literature).
 
-**What S2 rests on now.** Theorems 20, 37, 38 (own proofs) and five formulas from the literature: (L1), (L3) (the transformation laws of μ, A, B used in Lemma P13), (K5), Andrews' relation, (AL). A way to need fewer (not done): by Theorem 41 of v59 and Theorem 47, S2 is equivalent to one transformation law, with a Mordell integral, for the function 2𝔪(R²)/(−R;R²)²∞ − ¼(−R;R²)⁶∞(R²;R²)∞; this is a statement about the single Lambert series 𝔪 (derivation).
+**What S2 rests on now.** Theorems 20, 37, 38 (own proofs) and five formulas from the literature: (L1), (L3) (the transformation laws of μ, A, B used in Lemma P13), (K5), Andrews' relation, (AL). A way to need fewer (not done): by Theorem 41 of v59 and Theorem 47, S2 is equivalent to one transformation law, with a Mordell integral, for the function 2𝔪(R²)/(−R;R²)²∞ − ¼(−R;R²)⁶∞(R²;R²)∞; this is a statement about the single Lambert series 𝔪 (derivation). Done in v65 (see §7 item 2).
 
 *From `docs/addendum-v65.md`, notation; text unchanged.*
 
@@ -3532,11 +3540,13 @@ This is Lemma P13 of v59 with H₁ in place of H₀; H₀ = H₁ given the liter
 
 The solutions of the continued law G = N + M·G′ are exactly G(R) + s(τ)·V₊(R) with s(τ) = ρ₊(τ)·s(−1/τ).
 
+The law N = G(R) − M·G(P) has a second proof that does not use Theorems 37, 38 or the law of the Mordell integral: Theorem 89 of v88 at y = −q^{1/2} and a = ½, ½ + x, with Theorem 80 and M·V₊(P) = ρ₊·V₊(R) (v88 §4, Corollary 2) (added 2 Dec 2026).
+
 *Proof.* By the Corollary, 𝔣(−1/σ) = 𝔣(σ) (classical) and ρ₊ = i·c·(R/P)^{1/6}: R^{1/6}𝔣^{−2}·μ(½;τ) = ½Ω′(R) − ½ρ₊·Ω′(P). Theorem 45 (ii) of v61 (given Theorems 20, 37, 38): n₊ = R^{1/6}𝔣^{−2}·μ(½;τ) + ½Δ(R) − ½ρ₊·Δ(P). So n₊ = ½[(Ω′ + Δ)(R) − ρ₊·(Ω′ + Δ)(P)], and Ω′ + Δ = W by Theorem 47. The formula for N follows with Theorem 45 (i) and M·V_±(P) = ρ_±·V_±(R), and the last statement as in Theorem 46. ∎
 
 **Relation to the earlier forms.** Given the Lambert series of μ and Andrews' relation, 𝔪(−t) = ¼μ(−t) − A(t) (Theorem 48.1), so G is the G of v58. Given also (K5), (L1), (L3), G = G\* (Theorem 48.4). Theorem 50 itself uses none of these.
 
-**The wording of v57.** There S2 reads n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ), with a second Mordell integral. By Theorem 50 this is equivalent to Theorem 39 of v58 for Ŷ(u) = e^{−πiu/8}·𝔪(−e^{πiu}): Ŷ(u) + c(u)·Ŷ(−1/u) = N₂(u) (proved in v58 given (L); verified here to 30 digits in this form). A remark (proved): N₂(u) = h(¼;u/2)/√2, because cosh(πw/2) = ½(e^{πw/2} + e^{−πw/2}) and h is even in w.
+**The wording of v57.** There S2 reads n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ), with a second Mordell integral. By Theorem 50 this is equivalent to Theorem 39 of v58 for Ŷ(u) = e^{−πiu/8}·𝔪(−e^{πiu}): Ŷ(u) + c(u)·Ŷ(−1/u) = N₂(u) (proved in v58 given (L), and without (L) in v66, Theorem 51; verified here to 30 digits in this form). A remark (proved): N₂(u) = h(¼;u/2)/√2, because cosh(πw/2) = ½(e^{πw/2} + e^{−πw/2}) and h is even in w.
 
 *From `docs/addendum-v66.md`, notation; text unchanged.*
 
@@ -3673,7 +3683,7 @@ Checks: §3 line c.
 
 With q = −R the right side is θ(R) := (−R;R²)⁵∞(R²;R²)∞, and R^{−1/8}·θ(R) = η(u)·𝔣(u)⁵ with the Weber function 𝔣(u) = R^{−1/24}(−R;R²)∞, which is invariant under u → −1/u. So R^{−1/8}θ(R) = c(u)·[the same at −1/u].
 
-Also from McIntosh's paper (his identity (2); exact here to q¹²⁰): μ(q) = U₀(q) − 2U₁(q), so y(q) = ¼U₀(−q) − ½U₁(−q) − A(q). And from a search-result excerpt of Mortenson's arXiv:2209.13472 (not checked here): μ(q) = 4m(−q, q⁴, −1) − J⁴_{2,4}/J³₁ in the Appell–Lerch notation of Hickerson–Mortenson, which is the quarter-period form expected in v57 §5.
+Also from McIntosh's paper (his identity (2); exact here to q¹²⁰): μ(q) = U₀(q) − 2U₁(q), so y(q) = ¼U₀(−q) − ½U₁(−q) − A(q). And from a search-result excerpt of Mortenson's arXiv:2209.13472 (not checked here): μ(q) = 4m(−q, q⁴, −1) − J⁴_{2,4}/J³₁ in the Appell–Lerch notation of Hickerson–Mortenson, which is the quarter-period form expected in v57 §5. By v64 (added 30 Nov 2026): ¼μ(−t) − A(t) = m(1, −t, −1) = [1 + 4Σ_{n≥1} q^{n(n+1)/2}/(1 + qⁿ)]/(4(−q;q)²∞(q;q)∞) at q = −t.
 
 ---
 
@@ -3695,7 +3705,9 @@ Proof. (I) is (L) with √(π/(16α)) = ¼c(u) and Lemma P11 (iii). (II): write 
 
 (I) plus (II) says m + a = c·(m + a)′, in agreement with §1: m + a = ¼R^{−1/8}θ(R).
 
-**Remark (the freedom; derivation).** Among the combinations 4λ·m + ν·a = R^{−1/8}[λ·μ(−R) + ν·A(R)] the solution is unique: by (I) and (II) the left side of (III) for such a combination is (4λ + ν)·(m + a) + (2λ − ν/2)·N₂; as u → i∞, m + a grows like |R|^{−1/8} and N₂ → 0, so the two functions are independent, and the law forces 4λ + ν = 0, 2λ − ν/2 = 1, that is λ = ¼, ν = −1. Among all holomorphic functions it is not unique: with the Weber functions 𝔣₁, 𝔣₂, which u → −1/u exchanges, h = R^{−1/8}θ(R)·(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ = R^{−1/8}θ(R)·[(R;R²)⁸∞ − 16R(−R²;R²)⁸∞]/(−R;R²)⁸∞ has an expansion R^{−1/8}·(power series in R) and satisfies the homogeneous law h + c·h′ = 0 (also checked numerically, §3 line g). So "the" Y is a choice; ¼μ(−R) − A(R) is the choice that the classical functions make.
+Part (III) is proved without (L) in v66 (Theorem 51 there), for Ŷ written with the Lambert series: Ŷ(u) = R^{−1/8}·𝔪(−R), 𝔪(q) = m(1, q, −1). Parts (I), (II) still rest on (L) (added 30 Nov 2026).
+
+**Remark (the freedom; derivation).** Among the combinations 4λ·m + ν·a = R^{−1/8}[λ·μ(−R) + ν·A(R)] the solution is unique: by (I) and (II) the left side of (III) for such a combination is (4λ + ν)·(m + a) + (2λ − ν/2)·N₂; as u → i∞, m + a grows like |R|^{−1/8} and N₂ → 0, so the two functions are independent, and the law forces 4λ + ν = 0, 2λ − ν/2 = 1, that is λ = ¼, ν = −1. Among all holomorphic functions it is not unique: with the Weber functions 𝔣₁, 𝔣₂, which u → −1/u exchanges, h = R^{−1/8}θ(R)·(𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ = R^{−1/8}θ(R)·[(R;R²)⁸∞ − 16R(−R²;R²)⁸∞]/(−R;R²)⁸∞ has an expansion R^{−1/8}·(power series in R) and satisfies the homogeneous law h + c·h′ = 0 (also checked numerically, §3 line g). So "the" Y is a choice; ¼μ(−R) − A(R) is the choice that the classical functions make. v67 singles it out by growth (Theorem 54 there; see §4 item 1).
 
 **Corollary H (the other side; proved, given Theorem 39 and Proposition P7 of v53).** In the continued law Ĝ(u) + c(u)·Ĝ(−1/u) = N₂(u), the solutions above the axis are Ŷ plus solutions of the homogeneous law, and below the axis the only solution is
 
@@ -3705,7 +3717,7 @@ Proof. Proposition P7 with h = g₂, ρ = −1, k = k₂ (its hypothesis is g₂
 
 Check: §3 line f. In the form of the tables of v53 and v54: y(q) ↦ Σ ε_n Q^{n(n+1)/2}; the prefactors q^{−1/8} and Q^{1/8} agree.
 
-**Consequence for the sign twist (derivation, given S1, S2 of v57).** In v57 §3 the free component of a solution is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y(τ)], and R^{1/8}·Y(τ) = y(R). So G of item 3 of the summary solves G = N + M·G′; and since M·V₊(R̃) = ρ₊V₊(R), M·V₋(R̃) = ρ₋V₋(R), the law read backwards is N = G(R) − M·G(R̃): the V₊-component of N is ½[W(R) − ρ₊·W(R̃)] with W = s₀ + (−R;R²)∞·y, and the V₋-component is ½[t(R) − ρ₋·t(R̃)].
+**Consequence for the sign twist (derivation, given S1, S2 of v57).** In v57 §3 the free component of a solution is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y(τ)], and R^{1/8}·Y(τ) = y(R). So G of item 3 of the summary solves G = N + M·G′; and since M·V₊(R̃) = ρ₊V₊(R), M·V₋(R̃) = ρ₋V₋(R), the law read backwards is N = G(R) − M·G(R̃): the V₊-component of N is ½[W(R) − ρ₊·W(R̃)] with W = s₀ + (−R;R²)∞·y, and the V₋-component is ½[t(R) − ρ₋·t(R̃)]. v65 proves this solution G without the literature (Theorem 50 there; W written with the Lambert series 𝔪(−R) = m(1, −R, −1), which equals ¼μ(−R) − A(R) given the Lambert series of μ and Andrews' relation). Theorem 39 here (given (L)) is not reproved there (added 30 Nov 2026).
 
 Check: §3 line e.
 
@@ -3769,7 +3781,7 @@ The second statement of the Proposition is [K, (2.7)]. A second route to (B), no
 
 **Relations (verified to q³⁰⁰).** U₀ − 2U₁ = μ (McIntosh; from memory) and U₀ + 2U₁ = e₂⁸/(e₁³e₄⁴); so μ = 2U₀ − e₂⁸/(e₁³e₄⁴). The last relation is also the difference of the Appell–Lerch forms of μ and U₀ below (literature (as read)).
 
-**(I4″) (verified to t³⁰⁰; not proved).** s₀ − Δ = 2·U₀(t²)/Π² − Π·U₀(−t) − e₁²e₄¹⁰/(e₂⁷e₈⁴).
+**(I4″) (verified to t³⁰⁰ here; proved in v64, given the Lambert series of μ).** s₀ − Δ = 2·U₀(t²)/Π² − Π·U₀(−t) − e₁²e₄¹⁰/(e₂⁷e₈⁴). Proved in v64, given the Lambert series of μ (see §5 item 1).
 
 *Equivalence with (I4′), given the relation for μ.* At q = t² the theta term of μ is e₄⁸/(e₂³e₈⁴). At q = −t, with (−t;−t)∞ = e₂³/(e₁e₄), it is e₁³e₄³/(e₂·e₄⁴) = e₁³/(e₂e₄). So ½Π·[theta term of μ(−t)] = ½·e₁²e₂/e₄², and this equals ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² = ½(e₂⁵/e₄⁴)(e₁²e₄²/e₂⁴). The two cancel in (I4′), and the term left is −e₄⁸/(e₂³e₈⁴Π²) = −e₁²e₄¹⁰/(e₂⁷e₈⁴). ∎
 
@@ -4383,7 +4395,7 @@ and G₀ = 0. Since (−Q;Q)_{n−1}/(Q²;Q²)_n = 1/((Q;Q)_n(1 + Qⁿ)), (Q;Q²
 
 on an open set of x. Both sides are Q^{−1/8} times power series in Q, so this is an identity of power series. ∎
 
-*Remark.* Given ν₀Υ₁ − ν₁Υ₀ = (Q;Q)∞, Lemma P37 and h_eh′_e + h_oh′_o = 1, the two identities of Proposition U are equivalent to each other. They are exact to Q²⁴⁰ (§5 line a). I did not find a proof that stays among q-series; the same was the case for (I1) in v60.
+*Remark.* Given ν₀Υ₁ − ν₁Υ₀ = (Q;Q)∞, Lemma P37 and h_eh′_e + h_oh′_o = 1, the two identities of Proposition U are equivalent to each other. They are exact to Q²⁴⁰ (§5 line a). I did not find a proof here that stays among q-series; the same was the case for (I1) in v60. v76 gives one (Theorem 72 there; Υ_i in closed form for all i ∈ ℤ), without Theorems 20, 37 and Proposition Q.
 
 ---
 
@@ -4391,7 +4403,7 @@ on an open set of x. Both sides are Q^{−1/8} times power series in Q, so this 
 
 Write 𝒩 = n₊U₊ + n₋U₋. For a vector v, the components are v₊ = (v₁U₋₂ − v₂U₋₁)/Q and v₋ = (U₊₁v₂ − U₊₂v₁)/Q.
 
-**Theorem 65 (the rigid half; proved, given Theorems 20, 37 and Proposition Q).**
+**Theorem 65 (the rigid half; proved, given Theorems 20, 37 and Proposition Q; with Theorems 72 and 73 of v76 it rests on Theorem 37 alone).** With Theorems 72 and 73 of v76 (Theorem 73 is Theorem 43 of v60 without the integrals), Theorem 65 rests on Theorem 37 alone.
 
   n₋ = Y − ½κ₋·𝔱(−P),  n₊ = ½Q^{1/8}(Q;Q²)²∞·μ(½) − ½κ₊·Δ(−P) + 𝒮/(Q²;Q²)∞.
 
@@ -4484,8 +4496,8 @@ by Theorem 66. Finally ℳ·G(−P) = ½𝔱(−P)·κ₋U₋ + ½W(−P)·κ₊
 
 1. **Status of v72.** Observations E and S3 and Proposition L are theorems; Theorem 63 (a), (b) hold given Theorems 20, 37 and Proposition Q, (c) given also Lemma P28 and Theorem 53 of v67. Remark 1 of v72 §3 (periodicity): Ψ(x + 1) = Ψ(x) is now a consequence of Theorem 67. The proof here does not go through Theorem 63 (b); it gives (a) directly.
 2. **Two forms of each component.** Y = −𝔨 + ½(−Q;Q)∞ (tails) = (−Q;Q)∞(½ + Λ) (Lambert denominators). X = 𝔰 + (−Q;Q)∞·m(1, Q², Q) (tails; Appell–Lerch sum in the base Q²) = 𝒮/(Q²;Q²)∞ + ½(Q;Q²)²∞[m(1, Q, −1) − φ_ev/(4(Q;Q)³∞)] (θ-weighted Lambert sum; Appell–Lerch sum in the base Q). The pair (𝔱, W) at −P has the same two forms (Theorems 42, 47). So the law at the cusp 1 pairs 𝔱 with Y and W with X, form by form.
-3. **What is used from the integrals.** Theorem 37 gives the decomposition of Lemma P41; Theorem 20 with Proposition Q gives Theorem 64 and Proposition U. Theorem 37 is proved for the integrals along the line b·L\* of v55 §1; that this is the continuation used here is the turning of the line, as in v55.
-4. **The mock part of X** is ½(Q;Q²)²∞·𝔪(Q), with 𝔪(Q) = m(1, Q, −1) the function ¼μ(Q) − A(−Q) of v64 (given the literature named there). 𝒮 has no such description yet; like Δ it is a sum over the residues of a Nahm-type sum with partial theta weights.
+3. **What is used from the integrals.** Theorem 37 gives the decomposition of Lemma P41; Theorem 20 with Proposition Q gives Theorem 64 and Proposition U. Theorem 37 is proved for the integrals along the line b·L\* of v55 §1; that this is the continuation used here is the turning of the line, as in v55. The second statement of Theorem 67, 𝒩 + ℳ·G(−P) = X·U₊ + Y·U₋, has a second proof that does not use Theorem 37 or the law of the Mordell integral: Theorem 89 of v88 at y = −q and a = ½, ½ + x, with Theorems 64, 66, 76 (d), 77, 80 (v88 §4, Corollary 1) (added 2 Dec 2026).
+4. **The mock part of X** is ½(Q;Q²)²∞·𝔪(Q), with 𝔪(Q) = m(1, Q, −1) the function ¼μ(Q) − A(−Q) of v64 (given the literature named there). 𝒮 has no such description yet; like Δ it is a sum over the residues of a Nahm-type sum with partial theta weights. A reading of Theorem 66 is in v77 (Theorem 75 there): the sums Ψ_i with the signed weights have the generating function E(z)·m(1, q, −z), a mock constant 𝔪 minus an elliptic function, and Theorem 66 says that X belongs to the same generating function with 𝔪 replaced by φ_ev/(4(Q;Q)³∞).
 
 *From `docs/addendum-v76.md`, notation; text unchanged.*
 
@@ -4615,7 +4627,7 @@ Compare the coefficients of z^I in the annulus. ∎
 
      Σ_i zⁱq^{i(i−1)/2}·(ν_i, Υ_i, Ψ_i) = (q/z;q)∞·j(−z; q)·(1, m(−1, q, −z), m(1, q, −z)),
 
-   the first for z ≠ 0, the other two for |q| < |z| < 1. The sum with x = 1 has no reflection that forces zeros, its poles at z = −q^{−r} are not cancelled, and the two Laurent expansions on the two sides of a pole differ: that is the source term L(Ψ)_i = −2(−1)ⁱq^{−i(i+1)/2}(−q;q)∞ of Lemma P38 (i), which holds for all i ∈ ℤ. Checked numerically (§4 line c). Theorem 66 and Lemma P39 of v73 should follow from this generating function by known properties of m(1, q, z); not done.
+   the first for z ≠ 0, the other two for |q| < |z| < 1. The sum with x = 1 has no reflection that forces zeros, its poles at z = −q^{−r} are not cancelled, and the two Laurent expansions on the two sides of a pole differ: that is the source term L(Ψ)_i = −2(−1)ⁱq^{−i(i+1)/2}(−q;q)∞ of Lemma P38 (i), which holds for all i ∈ ℤ. Checked numerically (§4 line c). Theorem 66 and Lemma P39 of v73 should follow from this generating function by known properties of m(1, q, z); not done here. v77 gives m(1, q, −z) = 𝔪(q) − [J₁³/(4ψ²)]·j(z;q)²/j(−z;q)² (Theorem 74 there), and the canonical other side of ψ₁\*, ψ₀\* has the generating function with the modular constant φ_ev/(4J₁³) in place of 𝔪 (Theorem 75 there, given Theorem 66 of v73). Theorem 66 and Lemma P39 are not rederived there.
 
 *From `docs/addendum-v72.md`, §4; text unchanged.*
 
@@ -4625,9 +4637,9 @@ Compare the coefficients of z^I in the annulus. ∎
 
   q^{−1/8}·𝔪(q) + (−iτ)^{−1/2}·X^{−1/4}·𝔐(X) = ½·∫_ℝ e^{πiτy²}/cosh(πy) dy.
 
-It is Zwegers' transformation of μ(u, v; τ) under τ → −1/τ at u = v = ½ (Remark 2). Verified at τ = 0.2 + 0.9i, −0.3 + 0.6i, 0.35i to 2·10⁻²³. A proof by the method of v66 (two shift relations for an integral, two Appell-type sums) was not written. It is a different law from Theorem 51 of v66, which is the law of 𝔪(−R) under the theta group.
+It is Zwegers' transformation of μ(u, v; τ) under τ → −1/τ at u = v = ½ (Remark 2). Verified at τ = 0.2 + 0.9i, −0.3 + 0.6i, 0.35i to 2·10⁻²³. A proof by the method of v66 (two shift relations for an integral, two Appell-type sums) was not written here. It is the first form of Theorem 49 of v65, because 𝔐(X) = m(1, X², X) (v73). It is a different law from Theorem 51 of v66, which is the law of 𝔪(−R) under the theta group.
 
-**Theorem 63 (proved, given Observations S3 and E; (b) also given Proposition L; (c) also given Lemma P28 and Theorem 53 of v67).** Let Im x < 0 and 𝒩 = n₊·U₊ + n₋·U₋.
+**Theorem 63 (proved, given Observations S3 and E, which are Theorems 67 and 64 of v73; (b) also given Proposition L; (c) also given Lemma P28 and Theorem 53 of v67).** Since v73 proves S3 and E (Theorems 67 and 64 there) and Proposition L, Theorem 63 holds given Theorems 20, 37 and Proposition Q of v30 ((c) also Lemma P28 and Theorem 53 of v67). Let Im x < 0 and 𝒩 = n₊·U₊ + n₋·U₋.
 
 - (a) X(Q) = n₊(x) + ½κ₊(x)·W(−P) and Y(Q) = n₋(x) + ½κ₋(x)·𝔱(−P).
 - (b) n₊(x) = 𝔰(Q) − ½κ₊(x)·s₀(−P) − ¼κ₊(x)·P^{1/8}(P;P²)∞·∫_ℝ e^{πiy²/(2x)}/cosh(πy) dy.
@@ -4642,7 +4654,7 @@ It is Zwegers' transformation of μ(u, v; τ) under τ → −1/τ at u = v = ½
 *Remarks.*
 
 1. **(b) is S2 at the cusp 1.** Theorem 52 of v66 writes the free component of the pair's own kernel integrals as ½s₀(R) − ½ρ₊s₀(P) plus a multiple of a Mordell integral. (b) is the same statement for the kernel integrals of ψ₁\*, ψ₀\*: a sum of tails in each of the two variables and a Mordell integral, with no mock theta function.
-2. **Where the growth of W at R = −1 is.** By (a), W(−P) = (2/κ₊)·(X − n₊) with 2/κ₊ = −2(ix)^{1/2}Q^{−5/24}P^{1/6}. On the radius, x = −iπ/ε, Theorem 62 (a) of v71 gives |n₊ − X| = ½|κ₊|·W between c·ε^{κ}·Q^{11/60} and C·ε^{−κ}·Q^{11/60}, and X = O(Q). So n₊ decays like Q^{11/60} up to powers of ε, and the quotient W·e^{−π²/(20ε)} is a function of ε with the expansion 1 − 0.350ε + … times the constant (numerics of §5), not a series in Q. An expansion of n₊ by steepest descent would give the constant √2ϕ/5^{1/4} of v71 (ϕ = (√5 − 1)/2) and this series; not done.
+2. **Where the growth of W at R = −1 is.** By (a), W(−P) = (2/κ₊)·(X − n₊) with 2/κ₊ = −2(ix)^{1/2}Q^{−5/24}P^{1/6}. On the radius, x = −iπ/ε, Theorem 62 (a) of v71 gives |n₊ − X| = ½|κ₊|·W between c·ε^{κ}·Q^{11/60} and C·ε^{−κ}·Q^{11/60}, and X = O(Q). So n₊ decays like Q^{11/60} up to powers of ε, and the quotient W·e^{−π²/(20ε)} is a function of ε with the expansion 1 − 0.350ε + … times the constant (numerics of §5), not a series in Q. An expansion of n₊ by steepest descent would give the constant √2ϕ/5^{1/4} of v71 (ϕ = (√5 − 1)/2) and this series; not done here (treated in v74, see open item 3).
 3. **(c) against Theorem 54.** Theorem 54 of v67 selects W by its growth at R = −1 among all E. Here the condition is on the other side of the law: regularity of X at Q = 0 leaves the constants E, and X(0) = 0 removes them. A constant E ≠ 0 changes W by a multiple of s^h, which grows like Q^{−5/24} at this cusp, but changes X only by the power series E·σ^h.
 
 *From `docs/addendum-v74.md`, notation; text unchanged.*
@@ -4708,7 +4720,7 @@ and the two corrections of the Corollary are exponentially small. ∎
 
   a₁ = 97/120 − 17√5/40,  a₂ = 57863/14400 − 1693√5/960,  a₃ = 39053069/1296000 − 972059√5/72000.
 
-Not written out here: the uniformity of the Euler–Maclaurin expansion in u and the remainder estimates of the Laplace expansion beyond the first order. Both are written out in `addendum-v130.md` (Lemma P106 and §2 there).
+Not written out here: the uniformity of the Euler–Maclaurin expansion in u and the remainder estimates of the Laplace expansion beyond the first order. Both are written out in `addendum-v130.md` (Lemma P106 and §2 there; updated 4 Dec 2026): the Euler–Maclaurin expansion of the product with a remainder that is uniform on ℝ, and the Laplace expansion with remainder.
 
 Checks (§3 line d): with T(ε) = W(−e^{−ε})·e^{−π²/(20ε)}/C₀ and S_K the partial sums, T − S_K is smaller than b_{K+1}ε^{K+1} in absolute value and has its sign, for K = 0, 1, 2, 4, 6, 10 at ε = 0.4, …, 0.0125; at ε = 0.05 the partial sum S₃₉ agrees with T to 4·10⁻²⁸.
 
@@ -4803,7 +4815,7 @@ Im x < 0. The pair's law and its solutions below the axis are those of 11.5, 11.
 
 *Remarks.*
 
-1. **Above and below.** Above the axis the bilateral vector is ½θ₄(q)·(R₁(q), −R₀(q)/q): one fixed theta function times Nahm sums. Below it is (E − Ě)(Z)·σ^h(Q)·(−Q;Q)∞·(R₀(Q), −Q·R₁(Q)), with σ^h(Q)(−Q;Q)∞ = −¼ψ(Q)[(−Q^{1/2};Q)⁸∞ + (Q^{1/2};Q)⁸∞]/(−Q;Q)³∞: a form of weight ½ times an arbitrary entire function of the Hauptmodul Z, times the same Nahm sums with the two indices exchanged. No choice of E − Ě is "the continuation" of θ₄: θ₄ has the unit circle as natural boundary, and the law does not prefer one. The value 0 is the one that the canonical solution gives, and the one that holds at z = 1.
+1. **Above and below.** Above the axis the bilateral vector is ½θ₄(q)·(R₁(q), −R₀(q)/q): one fixed theta function times Nahm sums. Below it is (E − Ě)(Z)·σ^h(Q)·(−Q;Q)∞·(R₀(Q), −Q·R₁(Q)), with σ^h(Q)(−Q;Q)∞ = −¼ψ(Q)[(−Q^{1/2};Q)⁸∞ + (Q^{1/2};Q)⁸∞]/(−Q;Q)³∞: a form of weight ½ times an arbitrary entire function of the Hauptmodul Z, times the same Nahm sums with the two indices exchanged. No choice of E − Ě is "the continuation" of θ₄: θ₄ has the unit circle as natural boundary, and the law does not prefer one. The value 0 is the one that the canonical solution gives, and the one that holds at z = 1. In v77 (Theorem 75 and its corollary) the freedom E(Z) of Theorem 71 is the constant of the theta quotient in z whose Laurent coefficients at z⁰, z¹ are the two series of (d).
 2. **The sum of tails alone is not a candidate (proved).** Lemma P36 of v72 obtained X·U₊ + Y·U₋ as the termwise image at 1/q of the single sum of Theorem 32, with the two divergent theta sums replaced by 𝔐 and ½. One may ask whether the other half is the same image without these two replacements, that is, ±(𝔰·U₊ − 𝔨·U₋), a sum of tails alone. It is not: the U₋-component would be ∓𝔨 = ±(−Q;Q)∞Λ, and by (b) it must be Y = (−Q;Q)∞(½ + Λ); Λ = O(Q²), so neither sign fits. The term ½(−Q;Q)∞ of the rigid component is forced by the law, for both halves.
 3. **Integrality.** 2Y = (−Q;Q)∞(1 + 2Λ) has integer coefficients (Lemma P39; proved), and X has integer coefficients as far as computed (v72 §3). The series ψ₁\*, f₁\* have integer coefficients; below the axis f₁\* goes to the integer series 2Ψ₁ (as far as computed) and ψ₁\* to half of it.
 4. **The classical points.** At z = 1, q (v52, v53): ψ₀ ↦ −½A(Q²), f₀ ↦ A(Q²), ψ₁ ↦ −½Q·B(Q²), f₁ ↦ Q·B(Q²), with the false theta functions A, B of the Poincaré sphere. There the bilateral sums are modular forms, the law has one solution, and "the other half goes to −2z times the first half" is a theorem without a choice. (d) is the same relation for the sign twist.
@@ -4868,10 +4880,10 @@ with Λ₀ = ½G + Σ_{k≥1} Q^{k(k+1)/2}(ρ_{−k} + ρ_k)/(1 + Qᵏ) and Λ�
 
 *Remarks.*
 
-1. **The freedom.** By Theorem 71 the candidates are (X + E(Z)σ^h)·U₊ + Y·U₋. Adding E(Z)σ^h·U₊ = E(Z)σ^h·(−Q;Q)∞·(ν₀, −Qν₁) replaces Ψ̂_i by Ψ̂_i − 2(−Q;Q)²∞·E(Z)σ^h·ν_i, that is ĉ by ĉ − 2(−Q;Q)²∞·E(Z)·σ^h(Q) in (b). So the set of other sides is: one elliptic function with a double pole, plus a constant that the law leaves free; the solution of slowest growth has the mean of the elliptic function at ±q^{1/2} as its constant. These are the two points where the generating function of the rigid solution Υ vanishes (Lemma P45 of v76). The lattice sums Ψ_i themselves have the mock constant 𝔪.
+1. **The freedom.** By Theorem 71 the candidates are (X + E(Z)σ^h)·U₊ + Y·U₋. Adding E(Z)σ^h·U₊ = E(Z)σ^h·(−Q;Q)∞·(ν₀, −Qν₁) replaces Ψ̂_i by Ψ̂_i − 2(−Q;Q)²∞·E(Z)σ^h·ν_i, that is ĉ by ĉ − 2(−Q;Q)²∞·E(Z)·σ^h(Q) in (b). So the set of other sides is: one elliptic function with a double pole, plus a constant that the law leaves free; the solution of slowest growth has the mean of the elliptic function at ±q^{1/2} as its constant. By v78, 2(−Q;Q)²∞σ^h = −4ĉ, so the constants of the candidates are ĉ·(1 + 4E(Z)) (Proposition V there). These are the two points where the generating function of the rigid solution Υ vanishes (Lemma P45 of v76). The lattice sums Ψ_i themselves have the mock constant 𝔪.
 2. **What Theorem 66 says in this picture.** Its right side X − 𝒮/(Q²;Q²)∞ = ½(Q;Q²)²∞[𝔪 − ĉ] is the difference between the mock constant and the modular one. Theorem 66 is used in (a); it is not reproved here. A proof in this picture would need the generating function of the sums of tails that define X and Y in v72.
 3. **Integrality.** 2Ψ₁° and 2Ψ₀°/Q have integer coefficients to Q⁴⁰ (§3 line a), although the formula has the denominators 4J₁³ and 2ψ and the terms 1/(1 + Qᵏ). Round 8 of the stress test found the same to Q³⁰ from the series of v72.
-4. **The other indices.** Ψ̂_i is defined for all i. The index is the step a → a + x of the kernel integrals, that is z → zq in F(z). Whether Ψ̂_i is the other side of F at the points −qⁱ was not examined.
+4. **The other indices.** Ψ̂_i is defined for all i. The index is the step a → a + x of the kernel integrals, that is z → zq in F(z). Whether Ψ̂_i is the other side of F at the points −qⁱ was not examined here. v78 takes this up: the sequence Ψ̂_i continues the two functions to the whole lattice as a solution of the image of the functional equation of F.
 
 *From `docs/addendum-v78.md`, notation; text unchanged.*
 
@@ -4918,7 +4930,7 @@ If β ≠ 0 the term (−1)^Iβ is not a function of 1/z_{−I} = −Q^I with an
 
      Σ_i Q^{i²/2}Ψ\*_i / Σ_i Q^{i²/2}ν_i + Σ_i (−1)ⁱQ^{i²/2}Ψ\*_i / Σ_i (−1)ⁱQ^{i²/2}ν_i = 0.
 
-   In terms of G: Σ_i Q^{i²/2}Ψ\*_{−i} is a multiple of Σ_i (−1)ⁱQ^{i/2}·G_i, a sum of the values G(z_i) against z^{1/2} over the lattice, which converges because of the two expansions (G → 1 and z·G → −½). So the canonical solution is singled out by a symmetric condition at the middle exponent ½. I do not have a reason for this condition other than Theorem 66.
+   In terms of G: Σ_i Q^{i²/2}Ψ\*_{−i} is a multiple of Σ_i (−1)ⁱQ^{i/2}·G_i, a sum of the values G(z_i) against z^{1/2} over the lattice, which converges because of the two expansions (G → 1 and z·G → −½). So the canonical solution is singled out by a symmetric condition at the middle exponent ½. I do not have a reason for this condition other than Theorem 66. In v79 this condition is the mean of the q-Borel sums of the divergent series of the other half in the directions ±Q^{1/2} (Theorem 77 there); why the integrals give it is still Theorem 66.
 
 ---
 
@@ -4930,7 +4942,7 @@ If β ≠ 0 the term (−1)^Iβ is not a function of 1/z_{−I} = −Q^I with an
 
 *Remarks.*
 
-1. **The product candidate.** For E ≡ −¼ the generating function is −(q/z;q)∞·J₁³·j(z; q)²/(4ψ²·j(−z; q)), a quotient of products without an added constant. Its coefficients are −((−1)ⁱ/(2ψ))·Λ_i (Theorem 74 (d)): the Lambert series in the Rogers–Ramanujan sums alone. It belongs to the solution W − ¼s^h, for which X − ¼σ^h has the constant term ⅛. So Theorem 75 (c) is the sum of a candidate and of ĉ times the free homogeneous solution ν.
+1. **The product candidate.** For E ≡ −¼ the generating function is −(q/z;q)∞·J₁³·j(z; q)²/(4ψ²·j(−z; q)), a quotient of products without an added constant. Its coefficients are −((−1)ⁱ/(2ψ))·Λ_i (Theorem 74 (d)): the Lambert series in the Rogers–Ramanujan sums alone. It belongs to the solution W − ¼s^h, for which X − ¼σ^h has the constant term ⅛. So Theorem 75 (c) is the sum of a candidate and of ĉ times the free homogeneous solution ν. In v79 this product candidate is the q-Borel sum in the direction −1.
 2. **What selects E = 0.** Within the family ĉ·(1 + 4E(Z)): a non-constant E has a pole at Q = 0; among constants, E = 0 is the one for which the other side of f₁\* vanishes at Q = 0. Whether the family is all there is, is Theorem 53 of v67 (given the integrals). A selection inside q-series would need a second condition on the solutions of (R) that sees terms beyond all orders, as the condition of Remark 3 of §1 does.
 
 *From `docs/addendum-v79.md`, notation; text unchanged.*
@@ -5074,13 +5086,13 @@ The values. T_B(1) = 0, so ε(−1) = ⅛Π⁶J. T_B(t) = j(t)/j(−t) = (a/b)²
 
 (Check: §4 line 4.)
 
-**What is missing at general z.** Observation D2 of v81 for general a is not proved. Three things are needed.
+**What is missing at general z.** Observation D2 of v81 for general a is not proved here. Three things are needed for the route sketched below.
 
 1. *The relations of the integrals.* That c_aJ(a/b) and the row (−c_aI((a−1)/b), c_aP⁻¹T·I(a/b)) transform under a → a + x and under a → a + 1 as the functional equations of the two sides require, below the axis. With them both sides of D2 are meromorphic solutions in z of the equation (E_{Q,1}), and the statement at one lattice extends to all lattice points (Observation L1 of v80 for the lattice of Theorem 81).
-2. *An identity of sums with Appell–Lerch weights.* By Theorem 79 (b) both f_μ(z) and g_ν(−T), g_ν(−T/P²) are sums Σ_j (weights)·m(·); Theorem 37 of v55 writes J and I as series in Q times series in P plus the Mordell integrals μ(a), μ(a − ½). D2 would follow from the law of m(x, q, z) under τ → −1/τ (Zwegers), whose remainder is a Mordell integral, if the remainders for the directions in question are exactly μ(a) and μ(a − ½). The shift ½ is where I expect the points of order two to come from.
+2. *An identity of sums with Appell–Lerch weights.* By Theorem 79 (b) both f_μ(z) and g_ν(−T), g_ν(−T/P²) are sums Σ_j (weights)·m(·); Theorem 37 of v55 writes J and I as series in Q times series in P plus the Mordell integrals μ(a), μ(a − ½). D2 would follow from the law of m(x, q, z) under τ → −1/τ (Zwegers), whose remainder is a Mordell integral, if the remainders for the directions in question are exactly μ(a) and μ(a − ½). (The points of order two are not special for the duality: v84 proves it for every direction, Theorem 83 there.)
 3. *The bookkeeping* of the theta quotients, as in Theorems 65 to 67 of v73, now with z and T free.
 
-I did not start this computation.
+I did not start this computation. D2 at general z is proved in v83 (Theorem 82 there) by a different route: the difference equations of the integrals (Proposition Q (i) of v30), Lemma U0 of v31 and Theorem 81, with the observation that the three differences are equal and have disjoint poles.
 
 *From `docs/addendum-v83.md`, notation; text unchanged.*
 
@@ -5135,7 +5147,7 @@ e_Q is invariant under z → Qz and e_P under w → Bw; each has simple poles at
 
 (Check: §3 line 4.)
 
-**Theorem 82 (proved, given Theorems 64, 66, 67).** As in §0.
+**Theorem 82 (proved, given Theorems 64, 66, 67; by Theorem 89 of v88 it does not need Theorems 66, 67).** As in §0.
 
 *Proof.* Let D_k(a) = f_{μ_k}(z) − Φ[g_{ν_k}](a). By Theorems 77 (a), 78 and Lemma P49 (c), D_k has period 1 in a and, as a function of z, solves (E_{Q,1}) without the 1. Its poles are at most simple and lie where −μ_kz ∈ Q^ℤ or ν_kT ∈ B^ℤ. With μ = e^{2πiu} and ν = e^{2πiv} these conditions are a ≡ ½ − u and a ≡ ½ − v·x modulo ℤ + xℤ; for the three pairs u ≡ v·x (u = −x/2, ½ − x/2, ½ and v = −½, 1/(2x) − ½, 1/(2x)). So the poles of D_k lie on the single set S_k = {z ∈ −μ_k⁻¹Q^ℤ}, and S₁, S₂, S₃ are pairwise disjoint.
 
@@ -5149,7 +5161,7 @@ with e_P, e_Q for the directions (ν_k, ν_l) and (μ_k, μ_l). As functions of 
 
 *Remarks.*
 
-1. **What the proof rests on.** The integrals enter three times: through their difference equations (Proposition Q (i)), through Theorem 64 at the two points a = ½, ½ + x (in Lemma P50), and through Theorem 81 at the same two points, which rests on Theorems 66, 67. Everything else is the theory of the two equations: their Borel sums, their flat solutions and Lemma U0.
+1. **What the proof rests on.** The integrals enter three times: through their difference equations (Proposition Q (i)), through Theorem 64 at the two points a = ½, ½ + x (in Lemma P50), and through Theorem 81 at the same two points, which rests on Theorems 66, 67. Everything else is the theory of the two equations: their Borel sums, their flat solutions and Lemma U0. v88 proves the statement for every member of the family (Theorem 89 there) by a proof that does not use the lattice points: the constant λ of the step "the differences" is fixed by the fact that the inhomogeneous equation has no solution without poles (Lemma U0 with a constant on the right), not by Theorem 81. So Theorem 82 does not need Theorems 66, 67, 81; of the three inputs named here only the first two remain (added 2 Dec 2026).
 2. **The other side of F(z) for general z.** This open item of v55, v72–v80 is now settled in the following sense: F° is a meromorphic function of z that solves the functional equation of F at 1/q, has the divergent series of F and of the other half as expansions (on the lattice of Theorem 76), equals the functions of v72 at z = −1, −q, and satisfies the formula of Theorem Z for all z with the corresponding function U° of the pair. U° at the two lattice points is the solution of slowest growth of v67 (Theorem 80).
 3. **General directions.** For directions (μ, ν), (μ′, ν′) with u ≡ v·x the same argument gives D′ − D = (λ − 1)(f_μ − f_μ′) with a constant λ. Here λ = 1 as well: for corresponding directions the identity of Theorem 81 holds, so the duality holds for every direction (Theorem 83 of v84, where this is carried out). The control of v81 that seemed to speak against it used the inverse direction, which does not satisfy u ≡ v·x.
 
@@ -5195,7 +5207,7 @@ Consequences: (i) S_B(ν) − S_B(ν′) = [℘(β) − ℘(β′)]/(2πi)², wh
 
 #### [v84 §2] The duality in every direction
 
-**Theorem 83 (proved, given Theorems 64, 66, 67 of v73; these are given Theorems 20, 37 and Proposition Q).** As in §0 item 2.
+**Theorem 83 (proved, given Theorems 64, 66, 67 of v73; these are given Theorems 20, 37 and Proposition Q; it is also the case y = −q of Theorem 89 of v88, which does not need Theorems 66, 67).** As in §0 item 2. Theorem 83 is the case y = −q of Theorem 89 of v88, which holds for every member with Im(c₀ + x/2)/Im x > −½ and is proved without lattice points; so Theorem 83 no longer needs Theorems 66, 67, 81 (added 2 Dec 2026).
 
 *Proof.* *The two lattice points.* At a = ½ and a = ½ + x the proof of Theorem 81 reduces the claim, for any pair of directions, to ε(ν)·κ₊ = ½(Q;Q²)²∞·[ĉ − c_Q·T_Q(−μ)²]: the reduction uses Theorems 64, 66, 67, 76, 77, 80 and no property of the directions. By the Remark of §1 this identity holds for ν = e^{2πiα/x}, μ = e^{2πiα}.
 
@@ -5303,7 +5315,7 @@ Let L_R·y = y(a) − (z/Q)·y(a + x) − R·(z/Q²)·y(a + 2x). The equation of
 - (b) j₀(a + 1) + i₀(a + 1) = j₀(a),  −T·i₀(a + 1) + i₁(a + 1) = i₀(a),  −(T/P)·i₀(a + 1) = i₁(a).
 - (c) If g is meromorphic on ℂ∖{0} and solves (E_{P²,P}), then Φ♮[g] has period 1 in a and solves L_R·Φ♮[g] = 1. If n solves (E_{P²,P}) without the 1, then 𝒦♮[n] has period 1 and L_R·𝒦♮[n] = 0.
 
-*Proof.* (a) Proposition Q (i) and Lemma P49 (a) of v83 say that c_a·I((a−1)/b) and c_a·I(a/b), c_a = const·e^{−πia}, satisfy y(a) = (z/Q)y(a + x) + (z/Q²)y(a + 2x) for all a. With c_{a+x} = R·c_a this is I((a−1)/b) = (z/R)·I((a−1+x)/b) + (z/Q)·I((a−1+2x)/b), and the same for I(a/b). Replace a by a₁ = a + x/2, which replaces z by z/R: I((a₁−1)/b) = (z/Q)·I((a₁−1+x)/b) + R·(z/Q²)·I((a₁−1+2x)/b). T does not change under a → a + x. So L_R·i₀ = L_R·i₁ = 0. For j₀: above the axis, Theorem Y′ writes j₀ as 𝔉(z, −q^{1/2}; q) plus a combination of i₀, i₁ with coefficients that do not change under a → a + x, and 𝔉(z) = 1 + zq𝔉(zq) + zq^{3/2}𝔉(zq²) is L_R·𝔉 = 1 (q = 1/Q, q^{1/2} = 1/R). Below the axis: Lemma P56 of `addendum-v88.md`, by a shift of the line of integration by i·b across the kernel pole s₀ (when this addendum was written the relation was only verified there; §0 item 5).
+*Proof.* (a) Proposition Q (i) and Lemma P49 (a) of v83 say that c_a·I((a−1)/b) and c_a·I(a/b), c_a = const·e^{−πia}, satisfy y(a) = (z/Q)y(a + x) + (z/Q²)y(a + 2x) for all a. With c_{a+x} = R·c_a this is I((a−1)/b) = (z/R)·I((a−1+x)/b) + (z/Q)·I((a−1+2x)/b), and the same for I(a/b). Replace a by a₁ = a + x/2, which replaces z by z/R: I((a₁−1)/b) = (z/Q)·I((a₁−1+x)/b) + R·(z/Q²)·I((a₁−1+2x)/b). T does not change under a → a + x. So L_R·i₀ = L_R·i₁ = 0. For j₀: above the axis, Theorem Y′ writes j₀ as 𝔉(z, −q^{1/2}; q) plus a combination of i₀, i₁ with coefficients that do not change under a → a + x, and 𝔉(z) = 1 + zq𝔉(zq) + zq^{3/2}𝔉(zq²) is L_R·𝔉 = 1 (q = 1/Q, q^{1/2} = 1/R). Below the axis: Lemma P56 of `addendum-v88.md`, by a shift of the line of integration by i·b across the kernel pole s₀ (when this addendum was written the relation was only verified there; §0 item 5; corrected 4 Dec 2026).
 
 (b) The integrands of J(v; −1) and J(v + 1/b; −1) differ by the factor e^{2πs/b}, and 1/(1 − e^{2πs/b}) − e^{2πs/b}/(1 − e^{2πs/b}) = 1; the line of Theorem 38 does not depend on a. So J(v; −1) − J(v + 1/b; −1) = I(v), which at v = a₁/b is the first relation. The recursion (B1) of v12, I(u) = P·e^{2πiu/b}·[I(u + 1/b) + P·I(u + 2/b)], at u = (a₁ − 1)/b has P·e^{2πiu/b} = −T (because e^{2πia₁/x} = −e^{2πia/x}); with T(a + 1) = T·P² this is the second relation. The third is the definition.
 
@@ -5321,7 +5333,7 @@ Let L_R·y = y(a) − (z/Q)·y(a + x) − R·(z/Q²)·y(a + 2x). The equation of
 
 #### [v87 §2] The theorem
 
-**Theorem 88 (proved, given Theorems 50, 80 and Lemma P54 (a) for j₀).** As in §0 item 1.
+**Theorem 88 (proved, given Theorems 50, 80 and Lemma P54 (a) for j₀; it is also the case c₀ = −x/2 of Theorem 89 of v88).** As in §0 item 1. Theorem 88 is also the case c₀ = −x/2 of Theorem 89 of v88, whose proof uses no lattice points; by that route Theorem 88 no longer needs Theorems 50, 80, 84.
 
 *Proof.* Let D_μ(a) = g^R_μ(z) − Φ♮[g^P_ν](a) with ν = e^{2πiα/x}.
 
@@ -5432,7 +5444,7 @@ So the integrand is bounded on S by a Gaussian in r times e^{C|r|}, and by Cauch
 
   𝒦_y[n_P] = κ_y·n_Q,  κ_y = κ₀·(Pw̃;P²)∞·(−1;Q)∞/((P;P²)∞·(−E;Q)∞),
 
-with κ₀ the constant κ of Lemma P50 (the case c₀ = 0).
+with κ₀ the constant κ of Lemma P50 (the case c₀ = 0). v91 gives the closed form κ_y = (w̃P;P²)∞/(x·(−E;Q)∞).
 
 *Proof.* That n_Q, n_P solve the homogeneous equations is the first step of the proof of Lemma P50, with the factor sʲ in ρ_s. Write a superscript 0 for the objects at c₀ = 0 (those of v83), z₁ = z/E and T₁ = T/w̃ = T(a₁). Since ρ_{w̃s}(1/w) = ρ_s(w̃/w):
 
@@ -5450,7 +5462,7 @@ by Lemma P50 at the point a₁. Both theta functions in h have simple zeros exac
 
 *Proof.* Let u = Σ_{n∈ℤ} cₙzⁿ. Comparing coefficients: cₙ = Q^{−n}(1 + E·Q^{−n})·cₙ₋₁ + γ·δ_{n,0}, and no factor 1 + E·Q^{−n} vanishes. If cₙ ≠ 0 for some n ≥ 0, then cₙ₊ₖ ≠ 0 for all k ≥ 0 and |cₙ₊ₖ/cₙ₊ₖ₋₁| → ∞, so Σ_{n≥0} cₙzⁿ has the radius of convergence 0. So cₙ = 0 for n ≥ 0. If c₋₁ ≠ 0, then c₋ₘ ≠ 0 for all m ≥ 1 and |c₋ₘ₋₁/c₋ₘ| = |Q|^{−m}/|1 + E·Qᵐ| → ∞, so Σ c₋ₘz^{−m} diverges for every z. So u = 0, and then γ = 0. ∎
 
-This is Proposition Q (iii) of v30 and Lemma U0 of v31 for every member. The condition is needed: for −E = Q^N with N ≥ 1, that is y = q^{1−N}, the series 𝔉(z, y; q) is a polynomial in z and solves the equation with γ = 1 for every q. These points have κ̂ = ½ − N ≤ −½.
+This is Proposition Q (iii) of v30 and Lemma U0 of v31 for every member. The condition is needed: for −E = Q^N with N ≥ 1, that is y = q^{1−N}, the series 𝔉(z, y; q) is a polynomial in z and solves the equation with γ = 1 for every q. These points have κ̂ = ½ − N ≤ −½. The lemma also holds at E = −1 (v89 §2).
 
 ---
 
@@ -5517,15 +5529,15 @@ Kept for the remarks and for the record of how the series were found. The two ob
 
 - At x = 0.3 − 0.6i, −0.4 − 0.7i, 0.1 − 0.45i the two sides agree to 8·10⁻²⁴ (22 digits; J and I from the formulas of Theorem 37).
 - Ψ(x + 1) = Ψ(x) to 10⁻²³. The Fourier coefficients of Ψ, from 36 points on Im x = −0.4, agree with the exact coefficients of X·U₊ + Y·U₋ up to Q¹⁶ (largest difference 5·10⁻⁶, at Q¹⁶), and the coefficients of Q⁻³, Q⁻², Q⁻¹ vanish to 10⁻²⁵.
-- X = −3Q − 9Q² − 24Q³ − 53Q⁴ − 114Q⁵ − 228Q⁶ − 432Q⁷ − …, Y = ½ + ½Q − ½Q² − Q⁴ − (3/2)Q⁵ − Q⁶ − ….
+- X = −3Q − 9Q² − 24Q³ − 53Q⁴ − 114Q⁵ − 228Q⁶ − 432Q⁷ − …, Y = ½ + ½Q − ½Q² − Q⁴ − (3/2)Q⁵ − Q⁶ − …. v73 gives second forms of the two components: Y = (−Q;Q)∞·[½ + Σ_{j≥1} (−1)ʲQ^{j²+j}/((Q;Q)_j(1 + Qʲ))] and X = 𝒮/(Q²;Q²)∞ + ½(Q;Q²)²∞·[𝔪(Q) − φ_ev/(4(Q;Q)³∞)].
 
 How it was found: the Fourier coefficients of Ψ₁, Ψ₀ are half-integers; the termwise image of Theorem 32 with tails accounts for a small part; the rest, divided by (−Q;Q)∞ and resolved in the frame, is ½ in one component and a series in the other whose product with θ₄ has the coefficients of a Lambert series.
 
-**Observation E (verified here; proved, given Theorem 64 of v73, which is this statement).** ℳ(x)·V₊(−P) = κ₊(x)·U₊(Q) and ℳ(x)·V₋(−P) = κ₋(x)·U₋(Q), κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, κ₋ = i·Q^{−1/4}·κ₊ (below 8·10⁻²³ at the three x). These are the analogues of the eigen-relations M·V±(R̃) = ρ±·V±(R) of v57 for a law between two different points. They should follow from the matrix form of Theorem Z (Theorem 20 of v30); not done.
+**Observation E (verified here; proved, given Theorem 64 of v73, which is this statement).** ℳ(x)·V₊(−P) = κ₊(x)·U₊(Q) and ℳ(x)·V₋(−P) = κ₋(x)·U₋(Q), κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, κ₋ = i·Q^{−1/4}·κ₊ (below 8·10⁻²³ at the three x). These are the analogues of the eigen-relations M·V±(R̃) = ρ±·V±(R) of v57 for a law between two different points. They follow from the matrix form of Theorem Z: v73 proves them (Theorem 64 there; given Theorem 20 and Proposition Q of v30).
 
 *Remarks.*
 
-1. **Periodicity is not formal (verified).** Above the axis Ψ(x + 1) = Ψ(x) is trivial, and it would follow below from the pair's law at σ = −1 − 1/x if the cocycle relation ℳ(x+1) = ℳ(x)·M(σ) held (M, N the matrix and vector of the pair's law, v57). Below the axis D = ℳ(x+1) − ℳ(x)·M(σ) is not 0: it has rank one, D·V₊ = 0 and D·V₋ ≠ 0 at R = −P(x+1), and D·G + d = 0 with d = 𝒩(x+1) − 𝒩(x) − ℳ(x)·N(σ) (10⁻²³ at one x, 10⁻¹² at another, where the class of v56 is less accurate). This is the sign c·c′ = −1 of v57 on the rigid direction. So on the free direction the periodicity of Ψ follows from the laws, and on the rigid direction it is an identity that involves 𝔱.
+1. **Periodicity is not formal (verified).** Above the axis Ψ(x + 1) = Ψ(x) is trivial, and it would follow below from the pair's law at σ = −1 − 1/x if the cocycle relation ℳ(x+1) = ℳ(x)·M(σ) held (M, N the matrix and vector of the pair's law, v57). Below the axis D = ℳ(x+1) − ℳ(x)·M(σ) is not 0: it has rank one, D·V₊ = 0 and D·V₋ ≠ 0 at R = −P(x+1), and D·G + d = 0 with d = 𝒩(x+1) − 𝒩(x) − ℳ(x)·N(σ). Here these hold to 10⁻²³ at x = −0.4 − 0.7i; the larger defect of 10⁻¹² at x = 0.3 − 0.6i (§5 line (g)) was numerical and came from the N, M of the pair used here. `docs/psi-star-stress-test-v8.md` (item 1.17, round 8 of the stress test) finds det D, D·V₊ and D·G + d below 3·10⁻²² at four x, this one included, with two independent sets of N, M, and D·V₋ = 0.05 … 0.12. So D has rank one (corrected 1 Dec 2026). This is the sign c·c′ = −1 of v57 on the rigid direction. So on the free direction the periodicity of Ψ follows from the laws, and on the rigid direction it is an identity that involves 𝔱. The periodicity Ψ(x + 1) = Ψ(x) itself is a consequence of Theorem 67 of v73 (which is S3).
 2. **𝔐 in Zwegers' notation (from memory).** 𝔪(q) = i·q^{1/8}μ(½, ½; τ) for q = e^{2πiτ}, and 𝔐(X) = i·X^{1/4}μ(τ′/2, τ′/2; τ′) for X = e^{πiτ′}: the Appell–Lerch sum at the other half-period. Both are second-order mock theta functions in McIntosh's sense; which of his functions 𝔐 is was not looked up.
 3. **Integrality.** 2Ψ₁, 2Ψ₀, 2Y and X have integer coefficients as far as computed. The coefficients of Ψ₁ change sign at Q¹² and then grow.
 

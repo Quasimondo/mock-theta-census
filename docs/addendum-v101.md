@@ -4,10 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: after the 
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v103/check_v98_103.py`, one script for v98–v103, own code from the text; nothing from the scripts of v98–v103). Observation M11 for k = 2, F₁, ℓ = 1, 2: R from the lattice values u_j = Ĝ(−Q^j), computed from the double sums of Theorem 94 (b) of v92 (not through the three-term relation, j down to −38), against −Q^{Q(a)}N_a^− from the cone, exactly to Q¹⁵⁰ (modulo a 31-bit prime; the coefficients exceed 64 bits). Observation M12 exactly to q⁴⁰⁰ (integers). Not checked: k = 3, F₃.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v102.md` runs k = 4 and k = 5 (open item 2 of §4): the rule holds there too, to Q³⁰⁰ (Observation M13). It also writes the rule as one formula: u_j is a contour integral of a theta quotient divided by (t;Q)∞, and the terms of the divergent series Σ_n Q^{jn}Q^{−n(n+1)}(Q;Q)ₙ are the residues of the integrand inside the contour (Theorem 110 there). M11 is still not proved.
-
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): for k = 2 the double sum of the rule of this addendum collapses to two single sums over the u_{−κ} (`addendum-v104.md`, Theorem 111), and Observation M11 for k = 2 becomes two identities between single sums (§2 there). Not proved. `addendum-v105.md` extends the rule to all components of the vector (Observation M15 there, k = 2, 3, 4; M11 is the cases α = 2k + 1 and α = 1).
-
 Labels: **proved**, **verified** (exact power series to the stated order), **derivation** (formal manipulation of divergent series), **literature (read)**.
 
 Notation of v99, v100: p = 2k + 3, p′ = 2k + 1; N_a^−(Q) the series of negative coefficients of the component (α, β); T_{k,ℓ} = −Q^{Q(a)}N_a^− for (α, β) = (2k + 1, 2k − 2ℓ + 1) (the form of F₁(k, ℓ)); T^{(3)}_{k,ℓ} = +Q^{Q(a)}N_a^− for (α, β) = (1, 2k − 2ℓ + 1) (the form of F₃(k, ℓ)); u_j = Ĝ(−Qʲ), j ∈ ℤ, the lattice values of the member y = q at 1/q: u₀ = ½(Q;Q)∞Σ_{a,b≥1} Q^{ab}/(Q;Q)_{a+b−1}, u_j for j < 0 in Theorem 94 (b) of v92, and u_j = 1 − Q^{j−1}u_{j−1} + Q^{j−2}u_{j−2}. [A; B] is the Gaussian binomial in Q. χ_r = 1 if ℓ > r, else 0.
@@ -29,7 +25,7 @@ Notation of v99, v100: p = 2k + 3, p′ = 2k + 1; N_a^−(Q) the series of negat
 
      −Q^{Q(a)}·N_a^−(Q) = Σ_{m≥0} [Q^{m²+(χ−1)m}/(Q;Q)_{2m+χ}]·Σ_{j=0}^{2m+χ} (−1)ʲ·[2m+χ; j]·Q^{j(j+1)/2 − mj}·u_{j−2m−χ}(Q).
 
-   So the negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen for k = 2, 3 are q-hypergeometric multiple sums built on the double sums of the case k = 1. This is the form their paper asks for; presumably the rule holds for all k.
+   So the negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen for k = 2, 3 are q-hypergeometric multiple sums built on the double sums of the case k = 1. This is the form their paper asks for; presumably the rule holds for all k. v102 finds that it holds for k = 4, 5 to Q³⁰⁰ (Observation M13 there); M11 is still not proved in v102, v104 or v105.
 3. **Why it is consistent (proved, given Theorem 107 of v98 and Corollary 6 of v99; not a proof of M11).** At every root of unity each u_j has the expansion of the formal series it replaces (Theorem 107), and T_{k,ℓ} tends to F₁(k, ℓ; 1/ζ) (Corollary 6). So R and T agree there term by term, formally.
 4. **Observation M12 (verified to q⁶⁰⁰; not proved).** σ\*(q) = −2·(q;q)∞·Σ_{c,d≥1} q^{c(2d−1)}/(q;q)_{c+d−1}. This is the same rule for σ: the series of F₂(1, 1; 1/Q), after Euler's expansion, summed over the convergent quadrant and halved.
 5. **Against v100.** The recipe of v100 (tails of the partial theta sums of the Bailey pair) fails for σ as it failed for k = 2; it agreed with the rule at k = 1 only through a finite identity. The search of v100 looked in the wrong variable: the divergent variable is n, not the index of the Bailey pair.
@@ -100,8 +96,8 @@ The lattice values u_j are taken from the cone sums of k = 1 (u₀ = −P₁, u�
 
 ## 4. Open
 
-1. A proof of M11, for all k. Two routes: (i) a direct identity between the cone sums (Remark 2 of §1); (ii) show that the vector of the R satisfies the period relation of v99 and use Lemma P70; for the components that are not F₁ or F₃ (3 ≤ α ≤ 2k − 1) there is no series to start from.
-2. k ≥ 4 numerically (the script handles any k; not run).
+1. A proof of M11, for all k. Two routes: (i) a direct identity between the cone sums (Remark 2 of §1); (ii) show that the vector of the R satisfies the period relation of v99 and use Lemma P70; for the components that are not F₁ or F₃ (3 ≤ α ≤ 2k − 1) there is no series to start from. Later steps, none of them a proof: v102 writes the rule as one formula (Theorem 110 there): u_j is a contour integral of a theta quotient divided by (t;Q)∞, and the terms of the divergent series Σ_n Q^{jn}Q^{−n(n+1)}(Q;Q)ₙ are the residues of the integrand inside the contour. For k = 2 the double sum of the rule collapses to two single sums over the u_{−κ} (v104, Theorem 111), and M11 for k = 2 becomes two identities between single sums (§2 of v104); not proved. v105 extends the rule to all components of the vector (Observation M15 there, k = 2, 3, 4); M11 is the cases α = 2k + 1 and α = 1 of M15.
+2. k ≥ 4 numerically (the script handles any k; not run here). Done in v102 for k = 4 and k = 5: the rule holds there too, to Q³⁰⁰ (Observation M13 there).
 3. A proof of M12, and the same rule for F₂(k, ℓ), F₄(k, ℓ).
 4. With M11, the other open items of v99 (the radial limits (R) for k ≥ 2) might be approached from the negative side.
 

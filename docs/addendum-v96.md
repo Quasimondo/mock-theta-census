@@ -4,8 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: Observatio
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v96/check_v93_96.py`, one script for v93–v96, own code from the text; nothing from `m9.py`, `period.py`, `zwegers.py`, `law_lattice.py`; only q-series, no state or kernel integrals). Only the consequences that need no integrals: the identity of Theorem 103 and its companion (M8, M9 exactly to Q⁶⁹⁹) and the continuation of the period function (note in v95). Not checked: Theorems 100, 101, 102 and Corollary 4, which rest on the state and kernel integrals, Theorem Y′ of v35 and Proposition M of v24.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): items 3 and 4 (first half) of §6 are done in `addendum-v97.md`: Observations M1 and M3 of v85 are Theorems 104 and 105 there.
-
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …** (the named results are used as stated in their addenda; each is itself labelled there), **verified** (numerics to the stated accuracy).
 
 Notation of v93 to v95 (g, f, G⁺, N, P₁, P₃, e = (11/60, 59/60), s_j = sin(jπ/5)) and of v34, v35 for the integrals: b = √x, I(u) the kernel-free state integral, J₀(v; w̃) the kernel integral, a₁ = a − c₀, w̃ = e^{2πic₀/x}, T = e^{πi(2a−1)/x}. Above the axis q = e^{2πix}, p = e^{−πi/x}, q̃ = p²; below, Q = 1/q, P = 1/p, Q̃ = P². ℂ′ = ℂ ∖ (−∞, 0].
@@ -183,8 +181,8 @@ Theorem 102 (b) was tested in v93 (`psi_star/v93/period.py`, 10⁻¹¹ to 10⁻�
 
 1. An independent check of v93 to v96 by the second instance, and of the proofs in the chain of §4 by a reader. The step most worth reading is Lemma P71 of v94, which carries the argument of Lewis and Zagier to vectors.
 2. Zwegers' paper in the source.
-3. Observation M1 of v85 (the radial limits of the two halves agree): should now follow from the expansions of the period function at rational points; not done.
-4. Observation M3 of v85 and the questions of v86 §0 item 8 (which solution is the other side off the lattice): untouched.
+3. Observation M1 of v85 (the radial limits of the two halves agree): should now follow from the expansions of the period function at rational points; not done here. Done in v97: M1 is Theorem 104 there.
+4. Observation M3 of v85 and the questions of v86 §0 item 8 (which solution is the other side off the lattice): untouched. M3 is done in v97 (Theorem 105 there).
 5. General k, ℓ of Bringmann–Lovejoy–Rolen, and σ, σ*: the family 𝔉 contains 𝒢 only at y = q; whether their other forms are members of a similar family was not looked at.
 
 ---

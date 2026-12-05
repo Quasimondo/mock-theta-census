@@ -4,8 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who supplied the 
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v96/check_v93_96.py`, one script for v93–v96, own code from the text; nothing from `m9.py`, `period.py`, `zwegers.py`, `law_lattice.py`; only q-series, no state or kernel integrals). This addendum is a reading and a proof (Lemma P71); neither was checked line by line. What was checked is the consequence used later, Corollary 3 of v95 (see the note there): the period function continues across the positive axis as Lemma P71 says. Lemmas P72, P73 and Theorem 97 are superseded and were not checked.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): the paper of Bringmann, Lovejoy and Rolen has been read (`addendum-v95.md`). Input (Z) of §3 is replaced: by Zwegers' transformation formula, as quoted in that paper, the two forms are by themselves a vector with U(−1/τ) = N·U(τ) (Theorem 98 there; also verified numerically to 10⁻³⁰ from the Bessel series). So Lemma P71 applies with W = N, and Theorem 99 of v95 gives M8 and M9 from (A) and (B) alone, besides Zwegers' theorem. Theorem 97 is superseded by it: (Z) in the form stated here (coefficients in D⁻¹ℤ in all components of an abstract vector) was not verified and is not needed, and Lemmas P72, P73 are not used any more. The continuation claimed by Lemma P71 was tested numerically in this case (contour integrals around x = 1: 2·10⁻¹⁵, control 0.6). `addendum-v96.md`: (A) and (B) are proved there (Theorem 102), given Theorem Y′ of v35, Proposition M of v24 and the law on the lattice of v90; so M8 and M9 follow (Theorem 103 there). After stress test round 11 (`docs/psi-star-stress-test-v11.md`, which read Lemma P71 against the paper line by line and found no gap): the lemma has the hypothesis that the coefficients A_{k,n} are O(|n|^c). It is the fourth item of the Setting in §1, but §0 item 3 did not mention it, and v94 did not say where it is verified. Both are now said in the text. For the vector of v95 it is Lemma P74 (v) there: each coefficient is a signed count, with weights 1 and ½, of the lattice points with one value of the quadratic form in a fixed cone, and there are O(√|m|) of them.
-
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **literature (read)** (read today in the PDF: J. Lewis and D. Zagier, *Period functions for Maass wave forms. I*, Ann. of Math. 153 (2001), 191–258, arXiv:math/0101270v1), **literature (not read)**.
 
 Notation of v93 (g, f, N, ψ, P₁, P₃, Q). In §1 and §2 the variable is z as in the paper; in §3, z = x.
@@ -16,10 +14,10 @@ Notation of v93 (g, f, N, ψ, P₁, P₃, Q). In §1 and §2 the variable is z a
 
 1. **What the paper says (literature, read).** Theorem 1 of Lewis and Zagier, for the full modular group and every s with Re s > 0: for a Maass cusp form u = √y·Σ_{n≠0} A_n K_{s−1/2}(2π|n|y)e^{2πinx}, put f(z) = Σ_{n>0} n^{s−1/2}A_n e^{2πinz} for Im z > 0 and f(z) = −Σ_{n<0} |n|^{s−1/2}A_n e^{2πinz} for Im z < 0. Then f(z) − z^{−2s}f(−1/z) extends holomorphically from ℂ ∖ ℝ to ℂ′ = ℂ ∖ (−∞, 0] and is bounded by a multiple of min{1, |z|^{−2 Re s}} in the right half-plane. This is the statement quoted from memory in v93 §4, including the minus sign and the case s = ½. Their inversion formula (0.6) is Lemma P70 of v93 in the scalar case.
 2. **What it does not say.** Forms on congruence subgroups or vector-valued forms: the paper defers them to a second part (page 196).
-3. **Lemma P71 (proved, following the paper's proof of the direction (b) ⟹ (c)).** The same statement for a vector U of cusp forms with U(−1/z) = W·U(z), W² = 1, components periodic up to roots of unity, and Fourier coefficients of at most polynomial growth: F(z) − z^{−2s}·W·F(−1/z) extends to ℂ′ and is O(|z|^{−C}) in the right half-plane for every 0 < C < 2 Re s.
-4. **Lemma P72, Lemma P73 (proved).** Linear relations between the series of positive coefficients of the components hold for the series of negative coefficients as well.
-5. **Theorem 97 (superseded by Theorem 99 of v95, which reaches the same conclusion without (Z); as stated here: proved, given (A), (B), (Z) of §3, where (Z) was never verified).** M8 of v92 and M9 of v93: P₁ = −Ĝ(−1) = −½(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1} and P₃ = −Q⁻¹·Ĝ(−1/Q). The matrix of (Z) need not be known: it is forced to agree with N on the two components.
-6. **What is left.** (A): the law of v86 above the axis as a theorem, and Observation M10 of v93 with a proof. (B): the same M10 (the rest is proved, given Theorem 89 of v88). (Z): to be read in Zwegers' paper and in Bringmann–Lovejoy–Rolen; the precise form needed is stated in §3.
+3. **Lemma P71 (proved, following the paper's proof of the direction (b) ⟹ (c)).** The same statement for a vector U of cusp forms with U(−1/z) = W·U(z), W² = 1, components periodic up to roots of unity, and Fourier coefficients of at most polynomial growth: F(z) − z^{−2s}·W·F(−1/z) extends to ℂ′ and is O(|z|^{−C}) in the right half-plane for every 0 < C < 2 Re s. Stress test round 11 (`docs/psi-star-stress-test-v11.md`) read the lemma against the paper line by line and found no gap; after it the hypothesis on the coefficients was named here and its verification in §1 (added 2 Dec 2026). For the vector of v95 the continuation was also tested numerically (contour integrals around x = 1: 2·10⁻¹⁵, control 0.6).
+4. **Lemma P72, Lemma P73 (proved).** Linear relations between the series of positive coefficients of the components hold for the series of negative coefficients as well. Since v95 they are not used any more.
+5. **Theorem 97 (superseded by Theorem 99 of v95, which reaches the same conclusion without (Z); as stated here: proved, given (A), (B), (Z) of §3, where (Z) was never verified).** M8 of v92 and M9 of v93: P₁ = −Ĝ(−1) = −½(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1} and P₃ = −Q⁻¹·Ĝ(−1/Q). The matrix of (Z) need not be known: it is forced to agree with N on the two components. Theorem 99 of v95 gives M8 and M9 from (A) and (B) alone, besides Zwegers' theorem; v96 proves (A) and (B) (Theorem 102 there), so M8 and M9 follow (Theorem 103 there).
+6. **What is left.** (A): the law of v86 above the axis as a theorem, and Observation M10 of v93 with a proof. (B): the same M10 (the rest is proved, given Theorem 89 of v88). (Z): to be read in Zwegers' paper and in Bringmann–Lovejoy–Rolen; the precise form needed is stated in §3. (A) and (B) are proved in v96 (Theorem 102), and (Z) is replaced in v95 (see §3).
 
 ---
 
@@ -30,7 +28,7 @@ Notation of v93 (g, f, N, ψ, P₁, P₃, Q). In §1 and §2 the variable is z a
 - Δu_k = s(1 − s)u_k and u_k(z + 1) = e^{2πiκ_k}u_k(z), κ_k ∈ ℚ;
 - U(−1/z) = W·U(z) with a constant matrix W, W² = 1;
 - u_k(x + iy) = O(e^{−cy}) as y → ∞, for some c > 0 (cusp forms);
-- in the expansion u_k(z) = √y·Σ_{n∈κ_k+ℤ, n≠0} A_{k,n}K_{s−1/2}(2π|n|y)e^{2πinx} (the form (1.9) of the paper; it follows from the first and the third condition) the coefficients are O(|n|^c) for some c. (For the full modular group this follows from the boundedness of u; here it is a hypothesis. For the two forms of v95 it is Lemma P74 (v) there: the coefficients are O(√|n|), because each is a signed count of lattice points in a cone.)
+- in the expansion u_k(z) = √y·Σ_{n∈κ_k+ℤ, n≠0} A_{k,n}K_{s−1/2}(2π|n|y)e^{2πinx} (the form (1.9) of the paper; it follows from the first and the third condition) the coefficients are O(|n|^c) for some c. (For the full modular group this follows from the boundedness of u; here it is a hypothesis. For the two forms of v95 it is Lemma P74 (v) there: the coefficients are O(√|n|), because each is a signed count, with weights 1 and ½, of the lattice points with one value of the quadratic form in a fixed cone.)
 
 We put, as in (1.11),
 
@@ -93,16 +91,16 @@ the same expression for both signs. Hence one integral represents Ψ in both hal
 
   G⁺(x) = x⁻¹·N·G⁺(−1/x) + ψ(x),
 
-where ψ is holomorphic on ℂ′. (Status: this is the law of v86 §2, a derivation from Theorem Y′ of v35 verified to 5·10⁻⁸, together with Observation M10 of v93 for the coefficients; neither is proved. ψ consists of kernel integrals and elementary factors (v93 §2); that it is one holomorphic function of x on ℂ′ is used in v93 and is not written out as a proof in these notes. It is part of (A) and (B).)
+where ψ is holomorphic on ℂ′. (Status: this is the law of v86 §2, a derivation from Theorem Y′ of v35 verified to 5·10⁻⁸, together with Observation M10 of v93 for the coefficients; neither is proved here. v96 proves (A) and (B) (Theorem 102 there), given Theorem Y′ of v35, Proposition M of v24 and the law on the lattice of v90. ψ consists of kernel integrals and elementary factors (v93 §2); that it is one holomorphic function of x on ℂ′ is used in v93 and is not written out as a proof in these notes. It is part of (A) and (B).)
 
-**(B) The period relation below the axis.** For Im x < 0: g(x) = x⁻¹·N·g(−1/x) + ψ(x), with the same function ψ. (Status: v93 §2: proved, given Theorem 89 of v88 and Observation M10.)
+**(B) The period relation below the axis.** For Im x < 0: g(x) = x⁻¹·N·g(−1/x) + ψ(x), with the same function ψ. (Status: v93 §2: proved, given Theorem 89 of v88 and Observation M10. Proved in v96, Theorem 102; see (A).)
 
 **(Z) The waveform (literature, not read: S. Zwegers, *Mock Maass theta functions*, Q. J. Math. 63 (2012); K. Bringmann, J. Lovejoy, L. Rolen, arXiv:1603.01783, Theorem 1.1 and Section 2).** There is a vector U as in §1 with s = ½, whose matrix W has algebraic entries and whose coefficients A_{k,n} lie in D⁻¹ℤ for some integer D and are O(|n|^c), and two of its components, called 1 and 3, have κ₁ = 11/60, κ₃ = 59/60 and
 
   Σ_{n>0} A_{1,n}qⁿ = q^{11/60}·𝒢(−1; q),  Σ_{n>0} A_{3,n}qⁿ = q^{59/60}·𝒢(−q; q),
   Σ_{n<0} A_{1,n}Q^{|n|} = Q^{−11/60}·P₁(Q),  Σ_{n<0} A_{3,n}Q^{|n|} = Q^{1/60}·P₃(Q).
 
-(In words: the functions of Zwegers for the form 3X² − 5Y² and the cosets X ≡ 3, 1 modulo 10, Y ≡ 1 modulo 6 are components of a vector-valued Maass cusp form of eigenvalue ¼; their positive coefficients are the sums over the positive cone, which are the two series by Bailey's lemma (v85 §2; v93 §1 Remark 1), and their negative coefficients are the sums over the negative cone with the weights 1, ½, in the same normalisation. The other components are the images under the modular group.)
+(In words: the functions of Zwegers for the form 3X² − 5Y² and the cosets X ≡ 3, 1 modulo 10, Y ≡ 1 modulo 6 are components of a vector-valued Maass cusp form of eigenvalue ¼; their positive coefficients are the sums over the positive cone, which are the two series by Bailey's lemma (v85 §2; v93 §1 Remark 1), and their negative coefficients are the sums over the negative cone with the weights 1, ½, in the same normalisation. The other components are the images under the modular group.) (Z) is replaced in v95, which read the paper of Bringmann, Lovejoy and Rolen. By Zwegers' transformation formula, as quoted in that paper, the two forms are by themselves a vector with U(−1/τ) = N·U(τ) (Theorem 98 of v95; also verified numerically to 10⁻³⁰ from the Bessel series). So Lemma P71 applies with W = N. (Z) in the form stated here (coefficients in D⁻¹ℤ in all components of an abstract vector) was not verified and is not needed.
 
 **Theorem 97 (superseded by Theorem 99 of v95, which reaches the same conclusion without (Z); as stated here: proved, given (A), (B) and (Z), where (Z) was never verified).** g = −f; that is, Observation M8 of v92 and Observation M9 of v93 hold:
 
@@ -132,9 +130,9 @@ and the right side is holomorphic on ℂ′. By Lemma P72 (i), c·F⁺ = Σ_m c_
 
 ## 4. Open
 
-1. (A): the law above the axis as a theorem (the limit c₀ → ½ of Theorem Y′ with the analyticity in c₀ written out).
+1. (A): the law above the axis as a theorem (the limit c₀ → ½ of Theorem Y′ with the analyticity in c₀ written out). Done in v96 (Theorem 102 there, for (A) and (B)).
 2. Observation M10 of v93 with a proof. A possible start, not examined: the three-term relation without the 1 has the solution (h₀, h₋₁) = (G(Q), −Q·H(Q)) on the lattice, with the Rogers–Ramanujan functions G, H: h_k = (−1)ᵏQ^{k(k−1)/2}·Σ_n Q^{n²−kn}/(Q)_n satisfies h_k = −Q^{k−1}h_{k−1} + Q^{k−2}h_{k−2} (checked in the session at Q = 0.3 for −3 ≤ k ≤ 3 to 10⁻³⁰), and the homogeneous solutions obey a law of their own (Theorem 91 (a) of v89). This is where the matrix N of the Rogers–Ramanujan functions should come from.
-3. (Z) read in the sources.
+3. (Z) read in the sources. Done in v95: (Z) is replaced by Theorem 98 there and is not needed (see §3).
 4. Unchanged: the open items of v93.
 
 ---

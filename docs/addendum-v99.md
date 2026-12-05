@@ -4,8 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the first 
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v103/check_v98_103.py`, one script for v98–v103, own code from the text; nothing from the scripts of v98–v103). Theorem 108 for k = 2: the six K₀-series of Lemma P79 (iii) from my own enumeration of the lattice, 30 digits: |U(−1/τ) − W₂U(τ)| ≤ 6·10⁻³¹ at two τ (|U| = 1.8), W₂² = 1 to 3·10⁻³¹; with weight 1 instead of ½ on the boundary the relation fails by 1.1. Not checked: Theorem 109, Corollary 6 for k ≥ 2.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v100.md` is a first search for open item 1 of §5 at k = 2. Nothing was found; the recipe that gives the double sum at k = 1 from the Bailey pair of the paper fails at k = 2. `addendum-v101.md`: a form was then found for k = 2, 3 (Observation M11 there, exact to Q⁶⁰⁰, not proved): F₁(k, ℓ; 1/Q) and F₃(k, ℓ; 1/Q) with the sum over n replaced by the lattice values of the case k = 1.
-
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics, or exact power series to the stated order), **literature (read)** (Bringmann, Lovejoy, Rolen, arXiv:1603.01783v3), **literature (quoted there)** (Zwegers' theorem as quoted in its Section 2.3; see v95 §1), **from memory**.
 
 Notation. k ≥ 1, p = 2k + 3, p′ = 2k + 1, M = 2k + 2 (the M of the paper), A = diag(p, −p′), Q(r) = (p·r₁² − p′·r₂²)/2, B(r, s) = p·r₁s₁ − p′·r₂s₂, b = (1/(2p), 1/(2p′)). 𝒜_k is the set of pairs (α, β) of odd integers with 1 ≤ α ≤ 2k + 1, 1 ≤ β ≤ 2k − 1; it has k(k+1) elements. For (α, β) ∈ 𝒜_k: a = (α/(2p), β/(2p′)), and for r = a + (n, ν): X = 2pn + α, Y = 2p′ν + β, so Q(r) = X²/(8p) − Y²/(8p′). F_j(k, ℓ; q) and H_n(k, ℓ; b; q) as in (1.1), (1.4) of the paper. Otherwise as in v95, v97, v98.
@@ -28,7 +26,7 @@ Notation. k ≥ 1, p = 2k + 3, p′ = 2k + 1, M = 2k + 2 (the M of the paper), A
      Q^{Q(a)}·N_a^−(Q) → +F₃(k, ℓ; ζ⁻¹)  for (α, β) = (1, 2k − 2ℓ + 1).
 
    So for all k, ℓ: the negative half is, at the roots of unity, minus (for F₃: plus) the positive half at 1/q. For k = 1 this is Theorem 104 of v97.
-5. **What is not done.** A q-hypergeometric form of N_a^− for k ≥ 2; the k(k − 1) components that are not F₁ or F₃ (α ≠ 1, 2k + 1); F₂ and F₄, which contain σ and σ\* (there a − b is not in A⁻¹ℤ², and the orbit is larger).
+5. **What is not done.** A q-hypergeometric form of N_a^− for k ≥ 2 (v101 found one for k = 2, 3, not proved; see §5 item 1); the k(k − 1) components that are not F₁ or F₃ (α ≠ 1, 2k + 1); F₂ and F₄, which contain σ and σ\* (there a − b is not in A⁻¹ℤ², and the orbit is larger).
 
 ---
 
@@ -94,7 +92,7 @@ Then for every root of unity ζ, as Q → ζ non-tangentially inside the disc: Q
 *Remarks.*
 
 1. **To all orders.** By Theorem 109 the expansions agree to all orders. That the expansion from above is the formal power series of F_j(k, ℓ; q) at the root of unity needs a bound for the tail of the series on a radius, as in Lemma P78; for k ≥ 2 the polynomials H_n grow and I have not written such a bound.
-2. **What this says about the open question of the paper.** Any q-hypergeometric form of the negative coefficients of these forms must have, at every root of unity, the limit (and, with Remark 1, the expansion) of ∓F_j(k, ℓ; 1/q). For k = 1 the double sums of v92 do (Theorems 103, 106). This is a test for candidates at k ≥ 2; none is proposed here.
+2. **What this says about the open question of the paper.** Any q-hypergeometric form of the negative coefficients of these forms must have, at every root of unity, the limit (and, with Remark 1, the expansion) of ∓F_j(k, ℓ; 1/q). For k = 1 the double sums of v92 do (Theorems 103, 106). This is a test for candidates at k ≥ 2; none is proposed here (v101 proposes one, Observation M11 there; see §5 item 1).
 3. **The relation to q → 1/q**, which the paper mentions as a phenomenon observed in examples (its Section 4, item 1, with references to Li, Ngo and Rhoades), is here a theorem for the whole family of F₁ and F₃, at the roots of unity.
 
 ---
@@ -114,7 +112,7 @@ Then for every root of unity ζ, as Q → ζ non-tangentially inside the disc: Q
 
 ## 5. Open
 
-1. A q-hypergeometric form of the negative halves for k ≥ 2 (the question of the paper). The route of v85 to v96 would need a z-family around F₁(k, ℓ; q) with an exact formula; for k ≥ 2 the terms contain the polynomials H_n, so the state integrals would be of higher rank.
+1. A q-hypergeometric form of the negative halves for k ≥ 2 (the question of the paper). The route of v85 to v96 would need a z-family around F₁(k, ℓ; q) with an exact formula; for k ≥ 2 the terms contain the polynomials H_n, so the state integrals would be of higher rank. Tried in v100 without success: a first search at k = 2 found nothing, and the recipe that gives the double sum at k = 1 from the Bailey pair of the paper fails at k = 2. v101 then found a form for k = 2, 3 (Observation M11 there, exact to Q⁶⁰⁰, not proved): F₁(k, ℓ; 1/Q) and F₃(k, ℓ; 1/Q) with the sum over n replaced by the lattice values of the case k = 1.
 2. F₂ and F₄ (M = 4k + 3), which contain σ and σ\*: there a − b ∉ A⁻¹ℤ², so (S) leads to forms with other characters, and the vector is larger; for k = 1 it must contain Cohen's form.
 3. (R) and the tail bound of Remark 1 for k ≥ 2 with a proof.
 4. The components with 3 ≤ α ≤ 2k − 1: do their positive halves have q-hypergeometric forms?

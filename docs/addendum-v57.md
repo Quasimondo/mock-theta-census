@@ -4,14 +4,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v58/check_v57_58.py`, own code: integer power series, own series for μ, A, own quadratures; nothing from `psi_star/v57`, `v58`; a spot check). Exact as power series to R³⁰⁰: the two product formulas of §0 item 6, A₁(R) = (−R;R²)∞·Σ(−1)ʲR^{2j²+j}/(R²;R²)ⱼ and A₀(R) = −R·(−R;R²)∞·Σ(−1)ʲR^{2j²+3j}/(R²;R²)ⱼ, and A₁B₀ + A₀B₁ = 2; the first terms of t(R) as in §0 item 2. Not checked here: Observations S1, S2 (the rigid and the free half), the eigen-relations M·V±(R̃) = ρ±V±(R), §0 items 6, 7 beyond the product formulas.
 
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 2 of §5 has an answer in `addendum-v58.md`: Y(τ) = R^{−1/8}·[¼μ(−R) − A(R)] with McIntosh's second-order mock theta functions μ, A (Theorem 39 there; proved given a transformation formula from the literature). It is one solution; the freedom of item 5 of the summary remains. `addendum-v59.md` reduces S1 and S2 to five identities between power series in one variable (true to order 600) and proves the second eigen-relation of §1 (Proposition T′ there); with (I3) there, t(R)/(−R;R²)∞ = −Σ_k (−1)ᵏR^{2k²+3k+1}/((R²;R²)ₖ(1 + R^{2k+1})). `addendum-v60.md` and `addendum-v61.md` prove four of the five identities. **Observation S1 is now a theorem** (Theorem 45 of v61; given Theorems 20, 37, 38), and so is Observation T of v39. Observation S2 is reduced to one identity of power series, (I4) of v59; without it, Theorem 46 of v61 gives a proved q-series solution of the continued law (given two formulas of the literature).
-
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): Observation S2 is a theorem, given five formulas from the literature: `addendum-v64.md`, Theorem 48 (the last identity (I4) of v59 is proved there). The function Y is the Appell–Lerch sum m(1, −R, −1) up to the factor R^{−1/8}.
-
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v65.md`, Theorem 50: N = G(R) − M·G(R̃) with G = ½𝔱V₋ + ½[s₀ + (−R;R²)∞·m(1, −R, −1)]V₊ is proved given Theorems 20, 37, 38 only, with no formula from the literature. The wording of S2 here, with the integral Π₂, is equivalent to it given Theorem 39 of v58, which still uses (L).
-
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): Observation S2, in the wording of §3 with the integral Π₂, is Theorem 52 of `addendum-v66.md`: proved given Theorems 20, 37, 38 and no formula from the literature. The mock partner is Y(τ) = Ŷ(−τ), Ŷ(u) = R^{−1/8}·m(1, −R, −1) (Theorem 51 there).
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum), **verified** (numerics to the stated precision, or exact power series to a stated order; no proof), **derivation** (a short argument from verified statements).
 
 Notation of v39–v41. u(r) = Σ (−1)ⁿr^{n²+n}(−r;r²)ₙ, v(r) = Σ (−1)ⁿr^{n²+3n}(−r;r²)ₙ, w = (u, v)ᵀ, r = e^{πiτ}. The law w(r) = N(τ) + M(τ)·w(r̃), with N two kernel integrals and M four state integrals (v39 §1), continued to Im τ < 0; there R = 1/r = e^{−πiτ}, R̃ = e^{πi/τ}, and a prime means "at −1/τ". c(τ) = e^{πi/4}·τ^{−1/2}. Signs of period 4: ε = (+, +, −, −), ε′ = (+, −, −, +). Nahm-type sums
@@ -28,12 +20,12 @@ Above the axis (Theorem 31 of v41): w = ½μ₊·d₊ + ½μ₋·d₋ with d₊ 
 
 ## 0. Summary
 
-1. **Below the axis the two directions are the termwise images of the two directions above, crosswise (proved, algebra).** Under r → 1/R, term by term, d₊ becomes V₋(R) = (B₁(R), −R·B₀(R))ᵀ and d₋ becomes V₊(R) = (A₁(R), R·A₀(R))ᵀ. V₊ is the free direction below (v39); V₋ is the rigid one (verified): M·V₋(R̃) = ρ₋·V₋(R) with ρ₋ = c(τ)·(R/R̃)^{1/6}, ρ₋ρ₋′ = −1. The multiplier of the free direction above continues to the multiplier of the rigid direction below, and conversely.
+1. **Below the axis the two directions are the termwise images of the two directions above, crosswise (proved, algebra).** Under r → 1/R, term by term, d₊ becomes V₋(R) = (B₁(R), −R·B₀(R))ᵀ and d₋ becomes V₊(R) = (A₁(R), R·A₀(R))ᵀ. V₊ is the free direction below (v39); V₋ is the rigid one (verified here; proved in v59, Proposition T′): M·V₋(R̃) = ρ₋·V₋(R) with ρ₋ = c(τ)·(R/R̃)^{1/6}, ρ₋ρ₋′ = −1. The multiplier of the free direction above continues to the multiplier of the rigid direction below, and conversely.
 2. **The rigid half is an explicit series (Observation S1; verified to 10⁻²³ at three τ, and with the quadratures of v39).**
 
      N + M·N′ = t(R)·V₋(R),  t(R) = −Σ_{n≥0} ε′_n·R^{−n(n+1)/2}·Σ_{m>n} R^{m²}/(R²;R²)_m = −R − R⁴ + R⁷ + R¹¹ + R¹² + R¹³ + 2R¹⁴ + ….
 
-   So every solution of the continued law has the V₋-component ½·t(R)·V₋(R). t(R) is the termwise image of μ₊ with its divergent part removed (item 4).
+   So every solution of the continued law has the V₋-component ½·t(R)·V₋(R). t(R) is the termwise image of μ₊ with its divergent part removed (item 4). S1 is proved in v61 (Theorem 45 there; given Theorems 20, 37, 38).
 3. **The free half (Observation S2; verified to 10⁻²³).** The solutions of the continued law are
 
      G = ½·t(R)·V₋(R) + ½·[ s₀(R) + R^{1/8}·(−R;R²)∞·Y(τ) ]·V₊(R),
@@ -42,7 +34,7 @@ Above the axis (Theorem 31 of v41): w = ½μ₊·d₊ + ½μ₋·d₋ with d₊ 
 
      Y(τ) − i·c(τ)·Y(−1/τ) = k₂·∫₀^{i∞} g₂(w)·(w − τ)^{−1/2} dw,  g₂(w) = Σ_{m odd > 0} m·(−2/m)·e^{πim²w/8},  k₂ = e^{−πi/4}/(2√2).
 
-   In the variable −τ this is the law of a mock modular form of weight ½ whose shadow is g₂ (Proposition P7 of v53, with the sign ρ = −1).
+   In the variable −τ this is the law of a mock modular form of weight ½ whose shadow is g₂ (Proposition P7 of v53, with the sign ρ = −1). S2 is proved in v66 (Theorem 52 there; given Theorems 20, 37, 38).
 4. **What Y is the partner of.** With the constant k₂, the Eichler integral of g₂ is exactly Σ_{m odd>0} (−2/m)·r^{m²/8} = r^{1/8}·Σ_{n≥0} ε_n·r^{n(n+1)/2}, the false theta function that leads μ₋ (v41 §3). So the recipe for the other side of w = ½μ₊d₊ + ½μ₋d₋ is:
    - apply r → 1/R term by term, with T_n = 1/(−r;r²)∞ − (tail) and 1/(−r;r²)∞ ↦ (−R;R²)∞;
    - the leading theta function of μ₊, Σ ε′_n r^{n(n+1)/2}, is a modular form: replace it by 0;
@@ -51,8 +43,8 @@ Above the axis (Theorem 31 of v41): w = ½μ₊·d₊ + ½μ₋·d₋ with d₊ 
    This is the principle of v53 (modular forms go to 0, mock and false are exchanged) applied inside one q-hypergeometric expression.
 5. **The freedom of v39 is the freedom of a mock partner.** v39 found a one-function family of solutions and no selection. The family is: mock modular forms with the shadow g₂, which differ by modular forms. A non-holomorphic member is explicit, Y_nh = k₂·∫_{τ̄}^{i∞} g₂(w)(w − τ)^{−1/2}dw, and with it the law holds to 2·10⁻²³ (§4 line s).
 6. **Where the Mordell integrals of Theorem 38 go (verified).** N contains μ(½) and μ(τ/2). Their coefficient vectors are multiples of V₊: the rigid half is free of Mordell integrals, the free half carries them. Behind this are two product formulas, A₁(R) = (−R;R²)∞·Σ (−1)ʲR^{2j²+j}/(R²;R²)ⱼ and A₀(R) = −R·(−R;R²)∞·Σ (−1)ʲR^{2j²+3j}/(R²;R²)ⱼ (exact to R¹²⁰).
-7. **Observation T of v39 follows (derivation, given S2).** The solvability condition of the continued law, which v39 verified but did not prove, is the antisymmetry of the period integral of g₂ under τ → −1/τ.
-8. **Not done.** Proofs of S1, S2. An explicit mock theta function for Y (its shadow is e^{−πi/8}·η((w+1)/2)³; by Zwegers' theory an Appell–Lerch sum at a quarter-period, which points to the second- or eighth-order functions). The same analysis for ψ₁\* itself (type y = −q, z = −1).
+7. **Observation T of v39 follows (derivation, given S2).** The solvability condition of the continued law, which v39 verified but did not prove, is the antisymmetry of the period integral of g₂ under τ → −1/τ. Observation T is also a theorem by v61.
+8. **Not done.** Proofs of S1, S2 (done in v61, Theorem 45, and v66, Theorem 52). An explicit mock theta function for Y (its shadow is e^{−πi/8}·η((w+1)/2)³; by Zwegers' theory an Appell–Lerch sum at a quarter-period, which points to the second- or eighth-order functions); done in v58 (Theorem 39) and v66 (Theorem 51), see §5 item 2. The same analysis for ψ₁\* itself (type y = −q, z = −1).
 
 ---
 
@@ -70,7 +62,7 @@ Proof. 1/(R^{−2};R^{−2})_m = (−1)^m R^{m(m+1)}/(R²;R²)_m; (−1/R)^m/(R^
 
   M·V₊(R̃) = ρ₊·V₊(R), ρ₊ = i·c(τ)·(R/R̃)^{1/6};  M·V₋(R̃) = ρ₋·V₋(R), ρ₋ = c(τ)·(R/R̃)^{1/6}.
 
-Below the axis c·c′ = −1, so ρ₊ρ₊′ = +1 and ρ₋ρ₋′ = −1: V₊ spans the (+1)-eigenspace of E = M·M′ and V₋ the (−1)-eigenspace. (The second relation should follow as in the proof of Proposition T, with (1, −i) in place of (1, i); not written out.) Above the axis the multipliers are λ₊ = c·(r̃/r)^{1/6} for μ₊ and λ₋ = i·λ₊ for μ₋ (v41), with c·c′ = +1. So ρ₋ is λ₊ and ρ₊ is λ₋, continued: free above ↔ rigid below.
+Below the axis c·c′ = −1, so ρ₊ρ₊′ = +1 and ρ₋ρ₋′ = −1: V₊ spans the (+1)-eigenspace of E = M·M′ and V₋ the (−1)-eigenspace. (The second relation should follow as in the proof of Proposition T, with (1, −i) in place of (1, i); it is proved in v59, Proposition T′ there.) Above the axis the multipliers are λ₊ = c·(r̃/r)^{1/6} for μ₊ and λ₋ = i·λ₊ for μ₋ (v41), with c·c′ = +1. So ρ₋ is λ₊ and ρ₊ is λ₋, continued: free above ↔ rigid below.
 
 Writing N = n₊V₊(R) + n₋V₋(R) and G = g₊V₊(R) + g₋V₋(R), the continued law splits into
 
@@ -83,6 +75,8 @@ Writing N = n₊V₊(R) + n₋V₋(R) and G = g₊V₊(R) + g₋V₋(R), the con
 For s = ε or ε′ let 𝔗_s(R) = −Σ_{n≥0} s_n·R^{−n(n+1)/2}·Σ_{m>n} R^{m²}/(R²;R²)_m; the inner sum is O(R^{(n+1)²}), so the series converges for |R| < 1. t = 𝔗_{ε′}, s₀ = 𝔗_ε:
 
   t = −R − R⁴ + R⁷ + R¹¹ + R¹² + R¹³ + 2R¹⁴ + R¹⁵ + R¹⁶ + R¹⁷ + 2R¹⁸ + …,  s₀ = −R − 2R³ − R⁴ − 2R⁵ − 3R⁷ − 2R⁸ − 4R⁹ − 5R¹¹ − ….
+
+With (I3) of v59: t(R)/(−R;R²)∞ = −Σ_k (−1)ᵏR^{2k²+3k+1}/((R²;R²)ₖ(1 + R^{2k+1})) (added 30 Nov 2026).
 
 **Observation S1 (verified here; proved, given Theorem 45 of v61, whose part (iii) is this statement).** For Im τ < 0: n₋ + ρ₋·n₋′ = t(R), that is N + M·N′ = t(R)·V₋(R). The rigid component of every solution is g₋ = ½·t(R).
 
@@ -139,8 +133,8 @@ In lines e, r, f a fourth run at τ = 0.3 − 0.6i takes N and M from the quadra
 
 ## 5. Open
 
-1. **Proofs** of S1, S2 and of the second eigen-relation. S1 says that a combination of bilinear series in R and R̃ is a function of R alone; a proof from Theorem 38 needs the identities behind it.
-2. **An explicit Y.** A classical mock theta function with shadow e^{−πi/8}η((w+1)/2)³ and the law of Corollary (iii); and whether periodicity and growth at the cusps single one out.
+1. **Proofs** of S1, S2 and of the second eigen-relation. S1 says that a combination of bilinear series in R and R̃ is a function of R alone; a proof from Theorem 38 needs the identities behind it. Done in later addenda (added 30 Nov 2026). v59 reduces S1 and S2 to five identities between power series in one variable (true to order 600) and proves the second eigen-relation (Proposition T′ there); v60 and v61 prove four of the five identities. S1 is Theorem 45 of v61 (given Theorems 20, 37, 38), and Observation T of v39 is a theorem too. Without the last identity (I4) of v59, Theorem 46 of v61 gives a proved q-series solution of the continued law (given two formulas of the literature). v64 proves (I4) (Theorem 48 there), so S2 is a theorem given five formulas from the literature. v65, Theorem 50: N = G(R) − M·G(R̃) with G = ½𝔱V₋ + ½[s₀ + (−R;R²)∞·m(1, −R, −1)]V₊ is proved given Theorems 20, 37, 38 only, with no formula from the literature; the wording of S2 in §3, with the integral Π₂, is equivalent to it given Theorem 39 of v58, which still uses (L). S2 in the wording of §3 is Theorem 52 of v66: proved given Theorems 20, 37, 38 and no formula from the literature.
+2. **An explicit Y.** A classical mock theta function with shadow e^{−πi/8}η((w+1)/2)³ and the law of Corollary (iii); and whether periodicity and growth at the cusps single one out. Answered in v58: Y(τ) = R^{−1/8}·[¼μ(−R) − A(R)] with McIntosh's second-order mock theta functions μ, A (Theorem 39 there; proved given a transformation formula from the literature). It is one solution; the freedom of item 5 of the summary remains. By v64, Y is the Appell–Lerch sum m(1, −R, −1) up to the factor R^{−1/8}. In v66 the mock partner is Y(τ) = Ŷ(−τ), Ŷ(u) = R^{−1/8}·m(1, −R, −1) (Theorem 51 there).
 3. **ψ₁\*** (type y = −q, z = −1): its formula is ψ₁\* = P·[J − I·u(−p) + p·I·v(−p)] (v39 §1). With the other sides of u, v from here and Theorems 37, 38, its other side can be written down; not done.
 4. **Above the axis:** the same splitting suggests that r^{1/6}μ₊ is a mock modular form up to the modular form Σ (2/m)r^{m²/8}/𝔣(τ); its shadow was not determined (a first guess, the Mordell integral ∫ e^{πiτs²}/cosh(πs) ds times a Weber function, fails: it has the wrong symmetry at τ = i).
 5. Unchanged: v56 §4 items 2–4.

@@ -4,8 +4,6 @@ Session of 2 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Task: pro
 
 **Independent check** (Claude Opus, 3 Dec 2026, `psi_star/v106/check_v104_106.py`, one script for v104–v106, own code from the text; nothing from the scripts of v104–v106). Theorem 114 in its consequence: rule(A₃(2, ℓ)) in collapsed form with the lattice values equals 𝒩⁻ of the components (3, 3) and (3, 1), exactly to Q¹⁵⁰ (modulo a 31-bit prime), so M15 holds for k = 2, α = 3 by an independent route. Theorem 115: the four sums 𝔴_± with a_κ, b_κ times (Q)∞ are N(1, 2), N(3, 2), Q³N(4, 2), N(2, 2), exactly to Q¹⁰⁸⁸. Not checked: Theorem 113, Corollary 9, M15 for k = 3, 4, the ternary space of §5. *Added 3 Dec 2026 (`psi_star/v107/check_v107.py`, part D):* Lemma 3.1 of the paper for k = 2, ℓ = 1, 2 (the Bailey sums of its α_n equal the multisum H_n(2, ℓ; 1) and H_n(2, ℓ; 0) for n ≤ 6), and Theorem 113 (i) and (ii) for k = 2, ℓ = 1, 2, α = 1, 3, 5, exactly to q¹⁵⁰, with φ_α and ψ_m as printed (re-derived symbolically from their definitions). Corollary 9, the details (D1)–(D4) of the revised proof and `audit.py` were not checked.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v106.md` proves that the coefficients 𝒜\*, ℬ\* of §3 are single theta series over (Q)∞ (Theorem 117 there), as for F₁ and F₃ (Theorem 116 there, Observation M14 of v103). `addendum-v107.md` proves Schur's identities (Lemma P88 there), so Lemma P84 and Theorem 115 are proved given Cauchy's summation only.
-
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order), **literature (read)**, **classical**.
 
 Notation. p = 2k + 3, p′ = 2k + 1, β = 2k − 2ℓ + 1 (1 ≤ ℓ ≤ k), α odd. H_n(k, ℓ; b; q) the polynomials of the paper (v101 §1). For a component (α, β), with X = 2pn + α, Y = 2p′ν + β and Q(a) = α²/(8p) − β²/(8p′):
@@ -136,7 +134,7 @@ for all j ∈ ℤ (for j > 0: u₁ = 1 − u₀ + Q⁻¹u₋₁ and u_j = 1 − 
 
 So Q^{1/4}𝔲₊ + 𝔲₋ = Q^{1/4}Λ[ω(x/Q^{1/2})], Q𝔴₊ + Q^{1/4}𝔴₋ = QΛ[ω(x/Q)], Q^{1/4}𝔳₊ + 𝔳₋ = QΛ[x·ω(x/Q)]: the sums of F₃ are Λ of x times the kernel of α = 3. All six components are Rogers' series (values of the even and odd parts of ω at 1 and Q^{1/2}) times values of the one function y ↦ Λ[ω(xy)] and of its tilt, at y = Q^{−1/2} and Q⁻¹.
 
-**Schur's identities (classical; as in v104 §3).** e_κ = Σ_n (−1)ⁿQ^{n(5n−3)/2}[κ−1; ⌊(κ−1−5n)/2⌋+1], D_κ = Σ_n (−1)ⁿQ^{n(5n+1)/2}[κ−1; ⌊(κ−1−5n)/2⌋], with a_κ = Q^κ e_κ, b_κ = Q^{κ−1}D_κ.
+**Schur's identities (classical; as in v104 §3).** e_κ = Σ_n (−1)ⁿQ^{n(5n−3)/2}[κ−1; ⌊(κ−1−5n)/2⌋+1], D_κ = Σ_n (−1)ⁿQ^{n(5n+1)/2}[κ−1; ⌊(κ−1−5n)/2⌋], with a_κ = Q^κ e_κ, b_κ = Q^{κ−1}D_κ. They are proved in v107 (Lemma P88 there), so Lemma P84 and Theorem 115 are proved given Cauchy's summation only.
 
 **Lemma P84 (proved, given Lemma P88 of v107 (Schur's identities)).** For i ≥ 0, sums over n ∈ ℤ:
 
@@ -154,7 +152,7 @@ So Q^{1/4}𝔲₊ + 𝔲₋ = Q^{1/4}Λ[ω(x/Q^{1/2})], Q𝔴₊ + Q^{1/4}𝔴�
 
 *Proof.* As for Theorem 112 of v104: insert Lemma P84 and use Σ_i Q^{i²}[2i; i−ρ]/(Q)_{2i} = Q^{ρ²}/(Q)∞, Σ_i Q^{i²+i}[2i+1; i−ρ]/(Q)_{2i+1} = Q^{ρ²+ρ}/(Q)∞. For instance Σ_i Q^{i²}e_{2i}/(Q)_{2i} = (Q)∞⁻¹Σ_n (Q^{25n²+10n²−3n} − Q^{(5n+1)²+10n²+7n+1}) = N(1,2)/(Q)∞; the other three in the same way, the last two after writing the lower indices as i − ρ with ρ = 5n − 2, 5n + 2 and ρ = 5n − 1, 5n + 3 (by [L; m] = [L; L − m] where needed). ∎
 
-So rule(A₃(2, ℓ)) = 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\* with (Q)∞𝒜\* = z₀₁N(1,2) − Q²z₀₀N(4,2), (Q)∞ℬ\* = z₀₁N(3,2) − Q⁻¹z₀₀N(2,2) for ℓ = 1, and −z₁₀N(1,2) + Q³z₁₁N(4,2), −z₁₀N(3,2) + z₁₁N(2,2) for ℓ = 2.
+So rule(A₃(2, ℓ)) = 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\* with (Q)∞𝒜\* = z₀₁N(1,2) − Q²z₀₀N(4,2), (Q)∞ℬ\* = z₀₁N(3,2) − Q⁻¹z₀₀N(2,2) for ℓ = 1, and −z₁₀N(1,2) + Q³z₁₁N(4,2), −z₁₀N(3,2) + z₁₁N(2,2) for ℓ = 2. These 𝒜\*, ℬ\* are single theta series over (Q)∞ (Theorem 117 of v106), as for F₁ and F₃ (Theorem 116 of v106, Observation M14 of v103).
 
 **The pattern (proved, given Schur's identities; from Theorems 112 and 115).** N(r, s) = N(5 − r, 7 − s). For the component α of k = 2 put s = (7 − α)/2. The sums over even κ pair with a, b to the characters with r = 1, 3; the sums over odd κ to r = 4, 2; the second index is s throughout:
 

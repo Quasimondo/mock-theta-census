@@ -4,8 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open i
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v77/check_v76_79.py`, own code from the text, numerics at 40 digits at q = 0.25 + 0.2i, z = 0.45 − 0.3i; nothing from the scripts of v76–v79; a spot check). Theorem 72 (a) for ν_i and Υ_i at i = −6 … 6 (to 10⁻⁴⁰, with β_n extended to n < −1 as stated); the generating functions Σ zⁱq^{i(i−1)/2}ν_i = E(z) and Σ zⁱq^{i(i−1)/2}Υ_i = z(q/z;q)∞B(z) (Theorem 72 (c)); Lemma P45 (a). Not checked: Theorem 73 (the half-integer lattice), Lemma P45 (b).
 
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): the signed weights of Remark 3 in §3 and open item 1 of §5 are treated in `addendum-v77.md`: m(1, q, −z) = 𝔪(q) − [J₁³/(4ψ²)]·j(z;q)²/j(−z;q)² (Theorem 74 there), and the canonical other side of ψ₁\*, ψ₀\* has the generating function with the modular constant φ_ev/(4J₁³) in place of 𝔪 (Theorem 75 there, given Theorem 66 of v73). Theorem 66 and Lemma P39 are not rederived.
-
 **Stress test, round 9** (Claude Fable 5.2, 1 Dec 2026; report `docs/psi-star-stress-test-v9.md`, on the branch `stress-test-v9` when this was written): Theorems 72, 73 hold exactly as Laurent series for |i|, |I| ≤ 30, and nothing is violated. Finding 4: the condition |q| < |z| < 1 in Theorem 72 (c) and Theorem 73 (b) is only what the proof used; the identities hold on 0 < |z| < 1. For Theorem 72 (c) this is a consequence of what is proved here: by Theorem 72 (a), q^{i(i−1)/2}Υ_i = (q²;q²)∞·Σ_{k ≥ (1−i)/2} (−1)ᵏq^{k²}/(q;q)_{i−1+2k} = O(|q|^{i²/4}) for i → −∞, so the series Σ zⁱq^{i(i−1)/2}Υ_i converges for 0 < |z| < 1; the right side z·(q/z;q)∞·B(z) is holomorphic there (the poles of B at z = qⁿ, n ≥ 1, are zeros of (q/z;q)∞); two holomorphic functions that agree on the annulus agree on the punctured disc. I expect the same for Theorem 73 (b) and did not write the estimate. For the signed sums of v77 (Theorem 74 (a)) the edge |z| = |q| is real, as the report says.
 
 Labels: **proved** (a complete argument is written here; not checked by anyone else), **verified** (exact Laurent series to the stated order, or numerics), **classical**, **derivation**.
@@ -50,7 +48,7 @@ and ϑ(t) = Σ_{b∈ℤ} (−1)ᵇt^{2b²+b} = (t;t²)∞(t⁴;t⁴)∞ (the ϑ 
 
    In the notation of v64 the first is (q/z;q)∞·j(−z; q)·m(−1, q, −z), next to (q/z;q)∞·j(−z; q) for the unweighted sums ν_i. The partial sums β, θ in the weights turn into the geometric series in the denominators of B and K. And B, K are theta quotients (Lemma P45; proved): each has two zeros that a symmetry forces, at z = ±q^{1/2} for B and at z = −1, t for K.
 4. **Why v73 did not find it.** There the two identities were attacked one index at a time, which leads to a bilateral sum without such a symmetry. The sum over the lattice index is the one that closes.
-5. **The signed weights give a mock object (Remark 3; the same rearrangement, verified to 10⁻¹⁷).** For the sums Ψ_i of v73 with the weights α: Σ_i zⁱq^{i(i−1)/2}Ψ_i = z·(q/z;q)∞·Σ_r z^rq^{r(r+1)/2}/(1 + zq^r), the Appell–Lerch sum at the other sign, which is not a theta quotient. This is the place of X, Y, 𝔐 of v72, v73 in this picture; I have not rederived them from it.
+5. **The signed weights give a mock object (Remark 3; the same rearrangement, verified to 10⁻¹⁷).** For the sums Ψ_i of v73 with the weights α: Σ_i zⁱq^{i(i−1)/2}Ψ_i = z·(q/z;q)∞·Σ_r z^rq^{r(r+1)/2}/(1 + zq^r), the Appell–Lerch sum at the other sign, which is not a theta quotient. This is the place of X, Y, 𝔐 of v72, v73 in this picture; I have not rederived them from it. The signed weights are treated in v77 (Theorems 74, 75 there; see §3 Remark 3).
 6. **Effect on the labels.** Proposition U and Theorem 43 are now proved outright. By the labels of v73, Theorem 65 (the rigid half) then rests on Theorem 37 alone (through Lemma P41). The main theorems are statements about integrals and keep their dependence on Theorems 20, 37, 38.
 
 ---
@@ -159,7 +157,7 @@ Compare the coefficients of z^I in the annulus. ∎
 
      Σ_i zⁱq^{i(i−1)/2}·(ν_i, Υ_i, Ψ_i) = (q/z;q)∞·j(−z; q)·(1, m(−1, q, −z), m(1, q, −z)),
 
-   the first for z ≠ 0, the other two for |q| < |z| < 1. The sum with x = 1 has no reflection that forces zeros, its poles at z = −q^{−r} are not cancelled, and the two Laurent expansions on the two sides of a pole differ: that is the source term L(Ψ)_i = −2(−1)ⁱq^{−i(i+1)/2}(−q;q)∞ of Lemma P38 (i), which holds for all i ∈ ℤ. Checked numerically (§4 line c). Theorem 66 and Lemma P39 of v73 should follow from this generating function by known properties of m(1, q, z); not done.
+   the first for z ≠ 0, the other two for |q| < |z| < 1. The sum with x = 1 has no reflection that forces zeros, its poles at z = −q^{−r} are not cancelled, and the two Laurent expansions on the two sides of a pole differ: that is the source term L(Ψ)_i = −2(−1)ⁱq^{−i(i+1)/2}(−q;q)∞ of Lemma P38 (i), which holds for all i ∈ ℤ. Checked numerically (§4 line c). Theorem 66 and Lemma P39 of v73 should follow from this generating function by known properties of m(1, q, z); not done here. v77 gives m(1, q, −z) = 𝔪(q) − [J₁³/(4ψ²)]·j(z;q)²/j(−z;q)² (Theorem 74 there), and the canonical other side of ψ₁\*, ψ₀\* has the generating function with the modular constant φ_ev/(4J₁³) in place of 𝔪 (Theorem 75 there, given Theorem 66 of v73). Theorem 66 and Lemma P39 are not rederived there.
 
 ---
 
@@ -180,7 +178,7 @@ First coefficients: Υ₁ = 1 − q − 2q² − q³ − q⁴ + q⁵ + q⁶ + 3q
 
 ## 5. Open items
 
-1. The signed weights: derive Lemma P39 and Theorem 66 of v73 (and (I2) of v59, proved in v61) from the generating function of Remark 3. This would give the Q-side of v73 one source.
+1. The signed weights: derive Lemma P39 and Theorem 66 of v73 (and (I2) of v59, proved in v61) from the generating function of Remark 3. This would give the Q-side of v73 one source. Treated in v77 (Theorems 74, 75 there; see §3 Remark 3), but Theorem 66 and Lemma P39 are not rederived there.
 2. Other lattices c + ℤ (Remark 2), and the same method for the sums of v55 at general a.
 3. Unchanged: whether another principle fixes the bilateral sum below the axis (v75); the Borel structure of the series of W at R = −1 (v74).
 4. An independent check.

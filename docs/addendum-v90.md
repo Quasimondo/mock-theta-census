@@ -4,8 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the proof 
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v90/check_v89_90.py`, own code from the text; q-Borel sums as in my v82 check, Hi and Tt as in my v85 check; nothing from `limit_q.py`, `flat_q.py` or the scripts of v90; a spot check, 30 digits at B = Q = 0.3 + 0.25i, z = 0.7 − 0.4i, generic directions). Theorem 92 (M7) at three d, Ĝ_d from Hi, Tt and Θ_d = m(−ζQ^{−1/4}, Q^{1/2}, d) against 𝒰_μ + τ(d)R_μ with μ = d²Q^{1/2} (≤ 2.4·10⁻²⁹, and 4·10⁻³⁰ at a second z); Lemma P65, the connection formula at μ = Q^{1/2} (1.9·10⁻³⁰). Not checked: Lemma P66 and the proof itself; the consequences for M4 go through Theorem 91 (integrals).
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): §3 Remark 3 and §5 item 2 are tried in `addendum-v91.md`. The method works for the family (Lemma P67, Theorem 93) and gives a second proof of the comparison of directions in Theorem 89, with the constant of the image of the flat solution as an input; it does not remove Theorem 64.
-
 Labels: **proved**, **proved, given …**, **classical** (quoted from memory, checked numerically here), **verified** (numerics, 30 digits).
 
 Notation of v85, v86 and v89, at the base Q (the B of v89 is Q here): J = (Q;Q)∞, j(t) = j(t; Q), θ₁(x) = j(−x), λ(t) = t·(d/dt) log j(t; Q), L₋₁u = u − (z/Q)σu + (z/Q²)σ²u with (σu)(z) = u(z/Q), the flat solution n, the parts R_μ and K₁ of the sums at E = −1, and 𝒰_μ = K₁ − (z∂_z + λ(−μz) − λ(μ) + ½)·R_μ. From v86: z = −ζ², Hi(ζ) = Σ_{n≥0} (−ζ)ⁿQ^{(n²+2n)/4}/(Q;Q)ₙ, Θ_d(ζ) = m(−ζQ^{−1/4}, Q^{1/2}, d), and Ĝ_d = ½[Hi(−ζ)𝒯̂_d(ζ) + Hi(ζ)𝒯̂_d(−ζ)] with 𝒯̂_d = J·Θ_d − Tt. New: r = Q^{1/2}, j_r(t) = j(t; r), J_r = (r;r)∞, λ_r(t) = t·(d/dt) log j(t; r); and the bilateral series
@@ -113,7 +111,7 @@ So D is holomorphic outside 𝓛, and Lemma P66 gives D = 0. ∎
 
 1. **Where the direction enters.** The proof never computes a residue on the spiral of the direction, where both sides have their poles in z and where a comparison would need the values of Hi at the poles. Those residues agree as a consequence.
 2. **The form K₁ − (z∂_z + λ(−μz) − λ_r(d) + 1)R_μ** shows what the direction d of v86 is: a square root of the direction μ of the sum (up to the factor r), and it enters only through the constant λ_r(d) in the q-logarithm. The two square roots ±d give the two solutions Ĝ_{±d} on the same spiral.
-3. **The same method for other statements.** Lemma P66 is a statement about any family of solutions that is elliptic in the direction. It might shorten the step of Theorems 82, 83, 89 that compares two directions; not tried.
+3. **The same method for other statements.** Lemma P66 is a statement about any family of solutions that is elliptic in the direction. It might shorten the step of Theorems 82, 83, 89 that compares two directions; not tried here. v91 tries it: the method works for the family (Lemma P67, Theorem 93 there) and gives a second proof of the comparison of directions in Theorem 89, with the constant of the image of the flat solution as an input; it does not remove Theorem 64.
 
 (Checks: §4 lines 4, 5, and v89 §5 line 5 for the theorem itself.)
 
@@ -148,7 +146,7 @@ The theorem itself without a difference quotient is v89 §5 line 5 (≤ 1.5·10�
 ## 5. Open items
 
 1. The other side of 𝒢(z; q) off the lattice (v89 §6 item 2), and M1, M2, M3 of v85.
-2. Lemma P66 for the family: a proof of the comparison of two directions in Theorem 89 by this lemma (Remark 3).
+2. Lemma P66 for the family: a proof of the comparison of two directions in Theorem 89 by this lemma (Remark 3). Done in v91 (Lemma P67, Theorem 93 there), with the constant of the image of the flat solution as an input; so it does not remove Theorem 64.
 3. An independent check of Lemmas P64 to P66 and of the three pole computations.
 
 ## Scripts

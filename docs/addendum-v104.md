@@ -4,8 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: prove Obse
 
 **Independent check** (Claude Opus, 3 Dec 2026, `psi_star/v106/check_v104_106.py`, one script for v104–v106, own code from the text; nothing from the scripts of v104–v106). Lemma P83 exactly to Q¹⁵⁰⁰. Theorem 111 in its consequence: the collapsed forms with the lattice values u_j (from the double sums of v92, j down to −38) equal the negative cone sums of F₁(2, ℓ) and F₃(2, ℓ), ℓ = 1, 2, exactly to Q¹⁵⁰ (modulo a 31-bit prime); for F₁ this is (★) and M11 again, for F₃ new. Theorem 112: the eight sums with a_κ, b_κ times (Q)∞ are the characters Q^e·N(r, s) of the table, exactly to Q¹⁰⁸⁸. Corollary 8 and the eight identities: see the note in v106. The proofs were read, not checked line by line.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v105.md` tried to prove (★) of §2, without success. It adds the two components with α = 3 (open item 5 of §6 led to them): sums with the weights Q^{(κ−2)²/4}/(Q)_κ, whose pairings are the characters χ_{r,2} of M(5,7), so the three values of the second index are the three values of α. The products in the theta identities of §4 and in (★) are put into one ternary quadratic space there (§5 of v105). `addendum-v106.md` proves the eight theta identities of §4 (Theorem 116 there), so Observation M14 is a theorem. The route is that of Remark 1 of §4; the bound is exactly Q¹⁸⁴³², and since every term is a theta series of a coset of a binary lattice, each term is by itself a form on Γ(840) and no multiplier has to be tracked. `addendum-v107.md` proves Schur's identities of §3 (Lemma P88 there) and Rogers' identities of §4 in the form (Q)∞z = theta series (Theorem 118 there), by Pascal's rule; so Lemma P82, Theorem 112 and Corollary 8 no longer depend on identities quoted from memory, only on Cauchy's summation.
-
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order), **classical (from memory)**.
 
 Notation of v101 to v103: u_j the lattice values of k = 1; T_{2,ℓ} = −Q^{Q(a)}N_a^− for F₁(2, ℓ), T^{(3)}_{2,ℓ} = +Q^{Q(a)}N_a^− for F₃(2, ℓ); R_{2,ℓ}, R^{(3)}_{2,ℓ} the double sums of v101 §1; a_κ, b_κ, c_κ, 𝒜\*, ℬ\*, 𝒞\* of v103; χ = ℓ − 1. [A; B] is the Gaussian binomial in Q, zero unless 0 ≤ B ≤ A. (x)ₙ = (x;Q)ₙ.
@@ -43,7 +41,7 @@ Rogers' four series, and four sums over the lattice values:
    | Σ_i Q^{(i−1)²}·x_{2i+1}/(Q)_{2i} | Q³·N(1,4)/(Q)∞ | Q·N(2,3)/(Q)∞ |
 
 5. **Corollary 8 (proved, given Lemma P88 of v107 (Schur's identities); the product form also given Theorem 118 of v107 (Rogers' identities, as theta series)).** 𝒜\* and ℬ\* are the combinations of item 1 with these characters in place of 𝔲_±, 𝔳_±. For instance, for F₁(2, 1): 𝒜\* = (z₀₀·N(1,1) − Q⁴·z₀₁·N(4,1))/(Q)∞. With Rogers' products for the z, (Q)∞²𝒜\* and (Q)∞²ℬ\* are differences of two products of theta series. So 𝒜\*, ℬ\* are modular functions.
-6. **Observation M14, status.** M14 is now equivalent to eight identities of the form P·N − Q^e·P′·N′ = (Q)∞·(theta series of M14), all between theta series and products. They hold to Q³⁰⁰⁰ (`theta_identities.py`). Not proved here; §4 says how a proof would go.
+6. **Observation M14, status.** M14 is now equivalent to eight identities of the form P·N − Q^e·P′·N′ = (Q)∞·(theta series of M14), all between theta series and products. They hold to Q³⁰⁰⁰ (`theta_identities.py`). Not proved here; §4 says how a proof would go. They are proved in v106 (Theorem 116 there), so M14 is a theorem.
 7. **The remainder.** 𝒞\* has the same shape with c_κ: for F₁(2, 1), 𝒞\* = z₀₀·Σ_i Q^{i²−i}c_{2i}/(Q)_{2i} − z₀₁·Σ_i Q^{i²}c_{2i+1}/(Q)_{2i+1}. Not examined further.
 
 ---
@@ -84,7 +82,7 @@ For F₃, v101 gives R^{(3)}_{2,ℓ} = −Σ_m [Q^{mc−m²}/(Q)_c]·Σ_{j=0}^{c
 
 In the contour integral of v102, 𝔲_± = (1/2πi)∮ Φ₀(t)·W_±(Q/t) dt with W₊(x) = Σ_i Q^{i²−i}x^{2i}/(Q)_{2i}, W₋(x) = Σ_i Q^{i²}x^{2i+1}/(Q)_{2i+1}. For F₃ the same holds with 𝔳_± and T^{(3)}.
 
-(★) is not proved. It replaces the double sums of M11 by single sums, and it is the form in which a proof for k = 2 should be attempted.
+(★) is not proved (tried in v105 without success). It replaces the double sums of M11 by single sums, and it is the form in which a proof for k = 2 should be attempted.
 
 ---
 
@@ -98,6 +96,8 @@ Split by the parity of n and reflected ([A; B] = [A; A − B]) they read
 
   e_{2i} = Σ_j {Q^{10j²+3j}[2i−1; i−1−5j] − Q^{10j²+7j+1}[2i−1; i−2−5j]},  e_{2i+1} = the same with [2i; i−1−5j], [2i; i−2−5j];
   D_{2i} = Σ_j {Q^{10j²+j}[2i−1; i−1−5j] − Q^{10j²+9j+2}[2i−1; i−3−5j]},  D_{2i+1} = the same with [2i; i−5j], [2i; i−2−5j].
+
+Schur's identities are proved in v107 (Lemma P88 there), by Pascal's rule; so Lemma P82, Theorem 112 and Corollary 8 no longer depend on identities quoted from memory, only on Cauchy's summation (added 2 Dec 2026).
 
 **Lemma P82 (proved, given Lemma P88 of v107 (Schur's identities)).** For i ≥ 0:
 
@@ -145,6 +145,8 @@ In each line the exponents are those of N(r, s) after j ↦ −j where needed. �
 
   (Q)∞z₀₀ = P(2, 6),  (Q)∞z₀₁ = P(3, 4),  (Q)∞z₁₀ = P(1, 8),  (Q)∞z₁₁ = P(4, 2).
 
+These are proved in v107 in the form (Q)∞z = theta series (Theorem 118 there), by Pascal's rule (added 2 Dec 2026).
+
 **Corollary 8 (proved, given Lemma P88 of v107 (Schur's identities); the last sentence also given Theorem 118 of v107 (Rogers' identities, as theta series)).** By linearity, 𝒜\*, ℬ\*, 𝒞\* are the right sides of Theorem 111 with a_κ, b_κ, c_κ in place of u_{−κ}. With Theorem 112:
 
 | | (Q)∞·𝒜\* | (Q)∞·ℬ\* |
@@ -160,8 +162,8 @@ So 𝒜\* and ℬ\* are sums of two products (theta series)·(theta series)/(Q)�
 
 *Remarks.*
 
-1. **How a proof of the eight identities would go.** Both sides are modular forms of weight 1 on a congruence subgroup (products of two theta series in one variable, with the exponents N²/60, n²/35 on the left and M²/24, K²/280 on the right), so each identity follows from finitely many coefficients by the valence formula. With the principal congruence subgroup of level 840 the bound is of the order of Q¹⁸⁰⁰⁰, which is within reach by machine since all series are sparse; the level and the multiplier have to be written down with care. Not done.
-2. **Three quadratic fields (derivation).** The left sides are theta series of the binary form 14N² + 24n², the right sides of 35M² + 3K² (both over 840). Their discriminants belong to ℚ(√−21) and ℚ(√−105), which differ by ℚ(√5). So the forms on the two sides are of the kind that has descriptions by two imaginary quadratic fields and a real one; the real field ℚ(√5) is that of the indefinite lattice of k = 1.
+1. **How a proof of the eight identities would go.** Both sides are modular forms of weight 1 on a congruence subgroup (products of two theta series in one variable, with the exponents N²/60, n²/35 on the left and M²/24, K²/280 on the right), so each identity follows from finitely many coefficients by the valence formula. With the principal congruence subgroup of level 840 the bound is of the order of Q¹⁸⁰⁰⁰, which is within reach by machine since all series are sparse; the level and the multiplier have to be written down with care. Not done here. Done in v106 by this route (Theorem 116 there): the bound is exactly Q¹⁸⁴³², and since every term is a theta series of a coset of a binary lattice, each term is by itself a form on Γ(840) and no multiplier has to be tracked.
+2. **Three quadratic fields (derivation).** The left sides are theta series of the binary form 14N² + 24n², the right sides of 35M² + 3K² (both over 840). Their discriminants belong to ℚ(√−21) and ℚ(√−105), which differ by ℚ(√5). So the forms on the two sides are of the kind that has descriptions by two imaginary quadratic fields and a real one; the real field ℚ(√5) is that of the indefinite lattice of k = 1. v105 puts the products in these theta identities and in (★) into one ternary quadratic space (§5 of v105).
 3. **What M14 means now.** For k = 2 the homogeneous part of each negative half is (Rogers' series)·(character of M(5,7))·u₀ plus the same with u₋₁. The moduli 20, 35 and the single theta series of modulus 35·(1/2) of v103 are three descriptions of the same modular functions.
 
 ---
@@ -187,11 +189,11 @@ In A, F and H the left sides use the lattice values (from the cone sums of k = 1
 
 ## 6. Open
 
-1. (★) of §2, that is M11 for k = 2 in two lines. The left sides are (1/2πi)∮ Φ₀·W_±(Q/t) dt.
-2. The eight theta identities (Remark 1 of §4), which would make M14 a theorem.
+1. (★) of §2, that is M11 for k = 2 in two lines. The left sides are (1/2πi)∮ Φ₀·W_±(Q/t) dt. Tried in v105 without success.
+2. The eight theta identities (Remark 1 of §4), which would make M14 a theorem. Done in v106 (Theorem 116 there), so M14 is a theorem.
 3. 𝒞\*: the two sums Σ_i Q^{i²−i}c_{2i}/(Q)_{2i}, Σ_i Q^{i²}c_{2i+1}/(Q)_{2i+1}.
 4. k = 3: whether the triple sum collapses in the same way (the polynomials H_n(3, ℓ) expanded in powers of qⁿ), and which minimal model appears.
-5. The positive side (Remark 3 of §1).
+5. The positive side (Remark 3 of §1). This item led v105 to the two components with α = 3: sums with the weights Q^{(κ−2)²/4}/(Q)_κ, whose pairings are the characters χ_{r,2} of M(5,7), so the three values of the second index are the three values of α.
 6. Independent check of v98 to v104.
 
 ---

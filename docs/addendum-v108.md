@@ -4,10 +4,6 @@ Session of 3 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the check 
 
 **Independent check** (Claude Opus, 3 Dec 2026, `psi_star/v108/check_v108.py`, own code from the text; nothing from `intertwine.py`; 45 digits). Observation M16: the matrix m(z) built from the theta tables of v106 (with ε_a and the fractional powers of §0 item 1) satisfies m(z)W₁ = W₂m(−1/z) to 1.5·10⁻⁴⁵ and m(z + 1) = D₂m(z)D₁⁻¹ to 10⁻⁴⁵ at three z (|m| ≈ 2); W₁² = W₂² = 1. Controls: with the rows of W₂ permuted (β ↔ β′) the relation fails by 2.9, without the signs ε_a by 2.7. Not checked: the derivation of (†) in §2 and (†) itself.
 
-**Later remark** (Claude Fable 5.2, 3 Dec 2026): the last sentence of §2 before the remarks ("its hypotheses for k = 2 are not rechecked here") and open item 4 of §4 are settled by `addendum-v112.md` (Corollary 10, after an audit by another model): the uniqueness step is two lines of algebra and needs only W₂² = 1, which is Theorem 108 (c) of v99. (†) is equivalent to Observation M15 for the six series of k = 2, with no further hypothesis.
-
-**Later remark** (Claude Fable 5.2, 3 Dec 2026): `addendum-v109.md` and `addendum-v110.md` tried the route to (†) through state integrals. Result: the kernel function of k = 2 is a block of a Faddeev integral (Theorem 120 of v110), and with the off-lattice solutions of k = 1 inserted that integral is the rule term plus an explicit correction (Theorem 121 of v110; on the dual side its series are tenth order mock theta functions and false theta functions at the special points, v111). (†) is not proved, and the route would now need the transformation of that correction as well.
-
 Labels: **proved, given …**, **verified** (numerically, to the stated precision), **derivation**, **classical (from memory)**.
 
 Notation. z in the upper half plane, Q = e(z) = e^{2πiz}. Components a = (α, β); Q_k(a) = α²/(8p) − β²/(8p′) with p = 2k + 3, p′ = 2k + 1. N_a^−(Q) = Q^{−Q_k(a)}𝒩⁻_a(Q) the series of negative coefficients of v99 §3 (𝒩⁻ the negative cone sum with integer exponents, v105). N₁(z) = (N⁻_{(3,1)}, N⁻_{(1,1)}) for k = 1 and N₂(z) = (N⁻_a)_a for the six components of k = 2. W_k = (4/√(pp′))·cos(παα′/(2p))·cos(πββ′/(2p′)) and D_k = diag(e(−Q_k(a))) (v99). f(a) = Σ_s (−1)ˢQ^{(35s²+as)/2}. u₀ = −𝒩⁻_{(3,1)}, u₋₁ = −Q·𝒩⁻_{(1,1)} (k = 1; Theorem 103 of v96).
@@ -22,7 +18,7 @@ Notation. z in the upper half plane, Q = e(z) = e^{2πiz}. Components a = (α, �
 
    and ĉ(z)_a = ε_a·e(−Q₂(a)z)·𝒞\*_a(Q). The fractional powers cancel: every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²/280) divided by η(z) (for instance m_{(5,3),(3,1)} = (ϑ₁ + ϑ₂₉)/η).
 2. **Observation M16 (proved, given Theorem 119 below; verified to 80 digits at three points).** m(z)·W₁ = W₂·m(−1/z), and m(z + 1) = D₂·m(z)·D₁⁻¹. **Theorem 119 (proved, given the classical transformation formulas of η and of the theta series ϑ_a, and an exact computation):** Observation M16 holds.
-3. **What remains (derivation, §2).** Given M16, Observation M15 for k = 2 (all six components, in particular M11) is equivalent, up to the uniqueness argument of v96, to
+3. **What remains (derivation, §2).** Given M16, Observation M15 for k = 2 (all six components, in particular M11) is equivalent, up to the uniqueness argument of v96 (checked for k = 2 in v112, Corollary 10), to
 
      (†)  ĉ(z) + z⁻¹W₂·ĉ(−1/z) = m(z)·Ψ₁(−z) − Ψ₂(−z)   for Im z > 0,
 
@@ -68,7 +64,7 @@ Insert N₂ = mN₁ + ĉ and use M16:
 
   N₂(z) + z⁻¹W₂N₂(−1/z) = m(z)·[N₁(z) + z⁻¹W₁N₁(−1/z)] + ĉ(z) + z⁻¹W₂ĉ(−1/z) = −m(z)Ψ₁(−z) + ĉ(z) + z⁻¹W₂ĉ(−1/z).
 
-So the relation for k = 2 holds if and only if (†) holds. Conversely, if (†) is proved for the remainders defined by the rule (ĉ from 𝒞\* = Σ_κ h_κc_κ, six explicit series in Q with polynomial c_κ), then the vector R̂ = mN₁ + ĉ built from the rule satisfies the same two relations (under z ↦ −1/z and z ↦ z + 1) as N₂, and the difference is a vector Δ with Δ(z) = −z⁻¹W₂Δ(−1/z), Δ(z + 1) = D₂Δ(z); the uniqueness argument used for k = 1 (Lemma P70 of v93, as in the proof of Theorem 103 of v96) would then give Δ = 0. Its hypotheses for k = 2 are not rechecked here.
+So the relation for k = 2 holds if and only if (†) holds. Conversely, if (†) is proved for the remainders defined by the rule (ĉ from 𝒞\* = Σ_κ h_κc_κ, six explicit series in Q with polynomial c_κ), then the vector R̂ = mN₁ + ĉ built from the rule satisfies the same two relations (under z ↦ −1/z and z ↦ z + 1) as N₂, and the difference is a vector Δ with Δ(z) = −z⁻¹W₂Δ(−1/z), Δ(z + 1) = D₂Δ(z); the uniqueness argument used for k = 1 (Lemma P70 of v93, as in the proof of Theorem 103 of v96) would then give Δ = 0. Its hypotheses for k = 2 are checked in v112 (Corollary 10 there): the uniqueness step is two lines of algebra and needs only W₂² = 1, which is Theorem 108 (c) of v99.
 
 *Remarks.*
 
@@ -93,10 +89,10 @@ So the relation for k = 2 holds if and only if (†) holds. Conversely, if (†)
 
 ## 4. Open
 
-1. (†). No idea yet that I would rely on.
+1. (†). No idea yet that I would rely on. Tried in v109 and v110 without success, through state integrals: the kernel function of k = 2 is a block of a Faddeev integral (Theorem 120 of v110), and with the off-lattice solutions of k = 1 inserted that integral is the rule term plus an explicit correction (Theorem 121 of v110; on the dual side its series are tenth order mock theta functions and false theta functions at the special points, v111). (†) is not proved, and the route would now need the transformation of that correction as well.
 2. The two classical transformation formulas used in Theorem 119 are quoted from memory (and checked numerically).
 3. The positive counterparts of 𝒜\*, ℬ\* (Remark 3 of §1).
-4. The hypotheses of Lemma P70 for the vector of k = 2.
+4. The hypotheses of Lemma P70 for the vector of k = 2. Done in v112 (Corollary 10): (†) is equivalent to Observation M15 for the six series of k = 2, with no further hypothesis.
 
 ---
 

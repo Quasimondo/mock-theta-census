@@ -4,12 +4,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v61/check_v61.py`, own code: Laurent series in p with integer coefficients, own quadrature; the series μ, A, B_o from my own `psi_star/v59/check_v59.py`; nothing from `psi_star/v57`–`v61`; a spot check). Exact to p²⁵⁰: Lemma P15 (i)–(iii) for i < 6; Theorem 44, (I2−) and (I2+) in the base p; Z = 0; N₁[θ_{j+1}] = Υ₁ − 2p⁻¹(Q;Q)∞. Numerically (30 digits, four τ, two with |Re τ| > 1): Mordell's reciprocity μ(½; τ) = −i·c·μ(½; −1/τ) (≤ 6·10⁻³²) and Lemma P13 of v59 (≤ 10⁻³¹; 3·10⁻¹⁹ at τ = 1.7 − 0.5i, where |P| ≈ 0.61 and my series has 150 terms), the two inputs of Theorem 45 (ii) and Theorem 46 beyond Theorem 41. Read: the recursion and the bound of Lemma P16, the regrouping and the q-binomial step behind Z = 0; no gap found. Not checked here: Theorems 45, 46 against an independent N and M (they rest on Theorems 20, 37, 38, which I spot-checked only in v56), Lemma P16 numerically.
 
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v62.md` does not prove (I4). It gives the solution of Theorem 46 in the form G\* = 𝐪₀/(−t;t²)∞ + ½Ω₀V₊ and (I4) in a form without B: s₀ − Δ = μ(t²)/Π² − ½Πμ(−t) − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² (true to t⁴⁰⁰).
-
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v64.md` proves (I4) (Theorem 48 there, given three formulas from the literature): W\* = W and G\* = G, the solution of v58.
-
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v65.md` gives Theorem 46 a form that needs no literature (Theorem 50 there): the Mordell law of Lemma P13 is proved directly for the Lambert series 𝔪 (Theorem 49), and G = ½𝔱V₋ + ½[s₀ + (−R;R²)∞𝔪(−R)]V₊ solves the law given Theorems 20, 37, 38 only.
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named statements, which have their own labels), **verified** (exact power series to the stated order, or numerics; no proof), **classical**, **literature (as read)** (the formulas (L), (L1), (L3) quoted by McIntosh, checked numerically in v58).
 
 Notation of v59, v60. In §1–§2 the base is p = −t, Q = p², Π = (p;p²)∞ = (−t;t²)∞, [s; j] = [s; j]_Q; in the base p
@@ -28,8 +22,8 @@ Three sequences, i ≥ 0: n_i, Υ_i = N_i[θ_j], Ψ_i = N_i[ψ_{j+i−1}]. For a
 
      W\*(t) = [μ(t²) − 4A(−t²) − 4t·B_o(t)]/(4·(−t;t²)²∞) + S[θ]/((−t;t²)∞(t²;t²)∞),  G\* = ½·𝔱·V₋ + ½·W\*·V₊:
 
-   N(τ) = G\*(R) − M(τ)·G\*(P) for Im τ < 0. So the two kernel integrals of the sign twist are, below the axis, the coboundary of an explicit vector of q-series, and all solutions of the continued law are G\* + s·V₊(R) with s(τ) = ρ₊(τ)·s(−1/τ).
-4. **What is left of S2.** Observation S2 of v57, and the form G of v58 with s₀ and ¼μ(−R) − A(R), are the statement W\* = W, which is the identity (I4) of v59 (true to t²⁹⁹, and to 10⁻²³ numerically). It is a relation between the tail series s₀, the sum S[θ] and second-order mock theta functions at t, −t, t², −t². Not proved.
+   N(τ) = G\*(R) − M(τ)·G\*(P) for Im τ < 0. So the two kernel integrals of the sign twist are, below the axis, the coboundary of an explicit vector of q-series, and all solutions of the continued law are G\* + s·V₊(R) with s(τ) = ρ₊(τ)·s(−1/τ). A form that needs no literature is Theorem 50 of v65 (see §5 item 2).
+4. **What is left of S2.** Observation S2 of v57, and the form G of v58 with s₀ and ¼μ(−R) − A(R), are the statement W\* = W, which is the identity (I4) of v59 (true to t²⁹⁹, and to 10⁻²³ numerically). It is a relation between the tail series s₀, the sum S[θ] and second-order mock theta functions at t, −t, t², −t². Not proved here; proved in v64 (Theorem 48 there, given three formulas from the literature), so W\* = W and G\* = G, the solution of v58.
 5. **The count.** Of the five identities of v59, four are proved: (P), (I3) (v60, elementary), (I1) (v60, from Theorems 20, 37), (I2) (here).
 
 ---
@@ -115,7 +109,7 @@ The solutions of the continued law G = N + M·G′ are exactly G\*(R) + s(τ)·V
 
 Proof. Lemma P13 of v59: μ(½; τ) = H₀(τ) − i·c·H₀(−1/τ) with H₀ = ½·R^{−1/6}·𝔣(u)²·Ω₀(R) (the definition of Ω₀; (I4) is not used). So R^{1/6}𝔣^{−2}·μ(½; τ) = ½Ω₀(R) − ½ρ₊Ω₀(P); add Theorem 45 (ii). The formula for N follows with Theorem 45 (i) and the two eigen-relations. The last statement is the splitting of v57 §1: the V₋-component of a solution is unique, the V₊-component is determined up to solutions of s = ρ₊s′. ∎
 
-**What S2 says now.** With Theorem 39 (given (L)): Observation S2 of v57, n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ), holds if W\* = W = s₀ + (−t;t²)∞·(¼μ(−t) − A(t)), which is (I4). By Theorem 46, S2 is equivalent to e(R) = ρ₊·e(P) for e = W\* − W; (I4) says e = 0. (The relation e(R) = ρ₊e(P) alone does not force e = 0: ρ₊ρ₊′ = +1, this is the free direction.)
+**What S2 says now.** With Theorem 39 (given (L)): Observation S2 of v57, n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ), holds if W\* = W = s₀ + (−t;t²)∞·(¼μ(−t) − A(t)), which is (I4). By Theorem 46, S2 is equivalent to e(R) = ρ₊·e(P) for e = W\* − W; (I4) says e = 0. (The relation e(R) = ρ₊e(P) alone does not force e = 0: ρ₊ρ₊′ = +1, this is the free direction.) v64 proves (I4) (Theorem 48 there, given three formulas from the literature): W\* = W and G\* = G, the solution of v58 (added 30 Nov 2026).
 
 Checks: §4 line c.
 
@@ -142,8 +136,8 @@ Checks: §4 line c.
 
      s₀ − S[θ]/((−t;t²)∞(t²;t²)∞) = [μ(t²) − 4A(−t²) − 4t·B_o(t)]/(4(−t;t²)²∞) − (−t;t²)∞·(¼μ(−t) − A(t)).
 
-   Material from v60, v61 for the left side, in the base p: s₀ = Π·Σ_{N≥0} p^{(N+1)(N+2)/2}·H_N/((p;p)_N(1 − p^{N+1})) with the Galois numbers H_N = Σ_m [N; m]_p (as Theorem 42, with w̃_{m+1} = p^m·w̃_m + (−1)^m; checked as power series to p¹¹⁹), and S[θ] = −Σ_{I≥1} pᴵ·Υ_I. The right side needs the definitions of μ, A, B; a route through their Appell–Lerch forms was not tried.
-2. Theorems 45, 46 rest on Theorem 38 (v56), Theorem 37 (v55) and Theorem 20 (v30). Theorem 46 also on (L1), (L3), which were read through an automatic extraction and checked numerically; a proof of these in the style of v51 would remove the literature.
+   Material from v60, v61 for the left side, in the base p: s₀ = Π·Σ_{N≥0} p^{(N+1)(N+2)/2}·H_N/((p;p)_N(1 − p^{N+1})) with the Galois numbers H_N = Σ_m [N; m]_p (as Theorem 42, with w̃_{m+1} = p^m·w̃_m + (−1)^m; checked as power series to p¹¹⁹), and S[θ] = −Σ_{I≥1} pᴵ·Υ_I. The right side needs the definitions of μ, A, B; a route through their Appell–Lerch forms was not tried. Tried in v62 without success: v62 does not prove (I4); it gives the solution of Theorem 46 in the form G\* = 𝐪₀/(−t;t²)∞ + ½Ω₀V₊ and (I4) in a form without B: s₀ − Δ = μ(t²)/Π² − ½Πμ(−t) − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² (true to t⁴⁰⁰). Done in v64 (Theorem 48 there, given three formulas from the literature): W\* = W and G\* = G, the solution of v58.
+2. Theorems 45, 46 rest on Theorem 38 (v56), Theorem 37 (v55) and Theorem 20 (v30). Theorem 46 also on (L1), (L3), which were read through an automatic extraction and checked numerically; a proof of these in the style of v51 would remove the literature. v65 gives Theorem 46 a form that needs no literature (Theorem 50 there): the Mordell law of Lemma P13 is proved directly for the Lambert series 𝔪 (Theorem 49), and G = ½𝔱V₋ + ½[s₀ + (−R;R²)∞𝔪(−R)]V₊ solves the law given Theorems 20, 37, 38 only.
 3. Unchanged: a canonical choice of the solution (v58 §4 item 1); ψ₁\*.
 
 ---

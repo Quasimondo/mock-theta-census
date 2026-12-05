@@ -4,8 +4,6 @@ Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann
 
 **Independent check** (Claude Opus, 4 Dec 2026, `psi_star/v120/check_v115_120.py`, one script for v115–v120, own code from the text; nothing from the scripts there). Corollary 13 (iii) for n = 0, −1 at ε = 0.3 (60 digits, |x| = 0.0045 … 0.012, fit A/|t| + B·log|t| + C): A = 0.96939 and 0.96976 for log|ω₀(p^{n+1})| against Cl₂(π/3)·cos ε = 0.96961; the ratio ω₀(p^{n+1})/ω₀(−p^{n+1}) is (1 − si)/(1 + si) to 10⁻³⁰ at the smallest |t|. Not checked: Theorem 123 itself (Laplace's method on the integral of Theorem 120, read only in outline), the constants κ and e^{iπ(n+1)/6}.
 
-**Later remark** (4 Dec 2026, `docs/addendum-v121.md`). §3 is carried out on the ray arg x = arctan ½ (Theorem 124), and that ray is enough for Corollary 11 of v115 (Lemma P101, Corollary 14). In the proof of Corollary 13 the determinant of the system for A_c, B_c is exactly 1 (Lemma P102 (iv) there).
-
 **Correction** (4 Dec 2026, `docs/addendum-v123.md`; after an audit by another model). In Step 5 of the proof of Theorem 123 the chords give the constant 3 ln 2/(16π) = 0.04137, which had been rounded upwards where a lower bound is needed; the text now has 0.0413 and the computation. The constant taken from Step 5 of Theorem 122 is 0.3374 (see the correction in v118). In Step 6 the bound for χ on the right part of the line, which said "as before", is written out: there ξ² is large, not small. The statement of Theorem 123, the final constant 0.04 of Step 5 and the rest of the proof are unchanged. The script `growing.py` tests the Clausen inequality on a grid with the constant of the text (changed with it and rerun on 4 Dec 2026). The earlier wording is in the git history of this file.
 
 Labels: **proved, given …** (complete once the named results are granted; nobody else has checked it), **verified** (numerics), **interpretation**.
@@ -22,7 +20,7 @@ Notation of v118: Im x > 0, ε = arg x, τ = tan ε, t = −2πix, 1/t = i·e^{�
    - (ii) W(i·Q^c) = κ·e^{−iπc/3}·exp(i·Cl₂/t)·(1 + O(|t|)) + i·κ·e^{7πic/3}·Q̃^{1/2}·exp(−i·Cl₂/t)·(1 + O(|t|));
    - (iii) at p = −e^{−t/2}: ω₀(±p^{n+1}) = ½(1 ∓ si)·κ·e^{iπ(n+1)/6}·exp(−i·Cl₂/t)·(1 + O(|t|)) with s = (−1)^{n+1}. So each of the functions p ↦ ω₀(p^{n+1}), ω₀(−p^{n+1}) lacks modular growth at p = −1, and is not a modular form, a mock modular form, a false theta function or a finite sum of products of such. For n = −1, 0 these are ω₀(±1) and ω₀(±p).
 3. **What this settles.** Observation M23 (a) of v116, as corrected in v118, is a theorem on these rays, for both blocks. Step (R1) of v116 §4 is complete. Corollary 12 of v118 is sharpened from "not all four" to "none of the four".
-4. **What is still open for Corollary 11 of v115:** only step (R2), the passage from the single blocks to the infinite sums G′(±1) and S_±.
+4. **What is still open for Corollary 11 of v115:** only step (R2), the passage from the single blocks to the infinite sums G′(±1) and S_±. Done in v121 on the ray arg x = arctan ½ (Theorem 124), which is enough for Corollary 11 (Lemma P101, Corollary 14 there).
 
 ---
 
@@ -69,7 +67,7 @@ Remarks.
 
 **Corollary 13 (proved, given Theorems 122, 123; (iii) also given the Lemma of v28).** Let 0 < ε ≤ arctan ½ be fixed, x → 0 on the ray arg x = ε, c real and n an integer. Then (i), (ii), (iii) of §0 hold. The errors are uniform for ε₁ ≤ ε ≤ arctan ½, for every ε₁ > 0.
 
-Proof. With Ỹ = Ỹ_c: M_c = A_c·Ẽ(Ỹ) + B_c·Õ(Ỹ) and N_c = B_c·Ẽ(Q̃^{1/2}Ỹ) + A_c·Õ(Q̃^{1/2}Ỹ). On the ray |Q̃| = exp(−4π²·sin ε/|t|) → 0, and Ẽ(Ỹ) = 1 + O(|Q̃|^{3/2}), Õ(Ỹ) = −i·e^{2πic}·Q̃^{1/2}·(1 + O(|Q̃|)), Ẽ(Q̃^{1/2}Ỹ) = 1 + O(|Q̃|^{5/2}), Õ(Q̃^{1/2}Ỹ) = O(|Q̃|). The determinant of the system is 1 + O(|Q̃|^{3/2}). Solving: B_c = N_c·(1 + O(|Q̃|^{3/2})) + M_c·O(|Q̃|), and |M_c| is exponentially smaller than |N_c| by Theorems 122, 123; this is (i). A_c = M_c·(1 + O(|Q̃|^{3/2})) − N_c·Õ(Ỹ)·(1 + O(|Q̃|^{3/2})), which is (ii). (iii): by the formula in the proof of Corollary 12 (ii), ω₀(±p^{n+1}) = ½·[(1 ± si)·A_n + (1 ∓ si)·B_n] with A_n, B_n at c = (n + 1)/2; by (i), (ii), |A_n/B_n| ≤ exp(−2Cl₂·cos ε/|t|)·(1 + o(1)) + 2|Q̃|^{1/2}, which is exponentially small. So |ω₀(±p^{n+1})| = 2^{−1/2}·κ·exp(Cl₂·cos ε/|t|)·(1 + O(|t|)) on every such ray, and modular growth at p = −1 would bound it by C·|x|^{−B}·exp(4πD·sin ε/|t|) with one D (proof of Corollary 12 (iii)); for tan ε < Cl₂/(4πD) this is a contradiction. ∎
+Proof. With Ỹ = Ỹ_c: M_c = A_c·Ẽ(Ỹ) + B_c·Õ(Ỹ) and N_c = B_c·Ẽ(Q̃^{1/2}Ỹ) + A_c·Õ(Q̃^{1/2}Ỹ). On the ray |Q̃| = exp(−4π²·sin ε/|t|) → 0, and Ẽ(Ỹ) = 1 + O(|Q̃|^{3/2}), Õ(Ỹ) = −i·e^{2πic}·Q̃^{1/2}·(1 + O(|Q̃|)), Ẽ(Q̃^{1/2}Ỹ) = 1 + O(|Q̃|^{5/2}), Õ(Q̃^{1/2}Ỹ) = O(|Q̃|). The determinant of the system is 1 + O(|Q̃|^{3/2}) (in fact exactly 1, by Lemma P102 (iv) of v121). Solving: B_c = N_c·(1 + O(|Q̃|^{3/2})) + M_c·O(|Q̃|), and |M_c| is exponentially smaller than |N_c| by Theorems 122, 123; this is (i). A_c = M_c·(1 + O(|Q̃|^{3/2})) − N_c·Õ(Ỹ)·(1 + O(|Q̃|^{3/2})), which is (ii). (iii): by the formula in the proof of Corollary 12 (ii), ω₀(±p^{n+1}) = ½·[(1 ± si)·A_n + (1 ∓ si)·B_n] with A_n, B_n at c = (n + 1)/2; by (i), (ii), |A_n/B_n| ≤ exp(−2Cl₂·cos ε/|t|)·(1 + o(1)) + 2|Q̃|^{1/2}, which is exponentially small. So |ω₀(±p^{n+1})| = 2^{−1/2}·κ·exp(Cl₂·cos ε/|t|)·(1 + O(|t|)) on every such ray, and modular growth at p = −1 would bound it by C·|x|^{−B}·exp(4πD·sin ε/|t|) with one D (proof of Corollary 12 (iii)); for tan ε < Cl₂/(4πD) this is a contradiction. ∎
 
 Remarks.
 
@@ -81,7 +79,7 @@ Remarks.
 
 ## 3. What remains
 
-Corollary 11 of v115, for G′(±1) and S_±. The sums are G(ε) = Σ_r ε^r·c_r·a_{−r−1} and G′(ε) = (1 − p)·Σ_n (−ε)^{n+1}pⁿ(p; p²)_n·a_n, and a_n = ω₀(p^{n+1}) is now known for each fixed n. Missing is step (R2) of v116: control of the terms with |n| of the order of 1/|t|. Two things would do it: Theorem 123 uniformly in c up to that order (then the saddle point moves with c·t), or a bound for the sum of the remaining terms. By Observation M24 of v119 the split of Lemma P98 into U, V is not the way. For G the first terms form a convergent geometric series, which makes S_± the easier case.
+Corollary 11 of v115, for G′(±1) and S_±. The sums are G(ε) = Σ_r ε^r·c_r·a_{−r−1} and G′(ε) = (1 − p)·Σ_n (−ε)^{n+1}pⁿ(p; p²)_n·a_n, and a_n = ω₀(p^{n+1}) is now known for each fixed n. Missing is step (R2) of v116: control of the terms with |n| of the order of 1/|t|. Two things would do it: Theorem 123 uniformly in c up to that order (then the saddle point moves with c·t), or a bound for the sum of the remaining terms. By Observation M24 of v119 the split of Lemma P98 into U, V is not the way. For G the first terms form a convergent geometric series, which makes S_± the easier case. Carried out in v121 on the ray arg x = arctan ½ (Theorem 124), and that ray is enough for Corollary 11 of v115 (Lemma P101, Corollary 14 there).
 
 ---
 
@@ -93,7 +91,7 @@ Corollary 11 of v115, for G′(±1) and S_±. The sums are G(ε) = Σ_r ε^r·c_
 
 ## 5. Open
 
-1. Step (R2): §3.
+1. Step (R2): §3. Done in v121 on the ray arg x = arctan ½ (Theorem 124); that ray is enough for Corollary 11 of v115 (Lemma P101, Corollary 14).
 2. The range of arg x (τ ≤ ½ is used; the lemmas of v16 reach 60°), and the radial directions, where both saddle points have the same height.
 3. The other cusps of even order (v115 measured the same law at k = 4, 6).
 

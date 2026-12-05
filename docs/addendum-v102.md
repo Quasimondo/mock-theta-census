@@ -4,8 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: test the i
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v103/check_v98_103.py`, one script for v98–v103, own code from the text; nothing from the scripts of v98–v103). Kronecker's identity at x = y, two points (4·10⁻³⁰). Theorem 110: u_j as the contour integral on |t| = 0.6 at Q = 0.25 + 0.15i against the double sums of v92, j = 0, −1, 2 (≤ 1.4·10⁻³⁰). Not checked: M13 (k = 4, 5), the proof of Lemma P81.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v103.md` tries to prove M11 in the form of Theorem 110 (c) and does not succeed (open item 1 of §5). It finds that for k = 2 the rule splits into theta quotients of modulus 35 times u₀ and u₋₁, plus a remainder (Observation M14 there).
-
 Labels: **proved**, **verified** (exact power series to the stated order, or numerically to the stated error), **derivation**, **classical (from memory)**.
 
 Notation of v99 to v101: 0 < |Q| < 1; p = 2k + 3, p′ = 2k + 1; N_a^−(Q) the series of negative coefficients of the component (α, β); P₁, P₃ the cone sums of k = 1; u_j = Ĝ(−Qʲ), j ∈ ℤ, the lattice values of the member y = q at 1/q (Theorem 94 (b) of v92; u₀ = −P₁ and u₋₁ = −Q·P₃ by Theorem 103 of v96; u_j = 1 − Q^{j−1}u_{j−1} + Q^{j−2}u_{j−2}). [A; B] is the Gaussian binomial in Q, (x)ₙ = (x;Q)ₙ, 1/(Q)ₙ = 0 for n < 0, θ(x) = (x;Q)∞(Q/x;Q)∞. R_{k,ℓ}, R^{(3)}_{k,ℓ}, e₀, e₀′, c_i, c = c_{k−1}, m = n_{k−1}, χ_r as in v101 §1.
@@ -41,7 +39,7 @@ Notation of v99 to v101: 0 < |Q| < 1; p = 2k + 3, p′ = 2k + 1; N_a^−(Q) the 
 
    For k = 1 the kernel is 1/(t;Q)∞, and the statement is a theorem (Corollary 7).
 6. **Numerics.** The new form, computed from L alone (no lattice values, no three-term relation), equals the cone sums for k = 2, 3 (F₁ and F₃, all ℓ) to Q³⁰⁰. **Observation M13 (verified to Q³⁰⁰):** the same for k = 4 and k = 5, eighteen further identities; v101 had left k ≥ 4 untested. The integrals: 10⁻³⁰ at two Q.
-7. **Not done.** A proof of M11. What is gained is the form of the statement: a constant-term identity between a theta quotient times a one-variable q-hypergeometric kernel and an indefinite theta series.
+7. **Not done.** A proof of M11 (tried in v103 without success). What is gained is the form of the statement: a constant-term identity between a theta quotient times a one-variable q-hypergeometric kernel and an indefinite theta series.
 
 ---
 
@@ -185,7 +183,7 @@ Parts C, C1 and E do not use the lattice values: they compare the cone sums of t
 
 ## 5. Open
 
-1. A proof of M11, now in the form: for the kernel 𝒦 of F₁(k, ℓ), −½(Q)∞³·(1/2πi)∮ θ(t²)/θ(t)²·𝒦(t) dt is the negative cone sum of the lattice (2k + 3, 2k + 1). For k = 1 this is Corollary 7, proved through the modular chain of v94 to v96; a direct proof (expanding the integrand, a constant-term identity) is not known to me and would be the model for all k.
+1. A proof of M11, now in the form: for the kernel 𝒦 of F₁(k, ℓ), −½(Q)∞³·(1/2πi)∮ θ(t²)/θ(t)²·𝒦(t) dt is the negative cone sum of the lattice (2k + 3, 2k + 1). For k = 1 this is Corollary 7, proved through the modular chain of v94 to v96; a direct proof (expanding the integrand, a constant-term identity) is not known to me and would be the model for all k. Tried in v103 without success: v103 tries to prove M11 in the form of Theorem 110 (c). It finds that for k = 2 the rule splits into theta quotients of modulus 35 times u₀ and u₋₁, plus a remainder (Observation M14 there).
 2. The kernels: 𝒦_{2,ℓ} is a single sum. Whether 𝒦_{k,ℓ} has a closed form, satisfies a q-difference equation in t, or is 1/(t;Q)∞ times something recognisable, was not examined.
 3. The modular behaviour of the integral directly: 1/(t;Q)∞ is one half of a theta function, and its transform is the kernel of the state integrals of v24. This would connect Corollary 7 with the route of v96 and might give the period relation for general k (open item 1 (ii) of v101).
 4. The same form for σ\* (Observation M12 of v101), F₂ and F₄.

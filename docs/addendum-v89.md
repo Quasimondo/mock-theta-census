@@ -4,8 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the member
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v90/check_v89_90.py`, own code from the text; q-Borel sums as in my v82 check, Hi and Tt as in my v85 check; nothing from `limit_q.py`, `flat_q.py` or the scripts of v90; a spot check, 30 digits at B = Q = 0.3 + 0.25i, z = 0.7 − 0.4i, generic directions). Theorem 90 (a): f^E_μ − R_μ/(1+E) − (K₁ − c₁R_μ) is 2.7·10⁻⁷ and 2.7·10⁻⁹ at 1 + E = 10⁻⁶, 10⁻⁸ (so O(1+E)); (b) L₋₁R_μ = 0, L₋₁𝒢̃_μ = 1, L₋₁𝒰_μ = 1 (≤ 10⁻³⁰); (c) 𝒢̃_μ = 𝒢̃_{1/μ} and 𝒢^∘ the same at two directions (≤ 10⁻³⁰); (d) the closed form of μ∂_μR_μ and the relation between 𝒰_μ and 𝒢̃_μ (≤ 5·10⁻³¹). Observation M7 (Theorem 92 of v90) at three d (≤ 2.4·10⁻²⁹, and 4·10⁻³⁰ at a second z), with Ĝ_d built from Hi, Tt and Θ_d of v85, v86. Not checked: Theorem 91 (it needs the integrals), Lemmas P61–P63.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): Observation M7 is proved in `addendum-v90.md` (Theorem 92), so the Corollary of §4 holds without the condition: M5 of v86 is proved, and M4 is proved given Theorem 89. §6 item 1 is done; on §4 Remark 2: the proof does not need the statement about solutions with simple poles on one spiral, it uses the direction as a second variable.
-
 Labels: **proved**, **proved, given …**, **verified** (numerics, 30 digits), **classical** (quoted from memory, checked numerically here).
 
 Notation of v81–v88. A base B with 0 < |B| < 1, J = (B;B)∞, j(t) = j(t; B), θ₁(x) = j(−x), σ the operator (σu)(z) = u(z/B). The family: (E_{B,E}) is F = 1 + (z/B)σF + E(z/B²)σ²F, and f^E_μ is its q-Borel sum in the direction μ ∉ B^ℤ (Theorem 78; −E ∉ B^{−ℕ₀}). The member y = q at the base B, that is at q = 1/B, is E = −1:
@@ -50,11 +48,11 @@ The lattice is −B^ℤ; the spiral of μ is S_μ = −μ⁻¹B^ℤ. The flat so
    - By Theorem 91 a solution 𝒰_μ + t·R_μ is carried to 𝒰_μ + (t/x)·R_μ. So among the solutions with poles on one spiral the law singles out t = 0.
    - Ĝ_d has t = τ(d). The law would need τ_Q(d) = τ_P(d′)/x for the corresponding d′ at the base P². This fails (at α = 0.2 + 0.1i, x = 0.3 − 0.6i: −0.10 − 0.18i or 0.42 + 0.86i against −0.02 + 1.15i or 0.54 + 0.51i, for the two signs of d and of d′; computed in the session): τ is built from the base Q^{1/2}, whose image under the law is P⁴ and not P. So a single direction d fails unless τ vanishes on both sides.
    - The mean of Ĝ_d and Ĝ_{1/d} is ½(𝒰_μ + 𝒰_{1/μ}) + ½τ(d)(R_μ − R_{1/μ}). At the three points of order two μ ≡ 1/μ, the last term vanishes, and the three sets of v86 are Ĝ^{(k)} = 𝒰_{μ_k} for μ₁ = −Q^{1/2}, μ₂ = Q^{1/2}, μ₃ = −1.
-   - **M4 (proved, given M7).** α ↦ α/x maps μ₁, μ₂, μ₃ to −P, −1, P, the directions of the sets 1, 3, 2 at the base P². So Theorem 91 (b) is M4.
-   - **M5 (proved, given M7).** 𝒰_μ is a function of z, μ and Q. Under x → x + 1, Q is unchanged and Q^{1/2} changes sign, so μ₁ and μ₂ are exchanged and μ₃ is fixed.
+   - **M4 (proved, given M7, which is Theorem 92 of v90).** α ↦ α/x maps μ₁, μ₂, μ₃ to −P, −1, P, the directions of the sets 1, 3, 2 at the base P². So Theorem 91 (b) is M4. M7 is proved in v90 (Theorem 92), so M4 is proved, given Theorem 89.
+   - **M5 (proved, given M7, which is Theorem 92 of v90).** 𝒰_μ is a function of z, μ and Q. Under x → x + 1, Q is unchanged and Q^{1/2} changes sign, so μ₁ and μ₂ are exchanged and μ₃ is fixed. M7 is proved in v90 (Theorem 92), so M5 is proved.
    - For a general direction the mean over d and 1/d does not satisfy the law (the τ terms do not cancel); the analogue of Theorem 83 that v86 §3 Remark 1 looked for is Theorem 91 (b) for 𝒰_μ, not a statement about Ĝ_d.
 5. **Lemmas.** P61: the sums of two neighbouring members are related by g^s_ν(z) = 1 + (1 + s/B)(z/B)·g^{s/B}_ν(z/B). P62: if L₋₁u = 0 then L₋₁[(z∂_z + λ(−cz))u] = (z/B²)σ²u. P63: ℬ₀(½) = 0 below the axis, by the argument of Theorem 89 (v86 had it from Theorem Y above the axis and numerically below).
-6. **Not done.** A proof of M7: it is a connection formula between the solutions at z = 0 (the Hi of v85) and those at z = ∞ (R_μ, n). The question of v86 §0 item 8, which solution is the other side of 𝒢(z; q) off the lattice, is not answered: every 𝒰_μ respects the law, no direction is fixed by the whole modular group, and 𝒢^∘ has poles on the lattice.
+6. **Not done.** A proof of M7: it is a connection formula between the solutions at z = 0 (the Hi of v85) and those at z = ∞ (R_μ, n). (Done in v90, Theorem 92.) The question of v86 §0 item 8, which solution is the other side of 𝒢(z; q) off the lattice, is not answered: every 𝒰_μ respects the law, no direction is fixed by the whole modular group, and 𝒢^∘ has poles on the lattice.
 
 ---
 
@@ -177,14 +175,14 @@ So 𝒰^Q_μ = L[𝒰^P_ν].
 
 **Observation M7 (verified here; proved in v90: Theorem 92 there).** As in §0 item 3.
 
-**Corollary (proved, given M7).** M4 and M5 of v86, as in §0 item 4.
+**Corollary (proved, given M7, which is Theorem 92 of v90).** M4 and M5 of v86, as in §0 item 4. M7 is proved in v90 (Theorem 92), so the Corollary holds without the condition: M5 of v86 is proved, and M4 is proved given Theorem 89.
 
 *Proof.* τ(d) + τ(1/d) = 0: by (λ2), λ_{Q^{1/2}}(1/d) = 1 − λ_{Q^{1/2}}(d), and the direction of 1/d is Q^{1/2}/d² = Q/μ, with λ_Q(Q/μ) = λ_Q(1/μ) − 1 = −λ_Q(μ). For the three sets: C₂ = {−1} has μ = Q^{1/2} and τ(−1) = ½ − ½ − 0 = 0. C₁ = {i, −i} = {d, 1/d} has μ = −Q^{1/2} for both, so the mean is 𝒰_{−Q^{1/2}}. C₃ = {iQ^{1/4}, 1/(iQ^{1/4})} has μ = −Q and −1, the same direction, R_{−Q} = R₋₁ and 𝒰_{−Q} = 𝒰₋₁, so the mean is 𝒰₋₁. The directions −Q^{1/2}, Q^{1/2}, −1 are α = ½ − x/2, −x/2, ½, and e^{2πiα/x} = −P, −1, P; at the base P² these are the directions of the sets 1, 3, 2. Theorem 91 (b) gives M4. M5 as in §0. ∎
 
 *Remarks.*
 
 1. **The lattice.** By Theorem 87 (b) of v86 the three Ĝ^{(k)} agree on the lattice with the Ĝ of v85. Given M7 this says that 𝒰_μ at z = −Qᵏ has the same value for the three μ of order two, and by M4 these values follow the law of the integrals: the rows a = ½, ½ + x of M4, which v86 §3 Remark 4 named as the missing first step.
-2. **What a proof of M7 needs.** Both sides solve L₋₁u = 1 with simple poles on S_μ only, so the difference solves the equation without the 1 with simple poles on S_μ. I did not prove that such a solution is a multiple of R_μ, and the constant τ(d) needs a connection formula: Ĝ_d is written with Hi(±ζ), the solutions at z = 0, and 𝒰_μ with the solutions at z = ∞.
+2. **What a proof of M7 needs.** Both sides solve L₋₁u = 1 with simple poles on S_μ only, so the difference solves the equation without the 1 with simple poles on S_μ. I did not prove that such a solution is a multiple of R_μ, and the constant τ(d) needs a connection formula: Ĝ_d is written with Hi(±ζ), the solutions at z = 0, and 𝒰_μ with the solutions at z = ∞. The proof of M7 in v90 (Theorem 92) does not need the statement about solutions with simple poles on one spiral; it uses the direction as a second variable.
 3. **τ.** Its poles in d are at d ∈ Q^{ℤ/2} and d² ∈ Q^{ℤ+1/2}, three modulo the base Q^{1/2}; so it has three zeros there. One is d = −1.
 
 ---
@@ -216,7 +214,7 @@ Line 4, (b): ℬ₀′(½) is computed by the trapezoidal rule with 24 points on
 
 ## 6. Open items
 
-1. A proof of M7 (§4 Remark 2).
+1. A proof of M7 (§4 Remark 2). Done in v90 (Theorem 92); see §4 Remark 2.
 2. The other side of 𝒢(z; q) off the lattice (§0 item 6). New here: the candidates respected by the law are the 𝒰_μ; the mean over the three points of order two is the only combination of them fixed by the whole modular group, as in v86.
 3. M1, M2, M3 of v85 (the lattice values and the Maass waveform at z = −1) are untouched.
 4. An independent check: Theorems 90, 91 and M7 with other code; the expansion in the proof of Theorem 91.

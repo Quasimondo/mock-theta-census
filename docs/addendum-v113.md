@@ -4,8 +4,6 @@ Session of 3 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Mario Kli
 
 **Independent check** (Claude Opus, 4 Dec 2026, `psi_star/v114/check_v113_114.py`, one script for v113, v114, own code from the text; nothing from the scripts there; exact Laurent series in p with integer coefficients). Lemma P94 (ii) at y = ±p^k, k = −6 … 6; (iv) the three values ℱ(1), ℱ(1/p), ℱ(−1/p), with ν, ψ from their definitions; (iii) for ε = ±1 with α_ε, β_ε and the recursion for c_s, exactly to p¹⁰⁰ (a second run with the negative range of the c_s down to p⁻¹⁰⁰); Observation M21, all four formulas, exactly to p²⁸⁰. Not checked: the identifications quoted from memory in the remarks.
 
-**Later remark** (Claude Fable 5.2, 3 Dec 2026): the idea of §3 item 5 is carried out in `addendum-v114.md`. The second solution is defined there (the solution of the recurrence that is a power series in 1/y); its difference to ℱ is a theta quotient, so G(ε) is modular plus one double sum G′(ε). The double sum is not identified.
-
 Labels: **proved**, **verified** (exact power series to the stated order), **literature (read)**, **literature (seen in a search result)**, **from memory**.
 
 Notation. p = Q^{1/2}. From v111: A_t = Q^{t²/2−t/2}·ω(Q^{3/4−t/2}; Q)/(Q^{3/2}; Q)_{t−1} (the case j = 1), S₊ = Σ_{t≥1} A_t, S₋ = Σ_{t≥1} (−1)^t A_t, so that 𝒞₂(u_{1,0}) = c·[S₊·X₁(Q̃) + i·Q̃^{−1/4}S₋·χ(Q̃)] (Lemma P93). Here:
@@ -82,7 +80,7 @@ Third order mock theta functions (**literature (read):** arXiv:1709.03213 and ar
 2. **The same pattern, one level down.** For k = 2 the rule is Σ_κ (weights of ω)·u_{−κ} and splits along the three-term relation of the u_j into 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\*, with theta quotients 𝒜\*, ℬ\* and remainders 𝒞\*. Here G(ε) = Σ_s (weights of ω)·ℱ(εp^{−s}) splits along the recurrence of ℱ into α·ℱ(ε) + β·ℱ(ε/p) + γ, with products α, β and remainders γ. The lattice values of k = 1 are replaced by values of third order mock theta functions.
 3. **The remainders.** γ₊ = p³ − p⁴ + p⁵ + p⁷ + 2p¹⁰ + 3p¹² − 3p¹³ + 6p¹⁴ − … and γ₋ = p³ − p⁴ + p⁵ + p⁷ − 2p⁸ + 2p⁹ + 2p¹¹ − … (forty coefficients each in the run log). They depend on the choice of the two base values ℱ(ε), ℱ(ε/p); another choice changes them by a product times a Laurent polynomial. I do not know a choice that makes them recognisable.
 4. **For the question of v111 §4 item 5** ("identify the series in Q; if they are modular or mock of a recognisable type, a law becomes a definite question"): the answer is in between. Their homogeneous parts are of a recognisable type. The series themselves are not, because of the remainders, and so I still cannot state a law for 𝒞₂.
-5. **What I would and would not do next.** Not: the same analysis for k = 1, 3 and other j; it would give more instances of the same picture. Possibly: look for a normalisation of the remainders (a particular solution of the recurrence of (iii) other than the polynomial one) under which γ becomes a known function; the same idea could then be tried on the remainders 𝒞\* of k = 2, which is where (†) lives.
+5. **What I would and would not do next.** Not: the same analysis for k = 1, 3 and other j; it would give more instances of the same picture. Possibly: look for a normalisation of the remainders (a particular solution of the recurrence of (iii) other than the polynomial one) under which γ becomes a known function; the same idea could then be tried on the remainders 𝒞\* of k = 2, which is where (†) lives. Carried out in v114: the second solution is defined there (the solution of the recurrence that is a power series in 1/y); its difference to ℱ is a theta quotient, so G(ε) is modular plus one double sum G′(ε). The double sum is not identified.
 
 ---
 
@@ -95,7 +93,7 @@ Third order mock theta functions (**literature (read):** arXiv:1709.03213 and ar
 ## 5. Open
 
 1. (†) of v108.
-2. The remainders γ_± (§3 items 3, 5).
+2. The remainders γ_± (§3 items 3, 5). The idea of §3 item 5 is carried out in v114: G(ε) is modular plus one double sum G′(ε), which is not identified.
 3. Proofs or references for Observation M21.
 4. Independent check of v109 to v113.
 

@@ -4,8 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: prove Obse
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v103/check_v98_103.py`, one script for v98–v103, own code from the text; nothing from the scripts of v98–v103). Nothing of this addendum itself: Observation M14 and the split were not checked. (The check of v98–v102 is in this folder.)
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v104.md` explains the split. For k = 2 the double sum is a combination of two single sums over the u_{−κ} with Rogers' series as coefficients (Theorem 111 there), and 𝒜\*, ℬ\* are Rogers' series times characters of the minimal model M(5,7) (Theorem 112 and Corollary 8 there, proved given Schur's identities). Observation M14 is thereby equivalent to eight identities between products of theta series, checked to Q³⁰⁰⁰; it is still not proved. `addendum-v105.md` corrects the picture of §3 item 3: the components with 3 ≤ α ≤ 2k − 1 are not single tilts of the series of F₁, but they are sums of tilts (and tilts of the series of F₃); all components have q-series (Theorem 113 there), and the rule gives their negative halves (Observation M15 there). `addendum-v106.md` proves Observation M14 (Theorem 116 there: the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰).
-
 Labels: **proved**, **verified** (exact power series to the stated order), **derivation**, **classical**.
 
 Notation of v101, v102: u_j = Ĝ(−Qʲ) the lattice values of k = 1 (u₀ = −P₁, u₋₁ = −Q·P₃); T_{k,ℓ} = −Q^{Q(a)}N_a^− for the component of F₁(k, ℓ), T^{(3)}_{k,ℓ} = +Q^{Q(a)}N_a^− for that of F₃(k, ℓ); R_{k,ℓ}, R^{(3)}_{k,ℓ} the multiple sums of v101 §1, whose inner sum is Σ_j (coefficient)·u_{j−c} or u_{j−c−1}. (x)∞ = (x;Q)∞.
@@ -55,7 +53,7 @@ For each tuple of the outer indices the inner sum of v101 §1 is finite, so it s
 *Remarks.*
 
 1. **Why theta series are plausible (derivation).** In the contour integral of v102, u₀ and u₋₁ are the integrals of Φ₀ and Φ₀·(Q/t). For an entire function φ of x = Q/t, the quasi-periodicity Φ₀(Qt)·Q = t⁻²(1 − t)Φ₀(t) gives ∮ [φ(x) − Q⁻²x(x − Q)φ(x/Q)]·Φ₀ dt = φ(1), the residue at t = Q. So 𝒜\*, ℬ\* are what is left of the kernel Ĥ(x) = Σ_κ h_κx^κ after subtracting such terms: Ĥ(x) = 𝒜\* + ℬ\*x + φ(x) − Q⁻²x(x − Q)φ(x/Q), 𝒞\* = φ(1). They are connection coefficients between the q-difference equation of Ĥ and that of the case k = 1, and connection coefficients of q-difference equations are typically theta quotients (Birkhoff; from memory). The formula with φ was not verified numerically.
-2. **Without M11** the observation is a statement about the multiple sums only: an identity of Rogers–Ramanujan type (Schur's polynomials of modulus 5 summed against the polynomials of modulus 7). It should be provable with Bailey pairs; I have not tried.
+2. **Without M11** the observation is a statement about the multiple sums only: an identity of Rogers–Ramanujan type (Schur's polynomials of modulus 5 summed against the polynomials of modulus 7). It should be provable with Bailey pairs; I have not tried. It is proved in v106 by another route (Theorem 116 there).
 3. **On the positive side** the same split, F₁(2, ℓ; q) = 𝒜(q)·𝒢(−1; q) + ℬ(q)·𝒢(−q; q) + 𝒞(q), converges too, slowly (the m-th term begins at qᵐ). Its coefficients were computed only to q¹³ and not identified.
 
 ---
@@ -74,7 +72,7 @@ Since (Q)∞·T_{2,ℓ}, f(a)·u₀ and f(a)·u₋₁ are sums over lattices of 
 
 1. **A direct proof for k = 1** (the contour integral equals the cone sum, Corollary 7 of v102), as a model. The integrand was expanded in three ways: by the diagonals of Kronecker's series; with 1/(t)∞ = (Q/t)∞/θ(t); and with the Appell–Lerch form (Q)∞²θ(t²)/θ(t)² = Σ_s Q^{s²}t^{2s}(1 + tQˢ)/(1 − tQˢ) (**derivation**, verified numerically to 2·10⁻³⁰ in `appell.py`; it reproduces Lemma P80). Each leaves a factor 1/(Q)_e that the cone sum does not have; v92 §5 met the same obstacle. Refining the identity by a second variable does not work: the correction terms would be Euler products on one side and sparse series on the other (Theorem 96 of v92).
 2. **Induction on k through the Bailey chain.** By (3.5) of the paper (literature, read) its pair is, for k ≥ 2, a Bailey-lemma step applied to a pair with p = p′; a single term of that form is not a polynomial in Qⁿ, and the rule needs polynomials. The intermediate lattices are not known to carry Maass forms.
-3. **The other components by tilting (verified, negative).** On the positive side the series Σ_n (−1)ⁿq^{n(n+1)/2}(q)ₙq^{in}H_n(k, ℓ; 0; q), i = −1, …, k + 1, equal a positive cone sum of the vector only for i = 0 (k = 2, 3; `tilt_positive.py`). So the components with 3 ≤ α ≤ 2k − 1 are not tilts, and the route through the period relation and Lemma P70 still lacks them.
+3. **The other components by tilting (verified, negative).** On the positive side the series Σ_n (−1)ⁿq^{n(n+1)/2}(q)ₙq^{in}H_n(k, ℓ; 0; q), i = −1, …, k + 1, equal a positive cone sum of the vector only for i = 0 (k = 2, 3; `tilt_positive.py`). So the components with 3 ≤ α ≤ 2k − 1 are not single tilts of the series of F₁. They are sums of tilts (and tilts of the series of F₃): all components have q-series (Theorem 113 of v105), and the rule gives their negative halves (Observation M15 of v105). (Corrected after v105, 2 Dec 2026.)
 4. **Uniqueness from the expansions at the roots of unity.** R and T have the same expansions there (v101 §0 item 3), but a series can vanish to all orders at every root of unity ((Q)∞ times anything), so this needs a modular transformation of R, which is the statement to be proved.
 5. **The 15 residue classes** of the negative cone (each a sum of the positive type in Q¹⁵): the bases Q and Q¹⁵ do not match the factors (Q;Q); set aside in v93 for the same reason.
 
@@ -84,7 +82,7 @@ Since (Q)∞·T_{2,ℓ}, f(a)·u₀ and f(a)·u₋₁ are sums over lattices of 
 
 Two routes remain.
 
-- **(i) Through the split.** Prove M14 (Remark 2 of §1), then prove that T_{2,ℓ} − 𝒜\*u₀ − ℬ\*u₋₁ equals the double sum 𝒞\*. The left side is now explicit: an indefinite theta series of rank 3 divided by (Q)∞. This reduces M11 for k = 2 to one identity for 𝒞\*, whose modular behaviour is forced.
+- **(i) Through the split.** Prove M14 (Remark 2 of §1; done in v106, Theorem 116), then prove that T_{2,ℓ} − 𝒜\*u₀ − ℬ\*u₋₁ equals the double sum 𝒞\*. The left side is now explicit: an indefinite theta series of rank 3 divided by (Q)∞. This reduces M11 for k = 2 to one identity for 𝒞\*, whose modular behaviour is forced.
 - **(ii) Through state integrals**, as for k = 1 in v94 to v96. For k = 2 the rule is a double contour integral (the sum over m is a sum of residues in a second variable), with four factors (x;Q)∞. Each has a partner under τ ↦ −1/τ, which gives a period function holomorphic on the cut plane. This is a two-dimensional version of v24 and v35.
 
 ---
@@ -109,7 +107,7 @@ Two routes remain.
 ## 6. Open
 
 1. M11 (§4).
-2. A proof of M14; the theta series in two variables for k = 3, and the general pattern (presumably modulus 5·(2k + 3) in rank k − 1).
+2. A proof of M14; the theta series in two variables for k = 3, and the general pattern (presumably modulus 5·(2k + 3) in rank k − 1). On M14: v104 explains the split. For k = 2 the double sum is a combination of two single sums over the u_{−κ} with Rogers' series as coefficients (Theorem 111 there), and 𝒜\*, ℬ\* are Rogers' series times characters of the minimal model M(5,7) (Theorem 112 and Corollary 8 there, proved given Schur's identities). So M14 is equivalent to eight identities between products of theta series, checked in v104 to Q³⁰⁰⁰ and not proved there. M14 is done in v106 (Theorem 116): the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰.
 3. A closed form or a characterisation of 𝒞\*.
 4. The split on the positive side.
 5. Independent check of v98 to v103.

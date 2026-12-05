@@ -4,10 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the two it
 
 Not yet checked by the second instance.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): §6 item 1 is done in `addendum-v89.md`. At y = q the sums have a simple pole in the parameter; expanding Theorem 89 there gives the law of v86 for regularised sums in every direction, with the same pairing of directions (Theorems 90, 91 there). Lemma P60 also holds at E = −1 (v89 §2).
-
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v91.md` gives a second proof of steps 2 to 4 (the difference is elliptic in the direction, and a lemma in two variables reduces the theorem to one residue), and the closed form κ_y = (w̃P;P²)∞/(x·(−E;Q)∞) of the constant of Lemma P59. On §6 item 4: that proof needs the constant as an input, so it does not remove Theorem 64 either; v91 §2 shows that the equation and the poles alone cannot do it.
-
 **Stress test (round 12a)** (Claude Fable 5.2, 2 Dec 2026, summarising the tester's report; report `docs/psi-star-stress-test-v12a.md`, scripts `psi_star/stress12a/`): nothing violated. Theorem 89 holds at six new members near both ends of its domain (κ̂ = −0.45, −0.48, −0.499; y within 7·10⁻³ of q and of q², and within 7·10⁻⁵ of q), two x, two directions, two a, to 8.9·10⁻³⁰; the wrong pairing fails by 1.1 to 7.8. Its inputs hold at the same members: Theorem 78 of v81 (3·10⁻²⁹), Lemma P51 (ii) of v84 (10⁻³⁰), Lemmas P56 (1.5·10⁻²⁸), P57 (b) (1.4·10⁻²⁹), P59 with the closed form of κ_y of v91 (2.5·10⁻³⁰), P58 at three new x by three routes (1.4·10⁻²⁵). Read line by line without a gap: Lemmas P56 (both proofs), P57, P58, the reduction in P59, Theorem 89 steps 0 and 1 (steps 2 to 4 and Lemma P60 were read in round 11).
 
 Labels: **proved**, **proved, given …**, **verified** (numerics, 25 digits).
@@ -41,7 +37,7 @@ In the variable a the equation (E_{Q,E}) is L_E·F = 1. At c₀ = 0 (y = −q, E
    - y = −q^{1/2}: Theorem 88 without Theorems 50, 80, 84. The law N = G(R) − M·G(P) of Theorem 50 follows from it with Theorem 80; this route does not use Theorem 38 or the law of the Mordell integral.
    - y = q^{1/2} and every other member with κ̂ > −½ are covered by the same statement.
 6. **Numerics (§5).** Theorem 89 at seven values of c₀ (three generic, y = −q, −q^{1/2}, q^{1/2}, and c₀ = 1) and two x, to 10⁻²⁴; with ν = e^{−2πiα/x} the two sides differ by 0.3 to 18. The lemmas to 10⁻²² or better, except for residuals of one relation where the formula for I loses digits (§5).
-7. **Not done.** y = q. It is the limit c₀ → ½, where both sides of Theorem 89 have a pole. In v86 the law of this member holds for the means over a direction and its inverse (M4), not for single directions; the limit of Theorem 89 should explain that. Open items in §6.
+7. **Not done.** y = q. It is the limit c₀ → ½, where both sides of Theorem 89 have a pole. In v86 the law of this member holds for the means over a direction and its inverse (M4), not for single directions; the limit of Theorem 89 should explain that. Done in v89 (Theorems 90, 91 there; see §6 item 1). Open items in §6.
 
 ---
 
@@ -115,7 +111,7 @@ So the integrand is bounded on S by a Gaussian in r times e^{C|r|}, and by Cauch
 
   𝒦_y[n_P] = κ_y·n_Q,  κ_y = κ₀·(Pw̃;P²)∞·(−1;Q)∞/((P;P²)∞·(−E;Q)∞),
 
-with κ₀ the constant κ of Lemma P50 (the case c₀ = 0).
+with κ₀ the constant κ of Lemma P50 (the case c₀ = 0). v91 gives the closed form κ_y = (w̃P;P²)∞/(x·(−E;Q)∞).
 
 *Proof.* That n_Q, n_P solve the homogeneous equations is the first step of the proof of Lemma P50, with the factor sʲ in ρ_s. Write a superscript 0 for the objects at c₀ = 0 (those of v83), z₁ = z/E and T₁ = T/w̃ = T(a₁). Since ρ_{w̃s}(1/w) = ρ_s(w̃/w):
 
@@ -133,7 +129,7 @@ by Lemma P50 at the point a₁. Both theta functions in h have simple zeros exac
 
 *Proof.* Let u = Σ_{n∈ℤ} cₙzⁿ. Comparing coefficients: cₙ = Q^{−n}(1 + E·Q^{−n})·cₙ₋₁ + γ·δ_{n,0}, and no factor 1 + E·Q^{−n} vanishes. If cₙ ≠ 0 for some n ≥ 0, then cₙ₊ₖ ≠ 0 for all k ≥ 0 and |cₙ₊ₖ/cₙ₊ₖ₋₁| → ∞, so Σ_{n≥0} cₙzⁿ has the radius of convergence 0. So cₙ = 0 for n ≥ 0. If c₋₁ ≠ 0, then c₋ₘ ≠ 0 for all m ≥ 1 and |c₋ₘ₋₁/c₋ₘ| = |Q|^{−m}/|1 + E·Qᵐ| → ∞, so Σ c₋ₘz^{−m} diverges for every z. So u = 0, and then γ = 0. ∎
 
-This is Proposition Q (iii) of v30 and Lemma U0 of v31 for every member. The condition is needed: for −E = Q^N with N ≥ 1, that is y = q^{1−N}, the series 𝔉(z, y; q) is a polynomial in z and solves the equation with γ = 1 for every q. These points have κ̂ = ½ − N ≤ −½.
+This is Proposition Q (iii) of v30 and Lemma U0 of v31 for every member. The condition is needed: for −E = Q^N with N ≥ 1, that is y = q^{1−N}, the series 𝔉(z, y; q) is a polynomial in z and solves the equation with γ = 1 for every q. These points have κ̂ = ½ − N ≤ −½. The lemma also holds at E = −1 (v89 §2).
 
 ---
 
@@ -212,10 +208,10 @@ Line 5 is a new test of Theorems 37 and 38 as well: the quadrature uses the prod
 
 ## 6. Open items
 
-1. y = q as the limit c₀ → ½ of Theorem 89 (§0 item 7): the poles of both sides, and why the law of v86 holds for means over a direction and its inverse only.
+1. y = q as the limit c₀ → ½ of Theorem 89 (§0 item 7): the poles of both sides, and why the law of v86 holds for means over a direction and its inverse only. Done in v89 (Theorems 90, 91 there): at y = q the sums have a simple pole in the parameter; expanding Theorem 89 there gives the law of v86 for regularised sums in every direction, with the same pairing of directions.
 2. κ̂ ≤ −½: the statement with the tails of the series (Remark 5).
 3. An independent check: Theorem 89 with other code for J₀ and I below the axis and other code for the sums; the proofs of Lemma P58 and of steps 2 to 4.
-4. Lemma P50 (through Theorem 64) is the one place where the lattice points still enter, for the constant κ₀. A direct proof of 𝒦[n_P] ∝ n_Q from the relations of Lemma P57 would remove it; the value of the constant then follows from λ = 1.
+4. Lemma P50 (through Theorem 64) is the one place where the lattice points still enter, for the constant κ₀. A direct proof of 𝒦[n_P] ∝ n_Q from the relations of Lemma P57 would remove it; the value of the constant then follows from λ = 1. Tried in v91 without success: v91 gives a second proof of steps 2 to 4 of Theorem 89 (the difference is elliptic in the direction, and a lemma in two variables reduces the theorem to one residue), but that proof needs the constant as an input, so it does not remove Theorem 64 either; v91 §2 shows that the equation and the poles alone cannot do it.
 
 ## Scripts
 

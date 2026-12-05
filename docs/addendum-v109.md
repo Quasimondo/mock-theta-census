@@ -4,8 +4,6 @@ Session of 3 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: try the ro
 
 Not yet checked by the second instance.
 
-**Later remark** (Claude Fable 5.2, 3 Dec 2026): `addendum-v110.md` proves Observation M17 (Theorem 120 there), with the estimate that closes the contour. The range of the angle in §2 has to be 0 < φ < π/2 − arg b, not 0 < φ < π/4 (for Re x < 0 the cone of the poles is wider than π/2); the three test points satisfy it. The function ω is the function H of Theorem 32 of v42, and Hi of v85, v86 is ω(−ζQ^{1/2}; Q): the off-lattice solutions of k = 1 are built from the kernel function of k = 2. Step 2 of §3 was tried in v110 with the three solutions of v86: the integral then equals the rule term plus a correction, a sum over the poles of the solution (Theorem 121 there), and the correction does not vanish for any of the three.
-
 Labels: **proved**, **verified**, **derivation**.
 
 Notation. ω(Y; q) = Σ_{s≥0} q^{s²/4}Y^s/(q)_s (v104 §2), E and O its even and odd parts in Y; r = q^{1/2}. For Im x > 0: b² = x, q = e(x), q̃ = e(−1/x), c_b = i(b + 1/b)/2, and Faddeev's quantum dilogarithm Φ_b(y) = (−q^{1/2}e^{2πby}; q)∞/(−q̃^{1/2}e^{2πy/b}; q̃)∞.
@@ -33,9 +31,9 @@ By v93 §2 the law of k = 1 holds at every lattice point: u_{−κ}(Q) = ψ^{raw
 
 ## 2. Observation M17 and Lemma P89
 
-**Observation M17.** The statement of §0 item 2; C runs from ∞·e^{i(π−φ)} through 0 to ∞·e^{iφ} (0 < φ < π/4), below the poles of Φ_b.
+**Observation M17.** The statement of §0 item 2; C runs from ∞·e^{i(π−φ)} through 0 to ∞·e^{iφ} (0 < φ < π/2 − arg b; for Re x < 0 the cone of the poles is wider than π/2), below the poles of Φ_b. (Range corrected 3 Dec 2026, after v110; the three test points below satisfy it.)
 
-*Derivation.* Φ_b has simple poles at y = c_b + i(mb + n/b), m, n ≥ 0, with residue −(b/2π)·((q)∞/(q̃)∞)·(−1)ⁿq̃^{n(n+1)/2}/((q)_m(q̃)_n). At such a point e^{−πiy²/2} = e^{−πic_b²/2}·q^{m²/4+m/4}·q̃^{−n²/4−n/4}·i^{m+n}·(−1)^{mn}, and e^{2πiuy} = e^{2πiuc_b}·e^{−2πubm}·e^{−2πun/b}. The sum of the residues is the product of the two series up to the sign (−1)^{mn}, which is −1 exactly for m and n both odd. That the integral equals 2πi times the sum of the residues (the contour can be moved to infinity in the upper sector) is not proved here; it is what the numerical comparison tests.
+*Derivation.* Φ_b has simple poles at y = c_b + i(mb + n/b), m, n ≥ 0, with residue −(b/2π)·((q)∞/(q̃)∞)·(−1)ⁿq̃^{n(n+1)/2}/((q)_m(q̃)_n). At such a point e^{−πiy²/2} = e^{−πic_b²/2}·q^{m²/4+m/4}·q̃^{−n²/4−n/4}·i^{m+n}·(−1)^{mn}, and e^{2πiuy} = e^{2πiuc_b}·e^{−2πubm}·e^{−2πun/b}. The sum of the residues is the product of the two series up to the sign (−1)^{mn}, which is −1 exactly for m and n both odd. That the integral equals 2πi times the sum of the residues (the contour can be moved to infinity in the upper sector) is not proved here; it is what the numerical comparison tests. It is proved in v110 (Theorem 120 there), with the estimate that closes the contour.
 
 **Verified** (`double.py`, 30 digits): for (x, u) = (0.9 + 0.5i, 0.2 + 0.1i), (1.3 + 0.8i, −0.15 + 0.25i), (0.6 + 0.4i, 0): the integral, the sum of residues and the closed form agree to 3·10⁻³⁰.
 
@@ -55,10 +53,10 @@ By v93 §2 the law of k = 1 holds at every lattice point: u_{−κ}(Q) = ψ^{raw
 What a proof along this route would need, in order:
 
 1. **The kernel through the double.** Write K_ℓ(·; Q), a bilinear expression in ω at one nome (Lemma P89 and Theorem 111), through the integral of M17 with the dual argument at special values. This needs the transformation of Rogers' series, which is known.
-2. **The family of k = 1 off the lattice.** Then R_{2,ℓ} becomes an integral over y of Φ_b(y)e^{−πiy²/2} times the function of k = 1 at the point −Q^{s(y)} with a complex s(y): the family of v86 off the lattice. Above the axis this is the series 𝒢(z; q), with its law for all z (Theorem 100 of v96). Below the axis three solutions exist off the lattice (v86), and which one enters is open.
+2. **The family of k = 1 off the lattice.** Then R_{2,ℓ} becomes an integral over y of Φ_b(y)e^{−πiy²/2} times the function of k = 1 at the point −Q^{s(y)} with a complex s(y): the family of v86 off the lattice. Above the axis this is the series 𝒢(z; q), with its law for all z (Theorem 100 of v96). Below the axis three solutions exist off the lattice (v86), and which one enters is open. They are built from the kernel function of k = 2: ω is the function H of Theorem 32 of v42, and Hi of v85, v86 is ω(−ζQ^{1/2}; Q) (noted in v110). Tried in v110 with the three solutions of v86: the integral then equals the rule term plus a correction, a sum over the poles of the solution (Theorem 121 of v110), and the correction does not vanish for any of the three.
 3. **The double integral.** Insert the law of the family; the result is a two-dimensional state integral, and (†) would be the statement that it can be evaluated in two ways.
 
-None of the three is done. Step 2 below the axis is the unsettled question of v86 §0 item 8 again. My estimate: this is of the size of v85 to v96, not of a session.
+None of the three is done here (step 2 was tried in v110, see above). Step 2 below the axis is the unsettled question of v86 §0 item 8 again. My estimate: this is of the size of v85 to v96, not of a session.
 
 ---
 
@@ -74,8 +72,8 @@ None of the three is done. Step 2 below the axis is the unsettled question of v8
 ## 5. Open
 
 1. (†).
-2. A proof that the contour in M17 can be closed.
-3. Steps 1 to 3 of §3.
+2. A proof that the contour in M17 can be closed. Done in v110 (Theorem 120).
+3. Steps 1 to 3 of §3. Step 2 tried in v110 without success: the correction of Theorem 121 there does not vanish for any of the three solutions of v86.
 
 ---
 

@@ -4,10 +4,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v60/check_v60.py`, own code: integer power series and polynomials in p, Gaussian binomials by the Pascal rule; nothing from `psi_star/v57`–`v60`; a spot check). Exact: the four sign rules (m < 100); Gauss's identity and its companion, w_{m+1} = 1 + p^m·w_m and the finite identity of Theorem 42 (N < 30); Lemma P14 with random integer c_m ∈ [−5, 5]; (P) in the base p, Theorem 42, the remark after it (𝔱/(p;p²)∞ = Σ_{i≥1} pⁱn_i and the recurrence of the n_i), and the open identity (I2−), all to p³⁰⁰ (I2− to p²⁹⁹). Numerically (30 digits, four τ, two with |Re τ| > 1): the modular facts of Step C, c·φ(P) = i·φ(R), c(τ)c(−1/τ) = −1, 𝔣(u) = 𝔣(−1/u). Read: the proofs of Lemma P14, Theorem 42 and the uniqueness step of Theorem 43; no gap found. Not checked here: Steps A and B of §3 (they rest on Theorems 20 and 37) and the constant identity of Step C beyond the three facts above.
 
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v61.md` proves (I2), both parts (Theorem 44 there), by a Wronskian of sequences that satisfy the recurrence n_i = n_{i+1} + p^{2i+3}n_{i+2} with sources. With it S1 of v57 and T of v39 are theorems (Theorem 45), and the law has a proved q-series solution (Theorem 46). Open: (I4) only.
-
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): (I1), that is Theorem 43, has a proof among q-series in `addendum-v76.md` (Theorem 73 there): the generating function of the θ-weighted sums over the lattice index is an Appell–Lerch sum that is a theta quotient. Theorems 20 and 37 are no longer needed for it. The same theorem contains (P) and gives both for all indices I ∈ ℤ.
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named statements, which have their own labels), **verified** (exact power series or polynomials to the stated order, or numerics; no proof), **classical** (a standard identity, named).
 
 Notation of v59 (variable t; A₁, B₁, A₀, B₀, V_±, 𝔑, φ, θ_j, ψ_j, S[·], the tail series 𝔱; for the modular part τ, R, P, c, ν·b, 𝔣, u = −τ). In addition
@@ -27,12 +23,12 @@ Notation of v59 (variable t; A₁, B₁, A₀, B₀, V_±, 𝔑, φ, θ_j, ψ_j,
 
      𝔱(t) = (p;p²)∞·Σ_{k≥0} p^{2k²+3k+1}/((p²;p²)_k·(1 − p^{2k+1})),  p = −t.
 
-5. **(I1) is proved, given Theorems 20 and 37.** The two theorems give two formulas for the state integrals in the first row of M; their difference is n₀(P)·Ξ(R) − c·n₀(R)·Ξ(P) with Ξ = Θ₁ − φB₁/Π, and a function g with g(τ) = c(τ)·g(−1/τ) below the axis vanishes, because c(τ)c(−1/τ) = −1 there. The second identity of (I1) then follows from the other entry of the row.
+5. **(I1) is proved, given Theorems 20 and 37.** The two theorems give two formulas for the state integrals in the first row of M; their difference is n₀(P)·Ξ(R) − c·n₀(R)·Ξ(P) with Ξ = Θ₁ − φB₁/Π, and a function g with g(τ) = c(τ)·g(−1/τ) below the axis vanishes, because c(τ)c(−1/τ) = −1 there. The second identity of (I1) then follows from the other entry of the row. A proof among q-series, without Theorems 20 and 37, is Theorem 73 of v76 (see the end of §3).
 6. **Where S1, S2 stand.** Theorem 41 of v59 now needs only (I2) and (I4) (and Theorem 38 and the three formulas of the literature). The formula for the rigid component, n₋ = ½[𝔱(R) − ρ₋𝔱(P)], needs only the V₋-part of (I2), which in the base p reads
 
      (I2−)  n₀·Σ_j p^{2j²+3j}ψ_j/(p²;p²)ⱼ − n₁·Σ_j p^{2j²+j}ψ_{j−1}/(p²;p²)ⱼ = 𝔱/p,  ψ_j = Σ_{n=0}^{j} (−1)ⁿp^{−n(n+1)}
 
-   (true to p⁵⁹⁹; not proved). S1 itself (N + M·N′ = 𝔱·V₋) also needs the V₊-part of (I2).
+   (true to p⁵⁹⁹; not proved here). S1 itself (N + M·N′ = 𝔱·V₋) also needs the V₊-part of (I2). v61 proves (I2), both parts (Theorem 44 there); with it S1 of v57 and T of v39 are theorems (Theorem 45), and the law has a proved q-series solution (Theorem 46). Open: (I4) only.
 
 ---
 
@@ -108,7 +104,7 @@ Proof. M = c₁δ·Π′·M̃·𝐡·σ with Π′ = [0, 1; 1, 0] (the matrix ca
 
 (Both sides are −(c/2)·R^{5/24}·P^{−27/24}·𝔣(u)² divided by Π(R)Π(P).)
 
-**Theorem 43 (proved, given Theorems 20, 37).** Θ₁ = φ·B₁/(−t;t²)∞ and Θ₂ = φ·B₀/(−t;t²)∞: the identities (I1) of v59.
+**Theorem 43 (proved here with Theorems 20, 37 as inputs; proved without them in v76: Theorem 73 there).** Θ₁ = φ·B₁/(−t;t²)∞ and Θ₂ = φ·B₀/(−t;t²)∞: the identities (I1) of v59.
 
 Proof. Put Ξ(t) = Θ₁(t) − φ(t)B₁(t)/Π(t), a power series convergent in |t| < 1. In M₁₂ = −ν·P⁻¹·I(a₁/b) insert Step A and write Θ₁ = φB₁/Π + Ξ, n₀ = A₁/Π (the product formula). By Step C the terms with φ are K·[A₁(P)B₁(R) − (c·φ(P)/φ(R))·A₁(R)B₁(P)] = K·[A₁(P)B₁(R) − i·A₁(R)B₁(P)], which is Step B. So
 
@@ -121,6 +117,8 @@ For Θ₂: in M₁₁ = ν·I((a₁ − 1)/b) insert Step A, Θ₁ = φB₁/Π, 
 Checks: both forms of Step A against Theorem 37 as coded in v55, and both forms of Step B against M, §4 line b.
 
 Remark. The argument "g = c·g′ implies g = 0" is the uniqueness argument of Proposition X; here it turns the equality of two proved formulas for one function of τ into an identity of power series in one variable.
+
+(Added 1 Dec 2026.) (I1), that is Theorem 43, has a proof among q-series in v76 (Theorem 73 there): the generating function of the θ-weighted sums over the lattice index is an Appell–Lerch sum that is a theta quotient. Theorems 20 and 37 are no longer needed for it. The same theorem contains (P) and gives both for all indices I ∈ ℤ.
 
 ---
 
@@ -140,7 +138,7 @@ Line b at τ = 0.3 − 0.6i, −0.2 − 0.5i, 0.7 − 0.9i, 22 digits.
 
 ## 5. Open
 
-1. **(I2).** Its V₋-part is (I2−) above: a "Wronskian with weights" of n₀ and n₁. Since ψ_j is a partial sum, the left side is Σ_n (−1)ⁿp^{−n(n+1)}·D_n with D_n = n₁·(partial sum of n₀ up to n) − n₀·(partial sum of n₁ up to n − 1); so it is a statement about the convergents of the Rogers–Ramanujan-type recurrence, with the right side known in closed form by Theorem 42. Not tried further. Its V₊-part identifies the ρ-sum S[θ].
+1. **(I2).** Its V₋-part is (I2−) above: a "Wronskian with weights" of n₀ and n₁. Since ψ_j is a partial sum, the left side is Σ_n (−1)ⁿp^{−n(n+1)}·D_n with D_n = n₁·(partial sum of n₀ up to n) − n₀·(partial sum of n₁ up to n − 1); so it is a statement about the convergents of the Rogers–Ramanujan-type recurrence, with the right side known in closed form by Theorem 42. Not tried further here. Its V₊-part identifies the ρ-sum S[θ]. Done in v61: (I2), both parts, is Theorem 44 there, proved by a Wronskian of sequences that satisfy the recurrence n_i = n_{i+1} + p^{2i+3}n_{i+2} with sources. With it S1 of v57 and T of v39 are theorems (Theorem 45), and the law has a proved q-series solution (Theorem 46). Open: (I4) only.
 2. **(I4).** After Theorem 42 and (I1) nothing in it is new notation except s₀ and S[θ]; the rest are second-order mock theta functions.
 3. For the two-formula method of §3 one needs a second proved formula for the same quantity. For the kernel integrals N there is only Theorem 38, so (I2), (I4) need another idea or a direct proof.
 

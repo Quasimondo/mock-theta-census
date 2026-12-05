@@ -4,8 +4,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v52/check_v51_52.py`, own code: the characters typed in from v38 §2 and Garvan's χ₆₀, own series for φ₀, φ₁, ψ₀, ψ₁ and the theta sums, mpmath quadrature; no script of v38, v51, v52; 30 digits; a spot check). Lemma P4 at two z (4·10⁻³¹). **Lemma P5 (i) with Theorem 16:** M(x) := 2c₀𝒮Φ̂(x) − Ψ̂(x), from the q-series alone, equals 2κc₀𝒮Π(−1/x) at x = 0.4 + 0.5i, −0.3 + 0.6i (4·10⁻³¹). **Theorem 34:** the continuation 2κc₀(x)𝒮Π^ρ(−1/x) (branch 0 < arg < 2π, by quadrature) equals c₀𝒮Θ^{AB}(−1/x) + (Θ_B, Θ_A)(4x) at x = 0.6 − 0.5i, 1.2 − 0.7i, 0.1 − 0.8i (2·10⁻³¹), which is Ψ̂° = −(Θ_B, Θ_A)(4x) with the definition of Ψ̂°. Not checked here: the kernel integrals below the axis themselves (line m of §4); the continuation step of Lemma P5 (ii) is used, not tested.
 
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v53.md` does open item 2 of §5 (χ₀, χ₁, F₀, F₁, f₀, f₁) and adds M(x) = 2κJ₀Π(4x) (Lemma P6 there): in the variable 4x the kernel integral is a period integral on the first sheet.
-
 **Stress test (round 12b)** (Claude Fable 5.2, 2 Dec 2026, summarising the tester's report; report `docs/psi-star-stress-test-v12b.md`, scripts `psi_star/stress12b/`): Lemma P5 (ii) was tested by continuation. Two straight paths from above the positive axis to x₀ = 1 − 0.05i give the second sheet 2κc₀𝒮Π^ρ(−1/x₀) to 4·10⁻¹² and 3·10⁻¹² (extrapolation from 15 nodes), and the same value as the kernel integrals to 4·10⁻²¹; the first sheet is off by 3.5. A path across the negative axis misses by 1.18: the negative axis is a cut, as expected (c₀(x) has its cut there). Near the cut of −1/x, at x = −0.3 − 0.05i, the formula holds to 9·10⁻¹⁴ (limited by the quadrature). The points −2 − 0.1i and −0.5 − 0.01i were dropped.
 
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **proved, given …** (the argument uses the named earlier result, which has its own label), **verified** (numerics).
@@ -135,7 +133,7 @@ Line m below the axis is the test of the second sheet: the kernel integrals ther
 ## 5. Open
 
 1. **The other side for general z** (v38 §7 item 2; v51 §6 item 2). The two cases now known (z = 1, q at y = −q; z = r^{∓1} at y = −q^{1/2}) are a piece of a period integral and an Eichler integral. Is 𝒥(a) below the axis such an integral of a Jacobi theta function in a?
-2. **F₀ and χ₀** (v38 §7 item 4): their other sides. Lines 1 and 3 of Theorem 16 contain the same M; not examined.
+2. **F₀ and χ₀** (v38 §7 item 4): their other sides. Lines 1 and 3 of Theorem 16 contain the same M; not examined here. Done in v53 (χ₀, χ₁, F₀, F₁, f₀, f₁); v53 also adds M(x) = 2κJ₀Π(4x) (Lemma P6 there): in the variable 4x the kernel integral is a period integral on the first sheet.
 3. **The sign twists** (v38 §7 item 3, v39–v41): no period integral is known there.
 4. Unchanged: v51 §6 items 3 and 4 (normalisations against the literature; Theorem 28 (ii) and Theorem 17 without the quoted law of χ₀, χ₁).
 

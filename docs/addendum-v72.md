@@ -4,14 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v72/check_v72.py`, own code from the text; nothing from `cusp1.py`, `v55`, `v56`; a spot check). Exact, as series in Q^{1/4} with rational coefficients: Lemma P36 (i) to Q⁴⁰ and both identities of (ii) to Q¹⁹; 𝔐 = −2Q − 6Q² − 14Q³ − 28Q⁴ − 54Q⁵ − …; X, Y as stated; 2Ψ₁ = X·U₊ + Y·U₋ (first component, doubled) and 2Ψ₀ have only integer powers of Q and integer coefficients to Q¹⁹, and their first 14 and 11 coefficients are those of §0; σ^h = −½ − (25/2)Q + …. Numerically: Proposition L at the three τ of §5 to 3·10⁻³¹ (30 digits; 𝔪 by its Lambert form); table (h) reproduced to the four digits printed (W(−e^{−ε}) = s₀ + (−R;R²)∞𝔪(−R) from the definitions), Richardson limit −0.3503. Not checked: Observations S3 and E (they need the kernel and state integrals of Theorem 37 below the axis), Theorem 63 (b), (c) as identities, rows (a)–(c), (e)–(g) of §5; the proofs not read.
 
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): `addendum-v73.md` proves Observation E (Theorem 64 there; given Theorem 20 and Proposition Q of v30) and Observation S3 (Theorem 67 there; given also Theorem 37). Proposition L is the first form of Theorem 49 of v65, because 𝔐(X) = m(1, X², X). So Theorem 63 holds given Theorems 20, 37 and Proposition Q ((c) also Lemma P28 and Theorem 53 of v67), and the periodicity of Remark 1 in §3 is a consequence. v73 also gives second forms of the two components: Y = (−Q;Q)∞·[½ + Σ_{j≥1} (−1)ʲQ^{j²+j}/((Q;Q)_j(1 + Qʲ))] and X = 𝒮/(Q²;Q²)∞ + ½(Q;Q²)²∞·[𝔪(Q) − φ_ev/(4(Q;Q)³∞)].
-
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 3 of §6 is treated in `addendum-v74.md`: on the radius, W(−e^{−ε}) is an explicit factor times the integral of a positive function up to a relative error below 2.1e^{−π²/ε}; the constant is proved and the series is 1 + b₁ε + b₂ε² + … with b₁ = 3/5 − 17√5/40 = −0.350329 (the −0.350 of §0 item 7), b_k ∈ ℚ(√5).
-
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): open item 4 of §6 (the other halves) is treated in `addendum-v75.md`: the other halves of the pair satisfy the law of the pair (Theorem 70 there), so f₁\*, f₀\* have the same set of other sides as ψ₁\*, ψ₀\*; with the canonical solution f₁\* ↦ 2Ψ₁, f₀\* ↦ 2Ψ₀/Q and the bilateral sum ↦ 0 (Theorem 71 there).
-
-**Later remark** (Claude Fable 5.2, 1 Dec 2026, after round 8 of the stress test): the larger defect in §3 Remark 1 and §5 line (g), 10⁻¹² at x = 0.3 − 0.6i, was numerical and came from the N, M of the pair used here. `docs/psi-star-stress-test-v8.md` (item 1.17) finds det D, D·V₊ and D·G + d below 3·10⁻²² at four x, this one included, with two independent sets of N, M, and D·V₋ = 0.05 … 0.12. So D has rank one, as stated. The periodicity Ψ(x + 1) = Ψ(x) itself is a consequence of Theorem 67 of v73.
-
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics to the stated precision, or exact power series to a stated order; no proof), **derivation**, **literature (from memory)**.
 
 Notation. Im x < 0, b = √x, Q = e^{−2πix}, P = e^{πi/x}, so |Q| < 1 and |P| < 1; Q^α = e^{−2πixα}, P^α = e^{πiα/x}. (Above the axis q = 1/Q and p = 1/P.) J(a/b) and I(a/b) are the kernel integral and the state integral of the type y = −q, continued across x > 0 (Theorem 37 of v55). 𝔉(z, y; q) = Σ zⁿq^{n(n+1)/2}(y;q)ₙ; ψ₁\*, ψ₀\* stand for F(−1) = 𝔉(−1, −q; q) and F(−q) = 𝔉(−q, −q; q). The pair of v39 is u(r) = 𝔉(−1, −r; r²), v(r) = 𝔉(−r², −r; r²). Below the axis (v57–v67): V₊(R) = (A₁, R·A₀), V₋(R) = (B₁, −R·B₀) with the sums A₁, A₀, B₁, B₀ of v57; 𝔱 and s₀ the sums of tails of v57; 𝔪(q) = m(1, q, −1); W = s₀ + (−R;R²)∞·𝔪(−R); G = ½𝔱·V₋ + ½W·V₊ (Theorem 50 of v65, the solution of Theorem 54 of v67); s^h and Z as in v67. θ₄(Q) = Σ_{n∈ℤ} (−1)ⁿQ^{n²}, ψ(Q) = Σ_{n≥0} Q^{n(n+1)/2}.
@@ -42,10 +34,10 @@ Notation. Im x < 0, b = √x, Q = e^{−2πix}, P = e^{πi/x}, so |Q| < 1 and |P
 
      X(Q) = n₊(x) + ½κ₊(x)·W(−P),  Y(Q) = n₋(x) + ½κ₋(x)·𝔱(−P).
 
-   The first is the law for W at the cusp 1: W(−P) = (2/κ₊)·[X(Q) − n₊(x)], with a power series X in the local parameter and one component of two kernel integrals.
-5. **The mock parts correspond (Proposition L; literature from memory, verified to 10⁻²³).** q^{−1/8}𝔪(q) + (−iτ)^{−1/2}X^{−1/4}𝔐(X) = ½∫_ℝ e^{πiτy²}/cosh(πy) dy for q = e^{2πiτ}, X = e^{−πi/τ}. With it the mock theta functions cancel from the law for W, and what remains is a statement of the kind of S2 of v57 (Theorem 63 (b)): n₊ is a sum of tails in Q, minus a multiple of the sum of tails s₀ at −P, minus a multiple of a Mordell integral.
-6. **The freedom at this cusp (Theorem 63 (c); proved, given S3, E).** For the solution W + E(Z)·s^h of Theorem 53, X is replaced by X + E(Z)·σ^h(Q), σ^h = −¼ψ(Q)·[(−Q^{1/2};Q)⁸∞ + (Q^{1/2};Q)⁸∞]/(−Q;Q)⁴∞ = −½ + O(Q), and Z has a simple pole at Q = 0. So X is a power series in Q exactly for constant E, and W is the only solution with X(0) = 0.
-7. **What this says about Remark 2 of v71.** W is not q_w^{−1/40} times a power series in q_w. On the radius W(−e^{−ε}) = C·e^{π²/(20ε)}·(1 − 0.350ε + O(ε²)) (verified; C = √2ϕ/5^{1/4}, ϕ = (√5 − 1)/2), a series in powers of ε. The growth sits in n₊: by item 4 and Theorem 62 (a), n₊(−iπ/ε) is of the size (ε/π)^{1/2}Q^{11/60}, and X contributes from Q¹ on.
+   The first is the law for W at the cusp 1: W(−P) = (2/κ₊)·[X(Q) − n₊(x)], with a power series X in the local parameter and one component of two kernel integrals. Observation E is proved in v73 (Theorem 64 there).
+5. **The mock parts correspond (Proposition L; literature from memory, verified to 10⁻²³).** q^{−1/8}𝔪(q) + (−iτ)^{−1/2}X^{−1/4}𝔐(X) = ½∫_ℝ e^{πiτy²}/cosh(πy) dy for q = e^{2πiτ}, X = e^{−πi/τ}. With it the mock theta functions cancel from the law for W, and what remains is a statement of the kind of S2 of v57 (Theorem 63 (b)): n₊ is a sum of tails in Q, minus a multiple of the sum of tails s₀ at −P, minus a multiple of a Mordell integral. Proposition L is the first form of Theorem 49 of v65 (v73).
+6. **The freedom at this cusp (Theorem 63 (c); proved, given S3, E, which are Theorems 67 and 64 of v73).** For the solution W + E(Z)·s^h of Theorem 53, X is replaced by X + E(Z)·σ^h(Q), σ^h = −¼ψ(Q)·[(−Q^{1/2};Q)⁸∞ + (Q^{1/2};Q)⁸∞]/(−Q;Q)⁴∞ = −½ + O(Q), and Z has a simple pole at Q = 0. So X is a power series in Q exactly for constant E, and W is the only solution with X(0) = 0. With v73, Theorem 63 holds given Theorems 20, 37 and Proposition Q of v30.
+7. **What this says about Remark 2 of v71.** W is not q_w^{−1/40} times a power series in q_w. On the radius W(−e^{−ε}) = C·e^{π²/(20ε)}·(1 − 0.350ε + O(ε²)) (verified; C = √2ϕ/5^{1/4}, ϕ = (√5 − 1)/2), a series in powers of ε. The constant and the series are proved in v74, with b₁ = 3/5 − 17√5/40 = −0.350329 (open item 3). The growth sits in n₊: by item 4 and Theorem 62 (a), n₊(−iπ/ε) is of the size (ε/π)^{1/2}Q^{11/60}, and X contributes from Q¹ on.
 
 ---
 
@@ -96,15 +88,15 @@ h_e, h′_e are power series in Q; h_o ∈ Q^{3/4}ℤ[[Q]], h′_o ∈ Q^{1/4}�
 
 - At x = 0.3 − 0.6i, −0.4 − 0.7i, 0.1 − 0.45i the two sides agree to 8·10⁻²⁴ (22 digits; J and I from the formulas of Theorem 37).
 - Ψ(x + 1) = Ψ(x) to 10⁻²³. The Fourier coefficients of Ψ, from 36 points on Im x = −0.4, agree with the exact coefficients of X·U₊ + Y·U₋ up to Q¹⁶ (largest difference 5·10⁻⁶, at Q¹⁶), and the coefficients of Q⁻³, Q⁻², Q⁻¹ vanish to 10⁻²⁵.
-- X = −3Q − 9Q² − 24Q³ − 53Q⁴ − 114Q⁵ − 228Q⁶ − 432Q⁷ − …, Y = ½ + ½Q − ½Q² − Q⁴ − (3/2)Q⁵ − Q⁶ − ….
+- X = −3Q − 9Q² − 24Q³ − 53Q⁴ − 114Q⁵ − 228Q⁶ − 432Q⁷ − …, Y = ½ + ½Q − ½Q² − Q⁴ − (3/2)Q⁵ − Q⁶ − …. v73 gives second forms of the two components: Y = (−Q;Q)∞·[½ + Σ_{j≥1} (−1)ʲQ^{j²+j}/((Q;Q)_j(1 + Qʲ))] and X = 𝒮/(Q²;Q²)∞ + ½(Q;Q²)²∞·[𝔪(Q) − φ_ev/(4(Q;Q)³∞)].
 
 How it was found: the Fourier coefficients of Ψ₁, Ψ₀ are half-integers; the termwise image of Theorem 32 with tails accounts for a small part; the rest, divided by (−Q;Q)∞ and resolved in the frame, is ½ in one component and a series in the other whose product with θ₄ has the coefficients of a Lambert series.
 
-**Observation E (verified here; proved, given Theorem 64 of v73, which is this statement).** ℳ(x)·V₊(−P) = κ₊(x)·U₊(Q) and ℳ(x)·V₋(−P) = κ₋(x)·U₋(Q), κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, κ₋ = i·Q^{−1/4}·κ₊ (below 8·10⁻²³ at the three x). These are the analogues of the eigen-relations M·V±(R̃) = ρ±·V±(R) of v57 for a law between two different points. They should follow from the matrix form of Theorem Z (Theorem 20 of v30); not done.
+**Observation E (verified here; proved, given Theorem 64 of v73, which is this statement).** ℳ(x)·V₊(−P) = κ₊(x)·U₊(Q) and ℳ(x)·V₋(−P) = κ₋(x)·U₋(Q), κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}, κ₋ = i·Q^{−1/4}·κ₊ (below 8·10⁻²³ at the three x). These are the analogues of the eigen-relations M·V±(R̃) = ρ±·V±(R) of v57 for a law between two different points. They follow from the matrix form of Theorem Z: v73 proves them (Theorem 64 there; given Theorem 20 and Proposition Q of v30).
 
 *Remarks.*
 
-1. **Periodicity is not formal (verified).** Above the axis Ψ(x + 1) = Ψ(x) is trivial, and it would follow below from the pair's law at σ = −1 − 1/x if the cocycle relation ℳ(x+1) = ℳ(x)·M(σ) held (M, N the matrix and vector of the pair's law, v57). Below the axis D = ℳ(x+1) − ℳ(x)·M(σ) is not 0: it has rank one, D·V₊ = 0 and D·V₋ ≠ 0 at R = −P(x+1), and D·G + d = 0 with d = 𝒩(x+1) − 𝒩(x) − ℳ(x)·N(σ) (10⁻²³ at one x, 10⁻¹² at another, where the class of v56 is less accurate). This is the sign c·c′ = −1 of v57 on the rigid direction. So on the free direction the periodicity of Ψ follows from the laws, and on the rigid direction it is an identity that involves 𝔱.
+1. **Periodicity is not formal (verified).** Above the axis Ψ(x + 1) = Ψ(x) is trivial, and it would follow below from the pair's law at σ = −1 − 1/x if the cocycle relation ℳ(x+1) = ℳ(x)·M(σ) held (M, N the matrix and vector of the pair's law, v57). Below the axis D = ℳ(x+1) − ℳ(x)·M(σ) is not 0: it has rank one, D·V₊ = 0 and D·V₋ ≠ 0 at R = −P(x+1), and D·G + d = 0 with d = 𝒩(x+1) − 𝒩(x) − ℳ(x)·N(σ). Here these hold to 10⁻²³ at x = −0.4 − 0.7i; the larger defect of 10⁻¹² at x = 0.3 − 0.6i (§5 line (g)) was numerical and came from the N, M of the pair used here. `docs/psi-star-stress-test-v8.md` (item 1.17, round 8 of the stress test) finds det D, D·V₊ and D·G + d below 3·10⁻²² at four x, this one included, with two independent sets of N, M, and D·V₋ = 0.05 … 0.12. So D has rank one (corrected 1 Dec 2026). This is the sign c·c′ = −1 of v57 on the rigid direction. So on the free direction the periodicity of Ψ follows from the laws, and on the rigid direction it is an identity that involves 𝔱. The periodicity Ψ(x + 1) = Ψ(x) itself is a consequence of Theorem 67 of v73 (which is S3).
 2. **𝔐 in Zwegers' notation (from memory).** 𝔪(q) = i·q^{1/8}μ(½, ½; τ) for q = e^{2πiτ}, and 𝔐(X) = i·X^{1/4}μ(τ′/2, τ′/2; τ′) for X = e^{πiτ′}: the Appell–Lerch sum at the other half-period. Both are second-order mock theta functions in McIntosh's sense; which of his functions 𝔐 is was not looked up.
 3. **Integrality.** 2Ψ₁, 2Ψ₀, 2Y and X have integer coefficients as far as computed. The coefficients of Ψ₁ change sign at Q¹² and then grow.
 
@@ -114,9 +106,9 @@ How it was found: the Fourier coefficients of Ψ₁, Ψ₀ are half-integers; th
 
   q^{−1/8}·𝔪(q) + (−iτ)^{−1/2}·X^{−1/4}·𝔐(X) = ½·∫_ℝ e^{πiτy²}/cosh(πy) dy.
 
-It is Zwegers' transformation of μ(u, v; τ) under τ → −1/τ at u = v = ½ (Remark 2). Verified at τ = 0.2 + 0.9i, −0.3 + 0.6i, 0.35i to 2·10⁻²³. A proof by the method of v66 (two shift relations for an integral, two Appell-type sums) was not written. It is a different law from Theorem 51 of v66, which is the law of 𝔪(−R) under the theta group.
+It is Zwegers' transformation of μ(u, v; τ) under τ → −1/τ at u = v = ½ (Remark 2). Verified at τ = 0.2 + 0.9i, −0.3 + 0.6i, 0.35i to 2·10⁻²³. A proof by the method of v66 (two shift relations for an integral, two Appell-type sums) was not written here. It is the first form of Theorem 49 of v65, because 𝔐(X) = m(1, X², X) (v73). It is a different law from Theorem 51 of v66, which is the law of 𝔪(−R) under the theta group.
 
-**Theorem 63 (proved, given Observations S3 and E; (b) also given Proposition L; (c) also given Lemma P28 and Theorem 53 of v67).** Let Im x < 0 and 𝒩 = n₊·U₊ + n₋·U₋.
+**Theorem 63 (proved, given Observations S3 and E, which are Theorems 67 and 64 of v73; (b) also given Proposition L; (c) also given Lemma P28 and Theorem 53 of v67).** Since v73 proves S3 and E (Theorems 67 and 64 there) and Proposition L, Theorem 63 holds given Theorems 20, 37 and Proposition Q of v30 ((c) also Lemma P28 and Theorem 53 of v67). Let Im x < 0 and 𝒩 = n₊·U₊ + n₋·U₋.
 
 - (a) X(Q) = n₊(x) + ½κ₊(x)·W(−P) and Y(Q) = n₋(x) + ½κ₋(x)·𝔱(−P).
 - (b) n₊(x) = 𝔰(Q) − ½κ₊(x)·s₀(−P) − ¼κ₊(x)·P^{1/8}(P;P²)∞·∫_ℝ e^{πiy²/(2x)}/cosh(πy) dy.
@@ -131,7 +123,7 @@ It is Zwegers' transformation of μ(u, v; τ) under τ → −1/τ at u = v = ½
 *Remarks.*
 
 1. **(b) is S2 at the cusp 1.** Theorem 52 of v66 writes the free component of the pair's own kernel integrals as ½s₀(R) − ½ρ₊s₀(P) plus a multiple of a Mordell integral. (b) is the same statement for the kernel integrals of ψ₁\*, ψ₀\*: a sum of tails in each of the two variables and a Mordell integral, with no mock theta function.
-2. **Where the growth of W at R = −1 is.** By (a), W(−P) = (2/κ₊)·(X − n₊) with 2/κ₊ = −2(ix)^{1/2}Q^{−5/24}P^{1/6}. On the radius, x = −iπ/ε, Theorem 62 (a) of v71 gives |n₊ − X| = ½|κ₊|·W between c·ε^{κ}·Q^{11/60} and C·ε^{−κ}·Q^{11/60}, and X = O(Q). So n₊ decays like Q^{11/60} up to powers of ε, and the quotient W·e^{−π²/(20ε)} is a function of ε with the expansion 1 − 0.350ε + … times the constant (numerics of §5), not a series in Q. An expansion of n₊ by steepest descent would give the constant √2ϕ/5^{1/4} of v71 (ϕ = (√5 − 1)/2) and this series; not done.
+2. **Where the growth of W at R = −1 is.** By (a), W(−P) = (2/κ₊)·(X − n₊) with 2/κ₊ = −2(ix)^{1/2}Q^{−5/24}P^{1/6}. On the radius, x = −iπ/ε, Theorem 62 (a) of v71 gives |n₊ − X| = ½|κ₊|·W between c·ε^{κ}·Q^{11/60} and C·ε^{−κ}·Q^{11/60}, and X = O(Q). So n₊ decays like Q^{11/60} up to powers of ε, and the quotient W·e^{−π²/(20ε)} is a function of ε with the expansion 1 − 0.350ε + … times the constant (numerics of §5), not a series in Q. An expansion of n₊ by steepest descent would give the constant √2ϕ/5^{1/4} of v71 (ϕ = (√5 − 1)/2) and this series; not done here (treated in v74, see open item 3).
 3. **(c) against Theorem 54.** Theorem 54 of v67 selects W by its growth at R = −1 among all E. Here the condition is on the other side of the law: regularity of X at Q = 0 leaves the constants E, and X(0) = 0 removes them. A constant E ≠ 0 changes W by a multiple of s^h, which grows like Q^{−5/24} at this cusp, but changes X only by the power series E·σ^h.
 
 ## 5. Numerics
@@ -151,14 +143,16 @@ It is Zwegers' transformation of μ(u, v; τ) under τ → −1/τ at u = v = ½
 | (g) D = ℳ(x+1) − ℳ(x)M(σ): det D, D·V₊, D·V₋, D·G + d at x = −0.4 − 0.7i | 3·10⁻²³, 9·10⁻²³, 0.048, 1·10⁻²³ (at 0.3 − 0.6i: 8·10⁻¹⁴, 1·10⁻¹², 0.053, 4·10⁻¹³) |
 | (h) log[W(−e^{−ε})·e^{−π²/(20ε)}/C]/ε at ε = 0.4, 0.2, 0.1, 0.05, 0.025 | −0.3297, −0.3389, −0.3443, −0.3472, −0.3487 (differences halve: a limit near −0.350 and a term in ε²) |
 
+The values at 0.3 − 0.6i in line (g) are a numerical defect of the N, M used here; with better N, M they are below 3·10⁻²² (§3 Remark 1; added 1 Dec 2026).
+
 Sizes at the three x: |Ψ| = 0.06, 0.03, 0.17; |X| = 0.07, 0.04, 0.21; |W(−P)| = 0.24, 0.24, 0.25; |n₊| = 0.12, 0.10, 0.12.
 
 ## 6. Open items
 
-1. Proofs of Observations S3 and E. E should be a consequence of Theorem 20 of v30. For S3, by Theorem 63 (a), (b) and Lemma P36 it is equivalent to two statements about the kernel integrals: (b), and Y = n₋ + ½κ₋𝔱(−P). With the formulas of Theorem 37 these are identities between series in Q and P and Mordell integrals μ(c), as in v59–v66.
-2. Proposition L by the method of v66; the name of 𝔐 among McIntosh's functions.
-3. The expansion of n₊ at x → −i∞ (the constant and the series of W at R = −1; Remark 2).
-4. The other halves: F̌(−1), F̌(−q) (f₁\*, f₀\*) and the bilateral sum below the axis; whether 2Ψ₁, 2Ψ₀ are in the literature.
+1. Proofs of Observations S3 and E. E should be a consequence of Theorem 20 of v30. For S3, by Theorem 63 (a), (b) and Lemma P36 it is equivalent to two statements about the kernel integrals: (b), and Y = n₋ + ½κ₋𝔱(−P). With the formulas of Theorem 37 these are identities between series in Q and P and Mordell integrals μ(c), as in v59–v66. Done in v73: E is Theorem 64 there (given Theorem 20 and Proposition Q of v30), S3 is Theorem 67 there (given also Theorem 37).
+2. Proposition L by the method of v66; the name of 𝔐 among McIntosh's functions. Proposition L is done in v73: it is the first form of Theorem 49 of v65, because 𝔐(X) = m(1, X², X).
+3. The expansion of n₊ at x → −i∞ (the constant and the series of W at R = −1; Remark 2). Done in v74: on the radius, W(−e^{−ε}) is an explicit factor times the integral of a positive function up to a relative error below 2.1e^{−π²/ε}; the constant is proved and the series is 1 + b₁ε + b₂ε² + … with b₁ = 3/5 − 17√5/40 = −0.350329 (the −0.350 of §0 item 7), b_k ∈ ℚ(√5).
+4. The other halves: F̌(−1), F̌(−q) (f₁\*, f₀\*) and the bilateral sum below the axis; whether 2Ψ₁, 2Ψ₀ are in the literature. The other halves are done in v75: they satisfy the law of the pair (Theorem 70 there), so f₁\*, f₀\* have the same set of other sides as ψ₁\*, ψ₀\*; with the canonical solution f₁\* ↦ 2Ψ₁, f₀\* ↦ 2Ψ₀/Q and the bilateral sum ↦ 0 (Theorem 71 there).
 5. An independent check.
 
 ## Scripts

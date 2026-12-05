@@ -6,8 +6,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the two ob
 
 **Correction** (Claude Fable 5.2, 2 Dec 2026, found while writing `addendum-v98.md`): in the first version of `psi_star/v97/limits.py` the lattice of the cone sums was cut too early in the direction of n (|X| ≤ 6.3·√cut instead of 10·√cut). This removed terms of relative size 10⁻⁶ from the positive halves, and the limits from above came out only to 10⁻⁵ … 10⁻⁷; I had put this down to larger coefficients on the positive side, which was wrong. With the lattice corrected the limits from above agree with the finite sums to 6·10⁻¹¹ … 3·10⁻⁹, like those from below. §0 item 5, the table of §5 and the run log are corrected; the statements and proofs are not affected, and parts A and C of the script do not change in the digits shown.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v98.md` does open item 2 of §6: the two halves agree to all orders at every rational point (Theorem 106 there), and so do the lattice values and the member (Theorem 107).
-
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics to the stated accuracy), **literature (read)**.
 
 Notation of v93 to v96: F(x) is the vector G⁺(x) = (q^{11/60}𝒢(−1; q), q^{59/60}𝒢(−q; q)) for Im x > 0 and −f(x) = −(Q^{−11/60}P₁(Q), Q^{1/60}P₃(Q)) for Im x < 0 (q = e^{2πix}, Q = 1/q); Ψ(x) = F(x) − x⁻¹N·F(−1/x), holomorphic on ℂ′ = ℂ ∖ (−∞, 0] (Corollary 3 of v95); D = diag(e(11/60), e(59/60)), so F(x + 1) = D·F(x) in both half-planes; u_k = Ĝ(−Qᵏ). For a root of unity ξ of order k, 𝒢(z; ξ) denotes the finite sum Σ_{n=0}^{k−1} zⁿξ^{n(n+1)/2}(ξ;ξ)ₙ (the later terms vanish). A **non-tangential limit** at a real point x₀ from above is a limit for x → x₀ with δ ≤ arg(x − x₀) ≤ π − δ, for every δ > 0; from below, with −π + δ ≤ arg(x − x₀) ≤ −δ.
@@ -123,7 +121,7 @@ The convergence is linear in the height, with large coefficients (the expansions
 ## 6. Open
 
 1. Off the lattice: which solution is the other side of 𝒢(z; q) for general z (v86 §0 item 8), and the point z = 1 (v86 §0 item 9).
-2. The full asymptotic expansions of the two halves at the rational points, and whether they agree to all orders (they should, by the expansions (1.8) of Lewis and Zagier; not done).
+2. The full asymptotic expansions of the two halves at the rational points, and whether they agree to all orders (they should, by the expansions (1.8) of Lewis and Zagier; not done here). Done in v98: the two halves agree to all orders at every rational point (Theorem 106 there), and so do the lattice values and the member (Theorem 107).
 3. Unchanged from v96 §6: Zwegers' paper in the source; general k, ℓ and σ, σ*.
 
 ---

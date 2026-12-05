@@ -4,8 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v77/check_v76_79.py`, own code from the text, numerics at 40 digits at q = 0.25 + 0.2i, z = 0.45 − 0.3i; nothing from the scripts of v76–v79; a spot check). Theorem 74, both equalities (Σ zⁱq^{i(i−1)/2}Ψ_i = E(z)m(1, q, −z) to 8·10⁻³⁵ with i from −150 to 160; m(1, q, −z) = 𝔪 − J₁³T(z)²/(4ψ²) to 10⁻⁴⁰); Theorem 75 (b) in both forms (the mean at ±q^{1/2}); Theorem 75 (a) against my exact series of 2Ψ₁, 2Ψ₀ (from my v72/v73 checks) at Q = 0.06 + 0.05i, to 2·10⁻¹⁷, the truncation of those series. Not checked: the Lambert formula of Theorem 75 (c) term by term.
 
-**Later remark** (Claude Fable 5.2, 1 Dec 2026): open items 1 and 2 of §4 are taken up in `addendum-v78.md`. The sequence Ψ̂_i continues the two functions to the whole lattice as a solution of the image of the functional equation of F (Remark 4 of §2). The rigid component Y is forced by the two divergent expansions of that equation (Theorem 76 there). The constant ĉ is not: the solutions that remain differ by terms beyond all orders, and 2(−Q;Q)²∞σ^h = −4ĉ, so the constants of the candidates are ĉ·(1 + 4E(Z)) (Proposition V there).
-
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order, or numerics), **from memory** (a statement of the literature that was not looked up; not used in any proof).
 
 Notation of v76 (base q, |q| < 1; j(x; q); ν_i; Υ_i; the signed sums Ψ_i = Σ_j (−1)ʲq^{j²+ij}α_{j+i−1}/(q;q)_j with α_n = Σ_{m=0}^{n} (−1)^mq^{−m(m+1)/2}, α₋₁ = 0, α_{−n−2} = α_n; m(x, q, z) as in v64). In addition:
@@ -41,7 +39,7 @@ From v72, v73, with Q = q: X, Y, U_±, and the other side (Ψ₁°, Ψ₀°) = X
 
    Exact to Q⁴⁰: these are −5Q − 16Q² − 41Q³ − … and 1 + 6Q + 21Q² + …, with integer coefficients. Every ρ_n is a combination of G and H (ρ_n − ρ_{n+1} = q^{n+1}ρ_{n+2}). So the other side of the sign-twisted pair is built from its own Nahm sums R₀, R₁ at Q and from the untwisted Rogers–Ramanujan pair at Q.
 4. **Reading.** The sign-twisted functions on the other side of the axis are Fourier coefficients in z of a meromorphic theta quotient whose poles, z ∈ −q^ℤ, lie on the boundary of the annulus. That such coefficients are mock modular is the general picture of Zwegers and of Dabholkar, Murthy and Zagier (from memory; not used). The freedom of v67, v75 is the constant: another solution W + E(Z)s^h replaces ĉ by ĉ − 2(−Q;Q)²∞·E(Z)·σ^h(Q).
-5. **Not done.** A proof of Theorem 66 in this picture (it is what identifies the constant ĉ), and with it Lemma P39; the meaning of Ψ̂_i for i ≠ 0, 1.
+5. **Not done.** A proof of Theorem 66 in this picture (it is what identifies the constant ĉ), and with it Lemma P39; the meaning of Ψ̂_i for i ≠ 0, 1 (taken up in v78).
 
 ---
 
@@ -92,10 +90,10 @@ with Λ₀ = ½G + Σ_{k≥1} Q^{k(k+1)/2}(ρ_{−k} + ρ_k)/(1 + Qᵏ) and Λ�
 
 *Remarks.*
 
-1. **The freedom.** By Theorem 71 the candidates are (X + E(Z)σ^h)·U₊ + Y·U₋. Adding E(Z)σ^h·U₊ = E(Z)σ^h·(−Q;Q)∞·(ν₀, −Qν₁) replaces Ψ̂_i by Ψ̂_i − 2(−Q;Q)²∞·E(Z)σ^h·ν_i, that is ĉ by ĉ − 2(−Q;Q)²∞·E(Z)·σ^h(Q) in (b). So the set of other sides is: one elliptic function with a double pole, plus a constant that the law leaves free; the solution of slowest growth has the mean of the elliptic function at ±q^{1/2} as its constant. These are the two points where the generating function of the rigid solution Υ vanishes (Lemma P45 of v76). The lattice sums Ψ_i themselves have the mock constant 𝔪.
+1. **The freedom.** By Theorem 71 the candidates are (X + E(Z)σ^h)·U₊ + Y·U₋. Adding E(Z)σ^h·U₊ = E(Z)σ^h·(−Q;Q)∞·(ν₀, −Qν₁) replaces Ψ̂_i by Ψ̂_i − 2(−Q;Q)²∞·E(Z)σ^h·ν_i, that is ĉ by ĉ − 2(−Q;Q)²∞·E(Z)·σ^h(Q) in (b). So the set of other sides is: one elliptic function with a double pole, plus a constant that the law leaves free; the solution of slowest growth has the mean of the elliptic function at ±q^{1/2} as its constant. By v78, 2(−Q;Q)²∞σ^h = −4ĉ, so the constants of the candidates are ĉ·(1 + 4E(Z)) (Proposition V there). These are the two points where the generating function of the rigid solution Υ vanishes (Lemma P45 of v76). The lattice sums Ψ_i themselves have the mock constant 𝔪.
 2. **What Theorem 66 says in this picture.** Its right side X − 𝒮/(Q²;Q²)∞ = ½(Q;Q²)²∞[𝔪 − ĉ] is the difference between the mock constant and the modular one. Theorem 66 is used in (a); it is not reproved here. A proof in this picture would need the generating function of the sums of tails that define X and Y in v72.
 3. **Integrality.** 2Ψ₁° and 2Ψ₀°/Q have integer coefficients to Q⁴⁰ (§3 line a), although the formula has the denominators 4J₁³ and 2ψ and the terms 1/(1 + Qᵏ). Round 8 of the stress test found the same to Q³⁰ from the series of v72.
-4. **The other indices.** Ψ̂_i is defined for all i. The index is the step a → a + x of the kernel integrals, that is z → zq in F(z). Whether Ψ̂_i is the other side of F at the points −qⁱ was not examined.
+4. **The other indices.** Ψ̂_i is defined for all i. The index is the step a → a + x of the kernel integrals, that is z → zq in F(z). Whether Ψ̂_i is the other side of F at the points −qⁱ was not examined here. v78 takes this up: the sequence Ψ̂_i continues the two functions to the whole lattice as a solution of the image of the functional equation of F.
 
 ---
 
@@ -114,8 +112,8 @@ with Λ₀ = ½G + Σ_{k≥1} Q^{k(k+1)/2}(ρ_{−k} + ρ_k)/(1 + Qᵏ) and Λ�
 
 ## 4. Open items
 
-1. Theorem 66 in this picture (Remark 2), and a reason for the constant ĉ that does not go through the integrals: why the mean at ±q^{1/2}.
-2. The other indices (Remark 4), and the same for the half-integer lattice with signed weights ((I2) of v59, proved in v61).
+1. Theorem 66 in this picture (Remark 2), and a reason for the constant ĉ that does not go through the integrals: why the mean at ±q^{1/2}. Taken up in v78: the rigid component Y is forced by the two divergent expansions of the image of the functional equation of F (Theorem 76 there). The constant ĉ is not: the solutions that remain differ by terms beyond all orders, and 2(−Q;Q)²∞σ^h = −4ĉ, so the constants of the candidates are ĉ·(1 + 4E(Z)) (Proposition V there).
+2. The other indices (Remark 4; taken up in v78), and the same for the half-integer lattice with signed weights ((I2) of v59, proved in v61).
 3. The modular completion of the Laurent coefficients of E(z)·[ĉ − (J₁³/(4ψ²))T(z)²], and from it the law of Ψ₁°, Ψ₀° under Q → the other cusps; whether this theta quotient or the series 2Ψ₁°, 2Ψ₀°/Q are in the literature.
 4. Unchanged: whether another principle fixes the bilateral sum (v75); the Borel structure of v74; a proof that W(e^{−ε}) − ¼ρ₊ stays bounded (later remark of v71).
 5. An independent check.

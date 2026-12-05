@@ -4,8 +4,6 @@ Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). While v116 was w
 
 **Independent check** (Claude Opus, 4 Dec 2026, `psi_star/v120/check_v115_120.py`, one script for v115–v120, own code from the text; nothing from the scripts there). Lemma P98 (i): G′(ε) = −ε(1 − p)F(ε, p) exactly to p²⁰⁰; (A) and (B) at Y = p^m, m = −2 … 3; (ii) the equation (F) for F₁(T) to T⁸, all exactly to p¹⁶⁰. Not checked: (iii), (iv).
 
-**Later remark** (4 Dec 2026, `docs/addendum-v119.md`). (1) §5 item 3 is answered: U = ½[ω₀(−1)F(T, p) + ω₀(1)F(−T, −p)], V = ½[ω₀(−p)F(T, p) − ω₀(p)F(−T, −p)], and X_n, Y_n, U, V have closed forms with Gaussian binomial coefficients (Lemma P100). (2) The sentence of §2 that U(±1), V(±1) "must carry the real exponents" says too little: they grow with the real exponent of (p; p²)∞ and with the tetrahedron at once (Observation M24), so the two terms of F₁ = Ω₁U + Ω₀V cancel to leading order and the split is not a way to step (R2) of v116.
-
 Labels: **proved** (a complete argument is written here; nobody else has checked it; all of it also verified as exact power series to p¹²⁰), **interpretation**.
 
 Notation of v115: q = p², |p| < 1; ω₀(Y) = Σ_{s≥0} p^{s(s+1)/2}Y^s/(q; q)_s, with ω₀(Y) = ω₀(qY) + pY·ω₀(pY); f(z) = Σ_n (p; q)_n zⁿ; a_n = ω₀(p^{n+1}); G′(ε) of v114. New: Ω_m = ω₀(p^m), so Ω₀ = a_{−1} and Ω₁ = a₀.
@@ -51,7 +49,7 @@ Proof. (i) ω₀(Ypⁿ) → 1 and (p; q)_n is bounded, so the first series conve
 
 ## 2. Assessment
 
-- **What is gained (interpretation).** G′(±1) are two values of one function of T that satisfies a linear q-difference equation with polynomial coefficients. Everything that is not polynomial in p enters through the two numbers Ω₀ = ω₀(1), Ω₁ = ω₀(p). At p = −e^{−t} these are, by Lemma P97 of v116, combinations of ω at the imaginary arguments ±i and ±i·p₀, the carriers of the exponent ±i·Cl₂(π/3). U(±1) and V(±1) are series with integer coefficients in p; they must carry the real exponents of v115, v116, and they are not understood. This does not shorten the proof asked for in v116 §4: (R2) there is now a statement about U(±1), V(±1).
+- **What is gained (interpretation).** G′(±1) are two values of one function of T that satisfies a linear q-difference equation with polynomial coefficients. Everything that is not polynomial in p enters through the two numbers Ω₀ = ω₀(1), Ω₁ = ω₀(p). At p = −e^{−t} these are, by Lemma P97 of v116, combinations of ω at the imaginary arguments ±i and ±i·p₀, the carriers of the exponent ±i·Cl₂(π/3). U(±1) and V(±1) are series with integer coefficients in p. They grow with the real exponent of (p; p²)∞ and with the tetrahedron at once (Observation M24 of v119), so the two terms of F₁ = Ω₁U + Ω₀V cancel to leading order, and the split is not a way to step (R2) of v116 §4 (corrected 4 Dec 2026).
 - **The poles (interpretation).** For p → −1 the poles T = −p^{−r} approach T = +1 for odd r and T = −1 for even r, from outside the unit circle. So the two points at which G′(±1) are taken are limits of poles, G′(1) of those of F_e and G′(−1) of those of F_o. For fixed n the Taylor coefficients (−1)ⁿpⁿ(p; q)_n·a_n grow like 2ⁿ as p → −1, which is the divergent series of v116 §2; the function itself is analytic for |T| < 1/|p|.
 - **The resemblance to 𝔉(z, y; q).** 𝔉(z) = 1 + zq·𝔉(zq) − yzq·𝔉(zq²) (v18): order two in z, one inhomogeneous term. (F) has order four and two inhomogeneous terms; the homogeneous equation (E − 1)(E − p)L, E the shift T → pT, has order six. So if F₁ is the third order analogue, its frame has six entries where that of 𝔉 has three. The weights p^{N(N+1)}/(q; q)_N in o_N, which one note compares with the weights of the dual series 𝒲, are the coefficients of the product (−qT; q)∞ that was multiplied in; any series would show them. What is shared with 𝒲 is the factor (p; q)_n and the kind of equation, no more.
 - **What the notes do not contain** and would be the test of the hypothesis of a family: a transformation of F(T, Y) under x → −1/x, that is, a state integral whose residues are the terms of (G) or (H).
@@ -72,9 +70,9 @@ The Taylor coefficient h₂ is p³/((1 − p)(1 − p²))·ω₀(Y) − p²·ω�
 
 ## 5. Open
 
-1. The homogeneous solutions of L: whether L factorises, and whether U(±1), V(±1) are known series.
+1. The homogeneous solutions of L: whether L factorises, and whether U(±1), V(±1) are known series. Their growth is Observation M24 of v119 (§2).
 2. A state integral for F(T, Y), with the transformation x → −1/x.
-3. The values F(−T, −p). With the second solution ã_n = (−1)ⁿω₀(−p^{n+1}) of the recurrence, Σ_n (−T)ⁿpⁿ(p; q)_n·ã_n = F(−T, −p), and X_n = (a_n·ã_{−1} − ã_n·a_{−1})/(a₀·ã_{−1} − ã₀·a_{−1}). So U and V are combinations of F(T, p) and F(−T, −p) with coefficients built from ω₀(±1), ω₀(±p). Not examined.
+3. The values F(−T, −p). With the second solution ã_n = (−1)ⁿω₀(−p^{n+1}) of the recurrence, Σ_n (−T)ⁿpⁿ(p; q)_n·ã_n = F(−T, −p), and X_n = (a_n·ã_{−1} − ã_n·a_{−1})/(a₀·ã_{−1} − ã₀·a_{−1}). So U and V are combinations of F(T, p) and F(−T, −p) with coefficients built from ω₀(±1), ω₀(±p). Not examined here. Done in v119: U = ½[ω₀(−1)F(T, p) + ω₀(1)F(−T, −p)], V = ½[ω₀(−p)F(T, p) − ω₀(p)F(−T, −p)], and X_n, Y_n, U, V have closed forms with Gaussian binomial coefficients (Lemma P100 there).
 
 ---
 

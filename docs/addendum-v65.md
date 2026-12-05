@@ -4,10 +4,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v66/check_v65_66.py`, own code: the Mordell integrals by quadrature, the Appell-type sums, the Lambert series of 𝔪, m, j and P(ζ) implemented from the text; nothing from `psi_star/v57`–`v66`; a spot check, 40 digits). At σ = −0.3 + 0.8i, 0.45 + 1.1i, 1.2 + 0.7i (the last with |Re σ| > 1): Lemma P20 (a), (b); (J′); Proposition M at w = ½, 0.3 + 0.2i, −0.4 + 0.1i, 1.3 − 0.4i; Lemma P22 at ζ = 0.3 + 0.7i and at ζ = q^{1/2}; Theorem 49 in its second and third form; the second form of H₁ in the Corollary: all ≤ 7·10⁻⁴⁰. Read: Lemmas P20–P22 and Proposition M (the two shifts, the cancellation of the residue at 0 by (J′)); no gap found. Not checked: Theorem 50 against an independent N, M (it rests on Theorem 45, hence on Theorems 20, 37, 38).
 
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 2 of §7 is done in `addendum-v66.md`: Theorem 51 there is Theorem 39 (III) of v58 without (L), by the method of §1–§2 here with a second pair of Appell-type sums (in the bases −R and −P; the detour through R and P⁴ is not needed). Theorem 52 is S2 in the wording of v57.
-
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): the law N = G(R) − M·G(P) of Theorem 50 has a second proof that does not use Theorems 37, 38 or the law of the Mordell integral: Theorem 89 of `addendum-v88.md` at y = −q^{1/2} and a = ½, ½ + x, with Theorem 80 and M·V₊(P) = ρ₊·V₊(R) (v88 §4, Corollary 2).
-
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics; no proof), **classical** (a textbook fact, quoted from memory and checked numerically here).
 
 Notation of v57–v64. Im τ < 0, σ = −τ (the u of v57), R = e^{−πiτ}, P = e^{πi/τ}, c = e^{πi/4}τ^{−1/2}, so (iτ)^{−1/2} = (−iσ)^{−1/2} = −i·c (principal values); ρ₊ = i·c·(R/P)^{1/6}; 𝔣(σ) = R^{−1/24}(−R;R²)∞; μ(½;τ) = ∫₀^∞ e^{−πiτs²}/cosh(πs) ds; n₊, N, M, V_±, 𝔱, s₀, Δ, Π as before; m(x, q, z), j(z;q), 𝔪(q) = m(1, q, −1), P(ζ) = P(ζ;q), φ(q) = Σ q^{n²} as in v64. In §1–§3: q = e^{2πiσ} and q̃ = e^{−2πi/σ}, with q^a = e^{2πiaσ} and q̃^a = e^{−2πia/σ} for real a; for σ = −τ this is q = R², q̃ = P², q^{1/8} = R^{1/4}, q̃^{1/2} = P.
@@ -25,9 +21,9 @@ Notation of v57–v64. Im τ < 0, σ = −τ (the u of v57), R = e^{−πiτ}, P
 
      n₊ = ½[W(R) − ρ₊·W(P)],  N(τ) = G(R) − M(τ)·G(R̃),  G = ½𝔱·V₋ + ½W·V₊.
 
-   This is Observation S2 of v57 in the form of v58, now without (L1), (L3), (K5), Andrews' relation or the Lambert series of μ. Those formulas are needed only to give W its older names: ¼μ(−t) − A(t) for 𝔪(−t) (v58), and W\* for W (v61).
+   This is Observation S2 of v57 in the form of v58, now without (L1), (L3), (K5), Andrews' relation or the Lambert series of μ. Those formulas are needed only to give W its older names: ¼μ(−t) − A(t) for 𝔪(−t) (v58), and W\* for W (v61). A second proof of the law N = G(R) − M·G(P) is in v88 (see §5).
 3. **How the proof of Theorem 49 goes.** It is Zwegers' argument for Appell–Lerch sums, written out for the one case needed. The Mordell integral h(w) = ∫ e^{πiσs²−2πws}/cosh(πs) ds is the only entire function with two given quasi-periodicity relations (Lemma P20). A combination of an Appell-type sum in q and one in q̃ satisfies the same two relations (Lemma P21), and its poles cancel exactly by Jacobi's imaginary transformation of the theta function (Proposition M). At the point w = ½ the q-sum is 𝔪(R²) and the q̃-sum is m(1, P², P), which differs from 𝔪(P²) by φ(P)⁴/(4(P²;P²)³∞) (Lemma P22, by the elliptic-function argument of v64).
-4. **What still rests on the literature.** Theorem 39 of v58 (given (L)): the law of 𝔪(−R) with the other Mordell integral N₂. It is what turns Theorem 50 into the wording of v57, with the integral Π₂ in place of 𝔪(−R). The method of this addendum gives N₂ through Appell-type sums in the bases R and P⁴ (N₂(u) = h(¼;u/2)/√2), not directly in the bases −R and −P; the missing step is not attempted here.
+4. **What still rests on the literature.** Theorem 39 of v58 (given (L)): the law of 𝔪(−R) with the other Mordell integral N₂. It is what turns Theorem 50 into the wording of v57, with the integral Π₂ in place of 𝔪(−R). The method of this addendum gives N₂ through Appell-type sums in the bases R and P⁴ (N₂(u) = h(¼;u/2)/√2), not directly in the bases −R and −P; the missing step is not attempted here. It is done in v66 (Theorem 51), see §7 item 2.
 
 ---
 
@@ -115,11 +111,13 @@ This is Lemma P13 of v59 with H₁ in place of H₀; H₀ = H₁ given the liter
 
 The solutions of the continued law G = N + M·G′ are exactly G(R) + s(τ)·V₊(R) with s(τ) = ρ₊(τ)·s(−1/τ).
 
+The law N = G(R) − M·G(P) has a second proof that does not use Theorems 37, 38 or the law of the Mordell integral: Theorem 89 of v88 at y = −q^{1/2} and a = ½, ½ + x, with Theorem 80 and M·V₊(P) = ρ₊·V₊(R) (v88 §4, Corollary 2) (added 2 Dec 2026).
+
 *Proof.* By the Corollary, 𝔣(−1/σ) = 𝔣(σ) (classical) and ρ₊ = i·c·(R/P)^{1/6}: R^{1/6}𝔣^{−2}·μ(½;τ) = ½Ω′(R) − ½ρ₊·Ω′(P). Theorem 45 (ii) of v61 (given Theorems 20, 37, 38): n₊ = R^{1/6}𝔣^{−2}·μ(½;τ) + ½Δ(R) − ½ρ₊·Δ(P). So n₊ = ½[(Ω′ + Δ)(R) − ρ₊·(Ω′ + Δ)(P)], and Ω′ + Δ = W by Theorem 47. The formula for N follows with Theorem 45 (i) and M·V_±(P) = ρ_±·V_±(R), and the last statement as in Theorem 46. ∎
 
 **Relation to the earlier forms.** Given the Lambert series of μ and Andrews' relation, 𝔪(−t) = ¼μ(−t) − A(t) (Theorem 48.1), so G is the G of v58. Given also (K5), (L1), (L3), G = G\* (Theorem 48.4). Theorem 50 itself uses none of these.
 
-**The wording of v57.** There S2 reads n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ), with a second Mordell integral. By Theorem 50 this is equivalent to Theorem 39 of v58 for Ŷ(u) = e^{−πiu/8}·𝔪(−e^{πiu}): Ŷ(u) + c(u)·Ŷ(−1/u) = N₂(u) (proved in v58 given (L); verified here to 30 digits in this form). A remark (proved): N₂(u) = h(¼;u/2)/√2, because cosh(πw/2) = ½(e^{πw/2} + e^{−πw/2}) and h is even in w.
+**The wording of v57.** There S2 reads n₊ = ½s₀(R) − ½ρ₊s₀(P) + ½R^{1/8}(−R;R²)∞·k₂Π₂(τ), with a second Mordell integral. By Theorem 50 this is equivalent to Theorem 39 of v58 for Ŷ(u) = e^{−πiu/8}·𝔪(−e^{πiu}): Ŷ(u) + c(u)·Ŷ(−1/u) = N₂(u) (proved in v58 given (L), and without (L) in v66, Theorem 51; verified here to 30 digits in this form). A remark (proved): N₂(u) = h(¼;u/2)/√2, because cosh(πw/2) = ½(e^{πw/2} + e^{−πw/2}) and h is even in w.
 
 ## 6. Numerics
 
@@ -139,7 +137,7 @@ The solutions of the continued law G = N + M·G′ are exactly G(R) + s(τ)·V�
 ## 7. Open items
 
 1. An independent check of §1–§5 and of v64 (the second instance has seen neither).
-2. Theorem 39 without (L): the law of 𝔪(−R) with N₂. Proposition M at σ = u/2, w = ¾ gives N₂ through Appell-type sums in the bases R and P⁴; a relation of these to 𝔪(−R) and 𝔪(−P) is missing.
+2. Theorem 39 without (L): the law of 𝔪(−R) with N₂. Proposition M at σ = u/2, w = ¾ gives N₂ through Appell-type sums in the bases R and P⁴; a relation of these to 𝔪(−R) and 𝔪(−P) is missing here. Done in v66: Theorem 51 there is Theorem 39 (III) of v58 without (L), by the method of §1–§2 here with a second pair of Appell-type sums (in the bases −R and −P; the detour through R and P⁴ is not needed). Theorem 52 there is S2 in the wording of v57.
 3. The names of 𝔪 in the literature without the literature: the Lambert series of μ and Andrews' relation. Not needed for any statement about N.
 4. Unchanged: a canonical solution (the freedom G + s·V₊); ψ₁\*.
 

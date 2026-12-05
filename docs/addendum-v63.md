@@ -4,8 +4,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: search th
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v64/check_v62_64.py`, own code: the series s₀, S[θ], μ, A, B in the original variable t and definitions of v57, v59 from my own `psi_star/v59/check_v59.py`, B to order 601; eta quotients, U₀, U₁, the Lambert series, j, m and a(ζ) implemented here from the text; nothing from `psi_star/v57`–`v64`; a spot check). Exact to q³⁰⁰ or t³⁰⁰: (K5) with (q⁸;q⁸)∞ in the numerator (true) and in the denominator (false), so the correction of Summary 2 is confirmed; B_e(x) = (x²;x²)⁵∞/(x;x)⁴∞; Proposition B; U₀ − 2U₁ = μ and U₀ + 2U₁ = e₂⁸/(e₁³e₄⁴) (with my own series for U₀, U₁ typed in from the notation); (I4″). Not checked: the Appell–Lerch forms of §2 other than through v64, the formulas of §3.
 
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): open item 1 of §5 is done in `addendum-v64.md`: the Appell–Lerch form of the left side exists (Theorem 47 there) and proves (I4′), hence (I4″), given the Lambert series of μ. The route does not use U₀ or the calculus of Hickerson and Mortenson.
-
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order, or numerics; no proof), **literature (as read)**: a formula taken from a paper through an automated page reader, and then checked by power series or numerically here; the papers' proofs were not checked.
 
 Notation of v59–v62: variable t; Π = (−t;t²)∞; s₀ the tail series with the signs ε; S[θ]; Δ = S[θ]/(Π·(t²;t²)∞); Ω₀ = [μ(t²) − 4A(−t²) − 4t·B_o(t)]/(4Π²); W = s₀ + Π·(¼μ(−t) − A(t)); μ, A, B McIntosh's second-order functions, B(x) = B_e(x²) + x·B_o(x²). In this addendum e_k = (q^k;q^k)∞ (in §2: in the variable t), φ(q) = Σ_{n∈ℤ} q^{n²}, ψ(q) = Σ_{n≥0} q^{n(n+1)/2}, and
@@ -24,11 +22,11 @@ are the eighth-order mock theta functions of Gordon and McIntosh.
 
    and with μ(q) + 4A(−q) = (q;q²)⁵∞(q²;q²)∞ this is (B) of v62. So the function B can be removed from the proved solution of Theorem 46: Ω₀ = μ(t²)/Π² − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² − ¼Π⁶(t²;t²)∞, and the equivalence of (I4) and (I4′) no longer rests on a power-series check.
 2. **A correction to a formula as read.** In Kang's paper [K], as the page reader returned it, the factor (q⁸;q⁸)∞ of (K5) stands in the denominator. The power series require it in the numerator (exact to q³⁰⁰). Whether this is a misprint or a reading error was not settled; the Gordon–McIntosh survey itself was not read.
-3. **The open identity with U₀ (verified to t³⁰⁰; equivalent to (I4′) given μ = 2U₀ − e₂⁸/(e₁³e₄⁴)).**
+3. **The identity with U₀ (verified to t³⁰⁰ here; proved in v64, given the Lambert series of μ; equivalent to (I4′) given μ = 2U₀ − e₂⁸/(e₁³e₄⁴)).**
 
      (I4″)  s₀ − Δ = 2·U₀(t²)/Π² − Π·U₀(−t) − (t;t)²∞(t⁴;t⁴)¹⁰∞/((t²;t²)⁷∞(t⁸;t⁸)⁴∞).
 
-   Two of the three theta terms of (I4′) cancel. In the notation of Hickerson and Mortenson, U₀(q) = 2m(−q, q⁴, −1), so the right side is two Appell–Lerch sums, one with base t⁸ and one with base t⁴, plus one theta quotient.
+   Two of the three theta terms of (I4′) cancel. In the notation of Hickerson and Mortenson, U₀(q) = 2m(−q, q⁴, −1), so the right side is two Appell–Lerch sums, one with base t⁸ and one with base t⁴, plus one theta quotient. (I4″) is proved in v64, given the Lambert series of μ (see §5 item 1).
 4. **Not found.** No paper in the results contains (I4′), (I4″), the sum s₀ in its form with Galois numbers, or a sum of the kind of S[θ] (weights that are partial sums of a theta series with negative exponents, and the factor 1/(1 + t^{2k+1})).
 5. **Access.** Seven searches and five page fetches of four pages; every fetch returned text (arXiv PDF and HTML, ar5iv, koreascience.kr), and one long page was read only in its first sixth. One arXiv abstract page had been refused earlier in the session. The Gordon–McIntosh survey and the Hickerson–Mortenson paper [HM] were not read; their formulas are known here only as quoted in [K], [CLY], [M2].
 
@@ -70,7 +68,7 @@ The second statement of the Proposition is [K, (2.7)]. A second route to (B), no
 
 **Relations (verified to q³⁰⁰).** U₀ − 2U₁ = μ (McIntosh; from memory) and U₀ + 2U₁ = e₂⁸/(e₁³e₄⁴); so μ = 2U₀ − e₂⁸/(e₁³e₄⁴). The last relation is also the difference of the Appell–Lerch forms of μ and U₀ below (literature (as read)).
 
-**(I4″) (verified to t³⁰⁰; not proved).** s₀ − Δ = 2·U₀(t²)/Π² − Π·U₀(−t) − e₁²e₄¹⁰/(e₂⁷e₈⁴).
+**(I4″) (verified to t³⁰⁰ here; proved in v64, given the Lambert series of μ).** s₀ − Δ = 2·U₀(t²)/Π² − Π·U₀(−t) − e₁²e₄¹⁰/(e₂⁷e₈⁴). Proved in v64, given the Lambert series of μ (see §5 item 1).
 
 *Equivalence with (I4′), given the relation for μ.* At q = t² the theta term of μ is e₄⁸/(e₂³e₈⁴). At q = −t, with (−t;−t)∞ = e₂³/(e₁e₄), it is e₁³e₄³/(e₂·e₄⁴) = e₁³/(e₂e₄). So ½Π·[theta term of μ(−t)] = ½·e₁²e₂/e₄², and this equals ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² = ½(e₂⁵/e₄⁴)(e₁²e₄²/e₂⁴). The two cancel in (I4′), and the term left is −e₄⁸/(e₂³e₈⁴Π²) = −e₁²e₄¹⁰/(e₂⁷e₈⁴). ∎
 
@@ -107,7 +105,7 @@ So U₀(q) = Σ_{r∈ℤ} q^{2r(r+1)}/(1 − q^{4r+1}) / ((−q⁴;q⁴)²∞(q�
 
 ## 5. Open items
 
-1. (I4″). A possible route, not tried: find an Appell–Lerch form of the left side. The sum s₀ in its form with Galois numbers has the factors 1/(1 − p^{N+1}), S[θ] has 1/(1 + t^{2k+1}), and the series for U₀ above has 1/(1 − q^{4r+1}).
+1. (I4″). A possible route, not tried here: find an Appell–Lerch form of the left side. The sum s₀ in its form with Galois numbers has the factors 1/(1 − p^{N+1}), S[θ] has 1/(1 + t^{2k+1}), and the series for U₀ above has 1/(1 − q^{4r+1}). Done in v64: the Appell–Lerch form of the left side exists (Theorem 47 there) and proves (I4′), hence (I4″), given the Lambert series of μ. The route does not use U₀ or the calculus of Hickerson and Mortenson.
 2. Read (K5) at its source (Gordon–McIntosh, survey, §5) and settle the position of (q⁸;q⁸)∞ in [K, (2.5)].
 3. Unchanged from v62: (L), (L1), (L3) without the literature; a canonical solution; ψ₁\*.
 

@@ -4,8 +4,6 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v103/check_v98_103.py`, one script for v98–v103, own code from the text; nothing from the scripts of v98–v103). The targets T₂,₁, T₂,₂ of §0 item 1, from my own cone sums, begin as printed. The negative searches were not repeated.
 
-**Later remark** (Claude Fable 5.2, 2 Dec 2026): found in `addendum-v101.md`, by a different rule. The divergent variable is n, not the index r of the Bailey pair: summing over n first and using the lattice values u_j of the case k = 1 gives the negative halves for k = 2, 3 exactly to Q⁶⁰⁰ (Observation M11 there). The recipe of this addendum also fails for σ; its agreement at k = 1 is the finite identity of §1.
-
 Labels: **proved**, **verified** (exact power series to the stated order), **derivation** (formal manipulation of divergent series), **not found**.
 
 Notation of v99. T_{k,ℓ}(Q) = −Q^{Q(a)}·N_a^−(Q) for the component (α, β) = (2k + 1, 2k − 2ℓ + 1): by Corollary 6 of v99 it tends to F₁(k, ℓ; 1/ζ) at every root of unity, and T_{1,1} = −P₁ = ½(Q;Q)∞·Σ_{a,b≥1} Q^{ab}/(Q;Q)_{a+b−1}. p′ = 2k + 1.
@@ -25,7 +23,7 @@ Notation of v99. T_{k,ℓ}(Q) = −Q^{Q(a)}·N_a^−(Q) for the component (α, �
      T_{1,1} = −½·Σ_{r≥0} Q^{−r²−2r}·(1 − Q^{2r+1})·c_r(Q)·τ_r(Q).
 
    This is Theorem 95 (i) of v92 in another form.
-4. **k = 2 (not found).** The same expression, cand_{2,ℓ} = −Σ_r Q^{−2r²−3r}(1 − Q^{2r+1})c_rτ_r, is not a multiple of T_{2,ℓ}: its coefficients are positive and grow (1, 1, 0, 2, 0, 3, 0, 3, 2, 4, …), those of T are bounded. Two repairs fail as well: (a) T − cand is not the full theta series times a factor independent of ℓ, although the two quotients are close; (b) no weights depending only on the offset |ν| − r and the sign of ν reproduce T (least squares over 20 such pieces: residual 3.5, against 10⁻¹² for k = 1).
+4. **k = 2 (not found).** The same expression, cand_{2,ℓ} = −Σ_r Q^{−2r²−3r}(1 − Q^{2r+1})c_rτ_r, is not a multiple of T_{2,ℓ}: its coefficients are positive and grow (1, 1, 0, 2, 0, 3, 0, 3, 2, 4, …), those of T are bounded. Two repairs fail as well: (a) T − cand is not the full theta series times a factor independent of ℓ, although the two quotients are close; (b) no weights depending only on the offset |ν| − r and the sign of ν reproduce T (least squares over 20 such pieces: residual 3.5, against 10⁻¹² for k = 1). Found in v101 by a different rule (Observation M11 there).
 5. **What remains as a guide.** Corollary 6 of v99 is a sharp test for any candidate, and for the vector the period relation has only one solution (Lemma P70 of v93 with W₂), so a candidate that passes the test at all orders is the negative half.
 
 ---
@@ -75,9 +73,9 @@ With the same rule, cand_{2,ℓ} = −Σ_r Q^{−2r²−3r}(1 − Q^{2r+1})·c_r
 
 ## 4. Open
 
-1. The negative halves for k ≥ 2 in q-hypergeometric form. Ideas not tried: (i) a z-family around F₁(2, ℓ; q) (deform the two summation variables of the double sum Σ(−1)ⁿq^{n(n+1)/2}(q)ₙ·Σ_m q^{m²+m}[n+m; n−m]) and its system of q-difference equations at 1/q, with the rule of v85; (ii) the forms (iv), (v) of Theorem 95 of v92 (partial sums of the Rogers–Ramanujan series at 1/Q, weighted), which may generalise to partial sums of the Andrews–Gordon series for the modulus 2k + 3 at 1/Q with weights from the modulus 2k + 1.
-2. A proof of the finite identity of §1.
-3. σ and σ\* (F₂, F₄), where the answer is known and the same recipe can be tested.
+1. The negative halves for k ≥ 2 in q-hypergeometric form. Ideas not tried: (i) a z-family around F₁(2, ℓ; q) (deform the two summation variables of the double sum Σ(−1)ⁿq^{n(n+1)/2}(q)ₙ·Σ_m q^{m²+m}[n+m; n−m]) and its system of q-difference equations at 1/q, with the rule of v85; (ii) the forms (iv), (v) of Theorem 95 of v92 (partial sums of the Rogers–Ramanujan series at 1/Q, weighted), which may generalise to partial sums of the Andrews–Gordon series for the modulus 2k + 3 at 1/Q with weights from the modulus 2k + 1. Found in v101 (Observation M11 there), by a different rule. The divergent variable is n, not the index r of the Bailey pair: summing over n first and using the lattice values u_j of the case k = 1 gives the negative halves for k = 2, 3 exactly to Q⁶⁰⁰.
+2. A proof of the finite identity of §1. By v101, the agreement of the recipe at k = 1 is this finite identity.
+3. σ and σ\* (F₂, F₄), where the answer is known and the same recipe can be tested. Tested in v101: the recipe of this addendum fails for σ too.
 
 ---
 

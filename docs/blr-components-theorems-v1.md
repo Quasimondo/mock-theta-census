@@ -363,7 +363,7 @@ For each tuple of the outer indices the inner sum of v101 §1 is finite, so it s
 *Remarks.*
 
 1. **Why theta series are plausible (derivation).** In the contour integral of v102, u₀ and u₋₁ are the integrals of Φ₀ and Φ₀·(Q/t). For an entire function φ of x = Q/t, the quasi-periodicity Φ₀(Qt)·Q = t⁻²(1 − t)Φ₀(t) gives ∮ [φ(x) − Q⁻²x(x − Q)φ(x/Q)]·Φ₀ dt = φ(1), the residue at t = Q. So 𝒜\*, ℬ\* are what is left of the kernel Ĥ(x) = Σ_κ h_κx^κ after subtracting such terms: Ĥ(x) = 𝒜\* + ℬ\*x + φ(x) − Q⁻²x(x − Q)φ(x/Q), 𝒞\* = φ(1). They are connection coefficients between the q-difference equation of Ĥ and that of the case k = 1, and connection coefficients of q-difference equations are typically theta quotients (Birkhoff; from memory). The formula with φ was not verified numerically.
-2. **Without M11** the observation is a statement about the multiple sums only: an identity of Rogers–Ramanujan type (Schur's polynomials of modulus 5 summed against the polynomials of modulus 7). It should be provable with Bailey pairs; I have not tried.
+2. **Without M11** the observation is a statement about the multiple sums only: an identity of Rogers–Ramanujan type (Schur's polynomials of modulus 5 summed against the polynomials of modulus 7). It should be provable with Bailey pairs; I have not tried. It is proved in v106 by another route (Theorem 116 there).
 3. **On the positive side** the same split, F₁(2, ℓ; q) = 𝒜(q)·𝒢(−1; q) + ℬ(q)·𝒢(−q; q) + 𝒞(q), converges too, slowly (the m-th term begins at qᵐ). Its coefficients were computed only to q¹³ and not identified.
 
 ---
@@ -561,7 +561,7 @@ For F₃, v101 gives R^{(3)}_{2,ℓ} = −Σ_m [Q^{mc−m²}/(Q)_c]·Σ_{j=0}^{c
 
 In the contour integral of v102, 𝔲_± = (1/2πi)∮ Φ₀(t)·W_±(Q/t) dt with W₊(x) = Σ_i Q^{i²−i}x^{2i}/(Q)_{2i}, W₋(x) = Σ_i Q^{i²}x^{2i+1}/(Q)_{2i+1}. For F₃ the same holds with 𝔳_± and T^{(3)}.
 
-(★) is not proved. It replaces the double sums of M11 by single sums, and it is the form in which a proof for k = 2 should be attempted.
+(★) is not proved (tried in v105 without success). It replaces the double sums of M11 by single sums, and it is the form in which a proof for k = 2 should be attempted.
 
 ---
 
@@ -678,6 +678,8 @@ Split by the parity of n and reflected ([A; B] = [A; A − B]) they read
   e_{2i} = Σ_j {Q^{10j²+3j}[2i−1; i−1−5j] − Q^{10j²+7j+1}[2i−1; i−2−5j]},  e_{2i+1} = the same with [2i; i−1−5j], [2i; i−2−5j];
   D_{2i} = Σ_j {Q^{10j²+j}[2i−1; i−1−5j] − Q^{10j²+9j+2}[2i−1; i−3−5j]},  D_{2i+1} = the same with [2i; i−5j], [2i; i−2−5j].
 
+Schur's identities are proved in v107 (Lemma P88 there), by Pascal's rule; so Lemma P82, Theorem 112 and Corollary 8 no longer depend on identities quoted from memory, only on Cauchy's summation (added 2 Dec 2026).
+
 **Lemma P82 (proved, given Lemma P88 of v107 (Schur's identities)).** For i ≥ 0:
 
 - (E1) a_{2i} = Qⁱ·Σ_j Q^{10j²+2j}·([2i; i−5j] − [2i; i−5j−1]);
@@ -724,6 +726,8 @@ In each line the exponents are those of N(r, s) after j ↦ −j where needed. �
 
   (Q)∞z₀₀ = P(2, 6),  (Q)∞z₀₁ = P(3, 4),  (Q)∞z₁₀ = P(1, 8),  (Q)∞z₁₁ = P(4, 2).
 
+These are proved in v107 in the form (Q)∞z = theta series (Theorem 118 there), by Pascal's rule (added 2 Dec 2026).
+
 **Corollary 8 (proved, given Lemma P88 of v107 (Schur's identities); the last sentence also given Theorem 118 of v107 (Rogers' identities, as theta series)).** By linearity, 𝒜\*, ℬ\*, 𝒞\* are the right sides of Theorem 111 with a_κ, b_κ, c_κ in place of u_{−κ}. With Theorem 112:
 
 | | (Q)∞·𝒜\* | (Q)∞·ℬ\* |
@@ -739,8 +743,8 @@ So 𝒜\* and ℬ\* are sums of two products (theta series)·(theta series)/(Q)�
 
 *Remarks.*
 
-1. **How a proof of the eight identities would go.** Both sides are modular forms of weight 1 on a congruence subgroup (products of two theta series in one variable, with the exponents N²/60, n²/35 on the left and M²/24, K²/280 on the right), so each identity follows from finitely many coefficients by the valence formula. With the principal congruence subgroup of level 840 the bound is of the order of Q¹⁸⁰⁰⁰, which is within reach by machine since all series are sparse; the level and the multiplier have to be written down with care. Not done.
-2. **Three quadratic fields (derivation).** The left sides are theta series of the binary form 14N² + 24n², the right sides of 35M² + 3K² (both over 840). Their discriminants belong to ℚ(√−21) and ℚ(√−105), which differ by ℚ(√5). So the forms on the two sides are of the kind that has descriptions by two imaginary quadratic fields and a real one; the real field ℚ(√5) is that of the indefinite lattice of k = 1.
+1. **How a proof of the eight identities would go.** Both sides are modular forms of weight 1 on a congruence subgroup (products of two theta series in one variable, with the exponents N²/60, n²/35 on the left and M²/24, K²/280 on the right), so each identity follows from finitely many coefficients by the valence formula. With the principal congruence subgroup of level 840 the bound is of the order of Q¹⁸⁰⁰⁰, which is within reach by machine since all series are sparse; the level and the multiplier have to be written down with care. Not done here. Done in v106 by this route (Theorem 116 there): the bound is exactly Q¹⁸⁴³², and since every term is a theta series of a coset of a binary lattice, each term is by itself a form on Γ(840) and no multiplier has to be tracked.
+2. **Three quadratic fields (derivation).** The left sides are theta series of the binary form 14N² + 24n², the right sides of 35M² + 3K² (both over 840). Their discriminants belong to ℚ(√−21) and ℚ(√−105), which differ by ℚ(√5). So the forms on the two sides are of the kind that has descriptions by two imaginary quadratic fields and a real one; the real field ℚ(√5) is that of the indefinite lattice of k = 1. v105 puts the products in these theta identities and in (★) into one ternary quadratic space (§5 of v105).
 3. **What M14 means now.** For k = 2 the homogeneous part of each negative half is (Rogers' series)·(character of M(5,7))·u₀ plus the same with u₋₁. The moduli 20, 35 and the single theta series of modulus 35·(1/2) of v103 are three descriptions of the same modular functions.
 
 *From `docs/addendum-v105.md`, §3; text unchanged.*
@@ -761,7 +765,7 @@ So 𝒜\* and ℬ\* are sums of two products (theta series)·(theta series)/(Q)�
 
 So Q^{1/4}𝔲₊ + 𝔲₋ = Q^{1/4}Λ[ω(x/Q^{1/2})], Q𝔴₊ + Q^{1/4}𝔴₋ = QΛ[ω(x/Q)], Q^{1/4}𝔳₊ + 𝔳₋ = QΛ[x·ω(x/Q)]: the sums of F₃ are Λ of x times the kernel of α = 3. All six components are Rogers' series (values of the even and odd parts of ω at 1 and Q^{1/2}) times values of the one function y ↦ Λ[ω(xy)] and of its tilt, at y = Q^{−1/2} and Q⁻¹.
 
-**Schur's identities (classical; as in v104 §3).** e_κ = Σ_n (−1)ⁿQ^{n(5n−3)/2}[κ−1; ⌊(κ−1−5n)/2⌋+1], D_κ = Σ_n (−1)ⁿQ^{n(5n+1)/2}[κ−1; ⌊(κ−1−5n)/2⌋], with a_κ = Q^κ e_κ, b_κ = Q^{κ−1}D_κ.
+**Schur's identities (classical; as in v104 §3).** e_κ = Σ_n (−1)ⁿQ^{n(5n−3)/2}[κ−1; ⌊(κ−1−5n)/2⌋+1], D_κ = Σ_n (−1)ⁿQ^{n(5n+1)/2}[κ−1; ⌊(κ−1−5n)/2⌋], with a_κ = Q^κ e_κ, b_κ = Q^{κ−1}D_κ. They are proved in v107 (Lemma P88 there), so Lemma P84 and Theorem 115 are proved given Cauchy's summation only.
 
 **Lemma P84 (proved, given Lemma P88 of v107 (Schur's identities)).** For i ≥ 0, sums over n ∈ ℤ:
 
@@ -779,7 +783,7 @@ So Q^{1/4}𝔲₊ + 𝔲₋ = Q^{1/4}Λ[ω(x/Q^{1/2})], Q𝔴₊ + Q^{1/4}𝔴�
 
 *Proof.* As for Theorem 112 of v104: insert Lemma P84 and use Σ_i Q^{i²}[2i; i−ρ]/(Q)_{2i} = Q^{ρ²}/(Q)∞, Σ_i Q^{i²+i}[2i+1; i−ρ]/(Q)_{2i+1} = Q^{ρ²+ρ}/(Q)∞. For instance Σ_i Q^{i²}e_{2i}/(Q)_{2i} = (Q)∞⁻¹Σ_n (Q^{25n²+10n²−3n} − Q^{(5n+1)²+10n²+7n+1}) = N(1,2)/(Q)∞; the other three in the same way, the last two after writing the lower indices as i − ρ with ρ = 5n − 2, 5n + 2 and ρ = 5n − 1, 5n + 3 (by [L; m] = [L; L − m] where needed). ∎
 
-So rule(A₃(2, ℓ)) = 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\* with (Q)∞𝒜\* = z₀₁N(1,2) − Q²z₀₀N(4,2), (Q)∞ℬ\* = z₀₁N(3,2) − Q⁻¹z₀₀N(2,2) for ℓ = 1, and −z₁₀N(1,2) + Q³z₁₁N(4,2), −z₁₀N(3,2) + z₁₁N(2,2) for ℓ = 2.
+So rule(A₃(2, ℓ)) = 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\* with (Q)∞𝒜\* = z₀₁N(1,2) − Q²z₀₀N(4,2), (Q)∞ℬ\* = z₀₁N(3,2) − Q⁻¹z₀₀N(2,2) for ℓ = 1, and −z₁₀N(1,2) + Q³z₁₁N(4,2), −z₁₀N(3,2) + z₁₁N(2,2) for ℓ = 2. These 𝒜\*, ℬ\* are single theta series over (Q)∞ (Theorem 117 of v106), as for F₁ and F₃ (Theorem 116 of v106, Observation M14 of v103).
 
 **The pattern (proved, given Schur's identities; from Theorems 112 and 115).** N(r, s) = N(5 − r, 7 − s). For the component α of k = 2 put s = (7 − α)/2. The sums over even κ pair with a, b to the characters with r = 1, 3; the sums over odd κ to r = 4, 2; the second index is s throughout:
 
@@ -809,7 +813,7 @@ Notation of v103, v104: z₀₀, z₀₁, z₁₀, z₁₁ Rogers' series; N(r, 
 
   (Q)∞·z = (Q^a, Q^{10−a}, Q^{10}; Q^{10})∞·(Q^{10−2a}, Q^{10+2a}; Q^{20})∞ = T_a := Σ_n (Q^{15n²+(5−3a)n} − Q^{15n²+(5+3a)n+a}).
 
-The first equality is Rogers' identity (v104 §4). The second is the quintuple product identity Σ_n q^{n(3n+1)/2}(z^{−3n} − z^{3n+1}) = (q, z, q/z; q)∞(qz², q/z²; q²)∞ at q ↦ Q^{10}, z = Q^a. (As a check of the form quoted: the terms of order q on both sides are z³ − z⁻².)
+The first equality is Rogers' identity (v104 §4), proved in v107 in this form, (Q)∞z = T_a directly (Theorem 118 there). The second is the quintuple product identity Σ_n q^{n(3n+1)/2}(z^{−3n} − z^{3n+1}) = (q, z, q/z; q)∞(qz², q/z²; q²)∞ at q ↦ Q^{10}, z = Q^a. (As a check of the form quoted: the terms of order q on both sides are z³ − z⁻².)
 
 Completing squares:
 
@@ -939,7 +943,7 @@ Insert N₂ = mN₁ + ĉ and use M16:
 
   N₂(z) + z⁻¹W₂N₂(−1/z) = m(z)·[N₁(z) + z⁻¹W₁N₁(−1/z)] + ĉ(z) + z⁻¹W₂ĉ(−1/z) = −m(z)Ψ₁(−z) + ĉ(z) + z⁻¹W₂ĉ(−1/z).
 
-So the relation for k = 2 holds if and only if (†) holds. Conversely, if (†) is proved for the remainders defined by the rule (ĉ from 𝒞\* = Σ_κ h_κc_κ, six explicit series in Q with polynomial c_κ), then the vector R̂ = mN₁ + ĉ built from the rule satisfies the same two relations (under z ↦ −1/z and z ↦ z + 1) as N₂, and the difference is a vector Δ with Δ(z) = −z⁻¹W₂Δ(−1/z), Δ(z + 1) = D₂Δ(z); the uniqueness argument used for k = 1 (Lemma P70 of v93, as in the proof of Theorem 103 of v96) would then give Δ = 0. Its hypotheses for k = 2 are not rechecked here.
+So the relation for k = 2 holds if and only if (†) holds. Conversely, if (†) is proved for the remainders defined by the rule (ĉ from 𝒞\* = Σ_κ h_κc_κ, six explicit series in Q with polynomial c_κ), then the vector R̂ = mN₁ + ĉ built from the rule satisfies the same two relations (under z ↦ −1/z and z ↦ z + 1) as N₂, and the difference is a vector Δ with Δ(z) = −z⁻¹W₂Δ(−1/z), Δ(z + 1) = D₂Δ(z); the uniqueness argument used for k = 1 (Lemma P70 of v93, as in the proof of Theorem 103 of v96) would then give Δ = 0. Its hypotheses for k = 2 are checked in v112 (Corollary 10 there): the uniqueness step is two lines of algebra and needs only W₂² = 1, which is Theorem 108 (c) of v99.
 
 *Remarks.*
 
@@ -1037,9 +1041,9 @@ By v93 §2 the law of k = 1 holds at every lattice point: u_{−κ}(Q) = ψ^{raw
 
 ### [v109 §2] Observation M17 and Lemma P89
 
-**Observation M17.** The statement of §0 item 2; C runs from ∞·e^{i(π−φ)} through 0 to ∞·e^{iφ} (0 < φ < π/4), below the poles of Φ_b.
+**Observation M17.** The statement of §0 item 2; C runs from ∞·e^{i(π−φ)} through 0 to ∞·e^{iφ} (0 < φ < π/2 − arg b; for Re x < 0 the cone of the poles is wider than π/2), below the poles of Φ_b. (Range corrected 3 Dec 2026, after v110; the three test points below satisfy it.)
 
-*Derivation.* Φ_b has simple poles at y = c_b + i(mb + n/b), m, n ≥ 0, with residue −(b/2π)·((q)∞/(q̃)∞)·(−1)ⁿq̃^{n(n+1)/2}/((q)_m(q̃)_n). At such a point e^{−πiy²/2} = e^{−πic_b²/2}·q^{m²/4+m/4}·q̃^{−n²/4−n/4}·i^{m+n}·(−1)^{mn}, and e^{2πiuy} = e^{2πiuc_b}·e^{−2πubm}·e^{−2πun/b}. The sum of the residues is the product of the two series up to the sign (−1)^{mn}, which is −1 exactly for m and n both odd. That the integral equals 2πi times the sum of the residues (the contour can be moved to infinity in the upper sector) is not proved here; it is what the numerical comparison tests.
+*Derivation.* Φ_b has simple poles at y = c_b + i(mb + n/b), m, n ≥ 0, with residue −(b/2π)·((q)∞/(q̃)∞)·(−1)ⁿq̃^{n(n+1)/2}/((q)_m(q̃)_n). At such a point e^{−πiy²/2} = e^{−πic_b²/2}·q^{m²/4+m/4}·q̃^{−n²/4−n/4}·i^{m+n}·(−1)^{mn}, and e^{2πiuy} = e^{2πiuc_b}·e^{−2πubm}·e^{−2πun/b}. The sum of the residues is the product of the two series up to the sign (−1)^{mn}, which is −1 exactly for m and n both odd. That the integral equals 2πi times the sum of the residues (the contour can be moved to infinity in the upper sector) is not proved here; it is what the numerical comparison tests. It is proved in v110 (Theorem 120 there), with the estimate that closes the contour.
 
 **Verified** (`double.py`, 30 digits): for (x, u) = (0.9 + 0.5i, 0.2 + 0.1i), (1.3 + 0.8i, −0.15 + 0.25i), (0.6 + 0.4i, 0): the integral, the sum of residues and the closed form agree to 3·10⁻³⁰.
 
@@ -1059,10 +1063,10 @@ By v93 §2 the law of k = 1 holds at every lattice point: u_{−κ}(Q) = ψ^{raw
 What a proof along this route would need, in order:
 
 1. **The kernel through the double.** Write K_ℓ(·; Q), a bilinear expression in ω at one nome (Lemma P89 and Theorem 111), through the integral of M17 with the dual argument at special values. This needs the transformation of Rogers' series, which is known.
-2. **The family of k = 1 off the lattice.** Then R_{2,ℓ} becomes an integral over y of Φ_b(y)e^{−πiy²/2} times the function of k = 1 at the point −Q^{s(y)} with a complex s(y): the family of v86 off the lattice. Above the axis this is the series 𝒢(z; q), with its law for all z (Theorem 100 of v96). Below the axis three solutions exist off the lattice (v86), and which one enters is open.
+2. **The family of k = 1 off the lattice.** Then R_{2,ℓ} becomes an integral over y of Φ_b(y)e^{−πiy²/2} times the function of k = 1 at the point −Q^{s(y)} with a complex s(y): the family of v86 off the lattice. Above the axis this is the series 𝒢(z; q), with its law for all z (Theorem 100 of v96). Below the axis three solutions exist off the lattice (v86), and which one enters is open. They are built from the kernel function of k = 2: ω is the function H of Theorem 32 of v42, and Hi of v85, v86 is ω(−ζQ^{1/2}; Q) (noted in v110). Tried in v110 with the three solutions of v86: the integral then equals the rule term plus a correction, a sum over the poles of the solution (Theorem 121 of v110), and the correction does not vanish for any of the three.
 3. **The double integral.** Insert the law of the family; the result is a two-dimensional state integral, and (†) would be the statement that it can be evaluated in two ways.
 
-None of the three is done. Step 2 below the axis is the unsettled question of v86 §0 item 8 again. My estimate: this is of the size of v85 to v96, not of a session.
+None of the three is done here (step 2 was tried in v110, see above). Step 2 below the axis is the unsettled question of v86 §0 item 8 again. My estimate: this is of the size of v85 to v96, not of a session.
 
 *From `docs/addendum-v110.md`, notation; text unchanged.*
 
@@ -1134,7 +1138,7 @@ Let z(y) = −e^{−2πb(y − c_b)}, so that z(c_b + i(μb + ν/b)) = −Q^{−
 *Remarks.*
 
 1. **Three half periods.** By (ii) the three solutions of v86 correspond to the three nonzero half periods of the lattice Λ of the poles of Φ_b. The exchange b ↔ 1/b fixes ω₁ and exchanges ω₂ and ω₃; this is the permutation of Observation M4 of v86 (Theorem 91 of v89). The fourth class, ω = 0, is the lattice itself (the directions ±Q^{1/4} of v86 §1 Remark 1, whose sums have poles on the lattice).
-2. **One direction.** A sum Ĝ_d in one direction d has its poles on one shifted lattice too, but it does not take the lattice values: at z = −1, −1/Q, −1/Q² it differs from u₀, u₋₁, u₋₂ by 0.065, 0.036, 0.0016 for d = 0.4 + 0.9i, x = 0.9 + 0.5i, while the mean over d and 1/d agrees to 10⁻³¹ (`factor.py`; this is Theorem 87 (b)). So a direction that varies with y, as the note suggests, is not available in the form of the sums Ĝ_d: only the means over d and 1/d interpolate the lattice values, and their poles lie on two shifted lattices unless d² ≡ d⁻² (the three solutions). For the regularised sums 𝒰_μ of v89 in a general direction I have not checked the lattice values.
+2. **One direction.** A sum Ĝ_d in one direction d has its poles on one shifted lattice too, but it does not take the lattice values: at z = −1, −1/Q, −1/Q² it differs from u₀, u₋₁, u₋₂ by 0.065, 0.036, 0.0016 for d = 0.4 + 0.9i, x = 0.9 + 0.5i, while the mean over d and 1/d agrees to 10⁻³¹ (`factor.py`; this is Theorem 87 (b)). So a direction that varies with y, as the note suggests, is not available in the form of the sums Ĝ_d: only the means over d and 1/d interpolate the lattice values, and their poles lie on two shifted lattices unless d² ≡ d⁻² (the three solutions). For the regularised sums 𝒰_μ of v89 in a general direction I have not checked the lattice values here; v111 does (Observation M20 there, see open item 2).
 3. **The integral is not the rule.** By (iii) every G_k interpolates the lattice values, and by Theorem 120 the kernel F picks out the weights of ω. But the periodicity that makes G_k a function of z forces poles on a full shifted lattice, and those inside the cone contribute.
 
 ---
@@ -1155,7 +1159,7 @@ The two Pochhammer symbols are a function of m times a function of n (for a = ½
 
 *Remarks.*
 
-1. Compared with ℛ: the series in Q of ℛ are Λ of the even and odd parts of ω, with weights Q^{m²/4}Y^m/(Q)_m on the lattice values u_{−m}. The series in Q of 𝒞₂ have the weights Q^{t²/2+t/4}(iY₀)^t/(Q^{3/2}; Q)_{t−1} on the values ω(Q^{3/4−t/2}), which grow like Q^{−t²/4}: double sums in Q without the lattice values. The series in Q̃ are not parts of ω: they have (−Q̃; Q̃)_n in the denominator. At the special values of u they are tenth order mock theta functions and false theta functions (v111, Lemma P93 and Observation M19).
+1. Compared with ℛ: the series in Q of ℛ are Λ of the even and odd parts of ω, with weights Q^{m²/4}Y^m/(Q)_m on the lattice values u_{−m}. The series in Q of 𝒞₂ have the weights Q^{t²/2+t/4}(iY₀)^t/(Q^{3/2}; Q)_{t−1} on the values ω(Q^{3/4−t/2}), which grow like Q^{−t²/4}: double sums in Q without the lattice values. The series in Q̃ are not parts of ω: they have (−Q̃; Q̃)_n in the denominator. At the special values of u they are tenth order mock theta functions and false theta functions (v111, Lemma P93 and Observation M19; corrected 4 Dec 2026).
 2. I have not found a relation between 𝒞_k and the remainders 𝒞\* of k = 2 (the two share only the letter).
 
 ---
@@ -1165,7 +1169,7 @@ The two Pochhammer symbols are a function of m times a function of n (for a = ½
 1. **The estimate.** Done: Theorem 120. Nothing is lost at infinity, without and with the family.
 2. **"Let the contour select the continuation."** Each of the three solutions can be inserted, and the integral is then computed exactly. In no case is it the rule term alone: at x = 0.9 + 0.5i, u = 0.2 + 0.1i, |ℛ| = 0.0072 and |𝒞₁|, |𝒞₂|, |𝒞₃| = 0.0030, 0.0048, 0.0019; at x = 0.3 + 0.8i, u = −0.15 + 0.25i, |ℛ| = 0.0078 and |𝒞_k| = 0.0091, 0.043, 0.0025. The correction is not a multiple of one homogeneous solution: it is a sum over a quadrant of poles, and another admissible contour changes it by rows or columns of that sum (Observation M18: with Γ(¾, ¾) the corrections at the first point are 0.44, 0.21, 0.017). So the contour does not fix a regularisation that yields the rule; the hope of the note's item 5 (the correction vanishes or is the remainder) is not met in this form.
 3. **A direction that varies with y.** Not available for the sums of v86 (§2 Remark 2).
-4. **What the second evaluation would give.** Inserting the law of the three solutions (Theorem 91 of v89; S fixes the first and exchanges the other two) under the integral is still possible, and by the symmetry b ↔ 1/b of F it would relate ℛ + 𝒞₁ to its dual, and ℛ + 𝒞₂ to the dual of ℛ + 𝒞₃. To reach (†) one then needs the transformation of 𝒞_k as well. So the route now requires the modular behaviour of the series of §3 in exchange for that of the six remainders. (v111 identifies their dual side at the special points; 𝒞_k is then a mixed object, mock times something plus false times something, and no transformation law follows.) I see no gain.
+4. **What the second evaluation would give.** Inserting the law of the three solutions (Theorem 91 of v89; S fixes the first and exchanges the other two) under the integral is still possible, and by the symmetry b ↔ 1/b of F it would relate ℛ + 𝒞₁ to its dual, and ℛ + 𝒞₂ to the dual of ℛ + 𝒞₃. To reach (†) one then needs the transformation of 𝒞_k as well. So the route now requires the modular behaviour of the series of §3 in exchange for that of the six remainders. (v111 identifies their dual side at the special points; 𝒞_k is then a mixed object, mock times something plus false times something, and no transformation law follows; corrected 4 Dec 2026.) I see no gain.
 5. **What is gained.** M17 is a theorem. The off-lattice solutions of k = 1 and the kernel of k = 2 are built from the same function ω (§3). And there is an exact formula for the one integral in which both nomes, the kernel of k = 2 and a true solution of the equation of k = 1 occur together. Whether a kernel with zeros on the poles of G_k can replace F is the natural next question: Φ_b(y)/Φ_b(y − ω_k) has them, but no Gaussian factor is left, and its weights are not those of ω. Not examined.
 
 My assessment: this route should not be pursued further without a new idea. (†) remains the one missing statement for k = 2, as in `docs/blr-components-theorems-v1.md` §0.5.
@@ -1229,7 +1233,7 @@ with Φ_±(W) = Σ_{ν≥1} Q̃^{ν²/4}W^ν/(±Q̃^{1/2}; Q̃)_ν. For k = 2 it
 1. **Mock and false together.** At W = Q̃^{1/2} the function g has a false theta function as its even part and a mock theta function as its odd part; at W = 1 it is the other way round (X is the even part, χ₁ sits in the odd part). The signs of Theorem 121 pair the two parts with the two parity classes of the residues, so both occur in every 𝒞_k.
 2. **The mock partners of Rogers' series.** g is the series of ω with (Q̃)_n replaced by (−Q̃; Q̃)_n and Y by iW. Rogers' four series are the parts of ω at 1 and Q^{1/2}; the same parts of g are X, χ₁, X₁, χ (up to powers of Q̃). So the dual factors of ℛ and of 𝒞₂ are the two versions, modular and mock or false, of the same four sums.
 3. **Three solutions, three pairs.** The six tenth order functions are usually arranged as one vector with the entries φ(±q^{1/2}), ψ(±q^{1/2}), X(q), χ(q) and powers of q (**literature (seen in a search result):** arXiv:1912.08565, §3.7, where the entries q^{1/10}φ(±q^{1/2}), q^{−1/10}ψ(±q^{1/2}), q^{−1/40}χ(q) are visible; not read in full). In the dual nome this is exactly the table of §0 item 3: k = 3 ↔ p, k = 1 ↔ −p, k = 2 ↔ p². The substitution p ↦ −p exchanges k = 1 and k = 3 and fixes k = 2. I have not compared this with the permutations of the three solutions under x ↦ x + 1 in v86; under x ↦ −1/x the solutions 2 and 3 are exchanged there, and the tenth order vector is known to mix the pair at q^{1/2} with the pair at q (**from memory**: Gordon and McIntosh; a paper by Moore, arXiv:1207.0909, whose title I have only seen).
-4. **The series in Q.** For k = 2, j = 1 the two sums Σ A_t and Σ (−1)^t A_t are power series in Q^{1/2} with integer coefficients: 1 + Q^{1/2} + 2Q + 3Q^{3/2} + Q² + 8Q^{5/2} + 5Q³ + … and −1 − Q^{1/2} + 2Q − Q^{3/2} + Q² − Q³ − Q^{7/2} + Q⁴ − 2Q⁵ + … (`series.py` part 4, forty coefficients each). The coefficients of the first grow like those of a partition function (4446 at Q^{39/2}); those of the second grow slowly (at most 10 in absolute value up to Q^{39/2}). Not identified.
+4. **The series in Q.** For k = 2, j = 1 the two sums Σ A_t and Σ (−1)^t A_t are power series in Q^{1/2} with integer coefficients: 1 + Q^{1/2} + 2Q + 3Q^{3/2} + Q² + 8Q^{5/2} + 5Q³ + … and −1 − Q^{1/2} + 2Q − Q^{3/2} + Q² − Q³ − Q^{7/2} + Q⁴ − 2Q⁵ + … (`series.py` part 4, forty coefficients each). The coefficients of the first grow like those of a partition function (4446 at Q^{39/2}); those of the second grow slowly (at most 10 in absolute value up to Q^{39/2}). Not identified here. Analysed in v113: they are the values at ±1 of one double sum, and split into products of modulus 14 times third order mock theta functions ν(−Q^{1/2}), ψ(Q^{1/2}) (resp. false theta functions) plus remainders that are not identified.
 
 ---
 
@@ -1307,7 +1311,7 @@ Third order mock theta functions (**literature (read):** arXiv:1709.03213 and ar
 2. **The same pattern, one level down.** For k = 2 the rule is Σ_κ (weights of ω)·u_{−κ} and splits along the three-term relation of the u_j into 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\*, with theta quotients 𝒜\*, ℬ\* and remainders 𝒞\*. Here G(ε) = Σ_s (weights of ω)·ℱ(εp^{−s}) splits along the recurrence of ℱ into α·ℱ(ε) + β·ℱ(ε/p) + γ, with products α, β and remainders γ. The lattice values of k = 1 are replaced by values of third order mock theta functions.
 3. **The remainders.** γ₊ = p³ − p⁴ + p⁵ + p⁷ + 2p¹⁰ + 3p¹² − 3p¹³ + 6p¹⁴ − … and γ₋ = p³ − p⁴ + p⁵ + p⁷ − 2p⁸ + 2p⁹ + 2p¹¹ − … (forty coefficients each in the run log). They depend on the choice of the two base values ℱ(ε), ℱ(ε/p); another choice changes them by a product times a Laurent polynomial. I do not know a choice that makes them recognisable.
 4. **For the question of v111 §4 item 5** ("identify the series in Q; if they are modular or mock of a recognisable type, a law becomes a definite question"): the answer is in between. Their homogeneous parts are of a recognisable type. The series themselves are not, because of the remainders, and so I still cannot state a law for 𝒞₂.
-5. **What I would and would not do next.** Not: the same analysis for k = 1, 3 and other j; it would give more instances of the same picture. Possibly: look for a normalisation of the remainders (a particular solution of the recurrence of (iii) other than the polynomial one) under which γ becomes a known function; the same idea could then be tried on the remainders 𝒞\* of k = 2, which is where (†) lives.
+5. **What I would and would not do next.** Not: the same analysis for k = 1, 3 and other j; it would give more instances of the same picture. Possibly: look for a normalisation of the remainders (a particular solution of the recurrence of (iii) other than the polynomial one) under which γ becomes a known function; the same idea could then be tried on the remainders 𝒞\* of k = 2, which is where (†) lives. Carried out in v114: the second solution is defined there (the solution of the recurrence that is a power series in 1/y); its difference to ℱ is a theta quotient, so G(ε) is modular plus one double sum G′(ε). The double sum is not identified.
 
 *From `docs/addendum-v114.md`, notation; text unchanged.*
 
@@ -1390,13 +1394,13 @@ Remarks.
 - (ii) *Odd k, tilted.* At h/k = 1/3 the slope v(α) = (6/π²)·k²·d log|G′|/d(1/|t|) is 0.2868, 0.2478, 0.1866, 0.1088, 0.0511, 0.0213 at α = 0.3, 0.6, 0.9, 1.2, 1.4, 1.5, against (3/10)·cos α = 0.2866, 0.2476, 0.1865, 0.1087, 0.0510, 0.0212. So the exponent is real.
 - (iii) *Even k, radial.* For ε = −1: x = 1.0000 … 1.0004 and |b| ≤ 0.06 at h/k = 1/2, 1/4, 1/6, 1/8, 3/8, 1/10, 3/10, 1/12, 1/14, 3/14, 5/14, 1/16, 1/20, 1/28, 5/28. For ε = +1: x = 0.7143, b = −0.50 at 1/2, 1/4, 1/6, 1/8, 3/8, 1/10, 3/10, 1/12, 5/14, 1/16, 1/20, 5/28, the same numbers to four digits at all of these; at 1/14, 3/14, 1/28 the three-parameter fit fails (the slopes change sign).
 - (iv) *Even k, tilted.* At h/k = 1/2, 1/4, 1/6 and for both ε: v(α) = 0.9666, 1.1501, 1.2160, 1.2309 at α = 0.9, 1.2, 1.4, 1.5, against (6/π²)·2Cl₂·sin α = 0.9666, 1.1502, 1.2161, 1.2309 (the last measured value is 1.2308 for ε = −1 at k = 2, 4). For ε = −1 and α = 0.3, 0.6: v = 0.955, 0.825 against cos α = 0.9553, 0.8253.
-- (v) *The full series.* For G(1) = S₊ and G(−1) = −S₋, summed directly from the definition, at h/k = 1/2 and 1/4: v(α) = 0.9666, 1.1501, 1.2160 at α = 0.9, 1.2, 1.4, for both. At p → 1 radially the slope is 0.707 for G(1) and 0.285 for G(−1).
+- (v) *The full series.* For G(1) = S₊ and G(−1) = −S₋, summed directly from the definition, at h/k = 1/2 and 1/4: v(α) = 0.9666, 1.1501, 1.2160 at α = 0.9, 1.2, 1.4, for both. At p → 1 radially the slope is 0.707 for G(1) and 0.285 for G(−1). On the radius at p = −1 the full series G(±1) do not grow at the rate of G′(±1): |t|·log|G(±1)| is between −0.1 and 0.12 for |t| = 0.05 … 0.2 (v121, `psi_star/v121/ray.py`; added 4 Dec 2026).
 
 Remarks.
 
 - **The even cusps (interpretation).** Near an even cusp there are two kinds of terms: one with a real exponent, (π²/6)·x_ε/(k²t), and a pair with the imaginary exponents ±2i·Cl₂/(k²t). On the radius the pair only oscillates. On a tilted ray one of the two grows like exp(2Cl₂·sin|α|/(k²|t|)) and wins for |α| above 0.68 (ε = −1). No real part of that exponent is visible: at α = 1.4 the measured 1.2160 leaves room for less than 0.001·(π²/6).
-- **Where x₋ = 1 comes from (heuristic).** For n → ∞ the terms of form (iv) tend to pⁿ·(p; p²)∞, and (p; p²)∞ has x = 1 at every even k.
-- **The numbers 3/10 and 5/7 (from memory).** ω₀ is a Nahm sum of rank one with A = 1/2 in the base Q; its effective central charge is 3/5, which is 3/10 in p. G(1) is a Nahm sum of rank two whose matrix is the inverse of the matrix (2, 2; 2, 4) of the Andrews–Gordon identities modulo 7; for inverse matrices the effective central charges add up to the rank, so G(1) has 2 − 4/7 = 10/7 in Q, which is 5/7 in p. The measured 0.707 (a two-point slope, without the correction for a power of t) fits. The same 0.7143 appears for G′(1) at the even cusps; why is not known.
+- **Where x₋ = 1 comes from (heuristic).** Not explained. For n → ∞ the terms of form (iv) tend to pⁿ·(p; p²)∞, and (p; p²)∞ has x = 1 at every even k; but the same term would be there for ε = +1, so this explains nothing (corrected 4 Dec 2026, after v116).
+- **The numbers 3/10 and 5/7 (from memory).** ω₀ is a Nahm sum of rank one with A = 1/2 in the base Q; its effective central charge is 3/5, which is 3/10 in p. G(1) is a Nahm sum of rank two whose matrix is the inverse of the matrix (2, 2; 2, 4) of the Andrews–Gordon identities modulo 7; for inverse matrices the effective central charges add up to the rank, so G(1) has 2 − 4/7 = 10/7 in Q, which is 5/7 in p. The measured 0.707 (a two-point slope, without the correction for a power of t) fits. The same 0.7143 appears for G′(1) at the even cusps: it is the action at a stationary point on the cubic of the heptagon (v116 §2; corrected 4 Dec 2026).
 - **In the variable x.** For even k = 2k′ the point is Q = e(h/k′)·e^{−2t} with Q^{1/2} on the branch that tends to a root of unity of even order. At k = 2: x − 1 = it/π, so arg(x − 1) = π/2 − α =: ε′ and the law (iv) reads |G′| ≈ exp(Cl₂·cos ε′/(2π|x − 1|)). Theorem 19 (a) of v28 is |ψ₁\*(e(x))| ≈ exp((Cl₂·cos ε − (π²/3)·sin ε)/(2π|x|)) on arg x = ε.
 
 ---
@@ -1409,7 +1413,7 @@ Derivation. The Lemma of v28 §1 says that every function of the classes named h
 
 Remarks.
 
-- **What is assumed.** The law is measured at |α| ≤ 1.5 and |t| ≥ 0.005, to four digits. It is not proved, and the Corollary is not a theorem. A proof would start from form (iii) or (v) of Lemma P96 by the method of v19, v20.
+- **What is assumed.** The law is measured at |α| ≤ 1.5 and |t| ≥ 0.005, to four digits. It is not proved, and the Corollary as derived here is not a theorem. Its conclusion for S₊, S₋, G′(1), G′(−1) has a proof in v121 that does not use Observation M22: the asymptotic formula on the single ray arg x = arctan ½ at p = −1 (Theorem 124 there; in the notation here α = 1.107), a lemma of Phragmén–Lindelöf type by which one ray and a bound on the radius are enough (Lemma P101), and Corollary 14. It rests on two inequalities for explicit functions that are verified on grids (added 4 Dec 2026). A proof would start from form (iii) or (v) of Lemma P96 by the method of v19, v20.
 - **Consistency.** G − G′ = α_εℋ(ε) + β_εℋ(ε/p) is a theta quotient times a product, if Observation M21 holds, so G and G′ must have the same imaginary exponent. They do, and the two were summed from different formulas.
 - **Series over cones with irrational data** are not excluded, as in v28.
 
@@ -1465,13 +1469,13 @@ with κ′ ∈ {0, 1} for the two parities. Stationary in both variables: 1 − 
 
 **Observation M23 (verified by direct summation; proved in part: (a) on the rays 1.107 ≤ |α| < π/2 by Theorem 122 of v118, Theorem 123 and Corollary 13 of v120, and (b), (c) on the ray α = 1.107 with o(1) in place of O(t) by Theorem 124 of v121; the rest is open).** Let p = −e^{−t}, t = r·e^{−iα}, T = 2t.
 
-- (a) *Blocks.* For σ = ±1, c ∈ {−1, −½, 0, ½, 1}, α ∈ {0, 0.6, 1.2, 1.4, −1.2}: |W(σi·Q^c)/(κ·e^{−σiπc/3}·exp(σi·Cl₂/T)) − 1| is at most 0.0218, 0.0108, 0.0054 at r = 0.02, 0.01, 0.005; for c = 0 it is 0.0027, 0.0014, 0.0007. As an asymptotic statement for the decaying block (σ = sign α) this is claimed only for |α| < 1.468 (see §0 item 3 (a)).
+- (a) *Blocks.* For σ = ±1, c ∈ {−1, −½, 0, ½, 1}, α ∈ {0, 0.6, 1.2, 1.4, −1.2}: |W(σi·Q^c)/(κ·e^{−σiπc/3}·exp(σi·Cl₂/T)) − 1| is at most 0.0218, 0.0108, 0.0054 at r = 0.02, 0.01, 0.005; for c = 0 it is 0.0027, 0.0014, 0.0007. As an asymptotic statement for the decaying block (σ = sign α) this is claimed only for |α| < 1.468 (see §0 item 3 (a)). (Range corrected 4 Dec 2026; the numbers here are at |α| ≤ 1.4 and stand, and (b), (c) are not affected.)
 - (b) *G′.* For ε = ±1 and α ∈ {0.9, 1.2, 1.4, 1.5, −1.2}, with σ = −sign α: |G′(ε)/(𝔄_ε^σ·(1 + p₀)/2·exp(σi·Cl₂/T)) − 1| = 0.0066, 0.0033, 0.0016 (ε = 1) and 0.0132, 0.0066, 0.0033 (ε = −1) at r = 0.01, 0.005, 0.0025, the same to two digits at all five angles.
 - (c) *G.* For ε = ±1 and α ∈ {1.2, 1.4, 1.5, −1.2}: |G(ε)/(𝔄_ε^σ·exp(σi·Cl₂/T)) − 1| = 0.0086, 0.0043, 0.0021 (ε = 1) and 0.0130, 0.0064, 0.0032 (ε = −1) at the same r; at α = 1.5 only r = 0.01, 0.005 (the truncation of the direct double sum used in the script is not sufficient at r = 0.0025 there).
 
 Remarks.
 
-- **On the radius** both signs σ have modulus 1 and the blocks oscillate; (a) holds there as well. On a tilted ray the block with σ = −sign α grows like exp(Cl₂·sin|α|/(2|t|)) and the other decays at the same rate, as long as tan|α| < π²/Cl₂; beyond that angle the decaying block is governed by a dual term and not by (a) (v118).
+- **On the radius** both signs σ have modulus 1 and the blocks oscillate; (a) holds there as well. On a tilted ray the block with σ = −sign α grows like exp(Cl₂·sin|α|/(2|t|)) and the other decays at the same rate, as long as tan|α| < π²/Cl₂; beyond that angle the decaying block is governed by a dual term and not by (a) (v118; corrected 4 Dec 2026).
 - **The factor (1 + p₀)/2 in (b)** is the factor 1 − p of G′; it is 1 + O(t).
 - **Interpretation.** The tetrahedron enters through the one-dimensional series ω at imaginary argument, where the two solutions of its saddle-point equation are the sixth roots of unity. The Nahm sum R(w) = Σ wⁿq^{n²}/(q; q)_n of this project at w = −1 has the equation 1 − x′ = −x′², and x′ = 1 − x maps one to the other; the matrices are 2 and 1/2 (from memory: the duality of Nahm sums under inversion of the matrix). So the volume in S_± is the volume in ψ₁\*, seen from the dual side. No exact identity between the two families is known to me.
 
@@ -1479,9 +1483,9 @@ Remarks.
 
 ### [v116 §4] What a proof needs
 
-1. **(R1) Formula (a) for c = 0, ½ and σ = ±1** (then for all c ∈ ½ℤ, by the recurrence of the a_n). Theorem 120 of v110 gives the route: for e^{−2πub} = σQ^c the integral ∫ Φ_b(y)e^{−πiy²/2+2πiuy} dy equals a prefactor times ω(Y)·Ẽ(Ỹ) + ω(−Y)·Õ(Ỹ) with Y = σi·Q^{c+1/4} and Ỹ of the order of Q̃^{1/4}, so that Ẽ → 1 and Õ → 0 exponentially in a cone. The term with Õ multiplies the other block; it is negligible as long as Cl₂·sin|α| < π²·cos α, that is |α| < 1.468, and beyond that two values of u give both blocks exactly, as in Lemma P92 (iv). The asymptotics of the integral is Laplace's method at the saddle of §2. This is the analogue of Theorem 6 of v19, with Φ_b in the numerator; the bounds of Lemma B of v19 are stated for 1/Φ_b and would have to be redone. Not carried out.
-2. **(R2) The rest of the sum over r.** With (R1) and dominated convergence the first R terms of G(ε) = Σ_r ε^r c_r a_{−r−1} give 𝔄_ε^σ·exp(σi·Cl₂/T). The terms with r of the order of 1/|t| carry the real exponents of §2, and on a tilted ray they have to be bounded by exp(D·cos α/|t|). The bound by absolute values gives exp(D/(|t|·cos α)), which is useless near the tangent. A proof needs the two-dimensional saddle-point analysis, or an exact formula for G as a state integral with a kernel (the sum over r under the integral of Theorem 120, as in Theorem 121). I do not have either.
-3. **For Corollary 11 itself** a weaker statement would do: a lower bound for |G| on a sequence of points on rays arbitrarily close to the tangent. It needs (R2) all the same.
+1. **(R1) Formula (a) for c = 0, ½ and σ = ±1** (then for all c ∈ ½ℤ, by the recurrence of the a_n). Theorem 120 of v110 gives the route: for e^{−2πub} = σQ^c the integral ∫ Φ_b(y)e^{−πiy²/2+2πiuy} dy equals a prefactor times ω(Y)·Ẽ(Ỹ) + ω(−Y)·Õ(Ỹ) with Y = σi·Q^{c+1/4} and Ỹ of the order of Q̃^{1/4}, so that Ẽ → 1 and Õ → 0 exponentially in a cone. The term with Õ multiplies the other block; it is negligible as long as Cl₂·sin|α| < π²·cos α, that is |α| < 1.468, and beyond that two values of u give both blocks exactly, as in Lemma P92 (iv). The asymptotics of the integral is Laplace's method at the saddle of §2. This is the analogue of Theorem 6 of v19, with Φ_b in the numerator; the bounds of Lemma B of v19 are stated for 1/Φ_b and would have to be redone. Not carried out here. Done in v118 and v120: v118 carries out (R1) for the combination of the two blocks with dual series (Theorem 122), which gives a proved lower bound for the growing blocks (Corollary 12 of v118). v120 completes (R1): Observation M23 (a), with the range above, is a theorem for both blocks on the rays 1.107 ≤ |α| < π/2 (Theorems 122, 123 and Corollary 13; proved, given Theorem 120 of v110 and lemmas of v16, v19).
+2. **(R2) The rest of the sum over r.** With (R1) and dominated convergence the first R terms of G(ε) = Σ_r ε^r c_r a_{−r−1} give 𝔄_ε^σ·exp(σi·Cl₂/T). The terms with r of the order of 1/|t| carry the real exponents of §2, and on a tilted ray they have to be bounded by exp(D·cos α/|t|). The bound by absolute values gives exp(D/(|t|·cos α)), which is useless near the tangent. A proof needs the two-dimensional saddle-point analysis, or an exact formula for G as a state integral with a kernel (the sum over r under the integral of Theorem 120, as in Theorem 121). I do not have either. Done in v121 on the ray arg x = arctan ½ (α = 1.107, σ = −1): Observation M23 (b), (c) holds there with o(1) in place of O(t) (Theorem 124; proved, given the results named there and two inequalities verified on grids). The two-dimensional analysis is not needed on that ray: the bulk is bounded by absolute values there. Near the tangent the bound by absolute values fails (Observation M25 of v121).
+3. **For Corollary 11 itself** a weaker statement would do: a lower bound for |G| on a sequence of points on rays arbitrarily close to the tangent. It needs (R2) all the same. Answered in v121 by Lemma P101: one ray is enough.
 
 *From `docs/addendum-v117.md`, notation; text unchanged.*
 
@@ -1514,7 +1518,7 @@ Proof. (i) ω₀(Ypⁿ) → 1 and (p; q)_n is bounded, so the first series conve
 
 ### [v117 §2] Assessment
 
-- **What is gained (interpretation).** G′(±1) are two values of one function of T that satisfies a linear q-difference equation with polynomial coefficients. Everything that is not polynomial in p enters through the two numbers Ω₀ = ω₀(1), Ω₁ = ω₀(p). At p = −e^{−t} these are, by Lemma P97 of v116, combinations of ω at the imaginary arguments ±i and ±i·p₀, the carriers of the exponent ±i·Cl₂(π/3). U(±1) and V(±1) are series with integer coefficients in p; they must carry the real exponents of v115, v116, and they are not understood. This does not shorten the proof asked for in v116 §4: (R2) there is now a statement about U(±1), V(±1).
+- **What is gained (interpretation).** G′(±1) are two values of one function of T that satisfies a linear q-difference equation with polynomial coefficients. Everything that is not polynomial in p enters through the two numbers Ω₀ = ω₀(1), Ω₁ = ω₀(p). At p = −e^{−t} these are, by Lemma P97 of v116, combinations of ω at the imaginary arguments ±i and ±i·p₀, the carriers of the exponent ±i·Cl₂(π/3). U(±1) and V(±1) are series with integer coefficients in p. They grow with the real exponent of (p; p²)∞ and with the tetrahedron at once (Observation M24 of v119), so the two terms of F₁ = Ω₁U + Ω₀V cancel to leading order, and the split is not a way to step (R2) of v116 §4 (corrected 4 Dec 2026).
 - **The poles (interpretation).** For p → −1 the poles T = −p^{−r} approach T = +1 for odd r and T = −1 for even r, from outside the unit circle. So the two points at which G′(±1) are taken are limits of poles, G′(1) of those of F_e and G′(−1) of those of F_o. For fixed n the Taylor coefficients (−1)ⁿpⁿ(p; q)_n·a_n grow like 2ⁿ as p → −1, which is the divergent series of v116 §2; the function itself is analytic for |T| < 1/|p|.
 - **The resemblance to 𝔉(z, y; q).** 𝔉(z) = 1 + zq·𝔉(zq) − yzq·𝔉(zq²) (v18): order two in z, one inhomogeneous term. (F) has order four and two inhomogeneous terms; the homogeneous equation (E − 1)(E − p)L, E the shift T → pT, has order six. So if F₁ is the third order analogue, its frame has six entries where that of 𝔉 has three. The weights p^{N(N+1)}/(q; q)_N in o_N, which one note compares with the weights of the dual series 𝒲, are the coefficients of the product (−qT; q)∞ that was multiplied in; any series would show them. What is shared with 𝒲 is the factor (p; q)_n and the kind of equation, no more.
 - **What the notes do not contain** and would be the test of the hypothesis of a family: a transformation of F(T, Y) under x → −1/x, that is, a state integral whose residues are the terms of (G) or (H).
@@ -1574,7 +1578,7 @@ Proof. By Lemma P99 (ii) it suffices to show ∫ F dy = κ·e^{2πic/3}·exp((π
 Remarks.
 
 - **The other saddle point.** w = −2πi/3 is also stationary, with V = π²/12 − i·Cl₂ and the greater height +Cl₂ + τπ²/12. The contour of Theorem 120 does not pass through it for 0 < arg x < π/2: the integral with this parameter is the decaying one. As in v19 §4, the decaying integral is the one for which a horizontal line works.
-- **The growing block.** B_c is the leading block of the integral with u = (ct − iπk)/(2πb) for odd k; then E has the factor e^{−iπkw/t}, the stationary points of V − iπkw are at w ≡ ±4πi/3 modulo 4πi, outside the strip, and for small ε the point 4πi/3 lies next to the first row of poles, which runs upwards from iπ. With the continuation of V to the right of the poles there is no stationary point at all. This is the resonant case and is not done here.
+- **The growing block.** B_c is the leading block of the integral with u = (ct − iπk)/(2πb) for odd k; then E has the factor e^{−iπkw/t}, the stationary points of V − iπkw are at w ≡ ±4πi/3 modulo 4πi, outside the strip, and for small ε the point 4πi/3 lies next to the first row of poles, which runs upwards from iπ. With the continuation of V to the right of the poles there is no stationary point at all. This is the resonant case and is not done here. Done in v120 (open item 1).
 - **Uniformity in c** was not examined; c is fixed.
 
 ---
@@ -1694,7 +1698,7 @@ Remarks.
 
 **Corollary 13 (proved, given Theorems 122, 123; (iii) also given the Lemma of v28).** Let 0 < ε ≤ arctan ½ be fixed, x → 0 on the ray arg x = ε, c real and n an integer. Then (i), (ii), (iii) of §0 hold. The errors are uniform for ε₁ ≤ ε ≤ arctan ½, for every ε₁ > 0.
 
-Proof. With Ỹ = Ỹ_c: M_c = A_c·Ẽ(Ỹ) + B_c·Õ(Ỹ) and N_c = B_c·Ẽ(Q̃^{1/2}Ỹ) + A_c·Õ(Q̃^{1/2}Ỹ). On the ray |Q̃| = exp(−4π²·sin ε/|t|) → 0, and Ẽ(Ỹ) = 1 + O(|Q̃|^{3/2}), Õ(Ỹ) = −i·e^{2πic}·Q̃^{1/2}·(1 + O(|Q̃|)), Ẽ(Q̃^{1/2}Ỹ) = 1 + O(|Q̃|^{5/2}), Õ(Q̃^{1/2}Ỹ) = O(|Q̃|). The determinant of the system is 1 + O(|Q̃|^{3/2}). Solving: B_c = N_c·(1 + O(|Q̃|^{3/2})) + M_c·O(|Q̃|), and |M_c| is exponentially smaller than |N_c| by Theorems 122, 123; this is (i). A_c = M_c·(1 + O(|Q̃|^{3/2})) − N_c·Õ(Ỹ)·(1 + O(|Q̃|^{3/2})), which is (ii). (iii): by the formula in the proof of Corollary 12 (ii), ω₀(±p^{n+1}) = ½·[(1 ± si)·A_n + (1 ∓ si)·B_n] with A_n, B_n at c = (n + 1)/2; by (i), (ii), |A_n/B_n| ≤ exp(−2Cl₂·cos ε/|t|)·(1 + o(1)) + 2|Q̃|^{1/2}, which is exponentially small. So |ω₀(±p^{n+1})| = 2^{−1/2}·κ·exp(Cl₂·cos ε/|t|)·(1 + O(|t|)) on every such ray, and modular growth at p = −1 would bound it by C·|x|^{−B}·exp(4πD·sin ε/|t|) with one D (proof of Corollary 12 (iii)); for tan ε < Cl₂/(4πD) this is a contradiction. ∎
+Proof. With Ỹ = Ỹ_c: M_c = A_c·Ẽ(Ỹ) + B_c·Õ(Ỹ) and N_c = B_c·Ẽ(Q̃^{1/2}Ỹ) + A_c·Õ(Q̃^{1/2}Ỹ). On the ray |Q̃| = exp(−4π²·sin ε/|t|) → 0, and Ẽ(Ỹ) = 1 + O(|Q̃|^{3/2}), Õ(Ỹ) = −i·e^{2πic}·Q̃^{1/2}·(1 + O(|Q̃|)), Ẽ(Q̃^{1/2}Ỹ) = 1 + O(|Q̃|^{5/2}), Õ(Q̃^{1/2}Ỹ) = O(|Q̃|). The determinant of the system is 1 + O(|Q̃|^{3/2}) (in fact exactly 1, by Lemma P102 (iv) of v121). Solving: B_c = N_c·(1 + O(|Q̃|^{3/2})) + M_c·O(|Q̃|), and |M_c| is exponentially smaller than |N_c| by Theorems 122, 123; this is (i). A_c = M_c·(1 + O(|Q̃|^{3/2})) − N_c·Õ(Ỹ)·(1 + O(|Q̃|^{3/2})), which is (ii). (iii): by the formula in the proof of Corollary 12 (ii), ω₀(±p^{n+1}) = ½·[(1 ± si)·A_n + (1 ∓ si)·B_n] with A_n, B_n at c = (n + 1)/2; by (i), (ii), |A_n/B_n| ≤ exp(−2Cl₂·cos ε/|t|)·(1 + o(1)) + 2|Q̃|^{1/2}, which is exponentially small. So |ω₀(±p^{n+1})| = 2^{−1/2}·κ·exp(Cl₂·cos ε/|t|)·(1 + O(|t|)) on every such ray, and modular growth at p = −1 would bound it by C·|x|^{−B}·exp(4πD·sin ε/|t|) with one D (proof of Corollary 12 (iii)); for tan ε < Cl₂/(4πD) this is a contradiction. ∎
 
 Remarks.
 
@@ -1706,7 +1710,7 @@ Remarks.
 
 ### [v120 §3] What remains
 
-Corollary 11 of v115, for G′(±1) and S_±. The sums are G(ε) = Σ_r ε^r·c_r·a_{−r−1} and G′(ε) = (1 − p)·Σ_n (−ε)^{n+1}pⁿ(p; p²)_n·a_n, and a_n = ω₀(p^{n+1}) is now known for each fixed n. Missing is step (R2) of v116: control of the terms with |n| of the order of 1/|t|. Two things would do it: Theorem 123 uniformly in c up to that order (then the saddle point moves with c·t), or a bound for the sum of the remaining terms. By Observation M24 of v119 the split of Lemma P98 into U, V is not the way. For G the first terms form a convergent geometric series, which makes S_± the easier case.
+Corollary 11 of v115, for G′(±1) and S_±. The sums are G(ε) = Σ_r ε^r·c_r·a_{−r−1} and G′(ε) = (1 − p)·Σ_n (−ε)^{n+1}pⁿ(p; p²)_n·a_n, and a_n = ω₀(p^{n+1}) is now known for each fixed n. Missing is step (R2) of v116: control of the terms with |n| of the order of 1/|t|. Two things would do it: Theorem 123 uniformly in c up to that order (then the saddle point moves with c·t), or a bound for the sum of the remaining terms. By Observation M24 of v119 the split of Lemma P98 into U, V is not the way. For G the first terms form a convergent geometric series, which makes S_± the easier case. Carried out in v121 on the ray arg x = arctan ½ (Theorem 124), and that ray is enough for Corollary 11 of v115 (Lemma P101, Corollary 14 there).
 
 *From `docs/addendum-v121.md`, notation; text unchanged.*
 
@@ -1775,12 +1779,14 @@ Remark. (iv) sharpens a step of Corollary 13 of v120, where the determinant was 
 
 ### [v121 §4] Theorem 124
 
-Two inequalities at tan ε = ½, verified numerically (§7), not proved:
+Two inequalities at tan ε = ½, verified numerically (§7) and certified in v122 (see below):
 
 - **(I)** Λ(a, b) ≤ 0.82 for all a ≥ 0.4, b ≥ 0. (On a grid of step 0.002 with a bound for the derivative on every cell: at most 0.8167; the largest value found is 0.8114 at (a, b) = (0.400, 1.128).)
 - **(I′)** For all a ≥ 0: −(sin ε/2)·a² − g₁(a) + g₁(2a) ≤ 0.27 and −(sin ε/2)·a² − g₂(a) + g₁(2a) ≤ 1.6. (On a grid of step 0.001: 0.2585 and 1.4953.)
 
-**Theorem 124 (proved, given Corollary 13 of v120, Lemma P102, Lemma P95 of v114 and the inequalities (I), (I′)).** Let x → 0 on the ray arg x = arctan ½, and ε = ±1. Then
+Both inequalities are certified in v122 (Lemma P103: interval enclosures at grid nodes and analytic bounds on the cells; a script by another model, checked): Λ ≤ 0.8168, and the two functions of (I′) are at most 0.2650 and 1.5116. So wherever (I), (I′) are called "verified on grids" in the labels of Theorem 124 and Corollary 14, this can be read as "Lemma P103 of v122" (added 4 Dec 2026).
+
+**Theorem 124 (proved, given Corollary 13 of v120, Lemma P102, Lemma P95 of v114 and the inequalities (I), (I′), which are Lemma P103 of v122).** Let x → 0 on the ray arg x = arctan ½, and ε = ±1. Then
 
   G(ε) = 𝔄_ε·exp(−i·Cl₂/t)·(1 + o(1))  and  G′(ε) = 𝔄_ε·exp(−i·Cl₂/t)·(1 + o(1)).
 
