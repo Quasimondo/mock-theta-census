@@ -255,6 +255,7 @@ for n in nodes.values():
     nfrom += 1
     own = n['status']; n['status'] = CLS.get(it['cls'], 'stated'); n['status_src'] = 'table'
     n['table_label'] = (it.get('label') or '')[:300]; n['table_basis'] = it.get('basis', '')
+    if it.get('superseded'): n['superseded'] = True   # status_table.py: the label begins with 'superseded'; status keeps the class that follows
     # where the parts carry different statuses and one of them is not proved, show that on top of the table's reading
     sts = {pp[1] for pp in (n.get('parts') or [])}
     if n['status'] in ('proved', 'proved-given') and sts & {'verified', 'derivation', 'heuristic', 'conjecture', 'from-memory'}:
