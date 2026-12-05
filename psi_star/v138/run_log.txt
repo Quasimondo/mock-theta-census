@@ -1,0 +1,35 @@
+1a. K_odd(i,m) = P_{i+m+1,2i+1} of v136, i <= 9, m <= 8                        ok
+1b. reflection K_odd(i,m)(Q) = K_odd(m,i)(1/Q), i, m <= 8                      ok
+1c. U_0 = 1, V_0 = 1+Q, U_1 = 1+1/Q, V_1 = Q+3+1/Q; determinant 1              ok
+2. certificate, (c3, c4) = (1, 0), 1 <= d <= 12                                ok
+2. certificate, (c3, c4) = (0, 1), 1 <= d <= 12                                ok
+2. certificate, (c3, c4) = (2, -3), 1 <= d <= 12                               ok
+2. certificate, (c3, c4) = (5, 7), 1 <= d <= 12                                ok
+3a. (A) Q J(i,0) = (1+Q-Q^2) K(i,0) - K(i,1), i >= 0 (terms at i = -2, -1)     ok
+3b. (B) Q J(i,1) = (1+Q-Q^4) K(i,0) - (1+Q^2) K(i,1), i >= 0 (terms at i = -2, -1) ok
+3c. (a) K(i,m+2) = (1+Q)K(i,m+1) - Q(1-Q^{2m+2})K(i,m) - Q^{2m+3}J(i,m), m <= 6 ok
+3d. (b) J(i,m+2) = (1+Q)J(i,m+1) - Q(1-Q^{2m+3})J(i,m) - Q^{2m+5}K(i,m+1), m <= 6 ok
+4a. A_m, B_m from the recurrences = from the rows i = 0, 1, m <= 12            ok
+4b. K_odd(i,m) = A_m U_i + B_m V_i, i <= 9, m <= 8                             ok
+4c. Q J_odd(i,m) = c_m U_i + e_m V_i, i <= 9, m <= 8                           ok
+4d. A_2 = Q(Q^3-Q-1), B_2 = 1+Q+Q^2                                            ok
+4e. A_3 = Q(Q^2+Q+1)(Q^5-Q^4+Q^2-Q-1), B_3 = 1+Q+2Q^2+Q^3+Q^4+Q^5+Q^6          ok
+4f. K_odd(0,3) = P_{4,1} = 1+Q+Q^2+2Q^3+2Q^4+2Q^5+2Q^6+Q^7+Q^8                 ok
+4g. A_m, B_m have no negative powers of Q, m <= 12                             ok
+
+A_m, B_m (coefficients, lowest power first):
+  m = 0  A = [1]
+         B = 0
+  m = 1  A = 0
+         B = [1]
+  m = 2  A = Q^1 * [-1, -1, 0, 1]
+         B = [1, 1, 1]
+  m = 3  A = Q^1 * [-1, -2, -1, 0, 0, 0, 0, 1]
+         B = [1, 1, 2, 1, 1, 1, 1]
+  m = 4  A = Q^1 * [-1, -2, -2, -1, -1, -1, -1, 0, -1, 0, 1, 1]
+         B = [1, 1, 2, 2, 2, 2, 3, 2, 2, 2, 1, 0, 1]
+  m = 5  A = Q^1 * [-1, -2, -2, -2, -2, -2, -2, -2, -3, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+         B = [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 5, 4, 4, 3, 3, 2, 2, 1, 1]
+
+ALL CHECKS PASS
+time 0.2 s

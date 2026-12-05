@@ -24,12 +24,12 @@ The term with index d of F_m or H_m has order at least 3d/2 − m − 1 in z, so
 ## 0. Summary
 
 1. **Theorem 131 (proved, given Lemma P109; §1, §3).** The array K(i, m) = P_{i+m,2i}, i, m ≥ 0, has rank two: K(i, m) = C_m·K(i, 0) + (D_m − C_m)·(K(i, 1) − K(i, 0)) for all i, m ≥ 0. The pair (K, J) satisfies a closed system of four relations in m with coefficients that are polynomials in Q and Q^{2m}, free of i.
-2. **What it proves of v136.** For ℓ = 1 with κ and s even, parts (b) and (c) of Observation M27 hold for all s and κ: T₁[2m, 2i] = A_m·w_i + B_m·w′_i with explicit A_m, B_m (Corollary 15, given the formula of M27 (a)). The other cases of M27 (ℓ = 1 with κ, s odd; ℓ = 2, 3, 4) stay numerical.
+2. **What it proves of v136.** For ℓ = 1 with κ and s even, parts (b) and (c) of Observation M27 hold for all s and κ: T₁[2m, 2i] = A_m·w_i + B_m·w′_i with explicit A_m, B_m (Corollary 15, given the formula of M27 (a)). The case ℓ = 1 with κ, s odd is proved in v138 (Theorem 132); ℓ = 2, 3, 4 stay numerical.
 3. **How.** The generating function in i of K(·, m) is a single sum over d of Q^{(2m+1)d}·R_d/(Qw; Q)_{2d} (Lemma P109 (a)), where R_d is the part with integer powers of w in (t; Q)_d, t² = Qw. The coefficient ratio in d gives a system of order four in m (two components, each of order two); two telescoping certificates give the two initial relations that cut the four dimensions down to two.
 4. **Why the Casoratians of v136 are not products.** C_m and D_m solve the system of order four; the second-order recurrences in m that rank two implies have coefficients that are quotients of 2 × 2 determinants of its solutions.
 5. **Symmetry (proved).** K(i, m)(Q) = K(m, i)(1/Q), and so K(i, m) = u_i(Q)·u_m(1/Q) + v_i(Q)·v_m(1/Q).
 6. **Lemma P110 (proved; §4).** Three contiguous relations of the family P^{(ε,δ)}_{M,κ} with monomial coefficients, one of them inhomogeneous. They are not used in the proof; they show that v_i is, up to a power of Q, the sum of ℓ = 3 at M = i − 1.
-7. **Not done.** The odd case for ℓ = 1, the other ℓ, the convergence in M27 (d), the coefficient series.
+7. **Not done.** The other ℓ, the convergence in M27 (d), the coefficient series. (The odd case for ℓ = 1 is done in v138, Theorem 132.)
 
 ---
 
@@ -160,7 +160,7 @@ Group 4 tests the statements that the proof derives from the generating function
 
 ## 7. Open
 
-1. Observation M27 for ℓ = 1 with κ and s odd: the array P_{i+m+1,2i+1}. The same method should apply (heuristic): the generating function in i has Q^{(2m+2)d} in place of Q^{(2m+1)d}, so the roles of the two parts change.
+1. Observation M27 for ℓ = 1 with κ and s odd, the array P_{i+m+1,2i+1}: done in v138 (Theorem 132), by the same method with Q^{(2m+2)d} in place of Q^{(2m+1)d} in the generating function.
 2. ℓ = 2, 3, 4: the sums P^{(1,0)}, P^{(1,1)} have R_{d+1} and other powers of Q^d in their generating functions; (C2) to (C4) connect them with ℓ = 1. Then part (b) of M27 for all ℓ jointly.
 3. The convergence of the sums over s in M27 (d), and the coefficient series: with Corollary 15, λ₁ and λ′₁ contain Σ_m A_m and Σ_m B_m, sums over the solutions of the system of Theorem 131 (b).
 4. A closed form or a combinatorial meaning for C_m, D_m; the series F₀, H₀ as q-series in two variables.
