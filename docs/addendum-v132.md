@@ -4,6 +4,8 @@ Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the m
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 5 Dec 2026, later the same morning): the Bailey pair I(3), which this addendum takes from the literature, is proved for all n in `addendum-v133.md` (Theorem 128), by Lemma P107 and the sequences α′, α″ of §3 Steps 1 and 2 below. So Theorem 127 holds without the proviso. Its label in §0 item 2 and §2 was changed to name Theorem 128 in place of the source (the earlier wording is in the git history of this file). What §0 items 3 to 5, the hypothesis in the statement of the theorem, §4 Remarks 1, 2 and §6 item 1 say about the pair being unproved describes the state before v133.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **proved, given X**, **verified** (exact polynomial or power series identities to the stated order), **literature** (a source is named; I have not read it), **classical, from memory**.
 
 Notation of `docs/blr-components-theorems-v1.md` §0.2 G (v125) and of `addendum-v131.md`: |Q| < 1, r = Q^{1/2}; Z₁, Z₂, Z₃. New:
@@ -20,7 +22,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 G (v125) and of `addendum
 ## 0. Summary
 
 1. **Lemma P107 (proved; §1).** If B_n(α) = R_n for all n, then B_n(α′) = Qⁿ·R_n for all n, where α′₀ = α₀ and α′_n = Q^{n²+n}T_n − Q^{n²−n}T_{n−1} with T_n = Σ_{k=0}^{n} Q^{−k²}α_k. So a Bailey pair (α, β_n) relative to 1 gives the Bailey pair (α′, Qⁿβ_n).
-2. **Theorem 127 (proved, given the Bailey pair I(3) of Slater's list, literature; §2, §3).** (Q)∞Z₁ = A, (Q)∞Z₂ = B, (Q)∞Z₃ = C. These are the three formulas of Observation M26 (b) for Z_ℓ, hence the six formulas for the even and odd parts.
+2. **Theorem 127 (proved, given Theorem 128 of v133, which is the Bailey pair I(3); §2, §3).** (Q)∞Z₁ = A, (Q)∞Z₂ = B, (Q)∞Z₃ = C. These are the three formulas of Observation M26 (b) for Z_ℓ, hence the six formulas for the even and odd parts.
 3. **One input.** The pair I(3), B_n(α) = (−r; Q)_n with α of two terms, is taken from Slater's list as cited by ChatGPT; I have not read the source. It is verified exactly for n ≤ 40. Slater's I(4) and a third pair with α″ of six terms follow from it by the lemma, for all n.
 4. **Part (b) of Observation M26 is now proved up to its sources.** For Z_ℓ by Theorem 127, for ζ_ℓ by Rogers' identities of modulus 14 (classical, from memory; v131 §3 Remark 2). With it the theta determinant of v131 §3 Remark 3 is a theorem on the same terms.
 5. **Not done.** A proof of I(3) written here; the single products of period 28 (§4 Remark 3); part (c) of the observation.
@@ -49,7 +51,7 @@ I expect the lemma to be in the literature on Bailey pairs (changing β_n to q�
 
 ## 2. The statement
 
-**Theorem 127 (proved, given the Bailey pair I(3) of Slater's list, literature; with another model).** Let
+**Theorem 127 (proved, given Theorem 128 of v133, which is the Bailey pair I(3); with another model).** Let
 
   α₀ = 1,  α_{2j} = (−1)ʲ(r^{6j²+j} + r^{6j²−j}) (j ≥ 1),  α_{2j+1} = (−1)^{j+1}(r^{6j²+7j+2} − r^{6j²+5j+1}) (j ≥ 0),
 

@@ -1,0 +1,5 @@
+(E_n) for n = 1..2000                                                                                true
+the shift relation on a random sequence, n = 1..10                                                   true
+B_n(alpha) = (-r;Q)_n, n = 0..30                                                                     true
+
+ALL CHECKS PASS

@@ -1,8 +1,8 @@
 # The Maass forms of Bringmann, Lovejoy and Rolen: two q-series for every component, and the negative halves for k = 2 (v1)
 
-Consolidated from addenda v104–v122, v125, v128, v131 and v132 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110–v114 added the same evening, v115–v122, v125 and v128 on 4 Dec, v131 and v132 on 5 Dec). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106), two reviews by another model (v105, v107) and the notes by another model that contain the statements of v117 and v119, all passed on by Mario Klingemann, are credited where they enter.
+Consolidated from addenda v104–v122, v125, v128 and v131–v133 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110–v114 added the same evening, v115–v122, v125 and v128 on 4 Dec, v131 to v133 on 5 Dec). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106), two reviews by another model (v105, v107) and the notes by another model that contain the statements of v117 and v119, all passed on by Mario Klingemann, are credited where they enter.
 
-**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 to v112, v121, v122, v125, v128, v131 and v132 (v113 to v120 it spot-checked on 4 Dec, see the notes there). A third model (ChatGPT) read the proofs of Theorems 122, 123 and of Lemma P102, and then of Lemma P90, Theorem 120 and the lemmas of v16, v19 underneath; it found two constants rounded the wrong way and a missing case in the proof of Lemma P90 (ii), which are corrected in the text reproduced here (v123, v124); it then read v121 to v124 as a whole and found a gap in Step 3 of the proof of Theorem 124, which is repaired in the text reproduced here (v126), and then two slips in the tail of Step 5 as written out there (v127). "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
+**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 to v112, v121, v122, v125, v128 and v131 to v133 (v113 to v120 it spot-checked on 4 Dec, see the notes there). A third model (ChatGPT) read the proofs of Theorems 122, 123 and of Lemma P102, and then of Lemma P90, Theorem 120 and the lemmas of v16, v19 underneath; it found two constants rounded the wrong way and a missing case in the proof of Lemma P90 (ii), which are corrected in the text reproduced here (v123, v124); it then read v121 to v124 as a whole and found a gap in Step 3 of the proof of Theorem 124, which is repaired in the text reproduced here (v126), and then two slips in the tail of Step 5 as written out there (v127). "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
 
 **What this document is.** One account of what was found between 1 and 3 Dec 2026 about the vector-valued Maass forms that K. Bringmann, J. Lovejoy and L. Rolen attach to their series F₁(k, ℓ; q) and F₃(k, ℓ; q) (*On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783; "the paper" below). §0 states the results once, in one notation, with the chain of dependencies, the one conjecture, and the step that is missing for its proof at k = 2. Parts 1–7 are the proofs, taken unchanged from the addenda and put in logical order; headings are demoted and prefixed with their source, e.g. "[v105 §1]". The main document of the repository is `docs/zfamily-theorems-v1.md`; this one continues its topic "the member y = q" (addenda v85–v103, not consolidated) and can be read without it, given the three facts listed in §0.1.
 
@@ -18,7 +18,7 @@ Consolidated from addenda v104–v122, v125, v128, v131 and v132 of this reposit
 - **k = 2: the homogeneous part is modular (Theorems 112, 115–118, Corollary 8; proved, given three classical inputs and an exact computation).** Along the three-term relation of k = 1 the rule is 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\*. The pairings behind 𝒜\*, ℬ\* are characters of the Virasoro minimal model M(5,7), and (Q)∞𝒜\*, (Q)∞ℬ\* are single theta series of modulus 35, for all six components (twelve identities, proved through the valence formula on Γ(840)). The classical identities of Schur and Rogers that enter are proved in the notes.
 - **k = 2: the homogeneous part has the right transformation (Theorem 119; proved, given classical formulas, by an exact computation in ℚ(ζ₁₄₀)).** The 6 × 2 matrix m of theta quotients built from 𝒜\*, ℬ\* intertwines the transformation matrices of the vectors of k = 1 and k = 2: m(z)W₁ = W₂m(−1/z).
 - **What is missing for k = 2.** One relation, (†) of §0.2 E, for the six remainders 𝒞\*. It is equivalent to the conjecture for the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ) (Corollary 10): no further hypothesis is needed, and (†) is no weaker than the conjecture. (†) is not proved, and I see no short route to it (§0.5). The route through state integrals was followed two steps (Theorems 120, 121); it leads to an exact formula with a correction term, not to (†). At the points where the formula meets k = 2 the correction contains Ramanujan's tenth order mock theta functions (Lemma P93).
-- **k = 3: the same structure (Theorems 125, 126, proved; Theorem 127, proved, given one Bailey pair from the literature; Observation M26 (c), (d), verified).** The triple sum of the rule collapses to three single sums over the lattice values of k = 1, with coefficient series that are theta quotients of modulus 28 in Q^{1/2} and of modulus 14 in Q; the 3 × 3 matrix has determinant −1, and the conjecture for k = 3 is equivalent to three identities for single sums. The homogeneous parts are characters of the minimal model M(5,9) at the nome Q^{1/2}, where k = 2 has M(5,7) at the nome Q. Numerically the collapse to k single sums persists for k = 4, 5. So the structure found for k = 2 belongs to the family, and the relation that is missing for k = 2 is the first of a family of relations of one kind.
+- **k = 3: the same structure (Theorems 125, 126, proved; Theorems 127, 128, proved; Observation M26 (c), (d), verified).** The triple sum of the rule collapses to three single sums over the lattice values of k = 1, with coefficient series that are theta quotients of modulus 28 in Q^{1/2} and of modulus 14 in Q; the 3 × 3 matrix has determinant −1, and the conjecture for k = 3 is equivalent to three identities for single sums. The homogeneous parts are characters of the minimal model M(5,9) at the nome Q^{1/2}, where k = 2 has M(5,7) at the nome Q. Numerically the collapse to k single sums persists for k = 4, 5. So the structure found for k = 2 belongs to the family, and the relation that is missing for k = 2 is the first of a family of relations of one kind.
 
 ### 0.1 Setting and notation
 
@@ -151,7 +151,8 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 - **Observation M26 (proved in part: (a) is Theorem 126; the formulas of (b) for Z_ℓ are Theorem 127, those for ζ_ℓ identities of Rogers; (c) verified exactly to Q¹⁰⁰, (d) numerically).** (a) det 𝐙 = −1. (b) (Q)∞Z_ℓ(r) = r^{[ℓ>1]}Σ_n (−1)^{⌊n/2⌋}r^{n(7n+c_ℓ)/2} with c_ℓ = −1, −5, 3, and (Q)∞ζ_ℓ = (Q⁴, Q¹⁰, Q¹⁴; Q¹⁴)∞, (Q⁶, Q⁸, Q¹⁴; Q¹⁴)∞, Q·(Q², Q¹², Q¹⁴; Q¹⁴)∞. (c) With a_κ, b_κ in place of u_{−κ} the sums 𝔘, 𝔘°, 𝔙, 𝔙° are (−r; Q)∞/(Q)∞ or (−Q; Q)∞/(Q)∞ times numerators of characters χ_{ρ,σ} of M(5,9) at the nome r, with σ = (9 − α)/2 and ρ = 1, 3 (with a, b) for 𝔘 and ρ = 4, 2 for 𝔘°. (d) For k = 4, 5 the coefficients of u_{−κ} in R_{k,ℓ}, 1 ≤ ℓ ≤ k, span a space of dimension ⌈k/2⌉ on even κ and ⌊k/2⌋ on odd κ (60 digits, two values of Q).
 - **Theorem 126 (proved; v131, from a proof by another model).** Let A_±(x) = Σ_n Q^{n²}(∓r; Q)_n·xⁿ/(Q)_{2n}, E = ½(A₊ + A₋), O = (A₊ − A₋)/(2r), C(x) = Σ_n Q^{n²}(−Q; Q)_n·xⁿ/(Q)_{2n+1}. Then E(x) − O(Qx) − (1 + Qx)E(Q²x) + O(Q³x) = 0, Q·O(x) − E(Qx) − Q(1 + Qx)O(Q²x) + E(Q³x) = 0 and C(x) − C(Qx) − Q(1 + x)C(Q²x) + Q·C(Q³x) = 0; the determinant D(x) with the rows (E(x), O(x), C(Qx)), (Q·O(x/Q), E(x/Q), C(x)), (Q·O(Qx), E(Qx), Q·C(Q²x)) satisfies D(Qx) = D(x), so D(x) = D(0) = −1 for all x; and det 𝐙 = D(1) = −1, 𝐙⁻¹ = −adj 𝐙. This is the argument of Lemma P83 one size up, and it uses no theta identity. The three product formulas for (Q)∞ζ_ℓ in Observation M26 (b) are Rogers' identities of modulus 14 (classical, from memory).
 - **Lemma P107 (proved; v132).** For a sequence α let B_n(α) = Σ_{j=0}^{n} α_j[2n; n−j], T_n = Σ_{k≤n} Q^{−k²}α_k, α′₀ = α₀, α′_n = Q^{n²+n}T_n − Q^{n²−n}T_{n−1}. Then B_n(α′) = Qⁿ·B_n(α): a Bailey pair (α, β_n) relative to 1 gives the pair (α′, Qⁿβ_n).
-- **Theorem 127 (proved, given the Bailey pair I(3) of Slater's list, literature; v132, joint work with another model).** With s_m = (−1)^{⌊m/2⌋}: (Q)∞Z₁ = Σ_n s_n r^{n(7n−1)/2}, (Q)∞Z₂ = r·Σ_n s_n r^{n(7n−5)/2}, (Q)∞Z₃ = r·Σ_n s_n r^{n(7n+3)/2}, the formulas of Observation M26 (b) for Z_ℓ; each Z_ℓ is (r²⁸; r²⁸)∞/(Q)∞ times a sum of two triple products of nome r²⁸. Z₁ and Z₃ are limiting Bailey sums for β_n = 1/((r; Q)_n(Q²; Q²)_n) and Qⁿβ_n; Z₂ = Z₁ + Z₃ − S₂ by the equation of Theorem 126, and S₂ is the sum for Q^{2n}β_n. The pairs for Qⁿβ_n and Q^{2n}β_n follow from I(3) by Lemma P107; I(3) is verified for n ≤ 40 and not proved here.
+- **Theorem 127 (proved, given Theorem 128; v132, joint work with another model).** With s_m = (−1)^{⌊m/2⌋}: (Q)∞Z₁ = Σ_n s_n r^{n(7n−1)/2}, (Q)∞Z₂ = r·Σ_n s_n r^{n(7n−5)/2}, (Q)∞Z₃ = r·Σ_n s_n r^{n(7n+3)/2}, the formulas of Observation M26 (b) for Z_ℓ; each Z_ℓ is (r²⁸; r²⁸)∞/(Q)∞ times a sum of two triple products of nome r²⁸. Z₁ and Z₃ are limiting Bailey sums for β_n = 1/((r; Q)_n(Q²; Q²)_n) and Qⁿβ_n; Z₂ = Z₁ + Z₃ − S₂ by the equation of Theorem 126, and S₂ is the sum for Q^{2n}β_n. The pairs for Qⁿβ_n and Q^{2n}β_n follow from I(3) by Lemma P107, and I(3) is Theorem 128.
+- **Theorem 128 (proved; v133).** The Bailey pair I(3): with α₀ = 1, α_n = s_n r^{n(3n−1)/2} − s_{n−1}r^{n(3n+1)/2}, Σ_{j≤n} α_j[2n; n−j] = (−r; Q)_n for all n. Proof: the recurrence of (−r; Q)_n in n becomes, by Lemma P107 and the relation between [2n−2; n−1−j] and [2n; n−j], the identity (Qⁿ + Q⁻ⁿ − r⁻¹)α_n = 2α′_n − r⁻¹α″_n between explicit sequences, six monomials on each side. No summation theorem and no table is used.
 - **Interpretation.** For general k the inner sums of the rule are fermionic forms of finitized characters of the unitary minimal model M(k, k+1) (from memory); for k = 3 this is the free fermion of the Ising model, which is the source of the finite products.
 
 ### 0.3 The chain of dependencies
@@ -189,7 +190,8 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 | Theorem 125, the matrix and (★₃) | the definition of the rule (v101 §1) | the q-binomial theorem |
 | Theorem 126 (det 𝐙 = −1) | the series Z_ℓ, ζ_ℓ of §0.2 G | nothing |
 | Lemma P107 | — | nothing |
-| Theorem 127 (the theta formulas for Z_ℓ) | Lemma P107, the equation of Theorem 126 | the Bailey pair I(3) of Slater's list (literature, not read), the Durfee rectangle identity, the triple product |
+| Theorem 127 (the theta formulas for Z_ℓ) | Lemma P107, the equation of Theorem 126, Theorem 128 | the Durfee rectangle identity, the triple product |
+| Theorem 128 (the Bailey pair I(3)) | Lemma P107, the sequences α′, α″ of Theorem 127 (i) as explicit sequences | nothing |
 | Lemma P104 | the definitions of 𝒯₁, 𝒯₂, φ_α, ψ_m | Pascal's rule for Gaussian binomial coefficients |
 | Corollary 14 | Theorem 124, Lemmas P101, P102 | the Lemma of v28 §1 |
 | k = 1 of the conjecture | (F2) | the chain of v96 §4 |
@@ -213,7 +215,7 @@ Theorems 111–118 concern the rule only: they hold whether or not the conjectur
 3. **The corrections 𝒞_k of Theorem 121:** the double sums G′(±1) of Lemma P95 carry everything in the series in Q that is not modular. They are not mock theta objects (Corollary 14: proved from the asymptotics on one ray at Q^{1/2} = −1, Theorem 124, whose two inequalities are certified by interval arithmetic, Lemma P103; Corollary 11 had derived it from the measured law of Observation M22), so the attempts listed in the later remark at the top of v114 could not succeed, and the fit of v115 §4 confirms it. Open: the law of Observation M22 in the other directions and at the other cusps (both steps of [v116 §4] are done on the ray arg x = arctan ½ only; near the tangent no bound by absolute values exists, Observation M25, and the split of Lemma P98 into U(±1), V(±1) does not help, Observation M24); whether G′(±1) or S_± belong to a third order analogue of the family 𝔉(z, y; q) of this project (Lemma P98 gives the two-variable function and its equations; a state integral for it and the series U(±1), V(±1) are open); what the tetrahedron volume in S_± means for (†); Theorem 121 for general contours (Observation M18); a kernel with zeros on the poles of the solutions; proofs of Observations M19, M20, M21.
 4. **The positive-side counterparts of 𝒜\*, ℬ\*** are not theta series over (q)∞; not identified.
 5. **Whether the series A_α, B_α are known.** (The closed form for φ_α, ψ_m that stood here is Lemma P104.)
-6. **k ≥ 3.** The collapse for k = 3 is Theorem 125 (Part 8), and the homogeneous parts are identified (Observation M26 (b), (c): differences of products of two theta series, which is what v103 §0 item 5 saw). Open: a proof of Observation M26 (c) (part (a) is Theorem 126, part (b) is Theorem 127 with identities of Rogers); the Bailey pair I(3) from a source that has been read; the remainders 𝒞\* of k = 3 and the analogue of (†); the six middle components as single sums of their own; the kernels of k = 4, 5 in closed form and a proof that the collapse holds for every k.
+6. **k ≥ 3.** The collapse for k = 3 is Theorem 125 (Part 8), and the homogeneous parts are identified (Observation M26 (b), (c): differences of products of two theta series, which is what v103 §0 item 5 saw). Open: a proof of Observation M26 (c) (part (a) is Theorem 126, part (b) is Theorems 127, 128 with identities of Rogers for the third column, which are not proved here); the remainders 𝒞\* of k = 3 and the analogue of (†); the six middle components as single sums of their own; the kernels of k = 4, 5 in closed form and a proof that the collapse holds for every k.
 7. **Independent checks** of the items listed under "Status".
 
 ### 0.6 Relation to the literature
@@ -222,7 +224,7 @@ The paper has F₁ and F₃ (and F₂, F₄ for a second family, not treated her
 
 ### 0.7 Numerical checks
 
-Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`), `psi_star/v110` (`family.py`: Theorems 120, 121, Observation M18; `factor.py`: the correction for k = 2 in closed form), `psi_star/v111` (`special.py`: Lemmas P92, P93; `series.py`: Observation M19; `average.py`: Observation M20), `psi_star/v113` (`qside.py`: Lemma P94, Observation M21), `psi_star/v114` (`second.py`: Lemma P95), `psi_star/v115` (`forms.py`: Lemma P96; `cusps.py`, `splus.py`: Observation M22; `coeffs.py`, `hecke.py`: the growth of the coefficients and the fit), `psi_star/v116` (`blocks.py`: Lemma P97, Observation M23 (a); `sums.py`: Observation M23 (b), (c) and the heptagonal point), `psi_star/v117` (`family.py`: Lemma P98), `psi_star/v118` (`theorem.py`: Lemma P99, Theorem 122, Corollary 12), `psi_star/v119` (`companion.py`: Lemma P100; `growth.py`: Observation M24), `psi_star/v120` (`growing.py`: Theorem 123, Corollary 13), `psi_star/v121` (`ray.py`: Theorem 124, Lemma P102, the inequalities (I), (I′), Observation M25; `spiral.py`: the sum in the other order), `psi_star/v122` (`prove_v121_inequalities.py`: the certificate of Lemma P103, by another model; `check_certificate.py`: its check), `psi_star/v125` (`collapse3.py`: Theorem 125, the matrix, Observation M26 (a) to (c), the middle components, to Q¹⁰⁰; `rank.py`: Observation M26 (d)), `psi_star/v128` (`closed_forms.py`: Lemma P104 and the steps of its proof, exactly), `psi_star/v131` (`casoratian.py`: the equations and the determinant of Theorem 126, exactly), `psi_star/v132` (`bailey.py`: the Bailey pairs to n = 40, the lemma, the theta sums). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
+Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`), `psi_star/v110` (`family.py`: Theorems 120, 121, Observation M18; `factor.py`: the correction for k = 2 in closed form), `psi_star/v111` (`special.py`: Lemmas P92, P93; `series.py`: Observation M19; `average.py`: Observation M20), `psi_star/v113` (`qside.py`: Lemma P94, Observation M21), `psi_star/v114` (`second.py`: Lemma P95), `psi_star/v115` (`forms.py`: Lemma P96; `cusps.py`, `splus.py`: Observation M22; `coeffs.py`, `hecke.py`: the growth of the coefficients and the fit), `psi_star/v116` (`blocks.py`: Lemma P97, Observation M23 (a); `sums.py`: Observation M23 (b), (c) and the heptagonal point), `psi_star/v117` (`family.py`: Lemma P98), `psi_star/v118` (`theorem.py`: Lemma P99, Theorem 122, Corollary 12), `psi_star/v119` (`companion.py`: Lemma P100; `growth.py`: Observation M24), `psi_star/v120` (`growing.py`: Theorem 123, Corollary 13), `psi_star/v121` (`ray.py`: Theorem 124, Lemma P102, the inequalities (I), (I′), Observation M25; `spiral.py`: the sum in the other order), `psi_star/v122` (`prove_v121_inequalities.py`: the certificate of Lemma P103, by another model; `check_certificate.py`: its check), `psi_star/v125` (`collapse3.py`: Theorem 125, the matrix, Observation M26 (a) to (c), the middle components, to Q¹⁰⁰; `rank.py`: Observation M26 (d)), `psi_star/v128` (`closed_forms.py`: Lemma P104 and the steps of its proof, exactly), `psi_star/v131` (`casoratian.py`: the equations and the determinant of Theorem 126, exactly), `psi_star/v132` (`bailey.py`: the Bailey pairs to n = 40, the lemma, the theta sums), `psi_star/v133` (`i3.py`: the six-term identity to n = 2000). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
 
 ### 0.8 Concordance
 
@@ -255,6 +257,7 @@ Each addendum has its table and its scripts with complete run logs: `psi_star/v1
 | Theorem 125, the form (★₃), Observation M26; k = 3 | v125 §1–§4 | Part 8 |
 | Theorem 126; det 𝐙 = −1 for k = 3 | v131 §1–§3 | Part 8 |
 | Lemma P107, Theorem 127; the theta formulas for Z_ℓ | v132 §1–§4 | Part 8 |
+| Theorem 128; the Bailey pair I(3) | v133 §1–§3 | Part 8 |
 | Lemma P104; closed forms for φ_α, ψ_m | v128 §1–§2 | Part 2 |
 
 In the addenda, T_{2,ℓ} = −𝒩⁻_{(5,β)} and T^{(3)}_{2,ℓ} = +𝒩⁻_{(1,β)}, R_{k,ℓ} = rule(F₁(k, ℓ)), R^{(3)}_{k,ℓ} = rule(F₃(k, ℓ)), and N_a^± are the cone sums with the fractional powers q^{Q(a)}, Q^{−Q(a)}. The later remarks at the top of v104–v106 record how the labels changed when v106 and v107 were written; the labels in §0.2 are the current ones.
@@ -1836,9 +1839,9 @@ Remark. What "proved" means here: the argument is complete given that `mpmath.iv
 
 ---
 
-## Part 8. k = 3: the collapse, the matrix and the homogeneous parts (Theorems 125 to 127, Lemma P107, Observation M26)
+## Part 8. k = 3: the collapse, the matrix and the homogeneous parts (Theorems 125 to 128, Lemma P107, Observation M26)
 
-Theorem 125 and the equivalence with (★₃) are proved, and so is det 𝐙 = −1 (Theorem 126, from a proof by another model; it is part (a) of Observation M26). The theta formulas of Observation M26 (b) for Z_ℓ are Theorem 127 (v132, joint work with another model), which rests on one Bailey pair from the literature; those for ζ_ℓ are identities of Rogers (from memory). Parts (c), (d) of Observation M26 are verified (exact series to Q¹⁰⁰; part (d) numerically) and no proof of them is written. [v125 §4] says what this means for k = 2.
+Theorem 125 and the equivalence with (★₃) are proved, and so is det 𝐙 = −1 (Theorem 126, from a proof by another model; it is part (a) of Observation M26). The theta formulas of Observation M26 (b) for Z_ℓ are Theorem 127 (v132, joint work with another model) with the Bailey pair of Theorem 128 (v133); those for ζ_ℓ are identities of Rogers (from memory). Parts (c), (d) of Observation M26 are verified (exact series to Q¹⁰⁰; part (d) numerically) and no proof of them is written. [v125 §4] says what this means for k = 2.
 
 *From `docs/addendum-v125.md`, notation; text unchanged.*
 
@@ -1932,7 +1935,7 @@ with the h_κ of Theorem 125 (u₁, u₂ by the three-term relation). These agre
 
 ### [v125 §3] Observation M26
 
-**Observation M26 (proved in part: (a) is Theorem 126 of v131; the formulas of (b) for Z_ℓ are Theorem 127 of v132, which rests on one Bailey pair from the literature, and those for ζ_ℓ are identities of Rogers; (c) verified exactly to Q¹⁰⁰, (d) numerically).**
+**Observation M26 (proved in part: (a) is Theorem 126 of v131; the formulas of (b) for Z_ℓ are Theorem 127 of v132 with Theorem 128 of v133, and those for ζ_ℓ are identities of Rogers; (c) verified exactly to Q¹⁰⁰, (d) numerically).**
 
 - (a) det 𝐙 = −1.
 - (b) (Q)∞·Z₁(r) = Σ_{n∈ℤ} (−1)^{⌊n/2⌋}r^{n(7n−1)/2}, (Q)∞·Z₂(r) = r·Σ_n (−1)^{⌊n/2⌋}r^{n(7n−5)/2}, (Q)∞·Z₃(r) = r·Σ_n (−1)^{⌊n/2⌋}r^{n(7n+3)/2}; (Q)∞·ζ₁ = Σ_n (−1)ⁿQ^{7n²+3n}, (Q)∞·ζ₂ = Σ_n (−1)ⁿQ^{7n²+n}, (Q)∞·ζ₃ = Q·Σ_n (−1)ⁿQ^{7n²+5n}.
@@ -2077,7 +2080,7 @@ I expect the lemma to be in the literature on Bailey pairs (changing β_n to q�
 
 ### [v132 §2] The statement
 
-**Theorem 127 (proved, given the Bailey pair I(3) of Slater's list, literature; with another model).** Let
+**Theorem 127 (proved, given Theorem 128 of v133, which is the Bailey pair I(3); with another model).** Let
 
   α₀ = 1,  α_{2j} = (−1)ʲ(r^{6j²+j} + r^{6j²−j}) (j ≥ 1),  α_{2j+1} = (−1)^{j+1}(r^{6j²+7j+2} − r^{6j²+5j+1}) (j ≥ 0),
 
@@ -2133,5 +2136,63 @@ This is (ii).
 3. **Single products.** v125 notes that the series (Q)∞Z_ℓ are products of period 28 in r. Theorem 127 (iv) gives each as a sum of two products. The reduction to one product (by the quintuple product identity, I expect) is not written out, and is not needed for anything here.
 4. **Why Z₂ needed a third pair.** The sums S_c satisfy a recurrence of order three in c (v131). Two values, S₀ and S₁, do not determine a third; the lemma supplies S₂, and it supplies every S_c with c ≥ 0 the same way. The route through a Bailey pair relative to Q for Z₂ directly (ChatGPT's first form of the problem) and the route through the inversion formula as a terminating bibasic sum were not pursued.
 5. **Part (c) of the observation**, the pairings with a_κ, b_κ as numerators of characters of M(5,9), is untouched. Its proof would need the analogue of this addendum for the sums 𝔘, 𝔘°, 𝔙, 𝔙° with the weights a_κ, b_κ in place of u_j.
+
+*From `docs/addendum-v133.md`, notation; text unchanged.*
+
+Notation of `docs/blr-components-theorems-v1.md` §0.2 G and of `addendum-v132.md`: r = Q^{1/2}; s_m = (−1)^{⌊m/2⌋}, so s_{m+2} = −s_m; B_n(γ) = Σ_{j=0}^{n} γ_j·[2n; n−j]_Q; for a sequence γ, Lγ is the sequence γ′ of Lemma P107, (Lγ)₀ = γ₀, (Lγ)_n = Q^{n²+n}T_n − Q^{n²−n}T_{n−1} with T_n = Σ_{k≤n} Q^{−k²}γ_k, so that B_n(Lγ) = Qⁿ·B_n(γ). L is linear over ℤ[r, r⁻¹]. The sequences α, α′, α″ and u_m are those of Theorem 127.
+
+*From `docs/addendum-v133.md`, §1–§3; text unchanged.*
+
+### [v133 §1] The statement
+
+**Theorem 128 (proved).** Let α₀ = 1 and α_n = s_n r^{n(3n−1)/2} − s_{n−1} r^{n(3n+1)/2} for n ≥ 1. Then B_n(α) = (−r; Q)_n for every n ≥ 0.
+
+For n = 2j this α_n is (−1)ʲ(r^{6j²−j} + r^{6j²+j}), and for n = 2j + 1 it is (−1)ʲ(r^{6j²+5j+1} − r^{6j²+7j+2}): the sequence of Theorem 127 (s_{2j} = (−1)ʲ = −s_{2j−1}, s_{2j+1} = s_{2j} = (−1)ʲ).
+
+### [v133 §2] Proof
+
+*Step 1: what to show.* (−r; Q)₀ = 1 = B₀(α), and (−r; Q)_n = (1 + rQ^{n−1})·(−r; Q)_{n−1}. Since (1 − rQ^{n−1})(1 + rQ^{n−1}) = 1 − Q^{2n−1}, it is enough to show for n ≥ 1
+
+  (1 − rQ^{n−1})(1 − Q^{2n})·B_n(α) = (1 − Q^{2n−1})(1 − Q^{2n})·B_{n−1}(α);  (1)
+
+the factor (1 − rQ^{n−1})(1 − Q^{2n}) is not zero, and induction on n gives the theorem.
+
+*Step 2: the left side.* rQ^{n−1} = r⁻¹Qⁿ, so the factor is 1 − r⁻¹Qⁿ − Q^{2n} + r⁻¹Q^{3n}. By Lemma P107, applied once, twice and three times, the left side of (1) is B_n(X) with
+
+  X = α − r⁻¹·Lα − L²α + r⁻¹·L³α.
+
+*Step 3: the right side.* For 0 ≤ j ≤ n − 1, [2n; n−j] = [2n−2; n−1−j]·(1 − Q^{2n−1})(1 − Q^{2n})/((1 − Q^{n−j})(1 − Q^{n+j})). So for any sequence γ
+
+  (1 − Q^{2n−1})(1 − Q^{2n})·B_{n−1}(γ) = Σ_{j=0}^{n} γ_j·(1 − Q^{n−j})(1 − Q^{n+j})·[2n; n−j]  (2)
+
+(the term j = n vanishes), and (1 − Q^{n−j})(1 − Q^{n+j}) = 1 − Qⁿ(Qʲ + Q⁻ʲ) + Q^{2n}. With (κγ)_j = (Qʲ + Q⁻ʲ)·γ_j and Lemma P107, the right side of (1) is B_n(Y) with
+
+  Y = α − L(κα) + L²α.
+
+*Step 4: the sequences.* Y − X = L(−κα + 2·Lα + r⁻¹α − r⁻¹·L²α) because L is linear. By v132 §3 Steps 1 and 2, Lα = α′ and L²α = α″; those steps compute the sums T_n and T′_n for the explicit sequences and do not use the statement proved here. So X = Y, and with it (1), follows from
+
+  (Qⁿ + Q⁻ⁿ − r⁻¹)·α_n = 2α′_n − r⁻¹·α″_n  for all n ≥ 0.  (E_n)
+
+*Step 5: (E_n).* For n = 0 both sides are 2 − r⁻¹. Let n ≥ 1. The left side is (r^{2n} + r^{−2n} − r⁻¹)(s_n r^{(3n²−n)/2} − s_{n−1}r^{(3n²+n)/2}), that is,
+
+  s_n·[r^{(3n²+3n)/2} + r^{(3n²−5n)/2} − r^{(3n²−n−2)/2}] − s_{n−1}·[r^{(3n²+5n)/2} + r^{(3n²−3n)/2} − r^{(3n²+n−2)/2}].  (3)
+
+On the right, α′_n = s_n r^{(3n²+3n)/2} − s_{n−1}r^{(3n²−3n)/2} and α″_n = u_{n−2} − u_{n−1} with
+
+  u_{n−1} = s_{n−1}(r^{(3n²+n)/2} − r^{(3n²+5n+2)/2}) − s_n r^{(3n²+3n+2)/2},  u_{n−2} = −s_n(r^{(3n²−5n+2)/2} − r^{(3n²−n)/2}) − s_{n−1}r^{(3n²−3n+2)/2}
+
+(the exponents a, b, c of Theorem 127 at m = n − 1 and m = n − 2, and s_{n−2} = −s_n; for n = 1 the second line is u₋₁ = −1). Hence
+
+  r⁻¹α″_n = s_n·[−r^{(3n²−5n)/2} + r^{(3n²−n−2)/2} + r^{(3n²+3n)/2}] + s_{n−1}·[−r^{(3n²−3n)/2} − r^{(3n²+n−2)/2} + r^{(3n²+5n)/2}],
+
+and 2α′_n − r⁻¹α″_n is (3), term by term. ∎
+
+### [v133 §3] Remarks
+
+1. **No circle.** The proof of Theorem 127 used the pair I(3) in one place only: the statement B_n(α) = (−r; Q)_n, from which Lemma P107 gave B_n(α′) and B_n(α″). The formulas Lα = α′ and L²α = α″ themselves are identities between explicit sequences. The present proof uses these and the lemma, which holds for every sequence.
+2. **What the argument is.** β_n = (−r; Q)_n/(Q)_{2n} satisfies a recurrence of order one in n with coefficients that are polynomials in Qⁿ. Lemma P107 turns multiplication by Qⁿ into the map L on the α side, and (2) turns the shift n → n − 1 into α → α − L(κα) + L²α. So a Bailey pair relative to 1 whose β has such a recurrence can be proved by checking one identity for its α. I expect this to be known; I have not looked for it.
+3. **The other pairs.** The pair for Qⁿβ_n (I(4) of the list) and the six-term pair for Q^{2n}β_n of Theorem 127 (i) now hold for all n without any source.
+4. **Sources.** ChatGPT reports that the online tables of Bailey pairs give I(3) with exactly this α and β and derive it from Bailey's ₆ψ₆ summation (a = Q, d = Q^{3/2}, e → ∞). I have not read them. They are no longer an input.
+5. **The third column** of the matrix of k = 3 still rests on Rogers' identities of modulus 14 (classical, from memory; v131 §3 Remark 2). The same method should prove them here (the sums are Σ Q^{n²+cn}/((Q; Q²)_{n+ε}(Q)_n)); this was not done.
 
 ---

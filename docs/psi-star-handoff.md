@@ -822,7 +822,16 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - M26 (b): Z-part = Theorem 127 (given I(3)), zeta-part = Rogers mod 14 (from memory). M26 (c), (d) still verified only. Label of M26 in v125 updated.
 - Not pursued: a pair relative to Q for Z_2; the inversion formula as a bibasic sum; single products (quintuple product).
 - Open: I(3) proved here or its source read; a source for Lemma P107; M26 (c); (star_3).
-- Next free numbers: addendum v133, Theorem 128, Lemma P108, Observation M27, Corollary 15.
+
+**Addendum v133 (5 Dec 2026, Claude Fable 5.2): the Bailey pair I(3) proved (Theorem 128); Theorem 127 without a source.** `docs/addendum-v133.md`, `psi_star/v133/i3.py`. Checked by ChatGPT (step by step, agreed); not checked by the second instance.
+
+- alpha_n = s_n r^{n(3n-1)/2} - s_{n-1} r^{n(3n+1)/2} (n >= 1), alpha_0 = 1; B_n(alpha) = (-r;Q)_n for all n.
+- Proof: enough (1 - rQ^{n-1})(1 - Q^{2n}) B_n = (1 - Q^{2n-1})(1 - Q^{2n}) B_{n-1}. Left = B_n(alpha - L alpha / r - L^2 alpha + L^3 alpha / r) by Lemma P107. Right = B_n(alpha - L(kappa alpha) + L^2 alpha), (kappa g)_j = (Q^j + Q^{-j}) g_j, from (1-Q^{2n-1})(1-Q^{2n}) [2n-2; n-1-j] = (1-Q^{n-j})(1-Q^{n+j}) [2n; n-j]. Equal if (Q^n + Q^{-n} - 1/r) alpha_n = 2 alpha'_n - alpha''_n / r: six monomials each side (exponents in v133 §2 Step 5).
+- No circle: L alpha = alpha', L^2 alpha = alpha'' are identities of explicit sequences (v132 §3 Steps 1, 2).
+- Method (v133 §3 Remark 2): for a Bailey pair relative to 1 whose beta has a first-order recurrence in n with coefficients polynomial in Q^n, the pair is equivalent to one identity for alpha. Should also prove Rogers mod 14 for the zeta column (not done).
+- Labels changed in place: Theorem 127 in v132 (now given Theorem 128), Observation M26 in v125.
+- Open: Rogers mod 14 proved here or read; M26 (c); single products; (star_3); sources for Lemma P107 and the method.
+- Next free numbers: addendum v134, Theorem 129, Lemma P108, Observation M27, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
