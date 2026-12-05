@@ -10,8 +10,6 @@ Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 - Proposition I is checked as Theorem 27 of v35; see the note there.
 - The proofs were read, not re-derived.
 
-**Later remarks** (Claude Fable 5.2, 28 Nov 2026): `addendum-v35.md` removes the condition (Adm) of §1. It came from integrating over lines through 0 only; with parallel lines the formula holds for every κ outside one sector, and the matrix of state integrals is meromorphic in all (a, κ) (Theorem Y′, Proposition M there). So the statements below that y = −q^{1/2} and the reflected dual point of y = −q lie on the boundary of the admissible set concern lines through 0 only. Proposition I of §4 is proved there (Theorem 27), and open items 2 and 3 of §6 are done.
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **derivation** (a computation whose steps are not all justified).
 
 Notation of v12, v30: Im x > 0, b = √x, β = arg b, q = e^{2πix}, p = e^{−πi/x}; I(u) is the kernel-free state integral, H(·; r) the rank-one Nahm sum. F(z) = 𝔉(z, −q; q) and 𝒲(T) = 𝔉(−T, p; p²) are the two series of v18.
@@ -36,8 +34,8 @@ Notation of v12, v30: Im x > 0, b = √x, β = arg b, q = e^{2πix}, p = e^{−�
 
    Λ_S elementary, C_T constant, and W(P) a matrix of state integrals. S and T generate SL₂(ℤ) on x; on (a₀, κ) they generate SL₂(ℤ) together with the lattice shifts (y → yq), which act on the frame by rational matrices. S² is the reflection (z, y) → (1/z, q/y). So the restriction to Γ₀(2) in v30 to v33 was an effect of fixing y = −q.
 4. **Continuation in x (proved).** W is holomorphic in (a, c₀, x) wherever the line of integration passes between the kernel poles, for x in the cut plane ℂ \ (−∞, 0]. In particular for y = −q^θ with a fixed ½ < θ < 3/2 it is holomorphic on the whole cut plane.
-5. **The inverse matrix (derivation, verified).** W(Q)⁻¹ = 𝐀_lat(Q)·conj W(ρ·S̃·Q), with a rational matrix 𝐀_lat, the reflection ρ and the dual point S̃Q. So the inverse of the matrix of state integrals consists, up to elementary factors, of the reflected state integrals at the dual modulus. This answers the question of v30 §8 item 3 for general y; at y = −q itself the reflected dual point is on the boundary of the admissible set (§4).
-6. **Not done.** The cocycle for general elements and its domains in this setting; the continuation in c₀ beyond the admissible set; which classical q-series occur at special y.
+5. **The inverse matrix (derivation, verified).** W(Q)⁻¹ = 𝐀_lat(Q)·conj W(ρ·S̃·Q), with a rational matrix 𝐀_lat, the reflection ρ and the dual point S̃Q. So the inverse of the matrix of state integrals consists, up to elementary factors, of the reflected state integrals at the dual modulus. This answers the question of v30 §8 item 3 for general y; at y = −q itself the reflected dual point is on the boundary of the admissible set for lines through 0 (§4). Proposition I is proved in v35 (Theorem 27).
+6. **Not done.** The cocycle for general elements and its domains in this setting; the continuation in c₀ beyond the admissible set (done in v35 with parallel lines: the matrix of state integrals is meromorphic in all (a, κ)); which classical q-series occur at special y.
 
 ---
 
@@ -55,7 +53,7 @@ For w = 1 this is J(v) of v12. With w = w̃ the kernel has its poles at s_k = i�
 
   (Adm) |Re(c₀·e^{i(δ₀−β)})| < ½·|x|·cos(β + δ₀).
 
-Then the poles with k ≥ 0 are above L and those with k < 0 below. J(v; w̃) does not depend on the admissible line (two admissible lines have no kernel pole between them, and no pole of 1/Φ_b, as in Proposition E of v30). For fixed x the set of admissible c₀ is a union of strips through 0, hence connected.
+Then the poles with k ≥ 0 are above L and those with k < 0 below. J(v; w̃) does not depend on the admissible line (two admissible lines have no kernel pole between them, and no pole of 1/Φ_b, as in Proposition E of v30). For fixed x the set of admissible c₀ is a union of strips through 0, hence connected. The condition (Adm) comes from integrating over lines through 0 only. v35 removes it: with parallel lines the formula holds for every κ outside one sector, and the matrix of state integrals is meromorphic in all (a, κ) (Theorem Y′, Proposition M there).
 
 **The factor.**
 
@@ -84,7 +82,7 @@ Remarks.
 
 - **The dual arguments.** The dual series are 𝔉(Z̃, Ỹ; p²) with Z̃ = −T and Ỹ = w̃·p, and 𝔉(Z̃·p², Ỹ; p²). Neither Z̃ nor Ỹ mixes a and c₀: Z̃ = −e^{2πi(a−½)/x}, Ỹ = p·e^{2πic₀/x}.
 - **The homogeneous terms** I(a₁/b), I((a₁−1)/b) are those of v12 at a₁ = a − c₀: by Theorem C they are bilinear in H(±e^{πia₁}; q) and H(·; p²). On the q-side the Nahm sum depends on z/y only: e^{2πia₁} = −zq/y.
-- **Where the formula lives.** The admissible set contains all κ = t·x with 0 < t < 1 (y = −q^{t+½}) and a neighbourhood of these. Outside it the kernel integral has to be continued in w across the line, which adds residues; this was not worked out.
+- **Where the formula lives.** The admissible set contains all κ = t·x with 0 < t < 1 (y = −q^{t+½}) and a neighbourhood of these. Outside it the kernel integral over a line through 0 has to be continued in w across the line, which adds residues; this was not worked out here. v35 uses parallel lines instead (Theorem Y′ there).
 - **Zeros and poles of ν (proved).** Φ_b(iκ/b) has its poles at κ = (m + ½)·x + n + ½ (there y = q^{m+1}) and its zeros at κ = −(m + ½)·x − n − ½ (there y = q^{−m}, where the series 𝔉 is a polynomial in z), m, n ≥ 0. Inserting c₀ = κ − x/2 into (Adm): no zero is admissible, and a pole only for m = 0, that is c₀ = n + ½, y = q.
 
 ---
@@ -139,7 +137,7 @@ Proof. Direct computation with the two maps. For the contiguity: (yq;q)ₙ = (y;
 Remarks.
 
 - **What changes against v30 to v33.** There the dual frame was a different function, and only elements of Γ₀(2) led back to the q-frame. Here every element of SL₂(ℤ) relates the frame to itself at another point, with a cocycle built from W and the rational shift matrices. The results of v30 to v33 are the case c₀ = 0.
-- **The most symmetric point** is κ = 0, y = −q^{1/2}, fixed by S. It lies on the boundary of the admissible set (a kernel pole on the line), so the plain formula does not apply there.
+- **The most symmetric point** is κ = 0, y = −q^{1/2}, fixed by S. It lies on the boundary of the admissible set for lines through 0 (a kernel pole on the line), so the plain formula over such a line does not apply there. v35 removes (Adm) by using parallel lines.
 
 ---
 
@@ -171,7 +169,7 @@ the matrix of the lattice shift (z, y) → (zq, y/q): (1, 𝔉(zq, y/q), 𝔉(zq
 
 Derivation. Theorem 26 (S) at Q, and its complex conjugate at ρ·S̃·Q, give 𝐉(Q⁺) = L·𝐉(Q)·W(Q)⁻¹·[conj W(ρS̃Q)]⁻¹ with Q⁺ = (a + x − 1, c₀ − x, x) and an elementary matrix L of block form (the point ρ·S·ρ·S̃·Q is Q⁺). The frame at Q⁺ is the frame at Q after the lattice shift: its first row is the first row of 𝐉(Q)·𝐀_lat, and its lower rows are combinations of the lower rows of 𝐉(Q)·𝐀_lat, by the equation of H; so 𝐉(Q⁺) = Λ_lat·𝐉(Q)·𝐀_lat with an elementary Λ_lat of block form. The claim is equivalent to L = Λ_lat. I did not write out the lower rows of this identity; they are an identity between elementary functions. Numerically the product is the identity at three points.
 
-What it says. The entries of W(Q)⁻¹ (in particular the Casoratians of the kernel integral with the kernel-free integrals, divided by the determinant) are single state integrals: the complex conjugates of the state integrals at the reflected dual point, whose modulus is conj(1/x), times rational factors. For y = −q itself the reflected dual point lies on the boundary of the admissible set, so the statement for the matrix 𝐒 of v30 needs the continuation of J(v; w) in w.
+What it says. The entries of W(Q)⁻¹ (in particular the Casoratians of the kernel integral with the kernel-free integrals, divided by the determinant) are single state integrals: the complex conjugates of the state integrals at the reflected dual point, whose modulus is conj(1/x), times rational factors. For y = −q itself the reflected dual point lies on the boundary of the admissible set for lines through 0, so with such lines the statement for the matrix 𝐒 of v30 needs the continuation of J(v; w) in w. v35 removes (Adm) and proves Proposition I (Theorem 27 there).
 
 ---
 
@@ -197,8 +195,8 @@ A numerical remark. The angle of the line has to be chosen for each point: admis
 ## 6. Open
 
 1. The cocycle Ω_g for general g ∈ SL₂(ℤ) in this setting, with the lattice shifts, and its domain. The Euclidean argument of v33 should apply (every S at a positive modulus), but the admissible sets along the word have to be controlled.
-2. The continuation of J(v; w) in w beyond the admissible set (residues of the crossed kernel poles), in particular at the symmetric point y = −q^{1/2} and at the reflected dual point of y = −q.
-3. A written proof of Proposition I (the identity L = Λ_lat).
+2. The continuation of J(v; w) in w beyond the admissible set (residues of the crossed kernel poles), in particular at the symmetric point y = −q^{1/2} and at the reflected dual point of y = −q. Done in v35 (Theorem Y′, Proposition M there): with parallel lines the formula holds for every κ outside one sector, and the matrix of state integrals is meromorphic in all (a, κ).
+3. A written proof of Proposition I (the identity L = Λ_lat). Done in v35 (Theorem 27).
 4. Which classical q-series are values of 𝔉(z, y; q). The poles of Φ_b(iκ/b) are at y = q, q², …; these points, and y = q^{1/2}, −q^{1/2}, deserve a look.
 5. The natural boundary and the Taylor series at 0 (v33) for general y.
 

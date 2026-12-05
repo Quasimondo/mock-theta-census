@@ -148,7 +148,7 @@ The integral of v11 is J(1/(2b)). Further
 - Ψ(z) = Σ_{n≥0} q^{n(n+1)/2}·zⁿ·(−q;q)ₙ, Ψ̌(z) = Σ_{n≥0} q^{n²+n}·zⁿ/(−q;q)ₙ, so ψ₁\* = Ψ(−1), ψ₀\* = q·Ψ(−q), f₁\* = Ψ̌(−1), f₀\* = Ψ̌(−1/q);
 - 𝒲(t) = Σ_{k≥0} (−t)ᵏ·p^{k²+k}·(p;p²)ₖ, so W(p) = 𝒲(1), W₃(p) = 𝒲(p²);
 - 𝒢₀(t) = Σ_{k≥0} t^{−k}·p^{2k²+k}/(p;p²)ₖ, 𝒢₁(t) = Σ_{k≥0} t^{−k}·p^{2k²+3k}/(p;p²)ₖ₊₁, so 𝒢₀(1) = F_b(p) − F_a(p), 𝒢₁(1) = F_a(p)/p;
-- D(u) = Σ_{k,n≥0} (−1)^{kn+n}·e^{πiu(bk + n/b)}·q^{k²/4}·p^{n²/2+n} / ((q;q)ₖ·(p²;p²)ₙ);
+- D(u) = Σ_{k,n≥0} (−1)^{kn+n}·e^{πiu(bk + n/b)}·q^{k²/4}·p^{n²/2+n} / ((q;q)ₖ·(p²;p²)ₙ); here, and in Theorem C, the power p^{n²/2} means e^{−πin²/(2x)} (v26 §4);
 - c = 2^{−1/2}·e^{−iπ/4}·q^{−1/24}·q̃^{1/24};
 - P = (−q;q)∞/(b·q^{1/8}·(p;p²)∞) (prefactor of v11), κ as in v10, 𝓑₁…𝓑₄ as in v6.
 
@@ -358,7 +358,7 @@ Proof. Λ(w) + Li₂(−e^{w})/t = ∫ e^{−iwσ}·r₁(πxσ)/(4σ·sinh πσ)
 - |r₁(u)| ≤ C·min(|u|, 1/|u|) for u = πxσ on the line (u stays at distance ≥ 1 from the poles i·π·n, and |Re u| grows like |u|/2);
 - hence the integrand is at most e^{Re w/2}·C·min(|x|, 1/(|x|·|σ|²)), and the integral of the minimum over the line is bounded by a constant. ∎
 
-Numerically the supremum of the left side times e^{−Re w/2} is 0.347 (attained at w = ±iπ), the same for real x and for the neighbouring directions, and independent of |t| (§6).
+Numerically the supremum of the left side times e^{−Re w/2} is 0.347 (attained at w = ±iπ), the same for real x and for the neighbouring directions, and independent of |t| (§6). This holds near real x only (v26 §4).
 
 ---
 
@@ -404,7 +404,7 @@ Proof. (i) For Re w ≤ 0 this is Lemma F of v16. For Re w ≥ 0 the inversion r
 
 Then ∫_Γ E dw = (2πt/(−V″(w\*)))^{1/2}·e^{V(w\*)/t}·(1 + O(|t|)), the square root being the one whose quotient by d has positive real part; the O is uniform.
 
-Proof. Outside |w − w\*| ≤ |t|^{1/3} the integrand is O(e^{−c′|t|^{−1/3}}) times e^{cos ε·H_τ(w\*)/|t|}, by (L1), (L2). Inside, with w = w\* + s·d: V = V\* + V″s²d²/2 + V‴s³d³/6 + O(s⁴); (L1) gives Re(−V″d²/t) ≥ c/|t|; expand exp((V‴s³d³/6 + O(s⁴))/t) = 1 + V‴s³d³/(6t) + O(s⁴/|t| + s⁶/|t|²); the odd term integrates to 0 and the Gaussian moments of the rest are O(|t|). ∎
+Proof. Outside |w − w\*| ≤ |t|^{1/3} the integrand is O(e^{−c′|t|^{−1/3}}) times e^{cos ε·H_τ(w\*)/|t|}, by (L1), (L2). Inside, with w = w\* + s·d: V = V\* + V″s²d²/2 + V‴s³d³/6 + O(s⁴); (L1) gives Re(−V″d²/t) ≥ c/|t|; expand exp((V‴s³d³/6 + O(s⁴))/t) = 1 + V‴s³d³/(6t) + O(s⁴/|t| + s⁶/|t|²); the odd term integrates to 0 and the Gaussian moments of the rest are O(|t|). ∎ (v26 §2: the lemma holds for |t| ≤ t₁.)
 
 ---
 
@@ -587,7 +587,7 @@ Proof. The structure is that of v14 §2 and v15 §2.2. Only the two inputs about
 
 **Corollary.** P·J is analytic in t on −210° < θ < 10°, and for every K the bound |P·J − Σ_{k<K} aₖtᵏ| ≤ C_K·|t|ᴷ holds uniformly on the closed sector −210° ≤ θ ≤ 10°, |t| ≤ t₀.
 
-Proof. Theorem 2 of v15 with ε = 60° covers |θ + 90°| ≥ 60°, Theorem 3 the rest. Analyticity: the integrand is analytic in b by Lemma Φ, the contour angle is fixed, and the bound |H| ≤ C·e^{−κ|s|} is locally uniform. ∎
+Proof. Theorem 2 of v15 with ε = 60° covers |θ + 90°| ≥ 60°, Theorem 3 the rest. Analyticity: the integrand is analytic in b by Lemma Φ, the contour angle is fixed, and the bound |H| ≤ C·e^{−κ|s|} is locally uniform. ∎ (v26 §1 writes this proof of analyticity out in the variable y.)
 
 In terms of x the sector is −120° ≤ arg x ≤ 100°. For real x > 0 this is a statement about |q| = 1, where neither ψ₁\* nor f₁\* exists.
 
@@ -787,7 +787,7 @@ with principal roots. For Im x > 0 this is item 1 of the summary, by Theorem C o
 
   I(a/b) = (1/(2πb))·(2πt·(1 + W)/(1 + 2W))^{1/2}·e^{V(w₁)/t}·(1 + O(t)),  −Im V(w₁) = −Vol(z) < 0,
 
-with the principal root. For a = ½ one can take ε = 60°.
+with the principal root. For a = ½ one can take ε = 60°. By v26 §3 one can take ε(a) = 60° for every a.
 
 ---
 
@@ -799,7 +799,7 @@ a′ = a ∈ (0, 1). Write η₁ = Im w₁ = arg W ∈ (−π, 0), r₁ = Re w�
 - **Contour.** The horizontal line w = r + iη₁. It lies in the strip, at distance π − |η₁| from its edges.
 - **Height at τ = 0.** d/dr Im V(r + iη₁) = Im V′ = −η₁ − 2πa − arg(1 + e^{r+iη₁}) = arg(1 + W) − arg(1 + e^{r−r₁}·W). For Im W < 0 the argument of 1 + λW decreases strictly from 0 to arg W as λ runs from 0 to ∞. So the derivative is negative for r < r₁, positive for r > r₁, has a simple zero at r₁, and tends to arg(1 + W) < 0 and to arg(1 + W) − arg W > 0 at the two ends. Hence Im V − Im V(w₁) ≥ c·min((r − r₁)², |r − r₁|): (L1) for τ = 0.
 - **τ > 0.** Re V(r + iη₁) is smooth, has zero derivative at r₁ (critical point) and tends to −∞ quadratically at both ends, so Re V − Re V(w₁) ≤ M·min((r − r₁)², |r − r₁|) for some M. (L1) follows for τ ≤ c/(2M). For a = ½ (W = e^{−2πi/3}): d/dr Re V = −r − ½·ln(1 − e^{r} + e^{2r}), positive for r < 0 and negative for r > 0, so M = 0 and (L1) holds for every τ ≥ 0.
-- **(L2).** Lemma B (i) on the line and (ii) near w₁; e^{Q/t} is exact. For I(b + 1/(2b)) the integrand has the extra factor e^{w}, which is W at the saddle and at most e^{|w|} elsewhere.
+- **(L2).** Lemma B (i) on the line and (ii) near w₁; e^{Q/t} is exact. For I(b + 1/(2b)) the integrand has the extra factor e^{w}, which is W at the saddle and at most e^{|w|} elsewhere. The integrals with the factor e^{w} on the descent contours at real x are treated in v26 §2.
 - **Moving the contour** from L of v12 (through 0, slope −δ) to the line: the zeros of Φ_b lie at w = t(k + ½) − iπ(2l + 1), k, l ≥ 0, below L and below the line Im w = −π; the region between L and the horizontal line contains none of them, and the integrand tends to 0 at infinity there (for Im x > 0 by the Gaussian factor, v12 §2; for real x by Lemma B and its mirror image: on the left the size is e^{r(η + 2πa)/|t|} with η ≥ η₁ > −2πa, on the right e^{r(2η + 2πa)/|t|} with η ≤ η₁ < −πa).
 - **Result.** Lemma L with d = 1 and V″(w₁) = −(1 + 2W)/(1 + W). For a = ½: (1 + W)/(1 + 2W) = e^{iπ/6}/√3 and V(w₁) = −5π²/12 + i·Cl₂. ∎
 
@@ -809,7 +809,7 @@ The two valley conditions used above, −2πa < η₁ < −πa, are automatic: t
 
 ### [v19 §5] The growing integrals at z = −1 (proof of the second half of Theorem 6)
 
-a′ = −½: V(w) = −w²/2 + iπw + Li₂(−e^{w}), saddle w₀ = 2πi/3 (W = e^{2πi/3}), V(w₀) = −5π²/12 − i·Cl₂, H_τ(w₀) = Cl₂ − τ·5π²/12 ≥ Cl₂ − π²/12 > 0.19 for τ ≤ 0.2 (Cl₂ = 1.01494, π²/12 = 0.82247; a bound from four terms of the series of Cl₂ is in v124).
+a′ = −½: V(w) = −w²/2 + iπw + Li₂(−e^{w}), saddle w₀ = 2πi/3 (W = e^{2πi/3}), V(w₀) = −5π²/12 − i·Cl₂, H_τ(w₀) = Cl₂ − τ·5π²/12 ≥ Cl₂ − π²/12 > 0.19 for τ ≤ 0.2 (Cl₂ = 1.01494, π²/12 = 0.82247; a bound from four terms of the series of Cl₂ is in v124; this reason was added on 4 Dec 2026 after an audit by another model).
 
 **Contour Γ** = Γ₁ ∪ Γ₂ ∪ Γ₃:
 
@@ -821,7 +821,7 @@ a′ = −½: V(w) = −w²/2 + iπw + Li₂(−e^{w}), saddle w₀ = 2πi/3 (W 
 
 - Γ₃: Li₂(−e^{r}) is real and ≤ −π²/12, so Im V = π·r and Re V ≤ −π²/12 − r²/2. Hence H_τ ≤ −π·r.
 - Γ₂: Im V(iη) = −Cl₂(π − η) and Re V(iη) = ¾η² − πη − π²/12 (Re Li₂ on the unit circle is a quadratic). So H_τ(iη) = g(η) := Cl₂(π − η) + τ·(¾η² − πη − π²/12), and g′(η) = f(η) − τ·(π − 3η/2) with f(η) = ln(2cos(η/2)). f is concave with f(0) = ln 2, f(2π/3) = 0, f′(2π/3) = −√3/2. A concave function lies above its chord and below its tangent: f(η) ≥ (ln 2/π)·(π − 3η/2) on [0, 2π/3] and f(η) ≤ −(1/√3)·(3η/2 − π) on [2π/3, π). So for τ ≤ 0.2 < ln 2/π = 0.2206: g′ ≥ 0.0206·(π − 3η/2) below 2π/3 and g′ ≤ −0.377·(3η/2 − π) above, hence g(η) − g(2π/3) ≤ −0.015·(η − 2π/3)².
-- Γ₁: Im Q = ρ²·sin(π/6)·cos(π/6) = 0.433·ρ² and Re Q = −π²/2 − ρ²/4. Further −e^{w} = e^{−ρcos(π/6)}·e^{iρ/2} has modulus < 1 and, for ρ ≤ 2π, argument in [0, π], where Im Li₂ ≥ 0 (for 0 < r < 1 the function θ ↦ Im Li₂(re^{iθ}) vanishes at 0 and π and has the derivative −log|1 − re^{iθ}|, which is positive up to θ = arccos(r/2) and negative after); for ρ ≥ 2π, |Li₂(−e^{w})| ≤ (π²/6)·e^{−2π·cos(π/6)} < 0.01. And |Re Li₂| ≤ π²/6. So Im V ≥ 0.433·ρ² − 0.01, Re V ≤ −π²/3, and H_τ ≤ 0.01 − 0.433·ρ².
+- Γ₁: Im Q = ρ²·sin(π/6)·cos(π/6) = 0.433·ρ² and Re Q = −π²/2 − ρ²/4. Further −e^{w} = e^{−ρcos(π/6)}·e^{iρ/2} has modulus < 1 and, for ρ ≤ 2π, argument in [0, π], where Im Li₂ ≥ 0 (for 0 < r < 1 the function θ ↦ Im Li₂(re^{iθ}) vanishes at 0 and π and has the derivative −log|1 − re^{iθ}|, which is positive up to θ = arccos(r/2) and negative after; this reason was added on 4 Dec 2026, see v124); for ρ ≥ 2π, |Li₂(−e^{w})| ≤ (π²/6)·e^{−2π·cos(π/6)} < 0.01. And |Re Li₂| ≤ π²/6. So Im V ≥ 0.433·ρ² − 0.01, Re V ≤ −π²/3, and H_τ ≤ 0.01 − 0.433·ρ².
 
 Together with H_τ(w₀) ≥ 0.19 this is (L1) on all of Γ for 0 ≤ τ ≤ 0.2, that is 0 ≤ arg x ≤ 11.3°.
 
@@ -936,13 +936,13 @@ Proof. Let q = ρq₀, δ = 1 − ρ, X·δ ≤ 1. It suffices to show Σ_{n≥M
 Proof. W(p) − 1 = Σ_{j≥1} (−1)ʲ p^{j²+j} (p;p²)ⱼ. Let δ = 1 − |p|, K = 3/2. |1 − pᵏ| ≤ k·Kδ and |1 − pᵏ| ≤ 1 + |p|ᵏ. Let j₁ = ⌊1/(2Kδ)⌋.
 
 - j ≤ j₁: |(p;p²)ⱼ| ≤ (2j − 1)!!·(Kδ)ʲ ≤ min(Kδ, √2·e^{−j}) (each factor (2i + 1)Kδ ≤ 1, and (2j − 1)!! ≤ √2·(2j/e)ʲ). The sum over these j tends to 0.
-- j > j₁: |(p;p²)ⱼ| ≤ √2·e^{−j₁}·Π_{i≥j₁} (1 + |p|^{2i+1}) ≤ √2·e^{−j₁}·exp(|p|^{2j₁+1}/(1 − |p|²)) ≤ C·exp(−(1/δ)·[1/(2K) − e^{−1/K + 2δ}/(2 − δ)]). For K = 3/2 the bracket tends to 1/3 − 0.257 = 0.077 > 0. With Σ_j |p|^{j²} = O(δ^{−1/2}) this part tends to 0.
+- j > j₁: |(p;p²)ⱼ| ≤ √2·e^{−j₁}·Π_{i≥j₁} (1 + |p|^{2i+1}) ≤ √2·e^{−j₁}·exp(|p|^{2j₁+1}/(1 − |p|²)) ≤ C·exp(−(1/δ)·[1/(2K) − e^{−1/K + 2δ}/(2 − δ)]). For K = 3/2 the bracket tends to 1/3 − 0.257 = 0.077 > 0 (v26 §4 returns to this bracket). With Σ_j |p|^{j²} = O(δ^{−1/2}) this part tends to 0.
 
 W₃ has the extra factors p^{2j} of modulus < 1. ∎
 
 **Lemma R3 (continuity at real x).** Let 0 < x₀ ≤ ¼. The integrals I(u), J(u) of v12 over L = e^{−10°·i}·ℝ, with Faddeev's Φ_b, for u ∈ {±1/(2b), b ± 1/(2b)}, are continuous in x on {Im x ≥ 0} near x₀.
 
-Proof. Φ_b(y) is analytic in (b, y) off its poles and zeros, and the zeros stay below L. By Lemmas F and D of v16 and the inversion relation, on L one has |1/Φ_b| ≤ C on the left half and |1/Φ_b| ≤ C·|e^{−w²/(2t)}| on the right half, with C uniform near x₀ (|t| is bounded away from 0 there, so the terms Li₂/t are bounded). The Gaussian factor e^{−w²/(2t)} of the integrand has modulus exp(−ρ²·sin 20°/(2|t|)) on L, and the remaining factors are e^{O(ρ)}. Dominated convergence. (For X = 4 the point x₀ = ¼ is on the edge of the range |x| ≤ ¼ of v16; the condition actually used there is Im(i/x) ≥ 2, which holds in a neighbourhood of ¼.) ∎
+Proof. Φ_b(y) is analytic in (b, y) off its poles and zeros, and the zeros stay below L. By Lemmas F and D of v16 and the inversion relation, on L one has |1/Φ_b| ≤ C on the left half and |1/Φ_b| ≤ C·|e^{−w²/(2t)}| on the right half, with C uniform near x₀ (|t| is bounded away from 0 there, so the terms Li₂/t are bounded). The Gaussian factor e^{−w²/(2t)} of the integrand has modulus exp(−ρ²·sin 20°/(2|t|)) on L, and the remaining factors are e^{O(ρ)}. Dominated convergence. (For X = 4 the point x₀ = ¼ is on the edge of the range |x| ≤ ¼ of v16; the condition actually used there is Im(i/x) ≥ 2, which holds in a neighbourhood of ¼.) ∎ v25 gives Lemma R3 for x₀ ≤ 1.
 
 **The path.** For x = 1/X + iε, ε → 0⁺: q = q₀·e^{−2πε} is radial, and p = e^{−πi/x} has |p| = exp(−πεX²/(1 + ε²X²)) and arg p = πε²X³/(1 + ε²X²) (mod 2π; X even). So p → 1 and |1 − p|/(1 − |p|) → 1: Lemma R2 applies.
 
@@ -950,7 +950,7 @@ Proof. Φ_b(y) is analytic in (b, y) off its poles and zeros, and the zeros stay
 
 ### [v20 §2] Theorem 9
 
-**Theorem 9.** For even X ≥ 4 the two identities of the summary hold.
+**Theorem 9.** For even X ≥ 4 the two identities of the summary hold. (v25 gives Theorem 9 for X ≥ 2.)
 
 Proof. For Im x > 0, v12 gives (with (κ/2)·𝓑₂ = P·I(1/(2b)), (κ/2)·𝓑₄ = P·I(−1/(2b)), −i·q^{1/4}·(κ/2)·𝓑₁ = q^{1/2}·P·I(b + 1/(2b)), i·q^{1/4}·(κ/2)·𝓑₃ = q^{1/2}·P·I(b − 1/(2b)), from Theorem C there)
 

@@ -10,8 +10,6 @@ Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 - The matrix identity D₁·𝒮·D·𝒮·D₁ = e^{−πi/4}·𝒮 holds numerically to 10⁻²¹.
 - The comparison with a printed law (open item 1) is still open. We do not have Zwegers' thesis §4.4 or the Gordon–McIntosh survey.
 
-**Later remarks** (Claude Fable 5.2, 29 Nov 2026): `addendum-v38.md` continues the law below the real axis: there it has exactly one solution, and this solution is a pair of false theta functions (verified); the S-matrix 𝒮 is minus the level-60 sine matrix on two 8-term combinations.
-
 Labels: **proved, given …** (the argument is complete once the named earlier results are granted), **verified** (numerics), **exact** (computer algebra).
 
 Notation. Im τ > 0, r = e^{πiτ}, r̃ = e^{−πi/τ}; powers r^α = e^{πiατ}, r̃^α = e^{−πiα/τ}. φ₀(r) = Σ r^{n²}(−r;r²)ₙ, φ₁(r) = Σ r^{(n+1)²}(−r;r²)ₙ. s₁ = sin(π/5), s₂ = sin(2π/5),
@@ -116,6 +114,8 @@ At τ = i: N = (0.07827368345, −0.275534873646), real.
 2. A direct evaluation of the kernel integrals as Mordell integrals (from the integral itself). Here, as in v24, the equality comes from two expressions for the same series.
 3. The same for the sign twists (z = −1/r, −r), where the state integrals are no longer pure powers.
 4. Unchanged: the cocycle of a general element of SL₂(ℤ) with two Jacobi variables (v35 §6).
+
+Continued in v38 (added 29 Nov 2026): v38 continues the law of Theorem 28 below the real axis. There it has exactly one solution, and this solution is a pair of false theta functions (verified). The S-matrix 𝒮 is minus the level-60 sine matrix on two 8-term combinations.
 
 ---
 

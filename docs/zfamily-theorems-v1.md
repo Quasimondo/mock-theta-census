@@ -439,7 +439,7 @@ with principal roots. For Im x > 0 this is item 1 of the summary, by Theorem C o
 
   I(a/b) = (1/(2πb))·(2πt·(1 + W)/(1 + 2W))^{1/2}·e^{V(w₁)/t}·(1 + O(t)),  −Im V(w₁) = −Vol(z) < 0,
 
-with the principal root. For a = ½ one can take ε = 60°.
+with the principal root. For a = ½ one can take ε = 60°. By v26 §3 one can take ε(a) = 60° for every a.
 
 ---
 
@@ -451,7 +451,7 @@ a′ = a ∈ (0, 1). Write η₁ = Im w₁ = arg W ∈ (−π, 0), r₁ = Re w�
 - **Contour.** The horizontal line w = r + iη₁. It lies in the strip, at distance π − |η₁| from its edges.
 - **Height at τ = 0.** d/dr Im V(r + iη₁) = Im V′ = −η₁ − 2πa − arg(1 + e^{r+iη₁}) = arg(1 + W) − arg(1 + e^{r−r₁}·W). For Im W < 0 the argument of 1 + λW decreases strictly from 0 to arg W as λ runs from 0 to ∞. So the derivative is negative for r < r₁, positive for r > r₁, has a simple zero at r₁, and tends to arg(1 + W) < 0 and to arg(1 + W) − arg W > 0 at the two ends. Hence Im V − Im V(w₁) ≥ c·min((r − r₁)², |r − r₁|): (L1) for τ = 0.
 - **τ > 0.** Re V(r + iη₁) is smooth, has zero derivative at r₁ (critical point) and tends to −∞ quadratically at both ends, so Re V − Re V(w₁) ≤ M·min((r − r₁)², |r − r₁|) for some M. (L1) follows for τ ≤ c/(2M). For a = ½ (W = e^{−2πi/3}): d/dr Re V = −r − ½·ln(1 − e^{r} + e^{2r}), positive for r < 0 and negative for r > 0, so M = 0 and (L1) holds for every τ ≥ 0.
-- **(L2).** Lemma B (i) on the line and (ii) near w₁; e^{Q/t} is exact. For I(b + 1/(2b)) the integrand has the extra factor e^{w}, which is W at the saddle and at most e^{|w|} elsewhere.
+- **(L2).** Lemma B (i) on the line and (ii) near w₁; e^{Q/t} is exact. For I(b + 1/(2b)) the integrand has the extra factor e^{w}, which is W at the saddle and at most e^{|w|} elsewhere. The integrals with the factor e^{w} on the descent contours at real x are treated in v26 §2.
 - **Moving the contour** from L of v12 (through 0, slope −δ) to the line: the zeros of Φ_b lie at w = t(k + ½) − iπ(2l + 1), k, l ≥ 0, below L and below the line Im w = −π; the region between L and the horizontal line contains none of them, and the integrand tends to 0 at infinity there (for Im x > 0 by the Gaussian factor, v12 §2; for real x by Lemma B and its mirror image: on the left the size is e^{r(η + 2πa)/|t|} with η ≥ η₁ > −2πa, on the right e^{r(2η + 2πa)/|t|} with η ≤ η₁ < −πa).
 - **Result.** Lemma L with d = 1 and V″(w₁) = −(1 + 2W)/(1 + W). For a = ½: (1 + W)/(1 + 2W) = e^{iπ/6}/√3 and V(w₁) = −5π²/12 + i·Cl₂. ∎
 
@@ -541,6 +541,8 @@ The constants are locally uniform in a. They degenerate as a → 0 or 1, where V
 
 **Result.** Lemma L of v19 on C₄ with d = −i. ∎
 
+The margins and constants on the contour C are measured in v27 §5.
+
 ---
 
 ### [v22 §3] Small arg x (proof of (b))
@@ -595,7 +597,7 @@ Proof.
 
 Remarks.
 
-- The bound holds for every real x in the range, not only asymptotically. For a = ½ it is 0.3536, and the true value tends to 1/3.
+- The bound holds for every real x in the range, not only asymptotically. For a = ½ it is 0.3536, and the true value tends to 1/3. By v27 §3 the turn of the contour is pointwise in x, and the lemma holds for x ≤ 1.
 - Off the real axis the argument does not apply as it stands (|Φ_b| ≠ 1 on the real line for complex b); there the bound for a = ½ is the one of v15/v16.
 
 *From `docs/addendum-v27.md`, §3; text unchanged.*
@@ -630,7 +632,7 @@ Proof. For x = 1/X + iε the strip form of Theorem Z (v18 §1) holds: F(z) = i·
 - *Dual series.* p → 1 in a Stolz angle (v20 §1), and |T| = |p|^{1−2a}. The terms of 𝒲(T) are (−T)ᵏp^{k²+k}(p;p²)ₖ with |Tᵏp^{k²+k}| = |p|^{k² + (2−2a)k} ≤ |p|^{k²}, and those of 𝒲(p²T) have |p|^{k² + (4−2a)k}. The proof of Lemma R2 of v20 uses only |p|^{j²} and the bounds for (p;p²)ⱼ, so 𝒲(T) → 1 and 𝒲(p²T) → 1. Further p·T → e^{2πiaX} = z^X.
 - *Integrals.* Lemma R3 of v20: the proof covers every u; the kernel e^{2πas}/(1 + e^{2πs}) is bounded on L for 0 ≤ a ≤ 1. ∎
 
-For a = ½ this is Theorem 9 of v20.
+For a = ½ this is Theorem 9 of v20. v25 gives Theorem 14 at X = 2.
 
 **What follows, and what does not.** By Theorem 13 (a), −i·P·e^{−πia}·I((a−1)/b) is the saddle-point expression of v18 §2.2 up to 1 + O(1/X), of size X^{1/2}·e^{Vol(z)·X/2π}; by Theorem 7 of v19 the term with I(a/b) is of size X^{1/2}·e^{−Vol(z)·X/2π}. So
 
@@ -656,7 +658,7 @@ Proof. Theorem 14 of v22: F(z; q₀) = i·P·e^{−πia}·[J(a/b) − I((a−1)/
 - |i·P·e^{−πia}·J(a/b)| ≤ 1/(2√2·sin πa) by Lemma J.
 - |P·I(a/b)| = O(X^{1/2}·e^{−Vol(z)·X/2π}) by Theorem 7 of v19 at real x (its saddle value has Im V = +Vol(z)), and |z^X| = 1. ∎
 
-So for every z on the unit circle other than 1, the finite sums F(z; e^{2πi/X}) at even X grow at the rate of an ideal tetrahedron's volume, with the shape W determined by z·W·(1 + W) = 1; the constant and the phase are those verified in v18 §2.2. The constants in the O-terms depend on a and degenerate as z → 1, where Vol(z) → 0 and the bound for E blows up.
+So for every z on the unit circle other than 1, the finite sums F(z; e^{2πi/X}) at even X grow at the rate of an ideal tetrahedron's volume, with the shape W determined by z·W·(1 + W) = 1; the constant and the phase are those verified in v18 §2.2. The constants in the O-terms depend on a and degenerate as z → 1, where Vol(z) → 0 and the bound for E blows up. v27 §1 writes Theorem 15 out with its error in κ = X·Vol/2π; it is not uniform near z = 1.
 
 **For z = −1.** Lemma J at a = ½ replaces the reference to v16 (Theorem 3) in the proofs of Theorem 10 (v20) and Theorem 12 (v21). The chain for those two theorems is then: v12 (formula), v16 Lemmas Φ, F, D and v19 (state integrals at real x), v20/v21 (radial limits), and Lemma J; the descent inequality of v15 and the uniform bound for the kernel integrand are needed only for Borel summability (v17) and the law inside the disk (v19 Theorem 8).
 
@@ -827,7 +829,7 @@ Remarks.
 - **Read in the other direction:** given Theorem 16 and (R1)–(R4), Theorem 17 is equivalent to the law of χ₀, χ₁. A proof of Theorem 17 from the integral itself would prove the fifth-order laws from the formula of the family. I do not have one. In variables in which both kernels have their poles at multiples of i, the Gaussian of the Mordell integral is e^{−3πiv²/(10x)} and that of J is e^{−πixs²}; so the two integrals are related by something like a Fourier transform, in which 1/Φ_b has to supply the factor 5.
 - **The trivial sector along the family.** P·J(a/b) is: at a = ½ the Borel sum of the perturbative series of ψ₁\* (v17); for 0 < a < 1 bounded on the unit circle by 1/(2√2·sin πa) (v23); at a = 1 a Mordell integral, and at a = 0 a Mordell integral plus a pure power. The kernel e^{2πas}/(1 + e^{2πs}) is the only thing that changes.
 - **Another form of L.** L(r, α) = ∫₀^∞ e^{−3αx²/2}·2cosh(3(r − ½)αx)/(2cosh(αx) − 1) dx (from cosh A + cosh B and cosh 3y = cosh y·(2cosh 2y − 1)); the kernel has its poles at αx = ±πi/3 + 2πin. For M₁ this is (60t/π)^{1/2}·∫₀^∞ e^{−15tx²}·2cosh(3tx)/(2cosh(10tx) − 1) dx. I did not rewrite it in Zwegers' h(z; τ).
-- **On the unit circle** both sides of Theorem 17 are defined (J over L with Faddeev's integral; L(r, 10t) on a turned ray). The identity holds there numerically (§5); its proof needs the continuity of J(1/b), J(b + 1/b) up to real x, which Lemma R3 of v20 gives for other values of u by an argument that applies here too (not written out).
+- **On the unit circle** both sides of Theorem 17 are defined (J over L with Faddeev's integral; L(r, 10t) on a turned ray). The identity holds there numerically (§5); its proof needs the continuity of J(1/b), J(b + 1/b) up to real x, which Lemma R3 of v20 gives for other values of u by an argument that applies here too (not written out here). v27 §5 gives Theorem 17 on the unit circle, for real 0 < x ≤ 1.
 
 ---
 
@@ -839,7 +841,7 @@ Remarks.
 | (S1)–(S6) | Σ qⁿ²/(q⁴;q⁴)ₙ = G(q)/(−q²;q²)∞, Σ q^{n²+2n}/(q⁴;q⁴)ₙ = H(q)/(−q²;q²)∞, Σ q^{m²}/(q)₂ₘ = G(q⁴)/(q;q²)∞, Σ q^{m²+m}/(q)₂ₘ₊₁ = H(−q)/(q;q²)∞, Σ q^{m²+m}/(q)₂ₘ = G(−q)/(q;q²)∞, Σ q^{m²+2m}/(q)₂ₘ₊₁ = H(q⁴)/(q;q²)∞ | Rogers; in Slater's list (numbers not looked up); exact to q³⁰⁰ |
 | (R5) | G(q)H(−q) + G(−q)H(q) = 2/(q²;q⁴)∞² | one of Ramanujan's forty identities; exact to q³⁰⁰ |
 | (R1), (R2) | χ₀(q) = 2F₀(q) − φ₀(−q), q·χ₁(q) = 2q·F₁(q) + φ₁(−q) | Ramanujan, proved by Watson (1937); exact to q³⁰⁰ |
-| (R3), (R4) | ψ₁(q) − f₁(q) = q·χ₁(q²), ψ₀(q) − f₀(q) + 2 = χ₀(q²) | exact to q³⁰⁰; **proved** in `addendum-v30.md` §1, given four relations of Ramanujan's last letter (Watson 1937), which are stated there from memory and confirmed to q³⁰⁰ |
+| (R3), (R4) | ψ₁(q) − f₁(q) = q·χ₁(q²), ψ₀(q) − f₀(q) + 2 = χ₀(q²) | exact to q³⁰⁰; **proved** in `addendum-v30.md` §1, given four relations of Ramanujan's last letter (Watson 1937), which are stated there from memory and confirmed to q³⁰⁰ (entry updated 4 Dec 2026; it had said verified only) |
 | (Q2) | the law of χ₀, χ₁ with L(1/5, 5α), L(2/5, 5α) | Gordon–McIntosh (2012), p. 118, quoted as printed in arXiv:2604.20034, eqs. (5), (6a), (6b); tested here on its own (q-series against the Mordell integrals) to 10⁻³⁰ at six points |
 
 So: Proposition M and Theorem 16 are proved given (Q1), (S1)–(S6), (R5); Theorem 17 is proved given in addition (R1)–(R4) and (Q2). The laws of Theorem 16 with M_j replaced by the Mordell integrals are also verified directly, without any of these (§5, lines b and c together).
@@ -930,7 +932,7 @@ From the definitions as I remember them, without having re-read the papers.
 - **Bringmann–Folsom** (quantum Jacobi forms): a function of (a, x) on rational points whose failure to transform like a Jacobi form, under x → −1/x with a → a/x and under the elliptic shifts, is a real-analytic function. F does not fit as a scalar: under x → −1/x it is not F(z̃; ·) that appears but 𝒲, with coefficients I that are transcendental and of size e^{±Vol/|t|}; and under the elliptic shift z → q·z it satisfies a second-order q-difference equation (v4, and (B1) of v12) rather than acquiring a factor. At z = ±1 with volume 0 or after projecting out a sector the scalar notion may apply; I did not try.
 - **Garoufalidis–Zagier** (matrix-valued holomorphic quantum modular forms, with descendants and a meridian variable): the formula says that F(z; q) minus [state integrals bilinear in q- and p-series] × [the dual series 𝒲] equals i·P·e^{−πia}·J(a/b), which continues analytically across the real x-axis (v16 for a = ½; expected for 0 < a < 1). That is the defining shape of a holomorphic quantum modular form, with (1, 𝒲(T), 𝒲(p²T)) as the dual vector and a/x as the transformed Jacobi variable. So F(z) should be one row of a 3×3 matrix-valued object of that kind, in the family 𝔉(z, y; q).
 
-To make this precise one would have to write the full matrix (the rows for the two solutions of the homogeneous q-difference equation) and check the cocycle property. Not done.
+To make this precise one would have to write the full matrix (the rows for the two solutions of the homogeneous q-difference equation) and check the cocycle property. Not done here. Done in v30: the matrix form of Theorem Z (Theorem 20 there: state integrals = dual frame⁻¹ · Jacobi factor · q-frame) and the behaviour of the q-frame under Γ₀(2) (Theorem 21 there), which is the precise form of this section.
 
 <a id="sec-8-2"></a>
 
@@ -1004,8 +1006,8 @@ What they say.
 Let L·y(z) = y(z) − zq·y(zq) − zq²·y(zq²).
 
 - **L·F = 1** (from (−q;q)ₙ = (−q;q)ₙ₋₁·(1 + qⁿ)), and **L·[F̌(1/z)/z] = −2** (from F̌(v) + F̌(vq) − vq²·F̌(vq²) = 2). So F(z) and −F̌(1/z)/(2z) solve the same inhomogeneous equation, one regular at z = 0 and the other at z = ∞. (proved; elementary)
-- Their difference B(z) = F(z) + F̌(1/z)/(2z) = Σ_{n∈ℤ} zⁿq^{n(n+1)/2}(−q;q)ₙ solves L·y = 0. It is a combination of the two Nahm-type solutions of that equation with coefficients that are elliptic functions of z, and at z = −1 it is a single product, θ₄ times a rank-one Nahm sum (v2, proof of (I), (II); v18, bilateral identity; v29 §4). The homogeneous equation is the one of the Rogers–Ramanujan sums Σ vⁿq^{n²+n}/(q;q)ₙ up to the multiplier θ(−v)/θ(v).
-- The power-series solution of L·y = 1 at z = 0 is unique (cₙ = (qⁿ + q^{2n})·cₙ₋₁, c₀ = 1), so F is not a rational function of z plus a solution of the homogeneous equation: the extension of the Nahm module by the constant is not trivial in that sense.
+- Their difference B(z) = F(z) + F̌(1/z)/(2z) = Σ_{n∈ℤ} zⁿq^{n(n+1)/2}(−q;q)ₙ solves L·y = 0. It is a combination of the two Nahm-type solutions of that equation with coefficients that are elliptic functions of z, and at z = −1 it is a single product, θ₄ times a rank-one Nahm sum (v2, proof of (I), (II); v18, bilateral identity; v29 §4, which corrected the earlier description of B(z); this sentence and the last row of the table below were corrected on 4 Dec 2026). The homogeneous equation is the one of the Rogers–Ramanujan sums Σ vⁿq^{n²+n}/(q;q)ₙ up to the multiplier θ(−v)/θ(v).
+- The power-series solution of L·y = 1 at z = 0 is unique (cₙ = (qⁿ + q^{2n})·cₙ₋₁, c₀ = 1), so F is not a rational function of z plus a solution of the homogeneous equation: the extension of the Nahm module by the constant is not trivial in that sense. The Casoratians of F with the homogeneous solutions are treated in v29 §1–§3.
 
 | z | homogeneous solutions (bilateral sum) | inhomogeneous solutions (one-sided sums) |
 |---|---|---|
@@ -1271,7 +1273,7 @@ Remarks.
 
 - **What this says about F.** The first rows: (1, F(z′; q′), F(z′q′; q′)) = (1, F(z; q), F(zq; q))·Ω_γ(a, x), where z′ = e^{2πia′}, q′ = e^{2πix′}. The matrix Ω_γ is not a q-series; it consists of state integrals. At real x the frames themselves have no meaning (H(·; q) has no limit at roots of unity), but Ω_γ has: this is the quantum-modular statement.
 - **A check: E₂² = −1.** −1 acts as a → −a. Applying (T) and (γ) twice gives 𝐉(−a; x) = Λ(a₁, x₁−1)·C_T⁻¹·Λ(a, x−1)·C_T⁻¹·𝐉(a; x)·Ω_γ(a, x−1)·Ω_γ(a₁, x₁−1) with x₁ = (x−1)/(2x−1), a₁ = a/(2x−1). In particular F(1/z) = (1, F(z), F(zq))·(second column of the product of the two Ω's). Verified to 2·10⁻²⁹.
-- **Why Γ₀(2) (derivation).** In the family 𝔉(z, y; q) = Σ zⁿq^{n(n+1)/2}(y;q)ₙ of v18, F has y = −q, the dual series 𝒲 has y = (nome)^{1/2}, and x → x + 1 turns that into y = −(nome)^{1/2}. These three are permuted by SL₂(ℤ) like the three even theta characteristics, and Γ₀(2) is the stabiliser of the first. A formula of the type of Theorem Z for general y would give the full group at once; it was not looked for.
+- **Why Γ₀(2) (derivation).** In the family 𝔉(z, y; q) = Σ zⁿq^{n(n+1)/2}(y;q)ₙ of v18, F has y = −q, the dual series 𝒲 has y = (nome)^{1/2}, and x → x + 1 turns that into y = −(nome)^{1/2}. These three are permuted by SL₂(ℤ) like the three even theta characteristics, and Γ₀(2) is the stabiliser of the first. A formula of the type of Theorem Z for general y would give the full group at once; it was not looked for here. v34 gives it.
 - **Weight and index.** λ contains (1 + 2x)^{−1/2} and e^{−πi·a²/(1+2x)}: weight ½ in the convention of Δ, and index −¼ in the Jacobi variable a.
 
 *From `docs/addendum-v30.md`, §6; text unchanged.*
@@ -1293,7 +1295,7 @@ For Im x < 0 one has |q| > 1 and |p| > 1.
 
 Proof. (i) Both sides are holomorphic in x on the cut plane (Proposition E) and agree for Im x > 0. (ii) Φ_b = Φ_{1/b} as functions of y, and a line admissible for b is admissible for 1/b; so the integral for x equals the one for 1/x, and Theorem C applies at 1/x with â = a/x. The constant c and the Gaussian are given by the same expressions. (iii) For y = Σ cₙzⁿ the equation is cₙ = qⁿ(1 + qⁿ)·cₙ₋₁ + δ_{n,0}. If cₙ ≠ 0 for some n ≥ 0, then |cₙ| grows like |q|^{n²} as n → +∞. Otherwise c₋₁ = −½ and c₋ₘ₋₁ = c₋ₘ·qᵐ/(1 + q⁻ᵐ), so |c₋ₘ| grows like |q|^{m²/2}. In both cases the series diverges for every z ≠ 0. (iv) Lemma P105 of `addendum-v129.md` identifies the residues for every non-real x from the functional equation of Φ_b, and the growth follows from (−q; q)_k = q^{k(k+1)/2}·Π_{j≤k} (1 + q^{−j}). ∎
 
-**What follows (inference).** In GGMW the three rows of the matrix are q-hypergeometric series that converge for |q| < 1 and for |q| > 1, and the cocycle is a quotient of series on both sides. Here this is true for the 2 × 2 block only. The trivial series F(z) = Σ zⁿq^{n(n+1)/2}(−q;q)ₙ diverges for |q| > 1, the equation has no other series solution there, and the first row of 𝐒 is given by the integral alone: 𝒥(a) = i·P·e^{−πia}·J(a/b), with J(u; x) equal to the integral with the mirrored kernel 1/(1 + e^{2πyb̂}) at x̂ = 1/x. So the "|q| > 1 side" of the open list has this answer for the block, and for the trivial row the answer that the state integral is the only object there. Whether it has another closed form (for instance as a sum over a lattice in the dual variable) is open.
+**What follows (inference).** In GGMW the three rows of the matrix are q-hypergeometric series that converge for |q| < 1 and for |q| > 1, and the cocycle is a quotient of series on both sides. Here this is true for the 2 × 2 block only. The trivial series F(z) = Σ zⁿq^{n(n+1)/2}(−q;q)ₙ diverges for |q| > 1, the equation has no other series solution there, and the first row of 𝐒 is given by the integral alone: 𝒥(a) = i·P·e^{−πia}·J(a/b), with J(u; x) equal to the integral with the mirrored kernel 1/(1 + e^{2πyb̂}) at x̂ = 1/x. So the "|q| > 1 side" of the open list has this answer for the block, and for the trivial row the answer that the state integral is the only object there. Whether it has another closed form (for instance as a sum over a lattice in the dual variable) is open here. v31 characterises the kernel integral for Im x < 0 by its two difference equations (Proposition U there).
 
 *From `docs/addendum-v31.md`, §1–§5; text unchanged.*
 
@@ -1416,7 +1418,7 @@ Proof. Note x′ − 1 = −(x + 1)/(2x + 1), which lies in the upper half-plane
 - Together: 𝐉(a′; x′) = C_T·Δ(a′, x′−1)⁻¹·E·Δ(a, x+1)·C_T · 𝐉(a; x) · 𝐒(a, x+1)⁻¹·𝐒ᶜ(a′, x′−1).
 - The left factor. With d = δ(a, x + 1)/δ(a′, x′ − 1) it is C_T·diag(1, d, −d)·C_T. The lower block of C_T is c = [ α, β ; β, α ] with α = (1 + i)/2, β = (1 − i)/2, and c·diag(d, −d)·c = d·(α² − β²)·diag(1, −1) = i·d·diag(1, −1). So the factor is diag(1, i·d, −i·d).
 - i·d = λ(a, x). The parts of d = δ(a, X₁)/δ(a′, X₂), X₁ = x + 1, X₂ = x′ − 1:
-  - √X₂/√X₁ = i·(1 + 2x)^{−1/2} (principal values; X₂ = X₁·w with w = −1/(2x + 1) in the upper half-plane, and √w = i/√(2x + 1));
+  - √X₂/√X₁ = i·(1 + 2x)^{−1/2} (principal values; X₂ = X₁·w with w = −1/(2x + 1) in the upper half-plane, and √w = i/√(2x + 1)). This holds on the upper half-plane; on the lower half-plane the principal roots give −i. The proof uses the identity for Im x > 0 only and then continues the right side, so λ must not be evaluated by this formula below the axis (caution from stress test v3, `docs/psi-star-stress-test-v3.md`, T23.3; added 28 Nov 2026);
   - X₁ − X₂ = 2xx′ + 2, which gives e^{−5πi·xx′/6}·e^{−5πi/6};
   - 1/X₁ − 1/X₂ = 2, which gives e^{−πi/12};
   - e^{−πi(a − a′)}, and a²/X₁ − a′²/X₂ = 2aa′, which gives e^{−πi·aa′}.
@@ -1437,7 +1439,7 @@ Remarks.
 
 - **Two proofs of Theorem 22 (i).** The one in v31 uses the dual shift and Lemma U (for |q| > 1 a Laurent matrix commuting with the q-shift is the identity). The one here uses only that three holomorphic functions agree on the upper half-plane. They are independent, and the numerical checks of v31 §6 and of the independent check support the common statement.
 - **Why v31 missed 0.** Ω⁽¹⁾ applies S at x and x′, Ω⁽²⁾ applies S⁻¹ at x and x′. Both are singular at x = 0, the fixed point of γ. The word T·S·T²·S·T moves the two applications of S to x + 1 and x′ − 1.
-- **Other elements.** For γⁿ, n ≥ 2, the analogous short word does not exist (S·T^{2n}·S = −γ^{−n}, and T·γ^{−n}·T = −γ only for n = 1). The domain of Ω_g for general g ∈ Γ₀(2) stays open (item 2 of v31 §7).
+- **Other elements.** For γⁿ, n ≥ 2, the word used here does not carry over as it stands (S·T^{2n}·S = −γ^{−n}, and T·γ^{−n}·T = −γ only for n = 1). The domain of Ω_g for every g ∈ Γ₀(2) (item 2 of v31 §7) is settled in v33 by a product formula along a Euclidean word (Theorem 24 there; updated 28 Nov 2026).
 
 *From `docs/addendum-v33.md`, §1–§4; text unchanged.*
 
@@ -1492,9 +1494,9 @@ Proof. (i) Apply (T) and Lemma Σ along the word; the right factors accumulate o
 
 Remarks.
 
-- **Examples.** γ = T·Σ₁·T (Theorem 23). γ² = T·Σ₁·T²·Σ₁·T. (3 2; 4 3) = T·Σ₂·T, so Ω = 𝐒(a, x+1)⁻¹·𝐒ᶜ(g·(a, x) − (0, 1)), holomorphic on ℂ \ (−∞, −¾]. (17 5; 44 13) = T·Σ₁·T³·Σ₂·T²·Σ₁·T.
+- **Examples.** γ = T·Σ₁·T (Theorem 23). γ² = T·Σ₁·T²·Σ₁·T. (3 2; 4 3) = T·Σ₂·T, so Ω = 𝐒(a, x+1)⁻¹·𝐒ᶜ(g·(a, x) − (0, 1)), holomorphic on ℂ \ (−∞, −¾]. (17 5; 44 13) = T·Σ₁·T³·Σ₂·T²·Σ₁·T. For this g the 3·10⁻³ of the independent check was a quadrature limit; at 30 digits (i) holds to 9·10⁻²⁹ (stress test v3, `docs/psi-star-stress-test-v3.md`, W.5; added 28 Nov 2026).
 - **c = 0.** Ω_{Tⁿ} = 1. For −Tⁿ the rule gives the empty set, and indeed the cocycle of −1, Ω₋₁(a, x) = 𝐒(a, x)⁻¹·𝐒ᶜ(−a, x) (the word S·S; it relates 𝐉(−a; x) to 𝐉(a; x)), has the real line as natural boundary (Theorem 25).
-- **The left factors (verified).** Λ_γ of the Euclid word is the Λ of Theorem 21 (proof of Theorem 23). For the word E₂·E₂ of −1, E₂ = γT⁻¹, the left factor is diag(1, e^{−2πia}, e^{−2πia}), and for E₂⁴ it is 1, both to 10⁻³⁰. Γ₀(2) is generated by T and E₂ with the relations E₂⁴ = 1 and E₂²·T = T·E₂² (from memory), and diag(1, e^{−2πia}, e^{−2πia}) commutes with C_T; so the factors Λ of words in T, γ depend on the group element only, as Theorem 21 assumed. For g = (3 2; 4 3) and (7 −2; 4 −1) the Λ of the Euclid word equals the Λ of the word −T·γ⁻²·T, resp. −T²·γ⁻², to 2·10⁻¹⁵. A general proof that Λ_g is multiplicative is not written.
+- **The left factors (verified).** Λ_γ of the Euclid word is the Λ of Theorem 21 (proof of Theorem 23). For the word E₂·E₂ of −1, E₂ = γT⁻¹, the left factor is diag(1, e^{−2πia}, e^{−2πia}), and for E₂⁴ it is 1, both to 10⁻³⁰. Γ₀(2) is generated by T and E₂ with the relations E₂⁴ = 1 and E₂²·T = T·E₂² (from memory), and diag(1, e^{−2πia}, e^{−2πia}) commutes with C_T; so the factors Λ of words in T, γ depend on the group element only, as Theorem 21 assumed. For g = (3 2; 4 3) and (7 −2; 4 −1) the Λ of the Euclid word equals the Λ of the word −T·γ⁻²·T, resp. −T²·γ⁻², to 2·10⁻¹⁵. A general proof that Λ_g is multiplicative is not written here; it is in v37 (Theorem 30 there).
 
 ---
 
@@ -1548,6 +1550,7 @@ Remarks.
 - **Meaning.** 𝓕(z; x) diverges (for z = −1 it is the Gevrey-1 series whose Borel sum is P·J, v16). The proposition says that the combination 𝓕(z′; x′) − 𝓕(z; x)·Ω₂₂ − 𝓕(zq; x)·Ω₃₂ of divergent series is the convergent series Ω₁₂. This is the form in which a quantum modular form is usually stated at a rational point, here at the fixed point 0 of γ and with the Jacobi variable. The cocycle moves a: even for a = ½ (ψ₁\*) the left side is 𝓕 at z′ ≠ −1.
 - **What the first row of Ω_γ(a, 0) is.** By the order-0 identity it is determined by the block: Ω₁₂(a, 0) = (1 − Ω₂₂(a, 0) − Ω₃₂(a, 0))/(1 − 2z).
 - The same argument at another real point x₀ of the domain would need the asymptotic series of F there; for rational x₀ these are the series at roots of unity of v3, v14. Not done.
+- **Numerics** (stress test v3, `docs/psi-star-stress-test-v3.md`, F2; added 28 Nov 2026). The Taylor coefficients of Ω_γ at 0 grow like 2ᵏ·e^{A√k}, so Cauchy means should use circles of radius ≤ 0.2 or many points (48 points on |x| = 0.4 alias at the 10⁻² level), and near z = ½ more digits (at |1 − 2z| = 0.025, 40 instead of 25).
 
 ---
 
@@ -1571,7 +1574,7 @@ For w = 1 this is J(v) of v12. With w = w̃ the kernel has its poles at s_k = i�
 
   (Adm) |Re(c₀·e^{i(δ₀−β)})| < ½·|x|·cos(β + δ₀).
 
-Then the poles with k ≥ 0 are above L and those with k < 0 below. J(v; w̃) does not depend on the admissible line (two admissible lines have no kernel pole between them, and no pole of 1/Φ_b, as in Proposition E of v30). For fixed x the set of admissible c₀ is a union of strips through 0, hence connected.
+Then the poles with k ≥ 0 are above L and those with k < 0 below. J(v; w̃) does not depend on the admissible line (two admissible lines have no kernel pole between them, and no pole of 1/Φ_b, as in Proposition E of v30). For fixed x the set of admissible c₀ is a union of strips through 0, hence connected. The condition (Adm) comes from integrating over lines through 0 only. v35 removes it: with parallel lines the formula holds for every κ outside one sector, and the matrix of state integrals is meromorphic in all (a, κ) (Theorem Y′, Proposition M there).
 
 **The factor.**
 
@@ -1600,7 +1603,7 @@ Remarks.
 
 - **The dual arguments.** The dual series are 𝔉(Z̃, Ỹ; p²) with Z̃ = −T and Ỹ = w̃·p, and 𝔉(Z̃·p², Ỹ; p²). Neither Z̃ nor Ỹ mixes a and c₀: Z̃ = −e^{2πi(a−½)/x}, Ỹ = p·e^{2πic₀/x}.
 - **The homogeneous terms** I(a₁/b), I((a₁−1)/b) are those of v12 at a₁ = a − c₀: by Theorem C they are bilinear in H(±e^{πia₁}; q) and H(·; p²). On the q-side the Nahm sum depends on z/y only: e^{2πia₁} = −zq/y.
-- **Where the formula lives.** The admissible set contains all κ = t·x with 0 < t < 1 (y = −q^{t+½}) and a neighbourhood of these. Outside it the kernel integral has to be continued in w across the line, which adds residues; this was not worked out.
+- **Where the formula lives.** The admissible set contains all κ = t·x with 0 < t < 1 (y = −q^{t+½}) and a neighbourhood of these. Outside it the kernel integral over a line through 0 has to be continued in w across the line, which adds residues; this was not worked out here. v35 uses parallel lines instead (Theorem Y′ there).
 - **Zeros and poles of ν (proved).** Φ_b(iκ/b) has its poles at κ = (m + ½)·x + n + ½ (there y = q^{m+1}) and its zeros at κ = −(m + ½)·x − n − ½ (there y = q^{−m}, where the series 𝔉 is a polynomial in z), m, n ≥ 0. Inserting c₀ = κ − x/2 into (Adm): no zero is admissible, and a pole only for m = 0, that is c₀ = n + ½, y = q.
 
 ---
@@ -1655,7 +1658,7 @@ Proof. Direct computation with the two maps. For the contiguity: (yq;q)ₙ = (y;
 Remarks.
 
 - **What changes against v30 to v33.** There the dual frame was a different function, and only elements of Γ₀(2) led back to the q-frame. Here every element of SL₂(ℤ) relates the frame to itself at another point, with a cocycle built from W and the rational shift matrices. The results of v30 to v33 are the case c₀ = 0.
-- **The most symmetric point** is κ = 0, y = −q^{1/2}, fixed by S. It lies on the boundary of the admissible set (a kernel pole on the line), so the plain formula does not apply there.
+- **The most symmetric point** is κ = 0, y = −q^{1/2}, fixed by S. It lies on the boundary of the admissible set for lines through 0 (a kernel pole on the line), so the plain formula over such a line does not apply there. v35 removes (Adm) by using parallel lines.
 
 ---
 
@@ -1687,7 +1690,7 @@ the matrix of the lattice shift (z, y) → (zq, y/q): (1, 𝔉(zq, y/q), 𝔉(zq
 
 Derivation. Theorem 26 (S) at Q, and its complex conjugate at ρ·S̃·Q, give 𝐉(Q⁺) = L·𝐉(Q)·W(Q)⁻¹·[conj W(ρS̃Q)]⁻¹ with Q⁺ = (a + x − 1, c₀ − x, x) and an elementary matrix L of block form (the point ρ·S·ρ·S̃·Q is Q⁺). The frame at Q⁺ is the frame at Q after the lattice shift: its first row is the first row of 𝐉(Q)·𝐀_lat, and its lower rows are combinations of the lower rows of 𝐉(Q)·𝐀_lat, by the equation of H; so 𝐉(Q⁺) = Λ_lat·𝐉(Q)·𝐀_lat with an elementary Λ_lat of block form. The claim is equivalent to L = Λ_lat. I did not write out the lower rows of this identity; they are an identity between elementary functions. Numerically the product is the identity at three points.
 
-What it says. The entries of W(Q)⁻¹ (in particular the Casoratians of the kernel integral with the kernel-free integrals, divided by the determinant) are single state integrals: the complex conjugates of the state integrals at the reflected dual point, whose modulus is conj(1/x), times rational factors. For y = −q itself the reflected dual point lies on the boundary of the admissible set, so the statement for the matrix 𝐒 of v30 needs the continuation of J(v; w) in w.
+What it says. The entries of W(Q)⁻¹ (in particular the Casoratians of the kernel integral with the kernel-free integrals, divided by the determinant) are single state integrals: the complex conjugates of the state integrals at the reflected dual point, whose modulus is conj(1/x), times rational factors. For y = −q itself the reflected dual point lies on the boundary of the admissible set for lines through 0, so with such lines the statement for the matrix 𝐒 of v30 needs the continuation of J(v; w) in w. v35 removes (Adm) and proves Proposition I (Theorem 27 there).
 
 *From `docs/addendum-v35.md`, §1–§4; text unchanged.*
 
@@ -1800,7 +1803,7 @@ The last relation is the T-law between y = q^{1/2} and y = −q^{1/2}; v18 §3 a
 
   (1, φ₀(r̃), φ₁(r̃)/r̃) = (1, φ₀(r), φ₁(r)/r)·W(P₀)⁻¹,  r = e^{πix}, r̃ = e^{−πi/x},
 
-with W(P₀)⁻¹ = 𝐀_lat(P₀)·conj W(P₀′) by Theorem 27. This is a transformation law of the pair (φ₀, φ₁) into itself under x → −1/x with coefficients that are state integrals. It was not compared with the classical laws (Watson; Gordon–McIntosh), where the coefficients are theta quotients and Mordell integrals.
+with W(P₀)⁻¹ = 𝐀_lat(P₀)·conj W(P₀′) by Theorem 27. This is a transformation law of the pair (φ₀, φ₁) into itself under x → −1/x with coefficients that are state integrals. It was not compared with the classical laws (Watson; Gordon–McIntosh), where the coefficients are theta quotients and Mordell integrals. v36 writes this law out (Theorem 28 there): the mixing matrix is the S-matrix of the Rogers–Ramanujan pair, and the two kernel integrals are Mordell integrals.
 
 **The picture (by definition and Theorem 26).** The family 𝔉(z, y; q) contains the four functions ψ₀, ψ₁, φ₀, φ₁: at y = −q, (F(1), q·F(q)) = (ψ₁(q), ψ₀(q)); at y = q^{1/2}, the functions φ₀(−r), φ₁(−r); at y = −q^{1/2}, φ₀(r), φ₁(r). S sends the first type to the second (the laws of v18, v24), T exchanges the second and third, and S maps the third to itself.
 
@@ -2048,7 +2051,7 @@ Below the axis the law of Theorem 28 has exactly one solution. The kernel integr
 
 Proof. (i) τ = |τ|·e^{iθ}. For 0 < θ < π the principal argument of −1/τ is π − θ, so c(τ)·c(−1/τ) = e^{πi/2}·e^{−iθ/2}·e^{−i(π−θ)/2} = 1. For −π < θ < 0 it is −π − θ, and the product is e^{πi/2}·e^{−iθ/2}·e^{i(π+θ)/2} = −1. (ii), (iii) Insert the law at −1/τ into the law at τ, with 𝒮² = 1: G(τ) = c(τ)·c(−1/τ)·G(τ) + c(τ)·𝒮·N(−1/τ) + N(τ). Above the axis this is the relation for N and no condition on G. Below it reads 2G = N + c·𝒮·N∘(−1/τ). Conversely this G satisfies the law: c(τ)·𝒮·G(−1/τ) + N(τ) = ½·c·𝒮·N(−1/τ) + ½·c(τ)·c(−1/τ)·N(τ) + N(τ) = G(τ). ∎
 
-So the homogeneous solutions, which make the law weak inside the disc, do not exist outside: the same asymmetry as in Lemma U (v31), by a different mechanism.
+So the homogeneous solutions, which make the law weak inside the disc, do not exist outside: the same asymmetry as in Lemma U (v31), by a different mechanism. Proposition X is the case E = −1 of Proposition H of v39.
 
 ---
 
@@ -2071,9 +2074,9 @@ Equivalent forms, for Im τ < 0:
 Remarks.
 
 - **The continuation is the analytic one.** Below the axis the 20-digit code uses Φ_b(s) = 1/conj Φ_{b̄}(s̄) (unitarity, continued) and the product formula at the conjugate modulus. The double-precision code uses Faddeev's integral for Φ_b, which is analytic across the positive real axis. The two agree below the axis to 7·10⁻¹⁵.
-- **The factor ½.** The unique solution starts with ½, not 1. I have no explanation beyond the formula of Proposition X, where it is the ½ of an average.
+- **The factor ½.** The unique solution starts with ½, not 1. In Proposition X it is the ½ of an average. v51 explains it (Corollary A there, given Theorem 28 (ii); added 30 Nov 2026): N is the period integral of a weight-3/2 theta pair, and ½(Θ₁, −Θ₇) is its Eichler integral. This proves Observation F1 and also makes Observation W exact.
 - **Not Σ(2,3,5) in R itself.** The combination with all signs + on 1, 11, 19, 29 would be A(R). What appears is A(−R): the sign (−1)^{(n²−1)/120} is the action of T (r → −r), which exchanges the types y = −q^{1/2} and y = q^{1/2}. So the other side of φ₀(−q) is ½·A(1/q).
-- **A consistency with the literature as reported.** The note quotes Ẑ(−Σ(2,3,5)) = χ₀(q) − 2 from Jagadale. With Ramanujan's χ₀(q) = 2F₀(q) − φ₀(−q) and the other side ½·A(1/q) of φ₀(−q), a pairing χ₀(q) − 2 ↔ −A(1/q) would mean that the other side of F₀(q) is 1 − ¼·A(1/q). Not checked.
+- **A consistency with the literature as reported.** The note quotes Ẑ(−Σ(2,3,5)) = χ₀(q) − 2 from Jagadale. With Ramanujan's χ₀(q) = 2F₀(q) − φ₀(−q) and the other side ½·A(1/q) of φ₀(−q), the other sides of χ₀ and F₀ are tied together. v53 computes them: (χ₀ − 2)° = −(3/2)A(1/q) and (F₀ − 1)° = −½A(1/q). This replaces a guess (−A and −¼A) that the first version of this remark made (updated 30 Nov 2026).
 
 ---
 
@@ -2097,12 +2100,12 @@ So, below the axis, the kernel integral of v12 at z = 1 is a bilinear expression
 
   J(1/b) = −(i/(2P))·Q·B(Q²) + ½·I(0)·A(1/p) − (1/(2p))·I(1/b)·B(1/p),
 
-the formula of Theorem Z with every series replaced by its other side.
+the formula of Theorem Z with every series replaced by its other side. Observation F2 is proved in v52 (Theorem 34, given Theorems 16, 17 of v24): below the axis the kernel integral is the period integral on its second sheet.
 
 Remarks.
 
 - In the normalised form: q^{−1/60}·ψ₀(q) ↦ −½·Σ χ_A(m)·Q^{m²/60}, q^{11/60}·ψ₁(q) ↦ −½·Σ χ_B(m)·Q^{m²/60}: the Poincaré-sphere combinations in the variable Q², exponents m²/120 in Q².
-- **General z.** Below the axis the trivial entry 𝒥(a) is not a function of z = e^{2πia} (it is not 1-periodic; Proposition U of v31). The false theta functions appear at the points where the dual series are φ₀, φ₁. What 𝒥(a) is for general a below the axis is open.
+- **General z.** Below the axis the trivial entry 𝒥(a) is not a function of z = e^{2πia} (it is not 1-periodic; Proposition U of v31). The false theta functions appear at the points where the dual series are φ₀, φ₁. What 𝒥(a) is for general a below the axis is open here; v55 answers it (Theorem 37).
 
 ---
 
@@ -2229,7 +2232,7 @@ By Proposition H the solutions of the continued law are therefore
 
 a one-function family. (V was first found from the structure used in the proof, and ρ by a fit of three parameters to three points.)
 
-**No selection by the law.** For the mock pair the continued law has one solution, and that solution is the false theta pair (v38). Here it has many. An exploratory fit (`s2_fit.py`) shows that solutions which are power series in R exist: with polynomials of degree 4, 6, 8 the residual of the law at 14 points is 2·10⁻⁶, 8·10⁻⁹, 2·10⁻¹¹, the size of the truncation; and one singular value of the system goes to zero at the same rate, so such solutions are not unique. What would select one is a condition at the other cusps, as in the minimal-growth normalisations of Costin–Dunne–Saraeb inside the disc. I did not find it.
+**No selection by the law.** For the mock pair the continued law has one solution, and that solution is the false theta pair (v38). Here it has many. An exploratory fit (`s2_fit.py`) shows that solutions which are power series in R exist: with polynomials of degree 4, 6, 8 the residual of the law at 14 points is 2·10⁻⁶, 8·10⁻⁹, 2·10⁻¹¹, the size of the truncation; and one singular value of the system goes to zero at the same rate, so such solutions are not unique. What would select one is a condition at the other cusps, as in the minimal-growth normalisations of Costin–Dunne–Saraeb inside the disc. I did not find it here. v57 describes the solutions below the axis (added 30 Nov 2026; all of it verified numerically, not proved): the rigid component is ½t(R)·V₋(R) with an explicit series t, and the free component is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y]·V(R) with Y any mock modular form whose shadow is the weight-3/2 theta function of the character (−2/·); the false theta function behind it is the leading term of μ₋ (v41). Observation T follows from this description.
 
 *From `docs/addendum-v40.md`, §1–§3; text unchanged.*
 

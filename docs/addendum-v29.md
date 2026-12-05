@@ -19,8 +19,6 @@ Labels: **proved** (a complete argument is written here or in the addenda cited;
 
 Notation: L·y(z) = y(z) − zq·y(zq) − zq²·y(zq²); F(z) = Σ_{n≥0} zⁿq^{n(n+1)/2}(−q;q)ₙ (L·F = 1); G(z) = F̌(1/z)/(2z) (L·G = −1); B = F + G = Σ_{n∈ℤ} zⁿq^{n(n+1)/2}(−q;q)ₙ (L·B = 0). I(u), J(u), P, T = e^{πi(2a−1)/x}, 𝒲(T) = 𝒲(T; p) as in v12, v18.
 
-**Later remarks:** `addendum-v30.md` assembles the frames of §2 and §3 into one matrix identity (Theorem 20) and answers question 4 of `docs/related-ggmw.md`.
-
 ---
 
 ## 0. Summary
@@ -153,7 +151,7 @@ Nothing else in v28 depends on this. The text of v28 was corrected in place on 4
 ## 6. Open
 
 1. Whether D(z) (or K) is expressible by classical Appell–Lerch sums for z other than ±1, and whether 𝒲(T) is, as a function of T.
-2. The matrix 𝕁 and its cocycle (question 4 of `docs/related-ggmw.md`): with §2 and §3 both sides of the matrix are now explicit.
+2. The matrix 𝕁 and its cocycle (question 4 of `docs/related-ggmw.md`): with §2 and §3 both sides of the matrix are now explicit. Done in v30: it assembles the frames of §2 and §3 into one matrix identity (Theorem 20 there) and answers question 4 of `docs/related-ggmw.md`.
 3. The identity f₁ψ₀ − f₀ψ₁ = −2q·Σ (−1)ⁿq^{n(n+3)/2}sₙ: not found in a targeted search (remark after the Corollary in §1); the left side is ½(f₁B₀ − f₀B₁) with Watson's theta functions B_j (sums of two theta products), a mixed mock modular form of weight 1. The coefficients are not in the OEIS. Open: a full check of Watson 1937 (Andrews–Garvan 1989 and Chen–Wang 2019 checked: no such identity), and a modular reading of the sum on the right.
 
 ---

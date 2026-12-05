@@ -8,8 +8,6 @@ Labels: **proved** (a complete argument exists in these addenda; nobody else has
 
 Updated the same day after `census3/zfamily/` appeared in the repository (commit bbac2c2): §2.4 compares with it, §2.5 with the figure-eight comparison of `psi_star/knot/`.
 
-**Later remarks:** `addendum-v30.md` gives the matrix form of Theorem Z (Theorem 20: state integrals = dual frame⁻¹ · Jacobi factor · q-frame) and the behaviour of the q-frame under Γ₀(2) (Theorem 21), which is the precise form of §4.
-
 ---
 
 ## 0. Summary
@@ -26,7 +24,7 @@ Updated the same day after `census3/zfamily/` appeared in the repository (commit
 
    The other root gives the decaying sector and belongs to I(a/b).
 4. **z → 1 (proved formulas, the interpretation is inference; §3).** Nothing breaks: the formula is entire in a. At a = 0 the dual functions become Ramanujan's fifth-order mock theta functions, 𝒲(1/p) = φ₀(−p), p·𝒲(p) = −φ₁(−p), and on the other route F₀(p), F₁(p); the state integrals I(0), I(1/b) become explicit Rogers–Ramanujan products in q and in p^{1/2}; the volume goes to 0 like 2π·ln((1+√5)/2)·|a|. So at z = 1 the formula is a transformation law of Watson's type for ψ₁ and f₁, with P·J(0) in the place of the Mordell integral.
-5. **Quantum Jacobi form (inference; §4):** not in the scalar sense of Bringmann–Folsom; it has the shape of one row of a matrix-valued holomorphic quantum modular form with a Jacobi variable, in the sense of Garoufalidis–Zagier.
+5. **Quantum Jacobi form (inference; §4):** not in the scalar sense of Bringmann–Folsom; it has the shape of one row of a matrix-valued holomorphic quantum modular form with a Jacobi variable, in the sense of Garoufalidis–Zagier. The precise form is in v30 (Theorems 20, 21).
 6. **Not done:** a proof that the saddle of item 3 is the one the contour passes (steepest descent is not carried out); Borel summability of the trivial sector for a ≠ ½; the identification of P·J(0) with a classical Mordell integral.
 
 ---
@@ -161,7 +159,7 @@ From the definitions as I remember them, without having re-read the papers.
 - **Bringmann–Folsom** (quantum Jacobi forms): a function of (a, x) on rational points whose failure to transform like a Jacobi form, under x → −1/x with a → a/x and under the elliptic shifts, is a real-analytic function. F does not fit as a scalar: under x → −1/x it is not F(z̃; ·) that appears but 𝒲, with coefficients I that are transcendental and of size e^{±Vol/|t|}; and under the elliptic shift z → q·z it satisfies a second-order q-difference equation (v4, and (B1) of v12) rather than acquiring a factor. At z = ±1 with volume 0 or after projecting out a sector the scalar notion may apply; I did not try.
 - **Garoufalidis–Zagier** (matrix-valued holomorphic quantum modular forms, with descendants and a meridian variable): the formula says that F(z; q) minus [state integrals bilinear in q- and p-series] × [the dual series 𝒲] equals i·P·e^{−πia}·J(a/b), which continues analytically across the real x-axis (v16 for a = ½; expected for 0 < a < 1). That is the defining shape of a holomorphic quantum modular form, with (1, 𝒲(T), 𝒲(p²T)) as the dual vector and a/x as the transformed Jacobi variable. So F(z) should be one row of a 3×3 matrix-valued object of that kind, in the family 𝔉(z, y; q).
 
-To make this precise one would have to write the full matrix (the rows for the two solutions of the homogeneous q-difference equation) and check the cocycle property. Not done.
+To make this precise one would have to write the full matrix (the rows for the two solutions of the homogeneous q-difference equation) and check the cocycle property. Not done here. Done in v30: the matrix form of Theorem Z (Theorem 20 there: state integrals = dual frame⁻¹ · Jacobi factor · q-frame) and the behaviour of the q-frame under Γ₀(2) (Theorem 21 there), which is the precise form of this section.
 
 ---
 
@@ -186,7 +184,7 @@ To make this precise one would have to write the full matrix (the rows for the t
 1. Steepest descent for I((a−1)/b): prove that the critical point of §2.2 is the relevant one (this would prove the volume rule). An alternative is the q → 1 asymptotics of H(y; q), a Nahm sum with A = ½ and a Jacobi variable.
 2. The trivial sector for general a: v13–v17 for the kernel e^{2πas}/(1 + e^{2πs}), 0 < a < 1. The window argument of v17 should go through; the constants depend on a and degenerate at a → 0, 1.
 3. P·J(0) and the Mordell integral of Watson's formulas; whether 𝒲(T; p) is an Appell–Lerch sum for general T.
-4. The matrix of §4.
+4. The matrix of §4. Done in v30 (Theorems 20 and 21 there).
 5. The items of v17 §7.
 
 ---

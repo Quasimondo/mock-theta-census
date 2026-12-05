@@ -12,8 +12,6 @@ Labels: **proved** (a complete argument is written here or in an earlier addendu
 
 Notation as in v18 and v29: Im x > 0 unless stated, b = √x, q = e^{2πix}, p = e^{−πi/x}; fractional powers q^α = e^{2πixα}, p^α = e^{−πiα/x}. For a ∈ ℂ: ζ = e^{πia}, z = ζ², ζ̃ = e^{πia/x}, T = p·ζ̃². F(z) = Σ zⁿq^{n(n+1)/2}(−q;q)ₙ, 𝒲(T) = Σ (−T)ᵏp^{k²+k}(p;p²)ₖ, H(y; r) = Σ yᵐr^{m²/4}/(r;r)ₘ with even and odd parts H_e, H_o in y. I(u), J(u) are the state integrals of v12, P = 2^{−1/2}·q^{−1/6}·p^{−1/24}/b.
 
-**Later remarks:** `addendum-v31.md` proves the observation of §5: Ω_γ continues holomorphically to ℂ \ (−∞, −½] (Theorem 22), and characterises the kernel integral for Im x < 0 by its two difference equations (Proposition U there). Open item 1 of §8 is done; item 4 is answered in that sense. `addendum-v34.md` does item 2 (the formula for general y, and S and T acting on one frame) and answers item 3 in the form of its Proposition I (derivation, verified).
-
 ---
 
 ## 0. Summary
@@ -34,7 +32,7 @@ Notation as in v18 and v29: Im x > 0 unless stated, b = √x, q = e^{2πix}, p =
      𝐉(a′; x′) = Λ(a, x) · 𝐉(a; x) · Ω_γ(a, x),  Ω_γ = 𝐒(a, x)⁻¹·𝐒(a′, x′),
 
    with Λ diagonal and elementary, and Ω_γ holomorphic on ℂ \ (−∞, 0]. T and γ generate Γ₀(2). The first row of 𝐉 is (1, F(z), F(zq)), so this is the precise form of the statement expected in v18 §4. The dual frame belongs to a different function (the second argument of 𝔉 is q^{1/2} instead of −q), which is why the group is Γ₀(2) and not SL₂(ℤ).
-5. **The natural domain is ℂ \ (−∞, −½] (verified, not proved; §5).** Ω_γ continues across the interval (−½, 0), where neither 𝐒(a, x) nor 𝐒(a′, x′) is defined: the jump across the axis goes to 0 linearly at three points, and the negative Fourier modes on a circle around −0.2 are 10⁻⁵ of the positive ones. Across (−∞, −½) the jump stays of order 1. This is the domain that Garoufalidis–Zagier's definition of a holomorphic quantum modular form asks for (cx + d ∉ (−∞, 0]).
+5. **The natural domain is ℂ \ (−∞, −½] (verified, not proved; §5).** Ω_γ continues across the interval (−½, 0), where neither 𝐒(a, x) nor 𝐒(a′, x′) is defined: the jump across the axis goes to 0 linearly at three points, and the negative Fourier modes on a circle around −0.2 are 10⁻⁵ of the positive ones. Across (−∞, −½) the jump stays of order 1. This is the domain that Garoufalidis–Zagier's definition of a holomorphic quantum modular form asks for (cx + d ∉ (−∞, 0]). Proved in v31 (Theorem 22).
 6. **|q| > 1 (§6).** The matrix 𝐒 exists there, and the equations L·𝒥 = 1, L·𝒾 = 0 hold there (proved by continuation, verified). The 2 × 2 block is given by series in q⁻¹ and p⁻² (proved: Φ_b = Φ_{1/b}). The trivial row is different: for |q| > 1 the equation L·y = 1 has no solution that is a convergent Laurent series in z (proved), and neither residue sum of the kernel integral converges (derivation). So below the real axis the kernel integral is not a q-series plus bilinear terms; it is an integral of Mordell type throughout. This differs from the figure-eight knot, where the series converge on both sides (GGMW (7), (14), as summarised in `docs/related-ggmw.md`).
 
 ---
@@ -194,7 +192,7 @@ Remarks.
 
 - **What this says about F.** The first rows: (1, F(z′; q′), F(z′q′; q′)) = (1, F(z; q), F(zq; q))·Ω_γ(a, x), where z′ = e^{2πia′}, q′ = e^{2πix′}. The matrix Ω_γ is not a q-series; it consists of state integrals. At real x the frames themselves have no meaning (H(·; q) has no limit at roots of unity), but Ω_γ has: this is the quantum-modular statement.
 - **A check: E₂² = −1.** −1 acts as a → −a. Applying (T) and (γ) twice gives 𝐉(−a; x) = Λ(a₁, x₁−1)·C_T⁻¹·Λ(a, x−1)·C_T⁻¹·𝐉(a; x)·Ω_γ(a, x−1)·Ω_γ(a₁, x₁−1) with x₁ = (x−1)/(2x−1), a₁ = a/(2x−1). In particular F(1/z) = (1, F(z), F(zq))·(second column of the product of the two Ω's). Verified to 2·10⁻²⁹.
-- **Why Γ₀(2) (derivation).** In the family 𝔉(z, y; q) = Σ zⁿq^{n(n+1)/2}(y;q)ₙ of v18, F has y = −q, the dual series 𝒲 has y = (nome)^{1/2}, and x → x + 1 turns that into y = −(nome)^{1/2}. These three are permuted by SL₂(ℤ) like the three even theta characteristics, and Γ₀(2) is the stabiliser of the first. A formula of the type of Theorem Z for general y would give the full group at once; it was not looked for.
+- **Why Γ₀(2) (derivation).** In the family 𝔉(z, y; q) = Σ zⁿq^{n(n+1)/2}(y;q)ₙ of v18, F has y = −q, the dual series 𝒲 has y = (nome)^{1/2}, and x → x + 1 turns that into y = −(nome)^{1/2}. These three are permuted by SL₂(ℤ) like the three even theta characteristics, and Γ₀(2) is the stabiliser of the first. A formula of the type of Theorem Z for general y would give the full group at once; it was not looked for here. v34 gives it.
 - **Weight and index.** λ contains (1 + 2x)^{−1/2} and e^{−πi·a²/(1+2x)}: weight ½ in the convention of Δ, and index −¼ in the Jacobi variable a.
 
 ---
@@ -219,7 +217,7 @@ How it was tested (a = 0.3). Above the axis Ω_γ = 𝐉(a; x)⁻¹·Λ⁻¹·�
 | the block alone on \|x + 0.2\| = 0.15 (64 points, series) | ≤ 3·10⁻¹⁴ |
 | the same on circles around −0.7 and −0.75 | negative modes of order 1 |
 
-A proof would need a representation of Ω_γ that makes sense for x in (−½, 0); I do not have one.
+A proof would need a representation of Ω_γ that makes sense for x in (−½, 0); I do not have one here. v31 gives the proof: Ω_γ continues holomorphically to ℂ \ (−∞, −½] (Theorem 22 there).
 
 ---
 
@@ -240,7 +238,7 @@ For Im x < 0 one has |q| > 1 and |p| > 1.
 
 Proof. (i) Both sides are holomorphic in x on the cut plane (Proposition E) and agree for Im x > 0. (ii) Φ_b = Φ_{1/b} as functions of y, and a line admissible for b is admissible for 1/b; so the integral for x equals the one for 1/x, and Theorem C applies at 1/x with â = a/x. The constant c and the Gaussian are given by the same expressions. (iii) For y = Σ cₙzⁿ the equation is cₙ = qⁿ(1 + qⁿ)·cₙ₋₁ + δ_{n,0}. If cₙ ≠ 0 for some n ≥ 0, then |cₙ| grows like |q|^{n²} as n → +∞. Otherwise c₋₁ = −½ and c₋ₘ₋₁ = c₋ₘ·qᵐ/(1 + q⁻ᵐ), so |c₋ₘ| grows like |q|^{m²/2}. In both cases the series diverges for every z ≠ 0. (iv) Lemma P105 of `addendum-v129.md` identifies the residues for every non-real x from the functional equation of Φ_b, and the growth follows from (−q; q)_k = q^{k(k+1)/2}·Π_{j≤k} (1 + q^{−j}). ∎
 
-**What follows (inference).** In GGMW the three rows of the matrix are q-hypergeometric series that converge for |q| < 1 and for |q| > 1, and the cocycle is a quotient of series on both sides. Here this is true for the 2 × 2 block only. The trivial series F(z) = Σ zⁿq^{n(n+1)/2}(−q;q)ₙ diverges for |q| > 1, the equation has no other series solution there, and the first row of 𝐒 is given by the integral alone: 𝒥(a) = i·P·e^{−πia}·J(a/b), with J(u; x) equal to the integral with the mirrored kernel 1/(1 + e^{2πyb̂}) at x̂ = 1/x. So the "|q| > 1 side" of the open list has this answer for the block, and for the trivial row the answer that the state integral is the only object there. Whether it has another closed form (for instance as a sum over a lattice in the dual variable) is open.
+**What follows (inference).** In GGMW the three rows of the matrix are q-hypergeometric series that converge for |q| < 1 and for |q| > 1, and the cocycle is a quotient of series on both sides. Here this is true for the 2 × 2 block only. The trivial series F(z) = Σ zⁿq^{n(n+1)/2}(−q;q)ₙ diverges for |q| > 1, the equation has no other series solution there, and the first row of 𝐒 is given by the integral alone: 𝒥(a) = i·P·e^{−πia}·J(a/b), with J(u; x) equal to the integral with the mirrored kernel 1/(1 + e^{2πyb̂}) at x̂ = 1/x. So the "|q| > 1 side" of the open list has this answer for the block, and for the trivial row the answer that the state integral is the only object there. Whether it has another closed form (for instance as a sum over a lattice in the dual variable) is open here. v31 characterises the kernel integral for Im x < 0 by its two difference equations (Proposition U there).
 
 ---
 
@@ -269,10 +267,10 @@ A correction to a tool: `fad.py` (v23–v27) evaluates Faddeev's integral on the
 
 ## 8. Open
 
-1. A proof that Ω_γ continues across (−½, 0) (§5).
-2. The formula of the type of Theorem Z for 𝔉(z, y; q) with general y, which would replace Γ₀(2) by SL₂(ℤ) acting on (a, the logarithm of y, x).
-3. Whether the entries of 𝐒⁻¹, which are Casoratians of state integrals, are single state integrals at the dual modulus.
-4. A closed form of the trivial row for Im x < 0 other than the integral (§6).
+1. A proof that Ω_γ continues across (−½, 0) (§5). Done in v31 (Theorem 22): Ω_γ continues holomorphically to ℂ \ (−∞, −½].
+2. The formula of the type of Theorem Z for 𝔉(z, y; q) with general y, which would replace Γ₀(2) by SL₂(ℤ) acting on (a, the logarithm of y, x). Done in v34: the formula for general y, and S and T acting on one frame.
+3. Whether the entries of 𝐒⁻¹, which are Casoratians of state integrals, are single state integrals at the dual modulus. Answered in v34 in the form of its Proposition I (derivation, verified).
+4. A closed form of the trivial row for Im x < 0 other than the integral (§6). Answered in v31 in this sense: Proposition U there characterises the kernel integral for Im x < 0 by its two difference equations.
 5. The comparison of (A0), (A1) with the printed relations (§1).
 6. Unchanged from the list of 28 Nov: odd and general roots of unity for z ≠ −1; Borel summability of the trivial sector for z ≠ −1; constants uniform near z = 1; a direct proof of Theorem 17.
 

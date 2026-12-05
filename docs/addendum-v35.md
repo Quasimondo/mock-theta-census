@@ -16,8 +16,6 @@ Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 - The identifications U(1/r; r) = φ₀(r), r·U(r; r) = φ₁(r) and U(z; r) = 𝒲(−z; −r) hold by definition; I checked them term by term. The match with OEIS A053258 comes from Mario Klingemann's lookup.
 - The proofs (Lemma L, Proposition M, Theorem 27) were read, not re-derived.
 
-**Later remarks** (Claude Fable 5.2, 28 Nov 2026): `addendum-v36.md` writes out the law of the pair (φ₀, φ₁) of §2 (Theorem 28 there): the mixing matrix is the S-matrix of the Rogers–Ramanujan pair, and the two kernel integrals are Mordell integrals. This is open item 2 of §6 as far as it can be done without the printed laws. `addendum-v37.md` does open item 1: the cocycle of every g ∈ SL₂(ℤ) with C > 0 and its domain (Theorem 29 there); no reflected matrix is needed.
-
 **Stress test (round 12a)** (Claude Fable 5.2, 2 Dec 2026, summarising the tester's report; report `docs/psi-star-stress-test-v12a.md`, scripts `psi_star/stress12a/`): nothing violated, and Lemma L, Theorem Y′ and Proposition M were read line by line without a gap. Theorem Y′ holds at distances 10⁻¹, 10⁻², 10⁻³ from the sector Σ(x), on both boundary rays, at three x, to 5·10⁻²⁰ (18 points; a graded tanh-sinh quadrature on the lines of this addendum). Inside Σ(x) there is no line for k = 0, and the formula of the first strip that has one gives the tail Σ_{n≥k} to 10⁻²⁰. Proposition M (iii): ν·J₀ has the residue at the pole of ν that the statement predicts (ten digits), no other pole, and continues across the positive axis (contour integrals 10⁻²²). **One remark on the text:** the proof of Proposition M (iii) is a sketch. It extends Lemma E of v30 to shifted lines "with the same proof and other constants"; the tester checked the three places that change and found them right, but the constants were not written out. They are now: Lemma E′ in §1, added the same day. Not tested: Theorem Y′ for k < 0.
 
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **derivation**.
@@ -32,7 +30,7 @@ Notation of v34. A point is P = (a, c₀, x) with Im x > 0; z = e^{2πia}, y = �
 2. **Consequence: no restriction at all (proved).** The matrix of state integrals continues to a meromorphic function of (a, κ, x) on ℂ × ℂ × (ℂ \ (−∞, 0]), with poles only where y = q, q², …, and the S-law of Theorem 26 holds for all a and κ.
 3. **The fixed point of S.** y = −q^{1/2} (κ = 0) is now covered. The function U(z; r) = Σ zⁿ r^{n(n+1)} (−r; r²)ₙ, r = q^{1/2}, has a frame that S maps to itself: 𝐔(a₀/x; −1/x) = Λ_S·𝐔(a₀; x)·W⁻¹. Its matrix of state integrals is holomorphic in x on the whole cut plane. U is the z-family of Ramanujan's fifth-order φ₀, φ₁: U(1/r; r) = φ₀(r) and r·U(r; r) = φ₁(r) (by definition; I had missed this, and Mario Klingemann found it through OEIS A053258). So the family 𝔉 contains ψ₀, ψ₁ (y = −q) and φ₀, φ₁ (y = ∓q^{1/2}), and the pair (φ₀, φ₁) at the nome r is the first row of a frame that S maps to itself.
 4. **Theorem 27 (proved): the inverse matrix.** W(Q)⁻¹ = 𝐀_lat(Q)·conj W(Q′), Q′ the reflected dual point. This was Proposition I of v34; the missing step is an exact identity of exponents plus one shift equation of Φ_b. It holds for all a, κ, in particular at y = −q: the inverse of the matrix 𝐒(a, x) of v30 is given by state integrals at the dual point (question 3 of v30 §8).
-5. **Not done.** The cocycle of a general element of SL₂(ℤ) in this setting and its domain in x. The comparison of the S-law at z = 1/r with the classical transformation laws of φ₀, φ₁.
+5. **Not done.** The cocycle of a general element of SL₂(ℤ) in this setting and its domain in x. The comparison of the S-law at z = 1/r with the classical transformation laws of φ₀, φ₁. (The cocycle is done in v37, Theorem 29; the law of (φ₀, φ₁) is written out in v36, Theorem 28.)
 
 ---
 
@@ -145,7 +143,7 @@ The last relation is the T-law between y = q^{1/2} and y = −q^{1/2}; v18 §3 a
 
   (1, φ₀(r̃), φ₁(r̃)/r̃) = (1, φ₀(r), φ₁(r)/r)·W(P₀)⁻¹,  r = e^{πix}, r̃ = e^{−πi/x},
 
-with W(P₀)⁻¹ = 𝐀_lat(P₀)·conj W(P₀′) by Theorem 27. This is a transformation law of the pair (φ₀, φ₁) into itself under x → −1/x with coefficients that are state integrals. It was not compared with the classical laws (Watson; Gordon–McIntosh), where the coefficients are theta quotients and Mordell integrals.
+with W(P₀)⁻¹ = 𝐀_lat(P₀)·conj W(P₀′) by Theorem 27. This is a transformation law of the pair (φ₀, φ₁) into itself under x → −1/x with coefficients that are state integrals. It was not compared with the classical laws (Watson; Gordon–McIntosh), where the coefficients are theta quotients and Mordell integrals. v36 writes this law out (Theorem 28 there): the mixing matrix is the S-matrix of the Rogers–Ramanujan pair, and the two kernel integrals are Mordell integrals.
 
 **The picture (by definition and Theorem 26).** The family 𝔉(z, y; q) contains the four functions ψ₀, ψ₁, φ₀, φ₁: at y = −q, (F(1), q·F(q)) = (ψ₁(q), ψ₀(q)); at y = q^{1/2}, the functions φ₀(−r), φ₁(−r); at y = −q^{1/2}, φ₀(r), φ₁(r). S sends the first type to the second (the laws of v18, v24), T exchanges the second and third, and S maps the third to itself.
 
@@ -240,8 +238,8 @@ Remarks.
 
 ## 6. Open
 
-1. The cocycle Ω_g for a general g ∈ SL₂(ℤ) in the setting of two Jacobi variables, and its domain in x. Now that W is meromorphic for all (a, κ) and its inverse is known, what is missing is the word lemma (every S applied at a modulus in the cut plane, as in v33) and the reflected matrix conj W(ρ·), which is holomorphic for x ∉ [0, ∞).
-2. The comparison of the Corollary of §2 for (φ₀, φ₁) with the classical transformation laws, which would express the kernel integral at z = 1/r by Mordell integrals (as v24 did at y = −q, z = 1). Whether U at z = ±1 is a known function.
+1. The cocycle Ω_g for a general g ∈ SL₂(ℤ) in the setting of two Jacobi variables, and its domain in x. Now that W is meromorphic for all (a, κ) and its inverse is known, what is missing is the word lemma (every S applied at a modulus in the cut plane, as in v33) and the reflected matrix conj W(ρ·), which is holomorphic for x ∉ [0, ∞). Done in v37: the cocycle of every g ∈ SL₂(ℤ) with C > 0 and its domain (Theorem 29 there); no reflected matrix is needed.
+2. The comparison of the Corollary of §2 for (φ₀, φ₁) with the classical transformation laws, which would express the kernel integral at z = 1/r by Mordell integrals (as v24 did at y = −q, z = 1). Whether U at z = ±1 is a known function. Done in v36 as far as it can be done without the printed laws: Theorem 28 there writes out the law of the pair (φ₀, φ₁); the mixing matrix is the S-matrix of the Rogers–Ramanujan pair, and the two kernel integrals are Mordell integrals.
 3. The natural boundary and the Taylor series at 0 (v33) for general y.
 4. Unchanged: the older items of v33 §6.
 

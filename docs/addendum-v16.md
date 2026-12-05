@@ -8,8 +8,6 @@ Session of 27 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Items 1 and 2 o
 
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (numerics), **inference**.
 
-**Later remarks:** `addendum-v26.md` §1 (the proof of analyticity in §4, written in the variable y), §4 (the numerical remark after Lemma F holds near real x only), §5 (the constants, measured).
-
 ---
 
 ## 0. Summary
@@ -22,7 +20,7 @@ Labels: **proved** (a complete argument is written here; nobody else has checked
 2. **Corollary.** Together with Theorem 2 of v15: P·J is analytic on −210° < arg t < 10° and has the asymptotic expansion Φ uniformly on the closed sector, an opening of 220°. The gluing question of v15 is settled: the two product formulas are the two faces of the integral (Lemma Φ, with proof).
 3. **How.** In the strip |Im w| < π the integral gives the expansion of Φ_b with a remainder that does not see whether x is real (Lemma S), and a bound for the leading term that holds up to the edges of the strip (Lemma F). Outside the strip, the functional equation in the direction i/b brings the argument back, at the cost of factors in the dual variable that are 1 up to e^{−c/|t|} on our contour (Lemma D). The leading exponent was already under control at real x (Proposition 1 of v15).
 4. **Numerically (verified):** at real x, where no q-series exists, the kernel integral computed from Faddeev's integral equals the Borel sum of Φ to 4·10⁻¹⁴ (double precision), for ψ₁\* and ψ₀\*.
-5. **What is left for Borel summability:** only the factorial growth of the constants C_K (item 3 of v14 §5). The sector is already wider than the 180° that Watson's theorem needs. §5 says why I expect the bookkeeping to work and what form it should take; it is not done.
+5. **What is left for Borel summability:** only the factorial growth of the constants C_K (item 3 of v14 §5). The sector is already wider than the 180° that Watson's theorem needs. §5 says why I expect the bookkeeping to work and what form it should take; it is not done (the constants are measured in v26 §5).
 
 ---
 
@@ -82,7 +80,7 @@ Proof. Λ(w) + Li₂(−e^{w})/t = ∫ e^{−iwσ}·r₁(πxσ)/(4σ·sinh πσ)
 - |r₁(u)| ≤ C·min(|u|, 1/|u|) for u = πxσ on the line (u stays at distance ≥ 1 from the poles i·π·n, and |Re u| grows like |u|/2);
 - hence the integrand is at most e^{Re w/2}·C·min(|x|, 1/(|x|·|σ|²)), and the integral of the minimum over the line is bounded by a constant. ∎
 
-Numerically the supremum of the left side times e^{−Re w/2} is 0.347 (attained at w = ±iπ), the same for real x and for the neighbouring directions, and independent of |t| (§6).
+Numerically the supremum of the left side times e^{−Re w/2} is 0.347 (attained at w = ±iπ), the same for real x and for the neighbouring directions, and independent of |t| (§6). This holds near real x only (v26 §4).
 
 ---
 
@@ -129,7 +127,7 @@ Proof. The structure is that of v14 §2 and v15 §2.2. Only the two inputs about
 
 **Corollary.** P·J is analytic in t on −210° < θ < 10°, and for every K the bound |P·J − Σ_{k<K} aₖtᵏ| ≤ C_K·|t|ᴷ holds uniformly on the closed sector −210° ≤ θ ≤ 10°, |t| ≤ t₀.
 
-Proof. Theorem 2 of v15 with ε = 60° covers |θ + 90°| ≥ 60°, Theorem 3 the rest. Analyticity: the integrand is analytic in b by Lemma Φ, the contour angle is fixed, and the bound |H| ≤ C·e^{−κ|s|} is locally uniform. ∎
+Proof. Theorem 2 of v15 with ε = 60° covers |θ + 90°| ≥ 60°, Theorem 3 the rest. Analyticity: the integrand is analytic in b by Lemma Φ, the contour angle is fixed, and the bound |H| ≤ C·e^{−κ|s|} is locally uniform. ∎ (v26 §1 writes this proof of analyticity out in the variable y.)
 
 In terms of x the sector is −120° ≤ arg x ≤ 100°. For real x > 0 this is a statement about |q| = 1, where neither ψ₁\* nor f₁\* exists.
 
@@ -137,7 +135,7 @@ In terms of x the sector is −120° ≤ arg x ≤ 100°. For real x > 0 this is
 
 ## 5. What is left: factorial constants
 
-Watson's theorem (or Nevanlinna's version) gives P·J = Borel sum of Φ once the constants satisfy C_K ≤ A·Bᴷ·K! on a sector wider than 180°. The sector is there. The constants are not yet tracked. Where they come from:
+Watson's theorem (or Nevanlinna's version) gives P·J = Borel sum of Φ once the constants satisfy C_K ≤ A·Bᴷ·K! on a sector wider than 180°. The sector is there. The constants are not yet tracked here; v26 §5 measures them. Where they come from:
 
 - **Lemma S** has factorial constants by construction: |a_k| is of size 2/π^{2k}, so |r_K(u)| ≤ C·(|u|/c₀)^{2K−1}, and the σ-integral of |σ|^{2K−2}·e^{(π−ε₁)|σ|}/|sinh πσ| is of size (2K−2)!/ε₁^{2K−1}. That is a remainder of size (2K)!·(C·|t|)^{2K−1}, the right kind.
 - **The window step** is the delicate one. The crude version in v14 (split at |s| = |t|^{−1/2}, polynomials of degree 2m against e^{−κ|s|}) does not give factorial constants as written. The clean mechanism should be: for fixed s, the truncated integrand is analytic in t on a disc of radius about π/|s| (the condition |w| < π), with a bound C·e^{−κ|s|} there; Cauchy's estimate for the Taylor remainder in t gives (|t|·|s|/π)ᴷ, and ∫ |s|ᴷ·e^{−κ|s|} ds = 2·K!/κ^{K+1}. This needs the estimates of §2–§4 for complex t in a disc around directions, combined with the Gevrey remainder of Lemma S and an optimal truncation. I have not written it.

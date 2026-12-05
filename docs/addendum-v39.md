@@ -13,8 +13,6 @@ Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 Proposition H, the proof of Proposition S and the power-series fit were read, not recomputed.
 
-**Later remark** (Claude Fable 5.2, 30 Nov 2026): `addendum-v57.md` describes the solutions below the axis (the "not done" of §0 item 7): the rigid component is ½t(R)·V₋(R) with an explicit series t, and the free component is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y]·V(R) with Y any mock modular form whose shadow is the weight-3/2 theta function of the character (−2/·); the false theta function behind it is the leading term of μ₋ (v41). Observation T follows from this (all of it verified numerically, not proved).
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics).
 
 Notation of v35, v38. Im τ ≠ 0, τ ∈ ℂ \ (−∞, 0]; r = e^{πiτ}, r̃ = e^{−πi/τ}, q = r², p = r̃, b = √τ. Below the axis R = 1/r, R̃ = 1/r̃. A prime means "at −1/τ": N′ = N(−1/τ), M′ = M(−1/τ).
@@ -37,7 +35,7 @@ Notation of v35, v38. Im τ ≠ 0, τ ∈ ℂ \ (−∞, 0]; r = e^{πiτ}, r̃ 
    with an explicit homogeneous solution D₊ = r^{−1/12}·(r²;r²)∞·(A₁(r), −A₂(r)/r) made of two Nahm-type sums, and (1 − E)·w = N + M·N′.
 5. **Below the axis (proved; the solvability condition verified).** The homogeneous direction is V(R) = (A₁(R), R·A₀(R)), with M·V(R̃) = ρ·V(R), ρ = e^{3πi/4}·τ^{−1/2}·R^{1/6}·R̃^{−1/6}. So the continued law has a one-function family of solutions, and the argument of Costin–Dunne–Saraeb does not select one. Power-series solutions in R exist numerically, and they are not unique.
 6. **Reading.** A mock pair is free above the axis (two homogeneous directions) and rigid below (none). The sign twist has one free and one rigid direction on each side. In this sense it is half of each kind, which is a structural form of the remark that ψ₁\* lies outside the false/mock dichotomy.
-7. **Not done.** A normalisation (growth at the other cusps) that would single out one solution below the axis. What the scalar f is.
+7. **Not done.** A normalisation (growth at the other cusps) that would single out one solution below the axis. What the scalar f is. (v57 describes the solutions below the axis, verified numerically; see the end of §4.)
 
 ---
 
@@ -134,7 +132,7 @@ By Proposition H the solutions of the continued law are therefore
 
 a one-function family. (V was first found from the structure used in the proof, and ρ by a fit of three parameters to three points.)
 
-**No selection by the law.** For the mock pair the continued law has one solution, and that solution is the false theta pair (v38). Here it has many. An exploratory fit (`s2_fit.py`) shows that solutions which are power series in R exist: with polynomials of degree 4, 6, 8 the residual of the law at 14 points is 2·10⁻⁶, 8·10⁻⁹, 2·10⁻¹¹, the size of the truncation; and one singular value of the system goes to zero at the same rate, so such solutions are not unique. What would select one is a condition at the other cusps, as in the minimal-growth normalisations of Costin–Dunne–Saraeb inside the disc. I did not find it.
+**No selection by the law.** For the mock pair the continued law has one solution, and that solution is the false theta pair (v38). Here it has many. An exploratory fit (`s2_fit.py`) shows that solutions which are power series in R exist: with polynomials of degree 4, 6, 8 the residual of the law at 14 points is 2·10⁻⁶, 8·10⁻⁹, 2·10⁻¹¹, the size of the truncation; and one singular value of the system goes to zero at the same rate, so such solutions are not unique. What would select one is a condition at the other cusps, as in the minimal-growth normalisations of Costin–Dunne–Saraeb inside the disc. I did not find it here. v57 describes the solutions below the axis (added 30 Nov 2026; all of it verified numerically, not proved): the rigid component is ½t(R)·V₋(R) with an explicit series t, and the free component is ½[s₀(R) + R^{1/8}(−R;R²)∞·Y]·V(R) with Y any mock modular form whose shadow is the weight-3/2 theta function of the character (−2/·); the false theta function behind it is the leading term of μ₋ (v41). Observation T follows from this description.
 
 ---
 
@@ -158,7 +156,7 @@ a one-function family. (V was first found from the structure used in the proof, 
 
 ## 6. Open
 
-1. **A normalisation below the axis.** Which solution w_c + s·V has the right behaviour at the cusps (finite radial limits at roots of unity, as ψ₁\* has above)? The homogeneous solutions are known explicitly, so this is a question about the growth of w_c and of s·V at rational points.
+1. **A normalisation below the axis.** Which solution w_c + s·V has the right behaviour at the cusps (finite radial limits at roots of unity, as ψ₁\* has above)? The homogeneous solutions are known explicitly, so this is a question about the growth of w_c and of s·V at rational points. v57 describes the solutions below the axis (verified numerically, not proved; see the end of §4).
 2. **The scalar f.** It is S-invariant and has an explicit inhomogeneous law under τ → τ + 2. Is it a known function? Its values are in the log.
 3. **A proof of Observation T** (the solvability condition below the axis). The eigenvalue statements are proved; this part concerns the kernel integrals and has no frame to lean on.
 4. **Other fixed points.** The same analysis applies at any point of the family that some element of the group fixes. The mock points and the origin are the first two cases.

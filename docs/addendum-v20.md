@@ -6,8 +6,6 @@ Session of 27 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Item 2 of `psi-
 
 Labels: **proved** (a complete argument is written here or in the addenda cited; nobody else has checked it), **verified** (numerics), **quoted**.
 
-**Later remarks:** `addendum-v25.md` (Lemma R3 and Theorem 9 for x₀ ≤ 1, X ≥ 2); `addendum-v26.md` §4 (the bracket in Lemma R2).
-
 ---
 
 ## 0. Summary
@@ -20,7 +18,7 @@ Labels: **proved** (a complete argument is written here or in the addenda cited;
 
    ψ₁\*(q₀) = P·[ J(1/(2b)) + I(1/(2b)) − I(−1/(2b)) ],  ψ₀\*(q₀) = e^{πi/X}·P·[ J(b + 1/(2b)) + I(b + 1/(2b)) − I(b − 1/(2b)) ],
 
-   with P = 2^{−1/2}·e^{π²/(12t) + t/6}/b and the three integrals of v12 taken with Faddeev's Φ_b at real b. So at an even root of unity the three sectors are three integrals, and the dual series have disappeared (W = p·W₃ = 1 there).
+   with P = 2^{−1/2}·e^{π²/(12t) + t/6}/b and the three integrals of v12 taken with Faddeev's Φ_b at real b. So at an even root of unity the three sectors are three integrals, and the dual series have disappeared (W = p·W₃ = 1 there). v25 extends this to X ≥ 2.
 2. **Theorem 10 (proved; §3).** As X → ∞ through even integers,
 
    ψ₁\*(e^{2πi/X}) = 3^{−1/4}·(X/2)^{1/2}·e^{Cl₂(π/3)·X/2π}·e^{2πi/3 − iπX/6}·(1 + O(1/X)),  ψ₀\*(e^{2πi/X}) = e^{2πi/3}·(the same)·(1 + O(1/X)).
@@ -50,13 +48,13 @@ Proof. Let q = ρq₀, δ = 1 − ρ, X·δ ≤ 1. It suffices to show Σ_{n≥M
 Proof. W(p) − 1 = Σ_{j≥1} (−1)ʲ p^{j²+j} (p;p²)ⱼ. Let δ = 1 − |p|, K = 3/2. |1 − pᵏ| ≤ k·Kδ and |1 − pᵏ| ≤ 1 + |p|ᵏ. Let j₁ = ⌊1/(2Kδ)⌋.
 
 - j ≤ j₁: |(p;p²)ⱼ| ≤ (2j − 1)!!·(Kδ)ʲ ≤ min(Kδ, √2·e^{−j}) (each factor (2i + 1)Kδ ≤ 1, and (2j − 1)!! ≤ √2·(2j/e)ʲ). The sum over these j tends to 0.
-- j > j₁: |(p;p²)ⱼ| ≤ √2·e^{−j₁}·Π_{i≥j₁} (1 + |p|^{2i+1}) ≤ √2·e^{−j₁}·exp(|p|^{2j₁+1}/(1 − |p|²)) ≤ C·exp(−(1/δ)·[1/(2K) − e^{−1/K + 2δ}/(2 − δ)]). For K = 3/2 the bracket tends to 1/3 − 0.257 = 0.077 > 0. With Σ_j |p|^{j²} = O(δ^{−1/2}) this part tends to 0.
+- j > j₁: |(p;p²)ⱼ| ≤ √2·e^{−j₁}·Π_{i≥j₁} (1 + |p|^{2i+1}) ≤ √2·e^{−j₁}·exp(|p|^{2j₁+1}/(1 − |p|²)) ≤ C·exp(−(1/δ)·[1/(2K) − e^{−1/K + 2δ}/(2 − δ)]). For K = 3/2 the bracket tends to 1/3 − 0.257 = 0.077 > 0 (v26 §4 returns to this bracket). With Σ_j |p|^{j²} = O(δ^{−1/2}) this part tends to 0.
 
 W₃ has the extra factors p^{2j} of modulus < 1. ∎
 
 **Lemma R3 (continuity at real x).** Let 0 < x₀ ≤ ¼. The integrals I(u), J(u) of v12 over L = e^{−10°·i}·ℝ, with Faddeev's Φ_b, for u ∈ {±1/(2b), b ± 1/(2b)}, are continuous in x on {Im x ≥ 0} near x₀.
 
-Proof. Φ_b(y) is analytic in (b, y) off its poles and zeros, and the zeros stay below L. By Lemmas F and D of v16 and the inversion relation, on L one has |1/Φ_b| ≤ C on the left half and |1/Φ_b| ≤ C·|e^{−w²/(2t)}| on the right half, with C uniform near x₀ (|t| is bounded away from 0 there, so the terms Li₂/t are bounded). The Gaussian factor e^{−w²/(2t)} of the integrand has modulus exp(−ρ²·sin 20°/(2|t|)) on L, and the remaining factors are e^{O(ρ)}. Dominated convergence. (For X = 4 the point x₀ = ¼ is on the edge of the range |x| ≤ ¼ of v16; the condition actually used there is Im(i/x) ≥ 2, which holds in a neighbourhood of ¼.) ∎
+Proof. Φ_b(y) is analytic in (b, y) off its poles and zeros, and the zeros stay below L. By Lemmas F and D of v16 and the inversion relation, on L one has |1/Φ_b| ≤ C on the left half and |1/Φ_b| ≤ C·|e^{−w²/(2t)}| on the right half, with C uniform near x₀ (|t| is bounded away from 0 there, so the terms Li₂/t are bounded). The Gaussian factor e^{−w²/(2t)} of the integrand has modulus exp(−ρ²·sin 20°/(2|t|)) on L, and the remaining factors are e^{O(ρ)}. Dominated convergence. (For X = 4 the point x₀ = ¼ is on the edge of the range |x| ≤ ¼ of v16; the condition actually used there is Im(i/x) ≥ 2, which holds in a neighbourhood of ¼.) ∎ v25 gives Lemma R3 for x₀ ≤ 1.
 
 **The path.** For x = 1/X + iε, ε → 0⁺: q = q₀·e^{−2πε} is radial, and p = e^{−πi/x} has |p| = exp(−πεX²/(1 + ε²X²)) and arg p = πε²X³/(1 + ε²X²) (mod 2π; X even). So p → 1 and |1 − p|/(1 − |p|) → 1: Lemma R2 applies.
 
@@ -64,7 +62,7 @@ Proof. Φ_b(y) is analytic in (b, y) off its poles and zeros, and the zeros stay
 
 ## 2. Theorem 9
 
-**Theorem 9.** For even X ≥ 4 the two identities of the summary hold.
+**Theorem 9.** For even X ≥ 4 the two identities of the summary hold. (v25 gives Theorem 9 for X ≥ 2.)
 
 Proof. For Im x > 0, v12 gives (with (κ/2)·𝓑₂ = P·I(1/(2b)), (κ/2)·𝓑₄ = P·I(−1/(2b)), −i·q^{1/4}·(κ/2)·𝓑₁ = q^{1/2}·P·I(b + 1/(2b)), i·q^{1/4}·(κ/2)·𝓑₃ = q^{1/2}·P·I(b − 1/(2b)), from Theorem C there)
 

@@ -10,8 +10,6 @@ Scripts and output are in `psi_star/v12/`.
 
 Labels: **proved** (a complete argument is written in this addendum; nobody else has checked it), **verified** (numerics), **inference**. Every intermediate identity of the proof was also checked numerically (§6).
 
-**Later remarks:** `addendum-v26.md` §4 (the powers p^{n²/2} in Theorem C mean e^{−πin²/(2x)}); `addendum-v27.md` §4 (the remark on the factor in the closing lemma of §4.1, reworded).
-
 ---
 
 ## 0. Summary
@@ -43,7 +41,7 @@ The integral of v11 is J(1/(2b)). Further
 - Ψ(z) = Σ_{n≥0} q^{n(n+1)/2}·zⁿ·(−q;q)ₙ, Ψ̌(z) = Σ_{n≥0} q^{n²+n}·zⁿ/(−q;q)ₙ, so ψ₁\* = Ψ(−1), ψ₀\* = q·Ψ(−q), f₁\* = Ψ̌(−1), f₀\* = Ψ̌(−1/q);
 - 𝒲(t) = Σ_{k≥0} (−t)ᵏ·p^{k²+k}·(p;p²)ₖ, so W(p) = 𝒲(1), W₃(p) = 𝒲(p²);
 - 𝒢₀(t) = Σ_{k≥0} t^{−k}·p^{2k²+k}/(p;p²)ₖ, 𝒢₁(t) = Σ_{k≥0} t^{−k}·p^{2k²+3k}/(p;p²)ₖ₊₁, so 𝒢₀(1) = F_b(p) − F_a(p), 𝒢₁(1) = F_a(p)/p;
-- D(u) = Σ_{k,n≥0} (−1)^{kn+n}·e^{πiu(bk + n/b)}·q^{k²/4}·p^{n²/2+n} / ((q;q)ₖ·(p²;p²)ₙ);
+- D(u) = Σ_{k,n≥0} (−1)^{kn+n}·e^{πiu(bk + n/b)}·q^{k²/4}·p^{n²/2+n} / ((q;q)ₖ·(p²;p²)ₙ); here, and in Theorem C, the power p^{n²/2} means e^{−πin²/(2x)} (v26 §4);
 - c = 2^{−1/2}·e^{−iπ/4}·q^{−1/24}·q̃^{1/24};
 - P = (−q;q)∞/(b·q^{1/8}·(p;p²)∞) (prefactor of v11), κ as in v10, 𝓑₁…𝓑₄ as in v6.
 
@@ -239,6 +237,8 @@ Notes on the table.
 - **Why their proof does not carry over.** Theorem 7 is proved by closing the contour downward and summing residues at poles of order two and three (the kernel poles in the lower half-plane sit on dilogarithm poles). Here the lower kernel poles are separate from the poles of 1/Φ_b (offset i/(2b)), and the integrand cannot be closed in either direction (§4.1, remark). The geometric series of step (A) and the Fourier step (C) replace the residue computation, and the one-sided dual series come from a recursion, not from higher-order poles.
 
 So this case has the structure of their trivial-connection row, in a variant with a single dilogarithm and a Gaussian factor. I did not find it in the pages I read, and I have not checked whether it follows from results elsewhere in that paper or in Wheeler's thesis.
+
+Continued in v27: §4 there rewords the remark on the factor in the closing lemma of §4.1.
 
 ---
 

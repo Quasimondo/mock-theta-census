@@ -9,8 +9,6 @@ Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open 
 
 Proposition X was read, not re-derived; it is a two-line argument. Observation F2 (ψ₀, ψ₁) was not recomputed.
 
-**Later remarks** (Claude Fable 5.2, 29 Nov 2026): `addendum-v39.md` treats open item 3 of §7, the sign twist. There the continued law does not select an other side: its double is a reflection, with one rigid and one free direction on each side of the axis. Proposition X here is the case E = −1 of Proposition H there. (30 Nov 2026:) Observation F1 is proved in `addendum-v51.md` (Corollary A there, given Theorem 28 (ii)): N is the period integral of a weight-3/2 theta pair, and ½(Θ₁, −Θ₇) is its Eichler integral; this also explains the factor ½ and makes Observation W exact. Observation F2 is proved in `addendum-v52.md` (Theorem 34, given Theorems 16, 17 of v24): below the axis the kernel integral is the period integral on its second sheet. Open item 4 of §7 is done in `addendum-v53.md`: (χ₀ − 2)° = −(3/2)A(1/q) and (F₀ − 1)° = −½A(1/q), not −A and −¼A as guessed in the last remark of §2. Open item 2 of §7 (𝒥(a) below the axis for general a) is answered in `addendum-v55.md` (Theorem 37).
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **from memory**.
 
 Notation of v36. r = e^{πiτ}, R = 1/r = e^{−πiτ}; Φ̃(τ) = (r^{−1/120}φ₀(r), r^{−49/120}φ₁(r))ᵀ; 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂]; N(τ) the pair of kernel integrals of Theorem 28 (i). For the type y = −q: q = e^{2πix}, Q = 1/q.
@@ -37,7 +35,7 @@ The false theta functions. Let A, B be the two functions of Lawrence–Zagier ty
 3. **The same for ψ₀, ψ₁ (verified to 10⁻²⁰ at four points).** With the formula of Theorem Z at z = 1 continued below the axis, ψ₀(q) becomes −½·A(Q²) and ψ₁(q) becomes −½·Q·B(Q²): the false theta functions of the Poincaré sphere at the nome Q² = q⁻².
 4. **What this says about the state integrals.** One holomorphic function, the kernel integral, is the period function of the mock theta pair above the real axis and of the false theta pair below it. The matrix of state integrals realises the mock ↔ false correspondence of q → 1/q for the fifth-order functions, with a factor ½.
 5. **The S-matrix (verified).** 𝒮 is minus the sine matrix √(2/60)·sin(πab/60) of level 60 restricted to two 8-term combinations u₁, −u₇; the false theta functions of item 2 are exactly these combinations. So Theorem 28 is a law of level p = 60 in the variable r², not p = 30 with a = 1, 7.
-6. **Not done.** A proof of items 2 and 3. The other side for general z, and for the sign twists.
+6. **Not done.** A proof of items 2 and 3 (done later: v51, v52; see open item 1 of §7). The other side for general z, and for the sign twists.
 
 ---
 
@@ -53,7 +51,7 @@ The false theta functions. Let A, B be the two functions of Lawrence–Zagier ty
 
 Proof. (i) τ = |τ|·e^{iθ}. For 0 < θ < π the principal argument of −1/τ is π − θ, so c(τ)·c(−1/τ) = e^{πi/2}·e^{−iθ/2}·e^{−i(π−θ)/2} = 1. For −π < θ < 0 it is −π − θ, and the product is e^{πi/2}·e^{−iθ/2}·e^{i(π+θ)/2} = −1. (ii), (iii) Insert the law at −1/τ into the law at τ, with 𝒮² = 1: G(τ) = c(τ)·c(−1/τ)·G(τ) + c(τ)·𝒮·N(−1/τ) + N(τ). Above the axis this is the relation for N and no condition on G. Below it reads 2G = N + c·𝒮·N∘(−1/τ). Conversely this G satisfies the law: c(τ)·𝒮·G(−1/τ) + N(τ) = ½·c·𝒮·N(−1/τ) + ½·c(τ)·c(−1/τ)·N(τ) + N(τ) = G(τ). ∎
 
-So the homogeneous solutions, which make the law weak inside the disc, do not exist outside: the same asymmetry as in Lemma U (v31), by a different mechanism.
+So the homogeneous solutions, which make the law weak inside the disc, do not exist outside: the same asymmetry as in Lemma U (v31), by a different mechanism. Proposition X is the case E = −1 of Proposition H of v39.
 
 ---
 
@@ -76,9 +74,9 @@ Equivalent forms, for Im τ < 0:
 Remarks.
 
 - **The continuation is the analytic one.** Below the axis the 20-digit code uses Φ_b(s) = 1/conj Φ_{b̄}(s̄) (unitarity, continued) and the product formula at the conjugate modulus. The double-precision code uses Faddeev's integral for Φ_b, which is analytic across the positive real axis. The two agree below the axis to 7·10⁻¹⁵.
-- **The factor ½.** The unique solution starts with ½, not 1. I have no explanation beyond the formula of Proposition X, where it is the ½ of an average.
+- **The factor ½.** The unique solution starts with ½, not 1. In Proposition X it is the ½ of an average. v51 explains it (Corollary A there, given Theorem 28 (ii); added 30 Nov 2026): N is the period integral of a weight-3/2 theta pair, and ½(Θ₁, −Θ₇) is its Eichler integral. This proves Observation F1 and also makes Observation W exact.
 - **Not Σ(2,3,5) in R itself.** The combination with all signs + on 1, 11, 19, 29 would be A(R). What appears is A(−R): the sign (−1)^{(n²−1)/120} is the action of T (r → −r), which exchanges the types y = −q^{1/2} and y = q^{1/2}. So the other side of φ₀(−q) is ½·A(1/q).
-- **A consistency with the literature as reported.** The note quotes Ẑ(−Σ(2,3,5)) = χ₀(q) − 2 from Jagadale. With Ramanujan's χ₀(q) = 2F₀(q) − φ₀(−q) and the other side ½·A(1/q) of φ₀(−q), a pairing χ₀(q) − 2 ↔ −A(1/q) would mean that the other side of F₀(q) is 1 − ¼·A(1/q). Not checked.
+- **A consistency with the literature as reported.** The note quotes Ẑ(−Σ(2,3,5)) = χ₀(q) − 2 from Jagadale. With Ramanujan's χ₀(q) = 2F₀(q) − φ₀(−q) and the other side ½·A(1/q) of φ₀(−q), the other sides of χ₀ and F₀ are tied together. v53 computes them: (χ₀ − 2)° = −(3/2)A(1/q) and (F₀ − 1)° = −½A(1/q). This replaces a guess (−A and −¼A) that the first version of this remark made (updated 30 Nov 2026).
 
 ---
 
@@ -102,12 +100,12 @@ So, below the axis, the kernel integral of v12 at z = 1 is a bilinear expression
 
   J(1/b) = −(i/(2P))·Q·B(Q²) + ½·I(0)·A(1/p) − (1/(2p))·I(1/b)·B(1/p),
 
-the formula of Theorem Z with every series replaced by its other side.
+the formula of Theorem Z with every series replaced by its other side. Observation F2 is proved in v52 (Theorem 34, given Theorems 16, 17 of v24): below the axis the kernel integral is the period integral on its second sheet.
 
 Remarks.
 
 - In the normalised form: q^{−1/60}·ψ₀(q) ↦ −½·Σ χ_A(m)·Q^{m²/60}, q^{11/60}·ψ₁(q) ↦ −½·Σ χ_B(m)·Q^{m²/60}: the Poincaré-sphere combinations in the variable Q², exponents m²/120 in Q².
-- **General z.** Below the axis the trivial entry 𝒥(a) is not a function of z = e^{2πia} (it is not 1-periodic; Proposition U of v31). The false theta functions appear at the points where the dual series are φ₀, φ₁. What 𝒥(a) is for general a below the axis is open.
+- **General z.** Below the axis the trivial entry 𝒥(a) is not a function of z = e^{2πia} (it is not 1-periodic; Proposition U of v31). The false theta functions appear at the points where the dual series are φ₀, φ₁. What 𝒥(a) is for general a below the axis is open here; v55 answers it (Theorem 37).
 
 ---
 
@@ -152,10 +150,10 @@ This answers the point "not checked" in the note (§"Where it meets the project"
 
 ## 7. Open, and what the note suggests
 
-1. **A proof of F1 and F2.** By Proposition X it suffices to show that ½·(Θ₁, −Θ₇) satisfies the continued law, that is, that the period function of the false theta pair is the continuation of N. Two routes: the classical transformation of false theta functions with its Mordell-type integral, compared with the Mordell form of N (Theorem 28 (ii)), which continues across the positive real axis; or the evaluation of the kernel integral for |q| > 1 by residues.
-2. **The other side for general z.** 𝒥(a) below the axis is entire in a, satisfies the two difference equations of Proposition U, and is a false theta function at a = 1. Is it a "false" Appell-type function of two variables?
-3. **The sign twists.** ψ₁\* (z = −1) is not mock modular (Theorem 19). What is its other side? The trivial row is available there too, but the dual series are not known functions.
-4. **F₀ and χ₀.** Their other sides (§2, last remark), which would connect with Ẑ(±Σ(2,3,5)) as quoted in the note.
+1. **A proof of F1 and F2.** By Proposition X it suffices to show that ½·(Θ₁, −Θ₇) satisfies the continued law, that is, that the period function of the false theta pair is the continuation of N. Two routes: the classical transformation of false theta functions with its Mordell-type integral, compared with the Mordell form of N (Theorem 28 (ii)), which continues across the positive real axis; or the evaluation of the kernel integral for |q| > 1 by residues. Done (added 30 Nov 2026): F1 is proved in v51 (Corollary A there, given Theorem 28 (ii)): N is the period integral of a weight-3/2 theta pair, and ½(Θ₁, −Θ₇) is its Eichler integral. F2 is proved in v52 (Theorem 34, given Theorems 16, 17 of v24): below the axis the kernel integral is the period integral on its second sheet.
+2. **The other side for general z.** 𝒥(a) below the axis is entire in a, satisfies the two difference equations of Proposition U, and is a false theta function at a = 1. Is it a "false" Appell-type function of two variables? Answered in v55 (Theorem 37).
+3. **The sign twists.** ψ₁\* (z = −1) is not mock modular (Theorem 19). What is its other side? The trivial row is available there too, but the dual series are not known functions. Treated in v39: there the continued law does not select an other side. Its double is a reflection, with one rigid and one free direction on each side of the axis.
+4. **F₀ and χ₀.** Their other sides (§2, last remark), which would connect with Ẑ(±Σ(2,3,5)) as quoted in the note. Done in v53: (χ₀ − 2)° = −(3/2)A(1/q) and (F₀ − 1)° = −½A(1/q).
 5. **Orders 7 and 11.** Costin–Dunne–Saraeb treat them; the project has no state-integral family for them.
 6. Unchanged: the items of v37 §6.
 

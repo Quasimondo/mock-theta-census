@@ -6,8 +6,6 @@ Session of 27 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). The one bound l
 
 Labels: **proved** (a complete argument is written here or in the addenda cited; nobody else has checked it), **verified** (numerics).
 
-**Later remarks:** `addendum-v27.md` §1 (Theorem 15 with its error written out in κ = X·Vol/2π; it is not uniform near z = 1), §3 (Lemma J: the contour turn is pointwise in x; the lemma holds for x ≤ 1).
-
 ---
 
 ## 0. Summary
@@ -42,7 +40,7 @@ Proof.
 
 Remarks.
 
-- The bound holds for every real x in the range, not only asymptotically. For a = ½ it is 0.3536, and the true value tends to 1/3.
+- The bound holds for every real x in the range, not only asymptotically. For a = ½ it is 0.3536, and the true value tends to 1/3. By v27 §3 the turn of the contour is pointwise in x, and the lemma holds for x ≤ 1.
 - Off the real axis the argument does not apply as it stands (|Φ_b| ≠ 1 on the real line for complex b); there the bound for a = ½ is the one of v15/v16.
 
 ---
@@ -63,7 +61,7 @@ Proof. Theorem 14 of v22: F(z; q₀) = i·P·e^{−πia}·[J(a/b) − I((a−1)/
 - |i·P·e^{−πia}·J(a/b)| ≤ 1/(2√2·sin πa) by Lemma J.
 - |P·I(a/b)| = O(X^{1/2}·e^{−Vol(z)·X/2π}) by Theorem 7 of v19 at real x (its saddle value has Im V = +Vol(z)), and |z^X| = 1. ∎
 
-So for every z on the unit circle other than 1, the finite sums F(z; e^{2πi/X}) at even X grow at the rate of an ideal tetrahedron's volume, with the shape W determined by z·W·(1 + W) = 1; the constant and the phase are those verified in v18 §2.2. The constants in the O-terms depend on a and degenerate as z → 1, where Vol(z) → 0 and the bound for E blows up.
+So for every z on the unit circle other than 1, the finite sums F(z; e^{2πi/X}) at even X grow at the rate of an ideal tetrahedron's volume, with the shape W determined by z·W·(1 + W) = 1; the constant and the phase are those verified in v18 §2.2. The constants in the O-terms depend on a and degenerate as z → 1, where Vol(z) → 0 and the bound for E blows up. v27 §1 writes Theorem 15 out with its error in κ = X·Vol/2π; it is not uniform near z = 1.
 
 **For z = −1.** Lemma J at a = ½ replaces the reference to v16 (Theorem 3) in the proofs of Theorem 10 (v20) and Theorem 12 (v21). The chain for those two theorems is then: v12 (formula), v16 Lemmas Φ, F, D and v19 (state integrals at real x), v20/v21 (radial limits), and Lemma J; the descent inequality of v15 and the uniform bound for the kernel integrand are needed only for Borel summability (v17) and the law inside the disk (v19 Theorem 8).
 
@@ -86,7 +84,7 @@ The extrapolated agreement of F with the prediction to 10⁻²⁶ … 10⁻³⁶
 
 1. Odd X for z ≠ −1. By the census (README item 10) F(z) then grows only when z^X is close to 1; the dual nome tends to −1 and the dual series 𝒲(T) need the treatment of v21 with the extra variable T.
 2. The asymptotic expansion of P·J(a/b) (expected 1/(1 − 2z) + …) and its Borel summability for a ≠ ½.
-3. z → 1: the constants degenerate; the mock theta case z = 1 itself is of a different kind (v18 §3).
+3. z → 1: the constants degenerate (v27 §1: in κ = X·Vol/2π the error of Theorem 15 is not uniform near z = 1); the mock theta case z = 1 itself is of a different kind (v18 §3).
 4. The remaining items of v19 §8, v20 §5, v21 §5, v22 §7.
 
 ---

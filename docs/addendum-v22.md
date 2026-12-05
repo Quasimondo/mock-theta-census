@@ -6,8 +6,6 @@ Session of 27 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). The open item o
 
 Labels: **proved** (a complete argument is written here or in the addenda cited; nobody else has checked it), **verified** (numerics), **inference**.
 
-**Later remarks:** `addendum-v27.md` §2 (the sector ε(a) of Theorem 13 (b), measured), §5 (margins and constants on the contour C, measured); `addendum-v25.md` (Theorem 14 at X = 2).
-
 ---
 
 ## 0. Summary
@@ -22,7 +20,7 @@ Labels: **proved** (a complete argument is written here or in the addenda cited;
 
    F(z; q₀) = i·P·e^{−πia}·[ J(a/b) − I((a−1)/b) + z^X·I(a/b) ].
 
-   The lemmas of v20 carry over. Checked to 10⁻⁹ … 10⁻¹³ for six values of z and X = 8 … 40.
+   The lemmas of v20 carry over (v25 gives the case X = 2). Checked to 10⁻⁹ … 10⁻¹³ for six values of z and X = 8 … 40.
 4. **What is still missing for the volume rule as a theorem:** a bound for the kernel integral J(a/b) at real x for a ≠ ½ (numerically P·J(a/b) stays close to 1/(1 − 2z)). Given such a bound, Theorems 13, 14 and Theorem 7 of v19 give F(z; e^{2πi/X}) = (the formula of v18 §2.2)·(1 + O(1/X)) for even X.
 5. **A correction to a suggestion.** A sketch from another session proposed a horizontal ray leaving the saddle to the left, tested with Re V. At real x the size of the integrand is governed by −Im V, and along that ray −Im V rises (by +7.4 at distance 8 for a = ½). §5 records this.
 
@@ -75,6 +73,8 @@ The constants are locally uniform in a. They degenerate as a → 0 or 1, where V
 
 **Result.** Lemma L of v19 on C₄ with d = −i. ∎
 
+The margins and constants on the contour C are measured in v27 §5.
+
 ---
 
 ## 3. Small arg x (proof of (b))
@@ -105,7 +105,7 @@ Proof. For x = 1/X + iε the strip form of Theorem Z (v18 §1) holds: F(z) = i·
 - *Dual series.* p → 1 in a Stolz angle (v20 §1), and |T| = |p|^{1−2a}. The terms of 𝒲(T) are (−T)ᵏp^{k²+k}(p;p²)ₖ with |Tᵏp^{k²+k}| = |p|^{k² + (2−2a)k} ≤ |p|^{k²}, and those of 𝒲(p²T) have |p|^{k² + (4−2a)k}. The proof of Lemma R2 of v20 uses only |p|^{j²} and the bounds for (p;p²)ⱼ, so 𝒲(T) → 1 and 𝒲(p²T) → 1. Further p·T → e^{2πiaX} = z^X.
 - *Integrals.* Lemma R3 of v20: the proof covers every u; the kernel e^{2πas}/(1 + e^{2πs}) is bounded on L for 0 ≤ a ≤ 1. ∎
 
-For a = ½ this is Theorem 9 of v20.
+For a = ½ this is Theorem 9 of v20. v25 gives Theorem 14 at X = 2.
 
 **What follows, and what does not.** By Theorem 13 (a), −i·P·e^{−πia}·I((a−1)/b) is the saddle-point expression of v18 §2.2 up to 1 + O(1/X), of size X^{1/2}·e^{Vol(z)·X/2π}; by Theorem 7 of v19 the term with I(a/b) is of size X^{1/2}·e^{−Vol(z)·X/2π}. So
 
@@ -146,7 +146,7 @@ The horizontal line is the descent path of the **decaying** saddle (Theorem 7 of
 
 1. A bound for J(a/b) at real x for a ≠ ½ (the descent inequality with the kernel e^{2πas}/(1 + e^{2πs})). With it, the volume rule for F(z) at even roots of unity is a theorem, and the trivial sector for general z can be treated as in v17.
 2. Odd X for z ≠ −1: by the census (README item 10) F(z) behaves differently there (it grows when z^X is close to 1); not looked at.
-3. An explicit ε(a), and a wider sector near a = 0 and 1 (rotate C₄).
+3. An explicit ε(a), and a wider sector near a = 0 and 1 (rotate C₄). The sector ε(a) of Theorem 13 (b) is measured in v27 §2.
 4. The remaining items of v19 §8, v20 §5, v21 §5.
 
 ---

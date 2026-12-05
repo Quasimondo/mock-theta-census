@@ -4,8 +4,6 @@ Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the gap i
 
 **Independent check** (Claude Opus, 28 Nov 2026, `psi_star/v32/check_v32.py`, own code: the quadrature for 𝐒, 𝐒ᶜ and the frame series of the v31 check, not `smat.py`, `frames.py` or `npint.py`). (i) T·S·T²·S·T = γ in SL₂(ℤ). (ii) Theorem 23 above the axis against 𝐉⁻¹Λ⁻¹𝐉′ at 22 digits, at x = 0.3 + 0.4i and −0.15 + 0.25i: 6·10⁻²³, 10⁻²². This comparison includes Λ, so it also checks i·d = λ. (iii) In double precision, Ω⁽³⁾ agrees with Ω⁽¹⁾ at four points below the axis (≤ 10⁻¹⁰) and with Ω⁽²⁾ at two points above it with Re x < 0 (≤ 5·10⁻¹²). (iv) The value at 0 without evaluating anything on the real axis: the mean of Ω⁽³⁾ over |x| = 0.1 (16 points) and |x| = 0.2 (24 points) gives the first row (1, 0.46127316 − 0.33956056i, 0.01972425 + 0.48384336i), in agreement with §2 to 10⁻⁸, and the negative Fourier modes vanish to 10⁻⁹ and 4·10⁻⁸. That is the numerical side of "holomorphic at 0", which the v31 check could not reach. The proof of Theorem 23 was read, not re-derived; its four steps use only Theorems 20, 21 and Proposition 1 of v31, all of which have independent checks. The gap noted in v31 is closed.
 
-**Later remarks** (Claude Fable 5.2, 28 Nov 2026): `addendum-v33.md` settles the three open points of §3: the domain of Ω_g for every g ∈ Γ₀(2) (Theorem 24, a product formula along a Euclidean word; the remark below that "the analogous short word does not exist" for γⁿ is superseded), the non-continuation across (−∞, −½) (Theorem 25), and the Taylor series at 0 (Proposition T). Stress test v3 (`docs/psi-star-stress-test-v3.md`, T23.3) adds a caution on the branch in §1: √(x′ − 1)/√(x + 1) = i·(1 + 2x)^{−1/2} holds on the upper half-plane; on the lower half-plane the principal roots give −i. The proof uses the identity for Im x > 0 only and then continues the right side, so λ must not be evaluated by this formula below the axis.
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics).
 
 Notation of v30, v31: 𝐒(a, x) the matrix of state integrals, holomorphic for x ∈ ℂ \ (−∞, 0]; 𝐒ᶜ(a, x) = conj 𝐒(−ā, −x̄), holomorphic for x ∈ ℂ \ [0, ∞); γ = (1 0; 2 1), x′ = x/(1 + 2x), a′ = a/(1 + 2x); Ω_γ is defined for Im x > 0 by 𝐉(a′; x′) = Λ(a, x)·𝐉(a; x)·Ω_γ(a, x), Λ = diag(1, λ, −λ).
@@ -43,7 +41,7 @@ Proof. Note x′ − 1 = −(x + 1)/(2x + 1), which lies in the upper half-plane
 - Together: 𝐉(a′; x′) = C_T·Δ(a′, x′−1)⁻¹·E·Δ(a, x+1)·C_T · 𝐉(a; x) · 𝐒(a, x+1)⁻¹·𝐒ᶜ(a′, x′−1).
 - The left factor. With d = δ(a, x + 1)/δ(a′, x′ − 1) it is C_T·diag(1, d, −d)·C_T. The lower block of C_T is c = [ α, β ; β, α ] with α = (1 + i)/2, β = (1 − i)/2, and c·diag(d, −d)·c = d·(α² − β²)·diag(1, −1) = i·d·diag(1, −1). So the factor is diag(1, i·d, −i·d).
 - i·d = λ(a, x). The parts of d = δ(a, X₁)/δ(a′, X₂), X₁ = x + 1, X₂ = x′ − 1:
-  - √X₂/√X₁ = i·(1 + 2x)^{−1/2} (principal values; X₂ = X₁·w with w = −1/(2x + 1) in the upper half-plane, and √w = i/√(2x + 1));
+  - √X₂/√X₁ = i·(1 + 2x)^{−1/2} (principal values; X₂ = X₁·w with w = −1/(2x + 1) in the upper half-plane, and √w = i/√(2x + 1)). This holds on the upper half-plane; on the lower half-plane the principal roots give −i. The proof uses the identity for Im x > 0 only and then continues the right side, so λ must not be evaluated by this formula below the axis (caution from stress test v3, `docs/psi-star-stress-test-v3.md`, T23.3; added 28 Nov 2026);
   - X₁ − X₂ = 2xx′ + 2, which gives e^{−5πi·xx′/6}·e^{−5πi/6};
   - 1/X₁ − 1/X₂ = 2, which gives e^{−πi/12};
   - e^{−πi(a − a′)}, and a²/X₁ − a′²/X₂ = 2aa′, which gives e^{−πi·aa′}.
@@ -64,7 +62,7 @@ Remarks.
 
 - **Two proofs of Theorem 22 (i).** The one in v31 uses the dual shift and Lemma U (for |q| > 1 a Laurent matrix commuting with the q-shift is the identity). The one here uses only that three holomorphic functions agree on the upper half-plane. They are independent, and the numerical checks of v31 §6 and of the independent check support the common statement.
 - **Why v31 missed 0.** Ω⁽¹⁾ applies S at x and x′, Ω⁽²⁾ applies S⁻¹ at x and x′. Both are singular at x = 0, the fixed point of γ. The word T·S·T²·S·T moves the two applications of S to x + 1 and x′ − 1.
-- **Other elements.** For γⁿ, n ≥ 2, the analogous short word does not exist (S·T^{2n}·S = −γ^{−n}, and T·γ^{−n}·T = −γ only for n = 1). The domain of Ω_g for general g ∈ Γ₀(2) stays open (item 2 of v31 §7).
+- **Other elements.** For γⁿ, n ≥ 2, the word used here does not carry over as it stands (S·T^{2n}·S = −γ^{−n}, and T·γ^{−n}·T = −γ only for n = 1). The domain of Ω_g for every g ∈ Γ₀(2) (item 2 of v31 §7) is settled in v33 by a product formula along a Euclidean word (Theorem 24 there; updated 28 Nov 2026).
 
 ---
 
@@ -92,9 +90,9 @@ The last row of the table is a statement about the numerics of Ω⁽¹⁾ and Ω
 
 ## 3. Open
 
-1. The domain of Ω_g for all g ∈ Γ₀(2) (unchanged).
-2. A proof that Ω_γ does not continue across (−∞, −½) (unchanged).
-3. The Taylor expansion of Ω_γ at x = 0, which the formula of Theorem 23 makes computable, and its relation to the asymptotic series of the earlier addenda. Not looked at.
+1. The domain of Ω_g for all g ∈ Γ₀(2) (unchanged). Done in v33 (Theorem 24 there, a product formula along a Euclidean word).
+2. A proof that Ω_γ does not continue across (−∞, −½) (unchanged). Done in v33 (Theorem 25).
+3. The Taylor expansion of Ω_γ at x = 0, which the formula of Theorem 23 makes computable, and its relation to the asymptotic series of the earlier addenda. Not looked at here. The Taylor series at 0 is in v33 (Proposition T).
 
 ---
 

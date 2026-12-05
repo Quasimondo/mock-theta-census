@@ -87,7 +87,7 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 19 | v28 | proved | a), (b: proved [no label in the header; a proof follows the statement] |  |  |
 | Theorem 20 | v30 | proved | proved |  |  |
 | Theorem 21 | v30 | proved | proved |  |  |
-| Theorem 22 | v31 | proved | proved |  | a note at the top of v31 |
+| Theorem 22 | v31 | proved | proved |  |  |
 | Theorem 23 | v32 | proved | proved |  |  |
 | Theorem 24 | v33 | proved | proved): all of Γ₀(2 |  |  |
 | Theorem 25 | v33 | proved | proved |  |  |
@@ -339,7 +339,7 @@ Check: check note, `psi_star/v18/check_rr.py`. In the consolidated documents: fa
 
 ### v19. addendum v19 (asymptotics of the state integrals; the laws of v5 for ψ₁\*, ψ₀\*, f₁\*, f₀\* are theorems)
 
-Check: check note, `psi_star/v19/check_thm68.py`; 1 later remark. In the consolidated documents: ψ*, family.
+Check: check note, `psi_star/v19/check_thm68.py`. In the consolidated documents: ψ*, family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -462,11 +462,11 @@ Check: check note, `psi_star/v30/check_v30.py`; 1 later remark. In the consolida
 
 ### v31. addendum v31 (the cocycle Ω_γ continues across (−½, 0): proof)
 
-Check: check note, `psi_star/v31/check_v31.py`; 2 later remarks. In the consolidated documents: family.
+Check: check note, `psi_star/v31/check_v31.py`; 1 later remark. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Theorem 22 | proved | proved |  | a note at the top of v31 |
+| Theorem 22 | proved | proved |  |  |
 | Lemma U | proved | proved |  |  |
 | Lemma U0 | proved | proved; v30 §6 for c = 1 |  |  |
 | Proposition 1 | proved | proved |  |  |
@@ -475,7 +475,7 @@ Check: check note, `psi_star/v31/check_v31.py`; 2 later remarks. In the consolid
 
 ### v32. addendum v32 (the cocycle Ω_γ at x = 0: one formula on the whole domain)
 
-Check: check note, `psi_star/v32/check_v32.py`; 1 later remark. In the consolidated documents: family.
+Check: check note, `psi_star/v32/check_v32.py`. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -483,7 +483,7 @@ Check: check note, `psi_star/v32/check_v32.py`; 1 later remark. In the consolida
 
 ### v33. addendum v33 (the cocycle on all of Γ₀(2), the natural boundary, and the Taylor series at 0)
 
-Check: check note, `psi_star/v33/check_v33_exact.py`; 2 later remarks. In the consolidated documents: family.
+Check: check note, `psi_star/v33/check_v33_exact.py`; 1 later remark. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -492,22 +492,22 @@ Check: check note, `psi_star/v33/check_v33_exact.py`; 2 later remarks. In the co
 | Lemma Σ | proved | proved |  |  |
 | Lemma B | proved | proved |  |  |
 | Lemma W | proved | the word; proved |  |  |
-| Proposition T | proved | proved |  | a note at the top of v33 |
+| Proposition T | proved | proved |  |  |
 
 ### v34. addendum v34 (the second Jacobi variable: 𝔉(z, y; q) for general y, and the full modular group)
 
-Check: check note, `psi_star/v34/check_v34_36.py`; 1 later remark. In the consolidated documents: family.
+Check: check note, `psi_star/v34/check_v34_36.py`. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Theorem 26 | proved | proved |  |  |
-| Theorem Y | proved | proved |  | a note at the top of v34 |
+| Theorem Y | proved | proved |  |  |
 | Proposition E′ | proved | proved |  |  |
-| Proposition I | proved | a derivation here, verified, see §5; proved in v35: Theorem 27 there |  | a note at the top of v34 |
+| Proposition I | proved | a derivation here, verified, see §5; proved in v35: Theorem 27 there |  |  |
 
 ### v35. addendum v35 (the second variable without restriction: all y, the fixed point of S, and the inverse matrix)
 
-Check: check note, `psi_star/v34/check_v34_36.py`; stress-test note; 1 later remark. In the consolidated documents: family.
+Check: check note, `psi_star/v34/check_v34_36.py`; stress-test note. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -519,7 +519,7 @@ Check: check note, `psi_star/v34/check_v34_36.py`; stress-test note; 1 later rem
 
 ### v36. addendum v36 (the law of φ₀, φ₁ into itself, and its kernel integrals as Mordell integrals)
 
-Check: check note, `psi_star/v34/check_v34_36.py`; 1 later remark. In the consolidated documents: family.
+Check: check note, `psi_star/v34/check_v34_36.py`. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -538,25 +538,25 @@ Check: check note (spot check), `psi_star/v37/check_v37.py`. In the consolidated
 
 ### v38. addendum v38 (the other side of the real axis: the kernel integrals turn mock theta functions into false theta functions)
 
-Check: check note (spot check), `psi_star/v38/check_v38.py`; 1 later remark. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v38/check_v38.py`. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Proposition X | proved | proved |  | a note at the top of v38 |
-| Observation F1 | proved, given | verified here, 20 digits, five τ with Im τ < 0, real parts from −0.3 to 2.3; proved, given Theorem 33 of v51: Corollary A there is this statement | Theorem 33 (v51) | Corollary A (v51); a note at the top of v38 |
-| Observation F2 | proved, given | verified here, 20 digits; proved, given Theorem 34 of v52, which is this statement | Theorem 34 (v52) | Theorem 34 (v52); a note at the top of v38 |
-| Observation W | proved | verified here to 10⁻¹⁴; a finite identity, proved by exact arithmetic in v51: identity (F0) there |  | a note at the top of v38 |
+| Proposition X | proved | proved |  |  |
+| Observation F1 | proved, given | verified here, 20 digits, five τ with Im τ < 0, real parts from −0.3 to 2.3; proved, given Theorem 33 of v51: Corollary A there is this statement | Theorem 33 (v51) | Corollary A (v51) |
+| Observation F2 | proved, given | verified here, 20 digits; proved, given Theorem 34 of v52, which is this statement | Theorem 34 (v52) | Theorem 34 (v52) |
+| Observation W | proved | verified here to 10⁻¹⁴; a finite identity, proved by exact arithmetic in v51: identity (F0) there |  |  |
 
 ### v39. addendum v39 (the sign twist at the fixed point: half determined, on both sides of the real axis)
 
-Check: check note (spot check), `psi_star/v39/check_v39.py`; 1 later remark. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v39/check_v39.py`. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Proposition H | proved | proved |  |  |
 | Proposition S | proved, given | proved, given Theorem 26 | Theorem 26 (v34) |  |
 | Proposition T | proved, given | proved, given Theorem 20 of v30 | Theorem 20 (v30) |  |
-| Observation T | proved, given | verified here, 20 digits, three τ with Im τ < 0; proved, given Theorem 45 of v61: see the proof below | Theorem 45 (v61) | a note at the top of v39 |
+| Observation T | proved, given | verified here, 20 digits, three τ with Im τ < 0; proved, given Theorem 45 of v61: see the proof below | Theorem 45 (v61) |  |
 
 ### v40. addendum v40 (the scalar of the sign twist: one integer q-series with a scalar law)
 

@@ -4,11 +4,7 @@ Session of 27 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). The main gap na
 
 **Independent check** (Claude Opus, 27 Nov 2026, `psi_star/v19/check_thm68.py`, own code without `common.py`): Theorem 8 tested directly against the q-series. ψ₁\* and ψ₀\* summed from their definitions at arg x = 1°, 5°, 10° and |x| = 1/50 … 1/400 (|ψ₁\*| up to 10²⁷), divided by the growing term A·t^{−1/2}·e^{5πi/12}·e^{−S̄/t}·W(p) (for ψ₀\*: −A·e^{iπ/12}·…): (ratio − 1)/t converges to 0.2507 + 0.0320i, i.e. the first correction s̄₁ = 1/4 + i√3/54 of v5, in all three directions, and for ψ₀\* to about −0.084 + 0.032i. Theorem 6 for the growing integral I(−1/(2b)) by direct quadrature with an own Φ_b at arg x = 10°, |x| = 1/6, 1/12, 1/24: (I/asymptotic − 1)/t stays at 0.07 … 0.10 + 0.04 … 0.09i, consistent with O(t) and with the 0.055·|t| of §7 after the factor c·p^{1/8}. The Γ₂ inequality of §5 holds with constant −0.082 (claim −0.015) on a grid of 41 values of τ ∈ [0, 0.2]. The contour estimates themselves were read, not rechecked line by line.
 
-**Later remark** (4 Dec 2026, `docs/addendum-v124.md`; after an audit by another model). Two assertions in §5 that were stated without a reason now have one in the text: Im Li₂(re^{iθ}) ≥ 0 for 0 < r < 1, 0 ≤ θ ≤ π, and H_τ(w₀) > 0.19. Nothing else is changed.
-
 Labels: **proved** (a complete argument is written here or in the addenda cited; nobody else has checked it), **verified** (numerics), **inference**.
-
-**Later remarks:** `addendum-v26.md` §2 (Lemma L holds for |t| ≤ t₁; the integrals with the factor e^{w} on the descent contours at real x), §3 (Theorem 7 holds for 0 ≤ arg x ≤ 60° for every a).
 
 ---
 
@@ -26,7 +22,7 @@ Labels: **proved** (a complete argument is written here or in the addenda cited;
    ψ₁\*(q) = 𝒮[Φ₁](t) + (π/√3)^{1/2}·t^{−1/2}·[ e^{5πi/12}·e^{−S̄/t}·W(p)·(1 + O(t)) + e^{−5πi/12}·e^{−S/t}·p·W₃(p)·(1 + O(t)) ],
 
    and the same for f₁\* with (2𝒮, −2F_a, −2F_b), and for ψ₀\*, f₀\*. This is the forward law of v5 with its constants, now with a Borel sum, exact dual functions, and error terms. It holds however x approaches 0 inside the sector.
-3. **Theorem 7 (proved; §4).** For every 0 < a < 1 the decaying state integral I(a/b) of the z-family has the saddle-point asymptotics at the root W in the lower half-plane (v18 §2.3), for 0 ≤ arg x ≤ ε(a).
+3. **Theorem 7 (proved; §4).** For every 0 < a < 1 the decaying state integral I(a/b) of the z-family has the saddle-point asymptotics at the root W in the lower half-plane (v18 §2.3), for 0 ≤ arg x ≤ ε(a). By v26 §3 this holds for 0 ≤ arg x ≤ 60°, for every a.
 4. **How.** Explicit contours on which the size of the integrand is given by closed formulas. Decaying case: the horizontal line through the saddle; the derivative of the height along it is a difference of two arguments of points on a ray, hence monotone. Growing case (z = −1): a ray from iπ, the imaginary axis from iπ to 0, and the positive real axis; on these the height is a quadratic, a Clausen function, and π·r. The bounds for Φ_b are those of v16.
 5. **Not done:** the growing integral I((a−1)/b) for a ≠ ½ (the volume rule for general z stays a verified derivation); radial limits to roots of unity; arg x > 11° for the growing pair.
 
@@ -61,7 +57,7 @@ Proof. (i) For Re w ≤ 0 this is Lemma F of v16. For Re w ≥ 0 the inversion r
 
 Then ∫_Γ E dw = (2πt/(−V″(w\*)))^{1/2}·e^{V(w\*)/t}·(1 + O(|t|)), the square root being the one whose quotient by d has positive real part; the O is uniform.
 
-Proof. Outside |w − w\*| ≤ |t|^{1/3} the integrand is O(e^{−c′|t|^{−1/3}}) times e^{cos ε·H_τ(w\*)/|t|}, by (L1), (L2). Inside, with w = w\* + s·d: V = V\* + V″s²d²/2 + V‴s³d³/6 + O(s⁴); (L1) gives Re(−V″d²/t) ≥ c/|t|; expand exp((V‴s³d³/6 + O(s⁴))/t) = 1 + V‴s³d³/(6t) + O(s⁴/|t| + s⁶/|t|²); the odd term integrates to 0 and the Gaussian moments of the rest are O(|t|). ∎
+Proof. Outside |w − w\*| ≤ |t|^{1/3} the integrand is O(e^{−c′|t|^{−1/3}}) times e^{cos ε·H_τ(w\*)/|t|}, by (L1), (L2). Inside, with w = w\* + s·d: V = V\* + V″s²d²/2 + V‴s³d³/6 + O(s⁴); (L1) gives Re(−V″d²/t) ≥ c/|t|; expand exp((V‴s³d³/6 + O(s⁴))/t) = 1 + V‴s³d³/(6t) + O(s⁴/|t| + s⁶/|t|²); the odd term integrates to 0 and the Gaussian moments of the rest are O(|t|). ∎ (v26 §2: the lemma holds for |t| ≤ t₁.)
 
 ---
 
@@ -78,7 +74,7 @@ with principal roots. For Im x > 0 this is item 1 of the summary, by Theorem C o
 
   I(a/b) = (1/(2πb))·(2πt·(1 + W)/(1 + 2W))^{1/2}·e^{V(w₁)/t}·(1 + O(t)),  −Im V(w₁) = −Vol(z) < 0,
 
-with the principal root. For a = ½ one can take ε = 60°.
+with the principal root. For a = ½ one can take ε = 60°. By v26 §3 one can take ε(a) = 60° for every a.
 
 ---
 
@@ -90,7 +86,7 @@ a′ = a ∈ (0, 1). Write η₁ = Im w₁ = arg W ∈ (−π, 0), r₁ = Re w�
 - **Contour.** The horizontal line w = r + iη₁. It lies in the strip, at distance π − |η₁| from its edges.
 - **Height at τ = 0.** d/dr Im V(r + iη₁) = Im V′ = −η₁ − 2πa − arg(1 + e^{r+iη₁}) = arg(1 + W) − arg(1 + e^{r−r₁}·W). For Im W < 0 the argument of 1 + λW decreases strictly from 0 to arg W as λ runs from 0 to ∞. So the derivative is negative for r < r₁, positive for r > r₁, has a simple zero at r₁, and tends to arg(1 + W) < 0 and to arg(1 + W) − arg W > 0 at the two ends. Hence Im V − Im V(w₁) ≥ c·min((r − r₁)², |r − r₁|): (L1) for τ = 0.
 - **τ > 0.** Re V(r + iη₁) is smooth, has zero derivative at r₁ (critical point) and tends to −∞ quadratically at both ends, so Re V − Re V(w₁) ≤ M·min((r − r₁)², |r − r₁|) for some M. (L1) follows for τ ≤ c/(2M). For a = ½ (W = e^{−2πi/3}): d/dr Re V = −r − ½·ln(1 − e^{r} + e^{2r}), positive for r < 0 and negative for r > 0, so M = 0 and (L1) holds for every τ ≥ 0.
-- **(L2).** Lemma B (i) on the line and (ii) near w₁; e^{Q/t} is exact. For I(b + 1/(2b)) the integrand has the extra factor e^{w}, which is W at the saddle and at most e^{|w|} elsewhere.
+- **(L2).** Lemma B (i) on the line and (ii) near w₁; e^{Q/t} is exact. For I(b + 1/(2b)) the integrand has the extra factor e^{w}, which is W at the saddle and at most e^{|w|} elsewhere. The integrals with the factor e^{w} on the descent contours at real x are treated in v26 §2.
 - **Moving the contour** from L of v12 (through 0, slope −δ) to the line: the zeros of Φ_b lie at w = t(k + ½) − iπ(2l + 1), k, l ≥ 0, below L and below the line Im w = −π; the region between L and the horizontal line contains none of them, and the integrand tends to 0 at infinity there (for Im x > 0 by the Gaussian factor, v12 §2; for real x by Lemma B and its mirror image: on the left the size is e^{r(η + 2πa)/|t|} with η ≥ η₁ > −2πa, on the right e^{r(2η + 2πa)/|t|} with η ≤ η₁ < −πa).
 - **Result.** Lemma L with d = 1 and V″(w₁) = −(1 + 2W)/(1 + W). For a = ½: (1 + W)/(1 + 2W) = e^{iπ/6}/√3 and V(w₁) = −5π²/12 + i·Cl₂. ∎
 
@@ -100,7 +96,7 @@ The two valley conditions used above, −2πa < η₁ < −πa, are automatic: t
 
 ## 5. The growing integrals at z = −1 (proof of the second half of Theorem 6)
 
-a′ = −½: V(w) = −w²/2 + iπw + Li₂(−e^{w}), saddle w₀ = 2πi/3 (W = e^{2πi/3}), V(w₀) = −5π²/12 − i·Cl₂, H_τ(w₀) = Cl₂ − τ·5π²/12 ≥ Cl₂ − π²/12 > 0.19 for τ ≤ 0.2 (Cl₂ = 1.01494, π²/12 = 0.82247; a bound from four terms of the series of Cl₂ is in v124).
+a′ = −½: V(w) = −w²/2 + iπw + Li₂(−e^{w}), saddle w₀ = 2πi/3 (W = e^{2πi/3}), V(w₀) = −5π²/12 − i·Cl₂, H_τ(w₀) = Cl₂ − τ·5π²/12 ≥ Cl₂ − π²/12 > 0.19 for τ ≤ 0.2 (Cl₂ = 1.01494, π²/12 = 0.82247; a bound from four terms of the series of Cl₂ is in v124; this reason was added on 4 Dec 2026 after an audit by another model).
 
 **Contour Γ** = Γ₁ ∪ Γ₂ ∪ Γ₃:
 
@@ -112,7 +108,7 @@ a′ = −½: V(w) = −w²/2 + iπw + Li₂(−e^{w}), saddle w₀ = 2πi/3 (W 
 
 - Γ₃: Li₂(−e^{r}) is real and ≤ −π²/12, so Im V = π·r and Re V ≤ −π²/12 − r²/2. Hence H_τ ≤ −π·r.
 - Γ₂: Im V(iη) = −Cl₂(π − η) and Re V(iη) = ¾η² − πη − π²/12 (Re Li₂ on the unit circle is a quadratic). So H_τ(iη) = g(η) := Cl₂(π − η) + τ·(¾η² − πη − π²/12), and g′(η) = f(η) − τ·(π − 3η/2) with f(η) = ln(2cos(η/2)). f is concave with f(0) = ln 2, f(2π/3) = 0, f′(2π/3) = −√3/2. A concave function lies above its chord and below its tangent: f(η) ≥ (ln 2/π)·(π − 3η/2) on [0, 2π/3] and f(η) ≤ −(1/√3)·(3η/2 − π) on [2π/3, π). So for τ ≤ 0.2 < ln 2/π = 0.2206: g′ ≥ 0.0206·(π − 3η/2) below 2π/3 and g′ ≤ −0.377·(3η/2 − π) above, hence g(η) − g(2π/3) ≤ −0.015·(η − 2π/3)².
-- Γ₁: Im Q = ρ²·sin(π/6)·cos(π/6) = 0.433·ρ² and Re Q = −π²/2 − ρ²/4. Further −e^{w} = e^{−ρcos(π/6)}·e^{iρ/2} has modulus < 1 and, for ρ ≤ 2π, argument in [0, π], where Im Li₂ ≥ 0 (for 0 < r < 1 the function θ ↦ Im Li₂(re^{iθ}) vanishes at 0 and π and has the derivative −log|1 − re^{iθ}|, which is positive up to θ = arccos(r/2) and negative after); for ρ ≥ 2π, |Li₂(−e^{w})| ≤ (π²/6)·e^{−2π·cos(π/6)} < 0.01. And |Re Li₂| ≤ π²/6. So Im V ≥ 0.433·ρ² − 0.01, Re V ≤ −π²/3, and H_τ ≤ 0.01 − 0.433·ρ².
+- Γ₁: Im Q = ρ²·sin(π/6)·cos(π/6) = 0.433·ρ² and Re Q = −π²/2 − ρ²/4. Further −e^{w} = e^{−ρcos(π/6)}·e^{iρ/2} has modulus < 1 and, for ρ ≤ 2π, argument in [0, π], where Im Li₂ ≥ 0 (for 0 < r < 1 the function θ ↦ Im Li₂(re^{iθ}) vanishes at 0 and π and has the derivative −log|1 − re^{iθ}|, which is positive up to θ = arccos(r/2) and negative after; this reason was added on 4 Dec 2026, see v124); for ρ ≥ 2π, |Li₂(−e^{w})| ≤ (π²/6)·e^{−2π·cos(π/6)} < 0.01. And |Re Li₂| ≤ π²/6. So Im V ≥ 0.433·ρ² − 0.01, Re V ≤ −π²/3, and H_τ ≤ 0.01 − 0.433·ρ².
 
 Together with H_τ(w₀) ≥ 0.19 this is (L1) on all of Γ for 0 ≤ τ ≤ 0.2, that is 0 ≤ arg x ≤ 11.3°.
 

@@ -14,8 +14,6 @@ Labels: **proved** (a complete argument is written here; nobody else has checked
 
 Notation: Im x > 0, b = √x, t = −2πix (Re t > 0), q = e^{2πix} = e^{−t}, p = e^{−πi/x} = e^{−2π²/t}, r = p^{1/2}; powers q^α = e^{2πixα}, p^α = e^{−πiα/x}. Φ_b, L, I(u), J(u), P, c, D(u), F(z), F̌, 𝒲, 𝒢₀, 𝒢₁ as in v12/v18. G, H are the Rogers–Ramanujan functions; s₁ = sin(π/5), s₂ = sin(2π/5); c₋ = (2/√5)·s₁·(π/t)^{1/2}, c₊ = (2/√5)·s₂·(π/t)^{1/2}, that is c± = (π(5 ± √5)/(10t))^{1/2}.
 
-**Later remarks:** `addendum-v27.md` §5 (Theorem 17 on the unit circle, for real 0 < x ≤ 1). `addendum-v30.md` §1 derives (R3), (R4) from relations of Ramanujan's last letter, so they are no longer only verified. The label of Theorem 17 in §0 item 3 and the row for (R3), (R4) in the table of §4 were brought up to date with this on 4 Dec 2026 (they had still described the two identities as verified only; the earlier wording is in the git history of this file).
-
 ---
 
 ## 0. Summary
@@ -39,7 +37,7 @@ Notation: Im x > 0, b = √x, t = −2πix (Re t > 0), q = e^{2πix} = e^{−t},
 
    L(r, α) = ∫₀^∞ e^{−3αx²/2}·[cosh((3r − 2)αx) + cosh((3r − 1)αx)]/cosh(3αx/2) dx.
 
-   So the four formulas of Theorem 16 are the classical transformation laws of Ramanujan's fifth-order functions f₀, f₁, ψ₀, ψ₁, term by term: state integrals ↔ S-matrix entries, dual series ↔ φ₀, φ₁, F₀, F₁, kernel integral ↔ Mordell integral.
+   So the four formulas of Theorem 16 are the classical transformation laws of Ramanujan's fifth-order functions f₀, f₁, ψ₀, ψ₁, term by term: state integrals ↔ S-matrix entries, dual series ↔ φ₀, φ₁, F₀, F₁, kernel integral ↔ Mordell integral. (The label of this item was updated on 4 Dec 2026, after v30 §1 derived (R3), (R4); before, it called them verified only.)
 4. **Numerically (verified):** everything above to 10⁻³⁰ at six points x; the series identities used to order q³⁰⁰; Theorem 17 also on the unit circle (x = 1/X, X = 5 … 40) to 10⁻¹² or better.
 5. **A correction to v18.** v18 and the README spoke of "Watson's law" for the fifth-order functions. Watson (1937) proved Ramanujan's relations between these functions but did not obtain their transformation laws (so the introduction of Zwegers' thesis); those are in Zwegers' thesis (2002, Propositions 4.10 and 4.13) and, with explicit Mordell integrals, in the survey of Gordon and McIntosh (2012).
 6. **Not done:** a proof of Theorem 17 inside this framework (a direct evaluation of J(1/b)); it would be a new proof of the fifth-order laws.
@@ -134,7 +132,7 @@ Remarks.
 - **Read in the other direction:** given Theorem 16 and (R1)–(R4), Theorem 17 is equivalent to the law of χ₀, χ₁. A proof of Theorem 17 from the integral itself would prove the fifth-order laws from the formula of the family. I do not have one. In variables in which both kernels have their poles at multiples of i, the Gaussian of the Mordell integral is e^{−3πiv²/(10x)} and that of J is e^{−πixs²}; so the two integrals are related by something like a Fourier transform, in which 1/Φ_b has to supply the factor 5.
 - **The trivial sector along the family.** P·J(a/b) is: at a = ½ the Borel sum of the perturbative series of ψ₁\* (v17); for 0 < a < 1 bounded on the unit circle by 1/(2√2·sin πa) (v23); at a = 1 a Mordell integral, and at a = 0 a Mordell integral plus a pure power. The kernel e^{2πas}/(1 + e^{2πs}) is the only thing that changes.
 - **Another form of L.** L(r, α) = ∫₀^∞ e^{−3αx²/2}·2cosh(3(r − ½)αx)/(2cosh(αx) − 1) dx (from cosh A + cosh B and cosh 3y = cosh y·(2cosh 2y − 1)); the kernel has its poles at αx = ±πi/3 + 2πin. For M₁ this is (60t/π)^{1/2}·∫₀^∞ e^{−15tx²}·2cosh(3tx)/(2cosh(10tx) − 1) dx. I did not rewrite it in Zwegers' h(z; τ).
-- **On the unit circle** both sides of Theorem 17 are defined (J over L with Faddeev's integral; L(r, 10t) on a turned ray). The identity holds there numerically (§5); its proof needs the continuity of J(1/b), J(b + 1/b) up to real x, which Lemma R3 of v20 gives for other values of u by an argument that applies here too (not written out).
+- **On the unit circle** both sides of Theorem 17 are defined (J over L with Faddeev's integral; L(r, 10t) on a turned ray). The identity holds there numerically (§5); its proof needs the continuity of J(1/b), J(b + 1/b) up to real x, which Lemma R3 of v20 gives for other values of u by an argument that applies here too (not written out here). v27 §5 gives Theorem 17 on the unit circle, for real 0 < x ≤ 1.
 
 ---
 
@@ -146,7 +144,7 @@ Remarks.
 | (S1)–(S6) | Σ qⁿ²/(q⁴;q⁴)ₙ = G(q)/(−q²;q²)∞, Σ q^{n²+2n}/(q⁴;q⁴)ₙ = H(q)/(−q²;q²)∞, Σ q^{m²}/(q)₂ₘ = G(q⁴)/(q;q²)∞, Σ q^{m²+m}/(q)₂ₘ₊₁ = H(−q)/(q;q²)∞, Σ q^{m²+m}/(q)₂ₘ = G(−q)/(q;q²)∞, Σ q^{m²+2m}/(q)₂ₘ₊₁ = H(q⁴)/(q;q²)∞ | Rogers; in Slater's list (numbers not looked up); exact to q³⁰⁰ |
 | (R5) | G(q)H(−q) + G(−q)H(q) = 2/(q²;q⁴)∞² | one of Ramanujan's forty identities; exact to q³⁰⁰ |
 | (R1), (R2) | χ₀(q) = 2F₀(q) − φ₀(−q), q·χ₁(q) = 2q·F₁(q) + φ₁(−q) | Ramanujan, proved by Watson (1937); exact to q³⁰⁰ |
-| (R3), (R4) | ψ₁(q) − f₁(q) = q·χ₁(q²), ψ₀(q) − f₀(q) + 2 = χ₀(q²) | exact to q³⁰⁰; **proved** in `addendum-v30.md` §1, given four relations of Ramanujan's last letter (Watson 1937), which are stated there from memory and confirmed to q³⁰⁰ |
+| (R3), (R4) | ψ₁(q) − f₁(q) = q·χ₁(q²), ψ₀(q) − f₀(q) + 2 = χ₀(q²) | exact to q³⁰⁰; **proved** in `addendum-v30.md` §1, given four relations of Ramanujan's last letter (Watson 1937), which are stated there from memory and confirmed to q³⁰⁰ (entry updated 4 Dec 2026; it had said verified only) |
 | (Q2) | the law of χ₀, χ₁ with L(1/5, 5α), L(2/5, 5α) | Gordon–McIntosh (2012), p. 118, quoted as printed in arXiv:2604.20034, eqs. (5), (6a), (6b); tested here on its own (q-series against the Mordell integrals) to 10⁻³⁰ at six points |
 
 So: Proposition M and Theorem 16 are proved given (Q1), (S1)–(S6), (R5); Theorem 17 is proved given in addition (R1)–(R4) and (Q2). The laws of Theorem 16 with M_j replaced by the Mordell integrals are also verified directly, without any of these (§5, lines b and c together).
@@ -178,7 +176,7 @@ Sample values: at t = 0.6π (x = 0.3i), M₁ = 0.72475357548025069091, M₀ = 1.
 ## 6. Open
 
 1. A proof of Theorem 17 from the integral (see the first remark of §3).
-2. The laws on the unit circle as theorems (continuity of J at u = 1/b, b + 1/b; then radial limits of ψ₁, f₁ at roots of unity from this formula).
+2. The laws on the unit circle as theorems (continuity of J at u = 1/b, b + 1/b; then radial limits of ψ₁, f₁ at roots of unity from this formula). Theorem 17 on the unit circle, for real 0 < x ≤ 1, is in v27 §5.
 3. General z: is P·J(a/b) expressible by Mordell-type integrals, and are the dual series 𝒲(T; p), 𝒢(T; p) Appell–Lerch sums in T? At T = p^{±1} they are.
 4. z = q^m for other integers m (T = p again; three-term recursion in m).
 5. Whether the evaluation of I(0) is in the state-integral literature.
