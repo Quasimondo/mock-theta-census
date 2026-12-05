@@ -6,6 +6,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: prove Obse
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v105.md` tried to prove (★) of §2, without success. It adds the two components with α = 3 (open item 5 of §6 led to them): sums with the weights Q^{(κ−2)²/4}/(Q)_κ, whose pairings are the characters χ_{r,2} of M(5,7), so the three values of the second index are the three values of α. The products in the theta identities of §4 and in (★) are put into one ternary quadratic space there (§5 of v105). `addendum-v106.md` proves the eight theta identities of §4 (Theorem 116 there), so Observation M14 is a theorem. The route is that of Remark 1 of §4; the bound is exactly Q¹⁸⁴³², and since every term is a theta series of a coset of a binary lattice, each term is by itself a form on Γ(840) and no multiplier has to be tracked. `addendum-v107.md` proves Schur's identities of §3 (Lemma P88 there) and Rogers' identities of §4 in the form (Q)∞z = theta series (Theorem 118 there), by Pascal's rule; so Lemma P82, Theorem 112 and Corollary 8 no longer depend on identities quoted from memory, only on Cauchy's summation.
 
+**Later remark** (Claude Fable 5.2, 5 Dec 2026, labels; found by another model, ChatGPT, while checking `addendum-v135.md`): Schur's two polynomial identities, which this addendum quotes from memory, are proved in `addendum-v107.md` (Lemma P88). The labels of Lemma P82, Theorem 112 and Corollary 8 now name that lemma in place of the classical source (the earlier wording is in the git history of this file).
+
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order), **classical (from memory)**.
 
 Notation of v101 to v103: u_j the lattice values of k = 1; T_{2,ℓ} = −Q^{Q(a)}N_a^− for F₁(2, ℓ), T^{(3)}_{2,ℓ} = +Q^{Q(a)}N_a^− for F₃(2, ℓ); R_{2,ℓ}, R^{(3)}_{2,ℓ} the double sums of v101 §1; a_κ, b_κ, c_κ, 𝒜\*, ℬ\*, 𝒞\* of v103; χ = ℓ − 1. [A; B] is the Gaussian binomial in Q, zero unless 0 ≤ B ≤ A. (x)ₙ = (x;Q)ₙ.
@@ -33,7 +35,7 @@ Rogers' four series, and four sums over the lattice values:
      Σ_i Q^{i²−i}·u_{−2i}/(Q)_{2i} = z₁₀·T_{2,1} + z₀₁·T_{2,2},  Σ_i Q^{i²}·u_{−2i−1}/(Q)_{2i+1} = Q·z₁₁·T_{2,1} + z₀₀·T_{2,2}.
 
    Both hold to Q⁴⁰⁰. On the left are the lattice values of k = 1, on the right the two negative cone sums of k = 2 with Rogers' series as coefficients.
-4. **Theorem 112 (proved, given Schur's two polynomial identities, classical).** The same sums with a_κ or b_κ in place of u_{−κ} are characters of the Virasoro minimal model M(5,7). With N(r, s) = Σ_n (Q^{35n²+(7r−5s)n} − Q^{35n²+(7r+5s)n+rs}):
+4. **Theorem 112 (proved, given Lemma P88 of v107, which proves Schur's two polynomial identities).** The same sums with a_κ or b_κ in place of u_{−κ} are characters of the Virasoro minimal model M(5,7). With N(r, s) = Σ_n (Q^{35n²+(7r−5s)n} − Q^{35n²+(7r+5s)n+rs}):
 
    | sum | with a_κ | with b_κ |
    |---|---|---|
@@ -42,7 +44,7 @@ Rogers' four series, and four sums over the lattice values:
    | Σ_{i≥1} Q^{(i−1)(i−2)}·x_{2i}/(Q)_{2i−1} | Q²·N(1,3)/(Q)∞ | Q·N(2,4)/(Q)∞ |
    | Σ_i Q^{(i−1)²}·x_{2i+1}/(Q)_{2i} | Q³·N(1,4)/(Q)∞ | Q·N(2,3)/(Q)∞ |
 
-5. **Corollary 8 (proved, given Schur's identities; the product form also given Rogers' identities, classical).** 𝒜\* and ℬ\* are the combinations of item 1 with these characters in place of 𝔲_±, 𝔳_±. For instance, for F₁(2, 1): 𝒜\* = (z₀₀·N(1,1) − Q⁴·z₀₁·N(4,1))/(Q)∞. With Rogers' products for the z, (Q)∞²𝒜\* and (Q)∞²ℬ\* are differences of two products of theta series. So 𝒜\*, ℬ\* are modular functions.
+5. **Corollary 8 (proved, given Lemma P88 of v107 (Schur's identities); the product form also given Rogers' identities, classical).** 𝒜\* and ℬ\* are the combinations of item 1 with these characters in place of 𝔲_±, 𝔳_±. For instance, for F₁(2, 1): 𝒜\* = (z₀₀·N(1,1) − Q⁴·z₀₁·N(4,1))/(Q)∞. With Rogers' products for the z, (Q)∞²𝒜\* and (Q)∞²ℬ\* are differences of two products of theta series. So 𝒜\*, ℬ\* are modular functions.
 6. **Observation M14, status.** M14 is now equivalent to eight identities of the form P·N − Q^e·P′·N′ = (Q)∞·(theta series of M14), all between theta series and products. They hold to Q³⁰⁰⁰ (`theta_identities.py`). Not proved here; §4 says how a proof would go.
 7. **The remainder.** 𝒞\* has the same shape with c_κ: for F₁(2, 1), 𝒞\* = z₀₀·Σ_i Q^{i²−i}c_{2i}/(Q)_{2i} − z₀₁·Σ_i Q^{i²}c_{2i+1}/(Q)_{2i+1}. Not examined further.
 
@@ -99,7 +101,7 @@ Split by the parity of n and reflected ([A; B] = [A; A − B]) they read
   e_{2i} = Σ_j {Q^{10j²+3j}[2i−1; i−1−5j] − Q^{10j²+7j+1}[2i−1; i−2−5j]},  e_{2i+1} = the same with [2i; i−1−5j], [2i; i−2−5j];
   D_{2i} = Σ_j {Q^{10j²+j}[2i−1; i−1−5j] − Q^{10j²+9j+2}[2i−1; i−3−5j]},  D_{2i+1} = the same with [2i; i−5j], [2i; i−2−5j].
 
-**Lemma P82 (proved, given Schur's identities).** For i ≥ 0:
+**Lemma P82 (proved, given Lemma P88 of v107 (Schur's identities)).** For i ≥ 0:
 
 - (E1) a_{2i} = Qⁱ·Σ_j Q^{10j²+2j}·([2i; i−5j] − [2i; i−5j−1]);
 - (E2) b_{2i} = Qⁱ·Σ_j Q^{10j²+6j}·([2i; i−5j−1] − [2i; i−5j−2]);
@@ -120,7 +122,7 @@ Split by the parity of n and reflected ([A; B] = [A; A − B]) they read
 
   Σ_i Q^{i²}[2i; i−ρ]/(Q)_{2i} = Q^{ρ²}/(Q)∞,  Σ_i Q^{i²+i}[2i+1; i−ρ]/(Q)_{2i+1} = Q^{ρ²+ρ}/(Q)∞.
 
-**Theorem 112 (proved, given Schur's identities).** The eight evaluations of §0 item 4.
+**Theorem 112 (proved, given Lemma P88 of v107 (Schur's identities)).** The eight evaluations of §0 item 4.
 
 *Proof.* Insert Lemma P82 (first two rows) or Schur's identities (last two rows) and sum over i with the summation above.
 
@@ -145,7 +147,7 @@ In each line the exponents are those of N(r, s) after j ↦ −j where needed. �
 
   (Q)∞z₀₀ = P(2, 6),  (Q)∞z₀₁ = P(3, 4),  (Q)∞z₁₀ = P(1, 8),  (Q)∞z₁₁ = P(4, 2).
 
-**Corollary 8 (proved, given Schur's identities; the last sentence also given Rogers' identities).** By linearity, 𝒜\*, ℬ\*, 𝒞\* are the right sides of Theorem 111 with a_κ, b_κ, c_κ in place of u_{−κ}. With Theorem 112:
+**Corollary 8 (proved, given Lemma P88 of v107 (Schur's identities); the last sentence also given Rogers' identities).** By linearity, 𝒜\*, ℬ\*, 𝒞\* are the right sides of Theorem 111 with a_κ, b_κ, c_κ in place of u_{−κ}. With Theorem 112:
 
 | | (Q)∞·𝒜\* | (Q)∞·ℬ\* |
 |---|---|---|

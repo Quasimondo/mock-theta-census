@@ -848,6 +848,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - H, K: three-term relation in the weight y from multiplying by (1-Q^{i-a})(1-Q^{i+a(+1)}); its last coefficient vanishes at the needed y (y = 1/Q resp. Q^{-3/2}).
 - Theorem 130: U[a], U[b] = Pi_r {N(1,1), r N(3,1)}; U°: Pi_Q {Q^3 N(4,1), N(2,1)}; V: Pi_r {r^3 N(4,4), N(2,4)}; V°: Pi_Q {N(1,4), N(3,4)/Q}. Each = sum_j Q^{10j^2+..}(X_{5j+m} - X_{5j+m+1}) with X = D, S, H, K via Lemma P82 (E1, E2, O1, O2).
 - State of k = 3: Theorems 125-130 = collapse, det, nine theta entries, eight pairings. M26 (a)-(c) proved; (d) numerical. Open: (star_3) itself (the remainders C*), kernels for k >= 4.
+- Later the same morning: ChatGPT checked the rows V, V° and the two three-term relations (no error). Its correction: Schur's identities are Lemma P88 of v107, so they are not an outside input; v135 corrected in place, and the labels of Lemma P82, Theorem 112, Corollary 8 (v104), Lemma P84, Theorem 115 (v105) now name Lemma P88. Outside inputs of the k = 3 chain: q-Gauss, Durfee rectangle, triple product. When quoting an input as unproved, search the later addenda for a proof first.
 - Next free numbers: addendum v136, Theorem 131, Lemma P109, Observation M27, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.

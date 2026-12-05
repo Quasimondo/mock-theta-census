@@ -18,7 +18,7 @@ Consolidated from addenda v104–v122, v125, v128 and v131–v135 of this reposi
 - **k = 2: the homogeneous part is modular (Theorems 112, 115–118, Corollary 8; proved, given three classical inputs and an exact computation).** Along the three-term relation of k = 1 the rule is 𝒜\*u₀ + ℬ\*u₋₁ + 𝒞\*. The pairings behind 𝒜\*, ℬ\* are characters of the Virasoro minimal model M(5,7), and (Q)∞𝒜\*, (Q)∞ℬ\* are single theta series of modulus 35, for all six components (twelve identities, proved through the valence formula on Γ(840)). The classical identities of Schur and Rogers that enter are proved in the notes.
 - **k = 2: the homogeneous part has the right transformation (Theorem 119; proved, given classical formulas, by an exact computation in ℚ(ζ₁₄₀)).** The 6 × 2 matrix m of theta quotients built from 𝒜\*, ℬ\* intertwines the transformation matrices of the vectors of k = 1 and k = 2: m(z)W₁ = W₂m(−1/z).
 - **What is missing for k = 2.** One relation, (†) of §0.2 E, for the six remainders 𝒞\*. It is equivalent to the conjecture for the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ) (Corollary 10): no further hypothesis is needed, and (†) is no weaker than the conjecture. (†) is not proved, and I see no short route to it (§0.5). The route through state integrals was followed two steps (Theorems 120, 121); it leads to an exact formula with a correction term, not to (†). At the points where the formula meets k = 2 the correction contains Ramanujan's tenth order mock theta functions (Lemma P93).
-- **k = 3: the same structure (Theorems 125, 126, proved; Theorems 127 to 129, proved; Theorem 130, proved, given Schur's identities and the q-Gauss sum; Observation M26 (d), numerical).** The triple sum of the rule collapses to three single sums over the lattice values of k = 1, with coefficient series that are theta quotients of modulus 28 in Q^{1/2} and of modulus 14 in Q; the 3 × 3 matrix has determinant −1, and the conjecture for k = 3 is equivalent to three identities for single sums. The homogeneous parts are characters of the minimal model M(5,9) at the nome Q^{1/2}, where k = 2 has M(5,7) at the nome Q. Numerically the collapse to k single sums persists for k = 4, 5. So the structure found for k = 2 belongs to the family, and the relation that is missing for k = 2 is the first of a family of relations of one kind.
+- **k = 3: the same structure (Theorems 125, 126, proved; Theorems 127 to 129, proved; Theorem 130, proved, given the q-Gauss sum; Observation M26 (d), numerical).** The triple sum of the rule collapses to three single sums over the lattice values of k = 1, with coefficient series that are theta quotients of modulus 28 in Q^{1/2} and of modulus 14 in Q; the 3 × 3 matrix has determinant −1, and the conjecture for k = 3 is equivalent to three identities for single sums. The homogeneous parts are characters of the minimal model M(5,9) at the nome Q^{1/2}, where k = 2 has M(5,7) at the nome Q. Numerically the collapse to k single sums persists for k = 4, 5. So the structure found for k = 2 belongs to the family, and the relation that is missing for k = 2 is the first of a family of relations of one kind.
 
 ### 0.1 Setting and notation
 
@@ -197,7 +197,7 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 | Theorem 128 (the Bailey pair I(3)) | Lemma P107, the sequences α′, α″ of Theorem 127 (i) as explicit sequences | nothing |
 | Theorem 129 (the third column) | Lemma P107, the equation (e3) of Theorem 126, relation (2) of the proof of Theorem 128 | the Durfee rectangle identity, the triple product |
 | Lemma P108 | — | the q-Gauss sum (classical, from memory) |
-| Theorem 130 (the pairings for k = 3) | Lemma P82, Lemma P108 | Schur's identities (through Lemma P82), the q-Gauss sum |
+| Theorem 130 (the pairings for k = 3) | Lemma P82 (with Lemma P88 for Schur's identities), Lemma P108 | the q-Gauss sum |
 | Lemma P104 | the definitions of 𝒯₁, 𝒯₂, φ_α, ψ_m | Pascal's rule for Gaussian binomial coefficients |
 | Corollary 14 | Theorem 124, Lemmas P101, P102 | the Lemma of v28 §1 |
 | k = 1 of the conjecture | (F2) | the chain of v96 §4 |
@@ -642,7 +642,7 @@ Split by the parity of n and reflected ([A; B] = [A; A − B]) they read
   e_{2i} = Σ_j {Q^{10j²+3j}[2i−1; i−1−5j] − Q^{10j²+7j+1}[2i−1; i−2−5j]},  e_{2i+1} = the same with [2i; i−1−5j], [2i; i−2−5j];
   D_{2i} = Σ_j {Q^{10j²+j}[2i−1; i−1−5j] − Q^{10j²+9j+2}[2i−1; i−3−5j]},  D_{2i+1} = the same with [2i; i−5j], [2i; i−2−5j].
 
-**Lemma P82 (proved, given Schur's identities).** For i ≥ 0:
+**Lemma P82 (proved, given Lemma P88 of v107 (Schur's identities)).** For i ≥ 0:
 
 - (E1) a_{2i} = Qⁱ·Σ_j Q^{10j²+2j}·([2i; i−5j] − [2i; i−5j−1]);
 - (E2) b_{2i} = Qⁱ·Σ_j Q^{10j²+6j}·([2i; i−5j−1] − [2i; i−5j−2]);
@@ -663,7 +663,7 @@ Split by the parity of n and reflected ([A; B] = [A; A − B]) they read
 
   Σ_i Q^{i²}[2i; i−ρ]/(Q)_{2i} = Q^{ρ²}/(Q)∞,  Σ_i Q^{i²+i}[2i+1; i−ρ]/(Q)_{2i+1} = Q^{ρ²+ρ}/(Q)∞.
 
-**Theorem 112 (proved, given Schur's identities).** The eight evaluations of §0 item 4.
+**Theorem 112 (proved, given Lemma P88 of v107 (Schur's identities)).** The eight evaluations of §0 item 4.
 
 *Proof.* Insert Lemma P82 (first two rows) or Schur's identities (last two rows) and sum over i with the summation above.
 
@@ -688,7 +688,7 @@ In each line the exponents are those of N(r, s) after j ↦ −j where needed. �
 
   (Q)∞z₀₀ = P(2, 6),  (Q)∞z₀₁ = P(3, 4),  (Q)∞z₁₀ = P(1, 8),  (Q)∞z₁₁ = P(4, 2).
 
-**Corollary 8 (proved, given Schur's identities; the last sentence also given Rogers' identities).** By linearity, 𝒜\*, ℬ\*, 𝒞\* are the right sides of Theorem 111 with a_κ, b_κ, c_κ in place of u_{−κ}. With Theorem 112:
+**Corollary 8 (proved, given Lemma P88 of v107 (Schur's identities); the last sentence also given Rogers' identities).** By linearity, 𝒜\*, ℬ\*, 𝒞\* are the right sides of Theorem 111 with a_κ, b_κ, c_κ in place of u_{−κ}. With Theorem 112:
 
 | | (Q)∞·𝒜\* | (Q)∞·ℬ\* |
 |---|---|---|
@@ -727,7 +727,7 @@ So Q^{1/4}𝔲₊ + 𝔲₋ = Q^{1/4}Λ[ω(x/Q^{1/2})], Q𝔴₊ + Q^{1/4}𝔴�
 
 **Schur's identities (classical; as in v104 §3).** e_κ = Σ_n (−1)ⁿQ^{n(5n−3)/2}[κ−1; ⌊(κ−1−5n)/2⌋+1], D_κ = Σ_n (−1)ⁿQ^{n(5n+1)/2}[κ−1; ⌊(κ−1−5n)/2⌋], with a_κ = Q^κ e_κ, b_κ = Q^{κ−1}D_κ.
 
-**Lemma P84 (proved, given Schur's identities).** For i ≥ 0, sums over n ∈ ℤ:
+**Lemma P84 (proved, given Lemma P88 of v107 (Schur's identities)).** For i ≥ 0, sums over n ∈ ℤ:
 
 - (E1′) e_{2i} = Σ_n (Q^{10n²−3n}[2i; i−5n] − Q^{10n²+7n+1}[2i; i−5n−1]),
 - (E2′) D_{2i} = Σ_n (Q^{10n²+n}[2i; i−5n−1] − Q^{10n²+11n+3}[2i; i−5n−2]),
@@ -736,7 +736,7 @@ So Q^{1/4}𝔲₊ + 𝔲₋ = Q^{1/4}Λ[ω(x/Q^{1/2})], Q𝔴₊ + Q^{1/4}𝔴�
 
 *Proof.* Schur's sums, split by the parity of the summation index, are the same four expressions with the upper index lowered by 1 and the lower indices (i−5n, i−5n−2), (i−5n−1, i−5n−3), (i−5n+1, i−5n−2), (i−5n, i−5n−3). Use [L; m] = [L−1; m] + Q^{L−m}[L−1; m−1] or [L; m] = [L−1; m−1] + Q^m[L−1; m]. (E1′): the differences are Q^{i+5n}[2i−1; i−5n−1] and Q^{i−5n−1}[2i−1; i−5n−1], with the factors Q^{10n²−3n} and Q^{10n²+7n+1}: both Q^{10n²+2n+i}, and they cancel. (E2′): Q^{i+5n+1}[2i−1; i−5n−2] and Q^{i−5n−2}[2i−1; i−5n−2], both with total exponent 10n²+6n+1+i. (O1′): Q^{i−5n+2}[2i; i−5n+2] with total exponent 10n²−8n+2+i, and Q^{i+5n+3}[2i; i−5n−3] with 10n²+12n+4+i, equal after n ↦ n−1. (O2′): Q^{i−5n+1}[2i; i−5n+1] with 10n²−4n+1+i, and Q^{i+5n+4}[2i; i−5n−4] with 10n²+16n+7+i, equal after n ↦ n−1. ∎
 
-**Theorem 115 (proved, given Schur's identities).**
+**Theorem 115 (proved, given Lemma P88 of v107 (Schur's identities)).**
 
   Σ_i Q^{i²−2i}a_{2i}/(Q)_{2i} = N(1,2)/(Q)∞,  Σ_i Q^{i²−2i}b_{2i}/(Q)_{2i} = N(3,2)/(Q)∞,
   Σ_i Q^{i²−i}a_{2i+1}/(Q)_{2i+1} = Q³N(4,2)/(Q)∞,  Σ_i Q^{i²−i}b_{2i+1}/(Q)_{2i+1} = N(2,2)/(Q)∞.
@@ -2345,7 +2345,7 @@ In each line the last step compares with N(ρ, σ): N(1,1), N(3,1), N(4,1), N(2,
 
 ### [v135 §3] Remarks
 
-1. **Inputs.** Lemma P82 is proved in v104 from Schur's two polynomial identities, which are quoted there from memory in Andrews' form and verified for κ ≤ 51. The q-Gauss sum is quoted from memory here; the four sums that use it are verified for −7 ≤ a ≤ 7. Neither source was read.
+1. **Inputs.** Lemma P82 is proved in v104 from Schur's two polynomial identities, and these are proved in v107 (Lemma P88). The q-Gauss sum is quoted from memory here; the four sums that use it are verified for −7 ≤ a ≤ 7. Its source was not read.
 2. **The mechanism for (H) and (K).** The weights of 𝔙, 𝔙° are one step of Q below those that the q-Gauss sum evaluates. The relation between three neighbouring weights, obtained by multiplying with the two factors that shorten the factorials, has a coefficient that vanishes exactly at this step. The same device, in the variable n, is relation (2) of v133.
 3. **What the pairings are for.** As for k = 2 (Theorem 112), they say what the single sums become when the lattice values u_{−κ} are replaced by a_κ or b_κ, the homogeneous parts of v103: numerators of characters of M(5,9) at the nome r. The conjecture (★₃) concerns the remainders 𝒞\*, which this addendum does not touch.
 4. **General k.** For k = 2 the model is M(5,7) at the nome Q, for k = 3 it is M(5,9) at the nome Q^{1/2}. The kernels for k ≥ 4 are not known in closed form (v125 §3 (d)).

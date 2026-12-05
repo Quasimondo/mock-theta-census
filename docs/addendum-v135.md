@@ -4,6 +4,8 @@ Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the m
 
 Not yet checked by the second instance.
 
+**Check and correction** (5 Dec 2026): ChatGPT checked the rows 𝔙 and 𝔙° and the two three-term relations against the text of Lemma P82 in v104 and found no error. It also pointed out that §0 item 3, §3 Remark 1 and §5 item 3 named Schur's identities as an input quoted from memory, although `addendum-v107.md` proves them (Lemma P88). The three passages are corrected below (the earlier wording is in the git history of this file). The only input of this addendum that is not proved in the repository is the q-Gauss sum.
+
 Labels: **proved, given X**, **verified** (exact power series to the stated order), **classical, from memory**.
 
 Notation of `docs/blr-components-theorems-v1.md` §0.2 G (v125): |Q| < 1, r = Q^{1/2}; a_κ, b_κ (v103; a_κ = Q^κe_κ, b_κ = Q^{κ−1}D_κ with Schur's polynomials); for a sequence x
@@ -19,7 +21,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 G (v125): |Q| < 1, r = Q^
 
 1. **Lemma P108 (proved, given the q-Gauss sum, classical; §1).** Six sums over i with two factorials (Q)_{i−a}(Q)_{i+a} or (Q)_{i−a}(Q)_{i+a+1} in the denominator, for every integer a, in closed form: one, two or four powers of r times Π_r or Π_Q.
 2. **Theorem 130 (proved, given Lemma P82 of v104 and the q-Gauss sum; §2).** The table of Observation M26 (c): 𝔘[a] = Π_r·N(1,1), 𝔘[b] = Π_r·r·N(3,1), 𝔘°[a] = Π_Q·Q³·N(4,1), 𝔘°[b] = Π_Q·N(2,1), 𝔙[a] = Π_r·r³·N(4,4), 𝔙[b] = Π_r·N(2,4), 𝔙°[a] = Π_Q·N(1,4), 𝔙°[b] = Π_Q·Q⁻¹·N(3,4).
-3. **Observation M26 after this.** (a), (b), (c) are proved: Theorems 126 to 130. The inputs from outside are Schur's two polynomial identities (through Lemma P82), the q-Gauss sum, the Durfee rectangle identity and the triple product. (d), the ranks for k = 4, 5, is numerical.
+3. **Observation M26 after this.** (a), (b), (c) are proved: Theorems 126 to 130. The inputs from outside are the q-Gauss sum, the Durfee rectangle identity and the triple product; Schur's two polynomial identities, which enter through Lemma P82, are Lemma P88 of v107. (d), the ranks for k = 4, 5, is numerical.
 4. **The same scheme as for k = 2** (Theorems 112, 115): the finite identities of Lemma P82 turn each pairing into a sum over j of differences of the sums of Lemma P108. What is new is the weight (−r; Q)_i or (−Q; Q)_i, which the q-Gauss sum absorbs, and the shifted weights of 𝔙, 𝔙°, which need one relation more.
 
 ---
@@ -89,7 +91,7 @@ In each line the last step compares with N(ρ, σ): N(1,1), N(3,1), N(4,1), N(2,
 
 ## 3. Remarks
 
-1. **Inputs.** Lemma P82 is proved in v104 from Schur's two polynomial identities, which are quoted there from memory in Andrews' form and verified for κ ≤ 51. The q-Gauss sum is quoted from memory here; the four sums that use it are verified for −7 ≤ a ≤ 7. Neither source was read.
+1. **Inputs.** Lemma P82 is proved in v104 from Schur's two polynomial identities, and these are proved in v107 (Lemma P88). The q-Gauss sum is quoted from memory here; the four sums that use it are verified for −7 ≤ a ≤ 7. Its source was not read.
 2. **The mechanism for (H) and (K).** The weights of 𝔙, 𝔙° are one step of Q below those that the q-Gauss sum evaluates. The relation between three neighbouring weights, obtained by multiplying with the two factors that shorten the factorials, has a coefficient that vanishes exactly at this step. The same device, in the variable n, is relation (2) of v133.
 3. **What the pairings are for.** As for k = 2 (Theorem 112), they say what the single sums become when the lattice values u_{−κ} are replaced by a_κ or b_κ, the homogeneous parts of v103: numerators of characters of M(5,9) at the nome r. The conjecture (★₃) concerns the remainders 𝒞\*, which this addendum does not touch.
 4. **General k.** For k = 2 the model is M(5,7) at the nome Q, for k = 3 it is M(5,9) at the nome Q^{1/2}. The kernels for k ≥ 4 are not known in closed form (v125 §3 (d)).
@@ -110,7 +112,7 @@ In each line the last step compares with N(ρ, σ): N(1,1), N(3,1), N(4,1), N(2,
 
 1. The conjecture (★₃) for k = 3: the three identities for single sums, equivalently the relation for the remainders 𝒞\*.
 2. Observation M26 (d) and the kernels for k ≥ 4.
-3. The single products of period 28 (v132 §4 Remark 3); sources for the q-Gauss sum and Schur's identities read.
+3. The single products of period 28 (v132 §4 Remark 3); the q-Gauss sum proved here or its source read.
 
 ## Scripts
 

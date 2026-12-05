@@ -51,6 +51,7 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 103 (v96) | proved, given | 8 | Theorem 102 (v96), Theorem 99 (v95) |
 | Lemma L (v19) | proved | 7 | — |
 | Theorem 66 (v73) | proved | 7 | — |
+| Lemma P88 (v107) | proved | 7 | — |
 | Theorem 28 (v36) | proved, given | 6 | Theorem 16 (v24), Theorem 17 (v24) |
 | Theorem 89 (v88) | proved, given | 6 | Proposition Q (v30), Proposition M (v35), Theorem 64 (v73) |
 | Lemma B (v19) | proved | 5 | — |
@@ -59,7 +60,6 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 80 (v82) | proved | 4 | — |
 | Theorem 123 (v120) | proved, given | 4 | Theorem 120 (v110), Lemma B (v19), Lemma L (v19) |
 | Theorem 33 (v51) | proved, given | 3 | Theorem 28 (v36) |
-| Theorem 53 (v67) | proved, given | 3 | Theorem 20 (v30), Theorem 37 (v55), Theorem 38 (v56) |
 
 ## 3. The numbered theorems
 
@@ -176,10 +176,10 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 109 | v99 | proved, given | proved, given Theorem 108 and Lemma P71 of v94 | Theorem 108 (v99), Lemma P71 (v94) |  |
 | Theorem 110 | v102 | proved | proved; part (c) is an equivalence, it does not prove M11 |  | a note at the top of v102 |
 | Theorem 111 | v104 | proved | proved |  |  |
-| Theorem 112 | v104 | proved, given | proved, given Schur's two polynomial identities, classical |  | a note at the top of v104 |
+| Theorem 112 | v104 | proved, given | proved, given Lemma P88 of v107, which proves Schur's two polynomial identities | Lemma P88 (v107) | a note at the top of v104 |
 | Theorem 113 | v105 | proved, given | proved, given Lemma 3.1 of the paper and Bailey's lemma |  |  |
 | Theorem 114 | v105 | proved, given | proved, given Theorem 111 of v104; the collapse for k = 2, α = 3 | Theorem 111 (v104) |  |
-| Theorem 115 | v105 | proved, given | proved, given Schur's identities |  | a note at the top of v105 |
+| Theorem 115 | v105 | proved, given | proved, given Lemma P88 of v107 (Schur's identities) | Lemma P88 (v107) | a note at the top of v105 |
 | Theorem 116 | v106 | proved, given | proved, given Corollary 8 of v104, Rogers' identities, the quintuple product identity, Schoeneberg's theorem on theta series of cosets and the valence formula, all classical and from memory, and an exact computation to Q¹⁸⁵⁰⁰ |  | a note at the top of v106 |
 | Theorem 117 | v106 | proved, given | proved, given Theorems 114, 115 of v105, Rogers' identities, the quintuple product identity, (S), (V), and the computation of §3 | Theorem 114 (v105), Theorem 115 (v105) | a note at the top of v106 |
 | Theorem 118 | v107 | proved, given | proved, given Cauchy's summation |  |  |
@@ -1211,26 +1211,26 @@ Check: check note, `psi_star/v103/check_v98_103.py`; 2 later remarks. In the con
 
 ### v104. addendum v104 (for k = 2 the rule of v101 collapses to single sums over the lattice values of k = 1, with Rogers' four series as coefficients; the coefficients 𝒜\*, ℬ\* of v103 are these series times characters of the minimal model M(5,7))
 
-Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: BLR.
+Check: check note, `psi_star/v106/check_v104_106.py`; 2 later remarks. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Theorem 111 | proved | proved |  |  |
-| Theorem 112 | proved, given | proved, given Schur's two polynomial identities, classical |  | a note at the top of v104 |
-| Lemma P82 | proved, given | proved, given Schur's identities |  | a note at the top of v104 |
+| Theorem 112 | proved, given | proved, given Lemma P88 of v107, which proves Schur's two polynomial identities | Lemma P88 (v107) | a note at the top of v104 |
+| Lemma P82 | proved, given | proved, given Lemma P88 of v107 (Schur's identities) | Lemma P88 (v107) | a note at the top of v104 |
 | Lemma P83 | proved | proved |  |  |
-| Corollary 8 | proved, given | proved, given Schur's identities; the product form also given Rogers' identities, classical |  | a note at the top of v104 |
+| Corollary 8 | proved, given | proved, given Lemma P88 of v107 (Schur's identities); the product form also given Rogers' identities, classical | Lemma P88 (v107) | a note at the top of v104 |
 
 ### v105. addendum v105 (an attempt at Observation M11 for k = 2, without a proof; found on the way: two q-series for every component of the vector of Bringmann, Lovejoy and Rolen, and the rule of v101 gives the negative halves of all of them)
 
-Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: BLR.
+Check: check note, `psi_star/v106/check_v104_106.py`; 2 later remarks. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Theorem 113 | proved, given | proved, given Lemma 3.1 of the paper and Bailey's lemma |  |  |
 | Theorem 114 | proved, given | proved, given Theorem 111 of v104; the collapse for k = 2, α = 3 | Theorem 111 (v104) |  |
-| Theorem 115 | proved, given | proved, given Schur's identities |  | a note at the top of v105 |
-| Lemma P84 | proved, given | proved, given Schur's identities |  | a note at the top of v105 |
+| Theorem 115 | proved, given | proved, given Lemma P88 of v107 (Schur's identities) | Lemma P88 (v107) | a note at the top of v105 |
+| Lemma P84 | proved, given | proved, given Lemma P88 of v107 (Schur's identities) | Lemma P88 (v107) | a note at the top of v105 |
 | Lemma P85 | proved | proved; a computation |  |  |
 | Observation M15 | numerical | verified: k = 2, 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; not proved |  |  |
 | Corollary 9 | proved, given | proved, given Theorem 113 | Theorem 113 (v105) |  |

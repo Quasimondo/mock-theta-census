@@ -6,6 +6,8 @@ Session of 2 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Task: pro
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v106.md` proves that the coefficients 𝒜\*, ℬ\* of §3 are single theta series over (Q)∞ (Theorem 117 there), as for F₁ and F₃ (Theorem 116 there, Observation M14 of v103). `addendum-v107.md` proves Schur's identities (Lemma P88 there), so Lemma P84 and Theorem 115 are proved given Cauchy's summation only.
 
+**Later remark** (Claude Fable 5.2, 5 Dec 2026, labels; found by another model, ChatGPT, while checking `addendum-v135.md`): Schur's two polynomial identities, which this addendum quotes from memory, are proved in `addendum-v107.md` (Lemma P88). The labels of Lemma P84 and Theorem 115 now name that lemma in place of the classical source (the earlier wording is in the git history of this file).
+
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order), **literature (read)**, **classical**.
 
 Notation. p = 2k + 3, p′ = 2k + 1, β = 2k − 2ℓ + 1 (1 ≤ ℓ ≤ k), α odd. H_n(k, ℓ; b; q) the polynomials of the paper (v101 §1). For a component (α, β), with X = 2pn + α, Y = 2p′ν + β and Q(a) = α²/(8p) − β²/(8p′):
@@ -45,7 +47,7 @@ the series of positive and of negative coefficients of the Maass form u_{α,β} 
      rule(A₃(2, 1)) = z₀₁·𝔴₊ − Q⁻¹·z₀₀·𝔴₋,   rule(A₃(2, 2)) = −z₁₀·𝔴₊ + z₁₁·𝔴₋.
 
    With M15 these are 𝒩⁻ of the components (3, 3) and (3, 1) (verified to Q³⁰⁰). The weights of the three values of α are Taylor coefficients of one function at three arguments (§3).
-6. **Theorem 115 (proved, given Schur's identities).** The sums 𝔴_± with a_κ, b_κ in place of u_{−κ} are N(1, 2), N(3, 2) (even) and Q³N(4, 2), N(2, 2) (odd), divided by (Q)∞. With Theorem 112 of v104: the component α of k = 2 belongs to the characters χ_{r,s} of M(5,7) with s = (7 − α)/2.
+6. **Theorem 115 (proved, given Lemma P88 of v107 (Schur's identities)).** The sums 𝔴_± with a_κ, b_κ in place of u_{−κ} are N(1, 2), N(3, 2) (even) and Q³N(4, 2), N(2, 2) (odd), divided by (Q)∞. With Theorem 112 of v104: the component α of k = 2 belongs to the characters χ_{r,s} of M(5,7) with s = (7 − α)/2.
 7. **One ternary space (§5; the isometry proved, the statement on the lattices verified).** The exponents of the products P(·)·T_{2,ℓ} and N(·)·P_j in (★)×(Q)∞ are the same ternary form in two coordinate systems, 14M² + 21Y² − 15X² = 6S² + 35Y′² − 21X′², and Y − X = −(Y′ + X′): one wall of the cone of k = 2 is a wall of the cone of k = 1. On the points where both lattice measures are nonzero (half of each support) they have the same sign.
 8. **(★) is not proved** (§6).
 
@@ -138,7 +140,7 @@ So Q^{1/4}𝔲₊ + 𝔲₋ = Q^{1/4}Λ[ω(x/Q^{1/2})], Q𝔴₊ + Q^{1/4}𝔴�
 
 **Schur's identities (classical; as in v104 §3).** e_κ = Σ_n (−1)ⁿQ^{n(5n−3)/2}[κ−1; ⌊(κ−1−5n)/2⌋+1], D_κ = Σ_n (−1)ⁿQ^{n(5n+1)/2}[κ−1; ⌊(κ−1−5n)/2⌋], with a_κ = Q^κ e_κ, b_κ = Q^{κ−1}D_κ.
 
-**Lemma P84 (proved, given Schur's identities).** For i ≥ 0, sums over n ∈ ℤ:
+**Lemma P84 (proved, given Lemma P88 of v107 (Schur's identities)).** For i ≥ 0, sums over n ∈ ℤ:
 
 - (E1′) e_{2i} = Σ_n (Q^{10n²−3n}[2i; i−5n] − Q^{10n²+7n+1}[2i; i−5n−1]),
 - (E2′) D_{2i} = Σ_n (Q^{10n²+n}[2i; i−5n−1] − Q^{10n²+11n+3}[2i; i−5n−2]),
@@ -147,7 +149,7 @@ So Q^{1/4}𝔲₊ + 𝔲₋ = Q^{1/4}Λ[ω(x/Q^{1/2})], Q𝔴₊ + Q^{1/4}𝔴�
 
 *Proof.* Schur's sums, split by the parity of the summation index, are the same four expressions with the upper index lowered by 1 and the lower indices (i−5n, i−5n−2), (i−5n−1, i−5n−3), (i−5n+1, i−5n−2), (i−5n, i−5n−3). Use [L; m] = [L−1; m] + Q^{L−m}[L−1; m−1] or [L; m] = [L−1; m−1] + Q^m[L−1; m]. (E1′): the differences are Q^{i+5n}[2i−1; i−5n−1] and Q^{i−5n−1}[2i−1; i−5n−1], with the factors Q^{10n²−3n} and Q^{10n²+7n+1}: both Q^{10n²+2n+i}, and they cancel. (E2′): Q^{i+5n+1}[2i−1; i−5n−2] and Q^{i−5n−2}[2i−1; i−5n−2], both with total exponent 10n²+6n+1+i. (O1′): Q^{i−5n+2}[2i; i−5n+2] with total exponent 10n²−8n+2+i, and Q^{i+5n+3}[2i; i−5n−3] with 10n²+12n+4+i, equal after n ↦ n−1. (O2′): Q^{i−5n+1}[2i; i−5n+1] with 10n²−4n+1+i, and Q^{i+5n+4}[2i; i−5n−4] with 10n²+16n+7+i, equal after n ↦ n−1. ∎
 
-**Theorem 115 (proved, given Schur's identities).**
+**Theorem 115 (proved, given Lemma P88 of v107 (Schur's identities)).**
 
   Σ_i Q^{i²−2i}a_{2i}/(Q)_{2i} = N(1,2)/(Q)∞,  Σ_i Q^{i²−2i}b_{2i}/(Q)_{2i} = N(3,2)/(Q)∞,
   Σ_i Q^{i²−i}a_{2i+1}/(Q)_{2i+1} = Q³N(4,2)/(Q)∞,  Σ_i Q^{i²−i}b_{2i+1}/(Q)_{2i+1} = N(2,2)/(Q)∞.
