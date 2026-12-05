@@ -1,0 +1,10 @@
+
+(c) Lemmas P87, P88 (Pascal-rule identities, Schur's polynomials), Theorem 118 (Rogers' identities as theta series)
+   P87 (a): P(N) = 1 for N = 0..200: exceptions []
+   P87 (b): (R00), (R01), (R10), (R11) for j = 0..99: exceptions []
+   P88: D_k, e_k (Schur's sums) against the recursion for k = 1..200: exceptions [] [47 s]
+   Theorem 118: (Q)_inf z00 = T_2: holds to Q^3000
+   Theorem 118: (Q)_inf z01 = T_3: holds to Q^3000
+   Theorem 118: (Q)_inf z10 = T_1: holds to Q^3000
+   Theorem 118: (Q)_inf z11 = T_4: holds to Q^3000
+   [58 s]

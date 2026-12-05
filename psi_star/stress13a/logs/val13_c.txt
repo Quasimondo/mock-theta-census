@@ -1,0 +1,19 @@
+
+(c) Theorem 112 and Corollary 8 with a_k, b_k (v103 §1: x_{k+2} = Q^{k+2} x_k + Q x_{k+1}), exactly to Q^2000
+   Theorem 112: (Q)_inf S1[a] = Q^0 N(1,1): holds to Q^2000
+   Theorem 112: (Q)_inf S1[b] = Q^1 N(3,1): holds to Q^2000
+   Theorem 112: (Q)_inf S2[a] = Q^4 N(4,1): holds to Q^2000
+   Theorem 112: (Q)_inf S2[b] = Q^0 N(2,1): holds to Q^2000
+   Theorem 112: (Q)_inf S3[a] = Q^2 N(1,3): holds to Q^2000
+   Theorem 112: (Q)_inf S3[b] = Q^1 N(2,4): holds to Q^2000
+   Theorem 112: (Q)_inf S4[a] = Q^3 N(1,4): holds to Q^2000
+   Theorem 112: (Q)_inf S4[b] = Q^1 N(2,3): holds to Q^2000
+   Corollary 8 + M14: (Q)_inf A* for F1 l=1 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf B* for F1 l=1 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf A* for F1 l=2 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf B* for F1 l=2 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf A* for F3 l=1 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf B* for F3 l=1 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf A* for F3 l=2 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf B* for F3 l=2 from a_k, b_k = theta series of v106: holds to Q^2000
+   [0 s]

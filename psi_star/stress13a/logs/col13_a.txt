@@ -1,0 +1,7 @@
+(a) Theorems 111, 114: coefficient of u_{-kappa} in the rule (k = 2), kappa = 0..40, against the right side, exactly to Q^400
+   Theorem 111, F1(2,1)   kappa = 0..40: all coefficients equal to Q^400; control (right side of the other l): 41 of 41 coefficients differ [0 s]
+   Theorem 111, F1(2,2)   kappa = 0..40: all coefficients equal to Q^400; control (right side of the other l): 41 of 41 coefficients differ [1 s]
+   Theorem 111, F3(2,1)   kappa = 0..40: all coefficients equal to Q^400; control (right side of the other l): 40 of 41 coefficients differ [1 s]
+   Theorem 111, F3(2,2)   kappa = 0..40: all coefficients equal to Q^400; control (right side of the other l): 40 of 41 coefficients differ [1 s]
+   Theorem 114, A3(2,1)   kappa = 0..40: all coefficients equal to Q^400; control (right side of the other l): 41 of 41 coefficients differ [1 s]
+   Theorem 114, A3(2,2)   kappa = 0..40: all coefficients equal to Q^400; control (right side of the other l): 41 of 41 coefficients differ [1 s]

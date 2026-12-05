@@ -1,0 +1,7 @@
+
+(d) Theorem 115: (Q)_inf w+[a], w+[b], w-[a], w-[b] against N(1,2), N(3,2), Q^3 N(4,2), N(2,2)
+   w+[a]: holds to Q^1999
+   w+[b]: holds to Q^1999
+   w-[a]: holds to Q^1999
+   w-[b]: holds to Q^1999
+   [6 s]

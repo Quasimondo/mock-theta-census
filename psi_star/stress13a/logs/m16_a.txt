@@ -1,0 +1,8 @@
+(a) Theorem 119: largest entry of m(z) W1 - W2 m(-1/z) and of m(z+1) - D2 m(z) D1^-1, relative to the largest entry of m
+    |W1^2 - 1| = 1.34e-51, |W2^2 - 1| = 6.68e-51 (50 digits)
+   z = (0.37 + 0.05j)  (Im z = 0.05, Im(-1/z) = 0.36, 50 digits): S 2.37e-50, T 8.61e-51; |m| = 0.988; controls: W2 rows (3,3),(3,1) exchanged 0.838, without eps_a 1.4 [0 s]
+   z = (-0.81 + 0.08j) (Im z = 0.08, Im(-1/z) = 0.12, 50 digits): S 2.3e-50, T 4.86e-51; |m| = 0.87; controls: W2 rows (3,3),(3,1) exchanged 1.79, without eps_a 1.72 [0 s]
+   z = (3.4 + 0.6j)    (Im z = 0.6, Im(-1/z) = 0.05, 40 digits): S 3.02e-40, T 3.61e-40; |m| = 1.13; controls: W2 rows (3,3),(3,1) exchanged 0.916, without eps_a 1.06 [0 s]
+   z = (-0.12 + 1.3j)  (Im z = 1.3, Im(-1/z) = 0.76, 40 digits): S 2.54e-41, T 4.48e-41; |m| = 1.37; controls: W2 rows (3,3),(3,1) exchanged 0.765, without eps_a 1.12 [0 s]
+   z = (0.55 + 0.3j)   (Im z = 0.3, Im(-1/z) = 0.76, 40 digits): S 2.21e-40, T 1.25e-40; |m| = 1.04; controls: W2 rows (3,3),(3,1) exchanged 1.43, without eps_a 1.46 [0 s]
+   z = (-0.4 + 0.45j)  (Im z = 0.45, Im(-1/z) = 1.2, 40 digits): S 7.42e-41, T 5.56e-41; |m| = 1.06; controls: W2 rows (3,3),(3,1) exchanged 1.4, without eps_a 1.59 [0 s]
