@@ -1,0 +1,6 @@
+(a) Lemma P103 with my own ball-arithmetic certificate (96 bits)
+   (I): max over [0.4, 12.51] x [0, 12.51] of the cell bounds: 0.812921 (needed 0.82; v122: 0.8168), 706 cells, the worst cell (0.3999, 0.4624, 1.0, 1.0625);
+        outside (a or b > 12.51): Lambda <= pi^2/(3s) - (s/2) lambda0 12.51^2 = 0.6730166275 [0 s]
+   (I') J1: max over [0, 6] of the cell bounds: 0.261616 (needed 0.27; v122: 0.265), 72 cells, the worst cell (0.28125, 0.3125); a >= 6: J1 <= -7.9107588 [0 s]
+   (I') J2: max over [0, 6] of the cell bounds: 1.499500 (needed 1.6; v122: 1.5116), 54 cells, the worst cell (0.75, 0.8125); a >= 6: J2 <= -6.8073035 [0 s]
+   largest value of Lambda found on a grid of step 0.002 near the maximum: 0.811401 at (a, b) = (0.400, 1.128)

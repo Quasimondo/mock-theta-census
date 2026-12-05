@@ -1,0 +1,7 @@
+
+(c) closed forms of g1, g2 against quadrature of g1(b) = -int_0^b log|1 - e^{-uz}| du, g2(a) = -int_0^a log|1 + e^{-uz}| du
+   x = 0.05   g1: quadrature 0.200067163835477, closed form [0.200067163835477 +/- 2.75e-16]; g2: quadrature -0.0343747256219919, closed form [-0.0343747256219919 +/- 2.24e-18]
+   x = 0.4    g1: quadrature 0.784937969581906, closed form [0.784937969581906 +/- 3.11e-16]; g2: quadrature -0.257773391786961, closed form [-0.257773391786961 +/- 2.72e-16]
+   x = 1.128  g1: quadrature 1.14631675451345, closed form [1.14631675451345 +/- 4.98e-15]; g2: quadrature -0.604379753441015, closed form [-0.604379753441015 +/- 3.81e-16]
+   x = 3      g1: quadrature 0.928868877442722, closed form [0.928868877442722 +/- 2.85e-16]; g2: quadrature -0.595036052207617, closed form [-0.595036052207617 +/- 2.41e-16]
+   x = 8      g1: quadrature 0.746926637025712, closed form [0.746926637025712 +/- 2.57e-16]; g2: quadrature -0.378734172855663, closed form [-0.378734172855663 +/- 7.41e-17]
