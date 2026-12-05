@@ -4,8 +4,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v69/check_v67_69.py`, own code: Weber's functions, θ₃, η, the Rogers–Ramanujan functions, the Lambert series of 𝔪 and the generators implemented from the text, with r^a = e^{πiaτ}; exact power series for leading coefficients; nothing from `psi_star/v57`–`v69`; a spot check, 35 digits). The law of y_{λ,σ} for (λ, σ) = (−1/6, −), (−1/8, −), (2/3, −), (3/10, +), (−2/5, +) at three τ (≤ 2·10⁻³⁴); the law of Theorem 56 (i) for q^{−1/8}𝔪(q) with the integral by quadrature (≤ 6·10⁻³⁶); the bound of Corollary I at R = 0.95, −0.9, 0.9i (holds; 5.4·10¹⁰ against 7.9·10¹³ at 0.95). Read: Theorem 55 (b), (d); Theorem 56: the valence count in (i), the cusp width and orders on Γ₀(2) in (ii), Proposition W and the bound 70/120 > ¼ in (iii); no gap found. Not checked: Corollary J (needs ω and (W3)), Theorem 55 (c) numerically.
 
-*Later remark (v69).* Open item 2 of §4 is done for the pair (φ₀, φ₁): `addendum-v69.md`, Theorems 57, 58 (the solutions are Φ̃ + E₁(Z)·u + E₂(Z)·Z·ũ with two explicit generators; Φ̃ is the only one below the rate π²/30). The laws of Theorem 16 of v24 stay open.
-
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified**, **classical** (a textbook fact, quoted from memory).
 
 Notation of v67. Im τ > 0, R = e^{πiτ}, q = R² = e^{2πiτ}, R^a = e^{πiaτ}; Weber's 𝔣, 𝔣₁, 𝔣₂; θ₃ = φ(R); χ₀ = (𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸ = [(R;R²)⁸∞ − 16R(−R²;R²)⁸∞]/(−R;R²)⁸∞; Z = 𝔣^{−24}; for real a, 𝔣^a = R^{−a/24}·(−R;R²)^a∞ with the branch of the power that is 1 at R = 0; ε = log(1/|R|); "ps(x)" stands for a power series in x that converges for |x| < 1. A function y has the shape R^λ·ps(R) if R^{−λ}y is such a series.
@@ -32,7 +30,7 @@ Notation of v67. Im τ > 0, R = e^{πiτ}, q = R² = e^{2πiτ}, R^a = e^{πiaτ
    - (ii) (q^{−1/24}f(q), 2q^{1/3}ω(q^{1/2})) is the only pair of the shapes q^{−1/24}·ps(q), q^{1/3}·ps(q^{1/2}) that satisfies the first two lines of (W3). So for the third-order vector the only freedom is the one of item 2 in the third component, and it disappears if that component is required to be the second one at −q^{1/2}.
    - (iii) (q^{71/120}χ₁(q), q^{−1/120}(χ₀(q) − 2)) is the only pair of these shapes that satisfies the law (Q2) of v24, v53.
 4. **The rule.** A law for τ → −1/τ together with expansions at ∞ controls the cusp ∞ and its images. For the full modular group and for Γ₀(2) (reached by pairs that the law exchanges) these are all cusps, and the valence formula leaves no room. For a scalar law on the theta group the cusp 1 is not seen; there the freedom is E(Z)·y_{λ,σ}, and the growth at R = −1 selects one solution.
-5. **Not treated.** Laws on the theta group with a two-dimensional matrix: the pair (φ₀, φ₁) of v36 (Theorem 28), and the laws of Theorem 16 of v24, which relate two different vectors.
+5. **Not treated.** Laws on the theta group with a two-dimensional matrix: the pair (φ₀, φ₁) of v36 (Theorem 28), and the laws of Theorem 16 of v24, which relate two different vectors. The pair (φ₀, φ₁) is done in v69 (Theorems 57, 58); see open item 2 of §4.
 
 ---
 
@@ -103,7 +101,7 @@ For λ = −1/6, σ = −1 this is Theorems 53, 54 of v67 (y_{λ,σ} = R^{−1/6
 ## 4. Open items
 
 1. An independent check of v67 and v68.
-2. Laws on the theta group with a 2×2 matrix (item 5 of the summary): the module of solutions should be E₁(Z)·v⁽¹⁾ + E₂(Z)·v⁽²⁾ for two vector-valued modular forms; they and their growth at the cusp 1 are not determined here.
+2. Laws on the theta group with a 2×2 matrix (item 5 of the summary): the module of solutions should be E₁(Z)·v⁽¹⁾ + E₂(Z)·v⁽²⁾ for two vector-valued modular forms; they and their growth at the cusp 1 are not determined here. Done in v69 for the pair (φ₀, φ₁) (Theorems 57, 58 there): the solutions are Φ̃ + E₁(Z)·u + E₂(Z)·Z·ũ with two explicit generators, and Φ̃ is the only one below the rate π²/30. The laws of Theorem 16 of v24 stay open.
 3. The exact growth of the three known solutions of item 2 at R = −1.
 4. Unchanged: ψ₁\*; other finite sets of points closed under the continued law.
 

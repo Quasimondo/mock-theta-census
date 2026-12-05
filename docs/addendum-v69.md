@@ -4,10 +4,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v69/check_v67_69.py`, own code: Weber's functions, θ₃, η, the Rogers–Ramanujan functions, the Lambert series of 𝔪 and the generators implemented from the text, with r^a = e^{πiaτ}; exact power series for leading coefficients; nothing from `psi_star/v57`–`v69`; a spot check, 35 digits). At τ = 0.3 + 0.8i, −1.4 + 0.6i, 2.3 + 0.9i: (RR), the S-law and 𝔤D𝔥 − 𝔥D𝔤 = η⁴/5 (D by numerical differentiation); (H) for v⁽⁰⁾, v⁽¹⁾, u, ũ and Z·ũ (≤ 3·10⁻³⁴); det(v⁽⁰⁾, v⁽¹⁾) = θ₃^{−2}χ₀𝔣¹⁸η⁴/5. At τ = 9i the leading coefficients 12, 24 of u and 21/2, 3/2 of Z·ũ. Theorem 58 (a) at ϱ = 0.5, 0.9, 0.99 (holds; 5.4·10⁴ against 2.9·10⁶ at 0.99). Read: Theorem 57 (invariance of A, B, holomorphy at i through the eigenline of 𝒮, E_B(0) = 60E_A(0)), Theorem 58 (b); no gap found. Not checked: Lemma P30 numerically.
 
-*Later remark (v70).* Open items 2 and 3 of §4 are done in `addendum-v70.md`. The laws of Theorem 16 of v24 leave one free constant each, and the free solution is the generator u of this addendum (Theorems 59, 60, Corollary K). At r = −1 there is no growth: φ₀ → 1, φ₁ → −1 in the regions |Re w| ≤ c₀, and Φ̃ is the only solution that is bounded there (Theorem 61); the rate (log 2)²/4 of Theorem 58 (a) belongs to r → +1.
-
-*Later remark (v71).* The exact rate of φ₀, φ₁ at r → +1 is π²/120 (Theorem 62 (e) of `addendum-v71.md`); the bound of Theorem 58 (a) has the rate (log 2)²/4.
-
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified**, **classical** (a textbook fact, quoted from memory and checked numerically here).
 
 Notation of v36, v67, v68. Im τ > 0, r = e^{πiτ}, q = r²; r^a = e^{πiaτ}; ε = log(1/|r|); ps(r) a power series converging for |r| < 1. s_j = sin(jπ/5), 𝒮 = (2/√5)·[s₂, s₁; s₁, −s₂] (𝒮² = 1, det 𝒮 = −1). The fifth-order functions φ₀(r) = Σ r^{n²}(−r;r²)ₙ, φ₁(r) = Σ r^{(n+1)²}(−r;r²)ₙ and Φ̃ = (r^{−1/120}φ₀(r), r^{−49/120}φ₁(r))ᵀ; Theorem 28 (i) of v36: Φ̃(τ) = (−iτ)^{−1/2}·𝒮·Φ̃(−1/τ) + N(τ). Weber's 𝔣, 𝔣₁, 𝔣₂, θ₃ = φ(r) = Σ r^{n²}, χ₀ = (𝔣₁⁸ − 𝔣₂⁸)/𝔣⁸, Z = 𝔣^{−24} = r/(−r;r²)²⁴∞, η(τ) = q^{1/24}(q;q)∞. The Rogers–Ramanujan functions G(q) = 1/((q;q⁵)∞(q⁴;q⁵)∞), H(q) = 1/((q²;q⁵)∞(q³;q⁵)∞),
@@ -25,7 +21,7 @@ A pair v = (v₁, v₂)ᵀ has the shape of Φ̃ if v₁ = r^{−1/120}·ps(r) a
      v⁽⁰⁾ = θ₃·χ₀·𝔣⁹·g̃,  v⁽¹⁾ = θ₃^{−3}·𝔣⁹·D g̃,  u = v⁽⁰⁾ + 60v⁽¹⁾,  ũ = −½v⁽⁰⁾ + 60v⁽¹⁾.
 
    The pairs of the shape of Φ̃ that satisfy (H) are exactly E₁(Z)·u + E₂(Z)·Z·ũ with E₁, E₂ entire. Here u = (12r^{−1/120}(1 + …), 24r^{71/120}(1 + …)) and Z·ũ = ((21/2)·r^{119/120}(1 + …), (3/2)·r^{71/120}(1 + …)).
-2. **Theorem 58 (proved; the existence of the solution Φ̃ given Theorem 28 (i) of v36).** |φ₀(r)| and |φ₁(r)/r| are at most (1 + √(π/ε))·e^{(log 2)²/(4ε)}. A solution of (H) of the shape of Φ̃ with |r^{1/120}v₁| + |r^{−71/120}v₂| ≤ C·e^{κ/ε}, κ ≤ π²/30, is 0. So Φ̃ is the only solution of the law of Theorem 28 of its shape below the rate π²/30 = 0.329; its own rate is (log 2)²/4 = 0.120.
+2. **Theorem 58 (proved; the existence of the solution Φ̃ given Theorem 28 (i) of v36).** |φ₀(r)| and |φ₁(r)/r| are at most (1 + √(π/ε))·e^{(log 2)²/(4ε)}. A solution of (H) of the shape of Φ̃ with |r^{1/120}v₁| + |r^{−71/120}v₂| ≤ C·e^{κ/ε}, κ ≤ π²/30, is 0. So Φ̃ is the only solution of the law of Theorem 28 of its shape below the rate π²/30 = 0.329; the bound for Φ̃ has the rate (log 2)²/4 = 0.120. The exact rate of φ₀, φ₁ at r → +1 is π²/120 (Theorem 62 (e) of v71); at r = −1 there is no growth (v70, Theorem 61).
 3. **How the generators arise.** The pair (𝔥, −𝔤) has the matrix −𝒮 under τ → −1/τ, and the exponents of r that Φ̃ needs after multiplication with 𝔣⁹. The scalar factors θ₃χ₀𝔣⁹ (weight ½, sign −) and θ₃^{−3}𝔣⁹ (weight −3/2, for the derivative, of weight 2) are of the kind of Theorem 55. The determinant of the two vectors is θ₃^{−2}χ₀𝔣¹⁸η⁴/5, which vanishes only at the elliptic points, where every solution lies on one line; so every solution is a combination with coefficients that are functions of Z.
 4. **At the cusp 1** (τ = 1 − 1/w) u has the size 6√2·|w|^{1/2}e^{π·Im w/30} and ũ the size 24√2·|w|^{1/2}e^{−11π·Im w/30}, in two different directions. So the smallest growth of a non-zero solution of the right shape is that of u, and Z·ũ grows like e^{49π·Im w/30}.
 
@@ -77,7 +73,7 @@ so E_A, E_B are entire, with E_A(0) = c₁(0)/12 and E_B(0) = 5c₁(0) = 60·E_A
 
 (c) The difference of two solutions of the law of the shape of Φ̃ satisfies (H); (a) with (log 2)²/4 < π²/30, then (b). ∎
 
-*Remarks.* (1) The bound of (a) is used with any κ > (log 2)²/4 = 0.120; the threshold is π²/30 = 0.329. (2) Without the condition on the shape there is a solution that decays at the cusp 1: ũ, of the size e^{−11πY/30}. Its second component starts with (3/2)r^{−49/120}, one power of r below what the shape allows. (3) For the laws of Theorem 16 of v24, which relate a vector at q to a different vector at p, the same analysis is not done here. (4) The bound of (b) is only used near the cusp 1, on |Re w| ≤ ½, Im w ≥ 1.
+*Remarks.* (1) The bound of (a) is used with any κ > (log 2)²/4 = 0.120; the threshold is π²/30 = 0.329. (2) Without the condition on the shape there is a solution that decays at the cusp 1: ũ, of the size e^{−11πY/30}. Its second component starts with (3/2)r^{−49/120}, one power of r below what the shape allows. (3) For the laws of Theorem 16 of v24, which relate a vector at q to a different vector at p, the same analysis is not done here; it is done in v70 (open item 2 of §4). (4) The bound of (b) is only used near the cusp 1, on |Re w| ≤ ½, Im w ≥ 1.
 
 ## 3. Numerics
 
@@ -96,8 +92,8 @@ so E_A, E_B are entire, with E_A(0) = c₁(0)/12 and E_B(0) = 5c₁(0) = 60·E_A
 ## 4. Open items
 
 1. An independent check of v67–v69.
-2. The same for the laws of Theorem 16 of v24 (two different vectors, one at q and one at p).
-3. The exact growth of Φ̃ at r = −1 (the bound of Theorem 58 (a) comes from r = +|r|).
+2. The same for the laws of Theorem 16 of v24 (two different vectors, one at q and one at p). Done in v70 (Theorems 59, 60, Corollary K there): these laws leave one free constant each, and the free solution is the generator u of this addendum.
+3. The exact growth of Φ̃ at r = −1 (the bound of Theorem 58 (a) comes from r = +|r|). Done in v70 (Theorem 61 there): at r = −1 there is no growth. φ₀ → 1, φ₁ → −1 in the regions |Re w| ≤ c₀, and Φ̃ is the only solution that is bounded there; the rate (log 2)²/4 of Theorem 58 (a) belongs to r → +1. The exact rate of φ₀, φ₁ at r → +1 is π²/120 (Theorem 62 (e) of v71).
 4. Unchanged: ψ₁\*; other finite sets of points closed under the continued law.
 
 ## Scripts
