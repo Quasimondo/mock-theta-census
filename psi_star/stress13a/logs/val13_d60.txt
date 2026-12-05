@@ -1,0 +1,6 @@
+
+(d) (S): max |theta_{L+g}(A tau) - (c tau + d) theta_{L+g}(tau)| over 6 cosets each, tau with |c tau + d| = 1; 60 digits
+   Gamma(840)                   A = (-691319, -6399539160; -840, -7775879), Im tau = 0.000707: 15m^2+35s^2: 6.3e-49 (values up to 9.69); 6m^2+70s^2: 8.0e-49 (values up to 11.6) [0 s]
+   Gamma(840)                   A = (4898881, 1950331320; 14280, 5685121), Im tau = 6.68e-5: 15m^2+35s^2: 2.27e-47 (values up to 15.1); 6m^2+70s^2: 4.32e-47 (values up to 33.6) [0 s]
+   Gamma(840)                   A = (9802801, 3658405800; 21000, 7837201), Im tau = 4.6e-5: 15m^2+35s^2: 3.81e-53 (values up to 3.89e-23); 6m^2+70s^2: 7.15e-46 (values up to 189.0) [1 s]
+   Gamma(840)                   A = (7738081, -232715280; 22680, -682079), Im tau = 4.11e-5: 15m^2+35s^2: 1.79e-48 (values up to 19.0); 6m^2+70s^2: 2.58e-48 (values up to 48.2) [1 s]

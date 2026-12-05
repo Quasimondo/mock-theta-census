@@ -1,0 +1,28 @@
+(a) exponents c (exact fractions): c = shift + prefactors; must agree within each identity; v106's values in brackets
+   116 F1 l=1 A*  c = -19/420 (one value) [v106: -19/420]
+   116 F1 l=1 B*  c = -71/84 (one value) [v106: -71/84]
+   116 F1 l=2 A*  c = 13/84 (one value) [v106: 13/84]
+   116 F1 l=2 B*  c = -271/420 (one value) [v106: -271/420]
+   116 F3 l=1 A*  c = -199/420 (one value) [v106: -199/420]
+   116 F3 l=1 B*  c = -23/84 (one value) [v106: -23/84]
+   116 F3 l=2 A*  c = -23/84 (one value) [v106: -23/84]
+   116 F3 l=2 B*  c = -31/420 (one value) [v106: -31/420]
+   117 l=1 A*     c = -139/420 (one value) [v106: -139/420]
+   117 l=1 B*     c = -11/84 (one value) [v106: -11/84]
+   117 l=2 A*     c = -11/84 (one value) [v106: -11/84]
+   117 l=2 B*     c = -391/420 (one value) [v106: -391/420]
+   lattices: L = Z^2 with Q_L = 15 m^2 + 35 s^2 (Gram diag(30, 70), D = 2100) and 6 m^2 + 70 s^2 (Gram diag(12, 140), D = 1680)
+   Q_L = 15 m^2 + 35 s^2: |L'/L| = 2100, level (least N with N Q_L(L') in Z) = 420
+   Q_L = 6 m^2 + 70 s^2: |L'/L| = 1680, level (least N with N Q_L(L') in Z) = 840
+   the unary series as cosets: T_a: M = 30(m + g1), M^2/60 = 15 (m+g1)^2; N(r,s): S = 70(s + g2), S^2/140 = 35 (s+g2)^2;
+   (Q)_inf: M = 12(m + g1), M^2/24 = 6 (m+g1)^2; f(a): M = 140(s + g2), M^2/280 = 70 (s+g2)^2
+   N = 3: |SL2(Z/N)| = 24 by counting, 24 by the formula; mu = [PSL2(Z) : Gamma(N)] = 12
+   N = 4: |SL2(Z/N)| = 48 by counting, 48 by the formula; mu = [PSL2(Z) : Gamma(N)] = 24
+   N = 5: |SL2(Z/N)| = 120 by counting, 120 by the formula; mu = [PSL2(Z) : Gamma(N)] = 60
+   N = 6: |SL2(Z/N)| = 144 by counting, 144 by the formula; mu = [PSL2(Z) : Gamma(N)] = 72
+   N = 7: |SL2(Z/N)| = 336 by counting, 336 by the formula; mu = [PSL2(Z) : Gamma(N)] = 168
+   N = 8: |SL2(Z/N)| = 384 by counting, 384 by the formula; mu = [PSL2(Z) : Gamma(N)] = 192
+   N = 840: mu = 185794560; bound k mu/(12 N) = 18432 for k = 1 (v106: 185 794 560 and 18 432)
+   [PSL2 : Gamma(420)] = 23224320, bound for N = 420: 4608
+   Jacobi symbols (21/|a|), (105/|a|) for |a| = +-1 mod 840, |a| < 336000: exceptions []
+   [0 s]

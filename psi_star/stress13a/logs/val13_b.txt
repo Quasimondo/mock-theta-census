@@ -1,0 +1,14 @@
+
+(b) the twelve identities exactly to Q^18599 (fmpz_poly; every product truncated at Q^18599); controls f(a) -> f(a+2)
+   116 F1 l=1 A*  difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(29) -> f(31): first nonzero at Q^5 [0 s]
+   116 F1 l=1 B*  difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(15) -> f(17): first nonzero at Q^9 [0 s]
+   116 F1 l=2 A*  difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(15) -> f(17): first nonzero at Q^10 [0 s]
+   116 F1 l=2 B*  difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(27) -> f(29): first nonzero at Q^5 [0 s]
+   116 F3 l=1 A*  difference: zero up to Q^18599 (largest |coefficient| of a side 9); control f(31) -> f(33): first nonzero at Q^4 [0 s]
+   116 F3 l=1 B*  difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(25) -> f(27): first nonzero at Q^6 [0 s]
+   116 F3 l=2 A*  difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(25) -> f(27): first nonzero at Q^6 [0 s]
+   116 F3 l=2 B*  difference: zero up to Q^18599 (largest |coefficient| of a side 9); control f(17) -> f(19): first nonzero at Q^9 [0 s]
+   117 l=1 A*     difference: zero up to Q^18599 (largest |coefficient| of a side 9); control f(19) -> f(21): first nonzero at Q^8 [0 s]
+   117 l=1 B*     difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(5) -> f(7): first nonzero at Q^14 [0 s]
+   117 l=2 A*     difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(5) -> f(7): first nonzero at Q^14 [0 s]
+   117 l=2 B*     difference: zero up to Q^18599 (largest |coefficient| of a side 9); control f(33) -> f(35): first nonzero at Q^3 [0 s]
