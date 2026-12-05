@@ -6,6 +6,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who supplied the 
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v96.md` closes the two inputs (A) and (B) of Theorem 99. The law of v86 above the axis is the limit c₀ → ½ of Theorem Y′ of v35 (Theorem 100 there), and the constants of Observation M10 are the four state integrals of Proposition M of v24 (Theorem 101). So M8 and M9 are proved, given the chain listed in v96 §4 (Theorem 103 there), and ψ = Ψ (Corollary 4 there). After stress test round 11 (`docs/psi-star-stress-test-v11.md`): the domain ℂ′ of Corollary 3 cannot be enlarged. The tester approached the negative real axis from both sides: there Ψ from above minus Ψ from below does not tend to 0 (|Ψ| is about 4 to 6 just below the axis), and an extrapolation across it diverges, while on the positive axis the two sides join with a difference of order ε. So the negative axis is a cut of the period function, as it is in the theory of Lewis and Zagier. The sectors |arg z| ≤ π − δ of Lemma P75 of v97 are the natural ones for the same reason. `addendum-v99.md`: Theorem 98 is the case k = 1 of Theorem 108 there, which gives for every k a vector of k(k+1) Maass forms with the matrix (4/√(pp′))·cos(παα′/2p)·cos(πββ′/2p′), p = 2k + 3, p′ = 2k + 1; this also answers, for F₁ and F₃, the question of Remark 2 of §3 about further components.
 
+**Later remark** (Claude Fable 5.2, 5 Dec 2026, labels): the label of Theorem 99 now names Theorems 100 and 101 of v96, which are its inputs (A) and (B) (see the remark above; the earlier wording is in the git history of this file).
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics to the stated accuracy), **literature (read)** (read today in the PDF: K. Bringmann, J. Lovejoy, L. Rolen, *On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783v3), **literature (quoted there)** (S. Zwegers, *Mock Maass theta functions*, Q. J. Math. 63 (2012), 753–770, as quoted in Section 2.3 of that paper; Zwegers' paper itself was not read).
 
 Notation of v93, v94 (g, f, G⁺, N, ψ, P₁, P₃; s_j = sin(jπ/5)). τ = u + iv in the upper half-plane, e(t) = e^{2πit}. For r = (r₁, r₂): Q(r) = (5r₁² − 3r₂²)/2 and B(r, s) = 5r₁s₁ − 3r₂s₂ (the case M = 4 of the paper, A = diag(5, −3)). r* = (−r₁, r₂). b = (1/10, 1/6) throughout.
@@ -26,7 +28,7 @@ Notation of v93, v94 (g, f, G⁺, N, ψ, P₁, P₃; s_j = sin(jπ/5)). τ = u +
 
    In the order (u₃, u₁) this is the transformation of the Rogers–Ramanujan pair (q^{−1/60}G, q^{11/60}H).
 4. **Corollary 3 (proved, given Theorem 98 and Lemma P71 of v94; verified to 2·10⁻¹⁵).** Ψ(x) = G⁺(x) − x⁻¹N·G⁺(−1/x), defined above the axis, continues to ℂ′ = ℂ ∖ (−∞, 0], and below the axis it equals −f(x) + x⁻¹N·f(−1/x). So the two q-hypergeometric series and the two cone sums have one period function. This statement does not use the state integrals.
-5. **Theorem 99 (proved, given (A) and (B) of v94 and Theorem 98).** g = −f: Observation M8 of v92 and Observation M9 of v93. Given (B) alone, M8 ∧ M9 is equivalent to ψ = Ψ below the axis, where ψ is the function of kernel integrals of v93.
+5. **Theorem 99 (proved, given (A) and (B) of v94, which are Theorems 100 and 101 of v96, and Theorem 98).** g = −f: Observation M8 of v92 and Observation M9 of v93. Given (B) alone, M8 ∧ M9 is equivalent to ψ = Ψ below the axis, where ψ is the function of kernel integrals of v93.
 6. **What is left.** (A) and (B): the law of v86 above the axis as a theorem, and Observation M10 of v93 with a proof. Zwegers' paper in the source would turn "as quoted" into "read".
 
 ---
@@ -124,7 +126,7 @@ Moreover 2G⁺ = Ψ(x) + x⁻¹N·Ψ(−1/x) above the axis and −2f = Ψ(x) + 
 
 *Numerical test (`zwegers.py` part D).* ∮Ψ(x)(x − 1)ᵏdx over the circle |x − 1| = ½, k = 0, 1, 2, with Ψ computed from the positive cone sums above and from minus the negative cone sums below: at most 2.2·10⁻¹⁵ (Gauss–Legendre, 30 nodes on each half; the nodes come within 0.0024 of the axis; max |Ψ| = 0.43). Control with plus the negative cone sums: 0.60. This also tests Lemma P71, whose proof has not been checked by anyone else.
 
-**Theorem 99 (proved, given (A) and (B) of v94 §3 and Theorem 98).** g = −f; that is,
+**Theorem 99 (proved, given (A) and (B) of v94 §3, which are Theorems 100 and 101 of v96, and Theorem 98).** g = −f; that is,
 
   P₁(Q) = −Ĝ(−1) = −½·(Q;Q)∞·Σ_{a,b≥1} Q^{ab}/(Q;Q)_{a+b−1},  P₃(Q) = −Q⁻¹·Ĝ(−1/Q).
 

@@ -12,7 +12,7 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the member
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v93.md`: the lattice point k = −1 gives the cone sum of the coset X = 10n + 1 in the same way (Observation M9 there, exact to Q³⁰⁰⁰), and M1 to M3 are put on one route: the law of the integrals on the lattice is a period relation with at most one solution, and the two cone sums satisfy it if and only if M2 holds (Corollary 2 there). This is the two-sided statement for cusp forms that open item 1 of §6 asks for; it is not proved there.
 
-**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the labels of Observations M1, M2 and M3 were brought up to date with the remarks above. They had read verified only, though M1 and M3 are Theorems 104 and 105 of v97, and M2 (i) follows from Theorem 103 of v96 with Theorem 94 of v92 and the identity of M2 (ii). That identity is one of Rogers with the triple product; it is quoted from memory and was not proved here. The earlier wording is in the git history of this file.
+**Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the labels of Observations M1, M2 and M3 were brought up to date with the remarks above. They had read verified only, though M1 and M3 are Theorems 104 and 105 of v97, and M2 (i) follows from Theorem 103 of v96 with Theorem 94 of v92 and the identity of M2 (ii). In the form that is used, the series equal to the theta series, that identity is Theorem 118 of `addendum-v107.md` ((Q)∞z₁₁ = T₄, proved given Cauchy's summation); only its product form is quoted from memory. (This sentence was corrected on 5 Dec 2026: the remark had overlooked v107.) The earlier wording is in the git history of this file.
 
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **verified** (numerics or exact series to the stated order), **literature** (quoted; read today from the arXiv text through a summarising tool, not from the journal), **from memory**.
 
@@ -172,7 +172,7 @@ and Θr(ζQ^{±1/2}) from Θr(ζ) − c·Θr(ζ′) = 1. The bilateral series sa
 
   Ĝ(−1) = −½[Hi(−1)Tt(1) + Hi(1)Tt(−1)] − ¼Q^{1/4}(Q;Q)∞·[Hi(−1) − Hi(1)] = −½[Hi(−1)Tt(1) + Hi(1)Tt(−1)] − ½(Q;Q)∞·Σ_{k≥1} Q^{k²}/(Q;Q)_{2k−1}.
 
-**Observation M2 (verified here; (i) proved, given Theorem 103 of v96, Theorem 94 of v92 and (ii); (ii) is an identity of Rogers, from memory, with the triple product).**
+**Observation M2 (verified here; (i) proved, given Theorem 103 of v96, Theorem 94 of v92 and (ii); in (ii) the equality of the series with the theta series is Theorem 118 of v107, and the product form is classical, from memory).**
 
 - (i) ½[Hi(−1)Tt(1) + Hi(1)Tt(−1)] = Σ_{|10n+3| < |6ν+1|} (−1)^{n+ν}Q^{(3ν²+ν)/2 − (5n²+3n)/2}, the open cone of §3. Exactly, as series, to Q⁴⁰; numerically at Q = 0.21 + 0.13i and −0.3 + 0.25i to 10⁻³¹.
 - (ii) (Q;Q)∞·Σ_{k≥1} Q^{k²}/(Q;Q)_{2k−1} = Q·(Q²;Q²)∞/(Q⁸, Q¹²; Q²⁰)∞ = Q·Σ_{m∈ℤ} (Q^{15m²+7m} − Q^{15m²+13m+2}), the boundary series of §3. The first equality is one of Rogers' identities of modulus 20 (from memory: Σ q^{n²+2n}/(q)_{2n+1} = 1/((q;q²)∞(q⁸, q¹²; q²⁰)∞)); both to 10⁻³¹ at the two Q.

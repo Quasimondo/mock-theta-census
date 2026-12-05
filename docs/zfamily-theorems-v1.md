@@ -3076,7 +3076,7 @@ Check: §4 line b (the final formula, by quadrature of μ(½; τ)).
 
 #### [v59 §3] The reduction
 
-**Theorem 41 (proved, given Theorem 38, (P), (I1)–(I4), (L1), (L3)).** For Im τ < 0, N = n₊·V₊(R) + n₋·V₋(R) with
+**Theorem 41 (proved, given Theorem 38, (P), (I1)–(I4) (proved since in v60, v61, v64), (L1), (L3)).** For Im τ < 0, N = n₊·V₊(R) + n₋·V₋(R) with
 
   n₋ = ½·[𝔱(R) − ρ₋·𝔱(P)],  n₊ = ½·[W(R) − ρ₊·W(P)].
 

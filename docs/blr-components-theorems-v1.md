@@ -688,7 +688,7 @@ In each line the exponents are those of N(r, s) after j ↦ −j where needed. �
 
   (Q)∞z₀₀ = P(2, 6),  (Q)∞z₀₁ = P(3, 4),  (Q)∞z₁₀ = P(1, 8),  (Q)∞z₁₁ = P(4, 2).
 
-**Corollary 8 (proved, given Lemma P88 of v107 (Schur's identities); the last sentence also given Rogers' identities).** By linearity, 𝒜\*, ℬ\*, 𝒞\* are the right sides of Theorem 111 with a_κ, b_κ, c_κ in place of u_{−κ}. With Theorem 112:
+**Corollary 8 (proved, given Lemma P88 of v107 (Schur's identities); the last sentence also given Theorem 118 of v107 (Rogers' identities, as theta series)).** By linearity, 𝒜\*, ℬ\*, 𝒞\* are the right sides of Theorem 111 with a_κ, b_κ, c_κ in place of u_{−κ}. With Theorem 112:
 
 | | (Q)∞·𝒜\* | (Q)∞·ℬ\* |
 |---|---|---|
@@ -815,11 +815,11 @@ By Corollary 8 of v104 and Rogers' identities, M14 is equivalent to the eight id
 
 For N = 840, k = 1: e₀ ≤ 185 794 560/(12·840) = 18 432. The hypothesis on f|_kδ holds for the differences Θ of the proof below because every SL₂(ℤ)-translate of a theta series of a coset is a combination of such series (the source check above).
 
-**Theorem 116 (proved, given Corollary 8 of v104, Rogers' identities, the quintuple product identity, (S), (V), and the computation of §3).** The eight identities hold. Hence Observation M14 holds.
+**Theorem 116 (proved, given Corollary 8 of v104, Theorem 118 of v107 for Rogers' identities, (S), (V), and the computation of §3).** The eight identities hold. Hence Observation M14 holds.
 
 *Proof.* By §1 every term on a left side is ±Q^c times Σ_{(M,S)} ±Q^{M²/60+S²/140} over two or four classes of (M, S) modulo 30ℤ × 70ℤ. With M = 30(m + γ₁), S = 70(s + γ₂) this is a combination of the series θ_{L+γ} for L = ℤ², Q_L = 15m² + 35s², γ ∈ L′ = (1/30)ℤ × (1/70)ℤ. On L′ the form is a²/60 + b²/140, so the level is 420. Every term on a right side is ±Q^c times a combination of θ_{L+γ} for Q_L = 6m² + 70s² (from M²/24 with M modulo 12 and M²/280 with M modulo 140), of level 840. In each identity the exponent c is the same for all terms (§3, part 2; exact fractions). So the difference of the two sides is Q^c·Θ with Θ a holomorphic modular form of weight 1 on Γ(840) by (S). The index of Γ(840) in PSL₂(ℤ) is (840³/2)·Π_{p|840}(1 − p⁻²) = 185 794 560, so by (V) a nonzero Θ has order at most 15 482 880 in e^{2πiτ/840}, that is at most 18 432 in Q. The computation shows that the difference of the two sides, a power series in Q, has no term up to Q¹⁸⁵⁰⁰; since c ≤ 13/84, Θ has order above 18 432 and is zero. ∎
 
-**Theorem 117 (proved, given Theorems 114, 115 of v105, Rogers' identities, the quintuple product identity, (S), (V), and the computation of §3).** The table of §0 item 2 holds.
+**Theorem 117 (proved, given Theorems 114, 115 of v105, Theorem 118 of v107 for Rogers' identities, (S), (V), and the computation of §3).** The table of §0 item 2 holds.
 
 *Proof.* By Theorems 114 and 115 of v105, (Q)∞𝒜\* = z₀₁N(1,2) − Q²z₀₀N(4,2) and (Q)∞ℬ\* = z₀₁N(3,2) − Q⁻¹z₀₀N(2,2) for ℓ = 1, and −z₁₀N(1,2) + Q³z₁₁N(4,2), −z₁₀N(3,2) + z₁₁N(2,2) for ℓ = 2. Multiplied by (Q)∞ (the second also by Q) the claims are
 

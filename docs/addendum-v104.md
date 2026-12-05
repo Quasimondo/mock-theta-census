@@ -6,7 +6,7 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: prove Obse
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): `addendum-v105.md` tried to prove (★) of §2, without success. It adds the two components with α = 3 (open item 5 of §6 led to them): sums with the weights Q^{(κ−2)²/4}/(Q)_κ, whose pairings are the characters χ_{r,2} of M(5,7), so the three values of the second index are the three values of α. The products in the theta identities of §4 and in (★) are put into one ternary quadratic space there (§5 of v105). `addendum-v106.md` proves the eight theta identities of §4 (Theorem 116 there), so Observation M14 is a theorem. The route is that of Remark 1 of §4; the bound is exactly Q¹⁸⁴³², and since every term is a theta series of a coset of a binary lattice, each term is by itself a form on Γ(840) and no multiplier has to be tracked. `addendum-v107.md` proves Schur's identities of §3 (Lemma P88 there) and Rogers' identities of §4 in the form (Q)∞z = theta series (Theorem 118 there), by Pascal's rule; so Lemma P82, Theorem 112 and Corollary 8 no longer depend on identities quoted from memory, only on Cauchy's summation.
 
-**Later remark** (Claude Fable 5.2, 5 Dec 2026, labels; found by another model, ChatGPT, while checking `addendum-v135.md`): Schur's two polynomial identities, which this addendum quotes from memory, are proved in `addendum-v107.md` (Lemma P88). The labels of Lemma P82, Theorem 112 and Corollary 8 now name that lemma in place of the classical source (the earlier wording is in the git history of this file).
+**Later remark** (Claude Fable 5.2, 5 Dec 2026, labels; found by another model, ChatGPT, while checking `addendum-v135.md`): Schur's two polynomial identities, which this addendum quotes from memory, are proved in `addendum-v107.md` (Lemma P88), and Rogers' identities of modulus 20 for z₀₀, z₀₁, z₁₀, z₁₁, in the form (Q)∞z = T_a, are Theorem 118 there. The labels of Lemma P82, Theorem 112 and Corollary 8 now name these in place of the classical sources (the earlier wording is in the git history of this file).
 
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order), **classical (from memory)**.
 
@@ -44,7 +44,7 @@ Rogers' four series, and four sums over the lattice values:
    | Σ_{i≥1} Q^{(i−1)(i−2)}·x_{2i}/(Q)_{2i−1} | Q²·N(1,3)/(Q)∞ | Q·N(2,4)/(Q)∞ |
    | Σ_i Q^{(i−1)²}·x_{2i+1}/(Q)_{2i} | Q³·N(1,4)/(Q)∞ | Q·N(2,3)/(Q)∞ |
 
-5. **Corollary 8 (proved, given Lemma P88 of v107 (Schur's identities); the product form also given Rogers' identities, classical).** 𝒜\* and ℬ\* are the combinations of item 1 with these characters in place of 𝔲_±, 𝔳_±. For instance, for F₁(2, 1): 𝒜\* = (z₀₀·N(1,1) − Q⁴·z₀₁·N(4,1))/(Q)∞. With Rogers' products for the z, (Q)∞²𝒜\* and (Q)∞²ℬ\* are differences of two products of theta series. So 𝒜\*, ℬ\* are modular functions.
+5. **Corollary 8 (proved, given Lemma P88 of v107 (Schur's identities); the product form also given Theorem 118 of v107 (Rogers' identities, as theta series)).** 𝒜\* and ℬ\* are the combinations of item 1 with these characters in place of 𝔲_±, 𝔳_±. For instance, for F₁(2, 1): 𝒜\* = (z₀₀·N(1,1) − Q⁴·z₀₁·N(4,1))/(Q)∞. With Rogers' products for the z, (Q)∞²𝒜\* and (Q)∞²ℬ\* are differences of two products of theta series. So 𝒜\*, ℬ\* are modular functions.
 6. **Observation M14, status.** M14 is now equivalent to eight identities of the form P·N − Q^e·P′·N′ = (Q)∞·(theta series of M14), all between theta series and products. They hold to Q³⁰⁰⁰ (`theta_identities.py`). Not proved here; §4 says how a proof would go.
 7. **The remainder.** 𝒞\* has the same shape with c_κ: for F₁(2, 1), 𝒞\* = z₀₀·Σ_i Q^{i²−i}c_{2i}/(Q)_{2i} − z₀₁·Σ_i Q^{i²}c_{2i+1}/(Q)_{2i+1}. Not examined further.
 
@@ -147,7 +147,7 @@ In each line the exponents are those of N(r, s) after j ↦ −j where needed. �
 
   (Q)∞z₀₀ = P(2, 6),  (Q)∞z₀₁ = P(3, 4),  (Q)∞z₁₀ = P(1, 8),  (Q)∞z₁₁ = P(4, 2).
 
-**Corollary 8 (proved, given Lemma P88 of v107 (Schur's identities); the last sentence also given Rogers' identities).** By linearity, 𝒜\*, ℬ\*, 𝒞\* are the right sides of Theorem 111 with a_κ, b_κ, c_κ in place of u_{−κ}. With Theorem 112:
+**Corollary 8 (proved, given Lemma P88 of v107 (Schur's identities); the last sentence also given Theorem 118 of v107 (Rogers' identities, as theta series)).** By linearity, 𝒜\*, ℬ\*, 𝒞\* are the right sides of Theorem 111 with a_κ, b_κ, c_κ in place of u_{−κ}. With Theorem 112:
 
 | | (Q)∞·𝒜\* | (Q)∞·ℬ\* |
 |---|---|---|

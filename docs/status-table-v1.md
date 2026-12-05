@@ -33,20 +33,20 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 20 (v30) | proved | 43 | — |
 | Proposition Q (v30) | proved, given | 32 | — |
 | Theorem 37 (v55) | proved | 30 | — |
-| Proposition M (v24) | proved, given | 26 | — |
+| Proposition M (v24) | proved, given | 27 | — |
 | Theorem 38 (v56) | proved | 17 | — |
 | Theorem 64 (v73) | proved, given | 16 | Theorem 20 (v30), Proposition Q (v30) |
 | Theorem 98 (v95) | proved, given | 15 | — |
+| Theorem 101 (v96) | proved, given | 14 | Proposition M (v24) |
 | Proposition M (v35) | proved | 13 | — |
-| Theorem 101 (v96) | proved, given | 13 | Proposition M (v24) |
+| Theorem Y′ (v35) | proved | 13 | — |
 | Theorem 17 (v24) | proved, given | 12 | — |
-| Theorem Y′ (v35) | proved | 12 | — |
+| Theorem 100 (v96) | proved, given | 12 | Theorem Y′ (v35) |
 | Theorem 16 (v24) | proved, given | 11 | Proposition M (v24) |
 | Theorem 67 (v73) | proved, given | 11 | Theorem 20 (v30), Theorem 37 (v55), Proposition Q (v30) |
-| Theorem 100 (v96) | proved, given | 11 | Theorem Y′ (v35) |
 | Lemma P71 (v94) | proved | 10 | — |
 | Theorem 102 (v96) | proved, given | 10 | Theorem 100 (v96), Theorem 101 (v96) |
-| Theorem 99 (v95) | proved, given | 9 | Theorem 98 (v95) |
+| Theorem 99 (v95) | proved, given | 9 | Theorem 100 (v96), Theorem 101 (v96), Theorem 98 (v95) |
 | Theorem 120 (v110) | proved, given | 9 | — |
 | Theorem 103 (v96) | proved, given | 8 | Theorem 102 (v96), Theorem 99 (v95) |
 | Lemma L (v19) | proved | 7 | — |
@@ -54,12 +54,12 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Lemma P88 (v107) | proved | 7 | — |
 | Theorem 28 (v36) | proved, given | 6 | Theorem 16 (v24), Theorem 17 (v24) |
 | Theorem 89 (v88) | proved, given | 6 | Proposition Q (v30), Proposition M (v35), Theorem 64 (v73) |
+| Theorem 118 (v107) | proved, given | 6 | — |
 | Lemma B (v19) | proved | 5 | — |
 | Lemma P56 (v88) | proved, given | 5 | Proposition M (v35) |
 | Theorem 122 (v118) | proved, given | 5 | Theorem 120 (v110), Lemma L (v19) |
 | Theorem 80 (v82) | proved | 4 | — |
 | Theorem 123 (v120) | proved, given | 4 | Theorem 120 (v110), Lemma B (v19), Lemma L (v19) |
-| Theorem 33 (v51) | proved, given | 3 | Theorem 28 (v36) |
 
 ## 3. The numbered theorems
 
@@ -105,7 +105,7 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 38 | v56 | proved | proved, for the integral along the line of §1 |  | a note at the top of v56 |
 | Theorem 39 | v58 | proved, given | proved, given one transformation formula from the literature, which was checked here to 30 digits |  | a note at the top of v58 |
 | Theorem 40 | v59 | proved, given | proved, given Theorem 38 | Theorem 38 (v56) |  |
-| Theorem 41 | v59 | proved, given | proved, given Theorem 38, the identities of item 2, and the formulas (L), (L1), (L3) quoted by McIntosh | Theorem 38 (v56) | a note at the top of v59 |
+| Theorem 41 | v59 | proved, given | proved, given Theorem 38, the identities of item 2 (proved since in v60, v61, v64, the last with three formulas of the literature), and the formulas (L), (L1), (L3) quoted by McIntosh | Theorem 38 (v56) | a note at the top of v59 |
 | Theorem 42 | v60 | proved | proved |  |  |
 | Theorem 43 | v60 | proved, given | proved, given Theorems 20, 37 | Theorem 20 (v30), Theorem 37 (v55) | a note at the top of v60 |
 | Theorem 44 | v61 | proved | proved |  |  |
@@ -163,7 +163,7 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 96 | v92 | proved | proved |  |  |
 | Theorem 97 | v94 | proved, given | proved, given (A), (B), (Z) of §3 |  | a note at the top of v94 |
 | Theorem 98 | v95 | proved, given | the T-relation: proved; the S-relation: proved, given (S) and Φ̂ = Φ of §1, which are quoted; verified to 10⁻³⁰ at three points |  | a note at the top of v95 |
-| Theorem 99 | v95 | proved, given | proved, given (A) and (B) of v94 §3 and Theorem 98 | Theorem 98 (v95) | a note at the top of v95 |
+| Theorem 99 | v95 | proved, given | proved, given (A) and (B) of v94 §3, which are Theorems 100 and 101 of v96, and Theorem 98 | Theorem 100 (v96), Theorem 101 (v96), Theorem 98 (v95) | a note at the top of v95 |
 | Theorem 100 | v96 | proved, given | proved, given Theorem Y′ of v35 | Theorem Y′ (v35) |  |
 | Theorem 101 | v96 | proved, given | Observation M10 of v93; proved, given Proposition M of v24 | Proposition M (v24) |  |
 | Theorem 102 | v96 | proved, given | the period relations; (a) proved, given Theorems 100, 101; (b) proved, given Theorem 101 and the law on the lattice below the axis, v90 §0 item 2 | Theorem 100 (v96), Theorem 101 (v96) |  |
@@ -180,8 +180,8 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 113 | v105 | proved, given | proved, given Lemma 3.1 of the paper and Bailey's lemma |  |  |
 | Theorem 114 | v105 | proved, given | proved, given Theorem 111 of v104; the collapse for k = 2, α = 3 | Theorem 111 (v104) |  |
 | Theorem 115 | v105 | proved, given | proved, given Lemma P88 of v107 (Schur's identities) | Lemma P88 (v107) | a note at the top of v105 |
-| Theorem 116 | v106 | proved, given | proved, given Corollary 8 of v104, Rogers' identities, the quintuple product identity, Schoeneberg's theorem on theta series of cosets and the valence formula, all classical and from memory, and an exact computation to Q¹⁸⁵⁰⁰ |  | a note at the top of v106 |
-| Theorem 117 | v106 | proved, given | proved, given Theorems 114, 115 of v105, Rogers' identities, the quintuple product identity, (S), (V), and the computation of §3 | Theorem 114 (v105), Theorem 115 (v105) | a note at the top of v106 |
+| Theorem 116 | v106 | proved, given | proved, given Corollary 8 of v104, Theorem 118 of v107 for Rogers' identities, Schoeneberg's theorem on theta series of cosets and the valence formula (for their sources see the remark of 3 Dec 2026 at the top), and an exact comp… | Theorem 118 (v107) | a note at the top of v106 |
+| Theorem 117 | v106 | proved, given | proved, given Theorems 114, 115 of v105, Theorem 118 of v107 for Rogers' identities, (S), (V), and the computation of §3 | Theorem 114 (v105), Theorem 115 (v105), Theorem 118 (v107) | a note at the top of v106 |
 | Theorem 118 | v107 | proved, given | proved, given Cauchy's summation |  |  |
 | Theorem 119 | v108 | proved, given | proved, given the two classical formulas below and the exact computation of `exact.py` |  |  |
 | Theorem 120 | v110 | proved, given | Observation M17 of v109; proved, given the inversion relation of Φ_b |  | a note at the top of v110 |
@@ -715,12 +715,12 @@ Check: check note (spot check), `psi_star/v58/check_v57_58.py`; 5 later remarks.
 
 ### v59. addendum v59 (Observations S1, S2 of v57 reduced to five power-series identities in one variable)
 
-Check: check note (spot check), `psi_star/v59/check_v59.py`; 2 later remarks. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v59/check_v59.py`; 3 later remarks. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Theorem 40 | proved, given | proved, given Theorem 38 | Theorem 38 (v56) |  |
-| Theorem 41 | proved, given | proved, given Theorem 38, the identities of item 2, and the formulas (L), (L1), (L3) quoted by McIntosh | Theorem 38 (v56) | a note at the top of v59 |
+| Theorem 41 | proved, given | proved, given Theorem 38, the identities of item 2 (proved since in v60, v61, v64, the last with three formulas of the literature), and the formulas (L), (L1), (L3) quoted by McIntosh | Theorem 38 (v56) | a note at the top of v59 |
 | Lemma P12 | proved | proved |  |  |
 | Lemma P13 | proved, given | proved, given (L1), (L3) |  |  |
 | Proposition T′ | proved, given | proved, given Theorem 20 of v30 | Theorem 20 (v30) |  |
@@ -1007,7 +1007,7 @@ Check: check note (spot check), `psi_star/v85/check_v85.py`; stress-test note; 4
 |---|---|---|---|---|
 | Theorem 86 | proved | proved |  | a note at the top of v85 |
 | Observation M1 | proved, given | verified here; proved at every root of unity, given Theorem 104 of v97, which is this statement | Theorem 104 (v97) | Theorem 104 (v97); a note at the top of v85 |
-| Observation M2 | proved, given | verified here; (i) proved, given Theorem 103 of v96, Theorem 94 of v92 and (ii); (ii) is an identity of Rogers, from memory, with the triple product | Theorem 103 (v96), Theorem 94 (v92) | a note at the top of v85 |
+| Observation M2 | proved, given | verified here; (i) proved, given Theorem 103 of v96, Theorem 94 of v92 and (ii); in (ii) the equality of the series with the theta series is Theorem 118 of v107, and the product form is classical, from memory | Theorem 103 (v96), Theorem 94 (v92), Theorem 118 (v107) | a note at the top of v85 |
 | Observation M3 | proved, given | verified here; proved for every k, given Theorem 105 of v97, which is this statement | Theorem 105 (v97) | Theorem 105 (v97); a note at the top of v85 |
 
 ### v86. addendum v86 (the member y = q for general z: three other sides, permuted by the modular group; the law through the integrals)
@@ -1083,7 +1083,7 @@ Check: check note (spot check), `psi_star/v91/check_v91.py`. In the consolidated
 
 ### v92. addendum v92 (the member y = q at z = −1: the closed form of v85 for the negative half of the Maass waveform is a double sum; Observation M2 becomes one identity, exact for all coefficients below Q⁶⁰⁰⁰, and is still not proved)
 
-Check: check note, `psi_star/v92/check_v92.py`; 3 later remarks. In the consolidated documents: no.
+Check: check note, `psi_star/v92/check_v92.py`; 4 later remarks. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1093,7 +1093,7 @@ Check: check note, `psi_star/v92/check_v92.py`; 3 later remarks. In the consolid
 | Lemma P68 | proved | proved |  |  |
 | Lemma P69 | proved | proved |  |  |
 | Observation M8 | proved, given | verified here exactly to Q⁵⁹⁹⁹; proved, given Theorem 103 of v96, which is this statement | Theorem 103 (v96) | Theorem 103 (v96); a note at the top of v92 |
-| Corollary 1 | proved, given | proved; the second sentence given the classical identity M2 (ii) of v85 |  |  |
+| Corollary 1 | proved, given | proved; the second sentence given Theorem 118 of v107, which contains the identity M2 (ii) of v85 | Theorem 118 (v107) | a note at the top of v92 |
 
 ### v93. addendum v93 (the member y = q on the lattice: a second cone sum, and the law of the integrals as a period relation with the matrix of the Rogers–Ramanujan functions; what a proof of M8 needs is the theorem of Lewis and Zagier for this waveform)
 
@@ -1119,12 +1119,12 @@ Check: check note, `psi_star/v96/check_v93_96.py`; 1 later remark. In the consol
 
 ### v95. addendum v95 (the paper of Bringmann, Lovejoy and Rolen read: the two Maass forms of the member y = q are one vector with the matrix of the Rogers–Ramanujan functions; M8 and M9 now rest on the two period relations of our side and on Zwegers' theorem)
 
-Check: check note, `psi_star/v96/check_v93_96.py`; 1 later remark. In the consolidated documents: no.
+Check: check note, `psi_star/v96/check_v93_96.py`; 2 later remarks. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Theorem 98 | proved, given | the T-relation: proved; the S-relation: proved, given (S) and Φ̂ = Φ of §1, which are quoted; verified to 10⁻³⁰ at three points |  | a note at the top of v95 |
-| Theorem 99 | proved, given | proved, given (A) and (B) of v94 §3 and Theorem 98 | Theorem 98 (v95) | a note at the top of v95 |
+| Theorem 99 | proved, given | proved, given (A) and (B) of v94 §3, which are Theorems 100 and 101 of v96, and Theorem 98 | Theorem 100 (v96), Theorem 101 (v96), Theorem 98 (v95) | a note at the top of v95 |
 | Lemma P74 | proved | proved from the definitions quoted in §1; the positive halves are literature |  |  |
 | Corollary 3 | proved, given | proved, given Theorem 98 and Lemma P71 of v94; verified to 2·10⁻¹⁵ | Theorem 98 (v95), Lemma P71 (v94) | a note at the top of v95 |
 
@@ -1219,7 +1219,7 @@ Check: check note, `psi_star/v106/check_v104_106.py`; 2 later remarks. In the co
 | Theorem 112 | proved, given | proved, given Lemma P88 of v107, which proves Schur's two polynomial identities | Lemma P88 (v107) | a note at the top of v104 |
 | Lemma P82 | proved, given | proved, given Lemma P88 of v107 (Schur's identities) | Lemma P88 (v107) | a note at the top of v104 |
 | Lemma P83 | proved | proved |  |  |
-| Corollary 8 | proved, given | proved, given Lemma P88 of v107 (Schur's identities); the product form also given Rogers' identities, classical | Lemma P88 (v107) | a note at the top of v104 |
+| Corollary 8 | proved, given | proved, given Lemma P88 of v107 (Schur's identities); the last sentence also given Theorem 118 of v107 (Rogers' identities, as theta series) | Lemma P88 (v107), Theorem 118 (v107) | a note at the top of v104 |
 
 ### v105. addendum v105 (an attempt at Observation M11 for k = 2, without a proof; found on the way: two q-series for every component of the vector of Bringmann, Lovejoy and Rolen, and the rule of v101 gives the negative halves of all of them)
 
@@ -1237,12 +1237,12 @@ Check: check note, `psi_star/v106/check_v104_106.py`; 2 later remarks. In the co
 
 ### v106. addendum v106 (Observation M14 of v103 is true: the eight theta identities of v104, by the valence formula on Γ(840) and an exact computation to Q¹⁸⁵⁰⁰; the same for the components with α = 3)
 
-Check: check note, `psi_star/v106/check_v104_106.py`; 1 later remark. In the consolidated documents: BLR.
+Check: check note, `psi_star/v106/check_v104_106.py`; 2 later remarks. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Theorem 116 | proved, given | proved, given Corollary 8 of v104, Rogers' identities, the quintuple product identity, Schoeneberg's theorem on theta series of cosets and the valence formula, all classical and from memory, and an exact computation to Q¹⁸⁵⁰⁰ |  | a note at the top of v106 |
-| Theorem 117 | proved, given | proved, given Theorems 114, 115 of v105, Rogers' identities, the quintuple product identity, (S), (V), and the computation of §3 | Theorem 114 (v105), Theorem 115 (v105) | a note at the top of v106 |
+| Theorem 116 | proved, given | proved, given Corollary 8 of v104, Theorem 118 of v107 for Rogers' identities, Schoeneberg's theorem on theta series of cosets and the valence formula (for their sources see the remark of 3 Dec 2026 at the top), and an exact comp… | Theorem 118 (v107) | a note at the top of v106 |
+| Theorem 117 | proved, given | proved, given Theorems 114, 115 of v105, Theorem 118 of v107 for Rogers' identities, (S), (V), and the computation of §3 | Theorem 114 (v105), Theorem 115 (v105), Theorem 118 (v107) | a note at the top of v106 |
 | Lemma P86 | proved, given | proved, given Serre's valence formula for the full modular group; added 3 Dec 2026 |  | a note at the top of v106 |
 
 ### v107. addendum v107 (Schur's polynomial identities and Rogers' four identities proved in the notes, by Pascal's rule; Theorems 112 and 115 to 117 no longer rest on identities quoted from memory)

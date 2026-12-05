@@ -10,6 +10,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Later remark** (Claude Fable 5.2, 4 Dec 2026, labels): the label of Observation M8 in §4 was brought up to date with the remarks above. It had read verified only, though M8 is the first formula of Theorem 103 of v96 (proved, given the chain of results of v96 §4); the earlier wording is in the git history of this file.
 
+**Later remark** (Claude Fable 5.2, 5 Dec 2026, labels): the identity M2 (ii) of v85 that Corollary 1 uses, the series equal to the theta series, is Theorem 118 of `addendum-v107.md` ((Q)∞z₁₁ = T₄). The label of the corollary now names it (the earlier wording is in the git history of this file).
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **verified** (numerics or exact series to the stated order), **classical** (a known identity, quoted from memory and verified numerically here), **literature** (as quoted in v85).
 
 Notation of v85. |Q| < 1, (Q)ₙ = (Q;Q)ₙ, (Q)∞ = (Q;Q)∞, and 1/(Q)ₙ = 0 for n < 0.
@@ -107,7 +109,7 @@ At ζ = εQ^{k/2}, θ_n(ζ) = εⁿQ^{n(2k−2−n)/4} is symmetric under n → 
 2. **Lemma P68 allows every L ≥ N.** The truncation at L = 2N is what the product Hi·Tt gives. Form (i) of Theorem 95 is the truncation at L = N.
 3. **The lattice in one formula.** With B = b + k, the exponent k(a − 1) + ab is aB − k, and for k ≥ 0 the weight is ½[1 + s_k(B − a)], where s_k(d) = 1 for d ≥ k, −1 for d ≤ −k, 0 otherwise (and s₀ = sign). So Ĝ(−Qᵏ) = ½Q^{−k}(Q)∞·Σ_{a≥1} Σ_B [1 + s_k(B − a)]·Q^{aB}/(Q)_{a+B−k−1}.
 
-**Corollary 1 (proved; the second sentence given the classical identity M2 (ii) of v85).** Observation M2 (i) of v85 is equivalent to: the sum of (−1)^{n+ν}Q^{(3ν²+ν)/2 − (5n²+3n)/2} over the open cone |10n + 3| < |6ν + 1| equals −½(𝔐 + 𝔇). If the sum over the boundary of the cone is 𝔇, then M2 is equivalent to P = −½𝔐.
+**Corollary 1 (proved; the second sentence given Theorem 118 of v107, which contains the identity M2 (ii) of v85).** Observation M2 (i) of v85 is equivalent to: the sum of (−1)^{n+ν}Q^{(3ν²+ν)/2 − (5n²+3n)/2} over the open cone |10n + 3| < |6ν + 1| equals −½(𝔐 + 𝔇). If the sum over the boundary of the cone is 𝔇, then M2 is equivalent to P = −½𝔐.
 
 *Proof.* Theorem 94 (c); P is the open cone plus one half of the boundary. ∎
 
