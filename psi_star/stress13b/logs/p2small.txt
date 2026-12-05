@@ -1,0 +1,13 @@
+(a) Lemma P90 (ii): A_b(t) = (1 - cos 2b cos 2t)/(2 sin 2b) against (1/2) tan b and (1/2) min(tan b, sin 2b), |t| <= b
+   40299 points: min(A - tan(b)/2) = -127.3 (first failure at b = 45.225 deg); min(A - min(tan b, sin 2b)/2) = -2.544e-30
+   at b = t = pi/3: A = 0.4330127019 (sqrt3/4 = 0.4330127019), tan(b)/2 = 0.8660254038
+
+(b) Lemma Phi (i): int over Im sigma = c of e^{-i u sigma}/sinh(pi sigma), against -i(1 + tanh(u/2)) and -i tanh(u/2)
+   u = 0.7            c = 0.3: |I - (-i(1 + tanh(u/2)))| = 1.97e-31; |I - (-i tanh(u/2))| = 1.0
+   u = 0.7            c = 0.7: |I - (-i(1 + tanh(u/2)))| = 1.97e-31; |I - (-i tanh(u/2))| = 1.0
+   u = -2.3           c = 0.3: |I - (-i(1 + tanh(u/2)))| = 2.47e-32; |I - (-i tanh(u/2))| = 1.0
+   u = -2.3           c = 0.7: |I - (-i(1 + tanh(u/2)))| = 2.47e-32; |I - (-i tanh(u/2))| = 1.0
+   u = (1.1 + 0.6j)   c = 0.3: |I - (-i(1 + tanh(u/2)))| = 1.97e-31; |I - (-i tanh(u/2))| = 1.0
+   u = (1.1 + 0.6j)   c = 0.7: |I - (-i(1 + tanh(u/2)))| = 1.97e-31; |I - (-i tanh(u/2))| = 1.0
+   u = (-0.4 - 1.2j)  c = 0.3: |I - (-i(1 + tanh(u/2)))| = 0.0; |I - (-i tanh(u/2))| = 1.0
+   u = (-0.4 - 1.2j)  c = 0.7: |I - (-i(1 + tanh(u/2)))| = 0.0; |I - (-i tanh(u/2))| = 1.0
