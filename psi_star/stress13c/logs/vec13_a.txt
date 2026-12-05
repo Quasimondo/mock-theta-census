@@ -1,0 +1,15 @@
+(a) Theorem 108: |U(-1/tau) - W U(tau)| and |U(tau+1) - D U(tau)| relative to max |u|; 30 digits, |Q| <= 40
+   k = 2: 6 components, 264 lattice coefficients; |W^2 - 1| = 9.86e-32, |W - W^T| = 0.0
+        coefficients with a half weight from the boundary |X| = |Y| present: 26
+   k = 2, tau = (0.49 + 0.92j)  (Im tau 0.92, Im(-1/tau) 0.85): S 1.84e-31, T 1.99e-31 (max |u| 1.58); controls: sin 0.687, D flipped 0.704, weight 1 on the boundary 0.445 [2 s]
+   k = 2, tau = (0.13 + 0.5j)   (Im tau 0.5, Im(-1/tau) 1.9): S 1.41e-31, T 9.97e-32 (max |u| 1.4); controls: sin 0.781, D flipped 0.881, weight 1 on the boundary 0.502 [6 s]
+   k = 2, tau = (0.646 + 0.748j) (Im tau 0.75, Im(-1/tau) 0.77): S 2.63e-31, T 3.92e-31 (max |u| 1.52); controls: sin 0.695, D flipped 0.768, weight 1 on the boundary 0.448 [9 s]
+   k = 2, tau = (0.511 + 0.857j) (Im tau 0.86, Im(-1/tau) 0.86): S 3.79e-31, T 1.95e-31 (max |u| 1.56); controls: sin 0.693, D flipped 0.726, weight 1 on the boundary 0.445 [12 s]
+   k = 2, tau = (-0.192 + 1.14j) (Im tau 1.1, Im(-1/tau) 0.85): S 1.2e-31, T 1.2e-31 (max |u| 1.65); controls: sin 0.675, D flipped 0.635, weight 1 on the boundary 0.445 [15 s]
+   k = 3: 12 components, 454 lattice coefficients; |W^2 - 1| = 1.97e-31, |W - W^T| = 0.0
+        coefficients with a half weight from the boundary |X| = |Y| present: 38
+   k = 3, tau = (0.49 + 0.92j)  (Im tau 0.92, Im(-1/tau) 0.85): S 3.17e-31, T 1.06e-31 (max |u| 1.86); controls: sin 0.693, D flipped 0.748, weight 1 on the boundary 0.389 [20 s]
+   k = 3, tau = (0.13 + 0.5j)   (Im tau 0.5, Im(-1/tau) 1.9): S 2.46e-31, T 2.46e-31 (max |u| 1.61); controls: sin 0.806, D flipped 0.88, weight 1 on the boundary 0.647 [26 s]
+   k = 3, tau = (0.646 + 0.748j) (Im tau 0.75, Im(-1/tau) 0.77): S 1.69e-31, T 7.88e-32 (max |u| 1.77); controls: sin 0.712, D flipped 0.792, weight 1 on the boundary 0.392 [31 s]
+   k = 3, tau = (0.511 + 0.857j) (Im tau 0.86, Im(-1/tau) 0.86): S 3.26e-31, T 2.16e-31 (max |u| 1.83); controls: sin 0.702, D flipped 0.764, weight 1 on the boundary 0.389 [36 s]
+   k = 3, tau = (-0.192 + 1.14j) (Im tau 1.1, Im(-1/tau) 0.85): S 1.01e-31, T 1.12e-31 (max |u| 1.96); controls: sin 0.671, D flipped 0.7, weight 1 on the boundary 0.389 [41 s]
