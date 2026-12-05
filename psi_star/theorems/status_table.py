@@ -93,7 +93,12 @@ for key in sorted(items):
     if any(v < it["v"] for v in where[(it["kind"], it["name"])]): it["basis"] = "mention"
 for key in [k for k, it in items.items() if it["basis"] == "mention"]:
     del items[key]; where[(key[1], key[2])].remove(key[0])
-for it in items.values(): it["cls"] = classify(it["label"])
+for it in items.values():
+    it["cls"] = classify(it["label"])
+    # a label that begins with "superseded" puts the statement in a class of its own in this table;
+    # "cls" keeps the status that follows in the label (tools/results_graph.py reads "cls" and may read "superseded")
+    it["superseded"] = bool(it["label"]) and it["label"].lower().lstrip().startswith("superseded")
+    it["shown"] = "superseded" if it["superseded"] else it["cls"]
 # ---------------------------------------------------------------- declared inputs
 NAME = r"(?:[A-Z]{1,2}\d+|\d+[′']?|[A-Z][′']?\d?)(?![A-Za-z])(?:\s*\([a-z]+\))?"
 REF = re.compile(r"(Theorem|Lemma|Proposition|Observation)s?\s+(" + NAME + r"(?:\s*(?:,|and|–)\s*" + NAME + r")*)(?:\s+of\s+v(\d+))?")
@@ -172,7 +177,7 @@ def row(it, with_v=True):
     giv = ", ".join(nm(g) for g in it["given"])
     lat = [nm(k) for k in later_refs.get(key, [])]
     if mentioned_in_notes(it): lat.append("a note at the top of v%d" % it["v"])
-    cols = (["%s %s" % (it["kind"], it["name"])] + (["v%d" % it["v"]] if with_v else []) + [it["cls"], cell(short(lab)), cell(giv), cell("; ".join(lat))])
+    cols = (["%s %s" % (it["kind"], it["name"])] + (["v%d" % it["v"]] if with_v else []) + [it["shown"], cell(short(lab)), cell(giv), cell("; ".join(lat))])
     return "| " + " | ".join(cols) + " |"
 o = []
 last = max(add)
@@ -183,12 +188,13 @@ o.append("**What it does not show.**\n"
          "- A label is the author's. \"Proved\" means that a complete argument is written in the addendum. All arguments were written by an AI model; the checks by the second model are numerical. No statement has been verified by a mathematician.\n"
          "- \"Given\" lists only what the label declares. A proof labelled \"proved\" without \"given\" may still use earlier statements in its text.\n"
          "- The status is the one in the header of the addendum that introduces the statement. Since 4 Dec 2026 the header of a statement that a later addendum proved says so itself (\"verified here; proved, given Theorem …\"), and the theorem that proves it is listed among its inputs. For other later changes (an input that is no longer needed, a correction) the last column points to the note; read that before quoting a status.\n"
+         "- A statement whose label begins with the word \"superseded\" is listed in the class of that name, whatever status follows in its label: a later statement reaches its conclusion in a better way, and the label says which. It is kept for the record and should not be quoted.\n"
          "- Where the bold header gives a title only (mostly in v12–v29), the label column says how the status was read: from the labels of the parts (i), (ii), … inside the statement, or from the fact that a proof follows the statement; the \"Labels\" line of those addenda defines \"proved\" as \"a complete argument is written here\". \"No label in the header\" is left where neither applies.\n"
          "- The early addenda (v2–v11) state most results as numbered identities without such headers; they are not listed. The consolidated documents `psi-star-theorems-v1.md` and `zfamily-theorems-v1.md` have them.\n")
 # 1 counts
 o.append("## 1. Counts\n")
-cnt = collections.Counter((it["kind"], it["cls"]) for it in items.values())
-classes = ["proved", "proved, given", "proved in part", "derivation", "numerical", "classical / literature", "inference", "no label in the header"]
+cnt = collections.Counter((it["kind"], it["shown"]) for it in items.values())
+classes = ["proved", "proved, given", "proved in part", "derivation", "numerical", "classical / literature", "inference", "superseded", "no label in the header"]
 o.append("| | " + " | ".join(classes) + " | all |"); o.append("|---|" + "---|" * (len(classes) + 1))
 for kind in KINDS:
     o.append("| %s | " % kind + " | ".join(str(cnt[(kind, c)]) for c in classes) + " | %d |" % sum(cnt[(kind, c)] for c in classes))
@@ -205,7 +211,7 @@ top = sorted(items, key=lambda k: (-len(dep[k]), k))[:30]
 o.append("| statement | status | used by (transitively) | its own declared inputs |"); o.append("|---|---|---|---|")
 for k in top:
     if not dep[k]: break
-    o.append("| %s | %s | %d | %s |" % (nm(k), items[k]["cls"], len(dep[k]), cell(", ".join(nm(g) for g in items[k]["given"]) or "—")))
+    o.append("| %s | %s | %d | %s |" % (nm(k), items[k]["shown"], len(dep[k]), cell(", ".join(nm(g) for g in items[k]["given"]) or "—")))
 o.append("")
 # 3 numbered theorems
 o.append("## 3. The numbered theorems\n")
