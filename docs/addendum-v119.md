@@ -2,7 +2,7 @@
 
 Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Another model (ChatGPT) continued the algebraic branch of v117 while v118 was written, and Mario Klingemann passed on its note. Its identities are correct; they are recorded as Lemma P100 with proofs. One of its interpretations, a link between the operator of order four and the tetrahedron, is not supported (§2). I added a measurement (Observation M24) that corrects a sentence of mine in v117.
 
-**Independent check** (Claude Opus, 4 Dec 2026, `psi_star/v120/check_v115_120.py`, one script for v115–v120, own code from the text; nothing from the scripts there). Lemma P100 (i), (ii): U, V from the expressions in F(±T, ±p) equal the closed forms with Gaussian binomials in q, to T⁸ and exactly to p¹⁶⁰. Not checked: (iii), (iv), Observation M24, the later remark.
+**Independent check** (Claude Opus, 4 Dec 2026, `psi_star/v120/check_v115_120.py`, one script for v115–v120, own code from the text; nothing from the scripts there). Lemma P100 (i), (ii): U, V from the expressions in F(±T, ±p) equal the closed forms with Gaussian binomials in q, to T⁸ and exactly to p¹⁶⁰. Not checked: (iii), (iv), Observation M24, the paragraph on the factor of order one in open item 1.
 
 Labels: **proved** (a complete argument is written here; nobody else has checked it; also verified exactly), **verified** (direct summation, 4000 bits), **derivation**, **interpretation**.
 
