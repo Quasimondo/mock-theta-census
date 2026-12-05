@@ -8,6 +8,6 @@ To change the consolidated document, edit `overview.md` or the addenda and run `
 # Source of `docs/blr-components-theorems-v1.md`
 
 - `overview_blr.md`: the hand-written part (title, status, §0: the results in one notation, the chain of dependencies, where a referee should look first, what is open, concordance).
-- `assemble_blr.py`: appends to it the proofs from `docs/addendum-v101.md` (§1), `-v103` (§1) and `-v104` … `-v122`, `-v125`, `-v128` and `-v131` … `-v140`, in logical order, text unchanged, in eight parts.
+- `assemble_blr.py`: appends to it the proofs from `docs/addendum-v101.md` (§1), `-v103` (§1) and `-v104` … `-v122`, `-v125`, `-v128` and `-v131` … `-v141`, in logical order, text unchanged, in eight parts.
 
 Edit `overview_blr.md` or the addenda and run `python3 psi_star/theorems/assemble_blr.py`; `--check` tells whether the file in `docs/` is current. A new result on this topic needs a line in §0.2 and §0.8 of the overview as well as a block in the script.

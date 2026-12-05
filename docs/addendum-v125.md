@@ -26,7 +26,7 @@ The lattice sums, in ℚ((r)) and ℚ((Q)):
 
    The reason is the same as for k = 2 (Theorem 111 of v104), with one more step. In the coefficient of u_{−κ} the sum over the difference of the two inner indices is a q-binomial sum restricted to one parity. It is half the sum of two finite products, and each product splits into a factor that depends on κ only and a factor that depends on the remaining index only.
 2. **Three sums, one matrix (proved; §2).** Write Z_ℓ = Z_{ℓ,e} + r·Z_{ℓ,o} and 𝔘 = 𝔘_e + r·𝔘_o with series in Q. Then (R_{3,1}, −R_{3,2}, R_{3,3}) is the matrix 𝐙 = (Z_{ℓ,e}, Z_{ℓ,o}, ζ_ℓ)_{ℓ=1,2,3} applied to (𝔘_e, Q·𝔘_o, −𝔘°). The constant term of det 𝐙 is −1, so 𝐙 is invertible over ℤ[[Q]], and the conjecture for F₁(3, 1), F₁(3, 2), F₁(3, 3) together is equivalent to three identities that give the single sums 𝔘_e, Q·𝔘_o, 𝔘° as combinations of the three negative cone sums 𝒩⁻_{(7,5)}, 𝒩⁻_{(7,3)}, 𝒩⁻_{(7,1)}. The same holds for F₃ with 𝔙. This is the form (★) of k = 2 with three sums in place of two.
-3. **Observation M26 (proved in part: (a) is Theorem 126 of v131; (b) is Theorem 127 of v132 with Theorem 128 of v133 (first two columns) and Theorem 129 of v134 (third column); (c) is Theorem 130 of v135; (d) is numerical to 40 digits; §3).**
+3. **Observation M26 (proved in part: (a) is Theorem 126 of v131; (b) is Theorem 127 of v132 with Theorem 128 of v133 (first two columns) and Theorem 129 of v134 (third column); (c) is Theorem 130 of v135; (d) is Theorem 136 of v141 for k = 4 and numerical to 40 digits for k = 5; §3).**
    - (a) det 𝐙 = −1 exactly.
    - (b) The coefficient series are theta series over (Q)∞: (Q)∞·Z_ℓ(r) = r^{[ℓ>1]}·Σ_n (−1)^{⌊n/2⌋}·r^{n(7n+c_ℓ)/2} with c_ℓ = −1, −5, 3, and (Q)∞·ζ_ℓ = (Q⁴, Q¹⁰, Q¹⁴; Q¹⁴)∞, (Q⁶, Q⁸, Q¹⁴; Q¹⁴)∞, Q·(Q², Q¹², Q¹⁴; Q¹⁴)∞.
    - (c) With a_κ or b_κ in place of u_{−κ}, the four lattice sums are numerators of characters of the minimal model M(5,9) at the nome r, times (−r; Q)∞/(Q)∞ or (−Q; Q)∞/(Q)∞. The second index of the character is (9 − α)/2, as it is (7 − α)/2 for k = 2.
@@ -114,7 +114,7 @@ with the h_κ of Theorem 125 (u₁, u₂ by the three-term relation). These agre
 
 ## 3. Observation M26
 
-**Observation M26 (proved in part: (a) is Theorem 126 of v131; (b) is Theorem 127 of v132 with Theorem 128 of v133 (first two columns) and Theorem 129 of v134 (third column); (c) is Theorem 130 of v135; (d) is numerical).**
+**Observation M26 (proved in part: (a) is Theorem 126 of v131; (b) is Theorem 127 of v132 with Theorem 128 of v133 (first two columns) and Theorem 129 of v134 (third column); (c) is Theorem 130 of v135; (d) is Theorem 136 of v141 for k = 4 and numerical for k = 5).**
 
 - (a) det 𝐙 = −1.
 - (b) (Q)∞·Z₁(r) = Σ_{n∈ℤ} (−1)^{⌊n/2⌋}r^{n(7n−1)/2}, (Q)∞·Z₂(r) = r·Σ_n (−1)^{⌊n/2⌋}r^{n(7n−5)/2}, (Q)∞·Z₃(r) = r·Σ_n (−1)^{⌊n/2⌋}r^{n(7n+3)/2}; (Q)∞·ζ₁ = Σ_n (−1)ⁿQ^{7n²+3n}, (Q)∞·ζ₂ = Σ_n (−1)ⁿQ^{7n²+n}, (Q)∞·ζ₃ = Q·Σ_n (−1)ⁿQ^{7n²+5n}.

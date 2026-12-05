@@ -23,7 +23,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2, of v136 and of v137: [n;
 2. **What it proves of v136.** With Theorem 131 of v137: parts (b) and (c) of Observation M27 hold for ℓ = 1, for all s and κ (for ℓ = 1, s and κ have the same parity). T₁[2m+1, 2i+1] = A°_m·v_i + B°_m·v′_i with explicit coefficients (Corollary 16; the formula of M27 (a) is proved in v140, Theorem 135). ℓ = 2, 3, 4 are proved in v139 (Theorems 133, 134).
 3. **How.** As in v137, with the half step: the generating function in i has Q^{(2m+2)d} where the even case has Q^{(2m+1)d}, and the two components change places (R_d now goes with the even powers Q^{(2m+2)d}). The two initial relations come from one telescoping certificate with two free parameters; relations of this shape form exactly a family with two parameters.
 4. **Symmetry (proved).** K°(i, m)(Q) = K°(m, i)(1/Q).
-5. **Not done.** The convergence in M27 (d); the coefficient series. (ℓ = 2, 3, 4 are done in v139.)
+5. **Not done here.** (ℓ = 2, 3, 4 are done in v139, the convergence in M27 (d) in v141, Theorem 136; the coefficient series are identified numerically in v141, Observation M28.)
 
 ---
 
@@ -127,7 +127,7 @@ A₂ = Q(Q³ − Q − 1), B₂ = 1 + Q + Q²; A₃ = Q(Q² + Q + 1)(Q⁵ − Q�
 ## 6. Open
 
 1. ℓ = 2, 3, 4: done in v139 (Theorems 133, 134; Corollary 17 for all ℓ jointly).
-2. The convergence of the sums over s in M27 (d), and the coefficient series: sums over m of A_m, B_m (and of C_m, D_m of v137) with the factors of Corollaries 15, 16.
+2. The convergence of the sums over s in M27 (d): done in v141 (Theorem 136). The coefficient series: identified numerically there (Observation M28); a proof is open.
 3. Closed forms or a combinatorial meaning for A_m, B_m, C_m, D_m.
 
 ## Scripts

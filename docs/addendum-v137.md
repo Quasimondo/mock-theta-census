@@ -29,7 +29,7 @@ The term with index d of F_m or H_m has order at least 3d/2 − m − 1 in z, so
 4. **Why the Casoratians of v136 are not products.** C_m and D_m solve the system of order four; the second-order recurrences in m that rank two implies have coefficients that are quotients of 2 × 2 determinants of its solutions.
 5. **Symmetry (proved).** K(i, m)(Q) = K(m, i)(1/Q), and so K(i, m) = u_i(Q)·u_m(1/Q) + v_i(Q)·v_m(1/Q).
 6. **Lemma P110 (proved; §4).** Three contiguous relations of the family P^{(ε,δ)}_{M,κ} with monomial coefficients, one of them inhomogeneous. They are not used in the proof; they show that v_i is, up to a power of Q, the sum of ℓ = 3 at M = i − 1.
-7. **Not done.** The convergence in M27 (d), the coefficient series. (The odd case for ℓ = 1 is done in v138, Theorem 132, the other ℓ in v139.)
+7. **Not done here.** (The odd case for ℓ = 1 is done in v138, Theorem 132, the other ℓ in v139, the convergence in M27 (d) in v141, Theorem 136; the coefficient series are identified numerically in v141, Observation M28.)
 
 ---
 
@@ -162,7 +162,7 @@ Group 4 tests the statements that the proof derives from the generating function
 
 1. Observation M27 for ℓ = 1 with κ and s odd, the array P_{i+m+1,2i+1}: done in v138 (Theorem 132), by the same method with Q^{(2m+2)d} in place of Q^{(2m+1)d} in the generating function.
 2. ℓ = 2, 3, 4: done in v139 (Theorems 133, 134), by termwise relations with ℓ = 1 and (C1), (C2); part (b) of M27 for all ℓ jointly is Corollary 17 there.
-3. The convergence of the sums over s in M27 (d), and the coefficient series: with Corollary 15, λ₁ and λ′₁ contain Σ_m A_m and Σ_m B_m, sums over the solutions of the system of Theorem 131 (b).
+3. The convergence of the sums over s in M27 (d): done in v141 (Theorem 136). The coefficient series: identified numerically there (Observation M28: characters of M(5,9)); a proof is open.
 4. A closed form or a combinatorial meaning for C_m, D_m; the series F₀, H₀ as q-series in two variables.
 
 ## Scripts
