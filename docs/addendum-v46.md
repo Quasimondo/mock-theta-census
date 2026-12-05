@@ -39,7 +39,7 @@ Notation: 𝒪(q) = Σ q^{m(m+1)/2}/(q²;q²)_m = G(1; q); v₁(q) = Σ q^{m(m+1
 
 ## 3. The note
 
-`docs/odd-even-partitions-note-v1.md` (now replaced by `docs/odd-even-partitions-note-v2.md`): the conjecture OE(n) = M(n) + (−1)ⁿW(n) + (smaller) with the exact coefficients of v45, its leading forms, where it comes from, what is proved (Proposition J of v43 only), the evidence, the relation to Andrews, Jang, Folsom–Males–Rolen–Storzer, Zagier and Garoufalidis–Zagier, three questions, and how to rerun everything.
+`docs/odd-even-partitions-note-v1.md` (since replaced; the current version is `docs/odd-even-partitions-note-v4.md`): the conjecture OE(n) = M(n) + (−1)ⁿW(n) + (smaller) with the exact coefficients of v45, its leading forms, where it comes from, what is proved (Proposition J of v43 only), the evidence, the relation to Andrews, Jang, Folsom–Males–Rolen–Storzer, Zagier and Garoufalidis–Zagier, three questions, and how to rerun everything.
 
 New in the note (verified, 40 digits, n = 10³ … 10⁷): the leading form of the parity term,
 

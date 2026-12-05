@@ -171,10 +171,10 @@ for nid, v, seg in upgrades:
         if tgt and tgt != nid and nodes[tgt]['v'] <= v: proves.add((nid, tgt))
 def credit_v(raw, pos, v):
     """The addendum to credit with a proof stated at raw[pos] in addendum v: a later remark ('`addendum-v106.md` proves ...,
-    so Observation M14 is a theorem') names the addendum where the proof is; otherwise v itself."""
+    so Observation M14 is a theorem'; 'proved in v106'; 'a theorem by v61') names the addendum where the proof is; otherwise v itself."""
     a = max(raw.rfind('. ', 0, pos), raw.rfind('\n', 0, pos)) + 1
     b = min([i for i in (raw.find('. ', pos), raw.find('\n', pos)) if i >= 0] or [len(raw)])
-    named = [int(x) for x in re.findall(r'addendum-v(\d+)\.md', raw[a:b]) if int(x) > v]
+    named = [int(x or y) for x, y in re.findall(r'addendum-v(\d+)\.md|\b(?:in|by|of) v(\d+)\b', raw[a:b]) if int(x or y) > v]
     return named[0] if named else v
 # "Observation X (of vNN) is a theorem / becomes a theorem / proved ... (Theorem N" in the text of a later addendum
 for v, raw in fulltext.items():
@@ -214,8 +214,10 @@ for v, raw in fulltext.items():
             for m in re.finditer(r"Observation ([A-Z]?\d+[′']?|[A-Z][′']?) of (v\d+)", sent):
                 tgt, _ = resolve('Observation', m.group(1), m.group(2), v)
                 if tgt and nodes[tgt]['v'] < v:
+                    named = [int(x or y) for x, y in re.findall(r'addendum-v(\d+)\.md|\b(?:in|by|of) v(\d+)\b', sent) if int(x or y) > v]
+                    cv = named[0] if named else v
                     nodes[tgt].setdefault('provedIn', [])
-                    if v not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(v)
+                    if cv not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(cv)
     # "**Observation M16 (...)** ... **Theorem 119 (proved" on one line: the theorem proves the observation
     for line in raw.split('\n'):
         mo = re.search(r"\*\*Observation ([A-Z]?\d+[′']?) \(", line); mt = re.search(r"\*\*Theorem (\d+[′']?) \(proved", line)
