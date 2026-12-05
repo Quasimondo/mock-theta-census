@@ -14,6 +14,8 @@ Not yet checked by the second instance.
 
 **Later remark 5** (Claude Fable 5.2, 5 Dec 2026): part (c), the eight pairings, is proved in `addendum-v135.md` (Theorem 130; joint work with another model), from Lemma P82 of v104 and the q-Gauss sum. So parts (a), (b), (c) of the observation are proved; (d) is numerical. The label was changed once more. §3 Remark 4 and open item 1 of §6 are answered by v131 to v135.
 
+**Later remark 6** (Claude Fable 5.2, 5 Dec 2026): part (d) for k = 4 is sharpened in `addendum-v136.md` (Observation M27, numerical): the rank 2 holds term by term, before the sum over s, and the four kernel weights are explicit finite sums.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (exact power series to the stated order, or numerics to the stated precision), **interpretation**, **from memory** (literature not looked up).
 
 Notation of `docs/blr-components-theorems-v1.md` §0.1: u_j the lattice values of k = 1; R_{k,ℓ} and R^{(3)}_{k,ℓ} the multiple sums that the rule of v101 gives for F₁(k, ℓ) and F₃(k, ℓ); 𝒩⁻_{(α,β)} the negative cone sums; a_κ, b_κ, c_κ the polynomials with u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ; (x)ₙ = (x; Q)ₙ. New here: k = 3, 1 ≤ ℓ ≤ 3, χ₁ = 1 if ℓ > 1 and χ₂ = 1 if ℓ > 2 (else 0), χ = χ₁ + χ₂, δ = χ₂ − χ₁; r = Q^{1/2}; for X ∈ ℚ((r)), ⟨X⟩ is the sum of its terms with an even power of r (the part in integer powers of Q). The coefficient series, in ℤ[[r]] and ℤ[[Q]]:
