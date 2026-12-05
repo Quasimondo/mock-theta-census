@@ -1,0 +1,33 @@
+# round 15a run log (2026-12-05T23:44Z)
+== 15a.1c Lemma P68 exactly ==
+  sum_{m+j<=L} ... = (Q)_N, N <= 8, N <= L <= N+6 (times (Q)_L): True
+== 15a.1a Theorem 94 (a), coefficient of zeta^(2N), to Q^600 ==
+  N=0: agree to Q^600: True
+  N=4: agree to Q^600: True
+  N=8: agree to Q^600: True
+  N=12: agree to Q^600: True
+  N=16: agree to Q^600: True
+  N=20: agree to Q^600: True
+  N=24: agree to Q^600: True
+  all N = 0..24: True [7s]
+== 15a.1b Theorem 94 (b), (c): G^(-Q^k) from the definition against the double sums, to Q^300 ==
+  k=-4: agree to Q^300: True  [8s]
+  k=-3: agree to Q^300: True  [9s]
+  k=-2: agree to Q^300: True  [10s]
+  k=-1: agree to Q^300: True  [10s]
+  k=0: agree to Q^300: True; control (weights 1 instead of 1/2 on the window) differs: True  [12s]
+  k=1: agree to Q^300: True  [12s]
+  k=2: agree to Q^300: True; control (weights 1 instead of 1/2 on the window) differs: True  [13s]
+  k=3: agree to Q^300: True  [14s]
+  k=4: agree to Q^300: True  [15s]
+  k=5: agree to Q^300: True  [16s]
+  (c): G^(-1) = M/2: True ; C(1) = -(M + D)/2: True
+15a.1 results: {'c': True, 'a': True, 'b': True} (17s)
+== 15a.2 Theorem 92, Lemmas P64, P65 ==
+  Q = (0.3 + 0.25j) done [27s]
+  Q = (-0.45 + 0.1j) done [62s]
+  Q = (0.1 - 0.55j) done [101s]
+  Q = (-0.2497 + 0.5456j) done [143s]
+  Theorem 92 (24 cases): max rel. residual 1.01e-29; control (lambda_r(-d)) min rel. difference 0.5
+  Lemma P64: 1.12e-30;  Lemma P65 (8 cases): 2.89e-30
+15a.2 results: True
