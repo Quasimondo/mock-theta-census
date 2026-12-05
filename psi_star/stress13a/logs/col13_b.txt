@@ -1,0 +1,2 @@
+
+(b) Lemma P83: z00 z10 - Q z01 z11 - 1: zero to Q^3000 [11 s]
