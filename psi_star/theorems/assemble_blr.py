@@ -72,12 +72,13 @@ part("Part 7. k = 2: the transformation of the homogeneous part, the remaining r
       (120, "notation", r"^Notation of v118: Im x > 0", r"^---"), (120, "§1–§3", r"^## 1\. ", r"^## 4\. "),
       (121, "notation", r"^Notation of v118, v120: Im x > 0", r"^---"), (121, "§1–§6", r"^## 1\. ", r"^## 7\. "),
       (122, "notation", r"^Notation of v121 on the ray", r"^---"), (122, "§1", r"^## 1\. ", r"^## 2\. ")])
-part("Part 8. k = 3: the collapse, the matrix and the homogeneous parts (Theorems 125 to 128, Lemma P107, Observation M26)",
-     "Theorem 125 and the equivalence with (★₃) are proved, and so is det 𝐙 = −1 (Theorem 126, from a proof by another model; it is part (a) of Observation M26). The theta formulas of Observation M26 (b) for Z_ℓ are Theorem 127 (v132, joint work with another model) with the Bailey pair of Theorem 128 (v133); those for ζ_ℓ are identities of Rogers (from memory). Parts (c), (d) of Observation M26 are verified (exact series to Q¹⁰⁰; part (d) numerically) and no proof of them is written. [v125 §4] says what this means for k = 2.",
+part("Part 8. k = 3: the collapse, the matrix and the homogeneous parts (Theorems 125 to 129, Lemma P107, Observation M26)",
+     "Theorem 125 and the equivalence with (★₃) are proved, and so is det 𝐙 = −1 (Theorem 126, from a proof by another model; it is part (a) of Observation M26). The theta formulas of Observation M26 (b) for Z_ℓ are Theorem 127 (v132, joint work with another model) with the Bailey pair of Theorem 128 (v133); those for ζ_ℓ are Theorem 129 (v134, joint work with another model). Parts (c), (d) of Observation M26 are verified (exact series to Q¹⁰⁰; part (d) numerically) and no proof of them is written. [v125 §4] says what this means for k = 2.",
      [(125, "notation", r"^Notation of `docs/blr-components-theorems-v1.md`", r"^---"), (125, "§1–§4", r"^## 1\. ", r"^## 5\. "),
       (131, "notation", r"^Notation of `docs/blr-components-theorems-v1.md`", r"^---"), (131, "§1–§3", r"^## 1\. ", r"^## 4\. "),
       (132, "notation", r"^Notation of `docs/blr-components-theorems-v1.md`", r"^---"), (132, "§1–§4", r"^## 1\. ", r"^## 5\. "),
-      (133, "notation", r"^Notation of `docs/blr-components-theorems-v1.md`", r"^---"), (133, "§1–§3", r"^## 1\. ", r"^## 4\. ")])
+      (133, "notation", r"^Notation of `docs/blr-components-theorems-v1.md`", r"^---"), (133, "§1–§3", r"^## 1\. ", r"^## 4\. "),
+      (134, "notation", r"^Notation of `docs/blr-components-theorems-v1.md`", r"^---"), (134, "§1–§3", r"^## 1\. ", r"^## 4\. ")])
 out = "\n".join(parts).rstrip() + "\n"
 if "--check" in sys.argv:
     same = os.path.exists(OUT) and open(OUT, encoding="utf-8").read() == out

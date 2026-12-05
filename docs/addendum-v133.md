@@ -4,6 +4,8 @@ Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the m
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 5 Dec 2026): §3 Remark 5 and §5 item 1 are done in `addendum-v134.md` (Theorem 129).
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **proved, given X**, **verified** (exact identities of polynomials to the stated order).
 
 Notation of `docs/blr-components-theorems-v1.md` §0.2 G and of `addendum-v132.md`: r = Q^{1/2}; s_m = (−1)^{⌊m/2⌋}, so s_{m+2} = −s_m; B_n(γ) = Σ_{j=0}^{n} γ_j·[2n; n−j]_Q; for a sequence γ, Lγ is the sequence γ′ of Lemma P107, (Lγ)₀ = γ₀, (Lγ)_n = Q^{n²+n}T_n − Q^{n²−n}T_{n−1} with T_n = Σ_{k≤n} Q^{−k²}γ_k, so that B_n(Lγ) = Qⁿ·B_n(γ). L is linear over ℤ[r, r⁻¹]. The sequences α, α′, α″ and u_m are those of Theorem 127.

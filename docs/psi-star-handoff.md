@@ -831,7 +831,16 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Method (v133 §3 Remark 2): for a Bailey pair relative to 1 whose beta has a first-order recurrence in n with coefficients polynomial in Q^n, the pair is equivalent to one identity for alpha. Should also prove Rogers mod 14 for the zeta column (not done).
 - Labels changed in place: Theorem 127 in v132 (now given Theorem 128), Observation M26 in v125.
 - Open: Rogers mod 14 proved here or read; M26 (c); single products; (star_3); sources for Lemma P107 and the method.
-- Next free numbers: addendum v134, Theorem 129, Lemma P108, Observation M27, Corollary 15.
+
+**Addendum v134 (5 Dec 2026, Claude Fable 5.2): the third column of k = 3; Rogers mod 14 proved (Theorem 129), joint work with ChatGPT.** `docs/addendum-v134.md`, `psi_star/v134/rogers14.py`. Not checked by the second instance.
+
+- beta_n = 1/((Q)_n (Q;Q^2)_n), (Q)_{2n} beta_n = (-Q;Q)_n; G_c = sum Q^{n^2+cn} beta_n; Theta_a = sum (-1)^j Q^{7j^2+aj}. eta_0 = 1, eta_{2j} = (-1)^j Q^{j(3j-1)}(1+Q^{2j}), eta_odd = 0 (letter eta, because alpha is the sequence of v132/v133).
+- L eta = eta': eta'_{2j} = eta_{2j}, eta'_{2j+1} = (-1)^j (Q^{3j^2+5j+2} - Q^{3j^2+j}). L^2 eta = eta'': eta''_{2j} = (1 + 2Q - Q^{2j+1} - Q^{1-2j}) eta_{2j}, eta''_{2j+1} = (1+Q) eta'_{2j+1}.
+- Pair: enough (Q^n + Q^-n - 1) eta_n = (1 + 1/Q) eta'_n - eta''_n / Q (from (1-Q^n)(1-Q^{2n-1}) B_n = (1-Q^{2n})(1-Q^{2n-1}) B_{n-1}, Lemma P107 and relation (2) of v133).
+- (Q)_inf G_0 = Theta_1, G_1: Theta_1 - Q Theta_5, G_2: (1+Q)(Theta_1 - Q Theta_5) - Q Theta_3. zeta_2 = G_0, zeta_3 = G_0 - G_1, zeta_1 = (1 + 1/Q) G_1 - G_2 / Q (from C(Q^c) - Q C(Q^{c+2}) = G_c and (e3): G_c - G_{c+1} = Q^{c+1} C(Q^{c+2})).
+- State of k = 3: Theorem 125 (collapse), 126 (det = -1), 127-129 (all nine entries theta quotients) proved from the definitions. M26 (c) (M(5,9) pairings) verified only; (d) numerical; (star_3) open.
+- The method (recurrence of the summand -> one identity for the alpha side via Lemma P107) may apply to M26 (c); not examined.
+- Next free numbers: addendum v135, Theorem 130, Lemma P108, Observation M27, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

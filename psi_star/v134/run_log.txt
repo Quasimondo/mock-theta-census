@@ -1,0 +1,28 @@
+1. The lemma applied twice
+T_2j = T_(2j+1) = (-1)^j Q^(-j(j+1)), n <= 40                                                      true
+L eta = eta' (closed form), n <= 40                                                                true
+T'_n in closed form, n <= 40                                                                       true
+L eta' = eta'' (closed form), n <= 40                                                              true
+
+2. The identity (E_n)
+(Q^n + Q^-n - 1) eta_n = (1 + 1/Q) eta'_n - (1/Q) eta''_n, n = 0..2000                             true
+
+3. The Bailey pairs
+B_n(eta) = Q^(0n) (-Q;Q)_n, n = 0..30                                                              true
+B_n(eta') = Q^(1n) (-Q;Q)_n, n = 0..30                                                             true
+B_n(eta'') = Q^(2n) (-Q;Q)_n, n = 0..30                                                            true
+
+4. The theta sums (to Q^599)
+sum Q^(n^2) eta_n   = Theta_1                                                                      true
+sum Q^(n^2) eta'_n  = Theta_1 - Q Theta_5                                                          true
+sum Q^(n^2) eta''_n = (1 + Q)(Theta_1 - Q Theta_5) - Q Theta_3                                     true
+
+5. The series (to Q^119)
+(Q)_inf zeta_1 = Theta_3 = (Q^4, Q^10, Q^14; Q^14)_inf                                             true
+(Q)_inf zeta_2 = Theta_1 = (Q^6, Q^8, Q^14; Q^14)_inf                                              true
+(Q)_inf zeta_3 = Q Theta_5 = Q (Q^2, Q^12, Q^14; Q^14)_inf                                         true
+zeta_2 = G_0, zeta_3 = G_0 - G_1                                                                   true
+Q zeta_1 = (1 + Q) G_1 - G_2                                                                       true
+the three theta series are the triple products                                                     true
+
+ALL CHECKS PASS
