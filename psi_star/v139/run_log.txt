@@ -1,0 +1,20 @@
+1a. (E) P10_{i+m,2i} = Q^{i-m-2} (J(i,m) - J(i,m+1)), i <= 9, m <= 7           ok
+1b. (O) P10_{i+m,2i+1} = Q^{i-m-1} (J°(i,m-1) - J°(i,m)), m >= 0               ok
+1c. Lemma P112: J°(i,-1) - J°(i,0) = Q U_i, i <= 9                             ok
+1d. (O0) P10_{i,2i+1} = Q^i U_i                                                ok
+2a. P10_{i+m,2i} = Q^i (g_m K(i,0) + h_m J(i,0)), i <= 9, m <= 7               ok
+2b. P10_{i+m,2i+1} = Q^i (g°_m U_i + h°_m V_i), i <= 9, m <= 7                 ok
+2c. minors at i, m <= 1: even kappa Q^2, odd kappa 1                           ok
+    even: 1*Q^2   odd: 1*Q^0
+3a. (*) P11_{M-2,k} = Q^{k-1} [Q^{-M} (P10_{M,k} - P10_{M-1,k}) - P00_{M,k}], M <= 10, k = -1..8 ok
+3b. P11_{i+n,2i} = Q^{2i} (G_n K(i,0) + H_n J(i,0)), i <= 9, -1 <= n <= 6      ok
+3c. P11_{i+n,2i+1} = Q^{2i} (G°_n U_i + H°_n V_i), i <= 9, -1 <= n <= 6        ok
+3d. minors of P11 at i, n in {0, 1} are not zero                               ok
+    even: -1*Q^1 + -1*Q^2 + 1*Q^4   odd: -1*Q^1
+    G_-1, H_-1 = 0, -1*Q^-2 ; G°_-1, H°_-1 = -1*Q^-2 + -1*Q^-1, 1*Q^-2
+4a. Q^{F - i^2 + i} P^{(l)}_{M,2i} in span(K(i,0), K(i,1)), l = 1..4, s <= 13, i <= 8 ok
+4b. Q^{F - i^2} P^{(l)}_{M,2i+1} in span(U_i, V_i), l = 1..4, s <= 13, i <= 8  ok
+    rows tested: 56
+
+ALL CHECKS PASS
+time 0.2 s
