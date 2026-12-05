@@ -1,4 +1,4 @@
-# Mock theta search: addendum v141 (k = 4: the collapse of the rule proved, part (d) of Observation M27; numerically the sixteen coefficient series are the characters of the minimal model M(5,9), with determinant Q⁻¹)
+# Mock theta search: addendum v141 (k = 4: the collapse of the rule proved, part (d) of Observation M27; the sixteen coefficient series are the characters of the minimal model M(5,9), with determinant Q⁻¹: found numerically here, proved in v142)
 
 Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v140.md`, which with v137 to v139 (joint work with another model, ChatGPT) had left of Observation M27 only the convergence of the sums over s. This addendum was written here without the other model: the convergence (formal, in powers of Q), the coefficients as functions of s in one table, and a numerical identification of the coefficient series.
 
@@ -20,10 +20,10 @@ In terms of the weights of v136: Q^{i²−i}K(i, 0)/(Q)_{2i} = w_i, Q^{i²−i}J
 ## 0. Summary
 
 1. **Theorem 136 (proved, given Theorems 131 to 135; §1, §2).** In ℚ((Q)): the terms of the rule for F₁(4, ℓ) form a summable family, and R_{4,ℓ} = Λ_{ℓ,1}·𝔏₁ + Λ_{ℓ,2}·𝔏₂ + Λ_{ℓ,3}·𝔏₃ + Λ_{ℓ,4}·𝔏₄ with sixteen coefficient series Λ_{ℓ,j} that are explicit single sums over s. This is part (d) of Observation M27, which is now proved in all its parts; and it is part (d) of Observation M26 for k = 4 (the coefficients of u_{−κ} span a space of dimension exactly 2 for each parity of κ).
-2. **Observation M28 (verified; §3).** (a) (Q)∞·Λ_{ℓ,j} = ±Q^c·N(ρ_j, 2ℓ) with ρ_j = 1, 3, 2, 4 for j = 1, 2, 3, 4: the sixteen coefficient series are, up to sign and a power of Q, the sixteen characters of the minimal model M(5,9) at the nome Q. Verified below Q²⁸⁸. (b) det (Λ_{ℓ,j}) = Q⁻¹. Verified below Q²¹⁶.
-3. **What it means (given M28 (b)).** The matrix is invertible, so every statement about the four series R_{4,ℓ}, in particular the conjecture (Observations M11, M15) for F₁(4, 1), …, F₁(4, 4), is equivalent to a statement about the four single sums 𝔏_j over the lattice values. This is the form (★₃) of k = 3, with four sums.
+2. **Observation M28 (verified here; proved in v142: (a) is Theorem 138 of v142; (b) is Theorem 139 of v142, proved, given the Macdonald identity of type C₄ from the literature; §3).** (a) (Q)∞·Λ_{ℓ,j} = ±Q^c·N(ρ_j, 2ℓ) with ρ_j = 1, 3, 2, 4 for j = 1, 2, 3, 4: the sixteen coefficient series are, up to sign and a power of Q, the sixteen characters of the minimal model M(5,9) at the nome Q. Verified below Q²⁸⁸. (b) det (Λ_{ℓ,j}) = Q⁻¹. Verified below Q²¹⁶.
+3. **What it means (M28 (b) is Theorem 139 of v142).** The matrix is invertible, so every statement about the four series R_{4,ℓ}, in particular the conjecture (Observations M11, M15) for F₁(4, 1), …, F₁(4, 4), is equivalent to a statement about the four single sums 𝔏_j over the lattice values. This is the form (★₃) of k = 3, with four sums.
 4. **A pattern (interpretation).** k = 2, 3, 4 have 4, 9, 16 coefficient series, and M(k+1, 2k+1) has k² characters; for k = 2 and 3 the proved theta formulas have the moduli 20 and 28, 14 that belong to M(3,5) and M(4,7).
-5. **Not done.** A proof of M28; the same for F₃(4, ℓ) and the middle components; k = 5.
+5. **Not done.** The same for F₃(4, ℓ) and the middle components; k = 5. (A proof of M28 is in v142.)
 
 ---
 
@@ -64,7 +64,7 @@ In terms of the weights of v136: Q^{i²−i}K(i, 0)/(Q)_{2i} = w_i, Q^{i²−i}J
   and R_{4,ℓ} = Λ_{ℓ,1}𝔏₁ + Λ_{ℓ,2}𝔏₂ + Λ_{ℓ,3}𝔏₃ + Λ_{ℓ,4}𝔏₄. Equivalently R_{4,ℓ} = Σ_κ h_κ(ℓ)u_{−κ} with h_{2i}(ℓ) = Q^{i²−i}(Λ_{ℓ,1}K(i, 0) + Λ_{ℓ,2}J(i, 0))/(Q)_{2i} and h_{2i+1}(ℓ) = Q^{i²}(Λ_{ℓ,3}U_i + Λ_{ℓ,4}(V_i − (1 + Q)U_i))/(Q)_{2i+1}.
 - (d) *Dimension.* Λ_{1,1}Λ_{2,2} − Λ_{1,2}Λ_{2,1} = 1 + O(Q) and Λ_{1,3}Λ_{2,4} − Λ_{1,4}Λ_{2,3} = −1 + O(Q). So for each parity of κ the vectors (h_κ(ℓ))_κ, ℓ = 1, …, 4, span a space of dimension exactly 2 (with part (c) of Theorems 131, 132).
 
-**Observation M28 (verified; no proof).**
+**Observation M28 (verified here; proved in v142: (a) is Theorem 138 of v142; (b) is Theorem 139 of v142, proved, given the Macdonald identity of type C₄ from the literature).**
 
 - (a) *Characters.* (Q)∞·Λ_{ℓ,j} = ε·Q^c·N(ρ, 2ℓ) with
 
@@ -108,14 +108,14 @@ How M28 was found: in the basis K(i, 0), K(i, 1) and U_i, V_i the sixteen series
 
 ## 4. Remarks
 
-1. **The basis.** The table is clean in the basis K(i, 0), J(i, 0) for even κ and U_i, V_i − (1 + Q)U_i for odd κ; here V₀ − (1 + Q)U₀ = 0 and J(0, 0) = 0, so the second basis sequence starts at i = 1 in both cases. In the basis w, w′, v, v′ of v136 the determinant is −Q⁻⁴(Q)₁(Q)₂(Q)₃ (given M28 (b)).
-2. **Fermionic forms (interpretation).** Λ_{1,1} = Σ_{m,a,d} Q^{m²+2(a²−ad+d²)}·[d; 2a]·[m+a; 2d]/(Q)_{2m}; M28 (a) says that this triple sum is N(1, 2)/(Q)∞, and similarly for the other fifteen. These are identities of the kind known for characters of minimal models as sums with q-binomials; a proof may be available from the Bailey chain that gives F₁(k, ℓ), or from the systems of Theorems 131, 132 summed against Q^{m²}/(Q)_{2m}, as Theorems 127 to 129 for k = 3. Not attempted.
+1. **The basis.** The table is clean in the basis K(i, 0), J(i, 0) for even κ and U_i, V_i − (1 + Q)U_i for odd κ; here V₀ − (1 + Q)U₀ = 0 and J(0, 0) = 0, so the second basis sequence starts at i = 1 in both cases. In the basis w, w′, v, v′ of v136 the determinant is −Q⁻⁴(Q)₁(Q)₂(Q)₃ (by M28 (b), which is Theorem 139 of v142).
+2. **Fermionic forms (interpretation).** Λ_{1,1} = Σ_{m,a,d} Q^{m²+2(a²−ad+d²)}·[d; 2a]·[m+a; 2d]/(Q)_{2m}; M28 (a) says that this triple sum is N(1, 2)/(Q)∞, and similarly for the other fifteen. These are identities of the kind known for characters of minimal models as sums with q-binomials; they are proved in v142 (Theorems 137, 138): the double sums are finitized characters of M(4,5), and the sum over m is one step of Bailey's lemma.
 3. **The pattern in k (interpretation).** For k = 3 the matrix 𝐙 of v125 has determinant −1 (Theorem 126) and entries with theta numerators of modulus 28 in Q^{1/2} and products of modulus 14; for k = 2 the 2 × 2 matrix of Rogers' series has determinant 1. M(3,5), M(4,7), M(5,9) have 4, 9, 16 characters. That the entries for k = 2, 3 are the characters of M(3,5), M(4,7) was not checked here. For k = 3 the homogeneous parts (the pairings with a_κ, b_κ) are characters of M(5,9) at the nome Q^{1/2} (Theorem 130); here M(5,9) appears at the nome Q in the coefficient series. Whether this is a coincidence was not examined.
 4. **What is not understood** is unchanged: the single sums 𝔏_j over the lattice values, that is the remainder; see v125 §4.
 
 ## 5. Open
 
-1. A proof of Observation M28 (a) and (b).
+1. (A proof of Observation M28 (a) and (b): done in v142, Theorems 138 and 139.)
 2. The homogeneous parts for k = 4: the sums 𝔏_j with a_κ, b_κ in place of u_{−κ} (for k = 2, 3 they are characters of M(5,7), M(5,9) at the nome Q^{1/2}).
 3. F₃(4, ℓ) and the middle components; k = 5 (the terms by the change of variables of v140; the rank and the systems are not known).
 

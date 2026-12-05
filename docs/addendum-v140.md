@@ -18,7 +18,7 @@ c₁ = 2n₁ + χ₁, c₂ = 2(n₁+n₂) + χ₁ + χ₂, c = 2(n₁+n₂+m) + 
 
 1. **Theorem 135 (proved; §1, §2).** T_ℓ[s, κ] = (−1)ˢ·Q^{F}·P^{(ℓ)}_{M,κ}/((Q)_κ(Q)_s) with M = (s + κ − χ)/2, for all ℓ, s, κ; it is zero unless s ≡ κ + χ (mod 2) and M ≥ 0. This is part (a) of Observation M27. The proof is a change of variables and one identity between exponents; no summation is used.
 2. **What it settles.** Corollaries 15, 16, 17 (v137 to v139) were proved given this formula. So parts (a), (b), (c) of Observation M27 are proved: for k = 4 the terms of the rule, for all four ℓ and all s, are combinations with coefficients free of κ of the four weights w, w′ (even κ) and v, v′ (odd κ).
-3. **What is not settled here.** Part (d) of M27, the passage from the terms to R_{4,ℓ}: done in v141 (Theorem 136). The coefficient series are identified numerically there (Observation M28). The statement is about the rule as defined in v101; how the rule represents F₁(4, ℓ) is the subject of v101 and is not touched here.
+3. **What is not settled here.** Part (d) of M27, the passage from the terms to R_{4,ℓ}: done in v141 (Theorem 136). The coefficient series are identified there (Observation M28); the proof is in v142. The statement is about the rule as defined in v101; how the rule represents F₁(4, ℓ) is the subject of v101 and is not touched here.
 
 ---
 
@@ -55,7 +55,7 @@ an identity of polynomials in n₁, n₂, M, κ, χ₁, χ₂, χ₃; the last s
 
 ## 4. Open
 
-1. Part (d) of Observation M27: done in v141 (Theorem 136). The four coefficient series for each ℓ: identified numerically in v141 (Observation M28: characters of M(5,9), determinant Q⁻¹); a proof is open.
+1. Part (d) of Observation M27: done in v141 (Theorem 136). The four coefficient series for each ℓ: identified in v141 (Observation M28: characters of M(5,9), determinant Q⁻¹) and proved in v142 (Theorems 138, 139).
 2. F₃(4, ℓ) and the middle components; k = 5 (the same change of variables should give the terms; the rank statement is not known there).
 
 ## Scripts

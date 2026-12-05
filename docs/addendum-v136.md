@@ -20,7 +20,7 @@ c₁ = 2n₁ + χ₁, c₂ = 2(n₁+n₂) + χ₁ + χ₂, c = 2(n₁+n₂+m) + 
 2. **Four kernel weights.** The basis rows are the weight of k = 2 times a polynomial in 1/Q: for κ = 2i, w_i = Q^{i²−i}·P_{i,2i}/(Q)_{2i} and w′_i = Q^{i²−i+1}·P_{i+1,2i}/((Q)_{2i}(Q)₂); for κ = 2i + 1, v_i = −Q^{i²}·P_{i+1,2i+1}/((Q)_{2i+1}(Q)₁) and v′_i = −Q^{i²+2}·P_{i+2,2i+1}/((Q)_{2i+1}(Q)₃), with P the finite double sum of §1 (a).
 3. **What it says.** The collapse for k = 4 has the form of k = 3 (Theorem 125) before the sum over s is taken: each term is a combination, with coefficients that do not depend on κ, of four fixed sequences in κ. So R_{4,ℓ} is a combination of four single sums Σ w_i u_{−2i}, Σ w′_i u_{−2i}, Σ v_i u_{−2i−1}, Σ v′_i u_{−2i−1}. This sharpens v125 §3 (d) for k = 4, where the rank 2 was seen after summation.
 4. **The weights are not hypergeometric terms.** The polynomials have no product form, and the Casoratian of w, w′ is not a product (§2). For k = 3 the corresponding polynomial is (−x^{1/2}; x)_i; it is the part n₁ = 0 of P here.
-5. **Not done.** A proof that the coefficient series are the characters of M(5,9) and that their determinant is Q⁻¹ (Observation M28 of v141, verified); F₃; k = 5. (Part (a) is proved in v140, Theorem 135; parts (b), (c) in v137 to v139; part (d), with the coefficients as functions of s, in v141, Theorem 136.)
+5. **Not done.** F₃; k = 5. (That the coefficient series are the characters of M(5,9) and that their determinant is Q⁻¹, Observation M28 of v141, is proved in v142.) (Part (a) is proved in v140, Theorem 135; parts (b), (c) in v137 to v139; part (d), with the coefficients as functions of s, in v141, Theorem 136.)
 
 ---
 
@@ -98,7 +98,7 @@ ChatGPT found the same ranks at Q = 1/7 and Q = 1/5, and checked its symbolic de
 ## 4. Open
 
 1. Observation M27 is proved: part (a) in v140 (Theorem 135), parts (b), (c) in v137 to v139 (Theorems 131 to 134, Corollary 17), part (d) in v141 (Theorem 136).
-2. The coefficient series: in v141 (Observation M28, verified) they are, in a suitable basis, the sixteen characters of M(5,9) with determinant Q⁻¹; a proof is open.
+2. The coefficient series: they are, in a suitable basis, the sixteen characters of M(5,9) with determinant Q⁻¹ (Observation M28 of v141, proved in v142: Theorems 138, 139).
 3. A better basis of the two spaces (Remark 2); F₃(4, ℓ) and the middle components; k = 5.
 
 ## Scripts
