@@ -4,6 +4,8 @@ Session of 4 Dec 2026, evening (Claude Fable 5.2 with Mario Klingemann). Mario K
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 5 Dec 2026): part (a) of Observation M26 is proved in `addendum-v131.md` (Theorem 126 there; the proof is by another model and was read and checked there): det 𝐙 = −1, and 𝐙⁻¹ = −adj 𝐙, from three q-difference equations and a Casoratian, without part (b). The three product formulas for (Q)∞ζ_ℓ in part (b) are Rogers' identities of modulus 14 (classical, from memory; v131 §3 Remark 2). The label of the observation in §0 item 3 and in §3 was brought up to date with this (it had said that no part is proved; the earlier wording is in the git history of this file). Open item 1 of §6 now concerns parts (b) and (c).
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (exact power series to the stated order, or numerics to the stated precision), **interpretation**, **from memory** (literature not looked up).
 
 Notation of `docs/blr-components-theorems-v1.md` §0.1: u_j the lattice values of k = 1; R_{k,ℓ} and R^{(3)}_{k,ℓ} the multiple sums that the rule of v101 gives for F₁(k, ℓ) and F₃(k, ℓ); 𝒩⁻_{(α,β)} the negative cone sums; a_κ, b_κ, c_κ the polynomials with u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ; (x)ₙ = (x; Q)ₙ. New here: k = 3, 1 ≤ ℓ ≤ 3, χ₁ = 1 if ℓ > 1 and χ₂ = 1 if ℓ > 2 (else 0), χ = χ₁ + χ₂, δ = χ₂ − χ₁; r = Q^{1/2}; for X ∈ ℚ((r)), ⟨X⟩ is the sum of its terms with an even power of r (the part in integer powers of Q). The coefficient series, in ℤ[[r]] and ℤ[[Q]]:
@@ -26,7 +28,7 @@ The lattice sums, in ℚ((r)) and ℚ((Q)):
 
    The reason is the same as for k = 2 (Theorem 111 of v104), with one more step. In the coefficient of u_{−κ} the sum over the difference of the two inner indices is a q-binomial sum restricted to one parity. It is half the sum of two finite products, and each product splits into a factor that depends on κ only and a factor that depends on the remaining index only.
 2. **Three sums, one matrix (proved; §2).** Write Z_ℓ = Z_{ℓ,e} + r·Z_{ℓ,o} and 𝔘 = 𝔘_e + r·𝔘_o with series in Q. Then (R_{3,1}, −R_{3,2}, R_{3,3}) is the matrix 𝐙 = (Z_{ℓ,e}, Z_{ℓ,o}, ζ_ℓ)_{ℓ=1,2,3} applied to (𝔘_e, Q·𝔘_o, −𝔘°). The constant term of det 𝐙 is −1, so 𝐙 is invertible over ℤ[[Q]], and the conjecture for F₁(3, 1), F₁(3, 2), F₁(3, 3) together is equivalent to three identities that give the single sums 𝔘_e, Q·𝔘_o, 𝔘° as combinations of the three negative cone sums 𝒩⁻_{(7,5)}, 𝒩⁻_{(7,3)}, 𝒩⁻_{(7,1)}. The same holds for F₃ with 𝔙. This is the form (★) of k = 2 with three sums in place of two.
-3. **Observation M26 (verified exactly to Q¹⁰⁰; part (d) numerically to 40 digits; not proved; §3).**
+3. **Observation M26 (proved in part: (a) is Theorem 126 of v131; (b), (c) verified exactly to Q¹⁰⁰, (d) numerically to 40 digits; §3).**
    - (a) det 𝐙 = −1 exactly.
    - (b) The coefficient series are theta series over (Q)∞: (Q)∞·Z_ℓ(r) = r^{[ℓ>1]}·Σ_n (−1)^{⌊n/2⌋}·r^{n(7n+c_ℓ)/2} with c_ℓ = −1, −5, 3, and (Q)∞·ζ_ℓ = (Q⁴, Q¹⁰, Q¹⁴; Q¹⁴)∞, (Q⁶, Q⁸, Q¹⁴; Q¹⁴)∞, Q·(Q², Q¹², Q¹⁴; Q¹⁴)∞.
    - (c) With a_κ or b_κ in place of u_{−κ}, the four lattice sums are numerators of characters of the minimal model M(5,9) at the nome r, times (−r; Q)∞/(Q)∞ or (−Q; Q)∞/(Q)∞. The second index of the character is (9 − α)/2, as it is (7 − α)/2 for k = 2.
@@ -114,7 +116,7 @@ with the h_κ of Theorem 125 (u₁, u₂ by the three-term relation). These agre
 
 ## 3. Observation M26
 
-**Observation M26 (verified exactly to Q¹⁰⁰; part (d) numerically; not proved).**
+**Observation M26 (proved in part: (a) is Theorem 126 of v131; (b), (c) verified exactly to Q¹⁰⁰, (d) numerically).**
 
 - (a) det 𝐙 = −1.
 - (b) (Q)∞·Z₁(r) = Σ_{n∈ℤ} (−1)^{⌊n/2⌋}r^{n(7n−1)/2}, (Q)∞·Z₂(r) = r·Σ_n (−1)^{⌊n/2⌋}r^{n(7n−5)/2}, (Q)∞·Z₃(r) = r·Σ_n (−1)^{⌊n/2⌋}r^{n(7n+3)/2}; (Q)∞·ζ₁ = Σ_n (−1)ⁿQ^{7n²+3n}, (Q)∞·ζ₂ = Σ_n (−1)ⁿQ^{7n²+n}, (Q)∞·ζ₃ = Q·Σ_n (−1)ⁿQ^{7n²+5n}.

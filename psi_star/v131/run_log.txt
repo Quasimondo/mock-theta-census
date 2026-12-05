@@ -1,0 +1,20 @@
+Exact series in r to r^41 (Q^20), in x to x^10.
+
+1. The difference equations
+(7)  E(x) - O(Qx) - (1 + Qx) E(Q^2 x) + O(Q^3 x) = 0                       true
+(8)  Q O(x) - E(Qx) - Q (1 + Qx) O(Q^2 x) + E(Q^3 x) = 0                   true
+(9)  C(x) - C(Qx) - Q (1 + x) C(Q^2 x) + Q C(Q^3 x) = 0                    true
+
+2. The matrix of v125 from its definitions
+row 1 = (E(1), O(1), C(Q))                                                 true
+row 2 + row 3 = (Q O(1/Q), E(1/Q), C(1))   (to r^65)                       true
+row 3 = (Q O(Q), E(Q), Q C(Q^2))                                           true
+
+3. D(x) = -1
+coefficient of x^0 is -1                                                   true
+coefficients of x^1 .. x^10 vanish                                         true
+
+4. det Z = -1 from the definitions of v125
+det Z = -1 to r^79                                                         true
+
+ALL CHECKS PASS

@@ -801,7 +801,17 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Still numerical after the pass: Observations M6, M11, M12, M13, M15, M16, M18, M19, M20, M21, M22, M24, M25, M26; the rest of M23; Theorem 13 (b) of v27 (measured); Corollary 11 of v115 (a derivation given M22; its conclusion is Corollary 14 of v121 on one ray).
 - Also changed: the explanatory sentence in `psi_star/theorems/status_table.py`, one bullet each in `sec_11_7.md` and `overview_blr.md`, ten bullet heads in `README.md`.
 - Before answering a proof attempt from another model: look up the statement in `docs/status-table-v1.md` and read the notes at the top of its addendum first.
-- Next free numbers: addendum v131, Theorem 126, Lemma P107, Observation M27, Corollary 15.
+
+**Addendum v131 (5 Dec 2026, Claude Fable 5.2): det Z = -1 for k = 3 (Theorem 126), from a proof by ChatGPT.** `docs/addendum-v131.md`, `psi_star/v131/casoratian.py`. Not checked by the second instance.
+
+- A_pm(x) = sum_n Q^{n^2}(-+r;Q)_n x^n/(Q)_{2n}, E = (A_+ + A_-)/2, O = (A_+ - A_-)/(2r), C(x) = sum_n Q^{n^2}(-Q;Q)_n x^n/(Q)_{2n+1}; f_j = f(Q^j x).
+- (e1) E_0 - O_1 - (1+Qx)E_2 + O_3 = 0; (e2) Q O_0 - E_1 - Q(1+Qx)O_2 + E_3 = 0; (e3) C_0 - C_1 - Q(1+x)C_2 + Q C_3 = 0. From the coefficient ratios, with 1 - Q^{2n+1} = (1 - rQ^n)(1 + rQ^n).
+- Z_1 = A_+(1), Z_2 = r[A_+(1/Q) - A_+(Q)], Z_3 = r A_+(Q); zeta_1 = C(Q), zeta_2 = C(1) - Q C(Q^2), zeta_3 = Q C(Q^2). Row 2 + row 3 gives D(1), D(x) = det[(E_0, O_0, C_1), (Q O_{-1}, E_{-1}, C_0), (Q O_1, E_1, Q C_2)].
+- D(Qx) = D(x): third row of D(Qx) = Q(1+x) row 1 + row 2 - (Q E_{-1}, Q O_{-1}, C_0); swap two columns; the rows are those of D(x) cyclically shifted. D(0) = -1. So D = -1 for all x, det Z = -1, Z^{-1} = -adj Z.
+- M26 of v125 is now labelled proved in part; (b), (c), (d) verified only. The zeta part of (b) = Rogers mod 14 (Slater 59-61, from memory, not looked up).
+- ChatGPT's first route (theta determinant at nomes r^112 and r^28, given (b)) is recorded in v131 §3 Remark 3; it did not close and is not needed.
+- Open: (b), (c); (star_3); a Casoratian for k = 4, 5 (kernels not known in closed form).
+- Next free numbers: addendum v132, Theorem 127, Lemma P107, Observation M27, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
