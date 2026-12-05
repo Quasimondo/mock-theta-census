@@ -16,19 +16,19 @@ c₁ = 2n₁ + χ₁, c₂ = 2(n₁+n₂) + χ₁ + χ₂, c = 2(n₁+n₂+m) + 
 
 ## 0. Summary
 
-1. **Observation M27 (verified; proved in part: (b) and (c) are Corollary 17 of v139, given (a), from Theorems 131 to 134 of v137 to v139; §1).** For k = 4 and each parity of κ, the rows T_ℓ[s, ·], over all four ℓ and all s, span a space of dimension 2. A basis is ℓ = 1 with s = 0, 2 (even κ) and with s = 1, 3 (odd κ). Exact at Q = 1/7 and Q = −3/11 for s ≤ 20, κ ≤ 25; symbolic in Q for the cases listed in §2.
+1. **Observation M27 (proved in part: (a) is Theorem 135 of v140; (b) and (c) are Corollary 17 of v139; (d) needs the convergence of the sums over s; §1).** For k = 4 and each parity of κ, the rows T_ℓ[s, ·], over all four ℓ and all s, span a space of dimension 2. A basis is ℓ = 1 with s = 0, 2 (even κ) and with s = 1, 3 (odd κ). Exact at Q = 1/7 and Q = −3/11 for s ≤ 20, κ ≤ 25; symbolic in Q for the cases listed in §2.
 2. **Four kernel weights.** The basis rows are the weight of k = 2 times a polynomial in 1/Q: for κ = 2i, w_i = Q^{i²−i}·P_{i,2i}/(Q)_{2i} and w′_i = Q^{i²−i+1}·P_{i+1,2i}/((Q)_{2i}(Q)₂); for κ = 2i + 1, v_i = −Q^{i²}·P_{i+1,2i+1}/((Q)_{2i+1}(Q)₁) and v′_i = −Q^{i²+2}·P_{i+2,2i+1}/((Q)_{2i+1}(Q)₃), with P the finite double sum of §1 (a).
 3. **What it says.** The collapse for k = 4 has the form of k = 3 (Theorem 125) before the sum over s is taken: each term is a combination, with coefficients that do not depend on κ, of four fixed sequences in κ. So R_{4,ℓ} is a combination of four single sums Σ w_i u_{−2i}, Σ w′_i u_{−2i}, Σ v_i u_{−2i−1}, Σ v′_i u_{−2i−1}. This sharpens v125 §3 (d) for k = 4, where the rank 2 was seen after summation.
 4. **The weights are not hypergeometric terms.** The polynomials have no product form, and the Casoratian of w, w′ is not a product (§2). For k = 3 the corresponding polynomial is (−x^{1/2}; x)_i; it is the part n₁ = 0 of P here.
-5. **Not done.** A written proof of (a) and the convergence in (d) (parts (b), (c) are proved, given (a), in v137 to v139: Theorems 131 to 134 and Corollary 17, with the coefficients as functions of s); the coefficient series (the analogue of the matrix 𝐙) and their determinant; F₃; k = 5.
+5. **Not done.** The convergence in (d) (part (a) is proved in v140, Theorem 135; parts (b), (c) in v137 to v139: Theorems 131 to 134 and Corollary 17, with the coefficients as functions of s); the coefficient series (the analogue of the matrix 𝐙) and their determinant; F₃; k = 5.
 
 ---
 
 ## 1. The statement
 
-**Observation M27 (verified; proved in part: (b) and (c) are Corollary 17 of v139, given (a), from Theorems 131 to 134 of v137 to v139; with another model).** Let k = 4.
+**Observation M27 (proved in part: (a) is Theorem 135 of v140; (b) and (c) are Corollary 17 of v139; (d) needs the convergence of the sums over s; with another model).** Let k = 4.
 
-- (a) *The terms (a derivation by ChatGPT; verified exactly for ℓ = 1, …, 4, s ≤ 8, κ ≤ 12 at Q = 1/7).* T_ℓ[s, κ] = (−1)ˢ·Q^{F}·P^{(ℓ)}_{M,κ}/((Q)_κ(Q)_s) with M = (s + κ − χ)/2,
+- (a) *The terms (proved in v140, Theorem 135; first a derivation by ChatGPT, verified exactly for ℓ = 1, …, 4, s ≤ 8, κ ≤ 12 at Q = 1/7).* T_ℓ[s, κ] = (−1)ˢ·Q^{F}·P^{(ℓ)}_{M,κ}/((Q)_κ(Q)_s) with M = (s + κ − χ)/2,
 
     F = M² + M(χ₁ + χ₂ + 2χ₃ − κ) + χ + χ₁χ₂ + χ₁χ₃ + χ₂χ₃ − κχ + κ(κ−1)/2,
     P^{(ℓ)}_{M,κ} = Σ_{0≤n₁≤n₂, n₁+2n₂≤M} Q^{H}·[n₁+n₂+χ₁; n₂−n₁]·[M+n₁+χ₁+χ₂; M−n₁−2n₂],
@@ -97,7 +97,7 @@ ChatGPT found the same ranks at Q = 1/7 and Q = 1/5, and checked its symbolic de
 
 ## 4. Open
 
-1. Of Observation M27: a written proof of the formula (a), and the convergence in (d). Parts (b), (c) are done, given (a), in v137 to v139 (Theorems 131 to 134, Corollary 17).
+1. Of Observation M27: the convergence in (d). Part (a) is done in v140 (Theorem 135), parts (b), (c) in v137 to v139 (Theorems 131 to 134, Corollary 17).
 2. The coefficient series λ_ℓ, λ′_ℓ, μ_ℓ, μ′_ℓ: closed forms, whether they are theta quotients as for k = 2, 3, and the determinant of the 4 × 4 matrix.
 3. A better basis of the two spaces (Remark 2); F₃(4, ℓ) and the middle components; k = 5.
 

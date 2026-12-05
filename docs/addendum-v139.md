@@ -17,8 +17,8 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2, of v136, v137 and v138: 
 
 1. **Theorem 133 (proved, given Theorems 131, 132 and Lemma P112; §1, §2).** ℓ = 2: P^{(1,0)}_{i+m,2i} = Q^{i−m−2}·(J(i, m) − J(i, m+1)) and P^{(1,0)}_{i+m,2i+1} = Q^{i−m−1}·(J°(i, m−1) − J°(i, m)), termwise. Hence both arrays have rank exactly two, in Qⁱ times the spaces of ℓ = 1.
 2. **Theorem 134 (proved, given Theorem 133 and Lemma P110; §1, §3).** ℓ = 3, 4: P^{(1,1)}_{M−2,κ} = Q^{κ−1}·[Q^{−M}(P^{(1,0)}_{M,κ} − P^{(1,0)}_{M−1,κ}) − P^{(0,0)}_{M,κ}]. Hence both arrays of P^{(1,1)} have rank exactly two, in Q^{2i} times the spaces of ℓ = 1.
-3. **Corollary 17 (proved, given Theorems 131 to 134 and part (a) of Observation M27).** Parts (b) and (c) of Observation M27: for each parity of κ the rows T_ℓ[s, ·], over all four ℓ and all s, lie in the two-dimensional space spanned by w, w′ (even κ) or v, v′ (odd κ).
-4. **What is left of M27.** Part (a), the formula for T_ℓ[s, κ], is a derivation verified numerically (v136); part (d) needs the convergence of the sums over s. The coefficient series are not identified.
+3. **Corollary 17 (proved, given Theorems 131 to 134 and Theorem 135 of v140, which is part (a) of Observation M27).** Parts (b) and (c) of Observation M27: for each parity of κ the rows T_ℓ[s, ·], over all four ℓ and all s, lie in the two-dimensional space spanned by w, w′ (even κ) or v, v′ (odd κ).
+4. **What is left of M27.** Part (a), the formula for T_ℓ[s, κ], is proved in v140 (Theorem 135); part (d) needs the convergence of the sums over s. The coefficient series are not identified.
 
 ---
 
@@ -53,7 +53,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2, of v136, v137 and v138: 
 
 - (c) Both arrays have rank exactly 2; the minors at i, n ∈ {0, 1} are Q⁴ − Q² − Q (even κ) and −Q (odd κ).
 
-**Corollary 17 (proved, given Theorems 131 to 134 and Observation M27 of v136, part (a)).** Let k = 4. For every ℓ and s there are rational functions of Q, free of i, with
+**Corollary 17 (proved, given Theorems 131 to 134 and Theorem 135 of v140, which is part (a) of Observation M27 of v136).** Let k = 4. For every ℓ and s there are rational functions of Q, free of i, with
 
     T_ℓ[s, 2i] = A_{ℓ,s}·w_i + B_{ℓ,s}·w′_i,   T_ℓ[s, 2i+1] = A°_{ℓ,s}·v_i + B°_{ℓ,s}·v′_i   for all i ≥ 0,
 
@@ -104,7 +104,7 @@ First coefficients: G₋₁ = 0, H₋₁ = −Q⁻², so P^{(1,1)}_{i−1,2i} = 
 
 ## 6. Open
 
-1. A written proof of M27 (a), the formula for T_ℓ[s, κ] (in v136 it is a derivation by ChatGPT, verified exactly in a range).
+1. A written proof of M27 (a), the formula for T_ℓ[s, κ]: done in v140 (Theorem 135).
 2. The convergence of the sums over s in M27 (d), and the coefficient series λ_ℓ, λ′_ℓ, μ_ℓ, μ′_ℓ: now sums over s of explicit combinations of the solutions of the two systems of order four. Whether they are theta quotients, and the 4 × 4 determinant.
 3. F₃(4, ℓ) and the middle components; k = 5.
 

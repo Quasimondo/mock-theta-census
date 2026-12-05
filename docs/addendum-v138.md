@@ -20,7 +20,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2, of v136 and of v137: [n;
 ## 0. Summary
 
 1. **Theorem 132 (proved, given Lemma P111; §1, §3).** The array K°(i, m) = P_{i+m+1,2i+1}, i, m ≥ 0, has rank exactly two: K°(i, m) = A_m·U_i + B_m·V_i with A_m, B_m ∈ ℤ[Q] given by a system of order four in m.
-2. **What it proves of v136.** With Theorem 131 of v137: parts (b) and (c) of Observation M27 hold for ℓ = 1, for all s and κ (for ℓ = 1, s and κ have the same parity). T₁[2m+1, 2i+1] = A°_m·v_i + B°_m·v′_i with explicit coefficients (Corollary 16, given the formula of M27 (a)). ℓ = 2, 3, 4 are proved in v139 (Theorems 133, 134).
+2. **What it proves of v136.** With Theorem 131 of v137: parts (b) and (c) of Observation M27 hold for ℓ = 1, for all s and κ (for ℓ = 1, s and κ have the same parity). T₁[2m+1, 2i+1] = A°_m·v_i + B°_m·v′_i with explicit coefficients (Corollary 16; the formula of M27 (a) is proved in v140, Theorem 135). ℓ = 2, 3, 4 are proved in v139 (Theorems 133, 134).
 3. **How.** As in v137, with the half step: the generating function in i has Q^{(2m+2)d} where the even case has Q^{(2m+1)d}, and the two components change places (R_d now goes with the even powers Q^{(2m+2)d}). The two initial relations come from one telescoping certificate with two free parameters; relations of this shape form exactly a family with two parameters.
 4. **Symmetry (proved).** K°(i, m)(Q) = K°(m, i)(1/Q).
 5. **Not done.** The convergence in M27 (d); the coefficient series. (ℓ = 2, 3, 4 are done in v139.)
@@ -67,7 +67,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2, of v136 and of v137: [n;
 - (c) *Rank two.* U₀ = 1, V₀ = 1 + Q, U₁ = 1 + Q⁻¹, V₁ = Q + 3 + Q⁻¹, with determinant 1; so the array (K°(i, m))_{i,m≥0} has rank exactly 2, and A_m = V₁·K°(0, m) − V₀·K°(1, m), B_m = K°(1, m) − U₁·K°(0, m).
 - (d) *Reflection.* K°(i, m)(Q) = K°(m, i)(1/Q) for all i, m ≥ 0.
 
-**Corollary 16 (proved, given Theorem 132 and Observation M27 of v136, part (a)).** For k = 4, ℓ = 1 and all i, m ≥ 0, with v_i, v′_i the weights of v136 §0 item 2:
+**Corollary 16 (proved, given Theorem 132 and Theorem 135 of v140, which is part (a) of Observation M27 of v136).** For k = 4, ℓ = 1 and all i, m ≥ 0, with v_i, v′_i the weights of v136 §0 item 2:
 
     T₁[2m+1, 2i+1] = A°_m·v_i + B°_m·v′_i,   A°_m = Q^{m²+m}(Q)₁·A_m/(Q)_{2m+1},   B°_m = Q^{m²+m−2}(Q)₃·B_m/(Q)_{2m+1}.
 

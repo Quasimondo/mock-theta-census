@@ -24,7 +24,7 @@ The term with index d of F_m or H_m has order at least 3d/2 − m − 1 in z, so
 ## 0. Summary
 
 1. **Theorem 131 (proved, given Lemma P109; §1, §3).** The array K(i, m) = P_{i+m,2i}, i, m ≥ 0, has rank two: K(i, m) = C_m·K(i, 0) + (D_m − C_m)·(K(i, 1) − K(i, 0)) for all i, m ≥ 0. The pair (K, J) satisfies a closed system of four relations in m with coefficients that are polynomials in Q and Q^{2m}, free of i.
-2. **What it proves of v136.** For ℓ = 1 with κ and s even, parts (b) and (c) of Observation M27 hold for all s and κ: T₁[2m, 2i] = A_m·w_i + B_m·w′_i with explicit A_m, B_m (Corollary 15, given the formula of M27 (a)). The case ℓ = 1 with κ, s odd is proved in v138 (Theorem 132), ℓ = 2, 3, 4 in v139 (Theorems 133, 134).
+2. **What it proves of v136.** For ℓ = 1 with κ and s even, parts (b) and (c) of Observation M27 hold for all s and κ: T₁[2m, 2i] = A_m·w_i + B_m·w′_i with explicit A_m, B_m (Corollary 15; the formula of M27 (a) is proved in v140, Theorem 135). The case ℓ = 1 with κ, s odd is proved in v138 (Theorem 132), ℓ = 2, 3, 4 in v139 (Theorems 133, 134).
 3. **How.** The generating function in i of K(·, m) is a single sum over d of Q^{(2m+1)d}·R_d/(Qw; Q)_{2d} (Lemma P109 (a)), where R_d is the part with integer powers of w in (t; Q)_d, t² = Qw. The coefficient ratio in d gives a system of order four in m (two components, each of order two); two telescoping certificates give the two initial relations that cut the four dimensions down to two.
 4. **Why the Casoratians of v136 are not products.** C_m and D_m solve the system of order four; the second-order recurrences in m that rank two implies have coefficients that are quotients of 2 × 2 determinants of its solutions.
 5. **Symmetry (proved).** K(i, m)(Q) = K(m, i)(1/Q), and so K(i, m) = u_i(Q)·u_m(1/Q) + v_i(Q)·v_m(1/Q).
@@ -78,7 +78,7 @@ The term with index d of F_m or H_m has order at least 3d/2 − m − 1 in z, so
 - (d) *Reflection.* K(i, m)(Q) = K(m, i)(1/Q) for all i, m ≥ 0. With (c): K(i, m) = u_i(Q)·u_m(1/Q) + v_i(Q)·v_m(1/Q).
 - (e) *The first case.* K(i, 2) = (1 + Q + Q²)·K(i, 1) − Q·K(i, 0).
 
-**Corollary 15 (proved, given Theorem 131 and Observation M27 of v136, part (a)).** For k = 4, ℓ = 1 and all i, m ≥ 0, with w_i, w′_i the weights of v136 §0 item 2 (not the variable w of this addendum):
+**Corollary 15 (proved, given Theorem 131 and Theorem 135 of v140, which is part (a) of Observation M27 of v136).** For k = 4, ℓ = 1 and all i, m ≥ 0, with w_i, w′_i the weights of v136 §0 item 2 (not the variable w of this addendum):
 
     T₁[2m, 2i] = A_m·w_i + B_m·w′_i,   A_m = Q^{m²}(2C_m − D_m)/(Q)_{2m},   B_m = Q^{m²−1}(Q)₂(D_m − C_m)/(Q)_{2m}.
 

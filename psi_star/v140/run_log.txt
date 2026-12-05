@@ -1,0 +1,7 @@
+1a. e0 + s(s-1)/2 + (1-m)s = F + H + (1/2) sum chi_r (chi_r - 1), as polynomials ok
+1b. e0 = n1^2 + n2^2 - n1 - n2 + chi1 n1 + chi2 n2 + m^2 + m (chi3 - 1)        ok
+2a. rule terms = Q^F P^{(l)}_{M,kappa}, l = 1..4, s, kappa <= 12 (335 cases)   ok
+2b. no terms when s + kappa - chi is odd or negative (341 cases)               ok
+
+ALL CHECKS PASS
+time 2.2 s

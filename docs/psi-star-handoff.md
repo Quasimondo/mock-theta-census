@@ -870,7 +870,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - p_i = P_{i,2i} in x = 1/Q: 1, 1, 1+x^2, 1+x^2+x^3+x^4+x^6, ...; its part n1 = 0 is the integer-power part of (-x^{1/2};x)_i (the k = 3 polynomial). Not hypergeometric: Casoratian C_2 has the numerator Q(Q^6+Q^4-1).
 - Why P does not close: in N = n1+n2, d = n2-n1 the exponent has d^2/2 and [N+chi_1; d], but the second binomial depends on d; fixing it makes s vary and the exponent (3/4) d^2.
 - Set aside: summing the innermost index at generic t (a 4phi4); a search for an order-2 recurrence in i of degree <= 7.
-- Open: a written proof of (a); convergence in (d) ((b), (c) are done, given (a), in v137 to v139); the coefficient series and the 4 x 4 determinant; a better basis; F_3; k = 5.
+- Open: convergence in (d) ((a) is done in v140, (b), (c) in v137 to v139); the coefficient series and the 4 x 4 determinant; a better basis; F_3; k = 5.
 **Addendum v137 (5 Dec 2026, Claude Fable 5.2): k = 4, rank two of K(i,m) = P_{i+m,2i} proved (Theorem 131, Lemmas P109, P110, Corollary 15), with ChatGPT.** `docs/addendum-v137.md`, `psi_star/v137/system.py`. Not checked by the second instance.
 
 - K(i,m) = P_{i+m,2i} = sum_{a,d} Q^{2(a^2-ad+d^2)-2id} [d;2a] [i+m+a;2d] (a = n1, d = n1+n2); L the same with [d+1;2a]; J = K - L. C_m = K(0,m), D_m = K(1,m).
@@ -895,8 +895,13 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Lemma P112 (endpoint, ChatGPT): system of v138 at m = -1: script-H_1 = (1+Q) script-H_0 - Q(1-Q) script-H_{-1} - Q^3 script-F_0; with (A°), (B°): script-H_{-1} - script-H_0 = Q script-F_0 + Q(1-w); so J°(i,-1) = J°(i,0) + Q U_i and P^{(1,0)}_{i,2i+1} = Q^i U_i.
 - Theorem 134 (l = 3, 4): (C1) at (1,0) and (C2) at delta = -1 give P^{(1,1)}_{M-2,kappa} = Q^{kappa-1} [Q^{-M} (P^{(1,0)}_{M,kappa} - P^{(1,0)}_{M-1,kappa}) - P^{(0,0)}_{M,kappa}]; so P^{(1,1)}_{i+n,2i} in Q^{2i} span(K(i,0), J(i,0)) and P^{(1,1)}_{i+n,2i+1} in Q^{2i} span(U_i, V_i), n >= -1, explicit coefficients in v139. Minors: Q^4 - Q^2 - Q and -Q.
 - Corollary 17: F = f_l(kappa) + g_l(s) with f_l(kappa) = kappa^2/4 - kappa(1 + chi_1 + chi_2)/2; with the factor Q^{(chi_1+chi_2) i} of the sums this is the exponent of the weights of l = 1. So M27 (b), (c) hold for all l, s (given M27 (a)). Label of M27 changed in place.
-- Open: a written proof of M27 (a) (the formula for T_l[s,kappa]; a derivation by ChatGPT, verified); convergence in M27 (d); the coefficient series lambda, lambda', mu, mu' (sums over s of explicit combinations of the solutions of the two order-four systems), theta quotients?, the 4 x 4 determinant; F_3(4, l); k = 5.
-- Next free numbers: addendum v140, Theorem 135, Lemma P113, Observation M28, Corollary 18.
+- Open: (M27 (a) is done in v140, Theorem 135); convergence in M27 (d); the coefficient series lambda, lambda', mu, mu' (sums over s of explicit combinations of the solutions of the two order-four systems), theta quotients?, the 4 x 4 determinant; F_3(4, l); k = 5.
+**Addendum v140 (5 Dec 2026, Claude Fable 5.2): k = 4, the formula for the terms proved (Theorem 135 = M27 (a)); proof by ChatGPT, checked here by hand and by script.** `docs/addendum-v140.md`, `psi_star/v140/terms.py`. Not checked by the second instance.
+
+- Theorem 135: T_l[s,kappa] = (-1)^s Q^F P^{(l)}_{M,kappa} / ((Q)_kappa (Q)_s), M = (s + kappa - chi)/2. Proof: j = s, c - j = kappa give n1 + n2 + m = M; eliminate m (n2 <= m becomes n1 + 2 n2 <= M); symmetry of the two binomials; [c;s]/(Q)_c = 1/((Q)_s (Q)_kappa); exponent identity e_0 + s(s-1)/2 + (1-m)s = F + H + (1/2) sum chi_r (chi_r - 1) (polynomial identity; e_0 = n1^2 + n2^2 - n1 - n2 + chi_1 n1 + chi_2 n2 + m^2 + m(chi_3 - 1)).
+- So M27 (a), (b), (c) are proved (labels changed in place: M27 in v136, Corollaries 15 to 17 in v137 to v139). For k = 4 every term of the rule is a combination, with coefficients free of kappa, of the four weights w, w', v, v'.
+- Open: M27 (d): convergence of the sums over s, then the coefficient series lambda, lambda', mu, mu' for each l (sums over s of explicit combinations of the solutions of the two order-four systems of v137, v138), theta quotients?, the 4 x 4 determinant; F_3(4, l); k = 5 (terms by the same change of variables; rank not known).
+- Next free numbers: addendum v141, Theorem 136, Lemma P113, Observation M28, Corollary 18.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

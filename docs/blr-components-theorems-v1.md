@@ -1,8 +1,8 @@
 # The Maass forms of Bringmann, Lovejoy and Rolen: two q-series for every component, and the negative halves for k = 2 (v1)
 
-Consolidated from addenda v104–v122, v125, v128 and v131–v139 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110–v114 added the same evening, v115–v122, v125 and v128 on 4 Dec, v131 to v139 on 5 Dec). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106), two reviews by another model (v105, v107) and the notes by another model that contain the statements of v117 and v119, all passed on by Mario Klingemann, are credited where they enter.
+Consolidated from addenda v104–v122, v125, v128 and v131–v140 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110–v114 added the same evening, v115–v122, v125 and v128 on 4 Dec, v131 to v140 on 5 Dec). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106), two reviews by another model (v105, v107) and the notes by another model that contain the statements of v117 and v119, all passed on by Mario Klingemann, are credited where they enter.
 
-**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 to v112, v121, v122, v125, v128 and v137 to v139 (v113 to v120 it spot-checked on 4 Dec and v131 to v136 on 5 Dec, see the notes there). A third model (ChatGPT) read the proofs of Theorems 122, 123 and of Lemma P102, and then of Lemma P90, Theorem 120 and the lemmas of v16, v19 underneath; it found two constants rounded the wrong way and a missing case in the proof of Lemma P90 (ii), which are corrected in the text reproduced here (v123, v124); it then read v121 to v124 as a whole and found a gap in Step 3 of the proof of Theorem 124, which is repaired in the text reproduced here (v126), and then two slips in the tail of Step 5 as written out there (v127). On 5 Dec it read v131 to v135 as one chain in this document and reported no gap; it had taken part in that work (v131, v132, v134, v135), so this is a second reading by a participant, and it did not rerun the scripts. "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
+**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 to v112, v121, v122, v125, v128 and v137 to v140 (v113 to v120 it spot-checked on 4 Dec and v131 to v136 on 5 Dec, see the notes there). A third model (ChatGPT) read the proofs of Theorems 122, 123 and of Lemma P102, and then of Lemma P90, Theorem 120 and the lemmas of v16, v19 underneath; it found two constants rounded the wrong way and a missing case in the proof of Lemma P90 (ii), which are corrected in the text reproduced here (v123, v124); it then read v121 to v124 as a whole and found a gap in Step 3 of the proof of Theorem 124, which is repaired in the text reproduced here (v126), and then two slips in the tail of Step 5 as written out there (v127). On 5 Dec it read v131 to v135 as one chain in this document and reported no gap; it had taken part in that work (v131, v132, v134, v135), so this is a second reading by a participant, and it did not rerun the scripts. "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
 
 **What this document is.** One account of what was found between 1 and 3 Dec 2026 about the vector-valued Maass forms that K. Bringmann, J. Lovejoy and L. Rolen attach to their series F₁(k, ℓ; q) and F₃(k, ℓ; q) (*On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783; "the paper" below). §0 states the results once, in one notation, with the chain of dependencies, the one conjecture, and the step that is missing for its proof at k = 2. Parts 1–7 are the proofs, taken unchanged from the addenda and put in logical order; headings are demoted and prefixed with their source, e.g. "[v105 §1]". The main document of the repository is `docs/zfamily-theorems-v1.md`; this one continues its topic "the member y = q" (addenda v85–v103, not consolidated) and can be read without it, given the three facts listed in §0.1.
 
@@ -156,7 +156,7 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 - **Theorem 129 (proved; v134, joint work with another model).** Rogers' identities of modulus 14: (Q)∞ζ₁ = (Q⁴, Q¹⁰, Q¹⁴; Q¹⁴)∞, (Q)∞ζ₂ = (Q⁶, Q⁸, Q¹⁴; Q¹⁴)∞, (Q)∞ζ₃ = Q·(Q², Q¹², Q¹⁴; Q¹⁴)∞. One Bailey pair, Σ_{j≤n} η_j[2n; n−j] = (−Q; Q)_n with η_{2j} = (−1)ʲQ^{j(3j−1)}(1 + Q^{2j}), η_{2j+1} = 0, proved as Theorem 128 is; with G_c = Σ Q^{n²+cn}/((Q)_n(Q; Q²)_n): ζ₂ = G₀, ζ₃ = G₀ − G₁, ζ₁ = (1 + Q⁻¹)G₁ − Q⁻¹G₂ (the last by the equation of C in Theorem 126), and G₁, G₂ by Lemma P107. So all nine entries of 𝐙 are theta quotients, proved from the definitions.
 - **Lemma P108 (proved, given the q-Gauss sum, classical; v135).** For every integer a, with Π_r = (−r; Q)∞/(Q)∞ and Π_Q = (−Q; Q)∞/(Q)∞: Σ_i r^{i²}(−r; Q)_i/((Q)_{i−a}(Q)_{i+a}) = r^{a²}Π_r; Σ_i Q^{i(i+1)/2}(−Q; Q)_i/((Q)_{i−a}(Q)_{i+a+1}) = Q^{a(a+1)/2}Π_Q; and the sums with the weights of 𝔙 and 𝔙°, H_a = Σ_i r^{i²−2i}(1 − Q^{2i+1})(−r; Q)_i/((Q)_{i−a}(Q)_{i+a+1}) = r⁻¹(r^{(a−1)²} + r^{a²} + r^{(a+1)²} + r^{(a+2)²})Π_r and K_a = Σ_i Q^{i(i−3)/2}(1 − Qⁱ)(−Q; Q)_i/((Q)_{i−a}(Q)_{i+a}) = Q⁻¹(Q^{(a−1)(a−2)/2} + Q^{a(a−1)/2} + Q^{a(a+1)/2} + Q^{(a+1)(a+2)/2})Π_Q.
 - **Theorem 130 (proved, given Lemma P82 and the q-Gauss sum; v135, joint work with another model).** The eight pairings of Observation M26 (c): 𝔘[a] = Π_r·N(1,1), 𝔘[b] = Π_r·r·N(3,1), 𝔘°[a] = Π_Q·Q³·N(4,1), 𝔘°[b] = Π_Q·N(2,1), 𝔙[a] = Π_r·r³·N(4,4), 𝔙[b] = Π_r·N(2,4), 𝔙°[a] = Π_Q·N(1,4), 𝔙°[b] = Π_Q·Q⁻¹·N(3,4). The expansions of Lemma P82 turn each pairing into a sum over j of differences of the sums of Lemma P108.
-- **Observation M27 (verified; proved in part: (b), (c) are Corollary 17, given (a); v136, with another model).** k = 4. Let T_ℓ[s, κ] be the part of the rule for F₁(4, ℓ) with j = s and coefficient u_{−κ}; it is (−1)ˢQ^{F}P^{(ℓ)}_{M,κ}/((Q)_κ(Q)_s), M = (s + κ − χ)/2, with a finite double sum P of two q-binomials. For each parity of κ the rows T_ℓ[s, ·], over all ℓ and s, span a space of dimension 2 (exact at two rational Q for s ≤ 20, κ ≤ 25). Basis for ℓ = 1: w_i = Q^{i²−i}P_{i,2i}/(Q)_{2i}, w′_i = Q^{i²−i+1}P_{i+1,2i}/((Q)_{2i}(Q)₂) for κ = 2i; v_i = −Q^{i²}P_{i+1,2i+1}/((Q)_{2i+1}(Q)₁), v′_i = −Q^{i²+2}P_{i+2,2i+1}/((Q)_{2i+1}(Q)₃) for κ = 2i + 1. So the collapse for k = 4 has the form of Theorem 125 term by term, with four kernel weights that are the weight of k = 2 times polynomials in 1/Q; these are not hypergeometric terms. Part (a) is a derivation, verified; the convergence in (d) is open; the coefficient series are not identified.
+- **Observation M27 (proved in part: (a) is Theorem 135, (b), (c) are Corollary 17; (d) needs the convergence of the sums over s; v136, with another model).** k = 4. Let T_ℓ[s, κ] be the part of the rule for F₁(4, ℓ) with j = s and coefficient u_{−κ}; it is (−1)ˢQ^{F}P^{(ℓ)}_{M,κ}/((Q)_κ(Q)_s), M = (s + κ − χ)/2, with a finite double sum P of two q-binomials. For each parity of κ the rows T_ℓ[s, ·], over all ℓ and s, span a space of dimension 2 (exact at two rational Q for s ≤ 20, κ ≤ 25). Basis for ℓ = 1: w_i = Q^{i²−i}P_{i,2i}/(Q)_{2i}, w′_i = Q^{i²−i+1}P_{i+1,2i}/((Q)_{2i}(Q)₂) for κ = 2i; v_i = −Q^{i²}P_{i+1,2i+1}/((Q)_{2i+1}(Q)₁), v′_i = −Q^{i²+2}P_{i+2,2i+1}/((Q)_{2i+1}(Q)₃) for κ = 2i + 1. So the collapse for k = 4 has the form of Theorem 125 term by term, with four kernel weights that are the weight of k = 2 times polynomials in 1/Q; these are not hypergeometric terms. The convergence in (d) is open; the coefficient series are not identified.
 - **Lemma P109 (proved; v137).** With w = 1/z, R_n = Σ_a Q^{2a²}wᵃ[n; 2a], S_n = −Σ_a Q^{2a²−2a+1}wᵃ[n; 2a−1], F_m = wᵐΣ_d Q^{(2m+1)d}R_d/(Qw; Q)_{2d}, H_m = wᵐΣ_d Q^{(2m+2)d}S_d/(Qw; Q)_{2d}: (a) Σ_{i≥−m} zⁱK(i, m) = F_m/(1 − z) for K(i, m) = P_{i+m,2i}, and the same with J = K − L and H_m, where L has [d+1; 2a] in place of [d; 2a]; (b) R_{d+1} = (1 + Q)R_d − Q(1 − Q^{2d−1}w)R_{d−1}; (c) F_{m+2} = (1 + Q)F_{m+1} − Q(1 − Q^{2m+1})F_m − Q^{2m+2}H_m + Qwᵐ(1 − w)(1 − w/Q) and H_{m+2} = (1 + Q)H_{m+1} − Q(1 − Q^{2m+2})H_m − Q^{2m+4}F_{m+1}; (d) F₁ = F₀ − H₀ − (1 − w) and H₁ = (1 + Q)H₀ − Q²F₀, each by a telescoping certificate.
 - **Theorem 131 (proved, given Lemma P109; v137, with another model).** For all i, m ≥ 0 the four relations of Lemma P109 (c), (d) hold for K(i, m), J(i, m) in place of F_m, H_m without the inhomogeneous terms. Hence K(i, m) = C_m·K(i, 0) + (D_m − C_m)·(K(i, 1) − K(i, 0)) with C_m = K(0, m), D_m = K(1, m): the array has rank exactly 2. K(i, m)(Q) = K(m, i)(1/Q). K(i, 2) = (1 + Q + Q²)K(i, 1) − Q·K(i, 0).
 - **Corollary 15 (proved, given Theorem 131 and Observation M27 (a); v137).** T₁[2m, 2i] = A_m·w_i + B_m·w′_i with A_m = Q^{m²}(2C_m − D_m)/(Q)_{2m}, B_m = Q^{m²−1}(Q)₂(D_m − C_m)/(Q)_{2m}.
@@ -168,6 +168,7 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 - **Theorem 133 (proved, given Theorems 131, 132 and Lemma P112; v139, with another model).** ℓ = 2: P^{(1,0)}_{i+m,2i} = Q^{i−m−2}(J(i, m) − J(i, m+1)) and P^{(1,0)}_{i+m,2i+1} = Q^{i−m−1}(J°(i, m−1) − J°(i, m)), termwise; so P^{(1,0)}_{i+m,2i} ∈ Qⁱ·span(K(i, 0), J(i, 0)) and P^{(1,0)}_{i+m,2i+1} ∈ Qⁱ·span(U_i, V_i) with explicit coefficients, P^{(1,0)}_{i,2i+1} = QⁱU_i, rank exactly 2 in both parities.
 - **Theorem 134 (proved, given Theorem 133 and Lemma P110; v139).** ℓ = 3, 4: P^{(1,1)}_{M−2,κ} = Q^{κ−1}[Q^{−M}(P^{(1,0)}_{M,κ} − P^{(1,0)}_{M−1,κ}) − P^{(0,0)}_{M,κ}]; so the arrays of P^{(1,1)} lie in Q^{2i} times the spaces of ℓ = 1, with rank exactly 2.
 - **Corollary 17 (proved, given Theorems 131 to 134 and Observation M27 (a); v139).** Parts (b), (c) of Observation M27: for every ℓ and s, T_ℓ[s, 2i] = A_{ℓ,s}w_i + B_{ℓ,s}w′_i and T_ℓ[s, 2i+1] = A°_{ℓ,s}v_i + B°_{ℓ,s}v′_i with coefficients free of i.
+- **Theorem 135 (proved; v140, proof by another model).** Part (a) of Observation M27: T_ℓ[s, κ] = (−1)ˢQ^F·P^{(ℓ)}_{M,κ}/((Q)_κ(Q)_s), M = (s + κ − χ)/2, from the rule by eliminating m and the identity e₀ + s(s−1)/2 + (1 − m)s = F + H + ½Σχ_r(χ_r − 1). With Corollaries 15 to 17: parts (a) to (c) of Observation M27.
 - **Interpretation.** For general k the inner sums of the rule are fermionic forms of finitized characters of the unitary minimal model M(k, k+1) (from memory); for k = 3 this is the free fermion of the Ising model, which is the source of the finite products.
 
 ### 0.3 The chain of dependencies
@@ -220,7 +221,8 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 | Lemma P112 | Lemma P111 | — |
 | Theorem 133 (ℓ = 2) | Theorems 131, 132, Lemma P112 | Pascal's rule |
 | Theorem 134 (ℓ = 3, 4) | Theorem 133, Lemma P110 | — |
-| Corollary 17 (M27 (b), (c)) | Theorems 131 to 134, Observation M27 (a) | — |
+| Corollary 17 (M27 (b), (c)) | Theorems 131 to 134, Theorem 135 (M27 (a)) | — |
+| Theorem 135 (M27 (a), the terms for k = 4) | the rule of v101 | — |
 | Lemma P104 | the definitions of 𝒯₁, 𝒯₂, φ_α, ψ_m | Pascal's rule for Gaussian binomial coefficients |
 | Corollary 14 | Theorem 124, Lemmas P101, P102 | the Lemma of v28 §1 |
 | k = 1 of the conjecture | (F2) | the chain of v96 §4 |
@@ -253,7 +255,7 @@ The paper has F₁ and F₃ (and F₂, F₄ for a second family, not treated her
 
 ### 0.7 Numerical checks
 
-Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`), `psi_star/v110` (`family.py`: Theorems 120, 121, Observation M18; `factor.py`: the correction for k = 2 in closed form), `psi_star/v111` (`special.py`: Lemmas P92, P93; `series.py`: Observation M19; `average.py`: Observation M20), `psi_star/v113` (`qside.py`: Lemma P94, Observation M21), `psi_star/v114` (`second.py`: Lemma P95), `psi_star/v115` (`forms.py`: Lemma P96; `cusps.py`, `splus.py`: Observation M22; `coeffs.py`, `hecke.py`: the growth of the coefficients and the fit), `psi_star/v116` (`blocks.py`: Lemma P97, Observation M23 (a); `sums.py`: Observation M23 (b), (c) and the heptagonal point), `psi_star/v117` (`family.py`: Lemma P98), `psi_star/v118` (`theorem.py`: Lemma P99, Theorem 122, Corollary 12), `psi_star/v119` (`companion.py`: Lemma P100; `growth.py`: Observation M24), `psi_star/v120` (`growing.py`: Theorem 123, Corollary 13), `psi_star/v121` (`ray.py`: Theorem 124, Lemma P102, the inequalities (I), (I′), Observation M25; `spiral.py`: the sum in the other order), `psi_star/v122` (`prove_v121_inequalities.py`: the certificate of Lemma P103, by another model; `check_certificate.py`: its check), `psi_star/v125` (`collapse3.py`: Theorem 125, the matrix, Observation M26 (a) to (c), the middle components, to Q¹⁰⁰; `rank.py`: Observation M26 (d)), `psi_star/v128` (`closed_forms.py`: Lemma P104 and the steps of its proof, exactly), `psi_star/v131` (`casoratian.py`: the equations and the determinant of Theorem 126, exactly), `psi_star/v132` (`bailey.py`: the Bailey pairs to n = 40, the lemma, the theta sums), `psi_star/v133` (`i3.py`: the six-term identity to n = 2000), `psi_star/v134` (`rogers14.py`: the pair, the lemma and the theta sums for the third column), `psi_star/v135` (`pairings.py`: the six sums and the eight pairings), `psi_star/v136` (`rank4.py`: the ranks and weights for k = 4), `psi_star/v137` (`system.py`: the system of Theorem 131 on the finite sums, the two certificates, rank two, Lemma P110; exact, nothing truncated), `psi_star/v138` (`odd.py`: the same for Theorem 132, with the certificate with two parameters), `psi_star/v139` (`all_l.py`: Theorems 133, 134 and Corollary 17 at the level of the sums). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
+Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`), `psi_star/v110` (`family.py`: Theorems 120, 121, Observation M18; `factor.py`: the correction for k = 2 in closed form), `psi_star/v111` (`special.py`: Lemmas P92, P93; `series.py`: Observation M19; `average.py`: Observation M20), `psi_star/v113` (`qside.py`: Lemma P94, Observation M21), `psi_star/v114` (`second.py`: Lemma P95), `psi_star/v115` (`forms.py`: Lemma P96; `cusps.py`, `splus.py`: Observation M22; `coeffs.py`, `hecke.py`: the growth of the coefficients and the fit), `psi_star/v116` (`blocks.py`: Lemma P97, Observation M23 (a); `sums.py`: Observation M23 (b), (c) and the heptagonal point), `psi_star/v117` (`family.py`: Lemma P98), `psi_star/v118` (`theorem.py`: Lemma P99, Theorem 122, Corollary 12), `psi_star/v119` (`companion.py`: Lemma P100; `growth.py`: Observation M24), `psi_star/v120` (`growing.py`: Theorem 123, Corollary 13), `psi_star/v121` (`ray.py`: Theorem 124, Lemma P102, the inequalities (I), (I′), Observation M25; `spiral.py`: the sum in the other order), `psi_star/v122` (`prove_v121_inequalities.py`: the certificate of Lemma P103, by another model; `check_certificate.py`: its check), `psi_star/v125` (`collapse3.py`: Theorem 125, the matrix, Observation M26 (a) to (c), the middle components, to Q¹⁰⁰; `rank.py`: Observation M26 (d)), `psi_star/v128` (`closed_forms.py`: Lemma P104 and the steps of its proof, exactly), `psi_star/v131` (`casoratian.py`: the equations and the determinant of Theorem 126, exactly), `psi_star/v132` (`bailey.py`: the Bailey pairs to n = 40, the lemma, the theta sums), `psi_star/v133` (`i3.py`: the six-term identity to n = 2000), `psi_star/v134` (`rogers14.py`: the pair, the lemma and the theta sums for the third column), `psi_star/v135` (`pairings.py`: the six sums and the eight pairings), `psi_star/v136` (`rank4.py`: the ranks and weights for k = 4), `psi_star/v137` (`system.py`: the system of Theorem 131 on the finite sums, the two certificates, rank two, Lemma P110; exact, nothing truncated), `psi_star/v138` (`odd.py`: the same for Theorem 132, with the certificate with two parameters), `psi_star/v139` (`all_l.py`: Theorems 133, 134 and Corollary 17 at the level of the sums), `psi_star/v140` (`terms.py`: Theorem 135). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
 
 ### 0.8 Concordance
 
@@ -293,6 +295,7 @@ Each addendum has its table and its scripts with complete run logs: `psi_star/v1
 | Lemmas P109, P110, Theorem 131, Corollary 15; rank two for k = 4, ℓ = 1, even κ and s | v137 §1–§4 | Part 8 |
 | Lemma P111, Theorem 132, Corollary 16; the same for odd κ and s | v138 §1–§3 | Part 8 |
 | Lemma P112, Theorems 133, 134, Corollary 17; ℓ = 2, 3, 4 and all ℓ jointly | v139 §1–§3 | Part 8 |
+| Theorem 135; the terms T_ℓ[s, κ] for k = 4 | v140 §1–§2 | Part 8 |
 | Lemma P104; closed forms for φ_α, ψ_m | v128 §1–§2 | Part 2 |
 
 In the addenda, T_{2,ℓ} = −𝒩⁻_{(5,β)} and T^{(3)}_{2,ℓ} = +𝒩⁻_{(1,β)}, R_{k,ℓ} = rule(F₁(k, ℓ)), R^{(3)}_{k,ℓ} = rule(F₃(k, ℓ)), and N_a^± are the cone sums with the fractional powers q^{Q(a)}, Q^{−Q(a)}. The later remarks at the top of v104–v106 record how the labels changed when v106 and v107 were written; the labels in §0.2 are the current ones.
@@ -1874,7 +1877,7 @@ Remark. What "proved" means here: the argument is complete given that `mpmath.iv
 
 ---
 
-## Part 8. k = 3: the collapse, the matrix and the homogeneous parts (Theorems 125 to 134, Lemmas P107 to P112, Corollaries 15 to 17, Observations M26, M27)
+## Part 8. k = 3: the collapse, the matrix and the homogeneous parts (Theorems 125 to 135, Lemmas P107 to P112, Corollaries 15 to 17, Observations M26, M27)
 
 Theorem 125 and the equivalence with (★₃) are proved, and so is det 𝐙 = −1 (Theorem 126, from a proof by another model; it is part (a) of Observation M26). The theta formulas of Observation M26 (b) for Z_ℓ are Theorem 127 (v132, joint work with another model) with the Bailey pair of Theorem 128 (v133); those for ζ_ℓ are Theorem 129 (v134, joint work with another model). Part (c), the pairings, is Theorem 130 (v135, joint work with another model; given Lemma P82 and the q-Gauss sum). Part (d) of Observation M26 is numerical; for k = 4 it is sharpened by Observation M27 (v136, numerical, with another model): the collapse holds term by term with four explicit weights. [v125 §4] says what this means for k = 2.
 
@@ -2389,9 +2392,9 @@ c₁ = 2n₁ + χ₁, c₂ = 2(n₁+n₂) + χ₁ + χ₂, c = 2(n₁+n₂+m) + 
 
 ### [v136 §1] The statement
 
-**Observation M27 (verified; proved in part: (b) and (c) are Corollary 17 of v139, given (a), from Theorems 131 to 134 of v137 to v139; with another model).** Let k = 4.
+**Observation M27 (proved in part: (a) is Theorem 135 of v140; (b) and (c) are Corollary 17 of v139; (d) needs the convergence of the sums over s; with another model).** Let k = 4.
 
-- (a) *The terms (a derivation by ChatGPT; verified exactly for ℓ = 1, …, 4, s ≤ 8, κ ≤ 12 at Q = 1/7).* T_ℓ[s, κ] = (−1)ˢ·Q^{F}·P^{(ℓ)}_{M,κ}/((Q)_κ(Q)_s) with M = (s + κ − χ)/2,
+- (a) *The terms (proved in v140, Theorem 135; first a derivation by ChatGPT, verified exactly for ℓ = 1, …, 4, s ≤ 8, κ ≤ 12 at Q = 1/7).* T_ℓ[s, κ] = (−1)ˢ·Q^{F}·P^{(ℓ)}_{M,κ}/((Q)_κ(Q)_s) with M = (s + κ − χ)/2,
 
     F = M² + M(χ₁ + χ₂ + 2χ₃ − κ) + χ + χ₁χ₂ + χ₁χ₃ + χ₂χ₃ − κχ + κ(κ−1)/2,
     P^{(ℓ)}_{M,κ} = Σ_{0≤n₁≤n₂, n₁+2n₂≤M} Q^{H}·[n₁+n₂+χ₁; n₂−n₁]·[M+n₁+χ₁+χ₂; M−n₁−2n₂],
@@ -2520,7 +2523,7 @@ The term with index d of F_m or H_m has order at least 3d/2 − m − 1 in z, so
 - (d) *Reflection.* K(i, m)(Q) = K(m, i)(1/Q) for all i, m ≥ 0. With (c): K(i, m) = u_i(Q)·u_m(1/Q) + v_i(Q)·v_m(1/Q).
 - (e) *The first case.* K(i, 2) = (1 + Q + Q²)·K(i, 1) − Q·K(i, 0).
 
-**Corollary 15 (proved, given Theorem 131 and Observation M27 of v136, part (a)).** For k = 4, ℓ = 1 and all i, m ≥ 0, with w_i, w′_i the weights of v136 §0 item 2 (not the variable w of this addendum):
+**Corollary 15 (proved, given Theorem 131 and Theorem 135 of v140, which is part (a) of Observation M27 of v136).** For k = 4, ℓ = 1 and all i, m ≥ 0, with w_i, w′_i the weights of v136 §0 item 2 (not the variable w of this addendum):
 
     T₁[2m, 2i] = A_m·w_i + B_m·w′_i,   A_m = Q^{m²}(2C_m − D_m)/(Q)_{2m},   B_m = Q^{m²−1}(Q)₂(D_m − C_m)/(Q)_{2m}.
 
@@ -2632,7 +2635,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2, of v136 and of v137: [n;
 - (c) *Rank two.* U₀ = 1, V₀ = 1 + Q, U₁ = 1 + Q⁻¹, V₁ = Q + 3 + Q⁻¹, with determinant 1; so the array (K°(i, m))_{i,m≥0} has rank exactly 2, and A_m = V₁·K°(0, m) − V₀·K°(1, m), B_m = K°(1, m) − U₁·K°(0, m).
 - (d) *Reflection.* K°(i, m)(Q) = K°(m, i)(1/Q) for all i, m ≥ 0.
 
-**Corollary 16 (proved, given Theorem 132 and Observation M27 of v136, part (a)).** For k = 4, ℓ = 1 and all i, m ≥ 0, with v_i, v′_i the weights of v136 §0 item 2:
+**Corollary 16 (proved, given Theorem 132 and Theorem 135 of v140, which is part (a) of Observation M27 of v136).** For k = 4, ℓ = 1 and all i, m ≥ 0, with v_i, v′_i the weights of v136 §0 item 2:
 
     T₁[2m+1, 2i+1] = A°_m·v_i + B°_m·v′_i,   A°_m = Q^{m²+m}(Q)₁·A_m/(Q)_{2m+1},   B°_m = Q^{m²+m−2}(Q)₃·B_m/(Q)_{2m+1}.
 
@@ -2710,7 +2713,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2, of v136, v137 and v138: 
 
 - (c) Both arrays have rank exactly 2; the minors at i, n ∈ {0, 1} are Q⁴ − Q² − Q (even κ) and −Q (odd κ).
 
-**Corollary 17 (proved, given Theorems 131 to 134 and Observation M27 of v136, part (a)).** Let k = 4. For every ℓ and s there are rational functions of Q, free of i, with
+**Corollary 17 (proved, given Theorems 131 to 134 and Theorem 135 of v140, which is part (a) of Observation M27 of v136).** Let k = 4. For every ℓ and s there are rational functions of Q, free of i, with
 
     T_ℓ[s, 2i] = A_{ℓ,s}·w_i + B_{ℓ,s}·w′_i,   T_ℓ[s, 2i+1] = A°_{ℓ,s}·v_i + B°_{ℓ,s}·v′_i   for all i ≥ 0,
 
@@ -2739,5 +2742,42 @@ Put d → d + 1 (E becomes E − 2a + 4d + 2): the exponent is E + a + (1 − 2i
 **(c).** Rank at most 2 by (b); the minors by the script (group 3). ∎
 
 **Corollary 17.** By M27 (a), T_ℓ[s, κ] = (−1)ˢQ^F·P^{(χ₁,χ₂)}_{M,κ}/((Q)_κ(Q)_s) with M = (s + κ − χ)/2. In F, M² − Mκ = ((s − χ)² − κ²)/4 has no product of s and κ, and the other terms are linear in s and in κ; so F = f_ℓ(κ) + g_ℓ(s) with f_ℓ(κ) = κ²/4 − κ(1 + χ₁ + χ₂)/2. By Theorems 131 to 134, as a function of i the sum P^{(χ₁,χ₂)}_{M,κ} is Q^{(χ₁+χ₂)i} times a combination, with coefficients free of i, of K(i, 0), K(i, 1) for κ = 2i and of U_i, V_i for κ = 2i + 1. For κ = 2i: f_ℓ(2i) + (χ₁ + χ₂)i = i² − i, the exponent in w_i, w′_i. For κ = 2i + 1: f_ℓ(2i+1) + (χ₁ + χ₂)i = i² plus a constant, the exponent in v_i, v′_i. The ranges fit: for ℓ = 2 the sums are P^{(1,0)}_{i+m,κ} with m ≥ 0; for ℓ = 3, 4 they are P^{(1,1)}_{i+n,κ} with n ≥ −1 (n = −1 occurs for s = 0 with ℓ = 3 and even κ, for s = 1 with ℓ = 4 and even κ, and for s = 0 with ℓ = 4 and odd κ). ∎
+
+*From `docs/addendum-v140.md`, notation; text unchanged.*
+
+Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v136: for k = 4 and 1 ≤ ℓ ≤ 4, χ_i = [ℓ > i], χ = χ₁ + χ₂ + χ₃; the rule R_{4,ℓ} is the sum over 0 ≤ n₁ ≤ n₂ ≤ m and 0 ≤ j ≤ c of
+
+    Q^{e₀}·[n₂−n₁+c₁; c₁]·[m−n₂+c₂; c₂]/(Q)_c · (−1)ʲ[c; j]·Q^{j(j−1)/2+(1−m)j}·u_{j−c},
+
+c₁ = 2n₁ + χ₁, c₂ = 2(n₁+n₂) + χ₁ + χ₂, c = 2(n₁+n₂+m) + χ, e₀ = −Σ(n_i² + n_i) − (n₂−n₁)c₁ − (m−n₂)c₂ + mc (n₃ = m); T_ℓ[s, κ] is the sum of all terms with j = s and c − j = κ. F, H and P^{(ℓ)}_{M,κ} as in Observation M27 (a).
+
+*From `docs/addendum-v140.md`, §1–§2; text unchanged.*
+
+### [v140 §1] The statement
+
+**Theorem 135 (proved; the proof is by another model).** Let k = 4, 1 ≤ ℓ ≤ 4, s, κ ≥ 0. If s + κ − χ is odd or negative, T_ℓ[s, κ] = 0. Otherwise, with M = (s + κ − χ)/2,
+
+    T_ℓ[s, κ] = (−1)ˢ·Q^{F}·P^{(ℓ)}_{M,κ}/((Q)_κ(Q)_s),
+
+    F = M² + M(χ₁ + χ₂ + 2χ₃ − κ) + χ + χ₁χ₂ + χ₁χ₃ + χ₂χ₃ − κχ + κ(κ−1)/2,
+    P^{(ℓ)}_{M,κ} = Σ_{0≤n₁≤n₂, n₁+2n₂≤M} Q^{H}·[n₁+n₂+χ₁; n₂−n₁]·[M+n₁+χ₁+χ₂; M−n₁−2n₂],
+    H = 2n₁² + 2n₁n₂ + 2n₂² + (2χ₁ + χ₂ − κ)n₁ + (χ₁ + 2χ₂ − κ)n₂.
+
+### [v140 §2] Proof
+
+**The terms.** j = s and c − j = κ give c = s + κ, so 2(n₁ + n₂ + m) = s + κ − χ: there are no terms unless this is even and non-negative, and then n₁ + n₂ + m = M. Eliminate m = M − n₁ − n₂; the condition n₂ ≤ m becomes n₁ + 2n₂ ≤ M, so the terms are indexed by 0 ≤ n₁ ≤ n₂ with n₁ + 2n₂ ≤ M. The condition j ≤ c is κ ≥ 0.
+
+**The binomials.** By the symmetry [n; k] = [n; n−k]: [n₂−n₁+c₁; c₁] = [n₁+n₂+χ₁; n₂−n₁], and m − n₂ + c₂ = M + n₁ + χ₁ + χ₂ with m − n₂ = M − n₁ − 2n₂, so [m−n₂+c₂; c₂] = [M+n₁+χ₁+χ₂; M−n₁−2n₂]. Further [c; s]/(Q)_c = 1/((Q)_s(Q)_κ), the sign is (−1)ˢ, and u_{j−c} = u_{−κ}.
+
+**The exponent.** It is e₀ + s(s−1)/2 + (1−m)s, and the claim is
+
+    e₀ + s(s−1)/2 + (1 − m)s = F + H + ½·Σ_r χ_r(χ_r − 1)   (m = M − n₁ − n₂, s = 2M + χ − κ),
+
+an identity of polynomials in n₁, n₂, M, κ, χ₁, χ₂, χ₃; the last sum vanishes for χ_r ∈ {0, 1}. Write a = n₁, b = n₂.
+
+- −(b − a)c₁ − (m − b)c₂ = 2a² + 2b² + χ₁a + χ₂b − 2m(a + b) − m(χ₁ + χ₂) (the terms ∓2ab and ∓χ₁b cancel). With −Σ(n_i² + n_i) and mc = m(2M + χ), and 2M − 2(a + b) = 2m: e₀ = a² + b² − a − b + χ₁a + χ₂b + m² + m(χ₃ − 1).
+- Add s(s−1)/2 + (1 − m)s: the exponent is a² + b² − a − b + χ₁a + χ₂b + m² − m(1 − χ₃ + s) + s(s+1)/2.
+- Insert m = M − a − b: the quadratic part in a, b is 2a² + 2ab + 2b²; the coefficient of a is χ₁ − χ₃ − 2M + s = 2χ₁ + χ₂ − κ, that of b is χ₂ − χ₃ − 2M + s = χ₁ + 2χ₂ − κ. This is H.
+- What remains is M² − M(1 − χ₃ + s) + s(s+1)/2. With s = 2M + t, t = χ − κ: it is M² + M(χ₃ + χ − κ) + (t² + t)/2, and (t² + t)/2 = (χ² + χ)/2 − κχ + κ(κ−1)/2. Since χ² = Σχ_r² + 2(χ₁χ₂ + χ₁χ₃ + χ₂χ₃), (χ² + χ)/2 = χ + χ₁χ₂ + χ₁χ₃ + χ₂χ₃ + ½Σχ_r(χ_r − 1). This is F plus the last sum. ∎
 
 ---
