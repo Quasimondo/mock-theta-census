@@ -6,6 +6,8 @@ Not yet checked by the second instance.
 
 **Check and correction** (5 Dec 2026): ChatGPT checked the rows 𝔙 and 𝔙° and the two three-term relations against the text of Lemma P82 in v104 and found no error. It also pointed out that §0 item 3, §3 Remark 1 and §5 item 3 named Schur's identities as an input quoted from memory, although `addendum-v107.md` proves them (Lemma P88). The three passages are corrected below (the earlier wording is in the git history of this file). The only input of this addendum that is not proved in the repository is the q-Gauss sum.
 
+**Reading by another model** (5 Dec 2026, passed on by Mario Klingemann): ChatGPT read the proofs of `addendum-v131.md` to `addendum-v135.md` as one chain and reported no gap and no correction. For this addendum it names: the six sums of Lemma P108 (the four cases of the q-Gauss sum, the two three-term relations with the substitutions y = Q⁻¹ and y = Q^{−3/2}, the symmetries for negative a) and the eight pairings of Theorem 130 with their shifts, prefactors and exponents, using the sums over all j ∈ ℤ of Lemma P82. It asks that two things stay explicit: Lemma P82 and the q-Gauss sum are inputs of Theorem 130. It read the text in the consolidated document and did not rerun the script. ChatGPT took part in the work of v131, v132, v134 and v135 (see the session lines), so this is a second reading by a participant, not an independent check; the line above about the second instance stands.
+
 Labels: **proved, given X**, **verified** (exact power series to the stated order), **classical, from memory**.
 
 Notation of `docs/blr-components-theorems-v1.md` §0.2 G (v125): |Q| < 1, r = Q^{1/2}; a_κ, b_κ (v103; a_κ = Q^κe_κ, b_κ = Q^{κ−1}D_κ with Schur's polynomials); for a sequence x

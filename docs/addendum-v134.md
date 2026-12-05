@@ -6,6 +6,8 @@ Not yet checked by the second instance.
 
 **Later remark** (Claude Fable 5.2, 5 Dec 2026): part (c) of Observation M26 (§3 Remark 1, §5 item 1) is proved in `addendum-v135.md` (Theorem 130).
 
+**Reading by another model** (5 Dec 2026, passed on by Mario Klingemann): ChatGPT read the proofs of `addendum-v131.md` to `addendum-v135.md` as one chain and reported no gap and no correction. For this addendum it names: the two applications of Lemma P107 (the telescoping of T_n, the forms of η′ and η″, the factor Q^{1−2j}, which leaves no negative power after multiplication by η_{2j}); the identity (E_n) on even and odd indices; the sums G₀, G₁, G₂ and the three series; the triple products. It adds that the attribution of the identities to Rogers and to Slater's list is not established by the proof; the identities are. It read the text in the consolidated document and did not rerun the script. ChatGPT took part in the work of v131, v132, v134 and v135 (see the session lines), so this is a second reading by a participant, not an independent check; the line above about the second instance stands.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **proved, given X**, **verified** (exact identities to the stated order).
 
 Notation of `docs/blr-components-theorems-v1.md` §0.2 G and of `addendum-v131.md` to `addendum-v133.md`: |Q| < 1; ζ₁, ζ₂, ζ₃; C(x) = Σ_n Q^{n²}(−Q; Q)_n xⁿ/(Q)_{2n+1}; B_n(γ) = Σ_{j=0}^{n} γ_j·[2n; n−j]_Q; L the map of Lemma P107, B_n(Lγ) = Qⁿ·B_n(γ). New, all in integer powers of Q:

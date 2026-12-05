@@ -8,6 +8,8 @@ Not yet checked by the second instance.
 
 **Later remark 2** (Claude Fable 5.2, 5 Dec 2026): the identities of Rogers for the third column (§0 item 4, §3 Remark 2) are proved in `addendum-v134.md` (Theorem 129), and the pair I(3) in `addendum-v133.md`. So the theta identity of §3 Remark 3 holds without proviso.
 
+**Reading by another model** (5 Dec 2026, passed on by Mario Klingemann): ChatGPT read the proofs of `addendum-v131.md` to `addendum-v135.md` as one chain and reported no gap and no correction. For this addendum it names: the coefficient recurrences and the equations (e1) to (e3) with their signs and shifts; the matrix after the row operation; D(Qx) = D(x) by the column exchange and the cyclic permutation of rows; D(0) = (Q − 1)·C(0) = −1; the argument for formal series. It read the text in the consolidated document and did not rerun the script. ChatGPT took part in the work of v131, v132, v134 and v135 (see the session lines), so this is a second reading by a participant, not an independent check; the line above about the second instance stands.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (exact power series to the stated order), **classical, from memory**.
 
 Notation of `docs/blr-components-theorems-v1.md` §0.2 G (v125): |Q| < 1, r = Q^{1/2}; Z₁, Z₂, Z₃ and ζ₁, ζ₂, ζ₃; Z_ℓ = Z_{ℓ,e} + r·Z_{ℓ,o} with Z_{ℓ,e}, Z_{ℓ,o} power series in Q; 𝐙 = (Z_{ℓ,e}, Z_{ℓ,o}, ζ_ℓ)_{ℓ=1,2,3}. New:
