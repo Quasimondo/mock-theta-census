@@ -811,7 +811,18 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - M26 of v125 is now labelled proved in part; (b), (c), (d) verified only. The zeta part of (b) = Rogers mod 14 (Slater 59-61, from memory, not looked up).
 - ChatGPT's first route (theta determinant at nomes r^112 and r^28, given (b)) is recorded in v131 §3 Remark 3; it did not close and is not needed.
 - Open: (b), (c); (star_3); a Casoratian for k = 4, 5 (kernels not known in closed form).
-- Next free numbers: addendum v132, Theorem 127, Lemma P107, Observation M27, Corollary 15.
+
+**Addendum v132 (5 Dec 2026, Claude Fable 5.2): the theta formulas for Z_1, Z_2, Z_3 of k = 3 (Lemma P107, Theorem 127), joint work with ChatGPT.** `docs/addendum-v132.md`, `psi_star/v132/bailey.py`. Not checked by the second instance.
+
+- s_m = (-1)^floor(m/2); beta_n = (-r;Q)_n/(Q)_{2n}; S_c = sum Q^{n^2+cn} beta_n; B_n(alpha) = sum_{j<=n} alpha_j [2n; n-j]. A, B, C = (Q)_inf Z_1, Z_2, Z_3 = sum s_n r^{n(7n-1)/2}, r sum s_n r^{n(7n-5)/2}, r sum s_n r^{n(7n+3)/2}.
+- Lemma P107: T_n = sum_{k<=n} Q^{-k^2} alpha_k, alpha'_n = Q^{n^2+n} T_n - Q^{n^2-n} T_{n-1}, alpha'_0 = alpha_0; then B_n(alpha') = Q^n B_n(alpha). Proof: c_{j+1} - c_j = Q^n (Q^{j+1} c_{j+1} - Q^{-j} c_j) for c_j = [2n; n-j], summation by parts with b_j = -Q^{j^2+j} T_j.
+- Input (literature, not read; verified n <= 40): I(3), B_n(alpha) = (-r;Q)_n with alpha_{2j} = (-1)^j (r^{6j^2+j} + r^{6j^2-j}), alpha_{2j+1} = (-1)^{j+1} (r^{6j^2+7j+2} - r^{6j^2+5j+1}).
+- Chain: T_n = s_n r^{-n(n+1)/2}, alpha'_n = s_n r^{3n(n+1)/2} - s_{n-1} r^{3n(n-1)/2} (= I(4)); T'_n = -sum_{k=n-2}^{n} s_{k-1} r^{-k(k+3)/2}, alpha''_n = u_{n-2} - u_{n-1}, u_m = s_m (r^a - r^c) - s_{m+1} r^b, a, b, c = (3m^2+7m+4)/2, (3m^2+9m+8)/2, (3m^2+11m+10)/2.
+- (Q)_inf S_0 = A, (Q)_inf S_1 = C/r, (Q)_inf S_2 = A - B + C; Z_2 = Z_1 + Z_3 - S_2 (equation of v131 at x = 1/Q). Hence the three formulas; each Z_l is a sum of two triple products of nome r^28.
+- M26 (b): Z-part = Theorem 127 (given I(3)), zeta-part = Rogers mod 14 (from memory). M26 (c), (d) still verified only. Label of M26 in v125 updated.
+- Not pursued: a pair relative to Q for Z_2; the inversion formula as a bibasic sum; single products (quintuple product).
+- Open: I(3) proved here or its source read; a source for Lemma P107; M26 (c); (star_3).
+- Next free numbers: addendum v133, Theorem 128, Lemma P108, Observation M27, Corollary 15.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

@@ -4,6 +4,8 @@ Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann
 
 Not yet checked by the second instance.
 
+**Later remark** (Claude Fable 5.2, 5 Dec 2026): the theta formulas for Z₁, Z₂, Z₃ that §0 item 4, §3 Remarks 2, 3 and §5 item 1 call verified only are proved in `addendum-v132.md` (Theorem 127, from one Bailey pair of Slater's list). So the theta identity of §3 Remark 3 now holds up to that pair and the identities of Rogers.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (exact power series to the stated order), **classical, from memory**.
 
 Notation of `docs/blr-components-theorems-v1.md` §0.2 G (v125): |Q| < 1, r = Q^{1/2}; Z₁, Z₂, Z₃ and ζ₁, ζ₂, ζ₃; Z_ℓ = Z_{ℓ,e} + r·Z_{ℓ,o} with Z_{ℓ,e}, Z_{ℓ,o} power series in Q; 𝐙 = (Z_{ℓ,e}, Z_{ℓ,o}, ζ_ℓ)_{ℓ=1,2,3}. New:

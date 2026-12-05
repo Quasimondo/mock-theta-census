@@ -1,0 +1,28 @@
+1. The pair I(3)
+sum_j alpha_j [2n; n-j] = (-r;Q)_n, n = 0..40                                            true
+
+2. Lemma P107 applied to I(3)
+T_n = s_n r^(-n(n+1)/2), n = 0..40                                                       true
+Q^(n^2+n) T_n - Q^(n^2-n) T_(n-1) = s_n r^(3n(n+1)/2) - s_(n-1) r^(3n(n-1)/2), n = 1..40 true
+sum_j alpha'_j [2n; n-j] = Q^n (-r;Q)_n, n = 0..40                                       true
+
+3. Lemma P107 applied again
+T'_n = -sum_{k=n-2}^{n} s_(k-1) r^(-k(k+3)/2), n = 1..40                                 true
+Q^(n^2+n) T'_n - Q^(n^2-n) T'_(n-1) = u_(n-2) - u_(n-1), n = 1..40                       true
+sum_j alpha''_j [2n; n-j] = Q^(2n) (-r;Q)_n, n = 0..40                                   true
+
+4. Lemma P107 on a random sequence
+sum_j alpha'_j [2n; n-j] = Q^n sum_j alpha_j [2n; n-j], n = 0..12                        true
+
+5. The theta evaluations (power series to r^599)
+sum_n Q^(n^2) alpha_n   = A                                                              true
+sum_n Q^(n^2) alpha'_n  = C / r                                                          true
+sum_n Q^(n^2) alpha''_n = A - B + C                                                      true
+
+6. The series of v125 (power series to r^159)
+(Q)_inf Z_1 = A = sum_n s_n r^(n(7n-1)/2)                                                true
+(Q)_inf Z_2 = B = r sum_n s_n r^(n(7n-5)/2)                                              true
+(Q)_inf Z_3 = C = r sum_n s_n r^(n(7n+3)/2)                                              true
+Z_2 = Z_1 + Z_3 - S_2                                                                    true
+
+ALL CHECKS PASS
