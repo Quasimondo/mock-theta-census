@@ -1,6 +1,6 @@
 # Mock theta search: addendum v123 (an audit by another model of the proofs of Theorems 122 and 123 and of Lemma P102: two constants had been rounded the wrong way and are corrected; one bound is written out; the statements are unchanged)
 
-Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a note by another model (ChatGPT), which had read the proofs of Theorem 122 (v118) and Theorem 123 (v120) against v16, v19 and v110 and followed them into Lemma P102 (v121). It reports no gap, two constants rounded upwards where a lower bound is needed, one bound in Theorem 123 without its reason, and a remark on the contour in Theorem 122. I checked the four points. Three are right and are corrected in the text of the three addenda, with a note at the top of each. The fourth rests on a misreading; the sentence it concerns is now more explicit.
+Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a note by another model (ChatGPT), which had read the proofs of Theorem 122 (v118) and Theorem 123 (v120) against v16, v19 and v110 and followed them into Lemma P102 (v121). It reports no gap, two constants rounded upwards where a lower bound is needed, one bound in Theorem 123 without its reason, and a remark on the contour in Theorem 122. I checked the four points. Three are right and are corrected in the text of the three addenda. The fourth rests on a misreading; the sentence it concerns is now more explicit.
 
 Not yet checked by the second instance. No new statements.
 

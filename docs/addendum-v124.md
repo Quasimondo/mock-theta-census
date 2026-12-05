@@ -1,6 +1,6 @@
 # Mock theta search: addendum v124 (a second audit by another model, of the results underneath Theorems 122, 123: a missing case in the proof of Lemma P90 (ii) of v110, the indentation in a Fourier integral of v16, two reasons supplied in v19, a rounding in v15; all statements unchanged)
 
-Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a second note by another model (ChatGPT), which went further down the chain than the audit of v123: Lemma P90 and Theorem 120 of v110, Lemmas Φ, S, F, D of v16, Lemmas B, L and Theorems 6, 7 of v19, and the descent estimates of v12, v14, v15. It reports four points. I checked all four; all four are right. They are corrected in the text of the four addenda, with a note at the top of each.
+Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a second note by another model (ChatGPT), which went further down the chain than the audit of v123: Lemma P90 and Theorem 120 of v110, Lemmas Φ, S, F, D of v16, Lemmas B, L and Theorems 6, 7 of v19, and the descent estimates of v12, v14, v15. It reports four points. I checked all four; all four are right. They are corrected in the text of the four addenda.
 
 Not yet checked by the second instance. No new statements.
 

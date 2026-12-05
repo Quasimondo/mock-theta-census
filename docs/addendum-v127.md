@@ -1,6 +1,6 @@
 # Mock theta search: addendum v127 (a fourth note by another model, on v126: two corrections in the tail of Step 5 of the proof of Theorem 124; the statements are unchanged)
 
-Session of 4 Dec 2026, evening (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a further note by another model (ChatGPT), which had checked `docs/addendum-v126.md` against the corrected v121 and against v122 to v124. It confirms the repaired Step 3 and the tail argument of Step 5, and reports two points in how Step 5 is applied. I checked both; both are right. They are corrected in the text of v121, v122 and v126, with a note at the top of each.
+Session of 4 Dec 2026, evening (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a further note by another model (ChatGPT), which had checked `docs/addendum-v126.md` against the corrected v121 and against v122 to v124. It confirms the repaired Step 3 and the tail argument of Step 5, and reports two points in how Step 5 is applied. I checked both; both are right. They are corrected in the text of v121, v122 and v126.
 
 Not yet checked by the second instance. No new statements.
 
