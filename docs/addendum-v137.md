@@ -104,7 +104,7 @@ Indeed, with x = Q^d and (R), the term times (Qw; Q)_{2d} is x(1 + Q − x²w)R_
 
     G_d = [Q^{2−d}·z·(R_d − R_{d−1}) + Q^{d+1}·R_{d−1}]/(Qw; Q)_{2d−2}.
 
-With x = Q^d and (R), the term times (Qw; Q)_{2d} is Qx(1 + 2Q − x²w)R_d − x(1 + Q − x²w)(Q − x²w)R_{d−1}; G_{d+1}(Qw; Q)_{2d} = (Qz/x)(Q·R_d − (Q − x²w)R_{d−1}) + Q²x·R_d and G_d(Qw; Q)_{2d} = [(Q²z/x)(R_d − R_{d−1}) + Qx·R_{d−1}](1 − x²w/Q)(1 − x²w). Coefficients of R_d: Q²z/x + Q²x − (Q²z/x)(1 − x²w/Q)(1 − x²w) = Qx(1 + 2Q − x²w). Coefficients of R_{d−1}: (Q − x²w)[−Qz/x + (Qz/x − x)(1 − x²w)] = −x(1 + Q − x²w)(Q − x²w). Here G₁ = Q², and G_d → 0, so Σ_{d≥1} = −Q² and the whole sum is 0. ∎
+With x = Q^d and (R), the term times (Qw; Q)_{2d} is Qx(1 + 2Q − x²w)R_d − x(1 + Q − x²w)(Q − x²w)R_{d−1}; G_{d+1}(Qw; Q)_{2d} = (Qz/x)(Q·R_d − (Q − x²w)R_{d−1}) + Q²x·R_d and G_d(Qw; Q)_{2d} = [(Q²z/x)(R_d − R_{d−1}) + Qx·R_{d−1}](1 − x²w/Q)(1 − x²w). Coefficients of R_d: Q²z/x + Q²x − (Q²z/x)(1 − x²w/Q)(1 − x²w) = Qx(1 + 2Q − x²w). Coefficients of R_{d−1}: (Q − x²w)[−Qz/x + (Qz/x − x)(1 − x²w)] = −x(1 + Q − x²w)(Q − x²w). Here the lower end does not vanish: G₁ = Q². At the upper end G_d → 0 in ℚ(Q)((z)) (order at least 3d/2 − 2 in z). So Σ_{d≥1} = −Q², and with the term d = 0 the whole sum is 0. ∎
 
 ## 3. Proof of Theorem 131
 

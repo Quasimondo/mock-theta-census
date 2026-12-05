@@ -15,7 +15,7 @@ Notation of v122: s = sin ε₁ = 1/√5, z = (1 − 2i)/√5; g₁, g₂ and J�
 1. **A rounding in Lemma P103 (e) of v122 (correct; fixed).** The second of the two tail exponents is −18s + (π²/4)s + 2T = −6.6183…. The text of v122 gave it rounded downwards in the second decimal and stated that value as an upper bound. v126, written this evening, took the number from there without recomputing it. The text now has −6.6183 < −6.61. The script of v122 and its log print the exponent with twelve decimals and were right; Lemma P103 itself, which states the bounds 0.27 and 1.6 for J₁, J₂, is unchanged.
 2. **A sharper constant (the note's proposal; adopted).** The script bounds |g_i(a) − g_i(∞)| for a ≥ 6 by T = e^{−6s}/(s(1 − e^{−6s})) = 0.16402. Since |g_i(a) − g_i(∞)| ≤ Li₂(e^{−sa}) and Li₂(x) ≤ x/(1 − x), the smaller T\* = e^{−6s}/(1 − e^{−6s}) = 0.07335 is enough. With it the two exponents are −7.9031 < −7.90 and −6.7996 < −6.79.
 3. **The factor ρ^{−C} (correct; fixed).** The terms of the sums over l are bounded by ρ^{−C}·exp(J_i(lρ)/ρ), where the factor comes from Lemma P102 (i). In the tail that I wrote out in v121 and v126 this factor was left out. The tail is at most ρ^{−C}·e^{−6.79/ρ}, which is what the step needs.
-4. **Confirmed by the note:** Step 3 as corrected (the eigenvalue, the count of lattice points, the exponent 0.683697), the certificate of v122, the corrections of v123 and v124, and the scope remark for Corollary 14.
+4. **Confirmed by the note:** Step 3 as corrected (the eigenvalue, the count of lattice points, the exponent 0.683697… < 0.684), the certificate of v122, the corrections of v123 and v124, and the scope remark for Corollary 14.
 
 ---
 

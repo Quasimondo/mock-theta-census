@@ -13,10 +13,10 @@ Notation of v121: the ray arg x = ε₁ = arctan ½, s = sin ε₁ = 1/√5, ρ 
 ## 0. Summary
 
 1. **The eigenvalue (correct; fixed).** Step 3 bounded the quadratic form a² − ab + b²/2 below by a constant times a² + b². The constant in the text was the smaller eigenvalue rounded upwards in the third decimal, so it was not a lower bound. The eigenvalue is λ₀ = (3 − √5)/4 = 0.190983…; the text now has it exactly. Lemma P103 (d) of v122 and the script of v121 already used the exact value.
-2. **The pairs outside the square (correct; fixed).** The text said that the sum over the pairs (r, s) outside a disc is bounded. That does not follow, and it is false: the sum is of the size ρ⁻¹·e^{0.6837/ρ}. What the step needs is that it is small against Z = e^{0.9078/ρ}, and that holds. The corrected step is in §1.
+2. **The pairs outside the square (correct; fixed).** The text said that the sum over the pairs (r, s) outside a disc is bounded. That does not follow, and it is false: the sum is of the size ρ⁻¹·e^{0.6837/ρ}. What the step needs is that it is small against Z, which has the rate Cl₂·cos ε₁ > 0.9077, and that holds. The corrected step is in §1.
 3. **Step 5 (my addition).** The inequalities (I′) bound the exponents of the sums over l; the sums have infinitely many terms, and the text did not say why the terms beyond a = 6 add up to something small. Two lines, in §1.
 4. **The scope of Corollary 14 (the note's remark).** The corollary excludes the classes for which the Lemma of v28 gives modular growth. For mock modular forms that is depth one. A remark after the proof now says that forms of higher depth are not covered.
-5. **Found in order by the note:** Lemmas P101 and P102, the certificate of Lemma P103, the three corrections of v123, the four corrections of v124, and the conclusion of Corollary 14 from the three exponents 0.7357 and 0.8092 against 0.9078, with 𝔄_± ≠ 0.
+5. **Found in order by the note:** Lemmas P101 and P102, the certificate of Lemma P103, the three corrections of v123, the four corrections of v124, and the conclusion of Corollary 14 from the three exponents 0.7357 and 0.8093 against 0.9077, with 𝔄_± ≠ 0.
 
 ---
 

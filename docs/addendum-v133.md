@@ -16,7 +16,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 G and of `addendum-v132.m
 
 1. **Theorem 128 (proved; §1, §2).** Let α₀ = 1 and α_n = s_n r^{n(3n−1)/2} − s_{n−1} r^{n(3n+1)/2} for n ≥ 1. Then Σ_{j=0}^{n} α_j·[2n; n−j]_Q = (−r; Q)_n for all n ≥ 0: (α_n, 1/((r; Q)_n(Q²; Q²)_n)) is a Bailey pair relative to 1 with base Q. This is the pair I(3).
 2. **Theorem 127 of v132 holds without the proviso.** Its only input from outside was this pair. So the three formulas of Observation M26 (b) of v125 for Z_ℓ are proved from the definitions, with the Durfee rectangle identity and the triple product as the only classical inputs.
-3. **The proof** turns the recurrence (−r; Q)_n = (1 + rQ^{n−1})·(−r; Q)_{n−1} into an identity between sequences, by Lemma P107 on one side and a relation between [2n−2; n−1−j] and [2n; n−j] on the other. The identity is (Qⁿ + Q⁻ⁿ − r⁻¹)·α_n = 2α′_n − r⁻¹α″_n, six monomials on each side.
+3. **The proof** turns the recurrence (−r; Q)_n = (1 + rQ^{n−1})·(−r; Q)_{n−1} into an identity between sequences, by Lemma P107 on one side and a relation between [2n−2; n−1−j] and [2n; n−j] on the other. The identity is (Qⁿ + Q⁻ⁿ − r⁻¹)·α_n = 2α′_n − r⁻¹α″_n, six monomials on each side (for n = 1 two of them combine, so there are five).
 4. **Not used:** the ₆ψ₆ summation, or any table.
 
 ---

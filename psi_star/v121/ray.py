@@ -205,7 +205,7 @@ for deg in (2, 5, 10, 15, 20, 26.565, 35):
         k = np.unravel_index(np.argmax(L), L.shape)
         if L[k] > sup4: sup4 = L[k]; at = (a[i0 + k[0]], b[k[1]])
     main = float(Cl2)*np.cos(eps)
-    print(f"   arg x = {deg:6.3f} deg: Cl2 cos = {main:.4f}; sup over a >= 0.4: {sup4:.4f} at ({at[0]:.2f}, {at[1]:.2f}); sup over a >= 0: {sup0:.4f};"
+    print(f"   arg x = {deg:6.3f} deg: Cl2 cos = {main:.6f}; sup over a >= 0.4: {sup4:.4f} at ({at[0]:.2f}, {at[1]:.2f}); sup over a >= 0: {sup0:.4f};"
           f" (pi^2/6) sin = {np.pi**2/6*s1:.4f}  ->  {'works' if sup4 < main and np.pi**2/6*s1 < main else 'does not work'}")
 
 print("7. G'(e) = -e(1 - p) sum_n (-e p)^n (p; p^2)_n a_n on the ray arg x = arctan(1/2), and the theta part G - G'")
@@ -217,7 +217,7 @@ sup = {e: float(LA[e].max()) for e in (1, -1)}
 lip = float(np.max(np.abs(np.diff(LA[1])))) + float(np.max(np.abs(np.diff(LA[-1]))))
 x12 = np.pi**2/12*s1
 print(f"   sup_a of the profile of the terms of alpha_+ (= beta_-): {sup[1]:.4f}; of alpha_- (= beta_+): {sup[-1]:.4f}; largest step of the grid values {lip:.1e};"
-      f" (pi^2/12) sin(eps) = {x12:.4f}; so the theta part has exponent at most {max(sup[1] + x12, sup[-1] - 8*x12, sup[1] + x12):.4f} (e = +1) and {sup[1] + x12:.4f} (e = -1)"
+      f" (pi^2/12) sin(eps) = {x12:.6f}; so the theta part has exponent at most {max(sup[1] + x12, sup[-1] - 8*x12, sup[1] + x12):.4f} (e = +1) and {sup[1] + x12:.4f} (e = -1)"
       + check(sup[1] + x12 < 0.83 and sup[-1] - 8*x12 < 0.83))
 for rho in ["0.1", "0.05"]:
     P = pts[rho]; p = P.p; q = p*p

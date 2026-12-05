@@ -28,15 +28,15 @@
    |t| =   0.1:  e = +1: G -0.094066, G' 0.83283;  e = -1: G -0.01416, G' 0.98723;
    |t| =  0.05:  e = +1: G 0.0075954, G' 0.72759;  e = -1: G 0.017915, G' 0.90004;
 6. sup of Lambda over a >= 0.4 (bulk) and over a >= 0 on other rays (grid step 0.01); the bound by absolute values needs the first below Cl2 cos(eps)
-   arg x =  2.000 deg: Cl2 cos = 1.0143; sup over a >= 0.4: 1.6228 at (4.12, 1.13); sup over a >= 0: 1.6228; (pi^2/6) sin = 0.0574  ->  does not work
-   arg x =  5.000 deg: Cl2 cos = 1.0111; sup over a >= 0.4: 1.0696 at (4.00, 1.27); sup over a >= 0: 1.0696; (pi^2/6) sin = 0.1434  ->  does not work
-   arg x = 10.000 deg: Cl2 cos = 0.9995; sup over a >= 0.4: 0.7692 at (0.40, 1.08); sup over a >= 0: 1.0140; (pi^2/6) sin = 0.2856  ->  works
-   arg x = 15.000 deg: Cl2 cos = 0.9804; sup over a >= 0.4: 0.7829 at (0.40, 1.10); sup over a >= 0: 1.0128; (pi^2/6) sin = 0.4257  ->  works
-   arg x = 20.000 deg: Cl2 cos = 0.9537; sup over a >= 0.4: 0.7958 at (0.40, 1.11); sup over a >= 0: 1.0112; (pi^2/6) sin = 0.5626  ->  works
-   arg x = 26.565 deg: Cl2 cos = 0.9078; sup over a >= 0.4: 0.8114 at (0.40, 1.13); sup over a >= 0: 1.0086; (pi^2/6) sin = 0.7356  ->  works
-   arg x = 35.000 deg: Cl2 cos = 0.8314; sup over a >= 0.4: 0.8290 at (0.40, 1.14); sup over a >= 0: 1.0048; (pi^2/6) sin = 0.9435  ->  does not work
+   arg x =  2.000 deg: Cl2 cos = 1.014323; sup over a >= 0.4: 1.6228 at (4.12, 1.13); sup over a >= 0: 1.6228; (pi^2/6) sin = 0.0574  ->  does not work
+   arg x =  5.000 deg: Cl2 cos = 1.011079; sup over a >= 0.4: 1.0696 at (4.00, 1.27); sup over a >= 0: 1.0696; (pi^2/6) sin = 0.1434  ->  does not work
+   arg x = 10.000 deg: Cl2 cos = 0.999522; sup over a >= 0.4: 0.7692 at (0.40, 1.08); sup over a >= 0: 1.0140; (pi^2/6) sin = 0.2856  ->  works
+   arg x = 15.000 deg: Cl2 cos = 0.980358; sup over a >= 0.4: 0.7829 at (0.40, 1.10); sup over a >= 0: 1.0128; (pi^2/6) sin = 0.4257  ->  works
+   arg x = 20.000 deg: Cl2 cos = 0.953733; sup over a >= 0.4: 0.7958 at (0.40, 1.11); sup over a >= 0: 1.0112; (pi^2/6) sin = 0.5626  ->  works
+   arg x = 26.565 deg: Cl2 cos = 0.907791; sup over a >= 0.4: 0.8114 at (0.40, 1.13); sup over a >= 0: 1.0086; (pi^2/6) sin = 0.7356  ->  works
+   arg x = 35.000 deg: Cl2 cos = 0.831391; sup over a >= 0.4: 0.8290 at (0.40, 1.14); sup over a >= 0: 1.0048; (pi^2/6) sin = 0.9435  ->  does not work
 7. G'(e) = -e(1 - p) sum_n (-e p)^n (p; p^2)_n a_n on the ray arg x = arctan(1/2), and the theta part G - G'
-   sup_a of the profile of the terms of alpha_+ (= beta_-): 0.2585; of alpha_- (= beta_+): 1.4953; largest step of the grid values 1.9e-02; (pi^2/12) sin(eps) = 0.3678; so the theta part has exponent at most 0.6263 (e = +1) and 0.6263 (e = -1)
+   sup_a of the profile of the terms of alpha_+ (= beta_-): 0.2585; of alpha_- (= beta_+): 1.4953; largest step of the grid values 1.9e-02; (pi^2/12) sin(eps) = 0.367818; so the theta part has exponent at most 0.6263 (e = +1) and 0.6263 (e = -1)
    |t| =  0.1, e = +1: |G'/pred - 1| = 0.05998;  G - G' against alpha H(e) + beta H(e/p): 4.01e-57;  |t| log|G - G'| = 0.5083
    |t| =  0.1, e = -1: |G'/pred - 1| = 0.1173;  G - G' against alpha H(e) + beta H(e/p): 2.68e-57;  |t| log|G - G'| = 0.576
    |t| = 0.05, e = +1: |G'/pred - 1| = 0.02167;  G - G' against alpha H(e) + beta H(e/p): 4.16e-52;  |t| log|G - G'| = 0.4029

@@ -21,7 +21,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2, of v136 and of v137: [n;
 
 1. **Theorem 132 (proved, given Lemma P111; §1, §3).** The array K°(i, m) = P_{i+m+1,2i+1}, i, m ≥ 0, has rank exactly two: K°(i, m) = A_m·U_i + B_m·V_i with A_m, B_m ∈ ℤ[Q] given by a system of order four in m.
 2. **What it proves of v136.** With Theorem 131 of v137: parts (b) and (c) of Observation M27 hold for ℓ = 1, for all s and κ (for ℓ = 1, s and κ have the same parity). T₁[2m+1, 2i+1] = A°_m·v_i + B°_m·v′_i with explicit coefficients (Corollary 16; the formula of M27 (a) is proved in v140, Theorem 135). ℓ = 2, 3, 4 are proved in v139 (Theorems 133, 134).
-3. **How.** As in v137, with the half step: the generating function in i has Q^{(2m+2)d} where the even case has Q^{(2m+1)d}, and the two components change places (R_d now goes with the even powers Q^{(2m+2)d}). The two initial relations come from one telescoping certificate with two free parameters; relations of this shape form exactly a family with two parameters.
+3. **How.** As in v137, with the half step: the generating function in i has Q^{(2m+2)d} where the even case has Q^{(2m+1)d}, and the two components change places (R_d now goes with the even powers Q^{(2m+2)d}). The two initial relations come from one telescoping certificate with two free parameters. That the relations of this shape are exactly a two-parameter family is a derivation, not a proof (§2); the proof does not use it, and a computation in round 13d of the stress test supports it.
 4. **Symmetry (proved).** K°(i, m)(Q) = K°(m, i)(1/Q).
 5. **Not done here.** (ℓ = 2, 3, 4 are done in v139, the convergence in M27 (d) in v141, Theorem 136; the coefficient series are identified numerically in v141, Observation M28.)
 
@@ -93,7 +93,7 @@ The numerator of G_{d+1} − G_d is N_{d+1} − N_d(1 − y/Q)(1 − y) with N_{
 
 (c₃, c₄) = (1, 0) is (A°), (0, 1) is (B°). ∎
 
-*How the certificate was found (derivation).* For a general combination of the four series and G_d = [α(x)R_d + β(x)R_{d−1}]/(Qw; Q)_{2d−2}, comparing the coefficients of R_{d−1} gives α in terms of β, and those of R_d a q-difference equation for β whose solutions of the needed shape are b₀x² + b₋₁z. Matching the four powers of y gives b₀ = Qc₄, b₋₁ = Q(c₃ + c₄) and the two conditions on c₁, c₂; c₃, c₄ stay free. So the telescoping relations of this shape between ℱ₀, ℱ₁, ℋ₀, ℋ₁ form exactly a two-parameter family, which is what cuts the four dimensions of (b) down to two.
+*How the certificate was found (derivation).* For a general combination of the four series and G_d = [α(x)R_d + β(x)R_{d−1}]/(Qw; Q)_{2d−2}, comparing the coefficients of R_{d−1} gives α in terms of β, and those of R_d a q-difference equation for β whose solutions of the needed shape are b₀x² + b₋₁z. Matching the four powers of y gives b₀ = Qc₄, b₋₁ = Q(c₃ + c₄) and the two conditions on c₁, c₂; c₃, c₄ stay free. So, within this ansatz for β, the telescoping relations between ℱ₀, ℱ₁, ℋ₀, ℋ₁ form a two-parameter family, which is what cuts the four dimensions of (b) down to two. This is a derivation: other shapes of β were not excluded here. The proof of Theorem 132 uses only the certificate, not this count. Round 13d of the stress test (`docs/psi-star-stress-test-v13d.md`) computed the solution space for α, β in a box of monomials x⁰…x⁶, z⁻³…z³ and found dimension exactly 2.
 
 ## 3. Proof of Theorem 132
 
