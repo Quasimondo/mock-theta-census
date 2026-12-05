@@ -169,6 +169,13 @@ for nid, v, seg in upgrades:
     for kind, lab, ofv in refs:
         tgt, _ = resolve(kind, lab, ofv, v)
         if tgt and tgt != nid and nodes[tgt]['v'] <= v: proves.add((nid, tgt))
+def credit_v(raw, pos, v):
+    """The addendum to credit with a proof stated at raw[pos] in addendum v: a later remark ('`addendum-v106.md` proves ...,
+    so Observation M14 is a theorem') names the addendum where the proof is; otherwise v itself."""
+    a = max(raw.rfind('. ', 0, pos), raw.rfind('\n', 0, pos)) + 1
+    b = min([i for i in (raw.find('. ', pos), raw.find('\n', pos)) if i >= 0] or [len(raw)])
+    named = [int(x) for x in re.findall(r'addendum-v(\d+)\.md', raw[a:b]) if int(x) > v]
+    return named[0] if named else v
 # "Observation X (of vNN) is a theorem / becomes a theorem / proved ... (Theorem N" in the text of a later addendum
 for v, raw in fulltext.items():
     for m in re.finditer(r"\b(Observation|Conjecture) ([A-Z]?[0-9]+[′']?)(?: of (v\d+))? (?:is a theorem|becomes a theorem|proved)([^.\n]{0,120})", raw):
@@ -177,15 +184,16 @@ for v, raw in fulltext.items():
         t = re.search(r"Theorem (\d+[′']?)(?: of (v\d+))?", m.group(4))
         thm = resolve('Theorem', t.group(1), t.group(2), v)[0] if t else None
         if thm and thm != tgt: proves.add((thm, tgt))
-        elif not thm and v != nodes[tgt]['v']: nodes[tgt].setdefault('provedIn', [])
-        if not thm and v != nodes[tgt]['v'] and v not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(v)
+        elif not thm and v != nodes[tgt]['v']:
+            cv = credit_v(raw, m.start(), v); nodes[tgt].setdefault('provedIn', [])
+            if cv not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(cv)
 # "Lemma L of v40 is proved", "**Proposition L of v72 (proved).**" (any kind) in a later addendum: proved later, unless a theorem proves it by name
 for v, raw in fulltext.items():
     for m in re.finditer(r"\b" + KINDS + r" (" + LAB + r") of (v\d+)(?: (?:is|are) (?:now )?proved\b|\*{0,2} \(proved\b)", raw):
         tgt, _ = resolve(m.group(1), norm(m.group(2)), m.group(3), v)
         if tgt and nodes[tgt]['v'] < v and nodes[tgt]['status'] in ('verified', 'derivation', 'heuristic', 'conjecture', 'stated', 'from-memory', 'literature'):
-            nodes[tgt].setdefault('provedIn', [])
-            if v not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(v)
+            cv = credit_v(raw, m.start(), v); nodes[tgt].setdefault('provedIn', [])
+            if cv not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(cv)
 # lists in the label: "Theorem 103 (Observations M8 of v92 and M9 of v93, hence M2 of v85; ...)"
 for nid, v, seg in upgrades:
     if re.match(r'\s*(Observations|Observation)\b', seg):
@@ -198,8 +206,8 @@ for v, raw in fulltext.items():
         for lab in re.split(r', | and ', m.group(1)):
             tgt, _ = resolve('Observation', lab, m.group(2), v)
             if tgt and nodes[tgt]['v'] < v:
-                nodes[tgt].setdefault('provedIn', [])
-                if v not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(v)
+                cv = credit_v(raw, m.start(), v); nodes[tgt].setdefault('provedIn', [])
+                if cv not in nodes[tgt]['provedIn']: nodes[tgt]['provedIn'].append(cv)
     # sentences that end in "are theorems" or "is exact": every "Observation X of vNN" in them
     for sent in re.split(r'(?<=[.;:])\s', raw):
         if re.search(r"\b(?:are|is|become|becomes) (?:now )?(?:a )?theorems?\b|\bis exact\b", sent):
