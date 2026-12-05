@@ -1,0 +1,47 @@
+1a. K(i,m) = P_{i+m,2i} of v136, i <= 9, m <= 8                            ok
+1b. reflection K(i,m)(Q) = K(m,i)(1/Q), i, m <= 8                          ok
+1c. K(0,0) = K(0,1) = K(1,0) = 1, K(1,1) = 2                               ok
+2a. (C1) P(e,d;M+1) = P(e,d;M) + Q^{M+1} P(e,d-1;M+1), e = 0, 1, M >= -e-d ok
+2a'. (C1) fails in the range only at (e, d, M) = (0,-2,1), (1,-3,1): [0;0] is not covered ok
+2b. (C2) P(1,d;M) = P(0,d+1;M) + Q^{3+2d-k} P(1,d+2;M-2)                   ok
+2c. (C3) P(0,d;M) = Q^{6+3d-2k} P(1,d+3;M-3) + Q^{2+2d-k} P(0,d+2;M-2) + [M+d; d] ok
+2d. K(i,m+1) - K(i,m) = Q^{i+m+1} P(0,-1;i+m+1,2i)                         ok
+3a. S_n = -sum_a Q^{2a^2-2a+1} w^a [n; 2a-1], n <= 12                      ok
+3b. S_d = S_{d-1} - Q^d w R_{d-1}, 1 <= d <= 12                            ok
+3c. (R) R_{d+1} = (1+Q) R_d - Q (1 - Q^{2d-1} w) R_{d-1}, 1 <= d <= 12     ok
+3d. first certificate (relation (A)), 1 <= d <= 12                         ok
+3e. second certificate (relation (B)), 1 <= d <= 12                        ok
+4a. (A) K(i,1) = K(i,0) - J(i,0), i >= 0 (and the term at i = -1)          ok
+4b. (B) J(i,1) = (1+Q) J(i,0) - Q^2 K(i,0), i >= -1                        ok
+4c. (a) K(i,m+2) = (1+Q)K(i,m+1) - Q(1-Q^{2m+1})K(i,m) - Q^{2m+2}J(i,m), m <= 6 ok
+4d. (b) J(i,m+2) = (1+Q)J(i,m+1) - Q(1-Q^{2m+2})J(i,m) - Q^{2m+4}K(i,m+1), m <= 6 ok
+5a. a_m = C_m and b_m = C_m - D_m from the recurrences, m <= 12            ok
+5b. K(i,m) = C_m K(i,0) + (D_m - C_m)(K(i,1) - K(i,0)), i <= 9, m <= 8     ok
+5c. J(i,m) = c_m K(i,0) + e_m J(i,0), i <= 9, m <= 8                       ok
+5d. symmetric form K(i,m) = u_i(Q) u_m(1/Q) + v_i(Q) v_m(1/Q)              ok
+5e. K(i,2) = (1+Q+Q^2) K(i,1) - Q K(i,0), i <= 9                           ok
+5f. one-term forms: K(i,1)-K(i,0) = Q^{i+1} P(0,-1;i+1,2i) = Q^{2-2i} P(1,1;i-1,2i) ok
+
+C_m, D_m (lowest power first, coefficients):
+  m = 0  C = [1]
+         D = [1]
+  m = 1  C = [1]
+         D = [2]
+  m = 2  C = [1, 0, 1]
+         D = [2, 1, 2]
+  m = 3  C = [1, 0, 1, 1, 1, 0, 1]
+         D = [2, 1, 3, 2, 3, 1, 1]
+  m = 4  C = [1, 0, 1, 1, 2, 1, 2, 1, 2, 1, 1]
+         D = [2, 1, 3, 3, 5, 4, 5, 3, 4, 2, 2]
+  m = 5  C = [1, 0, 1, 1, 2, 2, 3, 2, 4, 3, 4, 3, 3, 1, 2, 1, 1]
+         D = [2, 1, 3, 3, 6, 6, 8, 7, 10, 8, 9, 7, 7, 4, 4, 2, 2]
+  m = 6  C = [1, 0, 1, 1, 2, 2, 4, 3, 5, 5, 7, 6, 8, 6, 7, 6, 6, 4, 5, 3, 3, 2, 1, 0, 1]
+         D = [2, 1, 3, 3, 6, 7, 10, 10, 14, 14, 18, 16, 19, 17, 18, 15, 15, 11, 11, 7, 7, 4, 3, 1, 1]
+c_m, e_m for m = 2, 3:
+  m = 2  c = -1*Q^2 + -1*Q^3 + -1*Q^4
+         e = 1*Q^0 + 1*Q^1 + 1*Q^2 + 1*Q^3 + 1*Q^4
+  m = 3  c = -1*Q^2 + -1*Q^3 + -2*Q^4 + -1*Q^5 + -1*Q^6 + -1*Q^7 + -1*Q^8
+         e = 1*Q^0 + 1*Q^1 + 1*Q^2 + 2*Q^3 + 2*Q^4 + 2*Q^5 + 2*Q^6 + 1*Q^7 + 1*Q^8
+
+ALL CHECKS PASS
+time 0.1 s
