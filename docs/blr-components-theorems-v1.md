@@ -867,7 +867,7 @@ Notation. z in the upper half plane, Q = e(z) = e^{2πiz}. Components a = (α, �
 
 ### [v108 §1] Observation M16
 
-**Observation M16 (verified).** For z = (√(1 − y²)·σ + iy) with (y, σ) = (0.3, +), (0.4, −), (0.6, +): the largest entry of m(z)W₁ − W₂m(−1/z) is below 5·10⁻⁸¹, with entries of m of size up to 1.3 (`intertwine.py`, 80 digits). m(z + 1) = D₂m(z)D₁⁻¹ to 7·10⁻⁸¹ (this one is clear from the exponents).
+**Observation M16 (proved, given Theorem 119 of this addendum; verified).** For z = (√(1 − y²)·σ + iy) with (y, σ) = (0.3, +), (0.4, −), (0.6, +): the largest entry of m(z)W₁ − W₂m(−1/z) is below 5·10⁻⁸¹, with entries of m of size up to 1.3 (`intertwine.py`, 80 digits). m(z + 1) = D₂m(z)D₁⁻¹ to 7·10⁻⁸¹ (this one is clear from the exponents).
 
 The points lie on the unit circle, so that Im z = Im(−1/z) is small on both sides: |Q| = 0.15, 0.08, 0.02, and at 80 digits the terms up to Q⁹⁷, Q⁷³, Q⁴⁹ of the theta series are tested. (A first test with Im z about 1 was nearly blind to the theta characteristics: only the first terms matter there.) Controls: with the sign of the two rows α = 3 changed the difference is 2.2; with f(9) replaced by f(11) in one entry it is 7·10⁻¹¹, the size of the first term that changes.
 

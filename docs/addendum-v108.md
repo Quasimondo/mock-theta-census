@@ -21,7 +21,7 @@ Notation. z in the upper half plane, Q = e(z) = e^{2πiz}. Components a = (α, �
      m(z)_{a,(3,1)} = −ε_a·e((Q₁(3,1) − Q₂(a))z)·𝒜\*_a(Q),   m(z)_{a,(1,1)} = −ε_a·e((Q₁(1,1) + 1 − Q₂(a))z)·ℬ\*_a(Q),
 
    and ĉ(z)_a = ε_a·e(−Q₂(a)z)·𝒞\*_a(Q). The fractional powers cancel: every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²/280) divided by η(z) (for instance m_{(5,3),(3,1)} = (ϑ₁ + ϑ₂₉)/η).
-2. **Observation M16 (verified to 80 digits at three points).** m(z)·W₁ = W₂·m(−1/z), and m(z + 1) = D₂·m(z)·D₁⁻¹. **Theorem 119 (proved, given the classical transformation formulas of η and of the theta series ϑ_a, and an exact computation):** Observation M16 holds.
+2. **Observation M16 (proved, given Theorem 119 below; verified to 80 digits at three points).** m(z)·W₁ = W₂·m(−1/z), and m(z + 1) = D₂·m(z)·D₁⁻¹. **Theorem 119 (proved, given the classical transformation formulas of η and of the theta series ϑ_a, and an exact computation):** Observation M16 holds.
 3. **What remains (derivation, §2).** Given M16, Observation M15 for k = 2 (all six components, in particular M11) is equivalent, up to the uniqueness argument of v96, to
 
      (†)  ĉ(z) + z⁻¹W₂·ĉ(−1/z) = m(z)·Ψ₁(−z) − Ψ₂(−z)   for Im z > 0,
@@ -32,7 +32,7 @@ Notation. z in the upper half plane, Q = e(z) = e^{2πiz}. Components a = (α, �
 
 ## 1. Observation M16
 
-**Observation M16 (verified).** For z = (√(1 − y²)·σ + iy) with (y, σ) = (0.3, +), (0.4, −), (0.6, +): the largest entry of m(z)W₁ − W₂m(−1/z) is below 5·10⁻⁸¹, with entries of m of size up to 1.3 (`intertwine.py`, 80 digits). m(z + 1) = D₂m(z)D₁⁻¹ to 7·10⁻⁸¹ (this one is clear from the exponents).
+**Observation M16 (proved, given Theorem 119 of this addendum; verified).** For z = (√(1 − y²)·σ + iy) with (y, σ) = (0.3, +), (0.4, −), (0.6, +): the largest entry of m(z)W₁ − W₂m(−1/z) is below 5·10⁻⁸¹, with entries of m of size up to 1.3 (`intertwine.py`, 80 digits). m(z + 1) = D₂m(z)D₁⁻¹ to 7·10⁻⁸¹ (this one is clear from the exponents).
 
 The points lie on the unit circle, so that Im z = Im(−1/z) is small on both sides: |Q| = 0.15, 0.08, 0.02, and at 80 digits the terms up to Q⁹⁷, Q⁷³, Q⁴⁹ of the theta series are tested. (A first test with Im z about 1 was nearly blind to the theta characteristics: only the first terms matter there.) Controls: with the sign of the two rows α = 3 changed the difference is 2.2; with f(9) replaced by f(11) in one entry it is 7·10⁻¹¹, the size of the first term that changes.
 
