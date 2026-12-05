@@ -1,0 +1,28 @@
+ok   0. control of the rule: the M14 table of §0 item 2 from the rule with a_k, b_k, all eight entries, below Q^295
+ok   1. the three-term relation of k = 1 on the lattice values of Theorem 94 (b), k = -10 .. 3, below Q^130
+ok   1. the split R = A* u_0 + B* u_-1 + C* (k = 2, F_1, l = 1, 2), with u_j from Theorem 94 (b) for j >= -12 and from the relation below, below Q^130
+ok   2. c_kappa = -sum_{i=2}^{kappa} Q^i G_{kappa,i}, kappa < 40
+ok   2. C* = -sum_i Q^i G*(i), l = 1, below Q^295
+     l = 1, (Q)oo times, below Q^300: G*(2): 31 nonzero, max |c| 1; G*(3): 204 nonzero, max |c| 2; G*(4): 285 nonzero, max |c| 12; G*(5): 292 nonzero, max |c| 68; G*(6): 292 nonzero, max |c| 395; C*: 242 of 300 nonzero (0.81), max |c| 8
+ok   2. C* = -sum_i Q^i G*(i), l = 2, below Q^295
+     l = 2, (Q)oo times, below Q^300: G*(2): 24 nonzero, max |c| 1; G*(3): 131 nonzero, max |c| 2; G*(4): 276 nonzero, max |c| 9; G*(5): 289 nonzero, max |c| 50; G*(6): 292 nonzero, max |c| 268; C*: 264 of 300 nonzero (0.88), max |c| 8
+     F_1, l = 1: (Q)oo C* up to and including Q^300: 243 nonzero, largest 8
+     F_1, l = 2: (Q)oo C* up to and including Q^300: 265 nonzero, largest 8
+     F_3, l = 1: (Q)oo C* up to and including Q^300: 248 nonzero, largest 8
+     F_3, l = 2: (Q)oo C* up to and including Q^300: 248 nonzero, largest 10
+     v103 §2: G*(2) 31 (l = 1), 24 (l = 2), all +-1; G*(3) 204, 131, at most 2; i = 4, 5, 6: max 12, 68, 395 (l = 1); C*: about 5/6 nonzero, max 10
+     k = 3, F_1, l = 1, A*: (Q)oo: max |c| 6797; (Q)oo^2: max |c| 2, zero 0.59
+     k = 3, F_1, l = 1, B*: (Q)oo: max |c| 4378; (Q)oo^2: max |c| 3, zero 0.59
+     k = 3, F_1, l = 2, A*: (Q)oo: max |c| 8358; (Q)oo^2: max |c| 3, zero 0.58
+     k = 3, F_1, l = 2, B*: (Q)oo: max |c| 5374; (Q)oo^2: max |c| 3, zero 0.59
+     k = 3, F_1, l = 3, A*: (Q)oo: max |c| 3696; (Q)oo^2: max |c| 2, zero 0.57
+     k = 3, F_1, l = 3, B*: (Q)oo: max |c| 2373; (Q)oo^2: max |c| 2, zero 0.55
+     k = 3, F_3, l = 1, A*: (Q)oo: max |c| 3745; (Q)oo^2: max |c| 2, zero 0.55
+     k = 3, F_3, l = 1, B*: (Q)oo: max |c| 2401; (Q)oo^2: max |c| 3, zero 0.59
+     k = 3, F_3, l = 2, A*: (Q)oo: max |c| 4593; (Q)oo^2: max |c| 2, zero 0.58
+     k = 3, F_3, l = 2, B*: (Q)oo: max |c| 2970; (Q)oo^2: max |c| 2, zero 0.57
+     k = 3, F_3, l = 3, A*: (Q)oo: max |c| 2025; (Q)oo^2: max |c| 3, zero 0.57
+     k = 3, F_3, l = 3, B*: (Q)oo: max |c| 1323; (Q)oo^2: max |c| 2, zero 0.61
+     v103 §0 item 5: (Q)oo A* in the thousands; (Q)oo^2 A*, B*: |c| <= 3, about half zero, all twelve cases
+
+ALL OK

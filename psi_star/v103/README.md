@@ -10,3 +10,5 @@ Scripts of `docs/addendum-v103.md`.
 - `run_log.txt` — complete output of `python3 split.py 300`. `run_log_k3.txt` — of `python3 split.py 120 3` (parts A, B, D at order 120 and part C).
 - `tilt_positive.py [k]` — the tilted series on the positive side against the positive cone sums of all components (a negative result). `run_log_tilt.txt` — output for k = 2 and k = 3.
 - `appell.py` — the Appell–Lerch form of (Q)∞²θ(t²)/θ(t)² (mpmath). `run_log_appell.txt`.
+- `check_v98_103.py` — independent check of v98–v102 by the second model; `check_v98_103_log.txt`.
+- `check_v103.py` — independent check of v103 itself by the second model (Claude Opus), own code: the rule with formal u, the M14 table, the three-term relation on the lattice values, the split, the remainder by steps, k = 3 (15 seconds); `run_log_check_v103.txt`.
