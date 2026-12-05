@@ -1,0 +1,31 @@
+1. k = 2: symmetries, walls, (R1), X_0 = delta: 715 (L, r, s), L <= 10         ok
+1. k = 3: symmetries, walls, (R1), X_0 = delta: 1144 (L, r, s), L <= 10        ok
+1. k = 4: symmetries, walls, (R1), X_0 = delta: 1672 (L, r, s), L <= 10        ok
+1. k = 5: symmetries, walls, (R1), X_0 = delta: 2299 (L, r, s), L <= 10        ok
+1. k = 6: symmetries, walls, (R1), X_0 = delta: 3025 (L, r, s), L <= 10        ok
+1. k = 7: symmetries, walls, (R1), X_0 = delta: 3850 (L, r, s), L <= 10        ok
+1. k = 2: X_L(1, s) = 1 and X_L(2, s) = Q^((L-2+s)/2), L < 30                  ok
+1. k = 4: X^{(4)} is the X of v142                                             ok
+2. F_1, k = 2: the terms = the bilinear form, l = 1..2, s <= 30, kappa <= 30 (1922 cases, 961 not zero) ok
+2. F_1, k = 3: the terms = the bilinear form, l = 1..3, s <= 24, kappa <= 24 (1875 cases, 937 not zero) ok
+2. F_1, k = 4: the terms = the bilinear form, l = 1..4, s <= 20, kappa <= 20 (1764 cases, 879 not zero) ok
+2. F_1, k = 5: the terms = the bilinear form, l = 1..5, s <= 18, kappa <= 16 (1615 cases, 801 not zero) ok
+2. F_1, k = 6: the terms = the bilinear form, l = 1..6, s <= 16, kappa <= 14 (1530 cases, 752 not zero) ok
+2. F_1, k = 7: the terms = the bilinear form, l = 1..7, s <= 14, kappa <= 12 (1365 cases, 661 not zero) ok
+3. F_3, k = 2: the terms = the bilinear form, l = 1..2, s <= 30, 1 <= kappa <= 30 (1860 cases, 930 not zero) ok
+3. F_3, k = 3: the terms = the bilinear form, l = 1..3, s <= 24, 1 <= kappa <= 24 (1800 cases, 899 not zero) ok
+3. F_3, k = 4: the terms = the bilinear form, l = 1..4, s <= 20, 1 <= kappa <= 20 (1680 cases, 837 not zero) ok
+3. F_3, k = 5: the terms = the bilinear form, l = 1..5, s <= 18, 1 <= kappa <= 16 (1520 cases, 753 not zero) ok
+3. F_3, k = 6: the terms = the bilinear form, l = 1..6, s <= 16, 1 <= kappa <= 14 (1428 cases, 701 not zero) ok
+3. F_3, k = 7: the terms = the bilinear form, l = 1..7, s <= 14, 1 <= kappa <= 12 (1260 cases, 608 not zero) ok
+    time so far 2.8 s
+4a. K(i,0) = X_2i(1,1)(1/Q), J(i,0) = -X_2i(1,3)(1/Q), U_i = X_{2i+1}(1,2)(1/Q), V_i - (1+Q)U_i = X_{2i+1}(1,4)(1/Q), i <= 8 ok
+4b. eta_{l,j} = (-1)^(l-1) Q^(l(l-1)/2), (-1)^l Q^((l-2)(l-3)/2), (-1)^l Q^((l-1)(l-2)/2), (-1)^l Q^((l-2)(l-5)/2) ok
+5. k = 2: sum_L Q^((L^2-(r-s)^2)/4) X_L(r,s)/(Q)_L = N(s,2r)/(Q)_inf: 20 pairs, below Q^100 ok
+5. k = 3: sum_L Q^((L^2-(r-s)^2)/4) X_L(r,s)/(Q)_L = N(s,2r)/(Q)_inf: 30 pairs, below Q^100 ok
+5. k = 5: sum_L Q^((L^2-(r-s)^2)/4) X_L(r,s)/(Q)_L = N(s,2r)/(Q)_inf: 56 pairs, below Q^100 ok
+5. k = 6: sum_L Q^((L^2-(r-s)^2)/4) X_L(r,s)/(Q)_L = N(s,2r)/(Q)_inf: 72 pairs, below Q^100 ok
+6. det ((-1)^(l-rho) Q^(-l rho) N(rho, 2l)) = Q^(-k(k+1)(2k+1)/6) (Q)_inf^k, k = 2..5, below Q^100 ok
+
+ALL CHECKS PASS
+time 3.2 s
