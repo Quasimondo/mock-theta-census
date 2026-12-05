@@ -1,0 +1,139 @@
+(a) exponents c (exact fractions): c = shift + prefactors; must agree within each identity; v106's values in brackets
+   116 F1 l=1 A*  c = -19/420 (one value) [v106: -19/420]
+   116 F1 l=1 B*  c = -71/84 (one value) [v106: -71/84]
+   116 F1 l=2 A*  c = 13/84 (one value) [v106: 13/84]
+   116 F1 l=2 B*  c = -271/420 (one value) [v106: -271/420]
+   116 F3 l=1 A*  c = -199/420 (one value) [v106: -199/420]
+   116 F3 l=1 B*  c = -23/84 (one value) [v106: -23/84]
+   116 F3 l=2 A*  c = -23/84 (one value) [v106: -23/84]
+   116 F3 l=2 B*  c = -31/420 (one value) [v106: -31/420]
+   117 l=1 A*     c = -139/420 (one value) [v106: -139/420]
+   117 l=1 B*     c = -11/84 (one value) [v106: -11/84]
+   117 l=2 A*     c = -11/84 (one value) [v106: -11/84]
+   117 l=2 B*     c = -391/420 (one value) [v106: -391/420]
+   lattices: L = Z^2 with Q_L = 15 m^2 + 35 s^2 (Gram diag(30, 70), D = 2100) and 6 m^2 + 70 s^2 (Gram diag(12, 140), D = 1680)
+   Q_L = 15 m^2 + 35 s^2: |L'/L| = 2100, level (least N with N Q_L(L') in Z) = 420
+   Q_L = 6 m^2 + 70 s^2: |L'/L| = 1680, level (least N with N Q_L(L') in Z) = 840
+   the unary series as cosets: T_a: M = 30(m + g1), M^2/60 = 15 (m+g1)^2; N(r,s): S = 70(s + g2), S^2/140 = 35 (s+g2)^2;
+   (Q)_inf: M = 12(m + g1), M^2/24 = 6 (m+g1)^2; f(a): M = 140(s + g2), M^2/280 = 70 (s+g2)^2
+   N = 3: |SL2(Z/N)| = 24 by counting, 24 by the formula; mu = [PSL2(Z) : Gamma(N)] = 12
+   N = 4: |SL2(Z/N)| = 48 by counting, 48 by the formula; mu = [PSL2(Z) : Gamma(N)] = 24
+   N = 5: |SL2(Z/N)| = 120 by counting, 120 by the formula; mu = [PSL2(Z) : Gamma(N)] = 60
+   N = 6: |SL2(Z/N)| = 144 by counting, 144 by the formula; mu = [PSL2(Z) : Gamma(N)] = 72
+   N = 7: |SL2(Z/N)| = 336 by counting, 336 by the formula; mu = [PSL2(Z) : Gamma(N)] = 168
+   N = 8: |SL2(Z/N)| = 384 by counting, 384 by the formula; mu = [PSL2(Z) : Gamma(N)] = 192
+   N = 840: mu = 185794560; bound k mu/(12 N) = 18432 for k = 1 (v106: 185 794 560 and 18 432)
+   [PSL2 : Gamma(420)] = 23224320, bound for N = 420: 4608
+   Jacobi symbols (21/|a|), (105/|a|) for |a| = +-1 mod 840, |a| < 336000: exceptions []
+   [0 s]
+
+(b) the twelve identities exactly to Q^18599 (fmpz_poly; every product truncated at Q^18599); controls f(a) -> f(a+2)
+   116 F1 l=1 A*  difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(29) -> f(31): first nonzero at Q^5 [0 s]
+   116 F1 l=1 B*  difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(15) -> f(17): first nonzero at Q^9 [0 s]
+   116 F1 l=2 A*  difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(15) -> f(17): first nonzero at Q^10 [0 s]
+   116 F1 l=2 B*  difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(27) -> f(29): first nonzero at Q^5 [0 s]
+   116 F3 l=1 A*  difference: zero up to Q^18599 (largest |coefficient| of a side 9); control f(31) -> f(33): first nonzero at Q^4 [0 s]
+   116 F3 l=1 B*  difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(25) -> f(27): first nonzero at Q^6 [0 s]
+   116 F3 l=2 A*  difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(25) -> f(27): first nonzero at Q^6 [0 s]
+   116 F3 l=2 B*  difference: zero up to Q^18599 (largest |coefficient| of a side 9); control f(17) -> f(19): first nonzero at Q^9 [0 s]
+   117 l=1 A*     difference: zero up to Q^18599 (largest |coefficient| of a side 9); control f(19) -> f(21): first nonzero at Q^8 [0 s]
+   117 l=1 B*     difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(5) -> f(7): first nonzero at Q^14 [0 s]
+   117 l=2 A*     difference: zero up to Q^18599 (largest |coefficient| of a side 8); control f(5) -> f(7): first nonzero at Q^14 [0 s]
+   117 l=2 B*     difference: zero up to Q^18599 (largest |coefficient| of a side 9); control f(33) -> f(35): first nonzero at Q^3 [0 s]
+
+(b) the twelve identities exactly to Q^39999 (fmpz_poly; every product truncated at Q^39999); controls f(a) -> f(a+2)
+   116 F1 l=1 A*  difference: zero up to Q^39999 (largest |coefficient| of a side 12); control f(29) -> f(31): first nonzero at Q^5 [0 s]
+   116 F1 l=1 B*  difference: zero up to Q^39999 (largest |coefficient| of a side 9); control f(15) -> f(17): first nonzero at Q^9 [0 s]
+   116 F1 l=2 A*  difference: zero up to Q^39999 (largest |coefficient| of a side 9); control f(15) -> f(17): first nonzero at Q^10 [0 s]
+   116 F1 l=2 B*  difference: zero up to Q^39999 (largest |coefficient| of a side 12); control f(27) -> f(29): first nonzero at Q^5 [0 s]
+   116 F3 l=1 A*  difference: zero up to Q^39999 (largest |coefficient| of a side 9); control f(31) -> f(33): first nonzero at Q^4 [0 s]
+   116 F3 l=1 B*  difference: zero up to Q^39999 (largest |coefficient| of a side 8); control f(25) -> f(27): first nonzero at Q^6 [0 s]
+   116 F3 l=2 A*  difference: zero up to Q^39999 (largest |coefficient| of a side 8); control f(25) -> f(27): first nonzero at Q^6 [0 s]
+   116 F3 l=2 B*  difference: zero up to Q^39999 (largest |coefficient| of a side 12); control f(17) -> f(19): first nonzero at Q^9 [0 s]
+   117 l=1 A*     difference: zero up to Q^39999 (largest |coefficient| of a side 9); control f(19) -> f(21): first nonzero at Q^8 [0 s]
+   117 l=1 B*     difference: zero up to Q^39999 (largest |coefficient| of a side 8); control f(5) -> f(7): first nonzero at Q^14 [0 s]
+   117 l=2 A*     difference: zero up to Q^39999 (largest |coefficient| of a side 8); control f(5) -> f(7): first nonzero at Q^14 [0 s]
+   117 l=2 B*     difference: zero up to Q^39999 (largest |coefficient| of a side 12); control f(33) -> f(35): first nonzero at Q^3 [0 s]
+
+(c) Theorem 112 and Corollary 8 with a_k, b_k (v103 §1: x_{k+2} = Q^{k+2} x_k + Q x_{k+1}), exactly to Q^2000
+   Theorem 112: (Q)_inf S1[a] = Q^0 N(1,1): holds to Q^2000
+   Theorem 112: (Q)_inf S1[b] = Q^1 N(3,1): holds to Q^2000
+   Theorem 112: (Q)_inf S2[a] = Q^4 N(4,1): holds to Q^2000
+   Theorem 112: (Q)_inf S2[b] = Q^0 N(2,1): holds to Q^2000
+   Theorem 112: (Q)_inf S3[a] = Q^2 N(1,3): holds to Q^2000
+   Theorem 112: (Q)_inf S3[b] = Q^1 N(2,4): holds to Q^2000
+   Theorem 112: (Q)_inf S4[a] = Q^3 N(1,4): holds to Q^2000
+   Theorem 112: (Q)_inf S4[b] = Q^1 N(2,3): holds to Q^2000
+   Corollary 8 + M14: (Q)_inf A* for F1 l=1 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf B* for F1 l=1 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf A* for F1 l=2 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf B* for F1 l=2 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf A* for F3 l=1 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf B* for F3 l=1 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf A* for F3 l=2 from a_k, b_k = theta series of v106: holds to Q^2000
+   Corollary 8 + M14: (Q)_inf B* for F3 l=2 from a_k, b_k = theta series of v106: holds to Q^2000
+   [0 s]
+
+(d) (S): max |theta_{L+g}(A tau) - (c tau + d) theta_{L+g}(tau)| over 6 cosets each, tau with |c tau + d| = 1; 40 digits
+   Gamma(840)                   A = (-691319, -6399539160; -840, -7775879), Im tau = 0.000707: 15m^2+35s^2: 2.43e-28 (values up to 9.69); 6m^2+70s^2: 3.08e-28 (values up to 11.6) [0 s]
+   Gamma(840)                   A = (4898881, 1950331320; 14280, 5685121), Im tau = 6.68e-5: 15m^2+35s^2: 5.31e-28 (values up to 15.1); 6m^2+70s^2: 1.01e-27 (values up to 33.6) [0 s]
+   Gamma(840)                   A = (9802801, 3658405800; 21000, 7837201), Im tau = 4.6e-5: 15m^2+35s^2: 3.63e-33 (values up to 3.89e-23); 6m^2+70s^2: 4.9e-26 (values up to 189.0) [0 s]
+   Gamma(840)                   A = (7738081, -232715280; 22680, -682079), Im tau = 4.11e-5: 15m^2+35s^2: 3.72e-28 (values up to 19.0); 6m^2+70s^2: 5.35e-28 (values up to 48.2) [1 s]
+   Gamma(840)                   A = (2602321, 2299584840; 5040, 4453681), Im tau = 0.00018: 15m^2+35s^2: 3.08e-28 (values up to 58.7); 6m^2+70s^2: 3.44e-28 (values up to 65.7) [1 s]
+   Gamma(840)                   A = (9053521, 3407519640; 13440, 5058481), Im tau = 7.41e-5: 15m^2+35s^2: 1.3e-27 (values up to 54.3); 6m^2+70s^2: 6.28e-28 (values up to 9.24) [2 s]
+   Gamma(840)                   A = (-10038839, 1046742480; -21840, 2277241), Im tau = 3.9e-5: 15m^2+35s^2: 2.82e-28 (values up to 37.5); 6m^2+70s^2: 4.0e-28 (values up to 45.3) [2 s]
+   Gamma(840)                   A = (3819481, -1590904560; 17640, -7347479), Im tau = 3.7e-5: 15m^2+35s^2: 5.01e-29 (values up to 10.7); 6m^2+70s^2: 5.54e-29 (values up to 40.3) [3 s]
+   Gamma(840)                   A = (-5089559, 1950715200; -15120, 5795161), Im tau = 5.78e-5: 15m^2+35s^2: 8.67e-28 (values up to 62.7); 6m^2+70s^2: 4.13e-28 (values up to 55.7) [3 s]
+   Gamma(840)                   A = (-15532439, 1404022200; -23520, 2126041), Im tau = 3.01e-5: 15m^2+35s^2: 3.19e-29 (values up to 0.118); 6m^2+70s^2: 1.58e-27 (values up to 11.0) [4 s]
+   Gamma(420)                   A = (-86939, -374402700; -840, -3617459), Im tau = 0.00107: 15m^2+35s^2: 1.6e-30 (values up to 10.8); 6m^2+70s^2: 0.739 (values up to 12.1) [4 s]
+   Gamma(420)                   A = (-4096259, -477945300; -11760, -1372139), Im tau = 5.97e-5: 15m^2+35s^2: 4.69e-27 (values up to 63.9); 6m^2+70s^2: 0.461 (values up to 0.23) [4 s]
+   Gamma(420)                   A = (3847621, -45242400; 12180, -143219), Im tau = 8.21e-5: 15m^2+35s^2: 5.81e-30 (values up to 22.6); 6m^2+70s^2: 22.7 (values up to 18.1) [4 s]
+   Gamma0(840) minus Gamma(840) A = (8101, 120378; 24360, 361981), Im tau = 3.48e-5: 15m^2+35s^2: 39.2 (values up to 30.3); 6m^2+70s^2: 71.9 (values up to 33.5) [5 s]
+   Gamma0(840) minus Gamma(840) A = (3841, 178808; 12600, 586561), Im tau = 7.93e-5: 15m^2+35s^2: 31.4 (values up to 15.6); 6m^2+70s^2: 23.6 (values up to 17.4) [5 s]
+   Gamma0(840) minus Gamma(840) A = (9071, 288587; 23520, 748271), Im tau = 4.25e-5: 15m^2+35s^2: 1.33 (values up to 0.679); 6m^2+70s^2: 29.0 (values up to 29.0) [6 s]
+   Gamma0(840) minus Gamma(840) A = (5461, 371739; 5880, 400261), Im tau = 0.000145: 15m^2+35s^2: 30.8 (values up to 20.1); 6m^2+70s^2: 50.3 (values up to 31.1) [6 s]
+
+(d) (S): max |theta_{L+g}(A tau) - (c tau + d) theta_{L+g}(tau)| over 6 cosets each, tau with |c tau + d| = 1; 60 digits
+   Gamma(840)                   A = (-691319, -6399539160; -840, -7775879), Im tau = 0.000707: 15m^2+35s^2: 6.3e-49 (values up to 9.69); 6m^2+70s^2: 8.0e-49 (values up to 11.6) [0 s]
+   Gamma(840)                   A = (4898881, 1950331320; 14280, 5685121), Im tau = 6.68e-5: 15m^2+35s^2: 2.27e-47 (values up to 15.1); 6m^2+70s^2: 4.32e-47 (values up to 33.6) [0 s]
+   Gamma(840)                   A = (9802801, 3658405800; 21000, 7837201), Im tau = 4.6e-5: 15m^2+35s^2: 3.81e-53 (values up to 3.89e-23); 6m^2+70s^2: 7.15e-46 (values up to 189.0) [1 s]
+   Gamma(840)                   A = (7738081, -232715280; 22680, -682079), Im tau = 4.11e-5: 15m^2+35s^2: 1.79e-48 (values up to 19.0); 6m^2+70s^2: 2.58e-48 (values up to 48.2) [1 s]
+(a) Theorems 111, 114: coefficient of u_{-kappa} in the rule (k = 2), kappa = 0..40, against the right side, exactly to Q^400
+   Theorem 111, F1(2,1)   kappa = 0..40: all coefficients equal to Q^400; control (right side of the other l): 41 of 41 coefficients differ [0 s]
+   Theorem 111, F1(2,2)   kappa = 0..40: all coefficients equal to Q^400; control (right side of the other l): 41 of 41 coefficients differ [1 s]
+   Theorem 111, F3(2,1)   kappa = 0..40: all coefficients equal to Q^400; control (right side of the other l): 40 of 41 coefficients differ [1 s]
+   Theorem 111, F3(2,2)   kappa = 0..40: all coefficients equal to Q^400; control (right side of the other l): 40 of 41 coefficients differ [1 s]
+   Theorem 114, A3(2,1)   kappa = 0..40: all coefficients equal to Q^400; control (right side of the other l): 41 of 41 coefficients differ [1 s]
+   Theorem 114, A3(2,2)   kappa = 0..40: all coefficients equal to Q^400; control (right side of the other l): 41 of 41 coefficients differ [1 s]
+
+(b) Lemma P83: z00 z10 - Q z01 z11 - 1: zero to Q^3000 [11 s]
+
+(c) Lemmas P87, P88 (Pascal-rule identities, Schur's polynomials), Theorem 118 (Rogers' identities as theta series)
+   P87 (a): P(N) = 1 for N = 0..200: exceptions []
+   P87 (b): (R00), (R01), (R10), (R11) for j = 0..99: exceptions []
+   P88: D_k, e_k (Schur's sums) against the recursion for k = 1..200: exceptions [] [47 s]
+   Theorem 118: (Q)_inf z00 = T_2: holds to Q^3000
+   Theorem 118: (Q)_inf z01 = T_3: holds to Q^3000
+   Theorem 118: (Q)_inf z10 = T_1: holds to Q^3000
+   Theorem 118: (Q)_inf z11 = T_4: holds to Q^3000
+   [58 s]
+
+(d) Theorem 115: (Q)_inf w+[a], w+[b], w-[a], w-[b] against N(1,2), N(3,2), Q^3 N(4,2), N(2,2)
+   w+[a]: holds to Q^1999
+   w+[b]: holds to Q^1999
+   w-[a]: holds to Q^1999
+   w-[b]: holds to Q^1999
+   [6 s]
+(a) Theorem 119: largest entry of m(z) W1 - W2 m(-1/z) and of m(z+1) - D2 m(z) D1^-1, relative to the largest entry of m
+    |W1^2 - 1| = 1.34e-51, |W2^2 - 1| = 6.68e-51 (50 digits)
+   z = (0.37 + 0.05j)  (Im z = 0.05, Im(-1/z) = 0.36, 50 digits): S 2.37e-50, T 8.61e-51; |m| = 0.988; controls: W2 rows (3,3),(3,1) exchanged 0.838, without eps_a 1.4 [0 s]
+   z = (-0.81 + 0.08j) (Im z = 0.08, Im(-1/z) = 0.12, 50 digits): S 2.3e-50, T 4.86e-51; |m| = 0.87; controls: W2 rows (3,3),(3,1) exchanged 1.79, without eps_a 1.72 [0 s]
+   z = (3.4 + 0.6j)    (Im z = 0.6, Im(-1/z) = 0.05, 40 digits): S 3.02e-40, T 3.61e-40; |m| = 1.13; controls: W2 rows (3,3),(3,1) exchanged 0.916, without eps_a 1.06 [0 s]
+   z = (-0.12 + 1.3j)  (Im z = 1.3, Im(-1/z) = 0.76, 40 digits): S 2.54e-41, T 4.48e-41; |m| = 1.37; controls: W2 rows (3,3),(3,1) exchanged 0.765, without eps_a 1.12 [0 s]
+   z = (0.55 + 0.3j)   (Im z = 0.3, Im(-1/z) = 0.76, 40 digits): S 2.21e-40, T 1.25e-40; |m| = 1.04; controls: W2 rows (3,3),(3,1) exchanged 1.43, without eps_a 1.46 [0 s]
+   z = (-0.4 + 0.45j)  (Im z = 0.45, Im(-1/z) = 1.2, 40 digits): S 7.42e-41, T 5.56e-41; |m| = 1.06; controls: W2 rows (3,3),(3,1) exchanged 1.4, without eps_a 1.59 [0 s]
+
+(b) the classical formulas of the proof (40 digits)
+   |S^2 - 1| = 1.93e-40
+   z = (0.31 + 0.22j): eta(-1/z) vs sqrt(z/i) eta(z): 4.25e-41; theta_a(-1/z) vs sqrt(z/i) S theta(z), worst of 17 relative to max |theta_k(z)|: 3.05e-41 [0 s]
+   z = (-1.7 + 0.4j): eta(-1/z) vs sqrt(z/i) eta(z): 5.02e-41; theta_a(-1/z) vs sqrt(z/i) S theta(z), worst of 17 relative to max |theta_k(z)|: 5.22e-41 [0 s]

@@ -1,0 +1,5 @@
+
+(b) the classical formulas of the proof (40 digits)
+   |S^2 - 1| = 1.93e-40
+   z = (0.31 + 0.22j): eta(-1/z) vs sqrt(z/i) eta(z): 4.25e-41; theta_a(-1/z) vs sqrt(z/i) S theta(z), worst of 17 relative to max |theta_k(z)|: 3.05e-41 [0 s]
+   z = (-1.7 + 0.4j): eta(-1/z) vs sqrt(z/i) eta(z): 5.02e-41; theta_a(-1/z) vs sqrt(z/i) S theta(z), worst of 17 relative to max |theta_k(z)|: 5.22e-41 [0 s]
