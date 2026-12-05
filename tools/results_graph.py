@@ -145,8 +145,26 @@ for nid, v, text in blocks:
     if n['status'] == 'stated' and v == n['v'] and re.search(r'\*Proof[.*]|\*\*Proof[.*]|^Proof\.', text, re.M):
         n['status'] = 'proved'; n['inferred'] = True
 edges = set(); guesses = set()
+def later_sentences_removed(text, v):
+    # In the body of a result, a sentence or a parenthesis that names a later addendum reports later work ('is proved
+    # in v83 by a different route: ... Lemma U0 of v31 ...', 'v96 proves M10: ... Proposition M of v24', 'With v73,
+    # Theorem 63 holds given ...', '(Theorem 116 of v106, Observation M14 of v103)'); the results it names belong to
+    # that later work or to another result, not to the result whose text it stands in, and are left out.  The bold
+    # header of the result is kept whole: its label says what the result rests on ('proved, given Corollary 8 of v104,
+    # Theorem 118 of v107'; 'proved in v73: it is the first form of Theorem 49 of v65').  Sentences are split at '.'
+    # only: a clause after ':' or ';' belongs to the report it continues ('is proved in v83 by a different route: the
+    # difference equations ..., Lemma U0 of v31'; 'Done in v91 (...); it does not remove Theorem 64').
+    def later(u): return any(int(x or y) > v for x, y in re.findall(r'addendum-v(\d+)\.md|\bv(\d+)\b', u))
+    h = re.match(r'\s*(?:\d+\.\s*)?\*\*.*?\*\*', text, re.S)
+    head, body = (text[:h.end()], text[h.end():]) if h else ('', text)
+    out = [head]
+    for sent in re.split(r'(?<=\.)\s+|\n', body):
+        if later(sent): continue
+        out.append(re.sub(r'\([^()]*\)', lambda m: '()' if later(m.group(0)) else m.group(0), sent))
+    return ' '.join(out)
 for nid, v, text in blocks:
     refs = []
+    text = later_sentences_removed(text, v)
     for m in REF1.finditer(text): refs.append((m.group(1), m.group(2), m.group(4)))
     for m in REFN.finditer(text):
         kind = KPL[m.group(1)]
