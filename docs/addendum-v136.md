@@ -1,4 +1,4 @@
-# Mock theta search: addendum v136 (k = 4: the collapse holds term by term, with four explicit kernel weights that are finite sums; numerical, with another model)
+# Mock theta search: addendum v136 (k = 4: the collapse holds term by term, with four explicit kernel weights that are finite sums; numerical here, proved in v137 to v141; with another model)
 
 Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the messages to and from another model, ChatGPT). After `addendum-v135.md` ChatGPT turned to the kernels for k = 4, which v125 §3 (d) had only as numerical ranks. Who did what: ChatGPT first tried to sum the innermost index at generic t (a ₄φ₄, set aside), then derived the coefficient of u_{−κ} in the form below, ran the tests proposed here and found the ranks, the basis rows, the polynomials and the Casoratians; the order of the steps (coefficient of u_{−κ} first, as in the proof of Theorem 125), the reasons why no single summation closes the finite sum, and the test of the rank term by term are from this session. All numbers below were recomputed here with my own code, directly from the rule of v101 (`psi_star/v136/`).
 

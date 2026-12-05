@@ -14,7 +14,7 @@ Notation of v103, v104: z₀₀, z₀₁, z₁₀, z₁₁ Rogers' series; N(r, 
 
 ## 0. Summary
 
-1. **Theorem 116 (proved, given Corollary 8 of v104, Theorem 118 of v107 for Rogers' identities, Schoeneberg's theorem on theta series of cosets and the valence formula (for their sources see the remark of 3 Dec 2026 at the top), and an exact computation to Q¹⁸⁵⁰⁰).** Observation M14 of v103 holds: for k = 2,
+1. **Theorem 116 (proved, given Corollary 8 of v104, Theorem 118 of v107 for Rogers' identities, Schoeneberg's theorem on theta series of cosets and the valence formula (for their sources see the paragraph on the classical theorems at the top, and §2), and an exact computation to Q¹⁸⁵⁰⁰).** Observation M14 of v103 holds: for k = 2,
 
    | | (Q)∞𝒜\* | (Q)∞ℬ\* |
    |---|---|---|

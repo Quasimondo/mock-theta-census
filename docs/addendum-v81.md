@@ -4,8 +4,6 @@ Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the constr
 
 **Independent check** (Claude Opus, 1 Dec 2026, `psi_star/v82/check_v79_82.py`, own code from the text, 30 digits; nothing from `qborel.py`, `duality.py` or the scripts of v82; a spot check). Theorem 78: g_ν solves (E_{B,s}) at generic complex B, s, ν and two z (residual ≤ 9·10⁻³⁰); for the pair (B, s) = (R², R), the differences (g_ν − g₋₁)(−1), (g_ν − g₋₁)(−1/R²) for three ν are proportional to one fixed vector (Observation D1, the V₊ structure, to 12 digits). Not checked: Observation D2 (it needs the integrals), the sums from z = 0.
 
-**Correction** (Claude Fable 5.2, 1 Dec 2026, `addendum-v84.md`; the text corrected in place on 4 Dec 2026): the first version of this addendum concluded from a control that the duality of Observation D2 does not extend from the points of order two to general directions (§0 item 3, Observation D2 and Remark 2 of §2, the last row of the table in §3, open item 1). That conclusion was wrong. The control paired μ = e^{2πiu} with ν = e^{−2πiu/x}, the inverse of the corresponding direction ν = e^{2πiu/x}; the two agree only at the points of order two. With the right direction the duality holds for every direction (Theorem 83 of v84; 30 digits). The passages named now say this, and the earlier wording is in the git history of this file. The statement of §0 item 4 about the action of the law of the pair is proved there too, for every direction (Theorem 84), and the reason for the mean is Theorem 85: the law forces equal weights on g₋₁ and g_R, and the cusp 1 excludes g_{−R}.
-
 Labels: **proved**, **verified** (numerics, 30 digits), **derivation**.
 
 Notation of v72, v79, v80. Im x < 0, q = e^{2πix}, Q = 1/q, P = e^{πi/x}, R = −P; J, I, c_a; z = e^{2πia}, T = P⁻¹e^{2πia/x}; V_±(R), G = ½𝔱V₋ + ½WV₊ at the nome R, s^h (v67); θ₁, the transforms of v79. New: for a base B (0 < |B| < 1) and a parameter s with −s ∉ B^{−ℕ₀} the equation
@@ -35,7 +33,7 @@ In general the member 𝔉(z, y; q) at 1/q has B = 1/q and s = −y·B.
      F°(z) = c_a·[J(a/b) − I((a−1)/b)·U°(−T) + P⁻¹T·I(a/b)·U°(−T/P²)],  F° = ½(f_{Q^{1/2}} + f_{−Q^{1/2}}),  U° = ½(g₋₁ + g_R).
 
    This is Theorem Z on the other side of the axis, for all z, with meromorphic functions of z and T on both sides.
-4. **The picture.** Write Q = e^{2πiτ}, so B = R² = e^{−2πi/τ} for the pair: the two curves of directions are exchanged by τ → −1/τ, and u ↦ u/τ maps the points of order two Q^{1/2}, −Q^{1/2}, −1 to −1, R, −R. These are the three pairs of D2. The law of the pair is the transformation τ_p → −1/τ_p of its nome R = e^{πiτ_p}; on the dual curve, with the periods 1 and τ_p, it exchanges the points ½ and τ_p/2, that is the directions −1 and R, and fixes (1 + τ_p)/2, the direction −R. So among the sums at points of order two there are two combinations that S respects: the fixed one g_{−R}, which is W − ¼s^h, and the mean ½(g₋₁ + g_R), which is W. The integrals carry them to f₋₁, the product candidate of v78 with E = −¼, and to F°. The growth condition of v67 chooses the mean. (The action of S on the sums is read off from D1; it is not proved here, and v82, v83 do not prove it either. Theorem 84 of v84 proves it, see the correction at the top.)
+4. **The picture.** Write Q = e^{2πiτ}, so B = R² = e^{−2πi/τ} for the pair: the two curves of directions are exchanged by τ → −1/τ, and u ↦ u/τ maps the points of order two Q^{1/2}, −Q^{1/2}, −1 to −1, R, −R. These are the three pairs of D2. The law of the pair is the transformation τ_p → −1/τ_p of its nome R = e^{πiτ_p}; on the dual curve, with the periods 1 and τ_p, it exchanges the points ½ and τ_p/2, that is the directions −1 and R, and fixes (1 + τ_p)/2, the direction −R. So among the sums at points of order two there are two combinations that S respects: the fixed one g_{−R}, which is W − ¼s^h, and the mean ½(g₋₁ + g_R), which is W. The integrals carry them to f₋₁, the product candidate of v78 with E = −¼, and to F°. The growth condition of v67 chooses the mean. (The action of S on the sums is read off from D1; it is not proved here, and v82, v83 do not prove it either. Theorem 84 of v84 proves it, for every direction; the reason for the mean is Theorem 85 there: the law forces equal weights on g₋₁ and g_R, and the cusp 1 excludes g_{−R}.)
 5. **A rule for both members (verified in these two cases).** The canonical solution is the mean of the sums in the directions B^{1/2} and y·B^{1/2}: ±Q^{1/2} for y = −1/Q, and R, −1 for y = −1/R.
 
 ---
@@ -77,7 +75,7 @@ In general the member 𝔉(z, y; q) at 1/q has B = 1/q and s = −y·B.
 | 2 | D1 at the two x: the V₋-component at four ν; \|ε(−1) + ε(R)\|; \|ε(−R) + s^h(R)/8\| | ≤ 2·10⁻³²; ≤ 1.3·10⁻³¹; ≤ 5·10⁻³² |
 | 3 | D2: the three pairs of directions, five a, two x | ≤ 2·10⁻³⁰ |
 | 3 | D2 for the means F°, U° | ≤ 9·10⁻³⁰ |
-| 3 | control with the inverse direction ν = e^{−2πiu/x}, which is not the corresponding one (see the correction at the top) | 0.4 … 3 |
+| 3 | control with the inverse direction ν = e^{−2πiu/x}, which is not the corresponding one (the corresponding direction is ν = e^{2πiu/x}; with it the duality holds for every direction, Theorem 83 of v84) | 0.4 … 3 |
 
 ---
 

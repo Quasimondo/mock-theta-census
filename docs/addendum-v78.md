@@ -102,7 +102,7 @@ Q = 0.2, 300 digits (Ψ_i, Υ_i, ν_i at negative i are differences of terms of 
 
 1. A condition on the solutions of (R) that fixes the constant without the theta group: the reason for the symmetric condition of Remark 3 of §1, or a summation of the divergent series Σ c_n zⁿ (in the sense of q-Borel and q-Laplace transforms, where sums over a lattice with theta weights occur) whose average over two directions is the canonical solution. Not examined here. Taken up in v79: the q-Borel sum of the divergent series of the other half in the direction μ is the solution Ψ − m(1, Q, μ)·ν (Theorem 77 there). The canonical solution is the mean of the sums in the directions ±Q^{1/2}, and the product candidate of §2 is the sum in the direction −1. The symmetric condition of Remark 3 in §1 is that mean. Why the integrals give it is still Theorem 66.
 2. That the other side defined by the integrals has the two expansions for all lattice points, i.e. that Ψ̂_i is the other side of F at z = −q^{−i} for every i.
-3. Unchanged: Theorem 66 and Lemma P39 in the picture of the generating functions; the modular completion of the coefficients (v77); the Borel structure of v74; the bounded remainder at R → +1 (later remark of v71).
+3. Unchanged: Theorem 66 and Lemma P39 in the picture of the generating functions; the modular completion of the coefficients (v77); the Borel structure of v74; the bounded remainder at R → +1 (v71 §3, the paragraph on the exponent in (b)).
 4. An independent check.
 
 ## Scripts

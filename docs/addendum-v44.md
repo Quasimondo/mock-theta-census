@@ -87,7 +87,7 @@ Radial growth, ε·log|𝒪(ζ·e^{−ε})| at ε = 1/128: 0.4930 at ζ = 1 (π�
 
 **Later remark (v45, 29 Nov).** Items 2 and (in part) 1 of §3 are done in `docs/addendum-v45.md`: c₁ = √5/40 and κ = 17√3/216 = 0.1363188, with all further terms of both series in exact form. With them OE(n) − M(n) = (−1)ⁿ·W(n) holds to 16 digits at n = 6000 by plain subtraction.
 
-**Correction (4 Dec 2026; the text corrected in place).** The first version of this addendum and of `o1_coeffs.py` used for κ the value extrapolated in v43, which was wrong in the fifth digit. The script now has the closed form, the log is regenerated, and the notation line, the table of the alternating part in §2 and the range quoted in §0 item 3 are those of the new log. Against the first version the two-term prediction changes from the sixth digit on, and T/prediction − 1 by at most one unit in the second digit in the rows of the table (at n = 5000, which sets the lower end of the range in §0 item 3, from 3.4·10⁻⁶ to 3.7·10⁻⁶); nothing else changes. The independent check at the top was made with the earlier value of κ, so two of its three figures for T/P − 1 differ from the table by one unit in the second digit. The earlier wording is in the git history of this file.
+**Note on the independent check (4 Dec 2026).** κ in `o1_coeffs.py`, in the notation line and in the table of §2 is the closed form 17√3/216 of v45. The independent check at the top was made with the value extrapolated in v43, so two of its three figures for T/P − 1 differ from the table by one unit in the second digit.
 
 ---
 

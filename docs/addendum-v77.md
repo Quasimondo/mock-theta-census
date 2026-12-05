@@ -115,7 +115,7 @@ with Λ₀ = ½G + Σ_{k≥1} Q^{k(k+1)/2}(ρ_{−k} + ρ_k)/(1 + Qᵏ) and Λ�
 1. Theorem 66 in this picture (Remark 2), and a reason for the constant ĉ that does not go through the integrals: why the mean at ±q^{1/2}. Taken up in v78: the rigid component Y is forced by the two divergent expansions of the image of the functional equation of F (Theorem 76 there). The constant ĉ is not: the solutions that remain differ by terms beyond all orders, and 2(−Q;Q)²∞σ^h = −4ĉ, so the constants of the candidates are ĉ·(1 + 4E(Z)) (Proposition V there).
 2. The other indices (Remark 4; taken up in v78), and the same for the half-integer lattice with signed weights ((I2) of v59, proved in v61).
 3. The modular completion of the Laurent coefficients of E(z)·[ĉ − (J₁³/(4ψ²))T(z)²], and from it the law of Ψ₁°, Ψ₀° under Q → the other cusps; whether this theta quotient or the series 2Ψ₁°, 2Ψ₀°/Q are in the literature.
-4. Unchanged: whether another principle fixes the bilateral sum (v75); the Borel structure of v74; a proof that W(e^{−ε}) − ¼ρ₊ stays bounded (later remark of v71).
+4. Unchanged: whether another principle fixes the bilateral sum (v75); the Borel structure of v74; a proof that W(e^{−ε}) − ¼ρ₊ stays bounded (v71 §3, the paragraph on the exponent in (b)).
 5. An independent check.
 
 ## Scripts

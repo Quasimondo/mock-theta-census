@@ -1,4 +1,4 @@
-# Mock theta search: addendum v100 (a first search for a q-hypergeometric form of the negative halves at k = 2: not found; the recipe that gives the double sum at k = 1 from the Bailey pair of the paper fails at k = 2)
+# Mock theta search: addendum v100 (a first search for a q-hypergeometric form of the negative halves at k = 2: not found here, found in v101 by another rule; the recipe that gives the double sum at k = 1 from the Bailey pair of the paper fails at k = 2)
 
 Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of `addendum-v99.md`: generalise the double sum of v92, which is the negative half for k = 1 (Theorem 103 of v96), to k = 2. No formula was found. This addendum records the target series, one recipe that reproduces the case k = 1 exactly and fails for k = 2, and two repairs of it that were tested and fail. Scripts and output are in `psi_star/v100/`.
 

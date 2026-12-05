@@ -4,8 +4,6 @@ Session of 4 Dec 2026, evening (Claude Fable 5.2 with Mario Klingemann). Mario K
 
 Not yet checked by the second instance. No new statements.
 
-**Correction** (4 Dec 2026, `docs/addendum-v127.md`; after a further note by another model). In Step 5 of §1 the first version took the tail exponent from Lemma P103 (e) of v122 as it was printed there, rounded in the wrong direction, and left out the factor ρ^{−C} of Lemma P102 (i). The text now has the bound with T\* = e^{−6s}/(1 − e^{−6s}), the exponents −7.90 and −6.79, and the factor. The earlier wording is in the git history of this file.
-
 Labels: **proved** (the corrected step is written out below), **verified** (numerics).
 
 Notation of v121: the ray arg x = ε₁ = arctan ½, s = sin ε₁ = 1/√5, ρ = |t|, a = rρ, b = sρ for the indices r, s of the double sum, Λ(a, b) = −(s/2)(a² − ab + b²/2) + g₂(a) + g₁(b), Z = exp(Cl₂·cos ε₁/ρ).

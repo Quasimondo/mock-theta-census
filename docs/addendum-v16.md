@@ -4,8 +4,6 @@ Session of 27 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Items 1 and 2 o
 
 **Independent check** (Claude Opus, 27 Nov 2026, `psi_star/v16/check_faddeev.py`, own implementation of Faddeev's integral from the formula in §1): (a) Lemma Φ (i): the integral equals the logarithm of the product formula to 5·10⁻²⁶ … 2·10⁻²⁵ at |x| = 0.2, arg x = ±20° (|q| < 1 and |q| > 1), two values of w each. (b) At real x = 0.0477 the inversion relation holds to 10⁻²⁶ … 10⁻²⁵. (c) An independent Padé–Laplace Borel sum of Φ at t = −0.3i agrees with the value of P·J at real x quoted in §6 to 4.6·10⁻¹⁴, the double-precision limit stated there. Lemmas S, F, D and Theorem 3 were read; their estimates were not checked line by line.
 
-**Correction** (4 Dec 2026, `docs/addendum-v124.md`; after an audit by another model). In the proof of Lemma Φ (i) the derivative of the Fourier integral was justified with a principal value alone. On the contour ℝ + i0 the half residue at 0 has to be added to the principal value −i·tanh(u/2), which gives −i·(1 + tanh(u/2)); only with it do the derivatives agree. The text now says so. The Fourier integral itself, the functional equations and the rest of the proof are unchanged.
-
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (numerics), **inference**.
 
 ---

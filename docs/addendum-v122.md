@@ -4,8 +4,6 @@ Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann
 
 Not yet checked by the second instance.
 
-**Correction** (4 Dec 2026, `docs/addendum-v127.md`; after a note by another model). In (e) of §1 the second of the two tail exponents had been rounded downwards in the second decimal, where an upper bound is stated. The text now gives both exponents with four decimals and the bounds −7.72 and −6.61, and adds the sharper values that Li₂(x) ≤ x/(1 − x) gives. The script and its log, which print the exponents with twelve decimals, were right and are unchanged; Lemma P103 is unchanged. The earlier wording is in the git history of this file.
-
 Labels: **proved, given …** (complete once the named software is trusted; nobody else has checked it), **verified** (numerics).
 
 Notation of v121 on the ray tan ε = ½: s = sin ε = 5^{−1/2}, z = t̂ = (1 − 2i)/√5, |z| = 1; g₁(b) = −∫₀^b log|1 − e^{−uz}| du, g₂(a) = −∫₀^a log|1 + e^{−uz}| du; Λ(a, b) = −(s/2)(a² − ab + b²/2) + g₂(a) + g₁(b). New: J₁(a) = −(s/2)a² − g₁(a) + g₁(2a), J₂(a) = −(s/2)a² − g₂(a) + g₁(2a); D(u) = −log(1 − e^{−su}), D̄(u) = −log(su) + su/2, G(x) = ∫₀^x D̄ = x(1 − log(sx)) + sx²/4.

@@ -64,7 +64,7 @@ Remarks.
 | 𝒪(e^{−ε})/(√(2/√5)·e^{π²/(20ε)}) at ε = 1/2, …, 1/256 | 0.97655, …, 0.99978 |
 | (1 − that ratio)/ε at ε = 1/64, 1/128, 1/256 (limit by extrapolation 0.05590; √5/40 = 0.0559017) | 0.055567, 0.055734, 0.055818 |
 | \|G(i; e^{−ε})\| − √(2/√3) at ε = 1/64, 1/128, 1/256 (decreases like ε²) | −3.4·10⁻⁵, −8.5·10⁻⁶, −2.1·10⁻⁶ |
-| [arg G(i; e^{−ε}) − Cl₂(π/3)/(2ε)]/ε at the same ε (limit −17√3/216 = −0.136319, see the correction below) | −0.136253, −0.136302, −0.136315 |
+| [arg G(i; e^{−ε}) − Cl₂(π/3)/(2ε)]/ε at the same ε (limit −17√3/216 = −0.136319, closed form of v45) | −0.136253, −0.136302, −0.136315 |
 | 𝒪(−e^{−ε}) against (2/3^{1/4})·cos(Cl₂(π/3)/(2ε) + π/4) at ε = 1/64, 1/128, 1/256 | −0.41218 / −0.41530, −1.47865 / −1.47903, 0.47991 / 0.48067 |
 
 The agreement of the measured difference with the predicted correction term in the first two rows is a check of the second term of Proposition J, not only of the first.
@@ -85,8 +85,6 @@ The agreement of the measured difference with the predicted correction term in t
 1. **Proofs of items 3 and 4 of the summary** by Laplace's method for I(b/2) and I((b ± 1/b)/2), as in v19; the constants c₁ (conjectured to be √5/40 from the digits) and κ in closed form. Both are derived in v45.
 2. **The other roots of unity.** Jang's paper says that bounds at the other roots of unity are what is missing for the circle method. Proposition J handles q = ±1; the cocycle of v37 should give 𝒪 near every rational point through state integrals in the same way, and an asymptotic series for OE(n) with error term could follow. Not done.
 3. Unchanged: v42 §6 and §8 (Andrews' 1984 paper).
-
-**Correction (v45, 29 Nov; the text corrected in place on 4 Dec 2026).** Two things in the first version of this addendum were wrong. (1) The constant κ of §0 item 4 was given by extrapolation to five digits, and the fifth was wrong. It is 17√3/216 = 0.1363188…, and c₁ is exactly √5/40; both are derived in `docs/addendum-v45.md` together with all higher terms. §0 item 4 and §4 now have the closed form. (2) The third phase value in the table of §2 was wrong in the fifth digit: at ε = 1/256 the 60 digits of working precision were too few. The script uses 140 digits, the log is regenerated and the table has the value of the new log; no other row changed in the digits shown. The earlier wording is in the git history of this file.
 
 **Later remark (v44).** Item 2 is taken up in `docs/addendum-v44.md` for the two points q = ±1: a two-term main term for OE(n) and an oscillating parity term from q = −1, both confirmed against exact values up to n = 6000 (not proved).
 

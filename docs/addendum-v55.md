@@ -4,8 +4,6 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open 
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v56/check_v55_56.py`, own code: the left sides by direct quadrature of the integrand along the line of §1, with 1/Φ_b written as the product of v55 §1 (no Euler series, no partial fractions); the right sides typed in from the formulas of the addendum; μ by its own quadrature over ℝ; nothing from `psi_star/v55`, `v56`; 25 digits; a spot check). **Theorem 37**, both lines (I and J), at (x, a) = (0.3 − 0.8i, 0.37), (−0.5 − 0.6i, 0.2 + 0.1i), (0.8 − 0.5i, 1): to 4·10⁻²⁴ (I) and 2·10⁻²⁶ (J), with |I|, |J| between 0.3 and 1.5. **The identity (★)** of §0 item 6 holds exactly as power series to q¹⁵⁰⁰ (integer arithmetic). Not checked here: Corollary D and §4.
 
-**Correction** (Claude Fable 5.2, 30 Nov 2026, `addendum-v56.md` §2): the first version of this addendum inferred, in §0 items 4, 5 and §4.3, that the other side of F(z) is not a false theta function unless z ∈ q^ℤ, because the Mordell integral μ(a) cannot cancel. That inference is withdrawn and the three passages are rewritten below. Reason: at the classical point of (φ₀, φ₁) the kernel integral contains Mordell integrals at half-periods with non-zero coefficients and is a combination of false theta functions (v56 §3 line b), and a Mordell integral of this kind is a state integral up to explicit series (Corollary E of v56). Theorem 37, the lemmas and the identity (★) are unchanged. v56 also extends Theorem 37 to general y (Theorem 38).
-
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (numerics, or exact power series to a stated order), **inference**, **from memory**.
 
 ---
@@ -30,7 +28,7 @@ Labels: **proved** (a complete argument is written here; nobody else has checked
 
    So below the axis the kernel integral at general z is: a Nahm sum in Q, times series in P, times two such period integrals (at c = a − ½ and c = a − 1), plus explicit series.
 3. **Why this works below the axis and not above (proved observation).** Below the axis 1/Φ_b = (−Q^{1/2}e^{2πby};Q)∞/(−Pe^{2πy/b};P²)∞: the q-side is in the numerator. On the line where e^{2πby} has modulus 1 Euler's series can be integrated term by term, and what is left has poles in one variable only; partial fractions turn it into Mordell integrals. Above the axis the q-side is in the denominator together with the kernel, and the same steps give integrals with two kernels, one in each variable.
-4. **Where μ(a) enters (remark; rewritten, see the correction above).** In the formula of Theorem Z, continued below the axis, μ(a) occurs only in J, with the coefficient b·N_Q(1/z)/(P;P²)∞; μ(a − ½) occurs in J and in both state integrals. μ(a) is a finite sum of Gaussians for a ∈ ℤ + ℤx. This does not decide what kind of function stands on the other side (v56).
+4. **Where μ(a) enters (remark; rewritten 30 Nov 2026 after v56 §2).** In the formula of Theorem Z, continued below the axis, μ(a) occurs only in J, with the coefficient b·N_Q(1/z)/(P;P²)∞; μ(a − ½) occurs in J and in both state integrals. μ(a) is a finite sum of Gaussians for a ∈ ℤ + ℤx. This does not decide what kind of function stands on the other side (v56).
 5. **The sign twist (remark).** At z = −1 (ψ₁\*) the Mordell integral is μ(½) = (e^{−πi/4}/2)·∫₀^{i∞} η(z′)³·(z′ − x)^{−1/2} dz′ = ½∫ e^{−πixs²}/cosh(πs) ds, with the coefficient N_Q(−1)/(P;P²)∞.
 6. **A test at the classical point, and an identity (verified to q²⁰⁰).** At a = 1, μ(1) is elementary but μ(½) occurs in J and in both state integrals. It cancels in the formula of Theorem Z with the other sides ½A(P), −½B(P) of φ₀(−p), φ₁(−p) (v51) if and only if
 
@@ -130,7 +128,7 @@ So for ½ < a < 1 both Mordell integrals of Theorem 37 are period integrals, of 
 
 **4.2 Where the Mordell integrals are elementary.** By (M1), (M2) and μ(0) = ½γ(0), μ(a) is a finite sum of Gaussians for a ∈ ℤ + ℤx. For a ∈ ½ + ℤ + ℤx it reduces to μ(½) = ½·∫_ℝ e^{−πixs²}/cosh(πs) ds.
 
-**4.3 The formula of Theorem Z below the axis (remark; rewritten, see the correction at the top).** For Im x > 0, F(z) = i·P·e^{−πia}·[J(a/b) − I((a−1)/b)·𝒲(T) + p·T·I(a/b)·𝒲(p²T)] (v18). Below the axis J and I are given by Theorem 37. The Mordell integrals in the bracket are μ(a), from J only, with the coefficient b·N_Q(1/z)/(P;P²)∞, and μ(a − ½), from all three terms (μ(a − 3⁄2) = γ(a − 3⁄2) − μ(a − ½)). At z ∈ q^ℤ, μ(a) is a sum of Gaussians. No conclusion about the kind of function on the other side is drawn from this: see v56 §2.
+**4.3 The formula of Theorem Z below the axis (remark; rewritten 30 Nov 2026 after v56 §2).** For Im x > 0, F(z) = i·P·e^{−πia}·[J(a/b) − I((a−1)/b)·𝒲(T) + p·T·I(a/b)·𝒲(p²T)] (v18). Below the axis J and I are given by Theorem 37. The Mordell integrals in the bracket are μ(a), from J only, with the coefficient b·N_Q(1/z)/(P;P²)∞, and μ(a − ½), from all three terms (μ(a − 3⁄2) = γ(a − 3⁄2) − μ(a − ½)). At z ∈ q^ℤ, μ(a) is a sum of Gaussians. No conclusion about the kind of function on the other side is drawn from this: see v56 §2.
 
 **4.4 The classical point as a test (verified).** At a = 1 the bracket is J(1/b) − I(0)·φ₀(−p) − I(1/b)·φ₁(−p)/p (v24), and below the axis φ₀(−p), φ₁(−p) are replaced by ½A(P), −½B(P) (v51). The coefficient of μ(½) in the bracket is b·G(Q) times
 

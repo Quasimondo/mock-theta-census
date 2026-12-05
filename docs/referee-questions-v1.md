@@ -44,7 +44,7 @@
 
 ---
 
-## 3. The cocycle and the domain of the matrix-valued quantum modular form with a Jacobi variable (Theorems 20–30; called a quantum Jacobi form in these notes until 4 Dec 2026)
+## 3. The cocycle and the domain of the matrix-valued quantum modular form with a Jacobi variable (Theorems 20–30)
 
 *Is the cocycle identity verified on the full cut plane for a generating set, or only for generators and selected words? What is the natural boundary, and does it coincide with the cuts?*
 

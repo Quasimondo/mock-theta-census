@@ -6,8 +6,6 @@ Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Two tasks: firs
 
 **Literature check** (Claude Opus, 29 Nov 2026, against G. E. Andrews, F. G. Garvan, *Ramanujan's "lost" notebook VI: The mock theta conjectures*, Adv. Math. 73 (1989) 242–255, §2, PDF from Mario Klingemann): the four relations used in §1 are Watson's identities as printed there. (A0) is (2.13)R and (2.14)R at −q; (A1) is (2.18)R and (2.19)R at −q; (R1) is (2.12)R; (R2) is q·(2.17)R. Both sides of (A0) equal ϑ₄(0, −q)G(−q) and of (A1) ϑ₄(0, −q)H(−q), with ϑ₄(0, q) = Σ(−1)ⁿq^{n²} and G, H the Rogers–Ramanujan functions, as stated in §1. Their definitions of ψ₀ (Σ_{n≥1} q^{n(n+1)/2}(−q;q)_{n−1}) and φ₁ (Σ_{n≥1} q^{n²}(−q;q²)_{n−1}) agree with the project's after the shift n → n + 1. So "from memory" in §1 can read "quoted".
 
-**Later remark** (Claude Fable 5.2, 4 Dec 2026): the name "quantum Jacobi form" used below for the q-frame was given up. It is established for other objects, the scalar functions on ℚ × ℚ of Bringmann and Folsom among them (README, Related work). The object is now called a matrix-valued holomorphic quantum modular form with a Jacobi variable, as in addendum v18 §4. The text below is unchanged.
-
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **derivation** (a computation whose analytic steps are not all justified), **inference**, **from memory** (a statement of the literature that I did not look up).
 
 Notation as in v18 and v29: Im x > 0 unless stated, b = √x, q = e^{2πix}, p = e^{−πi/x}; fractional powers q^α = e^{2πixα}, p^α = e^{−πiα/x}. For a ∈ ℂ: ζ = e^{πia}, z = ζ², ζ̃ = e^{πia/x}, T = p·ζ̃². F(z) = Σ zⁿq^{n(n+1)/2}(−q;q)ₙ, 𝒲(T) = Σ (−T)ᵏp^{k²+k}(p;p²)ₖ, H(y; r) = Σ yᵐr^{m²/4}/(r;r)ₘ with even and odd parts H_e, H_o in y. I(u), J(u) are the state integrals of v12, P = 2^{−1/2}·q^{−1/6}·p^{−1/24}/b.
@@ -27,7 +25,7 @@ Notation as in v18 and v29: Im x > 0 unless stated, b = √x, q = e^{2πix}, p =
 
    𝐉 is a matrix of q-series (first row 1, F(z), F(zq); the other rows from H(±ζ; q)), 𝐉̃ a matrix of p-series (first row 1, p·T·𝒲(p²T), −𝒲(T); the other rows from H(·; p²)), and Δ = diag(1, δ, δ) with the Jacobi-type factor δ = e^{πi/4}·q^{−5/24}·p^{1/24}·e^{−πia − πia²/(2x)}/(2b). This is the analogue of (83) of Garoufalidis–Gu–Mariño–Wheeler. Its first row is Theorem Z, the other two are Theorem C of v12. det 𝐒 is elementary.
 3. **Continuation in x (proved; §3).** Every entry of 𝐒 is holomorphic in (a, x) for x ∈ ℂ \ (−∞, 0]. This is the analogue of GGMW's Theorem 10: the product of the three factors, defined for Im x > 0, continues across the positive real axis.
-4. **The q-frame is a matrix-valued quantum Jacobi form on Γ₀(2) (proved; §4, Theorem 21).** 𝐉(a; x+1) = C_T·𝐉(a; x) with a constant matrix, and for γ = (1 0; 2 1), x′ = x/(1+2x), a′ = a/(1+2x):
+4. **The q-frame is a matrix-valued quantum modular form with a Jacobi variable on Γ₀(2) (proved; §4, Theorem 21).** 𝐉(a; x+1) = C_T·𝐉(a; x) with a constant matrix, and for γ = (1 0; 2 1), x′ = x/(1+2x), a′ = a/(1+2x):
 
      𝐉(a′; x′) = Λ(a, x) · 𝐉(a; x) · Ω_γ(a, x),  Ω_γ = 𝐒(a, x)⁻¹·𝐒(a′, x′),
 

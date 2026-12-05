@@ -1,6 +1,6 @@
-# Mock theta search: addendum v62 (the identity (I4): not proved; a simpler form of it, and a simpler form of the proved solution)
+# Mock theta search: addendum v62 (the identity (I4): not proved here, proved in v64; a simpler form of it, and a simpler form of the proved solution)
 
-Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of `addendum-v61.md` §5: the identity (I4) of v59, the last of the five. Result: no proof. What is here: the proved solution G\* of Theorem 46 in a form without Wronskians; (I4) with the function B removed, as a relation between two of our series and the single mock theta function μ at two arguments; and a record of what was tried. Scripts and output are in `psi_star/v62/`.
+Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 1 of `addendum-v61.md` §5: the identity (I4) of v59, the last of the five. Result: no proof here; v64 proves it. What is here: the proved solution G\* of Theorem 46 in a form without Wronskians; (I4) with the function B removed, as a relation between two of our series and the single mock theta function μ at two arguments; and a record of what was tried. Scripts and output are in `psi_star/v62/`.
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v64/check_v62_64.py`, own code: the series s₀, S[θ], μ, A, B in the original variable t and definitions of v57, v59 from my own `psi_star/v59/check_v59.py`, B to order 601; eta quotients, U₀, U₁, the Lambert series, j, m and a(ζ) implemented here from the text; nothing from `psi_star/v57`–`v64`; a spot check). Exact to t³⁰⁰: (I4′) and (B) (with B_o to order 300). Not checked separately: the Proposition of §1 (it is algebra on the Corollary of Theorem 44, checked in v61) and §3 line b.
 

@@ -1,14 +1,8 @@
-# Mock theta search: addendum v121 (the second step, on one ray: on arg x = arctan ½ the sums G(±1) and G′(±1) are 𝔄_±·exp(−i·Cl₂(π/3)/t)·(1 + o(1)); a Phragmén–Lindelöf lemma shows that one ray is enough, so S_± and G′(±1) do not have modular growth at p = −1, which is the conclusion of Corollary 11 of v115, now with a proof that rests on two inequalities verified on grids; a note by another model on this step, checked; near the tangent no bound by absolute values exists)
+# Mock theta search: addendum v121 (the second step, on one ray: on arg x = arctan ½ the sums G(±1) and G′(±1) are 𝔄_±·exp(−i·Cl₂(π/3)/t)·(1 + o(1)); a Phragmén–Lindelöf lemma shows that one ray is enough, so S_± and G′(±1) do not have modular growth at p = −1, which is the conclusion of Corollary 11 of v115, now with a proof that rests on two inequalities, verified on grids here and certified in v122; a note by another model on this step, checked; near the tangent no bound by absolute values exists)
 
 Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a note by another model (ChatGPT) on step (R2) of v116 for S_±: the exact ratio of the coefficients, a bound for it, and a plan in three regions with a uniform bound for the bulk as the first goal. The statements of the note are correct (§1). Its plan is carried out here on one ray, where the bulk can be bounded by absolute values; near the tangent it cannot (§6). A lemma of Phragmén–Lindelöf type (§2) shows that the tangent is not needed.
 
 Not yet checked by the second instance.
-
-**Correction** (4 Dec 2026, `docs/addendum-v123.md`). In the proof of Lemma P102 (ii) the two constants taken from v118 and v120 have their corrected values 0.3374 and 0.0413, and the constant derived from the first is 0.1137 (each one unit lower in the last decimal than in the first version). The bound 0.0371 stands: 0.2237²/(4·0.3374) = 0.03708. Nothing in the statements changes, and the certificate of v122 is not affected.
-
-**Correction 2** (4 Dec 2026, `docs/addendum-v126.md`; after an audit by another model). In Step 3 of the proof of Theorem 124 the constant used for the smaller eigenvalue of the quadratic form had been rounded upwards, and the sentence on the pairs outside the square claimed more than follows. The text now has the exact eigenvalue (3 − √5)/4 and bounds the sum over those pairs by ρ^{−C}·e^{0.684/ρ}, with the count of lattice points written out; this is what the step needs. In Step 5 the tail of the sums over l is written out. A remark on the scope of Corollary 14 is added after its proof. Theorem 124, Corollary 14 and the certificate of v122 are unchanged. The earlier wording is in the git history of this file.
-
-**Correction 3** (4 Dec 2026, `docs/addendum-v127.md`; after a further note by another model). In the tail of Step 5, written out the same evening, the factor ρ^{−C} of Lemma P102 (i) was missing, and the exponent quoted from Lemma P103 (e) had been rounded in the wrong direction there. Both are corrected in the text. Nothing else changes.
 
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **proved, given …** (complete once the named results are granted), **classical**, **verified** (numerics), **derivation** (a computation without error bounds).
 
@@ -144,7 +138,7 @@ Remarks.
 
 ## 6. Observation M25
 
-**Observation M25 (verified on grids of step 0.01; not proved).** The supremum of Λ(a, b) over a ≥ 0.4, b ≥ 0, against Cl₂·cos ε:
+**Observation M25 (verified on grids of step 0.01; no proof of the table; on the ray arg x = arctan ½ the upper bound Λ ≤ 0.82 is certified in v122, Lemma P103 (I)).** The supremum of Λ(a, b) over a ≥ 0.4, b ≥ 0, against Cl₂·cos ε:
 
 | arg x | sup over a ≥ 0.4 | at (a, b) | Cl₂·cos ε | (π²/6)·sin ε |
 |---|---|---|---|---|

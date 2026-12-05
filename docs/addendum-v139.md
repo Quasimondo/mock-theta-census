@@ -1,4 +1,4 @@
-# Mock theta search: addendum v139 (k = 4: ℓ = 2, 3, 4 lie in the spaces of ℓ = 1; parts (b), (c) of Observation M27 for all ℓ, given its part (a); with another model)
+# Mock theta search: addendum v139 (k = 4: ℓ = 2, 3, 4 lie in the spaces of ℓ = 1; parts (b), (c) of Observation M27 for all ℓ, given its part (a), which is proved in v140; with another model)
 
 Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the messages to and from another model, ChatGPT). After `addendum-v138.md`. Who did what: ChatGPT found and proved the case ℓ = 2: the identities (E), (O) and the endpoint (O₀) below, through the generating functions of v137, v138 and a boundary correction, and the extension of the system of v138 to m = −1 that gives the endpoint. From this side: the check of that argument, the termwise form of (E) and (O) (Pascal's rule and two shifts, no generating function), the remark that ℓ = 2 lands in the same space as ℓ = 1, the cases ℓ = 3, 4 through (C1), (C2) of Lemma P110, and the script.
 

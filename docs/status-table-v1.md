@@ -102,7 +102,7 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 34 | v52 | proved, given | Observation F2 of v38; proved, given Theorems 16 and 17 of v24 | Theorem 16 (v24), Theorem 17 (v24) |  |
 | Theorem 35 | v53 | proved, given | (i) χ; proved, given (Q2).; (iii) f; proved, given Theorems 16, 17 of v24.; (iv) Consistency; proved. [labels of the parts, from the statement] | Theorem 16 (v24), Theorem 17 (v24) |  |
 | Theorem 36 | v54 | proved, given | order 3; proved, given the classical third-order law in the form (W3) of §1, which is quoted from memory and verified to 10⁻²² at four points |  |  |
-| Theorem 37 | v55 | proved | proved; the integrals taken along the line of §1 |  | Theorem 43 (v60); a note at the top of v55 |
+| Theorem 37 | v55 | proved | proved; the integrals taken along the line of §1 |  | Theorem 43 (v60) |
 | Theorem 38 | v56 | proved | proved, for the integral along the line of §1 |  |  |
 | Theorem 39 | v58 | proved, given | proved, given one transformation formula from the literature, which was checked here to 30 digits |  |  |
 | Theorem 40 | v59 | proved, given | proved, given Theorem 38 | Theorem 38 (v56) |  |
@@ -181,15 +181,15 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 113 | v105 | proved, given | proved, given Lemma 3.1 of the paper and Bailey's lemma |  |  |
 | Theorem 114 | v105 | proved, given | proved, given Theorem 111 of v104; the collapse for k = 2, α = 3 | Theorem 111 (v104) |  |
 | Theorem 115 | v105 | proved, given | proved, given Lemma P88 of v107 (Schur's identities) | Lemma P88 (v107) |  |
-| Theorem 116 | v106 | proved, given | proved, given Corollary 8 of v104, Theorem 118 of v107 for Rogers' identities, Schoeneberg's theorem on theta series of cosets and the valence formula (for their sources see the remark of 3 Dec 2026 at the top), and an exact comp… | Theorem 118 (v107) |  |
+| Theorem 116 | v106 | proved, given | proved, given Corollary 8 of v104, Theorem 118 of v107 for Rogers' identities, Schoeneberg's theorem on theta series of cosets and the valence formula (for their sources see the paragraph on the classical theorems at the top, and… | Theorem 118 (v107) |  |
 | Theorem 117 | v106 | proved, given | proved, given Theorems 114, 115 of v105, Theorem 118 of v107 for Rogers' identities, (S), (V), and the computation of §3 | Theorem 114 (v105), Theorem 115 (v105), Theorem 118 (v107) |  |
 | Theorem 118 | v107 | proved, given | proved, given Cauchy's summation |  |  |
 | Theorem 119 | v108 | proved, given | proved, given the two classical formulas below and the exact computation of `exact.py` |  |  |
-| Theorem 120 | v110 | proved, given | Observation M17 of v109; proved, given the inversion relation of Φ_b |  | a note at the top of v110 |
+| Theorem 120 | v110 | proved, given | Observation M17 of v109; proved, given the inversion relation of Φ_b |  |  |
 | Theorem 121 | v110 | proved, given | proved, given Theorem 87 of v86 and the inversion relation of Φ_b | Theorem 87 (v86) |  |
-| Theorem 122 | v118 | proved, given | proved, given Theorem 120 of v110, Lemmas Φ, S, F of v16 and Lemma L of v19 | Theorem 120 (v110), Lemma L (v19) | a note at the top of v118 |
-| Theorem 123 | v120 | proved, given | proved, given Theorem 120 of v110, Lemmas Φ, S, F of v16 and Lemmas B, L of v19 | Theorem 120 (v110), Lemma B (v19), Lemma L (v19) | a note at the top of v120 |
-| Theorem 124 | v121 | proved, given | proved, given Corollary 13 of v120, Lemma P102, Lemma P95 of v114 and the inequalities (I), (I′), which are Lemma P103 of v122 | Lemma P102 (v121), Lemma P95 (v114), Lemma P103 (v122) | a note at the top of v121 |
+| Theorem 122 | v118 | proved, given | proved, given Theorem 120 of v110, Lemmas Φ, S, F of v16 and Lemma L of v19 | Theorem 120 (v110), Lemma L (v19) |  |
+| Theorem 123 | v120 | proved, given | proved, given Theorem 120 of v110, Lemmas Φ, S, F of v16 and Lemmas B, L of v19 | Theorem 120 (v110), Lemma B (v19), Lemma L (v19) |  |
+| Theorem 124 | v121 | proved, given | proved, given Corollary 13 of v120, Lemma P102, Lemma P95 of v114 and the inequalities (I), (I′), which are Lemma P103 of v122 | Lemma P102 (v121), Lemma P95 (v114), Lemma P103 (v122) |  |
 | Theorem 125 | v125 | proved | proved |  |  |
 | Theorem 126 | v131 | proved | proved; after a proof by another model; §1, §2 |  |  |
 | Theorem 127 | v132 | proved, given | proved, given Theorem 128 of v133, which is the Bailey pair I(3); with another model | Theorem 128 (v133) |  |
@@ -291,7 +291,7 @@ Check: check note, `psi_star/v14/check_thm1.py`. In the consolidated documents: 
 
 ### v15. addendum v15 (the descent inequality is proved; P·J ~ Φ on both sides of the real axis)
 
-Check: check note, `psi_star/v15/check_prop1.py`; 1 correction. In the consolidated documents: ψ*.
+Check: check note, `psi_star/v15/check_prop1.py`. In the consolidated documents: ψ*.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -301,16 +301,16 @@ Check: check note, `psi_star/v15/check_prop1.py`; 1 correction. In the consolida
 | Lemma 3′ | proved | uniform bound: proved [no label in the header; a proof follows the statement] |  |  |
 | Lemma 4′ | proved | expansion in the window: proved [no label in the header; a proof follows the statement] |  |  |
 | Lemma A | proved | geometry of the paths: proved [no label in the header; a proof follows the statement] |  |  |
-| Proposition 1 | proved | proved, §1 |  | a note at the top of v15 |
+| Proposition 1 | proved | proved, §1 |  |  |
 
 ### v16. addendum v16 (the wedge around the real x-axis: P·J ~ Φ on a full sector, including |q| = 1)
 
-Check: check note, `psi_star/v16/check_faddeev.py`; 1 correction. In the consolidated documents: ψ*.
+Check: check note, `psi_star/v16/check_faddeev.py`. In the consolidated documents: ψ*.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Theorem 3 | proved | proved, §1–§4 |  |  |
-| Lemma Φ | proved | proved [no label in the header; a proof follows the statement] |  | a note at the top of v16 |
+| Lemma Φ | proved | proved [no label in the header; a proof follows the statement] |  |  |
 | Lemma D | proved | outside the strip: proved [no label in the header; a proof follows the statement] |  |  |
 | Lemma F | proved | leading term up to the edge: proved [no label in the header; a proof follows the statement] |  |  |
 | Lemma S | proved | expansion in the strip: proved [no label in the header; a proof follows the statement] |  |  |
@@ -449,7 +449,7 @@ Check: check note, `psi_star/v29/check_v29.py`. In the consolidated documents: f
 
 ### v30. addendum v30 (the 3 × 3 matrix: state integrals = dual frame⁻¹ · Jacobi factor · q-frame; the q-frame under Γ₀(2); the relations (R3), (R4))
 
-Check: check note, `psi_star/v30/check_v30.py`; 1 later remark. In the consolidated documents: family.
+Check: check note, `psi_star/v30/check_v30.py`. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -462,7 +462,7 @@ Check: check note, `psi_star/v30/check_v30.py`; 1 later remark. In the consolida
 
 ### v31. addendum v31 (the cocycle Ω_γ continues across (−½, 0): proof)
 
-Check: check note, `psi_star/v31/check_v31.py`; 1 later remark. In the consolidated documents: family.
+Check: check note, `psi_star/v31/check_v31.py`. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -483,7 +483,7 @@ Check: check note, `psi_star/v32/check_v32.py`. In the consolidated documents: f
 
 ### v33. addendum v33 (the cocycle on all of Γ₀(2), the natural boundary, and the Taylor series at 0)
 
-Check: check note, `psi_star/v33/check_v33_exact.py`; 1 later remark. In the consolidated documents: family.
+Check: check note, `psi_star/v33/check_v33_exact.py`. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -618,7 +618,7 @@ No statement headers.
 
 ### v48. addendum v48 (answers to stress test round 4: 𝒪(q) at every root of unity; OE(n) as a sum over roots of unity with dual terms)
 
-Check: check note (spot check), `psi_star/v48/check_v48.py`; 1 correction. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v48/check_v48.py`. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -683,11 +683,11 @@ Check: check note (spot check), `psi_star/v54/check_v53_54.py`. In the consolida
 
 ### v55. addendum v55 (general z below the real axis: the kernel integral is a Rogers–Ramanujan-type sum times Mordell integrals in the Jacobi variable)
 
-Check: check note (spot check), `psi_star/v56/check_v55_56.py`; 1 correction. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v56/check_v55_56.py`. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Theorem 37 | proved | proved; the integrals taken along the line of §1 |  | Theorem 43 (v60); a note at the top of v55 |
+| Theorem 37 | proved | proved; the integrals taken along the line of §1 |  | Theorem 43 (v60) |
 | Lemma P9 | proved | proved |  |  |
 | Lemma P10 | proved | proved |  |  |
 
@@ -754,13 +754,13 @@ Check: check note (spot check), `psi_star/v61/check_v61.py`. In the consolidated
 | Lemma P15 | proved | proved |  |  |
 | Lemma P16 | proved | proved |  |  |
 
-### v62. addendum v62 (the identity (I4): not proved; a simpler form of it, and a simpler form of the proved solution)
+### v62. addendum v62 (the identity (I4): not proved here, proved in v64; a simpler form of it, and a simpler form of the proved solution)
 
 Check: check note (spot check), `psi_star/v64/check_v62_64.py`. In the consolidated documents: family.
 
 No statement headers.
 
-### v63. addendum v63 (a literature search for the open identity; the identity (B) proved from the literature; the open identity with the function U₀)
+### v63. addendum v63 (a literature search for the identity (I4), open at the time and proved in v64; the identity (B) proved from the literature; the identity with the function U₀)
 
 Check: check note (spot check), `psi_star/v64/check_v62_64.py`. In the consolidated documents: family.
 
@@ -965,15 +965,15 @@ Check: no check note; stress-test note. In the consolidated documents: family.
 
 ### v81. addendum v81 (the dual pair: its canonical solution is also a mean of two q-Borel sums, and the integrals carry Borel sums to Borel sums at every z)
 
-Check: check note (spot check), `psi_star/v82/check_v79_82.py`; 1 correction. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v82/check_v79_82.py`. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
 | Theorem 78 | proved | proved |  |  |
 | Observation D1 | proved | verified here; proved in v82: Theorem 80 there; the pair |  | Theorem 80 (v82) |
-| Observation D2 | proved, given | the duality; verified here; proved, given Theorem 82 of v83, which is this statement | Theorem 82 (v83) | a note at the top of v81 |
+| Observation D2 | proved, given | the duality; verified here; proved, given Theorem 82 of v83, which is this statement | Theorem 82 (v83) |  |
 
-### v82. addendum v82 (proofs for v81: the canonical solution of the pair is the mean of two q-Borel sums; the duality at the two points of v72; what is missing at general z)
+### v82. addendum v82 (proofs for v81: the canonical solution of the pair is the mean of two q-Borel sums; the duality at the two points of v72; what is missing at general z, done in v83)
 
 Check: check note (spot check), `psi_star/v82/check_v79_82.py`. In the consolidated documents: family.
 
@@ -985,7 +985,7 @@ Check: check note (spot check), `psi_star/v82/check_v79_82.py`. In the consolida
 
 ### v83. addendum v83 (the duality of the q-Borel sums at every z: proof)
 
-Check: check note (spot check), `psi_star/v83/check_v83.py`; stress-test note; 1 correction. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v83/check_v83.py`; stress-test note. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -996,7 +996,7 @@ Check: check note (spot check), `psi_star/v83/check_v83.py`; stress-test note; 1
 
 ### v84. addendum v84 (the q-Borel sums in every direction: the duality and the law of the pair hold for all of them; why the canonical solution is the mean of two)
 
-Check: check note (spot check), `psi_star/v84/check_v84.py`; stress-test note; 1 correction. In the consolidated documents: family.
+Check: check note (spot check), `psi_star/v84/check_v84.py`; stress-test note. In the consolidated documents: family.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1088,7 +1088,7 @@ Check: check note (spot check), `psi_star/v91/check_v91.py`. In the consolidated
 | Lemma P67 | proved | two variables, for the family; proved |  |  |
 | Proposition W | proved | proved |  |  |
 
-### v92. addendum v92 (the member y = q at z = −1: the closed form of v85 for the negative half of the Maass waveform is a double sum; Observation M2 becomes one identity, exact for all coefficients below Q⁶⁰⁰⁰, and is still not proved)
+### v92. addendum v92 (the member y = q at z = −1: the closed form of v85 for the negative half of the Maass waveform is a double sum; Observation M2 becomes one identity, exact for all coefficients below Q⁶⁰⁰⁰, and is not proved here; it is proved in v96)
 
 Check: check note, `psi_star/v92/check_v92.py`. In the consolidated documents: no.
 
@@ -1149,7 +1149,7 @@ Check: check note, `psi_star/v96/check_v93_96.py`. In the consolidated documents
 
 ### v97. addendum v97 (Observations M1 and M3 of v85 are theorems: at every root of unity the two halves of the Maass forms of the member y = q have the same limit, and the lattice values at 1/q have the values of the member there)
 
-Check: check note, `psi_star/v97/check_v97.py`; 1 correction. In the consolidated documents: no.
+Check: check note, `psi_star/v97/check_v97.py`. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
@@ -1181,7 +1181,7 @@ Check: check note, `psi_star/v103/check_v98_103.py`. In the consolidated documen
 | Lemma P79 | proved | proved from the definitions quoted in v95 §1 |  |  |
 | Corollary 6 | proved, given | proved, given Theorem 109, Proposition 3.2 of the paper for the positive halves, and the radial limits of F_j(k, ℓ; q); verified for k = 2 | Theorem 109 (v99) |  |
 
-### v100. addendum v100 (a first search for a q-hypergeometric form of the negative halves at k = 2: not found; the recipe that gives the double sum at k = 1 from the Bailey pair of the paper fails at k = 2)
+### v100. addendum v100 (a first search for a q-hypergeometric form of the negative halves at k = 2: not found here, found in v101 by another rule; the recipe that gives the double sum at k = 1 from the Bailey pair of the paper fails at k = 2)
 
 Check: check note, `psi_star/v103/check_v98_103.py`. In the consolidated documents: no.
 
@@ -1248,7 +1248,7 @@ Check: check note, `psi_star/v106/check_v104_106.py`. In the consolidated docume
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Theorem 116 | proved, given | proved, given Corollary 8 of v104, Theorem 118 of v107 for Rogers' identities, Schoeneberg's theorem on theta series of cosets and the valence formula (for their sources see the remark of 3 Dec 2026 at the top), and an exact comp… | Theorem 118 (v107) |  |
+| Theorem 116 | proved, given | proved, given Corollary 8 of v104, Theorem 118 of v107 for Rogers' identities, Schoeneberg's theorem on theta series of cosets and the valence formula (for their sources see the paragraph on the classical theorems at the top, and… | Theorem 118 (v107) |  |
 | Theorem 117 | proved, given | proved, given Theorems 114, 115 of v105, Theorem 118 of v107 for Rogers' identities, (S), (V), and the computation of §3 | Theorem 114 (v105), Theorem 115 (v105), Theorem 118 (v107) |  |
 | Lemma P86 | proved, given | proved, given Serre's valence formula for the full modular group; added 3 Dec 2026 |  |  |
 
@@ -1282,13 +1282,13 @@ Check: **not yet checked**. In the consolidated documents: BLR.
 
 ### v110. addendum v110 (Observation M17 of v109 proved; the same integral with the off-lattice solutions of k = 1 inserted equals the rule term plus an explicit correction, for each of the three solutions: no direction gives the rule alone)
 
-Check: **not yet checked**; 1 correction. In the consolidated documents: BLR.
+Check: **not yet checked**. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Theorem 120 | proved, given | Observation M17 of v109; proved, given the inversion relation of Φ_b |  | a note at the top of v110 |
+| Theorem 120 | proved, given | Observation M17 of v109; proved, given the inversion relation of Φ_b |  |  |
 | Theorem 121 | proved, given | proved, given Theorem 87 of v86 and the inversion relation of Φ_b | Theorem 87 (v86) |  |
-| Lemma P90 | proved, given | proved; its second part given the inversion relation of Φ_b, classical |  | a note at the top of v110 |
+| Lemma P90 | proved, given | proved; its second part given the inversion relation of Φ_b, classical |  |  |
 | Lemma P91 | proved, given | proved, given Theorem 87 of v86 | Theorem 87 (v86) |  |
 | Observation M18 | numerical | verified to 3·10⁻³¹ at one pair (x, u); not proved |  |  |
 
@@ -1338,7 +1338,7 @@ Check: check note, `psi_star/v120/check_v115_120.py`. In the consolidated docume
 | Observation M22 | numerical | verified by direct summation; not proved |  |  |
 | Corollary 11 | derivation | derivation, given Observation M22 and the Lemma of v28 | Observation M22 (v115) |  |
 
-### v116. addendum v116 (where the tetrahedron in G′(±1) and S_± comes from: at p = −e^{−t} the blocks are values of ω at imaginary argument, whose saddle point is a sixth root of unity with action ±i·Cl₂(π/3); asymptotic formulas with amplitudes for the blocks, for S_± and for G′(±1), verified; the real exponent 5/7 from a saddle on the cubic of the heptagon; not yet a proof)
+### v116. addendum v116 (where the tetrahedron in G′(±1) and S_± comes from: at p = −e^{−t} the blocks are values of ω at imaginary argument, whose saddle point is a sixth root of unity with action ±i·Cl₂(π/3); asymptotic formulas with amplitudes for the blocks, for S_± and for G′(±1), verified; the real exponent 5/7 from a saddle on the cubic of the heptagon; not a proof here; the proofs are in v118, v120 and, on one ray, v121)
 
 Check: check note, `psi_star/v120/check_v115_120.py`. In the consolidated documents: BLR.
 
@@ -1357,11 +1357,11 @@ Check: check note, `psi_star/v120/check_v115_120.py`. In the consolidated docume
 
 ### v118. addendum v118 (the first step of the proof of the growth law: the state integral of Theorem 120 at the imaginary arguments, by Laplace's method; the combination of the two blocks with the dual series has the asymptotics κ·e^{−iπc/3}·exp(i·Cl₂(π/3)/t), proved; an exact Wronskian identity for the kernel series; a proved lower bound exp(Cl₂·cos ε/|t|) for the growing blocks; four values of the kernel series are not all of modular growth at p = −1; a correction to v116)
 
-Check: check note, `psi_star/v120/check_v115_120.py`; 1 correction. In the consolidated documents: BLR.
+Check: check note, `psi_star/v120/check_v115_120.py`. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Theorem 122 | proved, given | proved, given Theorem 120 of v110, Lemmas Φ, S, F of v16 and Lemma L of v19 | Theorem 120 (v110), Lemma L (v19) | a note at the top of v118 |
+| Theorem 122 | proved, given | proved, given Theorem 120 of v110, Lemmas Φ, S, F of v16 and Lemma L of v19 | Theorem 120 (v110), Lemma L (v19) |  |
 | Lemma P99 | proved, given | proved; (ii) given Theorem 120 of v110 | Theorem 120 (v110) |  |
 | Corollary 12 | proved, given | proved, given Theorem 122 and the Lemma of v28 | Theorem 122 (v118) |  |
 
@@ -1376,32 +1376,32 @@ Check: check note, `psi_star/v120/check_v115_120.py`. In the consolidated docume
 
 ### v120. addendum v120 (the growing block: Theorem 123, by the functional equation of Φ_b, which turns the integral with the other parity into the integral of v118 with a Fermi kernel, and Laplace's method at the second saddle point; both blocks of the kernel series now have proved asymptotics; each of ω₀(±1), ω₀(±p) is not of modular growth at p = −1; step (R1) of v116 is complete)
 
-Check: check note, `psi_star/v120/check_v115_120.py`; 1 correction. In the consolidated documents: BLR.
+Check: check note, `psi_star/v120/check_v115_120.py`. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Theorem 123 | proved, given | proved, given Theorem 120 of v110, Lemmas Φ, S, F of v16 and Lemmas B, L of v19 | Theorem 120 (v110), Lemma B (v19), Lemma L (v19) | a note at the top of v120 |
+| Theorem 123 | proved, given | proved, given Theorem 120 of v110, Lemmas Φ, S, F of v16 and Lemmas B, L of v19 | Theorem 120 (v110), Lemma B (v19), Lemma L (v19) |  |
 | Corollary 13 | proved, given | proved, given Theorems 122, 123; (iii) also given the Lemma of v28 | Theorem 122 (v118), Theorem 123 (v120) |  |
 
-### v121. addendum v121 (the second step, on one ray: on arg x = arctan ½ the sums G(±1) and G′(±1) are 𝔄_±·exp(−i·Cl₂(π/3)/t)·(1 + o(1)); a Phragmén–Lindelöf lemma shows that one ray is enough, so S_± and G′(±1) do not have modular growth at p = −1, which is the conclusion of Corollary 11 of v115, now with a proof that rests on two inequalities verified on grids; a note by another model on this step, checked; near the tangent no bound by absolute values exists)
+### v121. addendum v121 (the second step, on one ray: on arg x = arctan ½ the sums G(±1) and G′(±1) are 𝔄_±·exp(−i·Cl₂(π/3)/t)·(1 + o(1)); a Phragmén–Lindelöf lemma shows that one ray is enough, so S_± and G′(±1) do not have modular growth at p = −1, which is the conclusion of Corollary 11 of v115, now with a proof that rests on two inequalities, verified on grids here and certified in v122; a note by another model on this step, checked; near the tangent no bound by absolute values exists)
 
-Check: **not yet checked**; 3 corrections. In the consolidated documents: BLR.
+Check: **not yet checked**. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Theorem 124 | proved, given | proved, given Corollary 13 of v120, Lemma P102, Lemma P95 of v114 and the inequalities (I), (I′), which are Lemma P103 of v122 | Lemma P102 (v121), Lemma P95 (v114), Lemma P103 (v122) | a note at the top of v121 |
+| Theorem 124 | proved, given | proved, given Corollary 13 of v120, Lemma P102, Lemma P95 of v114 and the inequalities (I), (I′), which are Lemma P103 of v122 | Lemma P102 (v121), Lemma P95 (v114), Lemma P103 (v122) |  |
 | Lemma P101 | proved, given | proved, given the theorem of Phragmén and Lindelöf |  |  |
-| Lemma P102 | proved, given | proved; (ii) given the estimates in the proofs of Theorem 122 of v118 and Theorem 123 of v120 | Theorem 122 (v118), Theorem 123 (v120) | a note at the top of v121 |
-| Observation M25 | numerical | verified on grids of step 0.01; not proved |  |  |
-| Corollary 14 | proved, given | proved, given Theorem 124, Lemma P101 and the Lemma of v28 | Theorem 124 (v121), Lemma P101 (v121) | a note at the top of v121 |
+| Lemma P102 | proved, given | proved; (ii) given the estimates in the proofs of Theorem 122 of v118 and Theorem 123 of v120 | Theorem 122 (v118), Theorem 123 (v120) |  |
+| Observation M25 | numerical | verified on grids of step 0.01; no proof of the table; on the ray arg x = arctan ½ the upper bound Λ ≤ 0.82 is certified in v122, Lemma P103 (I) |  |  |
+| Corollary 14 | proved, given | proved, given Theorem 124, Lemma P101 and the Lemma of v28 | Theorem 124 (v121), Lemma P101 (v121) |  |
 
 ### v122. addendum v122 (the two inequalities of v121 certified: interval enclosures of g₁, g₂ at grid nodes, analytic bounds on the cells, an adaptive grid; a script by another model, checked; Theorem 124 and Corollary 14 no longer rest on a numerical verification)
 
-Check: **not yet checked**; 1 correction. In the consolidated documents: BLR.
+Check: **not yet checked**. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Lemma P103 | proved, given | proved, given the interval arithmetic of mpmath and IEEE extended precision; computer-assisted; after a script by another model |  | a note at the top of v122 |
+| Lemma P103 | proved, given | proved, given the interval arithmetic of mpmath and IEEE extended precision; computer-assisted; after a script by another model |  |  |
 
 ### v123. addendum v123 (an audit by another model of the proofs of Theorems 122 and 123 and of Lemma P102: two constants had been rounded the wrong way and are corrected; one bound is written out; the statements are unchanged)
 
@@ -1415,7 +1415,7 @@ Check: **not yet checked**. In the consolidated documents: no.
 
 No statement headers.
 
-### v125. addendum v125 (k = 3: the rule collapses as it does for k = 2, to three single sums over the lattice values of k = 1 with a 3 × 3 matrix of theta quotients; the homogeneous parts are characters of M(5,9); numerically the collapse persists for k = 4, 5)
+### v125. addendum v125 (k = 3: the rule collapses as it does for k = 2, to three single sums over the lattice values of k = 1 with a 3 × 3 matrix of theta quotients; the homogeneous parts are characters of M(5,9); the collapse persists for k = 4, proved in v136 to v141, and numerically for k = 5)
 
 Check: **not yet checked**. In the consolidated documents: BLR.
 
@@ -1426,7 +1426,7 @@ Check: **not yet checked**. In the consolidated documents: BLR.
 
 ### v126. addendum v126 (a third audit by another model, of v121 to v124: one step in the proof of Theorem 124 repaired; the statements are unchanged)
 
-Check: **not yet checked**; 1 correction. In the consolidated documents: no.
+Check: **not yet checked**. In the consolidated documents: no.
 
 No statement headers.
 
@@ -1502,7 +1502,7 @@ Check: check note, `psi_star/v135/check_v131_135.py`. In the consolidated docume
 | Theorem 130 | proved, given | proved, given Lemma P82 of v104 and the q-Gauss sum; with another model | Lemma P82 (v104) |  |
 | Lemma P108 | proved, given | proved, given the q-Gauss sum, classical; §1 |  |  |
 
-### v136. addendum v136 (k = 4: the collapse holds term by term, with four explicit kernel weights that are finite sums; numerical, with another model)
+### v136. addendum v136 (k = 4: the collapse holds term by term, with four explicit kernel weights that are finite sums; numerical here, proved in v137 to v141; with another model)
 
 Check: check note, `psi_star/v136/check_v136.py`. In the consolidated documents: BLR.
 
@@ -1531,7 +1531,7 @@ Check: **not yet checked**. In the consolidated documents: BLR.
 | Lemma P111 | proved, given | proved, given Lemma P109 of v137 | Lemma P109 (v137) |  |
 | Corollary 16 | proved, given | proved, given Theorem 132 and Theorem 135 of v140, which is part (a) of Observation M27 of v136 | Theorem 132 (v138), Theorem 135 (v140), Observation M27 (v136) |  |
 
-### v139. addendum v139 (k = 4: ℓ = 2, 3, 4 lie in the spaces of ℓ = 1; parts (b), (c) of Observation M27 for all ℓ, given its part (a); with another model)
+### v139. addendum v139 (k = 4: ℓ = 2, 3, 4 lie in the spaces of ℓ = 1; parts (b), (c) of Observation M27 for all ℓ, given its part (a), which is proved in v140; with another model)
 
 Check: **not yet checked**. In the consolidated documents: BLR.
 

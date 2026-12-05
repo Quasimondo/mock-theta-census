@@ -1,4 +1,4 @@
-# Mock theta search: addendum v82 (proofs for v81: the canonical solution of the pair is the mean of two q-Borel sums; the duality at the two points of v72; what is missing at general z)
+# Mock theta search: addendum v82 (proofs for v81: the canonical solution of the pair is the mean of two q-Borel sums; the duality at the two points of v72; what is missing at general z, done in v83)
 
 Session of 1 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: proofs of Observations D1 and D2 of `addendum-v81.md`. Done: D1 completely, without integrals (Theorem 80). D2 at the two points z = −1, −q where the other side is defined in v72, for all three pairs of directions (Theorem 81, given the theorems on the integrals that v73 uses). Not done: D2 at general z. For that I give the form of both sides that a proof would start from (Theorem 79 (b): the sums are Nahm-type sums with Appell–Lerch weights) and say what is missing. Scripts and output are in `psi_star/v82/`.
 
