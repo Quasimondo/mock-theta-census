@@ -36,7 +36,7 @@ Proof.
 
   ∫ F dy = (2πb)⁻¹·e^{2πic − π²/t}·∫ E₀(v)·χ(v) dv.
 
-The singularities of E₀χ are the poles of Φ_b, in {Re v < 0, Im v > π}, and the poles of χ at v = −iπ − t(m + ½), m ≥ 0, which lie above the line Im v = −π (for m < 0 the zeros of Φ_b cancel those of 1 + ξ²). |ξ|² = exp(−2π(Re v·cos ε + (Im v + π)·sin ε)/|t|).
+The singularities of E₀χ are the poles of Φ_b, in {Re v < 0, Im v > π}, and the poles of χ at v = −iπ − t(m + ½), m ≥ 0, which lie above the line Im v = −π (for m < 0 the zeros of Φ_b cancel those of 1 + ξ²). |ξ|² = exp(2π(Re v·cos ε + (Im v + π)·sin ε)/|t|), which is small to the left and large to the right.
 
 *Step 3: the contour.* Let R₁ = 1/τ ≥ 2 and Λ the line Im v = −π from −∞ to R₁ − iπ, followed by the half-line Re v = R₁ upwards. In the variable w this is the line Im w = π and a vertical half-line; all poles are above it, and it is equivalent to a contour of Theorem 120 as in Step 3 of Theorem 122 (vertex at w = iπ). Split Λ at v = −iπ into Λ_L and Λ_R. On Λ_L write χ = 1 − ξ²/(1 + ξ²). Then ∫_Λ E₀χ = T₁ + T₂ + T₃ with
 
