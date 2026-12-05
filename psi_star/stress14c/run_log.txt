@@ -1,0 +1,25 @@
+# round 14c run log (2026-12-05T22:42Z)
+python-flint 0.9.0
+== 14c.1a summability: largest s with a rule term below Q^N ==
+  l=1: min_kappa ord T_l[s,kappa],  [0, 4, 16, 36, 64, 100, 144, 196, 256, 324] (s = 0, 4, .., 36; kappa < 50)
+        N=50: s_max = 14 (Lemma P113 (a) allows s <= 16); N=100: s_max = 19 (Lemma P113 (a) allows s <= 22); N=200: s_max = 28 (Lemma P113 (a) allows s <= 30)
+  l=2: min_kappa ord T_l[s,kappa],  [0, 4, 16, 36, 64, 100, 144, 196, 256, 324] (s = 0, 4, .., 36; kappa < 50)
+        N=50: s_max = 14 (Lemma P113 (a) allows s <= 16); N=100: s_max = 19 (Lemma P113 (a) allows s <= 22); N=200: s_max = 28 (Lemma P113 (a) allows s <= 30)
+  l=3: min_kappa ord T_l[s,kappa],  [0, 4, 16, 36, 64, 100, 144, 196, 256, 324] (s = 0, 4, .., 36; kappa < 50)
+        N=50: s_max = 14 (Lemma P113 (a) allows s <= 16); N=100: s_max = 19 (Lemma P113 (a) allows s <= 22); N=200: s_max = 28 (Lemma P113 (a) allows s <= 30)
+  l=4: min_kappa ord T_l[s,kappa],  [0, 6, 20, 42, 72, 110, 156, 210, 272, 342] (s = 0, 4, .., 36; kappa < 50)
+        N=50: s_max = 13 (Lemma P113 (a) allows s <= 16); N=100: s_max = 18 (Lemma P113 (a) allows s <= 22); N=200: s_max = 27 (Lemma P113 (a) allows s <= 30)
+== 14c.1c Observation M28: (a) to Q^1000, (b) det to Q^600 ==
+  l=1: (Q)_inf Lambda_(l,j) = eps Q^c N(rho_j, 2l) to Q^1000: [True, True, True, True]  [0s]
+  l=2: (Q)_inf Lambda_(l,j) = eps Q^c N(rho_j, 2l) to Q^1000: [True, True, True, True]  [0s]
+  l=3: (Q)_inf Lambda_(l,j) = eps Q^c N(rho_j, 2l) to Q^1000: [True, True, True, True]  [0s]
+  l=4: (Q)_inf Lambda_(l,j) = eps Q^c N(rho_j, 2l) to Q^1000: [True, True, True, True]  [0s]
+  control: Lambda_(1,1) against N(1,4) in place of N(1,2) fails: True
+  Theorem 136 (d): Lambda11 Lambda22 - Lambda12 Lambda21 = +1Q^0 +2Q^1 +3Q^2 + O(Q^3); Lambda13 Lambda24 - Lambda14 Lambda23 = -1Q^0 -2Q^1 -4Q^2 + O(Q^3)
+  det(Lambda) = Q^-1 to Q^600: True (leading terms +1Q^-1)
+== 14c.1b the collapse, coefficient by coefficient in u_(-kappa), to Q^200 ==
+  l=1: kappa = 0..59 (54 coefficient series): agree to Q^200: True []  [1s]
+  l=2: kappa = 0..59 (54 coefficient series): agree to Q^200: True []  [1s]
+  l=3: kappa = 0..59 (54 coefficient series): agree to Q^200: True []  [1s]
+  l=4: kappa = 0..59 (54 coefficient series): agree to Q^200: True []  [1s]
+14c.1 results: {'a': True, 'c': True, 'b': True} (88s)
