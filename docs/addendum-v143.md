@@ -2,7 +2,7 @@
 
 Session of 6 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v142.md`, which proved for k = 4 that the coefficients of the collapse are finitized characters of M(4,5) and asked whether k = 5 has the same form with M(5,6). It has, and the same holds for every k tried and for F₃.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v143/check_v143.py`, own code from v101 §1, v136–v138 and this text; nothing from the scripts of v136–v143; exact Laurent polynomials). Observation M29 (a) and (b), the left sides from the tuples of the rules of v101 §1, the right sides from X^{(k)} and X̃, for k = 2, …, 8 (k = 8 beyond the range here), all ℓ, s, κ ≤ 24 (k = 2) down to 10 (k = 8): 7844 cases of (a) (3843 non-zero) and 7338 of (b) (3589 non-zero). Lemma P116 (a)–(e) for k = 2, …, 8, L ≤ 18, r, s also outside 1 … k. Theorem 140 (b): K(i, 0), J(i, 0), U_i, V_i − (1 + Q)U_i from their defining sums are X̃_{2i}(1, 1), −X̃_{2i}(1, 3), X̃_{2i+1}(1, 2), X̃_{2i+1}(1, 4) for i ≤ 10. Lemma P117 for k = 2, …, 7, r = 0 … k + 1, s = −1 … k + 2, below Q¹⁴⁰. All agree. Controls for k = 5 (E₁ + 1; X̃ replaced by X; the other parity of ρ) fail.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **classical**, **verified** (exact, to the stated range; no proof), **derivation**, **interpretation**, **from memory**.
 

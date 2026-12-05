@@ -14,3 +14,4 @@ Script of `docs/addendum-v143.md` (every k: the terms of the rules for F₁(k, �
 The sums K, J, K°, U, V of k = 4 are those of `psi_star/v141/coeffs.py`.
 
 Run from inside this folder. Needs python-flint.
+- `check_v143.py` — independent check by the second model (Claude Opus), own code: Observation M29 (a), (b) for k = 2 … 8 against the rules of v101, Lemmas P116, P117, Theorem 140 (b), with controls (15 seconds); `run_log_check.txt`.
