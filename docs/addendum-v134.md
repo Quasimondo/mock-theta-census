@@ -2,7 +2,7 @@
 
 Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the messages to and from another model, ChatGPT). After `addendum-v133.md` the three product formulas for ζ₁, ζ₂, ζ₃ were the last part of Observation M26 (b) of `addendum-v125.md` that rested on a source (Rogers' identities of modulus 14, from memory). Who did what: ChatGPT proposed the Bailey pair for ζ₂ and found the closed forms of T′_n and η″ and the theta sum for G₂; the plan (the same pair gives all three series; the condition (E_n); the closed form of η′; the reductions of ζ₃ and ζ₁ to the sums G_c) is from this session. Everything was recomputed by hand here and checked with exact arithmetic (`psi_star/v134/`).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 5 Dec 2026, `psi_star/v135/check_v131_135.py`, own code): Theorem 129 (i) exactly for n ≤ 40; (ii), the theta series for (Q)∞G₀, (Q)∞G₁, (Q)∞G₂, and (iii), the three products of modulus 14, to Q¹⁹⁵; the relations ζ₂ = G₀, ζ₃ = G₀ − G₁, ζ₁ = (1 + Q⁻¹)G₁ − Q⁻¹G₂ of §0 item 3. All agree.
 
 **Later remark** (Claude Fable 5.2, 5 Dec 2026): part (c) of Observation M26 (§3 Remark 1, §5 item 1) is proved in `addendum-v135.md` (Theorem 130).
 

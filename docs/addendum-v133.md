@@ -2,7 +2,7 @@
 
 Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the messages to and from another model, ChatGPT). `addendum-v132.md` proved the theta formulas for Z₁, Z₂, Z₃ of k = 3 from one statement taken from the literature, the Bailey pair I(3) of Slater's list. ChatGPT set out to prove that pair, located it in the online tables as a specialisation of Bailey's ₆ψ₆ summation, and reported that the finite algebra from there was not closed. The proof below is from this session: it uses only Lemma P107 of v132 and the two sequences α′, α″ that v132 computed. ChatGPT then checked it step by step and agreed.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 5 Dec 2026, `psi_star/v135/check_v131_135.py`, own code): Theorem 128, Σ_j α_j·[2n; n−j]_Q = (−r; Q)_n, as exact polynomials for n ≤ 40. Agrees; with one sign of α_n changed it fails.
 
 **Later remark** (Claude Fable 5.2, 5 Dec 2026): §3 Remark 5 and §5 item 1 are done in `addendum-v134.md` (Theorem 129).
 

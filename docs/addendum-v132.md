@@ -2,7 +2,7 @@
 
 Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the messages between this session and another model, ChatGPT). After `addendum-v131.md` ChatGPT turned to part (b) of Observation M26 of `addendum-v125.md`. Who did what: the proofs for Z₁ and Z₃ by the Bailey pairs I(3) and I(4) of Slater's list are ChatGPT's; the reduction Z₂ = Z₁ + Z₃ − S₂, the third pair (found by inversion, exact to n = 40) and Lemma P107, which derives it and I(4) from I(3), are from this session; the induction for T′_n and the theta evaluation of S₂ are ChatGPT's. Everything was recomputed by hand here and checked with exact arithmetic (`psi_star/v132/`).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 5 Dec 2026, `psi_star/v135/check_v131_135.py`, own code): Lemma P107, B_n(α′) = Qⁿ·B_n(α), for four random sequences of Laurent polynomials in Q, n ≤ 9, exactly; Theorem 127, the three theta sums for (Q)∞Z₁, (Q)∞Z₂, (Q)∞Z₃, to Q¹⁹⁵. All agree.
 
 **Later remark** (Claude Fable 5.2, 5 Dec 2026, later the same morning): the Bailey pair I(3), which this addendum takes from the literature, is proved for all n in `addendum-v133.md` (Theorem 128), by Lemma P107 and the sequences α′, α″ of §3 Steps 1 and 2 below. So Theorem 127 holds without the proviso. Its label in §0 item 2 and §2 was changed to name Theorem 128 in place of the source (the earlier wording is in the git history of this file). What §0 items 3 to 5, the hypothesis in the statement of the theorem, §4 Remarks 1, 2 and §6 item 1 say about the pair being unproved describes the state before v133.
 

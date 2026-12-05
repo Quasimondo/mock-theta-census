@@ -2,7 +2,7 @@
 
 Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the messages to and from another model, ChatGPT). After `addendum-v134.md` part (c) of Observation M26 of `addendum-v125.md` was the last exact statement about k = 3 without a proof. Who did what: ChatGPT proved the rows 𝔘 and 𝔘° of the table, with the sums D_a and S_a below; that these sums are cases of the q-Gauss sum, the relation between neighbouring weights that gives H_a and K_a, and the rows 𝔙 and 𝔙° are from this session. Everything was computed by hand here and checked with exact series (`psi_star/v135/`). ChatGPT has not seen the rows 𝔙 and 𝔙°.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 5 Dec 2026, `psi_star/v135/check_v131_135.py`, own code, exact series in r to r⁴⁰⁰): the six sums of Lemma P108 for a = −6 … 6; the eight entries of Theorem 130 from the definitions of 𝔘, 𝔘°, 𝔙, 𝔙° in v125, with a_κ = Q^κe_κ and b_κ = Q^{κ−1}D_κ from the recurrence of Lemma P88, to r³⁸⁰. All agree; with N(1,2) in place of N(1,1) the first entry fails.
 
 **Check and correction** (5 Dec 2026): ChatGPT checked the rows 𝔙 and 𝔙° and the two three-term relations against the text of Lemma P82 in v104 and found no error. It also pointed out that §0 item 3, §3 Remark 1 and §5 item 3 named Schur's identities as an input quoted from memory, although `addendum-v107.md` proves them (Lemma P88). The three passages are corrected below (the earlier wording is in the git history of this file). The only input of this addendum that is not proved in the repository is the q-Gauss sum.
 

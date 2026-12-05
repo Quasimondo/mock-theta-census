@@ -1,0 +1,21 @@
+ok   v125 / Theorem 126 (iii): det Z = -1 from the definitions of v125, to Q^195
+ok   Theorem 126 (i): (e1), (e2), (e3), coefficients of x^0 .. x^9, to r^430
+ok   Theorem 126 (ii): D(x) = -1 at x = Q^m, m = -2 .. 3 (to r^150)
+ok   Lemma P107: B_n(L alpha) = Q^n B_n(alpha), 4 random sequences, n <= 9
+ok   Theorem 128: sum_j alpha_j [2n; n-j]_Q = (-r; Q)_n exactly, n <= 40
+ok   Theorem 129 (i): B_n(eta) = (-Q; Q)_n exactly, n <= 40
+ok   Theorem 129 (ii): (Q)oo G_0, G_1, G_2 as theta series
+ok   Theorem 129 (iii): (Q)oo zeta_1, zeta_2, zeta_3 = the products of modulus 14
+ok   v134 §0 item 3: zeta_2 = G_0, zeta_3 = G_0 - G_1, zeta_1 = (1 + 1/Q) G_1 - G_2/Q
+ok   Theorem 127: (Q)oo Z_1, Z_2, Z_3 = the theta sums of Observation M26 (b)
+ok   Lemma P108: (D), (V), (H), (S), (E), (K) for a = -6 .. 6
+ok   Theorem 130: U[a]   = prefactor * N, to r^380
+ok   Theorem 130: U[b]   = prefactor * N, to r^380
+ok   Theorem 130: Uo[a]  = prefactor * N, to r^380
+ok   Theorem 130: Uo[b]  = prefactor * N, to r^380
+ok   Theorem 130: V[a]   = prefactor * N, to r^380
+ok   Theorem 130: V[b]   = prefactor * N, to r^380
+ok   Theorem 130: Vo[a]  = prefactor * N, to r^380
+ok   Theorem 130: Vo[b]  = prefactor * N, to r^380
+
+ALL OK

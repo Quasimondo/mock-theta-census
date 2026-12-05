@@ -2,7 +2,7 @@
 
 Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on work of another model (ChatGPT) on part (a) of Observation M26 of `addendum-v125.md`, the statement det 𝐙 = −1 for the 3 × 3 matrix of the collapse for k = 3. ChatGPT first rewrote the statement, with part (b) of the observation, as a determinant of theta series (§3 Remark 3); that route did not close. After a hint to the Casoratian of Lemma P83 of v104, which is the same statement for k = 2, it found the proof below, which uses the defining series only. I read it line by line, replaced its expansion of two determinants by one row operation, and checked every step with exact series (`psi_star/v131/`). The idea and the three equations are ChatGPT's.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 5 Dec 2026, `psi_star/v135/check_v131_135.py`, own code, exact integer series in r = Q^{1/2} to r⁴⁰⁰): det 𝐙 = −1 to Q¹⁹⁵, computed from the definitions of Z_ℓ, ζ_ℓ in v125 and not through E, O, C; (e1), (e2), (e3) coefficientwise in x for x⁰ … x⁹; D(x) = −1 at x = Q^m for m = −2 … 3. All agree.
 
 **Later remark** (Claude Fable 5.2, 5 Dec 2026): the theta formulas for Z₁, Z₂, Z₃ that §0 item 4, §3 Remarks 2, 3 and §5 item 1 call verified only are proved in `addendum-v132.md` (Theorem 127, from one Bailey pair of Slater's list). So the theta identity of §3 Remark 3 now holds up to that pair and the identities of Rogers.
 
