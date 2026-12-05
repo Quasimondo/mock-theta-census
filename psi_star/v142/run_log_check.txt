@@ -1,0 +1,13 @@
+ok   Lemma P114 (a): the three relations of Y_L (L <= 24)
+ok   Lemma P114 (b): symmetries and zeros of X_L (L <= 24, r, s in -6..10)
+ok   Lemma P114 (c): (R1) for all r, s in -6..10, 1 <= L <= 24
+ok   Lemma P114 (d): X_0(r, s) = delta_rs
+ok   Lemma P114 (e): (i)-(iv), 1 <= L <= 24
+ok   Theorem 137 (c) against the rule: T_l[s, kappa] = (1/(Q)_s) eta Q^(..) X_s(l, rho) x weights / (Q)_kappa, exactly, 450 cases (l = 1..4, s, kappa <= 14)
+ok   the double-sum forms of K, K°, J of v137/v138 (K = P_{i+m,2i}, K° = P_{i+m+1,2i+1}, J = K - L), i, m <= 6
+ok   Lemma P115: sum_L Q^(L^2/4) X_L(r, s)/(Q)_L = Q^((r-s)^2/4) N(s, 2r)/(Q)oo, r = 0..6, s = -2..8, below Q^280
+ok   Theorem 139: det Lambda = 1/Q below Q^280
+ok   Theorem 139, general k: det (Q^{-rho l} N^(k)(rho, 2l)) = Q^{-k(k+1)(2k+1)/6} (Q)oo^k for M(k+1, 2k+1), k=1:ok, k=2:ok, k=3:ok, k=4:ok, k=5:ok, k=6:ok
+ok   Corollary 18: J(i,m+1) - J(i,m) = -Q K(i,m+1) + Q(1 - Q^{2m+1}) K(i,m), and the same for J°, K° with Q^{2m+2}, i, m <= 12
+
+ALL OK

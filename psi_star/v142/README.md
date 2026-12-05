@@ -14,3 +14,4 @@ Script of `docs/addendum-v142.md` (k = 4: the coefficients of the collapse are t
 The definitions of the sequences (Theorems 131 to 134) and the table of Theorem 136 (b) are those of `psi_star/v141/coeffs.py`.
 
 Run from inside this folder. Needs python-flint and mpmath.
+- `check_v142.py` — independent check by the second model (Claude Opus), own code: Lemmas P114, P115, Theorem 137 (c) against the rule, Theorem 139 and its general form, Corollary 18 (15 seconds); `run_log_check.txt`.

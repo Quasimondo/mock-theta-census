@@ -6,3 +6,4 @@ Script of `docs/addendum-v128.md` (closed forms for the Laurent polynomials φ_�
 - `run_log.txt` — complete output (about seven minutes).
 
 Run from inside this folder.
+- `check_v128.py` — independent check by the second model (Claude Opus), own code: Lemma P104 symbolically, j ≤ 7, m ≤ 8 (8 seconds); `run_log_check.txt`.

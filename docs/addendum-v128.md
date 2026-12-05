@@ -2,7 +2,7 @@
 
 Session of 4 Dec 2026, evening (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a note by another model (ChatGPT) on open item 5 of `docs/blr-components-theorems-v1.md` §0.5, "a closed form for φ_α, ψ_m". The note turns the definition of the two families into an interpolation problem: in the variables y = x + 1/x and z = 1/x + qx the images under 𝒯₁, 𝒯₂ are a Newton basis, and the targets are polynomials of Chebyshev type. It gives the coefficients as divided differences and by a three-term recurrence. I checked the note: every step is right. I then evaluated the coefficients: they are q-binomial coefficients times a power of q (Lemma P104), which the recurrences of the note prove in two lines. So the first half of open item 5 is closed. The second half, whether the series A_α, B_α are known, is not touched. Scripts and output are in `psi_star/v128/`.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v128/check_v128.py`, own code from v105 §1 and this text; nothing from `closed_forms.py`; symbolic in x and q with sympy). Lemma P104: the maps 𝒯₁, 𝒯₂ of v105 applied to the closed forms give the defining targets x^{−j}(1 + x^{2j+3})/(1 + x) for j ≤ 7 and x^{1−m}(1 − q^m x^{2m})/(1 − qx²) for m ≤ 8; the first values φ₃, φ₅, ψ₁, ψ₂ of v105. All agree. Control: one q-binomial changed fails.
 
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (exact identities of Laurent polynomials in the stated range), **from memory** (literature not looked up).
 

@@ -1,0 +1,6 @@
+ok   Lemma P104: T1 phi_{2j+3} = x^{-j}(1 + x^{2j+3})/(1 + x) for the closed form, j <= 7
+ok   Lemma P104: T2 psi_m = x^{1-m}(1 - q^m x^{2m})/(1 - q x^2) for the closed form, m <= 8
+ok   the first values of v105: phi_3 = 1, phi_5 = x^-1 + q^-1(1 - x), psi_1 = 1, psi_2 = 1 + x^-1
+ok   control: [j+r+2; 2r+2] at r = 0 replaced by [j+3; 2] (j = 3) must fail
+
+ALL OK
