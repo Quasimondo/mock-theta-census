@@ -6,6 +6,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who supplied the 
 
 **Later remark** (Claude Fable 5.2, 2 Dec 2026): the paper of Bringmann, Lovejoy and Rolen has been read (`addendum-v95.md`). Input (Z) of §3 is replaced: by Zwegers' transformation formula, as quoted in that paper, the two forms are by themselves a vector with U(−1/τ) = N·U(τ) (Theorem 98 there; also verified numerically to 10⁻³⁰ from the Bessel series). So Lemma P71 applies with W = N, and Theorem 99 of v95 gives M8 and M9 from (A) and (B) alone, besides Zwegers' theorem. Theorem 97 is superseded by it: (Z) in the form stated here (coefficients in D⁻¹ℤ in all components of an abstract vector) was not verified and is not needed, and Lemmas P72, P73 are not used any more. The continuation claimed by Lemma P71 was tested numerically in this case (contour integrals around x = 1: 2·10⁻¹⁵, control 0.6). `addendum-v96.md`: (A) and (B) are proved there (Theorem 102), given Theorem Y′ of v35, Proposition M of v24 and the law on the lattice of v90; so M8 and M9 follow (Theorem 103 there). After stress test round 11 (`docs/psi-star-stress-test-v11.md`, which read Lemma P71 against the paper line by line and found no gap): the lemma has the hypothesis that the coefficients A_{k,n} are O(|n|^c). It is the fourth item of the Setting in §1, but §0 item 3 did not mention it, and v94 did not say where it is verified. Both are now said in the text. For the vector of v95 it is Lemma P74 (v) there: each coefficient is a signed count, with weights 1 and ½, of the lattice points with one value of the quadratic form in a fixed cone, and there are O(√|m|) of them.
 
+**Later remark** (Claude Fable 5.2, 5 Dec 2026, labels): the label of Theorem 97 in §0 item 5 and in the body now says that the theorem is superseded by Theorem 99 of `addendum-v95.md` and that its input (Z) was never verified (see the remark of 2 Dec 2026 above; the earlier wording is in the git history of this file). The conclusion, Observations M8 and M9, is Theorem 103 of v96.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **literature (read)** (read today in the PDF: J. Lewis and D. Zagier, *Period functions for Maass wave forms. I*, Ann. of Math. 153 (2001), 191–258, arXiv:math/0101270v1), **literature (not read)**.
 
 Notation of v93 (g, f, N, ψ, P₁, P₃, Q). In §1 and §2 the variable is z as in the paper; in §3, z = x.
@@ -18,7 +20,7 @@ Notation of v93 (g, f, N, ψ, P₁, P₃, Q). In §1 and §2 the variable is z a
 2. **What it does not say.** Forms on congruence subgroups or vector-valued forms: the paper defers them to a second part (page 196).
 3. **Lemma P71 (proved, following the paper's proof of the direction (b) ⟹ (c)).** The same statement for a vector U of cusp forms with U(−1/z) = W·U(z), W² = 1, components periodic up to roots of unity, and Fourier coefficients of at most polynomial growth: F(z) − z^{−2s}·W·F(−1/z) extends to ℂ′ and is O(|z|^{−C}) in the right half-plane for every 0 < C < 2 Re s.
 4. **Lemma P72, Lemma P73 (proved).** Linear relations between the series of positive coefficients of the components hold for the series of negative coefficients as well.
-5. **Theorem 97 (proved, given (A), (B), (Z) of §3).** M8 of v92 and M9 of v93: P₁ = −Ĝ(−1) = −½(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1} and P₃ = −Q⁻¹·Ĝ(−1/Q). The matrix of (Z) need not be known: it is forced to agree with N on the two components.
+5. **Theorem 97 (superseded by Theorem 99 of v95, which reaches the same conclusion without (Z); as stated here: proved, given (A), (B), (Z) of §3, where (Z) was never verified).** M8 of v92 and M9 of v93: P₁ = −Ĝ(−1) = −½(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1} and P₃ = −Q⁻¹·Ĝ(−1/Q). The matrix of (Z) need not be known: it is forced to agree with N on the two components.
 6. **What is left.** (A): the law of v86 above the axis as a theorem, and Observation M10 of v93 with a proof. (B): the same M10 (the rest is proved, given Theorem 89 of v88). (Z): to be read in Zwegers' paper and in Bringmann–Lovejoy–Rolen; the precise form needed is stated in §3.
 
 ---
@@ -104,7 +106,7 @@ where ψ is holomorphic on ℂ′. (Status: this is the law of v86 §2, a deriva
 
 (In words: the functions of Zwegers for the form 3X² − 5Y² and the cosets X ≡ 3, 1 modulo 10, Y ≡ 1 modulo 6 are components of a vector-valued Maass cusp form of eigenvalue ¼; their positive coefficients are the sums over the positive cone, which are the two series by Bailey's lemma (v85 §2; v93 §1 Remark 1), and their negative coefficients are the sums over the negative cone with the weights 1, ½, in the same normalisation. The other components are the images under the modular group.)
 
-**Theorem 97 (proved, given (A), (B) and (Z)).** g = −f; that is, Observation M8 of v92 and Observation M9 of v93 hold:
+**Theorem 97 (superseded by Theorem 99 of v95, which reaches the same conclusion without (Z); as stated here: proved, given (A), (B) and (Z), where (Z) was never verified).** g = −f; that is, Observation M8 of v92 and Observation M9 of v93 hold:
 
   P₁(Q) = −Ĝ(−1) = −½·(Q;Q)∞·Σ_{a,b≥1} Q^{ab}/(Q;Q)_{a+b−1},  P₃(Q) = −Q⁻¹·Ĝ(−1/Q).
 

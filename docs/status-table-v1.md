@@ -161,7 +161,7 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 94 | v92 | proved | proved |  | a note at the top of v92 |
 | Theorem 95 | v92 | proved | proved |  |  |
 | Theorem 96 | v92 | proved | proved |  |  |
-| Theorem 97 | v94 | proved, given | proved, given (A), (B), (Z) of §3 |  | a note at the top of v94 |
+| Theorem 97 | v94 | proved, given | superseded by Theorem 99 of v95, which reaches the same conclusion without (Z); as stated here: proved, given (A), (B), (Z) of §3, where (Z) was never verified |  | a note at the top of v94 |
 | Theorem 98 | v95 | proved, given | the T-relation: proved; the S-relation: proved, given (S) and Φ̂ = Φ of §1, which are quoted; verified to 10⁻³⁰ at three points |  | a note at the top of v95 |
 | Theorem 99 | v95 | proved, given | proved, given (A) and (B) of v94 §3, which are Theorems 100 and 101 of v96, and Theorem 98 | Theorem 100 (v96), Theorem 101 (v96), Theorem 98 (v95) | a note at the top of v95 |
 | Theorem 100 | v96 | proved, given | proved, given Theorem Y′ of v35 | Theorem Y′ (v35) |  |
@@ -1108,11 +1108,11 @@ Check: check note, `psi_star/v96/check_v93_96.py`; 2 later remarks. In the conso
 
 ### v94. addendum v94 (the theorem of Lewis and Zagier, read in the source, in the form needed for the member y = q; a conditional proof of M8 and M9 with three named inputs)
 
-Check: check note, `psi_star/v96/check_v93_96.py`; 1 later remark. In the consolidated documents: no.
+Check: check note, `psi_star/v96/check_v93_96.py`; 2 later remarks. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later |
 |---|---|---|---|---|
-| Theorem 97 | proved, given | proved, given (A), (B), (Z) of §3 |  | a note at the top of v94 |
+| Theorem 97 | proved, given | superseded by Theorem 99 of v95, which reaches the same conclusion without (Z); as stated here: proved, given (A), (B), (Z) of §3, where (Z) was never verified |  | a note at the top of v94 |
 | Lemma P71 | proved | proved, following the paper's proof of the direction (b) ⟹ (c) |  | a note at the top of v94 |
 | Lemma P72 | proved | proved |  | a note at the top of v94 |
 | Lemma P73 | proved, given | proved, given Lemma P71 | Lemma P71 (v94) | a note at the top of v94 |
