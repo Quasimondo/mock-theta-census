@@ -1,6 +1,6 @@
 # Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen
 
-**Research announcement. Draft v5, 6 December 2026.** (v5: the abstract leads with the main result, Theorem C; the rule is stated as a linear functional, with a paragraph on what it is and is not; a list of references.)
+**Research announcement. Draft v6, 6 December 2026.**
 
 Mario Klingemann (direction), with AI models: the proofs were written mainly by Claude (Anthropic), with contributions from other models that are named in the repository; they were checked numerically by a second model (Claude Opus) with its own code, and read in part by a third (ChatGPT).
 
@@ -86,7 +86,11 @@ The proof uses the Bailey pairs of the paper; the polynomials $\varphi_\alpha$, 
 
 ## 3. The rule
 
-The series $A_\alpha$, $B_\alpha$ do not converge for $|q|>1$. Formally, the sums $s_j=\sum_{n\ge 0}Q^{jn}\,Q^{-n(n+1)}(Q)_n$ satisfy $s_j=1-Q^{j-1}s_{j-1}+Q^{j-2}s_{j-2}$.
+The series $A_\alpha$, $B_\alpha$ do not converge for $|q|>1$. Formally, the sums $s_j=\sum_{n\ge 0}Q^{jn}\,Q^{-n(n+1)}(Q)_n$ satisfy a three-term relation: with $(Q)_n=(Q)_{n-1}(1-Q^n)$ for $n\ge1$ and the shift $n\to n+1$,
+
+```math
+s_j=1+\sum_{n\ge1}Q^{jn-n(n+1)}(Q)_{n-1}-\sum_{n\ge1}Q^{(j+1)n-n(n+1)}(Q)_{n-1}=1+Q^{j-2}s_{j-2}-Q^{j-1}s_{j-1}.
+```
 
 **Two double sums.** Put
 
@@ -147,7 +151,7 @@ In particular $\operatorname{rule}(F_1(k,\ell))=-\mathcal{N}^{-}_{(2k+1,\beta)}$
 
 So the pair (series, rule of the series) is $(\mp\mathcal{N}^{+},\pm\mathcal{N}^{-})$, up to one Laurent polynomial read at $q$ and at $1/q$. The input is the two double sums of $k=1$; the theorem says that these two suffice for all $2k(k+1)$ series of every $k$. For $k=1$ itself the statement is Theorem B and the three-term relation.
 
-**Before the proof,** the statement was a conjecture verified as an identity of exact power series for all 38 components with $k=2,3,4$ and both series each: 76 identities, to $Q^{300}$ for $k=2,3$ and to $Q^{100}$ for $k=4$.
+**Numerical evidence (independent of the proof).** Before the proof was found, the statement was a conjecture, verified as an identity of exact power series for all 38 components with $k=2,3,4$ and both series each: 76 identities, to $Q^{300}$ for $k=2,3$ and to $Q^{100}$ for $k=4$.
 
 ## 4. Outline of the proof of Theorem C
 
@@ -190,9 +194,9 @@ E(z)&=\frac{1}{(sz;Q)_\infty(s/z;Q)_\infty},\qquad L(x)=\sum_{a,b\ge 0}Q^{ab}x^{
 - [ABF] G. E. Andrews, R. J. Baxter, P. J. Forrester, Eight-vertex SOS model and generalized Rogers–Ramanujan-type identities, J. Stat. Phys. 35 (1984), 193–266.
 - [BLR] K. Bringmann, J. Lovejoy, L. Rolen, On some special families of q-hypergeometric Maass forms, arXiv:1603.01783.
 - [FW] O. Foda, T. A. Welsh, Melzer's identities revisited, arXiv:math/9811156.
-- [LNR] Y. Li, H. T. Ngo, R. C. Rhoades, Renormalization and quantum modular forms.
+- [LNR] Y. Li, H. T. Ngo, R. C. Rhoades, Renormalization and quantum modular forms, Part I: Maass wave forms, arXiv:1311.3043.
 - [Z] S. Zwegers, Mock Maass theta functions, Q. J. Math. 63 (2012), 753–770; preprint arXiv:1002.1175.
 
 ## How to cite
 
-M. Klingemann, with Claude (Anthropic), *Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen*, research announcement, draft v5, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v5.html
+M. Klingemann, with Claude (Anthropic), *Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen*, research announcement, draft v6, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v6.html
