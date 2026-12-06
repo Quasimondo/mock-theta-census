@@ -1,6 +1,6 @@
 # A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group
 
-**Research announcement. Draft v1, 6 December 2026.**
+**Research announcement. Draft v2, 6 December 2026.**
 
 Mario Klingemann (direction), with AI models: the proofs were written by Claude (Anthropic); the numerical statements were rechecked by a second model (Claude Opus) with separate code, in several adversarial rounds whose reports are in the repository.
 
@@ -123,7 +123,7 @@ At the other end, $z=-1$, the kernel integral is the Borel sum of a divergent se
 \mathbf{J}(\gamma(a;x))=\Lambda\cdot\mathbf{J}(a;x)\cdot\Omega_\gamma(a,x),
 ```
 
-with $\Lambda$ elementary and $\Omega_\gamma$ a matrix of state integrals. $\Omega_\gamma$ continues holomorphically to $x\in\mathbb{C}\setminus(-\infty,-\tfrac12]$, and this is its exact domain. For every $g\in\Gamma_0(2)$ there is a product formula for $\Omega_g$, and on $\Gamma_0(2)$ it is a cocycle. So $(1,F(z),F(zq))$ is the first row of a matrix-valued holomorphic quantum modular form in the sense of Garoufalidis and Zagier, of weight $\tfrac12$, with a Jacobi variable. The divergent perturbative series of $F$ at $x=0$ transforms by the convergent Taylor series of $\Omega_\gamma$.
+with $\Lambda$ elementary and $\Omega_\gamma$ a matrix of state integrals. $\Omega_\gamma$ continues holomorphically to $x\in\mathbb{C}\setminus(-\infty,-\tfrac12]$, and this is its exact domain. For every $g\in\Gamma_0(2)$ there is a product formula for $\Omega_g$, and on $\Gamma_0(2)$ it is a cocycle. So $(1,F(z),F(zq))$ is the first row of a matrix-valued holomorphic quantum modular form in the sense of Garoufalidis and Zagier, of weight $\tfrac12$, with a Jacobi variable (not to be confused with the quantum Jacobi forms of Bringmann and Folsom, which are scalar functions on $\mathbb{Q}\times\mathbb{Q}$). The divergent perturbative series of $F$ at $x=0$ transforms by the convergent Taylor series of $\Omega_\gamma$.
 
 **Theorem 6** (two Jacobi variables; proved, the statement on $\varphi_0,\varphi_1$ given the classical inputs of Theorem 4). For $\mathfrak{F}(z,y;q)$ with $z=-e^{2\pi ia_0}$, $y=-q^{1/2}e^{2\pi i\kappa}$ there is one frame $\mathbf{J}$ on which $S$ acts by $(a_0,\kappa,x)\mapsto(a_0/x,\kappa/x,-1/x)$ and $T$ by a constant matrix, with a matrix of state integrals in the law for $S$; for every $g\in\mathrm{SL}_2(\mathbb{Z})$ with lower left entry $C>0$ there is a matrix $\Omega_g$ along a Euclidean word. $\Gamma_0(2)$ is the stabiliser of $y=-q$, and $y=-q^{1/2}$, the fixed point of $S$, is the family of $\varphi_0,\varphi_1$, which transform into themselves with the Rogers–Ramanujan S-matrix. The cocycle property for general $y$ is open.
 
@@ -135,7 +135,6 @@ The same kernel integrals continue to $|q|>1$. There the transformation law has 
 
 - **The structure is known from knots.** Garoufalidis, Gu, Mariño and Wheeler (arXiv:2111.04763) describe, for the figure-eight knot, a $3\times3$ matrix with a trivial row, a state integral with a tanh-type kernel, its factorisation into q-series and dual series, and a perturbative series whose Borel singularities are the non-trivial actions. The sign twist $\psi_1^*$ fits this structure almost point by point (a dictionary is in the repository). The present family is an instance of that structure that does not come from a knot. What differs: the asymptotics and Borel summability that are conjectures there for the figure-eight knot are proved here for $\psi_1^*$, and the Jacobi variable ends, at $z=1$, in Ramanujan's functions and a Mordell integral.
 - **The state integrals** are bilinear in a rank-one Nahm sum with a Jacobi variable, of the kind treated by Wheeler (thesis, Bonn 2023) and Garoufalidis–Zagier (arXiv:2111.06645). Matrix-valued holomorphic quantum modular forms are theirs, and those of An–Garoufalidis–Li (arXiv:2403.02880); in the examples we found there is no Jacobi variable and no mock theta function.
-- **The name "quantum Jacobi form" is not used** for the object of Theorem 5, because it is established for other objects (Bringmann–Folsom).
 - **The laws at $z=1$** are those of Zwegers and Gordon–McIntosh; they are not new. What is announced is the family that contains them and the formula that specialises to them.
 - **Mock and false:** the crossing of the real axis is related to work of Jagadale, Costin–Dunne–Saraeb and Cheng et al. on dual false theta functions; the comparison is in the repository.
 - **What we did not find** in a partial search (recorded in the repository, 4 December 2026): a treatment of the family $\mathfrak{F}(z,y;q)$ as a whole, of its exact formula, of the volume rule for it, of its frame under $\mathrm{SL}_2(\mathbb{Z})$, or of the passage from $z=-1$ to $z=1$. This is no claim of priority.
@@ -149,4 +148,4 @@ The same kernel integrals continue to $|q|>1$. There the transformation law has 
 
 ## How to cite
 
-M. Klingemann, with Claude (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v1, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v1.html
+M. Klingemann, with Claude (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v2, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v2.html
