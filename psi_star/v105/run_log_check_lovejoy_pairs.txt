@@ -1,0 +1,1 @@
+Lovejoy (1.8) with K = k, l_L = k - l  =  H_n(k, l; 0; q) of BLR: True 27 cases
