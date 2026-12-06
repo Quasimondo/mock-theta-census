@@ -1,0 +1,47 @@
+# round 15c run log (2026-12-06T00:11Z)
+== 15c.1a Lemma P114 for L <= 30, r, s in -8..12 ==
+  6836 values X_L(r, s); failures: {'a1': 0, 'a2': 0, 'a3': 0, 'b1': 0, 'b2': 0, 'b3': 0, 'R1': 0, 'd': 0, 'e': 0, 'S': 0, 'D': 0}
+  X_3(2,1) = +1Q^0 +1Q^1 ; X_4(1,1) = +1Q^0 +1Q^2
+   [5s]
+== 15c.1b Theorem 137 (a), (b), (d) for m, n <= 20 ==
+  failures: [] (0); controls that wrongly agree: 0
+   [5s]
+== 15c.1c Durfee rectangle identity and Lemma P115 to Q^250 ==
+  Durfee: sum_{n2-n1=d} Q^{n1 n2}/((Q)_n1 (Q)_n2) = 1/(Q)_inf, d = -6..6: True
+  Lemma P115 for 144 pairs (r, s) in -3..8: True; failing pairs: []
+   [7s]
+== 15c.1d Macdonald identity of type C_n (determinant form), and the general statement ==
+  C_n, n = 1..4, five random (p, x) each: max |lhs/rhs - 1| = 2.27e-31
+  k=1: |det/rhs - 1| at two Q: 2.3e-41, 6.48e-42; control (exponent +1) 1.59
+  k=2: |det/rhs - 1| at two Q: 4.59e-41, 2.17e-41; control (exponent +1) 1.59
+  k=3: |det/rhs - 1| at two Q: 0.0, 9.34e-41; control (exponent +1) 1.59
+  k=4: |det/rhs - 1| at two Q: 9.18e-41, 4.92e-41; control (exponent +1) 1.59
+  k=5: |det/rhs - 1| at two Q: 2.3e-41, 8.75e-41; control (exponent +1) 1.59
+  k=6: |det/rhs - 1| at two Q: 2.3e-41, 1.81e-40; control (exponent +1) 1.59
+  k=7: |det/rhs - 1| at two Q: 4.59e-41, 6.92e-41; control (exponent +1) 1.59
+   [8s]
+== 15c.1e Corollary 18 for i, m <= 12 ==
+  failures: 0 of 338
+   [8s]
+15c.1 results: {'a': True, 'b': True, 'c': True, 'd': True, 'e': True} (8s)
+== 15c.2a zeta_l against the products of M26 (b), to Q^200 ==
+  l=1: (Q)_inf zeta_l = product: True
+  l=2: (Q)_inf zeta_l = product: True
+  l=3: (Q)_inf zeta_l = product: True
+== 15c.2b Theorem 125: coefficients of u_(-kappa), F_1 and F_3, to Q^300 ==
+  l=1 F_1: kappa < 60 agree to Q^300: True []; nonzero rule coefficients with kappa >= 60: []  [3s]
+  l=1 F_3: kappa < 60 agree to Q^300: True []; nonzero rule coefficients with kappa >= 60: []  [3s]
+  l=2 F_1: kappa < 60 agree to Q^300: True []; nonzero rule coefficients with kappa >= 60: []  [2s]
+  l=2 F_3: kappa < 60 agree to Q^300: True []; nonzero rule coefficients with kappa >= 60: []  [3s]
+  l=3 F_1: kappa < 60 agree to Q^300: True []; nonzero rule coefficients with kappa >= 60: []  [2s]
+  l=3 F_3: kappa < 60 agree to Q^300: True []; nonzero rule coefficients with kappa >= 60: []  [3s]
+15c.2 results: {'a': True, 'b': True} (16s)
+== 15c.3 Lemma P108, a = -6..6, to r^400 (Q^200) ==
+  (D): failures at a = []
+  (V): failures at a = []
+  (H): failures at a = []
+  (S): failures at a = []
+  (E): failures at a = []
+  (K): failures at a = []
+  control ((H) with a power dropped) wrongly agrees: False
+15c.3 results: True (10s)
