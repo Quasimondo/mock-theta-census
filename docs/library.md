@@ -53,6 +53,9 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | J.-P. Serre, *A Course in Arithmetic*, chapter VII, §3.1 | Fable, v106: the valence formula for SL₂(ℤ), the input of Lemma P86 | round 13a re-derived the bound of Lemma P86 from it |
 | arXiv:1709.03213, arXiv:2101.11779 (ν), arXiv:1208.1330 (ψ), arXiv:2202.03329 (φ) | Fable, v113, v114: definitions of the third order mock theta functions | |
 | arXiv:2502.03074 | Fable, v111: (5.3)–(5.6), the tenth order mock theta functions | |
+| O. Foda, T. A. Welsh, *Melzer's identities revisited*, arXiv:math/9811156 | Opus, 6 Dec, for v146 (through a summarising fetch of the PDF): §3.1 the ℬ-transform on the striking sequence with e, f; Lemmas 3.1, 3.2 | Lemmas P121, P122 of v146 are this transform read backwards (note in v146 §6 item 2); the agreement of the weights not checked |
+| O. Foda, K. S. M. Lee, Y. Pugai, T. A. Welsh, *Path generating transforms*, arXiv:math/9810043 | Opus, 6 Dec, for v146 (summarising fetch): §2 (ℬ₁, ℬ₂, ℬ₃, Lemmas 2.1–2.6), Lemmas 5.1, 5.2, Theorem 5.3 | the general p; the one-step recursion has the shape of (R) of v146 |
+| A. K. Agarwal, D. M. Bressoud, *Lattice paths and multiple basic hypergeometric series*, Pacific J. Math. 136 (1989) 209–228 | Opus, 6 Dec, for v146 (summarising fetch of the scan; formulas garbled by OCR) | the "volcanic action" in Lemma 3.1; a different path model (horizontal steps, peaks only) |
 
 ## 2. Wanted
 
@@ -83,6 +86,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | B18 | O. Foda, K. S. M. Lee, T. A. Welsh, *A Burge tree of Virasoro-type polynomial identities*, arXiv:q-alg/9710025 | v143 (not read): polynomial identities with two lengths | whether Observation M29 of v143 is in the literature, or follows from it (a novelty question) |
 | B19 | Kronecker's identity for the theta quotient (any standard reference on Appell–Lerch sums, e.g. Hickerson–Mortenson, have) | Lemma P81 of v102 (quoted from memory; checked to 10⁻²⁵ at two Q) | the form used (asked in round 15d) |
 | B20 | the arrangement of the tenth order functions as one vector (Gordon–McIntosh; R. Moore, arXiv:1207.0909, title only; arXiv:1912.08565 §3.7, seen in a search result) | v111, from memory: the vector mixes the pair at q^{1/2} with the pair at q | the transformation of that vector |
+| B21 | D. M. Bressoud, *Lattice paths and the Rogers–Ramanujan identities*, in Number Theory, Madras 1987, Lecture Notes in Math. 1395 (1989) 140–172 | v146 §6 item 2 (the volcanic uplift; known only from its quotation in arXiv:2311.12325, Def. 3.2) | the original operation and whether a finite (strip) version with the weight W(g) of v146 is there |
 
 ## 3. How to update
 
