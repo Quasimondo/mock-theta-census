@@ -188,7 +188,7 @@ With Observation M32 (a): below the turn, the dual sequence of π = π̃ − c i
 1. A proof of Observation M34 (a): done in v149 (Theorem 144). (α), (β) by folding the quadrant along a = b; (γ) through the moments against Θ alone and the q-Mehler formula.
 2. A proof of Observation M33, now in the form M34 (b): the polynomials π_κ as moments of Θ·E·(S + L(sz) + L(s/z)).
 3. With Corollary 24 (ii), which holds without condition since v149: Observation M32 (b) exactly, that is the dual sequence of the lattice values as (Q)∞ times a sum, beyond the turn of the exponents.
-4. The sums over the lattice values of Observation M30 as constant terms against E(z)L(sz), first for k = 2: (★) of v104 as an identity between explicit sums.
+4. The sums over the lattice values of Observation M30 as constant terms against E(z)L(sz), first for k = 2: (★) of v104 as an identity between explicit sums. (Done for k = 2 in v150: Theorem 145.)
 5. Whether the formula of Observation M34, or the double sum for P₁, is in the literature on Cohen's function and the forms of Bringmann, Lovejoy and Rolen. No search was made.
 
 ## Scripts

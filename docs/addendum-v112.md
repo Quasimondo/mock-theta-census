@@ -16,7 +16,7 @@ Notation of v108: Im z > 0, Q = e(z); N_k(z) the vector of negative halves of k;
 
   (†)  ĉ(z) + z⁻¹W₂·ĉ(−1/z) = m(z)·Ψ₁(−z) − Ψ₂(−z)   for all z with Im z > 0
 
-holds if and only if R̂ = N₂, that is, if and only if Observation M15 holds for the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ) (ℓ = 1, 2); this includes Observation M11 for k = 2.
+holds if and only if R̂ = N₂, that is, if and only if Observation M15 holds for the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ) (ℓ = 1, 2); this includes Observation M11 for k = 2. (R̂ = N₂ is Theorem 145 of v150, so (†) holds: Corollary 26 (d) there.)
 
 *Proof.* For a vector g of six functions on the upper half plane put (Pg)(z) = g(z) + z⁻¹W₂·g(−1/z). By the definition of Ψ_k on the lower half plane, N_k(z) + z⁻¹W_k·N_k(−1/z) = −Ψ_k(−z) for k = 1, 2. By Theorem 119, W₂·m(−1/z) = m(z)·W₁, so
 

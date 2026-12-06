@@ -31,7 +31,7 @@ the series of positive and of negative coefficients of the Maass form u_{α,β} 
      A_α = −𝒩⁺ − Σ_{i=1}^{d−1} q^{−i(d−i)},  d = (α − β)/2;   B_α = +𝒩⁺ + Σ_{i=0}^{e} q^{−i(e−i)},  e = (β − α)/2
 
    (empty sums are 0). So every component of the vector of v99 has two q-hypergeometric series for its positive half, up to a Laurent polynomial. The paper has α = 2k + 1 and α = 1.
-4. **Observation M15 (verified: k = 2, 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; not proved).** The rule of v101, applied to A_α and to B_α, gives
+4. **Observation M15 (verified here: k = 2, 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; proved in part: for k = 2 and the six series F₁, A₃, F₃ it is Theorem 145 of v150).** The rule of v101, applied to A_α and to B_α, gives
 
      rule(A_α) = +𝒩⁻ − Σ_{i=1}^{d−1} Q^{i(d−i)},   rule(B_α) = −𝒩⁻ + Σ_{i=0}^{e} Q^{i(e−i)}
 
@@ -45,7 +45,7 @@ the series of positive and of negative coefficients of the Maass form u_{α,β} 
    With M15 these are 𝒩⁻ of the components (3, 3) and (3, 1) (verified to Q³⁰⁰). The weights of the three values of α are Taylor coefficients of one function at three arguments (§3).
 6. **Theorem 115 (proved, given Lemma P88 of v107 (Schur's identities)).** The sums 𝔴_± with a_κ, b_κ in place of u_{−κ} are N(1, 2), N(3, 2) (even) and Q³N(4, 2), N(2, 2) (odd), divided by (Q)∞. With Theorem 112 of v104: the component α of k = 2 belongs to the characters χ_{r,s} of M(5,7) with s = (7 − α)/2.
 7. **One ternary space (§5; the isometry proved, the statement on the lattices verified).** The exponents of the products P(·)·T_{2,ℓ} and N(·)·P_j in (★)×(Q)∞ are the same ternary form in two coordinate systems, 14M² + 21Y² − 15X² = 6S² + 35Y′² − 21X′², and Y − X = −(Y′ + X′): one wall of the cone of k = 2 is a wall of the cone of k = 1. On the points where both lattice measures are nonzero (half of each support) they have the same sign.
-8. **(★) is not proved** (§6).
+8. **(★)** was not proved here (§6); it is proved in v150 (Corollary 26).
 
 ---
 
@@ -109,7 +109,7 @@ At q = 1/Q: (−1)ⁿq^{n(n+1)/2}(q)ₙ = Q^{−n(n+1)}(Q)ₙ and (−1)ⁿq^{n(
 
 for all j ∈ ℤ (for j > 0: u₁ = 1 − u₀ + Q⁻¹u₋₁ and u_j = 1 − Q^{j−1}u_{j−1} + Q^{j−2}u_{j−2}).
 
-**Observation M15 (verified exactly: k = 2 and 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰).** For every k, ℓ and odd 1 ≤ α ≤ 2k + 1:
+**Observation M15 (verified here exactly: k = 2 and 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; proved in part: for k = 2 and the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ) it is Theorem 145 of v150).** For every k, ℓ and odd 1 ≤ α ≤ 2k + 1:
 
   rule(A_α(k, ℓ)) = 𝒩⁻(Q) − Σ_{i=1}^{d−1} Q^{i(d−i)},   rule(B_α(k, ℓ)) = −𝒩⁻(Q) + Σ_{i=0}^{e} Q^{i(e−i)}.
 
@@ -126,7 +126,7 @@ for all j ∈ ℤ (for j > 0: u₁ = 1 − u₀ + Q⁻¹u₋₁ and u_j = 1 − 
 
 *Proof.* By v104 (proof of Theorem 111), rule(F₃(2, ℓ)) = Σ_{κ≥1} h⁽³⁾_κ u_{−κ} with h⁽³⁾_κ = −(−1)^{κ−χ}Q^{((κ−3)²−(χ−1)²−8)/4}·Z_{χ,[κ−χ]}/(Q)_{κ−1}, where Z_{χ,ε} = Σ_{s≡ε (2)} Q^{s²/4+χs/2}/(Q)_s and χ = ℓ − 1. A₃ is the series of F₃ with qⁿ removed, that is with one more factor Qⁿ at 1/Q; so where the rule for F₃ gives Q^{j−1}u_{j−1} it now gives Q^j u_j, and rule(A₃(2, ℓ)) = Q·Σ_{κ≥0} h⁽³⁾_{κ+1} u_{−κ}. The coefficient is (−1)^{κ−χ}Q^{((κ−2)²−(χ−1)²−4)/4}·Z_{χ,[κ+1−χ]}/(Q)_κ. For χ = 0: Z_{0,1} = Q^{1/4}z₀₁, Z_{0,0} = z₀₀, and the coefficient is Q^{i²−2i}z₀₁/(Q)_{2i} for κ = 2i and −Q^{i²−i−1}z₀₀/(Q)_{2i+1} for κ = 2i + 1. For χ = 1: Z_{1,0} = z₁₀, Z_{1,1} = Q^{3/4}z₁₁, and the coefficient is −Q^{i²−2i}z₁₀/(Q)_{2i} and +Q^{i²−i}z₁₁/(Q)_{2i+1}. ∎
 
-**With Observation M15 (verified to Q³⁰⁰):** 𝒩⁻_{(3,3)} = z₀₁𝔴₊ − Q⁻¹z₀₀𝔴₋ and 𝒩⁻_{(3,1)} = −z₁₀𝔴₊ + z₁₁𝔴₋. The matrix has determinant −Q⁻¹ (Lemma P83 of v104), so equivalently
+**With Observation M15 (verified to Q³⁰⁰; for these two identities proved, Theorem 145 of v150):** 𝒩⁻_{(3,3)} = z₀₁𝔴₊ − Q⁻¹z₀₀𝔴₋ and 𝒩⁻_{(3,1)} = −z₁₀𝔴₊ + z₁₁𝔴₋. The matrix has determinant −Q⁻¹ (Lemma P83 of v104), so equivalently
 
   𝔴₊ = −Q·z₁₁·𝒩⁻_{(3,3)} − z₀₀·𝒩⁻_{(3,1)},   𝔴₋ = −Q·z₁₀·𝒩⁻_{(3,3)} − Q·z₀₁·𝒩⁻_{(3,1)}.   (★₃)
 

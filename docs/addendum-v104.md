@@ -82,7 +82,7 @@ For F₃, v101 gives R^{(3)}_{2,ℓ} = −Σ_m [Q^{mc−m²}/(Q)_c]·Σ_{j=0}^{c
 
 In the contour integral of v102, 𝔲_± = (1/2πi)∮ Φ₀(t)·W_±(Q/t) dt with W₊(x) = Σ_i Q^{i²−i}x^{2i}/(Q)_{2i}, W₋(x) = Σ_i Q^{i²}x^{2i+1}/(Q)_{2i+1}. For F₃ the same holds with 𝔳_± and T^{(3)}.
 
-(★) is not proved (tried in v105 without success). It replaces the double sums of M11 by single sums, and it is the form in which a proof for k = 2 should be attempted.
+(★) is proved in v150 (Corollary 26 of Theorem 145), with the lattice values written as the double sums of Theorem 144 of v149; the attempt of v105 did not succeed. It replaces the double sums of M11 by single sums, and it is the form in which the proof for k = 2 was found.
 
 ---
 

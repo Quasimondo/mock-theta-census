@@ -1,0 +1,12 @@
+ 1. Lemma P131: the coefficient of z^d in sum_kappa Q^(kappa^2/4 - j kappa/2) H_kappa/(Q)_kappa = Q^(-j^2/4) [z^d] H_j Xi/(Q)_inf: j <= 4, |d| <= 8, below Q^40: 85 cases ok
+ 2. Lemma P132: (T_0(m), Q^(1/4) T_1(m)) = (-1)^floor(m/5) Q^(m(m+2)/10) x {(T_1, Q T_4): m = 0, 3;  Q^(1/5)(T_3, T_2): m = 1, 2;  0: m = 4 mod 5}, -12 <= m <= 22, below Q^32 ok
+ 3. Lemma P83 at x = 1 with Theorem 118: T_1 T_2 - Q T_3 T_4 = (Q)_inf^2, below Q^36                                                                   ok
+    Lemma P133: T_2 T_0(m) - Q^(1/4) T_3 T_1(m) = (Q)_inf^2 b_3(m) and Q^(1/4) T_1 T_1(m) - Q T_4 T_0(m) = (Q)_inf^2 b_1(m), -12 <= m <= 22, below Q^32 ok
+ 4. Theorem 118: (Q)_inf (z10, z00, z01, z11) = (T_1, T_2, T_3, T_4), below Q^300                                                                      ok
+    (part 5 is run below Q^90)
+ 5. (Q)_inf (u+, u-, w+, w-, v+, v-) = -(1/2) (1, Q^(1/4), Q^(-1/4), Q^(1/2), Q, Q^(5/4)) x Gamma_(0,0), (0,1), (1,1), (1,0), (2,0), (2,1): below Q^90 ok
+ 6. Theorem 145: rule(F1(2,l)) = -N^-_(5,5-2l), rule(A3(2,l)) = N^-_(3,5-2l), rule(F3(2,l)) = N^-_(1,5-2l), l = 1, 2: below Q^296                      ok
+ 7. Lemma P134: P = 3, 5, 7, 9, 11, every alpha = P - 2j >= 1 and every odd beta <= P - 2: points, signs, weights, exponents < 120: 70 components, 5380 points ok
+
+ALL CHECKS PASS
+time 10.3 s

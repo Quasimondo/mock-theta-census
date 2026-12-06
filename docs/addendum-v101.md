@@ -17,7 +17,7 @@ Notation of v99, v100: p = 2k + 3, p′ = 2k + 1; N_a^−(Q) the series of negat
      Σ_{n≥0} Q^{jn}·Q^{−n(n+1)}·(Q;Q)ₙ := u_j.
 
    This is the termwise image of 𝒢(−q^{−j}; q) at q = 1/Q, and u_j is the value that v85 to v96 give to it. The sums over the other indices then converge.
-2. **Observation M11 (verified exactly to Q⁶⁰⁰; not proved).** For k = 2, 3 and 1 ≤ ℓ ≤ k:
+2. **Observation M11 (verified here exactly to Q⁶⁰⁰; proved in part: for k = 2 it is Theorem 145 of v150; for k = 3 no proof).** For k = 2, 3 and 1 ≤ ℓ ≤ k:
 
      T_{k,ℓ} = R_{k,ℓ},  T^{(3)}_{k,ℓ} = R^{(3)}_{k,ℓ},
 
@@ -54,7 +54,7 @@ For k = 2 (one index m, c = 2m + χ, e₀ = m² + (χ − 1)m) this is the formu
 
 with e₀′ = −Σ n_i² − Σ_{i≤k−2} (n_{i+1} − n_i)c_i + m·c and the c_i for b = 1; tuples with some c_i < 0 do not occur (the binomial is 0).
 
-**Observation M11 (verified exactly to Q⁶⁰⁰).** R_{2,ℓ} = T_{2,ℓ} (ℓ = 1, 2), R_{3,ℓ} = T_{3,ℓ} (ℓ = 1, 2, 3), R^{(3)}_{2,ℓ} = T^{(3)}_{2,ℓ}, R^{(3)}_{3,ℓ} = T^{(3)}_{3,ℓ}: ten identities between a multiple sum and a cone sum with weights 1 and ½.
+**Observation M11 (verified here exactly to Q⁶⁰⁰; proved in part: the four identities for k = 2 are Theorem 145 of v150; for k = 3 no proof).** R_{2,ℓ} = T_{2,ℓ} (ℓ = 1, 2), R_{3,ℓ} = T_{3,ℓ} (ℓ = 1, 2, 3), R^{(3)}_{2,ℓ} = T^{(3)}_{2,ℓ}, R^{(3)}_{3,ℓ} = T^{(3)}_{3,ℓ}: ten identities between a multiple sum and a cone sum with weights 1 and ½.
 
 *Remarks.*
 

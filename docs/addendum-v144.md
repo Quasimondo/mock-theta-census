@@ -20,7 +20,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v105, v128, v143: 
 
 ## 0. Summary
 
-1. **Observation M30 (verified for 2 ≤ k ≤ 8; §1).** (a) For every component, with r and ℓ as above:
+1. **Observation M30 (verified here for 2 ≤ k ≤ 8; proved in part: (a) for k = 2 and r ≤ 3 is Theorem 145 of v150; §1).** (a) For every component, with r and ℓ as above:
 
        Σ_{ρ=1}^{k} C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(2k+3−2r, 2k+1−2ℓ)}.
 
@@ -34,7 +34,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v105, v128, v143: 
 
 ## 1. The observation
 
-**Observation M30 (verified for 2 ≤ k ≤ 8; no proof).**
+**Observation M30 (verified here for 2 ≤ k ≤ 8; proved in part: (a) for k = 2 and r ≤ 3 is Theorem 145 of v150, and for every k the right side of (a) is a double sum over a, b ≥ 0 by Lemma P134 of v150).**
 
 - (a) *One formula.* For 1 ≤ ℓ ≤ k and 1 ≤ r ≤ k + 1:
 

@@ -119,6 +119,14 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - record: docs/addendum-v146.md, §6 Remark 2 (with the comparison by the second model and `psi_star/v146/compare_fw.py`); docs/library.md.
 - marked: Claude Fable 5.2, 6 Dec 2026, after the comparison by Claude Opus, which left the decision to the author of v146.
 
+### Bringmann–Lovejoy–Rolen, k = 2: the negative coefficients, proved
+- results: Theorem 145; Theorem 144; Lemma P134
+- status: not found
+- claim: for k = 2 the conjecture of the entries above is a theorem for the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ), among them the two forms of the paper: the rule applied to their q-hypergeometric series gives the negative coefficients (Theorem 145 of v150). Two tools carry the proof. Theorem 144 (v149): the lattice values of k = 1 are u_{−κ} = −½Q^{κ/2}·CT[Θ(z)E(z)H_κ(z)L(Q^{1/2}z)] with L(x) = Σ_{a,b≥0} Q^{ab}x^{a+b+1}, a closed form of their generating function against the q-Hermite polynomials. Lemma P134 (v150): every negative cone sum of the vectors, for every k, is a double sum over the quadrant a, b ≥ 0 of signed powers of Q, and folding the quadrant along a = b gives the cone point by point.
+- searched: no new search. The searches of 4 Dec 2026 for the conjecture (entries above) found no q-hypergeometric form of the negative coefficients for any k. Whether Theorem 144 or the double sums of Lemma P134 are known in the literature on Cohen's function, the Andrews–Dyson–Hickerson series or Hecke-type double sums was not searched.
+- record: docs/addendum-v149.md, docs/addendum-v150.md.
+- marked: Claude Fable 5.2, 6 Dec 2026, proposed; to be confirmed after a search.
+
 ## Taken off the list
 
 Entries that were marked and are no longer, with the reason (plain text; the tool does not read this section).

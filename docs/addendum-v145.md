@@ -93,7 +93,7 @@ which is −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ. Theorem 125 gives the coefficient 
 
 - (a) (Q)∞·z₀₀ = N(1, 2), (Q)∞·z₀₁ = N(2, 2), (Q)∞·z₁₀ = N(2, 4), (Q)∞·z₁₁ = N(1, 4).
 - (b) 𝔐₁ = 𝔲₊ and 𝔐₂ = Q^{−1/2}𝔲₋ (the sums of v104), and Theorem 111 of v104 for F₁ is R_{2,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ.
-- (c) For k = 2, Observation M30 (a) of v144 for the rows r = 1, 2, 3 is equivalent to Observation M15 of v105 for the series B₅ (that is F₁), A₃ and A₁ (that is F₃).
+- (c) For k = 2, Observation M30 (a) of v144 for the rows r = 1, 2, 3 is equivalent to Observation M15 of v105 for the series B₅ (that is F₁), A₃ and A₁ (that is F₃). (Both hold: Theorem 145 of v150.)
 
 **Proof.** (a) By Lemma P116 (e), X^{(2)}_L(1, s) = 1 and X^{(2)}_L(2, s) = Q^{(L−2+s)/2}. Lemma P117 for (r, s) = (1, 1), (1, 2), (2, 2), (2, 1): Σ_{L even} Q^{L²/4}/(Q)_L = z₀₀; Σ_{L odd} Q^{L²/4}/(Q)_L = Q^{1/4}z₀₁; Σ_{L even} Q^{L²/4+L/2}/(Q)_L = z₁₀; Σ_{L odd} Q^{L²/4+(L−1)/2}/(Q)_L = Q^{1/4}z₁₁. (b) X̃^{(2)}_κ(1, ρ) = 1; the exponents of 𝔐₁, 𝔐₂ are i² − i at κ = 2i and i² − ½ at κ = 2i + 1. C_{1,1} = z₀₀, C_{1,2}𝔐₂ = −z₀₁𝔲₋, C_{2,1}𝔐₁ = −Q·z₁₁𝔲₊, C_{2,2}𝔐₂ = z₁₀𝔲₋. (c) Observation M29 holds for k = 2 (Theorem 140 (a) of v143), so by Theorem 141 (c) and Lemma P118 of v144 the three rules are −Q^{(1−k)/2}, −Q^{−k/2} or 1 times the three row sums (the statement of Corollary 21 (b) of v144, now without a condition); for k = 2 the rows 1, k, k + 1 are all rows. ∎
 
