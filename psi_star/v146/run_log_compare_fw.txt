@@ -1,0 +1,6 @@
+Theorem 143 (a), F1 = FW restricted parafermion function chi^{1,k+1}_{l,1,0,1}(N, N-2m+1): True 264
+F3, first guess (e, f) = (0, 0), m = N - 2n + 2 (expected to fail; the right choice is found below): False 291
+Lemma P120 as in v146 (sign +): True 448
+FW (3) with the sign as printed, cases with (a-b)(a-c) != 0: 0 of 112 agree
+FW (3) as printed, c inside the strip: 0 of 165 agree
+F3 matches with (e, f) = (0, 1) m = N - 2n + 1 prefactor sign 1 146 cases

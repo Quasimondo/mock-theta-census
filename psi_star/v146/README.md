@@ -11,5 +11,6 @@ Script of `docs/addendum-v146.md` (Observation M29 proved for every k: Theorem 1
 - `run_log.txt` — `python3 paths.py` (k ≤ 8, N ≤ 20; 11 seconds).
 - `run_log_24.txt` — `python3 paths.py 8 24` (135 seconds).
 - `check_v146.py` — independent check by the second model (Claude Opus): Lemmas P120, P121, Theorem 143 (a) from the tuples of v101 with e₀ as there, M29 at k = 9, 10; `run_log_check_v146.txt` (20 seconds).
+- `compare_fw.py` — v146 against Foda–Welsh (arXiv:math/9811156) with their definitions as printed (Claude Opus): Theorem 143 (a) is their restricted generating function; Lemma P120 is their (3), (4) with the sign of the normaliser corrected; `run_log_compare_fw.txt` (a few seconds).
 
 Run `paths.py` from inside this folder.
