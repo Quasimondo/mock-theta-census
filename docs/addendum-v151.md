@@ -38,7 +38,7 @@ All Laurent series in z here have coefficients in ℤ[[s]] whose orders grow at 
 
    So Observation M11 of v101 (and M13 of v102) holds for every k: for the forms of Bringmann, Lovejoy and Rolen, the rule of v101 applied to their q-hypergeometric series gives the negative coefficients. It is Observation M15 for the series B_{2k+1} = F₁, A₃ and A₁ = F₃ of every k. For k = 2 this is Theorem 145 of v150, with a second proof that does not use Rogers' identities.
 3. **How (§2 to §4).** (i) Times Q^{(κ²−(ρ−r)²)/4}, the finitized character at 1/Q is the polynomial Y_κ(r, ρ), a sum of Gaussian binomials in Q with the weights Q^{(k+1)j² ∓ ρj}. Paired with Θ it gives finite sums, and by the orthogonality of the q-Hermite polynomials Σ_κ Y_κ(r, ρ)·μ_{N,κ}/(Q)_κ is the coefficient of z^N in G_{r,ρ}(z) = (z^{−r} − z^r)(ϑ_ρ − ϑ_{−ρ}) (Lemma P135). (ii) The sum over ρ with the matrix C is a product of two theta series: Σ_ρ C_{ℓ,ρ}(ϑ_ρ − ϑ_{−ρ}) = −z⁻¹·B_β(z)/E(z) (Lemma P136; the Jacobi triple product and one change of coordinates in a lattice of rank 2). (iii) With Theorem 144 the sums 𝔑_{r,ρ} are double sums over a, b ≥ 0, and by (i), (ii) the coefficients in Σ_ρ C_{ℓ,ρ}𝔑_{r,ρ} are b_β(n + r − 1) − b_β(n − r − 1) (Lemma P137). Folding (Lemma P134 of v150) gives the cone sums.
-4. **Observation M36 (verified for k ≤ 8; §5).** The series 𝒳_{r,ρ}(z) converges (Lemma P135 (iv)), Θ·𝒳_{r,ρ} = G_{r,ρ} and 𝒳_{r,ρ} = U_{r−1}·𝒳_{1,ρ} (proved). Verified in addition: the coefficients of 𝒳_{1,ρ} satisfy ξ_{d+2(k−1)} = Q^{d+k−1}ξ_d, and for k = 3 they are powers of Q times the three characters of the Ising model over (Q)∞. So 𝒳_{1,ρ} is the Weyl–Kac character of level k − 1 (interpretation).
+4. **Observation M36 (verified for k ≤ 8; proved in part: (a) is Theorem 150 of v156, for every k; §5).** The series 𝒳_{r,ρ}(z) converges (Lemma P135 (iv)), Θ·𝒳_{r,ρ} = G_{r,ρ} and 𝒳_{r,ρ} = U_{r−1}·𝒳_{1,ρ} (proved). Verified in addition: the coefficients of 𝒳_{1,ρ} satisfy ξ_{d+2(k−1)} = Q^{d+k−1}ξ_d, and for k = 3 they are powers of Q times the three characters of the Ising model over (Q)∞. So 𝒳_{1,ρ} is the Weyl–Kac character of level k − 1 (interpretation).
 5. **Not done.** The series A_α, B_α of Observation M15 other than B_{2k+1}, A₃, A₁: their rules are sums with shifted lattice values and have Laurent polynomials as corrections (Corollary 21 of v144). The series B_α are done in v152 (Theorem 147) and the series A_α in v153 (Theorem 148). No search of the literature for Theorem 146 or Lemma P135 was made.
 
 ---
@@ -187,7 +187,7 @@ using the symmetry of G_{r,ρ}.
 
 ## 5. The kernel
 
-**Observation M36 (verified for k ≤ 8; no proof written).** Let ξ_d = ξ^{(1,ρ)}_d be the coefficient of z^d in 𝒳_{1,ρ}(z).
+**Observation M36 (verified for k ≤ 8; proved in part: (a) is Theorem 150 of v156, for every k; (b) no proof).** Let ξ_d = ξ^{(1,ρ)}_d be the coefficient of z^d in 𝒳_{1,ρ}(z).
 
 (a) ξ_{d+2(k−1)} = Q^{d+k−1}·ξ_d for all d: the 𝒳_{1,ρ} are theta functions of degree 2(k − 1) in z.
 
@@ -201,7 +201,7 @@ using the symmetry of G_{r,ρ}.
 | 3 | 0 | Q^{d²/8}·χ_{1,3} |
 | 3 | 2 | Q^{(d²−4)/8}·χ_{1,1} |
 
-*Derivation of (a) from Lemma P135 (iv).* With Θ″(z) = Σ_c (−1)^c Q^{c(c+1)/2}z^{2c}, Θ = (1 − z²)Θ″ and Θ″·𝒳_{1,ρ} = z⁻¹(ϑ_ρ − ϑ_{−ρ}). Both Θ″(Qz) = Q⁻³z⁻⁴Θ″(z) and ϑ_{±ρ}(Qz) = Q^{−(k+1)}z^{−2(k+1)}ϑ_{±ρ}(z) hold, and ϑ_ρ − ϑ_{−ρ} vanishes at z = ±Q^{m/2} for every integer m, where Θ″ has its zeros. So the quotient is holomorphic for z ≠ 0 and satisfies 𝒳(Qz) = Q^{1−k}z^{2−2k}𝒳(z), which is (a) for its Laurent coefficients. To make this a proof one has to identify the formal series 𝒳_{1,ρ} with the Laurent expansion of that function; this was not written.
+*Derivation of (a) from Lemma P135 (iv).* With Θ″(z) = Σ_c (−1)^c Q^{c(c+1)/2}z^{2c}, Θ = (1 − z²)Θ″ and Θ″·𝒳_{1,ρ} = z⁻¹(ϑ_ρ − ϑ_{−ρ}). Both Θ″(Qz) = Q⁻³z⁻⁴Θ″(z) and ϑ_{±ρ}(Qz) = Q^{−(k+1)}z^{−2(k+1)}ϑ_{±ρ}(z) hold, and ϑ_ρ − ϑ_{−ρ} vanishes at z = ±Q^{m/2} for every integer m, where Θ″ has its zeros. So the quotient is holomorphic for z ≠ 0 and satisfies 𝒳(Qz) = Q^{1−k}z^{2−2k}𝒳(z), which is (a) for its Laurent coefficients. To make this a proof one has to identify the formal series 𝒳_{1,ρ} with the Laurent expansion of that function; this was not written. v156 proves (a) another way, with formal series only (Theorem 150).
 
 **Interpretation (from memory).** (ϑ_ρ − ϑ_{−ρ})/(z·Θ″) is the Weyl–Kac formula for the character of the integrable module of highest weight ρ − 1 and level k − 1 of the affine Lie algebra of sl₂ (numerator of level k + 1, denominator of level 2). So Lemma P135 says: the generating function of the finitized characters of M(k, k+1) at 1/Q, with the q-Hermite polynomials, is that character, and its rows r are the products with the character U_{r−1} of sl₂. For k = 3 the coefficients are the string functions of level 2, which are Ising characters over (Q)∞; this is (b). Statements of this kind (finitized characters of unitary minimal models at 1/Q and parafermions or string functions) are in the literature on the path sums; none was looked up for this addendum. In these terms Lemma P136 multiplies a theta function of level 1 (J) with one of level P (B_β) and decomposes the product in theta functions of level P + 1 = 2(k + 1) in z.
 
@@ -248,7 +248,7 @@ Part 5 is the statement that v144 had verified (Observation M30 (a), 2 ≤ k ≤
 1. The series A_α, B_α of Observation M15 other than B_{2k+1}, A₃, A₁, for every k (for k = 2: A₅, B₃, B₁): their rules with the shifted lattice values, and the Laurent polynomials. Lemma P137 (iii) for all integers r and the three-term relation of the u_j are the natural tools. (Every B_α: done in v152, Theorem 147. Every A_α: done in v153, Theorem 148.)
 2. A check of the chain by the second instance, in particular of Corollary 21 of v144 and Theorem 141 of v145, on which Corollary 27 rests, and of v150.
 3. Whether Theorem 146, Corollary 27 or Lemma P135 (iii), (iv) are in the literature. No search was made. Lemma P135 (iv) in particular should be compared with the known relations between finitized characters at 1/Q and string functions.
-4. Observation M36 (a) as a theorem (the identification in §5), and the order of Y_κ.
+4. Observation M36 (a) as a theorem (the identification in §5), and the order of Y_κ: both done in v156 (Theorem 150; Corollary 30 (d): ord Y_κ(r, ρ) ≥ (κ − r + 1)²/(4(k − 1)) − C).
 5. Observation M33 (M34 (b)): done in v154 (Theorem 149, Corollary 29).
 
 ## Scripts

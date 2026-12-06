@@ -1,0 +1,25 @@
+1. Lemma P149 (ii): N(s^m) = 0 for |m| <= 3, k <= 12, every rho (546 cases), below Q^200                                               ok
+2. Lemma P149 (i), (iii): (1 - z^-2) N' = N and (1 - Q z^2)(1 - Q z^-2) N2 = N', k <= 12, every rho, every d in the range, below Q^200 ok
+   ord (N2)_d >= d^2/(4(k+1)) - |d| - k - 2 for the nonzero coefficients below Q^200 (smallest difference 0.00)                        ok
+   k = 1 done   [15 s]
+   k = 2 done   [15 s]
+   k = 3 done   [15 s]
+   k = 4 done   [16 s]
+   k = 5 done   [18 s]
+   k = 6 done   [20 s]
+   k = 7 done   [23 s]
+   k = 8 done   [27 s]
+   k = 9 done   [32 s]
+   k = 10 done   [40 s]
+   k = 11 done   [49 s]
+   k = 12 done   [61 s]
+3. calX = Lambda2 N2 = Lambda N' (both products), k <= 12, every rho, |d| <= (3+1)(k-1)+3, below Q^200                                 ok
+   the same coefficients from the definition, sum_kappa Y_kappa(1,rho) [kappa; (kappa-d)/2]/(Q)_kappa: k <= 4, |d| <= 6 (130 cases), below Q^12 ok
+4. Lemma P150: xi_d = 0 for d = rho mod 2, and ord xi_d >= |d| - 2k - 2 for the coefficients that are nonzero below Q^200              ok
+   observed: |ord xi_d - d^2/(4(k-1))| <= k for these coefficients (k >= 2)                                                            ok
+5. Theta''(sy) = Q^-1 y^-4 Theta''(y/s) and N(sy) = Q^-1 y^(-2(k+1)) N(y/s), coefficient by coefficient, k <= 12                       ok
+6. Theorem 150: xi_(d+2(k-1)) = Q^(d+k-1) xi_d, k <= 12, every rho, every d in the range: 1984 cases with a nonzero side, each on >= 149 orders of Q ok
+   xi_(-d) = xi_d                                                                                                                      ok
+7. Corollary 30 (d): ord Y_kappa(r,rho) >= (kappa-r+1)^2/(4(k-1)) - C, 2 <= k <= 5, 1 <= r <= k+1, kappa <= 40: 1319 polynomials, equality in 704 ok
+
+all checks passed: True   [63 s]
