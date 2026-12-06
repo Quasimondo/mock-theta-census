@@ -1,0 +1,10 @@
+ok   M32 (a): c-hat_r = A_r(J) below the term J+1, 12 <= r <= 81: 567 cases
+ok     control: 5j in place of 7j fails
+ok   M32 (c): degree r/2 + n(3n+1)/2 and leading coefficient 2(-1)^(n+1), r = 0 mod 6: 12 cases
+ok   ord 2u_(-k) >= floor(k/2), k <= 30
+ok   M32 (b): u-hat_r = A_r(J) below the term J+1, 12 <= r <= 30 (below Q^130): 57 cases
+ok   M33: Q^(k/2) CT[1/2 Theta E S H_k] = 2u_(-k) + pi_k, k <= 8, below Q^22
+ok     only integer powers of Q occur
+ok     control: pi_k with Q^(k+2)*2 in place of Q^(k+2)(1 + sum [k;m]Q^m) fails for some k >= 2
+pi_2..4 = ['3*x^2', '2*x^4 + 5*x^3', '5*x^6 + 3*x^5 + 7*x^4']   pi_k(1) = [0, 1, 3, 7, 15, 31, 63, 127, 255]
+ALL OK

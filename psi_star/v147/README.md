@@ -7,5 +7,6 @@ Script of `docs/addendum-v147.md` (Observations M32, M33: the dual sequences of 
   2. Observation M32 (b): the same for the dual sequence û_r of the lattice values u_{−κ} (from the cone sums P₁, P₃ and the three-term relation), r ≤ KMAX.
   3. Observation M33: Θ(z)E(z)S(z) as a Laurent series in z (powers up to z^(±R)) with coefficients in ℤ[[Q^(1/2)]] (order M); its moments against the q-Hermite polynomials are 2u_{−κ} + π_κ for κ ≤ 12.
 - `run_log.txt` — the default run.
+- `check_v147.py [RMAX]` — independent check by the second model (Claude Opus): M32 (a)–(c), M33 for κ ≤ 8 below Q²² (python-flint, scipy; about a minute); `run_log_check_v147.txt`.
 
 Run from inside this folder. Needs python-flint.

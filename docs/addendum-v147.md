@@ -2,7 +2,7 @@
 
 Session of 6 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v146.md`. Started from an idea of Claude Opus, passed on by Mario Klingemann: that a variation of Lovejoy's recipe for the Bailey pairs of the paper (v105 §1) might give a Bailey pair whose β is the remainder. The first two steps of a test were agreed: find the right normalisation of the dual sequence of the remainder, and guess it in closed form.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v147/check_v147.py`, own code from the text and from v103 for the lattice values; nothing from `dual.py`; about a minute). Observation M32 (a) for 12 ≤ r ≤ 81 and every J below the turn (567 cases; with 5j in place of 7j it fails), (c) for r ≡ 0 mod 6, r ≤ 78 (12 cases); (b) for 12 ≤ r ≤ 30 below Q¹³⁰, from 2u₀ = −2P₁, 2u₋₁ = −2Q·P₃ (cone sums as in v103) and the three-term relation (57 cases; ord u_{−κ} ≥ ⌊κ/2⌋ checked for κ ≤ 30). Observation M33 for κ ≤ 8 below Q²², with Θ, E, S expanded as series in s = Q^{1/2} with Laurent polynomials in z: the moments are integral power series in Q, and equal 2u_{−κ} + π_κ with π_κ from the stated recurrence (π₂, π₃, π₄ and π_κ(1) = 2^κ − 1 as printed; with Q^{κ+2}·2 in place of Q^{κ+2}(1 + Σ_m [κ; m]Qᵐ) it fails). §3 is labelled derivation and interpretation and was read, not checked; the bilinear generating function of Remark 1 of §2 was not computed.
 
 Labels: **verified** (exact arithmetic, to the stated ranges; no proof), **derivation** (formal, not justified), **interpretation**.
 
