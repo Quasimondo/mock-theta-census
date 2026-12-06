@@ -1,6 +1,6 @@
 # Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen
 
-**Research announcement. Draft v4, 6 December 2026.** (Since v3 the case k = 1 is a theorem of its own, Theorem B, with the two double sums written out, and the theorem for every k is Theorem C; v4 cites the record of the literature search for k = 1.)
+**Research announcement. Draft v5, 6 December 2026.** (v5: the abstract leads with the main result, Theorem C; the rule is stated as a linear functional, with a paragraph on what it is and is not; a list of references.)
 
 Mario Klingemann (direction), with AI models: the proofs were written mainly by Claude (Anthropic), with contributions from other models that are named in the repository; they were checked numerically by a second model (Claude Opus) with its own code, and read in part by a third (ChatGPT).
 
@@ -12,15 +12,16 @@ Mario Klingemann (direction), with AI models: the proofs were written mainly by 
 
 ## Abstract
 
-K. Bringmann, J. Lovejoy and L. Rolen (*On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783) attach vector-valued Maass forms of eigenvalue 1/4 to two families of q-hypergeometric series $F_1(k,\ell;q)$ and $F_3(k,\ell;q)$, which give the positive coefficients of $2k$ of the $k(k+1)$ components. They ask for q-hypergeometric interpretations of the negative coefficients, and of the coefficients of the other components.
+K. Bringmann, J. Lovejoy and L. Rolen [BLR] (below: the paper) attach vector-valued Maass forms of eigenvalue 1/4 to two families of q-hypergeometric series $F_1(k,\ell;q)$ and $F_3(k,\ell;q)$, which give the positive coefficients of $2k$ of the $k(k+1)$ components. They ask for q-hypergeometric interpretations of the negative coefficients, and of the coefficients of the other components.
 
-We announce three results.
+**Main result (Theorem C).** For every $k\ge1$ the negative coefficients of every component are obtained from the series of its positive coefficients by one algebraic operation, "the rule": read the series at $q=1/Q$, and replace the divergent sums over the last index by the values of a linear functional. This functional is determined by two power series and a three-term relation, and the two power series are the same for every $k$: they are, up to sign and a power of $Q$, the series of negative coefficients of the two forms of $k=1$. The result is the series of negative coefficients up to an explicit Laurent polynomial, the same as on the positive side, read at $1/Q$. So the case $k=1$ contains the data from which the negative coefficients of all $2k(k+1)$ series of every $k$ are obtained.
 
-1. Every one of the $k(k+1)$ components has two q-hypergeometric series, $A_\alpha$ and $B_\alpha$, for its positive coefficients. They are the series $F_3$ and $F_1$ with one more Laurent polynomial in $q^n$ in the summand.
-2. For $k=1$ the negative coefficients of both forms of the paper are q-hypergeometric double sums.
-3. For every $k$ the negative coefficients of every component are obtained from the same series read at $q=1/Q$: sum over the last index first, and replace the divergent sums that appear by the two double sums of $k=1$ and the three-term relation between them ("the rule"). This holds for all $2k(k+1)$ series, with the same correction polynomial as on the positive side, read at $1/Q$.
+Two results support it.
 
-The proof of 3 uses no identity of Rogers–Ramanujan or Andrews–Gordon type. It runs through finitized characters of the minimal models $M(k,k+1)$, the orthogonality of the continuous q-Hermite polynomials, and a folding of a double sum onto a cone.
+- **Theorem A.** Every one of the $k(k+1)$ components has two q-hypergeometric series, $A_\alpha$ and $B_\alpha$, for its positive coefficients. They are the series $F_3$ and $F_1$ with one more Laurent polynomial in $q^n$ in the summand.
+- **Theorem B.** For $k=1$ the negative coefficients of both forms of the paper are explicit q-hypergeometric double sums. These are the two power series of the rule.
+
+The rule is a definition, not a statement about analytic continuation. The proof of Theorem C uses no identity of Rogers–Ramanujan or Andrews–Gordon type. It runs through finitized characters of the minimal models $M(k,k+1)$, the orthogonality of the continuous q-Hermite polynomials, and a folding of a double sum onto a cone.
 
 ## 1. Setting
 
@@ -51,7 +52,7 @@ F_3(k,\ell;q)&=\sum_{n\ge 1}(-1)^n q^{n(n+1)/2}\,(q)_{n-1}\,H_n(k,\ell;1;q).
 \end{aligned}
 ```
 
-By a theorem of Zwegers and the criterion of the paper, $q^{c}\mathcal{N}^{+}$ and $Q^{-c}\mathcal{N}^{-}$ are the series of positive and of negative coefficients of one Maass form $u_{\alpha,\beta}$ of eigenvalue 1/4, and the vector of the $u_{\alpha,\beta}$ transforms under $\tau\to-1/\tau$ by an explicit matrix of cosines. The forms of the paper are $\alpha=2k+1$, where $\mathcal{N}^{+}=F_1(k,\ell;q)$, and $\alpha=1$, where $\mathcal{N}^{+}=-F_3(k,\ell;q)$.
+By a theorem of Zwegers [Z] and the criterion of the paper, $q^{c}\mathcal{N}^{+}$ and $Q^{-c}\mathcal{N}^{-}$ are the series of positive and of negative coefficients of one Maass form $u_{\alpha,\beta}$ of eigenvalue 1/4, and the vector of the $u_{\alpha,\beta}$ transforms under $\tau\to-1/\tau$ by an explicit matrix of cosines. The forms of the paper are $\alpha=2k+1$, where $\mathcal{N}^{+}=F_1(k,\ell;q)$, and $\alpha=1$, where $\mathcal{N}^{+}=-F_3(k,\ell;q)$.
 
 ## 2. Two series for every component
 
@@ -85,7 +86,7 @@ The proof uses the Bailey pairs of the paper; the polynomials $\varphi_\alpha$, 
 
 ## 3. The rule
 
-The series $A_\alpha$, $B_\alpha$ do not converge for $|q|>1$. At $q=1/Q$ their summands are $Q^{-n(n+1)}(Q)_n$, respectively $Q^{-n^2}(Q)_{n-1}$, times a Laurent polynomial in $Q^n$. Formally, the sums $s_j=\sum_{n\ge 0}Q^{jn}\,Q^{-n(n+1)}(Q)_n$ satisfy $s_j=1-Q^{j-1}s_{j-1}+Q^{j-2}s_{j-2}$.
+The series $A_\alpha$, $B_\alpha$ do not converge for $|q|>1$. Formally, the sums $s_j=\sum_{n\ge 0}Q^{jn}\,Q^{-n(n+1)}(Q)_n$ satisfy $s_j=1-Q^{j-1}s_{j-1}+Q^{j-2}s_{j-2}$.
 
 **Two double sums.** Put
 
@@ -121,16 +122,17 @@ H_m(1)&=\sum_{i+j=m}\frac{(Q)_m}{(Q)_i\,(Q)_j},
 
 with polynomials $\pi_\kappa$ in $Q$ given by $\pi_0=0$, $\pi_1=Q$ and $\pi_{\kappa+2}=Q^{\kappa+2}\pi_\kappa+Q\,\pi_{\kappa+1}+Q^{\kappa+2}\big(1+\sum_m\genfrac{[}{]}{0pt}{}{\kappa}{m}Q^m\big)$.
 
-**The rule.** For a series $S$ among the $A_\alpha$, $B_\alpha$, write its summand at $q=1/Q$, sum over $n$ first, and put, for all $j\in\mathbb{Z}$,
+**The rule.** At $q=1/Q$ the summand of $B_\alpha$ is $Q^{-n(n+1)}(Q)_n\,R(Q^n)$ and that of $A_\alpha$ is $Q^{-n^2}(Q)_{n-1}\,R(Q^n)$, with a Laurent polynomial $R(x)$ whose coefficients depend on the other indices $n_1,\dots,n_{k-1}$. Let $\Lambda$ and $\Lambda'$ be the linear functionals on Laurent polynomials in $x$ with
 
 ```math
-\begin{aligned}
-\sum_{n\ge 0}Q^{jn}\,Q^{-n(n+1)}(Q)_n&:=u_j,\\
-\sum_{n\ge 1}Q^{jn}\,Q^{-n^2}(Q)_{n-1}&:=Q^{j-1}u_{j-1}.
-\end{aligned}
+\Lambda[x^j]=u_j,\qquad \Lambda'[x^j]=Q^{j-1}u_{j-1}\qquad(j\in\mathbb{Z}).
 ```
 
-$\operatorname{rule}(S)$ is the resulting sum over the remaining indices $n_1,\dots,n_{k-1}$. It is a summable family of power series in $Q$ (proved for every $k$).
+For a series $S$ among the $A_\alpha$, $B_\alpha$, $\operatorname{rule}(S)$ is the sum over $n_1,\dots,n_{k-1}$ of $\Lambda[R]$ (for $B_\alpha$) or $\Lambda'[R]$ (for $A_\alpha$): the divergent sum over $n$ is replaced by the value of the functional. It is a summable family of power series in $Q$ (proved for every $k$).
+
+**What the rule is, and what it is not.** Three things are to be kept apart: the series $S$, which converges for $|q|<1$; its summand at $q=1/Q$, which does not give a convergent series; and $\operatorname{rule}(S)$, which is an algebraic operation defined here. Nothing is claimed about an analytic continuation of $S$ across the unit circle. Theorem C says that this operation, applied to the series of positive coefficients, gives the series of negative coefficients.
+
+The functional is not chosen freely. The identity $(Q)_n=(Q)_{n-1}(1-Q^n)$ of the summands is the three-term relation above, and $\Lambda'$ is $\Lambda$ after the shift $n\to n+1$. A functional that respects this identity is determined by its values on two monomials, so the only input of the rule is two power series, $u_0$ and $u_{-1}$, and Theorem B fixes them by the case $k=1$. Moreover the $u_{-\kappa}$ are the moments of a convergent series against the q-Hermite polynomials (step 2 of §4), and this is how the functional meets the sums over the other indices.
 
 **Theorem C** (proved; the chain of dependencies is in §0.3 of the document named in §6). For every $k\ge 1$, every $\ell$ and every odd $1\le\alpha\le 2k+1$, with $d$, $e$ as in Theorem A:
 
@@ -162,7 +164,7 @@ E(z)&=\frac{1}{(sz;Q)_\infty(s/z;Q)_\infty},\qquad L(x)=\sum_{a,b\ge 0}Q^{ab}x^{
 2. **The lattice values are moments.** For every $\kappa\ge 0$, $u_{-\kappa}=-\tfrac12\,Q^{\kappa/2}\,\mathrm{CT}\big[\Theta(z)E(z)H_\kappa(z)L(sz)\big]$. So the generating function of the lattice values against the q-Hermite polynomials is $-\tfrac12\,E(z)\,(L(sz)+L(s/z))$.
 3. **Orthogonality.** Paired with $\Theta$, the finitized characters sum to the numerator of a Weyl–Kac character of level $k-1$, by the orthogonality of the q-Hermite polynomials. The single sums become double sums over $a,b\ge 0$ with theta coefficients.
 4. **A product of two theta series.** The sum over the characters of $M(k+1,2k+1)$ is the product of two theta series in other coordinates (Jacobi triple product). What is left as coefficients are signed powers of $Q$.
-5. **Folding.** The quadrant $a,b\ge 0$ folds along $a=b$ onto the cone $|X|\le|Y|$. This gives the theorem for $F_1$, $A_3$ and $F_3$, which have no correction polynomial.
+5. **Folding.** The summand depends on $a,b$ only through $ab$ and $a+b$, so the quadrant $a,b\ge 0$ folds along $a=b$ onto the cone $|X|\le|Y|$: there $|Y|-|X|=2(a-b)$, the points with $a>b$ are counted twice and the diagonal once. This is the weight $\tfrac12$ on the edge $|X|=|Y|$ of the cone. It gives the theorem for $F_1$, $A_3$ and $F_3$, which have no correction polynomial.
 6. **The other components.** At $q=1/Q$ the weights $\varphi_\alpha$, $\psi_m$ satisfy recurrences that turn them into Chebyshev polynomials acting on the rows of step 1. The correction polynomials arise in this step.
 
 ## 5. Relation to the questions of the paper, and what is not claimed
@@ -170,8 +172,9 @@ E(z)&=\frac{1}{(sz;Q)_\infty(s/z;Q)_\infty},\qquad L(x)=\sum_{a,b\ge 0}Q^{ab}x^{
 - In §4 of the paper, question 1) asks for q-hypergeometric interpretations of the negative coefficients of its forms, and question 2) asks the same for the positive or negative coefficients of the other components. Theorem A answers 2) for the positive coefficients. Theorem B answers 1) for $k=1$ with q-hypergeometric double sums. Theorem C answers 1) and the negative half of 2) for every $k$ in this form: the same multiple sums at $1/q$, with the double sums of $k=1$ in place of the divergent inner sums.
 - For $k\ge 2$ this is a multiple sum of q-hypergeometric terms with a polynomial correction in each term (the $\pi_\kappa$), and it is less simple than the positive side, where one sum over $n$ suffices. Whether the negative coefficients for $k\ge 2$ have a form of that simpler kind is open; one natural candidate was tested and fails for $2\le k\le 5$.
 - For the negative coefficients of these forms, for $k=1$ or in general, a partial search of the literature (4 December 2026; abstracts only, no paper read in full for this purpose) found no earlier statement. The record is in [`docs/novelty-markers.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/novelty-markers.md).
-- Several intermediate statements are, from memory, classical in content (path generating functions of Foda and Welsh, the theta decomposition of characters, string functions). They are proved in the repository for the formal series used there, and are not claimed as new.
+- Several intermediate statements are, from memory, classical in content (the finitized characters of Andrews, Baxter and Forrester [ABF], the path generating functions of Foda and Welsh [FW], the theta decomposition of characters, string functions). They are proved in the repository for the formal series used there, and are not claimed as new.
 - An earlier statement of the series $A_\alpha$, $B_\alpha$ or of the rule was not found in a partial search. This is no claim of priority.
+- Li, Ngo and Rhoades [LNR] obtain the negative half from the positive one for $\sigma$ and some other series by a sum of tails. Their construction needs convergent terms at $1/q$ and does not apply to the series of the paper.
 - The remaining questions of §4 of the paper, and its second family $F_2$, $F_4$, are not treated.
 
 ## 6. Where the proofs are
@@ -182,6 +185,14 @@ E(z)&=\frac{1}{(sz;Q)_\infty(s/z;Q)_\infty},\qquad L(x)=\sum_{a,b\ge 0}Q^{ab}x^{
 
 **Also in the repository, for the same forms:** for $k=2$ the part of the rule that is linear in $u_0$, $u_{-1}$ consists of characters of the minimal model $M(5,7)$; for every $k$ it is a constant term of the kernel of step 3 against two theta functions, and this kernel consists of theta functions of degree $2(k-1)$, with Ising characters as coefficients for $k=3$ (the last two statements are of 6 December 2026 and not yet checked by the second model).
 
+## References
+
+- [ABF] G. E. Andrews, R. J. Baxter, P. J. Forrester, Eight-vertex SOS model and generalized Rogers–Ramanujan-type identities, J. Stat. Phys. 35 (1984), 193–266.
+- [BLR] K. Bringmann, J. Lovejoy, L. Rolen, On some special families of q-hypergeometric Maass forms, arXiv:1603.01783.
+- [FW] O. Foda, T. A. Welsh, Melzer's identities revisited, arXiv:math/9811156.
+- [LNR] Y. Li, H. T. Ngo, R. C. Rhoades, Renormalization and quantum modular forms.
+- [Z] S. Zwegers, Mock Maass theta functions, Q. J. Math. 63 (2012), 753–770; preprint arXiv:1002.1175.
+
 ## How to cite
 
-M. Klingemann, with Claude (Anthropic), *Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen*, research announcement, draft v4, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v4.html
+M. Klingemann, with Claude (Anthropic), *Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen*, research announcement, draft v5, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v5.html
