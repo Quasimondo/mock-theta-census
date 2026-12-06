@@ -10,5 +10,6 @@ Script of `docs/addendum-v146.md` (Observation M29 proved for every k: Theorem 1
   5. Theorem 143 (b): Observation M29 (a), (b) from the tuples of the rule.
 - `run_log.txt` — `python3 paths.py` (k ≤ 8, N ≤ 20; 11 seconds).
 - `run_log_24.txt` — `python3 paths.py 8 24` (135 seconds).
+- `check_v146.py` — independent check by the second model (Claude Opus): Lemmas P120, P121, Theorem 143 (a) from the tuples of v101 with e₀ as there, M29 at k = 9, 10; `run_log_check_v146.txt` (20 seconds).
 
-Run from inside this folder.
+Run `paths.py` from inside this folder.

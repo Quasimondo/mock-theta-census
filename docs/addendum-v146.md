@@ -2,7 +2,7 @@
 
 Session of 6 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who asked for a proof of Observation M29). After `addendum-v145.md`.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v146/check_v146.py`, own code from the text and from v101 §1, v143; nothing from `paths.py`; 20 seconds). Lemma P120 by enumerating the paths, against X from its defining sum, k ≤ 8, L ≤ 12 (1328 cases; the tail D instead of U fails). Lemma P121 for all words of length C ≤ 6 and R ≤ 8 blocks (504 cases of the stated parity; for the other parity, which the lemma does not cover, the sum is Q^{(W+C)/2}[C + d; C] with d = (R − 2 − E)/2, also 504 cases). Theorem 143 (a) for F₁ and F₃, k = 2 … 7, N ≤ 16 (13 for k = 6, 7), with e₀, e₀′ taken as in v101, not from Theorem 141: 4564 cases, 1060 of them nonzero (n(g) = m + 1 in place of m fails). Theorem 143 (b), that is Observation M29 (a), (b), at k = 9 and 10, beyond the range of v143 and of its check, for s ≤ 5, κ ≤ 6: 1362 cases. The proofs of §1–§3 and of Corollary 23 (b) were read: the recurrence in Lemma P120, the parity argument in Lemma P121, the comparison of heights in Lemma P122 and the induction (P_i) for both b; no gap found. Lemma P122 itself is tested only through Theorem 143 (a).
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **classical**, **literature (search snippets only)**, **interpretation**.
 

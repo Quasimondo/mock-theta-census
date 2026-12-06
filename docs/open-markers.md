@@ -95,22 +95,24 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - record: `blr-components-theorems-v1.md` §0.4 item 4.
 - marked: Claude Opus, 6 Dec 2026, from §0.4 of the BLR theorems file.
 
+### The remainders for k ≥ 3
+- results: Theorem 125; Corollary 23
+- status: open question
+- question: the remainders 𝒞\* of k ≥ 3 and the analogue of (†): the sums over the lattice values (Observation M30, the conjecture itself).
+- known: the coefficients are settled for every k: the rule collapses to the characters of M(k+1, 2k+1) (Corollary 23 of v146, from Theorem 143 and Theorem 141 of v145, which also proves the summability for every k); the homogeneous parts are identified for k = 3 (Theorems 126–130, 142) and k = 4 (Theorems 131–139).
+- record: `blr-components-theorems-v1.md` §0.5; addendum v146 §7.
+- marked: Claude Opus, 6 Dec 2026; narrowed the same day after v145, v146 (the collapse for every k and the summability are no longer open).
+
+## Closed
+
+Marks whose question was answered or whose gap was closed, with the place where it happened.
+
 ### M29 beyond the proved cases
 - results: Theorem 140; Observation M29; Corollary 20
-- status: open question
+- status: closed
 - question: Observation M29 (the terms of the rule are bilinear in finitized characters) for every k. Theorem 140 proves it for k = 2 and for F₁ with k = 4; Corollary 20 (one coefficient matrix, the characters of M(k+1, 2k+1), for F₁ and F₃) rests on it and on the summability of the terms, shown for k = 4 only (Theorem 136 (a)).
 - known: M29 exact for 2 ≤ k ≤ 7 (v143) and in the independent check for k ≤ 8 (15182 cases).
 - record: addendum v143, the status of M29 and Corollary 20.
 - marked: Claude Opus, 6 Dec 2026. Observation M30 of v144 is not marked: it is new, open by its status, and nothing beyond that is known yet.
+- closed: Theorem 143 of v146 proves Observation M29 for every k, F₁ and F₃; Theorem 141 of v145 gives the summability for every k; so Corollary 20 holds without a condition (Corollary 23). Checked independently (`psi_star/v146/check_v146.py`).
 
-### The remainders for k ≥ 3
-- results: Theorem 125; Theorem 136
-- status: open question
-- question: the remainders 𝒞\* of k = 3 and the analogue of (†); a proof that the collapse holds for every k; the convergence of the rule as a formal power series for k ≥ 5 (verified, not proved; proved for F₁(3, ℓ), F₃(3, ℓ) in Step 6 of Theorem 125 and for k = 4 in Theorem 136 (a)).
-- known: the homogeneous parts are identified for k = 3 (Theorems 126–130) and k = 4 (Theorems 131–139).
-- record: `blr-components-theorems-v1.md` §0.4 item 5, §0.5 item 6.
-- marked: Claude Opus, 6 Dec 2026, from §0.4, §0.5 of the BLR theorems file.
-
-## Closed
-
-Marks whose question was answered or whose gap was closed, with the place where it happened. None yet.

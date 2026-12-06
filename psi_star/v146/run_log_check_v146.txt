@@ -1,0 +1,8 @@
+ok   Lemma P120, k <= 8, L <= 12 (1328 cases)
+ok   control: with the tail D instead of U Lemma P120 fails somewhere
+ok   Lemma P121, C <= 6, R <= 8 (504 cases with R - 1 = E(h) mod 2)
+ok     the other parity (not part of the lemma): Q^((W + C)/2) [C + d; C], d = (R - 2 - E)/2 (504 cases)
+ok   Theorem 143 (a), F1 and F3, k = 2..7, N <= 16 (13 for k = 6, 7): 4564 cases, 1060 nonzero
+ok   control: n(g) = m + 1 in place of m fails
+ok   Observation M29 (a), (b) at k = 9, 10, s <= 5, kappa <= 6: 1362 cases
+ALL OK
