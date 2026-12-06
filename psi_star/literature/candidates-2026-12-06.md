@@ -1,0 +1,1459 @@
+# Literature candidates (Semantic Scholar)
+
+14 anchors, 4 negative seeds, 533 candidates; score = 2 × (number of anchors/groups it comes from) + keyword weight.
+
+## New (score ≥ 2)
+
+- **Precision Asymptotics for Partitions Featuring False-Indefinite Theta Functions** — Kathrin Bringmann, William Craig, Caner Nazaroglu (2024), arXiv:2409.17818; score 23, cited by 4
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Andrews-Dyson-Hickerson, Cohen build a striking relation between q-hypergeometric series, real quadratic fields, and Maass forms. Thanks to the works of Lewis-Zagier and Zwegers we have a complete understanding on the part of these relations pertaining to Maass forms and false-indefinite theta functions. In particular, we can systematically distinguish and study the class of false-indefinite theta…
+- **Untrodden pathways in the study of partitions with parts separated by parity** — Nargish Punia, R. Kumar (2026), arXiv:2610.18319; score 20, cited by 0
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms; cites: q-Identities for Maass waveforms; rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - In this paper, we study a partition function with parts separated by parity from a family of partition functions introduced by Andrews in 2019. We first show that its generating function admit representation in terms of mock modular forms of weight $3/2$. We then initiate a study of smallest-part partition function analogues of partitions with parts separated by parity, which, to the best of our k…
+- **Quantum q-series identities** — Jeremy Lovejoy (2022), https://www.semanticscholar.org/paper/7be1651f163ef14223c2214f387c6326d4ce6d96; score 19, cited by 10
+  - via: cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms; cites: q-Identities for Maass waveforms
+  - As analytic statements, classical $q$-series identities are equalities between power series for $|q|<1$. This paper concerns a different kind of identity, which we call a quantum $q$-series identity. By a quantum $q$-series identity we mean an identity which does not hold as an equality between power series inside the unit disk in the classical sense, but does hold on a dense subset of the boundar…
+- **MOCK THETA FUNCTIONS AND QUANTUM MODULAR FORMS** — Amanda Folsom, Ken Ono, Robert C. Rhoades (2013), https://www.semanticscholar.org/paper/19e3e5075ff51711a1083d581e3ac3eca19cc9c3; score 19, cited by 93
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Abstract Ramanujan’s last letter to Hardy concerns the asymptotic properties of modular forms and his ‘mock theta functions’. For the mock theta function $f(q)$, Ramanujan claims that as $q$ approaches an even-order $2k$ root of unity, we have $$\begin{eqnarray*}f(q)- (- 1)^{k} (1- q)(1- {q}^{3} )(1- {q}^{5} )\cdots (1- 2q+ 2{q}^{4} - \cdots )= O(1).\end{eqnarray*}$$ We prove Ramanujan’s claim as …
+- **Maass wave forms, quantum modular forms and Hecke operators** — Seewoo Lee (2018), arXiv:1804.10773; score 17, cited by 2
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part I:; cites: q-Identities for Maass waveforms
+  - We prove that Cohen’s Maass wave form and Li–Ngo–Rhoades’ Maass wave form are Hecke eigenforms with respect to certain Hecke operators. As a corollary, we find new identities of the pth coefficients of these Maass wave forms in terms of pth root of unity.
+- **Modular resurgent structures** — Veronica Fantini, C. Rella (2024), arXiv:2404.11550; score 16, cited by 6
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: On some special families of $q$-hypergeometric Maa; cites: Resurgence of Chern–Simons Theory at the Trivial F; cites: q-Identities for Maass waveforms
+  - The theory of resurgence uniquely associates a factorially divergent formal power series with a collection of exponentially small non-perturbative corrections paired with a set of complex numbers known as Stokes constants. When the Borel plane displays a single infinite tower of singularities, the secondary resurgent series are trivial, and the Stokes constants are coefficients of an $L$-function,…
+- **Bailey pairs and indefinite quadratic forms, II. False indefinite theta functions** — Jeremy Lovejoy (2022), https://www.semanticscholar.org/paper/90bc33ddbc7ffced0b019a1f1a31b379e5eb0ddc; score 16, cited by 5
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms; cites: q-Identities for Maass waveforms
+- **Maass waveforms arising from sigma and related indefinite theta functions** — S. Zwegers (2010), arXiv:1002.1175; score 16, cited by 1
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper we consider an example of a Maass waveform which was constructed by Cohen from a function $\sigma$, studied by Andrews, Dyson and Hickerson, and it's companion $\sigma^*$. We put this example in a more general framework.
+- **The Mordell integral, quantum modular forms, and mock Jacobi forms** — Bobbie Chern, Robert C. Rhoades (2015), https://www.semanticscholar.org/paper/19c91d5a71d94e9bc8628b5736d31ade52621435; score 15, cited by 11
+  - via: cites: Partial theta functions and mock modular forms as 
+  - AbstractIt is explained how the Mordell integral ∫Reπiτx2−2πzxcosh(πx)dx  $$\int_{\mathbb R} \frac{e^{\pi i \tau x^{2} - 2\pi zx}}{\cosh(\pi x)} dx $$     unifies the mock theta functions, partial (or false) theta functions, and some of Zagier’s quantum modular forms. As an application, we exploit the connections between q-hypergeometric series and mock and partial theta functions to obtain finite…
+- **Real quadratic fields and finite quantum dilogarithms II: traces of quantum modular cocycles** — Stavros Garoufalidis, D. Radchenko, Campbell Wheeler (2026), arXiv:2611.12257; score 14, cited by 0
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - We study traces of quantum modular cocycles at fixed points of hyperbolic elements $\gamma\in\operatorname{SL}_2(\mathbb{Z})$, formulate an algebraicity conjecture for these traces, and prove it for the cocycles associated to 1-dimensional state-integrals. In addition, we analyse a finite TQFT associated with $\gamma$ and conjecture that its invariants for 3-manifolds agree with the traces of thei…
+- **A general formula for Hecke-type false theta functions** — Eric T. Mortenson (2022), arXiv:2212.13236; score 14, cited by 1
+  - via: cites: Torus knots and quantum modular forms
+  - <p>In recent work where Matsusaka generalized the relationship between Habiro-type series and false theta functions after Hikami, he decomposed five families of Hecke-type double-sums of the form <disp-formula content-type="math/mathml"> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" alttext="left-parenthesis sigma-summation Underscript r comma s greater-than-or-equal-to 0 Endscripts min…
+- **On a partial theta function and its spectrum** — V. Kostov (2015), arXiv:1504.05798; score 14, cited by 31
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The bivariate series defines a partial theta function. For fixed q (∣q∣ < 1), θ(q, ·) is an entire function. For q ∈ (–1, 0) the function θ(q, ·) has infinitely many negative and infinitely many positive real zeros. There exists a sequence of values of q tending to –1+ such that has a double real zero (the rest of its real zeros being simple). For k odd (respectively, k even) has a local minimum (…
+- **Restricted Overpartitions and concave compositions: their modularity and asymptotics** — Koustav Banerjee, Kathrin Bringmann, Atul Dixit (2026), arXiv:2601.03998; score 13, cited by 3
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper we study restricted overpartitions and concave compositions. In several cases the resulting generating functions involve simultaneously modular forms, mock theta functions, mock Maass theta functions, and false theta functions, illustrating the appearance of mixed modular structures in restricted partition problems. Moreover, we obtain their asymptotic main terms. We also study relat…
+- **Bailey pairs, Eichler integrals and unified Witten-Reshetikhin-Turaev invariants** — Jeremy Lovejoy, Robert Osburn, Matthias Storzer (2026), arXiv:2605.15740; score 13, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In 1999, Lawrence and Zagier expressed the Witten-Reshetikhin-Turaev (WRT) invariant of the Poincar\'e homology sphere as the limiting value of the Eichler integral of a weight 3/2 modular form. Habiro's construction of the unified WRT invariant subsequently recast this result as an identity for a $q$-hypergeometric series at roots of unity. This motivated Hikami to prove analogous $q$-series iden…
+- **Orientation reversal and the Chern-Simons natural boundary** — Griffen Adams, O. Costin, G. Dunne, S. Gukov (2025), arXiv:2505.14441; score 13, cited by 11
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We show that the fundamental property of preservation of relations, underlying resurgent analysis, provides a new perspective on crossing a natural boundary, an important general problem in theoretical and mathematical physics. This reveals a deeper rigidity aspect of resurgence in a quantum field theory path integral. The physical context here is the non-perturbative completion of complex Chern-S…
+- **Quantum Modularity for a Closed Hyperbolic 3-Manifold** — Campbell Wheeler (2023), arXiv:2308.03265; score 13, cited by 8
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - This paper proves quantum modularity of both functions from $\mathbb{Q}$ and $q$-series associated to the closed manifold obtained by $-\frac{1}{2}$ surgery on the figure-eight knot, $4_1(-1,2)$. In a sense, this is a companion to work of Garoufalidis-Zagier, where similar statements were studied in detail for some simple knots. It is shown that quantum modularity for closed manifolds provides a u…
+- **Peak positions of strongly unimodal sequences** — Kathrin Bringmann, Chris Jennings-Shaffer, Karl Mahlburg, Robert C. Rhoades (2018), arXiv:1806.03217; score 13, cited by 18
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms; cites: q-Identities for Maass waveforms
+  - We study combinatorial and asymptotic properties of the rank of strongly unimodal sequences. We find a generating function for the rank enumeration function and give a new combinatorial interpretation of the ospt-function introduced by Andrews, Chan, and Kim. We conjecture that the enumeration function for the number of unimodal sequences of a fixed size and varying rank is log-concave, and we pro…
+- **Small Values of Coefficients of a Half Lerch Sum** — Xin-Hua Xiong (2016), arXiv:1605.09508; score 13, cited by 6
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: MOCK MAASS THETA FUNCTIONS; cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Andrews, Dyson and Hickerson proved many interesting properties of coefficients for a Ramanujan's $q$-hypergeometric series by relating it to real quadratic field $\Q(\sqrt{6})$ and using the arithmetic of $\Q(\sqrt{6})$, hence solved a conjecture of Andrews on the distributions of its Fourier coefficients. Motivated by Andrews's conjecture, we discuss an interesting $q$-hypergeometric series whic…
+- **Resurgence, Habiro elements and strange identities** — Samuel C. Crew, Veronica Fantini, Ankush Goswami, Robert Osburn (2023), arXiv:2304.07001; score 12, cited by 2
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We prove resurgence properties for the Borel transform of a formal power series associated to elements in the Habiro ring that come from radial limits of partial theta series via strange identities. As an application, we prove a conjecture in quantum topology due to Costin and Garoufalidis for two families of torus knots.
+- **Quantum modular forms from real-quadratic double sums** — Kathrin Bringmann, Caner Nazaroglu (2022), arXiv:2205.02643; score 12, cited by 2
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms
+  -   In 2015, Lovejoy and Osburn discovered 12 q-hypergeometric series and proved that their Fourier coefficients can be understood as counting functions of ideals in certain quadratic fields. In this paper, we study their modular and quantum modular properties and show that they yield three vector-valued quantum modular forms on the group $\Gamma_0 (2)$.
+- **Eulerian series, zeta functions and the arithmetic of partitions** — Robert Schneider (2020), arXiv:2008.04243; score 12, cited by 23
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Renormalization and quantum modular forms, part I:
+  - In this Ph.D. dissertation (2018, Emory University) we prove theorems at the intersection of the additive and multiplicative branches of number theory, bringing together ideas from partition theory, $q$-series, algebra, modular forms and analytic number theory. We present a natural multiplicative theory of integer partitions (which are usually considered in terms of addition), and explore new clas…
+- **The colored Jones polynomial and Kontsevich-Zagier series for double twist knots, II** — Jeremy Lovejoy, Robert Osburn (2019), arXiv:1903.05060; score 12, cited by 11
+  - via: cites: Torus knots and quantum modular forms; cites: q-Identities for Maass waveforms
+  - Let $K_{(m,p)}$ denote the family of double twist knots where $2m-1$ and $2p$ are non-zero integers denoting the number of half-twists in each region. Using a result of Takata, we prove a formula for the colored Jones polynomial of $K_{(-m,-p)}$ and $K_{(-m,p)}$. The latter case leads to new families of $q$-hypergeometric series generalizing the Kontsevich-Zagier series. We also use Bailey pairs a…
+- **Maass wave forms, quantum modular forms and Hecke operators** — Seewoo Lee (2018), https://www.semanticscholar.org/paper/a996ab2e10011b2553e13367f9b88e2c81301947; score 12, cited by 0
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part I:
+- **Bloch groups, algebraic $K$-theory, units, and Nahm's Conjecture** — Frank Calegari, Stavros Garoufalidis, D. Zagier (2017), arXiv:1712.04887; score 12, cited by 29
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - Given an element of the Bloch group of a number field~$F$ and a natural number~$m$, we construct an explicit unit in the field $F_m=F(e^{2 \pi i/m})$, well-defined up to $m$-th powers of nonzero elements of~$F_m$. The construction uses the cyclic quantum dilogarithm, and under the identification of the Bloch group of~$F$ with the $K$-group $K_3(F)$ gives an explicit formula for a certain abstract …
+- **Congruences for Taylor expansions of quantum modular forms** — P. Guerzhoy, Zachary A. Kent, Larry Rolen (2014), arXiv:1411.1047; score 12, cited by 11
+  - via: cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part II; cites: Torus knots and quantum modular forms; cites: q-Identities for Maass waveforms
+  - Recently, a beautiful paper of Andrews and Sellers has established linear congruences for the Fishburn numbers modulo an infinite set of primes. Since then, a number of authors have proven refined results, for example, extending all of these congruences to arbitrary powers of the primes involved. Here, we take a different perspective and explain the general theory of such congruences in the contex…
+- **On the dual nature of partial theta functions and Appell-Lerch sums** — Eric T. Mortenson (2012), arXiv:1208.6316; score 12, cited by 58
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+  - Abstract In recent work, Hickerson and the author demonstrated that it is useful to think of Appell–Lerch sums as partial theta functions. This notion can be used to relate identities involving partial theta functions with identities involving Appell–Lerch sums. In this sense, Appell–Lerch sums and partial theta functions appear to be dual to each other. This duality theory is not unlike that foun…
+- **A lift of Baxter's cyclic summation identity with applications to quantum topology** — Calvin McPhail-Snyder (2026), arXiv:2611.16987; score 11, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - While studying the chiral Potts model Baxter discovered a cyclic analogue of Ramanujan's ${}_1\psi_{1}$ summation identity. This identity was subsequently interpreted by Faddeev and Kashaev as a pentagon relation for the quantum dilogarithm function, a key ingredient in cyclic quantizations of Teichm\"uller theory. Existing forms of the identity involve multivalued functions so one must either acc…
+- **Parity of parts and excludant statistics in partitions** — Gargi Mukherjee (2026), arXiv:2603.13915; score 11, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper, we study restricted excludant statistics depending on its parity in partitions where parts with same parity are distinct. Using $q$-series transformations, we show that generating functions of these partition statistics are related to the quantum modular forms $\s(q)$, its companion $\sigma^*(q)$ introduced by Ramanujan, and $v_2(q)$, a Nahm-type sum, introduced by Andrews. Utilizin…
+- **Bailey pairs and quantum q-series identities. I. The classical identities** — Jehanne Dousse, Jeremy Lovejoy (2025), arXiv:2509.21230; score 11, cited by 1
+  - via: cites: Torus knots and quantum modular forms; cites: q-Identities for Maass waveforms
+  - We use Bailey pairs to prove q-series identities at roots of unity due to Cohen and Bryson–Ono–Pitman–Rhoades. The proofs use Bailey pairs with quadratic forms developed in the study of mock theta functions. In addition to the standard Bailey lemma, we require some changes-of-base established by Bressoud–Ismail–Stanton. We then embed the identities in infinite families using the Bailey chain.
+- **Unimodal sequences and mixed false theta functions** — Kevin Allen, Robert Osburn (2024), arXiv:2408.09789; score 11, cited by 1
+  - via: cites: Torus knots and quantum modular forms
+  - We consider two-parameter generalizations of Hecke-Appell type expansions for the generating functions of unimodal and special unimodal sequences. We then determine their explicit representations which involve mixed false theta functions. These results complement recent striking work of Mortenson and Zwegers on the mixed mock modularity of the generalized $U$-function due to Hikami and Lovejoy. As…
+- **Periodic partial theta functions and q-hypergeometric knot multisums as quantum Jacobi forms** — Amanda Folsom (2023), https://www.semanticscholar.org/paper/9c6629b80fb2dd375abe4fff904a9e260ec0b458; score 11, cited by 3
+  - via: cites: Torus knots and quantum modular forms
+  - . We prove that general two-variable partial theta functions with periodic coefficients are quantum Jacobi forms, and establish their explicit transformation and analytic properties. As applications, we also prove that seven infinite families of q -hypergeometric multisums and related partial theta functions of interest arising from certain knot colored Jones polynomials, Kashaev invariants for to…
+- **Bailey pairs and strange identities** — Jeremy Lovejoy (2022), arXiv:2203.14391; score 11, cited by 11
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - Zagier introduced the term"strange identity"to describe an asymptotic relation between a certain $q$-hypergeometric series and a partial theta function at roots of unity. We show that behind Zagier's strange identity lies a statement about Bailey pairs. Using the iterative machinery of Bailey pairs then leads to many families of multisum strange identities, including Hikami's generalization of Zag…
+- **On q-series identities for false theta series** — Chris Jennings-Shaffer, A. Milas (2020), arXiv:2001.11368; score 11, cited by 5
+  - via: cites: Torus knots and quantum modular forms
+  - We prove several infinite families of $q$-series identities for false theta functions and related series. These identities are motivated by considerations of characters of modules of vertex operator superalgebras and of quantum dilogarithms. We also obtain closely related modular identities of the Gollnitz-Gordon-Andrews type. As a byproduct of our identities, we establish several identities for t…
+- **Asymptotic expansions, partial theta functions, and radial limit differences of mock modular and modular forms** — Amanda Folsom (2020), https://www.semanticscholar.org/paper/65e8a8f5bf4eea2355764288591b2c9b2bf74c7a; score 11, cited by 1
+  - via: cites: Partial theta functions and mock modular forms as 
+  - In 1920, Ramanujan studied the asymptotic differences between his mock theta functions and modular theta functions, as [Formula: see text] tends towards roots of unity singularities radially from within the unit disk. In 2013, the bounded asymptotic differences predicted by Ramanujan with respect to his mock theta function [Formula: see text] were established by Ono, Rhoades, and the author, as a …
+- **Richaud–Degert Real Quadratic Fields and Maass Waveforms** — Larry Rolen, Karen Taylor (2019), https://www.semanticscholar.org/paper/870448d3079eebbe1f815dd2b97f60f606ff793e; score 11, cited by 0
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Partitions and the Maximal Excludant** — Shane Chern (2019), arXiv:1905.06304; score 11, cited by 16
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - For each nonempty integer partition $\pi$, we define the maximal excludant of $\pi$ as the largest nonnegative integer smaller than the largest part of $\pi$ that is not itself a part. Let $\sigma\!\operatorname{maex}(n)$ be the sum of maximal excludants over all partitions of $n$. We show that the generating function of $\sigma\!\operatorname{maex}(n)$ is closely related to a mock theta function …
+- **Asymptotics and Ramanujan's mock theta functions: then and now** — Amanda Folsom (2019), https://www.semanticscholar.org/paper/2b267dad0bff69c0bb365c18016e891e2bfcb8ac; score 11, cited by 2
+  - via: cites: Torus knots and quantum modular forms
+  - This article is in commemoration of Ramanujan's election as Fellow of The Royal Society 100 years ago, as celebrated at the October 2018 scientific meeting at the Royal Society in London. Ramanujan's last letter to Hardy, written shortly after his election, surrounds his mock theta functions. While these functions have been of great importance and interest in the decades following Ramanujan's deat…
+- **Third-order mock theta functions** — Qiuxia Hu, Hanfei Song, Zhi-Zheng Zhang (2019), https://www.semanticscholar.org/paper/7b0e9742918f7f73a46dc72f79a3ed8ef19a3e41; score 11, cited by 2
+  - via: cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+  - In [G. E. Andrews and B. C. Berndt, Ramanujan’s Lost Notebook, Part II (Springer, New York, 2009), Entry 3.4.7, p. 67; Y.-S. Choi, The basic bilateral hypergeometric series and the mock theta functions, Ramanujan J. 24(3) (2011) 345–386; B. Chen, Mock theta functions and Appell–Lerch sums, J. Inequal Appl. 2018(1) (2018) 156; E. Mortenson, Ramanujan’s radial limits and mixed mock modular bilateral…
+- **Integer partitions, probabilities and quantum modular forms** — Hieu T. Ngo, Robert C. Rhoades (2017), https://www.semanticscholar.org/paper/88498bc93bdcefacb04c3a4d02a575e21bc454b8; score 11, cited by 41
+  - via: cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part I:; cites: Renormalization and quantum modular forms, part II; cites: q-Identities for Maass waveforms
+  - What is the probability that the smallest part of a random integer partition of N is odd? What is the expected value of the smallest part of a random integer partition of N? It is straightforward to see that the answers to these questions are both 1, to leading order. This paper shows that the precise asymptotic expansion of each answer is dictated by special values of an arithmetic L-function. Al…
+- **New representations for $\sigma(q)$ via reciprocity theorems** — Koustav Banerjee, Atul Dixit (2016), arXiv:1607.05651; score 11, cited by 2
+  - via: cites: On a relation between certain $q$-hypergeometric s; cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part I:; cites: q-Identities for Maass waveforms
+  - Two new representations for Ramanujan's function $\sigma(q)$ are obtained. The proof of the first one uses the three-variable reciprocity theorem due to Soon-Yi Kang and a transformation due to R.P. Agarwal while that of the second uses the four-variable reciprocity theorem due to George Andrews and a generalization of a recent transformation of Andrews, Schultz, Yee and the second author. The adv…
+- **Real quadratic double sums** — Jeremy Lovejoy, Robert Osburn (2015), arXiv:1502.01109; score 11, cited by 10
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: MOCK MAASS THETA FUNCTIONS; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In 1988, Andrews, Dyson and Hickerson initiated the study of q-hypergeometric series whose coefficients are dictated by the arithmetic in real quadratic fields. In this paper, we provide a dozen q-hypergeometric double sums which are generating functions for the number of ideals of a given norm in rings of integers of real quadratic fields and prove some related identities.
+- **HARMONIC MAASS FORMS , MOCK MODULAR FORMS , AND QUANTUM MODULAR FORMS** — Ken Ono (2012), https://www.semanticscholar.org/paper/40efdaf8777634c2cb315b2318d77c26f33a0043; score 11, cited by 6
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **An Explicit Cohen-Style Threefield Identity** — Lucas Perryman-Deskins (2025), arXiv:2508.12152; score 10, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In 1988, Andrews, Dyson, and Hickerson showed that a $q$-series $\sigma$ found in Ramanujan's lost notebook and related to partitions could be interpreted as counting ideals in $\mathbb{Q}(\sqrt{6})$, and found similar formulas for $\sigma$ in terms of ideals of $\mathbb{Q}(\sqrt{2})$ and $\mathbb{Q}(\sqrt{3})$. Cohen followed this by showing more generally that for certain triples of quadratic fi…
+- **Algebraic aspects of holomorphic quantum modular forms** — Ni An, Stavros Garoufalidis, Shana Yunsheng Li (2024), arXiv:2403.02880; score 10, cited by 1
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - Matrix-valued holomorphic quantum modular forms are intricate objects associated to 3-manifolds (in particular to knot complements) that arise in successive refinements of the volume conjecture of knots and involve three holomorphic, asymptotic and arithmetic realizations. It is expected that the algebraic properties of these objects can be deduced from the algebraic properties of descendant state…
+- **Hikami's observations on unified WRT invariants and false theta functions** — T. Matsusaka (2022), arXiv:2212.06337; score 10, cited by 2
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - The object of this article is a family of $q$-series originating from Habiro's work on the Witten-Reshetikhin-Turaev invariants. The $q$-series usually make sense only when $q$ is a root of unity, but for some instances, it also determines a holomorphic function on the open unit disc. Such an example is Habiro's unified WRT invariant $H(q)$ for the Poincar\'{e} homology sphere. In 2007, Hikami obs…
+- **Witten-Reshetikhin-Turaev invariants and indefinite false theta functions for plumbing indefinite H-graphs** — Yuya Murakami (2022), arXiv:2212.09972; score 10, cited by 4
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms
+  - Gukov--Pei--Putrov--Vafa conjectured the existence of $ q $-series whose radial limits are Witten--Reshetikhin--Turaev invariants and called them homological blocks. For weakly negative definite plumbed 3-manifolds, Gukov--Pei--Putrov--Vafa and Gukov-Manolescu constructed homological blocks. In this paper, we construct indefinite false theta functions which are candidates of homological blocks for…
+- **Resurgence of Faddeev’s quantum dilogarithm** — Stavros Garoufalidis, R. Kashaev (2020), arXiv:2008.12465; score 10, cited by 18
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - The quantum dilogarithm function of Faddeev is a special function that plays a key role as the building block of quantum invariants of knots and 3-manifolds, of quantum Teichmuller theory and of complex Chern-Simons theory. Motivated by conjectures on resurgence and recent interest in wall-crossing phenomena, we prove that the Borel summation of a formal power series solution of a linear differenc…
+- **Odd-balanced unimodal sequences and related functions: parity, mock modularity and quantum modularity** — Byungchan Kim, Subong Lim, Jeremy Lovejoy (2016), https://www.semanticscholar.org/paper/6145463e469d46bcde50b22a1aa6b5233ad587e4; score 10, cited by 26
+  - via: cites: Partitions and indefinite quadratic forms; cites: Ramanujan's Radial Limits and Mixed Mock Modular B; cites: Torus knots and quantum modular forms
+- **Modular forms arising from Q(n) and Dyson's rank** — Maria Monks, Ken Ono (2011), https://www.semanticscholar.org/paper/273dd5491db2aa18a8a4aa25f4e72b7a0079b2a3; score 10, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Let R(w;q) be Dyson@?s generating function for partition ranks. For roots of unity @z 1, it is known that R(@z;q) and R(@z;1/q) are given by harmonic Maass forms, Eichler integrals, and modular units. We show that modular forms arise from G(w;q), the generating function for ranks of partitions into distinct parts, in a similar way. If D(w;q):=(1+w)G(w;q)+(1-w)G(-w;q), then for roots of unity @z +/…
+- **MAASS WAVEFORMS ARISING FROM σ AND RELATED INDEFINITE THETA FUNCTIONS** — S. Zwegers (2010), https://www.semanticscholar.org/paper/12ae0854223a8560c2bd15ebbe7976a4389903c0; score 10, cited by 1
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Radial Limits and Euler Exponents of a False Theta Series with Character Modulo 8** — K. S. Raghava (2026), arXiv:2609.18956; score 9, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Let $T_k=k(k+1)/2$ and let $N_n(q)$ be the series with terms $(-1)^{T_k}(2k+1)^{2n+1}q^{T_k}$ for $k\ge 0$. We study the false theta function $D=N_0$ and the moment quotients $N_n/D$. We prove an exact transformation formula for twists of even order. It expresses each moment as a convergent series of derivatives of the Dawson integral, with the dual twist and its phase determined by a quadratic Ga…
+- **ceff from resurgence at the Stokes line** — Griffen Adams, O. Costin, G. Dunne, S. Gukov (2025), arXiv:2508.10112; score 9, cited by 7
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Partial theta functions and mock modular forms as 
+  - In recent papers [1, 2], a new method to cross the natural boundary has been proposed, and applied to Mordell-Borel integrals arising in the study of Chern-Simons theory, based on decompositions into resurgent cyclic orbits. Resurgent analysis on the Stokes line leads to a unique transseries decomposition in terms of unary false theta functions, which can be continued across the natural boundary t…
+- **A domain free of the zeros of the partial theta function** — V. Kostov (2023), https://www.semanticscholar.org/paper/cc42b97830927e033ca7bd79905f02b230352ccf; score 9, cited by 5
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The partial theta function is the sum of the series \medskip\centerline{$\displaystyle\theta (q,x):=\sum\nolimits _{j=0}^{\infty}q^{j(j+1)/2}x^j$,}\medskip\noi where $q$is a real or complex parameter ($|q|<1$). Its name is due to similaritieswith the formula for the Jacobi theta function$\Theta (q,x):=\sum _{j=-\infty}^{\infty}q^{j^2}x^j$. The function $\theta$ has been considered in Ramanujan's l…
+- **The mixed mock modularity of certain duals of generalized quantum modular forms of Hikami and Lovejoy** — Eric T. Mortenson, S. Zwegers (2022), arXiv:2207.02591; score 9, cited by 12
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Torus knots and quantum modular forms
+  - We express a family of Hecke--Appell-type sums of Hikami and Lovejoy in terms of mixed mock modular forms; in particular, we express the sums in terms of Appell functions and theta functions. Hikami and Lovejoy's family of Hecke--Appell-type sums was obtained by considering certain duals of generalized quantum modular forms.
+- **Resurgence in complex Chern-Simons theory at generic levels** — Zhi-Hao Duan, Jie Gu (2022), arXiv:2208.14188; score 9, cited by 4
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - In this note we study the resurgent structure of sl (2 , ℂ) Chern-Simons state integral model on knot complements S ^3\ 4 _1 , S ^3\ 5 _2 with generic discrete level k ≥ 1 and with small boundary holonomy deformation. The coefficients of the saddle point expansions are in the trace field of the knot extended by the holonomy parameter. Despite increasing complication of the asymptotic series as the…
+- **A general double sum identity, mock theta functions, and Bailey pairs** — A. Patkowski (2020), arXiv:2004.12044; score 9, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+  - We obtain some Bailey pairs associated with indefinite quadratic forms with the $\beta_n$ connected to a finite sum. A new general identity is given, which provides identities for $q$-hypergeometric series, including mock theta functions.
+- **Jacobi’s triple product, mock theta functions, unimodal sequences and the q-bracket** — Robert Schneider (2016), arXiv:1608.07842; score 9, cited by 7
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Renormalization and quantum modular forms, part I:
+  - In Ramanujan’s final letter to Hardy, he listed examples of a strange new class of infinite series he called “mock theta functions”. It turns out all of these examples are essentially specializations of a so-called universal mock theta function [Formula: see text] of Gordon–McIntosh. Here we show that [Formula: see text] arises naturally from the reciprocal of the classical Jacobi triple product—a…
+- **MOCK THETA DOUBLE SUMS** — Jeremy Lovejoy, Robert Osburn (2015), arXiv:1502.00387; score 9, cited by 15
+  - via: cites: Partitions and indefinite quadratic forms
+  - Abstract We prove a general result on Bailey pairs and show that two Bailey pairs of Bringmann and Kane are special cases. We also show how to use a change of base formula to pass from the pairs of Bringmann and Kane to pairs used by Andrews in his study of Ramanujan's seventh order mock theta functions. We derive several more Bailey pairs of a similar type and use these to construct a number of n…
+- **About a Partial Theta Function** — V. Kostov (2013), https://www.semanticscholar.org/paper/4e2daebfc4e74d0f17f542f448d331dfded3b811; score 9, cited by 20
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Partial theta functions are of interest to statistical physics and combinatorics, to Ramanujan type $q$-series, to asymptotic analysis and to the theory of (mock) modular forms. One such function is de ned by the series $g_q(x) :=\sum _{k=0}^{\infty}q^{k^2}x^k$. We study the real analytic in $(-1, 1)$ function $-1+2g_q(-1)$ which appears in paper [4] when the relationship of partial theta function…
+- **Consecutive Rankin-Cohen Bases, Full-Spark Periods, and Divisor-Tau Congruences** — Kelvin Lam (2026), arXiv:2610.10052; score 8, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For $r\ge1$, let $K=2r+14$ and $d=\dim S_K$. We prove strict positivity for determinants of Mellin period functionals, yielding a full-spark theorem for periods in a fundamental half-range and, in particular, the mixed odd--even period independence conjecture of Xue. As a consequence, the consecutive first Rankin--Cohen brackets $[E_{2r+10-2j},E_{2j+2}]_1$, $1\le j\le d$, form a basis of $S_K$, an…
+- **Spectral zeta functions in positive characteristic** — Su Hu, Min-Soo Kim (2026), arXiv:2610.35306; score 8, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Spectral zeta functions and zeta-regularized determinants encode the spectrum of an operator in analytic functions. Over the completion $\mathbb C_\infty$ of an algebraic closure of $\mathbb F_q((\pi))$, two features of characteristic $p$ break this classical picture. Complex powers have exponents that vary only continuously in $\mathbb Z_p$, not analytically. Scalar traces record eigenvalue multi…
+- **Real quadratic fields and finite quantum dilogarithms I** — D. Radchenko, Campbell Wheeler (2026), arXiv:2609.21892; score 8, cited by 6
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - We prove that Stark--Shintani ray class invariants (Stark units) associated to real quadratic fields are algebraic numbers. These invariants are given by special values of Faddeev's modular quantum dilogarithm, introduced by Garoufalidis--Kashaev--Zagier. Our main discovery is that special values of the modular quantum dilogarithm satisfy an explicit overdetermined system of polynomial equations, …
+- **Overpartitions with parts separated by parity** — Kathrin Bringmann, Catherine H. Cossaboom, William Craig (2025), arXiv:2507.16769; score 8, cited by 2
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Abstract In this article, we generalize Andrews’ partitions separated by parity to overpartitions in two ways. We investigate the generating functions for 16  $16$  16 overpartition families whose parts are separated by parity, and we prove various q-series identities for these functions. These identities include relations to modular forms, q-hypergeometric series, and mock modular forms.
+- **On the behavior of the colored Jones polynomial of the figure-eight knot under modular transformations** — C. Aistleitner, Manuel Hauke (2025), arXiv:2510.02188; score 8, cited by 0
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Quantum Modular Forms and Resurgence
+  - The colored Jones polynomial $J_{K,N}$ is an important quantum knot invariant in low-dimensional topology. In his seminal paper on quantum modular forms, Zagier predicted the behavior of $J_{K,0}(e^{2 \pi i x})$ under the action of $SL_2(\mathbb{Z})$ on $x \in \mathbb{Q}$. More precisely, Zagier made a prediction on the asymptotic value of the quotient $J_{K,0}(e^{2 \pi i \gamma(x)})/ J_{K,0}(e^{2…
+- **Modular resurgence, q-Pochhammer symbols, and quantum operators from mirror curves** — Veronica Fantini, C. Rella (2025), arXiv:2506.08265; score 8, cited by 5
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - Building on the results of [1, 2], we study the resurgence of q-Pochhammer symbols and determine their summability and quantum modularity properties. We construct a new, infinite family of pairs of modular resurgent series from the asymptotic expansions of sums of q-Pochhammer symbols weighted by suitable Dirichlet characters. These weighted sums fit into the modular resurgence paradigm and provid…
+- **Explicit classes in Habiro cohomology** — Stavros Garoufalidis, Campbell Wheeler (2025), arXiv:2505.19885; score 8, cited by 2
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - We propose a cycle description of the Habiro cohomology of a smooth variety $X$ over the spectrum $B$ of an \'etale $Z[\lambda]$-algebra and construct explicit nontrivial cycles using either the Picard-Fuchs equation on $X/B$ of a hypergeometric motive, or a push-forward of elements of the Habiro ring of $X/B$. In particular, we give explicit classes for 1-parameter Calabi--Yau families. The $q$-h…
+- **Mock Maass Forms Revisited** — Ying-Kun Li, C. Roehrig (2023), arXiv:2304.10797; score 8, cited by 3
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: q-Identities for Maass waveforms
+  - In this paper, we use theta integrals to give a different construction of mock Maass forms studied by Sander Zwegers. With this method, we construct new real-analytic modular forms, whose Fourier coefficients are logarithms of algebraic numbers in a real quadratic field.
+- **From 3-dimensional skein theory to functions near <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mml:mi>ℚ</mml:mi></mml:math>** — Stavros Garoufalidis, T. Lê (2023), arXiv:2307.09135; score 8, cited by 4
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - Motivated by the Quantum Modularity Conjecture and its arithmetic aspects related to the Habiro ring of a number field, we define a map from the Kauffman bracket skein module of an integer homology 3-sphere to the Habiro ring, and use Witten’s conjecture (now a theorem) to show that the image is an effectively computable module of finite rank that can be used to phrase the quantum modularity conje…
+- **The descendant colored Jones polynomials** — Stavros Garoufalidis, R. Kashaev (2021), arXiv:2108.07553; score 8, cited by 4
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We discuss two realizations of the colored Jones polynomials of a knot, one from an unnoticed work of the second author in 1994 on quantum R-matrices at roots of unity obtained from solutions of the pentagon identity, and another one from recent work of D. Zagier and the first author regarding the Refined Quantum Modularity Conjecture, more precisely, the mysterious top row of a matrix of conjectu…
+- **Peacock patterns and new integer invariants in topological string theory** — Jie Gu, M. Mariño (2021), arXiv:2104.07437; score 8, cited by 31
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - Topological string theory near the conifold point of a Calabi--Yau threefold gives rise to factorially divergent  power series which encode the all-genus enumerative information. These series lead to infinite towers of singularities in  their Borel plane (also known as ``peacock patterns"), and we conjecture that the corresponding Stokes constants are  integer invariants of the Calabi--Yau threefo…
+- **Partitions with Parts Separated by Parity** — G. Andrews (2019), https://www.semanticscholar.org/paper/0783e6af670fccdeaf801b6906bb20ed2882975f; score 8, cited by 29
+  - via: cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part I:; cites: Renormalization and quantum modular forms, part II; cites: q-Identities for Maass waveforms
+- **Two properties of the partial theta function** — V. Kostov (2019), arXiv:1911.08841; score 8, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+  - For the partial theta function $\theta(q,z):=\sum_{j=0}^{\infty}q^{j(j+1)/2}z^j$, $q$, $z\in\mathbb{C}$, $|q|<1$, we prove that its zero locus is connected. This set is smooth at every point $(q^{\flat},z^{\flat})$ such that $z^{\flat}$ is a simple or double zero of $\theta(q^{\flat},.)$. For $q\in (0,1)$, $q\to 1^-$ and $a\geq e^{\pi}$, there are $o(1/(1-q))$ and $(\ln(a/e^{\pi}))/(1-q)+o(1/(1-q)…
+- **A family of vector-valued quantum modular forms of depth two** — Joshua Males (2018), arXiv:1810.01341; score 8, cited by 3
+  - via: cites: Torus knots and quantum modular forms
+  - We introduce and investigate an infinite family of functions which are shown to have generalized quantum modular properties. We realize their “companions” in the lower half plane both as double Eichler integrals and as non-holomorphic theta functions with coefficients given by double error functions. Further, we view these Eichler integrals in a modular setting as parts of certain weight two indef…
+- **On the Andrews-Warnaar identities for partial theta functions** — Jin Wang, Xin-Rong Ma (2018), https://www.semanticscholar.org/paper/534ee4c7a3977390d2b9f962bba8dcd41db16618; score 8, cited by 13
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Abstract In this paper we set up a bivariate representation of partial theta functions which not only unifies some famous identities for partial theta functions due to Andrews and Warnaar but also unveils a new characteristic of such identities. As further applications, we establish a general form of Warnaar's identity and a general q-series transformation associated with Bailey pairs via the use …
+- **Ramanujan-type partial theta identities and conjugate Bailey pairs, II. Multisums** — Byungchan Kim, Jeremy Lovejoy (2018), https://www.semanticscholar.org/paper/7208659bc1d27939c51383eee8c9df4a940d7c7b; score 8, cited by 12
+  - via: cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+- **Harmonic Maass Forms and Mock Modular Forms: Theory and Applications** — Kathrin Bringmann, Amanda Folsom, Ken Ono, Larry Rolen (2017), https://www.semanticscholar.org/paper/f9e18a8b22bbc8e0cba9861a358fed9178007cfc; score 8, cited by 283
+  - via: cites: Renormalization and quantum modular forms, part I:; cites: Torus knots and quantum modular forms
+- **Higher depth quantum modular forms, multiple Eichler integrals, and $$\mathfrak {sl}_3$$sl3 false theta functions** — Kathrin Bringmann, Jonas Kaszian, A. Milas (2017), arXiv:1704.06891; score 8, cited by 23
+  - via: cites: Torus knots and quantum modular forms
+  - We introduce and study higher depth quantum modular forms. We construct two families of examples coming from rank two false theta functions, whose “companions” in the lower half-plane can be also realized both as double Eichler integrals and as non-holomorphic theta series having values of “double error” functions as coefficients. In particular, we prove that the false theta functions of $$\mathfr…
+- **Higher depth quantum modular forms, multiple Eichler integrals, and $\frak{sl}_3$ false theta functions.** — Kathrin Bringmann, Jonas Kaszian, A. Milas (2017), https://www.semanticscholar.org/paper/67c45c085b3c14753ece340998a6ba5e3522df97; score 8, cited by 35
+  - via: cites: Torus knots and quantum modular forms
+- **A domain containing all zeros of the partial theta function** — V. Kostov (2017), arXiv:1710.01575; score 8, cited by 12
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We consider the partial theta function, i.e. the sum of the bivariate series $\theta (q,z):=\sum_{j=0}^{\infty}q^{j(j+1)/2}z^j$ for $q\in (0,1)$, $z\in \mathbb{C}$. We show that for any value of the parameter $q\in (0,1)$ all zeros of the function $\theta (q,.)$ belong to the domain $\{ {\rm Re}~z<0, |{\rm Im}~z|\leq 132\}$$\cup$$\{ {\rm Re}~z\geq 0, |z|\leq 18\}$.
+- **On Andrews--Warnaar's identities of partial theta functions** — Jin Wang, Xin-Rong Ma (2017), arXiv:1709.07389; score 8, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+  - In this paper we set up a bivariate representation of partial theta functions which not only unifies some famous identities for partial theta functions due to Andrews and Warnaar, et al. but also unveils a new characteristic of such identities. As further applications, we establish a general form of Warnaar's identity and a general $q$--series transformation associated with Bailey pairs via the us…
+- **A Separation in Modulus Property of the Zeros of a Partial Theta Function** — V. Kostov (2017), arXiv:1812.02644; score 8, cited by 13
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We consider the partial theta function $$\theta (q,z): = \sum\nolimits_{j = 0} \infty {{q {j(j + 1)/2}}{z j}} $$θ(q,z):=∑j=0∞qj(j+1)/2zj, where z ∈ ℂ is a variable and q ∈ ℂ, 0 < |q| < 1, is a parameter. Set $$\alpha 0: = \sqrt 3 /2\pi = 0.2756644477....$$α0:=3/2π=0.2756644477.... We show that, for n ≥ 5, for |q| ≤ 1 − 1/(α0n) and for k ≥ n there exists a unique zero ξk of θ(q,.) satisfying the in…
+- **Ramanujan-type partial theta identities and conjugate Bailey pairs, II. Multisums** — Byungchan Kim, Jeremy Lovejoy (2017), https://www.semanticscholar.org/paper/cc8615cff9a8b9b1ce387205c014c6c385f4bdc3; score 8, cited by 0
+  - via: cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+- **Uniform bounds on locations of zeros of partial theta function** — V. Kostov (2016), arXiv:1607.05453; score 8, cited by 1
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We consider the partial theta function $\theta (q,z):=\sum _{j=0}^{\infty}q^{j(j+1)/2}z^j$, where $(q,z)\in \mathbb{C}^2$, $|q|<1$. We show that for any $0<\delta _0<\delta <1$, there exists $n_0\in \mathbb{N}$ such that for any $q$ with $\delta _0\leq |q|\leq \delta$ and for any $n\geq n_0$ the function $\theta$ has exactly $n$ zeros with modulus $<|q|^{-n-1/2}$ counted with multiplicity.
+- **The closest to $0$ spectral number of the partial theta function** — V. Kostov (2016), arXiv:1605.05469; score 8, cited by 20
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The {\em spectrum} of the partial theta function $\theta :=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ is the set of values of $q\in \mathbb{C}$, $0<|q|<1$, for which $\theta (q,.)$ has a multiple zero. We show that the only element of the spectrum belonging to the disk $\mathbb{D}_{0.31}$ is $0.3092493386\ldots$.
+- **On multiple zeros of a partial theta function** — V. Kostov (2016), arXiv:1602.08937; score 8, cited by 17
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We consider the partial theta function θ(q, x) := ∑j=0∞qj(j+1)/2xj, where x ∈ ℂ is a variable and q ∈ ℂ, 0 < |q| < 1, is a parameter. We show that, for any fixed q, if ζ is a multiple zero of the function θ(q, · ), then |ζ| ≤ 811.
+- **Bilateral series in terms of mixed mock modular forms** — Bin Chen, Hai-Gang Zhou (2016), https://www.semanticscholar.org/paper/5d60d2354492036b87a7ea2a1ed104c92ac7566f; score 8, cited by 3
+  - via: cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+  - The number of strongly unimodal sequences of weight n is denoted by u∗(n)$u^{*}(n)$. The generating functions for {u∗(n)}n=1∞$\{u^{*}(n)\}_{n=1}^{\infty}$ are U∗(q)=∑n=1∞u∗(n)qn$U^{*}(q)=\sum_{n=1}^{\infty}u^{*}(n)q^{n}$. Rhoades recently gave a precise asymptotic for u∗(n)$u^{*}(n)$ by expressing U∗(q)$U^{*}(q)$ as a mixed mock modular form. In this note, by revisiting the mixed mock modular form…
+- **Stabilization of the asymptotic expansions of the zeros of a partial theta function** — V. Kostov (2015), arXiv:1510.02584; score 8, cited by 8
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The bivariate series $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ defines a {\em partial theta function}. For fixed $q$ ($|q|<1$), $\theta (q,.)$ is an entire function. We prove a property of stabilization of the coefficients of the Laurent series in $q$ of the zeros of $\theta$. These series are of the form $-q^{-j}+(-1)^jq^{j(j-1)/2}(1+\sum _{k=1}^{\infty}g_{j,k}q^k)$. The coefficients of…
+- **On the double zeros of a partial theta function** — V. Kostov (2015), arXiv:1504.05786; score 8, cited by 26
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The series $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ converges for $q\in [0,1)$, $x\in \mathbb{R}$, and defines a {\em partial theta function}. For any fixed $q\in (0,1)$ it has infinitely many negative zeros. For $q$ taking one of the {\em spectral} values $\tilde{q}_1$, $\tilde{q}_2$, $\ldots$ (where $0.3092493386\ldots =\tilde{q}_1<\tilde{q}_2<\cdots <1$, $\lim _{j\rightarrow \infty}\…
+- **Radial Limits of the Universal Mock Theta Function $g_3$** — Min-Joo Jang, Steffen Löbrich (2015), arXiv:1504.05365; score 8, cited by 19
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+  - Referring to Ramanujan's original definition of a mock theta function, Rhoades asked for explicit formulas for radial limits of the universal mock theta functions $g_2$ and $g_3$. Recently, Bringmann and Rolen found such formulas for specializations of $g_2$. Here we treat the case of $g_3$, generalizing radial limit results for the rank generating function of Folsom, Ono, and Rhoades. Furthermore…
+- **A property of a partial theta function** — V. Kostov (2015), arXiv:1504.01524; score 8, cited by 30
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The series $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ converges for $|q|<1$ and defines a {\em partial theta function}. For any fixed $q\in (0,1)$ it has infinitely many negative zeros. It is known that for $q$ taking one of the {\em spectral} values $\tilde{q}_1$, $\tilde{q}_2$, $\ldots$ (where $0.3092493386\ldots =\tilde{q}_1<\tilde{q}_2<\cdots <1$, $\lim _{j\rightarrow \infty}\tilde{q}…
+- **Asymptotic expansions of zeros of a partial theta function** — V. Kostov (2015), arXiv:1504.00883; score 8, cited by 23
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The bivariate series $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ defines a {\em partial theta function}. For fixed $q$ ($|q|<1$), $\theta (q,.)$ is an entire function. We prove a property of stabilization of the coefficients of the Laurent series in $q$ of the zeros of $\theta$. The coefficients $r_k$ of the stabilized series are positive integers. They are the elements of a known increasi…
+- **Negative index Jacobi forms and quantum modular forms** — Kathrin Bringmann, T. Creutzig, Larry Rolen (2014), arXiv:1401.7189; score 8, cited by 43
+  - via: cites: Renormalization and quantum modular forms, part II
+  - In this paper, we consider the Fourier coefficients of a special class of meromorphic Jacobi forms of negative index considered by Kac and Wakimoto. Much recent work has been done on such coefficients in the case of Jacobi forms of positive index, but almost nothing is known for Jacobi forms of negative index. In this paper we show, from two different perspectives, that their Fourier coefficients …
+- **F-zeta geometry, Tate motives, and the Habiro ring** — C. Lo, M. Marcolli (2013), arXiv:1310.2261; score 8, cited by 4
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper we propose different notions of F_zeta-geometry, for zeta a root of unity, generalizing notions of F_1-geometry (geometry over the "field with one element") based on the behavior of the counting functions of points over finite fields, the Grothendieck class, and the notion of torification. We relate F_zeta-geometry to formal roots of Tate motives, and to functions in the Habiro ring,…
+- **Ramanujan-type partial theta identities and conjugate Bailey pairs** — Jeremy Lovejoy (2012), https://www.semanticscholar.org/paper/df4f0a69fea9547ef56079a965f50a8c028da62c; score 8, cited by 47
+  - via: cites: Partitions and indefinite quadratic forms
+- **Ramanujan-type partial theta identities and conjugate Bailey pairs** — Jeremy Lovejoy (2012), https://www.semanticscholar.org/paper/f7bd39166dd237071f4211784977b2ee3a77254c; score 8, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+- **Modular Forms on Schiermonnikoog: Mock theta functions, weak Maass forms, and applications** — Kathrin Bringmann (2008), https://www.semanticscholar.org/paper/da9747505ddb0bbf0f4c24c56f9d9ba0741ed6eb; score 8, cited by 4
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Mock Theta Functions Ranks and Maass Forms** — Ken Ono (2008), https://www.semanticscholar.org/paper/2342321434ff8a0cf9f565d91afde677d9b513cc; score 8, cited by 6
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Overpartitions and class numbers of binary quadratic forms** — Kathrin Bringmann, Jeremy Lovejoy (2007), arXiv:0712.0631; score 8, cited by 72
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We show that the Zagier–Eisenstein series shares its nonholomorphic part with certain weak Maass forms whose holomorphic parts are generating functions for overpartition rank differences. This has a number of consequences, including exact formulas, asymptotics, and congruences for the rank differences as well as q-series identities of the mock theta type.
+- **MOCK THETA FUNCTIONS , RANKS , AND MAASS FORMS** — Ken Ono (2007), https://www.semanticscholar.org/paper/b0f38ee46e99e2afcd41ccecfeaa20215e03efc2; score 8, cited by 7
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **$\ell$-adic properties of modular forms of half-integral weight with eta-quotient multipliers** — Wei Wang (2026), arXiv:2611.36247; score 7, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - We establish general criteria for prime-power congruences and coefficient recurrences for half-integral weight modular forms with multiplier systems induced by eta-quotients. The results concern weakly holomorphic forms of weight at least $3/2$ and harmonic weak Maass forms of weight $3/2$ whose shadows are multiples of holomorphic eta-quotients of weight $1/2$. The criteria combine a common quadr…
+- **Frobenius-Stickelberger-type determinant identities for $(n,s)$ curves with one unrestricted Abelian argument** — G. Hesketh (2026), arXiv:2611.40921; score 7, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - Frobenius-Stickelberger identities express products of elliptic sigma functions as determinants. We develop a corresponding formula for $(n,s)$ curves in which one argument vector is unrestricted, while the remaining arguments come from points on the curve. The determinant's top rows contain curve-point coordinates, and its bottom rows are explicit linear combinations of Kleinian functions and the…
+- **BPS invariants from resurgent topological string** — Jie Gu (2026), arXiv:2611.15480; score 7, cited by 0
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F; rec: fifth order mock theta, state integrals, quantum modularity
+  - We review recent progress on the conjectural relation between the resurgent structure of topological string free energies and BPS invariants of type II string theory compactified on the same Calabi-Yau threefold. In this picture, Borel singularities are located at integral periods associated with central charges of stable D-brane bound states, while Stokes constants encode their BPS indices, or ge…
+- **On a conjecture of Andrews and almost alternating sign patterns** — Jayashree Kalita, Debanjana Kundu, Matthias Storzer, Xintong Wang (2026), arXiv:2607.01210; score 7, cited by 1
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper, we prove a sign phenomenon first observed by Andrews for certain $q$-series from Ramanujan's Lost Notebook. For three of the series considered by Andrews, namely $v_2(q)$, $v_3(q)$, and $v_4(q)$, we show that the coefficients are alternating in sign, with only a density-zero set of exceptions. Our approach yields precise asymptotic formulas for the coefficients via an adapted circle…
+- **Some convolution identities for mock modular forms arising from the theory of holomorphic projection** — J. G. Bradley-Thrush, F. Garvan, Jayashree Kalita, Larry Rolen (2026), arXiv:2608.13324; score 7, cited by 1
+  - via: cites: Partitions and indefinite quadratic forms
+  - Convolution identities and recursive formulas have long played a role in the theory of holomorphic modular forms and their applications. These have served both as striking formulas and as fundamentally useful tools for applications to combinatorics. Recently, there has been renewed interest in examples arising from non-holomorphic modular forms. These include the famous Hurwitz-Kronecker class num…
+- **Cyclotomic expansions of colored $SU(n)$ invariants of two-strand torus knots and Bailey transforms** — Chu-Wen Wang (2026), arXiv:2609.13766; score 7, cited by 0
+  - via: cites: Torus knots and quantum modular forms
+  - Habiro's cyclotomic expansion of the colored Jones polynomial has a higher rank analogue conjectured by Chen--Liu--Zhu for colored $SU(n)$ invariants. We prove this conjecture for torus knots $T(2,2p+1)$ and give a Bailey theoretic realization of the cyclotomic coefficients. For $n\geq2$ and $K_p=T(2,2p+1)$, the colored $SU(n)$ invariants admit an expansion $$ J_N^{SU(n)}(K_p;q) = \sum_{m=0}^{N} \…
+- **Quantum modularity and resurgence of the $q$-Pochhammer symbol** — M. Al-janabi, Koustav Mondal (2026), arXiv:2611.36965; score 7, cited by 0
+  - via: cites: Quantum Modular Forms and Resurgence
+  - We investigate the resurgent and quantum modular properties of the logarithm of the $q$-Pochhammer symbol. From its asymptotic expansion, we compute the associated Stokes data and derive explicit formulas for its Borel--Laplace and median resummations. We show that the Borel--Laplace sums naturally encode the obstruction to modularity, leading to a quantum modular interpretation compatible with th…
+- **Summability for State Integrals of hyperbolic knots** — Veronica Fantini, Campbell Wheeler (2024), arXiv:2410.20973; score 7, cited by 1
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - We prove conjectures of Garoufalidis-Gu-Mari\~no that perturbative series associated with the hyperbolic knots $4_1$ and $5_2$ are resurgent and Borel summable. In the process, we give an algorithm that can be used to explicitly compute the Borel-Laplace resummation as a combination of state integrals of Andersen-Kashaev. This gives a complete description of the resurgent structure in these exampl…
+- **The mixed mock modularity of a new $U$-type function related to the Andrews-Gordon identities** — Nikolay Borozenets (2022), arXiv:2209.12768; score 7, cited by 3
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Torus knots and quantum modular forms
+  - In this paper we resolve a question by Bringmann, Lovejoy, and Rolen on a new vector-valued $U$-type function. We obtain an expression for a corresponding family of Hecke--Appell-type sums in terms of mixed mock modular forms; that is, we express the sum in terms of Appell functions and theta functions. This $U$-type function appears from considering the special polynomials related to generating f…
+- **Expressing q-series in terms of building blocks of Hecke-type double-sums** — Eric T. Mortenson, Ankita Sahu (2022), arXiv:2208.00796; score 7, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+  - We express recent double-sums studied by Wang, Yee, and Liu in terms of two types of Hecke-type double-sum building blocks. When possible we determine the (mock) modularity. We also express a recent $q$-hypergeometric function of Andrews as a mixed mock modular form.
+- **Modular $q$-holonomic modules** — Stavros Garoufalidis, Campbell Wheeler (2022), arXiv:2203.17029; score 7, cited by 13
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We introduce the notion of modular $q$-holonomic modules whose fundamental matrices define a cocycle with improved analyticity properties and show that the generalised $q$-hypergeometric equation, as well as three key $q$-holonomic modules of complex Chern--Simons theory are modular. This notion explains conceptually recent structural properties of quantum invariants of knots and 3-manifolds, and …
+- **Higher depth mock theta functions and q-hypergeometric series** — Joshua Males, Andreas Mono, Larry Rolen (2021), arXiv:2101.04991; score 7, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Abstract In the theory of harmonic Maaß forms and mock modular forms, mock theta functions are distinguished examples which arose from q-hypergeometric examples of Ramanujan. Recently, there has been a body of work on higher depth mock modular forms. Here, we introduce distinguished examples of these forms, which we call higher depth mock theta functions, and develop q-hypergeometric expressions f…
+- **Hecke-Rogers double-sums and false theta functions** — Eric T. Mortenson (2020), arXiv:2010.09699; score 7, cited by 3
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We develop a setting in which one can evaluate certain Hecke-Rogers series in terms of false theta functions. We apply our setting to recent false theta function identities of Chan and Kim as well as Andrews and Warnaar.
+- **Perspectives on mock modular forms** — Amanda Folsom (2017), https://www.semanticscholar.org/paper/db3619feb093f0be72f41b2310bdf691429d549a; score 7, cited by 8
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms
+- **PARTIAL INDEFINITE THETA IDENTITIES** — Byungchan Kim, Jeremy Lovejoy (2016), https://www.semanticscholar.org/paper/94e3fcf2f753ad28cfb27ab117dd4130971056e2; score 7, cited by 10
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Torus knots and quantum modular forms
+- **H\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\mathrm {H}}$$\end{document}-Harmonic Maaß-Jacobi forms of degree 1** — Martin Westerholt-Raum (2015), https://www.semanticscholar.org/paper/59927b1402abe4a8eab9ab443ec3ad442f4bf59b; score 7, cited by 11
+  - via: cites: Torus knots and quantum modular forms
+  - It was shown in previous work that the one-variable μ^\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\widehat{\mu }$$\end{document}- function defined by Zwegers (and Zagier) and his indefinite theta series attached to…
+- **Radial limits of mock theta functions** — Kathrin Bringmann, Larry Rolen (2014), arXiv:1409.3782; score 7, cited by 27
+  - via: cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+  - Inspired by the original definition of mock theta functions by Ramanujan, a number of authors have considered the question of explicitly determining their behavior at the cusps. Moreover, these examples have been connected to important objects such as quantum modular forms and ranks and cranks by Folsom, Ono, and Rhoades. Here, we solve the general problem of understanding Ramanujan’s definition e…
+- **On the q-Pell sequences and sums of tails** — A. Patkowski (2013), arXiv:1312.0134; score 7, cited by 4
+  - via: cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part II; cites: q-Identities for Maass waveforms
+  - We examine the q-Pell sequences and their applications to weighted partition theorems and values of L-functions. We also put them into perspective with sums of tails. It is shown that there is a deeper structure between two-variable generalizations of Rogers-Ramanujan identities and sums of tails, by offering examples of an operator equation considered in a paper published by the present author. T…
+- **Dyson’s ranks and Maass forms** — Kathrin Bringmann, Ken Ono (2010), https://www.semanticscholar.org/paper/3ff99b4689d1c2e554c7f4bdcfb7ec0d16fee641; score 7, cited by 241
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Quantum modular forms** — D. Zagier (2010), https://www.semanticscholar.org/paper/a0b9bb322fbfbd4033600ed23a3b558192020573; score 7, cited by 238
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FROM REAL QUADRATIC FIELDS** — Kathrin Bringmann, B. Kane (2008), arXiv:0812.4397; score 7, cited by 28
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Andrews, Dyson, and Hickerson showed that 2 q-hypergeometric series, going back to Ramanujan, are related to real quadratic fields, which explains interesting properties of their Fourier coefficients. There is also an interesting relation of such series to automorphic forms. Here we construct more such examples arising from interesting combinatorial statistics.
+- **DURFEE SYMBOLS AND WEAK MAASS FORMS** — Kathrin Bringmann (2008), https://www.semanticscholar.org/paper/9dd85aca6e9f51ba2029a381d6de793095a3303f; score 7, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Unearthing the visions of a master: harmonic Maass forms and number theory** — Ken Ono (2008), https://www.semanticscholar.org/paper/2c03a20b9196a21c463e1e0ec97964b1945a4d59; score 7, cited by 239
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **ON THE EXPLICIT CONSTRUCTION OF HIGHER DEFORMATIONS OF PARTITION STATISTICS** — Kathrin Bringmann (2007), arXiv:0707.1717; score 7, cited by 144
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - The modularity of the partition generating function has many important consequences, for example asymptotics and congruences for p(n). In a series of papers the author and Ono (12, 13) connected the rank, a partition statistic introduced by Dyson, to weak Maass forms, a new class of functions which are related to modular forms and which were rst considered in (11). Here we do a further step toward…
+- **Andrew's 2-marked Durfee symbols and weak Maass forms** — Kathrin Bringmann (2007), https://www.semanticscholar.org/paper/88a326e1b4b96a85c099552bb0cda00e4b6e6f05; score 7, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Moments of partition statistics, Bell polynomials and Eisenstein-type series** — Soon-Yi Kang, Byungchan Kim, Chanhee Lee (2026), arXiv:2605.30801; score 6, cited by 0
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We develop a systematic method to express generating functions for moments of combinatorial statistics in terms of partition traces. We employ an algebraic approach based on the complete Bell polynomials and their inversion formula, alongside an analytic approach via Fa\`a di Bruno's formula. Our approach can be applied to a wide class of combinatorial statistics, such as the largest part of an in…
+- **3d-3d correspondence and abelian flat connection** — Hee-Joong Chung (2026), arXiv:2603.05236; score 6, cited by 2
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We realize a homological block of a knot complement in S3 for Gℂ = SL(2, ℂ) as a half-index of a 3d N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document} = 2 theory via an expression of the hom…
+- **Arborescent links and modular tails** — Robert Osburn, Matthias Storzer (2025), arXiv:2504.18060; score 6, cited by 0
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - We prove an explicit formula for the tail of the colored Jones polynomial for a class of arborescent links in terms of a product of theta functions and/or false theta functions. We also provide numerical evidence toward a conjectural classification of the modularity of tails of the colored Jones polynomial for alternating knots.
+- **Periodic $Y$-Systems and Nahm Sums: The Rank 2 Case** — Yuma Mizuno (2023), arXiv:2301.13239; score 6, cited by 0
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - We classify periodic $Y$-systems of rank 2 satisfying the symplectic property. We find that there are six such $Y$-systems. In all cases, the periodicity follows from the existence of two reddening sequences associated with the time evolution of the $Y$-systems in positive and negative directions, which gives rise to quantum dilogarithm identities associated with Donaldson-Thomas invariants. We al…
+- **The colored Jones polynomial of the figure-eight knot and a quantum modularity** — H. Murakami (2022), arXiv:2209.07751; score 6, cited by 5
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - Abstract We study the asymptotic behavior of the N-dimensional colored Jones polynomial of the figure-eight knot evaluated at  $\exp \bigl ((u+2p\pi \sqrt {-1})/N\bigr )$  , where u is a small real number and p is a positive integer. We show that it is asymptotically equivalent to the product of the p-dimensional colored Jones polynomial evaluated at  $\exp \bigl (4N\pi ^2/(u+2p\pi \sqrt {-1})\big…
+- **Quantum Jacobi forms and sums of tails identities** — Amanda Folsom, E. Pratt, N. Solomon, Andrew R. Tawfeek (2021), https://www.semanticscholar.org/paper/a5a1a0d8f65897e724b340b0ff545fa8e330f860; score 6, cited by 5
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Two New Bailey Lattices and Their Applications** — Zeya Jia, B. Khan, Praveen Agarwal, Qiuxia Hu (2021), https://www.semanticscholar.org/paper/b97186679907c45526c0a8bfc51e7f4ad9c3c611; score 6, cited by 5
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - In our present investigation, we develop two new Bailey lattices. We describe a number of q-multisums new forms with multiple variables for the basic hypergeometric series which arise as consequences of these two new Bailey lattices. As applications, two new transformations for basic hypergeometric by using the unit Bailey pair are derived. Besides it, we use this Bailey lattice to get some kind o…
+- **Asymptotics for Bailey-type mock theta functions** — Taylor Garnowski (2021), arXiv:2101.03136; score 6, cited by 2
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - We compute asymptotic estimates for the Fourier coefficients of two mock theta functions, which come from Bailey pairs derived by Lovejoy and Osburn. To do so, we employ the circle method due to Wright and a modified Tauberian theorem. We encounter cancelation in our estimates for one of the mock theta functions due to the auxiliary function θn,p\documentclass[12pt]{minimal} \usepackage{amsmath} \…
+- **On Certain Series of Hecke-Type** — H. Chan, Zhi-Guo Liu (2020), https://www.semanticscholar.org/paper/92839253982390f3739ef27d635fdb1fa22ac4f8; score 6, cited by 6
+  - via: cites: Partitions and indefinite quadratic forms
+  -      Around 2004, J. Lovejoy proved three Hecke-type series identities using Bailey pairs. In this article, we prove Lovejoy’s identities using transformation formulas for q-series discovered by Z.G. Liu in 2013. Some new Hecke-type series are also derived. Our approach also allows us to derive some new Hecke-type identities.      
+- **On sum-of-tails identities** — Rajat Gupta (2020), arXiv:2002.00447; score 6, cited by 5
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this article, a finite analogue of the generalized sum-of-tails identity of Andrews and Freitas is obtained. We derive several interesting results as special cases of this analogue, in particular, a recent identity of Dixit, Eyyyunni, Maji and Sood. We derive a new extension of Abel's lemma with the help of which we obtain a one-parameter generalization of a sum-of-tails identity of Andrews, Ga…
+- **Non-semisimple invariants and Habiro’s series** — A. Beliakova, K. Hikami (2020), arXiv:2009.13285; score 6, cited by 8
+  - via: cites: Torus knots and quantum modular forms
+  - In this paper we establish an explicit relationship between Habiro's cyclotomic expansion of the colored Jones polynomial (evaluated at a p-th root of unity) and the Akutsu-Deguchi-Ohtsuki (ADO) invariants of the double twist knots. This allows us to compare the Witten-Reshetikhin-Turaev (WRT) and Costantino-Geer-Patureau (CGP) invariants of 3-manifolds obtained by 0-surgery on these knots. The di…
+- **Three-manifold quantum invariants and mock theta functions** — Miranda C. N. Cheng, Francesca Ferrari, G. Sgroi (2019), arXiv:1912.07997; score 6, cited by 21
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Torus knots and quantum modular forms
+  - Mock modular forms have found applications in numerous branches of mathematical sciences since they were first introduced by Ramanujan nearly a century ago. In this proceeding, we highlight a new area where mock modular forms start to play an important role, namely the study of three-manifold invariants. For a certain class of Seifert three-manifolds, we describe a conjecture on the mock modular p…
+- **3d modularity** — Miranda C. N. Cheng, Sungbong Chun, Francesca Ferrari, S. Gukov (2018), arXiv:1809.10148; score 6, cited by 109
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We find and propose an explanation for a large variety of modularity-related symmetries in problems of 3-manifold topology and physics of 3d N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document…
+- **Mock theta functions and Appell–Lerch sums** — Bin Chen (2018), https://www.semanticscholar.org/paper/356b53917e9a23e104a591da43073871684988f3; score 6, cited by 2
+  - via: cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+  - Recently, Mortenson (Proc. Edinb. Math. Soc. 4:1–13, 2015) explored the bilateral series in terms of Appell–Lerch sums for the universal mock theta function g2(x,q)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$g_{2}{(…
+- **On the q-Pell sequences and sums of tails** — A. Patkowski (2017), https://www.semanticscholar.org/paper/520b5b38ef287746deec0a1ef8e13d994e90241d; score 6, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part II; cites: q-Identities for Maass waveforms
+- **The colored Jones polynomial and Kontsevich–Zagier series for double twist knots** — Jeremy Lovejoy, Robert Osburn (2017), arXiv:1710.04865; score 6, cited by 4
+  - via: cites: Torus knots and quantum modular forms; cites: q-Identities for Maass waveforms
+  - Using a result of Takata, we prove a formula for the colored Jones polynomial of the double twist knots [Formula: see text] and [Formula: see text] where [Formula: see text] and [Formula: see text] are positive integers. In the [Formula: see text] case, this leads to new families of [Formula: see text]-hypergeometric series generalizing the Kontsevich–Zagier series. Comparing with the cyclotomic e…
+- **NEW REPRESENTATIONS FOR σ(q) VIA RECIPROCITY THEOREMS** — Soon-Yi Kang (2017), https://www.semanticscholar.org/paper/54136ba4bfa76ded9799fdb534376169e1852fd3; score 6, cited by 4
+  - via: cites: On a relation between certain $q$-hypergeometric s; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **More on some Mock theta double sums** — A. Patkowski (2016), arXiv:1611.09429; score 6, cited by 2
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - We offer some further applications of some Bailey pairs related to some mock theta functions which were established in a recent study. We discuss and offer some double-sum $q$-series, with new relationships among mock theta functions. We also offer a new relationship between the Bailey pair of Bringmann and Kane with that of Andrews.
+- **Indefinite theta series and generalized error functions** — S. Alexandrov, Sibasish Banerjee, Jan Manschot, B. Pioline (2016), arXiv:1606.05495; score 6, cited by 59
+  - via: cites: Torus knots and quantum modular forms
+  - Theta series for lattices with indefinite signature $$(n_+,n_-)$$(n+,n-) arise in many areas of mathematics including representation theory and enumerative algebraic geometry. Their modular properties are well understood in the Lorentzian case ($$n_+=1$$n+=1), but have remained obscure when $$n_+\ge 2$$n+≥2. Using a higher-dimensional generalization of the usual (complementary) error function, dis…
+- **The Bailey transform and Hecke-Rogers identities for the universal mock theta functions** — K. Q. Ji, Alice X. H. Zhao (2014), arXiv:1406.4398; score 6, cited by 10
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Recently, Garvan obtained two-variable Hecke-Rogers identities for three universal mock theta functions g 2 ( z ; q ) , g 3 ( z ; q ) , K ( z ; q ) by using basic hypergeometric functions, and he proposed a problem of finding direct proofs of these identities by using Bailey pair technology. In this paper, we give proofs of Garvan's identities by applying Bailey's transform with the conjugate Bail…
+- **50 Years of Bailey’s Lemma** — S. O. Warnaar (2009), arXiv:0910.2062; score 6, cited by 126
+  - via: cites: Partitions and indefinite quadratic forms
+  - Half a century ago, The Proceedings of the London Mathematical Society published W. N. Bailey’s influential paper Identities of the Rogers-Ramanujan type [16]. The main result therein, which was inspired by Rogers’ second proof of the Rogers-Ramanujan identities [49] (and also [48,28,15]), is what is now known as Bailey’s lemma. To celebrate the occasion of the lemma’s fiftiest birthday we present…
+- **Certain Results Involving Continued Fractions of Bilateral q-hypergeometric Series** — G. Pant (2026), https://www.semanticscholar.org/paper/ecfa07c63d6cb02a1f8c28fa941f0ddbf56ebfac; score 5, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, making use of certain results of Ramanujan, results involving bilateral q-series and continued fractions have been established with the help of Ramanujan's summation formula in simple technique. These results are quite interesting and useful. Continued fractions for unilateral q-series have been established by many mathematicians but continued fractions for bilateral q- series are r…
+- **The strong Ramanujan bound for Drinfeld modular forms** — Sjoerd de Vries (2026), arXiv:2610.14458; score 5, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - The Ramanujan bound states that the degree of the trace of the $\mathfrak{p}$-Hecke operator on a space of weight $k$ Drinfeld cusp forms is at most $d(k-2)/2$, where $\mathfrak{p}$ is a prime of degree $d$ in $\mathbb{F}_q[T]$. We prove the strong Ramanujan bound, which states that at level 1, this bound can be improved to $d(k-(q+1))/2$. In addition, we classify when the strong Ramanujan bound i…
+- **Cohen-Lenstra heuristics and vanishing of zeta functions for superelliptic curves over finite fields** — Hyun Jong Kim (2026), arXiv:2610.16112; score 5, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove a Cohen-Lenstra type result commenting on the distribution of class group structures amongst function fields of superelliptic curves over finite fields. We also prove a result commenting on the sparsity of such superelliptic curves whose zeta functions vanish at a fixed complex number. These results are proven via point-counting techniques on certain Hurwitz schemes generalizing technique…
+- **Towards a twistless converse theorem** — A. Booker, Min Lee, Nina Zubrilina (2026), arXiv:2611.07921; score 5, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove a finiteness theorem for Dirichlet series satisfying the Euler product, analytic continuation, and functional equation expected of a holomorphic newform. For any fixed level $N$, even weight $k$, and exponent $\sigma$, only finitely many such series have Dirichlet coefficients $\ll n^\sigma$. No hypotheses on twists by Dirichlet characters are assumed. The proof combines a combinatorial s…
+- **Orthogonality relation between $GL(3)$ coefficients and additive characters with linear and non-linear phases** — K. Venkatasubbareddy (2026), arXiv:2610.18928; score 5, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study the distribution and oscillatory properties of prime-supported Fourier coefficients attached to a Hecke--Maass form for $\mathrm{SL}(3, \mathbb{Z})$ twisted by additive characters. For linear phases involving irrationals of finite type, we construct an automorphic variant of Vaughan's identity and exploit bilinear cancellation to obtain an unconditional power-saving estimate. For non-line…
+- **The first moment of symmetric cube $L$-functions** — Bing-Rong Huang, Anders Södergren (2026), arXiv:2611.32350; score 5, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We establish a power saving asymptotic formula for the first moment of symmetric cube central $L$-values over Hecke--Maass forms in short spectral windows. As applications, we prove quantitative non-vanishing, an almost-all Lindel\"of bound, and almost-all decay of cubic periods. We also prove the corresponding first moment asymptotic for central derivatives in the holomorphic weight aspect. Our p…
+- **An Enhanced Higher Green's Function on the Modular Curve** — N. Sakharova (2026), arXiv:2610.17258; score 5, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The higher Green's functions $G_{k/2}(z,w)$ on the modular curve are real-valued eigenfunctions of the hyperbolic Laplacian in each variable, with logarithmic singularities along the diagonal. Gross and Zagier conjectured that their values at CM points, after multiplication by suitable powers of the discriminants, are logarithms of absolute values of algebraic numbers. The conjecture was proved by…
+- **The smallest-parts function and elliptic curves** — Ajitanshu Singh (2026), arXiv:2611.04387; score 5, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Recently, Ono established a new connection between partition congruences and the arithmetic of elliptic curves by expressing the partition function $p(n)$ as a CM trace on the modular curve $X_0(6)$. This approach yields new proofs of Ramanujan-type congruences for the partition function modulo powers of $5$, $7$, and $11$, revealing how the geometry of supersingular elliptic curves and the arithm…
+- **Computing ${}_{q+1}{F}_q$ via rational conformal maps** — John López, R. M. Slevinsky (2026), arXiv:2610.35577; score 5, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - It is well-known that certain M\"obius (linear fractional) transformations provide analytic continuation of the Gauss hypergeometric function. These transformations work by exchanging the roles of the three regular singular points and $0$, $1$, and $\infty$ of the Gauss hypergeometric differential equation. Not one of these transformations, however, brings the points $e^{\pm{\rm i}\pi/3}$ closer t…
+- **Elliptic hypergeometric sum/integrals for orthogonal groups and Seiberg duality on the lens space** — A. P. Kels, M. Yamazaki (2026), arXiv:2611.13803; score 5, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We derive new transformation formulas for elliptic hypergeometric sum/integrals associated with the orthogonal groups $\mathrm{SO}(N)$. The sum/integrals are written in terms of the lens elliptic gamma function, which depends on an integer $r\geq 1$ in addition to the usual complex variables, and they reduce to the elliptic hypergeometric integrals of Spiridonov and Vartanov for $r=1$. The derivat…
+- **Dirichlet walls beyond JT gravity and their quantum group interpretation** — L. Griguolo, Jacopo Papalini, Lorenzo Russo, D. Seminara (2026), arXiv:2611.30567; score 5, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We canonically quantize sinh dilaton gravity with finite Dirichlet boundary conditions. The reduced phase space is formulated in terms of the length of a two-sided spacelike geodesic in an effective AdS$_2$ geometry and its conjugate momentum. Canonical quantization leads to a finite-difference Schr\"odinger equation whose wavefunctions of the universe are given by $q$-hypergeometric functions. Th…
+- **Asymptotics for generalized integer partitions** — Armanzhan Onggarbay, D. Yeliussizov (2026), arXiv:2611.24595; score 5, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the asymptotic behavior of weighted partition functions $p_f(n)$, defined by the generating function $\prod_{n \geq 1} (1 - q^{n})^{-f(n)}$ with non-negative real weights $f(n)$. We assume that the associated Dirichlet series $D(s) = \sum_{n \geq 1} f(n) n^{-s}$ admits a meromorphic continuation to a half-plane $\Re(s) \geq -\varepsilon$, with finitely many real poles of arbitrary orders,…
+- **Tropical QFT and the sine-Gordon model** — M. Borinsky, J. Radkovski, S. R. Kannagi (2026), arXiv:2610.12653; score 5, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - A tropical quantum field theory is an exactly solvable deformation limit of an ordinary QFT, governed by a non-linear partial differential equation. We use the integrable two-dimensional sine-Gordon theory as a testbench to compare the exact features of an undeformed model with its tropical counterpart. We classify scale-invariant tropical QFTs in $D=2$ and leverage functional renormalization grou…
+- **Ray class groups in the cyclotomic tower** — Su Hu, Min-Soo Kim (2026), arXiv:2610.17649; score 5, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $p$ be an odd prime and let $\Sigma$ be a nonempty finite set of rational primes different from $p$. In the cyclotomic tower $\mathbb{Q}(\mu_{p^{n+1}})$, we determine the kernels of the natural maps from the minus $p$-primary ray class groups, with modulus the product of the primes above $\Sigma$, to the corresponding ordinary minus $p$-primary class groups. We give their character components …
+- **Phases in the cyclic quantum dilogarithm: correction to"Cyclic quantum Teichm\"uller theory"** — Tsukasa Ishibashi (2026), arXiv:2610.23572; score 5, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We first correct $\boldsymbol{\mu}_N$-phase issues in the basic definition around the cyclic quantum dilogarithm operators in [Ish26]. In particular, the notion of global coefficients must be extended by incorporating additional lifting data forming a $\boldsymbol{\mu}_N$-cover, and the pentagon relation generally acquires an extra $\boldsymbol{\mu}_N$-factor. Nevertheless, we prove that every poi…
+- **Twisted Poincar\'e series at zero on surfaces** — Tristan Humbert, Thibault Lefeuvre, Sebastián Muñoz-Thon, Zhong-Kai Tao (2026), arXiv:2611.32648; score 5, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $(\Sigma,g)$ be a closed, connected, oriented, Riemannian Anosov surface. We show that there exists an open subset $\mathcal V_g$ of the space of finite-dimensional irreducible representations of the fundamental group of $\Sigma$, whose complement has complex codimension at least one, such that the following holds: for all $x,y\in \Sigma$, $\rho \in \mathcal{V}_g$, the meromorphic extension of…
+- **A Hypergeometric RM Surface: Integral Monodromy and Level-11 Covers** — Devendra Tiwari (2026), arXiv:2611.07849; score 5, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the Jacobians of a genus-two family with real multiplication by $K=\Q(\sqrt5)$. We realize these abelian surfaces as factors of cyclic-cover Jacobians and determine their integral rank-two monodromy. For the real embedding with $\sqrt5>0$, the projective image is the Hecke group $\Delta(2,5,\infty)$; the conjugate real image is nondiscrete. After a finite base change, we give an explicit …
+- **On new identities associated with mock theta functions** — Hanfei Song, Chun Wang (2026), https://www.semanticscholar.org/paper/447e4ef625bbee124b54af8ead360c1970ad3b4b; score 5, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Torus knots and quantum modular forms
+- **Exclusion zones for the zeros of the partial theta function** — V. Kostov (2026), arXiv:2611.36097; score 5, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+  - For $q\in (-1,0)$, all complex conjugate pairs of zeros of the partial theta function $\theta (q,x)=\sum_{j=0}^{\infty}q^{j(j+1)/2}x^j$ belong to the disk $\mathbb{D}_{61.64}$. For $q\in (0,1)$, all its conjugate pairs with positive real parts belong to the set $\{ |x|<5$, Re$x<2.4\}$ and avoid a set containing the right unit half-disk. Its conjugate pairs with negative real parts are known to bel…
+- **Where not to find the spectrum of the partial theta function** — Y. Gati, V. Kostov (2026), arXiv:2605.29903; score 5, cited by 1
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The spectrum of Ramanujan's partial theta function $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$, $q\in \mathbb{D}_1$ (the unit disk centered at the origin), $x\in \mathbb{C}$, is the set of values of the parameter $q$ for which $\theta (q,.)$ has a multiple zero. We show that there is no spectral value in the set $\mathbb{S}\cup \mathbb{D}_{c_0}$, $c_0=0.2078750206\ldots$, where $\mathbb{S}…
+- **Some analytic properties of the partial theta function** — V. Kostov (2026), arXiv:2604.05559; score 5, cited by 1
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We prove new properties of the zero set of Ramanujan's partial theta function $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$, $q\in (-1,0)\cup (0,1)$, $x\in \mathbb{R}$. We show that for each $q\in (0,1)$, there exists a line Re$x=-a$, $a\geq 5$, such that all real zeros of $\theta(q,.)$ lie to its left and all complex zeros to its right. A similar property is proved for $q\in (-1,0)$. For $q…
+- **Quantum Pick's Theorem in two dimensions** — Moris Metin Bardavid, R. Lawrence (2026), arXiv:2610.15234; score 5, cited by 0
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - Consider an $n$-dimensional sum of the form $S_k=\sum{q^{f({\bf z})}}$ over lattice points ${\bf z}$ which lie in $K{\mathcal P}$, the $K$ scaling of an $n$-dimensional rational polytope $\mathcal P$. We formulate a conjecture on the structure of $S_K$ considered for $K$ prime, as a power series in $h=q-1$ modulo the $K^{th}$ cyclotomic polynomial, and in particular the existence of a decompositio…
+- **3d-3d correspondence for knot complements with finite and large N** — Hee-Joong Chung (2026), arXiv:2607.21479; score 5, cited by 2
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - For G = SU(N) at finite and large N, with a totally symmetric representation, we realize the homological block FK for a knot complement S3\K, given in the form of the inverted Habiro series, as a half-index of a 3d 𝒩 = 2 theory, which is expected to provide a UV description of T[M3]. From the half-index expression, it is also possible to realize the colored HOMFLY-PT polynomial by summing the resi…
+- **Skeins, $q$-series, and modularity** — Sunghyuk Park (2026), arXiv:2601.18042; score 5, cited by 0
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We study BPS $q$-series associated to 3-manifolds decorated by a line defect along an embedded link. We prove that these $q$-series depend only on the class of the link in the skein module, thereby defining a homomorphism from the skein module to the space of $q$-series. The image of this homomorphism is conjectured to be holomorphically quantum modular, and we verify this conjecture in an explici…
+- **RAMANUJAN, q-SERIES, AND MOCK THETA FUNCTIONS AT SPbU** — Eric T. Mortenson (2025), https://www.semanticscholar.org/paper/8d4134dc7131e8ea60332227bd764953998be1b6; score 5, cited by 0
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Torus knots and quantum modular forms
+- **Some identities of the sums-of-tails type** — Atul Dixit, Gaurav Kumar, Aviral Srivastava (2025), arXiv:2508.04365; score 5, cited by 1
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - A new sums-of-tails identity involving two parameters b and d is obtained and is used to derive more results of similar type. One of Ramanujan’s sums-of-tails identities from the Lost Notebook is shown to be a special case of our result. In the course of deriving Ramanujan’s identity, we obtain a new result of combinatorial significance. Two new representations for an infinite series associated to…
+- **Non-Rascoe partitions and a rank parity function associated to the Rogers-Ramanujan partitions** — Atul Dixit, Gaurav Kumar, Aviral Srivastava (2025), arXiv:2508.04359; score 5, cited by 3
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We study the generating function of the excess number of Rogers-Ramanujan partitions with odd rank over those with even rank, and, using combinatorial and analytical techniques, show that this generating function is closely connected with an interesting class of restricted partitions, namely, partitions into distinct parts where the number of parts is not a part. We derive arithmetic properties of…
+- **On Minimal Excludant over Overpartitions** — Judy Ann L. Donato (2025), arXiv:2507.04402; score 5, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+  - A partition of a positive integer $n$ is a non-increasing sequence of positive integers which sum to $n$. A recently studied aspect of partitions is the minimal excludant of a partition, which is defined to be the smallest positive integer that is not a part of the partition. In 2024, Aricheta and Donato studied the minimal excludant of the non-overlined parts of an overpartition, where an overpar…
+- **New parameterized mock theta functions and Hecke-type double sums** — Li-Jun Hao, Liang-Liang Xu (2025), https://www.semanticscholar.org/paper/535f27d8731ae70fb7cd2a3c131ec7a2f8762634; score 5, cited by 0
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - In this paper we express two new mock theta functions with one parameter as the Appell-Lerch sums using the Bailey mechanism. Meanwhile, we also obtain some Hecke-type double sums for some new $q$-series. In addition, we establish the relationships between the mock theta functions and the classical sixth and eighth order mock theta functions.Furthermore, we give the Hecke-type double sums for the …
+- **On the location of the complex conjugate zeros of the partial theta function** — V. Kostov (2025), arXiv:2501.15866; score 5, cited by 3
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We prove that for any \(q\in (0,1)\), all complex conjugate pairs of zeros of the partial theta function \(\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j\) with non-negative real part belong to the half-annulus \(\{{\rm Re}(x)\geq 0,~1<|x|<5\}\), where the outer radius cannot be replaced by a number smaller than \(e^{\pi /2}=4.810477382\ldots\), and that for \(q\in  (0,0.2^{1/4}=0.6687403050\ld…
+- **On Quantum Modularity for Geometric 3-Manifolds** — Pavel Putrov, Ayush Singh (2025), arXiv:2512.10768; score 5, cited by 1
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - The quantum modularity conjecture, first introduced by Don Zagier, is a general statement about a relation between $\mathfrak{sl}_2$ quantum invariants of links and 3-manifolds at roots of unity related by a modular transformation. In this note we formulate a strong version of the conjecture for Witten--Reshetikhin--Turaev invariants of closed geometric, not necessarily hyperbolic, 3-manifolds. Th…
+- **Inverted Habiro Series and its Residues** — Josef Svoboda (2025), arXiv:2509.22610; score 5, cited by 2
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - We study the Gukov--Manolescu (GM) series of knots and the inverted Habiro series (IHS) proposed by S. Park. We give a new formula for IHS in terms of coefficients of the GM series and truncated theta functions. We prove a multiplication formula for IHS, constructing a natural ring, in analogy with work of Habiro. We study the residues of IHS and apply them to Dehn surgery formulas. We also give a…
+- **Quantum q-series and mock theta functions** — Amanda Folsom, David Metacarpa (2024), https://www.semanticscholar.org/paper/98ec23186ff5ab399cb8779b51de0f342d9f2c0e; score 5, cited by 6
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Torus knots and quantum modular forms
+- **On the Bonahon--Wong--Yang invariants of pseudo-Anosov maps** — Stavros Garoufalidis, Tao Yu (2024), arXiv:2501.00250; score 5, cited by 1
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - We conjecture (and prove for once-punctured torus bundles) that the Bonahon--Wong--Yang invariants of pseudo-Anosov homeomorphisms of a punctured surface at roots of unity coincide with the 1-loop invariant of their mapping torus at roots of unity. This explains the topological invariance of the BWY invariants and how their volume conjecture, to all orders, and with exponentially small terms inclu…
+- **Perturbative invariants of cusped hyperbolic 3-manifolds** — Stavros Garoufalidis, Matthias Storzer, Campbell Wheeler (2023), arXiv:2305.14884; score 5, cited by 6
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - We prove that a formal power series associated to an ideally triangulated cusped hyperbolic 3-manifold (together with some further choices) is a topological invariant. This formal power series is conjectured to agree to all orders in perturbation theory with two important topological invariants of hyperbolic knots, namely the Kashaev invariant and the Andersen--Kashaev invariant (also known as the…
+- **THE MIXED MOCK MODULARITY OF A NEW GENERALIZATION OF THE GENERATING FUNCTION FOR STRONGLY UNIMODAL SEQUENCES RELATED TO THE ANDREWS–GORDON IDENTITIES** — Nikolay Borozenets (2022), https://www.semanticscholar.org/paper/9ef08c7fd0e59fca8c144278ae93e234af905995; score 5, cited by 0
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Torus knots and quantum modular forms
+- **A GENERAL FORMULA FOR INDEFINITE FALSE THETA FUNCTIONS** — Eric T. Mortenson (2022), https://www.semanticscholar.org/paper/50b02069e960c36961389800dc95be395a4dccf8; score 5, cited by 0
+  - via: cites: Torus knots and quantum modular forms
+- **A domain free of the zeros of the partial theta function** — V. Kostov (2022), arXiv:2210.16214; score 5, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We prove that for $q\in (0,1)$, the partial theta function $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ has no zeros in the closed domain $\{ \{ |x|\leq 3\} \cap \{${\rm Re}$x\leq 0\} \cap \{ |${\rm Im}$x|\leq 3/\sqrt{2}\} \} \subset \mathbb{C}$ and no real zeros $\geq -5$.
+- **Some identities of certain basic hypergeometric series and their applications to mock theta functions** — Zhi-Zheng Zhang, Hanfei Song (2022), https://www.semanticscholar.org/paper/e656612b64632d90447faa340a1696ed5b4a3f9c; score 5, cited by 2
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+- **No zeros of the partial theta function in the unit disk** — V. Kostov (2022), arXiv:2208.09400; score 5, cited by 6
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We prove that for $q\in  (-1,0)\cup (0,1)$, the partial theta function $\theta (q,x):=\sum  _{j=0}^{\infty}q^{j(j+1)/2}x^j$ has no zeros in the closed unit  disk.
+- **Asymptotics of Generalized Partial Theta Functions with a Dirichlet Character** — Su Hu, Min-Soo Kim (2021), https://www.semanticscholar.org/paper/0031fad14e1cd646ac725ab5fd7df862b727cfe6; score 5, cited by 1
+  - via: cites: Partial theta functions and mock modular forms as 
+- **PARTIAL THETA FUNCTIONS** — S. O. Warnaar (2021), https://www.semanticscholar.org/paper/0f02964ea1b1edadd2c92de0a308457483d04816; score 5, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Partial Theta Function and Separation in Modulus Property of its Zeros** — V. Kostov (2020), https://www.semanticscholar.org/paper/bd1e3d6e5aa1bddebd7b8524ce15e5fc656e3440; score 5, cited by 3
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Partial Theta Function and Separation in Modulus Property of its Zeros** — V. Kostov (2020), https://www.semanticscholar.org/paper/e3094b7ba179177efcf762a1c98bb7b548bfa8be; score 5, cited by 1
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Limit laws for rational continued fractions and value distribution of quantum modular forms** — S. Bettin, S. Drappeau (2019), arXiv:1903.00457; score 5, cited by 43
+  - via: cites: On some special families of $q$-hypergeometric Maa
+  - We study the limiting distributions of Birkhoff sums of a large class of cost functions (observables) evaluated along orbits, under the Gauss map, of rational numbers in (0, 1] ordered by denominators. We show convergence to a stable law in a general setting, by proving an estimate with power‐saving error term for the associated characteristic function. This extends results of Baladi and Vallée on…
+- **A short note on higher Mordell integrals** — Joshua Males (2019), arXiv:1906.05618; score 5, cited by 0
+  - via: cites: Torus knots and quantum modular forms
+  - In this short note we show that techniques of Bringmann, Kaszian, and Milas hold for computing the higher Mordell integrals associated to a general family of quantum modular forms of depth two and weight one.
+- **On the Complex Conjugate Zeros of the Partial Theta Function** — V. P. Rostov (2019), https://www.semanticscholar.org/paper/a179650bd86894eee5e90b2687eee6479dde8760; score 5, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+- **On the complex conjugate zeros of the partial theta function** — V. Kostov (2019), arXiv:1902.01726; score 5, cited by 8
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We prove that 1) for any $q\in (0,1)$, all complex conjugate pairs of zeros of the partial theta function $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ belong to the set $\{$~Re\,$x\in (-5792.7,0),$~$|$Im\,$x|<132~\}$ $\cup$ $\{ ~|x|<18~\}$ and 2) for any $q\in (-1,0)$, they belong to the rectangle $\{$~$|$Re\,$x|< 364.2,$~$|$Im\,$x|<132~\}$.
+- **On some double-sum false theta series** — Song-Heng Chan, Byungchan Kim (2018), https://www.semanticscholar.org/paper/938c18608dfcf224dd5a82d39cbbde503bd9c4ff; score 5, cited by 5
+  - via: cites: Partitions and indefinite quadratic forms
+  - Abstract We compute false theta series obtained from the double-sum g a , b , c ( x , y , q ) = ( ∑ r , s ≥ 0 + ∑ r , s 0 ) ( − 1 ) r + s x r y s q a ( r 2 ) + b r s + c ( s 2 ) . We investigate its number-theoretic and combinatorial implications using q-series and unimodal sequences.
+- **Quantum modular forms and plumbing graphs of 3-manifolds** — Kathrin Bringmann, Karl Mahlburg, A. Milas (2018), https://www.semanticscholar.org/paper/1a538bfd8b6b9fa8e8595f92a13828895cf8f219; score 5, cited by 26
+  - via: cites: Torus knots and quantum modular forms
+  - In this paper, we study quantum modular forms in connection to quantum invariants of plumbed 3-manifolds introduced recently by Gukov, Pei, Putrov, and Vafa. We explicitly compute these invariants for any $3$-leg star plumbing graphs whose associated matrix is unimodular and positive definite. For these graphs we confirm a quantum modularity conjecture of Gukov. We also analyze the invariants for …
+- **Quantum modular forms and plumbing graphs of 3-manifolds** — Kathrin Bringmann, Karl Mahlburg, A. Milas (2018), arXiv:1810.05612; score 5, cited by 4
+  - via: cites: Torus knots and quantum modular forms
+  - In this paper, we study quantum modular forms in connection to quantum invariants of plumbed 3-manifolds introduced recently by Gukov, Pei, Putrov, and Vafa. We explicitly compute these invariants for $3$-spider graphs. For these graphs we confirm a quantum modularity conjecture of Gukov. We also analyze general $n$-spider graphs, $n \geq 4$ and prove that they can be expressed in terms of quantum…
+- **Indefinite theta series and generalized error functions** — S. Alexandrov, Sibasish Banerjee, Jan Manschot, B. Pioline (2018), https://www.semanticscholar.org/paper/fe125cdaf8913c58d80a8abd4a3792d9f8a70243; score 5, cited by 2
+  - via: cites: Torus knots and quantum modular forms
+- **On the growth of Artin-Tits monoids and the partial theta function** — Ramón J. Flores, Juan González-Meneses (2018), arXiv:1808.03066; score 5, cited by 8
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We present a new procedure to determine the growth function of a homogeneous Garside monoid, with respect to the finite generating set formed by the atoms. In particular, we present a formula for the growth function of each Artin--Tits monoid of spherical type (hence of each braid monoid) with respect to the standard generators, as the inverse of the determinant of a very simple matrix.  Using thi…
+- **On the zero set of the partial theta function.** — V. Kostov (2018), arXiv:1807.01564; score 5, cited by 9
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We consider the partial theta function $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$, where $q\in (-1,0)\cup (0,1)$ and either $x\in \mathbb{R}$ or $x\in \mathbb{C}$. We prove that for $x\in \mathbb{R}$, in each of the two cases $q\in (-1,0)$ and $q\in (0,1)$, its zero set consists of countably-many smooth curves in the $(q,x)$-plane each of which (with the exception of one curve for $q\in (…
+- **A Separation in Modulus Property of the Zeros of a Partial Theta Function** — V. Kostov (2018), https://www.semanticscholar.org/paper/bf01de5333d0414ef88e6d82e5d23c062d45eae5; score 5, cited by 1
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Quantum modular forms and Hecke operators** — Seewoo Lee (2017), arXiv:1706.05824; score 5, cited by 11
+  - via: cites: q-Identities for Maass waveforms
+  - It is known that there are one-to-one correspondences among the space of cusp forms, the space of homogeneous period polynomials and the space of Dedekind symbols with polynomial reciprocity laws. We add one more space, the space of quantum modular forms with polynomial period functions, to extend results from Fukuhara. Also, we consider Hecke operators on the space of quantum modular forms and co…
+- **“Strange” combinatorial quantum modular forms** — Amanda Folsom, Caleb Ki, Yen Nhi Truong Vu, Bo-Wen Yang (2017), https://www.semanticscholar.org/paper/1989fddcb6c6687fa136ecd4602af0448f31951c; score 5, cited by 26
+  - via: cites: q-Identities for Maass waveforms
+- **Remarks on a Bailey Pair with One Free Parameter** — A. Patkowski (2017), https://www.semanticscholar.org/paper/3ab3679046083e869d19611516c09f9a89685130; score 5, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+- **On multiple zeros of a partial theta function** — V. Kostov (2016), https://www.semanticscholar.org/paper/185f330c105235fafa742c67b23ecbf4fe7f6e73; score 5, cited by 1
+  - via: cites: Partial theta functions and mock modular forms as 
+- **F_ζ-geometry, Tate motives, and the Habiro ring** — C. Lo, M. Marcolli (2015), https://www.semanticscholar.org/paper/60a06869dd1e5c3f2f806ef32ba98d2237bebb67; score 5, cited by 3
+  - via: cites: Partitions and indefinite quadratic forms
+- **Inverse theta functions as quantum modular forms** — Kathrin Bringmann, T. Creutzig, Larry Rolen (2014), https://www.semanticscholar.org/paper/0dbd19267b9bea2bd106eb8445e64777edd48f61; score 5, cited by 1
+  - via: cites: Renormalization and quantum modular forms, part II
+- **Remarks on a Bailey Pair with One Free Parameter** — A. Patkowski (2014), arXiv:1401.0842; score 5, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+  - We offer a more general Bailey pair than the pair obtained in [G. E. Andrews, Adv. Combin., Waterloo Workshop in Comput. Algebra (May 26–29, 2011), Springer (2013), pp. 57–76] and [A. E. Patkowski, Discrete Math., 310, 961–965 (2010)] by two different methods.
+- **On the spectrum of a partial theta function** — V. Kostov (2014), arXiv:1504.00885; score 5, cited by 27
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The bivariate series defines a partial theta function. For fixed q, θ(q, ·) is an entire function. We show that for ∣q∣ ≤ 0.108 the function θ(q, ·) has no multiple zeros.
+- **Asymptotics of the spectrum of partial theta function** — V. Kostov (2014), https://www.semanticscholar.org/paper/a071a28846cf1aa41ab252ce425f33e09bc40642; score 5, cited by 28
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Variants of classical q-hypergeometric identities and partition implications** — K. Alladi (2013), https://www.semanticscholar.org/paper/0a3b9d1bee1819c705d7adc38deedd5e2f610269; score 5, cited by 5
+  - via: cites: Partitions and indefinite quadratic forms
+- **On the zeros of a partial theta function** — V. Kostov (2013), https://www.semanticscholar.org/paper/bc145eb2c82ab694e0b6032ea66f32004609a42b; score 5, cited by 49
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Asymptotics of the spectrum of partial theta function** — V. Kostov (2013), https://www.semanticscholar.org/paper/02d46e139fb37d078b91037e8bd3bc9ae2276c4b; score 5, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Unimodal sequences and quantum and mock modular forms** — Jennifer Bryson, Ken Ono, Sarah Pitman, Robert C. Rhoades (2012), https://www.semanticscholar.org/paper/9114c4f5d7fc572c8863494bc98c37b689e8b511; score 5, cited by 84
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Variants of classical q-hypergeometric identities and partition implications** — K. Alladi (2012), https://www.semanticscholar.org/paper/7bc86e62347741fed03ae2cae66c8e5e2bf72434; score 5, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+- **HARDY-PETROVITCH-HUTCHINSON'S PROBLEM AND PARTIAL THETA FUNCTION** — V. Kostov, B. Shapiro (2011), arXiv:1106.6262; score 5, cited by 77
+  - via: cites: Partial theta functions and mock modular forms as 
+  - In 1907, M. Petrovitch initiated the study of a class of entire functions all whose finite sections (i.e., truncations) are real-rooted polynomials. He was motivated by previous studies of E. Laguerre on uniform limits of sequences of real-rooted polynomials and by an interesting result of G. H. Hardy. An explicit description of this class in terms of the coefficients of a series is impossible sin…
+- **A new general conjugate Bailey pair** — Michael J. Rowell (2008), https://www.semanticscholar.org/paper/ab9ffeb0adb8ccfd58b1002537185bc1bf7236b5; score 5, cited by 15
+  - via: cites: Partitions and indefinite quadratic forms
+- **The Bailey transform and conjugate Bailey pairs** — Michael J. Rowell (2007), https://www.semanticscholar.org/paper/e8d8f3a54fee013ea9df9426fb3c65834008d8d9; score 5, cited by 1
+  - via: cites: Partitions and indefinite quadratic forms
+- **The f(q) mock theta function conjecture and partition ranks** — Kathrin Bringmann, Ken Ono (2006), https://www.semanticscholar.org/paper/24acc86c42d03c1384f1c781df74cc038afd4555; score 5, cited by 80
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **MOCK THETA FUNCTION CONJECTURE AND PARTITION RANKS** — Kathrin Bringmann, Ken Ono (2005), https://www.semanticscholar.org/paper/bd482f3acb4241373862660c710cf60a5a74c9dc; score 5, cited by 1
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **THE f(q) MOCK THETA FUNCTION CONJECTURE AND PARTITION RANKS** — Ken Ono (2005), https://www.semanticscholar.org/paper/8562c0df90579e686fee20b86c4ef39b0c90cc98; score 5, cited by 194
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Conjugate Bailey pairs. From configuration sums and fractional-level string functions to Bailey's lemma** — A. Schilling, S. O. Warnaar (2002), https://www.semanticscholar.org/paper/39dbdf45be0fcf9d7900f023f12717a746771342; score 5, cited by 31
+  - via: cites: Partitions and indefinite quadratic forms
+- **Conjugate Bailey pairs** — A. Schilling, S. O. Warnaar (1999), arXiv:math/9906092; score 5, cited by 22
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper it is shown that the one-dimensional configuration sums of the  solvable lattice models of Andrews, Baxter and Forrester and the string functions  associated with admissible representations of the affine Lie algebra A$_1^{(1)}$ as  introduced by Kac and Wakimoto can be exploited to yield a very general class of conjugate  Bailey pairs. Using the recently established fermionic or cons…
+- **Kloosterman Sums for Powers of the Eta Multiplier through the Weil Representation** — Clayton Williams (2026), arXiv:2611.38576; score 4, cited by 1
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - In this paper we give a family of explicit finite quadratic modules $ \mathfrak{D}_r $, $ (r,6)=1 $, such that powers of Dedekind's eta multiplier $ \nu_\eta^r $ can be written as a linear combination of the matrix coefficient functions for the Weil representation attached to $ \mathfrak{D}_r $. By adapting the constructions of Andersen, Anderson, and Woodall, we define Weil-theoretic Kloosterman …
+- **Higher moments of twisted Kloosterman sums and the arithmetic of algebraic varieties** — M. Dutta, N. Saikia (2026), arXiv:2611.16713; score 4, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - For an odd prime $p,$ consider the affine varieties $X_k: \sum\limits_{i=1}^{k}(x_i+x_i^{-1})=0$ over the finite field $\F_p.$ In this paper, a key feature of our work is arithmetic interpretation between the higher power moments of Kloosterman sums, modular forms and arithmetic geometry of the varieties $X_5$ and $X_6$ through their rational point counts. Our main results provide two distinct exp…
+- **Deformation and Symmetry in Two Hypergeometric Supercongruences** — Dian-Bin Bao (2026), arXiv:2610.15176; score 4, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove two supercongruence conjectures of Li--Long--Tu concerning truncated very-well-poised ${}_7F_6(1)$ series and Fourier coefficients of modular forms. The proofs are based on a common deformation method. By deforming the original truncated hypergeometric series to suitable terminating series, we are able to apply classical hypergeometric transformations together with Mishev's $W(D_5)$ symme…
+- **The WZ pair and finite congruences** — Xiang Chen, Jun-Yan Liu, Heng-Fei Lu (2026), arXiv:2610.16844; score 4, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - We construct a meromorphic Wilf--Zeilberger pair for the hypergeometric series for \(3\ln 2\), completing the WZ proof left open by Guillera and Rogers. The same pair yields a one-parameter identity and, after a half-integer shift and differentiation, an inverse-binomial series for \(\zeta(3)\). We also study the finite truncations of the logarithmic series. For every prime \(p\ge 5\), we prove th…
+- **An Algebraic Proof of the Non-Modularity of Solutions to the Canonical Modular Differential Equation** — Yuichi Sakai, Hiroyuki Tsutsumi (2026), arXiv:2610.05668; score 4, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - In this paper, we provide an algebraic proof of the condition for the existence of modular form solutions to the Kaneko-Zagier differential equation of weight $k$. Unlike previous representation-theoretic approaches relying on $SL_2(\mathbb{Z})$, our method employs the connection matrices of the principal congruence subgroup $\Gamma(N)$. By deriving a condition for simultaneous triangularizability…
+- **Quasimodularity of $q$-series associated to root lattices** — A. Milas, Jan-Willem M. van Ittersum (2026), arXiv:2610.40034; score 4, cited by 1
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - Motivated by conjectures arising in part from the study of class-$\mathcal{S}$ vertex algebras associated with four-dimensional supersymmetric field theories, we study multiple $q$-zeta functions attached to finite-dimensional simple Lie algebras. We prove their conjectured quasimodularity for all classical Lie algebras of types $A$, $B$, $C$, and $D$, as well as a more general Weyl-symmetrized ve…
+- **A number field extension of Ramanujan's identity and its integral representation via the generalized Riemann $\Xi$-function** — Diksha Rani Bansal (2026), arXiv:2610.21800; score 4, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - On pages 219--220 of Ramanujan's Lost Notebook appears an intriguing modular transformation whose integral representation is expressed in terms of the Riemann $\Xi$-function. In this paper, we establish a number field analogue of this identity. We also obtain an integral representation for the transformation formula associated with the functional equation of the higher power of the Dedekind zeta f…
+- **The $e$-expansion of integral form Macdonald polynomials** — J. Haglund, J. Kim, Jaeseong Oh, Meesue Yoo (2026), arXiv:2610.34772; score 4, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - In this paper, we investigate the expansion of the integral form Macdonald polynomials $J_\mu (x;q,t)$ in the elementary symmetric function basis. Motivated by the connection between chromatic symmetric functions and LLT polynomials, we conjecture the $e$-positivity of a normalization of $J_\mu (x;q,t)$. We verify the conjecture when $\mu$ is either a hook or a two-column partition. In the hook ca…
+- **From Inverse Vandermonde Matrices to the Shift Structure of the Dirichlet Eta and Beta Functions** — Serge Iovleff (2026), arXiv:2610.26408; score 4, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - We investigate the asymptotic behavior of the inverse of Vandermonde matrices with nodes drawn from the quadratic sequences $u\_n = n^2$ and $u\_n = (n -1/2 )^2$. We derive new limiting formulas for the entries of the inverses, expressed through the even and odd central factorial numbers. These formulas are then used to study the asymptotic behavior of a ratio of determinants involving a modified …
+- **Schwinger-Dyson recursion, Gr\"obner elimination and graph combinatorics** — O. Evnin (2026), arXiv:2611.34114; score 4, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - Schwinger-Dyson equations are a central topic in quantum field theory (QFT). Derived using integration by parts, they capture relations between correlators of different orders, forming an open, infinite-dimensional system. In zero-dimensional QFTs with polynomial actions, which is just a physical interpretation for multivariate Gaussian integrals with polynomial insertions, all higher-order correl…
+- **Finite Cotangent Power Sums Weighted by Additive Characters With Application to Mean Values of Additive-and-Multiplicatively Twisted $L$-Functions** — A. Bayad, S. Rihane (2026), arXiv:2611.01801; score 4, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - We derive explicit formulas for finite sums of powers of cotangents, both at rational and arbitrary arguments, together with their alternating counterparts, weighted by additive characters. Our method relies on Apostol--Bernoulli polynomials and on the partial fraction expansion of trigonometric functions. As applications, we solve the problem posed by Berndt, Kim and Zaharescu \cite{BKZ:2023} on …
+- **Theta Relations** — Rong Chen, Hai-Gang Zhou, Xiao-Jie Zhu (2026), arXiv:2610.27959; score 4, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - Motivated by the classical quartic and cubic theta identities, we establish a product formula for Siegel--Jacobi theta series associated with rationally isometric positive-definite quadratic spaces. Our main theorem expresses a product of theta series of arbitrary Siegel degree as a finite double character sum over quotients of commensurable lattices. For the root lattice $A_2$, it yields a finite…
+- **Folding to the Bessel-Clifford system, and Equivariant Topological Recursion** — Mohamad Alameddine, Alexander Hock (2026), arXiv:2610.23320; score 4, cited by 1
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the interplay between symmetry reductions of meromorphic connections, folding, and topological recursion. As a motivating example, we realize the Bessel-Clifford system as a folding of a symmetry-invariant subspace of the $0-$member of the Painlev\'e IV hierarchy. We introduce equivariant topological recursion for spectral curves with a Klein four-group $\mathbb Z_2\times\mathbb Z_2$ symm…
+- **Two q-Deformations of Narayana Polynomials: Rogers Moments, Hankel Positivity, and q-Narayana Kernels** — Jiang Zeng (2026), arXiv:2610.28691; score 4, cited by 2
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - We study two $q$-deformations of the continuous interpolation between type $B$ and shifted type $A$ Narayana polynomials, both based on the continuous $q$-ultraspherical (Rogers) functional. For the affine-moment deformation, we establish coefficientwise Hankel total positivity via a continuant criterion and determine Hankel determinants and extremal coefficients of minors. The Askey--Wilson basis…
+- **The enhanced polylogarithm conjecture in weight two for imaginary quadratic fields** — Nobuo Sato (2026), arXiv:2611.06002; score 4, cited by 1
+  - via: rec: BLR Maass forms and q -> 1/q; rec: fifth order mock theta, state integrals, quantum modularity
+  - Zagier's polylogarithm conjecture predicts that special values of Dedekind zeta functions can be expressed in terms of polylogarithms at algebraic arguments. For imaginary quadratic fields, Zagier and Gangl refined it by lifting both sides to complex values modulo rational multiples of a power of $2\pi i$. In previous work, the author extended their enhanced zeta values from ideal classes to ray c…
+- **Analytic quantum invariants** — R. Kashaev, V. Mangazeev, M. Mariño (2026), arXiv:2610.24247; score 4, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Using a deformed Borel-Laplace resummation, we propose a framework for repackaging quantum invariants as analytic invariants. We illustrate our approach through a detailed analysis of the coloured Jones polynomials of several simple knots, deriving explicit expressions for the resulting analytic invariants in terms of $(q,X)$-series. These invariants are closely related to, but generally distinct …
+- **Resurgence without the Borel Plane: Mellin-Barnes Summation and Analytic Stokes Reconstruction** — R. Ricci (2026), arXiv:2611.17352; score 4, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We develop a route to resurgence without the Borel plane: sums of divergent perturbative series and their encoded nonperturbative monodromy are constructed directly in complex perturbative order. In the Analytic Umbral Framework (AUF), an analytic coefficient clock produces the sum through a Mellin-Barnes integral and its monodromy through a bare inverse Mellin transform. Neither a Borel transform…
+- **Resurgence and Modularity in the First Painlev\'e Equation** — Kohei Iwaki, Noam Tamarin (2026), arXiv:2610.38584; score 4, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For the first Painlev\'e equation, we relate three nonlinear Stokes maps associated with a full turn around infinity to modular transformations of the two-parameter tau function through the identity $\boldsymbol S_\pi\circ\boldsymbol S_0\circ \boldsymbol S_{-\pi}=\mathsf S\circ\mathsf T$. Here the subscripts label Borel directions, while $\mathsf S$ and $\mathsf T$ denote the modular generators. W…
+- **Exceptional Sign Pairs in Oscillatory Asymptotics and Conjectures of Andrews** — Jayashree Kalita (2026), arXiv:2607.20858; score 4, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper, we prove an \emph{exceptional sign pair phenomenon} for a general family of integer sequences with exponentially growing oscillatory asymptotics. This resolves, in particular, conjectural sign patterns proposed by Andrews in a 1986 paper for three $q$-series from Ramanujan's Lost Notebook, namely $v_2(q), v_3(q),$ and $v_4(q)$. Recent work of Kundu, Storzer, Wang, and the author est…
+- **k-Almost consecutive partitions and quantum Jacobi forms** — Amanda Folsom, John Joire, Torin Steciuk, Alexandre van Lidth (2026), https://www.semanticscholar.org/paper/e6b61a0e385730e7eace82c30c7e5ff75374f978; score 4, cited by 0
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: q-Identities for Maass waveforms
+- **Dynkin diagrams, generalized Nahm sums and 2d CFTs** — Kai-Wen Sun, Hao-Wu Wang (2026), arXiv:2604.00847; score 4, cited by 3
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - A folklore conjecture states that the Nahm sum associated with a pair of Dynkin diagrams of type $ADET$ is a modular function. In this paper, we extend this conjecture to Dynkin diagrams of type $ABCDEFGT$ in the context of generalized Nahm sums. The modular Nahm sums are closely related to the characters of 2d rational conformal field theories. In this work, we identify many specific generalized …
+- **Dimensional (In)dependence of Lorentzian Quantum Cosmology** — Masazumi Honda, Hiroki Matsui, Kota Numajiri, Kazumasa Okabayashi (2026), arXiv:2609.33452; score 4, cited by 3
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We study transition amplitudes of the quantum universe in $D$-dimensional spacetime within the de Sitter minisuperspace approximation in Einstein gravity. Using the Lorentzian path integral combined with Picard-Lefschetz theory, we identify the saddle points that contribute to the integral and derive a well-defined transition amplitude under Dirichlet boundary conditions. We further show numerical…
+- **Modularity of resurgent topological string** — Geng Guo, Jia-Shen Chen, Jie Gu (2026), arXiv:2607.00880; score 4, cited by 1
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - Topological string free energy has a rich collection of non-perturbative contributions which are labeled by D-brane charge vectors, and the associated Stokes constants are conjectured to coincide with BPS or DT invariants, i.e. D-brane multiplicities. In this paper, we provide additional evidence to this conjecture by studying modular properties of non-perturbative contributions. We argue using re…
+- **Resurgence in Lorentzian quantum cosmology: No-boundary saddles and resummation of quantum gravity corrections around tunneling saddle points** — Masazumi Honda, Hiroki Matsui, Kazumasa Okabayashi, Takahiro Terada (2024), arXiv:2402.09981; score 4, cited by 18
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We revisit the path-integral approach to the wave function of the Universe by utilizing Lefschetz thimble analyses and resurgence theory. The traditional Euclidean path-integral of gravity has the notorious ambiguity of the direction of Wick rotation. In contrast, the Lorentzian method can be formulated concretely with the Picard-Lefschetz theory. Yet, a challenge remains: the physical parameter s…
+- **Generalizations of Mock Theta Functions and Appell–Lerch Sums** — Su-Ping Cui, Nancy S. S. Gu, Da-Zhao Tang (2023), https://www.semanticscholar.org/paper/bd87538fdb8749eb7d05aa3db964913518e209a0; score 4, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+- **The Descendants of the 3d-Index** — Zhi-Hao Duan, Stavros Garoufalidis, Jie Gu (2022), arXiv:2301.00098; score 4, cited by 1
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - In the study of 3d-3d correspondence occurs a natural $q$-Weyl algebra associated to an ideal triangulation of a 3-manifold with torus boundary components, and a module of it. We study the action of this module on the (rotated) 3d-index of Dimofte-Gaiotto-Gukov and we conjecture some structural properties: bilinear factorization in terms of holomorphic blocks, pair of linear $q$-difference equatio…
+- **Periods, the meromorphic 3D-index and the Turaev-Viro invariant** — Stavros Garoufalidis, Campbell Wheeler (2022), arXiv:2209.02843; score 4, cited by 8
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - The 3D-index of Dimofte-Gaiotto-Gukov is an interesting collection of $q$-series with integer coefficients parametrised by a pair of integers and associated to a 3-manifold with torus boundary. In this note, we explain the structure of the asymptotic expansions of the 3D-index when $q=e^{2\pi i\tau}$ and $\tau$ tends to zero (to all orders and with exponentially small terms included), and discover…
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2021), https://www.semanticscholar.org/paper/c7bdcc2cdea2e583044e88276b89b4b5e9f8a85b; score 4, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Hecke-type triple sums associated with mock theta functions** — Hanfei Song, Chun Wang (2021), https://www.semanticscholar.org/paper/75aada067118c0157e2e46e6a63355460c69cd23; score 4, cited by 2
+  - via: cites: Partitions and indefinite quadratic forms
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2020), https://www.semanticscholar.org/paper/56e7e750c2f3059de9279824790e2a63dfa17309; score 4, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2019), https://www.semanticscholar.org/paper/c6f0ecb97aff575cc701ebbd27e21bfb894afd12; score 4, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2017), https://www.semanticscholar.org/paper/7b9ea6746ce18f88f39130aa06c40b368b90169e; score 4, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **A double-sum Kronecker-type identity** — Eric T. Mortenson (2016), arXiv:1601.01913; score 4, cited by 16
+  - via: cites: Torus knots and quantum modular forms
+  - We prove a double-sum analog of an identity known to Kronecker and then express it in terms of functions studied by Appell and Kronecker's student Lerch, in so doing we show that the double-sum analog is of mixed mock modular form. We also give related symmetric generalizations.
+- **Asymptotics for the number of row-Fishburn matrices** — Kathrin Bringmann, Ying-Kun Li, Robert C. Rhoades (2014), https://www.semanticscholar.org/paper/93d1632c9578b6fb0c5e16af4407e38796be8575; score 4, cited by 12
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Threefield identities and simultaneous representations of primes by binary quadratic forms** — Eric T. Mortenson (2012), arXiv:1208.1412; score 4, cited by 2
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Abstract Kaplansky [2003] proved a theorem on the simultaneous representation of a prime p by two different principal binary quadratic forms. Later, Brink found five more like theorems and claimed that there were no others. By putting Kaplansky-like theorems into the context of threefield identities after Andrews, Dyson, and Hickerson, we find that there are at least two similar results not on Bri…
+- **q-Orthogonal polynomials, Rogers-Ramanujan identities, and mock theta functions** — G. Andrews (2012), https://www.semanticscholar.org/paper/564f9120bfaa147816d70080d8d6e90edc8b8859; score 4, cited by 62
+  - via: cites: Partitions and indefinite quadratic forms
+- **q-Orthogonal polynomials, Rogers-Ramanujan identities, and mock theta functions** — G. Andrews (2012), https://www.semanticscholar.org/paper/862ad90320fc73eb520ebba3d6836a3b2f9a50da; score 4, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+- **Number theoretic properties of generating functions related to Dyson's rank for partitions into distinct parts** — Maria Monks (2009), https://www.semanticscholar.org/paper/67f8225cfe1cee5bcb0552d9d7a1671f5b2d2a9c; score 4, cited by 6
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **MODULAR FORMS ARISING FROM Q(n) AND DYSON’S RANK** — Ken Ono (2009), https://www.semanticscholar.org/paper/abb5ba08fafbd28a947db251e4ae5c0e5c791137; score 4, cited by 2
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **DYSON’S RANK FOR** — Maria Monks (2009), https://www.semanticscholar.org/paper/6d57521d50f08cdfc2bf872a91677f341411443e; score 4, cited by 24
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Partitions weighted by the parity of the crank** — D. Choi, Soon-Yi Kang, Jeremy Lovejoy (2007), arXiv:math/0703266; score 4, cited by 32
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - The 'crank' is a partition statistic which originally arose to give combinatorial interpretations for Ramanujan's famous partition congruences. In this paper, we establish an asymptotic formula and a family of Ramanujan type congruences satisfied by the number of partitions of n with even crank M"e(n) minus the number of partitions of n with odd crank M"o(n). We also discuss the combinatorial impl…
+- **Ramanujan's Lost Notebook: Part I** — G. Andrews, B. Berndt (2005), https://www.semanticscholar.org/paper/66e7a4a9d8a2f5876020acc0d3b5593a0dcf0659; score 4, cited by 810
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Overpartitions and real quadratic fields** — Jeremy Lovejoy (2004), https://www.semanticscholar.org/paper/d48b036480a9cd5821940707036271fcf0123f62; score 4, cited by 61
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Lacunary partition functions** — Jeremy Lovejoy (2002), https://www.semanticscholar.org/paper/34f94afaf5af4db00846078aaf2181dcb7647bd1; score 4, cited by 35
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Ramanujan and hypergeometric and basic hypergeometric series** — R. Askey (1990), https://www.semanticscholar.org/paper/729ca6e692e0c740436d498bc134b4b8f107f0a7; score 4, cited by 48
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Multiplicative properties of η-products** — B. Gordon, Dale Sinor (1989), https://www.semanticscholar.org/paper/27e29fd24a989475c65c1e61fd14d7b6d8d768e0; score 4, cited by 72
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **The bivariate generating function for cylindric partitions of rank three** — Shane Chern, T. Nguyen, Chanh Tran, T. Wakhare (2026), arXiv:2610.40079; score 3, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Using a rational analogue of an $\mathrm{A}_2^{(1)}$ Rogers--Ramanujan type identity discovered by Warnaar, we establish sum-like expressions for a bivariate generating function for cylindric partitions of rank three. These expressions provide the finishing touch towards conjectures of Warnaar and Kanade--Russell.
+- **Three combinatorial identities of the Rogers-Ramanujan type** — S. Capparelli, A. Meurman, M. Primc (2026), arXiv:2611.32425; score 3, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - The purpose of the present paper is to establish three combinatorial Rogers--Ramanujan type identities. Although their motivation comes from the representation theory of affine Lie algebra of type $A_2^{(2)}$, our proofs are entirely combinatorial and analytic. They follow the automata-theoretic approach introduced by Takigiku and Tsuchioka in their proof of Nandi's conjecture and adapt it to the …
+- **On transformations of Kamp\'e de F\'eriet functions with integral parameter differences** — K. Bakhtin (2026), arXiv:2610.34066; score 3, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We obtain analogues of the first Miller--Paris transformation for three classes of Kamp\'e de F\'eriet functions with unit parameter differences associated with the Appell function $F_1$. We also derive representations of the Appell function $F_1$ in terms of Kamp\'e de F\'eriet functions and reduction formulas expressing certain Kamp\'e de F\'eriet functions with integral parameter differences in…
+- **The Apostol Appell-Fibonacci matrix polynomials** — Efruz Özlem Mersin, Mustafa Bahşi (2026), https://www.semanticscholar.org/paper/aabfbd2d71943df447d6c55409f4d29576f7682f; score 3, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In our previous work, we introduced the Apostol-type Bernoulli, Euler, and Genocchi-Fibonacci matrix polynomials and studied their basic properties. In this paper, we show that these polynomials are special cases of a more general class: the Apostol-type Appell-Fibonacci matrix polynomials. We investigate some new properties of this general class, which naturally extend our earlier results. Moreov…
+- **$\mathcal{N}=2^*$ Partition Function on $\mathbb{S}^4$ and Gauss-deformed Zeta functions** — Timothé Alezraa, S. Hohenegger, T. Kimura (2026), arXiv:2611.37723; score 3, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Using localisation techniques, the partition function of $\mathcal{N}=2^*$ Super-Yang-Mills theory on $\mathbb{S}^4$ with gauge group $U(2)$, can be computed explicitly in integral form. At any fixed order in the mass expansion, its contributions take the form of asymptotic series in the gauge coupling, with vanishing radius of convergence. Resurgence techniques can be further used to provide phys…
+- **Higher-rank local mixing for cusped positive representations** — Dongryul M. Kim, Hee Oh, Wen-Yu Pan (2026), arXiv:2610.12254; score 3, cited by 2
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $\Gamma<\operatorname{PSL}_2(\mathbb R)$ be a torsion-free, non-elementary, finitely generated Fuchsian group with parabolic elements, and let $\rho:\Gamma\to G$ be a type-preserving, Zariski dense, positive representation into a connected split semisimple real algebraic group. We prove quantitative local mixing for Bowen--Margulis--Sullivan measures on $\rho(\Gamma)\backslash G/M$, where $M$ …
+- **On the multivariate hypergeometric function $F_K^{(L)}$, I** — Min-Jie Luo, Shu-Ying Shen (2026), arXiv:2611.09965; score 3, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - In recent years, a new multivariate hypergeometric series, known as the comb function, has attracted attention in physics, particularly in the study of conformal blocks in conformal field theory. This function can be regarded as a further generalization of Appell's function $F_2$ and Saran's function $F_K$. However, except for a few known formulas, little is known about its properties. In this pap…
+- **Hypergeometric Abelian Surfaces and Triangle-Group Levels** — Devendra Tiwari (2026), arXiv:2611.30864; score 3, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study three families of hypergeometric abelian surfaces with real multiplication by $K=\Q(\sqrt5)$. We determine their integral homology lattices and monodromy, including the choice of lattice at the ramified prime above $5$ in the plus family. One family is isomorphic to an explicit quadratic twist of a genus-two Frey Jacobian, with the two real-multiplication embeddings exchanged. The specifi…
+- **Vanishing near the virtual cohomological dimension of $\mathrm{SL}_n(\mathbb Z)$** — Tai-Wang Deng (2026), arXiv:2610.39960; score 3, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove the Church--Farb--Putman conjecture that \[ H^{N_n-i}(\mathrm{SL}_n(\mathbb Z);\mathbb Q)=0, \qquad N_n=\binom n2,\quad n\ge2,\quad 0\le i<n-1. \] The proof relies on Franke's filtration of the weighted automorphic cochain complex, developed in his proof of Borel's conjecture. We treat trivial and nontrivial cuspidal support separately. For nontrivial support, we combine a degree calculat…
+- **Cohomological modularity of Noether--Lefschetz cycles on $\mathcal{A}_g(N)$** — Han-Yu Yao (2026), arXiv:2611.37619; score 3, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove that for every $g \geq 2$, the generating series of $d$-elliptic Noether--Lefschetz cycles on $\mathcal{A}_g(N)$ is a modular form of weight $2g$ valued in cohomology. For any class $[C] \in H_{2g-2}(\mathcal{A}_g(N),\mathbb{Q})$, we use the Borel--Serre boundary to construct a capped homology class $[\widehat C]$ in an orthogonal arithmetic quotient whose pairing with the Kudla--Millson …
+- **Several new families of two-parameter mock theta functions** — Hanfei Song, Chun Wang (2026), https://www.semanticscholar.org/paper/a12685b764514f1507c3af38e004f4ffa533754c; score 3, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Two roles of Alexander in two Kashaev phases** — D. Galakhov, A. Morozov (2026), arXiv:2605.31588; score 3, cited by 0
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - The crucial feature of resurgence theory is the ambiguity of non-perturbative behavior, reflected either in the different choices of integration contours or in the existence of several solutions to Ward identities. This is well illustrated by considering exactly solvable models, of which the prominent example is Chern-Simons theory. Its important chapter, which should have a direct generalization …
+- **Restricted divisor functions and half Appell sums in higher-level** — Meng-Juan Tian, Nian-Hong Zhou (2025), arXiv:2509.06032; score 3, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+  - We examine the value distributions of coefficients in certain q-series related to half Appell sums in higher-level and the first moment of the Garvan’s k-rank of partitions. We prove that these coefficients equal certain restricted divisor functions and can take any nonnegative integer value infinitely many times. As applications, we confirm a conjecture of Xiong on the coefficients of a half Lerc…
+- **Lambert series and double Lambert series** — T. Amdeberhan, G. Andrews, Cristina M. Ballantine (2025), arXiv:2506.18712; score 3, cited by 8
+  - via: cites: Partitions and indefinite quadratic forms
+  - We consider relationships between classical Lambert series, multiple Lambert series and classical $q$-series of the Rogers-Ramanujan type. We conclude with a contemplation on the Andrews-Dixit-Schultz-Yee conjecture.
+- **Bilateral Two-Parameter Mock Theta Functions and Related Applications** — Chun Wang (2025), arXiv:2510.15185; score 3, cited by 0
+  - via: cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+  - In this paper, we investigate new relationships for bilateral series related to two-parameter mock theta functions, which lead to many identities concerning the bilateral mock theta functions. In addition, interesting relations between the classical mock theta functions and the bilateral series are also concluded.
+- **On the Asymptotic Behavior for Partitions Separated by Parity** — Kathrin Bringmann, William Craig, Caner Nazaroglu (2024), arXiv:2403.00635; score 3, cited by 11
+  - via: cites: MOCK MAASS THETA FUNCTIONS
+  - The study of partitions with parts separated by parity was initiated by Andrews in connection with Ramanujan’s mock theta functions, and his variations on this theme have produced generating functions with a large variety of different modular properties. In this paper, we use Ingham’s Tauberian theorem to compute the asymptotic main term for each of the eight functions studied by Andrews.
+- **100 Years of mock theta functions** — G. Andrews (2024), https://www.semanticscholar.org/paper/11e31c7be12ac45d3ca9da3f3b620d728e383a0c; score 3, cited by 0
+  - via: cites: q-Identities for Maass waveforms
+- **On a Transformation of Triple $q$-Series and Rogers-Hecke Type Series** — Zhi-Guo Liu (2024), arXiv:2401.14099; score 3, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+  - Using the method of the $q$-exponential differential operator, we give an extension of the Sears $_4\phi_3$ transformation formula. Based on this extended formula and a $q$-series expansion formula for an analytic function around the origin, we present a transformation formula for triple $q$-series, which includes several interesting special cases, especially a double $q$-series summation formula.…
+- **Strongly unimodal sequences and Hecke-type identities** — Su-Ping Cui, Hai-Xing Du, Nancy S. S. Gu (2024), https://www.semanticscholar.org/paper/5bb3bc8ab2f3ea203f2aa1896df3d55edd2a4f8a; score 3, cited by 2
+  - via: cites: Torus knots and quantum modular forms
+- **Les Houches lectures on non-perturbative topological strings** — Marco Marino (2024), arXiv:2411.16211; score 3, cited by 7
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - In these lecture notes for the Les Houches School on Quantum Geometry I give an introductory overview of non-perturbative aspects of topological string theory. After a short summary of the perturbative aspects, I first consider the non-perturbative sectors of the theory as unveiled by the theory of resurgence. I give a self-contained derivation of recent results on non-perturbative amplitudes, and…
+- **Resurgence and Mould Calculus** — D. Sauzin (2023), arXiv:2310.15029; score 3, cited by 1
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - Resurgence Theory and Mould Calculus were invented by J. Ecalle around 1980 in the context of analytic dynamical systems and are increasingly more used in the mathematical physics community, especially since the 2010s. We review the mathematical formalism and touch on the applications. This is an invited contribution to the 2nd edition of the Encyclopedia of Mathematical Physics.
+- **Black holes and modular forms in string theory** — Sameer Murthy (2023), arXiv:2305.11732; score 3, cited by 4
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - The study of black holes in string theory has led to the discovery of deep and surprising connections between black holes and modular forms -- which are two classical, a priori unrelated, subjects. This article explains the main physical and mathematical ideas behind these connections. It is known from the pioneering work of J.Bekenstein and S.Hawking in the 1970s that black holes have thermodynam…
+- **Non-Perturbative Real Topological Strings** — Marcos Mariño, Maximilian Schwick (2023), arXiv:2309.12046; score 3, cited by 8
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We study the resurgent structure of Walcher's real topological string on general Calabi-Yau manifolds. We find trans-series solutions to the corresponding holomorphic anomaly equations, at all orders in the string coupling constant, by extending the operator formalism of the closed topological string, and we obtain explicit formulae for multi-instanton amplitudes. We find that the integer invarian…
+- **Exact multi-instantons in topological string theory** — Jie Gu, M. Mariño (2022), arXiv:2211.01403; score 3, cited by 25
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - Topological string theory has multi-instanton sectors which lead to non-perturbative effects in the string coupling constant and control the large order behavior of the perturbative genus expansion. As proposed by Couso, Edelstein, Schiappa and Vonk, these sectors can be described by a trans-series extension of the BCOV holomorphic anomaly equations. In this paper we find exact, closed form soluti…
+- **J an 2 02 1 ASYMPTOTIC EXPANSIONS FOR BAILEY-TYPE MOCK THETA FUNCTIONS** — Taylor Garnowski (2021), https://www.semanticscholar.org/paper/a90b618791ba81c0090fc022e098cd8b2b66cd4e; score 3, cited by 0
+  - via: cites: Bailey pairs and indefinite quadratic forms
+- **Almost partition identities** — G. Andrews, Cristina M. Ballantine (2019), https://www.semanticscholar.org/paper/42c0e0de52f1738e5f35af2ba11058dcab70efb6; score 3, cited by 14
+  - via: cites: Partitions and indefinite quadratic forms
+  - Significance In the past, what we call “almost partition identities” were immediate corollaries of classical theta series identities, such as Jacobi’s triple product. Consequently, they were always of this form: “The number of partitions of n from a certain class with a given partition statistic even” equals “the number of partitions of n from the same class with the given partitions statistic odd…
+- **Unimodal sequence generating functions arising from partition ranks** — Kathrin Bringmann, Chris Jennings-Shaffer (2018), arXiv:1812.03709; score 3, cited by 6
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper we study generating functions resembling the rank of strongly unimodal sequences. We give combinatorial interpretations, identities in terms of mock modular forms, asymptotics, and a parity result. Our functions imitate a relation between the rank of strongly unimodal sequences and the rank of integer partitions.
+- **Universal mock theta functions as quantum Jacobi forms** — Gregory Carroll, J. Corbett, Amanda Folsom, Ellie Thieu (2018), https://www.semanticscholar.org/paper/9e830ec9d229a595b98f876a20f4097e1a842fe5; score 3, cited by 5
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Universal mock theta functions as quantum Jacobi forms** — Gregory Carroll, James Corbett, Amanda Folsom, Ellie Thieu (2018), https://www.semanticscholar.org/paper/9c504d8aa1a72fabd6348690d1d4830b9ccb1d0d; score 3, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+- **On the dual nature theory of bilateral series associated to mock theta functions** — Bin Chen (2018), https://www.semanticscholar.org/paper/355a4f291e4e3d304457b3935283d066407105bd; score 3, cited by 4
+  - via: cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+- **Vafa–Witten Theory and Iterated Integrals of Modular Forms** — Jan Manschot (2017), arXiv:1709.10098; score 3, cited by 27
+  - via: cites: Torus knots and quantum modular forms
+  - Vafa–Witten (VW) theory is a topologically twisted version of $${\mathcal{N}=4}$$N=4 supersymmetric Yang–Mills theory. S-duality suggests that the partition function of VW theory with gauge group SU(N) transforms as a modular form under duality transformations. Interestingly, Vafa and Witten demonstrated the presence of a modular anomaly, when the theory has gauge group SU(2) and is considered on …
+- **Hecke-type formulas for families of unified Witten-Reshetikhin-Turaev invariants** — K. Hikami, Jeremy Lovejoy (2017), https://www.semanticscholar.org/paper/28f17e978fd56d0f72e26896a67a57588afd84bf; score 3, cited by 8
+  - via: cites: Torus knots and quantum modular forms
+- **Families of multisums as mock theta functions** — Nancy S. S. Gu, Jing Liu (2016), https://www.semanticscholar.org/paper/3b2d794e427c64893c79f7acfcd8a93d6c999b87; score 3, cited by 11
+  - via: cites: Bailey pairs and indefinite quadratic forms
+- **Mock and mixed mock modular forms in the lower half-plane** — Amanda Folsom (2016), https://www.semanticscholar.org/paper/5807da14e57afd9071ef80c7af75d38e7f7859bc; score 3, cited by 3
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Mock and mixed mock modular forms in the lower half-plane** — Amanda Folsom (2016), https://www.semanticscholar.org/paper/7eaa2c247266a154b58b60875c28d0b39e08d6ea; score 3, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Mock Theta Function Identities Deriving from Bilateral Basic Hypergeometric Series** — J. Mc Laughlin (2016), arXiv:1906.11997; score 3, cited by 7
+  - via: cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+  - The bilateral series corresponding to many of the third-, fifth-, sixth- and eighth order mock theta functions may be derived as special cases of $_2\psi_2$ series \[ \sum_{n=-\infty}^{\infty}\frac{(a,c;q)_n}{(b,d;q)_n}z^n. \] Three transformation formulae for this series due to Bailey are used to derive various transformation and summation formulae for both these mock theta functions and the corr…
+- **Partitions associated with the Ramanujan/Watson mock theta functions ω(q), ν(q)and ϕ(q)** — G. Andrews, Atul Dixit, A. Yee (2015), https://www.semanticscholar.org/paper/a82a705b0c49c7bf2f4b171a8cdb289c1a2fc7fd; score 3, cited by 86
+  - via: cites: Partitions and indefinite quadratic forms
+  - The generating function of partitions with repeated (resp. distinct) parts such that each odd part is less than twice the smallest part is shown to be the third order mock theta function ω(q) (resp. ν(−q)). Similar results for partitions with the corresponding restriction on each even part are also obtained, one of which involves the third order mock theta function ϕ(q). Congruences for the smalle…
+- **Almost a Century of Answering the Question: What Is a Mock Theta Function?** — W. Duke (2014), https://www.semanticscholar.org/paper/65e83f5b660c7196383a8ed8cedb9b80969fc2a3; score 3, cited by 22
+  - via: cites: q-Identities for Maass waveforms
+- **Universal mock theta functions and two-variable Hecke–Rogers identities** — F. Garvan (2014), https://www.semanticscholar.org/paper/e8ef2f8ba4e7b0dada58e37f38f552f9c53d0fb6; score 3, cited by 0
+  - via: cites: Bailey pairs and indefinite quadratic forms
+- **On the $q$-derivative and $q$-series expansions** — Zhi-Guo Liu (2013), arXiv:1805.04618; score 3, cited by 32
+  - via: cites: Partitions and indefinite quadratic forms
+  - Using a general $q$-series expansion, we derive some nontrivial $q$-formulas involving many infinite products. A multitude of Hecke--type series identities are derived. Some general formulas for sums of any number of squares are given. A new representation for the generating function for sums of three triangular numbers is derived, which is slightly different from that of Andrews, also implies the…
+- **On Some Partitions Related to Q(√2)** — A. Patkowski (2009), https://www.semanticscholar.org/paper/e4e68b89a470a63f2f3ecb5017d4b777cb8abdab; score 3, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+  - We offer some new identities for a bipartition function, which has a relation to a Hecke-type identity of Andrews. Further, we show this partition function is lacunary, and relate it to a real quadratic field.
+- **On Some Partition Functions Related to Some Mock Theta Functions** — A. Patkowski (2009), https://www.semanticscholar.org/paper/3f5b631ce52e11980f4c1fa38c45004ecde241c7; score 3, cited by 3
+  - via: cites: Partitions and indefinite quadratic forms
+- **n-color overpartitions, twister divisor functions, and Rogers-Ramanujan identities** — Jeremy Lovejoy, Olivier Mallet (2008), https://www.semanticscholar.org/paper/cfdfd2700dbf660adf417bbebf3fa26f5fdc1dad; score 3, cited by 17
+  - via: cites: Partitions and indefinite quadratic forms
+- **The $\bal$\ and $\bcl$\ Bailey Transform and Lemma** — S. C. Milne, G. M. Lilly (1992), arXiv:math/9204236; score 3, cited by 27
+  - via: cites: Partitions and indefinite quadratic forms
+  - We announce a higher-dimensional generalization of the Bailey Transform, Bailey Lemma, and iterative ``Bailey chain'' concept in the setting of basic hypergeometric series very well-poised on unitary $A_{\ell}$ or symplectic $C_{\ell}$ groups. The classical case, corresponding to $A_1$ or equivalently $\roman U(2)$, contains an immense amount of the theory and application of one-variable basic hyp…
+- **On the Proofs of the Rogers-Ramanujan Identities** — G. Andrews (1989), https://www.semanticscholar.org/paper/7e6a67977a7d3f6aacf56dc5e4cc866c81f69112; score 3, cited by 38
+  - via: cites: Partitions and indefinite quadratic forms
+- **ANTIQUANTUM q -SERIES AND MOCK THETA FUNCTIONS** — Amanda Folsom, David Metacarpa (None), https://www.semanticscholar.org/paper/ca45b9d9a5381382e6f3076fcd0a211a7b7d97c4; score 3, cited by 0
+  - via: cites: q-Identities for Maass waveforms
+- **Geometric Proofs of Riemann-Type Theta Relations** — S. Zwegers (2026), arXiv:2610.40408; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We present a geometric method for deriving theta function identities from automorphisms of positive definite quadratic forms. Given an automorphism of a quadratic form with matrix $A$, we construct a rational isometry of $I_n\otimes A$ that fixes the diagonal subspace pointwise. Elementary lattice decompositions and finite character sums then yield explicit transformation formulas for the associat…
+- **Rising factorials and hypergeometric functions** — C. D. da Fonseca, A. G. Shannon (2026), https://www.semanticscholar.org/paper/4bb1b6e3061e4ac46acdd429364ecc418ecc9c22; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - This note considers factorial binomial coefficients, focusing on both rising and falling factorial powers and their generalisations. We recall a factorial-binomial formulation of classical hypergeometric identities, including Saalschütz’s ₃F₂ summation, and highlight the combinatorial structure underlying the coefficients. For Type 2 rising factorial binomial coefficients we establish a Pascal-typ…
+- **Ninth degree analogue of Ramanujan’s septic theta function identity** — Sun Kim, Örs Rebák (2026), https://www.semanticscholar.org/paper/c2b37dced1e642ad7094e3c5cc2cced021412e7e; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - On page 206 in his lost notebook, Ramanujan recorded a seventh degree identity for his theta function φ(q). We give an analogous ninth degree identity. We also provide an application of an entry from his second notebook on a cubic equation and an interpretation with theta functions for some of his trigonometric identities. Lastly, we calculate five examples for φ(e−πn√).
+- **A Kohnen-Zagier Formula in Level 1** — Clayton Williams (2026), arXiv:2610.38051; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In 1985 Kohnen used the Shimura correspondence to prove a general formula relating the coefficients of half-integral weight modular forms of level $ 4N $ transforming with respect to the theta multiplier to central values of $ L $-functions for twists of newforms of level $ N $. This generalized previous work with Zagier. In this paper, we prove a Kohnen-Zagier type formula using Yang's Shimura co…
+- **Kitaoka's conjecture for real cyclotomic fields** — Jakub Krásenský (2026), arXiv:2610.15109; score 2, cited by 1
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove Kitaoka's conjecture for all real cyclotomic fields, i.e. for fields of the form $\mathbb{Q}(\zeta_k+\zeta_k^{-1})$ where $\zeta_k$ is a primitive $k$th root of unity. More precisely, we show that such a field admits a universal classical ternary quadratic form if and only if it is a real quadratic field.
+- **$q$-Supercongruences Modulo the Third and Fifth Powers of a Cyclotomic Polynomial** — Liton Karmakar, Arijit Jana (2026), arXiv:2610.11778; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we establish several $q$-supercongruences for basic hypergeometric series modulo the third and fifth powers of a cyclotomic polynomial. These results extend several existing supercongruences related to the $\mathrm{(A.2)}$ and $\mathrm{(C.2)}$ supercongruences of Van Hamme. Our proofs employ the creative microscoping method developed by Guo and Zudilin \cite{guo2019q}, together with…
+- **Kitaoka's Conjecture on universal quadratic forms is true** — V. Kala, S. Kominers, M. Oller, Pavlo Yatsyna (2026), arXiv:2611.37744; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove that the only totally real number fields admitting a universal classical ternary quadratic form are $\mathbb{Q}(\sqrt2)$, $\mathbb{Q}(\sqrt3)$, and $\mathbb{Q}(\sqrt5)$, settling a conjecture by Kitaoka from the early 1990s.
+- **Automatic partition identities** — L. Bartholdi (2026), arXiv:2611.04020; score 2, cited by 1
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We encode certain sets of partitions by regular languages of boundary words, so that their generating functions become rational series in the quantum plane $RU=qUR$. An equality between two partition counts is certified by writing the difference of their series as $(1-U)a+b(1-R)$, with $a,b$ converging $q$-adically. We show that $a,b$ may be chosen as solutions of finite holonomic systems of $q$-d…
+- **Modularity criteria for multiple Eisenstein series** — Jin-Bo Yu (2026), arXiv:2610.21291; score 2, cited by 2
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We give two criteria for a linear combination of multiple Eisenstein series of fixed weight to be a modular form, one in terms of its Fourier coefficients and one in terms of its $L$-function. The first criterion follows from an exact transformation formula under $SL_2(\mathbb{Z})$, which describes the modular defect of multiple Eisenstein series explicitly. The second criterion is a Hecke convers…
+- **The action of Hecke operators on Hermitian theta series** — Thanasis Bouganis, Rafail Psyroukis (2026), arXiv:2611.35807; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove $\mathrm{GU}$-Hecke stability results for spaces spanned by Hermitian theta series associated to positive definite lattices over an arbitrary quadratic imaginary number field. We also prove the stability of the space spanned by theta series attached to lattices in a fixed genus under a certain subalgebra of $\mathrm{GU}$-Hecke operators, the even subalgebra. Finally, we explicitly compute…
+- **Heavy Heisenberg Algebras, Zero Modes and Modularity** — Darlayne Addabbo, Christoph A. Keller (2026), arXiv:2610.35749; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - It is known due to a result of Miyamoto that zero mode correlators of weight $1$ vectors of vertex operator algebras are quasi-modular forms, and that their generating series are Jacobi forms. In this article we generalize this to higher weight vectors. We consider weight 2 vectors that generate what we call heavy Heisenberg algebras. We prove that their zero mode correlators are a specific type o…
+- **The cross quadratic bisectional curvature of K\"{a}hler $C$-spaces of classical type** — Run-Qiang Jian, Zhu-Hong Zhang (2026), arXiv:2610.39012; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we show that any K\"{a}hler $C$-space of classical type has nonnegative cross quadratic bisectional curvature and positive dual cross quadratic bisectional curvature. As a consequence, such manifolds are Fano. This confirms a substantial part of a conjecture of Ni-Zheng (Conjecture 1.5 in \cite{NZ}).
+- **Computing Theta Characteristics and their Galois action on general curves of moderate genus** — Thibaut Misme (2026), arXiv:2610.29449; score 2, cited by 1
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this article, we present an algorithm that, given a smooth curve $X$ defined over $\mathbb{Q}$, returns an explicit arithmetic representation of both odd and even Theta Characteristics split by parity. It allows us to retrieve their Galois action and \'etale algebra. The output includes the Theta Hyperplanes of the Theta Characteristics when they are finite, their associated proof functions as …
+- **Holonomic sequences arising from meromorphic modular forms** — Kam Cheong Au (2026), arXiv:2610.17240; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We introduce a systematic framework for constructing holonomic recurrences from meromorphic modular forms. Its central ingredient is a modular analogue of creative telescoping, which turns finite-dimensional quotients of spaces of meromorphic modular forms into explicit recurrence operators. This provides a common explanation for several previously isolated examples: it recovers Ap\'ery's recurren…
+- **Diophantine definitions of nonsplitting for central simple algebras over global fields** — Guang Hu (2026), arXiv:2611.10924; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - For every global field and every fixed degree, we prove that the structure constants defining nonsplit central simple algebras form a diophantine set. We formulate a local witness principle separating reliable localization, exact localization, and local detection. Adapted Kummer and Artin--Schreier presentations provide a common construction of witnesses through a uniform radical formula and ramif…
+- **Polynomial Identities for Generalized Fibonacci Sequences** — Joey Glampe, A. Joshi, Swagat Malla, Matthew P. Richey (2026), arXiv:2610.15131; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - The Fibonacci, Lucas, and Pell sequences satisfy certain families of ``polynomial''identities. While a few members of these families are well-known, we are not able to find a general statement of these identities in the mathematical literature. We show that such polynomial identities exist for many generalized Fibonacci sequences, and we classify sequences that have these identities obtained by tw…
+- **Some applications of the quasi-Riemann hypothesis to class groups and small generators of number fields** — Christopher Frei, E. Sofos, M. Widmer (2026), arXiv:2610.18491; score 2, cited by 7
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove an effective version of the Chebotarev density theorem, conditional on the quasi-Riemann hypothesis for the Dedekind zeta function. Drawing on recent breakthroughs of OpenAI and Cureton--Thorner, we make unconditional the Ellenberg--Venkatesh bounds on $\ell$-torsion in class groups of number fields and extend an averaged result of Lemke Oliver--Smith to arbitrary families of degree-$d$-f…
+- **Reciprocity formulas for generalized Dedekind character sums** — Yuan He (2026), arXiv:2610.39075; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we apply the Fourier series technique to establish a new formula for the product of the generalized Bernoulli function and the Bernoulli function. As applications, we derive some reciprocity formulas for generalized Dedekind character sums. In particular, we show that the reciprocity formulas of Berndt, Can, and others follow as special cases.
+- **On the Iwasawa invariants of admissible quadratic twists of elliptic curves at ordinary Eisenstein primes** — Mu-Lun Yin (2026), arXiv:2610.42137; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study the Iwasawa $\mu$- and $\lambda$-invariants of quadratic twists of rational elliptic curves at Eisenstein primes $p\geq 3$. We verify Greenberg's $\mu=0$ conjecture for all such twists, which gives an Euler system free proof of Mazur's cotorsion conjecture, and study the $\lambda$-invariants when the twist is admissible in the sense of [GV00]. As a consequence, we prove the cyclotomic Iwa…
+- **The Borisov--Nuer conjecture and root decompositions in even unimodular Lorentzian lattices** — Hao-Wu Wang, Shaoyun Yi (2026), arXiv:2610.38414; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove that every vector of $\mathrm{II}_{8n+1,1}$, with $n\ge1$, is a sum of two roots if and only if $n=1$ or $2$. This settles the Borisov--Nuer conjecture and implies the existence of Ulrich line bundles for every very ample polarization on a complex unnodal Enriques surface. For vectors of negative norm, we express the number of root decompositions as a Fourier coefficient of a vector-value…
+- **Differential equations for Macdonald's hypergeometric series via Dunkl operators of type A** — Fan Liu (2026), arXiv:2611.29289; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We solve an eigenvalue problem for a family of trigonometric Dunkl operators depending on a parameter, extending the result of Ref.[16] to the case of a general parameter. We introduce families of nonsymmetric W-type operators closely related to Dunkl operators and analyze their algebraic structure, various representations and symmetrization. We then use these operators to characterize non-symmetr…
+- **Character expansions and affine Jacobi-Trudi identities** — Ilse Fischer, Moritz Gangl, Álvaro Gutiérrez, Nishu Kumari (2026), arXiv:2610.08500; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We provide character expansions of certain specialisations of multiparameter Hall--Littlewood polynomials of types $\mathrm{B}_n$, $\mathrm{C}_n$, and $\mathrm{BC}_n$ for rectangular shapes. We use these expansions to establish the six Jacobi-Trudi-type identities conjectured by Ole Warnaar in 2025.
+- **Coefficient inequalities of Certain Bi-Univalent Functions subordinate to q-Bernoulli Polynomials** — Pankaj Kumar, S. R. Swamy (2026), https://www.semanticscholar.org/paper/92c9555ec6524370fe260ca117639270becd7888; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - This paper introduces and investigates an original category of analytic bi-univalent functions within the open unit disk $\mathfrak{U} = \{\zeta \in \mathbb{C} : |\zeta| 1\}$. The formulation of this class relies on a subordination framework governed by the $q$-Bernoulli polynomial generating function. For this class of functions, we obtain inequalities for the starting Taylor–Maclaurin coefficien…
+- **$6$ powers of $2$ in the Linnik--Goldbach problem** — Hui-Xi Li, Zhi-Xin Liu (2026), arXiv:2610.15784; score 2, cited by 1
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Linnik's approximation to Goldbach's conjecture concerns the representation of sufficiently large even integers as the sum of two primes and a bounded number of powers of two. We prove that $6$ powers of $2$ suffice unconditionally and that $5$ suffice under the GRH, improving previous works.
+- **Euler systems for self-dual Hecke characters over biquadratic fields with applications** — Kim Tuan Do (2026), arXiv:2610.28196; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We construct a new Euler system attached to a self-dual Hecke character $\chi$ over an imaginary biquadratic field $K_0$. The Euler system is anticyclotomic in the sense of Jetchev--Nekov\'a{\v r}--Skinner. As arithmetic applications, we deduce instances of the Bloch--Kato conjecture in analytic ranks $0$, $1$, and $2$ (the last one for certain CM abelian surfaces). In addition, we establish the f…
+- **Gaudin's determinantal norm formula and Hall--Littlewood polynomials** — J. F. van Diejen (2026), arXiv:2611.30987; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - The Hall--Littlewood polynomials are orthogonal with respect to a discrete measure stemming from a discretization of the Lieb--Liniger model that describes $q$-bosons on the circle. This note establishes a previously conjectured Gaudin-type determinantal formula for their quadratic norms.
+- **Universality of $\mathsf{CohFT}$ of $\mathsf{Hilb}_n(S)$** — D. Nesterov, Hsian-Hua Tseng (2026), arXiv:2610.17028; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - By virtue of their relation to Fulton--MacPherson compactifications, the cohomological field theory of Hilbert schemes of points on a surface, in extremal curve classes, is universally and effectively determined by the characteristic numbers of the surface and by the corresponding theory of Hilbert schemes of the affine plane. As a consequence, we compute the extremal genus 1 Gromov--Witten invari…
+- **The existence of small defining polynomials for number fields** — M. Bhargava, Sameera Vemulapalli (2026), arXiv:2610.20600; score 2, cited by 1
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove that every number field of degree $n$ and absolute discriminant $D$ has a defining integral polynomial of degree $n$ whose coefficients are all $O_n(\sqrt D)$ in size, thus resolving a 1998 conjecture of Ruppert. Our proof compares ideal lattices with their trace duals, via which we handle all number fields with the exception of CM fields whose maximal totally real subfields have small di…
+- **Integrals over Hilbert schemes and multiple $q$-zeta values** — Sergey Mozgovoy (2026), arXiv:2611.16768; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We establish a version of Okounkov's conjecture on multiple $q$-zeta values arising from integrals over Hilbert schemes of points on smooth projective surfaces. We prove that normalized generating series of integrals involving products of Chern characters of tautological bundles belong to the algebra $\mathcal Z_q$ of multiple $q$-zeta values, without restrictions on the canonical class of the sur…
+- **Dual Gauss-Thakur sums for Drinfeld modules** — Athena Bassil, Matthew A. Papanikolas (2026), arXiv:2611.24675; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We define dual Gauss-Thakur sums for Drinfeld modules, building on constructions of Gauss-Thakur sums due to Thakur, in the case of the Carlitz module, and Gazda and Maurischat, for general Anderson $t$-modules. Using results of Ferraro, we demonstrate that these sums can be obtained by evaluations of dual special functions at elements of finite fields. Our main results are matrix identities assem…
+- **Genus character $L$-functions of orders in quadratic function fields** — Jigu Kim, Yoshinori Mizuno (2026), arXiv:2610.20214; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We define genus character $L$-functions of orders in quadratic function fields of odd characteristic. We express each as a product of two quadratic $L$-functions and explicit local factors at primes dividing the conductor, with a possible shift of the variable in one of the two quadratic $L$-functions. This product formula yields meromorphic continuation and functional equations. In the real case,…
+- **A Master Identity for Forsyth-Glaisher-Type Series for $1/\pi$** — K. Adegoke (2026), arXiv:2611.14874; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We derive a novel three-parameter master identity for Forsyth-Glaisher-type series for $1/\pi$. By unifying disparate results from the literature into a single overarching framework, we demonstrate that Glaisher's original series and numerous known variations emerge naturally as special cases through systematic choices of the parameters. This master identity simplifies the derivation of existing f…
+- **A Unified Quadratic Algebraic Approach to Hadamard–Fibonacci Transformations** — S. Taş, Abdullah Çağman, Kadirhan Polat (2026), https://www.semanticscholar.org/paper/aaebf194b569a49bea421ab9173e8514cfdbd8de; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we introduce and study a Hadamard-type transformation associated with quadratic Fibonacci numbers over the parametrized quadratic algebra Kp=R[h]/(h2−p) for p∈R. Rather than generalizing the scalar recurrence relation itself, we change the algebra in which the sequence takes its values and define the quadratic Fibonacci elements by Fn(p):=Fn+hFn+1, inspired by the relation αn=Fnα+Fn…
+- **A new proof of Merel's uniform boundedness theorem** — Jit Wu Yap (2026), arXiv:2611.39721; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We give a new proof of Merel's uniform boundedness theorem for $p$-torsion points of elliptic curves for prime $p$. Our proof constructs holomorphic differentials on $X_0(p)$ from CM points with supersingular reduction at $p$, and show that their $p$-adic Chabuty--Coleman integrals vanish on $J_0(p)(\mathbb{Q})$. This vanishing follows from studying the action of Frobenius $\operatorname{Frob}_{\e…
+- **A relative Schinzel-Zassenhaus bound for the polynomial $T^2 - 1$** — Alessio Cangini (2026), arXiv:2610.28782; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - For $f(T) = T^2 - 1$, we establish a lower bound for the relative dynamical house of wandering algebraic integers. This bound depends on the degree over the maximal abelian extension of the rationals. Our proof follows Dimitrov's approach to the Schinzel-Zassenhaus Conjecture and its generalization by Habegger-Schmidt.
+- **Brauer groups of generalised Markoff surfaces** — Zhe-Shuai Tian, Da-Sheng Wei (2026), arXiv:2611.07454; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Let $k$ be a field of characteristic zero with $a,b,c\in k^\times$ and let $m\in k\setminus\{0,4abc\}$. We compute the Brauer group of the generalised Markoff surface $ax^2+by^2+cz^2-xyz=m$. We also construct several counterexamples to the integral Hasse principle, which are explained by the Brauer--Manin obstruction.
+- **Lifting ethereal Bianchi modular forms** — Lewis Combes, Håvard Damm-Johnsen (2026), arXiv:2610.07445; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Mod $p$ Hecke eigenforms for congruence subgroups of $\operatorname{SL}_2(\mathbb{Z})$ which do not lift to characteristic $0$ have received much attention, and were named ethereal modular forms by G. Schaeffer. In this paper, we study liftability for mod $p$ Bianchi modular forms: computations suggest that a lift to characteristic zero may always be possible by increasing the level, as in the cas…
+- **Rational point counts arising in the modular isomorphism problem** — C. Kao, Wei-Liang Sun (2026), arXiv:2611.38589; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - An explicit formula for the number of rational points on the common zero sets of certain multivariate polynomials over finite fields of characteristic $2$ is provided. As an application, finite $2$-groups of nilpotency class $2$ with cyclic center are determined by their modular group algebras. Consequently, the modular isomorphism problem has a positive answer for finite $p$-groups of nilpotency …
+- **Non-archimedean generalisations of the Kuznetsov formulas** — Matteo Di Scipio (2026), arXiv:2611.34689; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper we develop non-archimedean analogues of the Petersson-Kuznetsov formulas. Specifically, choosing a particular test function on either the geometric or spectral side of the formula, one may express the other side in terms of integral transforms. Such transforms involve representation theoretic Bessel functions attached to irreducible unitary admissible representations of $\text{PGL}_2…
+- **Operations on $G$-sets and the Dress map** — Thomas Brazelton, Ben Spitz (2026), arXiv:2610.23758; score 2, cited by 1
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study versions of binomial and multichoose coefficients for finite $G$-sets, extending a result of Siebeneicher from the 1970s concerning the duality between these operations. If the group $G$ comes from a finite Galois extension of fields, the Dress map provides a bridge from $G$-sets to quadratic forms over the base field. We show that this Dress map is compatible with binomial coefficients o…
+- **Mellin Transform formulas for special values of Goss $L$-functions** — O. Gezmi̇ş, Nathan Green (2026), arXiv:2611.09821; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In the present paper, we provide formulas for the special values of dual Goss $L$-functions of Drinfeld modules at any non-negative integer in terms of the determinant of the values of a motivic map, extensively studied by both authors in 2026, for a large class of Anderson modules. Our result may be seen as a function field analogue of conjectural formulas for special values of motivic $L$-functi…
+- **Local vanishing density of order $1$ and Divisor moments** — Wonwoong Lee (2026), arXiv:2611.10489; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We establish a general framework relating local vanishing densities of order $1$ to logarithmic growth of divisor moments on regular arithmetic curves. As applications, we recover classical divisor moment estimates for polynomial values and establish their function field analogue. Furthermore, under GRH, we obtain a result on divisor moments for polynomials in the Fourier coefficients of non-CM cu…
+- **A Local Fourier-Transform Proof of Offen's Spherical Transfer Theorem** — Zheng-Yu Mao, Wan Chen (2026), arXiv:2610.40819; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Let $E/F$ be an unramified quadratic extension of non-archimedean local fields of characteristic zero and odd residual characteristic. Offen proved that, on the full spherical space of nondegenerate Hermitian matrices, equality of the Hironaka and Satake transforms implies Jacquet--Ye matching. We give a purely local proof of this theorem. The argument combines Jacquet's compatibility of matching …
+- **Counting quaternion extensions by multi-heights** — Willem Hansen (2026), arXiv:2610.18815; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove a case of a conjecture of Gundlach on the number of Galois extensions over $\QQ$ with bounded multi-invariants for the group $G=Q_8$. We also obtain results when imposing local conditions at the wildly ramified place. As an application, we prove asymptotics for the number of $Q_8$-extensions with bounded product of ramified primes.
+- **Classifying Leibniz racks** — M. Elhamdadi, Bryce Virgin (2026), arXiv:2610.35534; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Lie quandles were defined by T. Fritz as a nonlinear generalization of Lie algebras, to serve as a nonlinear algebras of observables in generalized form of Hamiltonian mechanics. These objects were subsequently generalized in a prequel article to objects referred to as smooth Lie group families of smooth racks by the authors. In this article, we investigate a particular system of nonlinear functio…
+- **A hook and content pair bijection** — Seamus Albion Ferlinc, Michał Szwej (2026), arXiv:2611.36209; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Inspired by an isomorphism of $\mathrm{SL}_2(\mathbb{C})$-plethysms due to King, we give two proofs of a new hook and content pair multiset identity. Our first proof is by an explicit bijection and the second is based on the complementation symmetry for Macdonald polynomials. Along the way we give new interpretations of a bijection for hook pairs due to Bessenrodt and Krattenthaler's ``master bije…
+- **A Diophantine generalisation of Fourier's irrationality trick** — Archan Chattopadhyay, C. Chattopadhyay (2026), arXiv:2610.40698; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We revisit Fourier's method for proving the irrationality of $e$ and generalize it into a unified Diophantine framework, which applies to a broad class of series with bounded or mildly growing integer numerators, and suitably growing, divisible denominators. Using integer linear forms, we establish a general criterion that recovers classical irrationality results while also generating new ones wit…
+- **Mixed moment of twisted modular $L$-functions and Dirichlet $L$-functions** — Zhao-Yan Chen (2026), arXiv:2611.31886; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Let $f$ be a Hecke holomorphic cusp form for $\mathrm{SL}(2,\mathbb{Z})$. Let $q=p^\gamma$ be a prime power, where $p$ is an arbitrary prime and $\gamma \geq 2$. We establish an asymptotic formula for the mixed moment of $L(s,f\otimes\chi)$ and $L(s,\chi)$ on the central point. We also establish an upper bound for the smoothed sum of Hecke eigenvalues twisted by hyper-Kloosterman sums modulo power…
+- **Landau's problems through ratios of $L$-functions** — Hao-Zhe Gou, Victor Y. Wang, Max Wenqiang Xu (2026), arXiv:2611.18825; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Very recently, Lee announced a proof of the Twin Prime Conjecture assuming the Ratios Conjecture for the Riemann zeta function. We obtain conditional asymptotic formulas with power-saving errors for each of Landau's four prime problems. In the function field setting, using Sawin's estimates for factorization functions in squarefree progressions and a discriminant cohomology argument, we obtain unc…
+- **Geometric Combinatorics of Polynomials with Rotationally Symmetric Roots** — Benedict Lee (2026), arXiv:2611.14841; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In a recent paper by Dougherty and McCammond, the authors introduced a piecewise Euclidean cell structure for the space of monic centered polynomials. This was achieved by studying the relationship between the polynomials and their critical values, using the Lyashko-Looijenga (LL) map, as well as the noncrossing combinatorics of the polynomials. In this paper, we extend their results to the space …
+- **Factorization of Elliptic Divisibility Sequences via Modular Curves** — B. Gezer, İpek Çolak, O. Bi̇zi̇m (2026), arXiv:2610.37191; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we give a structural factorization of elliptic divisibility sequences in terms of finitely many modular functions on the modular curve $X_1(N)$. More precisely, we express the functions obtained by pulling back division polynomials along the universal torsion section as products of fixed modular factors. Then we show that this factorization is compatible with the natural action of $…
+- **Legendre and Chebyshev Polynomials on a Hyperelliptic Curve: an Elementary Account** — Felipe Albino dos Santos, Guillaume Byamwezi Munigwa (2026), https://www.semanticscholar.org/paper/27f7a95179e6c4a781a70f9caa1045d92e8ffa7a; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  -   Cox and Zhao showed that two classical families of orthogonal polynomials are naturally encoded in the coordinate ring A = ℂ[x  ±1  , u | u  2  = p(x)] of a hyperelliptic curve. The Legendre polynomials arise from the quotient A/∂A, where ∂ = u d/dx, while the Chebyshev polynomials describe the group of units of A. Their results are obtained in the broader context of universal central extensions…
+- **Irrationality and differential equations: the work of Calegari, Dimitrov, and Tang** — Daniel Litt (2026), arXiv:2611.31507; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Beautiful recent work of Calegari, Dimitrov, and Tang has given new methods for proving irrationality of certain arithmetically interesting constants, notably $L(2, \chi_{-3})$, building on ideas of Siegel, Andr\'e, Bost-Charles, and others. This note is meant to explain some of this work for the 2027 JMM Current Events Bulletin, and to situate it in context of some results and conjectures in arit…
+- **The Extension groups of one $\rm K$-type representations of graded Hecke algebra** — Quan-Yong Chen (2026), arXiv:2611.04535; score 2, cited by 1
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study the extension groups between one $\rm K$-type representations of the graded Hecke algebra $\mathbb H$. A one $\rm K$-type representation is a Hermitian representation of $\mbb H$ whose restriction to the Weyl group is irreducible. Using a Koszul-type resolution of $\mathbb H$-modules, we reduce the computation of $\operatorname{Ext}_{\mathbb H}^j(X,Y)$ to a combinatorial count, yielding e…
+- **The unit and spherical Hecke fundamental lemmas for the Friedberg--Jacquet comparison** — Zheng-Yu Mao, Wan Chen (2026), arXiv:2611.39863; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We give a proof of the general rank fundamental lemma (of regular orbits) for the whole spherical Hecke algebra, for the Friedberg-Jacquet relative trace formula. The proof uses a new strategy of a family of Hankel transforms satisfying Fourier compatibility relation. The construction of the transforms uses Godement-Jacquet transform on the general linear group side, and the Langlands-Shahidi theo…
+- **Identities for generalized Bernoulli numbers from a Lie model of the 2-disk** — Urtzi Buijs, J. Moreno-Fernández (2026), arXiv:2611.00825; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We define generalized Bernoulli numbers as appropriate coefficients of the Baker--Campbell--Hausdorff (BCH) product formula, extending the classical sequence of rational numbers to a 2-dimensional setting. We give an identity involving these numbers and the classical Bernoulli numbers which is equivalent to the existence of a particular complete differential graded Lie algebra modelling a cell dec…
+- **Equivariant $K$-homology of affine Grassmannians of orthogonal groups** — Koushik Brahma, Takeshi Ikeda, M. Shimozono (2026), arXiv:2611.34174; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We construct explicit symmetric-function realizations of the torus-equivariant $K$-homology of affine Grassmannians of types B and D. More precisely, we realize the extended $K$-theoretic Peterson algebras as subalgebras of a completed ring of equivariant symmetric functions and identify their Schubert classes in terms of symmetric functions. We introduce two new families of equivariant symmetric …
+- **Spectral Curves for Semisimple Conformal Frobenius Manifolds** — Ding-Kang Xiong, Jian Zhou (2026), arXiv:2610.24985; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We construct connected spectral curves for semisimple conformal Frobenius manifolds with flat unit, using the periods of the second structure equation. Eynard-Orantin topological recursion on these curves reproduces the stable ancestor correlators of Givental-Teleman reconstruction. The spectral curves are defined on simply connected domains in the complex plane. We apply the construction to the q…
+- **Gerbe-corrected stringy E-functions** — M. Groechenig, Evan Sundbo (2026), arXiv:2611.33418; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We define an invariant of $\mathbb{Q}$-Gorenstein complex varieties with at worst log-terminal singularities equipped with a rational Brauer class $\alpha$ that generalizes existing versions of the $\alpha$-corrected stringy $E$-polynomial, which are defined only for quotients of quasi-projective varieties by finite groups. Using recent results from $p$-adic integration, this new invariant can be …
+- **On Hecke algebras at exceptional Eisenstein primes** — Alexandre Maksoud (2026), arXiv:2610.35559; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study the structure over $\mathbb{Z}_p$ of the Hecke algebra acting on ordinary cusp forms in the Eisenstein, non-$p$-distinguished case. Our results and methods draw on four complementary approaches: deformation theory, through $R=\mathbf{T}$ theorems; Iwasawa theory, through connections to Sharifi's conjecture; $p$-adic $L$-functions, through an exceptional zero formula; and computational exp…
+- **Functional Relations between Hermite and Theta Functions** — Hemant Masal, S. Kendre, H. Bhate (2026), https://www.semanticscholar.org/paper/1c7cbbff01dd2ad299f5bb56720638565cdb005c; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - The discrete Fourier transform (DFT) matrix has exactly four distinct eigenvalues: 1, i,−1,−i, each with specific multiplicities. In this article, we present a simple and explicit construction of eigenvectors corresponding to all these eigenvalues. Furthermore, we establish the functional relations between Hermite functions and theta functions using the multiplicities of the eigenvalues of the DFT…
+- **Numerical verification for harmonic maps: Counterexamples to Eells'conjecture** — Edward Hirst, Daniel E. Platt, Henrique N. Sá Earp, J. Stein (2026), arXiv:2611.17697; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - This paper develops a framework to construct harmonic maps $S^3 \rightarrow S^2$ numerically, which is used to construct approximate harmonic maps in homotopy classes with Hopf invariant $2,3,4,5,6$. By using a rigorous fixed-point argument, it is shown that there exist genuine harmonic maps with the same Hopf invariant close to these approximate solutions, thus producing a family of counterexampl…
+- **Reflection equations and Littlewood identities for spin Hall-Littlewood and $q$-Whittaker functions** — С. И. Гаврилова, S. Korotkikh (2026), arXiv:2610.36644; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We describe two-parametric Littlewood identities for inhomogeneous stable spin Hall-Littlewood and inhomogeneous spin $q$-Whittaker symmetric functions. These identities generalize the Littlewood identity found by Warnaar (2006) for the ordinary Hall-Littlewood polynomials. However, instead of Rogers-Szeg\"o coefficients used by Warnaar, coefficients in our identities are given by products of Al-S…
+- **Second moment of incomplete Eisenstein series revisited** — Dubi Kelmer, Shucheng Yu (2026), arXiv:2611.05764; score 2, cited by 1
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We revisit Yu's second moment formula for incomplete Eisenstein series and give uniform bounds for secondary terms appearing in this formula. We use these bounds to improve results on distribution of integer points on the light cone corresponding to an indefinite quadratic form, as well as intrinsic Diophantine approximation on ellipsoids, and counting holonomy vectors of saddle connections of Vee…
+- **Cocycle Relations and Elliptic Gamma Values** — T. Gray (2026), arXiv:2610.10365; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In the recent work of Bergeron-Charollois-Garc\'{\i}a \cite{BCG23}, a conjectural analytic expression for elliptic units for complex cubic fields was proposed: namely, as the value of a smoothed quotient of elliptic Gamma functions. The complex number depended on the conductor ideal, ray class group element, smoothing ideal, and a `torsion point'$h$. If this analytic function is to fit into the fr…
+- **A symmetric extension of Zhao's series for $\zeta(5)$** — Noam Shalev (2026), arXiv:2610.34482; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove a four-parameter extension of Zhao's series for $\zeta(5)$. Restricting a Wilf-Zeilberger seed of Au to a hyperplane, we obtain a summand in five parameters with zero sum that is symmetric under all their permutations. Summing it from two different starting points gives two trigonometric closed forms, which we prove by Guillera's periodicity argument. The proof is self-contained, and also…
+- **Equivariant iterated Eisenstein integrals for congruence subgroups of level 2** — Emiel Claasen, Mehregan Doroudiani, C. Duhr, Axel Kleinschmidt (2026), arXiv:2611.26597; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The modular properties of holomorphic Eisenstein series for $\mathrm{SL}_2(\mathbb{Z})$ and its congruence subgroups do not carry over to their primitives. Instead, the transformation of iterated Eisenstein integrals under congruence subgroups of level $N$ introduces inhomogeneous terms comprising (among others) cyclotomic multiple zeta values of level $N$. We combine iterated Eisenstein integrals…
+- **Integral and higher-genus quantum McKay correspondence in type D** — A. Brini, Jing Ma (2026), arXiv:2610.22359; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We establish Iritani's integral form of the $\mathbb{C}^\times$-equivariant Crepant Transformation Conjecture (CTC) for the minimal resolution of the surface singularity $\mathbb{C}^2/\mathbb{BD}_{4n}$, where $\mathbb{BD}_{4n}$ is the binary dihedral group of order $4n$. We then use Givental's quantisation formalism to prove the all-genus full-descendent CTC in that case. As an application, we ded…
+- **Zeros of $E_2$, quasi-periods, and Schwarz maps** — A. Sebbar (2026), arXiv:2610.30025; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the zeros of the Eisenstein series $E_2$, their distribution near rational cusps, and the values of modular functions at these zeros. Using Watson's inversion formula, we prove that the number of zeros in $0\leq\operatorname{Re}\tau<1$ with imaginary part at least $Y$ satisfies \[ N(Y)=\frac{1}{2\pi Y} +O\!\left(Y^{-1/2}\log\frac1Y\right) \qquad(Y\to0^+). \] We also determine the limiting…
+- **Eisenstein series for orthogonal groups and Kneser neighbours** — Manuel K.-H. Müller, Nils R. Scheithauer (2026), arXiv:2610.26697; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study Eisenstein series for orthogonal groups of even unimodular lattices of signature $(n,2)$ which arise as lifts of elliptic modular forms for $\mathrm{SL}_2(\mathbb{Z})$ on 1-dimensional cusps. When the weight is small they have to be defined by analytic continuation. In general, they will be smooth but non-holomorphic after regularization. We show exactly in which cases we obtain holomorph…
+- **Multivariate analogues of Ruijsenaars'hypergeometric function** — W. Groenevelt, Rik Ledoux (2026), arXiv:2611.00445; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We construct multivariate analogues of Ruijsenaars'hypergeometric function as nested products of overlap coefficients between eigenfunctions of twisted primitive elements in representations of the modular double of $U_q(\mathfrak{sl}_2)$. The construction is a hyperbolic counterpart of the nested multivariate Askey--Wilson polynomials and functions. Using iterated coproducts, we derive four system…
+- **Modular properties of correlators in generalised Gibbs ensembles** — Tanmoy Sengupta (2026), arXiv:2611.04636; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the modular properties of torus correlators in a generalised Gibbs ensemble (GGE) of a two-dimensional conformal field theory. For the free fermion with KdV charges, we compute the exact two-point function and derive its modular $S$-transformation as a formal power series in the chemical potential. The transformed correlator admits a factorised description: an effective charge deforms the…
+- **Root sharing and $2$-adic interpolation for Legendre polynomials** — Borys Kadets, Dan Mangoubi (2026), arXiv:2611.09312; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Stieltjes's conjecture on Legendre polynomials asserts that no two distinct Legendre polynomials can share a nonzero root. This question is, surprisingly, connected to a number of disparate mathematical areas. From the point of view of spectral geometry, this question concerns zero-sets of spherical harmonics. A disk counterpart to the conjecture is a famous theorem of Siegel on nonexistence of no…
+- **Proof of the Quasi Riemann Hypothesis using $\mathbb Q[i]$** — Xin-Hang Ji (2026), arXiv:2611.16665; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Using quartic Gauss sums in place of the cubic Gauss sums in OpenAI's original proof, we prove that the Dedekind $\zeta$-function $\zeta_{\mathbb Q(i)}(s)$ of $\mathbb Q(i)$ has no zeros in the half-plane $\Re s>599/600$, thereby obtaining the same zero-free half-plane for the Riemann $\zeta$-function.We obtain the upper bound for the smoothed sum by applying Poisson summation twice and using the …
+- **Class polynomial obstructions to canonical congruences for the smallest parts function** — Larry Rolen (2026), arXiv:2610.27145; score 2, cited by 2
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We resolve an open conjecture by proving that the only"canonical''Ramanujan congruence primes for the Andrews'smallest parts function, $\operatorname{spt}(n)$, are $\ell= 5, 7, 13$. Building on work of Ahlgren and Kim, we show that any such congruence forces square-index coefficients of certain weakly holomorphic forms of weight $1/2$ to vanish modulo the congruence prime. A normalized Borcherds p…
+- **Traces of Green's functions on $\mathbb{H}^q$ over point-hypersurface pairs** — Claudia Alfes, Jens Funke, S. Herrero, Ö. Imamoḡlu (2026), arXiv:2610.32825; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The famous algebraicity conjecture of Gross and Zagier for the values at CM points of higher Green's functions was recently proven by Bruinier, Li and Yang. Motivated by this the values of the automorphic Green's function at pairs of special points in hyperbolic $3$-space $\mathbb{H}^3$ were studied by Herrero, Imamo\={g}lu, von Pippich and Schwagenscheidt, and an analogous algebraicity result for…
+- **Gromov-Witten theory of the local model of the standard flop** — Alex Dänzer, Yannik Schuler (2026), arXiv:2611.01260; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We conjecture that the generating series of equivariant Gromov-Witten invariants of the local Calabi-Yau $(2n-1)$-fold $\operatorname{Tot} \mathcal{O}_{\mathbb{P}^{n-1}} (-1)^{\oplus n}$ at fixed genus can be presented as a linear combination of polylogarithms, generalising a well-known property of the resolved conifold. We prove this conjecture for two specialisations of the equivariant parameter…
+- **Critical L-values and genus-zero Gromov--Witten invariants** — Wu-Yen Chuang, Yi-Jing Tseng (2026), arXiv:2611.15696; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We establish a period comparison for a two-dimensional rational Hodge summand of type $(3,0)+(0,3)$ in a smooth projective threefold over $\mathbb Q$ with $h^{3,0}=1$. Given an algebraic projector onto the summand and a correspondence whose action on the motive of a rational weight-four newform is nonzero after projection to the summand, restriction to the holomorphic de Rham lines identifies moti…
+- **Quantum K-structure constants and cylindric Grothendieck polynomials for Grassmannians** — V. Gorbounov, C. Korff, L. Mihalcea (2026), arXiv:2610.31607; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We use the partition functions of a five-vertex exactly solvable lattice model from statistical mechanics to give new combinatorial formulae for the Schubert structure constants of torus-equivariant quantum K-theory rings of Grassmannians. The proofs build on our earlier results where we identified the transfer matrices of these lattice models geometrically as multiplications by the Hirzebruch $\l…
+- **Quantum geometry at arbitrary genus - I: Anharmonic potentials** — Mustafa Türe, M. Ünsal (2026), arXiv:2610.10940; score 2, cited by 4
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - In quantum mechanics of genus-1 potentials, perturbation theory around the topologically trivial saddle and non-perturbative instanton saddle are constructively related via the P/NP relation. Whether such a relation persists for higher-genus potentials has remained an open problem. In this work, we resolve it using tools from complex algebraic geometry combined with exact WKB. The classical energy…
+- **Convergence of the big J-function of a GKM manifold** — T. Milanov (2026), arXiv:2611.23650; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The genus-$0$ equivariant Gromov--Witten (GW) invariants of a GKM manifold can be computed recursively by a recursion discovered by Brown and studied further by Coates--Corti--Iritani--Tseng. In this paper, we prove a slightly modified version of this result by realizing the J-function as a solution to a fixed-point problem. As an application, we prove that both the equivariant and the non-equivar…
+- **The limiting zero counting measure for Eisenstein series** — G. Cornelissen, Mahya Mehrabdollahei (2026), arXiv:2610.32590; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For an arbitrary congruence group $\Gamma$, we study the zeros of a generating set of the space of Eisenstein series of varying even weight for all $\Gamma(1)$-conjugates of $\Gamma$. These zeros form a $\Gamma(1)$-invariant set that descends to the modular orbifold $Y(1)$. It is known that, as the (even) weight tends to infinity, the set of zeros converges in the Hausdorff metric to finitely many…
+- **Zeros of Katz's p-adic Eisenstein series E2** — A. Sebbar, Khalil Besrour (2026), arXiv:2611.14502; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For every prime $p\geq5$, the zeros of Katz's $p$-adic Eisenstein series $E_2$ on elliptic curves with good ordinary reduction have exactly $\lfloor p/12\rfloor+1$ distinct $j$-invariants. We prove that all these invariants lie in finite unramified extensions of $\mathbf{Q}_p$. Their reductions are given by a classical formula involving the supersingular polynomial, and each nonelliptic residue cl…
+- **Hankel Matrix Decompositions and Digital Sequences over Function Fields** — Roswitha Hofer (2026), arXiv:2610.12691; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - This paper studies formal Laurent series, with particular emphasis on their continued-fraction and Laurent-series expansions. Knowledge of both expansions is important, for example, in the study of Kronecker-type sequences in uniform distribution theory and in the search for potential counterexamples to variants of Littlewood's conjecture over fields of formal Laurent series. Our approach investig…
+- **Towards differential expansion for generic representations** — Ya.Kononov, A. Morozov (2026), arXiv:2610.28531; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We report the first results of phenomenological analysis, based on extended set of explicitly calculated colored HOMFLY-PT polynomials in \cite{knotebook}. They concern differential expansion (DE), which separates the dependencies on the knot ${\cal K}$ and the representation $R$. %of colored HOMFLY-PT polynomials. DE is well understood for symmetric and rectangular representations, while for non-…
+- **Riemann functions for almost primes and their counting errors** — M. Belton (2026), arXiv:2610.11024; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The real-axis jump of the prime-zeta function gives an integral form of Gram's series for Riemann's $R$-function. Applying the same operation to the almost-prime Dirichlet series defines functions $R_k$, with $R_1=R$. We prove absolute convergence, recover the classical fixed-order Selberg-Delange expansion, and identify the complementary Perron contribution to the exact count. A convergent incomp…
+- **A secondary term in the first moment of cubic $L$-functions over function fields** — Zi-Wei Hong (2026), arXiv:2610.33505; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $q$ be a fixed odd prime power with $q\equiv2\pmod3$. We study the first moment of primitive cubic Dirichlet $L$-functions over $\Fq(T)$, ordered by their genus. By averaging the rational sieve variable in the double Dirichlet series of Hong and Fang, we obtain meromorphic continuation beyond the secondary polar divisor. Combining this continuation with the cubic Gauss-sum residues computed by…
+- **Higher-order tangent and secant numbers, special-value integrals, and a common zero attractor** — Luc Ramsès Talla Waffo (2026), arXiv:2610.30208; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study two families of coefficients associated with powers of the tangent function and with products of the secant and tangent functions, and develop a unified treatment of the corresponding higher-order tangent and secant numbers. The first part establishes a common identity for even derivatives of $\tanh x$ and odd derivatives of $\operatorname{sech}x$. Combined with integral formulae for thes…
+- **Convergence and semisimplicity of big quantum cohomology of flag varieties** — Chang-Zheng Li, Zhao-Yang Liu, Tony Yue Yu, Chi Zhang (2026), arXiv:2610.28418; score 2, cited by 3
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove the folklore conjecture that the big quantum cohomology of a flag variety $G/P$ of general Lie type is convergent near the large-radius limit and is generically semisimple. The convergence relies on a slightly modified version of Iritani's reconstruction theorem, together with Cauchy's formula that avoids directly taking the non-equivariant limit at the origin. Generic semisimplicity foll…
+- **A Combinatorial Formula and a Hilbert Scheme Realization of a Rank-One Virasoro Irregular Conformal Block** — H. Nagoya (2026), arXiv:2610.39786; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For general central charge, we give a combinatorial formula and a geometric realization of the formal expansion of the rank-one Virasoro irregular conformal block of type $(0,0,1)$ at its irregular singular point. We realize the normalized block as a coefficientwise matrix element on the localized equivariant Hilbert--Fock space associated with Hilbert schemes of points on $\mathbb C^2$. At $c=1$,…
+- **Eremenko's conjecture on higher-order Briot--Bouquet equations** — Diego Marques (2026), arXiv:2610.19243; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The Briot--Bouquet theorem describes the meromorphic solutions of autonomous first-order algebraic differential equations. We prove Eremenko's conjecture extending it to all orders: if $f$ is meromorphic in $\mathbb{C}$ and $P(f,f^{(n)})=0$ for a nonzero polynomial $P$, then $f$ is rational, elliptic, a rational function of $e^{cz}$ with $c\neq 0$, or satisfies $f^{(n)}=af+b$. In particular, every…
+- **Uniform asymptotics and the Weil--Petersson constant** — Ke-Feng Liu, Hao Xu (2026), arXiv:2610.33752; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - In their celebrated work on the large-genus asymptotic expansion of Weil--Petersson volumes, Mirzakhani and Zograf left open the question of whether the Weil--Petersson constant satisfies $C_{\mathrm{WP}}=\pi^{-1/2}$. We resolve the conjecture affirmatively. Our strategy is to consider a family of spectral curves interpolating between $y=z-4z^3$ and $y=\sin(2\pi z)/(2\pi)$. For each fixed number $…
+- **An asymptotic Jensen-Polya criterion for GRH** — Ken Ono (2026), arXiv:2610.38870; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The Jensen--P\'olya criterion expresses the generalized Riemann hypothesis (GRH) for Dedekind zeta-functions as a real-rootedness condition on their Jensen polynomials. Previous asymptotic results require large shifts, while computations establish real-rootedness in the Riemann case through a finite range of degrees. Here we study the unshifted family as the degree tends to infinity. For every num…
+- **Archimedean Asai Zeta Integrals and Cohomological Test Vectors** — Bing-Chen Lin, Dong-Ming She (2026), arXiv:2610.38191; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We construct explicit test vectors in the minimal $U(n)$-types of cohomological principal series representations of $\mathrm{GL}_n(\mathbb C)$, together with Schwartz functions, for which the Flicker zeta integrals equal the corresponding Asai $L$-factors. Both the vectors and the Schwartz functions are independent of $s$, with all normalization constants given explicitly. We construct the vectors…
+- **CM Elliptic Analogue of the Coleman--Ihara Formula** — Yuki Goto, Shun Ishii (2026), arXiv:2610.21052; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The Soul\'{e} characters are Kummer characters constructed from cyclotomic units and also arising from the Galois action on the pro-$p$ geometric fundamental group of $\mathbb{P}^1\setminus\{0,1,\infty\}$. The Coleman--Ihara formula describes the restrictions of these characters to the local Galois group at $p$ as products of the Coates--Wiles homomorphisms and Kubota--Leopoldt $p$-adic $L$-values…
+- **From Z to all: cyclic sum rules for thermal CFT partition functions** — Arnav Advant, H. Anand, Nathan Benjamin, Abhijit Gadde (2026), arXiv:2611.05281; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The high-temperature expansion of twisted $S^{d-1}\times S^1$ partition functions of CFT$_d$, $d = 2\kappa$, has recently been shown to obey an infinite tower of universal constraints. We determine these constraints explicitly and demonstrate that they can be packaged into a single equation involving a large conformal diffeomorphism isomorphic to $\mathbb{Z}_{\kappa+1}$, which cyclically permutes …
+- **Conjugate Power Series of Ultralogarithm Branches** — S. Berezin (2026), arXiv:2611.23317; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We investigate multivalued solutions of the transcendental ultralogarithm equation $e^{aw} = 1 + a x e^{bw}$ for arbitrary real parameters $a>b>0$. A sector-based conjugation criterion is formulated and rigorously proved, reducing the technical two-dimensional indexing of conjugate master-series expansions inside ($|x|R$) the disk of convergence to a unified one-dimensional branch index $n \in Z$.…
+- **Analytic centralisers of quadratic germs and the Brjuno dichotomy** — Wen Si (2026), arXiv:2610.18667; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For $Q_\alpha(z)=e^{2\pi i\alpha}z+z^2$ with $\alpha$ irrational, we prove that the analytic centraliser of $Q_\alpha$ is trivial whenever $Q_\alpha$ is not analytically linearizable. Together with the quadratic Brjuno--Yoccoz theorem this gives a complete dichotomy, for the centraliser is infinite cyclic at the non-Brjuno parameters and conjugate to the group of nonzero complex dilations at the B…
+- **The super Weil-Petersson asymptotic expansion and the coefficients** — Xuan-Yu Huang, Ke-Feng Liu, Hao Xu (2026), arXiv:2611.06621; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We determine the universal constant in the large-genus asymptotic expansion of super Weil-Petersson volumes. The argument adopts the uniform-transport strategy for shifted theta intersection numbers. The uniform large-genus theorem for normalized BGW numbers of Guo-Norbury-Yang-Zagier determines the amplitude at a simpler endpoint. The result is $C=\pi^{-9/2}$. We give a proof of the Griguolo-Papa…
+- **On Khovanov local equivalence groups** — Robert Lipshitz (2026), arXiv:2610.37595; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Inspired by work in Seiberg--Witten and Heegaard Floer homology, Dunfield, Sch\"utz, and the author constructed an abelian"local equivalence group"built from pairs of chain complexes, and a homomorphism from the smooth concordance group to this group that uses the odd Khovanov complex and the Bar-Natan deformation of the even Khovanov complex. Lewark independently gave a related local equivalence …
+- **The pseudo-Riemannian spectral zeta function density on scattering manifolds** — Ashkan Sadat Kyaee (2026), arXiv:2610.05528; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study spectral zeta densities associated with complex powers of principally scalar Laplace-type operators on pseudo-Riemannian scattering spaces of mixed signature and arbitrary dimension. The construction extends, beyond the even-dimensional Lorentzian case, the local analysis of Feynman complex powers developed by Dang and Wrochna. Namely, for $\varepsilon>0$, we consider complex powers $(P\p…
+- **FLZ integrability in the't Hooft model** — A. Litvinov, Е. Ю. Шестопалов, N. Slavnov (2026), arXiv:2611.21787; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the't Hooft equation describing mesons in large-$N_c$ two-dimensional QCD with arbitrary unequal quark masses. Using its Fredholm formulation and the associated Baxter finite-difference equation, we investigate the relations between spectral determinants and canonical Baxter $Q$-functions. We derive special-point identities for the Baxter solutions by exploiting finite-rank commutator rel…
+- **The asymptotic number of zonotopes** — Olivier Bodini, Théophile Buffière (2026), arXiv:2610.39900; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We provide a sharp estimate for the asymptotic number of lattice zonotopes inscribed in [0, n] d as n tends to infinity. Our estimate refines the logarithmic equivalent established by B{\'a}r{\'a}ny, Bureaux, and Lund when the sum of the generators of the zonotope is prescribed. As we shall see, the exponential part of our estimate is a polynomial of degree d in n 1/(d+1) , plus a term involving t…
+- **Local Factors in the BSD Conjecture: A Unified Statistical View** — David Kurniadi Angdinata, Kenny Lau, Ken Ono, A. Swaminathan (2026), arXiv:2610.10243; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For elliptic curves $E/\mathbb{Q}$ in short Weierstrass form \[ E=E(a_4,a_6): y^2=x^3+a_4x+a_6, \] we derive a multivariable Euler product generating function which encodes the Tamagawa product $Tam(E)=\prod_p c_p(E)$. Using this generating function, we compute limiting distributions, exact covariances, and moment and tail bounds for four important statistics on the Tamagawa number; for example we…
+- **Primitive Fourier Coefficients of Hermitian Klingen-Eisenstein Series** — Nobuki Takeda (2026), arXiv:2610.08370; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $E/F$ be a CM extension and let $1\le r<n$. We determine primitive Fourier coefficients of Hermitian Klingen-Eisenstein series on $\mathrm{U}_{n,n}$ induced from cusp forms on $\mathrm{U}_{r,r}$, at principal congruence level. Using the pullback formula for Hermitian Eisenstein series, we express a normalized primitive Fourier coefficient of a Klingen-Eisenstein series as the corresponding pri…
+- **Finite-radius Jensen and relative-entropy formulations of the Balazard--Saias--Yor criterion** — Henning Wunderlich (2026), arXiv:2610.10584; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We give two explicit reformulations of a Balazard--Saias--Yor type criterion for the Riemann hypothesis. First, Jensen's formula is applied to $u(s)=(s-1)\zeta(s)$ after mapping the unit disk onto $Re s<1/2$. For the normalization whose center corresponds to $s=-1/2$, the images $z_n=(4n-1)/(4n+3)$ of the trivial zeros yield a telescoping Jensen product. This isolates, at finite radius, the comple…
+- **Real-analytic actions of lattices in $\mathrm{SL}(n,\mathbb R)$ on compact $n$-manifolds** — F. Hertz, Zhi-Ren Wang (2026), arXiv:2611.27055; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We classify real-analytic actions of arbitrary lattices in $\mathrm{SL}(n,\mathbb R)$ on compact connected $n$-manifolds without boundary, $n\geq 3$, with no invariant-volume assumption. After finite-index restriction, the action has finite image, extends to a connected Lie group locally isomorphic to $\mathrm{SL}(n,\mathbb R)$ with an equivariant finite cover when needed, or is obtained by analyt…
+- **Finiteness of strongly reflective modular forms** — Jia-Lin Li, Hao-Wu Wang (2026), arXiv:2611.16819; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $\Gamma\subset\mathrm{O}^+(n,2)$ be a rational arithmetic group with $n\geq 3$. A non-constant modular form for $\Gamma$ is called strongly reflective if its zero divisor is a reduced union of mirrors of reflections in $\Gamma$. We show that, up to conjugation and multiplication by a nonzero scalar, there are only finitely many strongly reflective modular forms. As a consequence, we establish …
+- **Elliptic Gromov-Witten Invariants of Instanton Moduli** — Hsian-Hua Tseng, Xiao-Han Yan (2026), arXiv:2611.21173; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We calculate the genus $1$ Gromov-Witten invariants with one tautological divisor insertion of the moduli space $\mathcal{M}(r,n)$ of rank-$r$, $c_2=n$ torsion-free sheaves on $\mathbb{P}^2$ framed along the infinity divisor. As rational functions of the framing parameters, we determine the polar parts of these invariants by exploring the equivariant geometry of the Gieseker-Uhlenbeck map $\mathca…
+- **Central invariants for certain lattice hierarchies via generating kernels of bihamiltonian structures** — Kai Liu, Hao-Nan Qu, Chao-Zhong Wu (2026), arXiv:2611.39415; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For any positive integer $n$, we prove that the central invariants of the bihamiltonian structure for the $(n,1)$-type rational reduction of the 2D-Toda hierarchy are equal to $\frac{1}{24}$. Our method is based on certain generating kernels of bihamiltonian structures, which admit closed-form expressions in terms of the symbol of Lax operator, and encode the deformation data needed to compute the…
+- **$q$-deformed Weil-Petersson volumes from the spectral edge of DSSYK and supersymmetric extensions** — Wasif Ahmed, J. Naskar, Krishan Saraswat (2026), arXiv:2610.13899; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The $q$-deformed Weil-Petersson volumes of Do and Norbury are the top-degree parts of Okuyama's discrete volumes, which are defined by topological recursion on the spectral curve of the double-scaled SYK (DSSYK) model. We show that the same $q$-deformed volumes can also be obtained from a double-scaled matrix model whose disk density is found by zooming in on the soft edges of the DSSYK density. A…
+- **A linear independence criterion for $p$-adic Hurwitz zeta values at odd integers** — Makoto Kawashima, Anthony Poels (2026), arXiv:2610.15525; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - In this article, a new criterion is established to obtain the linear independence of some values of the $p$-adic Hurwitz zeta function at odd integers $s\geq 3$. We generalize a theorem of F.~Beukers, who gave, among others, an alternative proof---using Pad\'{e} approximation theory---of a result originally due to F.~Calegari on the irrationality of the $p$-adic Riemann zeta value $\zeta_p(3)$ for…
+- **Non-archimedean and hybrid dynamics of regular polynomial automorphisms** — Reimi Irokawa (2026), arXiv:2610.06821; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - In this paper, we study the weak limit of the invariant measures attached to an analytic family $\{f_t\}_{t\in\mathbb{D}^*}$ of regular polynomial automorphisms over $\mathbb{C}^N$ parametrized by the unit punctured disk which may degenerate at the origin, by using the techniques called hybrid spaces developed by Boucksom--Favre--Jonsson. For each $t$, the invariant measure $\mu_t$ is constructed …
+- **A Zero-Free Sum of Cauchy Kernels with Positive Coefficients** — Vladimir Shemyakov (2026), arXiv:2611.10492; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We construct a zero-free meromorphic function \[ f(z)=\sum_n\frac{c_n}{z-a_n},\qquad c_n>0,\qquad |a_n|\to\infty,\qquad \sum_{a_n\ne0}\frac{c_n}{|a_n|}<\infty, \] thereby disproving the Clunie--Eremenko--Rossi conjecture. The construction starts from a product of two rotated Airy functions. The zeros of this product are shifted simultaneously so that all residues of $f$ are positive. The poles lie…
+- **Graded Structures of $v$-adic Carlitz Multiple Polylogarithms and $v$-adic Multiple Zeta Values** — Hung-Chun Tsui (2026), arXiv:2610.25063; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - In this paper, we study $v$-adic Carlitz multiple polylogarithms and $v$-adic multiple zeta values. We prove that, for every finite place $v$ of $\mathbb{F}_q(\theta)$, the natural weight gives a graded structure on the algebras generated by these values. Moreover, we show that every $\overline{\mathbb{F}_q(\theta)}$-linear relation among these values arises from an $\mathbb{F}_q(\theta)$-linear r…
+- **A subfamily of $q$-starlike and $q$-bounded turning functions defined by subordination to the $k$-leaf polynomial** — Khalid M. K. Alshammari, A. Shammaky, T. Seoudy (2026), https://www.semanticscholar.org/paper/77d972a3a21307298e7dd4c93f5489dab3202210; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - In this work, we introduced a new subfamily $\mathcal{SR}_{q}\left(\lambda, k\right) $ of normalized analytic functions in the open unit disk, consisting of functions that were $q$-starlike and of $q$-bounded turning, defined via the $q$-difference operator and incorporating an $k$-leaf polynomial structure, thereby generalizing several classical subfamilies of holomorphic functions by unifying ge…
+- **Quantum symmetries and nimreps for an exotic exceptional modular invariant of F4 at level 6** — R. Coquereaux (2026), arXiv:2610.05449; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We revisit an old non-diagonal modular invariant of $F_4$ at level $6$, discovered in 1989. At the time of its discovery, it was noticed that it could not be obtained from a conformal embedding of affine Lie algebras. Later, it was shown that it can be obtained from an extension of a vertex operator algebra which is not of Lie type. To this modular invariant, one can attach a full CFT defined (or …
+- **Gamma conjecture II and explicit Stokes data for a quadric projective bundle** — Xiao-Bing Li (2026), arXiv:2610.13331; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the connection problem for the quantum differential equation of the Fano fourfold $X=\PP_{Q^3}(\OO\oplus\OO(1))$. The problem is to identify its canonical asymptotic solutions with exceptional objects and compute the associated Stokes data. We use exact Mellin--Bessel integral representations and uniform vector asymptotics on sectors wider than $\pi$, followed by analytic continuation tha…
+- **Residue formulas for equivariant Euler characteristics on parabolic $\mathrm{SL}_2$- and $\mathrm{SL}_3$-Higgs moduli spaces** — O. Trapeznikova (2026), arXiv:2611.39075; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We obtain explicit residue formulas for the equivariant Euler characteristics of line bundles and their twists by tautological $K$-theory classes on moduli spaces of stable strongly parabolic $\mathrm{SL}_2$- and $\mathrm{SL}_3$-Higgs bundles on a curve. For line bundles, these formulas provide an alternative to the equivariant Verlinde formula, which takes the form of a finite sum over the soluti…
+- **Improved Omega results for Riesz sums of a class of $L$-functions** — Arindam Roy, J. Sahoo, A. Vatwani (2026), arXiv:2611.28981; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We investigate a general class of $L$-functions satisfying functional equations with multiple gamma factors, and establish sharper lower bounds for the error terms associated with the Riesz sums of their coefficients. By integrating the resonance method with Riesz smoothing, we improve upon previously known omega results for the corresponding Riesz sums. We prove these estimates within a unified a…
+- **Arithmetic theta products and doubling at arbitrary level** — Tuo-Ping Du (2026), arXiv:2611.08243; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove an arithmetic doubling identity for the standard arithmetic theta series on $X_0(N)$ at arbitrary positive level, with constant $\psi(N)/24$ for the fixed genus-two Eisenstein series. The product comparison covers all pairs of integral indices. At rank zero, an explicit Epstein zeta correction agrees with the middle Bruhat orbit of the Eisenstein derivative. The common-component calculati…
+- **The top coefficient of the Links-Gould invariant is Murasugi-sum multiplicative** — C. Anghel, Daniel Neumann, R. van der Veen (2026), arXiv:2610.09354; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove that the Laurent polynomial in $\mathbb{Z}[q^{\pm 1}]$ that is the top coefficient of the Links-Gould invariant of the boundary of a Seifert surface is multiplicative under arbitrary Murasugi sums of minimal genus Seifert surfaces. This extends a previous result of the second and third authors which only holds for plumbing, i.e. 4-Murasugi sum. Our technique relies on quantum supergroup t…
+- **Rotation fixed points of undecorated braid varieties and fusion rings of affine Lie algebras** — Yuma Mizuno (2026), arXiv:2610.02034; score 2, cited by 0
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - Let $G$ be a simply connected semisimple algebraic group. On the (undecorated) braid variety associated with a power of a Coxeter element, there is a finite-order autoequivalence, called the Zamolodchikov transformation, induced by cyclic rotation of words. In this paper, we show that the coarse moduli space of the fixed-point stack of this autoequivalence is isomorphic to the spectrum of the fusi…
+- **Adjoint Reidemeister torsion of 3-manifolds with torus boundary for semisimple algebraic groups** — Tsukasa Ishibashi, Yuma Mizuno (2026), arXiv:2603.00816; score 2, cited by 0
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - Let $M$ be a compact oriented $3$-manifold with boundary consisting of tori, and let $G$ be a semisimple algebraic group. We define the adjoint torsion function on the moduli stack of $G$-local systems on $M$ satisfying a certain regularity condition, extending the construction by Porti for $G = \mathrm{SL}_2$. When $M$ is a cusped hyperbolic manifold, we prove that the local system associated wit…
+- **From Chebyshev to Primorials: Establishing the Riemann Hypothesis** — Frank Vega (2025), https://www.semanticscholar.org/paper/9d8547c28e1061313f7575f98ce6cd8e6aa92e85; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The Riemann Hypothesis, one of the most celebrated open problems in mathematics, asserts that all non-trivial zeros of the Riemann zeta function lie on the critical line \( \Re(s) = \frac{1}{2} \) and has profound consequences for the distribution of prime numbers. Since Riemann's original 1859 paper, a vast body of work has attempted to settle the question, frequently by examining the asymptotic …
+- **Odd unimodal sequences** — Kathrin Bringmann, Jeremy Lovejoy (2025), https://www.semanticscholar.org/paper/d146718afcc109ddd3b03f49a50d9f25a8d211bf; score 2, cited by 5
+  - via: cites: Torus knots and quantum modular forms
+  - . In this paper we study odd unimodal and odd strongly unimodal sequences. We use q -series methods to (cid:28)nd several fundamental generating functions. Employing the Euler(cid:21)Maclaurin summation formula we obtain the asymptotic main term for both types of sequences. We also (cid:28)nd families of congruences modulo 4 for the number of odd strongly unimodal sequences.
+- **Hypergeometric series, lemniscate functions, q-extensions and Jacobi elliptic functions** — M. Cantarini (2024), https://www.semanticscholar.org/paper/de4cc977555bf30cf0e994bd283b530a484ef957; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we provide a solution to an open problem posed by Campbell and Chu [12] concerning the explicit evaluation of a constant known as the 'lemniscate-like constant.' We demonstrate that by utilizing tools related to the primary Jacobi elliptic functions, we can derive a closed-form expression in terms of q-generalizations of Zeta and Polylogarithm functions and well-known mathematical c…
+- **Overpartitions with Separated Overlined Parts and Non-overlined Parts** — Y.-H. Chen, T. Y. He, Y. Hu, Y.-X. Xie (2024), arXiv:2412.16941; score 2, cited by 2
+  - via: cites: q-Identities for Maass waveforms
+  - Recently, Andrews considered the partitions with parts separated by parity, in which parts of a given parity are all smaller than those of the other parity. Inspired from the partitions with parts separated by parity, we investigate the overpartitions with separated overlined parts and non-overlined parts, in which the sizes of overlined parts (resp. non-overlined parts) are greater than or equal …
+- **The 3d-index of the 3d-skein module via the quantum trace map** — Stavros Garoufalidis, Tao Yu (2024), arXiv:2406.04918; score 2, cited by 2
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - We define a map from the skein module of a cusped hyperbolic 3-manifold to the ring of Laurent series in one variable with integer coefficients that satisfies two properties: its evaluation at peripheral curves coincides with the Dimofte--Gaiotto--Gukov 3d-index, and it factors through the 3d-quantum trace map associated to a suitable ideal triangulation of the manifold. The map fulfills a supersy…
+- **On the Constant Terms of Certain Laurent Series** — Barry Brent (2023), https://www.semanticscholar.org/paper/eeb52cbcc3ca15fb40f0b358f6968264a8fb12c6; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study the divisibility properties of the constant terms of certain meromorphic modular forms for Hecke groups and relate those properties to several O.E.I.S. sequences and several other sequences, the members of which appear in congruences of Ramanujan. At the end of the article, we construct from elementary arithmetic functions some meromorphic but not necessarily modular functions and study t…
+- **Odd unimodal sequeneces** — Kathrin Bringmann, Jeremy Lovejoy (2023), arXiv:2308.11556; score 2, cited by 1
+  - via: cites: Torus knots and quantum modular forms
+  - In this paper we study odd unimodal and odd strongly unimodal sequences. We use $q$-series methods to find several fundamental generating functions. Employing the Euler--Maclaurin summation formula we obtain the asymptotic main term for both types of sequences. We also find families of congruences modulo $4$ for the number of odd strongly unimodal sequences.
+- **On the A 2 Andrews–Schilling–Warnaar identities** — S. Kanade (2023), https://www.semanticscholar.org/paper/ddffa47b7eb8b0f45a7c1b5a6a756b61c6810507; score 2, cited by 1
+  - via: cites: Torus knots and quantum modular forms
+- **Hyperbolic 3-manifolds, the Bloch group, and the work of Walter Neumann** — Stavros Garoufalidis, D. Zagier (2023), arXiv:2304.12545; score 2, cited by 1
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - This is an article about the work of Walter Neumann on hyperbolic geometry, ideal triangulations of 3-manifolds, the volume and Chern-Simons invariants of 3-manifolds and their elements of the the Bloch group. The article focuses on the relations of these classical invariants and the impact of Neumann's work to quantum topology and to mathematical physics.
+- **TEICHM ¨ULLER TQFT PERTURBATION THEORY** — Stavros Garoufalidis, Matthias Storzer, Campbell Wheeler (2023), https://www.semanticscholar.org/paper/0372a867ea5428299a8b4fef12bc0a8435a5d729; score 2, cited by 1
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+- **Hypergeometrically Represented Responsive and Reliable Cloud Service Model for Personal and Private Clouds** — Rohit Sharma, Prateek Gupta, Raghuraj Singh (2022), https://www.semanticscholar.org/paper/7a4c2cbbdce1f99c18a37630bbc3cf80e49047cb; score 2, cited by 1
+  - via: cites: On some special families of $q$-hypergeometric Maa
+- **Hook length and symplectic content in partitions** — T. Amdeberhan, G. Andrews, Cristina M. Ballantine (2022), arXiv:2205.07322; score 2, cited by 3
+  - via: cites: Partitions and indefinite quadratic forms
+  - The dimension of an irreducible representation of $GL(n,\mathbb{C})$, $Sp(2n)$, or $SO(n)$ is given by the respective hook-length and content formulas for the corresponding partition. The first author, inspired by the Nekrasov-Okounkov formula, conjectured combinatorial interpretations of analogous expressions involving hook-lengths and symplectic/orthogonal contents. We prove special cases of the…
+- **Number of partitions of n with a given parity of the smallest part** — Damanvir Singh Binner (2022), arXiv:2204.07218; score 2, cited by 1
+  - via: cites: Partitions and indefinite quadratic forms
+  - We obtain a combinatorial proof of a surprising weighted partition equality of Berkovich and Uncu. Our proof naturally leads to a formula for the number of partitions of n with a given parity of the smallest part, in terms of S ( i ), the number of partitions of i into distinct parts with even rank minus the number with odd rank, for which there is an almost closed formula by Andrews, Dyson and Hi…
+- **Differential expansion for antiparallel triple pretzels: the way the factorization is deformed** — A. Morozov, N. Tselousov (2022), arXiv:2205.12238; score 2, cited by 8
+  - via: cites: Torus knots and quantum modular forms
+  - For a peculiar family of double braid knots there is a remarkable factorization formula for the coefficients of the differential (cyclotomic) expansion (DE), which nowadays is widely used to construct the exclusive Racah matrices S and S¯\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usep…
+- **Evolution properties of the knot’s defect** — A. Morozov, N. Tselousov (2022), arXiv:2204.05977; score 2, cited by 3
+  - via: cites: Torus knots and quantum modular forms
+  - The defect of differential (cyclotomic) expansion for colored HOMFLY-PT polynomials is conjectured to be invariant under any antiparallel evolution and change linearly with the evolution in any parallel direction. In other words, each R\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepac…
+- **Asymptotically multiplicative quantum invariants** — Stavros Garoufalidis, Seokbeom Yoon (2022), arXiv:2211.00270; score 2, cited by 1
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - The Euler characteristic and the volume are two best-known multiplicative invariants of manifolds under finite covers. On the other hand, quantum invariants of 3-manifolds are not multiplicative. We show that a perturbative power series, introduced by Dimofte and the first author and shown to be a topological invariant of cusped hyperbolic 3-manifolds by Storzer--Wheeler and the first author, and …
+- **Minimal excludant over partitions into distinct parts** — Prabhsimar Kaur, Subhash Chand Bhoria, Pramod Eyyunni, B. Maji (2021), arXiv:2105.13875; score 2, cited by 18
+  - via: cites: Partitions and indefinite quadratic forms
+  - . The average size of the “smallest gap” of a partition was studied by Grabner and Knopfmacher in 2006. Recently, Andrews and Newman, motivated by the work of Fraenkel and Peled, studied the concept of the “smallest gap” under the name “minimal excludant” of a partition and rediscovered a result of Grabner and Knopfmacher. In the present paper, we study the sum of the minimal excludants over parti…
+- **On weighted overpartitions related to some q-series in Ramanujan’s lost notebook** — Byungchan Kim, Eunmi Kim, Jeremy Lovejoy (2021), https://www.semanticscholar.org/paper/cb32a288837033a40e5eb7d41b83aa4e7c7761c1; score 2, cited by 9
+  - via: cites: Partitions and indefinite quadratic forms
+  - Motivated by certain [Formula: see text]-series of Ramanujan, we examine two overpartition difference functions. We give both combinatorial and asymptotic formulas for the differences and show that they are always positive. We also briefly discuss similar differences for some other types of partitions. Our main tools are elementary [Formula: see text]-series transformations and Ingham’s Tauberian …
+- **Galois theoretic study on simultaneous representation of primes by binary quadratic forms** — Hiroto Horiba, Masanari Kida, Genki Koda (2020), https://www.semanticscholar.org/paper/a4a94c8cb9c58dd88c12535f6234bddfa880905a; score 2, cited by 1
+  - via: cites: Partitions and indefinite quadratic forms
+  - Abstract We study intrinsic Galois structure behind theorems by Kaplansky, Brink, and Mortenson on simultaneous representation of primes by binary quadratic forms with different discriminants. This study brings new theorems like theirs also in indefinite quadratic forms.
+- **N=2 superconformal characters as the residue of sl̂(2|1) affine Lie superalgebra characters by defining a new vocabulary for Jacobi theta functions** — M. Bahraminasab, M. Ghominejad (2020), https://www.semanticscholar.org/paper/21d5bfe443f9f757c5d4055d061021c262491c94; score 2, cited by 1
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Abstract In this paper, by defining a new vocabulary for Jacobi theta functions, namely “spectral theta functions”, we show that how remarkably the N = 2 superconformal characters are extracted by imposing a residue calculation on s l ( 2 | 1 ) affine Lie superalgebra characters in their non-unitary (non-trivial) cases. Therefore, to have more versatility in conformal quantum field theory context,…
+- **C O ] 1 5 M ay 2 01 9 Partitions and the maximal excludant** — Shane Chern (2019), https://www.semanticscholar.org/paper/af5fad49126ff84c62a91368e8572be8c4d381b3; score 2, cited by 0
+  - via: cites: q-Identities for Maass waveforms
+- **Asymptotics and statistics on Fishburn matrices and their generalizations** — Hsien-Kuei Hwang, E. Y. Jin (2019), arXiv:1911.06690; score 2, cited by 6
+  - via: cites: Partitions and indefinite quadratic forms
+  - A direct saddle-point analysis (without relying on any modular forms, identities or functional equations) is developed to establish the asymptotics of Fishburn matrices and a large number of other variants with a similar sum of-finite-product form for their (formal) general functions. In addition to solving some conjectures, the application of our saddle-point approach to the distributional aspect…
+- **Some Elementary Partition Inequalities and Their Implications** — A. Berkovich, A. Uncu (2019), https://www.semanticscholar.org/paper/386e39ef0834d97037904d58d6562357b167ed11; score 2, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+  - We prove various inequalities between the number of partitions with the bound on the largest part and some restrictions on occurrences of parts. We explore many interesting consequences of these partition inequalities. In particular, we show that for L≥1\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage…
+- **Vanishing of the coefficients of a half Lerch sum** — Shi-Chao Chen (2019), https://www.semanticscholar.org/paper/cc52d40cc332bbb2016e7fb3e0dc17fda4799b96; score 2, cited by 1
+  - via: cites: Partitions and indefinite quadratic forms
+  - We consider the vanishing problem on a [Formula: see text]-series related to Lerch sum and the first moment of crank partitions and overpartitions. We prove that almost all of the coefficients of this series vanish. We also bound the small values of the coefficients, which improve recent work of Xiong.
+- **Quantum Jacobi forms in number theory, topology, and mathematical physics** — Amanda Folsom (2019), https://www.semanticscholar.org/paper/0b48107e97bfd2845b927dca56857e16f3fcc126; score 2, cited by 9
+  - via: cites: Torus knots and quantum modular forms
+- **Vafa–Witten Theory and Iterated Integrals of Modular Forms** — Jan Manschot (2019), https://www.semanticscholar.org/paper/c8d3e53754a355b1e48b5359d848ce3260f57534; score 2, cited by 0
+  - via: cites: Torus knots and quantum modular forms
+- **Sequences, q-multinomial Identities, Integer Partitions with Kinds, and Generalized Galois Numbers** — Adrian Avalos, M. Bly (2019), arXiv:1910.11286; score 2, cited by 3
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Using sequences of finite length with positive integer entries and the inversion statistic on such sequences, a collection of binomial and multinomial identities are extended to their q-analog form via combinatorial proofs. Using the major index statistic on sequences, a connection between finite differences of the coefficients of generalized Galois numbers and integer partitions with kinds is est…
+- **Partition implications of a three-parameter q-series identity** — Atul Dixit, B. Maji (2018), arXiv:1806.04424; score 2, cited by 13
+  - via: cites: Partitions and indefinite quadratic forms
+  - A generalization of a beautiful q-series identity found in the unorganized portion of Ramanujan’s second and third notebooks is obtained. As a consequence, we derive a three-parameter identity which is a rich source of partition-theoretic information. In particular, we use this identity to obtain a generalization of a recent result of Andrews et al., which itself generalizes the famous result of F…
+- **Modular forms and Quantum knot invariants** — K. Hikami (2018), https://www.semanticscholar.org/paper/a98d960c9609c6d5a5a1b92d67c2b58c0a0d3d5c; score 2, cited by 0
+  - via: cites: Torus knots and quantum modular forms
+- **Temperature-reflection II: Modular Invariance and T-reflection** — David A. McGady (2018), arXiv:1806.09873; score 2, cited by 6
+  - via: cites: Partial theta functions and mock modular forms as 
+  - In this paper, we present robust evidence that general finite temperature quantum field theory (QFT) path integrals are invariant under reflecting temperatures to negative values (T-reflection), up to a possible anomaly phase. Our main focus is on two-dimensional conformal field theories (2d CFTs) on the two-torus. Modular invariance for 2d CFT path integrals follows from demanding invariance unde…
+- **A glimpse of 2D and 3D quantum field theories through number theory** — F. Ferrari (2018), https://www.semanticscholar.org/paper/895d112d13f3c953c378a832662aa02fd781cfb4; score 2, cited by 1
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Ramanujan’s Last Letter to Hardy** — G. Andrews, B. Berndt (2018), https://www.semanticscholar.org/paper/4e1988cc97a59a141672530aa1ebb44536ccefb4; score 2, cited by 0
+  - via: cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+- **Some Elementary Partition Inequalities and Their Implications** — A. Berkovich, A. Uncu (2017), arXiv:1708.01957; score 2, cited by 37
+  - via: cites: Partitions and indefinite quadratic forms
+  - We prove various inequalities between the number of partitions with the bound on the largest part and some restrictions on occurrences of parts. We explore many interesting consequences of these partition inequalities. In particular, we show that for $$L\ge 1$$L≥1, the number of partitions with $$l-s \le L$$l-s≤L and $$s=1$$s=1 is greater than the number of partitions with $$l-s\le L$$l-s≤L and $$…
+- **Quantum Jacobi forms and finite evaluations of unimodal rank generating functions** — Kathrin Bringmann, Amanda Folsom (2016), https://www.semanticscholar.org/paper/194c3d351a0e3953b542b52a39ba87c1985ab503; score 2, cited by 18
+  - via: cites: Torus knots and quantum modular forms
+- **ON THE CLASS NUMBER FORMULA OF CERTAIN REAL QUADRATIC FIELDS** — K. Chakraborty, S. Kanemitsu, T. Kuzumaki (2015), https://www.semanticscholar.org/paper/f4e6094cb8bf16299e2f9763220036eb0eaa3327; score 2, cited by 4
+  - via: cites: q-Identities for Maass waveforms
+- **Congruence properties of some partition functions** — M. Tamba (2015), https://www.semanticscholar.org/paper/832fc9b9a98d69ea05f66a3973250a646df2bf26; score 2, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+- **Note on a Partition Function Which Assumes All Integral Values** — M. Tamba (2014), https://www.semanticscholar.org/paper/c7adb0f612cd9ec8f1ba6fab120f7f87535024ad; score 2, cited by 2
+  - via: cites: Partitions and indefinite quadratic forms
+- **SELF-CONJUGATE VECTOR PARTITIONS AND THE PARITY OF THE SPT-FUNCTION** — G. Andrews, F. Garvan, Jie Liang (2013), https://www.semanticscholar.org/paper/e6e214e0ee45cf86411d9d047b82d215fbc7f987; score 2, cited by 47
+  - via: cites: Partitions and indefinite quadratic forms
+- **˜ÓŒº‡‰ Ì‡ `œºª‡æŒ‡Ú‡ ‡Œ‡‰ÂÏˇ Ì‡ Ì‡ÛŒÚÂ Comptes rendus de l'Academie bulgare des Sciences** — V. Kostov (2013), https://www.semanticscholar.org/paper/566100a9273f57816f26f8126c2b0c0792ff6487; score 2, cited by 1
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Combinatorial interpretations of congruences for the spt-function** — G. Andrews, F. Garvan, Jie Liang (2012), https://www.semanticscholar.org/paper/bcba13cf10e5ff794a1e211511e195c80516f04d; score 2, cited by 45
+  - via: cites: Partitions and indefinite quadratic forms
+- **Combinatorial interpretations of congruences for the spt-function** — G. Andrews, F. Garvan, Jie Liang (2012), https://www.semanticscholar.org/paper/71ce4394ac90c1cf012176e544ddac8b86539a01; score 2, cited by 2
+  - via: cites: Partitions and indefinite quadratic forms
+- **On the modularity of the unified WRT invariants of certain Seifert manifolds** — Kathrin Bringmann, K. Hikami, Jeremy Lovejoy (2011), https://www.semanticscholar.org/paper/90c433d206a4f1663d7647ef19bbfa3d359b0af2; score 2, cited by 28
+  - via: cites: Partitions and indefinite quadratic forms
+- **ON CURIOUS GENERATING FUNCTIONS FOR VALUES OF L-FUNCTIONS** — A. Patkowski (2010), https://www.semanticscholar.org/paper/d8509b89fd299a3aaf3de1e34056d8a077ffd5e9; score 2, cited by 7
+  - via: cites: Partitions and indefinite quadratic forms
+- **New identities involving sums of the tails related to real quadratic fields** — Kathrin Bringmann, B. Kane (2010), https://www.semanticscholar.org/paper/e07d19dbe3b1c1862838da31828f8a19842e2b1e; score 2, cited by 7
+  - via: cites: Partitions and indefinite quadratic forms
+- **A note on the rank parity function** — A. Patkowski (2010), https://www.semanticscholar.org/paper/ea4926f9628a7e421425fc4a6a1fd02b066110de; score 2, cited by 9
+  - via: cites: Partitions and indefinite quadratic forms
+- **Manifestations of the Parseval identity** — K. Chakraborty, S. Kanemitsu, Jinhon Li, Xiaohan-H. Wang (2009), https://www.semanticscholar.org/paper/aa62efc35579672e13447e52725b2f7c9e21dea1; score 2, cited by 2
+  - via: cites: q-Identities for Maass waveforms
+- **ON THE UNIFIED WRT INVARIANTS OF TWO SEIFERT MANIFOLDS** — K. Hikami, Jeremy Lovejoy (2009), https://www.semanticscholar.org/paper/f4058ead9cec507d053f88a049efe916bf5f27f3; score 2, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+- **Partitions With Distinct Evens** — G. Andrews (2009), https://www.semanticscholar.org/paper/e3ea8a122ff9a2e9f9173a17ec92858e6a0f3226; score 2, cited by 26
+  - via: cites: Partitions and indefinite quadratic forms
+- **Evaluation of Spannenintegrals of the product of zeta-functions** — S. Kanemitsu, Y. Tanigawa, Junhai Zhang (2008), https://www.semanticscholar.org/paper/afa15c6cfb46140d72295a6e750aa2f3e3d79df7; score 2, cited by 4
+  - via: cites: q-Identities for Maass waveforms
+- **Your hit parade: The top ten most fascinating formulas in Ramanujan's lost notebook** — G. Andrews, B. Berndt (2008), https://www.semanticscholar.org/paper/d2603b7536d8d9a25ce3fe5e1251b36d908ef0e2; score 2, cited by 14
+  - via: cites: Partitions and indefinite quadratic forms
+- **Chapter 2 Partitions With Distinct Evens** — G. Andrews (2008), https://www.semanticscholar.org/paper/31b4d0d3ab52ae8afa83a94f393c9dd66bfcfe30; score 2, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+- **A FAMILY OF LACUNARY PARTITION FUNCTIONS** — A. Patkowski (2008), https://www.semanticscholar.org/paper/4f6f9e43e3e769748ed8d2393e9cd9da9aa58618; score 2, cited by 6
+  - via: cites: Partitions and indefinite quadratic forms
+- **Generalizations of Ramanujan's reciprocity theorem and their applications** — Soon-Yi Kang (2007), https://www.semanticscholar.org/paper/40928b090eea2a1b4eec7d76988b059668544245; score 2, cited by 30
+  - via: cites: Partitions and indefinite quadratic forms
+- **OVERPARTITION PAIRS** — L'Institut Fourier, Jeremy Lovejoy (2006), https://www.semanticscholar.org/paper/c6a0a427cdd73f5e2447240d32efb1abd19f397c; score 2, cited by 26
+  - via: cites: Partitions and indefinite quadratic forms
+- **Weighted forms of Euler's theorem** — William Y. C. Chen, K. Q. Ji (2005), arXiv:math/0510121; score 2, cited by 17
+  - via: cites: Partitions and indefinite quadratic forms
+  - In answer to a question of Andrews about finding combinatorial proofs of two identities in Ramanujan's ''lost'' notebook, we obtain weighted forms of Euler's theorem on partitions with odd parts and distinct parts. This work is inspired by the insight of Andrews on the connection between Ramanujan's identities and Euler's theorem. Our combinatorial formulations of Ramanujan's identities rely on th…
+- **Rank and Conjugation for a Second Frobenius Representation of an Overpartition** — Jeremy Lovejoy (2005), https://www.semanticscholar.org/paper/e8fbdfacc8d8a264bed9714904e4a5a655098379; score 2, cited by 106
+  - via: cites: Partitions and indefinite quadratic forms
+- **Rank and Conjugation for the Frobenius Representation of an Overpartition** — Jeremy Lovejoy (2005), https://www.semanticscholar.org/paper/87d4c9e27a44b3709577e475e3233904718435d3; score 2, cited by 108
+  - via: cites: Partitions and indefinite quadratic forms
+- **Partition congruences by involutions** — C. Bessenrodt, I. Pak (2004), https://www.semanticscholar.org/paper/9446166a1e94b695cfc2f9350eb08f70d9ef71d1; score 2, cited by 25
+  - via: cites: Partitions and indefinite quadratic forms
+- **Characters and q-series in Q2** — Daniel Corson, David Favero, Kate Liesinger, Sarah Zubairy (2004), https://www.semanticscholar.org/paper/cea85a0bcf670b9e5261efbb524a7bc61e387f46; score 2, cited by 39
+  - via: cites: Partitions and indefinite quadratic forms
+- **Characters and q-series in Q ffiffiffi p** — Daniel Corson, David Favero, Kate Liesinger, Sarah Zubairy (2004), https://www.semanticscholar.org/paper/517dac333960fb42f3fed9c764c05d5cf8dab279; score 2, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+- **A Bailey lattice** — Jeremy Lovejoy (2003), https://www.semanticscholar.org/paper/139d03d514c1e1ab5a8803884d6c766ac29ede5c; score 2, cited by 95
+  - via: cites: Partitions and indefinite quadratic forms
+- **More lacunary partition functions** — Jeremy Lovejoy (2003), https://www.semanticscholar.org/paper/a3d99def0ea009163f9857ef99e0b65332a47ee4; score 2, cited by 6
+  - via: cites: Partitions and indefinite quadratic forms
+- **Bailey’s Transform, Lemma, Chains and Tree** — G. Andrews (2001), https://www.semanticscholar.org/paper/b82ca3f09bcb488db6f442f52cd68174256fd25e; score 2, cited by 98
+  - via: cites: Partitions and indefinite quadratic forms
+- **Some Debts I Owe** — G. Andrews (2001), https://www.semanticscholar.org/paper/0f5d3f560043daff0bab52df953f7490d37bf9c8; score 2, cited by 3
+  - via: cites: Partitions and indefinite quadratic forms
+- **FROM CONFIGURATION SUMS AND FRACTIONAL-LEVEL STRING FUNCTIONS TO** — A. Schilling, S. O. Warnaar (1999), https://www.semanticscholar.org/paper/dfd2318bf13cc168d6b1476cbd27a654685cf03a; score 2, cited by 2
+  - via: cites: Partitions and indefinite quadratic forms
+- **Balanced3ϕ2Summation Theorems forU(n) Basic Hypergeometric Series** — S. C. Milne (1997), https://www.semanticscholar.org/paper/8b4a9f8ce06f368f1a5624c96f89f2e7cef398b4; score 2, cited by 65
+  - via: cites: Partitions and indefinite quadratic forms
+- **Consequences of the Al and Cl Bailey transform and Bailey lemma** — S. C. Milne, G. M. Lilly (1995), https://www.semanticscholar.org/paper/dbca305970aa1b3f861f2a8502c069a05ff59ea5; score 2, cited by 72
+  - via: cites: Partitions and indefinite quadratic forms
+- **TheCℓ Bailey transform and Bailey lemma** — Gleen M. Lilly, S. C. Milne (1993), https://www.semanticscholar.org/paper/1f331a8430f6395c3b884142ba635a5676e379d8; score 2, cited by 38
+  - via: cites: Partitions and indefinite quadratic forms
+- **Note on a partition function** — M. Tamba (1992), https://www.semanticscholar.org/paper/412147abf938b1990186d1c1263ddcb395c9539b; score 2, cited by 2
+  - via: cites: Partitions and indefinite quadratic forms
+- **Bailey chains and generalized lambert series: I. Four identities of Ramanujan** — G. Andrews (1992), https://www.semanticscholar.org/paper/a99f3c3f611b5d45a403db38f617e32559fe4e89; score 2, cited by 39
+  - via: cites: Partitions and indefinite quadratic forms
+- **On a partition function which assumes all integral values** — M. Tamba (1992), https://www.semanticscholar.org/paper/52a29d9489de3943996d3c938aec469ee75c0277; score 2, cited by 4
+  - via: cites: Partitions and indefinite quadratic forms
+- **THE At AND Q BAILEY TRANSFORM AND LEMMA** — S. C. Milne, G. M. Lilly (1992), https://www.semanticscholar.org/paper/7024d5526f6ed2485433c8162c7ad2daee2836eb; score 2, cited by 22
+  - via: cites: Partitions and indefinite quadratic forms
+- **Ramanujan and hypergeometric and basic hypergeometric series** — R. Askey (1990), https://www.semanticscholar.org/paper/4548d98ac989566041a23b606e21734aef1729b8; score 2, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+- **Ramanujan—100 years old (fashioned) or 100 years new (fangled)?** — B. Berndt (1988), https://www.semanticscholar.org/paper/88f671ceed47d29c81a763f7ab16fb59fcb5b303; score 2, cited by 1
+  - via: cites: Partitions and indefinite quadratic forms
+- **The Birch and Swinnerton-Dyer Conjecture and Related Problems** — Ashay A. Burungale, Ana Caraiana (None), https://www.semanticscholar.org/paper/df37c2948df889286134c5ca1a1084ec02069a55; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+- **CONGRUENCE RELATIONS CONNECTING TATE–SHAFAREVICH GROUPS WITH BERNOULLI–HURWITZ NUMBERS BY ELLIPTIC GAUSS SUMS IN THE EISENSTEIN INTEGERS CASE** — Akihiro Goto (None), https://www.semanticscholar.org/paper/490cfe80571414f5b6fd131898acd8cb78164575; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+- **ON A HYPERELLIPTIC CURVE: AN ELEMENTARY ACCOUNT** — Felipe Albino, Dos Santos, Guillaume Byamwezi Munigwa (None), https://www.semanticscholar.org/paper/77e01323e362955a59f31a1d54f2a078af67749e; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+- **A NOTE ON THE RAMIFICATION CHARACTER, RAMIFICATION POLYNOMIALS AND ASSOCIATED DIRICHLET L-FUNCTION** —  (None), https://www.semanticscholar.org/paper/0266348cc69b7e54ab8f149bc796aca6d471ad1a; score 2, cited by 0
+  - via: rec: BLR Maass forms and q -> 1/q
+- **On Some Partitions Related to Q(** — A. Patkowski (None), https://www.semanticscholar.org/paper/bb5cf8d62f8abce06538a9dec94b7bec31191e9e; score 2, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms
+- **ANNALES DE L’INSTITUT FOURIER** —  (None), https://www.semanticscholar.org/paper/4b6c84fc949159074f64e96cc278dc3a91a49b96; score 2, cited by 0
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+- **ANNALES DE L’INSTITUT FOURIER** —  (None), https://www.semanticscholar.org/paper/053146189bf4c40cc1b9f4bf8561d48c6ba95835; score 2, cited by 0
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+
+## Already in docs/library.md
+
+- **Oscillating asymptotics and conjectures of Andrews** — Amanda Folsom, Joshua Males, Larry Rolen, Matthias Storzer (2023), arXiv:2305.16654; score 26, cited by 4
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: On a relation between certain $q$-hypergeometric s; cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part I:; cites: q-Identities for Maass waveforms
+  - In 1986, Andrews (Am Math Mon 93(9):708–711, 1986; Adv Math 61(2):156–164, 1986) studied the function σ(q)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\sigma (q)$$\end{document} from Ramanujan’s “Lost” Notebook, and…
+- **Mock Modularity, Resurgence, and Dual False Theta Functions** — Mrunmay Jagadale (2026), arXiv:2610.00516; score 16, cited by 1
+  - via: cites: Quantum Modular Forms and Resurgence
+  - The $\hat{Z}$ invariant of a three-manifold $M_{3}$, a half-index of the $3d$ $\mathcal{N}=2$ theory $T[M_{3}]$, is well understood for negative-definite plumbed three-manifolds. For orientation-reversed manifolds, however, the known formulas fail to produce $q$-series, and making sense of the operation $q \rightarrow q^{-1}$ remains a central open problem. Seifert manifolds, whose $\hat{Z}$ invar…
+- **Rogers–Ramanujan type identities and Chebyshev polynomials of the third kind** — L. H. Sun (2021), arXiv:2112.13482; score 12, cited by 5
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - It is known that q -orthogonal polynomials play an important role in the field of q -series and special functions. While studying Dyson’s “favorite” identity of Rogers–Ramanujan type, Andrews pointed out that the classical orthogonal polynomials also have surprising applications in the world of q . By introducing Chebyshev polynomials of the third and the fourth kinds into Bailey pairs, Andrews de…
+- **Knots and Their Related $q$-Series** — Stavros Garoufalidis, D. Zagier (2023), arXiv:2304.09377; score 10, cited by 29
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We discuss a matrix of periodic holomorphic functions in the upper and lower half-plane which can be obtained from a factorization of an Andersen-Kashaev state integral of a knot complement with remarkable analytic and asymptotic properties that defines a ${\rm PSL}_2({\mathbb Z})$-cocycle on the space of matrix-valued piecewise analytic functions on the real numbers. We identify the corresponding…
+- **Antiquantum q-series identities and mock theta functions** — Amanda Folsom, David Metacarpa (2025), arXiv:2507.03824; score 9, cited by 1
+  - via: cites: q-Identities for Maass waveforms
+  - Ramanujan’s original definition of mock theta functions from 1920 involves their asymptotic behaviors at roots of unity on the boundary of the disk of convergence |q|<1\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$|q…
+- **Mock theta functions and related combinatorics** — Cristina M. Ballantine, Hannah E. Burson, Amanda Folsom, Chi-Yun Hsu (2022), arXiv:2202.03329; score 9, cited by 0
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper we add to the literature on the combinatorial nature of the mock theta functions, a collection of curious $q$-hypergeometric series introduced by Ramanujan in his last letter to Hardy in 1920, which we now know to be important examples of mock modular forms. Our work is inspired by Beck's conjecture, now a theorem of Andrews, related to Euler's identity: the excess of the number of p…
+- **A proof of the mod 4 unimodal sequence conjectures and related mock theta functions** — Rong Chen, F. Garvan (2020), arXiv:2010.14315; score 9, cited by 20
+  - via: cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms
+  - In 2012 Bryson, Ono, Pitman and Rhoades showed how the generating functions for certain strongly unimodal sequences are related to quantum modular and mock modular forms. They proved some parity results and conjectured some mod 4 congruences for the coefficients of these generating functions. In 2016 Kim, Lim and Lovejoy obtained similar results for odd-balanced unimodal sequences and made similar…
+- **Indefinite theta vectors and generalized Nahm sums of arbitrary rank** — Dan-Dan Chen, Si-Yu Yin (2026), arXiv:2610.00967; score 7, cited by 0
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - We construct indefinite theta representations for a family of signed generalized Nahm sums of arbitrary rank \(r\geq2\). After explicit normalization and boundary correction, one signed branch gives the even components of a \((2r-1)\)-component holomorphic theta vector associated with a lattice of signature \((1,1)\). Euler-type multiple sums provide the odd components, yielding formulas uniform i…
+- **Quantum modularity of mock theta functions of order 2** — Soon-Yi Kang (2017), https://www.semanticscholar.org/paper/35286b3090230461b9bf620ea3af2959a6901ec0; score 6, cited by 0
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Peacock patterns and resurgence in complex Chern–Simons theory** — Stavros Garoufalidis, Jie Gu, M. Mariño (2020), arXiv:2012.00062; score 6, cited by 29
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - The partition function of complex Chern–Simons theory on a 3-manifold with torus boundary reduces to a finite-dimensional state-integral which is a holomorphic function of a complexified Planck’s constant $$\tau $$ τ in the complex cut plane and an entire function of a complex parameter u . This gives rise to a vector of factorially divergent perturbative formal power series whose Stokes rays form…
+- **Representations of mock theta functions** — Dandan Chen, Liu-Quan Wang (2018), arXiv:1811.07686; score 5, cited by 21
+  - via: cites: Partitions and indefinite quadratic forms
+  - Motivated by the works of Liu, we provide a unified approach to find Appell-Lerch series and Hecke-type series representations for mock theta functions. We establish a number of parameterized identities with two parameters $a$ and $b$. Specializing the choices of $(a,b)$, we not only give various known and new representations for the mock theta functions of orders 2, 3, 5, 6 and 8, but also presen…
+- **Universal mock theta functions and two-variable Hecke–Rogers identities** — F. Garvan (2014), arXiv:1402.1884; score 5, cited by 26
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Ramanujan's Radial Limits and Mixed Mock Modular B
+  - We obtain two-variable Hecke–Rogers identities for three universal mock theta functions. This implies that many of Ramanujan’s mock theta functions, including all the third-order functions, have a Hecke–Rogers-type double sum representation. We find new generating function identities for the Dyson rank function, the overpartition rank function, the $$M2$$M2-rank function and related spt-crank func…
+- **q-series identities and values of certain L-functions** — G. Andrews, J. Urroz, Ken Ono (2001), https://www.semanticscholar.org/paper/caec5fc893e6a4c7811c116b2d697758218461f5; score 4, cited by 75
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Parity of coefficients of mock theta functions** — Liu-Quan Wang (2020), arXiv:2007.03664; score 3, cited by 14
+  - via: cites: Partitions and indefinite quadratic forms
+  - We study the parity of coefficients of classical mock theta functions. Suppose $g$ is a formal power series with integer coefficients, and let $c(g;n)$ be the coefficient of $q^n$ in its series expansion. We say that $g$ is of parity type $(a,1-a)$ if $c(g;n)$ takes even values with probability $a$ for $n\geq 0$. We show that among the 44 classical mock theta functions, 21 of them are of parity ty…
