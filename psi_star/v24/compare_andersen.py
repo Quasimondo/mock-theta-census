@@ -8,12 +8,14 @@ its components are, by (R1)-(R4) of v24:
   odd  h (= +-1, +-3 mod 10):  -(a_h X0(tau/2) + b_h z X0((tau+1)/2))/2 + completion  (z = e(1/240) resp. e(-71/240)).
 So the S-law of K, read on the components h = 2 and h = 14, is a law that sends X at -2/tau to X at tau/2: the law (Q2).
 
-  Normalisation: with V_{N,a} as printed (i sqrt(2N) times the integral; computed here in closed form with erfc and checked
-  against quadrature) the law fails by O(1). It holds exactly (to 30 digits) with completion terms (1/2N)·V on f0, f1, -(1/2N)·V·a_h/2
-  on F0, F1, and half of these on psi0, psi1, phi0, phi1. This was found by fitting one factor per class of h (the fit returns
-  1/120, 1/120, -1/120, -1/120 and 1/240, ..., residual 1e-29) and is then imposed. Whether the printed normalisation is a
-  misprint or a convention of Andersen 2016 that is not restated is not settled here; the holomorphic parts, the coefficients
-  a_h, b_h, the roots of unity and the Weil representation are as printed. (A first version of this script had (-q;q)_n
+  Normalisation. Vc below is i sqrt(2N) times the integral; the paper prints i/sqrt(2N) (checked on the rendered page 8; the
+  text extraction had lost the fraction bar, which first read as i sqrt(2N)), so the printed V_{N,a} is Vc/(2N) = Vc/120.
+  Footnote 3 of the paper (V against Zwegers' R) holds exactly with the printed V (`check_aa_footnote.py`). With the printed V
+  the law holds exactly (30 digits) for the completion terms +V on f0, f1 as printed, but -(1/2) a_h V on F0, F1 (printed: +),
+  and for H^(5,2) half of all of these. Found by fitting one factor per class of h (1/120, 1/120, -1/120, -1/120 for H^(5,1),
+  half for H^(5,2), residual 1e-29), then imposed. So, against the printed Lemma 2.4 (page 10, rendered and read): the sign of
+  the completion of F0, F1, and a factor 1/2 in the completions of psi0, psi1, phi0, phi1 (equivalently a factor 2 in their
+  holomorphic replacements). The holomorphic parts, a_h, b_h, the roots of unity and the Weil representation are as printed. (A first version of this script had (-q;q)_n
   computed as prod(1 - (-q)^k), which is wrong for even k; fixed. With it the fit had a residual of 1e-13.)
   1. Lemma 2.4 itself: K(-1/tau) = sqrt(tau) rho(S) K(tau) for all 120 components, numerically (all functions from their own
      q-series f0, f1, F0, F1, psi0, psi1, phi0, phi1; completions V_{60,h} in closed form with erfc), two points, 25 digits.

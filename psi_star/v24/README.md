@@ -13,3 +13,4 @@ Python 3 with numpy and mpmath. Run from inside this folder: `sh run_all.sh > ru
 - `common.py`, `a1_formula.py`, `c2_z1.py` (from v18), `n1_zroots.py` (from v22), `fad.py` (from v16), `run_all.sh`, `run_log.txt`.
 
 - `compare_andersen.py` (Claude Opus, 6 Dec 2026; 20 seconds): the law (Q2) of χ₀, χ₁ against Andersen–Anderson, arXiv:2509.02777, Lemma 2.4: the Weil-representation law of their two level-60 vectors (with the completion normalisation found by a fit, see the docstring), the reduction of ρ(S) to the matrix of (Q2), and the completed and holomorphic forms of (Q2). `run_log_compare_andersen.txt`.
+- `check_aa_footnote.py` (Claude Opus, 6 Dec 2026; seconds): footnote 3 of Andersen–Anderson, R_{k/N,1/2}(Nτ/2) = −e(−k/2N)(V_{N,k} + V_{N,N−k}), against Zwegers' R (Definition 4.1 of his thesis, as quoted by Chen–Yin): holds with the printed V (ratio 1/2N to the i√(2N) version, for N = 60, 42, 6). `run_log_aa_footnote.txt`.
