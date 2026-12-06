@@ -1,6 +1,6 @@
 # Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen
 
-**Research announcement. Draft v2, 6 December 2026.** (v1 of the same day had the same text with the formulas as plain text.)
+**Research announcement. Draft v3, 6 December 2026.** (v3 states the case k = 1 as a theorem of its own, Theorem B, with the two double sums written out; the theorem for every k is now Theorem C.)
 
 Mario Klingemann (direction), with AI models: the proofs were written mainly by Claude (Anthropic), with contributions from other models that are named in the repository; they were checked numerically by a second model (Claude Opus) with its own code, and read in part by a third (ChatGPT).
 
@@ -14,12 +14,13 @@ Mario Klingemann (direction), with AI models: the proofs were written mainly by 
 
 K. Bringmann, J. Lovejoy and L. Rolen (*On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783) attach vector-valued Maass forms of eigenvalue 1/4 to two families of q-hypergeometric series $F_1(k,\ell;q)$ and $F_3(k,\ell;q)$, which give the positive coefficients of $2k$ of the $k(k+1)$ components. They ask for q-hypergeometric interpretations of the negative coefficients, and of the coefficients of the other components.
 
-We announce two results for every $k\ge 1$.
+We announce three results.
 
 1. Every one of the $k(k+1)$ components has two q-hypergeometric series, $A_\alpha$ and $B_\alpha$, for its positive coefficients. They are the series $F_3$ and $F_1$ with one more Laurent polynomial in $q^n$ in the summand.
-2. The negative coefficients of every component are obtained from the same series read at $q=1/Q$: sum over the last index first, and replace the divergent sums that appear by two fixed power series of the case $k=1$ and the three-term relation between them ("the rule"). This holds for all $2k(k+1)$ series, with the same correction polynomial as on the positive side, read at $1/Q$.
+2. For $k=1$ the negative coefficients of both forms of the paper are q-hypergeometric double sums.
+3. For every $k$ the negative coefficients of every component are obtained from the same series read at $q=1/Q$: sum over the last index first, and replace the divergent sums that appear by the two double sums of $k=1$ and the three-term relation between them ("the rule"). This holds for all $2k(k+1)$ series, with the same correction polynomial as on the positive side, read at $1/Q$.
 
-The proof of 2 uses no identity of Rogers–Ramanujan or Andrews–Gordon type. It runs through finitized characters of the minimal models $M(k,k+1)$, the orthogonality of the continuous q-Hermite polynomials, and a folding of a double sum onto a cone.
+The proof of 3 uses no identity of Rogers–Ramanujan or Andrews–Gordon type. It runs through finitized characters of the minimal models $M(k,k+1)$, the orthogonality of the continuous q-Hermite polynomials, and a folding of a double sum onto a cone.
 
 ## 1. Setting
 
@@ -86,22 +87,39 @@ The proof uses the Bailey pairs of the paper; the polynomials $\varphi_\alpha$, 
 
 The series $A_\alpha$, $B_\alpha$ do not converge for $|q|>1$. At $q=1/Q$ their summands are $Q^{-n(n+1)}(Q)_n$, respectively $Q^{-n^2}(Q)_{n-1}$, times a Laurent polynomial in $Q^n$. Formally, the sums $s_j=\sum_{n\ge 0}Q^{jn}\,Q^{-n(n+1)}(Q)_n$ satisfy $s_j=1-Q^{j-1}s_{j-1}+Q^{j-2}s_{j-2}$.
 
-**The lattice values of k = 1.** Let $u_j\in\mathbb{Q}[[Q]]$ ($j\in\mathbb{Z}$) be the solution of
+**Two double sums.** Put
 
 ```math
 \begin{aligned}
-u_j&=1-Q^{j-1}u_{j-1}+Q^{j-2}u_{j-2},\\
-u_0&=-\mathcal{N}^{-}_{(3,1)},\qquad u_{-1}=-Q\,\mathcal{N}^{-}_{(1,1)}\qquad(\text{cone sums of }k=1).
+u_0&=\frac12\sum_{i,j\ge 0}\frac{(Q)_{i+j}^2}{(Q)_i\,(Q)_j}\,Q^{i+j+1},\\
+u_{-1}&=-\frac{Q}{2}\Big(1-\sum_{\substack{i,j\ge 0\\ i+j\ge 1}}\frac{(Q)_{i+j-1}\,(Q)_{i+j}}{(Q)_i\,(Q)_j}\,Q^{i+j}\Big),
 \end{aligned}
 ```
 
-So $u_0$ and $u_{-1}$ are, up to sign and a power of $Q$, the two series of negative coefficients of the case $k=1$. In closed form
+two power series in $Q$ with half-integral coefficients ($u_0=\tfrac12 Q+Q^2+\tfrac12 Q^3+\dots$), and let $u_j\in\mathbb{Q}[[Q]]$ for all $j\in\mathbb{Z}$ be given by the three-term relation of the formal sums:
 
 ```math
-u_0=\tfrac12\,(Q)_\infty\sum_{a,b\ge 1}\frac{Q^{ab}}{(Q)_{a+b-1}}=\tfrac12 Q+Q^2+\tfrac12 Q^3+\dots
+u_j=1-Q^{j-1}u_{j-1}+Q^{j-2}u_{j-2}.
 ```
 
-(proved in the repository, where the $u_j$ are called lattice values).
+In the repository the $u_j$ are called the lattice values of $k=1$.
+
+**Theorem B** ($k=1$; proved). The series of negative coefficients of the two forms of $k=1$ are these double sums:
+
+```math
+\mathcal{N}^{-}_{(3,1)}(Q)=-u_0,\qquad \mathcal{N}^{-}_{(1,1)}(Q)=-Q^{-1}u_{-1}.
+```
+
+So for $k=1$ the negative coefficients are q-hypergeometric double sums. Two more forms from the repository: $u_0=\tfrac12\,(Q)_\infty\sum_{a,b\ge 1}Q^{ab}/(Q)_{a+b-1}$, and for every $\kappa\ge 0$
+
+```math
+\begin{aligned}
+2\,u_{-\kappa}&=Q^{\kappa}\sum_{l\ge 0}(Q)_l\,Q^{l+1}\,H_{\kappa+l}(1)-\pi_\kappa,\\
+H_m(1)&=\sum_{i+j=m}\frac{(Q)_m}{(Q)_i\,(Q)_j},
+\end{aligned}
+```
+
+with polynomials $\pi_\kappa$ in $Q$ given by $\pi_0=0$, $\pi_1=Q$ and $\pi_{\kappa+2}=Q^{\kappa+2}\pi_\kappa+Q\,\pi_{\kappa+1}+Q^{\kappa+2}\big(1+\sum_m\genfrac{[}{]}{0pt}{}{\kappa}{m}Q^m\big)$.
 
 **The rule.** For a series $S$ among the $A_\alpha$, $B_\alpha$, write its summand at $q=1/Q$, sum over $n$ first, and put, for all $j\in\mathbb{Z}$,
 
@@ -114,7 +132,7 @@ u_0=\tfrac12\,(Q)_\infty\sum_{a,b\ge 1}\frac{Q^{ab}}{(Q)_{a+b-1}}=\tfrac12 Q+Q^2
 
 $\operatorname{rule}(S)$ is the resulting sum over the remaining indices $n_1,\dots,n_{k-1}$. It is a summable family of power series in $Q$ (proved for every $k$).
 
-**Theorem B** (proved; the chain of dependencies is in §0.3 of the document named in §6). For every $k\ge 1$, every $\ell$ and every odd $1\le\alpha\le 2k+1$, with $d$, $e$ as in Theorem A:
+**Theorem C** (proved; the chain of dependencies is in §0.3 of the document named in §6). For every $k\ge 1$, every $\ell$ and every odd $1\le\alpha\le 2k+1$, with $d$, $e$ as in Theorem A:
 
 ```math
 \begin{aligned}
@@ -125,11 +143,11 @@ $\operatorname{rule}(S)$ is the resulting sum over the remaining indices $n_1,\d
 
 In particular $\operatorname{rule}(F_1(k,\ell))=-\mathcal{N}^{-}_{(2k+1,\beta)}$ and $\operatorname{rule}(F_3(k,\ell))=+\mathcal{N}^{-}_{(1,\beta)}$: for the forms of the paper, the series of positive coefficients, read at $1/q$ through the rule, is minus the series of negative coefficients.
 
-So the pair (series, rule of the series) is $(\mp\mathcal{N}^{+},\pm\mathcal{N}^{-})$, up to one Laurent polynomial read at $q$ and at $1/q$. The input from $k=1$ is two power series; the theorem says that these two suffice for all $2k(k+1)$ series of every $k$. For $k=1$ itself the statement reduces to the definition of $u_0$, $u_{-1}$ and the three-term relation.
+So the pair (series, rule of the series) is $(\mp\mathcal{N}^{+},\pm\mathcal{N}^{-})$, up to one Laurent polynomial read at $q$ and at $1/q$. The input is the two double sums of $k=1$; the theorem says that these two suffice for all $2k(k+1)$ series of every $k$. For $k=1$ itself the statement is Theorem B and the three-term relation.
 
 **Before the proof,** the statement was a conjecture verified as an identity of exact power series for all 38 components with $k=2,3,4$ and both series each: 76 identities, to $Q^{300}$ for $k=2,3$ and to $Q^{100}$ for $k=4$.
 
-## 4. Outline of the proof of Theorem B
+## 4. Outline of the proof of Theorem C
 
 Notation: $s=Q^{1/2}$; $H_\kappa(z)=\sum_m\genfrac{[}{]}{0pt}{}{\kappa}{m}z^{\kappa-2m}$ the continuous q-Hermite polynomials; $\mathrm{CT}$ the constant term in $z$; and
 
@@ -149,15 +167,16 @@ E(z)&=\frac{1}{(sz;Q)_\infty(s/z;Q)_\infty},\qquad L(x)=\sum_{a,b\ge 0}Q^{ab}x^{
 
 ## 5. Relation to the questions of the paper, and what is not claimed
 
-- In §4 of the paper, question 1) asks for q-hypergeometric interpretations of the negative coefficients of its forms, and question 2) asks the same for the positive or negative coefficients of the other components. Theorem A answers 2) for the positive coefficients. Theorem B answers 1) and the negative half of 2) in this form: the same multiple sums at $1/q$, with the lattice values of $k=1$ in place of the divergent inner sums.
-- This is not a q-hypergeometric series in the strict sense, because the lattice values enter. Whether the negative coefficients for $k\ge 2$ have a form without them is open; one natural candidate was tested and fails for $2\le k\le 5$.
+- In §4 of the paper, question 1) asks for q-hypergeometric interpretations of the negative coefficients of its forms, and question 2) asks the same for the positive or negative coefficients of the other components. Theorem A answers 2) for the positive coefficients. Theorem B answers 1) for $k=1$ with q-hypergeometric double sums. Theorem C answers 1) and the negative half of 2) for every $k$ in this form: the same multiple sums at $1/q$, with the double sums of $k=1$ in place of the divergent inner sums.
+- For $k\ge 2$ this is a multiple sum of q-hypergeometric terms with a polynomial correction in each term (the $\pi_\kappa$), and it is less simple than the positive side, where one sum over $n$ suffices. Whether the negative coefficients for $k\ge 2$ have a form of that simpler kind is open; one natural candidate was tested and fails for $2\le k\le 5$.
+- Whether the double sums of Theorem B are in the literature has not been checked.
 - Several intermediate statements are, from memory, classical in content (path generating functions of Foda and Welsh, the theta decomposition of characters, string functions). They are proved in the repository for the formal series used there, and are not claimed as new.
 - An earlier statement of the series $A_\alpha$, $B_\alpha$ or of the rule was not found in a partial search. This is no claim of priority.
 - The remaining questions of §4 of the paper, and its second family $F_2$, $F_4$, are not treated.
 
 ## 6. Where the proofs are
 
-- Statements, chain of dependencies and proofs in one document: [`docs/blr-components-theorems-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/blr-components-theorems-v1.md). Theorem A is Theorem 113 with Corollary 9 there; Theorem B is Corollary 28 (Theorems 146, 147, 148; for the forms of the paper, Corollary 27).
+- Statements, chain of dependencies and proofs in one document: [`docs/blr-components-theorems-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/blr-components-theorems-v1.md). Theorem A is Theorem 113 with Corollary 9 there; Theorem C is Corollary 28 (Theorems 146, 147, 148; for the forms of the paper, Corollary 27); Theorem B is Corollary 29 (b) with the facts about $k=1$ quoted in §0.1 there.
 - The status of every statement (proved; proved, given; verified): [`docs/status-table-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/status-table-v1.md).
 - Every step has a script with a complete run log in the repository; the second model's independent checks are listed at the top of each addendum.
 
@@ -165,4 +184,4 @@ E(z)&=\frac{1}{(sz;Q)_\infty(s/z;Q)_\infty},\qquad L(x)=\sum_{a,b\ge 0}Q^{ab}x^{
 
 ## How to cite
 
-M. Klingemann, with Claude (Anthropic), *Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen*, research announcement, draft v2, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v2.html
+M. Klingemann, with Claude (Anthropic), *Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen*, research announcement, draft v3, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v3.html
