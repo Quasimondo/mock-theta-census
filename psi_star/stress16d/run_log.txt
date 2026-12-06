@@ -2,7 +2,8 @@
 tau = (-2.0 - 0.05j), 35 digits: |P| = 1.7639; P_quad vs Lemma P3: 1.36e-35; N (route T) vs P_quad: 1.8e-33  [N 7 s, P_quad 2 s, P3 0 s]; at 45 digits: N vs P3 9.76e-43, N(35) vs N(45) 1.82e-33  [9 s]
 -2 -0.002i (150/190 digits) and -20 -0.08i (60/80 digits): route T stopped after 66 and 68 min CPU without a result (dropped)
 
-== Lemma P5 (ii) (p5d.py; the first two lines with round 6's straight-segment Y, before the substitution) ==
+== Lemma P5 (ii) (p5d.py; the first line with round 6's straight-segment Y, before the substitution; the second is from a run whose
+   version of Y could not be traced afterwards and is not used in the report) ==
 x = (-2.0 - 0.1j), 25 digits: |M| = 1.9559; M by Theorem 38 at 25 and 35 digits agree to 1.3e-24 [22 s];  E - Y vs M: 256 pieces: 3.89e-7 [371 s]; 1024 pieces: 3.31e-11 [492 s];  first sheet vs M: 1.32
 x = (-0.5 - 0.01j), 30 digits: |M| = 5.7906; M by Theorem 38 at 30 and 40 digits agree to 2.47e-26 [26 s];  E - Y vs M: 256 pieces: 0.00353 [817 s]; 1024 pieces: 0.000701 [1320 s];  first sheet vs M: 0.892
 -- with Y substituted (current p5d.py) --

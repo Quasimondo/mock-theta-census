@@ -37,7 +37,7 @@ Scripts: `psi_star/stress16d/` (README, complete output in `run_log.txt`). Own c
 |---|---|---|
 | −0.3 − 0.05i | 5.7·10⁻¹³ (256 pieces; round 12b: 9·10⁻¹⁴ against the kernel quadrature) | 0.98 (control) |
 | −2 − 0.1i | 3.9·10⁻⁷, 3.3·10⁻¹¹ (256, 1024 pieces, straight segment); 1.2·10⁻⁸ (1024 pieces, substituted) | 1.32 |
-| −0.5 − 0.01i | 3.5·10⁻³, 7·10⁻⁴ (256, 1024 pieces, straight segment); 1.7·10⁻³, 7.0·10⁻⁴ (1024, 2048 pieces, substituted) | 0.89 |
+| −0.5 − 0.01i | 1.7·10⁻³, 7.0·10⁻⁴ (1024, 2048 pieces, substituted) | 0.89 |
 
 - At −0.5 − 0.01i the agreement is limited by the quadrature of Y. Y is ∫ g^{AB} on a segment that ends 0.04 from the real axis, where g^{AB} oscillates fast. The error falls steadily with the number of pieces (by a factor 2.4 per doubling in the substituted form), while the first sheet stays off by 0.89.
 - I label this **holds (quadrature-limited, converging)**, as round 12b did at −0.3 − 0.05i. The second sheet is the right one, and the cut is there.
