@@ -1,0 +1,22 @@
+# psi_star/v149
+
+Script of `docs/addendum-v149.md` (Theorem 144: Observation M34 (a) of v148 for every kappa; Lemmas P126 to P130; Corollary 25).
+
+    python3 proof.py               # default: ORD = 160 (order in Q), kappa <= 24; 4 seconds; log: run_log.txt
+    python3 proof.py 300 40        # 14 seconds; log: run_log_300.txt
+
+Needs python-flint. Exact arithmetic. Each step of the proof is checked on its own:
+
+| Part | What |
+| --- | --- |
+| 1 | Lemma P126: the expansion of Theta against the product; CT[Theta H_m z^N] from the coefficients of Theta |
+| 2 | the identity (C) between products, as polynomial identities |
+| 3 | Lemma P127 (i), (ii): x_m from the definition; the two-term recurrence |
+| 4 | Lemma P127 (iii) |
+| 5 | Lemma P128 (i): the q-Mehler formula at t = s, u = sw, coefficient by coefficient |
+| 6 | Lemma P129: the transform of the three-term relation, with random starting values |
+| 7 | Lemma P128 (ii) and the relation for G_i |
+| 8 | Lemma P130: the points of the cones of P_1, P_3 against the terms a >= b >= 0 of the double sums, one by one, with signs and weights |
+| 9 | Theorem 144 against the lattice values from the cone sums and the three-term relation |
+| 10 | Corollary 25 (Lemma P80 of v102 against Theorem 144) |
+| 11 | the second form of x_m (section 6, Remark 2) |

@@ -1,8 +1,8 @@
 # The Maass forms of Bringmann, Lovejoy and Rolen: two q-series for every component, and the negative halves for k = 2 (v1)
 
-Consolidated from addenda v104–v122, v125, v128 and v131–v148 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110–v114 added the same evening, v115–v122, v125 and v128 on 4 Dec, v131 to v142 on 5 Dec, v143 to v148 on 6 Dec). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106), two reviews by another model (v105, v107) and the notes by another model that contain the statements of v117 and v119, all passed on by Mario Klingemann, are credited where they enter.
+Consolidated from addenda v104–v122, v125, v128 and v131–v149 of this repository, with the definitions of v101 §1 and v103 §1 (3 Dec 2026; v110–v114 added the same evening, v115–v122, v125 and v128 on 4 Dec, v131 to v142 on 5 Dec, v143 to v149 on 6 Dec). §0 was written by Claude Fable 5.2 at the request of Mario Klingemann. The proofs are by Claude Fable 5.2; a note by another model on the valence bound (v106), two reviews by another model (v105, v107) and the notes by another model that contain the statements of v117 and v119, all passed on by Mario Klingemann, are credited where they enter.
 
-**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 to v112, v121, v122, v125, v128, v137 to v140, v144, v145 and v148 (v113 to v120 it spot-checked on 4 Dec, v131 to v136 and v141 on 5 Dec, v142, v143, v146 and v147 on 6 Dec, see the notes there). A third model (ChatGPT) read the proofs of Theorems 122, 123 and of Lemma P102, and then of Lemma P90, Theorem 120 and the lemmas of v16, v19 underneath; it found two constants rounded the wrong way and a missing case in the proof of Lemma P90 (ii), which are corrected in the text reproduced here (v123, v124); it then read v121 to v124 as a whole and found a gap in Step 3 of the proof of Theorem 124, which is repaired in the text reproduced here (v126), and then two slips in the tail of Step 5 as written out there (v127). On 5 Dec it read v131 to v135 as one chain in this document and reported no gap; it had taken part in that work (v131, v132, v134, v135), so this is a second reading by a participant, and it did not rerun the scripts. "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
+**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked numerically, with its own code, the statements of v104–v108 that its notes at the top of those addenda list; it read the proofs and did not check them line by line. Not checked by it: Corollary 9, the proof details (D1)–(D4) of Theorem 113, Observation M15 for k = 3, 4, the ternary space of v105 §5, the derivation of (†) in v108 §2, and all of v109 to v112, v121, v122, v125, v128, v137 to v140, v144, v145 and v149 (v113 to v120 it spot-checked on 4 Dec, v131 to v136 and v141 on 5 Dec, v142, v143 and v146 to v148 on 6 Dec, see the notes there). A third model (ChatGPT) read the proofs of Theorems 122, 123 and of Lemma P102, and then of Lemma P90, Theorem 120 and the lemmas of v16, v19 underneath; it found two constants rounded the wrong way and a missing case in the proof of Lemma P90 (ii), which are corrected in the text reproduced here (v123, v124); it then read v121 to v124 as a whole and found a gap in Step 3 of the proof of Theorem 124, which is repaired in the text reproduced here (v126), and then two slips in the tail of Step 5 as written out there (v127). On 5 Dec it read v131 to v135 as one chain in this document and reported no gap; it had taken part in that work (v131, v132, v134, v135), so this is a second reading by a participant, and it did not rerun the scripts. "Proved" means that a complete argument is written; "proved, given X" names what is used from outside the argument; "verified" means exact power series to the stated order, or numerics to the stated precision.
 
 **What this document is.** One account of what was found between 1 and 3 Dec 2026 about the vector-valued Maass forms that K. Bringmann, J. Lovejoy and L. Rolen attach to their series F₁(k, ℓ; q) and F₃(k, ℓ; q) (*On some special families of q-hypergeometric Maass forms*, arXiv:1603.01783; "the paper" below). §0 states the results once, in one notation, with the chain of dependencies, the one conjecture, and the step that is missing for its proof at k = 2. Parts 1–7 are the proofs, taken unchanged from the addenda and put in logical order; headings are demoted and prefixed with their source, e.g. "[v105 §1]". The main document of the repository is `docs/zfamily-theorems-v1.md`; this one continues its topic "the member y = q" (addenda v85–v103, not consolidated) and can be read without it, given the three facts listed in §0.1.
 
@@ -196,9 +196,10 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 - **Corollary 23 (proved, given the Durfee rectangle identity; v146).** For every k ≥ 2 and every component the collapsed formulas of Corollaries 20, 21 hold; det C ≠ 0; the coefficients of the lattice values in R_{k,1}, …, R_{k,k} span a space of dimension exactly ⌈k/2⌉ on even κ and ⌊k/2⌋ on odd κ (Observation M26 (d) for every k); Observation M11 for F₁(k, ·) is equivalent to k identities 𝔐_ρ = −Σ_ℓ (C⁻¹)_{ρ,ℓ}𝒩⁻_{(2k+1, 2k+1−2ℓ)} for single sums over the lattice values.
 - **Observation M32 (verified; v147).** The dual sequence of the remainder c_κ (the α of the Bailey pair with β the remainder, relative to 1 and to Q), and that of the lattice values u_{−κ}, is 2Q^{⌈r/2⌉−1}(Q)∞Σ_{j≤J}(−1)ʲQ^{jr−(5j²+7j)/2}(1 − Q^{2j+1}) below the term j = J + 1, for J up to about r/5: with Q^{r²/4} the indefinite form (r/2 + j)² − 7j²/2. (12 ≤ r ≤ 121 for the remainder, r ≤ 40 for the lattice values.)
 - **Observation M33 (verified for κ ≤ 12 below Q³⁶; v147).** With S(z) = Σ_n (Q)_nQ^{n+1}/((sz; Q)_{n+1}(s/z; Q)_{n+1}), s = Q^{1/2}, Θ(z) = (Q)∞(z²; Q)∞(z⁻²; Q)∞ and the q-Hermite polynomials H_κ(z) = Σ_m [κ; m]z^{κ−2m}: Q^{κ/2}·CT[½Θ(z)S(z)H_κ(z)/((sz; Q)∞(s/z; Q)∞)] = 2u_{−κ} + π_κ with polynomials π_κ, π_κ(1) = 2^κ − 1. So the lattice values are, up to a polynomial, moments of one convergent series in two variables, and every single sum of the collapse is a constant term of a theta function against it.
-- **Observation M34 (verified for κ ≤ 60 below Q²⁹⁸; v148).** With E(z) = 1/((sz; Q)∞(s/z; Q)∞) and L(x) = Σ_{a,b≥0} Q^{ab}x^{a+b+1} = Σ_{a≥0} x^{a+1}/(1 − xQᵃ): u_{−κ} = −½·Q^{κ/2}·CT[Θ(z)E(z)H_κ(z)L(sz)]. So the generating function of the lattice values of k = 1 against the q-Hermite polynomials is −½·E(z)·(L(sz) + L(s/z)); with Observation M33, the generating function of the π_κ is E(z)·(S(z) + L(sz) + L(s/z)).
-- **Lemmas P123 to P125 (proved; v148).** Θ(z)E(z) is a product of two theta series and CT[Θ(z)E(z)z^N] = τ(N) − τ(N − 2), τ(N) = (−1)^{⌊N/3⌋}Q^{N(N+2)/6} for N ≢ 2 mod 3 and 0 otherwise (P123). L(x) = x²L(Qx) + x(1 + x)/(1 − x), and L(sz) − L(s/z) is a quotient of products (P124; the second part is Kronecker's identity). Observation M34 is equivalent to its cases κ = 0, 1 and CT[Θ·E·L(sz)·((z + z⁻¹ − s)H_{κ+1} − H_κ)] = 2Q·s^κ for κ ≥ 0 (P125).
-- **Corollary 24 (proved, given Observation M34; v148).** u_{−κ} = −½·Q^{κ/2}·Σ_m [κ; m]·Σ_{a,b≥0} Q^{ab+n/2}θ_{n+κ−2m} with n = a + b + 1 and θ_N = τ(N) − τ(N − 2); in particular P₁ = ½·Σ_{a,b≥0} Q^{ab+n/2}θ_n (checked against the cone sum below Q¹⁰⁰⁰), a sum over a cone of the form (a² + 8ab + b²)/6 of discriminant 60. The dual sequence of the lattice values is given exactly by such sums.
+- **Theorem 144 (v149; found as Observation M34 (a) of v148, verified there for κ ≤ 60 below Q²⁹⁸).** With E(z) = 1/((sz; Q)∞(s/z; Q)∞) and L(x) = Σ_{a,b≥0} Q^{ab}x^{a+b+1} = Σ_{a≥0} x^{a+1}/(1 − xQᵃ): u_{−κ} = −½·Q^{κ/2}·CT[Θ(z)E(z)H_κ(z)L(sz)]. for every κ ≥ 0. So the generating function of the lattice values of k = 1 against the q-Hermite polynomials is −½·E(z)·(L(sz) + L(s/z)). Proof: the two starting values by folding the quadrant a, b ≥ 0 along a = b onto the cones of P₁, P₃ (Lemma P130); the three-term relation from a two-term recurrence for the moments of L against Θ alone, x_{m+2} = Q^{m+2}x_m + 2Q^{m+2}(Q)_m·Σ_j (−1)ʲQ^{j(j+1)/2}[m + j; j] (Lemmas P126, P127), carried to Θ·E by the q-Mehler formula and a triangular transform (Lemmas P128, P129). Observation M34 (b) of v148 (verified, no proof) says that the generating function of the π_κ is E(z)·(S(z) + L(sz) + L(s/z)); given the theorem it is Observation M33.
+- **Corollary 25 (proved, given Lemma P80 of v102; v149).** Q^κ(Q)∞·Σ_n γ_n(Qⁿ/(Q)_{κ+n} − 1/(Q)_{κ−n}) = −Q^{κ/2}·Σ_m [κ; m]·Σ_n γ_n Q^{n/2}θ_{n+κ−2m}, γ_n = Σ_{j<n} Q^{j(n−1−j)}: the double sums of v102 with (Q)∞/(Q)_N are sums of signed powers of Q.
+- **Lemmas P123 to P125 (proved; v148).** Θ(z)E(z) is a product of two theta series and CT[Θ(z)E(z)z^N] = τ(N) − τ(N − 2), τ(N) = (−1)^{⌊N/3⌋}Q^{N(N+2)/6} for N ≢ 2 mod 3 and 0 otherwise (P123). L(x) = x²L(Qx) + x(1 + x)/(1 − x), and L(sz) − L(s/z) is a quotient of products (P124; the second part is Kronecker's identity). Observation M34 (a) is equivalent to its cases κ = 0, 1 and CT[Θ·E·L(sz)·((z + z⁻¹ − s)H_{κ+1} − H_κ)] = 2Q·s^κ for κ ≥ 0 (P125); all three are proved in v149.
+- **Corollary 24 (proved, given Theorem 144; v148).** u_{−κ} = −½·Q^{κ/2}·Σ_m [κ; m]·Σ_{a,b≥0} Q^{ab+n/2}θ_{n+κ−2m} with n = a + b + 1 and θ_N = τ(N) − τ(N − 2); in particular P₁ = ½·Σ_{a,b≥0} Q^{ab+n/2}θ_n (checked against the cone sum below Q¹⁰⁰⁰), a sum over a cone of the form (a² + 8ab + b²)/6 of discriminant 60. The dual sequence of the lattice values is given exactly by such sums.
 - **Observation M35 (verified; v148).** π_κ = −c_κ + π̃_κ (proved), π̃_κ(1) = 2^κ − F_{κ+1} (proved). The dual sequence of π̃ is that of Observation M32 with the partial sums Σ_{|n|≤j} (−1)ⁿQ^{n(3n−1)/2} in place of (Q)∞ and the opposite sign, below the turn (12 ≤ r ≤ 82). For k = 2 the single sums with c, π, π̃ in place of the lattice values are, times (Q)∞, series with small coefficients that are not sparse.
 - **Interpretation.** For general k the inner sums of the rule are fermionic forms of finitized characters of the unitary minimal model M(k, k+1) (Theorem 143; for k = 4 also Theorem 137); for k = 3 this is the free fermion of the Ising model, which is the source of the finite products.
 
@@ -266,7 +267,14 @@ By D every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²
 | Lemma P123 | — | the Jacobi triple product, Euler's pentagonal number theorem |
 | Lemma P124 | — | Kronecker's identity (from memory; checked numerically) |
 | Lemma P125 | the three-term relation of the lattice values (v103) | the three-term recurrence of the q-Hermite polynomials |
-| Corollary 24 | Observation M34 (not proved), Lemma P123 | — |
+| Corollary 24 | Theorem 144, Lemma P123 | — |
+| Lemma P126 | — | the Jacobi triple product, the q-binomial theorem |
+| Lemma P127 | Lemma P126, Lemma P124 (i) | — |
+| Lemma P128 | Lemma P127 | the q-Mehler formula (proved there) |
+| Lemma P129 | — | — |
+| Lemma P130 | Lemma P123, the definition of the cone sums of k = 1 | — |
+| Theorem 144 (the lattice values of k = 1 as moments) | Lemmas P127 to P130 | — |
+| Corollary 25 | Theorem 144, Lemma P80 of v102, Theorem 103 of v96 | — |
 | Lemma P104 | the definitions of 𝒯₁, 𝒯₂, φ_α, ψ_m | Pascal's rule for Gaussian binomial coefficients |
 | Corollary 14 | Theorem 124, Lemmas P101, P102 | the Lemma of v28 §1 |
 | k = 1 of the conjecture | (F2) | the chain of v96 §4 |
@@ -290,7 +298,7 @@ Theorems 111–118 concern the rule only: they hold whether or not the conjectur
 3. **The corrections 𝒞_k of Theorem 121:** the double sums G′(±1) of Lemma P95 carry everything in the series in Q that is not modular. They are not mock theta objects (Corollary 14: proved from the asymptotics on one ray at Q^{1/2} = −1, Theorem 124, whose two inequalities are certified by interval arithmetic, Lemma P103; Corollary 11 had derived it from the measured law of Observation M22), so the attempts listed in open item 2 of v114 could not succeed, and the fit of v115 §4 confirms it. Open: the law of Observation M22 in the other directions and at the other cusps (both steps of [v116 §4] are done on the ray arg x = arctan ½ only; near the tangent no bound by absolute values exists, Observation M25, and the split of Lemma P98 into U(±1), V(±1) does not help, Observation M24); whether G′(±1) or S_± belong to a third order analogue of the family 𝔉(z, y; q) of this project (Lemma P98 gives the two-variable function and its equations; a state integral for it and the series U(±1), V(±1) are open); what the tetrahedron volume in S_± means for (†); Theorem 121 for general contours (Observation M18); a kernel with zeros on the poles of the solutions; proofs of Observations M19, M20, M21.
 4. **The positive-side counterparts of 𝒜\*, ℬ\*** are not theta series over (q)∞; not identified.
 5. **Whether the series A_α, B_α are known.** (The closed form for φ_α, ψ_m that stood here is Lemma P104.)
-6. **k ≥ 3.** The collapse for k = 3 is Theorem 125 (Part 8), and the homogeneous parts are identified (Observation M26 (b), (c): differences of products of two theta series, which is what v103 §0 item 5 saw). Observation M26 (a), (b), (c) are Theorems 126 to 130. Since v143 to v146 the collapse is a theorem for every k and every component (Theorems 141, 143, Corollary 23): the kernels are finitized characters of M(k, k+1) at 1/Q, the rank is ⌈k/2⌉ + ⌊k/2⌋, and the rule of every component, the middle ones included, is the matrix of characters of M(k+1, 2k+1) times single sums over the lattice values. Verified, not proved (Observation M30): these single sums, in the form of the rows 𝔑_{r,ρ}, give the negative coefficients of every component without a correction polynomial. The homogeneous parts for k = 3, 4, 5 are not theta series over (Q)∞ (Observation M31). Open: the conjecture in this form, that is the sums over the lattice values (Observation M30), with the remainders 𝒞\* of k = 3 and the analogue of (†) as its first cases; the homogeneous parts for k ≥ 4 in closed form. A possible route since v147 and v148: the generating function of the lattice values against the q-Hermite polynomials is known in closed form, −½·E(z)·(L(sz) + L(s/z)) (Observation M34, verified, no proof); the single sums are then constant terms of theta series against it. Open on this route: a proof of Observation M34 (three identities between explicit double sums, Lemma P125), and the constant terms themselves.
+6. **k ≥ 3.** The collapse for k = 3 is Theorem 125 (Part 8), and the homogeneous parts are identified (Observation M26 (b), (c): differences of products of two theta series, which is what v103 §0 item 5 saw). Observation M26 (a), (b), (c) are Theorems 126 to 130. Since v143 to v146 the collapse is a theorem for every k and every component (Theorems 141, 143, Corollary 23): the kernels are finitized characters of M(k, k+1) at 1/Q, the rank is ⌈k/2⌉ + ⌊k/2⌋, and the rule of every component, the middle ones included, is the matrix of characters of M(k+1, 2k+1) times single sums over the lattice values. Verified, not proved (Observation M30): these single sums, in the form of the rows 𝔑_{r,ρ}, give the negative coefficients of every component without a correction polynomial. The homogeneous parts for k = 3, 4, 5 are not theta series over (Q)∞ (Observation M31). Open: the conjecture in this form, that is the sums over the lattice values (Observation M30), with the remainders 𝒞\* of k = 3 and the analogue of (†) as its first cases; the homogeneous parts for k ≥ 4 in closed form. A possible route since v147 to v149: the generating function of the lattice values against the q-Hermite polynomials is −½·E(z)·(L(sz) + L(s/z)) (Theorem 144); the single sums are then constant terms of theta series against it. Open on this route: the constant terms themselves, first for k = 2.
 7. **Independent checks** of the items listed under "Status".
 
 ### 0.6 Relation to the literature
@@ -299,7 +307,7 @@ The paper has F₁ and F₃ (and F₂, F₄ for a second family, not treated her
 
 ### 0.7 Numerical checks
 
-Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`), `psi_star/v110` (`family.py`: Theorems 120, 121, Observation M18; `factor.py`: the correction for k = 2 in closed form), `psi_star/v111` (`special.py`: Lemmas P92, P93; `series.py`: Observation M19; `average.py`: Observation M20), `psi_star/v113` (`qside.py`: Lemma P94, Observation M21), `psi_star/v114` (`second.py`: Lemma P95), `psi_star/v115` (`forms.py`: Lemma P96; `cusps.py`, `splus.py`: Observation M22; `coeffs.py`, `hecke.py`: the growth of the coefficients and the fit), `psi_star/v116` (`blocks.py`: Lemma P97, Observation M23 (a); `sums.py`: Observation M23 (b), (c) and the heptagonal point), `psi_star/v117` (`family.py`: Lemma P98), `psi_star/v118` (`theorem.py`: Lemma P99, Theorem 122, Corollary 12), `psi_star/v119` (`companion.py`: Lemma P100; `growth.py`: Observation M24), `psi_star/v120` (`growing.py`: Theorem 123, Corollary 13), `psi_star/v121` (`ray.py`: Theorem 124, Lemma P102, the inequalities (I), (I′), Observation M25; `spiral.py`: the sum in the other order), `psi_star/v122` (`prove_v121_inequalities.py`: the certificate of Lemma P103, by another model; `check_certificate.py`: its check), `psi_star/v125` (`collapse3.py`: Theorem 125, the matrix, Observation M26 (a) to (c), the middle components, to Q¹⁰⁰; `rank.py`: Observation M26 (d)), `psi_star/v128` (`closed_forms.py`: Lemma P104 and the steps of its proof, exactly), `psi_star/v131` (`casoratian.py`: the equations and the determinant of Theorem 126, exactly), `psi_star/v132` (`bailey.py`: the Bailey pairs to n = 40, the lemma, the theta sums), `psi_star/v133` (`i3.py`: the six-term identity to n = 2000), `psi_star/v134` (`rogers14.py`: the pair, the lemma and the theta sums for the third column), `psi_star/v135` (`pairings.py`: the six sums and the eight pairings), `psi_star/v136` (`rank4.py`: the ranks and weights for k = 4), `psi_star/v137` (`system.py`: the system of Theorem 131 on the finite sums, the two certificates, rank two, Lemma P110; exact, nothing truncated), `psi_star/v138` (`odd.py`: the same for Theorem 132, with the certificate with two parameters), `psi_star/v139` (`all_l.py`: Theorems 133, 134 and Corollary 17 at the level of the sums), `psi_star/v140` (`terms.py`: Theorem 135), `psi_star/v141` (`coeffs.py`: Theorem 136, Observation M28), `psi_star/v142` (`bailey.py`: Lemmas P114, P115, Theorems 137 to 139, Corollary 18, the Macdonald identity numerically), `psi_star/v143` (`allk.py`: Lemmas P116, P117, Observation M29 for k = 2, …, 7, Theorem 140), `psi_star/v144` (`middle.py`: Observation M30 for all components, k = 2, …, 8), `psi_star/v145` (`answers.py`: Theorems 141, 142, Corollary 22, Observation M31), `psi_star/v146` (`paths.py`: Lemmas P120 to P122, Theorem 143 for k ≤ 8, by enumeration of the paths), `psi_star/v147` (`dual.py`: Observations M32, M33), `psi_star/v148` (`corr.py`: Observations M34, M35, Lemmas P123, P124, the double sums of Corollary 24 for P₁ and Q·P₃). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
+Each addendum has its table and its scripts with complete run logs: `psi_star/v104` (the collapse, the pairings, the eight identities to Q³⁰⁰⁰), `psi_star/v105` (`components.py`: Theorem 113, Corollary 9 and Observation M15 for all components with k ≤ 4; `audit.py`: the Bailey steps one by one, the bases, the sets of Corollary 9 for k ≤ 8; `alpha3.py`; `ternary.py`), `psi_star/v106` (`m14.py`: the twelve identities to Q¹⁸⁵⁰⁰; `modularity_test.py`), `psi_star/v107` (`finite.py`: exact polynomial checks), `psi_star/v108` (`intertwine.py`, `exact.py`), `psi_star/v109` (`double.py`), `psi_star/v110` (`family.py`: Theorems 120, 121, Observation M18; `factor.py`: the correction for k = 2 in closed form), `psi_star/v111` (`special.py`: Lemmas P92, P93; `series.py`: Observation M19; `average.py`: Observation M20), `psi_star/v113` (`qside.py`: Lemma P94, Observation M21), `psi_star/v114` (`second.py`: Lemma P95), `psi_star/v115` (`forms.py`: Lemma P96; `cusps.py`, `splus.py`: Observation M22; `coeffs.py`, `hecke.py`: the growth of the coefficients and the fit), `psi_star/v116` (`blocks.py`: Lemma P97, Observation M23 (a); `sums.py`: Observation M23 (b), (c) and the heptagonal point), `psi_star/v117` (`family.py`: Lemma P98), `psi_star/v118` (`theorem.py`: Lemma P99, Theorem 122, Corollary 12), `psi_star/v119` (`companion.py`: Lemma P100; `growth.py`: Observation M24), `psi_star/v120` (`growing.py`: Theorem 123, Corollary 13), `psi_star/v121` (`ray.py`: Theorem 124, Lemma P102, the inequalities (I), (I′), Observation M25; `spiral.py`: the sum in the other order), `psi_star/v122` (`prove_v121_inequalities.py`: the certificate of Lemma P103, by another model; `check_certificate.py`: its check), `psi_star/v125` (`collapse3.py`: Theorem 125, the matrix, Observation M26 (a) to (c), the middle components, to Q¹⁰⁰; `rank.py`: Observation M26 (d)), `psi_star/v128` (`closed_forms.py`: Lemma P104 and the steps of its proof, exactly), `psi_star/v131` (`casoratian.py`: the equations and the determinant of Theorem 126, exactly), `psi_star/v132` (`bailey.py`: the Bailey pairs to n = 40, the lemma, the theta sums), `psi_star/v133` (`i3.py`: the six-term identity to n = 2000), `psi_star/v134` (`rogers14.py`: the pair, the lemma and the theta sums for the third column), `psi_star/v135` (`pairings.py`: the six sums and the eight pairings), `psi_star/v136` (`rank4.py`: the ranks and weights for k = 4), `psi_star/v137` (`system.py`: the system of Theorem 131 on the finite sums, the two certificates, rank two, Lemma P110; exact, nothing truncated), `psi_star/v138` (`odd.py`: the same for Theorem 132, with the certificate with two parameters), `psi_star/v139` (`all_l.py`: Theorems 133, 134 and Corollary 17 at the level of the sums), `psi_star/v140` (`terms.py`: Theorem 135), `psi_star/v141` (`coeffs.py`: Theorem 136, Observation M28), `psi_star/v142` (`bailey.py`: Lemmas P114, P115, Theorems 137 to 139, Corollary 18, the Macdonald identity numerically), `psi_star/v143` (`allk.py`: Lemmas P116, P117, Observation M29 for k = 2, …, 7, Theorem 140), `psi_star/v144` (`middle.py`: Observation M30 for all components, k = 2, …, 8), `psi_star/v145` (`answers.py`: Theorems 141, 142, Corollary 22, Observation M31), `psi_star/v146` (`paths.py`: Lemmas P120 to P122, Theorem 143 for k ≤ 8, by enumeration of the paths), `psi_star/v147` (`dual.py`: Observations M32, M33), `psi_star/v148` (`corr.py`: Observations M34, M35, Lemmas P123, P124, the double sums of Corollary 24 for P₁ and Q·P₃), `psi_star/v149` (`proof.py`: every step of the proof of Theorem 144, Corollary 25). The second model's scripts are `psi_star/v106/check_v104_106.py`, `psi_star/v107/check_v107.py`, `psi_star/v108/check_v108.py`.
 
 ### 0.8 Concordance
 
@@ -348,6 +356,7 @@ Each addendum has its table and its scripts with complete run logs: `psi_star/v1
 | Lemmas P120 to P122, Theorem 143, Corollary 23; Observation M29 proved for every k by paths in a strip; the collapse for every k | v146 §1–§4 | Part 8 |
 | Observations M32, M33; the dual sequences of the remainder and of the lattice values; the lattice values as q-Hermite moments | v147 §1–§3 | Part 8 |
 | Observations M34, M35, Lemmas P123 to P125, Corollary 24; the generating function of the lattice values in closed form; the lattice values as double sums | v148 §1–§4 | Part 8 |
+| Lemmas P126 to P130, Theorem 144, Corollary 25; the proof of Observation M34 (a) | v149 §1–§4 | Part 8 |
 | Lemma P104; closed forms for φ_α, ψ_m | v128 §1–§2 | Part 2 |
 
 In the addenda, T_{2,ℓ} = −𝒩⁻_{(5,β)} and T^{(3)}_{2,ℓ} = +𝒩⁻_{(1,β)}, R_{k,ℓ} = rule(F₁(k, ℓ)), R^{(3)}_{k,ℓ} = rule(F₃(k, ℓ)), and N_a^± are the cone sums with the fractional powers q^{Q(a)}, Q^{−Q(a)}. The labels in §0.2 and in the addenda are the current ones; how they changed when v106 and v107 were written is in the git history.
@@ -1939,9 +1948,9 @@ Remark. What "proved" means here: the argument is complete given that `mpmath.iv
 
 ---
 
-## Part 8. k = 3 and k = 4: the collapse, the matrix and the homogeneous parts (Theorems 125 to 143, Lemmas P107 to P125, Corollaries 15 to 24, Observations M26 to M35)
+## Part 8. k = 3 and k = 4: the collapse, the matrix and the homogeneous parts (Theorems 125 to 144, Lemmas P107 to P130, Corollaries 15 to 25, Observations M26 to M35)
 
-Theorem 125 and the equivalence with (★₃) are proved, and so is det 𝐙 = −1 (Theorem 126, from a proof by another model; it is part (a) of Observation M26). The theta formulas of Observation M26 (b) for Z_ℓ are Theorem 127 (v132, joint work with another model) with the Bailey pair of Theorem 128 (v133); those for ζ_ℓ are Theorem 129 (v134, joint work with another model). Part (c), the pairings, is Theorem 130 (v135, joint work with another model; given Lemma P82 and the q-Gauss sum). Part (d) of Observation M26 is Corollary 23 of v146 for every k. For k = 4 it was first proved term by term (Observation M27 of v136 with Theorems 131 to 136 of v137 to v141, joint work with another model through v140): the rule is a combination of four single sums over the lattice values with explicit weights, and the sixteen coefficient series are the characters of the minimal model M(5,9), with determinant Q⁻¹ (Observation M28 of v141, proved in v142: the coefficients are finitized characters of M(4,5), Theorem 137; the series follow by the Durfee rectangle identity, Theorem 138; the determinant by the Macdonald identity of type C₄, Theorem 139). For every k the terms of the rules for F₁ and F₃ are bilinear forms in finitized characters of M(k, k+1) at Q and at 1/Q (Observation M29 of v143, proved in v146: Theorem 143, by a bijection between paths in strips of k and k − 1 heights, which is the path transform of Foda and Welsh, arXiv:math/9811156, found again from the rule; before that Theorem 140 for k = 2 and for F₁ with k = 4), so that the coefficient matrix is that of the characters of M(k+1, 2k+1) for both, and the collapse is a theorem for every k and every component (Corollary 23). For all components of the vector and 2 ≤ k ≤ 8 one formula gives the negative coefficients, as power series to Q¹⁵⁰: that matrix times single sums over the lattice values weighted by the row r of the finitized characters at 1/Q (Observation M30 of v144). The terms of all these rules are summable for every k (Theorem 141 of v145); for k = 3 the collapse of Theorem 125 is this formula, with the characters of M(4,7) as coefficients (Theorem 142), and for k = 2 Rogers' series are the characters of M(3,5) (Corollary 22). The homogeneous parts for k = 3, 4, 5 are not theta series over (Q)∞ (Observation M31). The lattice values of k = 1 themselves: their dual sequence is (Q)∞ times a sum with an indefinite form, up to a turn of the exponents (Observation M32 of v147), and their generating function against the q-Hermite polynomials is a product times the even part of a series of Lambert type (Observation M34 of v148; verified, no proof), which writes every lattice value as a double sum over a, b ≥ 0 (Corollary 24). [v125 §4] says what this means for k = 2.
+Theorem 125 and the equivalence with (★₃) are proved, and so is det 𝐙 = −1 (Theorem 126, from a proof by another model; it is part (a) of Observation M26). The theta formulas of Observation M26 (b) for Z_ℓ are Theorem 127 (v132, joint work with another model) with the Bailey pair of Theorem 128 (v133); those for ζ_ℓ are Theorem 129 (v134, joint work with another model). Part (c), the pairings, is Theorem 130 (v135, joint work with another model; given Lemma P82 and the q-Gauss sum). Part (d) of Observation M26 is Corollary 23 of v146 for every k. For k = 4 it was first proved term by term (Observation M27 of v136 with Theorems 131 to 136 of v137 to v141, joint work with another model through v140): the rule is a combination of four single sums over the lattice values with explicit weights, and the sixteen coefficient series are the characters of the minimal model M(5,9), with determinant Q⁻¹ (Observation M28 of v141, proved in v142: the coefficients are finitized characters of M(4,5), Theorem 137; the series follow by the Durfee rectangle identity, Theorem 138; the determinant by the Macdonald identity of type C₄, Theorem 139). For every k the terms of the rules for F₁ and F₃ are bilinear forms in finitized characters of M(k, k+1) at Q and at 1/Q (Observation M29 of v143, proved in v146: Theorem 143, by a bijection between paths in strips of k and k − 1 heights, which is the path transform of Foda and Welsh, arXiv:math/9811156, found again from the rule; before that Theorem 140 for k = 2 and for F₁ with k = 4), so that the coefficient matrix is that of the characters of M(k+1, 2k+1) for both, and the collapse is a theorem for every k and every component (Corollary 23). For all components of the vector and 2 ≤ k ≤ 8 one formula gives the negative coefficients, as power series to Q¹⁵⁰: that matrix times single sums over the lattice values weighted by the row r of the finitized characters at 1/Q (Observation M30 of v144). The terms of all these rules are summable for every k (Theorem 141 of v145); for k = 3 the collapse of Theorem 125 is this formula, with the characters of M(4,7) as coefficients (Theorem 142), and for k = 2 Rogers' series are the characters of M(3,5) (Corollary 22). The homogeneous parts for k = 3, 4, 5 are not theta series over (Q)∞ (Observation M31). The lattice values of k = 1 themselves: their dual sequence is (Q)∞ times a sum with an indefinite form, up to a turn of the exponents (Observation M32 of v147), and their generating function against the q-Hermite polynomials is a product times the even part of a series of Lambert type (Observation M34 of v148, found numerically; its part (a) is Theorem 144 of v149), which writes every lattice value as a double sum over a, b ≥ 0 (Corollary 24). [v125 §4] says what this means for k = 2.
 
 *From `docs/addendum-v125.md`, notation; text unchanged.*
 
@@ -3678,7 +3687,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v103, v147: u_j th
 
 ### [v148 §1] The closed form
 
-**Observation M34 (verified).**
+**Observation M34 (verified here; proved in part: (a) is Theorem 144 of v149, for every κ; (b) is then Observation M33 in another form, no proof).**
 
 (a) For 0 ≤ κ ≤ 60, below Q²⁹⁸ (for κ ≤ 40 below Q¹⁹⁸ in the default run),
 
@@ -3748,7 +3757,7 @@ So only the even part of L(sz) carries information that is not a product; Observ
 
 *Remark (proved).* For the weight alone, CT[½ΘE·H_κ] = s^κ (orthogonality and E = Σ_λ H_λ s^λ/(Q)_λ, classical), so CT[½ΘE·((z + z⁻¹ − s)H_{κ+1} − H_κ)] = −Q^{κ+1}s^κ. In generating functions (i) reads: with K_t(z) = 1/((tz)∞(t/z)∞) = Σ_κ H_κ t^κ/(Q)_κ, Σ_κ ((z + z⁻¹ − s)H_{κ+1} − H_κ)t^κ/(Q)_κ = K_t(z)·((z + z⁻¹ − t)(z + z⁻¹ − s) − 1), so (γ) is CT[Θ·K_s·K_t·L(sz)·((z + z⁻¹ − t)(z + z⁻¹ − s) − 1)] = 2Q/(st; Q)∞.
 
-**Corollary 24 (proved, given Observation M34 (a) for every κ).** With θ_N of Lemma P123 and n = a + b + 1:
+**Corollary 24 (proved, given Theorem 144 of v149, which is Observation M34 (a) for every κ).** With θ_N of Lemma P123 and n = a + b + 1:
 
 (i) u_{−κ} = −½·Q^{κ/2}·Σ_{m=0}^{κ} [κ; m]·Σ_{a,b≥0} Q^{ab + n/2}·θ_{n+κ−2m}. In particular
 
@@ -3758,9 +3767,9 @@ So only the even part of L(sz) carries information that is not a product; Observ
 
 *Proof.* L(sz) = Σ_{a,b≥0} Q^{ab}sⁿzⁿ, so CT[ΘE·z^k·L(sz)] = Σ_{a,b≥0} Q^{ab}sⁿθ_{n+k}; expand H_κ. For (ii) collect the terms m and κ − m (v147 §2). ∎
 
-The two formulas for P₁ and Q·P₃ are (α), (β); they were checked directly against the cone sums below Q¹⁰⁰⁰ (§5).
+The two formulas for P₁ and Q·P₃ are (α), (β); they were checked directly against the cone sums below Q¹⁰⁰⁰ (§5), and they are proved in v149 (Lemma P130).
 
-*Remark (derivation).* In the terms with τ(n) the exponent is ab + n/2 + n(n + 2)/6 = (5Y² − 3X² + 22)/120 with Y = 2a + 8b + 7, X = 10b + 7, and n ≢ 2 mod 3 is Y ≡ ±1 mod 6. The cone sum P₁ has the exponent Y²/24 − X²/40 + 22/120 on X ≡ 3 mod 10, Y ≡ 1 mod 6, |X| ≤ |Y|. So, up to the signs of X and Y, both sides of (α) are sums of the same kind of term over points of the same lattice in two different cones. The form a² + 8ab + b² has the automorphism (a, b) → (−b, a + 8b), which maps the ray b = 0 to the ray a = 0, so the cone a, b ≥ 0 is a fundamental domain for it. An identity of this kind is usually proved by showing that the difference of the two cones is covered twice with opposite signs (heuristic). Not done; the terms with τ(n − 2) were not put into these coordinates.
+*Remark (proved in v149, Lemma P130).* In the terms with τ(n) the exponent is ab + n/2 + n(n + 2)/6 = (5Y² − 3X² + 22)/120 with Y = 2a + 8b + 7, X = 10b + 7, and n ≢ 2 mod 3 is Y ≡ ±1 mod 6. The cone sum P₁ has the exponent Y²/24 − X²/40 + 22/120 on X ≡ 3 mod 10, Y ≡ 1 mod 6, |X| ≤ |Y|. So, up to the signs of X and Y, both sides of (α) are sums of the same kind of term over points of the same lattice. The summand is symmetric in a and b, and |Y| − |X| = 2(a − b): the terms with a ≥ b are exactly the points of the cone, with a = b on its edge. This, with the terms τ(n − 2) in the coordinates Y = 2a + 8b + 3, X = 10b + 3 and a comparison of the signs, is the proof of (α) and (β) in v149. No automorphism of the form a² + 8ab + b² is needed.
 
 ---
 
@@ -3781,5 +3790,152 @@ Let π̃₀ = 0, π̃₁ = Q, π̃_{κ+2} = Q^{κ+2}π̃_κ + Q·π̃_{κ+1} + Q
 With Observation M32 (a): below the turn, the dual sequence of π = π̃ − c is −2Q^{⌈r/2⌉−1}Σ_j (−1)ʲQ^{b_r(j)}(1 − Q^{2j+1})·((Q)∞ + Σ_{|n|≤j} (−1)ⁿQ^{n(3n−1)/2}).
 
 (b) For k = 2, put 𝔲₊[x] = Σ_i Q^{i²−i}x_{2i}/(Q)_{2i} and 𝔲₋[x] = Σ_i Q^{i²}x_{2i+1}/(Q)_{2i+1} (the two single sums of v104 with a sequence x in place of the lattice values). For x = c, π, π̃ the six series have coefficients up to 4.7·10⁹ below Q¹²⁰; times (Q)∞ their coefficients are at most 6, 11, 7 in absolute value, and 81 to 105 of the 120 are not zero.
+
+*From `docs/addendum-v149.md`, notation; text unchanged.*
+
+Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v148: u_j the lattice values of k = 1 (u₀ = −P₁, u₋₁ = −Q·P₃, u_{−κ−2} = Q^{κ+2}(u_{−κ} − 1) + Q·u_{−κ−1}); [A; B] the Gaussian binomial coefficient; s = Q^{1/2}; H_κ(z) = Σ_m [κ; m]z^{κ−2m}; Θ(z) = (Q)∞(z²; Q)∞(z⁻²; Q)∞; E(z) = 1/((sz; Q)∞(s/z; Q)∞); L(x) = Σ_{n≥1} γ_n xⁿ with γ_n = Σ_{j=0}^{n−1} Q^{j(n−1−j)} and γ₀ = 0, so that γ_{n+2} = Q^n γ_n + 2 for every n ≥ 0 (Lemma P124 (i)); τ(N) and θ_N = τ(N) − τ(N − 2) as in Lemma P123. CT is the constant term in z; all series are in ℚ[z, z⁻¹][[s]]. New here:
+
+    e_{m,j} = (Q^j; Q)_m + Q^j·(Q^{j+1}; Q)_m,        φ_m(1) = Σ_{j≥0} (−1)ʲ·Q^{j(j+1)/2}·[m + j; j],
+    x_m = Q^{m/2}·CT[Θ(z)·H_m(z)·L(sz)],              ỹ_κ = Q^{κ/2}·CT[Θ(z)·E(z)·H_κ(z)·L(sz)].
+
+*From `docs/addendum-v149.md`, §1–§4; text unchanged.*
+
+### [v149 §1] The statement and the plan
+
+**Theorem 144 (proved).** Let u₀ = −P₁, u₋₁ = −Q·P₃ with the negative cone sums P₁ = 𝒩⁻_{(3,1)}, P₃ = 𝒩⁻_{(1,1)} of k = 1, and u_{−κ−2} = Q^{κ+2}(u_{−κ} − 1) + Q·u_{−κ−1}. Then for every κ ≥ 0
+
+    u_{−κ} = −½·ỹ_κ = −½·Q^{κ/2}·CT[Θ(z)·E(z)·H_κ(z)·L(sz)].
+
+The proof is in §4. By Lemma P125 of v148 it has three parts: (α) ỹ₀ = 2P₁, (β) ỹ₁ = 2Q·P₃, (γ) ỹ_{κ+2} = Q^{κ+2}(ỹ_κ + 2) + Q·ỹ_{κ+1}. (α), (β) are Lemma P130. For (γ): §2 computes the moments against Θ alone, §3 passes from Θ to Θ·E.
+
+---
+
+### [v149 §2] The moments against Θ alone
+
+**Lemma P126 (proved).** (i) Θ(z) = Σ_{k∈ℤ} (−1)ᵏ·Q^{k(k−1)/2}·(1 + Qᵏ)·z^{2k}.
+
+(ii) For m ≥ 0 and every integer j, CT[Θ(z)H_m(z)z^{m+2j}] = (−1)ʲ·Q^{j(j−1)/2}·e_{m,j}, and CT[Θ·H_m·z^N] = 0 for N ≢ m mod 2.
+
+(iii) e_{m,j} = (1 − Q^{m+2j})·(Q)_{m+j−1}/(Q)_j for j ≥ 1; e_{m,0} = (Q)_m for m ≥ 1 and e_{0,0} = 2; e_{m,j} = 0 for −m < j < 0.
+
+*Proof.* (i) Θ(z) = (1 − z²)·(Q)∞(Qz²; Q)∞(z⁻²; Q)∞, and by the Jacobi triple product (classical) (Q)∞(z⁻²)∞(Qz²)∞ = Σ_k (−1)ᵏQ^{k(k−1)/2}z^{−2k}. The coefficient of z^{2m} in the product is (−1)^m Q^{m(m+1)/2} + (−1)^m Q^{m(m−1)/2}. (ii) CT[Θ·z^{2k}] is the coefficient of z^{2k} (Θ is symmetric), and the formula of (i) is symmetric under k → −k. With i′ = m − i, CT[Θ·H_m·z^{m+2j}] = Σ_{i′} [m; i′]·(−1)^{j+i′}Q^{(j+i′)(j+i′−1)/2}(1 + Q^{j+i′}). Since (j + i′)(j + i′ − 1)/2 = j(j − 1)/2 + i′(i′ − 1)/2 + j·i′, this is (−1)ʲQ^{j(j−1)/2}·Σ_{i′} [m; i′](−1)^{i′}Q^{i′(i′−1)/2}(Q^{j·i′} + Qʲ·Q^{(j+1)i′}), and Σ_i [m; i](−1)ⁱQ^{i(i−1)/2}yⁱ = (y; Q)_m (the q-binomial theorem, classical). (iii) For j ≥ 1, (Q^j)_m = (Q)_{m+j−1}/(Q)_{j−1} and (Q^{j+1})_m = (Q)_{m+j}/(Q)_j, and (1 − Qʲ) + Qʲ(1 − Q^{m+j}) = 1 − Q^{m+2j}. For −m < j < 0 both products contain the factor 1 − Q⁰. ∎
+
+**Lemma P127 (proved).** (i) x_m = Q^m·Σ_{j≥0} (−1)ʲ·Q^{j(j+1)/2}·e_{m,j}·γ_{m+2j}, a power series in Q with integer coefficients.
+
+(ii) x_{m+2} = Q^{m+2}·x_m + 2·Q^{m+2}·(Q)_m·φ_m(1) for every m ≥ 0.
+
+(iii) Σ_{m≥i} [m; i]·Q^m·φ_m(1) = Qⁱ for every i ≥ 0.
+
+*Proof.* (i) L(sz) = Σ_{n≥1} γ_n sⁿzⁿ. By Lemma P126, CT[Θ·H_m·zⁿ] is not zero only for n = m + 2j with j ≥ 0, so x_m = s^m·Σ_j γ_{m+2j}·s^{m+2j}·(−1)ʲQ^{j(j−1)/2}e_{m,j}.
+
+(ii) The identity used is, for j ≥ 1 and m ≥ 0,
+
+    (C)   e_{m+2,j−1} + Q^{m+j}·e_{m,j} = (Q)_m·([m + j − 1; j − 1] + Q^{m+3j}·[m + j; j]).
+
+By Lemma P126 (iii) the left side is (1 − Q^{m+2j})·((Q)_{m+j−1}/(Q)_j)·((1 − Q^{m+j})(1 − Qʲ) + Q^{m+j}) (for j = 1 the first term is e_{m+2,0} = (Q)_{m+2}, which the formula gives too), and the right side is ((Q)_{m+j−1}/(Q)_j)·((1 − Qʲ) + Q^{m+3j}(1 − Q^{m+j})). Both brackets, with the factor 1 − Q^{m+2j} on the left, are 1 − Qʲ + Q^{m+3j} − Q^{2m+4j}. For j = 0 and m ≥ 1, (C) holds with e_{m+2,−1} read as 0: Q^m e_{m,0} = Q^m(Q)_m.
+
+Now by (i), with the index j − 1 in x_{m+2},
+
+    x_{m+2} − Q^{m+2}x_m = Q^{m+2}·Σ_{j≥0} (−1)^{j−1}Q^{j(j−1)/2}·γ_{m+2j}·(e_{m+2,j−1} + Q^{m+j}e_{m,j})
+
+(the term j = 0, m = 0 has the factor γ₀ = 0). With φ_{m,j} = (−1)ʲQ^{j(j+1)/2}[m + j; j], (C) turns the summand into (Q)_m·γ_{m+2j}·(φ_{m,j−1} − Q^{m+2j}φ_{m,j}), so
+
+    x_{m+2} − Q^{m+2}x_m = Q^{m+2}(Q)_m·Σ_{j≥0} φ_{m,j}·(γ_{m+2j+2} − Q^{m+2j}γ_{m+2j}) = 2·Q^{m+2}(Q)_m·Σ_j φ_{m,j}.
+
+(iii) [m; i][m + l; l] = (Q)_{m+l}/((Q)_i(Q)_{m−i}(Q)_l). With m = i + r and N = r + l the left side is Qⁱ·Σ_N [i + N; N]·Q^N·Σ_l [N; l](−1)^l Q^{l(l−1)/2}, and the inner sum is (1; Q)_N, which is 0 for N ≥ 1. All rearrangements are of series whose terms have growing orders in Q. ∎
+
+*Remark.* (ii) is the relation γ_{n+2} = Q^nγ_n + 2 of the coefficients of L, that is L(x) = x²L(Qx) + x(1 + x)/(1 − x), seen through the q-Hermite polynomials. It has two steps in m and no third term; this is what was missing in v148 §6 Remark 1 (vi) to (viii).
+
+---
+
+### [v149 §3] From Θ to Θ·E
+
+**Lemma P128 ((i) classical, with a proof; (ii) proved).** (i) Let h_κ(t, u) = Σ_i [κ; i]tⁱu^{κ−i}. As power series in t, u,
+
+    Σ_κ H_κ(z)·h_κ(t, u)/(Q)_κ = (tu; Q)∞ / ((tz)∞(t/z)∞(uz)∞(u/z)∞)      (the q-Mehler formula).
+
+(ii) Let G_i = Σ_{κ=0}^{i} [i; κ]·(−1)^{i−κ}·Q^{(i−κ)(i−κ+1)/2}·ỹ_κ. Then G_i = Σ_{l≥0} x_{i+l}/(Q)_l.
+
+*Proof.* (i) Let R(y) = 1/((ty)∞(uy)∞) = Σ_κ h_κ(t, u)y^κ/(Q)_κ (the q-binomial series twice). From R(Qy) = (1 − ty)(1 − uy)R(y): h_{κ+1} = (t + u)h_κ − tu(1 − Q^κ)h_{κ−1}; with t = z, u = 1/z this is H_{κ+1} = (z + z⁻¹)H_κ − (1 − Q^κ)H_{κ−1}. Let D_u f(u) = (f(u) − f(Qu))/u, so that D_u h_κ(t, u) = (1 − Q^κ)h_{κ−1}(t, u), and let F(u) be the left side. Then D_uF = Σ_κ H_{κ+1}h_κ/(Q)_κ = (z + z⁻¹)F − Σ_κ H_κ h_{κ+1}/(Q)_κ, and Σ_κ H_κ h_{κ+1}/(Q)_κ = (t + u)F − tu·Σ_κ H_{κ+1}h_κ/(Q)_κ = (t + u)F − tu·D_uF. So (1 − tu)·D_uF = (z + z⁻¹ − t − u)·F, that is F(Qu) = F(u)·(1 − uz)(1 − u/z)/(1 − tu). With F(0) = Σ_κ H_κ t^κ/(Q)_κ = 1/((tz)∞(t/z)∞), iteration gives the right side.
+
+(ii) Put t = s, u = sw in (i): h_κ(s, sw) = s^κ h_κ(w) with h_κ(w) = Σ_i [κ; i]wⁱ, and tu = Qw. So (Qw)∞·E(z)·K_{sw}(z) = Σ_n sⁿh_n(w)H_n(z)/(Q)_n with K_{sw}(z) = 1/((swz)∞(sw/z)∞) = Σ_κ H_κ(z)(sw)^κ/(Q)_κ, an identity in ℚ[w][z, z⁻¹][[s]]. Multiply by Θ(z)L(sz) and take the constant term:
+
+    (Qw)∞·Σ_κ ỹ_κ w^κ/(Q)_κ = Σ_n h_n(w)·x_n/(Q)_n.
+
+The coefficient of wⁱ, times (Q)_i, is the claim: (Qw)∞ = Σ_l (−1)^l Q^{l(l+1)/2}w^l/(Q)_l on the left, [n; i](Q)_i/(Q)_n = 1/(Q)_{n−i} on the right. ∎
+
+**Lemma P129 (proved).** Let v₀, v₁, … and c be power series in Q and B_i = Σ_{κ=0}^{i} [i; κ]·(−1)^{i−κ}·Q^{(i−κ)(i−κ+1)/2}·v_κ. Then v_κ = Σ_i [κ; i]Q^{κ−i}B_i, and
+
+    v_{κ+2} = Q^{κ+2}(v_κ − c) + Q·v_{κ+1} for every κ ≥ 0    if and only if    B_{i+2} + Q^{i+2}B_{i+1} − Q^{i+2}B_i = −c·Q^{i+2}(Q)_i for every i ≥ 0.
+
+*Proof.* Let U(w) = Σ_κ v_κ w^κ/(Q)_κ, e(w) = 1/(Qw; Q)∞ and V = U/e = Σ_i B_i wⁱ/(Q)_i; U = e·V gives the inverse formula. Let T f(w) = f(Qw) and D = (1 − T)/w, so D(w^κ/(Q)_κ) = w^{κ−1}/(Q)_{κ−1} and TD = Q⁻¹DT. The relation for v is (D² − Q·D − Q²T)U = −c·Q²·e. Since Te = (1 − Qw)e, D(eV) = e·(D + QT)V, and the relation becomes 𝔇V = −c·Q² with
+
+    𝔇 = (D + QT)² − Q(D + QT) − Q²(1 − Qw)T = D² + (1 + Q)DT − Q·D + Q²T² − 2Q²T + Q³wT.
+
+The coefficient of w^{i−2}, times (Q)_{i−2}, is
+
+    (R4)   B_i + (Q^{i−1} + Qⁱ − Q)·B_{i−1} + (Q^{2i−2} − 2Qⁱ)·B_{i−2} + Qⁱ(1 − Q^{i−2})·B_{i−3} = −c·Q²·δ_{i,2}     (i ≥ 2).
+
+Let Δ_i = B_i + QⁱB_{i−1} − QⁱB_{i−2} + c·Qⁱ(Q)_{i−2} for i ≥ 2. Then the left side of (R4) minus its right side is Δ₂ for i = 2 and Δ_i + (Q^{i−1} − Q)·Δ_{i−1} for i ≥ 3 (the terms with c cancel: Qⁱ(Q)_{i−2} + (Q^{i−1} − Q)Q^{i−1}(Q)_{i−3} = 0). So (R4) for every i ≥ 2 is Δ_i = 0 for every i ≥ 2. ∎
+
+---
+
+### [v149 §4] The two starting values, and the proof of Theorem 144
+
+**Lemma P130 (proved).** With n = a + b + 1,
+
+    (α)   2P₁ = Σ_{a,b≥0} Q^{ab+n/2}·θ_n = ỹ₀,        (β)   2Q·P₃ = Σ_{a,b≥0} Q^{ab+(n+1)/2}·(θ_{n+1} + θ_{n−1}) = ỹ₁.
+
+*Proof.* The second equalities are Lemma P123 (H₁ = z + z⁻¹). The cone sums are (`docs/blr-components-theorems-v1.md` §0.2 with p = 5, p′ = 3; (α₀, β₀) = (3, 1) for P₁ and (1, 1) for P₃)
+
+    𝒩⁻ = Σ w·(−1)^{ν+n′}·Q^{(5Y² − 3X² + 3α₀² − 5β₀²)/120},   X = 10n′ + α₀, Y = 6ν + β₀, (ν, n′) ∈ ℤ², |X| ≤ |Y|,
+
+with w = 1 for |X| < |Y| and w = ½ for |X| = |Y|. Since θ_n = τ(n) − τ(n − 2) and θ_{n+1} + θ_{n−1} = τ(n + 1) − τ(n − 3), the two double sums have four families of terms. Each summand depends on a, b through ab and a + b only, so Σ_{a,b≥0} = Σ_{a≥b≥0} with the weight 2 for a > b and 1 for a = b. For a ≥ b ≥ 0 put
+
+| sum | term | not zero for | sign | X | \|Y\| | \|Y\| mod 6 |
+| --- | --- | --- | --- | --- | --- | --- |
+| (α) | τ(n) | n ≢ 2 mod 3 | (−1)^{⌊n/3⌋} | −(10b + 7) | 2a + 8b + 7 | 2n − 1 |
+| (α) | −τ(n − 2) | n ≢ 1 mod 3 | −(−1)^{⌊(n−2)/3⌋} | 10b + 3 | 2a + 8b + 3 | 2n + 1 |
+| (β) | τ(n + 1) | n ≢ 1 mod 3 | (−1)^{⌊(n+1)/3⌋} | −(10b + 9) | 2a + 8b + 9 | 2n + 1 |
+| (β) | −τ(n − 3) | n ≢ 2 mod 3 | −(−1)^{⌊(n−3)/3⌋} | 10b + 1 | 2a + 8b + 1 | 2n − 1 |
+
+and let Y = ±|Y| with the sign for which Y ≡ 1 mod 6.
+
+*Exponents.* 120·(ab + n/2 + n(n + 2)/6) = 20a² + 20b² + 160ab + 140a + 140b + 120 = 5(2a + 8b + 7)² − 3(10b + 7)² + 22, and in the same way 120·(ab + n/2 + n(n − 2)/6) = 5(2a + 8b + 3)² − 3(10b + 3)² + 22, 120·(ab + (n + 1)/2 + (n + 1)(n + 3)/6) = 5(2a + 8b + 9)² − 3(10b + 9)² + 118, 120·(ab + (n + 1)/2 + (n − 1)(n − 3)/6) = 5(2a + 8b + 1)² − 3(10b + 1)² + 118. These are the exponents of the cone sums (22 = 3·9 − 5; 118 = 120 + 3 − 5, the factor Q of (β)).
+
+*The cone.* In every row |Y| − |X| = 2(a − b). So a ≥ b is |X| ≤ |Y|, and a = b is the edge |X| = |Y|: the weights 2 and 1 are twice the weights 1 and ½.
+
+*One to one.* In every row X ≡ α₀ mod 10, and |Y| ≡ ±1 mod 6 exactly for the residues of n for which the term is not zero (the excluded residue gives |Y| ≡ 3). Conversely let (X, Y) be a point of the cone. If X > 0 take the second (fourth) row with b = (X − α₀)/10, if X < 0 the first (third) row with b = (−X − 10 + α₀)/10; in both cases b ≥ 0, and a = (|Y| − |X|)/2 + b is an integer (X and Y are odd) with a ≥ b. Then |Y| ≡ ±1 mod 6 forces the residue of n to be one for which the term is not zero.
+
+*Signs.* With 2a + 8b = 2n + 6b − 2 one finds ν, and n′ = b for X > 0, n′ = −b − 1 for X < 0:
+
+| row | n | ν | (−1)^{ν+n′} | sign of the term |
+| --- | --- | --- | --- | --- |
+| 1 | 3k + 1 | k + b + 1 | (−1)ᵏ | (−1)ᵏ |
+| 1 | 3k | −(k + b + 1) | (−1)ᵏ | (−1)ᵏ |
+| 2 | 3k | k + b | (−1)ᵏ | −(−1)^{k−1} = (−1)ᵏ |
+| 2 | 3k + 2 | −(k + b + 1) | (−1)^{k+1} | −(−1)ᵏ = (−1)^{k+1} |
+| 3 | 3k | k + b + 1 | (−1)ᵏ | (−1)ᵏ |
+| 3 | 3k + 2 | −(k + b + 2) | (−1)^{k+1} | (−1)^{k+1} |
+| 4 | 3k + 1 | k + b | (−1)ᵏ | −(−1)^{k−1} = (−1)ᵏ |
+| 4 | 3k | −(k + b) | (−1)ᵏ | −(−1)^{k−1} = (−1)ᵏ |
+
+(for example row 1, n = 3k + 1: |Y| = 2n + 6b + 5 = 6(k + b + 1) + 1, so Y = |Y| and ν = k + b + 1). So the two sums agree term by term with twice the cone sums. ∎
+
+**Proof of Theorem 144.** By Lemma P128 (ii) and Lemma P127 (ii),
+
+    G_{i+2} = Σ_l x_{i+2+l}/(Q)_l = Q^{i+2}·Σ_l Q^l·x_{i+l}/(Q)_l + 2Q^{i+2}(Q)_i·Σ_l Q^l·[i + l; l]·φ_{i+l}(1).
+
+In the first sum Q^l = 1 − (1 − Q^l), so it is G_i − G_{i+1}. The second sum is Q^{−i}·Σ_{m≥i} [m; i]Q^mφ_m(1) = 1 by Lemma P127 (iii). Hence G_{i+2} + Q^{i+2}G_{i+1} − Q^{i+2}G_i = 2Q^{i+2}(Q)_i for every i ≥ 0. By Lemma P129 with v = ỹ and c = −2, ỹ_{κ+2} = Q^{κ+2}(ỹ_κ + 2) + Q·ỹ_{κ+1}, so −½ỹ_κ satisfies the three-term relation of the lattice values. By Lemma P130, −½ỹ₀ = −P₁ = u₀ and −½ỹ₁ = −Q·P₃ = u₋₁. ∎
+
+*What the proof uses.* The Jacobi triple product and Euler's pentagonal number theorem (through Lemmas P123, P126), the q-binomial theorem, the q-Mehler formula (proved above), and the definition of the cone sums. It does not use Theorem 103 of v96 (u₀ = −P₁ for the lattice values defined through Ĝ), Lemma P80 of v102, or any Bailey pair.
+
+**Corollary 25 (proved, given Lemma P80 of v102).** For every κ ≥ 0,
+
+    Q^κ·(Q)∞·Σ_{n≥1} γ_n·(Qⁿ/(Q)_{κ+n} − 1/(Q)_{κ−n}) = −ỹ_κ = −Q^{κ/2}·Σ_{m=0}^{κ} [κ; m]·Σ_{n≥1} γ_n·Q^{n/2}·θ_{n+κ−2m}
+
+(1/(Q)_N = 0 for N < 0). For κ = 0: (Q)∞·Σ_{n≥1} γ_n Qⁿ/(Q)_n = −Σ_{n≥1} γ_n Q^{n/2}θ_n = −2P₁.
+
+*Proof.* Lemma P80 of v102 says 2Qᵏu_k/(Q)∞ = [Σ_{a,B≥1} − Σ_{a,B≤0}] Q^{aB}/(Q)_{a+B−k−1} for the lattice values u_k = Ĝ(−Qᵏ), which satisfy u₀ = −P₁, u₋₁ = −Q·P₃ (Theorem 103 of v96) and the three-term relation. On the diagonals a + B − 1 = ±n the sums of Q^{aB} are Qⁿγ_n and γ_n (v102 §2 Remark 3). The right side is Theorem 144 with Lemma P123. ∎
 
 ---

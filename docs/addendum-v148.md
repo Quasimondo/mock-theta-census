@@ -14,29 +14,29 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v103, v147: u_j th
 
 ## 0. Summary
 
-1. **Observation M34 (verified; §1).** For κ ≤ 60, below Q²⁹⁸,
+1. **Observation M34 (verified here; proved in part: (a) is Theorem 144 of v149, for every κ; §1).** For κ ≤ 60, below Q²⁹⁸,
 
        u_{−κ} = −½·Q^{κ/2}·CT[ Θ(z)·E(z)·H_κ(z)·L(sz) ].
 
    In words: the generating function of the lattice values against the q-Hermite polynomials is Φ_u(z) = −½·E(z)·(L(sz) + L(s/z)), an infinite product times the even part of one series of Lambert type. With Observation M33 this is the same as Π(z) = E(z)·(S(z) + L(sz) + L(s/z)) for the generating function of the π_κ, which was checked separately. So Π is not a product (v147 expected one), but it and Φ_u are known in closed form.
 2. **Lemma P123 (proved; §2).** Θ(z)E(z) is a product of two theta series, and CT[Θ(z)E(z)z^N] = τ(N) − τ(N − 2) with τ(N) = (−1)^{⌊N/3⌋}Q^{N(N+2)/6} for N ≢ 2 mod 3 and τ(N) = 0 otherwise. **Lemma P124 (proved; one part classical; §2).** L(x) = x²L(Qx) + x(1 + x)/(1 − x), and the odd part L(sz) − L(s/z) is the quotient of products s·(Q)∞Θ(z)E(z)²/(z⁻¹ − z).
-3. **Corollary 24 (proved, given Observation M34; §3).** Every lattice value is a finite combination of double sums over a, b ≥ 0 of signed powers of Q; for κ = 0,
+3. **Corollary 24 (proved, given Theorem 144 of v149, which is Observation M34 (a) for every κ; §3).** Every lattice value is a finite combination of double sums over a, b ≥ 0 of signed powers of Q; for κ = 0,
 
        P₁ = ½·Σ_{a,b≥0} Q^{ab + n/2}·(τ(n) − τ(n − 2)),   n = a + b + 1,
 
    with the quadratic form (a² + 8ab + b²)/6 of discriminant 60, the field ℚ(√15) of the cone sums of k = 1. The formulas for P₁ and Q·P₃ were checked against the cone sums below Q¹⁰⁰⁰. The dual sequence of the lattice values (Observation M32 (b)) is given exactly by such sums.
-4. **Lemma P125 (proved; §3).** Observation M34 is equivalent to three statements: the two formulas for P₁ and Q·P₃, and CT[Θ·E·L(sz)·((z + z⁻¹ − s)H_{κ+1} − H_κ)] = 2Q·s^κ for κ ≥ 0. By Lemma P123 each is an identity between explicit double sums.
+4. **Lemma P125 (proved; §3).** Observation M34 is equivalent to three statements: the two formulas for P₁ and Q·P₃, and CT[Θ·E·L(sz)·((z + z⁻¹ − s)H_{κ+1} − H_κ)] = 2Q·s^κ for κ ≥ 0. By Lemma P123 each is an identity between explicit double sums. All three are proved in v149.
 5. **Observation M35 (verified; §4).** The polynomials π_κ are −c_κ + π̃_κ with π̃_κ(1) = 2^κ − F_{κ+1} (proved). The dual sequence of π̃ has the shape of Observation M32 with the partial sums Σ_{|n|≤j} (−1)ⁿQ^{n(3n−1)/2} of the pentagonal series in place of (Q)∞. For k = 2 the single sums with c, π or π̃ in place of the lattice values are, times (Q)∞, series with small coefficients that are not sparse: replacing the lattice values by the moments of Θ·E·S gives no shortcut.
 
 What did not work is listed in §6 Remark 1, with the tests.
 
-What this changes: the lattice values of k = 1, which so far were defined by two cone sums and a recurrence, have one formula. The sums over the lattice values in Observation M30 become constant terms of theta series against E(z)L(sz). Nothing is proved about them here.
+What this changes: the lattice values of k = 1, which so far were defined by two cone sums and a recurrence, have one formula (a theorem since v149). The sums over the lattice values in Observation M30 become constant terms of theta series against E(z)L(sz). Nothing is proved about them here.
 
 ---
 
 ## 1. The closed form
 
-**Observation M34 (verified).**
+**Observation M34 (verified here; proved in part: (a) is Theorem 144 of v149, for every κ; (b) is then Observation M33 in another form, no proof).**
 
 (a) For 0 ≤ κ ≤ 60, below Q²⁹⁸ (for κ ≤ 40 below Q¹⁹⁸ in the default run),
 
@@ -106,7 +106,7 @@ So only the even part of L(sz) carries information that is not a product; Observ
 
 *Remark (proved).* For the weight alone, CT[½ΘE·H_κ] = s^κ (orthogonality and E = Σ_λ H_λ s^λ/(Q)_λ, classical), so CT[½ΘE·((z + z⁻¹ − s)H_{κ+1} − H_κ)] = −Q^{κ+1}s^κ. In generating functions (i) reads: with K_t(z) = 1/((tz)∞(t/z)∞) = Σ_κ H_κ t^κ/(Q)_κ, Σ_κ ((z + z⁻¹ − s)H_{κ+1} − H_κ)t^κ/(Q)_κ = K_t(z)·((z + z⁻¹ − t)(z + z⁻¹ − s) − 1), so (γ) is CT[Θ·K_s·K_t·L(sz)·((z + z⁻¹ − t)(z + z⁻¹ − s) − 1)] = 2Q/(st; Q)∞.
 
-**Corollary 24 (proved, given Observation M34 (a) for every κ).** With θ_N of Lemma P123 and n = a + b + 1:
+**Corollary 24 (proved, given Theorem 144 of v149, which is Observation M34 (a) for every κ).** With θ_N of Lemma P123 and n = a + b + 1:
 
 (i) u_{−κ} = −½·Q^{κ/2}·Σ_{m=0}^{κ} [κ; m]·Σ_{a,b≥0} Q^{ab + n/2}·θ_{n+κ−2m}. In particular
 
@@ -116,9 +116,9 @@ So only the even part of L(sz) carries information that is not a product; Observ
 
 *Proof.* L(sz) = Σ_{a,b≥0} Q^{ab}sⁿzⁿ, so CT[ΘE·z^k·L(sz)] = Σ_{a,b≥0} Q^{ab}sⁿθ_{n+k}; expand H_κ. For (ii) collect the terms m and κ − m (v147 §2). ∎
 
-The two formulas for P₁ and Q·P₃ are (α), (β); they were checked directly against the cone sums below Q¹⁰⁰⁰ (§5).
+The two formulas for P₁ and Q·P₃ are (α), (β); they were checked directly against the cone sums below Q¹⁰⁰⁰ (§5), and they are proved in v149 (Lemma P130).
 
-*Remark (derivation).* In the terms with τ(n) the exponent is ab + n/2 + n(n + 2)/6 = (5Y² − 3X² + 22)/120 with Y = 2a + 8b + 7, X = 10b + 7, and n ≢ 2 mod 3 is Y ≡ ±1 mod 6. The cone sum P₁ has the exponent Y²/24 − X²/40 + 22/120 on X ≡ 3 mod 10, Y ≡ 1 mod 6, |X| ≤ |Y|. So, up to the signs of X and Y, both sides of (α) are sums of the same kind of term over points of the same lattice in two different cones. The form a² + 8ab + b² has the automorphism (a, b) → (−b, a + 8b), which maps the ray b = 0 to the ray a = 0, so the cone a, b ≥ 0 is a fundamental domain for it. An identity of this kind is usually proved by showing that the difference of the two cones is covered twice with opposite signs (heuristic). Not done; the terms with τ(n − 2) were not put into these coordinates.
+*Remark (proved in v149, Lemma P130).* In the terms with τ(n) the exponent is ab + n/2 + n(n + 2)/6 = (5Y² − 3X² + 22)/120 with Y = 2a + 8b + 7, X = 10b + 7, and n ≢ 2 mod 3 is Y ≡ ±1 mod 6. The cone sum P₁ has the exponent Y²/24 − X²/40 + 22/120 on X ≡ 3 mod 10, Y ≡ 1 mod 6, |X| ≤ |Y|. So, up to the signs of X and Y, both sides of (α) are sums of the same kind of term over points of the same lattice. The summand is symmetric in a and b, and |Y| − |X| = 2(a − b): the terms with a ≥ b are exactly the points of the cone, with a = b on its edge. This, with the terms τ(n − 2) in the coordinates Y = 2a + 8b + 3, X = 10b + 3 and a comparison of the signs, is the proof of (α) and (β) in v149. No automorphism of the form a² + 8ab + b² is needed.
 
 ---
 
@@ -172,9 +172,9 @@ With Observation M32 (a): below the turn, the dual sequence of π = π̃ − c i
    | (iii) | ĉ_r + π̃̂_r exactly, as the sum of Observation M32 with the pentagonal index restricted to j < \|n\| ≤ N(j), N(j) = ⌊(r − 5j + const)/3⌋, four constants in [−6, 6] | `failed.py` part A, 12 ≤ r ≤ 30: the best constants leave 848 of 1215 monomials wrong | With constants in this box the region is not bounded by lines of slope −5/3 in (j, n); other shapes were not tried. For the lattice values Corollary 24 (ii) gives the dual sequence exactly; for the remainder alone the region stays unknown |
    | (iv) | The single sums of k = 2 with π_κ in place of the lattice values, as a shortcut to (★) of v104 through Observation M33 | Observation M35 (b): times (Q)∞ the coefficients are small, but 81 to 105 of 120 are not zero, the same as for the remainder | Replacing u by the moments of Θ·E·S moves the difficulty into π. No shortcut |
    | (v) | A numerical test of (★) through the constant terms CT[ϑ(z)Φ_u(z)] | None made: these constant terms are the single sums by construction | Only an evaluation of the constant terms in closed form carries information (§7 item 4) |
-   | (vi) | (γ) of Lemma P125 by the substitution z → Qz, to use L(x) = x²L(Qx) + x(1 + x)/(1 − x) | As functions E(Qz) = −sz·E(z) and Θ(Qz) = Q⁻³z⁻⁴(1 − Q²z²)/(1 − z²)·Θ(z), but z → Qz is not defined on ℚ[z, z⁻¹][[s]] (the coefficient of z⁻ⁿ in E has order n in s), and moving the contour from \|z\| = 1 to \|z\| = Q crosses the pole of E at z = s | A proof on this route needs the residues at the poles of E. Not carried further |
-   | (vii) | (γ) in the generating form of the Remark in §3, through the moments of zⁿ against Θ·K_s·K_t | No closed form for these moments was recalled; no computation was made | Not a tested failure. With t = 0 the moments are the θ_N of Lemma P123; the second parameter is the obstacle |
-   | (viii) | A relation for λ_N = Σ_{n≥1} γ_n sⁿ τ(n + N) from the recurrence of γ_n and τ(M + 3) = −Q^{M+5/2}τ(M) | Derived and checked (`failed.py` part B, \|N\| ≤ 12 below s³⁴⁰): λ_N + Q^{−N−7/2}λ_{N+5} = s·τ(N + 1) + 2Σ_{n≥2} sⁿτ(n + N) | True, but it has step 5 in N, while (γ) mixes N with step 2 through the H_κ. It was not connected with (γ) |
+   | (vi) | (γ) of Lemma P125 by the substitution z → Qz, to use L(x) = x²L(Qx) + x(1 + x)/(1 − x) | As functions E(Qz) = −sz·E(z) and Θ(Qz) = Q⁻³z⁻⁴(1 − Q²z²)/(1 − z²)·Θ(z), but z → Qz is not defined on ℚ[z, z⁻¹][[s]] (the coefficient of z⁻ⁿ in E has order n in s), and moving the contour from \|z\| = 1 to \|z\| = Q crosses the pole of E at z = s | A proof on this route needs the residues at the poles of E. Not carried further; (γ) was proved in v149 by another route (the moments against Θ alone) |
+   | (vii) | (γ) in the generating form of the Remark in §3, through the moments of zⁿ against Θ·K_s·K_t | No closed form for these moments was recalled; no computation was made | Not a tested failure. With t = 0 the moments are the θ_N of Lemma P123; the second parameter is the obstacle. In v149 the q-Mehler formula takes the place of these moments |
+   | (viii) | A relation for λ_N = Σ_{n≥1} γ_n sⁿ τ(n + N) from the recurrence of γ_n and τ(M + 3) = −Q^{M+5/2}τ(M) | Derived and checked (`failed.py` part B, \|N\| ≤ 12 below s³⁴⁰): λ_N + Q^{−N−7/2}λ_{N+5} = s·τ(N + 1) + 2Σ_{n≥2} sⁿτ(n + N) | True, but it has step 5 in N, while (γ) mixes N with step 2 through the H_κ. It was not connected with (γ), and the proof of v149 does not use it |
 
    A trap in the computations: Π(z) below sᴹ needs the π_κ for every κ ≤ M (the term κ has order s^κ), and S(z) as a Laurent series needs the powers z^r up to about |r| = M/2, since 1/((1 − sz)(1 − s/z)) decays only like s^{|r|}. A first run that cut either too early showed large or wrong coefficients.
 2. **For every k (interpretation).** By v147 §3 item 2 every single sum 𝔑_{r,ρ} of the collapse is CT[ϑ_{r,ρ}(z)Φ_u(z)] with a difference ϑ_{r,ρ} of two theta series. With Φ_u = −½E(z)(L(sz) + L(s/z)), and E(z) = (Q)∞⁻²·Σ_j (−1)ʲQ^{j(j+1)/2}/(1 − szQʲ) summed over all integers j (classical, from memory; checked numerically), these are sums over a, b ≥ 0, one theta index and j, divided by (Q)∞². Observation M30 is then an identity between such sums and cone sums. Not worked out, not tested in this form.
@@ -185,9 +185,9 @@ With Observation M32 (a): below the turn, the dual sequence of π = π̃ − c i
 
 ## 7. Open
 
-1. A proof of Observation M34: (α), (β), (γ) of Lemma P125. For (α), (β) the route of the Remark in §3 (two cones, one automorphism). For (γ) no route is known; L(x) = x²L(Qx) + x(1 + x)/(1 − x) and the explicit θ_N are the tools at hand.
+1. A proof of Observation M34 (a): done in v149 (Theorem 144). (α), (β) by folding the quadrant along a = b; (γ) through the moments against Θ alone and the q-Mehler formula.
 2. A proof of Observation M33, now in the form M34 (b): the polynomials π_κ as moments of Θ·E·(S + L(sz) + L(s/z)).
-3. With Corollary 24 (ii): Observation M32 (b) exactly, that is the dual sequence of the lattice values as (Q)∞ times a sum, beyond the turn of the exponents.
+3. With Corollary 24 (ii), which holds without condition since v149: Observation M32 (b) exactly, that is the dual sequence of the lattice values as (Q)∞ times a sum, beyond the turn of the exponents.
 4. The sums over the lattice values of Observation M30 as constant terms against E(z)L(sz), first for k = 2: (★) of v104 as an identity between explicit sums.
 5. Whether the formula of Observation M34, or the double sum for P₁, is in the literature on Cohen's function and the forms of Bringmann, Lovejoy and Rolen. No search was made.
 

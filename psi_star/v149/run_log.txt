@@ -1,0 +1,17 @@
+ 1. Theta(z) = sum_k (-1)^k Q^(k(k-1)/2)(1 + Q^k) z^(2k): powers |r| <= 16, below Q^46                                                                 ok
+    Lemma P126: CT[Theta H_m z^N] = (-1)^j Q^(j(j-1)/2) e_{m,j} for N = m+2j, j >= 0, and 0 for the other N >= 0: m <= 12, N <= 40, 533 cases          ok
+ 2. (C): e_{m+2,j-1} + Q^(m+j) e_{m,j} = (Q)_m ([m+j-1;j-1] + Q^(m+3j)[m+j;j]), m, j <= 15, (m,j) != (0,0): 255 cases                                  ok
+ 3. Lemma P127 (i): x_m from the definition = Q^m sum_j (-1)^j Q^(j(j+1)/2) e_{m,j} gamma_{m+2j}: m <= 8, below Q^160                                  ok
+    Lemma P127 (ii): x_{m+2} = Q^(m+2) x_m + 2 Q^(m+2) (Q)_m phi_m(1): m <= 64, below Q^160                                                            ok
+ 4. Lemma P127 (iii): sum_{m>=i} [m;i] Q^m phi_m(1) = Q^i: i <= 12, below Q^64                                                                         ok
+ 5. Lemma P128 (i), q-Mehler: (Qw)_inf K_s(z) K_{sw}(z) = sum_n s^n h_n(w) H_n(z)/(Q)_n: coefficients of w^i z^r, i <= 4, |r| <= 6, below s^26         ok
+ 6. Lemma P129: v_{k+2} = Q^(k+2)(v_k - c) + Q v_{k+1}  =>  B_{i+2} + Q^(i+2) B_{i+1} - Q^(i+2) B_i = -c Q^(i+2) (Q)_i;  v_k = sum_i [k;i] Q^(k-i) B_i (random v_0, v_1, c; k <= 14) ok
+ 7. Lemma P128 (ii): sum_kappa [i;kappa] (-1)^(i-kappa) Q^((i-kappa)(i-kappa+1)/2) y~_kappa = sum_l x_{i+l}/(Q)_l: i <= 24, below Q^64                 ok
+    G_{i+2} + Q^(i+2) G_{i+1} - Q^(i+2) G_i = 2 Q^(i+2) (Q)_i: i <= 22                                                                                 ok
+ 8. Lemma P130: the terms a >= b >= 0 of the two double sums are the points of the cones of P_1, P_3 with the same signs and weights: exponents < 400, 872 points ok
+ 9. Theorem 144: Q^(kappa/2) CT[Theta E H_kappa L(sz)] = -2 u_{-kappa}: kappa <= 24, below Q^160                                                       ok
+10. Corollary 25: Q^kappa (Q)_inf sum_n gamma_n (Q^n/(Q)_{kappa+n} - 1/(Q)_{kappa-n}) = -y~_kappa: kappa <= 12, below Q^160                            ok
+11. x_m/(Q)_m = Q^m gamma_m (Q^(m+1))_inf + 2 Q^m sum_{j>=1} (-1)^j Q^(j(j+1)/2) (e_{m,j}/(Q)_m) sum_{i<j} Q^(i(m+2j-1-i)): m <= 8, below Q^160        ok
+
+ALL CHECKS PASS
+time 3.5 s
