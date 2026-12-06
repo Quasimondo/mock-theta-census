@@ -1,0 +1,29 @@
+1. Lemma P151: a_kappa = s^kappa CT[calA H_kappa] and b_kappa = s^kappa CT[calB H_kappa], kappa <= 60, as polynomials                ok
+   k = 1 done   [1 s]
+   k = 2 done   [1 s]
+   k = 3 done   [2 s]
+   k = 4 done   [4 s]
+   k = 5 done   [6 s]
+   k = 6 done   [10 s]
+   k = 7 done   [15 s]
+2. Theorem 151 (i): N_(r,rho)[a] = sum_d xi^(r,rho)_d alpha(d), N_(r,rho)[b] = sum_d xi^(r,rho)_d beta(d); k <= 7, 1 <= r <= k+1, every rho: 336 series (334 nonzero), below Q^50 ok
+3. Theorem 151 (ii): the same series as sum over d0 mod 2(k-1) of xi_d0 times a theta series, 2 <= k <= 7                            ok
+4. Observation M38: the largest absolute value of a coefficient below Q^80 of xi_d0, (Q)_inf xi_d0, (Q)_inf^2 xi_d0, (Q)_inf^3 xi_d0 (maximum over rho and d0)
+   k = 2: 13848650, 1, 1, 4
+   k = 3: 2043085952, 70488, 1, 4
+   k = 4: 23767220484, 4123100, 1, 4
+   k = 5: 107936638617, 40126371, 1, 4
+   k = 6: 288758840268, 165789175, 148, 4
+   k = 7: 584994993696, 451115748, 2107, 4
+   k = 2: (Q)_inf xi_d0 has coefficients 0, +-1;  k <= 5: (Q)_inf^2 xi_d0 has coefficients 0, +-1;  k >= 6: not;  every k: |coefficients of (Q)_inf^3 xi_d0| <= 4 ok
+5. the largest absolute value of a coefficient below Q^50 of (Q)_inf^2 N_(r,rho)[x] and of (Q)_inf^3 N_(r,rho)[x], x = a, b (maximum over r, rho)
+   k = 2: 3, 10
+   k = 3: 3, 10
+   k = 4: 3, 9
+   k = 5: 3, 9
+   k = 6: 3, 9
+   k = 7: 2, 9
+   k <= 5: the coefficients of (Q)_inf^2 N_(r,rho)[x] have absolute value <= 4 (Observation M31 (b) of v145)                         ok
+6. Lemma P152: (Q)_inf^3 xi_d as a double sum of Hecke type, k <= 7, every rho, |d| <= 2k+2 (352 cases), below Q^80                  ok
+
+all checks passed: True   [15 s]

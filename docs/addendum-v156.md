@@ -149,7 +149,7 @@ In v151 the relation had been verified for k ≤ 8 and |d| ≤ 5.
 ## 6. Open
 
 1. A check of this addendum by the second instance.
-2. Observation M36 (b), and for general k the ξ_{d₀} in closed form (string functions; from memory they are known as Hecke-type sums over (Q)∞²).
+2. Observation M36 (b), and for general k the ξ_{d₀} in closed form: they are double sums of Hecke type over (Q)∞³ (Lemma P152 of v157; from memory the formula of Kac and Peterson for the string functions).
 3. No search of the literature was made for this addendum. Corollary 30 is, from memory, the classical theta decomposition of the characters of level k − 1; it is not marked as new. What is specific to the project is Lemma P135 of v151 (the finitized characters give this character), for which v153 §7 item 2 records the literature status.
 
 ## Scripts
