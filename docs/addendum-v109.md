@@ -2,7 +2,7 @@
 
 Session of 3 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: try the route to (†) of `addendum-v108.md` through the state integrals, after a note by another model (passed on by Mario Klingemann) that recommends it. Proposed first test: write a component of k = 2 as one integral, the integral of the law of k = 1 with the kernel of k = 2 inserted, and compare with (†). Result: that test is automatically true and decides nothing (§1). What can be said instead: the kernel function fits the framework of the state integrals, in a form that explains the 2 × 2 matrices of Rogers' series (Observation M17, verified to 10⁻³⁰), and on the positive side the polynomials H_n of k = 2 are bilinear in this function (Lemma P89). (†) is not proved, and the route is long (§3).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v111/check_v109_111.py`, one script for v109 to v111, own code from the texts; nothing from `double.py`; 30 seconds). §1 read: the test is empty for the reason given (A_κ, B_κ, ψ^{raw}_κ are linear in a_κ, b_κ, c_κ). Lemma P89 exactly, as power series in q^{1/4}, n ≤ 10, both ℓ, below q⁶⁰ (H_n from its definition with the Gaussian binomials). Observation M17 = Theorem 120 of v110: see the note there.
 
 Labels: **proved**, **verified**, **derivation**.
 

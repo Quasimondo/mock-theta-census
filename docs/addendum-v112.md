@@ -2,7 +2,7 @@
 
 Session of 3 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on an audit by another model (ChatGPT), confirmed by a third (Grok), of the sentence in v108 §2 that the hypotheses of the uniqueness argument (Lemma P70 of v93) "are not rechecked" for k = 2. The audit is right: nothing is left to check. This addendum records the statement and corrects the wording of v108 and of the consolidated document. It adds one point to the audit: the relation (†) is not only sufficient for the conjecture, it is equivalent to it, so it is the conjecture in another form and not a weaker statement.
 
-Not yet checked by the second instance. No scripts: the argument is two lines of algebra, and W₂² = 1 was checked numerically for v99 (by the second model, to 3·10⁻³¹) and exactly in `psi_star/v108/exact.py`.
+**Independent check** (Claude Opus, 6 Dec 2026): the argument read and redone: P(mN₁) = m·[N₁ + z⁻¹W₁N₁(−1/z)] by Theorem 119 (W₂·m(−1/z) = m(z)·W₁, checked in my v108 check to 45 digits), and PΔ = 0 gives Δ = −W₂²Δ at the second application (the sign of (−1/z)⁻¹ included). Correct; nothing else is used. W₂² = 1 was checked for v99. No scripts: the argument is two lines of algebra, and W₂² = 1 was checked numerically for v99 (by the second model, to 3·10⁻³¹) and exactly in `psi_star/v108/exact.py`.
 
 Labels: **proved, given …**.
 

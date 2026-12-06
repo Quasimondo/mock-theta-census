@@ -8,3 +8,5 @@ Scripts of `docs/addendum-v111.md`.
 - `run_log_series.txt` — complete output (seconds).
 - `average.py` — Observation M20: the regularised sums 𝒰_μ of v89 at the lattice points, alone and averaged over μ and Q/μ; uses the class `Reg` of `../v90/connection.py`.
 - `run_log_average.txt` — complete output (3 minutes).
+
+Independent check (Claude Opus, 6 Dec 2026): `psi_star/v111/check_v109_111.py` (one script for v109–v111; 30 seconds; log `psi_star/v111/run_log_check_v109_111.txt`); see the note at the top of the addendum.

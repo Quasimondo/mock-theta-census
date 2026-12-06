@@ -1,0 +1,16 @@
+ok   1. Lemma P89 (v109): H_n(2,l;0;q) bilinear in E, O of omega, n <= 10, below q^60
+ok   2a. inversion relation Phi_b(y) Phi_b(-y) = Phi_b(0)^2 e^{pi i y^2} at 6 points
+ok   2b. residue formula of Phi_b at (m,n) = (0,0), (1,0), (0,2), (2,1)
+   x = (0.7 + 0.6j), u = (0.1 - 0.2j): integral (0.153222963705 + 0.50454966445j), closed form (0.153222963705 + 0.50454966445j), difference 2.12e-33
+   x = (-0.5 + 0.8j), u = (-0.25 + 0.05j): integral (2.28600878302 - 0.525824399182j), closed form (2.28600878302 - 0.525824399182j), difference 7.62e-21
+ok   3. Theorem 120 (v110): the integral by quadrature = the closed form, two new (x, u), to 1e-20
+ok   3 control: with +O.O~ it fails
+ok   4. Lemma P90 (i) at 300 random (v, q): least ratio 3.819
+ok   5. F on the shifted lattices (v110 §3), (a, c) = (1/2, 0), (0, 1/2), three points each
+ok   6. Lemma P92 (i), (ii), (iii) (v111) at a numeric nome and at the special points u_{j,N}
+ok   7a. Lemma P93, k = 2, N = 1: D_e = 2 - chi1 - X1, D_o = Q~^(-1/4)(X - chi), to q^200
+ok   7b. Lemma P93, k = 3: Phi+(+-p^(-3/2)) = (1 + phi + psi)/p, (psi^b - 1 - phib)/p, to p^200
+ok   7c. Lemma P93, k = 1: (1 +- i) Phi-(+-i p^(1/2)) = psi(-p) +- i psi^b(-p), to p^200
+ok   7d. Observation M19 (v111): the four false theta formulas, to q^200
+ok   7d control: X1 against a wrong false theta series fails
+ALL OK
