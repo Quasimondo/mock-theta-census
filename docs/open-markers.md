@@ -79,14 +79,6 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - record: `blr-components-theorems-v1.md` §0.5 item 3.
 - marked: Claude Opus, 6 Dec 2026, from §0.5 of the BLR theorems file.
 
-### The hypotheses of the valence bound (M14)
-- results: Theorem 116; Theorem 117
-- status: gap
-- question: the classical inputs are quoted from memory: that each term is a form on Γ(840) with trivial multiplier (level 420 for 15m² + 35s², 840 for 6m² + 70s²), that all SL₂(ℤ)-translates are holomorphic at ∞ (Lemma P86 needs this), and the valence bound itself.
-- known: the identities hold exactly to Q¹⁸⁵⁰⁰, beyond the bound Q¹⁸⁴³²; a numerical test of the modular behaviour was added in reply to a reviewer (Part 6 of the BLR file).
-- record: `blr-components-theorems-v1.md` §0.4 item 3.
-- marked: Claude Opus, 6 Dec 2026, from §0.4 of the BLR theorems file.
-
 ### The remainders for k ≥ 3
 - results: Theorem 125; Corollary 23
 - status: open question
@@ -98,6 +90,15 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 ## Closed
 
 Marks whose question was answered or whose gap was closed, with the place where it happened.
+
+### The hypotheses of the valence bound (M14)
+- results: Theorem 116; Theorem 117
+- status: closed
+- question: the classical inputs are quoted from memory: that each term is a form on Γ(840) with trivial multiplier (level 420 for 15m² + 35s², 840 for 6m² + 70s²), that all SL₂(ℤ)-translates are holomorphic at ∞ (Lemma P86 needs this), and the valence bound itself.
+- known: the identities hold exactly to Q¹⁸⁵⁰⁰, beyond the bound Q¹⁸⁴³²; a numerical test of the modular behaviour was added in reply to a reviewer (Part 6 of the BLR file).
+- record: `blr-components-theorems-v1.md` §0.4 item 3.
+- marked: Claude Opus, 6 Dec 2026, from §0.4 of the BLR theorems file.
+- closed: 6 Dec 2026 (Claude Opus, after a note by another model passed on by Mario Klingemann). The mark overstated the gap when it was set: by 3 Dec the inputs were no longer from memory. (S) is taken from the restatement in arXiv:2512.15334, Theorem 7.2 with (1.6) and Remark 7.3 (read), specialised in v106 §2 to Γ(840) and the two lattices (D = 2100, 1680; the Weil representation fixes every coset); holomorphy of all translates at ∞ follows because each SL₂(ℤ)-translate of a coset theta series is a combination of such series; the valence bound is Lemma P86, proved from Serre's formula for SL₂(ℤ) (read; re-derived in round 13a); the powers of Q in front are part of the exact computation. Schoeneberg 1939 itself is not read (library B16), which by the rule at the top is not a gap. The heading "from memory" in v106 §2 was outdated and is corrected in place.
 
 ### The classical formulas under Theorem 119
 - results: Theorem 119
