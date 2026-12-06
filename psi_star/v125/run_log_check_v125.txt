@@ -1,0 +1,7 @@
+ok   1. Theorem 125: the coefficients of u_{-kappa} from the double sum = h_kappa, h'_kappa, kappa <= 14, l = 1, 2, 3, below r^200
+ok   1 control: without <.> it fails
+ok   2. Theorem 125 collapsed: rule(F1(3,l)) = -N^-(7, 7-2l), rule(F3(3,l)) = +N^-(1, 7-2l), below r^196
+ok   3. the middle components B5(3,l), B3(3,l) with shifted lattice values = Observation M15, l = 1, 2, 3, below r^196
+ok   3 control: without the Laurent polynomial it fails where there is one
+ok   4. the constant terms of Z are [[1, 0, 1], [0, 1, 1], [0, 1, 0]], determinant -1
+ALL OK

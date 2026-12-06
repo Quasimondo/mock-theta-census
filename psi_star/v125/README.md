@@ -8,3 +8,5 @@ Scripts of `docs/addendum-v125.md` (k = 3 of the Maass forms of Bringmann, Lovej
 - `run_log_rank.txt` — complete output of `python3 rank.py` (ten seconds).
 
 Run from inside this folder.
+
+Independent check (Claude Opus, 6 Dec 2026): `check_v125.py` (own code, exact; `python3 check_v125.py 200`, 14 seconds; log `run_log_check_v125.txt`); see the note at the top of the addendum.
