@@ -1,8 +1,8 @@
 # Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen
 
-**Research announcement. Draft v6, 6 December 2026.**
+**Research announcement. Draft v7, 6 December 2026.**
 
-Mario Klingemann (direction), with AI models: the proofs were written mainly by Claude (Anthropic), with contributions from other models that are named in the repository; they were checked numerically by a second model (Claude Opus) with its own code, and read in part by a third (ChatGPT).
+Mario Klingemann (direction), with AI models: the proofs were written mainly by Claude Fable 5.2 (Anthropic), with contributions from other models that are named in the repository; they were checked numerically by a second model, Claude Opus 5.5, with its own code, and read in part by a third (ChatGPT).
 
 **Status of this draft.** Every proof behind this announcement was written by an AI model. None has been verified by a mathematician. "Proved" below means that a complete argument is written in the repository; it does not mean refereed. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: [github.com/Quasimondo/mock-theta-census](https://github.com/Quasimondo/mock-theta-census).
 
@@ -199,4 +199,4 @@ E(z)&=\frac{1}{(sz;Q)_\infty(s/z;Q)_\infty},\qquad L(x)=\sum_{a,b\ge 0}Q^{ab}x^{
 
 ## How to cite
 
-M. Klingemann, with Claude (Anthropic), *Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen*, research announcement, draft v6, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v6.html
+M. Klingemann, with Claude Fable 5.2 (Anthropic), *Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen*, research announcement, draft v7, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v7.html

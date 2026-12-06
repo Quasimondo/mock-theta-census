@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the HTML page of a draft announcement from its markdown source.
 
-Usage: python3 tools/draft_html.py docs/draft-blr-negative-coefficients-v6.md
+Usage: python3 tools/draft_html.py docs/draft-blr-negative-coefficients-v7.md
 Writes the .html next to the .md.
 
 The source has LaTeX formulas: $...$ in the text and fenced blocks ```math for
@@ -39,19 +39,19 @@ def typeset(text):
 
 SITE = "https://quasimondo.github.io/mock-theta-census/"
 META = {
-    "draft-zfamily-v2": {
+    "draft-zfamily-v3": {
         "description": "Research announcement (draft): the two-variable q-series F(z,y;q) = sum z^n q^(n(n+1)/2) (y;q)_n contains Ramanujan's fifth-order mock theta functions; an exact formula by state integrals of Faddeev's quantum dilogarithm, growth at roots of unity given by the volume of an ideal tetrahedron, the classical transformation laws at z = 1, and a matrix-valued holomorphic quantum modular form with Jacobi variables. Proofs written by AI models, not yet verified by a mathematician.",
         "keywords": "mock theta functions, fifth-order mock theta functions, Ramanujan, state integrals, Faddeev quantum dilogarithm, Nahm sums, quantum modular forms, holomorphic quantum modular forms, Jacobi variable, Mordell integral, false theta functions, ideal tetrahedron, Bloch-Wigner dilogarithm, volume conjecture, resurgence",
         "author": "Mario Klingemann",
         "date": "2026-12-06",
     },
-    "draft-odd-even-partitions-v1": {
+    "draft-odd-even-partitions-v2": {
         "description": "Research announcement (draft) of three conjectures: the number OE(n) of odd-even partitions of Andrews has, after Jang's main term, a parity term of size exp(sqrt(Cl2 n)) with Cl2 the volume of the regular ideal tetrahedron; the theta-weighted sums are led by it; a sum over all roots of unity with dual terms. Derived formally and tested against exact counts up to n = 40001. By AI models, not verified by a mathematician.",
         "keywords": "odd-even partitions, partitions with alternating parity, partition asymptotics, Andrews, Jang, Nahm sums, asymptotics at roots of unity, circle method, Clausen function, ideal tetrahedron volume, state integrals, quantum dilogarithm, Ramanujan lost notebook",
         "author": "Mario Klingemann",
         "date": "2026-12-06",
     },
-    "draft-blr-negative-coefficients-v6": {
+    "draft-blr-negative-coefficients-v7": {
         "description": "Research announcement (draft): two q-hypergeometric series for every component of the vector-valued Maass forms of Bringmann, Lovejoy and Rolen, the negative coefficients for k = 1 as q-hypergeometric double sums, and the negative coefficients of all components from the same series at 1/q, for every k. Proofs written by AI models, not yet verified by a mathematician.",
         "keywords": "q-hypergeometric series, Maass forms, mock theta functions, quantum modular forms, Bringmann, Lovejoy, Rolen, Bailey pairs, indefinite theta series, Hecke-type double sums, q-Hermite polynomials, Virasoro minimal models, finitized characters, negative coefficients",
         "author": "Mario Klingemann",

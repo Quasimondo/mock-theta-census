@@ -1,6 +1,6 @@
 # A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group
 
-**Research announcement. Draft v2, 6 December 2026.**
+**Research announcement. Draft v3, 6 December 2026.**
 
 Mario Klingemann (direction), with AI models: the proofs were written by Claude (Anthropic); the numerical statements were rechecked by a second model (Claude Opus) with separate code, in several adversarial rounds whose reports are in the repository.
 
@@ -148,4 +148,4 @@ The same kernel integrals continue to $|q|>1$. There the transformation law has 
 
 ## How to cite
 
-M. Klingemann, with Claude (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v2, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v2.html
+M. Klingemann, with Claude Fable 5.2 (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v3, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v3.html

@@ -1,6 +1,6 @@
 # A parity term in the number of odd-even partitions, governed by the volume of the ideal tetrahedron
 
-**Research announcement of three conjectures. Draft v1, 6 December 2026.** (The text follows the note `docs/odd-even-partitions-note-v4.md` of 30 November 2026 in the repository; the statements and numbers are unchanged.)
+**Research announcement of three conjectures. Draft v2, 6 December 2026.** (The text follows the note `docs/odd-even-partitions-note-v4.md` of 30 November 2026 in the repository; the statements and numbers are unchanged.)
 
 Mario Klingemann (direction), with AI models: the mathematics and the text were produced by Claude (Anthropic); a second AI instance (Claude Opus) recomputed part of the numbers with its own code and attacked the statements; its reports are in the repository.
 
@@ -254,4 +254,4 @@ The expansions themselves, truncated at $w^{12}$, agree with the directly summed
 
 ## How to cite
 
-M. Klingemann, with Claude (Anthropic), *A parity term in the number of odd-even partitions, governed by the volume of the ideal tetrahedron*, research announcement, draft v1, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-odd-even-partitions-v1.html
+M. Klingemann, with Claude Fable 5.2 (Anthropic), *A parity term in the number of odd-even partitions, governed by the volume of the ideal tetrahedron*, research announcement, draft v2, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-odd-even-partitions-v2.html
