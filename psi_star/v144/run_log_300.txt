@@ -1,0 +1,16 @@
+1. psi_1..psi_4 and phi_1..phi_9 in closed form (Lemma P104) = the list of v105 section 1 ok
+2. k = 2: collapsed rule(A_al) = +N^- - pol, rule(B_al) = -N^- + pol: 6 components, 12 identities, below Q^300 ok
+    time so far 0 s
+2. k = 3: collapsed rule(A_al) = +N^- - pol, rule(B_al) = -N^- + pol: 12 components, 24 identities, below Q^300 ok
+    time so far 1 s
+2. k = 4: collapsed rule(A_al) = +N^- - pol, rule(B_al) = -N^- + pol: 20 components, 40 identities, below Q^300 ok
+    time so far 4 s
+4. k = 2: sum_rho C_{l,rho} N_{r,rho} = -Q^((r-1)/2) N^-(alpha, beta), alpha = 2k+3-2r, beta = 2k+1-2l: 6 components, below Q^300 ok
+    time so far 4 s
+4. k = 3: sum_rho C_{l,rho} N_{r,rho} = -Q^((r-1)/2) N^-(alpha, beta), alpha = 2k+3-2r, beta = 2k+1-2l: 12 components, below Q^300 ok
+    time so far 5 s
+4. k = 4: sum_rho C_{l,rho} N_{r,rho} = -Q^((r-1)/2) N^-(alpha, beta), alpha = 2k+3-2r, beta = 2k+1-2l: 20 components, below Q^300 ok
+    time so far 7 s
+
+ALL CHECKS PASS
+time 6.7 s

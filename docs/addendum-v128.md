@@ -24,7 +24,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 A: 𝒯₁, 𝒯₂ are t
      B_{p−2m}(k, ℓ; q) = Σ_{n≥0} (−1)ⁿq^{n(n+1)/2}·H_n(k, ℓ; 0; q)·Σ_{r=0}^{m−1} q^{−r(m−1−r)−rn}·[m + r; 2r + 1]·(q)_{n+r}.
 
    So every component is a finite combination, with q-binomial coefficients, of series of the type of F₁ and F₃ in which (q)ₙ is replaced by (q)_{n+r} and a power q^{−rn} is inserted.
-4. **Still open.** Whether the series A_α, B_α occur in the literature (the search recorded in the README found nothing); the same weights at q = 1/Q in the rule, which might give the single sums for the middle components of k = 2, 3 directly.
+4. **Still open.** Whether the series A_α, B_α occur in the literature (the search recorded in the README found nothing); the same weights at q = 1/Q in the rule, which might give the single sums for the middle components of k = 2, 3 directly (the single sums for the middle components of every k ≤ 8 are found in v144, Observation M30, by another route: rows of finitized characters; no proof).
 
 ---
 

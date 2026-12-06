@@ -34,7 +34,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v101, v140 to v142
 2. **Theorem 140 (part (a) proved; part (b) proved, given Theorem 131 of v137, Theorem 132 of v138, Theorem 136 of v141 and Theorem 137 of v142; §3).** (a) For k = 2 both formulas of M29 hold. (b) For k = 4 formula (a) of M29 holds; in particular the weights of v141 are finitized characters at 1/Q: K(i, 0) = X̃_{2i}(1, 1), J(i, 0) = −X̃_{2i}(1, 3), U_i = X̃_{2i+1}(1, 2), V_i − (1 + Q)U_i = X̃_{2i+1}(1, 4).
 3. **Lemma P116 (proved; §1)** and **Lemma P117 (proved, given the Durfee rectangle identity, classical; §1).** For every k: X_L(r, s) = X_{L−1}(k − r, k + 1 − s) + Q^{(L−r+s)/2}·X_{L−1}(r − 1, s), X_L(0, s) = 0, X₀(r, s) = δ_{rs}; and Σ_L Q^{L²/4}·X_L(r, s)/(Q)_L = Q^{(r−s)²/4}·N^{(k)}(s, 2r)/(Q)∞. The proofs are those of Lemmas P114, P115 of v142 with 4, 5 replaced by k, k + 1.
 4. **Corollary 20 (a derivation, given Observation M29 for the k in question and the summability of the terms; §4).** R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}·𝔐_ρ and R^{(3)}_{k,ℓ} = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ with one matrix C_{ℓ,ρ} = (−1)^{ℓ−ρ}Q^{((ℓ−ρ)²+ℓ−1)/2}·N^{(k)}(ρ, 2ℓ)/(Q)∞ (1 ≤ ℓ, ρ ≤ k) and 2k single sums 𝔐_ρ, 𝔐³_ρ over the lattice values. det C = Q^{k(k−1)/4} (given the Macdonald identity of type C_k; verified for k ≤ 5). So the rank of the collapse is k, split as ⌈k/2⌉ and ⌊k/2⌋ over the two parities of κ; for k = 5 it is 3 + 2.
-5. **Not done.** A proof of M29 for k other than 2 and 4, and of (b) for k = 4; the summability for general k; the middle components; the comparison with the matrix 𝐙 of k = 3. The sums 𝔐_ρ, that is the remainder, are untouched.
+5. **Not done.** A proof of M29 for k other than 2 and 4, and of (b) for k = 4; the summability for general k; the comparison with the matrix 𝐙 of k = 3. (The middle components are in v144.) The sums 𝔐_ρ, that is the remainder, are untouched.
 
 ---
 
@@ -170,7 +170,7 @@ How it was found. First the column κ = 0: for k = 2, …, 6 it is a monomial ti
 
 1. A proof of Observation M29 (a) for k = 3 and k ≥ 5, and of (b) for k ≥ 3.
 2. The summability of the terms and the convergence of 𝔐_ρ, 𝔐³_ρ for general k (for k = 4, F₁: Theorem 136, Lemma P113).
-3. The middle components (the series A_α, B_α of v105 for the other α): the same test.
+3. The middle components (the series A_α, B_α of v105 for the other α): done in v144. Given M29 they collapse with the same matrix C (Corollary 21 there), and one formula without correction polynomials gives the negative coefficients of all components for k ≤ 8 (Observation M30 there, verified).
 4. k = 3: the matrix 𝐙 of v125 and its theta formulas against C; k = 2: the theta quotients of v104 to v108 against C.
 5. The homogeneous parts: 𝔐_ρ with a_κ, b_κ in place of u_{−κ}, for every k.
 

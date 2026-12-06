@@ -35,7 +35,7 @@ the series of positive and of negative coefficients of the Maass form u_{α,β} 
 
      rule(A_α) = +𝒩⁻ − Σ_{i=1}^{d−1} Q^{i(d−i)},   rule(B_α) = −𝒩⁻ + Σ_{i=0}^{e} Q^{i(e−i)}
 
-   for all components: 12 + 24 + 40 = 76 identities. Observation M11 is the cases B_{2k+1}, A₁. So the negative halves of all components are the same multiple sums as the positive halves, read at 1/q with the lattice values of k = 1; the Laurent polynomials go over by q ↦ 1/Q.
+   for all components: 12 + 24 + 40 = 76 identities. Observation M11 is the cases B_{2k+1}, A₁. So the negative halves of all components are the same multiple sums as the positive halves, read at 1/q with the lattice values of k = 1; the Laurent polynomials go over by q ↦ 1/Q. (In v144 the collapsed form of the rule, which rests on Observation M29 of v143, gives these right sides for all components with k ≤ 8 below Q¹⁵⁰, and a formula for 𝒩⁻ without the Laurent polynomials: Observation M30 there.)
 5. **Theorem 114 (proved, given Theorem 111 of v104; the collapse for k = 2, α = 3).** With
 
      𝔴₊ = Σ_{i≥0} Q^{i²−2i}·u_{−2i}/(Q)_{2i},  𝔴₋ = Σ_{i≥0} Q^{i²−i}·u_{−2i−1}/(Q)_{2i+1}:

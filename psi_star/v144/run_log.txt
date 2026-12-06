@@ -1,0 +1,38 @@
+1. psi_1..psi_4 and phi_1..phi_9 in closed form (Lemma P104) = the list of v105 section 1 ok
+2. k = 2: collapsed rule(A_al) = +N^- - pol, rule(B_al) = -N^- + pol: 6 components, 12 identities, below Q^150 ok
+    time so far 0 s
+2. k = 3: collapsed rule(A_al) = +N^- - pol, rule(B_al) = -N^- + pol: 12 components, 24 identities, below Q^150 ok
+    time so far 1 s
+2. k = 4: collapsed rule(A_al) = +N^- - pol, rule(B_al) = -N^- + pol: 20 components, 40 identities, below Q^150 ok
+    time so far 2 s
+2. k = 5: collapsed rule(A_al) = +N^- - pol, rule(B_al) = -N^- + pol: 30 components, 60 identities, below Q^150 ok
+    time so far 5 s
+2. k = 6: collapsed rule(A_al) = +N^- - pol, rule(B_al) = -N^- + pol: 42 components, 84 identities, below Q^150 ok
+    time so far 11 s
+2. k = 7: collapsed rule(A_al) = +N^- - pol, rule(B_al) = -N^- + pol: 56 components, 112 identities, below Q^150 ok
+    time so far 23 s
+2. k = 8: collapsed rule(A_al) = +N^- - pol, rule(B_al) = -N^- + pol: 72 components, 144 identities, below Q^150 ok
+    time so far 43 s
+4. k = 2: sum_rho C_{l,rho} N_{r,rho} = -Q^((r-1)/2) N^-(alpha, beta), alpha = 2k+3-2r, beta = 2k+1-2l: 6 components, below Q^150 ok
+    time so far 43 s
+4. k = 3: sum_rho C_{l,rho} N_{r,rho} = -Q^((r-1)/2) N^-(alpha, beta), alpha = 2k+3-2r, beta = 2k+1-2l: 12 components, below Q^150 ok
+    time so far 43 s
+4. k = 4: sum_rho C_{l,rho} N_{r,rho} = -Q^((r-1)/2) N^-(alpha, beta), alpha = 2k+3-2r, beta = 2k+1-2l: 20 components, below Q^150 ok
+    time so far 44 s
+4. k = 5: sum_rho C_{l,rho} N_{r,rho} = -Q^((r-1)/2) N^-(alpha, beta), alpha = 2k+3-2r, beta = 2k+1-2l: 30 components, below Q^150 ok
+    time so far 45 s
+4. k = 6: sum_rho C_{l,rho} N_{r,rho} = -Q^((r-1)/2) N^-(alpha, beta), alpha = 2k+3-2r, beta = 2k+1-2l: 42 components, below Q^150 ok
+    time so far 48 s
+4. k = 7: sum_rho C_{l,rho} N_{r,rho} = -Q^((r-1)/2) N^-(alpha, beta), alpha = 2k+3-2r, beta = 2k+1-2l: 56 components, below Q^150 ok
+    time so far 53 s
+4. k = 8: sum_rho C_{l,rho} N_{r,rho} = -Q^((r-1)/2) N^-(alpha, beta), alpha = 2k+3-2r, beta = 2k+1-2l: 72 components, below Q^150 ok
+    time so far 61 s
+    k = 5, l = 1: the terms with s <= 26, kappa <= 30 summed from the tuples: F_1 agrees with -N^- below Q^76, F_3 with +N^- below Q^56
+    k = 5, l = 2: the terms with s <= 26, kappa <= 30 summed from the tuples: F_1 agrees with -N^- below Q^76, F_3 with +N^- below Q^56
+    k = 5, l = 3: the terms with s <= 26, kappa <= 30 summed from the tuples: F_1 agrees with -N^- below Q^77, F_3 with +N^- below Q^56
+    k = 5, l = 4: the terms with s <= 26, kappa <= 30 summed from the tuples: F_1 agrees with -N^- below Q^77, F_3 with +N^- below Q^57
+    k = 5, l = 5: the terms with s <= 26, kappa <= 30 summed from the tuples: F_1 agrees with -N^- below Q^78, F_3 with +N^- below Q^57
+3. k = 5, the rule itself (cut at s <= 26, kappa <= 30): F_1 below Q^76, F_3 below Q^56 ok
+
+ALL CHECKS PASS
+time 81.8 s
