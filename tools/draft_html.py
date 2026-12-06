@@ -1,16 +1,45 @@
 #!/usr/bin/env python3
 """Build the HTML page of a draft announcement from its markdown source.
 
-Usage: python3 tools/draft_html.py docs/draft-blr-negative-coefficients-v1.md
-Writes the .html next to the .md. Needs the package `markdown`.
-The formulas are Unicode text (no script), so the page can be indexed as it is.
+Usage: python3 tools/draft_html.py docs/draft-blr-negative-coefficients-v2.md
+Writes the .html next to the .md.
+
+The source has LaTeX formulas: $...$ in the text and fenced blocks ```math for
+displays (both are also rendered by GitHub). They are typeset here, at build
+time, with KaTeX, so the page is static: no script runs in the browser, and
+each formula carries MathML with its TeX source for search engines.
+
+Needs the Python package `markdown`, and node with the package `katex`
+(`npm install katex` in some folder, then NODE_PATH=<folder>/node_modules).
 """
-import sys, re, json, html, pathlib
+import sys, re, json, html, pathlib, subprocess, os
 import markdown
+
+NODE = r"""
+const katex = require('katex');
+const items = JSON.parse(require('fs').readFileSync(0, 'utf8'));
+const out = items.map(([tex, display]) => katex.renderToString(tex,
+  {displayMode: display, output: 'htmlAndMathml', throwOnError: true, strict: 'error'}));
+console.log(JSON.stringify({version: katex.version, html: out}));
+"""
+
+def typeset(text):
+    """Replace the formulas by placeholders; return the text and the list of formulas."""
+    items = []
+    def block(m):
+        items.append((m.group(1).strip(), True)); return f"\n\nMATHBLOCK{len(items)-1}X\n\n"
+    def inline(m):
+        items.append((m.group(1).strip(), False)); return f"MATHINLINE{len(items)-1}X"
+    text = re.sub(r"```math\n(.*?)\n```", block, text, flags=re.S)
+    text = re.sub(r"\$([^$\n]+?)\$", inline, text)
+    r = subprocess.run(["node", "-e", NODE], input=json.dumps(items), capture_output=True, text=True, env=os.environ)
+    if r.returncode: sys.exit(r.stderr[-1500:])
+    res = json.loads(r.stdout)
+    return text, res["html"], res["version"]
 
 SITE = "https://quasimondo.github.io/mock-theta-census/"
 META = {
-    "draft-blr-negative-coefficients-v1": {
+    "draft-blr-negative-coefficients-v2": {
         "description": "Research announcement (draft): two q-hypergeometric series for every component of the vector-valued Maass forms of Bringmann, Lovejoy and Rolen, and the negative coefficients of all of them from the same series at 1/q, for every k. Proofs written by AI models, not yet verified by a mathematician.",
         "keywords": "q-hypergeometric series, Maass forms, mock theta functions, quantum modular forms, Bringmann, Lovejoy, Rolen, Bailey pairs, indefinite theta series, Hecke-type double sums, q-Hermite polynomials, Virasoro minimal models, finitized characters, negative coefficients",
         "author": "Mario Klingemann",
@@ -26,8 +55,11 @@ body{font:17px/1.6 "IBM Plex Sans",system-ui,"Noto Sans Math","Cambria Math","ST
 h1{font:600 clamp(28px,4.6vw,44px)/1.1 Newsreader,Georgia,serif;letter-spacing:-.015em;margin:0 0 18px}
 h2{font:600 26px/1.2 Newsreader,Georgia,serif;margin:38px 0 10px}
 p,li{max-width:74ch}
-pre{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;overflow-x:auto}
-pre code{font:15px/1.7 "DejaVu Sans Mono","Noto Sans Mono","Cambria Math","Noto Sans Math","STIX Two Math",monospace;color:var(--chalk)}
+.math{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 16px;margin:16px 0;overflow-x:auto;overflow-y:hidden;color:var(--chalk)}
+.math .katex-display{margin:.7em 0;text-align:left}
+.math .katex-display>.katex{text-align:left}
+.katex{font-size:1.08em}
+@media print{:root{color-scheme:light;--bg:#fff;--panel:#fff;--ink:#000;--muted:#444;--line:#bbb;--teal:#064;--chalk:#000}body{font-size:11.5pt;padding:0}.nav{display:none}.math{border:0;padding:0;overflow:visible}h2{break-after:avoid}.math,li{break-inside:avoid}}
 code{font-size:.92em}
 hr{border:0;border-top:1px solid var(--line);margin:28px 0}
 a{color:var(--teal)}
@@ -40,7 +72,11 @@ def main(path):
     meta = META[stem]
     text = src.read_text(encoding="utf-8")
     title = re.match(r"# (.+)", text).group(1).strip()
+    text, maths, kver = typeset(text)
     body = markdown.markdown(text, extensions=["extra"])
+    body = re.sub(r"<p>MATHBLOCK(\d+)X</p>", lambda m: '<div class="math">' + maths[int(m.group(1))] + "</div>", body)
+    body = re.sub(r"MATHINLINE(\d+)X", lambda m: maths[int(m.group(1))], body)
+    assert "MATHBLOCK" not in body and "MATHINLINE" not in body
     url = SITE + stem + ".html"
     ld = {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": title,
           "author": {"@type": "Person", "name": meta["author"]}, "datePublished": meta["date"],
@@ -60,6 +96,7 @@ def main(path):
 <meta name="citation_title" content="{e(title)}">
 <meta name="citation_author" content="{e(meta['author'])}">
 <meta name="citation_publication_date" content="{meta['date'].replace('-', '/')}">
+<meta name="citation_pdf_url" content="{SITE}{stem}.pdf">
 <meta name="citation_technical_report_institution" content="mock-theta-census (research announcement, draft)">
 <meta name="DC.title" content="{e(title)}">
 <meta name="DC.creator" content="{e(meta['author'])}">
@@ -69,6 +106,7 @@ def main(path):
 <meta property="og:description" content="{e(meta['description'])}">
 <meta property="og:url" content="{url}">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@{kver}/dist/katex.min.css">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style>
 </head>
