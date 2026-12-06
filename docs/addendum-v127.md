@@ -2,7 +2,7 @@
 
 Session of 4 Dec 2026, evening (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a further note by another model (ChatGPT), which had checked `docs/addendum-v126.md` against the corrected v121 and against v122 to v124. It confirms the repaired Step 3 and the tail argument of Step 5, and reports two points in how Step 5 is applied. I checked both; both are right. They are corrected in the text of v121, v122 and v126.
 
-Not yet checked by the second instance. No new statements.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v121/check_v121_127.py`, one script for v121 to v127, own code from the texts; nothing from the scripts of v121–v127 or of ChatGPT; 70 seconds). Recomputed: Li₂(e^{−6s}) = 0.0695430 ≤ T\* = 0.0733512 ≤ T = 0.1640184; the exponents −7.7218081, −6.6183527 (with T) and −7.9031422, −6.7996869 (with T\*), each below the bound stated; the factor ρ^{−C} is now in the text of v121 Step 5. No new statements.
 
 Labels: **proved** (the corrected lines are written out below), **verified** (numerics).
 

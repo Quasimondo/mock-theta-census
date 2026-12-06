@@ -2,7 +2,7 @@
 
 Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a second note by another model (ChatGPT), which went further down the chain than the audit of v123: Lemma P90 and Theorem 120 of v110, Lemmas Φ, S, F, D of v16, Lemmas B, L and Theorems 6, 7 of v19, and the descent estimates of v12, v14, v15. It reports four points. I checked all four; all four are right. They are corrected in the text of the four addenda.
 
-Not yet checked by the second instance. No new statements.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v121/check_v121_127.py`, one script for v121 to v127, own code from the texts; nothing from the scripts of v121–v127 or of ChatGPT; 70 seconds). The four corrections were read and recomputed: A_β(t) ≥ ½·min(tan β, sin 2β) on a grid of 89 × 41 points, and the old bound ½ tan β fails for β > π/4, as the note says; −λ_{70°} = 0.8313795 < 0.832; (π/2)cos 50° − 0.832·sin 50° = 0.372339 > 0.372; (π/2)cos 60° − ln 2·sin 60° = 0.185115 ≥ 0.185; the four brackets of Cl₂(π/3) as the exact fraction stated, > 1.1702. Lemma Φ (i) of v16 (the half residue) was read, not recomputed. No new statements.
 
 Labels: **verified** (numerics); the corrections are elementary and written out below.
 

@@ -2,7 +2,7 @@
 
 Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a script by another model (ChatGPT), `prove_v121_inequalities.py`, with the claim that it certifies the inequalities (I) and (I′) of v121 §4. I read the script against the mathematics, ran it, and checked it with code of my own. The certificate is sound. Three comments in the script are imprecise; none of them affects it (§2).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v121/check_v121_127.py`, one script for v121 to v127, own code from the texts; nothing from the scripts of v121–v127 or of ChatGPT; 70 seconds). The certificate was not rerun (it was re-certified independently in ball arithmetic in stress round 13b). Checked here: the grid maxima of Λ, J₁, J₂ (0.8114, 0.2585, 1.4953) against the certified bounds 0.8168, 0.2650, 1.5116, which lie above them; the closed forms of g₁, g₂ with the dilogarithm against quadrature; the constants of (d) and (e) (0.683697, T = 0.16402, the exponents −7.7218 and −6.6183 as corrected in v127). The analytic parts (a)–(e) were read: the series for the nodes, the derivative bounds D ≤ D̄, the cell bounds, the tail.
 
 Labels: **proved, given …** (complete once the named software is trusted; nobody else has checked it), **verified** (numerics).
 

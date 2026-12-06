@@ -2,7 +2,7 @@
 
 Session of 4 Dec 2026, evening (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a third note by another model (ChatGPT), which had read v121 to v124 from the repository, with attention to Theorem 124 and Corollary 14. It reports one gap, in Step 3 of the proof of Theorem 124, with a repair, and finds the certificate of v122 and the corrections of v123, v124 in order. I checked the gap: the note is right in both of its parts, and its repair is the right one. Step 3 is corrected in the text of v121. I also wrote out the tail in Step 5, which had the same kind of omission, and added a remark on the scope of Corollary 14, which the note raises.
 
-Not yet checked by the second instance. No new statements.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v121/check_v121_127.py`, one script for v121 to v127, own code from the texts; nothing from the scripts of v121–v127 or of ChatGPT; 70 seconds). The corrected Step 3 and Step 5 were read. Recomputed: λ₀ = (3 − √5)/4 is a root of x² − (3/2)x + ¼; E = π²/(3s) − γ·12.5² = 0.6836972 < 0.684; T\* = 0.0733512 and the tail exponents −7.9031 < −7.90 and −6.7997 < −6.79. Corollary 14's scope remark (depth one) is right: the Lemma of v28 gives modular growth for depth one only. No new statements.
 
 Labels: **proved** (the corrected step is written out below), **verified** (numerics).
 

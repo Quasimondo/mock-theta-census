@@ -2,7 +2,7 @@
 
 Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann passed on a note by another model (ChatGPT), which had read the proofs of Theorem 122 (v118) and Theorem 123 (v120) against v16, v19 and v110 and followed them into Lemma P102 (v121). It reports no gap, two constants rounded upwards where a lower bound is needed, one bound in Theorem 123 without its reason, and a remark on the contour in Theorem 122. I checked the four points. Three are right and are corrected in the text of the three addenda. The fourth rests on a misreading; the sentence it concerns is now more explicit.
 
-Not yet checked by the second instance. No new statements.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v121/check_v121_127.py`, one script for v121 to v127, own code from the texts; nothing from the scripts of v121–v127 or of ChatGPT; 70 seconds). The four points were read against v118, v120, v121. Recomputed: g(1) = arctan(√3·tanh ½) = 0.6749911 > 0.6749; 0.2237²/(4·0.3374) = 0.0370789 ≤ 0.0371; 3 ln 2/(16π) = 0.0413692 ≥ 0.0413; (1 − e^{−π})⁻¹ = 1.045166. No new statements.
 
 Labels: **verified** (numerics); the corrections themselves are elementary and written out below.
 
