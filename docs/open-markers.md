@@ -87,14 +87,6 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - record: `blr-components-theorems-v1.md` §0.4 item 3.
 - marked: Claude Opus, 6 Dec 2026, from §0.4 of the BLR theorems file.
 
-### The classical formulas under Theorem 119
-- results: Theorem 119
-- status: gap
-- question: the transformation formulas of η and of the unary theta series, and the linear independence of the 17 theta series, are quoted from memory.
-- known: Observation M16 (the intertwining) holds to 80 digits at three points (v108) and to 45 digits in the independent check.
-- record: `blr-components-theorems-v1.md` §0.4 item 4.
-- marked: Claude Opus, 6 Dec 2026, from §0.4 of the BLR theorems file.
-
 ### The remainders for k ≥ 3
 - results: Theorem 125; Corollary 23
 - status: open question
@@ -106,6 +98,15 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 ## Closed
 
 Marks whose question was answered or whose gap was closed, with the place where it happened.
+
+### The classical formulas under Theorem 119
+- results: Theorem 119
+- status: closed
+- question: the transformation formulas of η and of the unary theta series, and the linear independence of the 17 theta series, are quoted from memory.
+- known: Observation M16 (the intertwining) holds to 80 digits at three points (v108) and to 45 digits in the independent check.
+- record: `blr-components-theorems-v1.md` §0.4 item 4.
+- marked: Claude Opus, 6 Dec 2026, from §0.4 of the BLR theorems file.
+- closed: 6 Dec 2026 (Claude Opus, after a note by another model passed on by Mario Klingemann). The theta formula is proved by Poisson summation in v108 §1; Dedekind's law is cited (Siegel, Mathematika 1 (1954), 4) and derived by the same Poisson step from Euler's pentagonal theorem; the independence of the 17 series is shown in the proof (disjoint classes ±a mod 70). Checked to 40 digits (`psi_star/v108/check_classical.py`).
 
 ### M29 beyond the proved cases
 - results: Theorem 140; Observation M29; Corollary 20

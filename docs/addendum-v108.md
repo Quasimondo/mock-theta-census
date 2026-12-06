@@ -17,7 +17,7 @@ Notation. z in the upper half plane, Q = e(z) = e^{2πiz}. Components a = (α, �
      m(z)_{a,(3,1)} = −ε_a·e((Q₁(3,1) − Q₂(a))z)·𝒜\*_a(Q),   m(z)_{a,(1,1)} = −ε_a·e((Q₁(1,1) + 1 − Q₂(a))z)·ℬ\*_a(Q),
 
    and ĉ(z)_a = ε_a·e(−Q₂(a)z)·𝒞\*_a(Q). The fractional powers cancel: every entry of m is a combination of the series Σ_s (−1)ˢe(z(70s + a)²/280) divided by η(z) (for instance m_{(5,3),(3,1)} = (ϑ₁ + ϑ₂₉)/η).
-2. **Observation M16 (proved, given Theorem 119 below; verified to 80 digits at three points).** m(z)·W₁ = W₂·m(−1/z), and m(z + 1) = D₂·m(z)·D₁⁻¹. **Theorem 119 (proved, given the classical transformation formulas of η and of the theta series ϑ_a, and an exact computation):** Observation M16 holds.
+2. **Observation M16 (proved, given Theorem 119 below; verified to 80 digits at three points).** m(z)·W₁ = W₂·m(−1/z), and m(z + 1) = D₂·m(z)·D₁⁻¹. **Theorem 119 (proved; computer-assisted: the exact computation of `exact.py`, with the transformation formulas of η and of the theta series ϑ_a, proved or cited in §1):** Observation M16 holds.
 3. **What remains (derivation, §2).** Given M16, Observation M15 for k = 2 (all six components, in particular M11) is equivalent, up to the uniqueness argument of v96 (checked for k = 2 in v112, Corollary 10), to
 
      (†)  ĉ(z) + z⁻¹W₂·ĉ(−1/z) = m(z)·Ψ₁(−z) − Ψ₂(−z)   for Im z > 0,
@@ -32,11 +32,11 @@ Notation. z in the upper half plane, Q = e(z) = e^{2πiz}. Components a = (α, �
 
 The points lie on the unit circle, so that Im z = Im(−1/z) is small on both sides: |Q| = 0.15, 0.08, 0.02, and at 80 digits the terms up to Q⁹⁷, Q⁷³, Q⁴⁹ of the theta series are tested. (A first test with Im z about 1 was nearly blind to the theta characteristics: only the first terms matter there.) Controls: with the sign of the two rows α = 3 changed the difference is 2.2; with f(9) replaced by f(11) in one entry it is 7·10⁻¹¹, the size of the first term that changes.
 
-**Theorem 119 (proved, given the two classical formulas below and the exact computation of `exact.py`).** m(z)·W₁ = W₂·m(−1/z) for all z in the upper half plane.
+**Theorem 119 (proved; computer-assisted: the exact computation of `exact.py`, with the two transformation formulas below).** m(z)·W₁ = W₂·m(−1/z) for all z in the upper half plane.
 
 *Proof.* Let ϑ_a(z) = Σ_s (−1)ˢe(z(70s + a)²/280) for odd a, so that f(a) = Q^{−a²/280}ϑ_a and (Q)∞ = Q^{−1/24}η. Then ϑ_{−a} = ϑ_a, ϑ_{a+70} = −ϑ_a, hence ϑ_{70−a} = −ϑ_a and ϑ₃₅ = 0: the 17 series with a = 1, 3, …, 33 span all of them, and they are linearly independent, because the exponents M²/280 with M ≡ ±a modulo 70 are pairwise different for different a. In every term of m the powers of Q cancel (exact fractions, part 1 of the script), so m = C·ϑ/η with a 6 × 2 × 17 array C with entries 0, ±1 (18 nonzero).
 
-**Classical (from memory; both checked numerically to 30 digits in part 3 of the script):** η(−1/z) = √(z/i)·η(z); and for the series θ_c(z) = Σ_{M≡c (140)} e(zM²/280): θ_c(−1/z) = √(z/i)·140^{−1/2}·Σ_{k mod 140} e(−ck/140)θ_k(z) (Poisson summation). Since ϑ_a = θ_a − θ_{a+70}, only odd k contribute, the classes k and k + 70 combine to e(−ak/140)ϑ_k, and k and 70 − k combine to 2cos(πak/70)ϑ_k:
+**The two transformation formulas** (both checked numerically to 30 digits in part 3 of the script; first quoted here from memory, the proof and the references were added on 6 Dec 2026 by the second instance, Claude Opus, after a note by another model passed on by Mario Klingemann, and checked again to 40 digits in `psi_star/v108/check_classical.py`): η(−1/z) = √(z/i)·η(z), with √(z/i) = 1 at z = i; and for the series θ_c(z) = Σ_{M≡c (140)} e(zM²/280): θ_c(−1/z) = √(z/i)·140^{−1/2}·Σ_{k mod 140} e(−ck/140)θ_k(z). *Proof of the second.* Poisson summation for the Gaussian, Σ_n e^{πiτ(n+α)²} = (−iτ)^{−1/2}·Σ_m e^{−πim²/τ}e^{2πimα} (principal branch; Im τ > 0), with τ = −140/z and α = c/140, gives θ_c(−1/z) = Σ_n e^{πiτ(n+α)²} = √(z/(140i))·Σ_m e(zm²/280)e(cm/140); grouping m by its class k modulo 140 and using θ_{−k} = θ_k gives the formula. *The first* is Dedekind's transformation law; a one-page proof is C. L. Siegel, "A simple proof of η(−1/τ) = η(τ)√(τ/i)", Mathematika 1 (1954), 4 (also T. M. Apostol, *Modular Functions and Dirichlet Series in Number Theory*, Ch. 3). It also follows from the same Poisson step: by Euler's pentagonal number theorem η(z) = ½·Σ_{n∈ℤ} χ₁₂(n)e(n²z/24), with χ₁₂(n) = 1 for n ≡ ±1, −1 for n ≡ ±5 mod 12 and 0 otherwise, and the Gauss sum Σ_{c mod 12} χ₁₂(c)e(−ck/12) = √12·χ₁₂(k) turns the formula for modulus 12 into η(−1/z) = √(z/i)·η(z). The linear independence of the 17 series ϑ_k used below is shown in the proof above (the classes ±a modulo 70 are disjoint for different odd a ≤ 33, and M² = M′² only for M′ = ±M). Since ϑ_a = θ_a − θ_{a+70}, only odd k contribute, the classes k and k + 70 combine to e(−ak/140)ϑ_k, and k and 70 − k combine to 2cos(πak/70)ϑ_k:
 
   ϑ_a(−1/z) = √(z/i)·Σ_{k odd, 1≤k≤33} S_{ak}ϑ_k(z),   S_{ak} = (2/√35)·cos(πak/70).
 
@@ -90,7 +90,7 @@ So the relation for k = 2 holds if and only if (†) holds. Conversely, if (†)
 ## 4. Open
 
 1. (†). No idea yet that I would rely on. Tried in v109 and v110 without success, through state integrals: the kernel function of k = 2 is a block of a Faddeev integral (Theorem 120 of v110), and with the off-lattice solutions of k = 1 inserted that integral is the rule term plus an explicit correction (Theorem 121 of v110; on the dual side its series are tenth order mock theta functions and false theta functions at the special points, v111). (†) is not proved, and the route would now need the transformation of that correction as well.
-2. The two classical transformation formulas used in Theorem 119 are quoted from memory (and checked numerically).
+2. The two classical transformation formulas used in Theorem 119. Done on 6 Dec 2026: proved by Poisson summation, and Dedekind's law cited (Siegel 1954) and derived the same way (§1, proof of Theorem 119).
 3. The positive counterparts of 𝒜\*, ℬ\* (Remark 3 of §1).
 4. The hypotheses of Lemma P70 for the vector of k = 2. Done in v112 (Corollary 10): (†) is equivalent to Observation M15 for the six series of k = 2, with no further hypothesis.
 

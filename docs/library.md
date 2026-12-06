@@ -91,6 +91,7 @@ Status: **have** = Mario has the PDF; **read** = which session read it and for w
 | B19 | Kronecker's identity for the theta quotient (any standard reference on Appell–Lerch sums, e.g. Hickerson–Mortenson, have) | Lemma P81 of v102 (quoted from memory; checked to 10⁻²⁵ at two Q) | the form used (asked in round 15d) |
 | B20 | the arrangement of the tenth order functions as one vector (Gordon–McIntosh; R. Moore, arXiv:1207.0909, title only; arXiv:1912.08565 §3.7, seen in a search result) | v111, from memory: the vector mixes the pair at q^{1/2} with the pair at q | the transformation of that vector |
 | B21 | D. M. Bressoud, *Lattice paths and the Rogers–Ramanujan identities*, in Number Theory, Madras 1987, Lecture Notes in Math. 1395 (1989) 140–172 | v146 §6 item 2 (the volcanic uplift; known from arXiv:2311.12325, Def. 3.2, and from Agarwal–Bressoud, who use it) | the original; low priority now that Foda–Welsh (read) contain the finite version |
+| B24 | C. L. Siegel, *A simple proof of η(−1/τ) = η(τ)√(τ/i)*, Mathematika 1 (1954), 4 (doi:10.1112/S0025579300000462; also Apostol, *Modular Functions and Dirichlet Series*, Ch. 3) | Theorem 119 (v108): cited for Dedekind's law since 6 Dec 2026; the law is also derived there by Poisson summation from Euler's pentagonal theorem, so nothing rests on this citation alone | the normalisation √(τ/i) as printed (low priority) |
 
 ## 3. How to update
 

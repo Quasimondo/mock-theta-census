@@ -1,0 +1,8 @@
+ok   1. Poisson for theta_c mod 140, three points, 40 digits
+ok      control: the other branch of sqrt fails
+ok      the derived law vartheta_a(-1/z) = sqrt(z/i) sum_k S_ak vartheta_k(z), 17 x 3 cases
+ok      control: cos(pi a k/35) fails
+ok   2. Gauss sum of chi12: sum_c chi12(c) e(-ck/12) = sqrt(12) chi12(k)
+ok      eta = (1/2) sum_n chi12(n) e(n^2 z/24) and eta(-1/z) = sqrt(z/i) eta(z), three points
+ok   3. classes +-a mod 70 disjoint and nonempty for odd a <= 33 (squares M^2 = M'^2 only for M' = +-M)
+ALL OK
