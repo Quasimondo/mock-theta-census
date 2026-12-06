@@ -1,0 +1,23 @@
+1. M34 (a): u_{-kappa} = -(1/2) Q^(kappa/2) CT[Theta E H_kappa L(sz)], kappa <= 40, below Q^198                                ok
+   (12.0 s)
+   Lemma P123: CT[Theta E z^N] = tau(N) - tau(N-2), |N| <= 150, below s^400                                                    ok
+   P_1 = (1/2) sum_{a,b>=0} Q^(ab+n/2) theta_n and Q P_3 = (1/2) sum Q^(ab+(n+1)/2) (theta_{n+1} + theta_{n-1}), n = a+b+1, below Q^1000 ok
+   (13.4 s)
+2. M34 (b): S(z) - Pi(z)/E(z) = -(L(sz) + L(s/z)), powers z^r with |r| <= 12, below s^88                                       ok
+3. L(x) - L(Q/x) = x (Q)^2 (x^2)(Q/x^2)/((x)(Q/x))^2: Q = 0.3, 0.55, x = 0.61, 0.8, -0.7, 22 digits                            ok
+   1/((x)_inf (Q/x)_inf) = (Q)_inf^-2 sum_{j in Z} (-1)^j Q^(j(j+1)/2)/(1 - x Q^j): the same Q and x, 22 digits                ok
+   the coefficient of 1/(1 - x Q^i) in S (x = sz) = (-1)^i Q^((i+1)(i+2)/2)/(Q)_inf sum_k (-1)^k Q^(k(k+3)/2+ki) (Q)_{i+k}/((Q)_k (Q)_{2i+k+1}): i <= 4, 22 digits ok
+4. pi = -c + pi~;  pi~_k(1) = 2^k - F_{k+1};  pi~_k = k Q^k + higher terms: k <= 82                                            ok
+   h_{i+j} = sum_n (-1)^n Q^(n(n+1)/2) (Q)_n [i;n][j;n] h_{i-n} h_{j-n} (Mehler for the Rogers-Szego polynomials at x = Q): i, j <= 12, 169 cases ok
+5. M35 (a): the dual sequence of pi~ = the model with the pentagonal sums cut at |n| <= j, below the term j = J+1, 12 <= r <= 82: 582 cases ok
+6. k = 2: (number of nonzero coefficients, largest |coefficient|) below Q^120 of the sum and of (Q)_inf times the sum
+     c    u_+: (118, 354797115)   (84, 6)
+     c    u_-: (116, 345967464)   (81, 6)
+     pi   u_+: (118, 4721926503)   (101, 11)
+     pi   u_-: (119, 4592655590)   (105, 11)
+     pi~  u_+: (118, 4367129388)   (93, 6)
+     pi~  u_-: (119, 4246688126)   (85, 7)
+   M35 (b): the sums grow; (Q)_inf times each has coefficients of absolute value <= 12 and is not sparse                       ok
+
+ALL CHECKS PASS
+time 30.3 s
