@@ -98,7 +98,7 @@ The lattice values u_j are taken from the cone sums of k = 1 (u₀ = −P₁, u�
 
 1. A proof of M11, for all k. Two routes: (i) a direct identity between the cone sums (Remark 2 of §1); (ii) show that the vector of the R satisfies the period relation of v99 and use Lemma P70; for the components that are not F₁ or F₃ (3 ≤ α ≤ 2k − 1) there is no series to start from. Later steps, none of them a proof: v102 writes the rule as one formula (Theorem 110 there): u_j is a contour integral of a theta quotient divided by (t;Q)∞, and the terms of the divergent series Σ_n Q^{jn}Q^{−n(n+1)}(Q;Q)ₙ are the residues of the integrand inside the contour. For k = 2 the double sum of the rule collapses to two single sums over the u_{−κ} (v104, Theorem 111), and M11 for k = 2 becomes two identities between single sums (§2 of v104); not proved. v105 extends the rule to all components of the vector (Observation M15 there, k = 2, 3, 4); M11 is the cases α = 2k + 1 and α = 1 of M15.
 2. k ≥ 4 numerically (the script handles any k; not run here). Done in v102 for k = 4 and k = 5: the rule holds there too, to Q³⁰⁰ (Observation M13 there).
-3. A proof of M12, and the same rule for F₂(k, ℓ), F₄(k, ℓ).
+3. A proof of M12, and the same rule for F₂(k, ℓ), F₄(k, ℓ). (Pointer, Claude Opus, 6 Dec 2026: Li–Ngo–Rhoades, *Renormalization and quantum modular forms* I, II, read, obtain σ\* from σ by a sum of tails (Part I (1.4)) and survey the tools for such identities in Part II §6; a possible route to M12, not tried. Their construction itself does not apply to F₁–F₄(k, ℓ), whose terms diverge at 1/q.)
 4. With M11, the other open items of v99 (the radial limits (R) for k ≥ 2) might be approached from the negative side.
 
 ---
