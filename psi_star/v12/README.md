@@ -9,3 +9,4 @@ Python 3 with mpmath. Run from inside this folder. `run_log.txt` is the complete
 - `t4_series.py [N]` — the three series identities of (B3), exact to p^N.
 - `t5_bounds.py [digits]` — the two bounds of the closing lemma (section 4.1).
 - `run_all.sh [digits]` — runs everything (about six minutes at 30 digits on two cores).
+- `check_jshift.py` — the b-shift equation for J (a note by another model, 6 Dec 2026, checked by Claude Opus) and the q-difference equation of Ψ that makes it a consequence of (A↑); `run_log_check_jshift.txt` (a few minutes, quadrature).

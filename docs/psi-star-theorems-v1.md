@@ -218,6 +218,8 @@ Remark. Subtracting the two routes shows that neither one-sided sum alone is the
 
 **(B1).** From Φ_b(y + i/b) = Φ_b(y)/(1 + p^{−1}w) one gets g_u(y + i/b) = p^{−1}·e^{2πiu/b}·w·(1 + p^{−1}w)·g_u(y). There is no pole between L and L + i/b and the decay is Gaussian in the strip, so ∫_L g_u(y + i/b) dy = I(u); and w·g_u = g_{u+1/b}. The second relation follows in the same way from Φ_b(y + ib) = Φ_b(y)/(1 + q^{1/2}v). ∎
 
+*The same shift for J (a note by another model, ChatGPT, passed on by Mario Klingemann, 6 Dec 2026; checked by Claude Opus, `psi_star/v12/check_jshift.py`).* w is unchanged by y ↦ y + ib, and between L and L + ib lies exactly one pole of 1/(1 + w), y = ib/2, with residue −b/(2π). So J(u) = q^{1/2}e^{2πiub}·J(u + b) + q·e^{2πiub}·J(u + 2b) − i·b·q^{1/8}·e^{πiub}·(p;p²)∞/(−q;q)∞ (**verified** by quadrature at two x and three u, including u = 1/b and b + 1/b, to 10⁻²⁹). It contains nothing beyond (A↑): the sum over m in (A↑) solves the homogeneous equation by (B1), and the term with Ψ solves the inhomogeneous one because Ψ(z) = 1 + qz·Ψ(qz) + q²z·Ψ(q²z) (termwise from (−q;q)ₙ; verified). It is the first step of the upper route; iterated, it gives the residues one by one. With J(u) + J(u + 1/b) = I(u) (the two kernels add to 1) it does not close a system for the values of J by itself; Theorem A is what closes it.
+
 **(B2).** Put aₘ = I(u − m/b). (B1) at u − m/b reads aₘ = t·p^{2m−2}·aₘ₋₁ + t·p^{2m−3}·aₘ₋₂ for all m ∈ ℤ. By Theorem A, Σ_{m≥1}|aₘ| < ∞, so Ã(z) = a₀ + Σ_{m≥1} aₘzᵐ is continuous on |z| ≤ 1, and the recursion gives
 
   Ã(z) = t·z·(1 + pz)·Ã(p²z) + a₀ + t·p^{−1}·z·a₋₁.

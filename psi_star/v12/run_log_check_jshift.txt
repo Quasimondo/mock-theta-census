@@ -1,0 +1,9 @@
+x = (0.3 + 0.2j), u = (0.3 - 0.2j): relative residual of the b-shift equation 2.65e-31
+x = (0.3 + 0.2j), u = (1.594 - 0.4826j): relative residual of the b-shift equation 1.66e-30
+x = (0.3 + 0.2j), u = (2.169 - 0.3086j): relative residual of the b-shift equation 1.38e-29
+x = (0.45 + 0.3j), u = (0.3 - 0.2j): relative residual of the b-shift equation 8.31e-31
+x = (0.45 + 0.3j), u = (1.301 - 0.394j): relative residual of the b-shift equation 7.23e-30
+x = (0.45 + 0.3j), u = (2.005 - 0.1809j): relative residual of the b-shift equation 6.62e-30
+Psi(z) - 1 - qz Psi(qz) - q^2 z Psi(q^2 z) at q = (0.2 + 0.3j), z = (0.7 - 0.4j): 8.14e-32
+Psi(z) - 1 - qz Psi(qz) - q^2 z Psi(q^2 z) at q = (0.2 + 0.3j), z = (-1.0 + 0.0j): 1.26e-31
+Psi(z) - 1 - qz Psi(qz) - q^2 z Psi(q^2 z) at q = (0.2 + 0.3j), z = (-2.0 + 0.5j): 2.47e-31
