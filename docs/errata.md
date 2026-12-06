@@ -55,8 +55,3 @@ With Cohen's σ, the printed right side misses σ(q⁻¹) at primitive 5th, 7th,
     a^e_od(n) ∼ (π/4)·n^{−3/2}·e^{π√(n/2)}.
 
 The exact counts approach this form only slowly: the ratio is 0.73 at n = 3000, and fits with corrections in n^{−1/2} extrapolate to about 0.95. The first formula of (1.6) is consistent with the counts, with a fitted limit of 0.993. (`docs/library.md`.)
-
-## Not errata
-
-- **Cui–Gu–Hou–Su (2022), Theorem 1.3.** We first read ⌊m/2⌋ in a sign. It is ⌈m/2⌉ in the paper; the ⌊ ⌋ came from text extraction. The theorem holds as printed (`psi_star/literature/check_cui_gu_hou_su2022.py`).
-- **A name clash, not an error.** Punia–Kumar call partitions with all odd parts below all even parts "OE(n)", the mirror of Andrews' EO(n). Our OE(n) (after Andrews 1984) counts odd-even partitions, that is partitions with alternating parity. The two are different objects.
