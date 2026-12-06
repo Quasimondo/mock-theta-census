@@ -1,0 +1,27 @@
+ok   b[M] = b_beta(M-1) has the closed form of v155 §0 and b[-M] = -b[M], k <= 5
+ok   coefficients of S: the simple fractions of v154 against the double sum of v155 §1, N <= 5, below Q^30
+ok   1. <L(sz)+L(s/z)>_r = 4 N^-_(2k+3-2r,beta) (Lemma P137/Theorem 146 in bracket form): 70 cases, k <= 5, below Q^120
+ok   2. k = 1: <F>_r are the polynomials of Observation M37 (a), r <= 7, below Q^120
+ok   3. M37 (a): k = 2..5, all l, r <= k+1 (68 cases): all coefficients from Q^60 to Q^119 positive
+ok      nonzero coefficients in the top 20 orders in every case (not a polynomial below Q^120)
+   nonzero coefficients of <F>_r (Q)inf and <F>_r (Q^2;Q^2)inf below Q^120: min 95, max 120 of 120
+ok      k = 2: the first terms in the table of Observation M37 (a)
+   k = 2, coefficient of Q^59: min 1640, max 8112; l = r = 1, Q^119: 182482
+ok      k = 2: between 1640 and 8112 at Q^59, 182482 at Q^119 for l = r = 1
+ok   4a. ord pi_kappa >= kappa (in Q), kappa < 70
+ok   4. Lemma P148 for f = F from the left side (C, Y, pi_kappa), k = 2, l = 1, 2, r = 1, 2, 3, below Q^36
+ok      control: against <S>_r instead of <F>_r it fails
+ok   5a. k = 1: -s Bhat(s)/2 = (Q)inf, and the partner weights -2Q^(-i(i+1)) T_i/Bhat are the weights of S
+ok   5b. -s Bhat(s)/2 has constant term 1 for k = 2..5, all l
+ok   5c. M37 (b): <F^(k)_beta>_r has coefficients of both signs in the top 30 orders, every case k = 2..5
+   nonzero coefficients of <F^(k)>_r * (-s Bhat/2) below Q^120: min 67, max 110 of 120
+   k = 2, l = r = 1: first terms [0, -2, 0, 4, 2, 0, -4, -2, 2], max |coefficient| below Q^60: 130, below Q^120: 2738
+ok      k = 2, l = r = 1: -2Q + 4Q^3 + 2Q^4 - 4Q^6 - 2Q^7 + 2Q^8, max 130 below Q^60, 2738 below Q^120
+ok   6a. k = 1: Theta E = (z - 1/z) z^-1 B_1(z) at a point
+ok   6b. E^(k)_beta(Qz) = -Q^(2-P/2) z^(4-P) E^(k)_beta(z), k <= 3, all l, at a point
+ok   6c. Remark 2: the partial theta function at c = sQ^i is (-1)^i Q^(-Pi(i+1)/2) T_i, k <= 3, i <= 3
+ALL OK
+
+real	0m5.487s
+user	0m5.383s
+sys	0m0.060s
