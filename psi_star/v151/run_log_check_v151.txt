@@ -1,0 +1,12 @@
+ok   0. Lemma P117 of v143 with my X_L and N^(k): k <= 4, all r, s, below s^80
+ok   1. Lemma P135 (i): X~ at 1/Q times Q^((kappa^2-(rho-r)^2)/4) = Y, k <= 5, -1 <= r <= k+2, kappa <= 30
+ok   1. Lemma P135 (iv): ord Y_kappa >= (kappa - |r| - 5k - 2)/2, kappa <= 60
+ok   2. Lemma P135 (ii): z^N + z^-N = sum mu_{N,kappa} H_kappa/(Q)_kappa, |N| <= 14, Theta from the product, below s^80
+ok   3. Lemma P135 (iii), k <= 5, -1 <= r <= k+2, |N| <= 14, below s^80
+ok   3 control: with theta_rho + theta_-rho it fails somewhere
+ok   4. Lemma P136 coefficient by coefficient, k <= 7, all l, |d| <= 30, below Q^40
+ok   4 control: without (-1)^(l-rho) it fails
+ok   5a. Lemma P119 (a) of v145 as used: ord u_{-kappa} >= kappa (in Q), kappa <= 83
+ok   5. Theorem 146: sum_rho C_{l,rho} N_{r,rho} = -Q^{(r-1)/2} N^-_{(2k+3-2r, 2k+1-2l)}, k <= 5, 70 identities, below s^80
+ok   5 control: with alpha of the mirrored row it fails
+ALL OK

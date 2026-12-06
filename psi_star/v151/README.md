@@ -26,3 +26,5 @@ Need python-flint. Exact arithmetic.
 | 2 | calX_{r,rho} = U_{r-1} calX_{1,rho}; Observation M36 (a), with the number of orders of Q compared |
 | 3 | Theta calX_{1,rho} = (1/z - z)(vartheta_rho - vartheta_-rho) |
 | 4 | Observation M36 (b): k = 3, the Ising characters |
+
+Independent check (Claude Opus, 6 Dec 2026): `check_v151.py` (own code, exact; `python3 check_v151.py 80 5`, 22 seconds, log `run_log_check_v151.txt`; `python3 check_v151.py 60 7`, 25 seconds, log `run_log_check_v151_k7.txt`): Lemmas P135 (i)–(iii), P136 and Theorem 146, with controls; see the note at the top of the addendum.
