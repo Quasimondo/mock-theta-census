@@ -16,3 +16,4 @@ Scripts of `docs/addendum-v105.md`.
 Needs python-flint and sympy.
 - `tried_bailey_a.py [n]` — the Bailey dual of Q^{−n}c_{2n}/(Q)_{2n} relative to a = Q^s, s = 0 … 3 (Claude Opus, 6 Dec 2026; a negative result: denser for s ≥ 1). `run_log_tried_bailey_a.txt` (about two minutes, sympy).
 - `check_bailey_lattice.py` — Lemmas 1.1, 1.2 of Agarwal–Andrews–Bressoud, *The Bailey lattice*, at random numerical parameters (Claude Opus, 6 Dec 2026): Lemma 1.2 holds as printed; (1.7) needs aq/σ for ab/σ; the variant in (6.2) of Ding–Sun fails. `run_log_check_bailey_lattice.txt`.
+- `check_hikami_lovejoy.py` — H_n(k, ℓ; 1; q) of Bringmann–Lovejoy–Rolen = q^{k−n}C^{(k,ℓ)}_{n−1}(q), the Habiro coefficients of Hikami–Lovejoy (5.10) (Claude Opus, 6 Dec 2026); `run_log_check_hikami_lovejoy.txt`.

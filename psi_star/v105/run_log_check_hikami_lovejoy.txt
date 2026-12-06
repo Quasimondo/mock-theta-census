@@ -1,0 +1,1 @@
+H_n(k, l; 1; q) = q^{k-n} C^{(k,l)}_{n-1}(q): True 42 cases
