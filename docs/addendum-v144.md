@@ -20,7 +20,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v105, v128, v143: 
 
 ## 0. Summary
 
-1. **Observation M30 (verified here for 2 ≤ k ≤ 8; proved in part: (a) for k = 2 and r ≤ 3 is Theorem 145 of v150; §1).** (a) For every component, with r and ℓ as above:
+1. **Observation M30 (verified here for 2 ≤ k ≤ 8; proved in part: (a) is Theorem 146 of v151, for every k and every row; §1).** (a) For every component, with r and ℓ as above:
 
        Σ_{ρ=1}^{k} C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(2k+3−2r, 2k+1−2ℓ)}.
 
@@ -28,13 +28,13 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v105, v128, v143: 
 2. **Corollary 21 (proved, given Theorem 143 of v146 and Theorem 141 of v145: the terms are the bilinear forms of M29 and are summable; §2).** For every component and both families the rule collapses with the same matrix: rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] and rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]. For three components the sums are rows: rule(B_{2k+1}) = Σ_ρ C_{ℓ,ρ}𝔑_{1,ρ}, rule(A₃) = −Q^{(1−k)/2}·Σ_ρ C_{ℓ,ρ}𝔑_{k,ρ}, rule(A₁) = −Q^{−k/2}·Σ_ρ C_{ℓ,ρ}𝔑_{k+1,ρ}. So for r = 1, k, k + 1 part (a) of M30 is Observation M15 for F₁, A₃ and F₃.
 3. **Lemma P118 (proved; §2).** X_L(k + 1, s) = −Q^{s−k−1}(1 − Q^L)·X_{L−1}(1, k + 1 − s) for L ≥ 1. Hence 𝔑_{k+1,ρ} = Q^{(k+1)/2}·𝔐³_ρ and 𝔑_{k,ρ} = Q^{k/2}·𝔐³_ρ[1]. For k = 1, M30 (a) holds: it is the definition of u₀ and u₋₁.
 4. **What it says.** Given M30 (a), the negative coefficients of all k(k+1) components are one bilinear expression: the characters of M(k+1, 2k+1) with second label 2ℓ, times single sums over the lattice values of k = 1 weighted by finitized characters of M(k, k+1) at 1/Q in the row r. Since det C ≠ 0, each sum 𝔑_{r,ρ} is then a combination of the 𝒩⁻ of the k components with the same α.
-5. **Not done.** A proof of any of this for k ≥ 2 beyond what v143 has. The passage from the tilted sums 𝔐_ρ[ψ_r] to the row sums 𝔑_{r,ρ} for 2 ≤ r ≤ k − 1, which should follow from the three-term relation of the u_j, was not derived.
+5. **Not done.** A proof of any of this for k ≥ 2 beyond what v143 has (part (a) is proved in v151, Theorem 146). The passage from the tilted sums 𝔐_ρ[ψ_r] to the row sums 𝔑_{r,ρ} for 2 ≤ r ≤ k − 1, which should follow from the three-term relation of the u_j, was not derived.
 
 ---
 
 ## 1. The observation
 
-**Observation M30 (verified here for 2 ≤ k ≤ 8; proved in part: (a) for k = 2 and r ≤ 3 is Theorem 145 of v150, and for every k the right side of (a) is a double sum over a, b ≥ 0 by Lemma P134 of v150).**
+**Observation M30 (verified here for 2 ≤ k ≤ 8; proved in part: (a) is Theorem 146 of v151, for every k and every row, and (b) for the series B_{2k+1}, A₃, A₁ is then Corollary 27 of v151; (b) for the other series: no proof).**
 
 - (a) *One formula.* For 1 ≤ ℓ ≤ k and 1 ≤ r ≤ k + 1:
 

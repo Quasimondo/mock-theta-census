@@ -17,7 +17,7 @@ Notation of v99, v100: p = 2k + 3, p′ = 2k + 1; N_a^−(Q) the series of negat
      Σ_{n≥0} Q^{jn}·Q^{−n(n+1)}·(Q;Q)ₙ := u_j.
 
    This is the termwise image of 𝒢(−q^{−j}; q) at q = 1/Q, and u_j is the value that v85 to v96 give to it. The sums over the other indices then converge.
-2. **Observation M11 (verified here exactly to Q⁶⁰⁰; proved in part: for k = 2 it is Theorem 145 of v150; for k = 3 no proof).** For k = 2, 3 and 1 ≤ ℓ ≤ k:
+2. **Observation M11 (verified here exactly to Q⁶⁰⁰; proved, given Corollary 27 of v151, which is this statement for every k ≥ 2; for k = 2 also Theorem 145 of v150).** For k = 2, 3 and 1 ≤ ℓ ≤ k:
 
      T_{k,ℓ} = R_{k,ℓ},  T^{(3)}_{k,ℓ} = R^{(3)}_{k,ℓ},
 
@@ -25,7 +25,7 @@ Notation of v99, v100: p = 2k + 3, p′ = 2k + 1; N_a^−(Q) the series of negat
 
      −Q^{Q(a)}·N_a^−(Q) = Σ_{m≥0} [Q^{m²+(χ−1)m}/(Q;Q)_{2m+χ}]·Σ_{j=0}^{2m+χ} (−1)ʲ·[2m+χ; j]·Q^{j(j+1)/2 − mj}·u_{j−2m−χ}(Q).
 
-   So the negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen for k = 2, 3 are q-hypergeometric multiple sums built on the double sums of the case k = 1. This is the form their paper asks for; presumably the rule holds for all k. v102 finds that it holds for k = 4, 5 to Q³⁰⁰ (Observation M13 there); M11 is still not proved in v102, v104 or v105.
+   So the negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen for k = 2, 3 are q-hypergeometric multiple sums built on the double sums of the case k = 1. This is the form their paper asks for, and the rule holds for all k (Corollary 27 of v151). v102 finds that it holds for k = 4, 5 to Q³⁰⁰ (Observation M13 there); v102, v104 and v105 have no proof; k = 2 is proved in v150 and every k in v151.
 3. **Why it is consistent (proved, given Theorem 107 of v98 and Corollary 6 of v99; not a proof of M11).** At every root of unity each u_j has the expansion of the formal series it replaces (Theorem 107), and T_{k,ℓ} tends to F₁(k, ℓ; 1/ζ) (Corollary 6). So R and T agree there term by term, formally.
 4. **Observation M12 (verified to q⁶⁰⁰; not proved).** σ\*(q) = −2·(q;q)∞·Σ_{c,d≥1} q^{c(2d−1)}/(q;q)_{c+d−1}. This is the same rule for σ: the series of F₂(1, 1; 1/Q), after Euler's expansion, summed over the convergent quadrant and halved.
 5. **Against v100.** The recipe of v100 (tails of the partial theta sums of the Bailey pair) fails for σ as it failed for k = 2; it agreed with the rule at k = 1 only through a finite identity. The search of v100 looked in the wrong variable: the divergent variable is n, not the index of the Bailey pair.
@@ -54,7 +54,7 @@ For k = 2 (one index m, c = 2m + χ, e₀ = m² + (χ − 1)m) this is the formu
 
 with e₀′ = −Σ n_i² − Σ_{i≤k−2} (n_{i+1} − n_i)c_i + m·c and the c_i for b = 1; tuples with some c_i < 0 do not occur (the binomial is 0).
 
-**Observation M11 (verified here exactly to Q⁶⁰⁰; proved in part: the four identities for k = 2 are Theorem 145 of v150; for k = 3 no proof).** R_{2,ℓ} = T_{2,ℓ} (ℓ = 1, 2), R_{3,ℓ} = T_{3,ℓ} (ℓ = 1, 2, 3), R^{(3)}_{2,ℓ} = T^{(3)}_{2,ℓ}, R^{(3)}_{3,ℓ} = T^{(3)}_{3,ℓ}: ten identities between a multiple sum and a cone sum with weights 1 and ½.
+**Observation M11 (verified here exactly to Q⁶⁰⁰; proved, given Corollary 27 of v151, which is this statement for every k ≥ 2; the four identities for k = 2 are also Theorem 145 of v150).** R_{2,ℓ} = T_{2,ℓ} (ℓ = 1, 2), R_{3,ℓ} = T_{3,ℓ} (ℓ = 1, 2, 3), R^{(3)}_{2,ℓ} = T^{(3)}_{2,ℓ}, R^{(3)}_{3,ℓ} = T^{(3)}_{3,ℓ}: ten identities between a multiple sum and a cone sum with weights 1 and ½.
 
 *Remarks.*
 
@@ -96,7 +96,7 @@ The lattice values u_j are taken from the cone sums of k = 1 (u₀ = −P₁, u�
 
 ## 4. Open
 
-1. A proof of M11, for all k. Two routes: (i) a direct identity between the cone sums (Remark 2 of §1); (ii) show that the vector of the R satisfies the period relation of v99 and use Lemma P70; for the components that are not F₁ or F₃ (3 ≤ α ≤ 2k − 1) there is no series to start from. Later steps, none of them a proof: v102 writes the rule as one formula (Theorem 110 there): u_j is a contour integral of a theta quotient divided by (t;Q)∞, and the terms of the divergent series Σ_n Q^{jn}Q^{−n(n+1)}(Q;Q)ₙ are the residues of the integrand inside the contour. For k = 2 the double sum of the rule collapses to two single sums over the u_{−κ} (v104, Theorem 111), and M11 for k = 2 becomes two identities between single sums (§2 of v104); not proved. v105 extends the rule to all components of the vector (Observation M15 there, k = 2, 3, 4); M11 is the cases α = 2k + 1 and α = 1 of M15.
+1. A proof of M11, for all k (done: Corollary 27 of v151, by a route of type (i) through the collapse of v143 to v146, the moments of v149 and the folding of v150). Two routes: (i) a direct identity between the cone sums (Remark 2 of §1); (ii) show that the vector of the R satisfies the period relation of v99 and use Lemma P70; for the components that are not F₁ or F₃ (3 ≤ α ≤ 2k − 1) there is no series to start from. Later steps before v150, none of them a proof: v102 writes the rule as one formula (Theorem 110 there): u_j is a contour integral of a theta quotient divided by (t;Q)∞, and the terms of the divergent series Σ_n Q^{jn}Q^{−n(n+1)}(Q;Q)ₙ are the residues of the integrand inside the contour. For k = 2 the double sum of the rule collapses to two single sums over the u_{−κ} (v104, Theorem 111), and M11 for k = 2 becomes two identities between single sums (§2 of v104); not proved. v105 extends the rule to all components of the vector (Observation M15 there, k = 2, 3, 4); M11 is the cases α = 2k + 1 and α = 1 of M15.
 2. k ≥ 4 numerically (the script handles any k; not run here). Done in v102 for k = 4 and k = 5: the rule holds there too, to Q³⁰⁰ (Observation M13 there).
 3. A proof of M12, and the same rule for F₂(k, ℓ), F₄(k, ℓ). (Pointer, Claude Opus, 6 Dec 2026: Li–Ngo–Rhoades, *Renormalization and quantum modular forms* I, II, read, obtain σ\* from σ by a sum of tails (Part I (1.4)) and survey the tools for such identities in Part II §6; a possible route to M12, not tried. Their construction itself does not apply to F₁–F₄(k, ℓ), whose terms diverge at 1/q.)
 4. With M11, the other open items of v99 (the radial limits (R) for k ≥ 2) might be approached from the negative side.

@@ -31,7 +31,7 @@ the series of positive and of negative coefficients of the Maass form u_{α,β} 
      A_α = −𝒩⁺ − Σ_{i=1}^{d−1} q^{−i(d−i)},  d = (α − β)/2;   B_α = +𝒩⁺ + Σ_{i=0}^{e} q^{−i(e−i)},  e = (β − α)/2
 
    (empty sums are 0). So every component of the vector of v99 has two q-hypergeometric series for its positive half, up to a Laurent polynomial. The paper has α = 2k + 1 and α = 1.
-4. **Observation M15 (verified here: k = 2, 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; proved in part: for k = 2 and the six series F₁, A₃, F₃ it is Theorem 145 of v150).** The rule of v101, applied to A_α and to B_α, gives
+4. **Observation M15 (verified here: k = 2, 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; proved in part: for the series B_{2k+1} = F₁, A₃ and A₁ = F₃ of every k it is Corollary 27 of v151, and for k = 2 also Theorem 145 of v150; the other series: no proof).** The rule of v101, applied to A_α and to B_α, gives
 
      rule(A_α) = +𝒩⁻ − Σ_{i=1}^{d−1} Q^{i(d−i)},   rule(B_α) = −𝒩⁻ + Σ_{i=0}^{e} Q^{i(e−i)}
 
@@ -109,7 +109,7 @@ At q = 1/Q: (−1)ⁿq^{n(n+1)/2}(q)ₙ = Q^{−n(n+1)}(Q)ₙ and (−1)ⁿq^{n(
 
 for all j ∈ ℤ (for j > 0: u₁ = 1 − u₀ + Q⁻¹u₋₁ and u_j = 1 − Q^{j−1}u_{j−1} + Q^{j−2}u_{j−2}).
 
-**Observation M15 (verified here exactly: k = 2 and 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; proved in part: for k = 2 and the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ) it is Theorem 145 of v150).** For every k, ℓ and odd 1 ≤ α ≤ 2k + 1:
+**Observation M15 (verified here exactly: k = 2 and 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; proved in part: for the series B_{2k+1} = F₁, A₃ and A₁ = F₃ of every k it is Corollary 27 of v151, and for k = 2 also Theorem 145 of v150; the other series: no proof).** For every k, ℓ and odd 1 ≤ α ≤ 2k + 1:
 
   rule(A_α(k, ℓ)) = 𝒩⁻(Q) − Σ_{i=1}^{d−1} Q^{i(d−i)},   rule(B_α(k, ℓ)) = −𝒩⁻(Q) + Σ_{i=0}^{e} Q^{i(e−i)}.
 
@@ -213,7 +213,7 @@ So the two ternary forms (840 times the exponents) are equivalent over ℚ; the 
 4. **The ternary lattice** (§5): half of the picture.
 5. **The period route** (§4): needs the transformation of the six remainders.
 
-So (★) and M11 for k = 2 remain open. What the session adds for a proof: the vector is complete (§3, §4), and M15 is a much stronger test of the rule than M11 was (76 identities, with two independent series for each component).
+So (★) and M11 for k = 2 were open after this session (they are proved in v150, and M11 for every k in v151). What the session adds for a proof: the vector is complete (§3, §4), and M15 is a much stronger test of the rule than M11 was (76 identities, with two independent series for each component).
 
 ---
 

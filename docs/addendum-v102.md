@@ -38,8 +38,8 @@ Notation of v99 to v101: 0 < |Q| < 1; p = 2k + 3, p′ = 2k + 1; N_a^−(Q) the 
      𝒦_{2,ℓ}(t) = Σ_{m≥0} (−1)ᵐ·Q^{m(m+1)/2 + χ(m+1)}·t^{−m−χ}·(Q/t;Q)_m / ((Q;Q)_{2m+χ}·(tQ^{m+χ};Q)∞).
 
    For k = 1 the kernel is 1/(t;Q)∞, and the statement is a theorem (Corollary 7).
-6. **Numerics.** The new form, computed from L alone (no lattice values, no three-term relation), equals the cone sums for k = 2, 3 (F₁ and F₃, all ℓ) to Q³⁰⁰. **Observation M13 (verified to Q³⁰⁰):** the same for k = 4 and k = 5, eighteen further identities; v101 had left k ≥ 4 untested. The integrals: 10⁻³⁰ at two Q.
-7. **Not done.** A proof of M11 (tried in v103 without success). What is gained is the form of the statement: a constant-term identity between a theta quotient times a one-variable q-hypergeometric kernel and an indefinite theta series.
+6. **Numerics.** The new form, computed from L alone (no lattice values, no three-term relation), equals the cone sums for k = 2, 3 (F₁ and F₃, all ℓ) to Q³⁰⁰. **Observation M13 (verified to Q³⁰⁰; proved, given Corollary 27 of v151, which contains it):** the same for k = 4 and k = 5, eighteen further identities; v101 had left k ≥ 4 untested. The integrals: 10⁻³⁰ at two Q.
+7. **Not done.** A proof of M11 (tried in v103 without success; proved for k = 2 in v150 and for every k in v151, not through the contour form). What is gained is the form of the statement: a constant-term identity between a theta quotient times a one-variable q-hypergeometric kernel and an indefinite theta series.
 
 ---
 
@@ -177,7 +177,7 @@ with 𝒦_{2,ℓ} as in §0 item 5; this series converges uniformly on the circl
 
 Parts C, C1 and E do not use the lattice values: they compare the cone sums of the lattices (7, 5), (9, 7), (11, 9), (13, 11) with sums over the two quadrants. Part B is the link to v101.
 
-**Observation M13 (verified to Q³⁰⁰).** R_{k,ℓ} = T_{k,ℓ} and R^{(3)}_{k,ℓ} = T^{(3)}_{k,ℓ} for k = 4, 5 and 1 ≤ ℓ ≤ k (the statement of Observation M11 of v101 for these k).
+**Observation M13 (verified to Q³⁰⁰; proved, given Corollary 27 of v151, which contains this statement).** R_{k,ℓ} = T_{k,ℓ} and R^{(3)}_{k,ℓ} = T^{(3)}_{k,ℓ} for k = 4, 5 and 1 ≤ ℓ ≤ k (the statement of Observation M11 of v101 for these k).
 
 ---
 

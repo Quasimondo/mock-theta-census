@@ -1,0 +1,44 @@
+1. k = 1, Lemma P137 (ii): all 2 rows r, all l, -2 <= n <= 16 (19 >= P = 3 consecutive n): 38 cases, 36 with a nonzero right side, below Q^40 ok
+2. k = 1, Lemma P135 (iv): calX_{r,rho} = U_{r-1} calX_{1,rho}, coefficients |d| <= 5: 6 cases                                               ok
+   k = 1, M36 (a): xi^(1,rho)_{d+2(k-1)} = Q^(d+k-1) xi^(1,rho)_d, |d| <= 5: 5 cases; both compared on >= 34 orders of Q                     ok
+3. k = 1, Lemma P135 (iv): Theta calX_{1,rho} = (1/z - z)(vartheta_rho - vartheta_-rho), |n| <= 12: 25 coefficients, 13 nonzero              ok
+    time so far 0 s
+1. k = 2, Lemma P137 (ii): all 3 rows r, all l, -2 <= n <= 16 (19 >= P = 5 consecutive n): 114 cases, 80 with a nonzero right side, below Q^40 ok
+2. k = 2, Lemma P135 (iv): calX_{r,rho} = U_{r-1} calX_{1,rho}, coefficients |d| <= 5: 22 cases                                              ok
+   k = 2, M36 (a): xi^(1,rho)_{d+2(k-1)} = Q^(d+k-1) xi^(1,rho)_d, |d| <= 5: 11 cases; both compared on >= 22 orders of Q                    ok
+3. k = 2, Lemma P135 (iv): Theta calX_{1,rho} = (1/z - z)(vartheta_rho - vartheta_-rho), |n| <= 12: 50 coefficients, 25 nonzero              ok
+    time so far 0 s
+1. k = 3, Lemma P137 (ii): all 4 rows r, all l, -2 <= n <= 16 (19 >= P = 7 consecutive n): 228 cases, 120 with a nonzero right side, below Q^40 ok
+2. k = 3, Lemma P135 (iv): calX_{r,rho} = U_{r-1} calX_{1,rho}, coefficients |d| <= 5: 50 cases                                              ok
+   k = 3, M36 (a): xi^(1,rho)_{d+2(k-1)} = Q^(d+k-1) xi^(1,rho)_d, |d| <= 5: 16 cases; both compared on >= 24 orders of Q                    ok
+3. k = 3, Lemma P135 (iv): Theta calX_{1,rho} = (1/z - z)(vartheta_rho - vartheta_-rho), |n| <= 12: 75 coefficients, 31 nonzero              ok
+4. k = 3, M36 (b): (Q)_inf xi^(1,rho)_d = Q^e chi with chi the vacuum, sigma, epsilon characters of M(3,4) as in the text, |d| <= 8          ok
+    time so far 2 s
+1. k = 4, Lemma P137 (ii): all 5 rows r, all l, -2 <= n <= 16 (19 >= P = 9 consecutive n): 380 cases, 159 with a nonzero right side, below Q^40 ok
+2. k = 4, Lemma P135 (iv): calX_{r,rho} = U_{r-1} calX_{1,rho}, coefficients |d| <= 5: 88 cases                                              ok
+   k = 4, M36 (a): xi^(1,rho)_{d+2(k-1)} = Q^(d+k-1) xi^(1,rho)_d, |d| <= 5: 22 cases; both compared on >= 24 orders of Q                    ok
+3. k = 4, Lemma P135 (iv): Theta calX_{1,rho} = (1/z - z)(vartheta_rho - vartheta_-rho), |n| <= 12: 100 coefficients, 35 nonzero             ok
+    time so far 5 s
+1. k = 5, Lemma P137 (ii): all 6 rows r, all l, -2 <= n <= 16 (19 >= P = 11 consecutive n): 570 cases, 196 with a nonzero right side, below Q^40 ok
+2. k = 5, Lemma P135 (iv): calX_{r,rho} = U_{r-1} calX_{1,rho}, coefficients |d| <= 5: 138 cases                                             ok
+   k = 5, M36 (a): xi^(1,rho)_{d+2(k-1)} = Q^(d+k-1) xi^(1,rho)_d, |d| <= 5: 27 cases; both compared on >= 23 orders of Q                    ok
+3. k = 5, Lemma P135 (iv): Theta calX_{1,rho} = (1/z - z)(vartheta_rho - vartheta_-rho), |n| <= 12: 125 coefficients, 37 nonzero             ok
+    time so far 12 s
+1. k = 6, Lemma P137 (ii): all 7 rows r, all l, -2 <= n <= 16 (19 >= P = 13 consecutive n): 798 cases, 233 with a nonzero right side, below Q^40 ok
+2. k = 6, Lemma P135 (iv): calX_{r,rho} = U_{r-1} calX_{1,rho}, coefficients |d| <= 5: 198 cases                                             ok
+   k = 6, M36 (a): xi^(1,rho)_{d+2(k-1)} = Q^(d+k-1) xi^(1,rho)_d, |d| <= 5: 33 cases; both compared on >= 22 orders of Q                    ok
+3. k = 6, Lemma P135 (iv): Theta calX_{1,rho} = (1/z - z)(vartheta_rho - vartheta_-rho), |n| <= 12: 150 coefficients, 41 nonzero             ok
+    time so far 24 s
+1. k = 7, Lemma P137 (ii): all 8 rows r, all l, -2 <= n <= 16 (19 >= P = 15 consecutive n): 1064 cases, 269 with a nonzero right side, below Q^40 ok
+2. k = 7, Lemma P135 (iv): calX_{r,rho} = U_{r-1} calX_{1,rho}, coefficients |d| <= 5: 270 cases                                             ok
+   k = 7, M36 (a): xi^(1,rho)_{d+2(k-1)} = Q^(d+k-1) xi^(1,rho)_d, |d| <= 5: 38 cases; both compared on >= 21 orders of Q                    ok
+3. k = 7, Lemma P135 (iv): Theta calX_{1,rho} = (1/z - z)(vartheta_rho - vartheta_-rho), |n| <= 12: 175 coefficients, 41 nonzero             ok
+    time so far 43 s
+1. k = 8, Lemma P137 (ii): all 9 rows r, all l, -2 <= n <= 16 (19 >= P = 17 consecutive n): 1368 cases, 313 with a nonzero right side, below Q^40 ok
+2. k = 8, Lemma P135 (iv): calX_{r,rho} = U_{r-1} calX_{1,rho}, coefficients |d| <= 5: 352 cases                                             ok
+   k = 8, M36 (a): xi^(1,rho)_{d+2(k-1)} = Q^(d+k-1) xi^(1,rho)_d, |d| <= 5: 44 cases; both compared on >= 20 orders of Q                    ok
+3. k = 8, Lemma P135 (iv): Theta calX_{1,rho} = (1/z - z)(vartheta_rho - vartheta_-rho), |n| <= 12: 200 coefficients, 41 nonzero             ok
+    time so far 74 s
+
+ALL CHECKS PASS
+time 74.0 s

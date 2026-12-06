@@ -1,0 +1,13 @@
+1. Lemma P135 (i): Q^((L^2-(rho-r)^2)/4) X_L(r,rho)(1/Q) = Y_L(r,rho): k <= 6, L <= 24, -1 <= r <= k+2, all rho: 4375 polynomials                      ok
+   Lemma P135 (iv): ord Y_L(r,rho) >= (L - |r| - 5k - 2)/2: k <= 6, L <= 60: 5339 polynomials                                                          ok
+     observed: min ord Y_L(r,rho) over 1 <= r <= k+1, rho, L = 59, 60:  k = 1: 0 polynomial,  k = 2: 812,  k = 3: 392,  k = 4: 252,  k = 5: 182,  k = 6: 140
+2. Lemma P135 (ii): mu(N,L) = 0 for |N| < L; mu(+-L,L) = (Q)_L, mu(0,0) = 2; mu(N,L) = mu(-N,L): L <= 45                                               ok
+   sum_L [L; (L+t)/2] mu(N,L)/(Q)_L = [t = N] + [t = -N]: |N| <= 40, |t| <= 44: 7209 polynomial identities (the divisions are exact)                   ok
+3. Lemma P135 (iii): sum_L Y_L(r,rho) mu(N,L)/(Q)_L = [z^N] (z^-r - z^r)(vartheta_rho - vartheta_-rho): k <= 6, -1 <= r <= k+2, |N| <= 40: 14175 cases, 3865 nonzero ok
+    time so far 3 s
+4. Lemma P136: sum_rho (+-) Q^(..) N^(k)(rho,2l) (vartheta_rho - vartheta_-rho) = -z^-1 J B_beta: k <= 10, all l, |d| <= 60: 6655 coefficients, 5342 nonzero, below Q^120 ok
+    time so far 4 s
+5. Theorem 146 from the definitions (lattice values by the recurrence, cone sums): k <= 6, all rows r <= k+1, all l: 112 identities below Q^36         ok
+
+ALL CHECKS PASS
+time 7.1 s
