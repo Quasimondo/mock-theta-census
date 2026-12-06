@@ -1,0 +1,92 @@
+-- validation at 30 deg against round 15b (x = 0.5 e^{30i}, u = -0.2 + 0.15i, d = (0.3, 0.2)) --
+x = (0.433 + 0.25j) (arg 30.00 deg), u = (-0.2 + 0.15j), d = (0.3, 0.2): |Q| = 0.2079, |Qt| = 0.0019; R = (-0.0007548506737 + 0.9398281093j) (rule sum to m = 45, last term 0e+00; u_-3 recursion vs double sum 5e-53)   [0 s]
+  k=1: integral (0.1108684286 + 0.3726102962j) (20 vs 30 nodes: 1.9e-28); |C_k|/|R| = 0.615; residual |int - R - C_k|/|int| = 2.5e-32 (92 poles in C_k, residues per row by circles of radius 0.05, 40 vs 30 nodes 1e-33); R_max [15, 14]; 454 pieces; min distance of a pole to the contour 0.0707   [4 s]
+  k=2: integral (-0.56132575 - 0.1523536723j) (20 vs 30 nodes: 6.6e-30); |C_k|/|R| = 1.306; residual |int - R - C_k|/|int| = 1.9e-32 (101 poles in C_k, residues per row by circles of radius 0.05, 40 vs 30 nodes 1e-33); R_max [15, 14]; 433 pieces; min distance of a pole to the contour 0.0707   [4 s]
+  k=3: integral (0.2257819678 + 0.3226789586j) (20 vs 30 nodes: 1.2e-30); |C_k|/|R| = 0.700; residual |int - R - C_k|/|int| = 3.8e-32 (97 poles in C_k, residues per row by circles of radius 0.05, 40 vs 30 nodes 7e-34); R_max [15, 14]; 433 pieces; min distance of a pole to the contour 0.1061   [4 s]
+
+x = (0.5997 + 0.0178j) (arg 1.70 deg), u = (0.3 - 0.1j), d = (0.25, 0.25): |Q| = 0.8942, |Qt| = 0.7330; R = (-0.03128912424 - 0.05492538479j) (rule sum to m = 182, last term 0e+00; u_-3 recursion vs double sum 1e-52)   [2 s]
+  k=1: integral (-0.03180469307 - 0.04940171644j) (20 vs 30 nodes: 9.3e-33); |C_k|/|R| = 0.088; residual |int - R - C_k|/|int| = 1.5e-22 (479 poles in C_k, residues per row by circles of radius 0.0345, 40 vs 30 nodes 4e-16); R_max [30, 30]; 6236 pieces; min distance of a pole to the contour 0.0057   [380 s]
+  k=2: integral (-0.04270412677 - 0.02141011298j) (20 vs 30 nodes: 3.9e-28); |C_k|/|R| = 0.560; residual |int - R - C_k|/|int| = 3.8e-22 (488 poles in C_k, residues per row by circles of radius 0.0345, 40 vs 30 nodes 3e-16); R_max [30, 30]; 6230 pieces; min distance of a pole to the contour 0.0057   [700 s]
+  k=3: integral (-0.03075444577 - 0.04334715001j) (20 vs 30 nodes: 3.4e-28); |C_k|/|R| = 0.183; residual |int - R - C_k|/|int| = 3.9e-22 (480 poles in C_k, residues per row by circles of radius 0.0345, 40 vs 30 nodes 3e-16); R_max [30, 30]; 6219 pieces; min distance of a pole to the contour 0.0057   [510 s]
+
+x = (0.5999 + 0.01047j) (arg 1.00 deg), u = (0.3 - 0.1j), d = (0.25, 0.25): |Q| = 0.9363, |Qt| = 0.8330; R = (0.08525644639 + 0.05352263294j) (rule sum to m = 267, last term 0e+00; u_-3 recursion vs double sum 3e-52)   [3 s]
+  k=1: integral (0.08541006429 + 0.05763367399j) (20 vs 30 nodes: 3.0e-32); |C_k|/|R| = 0.041; residual |int - R - C_k|/|int| = 8.1e-23 (614 poles in C_k, residues per row by circles of radius 0.0203, 40 vs 30 nodes 4e-16); R_max [34, 35]; 11411 pieces; min distance of a pole to the contour 0.0034   [1576 s]
+  k=2: integral (0.06820581369 + 0.0775315987j) (20 vs 30 nodes: 2.4e-28); |C_k|/|R| = 0.293; residual |int - R - C_k|/|int| = 1.8e-22 (613 poles in C_k, residues per row by circles of radius 0.0203, 40 vs 30 nodes 3e-16); R_max [34, 35]; 11432 pieces; min distance of a pole to the contour 0.0034   [877 s]
+  k=3: integral (0.09061083596 + 0.07557197891j) (20 vs 30 nodes: 2.1e-28); |C_k|/|R| = 0.225; residual |int - R - C_k|/|int| = 2.2e-22 (602 poles in C_k, residues per row by circles of radius 0.0203, 40 vs 30 nodes 3e-16); R_max [34, 35]; 11426 pieces; min distance of a pole to the contour 0.0034   [877 s]
+
+== 16b.2 Theorem 120 on Gamma(1/4, 1/4) at small angles ==
+x = (0.433 + 0.25j) (arg 30.0 deg), u = (-0.2 + 0.15j), Gamma(0.25, 0.25): integral (2.03617379613 - 0.484872997416j); closed form (2.03617379613 - 0.484872997416j); rel 5.9e-33 (20 vs 30 nodes 9e-28; 381 pieces); control (flipY) rel 3.64e+00; min pole distance 0.0884   [3 s]
+x = (0.5997 + 0.0178j) (arg 1.7 deg), u = (0.3 - 0.1j), Gamma(0.25, 0.25): integral (0.0802532724337 + 0.104119426271j); closed form (0.0802532724337 + 0.104119426271j); rel 1.6e-32 (20 vs 30 nodes 2e-28; 2635 pieces); control (flipY) rel 2.60e-01; min pole distance 0.0057   [106 s]
+x = (1.299 + 0.03857j) (arg 1.7 deg), u = (-0.15 + 0.2j), Gamma(0.25, 0.25): integral (1.43566045978 - 0.95305197791j); closed form (1.43566045978 - 0.95305197791j); rel 2.0e-27 (20 vs 30 nodes 3e-25; 4778 pieces); control (flipY) rel 2.48e+04; min pole distance 0.0065   [276 s]
+x = (0.5999 + 0.01047j) (arg 1.0 deg), u = (0.3 - 0.1j), Gamma(0.25, 0.25): integral (0.0804362585708 + 0.103542339769j); closed form (0.0804362585708 + 0.103542339769j); rel 3.7e-33 (20 vs 30 nodes 3e-28; 4346 pieces); control (flipY) rel 2.61e-01; min pole distance 0.0034   [586 s]
+x = (1.3 + 0.02269j) (arg 1.0 deg), u = (-0.15 + 0.2j), Gamma(0.25, 0.25): integral (1.43664492097 - 0.952475532653j); closed form (1.43664492097 - 0.952475532653j); rel 3.6e-24 (20 vs 30 nodes 4e-24; 10291 pieces); control (flipY) rel 9.94e+06; min pole distance 0.0038   [1254 s]
+
+== ray01.py check (arg x = arctan 1/2, against round 13b) ==
+== 16b.3 the ray arg x = 26.565051177078 deg: |f/(A_e exp(-i Cl2/t)) - 1|, f = G(+-1), G'(+-1) ==
+  |t| = 0.5 (50/70 digits; largest term 10^1): G(+1): err 0.2127 (two precisions agree to 3.3e-51); G(-1): err 0.3097 (two precisions agree to 3.1e-51); Gp(+1): err 1.257 (two precisions agree to 2.1e-51); Gp(-1): err 1.275 (two precisions agree to 4.1e-51); |t| log|G(1)| = 0.94664; control |G(1)/(A_+ e^{+i Cl2/t})| = 36.6   [0 s]
+  |t| = 0.2 (52/72 digits; largest term 10^2): G(+1): err 0.08942 (two precisions agree to 6.7e-53); G(-1): err 0.1388 (two precisions agree to 6.6e-53); Gp(+1): err 0.3016 (two precisions agree to 8.9e-53); Gp(-1): err 0.6986 (two precisions agree to 3.5e-53); |t| log|G(1)| = 0.93357; control |G(1)/(A_+ e^{+i Cl2/t})| = 8.94e+3   [1 s]
+
+== 16b.3 the ray arg x = 0.1 deg: |f/(A_e exp(-i Cl2/t)) - 1|, f = G(+-1), G'(+-1) ==
+  |t| = 0.5 (51/71 digits; largest term 10^2): G(+1): err 1.278 (two precisions agree to 2.1e-50); G(-1): err 4.73 (two precisions agree to 1.8e-50); Gp(+1): err 1.105 (two precisions agree to 1.8e-50); Gp(-1): err 4.103 (two precisions agree to 1.1e-50); |t| log|G(1)| = 1.39; control |G(1)/(A_+ e^{+i Cl2/t})| = 110.0   [50 s]
+  |t| = 0.3 (54/74 digits; largest term 10^4): G(+1): err 4.736 (two precisions agree to 1.1e-52); G(-1): err 4.972 (two precisions agree to 1.0e-52); Gp(+1): err 4.736 (two precisions agree to 1.2e-52); Gp(-1): err 5.008 (two precisions agree to 1.1e-52); |t| log|G(1)| = 1.4734; control |G(1)/(A_+ e^{+i Cl2/t})| = 3.59e+3   [145 s]
+  |t| = 0.2 (54/74 digits; largest term 10^4): G(+1): err 0.6283 (two precisions agree to 7.9e-53); G(-1): err 0.7365 (two precisions agree to 8.9e-53); Gp(+1): err 0.4797 (two precisions agree to 6.5e-53); Gp(-1): err 0.6025 (two precisions agree to 8.2e-53); |t| log|G(1)| = 1.0354; control |G(1)/(A_+ e^{+i Cl2/t})| = 2.54e+4   [291 s]
+
+== 16b.4 the correction formula (C2) of v110 ==
+x = (0.3611 + 0.4792j) (arg 53.0 deg): (a) residues of G_2, m = -3..6, n = 0, 2: max rel 4.2e-30 (circle radius 0.05); control t = m: min rel 4.52e-02   [6 s]
+   (b) u = (0.3 - 0.1j): C_2 by (C2) (0.0034099729663 - 0.00388672036967j) (t to 12), by 40 circle residues (0.0034099729663 - 0.00388672036967j); rel 7.4e-32   [9 s]
+x = (0.433 + 0.25j) (arg 30.0 deg): (a) residues of G_2, m = -3..6, n = 0, 2: max rel 6.1e-30 (circle radius 0.05); control t = m: min rel 2.00e-01   [19 s]
+   (b) u = (-0.2 + 0.15j): C_2 by (C2) (-0.560570899321 - 1.09218178163j) (t to 17), by 97 circle residues (-0.560570899321 - 1.09218178163j); rel 3.3e-31   [26 s]
+x = (0.5997 + 0.0178j) (arg 1.7 deg): (a) residues of G_2, m = -3..6, n = 0, 2: max rel 2.5e-21 (circle radius 0.0345); control t = m: min rel 9.60e-01   [121 s]
+   (b) u = (0.3 - 0.1j): C_2 by (C2) (-0.0114150025346 + 0.0335152718175j) (t to 36), by 428 circle residues (-0.0114150025346 + 0.0335152718175j); rel 5.1e-22   [283 s]
+
+== 16b.5 Lemma P92 (iii), (iv), Lemma P93, (C1), (C3), (★) (v111) ==
+-- Lemma P92 (iii), (iv) --
+x = (0.3611 + 0.4792j): (iii) Y, Yt at u_{j,N} (j = -1..3, N = 0, 1): max rel 1.2e-32;  (iv) Er, Or recovered, j = 1, 2, 3: max rel 2.9e-32;  identifications u+-, w+-, v+-: 0e+00 1e-33 9e-34 4e-34 6e-33 8e-33   [0 s]
+x = (0.433 + 0.25j): (iii) Y, Yt at u_{j,N} (j = -1..3, N = 0, 1): max rel 1.7e-32;  (iv) Er, Or recovered, j = 1, 2, 3: max rel 2.0e-32;  identifications u+-, w+-, v+-: 0e+00 1e-33 0e+00 2e-33 1e-32 2e-32   [1 s]
+x = (0.1539 + 0.4229j): (iii) Y, Yt at u_{j,N} (j = -1..3, N = 0, 1): max rel 1.9e-32;  (iv) Er, Or recovered, j = 1, 2, 3: max rel 1.4e-32;  identifications u+-, w+-, v+-: 0e+00 7e-34 1e-33 1e-33 2e-33 2e-33   [1 s]
+-- Lemma P93 --
+x = (0.3611 + 0.4792j): D_e, D_o (N = 0, 1): 6e-42 1e-32 1e-30 6e-36;  k = 3: 8e-34 8e-34 8e-34 2e-31;  k = 1: 8e-34 5e-34   [2 s]
+x = (0.433 + 0.25j): D_e, D_o (N = 0, 1): 7e-40 6e-33 2e-31 0e+00;  k = 3: 5e-34 5e-34 3e-33 7e-32;  k = 1: 6e-34 6e-34   [2 s]
+x = (0.1539 + 0.4229j): D_e, D_o (N = 0, 1): 0e+00 6e-33 1e-28 0e+00;  k = 3: 5e-34 5e-34 1e-33 7e-31;  k = 1: 5e-34 5e-34   [2 s]
+x = (0.5997 + 0.0178j): D_e, D_o (N = 0, 1): 0e+00 9e-33 1e-33 1e-33;  k = 3: 1e-33 2e-33 4e-33 4e-33;  k = 1: 9e-33 7e-33   [3 s]
+-- (C3), (C1) with circle residues against the direct sums --
+x = (0.3611 + 0.4792j), u = (0.3 - 0.1j), k = 3: C_k by (C3) (-0.000274784377688 + 0.000359267804308j), by the lattice sum (-0.000274784377688 + 0.000359267804308j); rel 5.6e-33   [7 s]
+x = (0.3611 + 0.4792j), u = (0.3 - 0.1j), k = 1: C_k by (C1) (-0.000296961725253 + 0.00010567555605j), by the lattice sum (-0.000296961725253 + 0.00010567555605j); rel 8.0e-33   [11 s]
+x = (0.433 + 0.25j), u = (-0.2 + 0.15j), k = 3: C_k by (C3) (0.226536818453 - 0.617149150723j), by the lattice sum (0.226536818453 - 0.617149150723j); rel 1.0e-32   [21 s]
+x = (0.433 + 0.25j), u = (-0.2 + 0.15j), k = 1: C_k by (C1) (0.111623279237 - 0.567217813105j), by the lattice sum (0.111623279237 - 0.567217813105j); rel 1.6e-32   [32 s]
+-- (★) and its form with the integral --
+x = (0.3611 + 0.4792j): (★) u+ 3.9e-33, u- 2.1e-33;  integral form N = 0, 1 (closed Z): 6.5e-33, 4.0e-33;  (quadrature Z): 7.7e-33, 2.0e-32 (quadrature vs closed form 3e-33, 2e-33, 2e-32, 3e-32)   [45 s]
+x = (0.433 + 0.25j): (★) u+ 2.8e-33, u- 9.6e-34;  integral form N = 0, 1 (closed Z): 3.0e-33, 4.6e-33;  (quadrature Z): 3.4e-33, 2.3e-32 (quadrature vs closed form 6e-33, 5e-33, 2e-32, 2e-32)   [58 s]
+
+== 16b.6 exact series (Priority 3): Lemmas P94-P96, P100 (ii), Observations M19, M21 ==
+P94 (iii) G(e) = a_e F(e) + b_e F(e/p) + g_e, e = +1, -1: [True, True];  (iv) F(1), F(1/p), F(-1/p): [True, True, True]   [6 s]
+P95 (ii) Ft(1), Ft(1/p), Ft(p), Ft(-1/p): [True, True, True, True];  (iii) at y = 1: True   [6 s]
+P96 (iii), (iv), (v) against the definition of G'(e), e = +1, -1: [(True, True, True), (True, True, True)];  p f(p^2) = 1 - (p;p^2), f(p) false theta, F(-1) = (1-p) f(p) (M21): [True, True, True]   [34 s]
+P95 (iv) G(e) = a_e H(e) + b_e H(e/p) + G'(e): [True, True]   [40 s]
+M21 alpha+ product, beta+ product, beta- false theta, alpha-(p) = alpha+(-p): [True, True, True, True]   [40 s]
+M19 X1, chi1, psi^b, phi^b: [True, True, True, True] (control, X1 with + on the second sum: False)   [40 s]
+
+== 16b.7 Priority 3 numerics ==
+-- v117 (Lemma P98): (i) the two forms, G'; (A), (B); (F); (iii) (G), (H)/(I), (J), (K), Taylor coefficients; (iv) parity --
+p = (0.45 + 0.2j), T = (0.6 - 0.9j), Y = (1.3 + 0.4j): (i) two forms 4e-31, 8e-31; (A) 1e-31; (B) 5e-31; (F) 4e-31; (I) 5e-31; (J) 9e-32; (K) 4e-31; h_N 6e-29; parity system 2e-31, 4e-31, 7e-32   [58 s]
+p = (-0.5 + 0.1j), T = (-0.3 + 0.2j), Y = (-0.7 + 1.1j): (i) two forms 7e-31, 6e-31; (A) 3e-31; (B) 7e-31; (F) 3e-31; (I) 1e-31; (J) 3e-31; (K) 6e-31; h_N 2e-28; parity system 8e-32, 3e-31, 3e-31   [83 s]
+p = (0.2 - 0.55j), T = (1.1 + 0.3j), Y = (0.4 - 0.9j): (i) two forms 3e-31, 2e-31; (A) 3e-31; (B) 3e-31; (F) 2e-31; (I) 1e-30; (J) 2e-31; (K) 3e-31; h_N 6e-29; parity system 1e-31, 2e-31, 3e-31   [131 s]
+p = (0.6 + 0.0j), T = (0.9 + 0.1j), Y = (2.0 + 0.0j): (i) two forms 2e-31, 8e-31; (A) 2e-31; (B) 9e-31; (F) 1e-31; (I) 6e-31; (J) 2e-31; (K) 1e-30; h_N 7e-30; parity system 8e-32, 1e-31, 1e-31   [147 s]
+-- Lemma P100 (i), (ii) --
+p = (0.4 + 0.3j), T = (0.5 - 0.2j): (i) U 2e-32, V 1e-30 (series to T^149, X_n, Y_n by the recurrence)
+p = (-0.3 + 0.5j), T = (-0.4 + 0.6j): (i) U 4e-31, V 3e-31 (series to T^149, X_n, Y_n by the recurrence)
+(ii) X_n (n <= 24), Y_n (1 <= n <= 24) closed forms with Gaussian binomials in q = p^2: True, True   [152 s]
+-- Observation M20 at a new point: U_mu(-Q^j) + U_{Q/mu}(-Q^j) = 2 u_j; control U_mu(-Q^j) - u_j --
+x = (0.35 + 0.4j), mu = (0.352 + 0.64j): j=-1: 2e-30 (ctrl 1.2e+00); j=0: 5e-30 (ctrl 1.7e+01); j=1: 8e-31 (ctrl 2.6e+00); j=2: 9e-31 (ctrl 5.6e-01)   [152 s]
+x = (0.35 + 0.4j), mu = (1.7 - 0.6j): j=-1: 4e-30 (ctrl 4.7e+00); j=0: 3e-29 (ctrl 6.7e+01); j=1: 8e-30 (ctrl 1.1e+01); j=2: 4e-31 (ctrl 2.3e+00)   [152 s]
+x = (-0.2 + 0.55j), mu = (0.352 + 0.64j): j=-1: 7e-31 (ctrl 1.5e+00); j=0: 8e-30 (ctrl 4.5e+01); j=1: 1e-30 (ctrl 2.9e+00); j=2: 1e-30 (ctrl 7.4e-01)   [152 s]
+x = (-0.2 + 0.55j), mu = (1.7 - 0.6j): j=-1: 2e-30 (ctrl 6.7e+00); j=0: 4e-29 (ctrl 2.1e+02); j=1: 2e-30 (ctrl 1.3e+01); j=2: 1e-30 (ctrl 3.4e+00)   [152 s]
+
+== 16b.8 Observation M22 (v115) at new cusps (measurement) ==
+  h/k = 2/9, e = +1: x = 0.29949, b = -0.0486, c = 0.922 (claim x = 0.300); two precisions agree to 3e-32   [8 s]
+  h/k = 2/9, e = -1: x = 0.30026, b = 0.022, c = 1.62 (claim x = 0.300); two precisions agree to 2e-33   [18 s]
+  h/k = 4/11, e = +1: x = 0.29919, b = -0.0767, c = 0.652 (claim x = 0.300); two precisions agree to 3e-33   [31 s]
+  h/k = 4/11, e = -1: x = 0.30002, b = 0.00202, c = 0.947 (claim x = 0.300); two precisions agree to 6e-33   [44 s]
+  h/k = 1/18, e = -1: x = 1.0028, b = 0.21, c = 2.12 (claim x = 1.000); two precisions agree to 4e-41   [105 s]
+  h/k = 5/12, e = -1: x = 1.0021, b = 0.158, c = 3.58 (claim x = 1.000); two precisions agree to 2e-41   [130 s]
+  h/k = 5/12, e = +1: x = 0.71429, b = -0.5, c = 0.0293 (claim x = 0.7143, b = -0.50: the other sign, a control for the even law); two precisions agree to 2e-39   [156 s]
