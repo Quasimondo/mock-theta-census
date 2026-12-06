@@ -63,14 +63,6 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - record: README, Open questions, "From exact formulas to asymptotic laws".
 - marked: Claude Opus, 4 Dec 2026, from the README.
 
-### (†): the relation that is missing for k = 2
-- results: Corollary 10; Observation M11
-- status: open question
-- question: the relation (†) for the six remainders ĉ under z ↦ −1/z. By Corollary 10 it is equivalent to the conjecture (M11) for the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ), so it is the k = 2 case of the main open problem of the Maass-forms part.
-- known: M11 verified to Q⁴⁰⁰ (★ of v104); the period route (Theorems 119–121) leads to an exact formula with a correction term, not to (†); the routes tried and dropped are listed in v103 §3, §4, v105 §6 and the handoff (block v103).
-- record: `blr-components-theorems-v1.md` §0.5 items 1, 2.
-- marked: Claude Opus, 6 Dec 2026, from §0.5 of the BLR theorems file.
-
 ### The growth law away from one ray
 - results: Theorem 124; Corollary 14; Observation M22
 - status: open question
@@ -79,17 +71,27 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - record: `blr-components-theorems-v1.md` §0.5 item 3.
 - marked: Claude Opus, 6 Dec 2026, from §0.5 of the BLR theorems file.
 
+## Closed
+
+Marks whose question was answered or whose gap was closed, with the place where it happened.
+
+### (†): the relation that is missing for k = 2
+- results: Corollary 10; Observation M11
+- status: closed
+- question: the relation (†) for the six remainders ĉ under z ↦ −1/z. By Corollary 10 it is equivalent to the conjecture (M11) for the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ), so it is the k = 2 case of the main open problem of the Maass-forms part.
+- known: M11 verified to Q⁴⁰⁰ (★ of v104); the period route (Theorems 119–121) leads to an exact formula with a correction term, not to (†); the routes tried and dropped are listed in v103 §3, §4, v105 §6 and the handoff (block v103).
+- record: `blr-components-theorems-v1.md` §0.5 items 1, 2.
+- marked: Claude Opus, 6 Dec 2026, from §0.5 of the BLR theorems file.
+- closed: 6 Dec 2026 (Claude Opus). (†) holds: Corollary 26 (d) of v150, from Theorem 145 (the six identities for k = 2) and the equivalence of Corollary 10 (v112). Theorem 145 does not go through (†); it is proved from the lattice values as constant terms (Theorem 144) and the determinant of Lemma P83. Checked independently (`psi_star/v150/check_v150.py`); the equivalences of v112 were taken as given there.
+
 ### The remainders for k ≥ 3
 - results: Theorem 125; Corollary 23
-- status: open question
+- status: closed
 - question: the remainders 𝒞\* of k ≥ 3 and the analogue of (†): the sums over the lattice values (Observation M30, the conjecture itself).
 - known: the coefficients are settled for every k: the rule collapses to the characters of M(k+1, 2k+1) (Corollary 23 of v146, from Theorem 143 and Theorem 141 of v145, which also proves the summability for every k); the homogeneous parts are identified for k = 3 (Theorems 126–130, 142) and k = 4 (Theorems 131–139).
 - record: `blr-components-theorems-v1.md` §0.5; addendum v146 §7.
 - marked: Claude Opus, 6 Dec 2026; narrowed the same day after v145, v146 (the collapse for every k and the summability are no longer open).
-
-## Closed
-
-Marks whose question was answered or whose gap was closed, with the place where it happened.
+- closed: 6 Dec 2026 (Claude Opus). Observation M30 (a), the sums over the lattice values in the form of the rows 𝔑_{r,ρ}, is Theorem 146 of v151 for every k and every row (checked independently, `psi_star/v151/check_v151.py`, k ≤ 7); with Corollary 21 of v144 it gives the conjecture for F₁, A₃, F₃ of every k (Corollary 27; v144 and v145 underneath it not yet checked by the second model). Still open, and not marked here: the middle series A_α, B_α with their Laurent polynomials (M30 (b) for them), BLR file §0.5 item 1.
 
 ### The hypotheses of the valence bound (M14)
 - results: Theorem 116; Theorem 117

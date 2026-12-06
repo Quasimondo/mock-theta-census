@@ -26,7 +26,7 @@ which contains Ramanujan's fifth-order mock theta functions ψ₁, ψ₀ (y = �
 |---|---|
 | The theorems on the family, in logical order, with one statement of the results, a map of the proofs and where a referee should look | [`docs/zfamily-theorems-v1.md`](docs/zfamily-theorems-v1.md) |
 | The case z = −1 in full (ψ₁\*, ψ₀\*: exact formulas, Borel summability, laws at roots of unity), and the shared tools | [`docs/psi-star-theorems-v1.md`](docs/psi-star-theorems-v1.md) |
-| The Maass forms of Bringmann, Lovejoy and Rolen: two q-series for every component (proved), a conjecture for the negative coefficients (76 identities verified), proved for k = 2 (six series, Theorem 145) | [`docs/blr-components-theorems-v1.md`](docs/blr-components-theorems-v1.md) |
+| The Maass forms of Bringmann, Lovejoy and Rolen: two q-series for every component (proved), a conjecture for the negative coefficients (76 identities verified), proved for the forms of the paper and A₃ for every k (Theorem 146, Corollary 27; k = 2 also Theorem 145), open for the other components | [`docs/blr-components-theorems-v1.md`](docs/blr-components-theorems-v1.md) |
 | The partition result, for outside readers | [`docs/odd-even-partitions-note-v4.md`](docs/odd-even-partitions-note-v4.md) |
 | How it relates to other work (GGMW; dual false theta functions; 3d modularity; odd-even partitions and the Lost Notebook) | [Related work](#related-work), [`docs/related-ggmw.md`](docs/related-ggmw.md), [`docs/related-dual-false-theta.md`](docs/related-dual-false-theta.md), [`docs/related-arithmetic.md`](docs/related-arithmetic.md) |
 | Formulas to copy (LaTeX, Unicode, plain text, Mathematica) | [`docs/formulas.md`](docs/formulas.md) |
