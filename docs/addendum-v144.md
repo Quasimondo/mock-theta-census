@@ -2,7 +2,7 @@
 
 Session of 6 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v143.md`, which found the terms of the rules for F₁ and F₃ for every k (Observation M29, proved in v146) and left the middle components open.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v145/check_v144_145.py`, one script for v144 and v145, own code from the texts and from v101 §1, v105, v143; nothing from `middle.py` or `answers.py`; exact). Lemma P118 as polynomial identities (k ≤ 6, L ≤ 24). Corollary 21 (b), the part that Corollary 27 of v151 uses, in the strongest form available: the rules of F₁(k, ℓ), A₃(k, ℓ), F₃(k, ℓ) summed directly from the tuples of v101 (for A₃ with the lattice value Q^{j−c}u_{j−c} in place of Q^{j−c−1}u_{j−c−1}, which I derived from the definition of A_α in v105 and which agrees with the proof of (a)) equal the row sums Σ_ρ C_{ℓ,ρ}𝔑_{r,ρ} (r = 1, k, k + 1) and the cone sums −𝒩⁻_{(2k+1,β)}, +𝒩⁻_{(3,β)}, +𝒩⁻_{(1,β)}: k = 2, 3, 4, all ℓ, below Q⁵⁷, and k = 5, all ℓ, below Q²⁶ (against −𝒩⁻ for F₃ it fails). This also checks Corollary 27 of v151 end to end, from the rule to the cone. The proof of Corollary 21 (a) was read (linearity of the rule in the weight) and that of Lemma P118. Not checked: Observation M30 (b) for the middle series and (c), Corollary 21 (a) for weights other than 1, x.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **verified** (exact power series to the stated order; no proof), **derivation**, **interpretation**.
 

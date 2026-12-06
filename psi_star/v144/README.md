@@ -13,3 +13,5 @@ Script of `docs/addendum-v144.md` (the middle components: Observation M30, Corol
 The lattice values u_j and the cone sums 𝒩⁻ are computed as in `psi_star/v105/components.py`; the tuples of the rule as in `psi_star/v143/allk.py`.
 
 Run from inside this folder. Needs python-flint.
+
+Independent check (Claude Opus, 6 Dec 2026): in `psi_star/v145/check_v144_145.py` (see there and the note at the top of the addendum).

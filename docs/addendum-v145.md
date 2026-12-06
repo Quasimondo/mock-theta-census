@@ -2,7 +2,7 @@
 
 Session of 6 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v144.md`. The questions were taken from the open lists of v141 to v144; none of them is the main one.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v145/check_v144_145.py`, one script for v144 and v145, own code; nothing from `answers.py`; exact). Lemma P119: (a) through the order of u_{−κ} (see the check of v151: κ ≤ 83); (b) the integrality and the degree bound on 1980 polynomials X_L(r, s), k ≤ 6, L ≤ 21, −2 ≤ r ≤ k + 3. Theorem 141 (a): e₀ and e₀′ from the definitions of v101 against the closed form, and E as stated and ≥ 0, on 2803 tuples (k ≤ 5, m ≤ 6; without the term m·c it fails); (b), (c) read (the argument is the summability of a product of two families with orders ≥ s²/4 − const and ≥ κ/2), and (c) is tested through its consequence, Corollary 21 (b) of v144, with the rules summed from the tuples for k ≤ 5 (see the note on v144). Theorem 142 (a), the five product formulas for i < 12; (b), the six series Z_ℓ, ζ_ℓ with the definitions of v125 against the numerators of M(4,7), below Q⁶⁰; (c) through Corollary 21 (b) at k = 3. Corollary 22 (a) below Q⁶⁰; (b), (c) read. Not checked: Observation M31 (§4).
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **classical**, **verified** (exact power series to the stated order; no proof), **interpretation**.
 
