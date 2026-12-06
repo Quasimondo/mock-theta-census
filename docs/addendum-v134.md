@@ -20,7 +20,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 G and of `addendum-v131.m
 ## 0. Summary
 
 1. **Theorem 129 (proved; §1, §2).** (i) B_n(η) = (−Q; Q)_n for all n: (η_n, β_n) is a Bailey pair relative to 1. (ii) (Q)∞G₀ = Θ₁, (Q)∞G₁ = Θ₁ − QΘ₅, (Q)∞G₂ = (1 + Q)(Θ₁ − QΘ₅) − QΘ₃. (iii) (Q)∞ζ₁ = (Q⁴, Q¹⁰, Q¹⁴; Q¹⁴)∞, (Q)∞ζ₂ = (Q⁶, Q⁸, Q¹⁴; Q¹⁴)∞, (Q)∞ζ₃ = Q·(Q², Q¹², Q¹⁴; Q¹⁴)∞.
-2. **Part (b) of Observation M26 is proved from the definitions.** The first two columns are Theorems 127 and 128, the third is Theorem 129. The classical inputs are the Durfee rectangle identity and Jacobi's triple product. So all nine entries of the matrix 𝐙 of k = 3 are theta quotients, and its determinant is −1 (Theorem 126); the identity between theta series of v131 §3 Remark 3 holds without proviso.
+2. **Part (b) of Observation M26 is proved from the definitions.** The first two columns are Theorems 127 and 128, the third is Theorem 129. (A second proof of all nine formulas is Theorem 142 (b) of v145.) The classical inputs are the Durfee rectangle identity and Jacobi's triple product. So all nine entries of the matrix 𝐙 of k = 3 are theta quotients, and its determinant is −1 (Theorem 126); the identity between theta series of v131 §3 Remark 3 holds without proviso.
 3. **One pair for three identities.** ζ₂ = G₀, ζ₃ = G₀ − G₁ and ζ₁ = (1 + Q⁻¹)G₁ − Q⁻¹G₂, the last by the difference equation of C from v131. The sums G₁, G₂ come from η by Lemma P107, as in v132.
 4. **The pair itself** is proved as in v133: the recurrence (−Q; Q)_n = (1 + Qⁿ)(−Q; Q)_{n−1} becomes (Qⁿ + Q⁻ⁿ − 1)·η_n = (1 + Q⁻¹)·η′_n − Q⁻¹·η″_n, which is immediate from the closed forms.
 

@@ -24,7 +24,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 G (v125) and of `addendum
 1. **Lemma P107 (proved; §1).** If B_n(α) = R_n for all n, then B_n(α′) = Qⁿ·R_n for all n, where α′₀ = α₀ and α′_n = Q^{n²+n}T_n − Q^{n²−n}T_{n−1} with T_n = Σ_{k=0}^{n} Q^{−k²}α_k. So a Bailey pair (α, β_n) relative to 1 gives the Bailey pair (α′, Qⁿβ_n).
 2. **Theorem 127 (proved, given Theorem 128 of v133, which is the Bailey pair I(3); §2, §3).** (Q)∞Z₁ = A, (Q)∞Z₂ = B, (Q)∞Z₃ = C. These are the three formulas of Observation M26 (b) for Z_ℓ, hence the six formulas for the even and odd parts.
 3. **One input, since proved.** The pair I(3), B_n(α) = (−r; Q)_n with α of two terms, was taken from Slater's list as cited by ChatGPT when this addendum was written. It is proved in `addendum-v133.md` (Theorem 128). Slater's I(4) and a third pair with α″ of six terms follow from it by the lemma, for all n.
-4. **Part (b) of Observation M26.** For Z_ℓ it is Theorem 127 (with Theorem 128 of v133 for the pair), for ζ_ℓ it is Theorem 129 of v134 (Rogers' identities of modulus 14). With it the theta determinant of v131 §3 Remark 3 is a theorem.
+4. **Part (b) of Observation M26.** For Z_ℓ it is Theorem 127 (with Theorem 128 of v133 for the pair), for ζ_ℓ it is Theorem 129 of v134 (Rogers' identities of modulus 14). A second proof, from the recurrence of the finitized characters of M(3,4) and the Durfee rectangle identity, is Theorem 142 (b) of v145: the six parts of Z_ℓ and the three ζ_ℓ are the nine characters of M(4,7). With it the theta determinant of v131 §3 Remark 3 is a theorem.
 5. **Not done here.** The single products of period 28 (§4 Remark 3). A proof of I(3) is in v133, part (c) of the observation in v135.
 
 ---
