@@ -6,3 +6,5 @@ Script of `docs/addendum-v130.md` (Theorem 69 (b) of v74: the asymptotic series 
 - `run_log.txt` — complete output (half a minute).
 
 Run from inside this folder.
+
+Independent check (Claude Opus, 6 Dec 2026): `psi_star/v130/check_v129_130.py` (one script for v129, v130; six minutes; log `psi_star/v130/run_log_check_v129_130.txt`); see the note at the top of the addendum.
