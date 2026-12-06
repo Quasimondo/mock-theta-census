@@ -1,0 +1,93 @@
+# round 15d run log (concatenated runs; 6 Dec 2026)
+## m15.py a 300 100 (k = 2, 3 to Q^300; stopped during k = 4, which was rerun at Q^60 below)
+== 15d.1a Observation M15: k = 2, 3 to Q^300, k = 4 to Q^100 ==
+  phi_5, psi_2, phi_7, psi_4 equal the values printed in v105: (True, True, True, True)  [1s]
+  k=2 l=1 alpha=1: A and B checked  [14s]
+  k=2 l=1 alpha=3: A and B checked  [15s]
+  k=2 l=1 alpha=5: A and B checked  [15s]
+  k=2 l=2 alpha=1: A and B checked  [16s]
+  k=2 l=2 alpha=3: A and B checked  [16s]
+  k=2 l=2 alpha=5: A and B checked  [17s]
+  k=3 l=1 alpha=1: A and B checked  [138s]
+  k=3 l=1 alpha=3: A and B checked  [210s]
+  k=3 l=1 alpha=5: A and B checked  [312s]
+  k=3 l=1 alpha=7: A and B checked  [443s]
+  k=3 l=2 alpha=1: A and B checked  [608s]
+  k=3 l=2 alpha=3: A and B checked  [711s]
+  k=3 l=2 alpha=5: A and B checked  [858s]
+  k=3 l=2 alpha=7: A and B checked  [1029s]
+  k=3 l=3 alpha=1: A and B checked  [1240s]
+  k=3 l=3 alpha=3: A and B checked  [1366s]
+  k=3 l=3 alpha=5: A and B checked  [1516s]
+  k=3 l=3 alpha=7: A and B checked  [1728s]
+  k=4 l=1 alpha=1: A and B checked  [2276s]
+
+## m15.py a 600 10 2 (k = 2 to Q^600)
+== 15d.1a Observation M15: k = 2, 3 to Q^600, k = 4 to Q^10 ==
+  phi_5, psi_2, phi_7, psi_4 equal the values printed in v105: (True, True, True, True)  [0s]
+  k=2 l=1 alpha=1: A and B checked  [177s]
+  k=2 l=1 alpha=3: A and B checked  [179s]
+  k=2 l=1 alpha=5: A and B checked  [181s]
+  k=2 l=2 alpha=1: A and B checked  [184s]
+  k=2 l=2 alpha=3: A and B checked  [186s]
+  k=2 l=2 alpha=5: A and B checked  [189s]
+  12/12 identities hold; control (cone of beta - 2) wrongly agrees: False
+15d.1 results: {'a': True} (189s)
+
+## m15.py a 10 60 4 (k = 4 to Q^60)
+== 15d.1a Observation M15: k = 2, 3 to Q^10, k = 4 to Q^60 ==
+  phi_5, psi_2, phi_7, psi_4 equal the values printed in v105: (True, True, True, True)  [0s]
+  k=4 l=1 alpha=1: A and B checked  [94s]
+  k=4 l=1 alpha=3: A and B checked  [148s]
+  k=4 l=1 alpha=5: A and B checked  [198s]
+  k=4 l=1 alpha=7: A and B checked  [257s]
+  k=4 l=1 alpha=9: A and B checked  [337s]
+  k=4 l=2 alpha=1: A and B checked  [464s]
+  k=4 l=2 alpha=3: A and B checked  [538s]
+  k=4 l=2 alpha=5: A and B checked  [597s]
+  k=4 l=2 alpha=7: A and B checked  [665s]
+  k=4 l=2 alpha=9: A and B checked  [763s]
+  k=4 l=3 alpha=1: A and B checked  [907s]
+  k=4 l=3 alpha=3: A and B checked  [985s]
+  k=4 l=3 alpha=5: A and B checked  [1051s]
+  k=4 l=3 alpha=7: A and B checked  [1126s]
+  k=4 l=3 alpha=9: A and B checked  [1231s]
+  k=4 l=4 alpha=1: A and B checked  [1389s]
+  k=4 l=4 alpha=3: A and B checked  [1477s]
+  k=4 l=4 alpha=5: A and B checked  [1539s]
+  k=4 l=4 alpha=7: A and B checked  [1619s]
+  k=4 l=4 alpha=9: A and B checked  [1735s]
+  40/40 identities hold; control (cone of beta - 2) wrongly agrees: False
+15d.1 results: {'a': True} (1735s)
+
+## m15.py b
+== 15d.1b Theorem 113 (i), (ii) and Corollary 9, k = 2, 3, all alpha, to q^300 ==
+  k=2 l=1 alpha=1: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=2 l=1 alpha=3: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=2 l=1 alpha=5: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=2 l=2 alpha=1: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=2 l=2 alpha=3: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=2 l=2 alpha=5: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=3 l=1 alpha=1: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=3 l=1 alpha=3: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=3 l=1 alpha=5: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=3 l=1 alpha=7: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=3 l=2 alpha=1: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=3 l=2 alpha=3: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=3 l=2 alpha=5: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=3 l=2 alpha=7: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=3 l=3 alpha=1: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=3 l=3 alpha=3: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=3 l=3 alpha=5: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+  k=3 l=3 alpha=7: Thm 113 (i) True, (ii) True; Cor 9 A True, B True
+15d.1 results: {'b': True} (11s)
+
+## bp31.py
+== 15d.2 Lemma 3.1 (the two Bailey pairs), 234 identities (k = 2, 3, 4, all l, n <= 12): True
+15d.2 results: True
+
+## t110.py
+== 15d.3 Kronecker's identity, six random (Q, x, y), |Q| < |x|, |y| < 1: max rel. diff 1.64e-30
+   Theorem 110 (a): contour integral vs double sums, 3 Q x 4 j: max rel. diff 7.99e-30
+   residues at t = Q^{n+1}, n = 0, 1: max rel. diff 1.81e-31
+15d.3 results: True
