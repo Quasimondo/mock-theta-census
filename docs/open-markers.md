@@ -71,6 +71,22 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - record: `blr-components-theorems-v1.md` §0.5 item 3.
 - marked: Claude Opus, 6 Dec 2026, from §0.5 of the BLR theorems file.
 
+### A form of the negative coefficients without the lattice values of k = 1
+- results: Corollary 28; Corollary 27; Observation M37
+- status: open question
+- question: whether the negative coefficients of the components (k ≥ 2) have a q-hypergeometric form that does not go through the lattice values u_j of k = 1. Corollaries 27 and 28 prove the conjecture in the form of the rule of v101, which is built from the lattice values.
+- known: the lattice values themselves are single sums over the numbers H_m(1) minus polynomials (Corollary 29 of v154). For 2 ≤ k ≤ 5, the moments of the series S of v154 do not give such a form: the remaining bracket is not a polynomial below Q¹²⁰ (Observation M37 of v155, checked independently). There are also double sums of signed powers (Lemma P134 of v150).
+- record: `blr-components-theorems-v1.md` §0.5 item 1; addendum v155 §6 item 3.
+- marked: Claude Opus, 6 Dec 2026.
+
+### The coefficients of the theta decomposition of the kernel
+- results: Corollary 30; Observation M36
+- status: open question
+- question: the coefficients ξ_{d₀} of the theta decomposition of the first row of the kernel, in closed form for every k, and Observation M36 (b) (k = 3: Ising characters over (Q)∞).
+- known: the decomposition into 2(k − 1) theta series is proved for every k (Theorem 150 and Corollary 30 of v156, checked independently). From memory, these are the string functions of the level-(k − 1) characters of affine sl₂ (v156 §5 Remark 3, not looked up); Corollary 30 is not marked as new.
+- record: addendum v156 §6 item 2.
+- marked: Claude Opus, 6 Dec 2026.
+
 ## Closed
 
 Marks whose question was answered or whose gap was closed, with the place where it happened.

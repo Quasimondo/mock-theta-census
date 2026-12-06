@@ -10,6 +10,16 @@ LAB = r"[A-Za-zΑ-Ωα-ωΦΨ]?[0-9]*[A-Za-z]?[′']?"        # 89, P56, M8, L, 
 DECL = re.compile(r"\*\*" + KINDS + r" (" + LAB + r")(?=[ .*(:,])(.{0,400}?)\*\*")
 REF1 = re.compile(r"\b" + KINDS + r" (" + LAB + r")(?=[\s.,;:)(]|$)(?: \(([ivx]+|[a-e])\))?(?: of (v\d+))?")
 REFN = re.compile(r"\b(Theorems|Lemmas|Corollaries|Propositions|Observations|Conjectures) ((?:" + LAB + r")(?:(?:, | and | or |–)" + LAB + r")*)(?: of (v\d+))?")
+# "Theorem 5.1", "Corollary 1.8", "Theorem 14.3.7": numbers in other papers and books, not our Theorem 5, 1, 14. A dotted label
+# is a part of one of our results only where our result numbers its parts: labels with a letter prefix (Lemma P17.3,
+# Corollary B.3 of v63) and Theorem 48 (Theorem 48.1 to 48.4 in v65, v66). Checked against every dotted reference in the
+# addenda on 6 Dec 2026 (Claude Opus); add a label here if a later result numbers its parts.
+DOTTED_PARTS = {('Theorem', '48')}
+def ref1(text):
+    for m in REF1.finditer(text):
+        if re.match(r'\.\d', text[m.end(2):m.end(2) + 2]) and re.fullmatch(r'\d+', m.group(2)) and (m.group(1), m.group(2)) not in DOTTED_PARTS:
+            continue
+        yield m
 HEAD = re.compile(r"^#{1,4} ")
 def norm(lab): return lab.replace("'", "′")
 def status_of(paren, kind):
@@ -165,7 +175,7 @@ def later_sentences_removed(text, v):
 for nid, v, text in blocks:
     refs = []
     text = later_sentences_removed(text, v)
-    for m in REF1.finditer(text): refs.append((m.group(1), m.group(2), m.group(4)))
+    for m in ref1(text): refs.append((m.group(1), m.group(2), m.group(4)))
     for m in REFN.finditer(text):
         kind = KPL[m.group(1)]
         for lab in re.split(r', | and | or |–', m.group(2)): refs.append((kind, lab, m.group(3)))
@@ -181,7 +191,7 @@ for nid, v, text in blocks:
         if guess: guesses.add((nid, tgt))
 proves = set()
 for nid, v, seg in upgrades:
-    refs = [(m.group(1), m.group(2), m.group(4)) for m in REF1.finditer(seg)]
+    refs = [(m.group(1), m.group(2), m.group(4)) for m in ref1(seg)]
     for m in REFN.finditer(seg):
         refs += [(KPL[m.group(1)], lab, m.group(3)) for lab in re.split(r', | and | or |–', m.group(2))]
     for kind, lab, ofv in refs:
@@ -301,7 +311,8 @@ TOPICS = [(2, 9, 'ψ*: identities and laws'), (10, 17, 'The exact formula'), (18
           (68, 78, 'Laws on the theta group, cusps'), (79, 91, 'q-Borel sums: the family below the axis'),
           (92, 98, 'The Maass forms of BLR, k = 1'), (99, 108, 'BLR for general k: the components'),
           (109, 124, 'The remaining relation: double sums, tetrahedron'),
-          (125, 10**6, 'k ≥ 3: the collapse and the minimal-model characters')]
+          (125, 142, 'k = 3, 4: the collapse and the minimal-model characters'),
+          (143, 10**6, 'Every k: the proof, lattice values as moments')]
 # Addenda that belong to an earlier strand although they come later (audits and late proofs)
 TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',      # audit of v121–v124
                      127: 'The remaining relation: double sums, tetrahedron',      # note on v126
