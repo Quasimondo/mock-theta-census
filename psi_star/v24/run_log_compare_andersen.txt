@@ -1,0 +1,10 @@
+ok   V_{60,1} closed form = quadrature of the defining integral (1.26e-29)
+ok   1. Lemma 2.4, H^(5,1)(-1/tau) = sqrt(tau) rho(S) H^(5,1)(tau), tau = (0.25 + 0.9j): max error 1.72e-29 (entries up to 0.762)
+ok   1. Lemma 2.4, H^(5,2)(-1/tau) = sqrt(tau) rho(S) H^(5,2)(tau), tau = (0.25 + 0.9j): max error 1.2e-29 (entries up to 0.646)
+ok   1. Lemma 2.4, H^(5,1)(-1/tau) = sqrt(tau) rho(S) H^(5,1)(tau), tau = (-0.4 + 1.1j): max error 1.88e-29 (entries up to 0.785)
+ok   1. Lemma 2.4, H^(5,2)(-1/tau) = sqrt(tau) rho(S) H^(5,2)(tau), tau = (-0.4 + 1.1j): max error 1.33e-29 (entries up to 0.625)
+ok   2. on components 2 and 14 the coefficients of X(2 tau) and X((tau+1)/2) vanish
+ok   2. the coefficients of X(tau/2) give X(-1/sigma) = -[[c-, c+], [c+, -c-]]^(-1) X(sigma): the matrix of (Q2), three tau
+ok   3. completed (Q2) from the completions of Lemma 2.4, two sigma
+ok   3. its holomorphic part is (Q2) as quoted in v24, with L(1/5,10t), L(2/5,10t), two sigma
+ALL OK

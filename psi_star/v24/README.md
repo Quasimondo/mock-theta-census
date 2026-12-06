@@ -11,3 +11,5 @@ Python 3 with numpy and mpmath. Run from inside this folder: `sh run_all.sh > ru
   - e: the steps of the proof of Proposition M (bilinear forms, transformation formulas, eta identity).
 - `s3_real.py`: Theorem 17 on the unit circle, x = 1/X, double precision.
 - `common.py`, `a1_formula.py`, `c2_z1.py` (from v18), `n1_zroots.py` (from v22), `fad.py` (from v16), `run_all.sh`, `run_log.txt`.
+
+- `compare_andersen.py` (Claude Opus, 6 Dec 2026; 20 seconds): the law (Q2) of χ₀, χ₁ against Andersen–Anderson, arXiv:2509.02777, Lemma 2.4: the Weil-representation law of their two level-60 vectors (with the completion normalisation found by a fit, see the docstring), the reduction of ρ(S) to the matrix of (Q2), and the completed and holomorphic forms of (Q2). `run_log_compare_andersen.txt`.
