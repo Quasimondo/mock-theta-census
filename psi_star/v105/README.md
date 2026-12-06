@@ -14,3 +14,4 @@ Scripts of `docs/addendum-v105.md`.
 - `audit.py [ORD] [JMAX]` — audit of the proof of Theorem 113 and Corollary 9 (added 3 Dec 2026): 1. each specialised Bailey step separately as a power series, with the pairs of Lemma 3.1 of the paper; 2. the two bases and the symmetries of images and targets, symbolically; 3. the sets of Corollary 9 against the cones, for all components with k ≤ 8. `run_log_audit.txt` — output at the defaults.
 
 Needs python-flint and sympy.
+- `tried_bailey_a.py [n]` — the Bailey dual of Q^{−n}c_{2n}/(Q)_{2n} relative to a = Q^s, s = 0 … 3 (Claude Opus, 6 Dec 2026; a negative result: denser for s ≥ 1). `run_log_tried_bailey_a.txt` (about two minutes, sympy).
