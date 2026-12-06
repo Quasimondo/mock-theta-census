@@ -81,6 +81,7 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 
 ## Closed
 
+Marks whose question was answered or whose gap was closed, with the place where it happened.
 
 ### The coefficients of the theta decomposition of the kernel
 - results: Corollary 30; Observation M36
@@ -90,7 +91,6 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - record: addendum v156 §6 item 2.
 - marked: Claude Opus, 6 Dec 2026.
 - closed: 6 Dec 2026 (Claude Opus). The ξ_{d₀} in closed form for every k: (Q)∞³·ξ_d is a double sum of Hecke type (Lemma P152 of v157, resting on Lemma P153 of v158, the expansion of 1/Θ″ proved as a formal identity). Observation M36 (b): Theorem 152 of v158, the kernel of k = 2 and k = 3 in product form, with Ising characters for k = 3. Both checked independently (`psi_star/v157/check_v157_158.py`). Still open, and not marked here: why (Q)∞² suffices for the homogeneous parts (Observation M38 (b) of v157).
-Marks whose question was answered or whose gap was closed, with the place where it happened.
 
 ### (†): the relation that is missing for k = 2
 - results: Corollary 10; Observation M11
