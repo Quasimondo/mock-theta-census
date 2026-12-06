@@ -293,14 +293,23 @@ for n in nodes.values():
     n.pop('inferred', None)
     if it.get('basis') == 'proof': n['inferred'] = True
 print('status taken from the status table for', nfrom, 'of', len(nodes), 'results')
-# Topic lanes for the map: consecutive ranges of addenda (edit when a new strand starts; later addenda fall into the last lane)
+# Topic lanes for the map: consecutive ranges of addenda (edit when a new strand starts; later addenda fall into the last lane),
+# with single addenda moved to an earlier lane in TOPIC_OF_ADDENDUM
 TOPICS = [(2, 9, 'ψ*: identities and laws'), (10, 17, 'The exact formula'), (18, 29, 'The z-family, roots of unity'),
           (30, 42, 'State-integral matrix, SL₂(ℤ), sign twist'), (43, 50, 'Odd-even partitions'),
           (51, 56, 'The other side: false theta functions'), (57, 67, 'The sign twist below the axis'),
           (68, 78, 'Laws on the theta group, cusps'), (79, 91, 'q-Borel sums: the family below the axis'),
           (92, 98, 'The Maass forms of BLR, k = 1'), (99, 108, 'BLR for general k: the components'),
-          (109, 10**6, 'The remaining relation: double sums, tetrahedron')]
+          (109, 124, 'The remaining relation: double sums, tetrahedron'),
+          (125, 10**6, 'k ≥ 3: the collapse and the minimal-model characters')]
+# Addenda that belong to an earlier strand although they come later (audits and late proofs)
+TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',      # audit of v121–v124
+                     127: 'The remaining relation: double sums, tetrahedron',      # note on v126
+                     128: 'BLR for general k: the components',                     # φ_α, ψ_m of Theorem 113
+                     129: 'State-integral matrix, SL₂(ℤ), sign twist',             # Proposition Q (iv) of v30
+                     130: 'Laws on the theta group, cusps'}                        # Theorem 69 (b) of v74
 def topic_of(v):
+    if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:
         if a <= v <= b: return name
     return TOPICS[-1][2]

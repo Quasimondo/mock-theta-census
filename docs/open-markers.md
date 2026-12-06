@@ -63,6 +63,54 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - record: README, Open questions, "From exact formulas to asymptotic laws".
 - marked: Claude Opus, 4 Dec 2026, from the README.
 
+### (†): the relation that is missing for k = 2
+- results: Corollary 10; Observation M11
+- status: open question
+- question: the relation (†) for the six remainders ĉ under z ↦ −1/z. By Corollary 10 it is equivalent to the conjecture (M11) for the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ), so it is the k = 2 case of the main open problem of the Maass-forms part.
+- known: M11 verified to Q⁴⁰⁰ (★ of v104); the period route (Theorems 119–121) leads to an exact formula with a correction term, not to (†); the routes tried and dropped are listed in v103 §3, §4, v105 §6 and the handoff (block v103).
+- record: `blr-components-theorems-v1.md` §0.5 items 1, 2.
+- marked: Claude Opus, 6 Dec 2026, from §0.5 of the BLR theorems file.
+
+### The growth law away from one ray
+- results: Theorem 124; Corollary 14; Observation M22
+- status: open question
+- question: the law of Observation M22 (growth with the volume of the ideal tetrahedron) in the other directions and at the other cusps. Theorem 124 and Corollary 14 use one ray, arg x = arctan ½, which is enough for "not mock theta"; the law itself is proved on that ray only.
+- known: measured in other directions (v115); near the tangent no bound by absolute values exists (Observation M25).
+- record: `blr-components-theorems-v1.md` §0.5 item 3.
+- marked: Claude Opus, 6 Dec 2026, from §0.5 of the BLR theorems file.
+
+### The hypotheses of the valence bound (M14)
+- results: Theorem 116; Theorem 117
+- status: gap
+- question: the classical inputs are quoted from memory: that each term is a form on Γ(840) with trivial multiplier (level 420 for 15m² + 35s², 840 for 6m² + 70s²), that all SL₂(ℤ)-translates are holomorphic at ∞ (Lemma P86 needs this), and the valence bound itself.
+- known: the identities hold exactly to Q¹⁸⁵⁰⁰, beyond the bound Q¹⁸⁴³²; a numerical test of the modular behaviour was added in reply to a reviewer (Part 6 of the BLR file).
+- record: `blr-components-theorems-v1.md` §0.4 item 3.
+- marked: Claude Opus, 6 Dec 2026, from §0.4 of the BLR theorems file.
+
+### The classical formulas under Theorem 119
+- results: Theorem 119
+- status: gap
+- question: the transformation formulas of η and of the unary theta series, and the linear independence of the 17 theta series, are quoted from memory.
+- known: Observation M16 (the intertwining) holds to 80 digits at three points (v108) and to 45 digits in the independent check.
+- record: `blr-components-theorems-v1.md` §0.4 item 4.
+- marked: Claude Opus, 6 Dec 2026, from §0.4 of the BLR theorems file.
+
+### M29 beyond the proved cases
+- results: Theorem 140; Observation M29; Corollary 20
+- status: open question
+- question: Observation M29 (the terms of the rule are bilinear in finitized characters) for every k. Theorem 140 proves it for k = 2 and for F₁ with k = 4; Corollary 20 (one coefficient matrix, the characters of M(k+1, 2k+1), for F₁ and F₃) rests on it and on the summability of the terms, shown for k = 4 only (Theorem 136 (a)).
+- known: M29 exact for 2 ≤ k ≤ 7 (v143) and in the independent check for k ≤ 8 (15182 cases).
+- record: addendum v143, the status of M29 and Corollary 20.
+- marked: Claude Opus, 6 Dec 2026. Observation M30 of v144 is not marked: it is new, open by its status, and nothing beyond that is known yet.
+
+### The remainders for k ≥ 3
+- results: Theorem 125; Theorem 136
+- status: open question
+- question: the remainders 𝒞\* of k = 3 and the analogue of (†); a proof that the collapse holds for every k; the convergence of the rule as a formal power series for k ≥ 5 (verified, not proved; proved for F₁(3, ℓ), F₃(3, ℓ) in Step 6 of Theorem 125 and for k = 4 in Theorem 136 (a)).
+- known: the homogeneous parts are identified for k = 3 (Theorems 126–130) and k = 4 (Theorems 131–139).
+- record: `blr-components-theorems-v1.md` §0.4 item 5, §0.5 item 6.
+- marked: Claude Opus, 6 Dec 2026, from §0.4, §0.5 of the BLR theorems file.
+
 ## Closed
 
 Marks whose question was answered or whose gap was closed, with the place where it happened. None yet.
