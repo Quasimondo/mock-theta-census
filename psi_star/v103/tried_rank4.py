@@ -16,8 +16,8 @@
 #      Equal cones would give difference 0.
 #   5. Control: Theta_A - Theta_B(all terms) = (Q)inf C*, dense with coefficients <= 10 as in v103.
 # Result: 1-3 fit; 4 fails badly (difference dense, larger than either side). The boundary vectors of the cone of T
-# are (1, +-1, 0, 0), those of the B cones after M are (11, 10, 1, 3) and (-11, -10, 1, -3). Only M itself is ruled
-# out, not M composed with an automorphism of <5,-7,3,10> (an infinite group).
+# are (1, +-1, 0, 0), those of the B cones after M are (11, 10, 1, 3) and (-11, -10, 1, -3). No automorphism of
+# <5,-7,3,10> (not even a real isometry) can repair this: B(c1,c2)^2/(B(c1,c1)B(c2,c2)) is 36 for A and 16 for B (part 6).
 from fractions import Fraction as F
 from itertools import product
 import math, sys
@@ -119,3 +119,7 @@ for l in (1, 2):
     print(f'   l = {l}: 2(Q)inf C*: {stats(C)}')
 print('cone boundary vectors: A (1,1,0,0), (1,-1,0,0); B after M:',
       [[sum(M[i][j]*v[j] for j in range(4)) for i in range(4)] for v in ((1, -1, 0, 0), (1, 1, 0, 0))])
+B_ = lambda u, v: sum(d*x*y for d, x, y in zip(DA, u, v))
+ca, cb = ((1, 1, 0, 0), (1, -1, 0, 0)), ((11, 10, 1, 3), (-11, -10, 1, -3))
+inv = lambda c: F(B_(c[0], c[1])**2, B_(c[0], c[0])*B_(c[1], c[1]))
+print('6. angle invariant B(c1,c2)^2/(B(c1,c1)B(c2,c2)) of the two cones:', inv(ca), 'against', inv(cb), '-> no isometry maps one cone to the other')
