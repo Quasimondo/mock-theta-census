@@ -1,0 +1,21 @@
+ok   1. Lemma P131 (i), j <= 5, |d| <= 9, below Q^40
+ok   2. Lemma P131 (ii), |N| <= 12, j <= 3, below Q^40 (from theta_N of Lemma P123)
+ok   3. Lemma P132, -15 <= m <= 25, below Q^50
+ok   4a. T1 T2 - Q T3 T4 = (Q)inf^2 below Q^50
+ok   4a control: T1 T2 + Q T3 T4 is not (Q)inf^2
+ok   4b. Lemma P133, -15 <= m <= 25, below Q^50
+ok   5. Theorem 118: (Q)inf (z10, z00, z01, z11) = (T1, T2, T3, T4) below Q^300
+ok   6. Lemma P134, P = 3..11, 70 components, below Q^60
+ok   6 control: weight 1 on the edge fails for every component
+ok   7a. u0 from the cone sum = 1/2 (Q)inf sum Q^ab/(Q)_{a+b-1} (F2) below Q^300
+ok   7b. Lemma P131 (iii): (Q)inf (u+, u-, w+, w-, v+, v-) = -1/2 (G00, Q^1/4 G01, Q^-1/4 G11, Q^1/2 G10, Q G20, Q^5/4 G21) below Q^45
+ok   8a. Theorem 145: F1(2,1) by Theorems 111, 114 = cone sum, below Q^297
+ok   8a. Theorem 145: F1(2,2) by Theorems 111, 114 = cone sum, below Q^297
+ok   8a. Theorem 145: Q A3(2,1) by Theorems 111, 114 = cone sum, below Q^297
+ok   8a. Theorem 145: Q A3(2,2) by Theorems 111, 114 = cone sum, below Q^297
+ok   8a. Theorem 145: Q2 F3(2,1) by Theorems 111, 114 = cone sum, below Q^297
+ok   8a. Theorem 145: Q2 F3(2,2) by Theorems 111, 114 = cone sum, below Q^297
+ok   8a control: F1(2,1) against -N(5,1) fails
+ok   8b. Corollary 26 (b): (star) u+ below Q^297
+ok   8b. Corollary 26 (b): (star) u- below Q^297
+ALL OK

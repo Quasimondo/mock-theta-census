@@ -15,3 +15,5 @@ Needs python-flint. Exact arithmetic. Each step of the proof is checked on its o
 | 5 | Lemma P131 (iii): the six single sums over the lattice values against the double sums Gamma_{j,eps} |
 | 6 | Theorem 145: the six rules, by the formulas of Theorems 111, 114 from the lattice values, against the cone sums of k = 2 |
 | 7 | Lemma P134: for P = 3, 5, 7, 9, 11 and every component, the terms a >= b >= 0 of the double sum against the points of the cone, one by one, with signs and weights |
+
+Independent check (Claude Opus, 6 Dec 2026): `check_v150.py` (own code, exact; `python3 check_v150.py 300`, 7 seconds; log `run_log_check_v150.txt`): Lemmas P131–P134 and Theorem 145 each on its own, with controls; see the note at the top of the addendum.
