@@ -12,3 +12,4 @@ Scripts of `docs/addendum-v103.md`.
 - `appell.py` — the Appell–Lerch form of (Q)∞²θ(t²)/θ(t)² (mpmath). `run_log_appell.txt`.
 - `check_v98_103.py` — independent check of v98–v102 by the second model; `check_v98_103_log.txt`.
 - `check_v103.py` — independent check of v103 itself by the second model (Claude Opus), own code: the rule with formal u, the M14 table, the three-term relation on the lattice values, the split, the remainder by steps, k = 3 (15 seconds); `run_log_check_v103.txt`.
+- `tried_rank4.py [order]` — a route to M11 for k = 2 that does not work (Claude Opus, 6 Dec 2026): the rank-4 equivalence of ⟨5, −7, 3⟩ + ⟨10⟩ and ⟨3, −5, 35⟩ + ⟨2⟩ over ℤ. Determinant, signs, cosets and the constants fit; the cones do not (a negative result, recorded so that it is not tried again). `run_log_tried_rank4.txt` (under a second).
