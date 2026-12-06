@@ -2,7 +2,7 @@
 
 **Research announcement. Draft v3, 6 December 2026.**
 
-Mario Klingemann (direction), with AI models: the proofs were written by Claude (Anthropic); the numerical statements were rechecked by a second model (Claude Opus) with separate code, in several adversarial rounds whose reports are in the repository.
+Mario Klingemann (direction), with AI models: the proofs were written by Claude Fable 5.2 (Anthropic); the numerical statements were rechecked by a second model, Claude Opus 5.5, with separate code, in several adversarial rounds whose reports are in the repository.
 
 **Status of this draft.** Every proof behind this announcement was written by an AI model. None has been verified by a mathematician. "Proved" below means that a complete argument is written in the repository; it does not mean refereed. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: [github.com/Quasimondo/mock-theta-census](https://github.com/Quasimondo/mock-theta-census).
 

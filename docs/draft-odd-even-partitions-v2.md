@@ -2,7 +2,7 @@
 
 **Research announcement of three conjectures. Draft v2, 6 December 2026.** (The text follows the note `docs/odd-even-partitions-note-v4.md` of 30 November 2026 in the repository; the statements and numbers are unchanged.)
 
-Mario Klingemann (direction), with AI models: the mathematics and the text were produced by Claude (Anthropic); a second AI instance (Claude Opus) recomputed part of the numbers with its own code and attacked the statements; its reports are in the repository.
+Mario Klingemann (direction), with AI models: the mathematics and the text were produced by Claude Fable 5.2 (Anthropic); a second model, Claude Opus 5.5, recomputed part of the numbers with its own code and attacked the statements; its reports are in the repository.
 
 **Status of this draft.** The three main statements are conjectures. They are derived formally, without error bounds, and agree with the exact values of OE(n) for n up to 40 001 to all the digits one can hope for. Only the identities of §4 are proved, in the sense that complete arguments are written in the repository; no proof has been verified by a mathematician. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: [github.com/Quasimondo/mock-theta-census](https://github.com/Quasimondo/mock-theta-census).
 
