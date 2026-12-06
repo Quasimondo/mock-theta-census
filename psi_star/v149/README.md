@@ -24,3 +24,5 @@ Needs python-flint. Exact arithmetic. Each step of the proof is checked on its o
     python3 check_v149.py [N]      # independent check by the second model (Claude Opus); N = 160: 26 seconds, N = 300: 5 minutes
 
 `check_v149.py`: own code, every lemma of §2 to §4 and Corollary 25, Lemma P130 point by point, Theorem 144 through the double sums for kappa <= 24; logs `run_log_check_v149.txt`, `run_log_check_v149_300.txt`.
+
+`check_chen_yin.py` (Claude Opus, 6 Dec 2026; under a second): Lemma 2.5 and (2.15) of Chen–Yin, arXiv:2610.00967, exactly below q^160; log `run_log_chen_yin.txt`. Pointer in v149 §7 item 2.

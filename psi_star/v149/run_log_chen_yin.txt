@@ -1,0 +1,2 @@
+ok   Lemma 2.5: the pair with constant beta_n = -1 and the partial pentagonal sums T_n, n <= 20, below q^160
+ok   (2.15): S_(r,j) = -q^(2(r-j)) (q)_inf E^o_(r,j), r = 2, 3, all j, below q^160
