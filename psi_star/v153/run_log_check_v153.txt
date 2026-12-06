@@ -1,0 +1,17 @@
+ok   1. weights from v105: psi_1 = 1, psi_2 = 1 + 1/x, phi_3 = 1, phi_5 = 1/x + (1 - x)/q
+ok   2. Lemma P144: m_n(1/Q) = Q^(n+1) gamma_(n+1) - Q^n gamma_n, n <= 6 (phi from v105)
+ok   3. Lemma P141 (i): the divided difference of H_kappa, kappa <= 10
+ok   4. Lemma P143 (i): the symmetries of b_beta and the values of c(m), k <= 5
+ok   4. Lemma P143 (ii): W(a) = 2 N^-_{(P-2a, beta)}, 0 <= a <= k, k <= 5, below Q^30
+ok   4. Lemma P143 (iii): W(P-a) - W(a) = 2([l >= a+1] + [l >= a]), 1 <= a <= k, k <= 5, below Q^30
+ok   4 control: the constant is not zero where stated
+ok   4. Lemma P143 (iv) at n = 0: w_c(0) = 2 s^-1 [c >= k - l], c < k, k <= 5
+ok   5. Theorem 148, k = 2: rule(A_alpha(k,l)) from the tuples = +N^- - sum Q^{i(d-i)}, all 6 components, below Q^48
+ok   5 control, k = 2: without the polynomial it fails where there is one
+ok   5. Theorem 148, k = 3: rule(A_alpha(k,l)) from the tuples = +N^- - sum Q^{i(d-i)}, all 12 components, below Q^48
+ok   5 control, k = 3: without the polynomial it fails where there is one
+ok   5. Theorem 148, k = 4: rule(A_alpha(k,l)) from the tuples = +N^- - sum Q^{i(d-i)}, all 20 components, below Q^48
+ok   5 control, k = 4: without the polynomial it fails where there is one
+ok   5. Theorem 148, k = 5: rule(A_alpha(k,l)) from the tuples = +N^- - sum Q^{i(d-i)}, all 30 components, below Q^48
+ok   5 control, k = 5: without the polynomial it fails where there is one
+ALL OK

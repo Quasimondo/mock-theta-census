@@ -2,7 +2,7 @@
 
 Session of 6 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v152.md`. Task: the series A_α with α ≥ 5 (v152 §4).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v153/check_v153.py`, own code from the text and from the definitions of v105 §1, v101 §1, v144 and v151; nothing from `afamily.py`; the closed forms of Lemma P104 are not used, φ_α is computed as the preimage under 𝒯₁ by solving the interpolation problem of v105; 44 seconds). **Theorem 148** end to end: rule(A_α(k, ℓ)) summed from the tuples of v101 for F₃ with the weight φ̃_α (Q^{j−c−1}u_{j−c−1} replaced by Σ_i φ̃_{α,i}Q^{j−c−i}u_{j−c−i}) equals +𝒩⁻_{(α,β)} − Σ_{i=1}^{d−1} Q^{i(d−i)} for all components of k = 2, 3, 4, 5 (68 identities) below Q⁴⁸ (without the polynomial it fails wherever there is one). With Theorem 147 (checked in v152) this is Corollary 28 for k ≤ 5. Lemma P141 (i) symbolically for κ ≤ 10; Lemma P143 (i) for k ≤ 5; (ii) and (iii) as series below Q³⁰ for k ≤ 5, all ℓ and a (the constants 2([ℓ ≥ a + 1] + [ℓ ≥ a]) are exactly what remains); (iv) at n = 0; Lemma P144 for n ≤ 6 with φ from v105. The proofs were read: the adjoint of the divided difference (Lemma P141 (ii) via the expansion of z^N + z^{−N}), Lemma P142 (ii), (iii) (the product of Lemma P136 at z/s and sz, with E(z)(z/s)∞(Qs/z)∞ = −z/s and the quasi-periodicity of B_β), the comparison of the sums over n in Lemma P143 (iii), the telescoping of Lemma P144, and the cancellation in pairs a, P − a in the proof of Theorem 148. Not checked separately: Lemma P141 (ii), (iii) and Lemma P142 (i), (iii), which enter through the end-to-end test. A slip of my own: the first comparison for k = 3 failed in the last retained order, because Q^{−κ}u_{−κ} loses the top κ orders of a truncated u_{−κ}; compared below two thirds of the working order, all agree.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **classical**, **verified**.
 
@@ -154,7 +154,7 @@ So the first part is −s⁻¹(𝒩⁻_{(α,β)} + θ_j), and θ_j = [d ≥ 1].
 
 **Corollary 28 (proved, given Theorem 147 of v152 and Theorem 148).** For every k ≥ 2 Observation M15 of v105 holds for all 2k(k+1) series A_α(k, ℓ), B_α(k, ℓ), and Observation M30 (a), (b) of v144 holds for every component.
 
-*What the whole chain is.* (1) The rule of v101 for a series is a multiple sum with the lattice values of k = 1 in place of the divergent sums; (2) it collapses to the matrix C of characters of M(k+1, 2k+1) times single sums over the lattice values with finitized characters of M(k, k+1) (Theorems 141, 143, Corollary 21); (3) the lattice values are moments against Θ·E·L (Theorem 144); (4) the weights of the series act as characters of sl₂ up to the three-term relation (Lemmas P139, P140); (5) the finitized characters against Θ give theta series (Lemma P135), and the matrix C makes a product of two theta series out of them (Lemmas P136, P142); (6) the double sums that remain fold onto the cones (Lemmas P134, P143). Of these, this addendum is not yet checked by the second instance.
+*What the whole chain is.* (1) The rule of v101 for a series is a multiple sum with the lattice values of k = 1 in place of the divergent sums; (2) it collapses to the matrix C of characters of M(k+1, 2k+1) times single sums over the lattice values with finitized characters of M(k, k+1) (Theorems 141, 143, Corollary 21); (3) the lattice values are moments against Θ·E·L (Theorem 144); (4) the weights of the series act as characters of sl₂ up to the three-term relation (Lemmas P139, P140); (5) the finitized characters against Θ give theta series (Lemma P135), and the matrix C makes a product of two theta series out of them (Lemmas P136, P142); (6) the double sums that remain fold onto the cones (Lemmas P134, P143). All of them, this addendum included, have been checked by the second instance (the notes at the top of v143 to v153; this one on the day it was written).
 
 ---
 
@@ -190,7 +190,7 @@ Part 5 is the statement that v144 had verified (Observation M30 (b) for 𝔐³_�
 
 ## 7. Open
 
-1. A check of this addendum by the second instance.
+1. A check of this addendum by the second instance: done the same day (note at the top).
 2. A search of the literature for Theorems 146 to 148 and for Lemmas P135, P139, P141 to P143.
 3. What the theorem says about the Maass forms: the negative coefficients of every component are now two q-hypergeometric multiple sums over the lattice values of k = 1; whether the lattice values themselves can be removed (a series without them) is not known.
 4. Observation M33 (M34 (b)), Observation M36 (a), and the items of §0.5 of the theorems document that do not concern the conjecture.

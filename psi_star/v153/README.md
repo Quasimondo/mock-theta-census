@@ -14,3 +14,5 @@ Needs python-flint. Exact arithmetic. Each step of the proof on its own:
 | 3 | Lemma P143: the double sums calW(a) against the cone sums; calW(P - a) - calW(a) as series; w_c(0) |
 | 4 | Lemma P144: the values m_n(1/Q) from the closed form of phi_alpha; the telescoping step |
 | 5 | Theorem 148 from the definitions: lattice values of all indices by the three-term relation from the cone sums of k = 1, the sums M^3_rho[phi_alpha], the matrix C, against the cone sums of k and the polynomial |
+
+Independent check (Claude Opus, 6 Dec 2026): `check_v153.py` (own code; `python3 check_v153.py 72 2,3,4,5`, 44 seconds; log `run_log_check_v153.txt`); see the note at the top of the addendum.
