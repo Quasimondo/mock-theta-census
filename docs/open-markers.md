@@ -79,16 +79,17 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - record: `blr-components-theorems-v1.md` §0.5 item 1; addendum v155 §6 item 3.
 - marked: Claude Opus, 6 Dec 2026.
 
+## Closed
+
+
 ### The coefficients of the theta decomposition of the kernel
 - results: Corollary 30; Observation M36
-- status: open question
+- status: closed
 - question: the coefficients ξ_{d₀} of the theta decomposition of the first row of the kernel, in closed form for every k, and Observation M36 (b) (k = 3: Ising characters over (Q)∞).
 - known: the decomposition into 2(k − 1) theta series is proved for every k (Theorem 150 and Corollary 30 of v156, checked independently). From memory, these are the string functions of the level-(k − 1) characters of affine sl₂ (v156 §5 Remark 3, not looked up); Corollary 30 is not marked as new.
 - record: addendum v156 §6 item 2.
 - marked: Claude Opus, 6 Dec 2026.
-
-## Closed
-
+- closed: 6 Dec 2026 (Claude Opus). The ξ_{d₀} in closed form for every k: (Q)∞³·ξ_d is a double sum of Hecke type (Lemma P152 of v157, resting on Lemma P153 of v158, the expansion of 1/Θ″ proved as a formal identity). Observation M36 (b): Theorem 152 of v158, the kernel of k = 2 and k = 3 in product form, with Ising characters for k = 3. Both checked independently (`psi_star/v157/check_v157_158.py`). Still open, and not marked here: why (Q)∞² suffices for the homogeneous parts (Observation M38 (b) of v157).
 Marks whose question was answered or whose gap was closed, with the place where it happened.
 
 ### (†): the relation that is missing for k = 2
