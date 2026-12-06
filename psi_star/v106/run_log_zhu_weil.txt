@@ -1,0 +1,7 @@
+ok   L1: Theorem 7.2 (rho = delta_(aw,v) mu(a,c) e(abQ(w))) for two random A with N | c, 4 x 5 entries
+ok   L1: A in Gamma(840) acts as the identity, two random A
+ok   L2: Theorem 7.2 (rho = delta_(aw,v) mu(a,c) e(abQ(w))) for two random A with N | c, 4 x 5 entries
+ok   L2: A in Gamma(840) acts as the identity, two random A
+  control, A in Gamma(420) \ Gamma(840) = (841, -1061340, 420, -530039): rho_(w,w) for L1 = 1.000000+0.000000j
+  control, A in Gamma(420) \ Gamma(840) = (841, -1061340, 420, -530039): rho_(w,w) for L2 = -0.000000-0.000000j
+ALL OK
