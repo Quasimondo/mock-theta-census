@@ -1,3 +1,4 @@
 - `check_shi_wang.py` (Claude Opus, 6 Dec 2026; a second): (3.146) and (1.28) of Shi–Wang, arXiv:2607.23257v3, exactly below q^200; `run_log_shi_wang.txt`.
 - `check_andersen_anderson.py` (Claude Opus, 6 Dec 2026; 3 seconds): the exact formulas of Andersen–Anderson, arXiv:2509.02777, for f (order 3), φ₀ (order 5), F₀ (order 7), cut at c ≤ 600, against the coefficients for n ≤ 10; `run_log_andersen_anderson.txt`.
 - `check_cui_gu_hou_su2022.py` (Claude Opus, 6 Dec 2026; about a minute): Theorems 1.3–1.7 of Cui–Gu–Hou–Su, J. Math. Anal. Appl. 515 (2022) 126459, numerically at q = 0.31, x = 0.43 + 0.27i (errors 10⁻²² or smaller), and Andrews' Abel limit (1.11); `run_log_cui_gu_hou_su2022.txt`.
+- `check_cui_gu2021.py` (Claude Opus, 6 Dec 2026; about a minute): Theorems 1.3–1.9 of Cui–Gu, Adv. Appl. Math. 131 (2021) 102267, numerically, and the census ids 2773, 3319 as E₃/(1 − q), E₂/(1 − q); `run_log_cui_gu2021.txt`.
