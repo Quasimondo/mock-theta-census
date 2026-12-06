@@ -1,0 +1,14 @@
+ok   A = B: the formal series of the definition (kappa < 70) equals the Laurent expansion of N/Theta'' (quadrature, 160 nodes), k <= 5, |d| <= 6, Q = 0.3, 0.15 (max diff 3.33e-40)
+ok   Theorem 150: xi_(d+2(k-1)) = Q^(d+k-1) xi_d from the quadrature, k <= 5, all rho, |d| <= 3(k-1)+4: 750 cases, to 1e-30
+ok   Theorem 150: xi_-d = xi_d, and xi_d = 0 unless d = rho - 1 mod 2
+ok   k = 1: X_(1,1) = 1
+ok     control: with Q^(d+k) in place of Q^(d+k-1) it fails
+ok   Lemma P149 (ii): N(+-s^m) = 0 exactly below Q^200, k <= 12, every rho, |m| <= 4
+ok   (R N): N_(d+2(k+1)) = Q^(d+k+2) N_d, k <= 12, |d| <= 40; (R Theta) for |c| <= 50
+ok   Theorem 150 exactly from the definition below Q^14: k = 2..4, every rho, |d| <= 2 (45 cases)
+ok   Corollary 30 (d): ord Y_kappa(r, rho) >= (kappa - r + 1)^2/(4(k-1)) - C, 2 <= k <= 5, r <= k+1, kappa <= 40 (1319 polynomials, equality in 704)
+ALL OK
+
+real	1m39.126s
+user	1m38.497s
+sys	0m0.053s
