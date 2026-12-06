@@ -20,3 +20,7 @@ Needs python-flint. Exact arithmetic. Each step of the proof is checked on its o
 | 9 | Theorem 144 against the lattice values from the cone sums and the three-term relation |
 | 10 | Corollary 25 (Lemma P80 of v102 against Theorem 144) |
 | 11 | the second form of x_m (section 6, Remark 2) |
+
+    python3 check_v149.py [N]      # independent check by the second model (Claude Opus); N = 160: 26 seconds, N = 300: 5 minutes
+
+`check_v149.py`: own code, every lemma of §2 to §4 and Corollary 25, Lemma P130 point by point, Theorem 144 through the double sums for kappa <= 24; logs `run_log_check_v149.txt`, `run_log_check_v149_300.txt`.

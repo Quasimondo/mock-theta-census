@@ -2,7 +2,7 @@
 
 Session of 6 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v148.md`, whose open item 1 it settles. Task: find the proofs of (α), (β), (γ) of Lemma P125.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v149/check_v149.py`, own code from the text and from v103, v148; nothing from `proof.py`; 26 seconds below Q¹⁶⁰, 5 minutes below Q³⁰⁰). The proof was read step by step (the index shift and the summation by parts in Lemma P127 (ii), the two sums in the proof of Theorem 144, the use of Lemma P129 with c = −2) and found complete. Checked exactly: Lemma P126 (i) against Θ expanded from the product (not from the triple product), (ii) for m ≤ 12 with the zero for the other parity, (iii); (C) as an identity of polynomials for m, j ≤ 18; Lemma P127 (i) from the definition of x_m for m ≤ 12, (ii) for m ≤ 62 below Q¹⁶⁰ (with 1 in place of 2 it fails), (iii) for i ≤ 14; Lemma P128 (i) (q-Mehler) at two points to 25 digits; Lemma P129 both ways for κ ≤ 17 with random series (a perturbed sequence fails); Lemma P128 (ii) and the relation for G_i for i ≤ 32 with ỹ = −2u from the cone sums (with 3 in place of 2 it fails); Lemma P130 point by point: the 872 terms with exponent below Q⁴⁰⁰ land one to one on the cone points of P₁ and Q·P₃ with the same exponent, sign and weight, and every cone point below that bound is hit; Theorem 144 through Corollary 24 (i) of v148 for κ ≤ 24 below Q³⁰⁰ (with τ(N − 2) of the wrong sign it fails); Corollary 25 for κ ≤ 12 below Q³⁰⁰. Not checked: §6 Remark 2.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **classical** (with a proof here where it says so), **verified**, **derivation**.
 

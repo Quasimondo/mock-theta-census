@@ -1,0 +1,20 @@
+ok   Lemma P126 (i): product = sum (-1)^k Q^(k(k-1)/2)(1+Q^k) z^(2k), |k| <= 26, below Q^300
+ok   Lemma P126 (ii): CT[Theta H_m z^(m+2j)] from the product, m <= 12; zero for N of the other parity
+ok   Lemma P126 (iii): the product forms of e_(m,j)
+ok   (C): e_(m+2,j-1) + Q^(m+j) e_(m,j) = (Q)_m([m+j-1; j-1] + Q^(m+3j)[m+j; j]), m, j <= 18 (exact polynomials)
+ok   Lemma P127 (i): x_m from the definition = Q^m sum_j (-1)^j Q^(j(j+1)/2) e_(m,j) gamma_(m+2j), m <= 12
+ok   Lemma P127 (ii): x_(m+2) = Q^(m+2) x_m + 2 Q^(m+2) (Q)_m phi_m(1), m <= 62, below Q^300
+ok     control: 1 in place of 2 fails
+ok   Lemma P127 (iii): sum_(m>=i) [m; i] Q^m phi_m(1) = Q^i, i <= 14
+ok   Lemma P128 (i): q-Mehler at two points, 25 digits (H, h from their three-term relations)
+ok   Lemma P129: relation for v <=> relation for B, and the inverse formula, kappa <= 17, three random cases
+ok     control: a perturbed v breaks the relation for B
+ok     x_m by the incremental form agrees with Lemma P127 (i) for m <= 12
+ok   Lemma P128 (ii): G_i = sum_l x_(i+l)/(Q)_l, y~ = -2u from the cone sums, i <= 32, below Q^300
+ok     G_(i+2) + Q^(i+2) G_(i+1) - Q^(i+2) G_i = 2 Q^(i+2) (Q)_i, i <= 30
+ok     control: 3 in place of 2 fails
+ok   Lemma P130: the folding a >= b onto the cones, one to one, exponents, signs, weights; 872 points below Q^400
+ok   Theorem 144: y~_k = Q^(k/2) sum_m [k; m] sum_(a,b) Q^(ab+n/2) theta_(n+k-2m) = -2u_(-k), k <= 24, below Q^300
+ok     control: tau(N-2) with the wrong sign fails
+ok   Corollary 25: Q^k (Q)_inf sum gamma_n (Q^n/(Q)_(k+n) - 1/(Q)_(k-n)) = -y~_k, k <= 12, below Q^300
+ALL OK
