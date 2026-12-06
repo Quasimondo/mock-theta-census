@@ -126,7 +126,16 @@ def main():
     ap.add_argument("--library", default="docs/library.md")
     ap.add_argument("--out", default="literature_candidates.md")
     ap.add_argument("--min-score", type=int, default=2)
+    ap.add_argument("--cache", default="literature_cache.json",
+                    help="raw results are stored here; with --rerank they are read back")
+    ap.add_argument("--rerank", action="store_true",
+                    help="no network: re-score and rewrite the list from the cache (after editing keywords or the threshold)")
     a = ap.parse_args()
+    if a.rerank:
+        c = json.load(open(a.cache, encoding="utf-8"))
+        anchors, neg, unresolved = c["anchors"], c["neg"], c["unresolved"]
+        cand = {pid: {"p": v["p"], "via": set(v["via"])} for pid, v in c["cand"].items()}
+        return write(a, anchors, neg, unresolved, cand)
     s2 = S2(a.key)
 
     print("resolving anchors ...")
@@ -167,6 +176,13 @@ def main():
         for p in cites:
             add(p, f"cites: {title[:50]}")
 
+    json.dump({"anchors": anchors, "neg": neg, "unresolved": unresolved,
+               "cand": {pid: {"p": c["p"], "via": sorted(c["via"])} for pid, c in cand.items()}},
+              open(a.cache, "w", encoding="utf-8"))
+    write(a, anchors, neg, unresolved, cand)
+
+
+def write(a, anchors, neg, unresolved, cand):
     lib_ids, lib_titles = library_index(a.library)
     rows, known = [], []
     for pid, c in cand.items():
@@ -200,8 +216,6 @@ def main():
         f.write("\n## Already in docs/library.md\n\n")
         for r in sorted(known, key=lambda r: -r[0]):
             f.write(fmt(*r))
-    json.dump({pid: {"title": c["p"].get("title"), "via": sorted(c["via"])} for pid, c in cand.items()},
-              open(Path(a.out).with_suffix(".json"), "w"), indent=1)
     print(f"wrote {a.out} ({sum(1 for r in rows if r[0] >= a.min_score)} new above the threshold)")
 
 
