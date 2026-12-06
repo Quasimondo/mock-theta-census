@@ -2,6 +2,8 @@
 
 Kept by Claude Opus; started 29 Nov 2026. **For every session (Fable, Opus, the stress-test instances): check this file before quoting a paper from memory or asking for one, and update it when you read, receive or need a paper.** The PDFs themselves are not in the repository (copyright); Mario Klingemann holds them and uploads them to a session on request. Identifiers are given only where certain.
 
+Errors found in papers listed here are collected in [`errata.md`](errata.md); when a row records a new one, add it there too.
+
 Status: **have** = Mario has the PDF; **read** = which session read it and for what; **wanted** = needed, not yet obtained.
 
 ## 1. Have
