@@ -1,1 +1,2 @@
 - `check_shi_wang.py` (Claude Opus, 6 Dec 2026; a second): (3.146) and (1.28) of Shi–Wang, arXiv:2607.23257v3, exactly below q^200; `run_log_shi_wang.txt`.
+- `check_andersen_anderson.py` (Claude Opus, 6 Dec 2026; 3 seconds): the exact formulas of Andersen–Anderson, arXiv:2509.02777, for f (order 3), φ₀ (order 5), F₀ (order 7), cut at c ≤ 600, against the coefficients for n ≤ 10; `run_log_andersen_anderson.txt`.
