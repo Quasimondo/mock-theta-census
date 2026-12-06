@@ -1,0 +1,11 @@
+1. Lemma P141 (i): H_kappa(z/s) - H_kappa(sz) = (z - 1/z) s^-kappa (1 - Q^kappa) H_{kappa-1}: kappa <= 16                                              ok
+   Lemma P141 (ii): 2 CT[Theta z^N T H_lambda] = (s^-N - s^N) CT[Theta U_{N-1} H_lambda]: lambda <= 10, |N| <= 12: 275 identities                      ok
+2. Lemma P142 (a): s^-rho (vartheta_{k+1-rho} - vartheta_-(k+1-rho))(z) = -z^-(k+1) (vartheta_rho - vartheta_-rho)(z/s): k <= 6, |d| <= 60             ok
+   Lemma P142 (b): the sum over rho and i against w_c(n): 2 <= k <= 4, all l, c < k, 0 <= n <= 6: 203 series (157 nonzero), below Q^20                 ok
+    time so far 2 s
+3. Lemma P143: calW(a) = 2 N^-_{(2k+1-2a,beta)} (0 <= a <= k); calW(k+1+t) - calW(k-t) = 2([l >= k-t+1] + [l >= k-t]): 2 <= k <= 7: 139 series below Q^50; w_c(0) ok
+4. Lemma P144: m_n(1/Q) = Q^(n+1) gamma_{n+1} - Q^n gamma_n (n < 14); the telescoping step, n <= 8, as polynomial identities in w                      ok
+5. Theorem 148 from the definitions: 2 <= k <= 7, all components: 166 identities (56 with a polynomial), below Q^50                                    ok
+
+ALL CHECKS PASS
+time 30.9 s

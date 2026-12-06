@@ -31,8 +31,8 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v144, v151: k ≥ 
        Λ_v[ψ̃_r·τf] = M_v[𝒰_r·f] + (τ(P_r f))(x = Q)        (Lemma P139).
 
    (iii) For v = u the first term gives the row sum 𝔑_{r,ρ} of Theorem 146, and the second is ½CT[Θ·E·P_r·f], which the matrix C turns into ½CT[P_r(1 − z⁻²)B_β] = γ_{r−ℓ}.
-3. **The series A_α: prepared, not finished (Lemma P140, proved; §4).** With x′ = x/Q the functions m_j(x′) = φ̃_{2j+3}(x′)/x′ satisfy m_j = (x′⁻¹ + x′)m_{j−1} + (1 − x′)m_{j−1}(x′/Q) − m_{j−2} with m₋₁ = m₋₂ = 1, and the same induction gives Λ_v[m_j·τ″f] = M″_v[(U_{j+1} − U_j)·f] plus explicit constants, where τ″(H_λ) = x′^{λ+1} and M″_v[H_λ] = Q^{−λ−1}v_{−λ−1}. What is missing is the evaluation of the sums with Q^{−λ−1}u_{−λ−1}; §4 says what it needs.
-4. **Not done.** The series A_α other than A₃, A₁ (Corollary 27 of v151). No search of the literature.
+3. **The series A_α: prepared here, finished in v153 (Lemma P140, proved; §4).** With x′ = x/Q the functions m_j(x′) = φ̃_{2j+3}(x′)/x′ satisfy m_j = (x′⁻¹ + x′)m_{j−1} + (1 − x′)m_{j−1}(x′/Q) − m_{j−2} with m₋₁ = m₋₂ = 1, and the same induction gives Λ_v[m_j·τ″f] = M″_v[(U_{j+1} − U_j)·f] plus explicit constants, where τ″(H_λ) = x′^{λ+1} and M″_v[H_λ] = Q^{−λ−1}v_{−λ−1}. What is missing here is the evaluation of the sums with Q^{−λ−1}u_{−λ−1}; §4 says what it needs, and v153 does it (Theorem 148).
+4. **Not done here.** The series A_α other than A₃, A₁ (Corollary 27 of v151); they are Theorem 148 of v153. No search of the literature.
 
 ---
 
@@ -142,7 +142,7 @@ where φ̃_α is φ_α at q = 1/Q. Let m_j(x′) = φ̃_{2j+3}(x′)/x′ for j 
 
 *Proof.* (i) By Lemma P104, φ_{2j+3} − x = Σ_i A_{j,i}ν_i with ν_i = x^{−i}(x; q)_{i+1} and A_{j,i} = δ_{i,0} + A_{j−1,i−1} + (q^{i+1} + q^{−i−1})A_{j−1,i} − A_{j−2,i}. Since ν_{i+1} = ν_i(x⁻¹ − q^{i+1}) and q^{−i−1}ν_i(x) = q⁻¹(1 − x)ν_i(qx) + x·ν_i(x), the functions Φ_j = φ_{2j+3} − x satisfy Φ_j = (1 − x) + (x⁻¹ + x)Φ_{j−1} + q⁻¹(1 − x)Φ_{j−1}(qx) − Φ_{j−2}. Dividing by x, adding 1 and putting q = 1/Q gives (i); the terms without m cancel. (ii) As in Lemma P139: in the variable x, with 𝐙″F = (x/Q)F + x⁻¹(Q·F − ηF), the identity [(Q/x + x/Q)ψ + (1 − x/Q)ψ(x/Q)]·F = ψ·𝐙″F + 𝒟(x⁻¹ψ·ηF) holds, 𝐙″τ″f = τ″(ζf), and (τ″f)(x = Q) = Σ(f). The polynomials U_{j+1} − U_j satisfy the recurrence of the m_j with the same two starting values 1, 1, and the constants satisfy c_j(f) = c_{j−1}(ζf) − c_{j−2}(f) + m_{j−1}(1/Q)·Σ(f) with c₋₁ = c₋₂ = 0, whose solution is the sum stated. ∎
 
-**What is missing (derivation; nothing of this paragraph is proved).** To finish as in §3 one needs Σ_κ Y_κ(c, ρ′)·Q^{−κ−1}u_{−κ−1}/(Q)_κ for the rows c, and the sums Σ_κ Y_κ(c, ρ′)/(Q)_κ. With Theorem 144 the first leads to the moments Σ_κ s^{−κ}Y_κ(c, ρ′)μ_{N,κ+1}/(Q)_κ, in which the index is raised and a power of s is inserted. On the q-Hermite polynomials this is the Askey–Wilson divided difference: the map H_κ ↦ s^{1−κ}(1 − Q^κ)H_{κ−1} is f(z) ↦ s·(f(z/s) − f(sz))/(z − z⁻¹) (classical, from memory; not checked here), so these moments should be ½s(s^{−N} − s^N)·CT[U_{N−1}·G_{c,ρ′}], partial sums of the coefficients of G_{c,ρ′}. Since N^{(k)}(ρ, 2ℓ) = N^{(k)}(k + 1 − ρ, β), the sum over ρ is then again a product of two theta series, now with the characteristic β/2 and with the theta series Σ_m (−1)^m Q^{m(m+1)/2}z^m in place of J, and E(z) times that series at sz and at z/s is a monomial. So the same mechanism should give double sums of signed powers of Q; the folding and the polynomial −Σ_{i=1}^{d−1} Q^{i(d−i)} remain to be done.
+**What is missing (derivation; nothing of this paragraph is proved here; it is carried out in v153, where the product of theta series turns out to be that of Lemma P136 at the argument z/s).** To finish as in §3 one needs Σ_κ Y_κ(c, ρ′)·Q^{−κ−1}u_{−κ−1}/(Q)_κ for the rows c, and the sums Σ_κ Y_κ(c, ρ′)/(Q)_κ. With Theorem 144 the first leads to the moments Σ_κ s^{−κ}Y_κ(c, ρ′)μ_{N,κ+1}/(Q)_κ, in which the index is raised and a power of s is inserted. On the q-Hermite polynomials this is the Askey–Wilson divided difference: the map H_κ ↦ s^{1−κ}(1 − Q^κ)H_{κ−1} is f(z) ↦ s·(f(z/s) − f(sz))/(z − z⁻¹) (classical, from memory; not checked here), so these moments should be ½s(s^{−N} − s^N)·CT[U_{N−1}·G_{c,ρ′}], partial sums of the coefficients of G_{c,ρ′}. Since N^{(k)}(ρ, 2ℓ) = N^{(k)}(k + 1 − ρ, β), the sum over ρ is then again a product of two theta series, now with the characteristic β/2 and with the theta series Σ_m (−1)^m Q^{m(m+1)/2}z^m in place of J, and E(z) times that series at sz and at z/s is a monomial. So the same mechanism should give double sums of signed powers of Q; the folding and the polynomial −Σ_{i=1}^{d−1} Q^{i(d−i)} remain to be done.
 
 ---
 
@@ -181,7 +181,7 @@ Part 4 is the statement that v144 had verified (Observation M30 (b) for 𝔐_ρ[
 
 ## 7. Open
 
-1. The series A_α for 5 ≤ α ≤ 2k + 1: §4. First the moments with the raised index (the Askey–Wilson operator), then the product of theta series with characteristic β/2, then the folding.
+1. The series A_α for 5 ≤ α ≤ 2k + 1: §4. First the moments with the raised index (the Askey–Wilson operator), then the product of theta series with characteristic β/2, then the folding. (Done in v153: Theorem 148.)
 2. A check of this addendum by the second instance.
 3. Whether Theorem 147 or Lemma P139 are in the literature. No search was made.
 
