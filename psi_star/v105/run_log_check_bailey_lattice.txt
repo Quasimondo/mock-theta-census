@@ -1,0 +1,4 @@
+Lemma 1.2 as printed (a/rho sigma)_{n-k}: 5.74e-41
+with (aq/rho sigma)_{n-k}, as in (6.2) of Ding-Sun: 0.107
+Lemma 1.1 with (aq/sigma)_n: 4.59e-41
+Lemma 1.1 with (ab/sigma)_n, b = 0.9 (as printed): 0.0813
