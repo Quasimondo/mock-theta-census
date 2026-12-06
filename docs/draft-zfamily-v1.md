@@ -1,0 +1,152 @@
+# A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group
+
+**Research announcement. Draft v1, 6 December 2026.**
+
+Mario Klingemann (direction), with AI models: the proofs were written by Claude (Anthropic); the numerical statements were rechecked by a second model (Claude Opus) with separate code, in several adversarial rounds whose reports are in the repository.
+
+**Status of this draft.** Every proof behind this announcement was written by an AI model. None has been verified by a mathematician. "Proved" below means that a complete argument is written in the repository; it does not mean refereed. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: [github.com/Quasimondo/mock-theta-census](https://github.com/Quasimondo/mock-theta-census).
+
+**Keywords.** mock theta functions, fifth-order mock theta functions, Ramanujan, state integrals, Faddeev quantum dilogarithm, Nahm sums, quantum modular forms, holomorphic quantum modular forms, Jacobi variable, Mordell integrals, false theta functions, ideal tetrahedron, Bloch–Wigner dilogarithm, volume conjecture, resurgence.
+
+---
+
+## Abstract
+
+The two-variable series
+
+```math
+\mathfrak{F}(z,y;q)=\sum_{n\ge 0}z^n\,q^{n(n+1)/2}\,(y;q)_n
+```
+
+contains Ramanujan's fifth-order mock theta functions $\psi_1,\psi_0$ ($y=-q$; $z=1,q$) and $\varphi_0,\varphi_1$ ($y=-q^{1/2}$; $z=q^{\mp1/2}$), each up to a power of $q$, and at $z=-1$ a "sign twist" $\psi_1^*$ that is not mock modular. We announce, for the whole family:
+
+1. **An exact formula.** Every member is a state integral of Faddeev's quantum dilogarithm plus state integrals times the same family at the dual point.
+2. **A volume rule.** For $|z|=1$, $z\ne1$, the growth of $\mathfrak{F}(z,-q;q)$ at the roots of unity $q=e^{2\pi i/X}$, $X$ even, is $\mathrm{Vol}(z)/2\pi$, where $\mathrm{Vol}(z)$ is the volume of the ideal tetrahedron with shape $W$, $W^2+W=1/z$. At $z=-1$ this is the regular ideal tetrahedron; at $z=1$ the volume is 0.
+3. **The classical laws as the endpoint.** At $z=1$ and $z=q$ the exact formula becomes the transformation laws of $\psi_1,\psi_0,f_1,f_0$ of Zwegers and Gordon–McIntosh: the state integrals become entries of the S-matrix of the Rogers–Ramanujan functions, and the kernel integral becomes the Mordell integral.
+4. **The modular group.** $(1,F(z),F(zq))$ is the first row of a $3\times3$ matrix of q-series that transforms under $\Gamma_0(2)$ with a cocycle of state integrals, holomorphic on a cut plane, with $z$ as a continuous Jacobi variable. With $y$ free, one frame transforms under the generators $S$ and $T$ of $\mathrm{SL}_2(\mathbb{Z})$, with two Jacobi variables.
+
+So one kernel integral interpolates between the Borel sum of a divergent series at $z=-1$ and a Mordell integral at $z=1$, and the state integrals interpolate between carrying a hyperbolic volume and being S-matrix entries.
+
+## 1. The family
+
+For $|q|<1$ put $F(z;q)=\mathfrak{F}(z,-q;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n$. Then
+
+```math
+\psi_1(q)=F(1;q),\qquad \psi_0(q)=q\,F(q;q),\qquad \psi_1^*(q)=F(-1;q),
+```
+
+and with $U(z;r)=\mathfrak{F}(z,-r;r^2)=\sum_n z^nr^{n(n+1)}(-r;r^2)_n$: $\varphi_0(r)=U(1/r;r)$, $\varphi_1(r)=r\,U(r;r)$.
+
+**Notation.** $q=e^{2\pi ix}$ with $\operatorname{Im}x>0$; $b=\sqrt x$, $t=-2\pi ix$, $p=e^{-\pi i/x}$; $z=e^{2\pi ia}$ and $T=e^{\pi i(2a-1)/x}$. Faddeev's quantum dilogarithm and the two integrals are
+
+```math
+\begin{aligned}
+\Phi_b(y)&=\frac{(-q^{1/2}e^{2\pi by};q)_\infty}{(-p\,e^{2\pi y/b};p^2)_\infty},\\
+I(u)&=\int_L\frac{e^{-\pi iy^2+2\pi uy}}{\Phi_b(y)}\,dy,\\
+J(u)&=\int_L\frac{e^{-\pi iy^2+2\pi uy}}{\Phi_b(y)\,(1+e^{2\pi y/b})}\,dy,
+\end{aligned}
+```
+
+along a contour $L$ specified in the repository, and $P=2^{-1/2}e^{\pi^2/(12t)+t/6}/b$. The dual series is the same family at the dual point:
+
+```math
+\mathcal{W}(T;p)=\sum_{k\ge0}(-T)^k\,p^{k^2+k}\,(p;p^2)_k=\mathfrak{F}(-T,p;p^2).
+```
+
+## 2. The exact formula
+
+**Theorem 1** (proved). For every $a\in\mathbb{C}$ and $\operatorname{Im}x>0$,
+
+```math
+\begin{aligned}
+F(z;q)=i\,P\,e^{-\pi ia}\Big[\,&J(a/b)-I\big((a-1)/b\big)\,\mathcal{W}(T;p)\\
+&+p\,T\,I(a/b)\,\mathcal{W}(p^2T;p)\Big].
+\end{aligned}
+```
+
+The state integrals $I(u)$ are bilinear in a rank-one Nahm sum with a Jacobi variable, $H(y;q)=\sum_m y^mq^{m^2/4}/(q;q)_m$, at $q$ and at the dual nome. For $0<a<1$ the three terms are a trivial sector ($J$), a growing one and a decaying one.
+
+**Theorem 2** (two variables; proved). Let $y=-q\,e^{2\pi ic_0}$, $a_1=a-c_0$, $\tilde w=e^{2\pi ic_0/x}$ and $T_1=\tilde w\,p\,e^{2\pi ia_1/x}$. For admissible $c_0$ (a condition on the contour; a variant of the formula removes every restriction on $y$),
+
+```math
+\begin{aligned}
+\mathfrak{F}(z,y;q)=\nu\,\Big[\,&J(a_1/b;\tilde w)-\tilde w\,I\big((a_1-1)/b\big)\,\mathfrak{F}(-T_1,\tilde wp;p^2)\\
+&+\tilde w\,p\,T_1\,I(a_1/b)\,\mathfrak{F}(-p^2T_1,\tilde wp;p^2)\Big],
+\end{aligned}
+```
+
+with an elementary factor $\nu$ and a kernel integral $J(v;w)$ whose kernel is $1/(1+e^{2\pi y/b}/w)$. The dual series are the same function at the dual point. For $c_0=0$ this is Theorem 1.
+
+## 3. The volume rule
+
+For $z=e^{2\pi ia}$, $0<a<1$, let $W$ be the root of
+
+```math
+W^2+W=\frac1z
+```
+
+with $\operatorname{Im}W>0$, and $\mathrm{Vol}(z)=|D(-W)|$ with the Bloch–Wigner dilogarithm $D$. This is the volume of the ideal tetrahedron with shape $W$; $\mathrm{Vol}(-1)=\mathrm{Cl}_2(\pi/3)=1.0149416\ldots$, and $\mathrm{Vol}(z)\to0$ as $z\to1$.
+
+**Theorem 3** (proved). For even $X$, $x=1/X$ and $q_0=e^{2\pi i/X}$ the series is a finite sum, and with the integrals taken at real $b$
+
+```math
+\begin{aligned}
+F(z;q_0)&=\sum_{n<X/2}z^n\,q_0^{n(n+1)/2}\,(-q_0;q_0)_n\\
+&=i\,P\,e^{-\pi ia}\Big[\,J(a/b)-I\big((a-1)/b\big)+z^X\,I(a/b)\Big].
+\end{aligned}
+```
+
+Its leading term is explicit, with a relative error $O(1/X)$ for fixed $a$, and
+
+```math
+\lim_{X\to\infty,\ X\text{ even}}\ \frac1X\,\log\big|F(z;e^{2\pi i/X})\big|=\frac{\mathrm{Vol}(z)}{2\pi}.
+```
+
+The proof is a saddle-point analysis of the growing and of the decaying state integral on explicit contours, with no computer-assisted step, and a bound for the kernel integral that uses $|\Phi_b|=1$ on the real line for real $b$.
+
+## 4. The classical points
+
+**Theorem 4** (proved, given classical identities and the known transformation law of $\chi_0,\chi_1$). At $z=1$ and $z=q$:
+
+- the state integrals $I(0)$, $I(1/b)$, $I(b)$, $I(b+1/b)$ are powers of $q$ and $p$ times $\tfrac{2}{\sqrt5}\sin\tfrac{\pi}{5}$, $\tfrac{2}{\sqrt5}\sin\tfrac{2\pi}{5}$, the entries of the S-matrix of the Rogers–Ramanujan functions;
+- the dual series become $\varphi_0(-p)$, $\varphi_1(-p)$ (and $F_0$, $F_1$ on the other route);
+- the kernel integrals are Mordell integrals: $2i\,q^{11/60}P\,J(1/b)=(60t/\pi)^{1/2}L(2/5,10t)$ and $2i\,q^{29/60}P\,J(b+1/b)=(60t/\pi)^{1/2}L(1/5,10t)$, with $L(r,\alpha)$ the Mordell integral of the fifth-order laws;
+- Theorem 1 becomes the four transformation laws of $f_1,\psi_1,f_0,\psi_0$ of Zwegers (thesis, 2002) and Gordon–McIntosh (2012), term by term.
+
+At the other end, $z=-1$, the kernel integral is the Borel sum of a divergent series, and $\psi_1^*$ is not a modular form, a mock modular form, a false theta function, or a finite sum of products of such (proved, given standard growth bounds).
+
+## 5. The modular group
+
+**Theorem 5** (proved). There is a $3\times3$ matrix $\mathbf{J}(a;x)$ of q-series, with first row $(1,F(z),F(zq))$ and lower rows built from the Nahm sum $H$, such that $\mathbf{J}(a;x+1)=C_T\,\mathbf{J}(a;x)$ and, for $\gamma=\begin{pmatrix}1&0\\2&1\end{pmatrix}$ acting by $(a,x)\mapsto(a/(2x+1),\,x/(2x+1))$,
+
+```math
+\mathbf{J}(\gamma(a;x))=\Lambda\cdot\mathbf{J}(a;x)\cdot\Omega_\gamma(a,x),
+```
+
+with $\Lambda$ elementary and $\Omega_\gamma$ a matrix of state integrals. $\Omega_\gamma$ continues holomorphically to $x\in\mathbb{C}\setminus(-\infty,-\tfrac12]$, and this is its exact domain. For every $g\in\Gamma_0(2)$ there is a product formula for $\Omega_g$, and on $\Gamma_0(2)$ it is a cocycle. So $(1,F(z),F(zq))$ is the first row of a matrix-valued holomorphic quantum modular form in the sense of Garoufalidis and Zagier, of weight $\tfrac12$, with a Jacobi variable. The divergent perturbative series of $F$ at $x=0$ transforms by the convergent Taylor series of $\Omega_\gamma$.
+
+**Theorem 6** (two Jacobi variables; proved, the statement on $\varphi_0,\varphi_1$ given the classical inputs of Theorem 4). For $\mathfrak{F}(z,y;q)$ with $z=-e^{2\pi ia_0}$, $y=-q^{1/2}e^{2\pi i\kappa}$ there is one frame $\mathbf{J}$ on which $S$ acts by $(a_0,\kappa,x)\mapsto(a_0/x,\kappa/x,-1/x)$ and $T$ by a constant matrix, with a matrix of state integrals in the law for $S$; for every $g\in\mathrm{SL}_2(\mathbb{Z})$ with lower left entry $C>0$ there is a matrix $\Omega_g$ along a Euclidean word. $\Gamma_0(2)$ is the stabiliser of $y=-q$, and $y=-q^{1/2}$, the fixed point of $S$, is the family of $\varphi_0,\varphi_1$, which transform into themselves with the Rogers–Ramanujan S-matrix. The cocycle property for general $y$ is open.
+
+## 6. Across the real axis
+
+The same kernel integrals continue to $|q|>1$. There the transformation law has one solution, a pair of false theta functions. The reason (proved, given the classical laws): the kernel integrals are the period integral of one theta pair of weight 3/2, which is the shadow of $(\varphi_0,\varphi_1)$ above the axis and whose Eichler integral is the false theta pair below it. So the state integrals realise the correspondence between mock and false theta functions under $q\to1/q$, for all ten fifth-order functions.
+
+## 7. Relation to the literature, and what is not claimed
+
+- **The structure is known from knots.** Garoufalidis, Gu, Mariño and Wheeler (arXiv:2111.04763) describe, for the figure-eight knot, a $3\times3$ matrix with a trivial row, a state integral with a tanh-type kernel, its factorisation into q-series and dual series, and a perturbative series whose Borel singularities are the non-trivial actions. The sign twist $\psi_1^*$ fits this structure almost point by point (a dictionary is in the repository). The present family is an instance of that structure that does not come from a knot. What differs: the asymptotics and Borel summability that are conjectures there for the figure-eight knot are proved here for $\psi_1^*$, and the Jacobi variable ends, at $z=1$, in Ramanujan's functions and a Mordell integral.
+- **The state integrals** are bilinear in a rank-one Nahm sum with a Jacobi variable, of the kind treated by Wheeler (thesis, Bonn 2023) and Garoufalidis–Zagier (arXiv:2111.06645). Matrix-valued holomorphic quantum modular forms are theirs, and those of An–Garoufalidis–Li (arXiv:2403.02880); in the examples we found there is no Jacobi variable and no mock theta function.
+- **The name "quantum Jacobi form" is not used** for the object of Theorem 5, because it is established for other objects (Bringmann–Folsom).
+- **The laws at $z=1$** are those of Zwegers and Gordon–McIntosh; they are not new. What is announced is the family that contains them and the formula that specialises to them.
+- **Mock and false:** the crossing of the real axis is related to work of Jagadale, Costin–Dunne–Saraeb and Cheng et al. on dual false theta functions; the comparison is in the repository.
+- **What we did not find** in a partial search (recorded in the repository, 4 December 2026): a treatment of the family $\mathfrak{F}(z,y;q)$ as a whole, of its exact formula, of the volume rule for it, of its frame under $\mathrm{SL}_2(\mathbb{Z})$, or of the passage from $z=-1$ to $z=1$. This is no claim of priority.
+
+## 8. Where the proofs are
+
+- Statements, chain of dependencies and proofs in one document: [`docs/zfamily-theorems-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/zfamily-theorems-v1.md). Theorem 1 is Theorem Z there; Theorem 2 is Theorems Y, Y′; Theorem 3 is Theorems 13, 14, 15, 15′ with Theorem 7′ and Lemma J; Theorem 4 is Proposition M and Theorems 16, 17, 19; Theorem 5 is Theorems 20 to 25 and 30 with Proposition T; Theorem 6 is Theorems 26, 28, 29; §6 is Proposition X and Theorems 33 to 35.
+- The case $z=-1$ in full: [`docs/psi-star-theorems-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/psi-star-theorems-v1.md).
+- The comparison with Garoufalidis–Gu–Mariño–Wheeler: [`docs/related-ggmw.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/related-ggmw.md); the record of the searches: [`docs/novelty-markers.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/novelty-markers.md).
+- The family was found through a computational census of Ramanujan-style q-series; the census, an interactive explorer and a map of all results are at [quasimondo.github.io/mock-theta-census](https://quasimondo.github.io/mock-theta-census/).
+
+## How to cite
+
+M. Klingemann, with Claude (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v1, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v1.html
