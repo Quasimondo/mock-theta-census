@@ -28,7 +28,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v151, v156: k ≥ 
        𝔑_{r,ρ}[a] = Σ_{d₀=0}^{2k−3} ξ_{d₀}·𝔞_{r,d₀},     𝔞_{r,d₀} = Σ_{n∈ℤ} Q^{(k−1)n²+d₀n}·Σ_{i=0}^{r−1} α(d₀ + 2(k−1)n + r − 1 − 2i),
 
    the same for b with β. Each 𝔞_{r,d₀} is a sum of r single theta series (the quadratic part of the exponent is (k − 1)(2k + 3)n²/5 on each residue class of n modulo 5). So the homogeneous parts are the kernel coefficients ξ_{d₀} times theta series; nothing else enters.
-3. **Lemma P152 (proved, given a classical expansion; §3).** (Q)∞³·ξ_d = Σ_j Q^{(k+1)j²−ρj}·( h((ρ − 1 − 2(k+1)j − d)/2) − h((−ρ − 1 + 2(k+1)j − d)/2) ): the kernel coefficients are double sums of Hecke type, with the indefinite form (k+1)j² − (k+1)jn + n²/2, over (Q)∞³. This is the closed form of the ξ_{d₀} asked for in v156 §6.
+3. **Lemma P152 (proved, given Lemma P153 of v158; §3).** (Q)∞³·ξ_d = Σ_j Q^{(k+1)j²−ρj}·( h((ρ − 1 − 2(k+1)j − d)/2) − h((−ρ − 1 + 2(k+1)j − d)/2) ): the kernel coefficients are double sums of Hecke type, with the indefinite form (k+1)j² − (k+1)jn + n²/2, over (Q)∞³. This is the closed form of the ξ_{d₀} asked for in v156 §6.
 4. **Observation M38 (verified; §4).** (a) (Q)∞³·ξ_{d₀} has coefficients of absolute value ≤ 4 for k ≤ 7 (below Q⁸⁰; ≤ 6 below Q²²⁰ in the cases tested, k ≤ 8). (Q)∞²·ξ_{d₀} has only the coefficients 0, ±1 for k ≤ 5 (below Q²²⁰), and for k = 6, 7, 8 its coefficients grow (k = 6: larger than 4 from about Q²⁵ on, up to 21529 below Q²²⁰). (b) All the same, (Q)∞²·𝔑_{r,ρ}[a] and (Q)∞²·𝔑_{r,ρ}[b] have coefficients of absolute value ≤ 3 also for k = 6, 7 (below Q⁵⁰ for all r, ρ; below Q¹³⁰ for the cases tested), more than half of them zero.
 5. **What this says about Observation M31.** Its part (b) said: for k = 3, 4, 5 the homogeneous parts have small coefficients after multiplication by (Q)∞², and are not identified. Theorem 151 identifies them up to the kernel coefficients, and Lemma P152 gives those. But the size is not explained term by term: for k ≥ 6 the single ξ_{d₀} need (Q)∞³ and the sums over d₀ still need only (Q)∞². So the smallness after (Q)∞² is a cancellation between the residues d₀, for which no proof was found (§5 Remark 2).
 
@@ -58,13 +58,13 @@ Since CT[𝒜·H_κ] = CT[𝒜^{sym}·H_κ] with 𝒜^{sym}(z) = ½(𝒜(z) + �
 
 *The exponents.* For n = 5m + n₀ and fixed i the exponent of Q in a term of 𝔞_{r,d₀} is (k−1)n² + d₀n + d²/10 + (a linear function of d) with d = d₀ + 2(k−1)n + r − 1 − 2i on a residue class modulo 10, so its quadratic part is (k − 1)n² + 4(k−1)²n²/10 = (k − 1)(2k + 3)n²/5 = 5(k − 1)(2k + 3)m². For k = 2 this is 35m², the theta series of the characters of M(5, 7).
 
-*k = 2 and k = 3.* For k = 2 there is one residue d₀ = ρ − 1, and ξ_{ρ−1} = 1/(Q)∞ (verified below Q¹⁵⁰; it is the summation of Cauchy used in v104, not written out here). Then 𝔑_{r,ρ}[a] = 𝔞_{r,ρ−1}/(Q)∞, a theta series over (Q)∞: Observation M31 (a), which is Theorems 112 and 115. For k = 3, by Observation M36 (b) of v151 (verified, no proof) the ξ_{d₀} are powers of Q times Ising characters over (Q)∞; with it the theorem gives all four rows of k = 3, also the rows 2 and 3 that Theorem 130 of v135 does not cover, as Ising characters times theta series with the quadratic part 90m² over (Q)∞.
+*k = 2 and k = 3.* For k = 2 there is one residue d₀ = ρ − 1, and ξ_{ρ−1} = 1/(Q)∞ (Theorem 152 of v158; verified below Q¹⁵⁰). Then 𝔑_{r,ρ}[a] = 𝔞_{r,ρ−1}/(Q)∞, a theta series over (Q)∞: Observation M31 (a), which is Theorems 112 and 115. For k = 3, by Theorem 152 of v158 (which is Observation M36 (b) of v151) the ξ_{d₀} are powers of Q times Ising characters over (Q)∞; with it the theorem gives all four rows of k = 3, also the rows 2 and 3 that Theorem 130 of v135 does not cover, as Ising characters times theta series with the quadratic part 90m² over (Q)∞.
 
 ---
 
 ## 3. The kernel coefficients in closed form
 
-*The expansion used (classical; from memory).* For |Q| < |x| < 1,
+*The expansion used (classical; as an identity of formal series it is Lemma P153 of v158).* For |Q| < |x| < 1,
 
     (C)   (Q)∞²/((x; Q)∞(Q/x; Q)∞) = Σ_{n∈ℤ} (−1)ⁿQ^{n(n+1)/2}/(1 − xQⁿ).
 
@@ -74,7 +74,7 @@ With x = z⁻² and each term expanded in the annulus 1 < |z| < |Q|^{−1/2}: (Q
 
 (for n ≥ 0 the term is Σ_{m≥0} Q^{nm}z^{−2m}, for n ≤ −1 it is −Σ_{m≥1} Q^{|n|m}z^{2m}). As an identity between formal series this is Θ″·R = (Q)∞³, where R = Σ_{m≥0} z^{−2m} + R₁ with R₁ ∈ 𝓛 (the coefficient of z^{∓2m} in R₁ has the order ≥ m).
 
-**Lemma P152 (proved, given (C) in the form Θ″·R = (Q)∞³).** For every k ≥ 1, 1 ≤ ρ ≤ k and every d ≡ ρ − 1 mod 2:
+**Lemma P152 (proved, given Lemma P153 of v158, which is (C) in the form Θ″·R = (Q)∞³).** For every k ≥ 1, 1 ≤ ρ ≤ k and every d ≡ ρ − 1 mod 2:
 
     (Q)∞³·ξ_d = Σ_e N_e·h((e − d)/2) = Σ_j Q^{(k+1)j²−ρj}·( h((ρ − 1 − 2(k+1)j − d)/2) − h((−ρ − 1 + 2(k+1)j − d)/2) ).
 
@@ -131,8 +131,8 @@ So Observation M31 (b) of v145 (k = 3, 4, 5) continues to hold for k = 6, 7, but
 
 1. A check of this addendum by the second instance.
 2. Why (Q)∞² suffices for the homogeneous parts (Observation M38 (b)); a closed form of them as sums of Hecke type over (Q)∞² for k ≥ 4. Observation M31 (c), the totals over ρ with one factor (Q)∞ less, is the same question for 𝒟_ℓ.
-3. Observation M36 (b) (k = 3). With Lemma P152 it is an identity between a double sum of Hecke type over (Q)∞³ and an Ising character over (Q)∞; not attempted.
-4. A proof of (C) inside the project, as an identity of formal series, was not written; it is quoted as classical.
+3. Observation M36 (b) (k = 3) is Theorem 152 of v158, by the Jacobi triple product and the uniqueness of the kernel. With Lemma P152 it gives identities between double sums of Hecke type over (Q)∞³ and Ising characters over (Q)∞.
+4. (C) as an identity of formal series is Lemma P153 of v158 (given Jacobi's identity for (Q)∞³).
 5. No search of the literature was made. Lemma P152 is, from memory, classical (Kac–Peterson); Lemma P151 is Lemma P82 of v104 in another form. What is specific to the project is Theorem 151.
 
 ## Scripts

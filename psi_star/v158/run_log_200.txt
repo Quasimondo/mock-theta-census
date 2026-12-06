@@ -1,0 +1,11 @@
+1. Lemma P153: Q^m r_m + Q r_(m-1) = Q^m for |m| <= 30, below Q^168                                                                  ok
+   the coefficient of w^N in Theta'' R is (Q)_inf^3 for N = 0 and 0 otherwise, |N| <= 12, below Q^200                                ok
+   Jacobi: (Q)_inf^3 = sum_{n>=0} (-1)^n (2n+1) Q^(n(n+1)/2), below Q^200                                                            ok
+2. Lemma P154: t_i(n) + Q^(3i+3) t_(i+1)(n) = G_i(n+1) - G_i(n), 0 <= i <= 6, i <= n < i+12, as rational functions of Q              ok
+   sigma_i = (-1)^i Q^(-3i(i+1)/2) (P_i/(Q)_inf - 1), from the definition of sigma_i, i <= 7, below Q^200                            ok
+   the partial fractions: sum_j [n+N+j; n][n+j; n] Q^j = sum_{i<=n} A_(n,i) Q^(iN), n <= 4, N <= 5, below Q^40                       ok
+3. Theorem 152: the closed forms for k = 2 (rho = 1, 2) and k = 3 (rho = 1, 2, 3) against the kernel from the division of v156, |d| <= 12 (63 nonzero coefficients), below Q^78 ok
+   Theta'' * (closed form) = N, coefficient of z^d for |d| <= 10, below Q^50                                                         ok
+   chi_+ = ((-s)_inf + (s)_inf)/2, chi_- = ((-s)_inf - (s)_inf)/(2s) and (-Q)_inf are the characters chi_(1,1), chi_(1,3), chi_(1,2) of M(3,4) without their powers of Q, below Q^80 ok
+
+all checks passed: True   [13 s]

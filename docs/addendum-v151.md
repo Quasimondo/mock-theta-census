@@ -38,7 +38,7 @@ All Laurent series in z here have coefficients in ℤ[[s]] whose orders grow at 
 
    So Observation M11 of v101 (and M13 of v102) holds for every k: for the forms of Bringmann, Lovejoy and Rolen, the rule of v101 applied to their q-hypergeometric series gives the negative coefficients. It is Observation M15 for the series B_{2k+1} = F₁, A₃ and A₁ = F₃ of every k. For k = 2 this is Theorem 145 of v150, with a second proof that does not use Rogers' identities.
 3. **How (§2 to §4).** (i) Times Q^{(κ²−(ρ−r)²)/4}, the finitized character at 1/Q is the polynomial Y_κ(r, ρ), a sum of Gaussian binomials in Q with the weights Q^{(k+1)j² ∓ ρj}. Paired with Θ it gives finite sums, and by the orthogonality of the q-Hermite polynomials Σ_κ Y_κ(r, ρ)·μ_{N,κ}/(Q)_κ is the coefficient of z^N in G_{r,ρ}(z) = (z^{−r} − z^r)(ϑ_ρ − ϑ_{−ρ}) (Lemma P135). (ii) The sum over ρ with the matrix C is a product of two theta series: Σ_ρ C_{ℓ,ρ}(ϑ_ρ − ϑ_{−ρ}) = −z⁻¹·B_β(z)/E(z) (Lemma P136; the Jacobi triple product and one change of coordinates in a lattice of rank 2). (iii) With Theorem 144 the sums 𝔑_{r,ρ} are double sums over a, b ≥ 0, and by (i), (ii) the coefficients in Σ_ρ C_{ℓ,ρ}𝔑_{r,ρ} are b_β(n + r − 1) − b_β(n − r − 1) (Lemma P137). Folding (Lemma P134 of v150) gives the cone sums.
-4. **Observation M36 (verified for k ≤ 8; proved in part: (a) is Theorem 150 of v156, for every k; §5).** The series 𝒳_{r,ρ}(z) converges (Lemma P135 (iv)), Θ·𝒳_{r,ρ} = G_{r,ρ} and 𝒳_{r,ρ} = U_{r−1}·𝒳_{1,ρ} (proved). Verified in addition: the coefficients of 𝒳_{1,ρ} satisfy ξ_{d+2(k−1)} = Q^{d+k−1}ξ_d, and for k = 3 they are powers of Q times the three characters of the Ising model over (Q)∞. So 𝒳_{1,ρ} is the Weyl–Kac character of level k − 1 (interpretation).
+4. **Observation M36 (verified for k ≤ 8; proved, given Theorem 150 of v156, which is (a) for every k, and Theorem 152 of v158, which is (b); §5).** The series 𝒳_{r,ρ}(z) converges (Lemma P135 (iv)), Θ·𝒳_{r,ρ} = G_{r,ρ} and 𝒳_{r,ρ} = U_{r−1}·𝒳_{1,ρ} (proved). Verified in addition: the coefficients of 𝒳_{1,ρ} satisfy ξ_{d+2(k−1)} = Q^{d+k−1}ξ_d, and for k = 3 they are powers of Q times the three characters of the Ising model over (Q)∞. So 𝒳_{1,ρ} is the Weyl–Kac character of level k − 1 (interpretation).
 5. **Not done.** The series A_α, B_α of Observation M15 other than B_{2k+1}, A₃, A₁: their rules are sums with shifted lattice values and have Laurent polynomials as corrections (Corollary 21 of v144). The series B_α are done in v152 (Theorem 147) and the series A_α in v153 (Theorem 148). No search of the literature for Theorem 146 or Lemma P135 was made.
 
 ---
@@ -187,7 +187,7 @@ using the symmetry of G_{r,ρ}.
 
 ## 5. The kernel
 
-**Observation M36 (verified for k ≤ 8; proved in part: (a) is Theorem 150 of v156, for every k; (b) no proof).** Let ξ_d = ξ^{(1,ρ)}_d be the coefficient of z^d in 𝒳_{1,ρ}(z).
+**Observation M36 (verified for k ≤ 8; proved, given Theorem 150 of v156, which is (a) for every k, and Theorem 152 of v158, which is (b)).** Let ξ_d = ξ^{(1,ρ)}_d be the coefficient of z^d in 𝒳_{1,ρ}(z).
 
 (a) ξ_{d+2(k−1)} = Q^{d+k−1}·ξ_d for all d: the 𝒳_{1,ρ} are theta functions of degree 2(k − 1) in z.
 

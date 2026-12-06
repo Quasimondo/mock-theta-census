@@ -30,7 +30,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v151: k ≥ 1, 1 �
 3. **Lemma P149 (proved; §1).** Division in the Gaussian series: if A ∈ 𝒢 vanishes at x = ±s^{−m}, then A = (1 − Q^m z²)·B with B ∈ 𝒢. The numerator N vanishes at ±s^m for every integer m. Hence N = (1 − z⁻²)(1 − Qz²)(1 − Qz⁻²)·N₂ with N₂ ∈ 𝒢.
 4. **Lemma P150 (proved, given Lemma P135 of v151; §2).** ord ξ_d ≥ |d| − C for a constant C; so 𝒳_{1,ρ} ∈ 𝓛⁺. (Lemma P135 (iv) gives (|d| − 5k − 3)/2, which is the borderline: with it alone the proof of §3 does not go through, see §5 Remark 1.)
 5. **How.** v151 gave the argument for functions: N vanishes at the zeros of Θ″, the quotient is holomorphic for z ≠ 0, and the quasi-periodicities of N and Θ″ give that of the quotient. Here the same three steps are carried out for formal series, so no identification of a formal series with a function is needed: the vanishing gives the division (Lemma P149), the division gives the growth of the coefficients (Lemma P150), and with this growth the substitutions z → s^{±1}y are ring homomorphisms into a ring without zero divisors, in which the quasi-periodicities can be divided (§3).
-6. **Not proved:** Observation M36 (b) (k = 3: the coefficients are Ising characters over (Q)∞), and the identification of the ξ_{d₀} with string functions for general k (from memory; §5 Remark 3).
+6. **Not proved here:** Observation M36 (b) (k = 3: the coefficients are Ising characters over (Q)∞; it is Theorem 152 of v158), and the identification of the ξ_{d₀} with string functions for general k (from memory; §5 Remark 3).
 
 ---
 
@@ -140,7 +140,7 @@ In v151 the relation had been verified for k ≤ 8 and |d| ≤ 5.
    | (i) | The formal argument with the substitution z → Qz directly: Θ″(z)·(1 − Q²z²)·W = 0 for W = Q⁻³z⁻⁴𝒳(Qz) − Q^{−k−2}z^{−2(k+1)}𝒳(z), then W = 0. | The coefficients Q^d ξ_d of 𝒳(Qz) have, by the bound of Lemma P135 (iv), orders that are not bounded below for d → −∞; W is then not in 𝓛, and among all Laurent series there are zero divisors of exactly this growth: Σ_{d∈ℤ} s^d z^d is annihilated by 1 − Qz², a factor of Θ″. | A bound with slope > 1/2 is needed first; with it the substitutions z → s^{±1}y, which move the coefficients by ±d/2 only, are enough. |
    | (ii) | The proof for functions (v151), completed by identifying the formal series with the Laurent expansion of G/Θ. | Not carried out: it needs absolute convergence of Σ_κ Y_κH_κ/(Q)_κ on the unit circle, that is bounds for the coefficients of the polynomials Y_κ, or the factorisation of §2 anyway. | The formal route is shorter once Lemma P149 is there. |
 
-3. **Interpretation (from memory; as in v151 §5).** 𝒳_{1,ρ} = N/Θ″ is the Weyl–Kac character of level k − 1 and highest weight ρ − 1 of the affine Lie algebra of sl₂, and Corollary 30 (a) is its decomposition into theta functions of level k − 1; the coefficients ξ_{d₀} are then the string functions, up to powers of Q. In that theory the decomposition is proved for functions; here it is proved for the formal series that Lemma P135 produces from the finitized characters, which is what the project uses. Observation M36 (b) (k = 3: Ising characters over (Q)∞) is the case of level 2 and is not proved here.
+3. **Interpretation (from memory; as in v151 §5).** 𝒳_{1,ρ} = N/Θ″ is the Weyl–Kac character of level k − 1 and highest weight ρ − 1 of the affine Lie algebra of sl₂, and Corollary 30 (a) is its decomposition into theta functions of level k − 1; the coefficients ξ_{d₀} are then the string functions, up to powers of Q. In that theory the decomposition is proved for functions; here it is proved for the formal series that Lemma P135 produces from the finitized characters, which is what the project uses. Observation M36 (b) (k = 3: Ising characters over (Q)∞) is the case of level 2; it is Theorem 152 of v158.
 
 4. **A consequence for the row sums (derivation).** For any sequence of moments x_κ = Q^{κ/2}·CT[½Θ·Φ·H_κ] of a symmetric series Φ: Σ_κ Q^{−κ/2}Y_κ(1, ρ)x_κ/(Q)_κ = ½·Σ_d ξ_d·CT[Θ·Φ·z^d], and by Corollary 30 this is ½·Σ_{d₀} ξ_{d₀}·Σ_n Q^{(k−1)n²+d₀n}·CT[Θ·Φ·z^{d₀+2(k−1)n}]: at most k − 1 string functions times theta-weighted sums of the dual sequence of x (v147 §2). For the lattice values the dual sequence is that of Observation M32 (b) of v147.
 
@@ -149,7 +149,7 @@ In v151 the relation had been verified for k ≤ 8 and |d| ≤ 5.
 ## 6. Open
 
 1. A check of this addendum by the second instance.
-2. Observation M36 (b), and for general k the ξ_{d₀} in closed form: they are double sums of Hecke type over (Q)∞³ (Lemma P152 of v157; from memory the formula of Kac and Peterson for the string functions).
+2. Observation M36 (b): done in v158 (Theorem 152, with the kernel of k = 2 and k = 3 in closed form). For general k the ξ_{d₀} in closed form: they are double sums of Hecke type over (Q)∞³ (Lemma P152 of v157; from memory the formula of Kac and Peterson for the string functions).
 3. No search of the literature was made for this addendum. Corollary 30 is, from memory, the classical theta decomposition of the characters of level k − 1; it is not marked as new. What is specific to the project is Lemma P135 of v151 (the finitized characters give this character), for which v153 §7 item 2 records the literature status.
 
 ## Scripts
