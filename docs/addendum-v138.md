@@ -2,7 +2,7 @@
 
 Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the messages to and from another model, ChatGPT). The odd case that `addendum-v137.md` left open. Who did what: ChatGPT set up the odd array, found its rank two in an exact finite test (i, m ≤ 7), derived the generating function and the system (O4) below and the reflection, and wrote the proof of the certificate in the form of §2 (c) for arbitrary c₃, c₄. From this side: the two initial relations (A°), (B°) and the certificate with two parameters (found by the method of v137 §2 (d), by solving for all telescoping relations of this shape), the check of (O4), the correction of one coefficient in ChatGPT's table (B₃, confirmed by it against the finite sum), and the argument of §3. The script was written here and repeats none of ChatGPT's code.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v140/check_v137_140.py`, one script for v137 to v140, own code from the texts, v101 §1 and v136; nothing from the scripts of v137–v140 or of ChatGPT; exact, Laurent polynomials in Q; one second). **Theorem 132**: (A°), (B°), (a°), (b°) in their stated ranges for −3 ≤ i ≤ 6, m ≤ 5; (b) K°(i, m) = A_mU_i + B_mV_i and Q·J°(i, m) = c_mU_i + e_mV_i with the recurrences as stated, m, i ≤ 6; (c) the values U₀, V₀, U₁, V₁; (d) the reflection, i, m ≤ 6. Lemma P111 was read and is tested through Theorem 132 (a). The derivation of §2 (the two-parameter family) is not checked.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **verified** (exact, by the script), **heuristic**.
 

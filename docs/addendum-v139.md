@@ -2,7 +2,7 @@
 
 Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the messages to and from another model, ChatGPT). After `addendum-v138.md`. Who did what: ChatGPT found and proved the case ℓ = 2: the identities (E), (O) and the endpoint (O₀) below, through the generating functions of v137, v138 and a boundary correction, and the extension of the system of v138 to m = −1 that gives the endpoint. From this side: the check of that argument, the termwise form of (E) and (O) (Pascal's rule and two shifts, no generating function), the remark that ℓ = 2 lands in the same space as ℓ = 1, the cases ℓ = 3, 4 through (C1), (C2) of Lemma P110, and the script.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v140/check_v137_140.py`, one script for v137 to v140, own code from the texts, v101 §1 and v136; nothing from the scripts of v137–v140 or of ChatGPT; exact, Laurent polynomials in Q; one second). **Theorem 133**: (E) and (O) termwise for −2 ≤ i ≤ 6, m ≤ 6 (i + m ≥ 0), and the two minors Q² and 1 of (c). **Theorem 134** (a) for M, κ ≤ 12. Lemma P112 is tested through (O) at m = 0. Corollary 17 is the combination; its content (rank two over all ℓ, s, with the stated bases) was checked at three rational values of Q in my check of v136.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **verified** (exact, by the script).
 

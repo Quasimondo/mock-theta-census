@@ -1,0 +1,17 @@
+ok   1. Theorem 135 (v140): the terms of the rule = (-1)^s Q^F P^(l)/((Q)_kap (Q)_s), 572 cases (l <= 4, s <= 10, kappa <= 12)
+ok   1 control: with n1 added to e0 it fails
+ok   2. P_{M,kappa}: the (a, d) form of v137 = P^(1) of Theorem 135, M, kappa <= 12
+ok   3a. Theorem 131 (a): (A), (B), (a), (b), -2 <= i <= 6, m <= 6, in their stated ranges
+ok   3b. Theorem 131 (b): K = a K(.,0) + b J(.,0), J = c K(.,0) + e J(.,0), m <= 7, i <= 6
+ok   3c. Theorem 131 (c): a_m = C_m, b_m = C_m - D_m, J(i,0) = -v_i
+ok   3d. Theorem 131 (d): K(i,m)(Q) = K(m,i)(1/Q), i, m <= 6
+ok   3e. Theorem 131 (e): K(i,2) = (1+Q+Q^2) K(i,1) - Q K(i,0), i <= 8
+ok   3e control: with Q^2 K(i,0) it fails
+ok   4a. Theorem 132 (a): (A deg), (B deg), (a deg), (b deg) in their stated ranges, i <= 6, m <= 5
+ok   4b. Theorem 132 (b): K deg = A U + B V, Q J deg = c U + e V, m <= 6, i <= 6
+ok   4c. Theorem 132 (c): U0 = 1, V0 = 1 + Q, U1 = 1 + 1/Q, V1 = Q + 3 + 1/Q
+ok   4d. Theorem 132 (d): K deg(i,m)(Q) = K deg(m,i)(1/Q), i, m <= 6
+ok   5a. Theorem 133 (a): (E), (O) for -2 <= i <= 6, m <= 6 (i + m >= 0)
+ok   5b. Theorem 133 (c): the minors at i, m in {0, 1} are Q^2 (even) and 1 (odd)
+ok   6. Theorem 134 (a): P^(1,1)_{M-2,kappa} = Q^(kappa-1)[Q^-M (P^(1,0)_M - P^(1,0)_{M-1}) - P^(0,0)_M], M, kappa <= 12
+ALL OK

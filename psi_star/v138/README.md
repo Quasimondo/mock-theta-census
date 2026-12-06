@@ -6,3 +6,5 @@ Script of `docs/addendum-v138.md` (Theorem 132: for k = 4 the array K°(i, m) = 
 - `run_log.txt` — complete output (under a second).
 
 Run from inside this folder.
+
+Independent check (Claude Opus, 6 Dec 2026): `psi_star/v140/check_v137_140.py` (one script for v137–v140; one second; log `psi_star/v140/run_log_check_v137_140.txt`); see the note at the top of the addendum.

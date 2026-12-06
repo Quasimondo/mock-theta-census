@@ -2,7 +2,7 @@
 
 Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the messages to and from another model, ChatGPT). Who did what: the proof below is ChatGPT's (the change of variables and the exponent identity; in v136 the formula was its derivation, verified numerically). From this side: the check of the exponent identity by hand, line by line (§2 writes the expansion out), and the script.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v140/check_v137_140.py`, one script for v137 to v140, own code from the texts, v101 §1 and v136; nothing from the scripts of v137–v140 or of ChatGPT; exact, Laurent polynomials in Q; one second). **Theorem 135** against the rule itself: (Q)_κ(Q)_s·T_ℓ[s, κ], collected from the tuples of v101 with j = s and c − j = κ, equals (−1)ˢQ^F·P^{(ℓ)}_{M,κ} with F and P^{(ℓ)} as printed, for ℓ = 1, …, 4, s ≤ 10, κ ≤ 12 (572 cases, 283 of them nonzero; zero exactly when s + κ − χ is odd or negative; with n₁ added to e₀ it fails). The proof (a change of variables) was read.
 
 Labels: **proved** (a complete argument is written here), **verified** (exact, by the script).
 
