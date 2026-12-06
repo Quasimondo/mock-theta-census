@@ -1,0 +1,19 @@
+ok   M34 (a): -Q^(k/2) CT[Theta E H_k L(sz)] = 2u_(-k), k <= 9, below Q^20 (direct expansion)
+ok     only integer powers of Q
+ok     control: Q^(ab+1) in L fails
+ok   M34 (b): pi_k = Q^(k/2) CT[1/2 Theta E (S + L(sz) + L(s/z)) H_k], k <= 9, below Q^20
+ok     control: L(sz) - L(s/z) in place of the sum fails
+ok   Lemma P123 (ii): CT[Theta E z^N] = tau(N) - tau(N-2), |N| <= 20, below s^51
+ok   Corollary 24: P_1 = 1/2 sum Q^(ab+n/2) theta_n, below Q^600
+ok   Corollary 24: Q P_3 = 1/2 sum Q^(ab+(n+1)/2)(theta_(n+1) + theta_(n-1)), below Q^600
+ok     control: tau without its sign fails
+ok   Lemma P125 (gamma): CT[Theta E L(sz)((z+1/z-s)H_(k+1) - H_k)] = 2Q s^k, k < 9, below s^50
+ok   Lemma P124 (i): gamma_n = Q^(n-2) gamma_(n-2) + 2, n <= 40
+ok   Lemma P124 (ii) (Kronecker): L(x) - L(Q/x) = product, at two points, 20 digits
+ok   pi = -c + pi~, k <= 61
+ok   pi~(1) = 2^k - F_(k+1), k <= 61
+ok   lowest term of pi~_k is k Q^k, 1 <= k <= 61
+ok   Mehler formula for h_k at one point, 20 digits
+ok   M35 (a): dual of pi~ with the partial pentagonal sums, 12 <= r <= 61: 305 cases
+ok     control: 5j in place of 7j fails
+ALL OK

@@ -69,7 +69,7 @@ report(f'M32 (c): degree r/2 + n(3n+1)/2 and leading coefficient 2(-1)^(n+1), r 
 # ---------------------------------------------------------------- 2. M32 (b): lattice values
 UK = 30; PREC = 160
 def cone(alpha, beta, p, pp, P):                      # 2 x cone sum (v103 conventions), as fmpz_poly to Q^P
-    S = [0]*(P + 1); R = int((8*pp*P)**0.5) + 40
+    S = [0]*(P + 1); R = int((24*pp*P)**0.5) + 40       # wider (v148 check): the boundary |X| = |Y| has exponent ~ Y^2/60; same result at P = 160
     for n in range(-R//(2*p) - 3, R//(2*p) + 4):
         X = abs(2*p*n + alpha)
         for nu in range(-R//(2*pp) - 3, R//(2*pp) + 4):

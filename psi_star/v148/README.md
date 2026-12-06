@@ -21,3 +21,7 @@ Needs python-flint; part 3 uses mpmath.
     python3 failed.py              # 8 seconds; log: run_log_failed.txt
 
 `failed.py` keeps two computations of section 6, Remark 1 of the addendum: (A) the fit of the dual sequence of c + pi~ by a region of the pentagonal index with linear bounds, which fails (the best constants leave 848 of 1215 monomials wrong for 12 <= r <= 30); (B) a relation with step 5 for the sums lambda_N = sum gamma_n s^n tau(n+N), which holds but was not connected with (gamma) of Lemma P125.
+
+    python3 check_v148.py          # about seven minutes; log: run_log_check_v148.txt
+
+`check_v148.py` is the independent check by the second model (Claude Opus), own code: M34 (a) and (b) (moment form) for kappa <= 9 below Q^20 by direct expansion, Lemma P123 (ii), Corollary 24 below Q^600, Lemma P125 (gamma), Lemma P124, section 4 and M35 (a) for 12 <= r <= 61, with controls. Needs python-flint, scipy, mpmath.
