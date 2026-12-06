@@ -1,0 +1,272 @@
+== 16a.1 Theorem 90 (v89) ==
+-- a: Laurent expansion at E = -1 (trapezoid, second method) and L_{-1} R = 0
+  B=(0.3 + 0.25j) mu=(0.3003 + 0.2502j)  c_-1 vs R 1.1e-30  c_0 vs K1-c1R 2.5e-29  |L R|/|R| 6.5e-31
+  B=(0.3 + 0.25j) mu=(-1.0 - 0.001j)  c_-1 vs R 1.6e-30  c_0 vs K1-c1R 1.8e-29  |L R|/|R| 3.2e-30
+  B=(0.3 + 0.25j) mu=(6.5 - 4.0j)  c_-1 vs R 1.2e-30  c_0 vs K1-c1R 1.1e-29  |L R|/|R| 8.5e-31
+  B=(0.3 + 0.25j) mu=(0.37 + 0.81j)  c_-1 vs R 1.6e-30  c_0 vs K1-c1R 1.9e-29  |L R|/|R| 5.7e-31
+  B=(0.05 - 0.02j) mu=(0.05005 - 0.02002j)  c_-1 vs R 1.2e-30  c_0 vs K1-c1R 4.1e-28  |L R|/|R| 3.6e-31
+  B=(0.05 - 0.02j) mu=(-1.0 - 0.001j)  c_-1 vs R 1.4e-30  c_0 vs K1-c1R 5.1e-28  |L R|/|R| 3.6e-31
+  B=(0.05 - 0.02j) mu=(6.5 - 4.0j)  c_-1 vs R 1.0e-30  c_0 vs K1-c1R 7.2e-29  |L R|/|R| 3.8e-31
+  B=(0.05 - 0.02j) mu=(0.37 + 0.81j)  c_-1 vs R 1.2e-30  c_0 vs K1-c1R 1.7e-28  |L R|/|R| 4.9e-31
+  B=(-0.5309 + 0.4863j) mu=(-0.5315 + 0.4868j)  c_-1 vs R 1.1e-30  c_0 vs K1-c1R 5.8e-29  |L R|/|R| 6.9e-30
+  B=(-0.5309 + 0.4863j) mu=(-1.0 - 0.001j)  c_-1 vs R 1.7e-30  c_0 vs K1-c1R 5.8e-29  |L R|/|R| 7.5e-31
+  B=(-0.5309 + 0.4863j) mu=(6.5 - 4.0j)  c_-1 vs R 1.9e-30  c_0 vs K1-c1R 2.0e-30  |L R|/|R| 1.9e-30
+  B=(-0.5309 + 0.4863j) mu=(0.37 + 0.81j)  c_-1 vs R 6.4e-31  c_0 vs K1-c1R 1.1e-29  |L R|/|R| 3.6e-31
+  worst: 1.9e-30 5.1e-28 6.9e-30
+  [625 s]
+-- b: L_{-1} Gt = 1, L_{-1} U = 1 (z d_z, mu d_mu by mp.diff); control: +1/2 -> -1/2 in U
+  B=(0.3 + 0.25j)  max |L Gt - 1| 4.1e-25  max |L U - 1| 8.9e-25
+
+[killed]
+
+== 16a.1 Theorem 90 (v89), blocks b ==
+-- b: L_{-1} Gt = 1, L_{-1} U = 1 (z d_z, mu d_mu by mp.diff); control: +1/2 -> -1/2 in U
+  B=(0.3 + 0.25j)  max |L Gt - 1| 9.0e-17  max |L U - 1| 2.1e-16
+  B=(0.05 - 0.02j)  max |L Gt - 1| 9.0e-17  max |L U - 1| 2.1e-16
+  B=(-0.5309 + 0.4863j)  max |L Gt - 1| 9.0e-17  max |L U - 1| 2.1e-15
+  worst: 9.0e-17 2.1e-15   control min |L U' - 1| = 5.29e-23
+  [932 s]
+
+== 16a.1 Theorem 90 (v89), blocks c ==
+-- c: Gt_mu = Gt_{1/mu}; differences; poles
+  B=(0.3 + 0.25j)  max rel |Gt_mu - Gt_1/mu| 5.7e-21   max rel difference law 1.2e-20
+  B=(0.05 - 0.02j)  max rel |Gt_mu - Gt_1/mu| 1.4e-20   max rel difference law 1.2e-20
+  B=(-0.5309 + 0.4863j)  max rel |Gt_mu - Gt_1/mu| 1.4e-20   max rel difference law 1.2e-20
+  B=(0.3 + 0.25j) spiral z0=(-0.3953 + 0.1898j): Gt(z0(1+1e-6)) (1.6328176 - 0.11707218j), Gt(z0(1+1e-9)) (1.6327484 - 0.11698608j), diff 1.1e-04; d*U: (3.87488 - 7.73758j), (3.87497 - 7.73757j)
+  B=(0.3 + 0.25j) lattice z=-B^2: d*Gt (-1.8756444 + 0.19827814j), (-1.8756435 + 0.19827765j) (simple pole: converge, rel 5.3e-07)
+  B=(0.05 - 0.02j) spiral z0=(-0.0029 + 0.0604j): Gt(z0(1+1e-6)) (0.80689238 + 0.4169676j), Gt(z0(1+1e-9)) (0.80688511 + 0.41696658j), diff 7.3e-06; d*U: (-2.74853 + 0.682075j), (-2.74853 + 0.682079j)
+  B=(0.05 - 0.02j) lattice z=-B^2: d*Gt (-0.86102902 + 0.21762376j), (-0.86102916 + 0.21762354j) (simple pole: converge, rel 2.9e-07)
+  [762 s]
+
+== 16a.1 Theorem 90 (v89), blocks d ==
+-- d: closed form of mu d_mu R and the relation U - Gt
+  B=(0.3 + 0.25j)  max rel closed form 8.8e-21   relation 7.7e-23
+  B=(0.05 - 0.02j)  max rel closed form 9.9e-21   relation 1.7e-22
+  B=(-0.5309 + 0.4863j)  max rel closed form 9.9e-21   relation 2.0e-21
+  [512 s]
+
+== t90e.py (blocks b-d with the derivatives from the sums) ==
+B=(0.3 + 0.25j): (b') max |L Gt - 1| 1.2e-24, |L U - 1| 8.0e-25;  (d') closed form 1.2e-28, relation 4.3e-31   [370 s]
+B=(0.05 - 0.02j): (b') max |L Gt - 1| 1.2e-24, |L U - 1| 8.0e-25;  (d') closed form 1.2e-28, relation 7.7e-31   [966 s]
+B=(-0.5309 + 0.4863j): (b') max |L Gt - 1| 1.2e-23, |L U - 1| 6.1e-24;  (d') closed form 1.2e-28, relation 7.1e-30   [1616 s]
+(b') control (without lambda(-mu z) R): min |L U' - 1| = 6.86e-01
+B=(0.3 + 0.25j) mu=(0.37 + 0.81j): spiral: |Gt(1e-6) - Gt(1e-9)| 2.1e-06, |Gt(1e-9) - Gt(1e-12)| 2.4e-07 (|Gt| 1.64);  d*U -> (3.8748809 - 7.7375811j) (rel step 2.9e-10);  lattice d*Gt -> (-1.8756435 + 0.19827765j) (rel step 5.3e-10)
+B=(0.3 + 0.25j) mu=(-1.0 - 0.001j): spiral: |Gt(1e-6) - Gt(1e-9)| 1.6e-07, |Gt(1e-9) - Gt(1e-12)| 4.4e-09 (|Gt| 0.60);  d*U -> (-1.3034135 - 0.47370522j) (rel step 5.5e-10);  lattice d*Gt -> (-0.1711865 + 0.079558112j) (rel step 4.4e-09)
+B=(0.05 - 0.02j) mu=(0.37 + 0.81j): spiral: |Gt(1e-6) - Gt(1e-9)| 6.9e-07, |Gt(1e-9) - Gt(1e-12)| 1.8e-08 (|Gt| 0.91);  d*U -> (-2.7485266 + 0.68207542j) (rel step 3.7e-10);  lattice d*Gt -> (-0.86102916 + 0.21762354j) (rel step 2.9e-10)
+B=(0.05 - 0.02j) mu=(-1.0 - 0.001j): spiral: |Gt(1e-6) - Gt(1e-9)| 1.3e-07, |Gt(1e-9) - Gt(1e-12)| 8.0e-10 (|Gt| 0.52);  d*U -> (-1.0521565 + 0.02215426j) (rel step 6.3e-12);  lattice d*Gt -> (-0.23745266 - 0.0050890284j) (rel step 3.2e-09)
+B=(-0.531 + 0.486j) mu=(0.37 + 0.81j): spiral: |Gt(1e-6) - Gt(1e-9)| 2.9e-07, |Gt(1e-9) - Gt(1e-12)| 2.9e-08 (|Gt| 0.49);  d*U -> (-0.28212377 + 0.3338025j) (rel step 2.5e-09);  lattice d*Gt -> (-0.369665 - 0.017225303j) (rel step 1.8e-09)
+B=(-0.531 + 0.486j) mu=(-1.0 - 0.001j): spiral: |Gt(1e-6) - Gt(1e-9)| 1.0e-06, |Gt(1e-9) - Gt(1e-12)| 3.5e-09 (|Gt| 0.98);  d*U -> (-0.68056312 - 0.26146955j) (rel step 3.9e-10);  lattice d*Gt -> (-0.078045616 - 0.20227936j) (rel step 4.8e-09)
+[1826 s]
+
+== 16a.2 Theorem 91 (v89) ==
+x = (0.3 - 0.6j): |Q| = 0.023, |P^2| = 0.000, d0 = 29.1 deg; heights s0 0.409, s_-1 -0.409, highest zero -1.004
+  a = (0.13 + 0.05j): |B0(1/2)|/(|I1|+|I2|) = 1.7e-22  (Lemma P63)   [3 s]
+    alpha = (0.2 + 0.1j): (a) 3.2e-19 [wrong pairing 1.67e+00]  (b) U 7.3e-19 [wrong 4.99e-01]  Gt 1.2e-18 [wrong 9.3e-19]
+    alpha = (-0.35 + 0.27j): (a) 1.1e-18 [wrong pairing 3.28e+00]  (b) U 4.5e-18 [wrong 1.69e+00]  Gt 1.9e-17 [wrong 1.7e-17]
+    (c) L_h[n^P] 1.0e-20   G0 law 5.4e-17   [119 s]
+  a = (-0.31 - 0.08j): |B0(1/2)|/(|I1|+|I2|) = 3.4e-22  (Lemma P63)   [123 s]
+    alpha = (0.2 + 0.1j): (a) 8.5e-17 [wrong pairing 1.59e+00]  (b) U 4.3e-16 [wrong 1.45e+00]  Gt 1.7e-16 [wrong 3.2e-16]
+    alpha = (-0.35 + 0.27j): (a) 1.2e-16 [wrong pairing 1.30e+00]  (b) U 1.0e-15 [wrong 1.45e+00]  Gt 2.1e-15 [wrong 2.1e-15]
+    (c) L_h[n^P] 2.8e-20   G0 law 2.0e-15   [310 s]
+
+== 16a.2 Theorem 91 (v89) ==
+x = (1.0 - 0.15j): |Q| = 0.390, |P^2| = 0.398, d0 = 42.9 deg; heights s0 0.393, s_-1 -0.393, highest zero -1.069
+  a = (0.13 + 0.05j): |B0(1/2)|/(|I1|+|I2|) = 5.4e-21  (Lemma P63)   [36 s]
+    alpha = (0.2 + 0.1j): (a) 1.2e-20 [wrong pairing 9.27e-01]  (b) U 1.6e-20 [wrong 1.09e+00]  Gt 1.1e-19 [wrong 6.0e-20]
+    alpha = (-0.35 + 0.27j): (a) 2.5e-20 [wrong pairing 5.71e+00]  (b) U 1.6e-20 [wrong 7.17e+00]  Gt 2.5e-20 [wrong 5.4e-19]
+    (c) L_h[n^P] 1.1e-20   G0 law 7.4e-20   [759 s]
+  a = (-0.31 - 0.08j): |B0(1/2)|/(|I1|+|I2|) = 4.9e-21  (Lemma P63)   [812 s]
+    alpha = (0.2 + 0.1j): (a) 9.7e-20 [wrong pairing 7.91e+01]  (b) U 1.1e-19 [wrong 1.51e+02]  Gt 1.2e-19 [wrong 8.4e-18]
+    alpha = (-0.35 + 0.27j): (a) 2.8e-19 [wrong pairing 1.58e-01]  (b) U 6.2e-19 [wrong 2.57e-01]  Gt 6.0e-19 [wrong 1.0e-19]
+    (c) L_h[n^P] 2.8e-20   G0 law 4.3e-20   [1706 s]
+
+== 16a.2 Theorem 91 (v89) ==
+x = (-0.8 - 0.3j): |Q| = 0.152, |P^2| = 0.076, d0 = 5.1 deg; heights s0 0.123, s_-1 -0.123, highest zero -0.220
+  a = (0.13 + 0.05j): |B0(1/2)|/(|I1|+|I2|) = 3.0e-21  (Lemma P63)   [73 s]
+    alpha = (0.2 + 0.1j): (a) 4.4e-20 [wrong pairing 1.35e+00]  (b) U 2.9e-20 [wrong 7.98e-01]  Gt 1.5e-19 [wrong 1.7e-19]
+    alpha = (-0.35 + 0.27j): (a) 1.1e-19 [wrong pairing 4.20e+00]  (b) U 2.8e-19 [wrong 4.11e+00]  Gt 1.1e-19 [wrong 1.6e-19]
+    (c) L_h[n^P] 1.3e-20   G0 law 2.1e-18   [801 s]
+  a = (-0.31 - 0.08j): |B0(1/2)|/(|I1|+|I2|) = 1.7e-21  (Lemma P63)   [922 s]
+    alpha = (0.2 + 0.1j): (a) 5.7e-20 [wrong pairing 1.14e+00]  (b) U 1.6e-19 [wrong 1.14e+00]  Gt 1.7e-19 [wrong 1.7e-19]
+    alpha = (-0.35 + 0.27j): (a) 2.0e-20 [wrong pairing 1.55e+00]  (b) U 1.2e-20 [wrong 6.75e-01]  Gt 7.7e-20 [wrong 5.5e-20]
+    (c) L_h[n^P] 9.8e-21   G0 law 2.2e-19   [1742 s]
+
+== 16a.2 Theorem 91 (v89) ==
+x = (2.5 - 0.4j): |Q| = 0.081, |P^2| = 0.676, d0 = 42.7 deg; heights s0 0.625, s_-1 -0.625, highest zero -1.052
+  a = (0.13 + 0.05j): |B0(1/2)|/(|I1|+|I2|) = 2.1e-21  (Lemma P63)   [42 s]
+    alpha = (0.2 + 0.1j): (a) 2.1e-20 [wrong pairing 2.18e+00]  (b) U 1.6e-20 [wrong 3.19e-01]  Gt 2.4e-20 [wrong 1.3e-20]
+    alpha = (-0.35 + 0.27j): (a) 7.5e-21 [wrong pairing 2.49e+00]  (b) U 1.9e-20 [wrong 3.30e-01]  Gt 1.6e-20 [wrong 1.8e-20]
+    (c) L_h[n^P] 7.9e-21   G0 law 2.5e-19   [810 s]
+  a = (-0.31 - 0.08j): |B0(1/2)|/(|I1|+|I2|) = 3.2e-22  (Lemma P63)   [885 s]
+    alpha = (0.2 + 0.1j): (a) 5.6e-21 [wrong pairing 1.01e+00]  (b) U 1.6e-20 [wrong 8.68e-01]  Gt 1.8e-20 [wrong 1.7e-20]
+    alpha = (-0.35 + 0.27j): (a) 4.7e-21 [wrong pairing 3.16e+00]  (b) U 2.2e-20 [wrong 3.29e+00]  Gt 6.7e-21 [wrong 2.4e-20]
+    (c) L_h[n^P] 7.1e-21   G0 law 9.8e-20   [1755 s]
+
+== lam_jacobi.py ==
+x = (0.3 - 0.6j): max |lambda law| 1.4e-31, max |E2 law| 1.9e-31
+x = (1.0 - 0.15j): max |lambda law| 3.2e-30, max |E2 law| 1.8e-30
+x = (-0.8 - 0.3j): max |lambda law| 3.2e-30, max |E2 law| 1.8e-30
+x = (2.5 - 0.4j): max |lambda law| 3.2e-30, max |E2 law| 1.8e-30
+
+== 16a.3 Theorem 93 (v91) ==
+x = (0.3 - 0.6j), c0 = (0.2 + 0.0j), a = (0.13 + 0.05j): khat = 0.5; heights s0 0.409, s_-1 -0.409, highest zero -0.825
+  1  alpha = (0.2 + 0.1j): |D|/|f| = 9.0e-21
+  1  alpha = (-0.35 + 0.27j): |D|/|f| = 5.0e-21
+  1  alpha = (0.05 - 0.4j): |D|/|f| = 9.6e-21
+  2  Res f_mu: circle (-0.051287783 - 0.034362782j), formula (-0.051287783 - 0.034362782j), rel 1.1e-20;  Res Phi[g_nu]: rel 7.4e-21;  Res D (circle) / Res f = 1.5e-20
+  3  K_y[n_P] vs kappa_y n_Q: rel 5.5e-21   [control (E;Q): 1.20e+00]
+  4  |L_E Phi_y[g] - 1| = 2.5e-21;  D(alpha+1), D(alpha+x) - D(alpha): 2.1e-21, 1.1e-21 (|D| itself 3.1e-21)   [203 s]
+x = (1.0 - 0.15j), c0 = (-0.3 + 0.1j), a = (-0.31 - 0.08j): khat = -0.1667; heights s0 0.393, s_-1 -0.393, highest zero -0.455
+  1  alpha = (0.2 + 0.1j): |D|/|f| = 1.0e-20
+  1  alpha = (-0.35 + 0.27j): |D|/|f| = 7.0e-21
+  1  alpha = (0.05 - 0.4j): |D|/|f| = 8.2e-20
+  2  Res f_mu: circle (0.087393353 + 0.36461269j), formula (0.087393353 + 0.36461269j), rel 1.2e-20;  Res Phi[g_nu]: rel 5.9e-21;  Res D (circle) / Res f = 1.3e-20
+  3  K_y[n_P] vs kappa_y n_Q: rel 2.3e-20   [control (E;Q): 1.91e+00]
+  4  |L_E Phi_y[g] - 1| = 2.7e-21;  D(alpha+1), D(alpha+x) - D(alpha): 8.5e-22, 6.8e-22 (|D| itself 3.3e-21)   [427 s]
+
+== 16a.4 Theorems 95, 96 (v92), exact series; Lemma P69 ==
+M = [0, 1, 2, 1, 2, -1, 2, -2, 0, -1, 0, -4] ...;  D = [1, 0, -1, 0, -1, 0, 0, 0, 1, 0, 0, 0] ...   [0 s]
+95 (i)   to Q^100: True   (each bracket checked O(Q^{(n+1)^2}))   [133 s]
+95 (ii)  sum w_m = 1: True;  M = sum w_m Phi_{m-1}: True;  control (Phi_m): False   [273 s]
+95 (iii) M = sum h_j D_j: True (j <= 23)   [273 s]
+95 (iv)  M Lambert: True;  D: True;  2 C(1) = -(M + D): True;  control H_A: False   [273 s]
+95 (v)   M = (Q)^-1 sum Q^{m^2} J_m/(Q)_m: True   [273 s]
+96 (a)   c_-k = c_k (k<=300): True;  c_0 = D: True;  sum_k c_k = M: True
+96 (b)   functional equation, coefficients |k| <= 25: True
+96 (c)   Ft_k = f_k, -f_(-k-1) for |k| <= 15: True;  relation: True
+96 (d)   Ft(Q^i) i=1..6: [True, True, True, True, True, True];  M = (Q)^-2 sum (2k+1) f_k: True   [274 s]
+P69 sympy: R1: involution True, (X,Y) map (True, True), form True, n'+nu'-(n+nu) = 0
+           R2: involution True, (X,Y) map (True, True), form True, n'+nu'-(n+nu) = -10*n + 6*nu - 2 (even: True)
+P69 lattice |n|,|nu| <= 60: exponent preserved True, parity changes 0, fixed lines True, sign of Y True, open cone -> complement True
+[274 s]
+
+== 16a.5 Theorem 107 (v98): lattice values at roots of unity ==
+zeta = (1.0 + 0.0j) (order 1), k = -1: a_0..a_3 = (1.0 + 0.0j), (1.0 + 0.0j), (4.5 + 0.0j), (22.166667 + 0.0j)
+   s = 4.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 2.3e-01  2.7e-01  3.9e-01  5.5e-01  7.4e-01  9.9e-01  1.3e+00  1.6e+00   [ctrl k->-k, K=3: 1.13e+01]  [1 s]
+   s = 2.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.0e-01  1.1e-01  1.5e-01  1.9e-01  2.4e-01  2.9e-01  3.5e-01  4.1e-01   [ctrl k->-k, K=3: 3.95e+01]  [2 s]
+   s = 1.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 4.7e-02  5.3e-02  6.9e-02  8.7e-02  1.0e-01  1.2e-01  1.4e-01  1.6e-01   [ctrl k->-k, K=3: 1.49e+02]  [9 s]
+   s = 5.00e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 2.3e-02  2.5e-02  3.3e-02  4.1e-02  4.9e-02  5.8e-02  6.6e-02  7.5e-02   [ctrl k->-k, K=3: 5.81e+02]  [31 s]
+   deviation(s)/deviation(s/2) at the two smallest s, K=0..7: 2.05  2.07  2.09  2.11  2.12  2.14  2.17  2.19
+zeta = (1.0 + 0.0j) (order 1), k = 0: a_0..a_3 = (1.0 + 0.0j), (1.0 + 0.0j), (3.5 + 0.0j), (16.166667 + 0.0j)
+   s = 4.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.8e-01  2.5e-01  3.8e-01  5.3e-01  7.2e-01  9.7e-01  1.3e+00  1.6e+00   [ctrl k->-k, K=3: 5.27e-01]  [32 s]
+   s = 2.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 7.7e-02  1.1e-01  1.5e-01  1.9e-01  2.4e-01  2.9e-01  3.4e-01  4.0e-01   [ctrl k->-k, K=3: 1.89e-01]  [33 s]
+   s = 1.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 3.7e-02  4.9e-02  6.7e-02  8.4e-02  1.0e-01  1.2e-01  1.4e-01  1.6e-01   [ctrl k->-k, K=3: 8.43e-02]  [40 s]
+   s = 5.00e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.8e-02  2.4e-02  3.2e-02  4.0e-02  4.8e-02  5.7e-02  6.5e-02  7.4e-02   [ctrl k->-k, K=3: 4.01e-02]  [67 s]
+   deviation(s)/deviation(s/2) at the two smallest s, K=0..7: 2.05  2.07  2.09  2.10  2.12  2.14  2.16  2.19
+zeta = (1.0 + 0.0j) (order 1), k = 1: a_0..a_3 = (1.0 + 0.0j), (1.0 + 0.0j), (2.5 + 0.0j), (11.166667 + 0.0j)
+   s = 4.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.2e-01  2.4e-01  3.6e-01  5.1e-01  7.1e-01  9.6e-01  1.3e+00  1.6e+00   [ctrl k->-k, K=3: 2.23e+01]  [67 s]
+   s = 2.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 5.5e-02  1.0e-01  1.4e-01  1.9e-01  2.3e-01  2.8e-01  3.4e-01  4.0e-01   [ctrl k->-k, K=3: 8.30e+01]  [69 s]
+   s = 1.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 2.6e-02  4.8e-02  6.5e-02  8.3e-02  1.0e-01  1.2e-01  1.4e-01  1.6e-01   [ctrl k->-k, K=3: 3.16e+02]  [77 s]
+   s = 5.00e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.3e-02  2.3e-02  3.1e-02  3.9e-02  4.8e-02  5.6e-02  6.5e-02  7.4e-02   [ctrl k->-k, K=3: 1.23e+03]  [108 s]
+   deviation(s)/deviation(s/2) at the two smallest s, K=0..7: 2.05  2.07  2.08  2.10  2.12  2.14  2.16  2.18
+zeta = (1.0 + 0.0j) (order 1), k = 2: a_0..a_3 = (1.0 + 0.0j), (1.0 + 0.0j), (1.5 + 0.0j), (7.1666667 + 0.0j)
+   s = 4.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 7.6e-02  2.6e-01  3.6e-01  5.1e-01  7.0e-01  9.5e-01  1.3e+00  1.6e+00   [ctrl k->-k, K=3: 7.10e+01]  [109 s]
+   s = 2.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 3.3e-02  1.1e-01  1.4e-01  1.8e-01  2.3e-01  2.8e-01  3.4e-01  4.0e-01   [ctrl k->-k, K=3: 2.60e+02]  [111 s]
+   s = 1.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.6e-02  5.1e-02  6.4e-02  8.2e-02  1.0e-01  1.2e-01  1.4e-01  1.6e-01   [ctrl k->-k, K=3: 9.90e+02]  [118 s]
+   s = 5.00e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 7.7e-03  2.5e-02  3.1e-02  3.9e-02  4.8e-02  5.6e-02  6.5e-02  7.4e-02   [ctrl k->-k, K=3: 3.86e+03]  [151 s]
+   deviation(s)/deviation(s/2) at the two smallest s, K=0..7: 2.05  2.06  2.08  2.10  2.12  2.14  2.16  2.18
+zeta = (-1.0 + 0.0j) (order 2), k = -1: a_0..a_3 = (-1.0 + 0.0j), (-9.0 + 0.0j), (-108.5 + 0.0j), (-2043.5 + 0.0j)
+   s = 1.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.5e-01  2.6e-01  3.8e-01  5.3e-01  7.2e-01  9.7e-01  1.3e+00  1.6e+00   [ctrl k->-k, K=3: 8.91e+01]  [156 s]
+   s = 5.00e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 6.7e-02  1.1e-01  1.5e-01  1.9e-01  2.4e-01  2.9e-01  3.4e-01  4.0e-01   [ctrl k->-k, K=3: 6.69e+02]  [169 s]
+   s = 2.50e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 3.2e-02  5.0e-02  6.7e-02  8.4e-02  1.0e-01  1.2e-01  1.4e-01  1.6e-01   [ctrl k->-k, K=3: 5.21e+03]  [207 s]
+   s = 1.25e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.5e-02  2.4e-02  3.2e-02  4.0e-02  4.8e-02  5.7e-02  6.5e-02  7.4e-02   [ctrl k->-k, K=3: 4.12e+04]  [386 s]
+   deviation(s)/deviation(s/2) at the two smallest s, K=0..7: 2.05  2.07  2.09  2.10  2.12  2.14  2.16  2.19
+zeta = (-1.0 + 0.0j) (order 2), k = 0: a_0..a_3 = (3.0 + 0.0j), (15.0 + 0.0j), (188.5 + 0.0j), (3450.5 + 0.0j)
+   s = 1.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.6e-01  2.5e-01  3.7e-01  5.2e-01  7.2e-01  9.7e-01  1.3e+00  1.6e+00   [ctrl k->-k, K=3: 5.23e-01]  [389 s]
+   s = 5.00e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 6.9e-02  1.0e-01  1.4e-01  1.9e-01  2.3e-01  2.9e-01  3.4e-01  4.0e-01   [ctrl k->-k, K=3: 1.88e-01]  [399 s]
+   s = 2.50e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 3.3e-02  4.9e-02  6.6e-02  8.4e-02  1.0e-01  1.2e-01  1.4e-01  1.6e-01   [ctrl k->-k, K=3: 8.39e-02]  [431 s]
+   s = 1.25e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.6e-02  2.4e-02  3.2e-02  4.0e-02  4.8e-02  5.7e-02  6.5e-02  7.4e-02   [ctrl k->-k, K=3: 3.99e-02]  [600 s]
+   deviation(s)/deviation(s/2) at the two smallest s, K=0..7: 2.05  2.07  2.08  2.10  2.12  2.14  2.16  2.19
+zeta = (-1.0 + 0.0j) (order 2), k = 1: a_0..a_3 = (-1.0 + 0.0j), (-5.0 + 0.0j), (-70.5 + 0.0j), (-1293.8333 + 0.0j)
+   s = 1.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.8e-01  2.5e-01  3.7e-01  5.3e-01  7.2e-01  9.7e-01  1.3e+00  1.6e+00   [ctrl k->-k, K=3: 1.40e+02]  [604 s]
+   s = 5.00e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 7.8e-02  1.1e-01  1.5e-01  1.9e-01  2.4e-01  2.9e-01  3.4e-01  4.0e-01   [ctrl k->-k, K=3: 1.06e+03]  [617 s]
+   s = 2.50e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 3.7e-02  4.9e-02  6.6e-02  8.4e-02  1.0e-01  1.2e-01  1.4e-01  1.6e-01   [ctrl k->-k, K=3: 8.28e+03]  [658 s]
+   s = 1.25e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.8e-02  2.4e-02  3.2e-02  4.0e-02  4.8e-02  5.7e-02  6.5e-02  7.4e-02   [ctrl k->-k, K=3: 6.54e+04]  [841 s]
+   deviation(s)/deviation(s/2) at the two smallest s, K=0..7: 2.05  2.07  2.08  2.10  2.12  2.14  2.16  2.19
+zeta = (-1.0 + 0.0j) (order 2), k = 2: a_0..a_3 = (3.0 + 0.0j), (11.0 + 0.0j), (122.5 + 0.0j), (2224.8333 + 0.0j)
+   s = 1.00e-02: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.4e-01  2.5e-01  3.7e-01  5.2e-01  7.1e-01  9.6e-01  1.3e+00  1.6e+00   [ctrl k->-k, K=3: 1.80e+02]  [845 s]
+   s = 5.00e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 6.1e-02  1.0e-01  1.4e-01  1.9e-01  2.3e-01  2.8e-01  3.4e-01  4.0e-01   [ctrl k->-k, K=3: 1.31e+03]  [855 s]
+   s = 2.50e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 2.9e-02  4.8e-02  6.5e-02  8.3e-02  1.0e-01  1.2e-01  1.4e-01  1.6e-01   [ctrl k->-k, K=3: 9.98e+03]  [896 s]
+   s = 1.25e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.4e-02  2.3e-02  3.1e-02  4.0e-02  4.8e-02  5.7e-02  6.5e-02  7.4e-02   [ctrl k->-k, K=3: 7.80e+04]  [1070 s]
+   deviation(s)/deviation(s/2) at the two smallest s, K=0..7: 2.05  2.07  2.08  2.10  2.12  2.14  2.16  2.18
+zeta = (0.0 + 1.0j) (order 4), k = -1: a_0..a_3 = (4.0 + 3.0j), (84.0 + 87.0j), (4244.0 + 4233.5j), (311240.0 + 311302.5j)
+   s = 2.50e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.6e-01  2.5e-01  3.7e-01  5.2e-01  7.2e-01  9.7e-01  1.3e+00  1.6e+00   [ctrl k->-k, K=3: 6.48e+03]  [1098 s]
+   s = 1.25e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 6.8e-02  1.1e-01  1.4e-01  1.9e-01  2.3e-01  2.9e-01  3.4e-01  4.0e-01   [ctrl k->-k, K=3: 1.00e+05]  [1163 s]
+   s = 6.25e-04: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 3.2e-02  4.9e-02  6.6e-02  8.4e-02  1.0e-01  1.2e-01  1.4e-01  1.6e-01   [ctrl k->-k, K=3: 1.58e+06]  [1342 s]
+   s = 3.13e-04: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.6e-02  2.4e-02  3.2e-02  4.0e-02  4.8e-02  5.7e-02  6.5e-02  7.4e-02   [ctrl k->-k, K=3: 2.51e+07]  [2188 s]
+   deviation(s)/deviation(s/2) at the two smallest s, K=0..7: 2.05  2.07  2.08  2.10  2.12  2.14  2.16  2.19
+zeta = (0.0 + 1.0j) (order 4), k = 0: a_0..a_3 = (2.0 + 3.0j), (56.0 + 53.0j), (2656.0 + 2669.5j), (194533.33 + 194444.83j)
+   s = 2.50e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.5e-01  2.5e-01  3.7e-01  5.2e-01  7.2e-01  9.7e-01  1.3e+00  1.6e+00   [ctrl k->-k, K=3: 5.22e-01]  [2203 s]
+   s = 1.25e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 6.7e-02  1.0e-01  1.4e-01  1.9e-01  2.3e-01  2.9e-01  3.4e-01  4.0e-01   [ctrl k->-k, K=3: 1.88e-01]  [2248 s]
+   s = 6.25e-04: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 3.2e-02  4.9e-02  6.6e-02  8.4e-02  1.0e-01  1.2e-01  1.4e-01  1.6e-01   [ctrl k->-k, K=3: 8.38e-02]  [2403 s]
+   s = 3.13e-04: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.6e-02  2.4e-02  3.2e-02  4.0e-02  4.8e-02  5.7e-02  6.5e-02  7.4e-02   [ctrl k->-k, K=3: 3.98e-02]  [3152 s]
+   deviation(s)/deviation(s/2) at the two smallest s, K=0..7: 2.05  2.07  2.08  2.10  2.12  2.14  2.16  2.19
+zeta = (0.0 + 1.0j) (order 4), k = 1: a_0..a_3 = (2.0 - 7.0j), (34.0 - 141.0j), (1666.0 - 6999.5j), (121046.67 - 509971.5j)
+   s = 2.50e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.5e-01  2.5e-01  3.7e-01  5.2e-01  7.2e-01  9.7e-01  1.3e+00  1.6e+00   [ctrl k->-k, K=3: 5.46e+03]  [3169 s]
+   s = 1.25e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 6.8e-02  1.0e-01  1.4e-01  1.9e-01  2.3e-01  2.9e-01  3.4e-01  4.0e-01   [ctrl k->-k, K=3: 8.44e+04]  [3214 s]
+   s = 6.25e-04: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 3.3e-02  4.9e-02  6.6e-02  8.4e-02  1.0e-01  1.2e-01  1.4e-01  1.6e-01   [ctrl k->-k, K=3: 1.33e+06]  [3388 s]
+   s = 3.13e-04: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.6e-02  2.3e-02  3.2e-02  4.0e-02  4.8e-02  5.7e-02  6.5e-02  7.4e-02   [ctrl k->-k, K=3: 2.11e+07]  [4166 s]
+   deviation(s)/deviation(s/2) at the two smallest s, K=0..7: 2.05  2.07  2.08  2.10  2.12  2.14  2.16  2.19
+zeta = (0.0 + 1.0j) (order 4), k = 2: a_0..a_3 = (-4.0 + 1.0j), (-78.0 + 21.0j), (-4206.0 + 1036.5j), (-308508.0 + 75047.5j)
+   s = 2.50e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.7e-01  2.5e-01  3.7e-01  5.2e-01  7.2e-01  9.7e-01  1.3e+00  1.6e+00   [ctrl k->-k, K=3: 1.41e+02]  [4177 s]
+   s = 1.25e-03: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 7.4e-02  1.0e-01  1.5e-01  1.9e-01  2.3e-01  2.9e-01  3.4e-01  4.0e-01   [ctrl k->-k, K=3: 1.07e+03]  [4211 s]
+   s = 6.25e-04: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 3.5e-02  4.9e-02  6.6e-02  8.4e-02  1.0e-01  1.2e-01  1.4e-01  1.6e-01   [ctrl k->-k, K=3: 8.29e+03]  [4336 s]
+   s = 3.13e-04: |E_K/(a_(K+1) s^(K+1)) - 1|, K=0..7: 1.7e-02  2.4e-02  3.2e-02  4.0e-02  4.8e-02  5.7e-02  6.5e-02  7.4e-02   [ctrl k->-k, K=3: 6.54e+04]  [4893 s]
+   deviation(s)/deviation(s/2) at the two smallest s, K=0..7: 2.05  2.07  2.08  2.10  2.12  2.14  2.16  2.19
+
+== 16a.6 Theorem 110 (b), (c) (v102) ==
+Q = (0.3 + 0.1j): (b) F1 type max rel 3.0e-29, F3 type max rel 7.5e-29 (c <= 12, all m; relative to the left side, which cancels for large c);  max abs 1.3e+02, 6.7e+07;  control min rel 6.70e-01   [151 s]
+   R_(2,1) = (0.28297033603 + 0.0797705070004j): rule vs kernel form rel 3.7e-31 (13 of 14 chains; largest skipped term 2e-46);  single kernel K_(2,l): rel 2.7e-31
+   R3_(2,1) = (0.826302114351 - 0.0965408370133j): rule vs kernel form rel 6.5e-31 (13 of 13 chains; largest skipped term 0e+00)
+   R_(2,2) = (-0.123181476768 - 0.00779422654422j): rule vs kernel form rel 4.0e-31 (12 of 14 chains; largest skipped term 2e-46);  single kernel K_(2,l): rel 2.0e-31
+   R3_(2,2) = (0.40301621925 - 0.0909167932806j): rule vs kernel form rel 2.7e-31 (13 of 14 chains; largest skipped term 2e-46)
+   R_(3,1) = (0.299810915501 + 0.0977628433166j): rule vs kernel form rel 3.7e-31 (58 of 105 chains; largest skipped term 1e-40)
+   R3_(3,1) = (0.927900545662 - 0.00551377485114j): rule vs kernel form rel 3.2e-31 (58 of 91 chains; largest skipped term 1e-40)
+   R_(3,2) = (-0.0636086371389 + 0.0156309218414j): rule vs kernel form rel 9.8e-31 (55 of 105 chains; largest skipped term 3e-41)
+   R3_(3,2) = (1.07076494498 - 0.0143942820357j): rule vs kernel form rel 5.4e-31 (68 of 104 chains; largest skipped term 3e-41)
+   R_(3,3) = (-0.0789619763488 - 0.0517679725234j): rule vs kernel form rel 2.4e-31 (48 of 105 chains; largest skipped term 3e-41)
+   R3_(3,3) = (0.479331182174 - 0.0356578028225j): rule vs kernel form rel 3.8e-31 (61 of 105 chains; largest skipped term 3e-41)
+Q = (-0.25 + 0.2j): (b) F1 type max rel 8.6e-29, F3 type max rel 8.8e-29 (c <= 12, all m; relative to the left side, which cancels for large c);  max abs 1.3e+02, 1.9e+08;  control min rel 4.25e-01   [842 s]
+   R_(2,1) = (-0.269780363251 + 0.169130726628j): rule vs kernel form rel 7.3e-31 (13 of 14 chains; largest skipped term 1e-45);  single kernel K_(2,l): rel 1.2e-30
+   R3_(2,1) = (1.12799695742 - 0.120444226071j): rule vs kernel form rel 2.2e-32 (13 of 13 chains; largest skipped term 0e+00)
+   R_(2,2) = (0.14995161294 - 0.0564403999961j): rule vs kernel form rel 8.3e-31 (12 of 14 chains; largest skipped term 1e-45);  single kernel K_(2,l): rel 3.1e-31
+   R3_(2,2) = (0.460711075548 + 0.0701759878874j): rule vs kernel form rel 8.2e-31 (13 of 14 chains; largest skipped term 1e-45)
+   R_(3,1) = (-0.253886533063 + 0.201636456392j): rule vs kernel form rel 6.8e-31 (59 of 105 chains; largest skipped term 3e-42)
+   R3_(3,1) = (1.15271645559 - 0.194850109502j): rule vs kernel form rel 1.1e-31 (59 of 91 chains; largest skipped term 3e-42)
+   R_(3,2) = (0.168093851911 - 0.182384298185j): rule vs kernel form rel 6.0e-31 (55 of 105 chains; largest skipped term 9e-41)
+   R3_(3,2) = (0.84981312289 + 0.200192544891j): rule vs kernel form rel 5.5e-31 (68 of 104 chains; largest skipped term 9e-41)
+   R_(3,3) = (-0.0239429417406 + 0.0966728945565j): rule vs kernel form rel 2.6e-31 (48 of 105 chains; largest skipped term 9e-41)
+   R3_(3,3) = (0.495076606667 - 0.0250790366058j): rule vs kernel form rel 8.7e-31 (61 of 105 chains; largest skipped term 9e-41)
+Q = (0.45 + 0.0j): (b) F1 type max rel 4.8e-30, F3 type max rel 1.2e-29 (c <= 12, all m; relative to the left side, which cancels for large c);  max abs 1.5e-08, 3.7e-04;  control min rel 6.39e-01   [1632 s]
+   R_(2,1) = (0.389410700881 + 0.0j): rule vs kernel form rel 1.8e-30 (14 of 14 chains; largest skipped term 0e+00);  single kernel K_(2,l): rel 4.4e-32
+   R3_(2,1) = (0.595225402409 + 0.0j): rule vs kernel form rel 7.5e-31 (13 of 13 chains; largest skipped term 0e+00)
+   R_(2,2) = (-0.0686649241458 + 0.0j): rule vs kernel form rel 4.8e-32 (14 of 14 chains; largest skipped term 0e+00);  single kernel K_(2,l): rel 8.2e-31
+   R3_(2,2) = (0.168334313113 + 0.0j): rule vs kernel form rel 7.9e-31 (14 of 14 chains; largest skipped term 0e+00)
+   R_(3,1) = (0.438918180624 + 0.0j): rule vs kernel form rel 1.5e-30 (79 of 105 chains; largest skipped term 2e-41)
+   R3_(3,1) = (0.897510986956 + 0.0j): rule vs kernel form rel 4.4e-31 (74 of 91 chains; largest skipped term 2e-41)
+   R_(3,2) = (-0.00669325264603 + 0.0j): rule vs kernel form rel 7.5e-30 (76 of 105 chains; largest skipped term 6e-41)
+   R3_(3,2) = (0.989960962538 + 0.0j): rule vs kernel form rel 5.3e-31 (85 of 104 chains; largest skipped term 1e-41)
+   R_(3,3) = (-0.158920747365 + 0.0j): rule vs kernel form rel 3.6e-31 (71 of 105 chains; largest skipped term 6e-41)
+   R3_(3,3) = (0.364729188468 + 0.0j): rule vs kernel form rel 4.9e-31 (82 of 105 chains; largest skipped term 6e-41)
+
+== 16a.7 Corollary 5 (a) (v98): D_j^+(-k) ==
+D_1^+
+  k=0: 1   second method equal: True   table: True   60^k D integer: True
+  k=1: 71/60   second method equal: True   table: True   60^k D integer: True
+  k=2: 26641/3600   second method equal: True   table: True   60^k D integer: True
+  k=3: 21806711/216000   second method equal: True   table: True   60^k D integer: True
+  k=4: 31824197281/12960000   second method equal: True   table: True   60^k D integer: True
+  k=5: 72548879885351/777600000   second method equal: True   table: True   60^k D integer: True
+  k=6: 238164398137087921/46656000000   second method equal: True   table: -   60^k D integer: True
+  k=7: 1064181260798036251991/2799360000000   second method equal: True   table: -   60^k D integer: True
+  k=8: 6210668547635974551754561/167961600000000   second method equal: True   table: -   60^k D integer: True
+D_2^+
+  k=0: 1   second method equal: True   table: True   60^k D integer: True
+  k=1: 119/60   second method equal: True   table: True   60^k D integer: True
+  k=2: 42961/3600   second method equal: True   table: True   60^k D integer: True
+  k=3: 35294759/216000   second method equal: True   table: True   60^k D integer: True
+  k=4: 51491202721/12960000   second method equal: True   table: True   60^k D integer: True
+  k=5: 117386849808599/777600000   second method equal: True   table: True   60^k D integer: True
+  k=6: 385358002658567281/46656000000   second method equal: True   table: -   60^k D integer: True
+  k=7: 1721881486085155733639/2799360000000   second method equal: True   table: -   60^k D integer: True
+  k=8: 10049072783875644763064641/167961600000000   second method equal: True   table: -   60^k D integer: True
