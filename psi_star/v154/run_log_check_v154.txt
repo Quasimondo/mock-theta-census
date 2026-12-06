@@ -1,0 +1,39 @@
+ok   (H1)-(H4), m < 20 (H4: m < 30)
+ok   Step C: Rogers-Szego delta solves the homogeneous (R2), n <= 6, k <= 14; n = 0 gives eta
+ok   Lemma P146 (ii) for the closed form, k <= 40, below Q^300
+ok   Lemma P80 double sums = cone sums: 2u_0, 2u_(-1)
+ok   Lemma P147: v_0 = 2u_0, v_1 = 2u_(-1) + Q
+ok   Theorem 149 (closed form): v_k = 2u_(-k) + pi_k, k <= 40, below Q^300
+ok     control: pi_k with h_k in place of 1 + h_k fails
+ok   Corollary 29 (b): -2P_1 and 1 - 2P_3 as sums
+ok   [Q=0.3] y^(-1)_k = Q^k, k < 12
+ok   [Q=0.3] Lemma P145 (i), n <= 5, k < 12
+ok   [Q=0.3] Lemma P145 (ii), n <= 5, k < 12
+ok     control: rho_n with one power of (Q)_n fails
+ok   [Q=0.3] Lemma P145 (iii) and the case n = 0, n <= 5, k < 12
+ok   [Q=0.3] Theorem 149 from the definition of the moments, k < 12
+ok     control: u in place of 2u fails
+ok   [Q=0.3] Theorem 144: moments of 1/2 Theta E (L(sz) + L(s/z)) = -2u_(-k), k < 12
+ok   [Q=0.3] Corollary 29 (a), moment form: moments of E (S + L + L) = pi_k, k < 12
+ok   [Q=0.3] Remark 4: S = sum of simple fractions on |z| = 1 (max error 8.9e-16)
+ok     control: w_i without the -1 fails
+ok   [Q=0.3] Remark 3: the q-Gauss identity, n <= 4, on |z| = 1
+ok   [Q=0.15] y^(-1)_k = Q^k, k < 12
+ok   [Q=0.15] Lemma P145 (i), n <= 5, k < 12
+ok   [Q=0.15] Lemma P145 (ii), n <= 5, k < 12
+ok     control: rho_n with one power of (Q)_n fails
+ok   [Q=0.15] Lemma P145 (iii) and the case n = 0, n <= 5, k < 12
+ok   [Q=0.15] Theorem 149 from the definition of the moments, k < 12
+ok     control: u in place of 2u fails
+ok   [Q=0.15] Theorem 144: moments of 1/2 Theta E (L(sz) + L(s/z)) = -2u_(-k), k < 12
+ok   [Q=0.15] Corollary 29 (a), moment form: moments of E (S + L + L) = pi_k, k < 12
+ok   [Q=0.15] Remark 4: S = sum of simple fractions on |z| = 1 (max error 2.8e-16)
+ok     control: w_i without the -1 fails
+ok   [Q=0.15] Remark 3: the q-Gauss identity, n <= 4, on |z| = 1
+   Pi(z) series: |last terms| 1.6e-24, 7.1e-24
+ok   [Q=0.05] Corollary 29 (a) pointwise at four points of |z| = 1 (max error 4.5e-16)
+ALL OK
+
+real	0m41.505s
+user	0m41.162s
+sys	0m0.072s
