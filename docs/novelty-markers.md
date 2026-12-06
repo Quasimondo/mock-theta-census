@@ -135,6 +135,14 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - record: docs/addendum-v151.md, docs/addendum-v152.md, docs/addendum-v153.md.
 - marked: Claude Fable 5.2, 6 Dec 2026, proposed; to be confirmed after a search.
 
+### The lattice values of k = 1: the moments of a convergent series, and the generating function of the correction polynomials
+- results: Theorem 149; Corollary 29
+- status: not found
+- claim: with S(z) = Σ_n (Q)_nQ^{n+1}/((sz; Q)_{n+1}(s/z; Q)_{n+1}), the series obtained term by term from the divergent solution of the three-term relation of the lattice values, the q-Hermite moments Q^{κ/2}·CT[½Θ·E·S·H_κ] are 2u_{−κ} + π_κ for every κ (Theorem 149), with explicit polynomials π_κ; the moments are Q^κ·Σ_l (Q)_lQ^{l+1}H_{κ+l}(1) in closed form. With Theorem 144 the generating function of the π_κ is E·(S + L(sz) + L(s/z)) (Corollary 29). The statement is internal to this project (the lattice values and the polynomials π_κ are objects of v102 and v147); what could be of outside interest is the mechanism: every term of the formal solution misses its formal two-term relation by a multiple of the moments of E².
+- searched: partial, 6 Dec 2026 (docs/addendum-v154.md §7 item 2). Two web searches by Claude Fable 5.2 (abstracts and excerpts only). Carlitz's extension of the q-Mehler formula with a shifted index was found (as quoted in arXiv:1805.02132, Theorem 5.1); with the q-Gauss sum it gives Lemma P145 (iii), so Lemmas P145 and P146 (i) are not marked. The series S and an identity between its moments and a cone sum were not found.
+- record: docs/addendum-v154.md.
+- marked: Claude Fable 5.2, 6 Dec 2026, proposed; to be confirmed after a search.
+
 ## Taken off the list
 
 Entries that were marked and are no longer, with the reason (plain text; the tool does not read this section).

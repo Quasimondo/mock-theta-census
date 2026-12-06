@@ -249,7 +249,7 @@ Part 5 is the statement that v144 had verified (Observation M30 (a), 2 ≤ k ≤
 2. A check of the chain by the second instance, in particular of Corollary 21 of v144 and Theorem 141 of v145, on which Corollary 27 rests, and of v150.
 3. Whether Theorem 146, Corollary 27 or Lemma P135 (iii), (iv) are in the literature. No search was made. Lemma P135 (iv) in particular should be compared with the known relations between finitized characters at 1/Q and string functions.
 4. Observation M36 (a) as a theorem (the identification in §5), and the order of Y_κ.
-5. Observation M33 (M34 (b)).
+5. Observation M33 (M34 (b)): done in v154 (Theorem 149, Corollary 29).
 
 ## Scripts
 

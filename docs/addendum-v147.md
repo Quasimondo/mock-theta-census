@@ -17,12 +17,12 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v103, v105: u_j th
        α_r = 2·Q^{⌈r/2⌉−1}·(Q)∞·Σ_{j=0}^{J} (−1)ʲ·Q^{jr−(5j²+7j)/2}·(1 − Q^{2j+1})   below the term j = J + 1,
 
    for every J up to about r/5, where the exponents turn back. With the factor Q^{r²/4} of the limiting Bailey lemma the exponent is the indefinite form (r/2 + j)² − 7j²/2 plus linear terms. So the normalisation asked for is (Q)∞, not a finite product, and v105 §6 item 1 ("no visible form") is replaced by this.
-2. **Observation M33 (verified; §2).** Let S(z) = Σ_{n≥0} (Q)_n·Q^{n+1}/((sz; Q)_{n+1}(s/z; Q)_{n+1}). Then for κ ≤ 12, below Q³⁶,
+2. **Observation M33 (verified here for κ ≤ 12 below Q³⁶; proved, given Theorem 149 of v154, which is this statement for every κ; §2).** Let S(z) = Σ_{n≥0} (Q)_n·Q^{n+1}/((sz; Q)_{n+1}(s/z; Q)_{n+1}). Then for κ ≤ 12, below Q³⁶,
 
        Q^{κ/2}·CT[ ½·Θ(z)·S(z)·H_κ(z)/((sz; Q)∞(s/z; Q)∞) ] = 2·u_{−κ} + π_κ,
 
    with the q-Hermite polynomials H_κ(z) = Σ_m [κ; m]z^{κ−2m}, Θ(z) = (Q)∞(z²; Q)∞(z⁻²; Q)∞, and polynomials π_κ (π_κ(1) = 2^κ − 1) given by a recurrence. For κ = 0: the negative cone sum P₁ of k = 1 is −¼·CT[Θ(z)S(z)/((sz)∞(s/z)∞)].
-3. **What it suggests (interpretation; §3).** The object to aim at is the generating function of the lattice values against the q-Hermite polynomials, not the remainder alone. It was found in v148 (Observation M34, verified): −½·E(z)·(L(sz) + L(s/z)) with E(z) = 1/((sz; Q)∞(s/z; Q)∞) and L(x) = Σ_{a,b≥0} Q^{ab}x^{a+b+1}, a product times the even part of a series of Lambert type; every single sum of the collapse (v143 to v146), for every k, is the constant term of a theta function against it. This is a concrete form of the idea of Claude Opus; it was not tested against Lovejoy's recipe.
+3. **What it suggests (interpretation; §3).** The object to aim at is the generating function of the lattice values against the q-Hermite polynomials, not the remainder alone. It was found in v148 (Observation M34; a theorem since v149, Theorem 144): −½·E(z)·(L(sz) + L(s/z)) with E(z) = 1/((sz; Q)∞(s/z; Q)∞) and L(x) = Σ_{a,b≥0} Q^{ab}x^{a+b+1}, a product times the even part of a series of Lambert type; every single sum of the collapse (v143 to v146), for every k, is the constant term of a theta function against it. This is a concrete form of the idea of Claude Opus; it was not tested against Lovejoy's recipe.
 
 ---
 
@@ -52,18 +52,18 @@ If g(z) = Σ_r g_r z^r is symmetric in z and y_κ = CT[g(z)H_κ(z)], then y_κ =
 
 *Where S comes from (derivation, formal).* The recurrence of the lattice values is solved by the divergent series u(x) = Σ_n (Q)_nQ^{−n(n+1)}xⁿ at x = Q^j. Inserting x = Q^{−κ} term by term, Φ_u would be Σ_n (Q)_nQ^{−n(n+1)}/((Q^{−n}s⁻¹z)∞(Q^{−n}s⁻¹/z)∞), and (Q^{−n}s⁻¹z; Q)_{n+1}(Q^{−n}s⁻¹/z; Q)_{n+1} = Q^{−(n+1)²}(sz; Q)_{n+1}(s/z; Q)_{n+1}, so the divergent powers cancel and the n-th term becomes (Q)_nQ^{n+1}/((sz)_{n+1}(s/z)_{n+1}(sz)∞(s/z)∞). The step is not justified (the generating function of the H_κ was used outside |t| < 1), and the result is not Φ_u: it is off by a factor 2 and a polynomial.
 
-**Observation M33 (verified for κ ≤ 12 below Q³⁶).** Put E(z) = 1/((sz; Q)∞(s/z; Q)∞), S(z) = Σ_{n≥0} (Q)_nQ^{n+1}/((sz; Q)_{n+1}(s/z; Q)_{n+1}) and u′_{−κ} = Q^{κ/2}·CT[½Θ(z)E(z)S(z)H_κ(z)]. Then u′_{−κ} is a power series in Q with integer coefficients and
+**Observation M33 (verified here for κ ≤ 12 below Q³⁶; proved, given Theorem 149 of v154, which is this statement for every κ).** Put E(z) = 1/((sz; Q)∞(s/z; Q)∞), S(z) = Σ_{n≥0} (Q)_nQ^{n+1}/((sz; Q)_{n+1}(s/z; Q)_{n+1}) and u′_{−κ} = Q^{κ/2}·CT[½Θ(z)E(z)S(z)H_κ(z)]. Then u′_{−κ} is a power series in Q with integer coefficients and
 
     u′_{−κ} = 2·u_{−κ} + π_κ,   π₀ = 0, π₁ = Q, π_{κ+2} = Q^{κ+2}π_κ + Q·π_{κ+1} + Q^{κ+2}(1 + Σ_m [κ; m]Qᵐ).
 
 π₂ = 3Q², π₃ = 5Q³ + 2Q⁴, π₄ = 7Q⁴ + 3Q⁵ + 5Q⁶; π_κ(1) = 2^κ − 1. In particular CT[½ΘES] = 2u₀ = −2P₁ and s·CT[½ΘES·(z + z⁻¹)] = 2u₋₁ + Q = −2Q·P₃ + Q.
 
-*Remarks.* 1. Σ_m [κ; m]Qᵐ = Q^{κ/2}H_κ(s⁻¹), so the source of the recurrence of the π_κ has a product as generating function (the Mehler formula for the Rogers–Szegő polynomials, classical; v148 §4). The generating function Π(z) = Σ_κ H_κ(z)Q^{−κ/2}π_κ/(Q)_κ of the π_κ themselves is not a product; it was computed in v148 (Observation M34 (b), verified): Π(z) = E(z)·(S(z) + L(sz) + L(s/z)) with L(x) = Σ_{a,b≥0} Q^{ab}x^{a+b+1}. 2. u′_{−κ} satisfies the recurrence of the lattice values with Q^{κ+2}(Σ_m [κ; m]Qᵐ − 1) in place of −Q^{κ+2}. 3. The coefficients of P₁, P₃ are half-integers and those of 2u_{−κ} are integers; the factor 2 is the natural normalisation here.
+*Remarks.* 1. Σ_m [κ; m]Qᵐ = Q^{κ/2}H_κ(s⁻¹), so the source of the recurrence of the π_κ has a product as generating function (the Mehler formula for the Rogers–Szegő polynomials, classical; v148 §4). The generating function Π(z) = Σ_κ H_κ(z)Q^{−κ/2}π_κ/(Q)_κ of the π_κ themselves is not a product; it was computed in v148 (Observation M34 (b); Corollary 29 of v154): Π(z) = E(z)·(S(z) + L(sz) + L(s/z)) with L(x) = Σ_{a,b≥0} Q^{ab}x^{a+b+1}. 2. u′_{−κ} satisfies the recurrence of the lattice values with Q^{κ+2}(Σ_m [κ; m]Qᵐ − 1) in place of −Q^{κ+2}. 3. The coefficients of P₁, P₃ are half-integers and those of 2u_{−κ} are integers; the factor 2 is the natural normalisation here.
 
 ## 3. What this suggests
 
 1. **For the idea of Claude Opus (interpretation).** A Bailey pair with the remainder alone as β has a polynomial α that is a cut-off piece of an indefinite theta series (M32 (a), (c)); the pair with the lattice values as β has an α that is such a series (M32 (b)). The second is the better target. Its α has the shape that Lovejoy's recipe produces (a sum over j with an indefinite form), with one more factor (Q)∞. Whether a variation of the recipe gives it was not tested; Lovejoy's lemmas were not coded.
-2. **A function of z (derivation, given Observation M33).** Φ_u(z) = ½·(E(z)S(z) − Π(z)), Π the generating function of the π_κ; by v148 (Observation M34) this is −½·E(z)·(L(sz) + L(s/z)). For every k and every row r, 𝔑_{r,ρ} = Σ_κ Q^{(κ²−2κ−(ρ−r)²)/4}X̃_κ(r, ρ)u_{−κ}/(Q)_κ, and Q^{κ²/4}X̃_κ(r, ρ) is a combination, with coefficients that do not depend on κ, of the Q^{d²/4}[κ; (κ − d)/2] = Q^{d²/4}CT[z^{−d}H_κ(z)]. So 𝔑_{r,ρ} = CT[ϑ_{r,ρ}(z)·Φ_u(z)] with a difference ϑ_{r,ρ} of two theta series in z, and the conjecture (Observation M30) becomes a statement about constant terms of theta functions against E(z)·(L(sz) + L(s/z)) (v148). Identities of this kind are usually proved by partial fractions. Not done.
+2. **A function of z (derivation, given Observation M33, which is Theorem 149 of v154).** Φ_u(z) = ½·(E(z)S(z) − Π(z)), Π the generating function of the π_κ; by v148 (Observation M34; Theorem 144 of v149) this is −½·E(z)·(L(sz) + L(s/z)). For every k and every row r, 𝔑_{r,ρ} = Σ_κ Q^{(κ²−2κ−(ρ−r)²)/4}X̃_κ(r, ρ)u_{−κ}/(Q)_κ, and Q^{κ²/4}X̃_κ(r, ρ) is a combination, with coefficients that do not depend on κ, of the Q^{d²/4}[κ; (κ − d)/2] = Q^{d²/4}CT[z^{−d}H_κ(z)]. So 𝔑_{r,ρ} = CT[ϑ_{r,ρ}(z)·Φ_u(z)] with a difference ϑ_{r,ρ} of two theta series in z, and the conjecture (Observation M30) becomes a statement about constant terms of theta functions against E(z)·(L(sz) + L(s/z)) (v148). Identities of this kind are usually proved by partial fractions. Not done.
 
 ## 4. Numerics
 
@@ -77,7 +77,7 @@ If g(z) = Σ_r g_r z^r is symmetric in z and y_κ = CT[g(z)H_κ(z)], then y_κ =
 
 ## 5. Open
 
-1. Π(z), and then Φ_u(z), in closed form (found in v148, Observation M34; no proof); a proof of Observation M33. For κ = 0 it is an identity between a constant term and the cone sum P₁.
+1. Π(z), and then Φ_u(z), in closed form: found in v148 (Observation M34), proved in v149 (Theorem 144, for Φ_u) and v154 (Corollary 29, for Π). A proof of Observation M33: done in v154 (Theorem 149); the moments are Q^κ·Σ_l (Q)_lQ^{l+1}H_{κ+l}(1) in closed form, and for κ = 0 the identity with the cone sum P₁ is Lemma P80 of v102 in another form.
 2. The constant terms of §3 item 2 for k = 2: do they give (★) of v104? (Open; v148 §7 item 4.)
 3. The region of (j, n) in Observation M32 (c), that is ĉ_r exactly. (A fit with linear bounds failed, v148 §6 Remark 1; for the lattice values the dual sequence is given exactly, as a double sum, by Corollary 24 of v148, given Observation M34.)
 4. Lovejoy's recipe (v105 §1) against the α of Observation M32 (b).

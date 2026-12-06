@@ -14,11 +14,11 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v103, v147: u_j th
 
 ## 0. Summary
 
-1. **Observation M34 (verified here; proved in part: (a) is Theorem 144 of v149, for every κ; §1).** For κ ≤ 60, below Q²⁹⁸,
+1. **Observation M34 (verified here; proved, given Theorem 144 of v149, which is (a) for every κ, and Corollary 29 of v154, which is (b); §1).** For κ ≤ 60, below Q²⁹⁸,
 
        u_{−κ} = −½·Q^{κ/2}·CT[ Θ(z)·E(z)·H_κ(z)·L(sz) ].
 
-   In words: the generating function of the lattice values against the q-Hermite polynomials is Φ_u(z) = −½·E(z)·(L(sz) + L(s/z)), an infinite product times the even part of one series of Lambert type. With Observation M33 this is the same as Π(z) = E(z)·(S(z) + L(sz) + L(s/z)) for the generating function of the π_κ, which was checked separately. So Π is not a product (v147 expected one), but it and Φ_u are known in closed form.
+   In words: the generating function of the lattice values against the q-Hermite polynomials is Φ_u(z) = −½·E(z)·(L(sz) + L(s/z)), an infinite product times the even part of one series of Lambert type. With Observation M33 (Theorem 149 of v154) this is the same as Π(z) = E(z)·(S(z) + L(sz) + L(s/z)) for the generating function of the π_κ, which was checked separately. So Π is not a product (v147 expected one), but it and Φ_u are known in closed form.
 2. **Lemma P123 (proved; §2).** Θ(z)E(z) is a product of two theta series, and CT[Θ(z)E(z)z^N] = τ(N) − τ(N − 2) with τ(N) = (−1)^{⌊N/3⌋}Q^{N(N+2)/6} for N ≢ 2 mod 3 and τ(N) = 0 otherwise. **Lemma P124 (proved; one part classical; §2).** L(x) = x²L(Qx) + x(1 + x)/(1 − x), and the odd part L(sz) − L(s/z) is the quotient of products s·(Q)∞Θ(z)E(z)²/(z⁻¹ − z).
 3. **Corollary 24 (proved, given Theorem 144 of v149, which is Observation M34 (a) for every κ; §3).** Every lattice value is a finite combination of double sums over a, b ≥ 0 of signed powers of Q; for κ = 0,
 
@@ -36,7 +36,7 @@ What this changes: the lattice values of k = 1, which so far were defined by two
 
 ## 1. The closed form
 
-**Observation M34 (verified here; proved in part: (a) is Theorem 144 of v149, for every κ; (b) is then Observation M33 in another form, no proof).**
+**Observation M34 (verified here; proved, given Theorem 144 of v149, which is (a) for every κ, and Corollary 29 of v154, which is (b); (b) is Observation M33 in another form).**
 
 (a) For 0 ≤ κ ≤ 60, below Q²⁹⁸ (for κ ≤ 40 below Q¹⁹⁸ in the default run),
 
@@ -186,7 +186,7 @@ With Observation M32 (a): below the turn, the dual sequence of π = π̃ − c i
 ## 7. Open
 
 1. A proof of Observation M34 (a): done in v149 (Theorem 144). (α), (β) by folding the quadrant along a = b; (γ) through the moments against Θ alone and the q-Mehler formula.
-2. A proof of Observation M33, now in the form M34 (b): the polynomials π_κ as moments of Θ·E·(S + L(sz) + L(s/z)).
+2. A proof of Observation M33, now in the form M34 (b): the polynomials π_κ as moments of Θ·E·(S + L(sz) + L(s/z)). Done in v154 (Theorem 149, Corollary 29).
 3. With Corollary 24 (ii), which holds without condition since v149: Observation M32 (b) exactly, that is the dual sequence of the lattice values as (Q)∞ times a sum, beyond the turn of the exponents.
 4. The sums over the lattice values of Observation M30 as constant terms against E(z)L(sz), first for k = 2: (★) of v104 as an identity between explicit sums. (Done for k = 2 in v150: Theorem 145.)
 5. Whether the formula of Observation M34, or the double sum for P₁, is in the literature on Cohen's function and the forms of Bringmann, Lovejoy and Rolen. No search was made.

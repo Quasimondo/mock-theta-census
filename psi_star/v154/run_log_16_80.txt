@@ -1,0 +1,21 @@
+0. y^(-1)_kappa = Q^kappa (orthogonality and the generating function of the H_kappa), kappa <= 17                                    ok
+   series in s below s^184, |N| <= 184; E_n for n < 91                                  [4 s]
+1. Lemma P145 (i): y^(n-1)_k = (1+Q^(2n+1)) y^(n)_k - Q^(n+1)(1-Q^k) y^(n)_{k-1} - Q^n y^(n)_{k+1}, n <= 8, k <= 16, below Q^80      ok
+2. Lemma P145 (ii): Q^n y^(n)_{k+1} - y^(n)_k = -((Q)_inf/(Q)_n^2) Q^k H_k(1), n <= 8, k <= 16, below Q^80                           ok
+   (R2): Q^(n-1) x^(n)_{k+1} = (1+Q^(2n)) x^(n)_k - Q^(n+1)(1-Q^k) x^(n)_{k-1} - x^(n-1)_k, 1 <= n <= 8, k < 16                      ok
+   the solution of the homogeneous relation: delta_k = Q^((1-n)k) sum_j [k; j] Q^(2n(k-j)), lowest term Q^((1-n)k); n <= 6, k <= 12  ok
+   H_{m+1} = 2H_m - (1-Q^m)H_{m-1};  H_{m+1} - H_m = h_m;  h_{m+1} - h_m = Q^(m+1) H_m   (polynomials, m <= 14)                      ok
+   (Q)_inf h_m -> 1: (Q)_inf h_m = 1 below Q^(m+1), m < 79                                                                           ok
+3. Lemma P145 (iii): y^(n)_k = ((Q)_inf/(Q)_n^2) Q^k sum_l Q^((n+1)l) H_{k+l}(1), n <= 8, k <= 17, below Q^80                        ok
+4. Lemma P146: s^k CT[Theta E S H_k]/2 (from the definition) = Q^k sum_l (Q)_l Q^(l+1) H_{k+l}(1), k <= 16, below Q^80               ok
+   the recurrence v_{k+2} = Q^(k+2)(v_k + h_k - 1) + Q v_{k+1} of the closed form, k <= 60, below Q^400                              ok
+5. Lemma P147: v_0 = (Q)_inf sum_{a,B>=1} Q^(aB)/(Q)_(a+B-1)  (= 2u_0 by Lemma P80 of v102), below Q^400                             ok
+   v_1 - Q = Q (Q)_inf [sum_{a,B>=1} Q^(aB)/(Q)_(a+B) - 1]  (= 2u_{-1} by Lemma P80 of v102), below Q^400                            ok
+   v_0 = -2 P_1 and v_1 = Q - 2Q P_3 with the cone sums P_1 = N^-_(3,1), P_3 = N^-_(1,1) of k = 1, below Q^400                       ok
+6. Theorem 149: Q^k sum_l (Q)_l Q^(l+1) H_{k+l}(1) = 2u_{-k} + pi_k, lattice values from the cone sums, k <= 60, below Q^400         ok
+   the moments from the definition: s^k CT[Theta E S H_k]/2 = 2u_{-k} + pi_k, k <= 16, below Q^80                                    ok
+7. Corollary 29: s^k CT[Theta E (S + L(sz) + L(s/z)) H_k]/2 = pi_k, from the definitions (the part of L alone is -2u_{-k}), k <= 16, below Q^80 ok
+8. Remark: [z^N] S = s^N sum_i w_i Q^(iN), w_i = Q^(-i(i+1)) (P_i/(Q)_inf - 1), P_i the partial pentagonal sums; N <= 8, below Q^80  ok
+9. Remark: the formula of Carlitz at a = b = 1, (u, v) = (z, 1/z), t = s, through the moments; l <= 3, k <= 16, below Q^80           ok
+
+all checks passed: True   [14 s]

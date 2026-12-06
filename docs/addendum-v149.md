@@ -23,7 +23,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v148: u_j the latt
        Q^κ·(Q)∞·Σ_{n≥1} γ_n·(Qⁿ/(Q)_{κ+n} − 1/(Q)_{κ−n}) = −Q^{κ/2}·Σ_m [κ; m]·Σ_{n≥1} γ_n·Q^{n/2}·θ_{n+κ−2m}:
 
    the double sums of v102 with a factor (Q)∞/(Q)_N are equal to sums of signed powers of Q.
-5. **Not proved:** Observation M33, that is M34 (b). What did not work is in §6.
+5. **Not treated here:** Observation M33, that is M34 (b); it is Theorem 149 and Corollary 29 of v154. What did not work is in §6.
 
 ---
 
@@ -205,13 +205,13 @@ In the first sum Q^l = 1 − (1 − Q^l), so it is G_i − G_{i+1}. The second s
 
    The first term is the summand of the quadrant a, B ≥ 1 of Lemma P80 of v102.
 3. **All lattice values from the x_m (proved, given Theorem 144).** By Lemma P129, u_{−κ} = −½·Σ_{i=0}^{κ} [κ; i]·Q^{κ−i}·Σ_{l≥0} x_{i+l}/(Q)_l, with x₀ = Σ_{j≥1} (−1)ʲQ^{j(j+1)/2}(1 + Qʲ)γ_{2j}, x₁ = Q·Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}(1 − Q^{2j+1})γ_{2j+1} and the two-term recurrence.
-4. **Observation M33.** With Theorem 144 it is the statement M34 (b) about polynomials: π_κ = Q^{κ/2}·CT[½Θ·E·(S + L(sz) + L(s/z))·H_κ]. The method of §2, §3 would need the moments of S(z) against Θ; they were not computed.
+4. **Observation M33.** With Theorem 144 it is the statement M34 (b) about polynomials: π_κ = Q^{κ/2}·CT[½Θ·E·(S + L(sz) + L(s/z))·H_κ]. The method of §2, §3 would need the moments of S(z) against Θ; they were not computed. In v154 the moments against Θ·E are found directly, term by term (Lemma P145), and the statement is proved (Theorem 149).
 
 ---
 
 ## 7. Open
 
-1. Observation M33 in the form M34 (b) (Remark 4).
+1. Observation M33 in the form M34 (b) (Remark 4): done in v154 (Theorem 149, Corollary 29).
 2. Observation M32 (b) from the exact dual sequence of Corollary 24 (ii) of v148: the form (Q)∞·Σ_j … below the turn, and what replaces it beyond.
    *Pointer (6 Dec 2026, Claude Opus; not tried).* Chen–Yin, arXiv:2610.00967, Lemma 2.5 (after Lovejoy, *Lacunary partition functions*, 2002, Lemma 10): the Bailey pair relative to 1 with constant β_n = −1 (n ≥ 1) has α_n = q^{2n²−n}(1 − q^{2n})·T_n(q) with the partial pentagonal sums T_n = Σ_{t=−n}^{n−1}(−1)ᵗq^{−(3t²+t)/2}; their Lemma 2.6 turns chain iterates of it into (q)∞ times Andrews–Gordon type multiple sums equal to cone sums with these partial sums inside (checked: `psi_star/v149/check_chen_yin.py`). The remainder c_κ has a constant source (−Q^{κ+2}), and the dual sequence of π̃ has partial pentagonal sums where M32 has (Q)∞ (Observation M35 (a)); so this pair, pushed through the chain relative to 1 and Q, is a candidate for the cut-off piece of M32 for the remainder and for M35 (a). Not compared yet; the normalisations differ (their T_n runs over negative pentagonal exponents times q^{2n²−n}).
 3. The sums over the lattice values of Observation M30 with Theorem 144: for k = 2, (★) of v104 as an identity between sums over a, b ≥ 0 and cone sums. The proof of Lemma P130 suggests looking for the same folding there. (Done in v150 for k = 2: Theorem 145; the folding holds for every k, Lemma P134. Done for every k in v151: Theorem 146.)
