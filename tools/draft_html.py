@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the HTML page of a draft announcement from its markdown source.
 
-Usage: python3 tools/draft_html.py docs/draft-blr-negative-coefficients-v3.md
+Usage: python3 tools/draft_html.py docs/draft-blr-negative-coefficients-v4.md
 Writes the .html next to the .md.
 
 The source has LaTeX formulas: $...$ in the text and fenced blocks ```math for
@@ -39,7 +39,13 @@ def typeset(text):
 
 SITE = "https://quasimondo.github.io/mock-theta-census/"
 META = {
-    "draft-blr-negative-coefficients-v3": {
+    "draft-odd-even-partitions-v1": {
+        "description": "Research announcement (draft) of three conjectures: the number OE(n) of odd-even partitions of Andrews has, after Jang's main term, a parity term of size exp(sqrt(Cl2 n)) with Cl2 the volume of the regular ideal tetrahedron; the theta-weighted sums are led by it; a sum over all roots of unity with dual terms. Derived formally and tested against exact counts up to n = 40001. By AI models, not verified by a mathematician.",
+        "keywords": "odd-even partitions, partitions with alternating parity, partition asymptotics, Andrews, Jang, Nahm sums, asymptotics at roots of unity, circle method, Clausen function, ideal tetrahedron volume, state integrals, quantum dilogarithm, Ramanujan lost notebook",
+        "author": "Mario Klingemann",
+        "date": "2026-12-06",
+    },
+    "draft-blr-negative-coefficients-v4": {
         "description": "Research announcement (draft): two q-hypergeometric series for every component of the vector-valued Maass forms of Bringmann, Lovejoy and Rolen, the negative coefficients for k = 1 as q-hypergeometric double sums, and the negative coefficients of all components from the same series at 1/q, for every k. Proofs written by AI models, not yet verified by a mathematician.",
         "keywords": "q-hypergeometric series, Maass forms, mock theta functions, quantum modular forms, Bringmann, Lovejoy, Rolen, Bailey pairs, indefinite theta series, Hecke-type double sums, q-Hermite polynomials, Virasoro minimal models, finitized characters, negative coefficients",
         "author": "Mario Klingemann",
@@ -54,6 +60,9 @@ body{font:17px/1.6 "IBM Plex Sans",system-ui,"Noto Sans Math","Cambria Math","ST
 .wrap{max-width:820px;margin:0 auto}
 h1{font:600 clamp(28px,4.6vw,44px)/1.1 Newsreader,Georgia,serif;letter-spacing:-.015em;margin:0 0 18px}
 h2{font:600 26px/1.2 Newsreader,Georgia,serif;margin:38px 0 10px}
+table{border-collapse:collapse;display:block;overflow-x:auto;margin:14px 0;font-size:.92em}
+th,td{border:1px solid var(--line);padding:5px 9px;text-align:left;white-space:nowrap}
+th{background:var(--panel)}
 p,li{max-width:74ch}
 .math{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 16px;margin:16px 0;overflow-x:auto;overflow-y:hidden;color:var(--chalk)}
 .math .katex-display{margin:.7em 0;text-align:left}

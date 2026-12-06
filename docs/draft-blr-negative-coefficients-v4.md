@@ -1,6 +1,6 @@
 # Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen
 
-**Research announcement. Draft v3, 6 December 2026.** (v3 states the case k = 1 as a theorem of its own, Theorem B, with the two double sums written out; the theorem for every k is now Theorem C.)
+**Research announcement. Draft v4, 6 December 2026.** (Since v3 the case k = 1 is a theorem of its own, Theorem B, with the two double sums written out, and the theorem for every k is Theorem C; v4 cites the record of the literature search for k = 1.)
 
 Mario Klingemann (direction), with AI models: the proofs were written mainly by Claude (Anthropic), with contributions from other models that are named in the repository; they were checked numerically by a second model (Claude Opus) with its own code, and read in part by a third (ChatGPT).
 
@@ -102,7 +102,7 @@ two power series in $Q$ with half-integral coefficients ($u_0=\tfrac12 Q+Q^2+\tf
 u_j=1-Q^{j-1}u_{j-1}+Q^{j-2}u_{j-2}.
 ```
 
-In the repository the $u_j$ are called the lattice values of $k=1$.
+In the repository the $u_j$ are called the lattice values of $k=1$: they first appeared there as the values of one function $\mathcal{G}(z;q)$ at the points $z=-q^j$ of a lattice.
 
 **Theorem B** ($k=1$; proved). The series of negative coefficients of the two forms of $k=1$ are these double sums:
 
@@ -169,7 +169,7 @@ E(z)&=\frac{1}{(sz;Q)_\infty(s/z;Q)_\infty},\qquad L(x)=\sum_{a,b\ge 0}Q^{ab}x^{
 
 - In §4 of the paper, question 1) asks for q-hypergeometric interpretations of the negative coefficients of its forms, and question 2) asks the same for the positive or negative coefficients of the other components. Theorem A answers 2) for the positive coefficients. Theorem B answers 1) for $k=1$ with q-hypergeometric double sums. Theorem C answers 1) and the negative half of 2) for every $k$ in this form: the same multiple sums at $1/q$, with the double sums of $k=1$ in place of the divergent inner sums.
 - For $k\ge 2$ this is a multiple sum of q-hypergeometric terms with a polynomial correction in each term (the $\pi_\kappa$), and it is less simple than the positive side, where one sum over $n$ suffices. Whether the negative coefficients for $k\ge 2$ have a form of that simpler kind is open; one natural candidate was tested and fails for $2\le k\le 5$.
-- Whether the double sums of Theorem B are in the literature has not been checked.
+- For the negative coefficients of these forms, for $k=1$ or in general, a partial search of the literature (4 December 2026; abstracts only, no paper read in full for this purpose) found no earlier statement. The record is in [`docs/novelty-markers.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/novelty-markers.md).
 - Several intermediate statements are, from memory, classical in content (path generating functions of Foda and Welsh, the theta decomposition of characters, string functions). They are proved in the repository for the formal series used there, and are not claimed as new.
 - An earlier statement of the series $A_\alpha$, $B_\alpha$ or of the rule was not found in a partial search. This is no claim of priority.
 - The remaining questions of §4 of the paper, and its second family $F_2$, $F_4$, are not treated.
@@ -184,4 +184,4 @@ E(z)&=\frac{1}{(sz;Q)_\infty(s/z;Q)_\infty},\qquad L(x)=\sum_{a,b\ge 0}Q^{ab}x^{
 
 ## How to cite
 
-M. Klingemann, with Claude (Anthropic), *Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen*, research announcement, draft v3, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v3.html
+M. Klingemann, with Claude (Anthropic), *Negative coefficients of the q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen*, research announcement, draft v4, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v4.html
