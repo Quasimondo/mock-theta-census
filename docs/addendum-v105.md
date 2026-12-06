@@ -31,7 +31,7 @@ the series of positive and of negative coefficients of the Maass form u_{α,β} 
      A_α = −𝒩⁺ − Σ_{i=1}^{d−1} q^{−i(d−i)},  d = (α − β)/2;   B_α = +𝒩⁺ + Σ_{i=0}^{e} q^{−i(e−i)},  e = (β − α)/2
 
    (empty sums are 0). So every component of the vector of v99 has two q-hypergeometric series for its positive half, up to a Laurent polynomial. The paper has α = 2k + 1 and α = 1.
-4. **Observation M15 (verified here: k = 2, 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; proved in part: for the series B_{2k+1} = F₁, A₃ and A₁ = F₃ of every k it is Corollary 27 of v151, and for k = 2 also Theorem 145 of v150; the other series: no proof).** The rule of v101, applied to A_α and to B_α, gives
+4. **Observation M15 (verified here: k = 2, 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; proved in part: for every series B_α of every k it is Theorem 147 of v152, for A₃ and A₁ = F₃ Corollary 27 of v151, and for k = 2 also Theorem 145 of v150; the other series A_α: no proof).** The rule of v101, applied to A_α and to B_α, gives
 
      rule(A_α) = +𝒩⁻ − Σ_{i=1}^{d−1} Q^{i(d−i)},   rule(B_α) = −𝒩⁻ + Σ_{i=0}^{e} Q^{i(e−i)}
 
@@ -109,7 +109,7 @@ At q = 1/Q: (−1)ⁿq^{n(n+1)/2}(q)ₙ = Q^{−n(n+1)}(Q)ₙ and (−1)ⁿq^{n(
 
 for all j ∈ ℤ (for j > 0: u₁ = 1 − u₀ + Q⁻¹u₋₁ and u_j = 1 − Q^{j−1}u_{j−1} + Q^{j−2}u_{j−2}).
 
-**Observation M15 (verified here exactly: k = 2 and 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; proved in part: for the series B_{2k+1} = F₁, A₃ and A₁ = F₃ of every k it is Corollary 27 of v151, and for k = 2 also Theorem 145 of v150; the other series: no proof).** For every k, ℓ and odd 1 ≤ α ≤ 2k + 1:
+**Observation M15 (verified here exactly: k = 2 and 3 to Q³⁰⁰, k = 4 to Q¹⁰⁰; proved in part: for every series B_α of every k it is Theorem 147 of v152, for A₃ and A₁ = F₃ Corollary 27 of v151, and for k = 2 also Theorem 145 of v150; the other series A_α: no proof).** For every k, ℓ and odd 1 ≤ α ≤ 2k + 1:
 
   rule(A_α(k, ℓ)) = 𝒩⁻(Q) − Σ_{i=1}^{d−1} Q^{i(d−i)},   rule(B_α(k, ℓ)) = −𝒩⁻(Q) + Σ_{i=0}^{e} Q^{i(e−i)}.
 

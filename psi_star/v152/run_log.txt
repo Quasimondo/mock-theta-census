@@ -1,0 +1,13 @@
+1. Lemma P138 (i): the recurrence of psi~_r against the closed form of Lemma P104 at q = 1/Q: r < 14                                                   ok
+   Lemma P138 (ii): psi~_r(1) = gamma_r (r < 28); psi~_r(Q) = 1 + 1/Q + ... + Q^(1-r); gamma_{n+2} = Q^n gamma_n + 2                                   ok
+   the telescoping step of the proof of (ii), n <= 8, as polynomial identities in w                                                                    ok
+2. Lemma P139 (i): the operator identity on 40 random pairs of Laurent polynomials                                                                     ok
+   Lemma P139 (ii): tau((z + 1/z) H_kappa) = Zop tau(H_kappa); CT[Theta E H_kappa] = 2 s^kappa: kappa < 16                                             ok
+3. Lemma P139 (iii) in the free module (any solution of the three-term relation): r <= 8, kappa <= 12: 104 identities                                  ok
+    time so far 2 s
+4. Theorem 147 from the definitions: 2 <= k <= 5, all components: 68 identities (34 with a polynomial), below Q^30                                     ok
+5. Lemma P140 (i): the recurrence of m_j against the closed form of phi_{2j+3} at q = 1/Q: j < 10                                                      ok
+   Lemma P140 (ii) in the free module: -1 <= j <= 5, kappa <= 9: 70 identities                                                                         ok
+
+ALL CHECKS PASS
+time 7.1 s
