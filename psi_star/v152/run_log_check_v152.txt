@@ -1,0 +1,16 @@
+ok   1. weights from v105: psi_1 = 1, psi_2 = 1 + 1/x, phi_3 = 1, phi_5 = 1/x + (1 - x)/q
+ok   2. Lemma P138 (i): the recurrence of psi~_r, r <= 6
+ok   2. Lemma P138 (ii): psi~_r(1) = gamma_r, r <= 7
+ok   2 control: against gamma_{r+1} it fails
+ok   3. Lemma P140 (i): the recurrence of m_j = phi~_{2j+3}(x')/x', j <= 5 (phi from v105)
+ok   4a. Lemma P139 (i): the operator identity on 15 random pairs of Laurent polynomials
+ok   4b. Lemma P139 (iii) in the free module on 1, v0, v-1: r <= 5, kappa <= 6
+ok   5. Theorem 147, k = 2: rule(B_alpha(k,l)) from the tuples = -N^- + sum Q^{i(e-i)}, all 6 components, below Q^48
+ok   5 control, k = 2: without the polynomial it fails where there is one
+ok   5. Theorem 147, k = 3: rule(B_alpha(k,l)) from the tuples = -N^- + sum Q^{i(e-i)}, all 12 components, below Q^48
+ok   5 control, k = 3: without the polynomial it fails where there is one
+ok   5. Theorem 147, k = 4: rule(B_alpha(k,l)) from the tuples = -N^- + sum Q^{i(e-i)}, all 20 components, below Q^48
+ok   5 control, k = 4: without the polynomial it fails where there is one
+ok   5. Theorem 147, k = 5: rule(B_alpha(k,l)) from the tuples = -N^- + sum Q^{i(e-i)}, all 30 components, below Q^48
+ok   5 control, k = 5: without the polynomial it fails where there is one
+ALL OK
