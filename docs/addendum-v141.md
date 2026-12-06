@@ -23,7 +23,7 @@ In terms of the weights of v136: Q^{i²−i}K(i, 0)/(Q)_{2i} = w_i, Q^{i²−i}J
 2. **Observation M28 (verified here; proved in v142: (a) is Theorem 138 of v142; (b) is Theorem 139 of v142, proved, given the Macdonald identity of type C₄ from the literature; §3).** (a) (Q)∞·Λ_{ℓ,j} = ±Q^c·N(ρ_j, 2ℓ) with ρ_j = 1, 3, 2, 4 for j = 1, 2, 3, 4: the sixteen coefficient series are, up to sign and a power of Q, the sixteen characters of the minimal model M(5,9) at the nome Q. Verified below Q²⁸⁸. (b) det (Λ_{ℓ,j}) = Q⁻¹. Verified below Q²¹⁶.
 3. **What it means (M28 (b) is Theorem 139 of v142).** The matrix is invertible, so every statement about the four series R_{4,ℓ}, in particular the conjecture (Observations M11, M15) for F₁(4, 1), …, F₁(4, 4), is equivalent to a statement about the four single sums 𝔏_j over the lattice values. This is the form (★₃) of k = 3, with four sums.
 4. **A pattern (interpretation).** k = 2, 3, 4 have 4, 9, 16 coefficient series, and M(k+1, 2k+1) has k² characters; for k = 2 and 3 the proved theta formulas have the moduli 20 and 28, 14 that belong to M(3,5) and M(4,7), and the entries are these characters (proved in v145: Corollary 22, Theorem 142).
-5. **Not done.** The same for F₃(4, ℓ) and the middle components; k = 5. (A proof of M28 is in v142. For F₃ and for k up to 7 the form of the terms is found in v143, Observation M29, without proof.)
+5. **Not done.** The same for F₃(4, ℓ) and the middle components; k = 5. (A proof of M28 is in v142. For F₃ and for every k the form of the terms is Observation M29 of v143, proved in v146.)
 
 ---
 
@@ -117,7 +117,7 @@ How M28 was found: in the basis K(i, 0), K(i, 1) and U_i, V_i the sixteen series
 
 1. (A proof of Observation M28 (a) and (b): done in v142, Theorems 138 and 139.)
 2. The homogeneous parts for k = 4: the sums 𝔏_j with a_κ, b_κ in place of u_{−κ} (for k = 2 they are characters of M(5,7); for k = 3 a product times characters of M(5,9) at the nome Q^{1/2}). For k = 4 they are not theta series over (Q)∞; their coefficients are small only over (Q)∞² (Observation M31 of v145). No closed form.
-3. F₃(4, ℓ) and the middle components; k = 5 (the terms by the change of variables of v140). In v143 (Observation M29, verified) the terms for F₃ and for every k ≤ 7 are bilinear in finitized characters of M(k, k+1); the rank for k = 5 is then 3 + 2.
+3. F₃(4, ℓ) and the middle components; k = 5 (the terms by the change of variables of v140). By Observation M29 of v143, proved in v146 (Theorem 143), the terms for F₃ and for every k are bilinear in finitized characters of M(k, k+1); the rank for k = 5 is 3 + 2 (Corollary 23 of v146).
 
 ## Scripts
 

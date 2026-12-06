@@ -12,11 +12,11 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v101, v104, v125, 
 
 ## 0. Summary
 
-1. **Theorem 141 (proved; §1).** For every k ≥ 2 the terms of the rules for F₁(k, ℓ), F₃(k, ℓ) and for all series A_α, B_α are summable families, and the single sums 𝔑_{r,ρ}, 𝔐_ρ[w], 𝔐³_ρ[w] converge. So Corollary 20 of v143 and Corollary 21 of v144 need Observation M29 only; their labels are changed in place.
-2. **Theorem 142 (k = 3; proved, given Theorem 125 of v125 and the Durfee rectangle identity, classical; §2).** (a) The finitized characters of M(3,4) are finite products: X_{2i}(1, 1) + Q^{1/2}X_{2i}(1, 3) = (−Q^{1/2}; Q)_i and X_{2i+1}(1, 2) = (−Q; Q)_i. (b) The coefficient series of v125 are the characters of M(4,7): (Q)∞Z₁ = N(1, 2) + Q^{3/2}N(3, 2), (Q)∞Z₂ = Q^{1/2}N(3, 4) + Q·N(1, 4), (Q)∞Z₃ = Q^{1/2}N(3, 6) + Q³N(1, 6), (Q)∞ζ_ℓ = N(2, 2), N(2, 4), Q·N(2, 6), with N = N^{(3)}. This is a second proof of the theta formulas of Theorems 127 and 129. (c) The collapse of Theorem 125 is R_{3,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ and R^{(3)}_{3,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ: Corollaries 20 and 21 hold for k = 3 without Observation M29.
+1. **Theorem 141 (proved; §1).** For every k ≥ 2 the terms of the rules for F₁(k, ℓ), F₃(k, ℓ) and for all series A_α, B_α are summable families, and the single sums 𝔑_{r,ρ}, 𝔐_ρ[w], 𝔐³_ρ[w] converge. So Corollary 20 of v143 and Corollary 21 of v144 need Observation M29 only, and M29 is proved in v146 (Theorem 143); their labels are changed in place.
+2. **Theorem 142 (k = 3; proved, given Theorem 125 of v125 and the Durfee rectangle identity, classical; §2).** (a) The finitized characters of M(3,4) are finite products: X_{2i}(1, 1) + Q^{1/2}X_{2i}(1, 3) = (−Q^{1/2}; Q)_i and X_{2i+1}(1, 2) = (−Q; Q)_i. (b) The coefficient series of v125 are the characters of M(4,7): (Q)∞Z₁ = N(1, 2) + Q^{3/2}N(3, 2), (Q)∞Z₂ = Q^{1/2}N(3, 4) + Q·N(1, 4), (Q)∞Z₃ = Q^{1/2}N(3, 6) + Q³N(1, 6), (Q)∞ζ_ℓ = N(2, 2), N(2, 4), Q·N(2, 6), with N = N^{(3)}. This is a second proof of the theta formulas of Theorems 127 and 129. (c) The collapse of Theorem 125 is R_{3,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ and R^{(3)}_{3,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ: Corollaries 20 and 21 hold for k = 3 by Theorem 125 alone (for every k they hold by Theorem 143 of v146).
 3. **Corollary 22 (k = 2; proved, given the Durfee rectangle identity, classical; §3).** (Q)∞·(z₀₀, z₀₁, z₁₀, z₁₁) = N(1, 2), N(2, 2), N(2, 4), N(1, 4) with N = N^{(2)}, the numerators of M(3,5); Theorem 111 of v104 is Corollary 20 for k = 2; and for k = 2 Observation M30 (a) is equivalent to Observation M15 for the series B₅, A₃, A₁. The relation (†) of v108 is not one of these identities: it is a transformation law for the remainders.
 4. **Observation M31 (verified; §4).** With a_κ or b_κ in place of u_{−κ} (the coefficients of u₀ and u₋₁) the sums 𝔑_{r,ρ} are, for k = 2, characters of M(5,7) (all twelve; known from Theorems 112, 115). For k = 3, 4, 5 none of them is a theta series over (Q)∞; all have coefficients of absolute value at most 4 after multiplication by (Q)∞². For k = 3 the rows 1 and 4 are known: an infinite product times a character of M(5,9) (Theorem 130 with Theorem 142). For k = 4, 5 they are not identified; the guess "characters of M(5, 2k+3) over (Q)∞" holds for k = 2 only. The occurrence of M(5,9) both for k = 3 (v135) and for k = 4 (v142) is a meeting of two different families.
-5. **Still open.** The proofs of Observations M29 and M30 for general k; the homogeneous parts for k ≥ 4 (and the rows 2, 3 of k = 3) in closed form; the lattice sums.
+5. **Still open.** The proof of Observation M30 for general k (that of M29 is in v146); the homogeneous parts for k ≥ 4 (and the rows 2, 3 of k = 3) in closed form; the lattice sums.
 
 ---
 
@@ -85,7 +85,7 @@ and the coefficients are C_{ℓ,ρ} = (−1)^{ℓ−ρ}Q^{((ℓ−ρ)²+ℓ−1)
 
 which is −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ. Theorem 125 gives the coefficient of every u_{−κ} separately (its h_κ, h′_κ), so the same computation applies with the lattice values shifted, which is Corollary 21 (a) for k = 3. ∎
 
-*Remarks.* 1. Part (b) uses Lemma P117 only (the recurrence of the finitized characters and the Durfee rectangle identity). The formulas are those of Observation M26 (b) term by term: in (Q)∞Z₁ = Σ_n (−1)^{⌊n/2⌋}r^{n(7n−1)/2} the terms with n = 4m and n = 4m − 1 are Q^{m(28m−1)} and −Q^{(4m−1)(7m−2)}, the two sums of N(1, 2), and the terms with n ≡ 1, 2 mod 4 give r·Q·N(3, 2); likewise for Z₂, Z₃; and N(2, 2) = Σ_n (−1)ⁿQ^{7n²+3n} = (Q⁴, Q¹⁰, Q¹⁴; Q¹⁴)∞ by the triple product, likewise N(2, 4), N(2, 6). Theorems 127 and 129 proved them through the Bailey pair I(3) of Theorem 128 and a second pair for ζ_ℓ; here they come from the recurrence of M(3,4) alone. 2. The matrix 𝐙 of v125 is the matrix C of k = 3 in another basis: (Z_{ℓ,e}, Z_{ℓ,o}, ζ_ℓ) = (N(1, 2ℓ), N(3, 2ℓ), N(2, 2ℓ))/(Q)∞ times powers of Q. So "the entries for k = 3 are the characters of M(4,7)" (the pattern of v141) is proved. 3. Observation M29 for k = 3, term by term, is contained in the proof of Theorem 125 (its Steps 1 to 3 give T_ℓ[s, κ] as a product of two of the finite products of (a)); this was not written out here.
+*Remarks.* 1. Part (b) uses Lemma P117 only (the recurrence of the finitized characters and the Durfee rectangle identity). The formulas are those of Observation M26 (b) term by term: in (Q)∞Z₁ = Σ_n (−1)^{⌊n/2⌋}r^{n(7n−1)/2} the terms with n = 4m and n = 4m − 1 are Q^{m(28m−1)} and −Q^{(4m−1)(7m−2)}, the two sums of N(1, 2), and the terms with n ≡ 1, 2 mod 4 give r·Q·N(3, 2); likewise for Z₂, Z₃; and N(2, 2) = Σ_n (−1)ⁿQ^{7n²+3n} = (Q⁴, Q¹⁰, Q¹⁴; Q¹⁴)∞ by the triple product, likewise N(2, 4), N(2, 6). Theorems 127 and 129 proved them through the Bailey pair I(3) of Theorem 128 and a second pair for ζ_ℓ; here they come from the recurrence of M(3,4) alone. 2. The matrix 𝐙 of v125 is the matrix C of k = 3 in another basis: (Z_{ℓ,e}, Z_{ℓ,o}, ζ_ℓ) = (N(1, 2ℓ), N(3, 2ℓ), N(2, 2ℓ))/(Q)∞ times powers of Q. So "the entries for k = 3 are the characters of M(4,7)" (the pattern of v141) is proved. 3. Observation M29 for k = 3, term by term, is contained in the proof of Theorem 125 (its Steps 1 to 3 give T_ℓ[s, κ] as a product of two of the finite products of (a)); it is also the case k = 3 of Theorem 143 of v146.
 
 ## 3. k = 2
 
@@ -134,9 +134,9 @@ Closed: the summability for general k (v143 open item 2); k = 3 against the matr
 
 Open:
 
-1. Observation M29 for k ≥ 5 (and for F₃ with k = 4), Observation M30 for the middle rows and for all k ≥ 2 as a statement about the lattice sums.
+1. Observation M30 for the middle rows and for all k ≥ 2 as a statement about the lattice sums. (Observation M29 is proved for every k in v146.)
 2. The homogeneous parts for k ≥ 4, and for the rows 2, 3 of k = 3, as explicit theta series in two variables; the totals of Observation M31 (c) for k ≥ 3 in closed form, and why one factor (Q)∞ cancels.
-3. Observation M29 for k = 3 written out from the proof of Theorem 125.
+3. Observation M29 for k = 3 written out from the proof of Theorem 125: not needed after Theorem 143 of v146.
 
 ## Scripts
 

@@ -1,4 +1,4 @@
-# Mock theta search: addendum v143 (every k: the terms of the rules for F₁(k, ℓ) and F₃(k, ℓ) are bilinear forms in the finitized characters of M(k, k+1), at Q in the index s and at 1/Q in the index κ of the lattice value; exact for 2 ≤ k ≤ 7, proved for k = 2 and for F₁ with k = 4; so the coefficient matrix of the collapse is the matrix of characters of M(k+1, 2k+1), the same for F₁ and F₃)
+# Mock theta search: addendum v143 (every k: the terms of the rules for F₁(k, ℓ) and F₃(k, ℓ) are bilinear forms in the finitized characters of M(k, k+1), at Q in the index s and at 1/Q in the index κ of the lattice value; exact for 2 ≤ k ≤ 7 here, proved for k = 2 and for F₁ with k = 4 here and for every k in v146; so the coefficient matrix of the collapse is the matrix of characters of M(k+1, 2k+1), the same for F₁ and F₃)
 
 Session of 6 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v142.md`, which proved for k = 4 that the coefficients of the collapse are finitized characters of M(4,5) and asked whether k = 5 has the same form with M(5,6). It has, and the same holds for every k tried and for F₃.
 
@@ -25,7 +25,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v101, v140 to v142
 
 ## 0. Summary
 
-1. **Observation M29 (verified for 2 ≤ k ≤ 7; §2).** For all ℓ, s, κ:
+1. **Observation M29 (verified here for 2 ≤ k ≤ 7; proved, given Theorem 143 of v146, which is this statement for every k; §2).** For all ℓ, s, κ:
 
        (a)  (−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] = Σ_ρ Q^{(s²+κ²−2κ+(ℓ−1)(ℓ+3−2ρ))/4}·X_s(ℓ, ρ)·X̃_κ(1, ρ),
        (b)  (−1)^{s+1}(Q)_s(Q)_{κ−1}·T³_ℓ[s, κ] = Σ_ρ Q^{(s²+κ²−6κ+ℓ²+2ℓ−2ℓρ+2(k−1)ρ−k²+1)/4}·X_s(ℓ, ρ)·X̃_{κ−1}(1, k+1−ρ),
@@ -33,8 +33,8 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v101, v140 to v142
    the sums over 1 ≤ ρ ≤ k with ρ ≡ κ + 1 mod 2 in (a) and ρ ≡ κ + k − 1 mod 2 in (b). Checked as identities between Laurent polynomials in about 9000 cases for each of (a) and (b), half of them with non-zero sides.
 2. **Theorem 140 (part (a) proved; part (b) proved, given Theorem 131 of v137, Theorem 132 of v138, Theorem 136 of v141 and Theorem 137 of v142; §3).** (a) For k = 2 both formulas of M29 hold. (b) For k = 4 formula (a) of M29 holds; in particular the weights of v141 are finitized characters at 1/Q: K(i, 0) = X̃_{2i}(1, 1), J(i, 0) = −X̃_{2i}(1, 3), U_i = X̃_{2i+1}(1, 2), V_i − (1 + Q)U_i = X̃_{2i+1}(1, 4).
 3. **Lemma P116 (proved; §1)** and **Lemma P117 (proved, given the Durfee rectangle identity, classical; §1).** For every k: X_L(r, s) = X_{L−1}(k − r, k + 1 − s) + Q^{(L−r+s)/2}·X_{L−1}(r − 1, s), X_L(0, s) = 0, X₀(r, s) = δ_{rs}; and Σ_L Q^{L²/4}·X_L(r, s)/(Q)_L = Q^{(r−s)²/4}·N^{(k)}(s, 2r)/(Q)∞. The proofs are those of Lemmas P114, P115 of v142 with 4, 5 replaced by k, k + 1.
-4. **Corollary 20 (proved, given Observation M29 for the k in question and Theorem 141 of v145, which gives the summability; for k = 3 it holds without M29, by Theorem 142 of v145; §4).** R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}·𝔐_ρ and R^{(3)}_{k,ℓ} = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ with one matrix C_{ℓ,ρ} = (−1)^{ℓ−ρ}Q^{((ℓ−ρ)²+ℓ−1)/2}·N^{(k)}(ρ, 2ℓ)/(Q)∞ (1 ≤ ℓ, ρ ≤ k) and 2k single sums 𝔐_ρ, 𝔐³_ρ over the lattice values. det C = Q^{k(k−1)/4} (given the Macdonald identity of type C_k; verified for k ≤ 5). So the rank of the collapse is k, split as ⌈k/2⌉ and ⌊k/2⌋ over the two parities of κ; for k = 5 it is 3 + 2.
-5. **Not done.** A proof of M29 for k other than 2 and 4, and of (b) for k = 4. (The summability for general k and the comparison with the matrix 𝐙 of k = 3 are in v145, Theorems 141 and 142; the middle components are in v144.) The sums 𝔐_ρ, that is the remainder, are untouched.
+4. **Corollary 20 (proved, given Theorem 143 of v146 and Theorem 141 of v145: the terms are the bilinear forms of M29 and are summable; §4).** R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}·𝔐_ρ and R^{(3)}_{k,ℓ} = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ with one matrix C_{ℓ,ρ} = (−1)^{ℓ−ρ}Q^{((ℓ−ρ)²+ℓ−1)/2}·N^{(k)}(ρ, 2ℓ)/(Q)∞ (1 ≤ ℓ, ρ ≤ k) and 2k single sums 𝔐_ρ, 𝔐³_ρ over the lattice values. det C = Q^{k(k−1)/4} (given the Macdonald identity of type C_k; verified for k ≤ 5). So the rank of the collapse is k, split as ⌈k/2⌉ and ⌊k/2⌋ over the two parities of κ; for k = 5 it is 3 + 2.
+5. **Done later.** The proof of M29 for every k is in v146 (Theorem 143, by paths in a strip); the summability for general k and the comparison with the matrix 𝐙 of k = 3 are in v145 (Theorems 141 and 142); the middle components are in v144. The sums 𝔐_ρ, that is the remainder, are untouched.
 
 ---
 
@@ -58,7 +58,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v101, v140 to v142
 
 ## 2. The observation
 
-**Observation M29 (verified for 2 ≤ k ≤ 7; no proof except in the cases of Theorem 140).** Let k ≥ 2, 1 ≤ ℓ ≤ k, s ≥ 0.
+**Observation M29 (verified here for 2 ≤ k ≤ 7; proved, given Theorem 143 of v146, which is this statement for every k).** Let k ≥ 2, 1 ≤ ℓ ≤ k, s ≥ 0.
 
 - (a) *F₁.* For κ ≥ 0:
 
@@ -121,7 +121,7 @@ which is (ℓ − 1)(ℓ + 3 − 2ρ)/4 in each case. The signs: (−1)ˢ = (−
 
 ## 4. The collapse for every k
 
-**Corollary 20 (proved, given Observation M29 for the k in question and Theorem 141 of v145, which gives the summability of the terms of the rule; for k = 3 it holds without M29, by Theorem 142 of v145).** Put, in ℚ((Q^{1/2})),
+**Corollary 20 (proved, given Theorem 143 of v146 and Theorem 141 of v145: the terms are the bilinear forms of M29 and are summable).** Put, in ℚ((Q^{1/2})),
 
     C_{ℓ,ρ} = (−1)^{ℓ−ρ}·Q^{((ℓ−ρ)²+ℓ−1)/2}·N^{(k)}(ρ, 2ℓ)/(Q)∞   (1 ≤ ℓ, ρ ≤ k),
     𝔐_ρ = Σ_{κ≥0, κ≡ρ+1 mod 2} Q^{(κ²−2κ−(ρ−1)²)/4}·X̃_κ(1, ρ)·u_{−κ}/(Q)_κ,
@@ -140,7 +140,7 @@ For k = 4 and F₁ the statement is Corollary 19 of v142, proved, in another nor
 **What it says.**
 
 - The rule for F₁(k, ℓ) and the rule for F₃(k, ℓ) have the same coefficient matrix, the k × k matrix of the characters χ_{ρ,2ℓ} of M(k+1, 2k+1) up to signs and powers of Q, and it is invertible. They differ in the lattice sums only.
-- The number of single sums is k: ⌈k/2⌉ with even κ (ρ odd) and ⌊k/2⌋ with odd κ (ρ even) for F₁. For k = 5 the rank is 3 + 2. This answers the question of v140 and v141 about the rank for k = 5, given M29.
+- The number of single sums is k: ⌈k/2⌉ with even κ (ρ odd) and ⌊k/2⌋ with odd κ (ρ even) for F₁. For k = 5 the rank is 3 + 2. This answers the question of v140 and v141 about the rank for k = 5 (the rank is exactly this for every k: Corollary 23 (b) of v146).
 - The conjecture for the negative coefficients of the k components F₁(k, 1), …, F₁(k, k) (Observations M11, M15) is equivalent to k identities for the sums 𝔐_ρ, and the same for F₃ with 𝔐³_ρ.
 - The weights of the lattice values are finitized characters too, at 1/Q, in the row r = 1.
 
@@ -161,16 +161,16 @@ How it was found. First the column κ = 0: for k = 2, …, 6 it is a monomial ti
 
 ## 6. Remarks
 
-1. **Two lengths (interpretation).** The sum that defines (−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] is a polynomial with two parameters: with N_i = n₁ + … + n_i and ℓ = 1 the binomials are [N_{i+1} + N_{i−1}; 2N_i] with N₀ = 0 and 2N_{k−1} = s + κ, the pattern of the Cartan matrix of A_{k−2}, as in Melzer's sums, and the two parameters enter through s + κ and a linear term. M29 says that this polynomial is the sum over ρ of products of a finitized character of length s at Q and one of length κ at 1/Q. Replacing Q by 1/Q in a finitized character of M(p, p′) gives one of M(p′ − p, p′) (from memory), here M(1, k+1). Polynomial identities with two lengths occur in the literature on the Burge transform (O. Foda, K. S. M. Lee, T. A. Welsh, A Burge tree of Virasoro-type polynomial identities, arXiv:q-alg/9710025; not read); whether M29 is there, or follows from it, is not known to me.
-2. **A proof** for every k might go by induction on k through such a transform, or by recurrences in s and κ on the side of the tuples, as for k = 4 (Theorems 131 to 135). Neither was tried. For k = 3 the statements of v125 to v135 are in other variables; the comparison is Theorem 142 of v145: the collapse of Theorem 125 is the formula of Corollary 20, and the matrix 𝐙 is C in another basis.
+1. **Two lengths (interpretation).** The sum that defines (−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] is a polynomial with two parameters: with N_i = n₁ + … + n_i and ℓ = 1 the binomials are [N_{i+1} + N_{i−1}; 2N_i] with N₀ = 0 and 2N_{k−1} = s + κ, the pattern of the Cartan matrix of A_{k−2}, as in Melzer's sums, and the two parameters enter through s + κ and a linear term. M29 says that this polynomial is the sum over ρ of products of a finitized character of length s at Q and one of length κ at 1/Q. Replacing Q by 1/Q in a finitized character of M(p, p′) gives one of M(p′ − p, p′) (from memory), here M(1, k+1). Polynomial identities with two lengths occur in the literature on the Burge transform (O. Foda, K. S. M. Lee, T. A. Welsh, A Burge tree of Virasoro-type polynomial identities, arXiv:q-alg/9710025; not read); whether M29 is there, or follows from it, is not known to me. (The proof of M29 in v146 is by a path transform of this kind; see v146 §6 Remark 2.)
+2. **A proof** for every k is in v146 (Theorem 143): induction on k through such a transform, on paths in a strip of k heights. For k = 3 the statements of v125 to v135 are in other variables; the comparison is Theorem 142 of v145: the collapse of Theorem 125 is the formula of Corollary 20, and the matrix 𝐙 is C in another basis.
 3. **The pattern of v141, v142** (the coefficient series for k are the k² characters of M(k+1, 2k+1)) is M29 with Lemma P117, for F₁ and F₃ alike.
 4. **What this does not touch.** The sums 𝔐_ρ and 𝔐³_ρ over the lattice values. They have the same shape for every k: the lattice values of k = 1 paired with finitized characters at 1/Q.
 
 ## 7. Open
 
-1. A proof of Observation M29 (a) for k = 3 and k ≥ 5, and of (b) for k ≥ 3.
+1. A proof of Observation M29 (a) for k = 3 and k ≥ 5, and of (b) for k ≥ 3: done in v146 (Theorem 143), for every k.
 2. The summability of the terms and the convergence of 𝔐_ρ, 𝔐³_ρ for general k: proved in v145 (Theorem 141).
-3. The middle components (the series A_α, B_α of v105 for the other α): done in v144. Given M29 they collapse with the same matrix C (Corollary 21 there), and one formula without correction polynomials gives the negative coefficients of all components for k ≤ 8 (Observation M30 there, verified).
+3. The middle components (the series A_α, B_α of v105 for the other α): done in v144. They collapse with the same matrix C (Corollary 21 there), and one formula without correction polynomials gives the negative coefficients of all components for k ≤ 8 (Observation M30 there, verified).
 4. k = 3: the matrix 𝐙 of v125 and its theta formulas against C; k = 2: the theta quotients of v104 to v108 against C. Both done in v145 (Theorem 142, Corollary 22).
 5. The homogeneous parts: 𝔐_ρ with a_κ, b_κ in place of u_{−κ}, for every k. Their type for k = 3, 4, 5 is Observation M31 of v145 (small coefficients only over (Q)∞²); no closed form for k ≥ 4.
 

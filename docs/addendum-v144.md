@@ -1,6 +1,6 @@
 # Mock theta search: addendum v144 (the middle components: one formula for the negative coefficients of every component of the vector, for 2 ≤ k ≤ 8, a pairing of the lattice values with finitized characters of M(k, k+1) in the row r of the component, with the matrix of characters of M(k+1, 2k+1) in front and no correction polynomial; the collapsed rules of all series A_α, B_α agree with it)
 
-Session of 6 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v143.md`, which found the terms of the rules for F₁ and F₃ for every k (Observation M29) and left the middle components open.
+Session of 6 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v143.md`, which found the terms of the rules for F₁ and F₃ for every k (Observation M29, proved in v146) and left the middle components open.
 
 Not yet checked by the second instance.
 
@@ -25,7 +25,7 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v105, v128, v143: 
        Σ_{ρ=1}^{k} C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(2k+3−2r, 2k+1−2ℓ)}.
 
    238 identities, exact below Q¹⁵⁰ (below Q³⁰⁰ for k ≤ 4). There is no Laurent polynomial. (b) The collapsed forms of rule(A_α) and rule(B_α) (Corollary 21) equal the right sides of Observation M15, +𝒩⁻ − Σ_{i=1}^{d−1} Q^{i(d−i)} and −𝒩⁻ + Σ_{i=0}^{e} Q^{i(e−i)}, for all components and both families: 476 identities below Q¹⁵⁰. (c) For k = 5 the rule itself, summed from its tuples with the cut s ≤ 26, κ ≤ 30, agrees with −𝒩⁻ below Q⁷⁶ (F₁) and with +𝒩⁻ below Q⁵⁶ (F₃), for all five ℓ.
-2. **Corollary 21 (proved, given Observation M29 of v143 for the k in question and Theorem 141 of v145, which gives the summability; for k = 3 it holds without M29, by Theorem 142 of v145; §2).** For every component and both families the rule collapses with the same matrix: rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] and rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]. For three components the sums are rows: rule(B_{2k+1}) = Σ_ρ C_{ℓ,ρ}𝔑_{1,ρ}, rule(A₃) = −Q^{(1−k)/2}·Σ_ρ C_{ℓ,ρ}𝔑_{k,ρ}, rule(A₁) = −Q^{−k/2}·Σ_ρ C_{ℓ,ρ}𝔑_{k+1,ρ}. So for r = 1, k, k + 1 part (a) of M30 is Observation M15 for F₁, A₃ and F₃.
+2. **Corollary 21 (proved, given Theorem 143 of v146 and Theorem 141 of v145: the terms are the bilinear forms of M29 and are summable; §2).** For every component and both families the rule collapses with the same matrix: rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] and rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]. For three components the sums are rows: rule(B_{2k+1}) = Σ_ρ C_{ℓ,ρ}𝔑_{1,ρ}, rule(A₃) = −Q^{(1−k)/2}·Σ_ρ C_{ℓ,ρ}𝔑_{k,ρ}, rule(A₁) = −Q^{−k/2}·Σ_ρ C_{ℓ,ρ}𝔑_{k+1,ρ}. So for r = 1, k, k + 1 part (a) of M30 is Observation M15 for F₁, A₃ and F₃.
 3. **Lemma P118 (proved; §2).** X_L(k + 1, s) = −Q^{s−k−1}(1 − Q^L)·X_{L−1}(1, k + 1 − s) for L ≥ 1. Hence 𝔑_{k+1,ρ} = Q^{(k+1)/2}·𝔐³_ρ and 𝔑_{k,ρ} = Q^{k/2}·𝔐³_ρ[1]. For k = 1, M30 (a) holds: it is the definition of u₀ and u₋₁.
 4. **What it says.** Given M30 (a), the negative coefficients of all k(k+1) components are one bilinear expression: the characters of M(k+1, 2k+1) with second label 2ℓ, times single sums over the lattice values of k = 1 weighted by finitized characters of M(k, k+1) at 1/Q in the row r. Since det C ≠ 0, each sum 𝔑_{r,ρ} is then a combination of the 𝒩⁻ of the k components with the same α.
 5. **Not done.** A proof of any of this for k ≥ 2 beyond what v143 has. The passage from the tilted sums 𝔐_ρ[ψ_r] to the row sums 𝔑_{r,ρ} for 2 ≤ r ≤ k − 1, which should follow from the three-term relation of the u_j, was not derived.
@@ -79,7 +79,7 @@ and for k = 1: X^{(1)}_L(1, 1) = δ_{L,0}, 𝔑_{1,1} = u₀ and 𝔑_{2,1} = Q^
 
 k = 1: by Lemma P116 (d), X_L(1, 1) = X_{L−1}(0, 1) = 0 for L ≥ 1, and X₀(1, 1) = 1; C_{1,1} = N^{(1)}(1, 2)/(Q)∞ = 1 (Euler's pentagonal number theorem; M(2,3)). 𝔑_{1,1} = u₀. By the first statement X₁(2, 1) = −Q⁻¹(1 − Q), so X̃₁(2, 1) = 1 − Q and 𝔑_{2,1} = Q^{−1/2}u₋₁. u₀ = −P₁ and u₋₁ = −Q·P₃ with P₁ = 𝒩⁻_{(3,1)}, P₃ = 𝒩⁻_{(1,1)}. ∎
 
-**Corollary 21 (proved, given Observation M29 of v143 for the k in question and Theorem 141 of v145, which gives the summability of the terms; for k = 3 it holds without M29, by Theorem 142 of v145).**
+**Corollary 21 (proved, given Theorem 143 of v146 and Theorem 141 of v145: the terms are the bilinear forms of M29 and are summable).**
 
 - (a) For every component (α, β) and r = (2k + 3 − α)/2:
 
@@ -120,7 +120,7 @@ How it was found. In the collapsed form the tilt by the weight acts on the latti
 ## 5. Open
 
 1. A proof of Observation M30 (a), or of its equivalence with Observation M15 for 2 ≤ r ≤ k − 1 (the displayed statement at the end of §2).
-2. A proof of Observation M29 (v143) for general k, on which Corollary 21 rests.
+2. A proof of Observation M29 (v143) for general k, on which Corollary 21 rests: done in v146 (Theorem 143).
 3. The positive side in the same language: the series 𝒩⁺ of the components as a pairing of the same kind (for F₁, F₃ this is the Bailey chain of the paper).
 4. k = 2: the six identities of M30 (a) against (†) of v108, v112. Done in v145 (Corollary 22): both are equivalent to Observation M15 for the same six series.
 

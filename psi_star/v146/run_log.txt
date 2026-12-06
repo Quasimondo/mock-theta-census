@@ -1,0 +1,8 @@
+1. Lemma P120: sum over the paths rho -> r with tail r+1 of Q^(sum of u over straight u, /2) = Q^((r-rho)(r-rho+1)/4) X_L(r,rho): 1848 cases, k <= 9, L <= 12 ok
+2. Lemma P121: the weak factorizations of a word into R blocks, by the sum of the cuts, are a Gaussian binomial: 441 cases ok
+3. Lemma P122: contraction of the paths in 1..w+1 (w <= 5, length <= 11): into, injective, onto, weights: 3823 paths, 461 counts ok
+4. Theorem 143 (a): Phi(m,N) = Q^(-(N-l+1)/4) sum Q^(W/2), Phi3(m,N) = Q^((N-k+l)/4) sum Q^(W/2): 1470 cases, k <= 8, N <= 20 ok
+5. Observation M29 (a), (b) from the rule of v101: 16170 cases, k <= 8, s + kappa <= 21                        ok
+
+ALL CHECKS PASS
+time 11.3 s
