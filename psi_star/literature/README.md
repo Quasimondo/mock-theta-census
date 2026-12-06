@@ -1,0 +1,1 @@
+- `check_shi_wang.py` (Claude Opus, 6 Dec 2026; a second): (3.146) and (1.28) of Shi–Wang, arXiv:2607.23257v3, exactly below q^200; `run_log_shi_wang.txt`.
