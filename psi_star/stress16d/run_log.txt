@@ -1,0 +1,31 @@
+== Theorem 33 (thm33d.py) ==
+tau = (-2.0 - 0.05j), 35 digits: |P| = 1.7639; P_quad vs Lemma P3: 1.36e-35; N (route T) vs P_quad: 1.8e-33  [N 7 s, P_quad 2 s, P3 0 s]; at 45 digits: N vs P3 9.76e-43, N(35) vs N(45) 1.82e-33  [9 s]
+-2 -0.002i (150/190 digits) and -20 -0.08i (60/80 digits): route T stopped after 66 and 68 min CPU without a result (dropped)
+
+== Lemma P5 (ii) (p5d.py; the first two lines with round 6's straight-segment Y, before the substitution) ==
+x = (-2.0 - 0.1j), 25 digits: |M| = 1.9559; M by Theorem 38 at 25 and 35 digits agree to 1.3e-24 [22 s];  E - Y vs M: 256 pieces: 3.89e-7 [371 s]; 1024 pieces: 3.31e-11 [492 s];  first sheet vs M: 1.32
+x = (-0.5 - 0.01j), 30 digits: |M| = 5.7906; M by Theorem 38 at 30 and 40 digits agree to 2.47e-26 [26 s];  E - Y vs M: 256 pieces: 0.00353 [817 s]; 1024 pieces: 0.000701 [1320 s];  first sheet vs M: 0.892
+-- with Y substituted (current p5d.py) --
+x = (-0.3 - 0.05j), 25 digits: |M| = 1.5437; M by Theorem 38 at 25 and 35 digits agree to 1.01e-25 [7 s];  E - Y vs M: 64 pieces: 9.13e-11 [33 s]; 256 pieces: 5.73e-13 [87 s];  first sheet vs M: 0.977
+x = (-2.0 - 0.1j), 25 digits: |M| = 1.9559; M by Theorem 38 at 25 and 35 digits agree to 1.3e-24 [5 s];  E - Y vs M: 1024 pieces: 1.17e-8 [176 s];  first sheet vs M: 1.32
+x = (-0.5 - 0.01j), 30 digits: |M| = 5.7906; M by Theorem 38 at 30 and 40 digits agree to 2.47e-26 [6 s];  E - Y vs M: 1024 pieces: 0.00171 [838 s]; 2048 pieces: 0.000701 [1600 s];  first sheet vs M: 0.892
+
+== 16d.3 t on the radius (v74 §0 item 5) ==
+  eps = 0.1       t/(A e^{-pi^2/(20 eps)}) = 1.257159198   W t = 1.08638571 (2/sqrt5 = 0.894427191)   [0 s]
+  eps = 0.05      t/(A e^{-pi^2/(20 eps)}) = 1.112194338   W t = 0.9776566584 (2/sqrt5 = 0.894427191)   [0 s]
+  eps = 0.025     t/(A e^{-pi^2/(20 eps)}) = 1.044847447   W t = 0.9264276636 (2/sqrt5 = 0.894427191)   [0 s]
+  eps = 0.0125    t/(A e^{-pi^2/(20 eps)}) = 1.020702633   W t = 0.9089641669 (2/sqrt5 = 0.894427191)   [1 s]
+  eps = 0.00625   t/(A e^{-pi^2/(20 eps)}) = 1.010002476   W t = 0.9014001254 (2/sqrt5 = 0.894427191)   [2 s]
+  eps = 0.003125  t/(A e^{-pi^2/(20 eps)}) = 1.004921016   W t = 0.8978457694 (2/sqrt5 = 0.894427191)   [3 s]
+  rate: (ratio - 1)/eps = 2.57159, 2.24389, 1.7939, 1.65621, 1.6004, 1.57473
+        (W t - 2/sqrt5)/eps = 1.91959, 1.66459, 1.28002, 1.16296, 1.11567, 1.09395
+  Richardson (one step) of (ratio - 1)/eps: 1.91618, 1.34391, 1.51852, 1.54458, 1.54905
+  control: the exponent pi^2/(24 eps) in place of pi^2/(20 eps): ratio at the last eps = 3.732e-12
+
+== (B1) of v12 (b1.py) ==
+x = (0.6 + 0.35j), u = (0.2 - 0.1j): functional equation 8.7e-33; (B1) first 8.5e-28, second 3.1e-30; control (p for 1/p) 9.69e-01
+x = (-0.7 + 0.5j), u = (-0.15 + 0.3j): functional equation 6.6e-31; (B1) first 3.3e-31, second 4.9e-31; control (p for 1/p) 9.74e-01
+
+== Lemma P50 of v83 (p50.py) ==
+x = (0.5 - 0.45j), a = (0.21 - 0.07j): K[n_P] vs kappa_0 n_Q: 2.2e-21; control 1.18e-01; (kappa_y of Theorem 93 at c0 = 0 vs kappa_0: 0.0e+00)
+x = (-1.2 - 0.35j), a = (-0.4 + 0.1j): K[n_P] vs kappa_0 n_Q: 9.2e-21; control 2.22e-01; (kappa_y of Theorem 93 at c0 = 0 vs kappa_0: 0.0e+00)
