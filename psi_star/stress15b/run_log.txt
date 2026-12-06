@@ -1,0 +1,20 @@
+# round 15b run log (2026-12-05T23:56Z)
+== 15b.2 Lemma P92 ==
+  (i) omega(Y) = omega(YQ) + Q^{1/4} Y omega(Y Q^{1/2}), 9 cases: max rel. residual 2.53e-40
+  (ii) omega(a0)omega(-a1) - omega(-a0)omega(a1) = -2 eps Q^{-1/4}, 6 cases: max rel. residual 2.53e-41
+15b.2 results: True
+== 15b.1a Lemma P91 (i), (iii) ==
+  x=(0.3 + 0.45j) k=1: equation residual 3.41e-21; lattice values max rel. diff 4.25e-21
+  x=(0.3 + 0.45j) k=2: equation residual 1.89e-21; lattice values max rel. diff 2.55e-21
+  x=(0.3 + 0.45j) k=3: equation residual 4.24e-21; lattice values max rel. diff 1.17e-21
+  x=(0.46 + 0.386j) k=1: equation residual 9.0e-22; lattice values max rel. diff 3.44e-21
+  x=(0.46 + 0.386j) k=2: equation residual 4.0e-21; lattice values max rel. diff 2.13e-21
+  x=(0.46 + 0.386j) k=3: equation residual 1.69e-21; lattice values max rel. diff 1.71e-21
+== 15b.1b Theorem 121 on Gamma(d1, d2) ==
+  x=(0.361 + 0.479j) k=1: |int| = 0.00533, |C_k|/|R| = 0.0624, rel. residual 1.26e-20 (24 residues) [36s]
+  x=(0.361 + 0.479j) k=2: |int| = 0.004885, |C_k|/|R| = 1.02, rel. residual 7.07e-21 (29 residues) [38s]
+  x=(0.361 + 0.479j) k=3: |int| = 0.005284, |C_k|/|R| = 0.0896, rel. residual 1.3e-20 (27 residues) [36s]
+  x=(0.433 + 0.25j) k=1: |int| = 0.3888, |C_k|/|R| = 0.615, rel. residual 7.99e-19 (64 residues) [109s]
+  x=(0.433 + 0.25j) k=2: |int| = 0.5816, |C_k|/|R| = 1.31, rel. residual 2.09e-17 (69 residues) [112s]
+  x=(0.433 + 0.25j) k=3: |int| = 0.3938, |C_k|/|R| = 0.7, rel. residual 7.47e-21 (64 residues) [112s]
+15b.1 results: {'a': True, 'b': True} (464s)
