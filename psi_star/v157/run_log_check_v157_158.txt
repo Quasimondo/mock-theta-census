@@ -1,0 +1,19 @@
+ok   v157 Lemma P151: a_kappa = s^kappa CT[A H_kappa], b_kappa = s^kappa CT[B H_kappa] as polynomials, kappa <= 60
+ok   v157 Lemma P152: (Q)inf^3 xi_d by the Hecke-type formula = from the definition, k <= 4, |d| <= 2k+2 (86 cases), below Q^16
+ok   v157 Lemma P152 numerically: the Laurent coefficients of N/Theta'' (quadrature, Q = 0.3) times (Q)inf^3 = the formula, 2 <= k <= 7, 0 <= d < k (139 cases)
+ok   v157 Theorem 151 (i): N_(r,rho)[a], [b] from the definition (Y_kappa, a_kappa, b_kappa) = sum_d xi^(r)_d alpha(d), beta(d), k <= 3 (40 cases), below Q^12
+ok   v157 Observation M38 (a): (Q)inf^3 xi_d0 has coefficients <= 4 for 2 <= k <= 7, every rho, d0 < k, below Q^80 (max 4)
+ok      (Q)inf^2 xi_d0 has only 0, +-1 for k <= 5; for k = 6, 7 it grows (max below Q^80: {6: 148, 7: 2107})
+ok   v157 Theorem 151 (ii) = (i), 2 <= k <= 7, every rho, r <= k+1, a and b (332 cases), below Q^50
+ok   v157 Observation M38 (b): (Q)inf^2 N_(r,rho)[a], [b] have coefficients <= 3, same cases (max 3)
+ok   v158 Lemma P153 (i): Q^m r_m + Q r_(m-1) = Q^m, |m| <= 30, below Q^118
+ok   v158 Lemma P153 (ii): Theta'' R = (Q)inf^3 coefficient by coefficient, |N| <= 12, below Q^120; Jacobi's series
+ok   v158 Lemma P154 (i) exactly at Q = 1/3, 2/7, -3/5, i <= 6, i <= n < i + 12
+ok   v158 Lemma P154 (ii)-(iii): sigma_i from its definition = (-1)^i Q^(-3i(i+1)/2)(P_i/(Q)inf - 1), i <= 7, below Q^120 (shifted)
+ok   v158 Theorem 152: the closed forms = the kernel from its definition, k = 2, 3, every rho, |d| <= 8 (43 cases), below Q^14
+ok   v158 Theorem 152: chi_+, chi_-, (-Q;Q)inf are characters of M(3,4) (Rocha-Caridi), below Q^15
+ALL OK
+
+real	1m41.104s
+user	1m40.169s
+sys	0m0.048s
