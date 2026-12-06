@@ -17,3 +17,7 @@ Needs python-flint; part 3 uses mpmath.
 | 6 | Observation M35 (b): the single sums of k = 2 with c, pi, pi~ |
 
 `run_log.txt` is the default run, `run_log_60.txt` the run `python3 corr.py 600 60`.
+
+    python3 failed.py              # 8 seconds; log: run_log_failed.txt
+
+`failed.py` keeps two computations of section 6, Remark 1 of the addendum: (A) the fit of the dual sequence of c + pi~ by a region of the pentagonal index with linear bounds, which fails (the best constants leave 848 of 1215 monomials wrong for 12 <= r <= 30); (B) a relation with step 5 for the sums lambda_N = sum gamma_n s^n tau(n+N), which holds but was not connected with (gamma) of Lemma P125.

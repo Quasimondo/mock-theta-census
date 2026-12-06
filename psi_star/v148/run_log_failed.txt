@@ -1,0 +1,4 @@
+A. linear bounds, constants in [-6, 6]^4, 12 <= r <= 30: the target polynomials have 1215 monomials in all;
+   the best choice of constants (-3, -1, 1, -1) leaves 848 monomials wrong.  FAILED AS EXPECTED: no linear region.
+B. lambda_N + Q^(-N-7/2) lambda_{N+5} = s tau(N+1) + 2 sum_{n>=2} s^n tau(n+N), |N| <= 12, below s^340: ok
+time 7.1 s

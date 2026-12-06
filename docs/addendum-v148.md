@@ -28,6 +28,8 @@ Notation of `docs/blr-components-theorems-v1.md` §0.2 and of v103, v147: u_j th
 4. **Lemma P125 (proved; §3).** Observation M34 is equivalent to three statements: the two formulas for P₁ and Q·P₃, and CT[Θ·E·L(sz)·((z + z⁻¹ − s)H_{κ+1} − H_κ)] = 2Q·s^κ for κ ≥ 0. By Lemma P123 each is an identity between explicit double sums.
 5. **Observation M35 (verified; §4).** The polynomials π_κ are −c_κ + π̃_κ with π̃_κ(1) = 2^κ − F_{κ+1} (proved). The dual sequence of π̃ has the shape of Observation M32 with the partial sums Σ_{|n|≤j} (−1)ⁿQ^{n(3n−1)/2} of the pentagonal series in place of (Q)∞. For k = 2 the single sums with c, π or π̃ in place of the lattice values are, times (Q)∞, series with small coefficients that are not sparse: replacing the lattice values by the moments of Θ·E·S gives no shortcut.
 
+What did not work is listed in §6 Remark 1, with the tests.
+
 What this changes: the lattice values of k = 1, which so far were defined by two cone sums and a recurrence, have one formula. The sums over the lattice values in Observation M30 become constant terms of theta series against E(z)L(sz). Nothing is proved about them here.
 
 ---
@@ -155,11 +157,26 @@ With Observation M32 (a): below the turn, the dual sequence of π = π̃ − c i
 | 5 | M35 (a) | 12 ≤ r ≤ 82: 582 cases |
 | 6 | M35 (b) | below Q¹²⁰ |
 
+`psi_star/v148/failed.py` (8 seconds, `run_log_failed.txt`): the region fit of §6 Remark 1 (iii), 12 ≤ r ≤ 30, and the relation of §6 Remark 1 (viii), |N| ≤ 12 below s³⁴⁰.
+
 ---
 
 ## 6. Remarks
 
-1. **What did not work (recorded as failed).** (i) A product for Π(z): expected in v147 from the Mehler formula, which gives only the source. (ii) A particular solution of the recurrence of π̃ made of Rogers–Szegő polynomials: a search over the parameters found none. (iii) An exact description of ĉ_r + π̃̂_r by a region j < |n| ≤ N^±(j) of the pentagonal index with linear bounds N^±(j) = ⌊(r − 5j + const)/3⌋: no choice of the constants fits for 12 ≤ r ≤ 36. (iv) The single sums of k = 2 with π in place of the lattice values (M35 (b)) are no simpler than those with the remainder. (v) A first computation of Π(z) had cut the sum over κ too early and showed large coefficients in (Q)∞Π/E; with the full range they are small, and this led to §1.
+1. **What did not work.** Listed with the test that was made, so that it is not tried again in the same form.
+
+   | # | What was tried | Test and outcome | What it rules out, what stays open |
+   | --- | --- | --- | --- |
+   | (i) | A product for Π(z), expected in v147 from the Mehler formula | Π computed from the π_κ (part 2 of `corr.py`); it equals E·(S + L(sz) + L(s/z)) to the range of M34 (b) and has a double pole at sz = 1 (Remark 3) | The Mehler formula gives a product only for the source of the recurrence (§4); Π itself is not a product. Closed |
+   | (ii) | A closed form for π̃_κ made of Rogers–Szegő polynomials, as a particular solution of its recurrence | A search over small parameters, run inline; the script and its ranges were not kept. Nothing found | Weak evidence only. No longer needed: M34 (b) gives the π_κ as moments |
+   | (iii) | ĉ_r + π̃̂_r exactly, as the sum of Observation M32 with the pentagonal index restricted to j < \|n\| ≤ N(j), N(j) = ⌊(r − 5j + const)/3⌋, four constants in [−6, 6] | `failed.py` part A, 12 ≤ r ≤ 30: the best constants leave 848 of 1215 monomials wrong | With constants in this box the region is not bounded by lines of slope −5/3 in (j, n); other shapes were not tried. For the lattice values Corollary 24 (ii) gives the dual sequence exactly; for the remainder alone the region stays unknown |
+   | (iv) | The single sums of k = 2 with π_κ in place of the lattice values, as a shortcut to (★) of v104 through Observation M33 | Observation M35 (b): times (Q)∞ the coefficients are small, but 81 to 105 of 120 are not zero, the same as for the remainder | Replacing u by the moments of Θ·E·S moves the difficulty into π. No shortcut |
+   | (v) | A numerical test of (★) through the constant terms CT[ϑ(z)Φ_u(z)] | None made: these constant terms are the single sums by construction | Only an evaluation of the constant terms in closed form carries information (§7 item 4) |
+   | (vi) | (γ) of Lemma P125 by the substitution z → Qz, to use L(x) = x²L(Qx) + x(1 + x)/(1 − x) | As functions E(Qz) = −sz·E(z) and Θ(Qz) = Q⁻³z⁻⁴(1 − Q²z²)/(1 − z²)·Θ(z), but z → Qz is not defined on ℚ[z, z⁻¹][[s]] (the coefficient of z⁻ⁿ in E has order n in s), and moving the contour from \|z\| = 1 to \|z\| = Q crosses the pole of E at z = s | A proof on this route needs the residues at the poles of E. Not carried further |
+   | (vii) | (γ) in the generating form of the Remark in §3, through the moments of zⁿ against Θ·K_s·K_t | No closed form for these moments was recalled; no computation was made | Not a tested failure. With t = 0 the moments are the θ_N of Lemma P123; the second parameter is the obstacle |
+   | (viii) | A relation for λ_N = Σ_{n≥1} γ_n sⁿ τ(n + N) from the recurrence of γ_n and τ(M + 3) = −Q^{M+5/2}τ(M) | Derived and checked (`failed.py` part B, \|N\| ≤ 12 below s³⁴⁰): λ_N + Q^{−N−7/2}λ_{N+5} = s·τ(N + 1) + 2Σ_{n≥2} sⁿτ(n + N) | True, but it has step 5 in N, while (γ) mixes N with step 2 through the H_κ. It was not connected with (γ) |
+
+   A trap in the computations: Π(z) below sᴹ needs the π_κ for every κ ≤ M (the term κ has order s^κ), and S(z) as a Laurent series needs the powers z^r up to about |r| = M/2, since 1/((1 − sz)(1 − s/z)) decays only like s^{|r|}. A first run that cut either too early showed large or wrong coefficients.
 2. **For every k (interpretation).** By v147 §3 item 2 every single sum 𝔑_{r,ρ} of the collapse is CT[ϑ_{r,ρ}(z)Φ_u(z)] with a difference ϑ_{r,ρ} of two theta series. With Φ_u = −½E(z)(L(sz) + L(s/z)), and E(z) = (Q)∞⁻²·Σ_j (−1)ʲQ^{j(j+1)/2}/(1 − szQʲ) summed over all integers j (classical, from memory; checked numerically), these are sums over a, b ≥ 0, one theta index and j, divided by (Q)∞². Observation M30 is then an identity between such sums and cone sums. Not worked out, not tested in this form.
 3. **The poles of S (verified numerically).** In x = sz, S has simple poles at x = Q^{−i} (i ≥ 0) and, by symmetry, at x = Q^{i+1}; the coefficient of 1/(1 − xQⁱ) is (−1)ⁱQ^{(i+1)(i+2)/2}/(Q)∞ · Σ_{k≥0} (−1)ᵏQ^{k(k+3)/2+ki}(Q)_{i+k}/((Q)_k(Q)_{2i+k+1}). L(x) has the coefficient Q^{−i(i+1)} there. They do not cancel in S + L(sz) + L(s/z): with the simple pole of E at sz = 1, Π(z) has a double pole there, in agreement with the lowest coefficient of π_κ growing linearly in κ.
 4. **The two-variable form (proved, formal).** For a sequence x_κ put F_x(α, β) = Σ_{i,j} x_{i+j}αⁱβʲ/((Q)_i(Q)_j), so that Φ_x(z) = F_x(z/s, 1/(sz)). With D_α = (1 − T_α)/α (T_α: α → Qα), D_αF_x = D_βF_x, and x_{κ+2} = Q^{κ+2}x_κ + Q·x_{κ+1} + Q^{κ+2}f_κ for every κ is (D_αD_β − Q·D_α − Q²T_αT_β)F_x = Q²T_αT_βF_f. For the remainder f = −1 and the right side is −Q²/((Qα)∞(Qβ)∞); for π̃ it is Q² times the product of §4 at (Qα, Qβ).
@@ -176,4 +193,4 @@ With Observation M32 (a): below the turn, the dual sequence of π = π̃ − c i
 
 ## Scripts
 
-`psi_star/v148/corr.py` (the six parts of §5), `run_log.txt`, `run_log_60.txt`, `README.md`.
+`psi_star/v148/corr.py` (the six parts of §5), `run_log.txt`, `run_log_60.txt`; `failed.py` (what did not work, §6 Remark 1 (iii), (viii)), `run_log_failed.txt`; `README.md`.
