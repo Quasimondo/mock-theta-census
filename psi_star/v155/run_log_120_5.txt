@@ -1,0 +1,30 @@
+1. <L(sz) + L(s/z)>_r = 4 N^-_(2k+3-2r, beta), k <= 3, all l, 1 <= r <= k+1 (20 cases), below Q^120                                ok
+2. k = 1: <F>_r equals the finite sum of Corollary 29 and is a polynomial, r <= 7, below Q^120                                     ok
+   k = 1, r = 1..7, (exponent, coefficient): [[], [(0, 2)], [(0, 6)], [(0, 8), (1, 2)], [(0, 8), (2, 4)], [(0, 8), (1, -4), (2, 2), (3, 4), (4, 2)], [(0, 8), (1, -4), (2, -6), (3, 4), (4, 6), (6, 4)]]
+3. k = 2: <F>_r = 2 s^(1-r) sum_rho C_(l,rho) sum_kappa s^(-kappa) Y_kappa(r,rho) pi_kappa/(Q)_kappa, l = 1, 2, r = 1, 2, 3, below Q^36 ok
+4. Observation M37 (a): <F>_r for k >= 2 (the first coefficients; the number of nonzero coefficients of the products, of 120)
+   k=2 l=1 r=1: [0, -2, 2, 4, 2, 0, 2, 0, 4, 0, 6, 2, ...]  last: 182482;  times (Q)_inf: 102 nonzero, times (Q^2;Q^2)_inf: 100 nonzero
+   k=2 l=1 r=2: [2, -2, 4, 4, 2, 2, 6, 4, 6, 8, 6, 8, ...]  last: 371142;  times (Q)_inf: 98 nonzero, times (Q^2;Q^2)_inf: 106 nonzero
+   k=2 l=1 r=3: [4, 0, 4, 2, 2, 4, 10, 10, 12, 8, 14, 12, ...]  last: 559144;  times (Q)_inf: 111 nonzero, times (Q^2;Q^2)_inf: 100 nonzero
+   k=2 l=2 r=1: [0, 2, 2, -2, 4, 0, 6, 4, 4, 8, 6, 8, ...]  last: 291398;  times (Q)_inf: 102 nonzero, times (Q^2;Q^2)_inf: 103 nonzero
+   k=2 l=2 r=2: [0, 4, 2, 2, 4, 6, 8, 4, 12, 14, 12, 16, ...]  last: 592448;  times (Q)_inf: 107 nonzero, times (Q^2;Q^2)_inf: 97 nonzero
+   k=2 l=2 r=3: [2, 4, 4, 4, 10, 6, 10, 10, 12, 18, 24, 24, ...]  last: 892634;  times (Q)_inf: 107 nonzero, times (Q^2;Q^2)_inf: 100 nonzero
+   k=3 l=1 r=1: [0, -2, 2, 0, 2, 2, 2, 0, 6, 8, 8, 0, ...]  last: 2602192;  times (Q)_inf: 98 nonzero, times (Q^2;Q^2)_inf: 105 nonzero
+   k=4 l=1 r=1: [0, -2, 2, 0, 2, -2, 4, 2, 2, 2, 4, 4, ...]  last: 7586436;  times (Q)_inf: 102 nonzero, times (Q^2;Q^2)_inf: 110 nonzero
+   k=5 l=1 r=1: [0, -2, 2, 0, 2, -2, 4, -2, 4, 4, 4, 0, ...]  last: 12619362;  times (Q)_inf: 109 nonzero, times (Q^2;Q^2)_inf: 112 nonzero
+   <F>_r is not a polynomial, 2 <= k <= 5, all l, 1 <= r <= k+1: nonzero coefficients beyond Q^40                                  ok
+   all coefficients from Q^60 to Q^119 are positive in every case                                                                  ok
+5. k = 1: the weights -2 Q^(-i(i+1)) T_i/Bhat(s) are the weights of S (15 weights below Q^125)                                     ok
+   Observation M37 (b): the partner for k >= 2
+   k=2 l=1 r=1: [0, -2, 0, 4, 2, 0, -4, -2, 2, 0, -2, -6, ...]  max |coefficient| 2738;  times the theta constant: 94 nonzero of 120
+   k=2 l=1 r=2: [2, -2, 2, 2, 0, -2, 0, 0, 0, 2, -4, -4, ...]  max |coefficient| 2906;  times the theta constant: 97 nonzero of 120
+   k=2 l=1 r=3: [4, 0, 2, -2, -4, 0, 4, 4, 0, -4, 0, 4, ...]  max |coefficient| 3082;  times the theta constant: 102 nonzero of 120
+   k=2 l=2 r=1: [0, 2, 0, -4, 2, -4, 2, 2, -2, 6, -4, 4, ...]  max |coefficient| 3226;  times the theta constant: 91 nonzero of 120
+   k=2 l=2 r=2: [0, 2, -2, 0, -2, 2, 0, -4, 6, -2, 0, 2, ...]  max |coefficient| 3254;  times the theta constant: 97 nonzero of 120
+   k=2 l=2 r=3: [2, 0, 0, 0, 2, 0, -2, 0, -4, 0, 4, -2, ...]  max |coefficient| 2784;  times the theta constant: 93 nonzero of 120
+   k=3 l=1 r=1: [0, -2, 0, 0, 0, 4, 0, 0, 0, 2, 0, -2, ...]  max |coefficient| 3296;  times the theta constant: 96 nonzero of 120
+   k=4 l=1 r=1: [0, -2, 0, 0, 0, 0, 0, 4, 0, 0, -4, 0, ...]  max |coefficient| 1232;  times the theta constant: 98 nonzero of 120
+   k=5 l=1 r=1: [0, -2, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, ...]  max |coefficient| 346;  times the theta constant: 93 nonzero of 120
+   the bracket of the partner is not a polynomial, 2 <= k <= 5, all l, 1 <= r <= k+1                                               ok
+
+all checks passed: True   [2 s]

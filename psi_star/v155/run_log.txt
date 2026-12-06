@@ -1,0 +1,28 @@
+1. <L(sz) + L(s/z)>_r = 4 N^-_(2k+3-2r, beta), k <= 3, all l, 1 <= r <= k+1 (20 cases), below Q^60                                 ok
+2. k = 1: <F>_r equals the finite sum of Corollary 29 and is a polynomial, r <= 7, below Q^60                                      ok
+   k = 1, r = 1..7, (exponent, coefficient): [[], [(0, 2)], [(0, 6)], [(0, 8), (1, 2)], [(0, 8), (2, 4)], [(0, 8), (1, -4), (2, 2), (3, 4), (4, 2)], [(0, 8), (1, -4), (2, -6), (3, 4), (4, 6), (6, 4)]]
+3. k = 2: <F>_r = 2 s^(1-r) sum_rho C_(l,rho) sum_kappa s^(-kappa) Y_kappa(r,rho) pi_kappa/(Q)_kappa, l = 1, 2, r = 1, 2, 3, below Q^36 ok
+4. Observation M37 (a): <F>_r for k >= 2 (the first coefficients; the number of nonzero coefficients of the products, of 60)
+   k=2 l=1 r=1: [0, -2, 2, 4, 2, 0, 2, 0, 4, 0, 6, 2, ...]  last: 1640;  times (Q)_inf: 49 nonzero, times (Q^2;Q^2)_inf: 47 nonzero
+   k=2 l=1 r=2: [2, -2, 4, 4, 2, 2, 6, 4, 6, 8, 6, 8, ...]  last: 3386;  times (Q)_inf: 48 nonzero, times (Q^2;Q^2)_inf: 52 nonzero
+   k=2 l=1 r=3: [4, 0, 4, 2, 2, 4, 10, 10, 12, 8, 14, 12, ...]  last: 5094;  times (Q)_inf: 54 nonzero, times (Q^2;Q^2)_inf: 49 nonzero
+   k=2 l=2 r=1: [0, 2, 2, -2, 4, 0, 6, 4, 4, 8, 6, 8, ...]  last: 2622;  times (Q)_inf: 48 nonzero, times (Q^2;Q^2)_inf: 53 nonzero
+   k=2 l=2 r=2: [0, 4, 2, 2, 4, 6, 8, 4, 12, 14, 12, 16, ...]  last: 5376;  times (Q)_inf: 51 nonzero, times (Q^2;Q^2)_inf: 50 nonzero
+   k=2 l=2 r=3: [2, 4, 4, 4, 10, 6, 10, 10, 12, 18, 24, 24, ...]  last: 8112;  times (Q)_inf: 55 nonzero, times (Q^2;Q^2)_inf: 52 nonzero
+   k=3 l=1 r=1: [0, -2, 2, 0, 2, 2, 2, 0, 6, 8, 8, 0, ...]  last: 8444;  times (Q)_inf: 47 nonzero, times (Q^2;Q^2)_inf: 49 nonzero
+   k=4 l=1 r=1: [0, -2, 2, 0, 2, -2, 4, 2, 2, 2, 4, 4, ...]  last: 14852;  times (Q)_inf: 51 nonzero, times (Q^2;Q^2)_inf: 50 nonzero
+   <F>_r is not a polynomial, 2 <= k <= 4, all l, 1 <= r <= k+1: nonzero coefficients beyond Q^20                                  ok
+   all coefficients from Q^30 to Q^59 are positive in every case                                                                   ok
+5. k = 1: the weights -2 Q^(-i(i+1)) T_i/Bhat(s) are the weights of S (10 weights below Q^65)                                      ok
+   Observation M37 (b): the partner for k >= 2
+   k=2 l=1 r=1: [0, -2, 0, 4, 2, 0, -4, -2, 2, 0, -2, -6, ...]  max |coefficient| 130;  times the theta constant: 45 nonzero of 60
+   k=2 l=1 r=2: [2, -2, 2, 2, 0, -2, 0, 0, 0, 2, -4, -4, ...]  max |coefficient| 134;  times the theta constant: 48 nonzero of 60
+   k=2 l=1 r=3: [4, 0, 2, -2, -4, 0, 4, 4, 0, -4, 0, 4, ...]  max |coefficient| 140;  times the theta constant: 51 nonzero of 60
+   k=2 l=2 r=1: [0, 2, 0, -4, 2, -4, 2, 2, -2, 6, -4, 4, ...]  max |coefficient| 160;  times the theta constant: 44 nonzero of 60
+   k=2 l=2 r=2: [0, 2, -2, 0, -2, 2, 0, -4, 6, -2, 0, 2, ...]  max |coefficient| 154;  times the theta constant: 43 nonzero of 60
+   k=2 l=2 r=3: [2, 0, 0, 0, 2, 0, -2, 0, -4, 0, 4, -2, ...]  max |coefficient| 114;  times the theta constant: 45 nonzero of 60
+   k=3 l=1 r=1: [0, -2, 0, 0, 0, 4, 0, 0, 0, 2, 0, -2, ...]  max |coefficient| 124;  times the theta constant: 44 nonzero of 60
+   k=4 l=1 r=1: [0, -2, 0, 0, 0, 0, 0, 4, 0, 0, -4, 0, ...]  max |coefficient| 42;  times the theta constant: 48 nonzero of 60
+   the bracket of the partner is not a polynomial, 2 <= k <= 4, all l, 1 <= r <= k+1                                               ok
+
+all checks passed: True   [1 s]

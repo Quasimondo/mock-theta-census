@@ -199,10 +199,10 @@ Observation M33 had been verified for κ ≤ 12 below Q³⁶ (v147).
 
 ## 7. Open
 
-1. A check of this addendum by the second instance.
+1. A check of this addendum by the second instance: done the same day (note at the top).
 2. A search of the literature. *Partial search, 6 Dec 2026 (two web searches by Claude Fable 5.2; titles, abstracts and excerpts only).* Found: Carlitz's extension of the q-Mehler formula with a shifted index (quoted in arXiv:1805.02132, Theorem 5.1), which with the q-Gauss sum gives Lemma P145 (iii) (Remark 3); so Lemmas P145 and P146 (i) are consequences of classical formulas and are not marked as new. Not found: the series S, or an identity between its moments and a Hecke-type or cone sum; the search terms were those of the partial theta identities of Andrews and Warnaar, where sums with the denominators (a; Q)_{n+1}(Q/a; Q)_{n+1} occur. Status: open.
 3. For κ < 0 (the lattice values at positive indices) the moments are not defined; whether the closed form v_κ, which makes sense for every integer κ, is related to the u_j with j > 0 was not looked at.
-4. The same for k ≥ 2: the row sums 𝔑_{r,ρ} of v143 as moments of one series (v147 §3 Remark 2). Not looked at.
+4. The same for k ≥ 2: the row sums 𝔑_{r,ρ} of v143 as moments of one series (v147 §3 Remark 2). Looked at in v155, with a negative result: the row sums with the moments of S differ from the negative cone sums by a series that is not a polynomial for 2 ≤ k ≤ 5 (Observation M37).
 
 ## Scripts
 
