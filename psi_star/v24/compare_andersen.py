@@ -15,7 +15,8 @@ So the S-law of K, read on the components h = 2 and h = 14, is a law that sends 
   and for H^(5,2) half of all of these. Found by fitting one factor per class of h (1/120, 1/120, -1/120, -1/120 for H^(5,1),
   half for H^(5,2), residual 1e-29), then imposed. So, against the printed Lemma 2.4 (page 10, rendered and read): the sign of
   the completion of F0, F1, and a factor 1/2 in the completions of psi0, psi1, phi0, phi1 (equivalently a factor 2 in their
-  holomorphic replacements). The holomorphic parts, a_h, b_h, the roots of unity and the Weil representation are as printed. (A first version of this script had (-q;q)_n
+  holomorphic replacements). Both are slips in the restatement: Andersen 2016 (arXiv:1604.05294, read) prints exactly the
+  completions found here (`check_andersen2016.py`). The holomorphic parts, a_h, b_h, the roots of unity and the Weil representation are as printed. (A first version of this script had (-q;q)_n
   computed as prod(1 - (-q)^k), which is wrong for even k; fixed. With it the fit had a residual of 1e-13.)
   1. Lemma 2.4 itself: K(-1/tau) = sqrt(tau) rho(S) K(tau) for all 120 components, numerically (all functions from their own
      q-series f0, f1, F0, F1, psi0, psi1, phi0, phi1; completions V_{60,h} in closed form with erfc), two points, 25 digits.

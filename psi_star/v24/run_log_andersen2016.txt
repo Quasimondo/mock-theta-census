@@ -1,0 +1,5 @@
+tau=(0.21 + 0.47j) j=0  (compare_andersen f-completion)/(Andersen 2016 nh f~_0) = (1.0 + 1.38397734097201e-31j)   (F-completion)/(nh F~_0) = (1.0 + 1.05816610364402e-31j)
+tau=(0.21 + 0.47j) j=1  (compare_andersen f-completion)/(Andersen 2016 nh f~_1) = (1.0 - 2.7429558955355e-31j)   (F-completion)/(nh F~_1) = (1.0 + 4.85022247104034e-32j)
+tau=(-0.33 + 0.8j) j=0  (compare_andersen f-completion)/(Andersen 2016 nh f~_0) = (1.0 + 4.13354165743167e-32j)   (F-completion)/(nh F~_0) = (1.0 + 8.49141746325222e-32j)
+tau=(-0.33 + 0.8j) j=1  (compare_andersen f-completion)/(Andersen 2016 nh f~_1) = (1.0 - 4.67529889502528e-34j)   (F-completion)/(nh F~_1) = (1.0 + 2.60436645929799e-32j)
+ALL OK: the completions that make Lemma 2.4 hold are exactly those of Andersen 2016
