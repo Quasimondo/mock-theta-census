@@ -98,7 +98,7 @@ By class of the census:
 
 1. A check of this addendum by the second instance.
 2. That the bound is attained in the classes of the table is proved in v174: at q = 1 for all 228 functions (Theorem 169 there, with Theorem 168), at even order with explicit constants (Theorems 170, 171 there), which are not 0 at q = −1 for 93 of the 96 functions. Open there: the zeros of the constants and their non-vanishing at the higher even orders.
-3. The functions that grow below the bound. At q = 1 this is done in v176: for the 194 functions with two factors (−q) and a sign (among them the 166 of the class "neither") the exponent is the maximum of the termwise exponent on the boundary, where the variable with the sign is absent (Theorem 176 there). Open: the functions of R type below the bound at the roots of even order.
+3. The functions that grow below the bound. At q = 1 this is done in v176: for the 194 functions with two factors (−q) and a sign (among them the 166 of the class "neither") the exponent is the maximum of the termwise exponent on the boundary, where the variable with the sign is absent (Theorem 176 there). The functions of R type below the bound at the roots of even order (144, with the exponent 1/60) are done in v178.
 4. The same survey for the functions with a factor 1/(q)_n or the coupling factor 1/(q)_{m+n} (the other 3,927 functions of the census), where the terms have poles at every root.
 
 ## Scripts

@@ -34,7 +34,7 @@ For N = 2 these are h, u*, x* of v167, E is the sum of the even terms, Λ₀ = 1
    Where the limit is not 0, t·log|𝔉| → π²/(15N²), which is the exponent 1/60 in the normalisation of the census. Also Λ_e + Λ_{e+2} = ζ^{1+e/2}Λ_{e+4} for e ≥ 0.
 5. **Observation M45 (verified here; proved in part: (a) is Theorem 162 of v169 with Theorem 164 of v170; (b) and (c) are numerical; §5).** (a) For the 63 primitive roots of even order N ≤ 24: Λ₀Λ₂ = 0 exactly when 5 | N, and then exactly one of the two is 0; otherwise |Λ₂/Λ₀| is φ or 1/φ. Λ₂/Λ₀ = −φ at ζ = −1 and i/φ at ζ = i. (b) The twelve constants of Corollary 35 for the census functions are not 0 at any primitive root of even order N ≤ 20. (c) Numerically Φ(e)/E agrees with Λ_e at ζ = i, e(1/6), e(3/8), e(1/10), e(3/10), and the twelve functions agree with their constants at ζ = i, e(1/6), e(3/8) to between 7·10⁻⁵ and 6·10⁻⁴ (relative, extrapolated from t down to 0.00025).
 
-So Observation M44 (b) of v166 is proved, for every root of even order. The census probed these twelve functions at one root of even order only, q = −1 (exponent 1/60 in all twelve cells); the statement at the other even orders is new information about them.
+So Observation M44 (b) of v166 is proved, for every root of even order. The census probed these twelve functions at one root of even order only, q = −1 (exponent 1/60 in all twelve cells); the statement at the other even orders is new information about them. Theorems 181, 182 of v178 give the expansion and the limits of Corollary 35 again, by a contour integral in the block index, together with those of 13 further classes of the census.
 
 ---
 

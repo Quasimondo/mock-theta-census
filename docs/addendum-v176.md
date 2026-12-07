@@ -182,7 +182,7 @@ d900 is the function for which v159 computed the regularised value at the roots 
 
 1. A check of this addendum by the second instance.
 2. The roots of odd order N > 1 for a factor (−q)_m with a sign (Remark 3): done in v177 (Theorems 178 to 180): the radial limit f°(ζ), which is Observation M39 of v159 for these classes, and the growth for two factors (−q).
-3. The functions of R type that stay below the termwise bound at the roots of even order (the classes with two factors 1/(−q) and the measured exponent 1/60, apart from the classes (1, ±1, 2) of v166 to v168): there a factor 1/(−q)_n has small denominators, and the method of v166 would have to be repeated class by class.
+3. The functions of R type that stay below the termwise bound at the roots of even order (the classes with two factors 1/(−q) and the measured exponent 1/60): done in v178 for all 15 classes at once (Theorems 181, 182 there), by the contour of Theorem 175 in the block index of the variable with an odd coefficient.
 4. The expansion of f(e^{−t}) in powers of t in Theorem 177 (the numbers of M52 (c) fit a power series with a first coefficient between −4.5 and 0.8), and the constant in f ~ ψ^{(c,e)}/(1 + 2y_c^b) to the next order.
 5. The functions with a factor 1/(q)_n or the coupling factor (open item 4 of v173).
 
