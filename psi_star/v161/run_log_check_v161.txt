@@ -1,0 +1,11 @@
+ok   1. Lemma P156: (R1), (R2) at 49 points of four classes (one with saddle volume), and the relation for Phi, below q^160
+ok   2. the six ids of the class of d1151 are F(d, e) at the listed (d, e)
+ok      Corollary 32: all 8 lines, below q^160 (failing: [])
+ok   3. Lemma P157: x^2/y = 1 + x, y^2/x = 1 + y with xy != 0 has exactly x = (-1 +- i)/2, y = conj(x); x^2 = 1 + x has real roots
+ok   4. D, X, f0, f1, 1 with polynomial multipliers of degree <= 6: rank 35 of 35 on 151 coefficients (no relation)
+ok   5. Phi_{1,+}(1) = 1 + q - q^2 + 2q^3 - 2q^4 + q^5 + q^7 - 2q^8 + ...; Phi_{1,-}(1) has coefficients +-1 exactly at pentagonal numbers below q^180
+ALL OK
+
+real	0m12.528s
+user	0m8.864s
+sys	0m0.064s

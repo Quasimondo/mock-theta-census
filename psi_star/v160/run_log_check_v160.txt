@@ -1,0 +1,24 @@
+   ('R type', '(-q)', '(-q)') 34
+   ('R type', '(-q)', '1/(-q)') 80
+   ('R type', '1/(-q)', '(-q)') 28
+   ('R type', '1/(-q)', '1/(-q)') 158
+   ('mock', '1/(-q)', '1/(-q)') 1
+   ('neither', '(-q)', '(-q)') 166
+   ('neither', '(-q)', '1/(-q)') 14
+   ('neither', '1/(-q)', '(-q)') 166
+   ('neither', '1/(-q)', '1/(-q)') 15
+   ('quantum type', '(-q)', '1/(-q)') 128
+   ('quantum type', '1/(-q)', '1/(-q)') 126
+ok   1. 916 functions with factors 1/(-q), (-q), no coupling: {'R type': 300, 'neither': 361, 'quantum type': 254, 'mock': 1}
+   volumes of 93 classes [16 s]
+ok   2. 24 functions without a saddle of non-zero volume: the four classes of v160 §2 with exactly the listed members
+ok      their census classes (d1151 mock, 23 R type), cells and exponents 1/24, 1/60, 1/240 as in the table of v160 §2
+ok      the linear terms (d, e) listed for the class of d1151 and for d101
+ok   3. the 24 without saddle volume: |2 pi c| <= 1.8e-02 at N = 201, 401, 801 (v160: |c| < 3e-3) [50 s]
+ok      60 random functions of R type and "neither" with a saddle volume: 2 pi c within 0.03 of the largest volume for all but [] [121 s]
+ok      d459: Vol 1.393402, three-point fit 1.3625, beta 3.8; log|f°| - Vol N/2pi - log N for N = 301..361 between -2.72 and -1.19 (v160: 1.393402, 1.3625, 3.8, -2.72 to -1.19)
+ALL OK
+
+real	3m10.764s
+user	2m59.273s
+sys	0m0.123s

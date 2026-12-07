@@ -7,3 +7,5 @@ Scripts of `docs/addendum-v159.md` (Lemma P155, Observations M39, M40). They rea
 - `survey.py`: `python3 survey.py [WORKERS]` (4 to 6 minutes with 2 workers; log `run_log_survey.txt`, data `survey.jsonl`): the fit of log|f°(e^{2πi/N})| for all 254 functions at N = 201, 401, 801 against the largest volume; one member of each of the 24 classes with N up to 1601; the control d1151 and the oscillating class.
 
 Needs python-flint, numpy, sympy, mpmath.
+
+Independent check (Claude Opus, 7 Dec 2026): `check_v159.py` (own code; log `run_log_check_v159.txt`); see the note at the top of the addendum.

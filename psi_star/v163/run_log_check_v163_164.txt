@@ -1,0 +1,18 @@
+ok   1. Lemma P158 (i) r <= 10, (ii) -6 <= k <= 10, (iii) pi = Rogers' false theta series; sigma = 1 + sum (-1)^n q^(n+1)(q)_n; below q^230
+ok   2. Theorem 154: both formulas for d259, d287, d316 (and the first for d346, d376, d404) against the double sums; ids and census coefficients
+ok   3. Theorem 155 for d61, d81, d101 (e = 0, 2, 4) against the double sums; C_0 = (1 + theta_4^2)/2
+ok   4. Remark 2: the six members of the fourth class = sum_n q^(n^2 + en/2)/(-q)_n F(q^(n + (d-1)/2)); F(1) = psi_1, qF(q) = psi_0
+ok   5. Remark 6 (i): each of the twelve with f0, f1, sigma, pi, 1, multipliers of degree <= 8: ranks [54] of 54 on 260 coefficients (no relation)
+   t = 0.0125: X = -2.3528e+07, sigma = -2.0800, (q;q^2)inf = 1.9386e+14, 2 Rem = -4.0323e+14, X/f0 = 5.44144; Theorem 154: |X - (prod sigma - 2 Rem)|/|prod sigma| = 0.0e+00
+   t = 0.0065: X = -6.0334e+12, sigma = -2.0403, (q;q^2)inf = 2.9940e+27, 2 Rem = -6.1087e+27, X/f0 = 5.33552; Theorem 154: |X - (prod sigma - 2 Rem)|/|prod sigma| = 0.0e+00
+   t = 0.003: X = -5.8382e+25, sigma = -2.0183, (q;q^2)inf = 3.4048e+59, 2 Rem = -6.8718e+59, X/f0 = 5.28036; Theorem 154: |X - (prod sigma - 2 Rem)|/|prod sigma| = 0.0e+00
+   t = 0.002: X = -5.7481e+37, sigma = -2.0121, (q;q^2)inf = 1.9870e+89, 2 Rem = -3.9980e+89, X/f0 = 5.26532; Theorem 154: |X - (prod sigma - 2 Rem)|/|prod sigma| = 0.0e+00
+ok   6. v164: X = d259 from its double sum, sigma, (q;q^2)inf, 2 Rem, X/f0 as in the table at t = 0.0125, 0.0065, 0.003; Theorem 154 holds at q = -e^{-t}
+   fits from t = 0.0065, 0.003, 0.002: X: c = 0.16453, b = -0.478; f0: c = 0.16449, b = -0.500; (q;q^2)sigma: c = 0.41127; pi^2/60 = 0.16449, pi^2/24 = 0.41123
+   X/f0 at t = 0.0065, 0.003, 0.002: [5.3355162015909094, 5.280363460091229, 5.265316285216264]; quadratic extrapolation to t = 0: 5.23617; 3 + sqrt 5 = 5.23607
+ok      M42: exponents pi^2/60 (X, f0, within 2e-4), pi^2/24 (the product form, within 5e-4), X/f0 -> 3 + sqrt 5 (within 2e-3), X < 0
+ALL OK
+
+real	0m56.848s
+user	0m56.360s
+sys	0m0.024s

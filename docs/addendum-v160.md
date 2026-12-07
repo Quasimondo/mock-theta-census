@@ -2,7 +2,7 @@
 
 Session of 7 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v159.md`. Task: open item 5 of v159: the same test on the functions of the other census classes with factors 1/(−q), (−q); is "no saddle of non-zero volume" a mark of the mock and modular ones?
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 7 Dec 2026, `psi_star/v160/check_v160.py`, with the functions of my check of v159; nothing from `classes.py`, `zero.py`; 3 minutes). The 916 functions and their split by census class and factor pair (the table of §1: 158 = 141 + 17, 80 = 74 + 6, 28, 34, 15, 14, 166, 166, 126, 128, 1; none modular). The volumes of all 93 classes: exactly 24 functions without a saddle of non-zero volume, the four classes of §2 with exactly the listed members, linear terms, census classes, cells and exponents. f°(e^{2πi/N}) at N = 201, 401, 801: |2πc| ≤ 0.018 for all 24 (the largest is d376, 2π·2.9·10⁻³, as stated); 60 functions of R type and "neither" with a saddle volume, chosen at random: all within 0.03 of the largest volume; d459: 1.393402, fit 1.3625, β 3.8, and log|f°| − Vol·N/2π − log N between −2.72 and −1.19 for N = 301, …, 361, as stated. The search in 30 coefficients against the fifth-order functions (§2, "Not found") was not repeated.
 
 Labels: **verified** (numerically, no proof), **interpretation**.
 

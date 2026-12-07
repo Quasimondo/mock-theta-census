@@ -2,7 +2,7 @@
 
 Session of 7 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v163.md`. Task: open item 5 of v163, in the form proposed by ChatGPT's note (v163, Remark 5 (c)): how do the two terms of Theorem 154 behave near q = −1, and why does the census find the exponent 1/60 there?
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 7 Dec 2026, `psi_star/v163/check_v163_164.py`, own code; nothing from `minus1.py`; ball arithmetic; one minute). d259 at q = −e^{−t} from its double sum, not from Theorem 154; σ from its definition; (q; q²)∞ through Euler's pentagonal series (as a product it converges only like e^{−tj}, which my first version did not allow for). The table of §1 at t = 0.0125, 0.0065, 0.003 to the printed digits, and Theorem 154 at q = −e^{−t} to below 10⁻⁶⁰ relative. **Observation M42** from t = 0.0065, 0.003 and 0.002 (smaller than in the addendum): exponents 0.16453 (X), 0.16449 (f₀) against π²/60 = 0.16449, and 0.41127 for the product form against π²/24; X < 0; X/f₀ = 5.3355, 5.2804, 5.2653, extrapolated quadratically to 5.23617 against 3 + √5 = 5.23607.
 
 Labels: **verified** (numerically, no proof), **interpretation**, **from memory**.
 

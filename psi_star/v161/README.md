@@ -6,3 +6,5 @@ Scripts of `docs/addendum-v161.md` (Lemma P156, Corollary 32).
 - `family.py [M]` (default 160; 3 seconds; log `run_log_family.txt`): exact integer series. The q-difference relations (R1), (R2) of Lemma P156 for members of three classes; the identities of Corollary 32 for the class of d1151; a rank test for the two generators; the first coefficients of two single sums.
 
 Needs python-flint, numpy (for the self-check of `reduce24.py` against `census2/series2.py`).
+
+Independent check (Claude Opus, 7 Dec 2026): `check_v161.py` (own code; log `run_log_check_v161.txt`); see the note at the top of the addendum.

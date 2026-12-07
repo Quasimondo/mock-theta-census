@@ -1,0 +1,47 @@
+ok   1. 254 functions selected (quantum type, factors 1/(-q), (-q), no coupling); the census stores b with 2b mn in E (label)
+ok      24 classes, sizes 6 to 16 (v159: 24 classes of 6 to 16)
+ok   2. largest volumes of the 24 classes: 17 distinct, from 0.791583 to 1.962738 (v159: 17, 0.791583 to 1.962738)
+ok      the table of v159 §4: the largest volume of each class as listed, the 24 examples one per class
+ok      the six classes whose largest volume is a saddle in one variable (m or n), as listed
+ok      d1151 (2, -1, 2, 1, 1, '1/(-q)', '1/(-q)'): no solution with non-zero volume (max 0.0e+00)
+ok      2G (d2835), 3/2 and 2 times 0.942707 (d3711, d694), d900 in two variables 0.471354
+ok   3. Lemma P155: f°(zeta) = the double series at q = zeta (12 periods each way; error 2^-12 relative), d429, d2613, d3711, N = 3, 5, 7
+   d2829: Vol 0.791583, 2 pi c 0.791597, beta 0.496
+   d900: Vol 0.791583, 2 pi c 0.791596, beta 0.497
+   d2619: Vol 0.846406, 2 pi c 0.846394, beta 0.503
+   d681: Vol 0.942707, 2 pi c 0.942705, beta 0.501
+   d4526: Vol 0.942707, 2 pi c 0.942699, beta 0.502
+   d437: Vol 0.942707, 2 pi c 0.942726, beta 0.495
+   d3768: Vol 1.328182, 2 pi c 1.328049, beta 1.025
+   d2075: Vol 1.328182, 2 pi c 1.328224, beta 0.992
+   d1666: Vol 1.362985, 2 pi c 1.362966, beta 1.005
+   d4211: Vol 1.362985, 2 pi c 1.362978, beta 1.002
+   d3711: Vol 1.414061, 2 pi c 1.414055, beta 1.002
+   d443: Vol 1.459020, 2 pi c 1.459022, beta 1.000
+   d4217: Vol 1.481811, 2 pi c 1.481807, beta 1.001
+   d700: Vol 1.533904, 2 pi c 1.533896, beta 1.002
+   d2613: Vol 1.588647, 2 pi c 1.588646, beta 1.000
+   d429: Vol 1.588647, 2 pi c 1.588646, beta 1.000
+   d1060: Vol 1.588647, 2 pi c 1.588639, beta 1.002
+   d4516: Vol 1.700343, 2 pi c 1.700344, beta 1.000
+   d2329: Vol 1.738087, 2 pi c 1.738071, beta 1.004
+   d4532: Vol 1.828721, 2 pi c 1.828714, beta 1.002
+   d2835: Vol 1.831931, 2 pi c 1.831922, beta 1.003
+   d694: Vol 1.885415, 2 pi c 1.885397, beta 1.005
+   d3728: Vol 1.948712, 2 pi c 1.948691, beta 1.006
+   d4201: Vol 1.962738, 2 pi c 1.962728, beta 1.003
+ok   4. M40, one member per class, N = 401, 801, 1601: 2 pi c within 1e-4 of the largest volume (3e-3 for the class 1.328182) [419 s]
+ok      beta = 1 (saddle in two variables) or 1/2 (one variable) within 0.05, except the oscillating class
+ok      control d1151: 2 pi c = -6.4e-05, beta = 1.004 (growth like N)
+   40 random members, N = 201, 401, 801: 2 outside 3e-3 of the largest volume of their class: [(3809, 1.3281821968112981, np.float64(1.3190960513745722)), (3832, 1.3281821968112981, np.float64(1.3319690659836205))] [68 s]
+ok      ... all of them in the class of volume 1.328182 (the oscillating one), none at a smaller volume of the list
+   d2613, e(1/3): relative difference 4.3e-09 (unextrapolated 2.2e-03)
+   d2613, e(1/5): relative difference 8.8e-08 (unextrapolated 2.6e-03)
+   d429, e(1/3): relative difference 1.0e-06 (unextrapolated 3.0e-03)
+   d429, e(1/5): relative difference 3.6e-05 (unextrapolated 1.0e-02)
+ok   5. M39: the radial limit (three Richardson steps) equals f°(zeta), d2613, d429 at e(1/3), e(1/5)
+ALL OK
+
+real	8m31.178s
+user	8m15.605s
+sys	0m0.183s

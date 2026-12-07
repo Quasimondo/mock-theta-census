@@ -6,3 +6,5 @@ Scripts of `docs/addendum-v160.md` (Observation M41). They use `../v159/rootval.
 - `zero.py` (1 minute; log `run_log_zero.txt`): the four classes without a saddle of non-zero volume; the scan for d459; the comparison of the 24 series with single fifth-order mock theta functions.
 
 Needs python-flint, numpy, sympy, mpmath.
+
+Independent check (Claude Opus, 7 Dec 2026): `check_v160.py` (own code; log `run_log_check_v160.txt`); see the note at the top of the addendum.

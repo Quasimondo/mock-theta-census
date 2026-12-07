@@ -1,0 +1,10 @@
+ok   0. d1243 = sum q^(m^2 - mn + n^2 + m + n)/((-q)_m (-q)_n) (census entry)
+ok   1. (A), (B) for d <= 5, 6, j <= 3; (U); S_d = (-1)^d (f - 2 P_d) for d <= 10; below q^220
+ok   2. Theorem 153: (a) True, (b) for d <= 6 and the formula for g True, (c) True, (d) True; each against the double sum, below q^220
+ok   3. Theta = 1 - 2q - 2q^2 + 4q^3 + 2q^4 - 2q^6 - 4q^7 ...; max |coefficient| below q^200: 8 (v162: 8); Theta - 4 psi theta_p: 12 (v162: 12)
+ok   4. Remark 5: ChatGPT (7) holds for r <= 4, s <= 3: True; (8) corrected holds for r <= 4, 2 <= s <= 4: True; (8) as printed holds nowhere: True
+ALL OK
+
+real	0m1.921s
+user	0m1.134s
+sys	0m0.024s
