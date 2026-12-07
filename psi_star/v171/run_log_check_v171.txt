@@ -1,0 +1,16 @@
+ok   0. the six ids are (2, -1, 2; +, +; 1/(-q), 1/(-q)) with the listed (d, e)
+ok   1. Lemma P165 (b): max H_N = pi^2/(6N^2) at u = v = log 2/N (N = 2, 4, 6); Li2(1/2); (a) at t = 0.01: |log|tau| - H/t| <= 0.74 log(1/t) (v171: between -0.43 and 0.78)
+ok   2. Corollary 38 (ii): Xi_(d,e)(-1) = 1 - (eps_d + eps_e) r - eps_d eps_e r^2; ratios to d1151: [-0.5, 0.5, 0.0, -0.25, 0.25]
+    table: True, control fails: True
+ok   3. Theorem 165 at q = -e^(-t): the table of §3 to the printed digits; extrapolated to 2^(-(d+e)/4) Xi(-1) within 5.8e-07; control (a wrong power of 2) fails
+ok      Observation M47 (a): d1243/(t d1151) = [0.2525, 0.2513, 0.2506] (v171: 0.2525, 0.2513, 0.2506)
+    d1151 at i: extrapolated -6.2838-19.8568j, constant -6.2838-19.8568j
+    d1243 at i: extrapolated 6.7865-13.0703j, constant 6.7865-13.0703j
+    the six constants at i: [(-6.284-19.857j), (6.284+19.857j), (6.786-13.07j), (6.786-13.07j), (-9.928+3.142j), (9.928-3.142j)]
+ok   4. Theorem 165 at zeta = i for d1151, d1243 (t = 0.004, 0.002, 0.001, two Richardson steps); Remark 1: the four relations at q = i hold to 6e-15
+ok   5. M47 (b): smallest moduli for N = 2..10 as in the table of §4; zeros for N <= 20: [(1243, 2)]
+ALL OK
+
+real	0m58.946s
+user	0m58.412s
+sys	0m0.020s

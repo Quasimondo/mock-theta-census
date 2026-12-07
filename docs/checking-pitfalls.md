@@ -13,7 +13,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 5. **Exponents of q at a root of unity.** Write q^E = ζ^{E mod N}·e^{−tE}, and compute e^{−tE} as `(arb(-t)*E).exp()`, not from the float product t·E.
 6. **Embeddings.** In ℚ(ζ_N) with ζ = x^h, evaluate x at e(1/N), not at ζ.
 7. **Conventions of the data.** Read how a stored object is normalised before comparing with it (census coefficients are canonical forms; the census stores b with 2b·mn in the exponent; cells are keyed by (h, m) in sorted order).
-8. **Controls.** Every test of an identity gets a control that must fail (a wrong power, a dropped term, a wrong sign).
+8. **Controls.** Every test of an identity gets a control that must fail (a wrong power, a dropped term, a wrong sign). Check that the control is actually wrong in the case where it is applied, and print whether it failed.
 9. **Tolerances.** Derive them from the method (2⁻¹² for a 12-period sum; about 10⁻¹⁶ for roots from double-precision coefficients; 10⁻⁷ for products of 50 float matrices), not from habit.
 
 ## 2. Truncation and order
@@ -54,6 +54,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 | Exact Gaussian binomials for κ up to 288: killed for memory | v155, v156 | truncate below the working order, and bound κ by the order estimate |
 | [N; N] by the product formula at ζ is 0/0 | v170 | treat c = 0 and c = N separately |
 | Float evaluation of a continued fraction over 6000 steps drifts 2·10⁻⁸ | v170 | tolerance from the method, or exact arithmetic |
+| A control with 2^{−1/2} "as a wrong power" was the right factor for (d, e) = (0, 2), N = 2, so the check reported a failure of the control | v171 | §1 item 8: evaluate the control's formula in the case at hand |
 
 ## 5. Conventions and reading
 
