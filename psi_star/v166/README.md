@@ -8,3 +8,5 @@ Script of `docs/addendum-v166.md`.
   - Part 3: Theorem 158 and Corollary 33 at q = −e^{−t}, t = 0.02 to 0.0025, for d259, d287, d346, d61: the difference to the first J ≤ 8 terms.
   - Part 4: the bounds of Lemma P160.
   - Part 5: Observation M44: σ_r on six radii against the terminating sums; d259 near q = i.
+
+Independent check (Claude Opus, 7 Dec 2026): one script for v165 to v168, `../v165/check_v165_168.py` (log `../v165/run_log_check_v165_168.txt`); see the note at the top of the addendum.

@@ -2,7 +2,7 @@
 
 Session of 7 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v164.md`. Task: open item 2 of v159 (a proof of Observation M39), and the constant 3 + √5 of v164.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 7 Dec 2026, `psi_star/v165/check_v165_168.py`, one script for v165 to v168, own code from the texts; nothing from `cells.py`, `ratio.py`, `shifted.py`, `limits.py`, `evenroots.py`; 6 minutes). The proof of **Theorem 156** was read step by step: the product bound and Π_{i=1}^{N}(1 + wζ^i) = 1 + w^N for odd N; |B_b| ≥ 1 + x_b − η; the two cases of step (4) (k − k₁ ≤ k₁ in the first; b₀ = ⌊k/2⌋ ≥ k₁, so x_{b₀} < ½, and m² ≥ k(b₀N + 1)N in the second); the summable bound and dominated convergence. No gap. Remark 1 from `census2/`: 300 functions with two factors 1/(−q) and no coupling factor (126, 158, 15, 1 by class), all positive definite; their 1525 cells at roots of odd order are all Q, and their 252 other cells all lie at roots of even order. **Observation M43**: d259 from its double sum, f₀, f₁ at q = −e^{−t} in ball arithmetic: the table at t = 0.0125 and 0.0025 to the printed digits; (X − 2f₀ + 2f₁)/(t·f₀) = 14.41, 14.05 at t = 0.005, 0.0025, extrapolated 13.68 against 6φ + 4 = 13.71.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **verified** (numerically, no proof).
 

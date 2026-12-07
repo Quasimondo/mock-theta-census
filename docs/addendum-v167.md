@@ -2,7 +2,7 @@
 
 Session of 7 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v166.md`. Task: the hypothesis (H) of Corollary 33 of v166 (open item 2 there).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 7 Dec 2026, `psi_star/v165/check_v165_168.py`, one script for v165 to v168, own code from the texts; nothing from `cells.py`, `ratio.py`, `shifted.py`, `limits.py`, `evenroots.py`; 6 minutes). **Lemma P161** (c) at t = 0.01 for p < 100. **Theorem 159**: f₁/f₀ = −1.62127, −1.61965, −1.61884 at t = 0.01, 0.005, 0.0025, extrapolated −1.61803 = −φ; f₀ < 0; |f₀|·t^{1/2}e^{−π²/(60t)} = 0.932 at all three. **Corollary 34**: the twelve census functions from their double sums (ids checked in `census2/cands2.json`), F/f₀ extrapolated with two Richardson steps, agree with 2(−1)^r λ(e − 2) and 2(−1)^{k₀−1} λ(e + 2) to 2·10⁻⁴. The proofs were read: P161 (b) (∫₀^t f ≤ t·log(2e/t)), (c), (d), (e); Theorem 159 (the window, K bounding −h″ near u*, the limits of the two intervals, and x*(φ − x*) + φ(2 − φ − x*) = 0); Corollary 34 (the recursion for λ, the twelve signs). No gap.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **verified** (numerically, no proof), **classical** (from memory, not looked up).
 

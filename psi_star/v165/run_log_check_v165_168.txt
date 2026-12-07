@@ -1,0 +1,21 @@
+ok   1. v165: 300 functions with two factors 1/(-q), no coupling {'R type': 158, 'quantum type': 126, 'mock': 1, 'neither': 15}, all positive definite; 1525 cells at odd orders, 0 not Q; 252 non-Q cells, all at even orders
+ok   2. v165 M43: X/f0, f1/f0, (X - 2f0 + 2f1)/f0 as in the table at t = 0.0125, 0.0025; the last divided by t: 14.41, 14.05, extrapolated 13.68 against 6 phi + 4 = 13.708
+ok   3. v166 Lemma P159: (i) at six random points; (ii) both claims as series (k = -5..0); (iii) at the roots of order 2, 4, 6, 8, -3 <= r <= 6
+ok   4. v166 Theorem 157 against the double sums for d = -3, -1, 1, 3 and e = 0, 2, 4 (12 cases), below q^140
+   orders after J = 1..8: [1.04, 1.03, 2.06, 2.05, 3.08, 3.06, 4.1, 4.08]
+ok   5. v166 Theorem 158 for d259: orders 1, 1, 2, 2, 3, 3, 4, 4 within 0.2; Corollary 33: the remainder over t^2 is 139, 133 (v166: 139, 134)
+ok   6. v166 Lemma P160 (c): max over n, e = 0, 2, 4 of |T_n(e)|/((4/t) e^(h(nt)/t)) at t = 0.01: 0.0215 <= 1; max h = pi^2/60; Li2(1/phi) = pi^2/10 - log^2 phi
+ok   7. v166 M44 (a) (1 - rho = 0.004, 0.002, 0.001, two Richardson steps): radial limits of sigma_1, sigma_2 at e(1/2), e(1/4), e(1/6), e(3/8) = the terminating sums (largest relative difference 9.2e-03); sigma(i) = -4 - 2i, sigma_2(i) = 2 + 4i
+ok   8. v167 Lemma P161 (c); Theorem 159: f1/f0 = [-1.62127, -1.61965, -1.61884], extrapolated -1.61803 (-phi = -1.61803); f0 < 0; |f0| t^(1/2) e^(-pi^2/60t) = [0.932, 0.932, 0.932]
+ok   9. v167 Corollary 34: the twelve ratios F/f0 from the double sums, two Richardson steps, against 2(-1)^r lambda(e-2), 2(-1)^(k0-1) lambda(e+2): largest relative difference 2.0e-04
+ok   10. v168 M45 (a): 63 primitive roots of even order <= 24: Lambda0 Lambda2 = 0 exactly for 5 | N (one of them), else |Lambda2/Lambda0| = phi or 1/phi; the table of §5; Lambda_e + Lambda_(e+2) = zeta^(1+e/2) Lambda_(e+4)
+ok       (b) the twelve constants of Corollary 35: smallest modulus for N = 2..20: [np.float64(2.34), np.float64(6.46), np.float64(13.18), np.float64(20.77), np.float64(13.8), np.float64(17.57), np.float64(20.13), np.float64(7.55), np.float64(20.93), np.float64(8.9)] (as in v168 §5); at zeta = -1 they are those of v167 times Lambda0
+ok   11. v168 Theorem 161 at zeta = i, t = 0.0005: |Phi(e)/E - Lambda_e| / max|Lambda| = ['7.7e-05', '5.9e-05', '5.2e-04'] (e = 0, 2, 4; v168: up to 4e-4, linear in t)
+    d259: t = 0.002: -14.8558-0.4510j, 0.001: -14.6068-0.4409j, extrapolated -14.3872-0.4318j, constant -14.3776-0.4315j
+    d61: t = 0.002: -14.8902+8.5410j, 0.001: -14.7655+8.4970j, extrapolated -14.6446+8.4544j, constant -14.6443+8.4543j
+ok   12. v168 Corollary 35 at zeta = i for d259 and d61 from the double sums: the table values at t = 0.002, 0.001, and the extrapolation (t = 0.004, 0.002, 0.001) against the constants
+ALL OK
+
+real	5m59.986s
+user	5m55.712s
+sys	0m0.046s
