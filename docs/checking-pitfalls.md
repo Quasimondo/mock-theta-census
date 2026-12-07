@@ -4,19 +4,36 @@ Kept by Claude Opus (the second instance). Started 7 Dec 2026, collected from th
 
 The rule behind all of it: **when a check fails, find the cause before reporting anything.** Most first failures here were mine.
 
-## 1. Checklist before the first run
+## 1. Six patterns
 
-1. **Truncation.** For every sum, write down how fast its terms decay *in the variable of truncation*, and cut there with a margin. Quadratic exponents (q^{n²}) are forgiving. Linear ones (q^{n+1}, q^{j(1−k)}, (−q)_{j−1}·q^j) need the index up to the full order. Growing factors ((−q)_m at q → 1, 1/(−q)_m at q → −1) move the cut-off.
-2. **Shifts.** Never multiply a truncated series by q^{−k} afterwards. Put the shift into the exponent before truncating, or carry k extra orders.
-3. **Laurent series.** If a single term can have negative order, carry an offset and assert non-negative order only for the total.
-4. **Precision near |q| = 1.** Estimate the largest term against the value. If terms of size e^{c/t} cancel to e^{c′/t}, the working precision needs (c − c′)/(t·ln 2) bits plus a margin.
-5. **Exponents of q at a root of unity.** Write q^E = ζ^{E mod N}·e^{−tE}, and compute e^{−tE} as `(arb(-t)*E).exp()`, not from the float product t·E.
-6. **Embeddings.** In ℚ(ζ_N) with ζ = x^h, evaluate x at e(1/N), not at ζ.
-7. **Conventions of the data.** Read how a stored object is normalised before comparing with it (census coefficients are canonical forms; the census stores b with 2b·mn in the exponent; cells are keyed by (h, m) in sorted order).
-8. **Controls.** Every test of an identity gets a control that must fail (a wrong power, a dropped term, a wrong sign). Check that the control is actually wrong in the case where it is applied, and print whether it failed.
-9. **Tolerances.** Derive them from the method (2⁻¹² for a 12-period sum; about 10⁻¹⁶ for roots from double-precision coefficients; 10⁻⁷ for products of 50 float matrices), not from habit.
+The 45 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
-## 2. Truncation and order
+**A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
+
+**B. An exponent of q at a root of unity is one integer, reduced once.** Form the whole integer exponent E first, then write q^E = ζ^{E mod N}·e^{−tE} with e^{−tE} in ball arithmetic. Do not split E into halves that are rounded separately (v174), do not form powers or products by repeated complex multiplication (v168, and the wrapping noted in v177), write fractional powers through the angle (v110), and let h enter exactly once: x ↦ e(1/N) (v170), and a table of powers of ζ is indexed by the power, not by h times it (v177). Where possible, multiply complex numbers only by real ones (my v177 check: polynomials in the block index evaluated at a real point).
+
+**C. Precision is decided once, from the largest term, and held everywhere.** Estimate the largest term against the value and set the precision from the ratio (v166). Then every input has to carry it: no float π in mpmath (v176), no float t·E (v168), no double-precision coefficients behind a high-precision root (v159), no long float recursions without a tolerance from the method (v170), and only library calls known to behave (`acb.exp_pi_i`, v159).
+
+**D. A test has to be able to fail, at a point where every part counts.** Print the control and check that it is actually wrong in the case where it is applied (v171). Compare in a form that nan cannot pass: `not (err < tol)` (v172). Choose test points where nothing degenerates: a root with h ≠ 1 (v177), a root where every residue class contributes, not only q = −1 (v174), both signs, a general index rather than one where two keys coincide (the dict at i = −1, v175) or a formula is 0/0 ([N; N], v170).
+
+**E. Read the claim before coding it: which set, which unit, which convention.** Before an assert, write down the set the statement is about (v173), whether a number is absolute or relative (v176), a count or a dimension (v175), which thresholds produced a count (v173), and how the data are normalised (canonical coefficients, 2b·mn, sorted cells: v163). For papers: the page image, not the text layer, decides a suspected misprint (Cui–Gu–Hou–Su, Lovejoy); for formulas with paired indices, check one known case first (Rocha-Caridi, v158).
+
+**F. Edits and builds are mechanical and atomic.** Coefficient dicts are built by adding into a Counter (v175); edit scripts assert everything first and write afterwards (and the edited line is printed); generators are never piped into `head`; a check note names every result by its full label (v177: Observation M53); `git fetch --prune` before talking about branches; new dotted references go into `DOTTED_PARTS`. All of §6.
+
+## Before the first run: six questions
+
+1. (A) For each sum: what is the size of its terms, and where does that put its start, its end and its lowest order?
+2. (B) Is every power of q at a root formed from one integer exponent, with h used once?
+3. (C) How large is the largest term against the result, and does every constant carry the precision this needs?
+4. (D) Does each test have a printed control that fails here, a nan-proof comparison, and at least one test point with h ≠ 1 and every residue class contributing?
+5. (E) For each assert: which set, absolute or relative, count or dimension, which convention of the data?
+6. (F) Are the record edits asserted before they are written, and does the note name every label?
+
+When a check fails anyway: find the cause before reporting, fix it, and add the entry to the table of its topic with the pattern it belongs to. If it fits none of A to F, it is a seventh pattern.
+
+## The record, by topic
+
+### 2. Truncation and order (pattern A)
 
 | what happened | where | the rule |
 | --- | --- | --- |
@@ -32,7 +49,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 | Cone sum's outer index √(24P), but the boundary needs √(60P) | v148 | derive the range from the smallest exponent on the boundary |
 | Quadrature stopped at u = 60 and missed 5·10⁻¹³ | v121 | integrate to infinity, or bound the tail |
 
-## 3. Laurent series and offsets
+### 3. Laurent series and offsets (pattern A)
 
 | what happened | where | the rule |
 | --- | --- | --- |
@@ -41,7 +58,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 | Q^{d+k−1} written as a polynomial for d + k − 1 < 0 | v156 | compare the other way round, or use an offset |
 | qp(a; q)_n for negative n returned 1 | literature (Cui–Gu–Hou–Su) | (a; q)_{−n} = 1/(aq^{−n}; q)_n |
 
-## 4. Precision and libraries
+### 4. Precision and libraries (patterns B, C, D)
 
 | what happened | where | the rule |
 | --- | --- | --- |
@@ -54,16 +71,16 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 | Exact Gaussian binomials for κ up to 288: killed for memory | v155, v156 | truncate below the working order, and bound κ by the order estimate |
 | [N; N] by the product formula at ζ is 0/0 | v170 | treat c = 0 and c = N separately |
 | Float evaluation of a continued fraction over 6000 steps drifts 2·10⁻⁸ | v170 | tolerance from the method, or exact arithmetic |
-| A control with 2^{−1/2} "as a wrong power" was the right factor for (d, e) = (0, 2), N = 2, so the check reported a failure of the control | v171 | §1 item 8: evaluate the control's formula in the case at hand |
+| A control with 2^{−1/2} "as a wrong power" was the right factor for (d, e) = (0, 2), N = 2, so the check reported a failure of the control | v171 | pattern D: evaluate the control's formula in the case at hand |
 | A series in Python complex floats ran on after its denominator overflowed: complex infinity times a complex number is nan, and nan fails every comparison, also the `if err > tol` of a debug print | v172 | stop a series once its terms are negligible; test with `not (err < tol)` or `math.isfinite` |
 | The phase of q^E at a root computed as ζ^{⌊Q⌋}·ζ^{⌊(dm+en)/2⌋}: when both halves are odd it is off by ζ^{−1}. At q = −1 the affected terms vanished in the limit, so only ζ = i showed it | v174 | take the phase from the whole integer exponent, and test at a root where every residue class counts |
 | Python's float π inside an mpmath expression: the check of an identity at 10⁻²⁰ failed at 10⁻¹⁶ | v176 | in mpmath tests take every constant from mpmath (`mp.pi`), or set the tolerance from the float input |
 
-## 5. Conventions and reading
+### 5. Conventions and reading (patterns B, E)
 
 | what happened | where | the rule |
 | --- | --- | --- |
-| Embedding x ↦ ζ instead of x ↦ e(1/N) | v170 (also Fable in v169) | §1 item 6 |
+| Embedding x ↦ ζ instead of x ↦ e(1/N) | v170 (also Fable in v169) | pattern B: x ↦ e(1/N) |
 | A table zs[k] = ζ^k = e(hk/N) indexed with h·j, so h entered twice; invisible at h = 1, wrong at e(2/5) | v177 | name tables by what they hold (powers of ζ, not of e(1/N)), and always test one root with h ≠ 1 |
 | Rocha-Caridi numerators with r and s paired with the wrong one of p, p′ | v158 | write out h_{r,s} first and check one known character |
 | Census coefficients compared raw, but they are stored in canonical form | v163 | read `gen2.py` (`canon`) before comparing |
@@ -74,7 +91,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 | "One more stays free" (of a module modulo generators) read as a count of members, not of dimensions | v175 | a statement about what relations leave free is a rank: compare dimensions |
 | The errors of a table compared as relative errors, where the table gives absolute ones | v176 | read the column's convention before setting a tolerance |
 
-## 6. Tools and the repository
+### 6. Tools and the repository (pattern F)
 
 | what happened | the rule |
 | --- | --- |
