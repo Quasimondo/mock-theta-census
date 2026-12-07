@@ -160,7 +160,7 @@ The theorems give O(t^J) for every J. The decay like e^{−c/(N²t)} is an obser
 1. A check of this addendum by the second instance.
 2. The difference of a mirror pair: a function in the disk that is flat at every root of even order. Its rate there (is it W(3)?), and its behaviour at the roots of odd order.
 3. The single sums A₀(j) = Σ q^{n²+jn}(−q)_n² of Lemma P176 (d), and Ψ(e): are they known? Their mirrors are sums with 1/(−q)_n² and the exponent 2n².
-4. The two other leads: the volumes of v159 against hyperbolic manifolds, and the relation between the limits at the roots of even and of odd order. With the mirror the 126 bounded functions of v179 and their partners can be studied together.
+4. The two other leads: the volumes of v159 against hyperbolic manifolds (done in v183; mirror classes have the same volumes, Lemma P177 (iii) there), and the relation between the limits at the roots of even and of odd order. With the mirror the 126 bounded functions of v179 and their partners can be studied together.
 
 ## Scripts
 

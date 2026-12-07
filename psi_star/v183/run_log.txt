@@ -1,0 +1,66 @@
+Part 1. The saddles of the 93 classes of sign-twist sums: number fields and volumes
+   999 solutions; every one lies in a field found by exact factorisation; 33 fields, 101 pairs (field, non-zero volume)   [23 s] ok
+   the largest volume of each of the 24 classes of quantum type is that of the table of v159 (within 1e-6); 17 distinct values ok
+Part 2. Observation M61: fields with one complex place: V divided by |d|^{3/2} zeta_F(2)/(4 pi^2)^{n-1}
+      x^2 + 1            degree 2, discriminant    -4, zeta_F(2) = 1.50670300992: V = 1.831931188; quotients 6.0
+      x^2 - x + 1        degree 2, discriminant    -3, zeta_F(2) = 1.28519095548: V = 1.014941606; quotients 6.0
+      x^3 + x - 1        degree 3, discriminant   -31, zeta_F(2) = 1.19130323815: V = 0.7915833303; quotients 6.0
+      x^3 - x^2 + 1      degree 3, discriminant   -23, zeta_F(2) = 1.11000100603: V = 0.4713536814, 0.9427073628, 1.414061044, 1.885414726; quotients 6.0, 12.0, 18.0, 24.0
+      x^3 - x^2 + x + 1  degree 3, discriminant   -44, zeta_F(2) = 1.41389290994: V = 1.588646639; quotients 6.0
+      x^4 - x - 1        degree 4, discriminant  -283, zeta_F(2) = 1.0569405746: V = 0.9813688289, 1.962737658; quotients 12.0, 24.0
+   all 10 volumes in the six fields with one complex place are 6, 12, 18 or 24 times this number, to 25 digits            ok
+Part 3. One variable: the polynomial of s x^c = (1 + x)^e, its real root and its complex roots
+      (-q), no sign, c = 1: y^1 (1 + y) = 1, field of discriminant 5; real root y = 0.6180339887: k_c(v_c) = pi^2/12 + L(-y) = 0.1644934067, exponent 0.0041666667; complex roots: volume none
+      (-q), no sign, c = 2: y^2 (1 + y) = 1, field of discriminant -23; real root y = 0.7548776662: k_c(v_c) = pi^2/12 + L(-y) = 0.09699583968, exponent 0.0024569333; complex roots: volume [0.942707363]
+      (-q), no sign, c = 3: y^3 (1 + y) = 1, field of discriminant -283; real root y = 0.8191725134: k_c(v_c) = pi^2/12 + L(-y) = 0.06896293872, exponent 0.0017468516; complex roots: volume [0.981368829]
+   k_c(v_c) = pi^2/12 + L(-y_c), L the Rogers dilogarithm, to 100 digits; c = 1: pi^2/60; c = 2: the field of discriminant -23; c = 3: discriminant -283 ok
+      1/(-q), +, c = 3:  x^3 - x - 1            discriminant -23, volumes [0.942707]
+      1/(-q), -, c = 2:  x^2 + x + 1            discriminant -3, volumes [1.014942]
+      1/(-q), -, c = 3:  x^3 + x + 1            discriminant -31, volumes [0.791583]
+      (-q), -, c = 1:    x^2 + x + 1            discriminant -3, volumes [1.014942]
+      (-q), -, c = 2:    x^3 + x^2 + 1          discriminant -31, volumes [0.791583]
+      (-q), -, c = 3:    x^4 + x^3 + 1          discriminant 229, volumes [0.594841, 0.846406]
+Part 4. Observation M62: manifolds of the SnapPy census with the volume k V, k = 1, 2, 3, 4, 6, 8, 12   [24 s]
+      closed census: 11031 manifolds, volumes 0.9427 to 6.4535; cusped census: 212641, volumes to 10.1494   [53 s]
+   the three smallest closed manifolds of the census: m003(-3,1) 0.942707 (Weeks), m003(-2,3) 0.981369 (Meyerhoff), m007(3,1) 1.014942 ok
+      17 of the 101 volumes have a multiple that is the volume of a census manifold to 25 digits; 57 coincidences within 3e-6 were rejected at 25 digits   [56 s]
+      V = 1.83193118835 (degree 2, discriminant -4, 1 complex places): 1 V = vol of m009(5,1), m006(1,3), m009(-5,1), m010(-2,3); the field of a shape of m009(5,1): the field of the saddle
+      V = 1.01494160641 (degree 2, discriminant -3, 1 complex places): 1 V = vol of m007(3,1); the field of a shape of m007(3,1): the field of the saddle
+      V = 0.791583330312 (degree 3, discriminant -31, 1 complex places): 2 V = vol of m007(3,2), m007(4,1); the field of a shape of m007(3,2): the field of the saddle
+      V = 0.471353681388 (degree 3, discriminant -23, 1 complex places): 2 V = vol of m003(-3,1); the field of a shape of m003(-3,1): contains the field of the saddle (x^6 + 2*x^4 - x^3 + 2*x^2 + 1)
+      V = 0.942707362777 (degree 3, discriminant -23, 1 complex places): 1 V = vol of m003(-3,1); the field of a shape of m003(-3,1): contains the field of the saddle (x^6 + 2*x^4 - x^3 + 2*x^2 + 1)
+      V = 1.41406104417 (degree 3, discriminant -23, 1 complex places): 1 V = vol of m003(-3,4), m009(4,1); the field of a shape of m003(-3,4): contains the field of the saddle (x^6 - x^5 + 2*x^4 - 2*x^3 + 2*x^2 - 2*x + 1)
+      V = 1.88541472555 (degree 3, discriminant -23, 1 complex places): 1 V = vol of m007(5,1), m006(-1,3), m016(-3,2), m017(-3,2); the field of a shape of m007(5,1): the field of the saddle
+      V = 1.5886466393 (degree 3, discriminant -44, 1 complex places): 1 V = vol of m003(-5,4), m006(3,1); the field of a shape of m003(-5,4): contains the field of the saddle (x^6 - x^5 + 2*x^4 - 3*x^3 + 2*x^2 - x + 1)
+      V = 1.39340227821 (degree 4, discriminant 272, 2 complex places): 2 V = vol of m082(1,3); the field of a shape of m082(1,3): another field (x^4 - x^3 - 2*x^2 - x + 1; x^8 + 3*x^6 - 8*x^5 + 6*x^4 - 12*x^3 + 28*x^2 - 32*x + 16)
+      V = 0.981368828892 (degree 4, discriminant -283, 1 complex places): 1 V = vol of m003(-2,3); the field of a shape of m003(-2,3): contains the field of the saddle (x^8 + 2*x^6 - x^5 + 3*x^4 - x^3 + 2*x^2 + 1)
+      V = 1.96273765778 (degree 4, discriminant -283, 1 complex places): 1 V = vol of m006(2,3), m017(-1,3); the field of a shape of m006(2,3): the field of the saddle
+      V = 1.15631770163 (degree 4, discriminant 117, 2 complex places): 2 V = vol of m022(2,3), m038(-5,1), m023(-5,1); the field of a shape of m022(2,3): contains the field of the saddle (x^8 - x^7 - 2*x^5 + 5*x^4 + x^3 - 3*x^2 - x + 1)
+      V = 1.72974304115 (degree 5, discriminant 2617, 2 complex places): 2 V = vol of m221(3,2), m220(-3,2); the field of a shape of m221(3,2): the field of the saddle
+      V = 1.4590199787 (degree 5, discriminant 4417, 2 complex places): 4 V = vol of v2517, t05443; the field of a shape of v2517: the field of the saddle
+      V = 1.73808699462 (degree 5, discriminant 7684, 2 complex places): 2 V = vol of m085, o9_00000, m084, o9_00001; the field of a shape of m085: the field of the saddle
+      V = 1.69372646301 (degree 5, discriminant 1777, 2 complex places): 2 V = vol of m189(-4,3); the field of a shape of m189(-4,3): the field of the saddle
+      V = 1.41406104417 (degree 6, discriminant -10051, 3 complex places): 1 V = vol of m003(-3,4), m009(4,1); the field of a shape of m003(-3,4): the field of the saddle
+      the largest volume of the 24 classes of quantum type (17 values): volume; saddle; field; degree, complex places, discriminant; census
+        0.791583; one variable; x^3 + x - 1; 3, 1, -31; 2 V = vol m007(3,2), m007(4,1)
+        0.846406; one variable; x^4 - x + 1; 4, 2, 229; no match
+        0.942707; one variable; x^3 - x^2 + 1; 3, 1, -23; 1 V = vol m003(-3,1)
+        1.328182; two variables; x^8 - x^6 - x^5 + 2*x^4 + x^3 + x^2 + 1; 8, 4, 16573601; no match
+        1.362985; two variables; x^8 - x^5 + 2*x^4 + x + 1; 8, 4, 16243264; no match
+        1.414061; two variables; x^6 - x^5 + 2*x^4 - 2*x^3 + 2*x^2 - 2*x + 1; 6, 3, -10051; 1 V = vol m003(-3,4), m009(4,1)
+        1.459020; two variables; x^5 - 2*x^4 + 2*x^3 - x^2 - 1; 5, 2, 4417; 4 V = vol v2517, t05443
+        1.481811; two variables; x^11 - x^6 - 2*x^5 - x^4 + x^3 + 3*x^2 + 3*x + 1; 11, 5, -288477009179; no match
+        1.533904; two variables; x^5 - x^4 + x^3 - x^2 + 2*x - 1; 5, 2, 2665; no match
+        1.588647; two variables; x^3 - x^2 + x + 1; 3, 1, -44; 1 V = vol m003(-5,4), m006(3,1)
+        1.700343; two variables; x^5 - x - 1; 5, 2, 2869; no match
+        1.738087; two variables; x^5 - x^3 - x^2 - 1; 5, 2, 7684; 2 V = vol m085, o9_00000, m084, o9_00001
+        1.828721; two variables; x^8 - 2*x^6 - x^5 + x^4 + x^3 + 1; 8, 4, 10625093; no match
+        1.831931; two variables; x^2 + 1; 2, 1, -4; 1 V = vol m009(5,1), m006(1,3), m009(-5,1), m010(-2,3), m011(1,3)
+        1.885415; two variables; x^3 - x^2 + 1; 3, 1, -23; 1 V = vol m007(5,1), m006(-1,3), m016(-3,2), m017(-3,2)
+        1.948712; two variables; x^11 - x^8 - x^7 + x^3 + 3*x^2 + 3*x + 1; 11, 5, -361954584407; no match
+        1.962738; two variables; x^4 - x - 1; 4, 1, -283; 1 V = vol m006(2,3), m017(-1,3)
+      of the 17 largest volumes of v159, a multiple is a census volume for: [0.791583, 0.942707, 1.414061, 1.45902, 1.588647, 1.738087, 1.831931, 1.885415, 1.962738]; not for: [0.846406, 1.328182, 1.362985, 1.481811, 1.533904, 1.700343, 1.828721, 1.948712]
+   17 volumes matched; in 16 cases the field of a tetrahedron shape of the first manifold is or contains the field of the saddle; 9 of the 17 largest volumes are matched   [57 s] ok
+Part 5. The mirror of v182 keeps the volumes
+   24 pairs of classes (a class and the mirror of one of its variables): the same volumes of the saddles in two variables ok
+all checks passed: True   [57 s]
