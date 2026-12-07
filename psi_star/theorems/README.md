@@ -11,3 +11,10 @@ To change the consolidated document, edit `overview.md` or the addenda and run `
 - `assemble_blr.py`: appends to it the proofs from `docs/addendum-v101.md` (§1), `-v103` (§1) and `-v104` … `-v122`, `-v125`, `-v128` and `-v131` … `-v158`, in logical order, text unchanged, in eight parts.
 
 Edit `overview_blr.md` or the addenda and run `python3 psi_star/theorems/assemble_blr.py`; `--check` tells whether the file in `docs/` is current. A new result on this topic needs a line in §0.2 and §0.8 of the overview as well as a block in the script.
+
+# Source of `docs/census2-classes-theorems-v1.md`
+
+- `overview_classes.md`: the hand-written part (title, status, §0: the results in one notation, the 24 functions at a glance, what is used from outside, where a reader should look first, what is open, concordance).
+- `assemble_classes.py`: appends to it the proofs from `docs/addendum-v159.md` … `-v163` and `-v165` … `-v171`, in logical order, text unchanged, in eight parts.
+
+Edit `overview_classes.md` or the addenda and run `python3 psi_star/theorems/assemble_classes.py`; `--check` tells whether the file in `docs/` is current. A new result on this topic needs a line in §0.2 and §0.6 of the overview as well as a block in the script.

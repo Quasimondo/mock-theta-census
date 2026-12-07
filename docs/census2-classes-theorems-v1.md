@@ -1,0 +1,1081 @@
+# The double sums of the rank-2 census without saddle volume: four classes, reduced to the third- and fifth-order mock theta functions at the roots of unity where they grow (v1)
+
+Consolidated from addenda v159–v163 and v165–v171 of this repository (7 Dec 2026). §0 was written by Claude Fable 5.2 for this document; Parts 1 to 8 are the proofs, taken unchanged from the addenda in logical order. The file is generated: `psi_star/theorems/assemble_classes.py`.
+
+**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked v159 to v171 with its own code and read the proofs; its notes stand at the top of those addenda ("Independent check"), and it found no gap. The census itself (`census2/`) is the work of the second model.
+
+**What this document is.** The rank-2 census of this repository lists 4,843 double sums Σ s₁^m s₂^n q^{E(m,n)} F₁(m)F₂(n) with factors (−q)_m^{±1} and classifies them by their growth at roots of unity. For 916 of them a saddle-point count predicts the growth at the roots of odd order by a hyperbolic volume; 24 functions have no such volume. They form four classes of six. This document says what these 24 functions are near the roots of unity where they grow: sums over the fifth-order mock theta functions f₀, f₁ (two classes), 2φ/√5 times ψ₁ or ψ₀/q at q = 1 (a third class), and functions governed by the third-order function f through d1151 = θ₄·f + 4R (the fourth). The method is elementary: bounds for the single terms, and a count of residue classes around the largest term. No modular transformation is used.
+
+---
+
+## 0. Results and map
+
+### 0.0 In brief
+
+- **Odd order (Lemma P155, Theorem 156; proved).** A double sum with two factors 1/(−q; q) and a positive definite form is bounded on every radius of odd order N, and its radial limit is a finite sum f°(ζ) over the residues mod N.
+- **The census (Observations M40, M41; numerical).** For 892 of the 916 functions of sign-twist type, log|f°(e^{2πi/N})| grows like Vol·N/2π with the largest saddle volume. The other 24 have no saddle volume and no growth: four complete classes.
+- **Two classes are sums over the fifth-order family (Theorems 154, 155, 157; proved).** With Φ(e) = Σ q^{n²+en/2}/(−q)_n (f₀ = Φ(0), f₁ = Φ(2)): the class (1, −1, 2) is 2·Σ_j (−1)^{j−1}(−q)_{j−1}q^{j(1−k₀)}Φ(e + 2j) plus k₀ terms with a false theta function; for the class (1, 1, 2) the corresponding series diverges but is the expansion at every root of even order.
+- **Even order N (Theorems 158, 160, 161; proved).** At q = ζe^{−t} the terms of the fifth-order family are of size e^{π²/(15N²t)} at most, terms in one residue class mod N do not cancel, and Φ(e) divided by the residue class 0 of f₀ tends to a finite sum Λ_e(ζ). The two classes have the expansion in the weights (−q)_{j−1} with a proved error, and each member tends to an explicit constant.
+- **The limit of f₁/f₀ (Theorems 159, 162, 164; proved).** −φ at q = −1; in general −φ·ζ^{(N−2)/10}, −ζ^{−(N+1)/5}/φ, −ζ^{(N−1)/5}/φ, −φ·ζ^{−(N+2)/10} for N ≡ 2, 4, 6, 8 mod 10; for 5 | N one of f₀, f₁ drops to a lower order, f₁ for h ≡ ±1 and f₀ for h ≡ ±2 mod 5 (ζ = e(h/N)). The proof uses Schur's polynomial identities (Lemma P88 of v107); Schur's theorem on the Rogers–Ramanujan continued fraction at these roots is a by-product (Corollary 37).
+- **The class with (−q)_m (Corollary 36, Theorem 163; proved).** It is Σ_m q^{m(m+d)/2}(−q)_m Φ(e + 2m). At q = −1 it tends to f₀ times 1, −φ, 1/φ; at q = 1 it is 2φ/√5 times ψ_d = Σ q^{m(m+d)/2}(−q)_m, with ψ_d of size e^{π²/(60t)}.
+- **The class of d1151 (Lemma P156, Corollary 32, Theorems 153, 165, Corollary 38; proved).** Its six members are combinations of d1151, d1243, f₀, f₁ and 1. At a root of even order the terms peak at q^m = q^n = 2^{−1/N} with the size e^{π²/(6N²t)}, and each member tends to an explicit constant; at q = −1 the proportions are 1, −1/2, 1/2, 0, −1/4, 1/4.
+- **The exponents of the census.** In its normalisation (growth e^{4π²κ/(N²t)} at a root of order N): κ = 1/60 for the classes (1, 1, 2) and (1, −1, 2) at even order, κ = 1/240 for the class with (−q)_m at q = 1, κ = 1/24 for the class of d1151 at even order. These are proved, with the leading constant, for 23 of the 24 functions at q = −1 or q = 1. The exception is d1243 at q = −1, where the leading term cancels; numerically d1243 ≈ (t/4)·d1151 there (Observation M47).
+
+### 0.1 Setting and notation
+
+|q| < 1, (−q)_n = (−q; q)_n. ζ = e(h/N) = e^{2πih/N} is a primitive N-th root of unity; "at ζ" means q = ζe^{−t}, t → 0⁺. φ = (1 + √5)/2.
+
+**The sums.** f(q) = Σ_{m,n≥0} s₁^m s₂^n q^{(am²+2bmn+cn²+dm+en)/2} F₁(m)F₂(n) with s_i = ±1, a positive definite form, and F_i(n) = 1/(−q)_n or (−q)_n. A class is (a, b, c; s₁, s₂; F₁, F₂); its members differ in (d, e).
+
+**The single sums.** Φ(e) = Σ_{n≥0} q^{n²+en/2}/(−q)_n for even e, with terms T_n(e); f₀ = Φ(0), f₁ = Φ(2) are Ramanujan's fifth-order functions, and Φ(e) + Φ(e + 2) = 2 + q^{1+e/2}Φ(e + 4). G(z) = Σ z^m q^{m(m−1)/2}/(−q)_m, σ_r = G(q^r), π_k = G(−q^k); σ = σ₁ is the function of Andrews, Dyson and Hickerson, π = π₁ = Σ q^{k(3k+1)/2}(1 − q^{2k+1}) a false theta function. ψ_d = Σ q^{m(m+d)/2}(−q)_m: ψ₁ = ψ₁(q), ψ₃ = ψ₀(q)/q (fifth order). f = Σ q^{n²}/(−q)_n² (third order).
+
+**The four classes** (ids of `census2/cands2.json`):
+
+| class | functions | members (d, e) |
+| --- | --- | --- |
+| B = (1, 1, 2; +, +; 1/(−q), 1/(−q)) | 𝔉_B(d, e) = Σ_n T_n(e)·σ_{r+n}, d = 2r − 1 | d259, d287, d316 = (1, 0), (1, 2), (1, 4); d346, d376, d404 = (3, 0), (3, 2), (3, 4) |
+| A = (1, −1, 2; −, +; 1/(−q), 1/(−q)) | 𝔉_A(d, e) = Σ_n T_n(e)·π_{k₀−n}, d = 2k₀ − 1 | d61, d81, d101 = (1, 0), (1, 2), (1, 4); d124, d147, d170 = (3, 0), (3, 2), (3, 4) |
+| C = (1, 1, 2; +, +; (−q), 1/(−q)) | 𝔉_C(d, e) = Σ_m q^{m(m+d)/2}(−q)_m·Φ(e + 2m) | d262, d290, d319 = (1, 0), (1, 2), (1, 4); d349, d379, d407 = (3, 0), (3, 2), (3, 4) |
+| (2, −1, 2; +, +; 1/(−q), 1/(−q)) | 𝔉(d, e) = Σ q^{m²−mn+n²+(dm+en)/2}/((−q)_m(−q)_n) | d1151, d1176, d1201 = (0, 0), (0, 2), (0, 4); d1243 = (2, 2); d1268 = (2, 4); d1328 = (4, 4) |
+
+**At a root of even order N = 2M.** ν(J) = the number of i ≤ J with i ≡ M mod N. E = Σ_b T_{Nb}(0), the part of f₀ with n ≡ 0 mod N. Λ_e(ζ) = Σ_{c<N} ζ^{c²+ec/2}x^{2c+e/2}/(−ζx; ζ)_c at x = φ^{−1/N}; λ_e = Λ_e for e ≥ 0, continued downwards by λ_e = ζ^{1+e/2}λ_{e+4} − λ_{e+2}. E₂ = the part of d1151 with m ≡ n ≡ 0 mod N, and Ξ_{d,e}(ζ) the double sum of Part 8 at x = 2^{−1/N}.
+
+### 0.2 The results in logical order
+
+Labels as in the addenda: **proved** means a complete argument is written in the part named; "given" names what it rests on.
+
+**Roots of odd order (Part 1).**
+
+- *Lemma P155 (v159; proved).* For odd N: (−ζ; ζ)_{Nk+r} = 2^k(−ζ; ζ)_r, the series of a sum with two factors 1/(−q) converges absolutely at ζ, to a finite sum f°(ζ) over the residues with the factors 1/(1 − s_i/2).
+- *Theorem 156 (v165; proved, given P155).* For two factors 1/(−q) and a positive definite form, the terms of f(ρζ) are at most C·θ^{⌊m/N⌋+⌊n/N⌋} with θ < 1, uniformly in ρ; so f(ρζ) → f°(ζ). For a factor (−q) the corresponding statement (a regularised value) is numerical (Observation M39).
+
+**The census (Part 2; numerical).** Observation M40 (v159): the volume rule for the quantum-type functions. Observation M41 (v160): of the 916 functions of sign-twist type, 892 grow at the largest saddle volume and 24 have no saddle volume; these are the four classes of §0.1.
+
+**Exact formulas (Parts 3, 4, 7).**
+
+- *Lemma P156 (v161; proved).* The contiguity relations 𝔉(d, e) + 𝔉(d + 2, e) = 2Φ_{c,s₂}(e) + s₁q^{(a+d)/2}𝔉(d + 2a, e + 2b) and its mirror.
+- *Corollary 32 (v161; proved, given P156).* The six members of the class of d1151 in terms of d1151, d1243, f₀, f₁, 1. *Theorem 153 (v162; proved).* (1 − q)·d1243 = Θ·f + 4R with a cone sum Θ of false theta type. (d1151 = θ₄·f + 4R: `docs/d1151-identity.md`.)
+- *Lemma P158, Theorems 154, 155 (v163; proved).* σ_r = (−1)^{r−1}(σ − 2Q_{r−1})/(q)_{r−1}; class B as an eta quotient times σ plus a remainder, class A as a Lambert-type series times π plus a remainder.
+- *Lemma P159, Theorem 157 (v166; proved, given P158).* π_k = 2Σ_j (−1)^{j−1}(−q)_{j−1}q^{j(1−k)} for k ≤ 0, and class A as a convergent sum over Φ(e + 2j).
+- *Corollary 36, first part (v169; proved).* 𝔉_C(d, e) = Σ_m q^{m(m+d)/2}(−q)_m Φ(e + 2m).
+
+**q = −1 (Part 5).**
+
+- *Lemma P160 (v166; proved).* G(z) = 1 + z·Σ(−q)^i(z; q)_i; the remainder of the expansion of G in the weights (−q)_{j−1} is O((−q)_J) on δ ≤ |z| ≤ 1; |T_n(e)| ≤ (4/t)e^{h(nt)/t} with h ≤ π²/60.
+- *Theorem 158 (v166; proved, given P160, Theorem 157).* The expansions of both classes at q = −e^{−t} with the error O(t^{⌈J/2⌉−2}e^{π²/(60t)}), respectively t^{⌈J/2⌉−3}.
+- *Lemma P161, Theorem 159 (v167; proved).* The two-sided bound for the terms of f₀; an odd term is 2.89 times its even neighbour at the maximum; f₁/f₀ → −φ, f₀ < 0, c·t^{1/2}e^{π²/(60t)} ≤ |f₀|.
+- *Corollaries 33, 34 (v166, v167; proved, given these).* d259/f₀ = 2 − 2ρ + (4 − 6ρ)t + O(t²) with ρ = f₁/f₀; the twelve limits 𝔉/f₀ ∈ {±2, ±2φ, ±2φ², ±2/φ}; t·log|𝔉| → π²/60.
+
+**Every root of even order (Part 6).**
+
+- *Lemma P162, Theorems 160, 161, Corollary 35 (v168; proved).* The same at q = ζe^{−t}: the bounds, the expansion with the error O(t^{ν(J)−2}e^{π²/(15N²t)}), Φ(e)/E → λ_e, and the limits of 𝔉_B/E, 𝔉_A/E as sums of M terms.
+- *Lemma P163, Theorem 162 (v169; proved, given Corollary 35).* (Λ₀, Λ₂) is an eigenvector, for 1/φ, of a matrix over ℤ[ζ] with determinant −1; for 5 ∤ N both are non-zero.
+- *Lemma P164, Theorem 164, Corollary 37 (v170; proved, given Lemma P88 of v107).* The closed form of the limit of f₁/f₀, the case 5 | N, and Schur's theorem at the roots of even order.
+
+**The fourth class (Part 7).** *Corollary 36 (v169; proved, given P162, Theorem 161):* the limits of 𝔉_C/E at the roots of even order. *Theorem 163 (v169; proved):* at q = e^{−t}, 𝔉_C(d, e)/ψ_d → 2φ/√5 and c·e^{π²/(60t)} ≤ ψ_d ≤ (C/t)e^{π²/(60t)}.
+
+**The class of d1151 at roots of even order (Part 8).** *Lemma P165, Theorem 165, Corollary 38 (v171; proved, given P162 (d)):* 𝔉(d, e)/E₂ → 2^{−(d+e)/(2N)}Ξ_{d,e}(ζ), |E₂| ≥ c·t²e^{π²/(6N²t)}; at q = −1 the proportions 1, −1/2, 1/2, 0, −1/4, 1/4.
+
+**The 24 functions at a glance.**
+
+| class | root | size | leading behaviour | source |
+| --- | --- | --- | --- | --- |
+| B: d259, d287, d316; d346, d376, d404 | q = −1 | e^{π²/(60t)} (κ = 1/60) | f₀ times 2φ², −2, 2φ; −2φ², 2, −2φ | Corollary 34 |
+| A: d61, d81, d101; d124, d147, d170 | q = −1 | e^{π²/(60t)} | f₀ times −2φ, 2/φ, −2; 2φ, −2/φ, 2 | Corollary 34 |
+| C: d262, d290, d319; d349, d379, d407 | q = −1 | e^{π²/(60t)} | f₀ times 1, −φ, 1/φ (both rows) | Corollary 36 |
+| C | q = 1 | e^{π²/(60t)} (κ = 1/240) | 2φ/√5 times ψ₁ (first row) or ψ₀/q (second row) | Theorem 163 |
+| d1151, d1176, d1201, d1243, d1268, d1328 | q = −1 | e^{π²/(24t)} (κ = 1/24) | d1151 times 1, −1/2, 1/2, 0, −1/4, 1/4 | Corollary 38 |
+| A, B, C, class of d1151 | even order N | e^{π²/(15N²t)}, resp. e^{π²/(6N²t)} | explicit constants times E, resp. E₂ | Corollaries 35, 36, Theorem 165 |
+| A, B, class of d1151 | odd order | bounded | the finite sum f°(ζ) | Theorem 156 |
+
+### 0.3 What is used from outside
+
+- The census data (`census2/`, second model): the list of functions, their coefficients and the measured exponents. Used for the ids and for comparison only; no proof depends on it.
+- Lemma P88 of v107 (Schur's polynomial identities; proved in this repository by Pascal's rule), in Part 6 (v170).
+- Classical facts, from memory and checked numerically where a number is involved: Li₂(1/φ) = π²/10 − log²φ, Li₂(−1/φ) = −π²/15 + ½log²φ, Li₂(½) = π²/12 − ½log²2; √5 is not in ℚ(ζ_N) for 5 ∤ N; a bilateral sum of ₁ψ₁ type (a remark in v166, not used in a proof).
+- Schur's theorem as quoted by Bowman and Mc Laughlin (arXiv:math/0107043; read by the second model) is used for comparison only: Corollary 37 proves it at the roots of even order.
+
+### 0.4 Where a reader should look first
+
+1. Theorem 159 (v167 §2, Part 5): the window argument in its simplest form. Everything at the roots of even order (Theorems 161, 165, the limits) repeats it.
+2. Lemma P160 (b) (v166 §3) and Lemma P162 (c) (v168 §1): the bound for the remainder of the divergent expansion of class B, by iterating a first-order q-difference equation N times.
+3. Lemma P164 (c) and Theorem 164 (ii) (v170): the values of Schur's polynomials at ζ, and the argument that makes the matrix diagonal for 5 | N.
+4. Theorem 156 (v165 §1): the block product bound at roots of odd order.
+
+### 0.5 Open
+
+- d1243 at q = −1: a proof of d1243/d1151 = t/4 + O(t²) (Observation M47).
+- Whether the constants of Corollaries 35, 36 and Theorem 165 are non-zero for every even N (verified for N ≤ 20; for the first two this is a finite question for each N after Theorem 164).
+- The size of f₁ or f₀ at a root of order divisible by 5 where it drops out; a closed form of Λ_e(ζ) and of Ξ_{d,e}(ζ).
+- The fourth class at the roots of odd order N > 1, and the radial limit for a factor (−q) in general (Observation M39).
+- The volume rule (Observation M40) itself is not proved.
+- Literature: whether the series in (−q)_{j−1} for π_k, the expansions, and the limits are known (Lovejoy and Osburn on double sums; the fifth-order functions at roots of unity). Not searched beyond the entries of `docs/library.md`.
+
+### 0.6 Concordance
+
+| result | addendum | part here | checked by the second model |
+| --- | --- | --- | --- |
+| Lemma P155, Observations M39, M40 | v159 | 1, 2 | yes (`psi_star/v159/check_v159.py`) |
+| Observation M41 | v160 | 2 | yes |
+| Lemma P156, Corollary 32, Lemma P157 | v161 | 3 | yes |
+| Theorem 153 | v162 | 3 | yes |
+| Lemma P158, Theorems 154, 155 | v163 | 4 | yes |
+| Theorem 156, Observation M43 | v165 | 1 | yes (`psi_star/v165/check_v165_168.py`) |
+| Lemmas P159, P160, Theorems 157, 158, Corollary 33, Observation M44 | v166 | 4, 5 | yes |
+| Lemma P161, Theorem 159, Corollary 34 | v167 | 5 | yes |
+| Lemma P162, Theorems 160, 161, Corollary 35, Observation M45 | v168 | 6 | yes |
+| Lemma P163, Theorems 162, 163, Corollary 36, Observation M46 | v169 | 6, 7 | yes (`psi_star/v169/check_v169.py`) |
+| Lemma P164, Theorem 164, Corollary 37 | v170 | 6 | yes (`psi_star/v170/check_v170.py`) |
+| Lemma P165, Theorem 165, Corollary 38, Observation M47 | v171 | 8 | yes (`psi_star/v171/check_v171.py`) |
+
+v164 (Observation M42: the first numerics near q = −1) is not reproduced; its statements are contained in Corollaries 33, 34.
+
+---
+
+## Part 1. Roots of odd order: the value and the radial limit (Lemma P155, Theorem 156)
+
+The sums of the census, their value at a root of odd order, and the proof that it is the radial limit for two factors 1/(−q).
+
+*From `docs/addendum-v159.md`, notation; text unchanged.*
+
+Notation of `docs/blr-components-theorems-v1.md` §0.2 is not needed here. The sums of the rank-2 census (`census2/README.md`) are
+
+    f(q) = Σ_{m,n≥0} s₁^m s₂^n q^{E(m,n)} F₁(m) F₂(n),   E(m, n) = (a·m² + 2b·mn + c·n² + d·m + e·n)/2,
+
+with s₁, s₂ = ±1, a ≡ d and c ≡ e mod 2 (so E is an integer), and each factor F one of 1/(−q; q)_k and (−q; q)_k ("sign-twist type"; the census also has 1/(q; q)_k and a coupling factor, not treated here). The ids d429, d900, … are those of `census2/cands2.json`. D is the Bloch–Wigner dilogarithm, D(z) = Im Li₂(z) + arg(1 − z)·log|z|. ε = +1 for a factor 1/(−q), ε = −1 for a factor (−q).
+
+*From `docs/addendum-v159.md`, §1; text unchanged.*
+
+### [v159 §1] The value at a root of odd order
+
+**Lemma P155 (proved).** Let N be odd, ζ a primitive N-th root of unity, and a ≡ d, c ≡ e mod 2.
+
+(i) (−ζ; ζ)_{Nk+r} = 2^k·(−ζ; ζ)_r for k ≥ 0, 0 ≤ r < N, and (−ζ; ζ)_r ≠ 0.
+
+(ii) ζ^{E(m+N,n)} = ζ^{E(m,n+N)} = ζ^{E(m,n)}, and s^{Nk+r} = s^k·s^r for s = ±1.
+
+(iii) If F₁ = 1/(−q)_m and F₂ = 1/(−q)_n, the series f(ζ) converges absolutely and equals f°(ζ) of §0.
+
+*Proof.* (i) Π_{j=0}^{N−1} (X − ζ^j) = X^N − 1; at X = −1 this gives Π_j (1 + ζ^j) = 1 − (−1)^N = 2. The factors 1 + ζ^j are periodic in j, and none vanishes, because −1 is not an N-th root of unity. (ii) E(m + N, n) − E(m, n) = N·(2am + aN + 2bn + d)/2, and aN + d is even. (iii) By (i), (ii) the term at (Nk + r, Nl + s) is (s₁/2)^k (s₂/2)^l times the term at (r, s). ∎
+
+For a factor (−q)_m the term at Nk + r is (2s₁)^k times the term at r, and the series diverges at ζ. f°(ζ) takes Σ_k (2s)^k = 1/(1 − 2s), the value of the geometric series by continuation (1/3 for s = −1, −1 for s = 1).
+
+The lemma is a statement about the series at the point ζ. It does not say that f(ρζ) → f°(ζ) for ρ → 1: the double series is not a power series in ρ, and Abel's theorem does not apply to it. That is Observation M39, and for two factors 1/(−q) Theorem 156 of v165.
+
+*From `docs/addendum-v165.md`, notation; text unchanged.*
+
+Notation of v159: f(q) = Σ_{m,n≥0} s₁^m s₂^n q^{E(m,n)}/((−q)_m(−q)_n), E(m, n) = (am² + 2bmn + cn² + dm + en)/2 an integer, the form positive definite; f°(ζ) of Lemma P155. Of v164: X = d259, f₀, f₁ the fifth-order mock theta functions, q = −e^{−t}; φ = (1 + √5)/2.
+
+*From `docs/addendum-v165.md`, §1; text unchanged.*
+
+### [v165 §1] The radial limit
+
+**Theorem 156 (proved, given Lemma P155 of v159).** The statement of §0 item 1.
+
+*Proof.* (0) Since the form is positive definite there are λ > 0 and C₀ ≥ 0 with E(m, n) ≥ λ(m² + n²) − C₀ for all m, n ≥ 0.
+
+(1) For complex numbers a_i, b_i of modulus ≤ 1, |Π_{i<N}(1 + a_i) − Π_{i<N}(1 + b_i)| ≤ 2^{N−1}·Σ|a_i − b_i| (replace one factor at a time). For 0 ≤ w ≤ 1, Π_{i=1}^{N}(1 + wζ^i) = 1 + w^N, because Π_i (X − ζ^i) = X^N − 1 and N is odd.
+
+(2) Let ρ₀ < 1, δ = 1 − ρ₀^N and η = N·2^{N−1}·δ. Let ρ₀ ≤ ρ < 1, q = ρζ, b ≥ 0 and B_b = Π_{i=1}^{N}(1 + q^{bN+i}). With w = ρ^{bN+1}: q^{bN+i} = ρ^{bN+i}ζ^i and 0 ≤ w − ρ^{bN+i} ≤ w(1 − ρ^{N−1}) ≤ δ. By (1), |B_b| ≥ 1 + x_b − η with x_b = ρ^{(bN+1)N}.
+
+(3) Let c_N = min over 0 ≤ i < N and 0 ≤ w ≤ 1 of |1 + wζ^i|. It is positive, because ζ^i ≠ −1. For m = Nk + r, 0 ≤ r < N: |(−q; q)_m| ≥ c_N^N·Π_{b<k}(1 + x_b − η).
+
+(4) Choose ρ₀ so that η ≤ 1/8 and 1 − η ≥ 2^{−λ/2}. The x_b decrease in b. Let k₁ be the number of b < k with x_b ≥ ½.
+   - If k₁ ≥ k/2: Π_{b<k}(1 + x_b − η)^{−1} ≤ (3/2 − η)^{−k₁}(1 − η)^{−(k−k₁)} ≤ ((3/2 − η)(1 − η))^{−k/2} ≤ (64/77)^{k/2}.
+   - If k₁ < k/2: then x_{b₀} < ½ for b₀ = ⌊k/2⌋. Since m ≥ kN and kN ≥ b₀N + 1, m² ≥ k·(b₀N + 1)N, so ρ^{λm²} ≤ x_{b₀}^{λk} < 2^{−λk}, and Π_{b<k}(1 + x_b − η)^{−1} ≤ (1 − η)^{−k} ≤ 2^{λk/2}.
+
+   In both cases ρ^{λm²}/|(−q; q)_m| ≤ c_N^{−N}·θ^k with θ = max((64/77)^{1/2}, 2^{−λ/2}) < 1 and k = ⌊m/N⌋.
+
+(5) So the term of f(ρζ) at (m, n) is at most ρ₀^{−C₀}·c_N^{−2N}·θ^{⌊m/N⌋+⌊n/N⌋} in absolute value, for every ρ in [ρ₀, 1). This bound is summable. Each term is continuous in ρ on [ρ₀, 1], since (−ζ; ζ)_m ≠ 0 (Lemma P155 (i)). By dominated convergence f(ρζ) tends to the sum of the terms at q = ζ, which is f°(ζ) by Lemma P155 (iii). ∎
+
+*Remarks.* 1. The theorem does not use the census class. It says that every double sum of this type is bounded on every radius of odd order. The census agrees (`psi_star/v165/cells.py`, verified): it has 300 functions with two factors 1/(−q) and no coupling factor (quantum type 126, R type 158, neither 15, mock 1), all with a positive definite form, and each of their 1525 cells at a root of odd order (orders 1, 3, 5, 7) is Q, that is bounded. Their cells of type R, X and E, 252 in number, are all at roots of even order.
+
+2. For a factor (−q)_m the terms grow like 2^{m/N} at ζ and the series diverges there; f° is the regularised value, and the argument does not apply. Observation M39 for that type (d900, orders 3, 5, 7) remains numerical.
+
+3. The numerical side of the theorem is the table of v159 §2, where the four functions with two factors 1/(−q) agree with f°(ζ) to between 4·10⁻⁹ and 7·10⁻⁴ after extrapolation.
+
+4. The coupling factor 1/(q)_{m+n} of the census is outside the theorem: it has poles at every root of unity.
+
+5. The constants are far from sharp (η contains 2^{N−1}, so ρ₀ is very close to 1 for large N). The theorem gives the limit, not a rate; the corrections in 1 − ρ of v159 §2 are not controlled by it.
+
+6. **What did not work:** nothing was tried that failed.
+
+---
+
+## Part 2. The census: the volume rule and the 24 exceptions (Observations M39 to M41; numerical)
+
+Numerical findings that define the question. Nothing in the later parts depends on them.
+
+*From `docs/addendum-v159.md`, §2–§4; text unchanged.*
+
+### [v159 §2] The radial limit
+
+**Observation M39 (verified here; proved in part: for two factors 1/(−q) it is Theorem 156 of v165, which also shows that such a function is bounded on every radius of odd order).** For a function of the census with factors 1/(−q), (−q) that is bounded on the radius at a root ζ of odd order, lim_{ρ→1} f(ρζ) = f°(ζ).
+
+Checked (`rootval.py`): f(ρζ) by direct summation at 1 − ρ = 8, 4, 2, 1·10⁻⁴, three Richardson steps, against f°(ζ).
+
+| function | factors | ζ = e(1/3) | e(1/5) | e(2/5) | e(1/7) |
+| --- | --- | --- | --- | --- | --- |
+| d1151 | 1/(−q), 1/(−q) | 3·10⁻⁷ | 1·10⁻⁵ | 1·10⁻⁵ | 1·10⁻⁴ |
+| d429 | 1/(−q), 1/(−q) | 1·10⁻⁶ | 4·10⁻⁵ | 3·10⁻⁵ | 3·10⁻⁴ |
+| d2613 | 1/(−q), 1/(−q) | 4·10⁻⁹ | 9·10⁻⁸ | 3·10⁻⁷ | 8·10⁻⁷ |
+| d3711 | 1/(−q), 1/(−q) | 3·10⁻⁶ | 1·10⁻⁴ | 8·10⁻⁵ | 7·10⁻⁴ |
+| d900 | (−q), 1/(−q) | 8·10⁻⁶ | 3·10⁻⁵ | 2·10⁻⁵ | 4·10⁻⁶ |
+
+(relative differences; for d900 the steps are 8, 4, 4, 1 times larger and the sums are in ball arithmetic). The differences are of the size of the extrapolation error: the corrections in 1 − ρ have large coefficients (the fits of stage D of the census give slopes of several hundred). For d900 the agreement confirms the regularised factor 1/3.
+
+d1151 is in the list although it is not of quantum type: its exponential terms are at the roots of even order, and at the roots of odd order it is bounded (`final-analysis.md`).
+
+---
+
+### [v159 §3] The saddle-point equations (heuristic)
+
+With x = ζ^r, y = ζ^s and ζ = e^{2πi/N}, Euler–Maclaurin gives (−ζ; ζ)_r ≈ exp((N/2πi)·(−Li₂(−x) − π²/12)), and ζ^{a r²/2} = exp((N/2πi)·a·(log x)²/2). So the term of f°(ζ) is exp((N/2πi)·V(x, y)) up to factors of order 1, with
+
+    V = (a·L_x² + 2b·L_xL_y + c·L_y²)/2 + πi·(L_x if s₁ = −1) + πi·(L_y if s₂ = −1) + ε₁Li₂(−x) + ε₂Li₂(−y),     L = log.
+
+The linear terms d, e contribute x^{d/2}y^{e/2}, of order 1. ∂V/∂L_x = ∂V/∂L_y = 0 modulo 2πi is
+
+    s₁·x^a·y^b = (1 + x)^{ε₁},        s₂·x^b·y^c = (1 + y)^{ε₂},
+
+and at a solution Im V = ε₁D(−x) + ε₂D(−y) up to multiples of π·log|x|, π·log|y| from the branches. The sums over r and s are not sums over a period of a periodic function (Lemma P155 (i): the summand at r + N is ½ or 2 times that at r), so the edges r = 0 and s = 0 contribute too: there one index is at 0 and the other has the saddle of the equation in one variable, s₁x^a = (1 + x)^{ε₁} or s₂y^c = (1 + y)^{ε₂}, with the volume |D(−x)|. A saddle in two variables gives a prefactor N (N² terms, width N^{1/2} in each variable), one in one variable N^{1/2}.
+
+This says which numbers can occur as rates. It does not say which saddles contribute. `saddles.py` solves the equations (resultant, then all roots) and lists the volumes.
+
+Examples. d429 (a, b, c = 1, −1, 3): y = x/(1 + x) and 2x³ + 4x² + 4x + 1 = 0. d2613 (3, −1, 1; s₁ = −1): y = x/(1 − x) and x³ − x² − x − 1 = 0. Both cubics have the discriminant −44, and both give 1.588647. d900 ((−q)_m/(−q)_n; 2, −1, 1; s₁ = −1): in two variables x³ − x − 1 = 0 with |−D(−x) + D(−y)| = 0.471354 (and D(−x) = 0.942707); in one variable x²(1 + x) = −1, that is x³ + x² + 1 = 0 (discriminant −31), with |D(−x)| = 0.791583.
+
+---
+
+### [v159 §4] The volume rule
+
+**Observation M40 (verified).** The statement of §0 item 3.
+
+Checked (`survey.py`), for all 254 functions of quantum type with factors 1/(−q), (−q) and no coupling factor (126 with two factors 1/(−q), 128 with (−q)_m/(−q)_n):
+
+- **All 254, N = 201, 401, 801,** fit of log|f°| by cN + β log N + γ. For 245 functions 2πc is within 3·10⁻³ of the largest volume of the list of §3 (median deviation 6·10⁻⁵): 191 at a saddle in two variables, 54 at one in one variable (22 in m, 32 in n). β is within 0.2 of 1, respectively ½, for 243 of the 245.
+- **The other 9** belong to two classes with the same largest volume 1.328182. Their three-point fits give 2πc between 1.308 and 1.339 and erratic β. For d2236, log|f°| − Vol·N/2π − log N stays between −3.15 and −2.85 for N = 301, 307, …, 361 and oscillates slowly: two saddles of the same volume interfere.
+- **In no case is the rate a smaller volume of the list,** and in no case is it 0. The lists have 1 to 8 volumes.
+- **One member of each class, N = 201, 401, 801, 1601** (fit from the last three):
+
+| class (a, b, c; s₁, s₂; F₁, F₂) | members | example | largest volume | saddle | 2πc (fit) | β |
+| --- | --- | --- | --- | --- | --- | --- |
+| 3, 1, 1; −, +; 1/(−q), 1/(−q) | 8 | d2829 | 0.791583 | m | 0.791597 | 0.496 |
+| 2, −1, 1; −, +; (−q), 1/(−q) | 6 | d900 | 0.791583 | m | 0.791596 | 0.497 |
+| 3, −1, 1; −, +; (−q), 1/(−q) | 8 | d2619 | 0.846406 | m | 0.846394 | 0.503 |
+| 1, 1, 3; +, +; 1/(−q), 1/(−q) | 8 | d681 | 0.942707 | n | 0.942705 | 0.501 |
+| 3, 2, 3; −, +; 1/(−q), 1/(−q) | 16 | d4526 | 0.942707 | n | 0.942699 | 0.502 |
+| 1, −1, 3; −, +; 1/(−q), 1/(−q) | 8 | d437 | 0.942707 | n | 0.942726 | 0.495 |
+| 3, −1, 3; −, +; 1/(−q), 1/(−q) | 16 | d3768 | 1.328182 | m, n | 1.328049 | 1.025 |
+| 2, 1, 3; −, +; (−q), 1/(−q) | 12 | d2075 | 1.328182 | m, n | 1.328224 | 0.992 |
+| 2, −1, 3; −, +; (−q), 1/(−q) | 12 | d1666 | 1.362985 | m, n | 1.362966 | 1.005 |
+| 3, 1, 3; −, +; 1/(−q), 1/(−q) | 16 | d4211 | 1.362985 | m, n | 1.362978 | 1.002 |
+| 3, −1, 3; +, +; 1/(−q), 1/(−q) | 10 | d3711 | 1.414061 | m, n | 1.414055 | 1.002 |
+| 1, −1, 3; −, +; (−q), 1/(−q) | 8 | d443 | 1.459020 | m, n | 1.459022 | 1.000 |
+| 3, 1, 3; −, +; (−q), 1/(−q) | 16 | d4217 | 1.481811 | m, n | 1.481807 | 1.001 |
+| 1, 1, 3; −, +; (−q), 1/(−q) | 8 | d700 | 1.533904 | m, n | 1.533896 | 1.002 |
+| 3, −1, 1; −, +; 1/(−q), 1/(−q) | 8 | d2613 | 1.588647 | m, n | 1.588646 | 1.000 |
+| 1, −1, 3; +, +; 1/(−q), 1/(−q) | 8 | d429 | 1.588647 | m, n | 1.588646 | 1.000 |
+| 2, 1, 1; −, +; (−q), 1/(−q) | 6 | d1060 | 1.588647 | m, n | 1.588639 | 1.002 |
+| 3, 2, 3; +, +; 1/(−q), 1/(−q) | 10 | d4516 | 1.700343 | m, n | 1.700344 | 1.000 |
+| 2, 2, 3; −, +; (−q), 1/(−q) | 12 | d2329 | 1.738087 | m, n | 1.738071 | 1.004 |
+| 3, 2, 3; −, +; (−q), 1/(−q) | 16 | d4532 | 1.828721 | m, n | 1.828714 | 1.002 |
+| 3, 1, 1; −, +; (−q), 1/(−q) | 8 | d2835 | 1.831931 | m, n | 1.831922 | 1.003 |
+| 1, 1, 3; −, +; 1/(−q), 1/(−q) | 8 | d694 | 1.885415 | m, n | 1.885397 | 1.005 |
+| 3, −1, 3; −, +; (−q), 1/(−q) | 16 | d3728 | 1.948712 | m, n | 1.948691 | 1.006 |
+| 3, 1, 3; +, +; 1/(−q), 1/(−q) | 10 | d4201 | 1.962738 | m, n | 1.962728 | 1.003 |
+
+  The differences are between 6·10⁻⁷ and 2·10⁻⁵, and 1.3·10⁻⁴ for the oscillating class.
+- **The control d1151** (2, −1, 2; +, +; 1/(−q), 1/(−q)): `saddles.py` finds no solution with non-zero volume in two variables or in one. The fit gives c = −1·10⁻⁵ and β = 1.004: f°(e^{2πi/N}) grows like N.
+
+*From `docs/addendum-v160.md`, notation; text unchanged.*
+
+Notation of v159: the sums f, the value f°(ζ) at a root of odd order (Lemma P155), the saddle-point volumes of `psi_star/v159/saddles.py`, the fit log|f°(e^{2πi/N})| ≈ cN + β log N + γ at N = 201, 401, 801. The census classes (mock, modular, quantum type, R type, neither) and the cells are those of `census2/results/report2.md`.
+
+*From `docs/addendum-v160.md`, §1–§2; text unchanged.*
+
+### [v160 §1] All classes
+
+**Observation M41 (verified).** The statement of §0 item 1.
+
+Checked (`psi_star/v160/classes.py`): the tolerance for "the largest volume" is |2πc − Vol| < 0.03, for "no growth" |2πc| < 0.02.
+
+| census class | factors F₁, F₂ | saddle volume | growth of f°(e^{2πi/N}) | functions |
+| --- | --- | --- | --- | --- |
+| quantum type | 1/(−q), 1/(−q) | yes | at the largest volume | 126 |
+| quantum type | (−q), 1/(−q) | yes | at the largest volume | 128 |
+| R type | 1/(−q), 1/(−q) | yes | at the largest volume | 141 |
+| R type | 1/(−q), 1/(−q) | no | none | 17 |
+| R type | (−q), 1/(−q) | yes | at the largest volume | 74 |
+| R type | (−q), 1/(−q) | no | none | 6 |
+| R type | 1/(−q), (−q) | yes | at the largest volume | 28 |
+| R type | (−q), (−q) | yes | at the largest volume | 34 |
+| neither | 1/(−q), 1/(−q) | yes | at the largest volume | 15 |
+| neither | (−q), 1/(−q) | yes | at the largest volume | 14 |
+| neither | 1/(−q), (−q) | yes | at the largest volume | 165, and d459 |
+| neither | (−q), (−q) | yes | at the largest volume | 166 |
+| mock | 1/(−q), 1/(−q) | no | none | 1 (d1151) |
+
+d459 (1, −1, 3; −, +; 1/(−q), (−q)): the three-point fit gives 1.3625 against the largest volume 1.393402 with β = 3.8. For N = 301, 307, …, 361, log|f°| − Vol·N/2π − log N stays between −2.72 and −1.19 and oscillates (`zero.py`), as for the two classes of v159 §4.
+
+The smallest fitted 2πc among the 892 functions with a saddle volume is 0.7915, so the two cases are far apart.
+
+**What f° is in the other classes.** For a function that is unbounded on the radius at a root of odd order, f°(ζ) is not its radial limit. This is the case at q → 1 for the class "neither" (cell X there), and for two factors (−q), where the series diverges at ζ and f° is the regularised value. The observation is about f°. The radial statement (Observation M39 of v159) is claimed only where the census finds the function bounded on that radius; for the three classes of §2 with two factors 1/(−q) this is so at the roots of orders 1, 3, 5. For two factors 1/(−q) and a positive definite form the radial statement is proved at every root of odd order (Theorem 156 of v165).
+
+---
+
+### [v160 §2] The four classes without saddle volume
+
+| class (a, b, c; s₁, s₂; F₁, F₂) | members (d, e) | census class | cells | exponent | β of the fits |
+| --- | --- | --- | --- | --- | --- |
+| 2, −1, 2; +, +; 1/(−q), 1/(−q) | d1151 (0, 0) | mock | QEQEQEQEEEEQQQEEEEE | 1/24 | 1.0 |
+| | d1176 (0, 2), d1243 (2, 2), d1328 (4, 4) | R type | QRQRQQ | 1/24 | 1.6, 2.5, 4.5 |
+| | d1201 (0, 4), d1268 (2, 4) | R type | QR | 1/24 | 2.5, 3.5 |
+| 1, −1, 2; −, +; 1/(−q), 1/(−q) | d61, d81, d124, d147, d170 | R type | QRQQQ | 1/60 | 0.6 to 2.0 |
+| | d101 (1, 4) | R type | QR | 1/60 | 0.9 |
+| 1, 1, 2; +, +; 1/(−q), 1/(−q) | d259, d287, d316, d346, d376, d404 | R type | QRQQQ | 1/60 | 0.8 to 2.5 |
+| 1, 1, 2; +, +; (−q), 1/(−q) | d262, d290, d319, d349, d379, d407 | R type | R | 1/240 | 0.5 to 2.5 |
+
+- Every member of these four classes that is in the census is in the list: the property belongs to the class, as it must, since the saddle-point equations do not contain d, e.
+- The cells are in the order of `report2.md` (sorted by h, then by the order m of the root e(h/m)); not every root was probed for every function. In the three classes with two factors 1/(−q), the cell is Q at every root of odd order that was probed (orders 1, 3, 5; also 7 for d1151) and R or E at every root of even order that was probed (−1, and order 4 for the class of d1151). So these functions are bounded at the roots of odd order, where f° has no exponential growth in N, and have their exponential terms at the roots of even order, where 1/(−q; q)_m has its poles. This is the pattern of d1151.
+- The fourth class, with (−q)_m/(−q)_n, is different: its functions have the exponent 1/240 at q → 1 already (the only cell), so they are not bounded there and were not probed further.
+- |c| ≤ 5·10⁻⁴ for 23 of the 24 and 2.9·10⁻³ for d376. The exponents β of the three-point fits are between 0.5 and 4.5 and are not reliable; for d1151 the four-point fit of v159 gives 1.004. The growth is a power of N.
+- The census verdict R type means a rational exponent with a law that is not exact. In the class of d1151 the five other members have the same exponent 1/24 as d1151 and differ from it only in the linear terms.
+
+**Not found:** none of the 24 series is a single fifth-order mock theta function (f₀, f₁, ψ₀, ψ₁, φ₀, φ₁, F₀, F₁ at q or −q) times ±q^k, k ≤ 3, plus a constant in {0, ±1, ±2} (30 coefficients; `zero.py`). The reduction test of `census2/` on these 24 is in v161: none is in the span.
+
+---
+
+## Part 3. Relations inside a class; the class of d1151 exactly (Lemmas P156, P157, Corollary 32, Theorem 153)
+
+The contiguity relations hold for every class. For the class of d1151 they leave two functions, d1151 and d1243.
+
+*From `docs/addendum-v161.md`, notation; text unchanged.*
+
+Notation of v159 and v160. For a class (a, b, c; s₁, s₂) with two factors 1/(−q) and a positive definite form, write
+
+    𝔉(d, e) = Σ_{m,n≥0} s₁^m s₂^n q^{(a·m² + 2b·mn + c·n² + d·m + e·n)/2}/((−q; q)_m (−q; q)_n)        (d ≡ a, e ≡ c mod 2),
+    Φ_{c,s}(e) = Σ_{n≥0} sⁿ q^{(c·n² + e·n)/2}/(−q; q)_n.
+
+These are Laurent series in q with integer coefficients. In the class (2, −1, 2; +, +) of d1151: D = 𝔉(0, 0) = d1151, X = 𝔉(2, 2) = d1243, Φ = Φ_{2,+}, and Φ(0) = f₀(q) = Σ q^{n²}/(−q)_n, Φ(2) = f₁(q) = Σ q^{n²+n}/(−q)_n are Ramanujan's fifth-order mock theta functions.
+
+*From `docs/addendum-v161.md`, §2–§3; text unchanged.*
+
+### [v161 §2] The relations
+
+**Lemma P156 (proved).** The statement of §0 item 2, as identities of formal Laurent series, for a positive definite form and d ≡ a, e ≡ c mod 2.
+
+*Proof.* (1 + q^m)/(−q)_m = 1/(−q)_{m−1} for m ≥ 1, and = 2 for m = 0. The left side of (R1) is the sum with the extra factor 1 + q^m. Its terms with m = 0 give 2·Φ_{c,s₂}(e). In the terms with m ≥ 1 put m → m + 1: the exponent at (m + 1, n) is that at (m, n) plus a·m + b·n + (a + d)/2, and s₁^{m+1} = s₁·s₁^m, which gives s₁q^{(a+d)/2}·𝔉(d + 2a, e + 2b). (R2) is the same in n. The relation for Φ is the same for a single sum, where the term n = 0 is 2. ∎
+
+Verified exactly to q¹⁴⁸ (`family.py`, part 1): (R1) and (R2) at five points (d, e) of the class (2, −1, 2; +, +) and at three points each of the classes (1, −1, 2; −, +) and (1, 1, 2; +, +).
+
+A relation of the same kind holds for a factor (−q)_m, from (−q)_m = (1 + q^m)·(−q)_{m−1}; it is not written or checked here.
+
+---
+
+### [v161 §3] The class of d1151
+
+**Corollary 32 (proved, given Lemma P156).** The identities of §0 item 3.
+
+*Proof.* Here a = c = 2, b = −1, so 𝔉(d, e) = 𝔉(e, d), and (R1) reads 𝔉(d, e) + 𝔉(d + 2, e) = 2Φ(e) + q^{1+d/2}·𝔉(d + 4, e − 2). The single sums: Φ(0) + Φ(2) = 2 + qΦ(4) and Φ(2) + Φ(4) = 2 + q²Φ(6).
+
+- (R1) at (−2, 2): 𝔉(−2, 2) + 𝔉(0, 2) = 2f₁ + 𝔉(2, 0), and 𝔉(2, 0) = 𝔉(0, 2). So 𝔉(−2, 2) = 2f₁.
+- (R1) at (−2, 0): 𝔉(−2, 0) + D = 2f₀ + 𝔉(2, −2) = 2f₀ + 2f₁.
+- (R1) at (0, 2): 𝔉(0, 2) + X = 2f₁ + q·𝔉(4, 0). This is the line for d1201.
+- (R2) at (4, −2): 𝔉(4, −2) + 𝔉(4, 0) = 2Φ(4) + X. (R1) at (0, 0): D + 𝔉(0, 2) = 2f₀ + q·𝔉(4, −2) = 2f₀ + 2qΦ(4) + qX − q𝔉(0, 4). With qΦ(4) = f₀ + f₁ − 2 and the line for d1201 this is the line for d1176.
+- (R1) at (0, 4): 𝔉(0, 4) + 𝔉(2, 4) = 2Φ(4) + q·𝔉(4, 2), and 𝔉(4, 2) = 𝔉(2, 4). Times q, this is the line for d1268.
+- (R1) at (2, 2): X + 𝔉(2, 4) = 2f₁ + q²𝔉(6, 0). (R2) at (6, 0): 𝔉(6, 0) + 𝔉(6, 2) = 2Φ(6) + q𝔉(4, 4). (R1) at (2, 4): 𝔉(2, 4) + 𝔉(4, 4) = 2Φ(4) + q²𝔉(6, 2). Eliminating 𝔉(6, 2) and 𝔉(6, 0), with q²Φ(6) = f₁ + Φ(4) − 2: the line for d1328. ∎
+
+Verified exactly to q¹⁶⁰ (`family.py`, part 2), each line separately.
+
+**(f) The compact form (ChatGPT; proved, given the lines above).** D = (1 + q)·X + 2q(1 − q)·𝔉(2, 4) − 4(f₁ − 1). *Proof.* By the line for d1268, q𝔉(0, 4) = 2(f₀ + f₁ − 2) − q(1 − q)𝔉(2, 4); by the line for d1201, 𝔉(0, 2) = 2f₁ + q𝔉(0, 4) − X; put both into (R1) at (0, 0) in the form D + 𝔉(0, 2) = 2f₀ + qX + q(1 − q)𝔉(2, 4). ∎ Verified to q¹⁶⁰.
+
+**Lemma P157 (proved; argument of ChatGPT).** For a = c = 2, b = −1, s₁ = s₂ = 1, ε₁ = ε₂ = 1: (i) the solutions of x²/y = 1 + x, y²/x = 1 + y with xy ≠ 0 are x = (−1 ± i)/2, y = x̄, and D(−x) + D(−y) = 0; (ii) the solutions of x² = 1 + x are real, and D vanishes on the real line.
+
+*Proof.* The product of the two equations is xy = (1 + x)(1 + y), that is x + y + 1 = 0. With y = −1 − x the first equation is x² = −(1 + x)², that is 2x² + 2x + 1 = 0, and then y = −1 − x = x̄. D(z̄) = −D(z), so D(−x) + D(−x̄) = 0. ∎
+
+**Two generators (verified, a search).** D, X, f₀, f₁, 1 satisfy no relation with polynomial coefficients of degree ≤ 6 (rank 35 of 35 on 151 coefficients). The saddle-point equations of the class have two solutions with x ≠ 0 (2x² + 2x + 1 = 0), which fits a module of rank 2 over the single sums (interpretation).
+
+*From `docs/addendum-v162.md`, notation; text unchanged.*
+
+Notation: (−q)_n = (−q; q)_n. X = d1243 = Σ_{m,n≥0} q^{m²−mn+n²+m+n}/((−q)_m(−q)_n) (= 𝔉(2, 2) of v161). For d, j ≥ 0
+
+    T_d(j) = Σ_{n≥0} q^{n²+(d+j)n}/((−q)_n (−q)_{n+d}),      S_d = T_d(0),   f = S₀,   g = T₀(1),   h = T₀(2).
+
+f = Σ q^{n²}/(−q)_n² is Ramanujan's third-order mock theta function. P_d = Σ_{k=0}^{d−1} (−1)^k/(−q)_k, and S_d = (−1)^d·(f − 2P_d) (`docs/d1151-identity.md`, steps 2 and 3). t_j = j(j + 1)/2; ϑ_p = Σ_{j≥0} (−1)^j q^{t_j} (a partial theta function); ψ(q) = Σ_{j≥0} q^{t_j}.
+
+*From `docs/addendum-v162.md`, §1; text unchanged.*
+
+### [v162 §1] Proof
+
+**The relations of the diagonal sums (proved).** For d, j ≥ 0:
+
+    (A)  T_d(j + 1) + T_d(j) = 2/(−q)_d + q^{1+d+j}·T_{d+1}(j + 1),
+    (B)  q^d·T_d(j + 1) + T_d(j) = T_{d−1}(j + 1)        (d ≥ 1),
+    (U)  f + 2g + (1 − q)·h = 4.
+
+*Proof.* (A): the left side is the sum with the extra factor 1 + qⁿ; (1 + qⁿ)/(−q)_n = 1/(−q)_{n−1} for n ≥ 1 and 2 for n = 0; then n → n + 1. (B): the left side is the sum with the extra factor 1 + q^{n+d}, and (1 + q^{n+d})/(−q)_{n+d} = 1/(−q)_{n+d−1}. (U): Σ q^{n²}(1 + qⁿ)²/(−q)_n² = 4 + Σ_{n≥1} q^{n²}/(−q)_{n−1}² = 4 + q·h. ∎
+
+*Proof of the theorem.* (a) Put m = n + d: m² − mn + n² + m + n = n² + (d + 2)n + d² + d; the terms with m > n and with m < n are equal.
+
+(b) By (B) with j = 0, T_{d−1}(1) = S_d + q^d·T_d(1). Iterating, T_d(1) = Σ_{i=d+1}^{I} q^{e(i)}S_i + q^{e(I+1)}T_I(1) with e(i) = (d + 1) + … + (i − 1) = (i − d − 1)(i + d)/2, and e(I + 1) → ∞. For d = 0 and S_i = (−1)^i(f − 2P_i): Σ_{i≥1} (−1)^i q^{i(i−1)/2} = −ϑ_p.
+
+(c) By (B) with j = 1 at d and (A) with j = 1 at d − 1: T_{d−1}(2) = q^dT_d(2) + T_d(1) and T_{d−1}(2) + T_{d−1}(1) = 2/(−q)_{d−1} + q^{d+1}T_d(2). The difference is q^d(1 − q)·T_d(2) = 2/(−q)_{d−1} − T_{d−1}(1) − T_d(1) for d ≥ 1. With (a) and (1 − q)h = 4 − f − 2g from (U) this is (c).
+
+(d) By (b), T_d(1) = a_d·f − 2b_d with a_d = Σ_{i>d} (−1)^i q^{(i−d−1)(i+d)/2}. So the coefficient of f in (c) is −1 − 2a₀ − 2Σ_{d≥1} q^{d²}(a_{d−1} + a_d), and the rest is 4(1 + b₀ + Σ_{d≥1} q^{d²}(1/(−q)_{d−1} + b_{d−1} + b_d)). Now q^{d²}a_d = Σ_{i>d} (−1)^i q^{t_{i−1}+t_{d−1}} and q^{d²}a_{d−1} = Σ_{i≥d} (−1)^i q^{t_{i−1}+t_d}. With j = i − 1 the three contributions are 2Σ_{j≥0} (−1)^j q^{t_j} (from a₀; this is d = 0 with j ≥ 0), 2Σ_{d'≥0} Σ_{j>d'} (−1)^j q^{t_j+t_{d'}} (from q^{d²}a_d, d' = d − 1) and 2Σ_{d≥1} Σ_{j≥d−1} (−1)^j q^{t_j+t_d}; the first and the third together are 2Σ_{d≥0} Σ_{j≥d−1, j≥0}. ∎
+
+Verified exactly to q²⁰⁰ (`psi_star/v162/d1243.py`): (A), (B), (U), S_d = (−1)^d(f − 2P_d) for d ≤ 8, and (a) to (d) each separately.
+
+---
+
+## Part 4. The classes (1, 1, 2) and (1, −1, 2) as single sums (Lemmas P158, P159, Theorems 154, 155, 157)
+
+v163 writes both classes with the functions σ and π and remainders; v166 replaces this, for the class (1, −1, 2), by a convergent sum over the shifted fifth-order functions.
+
+*From `docs/addendum-v163.md`, notation; text unchanged.*
+
+Notation of v161: 𝔉(d, e) of a class, Φ_{c,s}(e), Lemma P156. Here
+
+    class B = (1, 1, 2; +, +):    𝔉_B(d, e) = Σ_{m,n≥0} q^{(m²+2mn+2n²+dm+en)/2}/((−q)_m(−q)_n)                 (d odd, e even),
+    class A = (1, −1, 2; −, +):   𝔉_A(d, e) = Σ_{m,n≥0} (−1)^m q^{(m²−2mn+2n²+dm+en)/2}/((−q)_m(−q)_n),
+
+    σ = Σ_{m≥0} q^{m(m+1)/2}/(−q)_m = 1 + q − q² + 2q³ − 2q⁴ + q⁵ + q⁷ − 2q⁸ + …,        π = Σ_{m≥0} (−1)^m q^{m(m+1)/2}/(−q)_m,
+    Q_j = Σ_{k=0}^{j−1} (−1)^k (q; q)_k.
+
+σ is, from memory, the function σ(q) of Andrews, Dyson and Hickerson, whose coefficients are those of a Maass form (Cohen). The census functions are d259, d287, d316 = 𝔉_B(1, e) and d346, d376, d404 = 𝔉_B(3, e), e = 0, 2, 4; d61, d81, d101 = 𝔉_A(1, e) and d124, d147, d170 = 𝔉_A(3, e).
+
+*From `docs/addendum-v163.md`, §1–§3; text unchanged.*
+
+### [v163 §1] The single sums
+
+**Lemma P158.** The statements of §0 item 1.
+
+*Proof.* (i) The relation for single sums of Lemma P156 with c = 1, s = +1, e = 2r − 1 is σ_r + σ_{r+1} = 2 + q^r·σ_{r+1}, that is (1 − q^r)·σ_{r+1} = 2 − σ_r. Put τ_r = (q)_{r−1}·σ_r. Then τ_{r+1} = 2(q)_{r−1} − τ_r and τ₁ = σ, and (−1)^{r−1}(σ − 2Q_{r−1}) satisfies the same recurrence, because Q_r = Q_{r−1} + (−1)^{r−1}(q)_{r−1}.
+
+(ii) The same relation with s = −1, e = 2k − 3: π_{k−1} + π_k = 2 − q^{k−1}·π_k. It holds for every integer k as an identity of Laurent series, since the proof of Lemma P156 is formal.
+
+(iii) Classical (Rogers; from memory). Verified to q²⁰⁰. ∎
+
+By (i), σ − 2Q_r = (−1)^r·(q)_r·σ_{r+1}, and σ_{r+1} = 1 + O(q^{r+1}). So the partial sums of Σ (−1)^k(q)_k approach σ/2 ∓ (q)∞/2 alternately: σ is twice the mean of the two limits, Q_r + Q_{r+1} → σ. Since (q)_k − (q)_{k+1} = q^{k+1}(q)_k, the sum Σ_{k≤K} (−1)^k q^{k+1}(q)_k is Q_{K+1} + Q_{K+2} − 1, so this is the formula σ = 1 + Σ_{n≥0} (−1)^n q^{n+1}(q)_n of Andrews, Dyson and Hickerson (from memory; verified to q²⁰⁰), which here follows from (i).
+
+---
+
+### [v163 §2] Class B
+
+**Theorem 154.** The statements of §0 item 2.
+
+*Proof.* Sum over m first: the exponent is (m² + (d + 2n)m)/2 + n² + en/2, so the sum over m is Φ_{1,+}(d + 2n) = σ_{r+n}. With Lemma P158 (i) this is the first formula. For r = 1, (−q)_n(q)_n = (q²; q²)_n, and Σ_n (−1)^n q^{n²+en/2}/(q²; q²)_n = (q^{1+e/2}; q²)∞ by Euler's formula Σ zⁿq^{n²−n}/(q²; q²)_n = (−z; q²)∞ with z = −q^{1+e/2}. The term n = 0 of the second sum vanishes, Q₀ = 0. ∎
+
+Verified exactly to q²⁰⁰ (`psi_star/v163/classes_ab.py`, part 2): the first formula for the six census members, the second for e = 0, 2, 4.
+
+---
+
+### [v163 §3] Class A
+
+**Theorem 155.** The statements of §0 item 3.
+
+*Proof.* Sum over m first: the exponent is (m² + (d − 2n)m)/2 + n² + en/2, so the sum over m is Φ_{1,−}(d − 2n) = π_{r−n} for d = 2r − 1. For r = 1 write π_{1−n} = α_n·π + ρ_n. By Lemma P158 (ii), α_{n+1} = −(1 + q^{−n})·α_n and ρ_{n+1} = 2 − (1 + q^{−n})·ρ_n, with α₀ = 1, ρ₀ = 0. So α_n = (−1)^n·2·q^{−n(n−1)/2}·(−q)_{n−1} for n ≥ 1, and ρ̃_n = q^{n(n−1)/2}ρ_n is a polynomial with the recurrence stated. Then q^{n²+en/2}·α_n/(−q)_n = 2(−1)^n q^{n(n+1+e)/2}/(1 + q^n), which gives C_e, and q^{n²+en/2}·ρ_n/(−q)_n = q^{n(n+1+e)/2}·ρ̃_n/(−q)_n.
+
+C₀: the terms with n and −n of Σ_{n∈ℤ} (−1)^n q^{n(n+1)/2}/(1 + q^n) are equal and the term n = 0 is ½, so C₀ = ½ + Σ_{n∈ℤ} (−1)^n q^{n(n+1)/2}/(1 + q^n), and the bilateral sum is (q)∞²/(2(−q)∞²) = θ₄²/2 (classical; from memory, the case z = −1 of Σ (−1)^n q^{n(n+1)/2}/(1 − zq^n) = (q)∞²/((z)∞(q/z)∞)). ∎
+
+Verified exactly to q²⁰⁰ (part 3): the formula for e = 0, 2, 4, and C₀ = (1 + θ₄²)/2.
+
+For e = 2, 4 the series C_e is a Lambert-type series with another power of q in the numerator; it was not identified.
+
+*From `docs/addendum-v166.md`, notation; text unchanged.*
+
+Notation of v161 and v163. Φ(e) = Φ_{2,+}(e) = Σ_{n≥0} q^{n²+en/2}/(−q)_n for even e, so f₀ = Φ(0), f₁ = Φ(2) are the fifth-order mock theta functions and Φ(e) + Φ(e + 2) = 2 + q^{1+e/2}·Φ(e + 4) (Lemma P156). T_n(e) = q^{n²+en/2}/(−q)_n. G(z) = Σ_{m≥0} z^m q^{m(m−1)/2}/(−q)_m and H(z) = G(−z); σ_r = G(q^r), π_k = H(q^k), σ = σ₁, π = π₁. The two classes are 𝔉_B(d, e) = Σ q^{(m²+2mn+2n²+dm+en)/2}/((−q)_m(−q)_n) = Σ_n T_n(e)·σ_{r+n} with d = 2r − 1, and 𝔉_A(d, e) = Σ (−1)^m q^{(m²−2mn+2n²+dm+en)/2}/((−q)_m(−q)_n) = Σ_n T_n(e)·π_{k₀−n} with d = 2k₀ − 1. In the census: d259, d287, d316 = 𝔉_B(1, e) and d346, d376, d404 = 𝔉_B(3, e); d61, d81, d101 = 𝔉_A(1, e) and d124, d147, d170 = 𝔉_A(3, e), for e = 0, 2, 4. φ = (1 + √5)/2. Near q = −1: q = −e^{−t}, t > 0.
+
+*From `docs/addendum-v166.md`, §1–§2; text unchanged.*
+
+### [v166 §1] The series in (−q; q)_{j−1}
+
+**Lemma P159 (proved, given Lemma P158 (ii) of v163).** The statements of §0 item 1.
+
+*Proof.* (i) G(z) + G(zq) = Σ z^m q^{m(m−1)/2}(1 + q^m)/(−q)_m = 2 + Σ_{m≥1} z^m q^{m(m−1)/2}/(−q)_{m−1} = 2 + z·G(zq). For P = P^{(J)}: P(zq) = −2Σ_{j≤J}(−q)_{j−1}z^{−j}, so P(z) + (1 − z)P(zq) = −2Σ_{j=1}^{J}(−q)_{j−1}(1 + q^j)z^{−j} + 2Σ_{j=1}^{J}(−q)_{j−1}z^{1−j} = −2Σ_{j=1}^{J}(−q)_j z^{−j} + 2Σ_{j=0}^{J−1}(−q)_j z^{−j} = 2 − 2(−q)_J z^{−J}.
+
+(ii) By Lemma P158 (ii), π_k = 2 − (1 + q^k)π_{k+1} for all integers k, so π = 2Σ_{n<N}(−1)^n(−q)_n + (−1)^N(−q)_N·π_{N+1} for every N. On the other side q^{n+1}(−q)_n = (−q)_{n+1} − (−q)_n gives 1 − Σ_{n<N}(−1)^n q^{n+1}(−q)_n = 2Σ_{n<N}(−1)^n(−q)_n + (−1)^N(−q)_N. The difference is (−1)^N(−q)_N(π_{N+1} − 1), and π_{N+1} − 1 = O(q^{N+1}). This is the first claim. Let Λ_k be the right side of the second claim; it converges for k ≤ 0 since |q^{1−k}| < 1. With y = q^{1−k}: (1 + 1/y)·Λ_k + Λ_{k−1} = 2Σ_{j≥1}(−1)^{j−1}(−q)_{j−1}(1 + q^j)y^j + 2Σ_{j≥1}(−1)^{j−1}(−q)_{j−1}y^{j−1} = 2Σ_{j≥1}(−1)^{j−1}(−q)_j y^j + 2Σ_{j≥0}(−1)^j(−q)_j y^j = 2, which is Λ_{k−1} = 2 − (1 + q^{k−1})Λ_k, the recurrence of π_k. And Λ₀ = 2Σ_{n≥0}(−1)^n q^{n+1}(−q)_n = 2 − 2π = π₀. So Λ_k = π_k for all k ≤ 0.
+
+(iii) Call the two sides a_r and b_r. Both depend only on r mod 2M. In a_r the terms with i ≥ 2M vanish, because (ζ^r; ζ)_i then contains the factor 1 − ζ⁰. (1 − ζ^r)(ζ^{r+1}; ζ)_i = (ζ^r; ζ)_{i+1} gives (1 − ζ^r)·a_{r+1} + a_r = (1 − ζ^r) + 1 + ζ^r = 2 (the sums cancel except for the term i = 0 of a_r). By (i) with z = ζ^r and J = M, (1 − ζ^r)·b_{r+1} + b_r = 2 − 2(−ζ; ζ)_M ζ^{−Mr} = 2, since (−ζ; ζ)_M contains 1 + ζ^M = 0. A solution of this recurrence with period 2M is unique: s₀ = 2 from r = 0, and s_{r+1} = (2 − s_r)/(1 − ζ^r) for 1 ≤ r < 2M makes s_{2M} an affine function of s₁ with slope ±Π 1/(1 − ζ^r) ≠ 0, so s_{2M} = 2 fixes s₁. ∎
+
+*Remarks.* 1. P^{(∞)}(z) = −2Σ_{j≥1}(−q)_{j−1}(q/z)^j is the solution of the equation of G as a series in 1/z. It converges for |z| > |q| and there G(z) − P^{(∞)}(z) is not zero: it is (−z; q)∞(−q/z; q)∞(q; q)∞/((−q; q)∞(q/z; q)∞), by the bilateral sum Σ_{n∈ℤ} (−1)^n q^{n(n−1)/2} z^n/(b; q)_n = (z, q/z, q; q)∞/((b, b/z; q)∞) (**classical**: a limit of Ramanujan's ₁ψ₁ sum; checked numerically at three points for b = −q). The difference vanishes at z = −q^k, k ≤ 0, which is (ii). At z = q^r, r ≥ 1, the series diverges: these are the points that the class (1, 1, 2) needs.
+
+2. (ii) and (iii) are of the type of σ = 1 + Σ (−1)^n q^{n+1}(q)_n (Andrews, Dyson, Hickerson; v163). Whether they are in the literature was not searched.
+
+---
+
+### [v166 §2] The class (1, −1, 2)
+
+**Theorem 157 (proved, given Lemma P159).** The statement of §0 item 2.
+
+*Proof.* The double series converges absolutely. The sum over m is π_{k₀−n} (v163, proof of Theorem 155). For n ≥ k₀ the index is ≤ 0, and Lemma P159 (ii) gives π_{k₀−n} = 2Σ_j (−1)^{j−1}(−q)_{j−1}q^{j(1−k₀)}q^{jn}. The double sum over n ≥ max(k₀, 0) and j ≥ 1 converges absolutely, since |(−q)_{j−1}| is bounded and 1 − k₀ + n ≥ 1. Summing over n first gives Σ_{n≥k₀} T_n(e)q^{jn} = Φ^{≥k₀}(e + 2j). ∎
+
+*Remarks.* 1. Checked as Laurent series below q²⁰⁰ against the double sums for d = −3, −1, 1, 3 and e = 0, 2, 4, and for the six census members against the census coefficients.
+
+2. Theorem 155 of v163 writes 𝔉_A(1, e) = C_e·π + (remainder) with a Lambert-type series C_e. There π_{1−n} was split as α_n·π + ρ_n, and both parts grow like q^{−n²/2}. Lemma P159 (ii) is the statement that they cancel to a series in q^n. So the class is a sum over the shifted fifth-order family, plus k₀ terms with π.
+
+3. Φ(e + 2j) = α·f₀ + β·f₁ + γ with Laurent polynomials α, β, γ in q, by Lemma P156. Their degrees grow like j²/4, so the sum over j cannot be split into three convergent series.
+
+---
+
+## Part 5. q = −1: the expansion, f₁/f₀ → −φ, and the twelve constants (Lemmas P160, P161, Theorems 158, 159, Corollaries 33, 34)
+
+The simplest case of the method. Part 6 repeats it at every root of even order.
+
+*From `docs/addendum-v166.md`, §3–§4; text unchanged.*
+
+### [v166 §3] Bounds at q = −e^{−t}
+
+**Lemma P160 (proved).** Let q = −e^{−t} with 0 < t ≤ 1.
+
+(a) For all complex z, G(z) = 1 + z·Σ_{i≥0} (−q)^i (z; q)_i. For real z with |z| ≤ 1, |G(z)| ≤ 9/t.
+
+(b) Let J ≥ 0 and 0 < δ ≤ 1. There are C₁, C₂, c, t₀ > 0 such that for 0 < t ≤ t₀ and real z with δ ≤ |z| ≤ 1: |τ^{(J)}(z)| ≤ C₁·|(−q; q)_J| + C₂·t^{−1}e^{−c/t}, where τ^{(J)} = G − P^{(J)}. And |(−q; q)_J| ≤ 2^J·J!·t^{⌈J/2⌉}.
+
+(c) For e ≥ 0 and n ≥ 0: |T_n(e)| ≤ (4/t)·exp(h(nt)/t) with h(u) = −u² + (π²/6 − Li₂(e^{−2u}))/4. h ≤ π²/60, with equality at e^{−2u} = 1/φ, and h(u) ≤ π²/24 − u².
+
+*Proof.* (a) Let G̃ be the right side; it is entire in z. (1 − z)·G̃(zq) = (1 − z) + zq·Σ(−q)^i(z; q)_{i+1} = (1 − z) − z·Σ_{i≥1}(−q)^i(z; q)_i, so G̃(z) + (1 − z)G̃(zq) = 2. D = G − G̃ is entire with D(z) = −(1 − z)D(zq) and D(0) = 0, so D(z) = (−1)^n(z; q)_n·D(zq^n) → 0. For the bound: (−q)^i = e^{−it}, and two consecutive factors of (z; q)_i are (1 − w)(1 + we^{−t}) = 1 − w(1 − e^{−t}) − w²e^{−t} with w = ze^{−2pt}, which lies in [−t, 1 + t]. So |(z; q)_i| ≤ 2e^{it/2} and |G(z)| ≤ 1 + 2/(1 − e^{−t/2}) ≤ 9/t.
+
+(b) By Lemma P159 (i), τ = τ^{(J)} satisfies τ(z) + (1 − z)τ(zq) = s(z) with s(z) = 2(−q)_J z^{−J}. Applied twice: τ(z) = s₂(z) + (z; q)₂·τ(zq²), with s₂(z) = s(z) − (1 − z)s(zq) and zq² = ze^{−2t}. Let δ′ = δ/2 and t ≤ min(δ′²/4, 1/4). For real w with δ′ ≤ |w| ≤ 1: (w; q)₂ = 1 − w²e^{−t} − w(1 − e^{−t}) lies between −t and 1 − (3/4)δ′² + t, so |(w; q)₂| ≤ θ = 1 − δ′²/2; and |s₂(w)| ≤ 6e^{J/4}δ′^{−J}·|(−q)_J|. Let P = ⌊log 2/(2t)⌋ and z_p = ze^{−2pt}, so |z_p| ≥ δ′ for p ≤ P. Then
+
+    |τ(z)| ≤ Σ_{p<P} θ^p·|s₂(z_p)| + θ^P·|τ(z_P)| ≤ (12e^{J/4}/δ′^{J+2})·|(−q)_J| + θ^P·(9/t + J·2^{J+1}δ′^{−J}),
+
+where |τ(z_P)| ≤ |G| + |P^{(J)}| was bounded by (a) and |(−q)_{j−1}| ≤ 2^{j−1}. θ^P ≤ e^{1/2}·e^{−δ′² log 2/(4t)}. For the last claim, (−q)_J = Π_{i≤J}(1 + (−1)^i e^{−it}) has ⌈J/2⌉ factors 1 − e^{−it} ≤ it and ⌊J/2⌋ factors ≤ 2.
+
+(c) |q^{en/2}| ≤ 1. With f(s) = −log(1 − e^{−s}) and g(s) = log(1 + e^{−s}), both decreasing: log(1/|(−q)_n|) = Σ_{j odd ≤ n} f(jt) − Σ_{j even ≤ n} g(jt). Σ_{j odd} f(jt) ≤ f(t) + (1/2t)∫₀^{nt} f, with f(t) ≤ log(2/t); Σ_{j even} g(jt) ≥ (1/2t)∫_{2t}^{nt} g ≥ (1/2t)∫₀^{nt} g − log 2. And f − g = −log(1 − e^{−2s}), ∫₀^u −log(1 − e^{−2s})ds = (π²/6 − Li₂(e^{−2u}))/2. So log|T_n| ≤ log(4/t) + h(nt)/t. h′(u) = −2u − ½log(1 − e^{−2u}) is decreasing and vanishes where y = e^{−2u} solves y² = 1 − y, y = 1/φ. With Li₂(1/φ) = π²/10 − log²φ (**classical**): h = −log²φ/4 + (π²/6 − π²/10 + log²φ)/4 = π²/60. The last bound is Li₂ ≥ 0. ∎
+
+*Remark.* The terms T_n(0) of f₀ alternate in sign at q = −e^{−t}, but the series has no exponential cancellation: an odd term is larger than its even neighbour by the factor x²/(1 − x), x = e^{−nt}, which is 2.89 at the maximum. Measured: t·log Σ|T_n| = 0.1810 and t·log|f₀| = 0.1774 at t = 0.005, against π²/60 = 0.1645. This is why bounds on the terms are enough in §4.
+
+---
+
+### [v166 §4] The expansion near q = −1
+
+**Theorem 158 (proved, given Lemma P160 and Theorem 157).** The statement of §0 item 4. Precisely: for r ≥ 1, even e ≥ 0 and J ≥ 0 there are C, t₀ with
+
+    |𝔉_B(2r − 1, e) + 2·Σ_{j=1}^{J} (−q)_{j−1} q^{j(1−r)} Φ(e − 2j)| ≤ C·t^{⌈J/2⌉−2}·e^{π²/(60t)}        (q = −e^{−t}, 0 < t ≤ t₀),
+
+and for odd d = 2k₀ − 1, even e ≥ 0 and J ≥ 0
+
+    |𝔉_A(d, e) − Σ_{0≤n<k₀} T_n(e)π_{k₀−n} − 2·Σ_{j=1}^{J} (−1)^{j−1}(−q)_{j−1} q^{j(1−k₀)} Φ^{≥k₀}(e + 2j)| ≤ C·t^{⌈J/2⌉−3}·e^{π²/(60t)}.
+
+*Proof.* Class B. Σ_n T_n(e)·q^{−jn} = Φ(e − 2j), so the left side is |Σ_n T_n(e)·τ^{(J)}(q^{r+n})|. Let A = J + 3, δ = e^{−A} and t ≤ 1/r. For (r + n)t ≤ A the point q^{r+n} is real with δ ≤ |q^{r+n}| ≤ 1. These are at most A/t terms, each at most (4/t)e^{π²/(60t)}·(C₁2^J J!·t^{⌈J/2⌉} + C₂t^{−1}e^{−c/t}) by Lemma P160 (b), (c). For (r + n)t > A put u = nt > J + 2. Then |τ^{(J)}(q^{r+n})| ≤ 9/t + J·2^{J+1}e^{J}e^{Ju} and |T_n| ≤ (4/t)e^{(π²/24 − u²)/t}; since −u² + Ju ≤ −2u and π²/24 − u ≤ −1.5, the term is at most (4/t)(9/t + J·2^{J+1}e^J)·e^{−1.5/t}·e^{−n}. The sum of both parts is the bound.
+
+Class A. By Theorem 157 the left side is |Σ_{n≥max(k₀,0)} T_n(e)·ω(q^{k₀−n})| with ω(q^k) = 2Σ_{j>J}(−1)^{j−1}(−q)_{j−1}q^{j(1−k)} for k ≤ 0. For i > J the factors 1 + q^i come in pairs (1 − e^{−it})(1 + e^{−(i+1)t}) < 1 with at most one factor ≤ 2 in front, so |(−q)_{j−1}| ≤ 2|(−q)_J| and |ω| ≤ 4|(−q)_J|/(1 − e^{−t}) ≤ (8/t)·2^J J!·t^{⌈J/2⌉}. And Σ_n |T_n(e)| ≤ (13/t²)·e^{π²/(60t)} by Lemma P160 (c): the terms with nt ≤ 2 are at most 3/t in number, the others are at most (4/t)e^{−1.5/t}e^{−n}. ∎
+
+**Corollary 33 (proved, given Theorem 158 and the hypothesis (H), which is Theorem 159 of v167).** (H): there are a, c > 0 with |f₀(−e^{−t})| ≥ c·t^a·e^{π²/(60t)} for small t, and ρ = f₁/f₀ is bounded there. Then
+
+    d259/f₀ = 2 − 2ρ + (4 − 6ρ)·t + O(t²).
+
+*Proof.* Take J with ⌈J/2⌉ − 2 − a ≥ 2. Φ(−2) = 2 + f₁ − f₀, Φ(−4) = (1 + 1/q)f₀ − f₁, Φ(−6) = 2 + q^{−2}Φ(−2) − Φ(−4) (Lemma P156), and every Φ(−2j) is a combination of f₀, f₁, 1 with coefficients bounded near q = −1, so |Φ(−2j)| ≤ C|f₀| under (H). The terms j ≥ 4 have (−q)_{j−1} = O(t²). The term j = 1 is 2f₀ − 2f₁ − 4. With 1 + q = t + O(t²), 1 + 1/q = −t + O(t²), (1 + q)(1 + q²) = 2t + O(t²): the term j = 2 is 2t·f₁ + O(t²)f₀ and the term j = 3 is −4t·(2f₁ − f₀) + O(t²)f₀ + O(t). ∎
+
+(H) holds: Theorem 159 of v167 proves |f₀| ≥ c·t^{1/2}e^{π²/(60t)} and ρ → −φ from the series of f₀ and f₁. So the corollary gives d259/f₀ → 2 + 2φ = 3 + √5 (Observation M42 (d) of v164) and the coefficient 4 + 6φ = 13.708 of t (Observation M43 of v165); both are in Corollary 34 of v167. Check of the corollary as it stands: (d259/f₀ − 2 + 2ρ − (4 − 6ρ)t)/t² = 207, 154, 139, 134 at t = 0.02, 0.01, 0.005, 0.0025.
+
+Numerics (`shifted.py`, part 3; (function − first J terms)/f₀):
+
+| function | t | J = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| d259 = 𝔉_B(1, 0) | 0.005 | 7.2·10⁻² | 8.8·10⁻² | 3.6·10⁻³ | 4.4·10⁻³ | 3.0·10⁻⁴ | 3.6·10⁻⁴ | 3.5·10⁻⁵ | 4.2·10⁻⁵ |
+| | 0.0025 | 3.5·10⁻² | 4.3·10⁻² | 8.6·10⁻⁴ | 1.1·10⁻³ | 3.5·10⁻⁵ | 4.3·10⁻⁵ | 2.0·10⁻⁶ | 2.5·10⁻⁶ |
+| d287 = 𝔉_B(1, 2) | 0.0025 | −3.1·10⁻³ | −1.6·10⁻² | −7.5·10⁻⁵ | −3.9·10⁻⁴ | −3.0·10⁻⁶ | −1.6·10⁻⁵ | −1.7·10⁻⁷ | −8.8·10⁻⁷ |
+| d346 = 𝔉_B(3, 0) | 0.0025 | −5.2·10⁻² | −4.4·10⁻² | −1.3·10⁻³ | −1.1·10⁻³ | −5.3·10⁻⁵ | −4.5·10⁻⁵ | −3.0·10⁻⁶ | −2.6·10⁻⁶ |
+| d61 = 𝔉_A(1, 0) | 0.0025 | −1.3·10⁻² | −1.0·10⁻² | −1.2·10⁻⁴ | −9.4·10⁻⁵ | −1.9·10⁻⁶ | −1.5·10⁻⁶ | −4.1·10⁻⁸ | −3.2·10⁻⁸ |
+
+The orders in t between t = 0.005 and 0.0025 are 1, 1, 2, 2, 3, 3, 4, 4 within 0.2 for all four. The bounds of Lemma P160 were checked at t = 0.02, 0.01, 0.005: max |T_n| is 0.0027 to 0.011 times (4/t)e^{π²/(60t)}, t·|G(z)| ≤ 0.11, and |τ^{(J)}(z)|/|(−q)_J| stays bounded for |z| ≥ 0.5, J ≤ 6 (largest value 1.3·10³, at z = −0.5, J = 5, t = 0.01; 882 at t = 0.005).
+
+*Remarks.* 1. The bounds lose two or three powers of t against what the numbers show. Since the statement holds for every J, the error after J terms is in fact of the size of the next term: O(t^{⌈J/2⌉})·(|f₀| + |f₁| + 1) plus O(t^K·e^{π²/(60t)}) for every K.
+
+2. **Interpretation.** Near q = −1 a member of either class is A(q)·f₀ + B(q)·f₁ + C(q), where A, B, C are series Σ_j (−q)_{j−1}·(Laurent polynomial). Such a series has a value at every root of unity of even order, where it terminates, and an expansion in powers of t around it, but for the class (1, 1, 2) no value inside the disc. This is what the census records as "R type": the exponent 1/60 of f₀ and f₁, and power-series corrections to an exact law. It also fits the count of v163: no relation with polynomial coefficients of degree ≤ 8.
+
+3. In the class (1, −1, 2) the same expansion comes from a convergent series, in the class (1, 1, 2) from a divergent one. The difference is the direction of the shift: π_{k₀−n} runs to k → −∞, where the series in 1/z converges, and σ_{r+n} to r → +∞, where it does not.
+
+*From `docs/addendum-v167.md`, notation; text unchanged.*
+
+Notation of v166: Φ(e) = Σ_n T_n(e), T_n(e) = q^{n²+en/2}/(−q)_n, f₀ = Φ(0), f₁ = Φ(2); 𝔉_B(2r − 1, e), 𝔉_A(2k₀ − 1, e); q = −e^{−t}, 0 < t ≤ 1; h(u) = −u² + (π²/6 − Li₂(e^{−2u}))/4; φ = (1 + √5)/2. Here also a_n = |T_n(0)|, x_n = e^{−nt}, u* = (log φ)/2, x* = e^{−u*} = φ^{−1/2} = 0.78615, R(y) = y²/(1 − y), R* = R(x*) = 2.89005.
+
+*From `docs/addendum-v167.md`, §1–§3; text unchanged.*
+
+### [v167 §1] The terms of f₀ at q = −1
+
+**Lemma P161 (proved).** The statements of §0 item 1; in (e), 0 < ε ≤ ½.
+
+*Proof.* (a) (−q)_n = Π_{j≤n}(1 + (−1)^j e^{−jt}) > 0, and q^{n²+en/2} = (−1)^{n²+en/2}e^{−(n²+en/2)t} with n² ≡ n mod 2.
+
+(b) The upper bound is Lemma P160 (c) of v166. For the lower bound, with f(s) = −log(1 − e^{−s}) and g(s) = log(1 + e^{−s}) as there: Σ_{j odd ≤ n} f(jt) ≥ (1/2t)∫_t^{nt} f, and ∫₀^t f ≤ ∫₀^t −log(s/2)ds = t·log(2e/t); Σ_{j even ≤ n} g(jt) ≤ (1/2t)∫₀^{nt} g. So log(1/(−q)_n) ≥ (1/2t)∫₀^{nt}(f − g) − ½·log(2e/t).
+
+(c) a_{2p+1}/a_{2p} = e^{−(4p+1)t}/(1 − e^{−(2p+1)t}).
+
+(d) h′(u) = −2u − ½·log(1 − e^{−2u}), h″(u) = −2 − e^{−2u}/(1 − e^{−2u}), and h′(u*) = 0, h(u*) = π²/60 (v166).
+
+(e) By (b) and (d), a_n ≤ (4/t)·e^{π²/(60t)}·e^{−(nt−u*)²/t}. The k-th n on either side has |nt − u*| ≥ ε + kt, so e^{−(nt−u*)²/t} ≤ e^{−ε²/t}·e^{−2εk}, and 2/(1 − e^{−2ε}) ≤ 2/ε. ∎
+
+---
+
+### [v167 §2] f₀ and f₁
+
+**Theorem 159 (proved, given Lemma P161 and Lemma P160 (c) of v166).** The statement of §0 item 2.
+
+*Proof.* Let 0 < η < (R* − 1)/2. Choose ε in (0, u*/2) with e^ε ≤ 1 + η and |e^s·R(x*e^{s′}) − R*| ≤ η for |s|, |s′| ≤ ε. Let t ≤ ε/4 and 𝒫 = {p ≥ 0 : |2pt − u*| ≤ ε − t}; for p in 𝒫 both n = 2p and n = 2p + 1 have |nt − u*| ≤ ε. Put E = Σ_{p∈𝒫} a_{2p} and O = Σ_{p∈𝒫} a_{2p+1}. By Lemma P161 (c), |O − R*·E| ≤ η·E.
+
+Every n outside these pairs has |nt − u*| > ε − 2t ≥ ε/2. So, by (a) and (e),
+
+    f₀ = E − O + ρ₀,        f₁ = Σ_{p∈𝒫}(a_{2p}x_{2p} + a_{2p+1}x_{2p+1}) + ρ₁,        |ρ₀|, |ρ₁| ≤ S = (16/(εt))·e^{(π²/60 − ε²/4)/t},
+
+and the sum in f₁ lies between x*e^{−ε}(E + O) and x*e^{ε}(E + O). There is p* with |2p*t − u*| ≤ t, and p* is in 𝒫. With K = 1 + x*/(2(1 − x*)), h(u) ≥ π²/60 − K(u − u*)² for |u − u*| ≤ u*/2, so by (b) E ≥ a_{2p*} ≥ (t/2e)^{1/2}e^{−K}·e^{π²/(60t)}. Hence S/E ≤ C·t^{−3/2}e^{−ε²/(4t)} → 0.
+
+So f₀/E lies in [1 − R* − η − S/E, 1 − R* + η + S/E] and f₁/E in [x*e^{−ε}(1 + R* − η), x*e^{ε}(1 + R* + η) + S/E]. Since R* − 1 − η > (R* − 1)/2, f₀/E ≤ −(R* − 1)/4 for small t; with the bound for E this is the lower bound in (ii), and the upper bound is Σ|T_n(0)| ≤ (13/t²)e^{π²/(60t)} from the proof of Theorem 158. All limit points of f₁/f₀ lie between the extreme quotients of the two intervals, and for η → 0 these tend to x*(1 + R*)/(1 − R*) = x*(1 − x* + x*²)/(1 − x* − x*²). With x*² = φ − 1 this is x*(φ − x*)/(2 − φ − x*), and x*(φ − x*) + φ(2 − φ − x*) = −x*² + 2φ − φ² = 0. So the limit is −φ. ∎
+
+*Remarks.* 1. The mechanism: at q = −1 the terms of f₀ alternate, but an odd term is R* = 2.89 times its even neighbour at the maximum, which sits at e^{−2nt} = 1/φ. f₀ is (1 − R*) times the sum of the even terms, f₁ is x*(1 + R*) times it.
+
+2. The true size is |f₀| ∼ 0.93·t^{−1/2}e^{π²/(60t)} (v164; here |f₀|·t^{1/2}e^{−π²/(60t)} = 0.932, 0.932, 0.932 at the three values of t). The bounds of (ii) lose a power of t on each side; a sharp constant needs the second-order term of log a_n, which was not done.
+
+3. The asymptotics of f₀, f₁ at roots of unity should be classical, through the mock theta conjectures (**classical**, from memory; not looked up). The proof here uses only the series.
+
+---
+
+### [v167 §3] The twelve functions
+
+**Corollary 34 (proved, given Theorems 157, 158 of v166 and Theorem 159).** The statement of §0 item 3.
+
+*Proof.* Φ(e) + Φ(e + 2) = 2 + q^{1+e/2}Φ(e + 4) (Lemma P156) and Theorem 159 give, since 1/f₀ → 0, λ(e + 4) = (−1)^{1+e/2}(λ(e) + λ(e + 2)) and, read downwards, λ(e) = (−1)^{1+e/2}λ(e + 4) − λ(e + 2). From λ(0) = 1, λ(2) = −φ: λ(4) = −(1 − φ) = 1/φ, λ(6) = −φ + 1/φ = −1, λ(−2) = λ(2) − λ(0) = −φ². In particular Φ(e)/f₀ is bounded near q = −1 for every even e.
+
+(i) Theorem 159 is the hypothesis (H) of Corollary 33 of v166, with a = ½. So d259/f₀ = 2 − 2ρ + (4 − 6ρ)t + O(t²) with ρ = f₁/f₀ → −φ.
+
+(ii) Take J = 9 in Theorem 158. The errors are O(t^{3}e^{π²/(60t)}) and O(t^{2}e^{π²/(60t)}), which is O(t^{3/2})·|f₀| by Theorem 159 (ii). The terms with 2 ≤ j ≤ 9 contain (−q)_{j−1} = O(t) and a function Φ(e ∓ 2j), or Φ(e + 2j) minus k₀ terms T_n with |T_n| ≤ (2/t)^n; divided by f₀ they are O(t). The first sum in the formula for 𝔉_A has k₀ terms, each at most (2/t)^n·(9/t) by Lemma P160 (a) of v166; divided by f₀ it tends to 0. What is left is the term j = 1: −2q^{1−r}Φ(e − 2) for 𝔉_B and 2q^{1−k₀}Φ(e + 2), up to k₀ terms T_n, for 𝔉_A.
+
+(iii) The limits in (ii) are not 0 for the twelve functions, and t·log|f₀| → π²/60 by Theorem 159 (ii). ∎
+
+Numerics (`limits.py`; 𝔉/f₀):
+
+| function | t = 0.01 | 0.005 | 0.0025 | extrapolated | limit |
+| --- | --- | --- | --- | --- | --- |
+| d259 = 𝔉_B(1, 0) | 5.39523 | 5.31138 | 5.27280 | 5.23646 | 2φ² = 5.23607 |
+| d287 = 𝔉_B(1, 2) | −2.01252 | −2.00622 | −2.00310 | −2.00000 | −2 |
+| d316 = 𝔉_B(1, 4) | 3.33548 | 3.28353 | 3.25931 | 3.23627 | 2φ = 3.23607 |
+| d346 = 𝔉_B(3, 0) | −5.52649 | −5.37312 | −5.30284 | −5.23683 | −2φ² |
+| d376 = 𝔉_B(3, 2) | 2.15268 | 2.07207 | 2.03512 | 2.00039 | 2 |
+| d404 = 𝔉_B(3, 4) | −3.41671 | −3.32173 | −3.27789 | −3.23648 | −2φ |
+| d61 = 𝔉_A(1, 0) | −3.29704 | −3.26600 | −3.25090 | −3.23608 | −2φ |
+| d81 = 𝔉_A(1, 2) | 1.29232 | 1.26364 | 1.24972 | 1.23608 | 2/φ = 1.23607 |
+| d101 = 𝔉_A(1, 4) | −2.06215 | −2.03052 | −2.01513 | −2.00001 | −2 |
+| d124 = 𝔉_A(3, 0) | 3.30469 | 3.26983 | 3.25281 | 3.23608 | 2φ |
+| d147 = 𝔉_A(3, 2) | −1.26305 | −1.24943 | −1.24272 | −1.23607 | −2/φ |
+| d170 = 𝔉_A(3, 4) | 2.06670 | 2.03284 | 2.01630 | 2.00001 | 2 |
+
+(extrapolation: two Richardson steps, assuming an expansion in powers of t).
+
+*Remarks.* 1. The constants are those of the term j = 1. The next terms give the corrections in t, as in Corollary 33 of v166 for d259.
+
+2. **What did not work:** nothing was tried that failed. A first comparison with a linear extrapolation gave differences up to 3.5·10⁻³ (d346); with the second step they are below 8·10⁻⁴.
+
+---
+
+## Part 6. Every root of even order: the expansion, the limits Λ_e(ζ), the monodromy, and Schur's polynomials (Lemmas P162 to P164, Theorems 160 to 162, 164, Corollaries 35, 37)
+
+v168: the bounds and the limits. v169 §1–§2: the limits form an eigenvector of a matrix over ℤ[ζ]. v170: the closed form, from Lemma P88 of v107.
+
+*From `docs/addendum-v168.md`, notation; text unchanged.*
+
+Notation of v166, v167: Φ(e) = Σ_n T_n(e), T_n(e) = q^{n²+en/2}/(−q)_n; G, σ_r = G(q^r), π_k = G(−q^k); P^{(J)}(z) = −2Σ_{j≤J}(−q)_{j−1}q^j z^{−j}, τ^{(J)} = G − P^{(J)}; 𝔉_B(2r − 1, e) = Σ_n T_n(e)σ_{r+n}, 𝔉_A(2k₀ − 1, e) = Σ_n T_n(e)π_{k₀−n}. Here ζ is a primitive root of unity of even order N = 2M, q = ζ·e^{−t} with 0 < t ≤ t₀, and
+
+- 𝓡 = {z : z^N ∈ [0, 1]} (N segments from 0 to the N-th roots of unity); q^k and −q^k lie in 𝓡 for k ≥ 0;
+- ν(J) = the number of 1 ≤ i ≤ J with i ≡ M mod N (the factors 1 + q^i of (−q)_J that are small);
+- h_N(u) = −u² + (π²/6 − Li₂(e^{−Nu}))/N², u_N = (log φ)/N, x_N = e^{−u_N} = φ^{−1/N};
+- E = Σ_{b≥0} T_{Nb}(0), the part of f₀ with n ≡ 0 mod N;
+- Λ_e(ζ) = Σ_{c=0}^{N−1} ζ^{c²+ec/2}·x_N^{2c+e/2}/(−ζx_N; ζ)_c for even e ≥ 0.
+
+For N = 2 these are h, u*, x* of v167, E is the sum of the even terms, Λ₀ = 1 − R* and Λ₂ = x*(1 + R*).
+
+*From `docs/addendum-v168.md`, §1–§5; text unchanged.*
+
+### [v168 §1] Bounds at q = ζe^{−t}
+
+**Lemma P162 (proved).** Let Nt ≤ 1 and K = 2^{N−1}N².
+
+(a) For z in 𝓡 and i ≥ 0: |(z; q)_i| ≤ C₀ = 2^N·e^{2K/N}. Hence |G(z)| ≤ (1 + 2C₀)/t for z in 𝓡.
+
+(b) |(−q)_J| ≤ 2^J·(Jt)^{ν(J)}, and |(−q)_j| ≤ C₀·|(−q)_J| for j ≥ J.
+
+(c) Let J ≥ 0 and 0 < δ ≤ 1. There are C₁, C₂, c, t₀ > 0 with |τ^{(J)}(z)| ≤ C₁·|(−q)_J| + C₂·t^{−1}e^{−c/t} for 0 < t ≤ t₀ and z in 𝓡 with |z| ≥ δ.
+
+(d) There is C_N with |log|(−q)_n| − (1/(Nt))·∫₀^{nt} log(1 − e^{−Ns})ds| ≤ C_N + log(1/t) for all n and t ≤ ½. So e^{−C_N}·t·e^{h_N(nt)/t} ≤ |T_n(0)| ≤ (e^{C_N}/t)·e^{h_N(nt)/t}, and |T_n(e)| ≤ |T_n(0)| for e ≥ 0. h_N″ ≤ −2, h_N′(u_N) = 0, h_N(u_N) = π²/(15N²), h_N(u) ≤ π²/(6N²) − u².
+
+*Proof.* (a) Π_{l<N}(1 − zζ^l) = 1 − z^N. As in step (1) of Theorem 156 of v165, |(z; q)_N − (1 − z^N)| ≤ 2^{N−1}·Σ_{l<N}|z|(1 − e^{−lt}) ≤ K·t·|z| for |z| ≤ 1. For z in 𝓡 the points zq^{bN} = ze^{−bNt} are in 𝓡, so |1 − (zq^{bN})^N| ≤ 1 and |(z; q)_{bN}| ≤ Π_{b′<b}(1 + Kt·e^{−b′Nt}) ≤ exp(Kt/(1 − e^{−Nt})) ≤ e^{2K/N}. Fewer than N factors of modulus ≤ 2 remain. The formula G(z) = 1 + z·Σ_i (−q)^i(z; q)_i (Lemma P160 (a) of v166; its proof uses only |q| < 1) and |(−q)^i| = e^{−it} give the bound for G.
+
+(b) For i ≡ M mod N, |1 + q^i| = 1 − e^{−it} ≤ Jt. And (−q)_j/(−q)_J = (−q^{J+1}; q)_{j−J} with −q^{J+1} in 𝓡.
+
+(c) τ = τ^{(J)} satisfies τ(z) + (1 − z)τ(zq) = s(z), s(z) = 2(−q)_J z^{−J} (Lemma P159 (i)). Applied N times: τ(z) = Σ_{l<N} (−1)^l (z; q)_l·s(zq^l) + (z; q)_N·τ(zq^N), and zq^N = ze^{−Nt}. Let δ′ = δ/2 and t ≤ δ′^N/(2K). For w in 𝓡 with δ′ ≤ |w| ≤ 1: |(w; q)_N| ≤ 1 − |w|^N + Kt ≤ θ = 1 − δ′^N/2, and the sum over l is at most 2N·C₀e^{J}δ′^{−J}·|(−q)_J|. With P = ⌊log 2/(Nt)⌋ steps, |ze^{−pNt}| ≥ δ′ for p ≤ P, and
+
+    |τ(z)| ≤ (4N·C₀e^{J}/δ′^{J+N})·|(−q)_J| + θ^P·((1 + 2C₀)/t + J·2^J δ′^{−J}),        θ^P ≤ e·exp(−δ′^N log 2/(2Nt)).
+
+(d) Let F_c(s) = log|1 + ζ^c e^{−s}|, so log|(−q)_n| = Σ_c Σ_{j≤n, j≡c} F_c(jt). For c ≢ M, F_c is bounded on [0, ∞) and of bounded variation, |F_c′| ≤ e^{−s}/m with m = min over c ≢ M and 0 ≤ w ≤ 1 of |1 + ζ^c w| > 0. Comparing F_c(jt) with its mean over [jt, (j + N)t] gives |Σ_{j≡c, j≤n} F_c(jt) − (1/(Nt))∫₀^{nt} F_c| ≤ Var F_c + 2·sup|F_c|. For c = M, −F_M(s) = −log(1 − e^{−s}) is positive and decreasing, and as in Lemma P161 (b) the sum over j ≡ M differs from (1/(Nt))∫₀^{nt} by at most log(2/t) + 1. And Σ_c F_c(s) = log|Π_c (1 + ζ^c e^{−s})| = log(1 − e^{−Ns}). −(1/N)∫₀^u log(1 − e^{−Ns})ds = (π²/6 − Li₂(e^{−Nu}))/N². h_N′(u) = −2u − (1/N)log(1 − e^{−Nu}) vanishes where y = e^{−Nu} solves y² = 1 − y, and with Li₂(1/φ) = π²/10 − log²φ: h_N(u_N) = −log²φ/N² + (π²/15 + log²φ)/N². ∎
+
+---
+
+### [v168 §2] The expansion
+
+**Theorem 160 (proved, given Lemma P162 and Theorem 157 of v166).** The statement of §0 item 2.
+
+*Proof.* The proof of Theorem 158 of v166, with Lemma P162 in place of Lemma P160. Class B: the left side is |Σ_n T_n(e)·τ^{(J)}(q^{r+n})|, and q^{r+n} is in 𝓡. With A = J + 3 and δ = e^{−A}: the at most A/t terms with (r + n)t ≤ A are each at most (e^{C_N}/t)e^{π²/(15N²t)}·(C₁2^J J^{ν(J)}t^{ν(J)} + C₂t^{−1}e^{−c/t}); for the others, u = nt > J + 2, |τ^{(J)}| ≤ (1 + 2C₀)/t + J·2^J e^J e^{Ju} and |T_n| ≤ (e^{C_N}/t)e^{(π²/(6N²) − u²)/t}, which is summable as there. Class A: |ω(q^k)| ≤ 2·Σ_{j>J} |(−q)_{j−1}|e^{−jt} ≤ (4C₀/t)·|(−q)_J| by (b), and Σ_n |T_n(e)| ≤ (C/t²)·e^{π²/(15N²t)} by (d). ∎
+
+---
+
+### [v168 §3] The fifth-order family at ζ
+
+**Theorem 161 (proved, given Lemma P162).** The statement of §0 item 3.
+
+*Proof.* Let 0 < ε₀ < u_N/2. For b ≥ 0 put y = e^{−Nbt} = q^{Nb}.
+
+*The ratios inside a block.* T_{Nb+c}(e)/T_{Nb}(0) = y^{2c+e/2}·q^{c²+ec/2}/Π_{j=1}^{c}(1 + yq^j) = A_{c,e}(y, t). For x_Ne^{−ε₀} ≤ y ≤ x_Ne^{ε₀} and 0 ≤ t ≤ t₁ the factors 1 + yζ^je^{−jt} are bounded away from 0 (for j ≡ M because y < 1), so A_{c,e} is continuous there, and Σ_{c<N} A_{c,e}(x_N, 0) = Λ_e(ζ).
+
+*The ratio of blocks.* T_{N(b+1)}(0)/T_{Nb}(0) = e^{−(2b+1)N²t}/D with D = Π_{j=1}^{N}(1 + yζ^je^{−jt}). At t = 0, D = 1 − y^N ≥ d = 1 − e^{Nε₀}/φ > 0, and |D − (1 − y^N)| ≤ Kt. So |arg(T_{N(b+1)}(0)/T_{Nb}(0))| ≤ 2Kt/d for small t.
+
+*The window.* Let η > 0. Choose ε ≤ ε₀ with |Σ_c A_{c,e}(y, t) − Λ_e| ≤ η for |log(y/x_N)| ≤ ε, t ≤ ε, and with κ = 5Kε/(Nd) ≤ 1. Let t ≤ ε/(4N) and 𝒫 = {b : |Nbt − u_N| ≤ ε − Nt}. The set 𝒫 has at most 2ε/(Nt) + 1 elements, so the arguments of the numbers T_{Nb}(0), b in 𝒫, lie in an arc of length κ, and E_w = Σ_{b∈𝒫} T_{Nb}(0) satisfies |E_w| ≥ cos κ·Σ_{b∈𝒫}|T_{Nb}(0)|. Hence
+
+    |Σ_{b∈𝒫} Σ_{c<N} T_{Nb+c}(e) − Λ_e·E_w| ≤ η·Σ_{b∈𝒫}|T_{Nb}(0)| ≤ (η/cos κ)·|E_w|.
+
+*Outside.* Every n = Nb + c with b outside 𝒫 has |nt − u_N| > ε/2. By Lemma P162 (d), as in Lemma P161 (e), these terms add up to at most S = (4e^{C_N}/(εt))·e^{(π²/(15N²) − ε²/4)/t} in absolute value, for every e ≥ 0. There is b* in 𝒫 with |Nb*t − u_N| ≤ Nt, so |E_w| ≥ cos κ·|T_{Nb*}(0)| ≥ c′·t·e^{π²/(15N²t)}, and S/|E_w| → 0.
+
+So E/E_w → 1, which is (i) together with Σ_n |T_n(e)| ≤ (C/t²)e^{π²/(15N²t)}; and limsup |Φ(e)/E − Λ_e| ≤ η/cos κ for every η, which is (ii). (iii) follows from Φ(e) = 2 + q^{1+e/2}Φ(e + 4) − Φ(e + 2) (Lemma P156) and 1/E → 0. ∎
+
+*Remarks.* 1. At a fixed residue of n mod N the terms of f₀ have a slowly turning phase, and the N residues contribute in the fixed proportions A_{c,0}(x_N, 0). There is no cancellation inside a residue class; between the classes there is, and Λ_e(ζ) measures what is left.
+
+2. For 5 | N one of Λ₀, Λ₂ is 0 (Observation M45), and that function is exponentially smaller than E: at ζ = e(1/10), |f₁/E| = 1.3·10⁻², 3·10⁻⁴ and below 5·10⁻⁵ at t = 0.002, 0.001, 0.0005. The theorem does not give its size then.
+
+3. The values Λ₂/Λ₀ are, up to roots of unity, φ or 1/φ. This is the behaviour of the Rogers–Ramanujan continued fraction at roots of unity (**classical**, from memory), as one expects from the mock theta conjectures. Here it comes out of the series alone.
+
+---
+
+### [v168 §4] The two classes at ζ
+
+**Corollary 35 (proved, given Theorems 160, 161).** The statement of §0 item 4.
+
+*Proof.* Take J = 5N, so ν(J) = 5. By Theorem 160 and Theorem 161 (i) the errors are O(t)·|E|. A term with M < j ≤ J has (−q)_{j−1} = O(t) by Lemma P162 (b), and Φ(e ∓ 2j)/E is bounded by Theorem 161 (iii). For j ≤ M: (−q)_{j−1} → (−ζ; ζ)_{j−1}, q^{j(1−r)} → ζ^{j(1−r)}, Φ(e ∓ 2j)/E → λ_{e∓2j}. In class A the sum of Theorem 157 has Φ^{≥k₀} in place of Φ, which differs by k₀ terms T_n with |T_n| ≤ 1/|(−q)_n| ≤ (C/t)^n, and there are k₀ more terms T_n(e)π_{k₀−n} with |π_k| ≤ (1 + 2C₀)/t (Lemma P162 (a); −q^k is in 𝓡); divided by E these tend to 0. The statement on t·log|𝔉| follows from Theorem 161 (i) and |𝔉| ≤ C|E| + (error). The identity of the Λ_e is Theorem 161 (ii) in Lemma P156. ∎
+
+At ζ = −1 the limits are those of Corollary 34 of v167 times Λ₀ = 1 − R* (checked).
+
+Numerics at ζ = i (`evenroots.py`, part 4; 𝔉/E):
+
+| function | t = 0.002 | 0.001 | 0.0005 | extrapolated | constant |
+| --- | --- | --- | --- | --- | --- |
+| d259 | −14.856 − 0.451i | −14.607 − 0.441i | −14.490 − 0.436i | −14.3783 − 0.4315i | −14.3776 − 0.4315i |
+| d287 | 5.428 + 3.581i | 5.409 + 3.570i | 5.399 + 3.564i | 5.3899 + 3.5589i | 5.3899 + 3.5589i |
+| d346 | 18.708 − 14.272i | 18.446 − 14.049i | 18.322 − 13.944i | 18.2039 − 13.8449i | 18.2032 − 13.8442i |
+| d61 | −14.890 + 8.541i | −14.766 + 8.497i | −14.704 + 8.476i | −14.6443 + 8.4543i | −14.6443 + 8.4543i |
+| d147 | −17.871 − 8.250i | −17.705 − 8.185i | −17.624 − 8.154i | −17.5439 − 8.1228i | −17.5439 − 8.1228i |
+
+All twelve are in `run_log.txt`; the largest relative difference after extrapolation is 7·10⁻⁵ at ζ = i, 1·10⁻⁴ at e(1/6) and 6·10⁻⁴ at e(3/8) (t = 0.001, 0.0005, 0.00025 for the last two).
+
+---
+
+### [v168 §5] The finite sums
+
+**Observation M45 (verified here; proved in part: (a) by Theorem 162 of v169 and Theorem 164 of v170, see §0).** The statement of §0 item 5.
+
+| ζ | Λ₀ | Λ₂ | Λ₂/Λ₀ |
+| --- | --- | --- | --- |
+| −1 | −1.8901 | 3.0582 | −φ |
+| i | 4.4429 + 0.1333i | −0.0824 + 2.7459i | i/φ |
+| e(1/6) | −2.0773 + 5.0883i | 3.3653 − 0.4605i | −0.30902 − 0.53523i = e(−1/3)/φ |
+| e(1/8) | 1.6615 − 3.5738i | 2.1879 + 5.9899i | −1.14412 + 1.14412i = e(3/8)·φ |
+| e(1/10) | 3.7160 + 7.5401i | 0 | 0 |
+| e(3/10) | 0 | 6.3822 − 5.4707i | |
+| e(1/12) | −4.7329 − 1.0622i | 5.7727 + 5.3173i | −1.40126 − 0.80902i = e(−5/12)·φ |
+
+Theorem 161 numerically, Φ(e)/E at t = 0.0005 against Λ_e for e = 0, 2, 4: at ζ = i, 4.4428 + 0.1337i, −0.0827 + 2.7461i, 2.8812 − 4.3623i against 4.4429 + 0.1333i, −0.0824 + 2.7459i, 2.8792 − 4.3605i; the differences fall linearly in t. At the five roots tested the smaller of the two differences to Λ_e (the value at t = 0.0005, and the value after one extrapolation step) is between 3·10⁻⁷ and 4·10⁻⁴ of the largest Λ_e; at t = 0.0005 without extrapolation it is up to 5·10⁻⁴ at ζ = i (e = 4). Lemma P162 (d): log|T_n(0)| − h_N(nt)/t lies between −0.40·log(1/t) and 0.44·log(1/t) for all n at these roots (t = 0.002, 0.001, 0.0005).
+
+The smallest modulus among the twelve constants of Corollary 35, over the primitive roots of order N: 2.34, 6.46, 13.2, 20.8, 13.8, 17.6, 20.1, 7.55, 20.9, 8.90 for N = 2, 4, …, 20.
+
+*From `docs/addendum-v169.md`, notation; text unchanged.*
+
+Notation of v166 to v168: Φ(e) = Σ_n T_n(e), T_n(e) = q^{n²+en/2}/(−q)_n, f₀ = Φ(0), f₁ = Φ(2); ζ a primitive root of unity of even order N = 2M, written ζ = e(h/N); Λ_e(ζ) = Σ_{c<N} ζ^{c²+ec/2}x^{2c+e/2}/(−ζx; ζ)_c with x = φ^{−1/N}; E = Σ_b T_{Nb}(0); ν(J); φ = (1 + √5)/2. Here also
+
+- λ_k = Λ_{2k}(ζ) for k ≥ 0; the step matrices S_k = [[0, 1], [ζ^{−(k+1)}, ζ^{−(k+1)}]] and the monodromy 𝑴(ζ) = S_{N−1}⋯S₁S₀, a matrix over ℤ[ζ];
+- the fourth class 𝔉_C(d, e) = Σ_{m,n≥0} q^{(m²+2mn+2n²+dm+en)/2}·(−q)_m/(−q)_n, d odd, e even; in the census d262, d290, d319 = 𝔉_C(1, e) and d349, d379, d407 = 𝔉_C(3, e) for e = 0, 2, 4;
+- ψ_d = Σ_{m≥0} q^{m(m+d)/2}(−q)_m; ψ₁ is the fifth-order mock theta function ψ₁(q), and ψ₃ = ψ₀(q)/q.
+
+*From `docs/addendum-v169.md`, §1–§2; text unchanged.*
+
+### [v169 §1] The monodromy
+
+**Lemma P163 (proved, given Corollary 35 of v168).** The statements of §0 item 1.
+
+*Proof.* (a) In the sum for Λ_{e+2N} the exponent of ζ grows by Nc and that of x by N, and x^N = 1/φ.
+
+(b) By Corollary 35, λ_k + λ_{k+1} = ζ^{1+k}λ_{k+2} for k ≥ 0, that is (λ_{k+1}, λ_{k+2})ᵀ = S_k(λ_k, λ_{k+1})ᵀ. So (λ_N, λ_{N+1})ᵀ = 𝑴·(λ₀, λ₁)ᵀ, and by (a) this is v/φ. If v = 0 then λ_k = 0 for all k ≥ 0. But λ_k = x^k·Σ_{c<N} ζ^{kc}·w_c with w_c = ζ^{c²}x^{2c}/(−ζx; ζ)_c, and the vanishing of these sums for k = 0, …, N − 1 forces w_c = 0 for all c, while w₀ = 1.
+
+(c) det S_k = −ζ^{−(k+1)}, so det 𝑴 = (−1)^N ζ^{−N(N+1)/2} = (ζ^M)^{−(N+1)} = −1. ∎
+
+**Theorem 162 (proved, given Lemma P163 and Theorem 161 of v168).** The statement of §0 item 2.
+
+*Proof.* (i) √5 is not in ℚ(ζ) when 5 ∤ N (**classical**: 5 is unramified in ℚ(ζ_N) and ramified in ℚ(√5)). If Λ₂ = 0, then Λ₀ ≠ 0 and the first row of 𝑴v = v/φ gives 𝑴₁₁ = 1/φ, a number of ℚ(ζ). If Λ₀ = 0, the second row gives 𝑴₂₂ = 1/φ. The rest is Theorem 161: f₀/E → Λ₀ and f₁/E → Λ₂ with |E| ≥ c·t·e^{π²/(15N²t)}.
+
+(ii) The first row of 𝑴v = v/φ; 𝑴₁₂ ≠ 0 since otherwise 𝑴₁₁ = 1/φ.
+
+(iii) Extend λ_k to all integers by the recurrence. Then λ_{k+N} = λ_k/φ for all k, since both sides solve the recurrence, whose coefficients have period N, and agree at k = 0, 1. Put c_j = (−1)^{j−1}ζ^{j(j−1)/2}·λ_{1−j}. From λ_{−1−j} = ζ^{−j}λ_{1−j} − λ_{−j}:
+
+    c_{j+2} = (−1)^{j+1}ζ^{(j+1)(j+2)/2}·(ζ^{−j}λ_{1−j} − λ_{−j}) = ζ^{j+1}·(c_j + c_{j+1}),
+
+which is the recurrence for the root ζ̄ = ζ^{−1}. And c_{j+N} = (−1)^N ζ^{jN+N(N−1)/2}·φ·c_j = −φ·c_j, since ζ^{N(N−1)/2} = (ζ^M)^{N−1} = −1. So (c₀, c₁) = (−Λ₂(ζ), Λ₀(ζ)) is an eigenvector of 𝑴(ζ̄) for the eigenvalue −φ. The eigenvector of 𝑴(ζ̄) for 1/φ is (Λ₀(ζ̄), Λ₂(ζ̄)), the complex conjugate of v, with the ratio ρ(ζ)‾ = (1/φ − 𝑴₁₁(ζ̄))/𝑴₁₂(ζ̄). Applying σ, which fixes the entries of 𝑴(ζ̄), gives the ratio of the eigenvector for −φ: σ(ρ(ζ)‾) = c₁/c₀ = −1/ρ(ζ). ∎
+
+*Remark.* (iii) is consistent with ρ = φ^s·(root of unity) only for odd s. It does not give |ρ|; that is Observation M46.
+
+---
+
+### [v169 §2] The pattern
+
+**Observation M46 (verified here by exact computation; proved, given Theorem 164 of v170, which is this statement).** The statement of §0 item 3.
+
+`psi_star/v169/schur_c.py`, part 1, computes 𝑴(ζ) in ℚ(ζ_N) (polynomials modulo the cyclotomic polynomial, python-flint) for N = 2, 4, …, 40 and all h prime to N, 173 roots:
+
+- det 𝑴 = −1 and trace 𝑴 = −1 (as proved);
+- for 5 ∤ N (137 roots): 𝑴₁₂ ≠ 0, 𝑴₂₁ ≠ 0; (1/φ − 𝑴₁₁)·(1/φ − 𝑴₁₁)‾ = φ^{−2(N/5)}·𝑴₁₂·𝑴₁₂‾ exactly, which is |ρ| = φ^{−(N/5)}; the relation (iii) exactly; and in floats ρ·φ^{(N/5)} = e(a) with N·a an integer (to 4·10⁻¹⁵);
+- for 5 | N (36 roots): 𝑴 has entries in ℚ(ζ), is triangular, and its diagonal entries are roots of X² + X − 1; the entry 1/φ stands in the first place and 𝑴₂₁ = 0 for h ≡ ±1 mod 5 (so Λ₂ = 0), in the second place with 𝑴₁₂ = 0 for h ≡ ±2 mod 5 (so Λ₀ = 0).
+
+| ζ | (N/5) | ρ(ζ) = Λ₂/Λ₀ |
+| --- | --- | --- |
+| −1 | −1 | φ·e(1/2) = −φ |
+| i | 1 | e(1/4)/φ |
+| e(1/6) | 1 | e(−1/3)/φ |
+| e(1/8), e(3/8) | −1 | φ·e(3/8), φ·e(1/8) |
+| e(1/12), e(5/12) | −1 | φ·e(−5/12), φ·e(−1/12) |
+| e(1/14), e(3/14), e(5/14) | 1 | e(2/7)/φ, e(−1/7)/φ, e(3/7)/φ |
+
+*Remarks.* 1. The ratios r_k = λ_{k+1}/λ_k satisfy 1 + r_k = ζ^{1+k}·r_k·r_{k+1}, the recurrence of the tails of the Rogers–Ramanujan continued fraction at q = ζ. Schur (1917) evaluated that continued fraction at roots of unity: it converges exactly for 5 ∤ N, to a root of unity times φ^{±1} with the sign given by (N/5) (**classical**, from memory; not looked up, and the exact form of his statement was not compared). (a) and (b) are what one expects from it. A proof from the series is in v170: Schur's polynomial identities (Lemma P88 of v107) give the matrix of the continued fraction at ζ, and Theorem 164 there has ρ(ζ) in closed form; Schur's theorem at the roots of even order follows (Corollary 37 of v170).
+
+2. With Theorem 161 of v168, (b) says: at a root of order divisible by 5, f₁ drops to a lower order for h ≡ ±1 mod 5, and f₀ for h ≡ ±2 mod 5 (exact for N ≤ 40).
+
+*From `docs/addendum-v170.md`, notation; text unchanged.*
+
+Notation of v168, v169: ζ = e(h/N) a primitive root of unity of even order N; Λ_e(ζ); λ_k = Λ_{2k}(ζ), which satisfy λ_k + λ_{k+1} = ζ^{1+k}λ_{k+2} and λ_{k+N} = λ_k/φ; ρ(ζ) = Λ₂/Λ₀, the limit of f₁/f₀ at q = ζe^{−t} when Λ₀ ≠ 0; φ = (1 + √5)/2; (N/5) the Legendre symbol. Of v107 (Lemma P88, with Q = ζ): D_κ and e_κ are the solutions of y_{κ+2} = y_{κ+1} + ζ^κ y_κ with D₀ = 0, D₁ = 1, e₀ = 1, e₁ = 0. Here also
+
+- A_k = [[1, ζ^{k+1}], [1, 0]], S_n = A₀A₁⋯A_{n−1}, T(ζ) = S_N; a matrix acts on a number w by w ↦ (aw + b)/(cw + d);
+- K(ζ) = 1 + ζ/(1 + ζ²/(1 + ζ³/(1 + ⋯))), with the approximants f_n = 1 + ζ/(1 + ⋯ + ζ^n/1) = S_n(1).
+
+*From `docs/addendum-v170.md`, §1–§3; text unchanged.*
+
+### [v170 §1] The matrix of the continued fraction
+
+**Lemma P164 (proved, given Corollary 35 of v168, Lemma P163 and the proof of Theorem 162 (iii) of v169, and Lemma P88 of v107).** The statements of §0 item 1.
+
+*Proof.* (a) S₀ is the unit matrix, which is the formula for n = 0. S_{n+1} = S_n·A_n has the first column (D_{n+1} + ζ^n D_n, e_{n+1} + ζ^n e_n)ᵀ = (D_{n+2}, e_{n+2})ᵀ and the second column ζ^{n+1}(D_{n+1}, e_{n+1})ᵀ. det A_k = −ζ^{k+1}, so det T = (−1)^N ζ^{N(N+1)/2} = −1, as in Lemma P163 (c).
+
+(b) For a solution (λ_k) of the recurrence put p_k = (−λ_k, λ_{k+1})ᵀ. Then A_k·p_{k+1} = (−λ_{k+1} + ζ^{k+1}λ_{k+2}, −λ_{k+1})ᵀ = (λ_k, −λ_{k+1})ᵀ = −p_k. So T·p_N = (−1)^N p₀ = p₀. For λ_k = Λ_{2k}(ζ), p_N = p₀/φ (Lemma P163 (a)), which gives T·p₀ = φ·p₀ with p₀ = (−Λ₀, Λ₂)ᵀ ≠ 0. In the proof of Theorem 162 (iii) the numbers c_j = (−1)^{j−1}ζ^{j(j−1)/2}λ_{1−j} solve the recurrence for ζ̄ with c_{j+N} = −φ·c_j, c₀ = −Λ₂(ζ), c₁ = Λ₀(ζ); that argument does not use 5 ∤ N. For them p₀ = (Λ₂(ζ), Λ₀(ζ))ᵀ and p_N = −φ·p₀, so T(ζ̄)·p₀ = −p₀/φ. The eigenvalues of T are φ and, by the determinant, −1/φ; the trace is φ − 1/φ = 1.
+
+(c) (Q)_N = [N; c]·(Q)_c·(Q)_{N−c}, and at Q = ζ the left side is 0 while (ζ)_c(ζ)_{N−c} ≠ 0 for 0 < c < N. So [N; c] is 0 at ζ for 0 < c < N, and 1 for c = 0, N. By Lemma P88 with κ = N + 1,
+
+    D_{N+1} = Σ_n (−1)^n ζ^{n(5n+1)/2}·[N; ⌊(N − 5n)/2⌋],        e_{N+1} = Σ_n (−1)^n ζ^{n(5n−3)/2}·[N; ⌊(N − 5n)/2⌋ + 1].
+
+In D_{N+1} the lower index is 0 for 5n = N or N − 1, and N for 5n = −N or −N − 1. In e_{N+1} it is 0 for 5n = N + 1 or N + 2, and N for 5n = −(N − 1) or −(N − 2). Recall ζ^{N/2} = −1 and that N is even.
+
+- N ≡ 2 mod 10: no term in D_{N+1}. In e_{N+1}, n = −(N − 2)/5 is even and n(5n − 3)/2 = (−n/2)(N + 1) ≡ −n/2 mod N: e_{N+1} = ζ^{(N−2)/10}.
+- N ≡ 8 mod 10: no term in D_{N+1}. In e_{N+1}, n = (N + 2)/5 is even and n(5n − 3)/2 = (n/2)(N − 1) ≡ −n/2: e_{N+1} = ζ^{−(N+2)/10}.
+- N ≡ 6 mod 10: in D_{N+1}, n = (N − 1)/5 is odd and n(5n + 1)/2 = nN/2: D_{N+1} = −(−1)^n = 1. In e_{N+1}, the index is −n with this n, and (−n)(−5n − 3)/2 = n(N + 2)/2: e_{N+1} = −ζ^{nN/2}ζ^n = ζ^{(N−1)/5}.
+- N ≡ 4 mod 10: in D_{N+1}, the index is −n with n = (N + 1)/5 odd, and (−n)(−5n + 1)/2 = nN/2: D_{N+1} = 1. In e_{N+1}, n(5n − 3)/2 = n(N − 2)/2: e_{N+1} = −ζ^{nN/2}ζ^{−n} = ζ^{−(N+1)/5}.
+- N ≡ 0 mod 10: no term in e_{N+1}. In D_{N+1}, n = ±N/5 is even, and n(5n + 1)/2 = (N/10)(N + 1) and (N/10)(N − 1): D_{N+1} = ζ^{N/10} + ζ^{−N/10}. ∎
+
+---
+
+### [v170 §2] The limits
+
+**Theorem 164 (proved, given Lemma P164).** The statement of §0 item 2.
+
+*Proof.* (i) The second row of T·p₀ = φ·p₀ is −e_{N+1}Λ₀ + e_NΛ₂ = φΛ₂, that is e_{N+1}·Λ₀ = −(φ − e_N)Λ₂ = −(D_{N+1} + 1/φ)·Λ₂. For 5 ∤ N, e_{N+1} is a root of unity and D_{N+1} + 1/φ is 1/φ or 1 + 1/φ = φ. The four values follow, and −1 = ζ^{N/2}. (This proves Λ₀Λ₂ ≠ 0 for 5 ∤ N again, without the field argument of Theorem 162.)
+
+(ii) Now e_{N+1} = 0 and δ = D_{N+1} = ζ^{N/10} + ζ^{−N/10} = 2cos(2πh/10). h is odd and prime to 5, so δ = 2cos(π/5) = φ for h ≡ ±1 mod 10 and δ = 2cos(3π/5) = −1/φ for h ≡ ±3 mod 10; for odd h these are h ≡ ±1 and h ≡ ±2 mod 5. T(ζ) = [[δ, D_N], [0, 1 − δ]], and ζ̄ belongs to the same case as ζ.
+
+*δ = φ.* The second row of T(ζ)p₀ = φp₀ is (1 − φ)Λ₂ = φΛ₂, so Λ₂(ζ) = 0 and Λ₀(ζ) ≠ 0. The first row of T(ζ̄)·(Λ₂(ζ), Λ₀(ζ))ᵀ = −(1/φ)(Λ₂(ζ), Λ₀(ζ))ᵀ is then D_N(ζ̄)·Λ₀(ζ) = 0. So D_N(ζ̄) = 0, for every ζ of this case, hence D_N(ζ) = 0.
+
+*δ = −1/φ.* The second row of T(ζ̄)·(Λ₂(ζ), Λ₀(ζ))ᵀ = −(1/φ)(…) is φ·Λ₀(ζ) = −Λ₀(ζ)/φ, so Λ₀(ζ) = 0 and Λ₂(ζ) ≠ 0. The first row of T(ζ)p₀ = φp₀ is then D_N(ζ)·Λ₂(ζ) = 0, so D_N(ζ) = 0. ∎
+
+*Remarks.* 1. Examples: ρ(−1) = −φ; ρ(i) = −i^{−1}/φ = i/φ; ρ(e(1/6)) = −e(1/6)/φ = e(−1/3)/φ; ρ(e(1/8)) = −φ·e(−1/8) = φ·e(3/8); ρ(e(1/12)) = −φ·e(1/12) = φ·e(−5/12). These are the values of the table of v169 §2.
+
+2. The matrices of v169 and of this addendum are related by T = J·𝑴^{−1}·J with J = diag(−1, 1). So 𝑴(ζ) is diagonal too for 5 | N; v169 had found it triangular by exact computation.
+
+3. What enters: Schur's polynomial identities (Lemma P88 of v107, proved there by Pascal's rule), the fact that a q-binomial with upper index N vanishes at a primitive N-th root of unity, and the reversal of the recurrence (v169). No Gauss sum is needed, because the trace and the determinant of T are known from the eigenvector (Λ₀, Λ₂); D_N, which is a sum of about 2N/5 terms, is never computed.
+
+---
+
+### [v170 §3] The continued fraction
+
+**Corollary 37 (proved, given Theorem 164).** The statement of §0 item 3.
+
+*Proof.* f_n = S_n(1) = (D_{n+1} + ζ^n D_n)/(e_{n+1} + ζ^n e_n) = D_{n+2}/e_{n+2}, a point of ℚ(ζ) ∪ {∞}. A_{k+N} = A_k, so S_{nN+j} = T^n·S_j and f_{nN+j} = T^n(f_j).
+
+(i) T has the fixed points u⁺ = (D_{N+1} + 1/φ)/e_{N+1} (eigenvalue φ; it is −Λ₀/Λ₂ = −1/ρ by Lemma P164 (b)) and u⁻ = (D_{N+1} − φ)/e_{N+1} (eigenvalue −1/φ). For every w ≠ u⁻, T^n(w) → u⁺. For 5 ∤ N, √5 is not in ℚ(ζ) (v169), and D_{N+1} is 0 or 1 and e_{N+1} a root of unity, so u⁻ is not in ℚ(ζ) ∪ {∞}. Hence f_j ≠ u⁻ for all j, and f_{nN+j} → u⁺ for every j.
+
+(ii) T(w) = (δ/(1 − δ))·w, and δ/(1 − δ) is −φ² or −φ^{−2}. For δ = φ: f₀ = 1, so f_{nN} = (−φ²)^n → ∞, while f_{N−2} = D_N/e_N = 0 (e_N = 1 − φ ≠ 0), so f_{nN+N−2} = 0 for all n. For δ = −1/φ: f_{nN} → 0, while f_{N−1} = D_{N+1}/e_{N+1} = ∞, so f_{nN+N−1} = ∞ for all n.
+
+The comparison with Schur's formula: for N ≡ 6 mod 10, λ = 1, σ = 1 and the formula gives φ·ζ^{(1−N)/5}, which is the value above; for N ≡ 4, λ = 1, σ = 4, and (1 − 4N)/5 = (N + 1)/5 − N; for N ≡ 2, λ = −1, σ = 2, and −ζ^{(1+2N)/5} = ζ^{N/2+(1+2N)/5} = ζ^{−(N−2)/10}·ζ^N; for N ≡ 8, λ = −1, σ = 3, and −ζ^{(1+3N)/5} = ζ^{(N+2)/10}·ζ^N. ∎
+
+*Remarks.* 1. The second instance found the link ρ(ζ) = −1/K(ζ) and Schur's formula (check note of v169). Given Schur's theorem, that link proves Observation M46 (a). Here the direction is the other one: Theorem 164 is proved from the identities of v107, and Schur's theorem at the roots of even order follows, including the divergence for 5 | N and the part (b) of the observation, which Schur's theorem does not give.
+
+2. The roots of odd order are not covered: the vector (Λ₀, Λ₂), which fixes the trace of T here, comes from the mock theta functions at roots of even order.
+
+3. For 5 | N the approximants do not converge, but all of them except one in each period tend to the attracting fixed point, ∞ or 0. This fits the convergence "in the general sense" that Bowman and Mc Laughlin prove there (**literature (excerpt)**, read by the second instance; not compared in detail).
+
+4. **What did not work:** a display of the divergence in floats. After 40 periods the approximant that sits exactly on the repelling fixed point has drifted away by rounding (the errors grow by φ² per period), so the script showed N − 1 approximants at the attracting point and one in between. The divergence is tested exactly instead (f_{N−2} = 0 or f_{N−1} = ∞ in ℚ(ζ_N)).
+
+---
+
+## Part 7. The class with (−q)_m: roots of even order, and q = 1 (Corollary 36, Theorem 163)
+
+Notation of v169 (Part 6).
+
+*From `docs/addendum-v169.md`, §3–§4; text unchanged.*
+
+### [v169 §3] The fourth class at roots of even order
+
+**Corollary 36 (proved, given Lemma P162 and Theorem 161 of v168).** The statement of §0 item 4.
+
+*Proof.* The double series converges absolutely, and the sum over n is Σ_n q^{n²+(e/2+m)n}/(−q)_n = Φ(e + 2m). At q = ζe^{−t}: |q^{m(m+d)/2}| = e^{−m(m+d)t/2}, whose sum over m is at most C·t^{−1/2}; |(−q)_m| ≤ C₀·|(−q)_J| ≤ C·t^{ν(J)} for m ≥ J (Lemma P162 (b)); and |Φ(e + 2m)| ≤ Σ_n |T_n(0)| ≤ (C/t²)·e^{π²/(15N²t)} (Lemma P162 (d)). This is the error bound. For the limit take J = 5N: the tail divided by E is O(t^{3/2}) by Theorem 161 (i); the terms with M ≤ m < J have (−q)_m = O(t) and Φ(e + 2m)/E bounded; for m < M, q^{m(m+d)/2}(−q)_m·Φ(e + 2m)/E → ζ^{m(m+d)/2}(−ζ; ζ)_m·Λ_{e+2m}. At ζ = −1 only m = 0 is left, and Λ_e/Λ₀ = λ(e) of Corollary 34 of v167. ∎
+
+Numerics (`schur_c.py`, part 3; 𝔉_C/E, with Φ(e) from its recurrence downwards, checked against the series):
+
+| function | ζ = −1: t = 0.004 | 0.002 | 0.001 | extrapolated | constant | divided by Λ₀ |
+| --- | --- | --- | --- | --- | --- | --- |
+| d262 = 𝔉_C(1, 0) | −1.8926 | −1.8913 | −1.8907 | −1.8901 | −1.8901 | 1 |
+| d290 = 𝔉_C(1, 2) | 3.0499 | 3.0540 | 3.0561 | 3.0582 | 3.0582 | −φ |
+| d319 = 𝔉_C(1, 4) | −1.1768 | −1.1725 | −1.1703 | −1.1681 | −1.1681 | 1/φ |
+| d349 = 𝔉_C(3, 0) | −1.8687 | −1.8792 | −1.8846 | −1.8901 | −1.8901 | 1 |
+| d379 = 𝔉_C(3, 2) | 3.0409 | 3.0494 | 3.0537 | 3.0582 | 3.0582 | −φ |
+| d407 = 𝔉_C(3, 4) | −1.1620 | −1.1650 | −1.1665 | −1.1681 | −1.1681 | 1/φ |
+
+At ζ = i and ζ = e(1/6) (t down to 0.0005 and 0.00025) the six functions agree with their constants to 6·10⁻⁶ and 8·10⁻⁶ (relative, after two Richardson steps). The six constants are not 0 at any primitive root of even order N ≤ 20 (smallest modulus 1.17, at ζ = −1).
+
+*Remark.* The census did not probe these six functions at q = −1. There they grow like e^{π²/(60t)}, as at q = 1 (§4); in the normalisation of the census this is the exponent 1/60 at q = −1 and 1/240 at q = 1.
+
+---
+
+### [v169 §4] The fourth class at q = 1
+
+**Theorem 163 (proved).** The statement of §0 item 5.
+
+*Proof.* Let q = e^{−t}; all terms are positive. Put b_m = q^{m(m+d)/2}(−q)_m, g(s) = log(1 + e^{−s}), k(u) = −u²/2 + ∫₀^u g, u₁ = log φ.
+
+*The terms of ψ_d.* log(−q)_m = Σ_{j=1}^{m} g(jt) lies between (1/t)∫₀^{mt} g − log 2 and (1/t)∫₀^{mt} g, because g is decreasing and ∫₀^t g ≤ t·log 2. So ½·e^{k(mt)/t − dmt/2} ≤ b_m ≤ e^{k(mt)/t − dmt/2}. k′(u) = −u + log(1 + e^{−u}) vanishes where y = e^{−u} solves y² + y = 1, at u₁; k″ = −1 − e^{−u}/(1 + e^{−u}) ≤ −1; and ∫₀^u g = Li₂(−e^{−u}) + π²/12, so with Li₂(−1/φ) = −π²/15 + ½·log²φ (**classical**; checked numerically) k(u₁) = π²/60. Hence b_m ≤ e^{π²/(60t)}·e^{−(mt−u₁)²/(2t)}, the terms with |mt − u₁| > ε add up to at most (4/ε)·e^{(π²/60 − ε²/2)/t}, and a term with |mt − u₁| ≤ t is at least c·e^{π²/(60t)}. This gives the bounds for ψ_d.
+
+*The inner sums.* Φ(e + 2m) = Σ_n c_n(t)·y^n with y = e^{−mt} and c_n(t) = q^{n²+en/2}/(−q)_n. Here 0 < c_n(t) ≤ 1, c_n(t) → 2^{−n} as t → 0, c_n(t) ≤ a^{−n} for n ≤ 1/t with a = 1 + 1/e, and c_n(t) ≤ e^{−n} for n > 1/t. So Φ(e + 2m) ≤ 5 for all m, and for y ≤ y₀ < 1 the sum tends to 1/(1 − y/2) uniformly in y (cut at n₀: the two tails are at most 2y₀^{n₀}/(1 − y₀), and the first n₀ terms converge).
+
+*Together.* Let ε < u₁ and y₀ = e^ε/φ. For |mt − u₁| ≤ ε, Φ(e + 2m) is within η of 1/(1 − y/2) with |log(yφ)| ≤ ε; the other m contribute at most 5·(4/ε)·e^{(π²/60 − ε²/2)/t} to 𝔉_C = Σ_m b_m·Φ(e + 2m), which is exponentially smaller than ψ_d. So all limit points of 𝔉_C/ψ_d lie within η + O(ε) of 1/(1 − 1/(2φ)) = 2φ/(2φ − 1) = 2φ/√5. ∎
+
+Numerics (`schur_c.py`, part 4):
+
+| t | t·log ψ₁ | t·log ψ₃ | 𝔉_C(1, 0)/ψ₁ | 𝔉_C(1, 2)/ψ₁ | 𝔉_C(1, 4)/ψ₁ | 𝔉_C(3, 0)/ψ₃ | 𝔉_C(3, 2)/ψ₃ | 𝔉_C(3, 4)/ψ₃ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.02 | 0.2119 | 0.2026 | 1.44659 | 1.43403 | 1.42192 | 1.45593 | 1.44303 | 1.43060 |
+| 0.01 | 0.1916 | 0.1869 | 1.44691 | 1.44053 | 1.43428 | 1.45159 | 1.44513 | 1.43878 |
+| 0.005 | 0.1798 | 0.1774 | 1.44706 | 1.44385 | 1.44067 | 1.44940 | 1.44617 | 1.44297 |
+| 0.0025 | 0.1730 | 0.1718 | 1.44714 | 1.44553 | 1.44392 | 1.44831 | 1.44669 | 1.44508 |
+| extrapolated | π²/60 = 0.1645 | | 1.44721 | 1.44720 | 1.44717 | 1.44721 | 1.44721 | 1.44720 |
+
+log b_m − (k(mt)/t − dmt/2) lies in [−0.34, 0] for all m (the bound is [−log 2, 0]).
+
+*Remarks.* 1. The corrections are linear in t (the table): this is the "inexact law" by which the census put the class under "R type" at q = 1.
+
+2. At q = 1 the growth comes from the sum over m (the weights (−q)_m, largest where q^m = 1/φ), and the fifth-order sum over n is a bounded factor. At q = −1 it is the other way round: the weights (−q)_m are small and the sum over n is f₀ or f₁.
+
+3. **What did not work:** nothing was tried that failed in the mathematics. In the script, the first version evaluated the exact matrices at the wrong embedding (ζ_N ↦ e(h/N) for elements that already contain ζ = ζ_N^h); the check of the eigenvector failed and showed it. The exact tests do not depend on the embedding. For 5 | N the first version tested 𝑴₁₁ = 1/φ in ℚ(ζ_N)[s]/(s² − 5), which is not a field there; it is now done in ℚ(ζ_N) with X² + X − 1 and a numerical choice of the root.
+
+---
+
+## Part 8. The class of d1151 at the roots of even order (Lemma P165, Theorem 165, Corollary 38, Observation M47)
+
+The window argument of Parts 5 and 6 in two variables.
+
+*From `docs/addendum-v171.md`, notation; text unchanged.*
+
+Notation. 𝔉(d, e) = Σ_{m,n≥0} q^{m²−mn+n²+(dm+en)/2}/((−q)_m(−q)_n) for even d, e (the class (2, −1, 2) of v161). In the census: d1151 = 𝔉(0, 0), d1176 = 𝔉(0, 2), d1201 = 𝔉(0, 4), d1243 = 𝔉(2, 2), d1268 = 𝔉(2, 4), d1328 = 𝔉(4, 4). ζ = e(h/N) is a primitive root of unity of even order N = 2M and q = ζe^{−t}, 0 < t ≤ t₀. Further
+
+- τ_{m,n} = q^{m²−mn+n²}/((−q)_m(−q)_n), the terms of d1151; E₂ = Σ_{b₁,b₂≥0} τ_{Nb₁,Nb₂}, the part of d1151 with m ≡ n ≡ 0 mod N;
+- g_N(u) = (π²/6 − Li₂(e^{−Nu}))/N², H_N(u, v) = −(u² − uv + v²) + g_N(u) + g_N(v), u° = (log 2)/N, x° = e^{−u°} = 2^{−1/N};
+- Ξ_{d,e}(ζ) = Σ_{c₁,c₂=0}^{N−1} ζ^{c₁²−c₁c₂+c₂²+(dc₁+ec₂)/2}·x°^{c₁+c₂}/((−ζx°; ζ)_{c₁}(−ζx°; ζ)_{c₂}).
+
+*From `docs/addendum-v171.md`, §1–§4; text unchanged.*
+
+### [v171 §1] The terms
+
+**Lemma P165 (proved, given Lemma P162 (d) of v168).** The statements of §0 item 1; in (c), 0 < ε ≤ 1.
+
+*Proof.* (a) |q^{m²−mn+n²}| = e^{−(m²−mn+n²)t}, and by Lemma P162 (d), log(1/|(−q)_n|) = g_N(nt)/t up to an error of at most C_N + log(1/t).
+
+(b) g_N′(u) = −(1/N)·log(1 − e^{−Nu}) and g_N″ ≤ 0. The quadratic part has the Hessian [[−2, 1], [1, −2]] with eigenvalues −1 and −3, so the Hessian of H_N is at most −1 everywhere. ∂H_N/∂u = −2u + v + g_N′(u) vanishes at u = v = u°, where e^{−Nu} = ½: −u° + (log 2)/N = 0. The value is −u°² + 2g_N(u°) = −log²2/N² + 2(π²/6 − Li₂(½))/N² = π²/(6N²), with Li₂(½) = π²/12 − ½·log²2 (**classical**; checked numerically).
+
+(c) By (a) and (b) the terms are at most (e^{2C_N}/t²)·e^{π²/(6N²t)}·e^{−(mt−u°)²/(2t)}·e^{−(nt−u°)²/(2t)}. Σ_{|mt−u°|>ε} e^{−(mt−u°)²/(2t)} ≤ (4/ε)·e^{−ε²/(2t)} and Σ_n e^{−(nt−u°)²/(2t)} ≤ C/t. ∎
+
+---
+
+### [v171 §2] The limits
+
+**Theorem 165 (proved, given Lemma P165).** The statement of §0 item 2.
+
+*Proof.* The argument of Theorem 161 of v168 in two variables. Let 0 < ε₀ < u°/2. For b₁, b₂ ≥ 0 put y_i = e^{−Nb_it} = q^{Nb_i}.
+
+*Inside a block.* For 0 ≤ c₁, c₂ < N the term of 𝔉(d, e) at (Nb₁ + c₁, Nb₂ + c₂), divided by τ_{Nb₁,Nb₂}, is
+
+    B_c(y₁, y₂, t) = y₁^{2c₁−c₂+d/2}·y₂^{2c₂−c₁+e/2}·q^{c₁²−c₁c₂+c₂²+(dc₁+ec₂)/2}/((−y₁q; q)_{c₁}(−y₂q; q)_{c₂}),
+
+continuous for |log(y_i/x°)| ≤ ε₀ and 0 ≤ t ≤ t₁ (the factors 1 + y_iζ^je^{−jt} are bounded away from 0, for j ≡ M because y_i < 1). Σ_c B_c(x°, x°, 0) = x°^{(d+e)/2}·Ξ_{d,e}(ζ).
+
+*From block to block.* τ_{N(b₁+1),Nb₂}/τ_{Nb₁,Nb₂} = e^{−N²(2b₁+1−b₂)t}/Π_{j=1}^{N}(1 + y₁ζ^je^{−jt}), and the product is 1 − y₁^N + O(t) with 1 − y₁^N ≥ 1 − e^{Nε₀}/2 > 0. So the argument of this ratio is O(t), uniformly; the same holds in the second index.
+
+*The window.* Let η > 0. Choose ε ≤ ε₀ such that |Σ_c B_c(y₁, y₂, t) − x°^{(d+e)/2}Ξ_{d,e}| ≤ η for |log(y_i/x°)| ≤ ε, t ≤ ε, and such that the arguments of the τ_{Nb₁,Nb₂} with b₁, b₂ in 𝒫 = {b : |Nbt − u°| ≤ ε − Nt} lie in an arc of length κ ≤ 1 (possible: any two such blocks are joined by at most 4ε/(Nt) steps). With E_w = Σ_{b₁,b₂∈𝒫} τ_{Nb₁,Nb₂}: |E_w| ≥ cos κ·Σ|τ_{Nb₁,Nb₂}|, and the part of 𝔉(d, e) in these blocks differs from x°^{(d+e)/2}Ξ_{d,e}·E_w by at most (η/cos κ)·|E_w|.
+
+*Outside.* The other terms have |mt − u°| > ε/2 or |nt − u°| > ε/2 (for t ≤ ε/(4N)), and |q^{(dm+en)/2}| ≤ 1; by Lemma P165 (c) they add up to at most (C/(εt³))·e^{(π²/(6N²) − ε²/8)/t}. One block of 𝒫² has |Nb_it − u°| ≤ Nt, so |E_w| ≥ c·t²·e^{π²/(6N²t)} by Lemma P165 (a), (b). Hence E₂/E_w → 1 and limsup |𝔉(d, e)/E₂ − x°^{(d+e)/2}Ξ_{d,e}| ≤ η/cos κ for every η. The upper bound for |𝔉(d, e)| is the sum of the bounds of Lemma P165. ∎
+
+---
+
+### [v171 §3] Consequences
+
+**Corollary 38 (proved, given Theorem 165).** The statement of §0 item 3.
+
+*Proof.* (i) From the two bounds of Theorem 165 and the non-zero limit. (ii) For N = 2: x° = 2^{−1/2}, (−ζx°; ζ)₁ = 1 − x°, and x°/(1 − x°) = 1 + √2 = r. The four terms (c₁, c₂) = (0, 0), (1, 0), (0, 1), (1, 1) are 1, −ε_d r, −ε_e r, −ε_dε_e r². With r² = 2r + 1: ε_d = ε_e = 1 gives −4r; opposite signs give 1 + r² = 2 + 2r; ε_d = ε_e = −1 gives 1 + 2r − r² = 0. The factors 2^{−(d+e)/4} are 1, 2^{−1/2}, ½, ½, 2^{−3/2}, ¼, and (2 + 2r)/(4r) = 2^{−1/2}. ∎
+
+Numerics (`psi_star/v171/d1151_class.py`, part 2; 𝔉(d, e)/E₂ at q = −e^{−t}):
+
+| function | t = 0.01 | 0.005 | 0.0025 | extrapolated | constant |
+| --- | --- | --- | --- | --- | --- |
+| d1151 | −9.63618 | −9.64653 | −9.65170 | −9.65685 | −4r = −9.65685 |
+| d1176 | 4.84230 | 4.83536 | 4.83189 | 4.82843 | 2r = 4.82843 |
+| d1201 | −4.86639 | −4.84741 | −4.83792 | −4.82843 | −2r |
+| d1243 | −0.02433 | −0.01212 | −0.00605 | 0.00000 | 0 |
+| d1268 | 2.44536 | 2.42977 | 2.42198 | 2.41421 | r = 2.41421 |
+| d1328 | −2.46969 | −2.44188 | −2.42803 | −2.41421 | −r |
+
+At ζ = i and ζ = e(1/6) (t = 0.002, 0.001, 0.0005) the six functions agree with 2^{−(d+e)/(2N)}Ξ_{d,e}(ζ) to 3·10⁻⁷ and 9·10⁻⁶ after two Richardson steps (constants of modulus 10 to 56). The bound of Lemma P165 (a): log|τ_{m,n}| − H_N(mt, nt)/t lies between −0.43·log(1/t) and 0.78·log(1/t) (the bound is ±2(C_N + log(1/t))).
+
+*Remarks.* 1. The limits at q = −1 agree with the exact relations of Corollary 32 of v161, given d1243/d1151 → 0: 2𝔉(0, 2) = −d1151 + (smaller), q·𝔉(0, 4) = 𝔉(0, 2) + (smaller), (1 − q)q·𝔉(2, 4) = −q·𝔉(0, 4) + (smaller), (1 − q³)·𝔉(4, 4) = −2𝔉(2, 4) + (smaller) give −1/2, 1/2, −1/4, 1/4. At q = i, where d1243 is of the same size as d1151, the six constants satisfy the same four relations with the smaller terms dropped (from the numbers −6.284 − 19.857i, 6.284 + 19.857i, 6.786 − 13.070i, 6.786 − 13.070i, −9.928 + 3.142i, 9.928 − 3.142i: 2·d1176 = −d1151 − (1 − i)·d1243, i·d1201 = d1176 + d1243, (1 + i)·d1268 = −i·d1201, (1 + i)·d1328 = −d1243 − 2·d1268, each to the printed digits).
+
+2. The maximum sits where q^m and q^n have the modulus 2^{−1/N}, against φ^{−1/N} for the classes built on the fifth-order functions. The number 1 + √2 plays the part of φ.
+
+3. d1151 = θ₄·f + 4R with the third-order function f (`docs/d1151-identity.md`). The single sum f = Σ q^{n²}/(−q)_n² has its largest terms at the same place, e^{−2nt} = ½ at q = −1, with the same exponent π²/24.
+
+---
+
+### [v171 §4] d1243 at q = −1
+
+**Observation M47 (verified).** The statement of §0 item 4.
+
+d1243/d1151 = 0.002525, 0.001256, 0.000627 at t = 0.01, 0.005, 0.0025; divided by t: 0.2525, 0.2513, 0.2506; the order in t between consecutive values is 1.007 and 1.004. So d1243 ≈ (t/4)·d1151 at q = −1, and the exponent of d1243 is 1/24 there too, with one more power of t; this is the census cell (d1243 at e(1/2): exponent 1/24). It is not proved: the theorem gives the limit of the ratio, here 0, and not the next term.
+
+The smallest moduli of 2^{−(d+e)/(2N)}Ξ_{d,e}(ζ) over the primitive roots of order N (`d1151_class.py`, part 1):
+
+| N | d1151 | d1176 | d1201 | d1243 | d1268 | d1328 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2 | 9.66 | 4.83 | 4.83 | 0 | 2.41 | 2.41 |
+| 4 | 20.8 | 20.8 | 14.7 | 14.7 | 10.4 | 10.4 |
+| 6 | 32.1 | 42.5 | 42.5 | 55.6 | 42.5 | 32.1 |
+| 8 | 43.4 | 61.3 | 40.7 | 52.5 | 22.0 | 35.5 |
+| 10 | 54.7 | 69.8 | 66.3 | 99.2 | 41.0 | 32.2 |
+| 12 to 20 | 66.0 to 111 | 64.7 to 216 | 31.2 to 115 | 90.4 to 240 | 15.9 to 70.1 | 73.6 to 92.6 |
+
+The census has 20 cells of these six functions at roots of even order (d1151 at twelve roots of order 2 to 14), all with the exponent 1/24.
+
+*Remarks.* 1. **What did not work.**
+
+   | what was tried | test and outcome | what it means |
+   | --- | --- | --- |
+   | The guess that d1243/d1151 is of order √t at q = −1 (from (1 − q)·d1243 = Θ·f + 4R against d1151 = θ₄·f + 4R, with θ₄(−e^{−t}) of order t^{−1/2} and Θ taken as bounded) | The measured order is 1.00, and the ratio is t/4 | Θ·f + 4R is smaller than the guess; Θ and R at q = −1 were not examined |
+   | The exact relations of Corollary 32 of v161 as a source for d1243/d1151 | They are five relations among the six functions and f₀, f₁; d1151 and d1243 stay free | The factor t/4 needs the next term of the expansion in the window, or the asymptotics of Θ and R |
+
+2. The cancellation is special to q = −1: Ξ_{2,2}(ζ) ≠ 0 at the other roots tested.
+
+---
