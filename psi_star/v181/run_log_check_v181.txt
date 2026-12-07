@@ -1,0 +1,11 @@
+ok   0. Theorem 188: 194 + 28 functions, 19 forms (a, b, c), the hypothesis holds for each; Theorem 189: 6 functions (2, -1, 2; +, +)
+    e(1/3): 208 functions within 1.9e-03; the 14 with b = -1 and no sign within 9.9e-03; d451 ['1.46215+3.19816j', '1.55959+3.55118j', '1.62641+3.79235j', '1.66769+3.94102j'], from the last three 2.5e-03, Omega^+ = 1.71726+4.11923j; d63: N^2 t log|E_beta| = [np.float64(0.1451), np.float64(0.1245), np.float64(0.1125)]; inner sums cut below e^-708 of the largest term [31 s]
+ok   1. Theorem 188 / M57 (a) at e(1/3): 208 functions within 3e-3 (the addendum: 1.9e-3), the 14 slow ones within 1.2e-2 (9.9e-3); d451 as in the table, within 3e-3 from the last three; d63 as stated; the cut of the inner sums checked
+    q = 1: 208 functions within 1.9e-04; e(2/5): 21 functions (one per class) within 1.1e-03; e(1/7): 3 within 1.5e-04 [43 s]
+ok      M57 (b): at q = 1 (Omega^+ = 1/(1 - s y_c^b/2)) the 208 within 2e-4; one function per class at e(2/5) within 5e-3, three at e(1/7) within 3e-3
+ok      the special case (a, b, c) = (2, 1, 1), s = +1: Omega^+ equals Omega of Theorem 166 of v172 at e(1/3), e(2/5), e(1/7) for the six functions
+    e(1/3): six functions within 4.6e-07; e(2/5): two within 1.7e-07; N^2 t log|E_tau| = [np.float64(0.427), np.float64(0.3849), np.float64(0.3604)]
+ok   2. Theorem 189 / M57 (c): U* = V* = log phi, mu = pi^2/30; the six functions at e(1/3) within 1e-6 of Xi^+ (the table to the printed digits), two at e(2/5) within 1e-4; N^2 t log|E_tau| as stated
+    10878 values of Omega^+: smallest 0.0839 (d3596 at e(1/5)); Xi^+: smallest 0.4982 (d1152 at e(1/7))
+ok   3. M57 (d): no Omega^+ or Xi^+ is 0 for odd N <= 15; smallest moduli 0.084 (d3596 at e(1/5) or its conjugate, 10,878 values) and 0.498 (d1152 at e(1/7) or its conjugate)
+ALL OK

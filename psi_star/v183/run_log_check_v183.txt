@@ -1,0 +1,32 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+ok   1. Lemma P177 (ii): k_c(v_c) = pi^2/12 + L(-y_c) to 100 digits for c = 1, 2, 3; exponents 1/240, 0.0024569, 0.0017469
+    93 classes; 999 solutions; 37 fields (degrees [(1, 1), (2, 4), (3, 3), (4, 5), (5, 7), (6, 1), (7, 4), (8, 6), (11, 3), (12, 1), (15, 2)]); 101 pairs (field, non-zero volume) [17 s]
+    fields with a non-zero volume: 33; the other 4 (degree, discriminant): [(1, 1), (2, 5), (2, 8), (4, -400)]
+ok   2. M60: 93 classes; 999 solutions; 101 pairs (field, non-zero volume) in 33 fields (the solutions themselves lie in 37 fields: also Q, Q(sqrt 5), Q(sqrt 2) and a quartic field of discriminant -400, all with volume 0 only)
+    24 classes of quantum type; their largest volumes: [0.791583, 0.846406, 0.942707, 1.328182, 1.362985, 1.414061, 1.45902, 1.481811, 1.533904, 1.588647, 1.700343, 1.738087, 1.828721, 1.831931, 1.885415, 1.948712, 1.962738]
+ok      the largest volume of each of the 24 classes of quantum type: the 17 values of the table, with the degree and discriminant of the field
+ok      Lemma P177 (iii): 24 pairs of mirror classes among the 93, each with the same set of non-zero volumes (25 digits)
+ok      the polynomials in one variable: discriminants 5, -23, -283, -3, -31, 229, ... and their volumes as in the table
+    fields with one complex place: [-283, -44, -31, -23, -4, -3]; multiples of B(F): {-3: {6}, -23: {24, 18, 12, 6}, -4: {6}, -283: {24, 12}, -44: {6}, -31: {6}}
+ok   3. M61: in the six fields with one complex place every volume is an integer multiple of B(F) to 25 digits, the multiples 6, 12, 18, 24 as stated
+    census scan of 223672 manifolds: 784 candidates within 3e-6, 59 fail at 25 digits (58 distinct, counting the volume 1.414061 of two fields once), 17 volumes confirmed [53 s]
+      0.4713537 (disc -23): k = 2, m003(-3,1), m009(4,1), m003(-3,4), m016(-3,2)
+      0.7915833 (disc -31): k = 2, m007(4,1), m007(3,2), m149(1,2), s119(4,1)
+      0.9427074 (disc -23): k = 1, m003(-3,1), m016(-3,2), m007(5,1), m006(-1,3)
+      0.9813688 (disc -283): k = 1, m003(-2,3), m006(2,3), m017(-1,3), m130(-2,3)
+      1.014942 (disc -3): k = 1, m007(3,1), m036(-3,2), m015(6,1), m016(-2,3)
+      1.156318 (disc 117): k = 2, m023(-5,1), m022(2,3), m038(-5,1), s645(-2,3)
+      1.393402 (disc 272): k = 2, m082(1,3), v3183(-3,2), v3212(-4,1), v3217(1,3)
+      1.414061 (disc -23): k = 1, m009(4,1), m003(-3,4), m221(3,1), m070(1,4)
+      1.414061 (disc -10051): k = 1, m009(4,1), m003(-3,4), m221(3,1), m070(1,4)
+      1.45902 (disc 4417): k = 4, v2517(0,0), t05443(0,0), o10_132701(0,0), o10_132702(0,0)(0,0)
+      1.588647 (disc -44): k = 1, m006(3,1), m003(-5,4), m141(4,1), m140(-6,1)
+      1.693726 (disc 1777): k = 2, m189(-4,3)
+      1.729743 (disc 2617): k = 2, m220(-3,2), m221(3,2)
+      1.738087 (disc 7684): k = 2, m084(0,0), m085(0,0), t10733(0,0), t10734(0,0)
+      1.831931 (disc -4): k = 1, m009(5,1), m010(-2,3), m009(-5,1), m011(1,3)
+      1.885415 (disc -23): k = 1, m016(-3,2), m007(5,1), m006(-1,3), m017(-3,2)
+      1.962738 (disc -283): k = 1, m006(2,3), m017(-1,3), m339(-2,3), m294(-4,1)
+    shape fields contain the field of the saddle for 16 of 17; not: [('1.393402', 'm082(1,3)')]
+ok   4. M62: 17 of the volumes match a census manifold at 25 digits (58 near misses within 3e-6 discarded; the addendum counts 57, the count depends on the edge of the window); the Weeks, Meyerhoff and m007(3,1) manifolds (the first three of the closed census) among them; the shape field contains the saddle field in 16 cases (not for m082(1,3))
+ALL OK

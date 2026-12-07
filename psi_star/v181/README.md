@@ -11,3 +11,5 @@ Script of `docs/addendum-v181.md`: the sign-twist functions that grow at the roo
   - Part 5: Theorem 189 at e(1/3) (six functions) and e(2/5) (two).
   - Part 6: the constants at the primitive roots of odd order N <= 15.
 - `run_log.txt`: the complete output; ends with `all checks passed: True`.
+
+Independent check (Claude Opus, 8 Dec 2026): `check_v181.py` (own code; log `run_log_check_v181.txt`); see the note at the top of the addendum.

@@ -1,0 +1,5 @@
+    K1 = x^4 + x^2 - 2*x + 1, discriminant 272, volume 1.39340227820778426092775471455
+    K2 = x^4 - x^3 - 2*x^2 - x + 1, discriminant -1156
+    Galois groups ['[8, -1, 3, "D(4)"]', '[8, -1, 3, "D(4)"]']; quadratic subfields ([-4], [17]); zeta quotients 0.78480700521651210998923543337962, 0.78480700521651210998923543337962; vol(m082(1,3))/B(K2) = 3.0, vol/V = 2.0
+ok   5. v183 §3 remark 2: K1 (disc 272, Q(i)) and K2 (disc -1156, Q(sqrt 17)) are D4 quartics with the same Galois closure; zeta_K1/zeta_Q(i) = zeta_K2/zeta_Q(sqrt 17) at s = 2 to 30 digits (0.784807005...); vol(m082(1,3)) = 3 B(K2) = 2 x 1.393402 to 25 digits
+ALL OK

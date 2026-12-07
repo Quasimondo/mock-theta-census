@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 47 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 50 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -37,6 +37,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 
 | what happened | where | the rule |
 | --- | --- | --- |
+| The diagonal sum 𝔊(0, 0) = S₀ + 2Σ q^{d²}S_d cut at d = 11 for a check to q³⁰⁰, which needs d ≤ 17 | v182 | pattern A: the last index from the size of the terms (d² < 300) |
 | Shifted products truncated before the shift: the top orders failed | v151, v166 (Theorem 157, q^{−j}) | shift inside the exponent, or carry extra orders |
 | Q^{−κ}u_{−κ} loses the top κ orders of a truncated u_{−κ} | v153 | compare below a safe fraction of the working order |
 | Bracket divides by s^{r−1}: wrong top coefficients | v155 | internal precision SB + margin, cut only at the end |
@@ -75,6 +76,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | A series in Python complex floats ran on after its denominator overflowed: complex infinity times a complex number is nan, and nan fails every comparison, also the `if err > tol` of a debug print | v172 | stop a series once its terms are negligible; test with `not (err < tol)` or `math.isfinite` |
 | The phase of q^E at a root computed as ζ^{⌊Q⌋}·ζ^{⌊(dm+en)/2⌋}: when both halves are odd it is off by ζ^{−1}. At q = −1 the affected terms vanished in the limit, so only ζ = i showed it | v174 | take the phase from the whole integer exponent, and test at a root where every residue class counts |
 | Python's float π inside an mpmath expression: the check of an identity at 10⁻²⁰ failed at 10⁻¹⁶ | v176 | in mpmath tests take every constant from mpmath (`mp.pi`), or set the tolerance from the float input |
+| PARI's `polroots` returned about 38 correct digits where 120 were assumed; a residual test at 10⁻⁸⁰ discarded every solution | v183 | pattern C: measure the accuracy a library delivers; polish roots with Newton at the working precision |
 
 ### 5. Conventions and reading (patterns B, E)
 
@@ -92,6 +94,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | The errors of a table compared as relative errors, where the table gives absolute ones | v176 | read the column's convention before setting a tolerance |
 | A lemma that bounds a quantity from above tested as "stays constant"; and a smallest constant taken over all functions of a case where the text meant those of one theorem | v180 | pattern E: write down the claim's direction (bound, equality, order) and its set before the assert |
 | A tolerance set at the printed value ("within 1.5·10⁻⁵") failed by the last unit (1.52·10⁻⁵) | v179 | a printed bound carries half a unit of its last digit |
+| The same number field counted twice because PARI printed its polynomial in different variables (y, T); and SnapPy's `name()` of a closed census manifold without its Dehn filling (m003 for m003(−3,1)) | v183 | pattern E: bring every object to one canonical form (variable x, then polredabs; `str(M)`) before comparing or counting |
 
 ### 6. Tools and the repository (pattern F)
 
