@@ -1,0 +1,14 @@
+ok   1. Lemma P163: det M = -1, trace M = -1 exactly in Q(zeta_N) for all 173 roots; M v = v/phi numerically
+ok   2. Schur: rho(zeta) = -1/K(zeta) with K from Schur's formula at all 137 roots with 5 not dividing N; so |rho| = phi^(-(N/5)) and rho phi^((N/5)) is an N-th root of unity (Observation M46 (a))
+ok      the continued fraction K(zeta) evaluated directly (depth 4000) equals Schur's value at the same roots
+ok      Theorem 162 (iii) numerically: the eigenvector of M(conj zeta) for -phi has the ratio -1/rho
+ok      M46 (b), 36 roots with 5 | N: M triangular, Lambda_2 = 0 for h = +-1 mod 5, Lambda_0 = 0 for h = +-2 mod 5
+ok   3. Corollary 36: F_C(d, e) = sum_m q^(m(m+d)/2) (-q)_m Phi(e + 2m) below q^160 for the six census members (ids checked)
+ok      at zeta = -1: the table of §3 to the printed digits (t = 0.004, 0.002, 0.001), extrapolated to Lambda_e(-1) within 1.6e-06; the limits / Lambda_0 are 1, -phi, 1/phi
+ok      at zeta = i: d262 = F_C(1, 0) over E extrapolated 1.77945-2.69493j against the constant of Corollary 36 1.77945-2.69494j
+ok   4. Theorem 163: the table of §4 from the double sums at q = e^(-t); the six ratios extrapolate to 2 phi/sqrt 5 = 1.44721 within 1.0e-06; Li2(-1/phi) = -pi^2/15 + log^2(phi)/2; max k = pi^2/60
+ALL OK
+
+real	0m41.101s
+user	0m40.590s
+sys	0m0.051s
