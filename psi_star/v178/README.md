@@ -8,3 +8,5 @@ Script of `docs/addendum-v178.md`: two factors 1/(-q) at a root of unity of even
   - Part 2 (Theorem 181): the alternating sum I_g plus its terms continued to the indices -1, ..., -NJ, for J = 1, 2, 3 and N^2 t = 0.04, 0.02, 0.01, at zeta = -1 and i.
   - Part 3 (Theorem 182): all 144 functions at q = -e^{-t} and six at zeta = i against the constants; the twelve limits of Corollary 34 of v167 for the classes A and B; the constants for N <= 20.
 - `run_log.txt`: the complete output; ends with `all checks passed: True`.
+
+Independent check (Claude Opus, 7 Dec 2026): `check_v178.py` (own code; log `run_log_check_v178.txt`); see the note at the top of the addendum.
