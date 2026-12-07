@@ -2,7 +2,7 @@
 
 Session of 7 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v162.md`. Task: open item 3 of v161 and the diagnostic proposed in v162, Remark 6: for the other classes without saddle volume, does the recurrence close after finitely many steps?
 
-Not yet checked by the second instance.
+Not yet checked by the second instance. **Proof read by ChatGPT (7 Dec 2026, passed on by Mario Klingemann):** Lemma P158 (i) and Theorem 154 (the index r + n, the sign, (−q)_n(q)_n = (q²; q²)_n, Euler's product, the three cases e = 0, 2, 4): no error found. Theorem 155 was not read. Its remarks are in §4, Remark 5.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **classical**, **verified** (exactly, to the stated order), **from memory**, **interpretation**.
 
@@ -29,7 +29,7 @@ Notation of v161: 𝔉(d, e) of a class, Φ_{c,s}(e), Lemma P156. Here
 
        𝔉_B(1, e) = (q^{1+e/2}; q²)∞·σ − 2·Σ_{n≥1} (−1)^n q^{n²+en/2}·Q_n/(q²; q²)_n.
 
-   So d259 = (q; q²)∞·σ + …, d287 = (q²; q²)∞·σ + …, d316 = (q; q²)∞·σ/(1 − q) + …: an eta quotient times σ, plus a sum that contains the partial sums Q_n.
+   So d259 = (q; q²)∞·σ + …, d287 = (q²; q²)∞·σ + …, d316 = (q; q²)∞·σ/(1 − q) + …: an eta quotient times σ (for e = 4 divided by 1 − q), plus a sum that contains the partial sums Q_n.
 3. **Theorem 155 (class A; proved; the value of C₀ classical; §3).** 𝔉_A(1, e) = C_e·π + Σ_{n≥1} q^{n(n+1+e)/2}·ρ̃_n/(−q)_n with
 
        C_e = 1 + 2·Σ_{n≥1} (−1)^n q^{n(n+1+e)/2}/(1 + q^n),      C₀ = (1 + θ₄(q)²)/2,
@@ -49,7 +49,7 @@ Notation of v161: 𝔉(d, e) of a class, Φ_{c,s}(e), Lemma P156. Here
 
 (iii) Classical (Rogers; from memory). Verified to q²⁰⁰. ∎
 
-By (i), σ − 2Q_r = (−1)^r·(q)_r·σ_{r+1}, and σ_{r+1} = 1 + O(q^{r+1}). So the partial sums of Σ (−1)^k(q)_k approach σ/2 ∓ (q)∞/2 alternately: σ is twice the mean of the two limits.
+By (i), σ − 2Q_r = (−1)^r·(q)_r·σ_{r+1}, and σ_{r+1} = 1 + O(q^{r+1}). So the partial sums of Σ (−1)^k(q)_k approach σ/2 ∓ (q)∞/2 alternately: σ is twice the mean of the two limits, Q_r + Q_{r+1} → σ. Since (q)_k − (q)_{k+1} = q^{k+1}(q)_k, the sum Σ_{k≤K} (−1)^k q^{k+1}(q)_k is Q_{K+1} + Q_{K+2} − 1, so this is the formula σ = 1 + Σ_{n≥0} (−1)^n q^{n+1}(q)_n of Andrews, Dyson and Hickerson (from memory; verified to q²⁰⁰), which here follows from (i).
 
 ---
 
@@ -89,7 +89,9 @@ For e = 2, 4 the series C_e is a Lambert-type series with another power of q in 
 
 3. **σ.** Class B contains σ with an eta quotient as coefficient, as d1151 contains f with θ₄. σ is the q-series whose coefficients belong to a Maass form, the subject of the first part of this project; here it comes out of the census of double sums by a test on saddle points. The exponent 1/60 that the census finds for the class at q = −1 is not explained here.
 
-4. **What did not work.**
+5. **Remarks of ChatGPT's reading (7 Dec), checked.** (a) For e = 4 the factor (q³; q²)∞ = (q; q²)∞/(1 − q) is not an eta quotient; the wording of §0 is corrected. (b) The first formula of Theorem 154 for r = 1 reads 𝔉_B(1, e) = Σ_n w_n·(σ − 2Q_n) with w_n = (−1)^n q^{n²+en/2}/(q²; q²)_n: a weighted sum of the deviations of the partial sums from σ/2, with the eta product as the total weight. (c) At q = −1, Q₀ = 0, Q₁ = 1, Q_n = −1 for n ≥ 2: correct ((q)_k vanishes there for k ≥ 2), and (q; q²)∞ = 1/(−q; q)∞ is singular there; so the bounded parts and the exponent 1/60 of the census at q = −1 come from a cancellation between the two terms of the product form. It proposes this cancellation as the next target. (d) Leads from the literature named there, not read here: J. Lovejoy, *Quantum q-series identities* (2024; sums of tails for σ); J. Lovejoy, R. Osburn, *Real quadratic double sums* (2015); K. Bringmann, C. Nazaroglu, *Quantum modular forms from real-quadratic double sums* (2023); S. Zwegers, *Mock Maass theta functions* (in `docs/library.md`). According to the note, none of them contains the identity of Theorem 154; this was not checked here. (e) A caution from the note: an eta quotient times σ is not itself a Maass form; its coefficients are convolutions.
+
+6. **What did not work.**
 
    | # | What was tried | Test and outcome | What it means |
    | --- | --- | --- | --- |

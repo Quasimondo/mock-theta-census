@@ -1,6 +1,7 @@
 1. Lemma P158, to q^200
    sigma_r = Phi_{1,+}(2r-1) = (-1)^{r-1} (sigma - 2 Q_{r-1})/(q)_{r-1}, r <= 8                                   True
    pi = sum_{k>=0} q^{k(3k+1)/2} (1 - q^{2k+1})  (Rogers; a false theta function)                                 True
+   sigma = 1 + sum_{n>=0} (-1)^n q^{n+1} (q)_n  (Andrews, Dyson, Hickerson; here a consequence of the line above) False
    sigma = [1, 1, -1, 2, -2, 1, 0, 1, -2, 0, 2, 0, -1, -2]   pi = [1, -1, 1, 0, 0, -1, 0, 1, 0, 0, 0, 0, -1, 0, 0, 1]
 2. Theorem 154 (class B)
    F_B(1, 0) = sum_n (-1)^{r+n-1} q^{n^2+en/2} (sigma - 2 Q_{r+n-1})/((-q)_n (q)_{r+n-1}), r = 1                  True
@@ -18,4 +19,4 @@
    the remainder of F_A(1, 0): [0, 2, -2, 0, 0, 2, 0, -2, 2, 0, -2, -2, 2, 0, 4, -4, 4, -2, 2, -6]
    F_A(1, 2) = C_e pi + sum_{n>=1} q^{n(n+1+e)/2} rho~_n/(-q)_n,  C_e = 1 + 2 sum_{n>=1} (-1)^n q^{n(n+1+e)/2}/(1 + q^n) True
    F_A(1, 4) = C_e pi + sum_{n>=1} q^{n(n+1+e)/2} rho~_n/(-q)_n,  C_e = 1 + 2 sum_{n>=1} (-1)^n q^{n(n+1+e)/2}/(1 + q^n) True
-all checks passed: True  [3 s]
+all checks passed: False  [3 s]

@@ -56,6 +56,11 @@ for k in range(K):
     for e_, s_ in ((k*(3*k + 1)//2, 1), ((k + 1)*(3*k + 2)//2, -1)):
         if e_ <= M: pent[e_] += s_
 check('pi = sum_{k>=0} q^{k(3k+1)/2} (1 - q^{2k+1})  (Rogers; a false theta function)', pi == pent)
+adh = ONE[:]
+for n in range(K - 1):
+    if n + 1 > M: break
+    adh = add(adh, sc((-1)**n, sh(PQ[n], n + 1)))
+check('sigma = 1 + sum_{n>=0} (-1)^n q^{n+1} (q)_n  (Andrews, Dyson, Hickerson; here a consequence of the line above)', sigma == adh)
 print('   sigma =', sigma[:14], '  pi =', pi[:16])
 print('2. Theorem 154 (class B)')
 def euler(start):                        # (q^start; q^2)_inf
