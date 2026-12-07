@@ -2,7 +2,7 @@
 
 Consolidated from addenda v159–v163, v165–v172 and v175 of this repository (7 Dec 2026). §0 was written by Claude Fable 5.2 for this document; Parts 1 to 9 are the proofs, taken unchanged from the addenda in logical order. The file is generated: `psi_star/theorems/assemble_classes.py`.
 
-**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked v159 to v171 with its own code and read the proofs; its notes stand at the top of those addenda ("Independent check"), and it found no gap. v172 (the end of Part 7) was rechecked in the same way; v175 (Part 9) is not yet checked. The census itself (`census2/`) is the work of the second model.
+**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked v159 to v171 with its own code and read the proofs; its notes stand at the top of those addenda ("Independent check"), and it found no gap. v172 (the end of Part 7) and v175 (Part 9) were rechecked in the same way. The census itself (`census2/`) is the work of the second model.
 
 **What this document is.** The rank-2 census of this repository lists 4,843 double sums Σ s₁^m s₂^n q^{E(m,n)} F₁(m)F₂(n) with factors (−q)_m^{±1} and classifies them by their growth at roots of unity. For 916 of them a saddle-point count predicts the growth at the roots of odd order by a hyperbolic volume; 24 functions have no such volume. They form four classes of six. This document says what these 24 functions are near the roots of unity where they grow: sums over the fifth-order mock theta functions f₀, f₁ (two classes), 2φ/√5 times ψ₁ or ψ₀/q at q = 1 (a third class), and functions governed by the third-order function f through d1151 = θ₄·f + 4R (the fourth). The method is elementary: bounds for the single terms, and a count of residue classes around the largest term. No modular transformation is used.
 
@@ -47,7 +47,7 @@ Labels as in the addenda: **proved** means a complete argument is written in the
 **Roots of odd order (Part 1).**
 
 - *Lemma P155 (v159; proved).* For odd N: (−ζ; ζ)_{Nk+r} = 2^k(−ζ; ζ)_r, the series of a sum with two factors 1/(−q) converges absolutely at ζ, to a finite sum f°(ζ) over the residues with the factors 1/(1 − s_i/2).
-- *Theorem 156 (v165; proved, given P155).* For two factors 1/(−q) and a positive definite form, the terms of f(ρζ) are at most C·θ^{⌊m/N⌋+⌊n/N⌋} with θ < 1, uniformly in ρ; so f(ρζ) → f°(ζ). For a factor (−q) the corresponding statement (a regularised value) is numerical (Observation M39).
+- *Theorem 156 (v165; proved, given P155).* For two factors 1/(−q) and a positive definite form, the terms of f(ρζ) are at most C·θ^{⌊m/N⌋+⌊n/N⌋} with θ < 1, uniformly in ρ; so f(ρζ) → f°(ζ). For a factor (−q)_m with the sign −1 and a factor 1/(−q)_n the radial limit is the regularised value (Theorem 179 of v177; Observation M39 of v159 had it numerically).
 
 **The census (Part 2; numerical).** Observation M40 (v159): the volume rule for the quantum-type functions. Observation M41 (v160): of the 916 functions of sign-twist type, 892 grow at the largest saddle volume and 24 have no saddle volume; these are the four classes of §0.1.
 
@@ -78,7 +78,7 @@ Labels as in the addenda: **proved** means a complete argument is written in the
 
 **The class of d1151: identities and all constants (Part 9).** *Lemma P169, Theorem 172 (v175; proved, given P156):* 𝔉(−2k, 2k) + q^{1+k}𝔉(−2k − 4, 2k + 4) = 2Φ(−2k) + 2q^{1+k}Φ(2k + 4); for d + e = −2s ≤ 0, 𝔉(d, e) = (−1)^s T_s(−d/2; 1/q)·d1151 plus a combination of 1, f₀, f₁, with T_s(k; p) = Σ_l (−1)^l p^{l²}[s choose k − 2l]_p; and d1243 = q²(q³ − 1)(q² − 1)·𝔉(4, 6) − (1 + q³)·𝔉(2, 4) + single sums. *Theorem 173 (v175; proved, given Theorems 172, 165, 170 of v174):* Ξ_{0,0}(ζ) ≠ 0 at every root of even order; Ξ_{2i,2j}(ζ) = (−x)^s T_s(−i; 1/ζ)·Ξ_{0,0}(ζ) with s ≡ −(i + j) mod N; Ξ_{0,0}(ζ) = N²/(g·Σ_s (−x)^s H_s); the zeros for i + j ≡ 0 with i odd, and for 4 | N. *Theorem 174 (v175; proved, given Theorems 172, 165):* at q = −e^{−t}, d1243/(t·d1151) → 1/4 and t·log|d1243| → π²/24.
 
-**Beyond the four classes.** *Theorems 167, 168, Observation M49 (v173; not reproduced in the parts below).* For every sign-twist sum of the census the exponent at a root of unity is at most the maximum of the termwise exponent, a number that depends on the class and the parity of the order; a sum with positive terms attains it at q = 1. In the census the bound is attained in 420 of 6,544 cells with a positive value, among them by 181 functions of the class "neither" whose exponent is a dilogarithm value and not rational. *Theorems 169 to 171, Corollary 39 (v174; not reproduced below):* that the bound is attained is proved, with constants, at q = 1 for all 228 functions concerned and at q = −1 for 93 of 96; Theorem 170 there is Theorem 165 for every form with even d, e and all signs, and Theorem 171 is Corollary 36 for every a, b ≥ −1, d and a sign on m. *Theorems 175 to 177 (v176; not reproduced below):* at q = 1 a sign on a variable with the factor (−q)_m turns the sum over that variable into the value 1/(1 + 2y^b) of a divergent geometric series, up to exponentially small terms; so all 916 functions of sign-twist type are settled at q = 1, and the radial limit 2/3 = f°(1) is proved for the 194 functions with (−q)_m, 1/(−q)_n and a sign (compare Observation M39 in Part 2).
+**Beyond the four classes.** *Theorems 167, 168, Observation M49 (v173; not reproduced in the parts below).* For every sign-twist sum of the census the exponent at a root of unity is at most the maximum of the termwise exponent, a number that depends on the class and the parity of the order; a sum with positive terms attains it at q = 1. In the census the bound is attained in 420 of 6,544 cells with a positive value, among them by 181 functions of the class "neither" whose exponent is a dilogarithm value and not rational. *Theorems 169 to 171, Corollary 39 (v174; not reproduced below):* that the bound is attained is proved, with constants, at q = 1 for all 228 functions concerned and at q = −1 for 93 of 96; Theorem 170 there is Theorem 165 for every form with even d, e and all signs, and Theorem 171 is Corollary 36 for every a, b ≥ −1, d and a sign on m. *Theorems 175 to 177 (v176; not reproduced below):* at q = 1 a sign on a variable with the factor (−q)_m turns the sum over that variable into the value 1/(1 + 2y^b) of a divergent geometric series, up to exponentially small terms; so all 916 functions of sign-twist type are settled at q = 1, and the radial limit 2/3 = f°(1) is proved for the 194 functions with (−q)_m, 1/(−q)_n and a sign. *Theorems 178 to 180 (v177; not reproduced below):* the same at every root of odd order, in the block index; the radial limit f°(ζ) for these 194 functions, so that Observation M39 of Part 2 is proved for every sign-twist function of the census that is bounded at the roots of odd order.
 
 **The 24 functions at a glance.**
 
@@ -113,7 +113,7 @@ Labels as in the addenda: **proved** means a complete argument is written in the
 - d1243 at q = −1: the error term in d1243/d1151 = t/4 + O(t²) (the limit is Theorem 174; the rate of convergence in Theorem 165 is missing).
 - Whether the constants of Corollaries 35, 36 are non-zero for every even N (verified for N ≤ 20; a finite question for each N after Theorem 164), those of Theorem 165 for the five members other than d1151 (exact for N ≤ 120, Observation M51 of v175; for d1151 it is Theorem 173), and those of Theorem 166 for every odd N (verified for N ≤ 21).
 - The size of f₁ or f₀ at a root of order divisible by 5 where it drops out; a closed form of Λ_e(ζ) (for Ξ_{d,e}(ζ) it is Theorem 173).
-- The radial behaviour for a factor (−q) in general (Observation M39; for the class C it is Theorem 166; at q = 1 with a sign it is Theorem 177 of v176).
+- The radial behaviour for a factor (−q) is settled at the roots of odd order: growth without a sign (Theorem 166 for the class C), the radial limit f°(ζ) with a sign (Theorem 179 of v177).
 - The volume rule (Observation M40) itself is not proved.
 - Literature: whether the series in (−q)_{j−1} for π_k, the expansions, and the limits are known (Lovejoy and Osburn on double sums; the fifth-order functions at roots of unity). Not searched beyond the entries of `docs/library.md`.
 
@@ -134,7 +134,7 @@ Labels as in the addenda: **proved** means a complete argument is written in the
 | Lemma P164, Theorem 164, Corollary 37 | v170 | 6 | yes (`psi_star/v170/check_v170.py`) |
 | Lemma P165, Theorem 165, Corollary 38, Observation M47 | v171 | 8 | yes (`psi_star/v171/check_v171.py`) |
 | Lemma P166, Theorem 166, Observation M48 | v172 | 7 | yes (`psi_star/v172/check_v172.py`) |
-| Lemma P169, Theorems 172, 173, 174, Corollary 40, Observation M51 | v175 | 9 | not yet |
+| Lemma P169, Theorems 172, 173, 174, Corollary 40, Observation M51 | v175 | 9 | yes (`psi_star/v175/check_v175.py`) |
 
 v164 (Observation M42: the first numerics near q = −1) is not reproduced; its statements are contained in Corollaries 33, 34.
 
@@ -218,7 +218,7 @@ Numerical findings that define the question. Nothing in the later parts depends 
 
 ### [v159 §2] The radial limit
 
-**Observation M39 (verified here; proved in part: for two factors 1/(−q) it is Theorem 156 of v165, which also shows that such a function is bounded on every radius of odd order).** For a function of the census with factors 1/(−q), (−q) that is bounded on the radius at a root ζ of odd order, lim_{ρ→1} f(ρζ) = f°(ζ).
+**Observation M39 (verified here; proved, given Theorem 156 of v165 for two factors 1/(−q), which also shows that such a function is bounded on every radius of odd order, and Theorem 179 of v177 for a factor (−q)_m with the sign −1 and a factor 1/(−q)_n).** For a function of the census with factors 1/(−q), (−q) that is bounded on the radius at a root ζ of odd order, lim_{ρ→1} f(ρζ) = f°(ζ).
 
 Checked (`rootval.py`): f(ρζ) by direct summation at 1 − ρ = 8, 4, 2, 1·10⁻⁴, three Richardson steps, against f°(ζ).
 

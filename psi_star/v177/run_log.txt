@@ -1,0 +1,28 @@
+Part 0. The two families of v176: 194 and 194 functions
+   census: the 1115 cells at roots of odd order (orders [1, 3, 5, 7, 9, 11, 13]) of the 194 functions with ((-q)_m, 1/(-q)_n) all have the exponent 0 ok
+Part 1. Lemma P171: the factor (-q)_{Nk+r} for complex k
+   P_r(k) = (-q)_{Nk+r} at integers k (zeta = e(1/3), e(2/5))                                                           ok
+   |P_r(kappa + i tau)| <= C e^{(B(U+) + Theta^2/4)/(N^2 t)}: largest log of the ratio on a grid: -0.05                 ok
+   P_r(k) -> (-zeta; zeta)_r 2^k: largest relative difference at N^2 t = 0.01: 2.8e-02                                  ok
+Part 2. Theorem 178: the alternating sum I_n, the contour integral L_n, and the limit
+      (a, b, d) = (2, -1, 0), n = 4, zeta = e(1/3), N^2 t = 0.10:  I_n = -0.035338-0.578606i;  limit expression -0.021065-0.563704i;  |I_n - L_n| = 3.9e-08 (bound 9.6e-07)  [26 s]
+      (a, b, d) = (1,  1, 1), n = 7, zeta = e(1/3), N^2 t = 0.10:  I_n = 0.038252+0.021026i;  limit expression 0.042359+0.023205i;  |I_n - L_n| = 1.6e-14 (bound 9.5e-13)  [50 s]
+   I_n = L_n up to the horizontal sides: below 5 times the bound, or below 1e-10 (quadrature)                           ok
+   I_5 - limit expression -> 0 for (2, -1, 0) at e(1/3): 7.2e-04 at N^2 t = 0.02, 1.8e-04 at 0.005                      ok
+Part 3. Theorem 179: the radial limit f°(zeta) for the factors ((-q)_m, 1/(-q)_n), N^2 t = 0.02, 0.01, 0.005, two Richardson steps
+      zeta = e(1/3): 194 functions; largest error, relative to max(1, |f°|): 1.4e-03 extrapolated, 4.1e-02 at N^2 t = 0.005; smallest |f°| = 1.155;  d900: f° = 3.00000+0.57735i, extrapolated 2.99996+0.57734i  [81 s]
+         all within 3e-3 of f°(zeta) after extrapolation                                                                ok
+      zeta = e(1/5): 194 functions; largest error, relative to max(1, |f°|): 1.8e-03 extrapolated, 5.4e-02 at N^2 t = 0.005; smallest |f°| = 0.731;  d900: f° = 4.74536-0.84088i, extrapolated 4.74530-0.84092i  [178 s]
+         all within 3e-3 of f°(zeta) after extrapolation                                                                ok
+      zeta = e(2/5): 36 functions; largest error, relative to max(1, |f°|): 1.3e-03 extrapolated, 3.5e-02 at N^2 t = 0.005; smallest |f°| = 0.494;  d900: f° = 3.25464+5.61383i, extrapolated 3.25459+5.61379i  [227 s]
+         all within 3e-3 of f°(zeta) after extrapolation                                                                ok
+      zeta = e(1/7): 36 functions; largest error, relative to max(1, |f°|): 2.2e-03 extrapolated, 6.3e-02 at N^2 t = 0.005; smallest |f°| = 0.290;  d900: f° = 2.99454-0.80698i, extrapolated 2.99448-0.80704i  [320 s]
+         all within 3e-3 of f°(zeta) after extrapolation                                                                ok
+Part 4. Theorem 180: the factors ((-q)_m, (-q)_n) at zeta = e(1/3), e(2/5): f/E_beta against Omega^-(zeta), N^2 t = 0.02, 0.01, 0.005
+      zeta = e(1/3): 194 functions; largest relative error 1.5e-03;  N^2 t log|E_beta| = 0.1451, 0.1245, 0.1125 for d69 (k_c(v_c) = 0.0970)  [394 s]
+         all within 2e-3 (relative) of Omega^- after extrapolation                                                      ok
+      zeta = e(2/5): 35 functions; largest relative error 1.0e-03;  N^2 t log|E_beta| = 0.1142, 0.0951, 0.0838 for d702 (k_c(v_c) = 0.0690)  [492 s]
+         all within 2e-3 (relative) of Omega^- after extrapolation                                                      ok
+   Omega^-(zeta) is not 0 for the 194 functions at the primitive roots of odd order N <= 15 (smallest modulus 0.145: d4219 at e(2/7)) ok
+   N = 1: Omega^- = 1/(1 + 2 y_c^b) (Theorem 176)                                                                       ok
+all checks passed: True  [493 s]

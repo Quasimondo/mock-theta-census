@@ -166,7 +166,7 @@ d900 is the function for which v159 computed the regularised value at the roots 
 
 2. **"Below the bound" was the boundary value.** The exponent of Theorem 176 is the maximum of the termwise exponent H_odd on the edge u = 0, where the variable m is absent. So for the 166 functions of the class "neither" concerned, the census had measured the exponent of the single sum ψ^{(c,e)} = Σ q^{(cn²+en)/2}(−q)_n, and the double sum is this single sum times 1/(1 + 2y_c^b) to leading order.
 
-3. **The roots of odd order.** At a root ζ of odd order N the same sign makes consecutive blocks of N terms alternate, with (−ζ; ζ)_{Nk+r} = 2^k(−ζ; ζ)_r (Lemma P155). The contour of Theorem 175 in the block index k should give the radial limit f°(ζ) for the classes with (−q)_m, 1/(−q)_n and a sign (Observation M39 of v159 for a factor (−q)). Not done here: the poles of P then lie at the height π/N, and the constants have to be redone.
+3. **The roots of odd order.** At a root ζ of odd order N the same sign makes consecutive blocks of N terms alternate, with (−ζ; ζ)_{Nk+r} = 2^k(−ζ; ζ)_r (Lemma P155). The contour of Theorem 175 in the block index k should give the radial limit f°(ζ) for the classes with (−q)_m, 1/(−q)_n and a sign (Observation M39 of v159 for a factor (−q)). This is done in v177: the poles of P then begin at the height π/(N²t) in k, above the contour.
 
 4. **What did not work.**
 
@@ -181,7 +181,7 @@ d900 is the function for which v159 computed the regularised value at the roots 
 ## 6. Open
 
 1. A check of this addendum by the second instance.
-2. The roots of odd order N > 1 for a factor (−q)_m with a sign (Remark 3): the radial limit f°(ζ), which is Observation M39 of v159 for these classes.
+2. The roots of odd order N > 1 for a factor (−q)_m with a sign (Remark 3): done in v177 (Theorems 178 to 180): the radial limit f°(ζ), which is Observation M39 of v159 for these classes, and the growth for two factors (−q).
 3. The functions of R type that stay below the termwise bound at the roots of even order (the classes with two factors 1/(−q) and the measured exponent 1/60, apart from the classes (1, ±1, 2) of v166 to v168): there a factor 1/(−q)_n has small denominators, and the method of v166 would have to be repeated class by class.
 4. The expansion of f(e^{−t}) in powers of t in Theorem 177 (the numbers of M52 (c) fit a power series with a first coefficient between −4.5 and 0.8), and the constant in f ~ ψ^{(c,e)}/(1 + 2y_c^b) to the next order.
 5. The functions with a factor 1/(q)_n or the coupling factor (open item 4 of v173).

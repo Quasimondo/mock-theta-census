@@ -21,7 +21,7 @@ with s₁, s₂ = ±1, a ≡ d and c ≡ e mod 2 (so E is an integer), and each 
        f°(ζ) = g₁·g₂·Σ_{0≤r,s<N} s₁^r s₂^s ζ^{E(r,s)} F₁(r) F₂(s),        g = 1/(1 − s/2) for a factor 1/(−q).
 
    For a factor (−q) the sum over the periods is Σ_k (2s)^k, which diverges; f°(ζ) is defined by the same formula with g = 1/(1 − 2s).
-2. **Observation M39 (verified here; proved in part: for two factors 1/(−q) it is Theorem 156 of v165; for a factor (−q)_m with the sign −1 and a factor 1/(−q)_n, at q = 1, it is Theorem 177 of v176; §2).** f°(ζ) is the radial limit of f at ζ: for d1151, d429, d2613, d3711 (two factors 1/(−q)) and for d900 (one factor (−q), the regularised value), at the roots of order 3, 5, 7, with relative differences between 4·10⁻⁹ and 7·10⁻⁴ after extrapolation. One value costs O(N²) operations: a second for N = 400, against 25 minutes for a probe of the census.
+2. **Observation M39 (verified here; proved, given Theorem 156 of v165 for two factors 1/(−q), and Theorem 179 of v177 for a factor (−q)_m with the sign −1 and a factor 1/(−q)_n, which together are this statement for the five functions named and for every sign-twist function of the census that is bounded at the roots of odd order; §2).** f°(ζ) is the radial limit of f at ζ: for d1151, d429, d2613, d3711 (two factors 1/(−q)) and for d900 (one factor (−q), the regularised value), at the roots of order 3, 5, 7, with relative differences between 4·10⁻⁹ and 7·10⁻⁴ after extrapolation. One value costs O(N²) operations: a second for N = 400, against 25 minutes for a probe of the census.
 3. **Observation M40 (the volume rule; verified; §4).** For each of the 254 functions of quantum type with these factors,
 
        log|f°(e^{2πi/N})| = (Vol/2π)·N + β·log N + O(1)     (N odd, N → ∞),
@@ -54,7 +54,7 @@ The lemma is a statement about the series at the point ζ. It does not say that 
 
 ## 2. The radial limit
 
-**Observation M39 (verified here; proved in part: for two factors 1/(−q) it is Theorem 156 of v165, which also shows that such a function is bounded on every radius of odd order).** For a function of the census with factors 1/(−q), (−q) that is bounded on the radius at a root ζ of odd order, lim_{ρ→1} f(ρζ) = f°(ζ).
+**Observation M39 (verified here; proved, given Theorem 156 of v165 for two factors 1/(−q), which also shows that such a function is bounded on every radius of odd order, and Theorem 179 of v177 for a factor (−q)_m with the sign −1 and a factor 1/(−q)_n).** For a function of the census with factors 1/(−q), (−q) that is bounded on the radius at a root ζ of odd order, lim_{ρ→1} f(ρζ) = f°(ζ).
 
 Checked (`rootval.py`): f(ρζ) by direct summation at 1 − ρ = 8, 4, 2, 1·10⁻⁴, three Richardson steps, against f°(ζ).
 
