@@ -1,0 +1,68 @@
+   916 functions with two factors (-q)^{+-1} and no coupling factor                                     ok
+   known values: class of d1151, even: 1/24; classes with (-q)_m and a = 1 or c = 1, odd: 1/240; two factors 1/(-q), odd: 0 ok
+Part 1. Theorem 167 against the 6544 probed cells of these functions
+      even   below          3234
+      even   equal, > 0     192
+      odd    below          1310
+      odd    equal, > 0     228
+      odd    equal, both 0  1580
+   no measured exponent exceeds kappa_term                                                              ok
+Part 2. Where the bound is attained with kappa_term > 0
+   even order: class (a, b, c; s1, s2; F1, F2), functions, cells, orders probed, kappa_term, maximiser (u, v)
+      (1, -1, 2; -, +; (-q)  , 1/(-q))   6 functions, 11 cells, orders [2, 4], kappa = 0.016667 = 1/60, at (0.000, 0.481)
+      (1,  1, 2; -, +; (-q)  , 1/(-q))   6 functions, 12 cells, orders [2, 4], kappa = 0.016667 = 1/60, at (0.000, 0.481)
+      (2, -1, 2; -, +; (-q)  , 1/(-q))   9 functions, 17 cells, orders [2, 4], kappa = 0.016667 = 1/60, at (0.000, 0.481)
+      (2, -1, 2; -, +; 1/(-q), 1/(-q))   9 functions, 17 cells, orders [2, 4], kappa = 0.041667 = 1/24, at (0.693, 0.693)
+      (2, -1, 2; +, +; 1/(-q), 1/(-q))   6 functions, 20 cells, orders [2, 4, 6, 8, 10, 12, 14], kappa = 0.041667 = 1/24, at (0.693, 0.693)
+      (2,  1, 2; -, +; (-q)  , 1/(-q))   9 functions, 16 cells, orders [2, 4], kappa = 0.016667 = 1/60, at (0.000, 0.481)
+      (2,  1, 2; -, +; 1/(-q), 1/(-q))   9 functions, 18 cells, orders [2, 4], kappa = 0.028696 (not rational with denominator <= 480), at (0.382, 0.382)
+      (2,  1, 2; +, +; 1/(-q), 1/(-q))   6 functions, 11 cells, orders [2, 4], kappa = 0.028696 (not rational with denominator <= 480), at (0.382, 0.382)
+      (3, -1, 2; -, +; (-q)  , 1/(-q))  12 functions, 24 cells, orders [2, 4], kappa = 0.016667 = 1/60, at (0.000, 0.481)
+      (3,  1, 2; -, +; (-q)  , 1/(-q))  12 functions, 23 cells, orders [2, 4], kappa = 0.016667 = 1/60, at (0.000, 0.481)
+      (3,  2, 2; -, +; (-q)  , 1/(-q))  12 functions, 23 cells, orders [2, 4], kappa = 0.016667 = 1/60, at (0.000, 0.481)
+   odd order: class (a, b, c; s1, s2; F1, F2), functions, cells, orders probed, kappa_term, maximiser (u, v)
+      (1, -1, 2; -, +; 1/(-q), (-q)  )   6 functions,  6 cells, orders [1], kappa = 0.002457 (not rational with denominator <= 480), at (0.000, 0.281)
+      (1, -1, 2; +, +; (-q)  , 1/(-q))   6 functions,  6 cells, orders [1], kappa = 0.004167 = 1/240, at (0.481, 0.000)
+      (1, -1, 3; -, +; 1/(-q), (-q)  )   8 functions,  8 cells, orders [1], kappa = 0.001747 (not rational with denominator <= 480), at (0.000, 0.199)
+      (1, -1, 3; +, +; (-q)  , 1/(-q))   8 functions,  8 cells, orders [1], kappa = 0.004167 = 1/240, at (0.481, 0.000)
+      (1,  1, 2; -, +; 1/(-q), (-q)  )   6 functions,  6 cells, orders [1], kappa = 0.002457 (not rational with denominator <= 480), at (0.000, 0.281)
+      (1,  1, 2; +, +; (-q)  , 1/(-q))   6 functions,  6 cells, orders [1], kappa = 0.004167 = 1/240, at (0.481, 0.000)
+      (1,  1, 3; -, +; 1/(-q), (-q)  )   8 functions,  8 cells, orders [1], kappa = 0.001747 (not rational with denominator <= 480), at (0.000, 0.199)
+      (1,  1, 3; +, +; (-q)  , 1/(-q))   8 functions,  8 cells, orders [1], kappa = 0.004167 = 1/240, at (0.481, 0.000)
+      (2, -1, 1; -, +; 1/(-q), (-q)  )   6 functions,  6 cells, orders [1], kappa = 0.004167 = 1/240, at (0.000, 0.481)
+      (2, -1, 2; -, +; 1/(-q), (-q)  )   9 functions,  9 cells, orders [1], kappa = 0.002457 (not rational with denominator <= 480), at (0.000, 0.281)
+      (2, -1, 2; +, +; (-q)  , (-q)  )   6 functions,  6 cells, orders [1], kappa = 0.008333 = 1/120, at (0.481, 0.481)
+      (2, -1, 3; -, +; 1/(-q), (-q)  )  12 functions, 12 cells, orders [1], kappa = 0.001747 (not rational with denominator <= 480), at (0.000, 0.199)
+      (2,  1, 1; -, +; 1/(-q), (-q)  )   6 functions,  6 cells, orders [1], kappa = 0.004167 = 1/240, at (0.000, 0.481)
+      (2,  1, 2; -, +; 1/(-q), (-q)  )   9 functions,  9 cells, orders [1], kappa = 0.002457 (not rational with denominator <= 480), at (0.000, 0.281)
+      (2,  1, 3; -, +; 1/(-q), (-q)  )  12 functions, 12 cells, orders [1], kappa = 0.001747 (not rational with denominator <= 480), at (0.000, 0.199)
+      (2,  2, 3; -, +; 1/(-q), (-q)  )  12 functions, 12 cells, orders [1], kappa = 0.001747 (not rational with denominator <= 480), at (0.000, 0.199)
+      (3, -1, 1; -, +; 1/(-q), (-q)  )   8 functions,  8 cells, orders [1], kappa = 0.004167 = 1/240, at (0.000, 0.481)
+      (3, -1, 2; -, +; 1/(-q), (-q)  )  12 functions, 12 cells, orders [1], kappa = 0.002457 (not rational with denominator <= 480), at (0.000, 0.281)
+      (3, -1, 3; -, +; 1/(-q), (-q)  )  16 functions, 16 cells, orders [1], kappa = 0.001747 (not rational with denominator <= 480), at (0.000, 0.199)
+      (3,  1, 1; -, +; 1/(-q), (-q)  )   8 functions,  8 cells, orders [1], kappa = 0.004167 = 1/240, at (0.000, 0.481)
+      (3,  1, 2; -, +; 1/(-q), (-q)  )  12 functions, 12 cells, orders [1], kappa = 0.002457 (not rational with denominator <= 480), at (0.000, 0.281)
+      (3,  1, 3; -, +; 1/(-q), (-q)  )  16 functions, 16 cells, orders [1], kappa = 0.001747 (not rational with denominator <= 480), at (0.000, 0.199)
+      (3,  2, 2; -, +; 1/(-q), (-q)  )  12 functions, 12 cells, orders [1], kappa = 0.002457 (not rational with denominator <= 480), at (0.000, 0.281)
+      (3,  2, 3; -, +; 1/(-q), (-q)  )  16 functions, 16 cells, orders [1], kappa = 0.001747 (not rational with denominator <= 480), at (0.000, 0.199)
+   11 classes at even order, 24 at odd order (q = 1)                                                    ok
+Part 3. q = 1: the sign pattern
+      s = (-1, +1), F = ((-q)  , (-q)  ): smaller, > 0 194
+      s = (-1, +1), F = ((-q)  , 1/(-q)): bounded      194
+      s = (-1, +1), F = (1/(-q), (-q)  ): equal        194
+      s = (+1, +1), F = ((-q)  , (-q)  ): equal        6
+      s = (+1, +1), F = ((-q)  , 1/(-q)): equal        28
+   at q = 1 the bound is attained exactly when no sign -1 sits on a variable with the factor (-q)       ok
+   Theorem 168: the 140 functions with s1 = s2 = + have kappa = kappa_term at q = 1 (max difference 3.4e-06) ok
+Part 4. By class of the census
+      R type        attained, exponent rational          128
+      R type        grows, below the bound everywhere    172
+      mock          attained, exponent rational          1
+      neither       attained, exponent not rational      181
+      neither       attained, exponent rational          14
+      neither       grows, below the bound everywhere    166
+      quantum type  bounded at all probed roots          249
+      quantum type  grows, below the bound everywhere    5
+   181 of the 361 functions of the class "neither" attain the bound with an exponent that is not rational ok
+   the exponents that are not rational: 0.0017469, 0.0024569, 0.0286958
+all checks passed: True  [1 s]

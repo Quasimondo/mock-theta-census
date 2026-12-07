@@ -1216,7 +1216,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - The four classes at all roots: two factors 1/(-q): bounded at odd order, growth at even order (1/60 resp. 1/24); with (-q)_m: 1/60 at even, 1/240 at odd order.
 - Did not work: nothing; first runs at orders 5, 7 with t four times larger left 1e-3.
 - Open: Omega != 0 for all odd N; d1243 at -1; other census functions with a factor (-q) at odd roots by the same count.
-- Next free numbers: addendum v173, Theorem 167, Lemma P167, Observation M49, Corollary 39.
+**v173 (7 Dec 2026): the termwise bound for the exponent of every sign-twist sum, against the census (Theorems 167, 168, Observation M49).** `docs/addendum-v173.md`, `psi_star/v173/termwise.py` (2 s; numpy, scipy; reads census2). Not yet checked by the second instance. Not in the consolidated document (one pointer in its §0.2).
+- A(u) = pi^2/6 - Li2(e^{-u}), B(u) = Li2(-e^{-u}) + pi^2/12; eps = +1 for 1/(-q)_n, -1 for (-q)_n. H_even = -Q + eps1 A(u) + eps2 A(v); H_odd = -Q - eps1 B(u) - eps2 B(v); kappa_term = max H/(4 pi^2) (class and parity only).
+- Theorem 167: |f(zeta e^{-t})| <= (C/t^4) e^{4 pi^2 kappa_term/(N^2 t)} (P162 (d), P166 (a)). Theorem 168: positive terms, q = 1: t log f -> 4 pi^2 kappa_term. The census pre-filter predict_kappa (gen2.py) is this maximum at q = 1.
+- M49: 916 functions, 6544 cells: none above; equal with value > 0 in 420 cells (192 even, 228 at q = 1), equal with 0 in 1580, below in 4544. q = 1 (616 functions with kappa_term > 0): attained iff no sign -1 on a variable with (-q): (-,+; 1/(-q), (-q)) 194 equal, (+,+) 34 equal; (-,+; (-q), 1/(-q)) 194 bounded; (-,+; (-q), (-q)) 194 smaller > 0. Even order: 11 classes (96 functions): class of d1151 and its twist (2,-1,2; -,+) (1/24), (2,1,2; +-,+; 1/(-q),1/(-q)) (0.0286958), seven classes (a,b,2; -,+; (-q),1/(-q)) (1/60).
+- Non-rational exponents (181 of the 361 'neither'): 0.0024569 (y^3+y^2 = 1, y = 1/plastic number), 0.0017469 (y^4+y^3 = 1), 0.0286958 (y^3+y = 1); census fits 1/407, 7/4007, 112/3903.
+- Not sharp: classes B, A of v166 at even order (kappa_term = 1/32, 5/96 vs 1/60: the m-sum sigma or pi cancels) and all 254 quantum-type functions (kappa_term_even > 0, bounded).
+- Heuristic for the q = 1 rule: interior maximiser -> ratio of consecutive terms 1 -> a sign cancels the leading term; boundary maximiser -> geometric inner sum 1/(1 +- r).
+- Open: proofs of attainment class by class (methods of Theorems 163, 165, 166); the 166 + 172 functions growing below the bound (next maximum); the same survey with factors 1/(q)_n and the coupling factor.
+- Next free numbers: addendum v174, Theorem 169, Lemma P167, Observation M50, Corollary 39.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

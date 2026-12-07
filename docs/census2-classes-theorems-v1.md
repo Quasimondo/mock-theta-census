@@ -76,6 +76,8 @@ Labels as in the addenda: **proved** means a complete argument is written in the
 
 **The class of d1151 at roots of even order (Part 8).** *Lemma P165, Theorem 165, Corollary 38 (v171; proved, given P162 (d)):* 𝔉(d, e)/E₂ → 2^{−(d+e)/(2N)}Ξ_{d,e}(ζ), |E₂| ≥ c·t²e^{π²/(6N²t)}; at q = −1 the proportions 1, −1/2, 1/2, 0, −1/4, 1/4.
 
+**Beyond the four classes.** *Theorems 167, 168, Observation M49 (v173; not reproduced in the parts below).* For every sign-twist sum of the census the exponent at a root of unity is at most the maximum of the termwise exponent, a number that depends on the class and the parity of the order; a sum with positive terms attains it at q = 1. In the census the bound is attained in 420 of 6,544 cells with a positive value, among them by 181 functions of the class "neither" whose exponent is a dilogarithm value and not rational.
+
 **The 24 functions at a glance.**
 
 | class | root | size | leading behaviour | source |
