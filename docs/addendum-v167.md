@@ -104,7 +104,7 @@ Numerics (`limits.py`; 𝔉/f₀):
 ## 4. Open
 
 1. A check of this addendum by the second instance.
-2. The same at the other roots of even order: the maximum of the terms and the ratio of neighbours there (Observation M44 of v166 is numerical).
+2. The same at the other roots of even order is done in v168 (Theorems 160, 161, Corollary 35): the maximum of the terms is e^{π²/(15N²t)} at a root of order N, and the limits are finite sums Λ_e(ζ).
 3. The sharp constant in |f₀| ∼ C·t^{−1/2}e^{π²/(60t)}, and the literature on f₀, f₁ at roots of unity.
 4. The class of d1151 and the fourth class without saddle volume by the same method.
 

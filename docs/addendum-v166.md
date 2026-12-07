@@ -29,7 +29,7 @@ Notation of v161 and v163. Φ(e) = Φ_{2,+}(e) = Σ_{n≥0} q^{n²+en/2}/(−q)_
 
    and the sum of Theorem 157 cut after j = J has the error O(t^{⌈J/2⌉−3}·e^{π²/(60t)}). The term j has the factor (−q)_{j−1} = O(t^{⌈(j−1)/2⌉}), and Φ(e ∓ 2j) is a combination of f₀, f₁ and 1 with Laurent polynomials in q as coefficients. For the class (1, 1, 2) the full series over j diverges for every |q| < 1.
 5. **Corollary 33 (proved, given Theorem 158 and the hypothesis (H) on f₀, f₁ at q = −1, which is Theorem 159 of v167; §4).** If |f₀| ≥ c·t^a·e^{π²/(60t)} and ρ = f₁/f₀ stays bounded, then d259/f₀ = 2 − 2ρ + (4 − 6ρ)·t + O(t²). With ρ → −φ (Theorem 159 of v167) this gives the limit 3 + √5 of v164 and the coefficient 6φ + 4 = 13.708 for the term in t.
-6. **Observation M44 (verified; §5).** (a) The radial limit of σ_r at a root of unity is the terminating sum of Lemma P159 (iii) (six roots, orders 2 to 8). (b) Near q = i the expansion of Theorem 158 for d259 holds with the orders 1, 2, 3 after J = 2, 6, 10 terms, where the factors 1 + q², 1 + q⁶, 1 + q¹⁰ of (−q)_J are small. So the expansion is expected at every root of even order.
+6. **Observation M44 (verified here; proved in part: (b), at every root of even order, is Theorem 160 of v168; §5).** (a) The radial limit of σ_r at a root of unity is the terminating sum of Lemma P159 (iii) (six roots, orders 2 to 8). (b) Near q = i the expansion of Theorem 158 for d259 holds with the orders 1, 2, 3 after J = 2, 6, 10 terms, where the factors 1 + q², 1 + q⁶, 1 + q¹⁰ of (−q)_J are small. So the expansion is expected at every root of even order.
 
 Numerical side of items 4 and 5 (`psi_star/v166/shifted.py`): for d259, d287, d346 and d61 the difference to the first J terms, divided by f₀, has the orders 1, 2, 3, 4 in t after J = 1, 3, 5, 7 terms (measured 1.00 to 1.05, 2.00 to 2.08, 2.99 to 3.10, 3.97 to 4.13 between t = 0.005 and 0.0025). (d259 + 2Φ(−2))/(t·f₀) = 17.88, 15.27, 14.41, 14.05 at t = 0.02, 0.01, 0.005, 0.0025, extrapolated 13.68, against 6φ + 4 = 13.71.
 
@@ -133,7 +133,7 @@ The orders in t between t = 0.005 and 0.0025 are 1, 1, 2, 2, 3, 3, 4, 4 within 0
 
 ## 5. Other roots of unity
 
-**Observation M44 (verified).** The statement of §0 item 6.
+**Observation M44 (verified here; proved in part: (b) is Theorem 160 of v168).** The statement of §0 item 6.
 
 (a) `shifted.py`, part 5: σ_r(ρζ) from the definition at 1 − ρ = 0.002, 0.001, extrapolated linearly, against the terminating sum, for ζ = e(1/2), e(1/4), e(1/6), e(3/8), e(1/3), e(1/5) and r = 1, 2: relative difference at most 1.1·10⁻². Examples: σ(−1) = −2, σ(i) = −4 − 2i, σ₂(i) = 2 + 4i. For σ itself this is the known behaviour of σ at roots of unity (Cohen, Zagier; **classical**, from memory). At the roots of even order the value is −2Σ_{j≤M}(−ζ)_{j−1}ζ^{j(1−r)} by Lemma P159 (iii).
 
@@ -144,7 +144,7 @@ The orders in t between t = 0.005 and 0.0025 are 1, 1, 2, 2, 3, 3, 4, 4 within 0
 | 0.005 | 5.7 | 0.33 | 0.35 | 0.28 | 0.42 | 0.077 | 0.080 | 0.068 | 0.093 | 0.029 |
 | 0.0025 | 5.5 | 0.14 | 0.15 | 0.12 | 0.19 | 0.015 | 0.016 | 0.012 | 0.019 | 0.0025 |
 
-The orders are 0.05, 1.2, 1.2, 1.3, 1.2, 2.4, 2.4, 2.5, 2.3, 3.5: they jump at J = 2, 6, 10. One further value, t = 0.00125 (not in the script, 40 seconds): 0.067, 0.072, 0.055, 0.090, 0.0033, 0.0036, 0.0028, 0.0044, 0.00028 for J = 2, …, 10, orders 1.1 and 2.2 and 3.2. A proof as in §4 needs the bound of Lemma P160 (c) at q = i·e^{−t}; not done.
+The orders are 0.05, 1.2, 1.2, 1.3, 1.2, 2.4, 2.4, 2.5, 2.3, 3.5: they jump at J = 2, 6, 10. One further value, t = 0.00125 (not in the script, 40 seconds): 0.067, 0.072, 0.055, 0.090, 0.0033, 0.0036, 0.0028, 0.0044, 0.00028 for J = 2, …, 10, orders 1.1 and 2.2 and 3.2. The proof as in §4, with the bound of Lemma P160 (c) at q = ζ·e^{−t}, is in v168 (Lemma P162, Theorem 160).
 
 ---
 
@@ -166,7 +166,7 @@ The orders are 0.05, 1.2, 1.2, 1.3, 1.2, 2.4, 2.4, 2.5, 2.3, 3.5: they jump at J
 
 1. A check of this addendum by the second instance.
 2. (H) is Theorem 159 of v167 (elementary: the odd terms of f₀ are R = x²/(1 − x) = 2.89 times the even ones at the maximum x = φ^{−1/2}, so ρ → x(1 + R)/(1 − R) = −φ). Whether the asymptotics of f₀, f₁ at q = −1 are in the literature in this form was not looked up.
-3. Theorem 158 at the other roots of even order (Lemma P160 (c) there), and for e < 0.
+3. Theorem 158 for e < 0. At the other roots of even order it is Theorem 160 of v168.
 4. The same for the class of d1151 and the fourth class.
 5. Whether Lemma P159 (ii), (iii) and the series Σ(−q)_{j−1}w^j are in the literature (Fine's function F(−1, 0; w); Lovejoy and Osburn on double sums).
 
