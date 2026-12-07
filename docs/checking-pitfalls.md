@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 45 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 47 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -90,6 +90,8 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | Counts of cells and functions depend on thresholds (what counts as 0, as attained, as growing) | v173 | read the thresholds of the addendum's script and rerun the count with the census's own (`run2.ct`); report any difference |
 | "One more stays free" (of a module modulo generators) read as a count of members, not of dimensions | v175 | a statement about what relations leave free is a rank: compare dimensions |
 | The errors of a table compared as relative errors, where the table gives absolute ones | v176 | read the column's convention before setting a tolerance |
+| A lemma that bounds a quantity from above tested as "stays constant"; and a smallest constant taken over all functions of a case where the text meant those of one theorem | v180 | pattern E: write down the claim's direction (bound, equality, order) and its set before the assert |
+| A tolerance set at the printed value ("within 1.5·10⁻⁵") failed by the last unit (1.52·10⁻⁵) | v179 | a printed bound carries half a unit of its last digit |
 
 ### 6. Tools and the repository (pattern F)
 

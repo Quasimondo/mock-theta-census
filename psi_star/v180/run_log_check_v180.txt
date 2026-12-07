@@ -1,0 +1,24 @@
+    cases {'C': 144, 'A': 272, 'B': 200}; case C with a sign on the growing variable: 66; probed at even order: A 128 functions / 1536 cells, C 66 / 126, B 0 cells
+ok   0. 616 functions in 62 classes: A 272, B 200, C 144 (66 with a sign on the growing variable); census at even order: A 128 functions, 1,536 cells, all 0; C 66 functions, 126 cells, all 1/60; B not probed
+    (a): growth of the maximum without t^(-1/2) over a factor 16 in t: [np.float64(0.01), np.float64(0.69), np.float64(0.92)] (N = 2, 4, 6); (c) quotients: [['0.064', '0.032', '0.016'], ['0.38', '0.19', '0.095'], ['3.8', '1.9', '0.95'], ['0.62', '0.31', '0.15'], ['15', '7.3', '3.7'], ['5.7e+02', '2.9e+02', '1.5e+02']]
+ok   1. Lemma P174: (a) bounded with the factor t^{-1/2} (N = 2, 4, 6), growing without it for N = 4, 6; (b) (-zeta;zeta)_g = 0 exactly for g >= M (N <= 20); (c) the quotients do not grow as t falls
+    case A forms (a_g, b, alpha): [(1, -1, 3), (1, 1, 3), (2, -1, 1), (2, -1, 3), (2, 1, 1), (2, 1, 3), (2, 2, 3), (3, -1, 1), (3, -1, 3), (3, 1, 1), (3, 1, 3), (3, 2, 3)]; S_F for alpha = 3, b = -1: {1: (np.float64(-0.447), np.float64(-0.4498), np.float64(-4.4231)), 2: (np.float64(-0.447), np.float64(-0.4498), np.float64(-10.7925)), 3: (np.float64(-0.447), np.float64(-0.4498), np.float64(-15.7368))}
+ok      Lemma P175: twelve forms; b >= 0 or alpha = 1 (with a_g >= b^2) for all but (a_g, -1, 3), a_g = 1, 2, 3; there my cell bound is -0.4470 and the grid value -0.4498, outside the square below -1.5
+    e(1/2) case A 7.6e-02, 3.9e-02, 2.0e-02; 3.8e-03, 1.1e-03, 2.9e-04; 1.2e-04, 4.8e-05, 6.7e-06 [0 s]
+    e(1/2) case A 8.4e-02, 4.1e-02, 2.0e-02; 4.8e-03, 1.2e-03, 3.0e-04; 4.4e-04, 5.7e-05, 7.3e-06 [0 s]
+    e(1/2) case A 2.5e-03, 7.8e-04, 2.1e-04; 3.5e-03, 1.1e-03, 2.8e-04; 1.8e-04, 3.2e-06, 2.5e-07 [0 s]
+    e(1/4) case A 6.0e-03, 2.1e-03, 5.7e-04; 1.4e-02, 4.3e-03, 1.2e-03; 8.9e-04, 1.7e-06, 6.5e-08 [1 s]
+    e(1/4) case A 2.4e-01, 1.2e-01, 6.0e-02; 1.2e-02, 3.4e-03, 8.8e-04; 6.5e-04, 1.5e-04, 2.1e-05 [1 s]
+    e(1/6) case A 3.4e-03, 7.2e-04, 2.0e-04; 1.5e-02, 4.6e-03, 1.2e-03; 1.2e-03, 9.8e-06, 6.2e-07 [1 s]
+    e(1/2) case B 3.6e-02, 1.9e-02, 9.7e-03; 1.8e-03, 5.1e-04, 1.4e-04; 1.3e-04, 2.2e-05, 3.2e-06 [1 s]
+    e(1/4) case B 1.2e-01, 6.6e-02, 3.5e-02; 5.6e-03, 1.7e-03, 4.8e-04; 3.8e-04, 7.0e-05, 1.1e-05 [2 s]
+    e(1/6) case B 5.9e-03, 1.7e-03, 4.8e-04; 1.2e-02, 3.5e-03, 9.3e-04; 2.8e-05, 1.1e-06, 3.6e-08 [3 s]
+ok   2. Theorems 185, 186 / M56 (a): the nine samples as in the table (within 6 %); orders between the last two steps at least J - 0.35 (smallest for J = 3: 2.70)
+    q = -e^(-0.005): A within 6.08e-05 of g < 6, j <= 6 (limit +2 for 136); B within 2.61e-05 of m, n < 6  [15 s]
+ok      M56 (b): all 272 of case A within 6.1e-5 of the truncated sum (limit +2 for 136, -2 for 136); all 200 of case B within 2.6e-5
+ok      the seven functions at other roots (N^2 t = 0.02): limits f^natural(zeta), f(zeta) and the values of f as in the table
+    case C at q = -1: largest relative error 2.0e-04 (no sign, 78), 2.2e-04 (sign, 66) [48 s]
+ok   3. Theorem 187 and case C: at q = -1 the 144 functions extrapolate to the constants within 2.2e-04 (the addendum: 2.2e-4 for 78); the values -phi^(3/2), phi^(-1/2), -phi^(1/2); four functions at i within 8.7e-05 (6.8e-5)
+    smallest moduli: A 0.758 (12240 values), B 0.350, Theorem 187 1.335 (d1583 at e(1/4)), Theorem 171 1.1681 (d95, = |Lambda_4(-1)|)
+ok   4. M56 (c): no limit or constant is 0 for N <= 20; smallest moduli 0.758 (A, 12,240 values), 0.350 (B), 1.335 (C, d1583 at i)
+ALL OK

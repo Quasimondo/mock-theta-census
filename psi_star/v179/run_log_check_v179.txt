@@ -1,0 +1,31 @@
+ok   0. 12 classes, 126 functions (all linear coefficients odd); 2436 census cells, largest |kappa| 9.8e-06
+    ('HH', 1, -1, 3): cell bound -0.9405, max at grid points -0.9433, outside the square -4.92
+    ('HH', 1, 1, 3): cell bound -0.9412, max at grid points -0.9433, outside the square -4.92
+    ('HH', 3, -1, 3): cell bound -0.4516, max at grid points -0.4579, outside the square -15.08
+    ('HH', 3, 1, 3): cell bound -0.5239, max at grid points -0.5281, outside the square -15.08
+    ('HH', 3, 2, 3): cell bound -0.1428, max at grid points -0.1469, outside the square -6.68
+    ('HH', 3, -1, 1): cell bound -0.9405, max at grid points -0.9433, outside the square -4.92
+    ('HH', 3, 1, 1): cell bound -0.9412, max at grid points -0.9433, outside the square -4.92
+    ('S178', -1): cell bound 0.3581, max at grid points 0.3490, outside the square -9.15
+    ('S178', 1): cell bound 0.1703, max at grid points 0.1645, outside the square -9.15
+    ('S178', 2): cell bound 0.1703, max at grid points 0.1645, outside the square -1.60
+    W(3) <= -0.4477; W(1) = -2.467401 (-pi^2/4 = -2.467401); the hand bound for (1, +-1, 3): -0.0233 pi^2
+ok   1. Lemma P173: monotonicity of R(.; 0), R(.; pi/5) (increasing) and R(.; pi) (decreasing); W(1) = -pi^2/4; my cell bounds equal those of the table (within 2e-4), all S_HH < 0, S of v178 < pi^2/15, outside the square < -1.5; the hand bound -0.023 pi^2
+    e(1/2) (1, 1, 1, 3, 1, 1, 1): 1.5e-01, 7.9e-02, 4.0e-02; 7.9e-03, 2.3e-03, 5.8e-04; 1.2e-04, 1.0e-04, 1.4e-05  [0 s]
+    e(1/2) (3, 1, -1, 3, 3, 1, 2): 1.1e-01, 7.8e-02, 4.0e-02; 2.9e-02, 2.1e-03, 5.7e-04; 3.6e-02, 8.4e-05, 1.3e-05  [1 s]
+    e(1/2) (3, -1, 1, 3, 1, 1, -1): 1.6e-01, 7.8e-02, 4.0e-02; 9.6e-03, 2.2e-03, 5.7e-04; 2.3e-03, 9.7e-05, 1.3e-05  [1 s]
+    e(1/4) (3, -1, 1, 1, 1, 1, -1): 3.6e-01, 1.8e-01, 9.0e-02; 2.0e-02, 5.3e-03, 1.3e-03; 1.2e-03, 2.5e-04, 3.2e-05  [3 s]
+    e(1/4) (3, 1, 1, 3, 5, 1, 1): 4.6e-01, 2.4e-01, 1.2e-01; 2.2e-02, 6.5e-03, 1.7e-03; 1.3e-04, 2.9e-04, 4.0e-05  [4 s]
+    e(1/6) (1, 3, -1, 3, -1, 1, -1): 1.9e+00, 9.2e-01, 4.5e-01; 1.0e-01, 2.7e-02, 6.7e-03; 6.1e-03, 1.3e-03, 1.6e-04  [6 s]
+ok   2. Theorem 183 (b) / M55 (a): |f - sum_{j,j' <= NJ} c_{j,j'}| for the six samples, J = 1, 2, 3, as in the table (within 5 %); orders between the last two steps 0.98 to 2.96
+    one variable: orders [1.03, 2.04, 3.04, 1.02, 2.03, 3.03, 1.02, 2.03, 3.03, 0.99, 1.94, 2.85, 0.97, 1.91, 2.81]
+ok      Theorem 183 (a): I + sum_{j<=NJ} c_j = O(t^J) for sigma(q) at -1, i, e(1/6), (3, 1, -) at -1, (3, -1, +) at i: orders 0.97 to 1.03, 1.91 to 2.04, 2.81 to 3.04
+    all 126 at q = -e^(-0.0025): |f - 36 terms| <= 1.5e-05, |f - f^flat(-1)| <= 0.092; f^flat = +4 for 62, -4 for 64
+    (|f - 36 terms| = 1.529e-05)
+ok      all 126 functions at q = -e^{-t}, t = 0.0025: within 1.5e-5 of the 36 terms (to the printed digit), within 0.092 of +-4 (62 times +4, 64 times -4)
+ok      the eight functions at other roots (N^2 t = 0.02): f^flat(zeta) and f as in the table
+ok   3. Remark 2 of §3: -2 sum_{j<M} (-zeta;zeta)_j = 1 + sum_{n<N} (-1)^n zeta^{n+1}(zeta;zeta)_n at all primitive roots of even order N <= 40; sigma(q) = 1 + sum (-1)^n q^{n+1}(q)_n to q^80
+ok   4. M55 (c): f^flat != 0 at all 5670 primitive roots of even order N <= 20 (126 functions); smallest modulus 1.657
+    largest coefficient below q^1000, over the 126 functions: from 6.18e+05 (d489) to 1.11e+10 (d4495); log(max)/sqrt(1000) from 0.42 to 0.73
+ok      M55 (d): the coefficients grow: the largest below q^1000 is 6.2e5 to 1.1e10 over the 126 functions (the addendum: 8e5 to 1e10, 0.43 to 0.73, by class); series checked against the census for one function
+ALL OK

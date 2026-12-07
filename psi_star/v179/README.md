@@ -11,3 +11,5 @@ Script of `docs/addendum-v179.md`: two factors 1/(-q) at a root of unity of even
   - Part 5: f^flat(zeta) for all 126 functions and N <= 20 (no zero); sigma(q): the identity with 1 + sum (-1)^n q^{n+1} (q)_n to q^80, and the equality of the two finite sums at the roots of even order N <= 40.
   - Part 6: the coefficients of one function of each class for n < 1000.
 - `run_log.txt`: the complete output; ends with `all checks passed: True`.
+
+Independent check (Claude Opus, 7 Dec 2026): `check_v179.py` (own code; log `run_log_check_v179.txt`); see the note at the top of the addendum.

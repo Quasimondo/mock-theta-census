@@ -11,3 +11,5 @@ Script of `docs/addendum-v180.md`: a factor (-q) at a root of unity of even orde
   - Part 5 (Theorems 171, 187): f/E against the constants for 78 functions at -1 and four at i; the constants for N <= 20.
   - Part 6: seven functions at roots of order 4 to 10; the limits of the cases A and B for N <= 20.
 - `run_log.txt`: the complete output; ends with `all checks passed: True`.
+
+Independent check (Claude Opus, 7 Dec 2026): `check_v180.py` (own code; log `run_log_check_v180.txt`); see the note at the top of the addendum.
