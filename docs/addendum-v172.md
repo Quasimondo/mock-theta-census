@@ -113,7 +113,7 @@ The smallest modulus of Ω_{d,e}(ζ) over the primitive roots of order N (part 1
 1. A check of this addendum by the second instance.
 2. Whether Ω_{d,e}(ζ) ≠ 0 for every odd N.
 3. d1243 at q = −1 (v171, open item 2): done in v175 (Theorem 174).
-4. The other functions of the census with a factor (−q) at roots of odd order: v173 gives the termwise maximum as a bound for every such function (Theorem 167) and compares it with the census at q = 1: it is attained exactly when no sign sits on a variable with the factor (−q) (Observation M49). Proofs class by class are open.
+4. The other functions of the census with a factor (−q) at roots of odd order: v173 gives the termwise maximum as a bound for every such function (Theorem 167) and compares it with the census at q = 1: it is attained exactly when no sign sits on a variable with the factor (−q) (Observation M49). The proofs: at q = 1 in v174 and v176; at every root of odd order in v177 (a sign on (−q)) and v181 (Theorem 188 there contains Theorem 166 as the case (2, 1, 1) without a sign, and covers the other 216 functions with a factor (−q) without a sign and a factor 1/(−q)).
 
 ## Scripts
 

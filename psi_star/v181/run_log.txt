@@ -1,0 +1,66 @@
+Part 0. The census functions of Theorems 188 and 189
+      Theorem 188: 194 functions with 1/(-q)_m (sign -), (-q)_n and 28 with (-q)_m, 1/(-q)_n and no sign; Theorem 189: 6 functions; 24 classes in all
+   194 + 28 = 222 functions for Theorem 188 (the six of the class with (-q)_m of v172 among them), 6 for Theorem 189, 24 classes ok
+   census: probed at q = 1 only (228 cells there, 0 at other roots of odd order); at q = 1 the measured exponent is k_c(v_c)/(4 pi^2) resp. 1/120 within 3e-5 ok
+Part 1. The hypotheses and the maximisers
+      forms (a of the variable with 1/(-q), b, c of the variable with (-q)): [(1, -1, 2), (1, -1, 3), (1, 1, 2), (1, 1, 3), (2, -1, 1), (2, -1, 2), (2, -1, 3), (2, 1, 1), (2, 1, 2), (2, 1, 3), (2, 2, 3), (3, -1, 1), (3, -1, 2), (3, -1, 3), (3, 1, 1), (3, 1, 2), (3, 1, 3), (3, 2, 2), (3, 2, 3)]
+   Theorem 188: b >= 0, or b < 0 with (a - 1/2) c >= b^2 and |b| v_c < log 2, for all 19 forms                            ok
+      c: y_c, v_c, k_c(v_c), k_c(v_c)/(4 pi^2): 1: 0.618034, 0.481212, 0.164493, 0.0041667; 2: 0.754878, 0.281200, 0.096996, 0.0024569; 3: 0.819173, 0.199461, 0.068963, 0.0017469
+   k_1(v_1) = pi^2/60 with y_1 = 1/phi; the exponents are 1/240, 0.0024569, 0.0017469                                     ok
+   on a grid the maximum of H_odd is on the edge U = 0, at V = v_c, with the value k_c(v_c) (largest difference 1.7e-06)  ok
+   Theorem 189, form (2, -1, 2): the maximiser is U = V = log phi (gradient 0: 2U - V = log(1 + e^{-U})), H = pi^2/30, exponent 1/120 ok
+Part 2. Theorem 188 at zeta = e(1/3): f/E_beta at N^2 t = 0.02, 0.01, 0.005 against Omega^+   [1 s]
+      all functions except those with b < 0 and no sign: 208 functions, largest relative error after extrapolation 1.9e-03 (d4635: -0.21316+0.38610i against -0.21395+0.38631i)
+   e(1/3): 208 functions within 3e-3 (relative) of Omega^+   [85 s]                                                       ok
+      d63 (c = 2): N^2 t log|E_beta| = 0.1451 0.1245 0.1125; k_c(v_c) = 0.0970
+   N^2 t log|E_beta| decreases towards k_c(v_c)                                                                           ok
+      (-q)   1/(-q) (1,  1, 2; +, +):  6 functions, largest error 1.3e-05, |Omega^+| from 0.895 to 4.436
+      (-q)   1/(-q) (1,  1, 3; +, +):  8 functions, largest error 4.0e-05, |Omega^+| from 0.895 to 4.854
+      1/(-q) (-q)   (1, -1, 2; -, +):  6 functions, largest error 2.6e-04, |Omega^+| from 0.596 to 2.474
+      1/(-q) (-q)   (1, -1, 3; -, +):  8 functions, largest error 4.1e-04, |Omega^+| from 0.909 to 1.954
+      1/(-q) (-q)   (1,  1, 2; -, +):  6 functions, largest error 5.8e-04, |Omega^+| from 0.393 to 2.598
+      1/(-q) (-q)   (1,  1, 3; -, +):  8 functions, largest error 4.0e-04, |Omega^+| from 0.909 to 1.955
+      1/(-q) (-q)   (2, -1, 1; -, +):  6 functions, largest error 5.2e-06, |Omega^+| from 1.234 to 2.001
+      1/(-q) (-q)   (2, -1, 2; -, +):  9 functions, largest error 2.1e-04, |Omega^+| from 1.097 to 2.118
+      1/(-q) (-q)   (2, -1, 3; -, +): 12 functions, largest error 7.7e-04, |Omega^+| from 1.190 to 2.043
+      1/(-q) (-q)   (2,  1, 1; -, +):  6 functions, largest error 5.0e-06, |Omega^+| from 1.237 to 1.988
+      1/(-q) (-q)   (2,  1, 2; -, +):  9 functions, largest error 2.3e-04, |Omega^+| from 1.097 to 2.119
+      1/(-q) (-q)   (2,  1, 3; -, +): 12 functions, largest error 7.9e-04, |Omega^+| from 1.190 to 2.044
+      1/(-q) (-q)   (2,  2, 3; -, +): 12 functions, largest error 1.0e-03, |Omega^+| from 1.018 to 2.171
+      1/(-q) (-q)   (3, -1, 1; -, +):  8 functions, largest error 1.9e-05, |Omega^+| from 0.342 to 2.598
+      1/(-q) (-q)   (3, -1, 2; -, +): 12 functions, largest error 1.1e-04, |Omega^+| from 0.907 to 2.017
+      1/(-q) (-q)   (3, -1, 3; -, +): 16 functions, largest error 1.2e-03, |Omega^+| from 0.585 to 2.482
+      1/(-q) (-q)   (3,  1, 1; -, +):  8 functions, largest error 7.8e-06, |Omega^+| from 0.651 to 2.605
+      1/(-q) (-q)   (3,  1, 2; -, +): 12 functions, largest error 1.2e-04, |Omega^+| from 0.907 to 2.018
+      1/(-q) (-q)   (3,  1, 3; -, +): 16 functions, largest error 1.3e-03, |Omega^+| from 0.586 to 2.482
+      1/(-q) (-q)   (3,  2, 2; -, +): 12 functions, largest error 1.2e-04, |Omega^+| from 0.880 to 2.075
+      1/(-q) (-q)   (3,  2, 3; -, +): 16 functions, largest error 1.9e-03, |Omega^+| from 0.442 to 2.555
+Part 3. The 14 functions with b < 0 and no sign (the ratio of the geometric series is e^{|b| v_c}/2, up to 0.81): N^2 t = 0.008, 0.004, 0.002   [85 s]
+      e(1/3): 14 functions, largest relative error after extrapolation 9.9e-03 (d451: 1.70529+4.07664i against 1.71726+4.11923i)
+   e(1/3): 14 functions within 3e-2 (relative) of Omega^+ (slow: the coefficient of t is large)   [148 s]                 ok
+      d451: f/E_beta at N^2 t = 0.008, 0.004, 0.002, 0.001: 1.46215+3.19816i 1.55959+3.55118i 1.62641+3.79235i 1.66769+3.94102i; Omega^+ = 1.71726+4.11923i; error after extrapolation from the last three 2.5e-03   [178 s]
+   the function with the largest error: the error falls with smaller t (below 6e-3 from N^2 t = 0.004, 0.002, 0.001)      ok
+Part 4. Other roots of odd order   [178 s]
+      e(2/5), one function of every second class, N^2 t = 0.04, 0.02, 0.01: 11 functions, largest relative error after extrapolation 2.8e-03 (d1662: 0.98029-0.54855i against 0.98319-0.54968i)
+   e(2/5): 11 functions within 5e-3 of Omega^+   [196 s]                                                                  ok
+      e(1/7), N^2 t = 0.04, 0.02, 0.01: 3 functions, largest relative error after extrapolation 1.3e-03 (d272: 1.40387-4.48690i against 1.40574-4.49264i)
+   e(1/7): 3 functions within 3e-3 of Omega^+   [206 s]                                                                   ok
+      q = 1 (Theorem 169 of v174): Omega^+ = 1/(1 - s y_c^b/2): 23 functions, largest relative error after extrapolation 1.8e-04 (d2499: 0.74891+0.00000i against 0.74877+0.00000i)
+   q = 1: Omega^+ is 1/(1 - s y_c^b/2), and f/psi agrees within 1e-3 for a sample                                         ok
+   the class with (-q)_m of v172: Omega^+(e(1/3)) of d262 is the Omega_{1,0} of Theorem 166 (1.51666 + 0.86186i): 1.51666+0.86186i ok
+Part 5. Theorem 189: two factors (-q) without signs, f/E_2 against Xi^+   [209 s]
+      e(1/3), N^2 t = 0.02, 0.01, 0.005: 6 functions, largest relative error after extrapolation 4.6e-07 (d1202: -0.60031+0.60581i against -0.60031+0.60581i)
+      d1152 (d, e) = (0, 0): -1.24861+2.02098i -1.24762+2.02019i -1.24712+2.01979i; extrapolated -1.24662+2.01939i; Xi^+ = -1.24662+2.01939i
+      d1177 (d, e) = (0, 2): 1.53028-0.64947i 1.53011-0.64980i 1.53002-0.64996i; extrapolated 1.52993-0.65012i; Xi^+ = 1.52993-0.65012i
+      d1202 (d, e) = (0, 4): -0.60140+0.60495i -0.60085+0.60538i -0.60058+0.60559i; extrapolated -0.60031+0.60581i; Xi^+ = -0.60031+0.60581i
+      d1244 (d, e) = (2, 2): 3.13062-0.41046i 3.13064-0.41131i 3.13065-0.41174i; extrapolated 3.13066-0.41216i; Xi^+ = 3.13066-0.41216i
+      d1269 (d, e) = (2, 4): 1.14222-1.15184i 1.14127-1.15130i 1.14079-1.15103i; extrapolated 1.14031-1.15076i; Xi^+ = 1.14031-1.15076i
+      d1329 (d, e) = (4, 4): 2.97246+0.78998i 2.97428+0.78645i 2.97519+0.78468i; extrapolated 2.97610+0.78292i; Xi^+ = 2.97610+0.78292i
+      N^2 t log|E_2| = 0.4270 0.3849 0.3604; pi^2/30 = 0.3290
+   e(1/3): the six functions within 1e-4 of Xi^+; N^2 t log|E_2| decreases towards pi^2/30   [227 s]                      ok
+      e(2/5), N^2 t = 0.04, 0.02, 0.01: 2 functions, largest relative error after extrapolation 7.8e-05 (d1152: 0.40543-1.86013i against 0.40550-1.86000i)
+   e(2/5): two functions within 5e-4 of Xi^+   [233 s]                                                                    ok
+Part 6. The constants at the primitive roots of odd order N <= 15   [233 s]
+   Omega^+ is not 0: smallest modulus 0.084 (d3596 at e(1/5)), over 10878 values                                          ok
+   Xi^+ is not 0: smallest modulus 0.498 (d1152 at e(1/7)); Xi^+(1) = 1                                                   ok
+all checks passed: True   [234 s]

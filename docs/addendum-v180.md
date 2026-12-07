@@ -191,7 +191,7 @@ A sign enters only on a variable with 1/(−q) and an even coefficient (λ⁻ in
 
 1. A check of this addendum by the second instance.
 2. The non-vanishing of the limits f^♮(ζ), f(ζ) and of the constants of Theorems 171, 187 for every even N (checked for N ≤ 20).
-3. The roots of odd order for the functions that grow there and are not in v172 or v177 (Remark 1 of §5 of v178).
+3. The roots of odd order for the functions that grow there and are not in v172 or v177 (Remark 1 of §5 of v178): done in v181 (Theorems 188, 189 there), so the 916 are settled at every root of unity.
 4. Open items 2 and 3 of v179 (a uniform bound on the terms; a relation between the limits at even and at odd order).
 5. The functions with a factor 1/(q)_n or the coupling factor.
 

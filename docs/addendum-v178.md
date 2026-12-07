@@ -154,7 +154,7 @@ At ζ = i, N²t = 0.04, 0.02, 0.01: d259, d53, d2973, d3511, d1660, d1054 (the c
 
 ## 5. Remarks
 
-1. **What is settled for the sign-twist functions of the census (916, no coupling factor).** At q = 1: all (v176). At the roots of odd order: the functions bounded there have the radial limit f°(ζ) (v165, v177); the growing ones are done for the class C and for two factors (−q) with a sign (v172, v177). At the roots of even order: two factors 1/(−q) with both coefficients even (v171, v174, v175), one odd (here) or both odd (v179); (−q)_m, 1/(−q)_n with c = 2 (v174). The classes with a factor (−q) and c ≠ 2 or two factors (−q), which the census finds bounded at even order or did not probe: v180 (Theorems 185 to 187 there). So at even order every one of the 916 has a proved leading behaviour, up to the vanishing of constants.
+1. **What is settled for the sign-twist functions of the census (916, no coupling factor).** At q = 1: all (v176). At the roots of odd order: the functions bounded there have the radial limit f°(ζ) (v165, v177); the growing ones are done for the class C and for two factors (−q) with a sign (v172, v177), and for the other 222 + 6 in v181. At the roots of even order: two factors 1/(−q) with both coefficients even (v171, v174, v175), one odd (here) or both odd (v179); (−q)_m, 1/(−q)_n with c = 2 (v174). The classes with a factor (−q) and c ≠ 2 or two factors (−q), which the census finds bounded at even order or did not probe: v180 (Theorems 185 to 187 there). So at even order every one of the 916 has a proved leading behaviour, up to the vanishing of constants.
 
 2. **What did not work.**
 
