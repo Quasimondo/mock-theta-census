@@ -1,0 +1,16 @@
+1. the relations of the diagonal sums, to q^200
+   (A) T_d(j+1) + T_d(j) = 2/(-q)_d + q^{1+d+j} T_{d+1}(j+1), d <= 4, j = 0, 1                     True
+   (B) q^d T_d(j+1) + T_d(j) = T_{d-1}(j+1), 1 <= d <= 5, j = 0, 1                                 True
+   f + 2 g + (1 - q) h = 4                                                                         True
+   S_d = (-1)^d (f - 2 P_d), d <= 8 (docs/d1151-identity.md)                                       True
+2. Theorem 153
+   (a) X = T_0(2) + 2 sum_{d>=1} q^{d^2+d} T_d(2)                                                  True
+   (b) T_d(1) = sum_{i>d} q^{(i-d-1)(i+d)/2} S_i, d <= 6                                           True
+       g = -theta_p f - 2 sum_{i>=1} (-1)^i q^{i(i-1)/2} P_i,  theta_p = sum_{j>=0} (-1)^j q^{j(j+1)/2} True
+   (c) (1-q) X = 4 - f - 2 g + 4 sum_{d>=1} q^{d^2}/(-q)_{d-1} - 2 sum_{d>=1} q^{d^2} (T_{d-1}(1) + T_d(1)) True
+   (d) (1-q) X = Theta f + 4 R,  Theta = -1 + 2 sum_{j,d>=0} ([j>d] + [j>=d-1]) (-1)^j q^{t_j+t_d} True
+   Theta = [1, -2, -2, 4, 2, 0, -2, -4, 0, -2, 4, 4, -2, 4, 0, -4, -2, 0, -4, 0, 2, 0, 4, 0, 4, -2, 0, 4, -4, -4, -2, 0, 0, 0, -4, 0, 6, 4, -4, 4, 0, 0, 6, -4, 0]
+   largest |coefficient| of Theta below q^200: 8
+   Theta - 4 psi(q) theta_p (the coefficient of f when g is kept, with coefficient -4 psi(q)): [-3, -2, 2, -4, 2, 0, -6, 4, 0, -2, -4, 4, 2, -4, 0, -4, 6, 0, -4, 0, -2, 0, 4, 0, -4]  largest |coefficient|: 12
+   R = [0, 0, 2, -3, 0, 1, 0, -1, 2, 2, 0, -8, 5, -2, 3, -2, 2, -2, 1, 0, 4, -1, -1, -5, -1]
+all checks passed: True  [4 s]

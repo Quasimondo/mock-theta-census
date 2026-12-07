@@ -110,7 +110,7 @@ Verified exactly to q¹⁶⁰ (`family.py`, part 2), each line separately.
 ## 5. Open
 
 1. A check of this addendum by the second instance.
-2. What is d1243 = Σ q^{m²−mn+n²+m+n}/((−q)_m(−q)_n)? The method of `docs/d1151-identity.md` (diagonals m = n + d) should apply.
+2. What is d1243 = Σ q^{m²−mn+n²+m+n}/((−q)_m(−q)_n)? Done in v162 (Theorem 153) by the method of `docs/d1151-identity.md`: (1 − q)·d1243 = Θ·f + 4R with f the third-order function and Θ a sum over a cone of pairs of triangular numbers, not a theta function.
 3. The generators of the other three classes without saddle volume, and whether σ(q) enters with a non-zero coefficient.
 4. The same for one class with saddle volume: generators, and an exact formula.
 5. No search of the literature was made. Leads from the note of ChatGPT, not read: J. Lovejoy, R. Osburn, *Mock theta double sums*, Glasgow Math. J. 59 (2017), arXiv:1502.00387, and their earlier *q-hypergeometric double sums as mock theta functions*, arXiv:1204.2431 (double sums from Bailey pairs that are mock theta functions, with identities to classical ones; whether sums of the present shape occur there is not known).
