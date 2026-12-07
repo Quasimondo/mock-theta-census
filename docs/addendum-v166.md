@@ -28,7 +28,7 @@ Notation of v161 and v163. Φ(e) = Φ_{2,+}(e) = Σ_{n≥0} q^{n²+en/2}/(−q)_
        𝔉_B(2r − 1, e) = −2·Σ_{j=1}^{J} (−q; q)_{j−1} q^{j(1−r)}·Φ(e − 2j) + O(t^{⌈J/2⌉−2}·e^{π²/(60t)})        (r ≥ 1),
 
    and the sum of Theorem 157 cut after j = J has the error O(t^{⌈J/2⌉−3}·e^{π²/(60t)}). The term j has the factor (−q)_{j−1} = O(t^{⌈(j−1)/2⌉}), and Φ(e ∓ 2j) is a combination of f₀, f₁ and 1 with Laurent polynomials in q as coefficients. For the class (1, 1, 2) the full series over j diverges for every |q| < 1.
-5. **Corollary 33 (proved, given Theorem 158 and two facts on f₀, f₁ at q = −1 that are verified numerically; §4).** If |f₀| ≥ c·t^a·e^{π²/(60t)} and ρ = f₁/f₀ stays bounded, then d259/f₀ = 2 − 2ρ + (4 − 6ρ)·t + O(t²). With ρ → −φ (Observation M43 of v165) this gives the limit 3 + √5 of v164 and the coefficient 6φ + 4 = 13.708 for the term in t.
+5. **Corollary 33 (proved, given Theorem 158 and the hypothesis (H) on f₀, f₁ at q = −1, which is Theorem 159 of v167; §4).** If |f₀| ≥ c·t^a·e^{π²/(60t)} and ρ = f₁/f₀ stays bounded, then d259/f₀ = 2 − 2ρ + (4 − 6ρ)·t + O(t²). With ρ → −φ (Theorem 159 of v167) this gives the limit 3 + √5 of v164 and the coefficient 6φ + 4 = 13.708 for the term in t.
 6. **Observation M44 (verified; §5).** (a) The radial limit of σ_r at a root of unity is the terminating sum of Lemma P159 (iii) (six roots, orders 2 to 8). (b) Near q = i the expansion of Theorem 158 for d259 holds with the orders 1, 2, 3 after J = 2, 6, 10 terms, where the factors 1 + q², 1 + q⁶, 1 + q¹⁰ of (−q)_J are small. So the expansion is expected at every root of even order.
 
 Numerical side of items 4 and 5 (`psi_star/v166/shifted.py`): for d259, d287, d346 and d61 the difference to the first J terms, divided by f₀, has the orders 1, 2, 3, 4 in t after J = 1, 3, 5, 7 terms (measured 1.00 to 1.05, 2.00 to 2.08, 2.99 to 3.10, 3.97 to 4.13 between t = 0.005 and 0.0025). (d259 + 2Φ(−2))/(t·f₀) = 17.88, 15.27, 14.41, 14.05 at t = 0.02, 0.01, 0.005, 0.0025, extrapolated 13.68, against 6φ + 4 = 13.71.
@@ -103,13 +103,13 @@ and for odd d = 2k₀ − 1, even e ≥ 0 and J ≥ 0
 
 Class A. By Theorem 157 the left side is |Σ_{n≥max(k₀,0)} T_n(e)·ω(q^{k₀−n})| with ω(q^k) = 2Σ_{j>J}(−1)^{j−1}(−q)_{j−1}q^{j(1−k)} for k ≤ 0. For i > J the factors 1 + q^i come in pairs (1 − e^{−it})(1 + e^{−(i+1)t}) < 1 with at most one factor ≤ 2 in front, so |(−q)_{j−1}| ≤ 2|(−q)_J| and |ω| ≤ 4|(−q)_J|/(1 − e^{−t}) ≤ (8/t)·2^J J!·t^{⌈J/2⌉}. And Σ_n |T_n(e)| ≤ (13/t²)·e^{π²/(60t)} by Lemma P160 (c): the terms with nt ≤ 2 are at most 3/t in number, the others are at most (4/t)e^{−1.5/t}e^{−n}. ∎
 
-**Corollary 33 (proved, given Theorem 158 and the hypothesis (H)).** (H): there are a, c > 0 with |f₀(−e^{−t})| ≥ c·t^a·e^{π²/(60t)} for small t, and ρ = f₁/f₀ is bounded there. Then
+**Corollary 33 (proved, given Theorem 158 and the hypothesis (H), which is Theorem 159 of v167).** (H): there are a, c > 0 with |f₀(−e^{−t})| ≥ c·t^a·e^{π²/(60t)} for small t, and ρ = f₁/f₀ is bounded there. Then
 
     d259/f₀ = 2 − 2ρ + (4 − 6ρ)·t + O(t²).
 
 *Proof.* Take J with ⌈J/2⌉ − 2 − a ≥ 2. Φ(−2) = 2 + f₁ − f₀, Φ(−4) = (1 + 1/q)f₀ − f₁, Φ(−6) = 2 + q^{−2}Φ(−2) − Φ(−4) (Lemma P156), and every Φ(−2j) is a combination of f₀, f₁, 1 with coefficients bounded near q = −1, so |Φ(−2j)| ≤ C|f₀| under (H). The terms j ≥ 4 have (−q)_{j−1} = O(t²). The term j = 1 is 2f₀ − 2f₁ − 4. With 1 + q = t + O(t²), 1 + 1/q = −t + O(t²), (1 + q)(1 + q²) = 2t + O(t²): the term j = 2 is 2t·f₁ + O(t²)f₀ and the term j = 3 is −4t·(2f₁ − f₀) + O(t²)f₀ + O(t). ∎
 
-(H) is verified numerically, not proved: v164 fits |f₀| ∼ C·t^{−1/2}e^{π²/(60t)} (exponent 0.16449, power −0.500), and v165 has ρ → −φ. With ρ → −φ the corollary gives d259/f₀ → 2 + 2φ = 3 + √5 (Observation M42 (d) of v164) and the coefficient 4 + 6φ = 13.708 of t (Observation M43 of v165). Check of the corollary as it stands: (d259/f₀ − 2 + 2ρ − (4 − 6ρ)t)/t² = 207, 154, 139, 134 at t = 0.02, 0.01, 0.005, 0.0025.
+(H) holds: Theorem 159 of v167 proves |f₀| ≥ c·t^{1/2}e^{π²/(60t)} and ρ → −φ from the series of f₀ and f₁. So the corollary gives d259/f₀ → 2 + 2φ = 3 + √5 (Observation M42 (d) of v164) and the coefficient 4 + 6φ = 13.708 of t (Observation M43 of v165); both are in Corollary 34 of v167. Check of the corollary as it stands: (d259/f₀ − 2 + 2ρ − (4 − 6ρ)t)/t² = 207, 154, 139, 134 at t = 0.02, 0.01, 0.005, 0.0025.
 
 Numerics (`shifted.py`, part 3; (function − first J terms)/f₀):
 
@@ -165,7 +165,7 @@ The orders are 0.05, 1.2, 1.2, 1.3, 1.2, 2.4, 2.4, 2.5, 2.3, 3.5: they jump at J
 ## 7. Open
 
 1. A check of this addendum by the second instance.
-2. (H): the asymptotics of f₀ and f₁ at q = −1 with a lower bound, and ρ → −φ. This should be classical (the fifth-order functions under the modular group); not looked up. Heuristically ρ = x(1 + R)/(1 − R) with x = φ^{−1/2}, R = x²/(1 − x), which is −φ.
+2. (H) is Theorem 159 of v167 (elementary: the odd terms of f₀ are R = x²/(1 − x) = 2.89 times the even ones at the maximum x = φ^{−1/2}, so ρ → x(1 + R)/(1 − R) = −φ). Whether the asymptotics of f₀, f₁ at q = −1 are in the literature in this form was not looked up.
 3. Theorem 158 at the other roots of even order (Lemma P160 (c) there), and for e < 0.
 4. The same for the class of d1151 and the fourth class.
 5. Whether Lemma P159 (ii), (iii) and the series Σ(−q)_{j−1}w^j are in the literature (Fine's function F(−1, 0; w); Lovejoy and Osburn on double sums).

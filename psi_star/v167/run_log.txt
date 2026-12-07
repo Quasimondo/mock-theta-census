@@ -1,0 +1,49 @@
+Constants: u* = 0.240606, x* = e^{-u*} = 0.786151, R* = x*^2/(1 - x*) = 2.890054, x*(1 + R*)/(1 - R*) = -1.618034, -phi = -1.618034
+   h(u*) = pi^2/60 and h(u) <= pi^2/60 - (u - u*)^2 on a grid of 0 < u <= 3               ok
+   x*(1 + R*)/(1 - R*) = -phi                                                             ok
+Part 1. Lemma P161
+   t = 0.02    min log(a_n/lower bound) = 2.496, max log(a_n/upper bound) = -3.491, largest term at n t = 0.2200, share of the terms with |nt - u*| > 0.1: 1.9e-01
+   t = 0.02: (t/2e)^(1/2) e^{h(nt)/t} <= a_n <= (4/t) e^{h(nt)/t} for all n; ratio formula; |n_max t - u*| <= 2t ok
+   t = 0.01    min log(a_n/lower bound) = 2.831, max log(a_n/upper bound) = -3.840, largest term at n t = 0.2300, share of the terms with |nt - u*| > 0.1: 5.5e-02
+   t = 0.01: (t/2e)^(1/2) e^{h(nt)/t} <= a_n <= (4/t) e^{h(nt)/t} for all n; ratio formula; |n_max t - u*| <= 2t ok
+   t = 0.005   min log(a_n/lower bound) = 3.169, max log(a_n/upper bound) = -4.188, largest term at n t = 0.2350, share of the terms with |nt - u*| > 0.1: 6.8e-03
+   t = 0.005: (t/2e)^(1/2) e^{h(nt)/t} <= a_n <= (4/t) e^{h(nt)/t} for all n; ratio formula; |n_max t - u*| <= 2t ok
+   t = 0.0025  min log(a_n/lower bound) = 3.510, max log(a_n/upper bound) = -4.535, largest term at n t = 0.2375, share of the terms with |nt - u*| > 0.1: 1.4e-04
+   t = 0.0025: (t/2e)^(1/2) e^{h(nt)/t} <= a_n <= (4/t) e^{h(nt)/t} for all n; ratio formula; |n_max t - u*| <= 2t ok
+Part 2 and 3. Theorem 159 and Corollary 34
+   t = 0.01 done [1 s]
+   t = 0.005 done [2 s]
+   t = 0.0025 done [11 s]
+   t        f1/f0       |f0| e^{-pi^2/(60t)} t^{-1/2}    |f0| e^{-pi^2/(60t)} t^2
+   0.01     -1.621273   93.1679                          9.317e-04
+   0.005    -1.619653   186.3513                         3.294e-04
+   0.0025   -1.618843   372.7181                         1.165e-04
+   f1/f0 extrapolated linearly: -1.61803; -phi = -1.61803
+   f0 < 0 and f1 > 0 at all t; f1/f0 -> -phi (extrapolated within 2e-4)                   ok
+   |f0| >= t^(1/2) e^{pi^2/(60t)} and |f0| <= (13/t^2) e^{pi^2/(60t)}                     ok
+   F/f0 at t = 0.01, 0.005, 0.0025, extrapolated (two Richardson steps), and the limit of Corollary 34
+      d259  = F_B(1,0):    5.39523    5.31138    5.27280   extrapolated   5.23646   limit   5.23607
+         d259: extrapolated value within 1e-3 of the limit                                ok
+      d287  = F_B(1,2):   -2.01252   -2.00622   -2.00310   extrapolated  -2.00000   limit  -2.00000
+         d287: extrapolated value within 1e-3 of the limit                                ok
+      d316  = F_B(1,4):    3.33548    3.28353    3.25931   extrapolated   3.23627   limit   3.23607
+         d316: extrapolated value within 1e-3 of the limit                                ok
+      d346  = F_B(3,0):   -5.52649   -5.37312   -5.30284   extrapolated  -5.23683   limit  -5.23607
+         d346: extrapolated value within 1e-3 of the limit                                ok
+      d376  = F_B(3,2):    2.15268    2.07207    2.03512   extrapolated   2.00039   limit   2.00000
+         d376: extrapolated value within 1e-3 of the limit                                ok
+      d404  = F_B(3,4):   -3.41671   -3.32173   -3.27789   extrapolated  -3.23648   limit  -3.23607
+         d404: extrapolated value within 1e-3 of the limit                                ok
+      d61   = F_A(1,0):   -3.29704   -3.26600   -3.25090   extrapolated  -3.23608   limit  -3.23607
+         d61: extrapolated value within 1e-3 of the limit                                 ok
+      d81   = F_A(1,2):    1.29232    1.26364    1.24972   extrapolated   1.23608   limit   1.23607
+         d81: extrapolated value within 1e-3 of the limit                                 ok
+      d101  = F_A(1,4):   -2.06215   -2.03052   -2.01513   extrapolated  -2.00001   limit  -2.00000
+         d101: extrapolated value within 1e-3 of the limit                                ok
+      d124  = F_A(3,0):    3.30469    3.26983    3.25281   extrapolated   3.23608   limit   3.23607
+         d124: extrapolated value within 1e-3 of the limit                                ok
+      d147  = F_A(3,2):   -1.26305   -1.24943   -1.24272   extrapolated  -1.23607   limit  -1.23607
+         d147: extrapolated value within 1e-3 of the limit                                ok
+      d170  = F_A(3,4):    2.06670    2.03284    2.01630   extrapolated   2.00001   limit   2.00000
+         d170: extrapolated value within 1e-3 of the limit                                ok
+all checks passed: True  [11 s]
