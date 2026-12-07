@@ -1177,8 +1177,18 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Method note: sigma_k by sigma_k = 2 - (1 - q^k) sigma_{k+1} downwards from k = n_max + 3, pi_k by pi_k = (2 - pi_{k-1})/(1 + q^{k-1}) upwards from k = -n_max (start value by P159 (ii)): O(n) instead of the double sums; precision 300 + 4.5/t bits.
 - The census probed the twelve functions at even order only at q = -1 (kappa = 1/60 in all twelve cells).
 - Did not work: the double sums at e(1/6) with t >= 0.002 (8 % off after extrapolation, E only e^{10}); linear extrapolation at orders 8, 10 with t >= 0.001.
-- Open: proof of M45 (a) and a closed form of Lambda_e (mock theta conjectures?); the function with Lambda = 0 at 5 | N; non-vanishing of the constants for all N; the class of d1151 and the fourth class; literature.
-- Next free numbers: addendum v169, Theorem 162, Lemma P163, Observation M46, Corollary 36.
+- Open: the rest of M45 (a) (for 5 not dividing N the non-vanishing is Theorem 162 of v169) and a closed form of Lambda_e; the function with Lambda = 0 at 5 | N; non-vanishing of the constants for all N; the class of d1151 (the fourth class: v169); literature.
+**v169 (7 Dec 2026): the monodromy at roots of even order (Lemma P163, Theorem 162, Observation M46); the fourth class (Corollary 36, Theorem 163).** `docs/addendum-v169.md`, `psi_star/v169/schur_c.py` (30 s; python-flint, mpmath). Not yet checked by the second instance.
+- lambda_k = Lambda_{2k}(zeta); lambda_k + lambda_{k+1} = zeta^{1+k} lambda_{k+2}; S_k = [[0,1],[zeta^{-(k+1)}, zeta^{-(k+1)}]], Mon = S_{N-1}...S_0 over Z[zeta].
+- P163: Lambda_{e+2N} = Lambda_e/phi (x^N = 1/phi); Mon v = v/phi, v = (Lambda_0, Lambda_2) != 0 (DFT argument); det Mon = -1, eigenvalues 1/phi, -phi, trace -1.
+- Theorem 162 (5 not dividing N): Lambda_0 Lambda_2 != 0 (sqrt 5 not in Q(zeta)); rho = Lambda_2/Lambda_0 = (1/phi - Mon_11)/Mon_12; rho(zeta) sigma(conj rho(zeta)) = -1 (reversal: c_j = (-1)^{j-1} zeta^{j(j-1)/2} lambda_{1-j} solves the recurrence at conj zeta with multiplier -phi).
+- M46 (exact, 173 roots, N <= 40): |rho| = phi^{-(N/5)}, rho phi^{(N/5)} an N-th root of unity (floats); 5 | N: Mon triangular, Lambda_2 = 0 for h = +-1 mod 5, Lambda_0 = 0 for h = +-2 mod 5. Frame: Schur 1917, Rogers-Ramanujan continued fraction at roots of unity (from memory, not compared).
+- Fourth class F_C(d,e) = sum q^{(m^2+2mn+2n^2+dm+en)/2} (-q)_m/(-q)_n = sum_m q^{m(m+d)/2} (-q)_m Phi(e+2m); census d262, d290, d319 (d = 1), d349, d379, d407 (d = 3), e = 0, 2, 4.
+- Corollary 36: at q = zeta e^{-t}: cut at J, error O(t^{nu(J)-5/2} e^{pi^2/(15N^2 t)}); F_C/E -> sum_{m<M} zeta^{m(m+d)/2} (-zeta;zeta)_m Lambda_{e+2m}; at -1: F_C/f0 -> 1, -phi, 1/phi. Checked at -1, i, e(1/6) (1e-6 to 8e-6). Not probed by the census at -1.
+- Theorem 163 (q = e^{-t}, all terms positive): psi_d = sum q^{m(m+d)/2} (-q)_m (psi_1; psi_3 = psi_0/q): c e^{pi^2/(60t)} <= psi_d <= (C/t) e^{pi^2/(60t)} (terms e^{k(mt)/t}, k(u) = -u^2/2 + Li2(-e^{-u}) + pi^2/12, max at e^{-u} = 1/phi; Li2(-1/phi) = -pi^2/15 + log^2(phi)/2); F_C(d,e)/psi_d -> 1/(1 - 1/(2 phi)) = 2 phi/sqrt 5 = 1.44721 (inner sum -> sum (y/2)^n). Census kappa = 1/240 at q = 1 proved.
+- Did not work: nothing in the mathematics; two script slips (wrong embedding for the float check; a field test in a ring that is not a field for 5 | N), both caught by failing checks.
+- Open: Schur's theorem compared; the class of d1151 at q = -1 (2-variable version: terms max e^{pi^2/(24t)} at q^m = q^n = 2^{-1/2}; residue count gives 1 - eps_d r - eps_e r - eps_d eps_e r^2, r = 1 + sqrt 2, eps_d = (-1)^{d/2}, which is 0 for d1243 = F(2,2)); class C at odd roots N > 1.
+- Next free numbers: addendum v170, Theorem 164, Lemma P164, Observation M47, Corollary 37.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

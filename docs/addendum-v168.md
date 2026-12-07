@@ -32,7 +32,7 @@ For N = 2 these are h, u*, x* of v167, E is the sum of the even terms, Λ₀ = 1
        𝔉_B(2r − 1, e)/E → −2·Σ_{j=1}^{M} (−ζ; ζ)_{j−1} ζ^{j(1−r)} λ_{e−2j},        𝔉_A(2k₀ − 1, e)/E → 2·Σ_{j=1}^{M} (−1)^{j−1} (−ζ; ζ)_{j−1} ζ^{j(1−k₀)} λ_{e+2j}.
 
    Where the limit is not 0, t·log|𝔉| → π²/(15N²), which is the exponent 1/60 in the normalisation of the census. Also Λ_e + Λ_{e+2} = ζ^{1+e/2}Λ_{e+4} for e ≥ 0.
-5. **Observation M45 (verified; §5).** (a) For the 63 primitive roots of even order N ≤ 24: Λ₀Λ₂ = 0 exactly when 5 | N, and then exactly one of the two is 0; otherwise |Λ₂/Λ₀| is φ or 1/φ. Λ₂/Λ₀ = −φ at ζ = −1 and i/φ at ζ = i. (b) The twelve constants of Corollary 35 for the census functions are not 0 at any primitive root of even order N ≤ 20. (c) Numerically Φ(e)/E agrees with Λ_e at ζ = i, e(1/6), e(3/8), e(1/10), e(3/10), and the twelve functions agree with their constants at ζ = i, e(1/6), e(3/8) to between 7·10⁻⁵ and 6·10⁻⁴ (relative, extrapolated from t down to 0.00025).
+5. **Observation M45 (verified here; proved in part: for 5 ∤ N, Λ₀Λ₂ ≠ 0 is Theorem 162 of v169; the rest of (a) is verified exactly for N ≤ 40 in Observation M46 there; §5).** (a) For the 63 primitive roots of even order N ≤ 24: Λ₀Λ₂ = 0 exactly when 5 | N, and then exactly one of the two is 0; otherwise |Λ₂/Λ₀| is φ or 1/φ. Λ₂/Λ₀ = −φ at ζ = −1 and i/φ at ζ = i. (b) The twelve constants of Corollary 35 for the census functions are not 0 at any primitive root of even order N ≤ 20. (c) Numerically Φ(e)/E agrees with Λ_e at ζ = i, e(1/6), e(3/8), e(1/10), e(3/10), and the twelve functions agree with their constants at ζ = i, e(1/6), e(3/8) to between 7·10⁻⁵ and 6·10⁻⁴ (relative, extrapolated from t down to 0.00025).
 
 So Observation M44 (b) of v166 is proved, for every root of even order. The census probed these twelve functions at one root of even order only, q = −1 (exponent 1/60 in all twelve cells); the statement at the other even orders is new information about them.
 
@@ -120,7 +120,7 @@ All twelve are in `run_log.txt`; the largest relative difference after extrapola
 
 ## 5. The finite sums
 
-**Observation M45 (verified).** The statement of §0 item 5.
+**Observation M45 (verified here; proved in part by Theorem 162 of v169, see §0).** The statement of §0 item 5.
 
 | ζ | Λ₀ | Λ₂ | Λ₂/Λ₀ |
 | --- | --- | --- | --- |
@@ -147,7 +147,7 @@ The smallest modulus among the twelve constants of Corollary 35, over the primit
    | The twelve ratios at ζ = e(1/6) from the double sums with t = 0.008, 0.004, 0.002 | After extrapolation up to 8 % from the constants in class B (d259: −26.3 against −28.5) | E is only of size e^{10} at t = 0.002, and the corrections are not yet a short power series; the double sums cost O(n²). With σ_k and π_k from their recurrences (O(n), stable downwards for σ and upwards for π) t = 0.00025 is reached and the difference is 10⁻⁴ |
    | Φ(e)/E at the roots of order 8 and 10 with t ≥ 0.001 and linear extrapolation | Differences up to 10⁻² from Λ_e | The same; at t = 0.0005 they are below 4·10⁻⁴ of the largest Λ_e |
 
-2. Not proved: that the constants of Corollary 35 are not 0 for every N (Observation M45 (b) covers N ≤ 20), and the pattern of the zeros of Λ₀, Λ₂.
+2. Not proved: that the constants of Corollary 35 are not 0 for every N (Observation M45 (b) covers N ≤ 20), and the pattern of the zeros of Λ₀, Λ₂ for 5 | N (for 5 ∤ N there are none: Theorem 162 of v169).
 
 3. The roots of odd order are different: there the two classes are bounded (Theorem 156 of v165), and 1/(−q)_n has no small factors.
 
@@ -156,9 +156,9 @@ The smallest modulus among the twelve constants of Corollary 35, over the primit
 ## 7. Open
 
 1. A check of this addendum by the second instance.
-2. A proof of Observation M45 (a): Λ₀Λ₂ = 0 exactly for 5 | N, and |Λ₂/Λ₀| ∈ {φ, 1/φ} otherwise. A closed form of Λ_e(ζ) (a product, by the mock theta conjectures?).
+2. Observation M45 (a): that Λ₀Λ₂ ≠ 0 for 5 ∤ N is proved in v169 (Theorem 162: (Λ₀, Λ₂) is an eigenvector, for 1/φ, of a matrix over ℤ[ζ], and √5 is not in ℚ(ζ)). Still open: the zero for 5 | N and |Λ₂/Λ₀| = φ^{±1} (exact for N ≤ 40, Observation M46 of v169; Schur's theorem on the Rogers–Ramanujan continued fraction), and a closed form of Λ_e(ζ).
 3. The size of f₀ or f₁ at a root with 5 | N where its Λ is 0.
-4. The class of d1151 and the fourth class by the same method (v166, v167, and here).
+4. The class of d1151 by the same method. The fourth class is done in v169 (Corollary 36 at the roots of even order, Theorem 163 at q = 1).
 5. Literature: the fifth-order functions at roots of unity; whether the finite sums Λ_e are known.
 
 ## Scripts
