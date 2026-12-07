@@ -172,7 +172,7 @@ The upper bound |f| ≤ (C/t⁴)·e^{π²/(15N²t)} is Theorem 167 with κ_term 
 
 *Remarks.* 1. For b ≥ 0 this is the proof of Corollary 36 of v169 with any a, d and a sign. The case b = −1 is new: there Φ(e − 2m) grows with m, and Lemma P168 is what bounds the product (−q)_m·Φ(e − 2m).
 
-2. The theorem needs no sign: it also gives the limit for the class (1, −1, 2; +, +; (−q), 1/(−q)) (d54, d75, d95, d115, d138, d161), which the census probed at q = 1 only. At q = −1 these six tend to f₀ times 1, −φ, 1/φ as well.
+2. The theorem needs no sign: it also gives the limit for the class (1, −1, 2; +, +; (−q), 1/(−q)) (d54, d75, d95, d115, d138, d161), which the census probed at q = 1 only. At q = −1 these six tend to f₀ times 1, −φ, 1/φ as well. With a sign on the variable with 1/(−q) the same proof gives the limit with λ⁻ in place of λ (Theorem 187 of v180).
 
 3. At q = −1 the limit does not depend on a, b, d or the sign: the weights (−q)_m are of order t for m ≥ 1, and only the term m = 0, which is Φ(e), is left. All 66 + 12 functions of the nine classes are, to leading order, the fifth-order functions f₀, f₁ and Φ(4) there.
 

@@ -174,7 +174,7 @@ The 35 functions are the classes (2, −1, 2), (1, 1, 3), (3, 2, 2), (2, 1, 1). 
 
 1. A check of this addendum by the second instance.
 2. Ω⁻(ζ) ≠ 0 for every odd N (checked for N ≤ 15).
-3. The roots of even order for these two families: for (−q)_m, 1/(−q)_n and c = 2 it is Theorem 171 of v174; for c = 1, 3 the census finds them bounded there, and for two factors (−q) it has no cells.
+3. The roots of even order for these two families: for (−q)_m, 1/(−q)_n and c = 2 it is Theorem 171 of v174; for c = 1, 3 the census finds them bounded there, and for two factors (−q) it has no cells: done in v180 (Theorems 185, 186 there; bounded, with explicit limits).
 4. Open items 3 to 5 of v176.
 
 ## Scripts
