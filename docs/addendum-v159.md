@@ -172,7 +172,7 @@ The scripts read `census2/cands2.json` and `census2/results/report2.json` and ch
 2. A proof of Observation M39 (dominated convergence along the radius, or a transformation of the double sum).
 3. A proof of the volume rule for one class, for example d2613 or d429 (the tribonacci polynomial).
 4. Are the 24 classes families in the sense of the z-family: is there an exact formula with state integrals in two variables, and a law under the modular group?
-5. The 16 functions of quantum type with factors 1/(q; q) (two of them with the coupling factor), and the same test for the functions of the other classes of the census with factors 1/(−q), (−q): is "no saddle of non-zero volume" a property of the mock and modular ones?
+5. The 16 functions of quantum type with factors 1/(q; q) (two of them with the coupling factor). The same test for the functions of the other classes of the census with factors 1/(−q), (−q) is made in v160 (Observation M41): the rule holds for all 916, and the 24 functions without a saddle of non-zero volume are four complete classes, among them that of d1151.
 6. The values at the roots of even order.
 7. The identification of the 17 volumes with volumes of hyperbolic manifolds or orbifolds, and a search of the literature for double sums of this shape (none was made).
 

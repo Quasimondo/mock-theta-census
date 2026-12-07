@@ -1,0 +1,34 @@
+1. functions without a saddle of non-zero volume: 24 of 916
+   class (1, -1, 2, -1, 1, '1/(-q)', '1/(-q)'): 6 members without saddle volume, 6 members in the census
+      d61    R type   (d, e) = (1, 0)  cells QRQQQ                exponents 1/60       c = -0.00023  beta = 0.61
+      d81    R type   (d, e) = (1, 2)  cells QRQQQ                exponents 1/60       c = -0.00032  beta = 0.92
+      d101   R type   (d, e) = (1, 4)  cells QR                   exponents 1/60       c = +0.00027  beta = 0.85
+      d124   R type   (d, e) = (3, 0)  cells QRQQQ                exponents 1/60       c = -0.00001  beta = 2.00
+      d147   R type   (d, e) = (3, 2)  cells QRQQQ                exponents 1/60       c = -0.00001  beta = 2.00
+      d170   R type   (d, e) = (3, 4)  cells QRQQQ                exponents 1/60       c = +0.00004  beta = 1.97
+   class (1, 1, 2, 1, 1, '(-q)', '1/(-q)'): 6 members without saddle volume, 6 members in the census
+      d262   R type   (d, e) = (1, 0)  cells R                    exponents 1/240      c = -0.00021  beta = 0.50
+      d290   R type   (d, e) = (1, 2)  cells R                    exponents 1/240      c = -0.00025  beta = 1.63
+      d319   R type   (d, e) = (1, 4)  cells R                    exponents 1/240      c = -0.00001  beta = 2.50
+      d349   R type   (d, e) = (3, 0)  cells R                    exponents 1/240      c = -0.00002  beta = 1.00
+      d379   R type   (d, e) = (3, 2)  cells R                    exponents 1/240      c = +0.00003  beta = 0.98
+      d407   R type   (d, e) = (3, 4)  cells R                    exponents 1/240      c = -0.00025  beta = 1.63
+   class (1, 1, 2, 1, 1, '1/(-q)', '1/(-q)'): 6 members without saddle volume, 6 members in the census
+      d259   R type   (d, e) = (1, 0)  cells QRQQQ                exponents 1/60       c = +0.00020  beta = 0.79
+      d287   R type   (d, e) = (1, 2)  cells QRQQQ                exponents 1/60       c = +0.00004  beta = 1.48
+      d316   R type   (d, e) = (1, 4)  cells QRQQQ                exponents 1/60       c = +0.00001  beta = 2.00
+      d346   R type   (d, e) = (3, 0)  cells QRQQQ                exponents 1/60       c = -0.00049  beta = 1.23
+      d376   R type   (d, e) = (3, 2)  cells QRQQQ                exponents 1/60       c = -0.00294  beta = 2.46
+      d404   R type   (d, e) = (3, 4)  cells QRQQQ                exponents 1/60       c = -0.00003  beta = 1.56
+   class (2, -1, 2, 1, 1, '1/(-q)', '1/(-q)'): 6 members without saddle volume, 6 members in the census
+      d1151  mock     (d, e) = (0, 0)  cells QEQEQEQEEEEQQQEEEEE  exponents 1/24       c = +0.00003  beta = 0.98
+      d1176  R type   (d, e) = (0, 2)  cells QRQRQQ               exponents 1/24       c = -0.00025  beta = 1.63
+      d1201  R type   (d, e) = (0, 4)  cells QR                   exponents 1/24       c = -0.00000  beta = 2.50
+      d1243  R type   (d, e) = (2, 2)  cells QRQRQQ               exponents 1/24       c = -0.00001  beta = 2.50
+      d1268  R type   (d, e) = (2, 4)  cells QR                   exponents 1/24       c = -0.00000  beta = 3.50
+      d1328  R type   (d, e) = (4, 4)  cells QRQRQQ               exponents 1/24       c = -0.00000  beta = 4.50
+   smallest 2 pi c among the functions with a saddle volume: 0.7915
+2. three-point fit more than 0.03 from the largest volume: [(459, 1.3625, 1.393402)]
+   d459: log|f°| - Vol N/(2 pi) - log N at N = 301, 307, ..., 361: -1.19 -1.30 -1.48 -1.74 -2.11 -2.63 -2.72 -2.20 -1.80 -1.52 -1.33
+3. matches of the 24 series with a single fifth-order function (as described above): 0
+all checks passed: True

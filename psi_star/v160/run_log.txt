@@ -1,0 +1,26 @@
+functions of sign-twist type: 916 {'R type': 300, 'neither': 361, 'quantum type': 254, 'mock': 1}
+class | factors | saddles | growth of f° at e(1/N) | number
+   R type        | (-q) (-q)       | saddle volume    | growth at the largest volume | 34
+   R type        | (-q) 1/(-q)     | no saddle volume | no growth                    | 6
+   R type        | (-q) 1/(-q)     | saddle volume    | growth at the largest volume | 74
+   R type        | 1/(-q) (-q)     | saddle volume    | growth at the largest volume | 28
+   R type        | 1/(-q) 1/(-q)   | no saddle volume | no growth                    | 17
+   R type        | 1/(-q) 1/(-q)   | saddle volume    | growth at the largest volume | 141
+   mock          | 1/(-q) 1/(-q)   | no saddle volume | no growth                    | 1
+   neither       | (-q) (-q)       | saddle volume    | growth at the largest volume | 166
+   neither       | (-q) 1/(-q)     | saddle volume    | growth at the largest volume | 14
+   neither       | 1/(-q) (-q)     | saddle volume    | growth at the largest volume | 165
+   neither       | 1/(-q) (-q)     | saddle volume    | other growth                 | 1
+   neither       | 1/(-q) 1/(-q)   | saddle volume    | growth at the largest volume | 15
+   quantum type  | (-q) 1/(-q)     | saddle volume    | growth at the largest volume | 128
+   quantum type  | 1/(-q) 1/(-q)   | saddle volume    | growth at the largest volume | 126
+totals by class and verdict:
+   R type        | no saddle volume | no growth                    | 23
+   R type        | saddle volume    | growth at the largest volume | 277
+   mock          | no saddle volume | no growth                    | 1
+   neither       | saddle volume    | growth at the largest volume | 360
+   neither       | saddle volume    | other growth                 | 1
+   quantum type  | saddle volume    | growth at the largest volume | 254
+cases that are not "no growth" and not "largest volume": 1
+   d459 neither (1, -1, 3, 1, 1, -1, 1, '1/(-q)', '(-q)') cells X  2 pi c = 1.3625 beta = 3.79  volumes [0.981369, 1.393402]
+[473 s]
