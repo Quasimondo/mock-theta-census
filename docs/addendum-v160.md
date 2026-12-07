@@ -70,7 +70,7 @@ The smallest fitted 2πc among the 892 functions with a saddle volume is 0.7915,
 - |c| ≤ 5·10⁻⁴ for 23 of the 24 and 2.9·10⁻³ for d376. The exponents β of the three-point fits are between 0.5 and 4.5 and are not reliable; for d1151 the four-point fit of v159 gives 1.004. The growth is a power of N.
 - The census verdict R type means a rational exponent with a law that is not exact. In the class of d1151 the five other members have the same exponent 1/24 as d1151 and differ from it only in the linear terms.
 
-**Not found:** none of the 24 series is a single fifth-order mock theta function (f₀, f₁, ψ₀, ψ₁, φ₀, φ₁, F₀, F₁ at q or −q) times ±q^k, k ≤ 3, plus a constant in {0, ±1, ±2} (30 coefficients; `zero.py`). The reduction tests of `census2/` were run on the class of quantum type only, not on these.
+**Not found:** none of the 24 series is a single fifth-order mock theta function (f₀, f₁, ψ₀, ψ₁, φ₀, φ₁, F₀, F₁ at q or −q) times ±q^k, k ≤ 3, plus a constant in {0, ±1, ±2} (30 coefficients; `zero.py`). The reduction test of `census2/` on these 24 is in v161: none is in the span.
 
 ---
 
@@ -90,8 +90,8 @@ The smallest fitted 2πc among the 892 functions with a saddle volume is 0.7915,
 ## 4. Open
 
 1. A check of this addendum by the second instance.
-2. The reduction test of `census2/reduce_shifted.py` (Appell–Lerch pieces, the known mock theta functions, with multipliers) on the 23 functions of R type of §2.
-3. For the class of d1151: the relation between its six members (the identity of `docs/d1151-identity.md` is for d1151 alone).
+2. The reduction test of `census2/reduce_shifted.py` on the functions of §2: made in v161; none of the 24 is in the span.
+3. For the class of d1151: the relation between its six members is Corollary 32 of v161: they are combinations of d1151, d1243, the fifth-order f₀, f₁ and 1. What d1243 is, is open.
 4. The open items of v159.
 
 ## Scripts

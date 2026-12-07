@@ -1,0 +1,24 @@
+1. Lemma P156, to q^148
+   class (2, -1, 2; +1, +1), (d, e) = (0, 0): (R1) True  (R2) True
+   class (2, -1, 2; +1, +1), (d, e) = (0, 2): (R1) True  (R2) True
+   class (2, -1, 2; +1, +1), (d, e) = (2, 2): (R1) True  (R2) True
+   class (2, -1, 2; +1, +1), (d, e) = (-2, 2): (R1) True  (R2) skipped (a negative exponent)
+   class (2, -1, 2; +1, +1), (d, e) = (2, 4): (R1) True  (R2) True
+   class (1, -1, 2; -1, +1), (d, e) = (1, 0): (R1) True  (R2) True
+   class (1, -1, 2; -1, +1), (d, e) = (1, 2): (R1) True  (R2) True
+   class (1, -1, 2; -1, +1), (d, e) = (3, 2): (R1) True  (R2) True
+   class (1, 1, 2; +1, +1), (d, e) = (1, 0): (R1) True  (R2) True
+   class (1, 1, 2; +1, +1), (d, e) = (1, 2): (R1) True  (R2) True
+   class (1, 1, 2; +1, +1), (d, e) = (3, 4): (R1) True  (R2) True
+   single sums: Phi(1/q) + f0 = 2 + f1: True;  f0 + f1 = 2 + q Phi(q^2): True
+2. the class (2, -1, 2; +, +) of d1151:  F(d, e) = sum q^{m^2 - mn + n^2 + (d m + e n)/2}/((-q)_m (-q)_n)
+   F(-2, 2) = 2 f1: True
+   F(-2, 0) + D = 2 f0 + 2 f1: True
+   d1176: 2 F(0, 2) = 4 f0 + 4 f1 - 4 - D - (1 - q) F(2, 2): True
+   d1201: q F(0, 4) = F(0, 2) + F(2, 2) - 2 f1: True
+   d1268: (1 - q) q F(2, 4) = 2 f0 + 2 f1 - 4 - q F(0, 4): True
+   d1328: (1 - q^3) F(4, 4) = 4 Phi(q^2) + 4 f1 - 4 - F(2, 2) - 2 F(2, 4), with q Phi(q^2) = f0 + f1 - 2: True
+   D, F(2, 2), f0, f1, 1 times 1, q, ..., q^6: rank 35 of 35 (no relation with polynomial coefficients of degree <= 6)
+3. the single sums of the other classes: Phi_{1,+}(1) = sum q^{m(m+1)/2}/(-q)_m = [1, 1, -1, 2, -2, 1, 0, 1, -2, 0, 2, 0, -1, -2, 2, 1] (sigma of Andrews, Dyson and Hickerson, from memory)
+   Phi_{1,-}(1) = sum (-1)^m q^{m(m+1)/2}/(-q)_m = [1, -1, 1, 0, 0, -1, 0, 1, 0, 0, 0, 0, -1, 0, 0, 1]
+all checks passed: True  [3 s]
