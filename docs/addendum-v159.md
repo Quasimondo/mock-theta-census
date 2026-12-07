@@ -97,7 +97,7 @@ Examples. d429 (a, b, c = 1, −1, 3): y = x/(1 + x) and 2x³ + 4x² + 4x + 1 = 
 Checked (`survey.py`), for all 254 functions of quantum type with factors 1/(−q), (−q) and no coupling factor (126 with two factors 1/(−q), 128 with (−q)_m/(−q)_n):
 
 - **All 254, N = 201, 401, 801,** fit of log|f°| by cN + β log N + γ. For 245 functions 2πc is within 3·10⁻³ of the largest volume of the list of §3 (median deviation 6·10⁻⁵): 191 at a saddle in two variables, 54 at one in one variable (22 in m, 32 in n). β is within 0.2 of 1, respectively ½, for 243 of the 245.
-- **The other 9** belong to two classes with the same largest volume 1.328182. Their three-point fits give 2πc between 1.308 and 1.339 and erratic β. For d2236, log|f°| − Vol·N/2π − log N stays between −3.15 and −2.85 for N = 301, 307, …, 361 and oscillates slowly: two saddles of the same volume interfere.
+- **The other 9** belong to two classes with the same largest volume 1.328182. Their three-point fits give 2πc between 1.308 and 1.339 and erratic β. For d2236, log|f°| − Vol·N/2π − log N stays between −3.15 and −2.85 for N = 301, 307, …, 361 and oscillates slowly: two terms interfere. For the class (3, −1, 3; −, +) with two factors 1/(−q), v184 identifies them: saddles of the volumes 1.328182 and 1.256523, whose terms differ by the factor e^{−0.0114·N} only (Observation M66 (c) there); the class of d2236, (2, 1, 3; −, +; (−q), 1/(−q)), is its mirror class in the sense of v182 and has the same saddle volumes (Lemma P177 (iii) of v183).
 - **In no case is the rate a smaller volume of the list,** and in no case is it 0. The lists have 1 to 8 volumes.
 - **One member of each class, N = 201, 401, 801, 1601** (fit from the last three):
 
@@ -160,7 +160,7 @@ The scripts read `census2/cands2.json` and `census2/results/report2.json` and ch
 
 3. **The volumes.** 0.942707 is, from memory, the volume of the Weeks manifold; here it is D(−x) at a root of x³ − x − 1 (discriminant −23). 1.414061 and 1.885415 are 3/2 and 2 times it. 1.831931 is 2G. 1.588647 belongs to the cubic field of discriminant −44, and 0.791583 to that of discriminant −31. The other eleven were not identified. No comparison with a census of hyperbolic manifolds was made.
 
-4. **Why the largest volume.** The rule "the largest volume of the list" is an observation. A saddle-point analysis would have to show that this saddle is on the deformed contour. The control shows that the rule is not empty: d1151 has no saddle of non-zero volume.
+4. **Why the largest volume.** The rule "the largest volume of the list" is an observation. A saddle-point analysis would have to show that this saddle is on the deformed contour. The control shows that the rule is not empty: d1151 has no saddle of non-zero volume. For the 126 functions with two factors 1/(−q) and odd quadratic coefficients, v184 derives the term of each saddle with its constant, for every numerator h of the root e(−h/p) and both parities of p, and finds every tested saddle of positive volume present (Observations M63 to M66 there); the contour argument is still missing.
 
 5. **The roots of even order.** There 1/(−ζ; ζ)_m has poles for m ≥ N/2 and the series has no value at ζ. The functions of quantum type are bounded on these radii too (the census), by cancellation. Nothing here says anything about their values there.
 
@@ -171,9 +171,9 @@ The scripts read `census2/cands2.json` and `census2/results/report2.json` and ch
 1. A check of this addendum by the second instance.
 2. A proof of Observation M39 for a factor (−q), where f° is the regularised value. For two factors 1/(−q) it is Theorem 156 of v165 (dominated convergence along the radius).
 3. A proof of the volume rule for one class, for example d2613 or d429 (the tribonacci polynomial).
-4. Are the 24 classes families in the sense of the z-family: is there an exact formula with state integrals in two variables, and a law under the modular group?
+4. Are the 24 classes families in the sense of the z-family: is there an exact formula with state integrals in two variables, and a law under the modular group? For 12 of the classes the behaviour of the values at −h/p is in v184: x → −1/x leads from the function to a pair of partner sums at the root e(p/2h), not back to the function.
 5. The 16 functions of quantum type with factors 1/(q; q) (two of them with the coupling factor). The same test for the functions of the other classes of the census with factors 1/(−q), (−q) is made in v160 (Observation M41): the rule holds for all 916, and the 24 functions without a saddle of non-zero volume are four complete classes, among them that of d1151.
-6. The values at the roots of even order.
+6. The values at the roots of even order: v179 and v180 (the radial limits), v184 (their growth along e(−h/p), with the same saddles as at odd order).
 7. The identification of the 17 volumes with volumes of hyperbolic manifolds or orbifolds, and a search of the literature for double sums of this shape (none was made).
 
 ## Scripts

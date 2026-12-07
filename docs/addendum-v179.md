@@ -225,7 +225,7 @@ In one variable (σ(q) at −1, i, e(1/6); (3, 1, −) at −1; (3, −1, +) at 
 
 1. A check of this addendum by the second instance.
 2. A bound on c_{j,j′} uniform in j, j′ and t: Lemma P174 of v180, which gives the expansions of F^♭ in the disk for (3, ±1, 3) (§3, remark 1; Theorem 190 of v182). Open: an exponentially small remainder (§5, remark 2); in the samples of v182 the difference between f and F^♭ decays like e^{−0.42/(N²t)}.
-3. The coefficients a_n(ζ) of the expansions, and the relation between the values f^♭(ζ) at the roots of even order and f°(ζ) at the roots of odd order (is there a transformation behaviour, as for σ(q)?).
+3. The coefficients a_n(ζ) of the expansions. The relation between the values f^♭(ζ) at the roots of even order and f°(ζ) at the roots of odd order: along e(−h/p) the two have the same saddles, rates and power series, and x → −1/x leads to a pair of partner sums at e(p/2h), not back to f (v184, Observations M63 to M66). Open: an exact transformation law, as σ(q) has.
 4. f^♭(ζ) ≠ 0 for every even N (checked for N ≤ 20); C_f(ζ) ≠ 0 in v178 likewise.
 5. At even order: the classes with a factor (−q) outside Theorem 171 of v174: done in v180 (Theorems 185 to 187 there) for all 616 functions with a factor (−q). Everywhere: the functions with a factor 1/(q)_n or the coupling factor; expansions in t for the growing functions.
 

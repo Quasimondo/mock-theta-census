@@ -1,0 +1,5 @@
+h = 1: 589 values so far, 70 s
+h = 2: 883 values so far, 124 s
+h = 3: 1275 values so far, 170 s
+h = 4: 1569 values so far, 223 s
+written: values_d3711.json, 1569 values

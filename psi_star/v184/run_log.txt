@@ -1,0 +1,158 @@
+Part 1. The 12 classes: saddles of the two forms, and which term leads
+   [ok] 126 functions in 12 classes
+  class (a,b,c;s1,s2) = (1, -1, 3, -1, 1), 8 functions: volumes of the saddles in two variables []; largest volume in one variable 0.9427073628; leading: edge
+   [ok]    mirror: the saddles of positive volume of the two forms correspond by x -> 1/x, with lam_odd - lam_even in pi i Z, G_odd = +-4 G_even, regions exchanged; largest edge volume the same
+   [ok]    the leading edge volume is the volume of the Weeks manifold, 0.9427073628
+  class (a,b,c;s1,s2) = (1, -1, 3, 1, 1), 8 functions: volumes of the saddles in two variables ['1.58864664']; largest volume in one variable 0.9427073628; leading: bulk
+   [ok]    mirror: the saddles of positive volume of the two forms correspond by x -> 1/x, with lam_odd - lam_even in pi i Z, G_odd = +-4 G_even, regions exchanged; largest edge volume the same
+  class (a,b,c;s1,s2) = (1, 1, 3, -1, 1), 8 functions: volumes of the saddles in two variables ['1.88541473']; largest volume in one variable 0.9427073628; leading: bulk
+   [ok]    mirror: the saddles of positive volume of the two forms correspond by x -> 1/x, with lam_odd - lam_even in pi i Z, G_odd = +-4 G_even, regions exchanged; largest edge volume the same
+  class (a,b,c;s1,s2) = (1, 1, 3, 1, 1), 8 functions: volumes of the saddles in two variables ['0.471353681 rho=(1, 0)']; largest volume in one variable 0.9427073628; leading: edge
+   [ok]    mirror: the saddles of positive volume of the two forms correspond by x -> 1/x, with lam_odd - lam_even in pi i Z, G_odd = +-4 G_even, regions exchanged; largest edge volume the same
+   [ok]    the leading edge volume is the volume of the Weeks manifold, 0.9427073628
+  class (a,b,c;s1,s2) = (3, -1, 1, -1, 1), 8 functions: volumes of the saddles in two variables ['1.58864664']; largest volume in one variable 0.7915833303; leading: bulk
+   [ok]    mirror: the saddles of positive volume of the two forms correspond by x -> 1/x, with lam_odd - lam_even in pi i Z, G_odd = +-4 G_even, regions exchanged; largest edge volume the same
+  class (a,b,c;s1,s2) = (3, -1, 3, -1, 1), 16 functions: volumes of the saddles in two variables ['1.3281822', '1.25652322', '0.76212012 rho=(0, 1)', '0.334480185 rho=(0, 1)']; largest volume in one variable 0.9427073628; leading: bulk
+   [ok]    mirror: the saddles of positive volume of the two forms correspond by x -> 1/x, with lam_odd - lam_even in pi i Z, G_odd = +-4 G_even, regions exchanged; largest edge volume the same
+  class (a,b,c;s1,s2) = (3, -1, 3, 1, 1), 10 functions: volumes of the saddles in two variables ['1.41406104', '1.41406104']; largest volume in one variable 0.9427073628; leading: bulk
+   [ok]    mirror: the saddles of positive volume of the two forms correspond by x -> 1/x, with lam_odd - lam_even in pi i Z, G_odd = +-4 G_even, regions exchanged; largest edge volume the same
+  class (a,b,c;s1,s2) = (3, 1, 1, -1, 1), 8 functions: volumes of the saddles in two variables ['0.471353681 rho=(1, 0)']; largest volume in one variable 0.7915833303; leading: edge
+   [ok]    mirror: the saddles of positive volume of the two forms correspond by x -> 1/x, with lam_odd - lam_even in pi i Z, G_odd = +-4 G_even, regions exchanged; largest edge volume the same
+   [ok]    the leading edge volume is 0.7915833303 (x^3 + x + 1 = 0, the cubic field of discriminant -31)
+  class (a,b,c;s1,s2) = (3, 1, 3, -1, 1), 16 functions: volumes of the saddles in two variables ['1.36298481', '1.21537073', '0.689452627 rho=(1, 0)', '0.479232533 rho=(1, 0)']; largest volume in one variable 0.9427073628; leading: bulk
+   [ok]    mirror: the saddles of positive volume of the two forms correspond by x -> 1/x, with lam_odd - lam_even in pi i Z, G_odd = +-4 G_even, regions exchanged; largest edge volume the same
+  class (a,b,c;s1,s2) = (3, 1, 3, 1, 1), 10 functions: volumes of the saddles in two variables ['1.96273766']; largest volume in one variable 0.9427073628; leading: bulk
+   [ok]    mirror: the saddles of positive volume of the two forms correspond by x -> 1/x, with lam_odd - lam_even in pi i Z, G_odd = +-4 G_even, regions exchanged; largest edge volume the same
+  class (a,b,c;s1,s2) = (3, 2, 3, -1, 1), 16 functions: volumes of the saddles in two variables ['0.425085703 rho=(1, 0)', '0.38218769 rho=(0, 1)']; largest volume in one variable 0.9427073628; leading: edge
+   [ok]    mirror: the saddles of positive volume of the two forms correspond by x -> 1/x, with lam_odd - lam_even in pi i Z, G_odd = +-4 G_even, regions exchanged; largest edge volume the same
+   [ok]    the leading edge volume is the volume of the Weeks manifold, 0.9427073628
+  class (a,b,c;s1,s2) = (3, 2, 3, 1, 1), 10 functions: volumes of the saddles in two variables ['1.70034281', '1.52875076']; largest volume in one variable 0.9427073628; leading: bulk
+   [ok]    mirror: the saddles of positive volume of the two forms correspond by x -> 1/x, with lam_odd - lam_even in pi i Z, G_odd = +-4 G_even, regions exchanged; largest edge volume the same
+   [ok] the term of a saddle in two variables leads for 86 functions (8 classes), an edge term for 40 functions (4 classes), 32 of them with the volume of the Weeks manifold
+Part 1b. The product (-z;z)_r, z = e(-h/p), against exp(-(i X/2 pi)(Li2(-x) + pi^2/12)) sqrt((1+x)/2) (eta;eta^2)_J, x = z^r
+   positions at 0.2, 0.4, 0.6, 0.8 of every turn for (p, h) = (1009, 1), (1009, 2), (1009, 3), (1009, 5), (2017, 4), and for (1010, 3), (2018, 5) up to r < p/2: largest |product/formula - 1| X = 0.847
+   [ok] the product agrees with the formula up to 1/X (relative difference below 1/X)
+Part 2. d3711 = (3,-1,3; +,+; d = e = -1) at high precision  [25 s]
+   [ok] ten values of values_d3711.json recomputed
+   lam = (0.2250548050126089941588011 + 7.744228838041095945830852j) (two saddles, exchanged by the symmetry of the form), 2 pi Re lam = 1.4140610441653915814
+   lam2 = (0.150036536675072662772534 + 4.392858429308223803103305j) (saddle in one variable, y^3 = 1 + y), 2 pi Re lam2 = 0.94270736277692772092
+   [ok] 2 pi Re lam2 is the volume of the Weeks manifold to 30 digits
+   N even, 150 <= N <= 600: c0 = (-1.204539592765885 + 1.100070113363j), c1/c0 = (-0.601105031 + 0.032017586006j), c2/c0 = (1.089966 + 0.2299961j), d0 = (1.195659 + 0.7978671j) (residual 1.7e-15)
+   N odd , 150 <= N <= 600: c0 = (-1.204539592765807 + 1.100070113363033j), c1/c0 = (-0.60110503096 + 0.032017586099j), c2/c0 = (1.089966 + 0.2299961j), d0 = (1.1956567 + 0.79785182j) (residual 2.1e-15)
+   [ok] even and odd N: c0 agree to 1e-12, c1/c0 to 1e-8, c2/c0 to 1e-5, c3/c0 to 1e-2, d0 to 1e-4 (relative)
+   power series alone, 5 terms through 5 values of N in [200, 300]: c0 = (-1.2045457 + 1.1000653j) (N even), (-1.2045343 + 1.1000765j) (N odd)
+   power series alone, 7 terms through 7 values of N in [200, 300]: c0 = (-1.2029812 + 1.0999797j) (N even), (-1.2063934 + 1.1003282j) (N odd)
+   power series alone, 9 terms through 9 values of N in [200, 300]: c0 = (-1.3400451 + 1.1665243j) (N even), (-1.0688696 + 1.0352404j) (N odd)
+   [ok] a power series alone does not fit: with 9 terms the two values of c0 differ by more than 0.1
+   alternating part (fourth difference) of phi(-1/N) e^{-lam N}/N: logarithmic rate -0.079114 at N = 125, -0.076803 at N = 250, extrapolated -0.074491; Re(lam2 - lam) = -0.075018
+   [ok] the extrapolated rate of the alternating part is Re(lam2 - lam) within 0.001
+   predicted c0: odd form (-1.204539592766181 + 1.100070113362443j), even form (-1.204539592766181 + 1.100070113362443j)
+   [ok] c0 is the sum of the two saddle terms, in both forms, to 1e-12
+   predicted d0: odd form (1.19566427391 + 0.797855926709j), even form (1.19566427391 + 0.797855926709j)
+   [ok] d0 from the two edges, both forms, to 2e-5 (relative)
+   other numerators: C = lim phi(-h/p) e^{-lam X}/(X c0), by classes of p mod 4h, against the sums W
+     h=2, p =  1 mod  8: fitted C = (-0.9999999825 + 2.00000002j), sums W give (-1.0 + 2.0j), c1/c0 = (-0.60111 + 0.03203j)
+     h=2, p =  3 mod  8: fitted C = (-1.00000006 - 1.99999997j), sums W give (-1.0 - 2.0j), c1/c0 = (-0.6011 + 0.032052j)
+     h=2, p =  5 mod  8: fitted C = (-1.000000038 + 1.999999963j), sums W give (-1.0 + 2.0j), c1/c0 = (-0.6011 + 0.031991j)
+     h=2, p =  7 mod  8: fitted C = (-0.9999999895 - 2.000000006j), sums W give (-1.0 - 2.0j), c1/c0 = (-0.60111 + 0.032011j)
+     h=3, p =  1 mod 12: fitted C = (-0.4999867512 - 0.8660120977j), sums W give (-0.5 - 0.866025403784j), c1/c0 = (-0.58931 + 0.028524j)
+     h=3, p =  2 mod 12: fitted C = (-3.499997958 - 0.8660148219j), sums W give (-3.5 - 0.866025403784j), c1/c0 = (-0.60022 + 0.033792j)
+     h=3, p =  4 mod 12: fitted C = (-3.500000159 + 0.8660127826j), sums W give (-3.5 + 0.866025403784j), c1/c0 = (-0.60064 + 0.029737j)
+     h=3, p =  5 mod 12: fitted C = (-0.4999856508 + 0.8660243413j), sums W give (-0.5 + 0.866025403784j), c1/c0 = (-0.59553 + 0.039729j)
+     h=3, p =  7 mod 12: fitted C = (-0.5000332227 - 0.8659675464j), sums W give (-0.5 - 0.866025403784j), c1/c0 = (-0.57818 + 0.069493j)
+     h=3, p =  8 mod 12: fitted C = (-3.50002066 - 0.8660332152j), sums W give (-3.5 - 0.866025403784j), c1/c0 = (-0.60512 + 0.031634j)
+     h=3, p = 10 mod 12: fitted C = (-3.499979183 + 0.8660197877j), sums W give (-3.5 + 0.866025403784j), c1/c0 = (-0.59713 + 0.031834j)
+     h=3, p = 11 mod 12: fitted C = (-0.4999812412 + 0.8660747208j), sums W give (-0.5 + 0.866025403784j), c1/c0 = (-0.62267 + 0.059765j)
+     h=4, p =  1 mod 16: fitted C = (-8.242316215 - 6.656315571j), sums W give (-8.24264068712 - 6.65685424949j), c1/c0 = (-0.5772 + 0.039799j)
+     h=4, p =  3 mod 16: fitted C = (0.2419508202 - 4.657060635j), sums W give (0.242640687119 - 4.65685424949j), c1/c0 = (-0.61456 + 0.096642j)
+     h=4, p =  5 mod 16: fitted C = (0.2430509194 + 4.656431506j), sums W give (0.242640687119 + 4.65685424949j), c1/c0 = (-0.56292 + 0.070473j)
+     h=4, p =  7 mod 16: fitted C = (-8.242629468 + 6.657552809j), sums W give (-8.24264068712 + 6.65685424949j), c1/c0 = (-0.61791 + 0.055065j)
+     h=4, p =  9 mod 16: fitted C = (-8.242596694 - 6.657433175j), sums W give (-8.24264068712 - 6.65685424949j), c1/c0 = (-0.61521 + 0.013264j)
+     h=4, p = 11 mod 16: fitted C = (0.2425387696 - 4.656484988j), sums W give (0.242640687119 - 4.65685424949j), c1/c0 = (-0.56657 + 0.038199j)
+     h=4, p = 13 mod 16: fitted C = (0.2423041354 + 4.656789219j), sums W give (0.242640687119 + 4.65685424949j), c1/c0 = (-0.59483 + 0.00096795j)
+     h=4, p = 15 mod 16: fitted C = (-8.242220412 + 6.657015297j), sums W give (-8.24264068712 + 6.65685424949j), c1/c0 = (-0.59135 + 0.047531j)
+   largest relative difference of C: {2: '3.0e-8', 3: '6.7e-5', 4: '0.00015'}
+   [ok] C(1/2) = -1+2i, C(3/2) = -1-2i; C(1/3) = e(-1/3), C(5/3) = e(1/3); C(2/3) = (-7-sqrt(-3))/2, C(4/3) = (-7+sqrt(-3))/2
+   [ok] C(1/4) = -(4+3 sqrt2) - (1+4 sqrt2) i, C(3/4) = (3 sqrt2-4) - (4 sqrt2-1) i, C(5/4), C(7/4) their conjugates; C(X+2) = C(X) for these X
+   [ok] C(1/2) is not phi(1/2)/phi(0) = -1; 4 C(X) e(X/2) = phi(X/2) for X = 1, 2, 1/2, 3/2, but not for X = 1/3 (4 e(-1/6) against 8 + 20 sqrt(-3))
+Part 3. Leading terms against exact values at X near 150, ten functions, h <= 5  [31 s]
+   d3711 (3, -1, 3, -1, -1, 1, 1): terms used ['bulk', 'edge']; (phi/leading - 1) X = (-0.5936 + 0.03365j) (h=1, p=150), (-0.5937 + 0.03364j) (h=1, p=151), (-0.5937 + 0.03365j) (h=2, p=301), (-0.5937 + 0.03363j) (h=2, p=303), (-0.5937 + 0.03365j) (h=3, p=451), (-0.5937 + 0.03364j) (h=3, p=452), (-0.5937 + 0.03365j) (h=4, p=601), (-0.5937 + 0.03364j) (h=4, p=603), (-0.5937 + 0.03365j) (h=5, p=751), (-0.5937 + 0.03365j) (h=5, p=752)
+      largest difference of (phi/leading - 1) X among the ten values: 7.4e-5
+   [ok]       |phi/leading - 1| < 4/X for the ten values, and (phi/leading - 1) X is the same within 0.005 for all h and both parities (one power series)
+   d3734 (3, -1, 3, -1, 1, 1, 1): terms used ['bulk', 'edge']; (phi/leading - 1) X = (-0.3322 - 0.2729j) (h=1, p=150), (-0.3322 - 0.273j) (h=1, p=151), (-0.3322 - 0.273j) (h=2, p=301), (-0.3322 - 0.273j) (h=2, p=303), (-0.3322 - 0.273j) (h=3, p=451), (-0.3322 - 0.273j) (h=3, p=452), (-0.3322 - 0.2729j) (h=4, p=601), (-0.3322 - 0.273j) (h=4, p=603), (-0.3322 - 0.2729j) (h=5, p=751), (-0.3322 - 0.273j) (h=5, p=752)
+      largest difference of (phi/leading - 1) X among the ten values: 2.1e-5
+   [ok]       |phi/leading - 1| < 4/X for the ten values, and (phi/leading - 1) X is the same within 0.005 for all h and both parities (one power series)
+   d4201 (3, 1, 3, -1, -1, 1, 1): terms used ['bulk']; (phi/leading - 1) X = (-0.9452 - 0.2443j) (h=1, p=150), (-0.9452 - 0.2443j) (h=1, p=151), (-0.9452 - 0.2443j) (h=2, p=301), (-0.9451 - 0.2443j) (h=2, p=303), (-0.9452 - 0.2443j) (h=3, p=451), (-0.9452 - 0.2443j) (h=3, p=452), (-0.9452 - 0.2443j) (h=4, p=601), (-0.9452 - 0.2443j) (h=4, p=603), (-0.9452 - 0.2443j) (h=5, p=751), (-0.9452 - 0.2443j) (h=5, p=752)
+      largest difference of (phi/leading - 1) X among the ten values: 7.97e-5
+   [ok]       |phi/leading - 1| < 4/X for the ten values, and (phi/leading - 1) X is the same within 0.005 for all h and both parities (one power series)
+   d429 (1, -1, 3, 1, -1, 1, 1): terms used ['bulk']; (phi/leading - 1) X = (-0.07833 + 0.5858j) (h=1, p=150), (-0.07835 + 0.5857j) (h=1, p=151), (-0.07834 + 0.5858j) (h=2, p=301), (-0.07837 + 0.5857j) (h=2, p=303), (-0.07834 + 0.5858j) (h=3, p=451), (-0.07835 + 0.5858j) (h=3, p=452), (-0.07833 + 0.5858j) (h=4, p=601), (-0.07835 + 0.5857j) (h=4, p=603), (-0.07833 + 0.5858j) (h=5, p=751), (-0.07834 + 0.5858j) (h=5, p=752)
+      largest difference of (phi/leading - 1) X among the ten values: 4.68e-5
+   [ok]       |phi/leading - 1| < 4/X for the ten values, and (phi/leading - 1) X is the same within 0.005 for all h and both parities (one power series)
+   d694 (1, 1, 3, 1, -1, -1, 1): terms used ['bulk']; (phi/leading - 1) X = (-1.831 - 0.2722j) (h=1, p=150), (-1.831 - 0.2723j) (h=1, p=151), (-1.831 - 0.2722j) (h=2, p=301), (-1.831 - 0.2723j) (h=2, p=303), (-1.831 - 0.2722j) (h=3, p=451), (-1.831 - 0.2722j) (h=3, p=452), (-1.831 - 0.2722j) (h=4, p=601), (-1.831 - 0.2723j) (h=4, p=603), (-1.831 - 0.2722j) (h=5, p=751), (-1.831 - 0.2722j) (h=5, p=752)
+      largest difference of (phi/leading - 1) X among the ten values: 0.000195
+   [ok]       |phi/leading - 1| < 4/X for the ten values, and (phi/leading - 1) X is the same within 0.005 for all h and both parities (one power series)
+   d3722 (3, -1, 3, -1, -1, -1, 1): terms used ['bulk', 'edge']; (phi/leading - 1) X = (0.2035 + 1.724j) (h=1, p=150), (-3.718 - 0.4699j) (h=1, p=151), (-1.454 + 0.1104j) (h=2, p=301), (1.426 + 2.318j) (h=2, p=303), (-2.379 + 1.41j) (h=3, p=451), (-1.5 + 1.142j) (h=3, p=452), (-0.6949 - 0.07784j) (h=4, p=601), (-0.09728 - 1.922j) (h=4, p=603), (-0.8842 + 0.74j) (h=5, p=751), (-0.5734 - 0.3308j) (h=5, p=752)
+      largest difference of (phi/leading - 1) X among the ten values: 5.85
+   [ok]       |phi/leading - 1| < 4/X for the ten values
+   d681 (1, 1, 3, 1, -1, 1, 1): terms used ['bulk', 'edge']; (phi/leading - 1) X = (-0.197 + 0.2079j) (h=1, p=150), (-0.1966 + 0.2083j) (h=1, p=151), (-0.1968 + 0.2083j) (h=2, p=301), (-0.1966 + 0.2082j) (h=2, p=303), (-0.1971 + 0.2082j) (h=3, p=451), (-0.1969 + 0.2078j) (h=3, p=452), (-0.1973 + 0.2093j) (h=4, p=601), (-0.1961 + 0.2069j) (h=4, p=603), (-0.1969 + 0.209j) (h=5, p=751), (-0.198 + 0.2079j) (h=5, p=752)
+      largest difference of (phi/leading - 1) X among the ten values: 0.00267
+   [ok]       |phi/leading - 1| < 4/X for the ten values, and (phi/leading - 1) X is the same within 0.005 for all h and both parities (one power series)
+   d437 (1, -1, 3, 1, -1, -1, 1): terms used ['edge']; (phi/leading - 1) X = (1.903 - 1.974j) (h=1, p=150), (1.903 - 1.973j) (h=1, p=151), (1.903 - 1.973j) (h=2, p=301), (1.904 - 1.973j) (h=2, p=303), (1.903 - 1.974j) (h=3, p=451), (1.903 - 1.973j) (h=3, p=452), (1.903 - 1.974j) (h=4, p=601), (1.903 - 1.973j) (h=4, p=603), (1.903 - 1.974j) (h=5, p=751), (1.903 - 1.974j) (h=5, p=752)
+      largest difference of (phi/leading - 1) X among the ten values: 0.00156
+   [ok]       |phi/leading - 1| < 4/X for the ten values, and (phi/leading - 1) X is the same within 0.005 for all h and both parities (one power series)
+   d2829 (3, 1, 1, -1, 1, -1, 1): terms used ['bulk', 'edge']; (phi/leading - 1) X = (2.878 + 1.558j) (h=1, p=150), (0.007705 + 0.9733j) (h=1, p=151), (1.617 + 0.03614j) (h=2, p=301), (0.438 + 2.627j) (h=2, p=303), (2.102 + 2.959j) (h=3, p=451), (2.247 + 2.773j) (h=3, p=452), (0.4947 + 1.922j) (h=4, p=601), (-1.541 + 0.95j) (h=4, p=603), (0.119 + 12.58j) (h=5, p=751), (1.906 + 3.478j) (h=5, p=752)
+      largest difference of (phi/leading - 1) X among the ten values: 12.6
+   [ok]       |phi/leading - 1| < 15/X for the ten values
+   d4526 (3, 2, 3, -1, -1, -1, 1): terms used ['bulk', 'edge']; (phi/leading - 1) X = (-0.8741 + 0.4222j) (h=1, p=150), (-0.8863 + 0.4162j) (h=1, p=151), (-0.8818 + 0.4182j) (h=2, p=301), (-0.8843 + 0.4145j) (h=2, p=303), (-0.8725 + 0.4146j) (h=3, p=451), (-0.8769 + 0.42j) (h=3, p=452), (-0.9032 + 0.4061j) (h=4, p=601), (-0.8772 + 0.4155j) (h=4, p=603), (-0.885 + 0.4237j) (h=5, p=751), (-0.8825 + 0.4036j) (h=5, p=752)
+      largest difference of (phi/leading - 1) X among the ten values: 0.0333
+   [ok]       |phi/leading - 1| < 4/X for the ten values
+   further values:
+   d2829 at larger X: (phi/leading - 1) X = (1.341 + 1.595j) (h=1, p=400), (1.341 + 1.595j) (p=401), (1.282 + 1.426j) (h=3, p=601), (1.253 + 1.445j) (p=602)
+   [ok]       the four values agree within 0.3
+   d437 at h = 5: (phi/leading - 1) X = (-1.146 - 0.01168j) at p = 302 (X = 60.4), (1.878 - 2.005j) at p = 602
+   [ok]       at X = 60 a further term of about 6 per cent is present; at X = 120 the value is that of the table within 0.15
+   small X: d2901 at h = 3, p = 200 (X = 66.7): |phi/leading - 1| = 0.505; p not prime to h: d681 at h = 3, p = 201 (the root e(-1/67)): |phi/leading - 1| = 0.89
+   [ok]       both are above 0.3
+Part 4. All 126 functions: phi(-h/p) against the sum of the leading terms at X near 133: h = 1 (p = 133, 134) and h = 3 (p = 400, 401)  [89 s]
+   class (1, -1, 3, -1, 1): largest |phi/leading - 1| = 0.102; largest difference of (phi/leading - 1) X among the four values of a function: 0.0124
+   class (1, -1, 3, 1, 1): largest |phi/leading - 1| = 0.0941; largest difference of (phi/leading - 1) X among the four values of a function: 0.0029
+   class (1, 1, 3, -1, 1): largest |phi/leading - 1| = 0.0663; largest difference of (phi/leading - 1) X among the four values of a function: 0.00205
+   class (1, 1, 3, 1, 1): largest |phi/leading - 1| = 0.055; largest difference of (phi/leading - 1) X among the four values of a function: 0.0355
+   class (3, -1, 1, -1, 1): largest |phi/leading - 1| = 0.129; largest difference of (phi/leading - 1) X among the four values of a function: 0.00664
+   class (3, -1, 3, -1, 1): largest |phi/leading - 1| = 0.17; largest difference of (phi/leading - 1) X among the four values of a function: 2.22
+   class (3, -1, 3, 1, 1): largest |phi/leading - 1| = 0.131; largest difference of (phi/leading - 1) X among the four values of a function: 0.00854
+   class (3, 1, 1, -1, 1): largest |phi/leading - 1| = 0.0645; largest difference of (phi/leading - 1) X among the four values of a function: 5.9
+   class (3, 1, 3, -1, 1): largest |phi/leading - 1| = 0.069; largest difference of (phi/leading - 1) X among the four values of a function: 0.704
+   class (3, 1, 3, 1, 1): largest |phi/leading - 1| = 0.0715; largest difference of (phi/leading - 1) X among the four values of a function: 0.00246
+   class (3, 2, 3, -1, 1): largest |phi/leading - 1| = 0.0579; largest difference of (phi/leading - 1) X among the four values of a function: 0.676
+   class (3, 2, 3, 1, 1): largest |phi/leading - 1| = 0.165; largest difference of (phi/leading - 1) X among the four values of a function: 1.2
+   [ok] 504 values: |phi/leading - 1| < 0.2
+   [ok] seven classes (60 functions) with one leading rate: the first correction is the same at h = 1 and h = 3, even and odd p, within 0.04
+   [ok] five classes (66 functions) with several terms of nearby rates: the four values differ by less than 6
+Part 5. Even and odd N: the constants of the two forms at h = 1  [133 s]
+   class (1, -1, 3, 1, 1), saddle of volume 1.588647: constant at even N / constant at odd N = (1.0 - 4.25788686e-29j), (lam_odd - lam_even)/(pi i) = 2.0
+   class (1, 1, 3, -1, 1), saddle of volume 1.885415: constant at even N / constant at odd N = (3.0 - 1.293086083e-28j), (lam_odd - lam_even)/(pi i) = 3.0
+   class (3, -1, 1, -1, 1), saddle of volume 1.588647: constant at even N / constant at odd N = (3.0 - 1.275740887e-28j), (lam_odd - lam_even)/(pi i) = 1.0
+   class (3, -1, 3, -1, 1), saddle of volume 1.328182: constant at even N / constant at odd N = (3.0 - 1.280618454e-28j), (lam_odd - lam_even)/(pi i) = 3.0
+   class (3, -1, 3, -1, 1), saddle of volume 1.256523: constant at even N / constant at odd N = (3.0 - 1.282999636e-28j), (lam_odd - lam_even)/(pi i) = 1.0
+   class (3, -1, 3, 1, 1), saddle of volume 1.414061: constant at even N / constant at odd N = (1.0 - 4.219836711e-29j), (lam_odd - lam_even)/(pi i) = 2.0
+   class (3, -1, 3, 1, 1), saddle of volume 1.414061: constant at even N / constant at odd N = (1.0 - 4.219836711e-29j), (lam_odd - lam_even)/(pi i) = 2.0
+   class (3, 1, 3, -1, 1), saddle of volume 1.362985: constant at even N / constant at odd N = (3.0 - 1.273402494e-28j), (lam_odd - lam_even)/(pi i) = 3.0
+   class (3, 1, 3, -1, 1), saddle of volume 1.215371: constant at even N / constant at odd N = (3.0 - 1.268910994e-28j), (lam_odd - lam_even)/(pi i) = 5.0
+   class (3, 1, 3, 1, 1), saddle of volume 1.962738: constant at even N / constant at odd N = (1.0 - 4.200898394e-29j), (lam_odd - lam_even)/(pi i) = 4.0
+   class (3, 2, 3, 1, 1), saddle of volume 1.700343: constant at even N / constant at odd N = (1.0 - 4.225199292e-29j), (lam_odd - lam_even)/(pi i) = 6.0
+   class (3, 2, 3, 1, 1), saddle of volume 1.528751: constant at even N / constant at odd N = (1.0 - 4.265994009e-29j), (lam_odd - lam_even)/(pi i) = 2.0
+   [ok] for every saddle with both arguments beyond pi: the quotient is (2 - s1)(2 - s2), and (lam_odd - lam_even)/(pi i) is odd exactly when one sign is -1
+   d681, edge term of volume 0.9427074: constant at even N / at odd N = (1.0 - 2.122035351e-29j), (lam_odd - lam_even)/(pi i) = 1.0
+   d437, edge term of volume 0.9427074: constant at even N / at odd N = (1.0 - 2.136022418e-29j), (lam_odd - lam_even)/(pi i) = 1.0
+   d2829, edge term of volume 0.7915833: constant at even N / at odd N = (3.0 - 6.405623975e-29j), (lam_odd - lam_even)/(pi i) = 2.0
+   d4526, edge term of volume 0.9427074: constant at even N / at odd N = (1.0 - 2.110511998e-29j), (lam_odd - lam_even)/(pi i) = 1.0
+   d3711, edge term of volume 0.9427074: constant at even N / at odd N = (1.0 - 2.134390534e-29j), (lam_odd - lam_even)/(pi i) = 1.0
+   d694 (s1 = -1), exact values: |phi(-1/400)| e^{-400 Re lam}/400 divided by the same at N = 401: 2.9999657
+   [ok] this quotient is 3 within 0.001
+Part 6. The partner sums of d3711: Omega at eta with eta^h = -1, its mirror at eta of odd order; no radial limit of Omega at e(1/3)  [134 s]
+   [ok] p odd: (eta;eta^2)_{t+h} = 2 (eta;eta^2)_t, and the series Omega converges at eta to 4 W (h = 2, 3; 60 periods)
+   Omega(e^{-t}), t = 0.04, 0.02, 0.01: 1.1997, 1.08251, 1.04058 (the terminating sum at eta = 1 is 1)
+   Omega(e(1/3) e^{-t}), t = 0.04, 0.02, 0.01: (-13.191 - 2.0413j), (-17.736 - 3.4389j), (-4.7598 - 0.65506j) (the terminating sum at e(1/3) is 1 + 2 sqrt(-3))
+   [ok] at eta = 1 the values approach 1 (differences halve); at e(1/3) they do not settle
+all checks passed: True   (69 checks, 136 s)

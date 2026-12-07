@@ -38,7 +38,7 @@ which contains Ramanujan's fifth-order mock theta functions ψ₁, ψ₀ (y = �
 | Formulas to copy (LaTeX, Unicode, plain text, Mathematica) | [`docs/formulas.md`](docs/formulas.md) |
 | Interactive pages: the explorer, the classifier and the map of results | [quasimondo.github.io/mock-theta-census](https://quasimondo.github.io/mock-theta-census/) ([Explorer](https://quasimondo.github.io/mock-theta-census/explorer-v4.html), [Fingerprints](https://quasimondo.github.io/mock-theta-census/fingerprints-v3.html), [Results map](https://quasimondo.github.io/mock-theta-census/results-v11.html)) |
 | The status of every statement: its label, its declared inputs, later changes, the check status of its addendum. Generated from the addenda by `psi_star/theorems/status_table.py`; this is the one place to look up a status | [`docs/status-table-v1.md`](docs/status-table-v1.md) |
-| Every step as it happened: the addenda v2–v183, each with scripts (v94 and v112 have none) and (through v108, except v2, v26, v27, v80, v86–v88) a check note | [`docs/`](docs/), `psi_star/vN/` |
+| Every step as it happened: the addenda v2–v184, each with scripts (v94 and v112 have none) and (through v108, except v2, v26, v27, v80, v86–v88) a check note | [`docs/`](docs/), `psi_star/vN/` |
 
 **How we got here.**
 1. A growth test at 19 roots of unity classifies q-series (item 1). The census of 8,869 single sums (item 2) found 25 mock theta functions, all identified, and among the bounded ones the sign twists ψ₁\*, ψ₀\* of Ramanujan's ψ₁, ψ₀.

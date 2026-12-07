@@ -165,7 +165,7 @@ The first three manifolds of the closed census are m003(−3,1), m003(−2,3) an
 1. A check of this addendum by the second instance.
 2. Are the elements ξ Bloch invariants of the matched manifolds, and is there a geometric reason (a triangulation whose gluing equations are the saddle equations)? For Nahm sums of knot complements this is the known mechanism (**from memory**).
 3. The eight unmatched volumes; the invariant trace fields (with Sage). For m082(1,3): a proof that the saddle element of K₁ and the Bloch invariant of the manifold in K₂ correspond.
-4. The volumes at the roots of odd order versus even order for the mirror pairs, and the remaining lead: the relation between the limits at the roots of even and of odd order.
+4. The volumes at the roots of odd order versus even order for the mirror pairs. The relation between the limits at the roots of even and of odd order is the subject of v184: for the 126 functions with two factors 1/(−q) the two kinds of values have the same saddles (x ↔ 1/x) and the same volumes as growth rates along e(−h/p); the volume of the Weeks manifold is the rate of 32 of them.
 
 ## Scripts
 
