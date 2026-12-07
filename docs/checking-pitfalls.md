@@ -64,6 +64,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 | what happened | where | the rule |
 | --- | --- | --- |
 | Embedding x ↦ ζ instead of x ↦ e(1/N) | v170 (also Fable in v169) | §1 item 6 |
+| A table zs[k] = ζ^k = e(hk/N) indexed with h·j, so h entered twice; invisible at h = 1, wrong at e(2/5) | v177 | name tables by what they hold (powers of ζ, not of e(1/N)), and always test one root with h ≠ 1 |
 | Rocha-Caridi numerators with r and s paired with the wrong one of p, p′ | v158 | write out h_{r,s} first and check one known character |
 | Census coefficients compared raw, but they are stored in canonical form | v163 | read `gen2.py` (`canon`) before comparing |
 | ⌊m/2⌋ read where the paper has ⌈m/2⌉ | literature (Cui–Gu–Hou–Su) | the PDF text layer drops brackets; check the page image before suspecting the paper |

@@ -10,3 +10,5 @@ Script of `docs/addendum-v177.md`: a sign on a variable with the factor (-q)_m a
   - Part 4 (Theorem 180): f/E_beta against Omega^-(zeta) at e(1/3) (all 194) and e(2/5) (a sample); Omega^- != 0 for N <= 15.
 - Powers of q are formed as zeta^{k mod N} e^{-tk}, and long products as exponentials of sums of logarithms: an iterated rotation of a complex ball loses 0.45 bits a step.
 - `run_log.txt`: the complete output; ends with `all checks passed: True`.
+
+Independent check (Claude Opus, 7 Dec 2026): `check_v177.py` (own code; log `run_log_check_v177.txt`); see the note at the top of the addendum.
