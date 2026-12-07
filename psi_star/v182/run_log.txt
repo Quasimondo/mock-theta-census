@@ -1,0 +1,34 @@
+Part 1. The class of d1152: G(d, e) = sum q^{m^2 - mn + n^2 + (dm + en)/2} (-q)_m (-q)_n, as series to q^420
+   the six census functions: d1152 = G(0, 0), d1177 = G(0, 2), d1202 = G(0, 4), d1244 = G(2, 2), d1269 = G(2, 4), d1329 = G(4, 4); d1152 = G(0, 0) = 1 + 3q + 4q^2 + 3q^3 + 7q^4 + ... ok
+   Lemma P176 (a): G(d, e) = Psi(e) + q^{1+d/2} G(d+4, e-2) + q^{2+d/2} G(d+6, e-2) at (0, 2), (0, 4); G(d, e) = G(e, d)  ok
+   Lemma P176 (b): G(0,0) = q G(2,2) + 2 q^2 G(2,4) + q^3 G(4,4) + 2 Psi(0) - 1  (d1152, d1244, d1269, d1329)             ok
+   Lemma P176 (c): Psi(e) = 1 + q^{1+e/2} Psi(e+4) + q^{2+e/2} Psi(e+6) for e = 0                                         ok
+   Lemma P176 (d): G(0,0) = S_0 + 2 sum_d q^{d^2} S_d, S_d = A_d(0); A_{d+1}(j) = A_d(j+1) + q^{d+1} A_d(j+2); A_d(j) = (-q)_d + q^{1+d+j} [A_d(j+2) + (q + q^{d+1}) A_d(j+3) + q^{d+2} A_d(j+4)] ok
+Part 2. Observation M58: searches for relations with polynomial coefficients (rank modulo 2^31 - 1 on 420 coefficients)
+   (a) the six functions, Psi(0), Psi(2), Psi(4), 1: relations of degree <= 6, 10, 14: [4, 8, 12], that is one relation (of degree 3: Lemma P176 (b)); none without d1329; none among d1152, d1177, d1244 ok
+       the fifth-order functions psi_1 = sum q^{n(n+1)/2} (-q)_n = 1 + q + q^2 + ..., psi_0 = sum q^{(n+1)(n+2)/2} (-q)_n = q + q^3 + q^4 + ... ok
+   (b) d1152 with psi_0^2, psi_0 psi_1, psi_1^2, psi_0, psi_1, 1: no relation of degree <= 16 (0)                         ok
+   (c) the diagonals S_0, ..., S_3 and 1: no relation of degree <= 12; S_0, ..., S_4 and 1: [4, 8] relations of degree <= 8, 12 (one recurrence of five terms) ok
+      F(t) = d1152(e^{-t}) t e^{-pi^2/(30t)}/C, C = pi phi/sqrt((1+s)(3+s)) = 2.351279258, s = 1/phi^2: 1.0008990300 1.0004495445 1.0002247797 1.0001123917 1.0000561963 at t = 0.01/2^k
+      extrapolated limit 1.000000000001; a_1 = 0.08991483; a_2 = -0.001185 (from t = 0.0025); a_1^2/2 = 0.004042; census: gamma = 0.08983447
+   (d) q = 1: d1152(e^{-t}) = (C/t) e^{pi^2/(30t)} (1 + a_1 t + a_2 t^2 + ...) with this C (within 1e-10), a_1 = 0.089915, a_2 = -0.00118; a_2 is not a_1^2/2, so F is not e^{a_1 t} ok
+       psi_1(e^{-t}) sqrt(t) e^{-pi^2/(60t)} -> sqrt(pi/(1+s)) (ratio 1.00018335, 1.00009167, extrapolated 0.99999999); C/(pi/(1+s)) = phi sqrt((10 - sqrt 5)/19) ok
+       (C/pi)^2 = phi^2/((1+s)(3+s)) = 4 phi^2/(50 - 14 sqrt 5); the norm of 50 - 14 sqrt 5 is 1520 = 16 * 95, and neither 95 nor 5 * 95 is a square ok
+Part 3. The mirror: all pairs in the census   [1 s]
+      variables with 1/(-q) and the coefficient 3 in the census: {'mirror not in the census': 324, 'in the census': 144, 'mirror form not positive definite': 60}
+      pairs in the census: 144; the other variable has (-q): 72 (Theorem 190 (a)); 1/(-q) with an odd coefficient: 48 (Theorem 190 (b)); 1/(-q) with the coefficient 2: 24 (Theorem 191)
+   144 pairs: 72 + 48 + 24; 131 functions have a mirror in the census, 136 are a mirror                                   ok
+   both variables mirrored: 19 pairs in the census; the six functions of the class of d1152 are the double mirrors of d3711 (d1329), d3734 (d1269), d3757 (d1202), d3821 (d1244), d3844 (d1177), d3926 (d1152) ok
+      q = -e^{-t}: |f - c q^k g|/|f| at N^2 t = 0.04 and 0.02, by the kind of the other variable   [55 s]
+      (-q):                                           72 pairs: 6.0e-06 to 1.1e-04 at 0.04; 1.5e-10 to 1.9e-09 at 0.02
+      1/(-q), odd coefficient:                        48 pairs: 5.8e-06 to 6.6e-04 at 0.04; 1.5e-10 to 1.3e-08 at 0.02
+      1/(-q), coefficient 2 (f and g grow like E):    24 pairs: 1.9e-06 to 3.5e-04 at 0.04; 1.1e-12 to 4.1e-09 at 0.02
+   Observation M59 (a): all 144 pairs: the relative difference is below 2e-8 at N^2 t = 0.02 and falls by more than 1000 from 0.04 to 0.02 ok
+Part 4. Samples at other roots, N^2 t = 0.04, 0.02, 0.01   [55 s]
+      d3821 and 4 q^1 d1244 at e(1/2): relative difference 5.3e-04 1.4e-08 7.4e-19; N^2 t log: -0.302 -0.361 -0.417   [58 s]
+      d3821 and 4 q^1 d1244 at e(1/4): relative difference 6.2e-04 1.6e-08 8.7e-19; N^2 t log: -0.295 -0.360 -0.416   [67 s]
+      d3844 and 4 q^0 d1177 at e(1/6): relative difference 3.0e-04 8.9e-09 4.5e-19; N^2 t log: -0.325 -0.371 -0.423   [89 s]
+      d3821 and 4 q^1 d1244 at e(1/3): relative difference 1.9e+05 1.2e+09 3.2e+16; N^2 t log: 0.486 0.419 0.380   [95 s]
+   Observation M59 (b): at -1, i, e(1/6) the difference is below 1e-15 at N^2 t = 0.01, with N^2 t log between -0.42 and -0.42 (W(3) = -0.4498); at e(1/3) it is not small ok
+   one variable: sum q^{(3h^2+h)/2}/(-q)_h + 2q sum q^{h^2+2h} (-q)_h at q = -e^{-t}: 1.9e-04 3.3e-10 4.5e-20             ok
+all checks passed: True   [95 s]

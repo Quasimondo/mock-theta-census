@@ -191,6 +191,7 @@ cd ../v178 && python3 alternating.py      # Theorems 181, 182, Lemma P172, Obser
 cd ../v179 && python3 twoalt.py           # Theorems 183, 184, Lemma P173, Observation M55 (1 minute; python-flint, numpy)
 cd ../v180 && python3 truncating.py       # Theorems 185 to 187, Lemmas P174, P175, Observation M56 (2 minutes; python-flint, numpy, mpmath)
 cd ../v181 && python3 oddgrowth.py        # Theorems 188, 189, Observation M57 (4 minutes; python-flint, numpy, mpmath)
+cd ../v182 && python3 mirror.py           # Lemma P176, Theorems 190, 191, Observations M58, M59 (2 minutes; python-flint, numpy)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)
