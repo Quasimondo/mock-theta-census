@@ -102,7 +102,7 @@ For e = 2, 4 the series C_e is a Lambert-type series with another power of q in 
 ## 5. Open
 
 1. A check of this addendum by the second instance.
-2. The remainders: Σ (−1)^n q^{n²+en/2}Q_n/(q²; q²)_n in class B and Σ q^{n(n+1+e)/2}ρ̃_n/(−q)_n in class A. Are they of a known kind (sums of tails, as for d1151)?
+2. The remainders: Σ (−1)^n q^{n²+en/2}Q_n/(q²; q²)_n in class B and Σ q^{n(n+1+e)/2}ρ̃_n/(−q)_n in class A. Are they of a known kind (sums of tails, as for d1151)? Another form of both classes, without these remainders, is in v166: class A is a convergent sum over the shifted fifth-order functions Φ(e + 2j) with the weights (−q)_{j−1} (Theorem 157), and class B has the corresponding expansion at q = −1 (Theorem 158).
 3. C_e for e = 2, 4, and the members with d = 3.
 4. The fourth class in terms of ψ₀, ψ₁ (Remark 2).
 5. Why the census finds the exponent 1/60 at q = −1 for the classes A and B: for d259 see v164 (Observation M42): near q = −1 it is, numerically, (3 + √5) times the fifth-order f₀, after a complete cancellation of the two terms of the product form.

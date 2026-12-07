@@ -12,7 +12,7 @@ Notation of v163. X(q) := 𝔉_B(1, 0) = d259 = Σ q^{(m²+2mn+2n²+m)/2}/((−q
 
 ## 0. Summary
 
-**Observation M42 (verified; §1).** At q = −e^{−t}:
+**Observation M42 (verified; (d) proved in part: Corollary 33 of v166, given a lower bound for f₀ and f₁/f₀ → −φ; §1).** At q = −e^{−t}:
 
 (a) σ(q) → −2, and (q; q²)∞·σ ≈ e^{π²/(24t)} in absolute value (fitted exponent 0.41130 against π²/24 = 0.41123).
 
@@ -52,7 +52,7 @@ So near q = −1 the function d259 is, to leading order, a constant times the fi
 
 ## 2. Remarks
 
-1. **The constant.** 3 + √5 = 2φ² with φ the golden ratio is a guess from four digits. The heuristic of §0 predicts a constant: the value of the factor σ_{n+1} at the saddle point of the series of f₀, where q^n tends to a number of the golden-ratio field. It was not derived. Numerically X = 2(f₀ − f₁)·(1 + O(t)) and f₁/f₀ → −φ, which gives 2(1 + φ) = 2φ² (Observation M43 of v165).
+1. **The constant.** 3 + √5 = 2φ² with φ the golden ratio is a guess from four digits. The heuristic of §0 predicts a constant: the value of the factor σ_{n+1} at the saddle point of the series of f₀, where q^n tends to a number of the golden-ratio field. Numerically X = 2(f₀ − f₁)·(1 + O(t)) and f₁/f₀ → −φ, which gives 2(1 + φ) = 2φ² (Observation M43 of v165). Corollary 33 of v166 derives X/f₀ = 2 − 2f₁/f₀ + O(t) from a lower bound for f₀; the limit of f₁/f₀ is numerical.
 
 2. **The census exponent.** With the normalisation of the census, an exponent κ at a root of order m means growth e^{4π²κ/(m²t)}; for m = 2 and κ = 1/60 this is e^{π²/(60t)}, as found here.
 
@@ -65,9 +65,9 @@ So near q = −1 the function d259 is, to leading order, a constant times the fi
 ## 3. Open
 
 1. A check of this addendum by the second instance.
-2. A proof of (c), (d): the asymptotics of Σ q^{n²}σ_{n+1}/(−q)_n at q = −1 by a saddle-point argument, with the constant.
-3. Is there an exact identity behind (d), d259 = (a combination of f₀, f₁) + (a function that is smaller at q = −1)?
-4. The same for the other members of the two classes.
+2. A proof of (c), (d). Theorem 158 of v166 gives d259 = −2Σ_{j≤J}(−q)_{j−1}Φ(−2j) + O(t^{⌈J/2⌉−2}e^{π²/(60t)}) with a complete proof, and Corollary 33 there gives (d) from the asymptotics of f₀ and f₁ at q = −1, which are still only numerical.
+3. An exact identity behind (d): for the class (1, −1, 2) there is one (Theorem 157 of v166, a convergent sum over Φ(e + 2j)); for d259 and its class the corresponding series diverges and is an expansion at q = −1 only.
+4. The other members of the two classes: covered by Theorem 158 of v166 for e ≥ 0.
 
 ## Scripts
 

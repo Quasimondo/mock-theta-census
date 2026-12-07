@@ -13,7 +13,7 @@ Notation of v159: f(q) = Σ_{m,n≥0} s₁^m s₂^n q^{E(m,n)}/((−q)_m(−q)_n
 ## 0. Summary
 
 1. **Theorem 156 (proved, given Lemma P155 of v159; §1).** Let N be odd and ζ a primitive N-th root of unity. For two factors 1/(−q; q) and a positive definite form, the terms of f(ρζ) are bounded, for ρ₀ ≤ ρ < 1, by C·θ^{⌊m/N⌋+⌊n/N⌋} with constants C and θ < 1 that do not depend on ρ. Hence f is bounded on the radius and lim_{ρ→1} f(ρζ) = f°(ζ). This is Observation M39 of v159 for this type. For a factor (−q) it stays an observation. The census agrees: all 1525 cells at roots of odd order of its 300 functions of this type are bounded.
-2. **Observation M43 (verified; §2).** At q = −e^{−t}: f₁/f₀ → −φ, and (X − 2f₀ + 2f₁)/f₀ → 0 like 14·t. So X = 2(f₀ − f₁)·(1 + O(t)), and the constant of v164 is 3 + √5 = 2(1 + φ).
+2. **Observation M43 (verified; proved in part: given a lower bound for f₀, (X − 2f₀ + 2f₁)/f₀ = (4 − 6·f₁/f₀)·t + O(t²) is Corollary 33 of v166; §2).** At q = −e^{−t}: f₁/f₀ → −φ, and (X − 2f₀ + 2f₁)/f₀ → 0 like (6φ + 4)·t = 13.7·t (measured: 14.0·t at t = 0.0025). So X = 2(f₀ − f₁)·(1 + O(t)), and the constant of v164 is 3 + √5 = 2(1 + φ).
 
 ---
 
@@ -53,7 +53,7 @@ Notation of v159: f(q) = Σ_{m,n≥0} s₁^m s₂^n q^{E(m,n)}/((−q)_m(−q)_n
 
 ## 2. d259 against f₀ and f₁
 
-**Observation M43 (verified).** The statement of §0 item 2.
+**Observation M43 (verified; proved in part by Corollary 33 of v166, see §0).** The statement of §0 item 2.
 
 `psi_star/v165/ratio.py` (ball arithmetic):
 
@@ -66,7 +66,7 @@ Notation of v159: f(q) = Σ_{m,n≥0} s₁^m s₂^n q^{E(m,n)}/((−q)_m(−q)_n
 | 0.004 | 5.29571 | −1.61933 | 0.05705 | 14.3 |
 | 0.0025 | 5.27280 | −1.61884 | 0.03512 | 14.0 |
 
-−φ = −1.61803 and 2 + 2φ = 5.23607. The combination 2f₀ − 2f₁ removes the leading term of X, and what is left is smaller by one power of t, not by an exponential factor. So this is the first term of an expansion of X/f₀ in powers of t, and not an identity: no relation X = a·f₀ + b·f₁ + c·σ + d with polynomial coefficients of degree ≤ 8 exists (v163, Remark 6 (i)).
+−φ = −1.61803 and 2 + 2φ = 5.23607. The combination 2f₀ − 2f₁ removes the leading term of X, and what is left is smaller by one power of t, not by an exponential factor. So this is the first term of an expansion of X/f₀ in powers of t (to every order: Theorem 158 of v166), and not an identity: no relation X = a·f₀ + b·f₁ + c·σ + d with polynomial coefficients of degree ≤ 8 exists (v163, Remark 6 (i)).
 
 ---
 
@@ -74,7 +74,7 @@ Notation of v159: f(q) = Σ_{m,n≥0} s₁^m s₂^n q^{E(m,n)}/((−q)_m(−q)_n
 
 1. A check of this addendum by the second instance.
 2. The radial limit for a factor (−q): a proof that the regularised value is the limit.
-3. A derivation of X ∼ 2(f₀ − f₁) at q = −1 from X = Σ q^{n²}σ_{n+1}/(−q)_n, and the coefficient 14 of the next term. Whether f₁/f₀ → −φ at q = −1 is in the literature was not searched; it should follow from the mock theta conjectures and the transformation of the Rogers–Ramanujan functions (not derived here).
+3. The derivation of X ∼ 2(f₀ − f₁) at q = −1 from X = Σ q^{n²}σ_{n+1}/(−q)_n is Theorem 158 with Corollary 33 of v166; the coefficient of the next term is 6φ + 4. Still open: a lower bound for f₀ and the limit f₁/f₀ → −φ at q = −1. Whether they are in the literature was not searched; it should follow from the mock theta conjectures and the transformation of the Rogers–Ramanujan functions (not derived here).
 4. The open items of v159 to v164.
 
 ## Scripts

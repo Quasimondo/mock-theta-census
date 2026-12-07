@@ -1,0 +1,117 @@
+Part 1. Lemma P159 (series below q^200)
+   (i) (1 - q^r) P_{r+1} + P_r = 2 - 2 (-q)_J q^{-Jr}, J <= 7, -3 <= r <= 4       ok
+   (ii) pi = 1 - sum_n (-1)^n q^{n+1} (-q)_n                                      ok
+   (ii) pi_k = 2 sum_j (-1)^{j-1} (-q)_{j-1} q^{j(1-k)} for k = 0, -1, ..., -6    ok
+        recurrences pi_{k-1} = 2 - (1 + q^{k-1}) pi_k, (1 - q^r) sigma_{r+1} = 2 - sigma_r ok
+   (iii) terminating value of sigma_r at roots of order 2..14, -3 <= r <= 5: max diff 3.3e-12 ok
+   bilateral sum = theta quotient at three points (floats): max diff 2.6e-15      ok
+Part 2. Theorem 157 (series below q^200)
+   F_A(-3,0): double sum = formula of Theorem 157                                 ok
+   F_A(-3,2): double sum = formula of Theorem 157                                 ok
+   F_A(-3,4): double sum = formula of Theorem 157                                 ok
+   F_A(-1,0): double sum = formula of Theorem 157                                 ok
+   F_A(-1,2): double sum = formula of Theorem 157                                 ok
+   F_A(-1,4): double sum = formula of Theorem 157                                 ok
+   F_A(1,0): double sum = formula of Theorem 157 = d61 (census coefficients, canonical form) ok
+   F_A(1,2): double sum = formula of Theorem 157 = d81 (census coefficients, canonical form) ok
+   F_A(1,4): double sum = formula of Theorem 157 = d101 (census coefficients, canonical form) ok
+   F_A(3,0): double sum = formula of Theorem 157 = d124 (census coefficients, canonical form) ok
+   F_A(3,2): double sum = formula of Theorem 157 = d147 (census coefficients, canonical form) ok
+   F_A(3,4): double sum = formula of Theorem 157 = d170 (census coefficients, canonical form) ok
+   Phi(e) + Phi(e+2) = 2 + q^{1+e/2} Phi(e+4), e = -8, ..., 8                     ok
+   Phi(-2) = 2 + f1 - f0,  Phi(-4) = (1 + 1/q) f0 - f1                            ok
+Part 3. Theorem 158 and Corollary 33 (q = -e^{-t}, ball arithmetic)
+   t = 0.02 done [9 s]
+   t = 0.01 done [12 s]
+   t = 0.005 done [21 s]
+   t = 0.0025 done [61 s]
+   d259: (function - first J terms of the expansion)/f0
+      t        J = 1       J = 2       J = 3       J = 4       J = 5       J = 6       J = 7       J = 8      
+      0.02     3.576e-01   4.211e-01   8.442e-02   9.632e-02   3.258e-02   3.624e-02   1.643e-02   1.798e-02  
+      0.01     1.527e-01   1.847e-01   1.587e-02   1.893e-02   2.749e-03   3.231e-03   6.680e-04   7.735e-04  
+      0.005    7.207e-02   8.818e-02   3.602e-03   4.377e-03   2.991e-04   3.610e-04   3.467e-05   4.155e-05  
+      0.0025   3.512e-02   4.319e-02   8.641e-04   1.059e-03   3.537e-05   4.320e-05   2.023e-06   2.463e-06  
+      order in t from the last two rows: 1.04 1.03 2.06 2.05 3.08 3.06 4.10 4.08
+   d259: the order after J = 1, 3, 5, 7 terms is about 1, 2, 3, 4                 ok
+   d287: (function - first J terms of the expansion)/f0
+      t        J = 1       J = 2       J = 3       J = 4       J = 5       J = 6       J = 7       J = 8      
+      0.02     -2.537e-02  -1.293e-01  -4.730e-03  -2.434e-02  -1.445e-03  -7.511e-03  -6.079e-04  -3.196e-03 
+      0.01     -1.252e-02  -6.468e-02  -1.191e-03  -6.182e-03  -1.872e-04  -9.763e-04  -4.084e-05  -2.141e-04 
+      0.005    -6.220e-03  -3.235e-02  -2.989e-04  -1.558e-03  -2.383e-05  -1.245e-04  -2.648e-06  -1.387e-05 
+      0.0025   -3.100e-03  -1.618e-02  -7.486e-05  -3.911e-04  -3.006e-06  -1.572e-05  -1.686e-07  -8.830e-07 
+      order in t from the last two rows: 1.00 1.00 2.00 1.99 2.99 2.99 3.97 3.97
+   d287: the order after J = 1, 3, 5, 7 terms is about 1, 2, 3, 4                 ok
+   d346: (function - first J terms of the expansion)/f0
+      t        J = 1       J = 2       J = 3       J = 4       J = 5       J = 6       J = 7       J = 8      
+      0.02     -5.625e-01  -4.963e-01  -1.388e-01  -1.259e-01  -5.544e-02  -5.132e-02  -2.853e-02  -2.671e-02 
+      0.01     -2.313e-01  -1.985e-01  -2.453e-02  -2.135e-02  -4.336e-03  -3.825e-03  -1.076e-03  -9.623e-04 
+      0.005    -1.075e-01  -9.128e-02  -5.427e-03  -4.636e-03  -4.549e-04  -3.912e-04  -5.322e-05  -4.606e-05 
+      0.0025   -5.204e-02  -4.393e-02  -1.287e-03  -1.090e-03  -5.290e-05  -4.495e-05  -3.040e-06  -2.591e-06 
+      order in t from the last two rows: 1.05 1.06 2.08 2.09 3.10 3.12 4.13 4.15
+   d346: the order after J = 1, 3, 5, 7 terms is about 1, 2, 3, 4                 ok
+   d61: (function - first J terms of the expansion)/f0
+      t        J = 1       J = 2       J = 3       J = 4       J = 5       J = 6       J = 7       J = 8      
+      0.02     -1.138e-01  -8.855e-02  -8.753e-03  -6.878e-03  -1.103e-03  -8.752e-04  -1.914e-04  -1.533e-04 
+      0.01     -5.449e-02  -4.201e-02  -2.055e-03  -1.592e-03  -1.281e-04  -9.963e-05  -1.107e-05  -8.654e-06 
+      0.005    -2.670e-02  -2.049e-02  -4.991e-04  -3.838e-04  -1.548e-05  -1.193e-05  -6.692e-07  -5.170e-07 
+      0.0025   -1.322e-02  -1.012e-02  -1.230e-04  -9.430e-05  -1.905e-06  -1.461e-06  -4.136e-08  -3.182e-08 
+      order in t from the last two rows: 1.01 1.02 2.02 2.03 3.02 3.03 4.02 4.02
+   d61: the order after J = 1, 3, 5, 7 terms is about 1, 2, 3, 4                  ok
+   d259: (X + 2 Phi(-2))/(t f0) = 17.880, 15.268, 14.415, 14.047; extrapolated linearly 13.679; 6 phi + 4 = 13.708
+   the coefficient of t is 6 phi + 4 within 0.05                                  ok
+   Corollary 33: (X/f0 - 2 + 2 rho - (4 - 6 rho) t)/t^2 = 207.0, 154.1, 139.3, 133.5   (rho = f1/f0 = -1.62457, -1.62127, -1.61965, -1.61884)
+   this quotient is bounded and settles (last two within 15 %)                    ok
+Part 4. Lemma P160: the remainder tau^(J)(z) = G(z) + 2 sum_{j<=J} (-q)_{j-1} q^j z^{-j} and the terms T_n
+   t = 0.02:  max_n |T_n| / ((4/t) e^{pi^2/(60t)}) = 0.0107;  |(-q)_J|/t^{ceil(J/2)}, J = 0..6: 1 0.99 1.94 5.65 10.9 51.7 97.6
+      t log(sum_n |T_n|) = 0.2166, t log|f0| = 0.2022, pi^2/60 = 0.1645
+      |tau^(J)(z)| / |(-q)_J|     J = 0      J = 1      J = 2      J = 3      J = 4      J = 5      J = 6       t |G(z)|
+      z =  1.00                 2          2          2          2          2          2          2           0.040
+      z =  0.80                 2.55       5.24       4.2        8.98       7.01       15.6       11.9        0.051
+      z =  0.50                 4.65       36.9       22.7       132        83.9       273        205         0.093
+      z = -0.50                 5.16       62.8       28.1       224        101        451        179         0.103
+      z = -0.80                 2.7        12.8       4.99       22.5       9.35       40.2       17.7        0.054
+      z = -1.00                 2.09       6.36       2.27       6.57       2.46       6.78       2.65        0.042
+   t = 0.02: |T_n| <= (4/t) e^{pi^2/(60t)}, t |G(z)| <= 9, |(-q)_J| <= 2^J J! t^{ceil(J/2)} ok
+   t = 0.01:  max_n |T_n| / ((4/t) e^{pi^2/(60t)}) = 0.0054;  |(-q)_J|/t^{ceil(J/2)}, J = 0..6: 1 0.995 1.97 5.82 11.4 55.7 108
+      t log(sum_n |T_n|) = 0.1940, t log|f0| = 0.1868, pi^2/60 = 0.1645
+      |tau^(J)(z)| / |(-q)_J|     J = 0      J = 1      J = 2      J = 3      J = 4      J = 5      J = 6       t |G(z)|
+      z =  1.00                 2          2          2          2          2          2          2           0.020
+      z =  0.80                 2.52       4.91       4.02       7.92       6.43       12.8       10.3        0.025
+      z =  0.50                 4.28       32.3       20.3       160        97.5       752        449         0.043
+      z = -0.50                 4.5        54.5       23.6       273        123        1.28e+03   598         0.045
+      z = -0.80                 2.59       11.7       4.35       19.1       7.33       31.2       12.3        0.026
+      z = -1.00                 2.04       6.17       2.13       6.26       2.21       6.35       2.3         0.020
+   t = 0.01: |T_n| <= (4/t) e^{pi^2/(60t)}, t |G(z)| <= 9, |(-q)_J| <= 2^J J! t^{ceil(J/2)} ok
+   t = 0.005:  max_n |T_n| / ((4/t) e^{pi^2/(60t)}) = 0.0027;  |(-q)_J|/t^{ceil(J/2)}, J = 0..6: 1 0.998 1.99 5.91 11.7 57.8 114
+      t log(sum_n |T_n|) = 0.1810, t log|f0| = 0.1774, pi^2/60 = 0.1645
+      |tau^(J)(z)| / |(-q)_J|     J = 0      J = 1      J = 2      J = 3      J = 4      J = 5      J = 6       t |G(z)|
+      z =  1.00                 2          2          2          2          2          2          2           0.010
+      z =  0.80                 2.51       4.79       3.96       7.59       6.25       12         9.87        0.013
+      z =  0.50                 4.11       26.9       17.5       118        75.3       523        328         0.021
+      z = -0.50                 4.21       45.2       18.7       198        84.2       882        385         0.021
+      z = -0.80                 2.54       11.3       4.12       18         6.66       28.6       10.8        0.013
+      z = -1.00                 2.02       6.08       2.06       6.12       2.1        6.17       2.14        0.010
+   t = 0.005: |T_n| <= (4/t) e^{pi^2/(60t)}, t |G(z)| <= 9, |(-q)_J| <= 2^J J! t^{ceil(J/2)} ok
+   |tau^(J)(z)|/|(-q)_J| does not grow from t = 0.01 to t = 0.005 by more than 10 % (|z| >= 0.5, J <= 6) ok
+Part 5. Observation M44: other roots of unity
+   (a) sigma_r(rho zeta) at 1 - rho = 0.002, 0.001, extrapolated linearly, against the terminating value
+      zeta = e(1/2), r = 1: terminating value  -2.00000 -0.00000i, radial  -2.00603 +0.00000i, extrapolated  -1.99993 +0.00000i
+      zeta = e(1/2), r = 2: terminating value   2.00000 +0.00000i, radial   2.00402 -0.00000i, extrapolated   1.99996 +0.00000i
+      zeta = e(1/4), r = 1: terminating value  -4.00000 -2.00000i, radial  -4.04490 -2.01837i, extrapolated  -3.99808 -1.99921i
+      zeta = e(1/4), r = 2: terminating value   2.00000 +4.00000i, radial   2.01629 +4.03265i, extrapolated   1.99939 +3.99863i
+      zeta = e(1/6), r = 1: terminating value  -5.00000 -5.19615i, radial  -5.12881 -5.30322i, extrapolated  -4.98643 -5.18477i
+      zeta = e(1/6), r = 2: terminating value  -1.00000 +8.66025i, radial  -1.02118 +8.83064i, extrapolated  -0.99723 +8.64258i
+      zeta = e(3/8), r = 1: terminating value  -7.41421 -5.07107i, radial  -7.75864 -5.29947i, extrapolated  -7.33543 -5.01843i
+      zeta = e(3/8), r = 2: terminating value   3.65685 +4.48528i, radial   3.78462 +4.67237i, extrapolated   3.62811 +4.44248i
+      zeta = e(1/3), r = 1: terminating value   5.00000 +1.73205i, radial   4.94810 +1.71340i, extrapolated   4.99794 +1.73130i
+      zeta = e(1/3), r = 2: terminating value  -1.00000 -1.73205i, radial  -0.98042 -1.70831i, extrapolated  -0.99922 -1.73109i
+      zeta = e(1/5), r = 1: terminating value   7.00000 +4.53077i, radial   6.79970 +4.38633i, extrapolated   6.97998 +4.51622i
+      zeta = e(1/5), r = 2: terminating value   0.61803 -5.70634i, radial   0.61531 -5.49945i, extrapolated   0.61778 -5.68548i
+       relative difference after extrapolation at most 1.1e-02                    ok
+   (b) d259 at q = i e^{-t}: |X + 2 sum_{j<=J} (-q)_{j-1} Phi(-2j)| / max(|f0|, |f1|)
+      t        J = 1     J = 2     J = 3     J = 4     J = 5     J = 6     J = 7     J = 8     J = 9     J = 10   
+      0.005    5.7e+00   3.3e-01   3.5e-01   2.8e-01   4.2e-01   7.7e-02   8.0e-02   6.8e-02   9.3e-02   2.9e-02  
+      0.0025   5.5e+00   1.4e-01   1.5e-01   1.2e-01   1.9e-01   1.5e-02   1.6e-02   1.2e-02   1.9e-02   2.5e-03  
+      order in t: 0.05 1.22 1.20 1.25 1.16 2.39 2.37 2.45 2.30 3.54   (at a root of order 4 the factors 1 + q^2, 1 + q^6, 1 + q^10 are small: J = 2, 6, 10)
+       orders after J = 2, 6, 10 terms between 1 and 1.5, 2 and 2.6, 3 and 3.8    ok
+all checks passed: True  [75 s]
