@@ -312,7 +312,8 @@ TOPICS = [(2, 9, 'ψ*: identities and laws'), (10, 17, 'The exact formula'), (18
           (92, 98, 'The Maass forms of BLR, k = 1'), (99, 108, 'BLR for general k: the components'),
           (109, 124, 'The remaining relation: double sums, tetrahedron'),
           (125, 142, 'k = 3, 4: the collapse and the minimal-model characters'),
-          (143, 10**6, 'Every k: the proof, lattice values as moments')]
+          (143, 158, 'Every k: the proof, lattice values as moments'),
+          (159, 10**6, 'The rank-2 census: saddle volumes, the classes without volume')]
 # Addenda that belong to an earlier strand although they come later (audits and late proofs)
 TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',      # audit of v121–v124
                      127: 'The remaining relation: double sums, tetrahedron',      # note on v126
