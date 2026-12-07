@@ -1,0 +1,11 @@
+ok   1. Lemma P164 (a): S_N = [[D_(N+1), D_N], [e_(N+1), e_N]], det -1, trace 1, exactly at all 373 roots of even order N <= 60
+ok      (c): D_(N+1), e_(N+1) from the two sums of Lemma P88 with [N; c](zeta) computed exactly (= 0 for 0 < c < N), and the table by N mod 10
+ok   2. Lemma P164 (b): T p0 = phi p0 and T(conj zeta)(Lambda2, Lambda0) = -(Lambda2, Lambda0)/phi; Remark 2: T = J M^-1 J
+ok   3. Theorem 164 (i): rho from the definition of Lambda_e = -e_(N+1)/(D_(N+1) + 1/phi) = the four closed forms, |rho| = phi^(-(N/5))
+ok      (ii): for 5 | N, D_N = 0 and e_(N+1) = 0 exactly, D_(N+1) = 2 cos(pi h/5), Lambda2 = 0 (h = +-1 mod 5) or Lambda0 = 0 (h = +-2 mod 5)
+ok   4. Corollary 37 (largest difference of the direct evaluation 2e-08): K(zeta) (depth 6000) = (D_(N+1) + 1/phi)/e_(N+1) = -1/rho = Schur's formula for 5 not dividing N; for 5 | N, f_(N-2) = 0 or f_(N-1) = infinity exactly
+ALL OK
+
+real	0m5.694s
+user	0m5.618s
+sys	0m0.016s
