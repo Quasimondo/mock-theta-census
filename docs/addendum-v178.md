@@ -34,7 +34,7 @@ with T_g(ε) = q^{g²+εg/2}/(−q)_g. For a census class (a, b, 2; s₁, s₂) 
        f/E → C_f(ζ) = −2·Σ_{j=1}^{M} σ^j·ζ^{((α−1)j²−(δ−1)j)/2}·(−ζ; ζ)_{j−1}·λ^{σ′}_{ε−2bj}(ζ),
 
    and where C_f(ζ) ≠ 0, t·log|f| → π²/(15N²): κ(ζ) = 1/60. At ζ = −1: C_f = −2σ·(−1)^{(α−δ)/2}·λ^{σ′}_{ε−2b}(−1), which is not 0, and f/f₀ is ±2φ^k for σ′ = +1 and ±2φ^{k+1/2} for σ′ = −1, with an integer k. For α = 1 and |b| ≤ 1 the hypothesis holds (S ≤ −π²/6).
-4. **Corollary 43 (§4).** The census has 15 classes of this kind with 144 functions, all of R type, with the measured exponent 1/60 in all 186 cells at roots of even order. (i) **(proved)** For the six classes with α = 1 (36 functions: the classes A and B of v166, their sign twists (1, −1, 2; +, +) and (1, 1, 2; −, +), and (2, ±1, 1; −, +)) Theorem 182 applies; for A and B it is Theorems 157, 160 and Corollary 35 of v166 to v168 with another proof. (ii) **(proved, given the inequality S < π²/15, which is verified numerically)** For the nine classes with α = 3 (108 functions) S = 0.35 (b = −1) or 0.16 (b = 1, 2) on a grid, against π²/15 = 0.66. (iii) With v176: every sign-twist function of the census that grows below the termwise bound is now explained: 166 of the class "neither" and 28 of R type at q = 1 (Theorem 176), 144 of R type at the roots of even order.
+4. **Corollary 43 (§4).** The census has 15 classes of this kind with 144 functions, all of R type, with the measured exponent 1/60 in all 186 cells at roots of even order. (i) **(proved)** For the six classes with α = 1 (36 functions: the classes A and B of v166, their sign twists (1, −1, 2; +, +) and (1, 1, 2; −, +), and (2, ±1, 1; −, +)) Theorem 182 applies; for A and B it is Theorems 157, 160 and Corollary 35 of v166 to v168 with another proof. (ii) **(proved, given Lemma P173 (b) of v179, which proves the inequality S < π²/15 by bounds on the cells of a grid)** For the nine classes with α = 3 (108 functions) S ≤ 0.359 (b = −1) and S ≤ 0.171 (b = 1, 2), against π²/15 = 0.658; on the grid of the script here S = 0.35 and 0.16. (iii) With v176: every sign-twist function of the census that grows below the termwise bound is now explained: 166 of the class "neither" and 28 of R type at q = 1 (Theorem 176), 144 of R type at the roots of even order.
 5. **Observation M54 (verified; §4).** (a) The remainder of Theorem 181 with J = 1, 2, 3 is of the order t^J in four samples at ζ = −1 and i. (b) All 144 functions at q = −e^{−t}: f/E extrapolates to C_f(−1) within 4.4·10⁻⁴ (relative); six functions at ζ = i within the error of §4. (c) C_f(ζ) ≠ 0 for all 144 at the primitive roots of even order N ≤ 20.
 
 ---
@@ -79,7 +79,7 @@ since (α/2 − ¼)N²t|τ| ≤ (α/2 − ¼)Θ₀ = π/4. ∎
 
 *Remarks.* 1. The roles of the three exponential factors: the Gaussian grows like e^{αΘ²/(2N²t)} off the axis, the continued factor 1/(−q) like e^{(πΘ/2−Θ²/4)/(N²t)} at most, and 1/sin decays like e^{−πΘ/(N²t)}. For a factor (−q)_h (v176) the middle term was e^{Θ²/(4N²t)}; for 1/(−q)_h half of the decay of 1/sin is used up, which is why the left side gives a power of t and not an exponentially small term.
 
-2. Compare v166: there the expansion of σ_r and π_k in the weights (−q)_{j−1} came from a formula for G(z) and its q-difference equation, for α = 1 only. The c_j(g) are those terms (for α = 1 their sum is −P^{(NJ)}(z) of Lemma P159 of v166 at z = q^{(δ+1)/2+bg}), now read as the terms of the series at negative indices. The remainder is O(t^{J−1}) by the proof and of the order t^J in the samples of §4.
+2. Compare v166: there the expansion of σ_r and π_k in the weights (−q)_{j−1} came from a formula for G(z) and its q-difference equation, for α = 1 only. The c_j(g) are those terms (for α = 1 their sum is −P^{(NJ)}(z) of Lemma P159 of v166 at z = q^{(δ+1)/2+bg}), now read as the terms of the series at negative indices. The remainder is O(t^{J−1}) by the proof; comparing J with J + 1 gives O(t^J)·e^{C₁v} for its first part, since c_j(g) = O(t^J)·e^{C₁v} for j > NJ (as in Theorem 183 of v179), and t^J is the order in the samples of §4.
 
 ---
 
@@ -97,7 +97,7 @@ By Lemma P162 (d), |T_g(ε)| ≤ (C/t)·e^{(−V²+A(V))/(N²t)}·e^{|ε|v/2} wi
 
 *α = 1, |b| ≤ 1.* Θ₀ = π, and π²/6 − Re Li₂(−e^{−U}) ≤ π²/6 + π²/12. Also −U²/2 + |UV| − V² ≤ −V²/2 and A(V) − V²/2 ≤ π²/12 (the maximum, at V = log 2). So S ≤ π²/12 + π²/4 + π²/2 − π² = −π²/6. ∎
 
-*Remarks.* 1. **The rule at even order for two factors 1/(−q).** From one block of N terms to the next the phase changes by (−1)^δ for the variable with (α, δ). So a variable with an odd coefficient alternates and a variable with an even coefficient does not; the sign s = ±1 plays no role in this, since s^N = 1. Both even: the termwise bound is attained (Theorem 170 of v174). One odd: the alternating variable contributes its terms at negative indices, of which only the first M survive at ζ, and the other variable grows like a fifth-order function: exponent 1/60 (Theorem 182). Both odd: the census finds these functions bounded at all probed roots (the classes (1, ±1, 3), (3, ±1, 1), (3, ±1, 3), (3, 2, 3)); that case is not treated here.
+*Remarks.* 1. **The rule at even order for two factors 1/(−q).** From one block of N terms to the next the phase changes by (−1)^δ for the variable with (α, δ). So a variable with an odd coefficient alternates and a variable with an even coefficient does not; the sign s = ±1 plays no role in this, since s^N = 1. Both even: the termwise bound is attained (Theorem 170 of v174). One odd: the alternating variable contributes its terms at negative indices, of which only the first M survive at ζ, and the other variable grows like a fifth-order function: exponent 1/60 (Theorem 182). Both odd: the census finds these functions bounded at all probed roots (the classes (1, ±1, 3), (3, ±1, 1), (3, ±1, 3), (3, 2, 3)); they are bounded, with the limit f^♭(ζ), the sum of the terms at negative indices in both variables (Theorem 184 of v179, by a contour in two variables).
 
 2. **Compare the odd roots.** There a factor (−q) with a sign alternates and a factor 1/(−q) never does (v177). At even order it is the factor 1/(−q) with an odd coefficient. In both cases the sum of an alternating variable is a boundary term: there the value of a divergent geometric series, here the terms at negative indices.
 
@@ -107,7 +107,7 @@ By Lemma P162 (d), |T_g(ε)| ≤ (C/t)·e^{(−V²+A(V))/(N²t)}·e^{|ε|v/2} wi
 
 **Corollary 43.** The statements of §0 item 4, with the labels given there.
 
-*Proof.* The classes and counts are in `alternating.py`, part 0. (i) Theorem 182 with its last statement. For B: (α, δ, σ, b) = (1, 2r − 1, +, 1) gives −2Σ_j (−ζ; ζ)_{j−1}ζ^{j(1−r)}λ_{e−2j}; for A: (1, 2k₀ − 1, −, −1) gives 2Σ_j (−1)^{j−1}(−ζ; ζ)_{j−1}ζ^{j(1−k₀)}λ_{e+2j}; these are the limits of Corollary 35 of v168. (ii) S is evaluated on a grid of 101 × 81 points in `alternating.py`, part 1; this is not a proof of the inequality. (iii) By Observation M49 of v173 with the counts of v176 and of part 0: the 172 functions of R type below the bound are the 28 of Theorem 176 and these 144. ∎
+*Proof.* The classes and counts are in `alternating.py`, part 0. (i) Theorem 182 with its last statement. For B: (α, δ, σ, b) = (1, 2r − 1, +, 1) gives −2Σ_j (−ζ; ζ)_{j−1}ζ^{j(1−r)}λ_{e−2j}; for A: (1, 2k₀ − 1, −, −1) gives 2Σ_j (−1)^{j−1}(−ζ; ζ)_{j−1}ζ^{j(1−k₀)}λ_{e+2j}; these are the limits of Corollary 35 of v168. (ii) S is evaluated on a grid of 101 × 81 points in `alternating.py`, part 1; that is not a proof of the inequality, and the proof is Lemma P173 (b) of v179 (the monotonicity of the two functions under the supremum and bounds on 10⁶ cells). (iii) By Observation M49 of v173 with the counts of v176 and of part 0: the 172 functions of R type below the bound are the 28 of Theorem 176 and these 144. ∎
 
 **Observation M54 (verified).** The statement of §0 item 5.
 
@@ -154,7 +154,7 @@ At ζ = i, N²t = 0.04, 0.02, 0.01: d259, d53, d2973, d3511, d1660, d1054 (the c
 
 ## 5. Remarks
 
-1. **What is settled for the sign-twist functions of the census (916, no coupling factor).** At q = 1: all (v176). At the roots of odd order: the functions bounded there have the radial limit f°(ζ) (v165, v177); the growing ones are done for the class C and for two factors (−q) with a sign (v172, v177). At the roots of even order: two factors 1/(−q) with both coefficients even (v171, v174, v175) or one odd (here); (−q)_m, 1/(−q)_n with c = 2 (v174). Open at even order: both coefficients odd, and the classes with a factor (−q) and c ≠ 2 or two factors (−q), which the census finds bounded there or did not probe.
+1. **What is settled for the sign-twist functions of the census (916, no coupling factor).** At q = 1: all (v176). At the roots of odd order: the functions bounded there have the radial limit f°(ζ) (v165, v177); the growing ones are done for the class C and for two factors (−q) with a sign (v172, v177). At the roots of even order: two factors 1/(−q) with both coefficients even (v171, v174, v175), one odd (here) or both odd (v179); (−q)_m, 1/(−q)_n with c = 2 (v174). Open at even order: the classes with a factor (−q) and c ≠ 2 or two factors (−q), which the census finds bounded there or did not probe.
 
 2. **What did not work.**
 
@@ -170,8 +170,8 @@ At ζ = i, N²t = 0.04, 0.02, 0.01: d259, d53, d2973, d3511, d1660, d1054 (the c
 ## 6. Open
 
 1. A check of this addendum by the second instance.
-2. A proof of S < π²/15 for α = 3 (it is a maximum of an explicit function of two variables; verified on a grid with the margin 0.31).
-3. Two factors 1/(−q) with both quadratic coefficients odd at the roots of even order (the census: bounded). The contour applies to each variable, but the two expansions interact.
+2. A proof of S < π²/15 for α = 3: done in v179 (Lemma P173 (b), Corollary 45 there), by a finite computation with the margin 0.30.
+3. Two factors 1/(−q) with both quadratic coefficients odd at the roots of even order (the census: bounded): done in v179 (Theorems 183, 184 there) for all 126 functions, by the contour in both variables at once.
 4. C_f(ζ) ≠ 0 for every even N (checked for N ≤ 20).
 5. Open items 4, 5 of v176 (expansions in t; the functions with a factor 1/(q)_n or the coupling factor).
 
