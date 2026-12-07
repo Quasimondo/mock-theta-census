@@ -57,6 +57,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 | A control with 2^{−1/2} "as a wrong power" was the right factor for (d, e) = (0, 2), N = 2, so the check reported a failure of the control | v171 | §1 item 8: evaluate the control's formula in the case at hand |
 | A series in Python complex floats ran on after its denominator overflowed: complex infinity times a complex number is nan, and nan fails every comparison, also the `if err > tol` of a debug print | v172 | stop a series once its terms are negligible; test with `not (err < tol)` or `math.isfinite` |
 | The phase of q^E at a root computed as ζ^{⌊Q⌋}·ζ^{⌊(dm+en)/2⌋}: when both halves are odd it is off by ζ^{−1}. At q = −1 the affected terms vanished in the limit, so only ζ = i showed it | v174 | take the phase from the whole integer exponent, and test at a root where every residue class counts |
+| Python's float π inside an mpmath expression: the check of an identity at 10⁻²⁰ failed at 10⁻¹⁶ | v176 | in mpmath tests take every constant from mpmath (`mp.pi`), or set the tolerance from the float input |
 
 ## 5. Conventions and reading
 
@@ -69,6 +70,8 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 | A suspected misprint confirmed only from the page image (Lovejoy, sgn) | literature | the same, in the other direction |
 | A sentence about "the" non-rational exponents, meant of the attained ones, tested against all 916 functions | v173 | read the scope of a claim (which set) before turning it into an assert |
 | Counts of cells and functions depend on thresholds (what counts as 0, as attained, as growing) | v173 | read the thresholds of the addendum's script and rerun the count with the census's own (`run2.ct`); report any difference |
+| "One more stays free" (of a module modulo generators) read as a count of members, not of dimensions | v175 | a statement about what relations leave free is a rank: compare dimensions |
+| The errors of a table compared as relative errors, where the table gives absolute ones | v176 | read the column's convention before setting a tolerance |
 
 ## 6. Tools and the repository
 
@@ -77,6 +80,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 | `results_graph.py | head -1` killed the script by a broken pipe before it wrote the JSON; a commit went out with a stale graph | never pipe a generator into `head`; redirect to a file and read the tail |
 | A replace in the README garbled a sentence | after a scripted edit, print the edited line |
 | A multi-step edit script failed halfway and had already written some files | do the asserts first, then all writes; or check `git diff` before going on |
+| A Python dict literal `{1 + i: 1, 0: -1}` for the polynomial q^{1+i} − 1 has one key at i = −1 and silently keeps only the last value | build coefficient dicts by adding into a Counter |
 | The list of remote branches was stale (three already deleted) | `git fetch --prune` before talking about branches |
 | Dotted references "Theorem 5.1 of arXiv:…" became edges to our Theorem 5 | `DOTTED_PARTS` in `tools/results_graph.py`; check new dotted references there |
 | A check note that does not name a result by its label leaves it "unchecked" in the results graph | name every result checked with its full label ("Lemma P162", "Observation M41") |

@@ -1,0 +1,14 @@
+ok   1. Lemma P169 (a): T_0(k), T_s(k) = T_{s-1}(k-1) - p^{k-1} T_{s-1}(k-2), T_s(s-k) = T_s(k), exactly for s <= 9, |k| <= 14
+ok      Lemma P169 (b) T_s(k+N) = T_s(k), sum_k T_s(k) = g H_s; (c) T_{N-1}(N/2) = T_{N-1}(N/2-1) = 0 for 4 | N; Remark 2 of §3: T_{s+N} = 2 T_s; exactly in Z[zeta_N], even N <= 24
+ok   2. Theorem 172 (a) for k = -5..4 and (c): F(2i,2i+4) = (q^{1+i} - 1) F(2i+2,2i+4) + 2 Phi(2i+4) (i = -3..3) and the identity for d1243, as exact Laurent series (control without 2q^5 Phi(6) fails)
+    rank of the columns q^a, q^a f0, q^a f1 (|a| <= 30): 183 of 183, rows 260; controls applied: 79
+ok      Theorem 172 (b): for all 45 pairs, F(2i,2j) - (-1)^s T_s(-i; 1/q) F(0,0) is in S; every control (T_s(-i+1), or the sign) is not; the examples (F(-2,0): -1, F(-2,-2): 1 + q^-1, F(-6,-2): 1 - q^-4, F(-4,-4); F(-2,2) = 2 f1, F(-6,6) = 2 Phi(6) + 2q^-2 (2 - f0))
+    defects: (ii) 8e-12, (iii) 3e-13, sum Xi = N^2 1e-12, (v) 3e-12; |Xi_00(e(1/N))| = [9.657, 20.827, 32.09, 43.377, 54.674, 65.977]
+ok   3. Theorem 173 (ii), (iii), sum Xi = N^2 and (v) at all primitive roots of even order N <= 16; Xi_00(-1) = 4/(1 - sqrt 2), Xi_00(i) in closed form; the moduli of §5 (c)
+    rows: [[np.float64(-2.4333), np.float64(1.25346), np.float64(2.44536), np.float64(0.25252), np.float64(0.40891)], [np.float64(-2.42373), np.float64(1.23012), np.float64(2.42977), np.float64(0.25125), np.float64(0.41005)], [np.float64(-2.41897), np.float64(1.21857), np.float64(2.42198), np.float64(0.25063), np.float64(0.41064)]]; extrapolated [np.float64(-2.4142), np.float64(1.20703), np.float64(2.4142), np.float64(0.25)]; identity (c) relative defect 4e-13
+ok   4. Theorem 174: the table of §4 to the printed digits (float64 double sums); identity (c) at q = -e^{-t}; linear extrapolation to -(1+sqrt 2), r/2, r, 1/4; t log|d1243| rising towards pi^2/24
+    zeros among the 15 members, N <= 120: [(1187, 2), (1243, 2), (1254, 4), (1279, 4), (1315, 2), (1315, 6)]
+ok   5. Observation M51 (a): T_s(k; conj zeta) mod a prime P = 1 mod N for all even N <= 120 (nonzero mod P is nonzero in Z[zeta_N]): zeros exactly those of Theorem 173 (iv), 1890 in all; among the census members only d1243 (N = 2) and, for the twist, d1187, d1315 (2), d1254, d1279 (4), d1315 (6)
+    dimension left free: modulo F(0,0), F(0,2): 2; modulo F(0,0) alone: 3; twist modulo its three: 2; modulo two of them: [3, 3, 3]; corners in no relation: 2
+ok      M51 (b): on the box, modulo F(0,0), F(0,2) the free dimension is 2 (the two corners), modulo F(0,0) alone 3; the sign twist modulo F-(0,0), F-(0,2), F-(2,0): only its corners in no relation, and one more modulo any two of them
+ALL OK

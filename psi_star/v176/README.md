@@ -8,3 +8,5 @@ Script of `docs/addendum-v176.md`: a sign on a variable with the factor (-q)_m, 
   - Part 2 (Theorems 176, 177): all 388 functions at t = 0.02, 0.01, 0.005 in ball arithmetic (the inner sums are shared by the members with the same (a, b, d)); the limits, and the exponents against the census.
   - Part 3: the count of the census at q = 1 and of the class "neither".
 - `run_log.txt`: the complete output; ends with `all checks passed: True`.
+
+Independent check (Claude Opus, 7 Dec 2026): `check_v176.py` (own code; log `run_log_check_v176.txt`); see the note at the top of the addendum.

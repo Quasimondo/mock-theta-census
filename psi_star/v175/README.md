@@ -10,3 +10,5 @@ Scripts of `docs/addendum-v175.md`: the class of d1151, F(d,e) = sum q^{m^2-mn+n
   - Part 5: how many members the relations leave free (linear algebra mod 2^61 - 1), for the class and for its sign twist.
 - `module.py` (a few seconds; sympy). Run: `python3 module.py > module_log.txt`. The same reduction over Q(q) on the box |d|, |e| <= 8, with the coefficients printed; used for "What did not work" in the addendum.
 - `run_log.txt`, `module_log.txt`: the complete outputs; both end with `all checks passed: True`.
+
+Independent check (Claude Opus, 7 Dec 2026): `check_v175.py` (own code; log `run_log_check_v175.txt`); see the note at the top of the addendum.

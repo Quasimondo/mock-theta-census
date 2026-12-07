@@ -1,0 +1,22 @@
+    (b): largest log|P(s)| - (B(u+) + theta^2/4)/t = -0.015 <= log 2 + |log cos(theta1/2)|/2 = 1.040 (t = 0.01, theta <= 2 pi/3); (c): max |log P(s) - s log 2|/t = [np.float64(5.24), np.float64(5.27), np.float64(5.29)]
+ok   1. Lemma P170: (b) on a grid (sigma in [-1/2, 400], theta up to 2 pi/3); int phi_theta = theta^2/4 and Re Li2(e^{i alpha}); (c) the error is O(t); (d) for five r
+    (a, b, d) = (2, -1, 0), n = 6, t = 0.05: largest term 50, I_n = 0.26688196, |I_n - L_n| = 6.0e-15 (complex128 quadrature), bound 7.8e-15
+    (a, b, d) = (1, 1, 1), n = 10, t = 0.05: largest term 1.2, I_n = 0.46041821, |I_n - L_n| = 7.2e-14 (complex128 quadrature), bound 6.8e-28
+    (a, b, d) = (3, 2, 1), n = 4, t = 0.05: largest term 1.2, I_n = 0.43343814, |I_n - L_n| = 3.1e-12 (complex128 quadrature), bound 1.4e-11
+    (a, b, d) = (2, -1, 0), n = 15, t = 0.02: largest term 2e+04, I_n = 0.26897917, |I_n - L_n| = 4.1e-14 (complex128 quadrature), bound 1.5e-37
+ok   2. Theorem 175: the four samples: I_n (alternating sum, 60 digits) to the printed digits, 1/(1 + 2e^{-bnt}); I_n = L_n within the bound for T_n or the accuracy of a double-precision quadrature (2e-12 times the largest term)
+    hypothesis of 176: largest left side 1.201; smallest margin 0.689 at (3, -1, 1) (0.721 against 1.410); of 177: largest 0.480, smallest margin 1.170 at (3, 2, 2)
+ok   3. the two families: 194 + 194 functions, the same 19 forms (a <= 3); both hypotheses hold for all forms (largest left sides 5 log^2 2/2 and log^2 2; smallest margins 0.69 at (3, -1, 1), 1.17 at (3, 2, 2))
+    Theorem 176, largest (absolute) error by (c, b): {(1, -1): '1e-06', (1, 1): '2e-06', (2, -1): '3e-05', (2, 1): '3e-05', (2, 2): '6e-05', (3, -1): '7e-05', (3, 1): '8e-05', (3, 2): '2e-04'} [11 s]
+ok   4. Theorem 176: f/psi^{(c,e)} -> 1/(1 + 2 y_c^b) for all 194 functions (two Richardson steps), the error of each row within 1.5 times that of the table (largest 2e-4); the constants of the table (1/phi^3, 1/sqrt 5 exactly); balls tight
+    Theorem 177: extrapolated within 8.6e-04 of 2/3; |f - 2/3| at t = 0.005 at most 0.022; (f - 2/3)/t in [-4.46, 0.74] [21 s]
+      d67: [0.640428, 0.652474, 0.659252] -> 0.666534
+      d900: [0.644211, 0.655139, 0.660824] -> 0.666654
+      d1475: [0.650047, 0.657775, 0.662049] -> 0.666595
+      d2979: [0.628791, 0.646608, 0.656305] -> 0.666528
+      d4217: [0.635245, 0.649495, 0.657613] -> 0.666392
+ok   5. Theorem 177: all 194 extrapolate to 2/3 within 9e-4; the five rows of the table to the printed digits; |f - 2/3| <= 0.022 at t = 0.005; (f - 2/3)/t between -4.5 and 0.8
+    two factors 1/(-q): 300; neither: 361; of them in Theorem 176: 166 (c = 2, 3: 166), in Theorem 177: 0
+ok   6. Corollary 41: 300 + 228 + 194 + 194 = 916; the 166 functions of Theorem 176 with c = 2, 3 are the ones of the class "neither" in that family; 361 = 181 + 166 + 14
+ok   7. the census exponents at q = 1 of the 194 functions of Theorem 176 equal k_c(v_c)/(4 pi^2) within 7e-10 (the addendum: 8e-10)
+ALL OK
