@@ -19,7 +19,7 @@ Notation of v159: f(q) = Σ_{m,n≥0} s₁^m s₂^n q^{(am²+2bmn+cn²+dm+en)/2}
 
 1. **Theorem 167 (proved, given Lemma P162 (d) of v168 and Lemma P166 (a) of v172; §1).** |f(ζe^{−t})| ≤ (C/t⁴)·e^{4π²κ_term/(N²t)}. So κ(ζ) ≤ κ_term at every root of unity.
 2. **Theorem 168 (proved, given Lemma P166 (a); §1).** If s₁ = s₂ = +1, then at q = e^{−t}: t·log f → 4π²κ_term. So κ(1) = κ_term for a sum with positive terms.
-3. **Observation M49 (verified; §2).** For the 916 functions and their 6,544 cells in the census:
+3. **Observation M49 (verified here; proved in part: that the bound is attained, at q = 1 by the 228 functions and at q = −1 by 93 of the 96, is Corollary 39 of v174; §2).** For the 916 functions and their 6,544 cells in the census:
    - no measured exponent exceeds κ_term; it is attained with κ_term > 0 in 420 cells (192 at even order, 228 at q = 1), attained with both 0 in 1,580 cells at odd order, and not attained in 4,544 cells;
    - at q = 1, among the 616 functions with κ_term > 0 there: the bound is attained exactly by those with no sign −1 on a variable that carries the factor (−q) (228 functions); with a sign on the variable of (−q)_m and the other factor 1/(−q)_n the function is bounded (194), with two factors (−q) it grows more slowly (194);
    - at even order the bound is attained by 11 classes (96 functions): the class of d1151 and its sign twist (1/24), seven classes with (−q)_m, 1/(−q)_n and s₁ = −1 (1/60), and the two classes (2, 1, 2; ±, +; 1/(−q), 1/(−q)) with the exponent 0.0286958;
@@ -51,7 +51,7 @@ H(0, 0) = 0, so max H ≥ 0. Since A and B are bounded and Q is positive definit
 
 ## 2. The census
 
-**Observation M49 (verified).** The statement of §0 item 3.
+**Observation M49 (verified here; proved in part: Corollary 39 of v174).** The statement of §0 item 3.
 
 `psi_star/v173/termwise.py`. The classes that attain the bound with κ_term > 0; (u, v) is the maximiser of H:
 
@@ -86,7 +86,7 @@ By class of the census:
 | neither (361) | 14 | 181 | 166 | |
 | quantum type (254) | | | 5 | 249 |
 
-*Remarks.* 1. The rule at q = 1 has a simple reason, which is a heuristic here and a proof in the cases of Theorems 163, 166: at a maximiser in the interior, consecutive terms have the ratio 1, so a sign (−1)^m on that variable cancels the leading term; at a maximiser on the boundary u = 0 the terms fall off geometrically (ratio e^{−bv}/2 for a factor 1/(−q)_m), and a sign changes the sum Σ r^m = 1/(1 − r) to 1/(1 + r), which is not 0. A variable with (−q)_m has its maximiser in the interior, one with 1/(−q)_m on the boundary at q = 1.
+*Remarks.* 1. The rule at q = 1 has a simple reason, which is a proof for the functions that attain the bound (Theorem 168, and Theorem 169 of v174) and a heuristic for the others: at a maximiser in the interior, consecutive terms have the ratio 1, so a sign (−1)^m on that variable cancels the leading term; at a maximiser on the boundary u = 0 the terms fall off geometrically (ratio e^{−bv}/2 for a factor 1/(−q)_m), and a sign changes the sum Σ r^m = 1/(1 − r) to 1/(1 + r), which is not 0. A variable with (−q)_m has its maximiser in the interior, one with 1/(−q)_m on the boundary at q = 1.
 
 2. So half of the class "neither" is not irregular: these functions grow with an exponent that is a dilogarithm value at an algebraic number and not a rational number, and the census, which fits rational exponents, could not name it. The equations y^c(1 + y) = 1 and y³ + y = 1 are of the kind of Nahm's equations. That these three values are not rational multiples of π² is not proved here; they have no rational form with denominator up to 480.
 
@@ -97,7 +97,7 @@ By class of the census:
 ## 3. Open
 
 1. A check of this addendum by the second instance.
-2. Proofs that the bound is attained for the classes of the table: the method of Theorem 165 (even order) and of Theorems 163, 166 (q = 1, with the geometric inner sum) should apply class by class; in particular for the 181 functions with a non-rational exponent, and for the sign twist of the class of d1151.
+2. That the bound is attained in the classes of the table is proved in v174: at q = 1 for all 228 functions (Theorem 169 there, with Theorem 168), at even order with explicit constants (Theorems 170, 171 there), which are not 0 at q = −1 for 93 of the 96 functions. Open there: the zeros of the constants and their non-vanishing at the higher even orders.
 3. The 166 functions of the class "neither" and the 172 of R type that grow below the bound: the next maximum after the cancellation (for two factors (−q) with a sign, 194 functions at q = 1).
 4. The same survey for the functions with a factor 1/(q)_n or the coupling factor 1/(q)_{m+n} (the other 3,927 functions of the census), where the terms have poles at every root.
 

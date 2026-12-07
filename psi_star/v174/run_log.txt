@@ -1,0 +1,101 @@
+Part 0. The census records
+   one function of each of the 29 classes below: the double sum of the record, as a series, has the canonical coefficients of the census ok
+   as series to q^35: F(d,e) + F(d+2,e) = 2 Phi(e) + s1 q^{1+d/2} F(d+4, e+2b) for the forms (2, -+1, 2), s1 = +-1, (d,e) = (0,2), (2,4) ok
+Part 1. Theorem 169: q = e^{-t}, factors 1/(-q)_m and (-q)_n, sign s1 = -1 on m
+   19 classes, 194 functions with the factors (1/(-q)_m, (-q)_n); all have s1 = -1, s2 = +1                         ok
+   hypothesis of Theorem 169 in all classes: b >= 0, or (a - 1/2) c >= b^2 and |b| v_c < log 2 (v_1, v_2, v_3 = 0.4812, 0.2812, 0.1995; log 2 = 0.6931) ok
+   k_c(v_c)/(4 pi^2) for c = 1, 2, 3: 0.0041667 (1/240 = 0.0041667), 0.0024569, 0.0017469
+   census: the measured exponent at q = 1 of all 194 functions is k_c(v_c)/(4 pi^2) (largest difference 5.1e-10)    ok
+   census class and c: R type, c = 1: 28, neither, c = 2: 66, neither, c = 3: 100
+   the functions with c = 2 or 3 are the 166 of the class "neither" with the exponents 0.0024569 and 0.0017469      ok
+   class (a, b, c): functions; f/psi at t = 0.01, 0.005, 0.0025 for the first function; extrapolated; 1/(1 + y^b/2); largest error in the class; t log|f| at 0.0025
+      (1, -1, 2):  6;  0.602338 0.601946 0.601751;  0.601555;  0.601555;  1.7e-07;  0.10424 (limit 0.09700)
+      (1, -1, 3):  8;  0.621408 0.621193 0.621084;  0.620973;  0.620975;  2.0e-06;  0.07614 (limit 0.06896)
+      (1,  1, 2):  6;  0.726388 0.726186 0.726086;  0.725985;  0.725985;  1.4e-07;  0.10471 (limit 0.09700)
+      (1,  1, 3):  8;  0.710223 0.709824 0.709626;  0.709429;  0.709428;  1.8e-06;  0.07648 (limit 0.06896)
+      (2, -1, 1):  6;  0.553355 0.553070 0.552928;  0.552786;  0.552786;  6.1e-08;  0.17153 (limit 0.16449)
+      (2, -1, 2):  9;  0.601383 0.601469 0.601512;  0.601555;  0.601555;  2.0e-07;  0.10424 (limit 0.09700)
+      (2, -1, 3): 12;  0.620515 0.620747 0.620861;  0.620973;  0.620975;  2.0e-06;  0.07614 (limit 0.06896)
+      (2,  1, 1):  6;  0.763059 0.763496 0.763714;  0.763932;  0.763932;  4.4e-09;  0.17234 (limit 0.16449)
+      (2,  1, 2):  9;  0.725844 0.725914 0.725949;  0.725985;  0.725985;  1.4e-07;  0.10471 (limit 0.09700)
+      (2,  1, 3): 12;  0.709626 0.709525 0.709476;  0.709429;  0.709428;  1.8e-06;  0.07647 (limit 0.06896)
+      (2,  2, 3): 12;  0.748806 0.748785 0.748778;  0.748773;  0.748771;  3.6e-06;  0.07661 (limit 0.06896)
+      (3, -1, 1):  8;  0.552247 0.552517 0.552652;  0.552786;  0.552786;  8.7e-08;  0.17153 (limit 0.16449)
+      (3, -1, 2): 12;  0.600424 0.600990 0.601273;  0.601555;  0.601555;  2.3e-07;  0.10424 (limit 0.09700)
+      (3, -1, 3): 16;  0.619619 0.620299 0.620637;  0.620973;  0.620975;  2.0e-06;  0.07614 (limit 0.06896)
+      (3,  1, 1):  8;  0.762631 0.763283 0.763607;  0.763932;  0.763932;  2.5e-08;  0.17234 (limit 0.16449)
+      (3,  1, 2): 12;  0.725299 0.725641 0.725813;  0.725985;  0.725985;  1.5e-07;  0.10471 (limit 0.09700)
+      (3,  1, 3): 16;  0.709028 0.709226 0.709327;  0.709429;  0.709428;  1.9e-06;  0.07647 (limit 0.06896)
+      (3,  2, 2): 12;  0.777139 0.777699 0.777979;  0.778259;  0.778258;  2.7e-07;  0.10488 (limit 0.09700)
+      (3,  2, 3): 16;  0.748333 0.748549 0.748660;  0.748773;  0.748771;  3.6e-06;  0.07661 (limit 0.06896)
+   all 194 functions: f/psi extrapolates to 1/(1 + y_c^b/2) within 3.6e-06                                          ok
+Part 2. Lemma P168: the maximum of H for the factors ((-q)_m, 1/(-q)_n), c = 2, b = -1
+   1 - 2p + 3p^2 - p^3 = (1-p)^2 + p^2 (2-p) > 0 on [0, 1] (minimum 0.6151)                                         ok
+   Li2(1/phi) = pi^2/10 - log^2 phi; A(log phi) - log^2 phi = pi^2/15                                               ok
+   a = 1, 2, 3, on a grid: max_V H(U, V) <= pi^2/15 - U log(1/U) for U < 1 and < pi^2/15 for all U > 0 (smallest gap 3.18e-06) ok
+Part 3. Theorem 170: even order, two factors 1/(-q), a = c = 2
+   kappa_term: b = -1: 0.0416667 (1/24 = 0.0416667), b = 1: 0.0286958
+   the four classes (2, -+1, 2; +-, +) have 6, 9, 6, 9 functions with d, e in {0, 2, 4}                             ok
+   census: all 66 cells of these 30 functions at even order have the exponent kappa_term                            ok
+   the 15 functions with b = 1 are of the class "neither"                                                           ok
+   zeta = -1: Xi = 1 + sigma1 r + sigma2 r + (-1)^b sigma1 sigma2 r^2, r = sqrt((1+x)/(1-x)) (b = -1: r = 1 + sqrt 2 = 2.41421; b = 1: r = 3.23980) ok
+   class (2, -1, 2; +, +): zeros of the constant for N <= 20, as (d, e, h, N): [(2, 2, 1, 2)]; smallest other modulus 2.4142
+   class (2, -1, 2; -, +): zeros of the constant for N <= 20, as (d, e, h, N): [(0, 2, 1, 2), (4, 2, 1, 2), (2, 2, 1, 4), (2, 4, 1, 4), (2, 2, 3, 4), (2, 4, 3, 4), (4, 2, 1, 6), (4, 2, 5, 6)]; smallest other modulus 1.7071
+   class (2,  1, 2; +, +): zeros of the constant for N <= 20, as (d, e, h, N): none; smallest other modulus 2.0584
+   class (2,  1, 2; -, +): zeros of the constant for N <= 20, as (d, e, h, N): none; smallest other modulus 1.7003
+   zeros for N <= 20: b = 1: none; (+,+), b = -1: (2,2) at -1; (-,+), b = -1: (0,2), (4,2) at -1, (2,2), (2,4) at +-i, (4,2) at e(+-1/6) ok
+   N <= 14, (d, e) mod 2N: b = -1: Xi = 0 exactly for d + e = 0 mod 2N with d = 2 mod 4, and for {d, e} = {N, N+2} if 4 | N; b = 1: no zero ok
+   the four classes, N <= 10, all (d, e) mod 2N: Xi_{d,e} + x Xi_{d+2,e} = s1 x^{2+b} zeta^{1+d/2} Xi_{d+4,e+2b} (largest defect 2.4e-11) ok
+   F(d,e)/E2 at q = zeta e^{-t}: largest error of the extrapolated value against x^{(d+e)/2} Xi, over the functions of the class with a constant that is not 0
+      zeta = e(1/2), class (2, -1, 2; -, +): error 3.6e-07 (largest constant 6.83); t log|E2| = 0.44607, 0.43211, 0.42341 -> 0.41354 (4 pi^2 kappa_term/N^2 = 0.41123) [3 s]
+         within 2e-5 of the largest constant; t log|E2| within 3 t log(1/t) of its limit at the smallest t and approaching it ok
+      zeta = e(1/2), class (2,  1, 2; +, +): error 9.9e-06 (largest constant 15.98); t log|E2| = 0.31381, 0.30199, 0.29434 -> 0.28553 (4 pi^2 kappa_term/N^2 = 0.28322) [4 s]
+         within 2e-5 of the largest constant; t log|E2| within 3 t log(1/t) of its limit at the smallest t and approaching it ok
+      zeta = e(1/2), class (2,  1, 2; -, +): error 8.9e-06 (largest constant 13.20); t log|E2| = 0.31381, 0.30199, 0.29434 -> 0.28553 (4 pi^2 kappa_term/N^2 = 0.28322) [5 s]
+         within 2e-5 of the largest constant; t log|E2| within 3 t log(1/t) of its limit at the smallest t and approaching it ok
+      zeta = e(1/4), class (2, -1, 2; -, +): error 1.5e-07 (largest constant 20.83); t log|E2| = 0.11007, 0.10713, 0.10532 -> 0.10327 (4 pi^2 kappa_term/N^2 = 0.10281) [32 s]
+         within 2e-5 of the largest constant; t log|E2| within 3 t log(1/t) of its limit at the smallest t and approaching it ok
+      zeta = e(1/4), class (2,  1, 2; +, +): error 4.1e-07 (largest constant 44.06); t log|E2| = 0.07728, 0.07474, 0.07312 -> 0.07127 (4 pi^2 kappa_term/N^2 = 0.07080) [53 s]
+         within 2e-5 of the largest constant; t log|E2| within 3 t log(1/t) of its limit at the smallest t and approaching it ok
+      zeta = e(1/4), class (2,  1, 2; -, +): error 4.0e-07 (largest constant 36.39); t log|E2| = 0.07728, 0.07474, 0.07312 -> 0.07127 (4 pi^2 kappa_term/N^2 = 0.07080) [72 s]
+         within 2e-5 of the largest constant; t log|E2| within 3 t log(1/t) of its limit at the smallest t and approaching it ok
+      zeta = e(1/6), class (2,  1, 2; +, +): error 1.8e-05 (largest constant 113.79); t log|E2| = 0.03457, 0.03337, 0.03259 -> 0.03170 (4 pi^2 kappa_term/N^2 = 0.03147) [168 s]
+         within 2e-5 of the largest constant; t log|E2| within 3 t log(1/t) of its limit at the smallest t and approaching it ok
+   where the constant is 0: F(d,e)/(t E2) at the three values of t
+      d1187 (d, e) = (0, 2) at e(1/2): -1.7131-0.0000i, -1.7101+0.0000i, -1.7086-0.0000i;  linear extrapolation -1.7071-0.0000i
+      d1254 (d, e) = (2, 2) at e(1/4): -4.4140-14.0864i, -4.4287-14.0636i, -4.4360-14.0522i;  linear extrapolation -4.4434-14.0409i
+      d1279 (d, e) = (2, 4) at e(1/4): 9.2926+4.8228i, 9.2673+4.8108i, 9.2547+4.8048i;  linear extrapolation 9.2421+4.7988i
+      d1315 (d, e) = (4, 2) at e(1/2): -2.6018-0.0000i, -2.5812+0.0000i, -2.5709-0.0000i;  linear extrapolation -2.5606-0.0000i
+   at the 4 zeros among these (d1187, d1315 at -1; d1254, d1279 at i) F/E2 = O(t): F/(t E2) changes by less than 4 percent from t/2 to t/4 ok
+   at -1: -(1 + sqrt 2)/sqrt 2 = -1.7071, -(3/2)(1 + sqrt 2)/sqrt 2 = -2.5607
+Part 4. Theorem 171: even order, factors (-q)_m and 1/(-q)_n, c = 2, sign s1 = -1 on m
+   7 classes (a, b, 2; -, +; (-q), 1/(-q)), 66 functions; (a, b) = (1,+-1), (2,+-1), (3,+-1), (3,2); e in {0, 2, 4} ok
+   census: all 126 cells of these functions at even order have the exponent 1/60                                    ok
+   zeta = -1: Lambda_e/Lambda_0 = 1, -phi, 1/phi for e = 0, 2, 4, and the constant of every function is Lambda_e(-1) ok
+   the constants of the 66 functions are not 0 at any primitive root of even order N <= 20 (smallest modulus 1.1681) ok
+   f/E at q = zeta e^{-t}: largest relative error of the extrapolated value against the constant, over the functions of the class
+      zeta = e(1/2), class (1, -1, 2), d = [1, 3]: error 1.1e-05; last term of the sum over m, divided by E: 3e-20 [169 s]
+         within 3e-05 (relative)                                                                                    ok
+      zeta = e(1/2), class (1,  1, 2), d = [1, 3]: error 1.2e-06; last term of the sum over m, divided by E: 8e-33 [171 s]
+         within 3e-05 (relative)                                                                                    ok
+      zeta = e(1/2), class (2, -1, 2), d = [0, 2, 4]: error 2.0e-06; last term of the sum over m, divided by E: 2e-23 [173 s]
+         within 3e-05 (relative)                                                                                    ok
+      zeta = e(1/2), class (2,  1, 2), d = [0, 2, 4]: error 7.0e-07; last term of the sum over m, divided by E: 7e-36 [175 s]
+         within 3e-05 (relative)                                                                                    ok
+      zeta = e(1/2), class (3, -1, 2), d = [-1, 1, 3, 5]: error 1.7e-05; last term of the sum over m, divided by E: 2e-26 [178 s]
+         within 3e-05 (relative)                                                                                    ok
+      zeta = e(1/2), class (3,  1, 2), d = [-1, 1, 3, 5]: error 2.7e-06; last term of the sum over m, divided by E: 6e-39 [181 s]
+         within 3e-05 (relative)                                                                                    ok
+      zeta = e(1/2), class (3,  2, 2), d = [-1, 1, 3, 5]: error 8.4e-07; last term of the sum over m, divided by E: 6e-43 [183 s]
+         within 3e-05 (relative)                                                                                    ok
+      zeta = e(1/4), class (1, -1, 2), d = [1]: error 6.9e-06; last term of the sum over m, divided by E: 5e-20 [199 s]
+         within 3e-05 (relative)                                                                                    ok
+      zeta = e(1/4), class (2, -1, 2), d = [0]: error 1.7e-06; last term of the sum over m, divided by E: 4e-23 [218 s]
+         within 3e-05 (relative)                                                                                    ok
+      zeta = e(1/4), class (2,  1, 2), d = [2]: error 4.9e-07; last term of the sum over m, divided by E: 1e-35 [232 s]
+         within 3e-05 (relative)                                                                                    ok
+      zeta = e(1/4), class (3,  2, 2), d = [-1]: error 6.0e-07; last term of the sum over m, divided by E: 1e-42 [246 s]
+         within 3e-05 (relative)                                                                                    ok
+      zeta = e(1/6), class (1, -1, 2), d = [3]: error 8.7e-05; last term of the sum over m, divided by E: 6e-14 [267 s]
+         within 2e-04 (relative)                                                                                    ok
+all checks passed: True  [267 s]

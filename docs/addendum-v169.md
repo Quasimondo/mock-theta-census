@@ -100,7 +100,7 @@ Numerics (`schur_c.py`, part 3; 𝔉_C/E, with Φ(e) from its recurrence downwar
 
 At ζ = i and ζ = e(1/6) (t down to 0.0005 and 0.00025) the six functions agree with their constants to 6·10⁻⁶ and 8·10⁻⁶ (relative, after two Richardson steps). The six constants are not 0 at any primitive root of even order N ≤ 20 (smallest modulus 1.17, at ζ = −1).
 
-*Remark.* The census did not probe these six functions at q = −1. There they grow like e^{π²/(60t)}, as at q = 1 (§4); in the normalisation of the census this is the exponent 1/60 at q = −1 and 1/240 at q = 1.
+*Remark.* The census did not probe these six functions at q = −1. There they grow like e^{π²/(60t)}, as at q = 1 (§4); in the normalisation of the census this is the exponent 1/60 at q = −1 and 1/240 at q = 1. Theorem 171 of v174 is this corollary for every a, every b ≥ −1, every d and a sign on m; it covers the seven classes (a, b, 2; −, +; (−q), 1/(−q)) of the census (66 functions), with the same limits 1, −φ, 1/φ at q = −1.
 
 ---
 

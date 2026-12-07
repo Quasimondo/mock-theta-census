@@ -28,7 +28,7 @@ Notation. 𝔉(d, e) = Σ_{m,n≥0} q^{m²−mn+n²+(dm+en)/2}/((−q)_m(−q)_n
    and the exponent 1/24 is proved there for the five functions other than d1243.
 4. **Observation M47 (verified; §4).** (a) At q = −e^{−t}: d1243/d1151 = t/4 + O(t²) (0.2525·t, 0.2513·t, 0.2506·t at t = 0.01, 0.005, 0.0025). (b) For the primitive roots of even order N ≤ 20 the only zero among the constants of the six functions is Ξ_{2,2}(−1) = 0. (c) Numerically the six functions agree with their constants at ζ = −1, i, e(1/6) to between 2·10⁻⁷ and 9·10⁻⁶ after extrapolation.
 
-With v166 to v170 this covers all four classes without saddle volume (v160) at the roots where they grow: the exponents of the census are proved, with leading constants, for 23 of the 24 functions at q = −1 or q = 1; for d1243 at q = −1 the leading term cancels and the exponent 1/24 is an upper bound here.
+With v166 to v170 this covers all four classes without saddle volume (v160) at the roots where they grow: the exponents of the census are proved, with leading constants, for 23 of the 24 functions at q = −1 or q = 1; for d1243 at q = −1 the leading term cancels and the exponent 1/24 is an upper bound here. Theorem 170 of v174 is Theorem 165 for every form with even d, e and all signs (the sign twist of this class, and the classes (2, 1, 2)); Observation M50 there describes the zeros of Ξ as a function of (d, e) mod 2N.
 
 ---
 
