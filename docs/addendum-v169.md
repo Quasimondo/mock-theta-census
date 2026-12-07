@@ -18,7 +18,7 @@ Notation of v166 to v168: Φ(e) = Σ_n T_n(e), T_n(e) = q^{n²+en/2}/(−q)_n, f
 
 1. **Lemma P163 (proved, given Corollary 35 of v168; §1).** (a) Λ_{e+2N} = Λ_e/φ. (b) 𝑴(ζ)·v = v/φ for v = (Λ₀, Λ₂)ᵀ, and v ≠ 0. (c) det 𝑴(ζ) = −1; so the eigenvalues are 1/φ and −φ, and the trace is −1.
 2. **Theorem 162 (proved, given Lemma P163 and Theorem 161 of v168; §1).** Let 5 ∤ N. (i) Λ₀(ζ) ≠ 0 and Λ₂(ζ) ≠ 0. So at q = ζe^{−t} both |f₀| and |f₁| are at least c·t·e^{π²/(15N²t)}, and f₁/f₀ → ρ(ζ) = Λ₂/Λ₀ ≠ 0. (ii) ρ(ζ) = (1/φ − 𝑴₁₁)/𝑴₁₂, a number of ℚ(ζ, √5). (iii) ρ(ζ)·σ(ρ(ζ)‾) = −1, where the bar is complex conjugation and σ changes the sign of √5.
-3. **Observation M46 (verified by exact computation for all 173 primitive roots of even order N ≤ 40; §2).** (a) For 5 ∤ N: |ρ(ζ)| = φ^{−(N/5)} with the Legendre symbol (N/5), and ρ(ζ)·φ^{(N/5)} is an N-th root of unity. (b) For 5 | N: 𝑴(ζ) is triangular; Λ₂ = 0 for h ≡ ±1 mod 5 and Λ₀ = 0 for h ≡ ±2 mod 5. This is the pattern of Schur's theorem on the Rogers–Ramanujan continued fraction at roots of unity (**classical**, from memory).
+3. **Observation M46 (verified here by exact computation for all 173 primitive roots of even order N ≤ 40; proved, given Theorem 164 of v170, which is this statement; §2).** (a) For 5 ∤ N: |ρ(ζ)| = φ^{−(N/5)} with the Legendre symbol (N/5), and ρ(ζ)·φ^{(N/5)} is an N-th root of unity. (b) For 5 | N: 𝑴(ζ) is triangular; Λ₂ = 0 for h ≡ ±1 mod 5 and Λ₀ = 0 for h ≡ ±2 mod 5. This is the pattern of Schur's theorem on the Rogers–Ramanujan continued fraction at roots of unity (**classical**, from memory).
 4. **Corollary 36 (proved, given Lemma P162 and Theorem 161 of v168; §3).** 𝔉_C(d, e) = Σ_m q^{m(m+d)/2}(−q)_m·Φ(e + 2m). For odd d ≥ 1, even e ≥ 0, at q = ζe^{−t}: the sum cut after m < J has the error O(t^{ν(J)−5/2}·e^{π²/(15N²t)}), and
 
        𝔉_C(d, e)/E → Σ_{m=0}^{M−1} ζ^{m(m+d)/2}·(−ζ; ζ)_m·Λ_{e+2m}(ζ).
@@ -58,7 +58,7 @@ which is the recurrence for the root ζ̄ = ζ^{−1}. And c_{j+N} = (−1)^N ζ
 
 ## 2. The pattern
 
-**Observation M46 (verified by exact computation).** The statement of §0 item 3.
+**Observation M46 (verified here by exact computation; proved, given Theorem 164 of v170, which is this statement).** The statement of §0 item 3.
 
 `psi_star/v169/schur_c.py`, part 1, computes 𝑴(ζ) in ℚ(ζ_N) (polynomials modulo the cyclotomic polynomial, python-flint) for N = 2, 4, …, 40 and all h prime to N, 173 roots:
 
@@ -75,7 +75,7 @@ which is the recurrence for the root ζ̄ = ζ^{−1}. And c_{j+N} = (−1)^N ζ
 | e(1/12), e(5/12) | −1 | φ·e(−5/12), φ·e(−1/12) |
 | e(1/14), e(3/14), e(5/14) | 1 | e(2/7)/φ, e(−1/7)/φ, e(3/7)/φ |
 
-*Remarks.* 1. The ratios r_k = λ_{k+1}/λ_k satisfy 1 + r_k = ζ^{1+k}·r_k·r_{k+1}, the recurrence of the tails of the Rogers–Ramanujan continued fraction at q = ζ. Schur (1917) evaluated that continued fraction at roots of unity: it converges exactly for 5 ∤ N, to a root of unity times φ^{±1} with the sign given by (N/5) (**classical**, from memory; not looked up, and the exact form of his statement was not compared). (a) and (b) are what one expects from it. A proof from the series was not found here: (iii) and the determinant do not fix |ρ|.
+*Remarks.* 1. The ratios r_k = λ_{k+1}/λ_k satisfy 1 + r_k = ζ^{1+k}·r_k·r_{k+1}, the recurrence of the tails of the Rogers–Ramanujan continued fraction at q = ζ. Schur (1917) evaluated that continued fraction at roots of unity: it converges exactly for 5 ∤ N, to a root of unity times φ^{±1} with the sign given by (N/5) (**classical**, from memory; not looked up, and the exact form of his statement was not compared). (a) and (b) are what one expects from it. A proof from the series is in v170: Schur's polynomial identities (Lemma P88 of v107) give the matrix of the continued fraction at ζ, and Theorem 164 there has ρ(ζ) in closed form; Schur's theorem at the roots of even order follows (Corollary 37 of v170).
 
 2. With Theorem 161 of v168, (b) says: at a root of order divisible by 5, f₁ drops to a lower order for h ≡ ±1 mod 5, and f₀ for h ≡ ±2 mod 5 (exact for N ≤ 40).
 
@@ -139,7 +139,7 @@ log b_m − (k(mt)/t − dmt/2) lies in [−0.34, 0] for all m (the bound is [�
 ## 5. Open
 
 1. A check of this addendum by the second instance.
-2. Observation M46: a proof (Schur's theorem, to be looked up and compared), and the N-th root of unity in ρ(ζ) as a function of h and N.
+2. Observation M46 is proved in v170 (Theorem 164), with ρ(ζ) in closed form: −φ·ζ^{(N−2)/10}, −ζ^{−(N+1)/5}/φ, −ζ^{(N−1)/5}/φ, −φ·ζ^{−(N+2)/10} for N ≡ 2, 4, 6, 8 mod 10.
 3. The class of d1151 at q = −1 (exponent 1/24): the terms of the double sum have the maximum e^{π²/(24t)} at q^m = q^n = 2^{−1/2}, so the method of v167 should apply in two variables. A first count of the four residue classes mod 2 gives the factor 1 − ε_d r − ε_e r − ε_dε_e r² with r = 1 + √2 and ε_d = (−1)^{d/2}, which is 0 for d1243 = 𝔉(2, 2): there the leading term cancels (not worked out).
 4. The fourth class at the roots of odd order N > 1.
 5. The size of f₀ or f₁ at a root with 5 | N where it drops out.

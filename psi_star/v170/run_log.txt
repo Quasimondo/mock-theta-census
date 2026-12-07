@@ -1,0 +1,13 @@
+Part 1. Exact, all primitive roots of even order N <= 60
+   373 roots: [N; c] at zeta is 1 for c = 0, N and 0 for 0 < c < N                                      ok
+   S_N = [[D_{N+1}, D_N], [e_{N+1}, e_N]]; det = -1, trace = 1                                          ok
+   D_{N+1}, e_{N+1} = (0, zeta^{(N-2)/10}), (1, zeta^{-(N+1)/5}), (1, zeta^{(N-1)/5}), (0, zeta^{-(N+2)/10}) for N = 2, 4, 6, 8 mod 10 ok
+   N = 0 mod 10: D_{N+1} = zeta^{N/10} + zeta^{-N/10}, e_{N+1} = 0, D_N = 0 (T is diagonal); D_{N+1} = phi iff h = +-1 mod 5 iff Lambda_2 = 0 ok
+   5 does not divide N: Lambda_2/Lambda_0 = -e_{N+1}/(D_{N+1} + 1/phi) (floats), modulus phi^{-(N/5)}   ok
+   5 does not divide N: (D_{N+1} + 1/phi)/e_{N+1} equals Schur's value lam zeta^{(1 - lam sigma N)/5} phi^lam, exactly ok
+   5 | N: an approximant equals the repelling fixed point (f_{N-2} = 0 or f_{N-1} = infinity)           ok
+   5 does not divide N: no approximant f_j, j < N, is the repelling fixed point (floats)                ok
+   number of roots by N mod 10: 0: 72, 2: 67, 4: 70, 6: 80, 8: 84
+Part 2. The continued fraction K(zeta) evaluated directly (floats)
+   5 does not divide N <= 40 (137 roots): the last N of 60 N approximants equal -Lambda_0/Lambda_2 within 3.9e-10 ok
+all checks passed: True  [2 s]
