@@ -52,7 +52,7 @@ So near q = −1 the function d259 is, to leading order, a constant times the fi
 
 ## 2. Remarks
 
-1. **The constant.** 3 + √5 = 2φ² with φ the golden ratio is a guess from four digits. The heuristic of §0 predicts a constant: the value of the factor σ_{n+1} at the saddle point of the series of f₀, where q^n tends to a number of the golden-ratio field. It was not derived.
+1. **The constant.** 3 + √5 = 2φ² with φ the golden ratio is a guess from four digits. The heuristic of §0 predicts a constant: the value of the factor σ_{n+1} at the saddle point of the series of f₀, where q^n tends to a number of the golden-ratio field. It was not derived. Numerically X = 2(f₀ − f₁)·(1 + O(t)) and f₁/f₀ → −φ, which gives 2(1 + φ) = 2φ² (Observation M43 of v165).
 
 2. **The census exponent.** With the normalisation of the census, an exponent κ at a root of order m means growth e^{4π²κ/(m²t)}; for m = 2 and κ = 1/60 this is e^{π²/(60t)}, as found here.
 

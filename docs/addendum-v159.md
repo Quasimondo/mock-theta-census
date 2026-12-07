@@ -21,7 +21,7 @@ with s₁, s₂ = ±1, a ≡ d and c ≡ e mod 2 (so E is an integer), and each 
        f°(ζ) = g₁·g₂·Σ_{0≤r,s<N} s₁^r s₂^s ζ^{E(r,s)} F₁(r) F₂(s),        g = 1/(1 − s/2) for a factor 1/(−q).
 
    For a factor (−q) the sum over the periods is Σ_k (2s)^k, which diverges; f°(ζ) is defined by the same formula with g = 1/(1 − 2s).
-2. **Observation M39 (verified; §2).** f°(ζ) is the radial limit of f at ζ: for d1151, d429, d2613, d3711 (two factors 1/(−q)) and for d900 (one factor (−q), the regularised value), at the roots of order 3, 5, 7, with relative differences between 4·10⁻⁹ and 7·10⁻⁴ after extrapolation. One value costs O(N²) operations: a second for N = 400, against 25 minutes for a probe of the census.
+2. **Observation M39 (verified here; proved in part: for two factors 1/(−q) it is Theorem 156 of v165; §2).** f°(ζ) is the radial limit of f at ζ: for d1151, d429, d2613, d3711 (two factors 1/(−q)) and for d900 (one factor (−q), the regularised value), at the roots of order 3, 5, 7, with relative differences between 4·10⁻⁹ and 7·10⁻⁴ after extrapolation. One value costs O(N²) operations: a second for N = 400, against 25 minutes for a probe of the census.
 3. **Observation M40 (the volume rule; verified; §4).** For each of the 254 functions of quantum type with these factors,
 
        log|f°(e^{2πi/N})| = (Vol/2π)·N + β·log N + O(1)     (N odd, N → ∞),
@@ -48,13 +48,13 @@ So the class "quantum type" of the rank-2 census consists, as far as it is of si
 
 For a factor (−q)_m the term at Nk + r is (2s₁)^k times the term at r, and the series diverges at ζ. f°(ζ) takes Σ_k (2s)^k = 1/(1 − 2s), the value of the geometric series by continuation (1/3 for s = −1, −1 for s = 1).
 
-The lemma is a statement about the series at the point ζ. It does not say that f(ρζ) → f°(ζ) for ρ → 1: the double series is not a power series in ρ, and Abel's theorem does not apply to it. That is Observation M39.
+The lemma is a statement about the series at the point ζ. It does not say that f(ρζ) → f°(ζ) for ρ → 1: the double series is not a power series in ρ, and Abel's theorem does not apply to it. That is Observation M39, and for two factors 1/(−q) Theorem 156 of v165.
 
 ---
 
 ## 2. The radial limit
 
-**Observation M39 (verified).** For a function of the census with factors 1/(−q), (−q) that is bounded on the radius at a root ζ of odd order, lim_{ρ→1} f(ρζ) = f°(ζ).
+**Observation M39 (verified here; proved in part: for two factors 1/(−q) it is Theorem 156 of v165, which also shows that such a function is bounded on every radius of odd order).** For a function of the census with factors 1/(−q), (−q) that is bounded on the radius at a root ζ of odd order, lim_{ρ→1} f(ρζ) = f°(ζ).
 
 Checked (`rootval.py`): f(ρζ) by direct summation at 1 − ρ = 8, 4, 2, 1·10⁻⁴, three Richardson steps, against f°(ζ).
 
@@ -169,7 +169,7 @@ The scripts read `census2/cands2.json` and `census2/results/report2.json` and ch
 ## 7. Open
 
 1. A check of this addendum by the second instance.
-2. A proof of Observation M39 (dominated convergence along the radius, or a transformation of the double sum).
+2. A proof of Observation M39 for a factor (−q), where f° is the regularised value. For two factors 1/(−q) it is Theorem 156 of v165 (dominated convergence along the radius).
 3. A proof of the volume rule for one class, for example d2613 or d429 (the tribonacci polynomial).
 4. Are the 24 classes families in the sense of the z-family: is there an exact formula with state integrals in two variables, and a law under the modular group?
 5. The 16 functions of quantum type with factors 1/(q; q) (two of them with the coupling factor). The same test for the functions of the other classes of the census with factors 1/(−q), (−q) is made in v160 (Observation M41): the rule holds for all 916, and the 24 functions without a saddle of non-zero volume are four complete classes, among them that of d1151.

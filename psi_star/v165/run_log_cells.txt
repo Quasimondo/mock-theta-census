@@ -1,0 +1,6 @@
+functions with two factors 1/(-q), no coupling factor: 300 {'R type': 158, 'neither': 15, 'quantum type': 126, 'mock': 1}
+all forms positive definite, cells matched to roots: True
+cells by parity of the order and type: {('even', 'E'): 12, ('even', 'Q'): 1512, ('even', 'R'): 211, ('even', 'X'): 29, ('odd', 'Q'): 1525}
+cells at odd order, by order: {1: 300, 3: 281, 5: 563, 7: 381}
+every cell at a root of odd order is Q: True
+all checks passed: True [0 s]

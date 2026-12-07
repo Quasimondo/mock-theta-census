@@ -48,7 +48,7 @@ d459 (1, −1, 3; −, +; 1/(−q), (−q)): the three-point fit gives 1.3625 ag
 
 The smallest fitted 2πc among the 892 functions with a saddle volume is 0.7915, so the two cases are far apart.
 
-**What f° is in the other classes.** For a function that is unbounded on the radius at a root of odd order, f°(ζ) is not its radial limit. This is the case at q → 1 for the class "neither" (cell X there), and for two factors (−q), where the series diverges at ζ and f° is the regularised value. The observation is about f°. The radial statement (Observation M39 of v159) is claimed only where the census finds the function bounded on that radius; for the three classes of §2 with two factors 1/(−q) this is so at the roots of orders 1, 3, 5.
+**What f° is in the other classes.** For a function that is unbounded on the radius at a root of odd order, f°(ζ) is not its radial limit. This is the case at q → 1 for the class "neither" (cell X there), and for two factors (−q), where the series diverges at ζ and f° is the regularised value. The observation is about f°. The radial statement (Observation M39 of v159) is claimed only where the census finds the function bounded on that radius; for the three classes of §2 with two factors 1/(−q) this is so at the roots of orders 1, 3, 5. For two factors 1/(−q) and a positive definite form the radial statement is proved at every root of odd order (Theorem 156 of v165).
 
 ---
 
