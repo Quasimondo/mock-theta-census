@@ -87,6 +87,14 @@ P2 = Phi(2, 4)
 lhs = add(G(4, 4), sc(-1, shift(G(4, 4), 3)))
 r = same(lhs, add(sc(4, P2), sc(4, f1), sc(-4, ONE), sc(-1, X), sc(-2, G(2, 4)))); ok &= r
 print('   d1328: (1 - q^3) F(4, 4) = 4 Phi(q^2) + 4 f1 - 4 - F(2, 2) - 2 F(2, 4), with q Phi(q^2) = f0 + f1 - 2:', r)
+# the compact form (5) of the note of ChatGPT (7 Dec):  D = (1 + q) F(2, 2) + 2 q (1 - q) F(2, 4) - 4 (f1 - 1)
+G24 = G(2, 4)
+rhs = add(X, shift(X, 1), sc(2, shift(G24, 1)), sc(-2, shift(G24, 2)), sc(-4, f1), sc(4, ONE))
+r = same(D, rhs); ok &= r; print('   D = (1 + q) F(2, 2) + 2 q (1 - q) F(2, 4) - 4 (f1 - 1):', r)
+# Lemma P157: the saddle points of the class: x + y + 1 = 0, 2 x^2 + 2 x + 1 = 0, y the complex conjugate of x
+x = complex(-0.5, 0.5); y = x.conjugate()
+r = abs(x*x/y - (1 + x)) < 1e-14 and abs(y*y/x - (1 + y)) < 1e-14; ok &= r
+print('   x = (-1 + i)/2, y = conj(x) solve x^2/y = 1 + x, y^2/x = 1 + y:', r)
 # the two generators D and F(2, 2) are not related by polynomials of low degree modulo f0, f1, 1 (a search, not a proof)
 from flint import fmpz_mat
 def rank_test(gens, deg):

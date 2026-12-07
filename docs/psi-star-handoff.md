@@ -1117,7 +1117,8 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Other classes without saddle volume: single sums Phi_{2,+} (f0, f1 again) and Phi_{1,+-}(d); Phi_{1,+}(1) = sum q^{m(m+1)/2}/(-q)_m = sigma(q) of Andrews-Dyson-Hickerson (from memory; coefficients 1, 1, -1, 2, -2, 1, 0, 1, -2), Phi_{1,-}(1) = 1 - q + q^2 - q^5 + q^7 - q^12 + ... (pentagonal numbers). Their reduction to generators is not made.
 - Did not work: the reduction test (0 of 24).
 - Open: what is d1243 (diagonal method of docs/d1151-identity.md); generators of the other three classes; the same for one class with saddle volume; the relation for a factor (-q)_m is not written; no literature search (in particular for F(-2,2) = 2 f1).
-- Next free numbers: addendum v162, Theorem 153, Lemma P157, Observation M42, Corollary 33.
+- Note of ChatGPT (7 Dec, passed on by the user, written in parallel): finds (R1) for the class of d1151 and the lines for d1201, d1268 and (R1) at (0,0) independently, all correct (checked against Corollary 32 and to q^160); new there and taken over in v161 with credit: the compact identity D = (1+q) X + 2q(1-q) F(2,4) - 4(f1 - 1) (Corollary 32 (f)), and the exact reason for the zero volume (Lemma P157: product of the two saddle equations gives x + y + 1 = 0, then 2x^2 + 2x + 1 = 0, y = conj(x), D(conj z) = -D(z)). No slip found. Its proposed next step, an Appell-Lerch form of d1243 or d1268, is unlikely in view of the reduction test (0 of 24) and of D = theta_4 f + 4R. Literature leads from it, not read: Lovejoy-Osburn arXiv:1502.00387 and arXiv:1204.2431.
+- Next free numbers: addendum v162, Theorem 153, Lemma P158, Observation M42, Corollary 33.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

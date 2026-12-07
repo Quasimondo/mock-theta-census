@@ -2,7 +2,7 @@
 
 Session of 7 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v160.md`. Task: open item 2 of v160: the reduction test of `census2/reduce_shifted.py` on the functions without a saddle of non-zero volume.
 
-Not yet checked by the second instance.
+Not yet checked by the second instance. A note of ChatGPT of the same day (passed on by Mario Klingemann, written without knowledge of this addendum) found the relation (R1) for the class of d1151 and the identities of Corollary 32 independently; it was checked here, and two things from it are taken over with credit: the compact identity of Corollary 32 (f) and the argument of Lemma P157. No error was found in it.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **verified** (exactly, to the stated order), **from memory**.
 
@@ -32,8 +32,9 @@ These are Laurent series in q with integer coefficients. In the class (2, −1, 
        d1268:   (1 − q)·q·𝔉(2, 4) = 2f₀ + 2f₁ − 4 − q·𝔉(0, 4),
        d1328:   (1 − q³)·𝔉(4, 4) = 4Φ(4) + 4f₁ − 4 − X − 2·𝔉(2, 4),     q·Φ(4) = f₀ + f₁ − 2.
 
-   So the five functions of R type in the class of the mock candidate are combinations of d1151, of one more function d1243, of the fifth-order mock theta functions f₀, f₁, and of 1.
-4. **What this says about "R type".** In this class the census verdict "rational exponent, law not exact" has a reason: the relatives are d1151 and d1243 with fifth-order functions added. With `docs/d1151-identity.md` (D = θ₄·f + 4R, f the third-order function), the class mixes a third-order and two fifth-order mock theta functions.
+   So the five functions of R type in the class of the mock candidate are combinations of d1151, of one more function d1243, of the fifth-order mock theta functions f₀, f₁, and of 1. In a form without f₀ (ChatGPT): d1151 = (1 + q)·d1243 + 2q(1 − q)·d1268 − 4(f₁ − 1).
+4. **Lemma P157 (proved; argument of ChatGPT; §3).** The saddle-point equations of the class of d1151 have exactly the solutions x = (−1 ± i)/2, y = x̄ in two variables, and real solutions in one variable, so every saddle volume is 0. This proves what `saddles.py` found numerically in v159.
+5. **What this says about "R type".** In this class the census verdict "rational exponent, law not exact" has a reason: the relatives are d1151 and d1243 with fifth-order functions added. With `docs/d1151-identity.md` (D = θ₄·f + 4R, f the third-order function), the class mixes a third-order and two fifth-order mock theta functions.
 
 Not done: the same reduction for the other three classes (their single sums include, from memory, the function σ of Andrews, Dyson and Hickerson); what d1243 is.
 
@@ -80,6 +81,12 @@ A relation of the same kind holds for a factor (−q)_m, from (−q)_m = (1 + q^
 
 Verified exactly to q¹⁶⁰ (`family.py`, part 2), each line separately.
 
+**(f) The compact form (ChatGPT; proved, given the lines above).** D = (1 + q)·X + 2q(1 − q)·𝔉(2, 4) − 4(f₁ − 1). *Proof.* By the line for d1268, q𝔉(0, 4) = 2(f₀ + f₁ − 2) − q(1 − q)𝔉(2, 4); by the line for d1201, 𝔉(0, 2) = 2f₁ + q𝔉(0, 4) − X; put both into (R1) at (0, 0) in the form D + 𝔉(0, 2) = 2f₀ + qX + q(1 − q)𝔉(2, 4). ∎ Verified to q¹⁶⁰.
+
+**Lemma P157 (proved; argument of ChatGPT).** For a = c = 2, b = −1, s₁ = s₂ = 1, ε₁ = ε₂ = 1: (i) the solutions of x²/y = 1 + x, y²/x = 1 + y with xy ≠ 0 are x = (−1 ± i)/2, y = x̄, and D(−x) + D(−y) = 0; (ii) the solutions of x² = 1 + x are real, and D vanishes on the real line.
+
+*Proof.* The product of the two equations is xy = (1 + x)(1 + y), that is x + y + 1 = 0. With y = −1 − x the first equation is x² = −(1 + x)², that is 2x² + 2x + 1 = 0, and then y = −1 − x = x̄. D(z̄) = −D(z), so D(−x) + D(−x̄) = 0. ∎
+
 **Two generators (verified, a search).** D, X, f₀, f₁, 1 satisfy no relation with polynomial coefficients of degree ≤ 6 (rank 35 of 35 on 151 coefficients). The saddle-point equations of the class have two solutions with x ≠ 0 (2x² + 2x + 1 = 0), which fits a module of rank 2 over the single sums (interpretation).
 
 ---
@@ -90,7 +97,7 @@ Verified exactly to q¹⁶⁰ (`family.py`, part 2), each line separately.
 
    | # | What was tried | Test and outcome | What it means |
    | --- | --- | --- | --- |
-   | (i) | The 24 functions as multiplier times a combination of Appell–Lerch pieces, partial theta functions and the known series. | 0 of 24, with all controls found. | They are not classical mock theta functions in this sense. For the class of d1151 the reason is visible: D = θ₄·f + 4R has a product of a theta function and a mock theta function and a sum of theta tails, neither of which is in such a span. |
+   | (i) | The 24 functions as multiplier times a combination of Appell–Lerch pieces, partial theta functions and the known series. (The note of ChatGPT proposes as its next step an Appell–Lerch representation of d1243 or d1268; this test is the reason to expect a mixed form as for d1151 instead.) | 0 of 24, with all controls found. | They are not classical mock theta functions in this sense. For the class of d1151 the reason is visible: D = θ₄·f + 4R has a product of a theta function and a mock theta function and a sum of theta tails, neither of which is in such a span. |
 
 2. **The other three classes.** Lemma P156 applies to the two classes with two factors 1/(−q). Their single sums are Φ_{2,+}(e), again f₀, f₁ and their relatives, and Φ_{1,±}(d): Φ_{1,+}(1) = Σ q^{m(m+1)/2}/(−q)_m = 1 + q − q² + 2q³ − 2q⁴ + q⁵ + q⁷ − 2q⁸ + … is, from memory, the function σ(q) of Andrews, Dyson and Hickerson, and Φ_{1,−}(1) = Σ (−1)^m q^{m(m+1)/2}/(−q)_m = 1 − q + q² − q⁵ + q⁷ − q¹² + q¹⁵ − … has its non-zero coefficients at the pentagonal numbers (`family.py`, part 3). The reduction of these classes to generators was not made.
 
@@ -106,7 +113,7 @@ Verified exactly to q¹⁶⁰ (`family.py`, part 2), each line separately.
 2. What is d1243 = Σ q^{m²−mn+n²+m+n}/((−q)_m(−q)_n)? The method of `docs/d1151-identity.md` (diagonals m = n + d) should apply.
 3. The generators of the other three classes without saddle volume, and whether σ(q) enters with a non-zero coefficient.
 4. The same for one class with saddle volume: generators, and an exact formula.
-5. No search of the literature was made.
+5. No search of the literature was made. Leads from the note of ChatGPT, not read: J. Lovejoy, R. Osburn, *Mock theta double sums*, Glasgow Math. J. 59 (2017), arXiv:1502.00387, and their earlier *q-hypergeometric double sums as mock theta functions*, arXiv:1204.2431 (double sums from Bailey pairs that are mock theta functions, with identities to classical ones; whether sums of the present shape occur there is not known).
 
 ## Scripts
 
