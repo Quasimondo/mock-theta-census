@@ -3,6 +3,9 @@
    (B) q^d T_d(j+1) + T_d(j) = T_{d-1}(j+1), 1 <= d <= 5, j = 0, 1                                 True
    f + 2 g + (1 - q) h = 4                                                                         True
    S_d = (-1)^d (f - 2 P_d), d <= 8 (docs/d1151-identity.md)                                       True
+   (7) T_r(s) + T_{r+1}(s) = 2/(-q)_r - (1 - q^s) q^{r+1} T_{r+1}(s+1), r <= 4, s <= 3             True
+   (8) (q^{r+s-1} - q^r) T_r(s) = T_r(s-2) + (1 + q^r) T_r(s-1) - 2/(-q)_{r-1}, 1 <= r <= 4, s = 2, 3, 4 True
+       the same with -1 in place of -2/(-q)_{r-1} (as in the note) is false for r = 1, 2, s = 2    True
 2. Theorem 153
    (a) X = T_0(2) + 2 sum_{d>=1} q^{d^2+d} T_d(2)                                                  True
    (b) T_d(1) = sum_{i>d} q^{(i-d-1)(i+d)/2} S_i, d <= 6                                           True
@@ -13,4 +16,4 @@
    largest |coefficient| of Theta below q^200: 8
    Theta - 4 psi(q) theta_p (the coefficient of f when g is kept, with coefficient -4 psi(q)): [-3, -2, 2, -4, 2, 0, -6, 4, 0, -2, -4, 4, 2, -4, 0, -4, 6, 0, -4, 0, -2, 0, 4, 0, -4]  largest |coefficient|: 12
    R = [0, 0, 2, -3, 0, 1, 0, -1, 2, 2, 0, -8, 5, -2, 3, -2, 2, -2, 1, 0, 4, -1, -1, -5, -1]
-all checks passed: True  [4 s]
+all checks passed: True  [5 s]

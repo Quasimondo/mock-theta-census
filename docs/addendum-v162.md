@@ -2,7 +2,7 @@
 
 Session of 7 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v161.md`. Task: open item 2 of v161: what is d1243, by the method of `docs/d1151-identity.md`.
 
-Not yet checked by the second instance.
+Not yet checked by the second instance. A note of ChatGPT of the same day (passed on by Mario Klingemann, written in parallel) has the diagonal form (a) and two relations of the sums T_d(j); it is checked in §2, Remark 5: one relation is correct, the other has a wrong boundary term. The note stops before T_d(1); part (b) of the theorem is the step it asks for.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **verified** (exactly, to the stated order), **interpretation**.
 
@@ -71,6 +71,8 @@ Verified exactly to q²⁰⁰ (`psi_star/v162/d1243.py`): (A), (B), (U), S_d = (
 3. **The census verdict.** d1243 is of R type with the exponent 1/24 at the roots of orders 2 and 4 (v160). The exponent is that of f, as the formula shows. A statement about the exact law of (1 − q)X would need the behaviour of Θ at these roots, which is not studied here.
 
 4. With Corollary 32 of v161, every census member of the class of d1151 is now written by f (third order), f₀, f₁ (fifth order), the theta function θ₄, the cone sum Θ, and sums of tails.
+
+5. **A note of ChatGPT (7 Dec), checked.** Its (6) is part (a). Its (7), T_r(s) + T_{r+1}(s) = 2/(−q)_r − (1 − q^s)·q^{r+1}·T_{r+1}(s + 1), is correct (verified to q²⁰⁰ for r ≤ 4, s ≤ 3; it follows from (A) and (B)). Its (8), (q^{r+s−1} − q^r)·T_r(s) = T_r(s − 2) − 1 + (1 + q^r)·T_r(s − 1), is not correct: the term −1 must be −2/(−q)_{r−1} for r ≥ 1 (and −4 for r = 0); the two agree only in the constant term for r = 1. With this correction and (B), its (9) is the relation used in the proof of (c). The note names T_r(1) as the object to attack and does not have (b).
 
 ---
 

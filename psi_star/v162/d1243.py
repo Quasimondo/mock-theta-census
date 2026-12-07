@@ -47,6 +47,13 @@ check('f + 2 g + (1 - q) h = 4', add(f, sc(2, g), h, sc(-1, sh(h, 1))) == sc(4, 
 P = [[0]*L]                                             # P[i] = sum_{k<i} (-1)^k/(-q)_k
 for k in range(K - 1): P.append(add(P[-1], sc((-1)**k, IP[k])))
 check('S_d = (-1)^d (f - 2 P_d), d <= 8 (docs/d1151-identity.md)', all(T(d, 0) == sc((-1)**d, add(f, sc(-2, P[d]))) for d in range(9)))
+# two relations from a note of ChatGPT (7 Dec): (7) as stated; (8) with the boundary term corrected (the note has -1)
+check('(7) T_r(s) + T_{r+1}(s) = 2/(-q)_r - (1 - q^s) q^{r+1} T_{r+1}(s+1), r <= 4, s <= 3',
+      all(add(T(r, s), T(r + 1, s)) == add(sc(2, IP[r]), sc(-1, sh(T(r + 1, s + 1), r + 1)), sh(T(r + 1, s + 1), r + 1 + s)) for r in range(5) for s in range(4)))
+check('(8) (q^{r+s-1} - q^r) T_r(s) = T_r(s-2) + (1 + q^r) T_r(s-1) - 2/(-q)_{r-1}, 1 <= r <= 4, s = 2, 3, 4',
+      all(add(sh(T(r, s), r + s - 1), sc(-1, sh(T(r, s), r))) == add(T(r, s - 2), T(r, s - 1), sh(T(r, s - 1), r), sc(-2, IP[r - 1])) for r in range(1, 5) for s in (2, 3, 4)))
+check('    the same with -1 in place of -2/(-q)_{r-1} (as in the note) is false for r = 1, 2, s = 2',
+      all(add(sh(T(r, 2), r + 1), sc(-1, sh(T(r, 2), r))) != add(T(r, 0), T(r, 1), sh(T(r, 1), r), sc(-1, ONE)) for r in (1, 2)))
 print('2. Theorem 153')
 Xd = T(0, 2)
 for d in range(1, K):
