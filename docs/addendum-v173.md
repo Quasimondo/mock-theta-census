@@ -86,7 +86,7 @@ By class of the census:
 | neither (361) | 14 | 181 | 166 | |
 | quantum type (254) | | | 5 | 249 |
 
-*Remarks.* 1. The rule at q = 1 has a simple reason, which is a proof for the functions that attain the bound (Theorem 168, and Theorem 169 of v174) and a heuristic for the others: at a maximiser in the interior, consecutive terms have the ratio 1, so a sign (−1)^m on that variable cancels the leading term; at a maximiser on the boundary u = 0 the terms fall off geometrically (ratio e^{−bv}/2 for a factor 1/(−q)_m), and a sign changes the sum Σ r^m = 1/(1 − r) to 1/(1 + r), which is not 0. A variable with (−q)_m has its maximiser in the interior, one with 1/(−q)_m on the boundary at q = 1.
+*Remarks.* 1. The rule at q = 1 has a simple reason, which is a proof for the functions that attain the bound (Theorem 168, and Theorem 169 of v174) and for the others (Theorems 175 to 177 of v176): at a maximiser in the interior, consecutive terms have the ratio 1, so a sign (−1)^m on that variable cancels the leading term; at a maximiser on the boundary u = 0 the terms fall off geometrically (ratio e^{−bv}/2 for a factor 1/(−q)_m), and a sign changes the sum Σ r^m = 1/(1 − r) to 1/(1 + r), which is not 0. A variable with (−q)_m has its maximiser in the interior, one with 1/(−q)_m on the boundary at q = 1.
 
 2. So half of the class "neither" is not irregular: these functions grow with an exponent that is a dilogarithm value at an algebraic number and not a rational number, and the census, which fits rational exponents, could not name it. The equations y^c(1 + y) = 1 and y³ + y = 1 are of the kind of Nahm's equations. That these three values are not rational multiples of π² is not proved here; they have no rational form with denominator up to 480.
 
@@ -98,7 +98,7 @@ By class of the census:
 
 1. A check of this addendum by the second instance.
 2. That the bound is attained in the classes of the table is proved in v174: at q = 1 for all 228 functions (Theorem 169 there, with Theorem 168), at even order with explicit constants (Theorems 170, 171 there), which are not 0 at q = −1 for 93 of the 96 functions. Open there: the zeros of the constants and their non-vanishing at the higher even orders.
-3. The 166 functions of the class "neither" and the 172 of R type that grow below the bound: the next maximum after the cancellation (for two factors (−q) with a sign, 194 functions at q = 1).
+3. The functions that grow below the bound. At q = 1 this is done in v176: for the 194 functions with two factors (−q) and a sign (among them the 166 of the class "neither") the exponent is the maximum of the termwise exponent on the boundary, where the variable with the sign is absent (Theorem 176 there). Open: the functions of R type below the bound at the roots of even order.
 4. The same survey for the functions with a factor 1/(q)_n or the coupling factor 1/(q)_{m+n} (the other 3,927 functions of the census), where the terms have poles at every root.
 
 ## Scripts

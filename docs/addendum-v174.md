@@ -259,7 +259,7 @@ The sum over m was cut at m = 30N, where the terms are below 10⁻¹³·|E|. The
 1. A check of this addendum by the second instance.
 2. For the form (2, −1, 2), v175 has the constants in closed form, the two families of zeros for every N, and d1243 at q = −1 (Theorems 172 to 174 there). Open: the order t at the zeros of the sign twist with its coefficient (M50 (b)), and whether there are further zeros for N > 120.
 3. Ξ_f(ζ) ≠ 0 for the classes (2, 1, 2) and the non-vanishing of the constants of Theorem 171, for all even N (checked for N ≤ 20). For d1151 itself it is proved (Theorem 173 (i) of v175).
-4. Open items 3 and 4 of v173: the 166 + 172 functions that grow below the bound, and the functions with a factor 1/(q)_n or the coupling factor.
+4. Open items 3 and 4 of v173: the functions that grow below the bound (at q = 1 done in v176; open at the roots of even order), and the functions with a factor 1/(q)_n or the coupling factor.
 5. An asymptotic formula for ψ^{(c,e)} and E₂ themselves (the saddle point with its prefactor), which would turn the limits of Theorems 169, 170 into asymptotic formulas for f.
 
 ## Scripts
