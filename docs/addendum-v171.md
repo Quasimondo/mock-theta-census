@@ -26,9 +26,9 @@ Notation. 𝔉(d, e) = Σ_{m,n≥0} q^{m²−mn+n²+(dm+en)/2}/((−q)_m(−q)_n
        d1176/d1151 → −1/2,   d1201/d1151 → 1/2,   d1243/d1151 → 0,   d1268/d1151 → −1/4,   d1328/d1151 → 1/4,
 
    and the exponent 1/24 is proved there for the five functions other than d1243.
-4. **Observation M47 (verified; §4).** (a) At q = −e^{−t}: d1243/d1151 = t/4 + O(t²) (0.2525·t, 0.2513·t, 0.2506·t at t = 0.01, 0.005, 0.0025). (b) For the primitive roots of even order N ≤ 20 the only zero among the constants of the six functions is Ξ_{2,2}(−1) = 0. (c) Numerically the six functions agree with their constants at ζ = −1, i, e(1/6) to between 2·10⁻⁷ and 9·10⁻⁶ after extrapolation.
+4. **Observation M47 (verified here; proved in part: the limit d1243/(t·d1151) → 1/4 of (a) is Theorem 174 of v175, and the zero of (b) belongs to the families of Theorem 173 there, which are all zeros for N ≤ 120; §4).** (a) At q = −e^{−t}: d1243/d1151 = t/4 + O(t²) (0.2525·t, 0.2513·t, 0.2506·t at t = 0.01, 0.005, 0.0025). (b) For the primitive roots of even order N ≤ 20 the only zero among the constants of the six functions is Ξ_{2,2}(−1) = 0. (c) Numerically the six functions agree with their constants at ζ = −1, i, e(1/6) to between 2·10⁻⁷ and 9·10⁻⁶ after extrapolation.
 
-With v166 to v170 this covers all four classes without saddle volume (v160) at the roots where they grow: the exponents of the census are proved, with leading constants, for 23 of the 24 functions at q = −1 or q = 1; for d1243 at q = −1 the leading term cancels and the exponent 1/24 is an upper bound here. Theorem 170 of v174 is Theorem 165 for every form with even d, e and all signs (the sign twist of this class, and the classes (2, 1, 2)); Observation M50 there describes the zeros of Ξ as a function of (d, e) mod 2N.
+With v166 to v170 this covers all four classes without saddle volume (v160) at the roots where they grow: the exponents of the census are proved, with leading constants, for 23 of the 24 functions at q = −1 or q = 1; for d1243 at q = −1 the leading term cancels, and the next term, (t/4)·d1151 with the same exponent 1/24, is Theorem 174 of v175. So all 24 are done. v175 also gives every Ξ_{d,e}(ζ) as an explicit multiple of Ξ_{0,0}(ζ) ≠ 0. Theorem 170 of v174 is Theorem 165 for every form with even d, e and all signs (the sign twist of this class, and the classes (2, 1, 2)); Observation M50 there describes the zeros of Ξ as a function of (d, e) mod 2N.
 
 ---
 
@@ -93,7 +93,7 @@ At ζ = i and ζ = e(1/6) (t = 0.002, 0.001, 0.0005) the six functions agree wit
 
 ## 4. d1243 at q = −1
 
-**Observation M47 (verified).** The statement of §0 item 4.
+**Observation M47 (verified here; proved in part: Theorems 173, 174 of v175).** The statement of §0 item 4.
 
 d1243/d1151 = 0.002525, 0.001256, 0.000627 at t = 0.01, 0.005, 0.0025; divided by t: 0.2525, 0.2513, 0.2506; the order in t between consecutive values is 1.007 and 1.004. So d1243 ≈ (t/4)·d1151 at q = −1, and the exponent of d1243 is 1/24 there too, with one more power of t; this is the census cell (d1243 at e(1/2): exponent 1/24). It is not proved: the theorem gives the limit of the ratio, here 0, and not the next term.
 
@@ -124,8 +124,8 @@ The census has 20 cells of these six functions at roots of even order (d1151 at 
 ## 5. Open
 
 1. A check of this addendum by the second instance.
-2. d1243 at q = −1: a proof of d1243/d1151 = t/4 + O(t²). Either the second-order terms of the argument of §2 (the first moments of the terms in the window), or Θ and R of v162 at q = −1.
-3. Whether Ξ_{d,e}(ζ) ≠ 0 for all even N (apart from Ξ_{2,2}(−1)), and a closed form; the role of 1 + √2 suggests ℚ(ζ, √2) and a monodromy as in v169, v170, now for a recurrence in two indices.
+2. d1243 at q = −1: the limit d1243/(t·d1151) → 1/4 is Theorem 174 of v175, from an exact identity with two coefficients that vanish at q = −1. Open: the error term O(t²), which needs the rate of convergence in Theorem 165.
+3. Ξ_{0,0}(ζ) ≠ 0 for all even N and a closed form of every Ξ_{d,e}(ζ), in ℚ(ζ, 2^{1/N}), are Theorem 173 of v175. Open: Ξ_{d,e}(ζ) ≠ 0 for the other five members at all even N (exact for N ≤ 120, Observation M51 there).
 4. The roots of odd order: the three classes with two factors 1/(−q) are bounded there (Theorem 156 of v165); the fourth class, with (−q)_m, grows like e^{π²/(60N²t)} (Theorem 166 of v172).
 
 ## Scripts

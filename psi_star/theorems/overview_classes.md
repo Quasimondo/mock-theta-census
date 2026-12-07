@@ -1,8 +1,8 @@
 # The double sums of the rank-2 census without saddle volume: four classes, reduced to the third- and fifth-order mock theta functions at the roots of unity where they grow (v1)
 
-Consolidated from addenda v159–v163 and v165–v172 of this repository (7 Dec 2026). §0 was written by Claude Fable 5.2 for this document; Parts 1 to 8 are the proofs, taken unchanged from the addenda in logical order. The file is generated: `psi_star/theorems/assemble_classes.py`.
+Consolidated from addenda v159–v163, v165–v172 and v175 of this repository (7 Dec 2026). §0 was written by Claude Fable 5.2 for this document; Parts 1 to 9 are the proofs, taken unchanged from the addenda in logical order. The file is generated: `psi_star/theorems/assemble_classes.py`.
 
-**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked v159 to v171 with its own code and read the proofs; its notes stand at the top of those addenda ("Independent check"), and it found no gap. v172 (the end of Part 7) is not yet checked. The census itself (`census2/`) is the work of the second model.
+**Status.** Every proof below was written by one AI model. No statement has been verified by a mathematician. A second model (Claude Opus) rechecked v159 to v171 with its own code and read the proofs; its notes stand at the top of those addenda ("Independent check"), and it found no gap. v172 (the end of Part 7) and v175 (Part 9) are not yet checked. The census itself (`census2/`) is the work of the second model.
 
 **What this document is.** The rank-2 census of this repository lists 4,843 double sums Σ s₁^m s₂^n q^{E(m,n)} F₁(m)F₂(n) with factors (−q)_m^{±1} and classifies them by their growth at roots of unity. For 916 of them a saddle-point count predicts the growth at the roots of odd order by a hyperbolic volume; 24 functions have no such volume. They form four classes of six. This document says what these 24 functions are near the roots of unity where they grow: sums over the fifth-order mock theta functions f₀, f₁ (two classes), 2φ/√5 times ψ₁ or ψ₀/q at q = 1 (a third class), and functions governed by the third-order function f through d1151 = θ₄·f + 4R (the fourth). The method is elementary: bounds for the single terms, and a count of residue classes around the largest term. No modular transformation is used.
 
@@ -18,8 +18,8 @@ Consolidated from addenda v159–v163 and v165–v172 of this repository (7 Dec 
 - **Even order N (Theorems 158, 160, 161; proved).** At q = ζe^{−t} the terms of the fifth-order family are of size e^{π²/(15N²t)} at most, terms in one residue class mod N do not cancel, and Φ(e) divided by the residue class 0 of f₀ tends to a finite sum Λ_e(ζ). The two classes have the expansion in the weights (−q)_{j−1} with a proved error, and each member tends to an explicit constant.
 - **The limit of f₁/f₀ (Theorems 159, 162, 164; proved).** −φ at q = −1; in general −φ·ζ^{(N−2)/10}, −ζ^{−(N+1)/5}/φ, −ζ^{(N−1)/5}/φ, −φ·ζ^{−(N+2)/10} for N ≡ 2, 4, 6, 8 mod 10; for 5 | N one of f₀, f₁ drops to a lower order, f₁ for h ≡ ±1 and f₀ for h ≡ ±2 mod 5 (ζ = e(h/N)). The proof uses Schur's polynomial identities (Lemma P88 of v107); Schur's theorem on the Rogers–Ramanujan continued fraction at these roots is a by-product (Corollary 37).
 - **The class with (−q)_m (Corollary 36, Theorem 163; proved).** It is Σ_m q^{m(m+d)/2}(−q)_m Φ(e + 2m). At q = −1 it tends to f₀ times 1, −φ, 1/φ; at q = 1 it is 2φ/√5 times ψ_d = Σ q^{m(m+d)/2}(−q)_m, with ψ_d of size e^{π²/(60t)}. At a root of odd order N it grows like e^{π²/(60N²t)}, with an explicit constant Ω_{d,e}(ζ) (Theorem 166).
-- **The class of d1151 (Lemma P156, Corollary 32, Theorems 153, 165, Corollary 38; proved).** Its six members are combinations of d1151, d1243, f₀, f₁ and 1. At a root of even order the terms peak at q^m = q^n = 2^{−1/N} with the size e^{π²/(6N²t)}, and each member tends to an explicit constant; at q = −1 the proportions are 1, −1/2, 1/2, 0, −1/4, 1/4.
-- **The exponents of the census.** In its normalisation (growth e^{4π²κ/(N²t)} at a root of order N): κ = 1/60 for the classes (1, 1, 2) and (1, −1, 2) at even order, κ = 1/240 for the class with (−q)_m at odd order, κ = 1/24 for the class of d1151 at even order. These are proved, with the leading constant, for 23 of the 24 functions at q = −1 or q = 1. The exception is d1243 at q = −1, where the leading term cancels; numerically d1243 ≈ (t/4)·d1151 there (Observation M47).
+- **The class of d1151 (Lemma P156, Corollary 32, Theorems 153, 165, Corollary 38; proved).** Its six members are combinations of d1151, d1243, f₀, f₁ and 1. At a root of even order the terms peak at q^m = q^n = 2^{−1/N} with the size e^{π²/(6N²t)}, and each member tends to an explicit constant; at q = −1 the proportions are 1, −1/2, 1/2, 0, −1/4, 1/4. Every member of weight d + e ≤ 0 is an explicit Laurent polynomial times d1151 plus fifth-order functions; so all constants are explicit multiples of the constant of d1151, which is never 0 and has a closed form in ℚ(ζ, 2^{1/N}) (Lemma P169, Theorems 172, 173; proved).
+- **The exponents of the census.** In its normalisation (growth e^{4π²κ/(N²t)} at a root of order N): κ = 1/60 for the classes (1, 1, 2) and (1, −1, 2) at even order, κ = 1/240 for the class with (−q)_m at odd order, κ = 1/24 for the class of d1151 at even order. These are proved, with a leading term, for all 24 functions at q = −1 or q = 1. For d1243 at q = −1 the leading term cancels, and d1243/(t·d1151) → 1/4 (Theorem 174). d1151 has the exponent 1/24 at every root of even order (Theorem 173).
 
 ### 0.1 Setting and notation
 
@@ -76,6 +76,8 @@ Labels as in the addenda: **proved** means a complete argument is written in the
 
 **The class of d1151 at roots of even order (Part 8).** *Lemma P165, Theorem 165, Corollary 38 (v171; proved, given P162 (d)):* 𝔉(d, e)/E₂ → 2^{−(d+e)/(2N)}Ξ_{d,e}(ζ), |E₂| ≥ c·t²e^{π²/(6N²t)}; at q = −1 the proportions 1, −1/2, 1/2, 0, −1/4, 1/4.
 
+**The class of d1151: identities and all constants (Part 9).** *Lemma P169, Theorem 172 (v175; proved, given P156):* 𝔉(−2k, 2k) + q^{1+k}𝔉(−2k − 4, 2k + 4) = 2Φ(−2k) + 2q^{1+k}Φ(2k + 4); for d + e = −2s ≤ 0, 𝔉(d, e) = (−1)^s T_s(−d/2; 1/q)·d1151 plus a combination of 1, f₀, f₁, with T_s(k; p) = Σ_l (−1)^l p^{l²}[s choose k − 2l]_p; and d1243 = q²(q³ − 1)(q² − 1)·𝔉(4, 6) − (1 + q³)·𝔉(2, 4) + single sums. *Theorem 173 (v175; proved, given Theorems 172, 165, 170 of v174):* Ξ_{0,0}(ζ) ≠ 0 at every root of even order; Ξ_{2i,2j}(ζ) = (−x)^s T_s(−i; 1/ζ)·Ξ_{0,0}(ζ) with s ≡ −(i + j) mod N; Ξ_{0,0}(ζ) = N²/(g·Σ_s (−x)^s H_s); the zeros for i + j ≡ 0 with i odd, and for 4 | N. *Theorem 174 (v175; proved, given Theorems 172, 165):* at q = −e^{−t}, d1243/(t·d1151) → 1/4 and t·log|d1243| → π²/24.
+
 **Beyond the four classes.** *Theorems 167, 168, Observation M49 (v173; not reproduced in the parts below).* For every sign-twist sum of the census the exponent at a root of unity is at most the maximum of the termwise exponent, a number that depends on the class and the parity of the order; a sum with positive terms attains it at q = 1. In the census the bound is attained in 420 of 6,544 cells with a positive value, among them by 181 functions of the class "neither" whose exponent is a dilogarithm value and not rational. *Theorems 169 to 171, Corollary 39 (v174; not reproduced below):* that the bound is attained is proved, with constants, at q = 1 for all 228 functions concerned and at q = −1 for 93 of 96; Theorem 170 there is Theorem 165 for every form with even d, e and all signs, and Theorem 171 is Corollary 36 for every a, b ≥ −1, d and a sign on m.
 
 **The 24 functions at a glance.**
@@ -86,8 +88,8 @@ Labels as in the addenda: **proved** means a complete argument is written in the
 | A: d61, d81, d101; d124, d147, d170 | q = −1 | e^{π²/(60t)} | f₀ times −2φ, 2/φ, −2; 2φ, −2/φ, 2 | Corollary 34 |
 | C: d262, d290, d319; d349, d379, d407 | q = −1 | e^{π²/(60t)} | f₀ times 1, −φ, 1/φ (both rows) | Corollary 36 |
 | C | q = 1 | e^{π²/(60t)} (κ = 1/240) | 2φ/√5 times ψ₁ (first row) or ψ₀/q (second row) | Theorem 163 |
-| d1151, d1176, d1201, d1243, d1268, d1328 | q = −1 | e^{π²/(24t)} (κ = 1/24) | d1151 times 1, −1/2, 1/2, 0, −1/4, 1/4 | Corollary 38 |
-| A, B, C, class of d1151 | even order N | e^{π²/(15N²t)}, resp. e^{π²/(6N²t)} | explicit constants times E, resp. E₂ | Corollaries 35, 36, Theorem 165 |
+| d1151, d1176, d1201, d1243, d1268, d1328 | q = −1 | e^{π²/(24t)} (κ = 1/24) | d1151 times 1, −1/2, 1/2, t/4, −1/4, 1/4 | Corollary 38, Theorem 174 |
+| A, B, C, class of d1151 | even order N | e^{π²/(15N²t)}, resp. e^{π²/(6N²t)} | explicit constants times E, resp. E₂ (class of d1151: in closed form, Theorem 173) | Corollaries 35, 36, Theorems 165, 173 |
 | A, B, class of d1151 | odd order | bounded | the finite sum f°(ζ) | Theorem 156 |
 | C | odd order N | e^{π²/(60N²t)} (κ = 1/240) | Ω_{d,e}(ζ) times the part of ψ_d with m ≡ 0 mod N | Theorem 166 |
 
@@ -104,12 +106,13 @@ Labels as in the addenda: **proved** means a complete argument is written in the
 2. Lemma P160 (b) (v166 §3) and Lemma P162 (c) (v168 §1): the bound for the remainder of the divergent expansion of class B, by iterating a first-order q-difference equation N times.
 3. Lemma P164 (c) and Theorem 164 (ii) (v170): the values of Schur's polynomials at ζ, and the argument that makes the matrix diagonal for 5 | N.
 4. Theorem 156 (v165 §1): the block product bound at roots of odd order.
+5. Theorem 172 (a), (b) and Theorem 173 (i) to (iii) (v175 §2, §3, Part 9): two contiguity relations and the symmetry give all members of weight ≤ 0 as multiples of d1151, and one character sum fixes the constant of d1151.
 
 ### 0.5 Open
 
-- d1243 at q = −1: a proof of d1243/d1151 = t/4 + O(t²) (Observation M47).
-- Whether the constants of Corollaries 35, 36 and Theorem 165 are non-zero for every even N (verified for N ≤ 20; for the first two this is a finite question for each N after Theorem 164), and those of Theorem 166 for every odd N (verified for N ≤ 21).
-- The size of f₁ or f₀ at a root of order divisible by 5 where it drops out; a closed form of Λ_e(ζ) and of Ξ_{d,e}(ζ).
+- d1243 at q = −1: the error term in d1243/d1151 = t/4 + O(t²) (the limit is Theorem 174; the rate of convergence in Theorem 165 is missing).
+- Whether the constants of Corollaries 35, 36 are non-zero for every even N (verified for N ≤ 20; a finite question for each N after Theorem 164), those of Theorem 165 for the five members other than d1151 (exact for N ≤ 120, Observation M51 of v175; for d1151 it is Theorem 173), and those of Theorem 166 for every odd N (verified for N ≤ 21).
+- The size of f₁ or f₀ at a root of order divisible by 5 where it drops out; a closed form of Λ_e(ζ) (for Ξ_{d,e}(ζ) it is Theorem 173).
 - The radial behaviour for a factor (−q) in general (Observation M39; for the class C it is Theorem 166).
 - The volume rule (Observation M40) itself is not proved.
 - Literature: whether the series in (−q)_{j−1} for π_k, the expansions, and the limits are known (Lovejoy and Osburn on double sums; the fifth-order functions at roots of unity). Not searched beyond the entries of `docs/library.md`.
@@ -131,6 +134,7 @@ Labels as in the addenda: **proved** means a complete argument is written in the
 | Lemma P164, Theorem 164, Corollary 37 | v170 | 6 | yes (`psi_star/v170/check_v170.py`) |
 | Lemma P165, Theorem 165, Corollary 38, Observation M47 | v171 | 8 | yes (`psi_star/v171/check_v171.py`) |
 | Lemma P166, Theorem 166, Observation M48 | v172 | 7 | not yet |
+| Lemma P169, Theorems 172, 173, 174, Corollary 40, Observation M51 | v175 | 9 | not yet |
 
 v164 (Observation M42: the first numerics near q = −1) is not reproduced; its statements are contained in Corollaries 33, 34.
 

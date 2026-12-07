@@ -38,9 +38,9 @@ Notation of v173: f(q) = Σ_{m,n≥0} s₁^m s₂^n q^{(am²+2bmn+cn²+dm+en)/2}
    Where the limit is not 0, t·log|f| → π²/(15N²) and κ(ζ) = 1/60 = κ_term. At q = −1 the limit is λ_e(−1) for every a, b, d, s₁, so f/f₀ → 1, −φ, 1/φ for e = 0, 2, 4. Corollary 36 of v169 is the case a = b = 1, s₁ = +1.
 6. **Corollary 39 (proved, given Theorem 168 of v173, Theorems 169, 170, 171 and Theorem 165 of v171; §5).** In the census:
    - at q = 1, κ(1) = κ_term for all 228 functions for which Observation M49 of v173 found the bound attained: 34 by Theorem 168, 194 by Theorem 169;
-   - at q = −1, κ(−1) = κ_term for 93 of the 96 functions for which it found the bound attained at even order: 5 of the class of d1151 (v171), 7 of its sign twist and the 15 of the classes (2, 1, 2) (Theorem 170), and the 66 with (−q)_m, 1/(−q)_n (Theorem 171). For d1243, d1187 and d1315 the constant at q = −1 is 0, and only the upper bound is proved;
+   - at q = −1, κ(−1) = κ_term for 93 of the 96 functions for which it found the bound attained at even order: 5 of the class of d1151 (v171), 7 of its sign twist and the 15 of the classes (2, 1, 2) (Theorem 170), and the 66 with (−q)_m, 1/(−q)_n (Theorem 171). For d1243, d1187 and d1315 the constant at q = −1 is 0; for d1243 the next term gives the exponent (Theorem 174 of v175), for d1187 and d1315 only the upper bound is proved;
    - so each of the 181 functions of the class "neither" with a non-rational exponent now has that exponent proved at one root: 166 at q = 1 (0.0024569 and 0.0017469), 15 at q = −1 (0.0286958).
-7. **Observation M50 (verified; §5).** (a) For the form (2, −1, 2) and N ≤ 14, as a function of (d, e) mod 2N and with s₁ = s₂ = +1: Ξ(ζ) = 0 exactly for d + e ≡ 0 mod 2N with d ≡ 2 mod 4, and, if 4 | N, for {d, e} ≡ {N, N + 2}; the same set at every primitive ζ of order N. For the form (2, 1, 2) there is no zero. For the census functions and N ≤ 20 this leaves the zeros d1243 at −1; d1187, d1315 at −1; d1254, d1279 at ±i; d1315 at e(±1/6). (b) At these zeros f/E₂ is of order t: f/(t·E₂) → −1.7071 (d1187) and −2.5606 (d1315) at q = −1, numerically −(1 + √2)/√2 and −(3/2)(1 + √2)/√2. (c) The constants of Theorem 171 for the 66 census functions are not 0 at any primitive root of even order N ≤ 20. (d) Numerically the 194 functions of Theorem 169 agree with their constants within 4·10⁻⁶, and the functions of Theorems 170, 171 at ζ = −1, i, e(1/6) within the errors of §5.
+7. **Observation M50 (verified here; proved in part: the zeros of (a) for the form (2, −1, 2) are zeros for every N, by Theorem 173 of v175, and all zeros for N ≤ 120 by Observation M51 there; §5).** (a) For the form (2, −1, 2) and N ≤ 14, as a function of (d, e) mod 2N and with s₁ = s₂ = +1: Ξ(ζ) = 0 exactly for d + e ≡ 0 mod 2N with d ≡ 2 mod 4, and, if 4 | N, for {d, e} ≡ {N, N + 2}; the same set at every primitive ζ of order N. For the form (2, 1, 2) there is no zero. For the census functions and N ≤ 20 this leaves the zeros d1243 at −1; d1187, d1315 at −1; d1254, d1279 at ±i; d1315 at e(±1/6). (b) At these zeros f/E₂ is of order t: f/(t·E₂) → −1.7071 (d1187) and −2.5606 (d1315) at q = −1, numerically −(1 + √2)/√2 and −(3/2)(1 + √2)/√2. (c) The constants of Theorem 171 for the 66 census functions are not 0 at any primitive root of even order N ≤ 20. (d) Numerically the 194 functions of Theorem 169 agree with their constants within 4·10⁻⁶, and the functions of Theorems 170, 171 at ζ = −1, i, e(1/6) within the errors of §5.
 
 With v173 this closes the count for the functions with two factors (−q)_n^{±1}: where the census measured the termwise exponent, it is now the proved exponent with an explicit constant, up to the zeros of (a) and the non-vanishing at the orders above 2.
 
@@ -184,7 +184,7 @@ The upper bound |f| ≤ (C/t⁴)·e^{π²/(15N²t)} is Theorem 167 with κ_term 
 
 *Proof.* At q = 1 the 228 functions are the 34 with positive terms (Theorem 168 of v173) and the 194 of Theorem 169. At q = −1: the class of d1151 has Ξ ≠ 0 for five of its six members (Corollary 38 of v171); by the table of §3 the constant of Theorem 170 is 0 for d1187 and d1315 only, among the 9 + 15 functions of the three other classes; and the constant of Theorem 171 is Λ_e(−1) ≠ 0. The class "neither" contains the 66 + 100 functions of Theorem 169 with c = 2, 3 and the 15 of the classes (2, 1, 2) (`attained.py`, from `report2.json`). ∎
 
-**Observation M50 (verified).** The statement of §0 item 7.
+**Observation M50 (verified here; proved in part: Theorem 173 of v175).** The statement of §0 item 7.
 
 `psi_star/v174/attained.py`, parts 3 and 4.
 
@@ -221,7 +221,7 @@ and for the form (2, 1, 2) nowhere. A sign s₁ = −1 is the shift d → d + N 
 | d1254 (2, 2) | i | −4.4140 − 14.0864i, −4.4287 − 14.0636i, −4.4360 − 14.0522i | −4.4434 − 14.0409i | ζ times the constant of d1187 at i (−14.0409 + 4.4433i) |
 | d1279 (2, 4) | i | 9.2926 + 4.8228i, 9.2673 + 4.8108i, 9.2547 + 4.8048i | 9.2421 + 4.7988i | ζ times the constant of d1339 at i (4.7988 − 9.2421i) |
 
-So at a zero the function is smaller by a factor of order t, as d1243 at q = −1 (Observation M47 of v171), and the exponent is still κ_term numerically; the coefficient of t looks like another constant of the same class. Neither is proved.
+So at a zero the function is smaller by a factor of order t, as d1243 at q = −1 (Observation M47 of v171; proved in Theorem 174 of v175), and the exponent is still κ_term numerically; the coefficient of t looks like another constant of the same class. For the four functions of this table neither is proved.
 
 (c), (d) Theorem 171: the constants at q = −1 are Λ_e(−1) = −1.8901, 3.0582, −1.1681 for e = 0, 2, 4 (the values of §3 of v169). f/E, extrapolated with two Richardson steps, against the constant, relative:
 
@@ -239,7 +239,7 @@ The sum over m was cut at m = 30N, where the terms are below 10⁻¹³·|E|. The
 
 ## 6. Remarks
 
-1. **What is proved now.** For the 916 functions with two factors (−q)_n^{±1}, the census found the termwise exponent in 420 cells with κ_term > 0 (Observation M49). The 228 cells at q = 1 are proved. Of the 192 cells at even order (orders 2 and 4, for the class of d1151 up to 14), four have the constant 0 and only the upper bound: d1243 and d1187 at q = −1, d1254 and d1279 at q = i (d1315 has no cell at −1 or e(1/6)). The other cells at q = −1 are proved. At the higher orders the limit is proved, and that the constant is not 0 rests on the numerical value of an explicit finite sum (moduli at least 1.17 for N ≤ 20).
+1. **What is proved now.** For the 916 functions with two factors (−q)_n^{±1}, the census found the termwise exponent in 420 cells with κ_term > 0 (Observation M49). The 228 cells at q = 1 are proved. Of the 192 cells at even order (orders 2 and 4, for the class of d1151 up to 14), four have the constant 0: d1243 and d1187 at q = −1, d1254 and d1279 at q = i (d1315 has no cell at −1 or e(1/6)). For d1243 the exponent is proved from the next term (Theorem 174 of v175); for the other three only the upper bound. The other cells at q = −1 are proved. At the higher orders the limit is proved, and that the constant is not 0 rests on the numerical value of an explicit finite sum (moduli at least 1.17 for N ≤ 20).
 
 2. **The three mechanisms.** (i) A maximiser on the boundary and a geometric inner sum (Theorem 169, q = 1). (ii) A maximiser in the interior and blocks of N² terms with equal phases (Theorem 170, even order; needs d, e even). (iii) A maximiser on the boundary u = 0 where the weights (−q)_m themselves vanish at ζ for m ≥ M (Theorem 171); the sum over m is finite in the limit. The classes that stay below the bound have an interior maximiser with alternating blocks or alternating terms.
 
@@ -257,8 +257,8 @@ The sum over m was cut at m = 30N, where the terms are below 10⁻¹³·|E|. The
 ## 7. Open
 
 1. A check of this addendum by the second instance.
-2. The pattern of zeros of Ξ (Observation M50 (a)) and the order t at a zero with its coefficient (M50 (b), and M47 of v171 for d1243). The relations of Remark 2 of §3 are a starting point.
-3. Ξ_f(ζ) ≠ 0 and the non-vanishing of the constants of Theorem 171 for all even N (checked for N ≤ 20).
+2. For the form (2, −1, 2), v175 has the constants in closed form, the two families of zeros for every N, and d1243 at q = −1 (Theorems 172 to 174 there). Open: the order t at the zeros of the sign twist with its coefficient (M50 (b)), and whether there are further zeros for N > 120.
+3. Ξ_f(ζ) ≠ 0 for the classes (2, 1, 2) and the non-vanishing of the constants of Theorem 171, for all even N (checked for N ≤ 20). For d1151 itself it is proved (Theorem 173 (i) of v175).
 4. Open items 3 and 4 of v173: the 166 + 172 functions that grow below the bound, and the functions with a factor 1/(q)_n or the coupling factor.
 5. An asymptotic formula for ψ^{(c,e)} and E₂ themselves (the saddle point with its prefactor), which would turn the limits of Theorems 169, 170 into asymptotic formulas for f.
 

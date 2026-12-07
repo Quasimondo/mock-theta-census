@@ -15,6 +15,6 @@ Edit `overview_blr.md` or the addenda and run `python3 psi_star/theorems/assembl
 # Source of `docs/census2-classes-theorems-v1.md`
 
 - `overview_classes.md`: the hand-written part (title, status, §0: the results in one notation, the 24 functions at a glance, what is used from outside, where a reader should look first, what is open, concordance).
-- `assemble_classes.py`: appends to it the proofs from `docs/addendum-v159.md` … `-v163` and `-v165` … `-v172`, in logical order, text unchanged, in eight parts.
+- `assemble_classes.py`: appends to it the proofs from `docs/addendum-v159.md` … `-v163`, `-v165` … `-v172` and `-v175`, in logical order, text unchanged, in nine parts.
 
 Edit `overview_classes.md` or the addenda and run `python3 psi_star/theorems/assemble_classes.py`; `--check` tells whether the file in `docs/` is current. A new result on this topic needs a line in §0.2 and §0.6 of the overview as well as a block in the script.

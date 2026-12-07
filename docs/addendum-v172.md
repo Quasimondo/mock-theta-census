@@ -104,7 +104,7 @@ The smallest modulus of Ω_{d,e}(ζ) over the primitive roots of order N (part 1
    | (1, 1, 2) with (−q)_m | e^{π²/(15N²t)}, κ = 1/60 (Corollary 36 of v169) | e^{π²/(60N²t)}, κ = 1/240 (Theorem 166) |
    | class of d1151 | e^{π²/(6N²t)}, κ = 1/24 (Theorem 165 of v171) | bounded (Theorem 156 of v165) |
 
-   Each entry with growth holds where an explicit constant is not 0; the constants are not 0 for N ≤ 20 or 21 with the one exception d1243 at q = −1 (Observations M45, M47, M48; proved for the classes (1, 1, 2), (1, −1, 2) at q = −1 and for the class with (−q)_m at q = ±1).
+   Each entry with growth holds where an explicit constant is not 0; the constants are not 0 for N ≤ 20 or 21 with the one exception d1243 at q = −1, where the next term is proved (Theorem 174 of v175) (Observations M45, M47, M48; proved for the classes (1, 1, 2), (1, −1, 2) at q = −1 and for the class with (−q)_m at q = ±1).
 
 ---
 
@@ -112,7 +112,7 @@ The smallest modulus of Ω_{d,e}(ζ) over the primitive roots of order N (part 1
 
 1. A check of this addendum by the second instance.
 2. Whether Ω_{d,e}(ζ) ≠ 0 for every odd N.
-3. d1243 at q = −1 (v171, open item 2).
+3. d1243 at q = −1 (v171, open item 2): done in v175 (Theorem 174).
 4. The other functions of the census with a factor (−q) at roots of odd order: v173 gives the termwise maximum as a bound for every such function (Theorem 167) and compares it with the census at q = 1: it is attained exactly when no sign sits on a variable with the factor (−q) (Observation M49). Proofs class by class are open.
 
 ## Scripts

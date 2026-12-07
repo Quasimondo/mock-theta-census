@@ -1,6 +1,6 @@
 """Builds docs/census2-classes-theorems-v1.md: the hand-written overview (overview_classes.md, section 0) followed by the
 proofs on the four classes of the rank-2 census without saddle volume, taken unchanged from docs/addendum-v159.md ...
--v172.md in logical order. Same conventions as assemble.py: headings of the inherited sections are demoted by one level
+-v172.md and -v175.md in logical order. Same conventions as assemble.py: headings of the inherited sections are demoted by one level
 and prefixed with their source, e.g. "[v167 §2]".
 Usage (from anywhere):  python3 psi_star/theorems/assemble_classes.py            writes docs/census2-classes-theorems-v1.md
                         python3 psi_star/theorems/assemble_classes.py --check    only reports whether it is up to date"""
@@ -59,6 +59,9 @@ part("Part 7. The class with (−q)_m: roots of even order, q = 1, and roots of 
 part("Part 8. The class of d1151 at the roots of even order (Lemma P165, Theorem 165, Corollary 38, Observation M47)",
      "The window argument of Parts 5 and 6 in two variables.",
      [(171, "notation", r"^Notation\. 𝔉\(d, e\)", NOT), (171, "§1–§4", r"^## 1\. ", r"^## 5\. ")])
+part("Part 9. The class of d1151: the identities on the half-plane d + e ≤ 0, all constants in closed form, and d1243 at q = −1 (Lemma P169, Theorems 172, 173, 174, Corollary 40, Observation M51)",
+     "No new estimate: the contiguity relations of Part 3, the limits of Part 8, and one character sum.",
+     [(175, "notation", r"^Notation of v171:", NOT), (175, "§1–§5", r"^## 1\. ", r"^## 6\. ")])
 out = "\n".join(parts).rstrip() + "\n"
 if "--check" in sys.argv:
     same = os.path.exists(OUT) and open(OUT).read() == out
