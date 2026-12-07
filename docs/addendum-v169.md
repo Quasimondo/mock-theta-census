@@ -141,7 +141,7 @@ log b_m − (k(mt)/t − dmt/2) lies in [−0.34, 0] for all m (the bound is [�
 1. A check of this addendum by the second instance.
 2. Observation M46 is proved in v170 (Theorem 164), with ρ(ζ) in closed form: −φ·ζ^{(N−2)/10}, −ζ^{−(N+1)/5}/φ, −ζ^{(N−1)/5}/φ, −φ·ζ^{−(N+2)/10} for N ≡ 2, 4, 6, 8 mod 10.
 3. The class of d1151 at the roots of even order is done in v171 (Theorem 165: the terms have the maximum e^{π²/(6N²t)} at q^m = q^n = 2^{−1/N}; at q = −1 the residue count gives 1 − (ε_d + ε_e)r − ε_dε_e r² with r = 1 + √2, which is 0 for d1243 = 𝔉(2, 2); numerically d1243 ≈ (t/4)·d1151 there).
-4. The fourth class at the roots of odd order N > 1.
+4. The fourth class at the roots of odd order N > 1 is done in v172 (Theorem 166: the exponent 1/240 at every root of odd order, with explicit constants).
 5. The size of f₀ or f₁ at a root with 5 | N where it drops out.
 
 ## Scripts

@@ -1,6 +1,6 @@
 """Builds docs/census2-classes-theorems-v1.md: the hand-written overview (overview_classes.md, section 0) followed by the
 proofs on the four classes of the rank-2 census without saddle volume, taken unchanged from docs/addendum-v159.md ...
--v171.md in logical order. Same conventions as assemble.py: headings of the inherited sections are demoted by one level
+-v172.md in logical order. Same conventions as assemble.py: headings of the inherited sections are demoted by one level
 and prefixed with their source, e.g. "[v167 §2]".
 Usage (from anywhere):  python3 psi_star/theorems/assemble_classes.py            writes docs/census2-classes-theorems-v1.md
                         python3 psi_star/theorems/assemble_classes.py --check    only reports whether it is up to date"""
@@ -53,9 +53,9 @@ part("Part 6. Every root of even order: the expansion, the limits Λ_e(ζ), the 
      [(168, "notation", r"^Notation of v166, v167:", NOT), (168, "§1–§5", r"^## 1\. ", r"^## 6\. "),
       (169, "notation", r"^Notation of v166 to v168:", NOT), (169, "§1–§2", r"^## 1\. ", r"^## 3\. "),
       (170, "notation", r"^Notation of v168, v169:", NOT), (170, "§1–§3", r"^## 1\. ", r"^## 4\. ")])
-part("Part 7. The class with (−q)_m: roots of even order, and q = 1 (Corollary 36, Theorem 163)",
-     "Notation of v169 (Part 6).",
-     [(169, "§3–§4", r"^## 3\. ", r"^## 5\. ")])
+part("Part 7. The class with (−q)_m: roots of even order, q = 1, and roots of odd order (Corollary 36, Theorems 163, 166)",
+     "For v169: notation of Part 6. v172 repeats the argument of Theorem 163 at every root of odd order.",
+     [(169, "§3–§4", r"^## 3\. ", r"^## 5\. "), (172, "notation", r"^Notation of v169:", NOT), (172, "§1–§3", r"^## 1\. ", r"^## 4\. ")])
 part("Part 8. The class of d1151 at the roots of even order (Lemma P165, Theorem 165, Corollary 38, Observation M47)",
      "The window argument of Parts 5 and 6 in two variables.",
      [(171, "notation", r"^Notation\. 𝔉\(d, e\)", NOT), (171, "§1–§4", r"^## 1\. ", r"^## 5\. ")])

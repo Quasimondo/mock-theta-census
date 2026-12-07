@@ -126,7 +126,7 @@ The census has 20 cells of these six functions at roots of even order (d1151 at 
 1. A check of this addendum by the second instance.
 2. d1243 at q = −1: a proof of d1243/d1151 = t/4 + O(t²). Either the second-order terms of the argument of §2 (the first moments of the terms in the window), or Θ and R of v162 at q = −1.
 3. Whether Ξ_{d,e}(ζ) ≠ 0 for all even N (apart from Ξ_{2,2}(−1)), and a closed form; the role of 1 + √2 suggests ℚ(ζ, √2) and a monodromy as in v169, v170, now for a recurrence in two indices.
-4. The four classes at the roots of odd order are bounded (Theorem 156 of v165 for the three with two factors 1/(−q)); for the fourth class with (−q)_m the roots of odd order N > 1 are open.
+4. The roots of odd order: the three classes with two factors 1/(−q) are bounded there (Theorem 156 of v165); the fourth class, with (−q)_m, grows like e^{π²/(60N²t)} (Theorem 166 of v172).
 
 ## Scripts
 
