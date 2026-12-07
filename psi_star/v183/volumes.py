@@ -172,6 +172,12 @@ topvals = sorted(set(round(v, 6) for v in V159.values())); tophit = [v for v in 
 print('      of the 17 largest volumes of v159, a multiple is a census volume for: %s; not for: %s' % (tophit, [v for v in topvals if v not in tophit]))
 check('%d volumes matched; in %d cases the field of a tetrahedron shape of the first manifold is or contains the field of the saddle; 9 of the 17 largest volumes are matched   [%.0f s]' % (rows, same, time.time() - t0), rows == nhit == 17 and same >= 16 and len(tophit) == 9)
 
+pari.set_real_precision(60); K1 = 'x^4 + x^2 - 2*x + 1'; K2 = 'x^4 - x^3 - 2*x^2 - x + 1'; zz = lambda p: mp.mpf(str(pari('lfun(lfuncreate(%s),2)' % p)))
+sib = len(pari.nfisisom(pari.nfsplitting(K1), pari.nfsplitting(K2))) > 0 and str(pari.polgalois(K1)[3]) == 'D(4)' and str(pari.polgalois(K2)[3]) == 'D(4)'
+la, lb = zz(K1)/zz('x^2+1'), zz(K2)/zz('x^2-x-4'); v82 = mp.mpf(str(snappy.ManifoldHP('m082(1,3)').volume())); q82 = v82/(mp.mpf(1156)**mp.mpf(1.5)*zz(K2)/(4*mp.pi**2)**3)
+print('      m082(1,3): the saddle field (discriminant 272, contains Q(i)) and the shape field (discriminant -1156, contains Q(sqrt 17)) are quartic fields with the group D(4) and the same Galois closure: %s' % sib)
+print('      zeta_K1(2)/zeta_Q(i)(2) = %s, zeta_K2(2)/zeta_Q(sqrt 17)(2) = %s; vol m082(1,3) divided by the number of Part 2 for K2: %s' % (mp.nstr(la, 30), mp.nstr(lb, 30), mp.nstr(q82, 28)))
+check('the one case with another field: two quartic fields with one Galois closure and the same quotient of zeta values at 2 (to 30 digits); vol m082(1,3) is 3 times the number of Part 2 for its field', sib and abs(la - lb) < mp.mpf(10)**-30 and abs(q82 - 3) < mp.mpf(10)**-25)
 print('Part 5. The mirror of v182 keeps the volumes')
 good = True; nm = 0
 for k in sorted(CL):

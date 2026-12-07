@@ -124,7 +124,7 @@ So x^n = x + 1 gives the golden ratio (n = 2), the field of the Weeks manifold (
 | 1.588647 | cubic, −44 | 1 | m003(−5,4), m006(3,1) | sextic, contains it |
 | 0.981369 | quartic, −283 | 1 | m003(−2,3) | degree 8, contains it |
 | 1.962738 | quartic, −283 | 1 | m006(2,3), m017(−1,3) | the same |
-| 1.393402 | quartic, 272 | 2 | m082(1,3) | quartic of discriminant −1156 and a field of degree 8: another field |
+| 1.393402 | quartic, 272 | 2 | m082(1,3) | quartic of discriminant −1156 and a field of degree 8: another field, with the same Galois closure (remark 2) |
 | 1.156318 | quartic, 117 | 2 | m022(2,3), m038(−5,1), m023(−5,1) | degree 8, contains it |
 | 1.729743 | quintic, 2617 | 2 | m221(3,2), m220(−3,2) | the same |
 | 1.459020 | quintic, 4417 | 4 | v2517, t05443 | the same |
@@ -136,7 +136,7 @@ The first three manifolds of the closed census are m003(−3,1), m003(−2,3) an
 
 *Remarks.* 1. **What a match means.** A volume equal to 25 digits together with the same field is strong evidence that ξ, or a multiple of it, is the Bloch invariant of the manifold; it is not a proof, and no geometric reason for the manifold is given here (**interpretation**). For the arithmetic fields the match is forced once the multiple of 𝔅(F) is known: the volumes of the arithmetic manifolds of a field are rational multiples of 𝔅(F).
 
-2. **The case m082(1,3).** Its volume is 2·1.393402 to 25 digits, but the shapes of its triangulation generate a quartic field of discriminant −1156 = −2²·17² and a field of degree 8, and the field of the saddle (discriminant 272 = 2⁴·17) is not contained in them. Both quartic fields have discriminants built from 2 and 17. Not examined.
+2. **The case m082(1,3): two fields with one L-function.** Its volume is 2·1.393402 to 25 digits, but the shapes of its triangulation generate a quartic field K₂ of discriminant −1156 = −2²·17² (one complex place, quadratic subfield ℚ(√17)) and a field of degree 8, and the field K₁ of the saddle (discriminant 272 = 2⁴·17, two complex places, quadratic subfield ℚ(i)) is not contained in them. This is not a numerical accident: K₁ and K₂ both have the Galois group D₄ and the same Galois closure of degree 8, so ζ_{K₁}/ζ_{ℚ(i)} and ζ_{K₂}/ζ_{ℚ(√17)} are the same Artin L-function (**classical** for such pairs of fields; the two quotients at s = 2 agree to 30 digits, 0.784807005…). The volume of m082(1,3) is 3𝔅(K₂), so the manifold is of the arithmetic size of K₂, and the saddle element of K₁ has the values ±1.393402 at the two complex places of K₁, each half of that volume. That the two regulators are rational multiples of each other is what Borel's theorem suggests for the part of the Bloch groups that belongs to this L-function (**interpretation**; not proved here).
 
 3. **The eight volumes without a match** belong to fields with two to five complex places. They may be volumes of manifolds outside the census (the closed census ends at 6.45, and only the multiples up to 12 were tried), of orbifolds, or of no manifold at all.
 
@@ -164,7 +164,7 @@ The first three manifolds of the closed census are m003(−3,1), m003(−2,3) an
 
 1. A check of this addendum by the second instance.
 2. Are the elements ξ Bloch invariants of the matched manifolds, and is there a geometric reason (a triangulation whose gluing equations are the saddle equations)? For Nahm sums of knot complements this is the known mechanism (**from memory**).
-3. The eight unmatched volumes; the case m082(1,3); the invariant trace fields (with Sage).
+3. The eight unmatched volumes; the invariant trace fields (with Sage). For m082(1,3): a proof that the saddle element of K₁ and the Bloch invariant of the manifold in K₂ correspond.
 4. The volumes at the roots of odd order versus even order for the mirror pairs, and the remaining lead: the relation between the limits at the roots of even and of odd order.
 
 ## Scripts
