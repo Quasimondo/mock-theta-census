@@ -44,6 +44,24 @@ GROUPS = {
         "Resurgence of Chern-Simons theory at the trivial flat connection",     # Garoufalidis-Gu-Marino-Wheeler
         "Ramanujan's radial limits",                                            # Folsom-Ono-Rhoades
     ],
+    # Added 7 Dec 2026 for v178-v183: sums that agree at roots of unity (the mirror of v182),
+    # and saddles as elements of the Bloch group with hyperbolic volumes (v183).
+    # Titles from memory; the script reports those it cannot resolve.
+    "Nahm sums, Bloch groups, volumes, mirror pairs": [
+        "The dilogarithm function",                                             # Zagier 2007
+        "Asymptotics of Nahm sums at roots of unity",                           # Garoufalidis-Zagier
+        "Bloch groups, algebraic K-theory, units, and Nahm's Conjecture",       # Calegari-Garoufalidis-Zagier
+        "Nahm's conjecture: asymptotic computations and counterexamples",       # Vlasenko-Zwegers
+        "The Habiro ring of a number field",                                    # Garoufalidis-Scholze-Wheeler-Zagier
+        "Cyclotomic completions of polynomial rings",                           # Habiro 2004
+        "Vassiliev invariants and a strange identity related to the Dedekind eta-function",  # Zagier 2001
+        "Unimodal sequences and \"strange\" functions: a family of quantum modular forms",   # Bringmann-Folsom-Rhoades
+        "Unimodal sequences and quantum and mock modular forms",                # Bryson-Ono-Pitman-Rhoades
+        "Real quadratic double sums",                                           # Lovejoy-Osburn
+        "Quantum modular forms from real-quadratic double sums",                # Bringmann-Nazaroglu
+        "Bloch invariants of hyperbolic 3-manifolds",                           # Neumann-Yang
+        "Volumes of hyperbolic three-manifolds",                                # Neumann-Zagier
+    ],
 }
 # Read and found unrelated (negative seeds), shared by all groups.
 NEGATIVE = [
@@ -56,7 +74,9 @@ KEYWORDS = {
     3: ["maass", "q-hypergeometric", "quantum modular", "indefinite theta", "bailey pair",
         "negative coefficients", "q -> 1/q", "q → 1/q", "q^{-1}", "renormaliz", "habiro",
         "state integral", "faddeev", "quantum dilogarithm", "false theta", "partial theta",
-        "sigma*", "andrews-dyson-hickerson", "cohen"],
+        "sigma*", "andrews-dyson-hickerson", "cohen",
+        "nahm sum", "bloch group", "bloch invariant", "strange identity", "hyperbolic volume",
+        "rogers dilogarithm", "bloch-wigner", "weeks manifold", "meyerhoff"],
     1: ["mock theta", "mock modular", "radial limit", "resurgen", "borel", "nahm",
         "torus knot", "colored jones", "kontsevich", "zwegers", "appell", "hecke-type",
         "rogers-ramanujan", "fifth order", "fifth-order", "minimal model", "virasoro character"],
