@@ -105,7 +105,7 @@ For e = 2, 4 the series C_e is a Lambert-type series with another power of q in 
 2. The remainders: Σ (−1)^n q^{n²+en/2}Q_n/(q²; q²)_n in class B and Σ q^{n(n+1+e)/2}ρ̃_n/(−q)_n in class A. Are they of a known kind (sums of tails, as for d1151)?
 3. C_e for e = 2, 4, and the members with d = 3.
 4. The fourth class in terms of ψ₀, ψ₁ (Remark 2).
-5. Why the census finds the exponent 1/60 at q = −1 for the classes A and B.
+5. Why the census finds the exponent 1/60 at q = −1 for the classes A and B: for d259 see v164 (Observation M42): near q = −1 it is, numerically, (3 + √5) times the fifth-order f₀, after a complete cancellation of the two terms of the product form.
 6. No search of the literature was made; in particular for double sums that contain σ.
 
 ## Scripts
