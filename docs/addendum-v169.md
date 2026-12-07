@@ -26,7 +26,7 @@ Notation of v166 to v168: Φ(e) = Σ_n T_n(e), T_n(e) = q^{n²+en/2}/(−q)_n, f
    At q = −1: 𝔉_C(d, e)/f₀ → 1, −φ, 1/φ for e = 0, 2, 4.
 5. **Theorem 163 (proved; §4).** At q = e^{−t}, t → 0, for odd d ≥ 1 and even e ≥ 0: c·e^{π²/(60t)} ≤ ψ_d ≤ (C/t)·e^{π²/(60t)}, and 𝔉_C(d, e)/ψ_d → 2φ/√5 = 1.44721. So t·log 𝔉_C(d, e) → π²/60, which is the census exponent 1/240 of the six functions at q = 1.
 
-With this, three of the four classes without saddle volume (v160) are reduced, at the roots where they grow, to the fifth-order functions with proved leading constants. The class of d1151 is left.
+With this, three of the four classes without saddle volume (v160) are reduced, at the roots where they grow, to the fifth-order functions with proved leading constants. The class of d1151 is treated in v171.
 
 ---
 
@@ -140,7 +140,7 @@ log b_m − (k(mt)/t − dmt/2) lies in [−0.34, 0] for all m (the bound is [�
 
 1. A check of this addendum by the second instance.
 2. Observation M46 is proved in v170 (Theorem 164), with ρ(ζ) in closed form: −φ·ζ^{(N−2)/10}, −ζ^{−(N+1)/5}/φ, −ζ^{(N−1)/5}/φ, −φ·ζ^{−(N+2)/10} for N ≡ 2, 4, 6, 8 mod 10.
-3. The class of d1151 at q = −1 (exponent 1/24): the terms of the double sum have the maximum e^{π²/(24t)} at q^m = q^n = 2^{−1/2}, so the method of v167 should apply in two variables. A first count of the four residue classes mod 2 gives the factor 1 − ε_d r − ε_e r − ε_dε_e r² with r = 1 + √2 and ε_d = (−1)^{d/2}, which is 0 for d1243 = 𝔉(2, 2): there the leading term cancels (not worked out).
+3. The class of d1151 at the roots of even order is done in v171 (Theorem 165: the terms have the maximum e^{π²/(6N²t)} at q^m = q^n = 2^{−1/N}; at q = −1 the residue count gives 1 − (ε_d + ε_e)r − ε_dε_e r² with r = 1 + √2, which is 0 for d1243 = 𝔉(2, 2); numerically d1243 ≈ (t/4)·d1151 there).
 4. The fourth class at the roots of odd order N > 1.
 5. The size of f₀ or f₁ at a root with 5 | N where it drops out.
 

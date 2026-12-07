@@ -1194,8 +1194,18 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Theorem 164: rho = Lambda_2/Lambda_0 = -e_{N+1}/(D_{N+1} + 1/phi) = -phi zeta^{(N-2)/10}, -zeta^{-(N+1)/5}/phi, -zeta^{(N-1)/5}/phi, -phi zeta^{-(N+2)/10} (N = 2, 4, 6, 8 mod 10). 5 | N: T = diag(delta, 1 - delta), delta = 2 cos(pi h/5); delta = phi, Lambda_2 = 0 for h = +-1 mod 5; delta = -1/phi, Lambda_0 = 0 for h = +-2 mod 5 (D_N = 0 from the two eigenvector equations). No Gauss sum: trace and determinant are known.
 - Corollary 37: approximants f_n = S_n(1) = D_{n+2}/e_{n+2}, f_{nN+j} = T^n(f_j). 5 not dividing N: the repelling fixed point is not in Q(zeta), so K(zeta) converges to -1/rho = Schur's value (four congruence cases checked by hand). 5 | N: f_{n+N} = -phi^{+-2} f_n with f_{N-2} = 0 or f_{N-1} = infinity: divergence.
 - Did not work: showing the divergence in floats (the approximant on the repelling point drifts away by rounding); tested exactly instead.
-- Open: the size of the function that drops out for 5 | N; the class of d1151; non-vanishing of the constants of Corollaries 35, 36 for all N (now a finite question for each N); odd N is not covered.
-- Next free numbers: addendum v171, Theorem 165, Lemma P165, Observation M47, Corollary 38.
+- Open: the size of the function that drops out for 5 | N; non-vanishing of the constants of Corollaries 35, 36 for all N (now a finite question for each N); odd N is not covered.
+**v171 (7 Dec 2026): the class of d1151 at roots of even order (Lemma P165, Theorem 165, Corollary 38, Observation M47).** `docs/addendum-v171.md`, `psi_star/v171/d1151_class.py` (57 s; python-flint, mpmath). Not yet checked by the second instance.
+- F(d,e) = sum q^{m^2-mn+n^2+(dm+en)/2}/((-q)_m (-q)_n), d, e even: d1151 (0,0), d1176 (0,2), d1201 (0,4), d1243 (2,2), d1268 (2,4), d1328 (4,4). tau_{m,n} the terms of d1151, E2 = sum tau_{N b1, N b2}.
+- P165: |tau_{m,n}| = e^{H_N(mt,nt)/t} up to factors t^{+-2} e^{+-2C}; H_N(u,v) = -(u^2-uv+v^2) + g_N(u) + g_N(v), g_N(u) = (pi^2/6 - Li2(e^{-Nu}))/N^2; Hessian <= -1; max pi^2/(6N^2) at u = v = (log 2)/N (Li2(1/2) = pi^2/12 - log^2(2)/2).
+- Theorem 165: F(d,e)/E2 -> 2^{-(d+e)/(2N)} Xi_{d,e}(zeta), Xi_{d,e} = sum_{c1,c2<N} zeta^{c1^2-c1c2+c2^2+(d c1+e c2)/2} x^{c1+c2}/((-zeta x;zeta)_{c1} (-zeta x;zeta)_{c2}), x = 2^{-1/N}; |E2| >= c t^2 e^{pi^2/(6N^2 t)}. Proof: Theorem 161 of v168 in two variables (ratios inside a block continuous; block-to-block ratios positive up to O(t) in the argument).
+- Corollary 38: where Xi != 0: t log|F| -> pi^2/(6N^2) (kappa 1/24). zeta = -1: Xi = 1 - (eps_d + eps_e) r - eps_d eps_e r^2, r = 1 + sqrt 2, eps_d = (-1)^{d/2}: -4r, 2+2r, -4r, 0, 2+2r, -4r; ratios to d1151: -1/2, 1/2, 0, -1/4, 1/4 (consistent with Corollary 32 of v161; at q = i the constants satisfy the same relations).
+- M47 (verified): d1243/d1151 = t/4 + O(t^2) at q = -e^{-t} (0.2525 t, 0.2513 t, 0.2506 t); no other zero of the constants for N <= 20; numerics at -1, i, e(1/6): 2e-7 to 9e-6.
+- Computation: sum_m a_m q^{dm/2} sum_n a_n q^{-mn} q^{en/2}, a_n = q^{n^2}/(-q)_n, cut at u° + sqrt(170 t); precision 300 + 1.5/t bits.
+- Did not work: the guess d1243/d1151 ~ sqrt t (measured order 1.00); the exact relations of v161 do not fix d1243/d1151.
+- Status of the four zero-volume classes (v160): exponent and leading constant proved for 23 of 24 functions at q = -1 or q = 1 (v166-v171); d1243 at -1: upper bound only.
+- Open: proof of d1243/d1151 = t/4 (second-order terms in the window, or Theta and R of v162 at q = -1); Xi != 0 for all N and a closed form (Q(zeta, sqrt 2), a two-index recurrence?); the fourth class at odd roots N > 1.
+- Next free numbers: addendum v172, Theorem 166, Lemma P166, Observation M48, Corollary 39.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

@@ -93,6 +93,7 @@ The smallest fitted 2πc among the 892 functions with a saddle volume is 0.7915,
 2. The reduction test of `census2/reduce_shifted.py` on the functions of §2: made in v161; none of the 24 is in the span.
 3. For the class of d1151: the relation between its six members is Corollary 32 of v161: they are combinations of d1151, d1243, the fifth-order f₀, f₁ and 1. What d1243 is, is open.
 4. The open items of v159.
+5. The behaviour of the 24 functions at the roots where they grow is in v166 to v171: the classes (1, 1, 2) and (1, −1, 2) are sums over the fifth-order functions f₀, f₁ with the weights (−q)_{j−1}, with proved exponent 1/60 and leading constants at every root of even order (v166 to v168, v170); the class with (−q)_m is 2φ/√5 times ψ₁ or ψ₀/q at q = 1 (v169); the class of d1151 has the exponent 1/24 at the roots of even order, with explicit constants (v171).
 
 ## Scripts
 
