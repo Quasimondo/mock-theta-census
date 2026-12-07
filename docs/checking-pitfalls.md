@@ -55,6 +55,8 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 | [N; N] by the product formula at ζ is 0/0 | v170 | treat c = 0 and c = N separately |
 | Float evaluation of a continued fraction over 6000 steps drifts 2·10⁻⁸ | v170 | tolerance from the method, or exact arithmetic |
 | A control with 2^{−1/2} "as a wrong power" was the right factor for (d, e) = (0, 2), N = 2, so the check reported a failure of the control | v171 | §1 item 8: evaluate the control's formula in the case at hand |
+| A series in Python complex floats ran on after its denominator overflowed: complex infinity times a complex number is nan, and nan fails every comparison, also the `if err > tol` of a debug print | v172 | stop a series once its terms are negligible; test with `not (err < tol)` or `math.isfinite` |
+| The phase of q^E at a root computed as ζ^{⌊Q⌋}·ζ^{⌊(dm+en)/2⌋}: when both halves are odd it is off by ζ^{−1}. At q = −1 the affected terms vanished in the limit, so only ζ = i showed it | v174 | take the phase from the whole integer exponent, and test at a root where every residue class counts |
 
 ## 5. Conventions and reading
 
@@ -65,6 +67,8 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 | Census coefficients compared raw, but they are stored in canonical form | v163 | read `gen2.py` (`canon`) before comparing |
 | ⌊m/2⌋ read where the paper has ⌈m/2⌉ | literature (Cui–Gu–Hou–Su) | the PDF text layer drops brackets; check the page image before suspecting the paper |
 | A suspected misprint confirmed only from the page image (Lovejoy, sgn) | literature | the same, in the other direction |
+| A sentence about "the" non-rational exponents, meant of the attained ones, tested against all 916 functions | v173 | read the scope of a claim (which set) before turning it into an assert |
+| Counts of cells and functions depend on thresholds (what counts as 0, as attained, as growing) | v173 | read the thresholds of the addendum's script and rerun the count with the census's own (`run2.ct`); report any difference |
 
 ## 6. Tools and the repository
 

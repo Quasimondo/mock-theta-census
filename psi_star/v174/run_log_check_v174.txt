@@ -1,0 +1,27 @@
+ok   1. Lemma P168: H_even <= pi^2/15 - U log(1/U) on a grid for the seven classes; max of A(V) - V^2 is pi^2/15 at log phi; v(s) < w(s), v(s) <= s + 1; Li2(1/phi)
+ok   2. Theorem 169: 19 classes, 194 functions, all with s1 = -1, s2 = +1, b in {-1, 1, 2}, c in {1, 2, 3}; the hypothesis holds for every class with b = -1
+    largest relative error of the extrapolated f/psi by (c, b): {(1, -1): '2e-07', (1, 1): '3e-08', (2, -1): '4e-07', (2, 1): '2e-07', (2, 2): '3e-07', (3, -1): '3e-06', (3, 1): '3e-06', (3, 2): '5e-06'}
+    d63: [np.float64(0.602338), np.float64(0.601946), np.float64(0.601751)], extrapolated 0.601555
+ok      f/psi^{(c,e)} -> 1/(1 - s1 y_c^b/2) for all 194 functions within 5e-6 (relative); the table of constants (with 2/(2 + phi), 2/phi^2); d63; t log psi decreases to k_c(v_c)
+ok   3. Theorem 170: four classes, 30 functions, d and e even; Xi_f(-1) = 1 + s1 r1 + s2 r2 + (-1)^b s1 s2 r1 r2 for all 30
+ok      the table of §3: X = 1/2 and X^3 + X = 1; r = 3.23980 and the three values of Xi(-1) for (2, 1, 2)
+ok      the table of §5 (constants x1^{d/2} x2^{e/2} Xi at q = -1 for the 24 members of the three classes other than d1151's)
+    q = -1, largest relative error by class: {(2, -1, 2, 1): '2e-07', (2, -1, 2, -1): '1e-07', (2, 1, 2, 1): '2e-06', (2, 1, 2, -1): '2e-06'}
+    t log|E2| for (2, 1, 2) at q = -1: [np.float64(0.3138), np.float64(0.302), np.float64(0.2943)] -> 0.2832
+    f/(t E2): d1187 [np.float64(-1.7131), np.float64(-1.7101), np.float64(-1.7086)] -> -1.7071; d1315 [np.float64(-2.6018), np.float64(-2.5812), np.float64(-2.5709)] -> -2.5607
+ok      f/E2 at q = -e^{-t} (t = 0.01, 0.005, 0.0025), two Richardson steps, against the constants for the 30 functions (within 3e-5); t log|E2| as in §5
+ok      Observation M50 (b): at the zeros f/(t E2) -> -(1 + sqrt 2)/sqrt 2 (d1187) and -(3/2)(1 + sqrt 2)/sqrt 2 (d1315); the three values of the table
+    at i and e(1/6): [(1254, 4, np.complex128(7.966042174743318e-05-5.448423950662103e-05j)), (1279, 4, np.complex128(0.0001500757743679489+3.4494761593413984e-05j)), (4, np.float64(2.6115947252835232e-08)), (6, np.float64(1.6051297543242582e-07))]
+ok      Theorem 170 at zeta = i (three classes, t from 0.002) and e(1/6) (class (2, 1, 2; +, +), t from 0.001): within 3e-6 and 5e-5
+ok      Remark 2 of §3: Xi_{d,e} + x Xi_{d+2,e} = s1 x^{2+b} zeta^{1+d/2} Xi_{d+4,e+2b} (N = 2, 4, 6, 8, b = +-1, s1 = +-1, all d, e mod 2N); the identity F(d,e) + F(d+2,e) = 2 Phi(e) + s1 q^{1+d/2} F(d+4, e+2b) as series to q^58 (control with q^{2+d/2} fails)
+ok   4. Theorem 171: seven classes, 66 functions with s1 = -1; Lambda_e(-1) = -1.8901, 3.0582, -1.1681 with ratios 1, -phi, 1/phi; at q = -1 the constant is Lambda_e(-1)
+    q = -1, largest relative error by class: (1, -1): 1e-05, (1, 1): 1e-06, (2, -1): 2e-06, (2, 1): 7e-07, (3, -1): 2e-05, (3, 1): 3e-06, (3, 2): 8e-07
+    e(1/4) (2, 1) d = 2: 5e-07; e(1/4) (3, 2) d = -1: 6e-07; e(1/4) (1, -1) d = 1: 7e-06; e(1/4) (2, -1) d = 0: 2e-06; e(1/6) (1, -1) d = 3: 9e-05
+ok      f/E -> the constant: all 66 at q = -1 (t = 0.004, 0.002, 0.001; within 5e-6 for b > 0, 3e-5 for b = -1), and the classes of §5 at i and e(1/6)
+ok   5. Observation M50 (a): for (2, -1, 2), s = (+, +), every primitive zeta of even order N <= 14: Xi = 0 exactly on {d + e = 0 mod 2N, d = 2 mod 4} and, if 4 | N, {(N, N+2), (N+2, N)}; for (2, 1, 2) no zero
+    zeros of Xi among the 30 census members, N <= 20: [(1187, 1, 2), (1243, 1, 2), (1254, 1, 4), (1254, 3, 4), (1279, 1, 4), (1279, 3, 4), (1315, 1, 2), (1315, 1, 6), (1315, 5, 6)]
+ok      the zeros among the census members for N <= 20: d1243, d1187, d1315 at -1; d1254, d1279 at +-i; d1315 at e(+-1/6); no others
+ok      M50 (c): the 66 constants of Theorem 171 at all primitive roots of even order N <= 20 have modulus >= 1.1681 (= |Lambda_4(-1)|)
+    positive terms with kappa_term(1) > 0: 34; even-order functions: 96, zeros at -1: [1187, 1243, 1315]; "neither" in Theorem 169 with c = 2, 3: 166 (66 with c = 2); in (2, 1, 2): 15
+ok   6. Corollary 39: 34 + 194 = 228 at q = 1; 96 - 3 = 93 at q = -1; the 181 "neither" functions with a non-rational exponent: 166 (c = 2, 3, Theorem 169) + 15 ((2, 1, 2), Theorem 170)
+ALL OK

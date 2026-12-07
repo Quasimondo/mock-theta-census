@@ -9,3 +9,5 @@ Script of `docs/addendum-v174.md`: where the termwise bound of v173 is attained.
   - Part 3 (Theorem 170, Observation M50): the constants Xi of the four classes (2, -+1, 2; +-, +), their closed form at -1, their zeros for N <= 20 and the pattern in (d, e) mod 2N for N <= 14, the relation between neighbouring constants; the double sums in ball arithmetic at zeta = -1, i, e(1/6) against the constants; the order t at the zeros.
   - Part 4 (Theorem 171): the seven classes (a, b, 2; -, +; (-q), 1/(-q)) (66 functions): the constants, their non-vanishing for N <= 20, and the double sums at zeta = -1 (all functions), i and e(1/6) (samples).
 - `run_log.txt`: the complete output; ends with `all checks passed: True`.
+
+Independent check (Claude Opus, 7 Dec 2026): `check_v174.py` (own code; log `run_log_check_v174.txt`); see the note at the top of the addendum.

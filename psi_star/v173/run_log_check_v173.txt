@@ -1,0 +1,20 @@
+    closed forms: 0.0024569 0.0017469 0.0286958; census fits 1/407 = 0.0024570, 7/4007 = 0.0017469, 112/3903 = 0.0286959
+    22 values of kappa_term (all functions, both parities) have no form p/q with q <= 480; the three above are among them
+ok   1. the three non-rational exponents of the table: closed forms at y^3 + y^2 = 1, y^4 + y^3 = 1, y^3 + y = 1 equal kappa_term of the census functions, no p/q with q <= 480; the census fits 1/407, 7/4007, 112/3903 are within 2e-7
+ok      Remark 3: kappa_term at even order for (1, 1, 2) and (1, -1, 2) with two factors 1/(-q): {-1: {np.float64(0.0520833333)}, 1: {np.float64(0.03125)}}
+    (kappa_term, t log f at t = 0.02, 0.01, 0.005, 4 pi^2 kappa_term): [(0.0083333, [np.float64(0.41485), np.float64(0.37881), np.float64(0.35736)], 0.32899), (np.float64(0.0041667), [np.float64(0.24552), np.float64(0.20932), np.float64(0.18892)], np.float64(0.16449))]
+ok   2. Theorem 168: t log f(e^{-t}) -> 4 pi^2 kappa_term within 6 t log(1/t) for (2, -1, 2; (-q), (-q)) and (1, -1, 2; (-q), 1/(-q))
+    6544 cells; with the thresholds of the addendum: {'zero_odd': 1580, 'not': 4544, 'pos_q1': 228, 'pos_even': 192}; with |kappa| < 1e-4 as 0: {'zero_odd': 1581, 'not': 4543, 'pos_q1': 228, 'pos_even': 192}; above the bound: []
+ok   3. Observation M49: 6,544 cells, none above kappa_term; attained with kappa_term > 0 in 420 (192 even, 228 at q = 1), with both 0 in 1,580 at odd order, not attained in 4,544
+ok      with the census threshold |kappa| < 1e-4 for 0 (run2.ct) one cell moves from "not attained" to "both 0": d1702 at e(2/5), kappa = -2.0e-5; the 420 attained cells are the same
+    q = 1: 616 functions with kappa_term > 0: {'nosign_True': 228, 'sign_one_bounded': 194, 'sign_two_below': 194}
+ok      at q = 1: 616 functions with kappa_term > 0; attained exactly by the 228 with no sign on a variable with (-q); 194 with one (-q) and a sign on it are bounded; 194 with two factors (-q) grow below the bound
+    even order: 11 classes, 96 functions
+ok      at even order: the 11 classes of the table with their function counts (96), kappa_term and maximisers
+ok      at q = 1: the 24 classes of the table (228 functions) with kappa_term and maximisers
+    by class (thresholds of the addendum): {'R type': {'below': 172, 'rational': 128}, 'neither': {'rational': 14, 'irrational': 181, 'below': 166}, 'quantum type': {'bounded': 249, 'below': 5}, 'mock': {'rational': 1}}
+    by class (a cell counts as growing only if kappa > 1e-4, as in the census): {'R type': {'below': 172, 'rational': 128}, 'neither': {'rational': 14, 'irrational': 181, 'below': 166}, 'quantum type': {'bounded': 254}, 'mock': {'rational': 1}}
+ok      the table by class of the census with the thresholds of the addendum (mock 1; R type 128 + 172; neither 14 + 181 + 166; quantum type 5 + 249)
+ok      with the census threshold the 5 quantum-type functions "below the bound" (largest kappa 1.2e-6 to 3.2e-6, inside the scatter of the fits) are bounded: quantum type 0 + 254
+ok      the attained exponents without a rational form are exactly the three closed forms: [np.float64(0.001746852), np.float64(0.002456933), np.float64(0.028695849)]
+ALL OK
