@@ -922,6 +922,24 @@
    ]
   },
   {
+   "id": "Theorem 114",
+   "v": 105,
+   "kind": "Theorem",
+   "label": "114",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V105.theorem114",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem114.lean",
+     "line": 90,
+     "scope": "**Theorem 114** (v105): the collapse for `k = 2`, `α = 3`, `rule(A₃(2, 1)) = z₀₁𝔴₊ − Q⁻¹z₀₀𝔴₋` and `rule(A₃(2, 2)) = −z₁₀𝔴₊ + z₁₁𝔴₋`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 115",
    "v": 105,
    "kind": "Theorem",
@@ -990,6 +1008,24 @@
      "file": "lean/MockTheta/Characters.lean",
      "line": 732,
      "scope": "**Theorem 118** (v107), Rogers' identities as theta series: `(q)∞z₀₀ = T₂`, `(q)∞z₀₁ = T₃`, `(q)∞z₁₀ = T₁`, `(q)∞z₁₁ = T₄`, with `T_a = Σ_{n∈ℤ} (q^{15n²+(5−3a)n} − q^{15n²+(5+3a)n+a})`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P89",
+   "v": 109,
+   "kind": "Lemma",
+   "label": "P89",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V109.lemmaP89",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP89.lean",
+     "line": 269,
+     "scope": "**Lemma P89** (v109): `H_n(2, 1; 0; q) = E(r)E(−q^{n+1}) + O(r)O(−q^{n+1})` and `q^{1/4}H_n(2, 2; 0; q) = O(1)E(−q^{n+1}) + E(1)O(−q^{n+1})` for `n ≥ 0`, where `ω(x) = Σ q^{s²/4}xˢ/(q)_s = E(x) + O(x)` and `r = q^{1/2}`."
     }
    ]
   }
