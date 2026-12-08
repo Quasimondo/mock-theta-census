@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v149 P126). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 647b223 (thirty-nine results).
+Reviewed 8 Dec 2026 against `lean/` at commit 5c72f30 (forty results).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-5. **Lemma P104 (v128): part names.** `lemmaP104_ψ` and `lemmaP104_φ` both carry the tag `[formalises: v128 Lemma P104 (part)]`, so the map shows one part called "part". By convention 2 please name them by what they state, e.g. `(φ_α)` and `(ψ_m)`. The lemma's last sentence (φ_α and ψ_m are the only elements of the domains of 𝒯₁, 𝒯₂ with the stated images) is not formalised, as both docstrings say, so the status "partial" is right; a third part `(uniqueness)` would complete it.
+None at the moment.
 
 ### Conventions (how the second instance needs the data)
 
@@ -27,6 +27,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Done
 
+- Lemma P104 (v128), part names (request 5, 8 Dec 2026): the two tags are now `(φ_α)` and `(ψ_m)`. Done in `5c72f30`.
 - Theorem 113 (v105) as a whole (request 4, 8 Dec 2026): `MockTheta.V105.theorem113` combines (i) and (ii) with the whole tag; its scope line says "given Lemma 3.1 of the paper, as in the addendum". Done in `6dd0f39`, status "proved".
 - Lemma P83 (v104) for all x (request 2, 8 Dec 2026): `MockTheta.V104.lemmaP83_whole` with the whole tag; `lemmaP83` now tagged `(at x = 1)`. Done in `91a0176`.
 - Corollary 8 (v104) parts (request 3, 8 Dec 2026): `corollary8` tagged `(table)`, `corollary8_products` tagged `(products)`; status partial, since "modular functions" is not formalised. Done in `91a0176`.
@@ -313,8 +314,16 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v128 Lemma P104
 
-- **Lean:** `MockTheta.V128.lemmaP104_φ` and `MockTheta.V128.lemmaP104_ψ` (`lean/MockTheta/LemmaP104.lean`), both tagged "(part)"; status partial. The finite identities behind them, `Sφ_eq` and `Sψ_eq`, hold for any x ≠ 0, q ≠ 0 in any field.
+- **Lean:** `MockTheta.V128.lemmaP104_φ` (part "φ_α") and `MockTheta.V128.lemmaP104_ψ` (part "ψ_m") (`lean/MockTheta/LemmaP104.lean`); status partial. The finite identities behind them, `Sφ_eq` and `Sψ_eq`, hold for any x ≠ 0, q ≠ 0 in any field.
 - **Definitions:** the coefficients `Aφ q a r` = q^{−(r+1)(a−1−r)}[a + r + 1; 2r + 2] and `Bψ q m r` = q^{−r(m−1−r)}[m + r; 2r + 1]; with a = j + 1 (α = 2a + 1 = 2j + 3) these are the coefficients of v128 §0 item 1, q^{−(r+1)(j−r)}[j + r + 2; 2r + 2] for r ≤ j, and q^{−r(m−1−r)}[m + r; 2r + 1] for r < m. φ_α = x + Σ_r Aφ·x^{−r}(x)_{r+1} (a = 0 gives φ₁ = x) and ψ_m = Σ_r Bψ·x^{−r}(qx)_r. The bases and 𝒯₁, 𝒯₂ are those of v105 (`T1val`, `T2val`), as in the entry on Theorem 113.
 - **Statements:** 𝒯₁φ_α = x^{1−a}(1 + x^α)/(1 + x) and 𝒯₂ψ_m = x^{1−m}(1 − q^mx^{2m})/(1 − qx²), at the points x = qⁿ (n ≥ 1 for φ) in Laurent series at q = X, and as polynomial identities after clearing denominators for every x ≠ 0. This is the first sentence of the lemma (the two formulas hold).
 - **Not formalised:** the second sentence, the uniqueness of φ_α and ψ_m (Step 3 of v128); the docstrings say so.
-- **Verdict:** matches in part, as stated in `lean-status.json`. Open request 5 (the two parts have the same name).
+- **Verdict:** matches in part, as stated in `lean-status.json`.
+
+## v149 Lemma P126
+
+- **Lean:** `MockTheta.ZS.hasSum_Θ` (part "i") and `MockTheta.ZS.CT_Θ_H` (part "ii, j ≥ 0"), `lean/MockTheta/ZSeries.lean`; status partial.
+- **Definitions:** the ring ℚ[z, z⁻¹][[s]] of v148–v153 is K[z, z⁻¹][[s]] over any field K with the topology of coefficientwise convergence, Q = s². Θ = (Q)∞(z²; Q)∞(z⁻²; Q)∞ (`Θ`), CT the constant term in z coefficient by coefficient in s (`CT`), H_m = Σ_i [m; i]_Q z^{m−2i} (`H`), e_{m,j} = (Q^j; Q)_m + Q^j(Q^{j+1}; Q)_m (`eC`). All as in v149.
+- **Statements:** (i) Θ(z) = Σ_k (−1)ᵏ(Q^{k(k+1)/2} + Q^{k(k−1)/2})z^{2k}, which is (−1)ᵏQ^{k(k−1)/2}(1 + Qᵏ)z^{2k} of v149; from the Jacobi triple product of the library, as in v149. (ii) for j ≥ 0: CT[Θ(z)H_m(z)z^{m+2j}] = (−1)ʲQ^{j(j−1)/2}e_{m,j}.
+- **Not formalised** (the docstring says so): (ii) for −m < j < 0 (where e_{m,j} = 0 by (iii)) and the vanishing for N ≢ m mod 2; part (iii), the product form of e_{m,j}. The proof of Lemma P127 (i) uses that CT[Θ·H_m·zⁿ] vanishes unless n = m + 2j with j ≥ 0, so those two missing pieces are needed when P127 is formalised.
+- **Verdict:** matches in part, as stated in `lean-status.json`.
