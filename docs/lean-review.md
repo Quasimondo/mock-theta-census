@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v78). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v78). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit d0e1905 (nineteen results).
+Reviewed 8 Dec 2026 against `lean/` at commit 83eb6ba (twenty-one results).
 
 ## For the Lean instance: requests and conventions
 
@@ -142,6 +142,22 @@ None at the moment.
 - **Lean:** `MockTheta.V61.theorem44` with `theorem44_minus` (I2−) and `theorem44_plus` (I2+), proved.
 - **Statements:** (I2−) n₀Ψ₁ − n₁Ψ₀ = Π·Σ_k p^{2k²+3k}/((Q;Q)_k(1 − p^{2k+1})); (I2+) N₀[θ_j]Ψ₁ − N₁[θ_{j+1}]Ψ₀ = Π·Σ_k p^{2k²+3k}θ_k/((Q;Q)_k(1 − p^{2k+1})). As in v61.
 - **Scope:** p formal, in the field of Laurent series (θ_j and ψ_j have negative powers of p); for complex |p| < 1 the analytic statement follows by absolute convergence, as noted above (v61's bounds on θ_j, ψ_j are what make the sums converge there).
+- **Verdict:** matches.
+
+## v72 Lemma P36
+
+- **Lean:** `MockTheta.V72.lemmaP36` with `lemmaP36_i`, `lemmaP36_ii`, `lemmaP36_iii` (`lean/MockTheta/LemmaP36.lean`), proved.
+- **Definitions:** in the variable P = Q^{1/4} (`pp`, Q = P⁴): H_Q(w) = Σ wᵐQ^{m²/4}/(Q;Q)ₘ; h′_e, h′_o, h_e, h_o the even and odd parts of H_Q(i) and H_Q(iQ^{1/2}) (checked against v72 §2: h_e = Σ(−1)ᵏQ^{k²+k}/(Q;Q)_{2k}, h_o with the exponent ((2k+1)² + 2(2k+1))/4); τ_n, 𝔰, 𝔨, 𝔰′, 𝔨′, (−Q;Q)∞ as in v72. U₊ = (h_e, −Q^{3/4}h′_o), U₋ = (Q^{1/4}h_o, Q·h′_e).
+- **(i):** h_e·h′_e + h_o·h′_o = 1 and det[U₊, U₋] = Q, with I² = −1 and 2 ≠ 0 in K (the proof evaluates H_Q at i, by Theorem 32 (c) as in v72). Matches.
+- **(ii):** 𝔰 − 𝔰′ = h′_e − (−Q;Q)∞ and −𝔨 − 𝔨′ = Q^{−1/4}h′_o. Matches.
+- **(iii):** for arbitrary X, Y: the two identities with H_Q(±iQ^{1/2}) and H_Q(±i), stated doubled (2·(X·U₊ + Y·U₋)_j in place of ½[…]; equivalent since 2 ≠ 0); and for X = 𝔰 + (−Q;Q)∞𝔐, Y = −𝔨 + ½(−Q;Q)∞ and s = ±i the expansions of 𝒯₁(s) and 𝒯₀(s), with Σ(−s)ⁿ = Σ(∓i)ⁿ. Signs checked term by term against v72. Matches.
+- **Verdict:** matches.
+
+## v73 Lemma P37
+
+- **Lean:** `MockTheta.V73.lemmaP37` (`lean/MockTheta/LemmaP37.lean`), with the core `nu_eq` and the finite identity (RS) `sum_qChoose_sq_pow`, proved.
+- **Definitions:** ν_i = N_i[1] = Σ (−1)ʲQ^{j²+ij}/(Q;Q)_j as in v73; h_e, h′_o, U₊ from v72 (the definitions of Lemma P36).
+- **Statement:** ν₀ = (Q;Q²)∞·h_e, ν₁ = (Q;Q²)∞·Q^{−1/4}h′_o, and 𝐧 = (ν₀, −Qν₁) = (Q;Q²)∞·U₊. As in v73. The core identity is proved for any Q with v(Q) ≤ exp(−1), broader than needed.
 - **Verdict:** matches.
 
 ## v78 Lemma P47
