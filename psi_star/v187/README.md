@@ -10,3 +10,5 @@ Script of `docs/addendum-v187.md`: the values of d437, d457, d477, d497 at every
   - Part 5: Observation M73: the power series of the leading term (26 coefficients fitted at N = 1001, …, 3501, 120 digits), and the terms of rate 0 at N = 97, …, 239 (odd) and 96, …, 238 (even), separated by their frequencies in N modulo 48.
   - Part 6: Observation M74: the growth of the coefficients against the two terms of rate 0.
 - `run_log.txt`: ends with `all checks passed: True` (33 checks).
+
+Independent check (Claude Opus, 8 Dec 2026): `check_v187.py` (own code; log `run_log_check_v187.txt`); see the note at the top of the addendum.

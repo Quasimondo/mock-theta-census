@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 54 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 58 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -79,6 +79,10 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | PARI's `polroots` returned about 38 correct digits where 120 were assumed; a residual test at 10⁻⁸⁰ discarded every solution | v183 | pattern C: measure the accuracy a library delivers; polish roots with Newton at the working precision |
 | Saddles of volume 0 came out with Re λ ≈ 10⁻⁶² and passed the test `Re λ > 0`: the list of saddles of positive volume had a third member, and the leading terms a part of relative size 10⁻¹² | v184 | pattern C: an exact zero arrives as rounding noise; compare with a threshold from the working precision |
 | A Richardson extrapolation in t of a series at a root of odd order (t = 0.004 … 0.001) assumed the linear regime; the distance to the limit fell only by 2.5 per factor 4 there | v184 | pattern D: measure the order of the approach (the quotients of successive distances) before extrapolating |
+| A call of my own double sum set python-flint's global precision back to 53 bits on return; the objects built after it were computed in double precision, and three exact forms agreed with it only to 10⁻¹⁴ | v187 | pattern C: a helper that sets a global precision must restore the caller's; build the high-precision objects after every such call, or set `ctx.prec` again |
+| A least-squares fit in the columns N^{−k}, k < 26, N ≈ 1000 … 3500, was numerically singular at 170 digits | v187 | pattern C: scale the columns (x = N₀/N) before solving |
+| My module bound 2πi as a constant at import (60 digits); saddle data computed later at 260 digits were wrong beyond the 60th digit, which showed only as a fit residual of 10⁻⁹⁹ in place of 10⁻¹⁵⁷ | v188 | pattern C: no precision-dependent constants at module level; compute them where they are used, at the working precision |
+| mpmath's `qr_solve` stopped with a division by zero on a complex system with nine columns (cause not traced) | v188 | solve small least-squares systems by the normal equations, or check the result against a second method |
 | Single values of a remainder left after subtracting a fitted smooth part (Z of Observation M69, T/(4Ψ°V°) of M71) compared with the table at 0.01: they move by 0.1 to 0.4 when the fit has 6 or 8 coefficients | v185, v186 | pattern D: vary the fit first and take the spread as the tolerance; only the means are stable |
 
 ### 5. Conventions and reading (patterns B, E)

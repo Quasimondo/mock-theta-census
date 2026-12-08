@@ -1,0 +1,95 @@
+# Lean statements against the addenda
+
+Kept by Claude Opus (the second instance). Lean checks that a proof proves its formal statement; it does not check that the formal statement says what the addendum says. This file records that comparison, one entry per result in `lean/lean-status.json`. For each: the definitions (do the Lean objects match the series of the text, with the same conventions and indices), the scope (formal or analytic, which ring, which hypotheses), and the parts (does the status in `lean-status.json` claim no more than is formalised). The Lean build itself is not repeated here; the status is Lean's.
+
+Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
+
+A note that applies to the entries on q-series (v29 C1, C2 aside, v30, v41, v42, v78). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37) and on laws under τ ↦ −1/τ (v38, v39, v93) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+
+Reviewed 8 Dec 2026 against `lean/` at commit 333ac36 (eleven results).
+
+## v29 Proposition C1
+
+- **Lean:** `MockTheta.propositionC1` (`lean/MockTheta/Stage1.lean`), proved.
+- **Definitions:** L·y = y − zq·σy − zq²·σ²y with σ the shift z ↦ zq, D_h = h·σF − σh·F. The addendum's L (notation line of v29) and D_h(z) = h(z)F(zq) − h(zq)F(z) are the same.
+- **Scope:** any commutative ring, any ring endomorphism σ, z and q elements of the ring; the hypotheses are L·h = 0 and L·F = 1 at the point z. The addendum's proof uses exactly these two equations at z (it inserts zq²F(zq²) and zq²h(zq²)), so nothing about the action of σ on z is needed, and the functions of the addendum are an instance.
+- **Verdict:** matches.
+
+## v29 Proposition C2
+
+- **Lean:** `MockTheta.propositionC2_i`, part (i), proved; `lean-status.json`: partial, (i) proved.
+- **Part (i):** D_B = G·σF − σG·F for B = F + G: the Lean statement is this identity with σ a ring endomorphism. Matches.
+- **Not formalised:** (ii) the Laurent series with the partial sums sₙ, (iii) the sum over shifts, (iv) the tails and Rogers' false theta identity. These are the substance of the proposition; (i) is a line of algebra.
+- **Verdict:** matches in part, as recorded.
+
+## v30 Lemma W
+
+- **Lean:** `MockTheta.lemmaW_v30`, proved.
+- **Definitions:** H(y) = Σ yᵐ r^{m²/4}/(r;r)ₘ with r = p⁴ (`nahmH p`, coefficient p^{m²}/(p⁴;p⁴)ₘ): the H of v30 (v6 §1). y·r^{1/4} is `C p * X`, y·r^{1/2} is `rescale (p^2)`, y ↦ −y is `rescale (-1)`.
+- **Statement:** both identities of the lemma, H(y) − H(yr) = y·r^{1/4}·H(y·r^{1/2}) and H(y)·H(−y·r^{1/2}) + H(−y)·H(y·r^{1/2}) = 2. The equivalent form with the even and odd parts, H_e(y)H_e(y·r^{1/2}) − H_o(y)H_o(y·r^{1/2}) = 1, is not stated separately; it follows from the second identity by splitting into even and odd parts.
+- **Scope:** power series in y over a field with p ≠ 0 and (r;r)ₘ ≠ 0; the addendum's "fixed choice of r^{1/4}" is the choice of p.
+- **Verdict:** matches.
+
+## v33 Lemma W
+
+- **Lean:** `MockTheta.lemmaW_v33` (`lean/MockTheta/Words.lean`, tag "(one step)"), proved; `lean-status.json`: partial.
+- **Definitions:** T = (1 1; 0 1), Σ_m = S·T^{2m}·S = (−1 0; 2m −1) (checked in `Sigma_eq`); n = ⌊a/c⌋ + 1, c₁, d₁, m = ⌈c/(2c₁)⌉, c₂, d₂, g′ exactly as in v33.
+- **Statement:** for g = (a b; c d) with ad − bc = 1, c > 0 even: 0 < c₁ < c, m ≥ 1, 0 ≤ c₂ < c, c₂ even, det g′ = 1, g = Tⁿ·Σ_m·g′, T^{−n}g = (−c₁, −d₁; c, d), c₂ = 0 ⇒ g′ = T^{d₁}, and cx + d > 0 ⇒ c₁x + d₁ > 0 and c₂x + d₂ > 0 for real x. These are the four bullets of the lemma; the moduli ξ, ξ′ of the last bullet are read off g′ and T^{−n}g, and the Lean statement gives those two matrices.
+- **Not formalised:** the iteration to the full word with all m_j ≥ 1.
+- **Verdict:** matches in part (the step), as recorded.
+
+## v37 Lemma W2
+
+- **Lean:** `MockTheta.lemmaW2` (tag "(one step)"), proved; `lean-status.json`: partial.
+- **Statement:** for g = (A B; C D) ∈ SL₂(ℤ), C > 0, n = ⌈A/C⌉, g′ = (C, D; nC − A, nD − B): g = Tⁿ·S·g′, det g′ = 1, 0 ≤ nC − A < C, both rows of g′ positive for x > −D/C, and nC − A = 0 ⇒ C = 1 and g′ = T^D. As in v37.
+- **Not formalised:** the iterated word and the positivity of the forms of the partial products g_j (the paragraph after the bullets).
+- **Verdict:** matches in part (the step), as recorded.
+
+## v38 Proposition X
+
+- **Lean:** `MockTheta.propositionX` with parts (i)–(iii) (`lean/MockTheta/Law.lean`), proved.
+- **Definitions:** c(τ) = e^{πi/4}·τ^{−1/2} with the principal root (`cX`): v38's c. The half-planes are subtypes of ℂ, τ ↦ −1/τ is an involution of each (`halfInv`); 𝒮 is any complex square matrix with 𝒮² = 1, N and G any vector-valued functions.
+- **(i):** c(τ)·c(−1/τ) = +1 above and −1 below the axis, for complex τ. Matches.
+- **(ii):** Lean proves: if the law G = c·𝒮·G′ + N has a solution on the upper half-plane, then N + c·𝒮·N′ = 0; and adding any D = c·𝒮·D′ to a solution gives a solution. The addendum states N + c·𝒮·N′ = 0 for its particular N as a fact from v36; Lean gives it as a consequence of the existence of a solution (for the N of v36 a solution exists, Φ̃, so the two agree in that case). The statement that the law does not determine G matches.
+- **(iii):** exactly one solution among all functions on the lower half-plane, G = ½(N + c·𝒮·N′). Matches; "it is holomorphic" is not formalised (it needs N holomorphic, an analytic input of v35).
+- **Verdict:** matches, with the two scope notes in (ii) and (iii).
+
+## v39 Proposition H
+
+- **Lean:** `MockTheta.propositionH` with `propH_i` … `propH_iv_pos`, proved.
+- **Setting:** any type with an involution σ (for τ ↦ −1/τ), M with values in any ring A acting on a vector space V over a field of characteristic 0, N and G with values in V, G′ = G∘σ. The addendum's N is a vector and M an invertible matrix with E² = 1, E = M·M′.
+- **Statements:** (i) (1 − E)G = N + M·N′ for every solution, without E² = 1. (ii) under E² = 1: a solution exists iff (1 + E)(N + M·N′) = 0, and then G_c = ¾N + ¼E·N + ½M·N′ is one (`lawGc`, as in v39). (iii) two solutions differ by D with D = M·D′ and D = E·D; the converse, that G + D is a solution for every such D, is `propH_iii'` (proved, used for Proposition X (ii), but not part of the combined statement `propositionH`). (iv) E = −1: the solution exists, is unique and is ½(N + M·N′); E = +1: a solution exists iff N + M·N′ = 0, and then ½N is one.
+- **Scope:** broader than the addendum: M need not be invertible, and (i), (iii) hold without E² = 1.
+- **Verdict:** matches.
+
+## v41 Theorem 31
+
+- **Lean:** `MockTheta.Theorem31.theorem31_a` (second equality of (a)) and `theorem31_b` ((b)), proved; `lean-status.json`: partial.
+- **Definitions:** G(x) = Σ xᵐ r^{m(m+1)/2}/(r²;r²)ₘ, U(z) = Σ zᵏ r^{k²+k}(−r;r²)ₖ with u = U(−1) = U₀ and v = U(−r²) = U₁, Tₙ = Σ_{m≤n} (−r)ᵐ/(r²;r²)ₘ, 𝒯(x) = Σ xⁿ r^{n(n+1)/2}Tₙ: the definitions of v41 §1 (U_j = Σ (−1)ᵏ r^{k²+k+2jk}(−r;r²)ₖ = U(−r^{2j})).
+- **Statements:** (a), second equality: G(ir)·u − i·r·G(i)·v = 𝒯(−i), with i any element of the field with i² = −1. (b): G(i·r^J)·G(−i·r^{J+1}) + G(i·r^{J+1})·G(−i·r^J) = 2 for every J ≥ 0, for every i (broader). Both as they are in v41.
+- **Scope:** r is formal: Laurent series in r^{1/2} over a field of characteristic ≠ 2 (for (a)), with the series of the text as infinite sums in the X-adic topology. The identity of formal power series in r gives the identity for complex |r| < 1 (all series converge there), as noted above.
+- **Not formalised:** the first equality of (a), with Σ_{j≥0} (−i)ʲ r^{j(j+1)/2} G(i·r^{j+1}); and (c), the real form with μ₊, μ₋, A₁, A₂, A₃, B₁.
+- **Verdict:** matches in part, as recorded.
+
+## v42 Theorem 32
+
+- **Lean:** `MockTheta.theorem32` (all four parts) and `theorem32_a` … `theorem32_d`, proved.
+- **Definitions:** with q = p⁴: H(ζ) = Σ ζᵐ q^{m²/4}/(q;q)ₘ (`nahmH`); Tₙ(y) = Σ_{m≤n} (q/y)ᵐ/(q;q)ₘ enters as yⁿTₙ(y) = Σ_j y^{n−j}qʲ/(q;q)ⱼ (`partialT`), so y ≠ 0 is not needed; 𝒯_y(ζ) = Σ (ζy)ⁿ q^{n(n−2)/4}Tₙ(y) (`calT`, with q^{n(n−2)/4} = p^{n²}/(p²)ⁿ); 𝔉(z, y; q) = Σ zⁿ q^{n(n+1)/2}(y;q)ₙ (`fam`), and `famZeta` is 𝔉 at z = −ζ²y/q (checked in `coeff_famZeta`: the coefficient of ζ^{2n} is (−y/q)ⁿ times that of zⁿ). ζ′ = ζq^{1/2} is `rescale (p^2)`, ζ ↦ −ζ is `rescale (-1)`, c = ζ·y·q^{−1/4} is `C (y * p⁻¹) * X`, and 𝔉(zq) is `famZeta` at ζ′ (z(ζ′) = zq). All as in v42 §1.
+- **Statements:** (a) is stated as 2𝔉 = H(−ζ)𝒯_y(ζ) + H(ζ)𝒯_y(−ζ) (the ½ moved to the left, fine over a field; (a) itself does not need 2 ≠ 0 in this form); (b), (c), (d) literally.
+- **Scope:** formal power series in ζ over a field with p ≠ 0, (q;q)ₘ ≠ 0, and 2 ≠ 0 for (b). For complex 0 < |q| < 1 every series is entire in ζ, so the analytic statement of v42 follows. The proof of (c) replaces v42's limit j → ∞ by a finite identity (the coefficient of ζ^{2n} vanishes by a factor 1 − q⁰): a different proof of the same statement.
+- **Verdict:** matches (broader: y = 0 allowed).
+
+## v78 Lemma P47
+
+- **Lean:** `MockTheta.lemmaP47` (tag "(F)"), proved; `lean-status.json`: partial.
+- **Definitions:** F(z) = 𝔉(z, −q; q) = Σ zⁿ q^{n(n+1)/2}(−q;q)ₙ (`famQ q (-q)`): the F of v78 (from v75). zq·F(zq) is `C q * X * rescale q`, zq²·F(zq²) is `C (q^2) * X * rescale (q^2)`.
+- **Statement:** the first statement of the lemma, F(z) = 1 + zq·F(zq) + zq²·F(zq²), as an identity of power series in z over any commutative ring. It is derived from the functional equation of the whole family, 𝔉(z) = 1 + zq·𝔉(zq) − zqy·𝔉(zq²), at y = −q.
+- **Scope:** for complex |q| < 1, F is entire in z, so the statement "for all z" follows.
+- **Not formalised:** the second statement (the same equation for O(z) = −F̌(1/z)/(2z), a series in 1/z) and that F − O solves the homogeneous equation.
+- **Verdict:** matches in part, as recorded.
+
+## v93 Lemma P70
+
+- **Lean:** `MockTheta.lemmaP70`, proved.
+- **Statement:** N a constant complex matrix with N² = 1, g and ψ vector-valued functions on the lower half-plane with g(x) = x⁻¹·N·g(−1/x) + ψ(x): then 2g(x) = ψ(x) + x⁻¹·N·ψ(−1/x), and ψ = 0 forces g = 0. As in v93 (the case E = −1 of Proposition H, since x⁻¹·(−1/x)⁻¹ = −1).
+- **Verdict:** matches.

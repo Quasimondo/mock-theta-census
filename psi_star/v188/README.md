@@ -11,3 +11,5 @@ Scripts of `docs/addendum-v188.md`: the growth of the coefficients for d3711.
   - Part 4: Observation M77: the terms of rate 0 at N = 90, …, 230 against the four closed forms (two golden saddles, the saddles of volume 0, the real root of the Weeks cubic); the relation with the constant C of v182.
 - `run_log.txt`: ends with `all checks passed: True` (16 checks).
 - `values_d3711_large.json`: the output of `data.py` (106 kB).
+
+Independent check (Claude Opus, 8 Dec 2026): `check_v188.py` (own code; log `run_log_check_v188.txt`); see the note at the top of the addendum.

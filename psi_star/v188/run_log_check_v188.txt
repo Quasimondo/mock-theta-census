@@ -1,0 +1,59 @@
+Part 1. Values
+     DFT against the direct double sum, N = 5, 6, 41, 42, 300, 301, 600, 601: 2.9e-68
+   [ok] own DFT evaluation = direct double sum (both forms) to 1e-55
+     N: 242 values from 1200 to 4801
+     242 values with 200 digits in 190 s
+     values_d3711_large.json against the own values: largest relative difference 4.0e-205
+   [ok] Ns = 1200, 1201, 1230, ..., 4800, 4801 (242 values); the file agrees with the own values to 1e-190
+   [191 s]
+Part 2. The joint fit
+     leading saddles: 2  lam = (0.225054805013 + 7.74422883804j)  G's equal: 0.0
+     lam2 = (0.150036536675 + 4.39285842931j)
+     residuals: J = 56: 9.5e-157, J = 32: 6.0e-143  [96 s]
+     c0 = (-1.2045395927661805 + 1.1000701133624432j)  2G = (-1.2045395927661805 + 1.1000701133624432j)  |c0 - 2G| = 4.7e-62
+     c1/c0 = (-0.601105030803 + 0.03201758517156j)   d0 = (1.1956642739137916 + 0.79785592670900955j)  |d0 - edge constant of v184| = 1.4e-48   d1/d0 = (1.53309887386 - 1.08742610511j)
+   [ok] residuals 9.5e-157 (J = 56) and 6e-143 (J = 32): both below 1e-140
+   [ok] c0 = 2G to 25 digits, c1/c0 = -0.6011050308030 + 0.0320175851716i
+   [ok] d0 = the constant of the edge term of v184 to 15 digits, d1/d0 = 1.53309887386 - 1.08742610511i
+   [287 s]
+Part 3. Observation M75
+     volume-0 saddles: 2  exponents ['(-3.234773575e-262 + 4.931894572j)', '(-1.29390943e-261 + 4.931894572j)']  2G_sigma = (1.3138527161e-61 + 1.150490337j)  A = (0.22505481 - 0.32925839j) |A| = 0.39882
+   [ok] two saddles of volume 0 with one exponent; 2G_sigma = 1.1504903370i; A = 0.2250548 - 0.3292584i, |A| = 0.39882
+     c_{k+1}A/c_k - k: 12: (-0.0137 - 0.00949j), 20: (-0.00831 - 0.00629j), 28: (-0.00572 - 0.00426j), 36: (-0.00436 - 0.00321j), 44: (-0.00352 - 0.00256j), 50: (-0.00317 - 0.00232j)
+   [ok] c_{k+1}A/c_k - k as in the table (1e-4)
+     3 corrections, k = 20 ... 49: 2 pi i X/(2G_sigma) = (1.0000024 - 2.7981402e-6j), u1 = (-0.00111 + 0.4453j), residual 1.2e-7
+   [ok]   3 corrections: 2 pi i X/(2G_sigma) = (1.0000024 - 2.8e-6j) (3e-7), u1 = (-0.0011 + 0.4453j) (2e-4)
+     4 corrections, k = 24 ... 49: 2 pi i X/(2G_sigma) = (1.0000015 - 6.0596e-7j), u1 = (-0.0004211 + 0.4452j), residual 2.0e-8
+   [ok]   4 corrections: 2 pi i X/(2G_sigma) = (1.0000015 - 6.0e-7j) (3e-7), u1 = (-0.0004 + 0.4452j) (2e-4)
+   [287 s]
+Part 4. Observation M76
+     A_E = (-0.075018268 - 0.20977776j)  |A_E| = 0.22279
+   [ok] A_E = -0.0750183 - 0.2097778i, |A_E| = 0.22279
+     d_{j+1}A_E/d_j - j: 12: (0.55 + 0.0022j), 16: (0.51 - 0.026j), 18: (0.5 + 0.0042j), 20: (0.49 - 0.011j)
+   [ok] d_{j+1}A_E/d_j - j = 0.55, 0.51 - 0.03i, 0.50, 0.49 - 0.01i (0.01)
+     I = 1: (-1.01081 - 0.016014j), (-1.00513 - 0.012037j), (-1.00317 - 0.00897333j), (-1.0025 - 0.00705948j), (-1.00231 - 0.00582396j)
+     I = 2: (-1.00537 - 0.00290758j), (-1.001 - 0.00212258j), (-0.999839 - 0.000990882j), (-0.999701 - 0.00037413j), (-0.999904 - 7.1011e-5j)
+     I = 4: (-1.00592 - 0.00251334j), (-1.00132 - 0.0019142j), (-1.00005 - 0.000861951j), (-0.999846 - 0.000286515j), (-1.00001 - 7.61313e-6j)
+     I = 8: (-1.00591 - 0.00252256j), (-1.00131 - 0.00191513j), (-1.00004 - 0.000862108j), (-0.999845 - 0.000286544j), (-1.00001 - 7.61479e-6j)
+   [ok] the table of section 3 (2e-4); with I = 4 the quotient at j = 22 is -1 to 2e-5
+   [287 s]
+Part 5. Observation M77
+     lam(-1/phi) = (1.18333333333333 - 3.15261636888621e-62j) * pi i;  lam(phi) = (-0.0166666666666667 + 0.0j) * pi i
+   [ok] (a), (b): x = -1/phi (m = n = -1) and x = phi (m = n = 0) are saddles with exponents 71 pi i/60 and -i pi/60 exactly; the two Li2 values
+     G(-1/phi) = (2.145992115e-61 + 1.879162832j)  G(phi) = (0.0 - 0.2183905161j)  eigenvalues of iH at phi / i: (3.381966 + 0.0j) (1.381966 + 0.0j)
+   [ok] G(-1/phi) = 2i phi^3/sqrt((phi^2+1)(phi^2+3)) = 1.879163i, G(phi) = -2i/(phi^3 sqrt((1+s)(3+s))) = -0.218391i (s = 1/phi^2)
+   [ok] C = pi phi/sqrt((1+s)(3+s)) = 2.351279258, 2 pi i G(phi) = 4C/phi^4 = 1.372188082, phi^-2 + 2 phi^-3 + phi^-4 = 1
+     y = 1.3247179572  theta = -0.01543736734  D = (1.1743126 - 1.1743126j) = 1.66073 e^(i -0.25 pi)
+   [ok] y = 1.3247179572, theta = -0.0154373673, D = 1.6607 e^(-i pi/4)
+     |T3|/N from 0.314 to 4.47; smallest terms at most 2.0e-17 (leading series, relative) and 2.7e-9 (edge)
+   [ok] |T3|/N between 0.31 and 4.5; smallest terms below 1e-6 and 0.28
+     even 90 ... 200: (-1.0809e-6 + 1.8792j), (0.001158 - 0.2192j), (2.7153e-5 - 1.8422e-5j), (-0.00309 + 0.00256j), (-1.072 + 1.238j); residual 0.035
+     even 100 ... 220: (-6.7419e-5 + 1.8792j), (0.00175 - 0.2181j), (1.707e-5 + 9.3753e-5j), (-0.00239 - 0.0128j), (-1.084 + 1.266j); residual 0.11
+     even 120 ... 230: (-0.0001819 + 1.8792j), (0.002623 - 0.2161j), (-0.00014067 + 0.00017244j), (0.0216 - 0.027j), (-1.06 + 1.332j); residual 0.21
+     odd 91 ... 199: (8.7287e-6 + 1.8791j), (0.001023 - 0.2186j), (5.318e-5 + 2.3012j), (-1.03 - 0.0589j), (1.243 - 1.142j); residual 0.033
+     odd 101 ... 219: (-3.4877e-5 + 1.8792j), (0.0005707 - 0.2173j), (-1.8326e-5 + 2.3012j), (-1.02 - 0.0656j), (1.207 - 1.12j); residual 0.1
+     odd 121 ... 229: (-0.0001309 + 1.8793j), (-0.002025 - 0.2157j), (-0.00020228 + 2.3012j), (-0.994 - 0.0581j), (1.118 - 1.07j); residual 0.19
+   [ok] six windows: G(-1/phi) (3e-4), G(phi) (4e-3), 4G_sigma at odd and 0 at even N (5e-4), -(-1)^N D (0.25), residual below 0.25
+     odd N: quotient of the columns e^{lam_sigma N} and N e^{lam_sigma N}: (-0.0256 + 0.449j), (-0.0285 + 0.445j), (-0.0252 + 0.432j)
+   [ok] this quotient is -0.026 + 0.449i, -0.029 + 0.445i, -0.025 + 0.432i (0.005), close to u1 = 0.445i
+all checks passed: True   (19 checks, 288 s)

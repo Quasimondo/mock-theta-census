@@ -1,0 +1,68 @@
+   [ok] d437, d457, d477, d497 = (1, -1, 3; -, +; d = 1), e = -1, 1, 3, 5
+Part 1. Lemma P183
+   [ok] (a) a_{-1-i} = -2(-1)^i (-q)_i and V_e^(-1-i) = 1 - V_{-e}^(i) at q = 0.3 + 0.2i, i <= 8, e = -5 ... 5 (recurrences)
+   [ok] (b) odd N = 5, 7, 9, 15, 41 (four roots each): a_{m+N} = -a_m/2, V^(m+N) - V° = -(V^(m) - V°) for -2N <= m < N; (-zeta;zeta)_{N-1} = 1, V_e° + V_{-e}° = 1
+   [ok] (c) N = 4 ... 100 even: (-zeta;zeta)_i = 0 for i >= M (so a_m = 0 below -M), |(-zeta;zeta)_{M-1}|^2 = M, = M^(1/2) e(-(M-1)/8) at e(-1/N)
+   [0 s]
+Part 2. Theorem 193
+     35 roots, four functions: largest relative difference of the three forms from the double sum 1.8e-40
+   [ok] Theorem 193: the three forms equal phi (double sum of Theorem 156) to 1e-38
+   [ok] alpha_n = 3 (-1)^n zeta^{-n(n-1)/2} (-zeta;zeta)_{n-1} rho_n, 1 <= n < N, at e(-1/7), e(-2/15), e(-3/41)
+   [0 s]
+Part 3. Theorem 194
+     37 roots, four functions: largest relative difference 2.3e-41
+   [ok] Theorem 194: -sum_{-M<=m<0} a_m V^(m) + Delta_e = phi (double sum of Theorem 184) to 1e-38; Delta_{-e} = -Delta_e
+   [ok] kappa_k = (-1)^k zeta^k R_k/P(k) for 0 <= k < M at e(-1/8), e(-3/20), e(-5/34)
+     d437 |Delta/phi| at N = 40, 100, 200, 400: 0.108, 3.73e-5, 2.31e-11, 4.34e-24
+   [ok] |Delta/phi| = 0.108, 3.7e-5, 2.3e-11, 4.3e-24
+   [1 s]
+Part 4. Observation M72
+     N = 40: (-1.34225 - 1.45004j), (-0.47456 - 0.51266j), (-0.3784 - 0.3107j)
+     N = 100: (-1.40159 - 1.39129j), (-0.49554 - 0.49189j), (-0.3695 - 0.3257j)
+     N = 400: (-1.42008 - 1.4132j), (-0.50208 - 0.49964j), (-0.3617 - 0.3394j)
+     N = 1600: (-1.41569 - 1.41398j), (-0.50052 - 0.49992j), (-0.3577 - 0.3464j)
+     N = 6400: (-1.41458 - 1.41416j), (-0.50013 - 0.49998j), (-0.3556 - 0.35j)
+     N = 6402: (-1.4146 - 1.41427j), (-0.50014 - 0.50002j), (-0.3494 - 0.3536j)
+   [ok] the table of section 4 (N = 40, 100, 400, 1600, 6400, 6402)
+   [ok] Delta_{-1} = -2w N^(3/2) e^(i pi N/3)(1 + o(1)): within 0.0004 at N = 6400 and 0.12 from N = 40 on
+     largest difference of the extrapolated radial limit from 2 sum (-1)^i P(i): 6.7e-20
+   [ok] Psi(zeta) = 2 sum_{i<M} (-1)^i (-zeta;zeta)_i at e(1/2), e(1/4), e(3/4), e(1/6), e(3/8), e(3/10), e(5/12) (below 7e-20)
+     mean of (-1)^((e+1)/2) Delta_e/(2N Psi(zeta)), N = 192 ... 238: (0.999911 - 0.00041929j), (0.999911 - 0.00041929j), (0.999911 - 0.00041929j), (0.999911 - 0.00041929j)
+   [ok] the mean is 0.99991 - 0.00042i for the four functions (5e-5)
+   [11 s]
+Part 5. Observation M73
+     lam1 = (0.15003653667507266277 + 4.3928584293082238031j)
+   [ok] lam1 = 0.1500365 + 4.3928584i (the Weeks rate)
+     e = -1: 26 coefficients from 51 odd N, residual 3.6e-57, c1/c0 = (1.9755528 - 1.8451091j)
+     e = +1: 26 coefficients from 51 odd N, residual 3.2e-57, c1/c0 = (4.3630508 - 0.99470868j)
+     e = +3: 26 coefficients from 51 odd N, residual 2.4e-57, c1/c0 = (5.8827693 + 1.7045328j)
+     e = +5: 26 coefficients from 51 odd N, residual 2.9e-57, c1/c0 = (6.5347083 + 6.2526155j)
+     e = -1: c0 (fit) - c0 (edge term of v184) = 5.6e-43; even N gives the same c0: 8.3e-60
+     e = +1: c0 (fit) - c0 (edge term of v184) = 4.9e-43; even N gives the same c0: 7.5e-60
+     e = +3: c0 (fit) - c0 (edge term of v184) = 3.7e-43; even N gives the same c0: 7.0e-60
+     e = +5: c0 (fit) - c0 (edge term of v184) = 4.7e-43; even N gives the same c0: 5.9e-60
+   [ok] residual of the fit below 1e-50 (text: 3e-57)
+   [ok] c0 = the constant of the edge term of v184 to 30 digits, the same at even and odd N, for the four functions
+   [ok] d437: c1/c0 = 1.975553 - 1.845109i
+     d437: smallest term / N^(1/2), largest over N = 97 ... 239: 0.000962
+   [ok] the smallest term is below 0.0011 N^(1/2) for N = 97 ... 239 (d437)
+     e = -1, odd: A0 = (1.319 + 0.02399j), mean of -(8/3)V°/N = (1.328 - 0.0005281j), A11 = (-0.7031 + 0.7066j), |A3| = 0.128, A8 = (0.0237 + 0.0247j), largest other 0.0038; |T/(4 Psi° V°)| from 0.819 to 1.27
+     e = -1, even: A11 = (0.7015 - 0.705j), A0 = (0.0203 - 0.0214j), A9 = (-0.14 - 0.132j), largest other 0.0034; |T/Delta| from 0.962 to 1.04
+     e = +1, odd: A0 = (-1.353 + 0.02288j), mean of -(8/3)V°/N = (-1.34 + 0.0005281j), A11 = (-0.7113 - 0.7078j), |A3| = 0.129, A8 = (0.0239 + 0.0244j), largest other 0.0049; |T/(4 Psi° V°)| from 0.815 to 1.26
+     e = +1, even: A11 = (0.7132 + 0.7072j), A0 = (0.0254 - 0.0273j), A9 = (0.14 + 0.133j), largest other 0.0049; |T/Delta| from 0.958 to 1.04
+     e = +3, odd: A0 = (1.307 + 0.03989j), mean of -(8/3)V°/N = (1.327 + 0.0003906j), A11 = (0.7236 - 0.706j), |A3| = 0.129, A8 = (0.0236 + 0.0252j), largest other 0.006; |T/(4 Psi° V°)| from 0.826 to 1.29
+     e = +3, even: A11 = (-0.7245 + 0.7075j), A0 = (0.0315 - 0.0368j), A9 = (-0.14 - 0.132j), largest other 0.0058; |T/Delta| from 0.96 to 1.04
+     e = +5, odd: A0 = (-1.368 + 0.04059j), mean of -(8/3)V°/N = (-1.339 - 0.0007541j), A11 = (0.6895 + 0.7502j), |A3| = 0.128, A8 = (0.0217 + 0.026j), largest other 0.0085; |T/(4 Psi° V°)| from 0.824 to 1.28
+     e = +5, even: A11 = (-0.6879 - 0.7501j), A0 = (0.0416 - 0.0469j), A9 = (0.142 + 0.133j), largest other 0.0081; |T/Delta| from 0.96 to 1.04
+   [ok] odd window N = 193 ... 239: A0, A11 as in the table (2e-3), A11 = -e^{i pi e/4} within 0.06, the other A_j small
+   [ok] even window N = 192 ... 238: A11, A0, A9 as in the table (2e-3), A11 = e^{i pi e/4} within 0.03; |T/Delta| between 0.96 and 1.04
+   [49 s]
+Part 6. Observation M74
+     |A1| = 0.25329  |A2| = 0.24102
+   [ok] |A1| = 0.2533, |A2| = 0.2410
+     e = -1: 2 pi i X1/tau1 = 0.9967, 0.9952, 0.996, 0.9973, 0.9979 ; 2 pi i X2/tau2 = -0.988, -0.988, -0.979, -0.988, -0.996
+     e = +1: 2 pi i X1/tau1 = 0.9956, 0.995, 0.9964, 0.9972, 0.9975 ; 2 pi i X2/tau2 = -0.993, -1.0, -1.0, -1.0, -0.996
+     e = +3: 2 pi i X1/tau1 = 0.9945, 0.9956, 0.9964, 0.9972, 0.9974 ; 2 pi i X2/tau2 = -1.09, -1.06, -1.06, -1.05, -1.04
+     e = +5: 2 pi i X1/tau1 = 0.996, 0.995, 0.9967, 0.9972, 0.9973 ; 2 pi i X2/tau2 = -1.24, -1.2, -1.17, -1.15, -1.14
+   [ok] the table of section 6 (first two columns; imaginary parts below 0.006 and 0.11)
+all checks passed: True   (22 checks, 49 s)
