@@ -191,6 +191,32 @@ if __name__=='__main__':
     lamx=1j/(2*pi)*(l*l/2+polylog(2,mpf(1)/2)+pi**2/12-2j*pi*(-mpf(1)/2)*l)
     print('   the saddle x = -1/2 of the sum in the first variable (l = -log 2 - i pi, m = -1/2): lam = %s; i pi/3 = %s i'%(nstr(lamx,15),nstr(pi/3,15)))
     check('its exponent is i pi/3',fabs(lamx-1j*pi/3)<1e-30)
+    # two more functions: d457 (the class of d437) and d681 (class (1, 1, 3; +, +), no sign; leading term also of the Weeks rate)
+    print('   two more functions, h = 1: |phi/leading - smooth part| e^{Re(lam1) N}/N')
+    def remainder(fid):
+        y=cands[fid]
+        def rat(N):
+            v=tomp(phi(y,-1,N)); L,u=leading(y,N,1,0.1); return v/L,L
+        A_=matrix(len(Ns),5); b_=matrix(len(Ns),1)
+        for i,N in enumerate(Ns):
+            for k in range(5): A_[i,k]=mpf(N)**(-k)
+            b_[i]=rat(N)[0]
+        c_=lu_solve(A_.H*A_,A_.H*b_); out={0:[],1:[]}
+        for N in list(range(40,97,8))+list(range(41,98,8)):
+            r,L=rat(N); e_=r-sum(c_[k]/mpf(N)**k for k in range(5))
+            out[N%2].append((N,fabs(e_)*exp(re(lam1)*N)/N,e_*L*exp(-1j*pi*N/3)/mpf(N)**mpf('1.5'),fabs(e_)))
+        return out
+    o457=remainder(457); o681=remainder(681)
+    for nm,o in (('d457 (1, -1, 3; -, +; d = e = 1)',o457),('d681 (1, 1, 3; +, +; d = 1, e = -1)',o681)):
+        for par in (0,1):
+            print('      %s, N %s: %s;  decay rate of the remainder between the first and the last N: %s'%(nm,'even' if par==0 else 'odd',', '.join('%s (N=%d)'%(nstr(t[1],3),t[0]) for t in o[par]),nstr(log(o[par][0][3]/o[par][-1][3])/(o[par][-1][0]-o[par][0][0]),3)))
+    ze=sum(t[2] for t in o457[0])/8; zo=sum(t[2] for t in o457[1])/8
+    print('      d457: mean of Z = (phi - leading * smooth part) e^{-i pi N/3}/N^{3/2}: %s (N even, largest deviation %s), %s (N odd, largest deviation %s)'%(nstr(ze,4),nstr(max(fabs(t[2]-ze) for t in o457[0]),3),nstr(zo,4),nstr(max(fabs(t[2]-zo) for t in o457[1]),3)))
+    check('d457: the same kind of term as d437: the scaled remainder is between 1.2 and 1.7 at even N and between 0.35 and 0.6 at odd N',
+          all(1.2<t[1]<1.7 for t in o457[0]) and all(0.35<t[1]<0.6 for t in o457[1]))
+    check('d457: the means of Z are within 0.05 of 2 e^{i pi/4} (N even) and -(2/3) e^{i pi/4} (N odd), the opposite of d437',fabs(ze-2*w)<0.05 and fabs(zo+2*w/3)<0.05)
+    check('d681, N even: a remainder of the same rate, scaled values between 0.15 and 0.35; N odd: the remainder decays more slowly (rate below 0.11), a correction of the saddle in two variables that is present at odd N only',
+          all(0.15<t[1]<0.35 for t in o681[0]) and log(o681[1][0][3]/o681[1][-1][3])/(o681[1][-1][0]-o681[1][0][0])<0.11)
     # Lemma P181 as power series
     M=140
     def ser(c): return fmpq_poly(c)

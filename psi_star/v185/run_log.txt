@@ -6,7 +6,7 @@ Part 2. Lemma P180: the sum over the negative quadrant, and one formula for both
    147 cases (8 functions, their saddles of volume >= 0, eta = e(p/2h) for (h, p) = (1,2), (3,2), (3,4), (5,2), (5,6), (7,4), (9,2))
    [ok] sum over t1, t2 <= -1 of T = (-1)^{rho1+rho2} eta^K Omega_flat(eta)
    [ok] the term of v184 for p even, 4 X e^{lam_flat X} G_flat Omega_flat(eta), equals X e^{lam X} G times the sum over the negative quadrant
-Part 3. Observation M67: the series F of d3711 (saddle (m, n) = (-2, -1)) in the disc, q = eta e^{-t}  [27 s]
+Part 3. Observation M67: the series F of d3711 (saddle (m, n) = (-2, -1)) in the disc, q = eta e^{-t}  [25 s]
    eta = 1, target (1.0 + 0.0j):
       t = 0.04      F = (1.199703045 + 0.0j)               F - target = (0.1997 + 0.0j)
       t = 0.02      F = (1.082508969 + 0.0j)               F - target = (0.08251 + 0.0j)
@@ -50,13 +50,13 @@ Part 3. Observation M67: the series F of d3711 (saddle (m, n) = (-2, -1)) in the
       t = 0.005     F = (1.03034734 + 0.0j)                F - target = (0.03035 + 0.0j)
       linear extrapolation from the last two: (0.9993171827 + 0.0j), difference from the target 0.000683
    [ok] d4201, eta = 1: extrapolated within 0.01 of the sum over the negative quadrant
-Part 4. Observation M68: the partner of d3711 at eta = e(-1/N)  [77 s]
+Part 4. Observation M68: the partner of d3711 at eta = e(-1/N)  [76 s]
    [ok] the values agree with the sums of parts 2 and 3 at N = 9, 10, 15
    N = [160, 320, 640]: log|psi(e(-1/N))| = c N + beta log N + g with 2 pi c = 1.015019, beta = 0.99156   (the volume of the regular ideal tetrahedron is 1.014941606)
    [ok]    2 pi c within 0.0002 of 1.0149416, beta within 0.02 of 1
    N = [161, 321, 641]: log|psi(e(-1/N))| = c N + beta log N + g with 2 pi c = 1.0150184, beta = 0.9916   (the volume of the regular ideal tetrahedron is 1.014941606)
    [ok]    2 pi c within 0.0002 of 1.0149416, beta within 0.02 of 1
-Part 5. Observation M69 and Lemma P181: the term of rate 0 of d437  [78 s]
+Part 5. Observation M69 and Lemma P181: the term of rate 0 of d437  [77 s]
    smooth part of phi/leading from N = 240 ... 440: 1 + ((1.97554 - 1.84515j))/N + ((-8.5984 - 18.944j))/N^2 + ...
    N even:  N, |phi/leading - smooth part|, the same times e^{Re(lam1) N}/N, Z = (phi - leading * smooth part) e^{-i pi N/3}/N^{3/2}, and Z without the two saddles of volume 0
         40   0.1269      1.282     (-1.5384 - 1.3291j)      (-1.5384 - 1.3291j)
@@ -86,6 +86,15 @@ Part 5. Observation M69 and Lemma P181: the term of rate 0 of d437  [78 s]
    h = 5, p = 302: (phi/leading - 1) X = (-1.146 - 0.01168j) with the leading term alone, (-1.403 + 0.177j) with the two saddles of volume 0 added (large X: 1.90 - 1.97i)
    the saddle x = -1/2 of the sum in the first variable (l = -log 2 - i pi, m = -1/2): lam = (0.0 + 1.0471975511966j); i pi/3 = 1.0471975511966 i
    [ok] its exponent is i pi/3
+   two more functions, h = 1: |phi/leading - smooth part| e^{Re(lam1) N}/N
+      d457 (1, -1, 3; -, +; d = e = 1), N even: 1.32 (N=40), 1.56 (N=48), 1.34 (N=56), 1.54 (N=64), 1.38 (N=72), 1.51 (N=80), 1.35 (N=88), 1.57 (N=96);  decay rate of the remainder between the first and the last N: 0.131
+      d457 (1, -1, 3; -, +; d = e = 1), N odd: 0.428 (N=41), 0.552 (N=49), 0.424 (N=57), 0.542 (N=65), 0.454 (N=73), 0.511 (N=81), 0.428 (N=89), 0.58 (N=97);  decay rate of the remainder between the first and the last N: 0.129
+      d681 (1, 1, 3; +, +; d = 1, e = -1), N even: 0.269 (N=40), 0.299 (N=48), 0.282 (N=56), 0.223 (N=64), 0.194 (N=72), 0.216 (N=80), 0.226 (N=88), 0.198 (N=96);  decay rate of the remainder between the first and the last N: 0.14
+      d681 (1, 1, 3; +, +; d = 1, e = -1), N odd: 0.289 (N=41), 0.368 (N=49), 0.274 (N=57), 0.586 (N=65), 1.38 (N=73), 1.91 (N=81), 2.64 (N=89), 4.22 (N=97);  decay rate of the remainder between the first and the last N: 0.0867
+      d457: mean of Z = (phi - leading * smooth part) e^{-i pi N/3}/N^{3/2}: (1.406 + 1.41j) (N even, largest deviation 0.171), (-0.4748 - 0.4754j) (N odd, largest deviation 0.146)
+   [ok] d457: the same kind of term as d437: the scaled remainder is between 1.2 and 1.7 at even N and between 0.35 and 0.6 at odd N
+   [ok] d457: the means of Z are within 0.05 of 2 e^{i pi/4} (N even) and -(2/3) e^{i pi/4} (N odd), the opposite of d437
+   [ok] d681, N even: a remainder of the same rate, scaled values between 0.15 and 0.35; N odd: the remainder decays more slowly (rate below 0.11), a correction of the saddle in two variables that is present at odd N only
    d437 = E - U V0 as power series: agreement of the coefficients up to q^100 (computed to q^101)
    [ok] Lemma P181 holds to q^100 at least
-all checks passed: True   (19 checks, 79 s)
+all checks passed: True   (22 checks, 78 s)
