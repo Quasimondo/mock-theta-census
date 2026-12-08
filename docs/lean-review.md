@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104, v105, v107) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorem 115, v107 Theorem 118). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 4e03b56 (twenty-eight results).
+Reviewed 8 Dec 2026 against `lean/` at commit c844980 (thirty-four results).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,8 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-None at the moment.
+2. **Lemma P83 (v104): the identity for all x.** The lemma states E(x)·E(rx) − O(x)·O(rx) = 1 for all x, and then its value at x = 1, z₀₀z₁₀ − Q·z₀₁z₁₁ = 1. `lemmaP83` states only the value at x = 1 but carries the whole tag, so the status reads "proved" (convention 1). Either add the general identity as a power series in x (ω(x) = Σ Q^{s²/4}xˢ/(Q)_s is the H of Lemma W of v30 in the base Q, and E(x)E(rx) − O(x)O(rx) = 1 is the even/odd form of `lemmaW_v30`'s second identity, so it should follow from it by splitting into even and odd parts), or tag the present theorem `[formalises: v104 Lemma P83 (at x = 1)]`.
+3. **Corollary 8 (v104): the last sentence.** The corollary is the table and the sentence "so 𝒜*, ℬ* are sums of two products (theta series)·(theta series)/(Q)∞², hence modular functions". `corollary8` states the table and carries the whole tag (status "proved"); its own scope line says the rest is not part of it. Please tag it `[formalises: v104 Corollary 8 (table)]`. The product form, (Q)∞²·𝒜* and (Q)∞²·ℬ* as differences of products of the T_a with the N(r, s), is within reach with Theorem 118 and could be a second part; "modular functions" needs modular forms and would stay open, so the status should be partial.
 
 ### Conventions (how the second instance needs the data)
 
@@ -223,6 +224,41 @@ None at the moment.
 - **Scope:** as Lemma P82.
 - **Verdict:** matches.
 
+## v104 Lemma P83
+
+- **Lean:** `MockTheta.V104.lemmaP83` (`lean/MockTheta/LemmaP83.lean`), proved; tagged with the whole lemma.
+- **Definitions:** Rogers' series z₀₀ = Σ Q^{j²}/(Q)_{2j}, z₀₁ = Σ Q^{j²+j}/(Q)_{2j+1}, z₁₀ = Σ Q^{j²+j}/(Q)_{2j}, z₁₁ = Σ Q^{j²+2j}/(Q)_{2j+1} (`zR a b`): as in v104 and v107.
+- **Statement:** z₀₀z₁₀ − Q·z₀₁z₁₁ = 1, the value at x = 1. v104's proof is carried out in y = x² as identities of power series.
+- **Not formalised:** the identity E(x)·E(rx) − O(x)·O(rx) = 1 for all x, the first statement of the lemma.
+- **Verdict:** mismatch in the status: the tag claims the whole lemma, the statement covers its consequence at x = 1. Open request 2.
+
+## v104 Theorem 111
+
+- **Lean:** `MockTheta.V104.theorem111` (`lean/MockTheta/Theorem111.lean`), proved.
+- **Definitions:** R_{2,ℓ}, R^{(3)}_{2,ℓ} (`R1 u χ`, `R3 u χ`, χ = ℓ − 1) are the double sums of v101 §1 for k = 2. Checked against v101: for F₁ the exponent m² + (χ − 1)m outside and j(j+1)/2 − mj inside (v101 writes j(j−1)/2 + (1 − m)j), c = 2m + χ, u_{j−c}; for F₃ the outer exponent mc − m² with c = 2m + χ − 1 ≥ 0 (Lean counts m from 1 − χ, written M = m + 1 − χ), the inner j(j−1)/2 + (2 − m)j − c − 1, u_{j−c−1}, and the sign −. 𝔲_±, 𝔳_± as in v104; u κ stands for u_{−κ}.
+- **Statement:** the four collapsed formulas of v104 §0 item 1 (the third sum written with i + 1 in place of i), for any sequence u of power series (v(u_κ) ≤ 1); v104 states them for the lattice values, which are power series, so the formal statement is broader.
+- **Verdict:** matches.
+
+## v104 Theorem 112
+
+- **Lean:** `MockTheta.V104.theorem112` (`lean/MockTheta/Characters.lean`), proved.
+- **Statement:** the eight evaluations of the table, with a_κ = Q^κe_κ, b_κ = Q^{κ−1}D_κ, N(r, s) = Σ_n (Q^{35n²+(7r−5s)n} − Q^{35n²+(7r+5s)n+rs}); the third row written with i + 1 in place of i. Every entry and every power of Q checked against v104.
+- **Scope:** Laurent series over any field; the theorem's words "characters of the Virasoro minimal model M(5,7)" name the N(r, s)/(Q)∞ (the Rocha-Caridi formula, from memory in v104); Lean states the formulas, not the name.
+- **Verdict:** matches.
+
+## v104 Corollary 8
+
+- **Lean:** `MockTheta.V104.corollary8` (`lean/MockTheta/Theorem111.lean`), proved; tagged with the whole corollary.
+- **Statement:** the eight entries of the table, (Q)∞·𝒜* and (Q)∞·ℬ* for F₁ and F₃, ℓ = 1, 2, with 𝒜* = R(a), ℬ* = R(b). Every entry checked against v104.
+- **Not formalised:** the last sentence (the product form with Rogers' products, and "hence modular functions").
+- **Verdict:** matches for the table; mismatch in the status (whole tag). Open request 3.
+
+## v105 Theorem 115
+
+- **Lean:** `MockTheta.V104.theorem115` (`lean/MockTheta/Characters.lean`), proved.
+- **Statement:** the four sums Σ Q^{i²−2i}a_{2i}/(Q)_{2i} = N(1,2)/(Q)∞, Σ Q^{i²−2i}b_{2i}/(Q)_{2i} = N(3,2)/(Q)∞, Σ Q^{i²−i}a_{2i+1}/(Q)_{2i+1} = Q³N(4,2)/(Q)∞, Σ Q^{i²−i}b_{2i+1}/(Q)_{2i+1} = N(2,2)/(Q)∞. As in v105. Cauchy's summation, which v105 takes as given, is proved in Lean.
+- **Verdict:** matches.
+
 ## v107 Lemma P87
 
 - **Lean:** `MockTheta.V107.lemmaP87` with `lemmaP87_a`, `lemmaP87_R00`, `_R01`, `_R10`, `_R11` (`lean/MockTheta/Schur.lean`), proved.
@@ -235,4 +271,10 @@ None at the moment.
 - **Lean:** `MockTheta.V107.lemmaP88` (`lean/MockTheta/Schur.lean`), proved.
 - **Statement:** D_{κ+1} = Σ_n (−1)ⁿq^{n(5n+1)/2}[κ; ⌊(κ − 5n)/2⌋] and e_{κ+1} = Σ_n (−1)ⁿq^{n(5n−3)/2}[κ; ⌊(κ − 5n)/2⌋ + 1] for κ ≥ 0, that is Schur's identities for κ ≥ 1 with the index shifted by one; the exponent n(5n−3)/2 written as n(5n+1)/2 − 2n.
 - **Scope:** as Lemma P87.
+- **Verdict:** matches.
+
+## v107 Theorem 118
+
+- **Lean:** `MockTheta.V104.theorem118` (`lean/MockTheta/Characters.lean`), proved.
+- **Statement:** (Q)∞z₀₀ = T₂, (Q)∞z₀₁ = T₃, (Q)∞z₁₀ = T₁, (Q)∞z₁₁ = T₄ with T_a = Σ_n (Q^{15n²+(5−3a)n} − Q^{15n²+(5+3a)n+a}) (v106 §1). As in v107. The proof is v107's (Lemma P87 (b) and Cauchy's summation), with Cauchy's summation now proved.
 - **Verdict:** matches.
