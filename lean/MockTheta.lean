@@ -8,6 +8,7 @@ public import MockTheta.Law
 public import MockTheta.Words
 public import MockTheta.Stage3Finite
 public import MockTheta.PropN
+public import MockTheta.LemmaP14
 public import MockTheta.ForMathlib.ValuedStrong
 public import MockTheta.ForMathlib.PowerSeriesHasSum
 public import MockTheta.ForMathlib.ValuedNonarchimedean

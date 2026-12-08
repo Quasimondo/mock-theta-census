@@ -30,21 +30,21 @@ theorem Valued.exists_mul_subset_self {R Γ₀ : Type*} [Ring R]
   refine ⟨{x | Valued.v.restrict x < γ.1} ∩ {x | Valued.v.restrict x < 1}, ?_, o1.inter o2,
     fun x hx ↦ hγ hx.1, ?_⟩
   · refine ⟨?_, ?_⟩
-    · show Valued.v.restrict (0 : R) < γ.1
+    · change Valued.v.restrict (0 : R) < γ.1
       rw [map_zero]; exact zero_lt_iff.mpr γ.ne_zero
-    · show Valued.v.restrict (0 : R) < 1
+    · change Valued.v.restrict (0 : R) < 1
       rw [map_zero]; exact zero_lt_one
   · rintro _ ⟨x, ⟨hx, hx1⟩, y, ⟨hy, hy1⟩, rfl⟩
     have hx' : Valued.v.restrict x < γ.1 := hx
     have hx1' : Valued.v.restrict x < 1 := hx1
     have hy1' : Valued.v.restrict y < 1 := hy1
     refine ⟨?_, ?_⟩
-    · show Valued.v.restrict (x * y) < γ.1
+    · change Valued.v.restrict (x * y) < γ.1
       rw [map_mul]
       calc Valued.v.restrict x * Valued.v.restrict y < γ.1 * 1 :=
             mul_lt_mul'' hx' hy1' zero_le zero_le
         _ = γ.1 := mul_one _
-    · show Valued.v.restrict (x * y) < 1
+    · change Valued.v.restrict (x * y) < 1
       rw [map_mul]
       calc Valued.v.restrict x * Valued.v.restrict y < 1 * 1 :=
             mul_lt_mul'' hx1' hy1' zero_le zero_le

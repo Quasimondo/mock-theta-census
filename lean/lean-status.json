@@ -360,6 +360,26 @@
    ]
   },
   {
+   "id": "Lemma P14",
+   "v": 60,
+   "kind": "Lemma",
+   "label": "P14",
+   "status": "partial",
+   "parts": {
+    "formal series, bounded coefficients": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.PropN.lemmaP14",
+     "part": "formal series, bounded coefficients",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP14.lean",
+     "line": 37,
+     "scope": "**Lemma P14** (v60)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P16",
    "v": 61,
    "kind": "Lemma",
