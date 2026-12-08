@@ -67,6 +67,7 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
 | Lemma P16 (v61), finite identity | `MockTheta.lemmaP16_finite` in `MockTheta/Stage3Finite.lean` | The recursion of W_i and its iteration to every I, in any commutative ring. The limit I → ∞ (bounded Y) is not done. |
 | Lemma P68 (v92) | `MockTheta.lemmaP68` | Over a field with (Q)_m ≠ 0; by the q-binomial theorem and the vanishing factor (Q^{−N};Q)_n = 0 for n > N (no generating functions). |
 | Lemma P69 (v92) | `MockTheta.lemmaP69` | All claims except "preserve the summand of P", which is the preserved form 3X² − 5Y² and parity. |
+| Proposition N (v28), (N1) and (N2) | `MockTheta.PropN.propN_N1`, `propN_N2` in `MockTheta/PropN.lean` | Infinite sums in the field of formal Laurent series in q (X-adic topology); double sums over ℕ × ℕ, unordered. Euler's identity from AxiomMath/RogersRamanujan. (N3)–(N5) not done. |
 | Lemma W (v33) | `MockTheta.lemmaW_v33`, `lemmaW_v33_word` in `MockTheta/Words.lean` | All claims of the step, including positivity and the two moduli (as matrix identities), and the iterated word with all `m_j ≥ 1`. |
 | Lemma W2 (v37) | `MockTheta.lemmaW2`, `lemmaW2_word` | The step, and the iterated word with `n_j ≥ 1` in the middle and both forms of every partial product positive where `Cx + D > 0`. |
 

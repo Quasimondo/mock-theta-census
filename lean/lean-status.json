@@ -8,6 +8,35 @@
  ],
  "results": [
   {
+   "id": "Proposition N (v28)",
+   "v": 28,
+   "kind": "Proposition",
+   "label": "N",
+   "status": "partial",
+   "parts": {
+    "N1": "proved",
+    "N2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.PropN.propN_N1",
+     "part": "N1",
+     "status": "proved",
+     "file": "lean/MockTheta/PropN.lean",
+     "line": 163,
+     "scope": "**Proposition N (N1)** (v28): `M·f₁* = Σ_{n,k≥0} (−1)ⁿ q^{Q₁(n,k)}/(q;q)ₖ` (`s = 1`), and `M·f₀*` is the same with `Q₀` (`s = 0`), `Q_s(n,k) = n² + sn + nk + k(k+1)/2`."
+    },
+    {
+     "name": "MockTheta.PropN.propN_N2",
+     "part": "N2",
+     "status": "proved",
+     "file": "lean/MockTheta/PropN.lean",
+     "line": 184,
+     "scope": "**Proposition N (N2)** (v28): `M·θ₄·R₁ = Σ_{n,k≥0} (−1)^{n+k} q^{Q₁(n,k)}/(q;q)ₖ` (`s = 1`), and `M·θ₄·R₀` is the same with `Q₀` (`s = 0`)."
+    }
+   ]
+  },
+  {
    "id": "Proposition C1",
    "v": 29,
    "kind": "Proposition",

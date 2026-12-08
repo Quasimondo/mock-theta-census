@@ -57,6 +57,9 @@ style, so that it can later be offered to Mathlib or to AxiomMath/RogersRamanuja
 - `ValuedNonarchimedean.lean`: every valued ring is a `NonarchimedeanRing` (missing in Mathlib at
   v4.36.0); a family of Laurent series tends to 0 when its orders tend to infinity; summability
   from a valuation bound.
+- `ValuedStrong.lean`: every valued ring is a `StrongNonarchimedeanRing` (the class of
+  AxiomMath/RogersRamanujan), so its q-series theorems (Euler, q-binomial, Jacobi triple product)
+  apply in `LaurentSeries K`; `X` is topologically nilpotent there.
 - `PowerSeriesHasSum.lean`: evaluation of a power series at a point where its terms tend to 0,
   as a `HasSum`, and its compatibility with `+`, `·` (Cauchy product, nonarchimedean),
   constants, `X` and `rescale`. Mathlib's `PowerSeries.eval₂` only covers topologically
