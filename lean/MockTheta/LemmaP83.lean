@@ -223,12 +223,10 @@ lemma zR_mul_B : zR (K := K) 0 1 * zR 1 1 = ∑' m, BS m := by
 `z₀₀ = Σ_j Q^{j²}/(Q)_{2j}`, `z₀₁ = Σ_j Q^{j²+j}/(Q)_{2j+1}`, `z₁₀ = Σ_j Q^{j²+j}/(Q)_{2j}`,
 `z₁₁ = Σ_j Q^{j²+2j}/(Q)_{2j+1}`.
 
-Scope: in `K⸨X⸩` (`K` any field) with `Q = X` (`pp`). v104's proof with `ω(x)` and
-`r = Q^{1/2}` is carried out in the variable `y = x²` (no fractional powers), as identities of
-formal power series in `y`; the general statement `E(x)E(rx) − O(x)O(rx) = 1` for all `x` is
-not formalised, only its value at `x = 1`.
+Scope: in `K⸨X⸩` (`K` any field) with `Q = X` (`pp`); the value at `x = 1`. The identity for
+all `x` is `lemmaP83_whole`.
 
-[formalises: v104 Lemma P83] -/
+[formalises: v104 Lemma P83 (at x = 1)] -/
 theorem lemmaP83 :
     zR (K := K) 0 0 * zR 1 0 - (pp : K⸨X⸩) * zR 0 1 * zR 1 1 = 1 := by
   have h0 := (summable_AS (K := K)).tsum_eq_zero_add
@@ -237,5 +235,23 @@ theorem lemmaP83 :
     exact tsum_congr fun m ↦ AS_succ m
   rw [zR_mul_A, mul_assoc, zR_mul_B, h0, h1, AS_zero]
   ring
+
+/-- **Lemma P83** (v104), whole: `E(x)·E(rx) − O(x)·O(rx) = 1` for all `x`, and at `x = 1`
+`z₀₀z₁₀ − Q·z₀₁z₁₁ = 1`.
+
+Scope: in `K⸨X⸩` (`K` any field) with `Q = X` (`pp`). The identity for all `x` is stated in the
+variable `y = x²`, as an identity of formal power series in `y` over `K⸨X⸩`: with
+`e(y) = Σ_j Q^{j²}y^j/(Q)_{2j}` (`eS`) and `o(y) = Σ_j Q^{j²+j}y^j/(Q)_{2j+1}` (`oS`) one has
+`E(x) = e(x²)`, `E(rx) = e(Qx²)`, `O(x)O(rx) = Q^{1/4}x·o(x²)·Q^{3/4}x·o(Qx²) = Qy·o(y)o(Qy)`,
+so `E(x)E(rx) − O(x)O(rx) = 1` is `e(y)e(Qy) − Qy·o(y)o(Qy) = 1` (`CS = 1`; `rescale Q` is
+`y ↦ Qy`). This avoids the quarter powers `Q^{1/4}`; the identity in the variable `x` itself
+(over `K⸨X^{1/4}⸩`) is not stated.
+
+[formalises: v104 Lemma P83] -/
+theorem lemmaP83_whole :
+    eS (K := K) * PowerSeries.rescale (pp : K⸨X⸩) eS -
+        PowerSeries.C (pp : K⸨X⸩) * PowerSeries.X * (oS * PowerSeries.rescale (pp : K⸨X⸩) oS) = 1 ∧
+      zR (K := K) 0 0 * zR 1 0 - (pp : K⸨X⸩) * zR 0 1 * zR 1 1 = 1 :=
+  ⟨CS_eq_one, lemmaP83⟩
 
 end MockTheta.V104

@@ -509,10 +509,11 @@ lemma v_bSeq (κ : ℕ) : Valued.v (bSeq (pp : K⸨X⸩) κ) ≤ 1 := by
 
 Scope: in `K⸨X⸩` (`K` any field) with `Q = X` (`pp`); `a_κ = aSeq`, `b_κ = bSeq`,
 `N(r, s) = NRS r s`, `z_{ab} = zR a b`; `𝒜*`, `ℬ*` are `R1`, `R3` (the double sums of Theorem
-111) at `u = a`, `u = b`. The proof is Theorem 111 and Theorem 112. The modularity of `𝒜*`, `ℬ*`
-and the theta identities (M14) are not part of this statement.
+111) at `u = a`, `u = b`. The proof is Theorem 111 and Theorem 112. The last sentence of the
+corollary (products of theta series over `(Q)∞²`) is `corollary8_products`; "modular functions"
+and the theta identities (M14) are not formalised.
 
-[formalises: v104 Corollary 8] -/
+[formalises: v104 Corollary 8 (table)] -/
 theorem corollary8 :
     ((pp : K⸨X⸩); pp)_∞ * R1 (aSeq pp) 0 = zR 0 0 * NRS 1 1 - pp ^ 4 * zR 0 1 * NRS 4 1 ∧
     ((pp : K⸨X⸩); pp)_∞ * R1 (bSeq pp) 0 = pp * zR 0 0 * NRS 3 1 - zR 0 1 * NRS 2 1 ∧
@@ -536,5 +537,40 @@ theorem corollary8 :
   · rw [R3_zero v_bSeq, vP, vM, h6.tsum_eq, h8.tsum_eq, hz]; field_simp; ring
   · rw [R3_one v_aSeq, vP, vM, h5.tsum_eq, h7.tsum_eq, hz]; field_simp
   · rw [R3_one v_bSeq, vP, vM, h6.tsum_eq, h8.tsum_eq, hz]; field_simp
+
+/-- **Corollary 8** (v104), the products: `(Q)∞²·𝒜*` and `(Q)∞²·ℬ*` are sums of two products
+`T_a·N(r, s)` of theta series, by the table and Rogers' identities `(Q)∞z₀₀ = T₂`,
+`(Q)∞z₀₁ = T₃`, `(Q)∞z₁₀ = T₁`, `(Q)∞z₁₁ = T₄` (Theorem 118):
+
+| | `(Q)∞²·𝒜*` | `(Q)∞²·ℬ*` |
+|---|---|---|
+| `F₁, ℓ = 1` | `T₂N(1,1) − Q⁴T₃N(4,1)` | `Q·T₂N(3,1) − T₃N(2,1)` |
+| `F₁, ℓ = 2` | `Q⁴T₁N(4,1) − Q·T₄N(1,1)` | `T₁N(2,1) − Q²T₄N(3,1)` |
+| `F₃, ℓ = 1` | `−T₂N(1,3) + Q·T₃N(1,4)` | `Q⁻¹(−T₂N(2,4) + T₃N(2,3))` |
+| `F₃, ℓ = 2` | `Q·T₄N(1,3) − Q·T₁N(1,4)` | `T₄N(2,4) − Q⁻¹T₁N(2,3)` |
+
+Scope: as `corollary8`; `T_a = Tser a` (the theta series of Theorem 118, as sums over `ℤ`). That
+these are modular functions (they are quotients of theta functions) needs modular forms and is
+not formalised.
+
+[formalises: v104 Corollary 8 (products)] -/
+theorem corollary8_products :
+    ((pp : K⸨X⸩); pp)_∞ ^ 2 * R1 (aSeq pp) 0 = Tser 2 * NRS 1 1 - pp ^ 4 * Tser 3 * NRS 4 1 ∧
+    ((pp : K⸨X⸩); pp)_∞ ^ 2 * R1 (bSeq pp) 0 = pp * Tser 2 * NRS 3 1 - Tser 3 * NRS 2 1 ∧
+    ((pp : K⸨X⸩); pp)_∞ ^ 2 * R1 (aSeq pp) 1 = pp ^ 4 * Tser 1 * NRS 4 1 - pp * Tser 4 * NRS 1 1 ∧
+    ((pp : K⸨X⸩); pp)_∞ ^ 2 * R1 (bSeq pp) 1 = Tser 1 * NRS 2 1 - pp ^ 2 * Tser 4 * NRS 3 1 ∧
+    ((pp : K⸨X⸩); pp)_∞ ^ 2 * R3 (aSeq pp) 0 = -(Tser 2 * NRS 1 3) + pp * Tser 3 * NRS 1 4 ∧
+    ((pp : K⸨X⸩); pp)_∞ ^ 2 * R3 (bSeq pp) 0 =
+      (pp : K⸨X⸩)⁻¹ * (-(Tser 2 * NRS 2 4) + Tser 3 * NRS 2 3) ∧
+    ((pp : K⸨X⸩); pp)_∞ ^ 2 * R3 (aSeq pp) 1 = pp * Tser 4 * NRS 1 3 - pp * Tser 1 * NRS 1 4 ∧
+    ((pp : K⸨X⸩); pp)_∞ ^ 2 * R3 (bSeq pp) 1 =
+      Tser 4 * NRS 2 4 - (pp : K⸨X⸩)⁻¹ * Tser 1 * NRS 2 3 := by
+  obtain ⟨c1, c2, c3, c4, c5, c6, c7, c8⟩ := corollary8 (K := K)
+  obtain ⟨t00, t01, t10, t11⟩ := theorem118 (K := K)
+  rw [← t00, ← t01, ← t10, ← t11]
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩ <;>
+  [rw [sq, mul_assoc, c1]; rw [sq, mul_assoc, c2]; rw [sq, mul_assoc, c3]; rw [sq, mul_assoc, c4];
+    rw [sq, mul_assoc, c5]; rw [sq, mul_assoc, c6]; rw [sq, mul_assoc, c7];
+    rw [sq, mul_assoc, c8]] <;> ring
 
 end MockTheta.V104
