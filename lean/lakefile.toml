@@ -1,0 +1,27 @@
+name = "MockTheta"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["MockTheta"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+# The repository licence is stated once in ../LICENSE, not in per-file headers.
+weak.linter.style.header = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+# q-series foundations: q-Pochhammer, q-binomial theorem, Jacobi triple product, Bailey's lemma,
+# Rogers–Ramanujan (arXiv:2607.01544). Pinned to a commit; it pins the same Mathlib as we do.
+[[require]]
+name = "RogersRamanujan"
+git = "https://github.com/AxiomMath/RogersRamanujan"
+rev = "dd2ad2fe532b84a189812a30e3d3aec15a87eb60"
+
+[[lean_lib]]
+name = "MockTheta"
