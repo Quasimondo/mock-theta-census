@@ -3,6 +3,7 @@ module
 public import MockTheta.Theorem113
 import Mathlib.Tactic
 import RogersRamanujan.Algebra.BigOperators.Intervals
+public import RogersRamanujan.NumberTheory.QTheory.RogersRamanujan
 
 /-!
 # The Bailey pairs of Lovejoy (2014), Theorem 1.1
@@ -352,5 +353,278 @@ theorem aab {q : F} (hq : Gen q) (α β : ℕ → F) (h : Bailey.IsBaileyPair q 
     have := hne (2 * n)
     rw [poch_q_eq hq (2 * n)]
     field_simp
+
+/-! ## Assembly: Theorem 1.1 (i) of Lovejoy -/
+
+/-- `(Aj² + Bj)/2`. -/
+def PQ (A B : ℤ) (j : ℤ) : ℤ := (A * j ^ 2 + B * j) / 2
+
+lemma two_PQ (A B j : ℤ) (h : Even (A + B)) : 2 * PQ A B j = A * j ^ 2 + B * j := by
+  apply Int.mul_ediv_cancel'
+  obtain ⟨t, ht⟩ := Int.even_mul_succ_self (j - 1)
+  obtain ⟨c, hc⟩ := h
+  exact ⟨A * t + c * j, by linear_combination A * ht + j * hc⟩
+
+lemma PQ_zero (A B : ℤ) : PQ A B 0 = 0 := by simp [PQ]
+
+lemma sum_αsym_Icc (g : ℤ → F) (n : ℕ) :
+    ∑ j ∈ range (n + 1), αsym g j = ∑ ν ∈ Icc (-(n : ℤ)) n, g ν := by
+  induction n with
+  | zero => simp [αsym]
+  | succ n ih =>
+    rw [sum_range_succ, ih]
+    have h1 : Icc (-((n + 1 : ℕ) : ℤ)) ((n + 1 : ℕ) : ℤ) =
+        insert (-(n : ℤ) - 1) (insert ((n : ℤ) + 1) (Icc (-(n : ℤ)) n)) := by
+      rw [insert_Icc_right_eq_Icc_add_one (by omega), insert_Icc_left_eq_Icc_sub_one (by omega)]
+      congr 1; push_cast; ring
+    rw [h1, sum_insert (by rw [mem_insert, mem_Icc]; omega), sum_insert (by rw [mem_Icc]; omega),
+      αsym,
+      ite_eq_right_of_eq_false _ _ (eq_false (Nat.succ_ne_zero n))]
+    push_cast
+    rw [show -(n : ℤ) - 1 = -((n : ℤ) + 1) by ring]
+    ring
+
+lemma αsym_zero_eq {g : ℤ → F} : αsym g 0 = g 0 := by simp [αsym]
+
+/-- The chain relative to `1` raises `A` by `2`. -/
+lemma chain_PQ (q : F) (hq : q ≠ 0) (A B : ℤ) (h : Even (A + B)) (n : ℕ) :
+    (1 : F) ^ n * q ^ (n ^ 2) * αsym (gP q (PQ A B)) n = αsym (gP q (PQ (A + 2) B)) n := by
+  have e : ∀ j : ℤ, PQ (A + 2) B j = PQ A B j + j ^ 2 := fun j ↦ by
+    have h1 := two_PQ A B j h
+    have h2 := two_PQ (A + 2) B j (by rw [show A + 2 + B = A + B + 2 by ring]; exact h.add even_two)
+    linarith
+  rcases n with _ | n
+  · simp [αsym, gP, PQ_zero]
+  · have h1 : q ^ ((n + 1) ^ 2) = q ^ (((n + 1 : ℕ) : ℤ) ^ 2) := by
+      rw [← zpow_natCast]; congr 1
+    have h2 : q ^ ((n + 1) ^ 2) = q ^ ((-((n + 1 : ℕ) : ℤ)) ^ 2) := by
+      rw [h1]; congr 1
+    simp only [αsym, ite_eq_right_of_eq_false _ _ (eq_false (Nat.succ_ne_zero n)), gP, e,
+      zpow_add₀ hq, one_pow, one_mul]
+    rw [mul_add]
+    nth_rewrite 1 [h1]
+    rw [h2]
+    ring
+
+/-- After `r` rounds of (chain, change of base) from the unit pair: `A = B = 2r + 1`. -/
+noncomputable def βR (q : F) : ℕ → ℕ → F
+  | 0 => fun n ↦ if n = 0 then 1 else 0
+  | r + 1 => fun n ↦ q ^ n * ∑ j ∈ range (n + 1), (1 : F) ^ j * q ^ (j ^ 2) *
+      bInv (q; q)_(n - j) * βR q r j
+
+lemma unit_PQ (q : F) : RogersRamanujan.α₁ q = αsym (gP q (PQ 1 1)) := by
+  funext n
+  rcases n with _ | n
+  · simp [RogersRamanujan.α₁, αsym, gP, PQ_zero]
+  · have h1 := V73.choose_two_cast (n + 1)
+    have e1 : PQ 1 1 ((n + 1 : ℕ) : ℤ) = (((n + 1).choose 2 + (n + 1) : ℕ) : ℤ) := by
+      have := two_PQ 1 1 ((n + 1 : ℕ) : ℤ) ⟨1, rfl⟩
+      push_cast at h1 this ⊢; linarith
+    have e2 : PQ 1 1 (-((n + 1 : ℕ) : ℤ)) = (((n + 1).choose 2 : ℕ) : ℤ) := by
+      have := two_PQ 1 1 (-((n + 1 : ℕ) : ℤ)) ⟨1, rfl⟩
+      push_cast at h1 this ⊢; linarith
+    simp only [RogersRamanujan.α₁, αsym, ite_eq_right_of_eq_false _ _ (eq_false
+      (Nat.succ_ne_zero n)), gP, e1, e2, zpow_natCast, zpow_neg]
+    rw [← inv_pow, inv_neg, inv_one]
+    ring
+
+theorem stageR {q : F} (hq : Gen q) (r : ℕ) :
+    Bailey.IsBaileyPair 1 q (αsym (gP q (PQ (2 * r + 1) (2 * r + 1)))) (βR q r) := by
+  induction r with
+  | zero =>
+    have := isBaileyPair_α₁_β (q := q)
+      (fun k ↦ isUnit_iff_ne_zero.mpr (hq.poch_q k))
+    rw [unit_PQ q] at this
+    convert this using 2
+    · simp
+    · funext n; simp [βR, RogersRamanujan.β]
+  | succ r ih =>
+    have hc := chain hq (one_mul_poch_ne hq) _ _ ih
+    have hA : Even ((2 * r + 1 : ℤ) + (2 * r + 1)) := ⟨2 * r + 1, rfl⟩
+    rw [show (fun n ↦ (1 : F) ^ n * q ^ (n ^ 2) * αsym (gP q (PQ (2 * r + 1) (2 * r + 1))) n) =
+      αsym (gP q (PQ ((2 * r + 1) + 2) (2 * r + 1))) from
+        funext (chain_PQ q hq.ne_zero _ _ hA)] at hc
+    have hb := bis hq (PQ ((2 * r + 1) + 2) (2 * r + 1)) (fun j ↦ by
+      have h1 := two_PQ ((2 * r + 1) + 2) (2 * r + 1) j ⟨2 * r + 2, by ring⟩
+      have h2 := two_PQ ((2 * r + 1) + 2) (2 * r + 1) (-j - 1) ⟨2 * r + 2, by ring⟩
+      linarith) _ hc
+    have e : (fun j ↦ PQ ((2 * r + 1) + 2) (2 * r + 1) j + j) =
+        PQ (2 * ((r + 1 : ℕ) : ℤ) + 1) (2 * ((r + 1 : ℕ) : ℤ) + 1) := funext fun j ↦ by
+      have h1 := two_PQ ((2 * r + 1) + 2) (2 * r + 1) j ⟨2 * r + 2, by ring⟩
+      have h2 := two_PQ (2 * ((r + 1 : ℕ) : ℤ) + 1) (2 * ((r + 1 : ℕ) : ℤ) + 1) j
+        ⟨2 * r + 3, by push_cast; ring⟩
+      push_cast at h2 ⊢; linarith
+    rw [e] at hb
+    exact hb
+
+/-- The `β` of the chain (`qBaileyLemma_limit`). -/
+noncomputable def chainβ (a q : F) (β : ℕ → F) (n : ℕ) : F :=
+  ∑ j ∈ range (n + 1), a ^ j * q ^ (j ^ 2) * bInv (q; q)_(n - j) * β j
+
+theorem chain_iter {a q : F} (hq : Gen q) (ha : ∀ k, (a * q; q)_k ≠ 0) (α β : ℕ → F)
+    (h : Bailey.IsBaileyPair a q α β) (c : ℕ) :
+    Bailey.IsBaileyPair a q (fun n ↦ (a ^ n * q ^ (n ^ 2)) ^ c * α n) ((chainβ a q)^[c] β) := by
+  induction c with
+  | zero => simpa using h
+  | succ c ih =>
+    rw [Function.iterate_succ_apply']
+    have := chain hq ha _ _ ih
+    have e : (fun n ↦ (a ^ n * q ^ (n ^ 2)) ^ (c + 1) * α n) =
+        fun n ↦ a ^ n * q ^ (n ^ 2) * ((a ^ n * q ^ (n ^ 2)) ^ c * α n) := funext fun n ↦ by ring
+    rw [e]
+    exact this
+
+lemma gP_shift {q : F} (hq0 : q ≠ 0) (P Q : ℤ → ℤ) (h : ∀ j, Q j = j ^ 2 + P j) (j : ℤ) :
+    gP q Q j = q ^ (j ^ 2) * gP q P j := by
+  rw [gP, gP, h, zpow_add₀ hq0]; ring
+
+lemma gP_inv (q : F) (P : ℤ → ℤ) : gP q⁻¹ P = gP q (fun j ↦ -P j) := by
+  funext j; simp [gP, zpow_neg]
+
+lemma αsym_mul (q : F) (g h : ℤ → F) (hg : ∀ j : ℤ, h j = q ^ (j ^ 2) * g j) (n : ℕ) :
+    q ^ (n ^ 2) * αsym g n = αsym h n := by
+  rcases n with _ | n
+  · simp [αsym, hg]
+  · have h1 : q ^ ((n + 1) ^ 2) = q ^ (((n + 1 : ℕ) : ℤ) ^ 2) := by
+      rw [← zpow_natCast]; congr 1
+    have h2 : q ^ ((n + 1) ^ 2) = q ^ ((-((n + 1 : ℕ) : ℤ)) ^ 2) := by
+      rw [h1]; congr 1
+    simp only [αsym, ite_eq_right_of_eq_false _ _ (eq_false (Nat.succ_ne_zero n)), hg]
+    rw [mul_add]
+    nth_rewrite 1 [h1]
+    rw [h2]
+
+lemma PQ_add_two (A B : ℤ) (h : Even (A + B)) (j : ℤ) : PQ (A + 2) B j = j ^ 2 + PQ A B j := by
+  have h1 := two_PQ A B j h
+  have h2 := two_PQ (A + 2) B j (by rw [show A + 2 + B = A + B + 2 by ring]; exact h.add even_two)
+  linarith
+
+lemma PQ_dual (A B : ℤ) (h : Even (A + B)) (j : ℤ) : PQ (2 - A) (-B) j = j ^ 2 + -PQ A B j := by
+  have h1 := two_PQ A B j h
+  have h2 := two_PQ (2 - A) (-B) j
+    (by rw [show 2 - A + -B = 2 - (A + B) by ring]; exact even_two.sub h)
+  linarith
+
+lemma pow_αsym_PQ {q : F} (hq0 : q ≠ 0) (A B : ℤ) (h : Even (A + B)) (c n : ℕ) :
+    ((1 : F) ^ n * q ^ (n ^ 2)) ^ c * αsym (gP q (PQ A B)) n =
+      αsym (gP q (PQ (A + 2 * c) B)) n := by
+  induction c with
+  | zero => simp
+  | succ c ih =>
+    rw [pow_succ', mul_assoc, ih, one_pow, one_mul]
+    apply αsym_mul
+    intro j
+    apply gP_shift hq0
+    intro i
+    rw [show A + 2 * ((c + 1 : ℕ) : ℤ) = (A + 2 * c) + 2 by push_cast; ring]
+    exact PQ_add_two _ _
+      (by rw [show A + 2 * c + B = A + B + 2 * c by ring]; exact h.add (even_two_mul _)) i
+
+/-- `r` rounds of Step 2, then `c` chains: `A = 2r + 2c + 1`, `B = 2r + 1`. -/
+theorem stageC {q : F} (hq : Gen q) (r c : ℕ) :
+    Bailey.IsBaileyPair 1 q (αsym (gP q (PQ (2 * r + 1 + 2 * c) (2 * r + 1))))
+      ((chainβ 1 q)^[c] (βR q r)) := by
+  have := chain_iter hq (one_mul_poch_ne hq) _ _ (stageR hq r) c
+  have e : (fun n : ℕ ↦ ((1 : F) ^ n * q ^ (n ^ 2)) ^ c *
+      αsym (gP q (PQ (2 * r + 1) (2 * r + 1))) n) =
+      αsym (gP q (PQ (2 * r + 1 + 2 * c) (2 * r + 1))) :=
+    funext (pow_αsym_PQ hq.ne_zero _ _ ⟨2 * r + 1, rfl⟩ c)
+  rw [e] at this
+  exact this
+
+/-- Lovejoy's `β` in Theorem 1.1 (i), built step by step. -/
+noncomputable def βL (q : F) (r c K : ℕ) : ℕ → F :=
+  (chainβ q q)^[K] fun n ↦ q ^ (-((n : ℤ) ^ 2 + n)) * (chainβ 1 q⁻¹)^[c] (βR q⁻¹ r) n
+
+/-- Lovejoy's Theorem 1.1 (i) as a Bailey pair relative to `q`, before the sums are expanded. -/
+theorem lovejoy_i {q : F} (hq : Gen q) (r c K : ℕ) :
+    Bailey.IsBaileyPair q q (fun n ↦ (q ^ n * q ^ (n ^ 2)) ^ K * (q ^ (n ^ 2) *
+      (1 - q ^ (2 * n + 1)) / (1 - q) * ∑ ν ∈ Icc (-(n : ℤ)) n,
+        gP q (PQ (-(2 * r + 1 + 2 * c)) (-(2 * r + 1))) ν)) (βL q r c K) := by
+  have h1 := stageC hq.inv r c
+  have h2 := dual hq _ _ h1
+  have hE : Even ((2 * (r : ℤ) + 1 + 2 * c) + (2 * r + 1)) := ⟨2 * r + 1 + c, by ring⟩
+  have e2 : (fun n : ℕ ↦ q ^ (n ^ 2) * αsym (gP q⁻¹ (PQ (2 * r + 1 + 2 * c) (2 * r + 1))) n) =
+      αsym (gP q (PQ (2 - (2 * r + 1 + 2 * c)) (-(2 * r + 1)))) := funext fun n ↦ by
+    apply αsym_mul
+    intro j
+    rw [gP_inv]
+    exact gP_shift hq.ne_zero _ _ (PQ_dual _ _ hE) j
+  rw [e2] at h2
+  have h3 := lattice hq _ _ h2
+  have e3 : ∀ n : ℕ, ∑ j ∈ range (n + 1),
+      αsym (gP q (PQ (2 - (2 * r + 1 + 2 * c)) (-(2 * r + 1)))) j / q ^ (j ^ 2) =
+      ∑ ν ∈ Icc (-(n : ℤ)) n, gP q (PQ (-(2 * r + 1 + 2 * c)) (-(2 * r + 1))) ν := fun n ↦ by
+    rw [← sum_αsym_Icc]
+    refine sum_congr rfl fun j _ ↦ ?_
+    rw [eq_comm, eq_div_iff (pow_ne_zero _ hq.ne_zero), mul_comm]
+    refine αsym_mul q _ _ (fun i ↦ gP_shift hq.ne_zero _ _ (fun m ↦ ?_) i) j
+    rw [show 2 - (2 * (r : ℤ) + 1 + 2 * c) = -(2 * r + 1 + 2 * c) + 2 by ring]
+    exact PQ_add_two _ _ ⟨-(2 * r + 1 + c), by ring⟩ m
+  simp_rw [e3] at h3
+  exact chain_iter hq hq.poch_qq _ _ h3 K
+
+/-! ## Specialisation to `q = X`: the pair `(α2, β2)` of Theorem 113 -/
+
+section Laurent
+
+open Theorem31 V105 WithZero
+open scoped LaurentSeries
+
+variable {K : Type*} [Field K]
+
+lemma gen_pp : Gen (pp : K⸨X⸩) := ⟨pp_ne_zero, fun j hj h ↦ by
+  have := congrArg Valued.v h
+  rw [Theorem31.v_pp_pow, map_one, ← exp_zero, exp_inj] at this
+  omega⟩
+
+/-- `α2` (Theorem 113, relative to `q`) is the `α` of `lovejoy_i` with `r = k − ℓ`, `c = ℓ`,
+`K = k`. -/
+lemma α2_eq (k ℓ n : ℕ) (hℓ : ℓ ≤ k) :
+    α2 (K := K) k ℓ n = (pp ^ n * pp ^ (n ^ 2)) ^ k * (pp ^ (n ^ 2) * (1 - pp ^ (2 * n + 1)) /
+      (1 - pp) * ∑ ν ∈ Icc (-(n : ℤ)) n,
+        gP pp (PQ (-(2 * ((k - ℓ : ℕ) : ℤ) + 1 + 2 * ℓ)) (-(2 * ((k - ℓ : ℕ) : ℤ) + 1))) ν) := by
+  rw [α2]
+  have hs : ∀ ν ∈ Icc (-(n : ℤ)) n, (-1 : K⸨X⸩) ^ ν * (pp : K⸨X⸩) ^ (-eν k ℓ ν) =
+      gP pp (PQ (-(2 * ((k - ℓ : ℕ) : ℤ) + 1 + 2 * ℓ)) (-(2 * ((k - ℓ : ℕ) : ℤ) + 1))) ν :=
+    fun ν _ ↦ by
+      rw [gP]
+      congr 2
+      have h1 := two_eν k ℓ ν
+      have h2 := two_PQ (-(2 * ((k - ℓ : ℕ) : ℤ) + 1 + 2 * ℓ)) (-(2 * ((k - ℓ : ℕ) : ℤ) + 1)) ν
+        ⟨-(2 * ((k - ℓ : ℕ) : ℤ) + 1 + ℓ), by ring⟩
+      push_cast [hℓ] at h2 ⊢
+      linarith
+  rw [sum_congr rfl hs]
+  have he : (pp : K⸨X⸩) ^ (((k : ℤ) + 1) * n ^ 2 + k * n) =
+      (pp ^ n * pp ^ (n ^ 2)) ^ k * pp ^ (n ^ 2) := by
+    rw [← pow_add, ← pow_mul, ← pow_add, ← zpow_natCast]
+    congr 1
+    push_cast
+    ring
+  rw [he]
+  ring
+
+/-- **`β2` is Lovejoy's `β`** (Theorem 1.1 (i) of Lovejoy 2014, `ℓ_L = k − ℓ`, `K = k`):
+`β2 k ℓ` is obtained from the unit pair by `k − ℓ` rounds of (chain, change of base), `ℓ`
+chains, the dual pair, the lattice step and `k` chains relative to `q`. -/
+theorem β2_eq (k ℓ : ℕ) (hℓ : ℓ ≤ k) : β2 (K := K) k ℓ = βL pp (k - ℓ) ℓ k := by
+  have hp := lovejoy_i (gen_pp (K := K)) (k - ℓ) ℓ k
+  have hp' : Bailey.IsBaileyPair (pp : K⸨X⸩) pp (α2 k ℓ) (βL pp (k - ℓ) ℓ k) := by
+    convert hp using 1
+    funext n
+    exact α2_eq k ℓ n hℓ
+  rw [isBaileyPair_iff gen_pp gen_pp.poch_qq] at hp'
+  funext n
+  rw [hp' n, β2]
+  refine sum_congr rfl fun r _ ↦ ?_
+  rw [show ((pp : K⸨X⸩); pp)_(n + r + 1) = (1 - pp) * (pp * pp; pp)_(n + r) from
+    qPochhammer_succ]
+  have := (gen_pp (K := K)).poch_q (n - r)
+  have := (gen_pp (K := K)).poch_qq (n + r)
+  have : (1 : K⸨X⸩) - pp ≠ 0 := sub_ne_zero.mpr (by simpa using ((gen_pp (K := K)).2 1 le_rfl).symm)
+  field_simp
+
+end Laurent
 
 end MockTheta.Lovejoy
