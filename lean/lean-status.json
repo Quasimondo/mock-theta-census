@@ -554,6 +554,24 @@
    ]
   },
   {
+   "id": "Lemma P38",
+   "v": 73,
+   "kind": "Lemma",
+   "label": "P38",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V73.lemmaP38",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP38.lean",
+     "line": 943,
+     "scope": "**Lemma P38** (v73). With `L(Y)_i = Y_i − Y_{i+1} + Q^{i+1}Y_{i+2}`: (i) `L(ν) = 0`, `L(Υ) = 0`, `L(Ψ)_i = σ_i = −2(−1)ⁱQ^{−i(i+1)/2}(−Q;Q)∞`; (ii) `ν_I → 1`, `Q^{I(I−1)/2}Υ_I → (Q;Q)∞`, `Q^{I(I−1)/2}Ψ_I = (−1)^{I−1}(−Q;Q)∞ + o(1)`, stated as the bounds `v(ν_I − 1) ≤ exp(−d(I+1))` and, at `I + 1`, `v(Q^{I(I+1)/2}Υ_{I+1} − (Q;Q)∞) ≤ exp(−dI)`, `v(Q^{I(I+1)/2}Ψ_{I+1} − (−1)^I(−Q;Q)∞) ≤ exp(−dI)`; (iii) `ν₀Υ₁ − ν₁Υ₀ = (Q;Q)∞`, `ν₀Ψ₁ − ν₁Ψ₀ = (−Q;Q)∞(1 + 2Λ)`, `Υ₀Ψ₁ − Υ₁Ψ₀ = 2(−Q;Q)∞𝒮`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P47",
    "v": 78,
    "kind": "Lemma",
