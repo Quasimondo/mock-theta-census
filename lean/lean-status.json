@@ -15,7 +15,9 @@
    "status": "partial",
    "parts": {
     "N1": "proved",
-    "N2": "proved"
+    "N2": "proved",
+    "N4": "proved",
+    "N5": "proved"
    },
    "decls": [
     {
@@ -33,6 +35,22 @@
      "file": "lean/MockTheta/PropN.lean",
      "line": 192,
      "scope": "**Proposition N (N2)** (v28): `M·θ₄·R₁ = Σ_{n,k≥0} (−1)^{n+k} q^{Q₁(n,k)}/(q;q)ₖ` (`s = 1`), and `M·θ₄·R₀` is the same with `Q₀` (`s = 0`)."
+    },
+    {
+     "name": "MockTheta.PropN.propN_N4",
+     "part": "N4",
+     "status": "proved",
+     "file": "lean/MockTheta/PropN45.lean",
+     "line": 252,
+     "scope": "**Proposition N (N4)** (v28): with `n` over all of `ℤ`, `Σ_{n∈ℤ, k≥0} (−1)ⁿq^{Q₁(n,k)}/(q;q)ₖ = −θ₄·Σ_{m≥0} (−1)ᵐq^{m²+m}/(q;q)_{2m+1}` and `Σ_{n∈ℤ, k≥0} (−1)ⁿq^{Q₀(n,k)}/(q;q)ₖ = θ₄·Σ_{m≥0} (−1)ᵐq^{m²+m}/(q;q)_{2m}`."
+    },
+    {
+     "name": "MockTheta.PropN.propN_N5",
+     "part": "N5",
+     "status": "proved",
+     "file": "lean/MockTheta/PropN45.lean",
+     "line": 296,
+     "scope": "**Proposition N (N5)** (v28): `ψ₁* = (q²;q²)∞·Σ_{n,j≥0} (−1)ⁿq^{n(n+1)/2+2nj+2j}/((q;q)ₙ(q²;q²)ⱼ)`."
     }
    ]
   },

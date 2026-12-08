@@ -21,7 +21,7 @@ With `M = (−q;q)∞`, `θ₄ = (q;q)∞/(−q;q)∞`, `f₁* = Σ (−1)ⁿ q^
 The proof is v28's: `M/(−q;q)ₙ = (−q^{n+1};q)∞` and Euler's identity (from
 AxiomMath/RogersRamanujan), then the double sum is summed over `k` first. For complex `|q| < 1`
 both sides are absolutely convergent power series in `q`, so the analytic statement follows
-(this step is not formalised). (N3)–(N5) are not done here.
+(this step is not formalised). (N4), (N5) are in `MockTheta/PropN45.lean`; (N3) is not done.
 -/
 
 open Finset Filter WithZero
