@@ -1,0 +1,110 @@
+Part 1. Lemma P183: the two sequences at negative indices, and their periods at the roots of unity
+   [ok] a_{-1-i} = -2 (-1)^i (-q)_i for i <= 8 at q = 0.3 + 0.2i
+   [ok] V_e^{(-1-i)} = 1 - V_{-e}^{(i)} for i <= 8, e = -5, ..., 5
+   [ok] N odd (5, 7, 9, 15, 41; all four e): a_{m+N} = -a_m/2 for -2N <= m <= N
+   [ok] N odd: V^{(m+N)} - V0 = -(V^{(m)} - V0) for -2N <= m <= N
+   [ok] N odd: V_e0 + V_{-e}0 = 1 and (-zeta;zeta)_{N-1} = 1
+   [ok] N odd: a_{N-1-i} = (-1)^i (-zeta;zeta)_i
+   [ok] N = 2M even: |(-zeta;zeta)_{M-1}|^2 = M
+   [ok] N = 2M, zeta = e(-1/N): (-zeta;zeta)_{M-1} = sqrt(M) e(-(M-1)/8)
+   [ok] N = 41, zeta = e(-1/N): a_{(N-1)/2} = (-1)^h e(-(N^2-1)/(16N)), of modulus 1
+Part 2. Theorem 193: the roots of odd order  [1 s]
+   96 values (four functions; N = 1, 3, 5, 7, 9, 15, 41, 99; several h): largest relative differences 9.75e-39, 9.69e-39, 9.75e-39
+   [ok] phi = -2 Psi0 V0 + 2 sum_{0<=m<N} a_m V^{(m)}  (the formula of Observation M70 of v186)
+   [ok] phi = sum_{-N<=m<0} a_m V^{(m)} + 4 Psi0 V0
+   [ok] phi = 2 Psi0 + 4 sum_{s=1}^{N-1} c_s(e) rho_s, rho_s = Psi0 - sum_{m<s} a_m
+   [ok] sum_{r<N} a_r zeta^{-rn} = 3 (-1)^n zeta^{-n(n-1)/2} (-zeta;zeta)_{n-1} rho_n for 1 <= n < N
+Part 3. Theorem 194: the roots of even order  [1 s]
+   84 values (four functions; N = 2, 4, 6, 8, 10, 12, 20, 34, 100; several h): largest relative difference 6.68e-40
+   [ok] phi = -sum_{-M<=m<0} a_m V^{(m)} + Delta
+   [ok] Delta_{-e} = -Delta_e
+   [ok] sum_{i<M} (-1)^i zeta^{-ik} (-zeta;zeta)_i = (-1)^k zeta^k R_k/(-zeta;zeta)_k for 0 <= k < M
+   d437 at e(-1/N):  N, |phi|, |Delta|, |Delta/phi|
+        40  4642.0     499.9      0.108
+       100  5.3e+7     1975.0     3.73e-5
+       200  2.437e+14  5636.0     2.31e-11
+       400  3.693e+27  1.603e+4   4.34e-24
+Part 4. Observation M72: the size of Delta at e(-1/N)  [2 s]
+   N,  Delta_{-1} e^{-i pi N/3}/N^{3/2},  (-1)^{M-1} e(-(M-1)/8) e^{-i pi N/3} sum_{i<M} (-zeta;zeta)_i / N,  sum_{i<M} (-1)^i (-zeta;zeta)_i e^{-i pi N/3}/N^{1/2}
+         40  (-1.34225 - 1.45004j)      (-0.474558 - 0.512665j)    (-0.378368 - 0.310696j)
+         42  (-1.34092 - 1.43169j)      (-0.474088 - 0.506179j)    (-0.29993 - 0.354896j)
+        100  (-1.40159 - 1.39129j)      (-0.495538 - 0.491895j)    (-0.369494 - 0.325729j)
+        102  (-1.40892 - 1.39036j)      (-0.49813 - 0.491565j)     (-0.319642 - 0.354234j)
+        400  (-1.42008 - 1.4132j)       (-0.502076 - 0.499643j)    (-0.36168 - 0.339366j)
+        402  (-1.42032 - 1.41502j)      (-0.50216 - 0.500287j)     (-0.336698 - 0.353755j)
+       1600  (-1.41569 - 1.41398j)      (-0.500521 - 0.499918j)    (-0.357665 - 0.346396j)
+       1602  (-1.41575 - 1.41444j)      (-0.500542 - 0.500079j)    (-0.345167 - 0.353608j)
+       6400  (-1.41458 - 1.41416j)      (-0.50013 - 0.49998j)      (-0.355623 - 0.34996j)
+       6402  (-1.4146 - 1.41427j)       (-0.500136 - 0.50002j)     (-0.349373 - 0.353567j)
+   [ok] Delta_{-1} e^{-i pi N/3}/N^{3/2} is within 0.004 of -2 e^{i pi/4} at N = 6400, 6402, and within 0.12 from N = 40 on
+   [ok] sum_{i<M} (-1)^i (-zeta;zeta)_i e^{-i pi N/3}/N^{1/2} is within 0.03 of -(1/2) e^{i pi/4} at N >= 1600
+   Psi at roots of even order: |limit of Psi(zeta e^{-t}) (t = 0.02/N^2, ..., halved seven times, extrapolated) - 2 sum_{i<M} (-1)^i (-zeta;zeta)_i|: 2.7e-20 (1/2), 3.9e-20 (1/4), 3.9e-20 (3/4), 4.7e-20 (1/6), 5.5e-20 (3/8), 6.1e-20 (3/10), 6.7e-20 (5/12)
+   [ok] the radial limit of Psi at e(h/N), N = 2M = 2, ..., 12, is 2 sum_{i<M} (-1)^i (-zeta;zeta)_i to 1e-12
+Part 5. Observation M73: the terms of rate 0 at e(-1/N), N odd  [11 s]
+   d437: phi/(N^{1/2} e^{lam1 N}) = c0 (1 + c1/N + ...) fitted with 26 coefficients at N = 1001, 1051, ..., 3501: c0 = (0.226332390997 + 1.56942847449j), c1/c0 = (1.975552843 - 1.845109059j), residual 3.6e-57; |c_{k+1}/((k+1) c_k)| for k = 8, ..., 20: 3.72 4.85 3.78 3.24 4.65 4.35 3.24 3.94 4.86 3.58 3.27 4.9 4.52  [18 s]
+   d457: phi/(N^{1/2} e^{lam1 N}) = c0 (1 + c1/N + ...) fitted with 26 coefficients at N = 1001, 1051, ..., 3501: c0 = (-1.03237076818 - 0.91226297501j), c1/c0 = (4.363050802 - 0.9947086781j), residual 3.2e-57; |c_{k+1}/((k+1) c_k)| for k = 8, ..., 20: 3.27 3.89 4.81 3.63 3.31 4.83 4.17 3.16 4.2 4.76 3.42 3.38 5.44  [26 s]
+   d477: phi/(N^{1/2} e^{lam1 N}) = c0 (1 + c1/N + ...) fitted with 26 coefficients at N = 1001, 1051, ..., 3501: c0 = (1.19674682803 + 0.0237646405617j), c1/c0 = (5.882769277 + 1.704532838j), residual 2.4e-57; |c_{k+1}/((k+1) c_k)| for k = 8, ..., 20: 4.17 3.13 4.2 4.75 3.44 3.44 4.99 3.96 3.1 4.54 4.61 3.22 3.87  [34 s]
+   d497: phi/(N^{1/2} e^{lam1 N}) = c0 (1 + c1/N + ...) fitted with 26 coefficients at N = 1001, 1051, ..., 3501: c0 = (-0.806038377185 + 0.657165499479j), c1/c0 = (6.534708269 + 6.252615489j), residual 2.9e-57; |c_{k+1}/((k+1) c_k)| for k = 8, ..., 20: 5.24 3.91 3.03 4.65 4.6 3.22 3.67 5.1 3.72 3.07 4.94 4.35 3.32  [41 s]
+   lam1 = (0.150036536675 + 4.39285842931j);  the saddle of volume 0 with rho = (0, 1): lam = (0.0 + 4.58148928649j) = 35 pi i/24;  1/|lam1 - 35 pi i/24| = 4.149
+   [ok] the coefficients grow like k!/|lam1 - 35 pi i/24|^k: the mean of |c_{k+1}/((k+1) c_k)| over k = 8, ..., 20 is within 10 percent of 4.15 for the four functions
+   d437 (e = -1): T = phi - G;  the largest error of G (its smallest term) over N = 97, ..., 239 is 0.00096 N^{1/2};  the term of the saddle rho = (0, 1) by the formula of v184 is (-0.471405 + 0.471405j) N e(11N/48), that of rho = (1, 0) is (-0.471405 - 0.471405j) N e(11N/48)
+      N = 97, ..., 143: (T - 4 Psi0 V0)/N = sum_j A_j e(jN/48) with A_0 = (1.304 - 0.01124j), A_3 = (-0.125 - 0.121j), A_8 = (0.0315 + 0.033j), A_9 = (-4.6e-5 - 0.00011j), A_11 = (-0.7 + 0.7054j), the others below 0.0066
+         r = T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle rho = (0, 1)): max |r|/N^{1/2} = 0.819; its part with e(8N/48) = e^{i pi N/3}: (0.3523 + 0.347j) N^{1/2};   T/(4 Psi0 V0) between 0.76 and 1.4 in modulus
+      N = 145, ..., 191: (T - 4 Psi0 V0)/N = sum_j A_j e(jN/48) with A_0 = (1.306 + 0.01052j), A_3 = (-0.105 - 0.102j), A_8 = (0.0266 + 0.0279j), A_9 = (-0.00015 + 0.00017j), A_11 = (-0.7021 + 0.7062j), the others below 0.0044
+         r = T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle rho = (0, 1)): max |r|/N^{1/2} = 0.853; its part with e(8N/48) = e^{i pi N/3}: (0.3504 + 0.3526j) N^{1/2};   T/(4 Psi0 V0) between 0.797 and 1.32 in modulus
+      N = 193, ..., 239: (T - 4 Psi0 V0)/N = sum_j A_j e(jN/48) with A_0 = (1.319 + 0.02399j), A_3 = (-0.0917 - 0.0895j), A_8 = (0.0237 + 0.0247j), A_9 = (1.2e-5 + 0.00033j), A_11 = (-0.7031 + 0.7066j), the others below 0.0038
+         r = T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle rho = (0, 1)): max |r|/N^{1/2} = 0.943; its part with e(8N/48) = e^{i pi N/3}: (0.3524 + 0.3568j) N^{1/2};   T/(4 Psi0 V0) between 0.819 and 1.27 in modulus
+   d457 (e = 1): T = phi - G;  the largest error of G (its smallest term) over N = 97, ..., 239 is 0.0011 N^{1/2};  the term of the saddle rho = (0, 1) by the formula of v184 is (-0.471405 - 0.471405j) N e(11N/48), that of rho = (1, 0) is (-0.471405 + 0.471405j) N e(11N/48)
+      N = 97, ..., 143: (T - 4 Psi0 V0)/N = sum_j A_j e(jN/48) with A_0 = (-1.374 - 0.03042j), A_3 = (0.121 + 0.121j), A_8 = (0.0319 + 0.0317j), A_9 = (0.0011 - 0.0021j), A_11 = (-0.7147 - 0.7095j), the others below 0.0076
+         r = T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle rho = (0, 1)): max |r|/N^{1/2} = 1.08; its part with e(8N/48) = e^{i pi N/3}: (0.34 + 0.3534j) N^{1/2};   T/(4 Psi0 V0) between 0.746 and 1.37 in modulus
+      N = 145, ..., 191: (T - 4 Psi0 V0)/N = sum_j A_j e(jN/48) with A_0 = (-1.371 + 0.002625j), A_3 = (0.102 + 0.103j), A_8 = (0.0269 + 0.0273j), A_9 = (0.0005 - 0.00087j), A_11 = (-0.7127 - 0.7084j), the others below 0.0061
+         r = T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle rho = (0, 1)): max |r|/N^{1/2} = 0.939; its part with e(8N/48) = e^{i pi N/3}: (0.341 + 0.3585j) N^{1/2};   T/(4 Psi0 V0) between 0.788 and 1.31 in modulus
+      N = 193, ..., 239: (T - 4 Psi0 V0)/N = sum_j A_j e(jN/48) with A_0 = (-1.353 + 0.02288j), A_3 = (0.0905 + 0.0917j), A_8 = (0.0239 + 0.0244j), A_9 = (0.00048 - 0.00026j), A_11 = (-0.7113 - 0.7078j), the others below 0.0049
+         r = T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle rho = (0, 1)): max |r|/N^{1/2} = 0.96; its part with e(8N/48) = e^{i pi N/3}: (0.3455 + 0.3632j) N^{1/2};   T/(4 Psi0 V0) between 0.815 and 1.26 in modulus
+   d477 (e = 3): T = phi - G;  the largest error of G (its smallest term) over N = 97, ..., 239 is 0.001 N^{1/2};  the term of the saddle rho = (0, 1) by the formula of v184 is (0.471405 - 0.471405j) N e(11N/48), that of rho = (1, 0) is (0.471405 + 0.471405j) N e(11N/48)
+      N = 97, ..., 143: (T - 4 Psi0 V0)/N = sum_j A_j e(jN/48) with A_0 = (1.28 - 0.02359j), A_3 = (0.114 + 0.128j), A_8 = (0.031 + 0.0334j), A_9 = (0.0011 - 0.00069j), A_11 = (0.737 - 0.7067j), the others below 0.0085
+         r = T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle rho = (0, 1)): max |r|/N^{1/2} = 1.38; its part with e(8N/48) = e^{i pi N/3}: (0.3286 + 0.3655j) N^{1/2};   T/(4 Psi0 V0) between 0.781 and 1.45 in modulus
+      N = 145, ..., 191: (T - 4 Psi0 V0)/N = sum_j A_j e(jN/48) with A_0 = (1.283 + 0.01542j), A_3 = (0.0978 + 0.108j), A_8 = (0.0263 + 0.0284j), A_9 = (0.00043 - 7.8e-5j), A_11 = (0.7281 - 0.7063j), the others below 0.0072
+         r = T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle rho = (0, 1)): max |r|/N^{1/2} = 1.23; its part with e(8N/48) = e^{i pi N/3}: (0.3318 + 0.3683j) N^{1/2};   T/(4 Psi0 V0) between 0.808 and 1.34 in modulus
+      N = 193, ..., 239: (T - 4 Psi0 V0)/N = sum_j A_j e(jN/48) with A_0 = (1.307 + 0.03989j), A_3 = (0.0877 + 0.0949j), A_8 = (0.0236 + 0.0252j), A_9 = (0.00049 + 0.00031j), A_11 = (0.7236 - 0.706j), the others below 0.006
+         r = T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle rho = (0, 1)): max |r|/N^{1/2} = 1.38; its part with e(8N/48) = e^{i pi N/3}: (0.3389 + 0.3722j) N^{1/2};   T/(4 Psi0 V0) between 0.826 and 1.29 in modulus
+   d497 (e = 5): T = phi - G;  the largest error of G (its smallest term) over N = 97, ..., 239 is 0.00081 N^{1/2};  the term of the saddle rho = (0, 1) by the formula of v184 is (0.471405 + 0.471405j) N e(11N/48), that of rho = (1, 0) is (0.471405 - 0.471405j) N e(11N/48)
+      N = 97, ..., 143: (T - 4 Psi0 V0)/N = sum_j A_j e(jN/48) with A_0 = (-1.399 - 0.05575j), A_3 = (-0.121 - 0.129j), A_8 = (0.0259 + 0.0342j), A_9 = (-0.0036 - 0.0015j), A_11 = (0.6736 + 0.7836j), the others below 0.012
+         r = T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle rho = (0, 1)): max |r|/N^{1/2} = 2.19; its part with e(8N/48) = e^{i pi N/3}: (0.3054 + 0.364j) N^{1/2};   T/(4 Psi0 V0) between 0.756 and 1.4 in modulus
+      N = 145, ..., 191: (T - 4 Psi0 V0)/N = sum_j A_j e(jN/48) with A_0 = (-1.398 + 0.003434j), A_3 = (-0.103 - 0.106j), A_8 = (0.0234 + 0.0292j), A_9 = (-0.0022 - 0.00016j), A_11 = (0.6837 + 0.7621j), the others below 0.01
+         r = T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle rho = (0, 1)): max |r|/N^{1/2} = 1.87; its part with e(8N/48) = e^{i pi N/3}: (0.3149 + 0.3706j) N^{1/2};   T/(4 Psi0 V0) between 0.796 and 1.33 in modulus
+      N = 193, ..., 239: (T - 4 Psi0 V0)/N = sum_j A_j e(jN/48) with A_0 = (-1.368 + 0.04059j), A_3 = (-0.0901 - 0.0911j), A_8 = (0.0217 + 0.026j), A_9 = (-0.0011 + 0.00052j), A_11 = (0.6895 + 0.7502j), the others below 0.0085
+         r = T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle rho = (0, 1)): max |r|/N^{1/2} = 1.87; its part with e(8N/48) = e^{i pi N/3}: (0.3268 + 0.3773j) N^{1/2};   T/(4 Psi0 V0) between 0.824 and 1.28 in modulus
+   [ok] four functions, N = 145, ..., 239: the mean of (T - 4 Psi0 V0)/N is within 0.07 of -(8/3) V0/N = +-4/3
+   [ok] its part with e(11N/48) is within 0.06 of 3/2 times the term of the saddle rho = (0, 1), a number of modulus 1; the saddle rho = (1, 0) does not appear
+   [ok] no other frequency above 0.02 except 3 (from V0) and 8 (from Psi0); in particular none at 9, the frequency of a_{(N-1)/2}
+   [ok] |T - 4 V0 (Psi0 - 2/3) - (3/2) (term of the saddle)| < 2 N^{1/2}
+   [ok] the remainder contains (1/2) e^{i pi/4} N^{1/2} e^{i pi N/3} to 0.06
+   the same at even N: T = phi - G with the same coefficients (fitted at odd N); Delta of Theorem 194  [48 s]
+   [ok] the sum of Theorem 194 computed in one pass equals phi at N = 40 (d437)
+      d437, N = 96, ..., 142: (T - Delta)/N = sum_j A_j e(jN/48) with A_0 = (0.0389 + 0.0148j), A_8 = (-0.0296 - 0.0394j), A_9 = (-0.194 - 0.172j), A_11 = (0.6953 - 0.702j) (e^{i pi e/4} = (0.7071 - 0.7071j)), the others below 0.0093;  max |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}|/N^{1/2} = 3.74;  |T/Delta| between 0.948 and 1.05;  Delta/(2 N Psi(zeta)): mean (0.999663 - 0.00119497j), part with e(16N/48) = e(N/3): (0.0434 - 0.0434j)
+      d437, N = 144, ..., 190: (T - Delta)/N = sum_j A_j e(jN/48) with A_0 = (0.0351 - 0.00741j), A_8 = (-0.025 - 0.0314j), A_9 = (-0.161 - 0.148j), A_11 = (0.6994 - 0.7039j) (e^{i pi e/4} = (0.7071 - 0.7071j)), the others below 0.0054;  max |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}|/N^{1/2} = 3.85;  |T/Delta| between 0.957 and 1.05;  Delta/(2 N Psi(zeta)): mean (0.999845 - 0.000655334j), part with e(16N/48) = e(N/3): (0.0366 - 0.0365j)
+      d437, N = 192, ..., 238: (T - Delta)/N = sum_j A_j e(jN/48) with A_0 = (0.0203 - 0.0214j), A_8 = (-0.0222 - 0.0271j), A_9 = (-0.14 - 0.132j), A_11 = (0.7015 - 0.705j) (e^{i pi e/4} = (0.7071 - 0.7071j)), the others below 0.0034;  max |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}|/N^{1/2} = 3.79;  |T/Delta| between 0.962 and 1.04;  Delta/(2 N Psi(zeta)): mean (0.999911 - 0.00041929j), part with e(16N/48) = e(N/3): (0.0322 - 0.0322j)
+      d457, N = 96, ..., 142: (T - Delta)/N = sum_j A_j e(jN/48) with A_0 = (0.0495 + 0.022j), A_8 = (-0.035 - 0.0246j), A_9 = (0.192 + 0.175j), A_11 = (0.7179 + 0.7067j) (e^{i pi e/4} = (0.7071 + 0.7071j)), the others below 0.007;  max |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}|/N^{1/2} = 3.93;  |T/Delta| between 0.943 and 1.07;  Delta/(2 N Psi(zeta)): mean (-0.999663 + 0.00119497j), part with e(16N/48) = e(N/3): (-0.0434 + 0.0434j)
+      d457, N = 144, ..., 190: (T - Delta)/N = sum_j A_j e(jN/48) with A_0 = (0.0448 - 0.00829j), A_8 = (-0.0288 - 0.0228j), A_9 = (0.16 + 0.15j), A_11 = (0.7148 + 0.7072j) (e^{i pi e/4} = (0.7071 + 0.7071j)), the others below 0.0051;  max |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}|/N^{1/2} = 3.97;  |T/Delta| between 0.953 and 1.05;  Delta/(2 N Psi(zeta)): mean (-0.999845 + 0.000655334j), part with e(16N/48) = e(N/3): (-0.0366 + 0.0365j)
+      d457, N = 192, ..., 238: (T - Delta)/N = sum_j A_j e(jN/48) with A_0 = (0.0254 - 0.0273j), A_8 = (-0.025 - 0.0214j), A_9 = (0.14 + 0.133j), A_11 = (0.7132 + 0.7072j) (e^{i pi e/4} = (0.7071 + 0.7071j)), the others below 0.0049;  max |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}|/N^{1/2} = 3.81;  |T/Delta| between 0.958 and 1.04;  Delta/(2 N Psi(zeta)): mean (-0.999911 + 0.00041929j), part with e(16N/48) = e(N/3): (-0.0322 + 0.0322j)
+      d477, N = 96, ..., 142: (T - Delta)/N = sum_j A_j e(jN/48) with A_0 = (0.0594 + 0.0282j), A_8 = (-0.0279 - 0.0411j), A_9 = (-0.194 - 0.173j), A_11 = (-0.7411 + 0.7092j) (e^{i pi e/4} = (-0.7071 + 0.7071j)), the others below 0.0091;  max |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}|/N^{1/2} = 4.18;  |T/Delta| between 0.947 and 1.07;  Delta/(2 N Psi(zeta)): mean (0.999663 - 0.00119497j), part with e(16N/48) = e(N/3): (0.0434 - 0.0434j)
+      d477, N = 144, ..., 190: (T - Delta)/N = sum_j A_j e(jN/48) with A_0 = (0.056 - 0.0115j), A_8 = (-0.0237 - 0.0325j), A_9 = (-0.161 - 0.148j), A_11 = (-0.7303 + 0.7083j) (e^{i pi e/4} = (-0.7071 + 0.7071j)), the others below 0.007;  max |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}|/N^{1/2} = 4.35;  |T/Delta| between 0.955 and 1.05;  Delta/(2 N Psi(zeta)): mean (0.999845 - 0.000655334j), part with e(16N/48) = e(N/3): (0.0366 - 0.0365j)
+      d477, N = 192, ..., 238: (T - Delta)/N = sum_j A_j e(jN/48) with A_0 = (0.0315 - 0.0368j), A_8 = (-0.0212 - 0.0279j), A_9 = (-0.14 - 0.132j), A_11 = (-0.7245 + 0.7075j) (e^{i pi e/4} = (-0.7071 + 0.7071j)), the others below 0.0058;  max |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}|/N^{1/2} = 4.23;  |T/Delta| between 0.96 and 1.04;  Delta/(2 N Psi(zeta)): mean (0.999911 - 0.00041929j), part with e(16N/48) = e(N/3): (0.0322 - 0.0322j)
+      d497, N = 96, ..., 142: (T - Delta)/N = sum_j A_j e(jN/48) with A_0 = (0.0753 + 0.0425j), A_8 = (-0.0313 - 0.0258j), A_9 = (0.194 + 0.175j), A_11 = (-0.6723 - 0.7856j) (e^{i pi e/4} = (-0.7071 - 0.7071j)), the others below 0.011;  max |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}|/N^{1/2} = 4.9;  |T/Delta| between 0.942 and 1.05;  Delta/(2 N Psi(zeta)): mean (-0.999663 + 0.00119497j), part with e(16N/48) = e(N/3): (-0.0434 + 0.0434j)
+      d497, N = 144, ..., 190: (T - Delta)/N = sum_j A_j e(jN/48) with A_0 = (0.0731 - 0.0118j), A_8 = (-0.0264 - 0.0236j), A_9 = (0.162 + 0.15j), A_11 = (-0.6825 - 0.7623j) (e^{i pi e/4} = (-0.7071 - 0.7071j)), the others below 0.0088;  max |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}|/N^{1/2} = 4.5;  |T/Delta| between 0.953 and 1.04;  Delta/(2 N Psi(zeta)): mean (-0.999845 + 0.000655334j), part with e(16N/48) = e(N/3): (-0.0366 + 0.0365j)
+      d497, N = 192, ..., 238: (T - Delta)/N = sum_j A_j e(jN/48) with A_0 = (0.0416 - 0.0469j), A_8 = (-0.0233 - 0.0221j), A_9 = (0.142 + 0.133j), A_11 = (-0.6879 - 0.7501j) (e^{i pi e/4} = (-0.7071 - 0.7071j)), the others below 0.0081;  max |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}|/N^{1/2} = 4.56;  |T/Delta| between 0.96 and 1.04;  Delta/(2 N Psi(zeta)): mean (-0.999911 + 0.00041929j), part with e(16N/48) = e(N/3): (-0.0322 + 0.0322j)
+   [ok] four functions, N = 144, ..., 238 even: the part of (T - Delta)/N with e(11N/48) = e^{35 pi i N/24} is within 0.08 of e^{i pi e/4}, the same term as at odd N
+   [ok] the mean of (T - Delta)/N is below 0.09, the part with e(9N/48) below 0.25 (it decays like N^{-1/2}), all other frequencies except 8 below 0.02
+   [ok] |T - Delta - e^{i pi e/4} N e^{35 pi i N/24}| < 5 N^{1/2}
+   [ok] Delta_e = (-1)^{(e+1)/2} 2 N Psi(zeta) (1 + ...): the mean of the quotient is within 0.002 of the sign; Psi(zeta) = 2 sum_{i<M} (-1)^i (-zeta;zeta)_i
+Part 6. Observation M74: the growth of the coefficients c_k and the two terms of rate 0  [51 s]
+   A1 = lam1 - 4 pi i/3 = (0.15003654 + 0.20406822j) (modulus 0.253288),  A2 = lam1 - 35 pi i/24 = (0.15003654 - 0.18863086j) (modulus 0.241024)
+   d437: c_k = X1 Gamma(k+1)/A1^{k+1} + X2 Gamma(k+1/2)/A2^{k+1/2} solved from k, k+1:  (2 pi i X1/tau1, 2 pi i X2/tau2) = ((0.99666 + 0.0047441j), (-0.9884 - 0.01392j)) at k = 10, ((0.99517 + 0.0039373j), (-0.9885 + 0.0008587j)) at k = 12, ((0.99598 + 0.0023052j), (-0.9793 - 0.004661j)) at k = 14, ((0.99727 + 0.0023449j), (-0.9878 - 0.006652j)) at k = 16, ((0.99788 + 0.0014942j), (-0.9964 - 0.009636j)) at k = 18;  with corrections 1/k, least squares over k = 8, ..., 19: (1.0139 - 0.0011159j), (-1.118 + 0.0111j);  tau1 = (-1.4142 - 1.4142j), tau2 = (0.70711 - 0.70711j);  c0 by the formula of v184 at N = 400 over that at N = 401: 1 + 2.4e-48
+   d457: c_k = X1 Gamma(k+1)/A1^{k+1} + X2 Gamma(k+1/2)/A2^{k+1/2} solved from k, k+1:  (2 pi i X1/tau1, 2 pi i X2/tau2) = ((0.9956 + 0.0053433j), (-0.9926 + 0.02093j)) at k = 10, ((0.99505 + 0.0032898j), (-1.004 + 0.009451j)) at k = 12, ((0.9964 + 0.0022951j), (-1.004 + 0.01888j)) at k = 14, ((0.99717 + 0.0026306j), (-1.0 + 0.0143j)) at k = 16, ((0.99748 + 0.0014128j), (-0.9961 + 0.004788j)) at k = 18;  with corrections 1/k, least squares over k = 8, ..., 19: (1.0102 - 0.004778j), (-1.016 - 0.1045j);  tau1 = (1.4142 + 1.4142j), tau2 = (0.70711 + 0.70711j);  c0 by the formula of v184 at N = 400 over that at N = 401: 1 + 2.4e-48
+   d477: c_k = X1 Gamma(k+1)/A1^{k+1} + X2 Gamma(k+1/2)/A2^{k+1/2} solved from k, k+1:  (2 pi i X1/tau1, 2 pi i X2/tau2) = ((0.99449 + 0.0057152j), (-1.092 + 0.007776j)) at k = 10, ((0.99556 + 0.0024469j), (-1.063 + 0.00459j)) at k = 12, ((0.9964 + 0.0026575j), (-1.061 - 0.0006453j)) at k = 14, ((0.99719 + 0.0027809j), (-1.054 + 0.00153j)) at k = 16, ((0.99736 + 0.0014323j), (-1.043 + 0.007695j)) at k = 18;  with corrections 1/k, least squares over k = 8, ..., 19: (1.0091 - 0.0028838j), (-0.9163 + 0.01359j);  tau1 = (-1.4142 - 1.4142j), tau2 = (-0.70711 + 0.70711j);  c0 by the formula of v184 at N = 400 over that at N = 401: 1 + 2.3e-48
+   d497: c_k = X1 Gamma(k+1)/A1^{k+1} + X2 Gamma(k+1/2)/A2^{k+1/2} solved from k, k+1:  (2 pi i X1/tau1, 2 pi i X2/tau2) = ((0.99604 + 0.0054853j), (-1.24 - 0.0906j)) at k = 10, ((0.99501 + 0.0012482j), (-1.204 - 0.06003j)) at k = 12, ((0.99674 + 0.0040399j), (-1.168 - 0.05161j)) at k = 14, ((0.99717 + 0.0018925j), (-1.145 - 0.04549j)) at k = 16, ((0.99725 + 0.0017933j), (-1.138 - 0.03519j)) at k = 18;  with corrections 1/k, least squares over k = 8, ..., 19: (1.014 - 0.0012993j), (-1.032 + 0.09864j);  tau1 = (1.4142 + 1.4142j), tau2 = (-0.70711 - 0.70711j);  c0 by the formula of v184 at N = 400 over that at N = 401: 1 + 2.3e-48
+   [ok] 2 pi i X1 = tau1 to 1 percent for k = 10, ..., 19, where tau1 N^{3/2} e^{4 pi i N/3} is the leading form of Delta_e (N even) and three times that of 4 Psi0 V0 (N odd)
+   [ok] 2 pi i X2 = -tau2 to 30 percent for k = 10, ..., 19 (d437 and d457: to 3 percent), where tau2 N e^{35 pi i N/24} is the term of the saddle of volume 0
+   [ok] with the corrections 1/k: 2 pi i X1/tau1 = 1 to 2 percent, 2 pi i X2/tau2 = -1 to 15 percent; the constant c0 is the same at even and odd N
+all checks passed: True  (33 checks, 53 s)
