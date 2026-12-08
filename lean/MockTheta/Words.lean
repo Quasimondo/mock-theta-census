@@ -20,8 +20,8 @@ Matrices are `2 × 2` integer matrices `!![a, b; c, d]` with determinant `1`; `T
 * `lemmaW2`: **Lemma W2** (v37), the step and its properties.
 * `lemmaW_v33`: **Lemma W** (v33), the step and its properties.
 
-Not done: the iterated words (the lists `n_k, …, n₀` and `m_k, …, m₁`) and the positivity for
-the partial products of W2; the one-step statements are what the iterations use.
+* `lemmaW2_word`, `lemmaW_v33_word`: the iterated words, with `n_j ≥ 1` and the positivity of
+  the partial products for W2, and `m_j ≥ 1` for W.
 -/
 
 open Matrix
@@ -193,5 +193,131 @@ theorem lemmaW_v33 (a b c d : ℤ) (hdet : a * d - b * c = 1) (hc : 0 < c) (heve
     refine ⟨p1, ?_⟩
     have : 0 < (c₁ : ℝ) * (c₂ * x + d₂) := by rw [e2]; nlinarith
     exact pos_of_mul_pos_right this hc1r.le
+
+/-! ## The iterated words -/
+
+/-- The word `T^{n_k}·S·T^{n_{k−1}}·S ⋯ S·T^{n₀}` of the list `[n_k, …, n₀]`. -/
+def wordS : List ℤ → Matrix (Fin 2) (Fin 2) ℤ
+  | [] => 1
+  | [n] => Tpow n
+  | n :: l => Tpow n * Smat * wordS l
+
+lemma wordS_cons_cons (n a : ℤ) (l : List ℤ) :
+    wordS (n :: a :: l) = Tpow n * Smat * wordS (a :: l) := rfl
+
+/-- Both rows of `g`, as linear forms in `x`, are positive at `x`. -/
+def RowsPos (g : Matrix (Fin 2) (Fin 2) ℤ) (x : ℝ) : Prop :=
+  0 < (g 0 0 : ℝ) * x + g 0 1 ∧ 0 < (g 1 0 : ℝ) * x + g 1 1
+
+/-- **Lemma W2** (v37), the iteration: `g = T^{n_k}·S·T^{n_{k−1}}·S ⋯ S·T^{n₀}` with
+`n_k = ⌈A/C⌉` and `n_j ≥ 1` for `1 ≤ j ≤ k − 1`, and for every partial product
+`g_j = T^{n_{j−1}}·S ⋯ S·T^{n₀}` (`j = 1, …, k`) both forms are positive wherever `Cx + D > 0`,
+that is, for `x > x₀ = −D/C`.
+
+[formalises: v37 Lemma W2 (iteration)] -/
+theorem lemmaW2_word (A B C D : ℤ) (hdet : A * D - B * C = 1) (hC : 0 < C) :
+    ∃ ns : List ℤ, 2 ≤ ns.length ∧ ns.head? = some ⌈(A : ℚ) / C⌉ ∧ !![A, B; C, D] = wordS ns ∧
+      (∀ n ∈ ns.tail.dropLast, 1 ≤ n) ∧
+      ∀ t ∈ ns.tail.tails, t ≠ [] → ∀ x : ℝ, 0 < C * x + D → RowsPos (wordS t) x := by
+  induction hk : C.toNat using Nat.strong_induction_on generalizing A B C D with
+  | _ k ih =>
+  obtain ⟨hw, hdet', hlo, hhi, hpos, hzero⟩ := lemmaW2 A B C D hdet hC
+  set n : ℤ := ⌈(A : ℚ) / C⌉ with hn
+  have hCr : (0 : ℝ) < C := by exact_mod_cast hC
+  have hx0 : ∀ x : ℝ, 0 < C * x + D → -D / C < x := fun x hx ↦ by
+    rw [div_lt_iff₀ hCr]; linarith
+  rcases eq_or_lt_of_le hlo with h0 | hlt
+  · -- the last step: `g′ = T^D`
+    obtain ⟨-, hg'⟩ := hzero h0.symm
+    refine ⟨[n, D], le_rfl, rfl, ?_, by simp, ?_⟩
+    · rw [hw, hg']; rfl
+    · intro t ht htne x hx
+      simp only [List.tail_cons, List.tails, List.mem_cons, List.not_mem_nil, or_false] at ht
+      rcases ht with rfl | rfl
+      · rw [show wordS [D] = Tpow D from rfl, ← hg']
+        have := hpos x (hx0 x hx)
+        simpa [RowsPos] using this
+      · exact absurd rfl htne
+  · -- recurse on `g′ = (C, D; nC − A, nD − B)`
+    have hdet2 : C * (n * D - B) - D * (n * C - A) = 1 := by linear_combination hdet
+    obtain ⟨ns, hlen, hhead, hw', hmid, htails⟩ :=
+      ih (n * C - A).toNat (by omega) C D (n * C - A) (n * D - B) hdet2 hlt rfl
+    obtain ⟨a, l, rfl⟩ : ∃ a l, ns = a :: l :=
+      List.exists_cons_of_ne_nil (by rintro rfl; simp at hlen)
+    obtain ⟨b, l', rfl⟩ : ∃ b l', l = b :: l' :=
+      List.exists_cons_of_ne_nil (by rintro rfl; simp at hlen)
+    simp only [List.head?_cons, Option.some.injEq] at hhead
+    refine ⟨n :: a :: b :: l', by simp, rfl, ?_, ?_, ?_⟩
+    · rw [wordS_cons_cons, ← hw', hw]
+    · intro m hm
+      simp only [List.tail_cons] at hm
+      rw [List.dropLast_cons_of_ne_nil (by simp), List.mem_cons] at hm
+      rcases hm with rfl | hm
+      · rw [hhead, Int.one_le_ceil_iff]
+        exact div_pos (by exact_mod_cast hC) (by exact_mod_cast hlt)
+      · exact hmid m hm
+    · intro t ht htne x hx
+      rw [List.tail_cons, List.tails_cons, List.mem_cons] at ht
+      have hpx := hpos x (hx0 x hx)
+      rcases ht with rfl | ht
+      · rw [← hw']
+        simpa [RowsPos] using hpx
+      · exact htails t (by rw [List.tail_cons]; exact ht) htne x hpx.2
+
+/-- The word `T^{n_k}·Σ_{m_k} ⋯ T^{n_1}·Σ_{m_1}·T^{n₀}` of the list `[(n_k, m_k), …, (n_1, m_1)]`
+and `n₀`. -/
+def wordSigma : List (ℤ × ℤ) → ℤ → Matrix (Fin 2) (Fin 2) ℤ
+  | [], n₀ => Tpow n₀
+  | p :: l, n₀ => Tpow p.1 * Sigma p.2 * wordSigma l n₀
+
+/-- **Lemma W** (v33), the iteration: every `g ∈ Γ₀(2)` with `c > 0` is
+`T^{n_k}·Σ_{m_k}·T^{n_{k−1}} ⋯ Σ_{m_1}·T^{n₀}` with all `m_j ≥ 1`.
+
+[formalises: v33 Lemma W (iteration)] -/
+theorem lemmaW_v33_word (a b c d : ℤ) (hdet : a * d - b * c = 1) (hc : 0 < c) (heven : Even c) :
+    ∃ (ps : List (ℤ × ℤ)) (n₀ : ℤ), ps ≠ [] ∧ !![a, b; c, d] = wordSigma ps n₀ ∧
+      ∀ p ∈ ps, 1 ≤ p.2 := by
+  induction hk : c.toNat using Nat.strong_induction_on generalizing a b c d with
+  | _ k ih =>
+  obtain ⟨⟨hc1, hc1c⟩, hm, ⟨hc2lo, hc2hi⟩, hc2even, hdet', hw, -, hzero, -⟩ :=
+    lemmaW_v33 a b c d hdet hc heven
+  set n : ℤ := ⌊(a : ℚ) / c⌋ + 1 with hn
+  set m : ℤ := ⌈(c : ℚ) / (2 * ((n * c - a : ℤ) : ℚ))⌉ with hm'
+  rcases eq_or_lt_of_le hc2lo with h0 | hlt
+  · refine ⟨[(n, m)], n * d - b, by simp, hw.trans ?_, ?_⟩
+    · rw [hzero h0.symm]
+      rfl
+    · intro p hp
+      rw [List.mem_singleton] at hp
+      subst hp
+      exact hm
+  · rw [det_fin_two_of] at hdet'
+    have hlt' : 2 * m * (n * c - a) - c < c := hc2hi
+    have hpos' : 0 < 2 * m * (n * c - a) - c := hlt
+    obtain ⟨ps, n₀, -, hw', hps⟩ :=
+      ih (2 * m * (n * c - a) - c).toNat (by omega) _ _ _ _ hdet' hlt hc2even rfl
+    refine ⟨(n, m) :: ps, n₀, by simp, hw.trans ?_, ?_⟩
+    · rw [hw']
+      rfl
+    · intro p hp
+      rcases List.mem_cons.mp hp with rfl | hp
+      · exact hm
+      · exact hps p hp
+
+/-- **Lemma W2** (v37), complete: the step (`lemmaW2`) and the iteration (`lemmaW2_word`).
+
+[formalises: v37 Lemma W2] -/
+theorem lemmaW2_all (A B C D : ℤ) (hdet : A * D - B * C = 1) (hC : 0 < C) :
+    type_of% (lemmaW2 A B C D hdet hC) ∧ type_of% (lemmaW2_word A B C D hdet hC) :=
+  ⟨lemmaW2 A B C D hdet hC, lemmaW2_word A B C D hdet hC⟩
+
+/-- **Lemma W** (v33), complete: the step (`lemmaW_v33`) and the iteration
+(`lemmaW_v33_word`).
+
+[formalises: v33 Lemma W] -/
+theorem lemmaW_v33_all (a b c d : ℤ) (hdet : a * d - b * c = 1) (hc : 0 < c) (heven : Even c) :
+    type_of% (lemmaW_v33 a b c d hdet hc heven) ∧
+      type_of% (lemmaW_v33_word a b c d hdet hc heven) :=
+  ⟨lemmaW_v33 a b c d hdet hc heven, lemmaW_v33_word a b c d hdet hc heven⟩
 
 end MockTheta

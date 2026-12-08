@@ -68,8 +68,9 @@
    "v": 33,
    "kind": "Lemma",
    "label": "W",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "iteration": "proved",
     "one step": "proved"
    },
    "decls": [
@@ -80,6 +81,22 @@
      "file": "lean/MockTheta/Words.lean",
      "line": 108,
      "scope": "**Lemma W** (v33). Let `g = (a b; c d) ∈ Γ₀(2)` (`ad − bc = 1`, `c` even) with `c > 0`. Put `n = ⌊a/c⌋ + 1`, `c₁ = nc − a`, `d₁ = nd − b`, `m = ⌈c/(2c₁)⌉`, `c₂ = 2mc₁ − c`, `d₂ = 2md₁ − d`, `g′ = (c₁ d₁; c₂ d₂)`. Then `0 < c₁ < c`, `m ≥ 1`, `0 ≤ c₂ < c`, `c₂` is even, `det g′ = 1` (so `g′ ∈ Γ₀(2)`), `g = Tⁿ·Σ_m·g′` and `T^{−n}·g = (−c₁, −d₁; c, d)` (the two moduli); if `c₂ = 0` then `g′ = T^{d₁}`; and for real `x`, `cx + d > 0` implies `c₁x + d₁ > 0` and `c₂x + d₂ > 0`."
+    },
+    {
+     "name": "MockTheta.lemmaW_v33_word",
+     "part": "iteration",
+     "status": "proved",
+     "file": "lean/MockTheta/Words.lean",
+     "line": 277,
+     "scope": "**Lemma W** (v33), the iteration: every `g ∈ Γ₀(2)` with `c > 0` is `T^{n_k}·Σ_{m_k}·T^{n_{k−1}} ⋯ Σ_{m_1}·T^{n₀}` with all `m_j ≥ 1`."
+    },
+    {
+     "name": "MockTheta.lemmaW_v33_all",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Words.lean",
+     "line": 318,
+     "scope": "**Lemma W** (v33), complete: the step (`lemmaW_v33`) and the iteration (`lemmaW_v33_word`)."
     }
    ]
   },
@@ -88,8 +105,9 @@
    "v": 37,
    "kind": "Lemma",
    "label": "W2",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "iteration": "proved",
     "one step": "proved"
    },
    "decls": [
@@ -100,6 +118,22 @@
      "file": "lean/MockTheta/Words.lean",
      "line": 51,
      "scope": "**Lemma W2** (v37). Let `g = (A B; C D) ∈ SL₂(ℤ)` with `C > 0`, `n = ⌈A/C⌉` and `g′ = (C, D; nC − A, nD − B)`. Then `g = Tⁿ·S·g′`, `det g′ = 1`, `0 ≤ nC − A < C`, both rows of `g′` are positive linear forms for `x > −D/C`, and if `nC − A = 0` then `C = 1` and `g′ = T^D`."
+    },
+    {
+     "name": "MockTheta.lemmaW2_word",
+     "part": "iteration",
+     "status": "proved",
+     "file": "lean/MockTheta/Words.lean",
+     "line": 218,
+     "scope": "**Lemma W2** (v37), the iteration: `g = T^{n_k}·S·T^{n_{k−1}}·S ⋯ S·T^{n₀}` with `n_k = ⌈A/C⌉` and `n_j ≥ 1` for `1 ≤ j ≤ k − 1`, and for every partial product `g_j = T^{n_{j−1}}·S ⋯ S·T^{n₀}` (`j = 1, …, k`) both forms are positive wherever `Cx + D > 0`, that is, for `x > x₀ = −D/C`."
+    },
+    {
+     "name": "MockTheta.lemmaW2_all",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Words.lean",
+     "line": 310,
+     "scope": "**Lemma W2** (v37), complete: the step (`lemmaW2`) and the iteration (`lemmaW2_word`)."
     }
    ]
   },
