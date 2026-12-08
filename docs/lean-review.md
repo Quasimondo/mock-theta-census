@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v78). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit d1251e9 (nineteen results).
+Reviewed 8 Dec 2026 against `lean/` at commit d0e1905 (nineteen results).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-1. **Lemma P16 (v61) as a whole.** Add one theorem tagged `[formalises: v61 Lemma P16]` that contains (a) the step, (b) the finite identity for every I, (c) the limit under the formal bounds, and (d) the last display of the lemma: with σ_i = −(−1)ⁱp^{−i(i+1)}Π as in Lemma P15 (iii), W₀ = Π·Σ_{i≥0} pⁱ·Y_{i+1} + Σ_{i≥0} (−1)ⁱp^{i²+2i}r_iΨ_{i+1}. (d) is one line from (c) and P15 (iii) and is already used inside `theorem44_minus`. Then the status becomes "proved". Keep the part tags as they are.
+None at the moment.
 
 ### Conventions (how the second instance needs the data)
 
@@ -27,6 +27,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Done
 
+- Lemma P16 (v61) as a whole (request 1, 8 Dec 2026): `MockTheta.V61.lemmaP16` with (a)–(d), and (d) also alone as `lemmaP16_display`; done in `d0e1905`, status "proved". Scope lines were added to the tagged theorems of v28, v60 and v61 in the same commit (convention 3).
 - Proposition H (v39) (iii): the converse (G + D is a solution for every D = M·D′) is part of `propositionH` (requested in the first version of this review; done in `cb92115`).
 
 ## v28 Proposition N
@@ -131,10 +132,10 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v61 Lemma P16
 
-- **Lean:** `MockTheta.lemmaP16_step`, `lemmaP16_finite` (`lean/MockTheta/Stage3Finite.lean`, "(finite identity)") and `MockTheta.V61.lemmaP16_limit` (`lean/MockTheta/Theorem44.lean`, "(limit, formal bounds)"), proved; `lean-status.json`: partial.
-- **Statements:** with Y_i = Y_{i+1} + p^{2i+3}Y_{i+2} + r_i and Ψ_i = Ψ_{i+1} + p^{2i+3}Ψ_{i+2} + σ_i (that is L(Y) = r, L(Ψ) = σ): the recursion of W_i = Y_iΨ_{i+1} − Y_{i+1}Ψ_i, the iterated identity for W₀ for every I, and the limit W₀ = Σ_i (−1)ⁱp^{i²+2i}[r_iΨ_{i+1} − σ_iY_{i+1}] when v(Y_i) ≤ 1 and v(Ψ_i) ≤ exp(i² − i). These two bounds are the formal form of v61's "Y bounded" and |Ψ_I| ≤ C·I·|p|^{−I(I−1)}.
-- **Not stated separately:** the last display of the lemma, the same limit with σ of Lemma P15 inserted (−(−1)ⁱp^{i²+2i}σ_i = pⁱΠ); it is one line from P15 (iii) and is used inside the proof of Theorem 44. The status "partial" comes from the tags only (no theorem is tagged with the whole lemma); see open request 1.
-- **Verdict:** matches in part, as recorded.
+- **Lean:** `MockTheta.V61.lemmaP16` (`lean/MockTheta/Theorem44.lean`, the whole lemma), with the pieces `MockTheta.lemmaP16_step`, `lemmaP16_finite` (`lean/MockTheta/Stage3Finite.lean`), `MockTheta.V61.lemmaP16_limit` and `lemmaP16_display`, proved.
+- **Statements:** with Y_i = Y_{i+1} + p^{2i+3}Y_{i+2} + r_i and Ψ_i = Ψ_{i+1} + p^{2i+3}Ψ_{i+2} + σ_i (that is L(Y) = r, L(Ψ) = σ): (a) the recursion of W_i = Y_iΨ_{i+1} − Y_{i+1}Ψ_i, (b) the iterated identity for W₀ for every I, (c) the limit W₀ = Σ_i (−1)ⁱp^{i²+2i}[r_iΨ_{i+1} − σ_iY_{i+1}], (d) for σ_i = −(−1)ⁱp^{−i(i+1)}Π, W₀ = Π·Σ pⁱY_{i+1} + Σ (−1)ⁱp^{i²+2i}r_iΨ_{i+1}. The bounds v(Y_i) ≤ 1 and v(Ψ_i) ≤ exp(i² − i) are the formal form of v61's "Y bounded" and |Ψ_I| ≤ C·I·|p|^{−I(I−1)}.
+- **A detail:** in the combined theorem the two bounds are hypotheses of all four parts, though (a) and (b) do not need them; the pieces `lemmaP16_step` and `lemmaP16_finite` state (a) and (b) without them, in any commutative ring. Nothing is lost.
+- **Verdict:** matches.
 
 ## v61 Theorem 44
 
