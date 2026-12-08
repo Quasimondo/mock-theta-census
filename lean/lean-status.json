@@ -380,6 +380,24 @@
    ]
   },
   {
+   "id": "Theorem 42",
+   "v": 60,
+   "kind": "Theorem",
+   "label": "42",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.PropN.theorem42",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem42.lean",
+     "line": 121,
+     "scope": "**Theorem 42** (v60), the identity (I3) of v59 (in the base `p = −t`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P16",
    "v": 61,
    "kind": "Lemma",

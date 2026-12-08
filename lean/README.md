@@ -57,6 +57,8 @@ style, so that it can later be offered to Mathlib or to AxiomMath/RogersRamanuja
 - `ValuedNonarchimedean.lean`: every valued ring is a `NonarchimedeanRing` (missing in Mathlib at
   v4.36.0); a family of Laurent series tends to 0 when its orders tend to infinity; summability
   from a valuation bound.
+- `GaussAlternating.lean`: Gauss's identity Σ_k [N;k]_q (−1)^k = (q;q²)_j (N = 2j), 0 (N odd),
+  from the two Pascal rules, over any commutative ring.
 - `ValuedStrong.lean`: every valued ring is a `StrongNonarchimedeanRing` (the class of
   AxiomMath/RogersRamanujan), so its q-series theorems (Euler, q-binomial, Jacobi triple product)
   apply in `LaurentSeries K`; `X` is topologically nilpotent there.
