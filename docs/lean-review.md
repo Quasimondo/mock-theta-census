@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P124, v149 P126, P127). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P129, Theorem 144). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 6c7b2c3 (forty-two results).
+Reviewed 8 Dec 2026 against `lean/` at commit 2e96993 (forty-six results).
 
 ## For the Lean instance: requests and conventions
 
@@ -320,6 +320,14 @@ None at the moment.
 - **Not formalised:** the second sentence, the uniqueness of φ_α and ψ_m (Step 3 of v128); the docstrings say so.
 - **Verdict:** matches in part, as stated in `lean-status.json`.
 
+## v148 Lemma P123
+
+- **Lean:** `MockTheta.ZS.lemmaP123_i` (part "i") and `MockTheta.ZS.lemmaP123_ii` (part "ii"), `lean/MockTheta/LemmaP123.lean`; status partial (no whole tag).
+- **Definitions:** E = 1/((sz; Q)∞(s/z; Q)∞) (`E`), θ_N = CT[Θ(z)E(z)z^N] (`θN`), τ(N) = (−1)^{⌊N/3⌋}s^{N(N+2)/3} = (−1)^{⌊N/3⌋}Q^{N(N+2)/6} for N ≢ 2 mod 3 and 0 otherwise (`τ`; Lean's integer division and remainder are the floor and the nonnegative remainder, so N = −1 gives 0, as it should). The two theta series have the coefficients (−1)^mQ^{m²−m} (`c1`, written s^{4·m(m−1)/2}) and s^{l²} (`c2`). All as in v148.
+- **Statements:** (i) (Q²; Q²)∞·Θ(z)E(z) = (1 − z⁻²)·S₁·S₂ (the division by (Q²; Q²)∞ written as a product); (ii) θ_N = τ(N) − τ(N − 2) for every integer N, and θ_{−N} = θ_N. As in v148.
+- **Not formalised:** the list of values θ₀ = 2, …, θ₅ = s⁵ (a direct evaluation of (ii); the docstring says so). This is the only reason there is no whole tag; a one-line corollary would close it.
+- **Verdict:** matches in part, as stated in `lean-status.json`.
+
 ## v148 Lemma P124
 
 - **Lean:** `MockTheta.ZS.lemmaP124_i` (part "i, recurrence"), `lean/MockTheta/MomentsK1.lean`; status partial.
@@ -343,3 +351,25 @@ None at the moment.
 - **Statements:** (i) x_m = Q^m·Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}e_{m,j}γ_{m+2j} (in Lean X^{2m}·X^{j(j+1)}); (ii) x_{m+2} = Q^{m+2}x_m + 2Q^{m+2}(Q)_mφ_m(1) for every m ≥ 0, with the identity (C) as `identC`; (iii) Σ_{m≥i} [m; i]Q^mφ_m(1) = Qⁱ for every i ≥ 0. All three as in v149.
 - **Not formalised:** the clause of (i) "a power series in Q with integer coefficients" (over a field K the statement is in K[[s]]; that x_m lies in ℤ[[Q]] is not stated). This is the only piece missing, and the reason there is no whole tag; Theorem 144 does not use it.
 - **Verdict:** matches in part, as stated in `lean-status.json`.
+
+## v149 Lemma P128
+
+- **Lean:** `MockTheta.ZS.lemmaP128_ii` (part "ii"), `lean/MockTheta/LemmaP129.lean`; status partial.
+- **Definitions:** ỹ_κ = Q^{κ/2}·CT[Θ(z)E(z)H_κ(z)L(sz)] (`yt`, with Q^{κ/2} = s^κ); G_i = Σ_κ [i; κ](−1)^{i−κ}Q^{(i−κ)(i−κ+1)/2}ỹ_κ (`Bt yt i`, summed over j = i − κ; checked term by term), 1/(Q)_l (`Pinv`).
+- **Statement:** (ii) G_i = Σ_{l≥0} x_{i+l}/(Q)_l, as in v149.
+- **Not formalised:** (i), the q-Mehler formula in two variables (classical, with a proof in v149). The Lean proof uses only its coefficient of w^κ, E(z)·s^κH_κ(z) = Σ_i [κ; i]Q^{κ−i}A_i, proved directly (`E_mul_H`); that is all (ii) needs.
+- **Verdict:** matches in part, as stated in `lean-status.json`.
+
+## v149 Lemma P129
+
+- **Lean:** `MockTheta.ZS.lemmaP129` (`lean/MockTheta/LemmaP129.lean`), proved, whole tag.
+- **Statement:** for any power series v_κ and c, with B_i as above (`Bt v i`): v_κ = Σ_i [κ; i]Q^{κ−i}B_i (`cc κ i` = [κ; i]Q^{κ−i}), and the recurrence v_{κ+2} = Q^{κ+2}(v_κ − c) + Q·v_{κ+1} for all κ holds if and only if B_{i+2} + Q^{i+2}B_{i+1} − Q^{i+2}B_i = −c·Q^{i+2}(Q)_i for all i. As in v149, by the operators D, T of its proof.
+- **Scope:** power series in s over any field (v149: power series in Q; broader).
+- **Verdict:** matches.
+
+## v149 Theorem 144
+
+- **Lean:** `MockTheta.ZS.theorem144_γ` (part "γ"), `lean/MockTheta/LemmaP129.lean`; status partial.
+- **Statement:** (γ) ỹ_{κ+2} = Q^{κ+2}(ỹ_κ + 2) + Q·ỹ_{κ+1} for every κ ≥ 0, from Lemmas P127 (ii), (iii), P128 (ii) and P129 with c = −2, as in v149 §4.
+- **Not formalised:** (α), (β), the starting values ỹ₀ = 2P₁, ỹ₁ = 2Q·P₃ (Lemma P130, which needs the cone sums P₁, P₃ of k = 1), and with them the theorem's statement u_{−κ} = −½ỹ_κ for the lattice values. The docstring says so.
+- **Verdict:** matches in part, as stated in `lean-status.json`. The step that remains is Lemma P130, a comparison of two explicit double sums over the cone.
