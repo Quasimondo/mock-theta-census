@@ -1,0 +1,33 @@
+The integers c(n), V_1(n), p(n)
+   c(0..9) = [1, -1, -2, 2, -2, 4, -3, 5, -5, 3]
+   [ok] c(n) = sum_j (-1)^j OE(n - j^2) begins 1, -1, -2, 2, -2, 4, -3, 5, -5, 3 (as in the text)
+   [ok] (L1) Ramanujan's identity theta_4 O = v_1(-q) - 2P: c(n) = (-1)^n V_1(n) - 2 p(n) for n <= 6401
+   [ok] (L2) as seen: |V_1(n)| < e^{0.52 sqrt n} for 400 <= n <= 6401; log|V_1(n)|/sqrt n at n = 1600, 3200, 6400 below sqrt(V)/2 = 0.5037  (0.397, 0.424, 0.450)
+   [1 s]
+Lemmas P198, P199
+   [ok] Lemma P198: Jacobi's transformation for theta_3, theta_4 (three tau, 100 digits) and the two bounds where Re(1/tau) >= 1
+   [ok] Lemma P199 (a), (c): the series = (A/n)^{(2j+1)/4} I_{-j-1/2}(2 sqrt(An)); B_0 = cosh(2 sqrt(An))/sqrt(pi n); I_{-nu} - I_nu = (2/pi) sin(nu pi) K_nu
+   [ok] Lemma P199 (b) at n = 100: |segment - B_j|/e^{sqrt(Vn)} below e^{(0.7422 - 1) sqrt(Vn)} = 0.074 (j = 0, 2, 5)  (0.000283, 1.11e-5, 8.75e-8)
+   [5 s]
+The arc at q = 1; the constants of the proof
+   [ok] arc at q = 1: t log|theta_4 O| < 0 at sigma = 0 ... lambda, t = 0.04, 0.02 (the main term of OE(n) is gone)  (max -0.038)
+   [ok] constants: 0.9053, pi^2/20 = 0.4935 > 0.482, pi^2/64 = 0.1542, 0.151, (0.151 + V/4)/t = 0.798 sqrt(Vn), 0.74206
+   [ok] the bounds used for g_1: (Re Phi_1 - s Im Phi_1)/(1 + s^2) <= 0.482 for 1 <= |s| <= 2 and <= 0.305 for 2 <= |s| <= lambda  (max 0.4569, 0.2439)
+   [40 s]
+Theorem 201 and Corollaries 52, 53 against the integers
+      n = 100: c(n) = -240, (c/((-1)^n amp) - cos)*sqrt n = 0.0222; J = 1..1: 0.23
+      n = 101: c(n) = 174, (c/((-1)^n amp) - cos)*sqrt n = -0.0688; J = 1..1: 0.71
+      n = 400: c(n) = -10487763, (c/((-1)^n amp) - cos)*sqrt n = 0.0259; J = 1..3: 0.27, 0.79, 0.3
+      n = 401: c(n) = 11221324, (c/((-1)^n amp) - cos)*sqrt n = 0.0233; J = 1..3: -0.24, -0.71, 0.63
+      n = 1600: c(n) = -5858416127096867, (c/((-1)^n amp) - cos)*sqrt n = -0.0832; J = 1..4: -0.86, -0.25, 0.46, 0.87
+      n = 1601: c(n) = 5911989598734598, (c/((-1)^n amp) - cos)*sqrt n = -0.0838; J = 1..4: 0.86, 0.26, -0.46, -0.89
+      n = 6400: c(n) = 912275475828329657410386590255945, (c/((-1)^n amp) - cos)*sqrt n = 0.0453; J = 1..10: 0.47, -0.29, -0.86, -0.93, -0.49, 0.19, 0.72, 0.83, 0.52, -0.042
+      n = 6401: c(n) = -919744458862028196671555633958407, (c/((-1)^n amp) - cos)*sqrt n = 0.0458; J = 1..10: -0.47, 0.28, 0.86, 0.93, 0.49, -0.18, -0.71, -0.83, -0.53, 0.0094
+   [ok] Theorem 201, J = 1: c(n) = (-1)^n 3^{-1/4} n^{-1/2} e^{sqrt(Vn)} [cos(sqrt(Vn) + pi/4) + r], |r| sqrt n < 0.2 (n = 100 ... 6401)
+   [ok] Theorem 201: (c(n) - J terms)/(amp |b_J| (V/2n)^{J/2}) below 1.05 in modulus, ten orders at n = 6400, 6401
+   [ok] Corollary 52 (a), as seen: max log|c(n)|/sqrt n over 6000 <= n <= 6401 is near sqrt V = 1.0074 (from below, by the powers n^{-1/2})  (0.9487)
+   [ok] Corollary 52 (b): (-1)^n c(n) changes sign about sqrt(V) (sqrt n2 - sqrt n1)/pi times between n = 2000 and 6401  (11 changes, predicted 11.3)
+      n = 1600, 1601, 3200, 6400, 6401: (c - C_14)/((-1)^n V_1) = 0.998975, 0.998317, 1.00007, 1.00053, 1.00681
+      (-2p - C_14)/amp = 1.3e-12, 1.2e-12, -2.3e-17, -2.4e-21, 2.5e-21;  |V_1|/amp = 1.3e-9, 7.2e-10, 3.4e-13, 4.6e-18, 3.6e-19
+   [ok] Corollary 53, as seen: c - C_14 = (-1)^n V_1(n) to within 1 per cent, and -2p(n) - C_14 is far below |V_1(n)|
+all checks passed: True  (14 checks, 41 s)

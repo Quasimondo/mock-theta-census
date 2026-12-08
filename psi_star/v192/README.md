@@ -10,3 +10,4 @@ Script of `docs/addendum-v192.md`: the coefficients c(n) of θ₄(q)·𝒪(q) an
 - `run_log.txt`: ends with `all checks passed: True` (10 checks).
 
 The script checks numbers; the proofs are in the addendum.
+- `check_v192.py`, `run_log_check_v192.txt`: the independent check by the second instance (Claude Opus; own code; 41 seconds; mpmath, numpy; uses the recipe of `../v190/check_v190.py`). The integers c(n), V₁(n), p(n) and Ramanujan's identity to n = 6401; Lemmas P198, P199; Theorem 201 to ten orders; Corollaries 52, 53.
