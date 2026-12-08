@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 616a4be (thirty-eight results).
+Reviewed 8 Dec 2026 against `lean/` at commit 647b223 (thirty-nine results).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-None at the moment.
+5. **Lemma P104 (v128): part names.** `lemmaP104_ψ` and `lemmaP104_φ` both carry the tag `[formalises: v128 Lemma P104 (part)]`, so the map shows one part called "part". By convention 2 please name them by what they state, e.g. `(φ_α)` and `(ψ_m)`. The lemma's last sentence (φ_α and ψ_m are the only elements of the domains of 𝒯₁, 𝒯₂ with the stated images) is not formalised, as both docstrings say, so the status "partial" is right; a third part `(uniqueness)` would complete it.
 
 ### Conventions (how the second instance needs the data)
 
@@ -259,7 +259,7 @@ None at the moment.
 - **Lean:** `MockTheta.V105.theorem113` (whole tag, the conjunction of the two parts), `MockTheta.V105.theorem113_i` (part "i") and `MockTheta.V105.theorem113_ii` (part "ii"), `lean/MockTheta/Theorem113.lean`; status proved. Also `theorem113_A1`, `theorem113_B1` (untagged): the end cases φ₁ = x, ψ₁ = 1.
 - **Definitions:** α_n of both pairs (`α1`, `α2`) as in v105 §1 ("The pairs"): −q^{(k+1)n²−n}(1 − q^{2n})Σ_{ν=−n}^{n−1}(−1)^ν q^{−(p′ν²+βν)/2} relative to 1, ((1 − q^{2n+1})/(1 − q))q^{(k+1)n²+kn}Σ_{|ν|≤n} relative to q. β_n (`β1`, `β2`) is defined from α_n by the Bailey relation, Σ_{r≤n} α_r/((q)_{n−r}(aq)_{n+r}) with a = 1 and a = q; β₀ = 0 relative to 1, as in v105. The bases x, x^{−j}(x)_{j+1} and x^{−j}(qx)_j and the maps 𝒯₁, 𝒯₂ (`T1val`, `T2val`) are those of v105 §1. A[φ] (summed over n + 1, n ≥ 0) and B[ψ] as in v105. Exponents (`E1`, `E2`) are pn²/2 ∓ αn/2 − (p′ν² + βν)/2 with p = 2k + 3, p′ = 2k + 1, β = 2(k − ℓ) + 1, α = 2a + 1 in (i) and α = p − 2m in (ii); ν over [−n, n − 1] in (i) and [−n, n] in (ii). All as in v105.
 - **Statements:** (i) for every φ with 𝒯₁φ = x^{1−a}(1 + x^α)/(1 + x) at the points x = qⁿ, n ≥ 1 (α = 2a + 1; a = j + 1 in v105's notation, so a = 0 is α = 1), A[φ] equals the Hecke sum of (i). (ii) for every ψ with 𝒯₂ψ = x^{1−m}(1 − q^mx^{2m})/(1 − qx²) at x = qⁿ, n ≥ 0, B[ψ] equals the Hecke sum of (ii). φ_α and ψ_m of v105 satisfy these hypotheses by definition, so (i) and (ii) follow for A_α and B_α once β_n = H_n.
-- **Scope:** Laurent series over any field, q = X, X-adic sums; 0 ≤ ℓ ≤ k and m ≥ 0 allowed (broader than 1 ≤ ℓ ≤ k, m ≥ 1). Bailey's lemma at ρ₁ = q^{1+j} and ρ₁ → 1, ρ₂ → ∞ (the γ-identities of (D1)) is proved, by one summation (`hasSum_T`), so the "given Bailey's lemma" of v105 is discharged. Not formalised: Lemma 3.1 of the paper (β_n = H_n(k, ℓ; 1; q) and H_n(k, ℓ; 0; q)), so the link to A_α, B_α as defined with H_n; the existence and uniqueness of φ_α, ψ_m (D2), which the statement does not need; the analytic step for |q| < 1. Lemma 3.1 was checked numerically for k = 2 (`check_v107.py`, part D) and traced to Lovejoy 2014 and Hikami–Lovejoy (v105, note of 6 Dec 2026).
+- **Scope:** Laurent series over any field, q = X, X-adic sums; 0 ≤ ℓ ≤ k and m ≥ 0 allowed (broader than 1 ≤ ℓ ≤ k, m ≥ 1). Bailey's lemma at ρ₁ = q^{1+j} and ρ₁ → 1, ρ₂ → ∞ (the γ-identities of (D1)) is proved, by one summation (`hasSum_T`), so the "given Bailey's lemma" of v105 is discharged. Not formalised: Lemma 3.1 of the paper (β_n = H_n(k, ℓ; 1; q) and H_n(k, ℓ; 0; q)), so the link to A_α, B_α as defined with H_n; the existence of φ_α, ψ_m (D2), which the statement does not need, is now supplied by Lemma P104 (`MockTheta.V128.theorem113_closed`, the theorem with the closed forms of v128 as weights and no hypothesis on them, also tagged with the whole theorem; checked: it is `theorem113` applied to `lemmaP104_φ`, `lemmaP104_ψ`); the analytic step for |q| < 1. Lemma 3.1 was checked numerically for k = 2 (`check_v107.py`, part D) and traced to Lovejoy 2014 and Hikami–Lovejoy (v105, note of 6 Dec 2026).
 - **Verdict:** matches, given Lemma 3.1 of the paper, which is the addendum's own proviso. Both bullets are covered; the whole tag (request 4) is justified, with the proviso in its scope line.
 
 ## v105 Corollary 9
@@ -310,3 +310,11 @@ None at the moment.
 - **Statement:** H_n(2, 1; 0) = z₁₀·E(−q^{n+1}) + q·z₁₁·Õ(−q^{n+1}) and H_n(2, 2; 0) = z₀₁·E(−q^{n+1}) + z₀₀·Õ(−q^{n+1}), for all n ≥ 0. With E(r) = z₁₀, O(r) = q^{3/4}z₁₁, E(1) = z₀₀, O(1) = q^{1/4}z₀₁ and O = q^{1/4}Õ (checked by hand from the definition of ω), these are the two identities of v109 §0 item 3: the quarter powers multiply to q in the first and cancel in the second.
 - **Scope:** Laurent series over any field, X-adic sums.
 - **Verdict:** matches.
+
+## v128 Lemma P104
+
+- **Lean:** `MockTheta.V128.lemmaP104_φ` and `MockTheta.V128.lemmaP104_ψ` (`lean/MockTheta/LemmaP104.lean`), both tagged "(part)"; status partial. The finite identities behind them, `Sφ_eq` and `Sψ_eq`, hold for any x ≠ 0, q ≠ 0 in any field.
+- **Definitions:** the coefficients `Aφ q a r` = q^{−(r+1)(a−1−r)}[a + r + 1; 2r + 2] and `Bψ q m r` = q^{−r(m−1−r)}[m + r; 2r + 1]; with a = j + 1 (α = 2a + 1 = 2j + 3) these are the coefficients of v128 §0 item 1, q^{−(r+1)(j−r)}[j + r + 2; 2r + 2] for r ≤ j, and q^{−r(m−1−r)}[m + r; 2r + 1] for r < m. φ_α = x + Σ_r Aφ·x^{−r}(x)_{r+1} (a = 0 gives φ₁ = x) and ψ_m = Σ_r Bψ·x^{−r}(qx)_r. The bases and 𝒯₁, 𝒯₂ are those of v105 (`T1val`, `T2val`), as in the entry on Theorem 113.
+- **Statements:** 𝒯₁φ_α = x^{1−a}(1 + x^α)/(1 + x) and 𝒯₂ψ_m = x^{1−m}(1 − q^mx^{2m})/(1 − qx²), at the points x = qⁿ (n ≥ 1 for φ) in Laurent series at q = X, and as polynomial identities after clearing denominators for every x ≠ 0. This is the first sentence of the lemma (the two formulas hold).
+- **Not formalised:** the second sentence, the uniqueness of φ_α and ψ_m (Step 3 of v128); the docstrings say so.
+- **Verdict:** matches in part, as stated in `lean-status.json`. Open request 5 (the two parts have the same name).
