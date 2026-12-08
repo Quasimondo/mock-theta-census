@@ -896,6 +896,14 @@
    },
    "decls": [
     {
+     "name": "MockTheta.V128.theorem113_closed",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP104.lean",
+     "line": 402,
+     "scope": "**Theorem 113** (v105) with the weights of Lemma P104: `A_{2a+1}` and `B_{p−2m}` with `φ_{2a+1}`, `ψ_m` in closed form are the Hecke-type double sums, with no hypothesis on the weights."
+    },
+    {
      "name": "MockTheta.V105.theorem113_ii",
      "part": "ii",
      "status": "proved",
@@ -1026,6 +1034,34 @@
      "file": "lean/MockTheta/LemmaP89.lean",
      "line": 269,
      "scope": "**Lemma P89** (v109): `H_n(2, 1; 0; q) = E(r)E(−q^{n+1}) + O(r)O(−q^{n+1})` and `q^{1/4}H_n(2, 2; 0; q) = O(1)E(−q^{n+1}) + E(1)O(−q^{n+1})` for `n ≥ 0`, where `ω(x) = Σ q^{s²/4}xˢ/(q)_s = E(x) + O(x)` and `r = q^{1/2}`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P104",
+   "v": 128,
+   "kind": "Lemma",
+   "label": "P104",
+   "status": "partial",
+   "parts": {
+    "part": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V128.lemmaP104_ψ",
+     "part": "part",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP104.lean",
+     "line": 349,
+     "scope": "**Lemma P104** (v128), `ψ_m`: `ψ_m(x) = Σ_{r<m} q^{−r(m−1−r)}[m + r; 2r + 1]x^{−r}(qx)_r` has `𝒯₂ψ_m = x^{1−m}(1 − q^mx^{2m})/(1 − qx²)` at every `x = qⁿ`."
+    },
+    {
+     "name": "MockTheta.V128.lemmaP104_φ",
+     "part": "part",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP104.lean",
+     "line": 375,
+     "scope": "**Lemma P104** (v128), `φ_α`: `φ_{2a+1}(x) = x + Σ_{r<a} q^{−(r+1)(a−1−r)} [a + r + 1; 2r + 2]x^{−r}(x)_{r+1}` (`φ₁ = x`, `φ_{2j+3}` with `a = j + 1`) has `𝒯₁φ = x^{1−a}(1 + x^{2a+1})/(1 + x)` at every `x = qⁿ`, `n ≥ 1`."
     }
    ]
   }

@@ -793,9 +793,9 @@ theorem theorem113_B1 (k ℓ : ℕ) (hℓ : ℓ ≤ k) :
 Scope: in `K⸨X⸩` (`K` any field) at `q = X` (`pp`), sums in the `X`-adic topology. Given Lemma 3.1
 of the paper (`β_n = H_n(k, ℓ; b; q)`), as in the addendum: `β_n` is defined from the `α_n` of
 Lemma 3.1 by the Bailey relation (`β1`, `β2`), and that identification is not formalised. `φ_α`,
-`ψ_m` are any Laurent polynomials with the defining property at the points `x = qⁿ`; their
-existence (D2) is not formalised. Bailey's lemma at `ρ₁ = q^{1+j}` and `ρ₁ → 1` is proved here.
-Not formalised: the analytic statement for `|q| < 1`.
+`ψ_m` are any Laurent polynomials with the defining property at the points `x = qⁿ`;
+their existence (D2) is Lemma P104 (`MockTheta.V128.theorem113_closed`). Bailey's lemma at
+`ρ₁ = q^{1+j}` and `ρ₁ → 1` is proved here. Not formalised: the analytic statement for `|q| < 1`.
 
 [formalises: v105 Theorem 113] -/
 theorem theorem113 (k ℓ : ℕ) (hℓ : ℓ ≤ k) (a : ℕ) (c : K⸨X⸩) (J : ℕ) (cj : ℕ → K⸨X⸩)
