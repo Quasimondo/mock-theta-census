@@ -1,0 +1,8 @@
+N = 1200  [0 s]
+N = 1800  [7 s]
+N = 2400  [18 s]
+N = 3000  [40 s]
+N = 3600  [64 s]
+N = 4200  [101 s]
+N = 4800  [155 s]
+242 values written; all checks passed: True

@@ -1,0 +1,50 @@
+Part 1. The two series of d3711 at e(-1/N)
+   exponents: lam = (0.225054805012609 + 7.7442288380411j) (two saddles, rho = (1, 1));  lam2 = (0.150036536675073 + 4.39285842930822j) (edge);  lam_sigma = (6.05136240092377e-212 + 4.93189457225146j) (two saddles of volume 0, rho = (1, 0) and (0, 1), x = ((-0.28492015 + 1.1151406j), (-0.28492015 - 1.1151406j)))
+   242 values, N = 1200, ..., 4801, both parities; 70 coefficients c_k and 56 coefficients d_j: largest residual 9.54e-157  [78 s]
+   the same with 70 and 32 coefficients: largest residual 6.05e-143  [120 s]
+   c0 = (-1.204539592766180507817 + 1.10007011336244316797j) (2G = (-1.204539592766180507817 + 1.10007011336244316797j));  c1/c0 = (-0.6011050308030343 + 0.03201758517155566j);  d0 = (1.19566427391379155 + 0.797855926709009549j) (edge formula of v184, N = 401: (1.19566427391379155 + 0.797855926709009549j));  d1/d0 = (1.53309887386 - 1.08742610511j)
+   the two fits agree to 1e-6 for c_k up to k = 43 and for d_j up to j = 10;  used below: c_k from the first fit (k < 50), d_j from the second (j < 23); the quotients of parts 2 and 3 show how far each is reliable
+   [ok] one pair of series fits both parities: residual below 1e-140 (relative to the leading term)
+   [ok] c0 = 2G and d0 = the constant of the edge term of v184, to 25 and 15 digits
+   [ok] c1/c0 = -0.601105031 + 0.032017586 i (v184)
+Part 2. Observation M75: the leading series and the saddle of volume 0  [121 s]
+   A = lam - lam_sigma - i pi = (0.225054805012609 - 0.329258387800161j), |A| = 0.3988242109;  2 G_sigma = (-2.6424179641661e-212 + 1.15049033703635j)
+   c_{k+1} A/c_k - k: (-0.0137 - 0.00949j) (k = 12), (-0.00831 - 0.00629j) (k = 20), (-0.00572 - 0.00426j) (k = 28), (-0.00436 - 0.00321j) (k = 36), (-0.00352 - 0.00256j) (k = 44), (-0.00317 - 0.00232j) (k = 50)
+   [ok] c_{k+1} A/c_k - k tends to 0: modulus below 0.012 at k = 20 and below 0.005 at k = 44, 50 (so the power is Gamma(k), the term has the power N)
+   distances of other exponents from lam (modulo 2 pi i): the edge term, lam2 + i pi: 0.222788;  the edge term with the opposite real part, -Re lam2 + i Im lam2 + i pi: 0.429768;  the saddle with the opposite real part: 0.45011
+   c_k A^k/Gamma(k) = X (1 + u1 A/(k-1) + ... + u3 A^3/((k-1)...(k-3))), k = 20, ..., 49:  2 pi i X/(2 G_sigma) = (1.00000239381 - 2.7981401929e-6j),  u1 = (-0.00110985 + 0.44534j),  largest residual 2.19e-8 (relative to X: 1.2e-7)
+   c_k A^k/Gamma(k) = X (1 + u1 A/(k-1) + ... + u4 A^4/((k-1)...(k-4))), k = 24, ..., 49:  2 pi i X/(2 G_sigma) = (1.00000147726 - 6.05960002031e-7j),  u1 = (-0.000421137 + 0.44515j),  largest residual 3.68e-9 (relative to X: 2.01e-8)
+   [ok] 2 pi i X = 2 G_sigma to 5e-6 in both fits
+   a second singularity at the distance D with the relative amplitude eps would add about eps (|A|/D)^k: (|A|/D)^49 = 2.46e+12, 0.0257, 0.00267 for D = 0.2228, 0.4298, 0.4501
+   [ok] the fit with four corrections leaves a residual below 5e-8 of X for k = 24, ..., 49; so the edge term (distance 0.2228, nearer than A) is not a singularity of the leading series
+Part 3. Observation M76: the edge series and the leading series  [121 s]
+   A_E = lam2 - lam + i pi = (-0.0750182683375363 - 0.209777755143079j), |A_E| = 0.2227878972
+   d_{j+1} A_E/d_j - j: (0.491 + 0.135j) (j = 8), (0.552 + 0.00217j) (j = 12), (0.506 - 0.0264j) (j = 16), (0.5 + 0.00425j) (j = 18), (0.492 - 0.011j) (j = 20)
+   [ok] d_{j+1} A_E/d_j - j tends to 1/2: within 0.03 at j = 16, 18, 20 (the leading term is larger than the edge term by N^{1/2})
+   2 pi i d_j / sum_{i<1} c_i Gamma(j+1/2-i)/A_E^{j+1/2-i} at j = 10, 13, 16, 19, 22: (-1.0108126 - 0.016014017j), (-1.0051274 - 0.012036991j), (-1.0031733 - 0.008973334j), (-1.0024981 - 0.007059478j), (-1.0023134 - 0.0058239598j)
+   2 pi i d_j / sum_{i<2} c_i Gamma(j+1/2-i)/A_E^{j+1/2-i} at j = 10, 13, 16, 19, 22: (-1.0053675 - 0.002907581j), (-1.0009994 - 0.002122579j), (-0.99983916 - 0.00099088223j), (-0.99970086 - 0.00037412984j), (-0.99990428 - 7.1010975e-5j)
+   2 pi i d_j / sum_{i<4} c_i Gamma(j+1/2-i)/A_E^{j+1/2-i} at j = 10, 13, 16, 19, 22: (-1.0059236 - 0.0025133386j), (-1.0013191 - 0.0019141968j), (-1.0000464 - 0.00086195068j), (-0.99984603 - 0.00028651478j), (-1.0000116 - 7.6131315e-6j)
+   2 pi i d_j / sum_{i<8} c_i Gamma(j+1/2-i)/A_E^{j+1/2-i} at j = 10, 13, 16, 19, 22: (-1.0059076 - 0.0025225599j), (-1.0013142 - 0.0019151286j), (-1.0000446 - 0.00086210821j), (-0.99984522 - 0.00028654356j), (-1.0000112 - 7.614792e-6j)
+   [ok] the quotient is -1 to 1e-3 at j = 16, 19, 22 and to 2e-5 at j = 22 with four or eight terms of the leading series; with one term it is off by 6e-3 to 1e-2
+Part 4. Observation M77: the terms of rate 0, N = 90, ..., 230  [121 s]
+   T3 = phi - G - E with both series cut at their smallest term (50 and 21 coefficients); the smallest terms are below 1.1e-6 (G) and 0.28 (E) in absolute value; |T3|/N is between 0.314 and 4.47
+   saddle x1 = x2 = -1/phi (l = -log phi - i pi, m = n = -1): lam = (0.0 + 3.71755130674792j);  71 pi/60 = 3.71755130674792
+   saddle x1 = x2 = phi (l = log phi, m = n = 0): lam = (0.0 - 0.0523598775598299j);  -pi/60 = -0.0523598775598299
+   [ok] their exponents are 71 pi i/60 and -i pi/60
+   G(-1/phi) = 2 i phi^3/sqrt((phi^2+1)(phi^2+3)) = 1.879163j;  G(phi) = -2 i/(phi^3 sqrt((1+s)(3+s))) = (-0-0.218391j), s = phi^-2;  4 G_sigma = (-0+2.300981j)
+   2 pi i G(phi) = 1.372188082;  4 C/phi^4 = 1.372188082 with C = pi phi/sqrt((1+s)(3+s)) = 2.351279258, the constant of d1152 at q = 1 (v182)
+   [ok] 2 pi i G(phi) = 4 C/phi^4
+   real root y = 1.3247179572 of y^3 = y + 1: exponent i theta, theta = -0.0154373673;  D = 2 y^{-1/2} sqrt2/(sqrt(1+y) sqrt(i H1) (1 - 1/(2y))) = (1.17431-1.17431j)
+   N even, 90, ..., 200: largest residual 0.035;  N e^{71 pi i N/60}: (-0+1.8792j);  e^{71 pi i N/60}: (0.7054+0.0073j);  N e^{lam_sigma N}: -0j;  e^{lam_sigma N}: (-0.0031+0.0026j);  N e^{-i pi N/60}: (0.0012-0.2192j);  e^{-i pi N/60}: (0.2722+0.0282j);  N^{1/2} e^{i theta N}: (-1.072+1.2381j);  N^{-1/2} e^{i theta N}: (-5.9194-11.9707j);  1: (4.3282-0.7428j)
+   N even, 100, ..., 220: largest residual 0.109;  N e^{71 pi i N/60}: (-0.0001+1.8792j);  e^{71 pi i N/60}: (0.7146+0.0039j);  N e^{lam_sigma N}: 0.0001j;  e^{lam_sigma N}: (-0.0024-0.0128j);  N e^{-i pi N/60}: (0.0017-0.2181j);  e^{-i pi N/60}: (0.2382-0.1619j);  N^{1/2} e^{i theta N}: (-1.0842+1.2659j);  N^{-1/2} e^{i theta N}: (-4.2215-15.67j);  1: (4.329-0.6686j)
+   N even, 120, ..., 230: largest residual 0.207;  N e^{71 pi i N/60}: (-0.0002+1.8792j);  e^{71 pi i N/60}: (0.7335+0.0044j);  N e^{lam_sigma N}: (-0.0001+0.0002j);  e^{lam_sigma N}: (0.0216-0.027j);  N e^{-i pi N/60}: (0.0026-0.2161j);  e^{-i pi N/60}: (0.1998-0.5719j);  N^{1/2} e^{i theta N}: (-1.06+1.332j);  N^{-1/2} e^{i theta N}: (-7.4743-26.3797j);  1: (4.4977-0.5976j)
+   N odd, 91, ..., 199: largest residual 0.033;  N e^{71 pi i N/60}: 1.8791j;  e^{71 pi i N/60}: (0.7045+0.0086j);  N e^{lam_sigma N}: (0.0001+2.3012j);  e^{lam_sigma N}: (-1.0336-0.0589j);  N e^{-i pi N/60}: (0.001-0.2186j);  e^{-i pi N/60}: (0.3222-0.041j);  N^{1/2} e^{i theta N}: (1.2428-1.1425j);  N^{-1/2} e^{i theta N}: (-13.3194-12.4517j);  1: (4.1884-0.7183j)
+   N odd, 101, ..., 219: largest residual 0.100;  N e^{71 pi i N/60}: (-0+1.8792j);  e^{71 pi i N/60}: (0.7105+0.0014j);  N e^{lam_sigma N}: (-0+2.3012j);  e^{lam_sigma N}: (-1.0241-0.0656j);  N e^{-i pi N/60}: (0.0006-0.2173j);  e^{-i pi N/60}: (0.4687-0.2277j);  N^{1/2} e^{i theta N}: (1.2068-1.1199j);  N^{-1/2} e^{i theta N}: (-8.0969-15.2652j);  1: (4.1308-0.6154j)
+   N odd, 121, ..., 229: largest residual 0.192;  N e^{71 pi i N/60}: (-0.0001+1.8793j);  e^{71 pi i N/60}: (0.726-0.0083j);  N e^{lam_sigma N}: (-0.0002+2.3012j);  e^{lam_sigma N}: (-0.9945-0.0581j);  N e^{-i pi N/60}: (-0.002-0.2157j);  e^{-i pi N/60}: (1.0191-0.3527j);  N^{1/2} e^{i theta N}: (1.1183-1.0696j);  N^{-1/2} e^{i theta N}: (6.4-22.3207j);  1: (4.0641-0.3564j)
+   [ok] the coefficient of N e^{71 pi i N/60} is G(-1/phi) to 0.001, at both parities
+   [ok] the coefficient of N e^{lam_sigma N} is 4 G_sigma to 0.001 at odd N and below 0.001 at even N
+   [ok] the coefficient of N e^{-i pi N/60} is G(phi) to 0.004, at both parities
+   [ok] the coefficient of N^{1/2} e^{i theta N} is -(-1)^N D to 0.25 (D has the modulus 1.66)
+   [ok] the nine terms leave a residual below 0.25 (T3 is of the size N)
+   [ok] odd N: the first correction of the term of the saddle of volume 0 is 1 + u/N with u within 0.03 of the u1 = (-0.0004211 + 0.4452j) found from the growth of the c_k
+all checks passed: True  (16 checks, 122 s)
