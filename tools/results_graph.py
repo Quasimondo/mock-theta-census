@@ -37,6 +37,7 @@ def status_of(paren, kind):
     return 'stated'
 files = sorted(glob.glob('docs/addendum-v*.md'), key=lambda f: int(re.search(r'v(\d+)', f).group(1)))
 nodes, order = {}, []                          # id -> node
+block_summary = []; cur_summary = [False]     # whether a block of text is in the summary (§0) of its addendum
 decl_index = {}                                # (kind, label) -> list of (vnum, id) in order
 blocks = []                                    # (id, vnum, text) to scan for references
 check_text, titles = {}, {}
@@ -59,7 +60,7 @@ for f in files:
         cands = [x for w, x in decl_index.get((mm.group(1), norm(mm.group(2))), []) if w <= int(rv.group(1)[1:])]
         if cands and nodes[cands[-1]]['v'] < v: restated[(mm.group(1), norm(mm.group(2)))] = cands[-1]
     def flush():
-        if cur is not None: blocks.append((cur, v, '\n'.join(buf)))
+        if cur is not None: blocks.append((cur, v, '\n'.join(buf))); block_summary.append(cur_summary[0])
     for i, line in enumerate(lines):
         if HEAD.match(line) and not line.startswith('# '):
             seen_head = True
@@ -97,7 +98,7 @@ for f in files:
             seg = paren.split(';')[0]
             if re.match(r'\s*' + KINDS + r's? ', seg + ' ') or re.match(r'\s*(Observations|Conjectures|Propositions|Lemmas|Theorems) ', seg):
                 upgrades.append((nid, v, seg))
-            flush(); cur = nid; buf = [line]
+            flush(); cur = nid; buf = [line]; cur_summary[0] = in_summary
             if not nodes[nid]['text'] or (not in_summary and nodes[nid].get('_from_summary') and v == nodes[nid]['v']):
                 if nodes[nid]['text'] and not in_summary: nodes[nid]['paren'] = paren.strip(' ).')[:300]
                 nodes[nid]['_from_summary'] = in_summary
@@ -154,7 +155,11 @@ for nid, v, text in blocks:
     n = nodes[nid]
     if n['status'] == 'stated' and v == n['v'] and re.search(r'\*Proof[.*]|\*\*Proof[.*]|^Proof\.', text, re.M):
         n['status'] = 'proved'; n['inferred'] = True
-edges = set(); guesses = set()
+edges = set(); guesses = set(); proof_edges = set()
+def same_addendum_later(tgt, nid):
+    # A reference to a result of the same addendum that is stated after the citing one is a forward mention, not a
+    # dependency ("see §3"), by the order of first mention; the exception is below (references inside a proof).
+    return order.index(tgt) > order.index(nid)
 def later_sentences_removed(text, v):
     # In the body of a result, a sentence or a parenthesis that names a later addendum reports later work ('is proved
     # in v83 by a different route: ... Lemma U0 of v31 ...', 'v96 proves M10: ... Proposition M of v24', 'With v73,
@@ -172,23 +177,38 @@ def later_sentences_removed(text, v):
         if later(sent): continue
         out.append(re.sub(r'\([^()]*\)', lambda m: '()' if later(m.group(0)) else m.group(0), sent))
     return ' '.join(out)
-for nid, v, text in blocks:
+for (nid, v, text), from_summary in zip(blocks, block_summary):
     refs = []
     text = later_sentences_removed(text, v)
-    for m in ref1(text): refs.append((m.group(1), m.group(2), m.group(4)))
-    for m in REFN.finditer(text):
-        kind = KPL[m.group(1)]
-        for lab in re.split(r', | and | or |–', m.group(2)): refs.append((kind, lab, m.group(3)))
-    for kind, lab, ofv in refs:
+    # In the body, the statement and proof of a result end at its first ∎; a result of the same addendum named there is
+    # used by the proof even when it is stated further down (a summary may name a theorem before its lemmas, and a
+    # proof may cite a lemma of a later section). Text after the ∎ (remarks, checks) and summary blocks keep the order rule.
+    cut = text.find('∎') if not from_summary else -1
+    parts = [(text[:cut], True), (text[cut:], False)] if cut >= 0 else [(text, False)]
+    for chunk, in_proof in parts:
+        for m in ref1(chunk): refs.append((m.group(1), m.group(2), m.group(4), in_proof))
+        for m in REFN.finditer(chunk):
+            kind = KPL[m.group(1)]
+            for lab in re.split(r', | and | or |–', m.group(2)): refs.append((kind, lab, m.group(3), in_proof))
+    for kind, lab, ofv, in_proof in refs:
         if not lab or re.match(r'^\d+\.\d', lab): continue
         if not ofv and not re.search(r'\d', lab) and (kind, norm(lab)) not in [(k, l) for (k, l) in decl_index if any(w == v for w, _ in decl_index[(k, l)])]:
             ofv = alias.get(v, {}).get((kind, norm(lab)))
         tgt, guess = resolve(kind, lab, ofv, v)
         if tgt is None or tgt == nid: continue
         if nodes[tgt]['v'] > nodes[nid]['v']: continue          # forward mentions (later remarks, "see v120") are not dependencies
-        if nodes[tgt]['v'] == nodes[nid]['v'] and order.index(tgt) > order.index(nid): continue
+        if nodes[tgt]['v'] == nodes[nid]['v'] and not in_proof and same_addendum_later(tgt, nid): continue
         edges.add((nid, tgt))
+        if in_proof and nodes[tgt]['v'] == nodes[nid]['v'] and same_addendum_later(tgt, nid): proof_edges.add((nid, tgt))
         if guess: guesses.add((nid, tgt))
+# Two results of one addendum that name each other: the forward reference from a proof wins over a mention in a remark;
+# if both references are in proofs, the earlier rule (by order of first mention) decides, as before.
+for a, b in list(edges):
+    if (b, a) in edges and (a, b) in proof_edges and (b, a) not in proof_edges:
+        edges.discard((b, a)); guesses.discard((b, a))
+for a, b in list(proof_edges):
+    if (b, a) in edges and (a, b) in edges:
+        edges.discard((a, b)); guesses.discard((a, b))
 proves = set()
 for nid, v, seg in upgrades:
     refs = [(m.group(1), m.group(2), m.group(4)) for m in ref1(seg)]
@@ -319,7 +339,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      127: 'The remaining relation: double sums, tetrahedron',      # note on v126
                      128: 'BLR for general k: the components',                     # φ_α, ψ_m of Theorem 113
                      129: 'State-integral matrix, SL₂(ℤ), sign twist',             # Proposition Q (iv) of v30
-                     130: 'Laws on the theta group, cusps'}                        # Theorem 69 (b) of v74
+                     130: 'Laws on the theta group, cusps',                        # Theorem 69 (b) of v74
+                     189: 'Odd-even partitions'}                                   # the parity term of OE(n), v43–v49
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 58 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 63 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -49,6 +49,8 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | Rogers series stopped at j < 12, enough only below Q¹²⁰ | v150 | widen with the order |
 | Cone sum's outer index √(24P), but the boundary needs √(60P) | v148 | derive the range from the smallest exponent on the boundary |
 | Quadrature stopped at u = 60 and missed 5·10⁻¹³ | v121 | integrate to infinity, or bound the tail |
+| Gauss–Legendre on the arcs of Cauchy's integral with 40 panels of 24 points: enough at n ≤ 900, but at n = 1600 the arc integral M*(n) ≈ 2·10²¹ moved by 7·10⁶ with more points, 1 per cent of the remainder OE − M* − W* there | v189 | pattern A: the number of nodes from the number of oscillations (nλt_n ≈ 2√n radians); compare two rules at the largest n |
+| Σ(−1)ⁿOE(n)e^{−nt} from the integers OE(n), n ≤ 2501, at t = 0.02 and 0.01: the terms of size e^{1.4√n − nt} need n up to several 10⁴ there | v189 | pattern A: the last index from the size of the terms; at small t use the series of the function instead |
 
 ### 3. Laurent series and offsets (pattern A)
 
@@ -84,6 +86,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | My module bound 2πi as a constant at import (60 digits); saddle data computed later at 260 digits were wrong beyond the 60th digit, which showed only as a fit residual of 10⁻⁹⁹ in place of 10⁻¹⁵⁷ | v188 | pattern C: no precision-dependent constants at module level; compute them where they are used, at the working precision |
 | mpmath's `qr_solve` stopped with a division by zero on a complex system with nine columns (cause not traced) | v188 | solve small least-squares systems by the normal equations, or check the result against a second method |
 | Single values of a remainder left after subtracting a fitted smooth part (Z of Observation M69, T/(4Ψ°V°) of M71) compared with the table at 0.01: they move by 0.1 to 0.4 when the fit has 6 or 8 coefficients | v185, v186 | pattern D: vary the fit first and take the spread as the tolerance; only the means are stable |
+| (1j)**n in a Python complex inside an mpmath sum: rounded to 16 digits, multiplied by terms of size e^{100}; g_i(0.005) came out as 10²⁷ instead of 1, stable under every mp.dps because the error was in the input | v189 | pattern C: convert every constant to mpmath (`mp.mpc(c)`) before powers; a result that does not move with mp.dps can still be wrong |
 
 ### 5. Conventions and reading (patterns B, E)
 
@@ -103,6 +106,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | λ − λ♭ = −πiK tested as (λ − λ♭)/πi = K: the sign of the claim was dropped in the assert | v184 | pattern E: copy the claim's formula with its signs into the assert |
 | A tolerance set at the printed value ("within 1.5·10⁻⁵") failed by the last unit (1.52·10⁻⁵); again in v184 ("to 1·10⁻¹⁰", difference 1.0·10⁻¹⁰) | v179, v184 | a printed bound carries half a unit of its last digit |
 | The same number field counted twice because PARI printed its polynomial in different variables (y, T); and SnapPy's `name()` of a closed census manifold without its Dehn filling (m003 for m003(−3,1)) | v183 | pattern E: bring every object to one canonical form (variable x, then polredabs; `str(M)`) before comparing or counting |
+| The remainder R of Lemma P185 (b) computed with the principal logarithm of the whole product 1/(z; Q)∞: off by multiples of 2πi, so |R| looked unbounded | v189 | pattern E: the logarithm of a product is the sum of the principal logarithms of its factors (the branch of the series), not the principal logarithm of the product |
 
 ### 6. Tools and the repository (pattern F)
 
@@ -115,3 +119,4 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | The list of remote branches was stale (three already deleted) | `git fetch --prune` before talking about branches |
 | Dotted references "Theorem 5.1 of arXiv:…" became edges to our Theorem 5 | `DOTTED_PARTS` in `tools/results_graph.py`; check new dotted references there |
 | A check note that does not name a result by its label leaves it "unchecked" in the results graph | name every result checked with its full label ("Lemma P162", "Observation M41") |
+| `tools/results_graph.py` dropped every reference to a result stated later in the same addendum as a forward mention, by order of first mention; when a summary names the theorems before their lemmas (v189, and about 60 theorems since v16) the lemmas used in a proof had no arrow, and a remark could give an arrow the wrong way | v189 | a reference before the first ∎ of a result is a dependency whatever the order; after the ∎, and in the summary, the order rule holds; compare the edges before and after any change to the generator |

@@ -11,3 +11,4 @@ Script of `docs/addendum-v189.md`: numerical checks of the proof of the parity t
 - `run_log.txt`: ends with `all checks passed: True` (20 checks).
 
 The script checks numbers; the proof is in the addendum.
+- `check_v189.py`, `run_log_check_v189.txt`: the independent check by the second instance (Claude Opus; own code; 9 minutes; mpmath, numpy). Parts A to G: OE(n) exactly to n = 6000, Lemmas P184 to P189, Corollary 49, the constants of the proofs, and Theorems 195, 196 with the arc integrals at n = 100 to 2501 (`python3 check_v189.py`; `python3 check_v189.py ABCDEF` skips the quadrature).
