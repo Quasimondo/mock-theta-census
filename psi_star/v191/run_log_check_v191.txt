@@ -1,0 +1,40 @@
+The inputs (Lemma P181 (a) of v185 at z = 1; the classical series of Psi, as a control)
+   [ok] Psi(q) = 1 - sum_j (-1)^j q^{j+1}(-q)_j at q = 0.31 + 0.52i; = sum q^{n(3n+1)/2}(1 - q^{2n+1})
+Even order: Theorem 199, Lemma P195
+      N = 2: (Psi - lim)/t at t = (0.2 ... 0.025)/N^2: 2.559, 2.21, 2.095, 2.045;  (Psi - S_1)/t, (Psi - S_2)/t^2 at the smallest t: 2.06, 12.4   [6 s]
+      N = 4: (Psi - lim)/t at t = (0.2 ... 0.025)/N^2: 13.91, 11.95, 11.3, 11.03;  (Psi - S_1)/t, (Psi - S_2)/t^2 at the smallest t: 18.1, 432.0   [6 s]
+      N = 6: (Psi - lim)/t at t = (0.2 ... 0.025)/N^2: 38.11, 32.7, 30.93, 30.16;  (Psi - S_1)/t, (Psi - S_2)/t^2 at the smallest t: 48.2, 2.59e+3   [7 s]
+      N = 8: (Psi - lim)/t at t = (0.2 ... 0.025)/N^2: 78.85, 67.74, 64.11, 62.55;  (Psi - S_1)/t, (Psi - S_2)/t^2 at the smallest t: 111.0, 1.06e+4   [9 s]
+      N = 10: (Psi - lim)/t at t = (0.2 ... 0.025)/N^2: 137.3, 117.9, 111.6, 108.8;  (Psi - S_1)/t, (Psi - S_2)/t^2 at the smallest t: 168.0, 2.5e+4   [11 s]
+      N = 12: (Psi - lim)/t at t = (0.2 ... 0.025)/N^2: 217.6, 187.0, 177.0, 172.7;  (Psi - S_1)/t, (Psi - S_2)/t^2 at the smallest t: 329.0, 7.04e+4   [14 s]
+   [ok] Theorem 199: 1 - sum_{j<M} (-1)^j zeta^{j+1} P(j) = 2 sum_{i<M} (-1)^i P(i), N = 2 ... 12, three roots each
+   [ok] Theorem 199: (Psi(zeta e^{-t}) - limit)/t stays bounded as t -> 0 (Psi from its definition; the false theta series agrees)
+   [ok] Theorem 199: Psi - S_1 = O(t), Psi - S_2 = O(t^2) (the theorem states t^{1/2}, t^{3/2}); S_3 - S_2 = O(t^2) (the Taylor coefficients up to t^1 do not depend on J >= 2)
+      Lemma P195, N = 2: tail/t^{G/N - 1/2} for G = N, 2N at t = (0.1, 0.03, 0.01)/N^2: 0.366, 0.181, 0.101; 2.23, 1.09, 0.609
+      Lemma P195, N = 4: tail/t^{G/N - 1/2} for G = N, 2N at t = (0.1, 0.03, 0.01)/N^2: 1.77, 0.872, 0.489; 43.9, 21.1, 11.8
+      Lemma P195, N = 6: tail/t^{G/N - 1/2} for G = N, 2N at t = (0.1, 0.03, 0.01)/N^2: 4.88, 2.41, 1.36; 272.0, 131.0, 73.4
+   [ok] Lemma P195: the tail sum_{g>=G} e^{-tg}|(-q)_g| divided by t^{G/N - 1/2} does not grow as t -> 0 (G = N, 2N)
+Odd order: Theorem 200, Lemma P196
+      N = 1: (Psi - (2/3) sum_{m<N} a_m(zeta))/t at t = (0.2 ... 0.025)/N^2: 0.07673, 0.07535, 0.0747, 0.07439   [25 s]
+      N = 3: (Psi - (2/3) sum_{m<N} a_m(zeta))/t at t = (0.2 ... 0.025)/N^2: 0.6988, 0.6821, 0.6742, 0.6704   [26 s]
+      N = 5: (Psi - (2/3) sum_{m<N} a_m(zeta))/t at t = (0.2 ... 0.025)/N^2: 2.615, 2.554, 2.525, 2.511   [27 s]
+      N = 7: (Psi - (2/3) sum_{m<N} a_m(zeta))/t at t = (0.2 ... 0.025)/N^2: 6.252, 6.11, 6.043, 6.01   [28 s]
+      N = 9: (Psi - (2/3) sum_{m<N} a_m(zeta))/t at t = (0.2 ... 0.025)/N^2: 11.92, 11.66, 11.53, 11.47   [29 s]
+      N = 15: (Psi - (2/3) sum_{m<N} a_m(zeta))/t at t = (0.2 ... 0.025)/N^2: 41.86, 40.91, 40.46, 40.24   [31 s]
+   [ok] Lemma P183 (b) used: a_{m+N}(zeta) = -a_m(zeta)/2; a_{N-1-i}(zeta) = (-1)^i P(i); the forms (2/3) sum a_m = (2/3) sum (-1)^i P(i)
+   [ok] Theorem 200: Psi(zeta e^{-t}) -> (2/3) sum_{m<N} a_m(zeta), with (Psi - limit)/t bounded; at zeta = 1 the limit 2/3
+      Lemma P196, N = 3: max_m |a_m| 1.3^{floor(m/N)} (m < 60N) at t = t0, t0/10, t0/100, t0/1000 (t0 = 1/(16 D) = 0.00174): 1.0, 1.0, 1.0, 1.0
+      Lemma P196, N = 5: max_m |a_m| 1.3^{floor(m/N)} (m < 60N) at t = t0, t0/10, t0/100, t0/1000 (t0 = 1/(16 D) = 0.000156): 1.617, 1.618, 1.618, 1.618
+   [ok] Lemma P196: |a_m(zeta e^{-t})| 1.3^{floor(m/N)} bounded uniformly in m and 0 < t <= t0 (N = 3, 5)
+   [ok] Lemma P196 proof constants: 1 + e^{-1} - 1/16 >= 1.3; e^{-1/2} < 1/1.3; t/(1 - e^{-tN}) <= 1/N + t
+Lemma P197 (V_e at odd order)
+      N = 3, e = 5: |V_e - V_e°|/t^{1/2} at t = 1e-3, 2.5e-4, 6.25e-5: 0.074, 0.0369, 0.0185   [32 s]
+      N = 5, e = 5: |V_e - V_e°|/t^{1/2} at t = 1e-3, 2.5e-4, 6.25e-5: 0.499, 0.246, 0.123   [33 s]
+      N = 9, e = 5: |V_e - V_e°|/t^{1/2} at t = 1e-3, 2.5e-4, 6.25e-5: 2.46, 1.18, 0.583   [34 s]
+   [ok] Lemma P197: |V_e(zeta e^{-t}) - V_e°(zeta)|/t^{1/2} decreases to 0 (in fact halves: O(t)), N = 3, 5, 9, e = -1, 1, 3, 5
+   [ok] Lemma P197 proof: gamma_{r+N} = -gamma_r, c_{r+N}(zeta) = -c_r(zeta) (N odd, e odd)
+Corollary 51
+   [ok] Corollary 51 (a): Psi(zeta) = -sum_{m<0} a_m(zeta): finite at even order (a_m(zeta) = 0 below -M), the block over -N <= m < 0 times 1/(1+2) at odd order
+      |f_e(zeta e^{-t}) - [sum_{-N<=m<0} a_m V^{(m)} + 4 Psi° V°]|/t at t = 0.01/N^2, 0.0025/N^2: 100.0, 110.0; 122.0, 134.0; 2.71e+3, 2.98e+3; 1.2e+3, 1.32e+3
+   [ok] Corollary 51 (b): the radial limit of f_e = sum_m a_m V_e^{(m)} is sum_{-N<=m<0} a_m V_e^{(m)}(zeta) + 4 (lim Psi)(lim V_e), N = 3, 5, 7, four (N, e)
+all checks passed: True  (13 checks, 35 s)

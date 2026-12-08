@@ -10,3 +10,4 @@ Script of `docs/addendum-v191.md`: the radial limits of the false theta function
 - `run_log.txt`: ends with `all checks passed: True` (9 checks).
 
 The script checks numbers; the proofs are in the addendum.
+- `check_v191.py`, `run_log_check_v191.txt`: the independent check by the second instance (Claude Opus; own code; 35 seconds; mpmath). Theorems 199, 200, Lemmas P195–P197 and Corollary 51, the last also end to end from the single sum f_e.
