@@ -331,6 +331,26 @@
    ]
   },
   {
+   "id": "Lemma P16",
+   "v": 61,
+   "kind": "Lemma",
+   "label": "P16",
+   "status": "partial",
+   "parts": {
+    "finite identity": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.lemmaP16_finite",
+     "part": "finite identity",
+     "status": "proved",
+     "file": "lean/MockTheta/Stage3Finite.lean",
+     "line": 46,
+     "scope": "**Lemma P16** (v61), the iterated identity: for every `I`, `W₀ = Σ_{i<I} (−1)ⁱ p^{i²+2i} [r_iΨ_{i+1} − σ_iY_{i+1}] + (−1)ᴵ p^{I²+2I} W_I`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P47",
    "v": 78,
    "kind": "Lemma",
@@ -347,6 +367,42 @@
      "file": "lean/MockTheta/Stage1.lean",
      "line": 57,
      "scope": "Lemma P47 of v78 in its own notation: `F(z) = 1 + zq·F(zq) + zq²·F(zq²)` for `F(z) = 𝔉(z, −q; q) = Σ zⁿ q^{n(n+1)/2} (−q;q)ₙ`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P68",
+   "v": 92,
+   "kind": "Lemma",
+   "label": "P68",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.lemmaP68",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Stage3Finite.lean",
+     "line": 136,
+     "scope": "**Lemma P68** (v92): for `L ≥ N`, `Σ_{m,j≥0, m+j≤L} (−1)ʲ Q^{m(N+1)+j(j+1)/2}/((Q)_m(Q)_j) = (Q)_N`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P69",
+   "v": 92,
+   "kind": "Lemma",
+   "label": "P69",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.lemmaP69",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Stage3Finite.lean",
+     "line": 187,
+     "scope": "**Lemma P69** (v92). `R₁`, `R₂` are involutions of `ℤ²`; they act on `(X, Y)` by `(−4X − 5Y, 3X + 4Y)` and `(−4X + 5Y, −3X + 4Y)`; they preserve `3X² − 5Y²` and the parity of `n + ν`; the fixed points are `X = −Y` and `X = Y`; on `5Y² > 3X²` they preserve the sign of `Y`; and they map the open cone `|X| < |Y|` into its complement (`|X′| > |Y′|`)."
     }
    ]
   },

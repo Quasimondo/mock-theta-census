@@ -64,6 +64,9 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
 | Proposition H (v39), all parts | `MockTheta.propositionH` in `MockTheta/Law.lean` | For any involution `σ` of any set (not only `τ ↦ −1/τ` on a half-plane), `M` with values in any algebra over a field of characteristic 0 acting on a vector space. |
 | Proposition X (v38), all parts | `MockTheta.propositionX` | (i) with the principal branch of `τ^{−1/2}`; (ii), (iii) from Proposition H (E = ±1), for any matrix `𝒮` with `𝒮² = 1`. |
 | Lemma P70 (v93) | `MockTheta.lemmaP70` | From Proposition H (E = −1). |
+| Lemma P16 (v61), finite identity | `MockTheta.lemmaP16_finite` in `MockTheta/Stage3Finite.lean` | The recursion of W_i and its iteration to every I, in any commutative ring. The limit I → ∞ (bounded Y) is not done. |
+| Lemma P68 (v92) | `MockTheta.lemmaP68` | Over a field with (Q)_m ≠ 0; by the q-binomial theorem and the vanishing factor (Q^{−N};Q)_n = 0 for n > N (no generating functions). |
+| Lemma P69 (v92) | `MockTheta.lemmaP69` | All claims except "preserve the summand of P", which is the preserved form 3X² − 5Y² and parity. |
 | Lemma W (v33) | `MockTheta.lemmaW_v33`, `lemmaW_v33_word` in `MockTheta/Words.lean` | All claims of the step, including positivity and the two moduli (as matrix identities), and the iterated word with all `m_j ≥ 1`. |
 | Lemma W2 (v37) | `MockTheta.lemmaW2`, `lemmaW2_word` | The step, and the iterated word with `n_j ≥ 1` in the middle and both forms of every partial product positive where `Cx + D > 0`. |
 
