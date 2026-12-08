@@ -4,7 +4,7 @@ public import RogersRamanujan.NumberTheory.QTheory.Basic
 import Mathlib.Tactic
 
 /-!
-# Lemma P88 (v107): Schur's polynomial identities
+# Lemmas P88 and P87 (v107): Schur's polynomial identities and the finite identity for Rogers'
 
 With `[L; c]` the Gaussian binomial (`0` unless `0 ≤ c ≤ L`), `c_s(n) = n(5n+1)/2 − 2sn` and
 `X_s(L) = Σ_{n∈ℤ} (−1)ⁿq^{c_s(n)}[L; ⌊(L−5n)/2⌋ + s]` (`s = 0, 1`), and with the sequences
@@ -16,6 +16,11 @@ The proof is v107's: both sides satisfy `X(L+1) = X(L) + q^L X(L−1)`, by Pasca
 `(P1) [L; c] = [L−1; c] + q^{L−c}[L−1; c−1]` and `(P2) [L; c] = [L−1; c−1] + q^c[L−1; c]`
 applied termwise. The cancellation of the contributions of `n = 2m` and `n = 2m ± 1` is written
 as a telescoping sum over `ℤ`.
+
+Lemma P87 is the same method with `3` in place of `5`: `P(N) = Σ_λ (−1)^λ q^{λ(3λ+1)/2}
+[N; ⌊(N−3λ)/2⌋]` satisfies `P(N+1) = P(N)` (`lemmaP87_a`), and its four forms (R00)–(R11) follow by
+pairing `λ = −2n, −2n−1`, the symmetry `[L; c] = [L; L−c]`, the consequence `(P3)` of Pascal's
+rules and shifts of the summation index.
 
 The identities are stated in a field `K` with `q ≠ 0` (exponents such as `q^{L−c}` are integer
 powers); the sums over `ℤ` are finite sums (`finsum`).
@@ -333,5 +338,292 @@ theorem lemmaP88 (hq : q ≠ 0) (κ : ℕ) :
       (by rw [XS_zero_one, add_zero]) κ).1,
     (ySeq_eq_XS q hq 1 le_rfl 1 0 (XS_one_zero q).symm
       (by rw [XS_one_one, zero_add]) κ).1⟩
+
+/-! ## Lemma P87 (a) -/
+
+/-- `λ(3λ+1)/2`. -/
+def cP (l : ℤ) : ℤ := l * (3 * l + 1) / 2
+
+/-- `⌊(N − 3λ)/2⌋`. -/
+def idxP (N : ℕ) (l : ℤ) : ℤ := ((N : ℤ) - 3 * l) / 2
+
+/-- The terms `(−1)^λ q^{λ(3λ+1)/2}[N; ⌊(N−3λ)/2⌋]`. -/
+noncomputable def TP (N : ℕ) (l : ℤ) : K := (-1) ^ l * q ^ cP l * gb q N (idxP N l)
+
+/-- `P(N) = Σ_λ (−1)^λ q^{λ(3λ+1)/2}[N; ⌊(N−3λ)/2⌋]`. -/
+noncomputable def PP (N : ℕ) : K := ∑ᶠ l : ℤ, TP q N l
+
+lemma cP_two (l : ℤ) : 2 * cP l = l * (3 * l + 1) := by
+  obtain ⟨r, hr⟩ := Int.even_mul_succ_self l
+  have ht : l * (3 * l + 1) = 2 * (r + l ^ 2) := by linear_combination hr
+  rw [cP, ht, Int.mul_ediv_cancel_left _ two_ne_zero]
+
+lemma TP_eq (N : ℕ) (l c : ℤ) (h : idxP N l = c) :
+    TP q N l = (-1) ^ l * q ^ cP l * gb q N c := by
+  rw [TP, h]
+
+lemma TP_support (N : ℕ) : (support (TP q N)).Finite := by
+  refine (Set.finite_Icc (-(N : ℤ) - 2) (N + 2)).subset fun n hn ↦ ?_
+  rw [mem_support] at hn
+  by_contra hc
+  simp only [Set.mem_Icc, not_and_or, not_le] at hc
+  apply hn
+  rw [TP, gb_of_lt q N (by unfold idxP; omega), mul_zero]
+
+/-- `P(N+1) = P(N)`. -/
+theorem PP_succ (hq : q ≠ 0) (N : ℕ) : PP q (N + 1) = PP q N := by
+  set g : ℤ → K := fun l ↦ TP q (N + 1) l - TP q N l with hg
+  have hgs : (support g).Finite :=
+    ((TP_support q _).union (TP_support q _)).subset (support_sub _ _)
+  have hsum : PP q (N + 1) - PP q N = ∑ᶠ l, g l := by
+    rw [PP, PP, ← finsum_sub_distrib (TP_support q _) (TP_support q _)]
+  have h0 : ∑ᶠ l, g l = 0 := by
+    rcases Nat.even_or_odd' N with ⟨j, rfl | rfl⟩
+    · refine tele_A g hgs fun m ↦ ?_
+      obtain ⟨c, hc⟩ : ∃ c : ℤ, c = j - 3 * m := ⟨_, rfl⟩
+      obtain ⟨d, hd⟩ : ∃ d : ℤ, d = j - 3 * m - 1 := ⟨_, rfl⟩
+      simp only [hg]
+      rw [TP_eq q _ (2 * m) c (by unfold idxP; push_cast; omega),
+        TP_eq q _ (2 * m) c (by unfold idxP; push_cast; omega),
+        TP_eq q _ (2 * m + 1) d (by unfold idxP; push_cast; omega),
+        TP_eq q _ (2 * m + 1) (d - 1) (by unfold idxP; push_cast; omega),
+        neg_one_even, neg_one_odd]
+      have h1 : gb q (2 * j + 1) c =
+          gb q (2 * j) c + q ^ (((2 * j : ℕ) : ℤ) + 1 - c) * gb q (2 * j) d := by
+        have := gb_P1 q (2 * j) c
+        rwa [show c - 1 = d by omega] at this
+      have h2 : gb q (2 * j + 1) d = gb q (2 * j) (d - 1) + q ^ d * gb q (2 * j) d :=
+        gb_P2 q (2 * j) d
+      have F : q ^ cP (2 * m) * q ^ (((2 * j : ℕ) : ℤ) + 1 - c) = q ^ cP (2 * m + 1) * q ^ d := by
+        rw [← zpow_add₀ hq, ← zpow_add₀ hq]
+        congr 1
+        have e1 := cP_two (2 * m)
+        have e2 := cP_two (2 * m + 1)
+        have : 2 * (cP (2 * m) + (((2 * j : ℕ) : ℤ) + 1 - c)) = 2 * (cP (2 * m + 1) + d) := by
+          push_cast
+          linear_combination e1 - e2 - 2 * hc - 2 * hd
+        omega
+      linear_combination q ^ cP (2 * m) * h1 - q ^ cP (2 * m + 1) * h2 + gb q (2 * j) d * F
+    · refine tele_B g hgs fun m ↦ ?_
+      obtain ⟨c, hc⟩ : ∃ c : ℤ, c = j + 1 - 3 * m := ⟨_, rfl⟩
+      obtain ⟨d, hd⟩ : ∃ d : ℤ, d = j - 3 * m + 2 := ⟨_, rfl⟩
+      simp only [hg]
+      rw [TP_eq q _ (2 * m) c (by unfold idxP; push_cast; omega),
+        TP_eq q _ (2 * m) (c - 1) (by unfold idxP; push_cast; omega),
+        TP_eq q _ (2 * m - 1) d (by unfold idxP; push_cast; omega),
+        TP_eq q _ (2 * m - 1) d (by unfold idxP; push_cast; omega),
+        neg_one_even, neg_one_odd']
+      have h1 : gb q (2 * j + 1 + 1) d =
+          gb q (2 * j + 1) d + q ^ (((2 * j + 1 : ℕ) : ℤ) + 1 - d) * gb q (2 * j + 1) c := by
+        have := gb_P1 q (2 * j + 1) d
+        rwa [show d - 1 = c by omega] at this
+      have h2 : gb q (2 * j + 1 + 1) c = gb q (2 * j + 1) (c - 1) + q ^ c * gb q (2 * j + 1) c :=
+        gb_P2 q (2 * j + 1) c
+      have F : q ^ cP (2 * m - 1) * q ^ (((2 * j + 1 : ℕ) : ℤ) + 1 - d) =
+          q ^ cP (2 * m) * q ^ c := by
+        rw [← zpow_add₀ hq, ← zpow_add₀ hq]
+        congr 1
+        have e1 := cP_two (2 * m - 1)
+        have e2 := cP_two (2 * m)
+        have : 2 * (cP (2 * m - 1) + (((2 * j + 1 : ℕ) : ℤ) + 1 - d)) = 2 * (cP (2 * m) + c) := by
+          push_cast
+          linear_combination e1 - e2 - 2 * hd - 2 * hc
+        omega
+      linear_combination -q ^ cP (2 * m - 1) * h1 + q ^ cP (2 * m) * h2 - gb q (2 * j + 1) c * F
+  linear_combination hsum + h0
+
+lemma PP_zero : PP q 0 = 1 := by
+  rw [PP, finsum_eq_single _ 0 fun n hn ↦ by
+    rw [TP, gb_of_lt q 0 (by unfold idxP; omega), mul_zero], TP_eq q 0 0 0 (by simp [idxP])]
+  simp [cP, gb_zero]
+
+/-- **Lemma P87 (a)** (v107): `P(N) = Σ_λ (−1)^λ q^{λ(3λ+1)/2}[N; ⌊(N−3λ)/2⌋] = 1` for
+`N ≥ 0`. -/
+theorem lemmaP87_a (hq : q ≠ 0) (N : ℕ) : PP q N = 1 := by
+  induction N with
+  | zero => exact PP_zero q
+  | succ N ih => rw [PP_succ q hq, ih]
+
+/-! ## Lemma P87 (b) -/
+
+lemma gb_symm (L : ℕ) (c d : ℤ) (h : c + d = L) : gb q L c = gb q L d := by
+  rcases lt_or_ge c 0 with hc | hc
+  · rw [gb_of_lt q L (Or.inl hc), gb_of_lt q L (Or.inr (by omega))]
+  rcases lt_or_ge (L : ℤ) c with hc' | hc'
+  · rw [gb_of_lt q L (Or.inr hc'), gb_of_lt q L (Or.inl (by omega))]
+  obtain ⟨k, rfl⟩ : ∃ k : ℕ, c = k := ⟨c.toNat, by omega⟩
+  obtain rfl : d = ((L - k : ℕ) : ℤ) := by omega
+  simp only [gb, Nat.cast_nonneg, ↓reduceIte, Int.toNat_natCast]
+  exact (qChoose_symm (q := q) (by omega)).symm
+
+/-- (P3) `[L+1; m] − [L+1; m−1] = q^m[L; m] − q^{L+2−m}[L; m−2]`. -/
+lemma gb_P3 (L : ℕ) (m : ℤ) :
+    gb q (L + 1) m - gb q (L + 1) (m - 1) =
+      q ^ m * gb q L m - q ^ ((L : ℤ) + 2 - m) * gb q L (m - 2) := by
+  have h1 := gb_P2 q L m
+  have h2 := gb_P1 q L (m - 1)
+  rw [show (L : ℤ) + 1 - (m - 1) = (L : ℤ) + 2 - m by ring, show m - 1 - 1 = m - 2 by ring] at h2
+  linear_combination h1 - h2
+
+lemma supp_gb (L : ℕ) (c : ℤ → K) (i : ℤ → ℤ) (B : ℤ)
+    (h : ∀ n, 0 ≤ i n → i n ≤ L → -B ≤ n ∧ n ≤ B) :
+    (support fun n ↦ c n * gb q L (i n)).Finite := by
+  refine (Set.finite_Icc (-B) B).subset fun n hn ↦ ?_
+  rw [mem_support] at hn
+  by_contra hc
+  apply hn
+  have : i n < 0 ∨ (L : ℤ) < i n := by
+    by_contra hc'
+    push Not at hc'
+    exact hc (Set.mem_Icc.mpr (h n hc'.1 hc'.2))
+  rw [gb_of_lt q L this, mul_zero]
+
+/-- `Σ_λ f(λ) = Σ_n (f(−2n) + f(−2n−1))`. -/
+lemma finsum_split (f : ℤ → K) (hf : (support f).Finite) :
+    ∑ᶠ l, f l = ∑ᶠ n, (f (-2 * n) + f (-2 * n - 1)) := by
+  have hE : Injective fun n : ℤ ↦ -2 * n := fun a b h ↦ by simp only at h; omega
+  have hO : Injective fun n : ℤ ↦ -2 * n - 1 := fun a b h ↦ by simp only at h; omega
+  have hU : Set.range (fun n : ℤ ↦ -2 * n) ∪ Set.range (fun n : ℤ ↦ -2 * n - 1) = Set.univ := by
+    ext l
+    simp only [Set.mem_union, Set.mem_range, Set.mem_univ, iff_true]
+    obtain ⟨m, rfl | rfl⟩ := Int.even_or_odd' l
+    · exact Or.inl ⟨-m, by ring⟩
+    · exact Or.inr ⟨-m - 1, by ring⟩
+  have hD : Disjoint (Set.range fun n : ℤ ↦ -2 * n) (Set.range fun n : ℤ ↦ -2 * n - 1) :=
+    Set.disjoint_left.mpr fun l ⟨a, ha⟩ ⟨b, hb⟩ ↦ by simp only at ha hb; omega
+  rw [← finsum_mem_univ, ← hU, finsum_mem_union' hD (hf.inter_of_right _) (hf.inter_of_right _),
+    finsum_mem_range hE, finsum_mem_range hO,
+    finsum_add_distrib (hf.preimage hE.injOn) (hf.preimage hO.injOn)]
+
+lemma fs_shift (a b : ℤ → K) (ha : (support a).Finite) (hb : (support b).Finite) (k : ℤ) :
+    ∑ᶠ n, (a n - b n) = ∑ᶠ n, (a (n + k) - b n) := by
+  have ha' : (support fun n ↦ a (n + k)).Finite :=
+    (ha.image (· - k)).subset fun n hn ↦ ⟨n + k, hn, by ring⟩
+  rw [finsum_sub_distrib ha hb, finsum_sub_distrib ha' hb]
+  congr 1
+  exact (finsum_comp_equiv (Equiv.addRight k) (f := a)).symm
+
+lemma cP_neg_even (n : ℤ) : cP (-2 * n) = 6 * n ^ 2 - n := by
+  have := cP_two (-2 * n)
+  linarith
+
+lemma cP_neg_odd (n : ℤ) : cP (-2 * n - 1) = 6 * n ^ 2 + 5 * n + 1 := by
+  have := cP_two (-2 * n - 1)
+  linarith
+
+lemma neg_one_neg_even (n : ℤ) : (-1 : K) ^ (-2 * n) = 1 := Even.neg_one_zpow ⟨-n, by ring⟩
+
+lemma neg_one_neg_odd (n : ℤ) : (-1 : K) ^ (-2 * n - 1) = -1 := Odd.neg_one_zpow ⟨-n - 1, by ring⟩
+
+/-- (R00) of Lemma P87 (b). -/
+theorem lemmaP87_R00 (hq : q ≠ 0) (j : ℕ) :
+    ∑ᶠ n : ℤ, (q ^ (6 * n ^ 2 - n) * gb q (2 * j) (j - 3 * n) -
+      q ^ (6 * n ^ 2 + 5 * n + 1) * gb q (2 * j) (j - 3 * n - 1)) = 1 := by
+  rw [← lemmaP87_a q hq (2 * j), PP, finsum_split _ (TP_support q _)]
+  refine finsum_congr fun n ↦ ?_
+  rw [TP_eq q _ (-2 * n) (j + 3 * n) (by unfold idxP; push_cast; omega),
+    TP_eq q _ (-2 * n - 1) (j + 3 * n + 1) (by unfold idxP; push_cast; omega),
+    neg_one_neg_even, neg_one_neg_odd, cP_neg_even, cP_neg_odd,
+    gb_symm q _ (j + 3 * n) (j - 3 * n) (by push_cast; ring),
+    gb_symm q _ (j + 3 * n + 1) (j - 3 * n - 1) (by push_cast; ring)]
+  ring
+
+/-- (R01) of Lemma P87 (b). -/
+theorem lemmaP87_R01 (hq : q ≠ 0) (j : ℕ) :
+    ∑ᶠ n : ℤ, (q ^ (6 * n ^ 2 - n) * gb q (2 * j + 1) (j - 3 * n + 1) -
+      q ^ (6 * n ^ 2 + 5 * n + 1) * gb q (2 * j + 1) (j - 3 * n - 1)) = 1 := by
+  rw [← lemmaP87_a q hq (2 * j + 1), PP, finsum_split _ (TP_support q _)]
+  refine finsum_congr fun n ↦ ?_
+  rw [TP_eq q _ (-2 * n) (j + 3 * n) (by unfold idxP; push_cast; omega),
+    TP_eq q _ (-2 * n - 1) (j + 3 * n + 2) (by unfold idxP; push_cast; omega),
+    neg_one_neg_even, neg_one_neg_odd, cP_neg_even, cP_neg_odd,
+    gb_symm q _ (j + 3 * n) (j - 3 * n + 1) (by push_cast; ring),
+    gb_symm q _ (j + 3 * n + 2) (j - 3 * n - 1) (by push_cast; ring)]
+  ring
+
+/-- (R10) of Lemma P87 (b). -/
+theorem lemmaP87_R10 (hq : q ≠ 0) (j : ℕ) :
+    ∑ᶠ n : ℤ, q ^ (6 * n ^ 2 + 2 * n) * (gb q (2 * j) (j - 3 * n) - gb q (2 * j) (j - 3 * n - 1)) =
+      q ^ j := by
+  rcases j with _ | j
+  · rw [finsum_eq_single _ 0 fun n hn ↦ by
+      rw [gb_of_lt q _ (by push_cast; omega), gb_of_lt q _ (by push_cast; omega), sub_self,
+        mul_zero]]
+    simp [gb_zero, gb_of_lt q 0 (Or.inl (by norm_num : (-1 : ℤ) < 0))]
+  have hs : (support fun n : ℤ ↦ q ^ (6 * n ^ 2 - n) * gb q (2 * j + 1) (j - 3 * n + 1) -
+      q ^ (6 * n ^ 2 + 5 * n + 1) * gb q (2 * j + 1) (j - 3 * n - 1)).Finite :=
+    ((supp_gb q _ _ _ ((2 * j + 1 : ℕ) + j + 3) fun n h1 h2 ↦ by push_cast at h2 ⊢; omega).union
+      (supp_gb q _ _ _ ((2 * j + 1 : ℕ) + j + 3) fun n h1 h2 ↦ by push_cast at h2 ⊢; omega)).subset
+      (support_sub _ _)
+  rw [← mul_one (q ^ (j + 1)), ← lemmaP87_R01 q hq j, mul_finsum' _ _ hs]
+  refine finsum_congr fun n ↦ ?_
+  have h := gb_P3 q (2 * j + 1) ((j : ℤ) + 1 - 3 * n)
+  have e : gb q (2 * (j + 1)) (((j + 1 : ℕ) : ℤ) - 3 * n) -
+      gb q (2 * (j + 1)) (((j + 1 : ℕ) : ℤ) - 3 * n - 1) =
+      q ^ ((j : ℤ) + 1 - 3 * n) * gb q (2 * j + 1) (j - 3 * n + 1) -
+        q ^ (((2 * j + 1 : ℕ) : ℤ) + 2 - ((j : ℤ) + 1 - 3 * n)) *
+          gb q (2 * j + 1) (j - 3 * n - 1) := by
+    push_cast
+    rw [show (j : ℤ) - 3 * n + 1 = (j : ℤ) + 1 - 3 * n by ring,
+      show (j : ℤ) - 3 * n - 1 = (j : ℤ) + 1 - 3 * n - 2 by ring]
+    exact h
+  rw [e]
+  have F1 : q ^ (6 * n ^ 2 + 2 * n) * q ^ ((j : ℤ) + 1 - 3 * n) =
+      q ^ (j + 1) * q ^ (6 * n ^ 2 - n) := by
+    rw [← zpow_natCast, ← zpow_add₀ hq, ← zpow_add₀ hq]; congr 1; push_cast; ring
+  have F2 : q ^ (6 * n ^ 2 + 2 * n) * q ^ (((2 * j + 1 : ℕ) : ℤ) + 2 - ((j : ℤ) + 1 - 3 * n)) =
+      q ^ (j + 1) * q ^ (6 * n ^ 2 + 5 * n + 1) := by
+    rw [← zpow_natCast, ← zpow_add₀ hq, ← zpow_add₀ hq]; congr 1; push_cast; ring
+  linear_combination gb q (2 * j + 1) (j - 3 * n + 1) * F1 -
+    gb q (2 * j + 1) (j - 3 * n - 1) * F2
+
+/-- (R11) of Lemma P87 (b). -/
+theorem lemmaP87_R11 (hq : q ≠ 0) (j : ℕ) :
+    ∑ᶠ n : ℤ, (q ^ (6 * n ^ 2 - 4 * n) * gb q (2 * j + 1) (j - 3 * n + 1) -
+      q ^ (6 * n ^ 2 + 8 * n + 2) * gb q (2 * j + 1) (j - 3 * n - 1)) = q ^ j := by
+  rw [fs_shift _ _ (supp_gb q _ _ _ ((2 * j + 1 : ℕ) + j + 3) fun n h1 h2 ↦ by
+      push_cast at h2 ⊢; omega)
+    (supp_gb q _ _ _ ((2 * j + 1 : ℕ) + j + 3) fun n h1 h2 ↦ by push_cast at h2 ⊢; omega) 1]
+  have hs := lemmaP87_R00 q hq j
+  rw [fs_shift _ _ (supp_gb q _ _ _ ((2 * j : ℕ) + j + 3) fun n h1 h2 ↦ by
+      push_cast at h2 ⊢; omega)
+    (supp_gb q _ _ _ ((2 * j : ℕ) + j + 3) fun n h1 h2 ↦ by push_cast at h2 ⊢; omega) 1] at hs
+  have hsupp : (support fun n : ℤ ↦ q ^ (6 * (n + 1) ^ 2 - (n + 1)) *
+      gb q (2 * j) (j - 3 * (n + 1)) - q ^ (6 * n ^ 2 + 5 * n + 1) *
+        gb q (2 * j) (j - 3 * n - 1)).Finite :=
+    ((supp_gb q _ _ _ ((2 * j : ℕ) + j + 3) fun n h1 h2 ↦ by push_cast at h2 ⊢; omega).union
+      (supp_gb q _ _ _ ((2 * j : ℕ) + j + 3) fun n h1 h2 ↦ by push_cast at h2 ⊢; omega)).subset
+      (support_sub _ _)
+  rw [← mul_one (q ^ j), ← hs, mul_finsum' _ _ hsupp]
+  refine finsum_congr fun n ↦ ?_
+  have h := gb_P3 q (2 * j) ((j : ℤ) - 3 * n - 1)
+  rw [show (j : ℤ) - 3 * n - 1 - 1 = j - 3 * (n + 1) + 1 by ring,
+    show (j : ℤ) - 3 * n - 1 - 2 = j - 3 * (n + 1) by ring] at h
+  have F1 : q ^ (6 * n ^ 2 + 8 * n + 2) * q ^ ((j : ℤ) - 3 * n - 1) =
+      q ^ j * q ^ (6 * n ^ 2 + 5 * n + 1) := by
+    rw [← zpow_natCast, ← zpow_add₀ hq, ← zpow_add₀ hq]; congr 1; ring
+  have F2 : q ^ (6 * n ^ 2 + 8 * n + 2) * q ^ (((2 * j : ℕ) : ℤ) + 2 - ((j : ℤ) - 3 * n - 1)) =
+      q ^ j * q ^ (6 * (n + 1) ^ 2 - (n + 1)) := by
+    rw [← zpow_natCast, ← zpow_add₀ hq, ← zpow_add₀ hq]; congr 1; push_cast; ring
+  rw [show 6 * (n + 1) ^ 2 - 4 * (n + 1) = 6 * n ^ 2 + 8 * n + 2 by ring]
+  linear_combination -q ^ (6 * n ^ 2 + 8 * n + 2) * h -
+    gb q (2 * j) (j - 3 * n - 1) * F1 + gb q (2 * j) (j - 3 * (n + 1)) * F2
+
+/-- **Lemma P87** (v107): (a) `P(N) = Σ_λ (−1)^λ q^{λ(3λ+1)/2}[N; ⌊(N−3λ)/2⌋] = 1` for `N ≥ 0`;
+(b) for `j ≥ 0`, (R00) `1 = Σ_n (q^{6n²−n}[2j; j−3n] − q^{6n²+5n+1}[2j; j−3n−1])`,
+(R01) `1 = Σ_n (q^{6n²−n}[2j+1; j−3n+1] − q^{6n²+5n+1}[2j+1; j−3n−1])`,
+(R10) `q^j = Σ_n q^{6n²+2n}([2j; j−3n] − [2j; j−3n−1])`,
+(R11) `q^j = Σ_n (q^{6n²−4n}[2j+1; j−3n+1] − q^{6n²+8n+2}[2j+1; j−3n−1])`.
+
+Scope: in a field `K` with `q ≠ 0` (polynomial identities in `q`; the version in `ℤ[q]` follows
+by taking `K = ℚ(q)`, which is not formalised); sums over `ℤ` are finite sums (`finsum`), with
+the exponents as integer powers; `[L; c]` is `gb`, `0` unless `0 ≤ c ≤ L`.
+
+[formalises: v107 Lemma P87] -/
+theorem lemmaP87 (hq : q ≠ 0) :
+    (∀ N, PP q N = 1) ∧ (∀ j, type_of% (lemmaP87_R00 q hq j)) ∧
+      (∀ j, type_of% (lemmaP87_R01 q hq j)) ∧ (∀ j, type_of% (lemmaP87_R10 q hq j)) ∧
+      (∀ j, type_of% (lemmaP87_R11 q hq j)) :=
+  ⟨lemmaP87_a q hq, lemmaP87_R00 q hq, lemmaP87_R01 q hq, lemmaP87_R10 q hq, lemmaP87_R11 q hq⟩
 
 end MockTheta.V107

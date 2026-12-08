@@ -719,6 +719,24 @@
    ]
   },
   {
+   "id": "Lemma P87",
+   "v": 107,
+   "kind": "Lemma",
+   "label": "P87",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V107.lemmaP87",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Schur.lean",
+     "line": 623,
+     "scope": "**Lemma P87** (v107): (a) `P(N) = Σ_λ (−1)^λ q^{λ(3λ+1)/2}[N; ⌊(N−3λ)/2⌋] = 1` for `N ≥ 0`; (b) for `j ≥ 0`, (R00) `1 = Σ_n (q^{6n²−n}[2j; j−3n] − q^{6n²+5n+1}[2j; j−3n−1])`, (R01) `1 = Σ_n (q^{6n²−n}[2j+1; j−3n+1] − q^{6n²+5n+1}[2j+1; j−3n−1])`, (R10) `q^j = Σ_n q^{6n²+2n}([2j; j−3n] − [2j; j−3n−1])`, (R11) `q^j = Σ_n (q^{6n²−4n}[2j+1; j−3n+1] − q^{6n²+8n+2}[2j+1; j−3n−1])`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P88",
    "v": 107,
    "kind": "Lemma",
@@ -731,7 +749,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Schur.lean",
-     "line": 330,
+     "line": 335,
      "scope": "**Lemma P88** (v107), Schur's polynomial identities: with `y_{κ+2} = y_{κ+1} + q^κ y_κ`, `D₀ = 0, D₁ = 1` and `e₀ = 1, e₁ = 0`, for `κ ≥ 1` `D_κ = Σ_n (−1)ⁿq^{n(5n+1)/2}[κ−1; ⌊(κ−1−5n)/2⌋]` and `e_κ = Σ_n (−1)ⁿq^{n(5n−3)/2}[κ−1; ⌊(κ−1−5n)/2⌋ + 1]`."
     }
    ]
