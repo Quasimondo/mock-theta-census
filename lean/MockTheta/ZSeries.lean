@@ -214,8 +214,8 @@ lemma choose_two_add (i j : ℕ) : (i + j).choose 2 = i.choose 2 + j.choose 2 + 
 /-- **Lemma P126 (ii)** (v149), `j ≥ 0`: `CT[Θ(z)H_m(z)z^{m+2j}] = (−1)ʲQ^{j(j−1)/2}e_{m,j}`.
 
 Scope: in `K[[s]]`, `Q = s²`, for `j ≥ 0` (the case used in Lemma P127); `e_{m,j} = (Q^j; Q)_m +
-Q^j(Q^{j+1}; Q)_m` by definition (`eC`). Not formalised: the vanishing for `−m < j < 0` and
-for `N ≢ m mod 2` (the odd case of `CT[Θ·c·z^N]` is `CT_Θ_mul_odd`), and part (iii).
+Q^j(Q^{j+1}; Q)_m` by definition (`eC`). The vanishing for `−m < j < 0` and for `N ≢ m mod 2`
+are `CT_Θ_H_neg`, `CT_Θ_H_odd`, part (iii) is `lemmaP126_iii` (`MockTheta/MomentsK1.lean`).
 
 [formalises: v149 Lemma P126 (ii, j ≥ 0)] -/
 theorem CT_Θ_H (m j : ℕ) :

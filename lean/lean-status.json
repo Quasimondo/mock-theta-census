@@ -1067,6 +1067,26 @@
    ]
   },
   {
+   "id": "Lemma P124",
+   "v": 148,
+   "kind": "Lemma",
+   "label": "P124",
+   "status": "partial",
+   "parts": {
+    "i, recurrence": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP124_i",
+     "part": "i, recurrence",
+     "status": "proved",
+     "file": "lean/MockTheta/MomentsK1.lean",
+     "line": 177,
+     "scope": "**Lemma P124 (i)** (v148): `γ₁ = 1`, `γ₂ = 2`, `γ_{n+2} = Qⁿγ_n + 2`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P126",
    "v": 149,
    "kind": "Lemma",
@@ -1074,9 +1094,36 @@
    "status": "partial",
    "parts": {
     "i": "proved",
-    "ii, j ≥ 0": "proved"
+    "ii, N ≢ m mod 2": "proved",
+    "ii, j ≥ 0": "proved",
+    "ii, −m < j < 0": "proved",
+    "iii, j ≥ 0": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.ZS.CT_Θ_H_odd",
+     "part": "ii, N ≢ m mod 2",
+     "status": "proved",
+     "file": "lean/MockTheta/MomentsK1.lean",
+     "line": 135,
+     "scope": "**Lemma P126 (ii)**, the other parity (v149): `CT[Θ·H_m·z^N] = 0` for `N ≢ m mod 2`."
+    },
+    {
+     "name": "MockTheta.ZS.CT_Θ_H_neg",
+     "part": "ii, −m < j < 0",
+     "status": "proved",
+     "file": "lean/MockTheta/MomentsK1.lean",
+     "line": 158,
+     "scope": "**Lemma P126 (ii)** for `−m < j < 0` (v149): `CT[Θ·H_m·z^{m+2j}] = 0`, which is the formula of (ii) since `e_{m,j} = 0` there (P126 (iii))."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP126_iii",
+     "part": "iii, j ≥ 0",
+     "status": "proved",
+     "file": "lean/MockTheta/MomentsK1.lean",
+     "line": 437,
+     "scope": "**Lemma P126 (iii)** (v149): `e_{m,j}(Q)_j = (1 − Q^{m+2j})(Q)_{m+j−1}` for `j ≥ 1`, `e_{m,0} = (Q)_m` for `m ≥ 1`, `e_{0,0} = 2`."
+    },
     {
      "name": "MockTheta.ZS.hasSum_Θ",
      "part": "i",
@@ -1092,6 +1139,35 @@
      "file": "lean/MockTheta/ZSeries.lean",
      "line": 221,
      "scope": "**Lemma P126 (ii)** (v149), `j ≥ 0`: `CT[Θ(z)H_m(z)z^{m+2j}] = (−1)ʲQ^{j(j−1)/2}e_{m,j}`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P127",
+   "v": 149,
+   "kind": "Lemma",
+   "label": "P127",
+   "status": "partial",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.hasSum_xm",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/MomentsK1.lean",
+     "line": 229,
+     "scope": "**Lemma P127 (i)** (v149): `x_m = Q^m·Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}e_{m,j}γ_{m+2j}`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP127_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/MomentsK1.lean",
+     "line": 367,
+     "scope": "**Lemma P127 (ii)** (v149): `x_{m+2} = Q^{m+2}x_m + 2Q^{m+2}(Q)_mφ_m(1)`."
     }
    ]
   }
