@@ -48,3 +48,16 @@ beyond `propext`, `Classical.choice`, `Quot.sound`; a `sorry` anywhere underneat
 `stated` (only statements with `sorry`). `id` is the id of the result in
 `docs/results-graph.json`. A formal statement can differ in scope from the addendum (formal
 power series instead of complex `|q| < 1`); `scope` and the Lean file say how.
+
+## General-purpose code (candidates for upstreaming)
+
+`MockTheta/ForMathlib/` holds code that does not depend on this project and is written in Mathlib
+style, so that it can later be offered to Mathlib or to AxiomMath/RogersRamanujan:
+
+- `ValuedNonarchimedean.lean`: every valued ring is a `NonarchimedeanRing` (missing in Mathlib at
+  v4.36.0); a family of Laurent series tends to 0 when its orders tend to infinity; summability
+  from a valuation bound.
+- `PowerSeriesHasSum.lean`: evaluation of a power series at a point where its terms tend to 0,
+  as a `HasSum`, and its compatibility with `+`, `·` (Cauchy product, nonarchimedean),
+  constants, `X` and `rescale`. Mathlib's `PowerSeries.eval₂` only covers topologically
+  nilpotent points.
