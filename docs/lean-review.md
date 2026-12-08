@@ -4,9 +4,17 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v29 C1, C2 aside, v30, v41, v42, v78). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37) and on laws under τ ↦ −1/τ (v38, v39, v93) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v78). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 333ac36 (eleven results).
+Reviewed 8 Dec 2026 against `lean/` at commit 790a258 (seventeen results).
+
+## v28 Proposition N
+
+- **Lean:** `MockTheta.PropN.propN_N1`, `propN_N2` (`lean/MockTheta/PropN.lean`), proved; `lean-status.json`: partial, (N1) and (N2).
+- **Definitions:** M = (−q;q)∞, θ₄ = (q;q)∞/(−q;q)∞, f_s* = Σ (−1)ⁿq^{n²+sn}/(−q;q)ₙ, R_s = Σ (−1)ⁿq^{n²+sn}/(q;q)ₙ for s = 0, 1, Q_s(n, k) = n² + sn + nk + k(k+1)/2: as in v28 §2 (and θ₄ = Σ(−1)ⁿq^{n²} by Gauss).
+- **Statements:** (N1) M·f_s* = Σ_{n,k≥0} (−1)ⁿq^{Q_s(n,k)}/(q;q)ₖ and (N2) M·θ₄·R_s = Σ_{n,k≥0} (−1)^{n+k}q^{Q_s(n,k)}/(q;q)ₖ, for both s: the four identities of (N1), (N2). The double sums are unordered sums over ℕ × ℕ in the X-adic topology.
+- **Not formalised:** (N3) (it needs the identities (I), (II) of v2), (N4) with n over ℤ, (N5).
+- **Verdict:** matches in part, as recorded.
 
 ## v29 Proposition C1
 
@@ -32,18 +40,18 @@ Reviewed 8 Dec 2026 against `lean/` at commit 333ac36 (eleven results).
 
 ## v33 Lemma W
 
-- **Lean:** `MockTheta.lemmaW_v33` (`lean/MockTheta/Words.lean`, tag "(one step)"), proved; `lean-status.json`: partial.
+- **Lean:** `MockTheta.lemmaW_v33` (the step), `lemmaW_v33_word` (the iteration), together `lemmaW_v33_all` (`lean/MockTheta/Words.lean`), proved.
 - **Definitions:** T = (1 1; 0 1), Σ_m = S·T^{2m}·S = (−1 0; 2m −1) (checked in `Sigma_eq`); n = ⌊a/c⌋ + 1, c₁, d₁, m = ⌈c/(2c₁)⌉, c₂, d₂, g′ exactly as in v33.
-- **Statement:** for g = (a b; c d) with ad − bc = 1, c > 0 even: 0 < c₁ < c, m ≥ 1, 0 ≤ c₂ < c, c₂ even, det g′ = 1, g = Tⁿ·Σ_m·g′, T^{−n}g = (−c₁, −d₁; c, d), c₂ = 0 ⇒ g′ = T^{d₁}, and cx + d > 0 ⇒ c₁x + d₁ > 0 and c₂x + d₂ > 0 for real x. These are the four bullets of the lemma; the moduli ξ, ξ′ of the last bullet are read off g′ and T^{−n}g, and the Lean statement gives those two matrices.
-- **Not formalised:** the iteration to the full word with all m_j ≥ 1.
-- **Verdict:** matches in part (the step), as recorded.
+- **The step:** for g = (a b; c d) with ad − bc = 1, c > 0 even: 0 < c₁ < c, m ≥ 1, 0 ≤ c₂ < c, c₂ even, det g′ = 1, g = Tⁿ·Σ_m·g′, T^{−n}g = (−c₁, −d₁; c, d), c₂ = 0 ⇒ g′ = T^{d₁}, and cx + d > 0 ⇒ c₁x + d₁ > 0 and c₂x + d₂ > 0 for real x. These are the four bullets of the lemma; the moduli ξ, ξ′ of the last bullet are read off g′ and T^{−n}g, and the Lean statement gives those two matrices.
+- **The iteration:** g = T^{n_k}·Σ_{m_k}·T^{n_{k−1}} ⋯ Σ_{m_1}·T^{n₀} with all m_j ≥ 1 (`wordSigma` of a nonempty list of pairs (n_j, m_j) and n₀), as in the sentence after the bullets.
+- **Verdict:** matches.
 
 ## v37 Lemma W2
 
-- **Lean:** `MockTheta.lemmaW2` (tag "(one step)"), proved; `lean-status.json`: partial.
-- **Statement:** for g = (A B; C D) ∈ SL₂(ℤ), C > 0, n = ⌈A/C⌉, g′ = (C, D; nC − A, nD − B): g = Tⁿ·S·g′, det g′ = 1, 0 ≤ nC − A < C, both rows of g′ positive for x > −D/C, and nC − A = 0 ⇒ C = 1 and g′ = T^D. As in v37.
-- **Not formalised:** the iterated word and the positivity of the forms of the partial products g_j (the paragraph after the bullets).
-- **Verdict:** matches in part (the step), as recorded.
+- **Lean:** `MockTheta.lemmaW2` (the step), `lemmaW2_word` (the iteration), together `lemmaW2_all`, proved.
+- **The step:** for g = (A B; C D) ∈ SL₂(ℤ), C > 0, n = ⌈A/C⌉, g′ = (C, D; nC − A, nD − B): g = Tⁿ·S·g′, det g′ = 1, 0 ≤ nC − A < C, both rows of g′ positive for x > −D/C, and nC − A = 0 ⇒ C = 1 and g′ = T^D. As in v37.
+- **The iteration:** g = `wordS` [n_k, …, n₀] = T^{n_k}·S ⋯ S·T^{n₀} with n_k = ⌈A/C⌉ and n_j ≥ 1 for 1 ≤ j ≤ k − 1 (the middle of the list), and for every proper tail [n_{j−1}, …, n₀] of the list, that is for every partial product g_j, j = 1, …, k, both rows are positive wherever Cx + D > 0, i.e. for x > x₀. As in the paragraph after the bullets.
+- **Verdict:** matches.
 
 ## v38 Proposition X
 
@@ -58,7 +66,7 @@ Reviewed 8 Dec 2026 against `lean/` at commit 333ac36 (eleven results).
 
 - **Lean:** `MockTheta.propositionH` with `propH_i` … `propH_iv_pos`, proved.
 - **Setting:** any type with an involution σ (for τ ↦ −1/τ), M with values in any ring A acting on a vector space V over a field of characteristic 0, N and G with values in V, G′ = G∘σ. The addendum's N is a vector and M an invertible matrix with E² = 1, E = M·M′.
-- **Statements:** (i) (1 − E)G = N + M·N′ for every solution, without E² = 1. (ii) under E² = 1: a solution exists iff (1 + E)(N + M·N′) = 0, and then G_c = ¾N + ¼E·N + ½M·N′ is one (`lawGc`, as in v39). (iii) two solutions differ by D with D = M·D′ and D = E·D; the converse, that G + D is a solution for every such D, is `propH_iii'` (proved, used for Proposition X (ii), but not part of the combined statement `propositionH`). (iv) E = −1: the solution exists, is unique and is ½(N + M·N′); E = +1: a solution exists iff N + M·N′ = 0, and then ½N is one.
+- **Statements:** (i) (1 − E)G = N + M·N′ for every solution, without E² = 1. (ii) under E² = 1: a solution exists iff (1 + E)(N + M·N′) = 0, and then G_c = ¾N + ¼E·N + ½M·N′ is one (`lawGc`, as in v39). (iii) two solutions differ by D with D = M·D′ and D = E·D, and conversely G + D is a solution for every solution G and every D = M·D′ (the converse was added to the combined statement `propositionH` after the first version of this review). (iv) E = −1: the solution exists, is unique and is ½(N + M·N′); E = +1: a solution exists iff N + M·N′ = 0, and then ½N is one.
 - **Scope:** broader than the addendum: M need not be invertible, and (i), (iii) hold without E² = 1.
 - **Verdict:** matches.
 
@@ -79,6 +87,27 @@ Reviewed 8 Dec 2026 against `lean/` at commit 333ac36 (eleven results).
 - **Scope:** formal power series in ζ over a field with p ≠ 0, (q;q)ₘ ≠ 0, and 2 ≠ 0 for (b). For complex 0 < |q| < 1 every series is entire in ζ, so the analytic statement of v42 follows. The proof of (c) replaces v42's limit j → ∞ by a finite identity (the coefficient of ζ^{2n} vanishes by a factor 1 − q⁰): a different proof of the same statement.
 - **Verdict:** matches (broader: y = 0 allowed).
 
+## v60 Lemma P14
+
+- **Lean:** `MockTheta.PropN.lemmaP14` (`lean/MockTheta/LemmaP14.lean`, tag "(formal series, bounded coefficients)"), proved; `lean-status.json`: partial.
+- **Statement:** (−p;p)∞·Σ c_m p^{m(m+1)/2}/(p²;p²)_m = Σ_N p^{N(N+1)/2}·G_N/(p;p)_N with G_N = Σ_{m≤N} [N; m]c_m (`qChoose`), as in v60.
+- **Scope:** p formal; the c_m are Laurent series with v(c_m) ≤ 1, that is without negative powers of p (constants, or polynomials in p as in the application to Theorem 42). The addendum's hypothesis is |c_m| ≤ C·K^m for complex numbers at complex |p| < 1; for constants c_m this follows from the formal identity by absolute convergence, as noted above. Coefficients c_m that are functions of p with poles, or numbers with faster growth, are outside both versions.
+- **Verdict:** matches in part, as recorded (the scope note is the whole difference).
+
+## v60 Theorem 42
+
+- **Lean:** `MockTheta.PropN.theorem42` (`lean/MockTheta/Theorem42.lean`), proved.
+- **Statement:** −Σ_{n≥0} p^{−n(n+1)/2}·Σ_{m>n} (−1)^m p^{m²}/(p²;p²)_m = (p;p²)∞·Σ_{k≥0} p^{2k²+3k+1}/((p²;p²)_k·(1 − p^{2k+1})), the identity of v60 (that is (I3) of v59 in the base p = −t), with the inner sum written over all m with a condition m > n and n(n+1)/2 as a binomial coefficient. The negative powers of p live in the field of Laurent series.
+- **Scope:** p formal; for complex |p| < 1 the double series converges absolutely (v60's first line of the proof), so the analytic statement follows.
+- **Verdict:** matches.
+
+## v61 Lemma P16
+
+- **Lean:** `MockTheta.lemmaP16_step`, `lemmaP16_finite` (`lean/MockTheta/Stage3Finite.lean`, tag "(finite identity)"), proved; `lean-status.json`: partial.
+- **Statements:** with Y_i = Y_{i+1} + p^{2i+3}Y_{i+2} + r_i and Ψ_i = Ψ_{i+1} + p^{2i+3}Ψ_{i+2} + σ_i (that is L(Y) = r, L(Ψ) = σ with v61's L): the recursion of W_i = Y_iΨ_{i+1} − Y_{i+1}Ψ_i and the iterated identity for W₀ for every I, in any commutative ring. As in v61.
+- **Not formalised:** the limit I → ∞ for bounded Y and the closed form with Π (the last display of the lemma).
+- **Verdict:** matches in part, as recorded.
+
 ## v78 Lemma P47
 
 - **Lean:** `MockTheta.lemmaP47` (tag "(F)"), proved; `lean-status.json`: partial.
@@ -87,6 +116,18 @@ Reviewed 8 Dec 2026 against `lean/` at commit 333ac36 (eleven results).
 - **Scope:** for complex |q| < 1, F is entire in z, so the statement "for all z" follows.
 - **Not formalised:** the second statement (the same equation for O(z) = −F̌(1/z)/(2z), a series in 1/z) and that F − O solves the homogeneous equation.
 - **Verdict:** matches in part, as recorded.
+
+## v92 Lemma P68
+
+- **Lean:** `MockTheta.lemmaP68` (`lean/MockTheta/Stage3Finite.lean`), proved.
+- **Statement:** for N ≤ L, Σ_{m+j≤L} (−1)ʲQ^{m(N+1)+j(j+1)/2}/((Q)_m(Q)_j) = (Q)_N, over a field with Q ≠ 0 and (Q)_m ≠ 0; the sum over m + j ≤ L is written as a sum over the antidiagonals n ≤ L. As in v92. (The proof is different in form: the antidiagonal sums are evaluated as (Q^{−N};Q)_n-type products that vanish for n > N, in place of the generating function in x.)
+- **Verdict:** matches.
+
+## v92 Lemma P69
+
+- **Lean:** `MockTheta.lemmaP69`, proved.
+- **Statement:** R₁, R₂ as in v92; both involutions; their action on (X, Y) = (10n + 3, 6ν + 1); 3X² − 5Y² preserved; the parity of n + ν preserved; fixed points X = −Y and X = Y; the sign of Y preserved on 5Y² > 3X²; the open cone |X| < |Y| mapped to |X′| > |Y′|. Every clause of the lemma. That the maps preserve the summand of P follows from the preserved form and parity (the exponent of Q is (5Y² − 3X² + 22)/120); this consequence is not stated in Lean.
+- **Verdict:** matches.
 
 ## v93 Lemma P70
 
