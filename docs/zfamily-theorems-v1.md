@@ -5826,9 +5826,9 @@ v43 gave κ by extrapolation from three phase values at ε = 1/64, 1/128, 1/256,
 
 ---
 
-### [v47 §3] The theta-weighted sums (derivation; verified)
+### [v47 §3] The theta-weighted sums (derivation; verified; proved to every fixed order in v192)
 
-Let c(n) = Σ_{j∈ℤ} (−1)ʲ·OE(n − j²), the coefficients of θ₄·𝒪 (the left side of Theorem 4 of Andrews' paper). By the identity, c(n) = (−1)ⁿ·V₁(n) − 2·p(n). From the expansion at q = −1 and (1/2πi)∫ ε^{k−1/2}e^{A/ε + nε}dε = (A/n)^{(2k+1)/4}·I_{k+1/2}(2√(An)):
+Let c(n) = Σ_{j∈ℤ} (−1)ʲ·OE(n − j²), the coefficients of θ₄·𝒪 (the left side of Theorem 4 of Andrews' paper). By the identity, c(n) = (−1)ⁿ·V₁(n) − 2·p(n). From the expansion at q = −1 and (1/2πi)∫ ε^{k−1/2}e^{A/ε + nε}dε = (A/n)^{(2k+1)/4}·I_{−k−1/2}(2√(An)), which differs from the same expression with I_{k+1/2} by a term with K_{k+1/2}, exponentially small here (Lemma P199 of v192); the series is written with I_{k+1/2}:
 
   C(n) = (−1)ⁿ·√π·Re{ (1 + i)·√(2/√3)·Σ_k β_k·(A₁/n)^{(2k+1)/4}·I_{k+1/2}(2√(A₁n)) }
      ~ (−1)ⁿ·3^{−1/4}·n^{−1/2}·e^{√(Cl₂·n)}·cos(√(Cl₂·n) + π/4).

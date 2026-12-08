@@ -35,9 +35,9 @@ Notation of v43 to v46: 𝒪, OE(n); v₁(q) = Σ q^{m(m+1)/2}/(−q²;q²)_m = 
 
 ---
 
-## 3. The theta-weighted sums (derivation; verified)
+## 3. The theta-weighted sums (derivation; verified; proved to every fixed order in v192)
 
-Let c(n) = Σ_{j∈ℤ} (−1)ʲ·OE(n − j²), the coefficients of θ₄·𝒪 (the left side of Theorem 4 of Andrews' paper). By the identity, c(n) = (−1)ⁿ·V₁(n) − 2·p(n). From the expansion at q = −1 and (1/2πi)∫ ε^{k−1/2}e^{A/ε + nε}dε = (A/n)^{(2k+1)/4}·I_{k+1/2}(2√(An)):
+Let c(n) = Σ_{j∈ℤ} (−1)ʲ·OE(n − j²), the coefficients of θ₄·𝒪 (the left side of Theorem 4 of Andrews' paper). By the identity, c(n) = (−1)ⁿ·V₁(n) − 2·p(n). From the expansion at q = −1 and (1/2πi)∫ ε^{k−1/2}e^{A/ε + nε}dε = (A/n)^{(2k+1)/4}·I_{−k−1/2}(2√(An)), which differs from the same expression with I_{k+1/2} by a term with K_{k+1/2}, exponentially small here (Lemma P199 of v192); the series is written with I_{k+1/2}:
 
   C(n) = (−1)ⁿ·√π·Re{ (1 + i)·√(2/√3)·Σ_k β_k·(A₁/n)^{(2k+1)/4}·I_{k+1/2}(2√(A₁n)) }
      ~ (−1)ⁿ·3^{−1/4}·n^{−1/2}·e^{√(Cl₂·n)}·cos(√(Cl₂·n) + π/4).
@@ -74,7 +74,7 @@ So the remainder of c(n) after the term from q = −1 is the sequence V₁(n) of
 
 ## 6. Open
 
-1. A proof of the two conjectures by the method of the paper, run for 𝒪 at q = ±1 (and for P at q = −1 through the identity).
+1. A proof of the two conjectures by the method of the paper, run for 𝒪 at q = ±1 (and for P at q = −1 through the identity). Done by another method for the expansions to every fixed order: v189, v190 for OE(n) relative to an arc integral, v192 for c(n) and p(n) without it.
 2. The next layers: P at the roots of order 6, 10, …; 𝒪 at the roots of order 3 and 4 (v45 §5).
 3. Whether the sum of all layers is an exact formula of Rademacher type for c(n).
 
