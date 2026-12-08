@@ -1064,6 +1064,34 @@
      "scope": "**Lemma P104** (v128), `φ_α`: `φ_{2a+1}(x) = x + Σ_{r<a} q^{−(r+1)(a−1−r)} [a + r + 1; 2r + 2]x^{−r}(x)_{r+1}` (`φ₁ = x`, `φ_{2j+3}` with `a = j + 1`) has `𝒯₁φ = x^{1−a}(1 + x^{2a+1})/(1 + x)` at every `x = qⁿ`, `n ≥ 1`."
     }
    ]
+  },
+  {
+   "id": "Lemma P126",
+   "v": 149,
+   "kind": "Lemma",
+   "label": "P126",
+   "status": "partial",
+   "parts": {
+    "part": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.hasSum_Θ",
+     "part": "part",
+     "status": "proved",
+     "file": "lean/MockTheta/ZSeries.lean",
+     "line": 150,
+     "scope": "**Lemma P126 (i)** (v149): `Θ(z) = Σ_k (−1)ᵏQ^{k(k−1)/2}(1 + Qᵏ)z^{2k}`."
+    },
+    {
+     "name": "MockTheta.ZS.CT_Θ_H",
+     "part": "part",
+     "status": "proved",
+     "file": "lean/MockTheta/ZSeries.lean",
+     "line": 221,
+     "scope": "**Lemma P126 (ii)** (v149), `j ≥ 0`: `CT[Θ(z)H_m(z)z^{m+2j}] = (−1)ʲQ^{j(j−1)/2}e_{m,j}`."
+    }
+   ]
   }
  ]
 }

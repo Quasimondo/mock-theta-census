@@ -28,6 +28,7 @@ public import MockTheta.Theorem114
 public import MockTheta.LemmaP89
 public import MockTheta.LovejoyPairs
 public import MockTheta.LemmaP104
+public import MockTheta.ZSeries
 public import MockTheta.ForMathlib.GaussAlternating
 public import MockTheta.ForMathlib.ValuedStrong
 public import MockTheta.ForMathlib.PowerSeriesHasSum
