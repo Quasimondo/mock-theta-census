@@ -1,0 +1,39 @@
+Part A. The recipe (R), exact
+   a_0..a_4 = 1 + 0*sqrt5, 0 + -1/40*sqrt5, 69/3200 + 0*sqrt5, 0 + -1669/384000*sqrt5, 155187/20480000 + 0*sqrt5
+   b_0..b_4 = 1 + 0*sqrt(-3), 0 + -17/216*sqrt(-3), -4321/31104 + 0*sqrt(-3), 0 + 16874869/100776960*sqrt(-3), 25218124997/29023764480 + 0*sqrt(-3)
+   [ok] a_0..a_4, b_0..b_4 as printed in §0 item 5 (b_1 = -(17 sqrt3/216) i = -17/216 sqrt(-3))
+   [ok] a_j, b_j (own recipe) = the 21 + 21 exact values printed in recipe_log.txt (= alpha_j, beta_j of v45 by Lemma P193 (ii))
+   [ok] parity pattern for j <= 20: a_j rational for even j, rational * sqrt5 for odd j; the same for b_j with sqrt(-3)
+   [ok] a_j, b_j (own recipe) = alpha_j, beta_j of v45 as printed in ../v45/run_log.txt, j <= 14 (6 digits)  (max rel. deviation 3.9e-06)
+   [4 s]
+Part B. The recipe against g_1, g_i (Lemma P192, Corollary 50)
+      g_i: max over sigma, t = 0.01, 0.004, J = 1..6 of |remainder/(term J) - 1|/|tau| = 8.13
+      g_1: max over sigma, t = 0.01, 0.004, J = 1..6 of |remainder/(term J) - 1|/|tau| = 1.51
+   [ok] Lemma P192 (a), (b): the remainder after J terms is the term J times 1 + O(|tau|), J = 1..6, in the sector
+   [ok] the recipe to order 14 on the radius: at t = 0.002 the remainder after J terms is the term J to within 6 per cent, J = 7..14, both functions  (max deviation 0.0276)
+   [ok] Corollary 50: |sum (-1)^n OE(n) e^{-nt} - J terms| <= 1.1 x sqrt2 sqrt(2/sqrt3) |b_J| t^J, t = 0.04, 0.02, 0.01, J = 1..5  (quotients between 0.319 and 0.951)
+   [4 s]
+Part C. Lemma P191
+   [ok] Lemma P191: R_K = (term K)(1 + O(|tau|)), K = 1, 2, 3, five z (three on |z| = 1), sigma = 0, 1, -2 (t = 0.01), 3.8 (t = 0.002)  (max |R_K/term - 1|/|tau| = 0.259)
+   [11 s]
+Part D. Lemma P194
+   [ok] Lemma P194 (a): the series of B_j(A, n) = (A/n)^{(j+1)/2} I_{j+1}(2 sqrt(An)) = (1/2 pi i) closed contour integral of e^{A/tau + n tau} tau^j
+   [ok] Lemma P194 (b), (c): (1 + lambda/8)/2 = 0.74206 (and 1 - 4/lambda^3 >= 1/2), (3/2) pi/sqrt20 = 1.05372 < pi/sqrt5
+      j = 0: |segment - B_j|/|B_j| = 0.000874, e^{(0.7421-1) sqrt(Vn)} = 0.00554
+      j = 2: |segment - B_j|/|B_j| = 0.0077, e^{(0.7421-1) sqrt(Vn)} = 0.00554
+   [ok] Lemma P194 (b) at n = 400: the segment differs from B_j(A_1, n) by less than e^{(0.7421 - 1) sqrt(Vn)} relative (times a power)
+   [14 s]
+Part E. Theorems 197, 198 against exact OE(n)
+   [ok] OE(n) from the series = direct count of the odd-even partitions, n <= 30
+      n = 900: (M* - sum_{j<J})/(term J), J = 1..6: 0.99158, 0.99045, 0.98392, 0.98107, 0.91167, 3.4579   [26 s]
+      n = 1600: (M* - sum_{j<J})/(term J), J = 1..6: 0.99357, 0.99266, 0.98757, 0.98421, 0.98057, 0.97527   [42 s]
+      n = 1601: (M* - sum_{j<J})/(term J), J = 1..6: 0.99357, 0.99266, 0.98757, 0.98422, 0.98058, 0.97534   [57 s]
+   [ok] Theorem 198: (M*(n) - J terms)/(term J) = 1 + O(n^{-1/2}) for J = 1..4 at n = 900, J = 1..6 at n = 1600, 1601
+      n = 1600: (R - sum_{j<J} W)/(amp |b_J| (V/2n)^{J/2}), J = 1, 2, 3: -0.9801, -0.5999, 0.08234
+      n = 1601: (R - sum_{j<J} W)/(amp |b_J| (V/2n)^{J/2}), J = 1, 2, 3: -0.9817, -0.6095, 0.07045
+   [ok] Theorem 197 with M = M*: the quotient for J = 1, 2 at n = 1600, 1601 is below 1.05 in modulus (J = 3 is hidden by the roots of order 4)
+      n = 6400, M = 20 Bessel terms: J = 1..10: 0.769, 0.105, -0.597, -0.94, -0.756, -0.185, 0.437, 0.782, 0.702, 0.271;  OE - M - (-1)^n (14 terms of W) = -3.32e-18 amp
+      n = 6401, M = 20 Bessel terms: J = 1..10: 0.773, 0.111, -0.592, -0.939, -0.759, -0.19, 0.433, 0.781, 0.707, 0.311;  OE - M - (-1)^n (14 terms of W) = -2.16e-18 amp
+   [ok] Theorem 197 with M replaced by 20 terms of the series M (the unproved replacement): ten orders of W seen at n = 6400, 6401, quotients below 1 in modulus
+   [ok] J = 1 is Theorem 195: (1+i) sqrt(2/sqrt3) B_0(A_1, n) = C0 n^{-3/4} e^{(1+i) sqrt(Vn) + 3 pi i/8} (1 + O(n^{-1/2}))  (|ratio - 1| sqrt n = 0.264, 0.264)
+all checks passed: True  (16 checks, 57 s)

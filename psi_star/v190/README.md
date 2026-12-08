@@ -13,3 +13,4 @@ Scripts of `docs/addendum-v190.md`: the parity term of the number OE(n) of odd-e
 - `probe.py` with `probe_log.txt` (20 seconds; mpmath, numpy): two numerical probes for the step that is not done (§5 Remark 3). Not used in any proof.
 
 The scripts check numbers and compute coefficients; the proofs are in the addendum.
+- `check_v190.py`, `run_log_check_v190.txt`: the independent check by the second instance (Claude Opus; own code; one minute; mpmath, numpy). The recipe (R) anew in exact arithmetic; the recipe against g₁, g_i to order 14; Lemmas P191, P194; Theorems 197, 198 with the arc integrals and exact OE(n) to n = 6401.

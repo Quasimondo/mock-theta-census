@@ -1403,7 +1403,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Only part (i) of Lemma P124 is used in v149 to v153 (Kronecker's identity is not needed); the Durfee rectangle identity of P115/P117 is the Lean `cauchy`.
 - Theorem 143 (paths, cuttings, contraction) is the block of another kind; suggestion: Corollary 21 (a) as a hypothesis first.
 - v189 is class C throughout; the second equality of Theorem 193 (v187) is class A from Lemma P183.
-**v190 (8 and 9 Dec 2026): the parity term to every order (Lemmas P190 to P194, Theorems 197, 198, Corollary 50).** `docs/addendum-v190.md`, `psi_star/v190/recipe.py` (exact; 34 s at order 20), `orders.py` (5 min, 9 checks; mpmath), `probe.py` (20 s; not used in a proof). Not yet checked by the second instance. Not in the consolidated document.
+**v190 (8 and 9 Dec 2026): the parity term to every order (Lemmas P190 to P194, Theorems 197, 198, Corollary 50).** `docs/addendum-v190.md`, `psi_star/v190/recipe.py` (exact; 34 s at order 20), `orders.py` (5 min, 9 checks; mpmath), `probe.py` (20 s; not used in a proof). Checked by the second instance (`check_v190.py`; no gap). Not in the consolidated document.
 - New notation: A0 = pi^2/20, A1 = iV/2, B_j(A, n) = (A/n)^{(j+1)/2} I_{j+1}(2 sqrt(An)) = sum_m A^{m+j+1} n^m/(m!(m+j+1)!).
 - P190 (classical, proof included): Laplace with complex parameter to every order; c_j = formal Gaussian integral of e^{chi/tau} sum a_k tau^k.
 - P191 (proved, given P185): log 1/(z;Q)_inf = Li_2(z)/(2 tau) - log(1-z)/2 + sum_{k<K} B_2k (2 tau)^{2k-1} Li_{2-2k}(z)/(2k)! + O(|tau|^{2K-1}), |z| <= 1, |1-z| >= delta_0, tau in the sector; proof: 2K-1 summations by parts for |z| < 1, then continuity.

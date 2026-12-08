@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 63 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 65 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -87,6 +87,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | mpmath's `qr_solve` stopped with a division by zero on a complex system with nine columns (cause not traced) | v188 | solve small least-squares systems by the normal equations, or check the result against a second method |
 | Single values of a remainder left after subtracting a fitted smooth part (Z of Observation M69, T/(4Ψ°V°) of M71) compared with the table at 0.01: they move by 0.1 to 0.4 when the fit has 6 or 8 coefficients | v185, v186 | pattern D: vary the fit first and take the spread as the tolerance; only the means are stable |
 | (1j)**n in a Python complex inside an mpmath sum: rounded to 16 digits, multiplied by terms of size e^{100}; g_i(0.005) came out as 10²⁷ instead of 1, stable under every mp.dps because the error was in the input | v189 | pattern C: convert every constant to mpmath (`mp.mpc(c)`) before powers; a result that does not move with mp.dps can still be wrong |
+| π²/20 computed at 30 digits and the coefficients a_j at 40, then used in sums at 60 and 90 digits: the sum of 20 Bessel terms at n = 6400 (size 10⁴⁸) was off by 10²⁰, above the remainder being tested, and an order-14 test failed by a factor 10⁶ | v190 | pattern C: recompute every constant after raising the precision (one function that sets them all) |
 
 ### 5. Conventions and reading (patterns B, E)
 
@@ -107,6 +108,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | A tolerance set at the printed value ("within 1.5·10⁻⁵") failed by the last unit (1.52·10⁻⁵); again in v184 ("to 1·10⁻¹⁰", difference 1.0·10⁻¹⁰) | v179, v184 | a printed bound carries half a unit of its last digit |
 | The same number field counted twice because PARI printed its polynomial in different variables (y, T); and SnapPy's `name()` of a closed census manifold without its Dehn filling (m003 for m003(−3,1)) | v183 | pattern E: bring every object to one canonical form (variable x, then polredabs; `str(M)`) before comparing or counting |
 | The remainder R of Lemma P185 (b) computed with the principal logarithm of the whole product 1/(z; Q)∞: off by multiples of 2πi, so |R| looked unbounded | v189 | pattern E: the logarithm of a product is the sum of the principal logarithms of its factors (the branch of the series), not the principal logarithm of the product |
+| A list of coefficients read from `check_v45_log.txt` (my own check) where the text meant `run_log.txt` (the output of v45's formal expansion): the line was not found | v190 | pattern E: name the file a number comes from, and read it from there |
 
 ### 6. Tools and the repository (pattern F)
 

@@ -340,7 +340,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      128: 'BLR for general k: the components',                     # φ_α, ψ_m of Theorem 113
                      129: 'State-integral matrix, SL₂(ℤ), sign twist',             # Proposition Q (iv) of v30
                      130: 'Laws on the theta group, cusps',                        # Theorem 69 (b) of v74
-                     189: 'Odd-even partitions'}                                   # the parity term of OE(n), v43–v49
+                     189: 'Odd-even partitions',                                   # the parity term of OE(n), v43–v49
+                     190: 'Odd-even partitions'}                                   # the same to every order
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:
