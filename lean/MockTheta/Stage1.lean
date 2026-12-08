@@ -15,9 +15,13 @@ import Mathlib.Tactic
   commutative ring with any map `σ` for the shift `z ↦ zq`: the proofs use only the two
   equations `L·h = 0`, `L·F = 1`, so they apply to the bilateral series `B` as well.
 
-Everything is formal: power series in `z` (or `y`) over a commutative ring or field, with `q` an
-element of it. Parts (ii)–(iv) of Proposition C2 (bilateral series, a false theta identity) and
-the second statement of Lemma P47 (the series `O` in `1/z`) are not done here.
+* `lemmaP47_O`, `lemmaP47_bilateral`, `lemmaP47_whole`: the second statement of **Lemma P47**:
+  the other half `O(z) = −F̌(1/z)/(2z)` (a power series in `1/z`) satisfies the same equation,
+  and the coefficients of `F − O` over `ℤ` satisfy it without the `1`.
+
+Everything is formal: power series in `z` (or `y`, or `1/z`) over a commutative ring or field,
+with `q` an element of it. Parts (ii)–(iv) of Proposition C2 (bilateral series, a false theta
+identity) are not done here.
 -/
 
 open Finset PowerSeries
@@ -62,6 +66,95 @@ theorem lemmaP47 (q : R) :
   exact h
 
 end family
+
+section otherHalf
+
+variable {K : Type*} [Field K]
+
+/-- `F̌(w) = Σ_{n≥0} wⁿq^{n²+n}/(−q;q)_n` (v75, v78), as a power series in `w`. -/
+noncomputable def famCheck (q : K) : K⟦X⟧ := PowerSeries.mk fun n ↦ q ^ (n ^ 2 + n) / (-q; q)_n
+
+/-- The other half `O(z) = −F̌(1/z)/(2z)` as a power series in `w = 1/z`: `O = −½·w·F̌(w)`. -/
+noncomputable def otherHalf (q : K) : K⟦X⟧ := -(C (2⁻¹ : K)) * X * famCheck q
+
+/-- `zq·O(zq)` as a power series in `w = 1/z`: `zq·O(zq) = −½F̌(w/q)`; `zq²·O(zq²)` is the same
+with `q²`. -/
+noncomputable def otherHalfShift (q : K) (k : ℕ) : K⟦X⟧ :=
+  -(C (2⁻¹ : K)) * rescale (q ^ k)⁻¹ (famCheck q)
+
+/-- **Lemma P47** (v78), the other half: `O(z) = 1 + zq·O(zq) + zq²·O(zq²)`, as an identity of
+power series in `w = 1/z` (`zq^k·O(zq^k) = otherHalfShift q k`). -/
+theorem lemmaP47_O (q : K) (hq : q ≠ 0) (hP : ∀ n, (-q; q)_n ≠ 0) (h2 : (2 : K) ≠ 0) :
+    otherHalf q = 1 + otherHalfShift q 1 + otherHalfShift q 2 := by
+  ext n
+  simp only [otherHalf, otherHalfShift, map_add, neg_mul, map_neg, coeff_C_mul, coeff_rescale]
+  rcases n with _ | n
+  · simp [famCheck, coeff_one, qPochhammer_zero]
+    field_simp
+    ring
+  rw [mul_assoc, coeff_C_mul, coeff_succ_X_mul]
+  simp only [famCheck, coeff_mk, coeff_one, Nat.succ_ne_zero, ite_false, zero_add]
+  have h1 := hP n
+  have h3 : (1 : K) + q ^ (n + 1) ≠ 0 := by
+    intro h; apply hP (n + 1)
+    rw [qPochhammer_succ', show (1 : K) - -q * q ^ n = 1 + q ^ (n + 1) by ring, h, mul_zero]
+  rw [qPochhammer_succ', show (1 : K) - -q * q ^ n = 1 + q ^ (n + 1) by ring]
+  simp only [inv_pow, pow_one]
+  field_simp
+  ring
+
+/-- The coefficients of the bilateral sum `F − O`: `a_n = q^{n(n+1)/2}(−q;q)_n` for `n ≥ 0` and
+`a_{−m−1} = ½q^{m²+m}/(−q;q)_m` for `m ≥ 0`. -/
+noncomputable def bilatCoeff (q : K) : ℤ → K
+  | Int.ofNat n => q ^ ((n + 1).choose 2) * (-q; q)_n
+  | Int.negSucc m => 2⁻¹ * (q ^ (m ^ 2 + m) / (-q; q)_m)
+
+/-- **Lemma P47** (v78): `F − O` solves the equation without the `1`, i.e. its coefficients
+satisfy `a_n = qⁿ(1 + qⁿ)·a_{n−1}` for every `n ∈ ℤ` (the coefficient of `zⁿ` in
+`G(z) = zq·G(zq) + zq²·G(zq²)`). -/
+theorem lemmaP47_bilateral (q : K) (hq : q ≠ 0) (hP : ∀ n, (-q; q)_n ≠ 0) (h2 : (2 : K) ≠ 0)
+    (n : ℤ) : bilatCoeff q n = q ^ n * (1 + q ^ n) * bilatCoeff q (n - 1) := by
+  rcases n with (_ | n) | m
+  · rw [show (Int.ofNat 0 : ℤ) - 1 = Int.negSucc 0 from rfl]
+    simp only [bilatCoeff, qPochhammer_zero]
+    simp
+    field_simp
+    norm_num
+  · rw [show (Int.ofNat (n + 1) : ℤ) - 1 = Int.ofNat n by simp, show Int.ofNat (n + 1) =
+      ((n + 1 : ℕ) : ℤ) from rfl, zpow_natCast]
+    simp only [bilatCoeff]
+    rw [qPochhammer_succ', Nat.choose_succ_succ' (n + 1), Nat.choose_one_right]
+    ring
+  · rw [show Int.negSucc m - 1 = Int.negSucc (m + 1) by simp [Int.negSucc_eq]; ring]
+    simp only [bilatCoeff]
+    rw [Int.negSucc_eq, zpow_neg, ← Nat.cast_succ, zpow_natCast]
+    have h1 := hP m
+    have h3 : (1 : K) + q ^ (m + 1) ≠ 0 := by
+      intro h; apply hP (m + 1); rw [qPochhammer_succ']
+      rw [show (1 : K) - -q * q ^ m = 1 + q ^ (m + 1) by ring, h, mul_zero]
+    rw [qPochhammer_succ', show (1 : K) - -q * q ^ m = 1 + q ^ (m + 1) by ring]
+    field_simp
+    simp only [Nat.succ_eq_add_one]
+    ring
+
+/-- **Lemma P47** (v78), as a whole: `F(z) = 1 + zq·F(zq) + zq²·F(zq²)`; the other half
+`O(z) = −F̌(1/z)/(2z)` satisfies the same equation; and `F − O` satisfies it without the `1`.
+
+Scope: formal power series in `z` (for `F`) and in `w = 1/z` (for `O`) over a field `K`, with
+`q ∈ K`; for `O` and `F − O` the hypotheses `q ≠ 0`, `(−q;q)_n ≠ 0` (which hold for complex
+`0 < |q| < 1`) and `2 ≠ 0` in `K` (for the `½`) are explicit; `F − O` is stated through its
+coefficients over `ℤ` (`bilatCoeff`), since the bilateral sum is not an element of a ring of
+formal series; convergence for `|q| < 1` is not formalised.
+
+[formalises: v78 Lemma P47] -/
+theorem lemmaP47_whole (q : K) (hq : q ≠ 0) (hP : ∀ n, (-q; q)_n ≠ 0) (h2 : (2 : K) ≠ 0) :
+    famQ q (-q) = 1 + C q * X * rescale q (famQ q (-q)) +
+      C (q ^ 2) * X * rescale (q ^ 2) (famQ q (-q)) ∧
+    otherHalf q = 1 + otherHalfShift q 1 + otherHalfShift q 2 ∧
+    ∀ n : ℤ, bilatCoeff q n = q ^ n * (1 + q ^ n) * bilatCoeff q (n - 1) :=
+  ⟨lemmaP47 q, lemmaP47_O q hq hP h2, lemmaP47_bilateral q hq hP h2⟩
+
+end otherHalf
 
 section lemmaW
 

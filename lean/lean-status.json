@@ -49,7 +49,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Stage1.lean",
-     "line": 110,
+     "line": 203,
      "scope": "**Proposition C1** (v29). Let `σ` stand for the shift `z ↦ zq`, and let `h` solve `L·h = 0` and `F` solve `L·F = 1`, where `L·y = y − zq·σy − zq²·σ²y`. Then the Casoratian `D_h = h·σF − σh·F` satisfies `D_h + zq²·σD_h = −σh`. Only the two equations are used, so this holds in any commutative ring, for any `σ` that is a ring homomorphism."
     }
    ]
@@ -69,7 +69,7 @@
      "part": "i",
      "status": "proved",
      "file": "lean/MockTheta/Stage1.lean",
-     "line": 121,
+     "line": 214,
      "scope": "**Proposition C2 (i)** (v29): for `B = F + G`, the Casoratian of `B` equals that of `G`, `B·σF − σB·F = G·σF − σG·F`."
     }
    ]
@@ -87,7 +87,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Stage1.lean",
-     "line": 90,
+     "line": 183,
      "scope": "**Lemma W** (v30): `H(y) − H(yr) = y·r^{1/4}·H(y·r^{1/2})` and `H(y)·H(−y·r^{1/2}) + H(−y)·H(y·r^{1/2}) = 2`, as power series in `y` with `r = p⁴`."
     }
    ]
@@ -594,7 +594,7 @@
    "v": 78,
    "kind": "Lemma",
    "label": "P47",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "F": "proved"
    },
@@ -604,8 +604,16 @@
      "part": "F",
      "status": "proved",
      "file": "lean/MockTheta/Stage1.lean",
-     "line": 57,
+     "line": 61,
      "scope": "Lemma P47 of v78 in its own notation: `F(z) = 1 + zq·F(zq) + zq²·F(zq²)` for `F(z) = 𝔉(z, −q; q) = Σ zⁿ q^{n(n+1)/2} (−q;q)ₙ`."
+    },
+    {
+     "name": "MockTheta.lemmaP47_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Stage1.lean",
+     "line": 150,
+     "scope": "**Lemma P47** (v78), as a whole: `F(z) = 1 + zq·F(zq) + zq²·F(zq²)`; the other half `O(z) = −F̌(1/z)/(2z)` satisfies the same equation; and `F − O` satisfies it without the `1`."
     }
    ]
   },
