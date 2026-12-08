@@ -1,0 +1,38 @@
+Part 1. Power series to q^159
+   [ok] sum_m (-1)^m q^{m(m+1)/2}/(-q)_m = sum_n q^{n(3n+1)/2}(1 - q^{2n+1})
+   [ok] = q^{-1/24} sum_{k>=1} psi(k) q^{k^2/24}, psi the odd character modulo 6
+   [ok] Lemma P182 for n = 1, ..., 8
+   [ok] Theorem 192: d437, d457, d477, d497 equal the single sum
+   [ok] V_{-1} = 1 + 2 sum_N q^N sum_{n | N, n <= sqrt N} (-1)^{N/n}
+   [ok] V_{-1} = (1 + theta_4)/2 + 2 L(q^2) - L(q) + 2 sum_n (-1)^{n+1} q^{n(n+1)}/(1 - q^{2n}),  L = sum d(N) q^N
+   [ok] the coefficient of Q^M in sum_n (-1)^{n+1} Q^{n(n+1)/2}/(1 - Q^n) counts the sums of consecutive positive integers equal to M, odd length minus even length
+Part 2. The roots of odd order  [0 s]
+   four functions, N = 7, 15, 41, 99: largest relative difference of phi(-1/N) and -2 Psi0 V0 + 2 sum_{m<N} a_m V^{(m)}: 2.26e-39; largest |(2/3) sum a_m - Psi0|: 3.59e-34
+   [ok] the value at the root is -2 Psi0 V0 + 2 sum_{m<N} a_m V^{(m)} (to 1e-30), and the two formulas for Psi0 agree
+   N = 7, q = zeta e^{-t}: Psi = (0.91966127 - 0.78319791j), (0.91816562 - 0.77980135j), (0.91779621 - 0.77896188j) at t = 0.001, 0.00025, 0.0000625 (formula (0.91767347 - 0.77868289j)); V_{-1} = (-4.7524126 - 0.46370401j), (-4.7067138 - 0.457213j), (-4.6956705 - 0.45563176j) (formula (-4.6920215 - 0.45510818j))
+      linear extrapolation from the last two: differences 9.3e-7 and 3.23e-5 from the formulas
+   [ok] the radial limits of Psi and V_{-1} at e(-1/7) are the two formulas (extrapolated within 1e-4)
+Part 3. Size of the two limits at e(-1/N), and the term of rate 0  [1 s]
+   N, Psi0 e^{-i pi N/3}/sqrt N, V_{-1}/N, V_1/N        (-(1/3) e^{i pi/4} = (-0.235702 - 0.235702j))
+      41  (-0.18369 - 0.146189j)       (-0.533734 - 0.100528j)      (0.558124 + 0.100528j)
+      81  (-0.309005 - 0.237101j)      (-0.462382 + 0.071819j)      (0.474727 - 0.071819j)
+     201  (-0.282417 - 0.236172j)      (-0.516956 - 0.0459423j)     (0.521931 + 0.0459423j)
+     401  (-0.218953 - 0.206996j)      (-0.485113 + 0.0325643j)     (0.487607 - 0.0325643j)
+     801  (-0.259181 - 0.2358j)        (-0.489769 + 0.0230624j)     (0.491018 - 0.0230624j)
+     803  (-0.22388 - 0.215395j)       (-0.508881 + 0.023071j)      (0.510127 - 0.023071j)
+     805  (-0.22386 - 0.256118j)       (-0.522385 + 0.00958095j)    (0.523627 - 0.00958095j)
+    1601  (-0.227339 - 0.221308j)      (-0.492909 + 0.01632j)       (0.493533 - 0.01632j)
+    1603  (-0.227332 - 0.250157j)      (-0.506431 + 0.016323j)      (0.507055 - 0.016323j)
+    1605  (-0.252304 - 0.235748j)      (-0.515988 + 0.00677004j)    (0.516611 - 0.00677004j)
+   [ok] N = 1601, 1603, 1605: Psi0 e^{-i pi N/3}/sqrt N within 0.03 of -(1/3) e^{i pi/4}, V_{-1}/N within 0.03 of -1/2, V_1/N within 0.03 of 1/2
+   (Psi0 e^{-i pi N/3}/sqrt N + (1/3) e^{i pi/4}) sqrt N at N = 801, 803, 805, 1601, 1603, 1605: (-0.6645 - 0.002761j), (0.335 + 0.5755j), (0.336 - 0.5792j), (0.3346 + 0.576j), (0.3351 - 0.5787j), (-0.6651 - 0.00183j)
+   [ok] this second term has modulus 2/3 within 0.005
+   Psi0 + (1/3) e^{i pi/4} sqrt N e^{i pi N/3} - 2/3 at the same N: (-0.00218 + 0.00276j), (-0.000797 - 0.0024j), (0.00297 + 0.00137j), (-0.000564 - 0.00182j), (0.00211 + 0.000855j), (-0.00154 + 0.00183j)
+   [ok] Psi0 = -(1/3) e^{i pi/4} sqrt N e^{i pi N/3} + 2/3 within 0.006 at these N
+   d437, N = 41, 49, ..., 113: T/(4 Psi0 V0) = (1.56 - 0.135j), (0.807 - 0.018j), (0.88 - 0.0104j), (1.19 + 0.295j), (0.933 - 0.336j), (0.733 + 0.259j), (1.27 - 0.151j), (0.955 - 0.092j), (0.995 + 0.121j), (0.74 + 0.324j); mean (1.0061 + 0.025539j)
+      T/(-U0 V0) with U0 = 1 - Psi0 (the product of v185): moduli between 2.43 and 4.92
+   [ok]       the mean of T/(4 Psi0 V0) is within 0.06 of 1, the single values within 0.6
+   d457, N = 41, 49, ..., 113: T/(4 Psi0 V0) = (1.1 + 0.103j), (1.07 - 0.151j), (0.656 + 0.0572j), (1.51 + 0.261j), (0.771 - 0.189j), (0.918 + 0.21j), (1.03 - 0.0268j), (1.15 - 0.172j), (0.79 + 0.201j), (0.952 + 0.194j); mean (0.9945 + 0.048693j)
+      T/(-U0 V0) with U0 = 1 - Psi0 (the product of v185): moduli between 2.7 and 5.1
+   [ok]       the mean of T/(4 Psi0 V0) is within 0.06 of 1, the single values within 0.6
+all checks passed: True   (14 checks, 5 s)
