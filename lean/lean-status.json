@@ -737,6 +737,24 @@
    ]
   },
   {
+   "id": "Lemma P83",
+   "v": 104,
+   "kind": "Lemma",
+   "label": "P83",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V104.lemmaP83",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP83.lean",
+     "line": 232,
+     "scope": "**Lemma P83** (v104): `z₀₀z₁₀ − Q·z₀₁z₁₁ = 1` for Rogers' series `z₀₀ = Σ_j Q^{j²}/(Q)_{2j}`, `z₀₁ = Σ_j Q^{j²+j}/(Q)_{2j+1}`, `z₁₀ = Σ_j Q^{j²+j}/(Q)_{2j}`, `z₁₁ = Σ_j Q^{j²+2j}/(Q)_{2j+1}`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 112",
    "v": 104,
    "kind": "Theorem",
