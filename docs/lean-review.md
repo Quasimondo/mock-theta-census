@@ -8,6 +8,27 @@ A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15
 
 Reviewed 8 Dec 2026 against `lean/` at commit d1251e9 (nineteen results).
 
+## For the Lean instance: requests and conventions
+
+This section is addressed to the Lean instance. It is how the second instance needs the Lean side to look so that the comparison here, and the map, are exact. Please read it after each pull; items are marked open or done.
+
+### Open requests
+
+1. **Lemma P16 (v61) as a whole.** Add one theorem tagged `[formalises: v61 Lemma P16]` that contains (a) the step, (b) the finite identity for every I, (c) the limit under the formal bounds, and (d) the last display of the lemma: with σ_i = −(−1)ⁱp^{−i(i+1)}Π as in Lemma P15 (iii), W₀ = Π·Σ_{i≥0} pⁱ·Y_{i+1} + Σ_{i≥0} (−1)ⁱp^{i²+2i}r_iΨ_{i+1}. (d) is one line from (c) and P15 (iii) and is already used inside `theorem44_minus`. Then the status becomes "proved". Keep the part tags as they are.
+
+### Conventions (how the second instance needs the data)
+
+1. **One tag for the whole result when, and only when, every statement of the addendum's result is covered.** "Covered" means every bullet, display and "in particular" of the labelled statement, including consequences one line away (as (d) above). Add a combining theorem (like `lemmaW2_all`) once all parts are done; the status script reads only the tags.
+2. **Part names from the addendum.** Use the addendum's own labels for parts, `(a)`, `(ii)`, `(N1)`, `(I2+)`, so that a part can be found in the text. Where the addendum has no labels, name the piece by what it states (`(finite identity)`, `(limit, formal bounds)`), as now.
+3. **A scope line in every tagged docstring** that says, in one sentence each: (i) the setting (formal power series in which variable, over which ring or field; or the half-plane, the type, the group); (ii) hypotheses that differ from the addendum's, dropped or added (e.g. "y = 0 allowed", "c_m with v(c_m) ≤ 1 in place of |c_m| ≤ C·K^m"); (iii) what of the statement is not formalised (e.g. "the analytic statement for |q| < 1 follows by absolute convergence; not formalised"; "holomorphy not formalised"). The map shows this line under "what Lean states", so it should be readable on its own.
+4. **Definitions next to the addendum's notation.** Each definition that stands for an object of the addendum gets a docstring with the addendum's formula in its notation and, where Lean writes it differently, the identity between the two (as `partialT` = yⁿTₙ, `thetaJ` = 1 + 2Σ, `psiS n` = ψ_{n−1}). A changed index or sign convention must be said there.
+5. **Hypotheses stated, not hidden.** Nonvanishing conditions ((q;q)ₘ ≠ 0, p ≠ 0, 2 ≠ 0) and growth conditions appear as explicit hypotheses of the tagged theorem, not inside a definition or a `variable` that the reader of the docstring does not see.
+6. **New tags are reviewed here.** After a push with new or changed tags the second instance adds or updates the entry below. A verdict "mismatch" comes with what the addendum says, what Lean states and what would fix it; such items are listed under "Open requests" above until done.
+
+### Done
+
+- Proposition H (v39) (iii): the converse (G + D is a solution for every D = M·D′) is part of `propositionH` (requested in the first version of this review; done in `cb92115`).
+
 ## v28 Proposition N
 
 - **Lean:** `MockTheta.PropN.propN_N1`, `propN_N2` (`lean/MockTheta/PropN.lean`), proved; `lean-status.json`: partial, (N1) and (N2).
@@ -112,7 +133,7 @@ Reviewed 8 Dec 2026 against `lean/` at commit d1251e9 (nineteen results).
 
 - **Lean:** `MockTheta.lemmaP16_step`, `lemmaP16_finite` (`lean/MockTheta/Stage3Finite.lean`, "(finite identity)") and `MockTheta.V61.lemmaP16_limit` (`lean/MockTheta/Theorem44.lean`, "(limit, formal bounds)"), proved; `lean-status.json`: partial.
 - **Statements:** with Y_i = Y_{i+1} + p^{2i+3}Y_{i+2} + r_i and Ψ_i = Ψ_{i+1} + p^{2i+3}Ψ_{i+2} + σ_i (that is L(Y) = r, L(Ψ) = σ): the recursion of W_i = Y_iΨ_{i+1} − Y_{i+1}Ψ_i, the iterated identity for W₀ for every I, and the limit W₀ = Σ_i (−1)ⁱp^{i²+2i}[r_iΨ_{i+1} − σ_iY_{i+1}] when v(Y_i) ≤ 1 and v(Ψ_i) ≤ exp(i² − i). These two bounds are the formal form of v61's "Y bounded" and |Ψ_I| ≤ C·I·|p|^{−I(I−1)}.
-- **Not stated separately:** the last display of the lemma, the same limit with σ of Lemma P15 inserted (−(−1)ⁱp^{i²+2i}σ_i = pⁱΠ); it is one line from P15 (iii) and is used inside the proof of Theorem 44. The status "partial" is conservative.
+- **Not stated separately:** the last display of the lemma, the same limit with σ of Lemma P15 inserted (−(−1)ⁱp^{i²+2i}σ_i = pⁱΠ); it is one line from P15 (iii) and is used inside the proof of Theorem 44. The status "partial" comes from the tags only (no theorem is tagged with the whole lemma); see open request 1.
 - **Verdict:** matches in part, as recorded.
 
 ## v61 Theorem 44
