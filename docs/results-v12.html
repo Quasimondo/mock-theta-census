@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Results and their dependencies · mock-theta-census</title>
-<meta name="description" content="Every labelled result of the mock-theta-census addenda as a graph: what each proof cites, what rests on it, its status, and whether it was checked independently or stress-tested, and which results we did not find in the literature.">
+<meta name="description" content="Every labelled result of the mock-theta-census addenda as a graph: what each proof cites, what rests on it, its status, whether it was checked independently, stress-tested or formalised in Lean, and which results we did not find in the literature.">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <style>
@@ -83,6 +83,20 @@ button.openm.on{border-color:#c4a7ff;color:#c4a7ff}
 .claim b{color:#ffd36b}
 .claim .k{color:var(--faint);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
 button.marks.on{border-color:#ffd36b;color:#ffd36b}
+.lm{pointer-events:none}
+.lm rect{fill:#9be36b;stroke:var(--bg);stroke-width:.8}
+.lm text{fill:#132014;font:700 8px 'IBM Plex Mono',monospace;text-anchor:middle;dominant-baseline:central}
+.lm.partial rect{fill:var(--bg);stroke:#9be36b;stroke-width:1.3} .lm.partial text{fill:#9be36b}
+.lm.stated rect{fill:var(--bg);stroke:#9aa5a2;stroke-width:1.1;stroke-dasharray:1.6 1.2} .lm.stated text{fill:#9aa5a2}
+.legend .sw.l-sw{border-radius:3px;background:#9be36b;color:#132014;font:700 9px/12px 'IBM Plex Mono',monospace;text-align:center}
+.legend .sw.l-sw.partial{background:var(--bg);border:1.3px solid #9be36b;color:#9be36b;line-height:10px}
+.legend .sw.l-sw.stated{background:var(--bg);border:1.1px dashed #9aa5a2;color:#9aa5a2;line-height:10px}
+.lean{border:1px solid #3f5a32;background:#1d261b;border-radius:8px;padding:10px 12px;margin:8px 0;font-size:13px}
+.lean b{color:#9be36b} .lean.partial b{color:#c9e8a8} .lean.stated{border-color:var(--line);background:var(--panel)} .lean.stated b{color:var(--muted)}
+.lean .k{color:var(--faint);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.lean code{font-size:12px;color:var(--ink)}
+.lean .decl{border-top:1px solid #2f3f2a;margin-top:8px;padding-top:6px}
+button.leanm.on{border-color:#9be36b;color:#9be36b}
 .node.superseded > circle{opacity:.38}
 .node.superseded .strike{stroke:var(--ink);stroke-width:1.3;opacity:.8;pointer-events:none}
 .legend .sw.sup{background:linear-gradient(135deg,transparent 45%,var(--ink) 45%,var(--ink) 55%,transparent 55%),var(--c-proved-given);opacity:.6}
@@ -139,6 +153,7 @@ button.marks.on{border-color:#ffd36b;color:#ffd36b}
   <div class="ctl"><button id="guess" class="on" title="References to a letter label (Lemma L, Proposition M) without “of vNN” are resolved to the nearest earlier declaration">guessed links</button>
   <button id="marks" class="marks" title="Show only the results marked as not found in the literature (and those proposed for a search)">★ not found in the literature</button>
   <button id="openm" class="openm" title="Show only the results with an open question or a gap marked on them">? open questions</button>
+  <button id="leanm" class="leanm" title="Show only the results with a Lean formalisation (lean/lean-status.json)">L Lean</button>
   <button id="labels">labels</button><button id="reset">reset</button></div>
   </div>
 </header>
@@ -150,9 +165,11 @@ const COL = {'proved':'var(--c-proved)','proved-given':'var(--c-given)','verifie
   'classical':'var(--c-classical)','literature':'var(--c-classical)','from-memory':'var(--c-classical)','stated':'var(--c-stated)','conjecture':'var(--c-conjecture)','mixed':'var(--c-proved)'};
 const STNAME = {'proved':'proved','proved-given':'proved, given …','verified':'verified (numerics)','derivation':'derivation','heuristic':'heuristic','classical':'classical',
   'literature':'literature','from-memory':'from memory','stated':'no status given','conjecture':'conjecture','mixed':'mixed: some parts proved, some only verified or derived'};
-let data, nodes, byId, ups, downs, showGuess = true, sel = null, showLabels = false, onlyMarks = false;   // false | 'novel' | 'open'
+let data, nodes, byId, ups, downs, showGuess = true, sel = null, showLabels = false, onlyMarks = false;   // false | 'novel' | 'open' | 'lean'
 const STARPATH = r => { const R = r*0.75 + 2.6, q = R*0.45; let d = ''; for (let i = 0; i < 10; i++){ const a = -Math.PI/2 + i*Math.PI/5, rr = i % 2 ? q : R; d += (i ? 'L' : 'M') + (rr*Math.cos(a)).toFixed(2) + ',' + (rr*Math.sin(a)).toFixed(2); } return d + 'Z'; };
 const openOf = n => { if (!n.open || !n.open.length) return null; const st = n.open.map(i => data.openq[i]).filter(e => e.section === 'Open').map(e => e.status); return st.includes('gap') ? 'gap' : st.includes('open question') ? 'open' : null; };
+const leanOf = n => n.lean ? n.lean.status : null;   // 'proved' | 'partial' | 'stated'
+const LEANNAME = {'proved':'proved in Lean','partial':'partly proved in Lean','stated':'stated in Lean, proof open (sorry)'};
 const markOf = n => { if (!n.novel || !n.novel.length) return null; const st = n.novel.map(i => data.novelty[i].status); return st.includes('not found') ? 'not found' : st.includes('proposed') ? 'proposed' : st.includes('found') ? 'found' : null; };
 const svg = d3.select('#svg'), g = svg.append('g'), gLane = g.append('g'), gAxis = g.append('g').attr('class','axis'), gE = g.append('g'), gN = g.append('g');
 const tip = document.getElementById('tip'), side = document.getElementById('side'), sheet = document.getElementById('sheet');
@@ -201,6 +218,9 @@ function init(d){
   qg.append('circle').attr('r', n => Math.max(4.6, n.r*0.42)); qg.append('text').attr('font-size', n => Math.max(7, n.r*0.62).toFixed(1)).text('?');
   ng.filter(n => markOf(n) === 'not found' || markOf(n) === 'proposed').append('path').attr('class', n => 'star' + (markOf(n) === 'proposed' ? ' open' : ''))
     .attr('d', n => STARPATH(n.r)).attr('transform', n => `translate(${n.r*0.75},${-n.r*0.75})`);
+  const lg_ = ng.filter(n => leanOf(n)).append('g').attr('class', n => 'lm ' + leanOf(n)).attr('transform', n => `translate(${-n.r*0.78},${n.r*0.78})`);
+  lg_.append('rect').attr('x', n => -Math.max(4.4, n.r*0.42)).attr('y', n => -Math.max(4.4, n.r*0.42)).attr('width', n => 2*Math.max(4.4, n.r*0.42)).attr('height', n => 2*Math.max(4.4, n.r*0.42)).attr('rx', 1.6);
+  lg_.append('text').attr('font-size', n => Math.max(7, n.r*0.6).toFixed(1)).text('L');
   ng.append('text').attr('x', n => n.r + 2).attr('y', 3).text(n => shortName(n));
   svg.on('click', () => select(null));
   const want = new URLSearchParams(location.search).get('by');
@@ -209,7 +229,7 @@ function init(d){
   fit(false);
   const h = decodeURIComponent(location.hash.slice(1)); if (h && byId.has(h)) select(h, true); else overview();
   const qs = new URLSearchParams(location.search);
-  if (qs.get('marks') || h === 'not-found') setMarks('novel'); else if (qs.get('open') || h === 'open') setMarks('open');
+  if (qs.get('marks') || h === 'not-found') setMarks('novel'); else if (qs.get('open') || h === 'open') setMarks('open'); else if (qs.get('lean') || h === 'lean') setMarks('lean');
 }
 let W, X, vmin, vmax, links; const layouts = {}; let lanes = [];
 const STATUS_BANDS = [['proved','proved'],['proved-given','proved, given …'],['classical','classical, literature, from memory'],['stated','no status in the label'],
@@ -272,7 +292,7 @@ function closure(id, dir, depth){
   return seen;
 }
 function select(id, center){
-  if (onlyMarks){ onlyMarks = false; document.getElementById('marks').classList.remove('on'); document.getElementById('openm').classList.remove('on'); }
+  if (onlyMarks){ onlyMarks = false; ['marks','openm','leanm'].forEach(b => document.getElementById(b).classList.remove('on')); }
   sel = id; location.hash = id ? encodeURIComponent(id) : '';
   if (!id){ gN.selectAll('g').classed('dim', false).classed('sel', false); gE.selectAll('line').classed('hi-up', false).classed('hi-down', false).style('display', l => (!showGuess && l.guess) ? 'none' : null); updateLabels(d3.zoomTransform(svg.node()).k); overview(); return; }
   const mode = document.getElementById('mode').value, depth = +document.getElementById('depth').value;
@@ -300,9 +320,10 @@ function panel(n, up, down){
   const stressTxt = n.stress.length ? 'named in the report of round' + (n.stress.length > 1 ? 's ' : ' ') + n.stress.join(', ') : '';
   side.innerHTML = `<h2>${esc(n.kind)} ${esc(n.label)}</h2>
   ${n.superseded ? `<p class="small" style="margin:6px 0 8px;color:var(--ink)"><b>Superseded.</b> A later statement reaches the same conclusion in a better way; the label says which. It is kept for the record and should not be quoted. The colour shows its status as stated.</p>` : ''}
-  <div>${n.superseded ? '<span class="badge sup">superseded</span>' : ''}<span class="badge st" style="background:${COL[n.status]}">${esc(STNAME[n.status]||n.status)}</span>${n.inferred ? '<span class="badge" title="The label has no status; a proof follows the statement in the text">status inferred: a proof follows</span>' : ''}${n.checked ? '<span class="badge">named in a check note of the second model</span>' : ''}${stressTxt ? `<span class="badge">${esc(stressTxt)}</span>` : ''}</div>
+  <div>${n.superseded ? '<span class="badge sup">superseded</span>' : ''}<span class="badge st" style="background:${COL[n.status]}">${esc(STNAME[n.status]||n.status)}</span>${n.inferred ? '<span class="badge" title="The label has no status; a proof follows the statement in the text">status inferred: a proof follows</span>' : ''}${n.checked ? '<span class="badge">named in a check note of the second model</span>' : ''}${leanOf(n) ? `<span class="badge" style="border-color:#9be36b;color:#9be36b">${esc(LEANNAME[leanOf(n)])}</span>` : ''}${stressTxt ? `<span class="badge">${esc(stressTxt)}</span>` : ''}</div>
   ${claimsOf(n)}
   ${opensOf(n)}
+  ${leanBox(n)}
   ${isUp(n) ? `<h3>Proved later</h3><div class="muted" style="margin-bottom:4px">This ${esc(n.kind.toLowerCase())} became a theorem${n.provedBy && n.provedBy.length ? ':' : ' in ' + n.provedIn.map(v => `<a href="${data.repo}/blob/main/docs/addendum-v${v}.md" target="_blank" rel="noopener">v${v}</a>`).join(', ') + '.'}</div><div class="reflist">${(n.provedBy||[]).map(x => refChip(x)).join('')}</div>` : ''}
   ${n.proves && n.proves.length ? `<h3>Turns into a theorem</h3><div class="reflist">${n.proves.map(x => refChip(x)).join('')}</div>` : ''}
   <p class="muted" style="margin:10px 0 4px">Stated in <a href="${gh}" target="_blank" rel="noopener">addendum v${n.v}</a>${n.also.length ? ', restated or revised in ' + n.also.map(v => `<a href="${data.repo}/blob/main/docs/addendum-v${v}.md" target="_blank" rel="noopener">v${v}</a>`).join(', ') : ''}.</p>
@@ -338,6 +359,17 @@ function openBox(e){
   ${e.results.length > 1 ? `<div class="reflist" style="margin-top:6px">${e.results.map(x => refChip(x)).join('')}</div>` : ''}
   <div class="small" style="margin-top:6px"><a href="${data.repo}/blob/main/docs/open-markers.md" target="_blank" rel="noopener">all open marks</a> · <a href="${data.repo}#open-questions" target="_blank" rel="noopener">README, Open questions</a></div></div>`;
 }
+function leanBox(n){
+  if (!n.lean) return '';
+  const L = n.lean, st = L.status, src = data.repo + '/blob/main/';
+  const parts = Object.entries(L.parts || {});
+  return `<div class="lean ${st}"><b>${st === 'proved' ? 'L Proved in Lean' : st === 'partial' ? 'L Partly proved in Lean' : 'L Stated in Lean; the proof is open'}</b>
+  ${parts.length ? `<div style="margin:4px 0 2px">${parts.map(([k, v]) => `(${esc(k)}) ${esc(v === 'proved' ? 'proved' : v)}`).join(' · ')}${st === 'partial' ? '<span class="muted">; the other parts are not formalised</span>' : ''}</div>` : ''}
+  ${L.decls.map(d => `<div class="decl"><code>${esc(d.name)}</code>${d.part ? ` <span class="muted">part (${esc(d.part)})</span>` : ''} · <span style="color:${d.status === 'proved' ? '#9be36b' : '#ff8a65'}">${esc(d.status)}</span>
+    · <a href="${src}${esc(d.file)}${d.line ? '#L' + d.line : ''}" target="_blank" rel="noopener">${esc((d.file || '').replace(/^lean\//, ''))}${d.line ? ':' + d.line : ''}</a>
+    ${d.scope ? `<div class="k" style="margin-top:4px">what Lean states</div><div class="muted">${fmt(d.scope)}</div>` : ''}</div>`).join('')}
+  <div class="small" style="margin-top:8px">The status is Lean's (<code>#print axioms</code>: no <code>sorry</code>, only the standard axioms), not a label in the text. A formal statement can differ in scope from the addendum, e.g. formal power series in place of complex |q| &lt; 1: read “what Lean states”. <a href="${src}lean/lean-status.json" target="_blank" rel="noopener">lean-status.json</a> · <a href="${src}lean/README.md" target="_blank" rel="noopener">lean/README</a></div></div>`;
+}
 function opensOf(n){ return (n.open || []).map(i => openBox(data.openq[i])).join(''); }
 function claimsOf(n){ return (n.novel || []).map(i => claimBox(data.novelty[i])).join(''); }
 function weak(up, id){
@@ -356,7 +388,7 @@ function overview(){
   const top = [...nodes].sort((a, b) => b.nDown - a.nDown).slice(0, 14);
   side.innerHTML = `<h2>Results and what they rest on</h2>
   <p class="muted">Every labelled result of the addenda v${d3.min(nodes, n => n.v)}–v${d3.max(nodes, n => n.v)} is a dot, placed left to right by the addendum that states it. Top to bottom it is arranged by topic (a strand of the project, a range of addenda), by the depth of the chain below it (foundations at the bottom), or by status; choose with “Arrange by”. The layout is the same on every visit. A line joins a result to each earlier result its statement or proof cites by name. Where a theorem's label names an observation it proves (“Theorem 34 (Observation F2 of v38; proved …)”), that is not a citation: the observation is marked as proved later. Click a dot to see the chain below it (teal) and above it (pink); drag to pan, scroll or pinch to zoom. On a phone the panel slides up from the bottom; tap or drag its handle.</p>
-  <div class="stat"><span><b>${nodes.length}</b> results</span><span><b>${ne}</b> citations</span><span><b>${nodes.filter(n => n.checked).length}</b> named in a check note</span><span><b>${nodes.filter(n => n.stress.length).length}</b> in a stress report</span></div>
+  <div class="stat"><span><b>${nodes.length}</b> results</span><span><b>${ne}</b> citations</span><span><b>${nodes.filter(n => n.checked).length}</b> named in a check note</span><span><b>${nodes.filter(n => n.stress.length).length}</b> in a stress report</span><span><b>${nodes.filter(n => leanOf(n)).length}</b> formalised in Lean</span></div>
   <h3>Colour: status as labelled in the text</h3>
   <div class="legend">${Object.entries({'proved':'proved','proved-given':'proved, given other results or the literature','verified':'verified numerically (observations)','derivation':'derivation or heuristic','classical':'classical, literature, from memory','mixed':'mixed: some parts proved, some only verified or derived (half orange)','stated':'no status in the label','conjecture':'conjecture'}).map(([k, t]) => `<span class="sw" style="background:${COL[k]}"></span><span>${t} <span class="small">${(c.get(k)||0) + (k==='derivation'?(c.get('heuristic')||0):0) + (k==='classical'?(c.get('literature')||0)+(c.get('from-memory')||0):0)}</span></span>`).join('')}
   <span class="sw ring"></span><span>white ring: named in a check note of the second model</span>
@@ -365,7 +397,10 @@ function overview(){
   <span class="sw star-sw">★</span><span>not found in the literature, in the searches on record (${nodes.filter(n => markOf(n) === 'not found').length})</span>
   <span class="sw star-sw">☆</span><span>possibly new; not yet searched (${nodes.filter(n => markOf(n) === 'proposed').length})</span>
   <span class="sw q-sw">?</span><span>an open question belongs to it: a stronger form, more cases, a further term (${nodes.filter(n => openOf(n) === 'open').length})</span>
-  <span class="sw q-sw gap">?</span><span>a gap: it rests on something not proved (${nodes.filter(n => openOf(n) === 'gap').length})</span></div>
+  <span class="sw q-sw gap">?</span><span>a gap: it rests on something not proved (${nodes.filter(n => openOf(n) === 'gap').length})</span>
+  <span class="sw l-sw">L</span><span>proved in Lean, as checked by Lean (${nodes.filter(n => leanOf(n) === 'proved').length})</span>
+  <span class="sw l-sw partial">L</span><span>partly proved in Lean: some parts formalised and proved (${nodes.filter(n => leanOf(n) === 'partial').length})</span>
+  <span class="sw l-sw stated">L</span><span>stated in Lean, proof still open (${nodes.filter(n => leanOf(n) === 'stated').length})</span></div>
   <p class="small">Size: how many results cite it directly. Dashed lines: ${ng} citations of a letter label (Lemma L, Proposition M) without “of vNN”, resolved to the nearest earlier declaration.</p>
   <h3>Not found in the literature</h3>
   <p class="small" style="margin-top:0">Results we think are important if true and did not find in the literature, marked by hand in <a href="${data.repo}/blob/main/docs/novelty-markers.md" target="_blank" rel="noopener">docs/novelty-markers.md</a>. Each mark records what was searched; searches can miss things. If you know a source for one of them, please tell us.</p>
@@ -373,12 +408,15 @@ function overview(){
   <h3>Open questions on the map</h3>
   <p class="small" style="margin-top:0">Open questions and gaps that belong to a labelled result, marked by hand in <a href="${data.repo}/blob/main/docs/open-markers.md" target="_blank" rel="noopener">docs/open-markers.md</a>. The full list, with the questions that belong to no single result, is in the <a href="${data.repo}#open-questions" target="_blank" rel="noopener">README</a>.</p>
   ${(data.openq || []).filter(e => e.section === 'Open').map(e => `<div class="oq${e.status === 'gap' ? ' gap' : ''}" style="padding:7px 10px"><b>?</b> ${esc(e.title)}<div class="reflist" style="margin-top:4px">${e.results.map(x => refChip(x)).join('') || '<span class="small">no labelled result</span>'}</div></div>`).join('')}
+  <h3>Formalised in Lean</h3>
+  <p class="small" style="margin-top:0">Results with a Lean 4 formalisation in <a href="${data.repo}/tree/main/lean" target="_blank" rel="noopener">lean/</a>${data.lean && data.lean.toolchain ? ' (' + esc(data.lean.toolchain) + ')' : ''}. The status is what Lean reports, read from <a href="${data.repo}/blob/main/lean/lean-status.json" target="_blank" rel="noopener">lean-status.json</a>; the formal statement can be narrower or broader than the addendum's, as the panel of each result says.</p>
+  <div class="reflist">${nodes.filter(n => leanOf(n)).map(n => refChip(n.id)).join('') || '<span class="small">none yet</span>'}</div>
   <h3>Most cited</h3><div class="reflist">${top.map(n => refChip(n.id)).join('')}</div>
   <h3>How this is made</h3>
   <p class="small">The graph is extracted from the prose of the addenda by <a href="${data.repo}/blob/main/tools/results_graph.py" target="_blank" rel="noopener">tools/results_graph.py</a>, last run ${esc(data.built)}. It finds a citation only where a result is named (“by Theorem 89 of v88”); “the lemma above” is missed. “Named in a check note” means the label occurs in the note of the independent check, which usually but not always means it was tested; read the note. The status comes from the project's <a href="${data.repo}/blob/main/docs/status-table-v1.md" target="_blank" rel="noopener">status table</a> (generated from the addenda by psi_star/theorems/status_table.py), which reads the labels, the labels of the parts and whether a proof follows. Two additions here: a result whose parts include one that is only verified or derived is shown as mixed, and an observation that a later theorem proves is marked as proved later.</p>`;
   side.querySelectorAll('.ref').forEach(el => el.onclick = () => select(el.dataset.id, true));
 }
-function showTip(e, n){ tip.innerHTML = `<b>${esc(n.kind)} ${esc(n.label)}</b> · v${n.v}<br><span class="muted">${esc(STNAME[n.status]||'')}${n.checked ? ' · checked' : ''}${n.stress.length ? ' · stress round ' + n.stress.join(', ') : ''}</span>${markOf(n) === 'not found' ? '<br><span style="color:#ffd36b">★ not found in the literature</span>' : markOf(n) === 'proposed' ? '<br><span style="color:#ffd36b">☆ possibly new, not yet searched</span>' : ''}${openOf(n) === 'gap' ? '<br><span style="color:#ff8a65">? a gap: rests on something not proved</span>' : openOf(n) === 'open' ? '<br><span style="color:#c4a7ff">? an open question belongs to it</span>' : ''}<br>cites ${ups.get(n.id).length} · cited by ${n.nDown}`; tip.style.display = 'block'; moveTip(e); }
+function showTip(e, n){ tip.innerHTML = `<b>${esc(n.kind)} ${esc(n.label)}</b> · v${n.v}<br><span class="muted">${esc(STNAME[n.status]||'')}${n.checked ? ' · checked' : ''}${n.stress.length ? ' · stress round ' + n.stress.join(', ') : ''}</span>${markOf(n) === 'not found' ? '<br><span style="color:#ffd36b">★ not found in the literature</span>' : markOf(n) === 'proposed' ? '<br><span style="color:#ffd36b">☆ possibly new, not yet searched</span>' : ''}${openOf(n) === 'gap' ? '<br><span style="color:#ff8a65">? a gap: rests on something not proved</span>' : openOf(n) === 'open' ? '<br><span style="color:#c4a7ff">? an open question belongs to it</span>' : ''}<br>${leanOf(n) ? '<br><span style="color:#9be36b">L ' + esc(LEANNAME[leanOf(n)]) + '</span>' : ''}<br>cites ${ups.get(n.id).length} · cited by ${n.nDown}`; tip.style.display = 'block'; moveTip(e); }
 function moveTip(e){ const r = document.getElementById('graph').getBoundingClientRect(); tip.style.left = (e.clientX - r.left + 14) + 'px'; tip.style.top = (e.clientY - r.top + 12) + 'px'; }
 // Light formatting of the addenda's plain-text mathematics: ^{...} and _{...} (nested), ^X and _n, **bold**, *italic*, `code`.
 function fmt(src){
@@ -417,12 +455,13 @@ document.getElementById('mode').onchange = () => sel && select(sel);
 document.getElementById('layout').onchange = e => { arrange(e.target.value, true); setTimeout(() => fit(true), 650); };
 document.getElementById('depth').oninput = e => { document.getElementById('depthv').textContent = e.target.value >= 12 ? 'all' : e.target.value; if (sel) select(sel); };
 document.getElementById('guess').onclick = e => { showGuess = !showGuess; e.target.classList.toggle('on', showGuess); select(sel); };
-function setMarks(m){ onlyMarks = m; document.getElementById('marks').classList.toggle('on', m === 'novel'); document.getElementById('openm').classList.toggle('on', m === 'open'); applyMarks(); }
+function setMarks(m){ onlyMarks = m; document.getElementById('marks').classList.toggle('on', m === 'novel'); document.getElementById('openm').classList.toggle('on', m === 'open'); document.getElementById('leanm').classList.toggle('on', m === 'lean'); applyMarks(); }
 document.getElementById('marks').onclick = () => setMarks(onlyMarks === 'novel' ? false : 'novel');
 document.getElementById('openm').onclick = () => setMarks(onlyMarks === 'open' ? false : 'open');
+document.getElementById('leanm').onclick = () => setMarks(onlyMarks === 'lean' ? false : 'lean');
 function applyMarks(){
   if (!onlyMarks){ select(sel); return; }
-  const keep = new Set(nodes.filter(n => onlyMarks === 'open' ? openOf(n) : (markOf(n) === 'not found' || markOf(n) === 'proposed')).map(n => n.id));
+  const keep = new Set(nodes.filter(n => onlyMarks === 'open' ? openOf(n) : onlyMarks === 'lean' ? leanOf(n) : (markOf(n) === 'not found' || markOf(n) === 'proposed')).map(n => n.id));
   gN.selectAll('g').classed('dim', n => !keep.has(n.id)).classed('sel', false).filter(n => keep.has(n.id)).raise().classed('show-label', true).select('text').style('display', null);
   gE.selectAll('line').classed('hi-up', false).classed('hi-down', false).style('display', l => keep.has(l.source.id) && keep.has(l.target.id) ? null : 'none');
   sel = null; overview();
@@ -441,7 +480,7 @@ document.getElementById('q').addEventListener('keydown', e => {
   if (e.key !== 'Enter') return;
   const s = e.target.value.trim().toLowerCase().replace(/\s+/g, ' '); if (!s) return;
   const norm = x => x.toLowerCase();
-  let hit = nodes.find(n => norm(n.id) === s) || nodes.find(n => norm(n.kind + ' ' + n.label) === s) || nodes.find(n => norm(n.label) === s.replace(/^(thm|lem|cor|prop|obs|theorem|lemma|corollary|proposition|observation) /, '')) || nodes.find(n => norm(n.id).includes(s)) || nodes.find(n => norm(n.text).includes(s));
+  let hit = nodes.find(n => norm(n.id) === s) || nodes.find(n => norm(n.kind + ' ' + n.label) === s) || nodes.find(n => norm(n.label) === s.replace(/^(thm|lem|cor|prop|obs|theorem|lemma|corollary|proposition|observation) /, '')) || nodes.find(n => n.lean && n.lean.decls.some(d => norm(d.name) === s || norm(d.name).endsWith('.' + s))) || nodes.find(n => norm(n.id).includes(s)) || nodes.find(n => norm(n.text).includes(s));
   if (hit) select(hit.id, true);
 });
 </script>

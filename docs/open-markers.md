@@ -1,6 +1,6 @@
 # Open questions and gaps on the results map
 
-This file lists open questions and gaps that belong to a labelled result. They are marked with a question mark on the [results map](results-v11.html). The marks are set by hand, here; the map only reads this file (`tools/results_graph.py`). The full list of open questions, including those that belong to no single result, is in [`open-questions.md`](open-questions.md) (formerly the README section Open questions); that list stays the authority.
+This file lists open questions and gaps that belong to a labelled result. They are marked with a question mark on the [results map](results-v12.html). The marks are set by hand, here; the map only reads this file (`tools/results_graph.py`). The full list of open questions, including those that belong to no single result, is in [`open-questions.md`](open-questions.md) (formerly the README section Open questions); that list stays the authority.
 
 **Two kinds of mark.**
 - **open question**: the result is proved as stated, but a stronger form, its extension to more cases, or a further term is open. The result itself is not in doubt.

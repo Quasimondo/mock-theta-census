@@ -1,6 +1,6 @@
 # Not found in the literature
 
-This file lists results of the project that we think are important if true and that we did not find in the literature. They are marked with a star on the [results map](results-v11.html). The marks are set by hand, here; the map only reads this file (`tools/results_graph.py`).
+This file lists results of the project that we think are important if true and that we did not find in the literature. They are marked with a star on the [results map](results-v12.html). The marks are set by hand, here; the map only reads this file (`tools/results_graph.py`).
 
 A mark records the state of our search, not a claim of priority. Searches by AI models miss things, and so do people. If you know a source for one of these results, or for a special case of it, please open an issue or write to Mario Klingemann. We will record it here, with the reference, and move the entry to the section "Found".
 
