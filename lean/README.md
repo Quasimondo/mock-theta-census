@@ -28,3 +28,23 @@ lake build           # also compiles RogersRamanujan (~1 min, no prebuilt cache)
 ```
 
 The toolchain and Mathlib version are pinned in `lean-toolchain` and `lake-manifest.json`.
+
+## Status of the formalisation (for the results viewer)
+
+[`lean-status.json`](lean-status.json) lists every result of the addenda that has a Lean
+formalisation, with its status as checked by Lean. It is generated, never edited by hand:
+
+```bash
+python3 lean/tools/lean_status.py          # from the repository root: build, check axioms, write
+python3 lean/tools/lean_status.py --check  # exit 1 if the file is out of date
+```
+
+A Lean declaration is linked to a result by a tag on its own line in its docstring,
+`[formalises: v42 Theorem 32]` for the whole statement or `[formalises: v42 Theorem 32 (a)]`
+for a part (`vN` is the addendum that states the result). The status comes from
+`#print axioms`, not from the tag: a declaration is `proved` only if Lean reports nothing
+beyond `propext`, `Classical.choice`, `Quot.sound`; a `sorry` anywhere underneath makes it
+`sorry`. Per result, `status` is `proved` (the whole statement), `partial` (some parts) or
+`stated` (only statements with `sorry`). `id` is the id of the result in
+`docs/results-graph.json`. A formal statement can differ in scope from the addendum (formal
+power series instead of complex `|q| < 1`); `scope` and the Lean file say how.

@@ -228,7 +228,9 @@ lemma partialT_succ (p y : F) (n : ℕ) :
   ring
 
 /-- **Theorem 32 (d)** (v42): `𝒯_y(ζ) − c·𝒯_y(ζ′) = H(ζ′)` with `ζ′ = ζq^{1/2}`,
-`c = ζ·y·q^{−1/4}`. -/
+`c = ζ·y·q^{−1/4}`.
+
+[formalises: v42 Theorem 32 (d)] -/
 theorem theorem32_d (p y : F) (hp : p ≠ 0) :
     calT p y - C (y * p⁻¹) * X * rescale (p ^ 2) (calT p y) = rescale (p ^ 2) (nahmH p) := by
   ext n
@@ -295,7 +297,9 @@ lemma sum_antidiagonal_snd {M : Type*} [AddCommMonoid M] (N : ℕ) (g : ℕ × �
   rw [mem_range] at hk
   congr 2; omega
 
-/-- **Theorem 32 (c)** (v42): `H(ζ)·H(−ζ′) + H(ζ′)·H(−ζ) = 2`, `ζ′ = ζq^{1/2}`. -/
+/-- **Theorem 32 (c)** (v42): `H(ζ)·H(−ζ′) + H(ζ′)·H(−ζ) = 2`, `ζ′ = ζq^{1/2}`.
+
+[formalises: v42 Theorem 32 (c)] -/
 theorem theorem32_c (p : F) (hp : p ≠ 0) (hq : ∀ m, (p ^ 4; p ^ 4)_m ≠ 0) :
     nahmH p * rescale (-1) (rescale (p ^ 2) (nahmH p)) +
         rescale (p ^ 2) (nahmH p) * rescale (-1) (nahmH p) = C 2 := by
@@ -343,7 +347,9 @@ theorem theorem32_c (p : F) (hp : p ≠ 0) (hq : ∀ m, (p ^ 4; p ^ 4)_m ≠ 0) 
 /-! ## Theorem 32 (a) -/
 
 /-- **Theorem 32 (a)** (v42): `𝔉(z, y; q) = ½·[H(−ζ)·𝒯_y(ζ) + H(ζ)·𝒯_y(−ζ)]` for
-`z = −ζ²y/q`, stated without the `½`. -/
+`z = −ζ²y/q`, stated without the `½`.
+
+[formalises: v42 Theorem 32 (a)] -/
 theorem theorem32_a (p y : F) (hp : p ≠ 0) (hq : ∀ m, (p ^ 4; p ^ 4)_m ≠ 0) :
     C 2 * famZeta p y = rescale (-1) (nahmH p) * calT p y + nahmH p * rescale (-1) (calT p y) := by
   ext N
@@ -382,7 +388,9 @@ lemma rescale_C' (a c : F) : rescale a (C c) = C c := by
 
 /-- **Theorem 32 (b)** (v42): `H(ζ′)·𝔉(z, y; q) + c·H(ζ)·𝔉(zq, y; q) = 𝒯_y(ζ)`, with
 `ζ′ = ζq^{1/2}`, `c = ζ·y·q^{−1/4}` and `z = −ζ²y/q` (so `zq` is the value at `ζ′`).
-As in v42 it follows from (a) at `ζ` and `ζ′`, (d) at `ζ` and `−ζ`, and (c). -/
+As in v42 it follows from (a) at `ζ` and `ζ′`, (d) at `ζ` and `−ζ`, and (c).
+
+[formalises: v42 Theorem 32 (b)] -/
 theorem theorem32_b (p y : F) (hp : p ≠ 0) (hq : ∀ m, (p ^ 4; p ^ 4)_m ≠ 0) (h2 : (2 : F) ≠ 0) :
     rescale (p ^ 2) (nahmH p) * famZeta p y +
         C (y * p⁻¹) * X * nahmH p * rescale (p ^ 2) (famZeta p y) = calT p y := by
@@ -400,5 +408,19 @@ theorem theorem32_b (p y : F) (hp : p ≠ 0) (hq : ∀ m, (p ^ 4; p ^ 4)_m ≠ 0
   linear_combination rescale (p ^ 2) (nahmH p) * ha + C y * C p⁻¹ * X * nahmH p * ha' +
     calT p y * hc - nahmH p * rescale (-1) (rescale (p ^ 2) (nahmH p)) * hd +
     nahmH p * rescale (p ^ 2) (nahmH p) * hdm
+
+/-! ## The whole statement -/
+
+/-- **Theorem 32** (v42), all four parts, as identities of formal power series in `ζ`.
+
+[formalises: v42 Theorem 32] -/
+theorem theorem32 (p y : F) (hp : p ≠ 0) (hq : ∀ m, (p ^ 4; p ^ 4)_m ≠ 0) (h2 : (2 : F) ≠ 0) :
+    C 2 * famZeta p y = rescale (-1) (nahmH p) * calT p y + nahmH p * rescale (-1) (calT p y) ∧
+    rescale (p ^ 2) (nahmH p) * famZeta p y +
+        C (y * p⁻¹) * X * nahmH p * rescale (p ^ 2) (famZeta p y) = calT p y ∧
+    nahmH p * rescale (-1) (rescale (p ^ 2) (nahmH p)) +
+        rescale (p ^ 2) (nahmH p) * rescale (-1) (nahmH p) = C 2 ∧
+    calT p y - C (y * p⁻¹) * X * rescale (p ^ 2) (calT p y) = rescale (p ^ 2) (nahmH p) :=
+  ⟨theorem32_a p y hp hq, theorem32_b p y hp hq h2, theorem32_c p hp hq, theorem32_d p y hp⟩
 
 end MockTheta
