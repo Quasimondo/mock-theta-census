@@ -158,6 +158,7 @@ theorem propositionH :
     (∀ G₁ G₂, IsLawSol σ M N G₁ → IsLawSol σ M N G₂ →
       (∀ x, (G₁ - G₂) x = M x • (G₁ - G₂) (σ x)) ∧
         ∀ x, (G₁ - G₂) x = (M x * M (σ x)) • (G₁ - G₂) x) ∧
+    (∀ G D, IsLawSol σ M N G → (∀ x, D x = M x • D (σ x)) → IsLawSol σ M N (G + D)) ∧
     ((∀ x, M x * M (σ x) = -1) →
       IsLawSol σ M N (fun x ↦ (1 / 2 : 𝕜) • (N x + M x • N (σ x))) ∧
       ∀ G, IsLawSol σ M N G → G = fun x ↦ (1 / 2 : 𝕜) • (N x + M x • N (σ x))) ∧
@@ -166,6 +167,7 @@ theorem propositionH :
       ((∀ x, N x + M x • N (σ x) = 0) → IsLawSol σ M N fun x ↦ (1 / 2 : 𝕜) • N x)) :=
   ⟨fun _ hG ↦ propH_i σ hσ M N hG, propH_ii (𝕜 := 𝕜) σ hσ M N,
     propH_ii_sol (𝕜 := 𝕜) σ hσ M N, fun _ _ h₁ h₂ ↦ propH_iii σ hσ M N h₁ h₂,
+    fun _ _ hG hD ↦ propH_iii' σ M N hG hD,
     fun hE ↦ propH_iv_neg (𝕜 := 𝕜) σ hσ M N two_ne_zero hE,
     fun hE ↦ propH_iv_pos (𝕜 := 𝕜) σ hσ M N two_ne_zero hE⟩
 

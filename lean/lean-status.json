@@ -154,7 +154,7 @@
      "part": "i",
      "status": "proved",
      "file": "lean/MockTheta/Law.lean",
-     "line": 195,
+     "line": 197,
      "scope": "**Proposition X (i)** (v38): `c(τ)·c(−1/τ) = +1` for `Im τ > 0` and `−1` for `Im τ < 0`."
     },
     {
@@ -162,7 +162,7 @@
      "part": "ii",
      "status": "proved",
      "file": "lean/MockTheta/Law.lean",
-     "line": 267,
+     "line": 269,
      "scope": "**Proposition X (ii)** (v38): above the axis, if the law `G = c·𝒮·G′ + N` (`𝒮² = 1`) has a solution then `N + c·𝒮·N′ = 0`, and every `D = c·𝒮·D′` can be added to a solution."
     },
     {
@@ -170,7 +170,7 @@
      "part": "iii",
      "status": "proved",
      "file": "lean/MockTheta/Law.lean",
-     "line": 294,
+     "line": 296,
      "scope": "**Proposition X (iii)** (v38): below the axis the law `G = c·𝒮·G′ + N` (`𝒮² = 1`) has exactly one solution, `G = ½·(N + c·𝒮·N′)`."
     },
     {
@@ -178,7 +178,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Law.lean",
-     "line": 314,
+     "line": 316,
      "scope": "**Proposition X** (v38), (i)–(iii) together."
     }
    ]
@@ -363,7 +363,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Law.lean",
-     "line": 329,
+     "line": 331,
      "scope": "**Lemma P70** (v93): on the lower half-plane, `g(x) = x⁻¹·N·g(−1/x) + ψ(x)` with `N² = 1` gives `2·g(x) = ψ(x) + x⁻¹·N·ψ(−1/x)`; in particular `ψ = 0` forces `g = 0`."
     }
    ]
