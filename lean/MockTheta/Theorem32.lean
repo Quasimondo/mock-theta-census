@@ -1,6 +1,7 @@
 module
 
 public import MockTheta.Basic
+public import Mathlib.RingTheory.PowerSeries.Basic
 import Mathlib.Tactic
 
 /-!
@@ -131,5 +132,194 @@ theorem sum_e32 {q : F} (y : F) (hq0 : q ≠ 0) (hq : ∀ m, (q; q)_m ≠ 0) (n 
   rw [hexp, ← hsplit]
   field_simp
   ring
+
+/-- `C(k, 2)·2 = k(k − 1)`, as integers. -/
+lemma choose_two_mul_two (k : ℕ) : ((k.choose 2 : ℕ) : ℤ) * 2 = k * (k - 1) := by
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    rw [Nat.choose_succ_succ, Nat.choose_one_right]
+    push_cast
+    linear_combination ih
+
+/-- `(−1)^{N−k} = (−1)^N·(−1)^k` for `k ≤ N`. -/
+lemma neg_one_pow_sub {R : Type*} [Ring R] {N k : ℕ} (h : k ≤ N) :
+    (-1 : R) ^ (N - k) = (-1) ^ N * (-1) ^ k := by
+  conv_rhs => rw [← Nat.sub_add_cancel h, pow_add, mul_assoc, ← pow_add, ← two_mul, pow_mul,
+    neg_one_sq, one_pow, mul_one]
+
+/-! ## The series
+
+Power series in `ζ` over a field `F`; `p` plays the role of `q^{1/4}`, so `q = p⁴`. -/
+
+open PowerSeries
+
+/-- `H(ζ) = Σ ζᵐ q^{m²/4}/(q;q)ₘ`, with `q = p⁴`. -/
+noncomputable def nahmH (p : F) : F⟦X⟧ :=
+  PowerSeries.mk fun m ↦ p ^ (m ^ 2) / (p ^ 4; p ^ 4)_m
+
+/-- `(y^n·Tₙ(y))` with `Tₙ(y) = Σ_{j≤n} (q/y)ʲ/(q;q)ⱼ`, written without division by `y`. -/
+def partialT (p y : F) (n : ℕ) : F :=
+  ∑ j ∈ range (n + 1), y ^ (n - j) * (p ^ 4) ^ j / (p ^ 4; p ^ 4)_j
+
+/-- `𝒯_y(ζ) = Σ (ζy)ⁿ q^{n(n−2)/4} Tₙ(y)`, with `q = p⁴`; the factor `q^{n(n−2)/4} = p^{n(n−2)}`
+is written `p^{n²}/(p²)ⁿ` (see `zpow_calT`). -/
+noncomputable def calT (p y : F) : F⟦X⟧ :=
+  PowerSeries.mk fun n ↦ p ^ (n ^ 2) / (p ^ 2) ^ n * partialT p y n
+
+/-- The factor in `calT` is `p^{n(n−2)}`. -/
+lemma zpow_calT {p : F} (hp : p ≠ 0) (n : ℕ) :
+    p ^ (n ^ 2) / (p ^ 2) ^ n = p ^ ((n : ℤ) * (n - 2)) := by
+  rw [← pow_mul, ← zpow_natCast, ← zpow_natCast, ← zpow_sub₀ hp]
+  congr 1
+  push_cast
+  ring
+
+/-- The family `𝔉(z, y; q) = Σ zⁿ q^{n(n+1)/2} (y;q)ₙ` as a power series in `z`, `q = p⁴`. -/
+noncomputable def fam (p y : F) : F⟦X⟧ :=
+  PowerSeries.mk fun n ↦ (p ^ 4) ^ ((n + 1).choose 2) * (y; p ^ 4)_n
+
+/-- `𝔉(z, y; q)` at `z = −ζ²y/q`, as a power series in `ζ` (see `coeff_famZeta`). -/
+noncomputable def famZeta (p y : F) : F⟦X⟧ :=
+  PowerSeries.mk fun N ↦
+    if Even N then (-1) ^ (N / 2) * y ^ (N / 2) * (p ^ 4) ^ ((N / 2).choose 2) * (y; p ^ 4)_(N / 2)
+    else 0
+
+/-- `famZeta` is `fam` at `z = −ζ²y/q`: its coefficient of `ζ^{2n}` is `(−y/q)ⁿ` times the
+coefficient of `zⁿ` of `fam`, and its odd coefficients vanish. -/
+lemma coeff_famZeta (p y : F) (hp : p ≠ 0) (n : ℕ) :
+    coeff (2 * n) (famZeta p y) = (-y / p ^ 4) ^ n * coeff n (fam p y) ∧
+      coeff (2 * n + 1) (famZeta p y) = 0 := by
+  refine ⟨?_, by simp [famZeta]⟩
+  have h4 : p ^ 4 ≠ 0 := pow_ne_zero _ hp
+  have hc : (n + 1).choose 2 = n.choose 2 + n := by
+    rw [Nat.choose_succ_succ', Nat.choose_one_right, add_comm]
+  simp only [famZeta, fam, coeff_mk, even_two_mul, ite_true, Nat.mul_div_cancel_left _ two_pos]
+  rw [hc, pow_add, div_pow, neg_pow y]
+  field_simp
+
+/-! ## Theorem 32 (d) -/
+
+lemma partialT_succ (p y : F) (n : ℕ) :
+    partialT p y (n + 1) = y * partialT p y n + (p ^ 4) ^ (n + 1) / (p ^ 4; p ^ 4)_(n + 1) := by
+  unfold partialT
+  rw [sum_range_succ _ (n + 1), Nat.sub_self, pow_zero, one_mul, mul_sum]
+  congr 1
+  refine sum_congr rfl fun j hj ↦ ?_
+  rw [mem_range] at hj
+  rw [show n + 1 - j = n - j + 1 by omega, pow_succ]
+  ring
+
+/-- **Theorem 32 (d)** (v42): `𝒯_y(ζ) − c·𝒯_y(ζ′) = H(ζ′)` with `ζ′ = ζq^{1/2}`,
+`c = ζ·y·q^{−1/4}`. -/
+theorem theorem32_d (p y : F) (hp : p ≠ 0) :
+    calT p y - C (y * p⁻¹) * X * rescale (p ^ 2) (calT p y) = rescale (p ^ 2) (nahmH p) := by
+  ext n
+  rcases n with _ | n
+  · simp [calT, nahmH, partialT]
+  rw [map_sub, mul_comm (C _), mul_assoc, coeff_succ_X_mul, coeff_C_mul, coeff_rescale,
+    coeff_rescale]
+  simp only [calT, nahmH, coeff_mk, partialT_succ]
+  have h4 := pow_ne_zero 4 hp
+  field_simp
+  ring
+
+/-! ## Theorem 32 (c) -/
+
+/-- **The finite identity behind Theorem 32 (c)**: the coefficient of `ζ^{2n}`, which is
+`q^{n²}/(q;q)_{2n}·(q^{1−n}; q)_{2n}`, so `0` for `n ≥ 1` (this replaces the limit
+`V_j → 2` of v42 by the factor `1 − q⁰`). -/
+theorem sum_c32 {q : F} (hq0 : q ≠ 0) (hq : ∀ m, (q; q)_m ≠ 0) (n : ℕ) :
+    ∑ k ∈ range (2 * n + 1), (-1) ^ k * q ^ (e32 n k + k) / ((q; q)_k * (q; q)_(2 * n - k)) =
+      if n = 0 then 1 else 0 := by
+  rcases Nat.eq_zero_or_pos n with rfl | hn
+  · simp [e32]
+  rw [if_neg hn.ne']
+  have key : ∀ k ∈ range (2 * n + 1),
+      (-1) ^ k * q ^ (e32 n k + k) / ((q; q)_k * (q; q)_(2 * n - k)) =
+        q ^ (n ^ 2) / (q; q)_(2 * n) *
+          (qChoose q (2 * n) k * (-(q ^ (-((n - 1 : ℕ) : ℤ)))) ^ k * q ^ k.choose 2) := by
+    intro k hk
+    rw [mem_range] at hk
+    rw [qChoose_eq_div hq (by omega)]
+    have hpow : q ^ (e32 n k + k) = q ^ (n ^ 2) * ((q ^ (-((n - 1 : ℕ) : ℤ))) ^ k * q ^ k.choose 2) := by
+      rw [← zpow_natCast (q ^ _), ← zpow_mul, ← zpow_natCast q (k.choose 2),
+        ← zpow_natCast q (n ^ 2), ← zpow_add₀ hq0, ← zpow_add₀ hq0]
+      congr 1
+      unfold e32
+      push_cast [Nat.cast_sub (show 1 ≤ n from hn)]
+      ring
+    have h1 := hq k
+    have h2 := hq (2 * n - k)
+    have h3 := hq (2 * n)
+    rw [hpow, neg_pow]
+    field_simp
+    ring
+  rw [sum_congr rfl key, ← mul_sum, ← qPochhammer_eq_sum_qChoose,
+    qPochhammer_zpow_neg_eq_zero hq0 (by omega), mul_zero]
+
+/-- The powers of `p` in the coefficients of `H·𝒯` and `H·H` are powers of `q = p⁴`. -/
+lemma p_pow_bridge {p : F} (hp : p ≠ 0) {n k : ℕ} (hk : k ≤ 2 * n) :
+    p ^ ((2 * n - k) ^ 2) * (p ^ (k ^ 2) / (p ^ 2) ^ k) = (p ^ 4) ^ e32 n k := by
+  rw [← pow_mul, mul_div_assoc', ← pow_add, ← zpow_natCast, ← zpow_natCast p (2 * k),
+    ← zpow_sub₀ hp, ← zpow_natCast p 4, ← zpow_mul]
+  congr 1
+  have := choose_two_mul_two k
+  unfold e32
+  push_cast [Nat.cast_sub hk]
+  linear_combination (-2) * this
+
+/-- Splitting a sum over the antidiagonal of `N` as a sum over the second index. -/
+lemma sum_antidiagonal_snd {M : Type*} [AddCommMonoid M] (N : ℕ) (g : ℕ × ℕ → M) :
+    ∑ x ∈ Finset.antidiagonal N, g x = ∑ k ∈ range (N + 1), g (N - k, k) := by
+  rw [Finset.Nat.sum_antidiagonal_eq_sum_range_succ_mk, ← sum_range_reflect]
+  refine sum_congr rfl fun k hk ↦ ?_
+  rw [mem_range] at hk
+  congr 2; omega
+
+/-- **Theorem 32 (c)** (v42): `H(ζ)·H(−ζ′) + H(ζ′)·H(−ζ) = 2`, `ζ′ = ζq^{1/2}`. -/
+theorem theorem32_c (p : F) (hp : p ≠ 0) (hq : ∀ m, (p ^ 4; p ^ 4)_m ≠ 0) :
+    nahmH p * rescale (-1) (rescale (p ^ 2) (nahmH p)) +
+        rescale (p ^ 2) (nahmH p) * rescale (-1) (nahmH p) = C 2 := by
+  ext N
+  rw [map_add, coeff_mul, coeff_mul, ← sum_add_distrib, sum_antidiagonal_snd, coeff_C]
+  simp only [coeff_rescale, nahmH, coeff_mk]
+  set t : ℕ → F := fun k ↦
+    (-1) ^ k * (p ^ (k ^ 2) / (p ^ 4; p ^ 4)_k) * (p ^ ((N - k) ^ 2) / (p ^ 4; p ^ 4)_(N - k)) *
+      (p ^ 2) ^ k with ht
+  have h1 : ∀ k ∈ range (N + 1),
+      p ^ ((N - k) ^ 2) / (p ^ 4; p ^ 4)_(N - k) *
+          ((-1) ^ k * ((p ^ 2) ^ k * (p ^ (k ^ 2) / (p ^ 4; p ^ 4)_k))) +
+        (p ^ 2) ^ (N - k) * (p ^ ((N - k) ^ 2) / (p ^ 4; p ^ 4)_(N - k)) *
+          ((-1) ^ k * (p ^ (k ^ 2) / (p ^ 4; p ^ 4)_k)) =
+      t k + (-1) ^ N * t (N - k) := by
+    intro k hk
+    rw [mem_range] at hk
+    simp only [ht, show N - (N - k) = k by omega, neg_one_pow_sub (R := F) (show k ≤ N by omega)]
+    have : ((-1 : F) ^ N) ^ 2 = 1 := by rw [← pow_mul, mul_comm, pow_mul, neg_one_sq, one_pow]
+    linear_combination -((p ^ 2) ^ (N - k) * (p ^ ((N - k) ^ 2) / (p ^ 4; p ^ 4)_(N - k)) *
+      ((-1) ^ k * (p ^ (k ^ 2) / (p ^ 4; p ^ 4)_k))) * this
+  have hr : ∑ k ∈ range (N + 1), t (N - k) = ∑ k ∈ range (N + 1), t k := by
+    simpa using sum_range_reflect t (N + 1)
+  rw [sum_congr rfl h1, sum_add_distrib, ← mul_sum, hr]
+  obtain ⟨n, rfl | rfl⟩ := Nat.even_or_odd' N
+  · -- `N = 2n`: twice the sum of `sum_c32`
+    rw [pow_mul, neg_one_sq, one_pow, one_mul, ← two_mul]
+    have h4 : p ^ 4 ≠ 0 := pow_ne_zero 4 hp
+    have hterm : ∀ k ∈ range (2 * n + 1), t k =
+        (-1) ^ k * (p ^ 4) ^ (e32 n k + k) / ((p ^ 4; p ^ 4)_k * (p ^ 4; p ^ 4)_(2 * n - k)) := by
+      intro k hk
+      rw [mem_range] at hk
+      rw [zpow_add₀ h4, zpow_natCast, ← p_pow_bridge hp (by omega : k ≤ 2 * n)]
+      have := hq k
+      have := hq (2 * n - k)
+      simp only [ht]
+      field_simp
+      ring
+    rw [sum_congr rfl hterm, sum_c32 h4 hq n]
+    split_ifs <;> first | (exfalso; omega) | norm_num
+  · -- `N = 2n + 1`: the two halves cancel
+    rw [pow_succ, pow_mul, neg_one_sq, one_pow]
+    simp
 
 end MockTheta
