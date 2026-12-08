@@ -61,6 +61,11 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
 | Lemma P47 (v78), first statement | `MockTheta.lemmaP47` | Power series in `z` over any commutative ring; the general form for every `y` is `fam_functional_eq`. The second statement (the series `O` in `1/z`) is not done. |
 | Proposition C1 (v29) | `MockTheta.propositionC1` | In any commutative ring with a ring endomorphism `σ` for `z ↦ zq`: the proof uses only `L·h = 0`, `L·F = 1`, so it covers the bilateral series `B`. |
 | Proposition C2 (i) (v29) | `MockTheta.propositionC2_i` | Algebra; parts (ii)–(iv) (bilateral series, Rogers' false theta identity) are not done. |
+| Proposition H (v39), all parts | `MockTheta.propositionH` in `MockTheta/Law.lean` | For any involution `σ` of any set (not only `τ ↦ −1/τ` on a half-plane), `M` with values in any algebra over a field of characteristic 0 acting on a vector space. |
+| Proposition X (v38), all parts | `MockTheta.propositionX` | (i) with the principal branch of `τ^{−1/2}`; (ii), (iii) from Proposition H (E = ±1), for any matrix `𝒮` with `𝒮² = 1`. |
+| Lemma P70 (v93) | `MockTheta.lemmaP70` | From Proposition H (E = −1). |
+| Lemma W (v33), one step | `MockTheta.lemmaW_v33` in `MockTheta/Words.lean` | All claims of the step, including positivity and the two moduli (as matrix identities). The iterated word is not done. |
+| Lemma W2 (v37), one step | `MockTheta.lemmaW2` | All claims of the step. The iterated word and the positivity for its partial products are not done. |
 
 ## Order
 

@@ -64,6 +64,155 @@
    ]
   },
   {
+   "id": "Lemma W (v33)",
+   "v": 33,
+   "kind": "Lemma",
+   "label": "W",
+   "status": "partial",
+   "parts": {
+    "one step": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.lemmaW_v33",
+     "part": "one step",
+     "status": "proved",
+     "file": "lean/MockTheta/Words.lean",
+     "line": 108,
+     "scope": "**Lemma W** (v33). Let `g = (a b; c d) ∈ Γ₀(2)` (`ad − bc = 1`, `c` even) with `c > 0`. Put `n = ⌊a/c⌋ + 1`, `c₁ = nc − a`, `d₁ = nd − b`, `m = ⌈c/(2c₁)⌉`, `c₂ = 2mc₁ − c`, `d₂ = 2md₁ − d`, `g′ = (c₁ d₁; c₂ d₂)`. Then `0 < c₁ < c`, `m ≥ 1`, `0 ≤ c₂ < c`, `c₂` is even, `det g′ = 1` (so `g′ ∈ Γ₀(2)`), `g = Tⁿ·Σ_m·g′` and `T^{−n}·g = (−c₁, −d₁; c, d)` (the two moduli); if `c₂ = 0` then `g′ = T^{d₁}`; and for real `x`, `cx + d > 0` implies `c₁x + d₁ > 0` and `c₂x + d₂ > 0`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma W2",
+   "v": 37,
+   "kind": "Lemma",
+   "label": "W2",
+   "status": "partial",
+   "parts": {
+    "one step": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.lemmaW2",
+     "part": "one step",
+     "status": "proved",
+     "file": "lean/MockTheta/Words.lean",
+     "line": 51,
+     "scope": "**Lemma W2** (v37). Let `g = (A B; C D) ∈ SL₂(ℤ)` with `C > 0`, `n = ⌈A/C⌉` and `g′ = (C, D; nC − A, nD − B)`. Then `g = Tⁿ·S·g′`, `det g′ = 1`, `0 ≤ nC − A < C`, both rows of `g′` are positive linear forms for `x > −D/C`, and if `nC − A = 0` then `C = 1` and `g′ = T^D`."
+    }
+   ]
+  },
+  {
+   "id": "Proposition X (v38)",
+   "v": 38,
+   "kind": "Proposition",
+   "label": "X",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.propositionX_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/Law.lean",
+     "line": 195,
+     "scope": "**Proposition X (i)** (v38): `c(τ)·c(−1/τ) = +1` for `Im τ > 0` and `−1` for `Im τ < 0`."
+    },
+    {
+     "name": "MockTheta.propositionX_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/Law.lean",
+     "line": 267,
+     "scope": "**Proposition X (ii)** (v38): above the axis, if the law `G = c·𝒮·G′ + N` (`𝒮² = 1`) has a solution then `N + c·𝒮·N′ = 0`, and every `D = c·𝒮·D′` can be added to a solution."
+    },
+    {
+     "name": "MockTheta.propositionX_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/Law.lean",
+     "line": 294,
+     "scope": "**Proposition X (iii)** (v38): below the axis the law `G = c·𝒮·G′ + N` (`𝒮² = 1`) has exactly one solution, `G = ½·(N + c·𝒮·N′)`."
+    },
+    {
+     "name": "MockTheta.propositionX",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Law.lean",
+     "line": 314,
+     "scope": "**Proposition X** (v38), (i)–(iii) together."
+    }
+   ]
+  },
+  {
+   "id": "Proposition H (v39)",
+   "v": 39,
+   "kind": "Proposition",
+   "label": "H",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved",
+    "iv": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.propH_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/Law.lean",
+     "line": 57,
+     "scope": "**Proposition H (i)** (v39): every solution satisfies `(1 − E)·G = N + M·N′`, `E = M·M′`."
+    },
+    {
+     "name": "MockTheta.propH_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/Law.lean",
+     "line": 71,
+     "scope": "**Proposition H (iii)** (v39): two solutions differ by a `D` with `D = M·D′`, and every such `D` satisfies `D = E·D`; conversely, adding such a `D` to a solution gives a solution."
+    },
+    {
+     "name": "MockTheta.propH_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/Law.lean",
+     "line": 104,
+     "scope": "**Proposition H (ii)** (v39): when `E² = 1`, a solution exists if and only if `(1 + E)·(N + M·N′) = 0`, and then `G_c` is one."
+    },
+    {
+     "name": "MockTheta.propH_iv_neg",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/Law.lean",
+     "line": 114,
+     "scope": "**Proposition H (iv)** (v39), `E = −1`: the solution exists and is unique, `G = ½(N + M·N′)`."
+    },
+    {
+     "name": "MockTheta.propH_iv_pos",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/Law.lean",
+     "line": 131,
+     "scope": "**Proposition H (iv)** (v39), `E = +1`: a solution exists if and only if `N + M·N′ = 0`, and then `½N` is one."
+    },
+    {
+     "name": "MockTheta.propositionH",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Law.lean",
+     "line": 151,
+     "scope": "**Proposition H** (v39), (i)–(iv) together, for a law `G = N + M·G′` under an involution."
+    }
+   ]
+  },
+  {
    "id": "Theorem 31",
    "v": 41,
    "kind": "Theorem",
@@ -164,6 +313,24 @@
      "file": "lean/MockTheta/Stage1.lean",
      "line": 57,
      "scope": "Lemma P47 of v78 in its own notation: `F(z) = 1 + zq·F(zq) + zq²·F(zq²)` for `F(z) = 𝔉(z, −q; q) = Σ zⁿ q^{n(n+1)/2} (−q;q)ₙ`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P70",
+   "v": 93,
+   "kind": "Lemma",
+   "label": "P70",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.lemmaP70",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Law.lean",
+     "line": 329,
+     "scope": "**Lemma P70** (v93): on the lower half-plane, `g(x) = x⁻¹·N·g(−1/x) + ψ(x)` with `N² = 1` gives `2·g(x) = ψ(x) + x⁻¹·N·ψ(−1/x)`; in particular `ψ = 0` forces `g = 0`."
     }
    ]
   }
