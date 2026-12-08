@@ -719,6 +719,42 @@
    ]
   },
   {
+   "id": "Lemma P82",
+   "v": 104,
+   "kind": "Lemma",
+   "label": "P82",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V107.lemmaP82",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/SchurForms.lean",
+     "line": 409,
+     "scope": "**Lemma P82** (v104): for `i ≥ 0`, (E1) `a_{2i} = qⁱ·Σ_j q^{10j²+2j}([2i; i−5j] − [2i; i−5j−1])`, (E2) `b_{2i} = qⁱ·Σ_j q^{10j²+6j}([2i; i−5j−1] − [2i; i−5j−2])`, (O1) `a_{2i+1} = q^{i+2}·Σ_j q^{10j²+8j}([2i+1; i−5j−1] − [2i+1; i−5j−2])`, (O2) `b_{2i+1} = qⁱ·Σ_j q^{10j²+4j}([2i+1; i−5j] − [2i+1; i−5j−1])`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P84",
+   "v": 105,
+   "kind": "Lemma",
+   "label": "P84",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V107.lemmaP84",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/SchurForms.lean",
+     "line": 239,
+     "scope": "**Lemma P84** (v105): for `i ≥ 0`, sums over `n ∈ ℤ`, (E1′) `e_{2i} = Σ_n (q^{10n²−3n}[2i; i−5n] − q^{10n²+7n+1}[2i; i−5n−1])`, (E2′) `D_{2i} = Σ_n (q^{10n²+n}[2i; i−5n−1] − q^{10n²+11n+3}[2i; i−5n−2])`, (O1′) `e_{2i+1} = Σ_n (q^{10n²−3n}[2i+1; i−5n+2] − q^{10n²+7n+1}[2i+1; i−5n−2])`, (O2′) `D_{2i+1} = Σ_n (q^{10n²+n}[2i+1; i−5n+1] − q^{10n²+11n+3}[2i+1; i−5n−3])`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P87",
    "v": 107,
    "kind": "Lemma",
