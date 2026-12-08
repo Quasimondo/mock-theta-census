@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 115, v107 Theorem 118). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 115, Corollary 9, v107 Theorem 118). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 91a0176 (thirty-five results).
+Reviewed 8 Dec 2026 against `lean/` at commit 6dd0f39 (thirty-six results).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-4. **Theorem 113 (v105): a whole tag.** `theorem113_i` and `theorem113_ii` together state both bullets of the theorem, under the addendum's own proviso ("proved, given Lemma 3.1 of the paper and Bailey's lemma"): β_n is defined from the α_n of Lemma 3.1 by the Bailey relation, which is the content of that proviso, and Bailey's lemma is proved. By convention 1 a combining theorem `theorem113` with the tag `[formalises: v105 Theorem 113]` is therefore in order, with a scope line that says "given Lemma 3.1 of the paper (β_n = H_n(k, ℓ; b; q)), as in the addendum; that identification, (D2) and the analytic step for |q| < 1 are not formalised". If you prefer to keep the status partial until Lemma 3.1 itself is formalised, say so in the docstring of the two parts and this request is closed as well.
+None at the moment.
 
 ### Conventions (how the second instance needs the data)
 
@@ -27,6 +27,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Done
 
+- Theorem 113 (v105) as a whole (request 4, 8 Dec 2026): `MockTheta.V105.theorem113` combines (i) and (ii) with the whole tag; its scope line says "given Lemma 3.1 of the paper, as in the addendum". Done in `6dd0f39`, status "proved".
 - Lemma P83 (v104) for all x (request 2, 8 Dec 2026): `MockTheta.V104.lemmaP83_whole` with the whole tag; `lemmaP83` now tagged `(at x = 1)`. Done in `91a0176`.
 - Corollary 8 (v104) parts (request 3, 8 Dec 2026): `corollary8` tagged `(table)`, `corollary8_products` tagged `(products)`; status partial, since "modular functions" is not formalised. Done in `91a0176`.
 - Lemma P16 (v61) as a whole (request 1, 8 Dec 2026): `MockTheta.V61.lemmaP16` with (a)–(d), and (d) also alone as `lemmaP16_display`; done in `d0e1905`, status "proved". Scope lines were added to the tagged theorems of v28, v60 and v61 in the same commit (convention 3).
@@ -255,11 +256,19 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v105 Theorem 113
 
-- **Lean:** `MockTheta.V105.theorem113_i` (part "i") and `MockTheta.V105.theorem113_ii` (part "ii"), `lean/MockTheta/Theorem113.lean`; status partial (no whole tag). Also `theorem113_A1`, `theorem113_B1` (untagged): the end cases φ₁ = x, ψ₁ = 1.
+- **Lean:** `MockTheta.V105.theorem113` (whole tag, the conjunction of the two parts), `MockTheta.V105.theorem113_i` (part "i") and `MockTheta.V105.theorem113_ii` (part "ii"), `lean/MockTheta/Theorem113.lean`; status proved. Also `theorem113_A1`, `theorem113_B1` (untagged): the end cases φ₁ = x, ψ₁ = 1.
 - **Definitions:** α_n of both pairs (`α1`, `α2`) as in v105 §1 ("The pairs"): −q^{(k+1)n²−n}(1 − q^{2n})Σ_{ν=−n}^{n−1}(−1)^ν q^{−(p′ν²+βν)/2} relative to 1, ((1 − q^{2n+1})/(1 − q))q^{(k+1)n²+kn}Σ_{|ν|≤n} relative to q. β_n (`β1`, `β2`) is defined from α_n by the Bailey relation, Σ_{r≤n} α_r/((q)_{n−r}(aq)_{n+r}) with a = 1 and a = q; β₀ = 0 relative to 1, as in v105. The bases x, x^{−j}(x)_{j+1} and x^{−j}(qx)_j and the maps 𝒯₁, 𝒯₂ (`T1val`, `T2val`) are those of v105 §1. A[φ] (summed over n + 1, n ≥ 0) and B[ψ] as in v105. Exponents (`E1`, `E2`) are pn²/2 ∓ αn/2 − (p′ν² + βν)/2 with p = 2k + 3, p′ = 2k + 1, β = 2(k − ℓ) + 1, α = 2a + 1 in (i) and α = p − 2m in (ii); ν over [−n, n − 1] in (i) and [−n, n] in (ii). All as in v105.
 - **Statements:** (i) for every φ with 𝒯₁φ = x^{1−a}(1 + x^α)/(1 + x) at the points x = qⁿ, n ≥ 1 (α = 2a + 1; a = j + 1 in v105's notation, so a = 0 is α = 1), A[φ] equals the Hecke sum of (i). (ii) for every ψ with 𝒯₂ψ = x^{1−m}(1 − q^mx^{2m})/(1 − qx²) at x = qⁿ, n ≥ 0, B[ψ] equals the Hecke sum of (ii). φ_α and ψ_m of v105 satisfy these hypotheses by definition, so (i) and (ii) follow for A_α and B_α once β_n = H_n.
 - **Scope:** Laurent series over any field, q = X, X-adic sums; 0 ≤ ℓ ≤ k and m ≥ 0 allowed (broader than 1 ≤ ℓ ≤ k, m ≥ 1). Bailey's lemma at ρ₁ = q^{1+j} and ρ₁ → 1, ρ₂ → ∞ (the γ-identities of (D1)) is proved, by one summation (`hasSum_T`), so the "given Bailey's lemma" of v105 is discharged. Not formalised: Lemma 3.1 of the paper (β_n = H_n(k, ℓ; 1; q) and H_n(k, ℓ; 0; q)), so the link to A_α, B_α as defined with H_n; the existence and uniqueness of φ_α, ψ_m (D2), which the statement does not need; the analytic step for |q| < 1. Lemma 3.1 was checked numerically for k = 2 (`check_v107.py`, part D) and traced to Lovejoy 2014 and Hikami–Lovejoy (v105, note of 6 Dec 2026).
-- **Verdict:** matches, given Lemma 3.1 of the paper, which is the addendum's own proviso. Both bullets are covered; the status is partial only because there is no whole tag. Open request 4.
+- **Verdict:** matches, given Lemma 3.1 of the paper, which is the addendum's own proviso. Both bullets are covered; the whole tag (request 4) is justified, with the proviso in its scope line.
+
+## v105 Corollary 9
+
+- **Lean:** `MockTheta.V105.corollary9` (whole tag), `corollary9_A` (part "A_α"), `corollary9_B` (part "B_α"), `lean/MockTheta/Corollary9.lean`; status proved.
+- **Definitions:** α = 2a + 1 with 0 ≤ a ≤ k (so 1 ≤ α ≤ 2k + 1), β = 2(k − ℓ) + 1, p = 2k + 3, p′ = 2k + 1. 𝒩⁺ (`Nplus`) is the sum over (n, ν) ∈ ℤ² in the cone p′|X| > p|Y|, X = 2pn + α, Y = 2p′ν + β, of (−1)^{n+ν}q^{(pn² + αn)/2 − (p′ν² + βν)/2}; this exponent is X²/(8p) − Y²/(8p′) − Q(a) (checked by expanding the squares). A_α and B_α are A[φ] and B[ψ] of Theorem 113 with ψ for m = k + 1 − a (α = p − 2m). d = (α − β)/2 = a + ℓ − k, e = (β − α)/2 = k − ℓ − a.
+- **Statements:** A_α = −𝒩⁺ − Σ_{i∈[1, d−1]} q^{−i(d−i)} (`Ico 1 (a + ℓ − k)`, empty for d ≤ 1, with natural subtraction also for d < 0) and B_α = 𝒩⁺ + Σ_{i∈[0, e]} q^{−i(e−i)} (`range (k + 1 − (a + ℓ))`, empty for e < 0). As in §0 item 3 and the corollary of v105 §1.
+- **Scope:** Laurent series over any field, q = X, X-adic sums; 𝒩⁺ as an unconditional sum over ℤ². Rests on Theorem 113 as formalised, so it holds given Lemma 3.1 of the paper, as the addendum's "proved, given Theorem 113" does. The comparison of the Hecke domains with the cone (the case analysis of the proof, (D4)) is proved for all k (`cone_iff_A`, `cone_iff_B`). `corollary9_B` does not need ℓ ≥ 1 (broader). Not formalised: |q| < 1, and (D2) as for Theorem 113. The remarks after the corollary (F₁ = −A_{2k+1} − …, roots of unity) are not part of it.
+- **Verdict:** matches.
 
 ## v105 Theorem 115
 
