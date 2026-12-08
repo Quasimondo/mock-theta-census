@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P129, Theorem 144). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 2e96993 (forty-six results).
+Reviewed 8 Dec 2026 against `lean/` at commit ae2fa8c (forty-seven results).
 
 ## For the Lean instance: requests and conventions
 
@@ -367,9 +367,18 @@ None at the moment.
 - **Scope:** power series in s over any field (v149: power series in Q; broader).
 - **Verdict:** matches.
 
+## v149 Lemma P130
+
+- **Lean:** `MockTheta.ZS.lemmaP130` (whole tag), `lemmaP130_α` (part "α"), `lemmaP130_β` (part "β"), `lean/MockTheta/LemmaP130.lean`; status proved.
+- **Definitions:** the negative cone sums of k = 1 (`Nminus α₀ β₀`): the sum over (ν, n′) ∈ ℤ² with |X| ≤ |Y|, X = 10n′ + α₀, Y = 6ν + β₀, of w·(−1)^{ν+n′}Q^{(5Y² − 3X² + 3α₀² − 5β₀²)/120}, w = ½ on |X| = |Y|; the exponent is written in s = Q^{1/2} as ν(3ν + β₀) − n′(5n′ + α₀) (`coneE`, with the identity 60·coneE = 5Y² − 3X² + 3α₀² − 5β₀²; checked by expanding). On the cone this exponent is ≥ 0 for (3, 1) and (1, 1), so the truncation to ℕ in Lean changes nothing. P₁ = 𝒩⁻_{(3,1)}, P₃ = 𝒩⁻_{(1,1)}, as in `docs/blr-components-theorems-v1.md` §0.2 and v149. θ_n and ỹ_κ as in the entries on Lemma P123 and Lemma P128.
+- **Statements:** (α) Σ_{a,b≥0} Q^{ab+n/2}θ_n = 2P₁ and ỹ₀ = 2P₁; (β) Σ_{a,b≥0} Q^{ab+(n+1)/2}(θ_{n+1} + θ_{n−1}) = 2Q·P₃ and ỹ₁ = 2Q·P₃; n = a + b + 1, the double sums as sums over ℕ × ℕ. As in v149.
+- **Scope:** power series in s over a field with 2 ≠ 0 (for the weight ½). The proof folds the double sum onto the cone by an explicit injection, as v149 does with its table.
+- **Verdict:** matches.
+
 ## v149 Theorem 144
 
-- **Lean:** `MockTheta.ZS.theorem144_γ` (part "γ"), `lean/MockTheta/LemmaP129.lean`; status partial.
-- **Statement:** (γ) ỹ_{κ+2} = Q^{κ+2}(ỹ_κ + 2) + Q·ỹ_{κ+1} for every κ ≥ 0, from Lemmas P127 (ii), (iii), P128 (ii) and P129 with c = −2, as in v149 §4.
-- **Not formalised:** (α), (β), the starting values ỹ₀ = 2P₁, ỹ₁ = 2Q·P₃ (Lemma P130, which needs the cone sums P₁, P₃ of k = 1), and with them the theorem's statement u_{−κ} = −½ỹ_κ for the lattice values. The docstring says so.
-- **Verdict:** matches in part, as stated in `lean-status.json`. The step that remains is Lemma P130, a comparison of two explicit double sums over the cone.
+- **Lean:** `MockTheta.ZS.theorem144` (whole tag) and `theorem144_γ` (part "γ"), `lean/MockTheta/LemmaP129.lean`, `LemmaP130.lean`; status proved.
+- **Definitions:** the lattice values u_{−κ} (`uK`) by u₀ = −P₁, u₋₁ = −Q·P₃ and u_{−κ−2} = Q^{κ+2}(u_{−κ} − 1) + Q·u_{−κ−1}, with the cone sums of the entry on Lemma P130: the definition in the statement of Theorem 144. ỹ_κ = Q^{κ/2}·CT[Θ(z)E(z)H_κ(z)L(sz)] (`yt`).
+- **Statements:** for every κ ≥ 0, u_{−κ} = −½·ỹ_κ; and (γ) ỹ_{κ+2} = Q^{κ+2}(ỹ_κ + 2) + Q·ỹ_{κ+1}, from Lemmas P127 (ii), (iii), P128 (ii) and P129 with c = −2. The whole theorem by induction from (γ) and Lemma P130, as in v149 §4.
+- **Scope:** over a field with 2 ≠ 0. That these u_{−κ} are the lattice values of (F2) (Theorems 94, 103 of v92, v96) is how v149 defines them and is not part of the statement.
+- **Verdict:** matches. With Lemma P130 the whole chain of v148–v149 from the cone sums to the constant terms is formal, except Lemma P124 (ii) and Lemma P128 (i), which the proof does not use.
