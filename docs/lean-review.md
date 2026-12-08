@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v78). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104, v105, v107) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 83eb6ba (twenty-one results).
+Reviewed 8 Dec 2026 against `lean/` at commit 4e03b56 (twenty-eight results).
 
 ## For the Lean instance: requests and conventions
 
@@ -32,10 +32,10 @@ None at the moment.
 
 ## v28 Proposition N
 
-- **Lean:** `MockTheta.PropN.propN_N1`, `propN_N2` (`lean/MockTheta/PropN.lean`), proved; `lean-status.json`: partial, (N1) and (N2).
-- **Definitions:** M = (−q;q)∞, θ₄ = (q;q)∞/(−q;q)∞, f_s* = Σ (−1)ⁿq^{n²+sn}/(−q;q)ₙ, R_s = Σ (−1)ⁿq^{n²+sn}/(q;q)ₙ for s = 0, 1, Q_s(n, k) = n² + sn + nk + k(k+1)/2: as in v28 §2 (and θ₄ = Σ(−1)ⁿq^{n²} by Gauss).
-- **Statements:** (N1) M·f_s* = Σ_{n,k≥0} (−1)ⁿq^{Q_s(n,k)}/(q;q)ₖ and (N2) M·θ₄·R_s = Σ_{n,k≥0} (−1)^{n+k}q^{Q_s(n,k)}/(q;q)ₖ, for both s: the four identities of (N1), (N2). The double sums are unordered sums over ℕ × ℕ in the X-adic topology.
-- **Not formalised:** (N3) (it needs the identities (I), (II) of v2), (N4) with n over ℤ, (N5).
+- **Lean:** `MockTheta.PropN.propN_N1`, `propN_N2` (`lean/MockTheta/PropN.lean`), `propN_N4`, `propN_N5` (`lean/MockTheta/PropN45.lean`), proved; `lean-status.json`: partial, (N1), (N2), (N4), (N5).
+- **Definitions:** M = (−q;q)∞, θ₄ = (q;q)∞/(−q;q)∞ (with θ₄ = Σ(−1)ⁿq^{n²} proved, Gauss), f_s* = Σ (−1)ⁿq^{n²+sn}/(−q;q)ₙ, R_s = Σ (−1)ⁿq^{n²+sn}/(q;q)ₙ, Q_s(n, k) = n² + sn + nk + k(k+1)/2, ψ₁* = Σ (−1)ⁿq^{n(n+1)/2}(−q;q)ₙ: as in v28 §2 and v2.
+- **Statements:** (N1) M·f_s* = Σ_{n,k≥0} (−1)ⁿq^{Q_s}/(q;q)ₖ and (N2) M·θ₄·R_s = Σ_{n,k≥0} (−1)^{n+k}q^{Q_s}/(q;q)ₖ for s = 0, 1; (N4) with n over ℤ, −θ₄·Σ(−1)ᵐq^{m²+m}/(q;q)_{2m+1} for Q₁ and +θ₄·Σ(−1)ᵐq^{m²+m}/(q;q)_{2m} for Q₀; (N5) ψ₁* = (q²;q²)∞·Σ_{n,j≥0} (−1)ⁿq^{n(n+1)/2+2nj+2j}/((q;q)ₙ(q²;q²)ⱼ). Signs and exponents as in v28. The double sums are unordered sums (over ℤ × ℕ for (N4)) in the X-adic topology.
+- **Not formalised:** (N3) (it needs the identities (I), (II) of v2).
 - **Verdict:** matches in part, as recorded.
 
 ## v29 Proposition C1
@@ -160,14 +160,35 @@ None at the moment.
 - **Statement:** ν₀ = (Q;Q²)∞·h_e, ν₁ = (Q;Q²)∞·Q^{−1/4}h′_o, and 𝐧 = (ν₀, −Qν₁) = (Q;Q²)∞·U₊. As in v73. The core identity is proved for any Q with v(Q) ≤ exp(−1), broader than needed.
 - **Verdict:** matches.
 
+## v73 Lemma P38
+
+- **Lean:** `MockTheta.V73.lemmaP38` (`lean/MockTheta/LemmaP38.lean`), proved.
+- **Definitions:** N_i[g] = Σ (−1)ʲQ^{j²+ij}g_j/(Q;Q)_j, ν_i = N_i[1], α_n, β_n the partial sums of v73 (`wS Q ε n` = Σ_{m<n} εᵐQ^{−m(m+1)/2}, so `wS Q (−1) n` = α_{n−1}, `wS Q 1 n` = β_{n−1}, with α₋₁ = β₋₁ = 0), Υ_i = N_i[β_{j+i−1}], Ψ_i = N_i[α_{j+i−1}], Λ, 𝒮: as in v73.
+- **Statements:** (i) L(ν) = 0, L(Υ) = 0, L(Ψ)_i = −2(−1)ⁱQ^{−i(i+1)/2}(−Q;Q)∞ with L(Y)_i = Y_i − Y_{i+1} + Q^{i+1}Y_{i+2}; (ii) the three limits, stated as explicit X-adic error bounds that imply them (the limits for Υ and Ψ written at I + 1: Q^{I(I+1)/2}Υ_{I+1} → (Q;Q)∞, Q^{I(I+1)/2}Ψ_{I+1} → (−1)^I(−Q;Q)∞, the addendum's statements shifted by one); (iii) the three Casoratians. As in v73.
+- **Scope:** any base Q with v(Q) = exp(−d), d > 0 (broader than Q = P⁴); the O(n|Q|ⁿ) estimates of the addendum's analytic proof are replaced by the formal bounds.
+- **Verdict:** matches.
+
+## v73 Lemma P39
+
+- **Lean:** `MockTheta.V73.lemmaP39` (`lean/MockTheta/LemmaP39.lean`), proved.
+- **Statement:** 𝔨 = −(−Q;Q)∞·Λ, ν₀Ψ₁ − ν₁Ψ₀ = (−Q;Q)∞ − 2𝔨, and, with 2 ≠ 0, = 2Y for Y = −𝔨 + ½(−Q;Q)∞ of v72. As in v73, with 𝔨 of Lemma P36 and ν, Ψ, Λ of Lemma P38 at Q = P⁴.
+- **Verdict:** matches.
+
+## v76 Theorem 72
+
+- **Lean:** `MockTheta.V76.theorem72_a_nu` ("(a, second statement)") and `theorem72_b_nu` ("(b, for ν)") (`lean/MockTheta/Theorem72.lean`), proved; `lean-status.json`: partial.
+- **Definitions:** ν_i = Σ_j (−1)ʲq^{j²+ij}/(q;q)_j for every i ∈ ℤ (`nuZ`; for i < 0 the first terms have negative exponents), 1/(q;q)_n = 0 for n < 0 (`invPoch`): as in v76.
+- **Statements:** for every i ∈ ℤ, ν_i = (q;q²)∞·q^{−i(i−1)/2}·Σ_{k∈ℤ} (−1)ᵏq^{k²+k}/(q;q)_{i+2k}, and L(ν)_i = 0. As in v76 (a), second statement, and (b) for ν. The proof is different: by the recurrence and Lemma P37 at i = 0, 1, not by the generating function.
+- **Not formalised:** the generating function of (a) (Σ zⁱq^{i(i−1)/2}ν_i = (q/z;q)∞·j(−z;q)), everything for Υ ((b) for Υ, (c), (d)), and so Proposition U of v73, which is (d) at i = 0, 1.
+- **Verdict:** matches in part, as recorded.
+
 ## v78 Lemma P47
 
-- **Lean:** `MockTheta.lemmaP47` (tag "(F)"), proved; `lean-status.json`: partial.
-- **Definitions:** F(z) = 𝔉(z, −q; q) = Σ zⁿ q^{n(n+1)/2}(−q;q)ₙ (`famQ q (-q)`): the F of v78 (from v75). zq·F(zq) is `C q * X * rescale q`, zq²·F(zq²) is `C (q^2) * X * rescale (q^2)`.
-- **Statement:** the first statement of the lemma, F(z) = 1 + zq·F(zq) + zq²·F(zq²), as an identity of power series in z over any commutative ring. It is derived from the functional equation of the whole family, 𝔉(z) = 1 + zq·𝔉(zq) − zqy·𝔉(zq²), at y = −q.
-- **Scope:** for complex |q| < 1, F is entire in z, so the statement "for all z" follows.
-- **Not formalised:** the second statement (the same equation for O(z) = −F̌(1/z)/(2z), a series in 1/z) and that F − O solves the homogeneous equation.
-- **Verdict:** matches in part, as recorded.
+- **Lean:** `MockTheta.lemmaP47_whole` (the whole lemma) with `lemmaP47` ("(F)") and `lemmaP47_O` (`lean/MockTheta/Stage1.lean`), proved.
+- **Definitions:** F(z) = Σ zⁿq^{n(n+1)/2}(−q;q)ₙ, F̌(v) = Σ vⁿq^{n²+n}/(−q;q)ₙ, O(z) = −F̌(1/z)/(2z) as a power series in w = 1/z (`otherHalf` = −½·w·F̌(w)), zq^k·O(zq^k) = −½F̌(w/q^k) (`otherHalfShift`); F − O through its coefficients over ℤ (`bilatCoeff`: q^{n(n+1)/2}(−q;q)ₙ at zⁿ, n ≥ 0, and ½q^{m²+m}/(−q;q)_m at z^{−m−1}), since the bilateral sum is not an element of a ring of formal series. Checked against v75, v78.
+- **Statements:** F(z) = 1 + zq·F(zq) + zq²·F(zq²); O(z) = 1 + zq·O(zq) + zq²·O(zq²); the coefficients a_n of F − O satisfy a_n = qⁿ(1 + qⁿ)a_{n−1} for every n ∈ ℤ, which is the homogeneous equation coefficient by coefficient. As in v78.
+- **Scope:** for O and F − O the hypotheses q ≠ 0, (−q;q)ₙ ≠ 0 and 2 ≠ 0 are explicit; the statement for complex |q| < 1 and all z (z ≠ 0 for O) follows by convergence (F entire in z, F̌ entire in 1/z), not formalised.
+- **Verdict:** matches.
 
 ## v92 Lemma P68
 
@@ -185,4 +206,33 @@ None at the moment.
 
 - **Lean:** `MockTheta.lemmaP70`, proved.
 - **Statement:** N a constant complex matrix with N² = 1, g and ψ vector-valued functions on the lower half-plane with g(x) = x⁻¹·N·g(−1/x) + ψ(x): then 2g(x) = ψ(x) + x⁻¹·N·ψ(−1/x), and ψ = 0 forces g = 0. As in v93 (the case E = −1 of Proposition H, since x⁻¹·(−1/x)⁻¹ = −1).
+- **Verdict:** matches.
+
+## v104 Lemma P82
+
+- **Lean:** `MockTheta.V107.lemmaP82` (`lean/MockTheta/SchurForms.lean`), proved.
+- **Definitions:** e_κ, D_κ by y_{κ+2} = y_{κ+1} + q^κy_κ with (e₀, e₁) = (1, 0), (D₀, D₁) = (0, 1) (`ySeq`); a_κ = q^κe_κ (`aSeq`), b_κ = q^{κ−1}D_κ (`bSeq`, b₀ = 0); [L; c] the Gaussian binomial, 0 unless 0 ≤ c ≤ L (`gb`). Lean takes a_κ, b_κ as defined by these formulas, which is v104's identification ("so a_κ = Q^κe_κ, b_κ = Q^{κ−1}D_κ"); that v103's a_κ, b_κ (the coefficients in u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ) satisfy the same recurrence with these initial values is not formalised (one line in v103).
+- **Statements:** (E1), (E2), (O1), (O2) for every i ≥ 0, sums over j ∈ ℤ. As in v104.
+- **Scope:** polynomial identities in a field with q ≠ 0; the version in ℤ[q] (take K = ℚ(q)) is not formalised. Proved from Lemma P88, as in v104.
+- **Verdict:** matches.
+
+## v105 Lemma P84
+
+- **Lean:** `MockTheta.V107.lemmaP84` (`lean/MockTheta/SchurForms.lean`), proved.
+- **Statements:** (E1′), (E2′), (O1′), (O2′) for every i ≥ 0, with e_κ, D_κ as in Lemma P82, sums over n ∈ ℤ. Exponents and the indices of the Gaussian binomials as in v105.
+- **Scope:** as Lemma P82.
+- **Verdict:** matches.
+
+## v107 Lemma P87
+
+- **Lean:** `MockTheta.V107.lemmaP87` with `lemmaP87_a`, `lemmaP87_R00`, `_R01`, `_R10`, `_R11` (`lean/MockTheta/Schur.lean`), proved.
+- **Statements:** (a) P(N) = Σ_λ (−1)^λ q^{λ(3λ+1)/2}[N; ⌊(N − 3λ)/2⌋] = 1 for N ≥ 0 (integer division ⌊·/2⌋ is Lean's `Int` division, which rounds down for the divisor 2); (b) (R00), (R01), (R10), (R11) for j ≥ 0, exponents and indices as in v107 §1.
+- **Scope:** polynomial identities in a field with q ≠ 0 (ℤ[q] not formalised).
+- **Verdict:** matches.
+
+## v107 Lemma P88
+
+- **Lean:** `MockTheta.V107.lemmaP88` (`lean/MockTheta/Schur.lean`), proved.
+- **Statement:** D_{κ+1} = Σ_n (−1)ⁿq^{n(5n+1)/2}[κ; ⌊(κ − 5n)/2⌋] and e_{κ+1} = Σ_n (−1)ⁿq^{n(5n−3)/2}[κ; ⌊(κ − 5n)/2⌋ + 1] for κ ≥ 0, that is Schur's identities for κ ≥ 1 with the index shifted by one; the exponent n(5n−3)/2 written as n(5n+1)/2 − 2n.
+- **Scope:** as Lemma P87.
 - **Verdict:** matches.
