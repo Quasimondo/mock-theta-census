@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 50 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 54 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -77,6 +77,9 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | The phase of q^E at a root computed as ζ^{⌊Q⌋}·ζ^{⌊(dm+en)/2⌋}: when both halves are odd it is off by ζ^{−1}. At q = −1 the affected terms vanished in the limit, so only ζ = i showed it | v174 | take the phase from the whole integer exponent, and test at a root where every residue class counts |
 | Python's float π inside an mpmath expression: the check of an identity at 10⁻²⁰ failed at 10⁻¹⁶ | v176 | in mpmath tests take every constant from mpmath (`mp.pi`), or set the tolerance from the float input |
 | PARI's `polroots` returned about 38 correct digits where 120 were assumed; a residual test at 10⁻⁸⁰ discarded every solution | v183 | pattern C: measure the accuracy a library delivers; polish roots with Newton at the working precision |
+| Saddles of volume 0 came out with Re λ ≈ 10⁻⁶² and passed the test `Re λ > 0`: the list of saddles of positive volume had a third member, and the leading terms a part of relative size 10⁻¹² | v184 | pattern C: an exact zero arrives as rounding noise; compare with a threshold from the working precision |
+| A Richardson extrapolation in t of a series at a root of odd order (t = 0.004 … 0.001) assumed the linear regime; the distance to the limit fell only by 2.5 per factor 4 there | v184 | pattern D: measure the order of the approach (the quotients of successive distances) before extrapolating |
+| Single values of a remainder left after subtracting a fitted smooth part (Z of Observation M69, T/(4Ψ°V°) of M71) compared with the table at 0.01: they move by 0.1 to 0.4 when the fit has 6 or 8 coefficients | v185, v186 | pattern D: vary the fit first and take the spread as the tolerance; only the means are stable |
 
 ### 5. Conventions and reading (patterns B, E)
 
@@ -93,7 +96,8 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | "One more stays free" (of a module modulo generators) read as a count of members, not of dimensions | v175 | a statement about what relations leave free is a rank: compare dimensions |
 | The errors of a table compared as relative errors, where the table gives absolute ones | v176 | read the column's convention before setting a tolerance |
 | A lemma that bounds a quantity from above tested as "stays constant"; and a smallest constant taken over all functions of a case where the text meant those of one theorem | v180 | pattern E: write down the claim's direction (bound, equality, order) and its set before the assert |
-| A tolerance set at the printed value ("within 1.5·10⁻⁵") failed by the last unit (1.52·10⁻⁵) | v179 | a printed bound carries half a unit of its last digit |
+| λ − λ♭ = −πiK tested as (λ − λ♭)/πi = K: the sign of the claim was dropped in the assert | v184 | pattern E: copy the claim's formula with its signs into the assert |
+| A tolerance set at the printed value ("within 1.5·10⁻⁵") failed by the last unit (1.52·10⁻⁵); again in v184 ("to 1·10⁻¹⁰", difference 1.0·10⁻¹⁰) | v179, v184 | a printed bound carries half a unit of its last digit |
 | The same number field counted twice because PARI printed its polynomial in different variables (y, T); and SnapPy's `name()` of a closed census manifold without its Dehn filling (m003 for m003(−3,1)) | v183 | pattern E: bring every object to one canonical form (variable x, then polredabs; `str(M)`) before comparing or counting |
 
 ### 6. Tools and the repository (pattern F)

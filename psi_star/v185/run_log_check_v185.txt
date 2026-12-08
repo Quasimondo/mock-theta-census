@@ -1,0 +1,60 @@
+Part 1. Lemma P179 for all saddles
+     48 saddles (all volumes), every (d, e) of each class
+   [ok] 48 saddles
+   [ok] (a) rho' = 1 - rho
+   [ok] (b) (m', n') = -(m, n) - A rho - (A - 1) rho_bar
+   [ok] (c) lam - lam_flat = -pi i K, K = a + 2b + c + 2m + 2n - rho_bar1 - rho_bar2 an integer
+   [ok] (d) G = 4 (-1)^(rho1+rho2) G_flat
+   [1 s]
+Part 2. Lemma P180
+   [ok] (a) T_sigma(-1-n1, -1-n2) = (-1)^(rho1+rho2) q^K (summand of Omega_flat) at q = 0.37 + 0.21i (1728 terms, all 48 saddles)
+   [ok] N_sigma(eta) from the continued products = (-1)^(rho1+rho2) eta^K Omega_flat(eta) (140 cases: 8 functions, saddles of volume >= 0, h <= 9)
+   [ok] (b) 4 X e^{lam_flat X} G_flat Omega_flat(eta) = X e^{lam X} G N_sigma(eta)
+     d3711, saddle (-2, -1): K = -2  N(1) = (1.0 + 0.0j)  N(e(1/3)) = (-3.5 - 0.8660254038j)
+   [ok] d3711: K = -2, N(1) = 1, N(e(1/3)) = (-7 - sqrt(-3))/2
+   [7 s]
+Part 3. Observation M67 (F_sigma in the disc)
+     eta = 1: F - 1: t = 0.04: (0.1997 + 0.0j); t = 0.02: (0.08251 + 0.0j); t = 0.01: (0.04058 + 0.0j); t = 0.005: (0.02015 + 0.0j)
+   [ok] eta = 1: F(e^{-t}) - N(1) = 0.1997, 0.0825, 0.0406, 0.0202 at t = 0.04 ... 0.005 (halving)
+     eta = e(1/3), t = 0.0025: F - N = (-0.133 - 0.04626j)  (143 terms per variable, 384 bits)
+     eta = e(1/3), t = 0.00125: F - N = (-0.06369 - 0.02279j)  (240 terms per variable, 475 bits)
+     eta = e(1/3), t = 0.000625: F - N = (-0.03204 - 0.01139j)  (425 terms per variable, 653 bits)
+     linear extrapolation from the last two: 0.000383
+   [ok] eta = e(1/3): F - N = -0.1330 - 0.0463i, -0.0637 - 0.0228i, -0.0320 - 0.0114i; extrapolated to 4e-4
+     eta = e(1/2): F(eta) = (1.0 + 0.0j); F(eta e^-t) - F(eta), t = 0.01 ... 0.0000390625: (-0.123 - 2.61e-85j), (-0.037 - 3.85e-85j), (-0.00979 - 4.36e-85j), (-0.00249 - 4.51e-85j), (-0.000624 - 4.55e-85j)
+     eta = e(1/4): F(eta) = (-1.0 + 2.0j); F(eta e^-t) - F(eta), t = 0.01 ... 0.0000390625: (0.431 - 0.621j), (0.167 - 0.241j), (0.0499 - 0.0719j), (0.0132 - 0.019j), (0.00334 - 0.00482j)
+     eta = e(1/6): F(eta) = (-0.5 - 0.8660254038j); F(eta e^-t) - F(eta), t = 0.01 ... 0.0000390625: (0.255 + 0.74j), (0.12 + 0.352j), (0.0406 + 0.12j), (0.0113 + 0.0336j), (0.00292 + 0.00867j)
+   [ok] even order: F(-1) = 1, F(i) = -1 + 2i, F(e(1/6)) = e(-1/3); the differences of the text at t = 0.01 and 0.0000390625; linear in t at the end (quotient 1/4)
+     d4201, saddle (-3, -3), rho = (1, 1) : N(1) = (1.0 + 0.0j) ; F(e^-t) - 1 at t = 0.04 ... 0.005: 0.1739, 0.1252, 0.06138, 0.03035
+   [ok] d4201: N(1) = 1, F(e^{-t}) - 1 = 0.174, 0.125, 0.061, 0.030
+   [9 s]
+Part 4. Observation M68 (the partner at e(-1/N))
+     N = (160, 320, 640): 2 pi c = 1.015019, beta = 0.99156
+     N = (161, 321, 641): 2 pi c = 1.015018, beta = 0.9916
+   [ok] 2 pi c = 1.015019 / 1.015018 and beta = 0.99156 / 0.9916 (even / odd N)
+   [ok] the rate is within 8e-5 of the volume 1.0149416 of the regular ideal tetrahedron
+   [9 s]
+Part 5. Lemma P181, the exponent i pi/3, Observation M69
+   [ok] Lemma P181 (a) as a power series in q (to q^100) with polynomial coefficients in z (z^0 ... z^12)
+   [ok] Lemma P181 (b): d437 = E - U V0 to q^100
+   [ok] the saddle x = -1/2 (l = -log 2 - i pi, m = -1/2) has the exponent i pi/3 exactly (50 digits)
+     zero-volume saddles of the class (1, -1, 3; -, +): [('(-0.5 - 0.5j)', '(0.0 + 1.0j)', '(1.4583333 + 0.0j)'), ('(-0.5 + 0.5j)', '(0.0 - 1.0j)', '(0.45833333 + 0.0j)')]
+   [ok] remark 1: the zero-volume saddles of the class are ((-1 +- i)/2, -+i) with exponents 11 pi i/24 and 35 pi i/24
+     all saddles of the odd form of this class (x1, x2, on a real line?): [('(-0.5 - 0.5j)', '(0.0 + 1.0j)', False), ('(-0.5 + 0.5j)', '(0.0 - 1.0j)', False)]
+     d437 smooth part: c1 = (1.97555 - 1.84511j)  c2 = (-8.6058 - 18.971j)
+   [ok] d437: smooth part 1 + (1.9755 - 1.8451i)/N + (-8.60 - 18.94i)/N^2 + ... (c2 to 0.05: the fit gives -18.97i)
+     d437 N even: 40: (-1.531 - 1.32j) (1.275); 48: (-1.314 - 1.524j) (1.269); 56: (-1.502 - 1.341j) (1.27); 64: (-1.332 - 1.512j) (1.271); 72: (-1.494 - 1.335j) (1.264); 80: (-1.336 - 1.509j) (1.271); 88: (-1.491 - 1.347j) (1.267); 96: (-1.338 - 1.487j) (1.262)
+     d437 N odd: 41: (0.5665 + 0.5461j) (0.4962); 49: (0.3817 + 0.3949j) (0.3464); 57: (0.5389 + 0.5452j) (0.4834); 65: (0.402 + 0.4069j) (0.3608); 73: (0.5316 + 0.5253j) (0.4714); 81: (0.4069 + 0.4234j) (0.3703); 89: (0.5286 + 0.5218j) (0.4685); 97: (0.4074 + 0.4173j) (0.3678)
+     means: (-1.417 - 1.422j) (0.4705 + 0.4726j)  largest difference from the table: 0.071
+   [ok] d437: Z as in the table within 0.1 (the single values depend on the smooth fit at that level), means within 0.01 of -1.423 - 1.420i and 0.477 + 0.471i
+   [ok] d437: means within 0.012 of -2 e^{i pi/4} and (2/3) e^{i pi/4}; single values within 0.16 and 0.13
+     with 7 fitted coefficients in place of 6: Z(40) = (-1.529 - 1.324j), Z(41) = (0.5636 + 0.5497j), means (-1.417 - 1.422j) (0.4705 + 0.473j)
+   [ok]   the means with 7 coefficients stay within 0.02 of -2 e^(i pi/4), (2/3) e^(i pi/4) (single values move by up to 0.1)
+     with 8 fitted coefficients in place of 6: Z(40) = (-1.535 - 1.41j), Z(41) = (0.5535 + 0.6266j), means (-1.417 - 1.43j) (0.4687 + 0.4797j)
+   [ok]   the means with 8 coefficients stay within 0.02 of -2 e^(i pi/4), (2/3) e^(i pi/4) (single values move by up to 0.1)
+   [ok] d437: Z at even N is about -3 times Z at odd N (means; 0.05)
+     d457 scaled remainders: 1.32, 1.56, 1.35, 1.53, 1.37, 1.53, 1.37, 1.52, 0.421, 0.556, 0.431, 0.534, 0.445, 0.53, 0.444, 0.527  means of Z: (1.399 + 1.411j) (-0.4675 - 0.4752j)
+     largest difference from the listed scaled remainders: 0.053
+   [ok] d457: scaled remainders as listed within 0.06 (fit-dependent), means of Z within 0.01 of 1.406 + 1.410i and -0.475 - 0.475i
+   [74 s]
+all checks passed: True   (26 checks, 74 s)

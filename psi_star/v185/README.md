@@ -9,3 +9,5 @@ Script of `docs/addendum-v185.md`: the open questions of v184.
   - Part 4: Observation M68: the partner at e(−1/N), N up to 641: rate and power.
   - Part 5: Observation M69: the term of d437 of rate 0 and power N^{3/2}; the exponent iπ/3; the same for d457 and for d681; Lemma P181 as power series to q^100.
 - `run_log.txt`: ends with `all checks passed: True` (22 checks).
+
+Independent check (Claude Opus, 8 Dec 2026): `check_v185.py` (own code; log `run_log_check_v185.txt`); see the note at the top of the addendum.

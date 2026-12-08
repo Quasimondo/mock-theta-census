@@ -1,0 +1,91 @@
+126 functions: 126, classes: 12
+   [ok] 126 functions in 12 classes
+Part 1. Saddles and Lemma P178
+   saddles of the odd form: {'zero': 8, 'line': 11, 'pos': 20, 'neg': 20}
+   [ok] 48 saddles off the real axis: 20 of positive, 8 of zero, 20 of negative volume (v185 part 1)
+   [ok] the volumes of the table of section 1 (positive volumes, 6 digits)
+   [ok] rho of the table (1, 1) unless stated
+   [ok] edge: largest volume of a saddle in one variable 0.942707 / 0.791583
+   [ok] m, n in Z + (1 - s)/4 for all saddles of both forms
+   [ok] (i) x -> 1/x is a bijection odd -> even saddles, rho -> 1 - rho
+   [ok] (ii) the same H
+   [ok] (iii) G^2 = 16 G_flat^2 for all (d, e) of each class
+   [ok] P179 (b): (m', n') = -(m, n) - A rho - (A - 1) rho_bar
+   [ok] (iv)/P179 (c), (d): lam - lam_flat = -pi i K (K integer), G = 4 (-1)^(rho1+rho2) G_flat
+   rho = (1, 1), positive volume: [((1, -1, 3), 1, 1.588647, 2), ((1, 1, 3), -1, 1.885415, 3), ((3, -1, 1), -1, 1.588647, 1), ((3, -1, 3), -1, 1.328182, 3), ((3, -1, 3), -1, 1.256523, 1), ((3, -1, 3), 1, 1.414061, 2), ((3, -1, 3), 1, 1.414061, 2), ((3, 1, 3), -1, 1.362985, 3), ((3, 1, 3), -1, 1.215371, 5), ((3, 1, 3), 1, 1.962738, 4), ((3, 2, 3), 1, 1.700343, 6), ((3, 2, 3), 1, 1.528751, 2)]
+   [ok] 12 saddles with rho = (1, 1); integers odd exactly in the classes with a sign -1, multiset {2,3,1,3,1,2,2,3,5,4,6,2}
+   [2 s]
+Part 2. Exact values (own finite sums)
+     d3711 at e(-1/5): finite sum -17.70820393+11.75570505j; relative distance of the series at t = 0.004, 0.001, 0.00025, 0.0000625: 4.15e-01, 1.68e-01, 5.17e-02, 1.38e-02
+     d437 at e(-2/7): finite sum 0.48391555-9.01692389j; relative distance of the series at t = 0.004, 0.001, 0.00025, 0.0000625: 2.42e-01, 1.12e-01, 3.81e-02, 1.07e-02
+     d694 at e(-1/7): finite sum 9.74237610-20.00476649j; relative distance of the series at t = 0.004, 0.001, 0.00025, 0.0000625: 4.03e-01, 1.84e-01, 6.23e-02, 1.75e-02
+     d2829 at e(-3/5): finite sum 3.74535599+2.35114101j; relative distance of the series at t = 0.004, 0.001, 0.00025, 0.0000625: 8.70e-02, 2.43e-02, 6.26e-03, 1.58e-03
+   [ok] the series f(zeta e^{-t}) approaches the odd form (distance falls by 0.7 or more per factor 4 in t, below 4 %; the factors per step grow towards 4: the linear regime starts late, so no Richardson in t)
+     30 values of values_d3711.json recomputed: largest relative difference 3.06e-40
+   [ok] values_d3711.json agrees with the own finite sums to 1e-38 (30 values, both parities, h <= 4)
+   [7 s]
+Part 3. d3711
+     lam = (0.225054805013 + 7.74422883804j)   both saddles: ['(0.225054805013 + 7.74422883804j)', '(0.225054805013 + 7.74422883804j)']
+   [ok] lam = 0.2250548050 + 7.7442288380i; 2 pi Re lam = 1.4140610442
+     lam2 = (0.150036536675 + 4.39285842931j)  2 pi Re lam2 = 0.9427073627769277209213
+   [ok] lam2 = 0.1500365367 + 4.3928584293i, 2 pi Re lam2 = Weeks volume 0.94270736277692772092 (20 digits)
+     c0 = (-1.2045395927662 + 1.1000701133624j)  2G = (-1.2045395927662 + 1.1000701133624j)  d0 = (1.195664274 + 0.7978559267j)
+   [ok] c0 = 2G = -1.2045395927662 + 1.1000701133624i (13 digits)
+   [ok] d0 (sum of the two edge terms) = 1.1956643 + 0.7978559i
+     even form: c0 = (-1.2045395927662 + 1.1000701133624j)  d0 = (1.195664274 + 0.7978559267j)
+   [ok] the even form gives the same c0 and d0 at even N (with the exponents of the odd form)
+     N even (226 values): c0 = (-1.204539592765885 + 1.100070113363j), c1/c0 = (-0.601105031 + 0.032017586006j), c2/c0 = (1.089966 + 0.2299961j), d0 = (1.195659 + 0.7978671j), residual 1.7e-15
+     N odd (225 values): c0 = (-1.204539592765807 + 1.100070113363033j), c1/c0 = (-0.60110503096 + 0.032017586099j), c2/c0 = (1.089966 + 0.2299961j), d0 = (1.195657 + 0.7978518j), residual 2.1e-15
+     even - odd: c0 8.4e-14, c1/c0 1.0e-10; fits - 2G: 7.0e-13
+   [ok] fits: c0 of even and odd N agree to 1e-13, and equal 2G to 1e-12 (text: 5e-13; the modulus is 7.0e-13, the components up to 5.9e-13)
+   [ok] fits: c1/c0 = -0.601105031 + 0.032017586i, even and odd agree to 1e-10 (difference 1.0e-10: within 1.1e-10)
+   [ok] fits: c2/c0 = 1.08997 + 0.23000i (1e-5) and d0 to 1e-5
+   [ok] C(X) of M63 equals the closed forms of section 4.1 for h = 2, 3, 4 (to 1e-40)
+   [ok] C(X + 2) = C(X) (h = 2)
+   [ok] C(N) = 1 for both parities
+     h = 2: fitted C by p mod 8: 1: (-0.99999998 + 2.0j); 3: (-1.0000001 - 2.0j); 5: (-1.0 + 2.0j); 7: (-0.99999999 - 2.0j)  largest relative difference 3.0e-8
+   [ok] h = 2: fitted C equal the closed forms (relative 1e-07; text: 3.0e-8, 6.7e-5)
+     h = 3: fitted C by p mod 12: 1: (-0.49998675 - 0.8660121j); 2: (-3.499998 - 0.86601482j); 4: (-3.5000002 + 0.86601278j); 5: (-0.49998565 + 0.86602434j); 7: (-0.50003322 - 0.86596755j); 8: (-3.5000207 - 0.86603322j); 10: (-3.4999792 + 0.86601979j); 11: (-0.49998124 + 0.86607472j)  largest relative difference 6.7e-5
+   [ok] h = 3: fitted C equal the closed forms (relative 0.0002; text: 3.0e-8, 6.7e-5)
+   [151 s]
+Part 4. The partner sums at eta
+     saddle (m, n) = ('-2.0', '-1.0') rho = (1, 1)  theta = ('5.174582', '3.546338')
+   [ok] the saddle (theta1, theta2) = (5.174582, 3.546338), (m, n) = (-2, -1), rho = (1, 1)
+   [ok] p odd: (eta;eta^2)_{t+h} = 2 (eta;eta^2)_t and the series Omega(eta) (70 periods) = g W = 4 W (h = 2, 3)
+     mirrored saddle: (m', n') = ('3.7141e-62', '-1.0') rho' = (0, 0)
+     Omega(-1) = (1.0 + 0.0j)  Omega_flat(1) = (1.0 + 0.0j)  Omega_flat(e(1/3)) = (1.0 + 3.464101615j)
+   [ok] Omega(-1) = 1, Omega_flat(1) = 1, Omega_flat(e(1/3)) = 1 + 2 sqrt(-3)
+   [156 s]
+Part 5. The ten functions of section 4.2 and all 126 functions
+     d3711: R from (-0.5937 + 0.03363j) to (-0.5936 + 0.03365j), mean (-0.5937 + 0.03364j), largest difference 7.4e-5
+     d3734: R from (-0.3322 - 0.2729j) to (-0.3322 - 0.273j), mean (-0.3322 - 0.273j), largest difference 2.1e-5
+     d4201: R from (-0.9452 - 0.2443j) to (-0.9451 - 0.2443j), mean (-0.9452 - 0.2443j), largest difference 8.0e-5
+     d429: R from (-0.07837 + 0.5857j) to (-0.07833 + 0.5858j), mean (-0.07834 + 0.5858j), largest difference 4.7e-5
+     d694: R from (-1.831 - 0.2722j) to (-1.831 - 0.2723j), mean (-1.831 - 0.2722j), largest difference 0.0002
+     d681: R from (-0.198 + 0.2079j) to (-0.1961 + 0.2069j), mean (-0.1969 + 0.2082j), largest difference 0.0027
+     d437: R from (1.903 - 1.974j) to (1.904 - 1.973j), mean (1.903 - 1.973j), largest difference 0.0016
+     d4526: R from (-0.9032 + 0.4061j) to (-0.8725 + 0.4146j), mean (-0.8824 + 0.4155j), largest difference 0.033
+     d3722: R from (-3.718 - 0.4699j) to (1.426 + 2.318j), mean (-0.9672 + 0.4644j), largest difference 5.9
+     d2829: R from (-1.541 + 0.95j) to (2.878 + 1.558j), mean (1.027 + 2.985j), largest difference 13.0
+   [ok] the seven functions with one leading rate: R as in the table of 4.2, the same for all h and both parities
+     (1, -1, 3, -1, 1): largest |phi/leading - 1| 0.102 (text 0.102), largest difference of R 0.0124 (text 0.012)
+     (1, -1, 3, 1, 1): largest |phi/leading - 1| 0.094 (text 0.094), largest difference of R 0.0029 (text 0.003)
+     (1, 1, 3, -1, 1): largest |phi/leading - 1| 0.066 (text 0.066), largest difference of R 0.00205 (text 0.002)
+     (1, 1, 3, 1, 1): largest |phi/leading - 1| 0.055 (text 0.055), largest difference of R 0.0355 (text 0.036)
+     (3, -1, 1, -1, 1): largest |phi/leading - 1| 0.129 (text 0.129), largest difference of R 0.00664 (text 0.007)
+     (3, -1, 3, -1, 1): largest |phi/leading - 1| 0.170 (text 0.17), largest difference of R 2.22 (text 2.2)
+     (3, -1, 3, 1, 1): largest |phi/leading - 1| 0.131 (text 0.131), largest difference of R 0.00854 (text 0.009)
+     (3, 1, 1, -1, 1): largest |phi/leading - 1| 0.064 (text 0.065), largest difference of R 5.9 (text 5.9)
+     (3, 1, 3, -1, 1): largest |phi/leading - 1| 0.069 (text 0.069), largest difference of R 0.704 (text 0.7)
+     (3, 1, 3, 1, 1): largest |phi/leading - 1| 0.071 (text 0.072), largest difference of R 0.00246 (text 0.002)
+     (3, 2, 3, -1, 1): largest |phi/leading - 1| 0.058 (text 0.058), largest difference of R 0.676 (text 0.68)
+     (3, 2, 3, 1, 1): largest |phi/leading - 1| 0.165 (text 0.165), largest difference of R 1.2 (text 1.2)
+   [ok] 504 values: the table of section 4.3 (both columns)
+   [ok] all 504 values within 0.17 of the leading terms
+   [219 s]
+Part 6. Even and odd N (M66 (d))
+     d694: quotient 2.9999657
+   [ok] d694: |phi(-1/400)| e^{-400 Re lam}/400 over the same at 401 = 2.99997
+   [ok] the 12 saddles with rho = (1, 1): constant at even N over odd N = (2 - s1)(2 - s2)
+   [219 s]
+all checks passed: True   (35 checks, 219 s)

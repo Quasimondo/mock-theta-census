@@ -10,3 +10,5 @@ Scripts of `docs/addendum-v184.md`: the limit values φ(−h/p) of the 126 funct
   - Part 5: the constants at even and at odd N. Part 6: the partner series converges at η with η^h = −1; its values in the disc at e(1/3) for t ≥ 0.01 (smaller t and the limit: v185).
 - `run_log.txt`: ends with `all checks passed: True` (69 checks).
 - `values.py` (4 minutes; python-flint): the exact values φ(−h/p) of d3711 for h = 1, 2, 3, 4 and 12 ≤ p ≤ 600 prime to h, to 40 digits. Run: `python3 values.py > values_log.txt`. Writes `values_d3711.json` (1,569 values), which `partner.py` reads; ten of them are recomputed there.
+
+Independent check (Claude Opus, 8 Dec 2026): `check_v184.py` (own code; log `run_log_check_v184.txt`); see the note at the top of the addendum.
