@@ -1248,11 +1248,48 @@
    ]
   },
   {
+   "id": "Lemma P130",
+   "v": 149,
+   "kind": "Lemma",
+   "label": "P130",
+   "status": "proved",
+   "parts": {
+    "α": "proved",
+    "β": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP130_α",
+     "part": "α",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP130.lean",
+     "line": 500,
+     "scope": "**Lemma P130 (α)** (v149): `2P₁ = Σ_{a,b≥0} Q^{ab+n/2}θ_n = ỹ₀`, `n = a + b + 1`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP130_β",
+     "part": "β",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP130.lean",
+     "line": 519,
+     "scope": "**Lemma P130 (β)** (v149): `2Q·P₃ = Σ_{a,b≥0} Q^{ab+(n+1)/2}(θ_{n+1} + θ_{n−1}) = ỹ₁`, `n = a + b + 1`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP130",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP130.lean",
+     "line": 540,
+     "scope": "**Lemma P130** (v149): `2P₁ = Σ_{a,b≥0} Q^{ab+n/2}θ_n = ỹ₀` and `2Q·P₃ = Σ_{a,b≥0} Q^{ab+(n+1)/2}(θ_{n+1} + θ_{n−1}) = ỹ₁`, `n = a + b + 1`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 144",
    "v": 149,
    "kind": "Theorem",
    "label": "144",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "γ": "proved"
    },
@@ -1264,6 +1301,14 @@
      "file": "lean/MockTheta/LemmaP129.lean",
      "line": 351,
      "scope": "**Theorem 144 (γ)** (v149): `ỹ_{κ+2} = Q^{κ+2}(ỹ_κ + 2) + Q·ỹ_{κ+1}` for every `κ ≥ 0`."
+    },
+    {
+     "name": "MockTheta.ZS.theorem144",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP130.lean",
+     "line": 565,
+     "scope": "**Theorem 144** (v149): for every `κ ≥ 0`, `u_{−κ} = −½·ỹ_κ = −½·Q^{κ/2}·CT[Θ(z)·E(z)·H_κ(z)·L(sz)]`."
     }
    ]
   }
