@@ -56,6 +56,10 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
 | Statement | Lean | Notes |
 |---|---|---|
 | Theorem 32 (a)–(d) (v42) | `MockTheta.theorem32_a` … `theorem32_d` in `MockTheta/Theorem32.lean` | Formal power series in ζ over any field with `p = q^{1/4} ≠ 0`, `(q;q)ₘ ≠ 0` (and `2 ≠ 0` for (b)). The limit in the proof of (c) is replaced by a finite identity. The analytic version for complex `|q| < 1` is not done. |
+| Lemma W (v30) | `MockTheta.lemmaW_v30` in `MockTheta/Stage1.lean` | Power series in `y` over a field, `r = p⁴`. Its second identity is Theorem 32 (c). |
+| Lemma P47 (v78), first statement | `MockTheta.lemmaP47` | Power series in `z` over any commutative ring; the general form for every `y` is `fam_functional_eq`. The second statement (the series `O` in `1/z`) is not done. |
+| Proposition C1 (v29) | `MockTheta.propositionC1` | In any commutative ring with a ring endomorphism `σ` for `z ↦ zq`: the proof uses only `L·h = 0`, `L·F = 1`, so it covers the bilateral series `B`. |
+| Proposition C2 (i) (v29) | `MockTheta.propositionC2_i` | Algebra; parts (ii)–(iv) (bilateral series, Rogers' false theta identity) are not done. |
 
 ## Order
 

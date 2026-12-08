@@ -8,6 +8,62 @@
  ],
  "results": [
   {
+   "id": "Proposition C1",
+   "v": 29,
+   "kind": "Proposition",
+   "label": "C1",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.propositionC1",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Stage1.lean",
+     "line": 109,
+     "scope": "**Proposition C1** (v29). Let `σ` stand for the shift `z ↦ zq`, and let `h` solve `L·h = 0` and `F` solve `L·F = 1`, where `L·y = y − zq·σy − zq²·σ²y`. Then the Casoratian `D_h = h·σF − σh·F` satisfies `D_h + zq²·σD_h = −σh`. Only the two equations are used, so this holds in any commutative ring, for any `σ` that is a ring homomorphism."
+    }
+   ]
+  },
+  {
+   "id": "Proposition C2",
+   "v": 29,
+   "kind": "Proposition",
+   "label": "C2",
+   "status": "partial",
+   "parts": {
+    "i": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.propositionC2_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/Stage1.lean",
+     "line": 120,
+     "scope": "**Proposition C2 (i)** (v29): for `B = F + G`, the Casoratian of `B` equals that of `G`, `B·σF − σB·F = G·σF − σG·F`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma W (v30)",
+   "v": 30,
+   "kind": "Lemma",
+   "label": "W",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.lemmaW_v30",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Stage1.lean",
+     "line": 89,
+     "scope": "**Lemma W** (v30): `H(y) − H(yr) = y·r^{1/4}·H(y·r^{1/2})` and `H(y)·H(−y·r^{1/2}) + H(−y)·H(y·r^{1/2}) = 2`, as power series in `y` with `r = p⁴`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 32",
    "v": 42,
    "kind": "Theorem",
@@ -59,6 +115,26 @@
      "file": "lean/MockTheta/Theorem32.lean",
      "line": 417,
      "scope": "**Theorem 32** (v42), all four parts, as identities of formal power series in `ζ`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P47",
+   "v": 78,
+   "kind": "Lemma",
+   "label": "P47",
+   "status": "partial",
+   "parts": {
+    "F": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.lemmaP47",
+     "part": "F",
+     "status": "proved",
+     "file": "lean/MockTheta/Stage1.lean",
+     "line": 56,
+     "scope": "Lemma P47 of v78 in its own notation: `F(z) = 1 + zq·F(zq) + zq²·F(zq²)` for `F(z) = 𝔉(z, −q; q) = Σ zⁿ q^{n(n+1)/2} (−q;q)ₙ`."
     }
    ]
   }
