@@ -1179,6 +1179,64 @@
      "scope": "**Lemma P127 (iii)** (v149): `Σ_{m≥i} [m; i]Q^mφ_m(1) = Qⁱ`."
     }
    ]
+  },
+  {
+   "id": "Lemma P128",
+   "v": 149,
+   "kind": "Lemma",
+   "label": "P128",
+   "status": "partial",
+   "parts": {
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP128_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP129.lean",
+     "line": 338,
+     "scope": "**Lemma P128 (ii)** (v149): with `G_i = Σ_{κ≤i} [i; κ](−1)^{i−κ}Q^{(i−κ)(i−κ+1)/2}ỹ_κ`, `G_i = Σ_{l≥0} x_{i+l}/(Q)_l`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P129",
+   "v": 149,
+   "kind": "Lemma",
+   "label": "P129",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP129",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP129.lean",
+     "line": 258,
+     "scope": "**Lemma P129** (v149). Let `v₀, v₁, …` and `c` be power series in `Q` and `B_i = Σ_{κ≤i} [i; κ](−1)^{i−κ}Q^{(i−κ)(i−κ+1)/2}v_κ`. Then `v_κ = Σ_i [κ; i]Q^{κ−i}B_i`, and `v_{κ+2} = Q^{κ+2}(v_κ − c) + Q·v_{κ+1}` for every `κ ≥ 0` if and only if `B_{i+2} + Q^{i+2}B_{i+1} − Q^{i+2}B_i = −c·Q^{i+2}(Q)_i` for every `i ≥ 0`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 144",
+   "v": 149,
+   "kind": "Theorem",
+   "label": "144",
+   "status": "partial",
+   "parts": {
+    "γ": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.theorem144_γ",
+     "part": "γ",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP129.lean",
+     "line": 351,
+     "scope": "**Theorem 144 (γ)** (v149): `ỹ_{κ+2} = Q^{κ+2}(ỹ_κ + 2) + Q·ỹ_{κ+1}` for every `κ ≥ 0`."
+    }
+   ]
   }
  ]
 }
