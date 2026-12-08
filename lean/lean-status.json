@@ -737,6 +737,24 @@
    ]
   },
   {
+   "id": "Theorem 112",
+   "v": 104,
+   "kind": "Theorem",
+   "label": "112",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V104.theorem112",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Characters.lean",
+     "line": 479,
+     "scope": "**Theorem 112** (v104): with `a_κ = q^κe_κ`, `b_κ = q^{κ−1}D_κ` and `N(r, s) = Σ_{n∈ℤ} (q^{35n²+(7r−5s)n} − q^{35n²+(7r+5s)n+rs})`:"
+    }
+   ]
+  },
+  {
    "id": "Lemma P84",
    "v": 105,
    "kind": "Lemma",

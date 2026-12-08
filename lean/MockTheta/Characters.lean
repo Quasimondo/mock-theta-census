@@ -5,7 +5,7 @@ public import MockTheta.PropN45
 import Mathlib.Tactic
 
 /-!
-# Cauchy's summation and Theorem 115 (v105)
+# Cauchy's summation, Theorem 112 (v104) and Theorem 115 (v105)
 
 In `K⸨X⸩` with `q = pp` (the variable `X`):
 
@@ -408,6 +408,202 @@ theorem theorem115 :
     funext i
     rw [← mul_sub, ← sub_fin, bSeq, (lemmaP84 _ hq i).2.2.2,
       pow_id _ _ (i ^ 2 + i) _ 0 rfl (by push_cast; ring)]
+    exact congrArg _ (congrArg _ (finsum_congr fun n ↦ by ring_nf))
+
+/-! ## Theorem 112 (v104) -/
+
+lemma schur_e2 (i : ℕ) : ySeq (pp : K⸨X⸩) 1 0 (2 * i + 2) = ∑ᶠ m : ℤ,
+    ((pp : K⸨X⸩) ^ (10 * m ^ 2 - 3 * m) * gb (pp : K⸨X⸩) (2 * i + 1) ((i : ℤ) - 5 * m + 1) -
+      (pp : K⸨X⸩) ^ (10 * m ^ 2 + 7 * m + 1) *
+        gb (pp : K⸨X⸩) (2 * i + 1) ((i : ℤ) - 5 * m - 1)) := by
+  rw [show 2 * i + 2 = 2 * i + 1 + 1 by ring, e_eq _ pp_ne_zero, XS_pair _ 1 _ le_rfl]
+  refine finsum_congr fun m ↦ ?_
+  rw [T_eq _ 1 _ (2 * m) ((i : ℤ) - 5 * m + 1) (by unfold idx; push_cast; omega),
+    T_eq _ 1 _ (2 * m + 1) ((i : ℤ) - 5 * m - 1) (by unfold idx; push_cast; omega),
+    neg_one_even, neg_one_odd, cS1_even, cS1_odd]
+  ring
+
+lemma schur_D2 (i : ℕ) : ySeq (pp : K⸨X⸩) 0 1 (2 * i + 2) = ∑ᶠ m : ℤ,
+    ((pp : K⸨X⸩) ^ (10 * m ^ 2 + m) * gb (pp : K⸨X⸩) (2 * i + 1) ((i : ℤ) - 5 * m) -
+      (pp : K⸨X⸩) ^ (10 * m ^ 2 + 11 * m + 3) *
+        gb (pp : K⸨X⸩) (2 * i + 1) ((i : ℤ) - 5 * m - 2)) := by
+  rw [show 2 * i + 2 = 2 * i + 1 + 1 by ring, D_eq _ pp_ne_zero, XS_pair _ 0 _ (by norm_num)]
+  refine finsum_congr fun m ↦ ?_
+  rw [T_eq _ 0 _ (2 * m) ((i : ℤ) - 5 * m) (by unfold idx; push_cast; omega),
+    T_eq _ 0 _ (2 * m + 1) ((i : ℤ) - 5 * m - 2) (by unfold idx; push_cast; omega),
+    neg_one_even, neg_one_odd, cS0_even, cS0_odd]
+  ring
+
+lemma schur_e1 (i : ℕ) : ySeq (pp : K⸨X⸩) 1 0 (2 * i + 1) = ∑ᶠ m : ℤ,
+    ((pp : K⸨X⸩) ^ (10 * m ^ 2 - 3 * m) * gb (pp : K⸨X⸩) (2 * i) ((i : ℤ) - 5 * m + 1) -
+      (pp : K⸨X⸩) ^ (10 * m ^ 2 + 7 * m + 1) * gb (pp : K⸨X⸩) (2 * i) ((i : ℤ) - 5 * m - 2)) := by
+  rw [e_eq _ pp_ne_zero, XS_pair _ 1 _ le_rfl]
+  refine finsum_congr fun m ↦ ?_
+  rw [T_eq _ 1 _ (2 * m) ((i : ℤ) - 5 * m + 1) (by unfold idx; push_cast; omega),
+    T_eq _ 1 _ (2 * m + 1) ((i : ℤ) - 5 * m - 2) (by unfold idx; push_cast; omega),
+    neg_one_even, neg_one_odd, cS1_even, cS1_odd]
+  ring
+
+lemma schur_D1 (i : ℕ) : ySeq (pp : K⸨X⸩) 0 1 (2 * i + 1) = ∑ᶠ m : ℤ,
+    ((pp : K⸨X⸩) ^ (10 * m ^ 2 + m) * gb (pp : K⸨X⸩) (2 * i) ((i : ℤ) - 5 * m) -
+      (pp : K⸨X⸩) ^ (10 * m ^ 2 + 11 * m + 3) * gb (pp : K⸨X⸩) (2 * i) ((i : ℤ) - 5 * m - 3)) := by
+  rw [D_eq _ pp_ne_zero, XS_pair _ 0 _ (by norm_num)]
+  refine finsum_congr fun m ↦ ?_
+  rw [T_eq _ 0 _ (2 * m) ((i : ℤ) - 5 * m) (by unfold idx; push_cast; omega),
+    T_eq _ 0 _ (2 * m + 1) ((i : ℤ) - 5 * m - 3) (by unfold idx; push_cast; omega),
+    neg_one_even, neg_one_odd, cS0_even, cS0_odd]
+  ring
+
+lemma hC (a : ℕ) (b c : ℤ) (h : (a : ℤ) + b = c) :
+    (pp : K⸨X⸩) ^ a * (pp : K⸨X⸩) ^ b = (pp : K⸨X⸩) ^ c := by
+  rw [← zpow_natCast, ← zpow_add₀ pp_ne_zero, h]
+
+/-- **Theorem 112** (v104): with `a_κ = q^κe_κ`, `b_κ = q^{κ−1}D_κ` and
+`N(r, s) = Σ_{n∈ℤ} (q^{35n²+(7r−5s)n} − q^{35n²+(7r+5s)n+rs})`:
+
+| sum | with `a_κ` | with `b_κ` |
+|---|---|---|
+| `Σ_i q^{i²−i}x_{2i}/(q)_{2i}` | `N(1,1)/(q)∞` | `q·N(3,1)/(q)∞` |
+| `Σ_i q^{i²}x_{2i+1}/(q)_{2i+1}` | `q⁴·N(4,1)/(q)∞` | `N(2,1)/(q)∞` |
+| `Σ_{i≥1} q^{(i−1)(i−2)}x_{2i}/(q)_{2i−1}` | `q²·N(1,3)/(q)∞` | `q·N(2,4)/(q)∞` |
+| `Σ_i q^{(i−1)²}x_{2i+1}/(q)_{2i}` | `q³·N(1,4)/(q)∞` | `q·N(2,3)/(q)∞` |
+
+Scope: as identities in `K⸨X⸩` (`K` any field) with `q = X` (`pp`), sums as unordered sums in
+the `X`-adic topology; the third row is stated with `i` replaced by `i + 1` (a sum over
+`i ≥ 0` of `q^{i(i−1)}x_{2i+2}/(q)_{2i+1}`); `a_κ = aSeq`, `b_κ = bSeq`. The proof uses Lemma
+P82 (first two rows), Schur's identities (Lemma P88, last two rows) and Cauchy's summation,
+all formalised. The identification with characters of `M(5,7)` (a remark in v104) is not
+formalised.
+
+[formalises: v104 Theorem 112] -/
+theorem theorem112 :
+    HasSum (fun i : ℕ ↦ (pp : K⸨X⸩) ^ ((i : ℤ) ^ 2 - i) * aSeq pp (2 * i) / (pp; pp)_(2 * i))
+      (NRS 1 1 / (pp; pp)_∞) ∧
+    HasSum (fun i : ℕ ↦ (pp : K⸨X⸩) ^ ((i : ℤ) ^ 2 - i) * bSeq pp (2 * i) / (pp; pp)_(2 * i))
+      ((pp : K⸨X⸩) ^ 1 * NRS 3 1 / (pp; pp)_∞) ∧
+    HasSum (fun i : ℕ ↦ (pp : K⸨X⸩) ^ ((i : ℤ) ^ 2) * aSeq pp (2 * i + 1) / (pp; pp)_(2 * i + 1))
+      ((pp : K⸨X⸩) ^ 4 * NRS 4 1 / (pp; pp)_∞) ∧
+    HasSum (fun i : ℕ ↦ (pp : K⸨X⸩) ^ ((i : ℤ) ^ 2) * bSeq pp (2 * i + 1) / (pp; pp)_(2 * i + 1))
+      (NRS 2 1 / (pp; pp)_∞) ∧
+    HasSum (fun i : ℕ ↦ (pp : K⸨X⸩) ^ ((i : ℤ) * (i - 1)) * aSeq pp (2 * i + 2) /
+      (pp; pp)_(2 * i + 1)) ((pp : K⸨X⸩) ^ 2 * NRS 1 3 / (pp; pp)_∞) ∧
+    HasSum (fun i : ℕ ↦ (pp : K⸨X⸩) ^ ((i : ℤ) * (i - 1)) * bSeq pp (2 * i + 2) /
+      (pp; pp)_(2 * i + 1)) ((pp : K⸨X⸩) ^ 1 * NRS 2 4 / (pp; pp)_∞) ∧
+    HasSum (fun i : ℕ ↦ (pp : K⸨X⸩) ^ (((i : ℤ) - 1) ^ 2) * aSeq pp (2 * i + 1) /
+      (pp; pp)_(2 * i)) ((pp : K⸨X⸩) ^ 3 * NRS 1 4 / (pp; pp)_∞) ∧
+    HasSum (fun i : ℕ ↦ (pp : K⸨X⸩) ^ (((i : ℤ) - 1) ^ 2) * bSeq pp (2 * i + 1) /
+      (pp; pp)_(2 * i)) ((pp : K⸨X⸩) ^ 1 * NRS 2 3 / (pp; pp)_∞) := by
+  have hq : (pp : K⸨X⸩) ≠ 0 := pp_ne_zero
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
+  -- row 1, a
+  · obtain ⟨S₁, h1i, h1n⟩ := hasSum_swap (K := K) 0 (by norm_num) (fun n ↦ 10 * n ^ 2 + 2 * n + 0)
+      10 0 (bnd _ _ (by norm_num) le_rfl)
+    obtain ⟨S₂, h2i, h2n⟩ := hasSum_swap (K := K) 0 (by norm_num) (fun n ↦ 10 * n ^ 2 + 2 * n + 0)
+      10 1 (bnd _ _ (by norm_num) le_rfl)
+    simp only [Nat.add_zero, Nat.zero_mul] at h1i h2i
+    rw [NRS_eq (c := 0) h1n h2n fun n ↦ by
+      rw [NRSt]; exact hg_aux _ _ _ _ _ (by ring) (by ring)]
+    convert (h1i.sub h2i).mul_left ((pp : K⸨X⸩) ^ (0 : ℤ)) using 1
+    funext i
+    rw [← mul_sub, ← sub_fin, (lemmaP82 _ hq i).1, ← zpow_natCast (pp : K⸨X⸩) i,
+      pow_id _ _ (i ^ 2) _ 0 rfl (by push_cast; ring)]
+    exact congrArg _ (congrArg _ (finsum_congr fun n ↦ by ring_nf))
+  -- row 1, b
+  · obtain ⟨S₁, h1i, h1n⟩ := hasSum_swap (K := K) 0 (by norm_num) (fun n ↦ 10 * n ^ 2 + 6 * n + 0)
+      10 1 (bnd _ _ (by norm_num) le_rfl)
+    obtain ⟨S₂, h2i, h2n⟩ := hasSum_swap (K := K) 0 (by norm_num) (fun n ↦ 10 * n ^ 2 + 6 * n + 0)
+      10 2 (bnd _ _ (by norm_num) le_rfl)
+    simp only [Nat.add_zero, Nat.zero_mul] at h1i h2i
+    rw [mul_div_assoc, NRS_eq (c := -1) h1n h2n fun n ↦ by
+      rw [NRSt]; exact hg_aux _ _ _ _ _ (by ring) (by ring), ← mul_assoc]
+    convert (h1i.sub h2i).mul_left ((pp : K⸨X⸩) ^ 1 * (pp : K⸨X⸩) ^ (-1 : ℤ)) using 1
+    funext i
+    rw [← mul_sub, ← sub_fin, (lemmaP82 _ hq i).2.1, ← zpow_natCast (pp : K⸨X⸩) i,
+      pow_id _ _ (i ^ 2) _ 0 (hC 1 (-1) 0 (by norm_num)) (by push_cast; ring)]
+    exact congrArg _ (congrArg _ (finsum_congr fun n ↦ by ring_nf))
+  -- row 2, a
+  · obtain ⟨S₁, h1i, h1n⟩ := hasSum_swap (K := K) 1 le_rfl (fun n ↦ 10 * n ^ 2 + 8 * n + 0)
+      10 1 (bnd _ _ (by norm_num) le_rfl)
+    obtain ⟨S₂, h2i, h2n⟩ := hasSum_swap (K := K) 1 le_rfl (fun n ↦ 10 * n ^ 2 + 8 * n + 0)
+      10 2 (bnd _ _ (by norm_num) le_rfl)
+    simp only [Nat.one_mul] at h1i h2i
+    rw [mul_div_assoc, NRS_eq (c := -2) h1n h2n fun n ↦ by
+      rw [NRSt]; exact hg_aux _ _ _ _ _ (by push_cast; ring) (by push_cast; ring), ← mul_assoc]
+    convert (h1i.sub h2i).mul_left ((pp : K⸨X⸩) ^ 4 * (pp : K⸨X⸩) ^ (-2 : ℤ)) using 1
+    funext i
+    rw [← mul_sub, ← sub_fin, (lemmaP82 _ hq i).2.2.1, ← zpow_natCast (pp : K⸨X⸩) (i + 2),
+      pow_id _ _ (i ^ 2 + i) _ 2 (hC 4 (-2) 2 (by norm_num)) (by push_cast; ring)]
+    exact congrArg _ (congrArg _ (finsum_congr fun n ↦ by ring_nf))
+  -- row 2, b
+  · obtain ⟨S₁, h1i, h1n⟩ := hasSum_swap (K := K) 1 le_rfl (fun n ↦ 10 * n ^ 2 + 4 * n + 0)
+      10 0 (bnd _ _ (by norm_num) le_rfl)
+    obtain ⟨S₂, h2i, h2n⟩ := hasSum_swap (K := K) 1 le_rfl (fun n ↦ 10 * n ^ 2 + 4 * n + 0)
+      10 1 (bnd _ _ (by norm_num) le_rfl)
+    simp only [Nat.one_mul] at h1i h2i
+    rw [NRS_eq (c := 0) h1n h2n fun n ↦ by
+      rw [NRSt]; exact hg_aux _ _ _ _ _ (by push_cast; ring) (by push_cast; ring)]
+    convert (h1i.sub h2i).mul_left ((pp : K⸨X⸩) ^ (0 : ℤ)) using 1
+    funext i
+    rw [← mul_sub, ← sub_fin, (lemmaP82 _ hq i).2.2.2, ← zpow_natCast (pp : K⸨X⸩) i,
+      pow_id _ _ (i ^ 2 + i) _ 0 rfl (by push_cast; ring)]
+    exact congrArg _ (congrArg _ (finsum_congr fun n ↦ by ring_nf))
+  -- row 3, a
+  · obtain ⟨S₁, h1i, h1n⟩ := hasSum_swap (K := K) 1 le_rfl (fun n ↦ 10 * n ^ 2 + -3 * n + 0)
+      10 (-1) (bnd _ _ (by norm_num) le_rfl)
+    obtain ⟨S₂, h2i, h2n⟩ := hasSum_swap (K := K) 1 le_rfl (fun n ↦ 10 * n ^ 2 + 7 * n + 1)
+      10 1 (bnd _ _ (by norm_num) (by norm_num))
+    simp only [Nat.one_mul] at h1i h2i
+    rw [mul_div_assoc, NRS_eq (c := 0) h1n h2n fun n ↦ by
+      rw [NRSt]; exact hg_aux _ _ _ _ _ (by push_cast; ring) (by push_cast; ring), ← mul_assoc]
+    convert (h1i.sub h2i).mul_left ((pp : K⸨X⸩) ^ 2 * (pp : K⸨X⸩) ^ (0 : ℤ)) using 1
+    funext i
+    rw [← mul_sub, ← sub_fin, aSeq, schur_e2, ← zpow_natCast (pp : K⸨X⸩) (2 * i + 2),
+      pow_id _ _ (i ^ 2 + i) _ 2 (hC 2 0 2 (by norm_num)) (by push_cast; ring)]
+    exact congrArg _ (congrArg _ (finsum_congr fun n ↦ by ring_nf))
+  -- row 3, b
+  · obtain ⟨S₁, h1i, h1n⟩ := hasSum_swap (K := K) 1 le_rfl (fun n ↦ 10 * n ^ 2 + 1 * n + 0)
+      10 0 (bnd _ _ (by norm_num) le_rfl)
+    obtain ⟨S₂, h2i, h2n⟩ := hasSum_swap (K := K) 1 le_rfl (fun n ↦ 10 * n ^ 2 + 11 * n + 3)
+      10 2 (bnd _ _ (by norm_num) (by norm_num))
+    simp only [Nat.one_mul] at h1i h2i
+    have h1n' := (Equiv.neg ℤ).hasSum_iff.mpr h1n
+    have h2n' := ((Equiv.neg ℤ).trans (Equiv.subRight 1)).hasSum_iff.mpr h2n
+    rw [mul_div_assoc, NRS_eq (c := 0) h1n' h2n' fun n ↦ by
+      simp only [Function.comp_apply, Equiv.trans_apply, Equiv.neg_apply, Equiv.subRight_apply]
+      rw [NRSt]; exact hg_aux _ _ _ _ _ (by push_cast; ring) (by push_cast; ring), ← mul_assoc]
+    convert (h1i.sub h2i).mul_left ((pp : K⸨X⸩) ^ 1 * (pp : K⸨X⸩) ^ (0 : ℤ)) using 1
+    funext i
+    rw [← mul_sub, ← sub_fin, bSeq, schur_D2,
+      pow_id _ _ (i ^ 2 + i) _ 1 (hC 1 0 1 (by norm_num)) (by push_cast; ring)]
+    exact congrArg _ (congrArg _ (finsum_congr fun n ↦ by ring_nf))
+  -- row 4, a
+  · obtain ⟨S₁, h1i, h1n⟩ := hasSum_swap (K := K) 0 (by norm_num) (fun n ↦ 10 * n ^ 2 + -3 * n + 0)
+      10 (-1) (bnd _ _ (by norm_num) le_rfl)
+    obtain ⟨S₂, h2i, h2n⟩ := hasSum_swap (K := K) 0 (by norm_num) (fun n ↦ 10 * n ^ 2 + 7 * n + 1)
+      10 2 (bnd _ _ (by norm_num) (by norm_num))
+    simp only [Nat.add_zero, Nat.zero_mul] at h1i h2i
+    rw [mul_div_assoc, NRS_eq (c := -1) h1n h2n fun n ↦ by
+      rw [NRSt]; exact hg_aux _ _ _ _ _ (by ring) (by ring), ← mul_assoc]
+    convert (h1i.sub h2i).mul_left ((pp : K⸨X⸩) ^ 3 * (pp : K⸨X⸩) ^ (-1 : ℤ)) using 1
+    funext i
+    rw [← mul_sub, ← sub_fin, aSeq, schur_e1, ← zpow_natCast (pp : K⸨X⸩) (2 * i + 1),
+      pow_id _ _ (i ^ 2) _ 2 (hC 3 (-1) 2 (by norm_num)) (by push_cast; ring)]
+    exact congrArg _ (congrArg _ (finsum_congr fun n ↦ by ring_nf))
+  -- row 4, b
+  · obtain ⟨S₁, h1i, h1n⟩ := hasSum_swap (K := K) 0 (by norm_num) (fun n ↦ 10 * n ^ 2 + 1 * n + 0)
+      10 0 (bnd _ _ (by norm_num) le_rfl)
+    obtain ⟨S₂, h2i, h2n⟩ := hasSum_swap (K := K) 0 (by norm_num) (fun n ↦ 10 * n ^ 2 + 11 * n + 3)
+      10 3 (bnd _ _ (by norm_num) (by norm_num))
+    simp only [Nat.add_zero, Nat.zero_mul] at h1i h2i
+    have h1n' := (Equiv.neg ℤ).hasSum_iff.mpr h1n
+    have h2n' := ((Equiv.neg ℤ).trans (Equiv.subRight 1)).hasSum_iff.mpr h2n
+    rw [mul_div_assoc, NRS_eq (c := 0) h1n' h2n' fun n ↦ by
+      simp only [Function.comp_apply, Equiv.trans_apply, Equiv.neg_apply, Equiv.subRight_apply]
+      rw [NRSt]; exact hg_aux _ _ _ _ _ (by ring) (by ring), ← mul_assoc]
+    convert (h1i.sub h2i).mul_left ((pp : K⸨X⸩) ^ 1 * (pp : K⸨X⸩) ^ (0 : ℤ)) using 1
+    funext i
+    rw [← mul_sub, ← sub_fin, bSeq, schur_D1,
+      pow_id _ _ (i ^ 2) _ 1 (hC 1 0 1 (by norm_num)) (by push_cast; ring)]
     exact congrArg _ (congrArg _ (finsum_congr fun n ↦ by ring_nf))
 
 end MockTheta.V104

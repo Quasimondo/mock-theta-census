@@ -83,6 +83,7 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
 | Lemma P84 (v105), whole | `MockTheta.V107.lemmaP84` in `MockTheta/SchurForms.lean` | From Lemma P88 (`lemmaP88`): parity split of Schur's sums and Pascal's rules; (O1′), (O2′) with a telescoping shift. Field `K`, `q ≠ 0`. |
 | Lemma P82 (v104), whole | `MockTheta.V107.lemmaP82` in `MockTheta/SchurForms.lean` | From Lemma P88: (P3) termwise for (E1), (E2); reflection [L; c] = [L; L−c] and n ↦ −n, −n−1 for (O1), (O2). Field `K`, `q ≠ 0`. |
 | Theorem 115 (v105), whole | `MockTheta.V104.theorem115` in `MockTheta/Characters.lean` | In `K⸨X⸩` at `q = X`. Cauchy's summation `Σ q^{n(n+N)}/((q)ₙ(q)_{n+N}) = 1/(q)∞` proved here (`cauchy`: Euler plus the finite q-binomial theorem on antidiagonals); then Lemma P84, interchange of sums over `ℕ × ℤ`, reindexing of theta sums. |
+| Theorem 112 (v104), whole | `MockTheta.V104.theorem112` in `MockTheta/Characters.lean` | Same setting and method as Theorem 115; Lemma P82 for the first two rows, Schur's identities split by parity (`schur_e2`, `schur_D2`, `schur_e1`, `schur_D1`) for the last two; the third row with `i ↦ i + 1`. |
 | Lemma W (v33) | `MockTheta.lemmaW_v33`, `lemmaW_v33_word` in `MockTheta/Words.lean` | All claims of the step, including positivity and the two moduli (as matrix identities), and the iterated word with all `m_j ≥ 1`. |
 | Lemma W2 (v37) | `MockTheta.lemmaW2`, `lemmaW2_word` | The step, and the iterated word with `n_j ≥ 1` in the middle and both forms of every partial product positive where `Cx + D > 0`. |
 
