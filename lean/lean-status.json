@@ -490,6 +490,52 @@
    ]
   },
   {
+   "id": "Lemma P36",
+   "v": 72,
+   "kind": "Lemma",
+   "label": "P36",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V72.lemmaP36_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP36.lean",
+     "line": 204,
+     "scope": "**Lemma P36 (i)** (v72): `h_e·h′_e + h_o·h′_o = 1`; so `det[U₊, U₋] = Q` for `U₊ = (h_e, −Q^{3/4}h′_o)`, `U₋ = (Q^{1/4}h_o, Q·h′_e)`."
+    },
+    {
+     "name": "MockTheta.V72.lemmaP36_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP36.lean",
+     "line": 373,
+     "scope": "**Lemma P36 (ii)** (v72): `𝔰 − 𝔰′ = h′_e − (−Q;Q)∞` and `−𝔨 − 𝔨′ = Q^{−1/4} h′_o`."
+    },
+    {
+     "name": "MockTheta.V72.lemmaP36_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP36.lean",
+     "line": 479,
+     "scope": "**Lemma P36 (iii)** (v72). For any `X`, `Y` (first two statements, written without the factor `½`, i.e. as `2·(X·U₊ + Y·U₋)_j`): `H_Q(iQ^{1/2})·𝒯₁(i) + H_Q(−iQ^{1/2})·𝒯₁(−i) = 2(h_e X + Q^{1/4}h_o Y)` with `𝒯₁(±i) = X ∓ iQ^{1/4}Y`, and `H_Q(i)·𝒯₀(i) + H_Q(−i)·𝒯₀(−i) = 2(Q h′_e Y − Q^{3/4}h′_o X)` with `𝒯₀(±i) = Q(Y − Q^{−1/4}h′_o) ± iQ^{3/4}(X − h′_e)`; and for `X = 𝔰 + (−Q;Q)∞𝔐`, `Y = −𝔨 + ½(−Q;Q)∞` and both signs `s = ±i`: `X − sQ^{1/4}Y = Σ_n (−s)ⁿQ^{−n(n+2)/4}(−τ_n) + (−Q;Q)∞(𝔐 − (s/2)Q^{1/4})` and `Q(Y − Q^{−1/4}h′_o) + sQ^{3/4}(X − h′_e)` `= Σ_n (−s)ⁿQ^{−n(n+4)/4}(−τ_n) + (−Q;Q)∞(½Q − sQ^{3/4}(1 − 𝔐))`."
+    },
+    {
+     "name": "MockTheta.V72.lemmaP36",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP36.lean",
+     "line": 525,
+     "scope": "**Lemma P36** (v72): (i), (ii), (iii)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P47",
    "v": 78,
    "kind": "Lemma",
