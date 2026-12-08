@@ -146,7 +146,7 @@ Scope: in `K[z, z⁻¹][[s]]` (`K` any field, `Q = s²`), sum in the topology of
 convergence; `Θ = (Q)∞(z²; Q)∞(z⁻²; Q)∞`. The coefficient is written `(−1)ʲ(Q^{j(j+1)/2} +
 Q^{j(j−1)/2})` (`θc`). From the Jacobi triple product of the library.
 
-[formalises: v149 Lemma P126 (part)] -/
+[formalises: v149 Lemma P126 (i)] -/
 theorem hasSum_Θ : HasSum (fun j : ℤ ↦ ι (θc j) * z (2 * j)) (Θ : ZR K) := by
   have h0 := hasSum_σ (K := K)
   have h1 : HasSum (fun j : ℤ ↦ z 2 * σ (j - 1)) (z 2 * Θ₀ : ZR K) :=
@@ -217,7 +217,7 @@ Scope: in `K[[s]]`, `Q = s²`, for `j ≥ 0` (the case used in Lemma P127); `e_{
 Q^j(Q^{j+1}; Q)_m` by definition (`eC`). Not formalised: the vanishing for `−m < j < 0` and
 for `N ≢ m mod 2` (the odd case of `CT[Θ·c·z^N]` is `CT_Θ_mul_odd`), and part (iii).
 
-[formalises: v149 Lemma P126 (part)] -/
+[formalises: v149 Lemma P126 (ii, j ≥ 0)] -/
 theorem CT_Θ_H (m j : ℕ) :
     CT (Θ * (H m * z ((m : ℤ) + 2 * j))) = (-1) ^ j * X ^ (2 * j.choose 2) * (eC m j : K⟦X⟧) := by
   have e1 : (H m * z ((m : ℤ) + 2 * j) : ZR K) = ∑ i ∈ range (m + 1),

@@ -1044,12 +1044,13 @@
    "label": "P104",
    "status": "partial",
    "parts": {
-    "part": "proved"
+    "φ_α": "proved",
+    "ψ_m": "proved"
    },
    "decls": [
     {
      "name": "MockTheta.V128.lemmaP104_ψ",
-     "part": "part",
+     "part": "ψ_m",
      "status": "proved",
      "file": "lean/MockTheta/LemmaP104.lean",
      "line": 349,
@@ -1057,7 +1058,7 @@
     },
     {
      "name": "MockTheta.V128.lemmaP104_φ",
-     "part": "part",
+     "part": "φ_α",
      "status": "proved",
      "file": "lean/MockTheta/LemmaP104.lean",
      "line": 375,
@@ -1072,12 +1073,13 @@
    "label": "P126",
    "status": "partial",
    "parts": {
-    "part": "proved"
+    "i": "proved",
+    "ii, j ≥ 0": "proved"
    },
    "decls": [
     {
      "name": "MockTheta.ZS.hasSum_Θ",
-     "part": "part",
+     "part": "i",
      "status": "proved",
      "file": "lean/MockTheta/ZSeries.lean",
      "line": 150,
@@ -1085,7 +1087,7 @@
     },
     {
      "name": "MockTheta.ZS.CT_Θ_H",
-     "part": "part",
+     "part": "ii, j ≥ 0",
      "status": "proved",
      "file": "lean/MockTheta/ZSeries.lean",
      "line": 221,

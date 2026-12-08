@@ -345,7 +345,7 @@ Scope: in `K⸨X⸩` at `q = X`, at the points `x = qⁿ` (the form in which The
 the identity behind it, `x^m(1 − qx²)𝒯₂ψ_m(x) = x(1 − q^mx^{2m})`, is `Sψ_eq` for any `x ≠ 0`,
 `q ≠ 0` in any field. The uniqueness of `ψ_m` (Step 3) is not formalised.
 
-[formalises: v128 Lemma P104 (part)] -/
+[formalises: v128 Lemma P104 (ψ_m)] -/
 theorem lemmaP104_ψ (m n : ℕ) :
     T2val m (Bψ (pp : K⸨X⸩) m) ((pp : K⸨X⸩) ^ n) = ((pp : K⸨X⸩) ^ n) ^ (1 - (m : ℤ)) *
       (1 - pp ^ m * ((pp : K⸨X⸩) ^ n) ^ (2 * m)) / (1 - pp * ((pp : K⸨X⸩) ^ n) ^ 2) := by
@@ -371,7 +371,7 @@ Scope: in `K⸨X⸩` at `q = X`, at the points `x = qⁿ`, `n ≥ 1` (the form i
 it); the identity behind it, `(1 + x)x^a𝒯₁φ(x) = x(1 + x^{2a+1})`, is `Sφ_eq` for any `x ≠ 0`,
 `q ≠ 0` in any field. The uniqueness of `φ_α` (Step 3) is not formalised.
 
-[formalises: v128 Lemma P104 (part)] -/
+[formalises: v128 Lemma P104 (φ_α)] -/
 theorem lemmaP104_φ (a n : ℕ) (hn : 1 ≤ n) :
     T1val 1 a (Aφ (pp : K⸨X⸩) a) ((pp : K⸨X⸩) ^ n) = ((pp : K⸨X⸩) ^ n) ^ (1 - (a : ℤ)) *
       (1 + ((pp : K⸨X⸩) ^ n) ^ (2 * a + 1)) / (1 + pp ^ n) := by
