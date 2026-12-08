@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorem 115, v107 Theorem 118). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 115, v107 Theorem 118). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit c844980 (thirty-four results).
+Reviewed 8 Dec 2026 against `lean/` at commit 91a0176 (thirty-five results).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,8 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-2. **Lemma P83 (v104): the identity for all x.** The lemma states E(x)·E(rx) − O(x)·O(rx) = 1 for all x, and then its value at x = 1, z₀₀z₁₀ − Q·z₀₁z₁₁ = 1. `lemmaP83` states only the value at x = 1 but carries the whole tag, so the status reads "proved" (convention 1). Either add the general identity as a power series in x (ω(x) = Σ Q^{s²/4}xˢ/(Q)_s is the H of Lemma W of v30 in the base Q, and E(x)E(rx) − O(x)O(rx) = 1 is the even/odd form of `lemmaW_v30`'s second identity, so it should follow from it by splitting into even and odd parts), or tag the present theorem `[formalises: v104 Lemma P83 (at x = 1)]`.
-3. **Corollary 8 (v104): the last sentence.** The corollary is the table and the sentence "so 𝒜*, ℬ* are sums of two products (theta series)·(theta series)/(Q)∞², hence modular functions". `corollary8` states the table and carries the whole tag (status "proved"); its own scope line says the rest is not part of it. Please tag it `[formalises: v104 Corollary 8 (table)]`. The product form, (Q)∞²·𝒜* and (Q)∞²·ℬ* as differences of products of the T_a with the N(r, s), is within reach with Theorem 118 and could be a second part; "modular functions" needs modular forms and would stay open, so the status should be partial.
+4. **Theorem 113 (v105): a whole tag.** `theorem113_i` and `theorem113_ii` together state both bullets of the theorem, under the addendum's own proviso ("proved, given Lemma 3.1 of the paper and Bailey's lemma"): β_n is defined from the α_n of Lemma 3.1 by the Bailey relation, which is the content of that proviso, and Bailey's lemma is proved. By convention 1 a combining theorem `theorem113` with the tag `[formalises: v105 Theorem 113]` is therefore in order, with a scope line that says "given Lemma 3.1 of the paper (β_n = H_n(k, ℓ; b; q)), as in the addendum; that identification, (D2) and the analytic step for |q| < 1 are not formalised". If you prefer to keep the status partial until Lemma 3.1 itself is formalised, say so in the docstring of the two parts and this request is closed as well.
 
 ### Conventions (how the second instance needs the data)
 
@@ -28,6 +27,8 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Done
 
+- Lemma P83 (v104) for all x (request 2, 8 Dec 2026): `MockTheta.V104.lemmaP83_whole` with the whole tag; `lemmaP83` now tagged `(at x = 1)`. Done in `91a0176`.
+- Corollary 8 (v104) parts (request 3, 8 Dec 2026): `corollary8` tagged `(table)`, `corollary8_products` tagged `(products)`; status partial, since "modular functions" is not formalised. Done in `91a0176`.
 - Lemma P16 (v61) as a whole (request 1, 8 Dec 2026): `MockTheta.V61.lemmaP16` with (a)–(d), and (d) also alone as `lemmaP16_display`; done in `d0e1905`, status "proved". Scope lines were added to the tagged theorems of v28, v60 and v61 in the same commit (convention 3).
 - Proposition H (v39) (iii): the converse (G + D is a solution for every D = M·D′) is part of `propositionH` (requested in the first version of this review; done in `cb92115`).
 
@@ -226,11 +227,10 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v104 Lemma P83
 
-- **Lean:** `MockTheta.V104.lemmaP83` (`lean/MockTheta/LemmaP83.lean`), proved; tagged with the whole lemma.
-- **Definitions:** Rogers' series z₀₀ = Σ Q^{j²}/(Q)_{2j}, z₀₁ = Σ Q^{j²+j}/(Q)_{2j+1}, z₁₀ = Σ Q^{j²+j}/(Q)_{2j}, z₁₁ = Σ Q^{j²+2j}/(Q)_{2j+1} (`zR a b`): as in v104 and v107.
-- **Statement:** z₀₀z₁₀ − Q·z₀₁z₁₁ = 1, the value at x = 1. v104's proof is carried out in y = x² as identities of power series.
-- **Not formalised:** the identity E(x)·E(rx) − O(x)·O(rx) = 1 for all x, the first statement of the lemma.
-- **Verdict:** mismatch in the status: the tag claims the whole lemma, the statement covers its consequence at x = 1. Open request 2.
+- **Lean:** `MockTheta.V104.lemmaP83_whole` (whole tag) and `MockTheta.V104.lemmaP83` (part "at x = 1"), both in `lean/MockTheta/LemmaP83.lean`; status proved.
+- **Definitions:** Rogers' series z₀₀ = Σ Q^{j²}/(Q)_{2j}, z₀₁ = Σ Q^{j²+j}/(Q)_{2j+1}, z₁₀ = Σ Q^{j²+j}/(Q)_{2j}, z₁₁ = Σ Q^{j²+2j}/(Q)_{2j+1} (`zR a b`): as in v104 and v107. For the general identity, e(y) = Σ Q^{j²}y^j/(Q)_{2j} and o(y) = Σ Q^{j²+j}y^j/(Q)_{2j+1}, power series in y over Laurent series in Q.
+- **Statement:** `lemmaP83_whole`: e(y)·e(Qy) − Qy·o(y)·o(Qy) = 1 in y = x². With E(x) = e(x²), O(x) = Q^{1/4}x·o(x²) and O(rx) = Q^{3/4}x·o(Qx²) (r = Q^{1/2}) this is E(x)E(rx) − O(x)O(rx) = 1, the lemma's first statement; Lean avoids the half-integer powers of Q by working in y. `lemmaP83`: z₀₀z₁₀ − Q·z₀₁z₁₁ = 1, the value at x = 1.
+- **Verdict:** matches.
 
 ## v104 Theorem 111
 
@@ -248,10 +248,18 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v104 Corollary 8
 
-- **Lean:** `MockTheta.V104.corollary8` (`lean/MockTheta/Theorem111.lean`), proved; tagged with the whole corollary.
-- **Statement:** the eight entries of the table, (Q)∞·𝒜* and (Q)∞·ℬ* for F₁ and F₃, ℓ = 1, 2, with 𝒜* = R(a), ℬ* = R(b). Every entry checked against v104.
-- **Not formalised:** the last sentence (the product form with Rogers' products, and "hence modular functions").
-- **Verdict:** matches for the table; mismatch in the status (whole tag). Open request 3.
+- **Lean:** `MockTheta.V104.corollary8` (part "table") and `MockTheta.V104.corollary8_products` (part "products"), `lean/MockTheta/Theorem111.lean`; status partial.
+- **Statements:** the table: the eight entries (Q)∞·𝒜* and (Q)∞·ℬ* for F₁ and F₃, ℓ = 1, 2, with 𝒜* = R(a), ℬ* = R(b); every entry checked against v104. The products: (Q)∞²·𝒜* and (Q)∞²·ℬ* as combinations of the T_a·N(r, s), obtained from the table by Theorem 118 (z = T/(Q)∞); this is the corollary's "sums of two products (theta series)·(theta series)".
+- **Not formalised:** "hence modular functions" (needs modular forms).
+- **Verdict:** matches in part, as stated in `lean-status.json`.
+
+## v105 Theorem 113
+
+- **Lean:** `MockTheta.V105.theorem113_i` (part "i") and `MockTheta.V105.theorem113_ii` (part "ii"), `lean/MockTheta/Theorem113.lean`; status partial (no whole tag). Also `theorem113_A1`, `theorem113_B1` (untagged): the end cases φ₁ = x, ψ₁ = 1.
+- **Definitions:** α_n of both pairs (`α1`, `α2`) as in v105 §1 ("The pairs"): −q^{(k+1)n²−n}(1 − q^{2n})Σ_{ν=−n}^{n−1}(−1)^ν q^{−(p′ν²+βν)/2} relative to 1, ((1 − q^{2n+1})/(1 − q))q^{(k+1)n²+kn}Σ_{|ν|≤n} relative to q. β_n (`β1`, `β2`) is defined from α_n by the Bailey relation, Σ_{r≤n} α_r/((q)_{n−r}(aq)_{n+r}) with a = 1 and a = q; β₀ = 0 relative to 1, as in v105. The bases x, x^{−j}(x)_{j+1} and x^{−j}(qx)_j and the maps 𝒯₁, 𝒯₂ (`T1val`, `T2val`) are those of v105 §1. A[φ] (summed over n + 1, n ≥ 0) and B[ψ] as in v105. Exponents (`E1`, `E2`) are pn²/2 ∓ αn/2 − (p′ν² + βν)/2 with p = 2k + 3, p′ = 2k + 1, β = 2(k − ℓ) + 1, α = 2a + 1 in (i) and α = p − 2m in (ii); ν over [−n, n − 1] in (i) and [−n, n] in (ii). All as in v105.
+- **Statements:** (i) for every φ with 𝒯₁φ = x^{1−a}(1 + x^α)/(1 + x) at the points x = qⁿ, n ≥ 1 (α = 2a + 1; a = j + 1 in v105's notation, so a = 0 is α = 1), A[φ] equals the Hecke sum of (i). (ii) for every ψ with 𝒯₂ψ = x^{1−m}(1 − q^mx^{2m})/(1 − qx²) at x = qⁿ, n ≥ 0, B[ψ] equals the Hecke sum of (ii). φ_α and ψ_m of v105 satisfy these hypotheses by definition, so (i) and (ii) follow for A_α and B_α once β_n = H_n.
+- **Scope:** Laurent series over any field, q = X, X-adic sums; 0 ≤ ℓ ≤ k and m ≥ 0 allowed (broader than 1 ≤ ℓ ≤ k, m ≥ 1). Bailey's lemma at ρ₁ = q^{1+j} and ρ₁ → 1, ρ₂ → ∞ (the γ-identities of (D1)) is proved, by one summation (`hasSum_T`), so the "given Bailey's lemma" of v105 is discharged. Not formalised: Lemma 3.1 of the paper (β_n = H_n(k, ℓ; 1; q) and H_n(k, ℓ; 0; q)), so the link to A_α, B_α as defined with H_n; the existence and uniqueness of φ_α, ψ_m (D2), which the statement does not need; the analytic step for |q| < 1. Lemma 3.1 was checked numerically for k = 2 (`check_v107.py`, part D) and traced to Lovejoy 2014 and Hikami–Lovejoy (v105, note of 6 Dec 2026).
+- **Verdict:** matches, given Lemma 3.1 of the paper, which is the addendum's own proviso. Both bullets are covered; the status is partial only because there is no whole tag. Open request 4.
 
 ## v105 Theorem 115
 
