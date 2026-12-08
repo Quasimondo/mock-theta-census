@@ -536,6 +536,24 @@
    ]
   },
   {
+   "id": "Lemma P37",
+   "v": 73,
+   "kind": "Lemma",
+   "label": "P37",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V73.lemmaP37",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP37.lean",
+     "line": 235,
+     "scope": "**Lemma P37** (v73): `ν₀ = (Q;Q²)∞·h_e` and `ν₁ = (Q;Q²)∞·Q^{−1/4}h′_o`; so `𝐧 = (ν₀, −Qν₁) = (Q;Q²)∞·U₊` with `U₊ = (h_e, −Q^{3/4}h′_o)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P47",
    "v": 78,
    "kind": "Lemma",
