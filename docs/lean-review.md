@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v78). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v78). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 790a258 (seventeen results).
+Reviewed 8 Dec 2026 against `lean/` at commit d1251e9 (nineteen results).
 
 ## v28 Proposition N
 
@@ -101,12 +101,26 @@ Reviewed 8 Dec 2026 against `lean/` at commit 790a258 (seventeen results).
 - **Scope:** p formal; for complex |p| < 1 the double series converges absolutely (v60's first line of the proof), so the analytic statement follows.
 - **Verdict:** matches.
 
+## v61 Lemma P15
+
+- **Lean:** `MockTheta.V61.lemmaP15` with (i)–(iii) (`lean/MockTheta/Theorem44.lean`), proved.
+- **Definitions:** θ_j = Σ_{|n|≤j} (−1)ⁿp^{−n²} (`thetaJ`, written 1 + 2Σ), ψ_j = Σ_{n≤j} (−1)ⁿp^{−n(n+1)} with ψ₋₁ = 0 (`psiS n` = ψ_{n−1}), N_i[g] = Σ p^{2j²+(2i+1)j}g_j/(Q;Q)_j with Q = p², n_i = N_i[1], Υ_i = N_i[θ_j], Ψ_i = N_i[ψ_{j+i−1}], Π = (p;p²)∞: the notation of v61 (base p).
+- **Statements:** L(n)_i = 0, L(Υ)_i = −2p^{2i+2}(Q;Q)∞/(Q;Q)_{i+1}, L(Ψ)_i = −(−1)ⁱp^{−i(i+1)}Π, with L(Y)_i = Y_i − Y_{i+1} − p^{2i+3}Y_{i+2}. As in v61.
+- **Verdict:** matches.
+
 ## v61 Lemma P16
 
-- **Lean:** `MockTheta.lemmaP16_step`, `lemmaP16_finite` (`lean/MockTheta/Stage3Finite.lean`, tag "(finite identity)"), proved; `lean-status.json`: partial.
-- **Statements:** with Y_i = Y_{i+1} + p^{2i+3}Y_{i+2} + r_i and Ψ_i = Ψ_{i+1} + p^{2i+3}Ψ_{i+2} + σ_i (that is L(Y) = r, L(Ψ) = σ with v61's L): the recursion of W_i = Y_iΨ_{i+1} − Y_{i+1}Ψ_i and the iterated identity for W₀ for every I, in any commutative ring. As in v61.
-- **Not formalised:** the limit I → ∞ for bounded Y and the closed form with Π (the last display of the lemma).
+- **Lean:** `MockTheta.lemmaP16_step`, `lemmaP16_finite` (`lean/MockTheta/Stage3Finite.lean`, "(finite identity)") and `MockTheta.V61.lemmaP16_limit` (`lean/MockTheta/Theorem44.lean`, "(limit, formal bounds)"), proved; `lean-status.json`: partial.
+- **Statements:** with Y_i = Y_{i+1} + p^{2i+3}Y_{i+2} + r_i and Ψ_i = Ψ_{i+1} + p^{2i+3}Ψ_{i+2} + σ_i (that is L(Y) = r, L(Ψ) = σ): the recursion of W_i = Y_iΨ_{i+1} − Y_{i+1}Ψ_i, the iterated identity for W₀ for every I, and the limit W₀ = Σ_i (−1)ⁱp^{i²+2i}[r_iΨ_{i+1} − σ_iY_{i+1}] when v(Y_i) ≤ 1 and v(Ψ_i) ≤ exp(i² − i). These two bounds are the formal form of v61's "Y bounded" and |Ψ_I| ≤ C·I·|p|^{−I(I−1)}.
+- **Not stated separately:** the last display of the lemma, the same limit with σ of Lemma P15 inserted (−(−1)ⁱp^{i²+2i}σ_i = pⁱΠ); it is one line from P15 (iii) and is used inside the proof of Theorem 44. The status "partial" is conservative.
 - **Verdict:** matches in part, as recorded.
+
+## v61 Theorem 44
+
+- **Lean:** `MockTheta.V61.theorem44` with `theorem44_minus` (I2−) and `theorem44_plus` (I2+), proved.
+- **Statements:** (I2−) n₀Ψ₁ − n₁Ψ₀ = Π·Σ_k p^{2k²+3k}/((Q;Q)_k(1 − p^{2k+1})); (I2+) N₀[θ_j]Ψ₁ − N₁[θ_{j+1}]Ψ₀ = Π·Σ_k p^{2k²+3k}θ_k/((Q;Q)_k(1 − p^{2k+1})). As in v61.
+- **Scope:** p formal, in the field of Laurent series (θ_j and ψ_j have negative powers of p); for complex |p| < 1 the analytic statement follows by absolute convergence, as noted above (v61's bounds on θ_j, ψ_j are what make the sums converge there).
+- **Verdict:** matches.
 
 ## v78 Lemma P47
 
