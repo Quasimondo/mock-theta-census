@@ -830,6 +830,35 @@
    ]
   },
   {
+   "id": "Corollary 9",
+   "v": 105,
+   "kind": "Corollary",
+   "label": "9",
+   "status": "partial",
+   "parts": {
+    "A_α": "proved",
+    "B_α": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V105.corollary9_A",
+     "part": "A_α",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary9.lean",
+     "line": 240,
+     "scope": "**Corollary 9** (v105), the series `A_α`: `A_α = −𝒩⁺ − Σ_{i=1}^{d−1} q^{−i(d−i)}`, `d = (α − β)/2`, for `α = 2a + 1 ≤ 2k + 1`, `1 ≤ ℓ ≤ k`."
+    },
+    {
+     "name": "MockTheta.V105.corollary9_B",
+     "part": "B_α",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary9.lean",
+     "line": 471,
+     "scope": "**Corollary 9** (v105), the series `B_α`: `B_α = 𝒩⁺ + Σ_{i=0}^{e} q^{−i(e−i)}`, `e = (β − α)/2` (the sum is empty when `β < α`), for `α = 2a + 1 ≤ 2k + 1`, i.e. `m = k + 1 − a` in Theorem 113 (ii)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P84",
    "v": 105,
    "kind": "Lemma",

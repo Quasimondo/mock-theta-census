@@ -23,6 +23,7 @@ public import MockTheta.Characters
 public import MockTheta.LemmaP83
 public import MockTheta.Theorem111
 public import MockTheta.Theorem113
+public import MockTheta.Corollary9
 public import MockTheta.ForMathlib.GaussAlternating
 public import MockTheta.ForMathlib.ValuedStrong
 public import MockTheta.ForMathlib.PowerSeriesHasSum
