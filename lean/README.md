@@ -1,9 +1,11 @@
 # Lean formalisation (work in progress)
 
-Lean 4 + Mathlib formalisation of the *exact layer* of the project
+Lean 4 + Mathlib formalisation of the formal (algebraic) results of the project, which
+include the algebraic part of the *exact layer*
 (`docs/referee-questions-v1.md` §7, `docs/open-questions.md` "Formal verification"):
 identities between formal power series, starting with Theorem 32 (addendum v42).
-State integrals are out of scope.
+State integrals are out of scope. What can be formalised, and in which order: [`PLAN.md`](PLAN.md)
+(data: [`classification.json`](classification.json)).
 
 ## Dependencies
 

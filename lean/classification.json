@@ -1,0 +1,5563 @@
+[
+ {
+  "id": "v12 Theorem A",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Kernel state integral J = Φ_b-series term + sum of shifted integrals; contour shifts, residues",
+  "given": []
+ },
+ {
+  "id": "v12 Theorem B",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Shift relations and summed dual sums of state integrals I(u); contour/integral identities",
+  "given": []
+ },
+ {
+  "id": "v12 Theorem C",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Evaluation of state integral I(u) as bilinear q,p-series; four exact formulas via integrals",
+  "given": []
+ },
+ {
+  "id": "v14 Theorem 1",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansion of P·J on a sector; Laplace-type estimates",
+  "given": []
+ },
+ {
+  "id": "v15 Lemma 1′",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Euler–Maclaurin with explicit remainder bound for log(1+e^ζ) sums",
+  "given": []
+ },
+ {
+  "id": "v15 Lemma 2′",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Expansions of log 1/Φ_b in two forms with O(|t|^K) remainders",
+  "given": []
+ },
+ {
+  "id": "v15 Lemma 3′",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniform exponential bound on integrand along contour",
+  "given": []
+ },
+ {
+  "id": "v15 Lemma 4′",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Window expansion and conclusion of asymptotic theorem; analytic",
+  "given": []
+ },
+ {
+  "id": "v15 Lemma A",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Geometric distance conditions for Euler–Maclaurin paths; complex-plane estimates",
+  "given": []
+ },
+ {
+  "id": "v15 Proposition 1",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Descent inequality for leading exponent along contours; analytic bounds",
+  "given": []
+ },
+ {
+  "id": "v15 Theorem 2",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansion of P·J on extended sectors, both |q|<1 and |q|>1",
+  "given": []
+ },
+ {
+  "id": "v16 Lemma D",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Λ(w) shift by 2πiN with exponentially small error bound",
+  "given": []
+ },
+ {
+  "id": "v16 Lemma F",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Bound on Λ(w)+Li₂(−e^w)/t near strip edge",
+  "given": []
+ },
+ {
+  "id": "v16 Lemma S",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansion of −Λ(w) in strip with Bernoulli/polylog terms",
+  "given": []
+ },
+ {
+  "id": "v16 Lemma Φ",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Φ_b product formula, analyticity in b, functional equations via Faddeev integral",
+  "given": []
+ },
+ {
+  "id": "v16 Theorem 3",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniform asymptotic expansion of P·J on |arg x|≤60°",
+  "given": []
+ },
+ {
+  "id": "v17 Corollary G",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Exponential bound on D_N(w) along contour",
+  "given": []
+ },
+ {
+  "id": "v17 Corollary R",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "N residues approximate P·J to exponential accuracy",
+  "given": []
+ },
+ {
+  "id": "v17 Lemma G",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Bound on g(e^{−ω}) away from poles",
+  "given": []
+ },
+ {
+  "id": "v17 Lemma T",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Analyticity and bounds on residue terms τₙ(t) and Taylor coefficients",
+  "given": []
+ },
+ {
+  "id": "v17 Proposition 2",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Shift identity: P·J = residue sum + remainder integral; contour shift",
+  "given": []
+ },
+ {
+  "id": "v17 Theorem 4",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Gevrey-1 bounds on asymptotic remainder of P·J",
+  "given": []
+ },
+ {
+  "id": "v17 Theorem 5",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Borel summability via Nevanlinna–Sokal; resurgence",
+  "given": []
+ },
+ {
+  "id": "v18 Theorem Z",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Theorem Z: q-series F(z) as state integrals; I(a/b) closed form. Lemma-W-type series facts are A",
+  "given": []
+ },
+ {
+  "id": "v19 Lemma B",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Bounds on 1/Φ_b in strip and on ray",
+  "given": []
+ },
+ {
+  "id": "v19 Lemma L",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Laplace's method, standard saddle-point asymptotics",
+  "given": []
+ },
+ {
+  "id": "v19 Theorem 6",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotics of 𝓑₁..𝓑₄ as x→0 (Clausen exponents)",
+  "given": []
+ },
+ {
+  "id": "v19 Theorem 7",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Saddle-point asymptotics of decaying state integral I(a/b)",
+  "given": []
+ },
+ {
+  "id": "v19 Theorem 8",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Borel sum + exponentially small terms for ψ₁* near x→0",
+  "given": []
+ },
+ {
+  "id": "v20 Lemma R1",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limit of q-series at root of unity",
+  "given": []
+ },
+ {
+  "id": "v20 Lemma R2",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Limit of dual series W, W₃ as p→1 in Stolz angle",
+  "given": []
+ },
+ {
+  "id": "v20 Lemma R3",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Continuity in x of state integrals near real x",
+  "given": []
+ },
+ {
+  "id": "v20 Theorem 10",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotics of ψ₁*(e^{2πi/X}) as X→∞ (volume rule)",
+  "given": []
+ },
+ {
+  "id": "v20 Theorem 9",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Finite sums at even roots of unity equal combinations of state integrals",
+  "given": []
+ },
+ {
+  "id": "v21 Lemma R2′",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Limits of F_a, F_b, W, W₃ as p→−1 along a path",
+  "given": []
+ },
+ {
+  "id": "v21 Theorem 11",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limit at odd roots of unity = combination of state integrals",
+  "given": []
+ },
+ {
+  "id": "v21 Theorem 12",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotics of radial limit at odd roots of unity, X→∞",
+  "given": []
+ },
+ {
+  "id": "v22 Theorem 13",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Saddle-point asymptotics of growing state integral I((a−1)/b)",
+  "given": []
+ },
+ {
+  "id": "v22 Theorem 14",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Finite sum F(z;q₀) at even roots of unity equals state integrals",
+  "given": []
+ },
+ {
+  "id": "v23 Lemma J",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Bound |P·J(a/b)| at real x via unitarity of Φ_b",
+  "given": []
+ },
+ {
+  "id": "v23 Lemma U",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "|Φ_b(y)|=1 for real b,y; needs Faddeev integral definition",
+  "given": []
+ },
+ {
+  "id": "v23 Theorem 15",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotics of F(z;e^{2πi/X}), growth = hyperbolic volume",
+  "given": []
+ },
+ {
+  "id": "v24 Proposition M",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Values of state integrals at z=1, q via the S-matrix of Rogers–Ramanujan functions.",
+  "given": []
+ },
+ {
+  "id": "v24 Theorem 16",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Fifth-order mock theta laws via kernel/Mordell integrals and state integrals",
+  "given": [
+   "v24 Proposition M"
+  ]
+ },
+ {
+  "id": "v24 Theorem 17",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Kernel integrals equal Mordell integrals; rests on classical transformation laws.",
+  "given": []
+ },
+ {
+  "id": "v25 Lemma R3′",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Continuity lemma for state integrals extended to x₀≤1",
+  "given": []
+ },
+ {
+  "id": "v25 Theorem 18",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Theorems 9,11,14 at X=1,2,3; radial limits and state integrals",
+  "given": []
+ },
+ {
+  "id": "v26 Lemma V",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Inequality for Re V (with Li₂) along a line",
+  "given": []
+ },
+ {
+  "id": "v26 Theorem 7′",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Saddle-point asymptotics of I(a/b) uniformly for arg x≤60°",
+  "given": []
+ },
+ {
+  "id": "v27 Lemma J",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniformity of contour-turn bound in Lemma J for 0<x≤1",
+  "given": []
+ },
+ {
+  "id": "v27 Theorem 13",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Measured sector angle ε(a); proof open",
+  "given": []
+ },
+ {
+  "id": "v27 Theorem 15′",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Error decomposition with explicit bounds for F(z;e^{2πi/X})",
+  "given": []
+ },
+ {
+  "id": "v28 Proposition N",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Double-sum q-series identities for f*, ψ*, θ₄R; formal power series (N4 uses triple product)",
+  "given": []
+ },
+ {
+  "id": "v28 Theorem 19",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Growth asymptotics on rays and no modular growth: excludes mock/Maass forms",
+  "given": []
+ },
+ {
+  "id": "v29 Proposition C1",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "q-difference identity for Casoratian D_h from L·h=0, L·F=1; formal",
+  "given": []
+ },
+ {
+  "id": "v29 Proposition C2",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Casoratian D(z) as exact q-series identities (i)-(iv); the divergence remark is not needed.",
+  "given": []
+ },
+ {
+  "id": "v29 Proposition C3",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Recursions of integrals I_m, K_m, J_m; part (i), the equation for W, alone is A.",
+  "given": []
+ },
+ {
+  "id": "v30 Lemma E",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniform bounds on 1/Φ_b along line",
+  "given": []
+ },
+ {
+  "id": "v30 Lemma W",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Functional equation and Wronskian-type identity for H(y;r) as formal series in r^{1/4}",
+  "given": []
+ },
+ {
+  "id": "v30 Proposition E",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Absolute convergence, contour independence, holomorphy of state integrals",
+  "given": []
+ },
+ {
+  "id": "v30 Proposition Q",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "q-difference eqs of integrals, x→1/x symmetry, |q|>1 continuation",
+  "given": []
+ },
+ {
+  "id": "v30 Theorem 20",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Frame relation S = J̃⁻¹ΔJ with state integrals; det formula",
+  "given": []
+ },
+ {
+  "id": "v30 Theorem 21",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Modular transformations of q-frame under T, γ with state-integral matrices Ω; Γ₀(2)",
+  "given": []
+ },
+ {
+  "id": "v31 Lemma U",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniqueness of holomorphic matrix solutions on ℂ* of q-difference eq, |q|>1; Laurent coefficient argument",
+  "given": []
+ },
+ {
+  "id": "v31 Lemma U0",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Laurent series convergent on annulus solving q-difference eq with |q|>1 vanishes",
+  "given": []
+ },
+ {
+  "id": "v31 Proposition 1",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Dual frame relation with conjugate state-integral matrix Sᶜ",
+  "given": []
+ },
+ {
+  "id": "v31 Proposition 2",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Holomorphy domain of Ω⁽²⁾; analytic continuation",
+  "given": []
+ },
+ {
+  "id": "v31 Proposition U",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniqueness of entire solution of shift equations in a, Im x<0",
+  "given": []
+ },
+ {
+  "id": "v31 Theorem 22",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Holomorphic continuation of Ω_γ; quantum modular form",
+  "given": []
+ },
+ {
+  "id": "v32 Theorem 23",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Ω_γ as product of S-matrices at shifted moduli; holomorphic at x=0",
+  "given": []
+ },
+ {
+  "id": "v33 Lemma B",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Nonexistence via trace of cyclic 2×2 matrix products at root of unity; finite algebra",
+  "given": []
+ },
+ {
+  "id": "v33 Lemma W",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Euclidean-type word decomposition in Γ₀(2); integer matrix arithmetic",
+  "given": []
+ },
+ {
+  "id": "v33 Lemma Σ",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Frame transformation under Σ_m with state-integral matrices",
+  "given": []
+ },
+ {
+  "id": "v33 Proposition T",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Formal Taylor-in-x identity for 𝓕 derived from analytic Ω_γ continuation",
+  "given": []
+ },
+ {
+  "id": "v33 Theorem 24",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Product formula of Ω_g over Γ₀(2), holomorphic quantum modular form",
+  "given": []
+ },
+ {
+  "id": "v33 Theorem 25",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Non-continuation across real axis of S, Ω_γ",
+  "given": []
+ },
+ {
+  "id": "v34 Proposition E′",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Holomorphy of y-deformed kernel integral; meromorphy of W",
+  "given": []
+ },
+ {
+  "id": "v34 Proposition I",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Inversion relation for W via S-transformation of frames; integrals",
+  "given": []
+ },
+ {
+  "id": "v34 Theorem 26",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "S and T transformation of y-deformed frame; state integrals",
+  "given": []
+ },
+ {
+  "id": "v34 Theorem Y",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "𝔉(z,y;q) expressed via kernel and state integrals",
+  "given": []
+ },
+ {
+  "id": "v35 Lemma E′",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Bounds on 1/Φ_b on shifted lines, uniform on compacta",
+  "given": []
+ },
+ {
+  "id": "v35 Lemma L",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Admissible lines, contour independence, residue differences of integrals",
+  "given": []
+ },
+ {
+  "id": "v35 Proposition M",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Meromorphic continuation of first row of S_y in (a,κ,x)",
+  "given": []
+ },
+ {
+  "id": "v35 Theorem 27",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Identity conj W(Q′)·W(Q)·A_lat = 1 of meromorphic functions of integrals",
+  "given": []
+ },
+ {
+  "id": "v35 Theorem Y′",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Truncated sum of 𝔉 terms equals integral expression",
+  "given": []
+ },
+ {
+  "id": "v36 Theorem 28",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Fifth-order mock theta S-transformation with Mordell-integral terms N₀,N₁",
+  "given": [
+   "v24 Theorem 16",
+   "v24 Theorem 17"
+  ]
+ },
+ {
+  "id": "v37 Lemma C",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Covariance of Ω_g under lattice shifts; state-integral matrices",
+  "given": []
+ },
+ {
+  "id": "v37 Lemma W2",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "SL₂(ℤ) Euclidean word decomposition with positivity of linear forms; integer arithmetic",
+  "given": []
+ },
+ {
+  "id": "v37 Theorem 29",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Ω for SL₂(ℤ) as product of W⁻¹; meromorphic continuation",
+  "given": []
+ },
+ {
+  "id": "v37 Theorem 30",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Cocycle property of Ω_g on domains; analytic continuation",
+  "given": []
+ },
+ {
+  "id": "v38 Observation F1",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Kernel integrals below axis = false theta pair half-period function",
+  "given": [
+   "v51 Theorem 33"
+  ]
+ },
+ {
+  "id": "v38 Observation F2",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Kernel integral below axis equals false theta expressions",
+  "given": [
+   "v52 Theorem 34"
+  ]
+ },
+ {
+  "id": "v38 Observation W",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Finite identity: matrix M on span(u₁,u₇) equals −𝒮; exact cyclotomic arithmetic",
+  "given": []
+ },
+ {
+  "id": "v38 Proposition X",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Abstract functional-law algebra; c(τ)c(−1/τ)=±1 via branch of (−iτ)^{−1/2}; N abstract",
+  "given": []
+ },
+ {
+  "id": "v39 Observation T",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Consistency identity for kernel integrals below axis",
+  "given": [
+   "v61 Theorem 45"
+  ]
+ },
+ {
+  "id": "v39 Proposition H",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Pure linear algebra on law G=N+M·G′ with E²=1",
+  "given": []
+ },
+ {
+  "id": "v39 Proposition S",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Eigenstructure of E=M·M′ built from state-integral matrices; decomposition of w",
+  "given": [
+   "v34 Theorem 26"
+  ]
+ },
+ {
+  "id": "v39 Proposition T",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Transformation M(τ)V(R̃)=ρV(R) for q-series under τ→−1/τ, from state-integral frame",
+  "given": [
+   "v30 Theorem 20"
+  ]
+ },
+ {
+  "id": "v40 Lemma L",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Explicit left eigenrow ℓ of E; A-part: Casoratian A₁A₃+A₂B₁=2 as formal series",
+  "given": []
+ },
+ {
+  "id": "v40 Proposition G",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Projection identities for w, g; (i)–(v) A-level linear algebra given M,E,D₊",
+  "given": [
+   "v40 Lemma L"
+  ]
+ },
+ {
+  "id": "v41 Proposition G′",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Eigen-decomposition of w with kernel integrals; (i),(iii) algebraic",
+  "given": []
+ },
+ {
+  "id": "v41 Theorem 31",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal identities among G,u,v,𝒯 (special case of Thm 32); A. Items 3 (scalar laws, kernel integrals) are C.",
+  "given": []
+ },
+ {
+  "id": "v42 Theorem 32",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "q-series identity for 𝔉 via q-binomial theorem twice; define 𝔉,H,𝒯_y as formal series.",
+  "given": []
+ },
+ {
+  "id": "v43 Proposition J",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "State integral I(u_k) expressed as q,p-series; needs Φ_b integrals.",
+  "given": []
+ },
+ {
+  "id": "v48 Proposition K",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "𝒪(−q) via state integrals J_{±1} and dual nome p; analytic.",
+  "given": [
+   "v43 Proposition J",
+   "v41 Theorem 31"
+  ]
+ },
+ {
+  "id": "v49 Proposition K′",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "𝒪(q) via state integrals J₀,J₂; plus numerical saddle/asymptotic items.",
+  "given": [
+   "v43 Proposition J",
+   "v42 Theorem 32"
+  ]
+ },
+ {
+  "id": "v51 Corollary A",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Unique solution of continued law below axis; period integrals of ĝ.",
+  "given": [
+   "v51 Theorem 33"
+  ]
+ },
+ {
+  "id": "v51 Corollary B",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Mock modular completion with nonholomorphic integral, ∂/∂τ̄; modular transformation part is B.",
+  "given": [
+   "v51 Theorem 33"
+  ]
+ },
+ {
+  "id": "v51 Corollary C",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Mordell integrals as period integrals; the character identity χ̂→χ^{AB} alone is A.",
+  "given": []
+ },
+ {
+  "id": "v51 Lemma P1",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "(iii) growth estimate at cusps is C; (i),(ii) theta transformation laws alone are B.",
+  "given": []
+ },
+ {
+  "id": "v51 Lemma P2",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Mordell integral equals period integral of theta; contour/integral analysis.",
+  "given": []
+ },
+ {
+  "id": "v51 Lemma P3",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Period integral representation and functional law for Θ̂ for Im τ<0.",
+  "given": []
+ },
+ {
+  "id": "v51 Theorem 33",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Equality of holomorphic functions N=P on cut plane; analytic continuation.",
+  "given": [
+   "v36 Theorem 28"
+  ]
+ },
+ {
+  "id": "v52 Lemma P4",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Modular transformation of theta pair g^{AB} under z→−4/z; cusp smallness is C.",
+  "given": []
+ },
+ {
+  "id": "v52 Lemma P5",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Mordell term M(x) as period integrals, continuation across axis.",
+  "given": [
+   "v24 Theorem 17"
+  ]
+ },
+ {
+  "id": "v52 Theorem 34",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Other side of ψ₀,ψ₁ via continued kernel integrals below axis.",
+  "given": [
+   "v24 Theorem 16",
+   "v24 Theorem 17"
+  ]
+ },
+ {
+  "id": "v53 Lemma P6",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Period integral Π identities and M(x) on cut plane.",
+  "given": [
+   "v24 Theorem 17"
+  ]
+ },
+ {
+  "id": "v53 Proposition P7",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniqueness of solutions of functional law on half-plane; integrals R(u).",
+  "given": []
+ },
+ {
+  "id": "v53 Theorem 35",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniqueness of continued laws, period integrals; analytic.",
+  "given": [
+   "v24 Theorem 16",
+   "v24 Theorem 17"
+  ]
+ },
+ {
+  "id": "v54 Lemma P8",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Modular transformation law of theta series h₃ under z→−1/z.",
+  "given": []
+ },
+ {
+  "id": "v54 Theorem 36",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Continued third-order law uniqueness; f⋆ outside disc; analytic.",
+  "given": []
+ },
+ {
+  "id": "v55 Lemma P10",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "(ii) Mordell-type 𝒦, μ integrals; (i) partial fraction in w alone is A.",
+  "given": []
+ },
+ {
+  "id": "v55 Lemma P9",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "State integrals J, I as sums of 𝒦 integrals.",
+  "given": []
+ },
+ {
+  "id": "v55 Theorem 37",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Theorem on state integrals I,J (numerics shown); (★) power-series identity alone is A.",
+  "given": []
+ },
+ {
+  "id": "v56 Corollary E",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Relations among state integrals I and Mordell μ.",
+  "given": []
+ },
+ {
+  "id": "v56 Corollary F",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Three-term relation for state integrals I.",
+  "given": []
+ },
+ {
+  "id": "v56 Theorem 38",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Kernel/state integral evaluation (Theorem 38); text shown is numeric check.",
+  "given": []
+ },
+ {
+  "id": "v57 Observation S1",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Law for n₋ (kernel integrals) on Im τ<0.",
+  "given": [
+   "v61 Theorem 45"
+  ]
+ },
+ {
+  "id": "v57 Observation S2",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "n₊ via kernel integrals and period integral Π₂; Weber transformation B-level.",
+  "given": [
+   "v66 Theorem 52"
+  ]
+ },
+ {
+  "id": "v58 Corollary H",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Functional law with Mordell integral N₂ across axis (text is numeric check).",
+  "given": [
+   "v58 Theorem 39",
+   "v53 Proposition P7"
+  ]
+ },
+ {
+  "id": "v58 Lemma P11",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Mordell integral N₂: integral representation and transformation.",
+  "given": []
+ },
+ {
+  "id": "v58 Theorem 39",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Law Ŷ(u)+c(u)Ŷ(−1/u)=N₂(u) with period integral.",
+  "given": []
+ },
+ {
+  "id": "v59 Lemma P12",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Evaluation of Mordell integral μ((j+½)τ) via theta partial sums.",
+  "given": []
+ },
+ {
+  "id": "v59 Lemma P13",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Mordell integral μ(½;τ) as mock modular combination.",
+  "given": []
+ },
+ {
+  "id": "v59 Proposition T′",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Eigen-relation for matrix M(τ) of integral law.",
+  "given": [
+   "v30 Theorem 20"
+  ]
+ },
+ {
+  "id": "v59 Theorem 40",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "N(τ) from kernel integrals, includes μ(½;τ).",
+  "given": [
+   "v56 Theorem 38"
+  ]
+ },
+ {
+  "id": "v59 Theorem 41",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "n_± laws of kernel integrals in terms of q-series; analytic.",
+  "given": [
+   "v56 Theorem 38"
+  ]
+ },
+ {
+  "id": "v60 Lemma P14",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Finite Gaussian binomial identities (Gauss) after (−p;p)∞ multiplication; formal.",
+  "given": []
+ },
+ {
+  "id": "v60 Theorem 42",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal power series identity for tail series 𝔱.",
+  "given": []
+ },
+ {
+  "id": "v60 Theorem 43",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "q-series identities (I1); v76 Thm 73 proves them without integrals.",
+  "given": []
+ },
+ {
+  "id": "v61 Lemma P15",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Recurrence operator L on sequences of q-series; Euler identities.",
+  "given": []
+ },
+ {
+  "id": "v61 Lemma P16",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Telescoping recursion; tail vanishes p-adically in formal setting.",
+  "given": []
+ },
+ {
+  "id": "v61 Theorem 44",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Wronskian-type q-series identities (I2±) via Lemmas P15/P16.",
+  "given": []
+ },
+ {
+  "id": "v61 Theorem 45",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "n_± kernel integrals, μ(½;τ), matrix law N+M N′.",
+  "given": [
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v56 Theorem 38"
+  ]
+ },
+ {
+  "id": "v61 Theorem 46",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "n₊ law and solution set of continued law; analytic.",
+  "given": [
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v56 Theorem 38"
+  ]
+ },
+ {
+  "id": "v63 Corollary B",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Algebraic consequences given (K5) and Andrews' relation; q-series identities (mock theta μ appears).",
+  "given": []
+ },
+ {
+  "id": "v63 Proposition B",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "q-series identity given (K5); B_e product identity; formal.",
+  "given": []
+ },
+ {
+  "id": "v64 Lemma P17",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Appell–Lerch sum m(x,q,z) shift identities; needs m definition/theory.",
+  "given": []
+ },
+ {
+  "id": "v64 Lemma P18",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Meromorphic/elliptic function a(ζ): poles, orders, limits.",
+  "given": []
+ },
+ {
+  "id": "v64 Lemma P19",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Liouville-type argument for elliptic a(ζ); consequence a theta quotient.",
+  "given": []
+ },
+ {
+  "id": "v64 Theorem 47",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "q-series identity involving Appell–Lerch 𝔪; proof via elliptic function a.",
+  "given": []
+ },
+ {
+  "id": "v64 Theorem 48",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Mock theta identity 𝔪=½μ−…; N(τ) law consequence is C.",
+  "given": []
+ },
+ {
+  "id": "v65 Lemma P20",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Mordell integral h(w) quasi-periodicity and uniqueness of entire function.",
+  "given": []
+ },
+ {
+  "id": "v65 Lemma P21",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Appell-type meromorphic functions: quasi-periodicity, residues.",
+  "given": []
+ },
+ {
+  "id": "v65 Lemma P22",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Appell–Lerch m(1,q,ζ) in terms of 𝔪 and elliptic P; needs AL theory.",
+  "given": []
+ },
+ {
+  "id": "v65 Proposition M",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Mordell integral h decomposed via Appell-type functions.",
+  "given": []
+ },
+ {
+  "id": "v65 Theorem 49",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Transformation of Mordell integral μ(½;τ) (Zwegers).",
+  "given": []
+ },
+ {
+  "id": "v65 Theorem 50",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "n₊ law with kernel integrals; analytic.",
+  "given": [
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v56 Theorem 38"
+  ]
+ },
+ {
+  "id": "v66 Lemma P23",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Integral K(w) quasi-periodicity, entire uniqueness.",
+  "given": []
+ },
+ {
+  "id": "v66 Lemma P24",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Appell-type a(v) quasi-periodicity and residues.",
+  "given": []
+ },
+ {
+  "id": "v66 Proposition M₂",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Integral K(w) as Appell-type sums; contour/residue.",
+  "given": []
+ },
+ {
+  "id": "v66 Theorem 51",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Mock transformation law with Mordell integral N₂.",
+  "given": []
+ },
+ {
+  "id": "v66 Theorem 52",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "n₊ with period integral Π₂; analytic.",
+  "given": [
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v56 Theorem 38"
+  ]
+ },
+ {
+  "id": "v67 Lemma P25",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Hauptmodul of theta group; holomorphic functions on half-plane.",
+  "given": []
+ },
+ {
+  "id": "v67 Lemma P26",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Modular identity/transformation of s^h (B) plus zeros in half-plane (C).",
+  "given": []
+ },
+ {
+  "id": "v67 Lemma P27",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Growth bounds for |R|<1.",
+  "given": []
+ },
+ {
+  "id": "v67 Lemma P28",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Bounds/asymptotics at cusp.",
+  "given": []
+ },
+ {
+  "id": "v67 Theorem 53",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Classification of holomorphic solutions of continued law.",
+  "given": [
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v56 Theorem 38"
+  ]
+ },
+ {
+  "id": "v67 Theorem 54",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Growth rates and uniqueness via bounds.",
+  "given": [
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v56 Theorem 38"
+  ]
+ },
+ {
+  "id": "v68 Corollary I",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniqueness of order-2 mock solution via growth bounds.",
+  "given": []
+ },
+ {
+  "id": "v68 Corollary J",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniqueness of order-3 solution via growth bounds.",
+  "given": []
+ },
+ {
+  "id": "v68 Proposition W",
+  "status": "classical / literature",
+  "cls": "C",
+  "lean": "C",
+  "note": "Classical Wronskian/valence bound written out; holomorphic modular analysis.",
+  "given": []
+ },
+ {
+  "id": "v68 Theorem 55",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Classification of weight ½ solutions on theta group with growth bounds.",
+  "given": [
+   "v67 Lemma P25"
+  ]
+ },
+ {
+  "id": "v68 Theorem 56",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniqueness of modular-type functions of given shape; half-plane analysis.",
+  "given": []
+ },
+ {
+  "id": "v69 Lemma P29",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "(a),(c) modular laws B and zeros C; (b) leading coefficients alone A.",
+  "given": []
+ },
+ {
+  "id": "v69 Lemma P30",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic bounds near cusp 1.",
+  "given": []
+ },
+ {
+  "id": "v69 Theorem 57",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Classification of solutions of vector-valued law.",
+  "given": [
+   "v67 Lemma P25"
+  ]
+ },
+ {
+  "id": "v69 Theorem 58",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Growth bounds and uniqueness below rate π²/30.",
+  "given": [
+   "v36 Theorem 28"
+  ]
+ },
+ {
+  "id": "v70 Corollary K",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Modular identity (B) and solution classification (C).",
+  "given": []
+ },
+ {
+  "id": "v70 Lemma P31",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "(a),(c) transformation laws B; (b) zeros/no-zeros in half-plane C.",
+  "given": []
+ },
+ {
+  "id": "v70 Lemma P32",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Solutions of law as holomorphic functions on half-plane.",
+  "given": []
+ },
+ {
+  "id": "v70 Lemma P33",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Integral representation and bounds of L(r,α).",
+  "given": []
+ },
+ {
+  "id": "v70 Theorem 59",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Classification of solution pairs on half-plane.",
+  "given": []
+ },
+ {
+  "id": "v70 Theorem 60",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniqueness of Ramanujan's functions by law (F); analytic.",
+  "given": [
+   "v24 Theorem 16"
+  ]
+ },
+ {
+  "id": "v70 Theorem 61",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limits of φ₀, φ₁ at r→−1.",
+  "given": [
+   "v24 Theorem 16",
+   "v24 Theorem 17",
+   "v36 Theorem 28"
+  ]
+ },
+ {
+  "id": "v71 Lemma P34",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Laplace-type estimates for sums T_n.",
+  "given": []
+ },
+ {
+  "id": "v71 Lemma P35",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Bounds/transformations involving N₂ integral.",
+  "given": [
+   "v66 Theorem 51"
+  ]
+ },
+ {
+  "id": "v71 Theorem 62",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotics at R→±1.",
+  "given": [
+   "v66 Theorem 51",
+   "v67 Theorem 53"
+  ]
+ },
+ {
+  "id": "v72 Lemma P36",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "q-series identities among h_e,h′_e,h_o,h′_o,H_Q,𝒯; formal algebra.",
+  "given": []
+ },
+ {
+  "id": "v72 Observation E",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Eigen-relations for matrix ℳ(x) of integrals.",
+  "given": [
+   "v73 Theorem 64"
+  ]
+ },
+ {
+  "id": "v72 Observation S3",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Law of ψ* continued below axis with integrals; RHS q-series.",
+  "given": [
+   "v73 Theorem 67"
+  ]
+ },
+ {
+  "id": "v72 Proposition L",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Zwegers transformation with Mordell integral.",
+  "given": []
+ },
+ {
+  "id": "v72 Theorem 63",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "n₊, n₋ laws with integrals and solution families.",
+  "given": [
+   "v72 Observation S3",
+   "v72 Observation E",
+   "v73 Theorem 67",
+   "v73 Theorem 64",
+   "v72 Proposition L",
+   "v67 Lemma P28",
+   "v67 Theorem 53"
+  ]
+ },
+ {
+  "id": "v73 Lemma P37",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Product formulas for q-series ν₀, ν₁.",
+  "given": []
+ },
+ {
+  "id": "v73 Lemma P38",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Recurrences, formal limits, Wronskian identities for q-series sequences.",
+  "given": []
+ },
+ {
+  "id": "v73 Lemma P39",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "q-series identity 𝔨=−(−Q;Q)∞Λ and Wronskian.",
+  "given": []
+ },
+ {
+  "id": "v73 Lemma P40",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Appell–Lerch sum symmetry; trivial once m defined.",
+  "given": []
+ },
+ {
+  "id": "v73 Lemma P41",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "𝒩 and ℳ columns via state integrals.",
+  "given": [
+   "v55 Theorem 37",
+   "v60 Theorem 42",
+   "v60 Theorem 43"
+  ]
+ },
+ {
+  "id": "v73 Proposition U",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-C",
+  "note": "q-series identity for Υ₀,Υ₁; v76 Thm 72 proves it formally.",
+  "given": [
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v30 Proposition Q"
+  ]
+ },
+ {
+  "id": "v73 Theorem 64",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Eigen-relation of integral matrix ℳ.",
+  "given": [
+   "v30 Theorem 20",
+   "v30 Proposition Q"
+  ]
+ },
+ {
+  "id": "v73 Theorem 65",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "n_± kernel integrals in terms of q-series.",
+  "given": [
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v30 Proposition Q",
+   "v76 Theorem 72",
+   "v76 Theorem 73"
+  ]
+ },
+ {
+  "id": "v73 Theorem 66",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "q-series identity for X with Appell–Lerch 𝔪 and m(q^{2k},q²,q).",
+  "given": []
+ },
+ {
+  "id": "v73 Theorem 67",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Law relating integrals 𝒩,ℳ at P to Q-series; needs state integrals. Q-side lemmas P37-P39 are A; Thm 66 is B",
+  "given": [
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v30 Proposition Q"
+  ]
+ },
+ {
+  "id": "v74 Lemma P42",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Two-sided inequality for log(−Pw;P²)∞ vs Li₂; real-analytic bounds",
+  "given": []
+ },
+ {
+  "id": "v74 Theorem 68",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Formula with kernel integrals K̃ and asymptotics with explicit error bounds",
+  "given": [
+   "v73 Theorem 67",
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v30 Proposition Q"
+  ]
+ },
+ {
+  "id": "v74 Theorem 69",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansion of W(−e^{−ε}); coefficients b_k in ℚ(√5) computed; analytic",
+  "given": [
+   "v74 Theorem 68"
+  ]
+ },
+ {
+  "id": "v75 Lemma P43",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Bilateral sum = theta quotient × Nahm sums; exact q-series identity (Weber functions are products)",
+  "given": []
+ },
+ {
+  "id": "v75 Lemma P44",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "F(z) expressed via Φ_b kernel integrals J, I; state integrals",
+  "given": [
+   "v18 Theorem Z"
+  ]
+ },
+ {
+  "id": "v75 Theorem 70",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Modular law w̌(r)=N(τ)+M(τ)w̌(r̃) with kernel integrals N",
+  "given": [
+   "v34 Theorem 26",
+   "v39 Proposition S"
+  ]
+ },
+ {
+  "id": "v75 Theorem 71",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Law of integrals below the axis; listed series coefficients are only computed",
+  "given": [
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v56 Theorem 38",
+   "v30 Proposition Q"
+  ]
+ },
+ {
+  "id": "v76 Lemma P45",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Lambert/Appell–Lerch-type bilateral sums B(z), K(z) = theta quotients; maybe A via formal Laurent + JTP",
+  "given": []
+ },
+ {
+  "id": "v76 Lemma P46",
+  "status": "classical / literature",
+  "cls": "D",
+  "lean": "D",
+  "note": "Classical theta product identities, cited; (a),(b) would be A via Jacobi triple product",
+  "given": []
+ },
+ {
+  "id": "v76 Theorem 72",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "q-series formulas for ν_i, Υ_i for all i∈ℤ; formal identities with β_n weights",
+  "given": []
+ },
+ {
+  "id": "v76 Theorem 73",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "q-series formulas for 𝔑, Θ^{(I)} on half-integer lattice; formal identities",
+  "given": []
+ },
+ {
+  "id": "v77 Theorem 74",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Generating function = E(z)·m(1,q,−z), Appell–Lerch sum and mock 𝔪; needs AL theory",
+  "given": []
+ },
+ {
+  "id": "v77 Theorem 75",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B-blocked-by-C",
+  "note": "Ψ̂ generating function theta quotient; involves mock 𝔪 and Appell–Lerch (via Thm 74)",
+  "given": [
+   "v73 Theorem 66",
+   "v73 Theorem 67",
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v30 Proposition Q"
+  ]
+ },
+ {
+  "id": "v78 Lemma P47",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Functional equation F(z)=1+zqF(zq)+zq²F(zq²) and for other half; formal q-difference",
+  "given": []
+ },
+ {
+  "id": "v78 Proposition V",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Product identity 2(−Q;Q)²σ^h = −4ĉ between eta/theta quotients; formal",
+  "given": []
+ },
+ {
+  "id": "v78 Theorem 76",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Solutions of recursion (R) and Q-adic expansions as i→±∞; formal q-series, O(|Q|^N) as valuations",
+  "given": []
+ },
+ {
+  "id": "v79 Lemma P48",
+  "status": "classical / literature",
+  "cls": "D",
+  "lean": "D",
+  "note": "Classical Kronecker and Appell–Lerch difference formulas, cited",
+  "given": []
+ },
+ {
+  "id": "v79 Theorem 77",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "q-Borel sums f_μ: meromorphy/functional eq (analytic) and lattice identity via Appell–Lerch m",
+  "given": []
+ },
+ {
+  "id": "v80 Observation L1",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Lattice values of canonical other side from integrals equal Ψ̂_k; needs Thm 82 (integrals)",
+  "given": [
+   "v83 Theorem 82",
+   "v77 Theorem 75"
+  ]
+ },
+ {
+  "id": "v81 Observation D1",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Lattice values of Borel sums g_ν = G + ε(ν)V₊; ε via Appell–Lerch m and mock 𝔪",
+  "given": []
+ },
+ {
+  "id": "v81 Observation D2",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Duality f_μ = c_a[J − I·g_ν + …] with Φ_b kernel integrals",
+  "given": [
+   "v83 Theorem 82"
+  ]
+ },
+ {
+  "id": "v81 Theorem 78",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "q-Borel transform and sums g_ν as meromorphic solutions; formula for h_n, φ alone is A",
+  "given": []
+ },
+ {
+  "id": "v82 Theorem 79",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Generating function of lattice values = theta quotient / Appell–Lerch difference; AL weights",
+  "given": []
+ },
+ {
+  "id": "v82 Theorem 80",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "ε(ν) via m(1,R²,ν), 𝔪 and theta constants; Appell–Lerch theory",
+  "given": []
+ },
+ {
+  "id": "v82 Theorem 81",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Duality at z=−1,−q with integrals; constant identity is an eta transformation law (B)",
+  "given": [
+   "v73 Theorem 64",
+   "v73 Theorem 66",
+   "v73 Theorem 67",
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v30 Proposition Q"
+  ]
+ },
+ {
+  "id": "v83 Lemma P49",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Shift relations of kernel integrals j₀,i₀,i₁ of Φ_b",
+  "given": [
+   "v30 Proposition Q"
+  ]
+ },
+ {
+  "id": "v83 Lemma P50",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Integral operator 𝒦 maps flat solution to multiple; state integrals",
+  "given": [
+   "v73 Theorem 64"
+  ]
+ },
+ {
+  "id": "v83 Lemma P51",
+  "status": "classical / literature",
+  "cls": "D",
+  "lean": "D",
+  "note": "Classical Appell–Lerch difference formula, cited; (ii) consequence",
+  "given": []
+ },
+ {
+  "id": "v83 Theorem 82",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Duality of Borel sums through Φ_b integrals for all z",
+  "given": [
+   "v73 Theorem 64",
+   "v73 Theorem 66",
+   "v73 Theorem 67",
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v30 Proposition Q",
+   "v88 Theorem 89"
+  ]
+ },
+ {
+  "id": "v84 Lemma P52",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B-blocked-by-C",
+  "note": "Constants as values of Lambert function S_B; Appell–Lerch/Weierstrass identities",
+  "given": [
+   "v82 Theorem 80",
+   "v77 Theorem 75"
+  ]
+ },
+ {
+  "id": "v84 Lemma P53",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Weber-function expressions at u=1−1/w; modular transformation laws",
+  "given": []
+ },
+ {
+  "id": "v84 Theorem 83",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Duality in every direction via Φ_b integrals",
+  "given": [
+   "v73 Theorem 64",
+   "v73 Theorem 66",
+   "v73 Theorem 67",
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v30 Proposition Q",
+   "v88 Theorem 89"
+  ]
+ },
+ {
+  "id": "v84 Theorem 84",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B-blocked-by-C",
+  "note": "Law ε[β](u)=ρ₊ε[−β/u](−1/u); modular transformation of elliptic constants",
+  "given": [
+   "v65 Theorem 50",
+   "v82 Theorem 80",
+   "v30 Theorem 20",
+   "v55 Theorem 37",
+   "v56 Theorem 38"
+  ]
+ },
+ {
+  "id": "v84 Theorem 85",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniqueness via growth at cusp 1; (a) linear-algebra part is B",
+  "given": [
+   "v67 Theorem 53",
+   "v82 Theorem 80"
+  ]
+ },
+ {
+  "id": "v85 Observation M1",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limits at roots of unity; finite-sum side alone is A",
+  "given": [
+   "v97 Theorem 104"
+  ]
+ },
+ {
+  "id": "v85 Observation M2",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Hecke-type cone sum identity; proved only via Maass forms (Thm 103); (ii) Rogers mod-20 identity",
+  "given": [
+   "v96 Theorem 103",
+   "v92 Theorem 94",
+   "v107 Theorem 118"
+  ]
+ },
+ {
+  "id": "v85 Observation M3",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limits at roots of unity of Ĝ(−Q^k)",
+  "given": [
+   "v97 Theorem 105"
+  ]
+ },
+ {
+  "id": "v85 Theorem 86",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal power series identities in ζ for Hi, Tt, 𝒯°; functional equation of Ĝ",
+  "given": []
+ },
+ {
+  "id": "v86 Observation M4",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Law of Ĝ^{(k)} with Φ_b kernel integrals",
+  "given": [
+   "v90 Theorem 92",
+   "v89 Theorem 91"
+  ]
+ },
+ {
+  "id": "v86 Observation M5",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "x→x+1 permutes Ĝ^{(k)}; follows from Thm 92 (Appell–Lerch sums with direction)",
+  "given": [
+   "v90 Theorem 92"
+  ]
+ },
+ {
+  "id": "v86 Observation M6",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical limits Q→±1; not proved",
+  "given": []
+ },
+ {
+  "id": "v86 Theorem 87",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Θ_d properties from Appell–Lerch identities (m1)-(m3); needs AL sums",
+  "given": []
+ },
+ {
+  "id": "v87 Lemma P54",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Kernel integral relations j₀,i₀,i₁",
+  "given": [
+   "v30 Proposition Q",
+   "v88 Lemma P56"
+  ]
+ },
+ {
+  "id": "v87 Lemma P55",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Integral operator 𝒦♮ on flat solutions; state integrals",
+  "given": []
+ },
+ {
+  "id": "v87 Theorem 88",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Duality for pair via Φ_b integrals",
+  "given": [
+   "v65 Theorem 50",
+   "v82 Theorem 80",
+   "v87 Lemma P54",
+   "v88 Theorem 89"
+  ]
+ },
+ {
+  "id": "v88 Corollary 1",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Consequence of Thm 89 (integrals) at y=−q",
+  "given": [
+   "v88 Theorem 89"
+  ]
+ },
+ {
+  "id": "v88 Corollary 2",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Consequence of Thm 89 (integrals) at y=−q^{1/2}",
+  "given": [
+   "v88 Theorem 89"
+  ]
+ },
+ {
+  "id": "v88 Corollary 3",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Consequence of Thm 89 (integrals) at third point of order two",
+  "given": [
+   "v88 Theorem 89"
+  ]
+ },
+ {
+  "id": "v88 Lemma P56",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Kernel integral relation L_E·j₀=1 via contour shift, residues",
+  "given": [
+   "v35 Proposition M"
+  ]
+ },
+ {
+  "id": "v88 Lemma P57",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Relations of Φ_b integrals",
+  "given": [
+   "v88 Lemma P56",
+   "v30 Proposition Q"
+  ]
+ },
+ {
+  "id": "v88 Lemma P58",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Contour turning for Φ_b integrals",
+  "given": []
+ },
+ {
+  "id": "v88 Lemma P59",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Integral operator image of flat solution; constant κ_y",
+  "given": [
+   "v83 Lemma P50",
+   "v73 Theorem 64"
+  ]
+ },
+ {
+  "id": "v88 Lemma P60",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "No holomorphic solution on ℂ∖{0} of q-difference eq; Laurent-coefficient core is A",
+  "given": []
+ },
+ {
+  "id": "v88 Theorem 89",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Main duality theorem with Φ_b integrals for the family",
+  "given": [
+   "v30 Proposition Q",
+   "v35 Proposition M",
+   "v73 Theorem 64"
+  ]
+ },
+ {
+  "id": "v89 Lemma P61",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Relation between q-Borel sums of neighbouring members; formal-series analogue is A",
+  "given": []
+ },
+ {
+  "id": "v89 Lemma P62",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Operator identity using λ(t/B)=λ(t)+1 for log-derivative of theta; algebraic",
+  "given": []
+ },
+ {
+  "id": "v89 Lemma P63",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "ℬ₀(½)=0 below axis; kernel integrals",
+  "given": [
+   "v88 Lemma P56",
+   "v88 Lemma P57"
+  ]
+ },
+ {
+  "id": "v89 Observation M7",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Ĝ_d = 𝒰_μ + τ(d)R_μ; Appell–Lerch/elliptic functions (Thm 92)",
+  "given": []
+ },
+ {
+  "id": "v89 Theorem 90",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Regularised Borel sums: expansions, theta/Lambert identities; pole claims analytic",
+  "given": []
+ },
+ {
+  "id": "v89 Theorem 91",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Law in every direction with integral operators L, L_h",
+  "given": [
+   "v88 Theorem 89"
+  ]
+ },
+ {
+  "id": "v90 Lemma P64",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "R_μ rewritten as bilateral series by reindexing and theta quasi-periodicity",
+  "given": []
+ },
+ {
+  "id": "v90 Lemma P65",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Connection formula; Laurent coefficients compared via Euler's product",
+  "given": []
+ },
+ {
+  "id": "v90 Lemma P66",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniqueness for holomorphic D(d,z) via Laurent coefficients; complex analysis",
+  "given": []
+ },
+ {
+  "id": "v90 Theorem 92",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Connection formula Ĝ_d = 𝒰_μ + τR_μ for all z; elliptic/Appell–Lerch, analytic uniqueness",
+  "given": []
+ },
+ {
+  "id": "v91 Lemma P67",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniqueness of meromorphic elliptic periodic D on ℂ²",
+  "given": []
+ },
+ {
+  "id": "v91 Proposition W",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Summable sequences, Σ r_k/(z−z_k) solution; convergence/existence",
+  "given": []
+ },
+ {
+  "id": "v91 Theorem 93",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Residue of D involving Φ_b integrals",
+  "given": [
+   "v88 Lemma P56",
+   "v88 Lemma P57"
+  ]
+ },
+ {
+  "id": "v92 Corollary 1",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Equivalence of formal series identities via Thm 94(c); cone sums are formal power series",
+  "given": [
+   "v107 Theorem 118"
+  ]
+ },
+ {
+  "id": "v92 Lemma P68",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Finite sum identity with q-Pochhammers",
+  "given": []
+ },
+ {
+  "id": "v92 Lemma P69",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Involutions on ℤ² preserving quadratic form; finite algebra",
+  "given": []
+ },
+ {
+  "id": "v92 Observation M8",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Hecke cone sum = q-hypergeometric double sum; formal statement but only proof via Maass forms",
+  "given": [
+   "v96 Theorem 103"
+  ]
+ },
+ {
+  "id": "v92 Theorem 94",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal q-series identities for C(ζ), Ĝ(−Q^k), C(1), Ĝ(−1)",
+  "given": []
+ },
+ {
+  "id": "v92 Theorem 95",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Several formal series expressions for 𝔐",
+  "given": []
+ },
+ {
+  "id": "v92 Theorem 96",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Bilateral series F(x): functional eqs, Laurent formula for F̃, 𝔐=F̃′(1)/(Q)²; pole/convergence claims C",
+  "given": []
+ },
+ {
+  "id": "v93 Corollary 2",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Equivalences for functions on lower half-plane with kernel-integral ψ",
+  "given": [
+   "v88 Theorem 89",
+   "v93 Observation M10"
+  ]
+ },
+ {
+  "id": "v93 Lemma P70",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Pure algebra: N²=1 and g=x⁻¹Ng(−1/x)+ψ ⇒ 2g=ψ+x⁻¹Nψ(−1/x)",
+  "given": []
+ },
+ {
+  "id": "v93 Observation M10",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Coefficients of the law evaluated via Φ_b integrals at special points",
+  "given": [
+   "v96 Theorem 101"
+  ]
+ },
+ {
+  "id": "v93 Observation M9",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Second Hecke cone identity; formal, but only proof via Maass forms",
+  "given": [
+   "v96 Theorem 103"
+  ]
+ },
+ {
+  "id": "v94 Lemma P71",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Lewis–Zagier period function continuation for vector Maass forms",
+  "given": []
+ },
+ {
+  "id": "v94 Lemma P72",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Holomorphic periodic function with continuation is zero; complex analysis",
+  "given": []
+ },
+ {
+  "id": "v94 Lemma P73",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Relations of Maass-form coefficient series via period functions",
+  "given": [
+   "v94 Lemma P71"
+  ]
+ },
+ {
+  "id": "v94 Theorem 97",
+  "status": "superseded",
+  "cls": "D",
+  "lean": "D",
+  "note": "Superseded by Theorem 99",
+  "given": []
+ },
+ {
+  "id": "v95 Corollary 3",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Period function continuation from Maass vector",
+  "given": [
+   "v95 Theorem 98",
+   "v94 Lemma P71"
+  ]
+ },
+ {
+  "id": "v95 Lemma P74",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Identification of Maass-form halves; literature for positive halves",
+  "given": []
+ },
+ {
+  "id": "v95 Theorem 98",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Transformation law of Maass forms via Zwegers' theorem",
+  "given": []
+ },
+ {
+  "id": "v95 Theorem 99",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "M8, M9 from period relations of Maass vector",
+  "given": [
+   "v96 Theorem 100",
+   "v96 Theorem 101",
+   "v95 Theorem 98"
+  ]
+ },
+ {
+  "id": "v96 Corollary 4",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Kernel-integral ψ equals Maass period function",
+  "given": [
+   "v96 Theorem 102"
+  ]
+ },
+ {
+  "id": "v96 Theorem 100",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Law above the axis via Φ_b integrals (Theorem Y′ limit)",
+  "given": [
+   "v35 Theorem Y′"
+  ]
+ },
+ {
+  "id": "v96 Theorem 101",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Coefficient functions via state integral evaluations",
+  "given": [
+   "v24 Proposition M"
+  ]
+ },
+ {
+  "id": "v96 Theorem 102",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Period relations; functions of x with integrals",
+  "given": [
+   "v96 Theorem 100",
+   "v96 Theorem 101"
+  ]
+ },
+ {
+  "id": "v96 Theorem 103",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Hecke cone sum = q-hypergeometric double sum; formal statement, proof via Maass forms",
+  "given": [
+   "v96 Theorem 102",
+   "v95 Theorem 99"
+  ]
+ },
+ {
+  "id": "v97 Lemma P75",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Period function limit at 0",
+  "given": [
+   "v94 Lemma P71"
+  ]
+ },
+ {
+  "id": "v97 Lemma P76",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limit at root of unity equals finite sum; finite sum itself A",
+  "given": []
+ },
+ {
+  "id": "v97 Theorem 104",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Non-tangential limits of Maass period function at rationals",
+  "given": [
+   "v95 Theorem 98",
+   "v94 Lemma P71"
+  ]
+ },
+ {
+  "id": "v97 Theorem 105",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limits of Ĝ(−Q^k) at roots of unity",
+  "given": [
+   "v96 Theorem 103"
+  ]
+ },
+ {
+  "id": "v98 Corollary 5",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "L-values of Maass forms via period function; rational values from 𝒢(−1;e^{−t}) expansion are A",
+  "given": [
+   "v98 Lemma P77",
+   "v95 Theorem 98",
+   "v98 Theorem 106"
+  ]
+ },
+ {
+  "id": "v98 Lemma P77",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansion of period function at 0",
+  "given": [
+   "v94 Lemma P71"
+  ]
+ },
+ {
+  "id": "v98 Lemma P78",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansion at roots of unity; vanishing order of t_n at ξ is A",
+  "given": []
+ },
+ {
+  "id": "v98 Theorem 106",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansions at rationals, both sides",
+  "given": [
+   "v95 Theorem 98",
+   "v94 Lemma P71"
+  ]
+ },
+ {
+  "id": "v98 Theorem 107",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic agreement at roots of unity",
+  "given": [
+   "v96 Theorem 103"
+  ]
+ },
+ {
+  "id": "v99 Corollary 6",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limits of negative-coefficient series at roots of unity.",
+  "given": [
+   "v99 Theorem 109"
+  ]
+ },
+ {
+  "id": "v99 Lemma P79",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Properties of Zwegers' Maass-form coefficients; the coefficient parity/periodicity bookkeeping alone is A.",
+  "given": []
+ },
+ {
+  "id": "v99 Theorem 108",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Maass forms and S/T transformation of vector U_k; W_k^2=1 matrix identity alone is A.",
+  "given": []
+ },
+ {
+  "id": "v99 Theorem 109",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Equality of complete asymptotic expansions at rational points.",
+  "given": [
+   "v99 Theorem 108",
+   "v94 Lemma P71"
+  ]
+ },
+ {
+  "id": "v101 Observation M11",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal identity rule = negative cone sum; later proved formally (v149-v151, constant terms, q-Mehler).",
+  "given": [
+   "v150 Theorem 145"
+  ]
+ },
+ {
+  "id": "v101 Observation M12",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Series identity for sigma* verified to q^600, not proved.",
+  "given": []
+ },
+ {
+  "id": "v102 Corollary 7",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Contour integral representation of negative halves with theta quotients.",
+  "given": [
+   "v96 Theorem 103"
+  ]
+ },
+ {
+  "id": "v102 Lemma P80",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Identity of q-series expressing u_k by double sums; convergence remark incidental.",
+  "given": []
+ },
+ {
+  "id": "v102 Lemma P81",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Contour integral formula via Kronecker's identity.",
+  "given": []
+ },
+ {
+  "id": "v102 Observation M13",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Same formal identity as M11 for k=4,5; proved formally in v151.",
+  "given": []
+ },
+ {
+  "id": "v102 Theorem 110",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Contour integrals and residues of meromorphic kernel; formal rule identities in (b),(c) are A.",
+  "given": []
+ },
+ {
+  "id": "v103 Observation M14",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Theta identities of modulus 35; proof via Schoeneberg and valence formula (modular theory).",
+  "given": [
+   "v106 Theorem 116"
+  ]
+ },
+ {
+  "id": "v104 Corollary 8",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formulas for A*, B* via Schur/Rogers identities (formal); 'modular functions' remark is B.",
+  "given": [
+   "v107 Lemma P88",
+   "v107 Theorem 118"
+  ]
+ },
+ {
+  "id": "v104 Lemma P82",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Finite Gaussian-binomial polynomial identities (Schur-type).",
+  "given": [
+   "v107 Lemma P88"
+  ]
+ },
+ {
+  "id": "v104 Lemma P83",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Determinant identity of Rogers series, via q-difference equation.",
+  "given": []
+ },
+ {
+  "id": "v104 Theorem 111",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Identities of formal power series in Q (collapse of the rule, k=2).",
+  "given": []
+ },
+ {
+  "id": "v104 Theorem 112",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Sums equal M(5,7) character theta series over (Q)_inf; Schur identities plus Cauchy summation.",
+  "given": [
+   "v107 Lemma P88"
+  ]
+ },
+ {
+  "id": "v105 Corollary 9",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Hecke double sums equal cone sum plus Laurent polynomial, via Bailey's lemma.",
+  "given": [
+   "v105 Theorem 113"
+  ]
+ },
+ {
+  "id": "v105 Lemma P84",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Finite polynomial identities (Schur-type) for e and D.",
+  "given": [
+   "v107 Lemma P88"
+  ]
+ },
+ {
+  "id": "v105 Lemma P85",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Explicit quadratic-form isometry, expand; lattice-support claims are only verified.",
+  "given": []
+ },
+ {
+  "id": "v105 Observation M15",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Rule applied to A_alpha, B_alpha equals cone sums; formal identities, proved v152-v153.",
+  "given": [
+   "v152 Theorem 147",
+   "v153 Theorem 148"
+  ]
+ },
+ {
+  "id": "v105 Theorem 113",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Hecke-type double sum forms from Bailey pairs and Bailey's lemma.",
+  "given": []
+ },
+ {
+  "id": "v105 Theorem 114",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal identity of rule for A_3(2,l) in Rogers series and w-sums.",
+  "given": [
+   "v104 Theorem 111"
+  ]
+ },
+ {
+  "id": "v105 Theorem 115",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Character sums of M(5,7) via Schur identities and Cauchy summation.",
+  "given": [
+   "v107 Lemma P88"
+  ]
+ },
+ {
+  "id": "v106 Lemma P86",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Valence-formula bound for forms on Gamma(N); needs modular forms theory.",
+  "given": []
+ },
+ {
+  "id": "v106 Theorem 116",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Modulus-35 theta identities proved via Schoeneberg's theorem and valence formula plus finite computation.",
+  "given": [
+   "v107 Theorem 118"
+  ]
+ },
+ {
+  "id": "v106 Theorem 117",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Same as Theorem 116 for alpha=3; modular theory plus computation.",
+  "given": [
+   "v105 Theorem 114",
+   "v105 Theorem 115",
+   "v107 Theorem 118"
+  ]
+ },
+ {
+  "id": "v107 Lemma P87",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Finite q-binomial alternating-sum identity.",
+  "given": []
+ },
+ {
+  "id": "v107 Lemma P88",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Schur's polynomial identities for recurrence sequences.",
+  "given": []
+ },
+ {
+  "id": "v107 Theorem 118",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Rogers' identities as theta series from Cauchy summation (formal).",
+  "given": []
+ },
+ {
+  "id": "v108 Observation M16",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Modular transformation of matrix m(z) under z->-1/z and z+1.",
+  "given": [
+   "v108 Theorem 119"
+  ]
+ },
+ {
+  "id": "v108 Theorem 119",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Transformation law m(z)W1=W2 m(-1/z), via eta/theta transformations plus exact computation.",
+  "given": []
+ },
+ {
+  "id": "v109 Lemma P89",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Identities for H_n in terms of even/odd parts of omega.",
+  "given": []
+ },
+ {
+  "id": "v109 Observation M17",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "State integral of Phi_b evaluated as bilinear in q and dual nome series.",
+  "given": [
+   "v110 Theorem 120"
+  ]
+ },
+ {
+  "id": "v110 Lemma P90",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Lower bound for (v;q)_inf and Gaussian decay estimate of integrand.",
+  "given": []
+ },
+ {
+  "id": "v110 Lemma P91",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Meromorphic solutions G_k: periodicity, poles, values, growth bounds.",
+  "given": [
+   "v86 Theorem 87"
+  ]
+ },
+ {
+  "id": "v110 Observation M18",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical observation about integral correction terms; not proved.",
+  "given": []
+ },
+ {
+  "id": "v110 Theorem 120",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "State integral evaluation via residues of Phi_b integrand.",
+  "given": []
+ },
+ {
+  "id": "v110 Theorem 121",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Contour integral with G_k equals rule term plus residue correction.",
+  "given": [
+   "v86 Theorem 87"
+  ]
+ },
+ {
+  "id": "v111 Lemma P92",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Values at u_{j,N} involve state-integral term R(u) and dual nome; (i),(ii) omega identities are A.",
+  "given": []
+ },
+ {
+  "id": "v111 Lemma P93",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Series identities for D_e, D_o as tenth-order mock theta series; C_2 consequence relies on analytic derivation.",
+  "given": []
+ },
+ {
+  "id": "v111 Observation M19",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "False theta formulas verified to q^200/q^300, not proved.",
+  "given": []
+ },
+ {
+  "id": "v111 Observation M20",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical relation of regularised sums, verified to 1e-24, not proved.",
+  "given": []
+ },
+ {
+  "id": "v112 Corollary 10",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Period-function relation on upper half-plane equivalent to M15 for k=2.",
+  "given": [
+   "v108 Theorem 119",
+   "v99 Theorem 108",
+   "v96 Theorem 103"
+  ]
+ },
+ {
+  "id": "v113 Lemma P94",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal identities and q-difference equation for G, F in p.",
+  "given": []
+ },
+ {
+  "id": "v113 Observation M21",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Product formulas for alpha, beta verified to p^240, not proved.",
+  "given": []
+ },
+ {
+  "id": "v114 Lemma P95",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Convergence, poles, uniqueness of meromorphic solution; values (ii) and formal (iv) are A.",
+  "given": []
+ },
+ {
+  "id": "v115 Corollary 11",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Growth at cusp implies not mock/modular; asymptotic argument.",
+  "given": [
+   "v121 Theorem 124"
+  ]
+ },
+ {
+  "id": "v115 Lemma P96",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal identities and functional equation for f, F~, G'.",
+  "given": []
+ },
+ {
+  "id": "v115 Observation M22",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical growth fits at roots of unity.",
+  "given": []
+ },
+ {
+  "id": "v116 Lemma P97",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Rewriting a_n and G as single sums; formal, limit remark trivial.",
+  "given": []
+ },
+ {
+  "id": "v116 Observation M23",
+  "status": "proved in part",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotics of blocks and G, G' at p -> -1 (partly proved).",
+  "given": []
+ },
+ {
+  "id": "v117 Lemma P98",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal identities, q-difference equations and partial fractions for F(T,Y).",
+  "given": []
+ },
+ {
+  "id": "v118 Corollary 12",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Growth lower bounds near cusp; not modular growth.",
+  "given": [
+   "v118 Theorem 122"
+  ]
+ },
+ {
+  "id": "v118 Lemma P99",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "State integral evaluation; part (i) omega identity is A.",
+  "given": [
+   "v110 Theorem 120"
+  ]
+ },
+ {
+  "id": "v118 Theorem 122",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic of M_c as x->0 with Cl2 exponent.",
+  "given": [
+   "v110 Theorem 120",
+   "v19 Lemma L"
+  ]
+ },
+ {
+  "id": "v119 Lemma P100",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal identities, explicit X_n, Y_n, q-difference equations, Newton polygon.",
+  "given": []
+ },
+ {
+  "id": "v119 Observation M24",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical growth rates of U, V.",
+  "given": []
+ },
+ {
+  "id": "v120 Corollary 13",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic consequences on rays.",
+  "given": [
+   "v118 Theorem 122",
+   "v120 Theorem 123"
+  ]
+ },
+ {
+  "id": "v120 Theorem 123",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic of N_c as x->0.",
+  "given": [
+   "v110 Theorem 120",
+   "v19 Lemma B",
+   "v19 Lemma L"
+  ]
+ },
+ {
+  "id": "v121 Corollary 14",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Not modular growth at cusp, from asymptotics.",
+  "given": [
+   "v121 Theorem 124",
+   "v121 Lemma P101"
+  ]
+ },
+ {
+  "id": "v121 Lemma P101",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Phragmen-Lindelof growth bound.",
+  "given": []
+ },
+ {
+  "id": "v121 Lemma P102",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Estimates of products and blocks; part (iv) E~E~-O~O~=1 identity is A.",
+  "given": [
+   "v118 Theorem 122",
+   "v120 Theorem 123"
+  ]
+ },
+ {
+  "id": "v121 Observation M25",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical supremum table on grids.",
+  "given": []
+ },
+ {
+  "id": "v121 Theorem 124",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotics of G, G' on a ray with Cl2 exponent.",
+  "given": [
+   "v121 Lemma P102",
+   "v114 Lemma P95",
+   "v122 Lemma P103"
+  ]
+ },
+ {
+  "id": "v122 Lemma P103",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Computer-assisted interval-arithmetic bounds on real functions.",
+  "given": []
+ },
+ {
+  "id": "v125 Observation M26",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "det Z=-1, theta formulas, characters, rank statements; all proved by formal q-series methods.",
+  "given": []
+ },
+ {
+  "id": "v125 Theorem 125",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Collapse of the rule for k=3 in Q[[Q]], explicit coefficients.",
+  "given": []
+ },
+ {
+  "id": "v128 Lemma P104",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Images and uniqueness for linear operators on q-Pochhammer polynomials.",
+  "given": []
+ },
+ {
+  "id": "v129 Lemma P105",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Residues of Phi_b integrand at poles, functional equation of Phi_b.",
+  "given": []
+ },
+ {
+  "id": "v130 Lemma P106",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Euler-Maclaurin asymptotic expansion with remainder bound.",
+  "given": []
+ },
+ {
+  "id": "v131 Theorem 126",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "3x3 determinant of q-series equals -1 via q-difference equations.",
+  "given": []
+ },
+ {
+  "id": "v132 Lemma P107",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Bailey pair transformation lemma.",
+  "given": []
+ },
+ {
+  "id": "v132 Theorem 127",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Z_l theta series formulas via Bailey pair I(3), Durfee, triple product.",
+  "given": [
+   "v133 Theorem 128"
+  ]
+ },
+ {
+  "id": "v133 Theorem 128",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Bailey pair I(3) proved by recurrence.",
+  "given": []
+ },
+ {
+  "id": "v134 Theorem 129",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Bailey pair and Rogers' modulus-14 identities via triple product.",
+  "given": []
+ },
+ {
+  "id": "v135 Lemma P108",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Closed forms of six sums via q-Gauss sum (formal; q-Gauss needs proof).",
+  "given": []
+ },
+ {
+  "id": "v135 Theorem 130",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Character table formulas via Lemma P82 and q-Gauss.",
+  "given": [
+   "v104 Lemma P82"
+  ]
+ },
+ {
+  "id": "v136 Observation M27",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Rank-two span of rows for k=4; finite algebra over Q(Q).",
+  "given": []
+ },
+ {
+  "id": "v137 Corollary 15",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Explicit decomposition T1[2m,2i] in weights w, w'.",
+  "given": [
+   "v137 Theorem 131",
+   "v140 Theorem 135",
+   "v136 Observation M27"
+  ]
+ },
+ {
+  "id": "v137 Lemma P109",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Generating functions, polynomial recurrences, relation systems.",
+  "given": []
+ },
+ {
+  "id": "v137 Lemma P110",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Contiguous relations of finite double sums.",
+  "given": []
+ },
+ {
+  "id": "v137 Theorem 131",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Rank-two decomposition of K(i,m) and recurrence system.",
+  "given": [
+   "v137 Lemma P109"
+  ]
+ },
+ {
+  "id": "v138 Corollary 16",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Explicit decomposition for odd case.",
+  "given": [
+   "v138 Theorem 132",
+   "v140 Theorem 135",
+   "v136 Observation M27"
+  ]
+ },
+ {
+  "id": "v138 Lemma P111",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Generating functions, recurrences and telescoping certificate.",
+  "given": [
+   "v137 Lemma P109"
+  ]
+ },
+ {
+  "id": "v138 Theorem 132",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Rank-two decomposition of K deg (i,m).",
+  "given": [
+   "v138 Lemma P111"
+  ]
+ },
+ {
+  "id": "v139 Corollary 17",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Span statements for all l from Theorems 131-135.",
+  "given": [
+   "v137 Theorem 131",
+   "v138 Theorem 132",
+   "v139 Theorem 133",
+   "v139 Theorem 134",
+   "v140 Theorem 135",
+   "v136 Observation M27"
+  ]
+ },
+ {
+  "id": "v139 Lemma P112",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Generating function identity and relation for J deg.",
+  "given": [
+   "v138 Lemma P111"
+  ]
+ },
+ {
+  "id": "v139 Theorem 133",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Termwise identities for l=2 arrays.",
+  "given": [
+   "v137 Theorem 131",
+   "v138 Theorem 132",
+   "v139 Lemma P112"
+  ]
+ },
+ {
+  "id": "v139 Theorem 134",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Recurrence identity for l=3,4 arrays.",
+  "given": [
+   "v139 Theorem 133",
+   "v137 Lemma P110"
+  ]
+ },
+ {
+  "id": "v140 Theorem 135",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formula for T_l[s,kappa] by change of variables.",
+  "given": []
+ },
+ {
+  "id": "v141 Lemma P113",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Order/degree bounds for polynomials and series.",
+  "given": [
+   "v137 Theorem 131",
+   "v138 Theorem 132"
+  ]
+ },
+ {
+  "id": "v141 Observation M28",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "(a) character formulas via Durfee are A; (b) det = Q^-1 needs Macdonald C4 identity.",
+  "given": []
+ },
+ {
+  "id": "v141 Theorem 136",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Summability and collapse of rule for k=4 in Q((Q)).",
+  "given": [
+   "v137 Theorem 131",
+   "v138 Theorem 132",
+   "v139 Theorem 133",
+   "v139 Theorem 134",
+   "v140 Theorem 135",
+   "v141 Lemma P113"
+  ]
+ },
+ {
+  "id": "v142 Corollary 18",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Recurrence relations between J and K.",
+  "given": [
+   "v137 Theorem 131",
+   "v138 Theorem 132"
+  ]
+ },
+ {
+  "id": "v142 Corollary 19",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formula is A; invertibility provable from lowest-order terms without Macdonald identity.",
+  "given": [
+   "v141 Theorem 136"
+  ]
+ },
+ {
+  "id": "v142 Lemma P114",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Recurrence and initial values of finitized characters (Laurent polynomials).",
+  "given": []
+ },
+ {
+  "id": "v142 Lemma P115",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Durfee-rectangle sum of finitized characters equals theta quotient.",
+  "given": []
+ },
+ {
+  "id": "v142 Theorem 137",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Coefficient sequences equal finitized characters up to monomial.",
+  "given": []
+ },
+ {
+  "id": "v142 Theorem 138",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Sixteen coefficient series equal M(5,9) characters, via Lemma P115.",
+  "given": []
+ },
+ {
+  "id": "v142 Theorem 139",
+  "status": "proved, given",
+  "cls": "B",
+  "lean": "B",
+  "note": "Determinant = Q^-1 needs Macdonald identity of type C4 (not available).",
+  "given": []
+ },
+ {
+  "id": "v143 Corollary 20",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Collapse R=ΣC·𝔐 as formal series identity; det C part needs Macdonald identity of type C_k.",
+  "given": [
+   "v146 Theorem 143",
+   "v145 Theorem 141"
+  ]
+ },
+ {
+  "id": "v143 Lemma P116",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Finitized-character recursion X_L(r,s) for every k; polynomial identity in Q.",
+  "given": []
+ },
+ {
+  "id": "v143 Lemma P117",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Recursion and generating function of X_L via Durfee rectangle identity; formal series.",
+  "given": []
+ },
+ {
+  "id": "v143 Observation M29",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Bilinear Laurent-polynomial identities for T_ℓ (proved via Thm 143); exact formal identity.",
+  "given": [
+   "v146 Theorem 143"
+  ]
+ },
+ {
+  "id": "v143 Theorem 140",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "M29 for k=2 and k=4; finitized characters at 1/Q; Laurent polynomial identities.",
+  "given": [
+   "v137 Theorem 131",
+   "v138 Theorem 132",
+   "v141 Theorem 136",
+   "v142 Theorem 137"
+  ]
+ },
+ {
+  "id": "v144 Corollary 21",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Collapse of rule(A_α), rule(B_α) with matrix C; formal series identities.",
+  "given": [
+   "v146 Theorem 143",
+   "v145 Theorem 141"
+  ]
+ },
+ {
+  "id": "v144 Lemma P118",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Reflection identity for X_L(k+1,s); polynomial identity, consequences for row sums.",
+  "given": []
+ },
+ {
+  "id": "v144 Observation M30",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Row sums ΣC·𝔑 equal cone sums 𝒩⁻ (proved later); needs formal cone-sum definition.",
+  "given": [
+   "v151 Theorem 146",
+   "v152 Theorem 147"
+  ]
+ },
+ {
+  "id": "v145 Corollary 22",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "k=2 coefficient series equal M(3,5) character numerators; formal identity.",
+  "given": []
+ },
+ {
+  "id": "v145 Lemma P119",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Order bounds and integrality/degree of X_L; formal power series/polynomials.",
+  "given": []
+ },
+ {
+  "id": "v145 Observation M31",
+  "status": "proved in part",
+  "cls": "D",
+  "lean": "D",
+  "note": "Mostly verified observations (no theta series, coefficient bounds); k=2 identification alone is A.",
+  "given": []
+ },
+ {
+  "id": "v145 Theorem 141",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Summability of formal families in Q-adic topology; finite order estimates.",
+  "given": []
+ },
+ {
+  "id": "v145 Theorem 142",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "k=3 finitized characters as finite products, M(4,7) characters; formal identities.",
+  "given": [
+   "v125 Theorem 125"
+  ]
+ },
+ {
+  "id": "v146 Corollary 23",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Collapse for every k, det C≠0, rank counts; formal/linear algebra over series.",
+  "given": [
+   "v143 Lemma P117"
+  ]
+ },
+ {
+  "id": "v146 Lemma P120",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "ABF finitized formula as path generating function; combinatorics of finite paths.",
+  "given": []
+ },
+ {
+  "id": "v146 Lemma P121",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Cuttings of words counted by Gaussian binomial; finite bijective combinatorics.",
+  "given": []
+ },
+ {
+  "id": "v146 Lemma P122",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Contraction bijection on lattice paths; finite combinatorics.",
+  "given": []
+ },
+ {
+  "id": "v146 Theorem 143",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Multiple sums of rule equal path sums; proves M29; finite combinatorics/polynomials.",
+  "given": []
+ },
+ {
+  "id": "v147 Observation M32",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical observation on Bailey-pair duals of remainder/lattice values.",
+  "given": []
+ },
+ {
+  "id": "v147 Observation M33",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "CT identity for lattice values against q-Hermite polynomials (proved as Thm 149).",
+  "given": [
+   "v154 Theorem 149"
+  ]
+ },
+ {
+  "id": "v148 Corollary 24",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Lattice values as explicit double sums over a,b≥0; formal series identity.",
+  "given": [
+   "v149 Theorem 144",
+   "v148 Observation M34"
+  ]
+ },
+ {
+  "id": "v148 Lemma P123",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Θ·E product of theta series, constant terms; Jacobi triple product.",
+  "given": []
+ },
+ {
+  "id": "v148 Lemma P124",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Functional equation of Lambert-type L(x) and odd part as product; formal.",
+  "given": []
+ },
+ {
+  "id": "v148 Lemma P125",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Reduction of M34 to three explicit double-sum identities; formal.",
+  "given": []
+ },
+ {
+  "id": "v148 Observation M34",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Lattice values as CT of Θ·E·H_κ·L(sz); formal identity (proved Thm 144).",
+  "given": [
+   "v149 Theorem 144",
+   "v147 Observation M33"
+  ]
+ },
+ {
+  "id": "v148 Observation M35",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical observations on π_κ duals and sparsity; π̃_κ(1) value alone is A.",
+  "given": []
+ },
+ {
+  "id": "v149 Corollary 25",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Double sums with (Q)∞/(Q)_N equal signed-power sums; formal identity.",
+  "given": [
+   "v102 Lemma P80"
+  ]
+ },
+ {
+  "id": "v149 Lemma P126",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Theta expansion and q-Hermite constant terms; finite/formal identities.",
+  "given": []
+ },
+ {
+  "id": "v149 Lemma P127",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Moments x_m, recurrence, q-binomial sum identity; formal series.",
+  "given": []
+ },
+ {
+  "id": "v149 Lemma P128",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "q-Mehler formula and triangular transform; formal power series.",
+  "given": []
+ },
+ {
+  "id": "v149 Lemma P129",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Triangular transform equivalence of recurrences; formal algebra.",
+  "given": []
+ },
+ {
+  "id": "v149 Lemma P130",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Starting values P₁, Q·P₃ as double sums; formal identity (needs cone-sum definition).",
+  "given": []
+ },
+ {
+  "id": "v149 Theorem 144",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Closed CT formula for all lattice values u_{−κ}; formal series, q-Mehler, recurrences.",
+  "given": []
+ },
+ {
+  "id": "v150 Corollary 26",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "(★),(★₃), M30(a) for k=2 via Thm 145 and equivalences; formal identities.",
+  "given": [
+   "v150 Theorem 145"
+  ]
+ },
+ {
+  "id": "v150 Lemma P131",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Durfee-type generating function and CT identities with Ξ; formal series.",
+  "given": [
+   "v149 Theorem 144"
+  ]
+ },
+ {
+  "id": "v150 Lemma P132",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Theta series T₀(m),T₁(m) reduce to Rogers' T₁..T₄; formal lattice reindexing.",
+  "given": []
+ },
+ {
+  "id": "v150 Lemma P133",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Products of Rogers theta series equal (Q)∞²·b; formal identity (Lemma P83).",
+  "given": [
+   "v107 Theorem 118",
+   "v104 Lemma P83"
+  ]
+ },
+ {
+  "id": "v150 Lemma P134",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Folding double sum over a,b≥0 into cone sum 𝒩⁻; formal lattice-sum bijection.",
+  "given": []
+ },
+ {
+  "id": "v150 Theorem 145",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Rules of six k=2 series equal ∓cone sums; formal identity.",
+  "given": [
+   "v104 Theorem 111",
+   "v105 Theorem 114",
+   "v107 Theorem 118",
+   "v104 Lemma P83",
+   "v149 Theorem 144"
+  ]
+ },
+ {
+  "id": "v151 Corollary 27",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Rule(F₁),(A₃),(F₃) equal cone sums for every k; formal identity.",
+  "given": [
+   "v151 Theorem 146",
+   "v146 Theorem 143",
+   "v145 Theorem 141"
+  ]
+ },
+ {
+  "id": "v151 Lemma P135",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "q-Hermite orthogonality, finite sums, order bounds; formal Laurent series.",
+  "given": [
+   "v149 Lemma P126"
+  ]
+ },
+ {
+  "id": "v151 Lemma P136",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Theta-sum with matrix C as product; Jacobi triple product, formal.",
+  "given": []
+ },
+ {
+  "id": "v151 Lemma P137",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Row sums as CT expressions and double sums; formal convergence and identity.",
+  "given": [
+   "v149 Theorem 144",
+   "v145 Lemma P119"
+  ]
+ },
+ {
+  "id": "v151 Observation M36",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Quasi-periodicity/symmetry of kernel coefficients, Ising characters (proved later); formal.",
+  "given": [
+   "v156 Theorem 150",
+   "v158 Theorem 152"
+  ]
+ },
+ {
+  "id": "v151 Theorem 146",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Observation M30(a) for every k and row: row sums equal cone sums; formal.",
+  "given": [
+   "v149 Theorem 144",
+   "v150 Lemma P134",
+   "v149 Lemma P126",
+   "v145 Lemma P119"
+  ]
+ },
+ {
+  "id": "v152 Lemma P138",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Recurrence for weights ψ̃_r and value γ_r; Laurent polynomial identities.",
+  "given": [
+   "v128 Lemma P104",
+   "v148 Lemma P124"
+  ]
+ },
+ {
+  "id": "v152 Lemma P139",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Operator identity on Laurent polynomials, linear functionals; formal algebra.",
+  "given": [
+   "v152 Lemma P138",
+   "v149 Lemma P126"
+  ]
+ },
+ {
+  "id": "v152 Lemma P140",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Recurrence for m_j and adjoint identity; Laurent polynomials/formal.",
+  "given": [
+   "v128 Lemma P104"
+  ]
+ },
+ {
+  "id": "v152 Theorem 147",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "rule(B_α) = −𝒩⁻ + Laurent polynomial for all k; formal series identity.",
+  "given": [
+   "v149 Theorem 144",
+   "v151 Lemma P135",
+   "v151 Theorem 146",
+   "v128 Lemma P104"
+  ]
+ },
+ {
+  "id": "v153 Corollary 28",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "M15 for all k, both families; formal identities with cone sums.",
+  "given": [
+   "v152 Theorem 147",
+   "v153 Theorem 148"
+  ]
+ },
+ {
+  "id": "v153 Lemma P141",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "q-Hermite divided difference identities and CT adjoint; formal.",
+  "given": [
+   "v149 Lemma P126"
+  ]
+ },
+ {
+  "id": "v153 Lemma P142",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Row sums as double sums; summability and theta identity; formal.",
+  "given": [
+   "v149 Theorem 144",
+   "v151 Lemma P135",
+   "v153 Lemma P141"
+  ]
+ },
+ {
+  "id": "v153 Lemma P143",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Quasi-periodicity of b_β, cone-sum relations; formal lattice sums.",
+  "given": [
+   "v150 Lemma P134"
+  ]
+ },
+ {
+  "id": "v153 Lemma P144",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Value of m_n at 1/Q and telescoping sum; polynomial identity.",
+  "given": [
+   "v152 Lemma P140",
+   "v148 Lemma P124"
+  ]
+ },
+ {
+  "id": "v153 Theorem 148",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "rule(A_α) = +𝒩⁻ − Laurent polynomial for all k; formal identity.",
+  "given": [
+   "v149 Theorem 144",
+   "v150 Lemma P134",
+   "v151 Lemma P135",
+   "v151 Lemma P136",
+   "v152 Lemma P140",
+   "v148 Lemma P124"
+  ]
+ },
+ {
+  "id": "v154 Corollary 29",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Generating function Π(z) = E(S + L(sz) + L(s/z)); formal series identity.",
+  "given": [
+   "v154 Theorem 149",
+   "v149 Theorem 144"
+  ]
+ },
+ {
+  "id": "v154 Lemma P145",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Moments of single terms of S, recurrences; formal series.",
+  "given": []
+ },
+ {
+  "id": "v154 Lemma P146",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Closed form v_κ and its recurrence; formal series.",
+  "given": []
+ },
+ {
+  "id": "v154 Lemma P147",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Starting values v₀=2u₀, v₁=2u₋₁+Q; formal identity.",
+  "given": [
+   "v102 Lemma P80"
+  ]
+ },
+ {
+  "id": "v154 Theorem 149",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "CT moments of Θ·E·S equal 2u_{−κ}+π_κ for all κ; formal.",
+  "given": [
+   "v102 Lemma P80"
+  ]
+ },
+ {
+  "id": "v155 Lemma P148",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Row sums with arbitrary moments as constant term; formal identity.",
+  "given": [
+   "v151 Lemma P135",
+   "v151 Lemma P136"
+  ]
+ },
+ {
+  "id": "v155 Observation M37",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Verified: ⟨F⟩_r not polynomial, coefficient growth, non-sparsity; numerical.",
+  "given": []
+ },
+ {
+  "id": "v156 Corollary 30",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Kernel 𝒳_{1,ρ} as finite sum of theta series via quasi-periodicity; formal.",
+  "given": [
+   "v156 Theorem 150"
+  ]
+ },
+ {
+  "id": "v156 Lemma P149",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Division in Gaussian-series ring; vanishing of N at ±s^m; formal.",
+  "given": []
+ },
+ {
+  "id": "v156 Lemma P150",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Growth bound on kernel coefficients ord ξ_d ≥ |d|−C; formal series.",
+  "given": [
+   "v151 Lemma P135"
+  ]
+ },
+ {
+  "id": "v156 Theorem 150",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Quasi-periodicity, symmetry, parity of ξ_d, done formally; formal Laurent series.",
+  "given": [
+   "v151 Lemma P135"
+  ]
+ },
+ {
+  "id": "v157 Lemma P151",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Homogeneous solutions a_κ,b_κ as q-Hermite moments of theta functions; formal.",
+  "given": [
+   "v104 Lemma P82"
+  ]
+ },
+ {
+  "id": "v157 Lemma P152",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Kernel coefficients as Hecke-type double sums over (Q)∞³; exact formal, no Hecke theory used.",
+  "given": [
+   "v158 Lemma P153"
+  ]
+ },
+ {
+  "id": "v157 Observation M38",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical coefficient-size observations for kernel and row sums.",
+  "given": []
+ },
+ {
+  "id": "v157 Theorem 151",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Row sums [a],[b] as CT against kernel; formal identity.",
+  "given": [
+   "v157 Lemma P151",
+   "v151 Lemma P135",
+   "v156 Theorem 150"
+  ]
+ },
+ {
+  "id": "v158 Corollary 31",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "k=2,3 homogeneous parts as theta series and Ising characters over (Q)∞; formal.",
+  "given": [
+   "v157 Theorem 151",
+   "v158 Theorem 152"
+  ]
+ },
+ {
+  "id": "v158 Lemma P153",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Θ″·R = (Q)∞³ via Jacobi identity; formal series.",
+  "given": []
+ },
+ {
+  "id": "v158 Lemma P154",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Coefficients of S via telescoping; formal partial-fraction identity.",
+  "given": []
+ },
+ {
+  "id": "v158 Theorem 152",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Closed forms of kernel for k=2,3; triple product, pentagonal theorem.",
+  "given": [
+   "v151 Lemma P135",
+   "v156 Theorem 150"
+  ]
+ },
+ {
+  "id": "v159 Lemma P155",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Periodicity of (−ζ;ζ)_n at odd roots; finite sum times geometric factor; elementary convergence.",
+  "given": []
+ },
+ {
+  "id": "v159 Observation M39",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "f°(ζ) is the radial limit of f at roots of unity; analytic.",
+  "given": [
+   "v165 Theorem 156",
+   "v177 Theorem 179"
+  ]
+ },
+ {
+  "id": "v159 Observation M40",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical fits of growth at roots of unity vs saddle volumes.",
+  "given": []
+ },
+ {
+  "id": "v160 Observation M41",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical growth fits at roots of unity; observation.",
+  "given": []
+ },
+ {
+  "id": "v161 Corollary 32",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Identities among class members of d1151 and fifth-order f₀,f₁; formal q-series.",
+  "given": [
+   "v161 Lemma P156"
+  ]
+ },
+ {
+  "id": "v161 Lemma P156",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Relations R1,R2 between double sums and single sums; formal q-series.",
+  "given": []
+ },
+ {
+  "id": "v161 Lemma P157",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Solve algebraic saddle-point equations exactly; 'volume 0' part needs Bloch–Wigner dilogarithm.",
+  "given": []
+ },
+ {
+  "id": "v162 Theorem 153",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal identities for X=d1243 given d1151 identity; q-series manipulations.",
+  "given": []
+ },
+ {
+  "id": "v163 Lemma P158",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Single-sum recurrences, closed forms; Rogers false theta identity (classical).",
+  "given": []
+ },
+ {
+  "id": "v163 Theorem 154",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Class B double sums as single sums with σ and partial sums; formal.",
+  "given": []
+ },
+ {
+  "id": "v163 Theorem 155",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Class A double sums as C_e·π + single sum; C₀ via classical θ₄² Lambert series.",
+  "given": []
+ },
+ {
+  "id": "v164 Observation M42",
+  "status": "proved in part",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical asymptotic exponents and ratio near q=−1.",
+  "given": []
+ },
+ {
+  "id": "v165 Observation M43",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotics at q=−e^{−t}: f₁/f₀→−φ and X/f₀ expansion.",
+  "given": [
+   "v167 Theorem 159"
+  ]
+ },
+ {
+  "id": "v165 Theorem 156",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Uniform bounds on the radius, radial limit equals f°(ζ); analytic.",
+  "given": [
+   "v159 Lemma P155"
+  ]
+ },
+ {
+  "id": "v166 Corollary 33",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansion of d259/f₀ near q=−1.",
+  "given": [
+   "v166 Theorem 158",
+   "v167 Theorem 159"
+  ]
+ },
+ {
+  "id": "v166 Lemma P159",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Functional equation, formal series identities, finite root-of-unity identity.",
+  "given": [
+   "v163 Lemma P158"
+  ]
+ },
+ {
+  "id": "v166 Lemma P160",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Bounds and estimates at q=−e^{−t}, Li₂ maximum; analytic.",
+  "given": []
+ },
+ {
+  "id": "v166 Observation M44",
+  "status": "proved in part",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limits (numerical) and asymptotic expansion near q=i (proved later).",
+  "given": []
+ },
+ {
+  "id": "v166 Theorem 157",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Double sum 𝔉_A as series in Φ^{≥k₀}; formal identity (converges Q-adically).",
+  "given": [
+   "v166 Lemma P159"
+  ]
+ },
+ {
+  "id": "v166 Theorem 158",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansion of 𝔉_B near q=−1 with error bounds.",
+  "given": [
+   "v166 Lemma P160",
+   "v166 Theorem 157"
+  ]
+ },
+ {
+  "id": "v167 Corollary 34",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic ratios F/f₀ → constants near q=−1.",
+  "given": [
+   "v166 Theorem 157",
+   "v166 Theorem 158",
+   "v167 Theorem 159"
+  ]
+ },
+ {
+  "id": "v167 Lemma P161",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Term bounds and estimates at q=−e^{−t}.",
+  "given": []
+ },
+ {
+  "id": "v167 Theorem 159",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotics f₁/f₀→−φ and growth bounds of f₀ near q=−1.",
+  "given": [
+   "v167 Lemma P161",
+   "v166 Lemma P160"
+  ]
+ },
+ {
+  "id": "v168 Corollary 35",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Limits of 𝔉/E at roots of unity, growth exponent; Λ relation alone is A.",
+  "given": [
+   "v168 Theorem 160",
+   "v168 Theorem 161"
+  ]
+ },
+ {
+  "id": "v168 Lemma P162",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Bounds on Pochhammers and terms at q=ζe^{−t}.",
+  "given": []
+ },
+ {
+  "id": "v168 Observation M45",
+  "status": "proved in part",
+  "cls": "D",
+  "lean": "D",
+  "note": "Values Λ at roots of unity verified, (b),(c) numerical; (a) alone is A (algebraic finite check).",
+  "given": []
+ },
+ {
+  "id": "v168 Theorem 160",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansion of 𝔉_B at every even-order root with error terms.",
+  "given": [
+   "v168 Lemma P162",
+   "v166 Theorem 157"
+  ]
+ },
+ {
+  "id": "v168 Theorem 161",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Growth bounds and limits Φ(e)/E→Λ_e at q=ζe^{-t}; radial asymptotics.",
+  "given": [
+   "v168 Lemma P162"
+  ]
+ },
+ {
+  "id": "v169 Corollary 36",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic error bound and limit of 𝔉_C/E at roots of unity.",
+  "given": [
+   "v168 Lemma P162",
+   "v168 Theorem 161"
+  ]
+ },
+ {
+  "id": "v169 Lemma P163",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Algebraic identities for finite sums Λ_e and 2x2 matrix M(ζ) in ℚ(ζ,φ^{1/N}): det, eigenvector.",
+  "given": []
+ },
+ {
+  "id": "v169 Observation M46",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-C",
+  "note": "Exact statements on ρ(ζ), M(ζ) in cyclotomic field; finite algebra (via Theorem 164).",
+  "given": [
+   "v170 Theorem 164"
+  ]
+ },
+ {
+  "id": "v169 Theorem 162",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Main: growth of f₀,f₁ and limit ratio; (ii),(iii) algebraic in ℚ(ζ,√5) (A/B, ramification argument).",
+  "given": [
+   "v169 Lemma P163",
+   "v168 Theorem 161"
+  ]
+ },
+ {
+  "id": "v169 Theorem 163",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial asymptotics at q=e^{-t}: bounds, limit 2φ/√5, exponent π²/60.",
+  "given": []
+ },
+ {
+  "id": "v170 Corollary 37",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Convergence/divergence of Rogers–Ramanujan continued fraction at ζ; closed values are A (matrix algebra).",
+  "given": [
+   "v170 Theorem 164"
+  ]
+ },
+ {
+  "id": "v170 Lemma P164",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-C",
+  "note": "Matrix product of recurrence, det/eigenvalues, Gaussian binomials at roots of unity; finite algebra.",
+  "given": [
+   "v169 Lemma P163",
+   "v169 Theorem 162",
+   "v107 Lemma P88"
+  ]
+ },
+ {
+  "id": "v170 Theorem 164",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A-blocked-by-C",
+  "note": "Closed forms of ρ(ζ) in ℚ(ζ,√5) via recurrences and q-binomials at roots of unity.",
+  "given": [
+   "v170 Lemma P164"
+  ]
+ },
+ {
+  "id": "v171 Corollary 38",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "(i) exponent asymptotics; (ii) Ξ_{d,e}(−1) value is A, ratio limits analytic.",
+  "given": [
+   "v171 Theorem 165"
+  ]
+ },
+ {
+  "id": "v171 Lemma P165",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Termwise bounds at q=ζe^{-t} with dilogarithm exponent function H_N.",
+  "given": [
+   "v168 Lemma P162"
+  ]
+ },
+ {
+  "id": "v171 Observation M47",
+  "status": "proved in part",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical observation; parts proved elsewhere.",
+  "given": []
+ },
+ {
+  "id": "v171 Theorem 165",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Growth bounds and limit 𝔉/E₂ at q=ζe^{-t}.",
+  "given": [
+   "v171 Lemma P165"
+  ]
+ },
+ {
+  "id": "v172 Lemma P166",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Bounds for (−q)_m vs integral, k_N maximum; (d) closed form of P_e is A.",
+  "given": [
+   "v159 Lemma P155"
+  ]
+ },
+ {
+  "id": "v172 Observation M48",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical nonvanishing and agreement checks.",
+  "given": []
+ },
+ {
+  "id": "v172 Theorem 166",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic bounds and limit 𝔉_C/E_C → Ω at roots of unity.",
+  "given": [
+   "v172 Lemma P166"
+  ]
+ },
+ {
+  "id": "v173 Observation M49",
+  "status": "proved in part",
+  "cls": "D",
+  "lean": "D",
+  "note": "Census numerical observation on exponents.",
+  "given": []
+ },
+ {
+  "id": "v173 Theorem 167",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Growth upper bound at roots of unity.",
+  "given": [
+   "v168 Lemma P162",
+   "v172 Lemma P166"
+  ]
+ },
+ {
+  "id": "v173 Theorem 168",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial asymptotic t·log f → 4π²κ_term.",
+  "given": [
+   "v172 Lemma P166"
+  ]
+ },
+ {
+  "id": "v174 Corollary 39",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Census bookkeeping of proved radial exponents; counts are trivial.",
+  "given": [
+   "v173 Theorem 168",
+   "v174 Theorem 169",
+   "v174 Theorem 170",
+   "v174 Theorem 171",
+   "v171 Theorem 165"
+  ]
+ },
+ {
+  "id": "v174 Lemma P167",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Exponential bounds of double-sum terms by regions.",
+  "given": [
+   "v168 Lemma P162",
+   "v172 Lemma P166"
+  ]
+ },
+ {
+  "id": "v174 Lemma P168",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Real inequality for function with Li₂; dilogarithm analysis.",
+  "given": []
+ },
+ {
+  "id": "v174 Observation M50",
+  "status": "proved in part",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical/verified zeros and constants.",
+  "given": []
+ },
+ {
+  "id": "v174 Theorem 169",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Maximiser and radial asymptotics f/ψ → constant.",
+  "given": [
+   "v174 Lemma P167"
+  ]
+ },
+ {
+  "id": "v174 Theorem 170",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotics f/E₂ → Ξ_f at roots of even order.",
+  "given": [
+   "v168 Lemma P162"
+  ]
+ },
+ {
+  "id": "v174 Theorem 171",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Limit f/E at roots of even order, exponent 1/60.",
+  "given": [
+   "v174 Lemma P167",
+   "v174 Lemma P168",
+   "v168 Theorem 161"
+  ]
+ },
+ {
+  "id": "v175 Corollary 40",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Census exponents (analytic); (ii) zeros of Ξ for every N is algebraic A.",
+  "given": [
+   "v175 Theorem 173",
+   "v175 Theorem 174"
+  ]
+ },
+ {
+  "id": "v175 Lemma P169",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Recursion/symmetry of Laurent polynomials T_s, sums at roots of unity; finite algebra.",
+  "given": []
+ },
+ {
+  "id": "v175 Observation M51",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Exact finite checks up to N≤120; observation, not general proof.",
+  "given": []
+ },
+ {
+  "id": "v175 Theorem 172",
+  "status": "proved, given",
+  "cls": "A",
+  "lean": "A",
+  "note": "Exact q-series identities for 𝔉, Φ and membership in module 𝒮.",
+  "given": [
+   "v161 Lemma P156",
+   "v175 Lemma P169"
+  ]
+ },
+ {
+  "id": "v175 Theorem 173",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "(i) radial exponent; (ii),(iii) algebraic Ξ relations are A.",
+  "given": [
+   "v175 Theorem 172",
+   "v174 Theorem 170",
+   "v168 Theorem 161"
+  ]
+ },
+ {
+  "id": "v175 Theorem 174",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial asymptotics of d1243 at q=−1.",
+  "given": [
+   "v175 Theorem 172",
+   "v171 Theorem 165",
+   "v168 Theorem 161"
+  ]
+ },
+ {
+  "id": "v176 Corollary 41",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Census summary of radial exponents/limits at q=1.",
+  "given": [
+   "v176 Theorem 176",
+   "v176 Theorem 177",
+   "v173 Theorem 168",
+   "v174 Theorem 169",
+   "v159 Lemma P155"
+  ]
+ },
+ {
+  "id": "v176 Lemma P170",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Analytic bounds on P(s), Mellin-type integral of 1/cosh.",
+  "given": []
+ },
+ {
+  "id": "v176 Observation M52",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical verification.",
+  "given": []
+ },
+ {
+  "id": "v176 Theorem 175",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Alternating sum asymptotics via contour integral and bounds.",
+  "given": [
+   "v176 Lemma P170"
+  ]
+ },
+ {
+  "id": "v176 Theorem 176",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial asymptotics at q=1.",
+  "given": [
+   "v176 Theorem 175"
+  ]
+ },
+ {
+  "id": "v176 Theorem 177",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limit at q=1 equals 2/3.",
+  "given": [
+   "v176 Theorem 175"
+  ]
+ },
+ {
+  "id": "v177 Corollary 42",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Boundedness and radial limits at odd-order roots, census.",
+  "given": [
+   "v177 Theorem 179",
+   "v177 Theorem 180"
+  ]
+ },
+ {
+  "id": "v177 Lemma P171",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Pole location and growth bounds of P_r in complex k.",
+  "given": []
+ },
+ {
+  "id": "v177 Observation M53",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical verification.",
+  "given": []
+ },
+ {
+  "id": "v177 Theorem 178",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Alternating sum asymptotics, contour/bounds at odd order.",
+  "given": [
+   "v177 Lemma P171",
+   "v176 Lemma P170"
+  ]
+ },
+ {
+  "id": "v177 Theorem 179",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limit f°(ζ) at odd-order roots.",
+  "given": [
+   "v177 Theorem 178",
+   "v172 Lemma P166",
+   "v159 Lemma P155"
+  ]
+ },
+ {
+  "id": "v177 Theorem 180",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Growth bounds and limit f/E_β → Ω⁻ at roots.",
+  "given": [
+   "v177 Theorem 178",
+   "v172 Lemma P166"
+  ]
+ },
+ {
+  "id": "v178 Corollary 43",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Census radial exponents at even-order roots.",
+  "given": [
+   "v179 Lemma P173"
+  ]
+ },
+ {
+  "id": "v178 Lemma P172",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Limits and complex-plane bounds of continuation D_r; (b) exact formula is A.",
+  "given": [
+   "v168 Theorem 161",
+   "v168 Lemma P162"
+  ]
+ },
+ {
+  "id": "v178 Observation M54",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical verification.",
+  "given": []
+ },
+ {
+  "id": "v178 Theorem 181",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansion of alternating sum with dilogarithm bounds.",
+  "given": [
+   "v178 Lemma P172"
+  ]
+ },
+ {
+  "id": "v178 Theorem 182",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Limit f/E → C_f(ζ) and exponent at roots.",
+  "given": [
+   "v178 Theorem 181",
+   "v178 Lemma P172",
+   "v168 Theorem 161"
+  ]
+ },
+ {
+  "id": "v179 Corollary 44",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limits at all roots, census.",
+  "given": [
+   "v179 Theorem 184",
+   "v179 Lemma P173",
+   "v165 Theorem 156"
+  ]
+ },
+ {
+  "id": "v179 Corollary 45",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Applies asymptotic Theorem 182 to α=3 classes.",
+  "given": [
+   "v179 Lemma P173"
+  ]
+ },
+ {
+  "id": "v179 Lemma P173",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Computer-assisted real inequalities (grid cell bounds) with Li₂.",
+  "given": []
+ },
+ {
+  "id": "v179 Observation M55",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical verification.",
+  "given": []
+ },
+ {
+  "id": "v179 Theorem 183",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansions in t at roots of unity.",
+  "given": [
+   "v178 Lemma P172",
+   "v178 Theorem 181"
+  ]
+ },
+ {
+  "id": "v179 Theorem 184",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Radial limits and asymptotic expansions; value at −1.",
+  "given": [
+   "v179 Theorem 183"
+  ]
+ },
+ {
+  "id": "v180 Corollary 46",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Census radial limits/boundedness.",
+  "given": [
+   "v180 Theorem 185",
+   "v180 Theorem 186",
+   "v180 Theorem 187",
+   "v180 Lemma P175",
+   "v174 Theorem 171"
+  ]
+ },
+ {
+  "id": "v180 Lemma P174",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Bounds on |(−q)_g| near roots; (b) (−ζ;ζ)_g=0 for g≥M is A.",
+  "given": []
+ },
+ {
+  "id": "v180 Lemma P175",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Real inequalities S_F<0, partly computer-assisted.",
+  "given": []
+ },
+ {
+  "id": "v180 Observation M56",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical verification.",
+  "given": []
+ },
+ {
+  "id": "v180 Theorem 185",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansion and radial limit f^♮(ζ)∈ℤ[ζ].",
+  "given": [
+   "v180 Lemma P174",
+   "v178 Theorem 181"
+  ]
+ },
+ {
+  "id": "v180 Theorem 186",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Asymptotic expansion and radial limit equals terminating value.",
+  "given": [
+   "v180 Lemma P174"
+  ]
+ },
+ {
+  "id": "v180 Theorem 187",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Limit f/E at roots with sign twist.",
+  "given": [
+   "v174 Theorem 171",
+   "v178 Lemma P172"
+  ]
+ },
+ {
+  "id": "v181 Corollary 47",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Census radial asymptotics.",
+  "given": [
+   "v181 Theorem 188",
+   "v181 Theorem 189"
+  ]
+ },
+ {
+  "id": "v181 Observation M57",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical verification.",
+  "given": []
+ },
+ {
+  "id": "v181 Theorem 188",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Growth bounds and limit f/E_β → Ω⁺.",
+  "given": [
+   "v172 Lemma P166",
+   "v174 Lemma P167",
+   "v174 Theorem 169"
+  ]
+ },
+ {
+  "id": "v181 Theorem 189",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Concavity of H_odd and radial asymptotics.",
+  "given": [
+   "v172 Lemma P166"
+  ]
+ },
+ {
+  "id": "v182 Corollary 48",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Census of mirror relations (asymptotic).",
+  "given": [
+   "v182 Theorem 190",
+   "v182 Theorem 191",
+   "v179 Lemma P173"
+  ]
+ },
+ {
+  "id": "v182 Lemma P176",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Exact q-series recurrences/relations in class of d1152.",
+  "given": []
+ },
+ {
+  "id": "v182 Observation M58",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical search found no identity.",
+  "given": []
+ },
+ {
+  "id": "v182 Observation M59",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical verification.",
+  "given": []
+ },
+ {
+  "id": "v182 Theorem 190",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Mirror relation holds up to O(t^J) radially.",
+  "given": [
+   "v179 Theorem 183",
+   "v180 Theorem 185",
+   "v180 Theorem 186"
+  ]
+ },
+ {
+  "id": "v182 Theorem 191",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Mirror relation (f+...)/E=O(t^J) at roots.",
+  "given": [
+   "v178 Theorem 181",
+   "v178 Theorem 182",
+   "v174 Lemma P167",
+   "v174 Lemma P168"
+  ]
+ },
+ {
+  "id": "v183 Lemma P177",
+  "status": "proved",
+  "cls": "B",
+  "lean": "B",
+  "note": "Bloch group/Λ²(F^×) for number fields, Bloch–Wigner volume (volume part C).",
+  "given": []
+ },
+ {
+  "id": "v183 Observation M60",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical field/volume observation.",
+  "given": []
+ },
+ {
+  "id": "v183 Observation M61",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical volume relations to 25 digits.",
+  "given": []
+ },
+ {
+  "id": "v183 Observation M62",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical match with SnapPy census.",
+  "given": []
+ },
+ {
+  "id": "v184 Lemma P178",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Saddles of transcendental equations with complex Log branches; algebraic relations among them.",
+  "given": []
+ },
+ {
+  "id": "v184 Observation M63",
+  "status": "derivation",
+  "cls": "D",
+  "lean": "D",
+  "note": "Derivation (heuristic) of saddle term.",
+  "given": []
+ },
+ {
+  "id": "v184 Observation M64",
+  "status": "derivation",
+  "cls": "D",
+  "lean": "D",
+  "note": "Derivation of edge terms.",
+  "given": []
+ },
+ {
+  "id": "v184 Observation M65",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical high-precision fits.",
+  "given": []
+ },
+ {
+  "id": "v184 Observation M66",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical census verification.",
+  "given": []
+ },
+ {
+  "id": "v185 Lemma P179",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "Saddle mirror closed forms needing Li₂ inversion and Log branches.",
+  "given": []
+ },
+ {
+  "id": "v185 Lemma P180",
+  "status": "proved",
+  "cls": "C",
+  "lean": "C",
+  "note": "(a) term-by-term series identity is A; (b) asymptotic saddle term.",
+  "given": []
+ },
+ {
+  "id": "v185 Lemma P181",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal q-series identity in z and decomposition of d437.",
+  "given": []
+ },
+ {
+  "id": "v185 Observation M67",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical radial limits.",
+  "given": []
+ },
+ {
+  "id": "v185 Observation M68",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical growth rate.",
+  "given": []
+ },
+ {
+  "id": "v185 Observation M69",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical fitted term.",
+  "given": []
+ },
+ {
+  "id": "v186 Lemma P182",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal series identity for tail of A(q^{-n}).",
+  "given": []
+ },
+ {
+  "id": "v186 Observation M70",
+  "status": "proved in part",
+  "cls": "C",
+  "lean": "C",
+  "note": "Convergence/value at roots of unity; algebra part A, equality with φ proved elsewhere.",
+  "given": [
+   "v165 Theorem 156"
+  ]
+ },
+ {
+  "id": "v186 Observation M71",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical asymptotics.",
+  "given": []
+ },
+ {
+  "id": "v186 Theorem 192",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Formal q-series identity f_e = Σ a_m V_e^{(m)}.",
+  "given": []
+ },
+ {
+  "id": "v187 Lemma P183",
+  "status": "proved",
+  "cls": "A",
+  "lean": "A",
+  "note": "Recurrence continuation and finite identities at roots of unity (incl. Gauss-sum-type product).",
+  "given": []
+ },
+ {
+  "id": "v187 Observation M72",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical/verified asymptotics.",
+  "given": []
+ },
+ {
+  "id": "v187 Observation M73",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical asymptotic fit.",
+  "given": []
+ },
+ {
+  "id": "v187 Observation M74",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical coefficient growth (resurgence).",
+  "given": []
+ },
+ {
+  "id": "v187 Theorem 193",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Formula for radial limit φ(ζ) at odd-order roots; finite-sum algebra is A.",
+  "given": [
+   "v165 Theorem 156"
+  ]
+ },
+ {
+  "id": "v187 Theorem 194",
+  "status": "proved, given",
+  "cls": "C",
+  "lean": "C",
+  "note": "Formula for radial limit φ(ζ) at even-order roots; finite-sum algebra is A.",
+  "given": [
+   "v179 Theorem 184"
+  ]
+ },
+ {
+  "id": "v188 Observation M75",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical resurgence observation.",
+  "given": []
+ },
+ {
+  "id": "v188 Observation M76",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical resurgence observation.",
+  "given": []
+ },
+ {
+  "id": "v188 Observation M77",
+  "status": "numerical",
+  "cls": "D",
+  "lean": "D",
+  "note": "Numerical fit of rate-0 terms.",
+  "given": []
+ }
+]

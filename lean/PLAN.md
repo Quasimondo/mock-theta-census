@@ -1,0 +1,77 @@
+# What can be formalised, and in which order
+
+This page sorts the 605 statements of `docs/status-table-v1.md` by what a Lean formalisation of
+each would need. The data, one entry per statement, is in [`classification.json`](classification.json).
+
+## The classes
+
+| Class | Meaning | Count |
+|---|---|---|
+| **A** | Formal, now: an exact identity of formal power series, polynomials or finite sums, a q-difference equation, a finite check at roots of unity, integer matrix arithmetic. Provable with Mathlib and `AxiomMath/RogersRamanujan` plus new definitions. | 188 |
+| **B** | Formal, but needs theory that does not exist in Lean: modular transformation laws τ → −1/τ, Appell–Lerch sums, indefinite theta series, Macdonald identities, Bloch groups. | 33 |
+| **C** | Analytic: state integrals, Φ_b, Mordell integrals, contours and residues, asymptotics, radial limits, Borel sums, continuation, Maass forms. | 331 |
+| **D** | Not a proof target: numerical observations, conjectures, citations of the literature, superseded statements. | 53 |
+
+The column `lean` in the data also follows the declared inputs ("given" in the labels): a
+statement of class A whose inputs, transitively, include a statement of class C is
+`A-blocked-by-C`. That holds for 4 of the 188 (v73 Proposition U, v169 Observation M46,
+v170 Lemma P164 and Theorem 164; the last three rest on v168 Theorem 161, Lemma P162 and
+v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
+
+## How it was made, and its limits
+
+- The classes were assigned by AI models (six in parallel, one rubric) from the text of each
+  statement, and 21 of them were checked again by hand after a fault in the extraction; four
+  were changed. They are a working estimate, not a referee's judgement. A statement can move
+  when its Lean proof is attempted.
+- The class is that of the **main claim**. Where one part of a statement is of class A and
+  the rest is not, the note says so (e.g. v41 Theorem 31, v55 Theorem 37, v92 Theorem 96).
+- "Given" lists only what a label declares. A proof labelled "proved" may still use earlier
+  results in its text, so a statement of class A may turn out to rest on an analytic result.
+  Lean will show this exactly.
+- An exact identity whose only proof is analytic is class C even if its statement is formal
+  (v96 Theorem 103, v92 Observation M8, v93 M9: the cone sums for k = 1, proved through Maass
+  forms). A formal proof of these would be new.
+- The early addenda v2–v11 state their results as numbered identities, which the status table
+  does not list. Their exact identities, (I), (II) of v2 and (III), (IV) of `docs/twists.md`, are
+  class A and are added to the order below.
+
+## What this shows
+
+1. **The "exact layer" of `docs/referee-questions-v1.md` §7 is mostly analytic.** Of the
+   foundations named there, Theorem C of v12, Proposition E of v30, Lemma L and Proposition M
+   of v35, Lemma U of v31 and Lemma C of v37 are class C: they are about state integrals and
+   holomorphic solutions. Only the combinatorial lemmas W, B (v33) and W2 (v37) are class A.
+   So the exact layer in that sense cannot be formalised now; its algebraic skeleton can.
+2. **The largest formal block is the work on the Maass forms of Bringmann, Lovejoy and
+   Rolen** (v99–v158): 125 of its statements are class A, among them the whole chain to
+   Corollary 28 (the negative coefficients for every k and every series, through Theorems 145–148).
+   Its starting point, Theorem 113 of v105, is proved from Bailey pairs, and Bailey's lemma is
+   in the dependency. This is the best candidate for a formally verified result of the project.
+3. **The case k = 1 is the exception**: Theorem 103 (v96) is a formal identity proved only
+   through Maass forms and period functions. A formal proof of it would be a separate project.
+
+## Order
+
+Each stage uses only what the earlier stages provide.
+
+1. **The family as formal series.** Define 𝔉(z, y; q), H, 𝒯_y over formal power series (with
+   q = p⁴ for the quarter powers). Theorem 32 (v42) and its special case Theorem 31 (v41);
+   Propositions C1, C2 (v29); Lemma W (v30); Lemma P47 (v78), the functional equations.
+2. **Finite lemmas.** Lemmas W, B (v33), W2 (v37); Observation W, Proposition X (v38);
+   Proposition H (v39); Lemma P70 (v93). Integer matrices, words in SL₂(ℤ), finite algebra at
+   roots of unity.
+3. **Identities of ψ\* and of the family below the axis.** (I), (II) of v2, (III), (IV); Proposition
+   N (v28); v60–v63 (Lemma P14, Theorems 42–44, Proposition B, Corollary B); v72–v78 (Lemmas
+   P36–P39, P43, Theorems 72, 73, 76, Proposition V); Theorem 86 (v85); v89–v92 (Lemmas P62,
+   P64, P65, P68, P69, Theorems 94–96 in their formal parts). Needs theta functions as formal
+   series, which the Jacobi triple product of the dependency provides.
+4. **The Maass forms of Bringmann, Lovejoy and Rolen.** From Theorem 113 (v105, Bailey pairs)
+   through the arrays of v137–v140 (Theorems 131–135) to Theorems 145–148 and Corollary 28
+   (v150–v153). Its own order is the chain of `docs/blr-components-theorems-v1.md` §0.3.
+5. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
+   P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
+   Theorem 192).
+
+Statements of class B are left until the theory they need exists, in Mathlib or here; class C
+and D are out of scope.
