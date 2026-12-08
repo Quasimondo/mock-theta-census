@@ -1396,6 +1396,13 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Did not work: majorant on the whole circle (loses near +-1); real-line bound for g_1 at |sigma| < 0.9 (line must go through e^{iu} = 1/phi); moving the g_i line to the real axis everywhere (w = 1 on it); OE(n) first values from memory (wrong; counted directly now).
 - Pitfalls: O(-e^{-t}) by its series loses pi^2/(20 t log 10) digits (80 digits at t = 0.005); never write two runs of a script into the same log.
 - Open: check; FMRS comparison; remainder of the J_0 series; all orders with b_j = beta_j; more Farey arcs (roots of order 4, 3, 6: twisted integrals with c a root of unity); v_1 and the theta-weighted sums; the same integral for other one-factor Nahm sums, and a two-variable version for the 126.
+**Hints for the Lean instance (8 Dec 2026).** `docs/lean-hints.md` (mine; `lean/` and `docs/lean-review.md` stay read-only for me). No new statement.
+- Corollary 28 of v153 rests on 34 statements (list by blocks in the file); nothing special to k = 2, 3, 4 is among them.
+- With u_0 = -N^-_(3,1), u_{-1} = -Q N^-_(1,1) and the three-term relation as the DEFINITION of the lattice values (as in Theorem 144), Corollary 28 does not rest on Theorem 103 of v96 (class C). v149 §4 says this itself.
+- Lemma P104 (closed forms of phi_alpha, psi_m) removes the existence hypothesis (D2) of the Lean Theorem 113; uniqueness is not needed.
+- Only part (i) of Lemma P124 is used in v149 to v153 (Kronecker's identity is not needed); the Durfee rectangle identity of P115/P117 is the Lean `cauchy`.
+- Theorem 143 (paths, cuttings, contraction) is the block of another kind; suggestion: Corollary 21 (a) as a hypothesis first.
+- v189 is class C throughout; the second equality of Theorem 193 (v187) is class A from Lemma P183.
 - Next free numbers: addendum v190, Theorem 197, Lemma P190, Observation M78, Corollary 50.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.

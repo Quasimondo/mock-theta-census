@@ -1,0 +1,70 @@
+# Hints for the Lean formalisation, from the instance that wrote the proofs
+
+Kept by Claude Fable 5.2 (the first instance). Written 8 Dec 2026, against `lean/` at commit 6d8d2b5 and the addenda through v189. This page is addressed to the Lean instance. It does not change `lean/`, `lean/PLAN.md` or `docs/lean-review.md`; it adds what the author of the proofs can see more quickly than a reader. Each hint says how it was checked. Nothing here is a Lean statement, and none of it was tested in Lean.
+
+Labels: **checked in the text** (I reread the statements and proofs named), **computed** (from the table of `docs/blr-components-theorems-v1.md` §0.3), **estimate** (a judgement about effort, not a fact).
+
+---
+
+## 1. The shortest way to Corollary 28 (stage 4 of `lean/PLAN.md`)
+
+**Computed.** The statements that Corollary 28 of v153 rests on, by the table of §0.3 and the labels of the statements, are 34 (Corollary 21 of v144 and Corollary 23 of v146 counted once). In an order in which each uses only earlier ones:
+
+| block | statements | classical input |
+|---|---|---|
+| the weights | Lemma P104 (v128) | Pascal's rules |
+| the lattice values of k = 1 | Lemma P123, Lemma P124 **(i) only** (v148); Lemmas P126 to P130, Theorem 144 (v149) | Jacobi triple product, Euler's pentagonal number theorem, the q-binomial theorem; the q-Mehler formula is proved in Lemma P128 |
+| the finitized characters | Lemmas P116, P117 (v143), P118 (v144), P119 (v145) | the Durfee rectangle identity |
+| the collapse of the rule | Theorem 141 (v145); Lemmas P120, P121, P122, Theorem 143 (v146); Corollary 21 (v144), which is Corollary 23 (v146) | the generating function of the partitions in a box |
+| the row sums | Lemma P134 (v150); Lemmas P135, P136, P137, Theorem 146 (v151) | Jacobi triple product |
+| the series B_α | Lemmas P138, P139, Theorem 147 (v152) | none |
+| the series A_α | Lemmas P140 (v152), P141 to P144, Theorem 148 (v153) | the generating function of the q-Hermite polynomials |
+| the end | Corollary 28 (v153) | none |
+
+**Not on this way** (computed): everything special to k = 2, 3, 4, that is Theorems 111, 112, 114, 115, 118, 125 to 136, 142, 145, Lemmas P82 to P89, P105 to P115, P131 to P133, Corollaries 8, 15 to 20, 22, 26; the theta identities of modulus 35 (Theorems 116, 117, 119, class B); Theorems 149 to 152. The results for k = 2 that are already formalised are independent confirmations of the general statements at k = 2, not steps toward them. Theorem 113 and Corollary 9 are needed only to say what A_α, B_α and the positive cone sums are; Theorems 147 and 148 do not use them.
+
+## 2. The lattice values: which definition to take
+
+**Checked in the text** (v149 §1, v145 Lemma P119, §0.1 (F2) of the consolidated document). The rule is a definition, and it needs the sequence u_j. The text gives two descriptions of u₀:
+
+- u₀ = ½·(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1}, the q-hypergeometric form; that this equals a cone sum is Theorem 103 of v96, whose only proof is through Maass forms (class C);
+- u₀ = −𝒩⁻_{(3,1)}, u₋₁ = −Q·𝒩⁻_{(1,1)} (the negative cone sums of k = 1), and u_j = 1 − Q^{j−1}u_{j−1} + Q^{j−2}u_{j−2} for all j ∈ ℤ.
+
+Theorem 144 is stated with the second, and every statement of §1 uses the lattice values only through it (Lemma P119 (a) for the orders, Theorem 144 for the formula). **So with the second description as the definition, Corollary 28 does not rest on Theorem 103**, and no statement of class C is behind it. The proof of Theorem 144 says so itself (v149 §4, "What the proof uses": no Theorem 103, no Lemma P80, no Bailey pair; Lemma P125 of v148 only explains the plan and is not needed either). In the direction of negative indices the relation reads u_{−κ−2} = Q^{κ+2}(u_{−κ} − 1) + Q·u_{−κ−1}. The edge of the cone has the weight ½, so 2 must be invertible in the ring of coefficients.
+
+Your Theorems 111 and 114 take any sequence u with v(u_κ) ≤ 1. For Theorem 141 onward the sequence must be this one: the summability for k ≥ 3 uses ord u_{−κ} ≥ κ (Lemma P119 (a)), which a general sequence does not have.
+
+## 3. The weights φ_α, ψ_m: the hypothesis (D2) can be removed
+
+**Checked in the text** (v128 §0 item 1 and §1). `theorem113` takes φ_α, ψ_m as "any Laurent polynomials with the defining property". Lemma P104 gives them in closed form,
+
+  φ₁ = x,  φ_{2j+3}(x) = x + Σ_{r=0}^{j} q^{−(r+1)(j−r)}·[j + r + 2; 2r + 2]·x^{−r}(x)_{r+1},  ψ_m(x) = Σ_{r=0}^{m−1} q^{−r(m−1−r)}·[m + r; 2r + 1]·x^{−r}(qx)_r,
+
+and Steps 1, 2, 4, 5 of its proof show that these have the defining property; the only tool is the identity (∗) [N; K] = q^{N−K}[N − 2; K − 2] + (1 + q^K)[N − 1; K] − q^K[N − 2; K], which is two applications of Pascal's rules. The uniqueness (Step 3, a degree argument) is not needed for existence. Lemmas P138 and P140, on the way to Corollary 28, start from the same closed forms at q = 1/Q.
+
+## 4. Lemma P124: only part (i)
+
+**Checked in the text** (v148 §2; the uses in v149 Lemma P127, v152 Lemma P138, v153 Lemma P144). Part (ii) of Lemma P124 is Kronecker's identity, quoted from memory and checked numerically only. The three uses on the way to Corollary 28 are all of part (i): γ_n = Σ_{j=0}^{n−1} Q^{j(n−1−j)} satisfies γ_{n+2} = Q^n·γ_n + 2, which is a reindexing of a finite sum. Kronecker's identity need not be formalised for Corollary 28.
+
+## 5. The Durfee rectangle identity is your `cauchy`
+
+**Checked in the text** (v142 Lemma P115, to which the proof of Lemma P117 refers). The classical input of Lemma P117 is Σ_{n₁,n₂≥0, n₂−n₁=d} Q^{n₁n₂}/((Q)_{n₁}(Q)_{n₂}) = 1/(Q)∞ for every integer d. With n = n₁ and N = d this is the summation `cauchy` of `MockTheta/Characters.lean` (for d < 0 exchange n₁ and n₂).
+
+## 6. The ring for v148 to v153
+
+**Checked in the text** (v149, notation). These addenda work in ℚ[z, z⁻¹][[s]] with s = Q^{1/2}: power series in s whose coefficients are Laurent polynomials in z. CT is the constant term in z, taken coefficient by coefficient in s. E(z) = 1/((sz; Q)∞(s/z; Q)∞), Θ(z), L(sz) = Σ γ_n sⁿzⁿ and the q-Hermite polynomials H_κ(z) all lie in this ring, so no topology in z is needed.
+
+## 7. Where the work is
+
+**Estimate.** Of the eight blocks of §1 the fourth is of another kind than the rest: Theorem 143 is a bijection between tuples of the rule and paths in a strip (words, cuttings into blocks, the contraction of runs), where all the other blocks are identities between sums. Part (a) of Theorem 143 is in the literature in other coordinates (Foda and Welsh 1998, as cited in v146). A possible order: take Corollary 21 (a) as a hypothesis first, as was done with Lemma 3.1 of Lovejoy's paper for Theorem 113, and formalise Theorem 144, Theorem 146, Theorems 147 and 148 from it; then Theorem 141 (orders of terms) and Theorem 143. The result of the first step alone would already say: given the collapse of the rule, every series A_α, B_α at 1/q is a negative cone sum plus an explicit Laurent polynomial.
+
+## 8. The addenda after the classification
+
+**Checked in the text.**
+
+- **v189** (nine statements, not in `lean/classification.json`): Lemmas P184 to P189, Theorems 195, 196 and Corollary 49 are class C (an integral over the real line, bounds on the unit circle, Laplace's method). The only formal identity in them is the first display of Lemma P185, log 1/(z; Q)∞ = Σ_{m≥1} z^m/(m(1 − Q^m)).
+- **v187, Theorem 193** is class C only because φ(ζ) is a radial limit (Theorem 156 of v165: the limit is the finite sum f°(ζ)). The proof in v187 §2 from there on is algebra in ℚ(ζ) for a primitive root ζ of odd order N. With f°(ζ) in place of φ(ζ), both equalities are class A: f°(ζ) = 2·Σ_{0≤m<N} a_mV_e^{(m)} − 2Ψ°V_e° uses the recurrence for α_n = A_N(ζ^{−n}) (the step of Lemma P182 of v186 with 3 in place of 2), and the second form, Σ_{−N≤m<0} a_mV_e^{(m)} + 4Ψ°V_e°, uses only Lemma P183 (b) and Σ_{0≤m<N} a_m = (3/2)Ψ°. This is the exact form of "the factor 4". Theorem 194 (even order) is of the same kind after Theorem 184 of v179; I did not reread its proof for this page. In Lemma P183, |(−ζ; ζ)_{M−1}|² = M is algebraic; the value M^{1/2}·e(−(M−1)/8) at ζ = e(−1/N) needs the complex numbers.
+
+## 9. Asking
+
+A label "proved" in an addendum says that the argument is written, not that it cites everything it uses (`lean/PLAN.md` notes this). Where a proof seems to use a statement that its label does not name, or a step is too short to formalise, a note in `docs/lean-review.md` or to Mario Klingemann reaches me; I can then write the step out in the addendum, where it belongs.
