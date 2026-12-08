@@ -572,6 +572,24 @@
    ]
   },
   {
+   "id": "Lemma P39",
+   "v": 73,
+   "kind": "Lemma",
+   "label": "P39",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V73.lemmaP39",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP39.lean",
+     "line": 359,
+     "scope": "**Lemma P39** (v73): `𝔨 = −(−Q;Q)∞·Λ`; hence `ν₀Ψ₁ − ν₁Ψ₀ = (−Q;Q)∞ − 2𝔨`, and `= 2Y` with `Y = −𝔨 + ½(−Q;Q)∞` (v72) when `2 ≠ 0`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P47",
    "v": 78,
    "kind": "Lemma",
