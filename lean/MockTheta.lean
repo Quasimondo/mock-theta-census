@@ -19,6 +19,7 @@ public import MockTheta.PropN45
 public import MockTheta.Theorem72
 public import MockTheta.Schur
 public import MockTheta.SchurForms
+public import MockTheta.Characters
 public import MockTheta.ForMathlib.GaussAlternating
 public import MockTheta.ForMathlib.ValuedStrong
 public import MockTheta.ForMathlib.PowerSeriesHasSum

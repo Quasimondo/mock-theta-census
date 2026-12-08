@@ -755,6 +755,24 @@
    ]
   },
   {
+   "id": "Theorem 115",
+   "v": 105,
+   "kind": "Theorem",
+   "label": "115",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V104.theorem115",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Characters.lean",
+     "line": 345,
+     "scope": "**Theorem 115** (v105): with `a_κ = q^κe_κ`, `b_κ = q^{κ−1}D_κ` and `N(r, s) = Σ_{n∈ℤ} (q^{35n²+(7r−5s)n} − q^{35n²+(7r+5s)n+rs})`, `Σ_i q^{i²−2i}a_{2i}/(q)_{2i} = N(1,2)/(q)∞`, `Σ_i q^{i²−2i}b_{2i}/(q)_{2i} = N(3,2)/(q)∞`, `Σ_i q^{i²−i}a_{2i+1}/(q)_{2i+1} = q³N(4,2)/(q)∞`, `Σ_i q^{i²−i}b_{2i+1}/(q)_{2i+1} = N(2,2)/(q)∞`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P87",
    "v": 107,
    "kind": "Lemma",
