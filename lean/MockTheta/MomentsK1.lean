@@ -444,4 +444,110 @@ theorem lemmaP126_iii :
   · rw [eC, qPochhammer_succ]; simp
   · simp [eC]; norm_num
 
+/-! ## Lemma P127 (iii) -/
+
+lemma summable_of_dvd' {α : Type*} {n : α → ℕ} (hn : Filter.Tendsto n Filter.cofinite
+    Filter.atTop) {f : α → K⟦X⟧} (h : ∀ a, (X : K⟦X⟧) ^ n a ∣ f a) : Summable f := by
+  choose g hg using h
+  have : f = fun a ↦ g a * X ^ n a := funext fun a ↦ by rw [hg a, mul_comm]
+  rw [this]
+  exact PowerSeries.DiscreteTopology.summable_mul_pow_of_tendsto_atTop hn
+
+lemma tendsto_add_cofinite : Filter.Tendsto (fun p : ℕ × ℕ ↦ p.1 + p.2) Filter.cofinite
+    Filter.atTop :=
+  Filter.tendsto_atTop.2 fun b ↦ Filter.eventually_cofinite.2
+    (((Set.finite_Iic b).prod (Set.finite_Iic b)).subset fun p hp ↦ by
+      simp only [Set.mem_ofPred_eq, Set.mem_prod, Set.mem_Iic] at hp ⊢; omega)
+
+lemma poch_X_ne (k : ℕ) : ((X : K⟦X⟧) ^ 2; X ^ 2)_k ≠ 0 := fun h ↦ by
+  have := congrArg PowerSeries.constantCoeff h
+  rw [map_qPochhammer, map_pow, constantCoeff_X, map_zero] at this
+  simp [qPochhammer] at this
+
+lemma qcp {a b c : ℕ} (h : a = b + c) :
+    qChoose (X ^ 2 : K⟦X⟧) a c * (X ^ 2; X ^ 2)_c * (X ^ 2; X ^ 2)_b = (X ^ 2; X ^ 2)_a := by
+  subst h
+  have := qChoose_mul_qPochhammer_mul_qPochhammer (q := (X ^ 2 : K⟦X⟧)) (show c ≤ b + c by omega)
+  rwa [Nat.add_sub_cancel] at this
+
+lemma qChoose_mul_qChoose (i r l : ℕ) :
+    qChoose (X ^ 2 : K⟦X⟧) (i + r) i * qChoose (X ^ 2 : K⟦X⟧) (i + r + l) l =
+      qChoose (X ^ 2 : K⟦X⟧) (i + (r + l)) (r + l) * qChoose (X ^ 2 : K⟦X⟧) (r + l) l := by
+  apply mul_right_cancel₀ (mul_ne_zero (mul_ne_zero (poch_X_ne (K := K) i) (poch_X_ne r))
+    (poch_X_ne l))
+  have h1 := qcp (K := K) (show i + r = r + i by ring)
+  have h2 := qcp (K := K) (show i + r + l = (i + r) + l by ring)
+  have h3 := qcp (K := K) (show i + (r + l) = i + (r + l) by ring)
+  have h4 := qcp (K := K) (show r + l = r + l by ring)
+  rw [show i + (r + l) = i + r + l by ring] at h3 ⊢
+  linear_combination (qChoose (X ^ 2 : K⟦X⟧) (i + r + l) l * (X ^ 2; X ^ 2)_l) * h1 + h2 -
+    (qChoose (X ^ 2 : K⟦X⟧) (i + r + l) (r + l) * (X ^ 2; X ^ 2)_i) * h4 - h3
+
+/-- The terms `[i + r; i]Q^{i+r}φ_{i+r,l}` of the double sum in Lemma P127 (iii). -/
+noncomputable def Fiii (i : ℕ) (p : ℕ × ℕ) : K⟦X⟧ :=
+  qChoose (X ^ 2 : K⟦X⟧) (i + p.1) i * X ^ (2 * (i + p.1)) * φmj (i + p.1) p.2
+
+lemma sum_Fiii (i N : ℕ) : ∑ p ∈ antidiagonal N, (Fiii i p : K⟦X⟧) =
+    if N = 0 then X ^ (2 * i) else 0 := by
+  have e : ∀ p ∈ antidiagonal N, (Fiii i p : K⟦X⟧) =
+      X ^ (2 * i) * X ^ (2 * N) * qChoose (X ^ 2 : K⟦X⟧) (i + N) N *
+        (qChoose (X ^ 2 : K⟦X⟧) N p.2 * (-1) ^ p.2 * (X ^ 2) ^ p.2.choose 2) := by
+    rintro ⟨r, l⟩ hp
+    rw [HasAntidiagonal.mem_antidiagonal] at hp
+    subst hp
+    simp only [Fiii, φmj]
+    have hq := qChoose_mul_qChoose (K := K) i r l
+    have hc := choose_two_mul_two l
+    have : (X : K⟦X⟧) ^ (l * (l + 1)) = (X ^ 2) ^ l.choose 2 * X ^ (2 * l) := by
+      rw [← pow_mul, ← pow_add]; congr 1; zify; linear_combination -hc
+    rw [this, show i + r + l = i + (r + l) by ring] at *
+    linear_combination (X ^ (2 * (i + r)) * (-1) ^ l * (X ^ 2) ^ l.choose 2 * X ^ (2 * l)) * hq
+  rw [sum_congr rfl e, ← mul_sum]
+  have e2 : ∑ p ∈ antidiagonal N, (qChoose (X ^ 2 : K⟦X⟧) N p.2 * (-1) ^ p.2 *
+      (X ^ 2) ^ p.2.choose 2) = (1; X ^ 2)_N := by
+    rw [qPochhammer_eq_sum_qChoose, ← Finset.Nat.sum_antidiagonal_swap]
+    simp only [Prod.snd_swap]
+    rw [Finset.Nat.sum_antidiagonal_eq_sum_range_succ (fun a _ ↦ qChoose (X ^ 2 : K⟦X⟧) N a *
+      (-1) ^ a * (X ^ 2) ^ a.choose 2)]
+  rw [e2]
+  rcases N with _ | n
+  · simp
+  · rw [qPochhammer_succ]; simp
+
+/-- **Lemma P127 (iii)** (v149): `Σ_{m≥i} [m; i]Q^mφ_m(1) = Qⁱ`.
+
+Scope: in `K[[s]]` (`K` any field), `Q = s²`, sum over all `m ≥ 0` (the terms `m < i` are zero)
+in the coefficientwise topology; `φ_m(1)` as in `φ1`. The rearrangement is a sum over pairs
+`(m − i, l)`, grouped along antidiagonals.
+
+[formalises: v149 Lemma P127 (iii)] -/
+theorem lemmaP127_iii (i : ℕ) : HasSum (fun m ↦ qChoose (X ^ 2 : K⟦X⟧) m i * X ^ (2 * m) * φ1 m)
+    ((X : K⟦X⟧) ^ (2 * i)) := by
+  have hS : Summable (Fiii (K := K) i) := summable_of_dvd' tendsto_add_cofinite fun p ↦ by
+    rw [pow_add]
+    refine mul_dvd_mul ?_ (X_pow_dvd_φmj _ _)
+    exact dvd_mul_of_dvd_right (pow_dvd_pow _ (by omega)) _
+  have hT : HasSum (fun N ↦ ∑ p ∈ antidiagonal N, (Fiii i p : K⟦X⟧)) (∑' p, Fiii i p) := by
+    have := (Finset.HasAntidiagonal.sigmaAntidiagonalEquivProd (A := ℕ)).hasSum_iff.2 hS.hasSum
+    refine this.sigma (g := fun N ↦ ∑ p ∈ antidiagonal N, (Fiii i p : K⟦X⟧)) fun N ↦ ?_
+    rw [← Finset.sum_coe_sort]
+    exact hasSum_fintype (fun c : antidiagonal N ↦ Fiii (K := K) i c.1)
+  have h0 : HasSum (fun N ↦ ∑ p ∈ antidiagonal N, (Fiii i p : K⟦X⟧)) (X ^ (2 * i)) := by
+    simp_rw [sum_Fiii]
+    exact hasSum_ite_eq 0 _
+  have htot := h0.unique hT
+  have hR : HasSum (fun r ↦ qChoose (X ^ 2 : K⟦X⟧) (i + r) i * X ^ (2 * (i + r)) * φ1 (i + r))
+      ((X : K⟦X⟧) ^ (2 * i)) := by
+    rw [htot]
+    refine hS.hasSum.prod_fiberwise (g := fun r ↦ qChoose (X ^ 2 : K⟦X⟧) (i + r) i *
+      X ^ (2 * (i + r)) * φ1 (i + r)) fun r ↦ ?_
+    exact (hasSum_φ1 (K := K) (i + r)).mul_left
+      (qChoose (X ^ 2 : K⟦X⟧) (i + r) i * X ^ (2 * (i + r)))
+  have hinj : Function.Injective (fun r : ℕ ↦ i + r) := fun a b h ↦ by simpa using h
+  refine (hinj.hasSum_iff fun m hm ↦ ?_).1 hR
+  have : m < i := by
+    by_contra hc
+    exact hm ⟨m - i, by simp only; omega⟩
+  rw [qChoose_eq_zero_of_lt this]; ring
+
 end MockTheta.ZS

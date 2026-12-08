@@ -1150,7 +1150,8 @@
    "status": "partial",
    "parts": {
     "i": "proved",
-    "ii": "proved"
+    "ii": "proved",
+    "iii": "proved"
    },
    "decls": [
     {
@@ -1168,6 +1169,14 @@
      "file": "lean/MockTheta/MomentsK1.lean",
      "line": 367,
      "scope": "**Lemma P127 (ii)** (v149): `x_{m+2} = Q^{m+2}x_m + 2Q^{m+2}(Q)_mφ_m(1)`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP127_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/MomentsK1.lean",
+     "line": 524,
+     "scope": "**Lemma P127 (iii)** (v149): `Σ_{m≥i} [m; i]Q^mφ_m(1) = Qⁱ`."
     }
    ]
   }
