@@ -398,13 +398,32 @@
    ]
   },
   {
+   "id": "Lemma P15",
+   "v": 61,
+   "kind": "Lemma",
+   "label": "P15",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V61.lemmaP15",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem44.lean",
+     "line": 540,
+     "scope": "**Lemma P15** (v61): `L(n) = 0`, `L(Υ)_i = −2p^{2i+2}(Q;Q)∞/(Q;Q)_{i+1}`, `L(Ψ)_i = −(−1)^i p^{−i(i+1)} Π`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P16",
    "v": 61,
    "kind": "Lemma",
    "label": "P16",
    "status": "partial",
    "parts": {
-    "finite identity": "proved"
+    "finite identity": "proved",
+    "limit, formal bounds": "proved"
    },
    "decls": [
     {
@@ -414,6 +433,51 @@
      "file": "lean/MockTheta/Stage3Finite.lean",
      "line": 46,
      "scope": "**Lemma P16** (v61), the iterated identity: for every `I`, `W₀ = Σ_{i<I} (−1)ⁱ p^{i²+2i} [r_iΨ_{i+1} − σ_iY_{i+1}] + (−1)ᴵ p^{I²+2I} W_I`."
+    },
+    {
+     "name": "MockTheta.V61.lemmaP16_limit",
+     "part": "limit, formal bounds",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem44.lean",
+     "line": 330,
+     "scope": "**Lemma P16** (v61), the limit `I → ∞`: if `Y` is bounded (`v(Y_i) ≤ 1`) and `v(Ψ_i) ≤ exp(i² − i)` (the formal counterparts of v61's bounds), then `W₀ = Σ_{i≥0} (−1)ⁱ p^{i²+2i} [r_iΨ_{i+1} − σ_iY_{i+1}]`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 44",
+   "v": 61,
+   "kind": "Theorem",
+   "label": "44",
+   "status": "proved",
+   "parts": {
+    "I2+": "proved",
+    "I2−": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V61.theorem44_minus",
+     "part": "I2−",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem44.lean",
+     "line": 568,
+     "scope": "**Theorem 44 (I2−)** (v61): `n₀Ψ₁ − n₁Ψ₀ = Π·Σ_k p^{2k²+3k}/((Q;Q)_k(1 − p^{2k+1}))`."
+    },
+    {
+     "name": "MockTheta.V61.theorem44_plus",
+     "part": "I2+",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem44.lean",
+     "line": 603,
+     "scope": "**Theorem 44 (I2+)** (v61): `N₀[θ_j]Ψ₁ − N₁[θ_{j+1}]Ψ₀ = Π·Σ_k p^{2k²+3k} θ_k/((Q;Q)_k(1 − p^{2k+1}))`."
+    },
+    {
+     "name": "MockTheta.V61.theorem44",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem44.lean",
+     "line": 646,
+     "scope": "**Theorem 44** (v61), the identity (I2): both parts."
     }
    ]
   },

@@ -62,4 +62,21 @@ theorem summable_of_valuation_le {f : ℕ → K⸨X⸩} (c : ℤ)
   filter_upwards [eventually_ge_atTop (D + c).toNat] with n hn
   exact (h n).trans (exp_le_exp.mpr (by omega))
 
+/-- The ultrametric inequality for a convergent series: if every term has valuation at most
+`exp a`, so has the sum. -/
+theorem valuation_le_of_hasSum {f : ℕ → K⸨X⸩} {s : K⸨X⸩} (hf : HasSum f s) (a : ℤ)
+    (h : ∀ n, Valued.v (f n) ≤ exp a) : Valued.v s ≤ exp a := by
+  have hy : Valued.v (HahnSeries.single (-a) (1 : K) : K⸨X⸩) = exp a := by
+    simpa using valuation_single_zpow K (-a)
+  have hC := Valued.isClosed_closedBall (Γ₀ := ℤᵐ⁰) K⸨X⸩
+    (Valued.v.restrict (HahnSeries.single (-a) (1 : K) : K⸨X⸩))
+  have hmem : ∀ n, ∑ i ∈ Finset.range n, f i ∈
+      {x : K⸨X⸩ | Valued.v.restrict x ≤
+        Valued.v.restrict (HahnSeries.single (-a) (1 : K) : K⸨X⸩)} := by
+    intro n
+    rw [Set.mem_ofPred_eq, Valuation.restrict_le_iff, hy]
+    exact Valuation.map_sum_le _ fun i _ ↦ h i
+  have := hC.mem_of_tendsto hf.tendsto_sum_nat (Eventually.of_forall hmem)
+  rwa [Set.mem_ofPred_eq, Valuation.restrict_le_iff, hy] at this
+
 end LaurentSeries
