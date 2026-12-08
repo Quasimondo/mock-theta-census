@@ -639,8 +639,8 @@ lemma summable_dF3 (e : ℕ) (A : ℤ → ℤ) (C r : ℤ) (hA : ∀ n, n ≤ A 
         omega
 
 /-- **Interchange**, with `3n` in place of `5n`. For `e ∈ {0, 1}`, `r ∈ ℤ` and
-`A(n) ≥ |n| − C`, the sums `Σ_i q^{i²+ei}/(q)_{2i+e}·Σ_n q^{A(n)}[2i+e; i−3n−r]` and `Σ_n q^{A(n)+ρ²+eρ}/(q)∞`,
-`ρ = 3n + r`, have the same value. -/
+`A(n) ≥ |n| − C`, the sums `Σ_i q^{i²+ei}/(q)_{2i+e}·Σ_n q^{A(n)}[2i+e; i−3n−r]` and
+`Σ_n q^{A(n)+ρ²+eρ}/(q)∞`, `ρ = 3n + r`, have the same value. -/
 theorem hasSum_swap3 (e : ℕ) (he : e ≤ 1) (A : ℤ → ℤ) (C r : ℤ)
     (hA : ∀ n, n ≤ A n + C ∧ -n ≤ A n + C) :
     ∃ S : K⸨X⸩,
