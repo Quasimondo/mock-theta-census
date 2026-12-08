@@ -1,0 +1,35 @@
+Part 1. Three forms of Psi at q = 0.3 + 0.2i and q = -0.5 + 0.1i
+   [ok] sum a_m = 1 - sum (-1)^j q^{j+1} (-q)_j = sum q^{n(3n+1)/2}(1 - q^{2n+1}) to 1e-30
+Part 2. Even order N = 2M   [0 s]
+   N =  2, zeta = e(1/N): limit 2 sum_{i<M} (-1)^i (-zeta;zeta)_i = (2.0 + 0.0j);  |Psi - limit|/t = 3.225, 2.559, 2.21, 2.095;  |Psi - (1 - sum_{j<N})|/t = 3.398, 2.652, 2.258, 2.119;  |Psi - (1 - sum_{j<2N})|/t^2 = 18.15, 16.82, 13.76, 12.8   (t N^2 = 0.4, 0.2, 0.1, 0.05)
+   N =  4, zeta = e(1/N): limit 2 sum_{i<M} (-1)^i (-zeta;zeta)_i = (0.0 - 2.0j);  |Psi - limit|/t = 17.64, 13.91, 11.95, 11.3;  |Psi - (1 - sum_{j<N})|/t = 24.35, 20.82, 18.96, 18.37;  |Psi - (1 - sum_{j<2N})|/t^2 = 492.0, 493.7, 444.8, 434.7   (t N^2 = 0.4, 0.2, 0.1, 0.05)
+   N =  6, zeta = e(1/N): limit 2 sum_{i<M} (-1)^i (-zeta;zeta)_i = (-1.0 + 1.732050808j);  |Psi - limit|/t = 48.37, 38.11, 32.7, 30.93;  |Psi - (1 - sum_{j<N})|/t = 65.17, 55.55, 50.5, 48.91;  |Psi - (1 - sum_{j<2N})|/t^2 = 2963.0, 2969.0, 2667.0, 2604.0   (t N^2 = 0.4, 0.2, 0.1, 0.05)
+   N =  8, zeta = e(1/N): limit 2 sum_{i<M} (-1)^i (-zeta;zeta)_i = (3.414213562 + 0.5857864376j);  |Psi - limit|/t = 99.34, 78.28, 67.18, 63.55;  |Psi - (1 - sum_{j<N})|/t = 118.8, 97.49, 86.26, 82.57;  |Psi - (1 - sum_{j<2N})|/t^2 = 9816.0, 9523.0, 8214.0, 7874.0   (t N^2 = 0.4, 0.2, 0.1, 0.05)
+   N = 10, zeta = e(1/N): limit 2 sum_{i<M} (-1)^i (-zeta;zeta)_i = (-0.2360679775 - 3.077683537j);  |Psi - limit|/t = 173.3, 136.5, 117.1, 110.8;  |Psi - (1 - sum_{j<N})|/t = 231.3, 195.7, 176.8, 170.8;  |Psi - (1 - sum_{j<2N})|/t^2 = 2.943e+4, 2.924e+4, 2.604e+4, 2.532e+4   (t N^2 = 0.4, 0.2, 0.1, 0.05)
+   N = 12, zeta = e(1/N): limit 2 sum_{i<M} (-1)^i (-zeta;zeta)_i = (-1.732050808 + 2.464101615j);  |Psi - limit|/t = 273.3, 215.3, 184.7, 174.7;  |Psi - (1 - sum_{j<N})|/t = 366.1, 310.8, 281.7, 272.4;  |Psi - (1 - sum_{j<2N})|/t^2 = 6.68e+4, 6.667e+4, 5.962e+4, 5.809e+4   (t N^2 = 0.4, 0.2, 0.1, 0.05)
+   [ok] 2K(1) = 1 - zeta K(zeta) at 11 roots of the orders 2, ..., 12
+   [ok] Psi(zeta e^{-t}) - 2 sum_{i<M} (-1)^i (-zeta;zeta)_i = O(t): the quotient by t does not grow from t = 0.4/N^2 to 0.05/N^2
+   [ok] Psi - (1 - sum_{j<NJ} (-1)^j q^{j+1} (-q)_j) = O(t^J) for J = 1, 2 (Theorem 199 states O(t^{J-1/2}))
+   N =  2: sum_{j>=N} e^{-tj} |(-q;q)_j| / t at t N^2 = 0.4, 0.2, 0.1, 0.05: 3.755, 2.788, 2.315, 2.146
+   N =  6: sum_{j>=N} e^{-tj} |(-q;q)_j| / t at t N^2 = 0.4, 0.2, 0.1, 0.05: 238.7, 119.2, 92.57, 85.84
+   N = 12: sum_{j>=N} e^{-tj} |(-q;q)_j| / t at t N^2 = 0.4, 0.2, 0.1, 0.05: 4427.0, 1928.0, 1485.0, 1388.0
+   [ok] Lemma P195 with G = N: the tail is O(t^{1/2}); in fact its quotient by t stays bounded
+Part 3. Odd order N   [21 s]
+   N =  1, zeta = e(1/N): limit (2/3) sum_{m<N} a_m(zeta) = (0.6666666667 + 0.0j);  |Psi - limit|/t = 0.07986, 0.07673, 0.07535, 0.0747 (t N^2 = 0.4, 0.2, 0.1, 0.05);  max_{t, m <= 30N} |a_m(zeta e^{-t})| 1.15^{[m/N]} = 1.0
+   N =  3, zeta = e(1/N): limit (2/3) sum_{m<N} a_m(zeta) = (1.0 - 0.5773502692j);  |Psi - limit|/t = 0.7378, 0.6988, 0.6821, 0.6742 (t N^2 = 0.4, 0.2, 0.1, 0.05);  max_{t, m <= 30N} |a_m(zeta e^{-t})| 1.15^{[m/N]} = 1.0
+   N =  5, zeta = e(1/N): limit (2/3) sum_{m<N} a_m(zeta) = (-0.07868932583 - 0.2421808427j);  |Psi - limit|/t = 2.313, 2.176, 2.116, 2.089 (t N^2 = 0.4, 0.2, 0.1, 0.05);  max_{t, m <= 30N} |a_m(zeta e^{-t})| 1.15^{[m/N]} = 1.618
+   N =  7, zeta = e(1/N): limit (2/3) sum_{m<N} a_m(zeta) = (0.9176734654 + 0.7786828946j);  |Psi - limit|/t = 5.454, 5.135, 4.999, 4.934 (t N^2 = 0.4, 0.2, 0.1, 0.05);  max_{t, m <= 30N} |a_m(zeta e^{-t})| 1.15^{[m/N]} = 2.246
+   N =  9, zeta = e(1/N): limit (2/3) sum_{m<N} a_m(zeta) = (1.347296355 - 0.7778619134j);  |Psi - limit|/t = 10.21, 9.616, 9.36, 9.24 (t N^2 = 0.4, 0.2, 0.1, 0.05);  max_{t, m <= 30N} |a_m(zeta e^{-t})| 1.15^{[m/N]} = 2.877
+   N = 15, zeta = e(1/N): limit (2/3) sum_{m<N} a_m(zeta) = (1.561359794 - 0.9594053362j);  |Psi - limit|/t = 36.31, 34.18, 33.26, 32.83 (t N^2 = 0.4, 0.2, 0.1, 0.05);  max_{t, m <= 30N} |a_m(zeta e^{-t})| 1.15^{[m/N]} = 7.722
+   [ok] a_{m+N} = -a_m/2 at zeta, and (2/3) sum_{m<N} a_m = (2/3) sum_{i<N} (-1)^i (-zeta;zeta)_i
+   [ok] Lemma P196: |a_m(zeta e^{-t})| <= 50 * 1.15^{-[m/N]} for t = 1, ..., 1e-4, m <= 30N, N = 1, ..., 15
+   [ok] Theorem 200: Psi(zeta e^{-t}) - (2/3) sum_{m<N} a_m(zeta) = O(t)
+Part 4. V_e at odd order   [23 s]
+   N = 3, e = -1: V_e° = (-1.0 - 0.8660254j);  |V_e(zeta e^{-t}) - V_e°|/t^{1/2} at t = 1e-3, 2.5e-4, 6.25e-5: 0.126, 0.0629, 0.0314
+   N = 3, e =  5: V_e° = (-1.0 - 0.8660254j);  |V_e(zeta e^{-t}) - V_e°|/t^{1/2} at t = 1e-3, 2.5e-4, 6.25e-5: 0.074, 0.0369, 0.0185
+   N = 5, e = -1: V_e° = (-3.118034 - 0.72654253j);  |V_e(zeta e^{-t}) - V_e°|/t^{1/2} at t = 1e-3, 2.5e-4, 6.25e-5: 0.69, 0.341, 0.17
+   N = 5, e =  5: V_e° = (0.5 + 2.6707301e-25j);  |V_e(zeta e^{-t}) - V_e°|/t^{1/2} at t = 1e-3, 2.5e-4, 6.25e-5: 0.19, 0.0929, 0.0462
+   N = 9, e = -1: V_e° = (-5.0320889 + 1.8145562j);  |V_e(zeta e^{-t}) - V_e°|/t^{1/2} at t = 1e-3, 2.5e-4, 6.25e-5: 3.73, 1.78, 0.879
+   N = 9, e =  5: V_e° = (4.9717815 + 1.9915656j);  |V_e(zeta e^{-t}) - V_e°|/t^{1/2} at t = 1e-3, 2.5e-4, 6.25e-5: 3.36, 1.6, 0.791
+   [ok] Lemma P197: V_e(zeta e^{-t}) - V_e°(zeta) = O(t^{1/2}) for e = -1, 1, 3, 5 and N = 3, 5, 9
+all checks passed: True  (9 checks, 25 s)
