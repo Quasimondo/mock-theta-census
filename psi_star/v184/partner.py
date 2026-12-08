@@ -413,7 +413,7 @@ if __name__=='__main__':
     print('   d694 (s1 = -1), exact values: |phi(-1/400)| e^{-400 Re lam}/400 divided by the same at N = 401: %s'%nstr(q,8))
     check('this quotient is 3 within 0.001',fabs(q-3)<0.001)
 
-    print('Part 6. The partner sums of d3711: Omega at eta with eta^h = -1, its mirror at eta of odd order; no radial limit of Omega at e(1/3)  [%.0f s]'%(time.time()-T0))
+    print('Part 6. The partner sums of d3711: Omega at eta with eta^h = -1, its mirror at eta of odd order; the series Omega in the disc for t >= 0.01 (smaller t: v185)  [%.0f s]'%(time.time()-T0))
     x=cands[3711]; so=saddles(x); sf=saddles(x,True); s=[u for u in so if (u['m'],u['n'])==(-2,-1)][0]
     ok=True
     for h,p in ((2,1),(4,3),(6,5),(3,1),(5,7)):
@@ -435,6 +435,6 @@ if __name__=='__main__':
     v3=[Om(1,3,arb(tt),int(90+11/float(tt)**0.5)) for tt in ('0.04','0.02','0.01')]
     print('   Omega(e^{-t}), t = 0.04, 0.02, 0.01: %s (the terminating sum at eta = 1 is 1)'%', '.join(nstr(tomp(v).real,6) for v in v1))
     print('   Omega(e(1/3) e^{-t}), t = 0.04, 0.02, 0.01: %s (the terminating sum at e(1/3) is 1 + 2 sqrt(-3))'%', '.join(nstr(tomp(v),5) for v in v3))
-    check('at eta = 1 the values approach 1 (differences halve); at e(1/3) they do not settle',
+    check('at eta = 1 the values approach 1 (differences halve); at e(1/3) they have not settled for t >= 0.01 (they do for t <= 0.0025: v185)',
           abs(float(v1[2].real.mid())-1)<0.05 and abs((float(v1[1].real.mid())-1)/(float(v1[2].real.mid())-1)-2)<0.2 and abs(v3[2]-v3[1]).mid()>5)
     print('all checks passed: %s   (%d checks, %.0f s)'%(all(CHECKS),len(CHECKS),time.time()-T0))

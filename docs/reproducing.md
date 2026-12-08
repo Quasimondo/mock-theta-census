@@ -194,6 +194,7 @@ cd ../v181 && python3 oddgrowth.py        # Theorems 188, 189, Observation M57 (
 cd ../v182 && python3 mirror.py           # Lemma P176, Theorems 190, 191, Observations M58, M59 (2 minutes; python-flint, numpy)
 cd ../v183 && python3 volumes.py          # Lemma P177, Observations M60 to M62 (1 minute; mpmath, cypari, snappy)
 cd ../v184 && python3 partner.py          # Lemma P178, Observations M63 to M66 (2.5 minutes; flint, mpmath; values_d3711.json is written by values.py, 4 minutes)
+cd ../v185 && python3 onefunction.py      # Lemmas P179 to P181, Observations M67 to M69 (1.5 minutes; flint, mpmath)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

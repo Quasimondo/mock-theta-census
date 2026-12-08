@@ -1,0 +1,91 @@
+Part 1. Lemma P179: the mirror of a saddle in closed form (all saddles found for the 12 classes, of every volume)
+   48 saddles: 20 of positive, 8 of zero, 20 of negative volume
+   [ok] the mirrored saddle has (m', n') = -(m, n) - A rho - (A - 1)(1 - rho) and rho' = 1 - rho; lam - lam_flat = -pi i K, K = a + 2b + c + 2m + 2n + rho1 + rho2 - 2
+   [ok] G = 4 (-1)^{rho1+rho2} G_flat (three functions of each class)
+Part 2. Lemma P180: the sum over the negative quadrant, and one formula for both parities
+   147 cases (8 functions, their saddles of volume >= 0, eta = e(p/2h) for (h, p) = (1,2), (3,2), (3,4), (5,2), (5,6), (7,4), (9,2))
+   [ok] sum over t1, t2 <= -1 of T = (-1)^{rho1+rho2} eta^K Omega_flat(eta)
+   [ok] the term of v184 for p even, 4 X e^{lam_flat X} G_flat Omega_flat(eta), equals X e^{lam X} G times the sum over the negative quadrant
+Part 3. Observation M67: the series F of d3711 (saddle (m, n) = (-2, -1)) in the disc, q = eta e^{-t}  [27 s]
+   eta = 1, target (1.0 + 0.0j):
+      t = 0.04      F = (1.199703045 + 0.0j)               F - target = (0.1997 + 0.0j)
+      t = 0.02      F = (1.082508969 + 0.0j)               F - target = (0.08251 + 0.0j)
+      t = 0.01      F = (1.040575756 + 0.0j)               F - target = (0.04058 + 0.0j)
+      t = 0.005     F = (1.020147087 + 0.0j)               F - target = (0.02015 + 0.0j)
+      linear extrapolation from the last two: (0.9997184175 + 0.0j), difference from the target 0.000282
+   [ok] eta = 1: F -> 1 (the sum over the negative quadrant), extrapolated within 0.001
+   [ok] the sum over the negative quadrant at e(1/3) is (-7 - sqrt(-3))/2
+   eta = e(1/3), target (-3.5 - 0.866025403784j):
+      t = 0.04      F = (-13.19076737 - 2.041339613j)      F - target = (-9.691 - 1.175j)
+      t = 0.02      F = (-17.73559586 - 3.438939483j)      F - target = (-14.24 - 2.573j)
+      t = 0.01      F = (-4.759802721 - 0.6550584467j)     F - target = (-1.26 + 0.211j)
+      t = 0.005     F = (-4.193090018 - 0.9887840248j)     F - target = (-0.6931 - 0.1228j)
+      t = 0.0025    F = (-3.633039905 - 0.9122854191j)     F - target = (-0.133 - 0.04626j)
+      t = 0.00125   F = (-3.563688829 - 0.8888184096j)     F - target = (-0.06369 - 0.02279j)
+      t = 0.000625  F = (-3.532035427 - 0.877411881j)      F - target = (-0.03204 - 0.01139j)
+      linear extrapolation from the last two: (-3.500382024 - 0.8660053525j), difference from the target 0.000383
+   [ok] e(1/3): the values for t >= 0.01 are far from the limit (differences above 1), for t <= 0.0025 the difference halves with t; extrapolated within 0.001
+   eta = e(1/5), target (7.11803398875 - 2.9919268246j):
+      t = 0.005     F = (24.61812169 - 10.57370153j)       F - target = (17.5 - 7.582j)
+      t = 0.0025    F = (11.5152047 - 5.261719999j)        F - target = (4.397 - 2.27j)
+      t = 0.00125   F = (7.788607205 - 3.262605109j)       F - target = (0.6706 - 0.2707j)
+      linear extrapolation from the last two: (4.062009707 - 1.26349022j), difference from the target 3.51
+   [ok] e(1/5): the differences decrease by more than 3 at each halving of t; the last one is below 1.5
+   eta = e(2/5), target (4.88196601125 - 5.79209581035j):
+      t = 0.005     F = (16.60784458 - 17.5531025j)        F - target = (11.73 - 11.76j)
+      t = 0.0025    F = (7.199200405 - 8.910290299j)       F - target = (2.317 - 3.118j)
+      t = 0.00125   F = (5.381826618 - 6.25620511j)        F - target = (0.4999 - 0.4641j)
+      linear extrapolation from the last two: (3.564452831 - 3.602119921j), difference from the target 2.56
+   [ok] e(2/5): the differences decrease by more than 3 at each halving of t; the last one is below 1.5
+   eta = -1 (even order), the sum of the series at eta is (1.0 + 1.695685532e-31j): F - sum = (-0.123 - 1.7e-31j), (-0.037 - 1.7e-31j), (-0.00979 - 1.7e-31j), (-0.00249 - 1.7e-31j), (-0.000624 - 1.7e-31j) for t = 0.01, 0.0025, 0.000625, 0.00015625, 0.0000390625
+   [ok]       the difference falls by 3.8 to 4 from the fourth to the fifth value (linear in t), and is below 0.01 at the end
+   eta = i (even order), the sum of the series at eta is (-1.0 + 2.0j): F - sum = (0.431 - 0.621j), (0.167 - 0.241j), (0.0499 - 0.0719j), (0.0132 - 0.019j), (0.00334 - 0.00482j) for t = 0.01, 0.0025, 0.000625, 0.00015625, 0.0000390625
+   [ok]       the difference falls by 3.8 to 4 from the fourth to the fifth value (linear in t), and is below 0.01 at the end
+   eta = e(1/6) (even order), the sum of the series at eta is (-0.5 - 0.8660254038j): F - sum = (0.255 + 0.74j), (0.12 + 0.352j), (0.0406 + 0.12j), (0.0113 + 0.0336j), (0.00292 + 0.00867j) for t = 0.01, 0.0025, 0.000625, 0.00015625, 0.0000390625
+   [ok]       the difference falls by 3.8 to 4 from the fourth to the fifth value (linear in t), and is below 0.01 at the end
+   eta = 1 (d4201), target (1.0 + 0.0j):
+      t = 0.04      F = (1.173946784 + 0.0j)               F - target = (0.1739 + 0.0j)
+      t = 0.02      F = (1.125236688 + 0.0j)               F - target = (0.1252 + 0.0j)
+      t = 0.01      F = (1.061377498 + 0.0j)               F - target = (0.06138 + 0.0j)
+      t = 0.005     F = (1.03034734 + 0.0j)                F - target = (0.03035 + 0.0j)
+      linear extrapolation from the last two: (0.9993171827 + 0.0j), difference from the target 0.000683
+   [ok] d4201, eta = 1: extrapolated within 0.01 of the sum over the negative quadrant
+Part 4. Observation M68: the partner of d3711 at eta = e(-1/N)  [77 s]
+   [ok] the values agree with the sums of parts 2 and 3 at N = 9, 10, 15
+   N = [160, 320, 640]: log|psi(e(-1/N))| = c N + beta log N + g with 2 pi c = 1.015019, beta = 0.99156   (the volume of the regular ideal tetrahedron is 1.014941606)
+   [ok]    2 pi c within 0.0002 of 1.0149416, beta within 0.02 of 1
+   N = [161, 321, 641]: log|psi(e(-1/N))| = c N + beta log N + g with 2 pi c = 1.0150184, beta = 0.9916   (the volume of the regular ideal tetrahedron is 1.014941606)
+   [ok]    2 pi c within 0.0002 of 1.0149416, beta within 0.02 of 1
+Part 5. Observation M69 and Lemma P181: the term of rate 0 of d437  [78 s]
+   smooth part of phi/leading from N = 240 ... 440: 1 + ((1.97554 - 1.84515j))/N + ((-8.5984 - 18.944j))/N^2 + ...
+   N even:  N, |phi/leading - smooth part|, the same times e^{Re(lam1) N}/N, Z = (phi - leading * smooth part) e^{-i pi N/3}/N^{3/2}, and Z without the two saddles of volume 0
+        40   0.1269      1.282     (-1.5384 - 1.3291j)      (-1.5384 - 1.3291j)
+        48   0.04536     1.268     (-1.3051 - 1.5293j)      (-1.3051 - 1.5293j)
+        56   0.01587     1.263     (-1.4969 - 1.3306j)      (-1.4969 - 1.3306j)
+        64   0.00551     1.274     (-1.3453 - 1.5074j)      (-1.3453 - 1.5074j)
+        72   0.001865    1.273     (-1.4982 - 1.3531j)      (-1.4982 - 1.3531j)
+        80   0.0006185   1.262     (-1.3096 - 1.5131j)      (-1.3096 - 1.5131j)
+        88   0.0002027   1.248     (-1.4877 - 1.306j)       (-1.4877 - 1.306j)
+        96   6.88e-5     1.29      (-1.4043 - 1.488j)       (-1.4043 - 1.488j)
+       104   2.283e-5    1.313     (-1.4774 - 1.4664j)      (-1.4774 - 1.4664j)
+       112   6.638e-6    1.177     (-1.1622 - 1.4601j)      (-1.1622 - 1.4601j)
+   N odd:  N, |phi/leading - smooth part|, the same times e^{Re(lam1) N}/N, Z = (phi - leading * smooth part) e^{-i pi N/3}/N^{3/2}, and Z without the two saddles of volume 0
+        41   0.04392     0.5029    (0.57142 + 0.55621j)     (0.43538 + 0.49987j)
+        49   0.0108      0.3437    (0.37203 + 0.39832j)     (0.49646 + 0.44987j)
+        57   0.005255    0.4774    (0.53629 + 0.5342j)      (0.42092 + 0.48641j)
+        65   0.001384    0.3661    (0.4159 + 0.4051j)       (0.52394 + 0.44985j)
+        73   0.0006139   0.4802    (0.53237 + 0.54447j)     (0.43042 + 0.50224j)
+        81   0.0001527   0.3576    (0.37879 + 0.42195j)     (0.47557 + 0.46204j)
+        89   6.393e-5    0.4524    (0.5345 + 0.47854j)      (0.44217 + 0.44029j)
+        97   1.883e-5    0.406     (0.47679 + 0.43254j)     (0.56524 + 0.46918j)
+       105   7.689e-6    0.5087    (0.49628 + 0.63594j)     (0.41127 + 0.60073j)
+       113   1.296e-6    0.2646    (0.22363 + 0.35507j)     (0.30557 + 0.38901j)
+   N <= 96, even N: mean of Z = (-1.4232 - 1.4196j), largest deviation 0.161; without the saddles of volume 0: mean (-1.4232 - 1.4196j), largest deviation 0.161;   -2 e^{i pi/4} = (-1.4142 - 1.4142j)
+   N <= 97, odd N:  mean of Z = (0.47726 + 0.47142j), largest deviation 0.128; without the saddles of volume 0: mean (0.47376 + 0.46997j), largest deviation 0.0915;   (2/3) e^{i pi/4} = (0.4714 + 0.4714j)
+   [ok] the remainder is Z N^{3/2} e^{i pi N/3}: for even N the mean of Z is within 0.05 of -2 e^{i pi/4}, for odd N within 0.05 of (2/3) e^{i pi/4}
+   h = 5, p = 302: (phi/leading - 1) X = (-1.146 - 0.01168j) with the leading term alone, (-1.403 + 0.177j) with the two saddles of volume 0 added (large X: 1.90 - 1.97i)
+   the saddle x = -1/2 of the sum in the first variable (l = -log 2 - i pi, m = -1/2): lam = (0.0 + 1.0471975511966j); i pi/3 = 1.0471975511966 i
+   [ok] its exponent is i pi/3
+   d437 = E - U V0 as power series: agreement of the coefficients up to q^100 (computed to q^101)
+   [ok] Lemma P181 holds to q^100 at least
+all checks passed: True   (19 checks, 79 s)
