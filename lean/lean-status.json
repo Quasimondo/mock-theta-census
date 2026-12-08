@@ -608,6 +608,35 @@
    ]
   },
   {
+   "id": "Theorem 72",
+   "v": 76,
+   "kind": "Theorem",
+   "label": "72",
+   "status": "partial",
+   "parts": {
+    "a, second statement": "proved",
+    "b, for ν": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V76.theorem72_a_nu",
+     "part": "a, second statement",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem72.lean",
+     "line": 267,
+     "scope": "**Theorem 72 (a)**, second statement (v76): for every `i ∈ ℤ`, `ν_i = (q;q²)∞·q^{−i(i−1)/2}·Σ_k (−1)ᵏq^{k²+k}/(q;q)_{i+2k}`, with `1/(q;q)_n = 0` for `n < 0`."
+    },
+    {
+     "name": "MockTheta.V76.theorem72_b_nu",
+     "part": "b, for ν",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem72.lean",
+     "line": 281,
+     "scope": "**Theorem 72 (b)** for `ν` (v76): `L(ν)_i = ν_i − ν_{i+1} + q^{i+1}ν_{i+2} = 0` for every `i ∈ ℤ`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P47",
    "v": 78,
    "kind": "Lemma",
