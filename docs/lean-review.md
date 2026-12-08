@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 115, Corollary 9, v107 Theorem 118). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 6dd0f39 (thirty-six results).
+Reviewed 8 Dec 2026 against `lean/` at commit 616a4be (thirty-eight results).
 
 ## For the Lean instance: requests and conventions
 
@@ -270,6 +270,13 @@ None at the moment.
 - **Scope:** Laurent series over any field, q = X, X-adic sums; 𝒩⁺ as an unconditional sum over ℤ². Rests on Theorem 113 as formalised, so it holds given Lemma 3.1 of the paper, as the addendum's "proved, given Theorem 113" does. The comparison of the Hecke domains with the cone (the case analysis of the proof, (D4)) is proved for all k (`cone_iff_A`, `cone_iff_B`). `corollary9_B` does not need ℓ ≥ 1 (broader). Not formalised: |q| < 1, and (D2) as for Theorem 113. The remarks after the corollary (F₁ = −A_{2k+1} − …, roots of unity) are not part of it.
 - **Verdict:** matches.
 
+## v105 Theorem 114
+
+- **Lean:** `MockTheta.V105.theorem114` (`lean/MockTheta/Theorem114.lean`), proved.
+- **Definitions:** 𝔴₊ = Σ Q^{i²−2i}u_{−2i}/(Q)_{2i}, 𝔴₋ = Σ Q^{i²−i}u_{−2i−1}/(Q)_{2i+1} (`wP`, `wM`), as in v105 §0 item 5. rule(A₃(2, ℓ)) (`RA3`) is the double sum R^{(3)}_{2,ℓ} of Theorem 111 with u_{−κ} replaced by Q·u_{−κ+1}. This is the first step of v105's proof ("where the rule for F₃ gives Q^{j−1}u_{j−1} it now gives Q^j u_j", so rule(A₃) = Q·Σ_{κ≥0} h⁽³⁾_{κ+1}u_{−κ}); Lean takes it as the definition, in the same way as Theorem 111 takes the double sum of v101 §1 as rule(F₃). That A₃ is the series of F₃ with qⁿ removed, and what the rule does to it, are not formalised.
+- **Statement:** rule(A₃(2, 1)) = z₀₁𝔴₊ − Q⁻¹z₀₀𝔴₋ and rule(A₃(2, 2)) = −z₁₀𝔴₊ + z₁₁𝔴₋, for any sequence u with v(u_κ) ≤ 1, derived from Theorem 111 (𝔳_± of the shifted sequence are Q·𝔴₋ and Q²·𝔴₊). As in v105. The addendum's application with the lattice values and M15 (𝒩⁻ of the components (3, 3), (3, 1)) is not part of the theorem.
+- **Verdict:** matches.
+
 ## v105 Theorem 115
 
 - **Lean:** `MockTheta.V104.theorem115` (`lean/MockTheta/Characters.lean`), proved.
@@ -294,4 +301,12 @@ None at the moment.
 
 - **Lean:** `MockTheta.V104.theorem118` (`lean/MockTheta/Characters.lean`), proved.
 - **Statement:** (Q)∞z₀₀ = T₂, (Q)∞z₀₁ = T₃, (Q)∞z₁₀ = T₁, (Q)∞z₁₁ = T₄ with T_a = Σ_n (Q^{15n²+(5−3a)n} − Q^{15n²+(5+3a)n+a}) (v106 §1). As in v107. The proof is v107's (Lemma P87 (b) and Cauchy's summation), with Cauchy's summation now proved.
+- **Verdict:** matches.
+
+## v109 Lemma P89
+
+- **Lean:** `MockTheta.V109.lemmaP89` (`lean/MockTheta/LemmaP89.lean`), proved.
+- **Definitions:** H_n(2, ℓ; 0; q) = Σ_{m≤n} q^{m²+m}[n+m+χ; 2m+χ], χ = ℓ − 1 (`H2`), the form of the proof; `H2_symm` gives Σ_m q^{m²+m}[n+m+χ; n−m], which is (1.1) of the paper for k = 2, b = 0 (one factor, n₁ = m, c₁ = 2m + χ). The step from (1.1) is one line and not formalised. E and Õ (`omE`, `omO`) are the even part of ω and the odd part without its factor q^{1/4}.
+- **Statement:** H_n(2, 1; 0) = z₁₀·E(−q^{n+1}) + q·z₁₁·Õ(−q^{n+1}) and H_n(2, 2; 0) = z₀₁·E(−q^{n+1}) + z₀₀·Õ(−q^{n+1}), for all n ≥ 0. With E(r) = z₁₀, O(r) = q^{3/4}z₁₁, E(1) = z₀₀, O(1) = q^{1/4}z₀₁ and O = q^{1/4}Õ (checked by hand from the definition of ω), these are the two identities of v109 §0 item 3: the quarter powers multiply to q in the first and cancel in the second.
+- **Scope:** Laurent series over any field, X-adic sums.
 - **Verdict:** matches.
