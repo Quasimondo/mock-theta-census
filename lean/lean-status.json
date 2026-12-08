@@ -1067,6 +1067,35 @@
    ]
   },
   {
+   "id": "Lemma P123",
+   "v": 148,
+   "kind": "Lemma",
+   "label": "P123",
+   "status": "partial",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP123_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP123.lean",
+     "line": 327,
+     "scope": "**Lemma P123 (i)** (v148): `(Q²; Q²)∞·Θ(z)E(z) = (1 − z⁻²)·S₁·S₂` with `S₁ = Σ_m (−1)^m Q^{m²−m}z^{2m}` and `S₂ = Σ_l s^{l²}z^l`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP123_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP123.lean",
+     "line": 367,
+     "scope": "**Lemma P123 (ii)** (v148): `θ_N = CT[Θ(z)E(z)z^N] = τ(N) − τ(N − 2)` for every integer `N`, and `θ_{−N} = θ_N`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P124",
    "v": 148,
    "kind": "Lemma",
