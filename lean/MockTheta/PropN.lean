@@ -159,6 +159,10 @@ noncomputable def theta4 : K⸨X⸩ := (pp; pp)_∞ / Mq
 /-- **Proposition N (N1)** (v28): `M·f₁* = Σ_{n,k≥0} (−1)ⁿ q^{Q₁(n,k)}/(q;q)ₖ` (`s = 1`), and
 `M·f₀*` is the same with `Q₀` (`s = 0`), `Q_s(n,k) = n² + sn + nk + k(k+1)/2`.
 
+Scope: Laurent series in `q` over a field `K` (`X`-adic topology), the double sum an unordered
+sum over `ℕ × ℕ`; no hypotheses beyond the addendum's; the analytic statement for complex `|q| <
+1` follows by absolute convergence; not formalised.
+
 [formalises: v28 Proposition N (N1)] -/
 theorem propN_N1 (s : ℕ) :
     HasSum (fun x : ℕ × ℕ ↦ (-1) ^ x.1 *
@@ -179,6 +183,10 @@ lemma Mq_ne_zero : (Mq : K⸨X⸩) ≠ 0 := by
 
 /-- **Proposition N (N2)** (v28): `M·θ₄·R₁ = Σ_{n,k≥0} (−1)^{n+k} q^{Q₁(n,k)}/(q;q)ₖ` (`s = 1`),
 and `M·θ₄·R₀` is the same with `Q₀` (`s = 0`).
+
+Scope: Laurent series in `q` over a field `K` (`X`-adic topology), the double sum an unordered
+sum over `ℕ × ℕ`; no hypotheses beyond the addendum's; the analytic statement for complex `|q| <
+1` follows by absolute convergence; not formalised.
 
 [formalises: v28 Proposition N (N2)] -/
 theorem propN_N2 (s : ℕ) :

@@ -33,6 +33,10 @@ lemma qPoch_sq (p : K⸨X⸩) (m : ℕ) : (p ^ 2; p ^ 2)_m = (p; p)_m * (-p; p)_
 
 /-- **Lemma P14** (v60).
 
+Scope: Laurent series in `p` over a field `K` (`X`-adic topology); the hypothesis `|c_m| ≤
+C·K^m` is replaced by `v(c_m) ≤ 1` (no negative powers of `p` in `c_m`); the analytic statement
+for complex `|p| < 1` follows by absolute convergence; not formalised.
+
 [formalises: v60 Lemma P14 (formal series, bounded coefficients)] -/
 theorem lemmaP14 (c : ℕ → K⸨X⸩) (hc : ∀ m, Valued.v (c m) ≤ 1) :
     HasSum (fun N : ℕ ↦ pp ^ ((N + 1).choose 2) *

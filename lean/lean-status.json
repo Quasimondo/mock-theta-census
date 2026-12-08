@@ -23,7 +23,7 @@
      "part": "N1",
      "status": "proved",
      "file": "lean/MockTheta/PropN.lean",
-     "line": 163,
+     "line": 167,
      "scope": "**Proposition N (N1)** (v28): `M·f₁* = Σ_{n,k≥0} (−1)ⁿ q^{Q₁(n,k)}/(q;q)ₖ` (`s = 1`), and `M·f₀*` is the same with `Q₀` (`s = 0`), `Q_s(n,k) = n² + sn + nk + k(k+1)/2`."
     },
     {
@@ -31,7 +31,7 @@
      "part": "N2",
      "status": "proved",
      "file": "lean/MockTheta/PropN.lean",
-     "line": 184,
+     "line": 192,
      "scope": "**Proposition N (N2)** (v28): `M·θ₄·R₁ = Σ_{n,k≥0} (−1)^{n+k} q^{Q₁(n,k)}/(q;q)ₖ` (`s = 1`), and `M·θ₄·R₀` is the same with `Q₀` (`s = 0`)."
     }
    ]
@@ -374,7 +374,7 @@
      "part": "formal series, bounded coefficients",
      "status": "proved",
      "file": "lean/MockTheta/LemmaP14.lean",
-     "line": 37,
+     "line": 41,
      "scope": "**Lemma P14** (v60)."
     }
    ]
@@ -392,7 +392,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Theorem42.lean",
-     "line": 121,
+     "line": 125,
      "scope": "**Theorem 42** (v60), the identity (I3) of v59 (in the base `p = −t`)."
     }
    ]
@@ -410,7 +410,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Theorem44.lean",
-     "line": 540,
+     "line": 548,
      "scope": "**Lemma P15** (v61): `L(n) = 0`, `L(Υ)_i = −2p^{2i+2}(Q;Q)∞/(Q;Q)_{i+1}`, `L(Ψ)_i = −(−1)^i p^{−i(i+1)} Π`."
     }
    ]
@@ -420,7 +420,7 @@
    "v": 61,
    "kind": "Lemma",
    "label": "P16",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "finite identity": "proved",
     "limit, formal bounds": "proved"
@@ -439,8 +439,16 @@
      "part": "limit, formal bounds",
      "status": "proved",
      "file": "lean/MockTheta/Theorem44.lean",
-     "line": 330,
+     "line": 334,
      "scope": "**Lemma P16** (v61), the limit `I → ∞`: if `Y` is bounded (`v(Y_i) ≤ 1`) and `v(Ψ_i) ≤ exp(i² − i)` (the formal counterparts of v61's bounds), then `W₀ = Σ_{i≥0} (−1)ⁱ p^{i²+2i} [r_iΨ_{i+1} − σ_iY_{i+1}]`."
+    },
+    {
+     "name": "MockTheta.V61.lemmaP16",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem44.lean",
+     "line": 704,
+     "scope": "**Lemma P16** (v61), as a whole: (a) the step `W_i = −p^{2i+3}W_{i+1} + r_iΨ_{i+1} − σ_iY_{i+1}`; (b) the finite identity for every `I`; (c) the limit `W₀ = Σ_i (−1)ⁱp^{i²+2i}[r_iΨ_{i+1} − σ_iY_{i+1}]`; (d) for `σ_i = −(−1)ⁱp^{−i(i+1)}Π` (Lemma P15 (iii)), `W₀ = Π·Σ_i pⁱY_{i+1} + Σ_i (−1)ⁱp^{i²+2i}r_iΨ_{i+1}`."
     }
    ]
   },
@@ -460,7 +468,7 @@
      "part": "I2−",
      "status": "proved",
      "file": "lean/MockTheta/Theorem44.lean",
-     "line": 568,
+     "line": 580,
      "scope": "**Theorem 44 (I2−)** (v61): `n₀Ψ₁ − n₁Ψ₀ = Π·Σ_k p^{2k²+3k}/((Q;Q)_k(1 − p^{2k+1}))`."
     },
     {
@@ -468,7 +476,7 @@
      "part": "I2+",
      "status": "proved",
      "file": "lean/MockTheta/Theorem44.lean",
-     "line": 603,
+     "line": 619,
      "scope": "**Theorem 44 (I2+)** (v61): `N₀[θ_j]Ψ₁ − N₁[θ_{j+1}]Ψ₀ = Π·Σ_k p^{2k²+3k} θ_k/((Q;Q)_k(1 − p^{2k+1}))`."
     },
     {
@@ -476,7 +484,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Theorem44.lean",
-     "line": 646,
+     "line": 730,
      "scope": "**Theorem 44** (v61), the identity (I2): both parts."
     }
    ]

@@ -326,6 +326,10 @@ theorem lemmaP15_ii (i : ℕ) :
 `v(Ψ_i) ≤ exp(i² − i)` (the formal counterparts of v61's bounds), then
 `W₀ = Σ_{i≥0} (−1)ⁱ p^{i²+2i} [r_iΨ_{i+1} − σ_iY_{i+1}]`.
 
+Scope: Laurent series in `p` over a field `K` (`X`-adic topology); "Y bounded" and the bound on
+`Ψ` are replaced by `v(Y_i) ≤ 1` and `v(Ψ_i) ≤ exp(i² − i)`; the analytic statement for complex
+`|p| < 1` follows by absolute convergence; not formalised.
+
 [formalises: v61 Lemma P16 (limit, formal bounds)] -/
 theorem lemmaP16_limit (Y Ψ r σ : ℕ → K⸨X⸩)
     (hY : ∀ i, Y i = Y (i + 1) + pp ^ (2 * i + 3) * Y (i + 2) + r i)
@@ -536,6 +540,10 @@ theorem hasSum_Z :
 /-- **Lemma P15** (v61): `L(n) = 0`, `L(Υ)_i = −2p^{2i+2}(Q;Q)∞/(Q;Q)_{i+1}`,
 `L(Ψ)_i = −(−1)^i p^{−i(i+1)} Π`.
 
+Scope: Laurent series in `p` over a field `K` (`X`-adic topology), `Q = p²`, with `θ_j = 1 +
+2Σ_{n=1}^{j}(−1)ⁿp^{−n²}` and `psiS n = ψ_{n−1}`; no hypotheses beyond the addendum's; the
+analytic statement for complex `|p| < 1` follows by absolute convergence; not formalised.
+
 [formalises: v61 Lemma P15] -/
 theorem lemmaP15 (i : ℕ) :
     nI (K := K) i - nI (i + 1) - pp ^ (2 * i + 3) * nI (i + 2) = 0 ∧
@@ -563,6 +571,10 @@ lemma v_PsiI_le (i : ℕ) : Valued.v (PsiI (K := K) i) ≤ exp ((i : ℤ) ^ 2 - 
   v_NN (growth_psi i i le_rfl)
 
 /-- **Theorem 44 (I2−)** (v61): `n₀Ψ₁ − n₁Ψ₀ = Π·Σ_k p^{2k²+3k}/((Q;Q)_k(1 − p^{2k+1}))`.
+
+Scope: Laurent series in `p` over a field `K` (`X`-adic topology), `Q = p²`, `Π = (p;p²)∞`; no
+hypotheses beyond the addendum's; the analytic statement for complex `|p| < 1` follows by
+absolute convergence; not formalised.
 
 [formalises: v61 Theorem 44 (I2−)] -/
 theorem theorem44_minus :
@@ -598,6 +610,10 @@ lemma NN_one_theta_succ :
 
 /-- **Theorem 44 (I2+)** (v61):
 `N₀[θ_j]Ψ₁ − N₁[θ_{j+1}]Ψ₀ = Π·Σ_k p^{2k²+3k} θ_k/((Q;Q)_k(1 − p^{2k+1}))`.
+
+Scope: Laurent series in `p` over a field `K` (`X`-adic topology), `Q = p²`, `Π = (p;p²)∞`, `θ_j
+= 1 + 2Σ_{n=1}^{j}(−1)ⁿp^{−n²}`; no hypotheses beyond the addendum's; the analytic statement for
+complex `|p| < 1` follows by absolute convergence; not formalised.
 
 [formalises: v61 Theorem 44 (I2+)] -/
 theorem theorem44_plus :
@@ -640,7 +656,75 @@ theorem theorem44_plus :
   rw [NN_one_theta_succ, show NN 0 (thetaJ (K := K)) = Ups 0 from rfl]
   linear_combination hW
 
+/-- **Lemma P16** (v61), the last display: with `σ_i = −(−1)ⁱp^{−i(i+1)}Π` as in Lemma P15 (iii),
+`W₀ = Π·Σ_{i≥0} pⁱ·Y_{i+1} + Σ_{i≥0} (−1)ⁱp^{i²+2i}·r_i·Ψ_{i+1}`.
+
+Scope: Laurent series in `p` over a field `K` (`X`-adic topology); "Y bounded" and the bound
+on `Ψ` are replaced by `v(Y_i) ≤ 1` and `v(Ψ_i) ≤ exp(i² − i)`; the analytic statement for
+complex `|p| < 1` is not formalised. -/
+theorem lemmaP16_display (Y Ψ r : ℕ → K⸨X⸩)
+    (hY : ∀ i, Y i = Y (i + 1) + pp ^ (2 * i + 3) * Y (i + 2) + r i)
+    (hΨ : ∀ i, Ψ i = Ψ (i + 1) + pp ^ (2 * i + 3) * Ψ (i + 2) +
+      -(-1) ^ i * pp ^ (-((i * (i + 1) : ℕ) : ℤ)) * PiP)
+    (hYv : ∀ i, Valued.v (Y i) ≤ 1) (hΨv : ∀ i, Valued.v (Ψ i) ≤ exp ((i : ℤ) ^ 2 - i)) :
+    Y 0 * Ψ 1 - Y 1 * Ψ 0 = PiP * ∑' i : ℕ, (pp : K⸨X⸩) ^ i * Y (i + 1) +
+      ∑' i : ℕ, (-1) ^ i * (pp : K⸨X⸩) ^ (i ^ 2 + 2 * i) * r i * Ψ (i + 1) := by
+  have hP := lemmaP16_limit Y Ψ r (fun i ↦ -(-1) ^ i * pp ^ (-((i * (i + 1) : ℕ) : ℤ)) * PiP)
+    hY hΨ hYv hΨv
+  have hs : Summable fun i : ℕ ↦ (pp : K⸨X⸩) ^ i * Y (i + 1) :=
+    LaurentSeries.summable_of_valuation_le 0 fun i ↦ by
+      rw [map_mul, v_pp_pow, add_zero]
+      exact mul_le_of_le_one_right' (hYv _)
+  have hB := hs.hasSum.mul_left PiP
+  have hA := hP.sub hB
+  have e : (fun i ↦ (-1) ^ i * (pp : K⸨X⸩) ^ (i ^ 2 + 2 * i) * (r i * Ψ (i + 1) -
+      (-(-1) ^ i * pp ^ (-((i * (i + 1) : ℕ) : ℤ)) * PiP) * Y (i + 1)) -
+      PiP * (pp ^ i * Y (i + 1))) =
+      fun i ↦ (-1) ^ i * (pp : K⸨X⸩) ^ (i ^ 2 + 2 * i) * r i * Ψ (i + 1) := by
+    funext i
+    linear_combination (PiP * Y (i + 1) * pp ^ (i ^ 2 + 2 * i) *
+      pp ^ (-((i * (i + 1) : ℕ) : ℤ))) * sign_sq (K := K) i +
+      PiP * Y (i + 1) * ez_sigma (K := K) i
+  rw [e] at hA
+  rw [hA.tsum_eq]
+  ring
+
+/-- **Lemma P16** (v61), as a whole: (a) the step
+`W_i = −p^{2i+3}W_{i+1} + r_iΨ_{i+1} − σ_iY_{i+1}`; (b) the finite identity for every `I`;
+(c) the limit `W₀ = Σ_i (−1)ⁱp^{i²+2i}[r_iΨ_{i+1} − σ_iY_{i+1}]`;
+(d) for `σ_i = −(−1)ⁱp^{−i(i+1)}Π` (Lemma P15 (iii)),
+`W₀ = Π·Σ_i pⁱY_{i+1} + Σ_i (−1)ⁱp^{i²+2i}r_iΨ_{i+1}`.
+
+Scope: (a), (b) in any commutative ring, here stated in Laurent series in `p` over a field `K`
+(`X`-adic topology); (c), (d) with "Y bounded" and the bound on `Ψ` replaced by
+`v(Y_i) ≤ 1` and `v(Ψ_i) ≤ exp(i² − i)`; the analytic statement for complex `|p| < 1` (with
+its bound `|ψ_m| ≤ (m+1)|p|^{−m(m+1)}`) is not formalised.
+
+[formalises: v61 Lemma P16] -/
+theorem lemmaP16 (Y Ψ r σ : ℕ → K⸨X⸩)
+    (hY : ∀ i, Y i = Y (i + 1) + pp ^ (2 * i + 3) * Y (i + 2) + r i)
+    (hΨ : ∀ i, Ψ i = Ψ (i + 1) + pp ^ (2 * i + 3) * Ψ (i + 2) + σ i)
+    (hYv : ∀ i, Valued.v (Y i) ≤ 1) (hΨv : ∀ i, Valued.v (Ψ i) ≤ exp ((i : ℤ) ^ 2 - i)) :
+    (∀ i, Y i * Ψ (i + 1) - Y (i + 1) * Ψ i =
+      -pp ^ (2 * i + 3) * (Y (i + 1) * Ψ (i + 2) - Y (i + 2) * Ψ (i + 1)) +
+        r i * Ψ (i + 1) - σ i * Y (i + 1)) ∧
+    (∀ I, Y 0 * Ψ 1 - Y 1 * Ψ 0 =
+      ∑ i ∈ range I, (-1) ^ i * pp ^ (i ^ 2 + 2 * i) * (r i * Ψ (i + 1) - σ i * Y (i + 1)) +
+        (-1) ^ I * pp ^ (I ^ 2 + 2 * I) * (Y I * Ψ (I + 1) - Y (I + 1) * Ψ I)) ∧
+    HasSum (fun i ↦ (-1) ^ i * pp ^ (i ^ 2 + 2 * i) * (r i * Ψ (i + 1) - σ i * Y (i + 1)))
+      (Y 0 * Ψ 1 - Y 1 * Ψ 0) ∧
+    ((∀ i, σ i = -(-1) ^ i * pp ^ (-((i * (i + 1) : ℕ) : ℤ)) * PiP) →
+      Y 0 * Ψ 1 - Y 1 * Ψ 0 = PiP * ∑' i : ℕ, (pp : K⸨X⸩) ^ i * Y (i + 1) +
+        ∑' i : ℕ, (-1) ^ i * (pp : K⸨X⸩) ^ (i ^ 2 + 2 * i) * r i * Ψ (i + 1)) :=
+  ⟨lemmaP16_step pp Y Ψ r σ hY hΨ, lemmaP16_finite pp Y Ψ r σ hY hΨ,
+    lemmaP16_limit Y Ψ r σ hY hΨ hYv hΨv,
+    fun hσ ↦ lemmaP16_display Y Ψ r hY (fun i ↦ (hΨ i).trans (by rw [hσ i])) hYv hΨv⟩
+
 /-- **Theorem 44** (v61), the identity (I2): both parts.
+
+Scope: Laurent series in `p` over a field `K` (`X`-adic topology); the two parts (I2−) and
+(I2+); the analytic statement for complex `|p| < 1` follows by absolute convergence; not
+formalised.
 
 [formalises: v61 Theorem 44] -/
 theorem theorem44 :

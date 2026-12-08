@@ -117,6 +117,10 @@ lemma choose_two_add_choose_two_succ (m : ℕ) : m.choose 2 + (m + 1).choose 2 =
 
 /-- **Theorem 42** (v60), the identity (I3) of v59 (in the base `p = −t`).
 
+Scope: Laurent series in `p` over a field `K` (`X`-adic topology), the inner sum over `m > n`
+written with an `if`; no hypotheses beyond the addendum's; the analytic statement for complex
+`|p| < 1` follows by absolute convergence; not formalised.
+
 [formalises: v60 Theorem 42] -/
 theorem theorem42 :
     -∑' n : ℕ, (pp : K⸨X⸩) ^ (-(((n + 1).choose 2 : ℕ) : ℤ)) *
