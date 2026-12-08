@@ -2,6 +2,7 @@ module
 
 public import MockTheta.Basic
 public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
 import Mathlib.Tactic
 
 /-!
@@ -12,11 +13,26 @@ Notation of `docs/addendum-v42.md`: for `|q| < 1`, `y ≠ 0`, `ζ ∈ ℂ`,
   𝔉(z, y; q) = Σ zⁿ q^{n(n+1)/2} (y;q)ₙ,   H(ζ) = Σ ζᵐ q^{m²/4}/(q;q)ₘ,
   Tₙ(y) = Σ_{m≤n} (q/y)ᵐ/(q;q)ₘ,          𝒯_y(ζ) = Σ (ζy)ⁿ q^{n(n−2)/4} Tₙ(y).
 
-Here everything is formal: power series in `ζ` over a field `F`, with `q = p⁴` so that the
-quarter powers are integer powers of `p`. The analytic statement for `|q| < 1` follows by
-evaluating convergent series; that step is not done here.
+## What is proved here
 
-This file first proves the finite identities behind (a) and (c) of Theorem 32.
+All four parts of Theorem 32, as identities of formal power series in `ζ` over any field `F`
+in which `p ≠ 0` and `(q;q)ₘ ≠ 0` for all `m`, with `q = p⁴` (`p` stands for `q^{1/4}`), and
+for (b) also `2 ≠ 0`. `ζ ↦ −ζ` is `rescale (-1)`, `ζ ↦ ζ′ = ζq^{1/2}` is `rescale (p ^ 2)`,
+and `c = ζ·y·q^{−1/4}` is `C (y * p⁻¹) * X`.
+
+* `theorem32_a`: `2·𝔉(z, y; q) = H(−ζ)·𝒯_y(ζ) + H(ζ)·𝒯_y(−ζ)` at `z = −ζ²y/q`
+  (`famZeta`; `coeff_famZeta` checks that it is `𝔉` at that point).
+* `theorem32_b`: `H(ζ′)·𝔉(z) + c·H(ζ)·𝔉(zq) = 𝒯_y(ζ)`.
+* `theorem32_c`: `H(ζ)·H(−ζ′) + H(ζ′)·H(−ζ) = 2`.
+* `theorem32_d`: `𝒯_y(ζ) − c·𝒯_y(ζ′) = H(ζ′)`.
+
+The proofs follow v42, with one change: in (c), v42 shows that `V_j` is constant and takes
+the limit `j → ∞`; here the coefficient of `ζ^{2n}` is computed directly
+(`sum_c32`), and it is `q^{n²}/(q;q)_{2n}·(q^{1−n}; q)_{2n} = 0` for `n ≥ 1`, by the factor
+`1 − q⁰`, the same mechanism as in (a) (`sum_e32`). No limit and no analysis is used.
+
+Not done here: the analytic statement for complex `|q| < 1` (evaluation of the convergent
+series) and the classical points of v42 §3.
 -/
 
 open Finset
@@ -48,7 +64,8 @@ lemma qPochhammer_zpow_neg_eq_zero {q : F} (hq0 : q ≠ 0) {m M : ℕ} (h : m < 
 
 /-- Reindexing a triangular double sum by `d = k − j`. -/
 lemma sum_triangle {M : Type*} [AddCommMonoid M] (N : ℕ) (g : ℕ → ℕ → M) :
-    ∑ k ∈ range N, ∑ j ∈ range (k + 1), g k j = ∑ d ∈ range N, ∑ j ∈ range (N - d), g (d + j) j := by
+    ∑ k ∈ range N, ∑ j ∈ range (k + 1), g k j =
+      ∑ d ∈ range N, ∑ j ∈ range (N - d), g (d + j) j := by
   have h (k : ℕ) : ∑ j ∈ range (k + 1), g k j = ∑ d ∈ range (k + 1), g (d + (k - d)) (k - d) := by
     rw [← sum_range_reflect]
     refine sum_congr rfl fun d hd ↦ ?_
@@ -234,7 +251,7 @@ theorem sum_c32 {q : F} (hq0 : q ≠ 0) (hq : ∀ m, (q; q)_m ≠ 0) (n : ℕ) :
       if n = 0 then 1 else 0 := by
   rcases Nat.eq_zero_or_pos n with rfl | hn
   · simp [e32]
-  rw [if_neg hn.ne']
+  simp only [hn.ne', ↓reduceIte]
   have key : ∀ k ∈ range (2 * n + 1),
       (-1) ^ k * q ^ (e32 n k + k) / ((q; q)_k * (q; q)_(2 * n - k)) =
         q ^ (n ^ 2) / (q; q)_(2 * n) *
@@ -242,7 +259,8 @@ theorem sum_c32 {q : F} (hq0 : q ≠ 0) (hq : ∀ m, (q; q)_m ≠ 0) (n : ℕ) :
     intro k hk
     rw [mem_range] at hk
     rw [qChoose_eq_div hq (by omega)]
-    have hpow : q ^ (e32 n k + k) = q ^ (n ^ 2) * ((q ^ (-((n - 1 : ℕ) : ℤ))) ^ k * q ^ k.choose 2) := by
+    have hpow : q ^ (e32 n k + k) =
+        q ^ (n ^ 2) * ((q ^ (-((n - 1 : ℕ) : ℤ))) ^ k * q ^ k.choose 2) := by
       rw [← zpow_natCast (q ^ _), ← zpow_mul, ← zpow_natCast q (k.choose 2),
         ← zpow_natCast q (n ^ 2), ← zpow_add₀ hq0, ← zpow_add₀ hq0]
       congr 1
@@ -321,5 +339,66 @@ theorem theorem32_c (p : F) (hp : p ≠ 0) (hq : ∀ m, (p ^ 4; p ^ 4)_m ≠ 0) 
   · -- `N = 2n + 1`: the two halves cancel
     rw [pow_succ, pow_mul, neg_one_sq, one_pow]
     simp
+
+/-! ## Theorem 32 (a) -/
+
+/-- **Theorem 32 (a)** (v42): `𝔉(z, y; q) = ½·[H(−ζ)·𝒯_y(ζ) + H(ζ)·𝒯_y(−ζ)]` for
+`z = −ζ²y/q`, stated without the `½`. -/
+theorem theorem32_a (p y : F) (hp : p ≠ 0) (hq : ∀ m, (p ^ 4; p ^ 4)_m ≠ 0) :
+    C 2 * famZeta p y = rescale (-1) (nahmH p) * calT p y + nahmH p * rescale (-1) (calT p y) := by
+  ext N
+  rw [coeff_C_mul, map_add, coeff_mul, coeff_mul, ← sum_add_distrib, sum_antidiagonal_snd]
+  simp only [coeff_rescale, nahmH, calT, famZeta, coeff_mk]
+  obtain ⟨n, rfl | rfl⟩ := Nat.even_or_odd' N
+  · -- `N = 2n`: twice the finite identity `sum_e32`
+    have h4 : p ^ 4 ≠ 0 := pow_ne_zero 4 hp
+    simp only [even_two_mul, ite_true, Nat.mul_div_cancel_left _ two_pos]
+    rw [← sum_e32 y h4 hq n, mul_sum]
+    refine sum_congr rfl fun k hk ↦ ?_
+    rw [mem_range] at hk
+    rw [neg_one_pow_sub (show k ≤ 2 * n by omega), pow_mul, neg_one_sq, one_pow, one_mul,
+      ← p_pow_bridge hp (by omega : k ≤ 2 * n)]
+    unfold partialT
+    have := hq (2 * n - k)
+    field_simp
+    ring
+  · -- `N = 2n + 1`: the two products cancel
+    simp only [Nat.not_even_bit1, ite_false, mul_zero]
+    refine (sum_eq_zero fun k hk ↦ ?_).symm
+    rw [mem_range] at hk
+    rw [neg_one_pow_sub (show k ≤ 2 * n + 1 by omega), pow_succ, pow_mul, neg_one_sq, one_pow]
+    ring
+
+/-! ## Theorem 32 (b) -/
+
+/-- `rescale a` and `rescale b` commute. -/
+lemma rescale_comm (a b : F) (f : F⟦X⟧) : rescale a (rescale b f) = rescale b (rescale a f) := by
+  rw [rescale_rescale, rescale_rescale, mul_comm]
+
+/-- `rescale` fixes constants. -/
+lemma rescale_C' (a c : F) : rescale a (C c) = C c := by
+  ext n
+  rcases n with _ | n <;> simp [coeff_rescale, coeff_C]
+
+/-- **Theorem 32 (b)** (v42): `H(ζ′)·𝔉(z, y; q) + c·H(ζ)·𝔉(zq, y; q) = 𝒯_y(ζ)`, with
+`ζ′ = ζq^{1/2}`, `c = ζ·y·q^{−1/4}` and `z = −ζ²y/q` (so `zq` is the value at `ζ′`).
+As in v42 it follows from (a) at `ζ` and `ζ′`, (d) at `ζ` and `−ζ`, and (c). -/
+theorem theorem32_b (p y : F) (hp : p ≠ 0) (hq : ∀ m, (p ^ 4; p ^ 4)_m ≠ 0) (h2 : (2 : F) ≠ 0) :
+    rescale (p ^ 2) (nahmH p) * famZeta p y +
+        C (y * p⁻¹) * X * nahmH p * rescale (p ^ 2) (famZeta p y) = calT p y := by
+  have ha := theorem32_a p y hp hq
+  have ha' := congrArg (rescale (p ^ 2)) ha
+  have hd := theorem32_d p y hp
+  have hdm := congrArg (rescale (-1)) hd
+  have hc := theorem32_c p hp hq
+  simp only [map_add, map_mul, map_sub, rescale_C', rescale_X] at ha' hdm
+  rw [rescale_comm (p ^ 2) (-1), rescale_comm (p ^ 2) (-1) (calT p y)] at ha'
+  -- `(2 : F⟦X⟧)` is not a zero divisor
+  have h2' : (C 2 : F⟦X⟧) ≠ 0 := by rwa [Ne, map_eq_zero_iff _ (C_injective)]
+  refine mul_left_cancel₀ h2' ?_
+  simp only [map_mul, map_neg, map_one] at hd hdm ⊢
+  linear_combination rescale (p ^ 2) (nahmH p) * ha + C y * C p⁻¹ * X * nahmH p * ha' +
+    calT p y * hc - nahmH p * rescale (-1) (rescale (p ^ 2) (nahmH p)) * hd +
+    nahmH p * rescale (p ^ 2) (nahmH p) * hdm
 
 end MockTheta

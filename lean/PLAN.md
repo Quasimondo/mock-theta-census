@@ -51,6 +51,12 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
 3. **The case k = 1 is the exception**: Theorem 103 (v96) is a formal identity proved only
    through Maass forms and period functions. A formal proof of it would be a separate project.
 
+## Formalised
+
+| Statement | Lean | Notes |
+|---|---|---|
+| Theorem 32 (a)–(d) (v42) | `MockTheta.theorem32_a` … `theorem32_d` in `MockTheta/Theorem32.lean` | Formal power series in ζ over any field with `p = q^{1/4} ≠ 0`, `(q;q)ₘ ≠ 0` (and `2 ≠ 0` for (b)). The limit in the proof of (c) is replaced by a finite identity. The analytic version for complex `|q| < 1` is not done. |
+
 ## Order
 
 Each stage uses only what the earlier stages provide.
