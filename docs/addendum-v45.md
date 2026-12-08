@@ -105,7 +105,7 @@ v43 gave κ by extrapolation from three phase values at ε = 1/64, 1/128, 1/256,
 
 ## 5. Open
 
-1. **Proofs** (unchanged from v43, v44): the expansions in sectors with bounds, and the circle method. The formal expansion here says what the terms are; it proves nothing. The leading terms of both expansions are proved in v189, with error bounds in a sector (Lemma P189 and Corollary 49 there), and with them the leading parity term of OE(n) (Theorem 195).
+1. **Proofs** (unchanged from v43, v44): the expansions in sectors with bounds, and the circle method. The formal expansion here says what the terms are; it proves nothing. The leading terms of both expansions are proved in v189, with error bounds in a sector (Lemma P189 and Corollary 49 there), and with them the leading parity term of OE(n) (Theorem 195). v190 proves both expansions to every order in a sector, from another integral, and its coefficients are the α_j, β_j computed here for j ≤ 20, exactly (Lemmas P192, P193 there); that the two recipes agree for all j is open.
 2. **The next exponentials** in OE(n): the third and fourth roots of unity, by the same expansion with s a root of unity of higher order.
 3. **The rate 0.2536 of the α_j**: which saddle or Fourier mode is the Borel singularity at distance about 4π²/10.
 

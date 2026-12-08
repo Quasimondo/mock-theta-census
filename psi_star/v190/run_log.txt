@@ -1,0 +1,43 @@
+Part 1. The coefficients of the recipe (R), exact arithmetic
+   a_1, ..., a_4 = (-1/40) sqrt 5, 69/3200, (-1669/384000) sqrt 5, 155187/20480000
+   b_1, ..., b_4 = (-17/216) sqrt(-3), -4321/31104, (16874869/100776960) sqrt(-3), 25218124997/29023764480
+   [ok] a_j = alpha_j and b_j = beta_j (the coefficients of the formal expansion of v45) for j <= 20, as elements of Q(sqrt 5), Q(sqrt -3)
+   [ok] a_j is rational for even j and a rational multiple of sqrt 5 for odd j; b_j likewise with sqrt(-3)
+Part 2. Lemma P191: log 1/(z;Q)_inf = Li_2(z)/(2 tau) - log(1-z)/2 + sum_{k<K} B_2k (2 tau)^{2k-1} Li_{2-2k}(z)/(2k)! + R_K   [34 s]
+   |R_K/(the term k = K) - 1|/|tau|, the larger of t = 0.02, 0.01 (t = 0.004, 0.002 for sigma = 3.8), for K = 1, 2, 3:
+      z = (0.5 + 0.866j), sigma = 0.0: 0.00231  0.021  0.0548
+      z = (-0.416 + 0.909j), sigma = 0.0: 0.000509  0.00617  0.0153
+      z = (0.54 - 0.841j), sigma = 0.0: 0.00255  0.023  0.0601
+      z = (0.37 + 0.642j), sigma = 0.0: 0.0025  0.0193  0.0506
+      z = (0.473 + 0.398j), sigma = 0.0: 0.00466  0.0316  0.0832
+      z = (0.5 + 0.866j), sigma = 1.0: 0.00327  0.0296  0.0774
+      z = (0.5 + 0.866j), sigma = 3.8: 0.00181  0.0165  0.043
+      z = (0.5 + 0.866j), sigma = -2.0: 0.00516  0.0467  0.122
+   [ok] R_K = (the term k = K)(1 + O(|tau|)) at 5 points z with |z| <= 1 (three of them on |z| = 1), sigma = 0, 1, 3.8, -2, K = 1, 2, 3
+Part 3. Lemma P192: the functions in the sector to the order 5   [55 s]
+   g_i(tau) e^{-iV/(2 tau)}/sqrt(2/sqrt 3), sigma = 0, 0.5, 1, 2, 3.8, t = 0.02, 0.01: max of |(h - sum_{j<J} c_j tau^j)/(c_J tau^J) - 1|/|tau| for J = 1, ..., 5: 1.23  2.76  4.39  6.46  8.92
+   [ok] g_i = e^{iV/(2 tau)} sqrt(2/sqrt 3) (sum_{j<J} b_j tau^j + b_J tau^J (1 + r)), |r| < 12 |tau|, J = 1, ..., 5
+   O(e^{-tau}) e^{-pi^2/(20 tau)}/sqrt(2/sqrt 5), sigma = 0, +-0.5, +-1, t = 0.02, 0.01: max of |(h - sum_{j<J} c_j tau^j)/(c_J tau^J) - 1|/|tau| for J = 1, ..., 5: 0.384  0.447  0.772  0.999  1.26
+   [ok] g_1 = e^{pi^2/(20 tau)} sqrt(2/sqrt 5) (sum_{j<J} a_j tau^j + a_J tau^J (1 + r)), |r| < 12 |tau|, J = 1, ..., 5
+Part 4. Corollary 50 on the radius   [55 s]
+   t = 0.04: [O(-e^{-t}) - sqrt(2/sqrt 3) Re((1+i) e^{iV/(2t)} sum_{j<J} b_j t^j)]/(sqrt 2 sqrt(2/sqrt 3) |b_J| t^J), J = 1..5: 0.759  -0.676  -0.701  0.718  0.638
+   t = 0.02: [O(-e^{-t}) - sqrt(2/sqrt 3) Re((1+i) e^{iV/(2t)} sum_{j<J} b_j t^j)]/(sqrt 2 sqrt(2/sqrt 3) |b_J| t^J), J = 1..5: 0.844  -0.552  -0.821  0.581  0.795
+   t = 0.01: [O(-e^{-t}) - sqrt(2/sqrt 3) Re((1+i) e^{iV/(2t)} sum_{j<J} b_j t^j)]/(sqrt 2 sqrt(2/sqrt 3) |b_J| t^J), J = 1..5: 0.951  -0.319  -0.944  0.336  0.937
+   [ok] the difference is below 1.3 times the modulus of the next term, J = 1, ..., 5, t = 0.04, 0.02, 0.01
+Part 5. Theorems 197 and 198   [55 s]
+   [ok] OE(n) = the number of partitions of n into parts that alternate in parity with the smallest part odd, counted directly for n <= 30 (OE(0..15) = [1, 1, 0, 2, 0, 2, 1, 3, 1, 3, 3, 4, 4, 4, 6, 6])
+   Theorem 198: (M* - M_J)/(the term j = J), M* the arc integral at q = 1 (numerical integration, with its error estimate relative to M*):
+      n = 900: M* = 2718804073805319.099084338 (error 1.2e-68);  J = 1..6: 0.991575  0.990452  0.98392  0.981068  0.911672  3.45797;  (M* - M_20)/M* = 2.26e-12   [127 s]
+      n = 1600: M* = 2237507493568346266977.976 (error 4.3e-22);  J = 1..6: 0.993571  0.992659  0.987568  0.984214  0.980566  0.975656;  (M* - M_20)/M* = -2.86e-16   [218 s]
+      n = 1601: M* = 2276082172461562618968.299 (error 4.2e-22);  J = 1..6: 0.993573  0.992661  0.987572  0.984219  0.98057  0.975722;  (M* - M_20)/M* = -2.75e-16   [311 s]
+   [ok] M* = sum_{j<J} (Bessel terms with a_j) + (the term j = J)(1 + r), |r| < 0.03: J = 1, ..., 4 at n = 900, J = 1, ..., 6 at n = 1600, 1601
+   Theorem 197: R = (-1)^n (OE(n) - M) against W_J = Re((1+i) sqrt(2/sqrt 3) sum_{j<J} b_j (A1/n)^{(j+1)/2} I_{j+1}(2 sqrt(A1 n)));
+   (R - W_J)/(amp |b_J| (V/2n)^{J/2}), amp = C0 n^{-3/4} e^{sqrt(Vn)}:
+      n = 1600, M = M* (arc integral): OE = 2237507130456589662221.0, R = -3.63111756605e+14, R/amp = -0.80085439;  J = 1, 2, 3: -0.9801  -0.5999  0.08213
+      n = 1601, M = M* (arc integral): OE = 2276082536541328062370.0, R = -3.64079765443e+14, R/amp = -0.79331391;  J = 1, 2, 3: -0.9817  -0.6095  0.07067
+      n = 6400, M = M_20 (20 Bessel terms): R = 5.0521618453346e+31, R/amp = 0.99415997;  J = 1..10: 0.7686  0.1049  -0.5969  -0.9396  -0.756  -0.1848  0.4375  0.7821  0.7022  0.2707
+         (R - W_14)/amp = -3.32e-18;  e^{0.912 sqrt n}/amp = 0.955
+      n = 6401, M = M_20 (20 Bessel terms): R = 5.0803707465441e+31, R/amp = 0.99355263;  J = 1..10: 0.7725  0.111  -0.5921  -0.9387  -0.7593  -0.1903  0.4328  0.7808  0.7071  0.3106
+         (R - W_14)/amp = 2.16e-18;  e^{0.912 sqrt n}/amp = 0.955
+   [ok] |R - W_J| < 1.3 amp |b_J| (V/2n)^{J/2}: J = 1, 2 at n = 1600, 1601 with the arc integral; J = 1, ..., 10 at n = 6400, 6401 with 20 Bessel terms for M
+all checks passed: True  (9 checks, 311 s)

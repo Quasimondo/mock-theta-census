@@ -78,7 +78,7 @@ Radial growth, ε·log|𝒪(ζ·e^{−ε})| at ε = 1/128: 0.4930 at ζ = 1 (π�
 
 ## 3. Open
 
-1. **A proof**, which would need the expansions of v43 in sectors (Laplace's method for the state integrals of Proposition J, as in v19) and bounds away from q = ±1. With them the circle method would give OE(n) = M(n) + (−1)ⁿW(n) with all terms of both series. v189 does this for the leading term of W, by another route (an integral of Mordell's type for 𝒪 that holds in the whole disc; Theorems 195, 196 there); the series with all terms, and the replacement of the arc integral at q = 1 by M(n), are open.
+1. **A proof**, which would need the expansions of v43 in sectors (Laplace's method for the state integrals of Proposition J, as in v19) and bounds away from q = ±1. With them the circle method would give OE(n) = M(n) + (−1)ⁿW(n) with all terms of both series. v189 does this for the leading term of W, by another route (an integral of Mordell's type for 𝒪 that holds in the whole disc; Theorems 195, 196 there); v190 gives the terms of W to every fixed order (Theorem 197 there); the replacement of the arc integral at q = 1 by M(n) is open.
 2. **The constants** c₁ and κ in closed form, and the further terms.
 3. **The next contributions**: from the fourth roots of unity and from the third roots of unity; their exponents off the radius were not measured.
 4. Whether the parity term has a combinatorial meaning: 𝒪_e − 𝒪_o counts odd-even partitions of even n minus those of odd n.

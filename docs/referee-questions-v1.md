@@ -139,7 +139,7 @@ From these, Theorems Z, Y, Y′, 20–27, 29, 30 and Proposition X follow by alg
 - the wedge bounds for |Φ_b| of Lemma J (v23, v27), with constants that grow as x → 0;
 - the radial-limit lemmas R1–R3′ behind Theorem 14 and the volume rule.
 
-**The derivation layer** is Part 13: the counts OE(n), p(n), c(n). It is formal, with no error bounds. Its target is a circle-method proof, which needs bounds at the other roots of unity (named as the gap by Jang and by Folsom–Males–Rolen–Storzer). Addendum v189 gives such a proof for the leading parity term of OE(n): the rest of the circle is bounded through an exact integral of Mordell's type and the majorant of an infinite product. The series with all terms, p(n) and c(n) remain formal.
+**The derivation layer** is Part 13: the counts OE(n), p(n), c(n). It is formal, with no error bounds. Its target is a circle-method proof, which needs bounds at the other roots of unity (named as the gap by Jang and by Folsom–Males–Rolen–Storzer). Addendum v189 gives such a proof for the leading parity term of OE(n): the rest of the circle is bounded through an exact integral of Mordell's type and the majorant of an infinite product. Addendum v190 extends it to every fixed number of terms of the parity series. The statement with the series M in the place of the arc integral, p(n) and c(n) remain formal.
 
 **What has been checked, and how:**
 - Every addendum was rechecked numerically by a second model with separate code; from v37 on these are spot checks.

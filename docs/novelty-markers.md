@@ -66,7 +66,7 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 ### The parity term in the number of odd-even partitions
 - results: none
 - status: not found
-- claim: OE(n) = M(n) + (−1)ⁿ·W(n) + smaller, with W ≈ 0.3618·n^{−3/4}·e^{√(Cl₂·n)}·cos(√(Cl₂·n) + 3π/8), after Jang's main term (a formal derivation, matched to 16 digits at n = 6000; the leading term of W is proved in v189, Theorem 195, relative to the integral over the arc at q = 1; the statement with the two series is not proved).
+- claim: OE(n) = M(n) + (−1)ⁿ·W(n) + smaller, with W ≈ 0.3618·n^{−3/4}·e^{√(Cl₂·n)}·cos(√(Cl₂·n) + 3π/8), after Jang's main term (a formal derivation, matched to 16 digits at n = 6000; the leading term of W is proved in v189, Theorem 195, and every fixed number of terms in v190, Theorem 197, relative to the integral over the arc at q = 1; the statement with the series M in its place is not proved).
 - searched: Andrews 1984, Jang 2017, Folsom–Males–Rolen–Storzer (arXiv:2305.16654), as recorded in the README and docs/odd-even-partitions-note-v4.md.
 - record: README, Related work and Main results item 11.
 - marked: Claude Opus, 4 Dec 2026, from the record; to be confirmed by Mario Klingemann.

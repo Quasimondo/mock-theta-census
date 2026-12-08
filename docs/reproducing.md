@@ -199,6 +199,7 @@ cd ../v186 && python3 falsetheta.py       # Lemma P182, Theorem 192, Observation
 cd ../v187 && python3 roots.py            # Lemma P183, Theorems 193, 194, Observations M72 to M74 (1 minute; flint, mpmath)
 cd ../v188 && python3 fastphi.py && python3 data.py && python3 growth.py   # Observations M75 to M77 (5 minutes in all; flint, mpmath, numpy; data.py writes values_d3711_large.json)
 cd ../v189 && python3 wobble.py           # Lemmas P184 to P189, Theorems 195, 196, Corollary 49: numerical checks of the proof (6 minutes; mpmath, numpy)
+cd ../v190 && python3 recipe.py 20 && python3 orders.py   # Lemmas P190 to P194, Theorems 197, 198, Corollary 50: the coefficients exactly (34 s), numerical checks (5 minutes; mpmath); python3 probe.py for the two probes of v190 §5
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)
