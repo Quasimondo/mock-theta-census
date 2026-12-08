@@ -717,6 +717,24 @@
      "scope": "**Lemma P70** (v93): on the lower half-plane, `g(x) = x⁻¹·N·g(−1/x) + ψ(x)` with `N² = 1` gives `2·g(x) = ψ(x) + x⁻¹·N·ψ(−1/x)`; in particular `ψ = 0` forces `g = 0`."
     }
    ]
+  },
+  {
+   "id": "Lemma P88",
+   "v": 107,
+   "kind": "Lemma",
+   "label": "P88",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V107.lemmaP88",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Schur.lean",
+     "line": 330,
+     "scope": "**Lemma P88** (v107), Schur's polynomial identities: with `y_{κ+2} = y_{κ+1} + q^κ y_κ`, `D₀ = 0, D₁ = 1` and `e₀ = 1, e₁ = 0`, for `κ ≥ 1` `D_κ = Σ_n (−1)ⁿq^{n(5n+1)/2}[κ−1; ⌊(κ−1−5n)/2⌋]` and `e_κ = Σ_n (−1)ⁿq^{n(5n−3)/2}[κ−1; ⌊(κ−1−5n)/2⌋ + 1]`."
+    }
+   ]
   }
  ]
 }
