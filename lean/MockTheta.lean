@@ -30,6 +30,7 @@ public import MockTheta.LovejoyPairs
 public import MockTheta.LemmaP104
 public import MockTheta.ZSeries
 public import MockTheta.MomentsK1
+public import MockTheta.ThetaE
 public import MockTheta.ForMathlib.GaussAlternating
 public import MockTheta.ForMathlib.ValuedStrong
 public import MockTheta.ForMathlib.PowerSeriesHasSum
