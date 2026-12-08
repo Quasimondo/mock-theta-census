@@ -719,6 +719,24 @@
    ]
   },
   {
+   "id": "Corollary 8",
+   "v": 104,
+   "kind": "Corollary",
+   "label": "8",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V104.corollary8",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem111.lean",
+     "line": 516,
+     "scope": "**Corollary 8** (v104): with `𝒜* = R(a)`, `ℬ* = R(b)` (the double sums `R_{2,ℓ}`, `R^{(3)}_{2,ℓ}` with `a_κ`, `b_κ` in place of `u_{−κ}`, as in v103):"
+    }
+   ]
+  },
+  {
    "id": "Lemma P82",
    "v": 104,
    "kind": "Lemma",
@@ -751,6 +769,24 @@
      "file": "lean/MockTheta/LemmaP83.lean",
      "line": 232,
      "scope": "**Lemma P83** (v104): `z₀₀z₁₀ − Q·z₀₁z₁₁ = 1` for Rogers' series `z₀₀ = Σ_j Q^{j²}/(Q)_{2j}`, `z₀₁ = Σ_j Q^{j²+j}/(Q)_{2j+1}`, `z₁₀ = Σ_j Q^{j²+j}/(Q)_{2j}`, `z₁₁ = Σ_j Q^{j²+2j}/(Q)_{2j+1}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 111",
+   "v": 104,
+   "kind": "Theorem",
+   "label": "111",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V104.theorem111",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem111.lean",
+     "line": 471,
+     "scope": "**Theorem 111** (v104): the double sums of v101 §1 for `k = 2` collapse to single sums,"
     }
    ]
   },
