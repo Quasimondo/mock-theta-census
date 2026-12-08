@@ -825,6 +825,24 @@
      "scope": "**Lemma P88** (v107), Schur's polynomial identities: with `y_{κ+2} = y_{κ+1} + q^κ y_κ`, `D₀ = 0, D₁ = 1` and `e₀ = 1, e₁ = 0`, for `κ ≥ 1` `D_κ = Σ_n (−1)ⁿq^{n(5n+1)/2}[κ−1; ⌊(κ−1−5n)/2⌋]` and `e_κ = Σ_n (−1)ⁿq^{n(5n−3)/2}[κ−1; ⌊(κ−1−5n)/2⌋ + 1]`."
     }
    ]
+  },
+  {
+   "id": "Theorem 118",
+   "v": 107,
+   "kind": "Theorem",
+   "label": "118",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V104.theorem118",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Characters.lean",
+     "line": 732,
+     "scope": "**Theorem 118** (v107), Rogers' identities as theta series: `(q)∞z₀₀ = T₂`, `(q)∞z₀₁ = T₃`, `(q)∞z₁₀ = T₁`, `(q)∞z₁₁ = T₄`, with `T_a = Σ_{n∈ℤ} (q^{15n²+(5−3a)n} − q^{15n²+(5+3a)n+a})`."
+    }
+   ]
   }
  ]
 }

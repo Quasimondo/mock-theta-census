@@ -5,7 +5,7 @@ public import MockTheta.PropN45
 import Mathlib.Tactic
 
 /-!
-# Cauchy's summation, Theorem 112 (v104) and Theorem 115 (v105)
+# Cauchy's summation, Theorems 112 (v104), 115 (v105) and 118 (v107)
 
 In `K⸨X⸩` with `q = pp` (the variable `X`):
 
@@ -605,5 +605,186 @@ theorem theorem112 :
     rw [← mul_sub, ← sub_fin, bSeq, schur_D1,
       pow_id _ _ (i ^ 2) _ 1 (hC 1 0 1 (by norm_num)) (by push_cast; ring)]
     exact congrArg _ (congrArg _ (finsum_congr fun n ↦ by ring_nf))
+
+/-! ## Theorem 118 (v107): Rogers' identities -/
+
+/-- The double family `q^{A(n)}·q^{i²+ei}[2i+e; i−3n−r]/(q)_{2i+e}` on `ℕ × ℤ`. -/
+noncomputable def dF3 (e : ℕ) (A : ℤ → ℤ) (r : ℤ) (x : ℕ × ℤ) : K⸨X⸩ :=
+  (pp : K⸨X⸩) ^ (A x.2) * ((pp : K⸨X⸩) ^ (x.1 ^ 2 + e * x.1) / (pp; pp)_(2 * x.1 + e)) *
+    gb (pp : K⸨X⸩) (2 * x.1 + e) ((x.1 : ℤ) - (3 * x.2 + r))
+
+lemma summable_dF3 (e : ℕ) (A : ℤ → ℤ) (C r : ℤ) (hA : ∀ n, n ≤ A n + C ∧ -n ≤ A n + C) :
+    Summable (dF3 (K := K) e A r) := by
+  apply NonarchimedeanAddGroup.summable_of_tendsto_cofinite_zero
+  refine LaurentSeries.tendsto_zero_of_valuation_le fun D ↦ ?_
+  have hfin : {x : ℕ × ℤ | A x.2 + ((x.1 ^ 2 : ℕ) : ℤ) < D}.Finite := by
+    refine ((Set.finite_Iio (D + C).toNat).prod (Set.finite_Icc (-(D + C)) (D + C))).subset
+      fun x hx ↦ ?_
+    simp only [Set.mem_ofPred_eq] at hx
+    simp only [Set.mem_prod, Set.mem_Iio, Set.mem_Icc]
+    have h1 : x.1 ≤ x.1 ^ 2 := by nlinarith
+    have h1' : ((x.1 : ℕ) : ℤ) ≤ ((x.1 ^ 2 : ℕ) : ℤ) := by exact_mod_cast h1
+    have h2 := hA x.2
+    refine ⟨by omega, by omega, by omega⟩
+  filter_upwards [hfin.eventually_cofinite_notMem] with x hx
+  simp only [not_lt] at hx
+  rw [dF3, map_mul, map_mul, map_div₀, V61.v_pp_zpow, v_poch_pp, div_one, v_pp_pow]
+  calc exp (-A x.2) * exp (-((x.1 ^ 2 + e * x.1 : ℕ) : ℤ)) * Valued.v (gb (pp : K⸨X⸩) _ _)
+      ≤ exp (-A x.2) * exp (-((x.1 ^ 2 + e * x.1 : ℕ) : ℤ)) * 1 := mul_le_mul_right (v_gb_le _ _) _
+    _ = exp (-A x.2 + -((x.1 ^ 2 + e * x.1 : ℕ) : ℤ)) := by rw [mul_one, exp_add]
+    _ ≤ exp (-D) := by
+        rw [exp_le_exp]
+        have : ((x.1 ^ 2 : ℕ) : ℤ) ≤ ((x.1 ^ 2 + e * x.1 : ℕ) : ℤ) := by
+          exact_mod_cast Nat.le_add_right _ _
+        omega
+
+/-- **Interchange**, with `3n` in place of `5n`. For `e ∈ {0, 1}`, `r ∈ ℤ` and
+`A(n) ≥ |n| − C`, the sums `Σ_i q^{i²+ei}/(q)_{2i+e}·Σ_n q^{A(n)}[2i+e; i−3n−r]` and `Σ_n q^{A(n)+ρ²+eρ}/(q)∞`,
+`ρ = 3n + r`, have the same value. -/
+theorem hasSum_swap3 (e : ℕ) (he : e ≤ 1) (A : ℤ → ℤ) (C r : ℤ)
+    (hA : ∀ n, n ≤ A n + C ∧ -n ≤ A n + C) :
+    ∃ S : K⸨X⸩,
+      HasSum (fun i : ℕ ↦ (pp : K⸨X⸩) ^ (i ^ 2 + e * i) / (pp; pp)_(2 * i + e) *
+        ∑ᶠ n : ℤ, (pp : K⸨X⸩) ^ (A n) * gb (pp : K⸨X⸩) (2 * i + e) ((i : ℤ) - (3 * n + r))) S ∧
+      HasSum (fun n : ℤ ↦ (pp : K⸨X⸩) ^ (A n + (3 * n + r) ^ 2 + e * (3 * n + r)) /
+        (pp; pp)_∞) S := by
+  have hS := (summable_dF3 (K := K) e A C r hA).hasSum
+  refine ⟨_, hS.prod_fiberwise fun i ↦ ?_, ?_⟩
+  · have hfin : (support fun n : ℤ ↦ dF3 (K := K) e A r (i, n)).Finite :=
+      supp_gb (pp : K⸨X⸩) (2 * i + e) (fun n ↦ (pp : K⸨X⸩) ^ (A n) *
+          ((pp : K⸨X⸩) ^ (i ^ 2 + e * i) / (pp; pp)_(2 * i + e)))
+        (fun n ↦ (i : ℤ) - (3 * n + r)) (3 * i + 2 + r.toNat + (-r).toNat)
+        fun n h1 h2 ↦ by push_cast at h2; omega
+    convert hasSum_finsum_of_finite hfin using 1
+    rw [mul_finsum' _ _ ((supp_gb (pp : K⸨X⸩) (2 * i + e) (fun n ↦ (pp : K⸨X⸩) ^ (A n))
+        (fun n ↦ (i : ℤ) - (3 * n + r)) (3 * i + 2 + r.toNat + (-r).toNat)
+        fun n h1 h2 ↦ by push_cast at h2; omega))]
+    exact finsum_congr fun n ↦ by rw [dF3]; ring
+  · have hS' := (Equiv.prodComm ℤ ℕ).hasSum_iff.mpr hS
+    refine hS'.prod_fiberwise fun n ↦ ?_
+    convert (hasSum_cE (K := K) e he (3 * n + r)).mul_left ((pp : K⸨X⸩) ^ (A n)) using 1
+    · funext i
+      simp only [Function.comp_apply, Equiv.prodComm_apply, Prod.swap, dF3, cE]
+      ring
+    · rw [show A n + (3 * n + r) ^ 2 + e * (3 * n + r) =
+        A n + ((3 * n + r) ^ 2 + e * (3 * n + r)) by ring, zpow_add₀ pp_ne_zero]
+      ring
+
+lemma sub_fin3 (L : ℕ) (i : ℤ) (a₁ a₂ : ℤ → ℤ) (r₁ r₂ : ℤ) :
+    ∑ᶠ n : ℤ, ((pp : K⸨X⸩) ^ (a₁ n) * gb (pp : K⸨X⸩) L (i - (3 * n + r₁)) -
+      (pp : K⸨X⸩) ^ (a₂ n) * gb (pp : K⸨X⸩) L (i - (3 * n + r₂))) =
+    (∑ᶠ n : ℤ, (pp : K⸨X⸩) ^ (a₁ n) * gb (pp : K⸨X⸩) L (i - (3 * n + r₁))) -
+      ∑ᶠ n : ℤ, (pp : K⸨X⸩) ^ (a₂ n) * gb (pp : K⸨X⸩) L (i - (3 * n + r₂)) :=
+  finsum_sub_distrib
+    (supp_gb _ L _ _ (L + |i| + |r₁|) fun n h1 h2 ↦ by
+      constructor <;> cases abs_cases i <;> cases abs_cases r₁ <;> omega)
+    (supp_gb _ L _ _ (L + |i| + |r₂|) fun n h1 h2 ↦ by
+      constructor <;> cases abs_cases i <;> cases abs_cases r₂ <;> omega)
+
+lemma bnd6 (a b : ℤ) (ha : -8 ≤ a ∧ a ≤ 8) (hb : 0 ≤ b) :
+    ∀ n : ℤ, n ≤ 6 * n ^ 2 + a * n + b + 4 ∧ -n ≤ 6 * n ^ 2 + a * n + b + 4 := fun n ↦ by
+  rcases le_total 0 n with h | h
+  · constructor <;> nlinarith [sq_nonneg (4 * n - 3), mul_nonneg h (by linarith : (0 : ℤ) ≤ a + 8),
+      mul_nonneg h (by linarith : (0 : ℤ) ≤ 8 - a)]
+  · have h' : 0 ≤ -n := by linarith
+    constructor <;> nlinarith [sq_nonneg (4 * n + 3),
+      mul_nonneg h' (by linarith : (0 : ℤ) ≤ a + 8),
+      mul_nonneg h' (by linarith : (0 : ℤ) ≤ 8 - a)]
+
+/-- The terms `q^{15n²+(5−3a)n} − q^{15n²+(5+3a)n+a}` of `T_a`. -/
+noncomputable def Tt (a n : ℤ) : K⸨X⸩ :=
+  (pp : K⸨X⸩) ^ (15 * n ^ 2 + (5 - 3 * a) * n) - (pp : K⸨X⸩) ^ (15 * n ^ 2 + (5 + 3 * a) * n + a)
+
+/-- `T_a = Σ_{n∈ℤ} (q^{15n²+(5−3a)n} − q^{15n²+(5+3a)n+a})`. -/
+noncomputable def Tser (a : ℤ) : K⸨X⸩ := ∑' n : ℤ, Tt a n
+
+lemma Tser_eq {a : ℤ} {g₁ g₂ : ℤ → K⸨X⸩} {S₁ S₂ : K⸨X⸩} (h₁ : HasSum g₁ S₁) (h₂ : HasSum g₂ S₂)
+    (hg : ∀ n, g₁ n - g₂ n = Tt a n / (pp; pp)_∞) : Tser a = (pp; pp)_∞ * (S₁ - S₂) := by
+  have h3 : HasSum (fun n ↦ Tt (K := K) a n / (pp; pp)_∞) (S₁ - S₂) := by
+    convert h₁.sub h₂ using 1
+    funext n
+    rw [hg n]
+  have h4 := h3.tsum_eq
+  rw [tsum_div_const, div_eq_iff pochInf_ne] at h4
+  rw [Tser, h4]
+  ring
+
+lemma tg_aux (E₁ E₂ F₁ F₂ : ℤ) (h₁ : E₁ = F₁) (h₂ : E₂ = F₂) :
+    (pp : K⸨X⸩) ^ E₁ / (pp; pp)_∞ - (pp : K⸨X⸩) ^ E₂ / (pp; pp)_∞ =
+      ((pp : K⸨X⸩) ^ F₁ - (pp : K⸨X⸩) ^ F₂) / (pp; pp)_∞ := by
+  rw [h₁, h₂, sub_div]
+
+/-- Rogers' series `z₀₀ = Σ_j q^{j²}/(q)_{2j}`, `z₀₁ = Σ_j q^{j²+j}/(q)_{2j+1}`,
+`z₁₀ = Σ_j q^{j²+j}/(q)_{2j}`, `z₁₁ = Σ_j q^{j²+2j}/(q)_{2j+1}` (`a, b ∈ {0, 1}`). -/
+noncomputable def zR (a b : ℕ) : K⸨X⸩ :=
+  ∑' j : ℕ, (pp : K⸨X⸩) ^ (j ^ 2 + a * j + b * j) / (pp; pp)_(2 * j + b)
+
+/-- **Theorem 118** (v107), Rogers' identities as theta series: `(q)∞z₀₀ = T₂`,
+`(q)∞z₀₁ = T₃`, `(q)∞z₁₀ = T₁`, `(q)∞z₁₁ = T₄`, with
+`T_a = Σ_{n∈ℤ} (q^{15n²+(5−3a)n} − q^{15n²+(5+3a)n+a})`.
+
+Scope: as identities in `K⸨X⸩` (`K` any field) with `q = X` (`pp`), the series as unordered
+sums in the `X`-adic topology. The proof is v107's: Lemma P87 (b) and Cauchy's summation (both
+formalised), with the interchange of the sums over `j` and `n`. The product form of `T_a` (the
+quintuple product identity, "not needed" in v107) is not formalised.
+
+[formalises: v107 Theorem 118] -/
+theorem theorem118 :
+    (pp; pp)_∞ * zR (K := K) 0 0 = Tser 2 ∧ (pp; pp)_∞ * zR (K := K) 0 1 = Tser 3 ∧
+      (pp; pp)_∞ * zR (K := K) 1 0 = Tser 1 ∧ (pp; pp)_∞ * zR (K := K) 1 1 = Tser 4 := by
+  have hq : (pp : K⸨X⸩) ≠ 0 := pp_ne_zero
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · obtain ⟨S₁, h1i, h1n⟩ := hasSum_swap3 (K := K) 0 (by norm_num) (fun n ↦ 6 * n ^ 2 + -1 * n + 0)
+      4 0 (bnd6 _ _ (by norm_num) le_rfl)
+    obtain ⟨S₂, h2i, h2n⟩ := hasSum_swap3 (K := K) 0 (by norm_num) (fun n ↦ 6 * n ^ 2 + 5 * n + 1)
+      4 1 (bnd6 _ _ (by norm_num) (by norm_num))
+    simp only [Nat.add_zero, Nat.zero_mul] at h1i h2i
+    rw [Tser_eq h1n h2n fun n ↦ by rw [Tt]; exact tg_aux _ _ _ _ (by ring) (by ring)]
+    have h := h1i.sub h2i
+    rw [zR, (show _ = S₁ - S₂ from (h.congr_fun fun j ↦ ?_).tsum_eq)]
+    rw [← mul_sub, ← sub_fin3, ← mul_one ((pp : K⸨X⸩) ^ (j ^ 2 + 0 * j + 0 * j) / _),
+      ← lemmaP87_R00 _ hq j]
+    simp only [Nat.zero_mul, Nat.add_zero]
+    exact congrArg _ (finsum_congr fun n ↦ by ring_nf)
+  · obtain ⟨S₁, h1i, h1n⟩ := hasSum_swap3 (K := K) 1 le_rfl (fun n ↦ 6 * n ^ 2 + -1 * n + 0)
+      4 (-1) (bnd6 _ _ (by norm_num) le_rfl)
+    obtain ⟨S₂, h2i, h2n⟩ := hasSum_swap3 (K := K) 1 le_rfl (fun n ↦ 6 * n ^ 2 + 5 * n + 1)
+      4 1 (bnd6 _ _ (by norm_num) (by norm_num))
+    simp only [Nat.one_mul] at h1i h2i
+    rw [Tser_eq h1n h2n fun n ↦ by
+      rw [Tt]; exact tg_aux _ _ _ _ (by push_cast; ring) (by push_cast; ring)]
+    have h := h1i.sub h2i
+    rw [zR, (show _ = S₁ - S₂ from (h.congr_fun fun j ↦ ?_).tsum_eq)]
+    rw [← mul_sub, ← sub_fin3, ← mul_one ((pp : K⸨X⸩) ^ (j ^ 2 + 0 * j + 1 * j) / _),
+      ← lemmaP87_R01 _ hq j]
+    simp only [Nat.zero_mul, Nat.add_zero, Nat.one_mul]
+    exact congrArg _ (finsum_congr fun n ↦ by ring_nf)
+  · obtain ⟨S₁, h1i, h1n⟩ := hasSum_swap3 (K := K) 0 (by norm_num) (fun n ↦ 6 * n ^ 2 + 2 * n + 0)
+      4 0 (bnd6 _ _ (by norm_num) le_rfl)
+    obtain ⟨S₂, h2i, h2n⟩ := hasSum_swap3 (K := K) 0 (by norm_num) (fun n ↦ 6 * n ^ 2 + 2 * n + 0)
+      4 1 (bnd6 _ _ (by norm_num) le_rfl)
+    simp only [Nat.add_zero, Nat.zero_mul] at h1i h2i
+    rw [Tser_eq h1n h2n fun n ↦ by rw [Tt]; exact tg_aux _ _ _ _ (by ring) (by ring)]
+    have h := h1i.sub h2i
+    rw [zR, (show _ = S₁ - S₂ from (h.congr_fun fun j ↦ ?_).tsum_eq)]
+    rw [← mul_sub, ← sub_fin3, show (pp : K⸨X⸩) ^ (j ^ 2 + 1 * j + 0 * j) / (pp; pp)_(2 * j + 0) =
+      (pp : K⸨X⸩) ^ (j ^ 2) / (pp; pp)_(2 * j) * (pp : K⸨X⸩) ^ j by
+        rw [show j ^ 2 + 1 * j + 0 * j = j ^ 2 + j by ring, pow_add, Nat.add_zero]; ring,
+      ← lemmaP87_R10 _ hq j]
+    exact congrArg _ (finsum_congr fun n ↦ by ring_nf)
+  · obtain ⟨S₁, h1i, h1n⟩ := hasSum_swap3 (K := K) 1 le_rfl (fun n ↦ 6 * n ^ 2 + -4 * n + 0)
+      4 (-1) (bnd6 _ _ (by norm_num) le_rfl)
+    obtain ⟨S₂, h2i, h2n⟩ := hasSum_swap3 (K := K) 1 le_rfl (fun n ↦ 6 * n ^ 2 + 8 * n + 2)
+      4 1 (bnd6 _ _ (by norm_num) (by norm_num))
+    simp only [Nat.one_mul] at h1i h2i
+    rw [Tser_eq h1n h2n fun n ↦ by
+      rw [Tt]; exact tg_aux _ _ _ _ (by push_cast; ring) (by push_cast; ring)]
+    have h := h1i.sub h2i
+    rw [zR, (show _ = S₁ - S₂ from (h.congr_fun fun j ↦ ?_).tsum_eq)]
+    rw [← mul_sub, ← sub_fin3, show (pp : K⸨X⸩) ^ (j ^ 2 + 1 * j + 1 * j) / (pp; pp)_(2 * j + 1) =
+      (pp : K⸨X⸩) ^ (j ^ 2 + j) / (pp; pp)_(2 * j + 1) * (pp : K⸨X⸩) ^ j by
+        rw [show j ^ 2 + 1 * j + 1 * j = j ^ 2 + j + j by ring, pow_add]; ring,
+      ← lemmaP87_R11 _ hq j]
+    exact congrArg _ (finsum_congr fun n ↦ by ring_nf)
 
 end MockTheta.V104
