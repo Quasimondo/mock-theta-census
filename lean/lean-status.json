@@ -834,7 +834,7 @@
    "v": 105,
    "kind": "Corollary",
    "label": "9",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "A_α": "proved",
     "B_α": "proved"
@@ -855,6 +855,14 @@
      "file": "lean/MockTheta/Corollary9.lean",
      "line": 471,
      "scope": "**Corollary 9** (v105), the series `B_α`: `B_α = 𝒩⁺ + Σ_{i=0}^{e} q^{−i(e−i)}`, `e = (β − α)/2` (the sum is empty when `β < α`), for `α = 2a + 1 ≤ 2k + 1`, i.e. `m = k + 1 − a` in Theorem 113 (ii)."
+    },
+    {
+     "name": "MockTheta.V105.corollary9",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary9.lean",
+     "line": 613,
+     "scope": "**Corollary 9** (v105), both series: `A_α = −𝒩⁺ − Σ_{i=1}^{d−1} q^{−i(d−i)}` and `B_α = 𝒩⁺ + Σ_{i=0}^{e} q^{−i(e−i)}` for `α = 2a + 1 ≤ 2k + 1`, `1 ≤ ℓ ≤ k`."
     }
    ]
   },
@@ -881,7 +889,7 @@
    "v": 105,
    "kind": "Theorem",
    "label": "113",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
     "ii": "proved"
@@ -902,6 +910,14 @@
      "file": "lean/MockTheta/Theorem113.lean",
      "line": 643,
      "scope": "**Theorem 113 (i)** (v105): for `φ` with `𝒯₁φ = x^{1−a}(1 + x^α)/(1 + x)`, `α = 2a + 1`, `A[φ] = Σ_{n≥1} (−1)ⁿq^{n(n−1)/2}(q)_{n−1}φ(qⁿ)β_n` equals `−Σ_{n≥1} Σ_{ν=−n}^{n−1} (−1)^{n+ν}q^{pn²/2−αn/2−(p′ν²+βν)/2}(1 + q^{αn})`, with `p = 2k + 3`, `p′ = 2k + 1`, `β = 2(k − ℓ) + 1`."
+    },
+    {
+     "name": "MockTheta.V105.theorem113",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem113.lean",
+     "line": 801,
+     "scope": "**Theorem 113** (v105), both parts: `A[φ_α]` and `B[ψ_m]` are the Hecke-type double sums of `theorem113_i` and `theorem113_ii`."
     }
    ]
   },

@@ -601,4 +601,32 @@ theorem corollary9_B (k ℓ a : ℕ) (hℓ : ℓ ≤ k) (ha : a ≤ k) (J : ℕ)
     rw [show k + 1 - (a + ℓ) = 0 by omega, range_zero, sum_empty, add_zero]
     exact hB
 
+/-- **Corollary 9** (v105), both series: `A_α = −𝒩⁺ − Σ_{i=1}^{d−1} q^{−i(d−i)}` and
+`B_α = 𝒩⁺ + Σ_{i=0}^{e} q^{−i(e−i)}` for `α = 2a + 1 ≤ 2k + 1`, `1 ≤ ℓ ≤ k`.
+
+Scope: in `K⸨X⸩` (`K` any field) at `q = X` (`pp`), sums in the `X`-adic topology; `𝒩⁺` is an
+unconditional sum over `ℤ²`. Given Theorem 113 as formalised (`theorem113`): given Lemma 3.1 of the
+paper (`β_n = H_n`), with `φ_α`, `ψ_m` any Laurent polynomials with the defining property (D2 not
+formalised). (D4) is proved for all `k`. Not formalised: `|q| < 1`.
+
+[formalises: v105 Corollary 9] -/
+theorem corollary9 (k ℓ a : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ k) (ha : a ≤ k) (c : K⸨X⸩) (J : ℕ)
+    (cj : ℕ → K⸨X⸩)
+    (hφ : ∀ n : ℕ, 1 ≤ n → T1val c J cj ((pp : K⸨X⸩) ^ n) = ((pp : K⸨X⸩) ^ n) ^ (1 - (a : ℤ)) *
+      (1 + ((pp : K⸨X⸩) ^ n) ^ (2 * a + 1)) / (1 + pp ^ n))
+    (J' : ℕ) (c' : ℕ → K⸨X⸩)
+    (hψ : ∀ n : ℕ, T2val J' c' ((pp : K⸨X⸩) ^ n) =
+      ((pp : K⸨X⸩) ^ n) ^ (1 - ((k + 1 - a : ℕ) : ℤ)) *
+      (1 - pp ^ (k + 1 - a) * ((pp : K⸨X⸩) ^ n) ^ (2 * (k + 1 - a))) /
+        (1 - pp * ((pp : K⸨X⸩) ^ n) ^ 2)) :
+    HasSum (fun n : ℕ ↦ (-1) ^ (n + 1) * (pp : K⸨X⸩) ^ ((n + 1).choose 2) * (pp; pp)_n *
+        φval c J cj ((pp : K⸨X⸩) ^ (n + 1)) * β1 k ℓ (n + 1))
+      (-Nplus k ℓ a - ∑ i ∈ Ico 1 (a + ℓ - k),
+        (pp : K⸨X⸩) ^ (-((i : ℤ) * (((a + ℓ - k : ℕ) : ℤ) - i)))) ∧
+    HasSum (fun n : ℕ ↦ (-1) ^ n * (pp : K⸨X⸩) ^ (n.choose 2 + n) * (pp; pp)_n *
+        ψval J' c' ((pp : K⸨X⸩) ^ n) * β2 k ℓ n)
+      (Nplus k ℓ a + ∑ i ∈ range (k + 1 - (a + ℓ)),
+        (pp : K⸨X⸩) ^ (-((i : ℤ) * (((k - ℓ - a : ℕ) : ℤ) - i)))) :=
+  ⟨corollary9_A k ℓ a hℓ1 hℓ ha c J cj hφ, corollary9_B k ℓ a hℓ ha J' c' hψ⟩
+
 end MockTheta.V105

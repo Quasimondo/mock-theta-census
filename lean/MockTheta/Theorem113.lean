@@ -787,4 +787,32 @@ theorem theorem113_B1 (k ℓ : ℕ) (hℓ : ℓ ≤ k) :
   convert h1 using 2 with n
   simp [ψval]
 
+/-- **Theorem 113** (v105), both parts: `A[φ_α]` and `B[ψ_m]` are the Hecke-type double sums of
+`theorem113_i` and `theorem113_ii`.
+
+Scope: in `K⸨X⸩` (`K` any field) at `q = X` (`pp`), sums in the `X`-adic topology. Given Lemma 3.1
+of the paper (`β_n = H_n(k, ℓ; b; q)`), as in the addendum: `β_n` is defined from the `α_n` of
+Lemma 3.1 by the Bailey relation (`β1`, `β2`), and that identification is not formalised. `φ_α`,
+`ψ_m` are any Laurent polynomials with the defining property at the points `x = qⁿ`; their
+existence (D2) is not formalised. Bailey's lemma at `ρ₁ = q^{1+j}` and `ρ₁ → 1` is proved here.
+Not formalised: the analytic statement for `|q| < 1`.
+
+[formalises: v105 Theorem 113] -/
+theorem theorem113 (k ℓ : ℕ) (hℓ : ℓ ≤ k) (a : ℕ) (c : K⸨X⸩) (J : ℕ) (cj : ℕ → K⸨X⸩)
+    (hφ : ∀ n : ℕ, 1 ≤ n → T1val c J cj ((pp : K⸨X⸩) ^ n) = ((pp : K⸨X⸩) ^ n) ^ (1 - (a : ℤ)) *
+      (1 + ((pp : K⸨X⸩) ^ n) ^ (2 * a + 1)) / (1 + pp ^ n))
+    (m J' : ℕ) (c' : ℕ → K⸨X⸩)
+    (hψ : ∀ n : ℕ, T2val J' c' ((pp : K⸨X⸩) ^ n) = ((pp : K⸨X⸩) ^ n) ^ (1 - (m : ℤ)) *
+      (1 - pp ^ m * ((pp : K⸨X⸩) ^ n) ^ (2 * m)) / (1 - pp * ((pp : K⸨X⸩) ^ n) ^ 2)) :
+    (∃ S, HasSum (fun n : ℕ ↦ (-1) ^ (n + 1) * (pp : K⸨X⸩) ^ ((n + 1).choose 2) * (pp; pp)_n *
+        φval c J cj ((pp : K⸨X⸩) ^ (n + 1)) * β1 k ℓ (n + 1)) S ∧
+      HasSum (fun n : ℕ ↦ -∑ ν ∈ Ico (-((n + 1 : ℕ) : ℤ)) (n + 1 : ℕ),
+        (-1 : K⸨X⸩) ^ (((n + 1 : ℕ) : ℤ) + ν) * (pp : K⸨X⸩) ^ (E1 k ℓ a (n + 1) ν) *
+          (1 + pp ^ ((2 * a + 1) * (n + 1)))) S) ∧
+    (∃ S, HasSum (fun n : ℕ ↦ (-1) ^ n * (pp : K⸨X⸩) ^ (n.choose 2 + n) * (pp; pp)_n *
+        ψval J' c' ((pp : K⸨X⸩) ^ n) * β2 k ℓ n) S ∧
+      HasSum (fun n : ℕ ↦ ∑ ν ∈ Icc (-(n : ℤ)) n, (-1 : K⸨X⸩) ^ ((n : ℤ) + ν) *
+        (pp : K⸨X⸩) ^ (E2 k ℓ m n ν) * (1 - pp ^ (m * (2 * n + 1)))) S) :=
+  ⟨theorem113_i k ℓ hℓ a c J cj hφ, theorem113_ii k ℓ hℓ m J' c' hψ⟩
+
 end MockTheta.V105
