@@ -7,7 +7,8 @@ import Mathlib.Tactic
 # Stage 1: the functional equations of the family and of `H`, and the Casoratian
 
 * `fam_functional_eq`: `𝔉(z) = 1 + zq·𝔉(zq) − zqy·𝔉(zq²)` for every `y` (v41; v42 §1);
-  at `y = −q` this is the first statement of **Lemma P47** (v78), `F(z) = 1 + zq·F(zq) + zq²·F(zq²)`.
+  at `y = −q` this is the first statement of **Lemma P47** (v78),
+  `F(z) = 1 + zq·F(zq) + zq²·F(zq²)`.
 * `lemmaW_v30`: **Lemma W** of v30, `H(y) − H(yr) = y·r^{1/4}·H(y·r^{1/2})` and
   `H(y)·H(−y·r^{1/2}) + H(−y)·H(y·r^{1/2}) = 2` (the second is Theorem 32 (c)).
 * `propositionC1`, `propositionC2_i`: **Propositions C1** and **C2 (i)** of v29, in any
