@@ -16,11 +16,11 @@ and V₀ of v185 is V₋₁. φ(h/N) is the radial limit of v184. e(x) = e^{2πi
 
 ## 0. Summary
 
-1. **Lemma P182 (proved; §1).** For n ≥ 1 and |q| < 1: A(q^{−n}) = 2·(−1)^n·q^{−n(n−1)/2}·(−q)_{n−1}·Σ_{m≥n} a_m.
+1. **Lemma P182 (a tail of the false theta series; proved; §1).** For n ≥ 1 and |q| < 1: A(q^{−n}) = 2·(−1)^n·q^{−n(n−1)/2}·(−q)_{n−1}·Σ_{m≥n} a_m.
 2. **Theorem 192 (a single sum; proved; §1).** f_e = Σ_{m≥0} a_m·V_e^{(m)}: the series Σ a_m with its m-th term multiplied by the m-th partial sum of V_e.
 3. **The two ingredients (§2).** (a) Σ_{m≥0} a_m = Ψ(q) := Σ_{n≥0} q^{n(3n+1)/2}(1 − q^{2n+1}) = q^{−1/24}·Σ_{k≥1} ψ(k)q^{k²/24}, with ψ the odd character modulo 6 (ψ(1) = 1, ψ(5) = −1): Rogers' false theta function with the pentagonal exponents (**classical, from memory**; verified to q^159). It is Euler's series for (q)_∞ with the signs changed so that they alternate. (b) **(proved)** V₋₁ = 1 + 2·Σ_{N≥1} q^N·Σ_{n | N, n ≤ √N} (−1)^{N/n}, a signed count of the divisors below the square root, and V₋₁ = (1 + θ₄)/2 + 2L(q²) − L(q) + 2·Σ_{n≥1} (−1)^{n+1} q^{n(n+1)}/(1 − q^{2n}) with L = Σ d(N)q^N and θ₄ = Σ_{n∈ℤ} (−1)^n q^{n²}; the coefficient of Q^M in the last sum (Q = q²) counts the ways to write M as a sum of consecutive positive integers, odd length minus even length.
 4. **The answer.** V₀ is not a mock theta function and not a modular form. It is a Lambert series of divisor type, cut in half by the condition n ≤ √N. What the four functions contain is a false theta function, not a mock theta function. The shape of Theorem 192, a theta-like series weighted by partial sums of a divisor series, is that of the "sums of tails" identities (**from memory**: Zagier's strange identity; Andrews, Jiménez-Urroz and Ono), in which also a false theta function of weight ½ and the divisor function meet; no identification with one of those identities was made.
-5. **Observation M70 (the values at the roots of odd order; the algebra proved, the equality with φ verified; §3).** For N odd and ζ a primitive N-th root of unity, the series of Theorem 192 converges at q = ζ, and its sum is
+5. **Observation M70 (the values at the roots of odd order; proved in part: the algebra proved, the equality with φ verified; §3).** For N odd and ζ a primitive N-th root of unity, the series of Theorem 192 converges at q = ζ, and its sum is
 
        −2·Ψ°(ζ)·V_e°(ζ) + 2·Σ_{m<N} a_m(ζ)·V_e^{(m)}(ζ),        Ψ°(ζ) = (2/3)·Σ_{m<N} a_m(ζ),     V_e°(ζ) = 1 + Σ_{r=1}^{N} (−1)^r ζ^{r² + (e+1)r/2}/(1 + ζ^r).
 
@@ -67,7 +67,7 @@ The first coefficients: V₋₁ = 1 − 2q + 2q² − 2q³ + 4q⁴ − 2q⁵ −
 
 ## 3. The values at the roots of odd order
 
-**Observation M70 (the algebra proved; the equality with φ verified).** The statement of §0 item 5.
+**Observation M70 (proved in part: the algebra proved, the equality with φ verified).** The statement of §0 item 5.
 
 *The algebra.* Let N be odd and q = ζ. Then (−ζ)_{m+N} = 2(−ζ)_m and (−1)^{m+N}ζ^{(m+N)(m+N+1)/2} = −(−1)^m ζ^{m(m+1)/2}, so a_{m+N} = −a_m/2. The term c_n = (−1)^n ζ^{n² + (e+1)n/2}/(1 + ζ^n) of V_e satisfies c_{n+N} = −c_n, so with S = Σ_{n=1}^{N} c_n: V_e^{(m+N)} − 1 = 2S − (V_e^{(m)} − 1), that is V_e^{(m+N)} − V° = −(V_e^{(m)} − V°) with V° = 1 + S. The series Σ_m a_m V_e^{(m)} therefore converges absolutely at ζ, and with m = m₀ + kN its sum is Σ_{m₀<N} a_{m₀}·[V°·Σ_k (−½)^k + (V_e^{(m₀)} − V°)·Σ_k (½)^k] = Σ_{m₀<N} a_{m₀}·[2V_e^{(m₀)} − (4/3)V°]. ∎
 
