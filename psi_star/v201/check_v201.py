@@ -93,4 +93,10 @@ ok5b = tr(Y[0] - 2*P1, S3) == 0 and tr(Y[1] - 2*tr(smono(2)*P3, S3), S3) == 0
 ok5c = tr(2*P1 + from_q_list(A1(0), 0, S3), S3) == 0 and tr(2*P3 + from_q_list(A1(-1), 0, S3), S3) == 0
 report('5. Theorem 213: y_k = -Q^k A\'_(-k), k <= 14; y_0 = 2 P1, y_1 = 2 Q P3 (cone sums); 2 P1 = -A\'_0, 2 P3 = -A\'_-1 (Theorem 103)', ok5 and ok5b and ok5c)
 report('6. the recurrence y_(k+2) = Q^(k+2)(y_k + 2) + Q y_(k+1), k <= 12', okr)
+# ---------- 7. Lemma P219 (added to v201 after the first check): r_k = (-1)^k Q^{k(k-1)/2} F(Q^k) = G h_k - H g_k, and the Durfee square
+def Fx(kq):                                        # F(Q^k) = sum_n Q^{kn + n^2}/(Q)_n
+    return sum((tr(smono(2*(kq*n + n*n))*iq(n, S3), S3) for n in range(0, 8) if kq*n + n*n < S3//2), fmpq_poly(0))
+ok7 = all(tr((-1)**k_*tr(smono(k_*(k_ - 1))*Fx(k_), S3) - (tr(G*h[k_], S3) - tr(H*g[k_], S3)), S3) == 0 for k_ in range(0, 14))
+durfee = tr(Qinf*sum((tr(smono(2*n*n)*tr(iq(n, S3)*iq(n, S3), S3), S3) for n in range(0, 6)), fmpq_poly(0)), S3)
+report('7. Lemma P219: r_k = (-1)^k Q^(k(k-1)/2) F(Q^k) = G h_k - H g_k (k <= 13), (Q)_inf sum Q^(n^2)/(Q)_n^2 = 1, G h* - H g* = 1', ok7 and durfee == fmpq_poly([1]) and tr(G*hs - H*gs, S3) == fmpq_poly([1]))
 print('ALL OK' if ok_all else 'SOME FAILED')

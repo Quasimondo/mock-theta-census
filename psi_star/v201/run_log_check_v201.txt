@@ -5,4 +5,5 @@ ok   3. Lemma P218 (phi_L: orders [4, 1, 2, 3, 4, 5, 6, 7]...), Theorem 212 (ord
 ok   4. H g* - G h* = -1 below Q^30 (constant term -1 is what the proof uses); G is the Rogers-Ramanujan series
 ok   5. Theorem 213: y_k = -Q^k A'_(-k), k <= 14; y_0 = 2 P1, y_1 = 2 Q P3 (cone sums); 2 P1 = -A'_0, 2 P3 = -A'_-1 (Theorem 103)
 ok   6. the recurrence y_(k+2) = Q^(k+2)(y_k + 2) + Q y_(k+1), k <= 12
+ok   7. Lemma P219: r_k = (-1)^k Q^(k(k-1)/2) F(Q^k) = G h_k - H g_k (k <= 13), (Q)_inf sum Q^(n^2)/(Q)_n^2 = 1, G h* - H g* = 1
 ALL OK
