@@ -1,5 +1,7 @@
 # Literature candidates (Semantic Scholar)
 
+Data from Semantic Scholar (https://www.semanticscholar.org); R. Kinney et al., *The Semantic Scholar Open Data Platform*, arXiv:2301.10140 (2023).
+
 14 anchors, 4 negative seeds, 533 candidates; score = 2 × (number of anchors/groups it comes from) + keyword weight.
 
 ## New (score ≥ 2)
