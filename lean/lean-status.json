@@ -1581,6 +1581,24 @@
    ]
   },
   {
+   "id": "Lemma P141",
+   "v": 153,
+   "kind": "Lemma",
+   "label": "P141",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.lemmaP141",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP141.lean",
+     "line": 400,
+     "scope": "**Lemma P141** (v153). (i) `H_κ(z/s) − H_κ(sz) = (z − z⁻¹)·s^{−κ}(1 − Q^κ)·H_{κ−1}(z)`; (ii) `CT[Θ·z^N·𝐓f] = ½(s^{−N} − s^N)·CT[Θ·U_{N−1}·f]`; (iii) `Σ(f) = ½·CT[Θ·E·𝐓f]`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P143",
    "v": 153,
    "kind": "Lemma",
