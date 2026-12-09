@@ -445,4 +445,166 @@ theorem theorem141_a (K' ℓ : ℕ) (W : LaurentPolynomial K⸨X⸩) :
   ⟨fun b hb e j ↦ expo_eq ℓ b K' hb e j, fun b hb e j hj ↦ expo_nonpos ℓ b K' hb e j hj,
     fun b e j ↦ v_coeff_hN_expo ℓ b K' e j, summable_ruleBt K' ℓ W, summable_ruleAt K' ℓ W⟩
 
+/-! ## Theorem 141 (b): the sums `𝔑_{r,ρ}[w]` -/
+
+lemma Qt_inv : (Qt : K⸨X⸩)⁻¹ = qi := by rw [Qt_eq, qi, zpow_ofNat]
+
+/-- One monomial of `X̃_κ(r, ρ)` times the prefactor, given the bound of its exponent. -/
+lemma v_mono (κ : ℕ) (D A t : ℤ)
+    (h : ∀ a : ℤ, (κ : ℤ) + t = 2 * a → 0 ≤ a → a ≤ κ → -D + 2 * A + 2 * (a * (κ - a)) ≤ κ) :
+    Valued.v ((sL : K⸨X⸩) ^ D * ((Qt : K⸨X⸩)⁻¹ ^ A * gbq (Qt : K⸨X⸩)⁻¹ κ t)) ≤ exp (κ : ℤ) := by
+  rw [Qt_inv, gbq]
+  split_ifs with hc
+  · obtain ⟨hp, ht⟩ := hc
+    rw [abs_le] at ht
+    have ha : (κ : ℤ) + t = 2 * (((κ : ℤ) + t) / 2) := by omega
+    have ha0 : 0 ≤ ((κ : ℤ) + t) / 2 := by omega
+    have haκ : ((κ : ℤ) + t) / 2 ≤ κ := by omega
+    have h1 : ((((κ : ℤ) + t) / 2).toNat : ℤ) = ((κ : ℤ) + t) / 2 := Int.toNat_of_nonneg ha0
+    have h2 : (((κ : ℤ) + t) / 2).toNat ≤ κ := by omega
+    rw [map_mul, map_mul, v_sL_zpow, v_qi_zpow]
+    calc _ ≤ exp (-D) * (exp (2 * A) * exp (2 * (((((κ : ℤ) + t) / 2).toNat *
+          (κ - (((κ : ℤ) + t) / 2).toNat) : ℕ) : ℤ))) :=
+          mul_le_mul' le_rfl (mul_le_mul' le_rfl (v_qChoose_qi _ _))
+      _ = exp (-D + 2 * A + 2 * ((((κ : ℤ) + t) / 2) * (κ - ((κ : ℤ) + t) / 2))) := by
+          rw [← exp_add, ← exp_add]; congr 1
+          push_cast [Nat.cast_sub h2, h1]; ring
+      _ ≤ _ := exp_le_exp.2 (h _ ha ha0 haκ)
+  · rw [mul_zero, mul_zero, map_zero]; exact zero_le
+
+/-- Lemma P119 (b) of v145 in the form used: `Q^{(κ² − 2κ − (ρ − r)²)/4}·X̃_κ(r, ρ)` has order at
+least `−κ/2` in `Q`, for every `r` and `0 ≤ ρ ≤ k + 1`. -/
+lemma v_sL_Xt (k κ : ℕ) (r ρ : ℤ) (h0 : 0 ≤ ρ) (h1 : ρ ≤ k + 1) :
+    Valued.v ((sL : K⸨X⸩) ^ (((κ : ℤ) ^ 2 - 2 * κ - (ρ - r) ^ 2) / 2) * Xt k κ r ρ) ≤
+      exp (κ : ℤ) := by
+  rw [Xt, mul_sum]
+  refine Valuation.map_sum_le _ fun j _ ↦ ?_
+  rw [mul_sub]
+  have hk0 : (0 : ℤ) ≤ k := by positivity
+  have hj1 : 0 ≤ j * (((k : ℤ) + 1) * j - ρ) := by
+    rcases lt_trichotomy j 0 with h | rfl | h
+    · exact mul_nonneg_of_nonpos_of_nonpos h.le (by nlinarith)
+    · simp
+    · exact mul_nonneg h.le (by nlinarith)
+  have hj2 : 0 ≤ j * (((k : ℤ) + 1) * j + ρ) := by
+    rcases lt_trichotomy j 0 with h | rfl | h
+    · exact mul_nonneg_of_nonpos_of_nonpos h.le (by nlinarith)
+    · simp
+    · exact mul_nonneg h.le (by nlinarith)
+  refine Valuation.map_sub_le _ (v_mono _ _ _ _ fun a ha _ _ ↦ ?_)
+    (v_mono _ _ _ _ fun a ha _ _ ↦ ?_)
+  · have hk : (κ : ℤ) = 2 * a - (ρ - r - 2 * (k + 1) * j) := by linarith
+    rw [hk, show (2 * a - (ρ - r - 2 * (k + 1) * j)) ^ 2 - 2 * (2 * a - (ρ - r - 2 * (k + 1) * j)) -
+      (ρ - r) ^ 2 = 2 * (2 * (a - ρ + r + (k + 1) * j) * (a + (k + 1) * j) -
+        (2 * a - (ρ - r - 2 * (k + 1) * j))) by ring, Int.mul_ediv_cancel_left _ two_ne_zero]
+    nlinarith [hj1]
+  · have hk : (κ : ℤ) = 2 * a - (-ρ - r - 2 * (k + 1) * j) := by linarith
+    rw [hk, show (2 * a - (-ρ - r - 2 * (k + 1) * j)) ^ 2 -
+      2 * (2 * a - (-ρ - r - 2 * (k + 1) * j)) - (ρ - r) ^ 2 =
+      2 * (2 * (a + r + (k + 1) * j) * (a + ρ + (k + 1) * j) -
+        (2 * a - (-ρ - r - 2 * (k + 1) * j))) by ring, Int.mul_ediv_cancel_left _ two_ne_zero]
+    nlinarith [hj2]
+
+/-- `ord u_j ≥ −j` in `Q`, for every `j` (Lemma P119 (a)). -/
+lemma v_uZ_le (j : ℤ) : Valued.v (uZ (K := K) j) ≤ exp (2 * j) := by
+  rcases le_or_gt j 0 with h | h
+  · obtain ⟨κ, rfl⟩ : ∃ κ : ℕ, j = -κ := ⟨(-j).toNat, by omega⟩
+    exact (v_uZ_neg κ).trans (le_of_eq (by congr 1; ring))
+  · exact (v_uZ_le_one j).trans (by rw [← exp_zero, exp_le_exp]; omega)
+
+lemma v_Lam_le' {u : ℤ → K⸨X⸩} (F : LaurentPolynomial K⸨X⸩) {γ : ℤᵐ⁰}
+    (hF : ∀ j, Valued.v (F.coeff j) * Valued.v (u (-j)) ≤ γ) : Valued.v (Lam u F) ≤ γ := by
+  rw [Lam, LinearMap.comp_apply, LinearEquiv.coe_coe, AddMonoidAlgebra.coeffLinearEquiv_apply,
+    Finsupp.linearCombination_apply, Finsupp.sum]
+  refine Valuation.map_sum_le _ fun e _ ↦ ?_
+  rw [smul_eq_mul, map_mul]
+  exact hF e
+
+lemma exists_v_coeff_le' (W : LaurentPolynomial K⸨X⸩) :
+    ∃ δ : ℤ, ∀ e, Valued.v (W.coeff e) * exp (-(2 * e)) ≤ exp δ := by
+  classical
+  set f : ℤ → ℤᵐ⁰ := fun e ↦ Valued.v (W.coeff e) * exp (-(2 * e))
+  obtain ⟨δ, hδ⟩ : ∃ δ : ℤ, W.coeff.support.sup f ≤ exp δ := by
+    by_cases h : W.coeff.support.sup f = 0
+    · exact ⟨0, h ▸ zero_le⟩
+    · exact ⟨log _, (exp_log h).ge⟩
+  refine ⟨δ, fun e ↦ ?_⟩
+  by_cases he : e ∈ W.coeff.support
+  · exact (Finset.le_sup (f := f) he).trans hδ
+  · rw [Finsupp.notMem_support_iff.1 he, map_zero, zero_mul]; exact zero_le
+
+/-- `Λ_u[w(x)·xᵏ] = Σ_i w_i u_{−κ−i}` has order at least `κ − const` in `Q`. -/
+lemma v_Lam_T (W : LaurentPolynomial K⸨X⸩) {δ : ℤ}
+    (hW : ∀ e, Valued.v (W.coeff e) * exp (-(2 * e)) ≤ exp δ) (κ : ℕ) :
+    Valued.v (Lam uZ (W * LaurentPolynomial.T κ)) ≤ exp (δ - 2 * κ) := by
+  refine v_Lam_le' _ fun j ↦ ?_
+  rw [LaurentPolynomial.T, AddMonoidAlgebra.coeff_mul_single_apply, mul_one]
+  calc _ ≤ Valued.v (W.coeff (j + -(κ : ℤ))) * exp (-(2 * (j + -(κ : ℤ)))) *
+        exp (-(2 * (κ : ℤ))) := by
+        rw [mul_assoc, ← exp_add]
+        exact mul_le_mul' le_rfl ((v_uZ_le _).trans (le_of_eq (by congr 1; ring)))
+    _ ≤ exp δ * exp (-(2 * (κ : ℤ))) := mul_le_mul' (hW _) le_rfl
+    _ = _ := by rw [← exp_add]; congr 1
+
+/-- The term `κ` of `𝔑_{r,ρ}[w]`: the term of `𝔑_{r,ρ}` with `u_{−κ}` replaced by
+`Λ_u[w(x)·xᵏ] = Σ_i w_i u_{−κ−i}` (v144): `𝔑_{r,ρ} = 𝔑_{r,ρ}[1]` (`frakT_eq_frakNwt`),
+`𝔐_ρ[w] = 𝔑_{1,ρ}[w]` (`frakMt_eq_frakNwt`), and `𝔐³_ρ[w] = Q^{−(k+1)/2}𝔑_{k+1,ρ}[w]`
+(Lemma P118 of v144). -/
+noncomputable def frakNwt (k : ℕ) (r ρ : ℤ) (W : LaurentPolynomial K⸨X⸩) (κ : ℕ) : K⸨X⸩ :=
+  sL ^ ((((κ : ℤ) ^ 2 - 2 * κ - (ρ - r) ^ 2) / 2)) * Xt k κ r ρ *
+    Lam uZ (W * LaurentPolynomial.T κ) * 𝓛 (Pinv κ)
+
+lemma frakT_eq_frakNwt (k : ℕ) (r ρ : ℤ) (κ : ℕ) :
+    frakT (K := K) k r ρ κ = frakNwt k r ρ 1 κ := by
+  rw [frakT, frakNwt, one_mul, ← one_mul (LaurentPolynomial.T (κ : ℤ)),
+    ← map_one LaurentPolynomial.C, Lam_CT, one_mul, uZ_neg]
+
+lemma frakMt_eq_frakNwt (k r : ℕ) (ρ : ℤ) (κ : ℕ) :
+    frakMt (K := K) k r ρ κ =
+      frakNwt k 1 ρ (psiV (((sU ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) r) κ := rfl
+
+/-- The order bound of Theorem 141 (b): the term `κ` of `𝔑_{r,ρ}[w]` has order at least
+`κ/2 − const` in `Q` (`κ − 2·const` in `s`). -/
+lemma v_frakNwt (k : ℕ) (r ρ : ℤ) (h0 : 0 ≤ ρ) (h1 : ρ ≤ k + 1) (W : LaurentPolynomial K⸨X⸩)
+    {δ : ℤ} (hW : ∀ e, Valued.v (W.coeff e) * exp (-(2 * e)) ≤ exp δ) (κ : ℕ) :
+    Valued.v (frakNwt (K := K) k r ρ W κ) ≤ exp (-(κ : ℤ) + δ) := by
+  rw [frakNwt, map_mul, map_mul]
+  calc _ ≤ exp (κ : ℤ) * exp (δ - 2 * κ) * 1 :=
+        mul_le_mul' (mul_le_mul' (v_sL_Xt k κ r ρ h0 h1) (v_Lam_T W hW κ)) (v_coe_le_one _)
+    _ = _ := by rw [mul_one, ← exp_add]; congr 1; ring
+
+lemma summable_frakNwt (k : ℕ) (r ρ : ℤ) (h0 : 0 ≤ ρ) (h1 : ρ ≤ k + 1)
+    (W : LaurentPolynomial K⸨X⸩) : Summable (frakNwt (K := K) k r ρ W) := by
+  obtain ⟨δ, hδ⟩ := exists_v_coeff_le' W
+  exact LaurentSeries.summable_of_valuation_le δ (v_frakNwt k r ρ h0 h1 W hδ)
+
+/-- **Theorem 141 (b)** (v145): the term `κ` of `𝔑_{r,ρ}` has order at least `κ/2` in `Q`, and
+the sums `𝔑_{r,ρ}`, `𝔐_ρ[w]` and `𝔑_{r,ρ}[w]` (so `𝔐³_ρ[w] = Q^{−(k+1)/2}𝔑_{k+1,ρ}[w]`)
+converge, for every Laurent polynomial `w`.
+
+Scope: in `K((s))`, `Q = s²`, over any field `K`; for every integer `r` and `0 ≤ ρ ≤ k + 1` (the
+text has `1 ≤ r ≤ k + 1`, `1 ≤ ρ ≤ k`); the order of the term `κ` of `𝔑_{r,ρ}[w]` is bounded
+below by `κ/2` minus a constant of `w` (`v_frakNwt`). `𝔐³_ρ[w]` is covered in the form
+`Q^{−(k+1)/2}𝔑_{k+1,ρ}[w]` of Lemma P118 of v144; that lemma (the identification with the form
+`frakM3` of Theorem 148, whose convergence is `summable_frakM3t` there) is not formalised.
+
+[formalises: v145 Theorem 141 (b)] -/
+theorem theorem141_b (k : ℕ) (r ρ : ℤ) (h0 : 0 ≤ ρ) (h1 : ρ ≤ k + 1) :
+    (∀ κ : ℕ, Valued.v (frakT (K := K) k r ρ κ) ≤ exp (-(κ : ℤ))) ∧
+    Summable (frakT (K := K) k r ρ) ∧
+    (∀ r' : ℕ, Summable (frakMt (K := K) k r' ρ)) ∧
+    (∀ W : LaurentPolynomial K⸨X⸩, Summable (frakNwt (K := K) k r ρ W)) := by
+  refine ⟨fun κ ↦ ?_, ?_, fun r' ↦ ?_, summable_frakNwt k r ρ h0 h1⟩
+  · have hW : ∀ e, Valued.v ((1 : LaurentPolynomial K⸨X⸩).coeff e) * exp (-(2 * e)) ≤ exp 0 := by
+      intro e
+      rcases eq_or_ne e 0 with rfl | he
+      · simp
+      · rw [show (1 : LaurentPolynomial K⸨X⸩) = AddMonoidAlgebra.single 0 1 from rfl,
+          AddMonoidAlgebra.coeff_single, Finsupp.single_eq_of_ne he, map_zero, zero_mul]
+        exact zero_le
+    simpa [frakT_eq_frakNwt] using v_frakNwt k r ρ h0 h1 1 hW κ
+  · simpa only [funext (frakT_eq_frakNwt (K := K) k r ρ)] using summable_frakNwt k r ρ h0 h1 1
+  · have := summable_frakNwt (K := K) k 1 ρ h0 h1 (psiV (((sU ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) r')
+    exact this
+
 end MockTheta.V152

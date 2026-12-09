@@ -1073,7 +1073,8 @@
    "label": "141",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved"
    },
    "decls": [
     {
@@ -1083,6 +1084,14 @@
      "file": "lean/MockTheta/Theorem141.lean",
      "line": 434,
      "scope": "**Theorem 141 (a)** (v145): the exponent of a term and the summability of the rules."
+    },
+    {
+     "name": "MockTheta.V152.theorem141_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem141.lean",
+     "line": 592,
+     "scope": "**Theorem 141 (b)** (v145): the term `κ` of `𝔑_{r,ρ}` has order at least `κ/2` in `Q`, and the sums `𝔑_{r,ρ}`, `𝔐_ρ[w]` and `𝔑_{r,ρ}[w]` (so `𝔐³_ρ[w] = Q^{−(k+1)/2}𝔑_{k+1,ρ}[w]`) converge, for every Laurent polynomial `w`."
     }
    ]
   },
