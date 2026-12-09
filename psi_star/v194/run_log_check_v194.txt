@@ -1,0 +1,7 @@
+   [ok] Theorem 204 (identity (VII)): J + K = psi(r) (r^2; r^4)_inf O(r) as integer power series to r^1500
+   [ok] 1/(-Q; Q)_m for every integer m: = 1/prod for m >= 0, = 2 Q^{-n(n+1)/2}(-Q; Q)_n for m = -n-1
+   [ok] the two halves: J + K = sum_{m in Z} r^m Q^{m^2}/(-Q; Q)_m at r = 0.35 + 0.3i
+   [ok] Lemma P201 at three complex pairs (z, Q), z far from 1 included  (max rel. difference 1.1e-40)
+   [ok] 1/(-Q; Q)_inf = (Q; Q^2)_inf; Euler's expansion 1/(-Q; Q)_m = (Q; Q^2)_inf sum_k Q^{k(k+1)/2 + mk}/(Q; Q)_k for m = -3 ... 3
+   [ok] theta(r) = psi(r) and theta(rQ) = psi(r)/r at Q = r^2
+all checks passed: True  (6 checks, 20 s)

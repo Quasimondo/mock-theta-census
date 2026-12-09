@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 8b2e338 (forty-eight results).
+Reviewed 8 Dec 2026 against `lean/` at commit 76e2030 (forty-nine results).
 
 ## For the Lean instance: requests and conventions
 
@@ -390,3 +390,11 @@ None at the moment.
 - **Statement:** for 0 ≤ j ≤ k and 1 ≤ ℓ ≤ k (that is α = P − 2j, β odd with 1 ≤ β ≤ P − 2): 2·Q^{j/2}·𝒩⁻_{(α,β)} = Σ_{a,b≥0} Q^{ab+n/2}(b_β(n + j) − b_β(n − j − 2)), n = a + b + 1. As in v150, for every k.
 - **Scope:** power series in s over a field with 2 ≠ 0. Remark 3 of v150 (the quadratic form) is not a statement.
 - **Verdict:** matches. This is the folding step of Theorem 145 for every k; with Theorem 144 it is the formal base of the k = 2 proof and of v151–v153.
+
+## v151 Lemma P135
+
+- **Lean:** `MockTheta.RS.lemmaP135_ii` (part "ii"), `lean/MockTheta/LemmaP135.lean`; status partial.
+- **Definitions:** μ_{N,κ} = CT[Θ·z^N·H_κ] (`μ`), with Θ, H_κ and CT as in the entries on v149; [κ; (κ + t)/2] (`gb`, zero unless κ + t is even and |t| ≤ κ), 1/(Q)_κ (`Pinv`). As in v151.
+- **Statement:** (ii) whole: μ_{N,κ} = 0 unless N ≡ κ mod 2 and |N| ≥ κ; μ_{±κ,κ} = (Q)_κ for κ ≥ 1; μ_{0,0} = 2; μ_{−N,κ} = μ_{N,κ}; and Σ_{κ≤|N|} [κ; (κ + t)/2]·μ_{N,κ}/(Q)_κ = δ_{t,N} + δ_{t,−N} for all integers N, t (the sum written over κ ≤ |N|, where v151 notes it is finite).
+- **Scope:** over a field with 2 ≠ 0 (used only for the sum). Not formalised: (i) (the polynomials Y_κ) and (iii) (the coefficients of G_{r,ρ}).
+- **Verdict:** matches in part, as stated in `lean-status.json`.

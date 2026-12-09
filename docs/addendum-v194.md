@@ -2,7 +2,7 @@
 
 Session of 9 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v193.md`. Task: the oldest identity of the project that was exact numerically and had no proof, (VII) of v8, listed as open in every summary since.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 9 Dec 2026, `psi_star/v194/check_v194.py`, own code from the text and the definitions of v8; nothing from `seven.py`; 20 seconds; 6 checks). **Theorem 204**: (VII) as an identity of integer power series in r up to r¹⁵⁰⁰ (𝒥, 𝒦 from their definitions in v8, ψ(r)(r²; r⁴)_∞𝒪(r) from the product and the series), and the two halves of the bilateral sum Σ_{m∈ℤ} r^mQ^{m²}/(−Q; Q)_m at a complex r. **Lemma P201** at three complex pairs (z, Q), with z far from 1 and Q in different directions (relative differences below 2·10⁻⁴⁰); the convention 1/(−Q; Q)_m for negative m; 1/(−Q; Q)_∞ = (Q; Q²)_∞ and Euler's expansion for m = −3, …, 3; ϑ(r) = ψ(r), ϑ(rQ) = ψ(r)/r. The proof was read: the exponent m² + mk + k(k + 1)/2 = m²/2 + (m + k)²/2 + k/2 (absolute convergence, so the exchange is allowed), the shift ϑ(xQ^{2j}) = Q^{−j²}x^{−j}ϑ(x) and the two exponents j² + j and (j + 1)², the triangular numbers m(2m + 1) and (2m + 1)(m + 1). No gap found. No slips of my own.
 
 Labels: **proved** (a complete argument is written here), **classical**.
 

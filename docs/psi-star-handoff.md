@@ -1446,7 +1446,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - NOT done: V_e0(e(-1/N)) ~ -+N/2 (poles near r = N/2, alternating sum of 1/(j+1/2) = pi; needs a bound for sums with quadratic phase); sum_{i<M} P(i) ~ N/sqrt2 (no formula known). So the constants of M69 (+-2/3 e^{i pi/4}, -+2 e^{i pi/4}) are still numerical.
 - Pitfall: the finite sums at N ~ 1000 need 0.2 N more digits (terms e^{0.16 N}).
 - Literature not consulted: Lawrence-Zagier 1999 (quantum modularity of false theta functions; from memory).
-**v194 (9 Dec 2026): identity (VII) of v8 proved (Lemma P201, Theorem 204).** `docs/addendum-v194.md`, `psi_star/v194/seven.py` (1 s, 3 checks). Not yet checked by the second instance. Not in the consolidated document.
+**v194 (9 Dec 2026): identity (VII) of v8 proved (Lemma P201, Theorem 204).** `docs/addendum-v194.md`, `psi_star/v194/seven.py` (1 s, 3 checks). Checked by the second instance (`check_v194.py`; no gap). Not in the consolidated document.
 - Theorem 204: J(r) + K(r) = psi(r) (r^2;r^4)_inf O(r), O = sum r^{m(m+1)/2}/(r^2;r^2)_m = the series of the odd-even partitions. Open since v8.
 - P201: sum_{m in Z} z^m Q^{m^2}/(-Q;Q)_m = (Q;Q^2)_inf [theta(z) sum_j Q^{j^2+j} z^{-j}/(Q)_{2j} + theta(zQ) sum_j Q^{(j+1)^2} z^{-j}/(Q)_{2j+1}], theta(x) = sum Q^{m^2} x^m.
 - Proof: 1/(-Q;Q)_m = (Q;Q^2)_inf sum_k Q^{k(k+1)/2+mk}/(Q)_k for EVERY integer m (Euler for (-x;Q)_inf, entire in x); exchange; theta(x Q^{2j}) = Q^{-j^2} x^{-j} theta(x); at z = r: theta(r) = psi(r), theta(rQ) = psi(r)/r (triangular numbers).

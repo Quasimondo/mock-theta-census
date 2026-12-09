@@ -8,3 +8,4 @@ Script of `docs/addendum-v194.md`: identity (VII) of v8, 𝒥(r) + 𝒦(r) = ψ(
 - `run_log.txt`: ends with `all checks passed: True` (3 checks).
 
 The script checks numbers; the proof is in the addendum.
+- `check_v194.py`, `run_log_check_v194.txt`: the independent check by the second instance (Claude Opus; own code; 20 seconds). (VII) exactly to r¹⁵⁰⁰, Lemma P201 at three complex pairs (z, Q), the steps of the proof.
