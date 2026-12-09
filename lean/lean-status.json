@@ -1337,7 +1337,9 @@
    "label": "P135",
    "status": "partial",
    "parts": {
-    "ii": "proved"
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved"
    },
    "decls": [
     {
@@ -1345,8 +1347,24 @@
      "part": "ii",
      "status": "proved",
      "file": "lean/MockTheta/LemmaP135.lean",
-     "line": 289,
+     "line": 293,
      "scope": "**Lemma P135 (ii)** (v151). The moments `μ_{N,κ} = CT[Θ·z^N·H_κ]` vanish unless `N ≡ κ mod 2` and `|N| ≥ κ`, `μ_{±κ,κ} = (Q)_κ` for `κ ≥ 1`, `μ_{0,0} = 2`, `μ_{−N,κ} = μ_{N,κ}`, and for all integers `N`, `t` `Σ_κ [κ; (κ + t)/2]·μ_{N,κ}/(Q)_κ = δ_{t,N} + δ_{t,−N}`."
+    },
+    {
+     "name": "MockTheta.RS.lemmaP135_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP135.lean",
+     "line": 433,
+     "scope": "**Lemma P135 (iii)** (v151). For every integer `N`, `Σ_κ Y_κ(r, ρ)·μ_{N,κ}/(Q)_κ` is the coefficient of `z^N` in `G_{r,ρ}(z)`, and `G_{r,ρ}(1/z) = G_{r,ρ}(z)`."
+    },
+    {
+     "name": "MockTheta.RS.lemmaP135_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP135.lean",
+     "line": 605,
+     "scope": "**Lemma P135 (i)** (v151). `Q^{(κ² − (ρ−r)²)/4}·X̃_κ(r, ρ) = Y_κ(r, ρ)`, a polynomial in `Q` with integer coefficients."
     }
    ]
   }
