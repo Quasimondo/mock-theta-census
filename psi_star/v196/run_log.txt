@@ -1,0 +1,36 @@
+ok   0a Lemma P208: sum_{N>k} Q^((k+1)N)(Q^(N+1))_inf = Q^(k(k+1)) sum_{n>=k} Q^(n+1)(Q)_n[n;k], k<=8   
+ok   0b Theorem 206 (a): sum_N (Q^(N+1))_inf sum_{m<=N} x^(m-1) Q^(m(2N+1-m)/2) = sum_n Q^(n+1)(Q)_n(-xQ)_n at x=1,-1,2,-3   
+ok   0c Theorem 206 (b): sum_N (Q^(N+1))_inf sum_{a<=N} x^(a-1) Q^(a(N+1-a)) = sum_n Q^(n+1)(Q)_n H_n(x) at x=1,-1,2, below Q^120   
+ok   0d (given Theorem 103 of v96) P_1 = -(1/2) sum_n Q^(n+1)(Q)_n sum_k [n;k]: against the cone sum below Q^300   
+ok   0e sigma(Q) = (Q)_inf + 2 sum_n Q^(2n+1)(Q)_(2n)   
+ok   1  Lemma P209 (i): A_j = (1+Q^(-j-2)) A_(j+2) - 2 for -13<=j<=4 (script A, from the definition), below Q^270   
+ok   2  A_0 = 2C(Q^2) = -sigma*(Q^2) (Theorem 205 of v195 in base Q^2)   
+ok   3  Theorem 206 (c): A_(-1) = -sigma(-Q)   
+ok   3' sigma(Q) = sum_N (Q^(2N+2);Q^2)_inf (-1)^(N-1) Q^(N^2) sum_{|j|<N} (-1)^j Q^(-j^2)  (N=0: 1)   
+ok   4  Lemma P209 (ii): A_(-2kappa-1) + 2kappa + 1 - 2D(Q^2) = O(Q^(2kappa)), kappa=1..6   orders [3, 5, 7, 9, 11, 13]
+ok   5  Corollary 57 (b), tails form: (-Q;Q^2)_inf A_(-1) = 2D(Q^2) - 1 + 2 sum_i[(-Q^(2i+1);Q^2)_inf - 1]   
+ok   6  Corollary 57 (b): Ramanujan's identity (its form in Andrews 1986 quoted from memory): sum_n[(-Q)_inf - 1/(Q;Q^2)_(n+1)] = (-Q)_inf(-1/2+D(Q^2)) + sigma/2   
+ok   6' the chain z = -Q^j, first half of the window: at z=-1: 2U(-1;Q^2) (Theorem 206 (a), x=-1, base Q^2); at z=-Q^(-2): 2; at z=-Q^(-1): sigma(Q)   
+ok   8  Observation M78, k=1 l=1: rule(F_2) = -1/2 N^-_(2,1) for (p,p')=(4,3), below Q^300   72 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=1 l=1: rule(F_4) = + N^-_(0,1) for (p,p')=(4,3), below Q^300   148 nonzero coefficients; truncation of the tuples safe: True
+ok   7  Corollary 57 (a): the lattice values from the recurrence agree with the double sums, -13<=j<=0, below Q^200   
+ok   8  Observation M78, k=2 l=1: rule(F_2) = -1/2 N^-_(4,3) for (p,p')=(6,5), below Q^200   105 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=2 l=1: rule(F_4) = + N^-_(0,3) for (p,p')=(6,5), below Q^200   62 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=2 l=2: rule(F_2) = -1/2 N^-_(4,1) for (p,p')=(6,5), below Q^200   99 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=2 l=2: rule(F_4) = + N^-_(0,1) for (p,p')=(6,5), below Q^200   68 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=3 l=1: rule(F_2) = -1/2 N^-_(6,5) for (p,p')=(8,7), below Q^90   38 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=3 l=1: rule(F_4) = + N^-_(0,5) for (p,p')=(8,7), below Q^90   40 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=3 l=2: rule(F_2) = -1/2 N^-_(6,3) for (p,p')=(8,7), below Q^90   42 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=3 l=2: rule(F_4) = + N^-_(0,3) for (p,p')=(8,7), below Q^90   41 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=3 l=3: rule(F_2) = -1/2 N^-_(6,1) for (p,p')=(8,7), below Q^90   42 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=3 l=3: rule(F_4) = + N^-_(0,1) for (p,p')=(8,7), below Q^90   38 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=4 l=1: rule(F_2) = -1/2 N^-_(8,7) for (p,p')=(10,9), below Q^60   30 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=4 l=1: rule(F_4) = + N^-_(0,7) for (p,p')=(10,9), below Q^60   20 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=4 l=2: rule(F_2) = -1/2 N^-_(8,5) for (p,p')=(10,9), below Q^60   30 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=4 l=2: rule(F_4) = + N^-_(0,5) for (p,p')=(10,9), below Q^60   21 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=4 l=3: rule(F_2) = -1/2 N^-_(8,3) for (p,p')=(10,9), below Q^60   18 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=4 l=3: rule(F_4) = + N^-_(0,3) for (p,p')=(10,9), below Q^60   16 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=4 l=4: rule(F_2) = -1/2 N^-_(8,1) for (p,p')=(10,9), below Q^60   20 nonzero coefficients; truncation of the tuples safe: True
+ok   8  Observation M78, k=4 l=4: rule(F_4) = + N^-_(0,1) for (p,p')=(10,9), below Q^60   19 nonzero coefficients; truncation of the tuples safe: True
+time 19 s
+all checks passed: True

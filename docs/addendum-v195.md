@@ -163,7 +163,7 @@ Given Theorem 103 (A′₀ = −2P₁, A′₋₁ = −2P₃): H·P₁ + G·P₃
 
 1. **Why this was not found before.** v101 left M12 as an observation; what I tried first here looked for a term-by-term identity or a refinement by a variable (item 4). The identity is not termwise in any index tried. What works is to stop looking at the double sum alone: it is the value at one point of a family with a first-order recurrence, and such a value is fixed by one limit.
 2. **Class.** Theorem 205 is an identity of formal power series (class A in the sense of `lean/PLAN.md`); Lemma P204 and the proof of (a) use limits of coefficients, with the explicit error terms given.
-3. **Other first-order cases.** The same should apply wherever the series at 1/q has a first-order equation in z: the companions of σ in Q(√2) and Q(√3) (Corson, Favero, Liesinger and Zubairy; Lovejoy), and F₂, F₄ of Bringmann, Lovejoy and Rolen for k = 1. Not tried.
+3. **Other first-order cases.** The same should apply wherever the series at 1/q has a first-order equation in z: the companions of σ in Q(√2) and Q(√3) (Corson, Favero, Liesinger and Zubairy; Lovejoy; not tried), and F₂, F₄ of Bringmann, Lovejoy and Rolen for k = 1 (done in v196, which also has a second proof of Theorem 205 (b) in five lines, by Lemma P208 there, and the same identity with a variable x).
 4. **What did not work.**
 
 | what was tried | test and outcome | what it means |
@@ -179,7 +179,7 @@ Given Theorem 103 (A′₀ = −2P₁, A′₋₁ = −2P₃): H·P₁ + G·P₃
 1. The check by the second instance.
 2. Theorem 103 directly: the two points of §5.
 3. Whether Theorem 205 (b) is in the literature. Corollary 55 (a) is; the double sum I have not seen. Not searched beyond one query.
-4. The other first-order cases of Remark 3.
+4. The other first-order cases of Remark 3 (F₂, F₄: v196; the fields Q(√2), Q(√3): open).
 
 ## Scripts
 

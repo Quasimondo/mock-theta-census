@@ -1462,7 +1462,17 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - **Theorem 103 directly: NOT done.** Second-order recurrence, two constants, the limit gives one relation; the recessive solution (order κ²/2) is invisible in limits. Needed: (1) Corollary 56 for the cone sums (from the constant terms ỹ_κ of Theorem 144 of v149, κ → ∞), (2) one more relation. The step that closed σ\* (Lemma P206) needs a convergent series with a first-order q-difference equation for the cone sum; none is known for P₁.
 - Tried without success, with tests (addendum §7): refinement of Theorem 103 by x^{a−b} (coefficient of x⁰ is sparse and not 0: 2(Q − Q³ − Q⁵ + Q⁹ + Q²³ − …), the others not sparse); termwise in n; uniqueness in the three-term relation (two conditions needed); a one-monomial weight for σ\*; a parameter a in the last step (uses (−Q)∞(Q;Q²)∞ = 1, no family).
 - Open: check by the second instance; the other first-order cases (the companions of σ in Q(√2), Q(√3); F₂, F₄ for k = 1); whether Theorem 205 (b) is in the literature.
-- Next free numbers: addendum v196, Theorem 206, Lemma P208, Observation M78, Corollary 57.
+- (numbers of v196 used: Theorem 206, Lemmas P208, P209, Observation M78, Corollary 57.)
+
+**v196 (9 Dec 2026): the window sums are q-hypergeometric; the rule for the second family F₂, F₄.** `docs/addendum-v196.md`, `psi_star/v196/rule2.py` (34 checks, 20 s).
+- **Lemma P208 (the tool):** Σ_{N>k}Q^{(k+1)N}(Q^{N+1})∞ = Q^{k(k+1)}Σ_{n≥k}Q^{n+1}(Q)_n[n;k]; so Σ_{N≥1}(Q^{N+1})∞Σ_{m≤N}c_mQ^{mN} = Σ_nQ^{n+1}(Q)_nΣ_k c_{k+1}Q^{k(k+1)}[n;k]. Proof: Euler on the left, q-binomial on the right, both are one single sum.
+- Theorem 206: (a) Σ_N(Q^{N+1})∞Σ_{m≤N}x^{m−1}Q^{m(2N+1−m)/2} = ΣQ^{n+1}(Q)_n(−xQ)_n (x = 1: M12 in five lines; x = −1: ΣQ^{n+1}(Q)_n² = U(−1;Q)); (b) the k = 1 double sum with x^{a−1} is ΣQ^{n+1}(Q)_nh_n(x), Rogers–Szegő; 𝔐 = ΣQ^{n+1}(Q)_nΣ_k[n;k]; (c) 𝒜₋₁ = −σ(−Q).
+- Lattice at all integers, base Q²: 𝒜_j = Σ_N(Q^{2N+2};Q²)∞Ω′(2N+j), V_j = ½Q^{−j}𝒜_j; 𝒜_j = (1+Q^{−j−2})𝒜_{j+2} − 2; 𝒜₀ = −σ\*(Q²), 𝒜₋₁ = −σ(−Q); closed forms for all j ≤ 0 (Corollary 57); the limit of the odd chain proves Ramanujan's sum of tails for σ (Andrews 1986).
+- **Observation M78:** rule(F₂(k,ℓ)) = −½𝒩⁻_{(2k,β)}, rule(F₄(k,ℓ)) = 𝒩⁻_{(0,β)}, (p,p′) = (2k+2,2k+1), β = 2k+1−2ℓ, k ≤ 4, all ℓ (Q³⁰⁰, Q²⁰⁰, Q⁹⁰, Q⁶⁰). Rule = v101's formulas with V_j for u_j; F₄ = 2Σ(q²;q²)_{n−1}(−q)ⁿH_n(k,ℓ;1;q) (Opus's corrected definition), which at 1/Q is −2Q^{−n²}(Q²;Q²)_{n−1}: no alternating sign.
+- Pitfalls met: F₄ without the (−q)ⁿ gives garbage; for alternating windows take the FIRST half (full window is 0), and for negative windows the half next to n = −1; the step of P206 does not work for σ (one lattice only), P208 replaces it.
+- Theorem 103 directly: still open. Now it reads Σ_{a,b≥0}Q^{ab+n/2}θ_n = −Σ_nQ^{n+1}(Q)_nh_n(1). Not term by term in x (coefficient of x⁰ differs).
+- Open: proof of M78 for k ≥ 2 (first family: v144–v151); "𝒩⁻ is the negative half" for the second family (first family: Lemma P74 of v95); P208 applied to the lattice values of k = 1 and to the rule sums of k ≥ 2; literature for Theorem 206.
+- Next free numbers: addendum v197, Theorem 207, Lemma P210, Observation M79, Corollary 58.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
