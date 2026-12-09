@@ -528,8 +528,8 @@ Scope: in `K((s))`, `K` a field with `2 ≠ 0`, `Q = s²`. `𝔐_ρ[ψ_r]` is `f
 over `κ` with `u_{−κ}` replaced by `Σ_i ψ̃_{r,i}·u_{−κ−i}`, where `ψ̃_r` is `ψ_r` of Lemma P104
 (v128) at `q = 1/Q` (`psiV`) and the lattice values `u_j` of positive index come from the
 three-term relation (`uZ`); the sum converges (`hasSum_frakMt`). `𝒩⁻` is `NminusG` (v151), the
-polynomial is `γ (r − ℓ)`. The identification `rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r]` (Corollary 21
-(a) of v144) is not formalised, so the statement about `rule(B_α)` follows only given it.
+polynomial is `γ (r − ℓ)`. With the identification `rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r]`
+(Corollary 21 (a) of v144, `corollary21_a_B`) it gives `rule(B_α)`: `observationM15`.
 Proof as in the text: Lemma P139 (iii) splits each term; the first part is
 `Q^{−(r−1)/2}·𝔑_{r,ρ}` through Lemma P135 (iii) with `(z⁻¹ − z)·U_{r−1}(z) = z^{−r} − z^r`, and
 Theorem 146 (v151) sums it; in the second only `m = r − ℓ` survives, by Lemma P136.

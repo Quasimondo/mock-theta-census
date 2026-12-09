@@ -374,9 +374,9 @@ v144 over `κ = λ + 1` with `Σ_i φ̃_{α,i}Q^{1−i}u_{1−κ−i}` written a
 `φ̃_α` is `φ_α` of Lemma P104 (v128) at `q = 1/Q` (`phiV`) and the lattice values `u_j` of
 positive index come from the three-term relation (`uZ`); each sum over `λ` converges
 (`summable_frakM3t`). `𝒩⁻` is `NminusG` (v151); `d` is the natural number `ℓ + n − k` (the sum is
-empty for `d ≤ 1`, as in the text). The identification
-`rule(A_α) = −s·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]` (Corollary 21 (a) of v144) is not formalised, so the
-statement about `rule(A_α)` follows only given it. The theorem is stated for `k ≥ 1`; the text
+empty for `d ≤ 1`, as in the text). With the identification
+`rule(A_α) = −s·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]` (Corollary 21 (a) of v144, `corollary21_a`) it gives
+`rule(A_α)`: `observationM15`. The theorem is stated for `k ≥ 1`; the text
 has `k ≥ 2`. Proof as in the text: the term `λ` is `s^{−ρ}Y_λ(1, ρ′)/(Q)_λ·Λ[m_j·τ″H_λ]`
 (Lemma P135 (i)), Lemma P140 (ii) splits it, Lemma P142 sums over `λ` and `ρ`, Lemma P143 (ii) to
 (iv) fold the double sums (`Salt_eq`: the pairs `a`, `P − a`), Lemma P144 gives the constants.

@@ -885,6 +885,24 @@
    ]
   },
   {
+   "id": "Observation M15",
+   "v": 105,
+   "kind": "Observation",
+   "label": "M15",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.observationM15",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary28.lean",
+     "line": 51,
+     "scope": "**Observation M15** (v105), for every `k ≥ 2`: for `1 ≤ ℓ ≤ k` and every odd `1 ≤ α ≤ 2k + 1` (`β = 2k + 1 − 2ℓ`), `rule(B_α) = −𝒩⁻_{(α,β)} + Σ_{i=0}^{e} Q^{i(e−i)}` (`α = 2k + 3 − 2r`, `e = r − ℓ − 1`) and `rule(A_α) = 𝒩⁻_{(α,β)} − Σ_{i=1}^{d−1} Q^{i(d−i)}` (`α = 2n + 1`, `d = ℓ + n − k`)."
+    }
+   ]
+  },
+  {
    "id": "Theorem 113",
    "v": 105,
    "kind": "Theorem",
@@ -1161,6 +1179,26 @@
      "file": "lean/MockTheta/M29.lean",
      "line": 677,
      "scope": "**Corollary 21 (a)** (v144): for every component the rule collapses with the matrix `C`: `rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r]` and `rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]`."
+    }
+   ]
+  },
+  {
+   "id": "Observation M30",
+   "v": 144,
+   "kind": "Observation",
+   "label": "M30",
+   "status": "partial",
+   "parts": {
+    "a, b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.corollary28",
+     "part": "a, b",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary28.lean",
+     "line": 80,
+     "scope": "**Corollary 28** (v153). For every `k ≥ 2`, Observation M15 of v105 holds for all `2k(k+1)` series `A_α(k, ℓ)`, `B_α(k, ℓ)`, and Observation M30 (a), (b) of v144 holds for every component: (a) `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(2k+3−2r, β)}` for `1 ≤ r ≤ k + 1`; (b) the collapsed forms `Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r]` and `−Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]` are the right sides of Observation M15."
     }
    ]
   },
@@ -1855,6 +1893,24 @@
      "file": "lean/MockTheta/Theorem147.lean",
      "line": 538,
      "scope": "**Theorem 147** (v152). For `k ≥ 1`, `1 ≤ ℓ ≤ k` and `1 ≤ r ≤ k + 1` (`α = 2k + 3 − 2r`, `β = 2k + 1 − 2ℓ`, `e = r − ℓ − 1`): `Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] = −𝒩⁻_{(α,β)} + Σ_{i=0}^{e} Q^{i(e−i)}`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 28",
+   "v": 153,
+   "kind": "Corollary",
+   "label": "28",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.corollary28",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary28.lean",
+     "line": 80,
+     "scope": "**Corollary 28** (v153). For every `k ≥ 2`, Observation M15 of v105 holds for all `2k(k+1)` series `A_α(k, ℓ)`, `B_α(k, ℓ)`, and Observation M30 (a), (b) of v144 holds for every component: (a) `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(2k+3−2r, β)}` for `1 ≤ r ≤ k + 1`; (b) the collapsed forms `Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r]` and `−Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]` are the right sides of Observation M15."
     }
    ]
   },
