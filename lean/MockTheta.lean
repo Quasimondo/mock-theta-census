@@ -41,6 +41,7 @@ public import MockTheta.LemmaP137
 public import MockTheta.LemmaP138
 public import MockTheta.LemmaP139
 public import MockTheta.Theorem147
+public import MockTheta.LemmaP140
 public import MockTheta.ForMathlib.GaussAlternating
 public import MockTheta.ForMathlib.ValuedStrong
 public import MockTheta.ForMathlib.PowerSeriesHasSum

@@ -242,6 +242,9 @@ lemma Pφ_succ {q x : F} (hq : q ≠ 0) (hx : x ≠ 0) (r : ℕ) :
 lemma Aφ_eq_zero (q : F) {i r : ℕ} (h : i ≤ r) : Aφ q i r = 0 := by
   unfold Aφ; rw [qChoose_eq_zero_of_lt (by omega), mul_zero]
 
+lemma Aφ_one_zero (q : F) : Aφ q 1 0 = 1 := by
+  unfold Aφ; norm_num [qChoose_self]
+
 lemma Aφ_rec0 {q : F} (hq : q ≠ 0) (i : ℕ) :
     Aφ q (i + 2) 0 = 1 + (q ^ (0 + 1) + q ^ (-(((0 : ℕ) : ℤ) + 1))) * Aφ q (i + 1) 0 -
       1 * Aφ q i 0 := by

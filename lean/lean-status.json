@@ -900,7 +900,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/LemmaP104.lean",
-     "line": 402,
+     "line": 405,
      "scope": "**Theorem 113** (v105) with the weights of Lemma P104: `A_{2a+1}` and `B_{p−2m}` with `φ_{2a+1}`, `ψ_m` in closed form are the Hecke-type double sums, with no hypothesis on the weights."
     },
     {
@@ -1053,7 +1053,7 @@
      "part": "ψ_m",
      "status": "proved",
      "file": "lean/MockTheta/LemmaP104.lean",
-     "line": 349,
+     "line": 352,
      "scope": "**Lemma P104** (v128), `ψ_m`: `ψ_m(x) = Σ_{r<m} q^{−r(m−1−r)}[m + r; 2r + 1]x^{−r}(qx)_r` has `𝒯₂ψ_m = x^{1−m}(1 − q^mx^{2m})/(1 − qx²)` at every `x = qⁿ`."
     },
     {
@@ -1061,7 +1061,7 @@
      "part": "φ_α",
      "status": "proved",
      "file": "lean/MockTheta/LemmaP104.lean",
-     "line": 375,
+     "line": 378,
      "scope": "**Lemma P104** (v128), `φ_α`: `φ_{2a+1}(x) = x + Σ_{r<a} q^{−(r+1)(a−1−r)} [a + r + 1; 2r + 2]x^{−r}(x)_{r+1}` (`φ₁ = x`, `φ_{2j+3}` with `a = j + 1`) has `𝒯₁φ = x^{1−a}(1 + x^{2a+1})/(1 + x)` at every `x = qⁿ`, `n ≥ 1`."
     }
    ]
@@ -1530,6 +1530,35 @@
      "file": "lean/MockTheta/Theorem147.lean",
      "line": 331,
      "scope": "**Lemma P139** (v152), the three parts together, in `K((s))` with `Q = s²`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P140",
+   "v": 152,
+   "kind": "Lemma",
+   "label": "P140",
+   "status": "partial",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.lemmaP140_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP140.lean",
+     "line": 158,
+     "scope": "**Lemma P140 (i)** (v152). For `j ≥ 0`: `m_j(x′) = (x′⁻¹ + x′)·m_{j−1}(x′) + (1 − x′)·m_{j−1}(x′/Q) − m_{j−2}(x′)`, with `m₋₂ = m₋₁ = 1` and `m₀ = 1/x′`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP140_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP140.lean",
+     "line": 344,
+     "scope": "**Lemma P140 (ii)** (v152). For every solution `v` of the three-term relation, every `j ≥ −1` and every `f` in `Sym`: `Λ_v[m_j·τ″f] = M″_v[(U_{j+1} − U_j)·f] + Σ_{i=−1}^{j−1} m_i(x′ = 1/Q)·Σ(U_{j−1−i}·f)`."
     }
    ]
   },
