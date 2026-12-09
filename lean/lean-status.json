@@ -1089,27 +1089,26 @@
    "v": 143,
    "kind": "Lemma",
    "label": "P116",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "b": "proved",
-    "c": "proved",
-    "d": "proved"
+    "c": "proved"
    },
    "decls": [
     {
-     "name": "MockTheta.Paths.XX_top",
-     "part": "d",
+     "name": "MockTheta.Paths.lemmaP116",
+     "part": null,
      "status": "proved",
-     "file": "lean/MockTheta/LemmaP118.lean",
-     "line": 45,
-     "scope": "**Lemma P116 (d)** of v143: `X_L(k, s) = Q^{(L−k+s)/2}·X_L(1, k + 1 − s)` for `1 ≤ s ≤ k`."
+     "file": "lean/MockTheta/LemmaP116.lean",
+     "line": 127,
+     "scope": "**Lemma P116** (v143), at `Q = t²`: for all integers `r, s` and every `L`, (a) `X_L(−r, −s) = X_L(r, s)`, `X_L(r, −s) = −Q^{−rs}X_L(r, s)`, `X_L(0, s) = 0`, `X_L(r, 0) = 0`, `X_L(r, k + 1) = 0`; (b) `X_L(r, s) = X_{L−1}(k − r, k + 1 − s) + Q^{(L−r+s)/2}X_{L−1}(r − 1, s)` for `L ≥ 1`; (c) `X₀(r, s) = δ_{rs}` for `1 ≤ r, s ≤ k`; (d) for `L ≥ 1`, `X_L(1, s) = X_{L−1}(k − 1, k + 1 − s)` and `X_L(k, s) = Q^{(L−k+s)/2}X_{L−1}(k − 1, s) = Q^{(L−k+s)/2}X_L(1, k + 1 − s)` (the last for `1 ≤ s ≤ k`); (e) for `k = 2`, `X_L(1, s) = 1` and `X_L(2, s) = Q^{(L−2+s)/2}` for `s = 1, 2` and `L` of the right parity."
     },
     {
      "name": "MockTheta.Paths.XX_succ",
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/LemmaP120.lean",
-     "line": 181,
+     "line": 182,
      "scope": "**Lemma P116 (b)** of v143: `X_L(r, ρ) = X_{L−1}(k − r, k + 1 − ρ) + Q^{(L−r+ρ)/2}X_{L−1}(r − 1, ρ)` (here at `L + 1`)."
     },
     {
@@ -1117,7 +1116,7 @@
      "part": "c",
      "status": "proved",
      "file": "lean/MockTheta/LemmaP120.lean",
-     "line": 224,
+     "line": 225,
      "scope": "**Lemma P116 (c)** of v143: `X₀(r, ρ) = δ_{r,ρ}` for `1 ≤ r, ρ ≤ k`."
     }
    ]
@@ -1159,7 +1158,7 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/Corollary23.lean",
-     "line": 215,
+     "line": 230,
      "scope": "**Observation M29 (b)** (v143), **Theorem 143 (b)** of v146 for `F₃`, in the text's form: `(−1)^{s+1}(Q)_s(Q)_{κ−1}·T³_ℓ[s, κ] = Σ_ρ Q^{E}·X_s(ℓ, ρ)·X̃_{κ−1}(1, k + 1 − ρ)` for `κ ≥ 1`, `E = (s² + κ² − 6κ + ℓ² + 2ℓ − 2ℓρ + 2(k − 1)ρ − k² + 1)/4`."
     },
     {
@@ -1233,7 +1232,7 @@
      "part": "the identity for X_L of k+1 and s",
      "status": "proved",
      "file": "lean/MockTheta/LemmaP118.lean",
-     "line": 71,
+     "line": 70,
      "scope": "**Lemma P118** (v144), the identity of the finitized characters: for `L ≥ 1` and `1 ≤ s ≤ k`, `X_L(k + 1, s) = −Q^{s−k−1}(1 − Q^L)·X_{L−1}(1, k + 1 − s)`."
     }
    ]
@@ -1321,7 +1320,7 @@
      "part": "a, R³_k,ℓ and the rows B_2k+1, A₃, A₁",
      "status": "proved",
      "file": "lean/MockTheta/Corollary23.lean",
-     "line": 254,
+     "line": 269,
      "scope": "**Corollary 23 (a)** (v146), the parts for `R^{(3)}_{k,ℓ}` and the rows `B_{2k+1}`, `A₃`, `A₁`: `R^{(3)}_{k,ℓ} = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ`, `rule(B_{2k+1}) = Σ_ρ C_{ℓ,ρ}·𝔑_{1,ρ}`, `rule(A₃) = −Q^{(1−k)/2}·Σ_ρ C_{ℓ,ρ}·𝔑_{k,ρ}` and `rule(A₁) = −Q^{−k/2}·Σ_ρ C_{ℓ,ρ}·𝔑_{k+1,ρ}`."
     },
     {
@@ -1347,7 +1346,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/LemmaP120.lean",
-     "line": 376,
+     "line": 377,
      "scope": "**Lemma P120** (v146): `Y_L(r, ρ) = Q^{(r−ρ)(r−ρ+1)/4}·X_L(r, ρ)`, the sum over the paths of `L` steps in `[1, k]` from `ρ` to `r` with the tail `U` and the straight vertices as weight."
     }
    ]
@@ -1410,7 +1409,7 @@
      "part": "b, F₃",
      "status": "proved",
      "file": "lean/MockTheta/Corollary23.lean",
-     "line": 215,
+     "line": 230,
      "scope": "**Observation M29 (b)** (v143), **Theorem 143 (b)** of v146 for `F₃`, in the text's form: `(−1)^{s+1}(Q)_s(Q)_{κ−1}·T³_ℓ[s, κ] = Σ_ρ Q^{E}·X_s(ℓ, ρ)·X̃_{κ−1}(1, k + 1 − ρ)` for `κ ≥ 1`, `E = (s² + κ² − 6κ + ℓ² + 2ℓ − 2ℓρ + 2(k − 1)ρ − k² + 1)/4`."
     },
     {

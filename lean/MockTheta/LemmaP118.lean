@@ -35,13 +35,12 @@ lemma XX_neg_one (q : F) (hq : q ≠ 0) (k L : ℕ) (t : ℤ) :
     congr 2 <;> ring
   rw [hA, hB]; ring
 
-/-- **Lemma P116 (d)** of v143: `X_L(k, s) = Q^{(L−k+s)/2}·X_L(1, k + 1 − s)` for `1 ≤ s ≤ k`.
+/-- The last identity of Lemma P116 (d) of v143: `X_L(k, s) = Q^{(L−k+s)/2}·X_L(1, k + 1 − s)` for
+`1 ≤ s ≤ k`.
 
 Scope: at `Q = t²` over any field (`t ≠ 0`), every `k`, `L`; `Q^{(L−k+s)/2} = t^{L−k+s}`. For
 `L ≥ 1` from (b) with `r = k` and `r = 1` (`XX_succ`, `XX_zero_r`); for `L = 0` both sides are
-`δ_{s,k}` (`XX_zero_L`).
-
-[formalises: v143 Lemma P116 (d)] -/
+`δ_{s,k}` (`XX_zero_L`). The whole of Lemma P116 is `lemmaP116` (`LemmaP116.lean`). -/
 lemma XX_top (t : F) (ht : t ≠ 0) (k M : ℕ) (s : ℤ) (hs : 1 ≤ s ∧ s ≤ k) :
     XX (t ^ 2) k M k s = t ^ ((M : ℤ) - k + s) * XX (t ^ 2) k M 1 (k + 1 - s) := by
   cases M with

@@ -57,6 +57,7 @@ public import MockTheta.M29
 public import MockTheta.Corollary28
 public import MockTheta.LemmaP118
 public import MockTheta.Corollary23
+public import MockTheta.LemmaP116
 public import MockTheta.Rule
 public import MockTheta.Theorem141
 public import MockTheta.RuleGroup

@@ -201,6 +201,21 @@ theorem R3_hasSum (K' ℓ : ℕ) :
   rw [add_neg_cancel, zpow_zero] at h
   linear_combination (T3 (K := K) ℓ K' p.1 (p.2 + 1) * 𝓛 (uK (p.2 + 1))) * h
 
+/-- `(T)` of v146 for `F₃`: `(−1)^{s+1}(Q)_s(Q)_{κ−1}·T³_ℓ[s, κ] =
+Q^{s(s+1)/2−κ}·Σ_m Q^{−ms}·Φ³(m, s + κ − 1)` for `κ ≥ 1` (written `κ + 1`), `Φ³ = Φ` with `b = 1`
+(`PhiR`, the recursion `(R)` of v146). -/
+theorem T_eq_T3 (ℓ K' s κ : ℕ) :
+    (-1 : K⸨X⸩) ^ (s + 1) * 𝓛 (((X : K⟦X⟧) ^ 2; X ^ 2)_s) * 𝓛 (((X : K⟦X⟧) ^ 2; X ^ 2)_κ) *
+        T3 ℓ K' s (κ + 1) =
+      ((sL : K⸨X⸩) ^ 2) ^ (-((κ : ℤ) + 1)) * (((sL : K⸨X⸩) ^ 2) ^ (s + 1).choose 2 *
+        ∑ m ∈ range (s + κ + K' + 2), (((sL : K⸨X⸩) ^ 2) ^ (m * s))⁻¹ *
+          PhiR ((sL : K⸨X⸩) ^ 2) ℓ 1 (K' + 1) m ((s + κ : ℕ) : ℤ)) := by
+  rw [← T_eq ℓ 1 K' le_rfl s κ, Tgen_eq_T3]
+  have h := zpow_add₀ (pow_ne_zero 2 (sL_ne_zero (K := K))) (-((κ : ℤ) + 1)) ((κ : ℤ) + 1)
+  rw [neg_add_cancel, zpow_zero] at h
+  linear_combination ((-1 : K⸨X⸩) ^ (s + 1) * 𝓛 (((X : K⟦X⟧) ^ 2; X ^ 2)_s) *
+    𝓛 (((X : K⟦X⟧) ^ 2; X ^ 2)_κ) * T3 ℓ K' s (κ + 1)) * h
+
 /-- **Observation M29 (b)** (v143), **Theorem 143 (b)** of v146 for `F₃`, in the text's form:
 `(−1)^{s+1}(Q)_s(Q)_{κ−1}·T³_ℓ[s, κ] = Σ_ρ Q^{E}·X_s(ℓ, ρ)·X̃_{κ−1}(1, k + 1 − ρ)` for `κ ≥ 1`,
 `E = (s² + κ² − 6κ + ℓ² + 2ℓ − 2ℓρ + 2(k − 1)ρ − k² + 1)/4`.

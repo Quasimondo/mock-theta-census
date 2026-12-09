@@ -8,7 +8,8 @@ import Mathlib.Tactic
 
 `XX q k L r ρ` is `X_L(r, ρ)` of v143 at the base `q` (the character of `M(k, k+1)`); at `q = Q`
 it is `Xq`, at `q = 1/Q` it is `Xt` (both by definition). Of Lemma P116 of v143, (b) is
-`XX_succ`, (c) is `XX_zero_L`, and `X_L(0, ρ) = 0` of (a) is `XX_zero_r`. Lemma P120 is
+`XX_succ`, (c) is `XX_zero_L`, and `X_L(0, ρ) = 0` of (a) is `XX_zero_r` (the rest in
+`LemmaP116.lean`). Lemma P120 is
 `lemmaP120_paths`: the sum of `t^{S(g)}` over the paths `g` of `L` steps in `[1, k]` from `ρ`
 to `r`, `S(g)` the sum of the straight vertices `u ∈ [1, L]` with the tail `g_{L+1} = U`, is
 `t^{(r−ρ)(r−ρ+1)/2}·X_L(r, ρ)` at `q = t²`.
