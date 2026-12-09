@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 75c4101 (fifty-two results).
+Reviewed 8 Dec 2026 against `lean/` at commit c0ad23d (fifty-five results).
 
 ## For the Lean instance: requests and conventions
 
@@ -422,3 +422,27 @@ None at the moment.
 - **Statement:** for k ≥ 1, 1 ≤ r ≤ k + 1, 1 ≤ ℓ ≤ k: Σ_{ρ=1}^k C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(2k+3−2r, 2k+1−2ℓ)} in K((s)) (Q^{(r−1)/2} = s^{r−1}; 𝒩⁻ is `NminusG` of Lemma P134 with α = P − 2(r − 1)). From Lemma P137 (iii) and Lemma P134 with j = r − 1, as in v151 §4.
 - **Scope:** over a field with 2 ≠ 0. All the inputs v151 names (Theorem 144, Lemma P134, Lemma P126, the triple product) are themselves formal, and Lemma P119 (a) is not needed.
 - **Verdict:** matches. The collapse of v144 is thereby a formal theorem for every k, every row 1 ≤ r ≤ k + 1 and every column ℓ.
+
+## v152 Lemma P138
+
+- **Lean:** `MockTheta.V152.lemmaP138` (whole tag), `lemmaP138_i`, `lemmaP138_ii` (parts "i", "ii"), `lean/MockTheta/LemmaP138.lean`; status proved.
+- **Definitions:** ψ̃_r (`psiT`): the closed form of Lemma P104 (v128) at q = 1/Q, the same coefficients as the formalised Lemma P104, evaluated at x.
+- **Statements:** (i) ψ̃₀ = 0, ψ̃₁ = 1 and ψ̃_{r+1}(x) = (x⁻¹ + x/Q)ψ̃_r(x) + (1 − x/Q)ψ̃_r(x/Q) − Q⁻¹ψ̃_{r−1}(x) for r ≥ 1; (ii) ψ̃_r(1) = Σ_{i<r} Q^{i(r−1−i)} = γ_r for every r (both sides 0 at r = 0). As in v152.
+- **Scope:** Q ≠ 0, x ≠ 0 in any field (so as identities over ℤ[Q, Q⁻¹] by taking rational functions). The proof of (ii) takes the generating function of the values from the recurrence of the coefficients of Lemma P104 instead of from the values ψ̃_r(Q^{−n}), and reproves the recurrence of γ_n: Lemma P124, which v152 cites, is not used.
+- **Verdict:** matches.
+
+## v152 Lemma P139
+
+- **Lean:** `MockTheta.V152.lemmaP139` (whole tag), `lemmaP139_i` (`LemmaP139.lean`), `lemmaP139_ii`, `lemmaP139_iii` (`Theorem147.lean`, `LemmaP139.lean`); status proved.
+- **Definitions:** V = R[x, x⁻¹], η and F ↦ F(x/Q) as substitutions (`sb`), 𝒟 (`Dop`), 𝐙 (`Zop`), Λ_v (`Lam`, Λ_v[x^e] = v_{−e}), the solutions v of the three-term relation for every j (`IsSol`); Sym in the basis H_κ, with τ(H_κ) = s^{−κ}x^κ (`tau`), ζ (`zeta`), 𝒰_r (`calU`), P_r (`Pop`). As in v152 §0.
+- **Statements:** (i) the operator identity and Λ_v[𝒟G] = G(1); (ii) τ(ζf) = 𝐙τ(f), ζ is multiplication by z + 1/z on the H_κ of v149, and (τf)(x = Q) = ½CT[Θ·E·f] for f = Σ b_λH_λ; (iii) Λ_v[ψ̃_r·τf] = M_v[𝒰_r·f] + (τ(P_r·f))(x = Q) for every solution v, r ≥ 0, f in Sym. As in v152.
+- **Scope:** (i), (iii) over any field with s a unit, Q = s²; (ii)'s second statement in K((s)) with 2 ≠ 0 and coefficients b_λ in K[[s]].
+- **Verdict:** matches.
+
+## v152 Theorem 147
+
+- **Lean:** `MockTheta.V152.theorem147` (`lean/MockTheta/Theorem147.lean`), whole tag; status proved.
+- **Definitions:** 𝔐_ρ[ψ_r] (`frakM`, terms `frakMt`): the sum of v144 for 𝔐_ρ = 𝔑_{1,ρ} with u_{−κ} replaced by Λ_u[x^κψ̃_r] = Σ_i ψ̃_{r,i}u_{−κ−i}, the definition of 𝔐_ρ[w] in v144 §0 with w = ψ_r; the lattice values u_j of positive index from the three-term relation (`uZ`), those of nonpositive index from Theorem 144 (`uK`); ψ̃_r from Lemma P104 at q = 1/Q (`psiV`; the factor x^{−n}(x/Q; 1/Q)_n is (qx; q)_n at q = 1/Q).
+- **Statement:** for k ≥ 1, 1 ≤ ℓ ≤ k, 1 ≤ r ≤ k + 1: Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] = −𝒩⁻_{(2k+3−2r, 2k+1−2ℓ)} + γ_{r−ℓ}, with γ_{r−ℓ} = Σ_{i=0}^{e} Q^{i(e−i)}, e = r − ℓ − 1 (γ₀ = 0, and ℕ-subtraction gives γ₀ for r ≤ ℓ, the empty sum).
+- **Scope:** K((s)) over a field with 2 ≠ 0; k ≥ 1 (v152: k ≥ 2; broader). The statement is about Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r], not about rule(B_α) itself: the identification rule(B_α) = Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r] (Corollary 21 (a) of v144) is not formalised, and the docstring says so. Since v152 states the theorem "given Corollary 21 of v144", the whole tag is justified with that proviso, as for Theorem 113 given Lemma 3.1. Of the other inputs v152 names, all are formal (Theorem 144, Lemmas P135–P137, Theorem 146, Lemma P104).
+- **Verdict:** matches, given Corollary 21 (a) of v144. Formalising Corollary 21 (from the tuples of v101 and the definition of rule(·)) would make this a formal statement about the census series B_α themselves; it is the natural next step if the aim is Observation M15 in Lean.
