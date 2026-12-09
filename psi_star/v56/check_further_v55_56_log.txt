@@ -1,0 +1,17 @@
+x = (0.3 - 0.8j), a = 0.37  (|Q| = 0.0066, |P| = 0.032)
+  Lemma P10 (i), the two partial fractions at three w: 4.99e-26  ok
+  Lemma P10 (ii) at c = 0.37: K and K'': 5.84e-25  ok
+  Lemma P10 (ii) at c = (0.47 - 0.267j): K and K'': 2.95e-25  ok
+  Lemma P9: J(a/b) and I(a/b) as sum_j c_j K(a + jx), K''(a + jx) (5 terms): 1.33e-26  ok
+  Corollary F: 4.38e-27  ok
+x = (-0.5 - 0.6j), a = (0.2 + 0.1j)  (|Q| = 0.023, |P| = 0.045)
+  Lemma P10 (i), the two partial fractions at three w: 4.45e-26  ok
+  Lemma P10 (ii) at c = (0.2 + 0.1j): K and K'': 2.09e-26  ok
+  Lemma P10 (ii) at c = (0.0333 - 0.1j): K and K'': 4.06e-26  ok
+  Lemma P9: J(a/b) and I(a/b) as sum_j c_j K(a + jx), K''(a + jx) (6 terms): 0.0  ok
+  Corollary F: 1.67e-26  ok
+Corollary E at x = (0.3 - 0.8j), a = (0.1 + 0.2j), c0 = (0.21 + 0.13j): mu(a1 - 1/2) and mu(a) from I: 1.16e-22  ok
+  Corollary E, the formula for J(a1/b; w~) (kappa^ = 0.337, |J| = 0.398): 1.16e-22  ok
+Corollary E at x = (-0.5 - 0.6j), a = 0.33, c0 = (-0.1 + 0.25j): mu(a1 - 1/2) and mu(a) from I: 5.22e-26  ok
+  Corollary E, the formula for J(a1/b; w~) (kappa^ = 0.0833, |J| = 0.775): 3.94e-26  ok
+ALL OK

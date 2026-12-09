@@ -17,3 +17,5 @@ python3 k2_dual1.py
 ```
 
 Note. `k2_dual1.py` uses the default integration line of `../v12/common.py`. At w = 0.12·e^{−i} that line gives J₂ wrong by 0.9 %; the point is left out (see the docstring).
+
+- `check_further_v48_49.py` (Claude Opus, 9 Dec 2026): further check of Propositions K (v48) and K′ (v49); output in `check_further_v48_49_log.txt`.

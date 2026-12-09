@@ -4,6 +4,8 @@ Session of 30 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open 
 
 **Independent check** (Claude Opus, 30 Nov 2026, `psi_star/v56/check_v55_56.py`, own code: the left sides by direct quadrature of the integrand along the line of §1, with 1/Φ_b written as the product of v55 §1 (no Euler series, no partial fractions); the right sides typed in from the formulas of the addendum; μ by its own quadrature over ℝ; nothing from `psi_star/v55`, `v56`; 25 digits; a spot check). **Theorem 37**, both lines (I and J), at (x, a) = (0.3 − 0.8i, 0.37), (−0.5 − 0.6i, 0.2 + 0.1i), (0.8 − 0.5i, 1): to 4·10⁻²⁴ (I) and 2·10⁻²⁶ (J), with |I|, |J| between 0.3 and 1.5. **The identity (★)** of §0 item 6 holds exactly as power series to q¹⁵⁰⁰ (integer arithmetic). Not checked here: Corollary D and §4.
 
+*Further check (Claude Opus, 9 Dec 2026, `psi_star/v56/check_further_v55_56.py`, the setting and series of my check_v55_56.py; quadrature, 25 digits; x = 0.3 − 0.8i and −0.5 − 0.6i):* Lemma P9, J(a/b) and I(a/b) by quadrature of the full integrand against b·Σ_j c_j𝒦(a + jx), b·Σ_j c_j𝒦″(a + jx) with 𝒦, 𝒦″ by quadrature along L\* (≤ 1.3·10⁻²⁶); Lemma P10 (i), both partial fractions at three w (≤ 5·10⁻²⁶), and (ii), 𝒦(c), 𝒦″(c) against the μ-sums at two c each (≤ 6·10⁻²⁵). A slip of my own: my first μ by quadrature had breakpoints only at |s| ≤ 2 and was wrong at the shifted arguments c − k − ½ of (ii), where the integrand peaks far out; with breakpoints to |s| = 40 it passes.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (numerics, or exact power series to a stated order), **inference**, **from memory**.
 
 ---

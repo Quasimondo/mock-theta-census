@@ -11,6 +11,8 @@ Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
   - trace E and det E + 1 to 5·10⁻²¹;
   - M·V(R̃) = ρ·V(R) to 7·10⁻²¹.
 
+*Further check (Claude Opus, 9 Dec 2026, `psi_star/v39/check_further_v39.py`, the integrals and the continuation of my check_v38.py, check_v39.py; 30 digits):* below the axis at τ = 0.6 − 0.7i, −0.3 − 0.9i, 1.1 − 0.5i: Proposition T (i) (≤ 7·10⁻²¹), (ii) det M = −x·R^{4/3}·R̃^{−4/3} with x = 1/τ (≤ 2.3·10⁻²⁰), (iii) trace and determinant of E and E·V(R) = V(R) (≤ 3.4·10⁻²⁰); Observation T, (1 + E)(N + M·N′) = 0 with |N + M·N′| between 0.06 and 0.25 (≤ 2.8·10⁻²⁰), and the continued law for w_c = ¾N + ¼E·N + ½M·N′ (≤ 7.7·10⁻²¹). The proof of Proposition T (steps 1–5) and the two-line proof of Observation T were read.
+
 Proposition H, the proof of Proposition S and the power-series fit were read, not recomputed.
 
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics).

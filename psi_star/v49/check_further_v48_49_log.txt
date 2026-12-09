@@ -1,0 +1,4 @@
+x = (0.3 + 0.2j) (|p| = 0.008): Prop. K 2.9e-31, B1(p) = O(-p) 0.0;  Prop. K' first 1.4e-31, second 4.5e-31  (O0 with the principal p^(1/2) differs by 2.0)
+x = (0.7 + 0.5j) (|p| = 0.12): Prop. K 0.0, B1(p) = O(-p) 0.0;  Prop. K' first 1.2e-31, second 1.2e-31  (O0 with the principal p^(1/2) differs by 4.0e-31)
+x = (-0.4 + 0.6j) (|p| = 0.027): Prop. K 1.1e-27, B1(p) = O(-p) 0.0;  Prop. K' first 4.2e-30, second 6.3e-31  (O0 with the principal p^(1/2) differs by 3.6e-31)
+ALL OK

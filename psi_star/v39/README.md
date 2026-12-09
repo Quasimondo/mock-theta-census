@@ -11,3 +11,5 @@ Python 3 with mpmath and numpy. Run from inside this folder. `run_log.txt` is th
   - b: the factorisation of M(τ) below the axis through the modulus 1/τ, the closed forms of the constants and of ρ, and det M.
 - `twist.py`: `uv` (the series), `NM` (the kernel integrals N and the matrix M of state integrals at a modulus in either half-plane), `nahm`, `Dplus`, `Vlow`.
 - `other.py`: from v38 (only its dilogarithm and break points are used). `common.py`, `a1_formula.py`: from v30, unchanged.
+
+- `check_further_v39.py` (Claude Opus, 9 Dec 2026): further independent check; output in `check_further_v39_log.txt`.

@@ -1,0 +1,4 @@
+tau = (0.6 - 0.7j): Prop. T (i) 1.9e-21, (ii) det M = -x R^(4/3) R~^(-4/3): 2.8e-21, (iii) trace/det 8.2e-21, E V(R) = V(R): 1.1e-21;  Obs. T: (1 + E)(N + M N') 1.7e-21 (|N + M N'| = 0.115), the law for w_c 1.4e-21
+tau = (-0.3 - 0.9j): Prop. T (i) 6.7e-21, (ii) det M = -x R^(4/3) R~^(-4/3): 8.1e-21, (iii) trace/det 8.9e-21, E V(R) = V(R): 5.1e-23;  Obs. T: (1 + E)(N + M N') 2.3e-20 (|N + M N'| = 0.0572), the law for w_c 5.3e-21
+tau = (1.1 - 0.5j): Prop. T (i) 4.2e-21, (ii) det M = -x R^(4/3) R~^(-4/3): 2.3e-20, (iii) trace/det 3.4e-20, E V(R) = V(R): 3.4e-21;  Obs. T: (1 + E)(N + M N') 2.8e-20 (|N + M N'| = 0.25), the law for w_c 7.7e-21
+ALL OK

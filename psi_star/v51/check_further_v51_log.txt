@@ -1,0 +1,13 @@
+Lemma P2, sigma = (0.3 + 0.7j), c = 0.2 (|lhs| = 0.774; theta(i Y0) = 3.6e-20): 1.06e-22  ok
+Lemma P2, sigma = (-0.5 + 1.2j), c = 0.267 (|lhs| = 0.691; theta(i Y0) = 1.2e-16): 1.99e-20  ok
+Corollary C: D1^-1 e^{pi i n^2/120} chihat(n) = chi^AB(n), n mod 240: 5.54e-24  ok
+Corollary C at alpha = 1.0 (|L| = 1.74): 2.11e-26  ok
+Corollary C at alpha = (0.7 + 0.4j) (|L| = 2.0): 7.24e-27  ok
+Corollary C at alpha = (2.0 - 1.1j) (|L| = 1.03): 1.25e-26  ok
+Lemma P3 (i) at tau = (0.6 - 0.7j): 1.47e-27  ok
+Lemma P3 (ii) at tau = (0.6 - 0.7j) (|lhs| = 1.06): 0.0  ok
+Lemma P3 (i) at tau = (1.1 - 0.5j): 1.23e-26  ok
+Lemma P3 (ii) at tau = (1.1 - 0.5j) (|lhs| = 0.842): 4.13e-26  ok
+Lemma P3 (i) at tau = (0.2 - 1.3j): 3.37e-27  ok
+Lemma P3 (ii) at tau = (0.2 - 1.3j) (|lhs| = 1.2): 2.3e-26  ok
+ALL OK

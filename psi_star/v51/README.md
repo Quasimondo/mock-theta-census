@@ -15,3 +15,5 @@ Numerical notes.
 - The n = 1 term of ĝ decays only like e^{−π·Im z/120}, so the integrals run to Im z = 20000.
 - Near the cusps the theta series are evaluated through their transformation laws (0: the S-law; −1: the shift and then Poisson summation with the finite Fourier transform of the twisted coefficients).
 - For Im τ < 0 the ray of the period integral must pass to the right of −τ; the script turns the ray and uses the principal root of s + τ/ray.
+
+- `check_further_v51.py` (Claude Opus, 9 Dec 2026): further independent check; output in `check_further_v51_log.txt`.
