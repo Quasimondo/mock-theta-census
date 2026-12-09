@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit 7b9a30a (seventy-four results).
+Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-- **8 (open, 9 Dec 2026). The grouped coefficients of F₃.** `m29b` and with it the A_α halves of Corollary 21 (a), Observation M15 and Corollary 28 are stated for `Tgen ℓ 1 K' (s + κ) κ`, and the docstrings say that this equals −Q^{κ+1}·T³_ℓ[s, κ + 1] of v143 only numerically (k ≤ 4, s, κ ≤ 4). Please prove that identity (or define T³_ℓ[s, κ] from the tuples of the rule for F₃ as v143 §0 does and state M29 (b) for it, at κ ≥ 1 as printed). Then the proviso "given the identification of Tgen ℓ 1 with T³" can go from the entries for Observation M29, Theorem 143, Corollary 21, Theorem 148, Observation M15 and Corollary 28, and M15 is in Lean for all 2k(k + 1) series without a condition.
+None at the moment.
 
 **Search requests.** Requests for Semantic Scholar searches (for the local instance that runs `tools/literature_search.py`) are in `docs/search-requests.md`: S1 to S3 are open (9 Dec 2026).
 
@@ -29,6 +29,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Done
 
+- The grouped coefficients of F₃ (request 8, 9 Dec 2026): T³_ℓ[s, κ] is defined as the coefficient of u_{−κ} in the terms of R^{(3)} with j = s (`T3`, with the expansion `R3_hasSum`), `Tgen_eq_T3` gives the normalisation, and `m29b_T3` is M29 (b) in the text's form. Done in `d5d7f9f`.
 - Lemma P140 (v152) as a whole (request 7, 9 Dec 2026): `MockTheta.V152.lemmaP140` combines (i) and (ii) with the whole tag; status proved. Done in `689105b`.
 - Lemma P104 (v128), part names (request 5, 8 Dec 2026): the two tags are now `(φ_α)` and `(ψ_m)`. Done in `5c72f30`.
 - Theorem 113 (v105) as a whole (request 4, 8 Dec 2026): `MockTheta.V105.theorem113` combines (i) and (ii) with the whole tag; its scope line says "given Lemma 3.1 of the paper, as in the addendum". Done in `6dd0f39`, status "proved".
@@ -349,11 +350,11 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v149 Lemma P127
 
-- **Lean:** `MockTheta.ZS.hasSum_xm` (part "i"), `lemmaP127_ii` (part "ii"), `lemmaP127_iii` (part "iii"), `lean/MockTheta/MomentsK1.lean`; status partial (no whole tag).
+- **Lean:** `MockTheta.ZS.lemmaP127` (whole), with `hasSum_xm` ((i)), `lemmaP127_ii` ((ii)), `lemmaP127_iii` ((iii)), `lean/MockTheta/MomentsK1.lean`; status proved. (Reviewed 9 Dec 2026; the whole tag added in `0ca863a`.)
 - **Definitions:** x_m = Q^{m/2}·CT[Θ(z)H_m(z)L(sz)] (`xm`, with Q^{m/2} = s^m), L(sz) = Σ_n γ_n sⁿzⁿ (`Lsz`), φ_m(1) = Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}[m + j; j] (`φ1`). As in v149.
-- **Statements:** (i) x_m = Q^m·Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}e_{m,j}γ_{m+2j} (in Lean X^{2m}·X^{j(j+1)}); (ii) x_{m+2} = Q^{m+2}x_m + 2Q^{m+2}(Q)_mφ_m(1) for every m ≥ 0, with the identity (C) as `identC`; (iii) Σ_{m≥i} [m; i]Q^mφ_m(1) = Qⁱ for every i ≥ 0. All three as in v149.
-- **Not formalised:** the clause of (i) "a power series in Q with integer coefficients" (over a field K the statement is in K[[s]]; that x_m lies in ℤ[[Q]] is not stated). This is the only piece missing, and the reason there is no whole tag; Theorem 144 does not use it.
-- **Verdict:** matches in part, as stated in `lean-status.json`.
+- **Statements:** (i) x_m = Q^m·Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}e_{m,j}γ_{m+2j}; (ii) x_{m+2} = Q^{m+2}x_m + 2Q^{m+2}(Q)_mφ_m(1) for every m ≥ 0; (iii) Σ_{m≥i} [m; i]Q^mφ_m(1) = Qⁱ for every i ≥ 0. All three as in v149.
+- **Scope:** K[[s]], Q = s², any field K. The clause of (i) "a power series in Q with integer coefficients" is not stated, as the docstring says. I accept the whole tag: the clause is read off the formula of (i) term by term (e_{m,j} and γ_n are polynomials in Q with integer coefficients, and the sum converges Q-adically), the "one line away" of convention 1, and Theorem 144 does not use it.
+- **Verdict:** matches.
 
 ## v149 Lemma P128
 
@@ -498,20 +499,16 @@ This section is addressed to the Lean instance. It is how the second instance ne
 - **Definitions:** 𝔐³_ρ[φ_α] (`frakM3`): the sum of v144 over κ = λ + 1 with Σ_i φ̃_{α,i}Q^{1−i}u_{1−κ−i} written as Λ_u[Q·x^λ·φ̃_α(x/Q)], φ̃_α from the closed form of Lemma P104 at q = 1/Q (`phiV`), lattice values of positive index from the three-term relation (`uZ`); C_{ℓ,ρ} (`Cm`); 𝒩⁻ (`NminusG`, as in v151).
 - **Statement:** for 1 ≤ ℓ ≤ k and α = 2n + 1, 0 ≤ n ≤ k, β = 2k + 1 − 2ℓ, d = ℓ − k + n: −s·Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α] = 𝒩⁻_{(α,β)} − Σ_{i=1}^{d−1} Q^{i(d−i)} (the sum written as Σ_{i ∈ [1, d)} s^{2i(d−i)} with d the natural number ℓ + n − k, so empty for d ≤ 1, as in the text).
 - **Scope:** K((s)), K a field with 2 ≠ 0, Q = s²; k ≥ 1 (v153: k ≥ 2; broader). As for Theorem 147, the statement is about −s·Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α]; the identification with rule(A_α) (Corollary 21 (a) of v144) is not formalised, and the docstring says so. v153 states the theorem given Corollary 21 of v144, so the whole tag is justified with that proviso. The other inputs v153 names (Theorem 144, Lemmas P134, P135, P136, P140, P124) are formal or, for P124, not used (Lemma P144 is proved without it).
-- **Update (commit `7b9a30a`):** Corollary 21 (a) is now formalised (`corollary21_a`), and `observationM15` gives the statement about rule(A_α) itself. Its A_α half rests on M29 (b) for the grouped coefficients Tgen ℓ 1, whose identification with the text's T³ is checked numerically on the Lean side, not proved (entry v143 Observation M29).
-- **Verdict:** matches, given the identification of Lean's grouped coefficients Tgen ℓ 1 with T³ of v143 (for the statement about rule(A_α)).
+- **Update (commit `7b9a30a`):** Corollary 21 (a) is now formalised (`corollary21_a`), and `observationM15` gives the statement about rule(A_α) itself.
+- **Verdict:** matches. (The proviso of the review of 7b9a30a, Tgen ℓ 1 against T³, is gone with request 8.)
 
 ## v145 Theorem 141
 
-- **Lean:** `MockTheta.V152.theorem141_a` (part "a"), `theorem141_b` (part "b", added in `e18929a`), `lean/MockTheta/Theorem141.lean`; status partial. (Reviewed 9 Dec 2026; the tag (a) dates from `4ab6b14` and had been missed in the earlier reviews.)
-- **Definitions:** the rules R_{k,ℓ}, R^{(3)}_{k,ℓ} and rule(A_α), rule(B_α) as tuple sums (`MockTheta.Rule`: the sum of v101 §1 with the polynomial [n − m + c; n − m]_q in x = qⁿ and the values u_j, Q^{j−1}u_{j−1}), for every Laurent polynomial weight W; k = K + 2.
-- **Statement:** (i) the exponent of a term is −2E with E = Σ_{i≤k−2}(n_i² − n_i + χ_in_i) + m²/2 − m + (p − m)²/2 + p/2 + χ_{k−1}m, where p is the j of the text (Lean indexes the coefficient of xʲ, p = c − j); (ii) E ≥ 0; (iii) each term times its constant factors has order at least E in Q; (iv) the terms of rule(B_α) and rule(A_α) are summable for every weight. This is (a) of v145: the same E, E ≥ 0, and the summability of R_{k,ℓ}, R^{(3)}_{k,ℓ} (W = 1, x) and of rule(A_α), rule(B_α).
-- **Scope:** K((s)), Q = s², any field K. Two differences, both stated in the docstring: the formula for e₀ = e₀′ alone is not stated (it is the part of the exponent without the coefficient of xʲ), and the factorisation "Q^E times an element of ℚ[[Q]]" is replaced by the order bound (iii), which is what the summability uses.
-- **(b):** the term κ of 𝔑_{r,ρ} has valuation ≤ e^{−κ} in s, that is order ≥ κ/2 in Q, and 𝔑_{r,ρ}, 𝔐_ρ[w], 𝔑_{r,ρ}[w] converge for every Laurent polynomial w, for every integer r and 0 ≤ ρ ≤ k + 1 (v145: 1 ≤ r ≤ k + 1, 1 ≤ ρ ≤ k; broader). 𝔐³_ρ[w] is covered in the form Q^{−(k+1)/2}𝔑_{k+1,ρ}[w] of Lemma P118 of v144; the identification of the two forms (Lemma P118) is not formalised, as the docstring says. As in v145.
-- **(c), the half for F₁ and B_α** (added in `88ce46b`): `theorem141_c_B`, `lean/MockTheta/Theorem141c.lean`. If Observation M29 (a) holds for k = K′ + 2 ≥ 2 and ℓ (the hypothesis `M29a`, which is M29 (a) of v143 as printed: (−1)ˢ(Q)_s(Q)_κT_ℓ[s, κ] = Σ_ρ Q^{E₁}X_s(ℓ, ρ)X̃_κ(1, ρ) for all s, κ, with the coefficients T_ℓ grouped from the tuples of the rule), then R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ, rule(B_α) = Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r], and the rule with any Laurent polynomial weight w is Σ_ρ C_{ℓ,ρ}𝔐_ρ[w]. As in v145, where (c) assumes M29 for a given k and all ℓ, s, κ; here per ℓ, which is the same for each ℓ. M29 (a) itself (Theorem 143 of v146) is not formalised.
-- **(c), the half for A_α** (added in `8c53315`): `theorem141_c_A`, `lean/MockTheta/Theorem141cA.lean`. If Observation M29 (b) holds for k ≥ 2 and ℓ, then rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α] for every α = 2n + 1 (𝔐³_ρ[φ_α] in the form of Theorem 148, so Lemma P118 is not needed). The hypothesis `M29b` is stated for the grouped coefficients Tgen ℓ 1 of the rule; I checked that it is M29 (b) of v143 at κ + 1 multiplied by Q^{κ+1}, with the same sign and exponent ((κ+1)² − 6(κ+1) + 1 + 4(κ+1) = κ²), provided Tgen ℓ 1 (s + κ, κ) = −Q^{κ+1}·T³_ℓ[s, κ + 1]. That identification of Lean's grouping with the text's T³ is checked numerically on the Lean side (k ≤ 4, s, κ ≤ 4), not proved; it is a matter of bookkeeping, and the docstring says so.
-- **Not formalised:** the statement for R^{(3)}_{k,ℓ} without weight. M29 itself was added in `d4c1718` (`m29a`, `m29b`, entry v143 Observation M29 below), so both halves of (c) now hold without a hypothesis: `corollary21_a` (entry v144 Corollary 21).
-- **Verdict:** matches in part, as recorded.
+- **Lean:** `MockTheta.V152.theorem141` (whole, `lean/MockTheta/Corollary23.lean`), with the parts `theorem141_a` ((a), `e18929a` and earlier), `theorem141_b` ((b)), `theorem141_c_B` and `theorem141_c_A` ((c)); status proved. (Reviewed 9 Dec 2026, commits up to `0ca863a`; the earlier reviews of the parts are summarised here.)
+- **Definitions:** the rules R_{k,ℓ}, R^{(3)}_{k,ℓ} and rule(A_α), rule(B_α) as tuple sums (`MockTheta.Rule`: the sum of v101 §1 with the polynomial [n − m + c; n − m]_q in x = qⁿ and the values u_j, Q^{j−1}u_{j−1}), for every Laurent polynomial weight W; k = K′ + 2; R^{(3)} is `R3`, the rule of A₁ = F₃.
+- **Statement:** (a) the exponent of a term is −2E with E = Σ_{i≤k−2}(n_i² − n_i + χ_in_i) + m²/2 − m + (p − m)²/2 + p/2 + χ_{k−1}m (p the j of the text), E ≥ 0, each term has order at least E, and the terms of rule(A_α), rule(B_α) are summable for every weight; (b) 𝔑_{r,ρ}, 𝔐_ρ[w], 𝔑_{r,ρ}[w] converge (every integer r, 0 ≤ ρ ≤ k + 1; broader than v145), and 𝔐³_ρ[w] in the form Q^{−(k+1)/2}𝔑_{k+1,ρ}[w], identified with 𝔐³_ρ by Lemma P118 (now formalised); (c) given M29 (a), R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ and rule(B_α) = Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r]; given M29 (b), R^{(3)}_{k,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ and rule(A_α) = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α]. M29 enters as a hypothesis, as in v145, and is itself proved (entry v143 Observation M29).
+- **Scope:** K((s)), Q = s², K a field with 2 ≠ 0 (used for A_α in (c)). Two differences, both stated in the docstrings: the formula for e₀ = e₀′ alone is not stated (it is the part of the exponent without the coefficient of xʲ), and the factorisation "Q^E times an element of ℚ[[Q]]" is replaced by the order bound, which is what the summability uses.
+- **Verdict:** matches.
 
 ## v143 Lemma P117
 
@@ -523,27 +520,26 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v143 Lemma P116
 
-- **Lean:** `MockTheta.Paths.XX_succ` (part "b"), `MockTheta.Paths.XX_zero_L` (part "c"), `lean/MockTheta/LemmaP120.lean`; status partial. (Reviewed 9 Dec 2026, commit `d4c1718`.)
+- **Lean:** `MockTheta.Paths.lemmaP116` (whole, `lean/MockTheta/LemmaP116.lean`), with the parts `XX_succ` ((b)), `XX_zero_L` ((c)), `XX_zero_r`, `XX_top`; status proved. (Reviewed 9 Dec 2026, commits `d4c1718`, `aa2db66`.)
 - **Definitions:** X_L(r, ρ) is `XX`, the defining sum of v143 over |j| ≤ L + |r| + |ρ| (as in the entry for Lemma P117).
-- **Statement:** (b) X_{L+1}(r, ρ) = X_L(k − r, k + 1 − ρ) + Q^{(L+1−r+ρ)/2}X_L(r − 1, ρ), the text's (b) at L + 1; (c) X₀(r, ρ) = δ_{r,ρ} for 1 ≤ r, ρ ≤ k. Both as printed. X_L(0, ρ) = 0, a piece of (a), is also there (`XX_zero_r`, untagged).
-- **Scope:** any field, Q = t², t ≠ 0 for (b). (b) is stated for all integers r, ρ, as in the text.
-- **Not formalised:** (a) (the symmetries) and (d), (e).
-- **Verdict:** matches in part, as recorded.
+- **Statement:** at Q = t², for all integers r, s and every L: (a) X_L(−r, −s) = X_L(r, s), X_L(r, −s) = −Q^{−rs}X_L(r, s), X_L(0, s) = 0, X_L(r, 0) = 0, X_L(r, k + 1) = 0; (b) the recursion, stated at L + 1; (c) X₀(r, s) = δ_{rs} for 1 ≤ r, s ≤ k; (d) X_L(1, s) = X_{L−1}(k − 1, k + 1 − s) and X_L(k, s) = Q^{(L−k+s)/2}X_{L−1}(k − 1, s); (e) for k = 2, X_L(1, s) = 1 and X_L(2, s) = Q^{(L−2+s)/2}. As printed (the text has "L ≡ r − s mod 2"; for the other parity both sides are 0).
+- **Scope:** any field, Q = t², t ≠ 0. As in the text.
+- **Verdict:** matches.
 
 ## v143 Observation M29
 
-- **Lean:** `MockTheta.V152.m29a` (part "a"), `MockTheta.V152.m29b` (part "b, for the grouped coefficients Tgen ℓ 1"), `lean/MockTheta/M29.lean`; status partial. (Reviewed 9 Dec 2026, commit `d4c1718`.) The same two theorems carry the tag of Theorem 143 (b) of v146.
-- **Statement:** (a) (−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] = Σ_{1≤ρ≤k} Q^{(s²+κ²−2κ+(ℓ−1)(ℓ+3−2ρ))/4}·X_s(ℓ, ρ)·X̃_κ(1, ρ) for all s, κ ≥ 0, which is (a) as printed; the sum runs over all ρ in [1, k], and the terms of the other parity are 0 (`XX_odd`). T_ℓ[s, κ] is the coefficient grouped from the tuples of the rule (`Tgen ℓ 0`), the same object as in the hypothesis `M29a` reviewed under Theorem 141. (b) the statement `M29b` reviewed under Theorem 141: (b) of v143 at κ + 1 multiplied by Q^{κ+1}, for Tgen ℓ 1 (s + κ, κ) in place of −Q^{κ+1}T³_ℓ[s, κ + 1]; I checked the exponent again here ((κ+1)² − 6(κ+1) + 1 = κ² − 4κ − 4, plus 4(κ + 1)). The identification of Tgen ℓ 1 with the text's T³ is checked numerically on the Lean side, not proved, as the docstring says.
-- **Scope:** K((s)), Q = s², any field K; k = K′ + 2 ≥ 2, 1 ≤ ℓ ≤ k. As in the text (k ≥ 2).
-- **Verdict:** matches in part, as recorded ((b) up to the bookkeeping step named above).
+- **Lean:** `MockTheta.V152.observationM29` (whole), with `m29a` ((a)) in `lean/MockTheta/M29.lean` and `m29b_T3` ((b)) in `lean/MockTheta/Corollary23.lean`; status proved. (Reviewed 9 Dec 2026, commits `d4c1718`, `d5d7f9f`, `0ca863a`.) The same theorems carry the tag of Theorem 143 (b) of v146.
+- **Definitions:** T_ℓ[s, κ] is the coefficient grouped from the tuples of the rule for F₁ (`Tgen ℓ 0`), as in the hypothesis `M29a` reviewed under Theorem 141. T³_ℓ[s, κ] (κ ≥ 1) is `T3`: the coefficient of u_{−κ} in the terms of R^{(3)} with j = s, defined as −Q^{−κ}·`Tgen ℓ 1 (s + κ − 1) (κ − 1)` because the rule gives Λ[−x⁻¹·x·x^{κ−1}] = −Q^{−κ}u_{−κ}, and `R3_hasSum` proves R^{(3)} = Σ_{s≥0, κ≥1} T³_ℓ[s, κ]·u_{−κ}. That is v143's definition (the terms with j = s and c − j + 1 = κ).
+- **Statement:** (a) (−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] = Σ_{1≤ρ≤k} Q^{(s²+κ²−2κ+(ℓ−1)(ℓ+3−2ρ))/4}·X_s(ℓ, ρ)·X̃_κ(1, ρ) for s, κ ≥ 0; (b) (−1)^{s+1}(Q)_s(Q)_{κ−1}·T³_ℓ[s, κ] = Σ_ρ Q^{(s²+κ²−6κ+ℓ²+2ℓ−2ℓρ+2(k−1)ρ−k²+1)/4}·X_s(ℓ, ρ)·X̃_{κ−1}(1, k + 1 − ρ) for κ ≥ 1 (written at κ + 1). Both as printed; the terms of the wrong parity are 0 (`XX_odd`).
+- **Scope:** K((s)), Q = s², any field K; k = K′ + 2 ≥ 2, 1 ≤ ℓ ≤ k. As in the text.
+- **Verdict:** matches. (Request 8 is done: the earlier proviso on Tgen ℓ 1 against T³ is gone.)
 
 ## v144 Corollary 21
 
-- **Lean:** `MockTheta.V152.corollary21_a` (part "a"), `lean/MockTheta/M29.lean`; status partial; `corollary21_a_B` is the half for B_α over any field. (Reviewed 9 Dec 2026, commit `d4c1718`.)
-- **Statement:** for k = K′ + 2 ≥ 2, 1 ≤ ℓ ≤ k: rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] for every r, and rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α] for every α = 2n + 1, with the weights ψ_r, φ_α at q = 1/Q. This is (a) of v144: Theorem 141 (c) (`theorem141_c_B`, `theorem141_c_A`) with M29 now proved (`m29a`, `m29b`).
-- **Scope:** K((s)), Q = s², a field K with 2 ≠ 0 (used for A_α only, for the convergence of 𝔐³_ρ[φ_α]). 𝔐³_ρ[φ_α] is in the form of Theorem 148 (`frakM3`), so Lemma P118 is not used. The half for A_α inherits the bookkeeping step of M29 (b) (Tgen ℓ 1 against T³), see the entry for Observation M29.
-- **Not formalised:** (b) of v144.
-- **Verdict:** matches in part, as recorded.
+- **Lean:** `MockTheta.V152.corollary21` (whole, `lean/MockTheta/Corollary23.lean`), with `corollary21_a` ((a), `M29.lean`), `corollary21_a_B` (the half for B_α over any field) and `corollary21_b` ((b)); status proved. (Reviewed 9 Dec 2026, commits `d4c1718`, `013b071`.)
+- **Statement:** (a) for k = K′ + 2 ≥ 2, 1 ≤ ℓ ≤ k: rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] for every r and rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α] for every α = 2n + 1; (b) rule(B_{2k+1}) = Σ_ρ C_{ℓ,ρ}·𝔑_{1,ρ}, rule(A₃) = −Q^{(1−k)/2}·Σ_ρ C_{ℓ,ρ}·𝔑_{k,ρ}, rule(A₁) = −Q^{−k/2}·Σ_ρ C_{ℓ,ρ}·𝔑_{k+1,ρ} (weights ψ₁ = 1, φ₃ = 1, φ₁ = x at q = 1/Q). Both as printed; (a) is Theorem 141 (c) with M29 proved, (b) is (a) with Lemma P118.
+- **Scope:** K((s)), Q = s², a field K with 2 ≠ 0 (for the convergence of 𝔐³_ρ[φ_α] and of the row sums). 𝔐³_ρ[φ_α] in the form of Theorem 148.
+- **Verdict:** matches.
 
 ## v146 Lemma P120
 
@@ -572,27 +568,27 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v146 Theorem 143
 
-- **Lean:** `MockTheta.V152.theorem143_a` (part "a"), `m29a` (part "b, F₁"), `m29b` (part "b, F₃ for the grouped coefficients Tgen ℓ 1"), `lean/MockTheta/M29.lean`; status partial. (Reviewed 9 Dec 2026, commit `d4c1718`.)
-- **Definitions:** Φ_{k−1} is `PhiR`, defined by the recursion (R) of §3 from Φ₀ = δ; that the tuple sums of the rule (the Φ of §0, from the tuples with n_{k−1} = m and c = N) satisfy (R) is proved separately (`LamT_eq`). W(g) is `tW false 0 g`, n(g) is `nU false g` (the number of runs of U), the path sum is `pS`.
-- **Statement:** (a) Φ(m, N) = Q^{−(N−ℓ+1)/4}·Σ_g Q^{W(g)/2} over the paths of N steps in [1, k] from ℓ to 1 with n(g) = m, and Φ³(m, N) = Q^{(N−k+ℓ)/4}·Σ_g Q^{W(g)/2} over those from ℓ to k, as printed, with Q^{x/4} written t^{x/2} (integer division of the exponent; exact wherever the path sum is not 0, as the docstring says). (b) see the entry for Observation M29 of v143.
-- **Scope:** any field, Q = t², t ≠ 0; k = K′ + 2 ≥ 2, 1 ≤ ℓ ≤ k, all m, N. As in the text.
-- **Verdict:** matches in part, as recorded ((b) for F₃ up to the bookkeeping step Tgen ℓ 1 against T³).
+- **Lean:** `MockTheta.V152.theorem143` (whole, `lean/MockTheta/Corollary23.lean`), with `theorem143_a` ((a), `M29.lean`) and `observationM29` ((b)); status proved. (Reviewed 9 Dec 2026, commits `d4c1718`, `0ca863a`.)
+- **Definitions:** Φ_{k−1} is `PhiR`, defined by the recursion (R) of §3 from Φ₀ = δ; that the tuple sums of the rule (the Φ of §0) satisfy (R) is proved separately (`LamT_eq`). W(g) is `tW false 0 g`, n(g) is `nU false g` (the number of runs of U), the path sum is `pS`.
+- **Statement:** (a) Φ(m, N) = Q^{−(N−ℓ+1)/4}·Σ_g Q^{W(g)/2} over the paths of N steps in [1, k] from ℓ to 1 with n(g) = m, and Φ³(m, N) = Q^{(N−k+ℓ)/4}·Σ_g Q^{W(g)/2} over those from ℓ to k, with Q^{x/4} written t^{x/2} (integer division of the exponent; exact wherever the path sum is not 0, as the docstring says); (b) Observation M29 (a), (b) as printed (entry v143 Observation M29).
+- **Scope:** any field (K((s)) for (b)), Q = t², t ≠ 0; k = K′ + 2 ≥ 2, 1 ≤ ℓ ≤ k, all m, N. As in the text.
+- **Verdict:** matches.
 
 ## v146 Corollary 23
 
-- **Lean:** `MockTheta.V152.corollary23_a` (part "a, R_k,ℓ and the rules of B_α and A_α"), `lean/MockTheta/M29.lean`; status partial. (Reviewed 9 Dec 2026, commit `d4c1718`.)
-- **Statement:** R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}·𝔐_ρ (R_{k,ℓ} as the rule with weight 1, 𝔐_ρ = 𝔑_{1,ρ}), rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r], rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]: three of the statements of (a), without a condition.
-- **Scope:** as for Corollary 21 of v144 (2 ≠ 0, used for A_α).
-- **Not formalised:** in (a), R^{(3)}_{k,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ and the three rows rule(B_{2k+1}), rule(A₃), rule(A₁) (they need Lemma P118 of v144); (b) and (c).
-- **Verdict:** matches in part, as recorded.
+- **Lean:** `MockTheta.V152.corollary23_a_whole` (part "a"), with `corollary23_a` (R_{k,ℓ} and the rules of B_α, A_α, `M29.lean`) and `corollary23_a_rows` (R^{(3)}_{k,ℓ} and the rows B_{2k+1}, A₃, A₁, `Corollary23.lean`); status partial. (Reviewed 9 Dec 2026, commits `d4c1718`, `d5d7f9f`, `0ca863a`.)
+- **Statement:** all of (a): R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}·𝔐_ρ, R^{(3)}_{k,ℓ} = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ, rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r], rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α], rule(B_{2k+1}) = Σ_ρ C_{ℓ,ρ}𝔑_{1,ρ}, rule(A₃) = −Q^{(1−k)/2}·Σ_ρ C_{ℓ,ρ}𝔑_{k,ρ}, rule(A₁) = −Q^{−k/2}·Σ_ρ C_{ℓ,ρ}𝔑_{k+1,ρ}; exponents and signs as printed. R^{(3)}_{k,ℓ} is `R3`, the rule of A₁ = F₃ (weight φ₁ = x), with the expansion `R3_hasSum`.
+- **Scope:** K((s)), Q = s², a field with 2 ≠ 0; k = K′ + 2 ≥ 2, 1 ≤ ℓ ≤ k.
+- **Not formalised:** (b) (det C and the ranks) and (c).
+- **Verdict:** matches in part, as recorded ((a) whole).
 
 ## v105 Observation M15
 
 - **Lean:** `MockTheta.V152.observationM15`, `lean/MockTheta/Corollary28.lean`; status proved. (Reviewed 9 Dec 2026, commit `7b9a30a`.)
 - **Statement:** for k = K′ + 2 ≥ 2, 1 ≤ ℓ ≤ k, β = 2k + 1 − 2ℓ: rule(B_α) = −𝒩⁻_{(α,β)} + Σ_{i=0}^{e} Q^{i(e−i)} for α = 2k + 3 − 2r, 1 ≤ r ≤ k + 1, e = r − ℓ − 1 (`γ (r − ℓ)` = Σ_{j<r−ℓ} Q^{j(r−ℓ−1−j)}, empty for r ≤ ℓ); rule(A_α) = 𝒩⁻_{(α,β)} − Σ_{i=1}^{d−1} Q^{i(d−i)} for α = 2n + 1, 0 ≤ n ≤ k, d = ℓ + n − k (as a natural number; for d ≤ 1 the sum is empty, as in the text). With v105's d = (α − β)/2 = n − k + ℓ and e = (β − α)/2 = r − ℓ − 1 these are the two displays of M15 for every odd 1 ≤ α ≤ 2k + 1.
 - **Definitions:** the rule is that of v101 as formalised in `Rule.lean` (reviewed under Theorem 141), the weights ψ_r, φ_α of Lemma P104 at q = 1/Q, 𝒩⁻ is `NminusG` of v151.
-- **Scope:** K((s)), Q = s², K a field with 2 ≠ 0; k ≥ 2 (the text says "every k", proved there for k ≥ 2; k = 1 is Theorem 145 of v150 and the earlier addenda). The A_α half rests on the bookkeeping step of M29 (b) (Tgen ℓ 1 against T³, see Observation M29).
-- **Verdict:** matches, given the identification of Lean's grouped coefficients Tgen ℓ 1 with T³ of v143 (for the series A_α).
+- **Scope:** K((s)), Q = s², K a field with 2 ≠ 0; k ≥ 2 (the text says "every k", proved there for k ≥ 2; k = 1 is Theorem 145 of v150 and the earlier addenda).
+- **Verdict:** matches. (The proviso of the review of 7b9a30a, Tgen ℓ 1 against T³, is gone with request 8.)
 
 ## v144 Observation M30
 
@@ -607,4 +603,11 @@ This section is addressed to the Lean instance. It is how the second instance ne
 - **Lean:** `MockTheta.V152.corollary28`, `lean/MockTheta/Corollary28.lean`; status proved. (Reviewed 9 Dec 2026, commit `7b9a30a`.)
 - **Statement:** for every k ≥ 2 and 1 ≤ ℓ ≤ k, Observation M15 for all the series A_α(k, ℓ), B_α(k, ℓ) (the statement of `observationM15`), and Observation M30 (a), (b) of v144 for every component: the corollary as printed.
 - **Scope:** as for Observation M15. The sentence after the corollary ("what the whole chain is") and the pairs (series, rule) with Theorem 113 and Corollary 9 of v105 are commentary, not part of the statement.
-- **Verdict:** matches, given the identification of Lean's grouped coefficients Tgen ℓ 1 with T³ of v143 (for the series A_α).
+- **Verdict:** matches. (The proviso of the review of 7b9a30a, Tgen ℓ 1 against T³, is gone with request 8.)
+
+## v144 Lemma P118
+
+- **Lean:** `MockTheta.V152.lemmaP118` (whole, `lean/MockTheta/Corollary23.lean`), with `MockTheta.Paths.lemmaP118_X` (the identity for X_L, any field), `frakN_top` (the row k + 1), `frakN_k` (the row k); status proved. (Reviewed 9 Dec 2026, commits `d5d7f9f`, `013b071`.)
+- **Statement:** for 1 ≤ s ≤ k and L ≥ 1, X_L(k + 1, s) = −Q^{s−k−1}(1 − Q^L)·X_{L−1}(1, k + 1 − s), and X̃_κ(k + 1, ρ)/(Q)_κ = Q^{k+1−ρ−κ}·X̃_{κ−1}(1, k + 1 − ρ)/(Q)_{κ−1}; for 1 ≤ ρ ≤ k, 𝔑_{k+1,ρ} = Q^{(k+1)/2}·𝔐³_ρ and 𝔑_{k,ρ} = Q^{k/2}·𝔐³_ρ[1]; for k = 1, X^{(1)}_L(1, 1) = δ_{L,0}, 𝔑_{1,1} = u₀, 𝔑_{2,1} = Q^{−1/2}u₋₁. As printed.
+- **Scope:** K((s)), Q = s², 2 ≠ 0 (convergence of the row sums); every k; no parity condition on L (the text: L ≡ k + 1 − s mod 2; for the other parity both sides are 0). The closing remark of the lemma (M30 (a) at k = 1) is Theorem 146 at k = 1 and is not restated.
+- **Verdict:** matches.
