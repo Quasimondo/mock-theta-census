@@ -169,10 +169,27 @@ class S2:
             + (", ".join(f"{k}: {v}" for k, v in sorted(self.status.items(), key=str)) or "none"))
 
     def match(self, title):
+        """The paper with this title. The match endpoint returns the closest title, which may be
+        another paper: accept it only if the titles agree (similarity ≥ 0.9 after normalising),
+        else look through the search results; otherwise unresolved."""
+        from difflib import SequenceMatcher
+        sim = lambda t: SequenceMatcher(None, norm(title), norm(t or "")).ratio()
         d = self.call("GET", "/graph/v1/paper/search/match", params={"query": title, "fields": "title,year,externalIds"})
         if d and d.get("data"):
-            return d["data"][0]
-        log(f"empty: no title match for [{title[:60]}]")
+            m = d["data"][0]
+            if sim(m.get("title")) >= 0.9:
+                return m
+            log(f"MISMATCH: [{title[:60]}] matched [{(m.get('title') or '')[:60]}] "
+                f"(similarity {sim(m.get('title')):.2f}); trying the search")
+        else:
+            log(f"empty: no title match for [{title[:60]}]; trying the search")
+        res = self.search(title, limit=20)
+        best = max(res, key=lambda p: sim(p.get("title")), default=None)
+        if best and sim(best.get("title")) >= 0.9:
+            log(f"resolved by search: [{title[:60]}] -> [{best.get('title')[:60]}] ({best.get('year')})")
+            return best
+        log(f"UNRESOLVED: [{title[:60]}]" + (f"; best search hit [{(best.get('title') or '')[:60]}]"
+                                             f" (similarity {sim(best.get('title')):.2f})" if best else ""))
         return None
 
     def recommend(self, pos, neg, limit=100):
