@@ -4,7 +4,7 @@
 
 Unresolved titles: Continuous q-Hermite polynomials
 
-Merged from two runs of 9 Dec 2026: the requests refused in the first succeeded in the second. The unresolved anchor: the title match returns *Continuous q-Hermite Polynomials When q > 1* (similarity 0.88), not the paper meant; *q-Hermite polynomials and classical orthogonal polynomials* is resolved.
+Merged from two runs of 9 Dec 2026: the requests refused in the first succeeded in the second. The unresolved anchor (the request asked for either of the two q-Hermite titles, "whichever resolves"): the title match returns *Continuous q-Hermite Polynomials When q > 1* (similarity 0.88), not the paper meant; *q-Hermite polynomials and classical orthogonal polynomials* is resolved.
 
 **Cut at a limit** (more papers exist): recommendations for 6 seeds (limit 100)
 

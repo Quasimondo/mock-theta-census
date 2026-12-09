@@ -215,6 +215,20 @@ class S2:
         if best and sim(best.get("title")) >= 0.9:
             log(f"resolved by search: [{title[:60]}] -> [{best.get('title')[:60]}] ({best.get('year')})")
             return best
+        # last: the bulk search for the exact phrase (it found Zagier's "Quantum modular forms",
+        # which neither the match nor the relevance search returned); of several papers with
+        # this title, the most cited, and the log names the others
+        d = self.call("GET", "/graph/v1/paper/search/bulk",
+                      params={"query": f'"{title}"', "fields": "title,year,externalIds,authors,citationCount"})
+        hits = [p for p in (d or {}).get("data") or [] if sim(p.get("title")) >= 0.9]
+        if hits:
+            hits.sort(key=lambda p: -(p.get("citationCount") or 0))
+            b = hits[0]
+            who = lambda p: f"{', '.join(x['name'] for x in (p.get('authors') or [])[:2])} ({p.get('year')})"
+            log(f"resolved by bulk search: [{title[:60]}] -> {who(b)}, cited by {b.get('citationCount')}"
+                + (f"; other papers with this title: {'; '.join(who(p) for p in hits[1:5])}"
+                   if len(hits) > 1 else ""))
+            return b
         log(f"UNRESOLVED: [{title[:60]}]" + (f"; best search hit [{(best.get('title') or '')[:60]}]"
                                              f" (similarity {sim(best.get('title')):.2f})" if best else ""))
         return None
