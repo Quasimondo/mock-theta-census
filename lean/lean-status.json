@@ -1581,6 +1581,61 @@
    ]
   },
   {
+   "id": "Lemma P143",
+   "v": 153,
+   "kind": "Lemma",
+   "label": "P143",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved",
+    "iv": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.lemmaP143_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP143.lean",
+     "line": 590,
+     "scope": "**Lemma P143 (i)** (v153). `b_β(−m − 2) = −b_β(m)`, `b_β(m + P) = −Q^{m+P/2+1}·b_β(m)`, `c(P − 2 − m) = c(m)`, and for `0 ≤ m ≤ P − 2`: `c(m) = 1` if `m = ℓ − 1` or `m = P − ℓ − 1`, `c(m) = 0` otherwise."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP143_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP143.lean",
+     "line": 607,
+     "scope": "**Lemma P143 (ii)** (v153). `𝒲(a) = 2·𝒩⁻_{(P−2a,β)}` for `0 ≤ a ≤ k`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP143_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP143.lean",
+     "line": 618,
+     "scope": "**Lemma P143 (iii)** (v153). For `1 ≤ a ≤ k`: `𝒲(P − a) = 𝒲(a) + 2·([ℓ ≥ a + 1] + [ℓ ≥ a])`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP143_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP143.lean",
+     "line": 631,
+     "scope": "**Lemma P143 (iv)** (v153). For every `c ≥ 0`: `Σ_{n≥1} γ_n·sⁿ·w_c(n) = s⁻¹·Σ_{i=0}^{c} 𝒲(k − c + 2i)`; for `0 ≤ c ≤ k − 1`: `w_c(0) = 2s⁻¹·[c ≥ k − ℓ]`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP143",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP143.lean",
+     "line": 642,
+     "scope": "**Lemma P143** (v153), all four parts."
+    }
+   ]
+  },
+  {
    "id": "Lemma P144",
    "v": 153,
    "kind": "Lemma",
