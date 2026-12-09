@@ -175,7 +175,7 @@ In check 8 the lattice values come from Corollary 57 (a), the sums over n₁, �
 1. The check by the second instance.
 2. A proof of Observation M78 for k ≥ 2; the step "𝒩⁻ is the negative half" for the second family.
 3. Theorem 103 directly: now the identity Σ_{a,b≥0} Q^{ab+n/2}θ_n = −Σ_{n≥0} Q^{n+1}(Q)_n h_n(1) (n = a + b + 1 on the left; Corollary 24 of v148 and Theorem 206 (b)).
-4. Lemma P208 for the lattice values of k = 1 with j ≠ 0, and for the sums of the rule for k ≥ 2 (Corollary 27 of v151): whether they become single q-hypergeometric multiple sums.
+4. Lemma P208 for the lattice values of k = 1 with j ≠ 0, and for the sums of the rule for k ≥ 2 (Corollary 27 of v151): whether they become single q-hypergeometric multiple sums. (Done in v197: yes for j ≥ 0, Theorem 207 there, with P₃ = ½ − ½Σ Q^{n+1}(Q)_n G_{n+1}; no for j < 0 and for the rule sums with a common window.)
 5. Whether Theorem 206 (a), (b) are in the literature. Not searched.
 
 ## Scripts

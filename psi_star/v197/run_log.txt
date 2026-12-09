@@ -1,0 +1,8 @@
+ok   1  Theorem 207: A'_j = Q^j sum_n Q^(n+1)(Q)_n h_n(Q^j) + sum_{i=1}^j Q^(i(j+1-i))(Q)_(j-i), 0<=j<=5, below Q^160   
+ok   2  h_(n+1)(x) = h_n(xQ) + x h_n(x) at x=1, n<=40   
+ok   3  Q A'_(-1) = Q A'_0 + A'_1 - 2Q (Lemma P207 (ii) of v195 at j=0)   
+ok   4  Corollary 58 (a): A'_(-1) = sum_n Q^(n+1)(Q)_n h_(n+1)(1) - 1   
+ok   5  (given Theorem 103) P_1 = -(1/2) sum_n Q^(n+1)(Q)_n h_n(1), against the cone sum   
+ok   6  (given Theorem 103) P_3 = 1/2 - (1/2) sum_n Q^(n+1)(Q)_n h_(n+1)(1), against the cone sum   
+time 7 s
+all checks passed: True

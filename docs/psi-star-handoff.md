@@ -1472,7 +1472,14 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Pitfalls met: F₄ without the (−q)ⁿ gives garbage; for alternating windows take the FIRST half (full window is 0), and for negative windows the half next to n = −1; the step of P206 does not work for σ (one lattice only), P208 replaces it.
 - Theorem 103 directly: still open. Now it reads Σ_{a,b≥0}Q^{ab+n/2}θ_n = −Σ_nQ^{n+1}(Q)_nh_n(1). Not term by term in x (coefficient of x⁰ differs).
 - Open: proof of M78 for k ≥ 2 (first family: v144–v151); "𝒩⁻ is the negative half" for the second family (first family: Lemma P74 of v95); P208 applied to the lattice values of k = 1 and to the rule sums of k ≥ 2; literature for Theorem 206.
-- Next free numbers: addendum v197, Theorem 207, Lemma P210, Observation M79, Corollary 58.
+- (numbers of v197 used: Theorem 207, Corollary 58.)
+
+**v197 (9 Dec 2026): the lattice of k = 1 at j ≥ 0; P₁, P₃ as single series.** `docs/addendum-v197.md`, `psi_star/v197/lattice1.py` (6 checks, 7 s).
+- Theorem 207: u_j = ½ΣQ^{n+1}(Q)_nh_n(Q^j) + ½Σ_{i=1}^{j}Q^{(i−1)(j−i)}(Q)_{j−i} for j ≥ 0 (P208 on the part a ≤ N of the window, Euler on the rest).
+- Corollary 58: A′₀ = 𝔖₀ = ΣQ^{n+1}(Q)_nG_n, A′₋₁ = 𝔖₁ − 1, 𝔖₁ = ΣQ^{n+1}(Q)_nG_{n+1}, G_n = Σ_k[n;k]; given Theorem 103: P₁ = −½𝔖₀, P₃ = ½ − ½𝔖₁.
+- Does not work (tests in the addendum): the series at j < 0 (diverges); the rule for k ≥ 2 with a common window (diverges; each monomial needs its own lattice value); a Bailey pair for 𝔖₀ relative to a = Q², Q, 1 (α_n without pattern, as v92 §5).
+- For a proof of M78 (second family): the folding of Lemma P130 needs the kernel Q^{2ab}: X = ∓(8b + x₀), |Y| = 4a + 8b + y₀ at k = 1 (derivation only). Route = v148–v151 transplanted; several addenda; not started.
+- Next free numbers: addendum v198, Theorem 208, Lemma P210, Observation M79, Corollary 59.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
