@@ -51,6 +51,7 @@ public import MockTheta.Theorem148
 public import MockTheta.Rule
 public import MockTheta.Theorem141
 public import MockTheta.RuleGroup
+public import MockTheta.Theorem141c
 public import MockTheta.ForMathlib.GaussAlternating
 public import MockTheta.ForMathlib.ValuedStrong
 public import MockTheta.ForMathlib.PowerSeriesHasSum
