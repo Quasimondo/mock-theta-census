@@ -1095,6 +1095,7 @@
    "parts": {
     "a": "proved",
     "b": "proved",
+    "c, the rules of A_α": "proved",
     "c, the rules of F₁ and B_α": "proved"
    },
    "decls": [
@@ -1121,6 +1122,14 @@
      "file": "lean/MockTheta/Theorem141c.lean",
      "line": 518,
      "scope": "**Theorem 141 (c)** (v145), for the rules of `F₁(k, ℓ)` and of `B_α`: if Observation M29 (a) holds for `k` and `ℓ`, then `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ` and `rule(B_α) = Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r]`; more generally the rule with any Laurent polynomial weight `w` is `Σ_ρ C_{ℓ,ρ}𝔐_ρ[w]`."
+    },
+    {
+     "name": "MockTheta.V152.theorem141_c_A",
+     "part": "c, the rules of A_α",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem141cA.lean",
+     "line": 198,
+     "scope": "**Theorem 141 (c)** (v145), for the rules of `A_α`: if Observation M29 (b) holds for `k` and `ℓ`, then `rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]` for every `α = 2n + 1`."
     }
    ]
   },
