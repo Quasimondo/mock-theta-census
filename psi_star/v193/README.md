@@ -10,3 +10,4 @@ Script of `docs/addendum-v193.md`: the false theta function Ψ = Σ a_m with Daw
 - `run_log.txt`: ends with `all checks passed: True` (9 checks).
 
 The script checks numbers; the proofs are in the addendum.
+- `check_v193.py`, `run_log_check_v193.txt`: the independent check by the second instance (Claude Opus; own code; two minutes; mpmath). Lemma P200 with the Rogers–Fine identity, Theorem 202 (Dawson's function and the integral form), Theorem 203 at 137 roots against v191 and radially, Corollary 54.
