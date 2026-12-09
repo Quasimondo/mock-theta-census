@@ -2,7 +2,7 @@
 
 Session of 9 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v195.md`. Task: the other first-order cases of v195 §7 Remark 3, and the rule of v101 for F₂, F₄ (v101 §6 item 3).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 9 Dec 2026, `psi_star/v196/check_v196.py`, own code from the text and from v101 §1 for the rule; nothing from `rule2.py`; exact series with python-flint; 80 seconds). The proofs were read: Lemma P208 (both sides of (i) reduced to the same single sum; the exchange in (ii)), Theorem 206 (a)–(c) with the two forms of σ, Lemma P209 and Corollary 57 (a)–(c). No gap. Numerically: Lemma P208 (i) for k ≤ 8 below Q³⁰⁰; Theorem 206 (a) and (b) at the 63 integers −31 ≤ x ≤ 31 below Q⁶⁰, which fixes every coefficient as a polynomial in x; Theorem 206 (c) in both forms below Q³⁰⁰; Lemma P209 (i) for −13 ≤ j ≤ 2, (ii) for −6 ≤ i ≤ 2 against A_i of v195 in base Q², (iii) (orders 2κ + 1, κ ≤ 6); Corollary 57 (a) for 𝒜₀, 𝒜₋₁ and all 𝒜_{−2κ}, 𝒜_{−2κ−1}, κ ≤ 6, against the definition; (b) in the tails form and as Ramanujan's identity; (c) against the cone sum below Q²⁰⁰. Observation M78: all twenty identities, with the rule of v101 §1 and V_j from the definition (not from Corollary 57), below Q²⁹⁵ (k = 1), Q¹⁴⁵ (k = 2), Q⁷⁵ (k = 3), Q⁴⁵ (k = 4), with 14 to 145 non-zero coefficients in each; three more values of n_{k−1} change nothing (k = 2, 3). All agree. A slip of my own: in the first run the case k = 1 of the rule went through the general formula for c_i, which gives c = −1 for F₄, and the only term was dropped; §4 sets c = m = 0 for k = 1, and with that it passes.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **verified**, **classical**, **literature**.
 

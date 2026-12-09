@@ -1461,7 +1461,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - k = 1 (Lemma P207, Corollary 56): Ĝ(−Q^k) = ½Q^{−k}A′_k for all k with Ω′(M) = Σ_{a=1}^{M}Q^{a(M+1−a)}; three-term relation from the definition; A′_{−κ} = −2κ + 1 + 2𝔇 + O(Q^{κ−1}); H·A′₀ + G·A′₋₁ = 2𝔇 + 2𝔭 − 1 (G, H Rogers–Ramanujan, 𝔭 = Q² + 2Q³ + 3Q⁴ + …).
 - **Theorem 103 directly: NOT done.** Second-order recurrence, two constants, the limit gives one relation; the recessive solution (order κ²/2) is invisible in limits. Needed: (1) Corollary 56 for the cone sums (from the constant terms ỹ_κ of Theorem 144 of v149, κ → ∞), (2) one more relation. The step that closed σ\* (Lemma P206) needs a convergent series with a first-order q-difference equation for the cone sum; none is known for P₁.
 - Tried without success, with tests (addendum §7): refinement of Theorem 103 by x^{a−b} (coefficient of x⁰ is sparse and not 0: 2(Q − Q³ − Q⁵ + Q⁹ + Q²³ − …), the others not sparse); termwise in n; uniqueness in the three-term relation (two conditions needed); a one-monomial weight for σ\*; a parameter a in the last step (uses (−Q)∞(Q;Q²)∞ = 1, no family).
-- Open: check by the second instance; the other first-order cases (the companions of σ in Q(√2), Q(√3); F₂, F₄ for k = 1); whether Theorem 205 (b) is in the literature.
+- Checked by the second instance (`check_v195.py`; no gap). Open: the other first-order cases (the companions of σ in Q(√2), Q(√3); F₂, F₄ for k = 1); whether Theorem 205 (b) is in the literature.
 - (numbers of v196 used: Theorem 206, Lemmas P208, P209, Observation M78, Corollary 57.)
 
 **v196 (9 Dec 2026): the window sums are q-hypergeometric; the rule for the second family F₂, F₄.** `docs/addendum-v196.md`, `psi_star/v196/rule2.py` (34 checks, 20 s).
@@ -1471,7 +1471,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - **Observation M78:** rule(F₂(k,ℓ)) = −½𝒩⁻_{(2k,β)}, rule(F₄(k,ℓ)) = 𝒩⁻_{(0,β)}, (p,p′) = (2k+2,2k+1), β = 2k+1−2ℓ, k ≤ 4, all ℓ (Q³⁰⁰, Q²⁰⁰, Q⁹⁰, Q⁶⁰). Rule = v101's formulas with V_j for u_j; F₄ = 2Σ(q²;q²)_{n−1}(−q)ⁿH_n(k,ℓ;1;q) (Opus's corrected definition), which at 1/Q is −2Q^{−n²}(Q²;Q²)_{n−1}: no alternating sign.
 - Pitfalls met: F₄ without the (−q)ⁿ gives garbage; for alternating windows take the FIRST half (full window is 0), and for negative windows the half next to n = −1; the step of P206 does not work for σ (one lattice only), P208 replaces it.
 - Theorem 103 directly: still open. Now it reads Σ_{a,b≥0}Q^{ab+n/2}θ_n = −Σ_nQ^{n+1}(Q)_nh_n(1). Not term by term in x (coefficient of x⁰ differs).
-- Open: proof of M78 for k ≥ 2 (first family: v144–v151); "𝒩⁻ is the negative half" for the second family (first family: Lemma P74 of v95); P208 applied to the lattice values of k = 1 and to the rule sums of k ≥ 2; literature for Theorem 206.
+- Checked by the second instance (`check_v196.py`; no gap). Open: proof of M78 for k ≥ 2 (first family: v144–v151); "𝒩⁻ is the negative half" for the second family (first family: Lemma P74 of v95); P208 applied to the lattice values of k = 1 and to the rule sums of k ≥ 2; literature for Theorem 206.
 - (numbers of v197 used: Theorem 207, Corollary 58.)
 
 **v197 (9 Dec 2026): the lattice of k = 1 at j ≥ 0; P₁, P₃ as single series.** `docs/addendum-v197.md`, `psi_star/v197/lattice1.py` (6 checks, 7 s).

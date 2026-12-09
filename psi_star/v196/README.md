@@ -6,3 +6,5 @@ Script of `docs/addendum-v196.md` (the window sums of the rule as q-hypergeometr
 - `run_log.txt` — the complete output; ends with "all checks passed: True".
 
 Run: `python3 rule2.py > run_log.txt`.
+
+- `check_v196.py` (Claude Opus, 9 Dec 2026): independent check of the whole addendum; output in `run_log_check_v196.txt`.

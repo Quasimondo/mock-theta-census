@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit c0ad23d (fifty-five results).
+Reviewed 9 Dec 2026 against `lean/` at commit 48a96a1 (sixty results).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-None at the moment.
+7. **Lemma P140 (v152) as a whole** (9 Dec 2026). The lemma has exactly the two parts (i) and (ii), and both are proved (`lemmaP140_i`, `lemmaP140_ii`), but there is no whole tag, so `lean-status.json` says "partial". A combining theorem `lemmaP140` with `[formalises: v152 Lemma P140]` would make the status "proved" (convention 1).
 
 ### Conventions (how the second instance needs the data)
 
@@ -397,7 +397,8 @@ None at the moment.
 - **Definitions:** X̃_κ(r, ρ) (`Xt`): the finitized character X_κ(r, ρ) of v143 with Q replaced by 1/Q, term by term (the exponents j(k(k+1)j + (k+1)r − kρ) and (kj + r)((k+1)j + ρ), the binomials [κ; (κ − r ± ρ)/2 − (k+1)j]), in K((s)); Y_κ(r, ρ) (`Y`) with the weights Q^{(k+1)j² ∓ ρj} (`aE`); ϑ_ρ (`ϑ`), G_{r,ρ} = (z^{−r} − z^r)(ϑ_ρ − ϑ_{−ρ}) (`G`); μ_{N,κ} = CT[Θ·z^N·H_κ] (`μ`); [κ; (κ + t)/2] (`gb`, zero unless κ + t is even and |t| ≤ κ), 1/(Q)_κ (`Pinv`). All as in v151 §0 and v143.
 - **Statements:** (i) Q^{(κ² − (ρ−r)²)/4}·X̃_κ(r, ρ) = Y_κ(r, ρ) for κ ≡ ρ − r mod 2, both zero for the other parity, and Y_κ(r, ρ) = P(Q) for a P ∈ ℤ[q]; (ii) μ_{N,κ} = 0 unless N ≡ κ mod 2 and |N| ≥ κ, μ_{±κ,κ} = (Q)_κ for κ ≥ 1, μ_{0,0} = 2, μ_{−N,κ} = μ_{N,κ}, and Σ_{κ≤|N|} [κ; (κ + t)/2]μ_{N,κ}/(Q)_κ = δ_{t,N} + δ_{t,−N}; (iii) Σ_{κ≤|N|} Y_κ(r, ρ)μ_{N,κ}/(Q)_κ = CT[G_{r,ρ}·z^{−N}] (the coefficient of z^N), and the coefficients of z^N and z^{−N} agree (G(1/z) = G(z)). As in v151, for every k ≥ 1, r ∈ ℤ, 1 ≤ ρ ≤ k.
 - **Scope:** over a field with 2 ≠ 0 for (ii), (iii) (to divide by CT[Θ·H₀²] = 2); any field for (i).
-- **Not formalised:** (iv) (the order bound for Y_κ, the convergence of 𝒳_{r,ρ}, Θ·𝒳 = G and 𝒳_{r,ρ} = U_{r−1}·𝒳_{1,ρ}). Theorem 146 does not use it.
+- **(iv), the bound** (added 9 Dec 2026, commit b82a2cb): `lemmaP135_iv` (`LemmaP135iv.lean`, part "iv, the bound") states s^{κ−|r|−5k−2} ∣ Y_κ(r, ρ) in K[[s]], Q = s², for every k, κ, integer r and |ρ| ≤ k (the text has 1 ≤ ρ ≤ k; broader). Since Y_κ is a polynomial in Q this is ord_Q Y_κ ≥ (κ − |r| − 5k − 2)/2, the bound of the text.
+- **Not formalised:** the rest of (iv): the convergence of 𝒳_{r,ρ}, Θ·𝒳 = G and 𝒳_{r,ρ} = U_{r−1}·𝒳_{1,ρ}. Theorem 146 does not use it; Lemma P142 of v153 uses the bound, which is formal.
 - **Verdict:** matches in part, as stated in `lean-status.json`.
 
 ## v151 Lemma P136
@@ -446,3 +447,43 @@ None at the moment.
 - **Statement:** for k ≥ 1, 1 ≤ ℓ ≤ k, 1 ≤ r ≤ k + 1: Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] = −𝒩⁻_{(2k+3−2r, 2k+1−2ℓ)} + γ_{r−ℓ}, with γ_{r−ℓ} = Σ_{i=0}^{e} Q^{i(e−i)}, e = r − ℓ − 1 (γ₀ = 0, and ℕ-subtraction gives γ₀ for r ≤ ℓ, the empty sum).
 - **Scope:** K((s)) over a field with 2 ≠ 0; k ≥ 1 (v152: k ≥ 2; broader). The statement is about Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r], not about rule(B_α) itself: the identification rule(B_α) = Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r] (Corollary 21 (a) of v144) is not formalised, and the docstring says so. Since v152 states the theorem "given Corollary 21 of v144", the whole tag is justified with that proviso, as for Theorem 113 given Lemma 3.1. Of the other inputs v152 names, all are formal (Theorem 144, Lemmas P135–P137, Theorem 146, Lemma P104).
 - **Verdict:** matches, given Corollary 21 (a) of v144. Formalising Corollary 21 (from the tuples of v101 and the definition of rule(·)) would make this a formal statement about the census series B_α themselves; it is the natural next step if the aim is Observation M15 in Lean.
+
+## v152 Lemma P140
+
+- **Lean:** `MockTheta.V152.lemmaP140_i` (part "i"), `lemmaP140_ii` (part "ii"), `lean/MockTheta/LemmaP140.lean`; status partial (no whole tag; request 7).
+- **Definitions:** m_j(x′) through the closed form of Lemma P104 (`mV`, `mV_phiV`: m_j = φ̃_{2j+3}(x′)/x′ with q = 1/Q, x′ = x/Q, m₋₂ = 1); τ″ (`tau2`, τ″(H_λ) = x′^{λ+1}), M″_v = Λ_v∘τ″, Σ(f) = f(Y = 1) (the sum of the coefficients in the basis H_λ), U_n (`UopA`, `Ud`), the solutions v (`IsSol`). As in v152 §4.
+- **Statements:** (i) m₋₂ = m₋₁ = 1, m₀ = 1/x′, and m_j(x′) = (x′⁻¹ + x′)m_{j−1}(x′) + (1 − x′)m_{j−1}(x′/Q) − m_{j−2}(x′) for j ≥ 0 (the starting values are the definitions of v152); (ii) Λ_v[m_j·τ″f] = M″_v[(U_{j+1} − U_j)·f] + Σ_{i=−1}^{j−1} m_i(1/Q)·Σ(U_{j−1−i}·f) for every solution v, j ≥ −1 and f in Sym. As in v152.
+- **Scope:** any field with q = 1/Q a unit, in R[x′, x′⁻¹]. v152 states the lemma "given Lemma P104 of v128"; in Lean the m_j are defined from P104's closed form (P104 itself is formalised, reviewed above), so the proviso is the definition, as the docstring says.
+- **Verdict:** matches; only the whole tag is missing (request 7).
+
+## v153 Lemma P141
+
+- **Lean:** `MockTheta.V152.lemmaP141` (`lean/MockTheta/LemmaP141.lean`), whole tag; status proved.
+- **Definitions:** H_κ in F[z, z⁻¹] (`HL`), g(z) ↦ g(z/s), g(sz) (`sb s⁻¹`, `sb s`); 𝐓 (`Traise`) on the coefficient vectors in the basis H_λ; CT[Θ·g·f] (`pairL`); Σ(f) = b(1); E, U_{N−1} (`Uz`).
+- **Statements:** (i) H_κ(z/s) − H_κ(sz) = (z − z⁻¹)s^{−κ}(1 − Q^κ)H_{κ−1}(z) (for κ ≥ 1; both sides 0 at κ = 0); (ii) CT[Θ·z^N·𝐓f] = ½(s^{−N} − s^N)CT[Θ·U_{N−1}·f] for N ≥ 1, at N = 0, and the evenness in N, which together give every integer N (U_{−N−1} = −U_{N−1}); (iii) Σ(f) = ½CT[Θ·E·𝐓f]. As in v153.
+- **Scope:** (i) over any field with s a unit, Q = s²; (ii), (iii) in K((s)) with 2 ≠ 0, f = Σ b_λH_λ with b_λ in K((s)). The generating function of the q-Hermite polynomials, which v153 quotes as classical, is not used: (i) is proved from the definition of H_κ.
+- **Verdict:** matches.
+
+## v153 Lemma P142
+
+- **Lean:** `MockTheta.V152.lemmaP142` (whole tag), `lemmaP142_i`, `lemmaP142_ii`, `lemmaP142_iii`, `lemmaP142_sums` (parts "i", "ii", "iii", "the sums over ρ"), `lean/MockTheta/LemmaP142.lean`; status proved.
+- **Definitions:** R_c(ρ′), S_c(ρ′) from their definitions in v153 §2 (the terms Y_κ(1, ρ′)/(Q)_κ·M″[U_cH_κ] and Y_κ(1, ρ′)/(Q)_κ·Σ(U_cH_κ)); E_i = CT[E·z^{−i}] (`Ec`); a_{c,ρ′}(N) = CT[U_{N−1}G_{c+1,ρ′}], in Lean 2·`ud`, twice the coefficient of z^N in U_c(ϑ_{ρ′} − ϑ_{−ρ′}), with the identity `CT_G_Uz`; w_c(n), C_{ℓ,ρ} as in v153.
+- **Statements:** (i) the two series for R_c(ρ′), S_c(ρ′), with all families summable (the summability is proved with Lemma P135 (iv), which is now formal); (ii) s^{−ρ}(ϑ_{ρ′} − ϑ_{−ρ′})(z) = −z^{−k−1}(ϑ_ρ − ϑ_{−ρ})(z/s), coefficient by coefficient; (iii) for c ≥ 0 and every integer n, ½Σ_ρ C_{ℓ,ρ}s^{−ρ}Σ_i E_i(s^{−(n+i)} − s^{n+i})a_{c,ρ′}(n + i) = w_c(n); and the two sums over ρ of the "Hence". As in v153.
+- **Scope:** K((s)), K a field with 2 ≠ 0, Q = s², 1 ≤ ℓ ≤ k, c ≥ 0; the sum over n ≥ 1 written over n ≥ 0 with γ₀ = 0.
+- **Verdict:** matches.
+
+## v153 Lemma P143
+
+- **Lean:** `MockTheta.V152.lemmaP143` (whole tag), `lemmaP143_i` to `lemmaP143_iv` (parts "i" to "iv"), `lean/MockTheta/LemmaP143.lean`; status proved.
+- **Definitions:** b_β (`bβ`), c(m) (`cβ`, c(m) = s^{−m}b_β(m)), 𝒲(a) (`Wβ`), w_c (`wβ`), γ_n, 𝒩⁻_{(α,β)}, P = 2k + 1; as in v153.
+- **Statements:** (i), (ii), (iii) as in v153; (iv) Σ_{n≥1} γ_n sⁿw_c(n) = s⁻¹Σ_{i=0}^{c} 𝒲(k − c + 2i) for every c ≥ 0 (v153: 0 ≤ c ≤ k; broader, and the docstring says so), and w_c(0) = 2s⁻¹[c ≥ k − ℓ] for 0 ≤ c ≤ k − 1.
+- **Scope:** K((s)), K a field with 2 ≠ 0 (any field for (iv)), 1 ≤ ℓ ≤ k. v153 states the lemma given Lemma P134 of v150, which is formalised (reviewed above).
+- **Verdict:** matches.
+
+## v153 Lemma P144
+
+- **Lean:** `MockTheta.V152.lemmaP144` (`lean/MockTheta/LemmaP144.lean`), whole tag; status proved.
+- **Definitions:** m_i as in Lemma P140 (m_i = `mV (1/Q) (i + 2)`), evaluation at x′ = 1/Q (`evU`), γ_r = Σ_{i<r} Q^{i(r−1−i)} (`γR`).
+- **Statements:** for n ≥ 0, m_n(1/Q) = Q^{n+1}γ_{n+1} − Qⁿγ_n and Σ_{i=−1}^{n} m_i(1/Q) = 1 + Q^{n+1}γ_{n+1}. v153 states the sum also for n = −1, where it is m₋₁ = 1 = 1 + Q⁰γ₀ by the definitions.
+- **Scope:** Q a unit of any field. The functional equation of the generating function is proved through the column generating functions of the A_{a,r} of Lemma P104 and a telescoping in R((w)); Lemma P124 of v148, which v153 cites, is not used.
+- **Verdict:** matches.

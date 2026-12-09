@@ -6,3 +6,5 @@ Script of `docs/addendum-v195.md` (Observation M12 of v101 proved: the double su
 - `run_log.txt` — the complete output; ends with "all checks passed: True".
 
 Run: `python3 m12.py > run_log.txt`.
+
+- `check_v195.py` (Claude Opus, 9 Dec 2026): independent check of the whole addendum; output in `run_log_check_v195.txt`.

@@ -1,0 +1,24 @@
+ok   Lemma P202 (i) for -12 <= M < 12; (ii) Omega(M) = 2 S_M, order M, M <= 13; (iii) r <= 13
+ok   Lemma P203: A_j = (1 + Q^{-j-1}) A_{j+1} - 2, -14 <= j <= 4
+ok   Lemma P204: A_(-k) + 2k - 2D has order >= k, k = 1..14 (orders [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14])
+ok   Theorem 205 (a): A_0 = (1/(-Q)_inf) sum_i [(-Q^i)_inf - (Q^i)_inf]   (A_0 = 2 x the double sum)
+ok   Theorem 205: A_0 = 2 x the double sum
+ok   Theorem 205 (b) = M12: the double sum = -sigma*(Q)/2, below Q^260
+ok   Lemma P205: 2Y = sum_i [(-Q^i)_inf - (Q^i)_inf]
+ok   Lemma P206: Y = (-Q)_inf C(Q)
+ok   Lemma P206 (i), (ii) for i <= 5
+ok   Lemma P206: sum_j w_j (with signs) = (Q^2;Q^2)_inf (Euler); C(Q) = -sum_l (-1)^l Q^{l^2}/(Q;Q^2)_l
+ok   Corollary 55 (a): sum_n [1/(-Q)_n - 1/(-Q)_inf] = -sigma* - D/(-Q)_inf
+ok   Corollary 55 (b): -sigma*/2 = (Q;Q^2)_inf D(Q^2) + sum_i [(Q;Q^2)_i - (Q;Q^2)_inf]
+ok   Corollary 55 (c): Y = -(-Q)_inf sigma*/2
+ok   Corollary 55 (b), proof: c^_mu + mu - D(Q^2) has order >= 2mu + 1, mu = 1..8 (orders [3, 5, 7, 9, 11, 13, 15, 17])
+ok   Lemma P207 (i)
+ok   Lemma P207 (ii), -12 <= j <= 4
+ok   Lemma P207 (iii): A'_(-k) + 2k - 1 - 2D has order >= k - 1, k = 1..12 (orders [2, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11])
+ok   Lemma P207 (iv): Q^k Ghat(-Q^k) = A'_k/2, -4 <= k <= 4 (Lemma P80 form)
+ok   Lemma P207 (iv): A'_0 = M
+ok   Theorem 103 (not used): A'_0 = -2 P1 and A'_(-1) = -2 P3 (cone sums)
+ok   Corollary 56: H A'_0 + G A'_(-1) = 2D + 2p - 1
+ok   Corollary 56: g_K -> G, h_K -> H (Schur limits), and p starts Q^2 + 2Q^3 + 3Q^4 + 4Q^5 + 6Q^6
+ok   Corollary 56 with Theorem 103: H P1 + G P3 = 1/2 - D - p
+ALL OK
