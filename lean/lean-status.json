@@ -1311,6 +1311,24 @@
      "scope": "**Theorem 144** (v149): for every `κ ≥ 0`, `u_{−κ} = −½·ỹ_κ = −½·Q^{κ/2}·CT[Θ(z)·E(z)·H_κ(z)·L(sz)]`."
     }
    ]
+  },
+  {
+   "id": "Lemma P134",
+   "v": 150,
+   "kind": "Lemma",
+   "label": "P134",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RS.lemmaP134",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP134.lean",
+     "line": 659,
+     "scope": "**Lemma P134** (v150): for `P = 2k + 1 ≥ 3`, `0 ≤ j ≤ k`, `α = P − 2j` and `β = P − 2ℓ` (`1 ≤ ℓ ≤ k`, that is `β` odd with `1 ≤ β ≤ P − 2`), `2·Q^{j/2}·𝒩⁻_{(α,β)} = Σ_{a,b≥0} Q^{ab+n/2}·(b_β(n + j) − b_β(n − j − 2))`, `n = a + b + 1`."
+    }
+   ]
   }
  ]
 }
