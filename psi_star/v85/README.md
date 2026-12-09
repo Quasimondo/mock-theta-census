@@ -12,3 +12,5 @@ Requires: Python 3 with mpmath. No other file of the repository is used.
 | `run_log_long.txt` | the lines of the long runs for ζ = −1 and e^{2πi/3}, from the session (same class `Side`, same parameters; the run for ζ = i was not finished) | |
 
 The sums of tails lose about π²/(3ε·log 10) digits at distance ε from the unit circle; the working precision is set accordingly.
+
+- `check_further_v85.py` (Claude Opus, 9 Dec 2026): further independent check of Theorem 86; output in `check_further_v85_log.txt`.

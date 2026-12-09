@@ -1,0 +1,23 @@
+Q = (0.3 + 0.2j)
+Theorem 86 (a): coefficients of zeta^m, m <= 16 (relative): 1.19e-50  (size 1)  ok
+Theorem 86 (b), zeta = (0.7 + 0.3j): Hi(z)Hi(-z') + Hi(z')Hi(-z) = 2: 9.72e-62  (size 1)  ok
+Theorem 86 (b), zeta = (0.7 + 0.3j): Tt(z) - c Tt(z') = (Q;Q)_inf - Hi(z'): 8.55e-51  (size 0.454)  ok
+Theorem 86 (b), zeta = (-1.1 + 0.45j): Hi(z)Hi(-z') + Hi(z')Hi(-z) = 2: 1.74e-61  (size 1)  ok
+Theorem 86 (b), zeta = (-1.1 + 0.45j): Tt(z) - c Tt(z') = (Q;Q)_inf - Hi(z'): 8.55e-51  (size 0.646)  ok
+Theorem 86 (b): Theta(zeta) - c Theta(zeta') = 1 formally (coefficients, m < 30, relative): 1.44e-61  (size 1)  ok
+Theorem 86 (c), zeta0 = (0.8 - 0.6j): the equation of G at q = 1/Q on Lambda, 11 points (relative): 3.87e-45  (size 1)  ok
+Theorem 86 (c), zeta0 = (1.0 + 0.0j): the equation of G at q = 1/Q on Lambda, 11 points (relative): 5.21e-45  (size 1)  ok
+the rule on the lattice: G^(-1) with Theta_r(+-1) = -+Q^(1/4)/2 as printed: 0.0  (size 0.314)  ok
+  and the middle form -1/4 Q^(1/4)(Q;Q)_inf [Hi(-1) - Hi(1)] = -1/2 (Q;Q)_inf sum Q^(k^2)/(Q)_(2k-1): 1.94e-62  (size 1)  ok
+Q = (-0.25 + 0.35j)
+Theorem 86 (a): coefficients of zeta^m, m <= 16 (relative): 6.44e-51  (size 1)  ok
+Theorem 86 (b), zeta = (0.7 + 0.3j): Hi(z)Hi(-z') + Hi(z')Hi(-z) = 2: 3.89e-62  (size 1)  ok
+Theorem 86 (b), zeta = (0.7 + 0.3j): Tt(z) - c Tt(z') = (Q;Q)_inf - Hi(z'): 6.44e-51  (size 0.441)  ok
+Theorem 86 (b), zeta = (-1.1 + 0.45j): Hi(z)Hi(-z') + Hi(z')Hi(-z) = 2: 1.6e-61  (size 1)  ok
+Theorem 86 (b), zeta = (-1.1 + 0.45j): Tt(z) - c Tt(z') = (Q;Q)_inf - Hi(z'): 6.44e-51  (size 0.338)  ok
+Theorem 86 (b): Theta(zeta) - c Theta(zeta') = 1 formally (coefficients, m < 30, relative): 1.41e-61  (size 1)  ok
+Theorem 86 (c), zeta0 = (0.8 - 0.6j): the equation of G at q = 1/Q on Lambda, 11 points (relative): 2.0e-46  (size 1)  ok
+Theorem 86 (c), zeta0 = (1.0 + 0.0j): the equation of G at q = 1/Q on Lambda, 11 points (relative): 2.33e-46  (size 1)  ok
+the rule on the lattice: G^(-1) with Theta_r(+-1) = -+Q^(1/4)/2 as printed: 5.24e-62  (size 0.171)  ok
+  and the middle form -1/4 Q^(1/4)(Q;Q)_inf [Hi(-1) - Hi(1)] = -1/2 (Q;Q)_inf sum Q^(k^2)/(Q)_(2k-1): 6.15e-62  (size 1)  ok
+ALL OK

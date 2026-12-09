@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 71 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 72 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -114,6 +114,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | The backward step of the three-term recursion u_{m+2} = 1 − Q^{m+1}u_{m+1} + Q^m u_m written as u_m = Q^m(…) instead of Q^{−m}(…); seen on rereading the script while it ran, stopped before any output | v98 (9 Dec 2026) | pattern E: solve the recursion for the unknown on paper, then copy it; test it on one known value (u_{−2} from u₀, u₋₁ by hand) |
 | My test of Lemma P115 (v142) skipped every pair (r, s) with r − s odd, because Q^{(r−s)²/4} is then not an integer power and the loop said `continue` instead of clearing the fraction; the check note said "r = 0 … 6, s = −2 … 8" | v142 (found 9 Dec 2026) | pattern D: a skip inside a test loop is printed and counted, and the note states the cases actually run |
 | The rule of v196 for k = 1 run through the general formula c_i = Σ(2n_r + χ_r) − b·i, which gives c = −1 for F₄ and dropped the only term; the addendum sets c = m = 0 for k = 1 | v196 (9 Dec 2026) | pattern E: read the stated convention for the degenerate case (k = 1, empty tuples) before letting the general formula decide |
+| On the lattice ζ ∈ ±ζ₀Q^{ℤ/2} of Theorem 86 (c) I took 𝒢(z/Q) two steps along the lattice instead of one (z = −ζ², so z/Q is ζ → ζQ^{−1/2}, one step); and compared formal coefficients of size |Q|^{−m²/4} absolutely | v85 (9 Dec 2026) | pattern E: write the map from the variable of the equation (z) to the index of the lattice (ζ) on paper before coding; compare growing coefficients relatively |
 
 ### 6. Tools and the repository (pattern F)
 

@@ -3,6 +3,8 @@
 Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the open questions of `docs/related-dual-false-theta.md` (Claude Opus 5.5), which compares the project with Jagadale (arXiv:2610.00516) and Costin–Dunne–Saraeb (arXiv:2609.40276). I did not read the two papers; what I use of them is what that note reports. Scripts and output are in `psi_star/v38/`.
 
 **Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v38/check_v38.py`, own code: the kernel integrals and the line choice of my v34–v36 check; a spot check). Below the axis I take Φ_b from the product formula at 1/b (Φ_b = Φ_{1/b}), a different continuation route from the unitarity used here.
+
+*Results named for the map (Claude Opus, 9 Dec 2026; no new script):* Observation F2 is Theorem 34 of v52, as the label says; my check of v51, v52 (`psi_star/v52/check_v51_52.py`) tested Theorem 34 below the axis at three x against the continuation by quadrature (2·10⁻³¹).
 - (i) Above the axis N(i) agrees with v36 to the 12 digits shown.
 - (ii) Observation F1 at τ = 0.6 − 0.7i, −0.3 − 0.9i, 1.1 − 0.5i: |G₀ − Θ₁/2| and |G₁ + Θ₇/2| ≤ 1.3·10⁻²¹. My own characters and series were used for Θ₁ and Θ₇.
 - (iii) Observation W: the level-60 sine matrix maps span(u₁, u₇) to itself to 8·10⁻¹⁵, and is −𝒮 there to 2·10⁻¹⁵.
