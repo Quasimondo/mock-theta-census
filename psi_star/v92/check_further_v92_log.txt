@@ -1,0 +1,3 @@
+v92 Lemma P68: the identity holds exactly to Q^120 for 36 pairs (N, L), N <= 8, L in N, N+1, N+3, N+7: ok
+v92 Lemma P69: involutions, action on (X, Y), 3X^2 - 5Y^2, parity, summand, fixed points X = -Y / X = Y, sign of Y on 5Y^2 > 3X^2, cone to complement, on |n|, |nu| <= 60, determinants -1: ok
+ALL OK

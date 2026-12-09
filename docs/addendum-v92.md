@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item 
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v92/check_v92.py`, own code from the text, Hi and Tt as in my v85 check; nothing from `forms.py`, `m8.py`, `structure.py`; 40 digits at Q = 0.3 + 0.2i). Theorem 94 (a) at ζ = 0.7 + 0.3i (4·10⁻⁴¹); (b) at k = 0, Ĝ(−1) = ½𝔐 and C(1) = −½(𝔐 + 𝔇) (4·10⁻⁴¹); Theorem 95 (i) (at Q = 0.1 + 0.1i with 2400 digits, because the terms cancel to about |Q|^{(n+1)²}; 7·10⁻⁴³), (ii) with Σw_m = 1, (iii), (iv) (≤ 9·10⁻⁴¹); Theorem 96, F(1) = 𝔐 and the functional equation at x = 1.3 − 0.4i (1.3·10⁻⁴⁰; the series converges for |Q| < |x| < 1/|Q|, so x and xQ must both lie there); Observation M8 exactly as integer power series to Q⁵⁰⁰, with P from the cone sum with weights 1 and ½. Not checked: Theorem 95 (v), Lemma P69 and §5, the companion at k = −1.
 
+*Further check (Claude Opus, 9 Dec 2026, `psi_star/v92/check_further_v92.py`, own code from the text):* Lemma P68 exactly as integer power series to Q¹²⁰ for N ≤ 8 and four L ≥ N each; Lemma P69, every claim (involutions, the action on (X, Y), 3X² − 5Y², the parity of n + ν, the exponent (5Y² − 3X² + 22)/120 of the summand, the fixed points, the sign of Y on 5Y² > 3X², the open cone mapped to |X′| > |Y′|) at all lattice points with |n|, |ν| ≤ 60, and the determinants. §5 and Theorem 95 (v) are still not checked.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **verified** (numerics or exact series to the stated order), **classical** (a known identity, quoted from memory and verified numerically here), **literature** (as quoted in v85).
 
 Notation of v85. |Q| < 1, (Q)ₙ = (Q;Q)ₙ, (Q)∞ = (Q;Q)∞, and 1/(Q)ₙ = 0 for n < 0.

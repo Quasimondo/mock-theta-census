@@ -19,3 +19,5 @@ Needs python-flint and sympy.
 - `check_hikami_lovejoy.py` — H_n(k, ℓ; 1; q) of Bringmann–Lovejoy–Rolen = q^{k−n}C^{(k,ℓ)}_{n−1}(q), the Habiro coefficients of Hikami–Lovejoy (5.10) (Claude Opus, 6 Dec 2026); `run_log_check_hikami_lovejoy.txt`.
 - `check_lovejoy_pairs.py` — Lovejoy 2014, (1.8) with K = k, ℓ → k − ℓ, equals H_n(k, ℓ; 0; q) of Bringmann–Lovejoy–Rolen (Claude Opus, 6 Dec 2026); `run_log_check_lovejoy_pairs.txt` (a few minutes, sympy).
 - `dual_remainder.py` — §6 item 1 again (6 Dec 2026): the sequence γ_ρ dual to Q^(−i)c_{2i}/(Q)_{2i} for ρ ≤ 18; γ_ρ/(Q^(ρ−1)(Q)_{2ρ}) begins with a sparse series with exponents linear in ρ (2 − 2Q − 2Q^(2ρ−6) + 2Q^(2ρ−3) − 2Q^(2ρ+1) + 2Q^(4ρ−17) − …); needs python-flint; `run_log_dual_remainder.txt`.
+
+- `check_further_v105.py` (Claude Opus, 9 Dec 2026): further independent check of the results the first check left out that need no integrals; output in `check_further_v105_log.txt`.

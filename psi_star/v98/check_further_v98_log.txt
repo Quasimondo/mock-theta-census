@@ -1,0 +1,25 @@
+A. Lemma P78: Phi_k^floor(n/k) divides (q;q)_n for k <= 6, n <= 30: ok
+   xi = (1.0 + 0.0j), j = 0, M = 1: tail at eps = 0.002, 0.001: 0.002, 0.001; log2 ratio 1.0 (>= M expected) ok
+   xi = (1.0 + 0.0j), j = 0, M = 2: tail at eps = 0.002, 0.001: 7.99e-6, 2.0e-6; log2 ratio 2.0 (>= M expected) ok
+   xi = (1.0 + 0.0j), j = 0, M = 3: tail at eps = 0.002, 0.001: 4.77e-8, 5.98e-9; log2 ratio 2.99 (>= M expected) ok
+   xi = (1.0 + 0.0j), j = 1, M = 1: tail at eps = 0.002, 0.001: 0.002, 0.001; log2 ratio 1.0 (>= M expected) ok
+   xi = (1.0 + 0.0j), j = 1, M = 2: tail at eps = 0.002, 0.001: 7.96e-6, 1.99e-6; log2 ratio 2.0 (>= M expected) ok
+   xi = (1.0 + 0.0j), j = 1, M = 3: tail at eps = 0.002, 0.001: 4.74e-8, 5.96e-9; log2 ratio 2.99 (>= M expected) ok
+   xi = (-1.0 + 0.0j), j = 0, M = 1: tail at eps = 0.002, 0.001: 0.024, 0.012; log2 ratio 1.0 (>= M expected) ok
+   xi = (-1.0 + 0.0j), j = 0, M = 2: tail at eps = 0.002, 0.001: 0.000379, 9.53e-5; log2 ratio 1.99 (>= M expected) ok
+   xi = (-1.0 + 0.0j), j = 0, M = 3: tail at eps = 0.002, 0.001: 8.83e-6, 1.13e-6; log2 ratio 2.97 (>= M expected) ok
+   xi = (-1.0 + 0.0j), j = 1, M = 1: tail at eps = 0.002, 0.001: 0.0239, 0.012; log2 ratio 0.997 (>= M expected) ok
+   xi = (-1.0 + 0.0j), j = 1, M = 2: tail at eps = 0.002, 0.001: 0.000375, 9.49e-5; log2 ratio 1.98 (>= M expected) ok
+   xi = (-1.0 + 0.0j), j = 1, M = 3: tail at eps = 0.002, 0.001: 8.71e-6, 1.12e-6; log2 ratio 2.96 (>= M expected) ok
+   xi = (-0.5 + 0.866j), j = 0, M = 1: tail at eps = 0.002, 0.001: 0.103, 0.0516; log2 ratio 1.0 (>= M expected) ok
+   xi = (-0.5 + 0.866j), j = 0, M = 2: tail at eps = 0.002, 0.001: 0.00357, 0.000911; log2 ratio 1.97 (>= M expected) ok
+   xi = (-0.5 + 0.866j), j = 0, M = 3: tail at eps = 0.002, 0.001: 0.00018, 2.38e-5; log2 ratio 2.92 (>= M expected) ok
+   xi = (-0.5 + 0.866j), j = 1, M = 1: tail at eps = 0.002, 0.001: 0.102, 0.0514; log2 ratio 0.994 (>= M expected) ok
+   xi = (-0.5 + 0.866j), j = 1, M = 2: tail at eps = 0.002, 0.001: 0.00352, 0.000904; log2 ratio 1.96 (>= M expected) ok
+   xi = (-0.5 + 0.866j), j = 1, M = 3: tail at eps = 0.002, 0.001: 0.000177, 2.36e-5; log2 ratio 2.91 (>= M expected) ok
+B. cone sums to Q^30000 (9 s)
+   zeta = +1, k = +1: |u_k - formal series to s^K| over s in [0.012, 0.025]: K=0: 0.0268, K=2: 0.000207, K=4: 6.44e-6, K=6: 4.34e-7, K=8: 5.14e-8 ok (9 s)
+   zeta = +1, k = +2: |u_k - formal series to s^K| over s in [0.012, 0.025]: K=0: 0.0261, K=2: 0.000133, K=4: 4.09e-6, K=6: 2.73e-7, K=8: 3.23e-8 ok (10 s)
+   zeta = +1, k = -2: |u_k - formal series to s^K| over s in [0.012, 0.025]: K=0: 0.029, K=2: 0.000552, K=4: 2.04e-5, K=6: 1.49e-6, K=8: 1.85e-7 ok (10 s)
+   zeta = -1, k = +1: |u_k - formal series to s^K| over s in [0.0031, 0.0063]: K=0: 0.0347, K=2: 0.000386, K=4: 1.27e-5, K=6: 8.85e-7, K=8: 1.08e-7 ok (11 s)
+ALL OK

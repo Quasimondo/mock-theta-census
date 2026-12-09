@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the idea n
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v91/check_v91.py`, own code from the text; nothing from `two_variables.py`; a spot check of the parts without integrals, 30 digits). §3: κ₀ = (P;P²)∞/(2x·(−Q;Q)∞) against the constant of Lemma P50 of v83, x·κ₊·(−Q;Q)∞·J_Q³/(Π·J_B³) with κ₊ from Theorem 64, at four x with Im x < 0 (principal branches; relative ≤ 6·10⁻³¹), and the two laws of η quoted there (≤ 2·10⁻³¹); Lemma P67, the recursion for the Laurent coefficients read off from the equation (1.7·10⁻³⁰). Not checked: Theorem 93, Proposition W and §4 lines 1–3, which need the integrals.
 
+*Further check (Claude Opus, 9 Dec 2026, `psi_star/v91/check_further_v91.py`, own code from the text; no integrals; 40 digits):* Proposition W at two (Q, E, C) with |E| = 1.7, 1.43: the two basis sequences of the recursion decay at both ends (end terms ≤ 2·10⁻⁶²), the combination with Σ r_k = 0 gives a nonzero U with L_E·U ≤ 8·10⁻⁴¹ at two z, and for a basis sequence L_E·U = −(1 + E)·Σ r_k (≤ 7·10⁻⁴¹). Also the residues of the sums at μ = 1 that the proof in §1 uses, n/(−s;B)∞ at two (B, s) (≤ 10⁻¹⁹, the step). Theorem 93 itself is still not checked (its residue formula contains the integrals).
+
 Labels: **proved**, **proved, given …**, **verified** (numerics, 25 digits).
 
 Notation of v88: a point (a, c₀, x) with Im x < 0, Q, P, E, w̃, z = e^{2πia}, T; the member (Q, E) with its sums f_μ and flat solution n_Q; the dual member (P², −w̃P) with g_ν, n_P; ν_y, j₀, i₀, i₁, Φ_y, 𝒦_y, L_E; μ = e^{2πiα}, ν = e^{2πiα/x}. Conditions as in Theorem 89: κ̂ > −½ and y ∉ {q, q², …}, so that −E ∉ Q^ℤ.

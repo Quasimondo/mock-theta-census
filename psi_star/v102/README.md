@@ -10,3 +10,5 @@ Scripts of `docs/addendum-v102.md`.
 - `run_log.txt` — complete output of `python3 quadrant.py 300 5` (a few minutes). The default order 120 without part E takes a few seconds.
 - `contour.py` — mpmath, 30 digits, two values of Q: Theorem 110 (a) (the integral for u_k), the integrals for k = 2 (F₁ and F₃), the residues at t = Q^{n+1}, Kronecker's identity at x = y. About ninety seconds.
 - `run_log_contour.txt` — its complete output.
+
+- `check_further_v102.py` (Claude Opus, 9 Dec 2026): further independent check of the results the first check left out that need no integrals; output in `check_further_v102_log.txt`.

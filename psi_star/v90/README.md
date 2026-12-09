@@ -13,3 +13,5 @@ Script for `docs/addendum-v90.md`: the steps of the proof of Theorem 92 (Observa
 The theorem itself is tested in `psi_star/v89/limit_q.py` (line 5 of its log). The classes `Reg` and `Side` are the ones of v89, copied.
 
 Run: `python3 connection.py > run_log.txt`.
+
+- `check_further_v89_90.py` (Claude Opus, 9 Dec 2026): further independent check of the results the first check left out that need no integrals; output in `check_further_v89_90_log.txt`.

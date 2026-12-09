@@ -17,3 +17,5 @@ Scripts for `docs/addendum-v92.md` (the member y = q at z = −1: the closed for
   4. sharp tails of the theta series of the diagonal against the tails of its q-hypergeometric series.
 
 Run: `python3 forms.py > run_log_forms.txt; python3 m8.py 6000 > run_log_m8.txt; python3 structure.py > run_log_structure.txt`.
+
+- `check_further_v92.py` (Claude Opus, 9 Dec 2026): further independent check of the results the first check left out that need no integrals; output in `check_further_v92_log.txt`.

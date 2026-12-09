@@ -1,0 +1,23 @@
+phi_1, phi_3, phi_5 = x , 1 , 1/x - x/q + 1/q ;  psi_1, psi_2 = 1 , 1 + 1/x
+   the printed phi_1, phi_3, phi_5, psi_1, psi_2 are recovered: True (1 s)
+k = 2, l = 1, (alpha, beta) = (1, 3): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(2, 1), (4, -1), (6, 1)])  (1 s)
+k = 2, l = 1, (alpha, beta) = (3, 3): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(1, 1), (2, -1), (4, 2)])  (1 s)
+k = 2, l = 1, (alpha, beta) = (5, 3): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(0, 1), (1, -1), (2, 1)])  (1 s)
+k = 2, l = 2, (alpha, beta) = (1, 1): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(1, 1), (2, 1), (3, -1)])  (1 s)
+k = 2, l = 2, (alpha, beta) = (3, 1): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(0, 1), (3, 1), (5, -1)])  (1 s)
+k = 2, l = 2, (alpha, beta) = (5, 1): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(0, 1), (1, -1), (3, 1)])  (1 s)
+k = 3, l = 1, (alpha, beta) = (1, 5): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(3, 1), (5, -1), (8, 1)])  (2 s)
+k = 3, l = 1, (alpha, beta) = (3, 5): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(2, 1), (3, -1), (5, 1)])  (2 s)
+k = 3, l = 1, (alpha, beta) = (5, 5): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(1, 1), (2, -1), (4, 1)])  (2 s)
+k = 3, l = 1, (alpha, beta) = (7, 5): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(0, 1), (1, -1), (2, 1)])  (2 s)
+k = 3, l = 2, (alpha, beta) = (1, 3): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(2, 1), (3, 1), (4, -1)])  (3 s)
+k = 3, l = 2, (alpha, beta) = (3, 3): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(1, 1), (3, -1), (4, 2)])  (3 s)
+k = 3, l = 2, (alpha, beta) = (5, 3): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(0, 1), (5, 1), (6, 1)])  (3 s)
+k = 3, l = 2, (alpha, beta) = (7, 3): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(0, 1), (1, -1), (3, 1)])  (3 s)
+k = 3, l = 3, (alpha, beta) = (1, 1): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(1, 1), (2, 1), (5, -1)])  (5 s)
+k = 3, l = 3, (alpha, beta) = (3, 1): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(0, 1), (2, 1), (8, 1)])  (5 s)
+k = 3, l = 3, (alpha, beta) = (5, 1): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(0, 1), (2, -1), (3, 1)])  (5 s)
+k = 3, l = 3, (alpha, beta) = (7, 1): A_alpha + N+ + L_A = 0: True;  B_alpha - N+ - L_B = 0: True  control (A + N+ alone when d >= 2, A - N+, both series nonzero): True (to q^100; N+ starts [(0, 1), (1, -1), (4, 1)])  (5 s)
+Lemma P85: the two ternary forms agree: True ; Y - X = -(Y' + X'): True ; the inverse as printed: True ; determinant -1
+Lemma P84 (E1', E2', O1', O2') against Schur's sums, exactly, i <= 20 (E for i >= 1): True
+ALL OK

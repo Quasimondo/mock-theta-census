@@ -1,0 +1,27 @@
+Q = (0.3 + 0.2j)
+  Lemma P80, k = +0: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 1.1e-31  (size 0.314)  ok
+  Lemma P80, k = -1: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 4.44e-32  (size 0.167)  ok
+  Lemma P80, k = +1: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 4.01e-31  (size 0.693)  ok
+  Lemma P80, k = +2: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 9.87e-31  (size 1.02)  ok
+  Lemma P80, k = +3: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 7.18e-31  (size 1.12)  ok
+  Lemma P80, k = -2: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 5.51e-32  (size 0.154)  ok
+  Lemma P80, k = -3: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 1.54e-32  (size 0.105)  ok
+  Lemma P80, k = -4: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 9.24e-33  (size 0.0558)  ok
+  Lemma P81, g = t^-2/(1-t)^2, r = 0.6: 1.42e-30  (size 3.94)  ok
+  Lemma P81, g = t^-2/(1-t)^2, r = 0.8: 1.52e-29  (size 3.94)  ok
+  Corollary 7: P1 as the contour integral: 2.47e-31  (size 0.314)  ok
+  Corollary 7: P3 as the contour integral: 1.56e-31  (size 0.462)  ok
+Q = (-0.25 + 0.35j)
+  Lemma P80, k = +0: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 1.03e-31  (size 0.171)  ok
+  Lemma P80, k = -1: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 2.48e-31  (size 0.343)  ok
+  Lemma P80, k = +1: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 2.94e-31  (size 0.391)  ok
+  Lemma P80, k = +2: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 1.48e-31  (size 0.963)  ok
+  Lemma P80, k = +3: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 6.97e-31  (size 0.982)  ok
+  Lemma P80, k = -2: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 1.1e-31  (size 0.362)  ok
+  Lemma P80, k = -3: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 4.93e-32  (size 0.223)  ok
+  Lemma P80, k = -4: u_k = 1/2 Q^-k (Q)_inf L[t^k/(t;Q)_inf]: 1.74e-32  (size 0.125)  ok
+  Lemma P81, g = t^-2/(1-t)^2, r = 0.6: 4.11e-30  (size 5.11)  ok
+  Lemma P81, g = t^-2/(1-t)^2, r = 0.8: 1.98e-29  (size 5.11)  ok
+  Corollary 7: P1 as the contour integral: 3.61e-31  (size 0.171)  ok
+  Corollary 7: P3 as the contour integral: 1.3e-30  (size 0.797)  ok
+ALL OK

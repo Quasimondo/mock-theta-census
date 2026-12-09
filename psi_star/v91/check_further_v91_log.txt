@@ -1,0 +1,13 @@
+Prop. W, Q = (0.3 + 0.25j), |E| = 1.7: largest end term of the two basis sequences 1.9e-92 (absolute convergence)
+  sum r_k of the combination: 2.19e-41  (size 2.02)  ok
+  L_E U at z = (0.37 + 0.61j): 6.42e-41  (size 0.314)  ok
+  L_E U at z = (-2.3 + 1.4j): 6.3e-41  (size 0.123)  ok
+  L_E U for a basis sequence against -(1+E) sum r_k: 2.3e-41  (size 1.27)  ok
+Prop. W, Q = (-0.2 + 0.4j), |E| = 1.43: largest end term of the two basis sequences 7.48e-63 (absolute convergence)
+  sum r_k of the combination: 2.82e-42  (size 1.69)  ok
+  L_E U at z = (0.37 + 0.61j): 8.28e-41  (size 0.413)  ok
+  L_E U at z = (-2.3 + 1.4j): 4.48e-41  (size 0.71)  ok
+  L_E U for a basis sequence against -(1+E) sum r_k: 6.49e-41  (size 1.69)  ok
+Thm 93 proof: Res_(mu=1) of the sum, (B, s) = ((0.3 + 0.25j), (0.4 - 0.7j)): 3.02e-20  (size 0.311)  ok
+Thm 93 proof: Res_(mu=1) of the sum, (B, s) = ((-0.15 + 0.35j), (-1.6 + 0.5j)): 2.1e-20  (size 0.504)  ok
+ALL OK

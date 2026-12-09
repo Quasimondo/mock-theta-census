@@ -10,3 +10,5 @@ Script for `docs/addendum-v91.md` (the direction as a second variable for the wh
 Uses `psi_star/v56/y1_below.py` and `psi_star/v55/k1_below.py` for the integrals below the axis.
 
 Run: `python3 two_variables.py > run_log.txt`.
+
+- `check_further_v91.py` (Claude Opus, 9 Dec 2026): further independent check of the results the first check left out that need no integrals; output in `check_further_v91_log.txt`.

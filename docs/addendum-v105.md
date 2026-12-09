@@ -6,6 +6,8 @@ Session of 2 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Task: pro
 
 *Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Observation M15 is checked above for k = 2, α = 3 only.
 
+*Further check (Claude Opus, 9 Dec 2026, `psi_star/v105/check_further_v105.py`, own code from the text; exact):* Corollary 9 for k = 2 and k = 3, all 18 components (α, β) and both series: A_α + 𝒩⁺ + Σ_{i=1}^{d−1} q^{−i(d−i)} = 0 and B_α − 𝒩⁺ − Σ_{i=0}^{e} q^{−i(e−i)} = 0 to q¹⁰⁰, with H_n from (1.1) of the paper as quoted in v101 §1, φ_α and ψ_m (up to φ₇, ψ₄) solved from their definitions in §1 (the printed φ₁, φ₃, φ₅, ψ₁, ψ₂ come out), 𝒩⁺ summed over the lattice; controls (𝒩⁺ with the other sign, and without the Laurent polynomial where d ≥ 2) fail. The lattice-point counting in the proof of (i) was read. Lemma P84, all four identities against Schur's sums as quoted, exactly for i ≤ 20 (Lean has it too). Lemma P85 symbolically: the two ternary forms, Y − X = −(Y′ + X′), the printed inverse, determinant −1.
+
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order), **literature (read)**, **classical**.
 
 Notation. p = 2k + 3, p′ = 2k + 1, β = 2k − 2ℓ + 1 (1 ≤ ℓ ≤ k), α odd. H_n(k, ℓ; b; q) the polynomials of the paper (v101 §1). For a component (α, β), with X = 2pn + α, Y = 2p′ν + β and Q(a) = α²/(8p) − β²/(8p′):

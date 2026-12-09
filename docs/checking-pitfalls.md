@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 67 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 69 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -51,6 +51,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | Quadrature stopped at u = 60 and missed 5·10⁻¹³ | v121 | integrate to infinity, or bound the tail |
 | Gauss–Legendre on the arcs of Cauchy's integral with 40 panels of 24 points: enough at n ≤ 900, but at n = 1600 the arc integral M*(n) ≈ 2·10²¹ moved by 7·10⁶ with more points, 1 per cent of the remainder OE − M* − W* there | v189 | pattern A: the number of nodes from the number of oscillations (nλt_n ≈ 2√n radians); compare two rules at the largest n |
 | Σ(−1)ⁿOE(n)e^{−nt} from the integers OE(n), n ≤ 2501, at t = 0.02 and 0.01: the terms of size e^{1.4√n − nt} need n up to several 10⁴ there | v189 | pattern A: the last index from the size of the terms; at small t use the series of the function instead |
+| The tail bound O((1 − r)^M) of Lemma P78 tested at 1 − r = 0.02 and 0.01: at ξ = −1 and e(1/3) the log₂ ratio was 1.3 to 2.6 where M = 2, 3 was expected, because the terms that dominate there have ε·m²k² of order 1, outside the regime of the bound; at 0.002 and 0.001 the ratios are M − 0.09 to M | v98 (9 Dec 2026) | pattern A: before testing a rate, put ε where the bound's own terms are small (here ε·m²k² ≪ 1 for the first m ≥ M) |
 
 ### 3. Laurent series and offsets (pattern A)
 
@@ -110,6 +111,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | The same number field counted twice because PARI printed its polynomial in different variables (y, T); and SnapPy's `name()` of a closed census manifold without its Dehn filling (m003 for m003(−3,1)) | v183 | pattern E: bring every object to one canonical form (variable x, then polredabs; `str(M)`) before comparing or counting |
 | The remainder R of Lemma P185 (b) computed with the principal logarithm of the whole product 1/(z; Q)∞: off by multiples of 2πi, so |R| looked unbounded | v189 | pattern E: the logarithm of a product is the sum of the principal logarithms of its factors (the branch of the series), not the principal logarithm of the product |
 | A list of coefficients read from `check_v45_log.txt` (my own check) where the text meant `run_log.txt` (the output of v45's formal expansion): the line was not found | v190 | pattern E: name the file a number comes from, and read it from there |
+| The backward step of the three-term recursion u_{m+2} = 1 − Q^{m+1}u_{m+1} + Q^m u_m written as u_m = Q^m(…) instead of Q^{−m}(…); seen on rereading the script while it ran, stopped before any output | v98 (9 Dec 2026) | pattern E: solve the recursion for the unknown on paper, then copy it; test it on one known value (u_{−2} from u₀, u₋₁ by hand) |
 
 ### 6. Tools and the repository (pattern F)
 
