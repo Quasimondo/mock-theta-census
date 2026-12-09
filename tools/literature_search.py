@@ -172,17 +172,24 @@ class S2:
         d = self.call("GET", "/graph/v1/paper/search/match", params={"query": title, "fields": "title,year,externalIds"})
         if d and d.get("data"):
             return d["data"][0]
+        log(f"empty: no title match for [{title[:60]}]")
         return None
 
     def recommend(self, pos, neg, limit=100):
         d = self.call("POST", "/recommendations/v1/papers/", params={"limit": limit, "fields": FIELDS},
                       json={"positivePaperIds": pos, "negativePaperIds": neg})
-        return (d or {}).get("recommendedPapers", [])
+        res = (d or {}).get("recommendedPapers", [])
+        if d is not None and not res:
+            log(f"empty: no recommendations for {len(pos)} positive, {len(neg)} negative seeds")
+        return res
 
     def search(self, query, limit=50):
         d = self.call("GET", "/graph/v1/paper/search",
                       params={"query": query, "fields": FIELDS, "limit": limit})
-        return (d or {}).get("data", [])
+        res = (d or {}).get("data", [])
+        if d is not None and not res:
+            log(f"empty: search [{query[:60]}] returned no papers")
+        return res
 
     def paper(self, ident):
         """A paper by Semantic Scholar id, `arXiv:...` id, or title."""
@@ -195,6 +202,7 @@ class S2:
         return self.call("GET", f"/graph/v1/paper/{m['paperId']}", params={"fields": FIELDS})
 
     def references(self, pid, limit=1000):
+        path_kind = "references"
         out, off = [], 0
         while off < limit:
             d = self.call("GET", f"/graph/v1/paper/{pid}/references",
@@ -205,9 +213,12 @@ class S2:
             if "next" not in d:
                 break
             off = d["next"]
+        if not out:
+            log(f"empty: no papers in {path_kind} of {pid}")
         return out
 
     def citations(self, pid, limit=1000):
+        path_kind = "citations"
         out, off = [], 0
         while off < limit:
             d = self.call("GET", f"/graph/v1/paper/{pid}/citations",
@@ -218,6 +229,8 @@ class S2:
             if "next" not in d:
                 break
             off = d["next"]
+        if not out:
+            log(f"empty: no papers in {path_kind} of {pid}")
         return out
 
 
@@ -332,6 +345,16 @@ def write(a, anchors, neg, unresolved, cand):
                 f"score = 2 × (number of anchors/groups it comes from) + keyword weight.\n\n")
         if unresolved:
             f.write("Unresolved titles: " + "; ".join(unresolved) + "\n\n")
+        above = sum(1 for r in rows if r[0] >= a.min_score)
+        below = len(rows) - above
+        hist = {}
+        for r in rows:
+            hist[r[0]] = hist.get(r[0], 0) + 1
+        f.write(f"New candidates: {len(rows)}, of them {above} with score ≥ {a.min_score} (listed) "
+                f"and {below} below (not listed; `--rerank --min-score N` lists them from the "
+                f"cache without new requests). Already in the library: {len(known)}.\n\n"
+                "Scores of the new candidates (score: count): "
+                + ", ".join(f"{k}: {v}" for k, v in sorted(hist.items(), reverse=True)) + "\n\n")
         f.write(f"## New (score ≥ {a.min_score})\n\n")
         for r in rows:
             if r[0] >= a.min_score:
@@ -339,7 +362,9 @@ def write(a, anchors, neg, unresolved, cand):
         f.write("\n## Already in docs/library.md\n\n")
         for r in sorted(known, key=lambda r: -r[0]):
             f.write(fmt(*r))
-    print(f"wrote {a.out} ({sum(1 for r in rows if r[0] >= a.min_score)} new above the threshold)")
+    above = sum(1 for r in rows if r[0] >= a.min_score)
+    print(f"wrote {a.out}: {len(cand)} candidates, {len(rows)} new, {above} of them with score "
+          f">= {a.min_score} (listed), {len(rows) - above} below (not listed), {len(known)} in the library")
 
 
 def requests_mode(a):
