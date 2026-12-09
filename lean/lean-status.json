@@ -1608,6 +1608,61 @@
    ]
   },
   {
+   "id": "Lemma P142",
+   "v": 153,
+   "kind": "Lemma",
+   "label": "P142",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved",
+    "the sums over ρ": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.lemmaP142_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP142.lean",
+     "line": 827,
+     "scope": "**Lemma P142 (i)** (v153). For `1 ≤ ρ′ ≤ k` and `c ≥ 0`: `R_c(ρ′) = −¼·Σ_{n≥1} γ_n sⁿ·Σ_i E_i·(s^{−(n+i)} − s^{n+i})·a_{c,ρ′}(n + i)` and `S_c(ρ′) = ¼·Σ_i E_i·(s^{−i} − s^i)·a_{c,ρ′}(i)`, all sums convergent."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP142_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP142.lean",
+     "line": 871,
+     "scope": "**Lemma P142 (ii)** (v153), coefficient by coefficient: for `1 ≤ ρ ≤ k`, `ρ′ = k + 1 − ρ` and every `M`, `s^{−ρ}[z^M](ϑ_{ρ′} − ϑ_{−ρ′}) = −s^{−(M+k+1)}[z^{M+k+1}](ϑ_ρ − ϑ_{−ρ})`, which is the coefficient of `z^M` in `s^{−ρ}(ϑ_{ρ′} − ϑ_{−ρ′})(z) = −z^{−k−1}(ϑ_ρ − ϑ_{−ρ})(z/s)`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP142_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP142.lean",
+     "line": 895,
+     "scope": "**Lemma P142 (iii)** (v153). For `c ≥ 0` and every integer `n`: `½Σ_ρ C_{ℓ,ρ}s^{−ρ}·Σ_i E_i(s^{−(n+i)} − s^{n+i})·a_{c,ρ′}(n + i) = w_c(n)`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP142_sums",
+     "part": "the sums over ρ",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP142.lean",
+     "line": 912,
+     "scope": "**Lemma P142** (v153), the sums over `ρ` (the conclusion \"Hence …\"): for `c ≥ 0`, `Σ_ρ C_{ℓ,ρ}s^{−ρ}R_c(ρ′) = −½Σ_{n≥1} γ_n sⁿ·w_c(n)` and `Σ_ρ C_{ℓ,ρ}s^{−ρ}S_c(ρ′) = ½·w_c(0)`, with the sums over `κ` convergent."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP142",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP142.lean",
+     "line": 943,
+     "scope": "**Lemma P142** (v153), all parts: (i), (ii), (iii) and the sums over `ρ`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P143",
    "v": 153,
    "kind": "Lemma",
