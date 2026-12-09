@@ -1092,9 +1092,18 @@
    "status": "partial",
    "parts": {
     "b": "proved",
-    "c": "proved"
+    "c": "proved",
+    "d": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.Paths.XX_top",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP118.lean",
+     "line": 45,
+     "scope": "**Lemma P116 (d)** of v143: `X_L(k, s) = Q^{(L−k+s)/2}·X_L(1, k + 1 − s)` for `1 ≤ s ≤ k`."
+    },
     {
      "name": "MockTheta.Paths.XX_succ",
      "part": "b",
@@ -1141,9 +1150,18 @@
    "status": "partial",
    "parts": {
     "a": "proved",
+    "b": "proved",
     "b, for the grouped coefficients Tgen ℓ 1": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V152.m29b_T3",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary23.lean",
+     "line": 215,
+     "scope": "**Observation M29 (b)** (v143), **Theorem 143 (b)** of v146 for `F₃`, in the text's form: `(−1)^{s+1}(Q)_s(Q)_{κ−1}·T³_ℓ[s, κ] = Σ_ρ Q^{E}·X_s(ℓ, ρ)·X̃_{κ−1}(1, k + 1 − ρ)` for `κ ≥ 1`, `E = (s² + κ² − 6κ + ℓ² + 2ℓ − 2ℓρ + 2(k − 1)ρ − k² + 1)/4`."
+    },
     {
      "name": "MockTheta.V152.m29a",
      "part": "a",
@@ -1179,6 +1197,44 @@
      "file": "lean/MockTheta/M29.lean",
      "line": 677,
      "scope": "**Corollary 21 (a)** (v144): for every component the rule collapses with the matrix `C`: `rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r]` and `rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P118",
+   "v": 144,
+   "kind": "Lemma",
+   "label": "P118",
+   "status": "partial",
+   "parts": {
+    "the identity for X_L of k+1 and s": "proved",
+    "the row sum 𝔑_k+1,ρ": "proved",
+    "the row sum 𝔑_k,ρ": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.frakN_top",
+     "part": "the row sum 𝔑_k+1,ρ",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary23.lean",
+     "line": 132,
+     "scope": "**Lemma P118** (v144), the row `k + 1`: `𝔑_{k+1,ρ} = Q^{(k+1)/2}·𝔐³_ρ` for `1 ≤ ρ ≤ k`."
+    },
+    {
+     "name": "MockTheta.V152.frakN_k",
+     "part": "the row sum 𝔑_k,ρ",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary23.lean",
+     "line": 149,
+     "scope": "**Lemma P118** (v144), the row `k`: `𝔑_{k,ρ} = Q^{k/2}·𝔐³_ρ[1]` for `1 ≤ ρ ≤ k`."
+    },
+    {
+     "name": "MockTheta.Paths.lemmaP118_X",
+     "part": "the identity for X_L of k+1 and s",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP118.lean",
+     "line": 71,
+     "scope": "**Lemma P118** (v144), the identity of the finitized characters: for `L ≥ 1` and `1 ≤ s ≤ k`, `X_L(k + 1, s) = −Q^{s−k−1}(1 − Q^L)·X_{L−1}(1, k + 1 − s)`."
     }
    ]
   },
@@ -1244,7 +1300,7 @@
      "part": "c, the rules of A_α",
      "status": "proved",
      "file": "lean/MockTheta/Theorem141cA.lean",
-     "line": 199,
+     "line": 201,
      "scope": "**Theorem 141 (c)** (v145), for the rules of `A_α`: if Observation M29 (b) holds for `k` and `ℓ`, then `rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]` for every `α = 2n + 1`."
     }
    ]
@@ -1256,9 +1312,18 @@
    "label": "23",
    "status": "partial",
    "parts": {
-    "a, R_k,ℓ and the rules of B_α and A_α": "proved"
+    "a, R_k,ℓ and the rules of B_α and A_α": "proved",
+    "a, R³_k,ℓ and the rows B_2k+1, A₃, A₁": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V152.corollary23_a_rows",
+     "part": "a, R³_k,ℓ and the rows B_2k+1, A₃, A₁",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary23.lean",
+     "line": 254,
+     "scope": "**Corollary 23 (a)** (v146), the parts for `R^{(3)}_{k,ℓ}` and the rows `B_{2k+1}`, `A₃`, `A₁`: `R^{(3)}_{k,ℓ} = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ`, `rule(B_{2k+1}) = Σ_ρ C_{ℓ,ρ}·𝔑_{1,ρ}`, `rule(A₃) = −Q^{(1−k)/2}·Σ_ρ C_{ℓ,ρ}·𝔑_{k,ρ}` and `rule(A₁) = −Q^{−k/2}·Σ_ρ C_{ℓ,ρ}·𝔑_{k+1,ρ}`."
+    },
     {
      "name": "MockTheta.V152.corollary23_a",
      "part": "a, R_k,ℓ and the rules of B_α and A_α",
@@ -1336,9 +1401,18 @@
    "parts": {
     "a": "proved",
     "b, F₁": "proved",
+    "b, F₃": "proved",
     "b, F₃ for the grouped coefficients Tgen ℓ 1": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V152.m29b_T3",
+     "part": "b, F₃",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary23.lean",
+     "line": 215,
+     "scope": "**Observation M29 (b)** (v143), **Theorem 143 (b)** of v146 for `F₃`, in the text's form: `(−1)^{s+1}(Q)_s(Q)_{κ−1}·T³_ℓ[s, κ] = Σ_ρ Q^{E}·X_s(ℓ, ρ)·X̃_{κ−1}(1, k + 1 − ρ)` for `κ ≥ 1`, `E = (s² + κ² − 6κ + ℓ² + 2ℓ − 2ℓρ + 2(k − 1)ρ − k² + 1)/4`."
+    },
     {
      "name": "MockTheta.V152.m29a",
      "part": "b, F₁",

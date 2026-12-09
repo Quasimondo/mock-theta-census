@@ -561,8 +561,8 @@ coefficients `Tgen ℓ 1`: `(−1)ˢ(Q)_s(Q)_κ·Tgen(s + κ, κ) = Σ_ρ Q^{E}�
 
 Scope: in `K((s))`, `Q = s²`, over any field `K`; `k = K' + 2 ≥ 2`, `1 ≤ ℓ ≤ k`, all `s, κ ≥ 0`.
 The statement `M29b` of `Theorem141cA.lean`, for `Tgen ℓ 1 K' (s + κ) κ`, which is
-`−Q^{κ+1}T³_ℓ[s, κ + 1]` (checked numerically, not proved): so this is the text's statement at
-`κ + 1`, multiplied by `Q^{κ+1}`, with `T³` replaced by the grouped coefficients of the tuples.
+`−Q^{κ+1}T³_ℓ[s, κ + 1]` (`Tgen_eq_T3` of `Corollary23.lean`): so this is the text's statement
+at `κ + 1`, multiplied by `Q^{κ+1}`; the text's form is `m29b_T3` there.
 Proof as in the text: `(T)` (`T_eq`), Theorem 143 (a) (`phiR_paths1`), the cut (`cut_sum`) and the
 forms (F), (B′) of Lemma P120.
 
@@ -688,9 +688,9 @@ theorem corollary21_a (h2 : (2 : K) ≠ 0) (K' ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (h
 `rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]`.
 
 Scope: as `corollary21_a` (`K` a field with `2 ≠ 0`, used for `A_α`; `k = K' + 2`, `1 ≤ ℓ ≤ k`);
-`R_{k,ℓ}` is `ruleB` with weight `1` and `𝔐_ρ = frakN k 1 ρ`. Not formalised: `R^{(3)}_{k,ℓ}`
-(the rule of `F₃` without weight) and the three rows `rule(B_{2k+1})`, `rule(A₃)`, `rule(A₁)`
-(Lemma P118 of v144).
+`R_{k,ℓ}` is `ruleB` with weight `1` and `𝔐_ρ = frakN k 1 ρ`. The parts for `R^{(3)}_{k,ℓ}` and
+the three rows `rule(B_{2k+1})`, `rule(A₃)`, `rule(A₁)` are `corollary23_a_rows`
+(`Corollary23.lean`, with Lemma P118 of v144).
 
 [formalises: v146 Corollary 23 (a, R_k,ℓ and the rules of B_α and A_α)] -/
 theorem corollary23_a (h2 : (2 : K) ≠ 0) (K' ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ K' + 2) :

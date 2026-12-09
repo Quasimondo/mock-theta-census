@@ -72,8 +72,9 @@ variable (K) in
 /-- **Observation M29 (b)** (v143) for `k = K + 2` and `ℓ`, in the normalisation of `Tgen ℓ 1`:
 `(−1)ˢ(Q)_s(Q)_κ·Tgen(s + κ, κ) = Σ_{1≤ρ≤k} Q^{E}·X_s(ℓ, ρ)·X̃_κ(1, k + 1 − ρ)` for all
 `s, κ ≥ 0`, `E = (s² + κ² + ℓ² + 2ℓ − 2ℓρ + 2(k − 1)ρ − k²)/4`. With
-`Tgen ℓ 1 K' (s + κ) κ = −Q^{κ+1}·T³_ℓ[s, κ + 1]` (checked numerically for `k = 2, 3, 4`,
-`s, κ ≤ 4`: 109 non-zero cases) this is the text's
+`Tgen ℓ 1 K' (s + κ) κ = −Q^{κ+1}·T³_ℓ[s, κ + 1]` (`Tgen_eq_T3` of `Corollary23.lean`, with
+`T³` the coefficient of `u_{−κ}` of the terms with `j = s`; also checked numerically against the
+display of v143 for `k = 2, 3, 4`, `s, κ ≤ 4`: 109 non-zero cases) this is the text's
 `(−1)^{s+1}(Q)_s(Q)_{κ−1}T³_ℓ[s, κ] = Σ_ρ Q^{E₃}X_s(ℓ, ρ)X̃_{κ−1}(1, k + 1 − ρ)` at `κ + 1`,
 multiplied by `Q^{κ+1}`. -/
 def M29b (K' ℓ : ℕ) : Prop :=
@@ -193,7 +194,8 @@ is the hypothesis `M29b`, in the normalisation of the grouped coefficients `Tgen
 (`= −Q^{κ+1}T³_ℓ[s, κ + 1]`; Theorem 143 of v146: `m29b` in `M29.lean`). `𝔐³_ρ[φ_α]` is
 `frakM3` of Theorem 148 (sum over `λ = κ − 1` with `X̃_λ(1, k + 1 − ρ)`); Lemma P118 of v144 is
 not used.
-The statement for `R^{(3)}_{k,ℓ}` (the rule of `F₃(k, ℓ)`, without weight) is not formalised.
+The statement for `R^{(3)}_{k,ℓ}` (the rule of `F₃(k, ℓ)`, the case `n = 0`) is in
+`corollary23_a_rows` (`Corollary23.lean`).
 
 [formalises: v145 Theorem 141 (c, the rules of A_α)] -/
 theorem theorem141_c_A (h2 : (2 : K) ≠ 0) (K' ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ K' + 2)
