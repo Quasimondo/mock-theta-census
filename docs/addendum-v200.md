@@ -135,12 +135,12 @@ Corollary 63: v196 (the rule against the cone sums, k ≤ 4) and `psi_star/v198/
 | the limit from the singularities of U(w) = CT[Θ·E·L̃(sz)·K_w(z)] at w = ±1/Q | derivation only: three poles pinch at z = 1/s, with a zero of Θ; not carried out | replaced by §1, §2 |
 | the starting values from the convergence of Q^{−i}G̃_i alone (no term (−1)ⁱ) | the three-term relation of Lemma P213 of v199 with this condition leaves one free constant (derivation) | one more condition is needed; the limit of η_κ gives both |
 
-4. **The first family.** Theorem 103 of v96 plays for the first family the part that Corollary 62 plays here, and its proof goes through the period relations of the Maass forms. The lattice values of the first family have the constant-term form of Theorem 144 of v149 and the sizes of Lemma P207 of v195. Their recurrence has three terms, so the argument of §3 does not carry over as it stands; whether the sizes fix both constants there was not examined.
+4. **The first family.** Theorem 103 of v96 plays for the first family the part that Corollary 62 plays here, and its proof goes through the period relations of the Maass forms. The lattice values of the first family have the constant-term form of Theorem 144 of v149 and the sizes of Lemma P207 of v195. Their recurrence has three terms, so the argument of §3 does not carry over as it stands; whether the sizes fix both constants there was not examined. They do not; v201 finds the second condition and proves Theorem 103 in this way (Theorem 213 there).
 
 ## 6. Open
 
 1. The check by the second instance.
-2. Theorem 103 of v96 by the method of this addendum (Remark 4).
+2. Theorem 103 of v96 by the method of this addendum (Remark 4): done in v201.
 3. The literature on the identities of Corollary 62 (Remark 2).
 4. From v198: the series of the second family that belong to the rows 2 ≤ r ≤ k.
 

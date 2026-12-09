@@ -1,0 +1,8 @@
+# psi_star/v201
+
+Script of `docs/addendum-v201.md` (Theorem 103 of v96 without the period relations).
+
+- `first.py` — 8 checks, 1 second, exact arithmetic: Lemma P216 (Θ·E² as a Lambert series; Laurent coefficients), Lemma P217 (the two vanishing sums), Lemma P218 and Theorem 212 (the size of the constant terms), the size of the double sums, the determinant, Theorem 213 for κ ≤ 12 from the definitions, and the two identities of Theorem 103 (cone sums of (5, 3) against the double sums).
+- `run_log.txt` — the complete output; ends with "all checks passed: True".
+
+Run: `python3 first.py > run_log.txt`.

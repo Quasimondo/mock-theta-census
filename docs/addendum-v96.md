@@ -28,7 +28,7 @@ Notation of v93 to v95 (g, f, G⁺, N, P₁, P₃, e = (11/60, 59/60), s_j = sin
 
      Σ_{|10n+3| ≤ |6ν+1|} w·(−1)^{n+ν}·Q^{(3ν²+ν)/2 − (5n²+3n)/2} = −½·(Q;Q)∞·Σ_{a,b≥1} Q^{ab}/(Q;Q)_{a+b−1},
 
-   and the companion identity for the cone |10n + 1| ≤ |6ν + 1| (w = 1 inside the cone, ½ on its boundary). In words: the negative Fourier coefficients of the two Maass forms of Bringmann, Lovejoy and Rolen with positive halves 𝒢(−1; q) and 𝒢(−q; q) are given by q-hypergeometric double sums, which are the values at z = −1, −1/Q of the continuation of the same series 𝒢(z; q) to |q| > 1.
+   and the companion identity for the cone |10n + 1| ≤ |6ν + 1| (w = 1 inside the cone, ½ on its boundary). In words: the negative Fourier coefficients of the two Maass forms of Bringmann, Lovejoy and Rolen with positive halves 𝒢(−1; q) and 𝒢(−q; q) are given by q-hypergeometric double sums, which are the values at z = −1, −1/Q of the continuation of the same series 𝒢(z; q) to |q| > 1. A second proof, in which every step is an identity of power series and the period relations are not used: v201 (Theorem 213 there).
 5. **Corollary 4 (proved, given Theorem 102 and Corollary 3 of v95).** ψ = Ψ: the function of kernel integrals of v93 is the period function of the Maass vector.
 6. **What "proved" means here.** Every link is an argument written in these notes or a quoted theorem (§4). None has been refereed. The second instance has checked many of them numerically, not line by line, and has not yet seen v93 to v96. Independent of the proof, the first identity holds for all coefficients below Q⁶⁰⁰⁰ and the second below Q³⁰⁰⁰ (v92, v93).
 

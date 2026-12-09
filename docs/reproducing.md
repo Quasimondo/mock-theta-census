@@ -210,6 +210,7 @@ cd ../v197 && python3 lattice1.py         # Theorem 207, Corollary 58: lattice v
 cd ../v198 && python3 second.py && python3 rows.py   # Lemmas P210, P211, Observation M79, Theorem 208: the second family for every k (7 s; sympy for check 2a)
 cd ../v199 && python3 recur.py            # Lemmas P212, P213, Theorem 209: the recurrence of the constant terms of the second family (1 s; sympy for check 1)
 cd ../v200 && python3 limit.py            # Theorems 210, 211, Corollary 62: the constant terms at large kappa; (H); Observation M79 (1 s)
+cd ../v201 && python3 first.py            # Theorems 212, 213: Theorem 103 of v96 by power series only (1 s)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

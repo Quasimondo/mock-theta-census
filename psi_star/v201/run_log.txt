@@ -1,0 +1,10 @@
+ok   1  Lemma P216: s (Q)_inf [z^N] Theta E^2 = [z^N] (1/z - z)(L(sz) - L(s/z)), |N| <= 14, below s^90
+ok   2  Lemma P217 (a): sum_kappa y_kappa/(Q)_kappa = 0 below Q^60 (y_kappa from the constant terms for kappa <= 12, where the recurrence of v149 is checked; by it beyond)
+ok   3  Lemma P217 (b): sum_kappa Q^kappa A'_(-kappa)/(Q)_kappa = 0 below Q^60 (A' from the definition for kappa <= 12; by Lemma P207 (ii) of v195 beyond)
+ok   4  Lemma P218 and Theorem 212: phi_L(N) = 2N - 1 + D + O(Q^(N-1)), psi_L(N) = D + O(Q^(N+2)), N <= 24; Q^(-kappa) y_kappa = 2 kappa - 1 - 2D + O(Q^(kappa-1)), kappa <= 12 (least order minus bound: 0, 1, 0)
+ok   5  -A'_(-kappa) = 2 kappa - 1 - 2D + O(Q^(kappa-1)), kappa <= 12 (least order minus bound: 0)
+ok   6  the determinant H g* - G h* has constant term -1 (it is -1 below Q^60); g_kappa -> G, h_kappa -> H
+ok   7  Theorem 213: y_kappa = -Q^kappa A'_(-kappa), 0 <= kappa <= 12, below Q^60 (both from their definitions)
+ok   8  Theorem 103 of v96: 2 P_1 = -A'_0 and 2 P_3 = -A'_(-1) (cone sums of (5, 3) against the double sums), below Q^60
+time 0 s
+all checks passed: True

@@ -1513,7 +1513,19 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Corollary 63 (proved, given Corollary 21 of v144, P135, P136 of v151): M78 of v196 for every k.
 - IDEA FOR NEXT: the same method for the first family = Theorem 103 of v96 without the Maass-form chain. There the recurrence is three-term (two free constants in one chain); sizes: Lemma P207 of v195 (A′_{−κ} = −2κ+1+2𝔇+O(Q^{κ−1})) and the Laurent coefficients of E(z)L(sz) (γ_n = Σ_bQ^{b(n−1−b)}: Σ_{n≤N}γ_n grows like 2N). Not examined.
 - Not yet checked by the second instance.
-- Next free numbers: addendum v201, Theorem 212, Lemma P216, Observation M80, Corollary 64.
+- (numbers of v201 used: Theorems 212, 213, Lemmas P216, P217, P218, Corollary 64)
+
+**v201 (9 Dec 2026): Theorem 103 of v96 by power series only. Script `psi_star/v201/first.py`.**
+- y_κ = Q^{κ/2}CT[ΘEH_κL(sz)] (first family; ỹ_κ of v149), a_κ = −Q^κA′_{−κ}. Same recurrence y_{κ+2} = Q^{κ+2}(y_κ+2) + Qy_{κ+1} ((γ) of v149; P207 (ii) of v195). δ_κ = Q^{−κ}(y_κ − a_κ) = δ₀h_κ + δ₁g_κ (Schur).
+- Lemma P216 (proved, Kronecker): ΘE² = (z⁻¹ − z)(L(sz) − L(s/z))/(s(Q)∞); L(t) − L(Q/t) = t(Q)∞²ϑ(t²)/ϑ(t)², ϑ(x) = (x)∞(Q/x)∞.
+- Lemma P217 (proved): Σy_κ/(Q)_κ = CT[ΘE²L(sz)] = 0 (L² has no z^{±1}; L(sz)L(s/z) symmetric); ΣQ^κA′_{−κ}/(Q)_κ = 0 (c_{−r} = Q^rc_r, Ω′(r) = Q^rγ_r, Ω′(−r) = −γ_r).
+- Lemma P218, Theorem 212 (proved): Q^{−κ}y_κ = 2κ − 1 − 2𝔇 + O(Q^{κ−1}) (as v200 with γ: Σ_{n≤N}γ_n = 2N − 1 + 𝔇 + …, L(Q) = 𝔇).
+- Theorem 213 (proved): y_κ = a_κ; P₁ = −½A′₀, P₃ = −½A′₋₁. Conditions: Hδ₀ + Gδ₁ = 0 (sizes), h*δ₀ + g*δ₁ = 0 (sums); det = −1 + O(Q) (numerically = −1 exactly: open remark).
+- Corollary 64: H·P₁ + G·P₃ = ½ − 𝔇 − 𝔭 without condition.
+- Did not work: sizes alone (recessive solution, order κ²/2); "both sides analytic in Q^κ" (false: terms of order κ²/4); w = −1 (true identity, Hecke type for Q(√2), no easier); x-family.
+- The proof of v96 (period relations) stands; statements "given Theorem 103" keep their labels.
+- Not yet checked by the second instance.
+- Next free numbers: addendum v202, Theorem 214, Lemma P219, Observation M80, Corollary 65.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
