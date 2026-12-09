@@ -1449,6 +1449,43 @@
      "scope": "**Theorem 146** (v151). For every `k ≥ 1`, every row `1 ≤ r ≤ k + 1` and every `1 ≤ ℓ ≤ k`: `Σ_{ρ=1}^{k} C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(2k+3−2r, 2k+1−2ℓ)}`."
     }
    ]
+  },
+  {
+   "id": "Lemma P138",
+   "v": 152,
+   "kind": "Lemma",
+   "label": "P138",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.lemmaP138_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP138.lean",
+     "line": 125,
+     "scope": "**Lemma P138 (i)** (v152). `ψ̃₁ = 1` (and `ψ̃₀ = 0`), and for `r ≥ 1`: `ψ̃_{r+1}(x) = (x⁻¹ + x/Q)·ψ̃_r(x) + (1 − x/Q)·ψ̃_r(x/Q) − Q⁻¹·ψ̃_{r−1}(x)`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP138_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP138.lean",
+     "line": 533,
+     "scope": "**Lemma P138 (ii)** (v152). `ψ̃_r(1) = γ_r = Σ_{i=0}^{r−1} Q^{i(r−1−i)}` for every `r` (both sides `0` at `r = 0`)."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP138",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP138.lean",
+     "line": 542,
+     "scope": "**Lemma P138** (v152), both parts."
+    }
+   ]
   }
  ]
 }
