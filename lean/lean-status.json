@@ -1339,7 +1339,8 @@
    "parts": {
     "i": "proved",
     "ii": "proved",
-    "iii": "proved"
+    "iii": "proved",
+    "iv, the bound": "proved"
    },
    "decls": [
     {
@@ -1365,6 +1366,14 @@
      "file": "lean/MockTheta/LemmaP135.lean",
      "line": 605,
      "scope": "**Lemma P135 (i)** (v151). `Q^{(κ² − (ρ−r)²)/4}·X̃_κ(r, ρ) = Y_κ(r, ρ)`, a polynomial in `Q` with integer coefficients."
+    },
+    {
+     "name": "MockTheta.RS.lemmaP135_iv",
+     "part": "iv, the bound",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP135iv.lean",
+     "line": 153,
+     "scope": "**Lemma P135 (iv)** (v151), the bound: `ord Y_κ(r, ρ) ≥ (κ − |r| − 5k − 2)/2` in `Q`."
     }
    ]
   },
