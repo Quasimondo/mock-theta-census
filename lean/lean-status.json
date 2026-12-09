@@ -1067,6 +1067,35 @@
    ]
   },
   {
+   "id": "Lemma P116",
+   "v": 143,
+   "kind": "Lemma",
+   "label": "P116",
+   "status": "partial",
+   "parts": {
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Paths.XX_succ",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP120.lean",
+     "line": 181,
+     "scope": "**Lemma P116 (b)** of v143: `X_L(r, ρ) = X_{L−1}(k − r, k + 1 − ρ) + Q^{(L−r+ρ)/2}X_{L−1}(r − 1, ρ)` (here at `L + 1`)."
+    },
+    {
+     "name": "MockTheta.Paths.XX_zero_L",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP120.lean",
+     "line": 224,
+     "scope": "**Lemma P116 (c)** of v143: `X₀(r, ρ) = δ_{r,ρ}` for `1 ≤ r, ρ ≤ k`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P117",
    "v": 143,
    "kind": "Lemma",
@@ -1081,8 +1110,57 @@
      "part": "1 ≤ r, s ≤ k",
      "status": "proved",
      "file": "lean/MockTheta/Theorem141c.lean",
-     "line": 503,
+     "line": 504,
      "scope": "**Lemma P117** (v143) for `1 ≤ r, s ≤ k`, in the form used in Theorem 141 (c): with `α_ρ(s) = (−1)ˢQ^{(s²+(ℓ−1)(ℓ+3−2ρ)+(ρ−1)²)/4}X_s(ℓ, ρ)/(Q)_s`, `Σ_s α_ρ(s) = C_{ℓ,ρ} = (−1)^{ℓ−ρ}Q^{((ℓ−ρ)²+ℓ−1)/2}N^{(k)}(ρ, 2ℓ)/(Q)∞`. This is the lemma for `(r, s) = (ℓ, ρ)` times `(−1)^{ℓ−ρ}Q^{((ℓ−ρ)²+2ℓ−2)/4}` (only `L ≡ ℓ − ρ mod 2` contributes)."
+    }
+   ]
+  },
+  {
+   "id": "Observation M29",
+   "v": 143,
+   "kind": "Observation",
+   "label": "M29",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b, for the grouped coefficients Tgen ℓ 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.m29a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/M29.lean",
+     "line": 500,
+     "scope": "**Theorem 143 (b) of v146 for `F₁`, that is Observation M29 (a) of v143**: `(−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] = Σ_{1≤ρ≤k} Q^{(s²+κ²−2κ+(ℓ−1)(ℓ+3−2ρ))/4}·X_s(ℓ, ρ)·X̃_κ(1, ρ)`."
+    },
+    {
+     "name": "MockTheta.V152.m29b",
+     "part": "b, for the grouped coefficients Tgen ℓ 1",
+     "status": "proved",
+     "file": "lean/MockTheta/M29.lean",
+     "line": 571,
+     "scope": "**Theorem 143 (b) of v146 for `F₃`, that is Observation M29 (b) of v143**, for the grouped coefficients `Tgen ℓ 1`: `(−1)ˢ(Q)_s(Q)_κ·Tgen(s + κ, κ) = Σ_ρ Q^{E}·X_s(ℓ, ρ)·X̃_κ(1, k + 1 − ρ)`, `E = (s² + κ² + ℓ² + 2ℓ − 2ℓρ + 2(k − 1)ρ − k²)/4`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 21",
+   "v": 144,
+   "kind": "Corollary",
+   "label": "21",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.corollary21_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/M29.lean",
+     "line": 677,
+     "scope": "**Corollary 21 (a)** (v144): for every component the rule collapses with the matrix `C`: `rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r]` and `rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]`."
     }
    ]
   },
@@ -1120,7 +1198,7 @@
      "part": "c, the rules of F₁ and B_α",
      "status": "proved",
      "file": "lean/MockTheta/Theorem141c.lean",
-     "line": 518,
+     "line": 519,
      "scope": "**Theorem 141 (c)** (v145), for the rules of `F₁(k, ℓ)` and of `B_α`: if Observation M29 (a) holds for `k` and `ℓ`, then `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ` and `rule(B_α) = Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r]`; more generally the rule with any Laurent polynomial weight `w` is `Σ_ρ C_{ℓ,ρ}𝔐_ρ[w]`."
     },
     {
@@ -1128,8 +1206,124 @@
      "part": "c, the rules of A_α",
      "status": "proved",
      "file": "lean/MockTheta/Theorem141cA.lean",
-     "line": 198,
+     "line": 199,
      "scope": "**Theorem 141 (c)** (v145), for the rules of `A_α`: if Observation M29 (b) holds for `k` and `ℓ`, then `rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]` for every `α = 2n + 1`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 23",
+   "v": 146,
+   "kind": "Corollary",
+   "label": "23",
+   "status": "partial",
+   "parts": {
+    "a, R_k,ℓ and the rules of B_α and A_α": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.corollary23_a",
+     "part": "a, R_k,ℓ and the rules of B_α and A_α",
+     "status": "proved",
+     "file": "lean/MockTheta/M29.lean",
+     "line": 696,
+     "scope": "**Corollary 23 (a)** (v146), the parts for `R_{k,ℓ}` and the rules of `B_α` and `A_α`: `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}·𝔐_ρ`, `rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r]`, `rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P120",
+   "v": 146,
+   "kind": "Lemma",
+   "label": "P120",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.Paths.lemmaP120_paths",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP120.lean",
+     "line": 376,
+     "scope": "**Lemma P120** (v146): `Y_L(r, ρ) = Q^{(r−ρ)(r−ρ+1)/4}·X_L(r, ρ)`, the sum over the paths of `L` steps in `[1, k]` from `ρ` to `r` with the tail `U` and the straight vertices as weight."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P121",
+   "v": 146,
+   "kind": "Lemma",
+   "label": "P121",
+   "status": "partial",
+   "parts": {
+    "the generating function of the cuttings": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Paths.cnt_eq",
+     "part": "the generating function of the cuttings",
+     "status": "proved",
+     "file": "lean/MockTheta/Paths.lean",
+     "line": 382,
+     "scope": "**Lemma P121** (v146): the cuttings of `h` into `R` blocks: `Σ_r Q^{(t₁+⋯+t_{R−1})/2} = Q^{W(h)/2}·[C + 𝔡; C]`, `𝔡 = (R − 1 − E(h))/2`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P122",
+   "v": 146,
+   "kind": "Lemma",
+   "label": "P122",
+   "status": "partial",
+   "parts": {
+    "ii and iii, summed over the paths": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Paths.contraction",
+     "part": "ii and iii, summed over the paths",
+     "status": "proved",
+     "file": "lean/MockTheta/Paths.lean",
+     "line": 669,
+     "scope": "**Lemmas P121 and P122** (v146) together: the path sum of the strip `[1, w+1]` over the paths with `R′ + 1` factors is `t^{R′σ + R′(R′−1)/2}` times the sum over the paths of `[1, w]` with the number of their cuttings into `R′ + 1` blocks."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 143",
+   "v": 146,
+   "kind": "Theorem",
+   "label": "143",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b, F₁": "proved",
+    "b, F₃ for the grouped coefficients Tgen ℓ 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.m29a",
+     "part": "b, F₁",
+     "status": "proved",
+     "file": "lean/MockTheta/M29.lean",
+     "line": 500,
+     "scope": "**Theorem 143 (b) of v146 for `F₁`, that is Observation M29 (a) of v143**: `(−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] = Σ_{1≤ρ≤k} Q^{(s²+κ²−2κ+(ℓ−1)(ℓ+3−2ρ))/4}·X_s(ℓ, ρ)·X̃_κ(1, ρ)`."
+    },
+    {
+     "name": "MockTheta.V152.m29b",
+     "part": "b, F₃ for the grouped coefficients Tgen ℓ 1",
+     "status": "proved",
+     "file": "lean/MockTheta/M29.lean",
+     "line": 571,
+     "scope": "**Theorem 143 (b) of v146 for `F₃`, that is Observation M29 (b) of v143**, for the grouped coefficients `Tgen ℓ 1`: `(−1)ˢ(Q)_s(Q)_κ·Tgen(s + κ, κ) = Σ_ρ Q^{E}·X_s(ℓ, ρ)·X̃_κ(1, k + 1 − ρ)`, `E = (s² + κ² + ℓ² + 2ℓ − 2ℓρ + 2(k − 1)ρ − k²)/4`."
+    },
+    {
+     "name": "MockTheta.V152.theorem143_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/M29.lean",
+     "line": 648,
+     "scope": "**Theorem 143 (a)** (v146): `Φ(m, N) = Q^{−(N−ℓ+1)/4}·Σ_g Q^{W(g)/2}` over the paths `g` of `N` steps in `[1, k]` from `ℓ` to `1` with `n(g) = m`, and `Φ³(m, N) = Q^{(N−k+ℓ)/4}·Σ_g Q^{W(g)/2}` over those from `ℓ` to `k`."
     }
    ]
   },

@@ -14,9 +14,10 @@ M29 (a) of v143 says
   `(−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] = Σ_ρ Q^{E₁}·X_s(ℓ, ρ)·X̃_κ(1, ρ)`,
   `E₁ = (s² + κ² − 2κ + (ℓ − 1)(ℓ + 3 − 2ρ))/4`
 
-(`M29a`; proved for every `k` in v146, Theorem 143, not formalised). Given it, the rule of `B_α`
-with any weight `W` is `Σ_ρ A_{ℓ,ρ}·𝔐_ρ[W]` with `A_{ℓ,ρ} = Σ_s (−1)ˢQ^{(s²+(ℓ−1)(ℓ+3−2ρ)+(ρ−1)²)/4}
-·X_s(ℓ, ρ)/(Q)_s` (`ruleB_collapse`); by Lemma P117 of v143, `A_{ℓ,ρ} = C_{ℓ,ρ}` (`lemmaP117`,
+(`M29a`; proved for every `k` in v146, Theorem 143, formalised as `m29a` in `M29.lean`). Given
+it, the rule of `B_α` with any weight `W` is `Σ_ρ A_{ℓ,ρ}·𝔐_ρ[W]` with
+`A_{ℓ,ρ} = Σ_s (−1)ˢQ^{(s²+(ℓ−1)(ℓ+3−2ρ)+(ρ−1)²)/4}·X_s(ℓ, ρ)/(Q)_s` (`ruleB_collapse`); by
+Lemma P117 of v143, `A_{ℓ,ρ} = C_{ℓ,ρ}` (`lemmaP117`,
 from the Durfee rectangle identity `cauchyQ`). Together: `theorem141_c_B`.
 -/
 
@@ -510,9 +511,9 @@ holds for `k` and `ℓ`, then `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ` and `rule(B_
 more generally the rule with any Laurent polynomial weight `w` is `Σ_ρ C_{ℓ,ρ}𝔐_ρ[w]`.
 
 Scope: in `K((s))`, `Q = s²`, over any field `K`; `k = K' + 2 ≥ 2`, `1 ≤ ℓ ≤ k`; M29 (a) is the
-hypothesis `M29a` (Theorem 143 of v146, not formalised), stated for the grouped coefficients
+hypothesis `M29a` (Theorem 143 of v146: `m29a` in `M29.lean`), stated for the grouped coefficients
 `Tgen` of the rule; `R_{k,ℓ}` is `ruleB` with weight `1`, `𝔐_ρ = frakN k 1 ρ`. The half for
-`F₃(k, ℓ)` and `A_α` (given M29 (b), with `𝔐³_ρ` and Lemma P118 of v144) is not formalised.
+`A_α` is `theorem141_c_A`; `R^{(3)}_{k,ℓ}` (the rule of `F₃(k, ℓ)`) is not formalised.
 
 [formalises: v145 Theorem 141 (c, the rules of F₁ and B_α)] -/
 theorem theorem141_c_B (K' ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ K' + 2) (h29 : M29a K K' ℓ) :

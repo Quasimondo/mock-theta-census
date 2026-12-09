@@ -53,6 +53,7 @@ public import MockTheta.Paths
 public import MockTheta.Theorem143
 public import MockTheta.LemmaP120
 public import MockTheta.Theorem143b
+public import MockTheta.M29
 public import MockTheta.Rule
 public import MockTheta.Theorem141
 public import MockTheta.RuleGroup

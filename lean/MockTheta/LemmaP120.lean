@@ -7,10 +7,11 @@ import Mathlib.Tactic
 # Lemma P120 of v146: the finitized characters as path sums (Andrews, Baxter and Forrester)
 
 `XX q k L r ρ` is `X_L(r, ρ)` of v143 at the base `q` (the character of `M(k, k+1)`); at `q = Q`
-it is `Xq`, at `q = 1/Q` it is `Xt` (both by definition). Lemma P116 (a)–(c) of v143 are
-`XX_zero_r`, `XX_zero_L` and `XX_succ`; Lemma P120 is `lemmaP120_paths`: the sum of `t^{S(g)}`
-over the paths `g` of `L` steps in `[1, k]` from `ρ` to `r`, `S(g)` the sum of the straight
-vertices `u ∈ [1, L]` with the tail `g_{L+1} = U`, is `t^{(r−ρ)(r−ρ+1)/2}·X_L(r, ρ)` at `q = t²`.
+it is `Xq`, at `q = 1/Q` it is `Xt` (both by definition). Of Lemma P116 of v143, (b) is
+`XX_succ`, (c) is `XX_zero_L`, and `X_L(0, ρ) = 0` of (a) is `XX_zero_r`. Lemma P120 is
+`lemmaP120_paths`: the sum of `t^{S(g)}` over the paths `g` of `L` steps in `[1, k]` from `ρ`
+to `r`, `S(g)` the sum of the straight vertices `u ∈ [1, L]` with the tail `g_{L+1} = U`, is
+`t^{(r−ρ)(r−ρ+1)/2}·X_L(r, ρ)` at `q = t²`.
 -/
 
 @[expose] public section
@@ -169,9 +170,14 @@ lemma xxB_succ (t : F) (ht : t ≠ 0) (k L : ℕ) (r ρ j : ℤ) :
     rw [sq_zpow, sq_zpow, ← zpow_add₀ ht, ← zpow_add₀ ht]; congr 1; ring
   linear_combination (-gbq (t ^ 2) L (-ρ - r - 2 * (k + 1) * j + 1)) * key
 
-/-- **Lemma P116 (c)** of v143:
-`X_L(r, ρ) = X_{L−1}(k − r, k + 1 − ρ) + Q^{(L−r+ρ)/2}X_{L−1}(r − 1, ρ)`
-at `Q = t²`. -/
+/-- **Lemma P116 (b)** of v143:
+`X_L(r, ρ) = X_{L−1}(k − r, k + 1 − ρ) + Q^{(L−r+ρ)/2}X_{L−1}(r − 1, ρ)` (here at `L + 1`).
+
+Scope: over any field, `Q = t²` with `t ≠ 0`; all integers `r, ρ`, every `L` (also of the other
+parity). `X_L(r, ρ)` is `XX` (the sum of v143 over `|j| ≤ L + |r| + |ρ|`). Of (a) only
+`X_L(0, ρ) = 0` is formalised (`XX_zero_r`).
+
+[formalises: v143 Lemma P116 (b)] -/
 theorem XX_succ (t : F) (ht : t ≠ 0) (k L : ℕ) (r ρ : ℤ) :
     XX (t ^ 2) k (L + 1) r ρ = XX (t ^ 2) k L (k - r) (k + 1 - ρ) +
       t ^ ((L : ℤ) + 1 - r + ρ) * XX (t ^ 2) k L (r - 1) ρ := by
@@ -200,7 +206,7 @@ theorem XX_succ (t : F) (ht : t ≠ 0) (k L : ℕ) (r ρ : ℤ) :
   rw [sum_congr rfl e, sum_add_distrib, sum_sub_distrib, hA, hBB, ← sum_sub_distrib,
     ← sum_add_distrib]
 
-/-- **Lemma P116 (a)** of v143: `X_L(0, ρ) = 0`. -/
+/-- `X_L(0, ρ) = 0`, part of Lemma P116 (a) of v143. -/
 theorem XX_zero_r (q : F) (k L : ℕ) (ρ : ℤ) : XX q k L 0 ρ = 0 := by
   rw [XX, sum_sub_distrib, sub_eq_zero, ← sum_win_neg (fun j ↦ xxB q k L 0 ρ j)]
   refine sum_congr rfl fun j _ ↦ ?_
@@ -210,7 +216,11 @@ theorem XX_zero_r (q : F) (k L : ℕ) (ρ : ℤ) : XX q k L 0 ρ = 0 := by
   · congr 1; ring
   · congr 1; ring
 
-/-- **Lemma P116 (b)** of v143: `X₀(r, ρ) = δ_{r,ρ}` for `1 ≤ r, ρ ≤ k`. -/
+/-- **Lemma P116 (c)** of v143: `X₀(r, ρ) = δ_{r,ρ}` for `1 ≤ r, ρ ≤ k`.
+
+Scope: over any field, for any base `q`; `X_L(r, ρ)` is `XX`.
+
+[formalises: v143 Lemma P116 (c)] -/
 theorem XX_zero_L (q : F) (k : ℕ) (r ρ : ℤ) (hr : 1 ≤ r ∧ r ≤ k) (hρ : 1 ≤ ρ ∧ ρ ≤ k) :
     XX q k 0 r ρ = if r = ρ then 1 else 0 := by
   rw [XX, sum_eq_single (0 : ℤ)]
@@ -354,8 +364,15 @@ lemma Ypath_succ (t : F) (w : ℤ) (L : ℕ) (r ρ : ℤ) (hr : 1 ≤ r ∧ r �
     · rw [pow_add]; ring
     · rfl
 
-/-- **Lemma P120** (v146): `Y_L(r, ρ) = Q^{(r−ρ)(r−ρ+1)/4}·X_L(r, ρ)`, `Q = t²`, for
-`0 ≤ r ≤ k` and `1 ≤ ρ ≤ k` (the case `r = 0`, both sides `0`, is the start of the induction). -/
+/-- **Lemma P120** (v146): `Y_L(r, ρ) = Q^{(r−ρ)(r−ρ+1)/4}·X_L(r, ρ)`, the sum over the paths of
+`L` steps in `[1, k]` from `ρ` to `r` with the tail `U` and the straight vertices as weight.
+
+Scope: over any field, `Q = t²` with `t ≠ 0`; `0 ≤ r ≤ k`, `1 ≤ ρ ≤ k` and every `L` (for
+`L ≢ r − ρ mod 2` and for `r = 0` both sides are `0`). `S(g)` is `sWt true 1 g`, `Y` is `Ypath`,
+`X_L(r, ρ)` is `XX` (the sum of v143 over `|j| ≤ L + |r| + |ρ|`). The forms (F), (B), (B′) are
+`tW_rev`, `formB`, `formB'` in `Theorem143b.lean`.
+
+[formalises: v146 Lemma P120] -/
 theorem lemmaP120_paths (t : F) (ht : t ≠ 0) (k : ℕ) (L : ℕ) : ∀ (r ρ : ℤ), 0 ≤ r → r ≤ k →
     1 ≤ ρ → ρ ≤ k → Ypath t k L r ρ = t ^ ((r - ρ) * (r - ρ + 1) / 2) * XX (t ^ 2) k L r ρ := by
   induction L with

@@ -370,7 +370,15 @@ lemma qChoose_gG (q : F) (C : ℕ) (d : ℤ) (hd : 0 ≤ d) :
     show C + 1 + e = C + (e + 1) by ring]
   ring
 
-/-- **Lemma P121** (v146): the cuttings of `h` into `R` blocks. -/
+/-- **Lemma P121** (v146): the cuttings of `h` into `R` blocks:
+`Σ_r Q^{(t₁+⋯+t_{R−1})/2} = Q^{W(h)/2}·[C + 𝔡; C]`, `𝔡 = (R − 1 − E(h))/2`.
+
+Scope: over any field, `Q = t²`; every word `h` (the empty one included) and every `R`, `𝔡` with
+`R − 1 − E(h) = 2𝔡` (`[C + 𝔡; C] = 0` for `𝔡 < 0`); the cuttings are the lists of block lengths
+(`cnt`, first block of the letter `p`). The bijection `r ↦ d` of the statement is not formalised
+as such; the proof is an induction on `h`.
+
+[formalises: v146 Lemma P121 (the generating function of the cuttings)] -/
 theorem cnt_eq (t : F) (h : List Bool) :
     ∀ (R : ℕ) (p : Bool) (d : ℤ), (R : ℤ) - 1 - tE p h = 2 * d →
       cnt t R p h = t ^ tW p 0 h * gG (t ^ 2) h.length d := by
@@ -649,7 +657,15 @@ lemma head_ge (w a E : ℤ) (σ : ℕ) (ha : 1 ≤ a ∧ a ≤ w) (hσ1 : σ ≤
 
 /-- **Lemmas P121 and P122** (v146) together: the path sum of the strip `[1, w+1]` over the paths
 with `R′ + 1` factors is `t^{R′σ + R′(R′−1)/2}` times the sum over the paths of `[1, w]` with the
-number of their cuttings into `R′ + 1` blocks. -/
+number of their cuttings into `R′ + 1` blocks.
+
+Scope: over any field, `Q = t²`; `w ≥ 1`, `σ ∈ {0, 1}`, `1 ≤ a ≤ w`, `a = w` if `σ = 1`, , the end
+`β′ = E` of `h` with `1 ≤ E ≤ w` and the end `β` of `g` equal to `E` or `E + 1` by the parity of
+`R` (`off`, `nxt`; the text has `E = 1` and `E = w`). Lemma P122 (ii) and
+(iii) in summed form: the weighted count over `𝒢` equals the weighted count over the pairs
+`(h, r)`; the bijection and (i) are not stated separately.
+
+[formalises: v146 Lemma P122 (ii and iii, summed over the paths)] -/
 theorem contraction (t : F) (w a E : ℤ) (σ R' C : ℕ) (ha : 1 ≤ a ∧ a ≤ w) (hσ1 : σ ≤ 1)
     (hσ : σ = 1 → a = w) (hE : 1 ≤ E ∧ E ≤ w) :
     wsum (C + σ + R') (fun g ↦ if isP (w + 1) (a + σ) (E + off (nxt true R')) g ∧

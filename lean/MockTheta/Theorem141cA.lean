@@ -190,8 +190,9 @@ theorem ruleA_collapse (K' ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ K' + 2
 Scope: in `K((s))`, `Q = s²`, over a field `K` with `2 ≠ 0` (used for the convergence of
 `𝔐³_ρ[φ_α]`, `summable_frakM3t` of Theorem 148); `k = K' + 2 ≥ 2`, `1 ≤ ℓ ≤ k`, every `n`. M29 (b)
 is the hypothesis `M29b`, in the normalisation of the grouped coefficients `Tgen ℓ 1`
-(`= −Q^{κ+1}T³_ℓ[s, κ + 1]`; Theorem 143 of v146 not formalised). `𝔐³_ρ[φ_α]` is `frakM3` of
-Theorem 148 (sum over `λ = κ − 1` with `X̃_λ(1, k + 1 − ρ)`); Lemma P118 of v144 is not used.
+(`= −Q^{κ+1}T³_ℓ[s, κ + 1]`; Theorem 143 of v146: `m29b` in `M29.lean`). `𝔐³_ρ[φ_α]` is
+`frakM3` of Theorem 148 (sum over `λ = κ − 1` with `X̃_λ(1, k + 1 − ρ)`); Lemma P118 of v144 is
+not used.
 The statement for `R^{(3)}_{k,ℓ}` (the rule of `F₃(k, ℓ)`, without weight) is not formalised.
 
 [formalises: v145 Theorem 141 (c, the rules of A_α)] -/
