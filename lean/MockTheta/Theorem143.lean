@@ -103,9 +103,9 @@ lemma nxt_two_mul (p : Bool) (n : ℕ) : nxt p (2 * n) = p ∧ nxt p (2 * n + 1)
   | succ n ih =>
     rw [show 2 * (n + 1) = 2 * n + 1 + 1 by ring]
     refine ⟨?_, ?_⟩
-    · show nxt (!p) (2 * n + 1) = p
+    · change nxt (!p) (2 * n + 1) = p
       rw [(ih (!p)).2, Bool.not_not]
-    · show nxt (!!p) (2 * n + 1) = !p
+    · change nxt (!!p) (2 * n + 1) = !p
       rw [Bool.not_not, (ih p).2]
 
 /-- A path of the larger strip with `R′ + 1` factors has at least `σ + R′` steps. -/
@@ -224,7 +224,8 @@ lemma choose_odd (m : ℕ) : (((2 * m + 1).choose 2 : ℕ) : ℤ) = 2 * (m : ℤ
     rw [Nat.cast_choose_two]; push_cast; ring
   exact_mod_cast h
 
-lemma exp_R (n' c : ℕ) : ((2 * (n' ^ 2 - n' + c * n') : ℕ) : ℤ) = 2 * n' ^ 2 - 2 * n' + 2 * c * n' := by
+lemma exp_R (n' c : ℕ) :
+    ((2 * (n' ^ 2 - n' + c * n') : ℕ) : ℤ) = 2 * n' ^ 2 - 2 * n' + 2 * c * n' := by
   have : n' ≤ n' ^ 2 := Nat.le_self_pow two_ne_zero n'
   push_cast [Nat.cast_sub this]; ring
 
@@ -244,7 +245,8 @@ lemma step0 (t : F) (w a : ℤ) (σ : ℕ) (ha : 1 ≤ a ∧ a ≤ w) (hσ1 : σ
     congr 1
     refine wsum_congr C fun h hl ↦ ?_
     split_ifs with hp
-    · rw [cnt_eq t h (2 * n' + 1) false ((n' : ℤ) - nU false h) (by rw [tE_bot hp]; push_cast; ring),
+    · rw [cnt_eq t h (2 * n' + 1) false ((n' : ℤ) - nU false h)
+        (by rw [tE_bot hp]; push_cast; ring),
         hl]
     · rfl
   · rw [hE]
@@ -403,7 +405,8 @@ theorem phiR_paths1 (t : F) (ht : t ≠ 0) (ℓ : ℕ) (hℓ : 1 ≤ ℓ) (i : �
         · subst hC0; simp [ha']
         · simp [hC0]
       · have h0' : chi ℓ i = 0 := by omega
-        rw [h0', ite_eq_right (by omega), ite_eq_right (by push_cast; omega), mul_zero, mul_zero, mul_zero]
+        rw [h0', ite_eq_right (by omega), ite_eq_right (by push_cast; omega), mul_zero, mul_zero,
+          mul_zero]
     · split_ifs with hneg
       · rw [step1_zero t _ _ _ ha hσ1 hσ m C' (by push_cast at hneg; omega), mul_zero]
       · obtain ⟨C, hC⟩ : ∃ C : ℕ, C' = C + chi ℓ i + (2 * m + 1) :=
