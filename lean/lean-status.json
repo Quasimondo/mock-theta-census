@@ -1486,6 +1486,70 @@
      "scope": "**Lemma P138** (v152), both parts."
     }
    ]
+  },
+  {
+   "id": "Lemma P139",
+   "v": 152,
+   "kind": "Lemma",
+   "label": "P139",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.lemmaP139_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP139.lean",
+     "line": 356,
+     "scope": "**Lemma P139 (i)** (v152). For all Laurent polynomials `ψ`, `F` in `x`: `[(x⁻¹ + x/Q)·ψ + (1 − x/Q)·ψ(x/Q)]·F = ψ·s⁻¹𝐙F + 𝒟(x⁻¹·ψ·ηF)`; and for every solution `v` of the three-term relation and every `G`: `Λ_v[𝒟G] = G(1)`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP139_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP139.lean",
+     "line": 483,
+     "scope": "**Lemma P139 (iii)** (v152). For every solution `v` of the three-term relation, every `r ≥ 0` and every `f` in `Sym`: `Λ_v[ψ̃_r·τf] = M_v[𝒰_r·f] + (τ(P_r·f))(x = Q)`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP139_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem147.lean",
+     "line": 315,
+     "scope": "**Lemma P139 (ii)** (v152). `τ(ζ·f) = 𝐙·τ(f)` for `f` in `Sym`, where `ζ·f` is multiplication by `z + 1/z`; and `(τf)(x = Q) = ½·CT[Θ·E·f]`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP139",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem147.lean",
+     "line": 331,
+     "scope": "**Lemma P139** (v152), the three parts together, in `K((s))` with `Q = s²`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 147",
+   "v": 152,
+   "kind": "Theorem",
+   "label": "147",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.theorem147",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem147.lean",
+     "line": 538,
+     "scope": "**Theorem 147** (v152). For `k ≥ 1`, `1 ≤ ℓ ≤ k` and `1 ≤ r ≤ k + 1` (`α = 2k + 3 − 2r`, `β = 2k + 1 − 2ℓ`, `e = r − ℓ − 1`): `Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] = −𝒩⁻_{(α,β)} + Σ_{i=0}^{e} Q^{i(e−i)}`."
+    }
+   ]
   }
  ]
 }
