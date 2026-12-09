@@ -110,14 +110,14 @@ In the form of v96: −½A′₀ = −½(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1
 | 3 | Lemma P217 (b); A′_{−κ} from the definition for κ ≤ 12, by the recurrence beyond | 0 below Q⁶⁰ |
 | 4 | Lemma P218 (N ≤ 24) and Theorem 212 (κ ≤ 12) | the orders of the differences are at least the bounds; the bounds of φ_L and of Theorem 212 are attained |
 | 5 | −A′_{−κ} = 2κ − 1 − 2𝔇 + O(Q^{κ−1}), κ ≤ 12 | attained |
-| 6 | H·g\* − G·h\* | equal to −1 below Q⁶⁰ |
+| 6 | H·g\* − G·h\* (Lemma P219, Remark 2) | equal to −1 below Q⁶⁰ |
 | 7 | Theorem 213, κ ≤ 12, both sides from their definitions | exact below Q⁶⁰ |
 | 8 | 2P₁ = −A′₀, 2P₃ = −A′₋₁, cone sums against double sums | exact below Q⁶⁰ |
 
 ## 6. Remarks
 
 1. **The second condition.** v195 §5 found that the limit gives one relation and that a second was missing. It is the value of the generating function Σ_κ y_κ w^κ/(Q)_κ at w = 1: there the kernel of the q-Hermite polynomials is E itself, the weight becomes Θ·E², and this weight is (z⁻¹ − z) times the antisymmetric part of L. On the side of the double sums the same point w = 1 is where 1/((t)∞(Qw/t)∞) becomes symmetric under t → Q/t.
-2. **H·g\* − G·h\* = −1** to the order computed (check 6). Only its constant term is used. The recessive solution of δ_{κ+2} = δ_{κ+1} + Q^κδ_κ is G·h_κ − H·g_κ, so this says Σ_κ Q^κ(G·h_κ − H·g_κ)/(Q)_κ = 1 (verified, not proved).
+2. **Lemma P219 (proved).** H·g\* − G·h\* = −1 exactly. (Only the constant term is used in §4. This lemma was added after the check recorded at the top.) Let F(x) = Σ_{n≥0} xⁿQ^{n²}/(Q)_n and r_κ = (−1)^κ·Q^{κ(κ−1)/2}·F(Q^κ). From F(x) − F(xQ) = Σ_{n≥1} xⁿQ^{n²}/(Q)_{n−1} = xQ·F(xQ²): F(Q^κ) = F(Q^{κ+1}) + Q^{κ+1}F(Q^{κ+2}), hence r_{κ+2} = r_{κ+1} + Q^κ·r_κ. With r₀ = F(1) = G and r₁ = −F(Q) = −H: r_κ = G·h_κ − H·g_κ, the recessive solution. Then Σ_κ Q^κr_κ/(Q)_κ = Σ_n (Q^{n²}/(Q)_n)·Σ_κ (−1)^κQ^{κ(κ−1)/2}Q^{(n+1)κ}/(Q)_κ = Σ_n Q^{n²}·(Q^{n+1})∞/(Q)_n = (Q)∞·Σ_n Q^{n²}/(Q)_n² = 1 (the Durfee square identity, classical). So G·h\* − H·g\* = 1.
 3. **What did not work.**
 
 | what was tried | test and outcome | what it means |
@@ -132,9 +132,8 @@ In the form of v96: −½A′₀ = −½(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1
 ## 7. Open
 
 1. The check by the second instance.
-2. Remark 2: Σ_κ Q^κ(G·h_κ − H·g_κ)/(Q)_κ = 1.
-3. The same for the general member: whether the families of v85 to v96 (other z) have constant-term forms to which this applies. Not examined.
-4. From v200: the literature on the formulas of Corollary 62 there.
+2. The same for the general member: whether the families of v85 to v96 (other z) have constant-term forms to which this applies. Not examined.
+3. From v200: the literature on the formulas of Corollary 62 there.
 
 ## Scripts
 

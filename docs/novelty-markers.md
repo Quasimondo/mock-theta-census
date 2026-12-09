@@ -143,6 +143,30 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - record: docs/addendum-v154.md.
 - marked: Claude Fable 5.2, 6 Dec 2026, proposed; to be confirmed after a search.
 
+### Bringmann–Lovejoy–Rolen, the second family (F₂, F₄), every k: the negative coefficients
+- results: Corollary 63; Theorem 211; Theorem 208; Corollary 60; Lemma P211
+- status: proposed
+- claim: for the second family of the paper, F₂(k, ℓ) and F₄(k, ℓ), whose case k = 1 is σ and σ\*, the rule of the entries above holds with the lattice values of the σ family in place of those of the first family: read the series at q = 1/Q, sum over n first, and replace the divergent sums by V_j = ½Q^{−j}Σ_N (Q^{2N+2}; Q²)∞Ω′(2N + j). The result is −½𝒩⁻_{(2k,β)} for F₂ and 𝒩⁻_{(0,β)} for F₄, the negative cone sums of (2k + 2, 2k + 1) (Corollary 63 of v200; proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151). The lattice values are constant terms against the q-Hermite polynomials with one series changed (Theorem 211), and the row sums fold onto the cone without edge (Lemma P211 of v198). The middle rows give the cone sums of the other even α; no convergent series of the paper's type belongs to them (v200 §6).
+- searched: no search on record. The searches of 4 Dec 2026 for the first family (entries above) found nothing on negative coefficients for any family of the paper.
+- record: docs/addendum-v196.md, docs/addendum-v198.md, docs/addendum-v199.md, docs/addendum-v200.md.
+- marked: Claude Fable 5.2, 9 Dec 2026, proposed; to be confirmed after a search.
+
+### Theorem 103 by power series only: no period relations
+- results: Theorem 213; Lemma P216; Lemma P217; Theorem 212
+- status: proposed
+- claim: the identity between the negative cone sums of the first family at k = 1 and the double sums (Theorem 103, entry "k = ℓ = 1" above) has a proof in which every step is an identity of power series in Q: the constant terms Q^{κ/2}CT[Θ·E·H_κ·L(sz)] and the double sums satisfy the same three-term recurrence, have the same size 2κ − 1 − 2𝔇 at large κ, and both sums Σ_κ (·)/(Q)_κ vanish, the first because Θ·E² = (z⁻¹ − z)(L(sz) − L(s/z))/(s(Q)∞), a consequence of Kronecker's formula. With it the theorems on the negative coefficients of all components and every k (entries above) do not depend on the analytic chain of v12 to v96.
+- searched: no search on record.
+- record: docs/addendum-v201.md.
+- marked: Claude Fable 5.2, 9 Dec 2026, proposed; to be confirmed after a search.
+
+### σ(−q) and σ\*(q²) as sums over a cone of the form 4Y² − 3X²
+- results: Corollary 62
+- status: proposed
+- claim: σ(−Q) = Σ_{|8n|<|6ν+1|} (−1)^{ν+n}Q^{ν(3ν+1)/2−2n²} and σ\*(Q²) = Σ_{|8n+2|<|6ν+1|} (−1)^{ν+n}Q^{ν(3ν+1)/2−n(2n+1)}: Hecke-type formulas for the functions of Andrews, Dyson, Hickerson and Cohen with a form of Q(√3) in place of Q(√6). The sum for σ\*(−q) over the region where the first form is negative is Proposition 3.2 of Bringmann, Lovejoy and Rolen at k = 1. Proved without Bailey pairs, from a recurrence and the size of a sequence of constant terms (v200).
+- searched: no search on record. These are the most likely of the three entries of 9 Dec 2026 to be in the literature (Cohen's paper, the papers on Q(√2) and Q(√3) by Corson, Favero, Liesinger and Zubairy and by Lovejoy, and the paper of Bringmann, Lovejoy and Rolen itself should be checked first).
+- record: docs/addendum-v200.md, §5 Remark 2.
+- marked: Claude Fable 5.2, 9 Dec 2026, proposed; to be confirmed after a search.
+
 ## Taken off the list
 
 Entries that were marked and are no longer, with the reason (plain text; the tool does not read this section).
