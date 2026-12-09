@@ -204,6 +204,7 @@ cd ../v191 && python3 radial.py           # Lemmas P195 to P197, Theorems 199, 2
 cd ../v192 && python3 theta.py            # Lemmas P198, P199, Theorem 201, Corollaries 52, 53: c(n) and p(n) against the tetrahedron series (10 s; mpmath)
 cd ../v193 && python3 quantum.py          # Lemma P200, Theorems 202, 203, Corollary 54: the false theta function with Dawson's function, its values at 44 roots of unity (1 minute; mpmath)
 cd ../v194 && python3 seven.py            # Lemma P201, Theorem 204: identity (VII) of v8 to r^1200 (1 s)
+cd ../v195 && python3 m12.py              # Lemmas P202-P207, Theorem 205 (Observation M12 of v101, to Q^2000), Corollaries 55, 56 (4 s)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

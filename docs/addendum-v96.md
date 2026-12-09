@@ -155,7 +155,7 @@ Literature used: Zwegers' theorem on Φ_{a,b} (as quoted in arXiv:1603.01783, Se
 
 1. **Two independent routes meet.** The matrix N appears (i) as the matrix of S on Zwegers' pair, from 15 roots of unity (Theorem 98), and (ii) as the values of four state integrals (Theorem 101). Neither computation knows of the other. The agreement is what makes the period function of the Maass forms and the function ψ of the state integrals the same function.
 2. **The question of Bringmann, Lovejoy and Rolen** (their Section 4, item 1) asks for q-hypergeometric forms of the negative coefficients, related to the positive side as σ* is to σ. For k = ℓ = 1 and F₁, F₃, Theorem 103 gives them: double sums, not single sums, and the relation to the positive side is that both are values of one function 𝒢(z; q) on the lattice z = −qᵏ, at q and at 1/q, where at 1/q "value" means the solution of the q-difference equation of 𝒢 fixed by the rule of v85 (Theorem 87 of v86). Whether this is new I cannot say; I have not searched the literature after 2017.
-3. **Not a second proof of anything classical.** For σ and σ* (F₂, F₄ at k = 1) the corresponding statement is Cohen's theorem; the method here would need the member of the family that contains σ, which was not looked at.
+3. **Not a second proof of anything classical.** (For σ\* the statement of the rule is Observation M12 of v101, proved by elementary means in v195, Theorem 205 there.) For σ and σ* (F₂, F₄ at k = 1) the corresponding statement is Cohen's theorem; the method here would need the member of the family that contains σ, which was not looked at.
 
 ---
 

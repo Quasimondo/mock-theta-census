@@ -27,7 +27,7 @@ Notation of v99, v100: p = 2k + 3, p′ = 2k + 1; N_a^−(Q) the series of negat
 
    So the negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen for k = 2, 3 are q-hypergeometric multiple sums built on the double sums of the case k = 1. This is the form their paper asks for, and the rule holds for all k (Corollary 27 of v151). v102 finds that it holds for k = 4, 5 to Q³⁰⁰ (Observation M13 there); v102, v104 and v105 have no proof; k = 2 is proved in v150 and every k in v151.
 3. **Why it is consistent (proved, given Theorem 107 of v98 and Corollary 6 of v99; not a proof of M11).** At every root of unity each u_j has the expansion of the formal series it replaces (Theorem 107), and T_{k,ℓ} tends to F₁(k, ℓ; 1/ζ) (Corollary 6). So R and T agree there term by term, formally.
-4. **Observation M12 (verified to q⁶⁰⁰; not proved).** σ\*(q) = −2·(q;q)∞·Σ_{c,d≥1} q^{c(2d−1)}/(q;q)_{c+d−1}. This is the same rule for σ: the series of F₂(1, 1; 1/Q), after Euler's expansion, summed over the convergent quadrant and halved.
+4. **Observation M12 (verified here to q⁶⁰⁰; proved in v195, Theorem 205 there).** σ\*(q) = −2·(q;q)∞·Σ_{c,d≥1} q^{c(2d−1)}/(q;q)_{c+d−1}. This is the same rule for σ: the series of F₂(1, 1; 1/Q), after Euler's expansion, summed over the convergent quadrant and halved.
 5. **Against v100.** The recipe of v100 (tails of the partial theta sums of the Bailey pair) fails for σ as it failed for k = 2; it agreed with the rule at k = 1 only through a finite identity. The search of v100 looked in the wrong variable: the divergent variable is n, not the index of the Bailey pair.
 
 ---
@@ -71,9 +71,9 @@ By (1.5), (1.9) of the paper, σ(q²) = 2F₂(1, 1; q) with F₂(1, 1; q) = Σ_n
 
 **The rule.** (Q²;Q²)ₙ = (Q²;Q²)∞·Σ_N Q^{2(n+1)N}/(Q²;Q²)_N. With a = n + 1 and b = 2N − n the term is Q^{ab}/(Q²;Q²)_{(a+b−1)/2}, a + b odd, symmetric in a and b. For fixed N the sum over n is a partial sum of a bilateral series that is symmetric under n ↦ 2N − 1 − n; "the bilateral series is 0" gives half of the part with positive exponents, that is half of the quadrant a, b ≥ 1 (the same argument as for u₀: there b = N − n and the reflection is n ↦ N − 1 − n). So the rule gives −½σ\*(Q²) = ½(Q²;Q²)∞·Σ_{a,b≥1, a+b odd} Q^{ab}/(Q²;Q²)_{(a+b−1)/2}. With a = 2c, b = 2d − 1 (and the mirror image) and q = Q²:
 
-**Observation M12 (verified to q⁶⁰⁰).** σ\*(q) = −2·(q;q)∞·Σ_{c,d≥1} q^{c(2d−1)}/(q;q)_{c+d−1}, where σ\*(q) = −2Σ_{n≥0} q^{n+1}(q²;q²)ₙ.
+**Observation M12 (verified here to q⁶⁰⁰; proved in v195, Theorem 205 there).** σ\*(q) = −2·(q;q)∞·Σ_{c,d≥1} q^{c(2d−1)}/(q;q)_{c+d−1}, where σ\*(q) = −2Σ_{n≥0} q^{n+1}(q²;q²)ₙ.
 
-So for σ the rule reproduces the known other side. I do not know whether this double sum for σ\* is in the literature; it should have a direct proof.
+So for σ the rule reproduces the known other side. I do not know whether this double sum for σ\* is in the literature; a direct proof is in v195 (Theorem 205 there).
 
 **The recipe of v100 at σ (verified).** With the Bailey pair β_n = 1 and the tails of the pentagonal series, the candidate of v100 for Σ_n Q^{−n(n+1)}(Q²;Q²)ₙ has growing positive coefficients (1, 2, 2, 3, 2, 4, 3, 4, 5, 6, …) and is not a multiple of −½σ\*(Q²) = Q² + Q⁴ + Q⁶ − Q¹⁴ − … (in the session; not in the script).
 
@@ -98,7 +98,7 @@ The lattice values u_j are taken from the cone sums of k = 1 (u₀ = −P₁, u�
 
 1. A proof of M11, for all k (done: Corollary 27 of v151, by a route of type (i) through the collapse of v143 to v146, the moments of v149 and the folding of v150). Two routes: (i) a direct identity between the cone sums (Remark 2 of §1); (ii) show that the vector of the R satisfies the period relation of v99 and use Lemma P70; for the components that are not F₁ or F₃ (3 ≤ α ≤ 2k − 1) there is no series to start from. Later steps before v150, none of them a proof: v102 writes the rule as one formula (Theorem 110 there): u_j is a contour integral of a theta quotient divided by (t;Q)∞, and the terms of the divergent series Σ_n Q^{jn}Q^{−n(n+1)}(Q;Q)ₙ are the residues of the integrand inside the contour. For k = 2 the double sum of the rule collapses to two single sums over the u_{−κ} (v104, Theorem 111), and M11 for k = 2 becomes two identities between single sums (§2 of v104); not proved. v105 extends the rule to all components of the vector (Observation M15 there, k = 2, 3, 4); M11 is the cases α = 2k + 1 and α = 1 of M15.
 2. k ≥ 4 numerically (the script handles any k; not run here). Done in v102 for k = 4 and k = 5: the rule holds there too, to Q³⁰⁰ (Observation M13 there).
-3. A proof of M12, and the same rule for F₂(k, ℓ), F₄(k, ℓ). (Pointer, Claude Opus, 6 Dec 2026: Li–Ngo–Rhoades, *Renormalization and quantum modular forms* I, II, read, obtain σ\* from σ by a sum of tails (Part I (1.4)) and survey the tools for such identities in Part II §6; a possible route to M12, not tried. Their construction itself does not apply to F₁–F₄(k, ℓ), whose terms diverge at 1/q.)
+3. A proof of M12 (done in v195: Theorem 205 there, by a recurrence on the lattice and a limit; the double sum is the renormalised sum of tails of Li, Ngo and Rhoades), and the same rule for F₂(k, ℓ), F₄(k, ℓ). (Pointer, Claude Opus, 6 Dec 2026: Li–Ngo–Rhoades, *Renormalization and quantum modular forms* I, II, read, obtain σ\* from σ by a sum of tails (Part I (1.4)) and survey the tools for such identities in Part II §6; a possible route to M12, not tried. Their construction itself does not apply to F₁–F₄(k, ℓ), whose terms diverge at 1/q.)
 4. With M11, the other open items of v99 (the radial limits (R) for k ≥ 2) might be approached from the negative side.
 
 ---

@@ -1452,7 +1452,17 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Proof: 1/(-Q;Q)_m = (Q;Q^2)_inf sum_k Q^{k(k+1)/2+mk}/(Q)_k for EVERY integer m (Euler for (-x;Q)_inf, entire in x); exchange; theta(x Q^{2j}) = Q^{-j^2} x^{-j} theta(x); at z = r: theta(r) = psi(r), theta(rQ) = psi(r)/r (triangular numbers).
 - Why not found in v8: looked for through bilateral summation (1psi1), which does not apply (exponent Q^{m^2}). The step is the one behind P184 of v189.
 - Class A for Lean. Open: check; the family F(z); identities for T_0*.
-- Next free numbers: addendum v195, Theorem 205, Lemma P202, Observation M78, Corollary 55.
+- (numbers of v195 used: Theorem 205, Lemmas P202–P207, Corollaries 55, 56.)
+
+**v195 (9 Dec 2026): Observation M12 of v101 proved (the double sum for σ\*).** `docs/addendum-v195.md`, `psi_star/v195/m12.py` (19 checks, 4 s).
+- Theorem 205: (Q)∞Σ_{c,d≥1}Q^{c(2d−1)}/(Q)_{c+d−1} = (1/(2(−Q)∞))Σ_{i≥1}[(−Qⁱ)∞ − (Qⁱ)∞] = Σ_{n≥0}Q^{n+1}(Q²;Q²)_n = −σ\*(Q)/2. Elementary; checked to Q²⁰⁰⁰.
+- **The method (new, reusable):** do not look at the double sum alone. With Ω(M) = Σ_{m=1}^{2M}Q^{m(2M+1−m)/2} (oriented for M < 0) and A_j = Σ_N (Q^{N+1})∞Ω(N+j): Ω(M+1) = Q^{M+1}(Ω(M)+2) gives A_j = (1+Q^{−j−1})A_{j+1} − 2 by one summation by parts (Lemmas P202, P203); A_{−κ} = −2κ + 2𝔇 + O(Q^κ) (Lemma P204); a first-order recurrence has one free constant, the limit fixes it. Then Lemma P205 (q-binomial) and Lemma P206: Y = Σ(−Q)_{n−1}Qⁿ/(1−Qⁿ) = (−Q)∞C(Q), C(z) = Σ(Q²;Q²)_{n−1}zⁿ; its proof expands 1/(Q)_n by Euler, evaluates C(Q^{k+1}) by the first-order equation of C as tails of two series, and the two triangular sums add up to a product.
+- Corollary 55: (a) Σ_n[1/(−Q)_n − 1/(−Q)∞] = −σ\* − 𝔇/(−Q)∞ is in the literature (Li–Ngo–Rhoades Part I, introduction; Andrews–Jiménez-Urroz–Ono (3.27); seen in a search result, PDF not opened by me); so the double sum of the rule IS their renormalisation S[σ], and the ghost term is the limit of P204. (b) the tails formula for (Q;Q²)_i, proved by the same method applied to C.
+- k = 1 (Lemma P207, Corollary 56): Ĝ(−Q^k) = ½Q^{−k}A′_k for all k with Ω′(M) = Σ_{a=1}^{M}Q^{a(M+1−a)}; three-term relation from the definition; A′_{−κ} = −2κ + 1 + 2𝔇 + O(Q^{κ−1}); H·A′₀ + G·A′₋₁ = 2𝔇 + 2𝔭 − 1 (G, H Rogers–Ramanujan, 𝔭 = Q² + 2Q³ + 3Q⁴ + …).
+- **Theorem 103 directly: NOT done.** Second-order recurrence, two constants, the limit gives one relation; the recessive solution (order κ²/2) is invisible in limits. Needed: (1) Corollary 56 for the cone sums (from the constant terms ỹ_κ of Theorem 144 of v149, κ → ∞), (2) one more relation. The step that closed σ\* (Lemma P206) needs a convergent series with a first-order q-difference equation for the cone sum; none is known for P₁.
+- Tried without success, with tests (addendum §7): refinement of Theorem 103 by x^{a−b} (coefficient of x⁰ is sparse and not 0: 2(Q − Q³ − Q⁵ + Q⁹ + Q²³ − …), the others not sparse); termwise in n; uniqueness in the three-term relation (two conditions needed); a one-monomial weight for σ\*; a parameter a in the last step (uses (−Q)∞(Q;Q²)∞ = 1, no family).
+- Open: check by the second instance; the other first-order cases (the companions of σ in Q(√2), Q(√3); F₂, F₄ for k = 1); whether Theorem 205 (b) is in the literature.
+- Next free numbers: addendum v196, Theorem 206, Lemma P208, Observation M78, Corollary 57.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

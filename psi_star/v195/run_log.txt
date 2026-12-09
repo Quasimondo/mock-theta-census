@@ -1,0 +1,21 @@
+ok   1  Lemma P202: Omega(M+1)=Q^(M+1)(Omega(M)+2), Omega(M)=2S_M, Omega(-r)=-2-Omega(r-1); -9<=M<=9   
+ok   2  Lemma P203: A_j=(1+Q^(-j-1))A_(j+1)-2 for -12<=j<=4   residual below Q^400: none
+ok   3  Lemma P204: A_(-kappa)+2kappa-2D = O(Q^kappa), kappa=1..12   orders [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+ok   4  Theorem 205 (a): (-Q)_inf*A_0 = sum_i[(-Q^i)_inf-(Q^i)_inf]   
+ok   5  Lemma P205: 2Y = sum_i[(-Q^i)_inf-(Q^i)_inf]   
+ok   6a Lemma P206 (i),(ii): C(Q^(2i+1)), C(Q^(2i+2)) through the tails, i<=6   
+ok   6b sum_j w_j = (Q^2;Q^2)_inf and C(Q) = -sum_{l>=1} u_l   
+ok   6c Lemma P206: Y = (-Q)_inf * C(Q)   
+ok   7  Theorem 205 (b) (Observation M12): sum_{c,d}Q^(c(2d-1))(Q^(c+d))_inf = sum_n Q^(n+1)(Q^2;Q^2)_n below Q^2000   803 nonzero coefficients, max |coef| 3
+ok   7b the same from A_0: A_0 = 2 C(Q) below Q^400   
+ok   8a Corollary 55 (a): sum_n[1/(-Q)_n-1/(-Q)_inf] = -sigma* - D/(-Q)_inf   
+ok   8b Corollary 55 (b): -sigma*/2 = (Q;Q^2)_inf D(Q^2) + sum_i[(Q;Q^2)_i-(Q;Q^2)_inf]   
+ok   8b' proof of (b): c^_mu + mu - D(Q^2) = O(Q^(2mu+1)), mu=1..12   orders [3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25]
+ok   8c Cohen's cone sum (classical, quoted from memory) = C(Q) below Q^400   
+ok   9a Lemma P207: A'_(j+1) = Q^(j+1)(A'_(j-1)-A'_j+2), -11<=j<=4   
+ok   9b Lemma P207: A'_(-kappa)+2kappa-1-2D = O(Q^(kappa-1))   orders [2, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+ok   9c (verification, not used) A'_0/2 = -P_1 and A'_(-1)/2 = -P_3 against the cone sums below Q^395   
+ok   9e the sums of Theorem 94 (b) of v92: 2 Q^k Ghat(-Q^k) = A'_k for -4<=k<=4   
+ok   9d Corollary 56: limits of the continuants are G, H (Rogers-Ramanujan); H*A'_0+G*A'_(-1) = 2D+2p-1   p = +1Q^2 +2Q^3 +3Q^4 +4Q^5 +6Q^6 +7Q^7 +10Q^8
+time 4 s
+all checks passed: True
