@@ -11,3 +11,5 @@ Requirements: Python 3, mpmath. Uses `../v38/other.py` (Faddeev's dilogarithm be
 `run_log.txt` is the complete output of `python3 x1_chi.py`.
 
 Numerical note: for a point below the axis the ray of the period integral is turned to three quarters of arg(−τ′), so that it passes to the right of the branch point and stays away from the real axis.
+
+- `check_further_v53.py` (Claude Opus, 9 Dec 2026): further check, see the dated line under the check note of the addendum; output in `run_log_check_further_v53.txt`.

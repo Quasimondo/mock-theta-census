@@ -1,0 +1,30 @@
+ok   1. Lemma P6 (i) at x = (0.4 + 0.5j): 2.07e-25
+ok   1. Lemma P6 (i) at x = (-0.3 + 0.6j): 1.03e-25
+ok   1. Lemma P6 (i) at x = (0.7 + 1.1j): 1.55e-25
+ok   2. Lemma P6 (ii) above the axis, x = (0.4 + 0.5j): |M - 2 kappa J0 Pi(4x)|: 5.67e-26
+ok   2. Lemma P6 (ii) above the axis, x = (-0.3 + 0.6j): |M - 2 kappa J0 Pi(4x)|: 2.2e-26
+ok   2. Lemma P6 (ii) below the axis, x = (0.6 - 0.5j): |2 kappa J0 Pi(4x) - Thm 34 form|: 3.03e-26
+ok      2 kappa J0 Y(4x) = c0 S Theta^AB(-1/x) at x = (0.6 - 0.5j): 1.68e-26
+ok   2. Lemma P6 (ii) below the axis, x = (1.2 - 0.7j): |2 kappa J0 Pi(4x) - Thm 34 form|: 1.48e-26
+ok      2 kappa J0 Y(4x) = c0 S Theta^AB(-1/x) at x = (1.2 - 0.7j): 2.84e-22
+ok   2. Lemma P6 (ii) below the axis, x = (0.3 - 0.8j): |2 kappa J0 Pi(4x) - Thm 34 form|: 1.62e-26
+ok      2 kappa J0 Y(4x) = c0 S Theta^AB(-1/x) at x = (0.3 - 0.8j): 1.99e-26
+ok   3. h = ghat, rho = S: hypothesis (a) at w = (0.3 + 1.1j): 7.75e-26
+ok   3. h = ghat, rho = S: hypothesis (a) at w = (-0.6 + 0.9j): 5.92e-26
+ok   3. P7 (i) h = ghat, rho = S, u = (0.3 - 0.7j): |G - c rho G(-1/u) - N|: 8.95e-26
+ok      c(u)c(-1/u) + 1 at u = (0.3 - 0.7j): 1.41e-26
+ok   3. P7 (i) h = ghat, rho = S, u = (-0.5 - 0.6j): |G - c rho G(-1/u) - N|: 1.26e-22
+ok      c(u)c(-1/u) + 1 at u = (-0.5 - 0.6j): 2.92e-26
+ok   3. P7 (ii) h = ghat, rho = S, u = (0.4 + 0.6j): |R - c rho R(-1/u) - N|: 6.96e-26
+ok   3. P7 (ii) h = ghat, rho = S, u = (-0.7 + 0.5j): |R - c rho R(-1/u) - N|: 8.23e-26
+ok   3. P7 (ii) h = ghat, rho = S: |dR/d(ubar) - k (2i Im u)^(-1/2) h(-ubar)|: 7.97e-13
+ok   3. h = J0 gAB(2w), rho = S J0: hypothesis (a) at w = (0.3 + 1.1j): 3.23e-26
+ok   3. h = J0 gAB(2w), rho = S J0: hypothesis (a) at w = (-0.6 + 0.9j): 3.18e-26
+ok   3. P7 (i) h = J0 gAB(2w), rho = S J0, u = (0.3 - 0.7j): |G - c rho G(-1/u) - N|: 6.66e-26
+ok      c(u)c(-1/u) + 1 at u = (0.3 - 0.7j): 1.41e-26
+ok   3. P7 (i) h = J0 gAB(2w), rho = S J0, u = (-0.5 - 0.6j): |G - c rho G(-1/u) - N|: 1.81e-24
+ok      c(u)c(-1/u) + 1 at u = (-0.5 - 0.6j): 2.92e-26
+ok   3. P7 (ii) h = J0 gAB(2w), rho = S J0, u = (0.4 + 0.6j): |R - c rho R(-1/u) - N|: 6.84e-26
+ok   3. P7 (ii) h = J0 gAB(2w), rho = S J0, u = (-0.7 + 0.5j): |R - c rho R(-1/u) - N|: 6.87e-26
+ok   3. P7 (ii) h = J0 gAB(2w), rho = S J0: |dR/d(ubar) - k (2i Im u)^(-1/2) h(-ubar)|: 4.47e-13
+ALL OK

@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 76 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 78 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -119,6 +119,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | The rule of v196 for k = 1 run through the general formula c_i = Σ(2n_r + χ_r) − b·i, which gives c = −1 for F₄ and dropped the only term; the addendum sets c = m = 0 for k = 1 | v196 (9 Dec 2026) | pattern E: read the stated convention for the degenerate case (k = 1, empty tuples) before letting the general formula decide |
 | On the lattice ζ ∈ ±ζ₀Q^{ℤ/2} of Theorem 86 (c) I took 𝒢(z/Q) two steps along the lattice instead of one (z = −ζ², so z/Q is ζ → ζQ^{−1/2}, one step); and compared formal coefficients of size |Q|^{−m²/4} absolutely | v85 (9 Dec 2026) | pattern E: write the map from the variable of the equation (z) to the index of the lattice (ζ) on paper before coding; compare growing coefficients relatively |
 | p^{n²/2} with p = e^{−πi/x} computed as the principal power of p: at x = 0.3 + 0.2i the odd sums of Proposition K′ (v49) changed sign and the identity failed by 0.26 | v49 (9 Dec 2026) | pattern B: write a fractional power through the angle it is defined by (e^{−πin²/(2x)}), never as a principal power of the nome |
+| The continued period integral N(u) = k∫₀^{i∞}h(w)(w + u)^{−1/2}dw of Proposition P7 (v53) and N₃ (v54) computed on the imaginary axis also at Re u < 0 below the axis, where the text takes a path to the right of −u: off by 3.7 and 1.7 | v53, v54 (9 Dec 2026) | pattern E: read where the path of a continued integral runs before coding it; a straight path that crosses the cut of the integrand is a different branch |
 
 ### 6. Tools and the repository (pattern F)
 
@@ -130,6 +131,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | A Python dict literal `{1 + i: 1, 0: -1}` for the polynomial q^{1+i} − 1 has one key at i = −1 and silently keeps only the last value | build coefficient dicts by adding into a Counter |
 | The list of remote branches was stale (three already deleted) | `git fetch --prune` before talking about branches |
 | Dotted references "Theorem 5.1 of arXiv:…" became edges to our Theorem 5 | `DOTTED_PARTS` in `tools/results_graph.py`; check new dotted references there |
+| A helper named `pinf` ((a;q)∞) in a further check shadowed the `pinf` of `check_v34_36.py` (Π(1 + aq^k)), which Φ_b uses inside the exec'd N, M: every test failed, including the already checked Proposition T | v59 (9 Dec 2026) | after exec'ing an older script, give new helpers names that it does not use, and rerun one line that is known to pass |
 | A check note that does not name a result by its label leaves it "unchecked" in the results graph | name every result checked with its full label ("Lemma P162", "Observation M41") |
 | `tools/results_graph.py` dropped every reference to a result stated later in the same addendum as a forward mention, by order of first mention; when a summary names the theorems before their lemmas (v189, and about 60 theorems since v16) the lemmas used in a proof had no arrow, and a remark could give an arrow the wrong way | v189 | a reference before the first ∎ of a result is a dependency whatever the order; after the ∎, and in the summary, the order rule holds; compare the edges before and after any change to the generator |
 | The white ring "checked" of the results map was set by any mention of a result in the first line of a check note: results named in the later lines of a note were missed (Theorems 16, 17 and 32 others), mentions in "Not checked: …" counted as checks (65 results, e.g. Theorems 100–102 of v96), so did mentions in stress-test summaries placed under a check note, labels ending in a prime never matched, and ranges ("Lemmas P20–P22") were not expanded; and 17 of my notes covered results without naming them | v189–v194 (found 9 Dec 2026) | the generator reads the whole note, drops clauses that say what was not checked, stops at stress and literature paragraphs, expands ranges; each note names every result it covers, and says plainly what it does not cover |
