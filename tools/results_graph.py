@@ -48,7 +48,15 @@ for f in files:
     raw = open(f, encoding='utf-8').read(); fulltext[v] = raw
     lines = raw.split('\n')
     titles[v] = re.sub(r'^# Mock theta search: addendum v?\d* ?', '', lines[0]).strip(' ()')[:300] if lines else ''
-    ck = [l for l in lines if l.startswith('**Independent check**')]
+    # the check note: its first paragraph and what follows it (lists, further paragraphs of the same note) up to the
+    # labels, the notation or the first heading or rule
+    ck = []
+    for i, l in enumerate(lines):
+        if not l.startswith('**Independent check**'): continue
+        ck.append(l)
+        for l2 in lines[i + 1:]:
+            if re.match(r'(Labels|Notation)\b|#|---|\*\*(Independent check|Update|Correction)', l2): break
+            ck.append(l2)
     check_text[v] = ' '.join(ck)
     in_summary = False; cur = None; buf = []; seen_head = False
     # letter labels restated in this addendum: '**Lemma L (v19 §2), completed.**', '**Theorem Z at a = ½ (proved in v12, v18).**'
