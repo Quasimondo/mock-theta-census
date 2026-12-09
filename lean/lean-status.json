@@ -1067,6 +1067,26 @@
    ]
   },
   {
+   "id": "Theorem 141",
+   "v": 145,
+   "kind": "Theorem",
+   "label": "141",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.theorem141_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem141.lean",
+     "line": 434,
+     "scope": "**Theorem 141 (a)** (v145): the exponent of a term and the summability of the rules."
+    }
+   ]
+  },
+  {
    "id": "Lemma P123",
    "v": 148,
    "kind": "Lemma",
