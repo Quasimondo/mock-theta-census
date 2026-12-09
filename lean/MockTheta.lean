@@ -50,6 +50,7 @@ public import MockTheta.LemmaP142
 public import MockTheta.Theorem148
 public import MockTheta.Theorem141cA
 public import MockTheta.Paths
+public import MockTheta.Theorem143
 public import MockTheta.Rule
 public import MockTheta.Theorem141
 public import MockTheta.RuleGroup
