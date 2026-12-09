@@ -105,6 +105,11 @@ def find_key(key=None):
     return f.read_text().strip() if f.exists() else None
 
 
+def log(msg):
+    """One timestamped line on stderr, flushed at once (a killed run keeps its log)."""
+    print(f"{time.strftime('%H:%M:%S')} {msg}", file=sys.stderr, flush=True)
+
+
 class S2:
     def __init__(self, key=None):
         key = find_key(key)
@@ -112,20 +117,56 @@ class S2:
         if key:
             self.s.headers["x-api-key"] = key
         self.wait = 1.1 if not key else 0.15
+        self.stats = {"requests": 0, "ok": 0, "not found": 0, "retried": 0, "gave up": 0}
+        self.status = {}  # HTTP status or exception name -> count of failed attempts
+        log(f"API key: {'yes' if key else 'no'}; wait {self.wait} s between requests")
 
     def call(self, method, path, **kw):
+        what = f"{method} {path}"
+        q = (kw.get("params") or {}).get("query")
+        if q:
+            what += f" [{q[:60]}]"
+        self.stats["requests"] += 1
         for attempt in range(8):
             time.sleep(self.wait)
-            r = self.s.request(method, API + path, timeout=40, **kw)
-            if r.status_code == 429 or r.status_code >= 500:
+            try:
+                r = self.s.request(method, API + path, timeout=40, **kw)
+            except requests.RequestException as e:
+                err = type(e).__name__
+                self.status[err] = self.status.get(err, 0) + 1
+                log(f"ERROR {what}: {err}: {str(e)[:200]}; attempt {attempt + 1}/8, "
+                    f"retry in {2 ** attempt} s")
                 time.sleep(2 ** attempt)
                 continue
-            if r.status_code == 404:
+            code = r.status_code
+            if code == 200:
+                self.stats["ok"] += 1
+                if attempt:
+                    self.stats["retried"] += 1
+                    log(f"ok {what} after {attempt + 1} attempts")
+                return r.json()
+            if code == 404:
+                self.stats["not found"] += 1
+                log(f"not found (404) {what}")
                 return None
-            r.raise_for_status()
-            return r.json()
-        print(f"  giving up on {path}", file=sys.stderr)
+            self.status[code] = self.status.get(code, 0) + 1
+            body = r.text.replace("\n", " ")[:200]
+            if code == 429 or code >= 500:
+                log(f"ERROR {what}: HTTP {code}: {body}; attempt {attempt + 1}/8, "
+                    f"retry in {2 ** attempt} s")
+                time.sleep(2 ** attempt)
+                continue
+            log(f"ERROR {what}: HTTP {code}: {body}; not retried")
+            self.stats["gave up"] += 1
+            return None
+        self.stats["gave up"] += 1
+        log(f"GAVE UP {what} after 8 attempts")
         return None
+
+    def summary(self):
+        log("summary: " + ", ".join(f"{k} {v}" for k, v in self.stats.items())
+            + "; failed attempts by cause: "
+            + (", ".join(f"{k}: {v}" for k, v in sorted(self.status.items(), key=str)) or "none"))
 
     def match(self, title):
         d = self.call("GET", "/graph/v1/paper/search/match", params={"query": title, "fields": "title,year,externalIds"})
@@ -206,6 +247,9 @@ def main():
     ap.add_argument("--cites", action="append", default=[], help="papers citing this one (repeatable)")
     ap.add_argument("--refs", action="append", default=[], help="references of this paper (repeatable)")
     a = ap.parse_args()
+    sys.stdout.reconfigure(line_buffering=True)
+    import signal
+    signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))  # killed: still log the summary
     if a.search or a.lookup or a.cites or a.refs:
         return requests_mode(a)
     if a.rerank:
@@ -214,6 +258,8 @@ def main():
         cand = {pid: {"p": v["p"], "via": set(v["via"])} for pid, v in c["cand"].items()}
         return write(a, anchors, neg, unresolved, cand)
     s2 = S2(a.key)
+    import atexit
+    atexit.register(s2.summary)
 
     print("resolving anchors ...")
     anchors, unresolved = {}, []
@@ -299,6 +345,8 @@ def write(a, anchors, neg, unresolved, cand):
 def requests_mode(a):
     """Single requests: write one markdown section per request, no scoring."""
     s2 = S2(a.key)
+    import atexit
+    atexit.register(s2.summary)
     lib_ids, lib_titles = library_index(a.library)
     lib_norm = {norm(t) for t in lib_titles}
 
