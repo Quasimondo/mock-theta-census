@@ -1524,7 +1524,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Corollary 64: H·P₁ + G·P₃ = ½ − 𝔇 − 𝔭 without condition.
 - Did not work: sizes alone (recessive solution, order κ²/2); "both sides analytic in Q^κ" (false: terms of order κ²/4); w = −1 (true identity, Hecke type for Q(√2), no easier); x-family.
 - The proof of v96 (period relations) stands; statements "given Theorem 103" keep their labels.
-- Checked by the second instance (`check_v201.py`; no gap). Lemma P219 was added after that check.
+- Checked by the second instance (`check_v201.py`; no gap). Lemma P219 was added after that check and checked the same day (part 7).
 - (numbers of v202 used: Theorem 214, Lemmas P220, P221, P222, Observation M80)
 
 **v202 (9 Dec 2026): the middle rows of the second family. Script `psi_star/v202/middle.py`.**
@@ -1533,7 +1533,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Theorem 214 (proved, given Corollary 21 of v144, P135, P136 of v151): rule(B²_r) = −½𝒩⁻_{(2k+2−2r,β)} + γ̃_{r−ℓ}, 1 ≤ r ≤ k+1, B²_r = Σ(−1)ⁿ(q²;q²)_nψ_r(qⁿ)H_n(k,ℓ;0;q). Numerics k ≤ 3 from the tuple rule; also r = k+2 fits; r ≥ k+3 differs by polynomials (k = 1).
 - Observation M80 (verified r ≤ 7): ψ_r = weights of the formal Bailey transform (ρ₁ = q^{1+j}, ρ₂ = −q^{1+j′}, a = q): 𝒯[x^{−J}(xq)_j(−xq)_{j′}] = (q^{J(J+1)/2}/(−q)_J)x^{−J}(xq^{1−j})_{2j}(−xq^{1−j′})_{2j′}, target D_r of v105. Argument −q^{−J}: divergent for J ≥ 1.
 - Open: the a = 1 family (tilts of F₄; analogue of Theorem 148 of v153); proof of M80 and closed form of ψ_r; series with (q;q²)_n.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v202.py`; no gap).
 - Next free numbers: addendum v203, Theorem 215, Lemma P223, Observation M81, Corollary 65.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.

@@ -1,0 +1,12 @@
+ok   1. psi~_2, psi~_3, psi_2, psi_3, psi_4 as printed  (0 s)
+ok   1. Lemma P221 (i) the powers x^{-i}, 0 <= i <= r-1, i = r-1 mod 2; (ii) psi~_r(1) = gamma~_r; r <= 10  (0 s)
+ok   1. proof of Lemma P221 (ii): the equation of Psi(x, w) (w^0..w^9), the telescoping step (n <= 5) and T_0 + t_1 = 1/(1 - w)  (1 s)
+ok   2. the lattice values from the double sums satisfy (R2), -8 <= e <= 13 (and V_j, j > 0, are power series: True)  (2 s)
+ok   2. the second solution V + h satisfies (R2)  (2 s)
+ok   2. Lemma P220 (with the factor s removed on both sides), v = V and v = V + h, 12 random (m, F), below Q^28  (2 s)
+ok   3. Lemma P222, v = V and v = V + h, 0 <= r <= 6, kappa <= 6 (98 cases), tau through the H-basis, below Q^25  (2 s)
+ok   4. Theorem 214 from the definition of the rule, k = 1, 2, 3, all l, 1 <= r <= k + 1 (20 identities; below Q^114, Q^54, Q^28)  (20 s)
+ok   4. the rows r = k + 2 (outside the theorem) also satisfy it: 6 of 6  (20 s)
+ok   4. What follows (b): rule(F4) + 2 rule(B2_{k+1}) = 2 gamma~_{k+1-l}  (20 s)
+ok   5. Observation M80, r <= 6: T psi_r = x^{1-r}(1 - q^r x^{2r})/(1 - q x^2), T computed in three spanning families  (30 s)
+ALL OK

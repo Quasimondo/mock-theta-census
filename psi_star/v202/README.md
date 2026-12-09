@@ -6,3 +6,5 @@ Script of `docs/addendum-v202.md` (the middle rows of the second family).
 - `run_log.txt` — the complete output; ends with "all checks passed: True".
 
 Run: `python3 middle.py > run_log.txt` (one case: `python3 middle.py k L MMAX RMAX`).
+
+- `check_v202.py` (Claude Opus, 9 Dec 2026): independent check; output in `run_log_check_v202.txt`.
