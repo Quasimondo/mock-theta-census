@@ -44,7 +44,7 @@ with w = 1 for |X| < |Y| and w = ½ for |X| = |Y|. Here always (p, p′) = (2k +
        rule(F₂(k, ℓ)) = −½·𝒩⁻_{(2k,β)},        rule(F₄(k, ℓ)) = +𝒩⁻_{(0,β)},
 
    where the rule is that of v101 with the lattice values V_j in place of u_j (formulas in §4). Twenty identities; exact below Q³⁰⁰ (k = 1), Q²⁰⁰ (k = 2), Q⁹⁰ (k = 3), Q⁶⁰ (k = 4). By Corollary 57 (a) each left side is 𝔞·σ\*(Q²) + 𝔟·σ(−Q) + 𝔠 with explicit multiple sums 𝔞, 𝔟, 𝔠 of Gaussian binomials. For k = 1 the two identities are Cohen's theorem in these coordinates (classical; checked).
-6. **Not done.** A proof of M78 for k ≥ 2 (for the first family this took v144 to v151; for this family v198 proves it for every k, given a constant-term formula for the V_{−κ}: Theorem 208 and Observation M79 there). A direct proof of Theorem 103: (b) gives the double sum 𝔐 a single-index form, and the cone sum has the form of Corollary 24 of v148; the identity between the two is still Theorem 103.
+6. **Not done.** A proof of M78 for k ≥ 2 (for the first family this took v144 to v151; for this family v198 and v199 prove it for every k, given the case k = 1: Theorem 208 of v198, Corollary 61 of v199). A direct proof of Theorem 103: (b) gives the double sum 𝔐 a single-index form, and the cone sum has the form of Corollary 24 of v148; the identity between the two is still Theorem 103.
 
 What this changes. The regularised double sums of the rule are ordinary q-hypergeometric series; for σ\* this makes M12 a short computation and puts a variable into it. The second family of Bringmann, Lovejoy and Rolen behaves under the rule exactly as the first (observation), and there the lattice values are classical functions.
 
@@ -173,7 +173,7 @@ In check 8 the lattice values come from Corollary 57 (a), the sums over n₁, �
 ## 7. Open
 
 1. The check by the second instance.
-2. A proof of Observation M78 for k ≥ 2 (v198: proved for every k, given Observation M79 there, which is open); the step "𝒩⁻ is the negative half" for the second family.
+2. A proof of Observation M78 for k ≥ 2 (v198, v199: proved for every k, given the case k = 1, which is open: Corollary 61 of v199); the step "𝒩⁻ is the negative half" for the second family.
 3. Theorem 103 directly: now the identity Σ_{a,b≥0} Q^{ab+n/2}θ_n = −Σ_{n≥0} Q^{n+1}(Q)_n h_n(1) (n = a + b + 1 on the left; Corollary 24 of v148 and Theorem 206 (b)).
 4. Lemma P208 for the lattice values of k = 1 with j ≠ 0, and for the sums of the rule for k ≥ 2 (Corollary 27 of v151): whether they become single q-hypergeometric multiple sums. (Done in v197: yes for j ≥ 0, Theorem 207 there, with P₃ = ½ − ½Σ Q^{n+1}(Q)_n G_{n+1}; no for j < 0 and for the rule sums with a common window.)
 5. Whether Theorem 206 (a), (b) are in the literature. Not searched.

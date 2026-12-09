@@ -1,0 +1,10 @@
+ok   1  (P1), (P2) of Lemma P212 and (G4)_i = Delta_i + (Q^(i+1) - Q) Delta_(i-1), symbolically
+ok   2  Lemma P212: x~_(m+2) = Q^(m+2) x~_m - Q x~_(m+1) + 2 Q^(m+2) (Q)_m phi_m(1), 0 <= m <= 14, below Q^80
+ok   3  Lemma P213: G_(i+2) + (Q + Q^(i+2)) G_(i+1) - Q^(i+2) G_i = 2 Q^(i+2) (Q)_i, 0 <= i <= 14, below Q^80
+ok   4  G_i = sum_kappa [i;kappa] (-1)^(i-kappa) Q^((i-kappa)(i-kappa+1)/2) y~_kappa (Lemma P128 (ii) of v149 with L~), 0 <= i <= 12, below Q^80
+ok   5  Theorem 209: y~_(kappa+2) = (Q^2 + Q^(kappa+2)) y~_kappa + 2 Q^(kappa+2), 0 <= kappa <= 10, below Q^80
+ok   6  y~_0 = N^-_(2,1) and y~_1 = Q N^-_(0,1) for (p, P) = (4, 3), below Q^80
+ok   7  sigma*(-q) = 2 sum_(n>=1, -n<=nu<n) (-1)^(n+nu) q^(2n^2 - nu(3nu+1)/2) (the positive cone; literature), below q^80
+ok   8  (H2) in explicit form: sum_(|8n+2| < |6nu+1|) (-1)^(nu+n) Q^(nu(3nu+1)/2 - n(2n+1)) = sigma*(Q^2), below Q^80
+time 1 s
+all checks passed: True

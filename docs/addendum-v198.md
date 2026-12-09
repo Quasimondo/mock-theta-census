@@ -32,8 +32,8 @@ and, for a sequence w = (w_{−κ})_{κ≥0} of power series with ord w_{−κ} 
        Σ_{ρ=1}^{k} C_{ℓ,ρ}·𝔑_{r,ρ}[V] = −½·Q^{(r−1)/2}·𝒩⁻_{(2k+2−2r, β)}.
 
    For r = 1 and r = k + 1 this is rule(F₂(k, ℓ)) = −½𝒩⁻_{(2k,β)} and rule(F₄(k, ℓ)) = 𝒩⁻_{(0,β)}: **Observation M78 of v196 for every k.**
-5. **Corollary 59 (proved; §2).** Observation M79 holds if and only if (R) ỹ_{κ+2} = (Q² + Q^{κ+2})·ỹ_κ + 2Q^{κ+2} for every κ ≥ 0, and (H) 𝒩⁻_{(2,1)} = σ\*(Q²) and 𝒩⁻_{(0,1)} = σ(−Q) for (p, P) = (4, 3). (H) is Observation M78 at k = 1. Both are verified (κ ≤ 12; Q²⁰⁰).
-6. **Where this stands.** Observation M78 for every k is reduced to (R), an identity of the kind of Theorem 144 of v149 about one explicit sequence of constant terms, and to its own case k = 1. Neither is proved here.
+5. **Corollary 59 (proved; §2).** Observation M79 holds if and only if (R) ỹ_{κ+2} = (Q² + Q^{κ+2})·ỹ_κ + 2Q^{κ+2} for every κ ≥ 0, and (H) 𝒩⁻_{(2,1)} = σ\*(Q²) and 𝒩⁻_{(0,1)} = σ(−Q) for (p, P) = (4, 3). (H) is Observation M78 at k = 1. Both are verified (κ ≤ 12; Q²⁰⁰). (R) is proved in v199 (Theorem 209 there).
+6. **Where this stands.** Observation M78 for every k is reduced to (R), an identity of the kind of Theorem 144 of v149 about one explicit sequence of constant terms, and to its own case k = 1. Neither is proved here; v199 proves (R), so that M79, and M78 for every k, follow from the case k = 1 of M78.
 
 ---
 
@@ -131,8 +131,8 @@ Observation M78 itself: v196 (k ≤ 4).
 ## 7. Open
 
 1. The check by the second instance.
-2. (R): the recurrence of ỹ_κ. The equivalent statement for G_i = Σ_l x̃_{i+l}/(Q)_l, x̃_m = Q^m·Σ_j (−1)ʲQ^{j(j+1)/2}e_{m,j}γ̃_{m+2j} (notation of v149), is G_{i+2} + (1 + Q)Q^{i+1}G_{i+1} + (Q^{2i+2} − Q² − Q^{i+2})G_i + Q^{i+2}(1 − Qⁱ)G_{i−1} = 2Q²·δ_{i,0} (derivation, by the generating function of Lemma P129 of v149).
-3. (H), the case k = 1.
+2. (R): the recurrence of ỹ_κ; proved in v199 (Theorem 209), through a three-term relation of the G_i (Lemma P213 there). The equivalent statement for G_i = Σ_l x̃_{i+l}/(Q)_l, x̃_m = Q^m·Σ_j (−1)ʲQ^{j(j+1)/2}e_{m,j}γ̃_{m+2j} (notation of v149), is G_{i+2} + (1 + Q)Q^{i+1}G_{i+1} + (Q^{2i+2} − Q² − Q^{i+2})G_i + Q^{i+2}(1 − Qⁱ)G_{i−1} = 2Q²·δ_{i,0} (derivation, by the generating function of Lemma P129 of v149).
+3. (H), the case k = 1. Open; in explicit form in v199 §3.
 4. The series of the second family that belong to the rows 2 ≤ r ≤ k.
 
 ## Scripts
