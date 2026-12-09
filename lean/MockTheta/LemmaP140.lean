@@ -375,4 +375,20 @@ theorem lemmaP140_ii {v : ℤ → R} (hv : IsSol s v) (n : ℕ) (p : Polynomial 
 
 end Two
 
+/-- **Lemma P140** (v152), both parts.
+
+Scope: as in `lemmaP140_i` and `lemmaP140_ii`: over any field `R`; (i) for every unit `q` (the
+text has `q = 1/Q`), in `R[x′, x′⁻¹]`; (ii) for every unit `s` (`Q = s²`) and every `v` with the
+three-term relation (`IsSol`), with `n = j + 1`.
+
+[formalises: v152 Lemma P140] -/
+theorem lemmaP140 {R : Type*} [Field R] :
+    (∀ q : Rˣ, mV (q : R) 0 = 1 ∧ mV (q : R) 1 = 1 ∧ mV (q : R) 2 = LaurentPolynomial.T (-1) ∧
+      ∀ n, mV (q : R) (n + 2) =
+        (LaurentPolynomial.T (-1) + LaurentPolynomial.T 1) * mV (q : R) (n + 1) +
+        (1 - LaurentPolynomial.T 1) * sb q (mV (q : R) (n + 1)) - mV (q : R) n) ∧
+    (∀ (s : Rˣ) {v : ℤ → R}, IsSol s v → ∀ (n : ℕ) (p : Polynomial R),
+      Lam v (mX s (n + 1) * tau2 s p) = Lam v (tau2 s (Ud ((s : R) ^ 2) n p)) + Kc s n p) :=
+  ⟨lemmaP140_i, fun s _ hv n p ↦ lemmaP140_ii s hv n p⟩
+
 end MockTheta.V152

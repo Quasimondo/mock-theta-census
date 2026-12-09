@@ -1547,7 +1547,7 @@
    "v": 152,
    "kind": "Lemma",
    "label": "P140",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
     "ii": "proved"
@@ -1568,6 +1568,14 @@
      "file": "lean/MockTheta/LemmaP140.lean",
      "line": 344,
      "scope": "**Lemma P140 (ii)** (v152). For every solution `v` of the three-term relation, every `j ≥ −1` and every `f` in `Sym`: `Λ_v[m_j·τ″f] = M″_v[(U_{j+1} − U_j)·f] + Σ_{i=−1}^{j−1} m_i(x′ = 1/Q)·Σ(U_{j−1−i}·f)`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP140",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP140.lean",
+     "line": 385,
+     "scope": "**Lemma P140** (v152), both parts."
     }
    ]
   },
