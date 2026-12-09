@@ -1,0 +1,8 @@
+ok   1  Lemma P210: script-A_j = (-Q)_inf sum_i (-1)^i A'_(j+i)/(Q)_i, -14<=j<=2, below Q^200   
+ok   2a Lemma P211: ab + b(b+1)/2 + (n-j)/2 + m(m+2)/(2P) + ((P-2)^2-beta^2)/(8P) = (pY^2 - PX^2 + P alpha^2 - p beta^2)/(8pP), both rows, symbolically   
+ok   2b Lemma P211: sum_n g~_n s^n (b_beta(n+j) - b_beta(n-j-2)) = Q^(j/2) N^-_(2k-2j,beta), k<=5, all l and 0<=j<=k (70 cases), below Q^140   
+ok   3  Observation M79: Q^(kappa/2) CT[Theta E H_kappa L~(sz)] = -2 V_(-kappa), 0<=kappa<=14, below Q^75   
+ok   4  the recurrence y_(kappa+2) = (Q^2 + Q^(kappa+2)) y_kappa + 2 Q^(kappa+2) for the constant terms, kappa<=12   
+ok   5  the case k = 1: N^-_(2,1) = sigma*(Q^2) and N^-_(0,1) = sigma(-Q) for (p,P) = (4,3), below Q^200   
+time 3 s
+all checks passed: True

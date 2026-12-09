@@ -1,0 +1,3 @@
+ok    Theorem 208 from the definitions: 2 sum_rho C N_{r,rho}[V] = -Q^((r-1)/2) N^-_(2k+2-2r,beta): k <= 5, all rows r <= k+1, all l: 70 identities below Q^36
+time 3 s
+all checks passed: True

@@ -1480,7 +1480,18 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Does not work (tests in the addendum): the series at j < 0 (diverges); the rule for k ≥ 2 with a common window (diverges; each monomial needs its own lattice value); a Bailey pair for 𝔖₀ relative to a = Q², Q, 1 (α_n without pattern, as v92 §5).
 - For a proof of M78 (second family): the folding of Lemma P130 needs the kernel Q^{2ab}: X = ∓(8b + x₀), |Y| = 4a + 8b + y₀ at k = 1 (derivation only). Route = v148–v151 transplanted; several addenda; not started.
 - Checked by the second instance (`check_v197.py`; no gap).
-- Next free numbers: addendum v198, Theorem 208, Lemma P210, Observation M79, Corollary 59.
+- (numbers of v198 used: Theorem 208, Lemmas P210, P211, Observation M79, Corollary 59)
+
+**v198 (9 Dec 2026): towards M78 for every k. Scripts `psi_star/v198/second.py`, `rows.py`.**
+- Lemma P210 (proved): V_j = (−Q)∞Σ_i(−Q)ⁱu_{j+i}/(Q)_i (𝒜_j = (−Q)∞Σ_i(−1)ⁱA′_{j+i}/(Q)_i); from 1/(t²;Q²)∞ = Σ_i((−t)ⁱ/(Q)_i)/(t)∞ under the functional of Lemma P80 of v102.
+- Observation M79 (verified κ ≤ 14 to Q⁷⁵; inversion κ < 94 to Q⁴⁵): V_{−κ} = −½Q^{κ/2}CT[Θ·E·H_κ·L̃(sz)], same Θ, E, H_κ as Theorem 144 of v149, L̃(x) = Σγ̃_nxⁿ, γ̃_n = Σ_{b<n}Q^{b(2n−1−b)/2}; γ̃_{n+1} = 1 + Qⁿγ̃_n. Found by inverting against Θ (Lemma P126 of v149) with the V_{−κ} from the definition.
+- Lemma P211 (proved): P odd, p = P+1, α = P−1−2j, 0 ≤ j ≤ (P−1)/2: Σ_{a,b≥0}Q^{ab+b(b+1)/2+n/2}(b_β(n+j) − b_β(n−j−2)) = Q^{j/2}𝒩⁻_{(α,β)}. Row 1: X = −(2pb+p+2j+2), |Y| = 2a+2pb+p+2j+3; row 2: X = 2pb+α, |Y| = 2a+2pb+α+1; |Y|−|X| = 2a+1, no edge.
+- Theorem 208 (proved, given M79 + Corollary 21 of v144 + P135, P136 of v151): Σ_ρC_{ℓ,ρ}𝔑_{r,ρ}[V] = −½Q^{(r−1)/2}𝒩⁻_{(2k+2−2r,β)}, all k, ℓ, 1 ≤ r ≤ k+1; r = 1, k+1 are rule(F₂) = −½𝒩⁻_{(2k,β)}, rule(F₄) = 𝒩⁻_{(0,β)} (M78 for every k). Checked from the definitions without M79 for k ≤ 5 (`rows.py`, Q³⁶). The collapse uses of the lattice values only ord ≥ κ.
+- Corollary 59 (proved): M79 ⟺ (R) ỹ_{κ+2} = (Q²+Q^{κ+2})ỹ_κ + 2Q^{κ+2} for ỹ_κ = Q^{κ/2}CT[ΘEH_κL̃(sz)], and (H) 𝒩⁻_{(2,1)} = σ*(Q²), 𝒩⁻_{(0,1)} = σ(−Q) for (4,3). Both open, both verified.
+- For (R): method of v149 §2–§4 with γ̃ (x̃_m = Q^mΣ_j(−1)ʲQ^{j(j+1)/2}e_{m,j}γ̃_{m+2j}; G_i = Σ_lx̃_{i+l}/(Q)_l; target G_{i+2} + (1+Q)Q^{i+1}G_{i+1} + (Q^{2i+2} − Q² − Q^{i+2})G_i + Q^{i+2}(1−Qⁱ)G_{i−1} = 2Q²δ_{i,0}, derivation). For (H): BLR Proposition 3.2 at k = 1 gives σ*(−q), σ(q²) on the positive cones; multiplication by 1+√3 in ℤ[√3] should carry them over. Not done.
+- Did not work (tests in the addendum): L in base Q² (κ = 0 gives −Q − 2Q² − …); L(sz)(−Q)∞/(−s/z)∞ (κ = 0 gives −3Q − …); symmetric kernels Q^{ab}, Q^{2ab}.
+- Not yet checked by the second instance.
+- Next free numbers: addendum v199, Theorem 209, Lemma P212, Observation M80, Corollary 60.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

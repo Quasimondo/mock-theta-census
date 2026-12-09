@@ -17,7 +17,7 @@ Notation of v195, v196. A′_j = Σ_{N≥0} (Q^{N+1})∞·Ω′(N + j), Ω′(K)
        u_j = ½·Σ_{n≥0} Q^{n+1}·(Q)_n·h_n(Q^j) + ½·Σ_{i=1}^{j} Q^{(i−1)(j−i)}·(Q)_{j−i}.
 
 2. **Corollary 58 (§1).** (a) (**proved**) A′₀ = 𝔖₀ and A′₋₁ = 𝔖₁ − 1; so every lattice value u_j, j ∈ ℤ, is 𝔞_j𝔖₀ + 𝔟_j𝔖₁ + 𝔠_j with Laurent polynomials 𝔞_j, 𝔟_j, 𝔠_j in Q given by the three-term relation. (b) (**proved, given Theorem 103 of v96**) P₁ = −½·𝔖₀ and P₃ = ½ − ½·𝔖₁. (c) (**proved, given Theorem 103 and Corollary 27 of v151**) every negative cone sum 𝒩⁻_{(2k+1,β)}, 𝒩⁻_{(3,β)}, 𝒩⁻_{(1,β)} of the first family is 𝔞𝔖₀ + 𝔟𝔖₁ + 𝔠 with multiple sums of Gaussian binomials 𝔞, 𝔟, 𝔠.
-3. **What does not work (§2).** For j < 0 the series of Theorem 207 diverges (h_n(Q^j) has order jn), and so does the sum of the rule for k ≥ 2 with one common window; the lattice values at j < 0 are reached through the three-term relation only. For the second family a folding of the cone sums as in Lemma P130 of v149 exists with the kernel Q^{2ab} and not with Q^{ab} (derivation; a pointer for a proof of Observation M78 of v196).
+3. **What does not work (§2).** For j < 0 the series of Theorem 207 diverges (h_n(Q^j) has order jn), and so does the sum of the rule for k ≥ 2 with one common window; the lattice values at j < 0 are reached through the three-term relation only. For the second family a folding of the cone sums as in Lemma P130 of v149 exists with the kernel Q^{2ab} and not with Q^{ab} (derivation). The folding that occurs on the way to Observation M78 of v196 is a different one, with the kernel Q^{ab+b(b+1)/2}, not symmetric in a and b: Lemma P211 of v198.
 
 For the question of Bringmann, Lovejoy and Rolen (q-hypergeometric forms of the negative coefficients, related to the positive side as σ\* to σ): for k = ℓ = 1 the two negative halves are, given Theorem 103,
 
@@ -48,7 +48,7 @@ and (−Q)_n = Σ_k Q^{k(k+1)/2}[n; k], G_n = Σ_k [n; k].
 | Theorem 207 at j < 0 | h_n(Q^j) has the term Q^{jn}, so the terms Q^{n+1+jn}(Q)_n do not tend to 0 for j ≤ −1; the split of the window leaves Σ_N (Q^{N+1})∞, which diverges too | the values at j < 0 grow like −κQ^κ (Lemma P207 (iii) of v195) and are not single series of this kind; use the three-term relation |
 | the rule for k ≥ 2 with one common window n < N for the whole summand Q^{(n+1)(N−n)}H_n(k, ℓ; 0; 1/Q), then Lemma P208 | H_n(1/Q) has order −(k − 1)(n² + n); the series Σ Q^{n+1}(Q)_n Σ_k [n; k]H_k(1/Q) has terms of order about −(k − 1)n² | the rule gives each monomial Q^{in} its own window (the lattice value u_i); this cannot be replaced by a common window |
 | a Bailey pair for 𝔖₀ = Σ Q^{n+1}(Q)_n²·β_n, β_n = G_n/(Q)_n, relative to a = Q², Q, 1 | α₁, …, α₅ computed exactly: polynomials of degree up to 51 with many terms and no pattern | as in v92 §5; G_n/(Q)_n is the diagonal of a two-variable object (the q-Hermite polynomials), not one side of a simple Bailey pair |
-| for the second family, a folding 𝒩⁻ = Σ_{a,b≥0} Q^{ab}·t_{a+b+1} as in Lemma P130 of v149 | with X = ∓(8b + x₀), \|Y\| = 2a + cb + y₀ the form 4Y² − 3X² is symmetric in a, b for no c (c² = 52) | with \|Y\| = 4a + 8b + y₀ it is 64(a² + 4ab + b²): the kernel is Q^{2ab} and the weights have exponents (2/3)(a + b)²; then \|Y\| − \|X\| = 4a + y₀ − x₀, so the edge of the cone is a = 0 and no doubling occurs (derivation, not checked numerically) |
+| for the second family, a folding 𝒩⁻ = Σ_{a,b≥0} Q^{ab}·t_{a+b+1} as in Lemma P130 of v149 | with X = ∓(8b + x₀), \|Y\| = 2a + cb + y₀ the form 4Y² − 3X² is symmetric in a, b for no c (c² = 52) | with \|Y\| = 4a + 8b + y₀ it is 64(a² + 4ab + b²): the kernel is Q^{2ab} and the weights have exponents (2/3)(a + b)²; then \|Y\| − \|X\| = 4a + y₀ − x₀, so the edge of the cone is a = 0 and no doubling occurs (derivation, not checked numerically); the folding that the lattice values produce is Lemma P211 of v198, with the kernel Q^{ab+b(b+1)/2} |
 
 ## 3. Numerics
 
@@ -57,7 +57,7 @@ and (−Q)_n = Σ_k Q^{k(k+1)/2}[n; k], G_n = Σ_k [n; k].
 ## 4. Open
 
 1. The check by the second instance.
-2. A proof of Observation M78 of v196. The route would be the one of v148 to v151 with the kernel Q^{2ab}: lattice values of the second family as constant terms, the finitized characters against the theta function, folding. Several addenda.
+2. A proof of Observation M78 of v196. The route is the one of v148 to v151: lattice values of the second family as constant terms, the finitized characters against the theta function, folding. v198 does this for every k, given the constant-term form of the lattice values (Observation M79 and Theorem 208 there); the kernel is Q^{ab+b(b+1)/2}, not Q^{2ab}.
 3. Theorem 103 directly: 2P₁ = Σ_{a,b≥0} Q^{ab+n/2}θ_n against −𝔖₀.
 
 ## Scripts
