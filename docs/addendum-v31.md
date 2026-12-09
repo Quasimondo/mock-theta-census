@@ -6,6 +6,8 @@ Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 One point in the statement. The proof of (ii) glues Ω⁽¹⁾ on ℂ \ (−∞, 0] and Ω⁽²⁾ on ℂ \ ((−∞, −½] ∪ [0, ∞)). Both exclude x = 0, so the union is ℂ \ ((−∞, −½] ∪ {0}), not ℂ \ (−∞, −½]. As written, Theorem 22 proves holomorphy on the punctured domain only. Whether x = 0 is a removable singularity, so that the Garoufalidis–Zagier domain cx + d ∉ (−∞, 0] is reached, needs a bound on Ω_γ near 0. I could not settle it numerically: my quadrature is unreliable for |x| < 0.07. Circles around x₀ = −0.2 with radius ≥ 0.15, which pass near 0, give a different mean, but that is not evidence either way. Open item 3 here, the comparison of (A0), (A1) with the printed text, is done: see the check note in v30.
 
+*Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Proposition U was read with the proofs.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **from memory**.
 
 Notation of v30: 𝐒(a, x) is the matrix of the six state integrals, holomorphic in (a, x) for x ∈ ℂ \ (−∞, 0] (Proposition E); 𝐉, 𝐉̃, Δ are the q-frame, the dual frame and the Jacobi factor; γ = (1 0; 2 1), x′ = x/(1 + 2x), a′ = a/(1 + 2x); p = e^{−πi/x}, T = e^{πi(2a−1)/x}, z = e^{2πia}, q = e^{2πix}.

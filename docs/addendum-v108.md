@@ -4,6 +4,8 @@ Session of 3 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: the check 
 
 **Independent check** (Claude Opus, 3 Dec 2026, `psi_star/v108/check_v108.py`, own code from the text; nothing from `intertwine.py`; 45 digits). Observation M16: the matrix m(z) built from the theta tables of v106 (with ε_a and the fractional powers of §0 item 1) satisfies m(z)W₁ = W₂m(−1/z) to 1.5·10⁻⁴⁵ and m(z + 1) = D₂m(z)D₁⁻¹ to 10⁻⁴⁵ at three z (|m| ≈ 2); W₁² = W₂² = 1. Controls: with the rows of W₂ permuted (β ↔ β′) the relation fails by 2.9, without the signs ε_a by 2.7. Not checked: the derivation of (†) in §2 and (†) itself.
 
+*Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Theorem 119 is the relation m(z)W₁ = W₂m(−1/z) tested above.
+
 Labels: **proved, given …**, **verified** (numerically, to the stated precision), **derivation**, **classical (from memory)**.
 
 Notation. z in the upper half plane, Q = e(z) = e^{2πiz}. Components a = (α, β); Q_k(a) = α²/(8p) − β²/(8p′) with p = 2k + 3, p′ = 2k + 1. N_a^−(Q) = Q^{−Q_k(a)}𝒩⁻_a(Q) the series of negative coefficients of v99 §3 (𝒩⁻ the negative cone sum with integer exponents, v105). N₁(z) = (N⁻_{(3,1)}, N⁻_{(1,1)}) for k = 1 and N₂(z) = (N⁻_a)_a for the six components of k = 2. W_k = (4/√(pp′))·cos(παα′/(2p))·cos(πββ′/(2p′)) and D_k = diag(e(−Q_k(a))) (v99). f(a) = Σ_s (−1)ˢQ^{(35s²+as)/2}. u₀ = −𝒩⁻_{(3,1)}, u₋₁ = −Q·𝒩⁻_{(1,1)} (k = 1; Theorem 103 of v96).

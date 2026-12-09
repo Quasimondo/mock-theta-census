@@ -4,6 +4,8 @@ Session of 29 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 
 **Independent check** (Claude Opus, 29 Nov 2026, `psi_star/v43/check_v40_43.py`, own code; a spot check). The single-sum formula of §0 item 4 for μ₊ = A₃·u − r·B₁·v, and the identity A₁·A₃ + A₂·B₁ = 2 behind ℓ·D₊ = 1, hold exactly as integer power series to r¹⁵⁰. Proposition G, the laws and the search for σ were read, not recomputed.
 
+*Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Lemma L is the normalisation ℓ·D₊ = 1 whose identity A₁·A₃ + A₂·B₁ = 2 is checked exactly above.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **derivation** (a computation I did but have not written out in full), **verified** (numerics or exact power series to a stated order).
 
 Notation of v39. Im τ > 0 throughout; r = e^{πiτ}, r̃ = e^{−πi/τ}; a prime means "at −1/τ". w = (u, v)ᵀ, the law w = N + M·w′, E = M·M′, D₊ = r^{−1/12}·(r²;r²)∞·(A₁(r), −A₂(r)/r)ᵀ. Signs of period 4 in m: ε = (+, +, −, −), ε′ = (+, −, −, +).

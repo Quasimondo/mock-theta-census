@@ -8,6 +8,8 @@ Scripts and output are in `psi_star/v12/`.
 
 **Independent check** (Claude Opus, same day, `psi_star/v12/check_thmAC.py`: own Φ_b, own quadrature on L, own double series): Theorem C, I(u) = c·e^{−πiu²/2}·D(u), holds at x = 0.3 + 0.2i for a generic u = 0.3 − 0.2i and for u = 1/(2b), b + 1/(2b), to 1–3·10⁻³¹; Theorem A (A↑) holds at the generic u and at u = 1/(2b) to 6·10⁻³² … 2·10⁻³¹ (at x = 0.45 + 0.3i both also hold, there to 10⁻¹⁷ with a lower-precision constant). The functional equation Φ_b(y + i/b) = Φ_b(y)/(1 + p⁻¹w) behind (B1) and the logic of steps (A), (B), (C) were read and are consistent; the analytic estimates of §2 and §4.1 were not checked line by line. So: the identities are confirmed independently, the proof has been read but not refereed.
 
+*Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Theorem B (the dual sums) was read with step (B) of the proof, not tested separately.
+
 Labels: **proved** (a complete argument is written in this addendum; nobody else has checked it), **verified** (numerics), **inference**. Every intermediate identity of the proof was also checked numerically (§6).
 
 ---

@@ -15,6 +15,8 @@ Session of 27 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). The item left o
 
 The application in Theorem 5 meets these hypotheses as written. For z ∈ C_R one has |z| < R and |arg z| < 90°, so t = e^{iθ₀}z lies in the open sector −210° < arg t < 10° with |t| < t₀. There P·J is analytic (Corollary of v16, in the form of v26 §1), and Theorem 4 gives the remainder bound with σ = 240 and a constant A independent of t. One remark on (i): the constant K in Sokal's bound for B is not stated in his theorem, but his proof bounds it in terms of A, σ, σ′ and R only. Since A, σ and R do not depend on θ₀, one constant C serves for all θ₀ ∈ [−120°, −80°], as (i) asserts.
 
+*Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Lemma G, Corollary G and Lemma T: their constants (c₃, L, c₁, m_c, λ) are among those recomputed above, and their proofs were read.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (numerics), **quoted** (a theorem from the literature), **inference**.
 
 ---

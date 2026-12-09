@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: a proof of
 
 **Independent check** (Claude Opus, 2 Dec 2026, `psi_star/v96/check_v93_96.py`, one script for v93–v96, own code from the text; nothing from `m9.py`, `period.py`, `zwegers.py`, `law_lattice.py`; only q-series, no state or kernel integrals). M9 exactly to Q⁶⁹⁹: the cone sum P₃ against −Q⁻¹Ĝ(−1/Q) from Theorem 94 (b) of v92 at k = −1, and Ĝ(−Q) = 1 + P₁ − P₃; M8 again to the same order. Lemma P70 read (two lines). Not checked: Observation M10 and the transform of the kernel integrals (§4 numerics), which need the integrals.
 
+*Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Observation M9 is the statement checked exactly above.
+
 Labels: **proved** (a complete argument is written here; it has not been checked by anyone else), **proved, given …**, **verified** (numerics or exact series to the stated order), **literature** / **from memory** (not read today unless stated).
 
 Notation of v85, v86, v92. Im x < 0, Q = e^{−2πix}, Q̃ = e^{2πi/x} (the nome at −1/x; it is P² of v86), u_k = Ĝ(−Qᵏ) (the solution of v85 on the lattice; double sums in Theorem 94 of v92), ũ_k the same at the nome Q̃. P₁ = P of v85. s_j = sin(jπ/5).

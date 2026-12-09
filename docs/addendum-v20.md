@@ -4,6 +4,8 @@ Session of 27 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Item 2 of `psi-
 
 **Independent check** (Claude Opus, 27 Nov 2026, `psi_star/v20/check_thm10.py`, own code): ψ₁\*(i) = 2 − i exactly, and Fable's three parts at X = 4 add up to it. Theorem 10 against the exact finite sums at X = 200 … 3200 (up to 340 digits): X·(ratio − 1) converges, and Richardson extrapolation in 1/X gives 0.2015332627 − 1.570796327i for ψ₁\* and 0.2015332627 + 0.5235987757i for ψ₀\*. These are −2πi·s̄₁ with s̄₁ = 1/4 + i√3/54 (π√3/27 = 0.2015332627, π/2), and −2πi·(−1/12 + i√3/54) for ψ₀\*. So the second-order term asked for in §5.3 is the first correction s̄₁ of v5 at t = −2πi/X, and for ψ₀\* it is −1/12 + i√3/54, as already seen in the v19 check. Theorem 9 itself (the integrals at real b) was not recomputed; the lemmas were read.
 
+*Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Lemmas R1, R2, R3 are the lemmas that were read.
+
 Labels: **proved** (a complete argument is written here or in the addenda cited; nobody else has checked it), **verified** (numerics), **quoted**.
 
 ---

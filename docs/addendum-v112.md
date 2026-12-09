@@ -4,6 +4,8 @@ Session of 3 Dec 2026, night (Claude Fable 5.2 with Mario Klingemann). Mario Kli
 
 **Independent check** (Claude Opus, 6 Dec 2026): the argument read and redone: P(mN₁) = m·[N₁ + z⁻¹W₁N₁(−1/z)] by Theorem 119 (W₂·m(−1/z) = m(z)·W₁, checked in my v108 check to 45 digits), and PΔ = 0 gives Δ = −W₂²Δ at the second application (the sign of (−1/z)⁻¹ included). Correct; nothing else is used. W₂² = 1 was checked for v99. No scripts: the argument is two lines of algebra, and W₂² = 1 was checked numerically for v99 (by the second model, to 3·10⁻³¹) and exactly in `psi_star/v108/exact.py`.
 
+*Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Corollary 10 is the argument that was read and redone.
+
 Labels: **proved, given …**.
 
 Notation of v108: Im z > 0, Q = e(z); N_k(z) the vector of negative halves of k; W_k the matrix of Theorem 108 of v99; Ψ_k = F − x⁻¹W_k·F(−1/x) the period function of the vector of k, with F(x) = −N_k(−x) for Im x < 0 (v99 §3); m(z) and ĉ(z) the matrix of theta quotients and the vector of remainders of the rule for the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ) (v108 §0); R̂ = m·N₁ + ĉ, the vector of the six rules (by v103, v105 and Theorem 103 of v96, which gives u₀, u₋₁ as the negative halves of k = 1).

@@ -4,6 +4,8 @@ Session of 2 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Task: prove Obse
 
 **Independent check** (Claude Opus, 3 Dec 2026, `psi_star/v106/check_v104_106.py`, one script for v104–v106, own code from the text; nothing from the scripts of v104–v106). Lemma P83 exactly to Q¹⁵⁰⁰. Theorem 111 in its consequence: the collapsed forms with the lattice values u_j (from the double sums of v92, j down to −38) equal the negative cone sums of F₁(2, ℓ) and F₃(2, ℓ), ℓ = 1, 2, exactly to Q¹⁵⁰ (modulo a 31-bit prime); for F₁ this is (★) and M11 again, for F₃ new. Theorem 112: the eight sums with a_κ, b_κ times (Q)∞ are the characters Q^e·N(r, s) of the table, exactly to Q¹⁰⁸⁸. Corollary 8 and the eight identities: see the note in v106. The proofs were read, not checked line by line.
 
+*Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Lemma P82 was read with the proofs.
+
 Labels: **proved**, **proved, given …**, **verified** (exact power series to the stated order), **classical (from memory)**.
 
 Notation of v101 to v103: u_j the lattice values of k = 1; T_{2,ℓ} = −Q^{Q(a)}N_a^− for F₁(2, ℓ), T^{(3)}_{2,ℓ} = +Q^{Q(a)}N_a^− for F₃(2, ℓ); R_{2,ℓ}, R^{(3)}_{2,ℓ} the double sums of v101 §1; a_κ, b_κ, c_κ, 𝒜\*, ℬ\*, 𝒞\* of v103; χ = ℓ − 1. [A; B] is the Gaussian binomial in Q, zero unless 0 ≤ B ≤ A. (x)ₙ = (x;Q)ₙ.

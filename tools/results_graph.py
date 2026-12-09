@@ -52,12 +52,22 @@ for f in files:
     # labels, the notation or the first heading or rule
     ck = []
     for i, l in enumerate(lines):
-        if not l.startswith('**Independent check**'): continue
+        if not l.startswith('**Independent check'): continue        # also '**Independent check and literature comparison**' (v53)
         ck.append(l)
         for l2 in lines[i + 1:]:
-            if re.match(r'(Labels|Notation)\b|#|---|\*\*(Independent check|Update|Correction)', l2): break
+            if re.match(r'(Labels|Notation)\b|#|---|\*\*(Independent check|Update|Correction|Stress|Literature)', l2): break
             ck.append(l2)
-    check_text[v] = ' '.join(ck)
+    # a clause that says what was NOT checked ("Not checked: Corollaries E, F", "Theorem 9 was not recomputed") names
+    # results that are not checked; drop it unless it also says that something was read
+    # ranges of labels ("Lemmas P20–P22") stand for each label in them
+    def _expand(m):
+        kind, pre, a, b = m.group(1), m.group(2), int(m.group(3)), int(m.group(4))
+        return kind + ' ' + ', '.join(pre + str(i) for i in range(a, b + 1)) if 0 < b - a < 30 else m.group(0)
+    joined = re.sub(r'\b(Lemmas|Theorems|Corollaries|Propositions|Observations) ([A-Z]?)(\d+)\s*[–-]\s*\2(\d+)\b', _expand, ' '.join(ck))
+    cl = re.split(r'(?<=[.;])\s+', joined)
+    cl = [c for c in cl if not (re.search(r'\b[Nn]ot (checked|recomputed|tested|reached|rechecked|re-derived|computed)\b', c)
+                               and not re.search(r'\bread\b', c))]
+    check_text[v] = ' '.join(cl)
     in_summary = False; cur = None; buf = []; seen_head = False
     # letter labels restated in this addendum: '**Lemma L (v19 §2), completed.**', '**Theorem Z at a = ½ (proved in v12, v18).**'
     restated = {}
@@ -293,7 +303,8 @@ for a, b in edges:
 for nid, n in nodes.items():
     for v in [n['v']] + n['also']:
         t = check_text.get(v, '')
-        if t and re.search(r'\b' + re.escape(n['kind']) + r's? (?:[^.]{0,40}?\b)?' + re.escape(n['label']) + r'\b', t): n['checked'] = True
+        # (?![\w′']) rather than \b at the end: a label ending in a prime (Lemma R3′) has no word boundary after it
+        if t and re.search(r'\b' + re.escape(n['kind']) + r's? (?:[^.]{0,40}?\b)?' + re.escape(n['label']) + r'(?![\w′])', t): n['checked'] = True
 for f in sorted(glob.glob('docs/psi-star-stress-test-v*.md')):
     if 'brief' in f: continue
     rnd = re.search(r'-v(\w+)\.md', f).group(1)

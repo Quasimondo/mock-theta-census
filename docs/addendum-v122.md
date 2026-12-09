@@ -4,6 +4,8 @@ Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann
 
 **Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v121/check_v121_127.py`, one script for v121 to v127, own code from the texts; nothing from the scripts of v121–v127 or of ChatGPT; 70 seconds). The certificate was not rerun (it was re-certified independently in ball arithmetic in stress round 13b). Checked here: the grid maxima of Λ, J₁, J₂ (0.8114, 0.2585, 1.4953) against the certified bounds 0.8168, 0.2650, 1.5116, which lie above them; the closed forms of g₁, g₂ with the dilogarithm against quadrature; the constants of (d) and (e) (0.683697, T = 0.16402, the exponents −7.7218 and −6.6183 as corrected in v127). The analytic parts (a)–(e) were read: the series for the nodes, the derivative bounds D ≤ D̄, the cell bounds, the tail.
 
+*Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Lemma P103 is the certified bound whose grid maxima, constants and analytic parts (a)–(e) are compared and read above; the certificate itself was not rerun here.
+
 Labels: **proved, given …** (complete once the named software is trusted; nobody else has checked it), **verified** (numerics).
 
 Notation of v121 on the ray tan ε = ½: s = sin ε = 5^{−1/2}, z = t̂ = (1 − 2i)/√5, |z| = 1; g₁(b) = −∫₀^b log|1 − e^{−uz}| du, g₂(a) = −∫₀^a log|1 + e^{−uz}| du; Λ(a, b) = −(s/2)(a² − ab + b²/2) + g₂(a) + g₁(b). New: J₁(a) = −(s/2)a² − g₁(a) + g₁(2a), J₂(a) = −(s/2)a² − g₂(a) + g₁(2a); D(u) = −log(1 − e^{−su}), D̄(u) = −log(su) + su/2, G(x) = ∫₀^x D̄ = x(1 − log(sx)) + sx²/4.

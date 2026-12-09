@@ -10,6 +10,8 @@ Session of 28 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Task: open item
 - Proposition I is checked as Theorem 27 of v35; see the note there.
 - The proofs were read, not re-derived.
 
+*Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Proposition E′ was read with the proofs.
+
 Labels: **proved** (a complete argument is written here or in an earlier addendum; nobody else has checked it), **verified** (numerics), **derivation** (a computation whose steps are not all justified).
 
 Notation of v12, v30: Im x > 0, b = √x, β = arg b, q = e^{2πix}, p = e^{−πi/x}; I(u) is the kernel-free state integral, H(·; r) the rank-one Nahm sum. F(z) = 𝔉(z, −q; q) and 𝒲(T) = 𝔉(−T, p; p²) are the two series of v18.

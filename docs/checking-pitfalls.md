@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 66 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 67 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -123,3 +123,4 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | Dotted references "Theorem 5.1 of arXiv:…" became edges to our Theorem 5 | `DOTTED_PARTS` in `tools/results_graph.py`; check new dotted references there |
 | A check note that does not name a result by its label leaves it "unchecked" in the results graph | name every result checked with its full label ("Lemma P162", "Observation M41") |
 | `tools/results_graph.py` dropped every reference to a result stated later in the same addendum as a forward mention, by order of first mention; when a summary names the theorems before their lemmas (v189, and about 60 theorems since v16) the lemmas used in a proof had no arrow, and a remark could give an arrow the wrong way | v189 | a reference before the first ∎ of a result is a dependency whatever the order; after the ∎, and in the summary, the order rule holds; compare the edges before and after any change to the generator |
+| The white ring "checked" of the results map was set by any mention of a result in the first line of a check note: results named in the later lines of a note were missed (Theorems 16, 17 and 32 others), mentions in "Not checked: …" counted as checks (65 results, e.g. Theorems 100–102 of v96), so did mentions in stress-test summaries placed under a check note, labels ending in a prime never matched, and ranges ("Lemmas P20–P22") were not expanded; and 17 of my notes covered results without naming them | v189–v194 (found 9 Dec 2026) | the generator reads the whole note, drops clauses that say what was not checked, stops at stress and literature paragraphs, expands ranges; each note names every result it covers, and says plainly what it does not cover |

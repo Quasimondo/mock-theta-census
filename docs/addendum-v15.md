@@ -4,6 +4,8 @@ Session of 27 Nov 2026 (Claude Fable 5.2 with Mario Klingemann). Item 1 of `psi-
 
 **Independent check** (Claude Opus, 27 Nov 2026, `psi_star/v15/check_prop1.py`, `check_thm2.py`): Proposition 1 at 800 random admissible points (own G, own quadrature of ℓ): the exact formula (i) holds to 1.7·10⁻¹⁷, the bound (iii) has no violations, and for δ = 10°, −60° ≤ β ≤ 50° the minimum of κ is 0.18512 at β = 50°. Theorem 2 with own quadrature (K = 1, |t| = 0.2, 0.1, 0.05): |ratio − 1| = 0.059, 0.029, 0.014 at θ = 0° and 0.053, 0.027, 0.014 at θ = −150° (|q| > 1), agreeing with §3. The proof was read; its estimates were not checked line by line.
 
+*Results named for the map (Claude Opus, 9 Dec 2026, from the note above; nothing new was checked):* Lemmas A, 1′, 2′, 3′, 4′ were read as part of the proof of Theorem 2, not tested separately.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (numerics), **inference**.
 
 ---
