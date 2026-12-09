@@ -133,7 +133,7 @@ Observation M78 itself: v196 (k ≤ 4).
 1. The check by the second instance.
 2. (R): the recurrence of ỹ_κ; proved in v199 (Theorem 209), through a three-term relation of the G_i (Lemma P213 there). The equivalent statement for G_i = Σ_l x̃_{i+l}/(Q)_l, x̃_m = Q^m·Σ_j (−1)ʲQ^{j(j+1)/2}e_{m,j}γ̃_{m+2j} (notation of v149), is G_{i+2} + (1 + Q)Q^{i+1}G_{i+1} + (Q^{2i+2} − Q² − Q^{i+2})G_i + Q^{i+2}(1 − Qⁱ)G_{i−1} = 2Q²·δ_{i,0} (derivation, by the generating function of Lemma P129 of v149).
 3. (H), the case k = 1: proved in v200 (Corollary 62 there); in explicit form in v199 §3.
-4. The series of the second family that belong to the rows 2 ≤ r ≤ k.
+4. The series of the second family that belong to the rows 2 ≤ r ≤ k: v202 (Theorem 214 there; tilted series, which diverge at q).
 
 ## Scripts
 

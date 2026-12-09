@@ -1,0 +1,9 @@
+ok   1  Observation M80: the weights of the formal Bailey transform, at q = 1/Q, are the psi~_r of the recurrence, r <= 7   
+ok   2  Lemma P221: psi~_r(1) = gamma~_r, r <= 9; the identity of its proof (N = Q^n) symbolically   
+ok      psi~_r contains only the powers x^(-i), 0 <= i <= r-1, i = r-1 mod 2, r <= 9   
+ok   3  Lemma P222: Lambda[psi~_r tau H_kappa] = M[U_r H_kappa] + tau(P~_r H_kappa)(Q) for the lattice values V, r <= 5, kappa <= 6 (35 cases), below Q^48   
+ok   4  Theorem 214, k=1: rule(B2[psi_r]) = -1/2 N^-_(2k+2-2r,beta) + gamma~_(r-l), all l, 1 <= r <= 3 (3 identities; r = k+2 included, outside the theorem), below Q^150   truncation of the tuples safe: True
+ok   4  Theorem 214, k=2: rule(B2[psi_r]) = -1/2 N^-_(2k+2-2r,beta) + gamma~_(r-l), all l, 1 <= r <= 4 (8 identities; r = k+2 included, outside the theorem), below Q^60   truncation of the tuples safe: True
+ok   4  Theorem 214, k=3: rule(B2[psi_r]) = -1/2 N^-_(2k+2-2r,beta) + gamma~_(r-l), all l, 1 <= r <= 5 (15 identities; r = k+2 included, outside the theorem), below Q^36   truncation of the tuples safe: True
+time 13 s
+all checks passed: True

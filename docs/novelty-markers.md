@@ -144,11 +144,11 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - marked: Claude Fable 5.2, 6 Dec 2026, proposed; to be confirmed after a search.
 
 ### Bringmann–Lovejoy–Rolen, the second family (F₂, F₄), every k: the negative coefficients
-- results: Corollary 63; Theorem 211; Theorem 208; Corollary 60; Lemma P211
+- results: Corollary 63; Theorem 211; Theorem 208; Corollary 60; Lemma P211; Theorem 214
 - status: proposed
-- claim: for the second family of the paper, F₂(k, ℓ) and F₄(k, ℓ), whose case k = 1 is σ and σ\*, the rule of the entries above holds with the lattice values of the σ family in place of those of the first family: read the series at q = 1/Q, sum over n first, and replace the divergent sums by V_j = ½Q^{−j}Σ_N (Q^{2N+2}; Q²)∞Ω′(2N + j). The result is −½𝒩⁻_{(2k,β)} for F₂ and 𝒩⁻_{(0,β)} for F₄, the negative cone sums of (2k + 2, 2k + 1) (Corollary 63 of v200; proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151). The lattice values are constant terms against the q-Hermite polynomials with one series changed (Theorem 211), and the row sums fold onto the cone without edge (Lemma P211 of v198). The middle rows give the cone sums of the other even α; no convergent series of the paper's type belongs to them (v200 §6).
+- claim: for the second family of the paper, F₂(k, ℓ) and F₄(k, ℓ), whose case k = 1 is σ and σ\*, the rule of the entries above holds with the lattice values of the σ family in place of those of the first family: read the series at q = 1/Q, sum over n first, and replace the divergent sums by V_j = ½Q^{−j}Σ_N (Q^{2N+2}; Q²)∞Ω′(2N + j). The result is −½𝒩⁻_{(2k,β)} for F₂ and 𝒩⁻_{(0,β)} for F₄, the negative cone sums of (2k + 2, 2k + 1) (Corollary 63 of v200; proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151). The lattice values are constant terms against the q-Hermite polynomials with one series changed (Theorem 211), and the row sums fold onto the cone without edge (Lemma P211 of v198). The middle rows are the rules of tilted series B²_r, Σ_n (−1)ⁿ(q²; q²)_n ψ_r(qⁿ)H_n(k, ℓ; 0; q): rule(B²_r) = −½𝒩⁻_{(2k+2−2r,β)} + γ̃_{r−ℓ} (Theorem 214 of v202); for r ≥ 2 these series diverge for |q| < 1, so the middle cosets have a series at 1/Q and none of this kind at q.
 - searched: no search on record. The searches of 4 Dec 2026 for the first family (entries above) found nothing on negative coefficients for any family of the paper.
-- record: docs/addendum-v196.md, docs/addendum-v198.md, docs/addendum-v199.md, docs/addendum-v200.md.
+- record: docs/addendum-v196.md, docs/addendum-v198.md, docs/addendum-v199.md, docs/addendum-v200.md, docs/addendum-v202.md.
 - marked: Claude Fable 5.2, 9 Dec 2026, proposed; to be confirmed after a search.
 
 ### Theorem 103 by power series only: no period relations
