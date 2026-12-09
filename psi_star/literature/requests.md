@@ -64,4 +64,10 @@ endpoints differ: keyword search refused 23 of 24 attempts, title match 31 of 43
 13 of 27, recommendations none. Semantic Scholar documents one rate limit shared by all anonymous
 users, which fits. So: an anchor that the title match resolves to another paper (the fallback is
 the keyword search) or a single `search:` request is the part most likely to fail; such requests
-are retried at a later hour, and an API key would remove the problem.
+are retried at a later hour.
+
+An API key (1 request per second, approved 9 Dec 2026, kept outside the repo) did not change
+this on the day: 30 requests with and 30 without the key, one every 2 s, got 13 and 9 answers.
+The key is recognised (a wrong key gets 403), so the refusals seem to come from the gateway in
+front of all users. Lists of runs that each lost requests are merged (`--merge CACHE1 CACHE2 --cache OUT`,
+which then reranks), so that what one run lost the other may supply; the header says so.

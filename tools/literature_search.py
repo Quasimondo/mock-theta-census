@@ -321,6 +321,22 @@ def norm(t):
     return re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
 
 
+def merge_caches(out, ins):
+    cs = [json.load(open(f, encoding="utf-8")) for f in ins]
+    m = {"anchors": {}, "neg": [], "cand": {}, "truncated": [], "gave_up": 0}
+    for c in cs:
+        m["anchors"].update(c["anchors"])
+        m["neg"] = sorted(set(m["neg"]) | set(c.get("neg") or []))
+        m["truncated"] += [t for t in c.get("truncated", []) if t not in m["truncated"]]
+        for pid, v in c["cand"].items():
+            e = m["cand"].setdefault(pid, {"p": v["p"], "via": []})
+            e["via"] = sorted(set(e["via"]) | set(v["via"]))
+    m["unresolved"] = sorted(set.intersection(*[set(c["unresolved"]) for c in cs]))
+    json.dump(m, open(out, "w", encoding="utf-8"))
+    log(f"merged {len(ins)} caches into {out}: {len(m['anchors'])} anchors, "
+        f"{len(m['cand'])} candidates, unresolved: {m['unresolved'] or 'none'}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--key", default=None, help="Semantic Scholar API key (optional)")
@@ -341,7 +357,14 @@ def main():
     ap.add_argument("--lookup", action="append", default=[], help="one paper by title or id (repeatable)")
     ap.add_argument("--cites", action="append", default=[], help="papers citing this one (repeatable)")
     ap.add_argument("--refs", action="append", default=[], help="references of this paper (repeatable)")
+    ap.add_argument("--merge", nargs="+", metavar="CACHE",
+                    help="merge these caches of earlier runs into --cache (candidates and anchors "
+                         "of all, unresolved only if unresolved in each), then rerank: what one run "
+                         "lost to refusals another may supply")
     a = ap.parse_args()
+    if a.merge:
+        merge_caches(a.cache, a.merge)
+        a.rerank = True
     sys.stdout.reconfigure(line_buffering=True)
     import signal
     signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))  # killed: still log the summary
