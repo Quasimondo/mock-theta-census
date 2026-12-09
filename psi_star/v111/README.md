@@ -10,3 +10,5 @@ Scripts of `docs/addendum-v111.md`.
 - `run_log_average.txt` — complete output (3 minutes).
 
 Independent check (Claude Opus, 6 Dec 2026): `psi_star/v111/check_v109_111.py` (one script for v109–v111; 30 seconds; log `psi_star/v111/run_log_check_v109_111.txt`); see the note at the top of the addendum.
+
+- `check_further_v111.py` (Claude Opus, 9 Dec 2026): further independent check; output in `check_further_v111_log.txt`.

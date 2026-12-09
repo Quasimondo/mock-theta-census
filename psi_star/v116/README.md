@@ -6,3 +6,5 @@ Scripts of `docs/addendum-v116.md`.
 - `run_log_blocks.txt` — complete output (about three minutes).
 - `sums.py` — python-flint (4000 bits, midpoints) and mpmath. 1. Observation M23 (b): G′(±1) against its predicted leading term on tilted rays. 2. Observation M23 (c): the same for the full series G(±1). 3. The stationary point of the double sum on y³ + y² − 2y − 1 = 0 and its action (5/14)·π²/6. The last line is `ALL CHECKS PASS` or `SOME CHECK FAILED`.
 - `run_log_sums.txt` — complete output (about ten minutes).
+
+- `check_further_v116.py` (Claude Opus, 9 Dec 2026): further independent check; output in `check_further_v116_log.txt`.

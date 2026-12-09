@@ -1,0 +1,22 @@
+conventions: U_-1(-Q^j) = u_j, j = 0, -1, 1: 1.8e-30  (size 1)  ok
+conventions: U_Q^1/2(-Q^j) = u_j, j = 0, -1, 1: 1.93e-29  (size 1)  ok
+conventions: U_-Q^1/2(-Q^j) = u_j, j = 0, -1, 1: 5.92e-31  (size 1)  ok
+M20, mu = (0.55 + 0.8j), j = +0: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 4.4]: 4.64e-30  (size 0.341)  ok
+M20, mu = (0.55 + 0.8j), j = -1: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 1.3]: 7.11e-31  (size 0.225)  ok
+M20, mu = (0.55 + 0.8j), j = +1: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 7.6]: 2.96e-30  (size 0.684)  ok
+M20, mu = (0.55 + 0.8j), j = +2: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 7.0]: 8.06e-30  (size 1.01)  ok
+M20, mu = (0.55 + 0.8j), j = -2: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 0.19]: 1.99e-30  (size 0.208)  ok
+M20: U_(mu Q) = U_mu at a generic z, mu = (0.55 + 0.8j): 1.39e-31  (size 1)  ok
+M20, mu = (-1.3 + 0.45j), j = +0: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 0.00055]: 4.65e-31  (size 0.341)  ok
+M20, mu = (-1.3 + 0.45j), j = -1: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 0.00016]: 2.76e-31  (size 0.225)  ok
+M20, mu = (-1.3 + 0.45j), j = +1: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 0.00096]: 4.65e-31  (size 0.684)  ok
+M20, mu = (-1.3 + 0.45j), j = +2: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 0.00088]: 4.93e-31  (size 1.01)  ok
+M20, mu = (-1.3 + 0.45j), j = -2: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 2.3e-5]: 3.97e-31  (size 0.208)  ok
+M20: U_(mu Q) = U_mu at a generic z, mu = (-1.3 + 0.45j): 9.09e-31  (size 1)  ok
+M20, mu = (0.2 - 0.9j), j = +0: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 0.62]: 6.41e-31  (size 0.341)  ok
+M20, mu = (0.2 - 0.9j), j = -1: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 0.18]: 1.04e-30  (size 0.225)  ok
+M20, mu = (0.2 - 0.9j), j = +1: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 1.1]: 1.42e-30  (size 0.684)  ok
+M20, mu = (0.2 - 0.9j), j = +2: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 0.99]: 1.19e-30  (size 1.01)  ok
+M20, mu = (0.2 - 0.9j), j = -2: U_mu + U_(Q/mu) - 2 u_j   [U_mu - u_j = 0.026]: 6.41e-31  (size 0.208)  ok
+M20: U_(mu Q) = U_mu at a generic z, mu = (0.2 - 0.9j): 1.76e-30  (size 1)  ok
+ALL OK

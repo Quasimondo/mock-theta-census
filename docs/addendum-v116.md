@@ -4,6 +4,8 @@ Session of 4 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). Mario Klingemann
 
 **Independent check** (Claude Opus, 4 Dec 2026, `psi_star/v120/check_v115_120.py`, one script for v115–v120, own code from the text; nothing from the scripts there). Nothing of this addendum directly: Lemma P97 and Observation M23 were not checked. (Its part (a) is a theorem by v118 and v120; see the note there.)
 
+*Further check (Claude Opus, 9 Dec 2026, `psi_star/v116/check_further_v116.py`, own code; 30 digits):* Lemma P97 (i) for n = −6, …, 6 at two p₀ (≤ 10⁻³⁰); (ii), G(ε) as the single sum Σ_r ε^r c_r a_{−r−1} against the double sum of v115, ε = ±1, at p = −p₀ and at a generic complex p (≤ 1.3·10⁻³¹), and the form of c_r at p = −p₀. Observation M23 is still not checked here.
+
 Labels: **proved** (a complete argument is written here; nobody else has checked it), **verified** (direct summation with 400 digits or 4000 bits), **derivation** (a saddle-point computation without error bounds), **interpretation**, **from memory**.
 
 Notation of v115: p = Q^{1/2}; ω₀(Y) = Σ_{s≥0} p^{s(s+1)/2}Y^s/(p²; p²)_s; a_n = ω₀(p^{n+1}), now for every n ∈ ℤ; G(ε), G′(ε) for ε = ±1, with S₊ = G(1), S₋ = −G(−1). Here always p = −p₀ with p₀ = e^{−t}, Re t > 0, t = |t|·e^{−iα}; Q = p₀² = e^{−T} with T = 2t. W(Y) = Σ_{s≥0} p₀^{s(s+1)/2}Y^s/(Q; Q)_s is ω₀ at the nome p₀, so W(Y) = ω(YQ^{1/4}; Q) with ω of v111. σ = ±1; x_σ = e^{−σiπ/3}; κ = 2^{1/2}·3^{−1/4} = 1.0745699…; Cl₂ = Cl₂(π/3).
