@@ -4,6 +4,7 @@ Run it on your own machine (the agent's shell cannot reach the API):
 
     python tools/literature_search.py                 # writes literature_candidates.md
     python tools/literature_search.py --key YOUR_KEY  # optional API key, higher rate limit
+    (or set $S2_API_KEY, or put the key in ~/.config/semantic-scholar/key; never in the repo)
 
 Two sources, combined:
   1. Recommendations seeded with our anchor papers (positive) and with papers we read
@@ -16,6 +17,16 @@ id or by title) are listed separately at the end, so the list shows what is new.
 
 Needs only `requests`. Anchors are given by title and resolved with the title-match
 endpoint, so no ids need to be looked up by hand; unresolved titles are reported.
+
+Single requests (instead of the full run; see psi_star/literature/requests.md):
+
+    python tools/literature_search.py --search "mock theta q -> 1/q" --out r.md     # keyword search
+    python tools/literature_search.py --lookup "Mock Maass theta functions" --out r.md  # one paper
+    python tools/literature_search.py --cites "Mock Maass theta functions" --out r.md   # who cites it
+    python tools/literature_search.py --refs "Mock Maass theta functions" --out r.md    # its references
+
+Each option may be repeated; titles may also be arXiv ids (arXiv:1603.01783) or
+Semantic Scholar paper ids. Papers already in docs/library.md are marked.
 """
 import argparse, json, re, sys, time
 from pathlib import Path
@@ -83,8 +94,20 @@ KEYWORDS = {
 }
 
 
+def find_key(key=None):
+    """The API key: --key, else $S2_API_KEY, else the file ~/.config/semantic-scholar/key."""
+    import os
+    if key:
+        return key
+    if os.environ.get("S2_API_KEY"):
+        return os.environ["S2_API_KEY"].strip()
+    f = Path.home() / ".config" / "semantic-scholar" / "key"
+    return f.read_text().strip() if f.exists() else None
+
+
 class S2:
     def __init__(self, key=None):
+        key = find_key(key)
         self.s = requests.Session()
         if key:
             self.s.headers["x-api-key"] = key
@@ -114,6 +137,34 @@ class S2:
         d = self.call("POST", "/recommendations/v1/papers/", params={"limit": limit, "fields": FIELDS},
                       json={"positivePaperIds": pos, "negativePaperIds": neg})
         return (d or {}).get("recommendedPapers", [])
+
+    def search(self, query, limit=50):
+        d = self.call("GET", "/graph/v1/paper/search",
+                      params={"query": query, "fields": FIELDS, "limit": limit})
+        return (d or {}).get("data", [])
+
+    def paper(self, ident):
+        """A paper by Semantic Scholar id, `arXiv:...` id, or title."""
+        if re.fullmatch(r"[0-9a-f]{40}", ident) or ident.lower().startswith("arxiv:"):
+            pid = "ARXIV:" + ident[6:] if ident.lower().startswith("arxiv:") else ident
+            return self.call("GET", f"/graph/v1/paper/{pid}", params={"fields": FIELDS})
+        m = self.match(ident)
+        if not m:
+            return None
+        return self.call("GET", f"/graph/v1/paper/{m['paperId']}", params={"fields": FIELDS})
+
+    def references(self, pid, limit=1000):
+        out, off = [], 0
+        while off < limit:
+            d = self.call("GET", f"/graph/v1/paper/{pid}/references",
+                          params={"fields": FIELDS, "limit": 100, "offset": off})
+            if not d:
+                break
+            out += [c["citedPaper"] for c in d.get("data", []) if (c.get("citedPaper") or {}).get("paperId")]
+            if "next" not in d:
+                break
+            off = d["next"]
+        return out
 
     def citations(self, pid, limit=1000):
         out, off = [], 0
@@ -150,7 +201,13 @@ def main():
                     help="raw results are stored here; with --rerank they are read back")
     ap.add_argument("--rerank", action="store_true",
                     help="no network: re-score and rewrite the list from the cache (after editing keywords or the threshold)")
+    ap.add_argument("--search", action="append", default=[], help="keyword search (repeatable)")
+    ap.add_argument("--lookup", action="append", default=[], help="one paper by title or id (repeatable)")
+    ap.add_argument("--cites", action="append", default=[], help="papers citing this one (repeatable)")
+    ap.add_argument("--refs", action="append", default=[], help="references of this paper (repeatable)")
     a = ap.parse_args()
+    if a.search or a.lookup or a.cites or a.refs:
+        return requests_mode(a)
     if a.rerank:
         c = json.load(open(a.cache, encoding="utf-8"))
         anchors, neg, unresolved = c["anchors"], c["neg"], c["unresolved"]
@@ -237,6 +294,44 @@ def write(a, anchors, neg, unresolved, cand):
         for r in sorted(known, key=lambda r: -r[0]):
             f.write(fmt(*r))
     print(f"wrote {a.out} ({sum(1 for r in rows if r[0] >= a.min_score)} new above the threshold)")
+
+
+def requests_mode(a):
+    """Single requests: write one markdown section per request, no scoring."""
+    s2 = S2(a.key)
+    lib_ids, lib_titles = library_index(a.library)
+    lib_norm = {norm(t) for t in lib_titles}
+
+    def fmt(p):
+        au = ", ".join(x["name"] for x in (p.get("authors") or [])[:4])
+        arx = (p.get("externalIds") or {}).get("ArXiv")
+        link = f"arXiv:{arx}" if arx else (p.get("url") or "")
+        mark = " **[in library]**" if (arx in lib_ids or norm(p.get("title")) in lib_norm) else ""
+        ab = (p.get("abstract") or "").replace("\n", " ")
+        return (f"- **{p.get('title')}** — {au} ({p.get('year')}), {link}; cited by "
+                f"{p.get('citationCount')}{mark}\n"
+                + (f"  - {ab[:400]}{'…' if len(ab) > 400 else ''}\n" if ab else ""))
+
+    out = ["# Semantic Scholar requests\n"]
+    for q in a.search:
+        res = s2.search(q)
+        out.append(f"\n## Search: {q} ({len(res)} results)\n\n" + "".join(fmt(p) for p in res))
+    for kind, items in (("Lookup", a.lookup), ("Cited by", a.cites), ("References of", a.refs)):
+        for t in items:
+            p = s2.paper(t)
+            if not p:
+                out.append(f"\n## {kind}: {t}\n\nNot found.\n")
+                continue
+            if kind == "Lookup":
+                out.append(f"\n## Lookup: {t}\n\n" + fmt(p))
+                continue
+            res = s2.citations(p["paperId"]) if kind == "Cited by" else s2.references(p["paperId"])
+            res.sort(key=lambda r: -(r.get("year") or 0))
+            out.append(f"\n## {kind}: {p.get('title')} ({p.get('year')}), {len(res)} papers\n\n"
+                       + "".join(fmt(r) for r in res))
+    with open(a.out, "w", encoding="utf-8") as f:
+        f.write("".join(out))
+    print(f"wrote {a.out}")
 
 
 if __name__ == "__main__":
