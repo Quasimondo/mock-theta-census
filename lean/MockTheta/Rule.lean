@@ -30,7 +30,7 @@ three-term relation, as in Theorem 144 of v149). In terms of `x`, `Q^{jn} = x^{�
 over the tuples `(n₁, …, n_{k−1})` (Theorem 141 of v145 for its convergence).
 
 Conventions here: `k = K + 2` (`k ≥ 2`); a tuple is given by its increments
-`d : Fin (K + 1) → ℕ`, `n_i = d₁ + … + d_i` (index `i : Fin (K + 1)` stands for `i + 1`); the factor
+`d : Fin (K + 1) → ℕ`, `n_i = d₁ + … + d_i`, written with indices from `0` (`nN`, `cN`); the factor
 `[n − m + c; n − m]_q` (`m = n_{k−1}`, `c = c_{k−1}`) is the polynomial
 `Π_{t=1}^{c} (1 − q^{t−m}x)/(1 − q^t)` in `x = qⁿ`, as in v101 §1, where the sum over `n ≥ m` is
 written as the sum over `n ≥ 0`; tuples with some `c_i < 0` contribute `0` (v101 §1).
@@ -54,28 +54,29 @@ local notation "𝓛" => HahnSeries.ofPowerSeries ℤ K
 /-- `q = 1/Q` in `K((s))`. -/
 noncomputable def qi : K⸨X⸩ := ((sL : K⸨X⸩) ^ 2)⁻¹
 
-/-- `χ_i = [ℓ > i]` for the index `i : Fin (K + 1)`, which stands for `i + 1`. -/
-def chiR (ℓ : ℕ) {K' : ℕ} (i : Fin (K' + 1)) : ℤ := if (i : ℕ) + 1 < ℓ then 1 else 0
+/-- The increments of a tuple, extended by `0`: `extD d r = d_{r+1}` for `r ≤ K`. -/
+def extD {K' : ℕ} (d : Fin (K' + 1) → ℕ) (r : ℕ) : ℕ := if h : r < K' + 1 then d ⟨r, h⟩ else 0
 
-/-- `n_i = d₁ + … + d_i` for the tuple with increments `d`. -/
-def nT {K' : ℕ} (d : Fin (K' + 1) → ℕ) (i : Fin (K' + 1)) : ℕ := ∑ r ∈ Iic i, d r
+/-- `χ_{i+1} = [ℓ > i + 1]` (index `i` from `0`). -/
+def chiR (ℓ i : ℕ) : ℤ := if i + 1 < ℓ then 1 else 0
 
-/-- `m = n_{k−1}`. -/
-def mT {K' : ℕ} (d : Fin (K' + 1) → ℕ) : ℕ := nT d (Fin.last K')
+/-- `n_{i+1} = d₁ + … + d_{i+1}` (index `i` from `0`). -/
+def nN (e : ℕ → ℕ) (i : ℕ) : ℕ := ∑ r ∈ range (i + 1), e r
 
-/-- `c_i = Σ_{r≤i}(2n_r + χ_r) − b·i`. -/
-def cT (ℓ b : ℕ) {K' : ℕ} (d : Fin (K' + 1) → ℕ) (i : Fin (K' + 1)) : ℤ :=
-  ∑ r ∈ Iic i, (2 * (nT d r : ℤ) + chiR ℓ r) - b * ((i : ℤ) + 1)
+/-- `c_{i+1} = Σ_{r≤i+1}(2n_r + χ_r) − b·(i + 1)` (index `i` from `0`). -/
+def cN (ℓ b : ℕ) (e : ℕ → ℕ) (i : ℕ) : ℤ :=
+  ∑ r ∈ range (i + 1), (2 * (nN e r : ℤ) + chiR ℓ r) - b * ((i : ℤ) + 1)
 
 /-- `[a + c; a]_q` at `q = 1/Q`, `0` for `a + c < 0`. -/
 noncomputable def gaussQi (top : ℤ) (a : ℕ) : K⸨X⸩ :=
   if 0 ≤ top then qChoose (qi (K := K)) top.toNat a else 0
 
-/-- The factors of `H_n(k, ℓ; b; q)` at `q = 1/Q` that do not depend on `n`:
-`Π_{i≤k−1} q^{n_i²+(1−b)n_i}·Π_{i≤k−2} [n_{i+1} − n_i + c_i; n_{i+1} − n_i]_q` (`b ∈ {0, 1}`). -/
-noncomputable def constH (ℓ b : ℕ) {K' : ℕ} (d : Fin (K' + 1) → ℕ) : K⸨X⸩ :=
-  (∏ i : Fin (K' + 1), qi (K := K) ^ (nT d i ^ 2 + (1 - b) * nT d i)) *
-    ∏ i : Fin K', gaussQi (K := K) ((d i.succ : ℤ) + cT ℓ b d i.castSucc) (d i.succ)
+/-- The factors of `H_n(k, ℓ; b; q)` at `q = 1/Q` that do not depend on `n`, for `k = K + 2` and
+the increments `e`: `Π_{i≤k−1} q^{n_i²+(1−b)n_i}·Π_{i≤k−2} [n_{i+1} − n_i + c_i; n_{i+1} − n_i]_q`
+(`b ∈ {0, 1}`). -/
+noncomputable def constH (ℓ b K' : ℕ) (e : ℕ → ℕ) : K⸨X⸩ :=
+  (∏ i ∈ range (K' + 1), qi (K := K) ^ (nN e i ^ 2 + (1 - b) * nN e i)) *
+    ∏ i ∈ range K', gaussQi (K := K) ((e (i + 1) : ℤ) + cN ℓ b e i) (e (i + 1))
 
 /-- `[n − m + c; n − m]_q = Π_{t=1}^{c}(1 − q^{t−m}x)/(1 − q^t)` as a polynomial in `x = qⁿ`, at
 `q = 1/Q`; `0` for `c < 0`. -/
@@ -96,7 +97,7 @@ polynomial in `x = qⁿ`) for the tuple `d`: the constant factors of `H_n(k, ℓ
 `Λ[W(x)·[n − m + c; n − m]_q]`, `Λ[x^e] = u_{−e}`. -/
 noncomputable def ruleBt (ℓ : ℕ) {K' : ℕ} (W : LaurentPolynomial K⸨X⸩) (d : Fin (K' + 1) → ℕ) :
     K⸨X⸩ :=
-  constH ℓ 0 d * Lam uZ (W * nPoly (cT ℓ 0 d (Fin.last K')) (mT d))
+  constH ℓ 0 K' (extD d) * Lam uZ (W * nPoly (cN ℓ 0 (extD d) K') (nN (extD d) K'))
 
 /-- The term of the rule of `A_α(k, ℓ)` (weight `W = φ̃_α` at `q = 1/Q`) for the tuple `d`: the
 constant factors of `H_n(k, ℓ; 1; q)` times the rule applied to
@@ -104,8 +105,8 @@ constant factors of `H_n(k, ℓ; 1; q)` times the rule applied to
 `Σ_{n≥1} Q^{jn}Q^{−n²}(Q)_{n−1} := Q^{j−1}u_{j−1}`. -/
 noncomputable def ruleAt (ℓ : ℕ) {K' : ℕ} (W : LaurentPolynomial K⸨X⸩) (d : Fin (K' + 1) → ℕ) :
     K⸨X⸩ :=
-  constH ℓ 1 d *
-    Lam uRA (-LaurentPolynomial.T (-1) * W * nPoly (cT ℓ 1 d (Fin.last K')) (mT d))
+  constH ℓ 1 K' (extD d) *
+    Lam uRA (-LaurentPolynomial.T (-1) * W * nPoly (cN ℓ 1 (extD d) K') (nN (extD d) K'))
 
 /-- `rule(B_α(k, ℓ))` for `k = K + 2` and the weight `W` (`ψ̃_m` for `B_α`). -/
 noncomputable def ruleB (K' ℓ : ℕ) (W : LaurentPolynomial K⸨X⸩) : K⸨X⸩ :=
