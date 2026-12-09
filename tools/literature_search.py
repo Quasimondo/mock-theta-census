@@ -119,6 +119,7 @@ class S2:
         self.wait = 1.1 if not key else 0.15
         self.stats = {"requests": 0, "ok": 0, "not found": 0, "retried": 0, "gave up": 0}
         self.status = {}  # HTTP status or exception name -> count of failed attempts
+        self.truncated = []  # result lists that stopped at their limit
         log(f"API key: {'yes' if key else 'no'}; wait {self.wait} s between requests")
 
     def call(self, method, path, **kw):
@@ -196,6 +197,9 @@ class S2:
         d = self.call("POST", "/recommendations/v1/papers/", params={"limit": limit, "fields": FIELDS},
                       json={"positivePaperIds": pos, "negativePaperIds": neg})
         res = (d or {}).get("recommendedPapers", [])
+        if len(res) >= limit:
+            log(f"TRUNCATED: recommendations stop at the limit of {limit}")
+            self.truncated.append(f"recommendations for {len(pos)} seeds (limit {limit})")
         if d is not None and not res:
             log(f"empty: no recommendations for {len(pos)} positive, {len(neg)} negative seeds")
         return res
@@ -233,6 +237,9 @@ class S2:
             off = d["next"]
         if not out:
             log(f"empty: no papers in {path_kind} of {pid}")
+        if len(out) >= limit:
+            log(f"TRUNCATED: {path_kind} of {pid} stop at the limit of {limit}")
+            self.truncated.append(f"{path_kind} of {pid} (limit {limit})")
         return out
 
     def citations(self, pid, limit=1000):
@@ -249,6 +256,9 @@ class S2:
             off = d["next"]
         if not out:
             log(f"empty: no papers in {path_kind} of {pid}")
+        if len(out) >= limit:
+            log(f"TRUNCATED: {path_kind} of {pid} stop at the limit of {limit}")
+            self.truncated.append(f"{path_kind} of {pid} (limit {limit})")
         return out
 
 
@@ -257,6 +267,31 @@ def library_index(path):
     ids = set(re.findall(r"arXiv:\s*(\d{4}\.\d{4,5})", text))
     titles = {t.strip().lower() for t in re.findall(r"\*([^*]{12,200})\*", text)}
     return ids, titles
+
+
+def seen_index(out=None):
+    """Earlier result lists in psi_star/literature (candidates-*.md, triage-*.md, but not the
+    file being written): label -> (Semantic Scholar ids, arXiv ids, normalised titles)."""
+    idx = {}
+    for f in sorted(Path("psi_star/literature").glob("*.md")):
+        if not (f.name.startswith("candidates-") or f.name.startswith("triage-")):
+            continue
+        if out and Path(out).resolve() == f.resolve():
+            continue
+        text = f.read_text(encoding="utf-8")
+        ids = set(re.findall(r"semanticscholar\.org/paper/([0-9a-f]{40})", text))
+        arx = set(re.findall(r"arXiv:\s*(\d{4}\.\d{4,5})", text))
+        titles = {norm(t) for t in re.findall(r"\*\*([^*]{12,300})\*\*", text)}
+        titles |= {norm(t) for t in re.findall(r"(?<!\*)\*([^*]{12,300})\*(?!\*)", text)}
+        idx[f.stem] = (ids, arx, titles)
+    return idx
+
+
+def seen_labels(p, idx):
+    arx = (p.get("externalIds") or {}).get("ArXiv")
+    t = norm(p.get("title"))
+    return [lab for lab, (ids, ax, ts) in idx.items()
+            if p.get("paperId") in ids or (arx and arx in ax) or (t and t in ts)]
 
 
 def norm(t):
@@ -301,6 +336,7 @@ def main():
         c = json.load(open(a.cache, encoding="utf-8"))
         anchors, neg, unresolved = c["anchors"], c["neg"], c["unresolved"]
         cand = {pid: {"p": v["p"], "via": set(v["via"])} for pid, v in c["cand"].items()}
+        a.truncated, a.gave_up = c.get("truncated", []), c.get("gave_up", 0)
         return write(a, anchors, neg, unresolved, cand)
     s2 = S2(a.key)
     import atexit
@@ -344,14 +380,17 @@ def main():
         for p in cites:
             add(p, f"cites: {title[:50]}")
 
-    json.dump({"anchors": anchors, "neg": neg, "unresolved": unresolved,
+    json.dump({"truncated": s2.truncated, "gave_up": s2.stats["gave up"],
+               "anchors": anchors, "neg": neg, "unresolved": unresolved,
                "cand": {pid: {"p": c["p"], "via": sorted(c["via"])} for pid, c in cand.items()}},
               open(a.cache, "w", encoding="utf-8"))
+    a.truncated, a.gave_up = s2.truncated, s2.stats["gave up"]
     write(a, anchors, neg, unresolved, cand)
 
 
 def write(a, anchors, neg, unresolved, cand):
     lib_ids, lib_titles = library_index(a.library)
+    idx = seen_index(a.out)
     rows, known, early = [], [], 0
     since = getattr(a, "since", None)
     for pid, c in cand.items():
@@ -368,15 +407,18 @@ def write(a, anchors, neg, unresolved, cand):
         score = 2 * len(c["via"]) + kw
         arx = (p.get("externalIds") or {}).get("ArXiv")
         in_lib = (arx in lib_ids) or norm(p.get("title")) in {norm(t) for t in lib_titles}
-        (known if in_lib else rows).append((score, p, sorted(c["via"]), arx))
+        seen = seen_labels(p, idx)
+        (known if in_lib else rows).append((score, p, sorted(c["via"]), arx, seen))
     rows.sort(key=lambda r: (-r[0], -(r[1].get("year") or 0)))
 
-    def fmt(score, p, via, arx):
+    def fmt(score, p, via, arx, seen):
         au = ", ".join(x["name"] for x in (p.get("authors") or [])[:4])
         link = f"arXiv:{arx}" if arx else (p.get("url") or "")
         ab = (p.get("abstract") or "").replace("\n", " ")
         return (f"- **{p.get('title')}** — {au} ({p.get('year')}), {link}; score {score}, "
-                f"cited by {p.get('citationCount')}\n  - via: {'; '.join(via)}\n"
+                f"cited by {p.get('citationCount')}"
+                + (f"; **already in {', '.join(seen)}**" if seen else "")
+                + f"\n  - via: {'; '.join(via)}\n"
                 + (f"  - {ab[:400]}{'…' if len(ab) > 400 else ''}\n" if ab else ""))
 
     with open(a.out, "w", encoding="utf-8") as f:
@@ -385,6 +427,14 @@ def write(a, anchors, neg, unresolved, cand):
                 f"score = 2 × (number of anchors/groups it comes from) + keyword weight.\n\n")
         if unresolved:
             f.write("Unresolved titles: " + "; ".join(unresolved) + "\n\n")
+        if getattr(a, "gave_up", 0):
+            f.write(f"**Incomplete:** {a.gave_up} request(s) given up after eight attempts (see the log).\n\n")
+        if getattr(a, "truncated", None):
+            f.write("**Cut at a limit** (more papers exist): " + "; ".join(a.truncated) + "\n\n")
+        n_seen = sum(1 for r in rows if r[4])
+        if idx:
+            f.write(f"Earlier lists compared: {', '.join(idx)}; {n_seen} of the new candidates are "
+                    f"already in one of them (marked).\n\n")
         if since:
             f.write(f"Only papers from {since} on: {early} earlier candidates (or without a year) "
                     f"are left out.\n\n")
@@ -417,12 +467,15 @@ def requests_mode(a):
     atexit.register(s2.summary)
     lib_ids, lib_titles = library_index(a.library)
     lib_norm = {norm(t) for t in lib_titles}
+    idx = seen_index(a.out)
 
     def fmt(p):
         au = ", ".join(x["name"] for x in (p.get("authors") or [])[:4])
         arx = (p.get("externalIds") or {}).get("ArXiv")
         link = f"arXiv:{arx}" if arx else (p.get("url") or "")
         mark = " **[in library]**" if (arx in lib_ids or norm(p.get("title")) in lib_norm) else ""
+        seen = seen_labels(p, idx)
+        mark += f" **[already in {', '.join(seen)}]**" if seen else ""
         ab = (p.get("abstract") or "").replace("\n", " ")
         oa = (p.get("openAccessPdf") or {}).get("url")
         oa = f"; open-access PDF: {oa}" if oa else ("; no open-access PDF known" if "openAccessPdf" in p else "")

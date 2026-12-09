@@ -26,7 +26,12 @@ Each request becomes a spec file `psi_star/literature/specs/<request>.json`, whi
 exactly what was run. Score = 2 × (number of anchors or groups the paper comes from) + keyword
 weights. The result lists all candidates with abstracts, newest first within a score, gives the
 distribution of the scores, and lists the papers already in `docs/library.md` separately.
-Everything is in the cache, so a different threshold or new keywords need no new requests.
+Everything is in the cache, so a different threshold or new keywords need no new requests. Candidates
+that are already in an earlier list of this folder (`candidates-*.md`, `triage-*.md`, by
+Semantic Scholar id, arXiv id or title) are marked **already in …**, so that nothing is triaged
+twice; the header says how many. A result list that stopped at its limit (1000 citations per
+anchor, 100 recommendations per group) is named under **Cut at a limit**, and requests given up
+on under **Incomplete**: in both cases the list is not complete.
 
 ## Single requests
 
