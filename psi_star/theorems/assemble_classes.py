@@ -62,6 +62,9 @@ part("Part 8. The class of d1151 at the roots of even order (Lemma P165, Theorem
 part("Part 9. The class of d1151: the identities on the half-plane d + e ≤ 0, all constants in closed form, and d1243 at q = −1 (Lemma P169, Theorems 172, 173, 174, Corollary 40, Observation M51)",
      "No new estimate: the contiguity relations of Part 3, the limits of Part 8, and one character sum.",
      [(175, "notation", r"^Notation of v171:", NOT), (175, "§1–§5", r"^## 1\. ", r"^## 6\. ")])
+sys.path.insert(0, HERE)
+import lean_badges
+parts = lean_badges.with_section(parts)       # the Lean section after the overview (generated; see lean_badges.py)
 out = "\n".join(parts).rstrip() + "\n"
 if "--check" in sys.argv:
     same = os.path.exists(OUT) and open(OUT).read() == out

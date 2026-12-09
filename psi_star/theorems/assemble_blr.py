@@ -103,6 +103,9 @@ part("Part 8. k = 3 and k = 4: the collapse, the matrix and the homogeneous part
       (156, "notation", r"^Notation of `docs/blr-components-theorems-v1.md`", r"^---"), (156, "§1–§3", r"^## 1\. ", r"^## 4\. "),
       (157, "notation", r"^Notation of `docs/blr-components-theorems-v1.md`", r"^---"), (157, "§1–§4", r"^## 1\. ", r"^## 5\. "),
       (158, "notation", r"^Notation of `docs/blr-components-theorems-v1.md`", r"^---"), (158, "§1–§3", r"^## 1\. ", r"^## 4\. ")])
+sys.path.insert(0, HERE)
+import lean_badges
+parts = lean_badges.with_section(parts)       # the Lean section after the overview (generated; see lean_badges.py)
 out = "\n".join(parts).rstrip() + "\n"
 if "--check" in sys.argv:
     same = os.path.exists(OUT) and open(OUT, encoding="utf-8").read() == out

@@ -127,6 +127,13 @@ In Parts 4–5 the letters A, B, C, K are also used for constants; Theorems A, B
 
 ---
 
+## Formalised in Lean
+
+Generated from `lean/lean-status.json` (written by the Lean instance; status from `#print axioms`) and the verdicts of `docs/lean-review.md` (the second instance's comparison of each Lean statement with the addendum). "In part" lists the parts that are formalised; "given …" repeats a proviso of the review: the formal statement then holds given that input, which is not formalised. The text below is the addenda's and is not changed.
+
+None of the results in this document is formalised yet.
+
+
 ## Part 1. The kernel identity (Theorem I)
 
 Local notation: see §0.6. Statements in §1, proofs in §2–§5.

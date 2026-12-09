@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit 689105b (sixty-one results).
+Reviewed 9 Dec 2026 against `lean/` at commit 689105b (sixty-two results).
 
 ## For the Lean instance: requests and conventions
 
@@ -496,3 +496,12 @@ None at the moment.
 - **Statement:** for 1 ≤ ℓ ≤ k and α = 2n + 1, 0 ≤ n ≤ k, β = 2k + 1 − 2ℓ, d = ℓ − k + n: −s·Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α] = 𝒩⁻_{(α,β)} − Σ_{i=1}^{d−1} Q^{i(d−i)} (the sum written as Σ_{i ∈ [1, d)} s^{2i(d−i)} with d the natural number ℓ + n − k, so empty for d ≤ 1, as in the text).
 - **Scope:** K((s)), K a field with 2 ≠ 0, Q = s²; k ≥ 1 (v153: k ≥ 2; broader). As for Theorem 147, the statement is about −s·Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α]; the identification with rule(A_α) (Corollary 21 (a) of v144) is not formalised, and the docstring says so. v153 states the theorem given Corollary 21 of v144, so the whole tag is justified with that proviso. The other inputs v153 names (Theorem 144, Lemmas P134, P135, P136, P140, P124) are formal or, for P124, not used (Lemma P144 is proved without it).
 - **Verdict:** matches, given Corollary 21 (a) of v144. With Theorem 147 this is Observation M15 of v105 in Lean for every k ≥ 1, up to Corollary 21 (a); formalising that corollary is the step that would make both statements about the census series themselves.
+
+## v145 Theorem 141
+
+- **Lean:** `MockTheta.V152.theorem141_a` (`lean/MockTheta/Theorem141.lean`, part "a"); status partial. (Reviewed 9 Dec 2026; the tag dates from `4ab6b14` and had been missed in the earlier reviews.)
+- **Definitions:** the rules R_{k,ℓ}, R^{(3)}_{k,ℓ} and rule(A_α), rule(B_α) as tuple sums (`MockTheta.Rule`: the sum of v101 §1 with the polynomial [n − m + c; n − m]_q in x = qⁿ and the values u_j, Q^{j−1}u_{j−1}), for every Laurent polynomial weight W; k = K + 2.
+- **Statement:** (i) the exponent of a term is −2E with E = Σ_{i≤k−2}(n_i² − n_i + χ_in_i) + m²/2 − m + (p − m)²/2 + p/2 + χ_{k−1}m, where p is the j of the text (Lean indexes the coefficient of xʲ, p = c − j); (ii) E ≥ 0; (iii) each term times its constant factors has order at least E in Q; (iv) the terms of rule(B_α) and rule(A_α) are summable for every weight. This is (a) of v145: the same E, E ≥ 0, and the summability of R_{k,ℓ}, R^{(3)}_{k,ℓ} (W = 1, x) and of rule(A_α), rule(B_α).
+- **Scope:** K((s)), Q = s², any field K. Two differences, both stated in the docstring: the formula for e₀ = e₀′ alone is not stated (it is the part of the exponent without the coefficient of xʲ), and the factorisation "Q^E times an element of ℚ[[Q]]" is replaced by the order bound (iii), which is what the summability uses.
+- **Not formalised:** (b) (the order of the κ-th term of 𝔑_{r,ρ} and the convergence of 𝔐_ρ, 𝔐³_ρ) and (c) (the collapse given Observation M29).
+- **Verdict:** matches in part, as recorded.

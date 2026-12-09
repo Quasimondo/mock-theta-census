@@ -333,6 +333,35 @@ Not repeated here. Each addendum has its table and its scripts (`psi_star/v18`, 
 
 ---
 
+## Formalised in Lean
+
+Generated from `lean/lean-status.json` (written by the Lean instance; status from `#print axioms`) and the verdicts of `docs/lean-review.md` (the second instance's comparison of each Lean statement with the addendum). "In part" lists the parts that are formalised; "given …" repeats a proviso of the review: the formal statement then holds given that input, which is not formalised. The text below is the addenda's and is not changed.
+
+| result | addendum | Lean |
+|---|---|---|
+| Proposition N | v28 | Lean: in part (N1; N2; N4; N5) ([file](../lean/MockTheta/PropN.lean#L167); [review](../docs/lean-review.md#v28-proposition-n)) |
+| Proposition C1 | v29 | Lean: proved ([file](../lean/MockTheta/Stage1.lean#L203); [review](../docs/lean-review.md#v29-proposition-c1)) |
+| Proposition C2 | v29 | Lean: in part (i) ([file](../lean/MockTheta/Stage1.lean#L214); [review](../docs/lean-review.md#v29-proposition-c2)) |
+| Lemma W | v30 | Lean: proved ([file](../lean/MockTheta/Stage1.lean#L183); [review](../docs/lean-review.md#v30-lemma-w)) |
+| Lemma W | v33 | Lean: proved ([file](../lean/MockTheta/Words.lean#L318); [review](../docs/lean-review.md#v33-lemma-w)) |
+| Lemma W2 | v37 | Lean: proved ([file](../lean/MockTheta/Words.lean#L310); [review](../docs/lean-review.md#v37-lemma-w2)) |
+| Proposition X | v38 | Lean: proved ([file](../lean/MockTheta/Law.lean#L316); [review](../docs/lean-review.md#v38-proposition-x)) |
+| Proposition H | v39 | Lean: proved ([file](../lean/MockTheta/Law.lean#L151); [review](../docs/lean-review.md#v39-proposition-h)) |
+| Theorem 31 | v41 | Lean: in part (a, second equality; b) ([file](../lean/MockTheta/Theorem31.lean#L273); [review](../docs/lean-review.md#v41-theorem-31)) |
+| Theorem 32 | v42 | Lean: proved ([file](../lean/MockTheta/Theorem32.lean#L417); [review](../docs/lean-review.md#v42-theorem-32)) |
+| Lemma P14 | v60 | Lean: in part (formal series, bounded coefficients) ([file](../lean/MockTheta/LemmaP14.lean#L41); [review](../docs/lean-review.md#v60-lemma-p14)) |
+| Theorem 42 | v60 | Lean: proved ([file](../lean/MockTheta/Theorem42.lean#L125); [review](../docs/lean-review.md#v60-theorem-42)) |
+| Lemma P15 | v61 | Lean: proved ([file](../lean/MockTheta/Theorem44.lean#L548); [review](../docs/lean-review.md#v61-lemma-p15)) |
+| Lemma P16 | v61 | Lean: proved ([file](../lean/MockTheta/Theorem44.lean#L704); [review](../docs/lean-review.md#v61-lemma-p16)) |
+| Theorem 44 | v61 | Lean: proved ([file](../lean/MockTheta/Theorem44.lean#L730); [review](../docs/lean-review.md#v61-theorem-44)) |
+| Lemma P36 | v72 | Lean: proved ([file](../lean/MockTheta/LemmaP36.lean#L525); [review](../docs/lean-review.md#v72-lemma-p36)) |
+| Lemma P37 | v73 | Lean: proved ([file](../lean/MockTheta/LemmaP37.lean#L235); [review](../docs/lean-review.md#v73-lemma-p37)) |
+| Lemma P38 | v73 | Lean: proved ([file](../lean/MockTheta/LemmaP38.lean#L943); [review](../docs/lean-review.md#v73-lemma-p38)) |
+| Lemma P39 | v73 | Lean: proved ([file](../lean/MockTheta/LemmaP39.lean#L359); [review](../docs/lean-review.md#v73-lemma-p39)) |
+| Theorem 72 | v76 | Lean: in part (a, second statement; b, for ν) ([file](../lean/MockTheta/Theorem72.lean#L267); [review](../docs/lean-review.md#v76-theorem-72)) |
+| Lemma P47 | v78 | Lean: proved ([file](../lean/MockTheta/Stage1.lean#L150); [review](../docs/lean-review.md#v78-lemma-p47)) |
+
+
 ## Part 1. The exact formula (Theorem Z)
 
 Uses Theorems A–C of v12, Part 1 of `docs/psi-star-theorems-v1.md`.

@@ -408,6 +408,52 @@ In the addenda, T_{2,ℓ} = −𝒩⁻_{(5,β)} and T^{(3)}_{2,ℓ} = +𝒩⁻_{
 
 ---
 
+## Formalised in Lean
+
+Generated from `lean/lean-status.json` (written by the Lean instance; status from `#print axioms`) and the verdicts of `docs/lean-review.md` (the second instance's comparison of each Lean statement with the addendum). "In part" lists the parts that are formalised; "given …" repeats a proviso of the review: the formal statement then holds given that input, which is not formalised. The text below is the addenda's and is not changed.
+
+| result | addendum | Lean |
+|---|---|---|
+| Corollary 8 | v104 | Lean: in part (products; table) ([file](../lean/MockTheta/Theorem111.lean#L517); [review](../docs/lean-review.md#v104-corollary-8)) |
+| Lemma P82 | v104 | Lean: proved ([file](../lean/MockTheta/SchurForms.lean#L409); [review](../docs/lean-review.md#v104-lemma-p82)) |
+| Lemma P83 | v104 | Lean: proved ([file](../lean/MockTheta/LemmaP83.lean#L251); [review](../docs/lean-review.md#v104-lemma-p83)) |
+| Theorem 111 | v104 | Lean: proved ([file](../lean/MockTheta/Theorem111.lean#L471); [review](../docs/lean-review.md#v104-theorem-111)) |
+| Theorem 112 | v104 | Lean: proved ([file](../lean/MockTheta/Characters.lean#L479); [review](../docs/lean-review.md#v104-theorem-112)) |
+| Corollary 9 | v105 | Lean: proved ([file](../lean/MockTheta/Corollary9.lean#L613); [review](../docs/lean-review.md#v105-corollary-9)) |
+| Lemma P84 | v105 | Lean: proved ([file](../lean/MockTheta/SchurForms.lean#L239); [review](../docs/lean-review.md#v105-lemma-p84)) |
+| Theorem 113 | v105 | Lean: proved, given Lemma 3 ([file](../lean/MockTheta/LemmaP104.lean#L405); [review](../docs/lean-review.md#v105-theorem-113)) |
+| Theorem 114 | v105 | Lean: proved ([file](../lean/MockTheta/Theorem114.lean#L90); [review](../docs/lean-review.md#v105-theorem-114)) |
+| Theorem 115 | v105 | Lean: proved ([file](../lean/MockTheta/Characters.lean#L345); [review](../docs/lean-review.md#v105-theorem-115)) |
+| Lemma P87 | v107 | Lean: proved ([file](../lean/MockTheta/Schur.lean#L623); [review](../docs/lean-review.md#v107-lemma-p87)) |
+| Lemma P88 | v107 | Lean: proved ([file](../lean/MockTheta/Schur.lean#L335); [review](../docs/lean-review.md#v107-lemma-p88)) |
+| Theorem 118 | v107 | Lean: proved ([file](../lean/MockTheta/Characters.lean#L732); [review](../docs/lean-review.md#v107-theorem-118)) |
+| Lemma P89 | v109 | Lean: proved ([file](../lean/MockTheta/LemmaP89.lean#L269); [review](../docs/lean-review.md#v109-lemma-p89)) |
+| Lemma P104 | v128 | Lean: in part (φ_α; ψ_m) ([file](../lean/MockTheta/LemmaP104.lean#L352); [review](../docs/lean-review.md#v128-lemma-p104)) |
+| Theorem 141 | v145 | Lean: in part (a) ([file](../lean/MockTheta/Theorem141.lean#L434); [review](../docs/lean-review.md#v145-theorem-141)) |
+| Lemma P123 | v148 | Lean: in part (i; ii) ([file](../lean/MockTheta/LemmaP123.lean#L327); [review](../docs/lean-review.md#v148-lemma-p123)) |
+| Lemma P124 | v148 | Lean: in part (i, recurrence) ([file](../lean/MockTheta/MomentsK1.lean#L177); [review](../docs/lean-review.md#v148-lemma-p124)) |
+| Lemma P126 | v149 | Lean: in part (i; ii, N ≢ m mod 2; ii, j ≥ 0; ii, −m < j < 0; iii, j ≥ 0) ([file](../lean/MockTheta/MomentsK1.lean#L135); [review](../docs/lean-review.md#v149-lemma-p126)) |
+| Lemma P127 | v149 | Lean: in part (i; ii; iii) ([file](../lean/MockTheta/MomentsK1.lean#L229); [review](../docs/lean-review.md#v149-lemma-p127)) |
+| Lemma P128 | v149 | Lean: in part (ii) ([file](../lean/MockTheta/LemmaP129.lean#L338); [review](../docs/lean-review.md#v149-lemma-p128)) |
+| Lemma P129 | v149 | Lean: proved ([file](../lean/MockTheta/LemmaP129.lean#L258); [review](../docs/lean-review.md#v149-lemma-p129)) |
+| Lemma P130 | v149 | Lean: proved ([file](../lean/MockTheta/LemmaP130.lean#L540); [review](../docs/lean-review.md#v149-lemma-p130)) |
+| Theorem 144 | v149 | Lean: proved ([file](../lean/MockTheta/LemmaP130.lean#L565); [review](../docs/lean-review.md#v149-theorem-144)) |
+| Lemma P134 | v150 | Lean: proved ([file](../lean/MockTheta/LemmaP134.lean#L659); [review](../docs/lean-review.md#v150-lemma-p134)) |
+| Lemma P135 | v151 | Lean: in part (i; ii; iii; iv, the bound) ([file](../lean/MockTheta/LemmaP135.lean#L293); [review](../docs/lean-review.md#v151-lemma-p135)) |
+| Lemma P136 | v151 | Lean: proved ([file](../lean/MockTheta/LemmaP136.lean#L582); [review](../docs/lean-review.md#v151-lemma-p136)) |
+| Lemma P137 | v151 | Lean: proved ([file](../lean/MockTheta/LemmaP137.lean#L384); [review](../docs/lean-review.md#v151-lemma-p137)) |
+| Theorem 146 | v151 | Lean: proved ([file](../lean/MockTheta/LemmaP137.lean#L403); [review](../docs/lean-review.md#v151-theorem-146)) |
+| Lemma P138 | v152 | Lean: proved ([file](../lean/MockTheta/LemmaP138.lean#L542); [review](../docs/lean-review.md#v152-lemma-p138)) |
+| Lemma P139 | v152 | Lean: proved ([file](../lean/MockTheta/Theorem147.lean#L331); [review](../docs/lean-review.md#v152-lemma-p139)) |
+| Lemma P140 | v152 | Lean: proved ([file](../lean/MockTheta/LemmaP140.lean#L385); [review](../docs/lean-review.md#v152-lemma-p140)) |
+| Theorem 147 | v152 | Lean: proved, given Corollary 21 (a) of v144 ([file](../lean/MockTheta/Theorem147.lean#L538); [review](../docs/lean-review.md#v152-theorem-147)) |
+| Lemma P141 | v153 | Lean: proved ([file](../lean/MockTheta/LemmaP141.lean#L400); [review](../docs/lean-review.md#v153-lemma-p141)) |
+| Lemma P142 | v153 | Lean: proved ([file](../lean/MockTheta/LemmaP142.lean#L943); [review](../docs/lean-review.md#v153-lemma-p142)) |
+| Lemma P143 | v153 | Lean: proved ([file](../lean/MockTheta/LemmaP143.lean#L642); [review](../docs/lean-review.md#v153-lemma-p143)) |
+| Lemma P144 | v153 | Lean: proved ([file](../lean/MockTheta/LemmaP144.lean#L434); [review](../docs/lean-review.md#v153-lemma-p144)) |
+| Theorem 148 | v153 | Lean: proved, given Corollary 21 (a) of v144 ([file](../lean/MockTheta/Theorem148.lean#L385); [review](../docs/lean-review.md#v153-theorem-148)) |
+
+
 ## Part 1. The setting: the rule and the split (v101 §1, v103 §1)
 
 The formulas of the rule for F₁ and F₃ are a computation and are used by Theorem 111. Observation M11 is the case of the forms of the paper of the conjecture of §0.2 B. The split u_{−κ} = a_κu₀ + b_κu₋₁ + c_κ is proved; Observation M14, stated here as it was found, is Theorem 116 of Part 6. The notation u_j, T_{k,ℓ}, R_{k,ℓ} is explained in §0.1 and §0.8; Theorem 103 of v96 and the contour integral of v102, which the remarks mention, are not in this document.

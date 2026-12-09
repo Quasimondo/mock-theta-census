@@ -140,6 +140,13 @@ v164 (Observation M42: the first numerics near q = −1) is not reproduced; its 
 
 ---
 
+## Formalised in Lean
+
+Generated from `lean/lean-status.json` (written by the Lean instance; status from `#print axioms`) and the verdicts of `docs/lean-review.md` (the second instance's comparison of each Lean statement with the addendum). "In part" lists the parts that are formalised; "given …" repeats a proviso of the review: the formal statement then holds given that input, which is not formalised. The text below is the addenda's and is not changed.
+
+None of the results in this document is formalised yet.
+
+
 ## Part 1. Roots of odd order: the value and the radial limit (Lemma P155, Theorem 156)
 
 The sums of the census, their value at a root of odd order, and the proof that it is the radial limit for two factors 1/(−q).

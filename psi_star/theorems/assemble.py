@@ -49,6 +49,9 @@ part("Appendix. Identities and the odd-root rule", "Used in Part 7: identity (II
 part("Corrections and constants after the stress test", "From addendum v26, which answers `docs/psi-star-stress-test-v1.md` (its §1 is in Part 4, its §2–§3 in Part 6), and from addendum v27, which answers the second round, `docs/psi-star-stress-test-v2.md` (its other sections concern the z-family, which is not part of this document).",
      [(26, "§4–§5", r"^## 4\. ", r"^## 6\. "),
       (27, "§4 (the remark in the closing lemma of v12)", r"^## 4\. ", r"^## 5\. ")])
+sys.path.insert(0, HERE)
+import lean_badges
+parts = lean_badges.with_section(parts)       # the Lean section after the overview (generated; see lean_badges.py)
 out = "\n".join(parts).rstrip() + "\n"
 if "--check" in sys.argv:
     same = os.path.exists(OUT) and open(OUT).read() == out
