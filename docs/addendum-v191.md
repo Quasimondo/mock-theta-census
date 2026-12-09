@@ -10,7 +10,7 @@ Notation of v186 and v187. (−q)_m = (−q; q)_m; a_m(q) = (−1)^m q^{m(m+1)/2
 
     Ψ(q) = Σ_{m≥0} a_m(q)        (|q| < 1),
 
-the series that enters the four functions f_e = Σ_m a_m·V_e^{(m)} (Theorem 192 of v186). That Ψ = Σ_{n≥0} q^{n(3n+1)/2}(1 − q^{2n+1}), Rogers' false theta function, is **classical, from memory** (v186) and is not used in any proof below; the script uses it to evaluate Ψ. ζ is a primitive root of unity of the order N, q = ζe^{−t}, t → 0+; for even N, M = N/2. P(i) = (−ζ; ζ)_i. C denotes constants that depend on N (and on J, G where these occur).
+the series that enters the four functions f_e = Σ_m a_m·V_e^{(m)} (Theorem 192 of v186). That Ψ = Σ_{n≥0} q^{n(3n+1)/2}(1 − q^{2n+1}), Rogers' false theta function, is **classical, from memory** (v186; since then Lemma P200 of v193, from the Rogers–Fine identity) and is not used in any proof below; the script uses it to evaluate Ψ. ζ is a primitive root of unity of the order N, q = ζe^{−t}, t → 0+; for even N, M = N/2. P(i) = (−ζ; ζ)_i. C denotes constants that depend on N (and on J, G where these occur).
 
 ---
 
@@ -110,7 +110,7 @@ because N is odd ((−1)^{r+N} = −(−1)^r, and the exponent of ζ changes by 
 | the checks of Theorems 199, 200 at t = 0.02, 0.01, 0.005 for all N ≤ 15 | the quotients (Ψ − limit)/t grow for N ≥ 8 (N = 10: 3.8, 87, 171) | not yet the limit: the terms with j ≥ M are of the size tN·P(j), and t must be well below 1/N²; the checks use t = 0.4/N², …, 0.05/N² |
 | a bound for the tail at even order with each factor that is not small replaced by a constant | the sum over the blocks is Σ_B G^B·(tN)^B·B!, which diverges for every t | the factors that are not small must be taken a period at a time (Π_c (1 + ζ^c w) = 1 − w^N), which is Lemma P174 (a) of v180 |
 
-**Open.** The check by the second instance. V_e at the roots of even order. The asymptotics of the two limits for large N (Ψ(ζ) ≈ −e^{iπ/4}·N^{1/2}·e^{iπN/3} at even N and one third of it at odd N; Observations M71, M72), which should follow from the finite sums by a Gauss sum. The literature on identities of this kind.
+**Open.** The check by the second instance. V_e at the roots of even order. The asymptotics of the two limits for large N (Ψ(ζ) ≈ −e^{iπ/4}·N^{1/2}·e^{iπN/3} at even N and one third of it at odd N; Observations M71, M72): proved in v193 (Theorem 203, Corollary 54), from a formula for Ψ with Dawson's function, not from the finite sums. The literature on identities of this kind.
 
 ## Scripts
 

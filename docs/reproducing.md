@@ -202,6 +202,7 @@ cd ../v189 && python3 wobble.py           # Lemmas P184 to P189, Theorems 195, 1
 cd ../v190 && python3 recipe.py 20 && python3 orders.py   # Lemmas P190 to P194, Theorems 197, 198, Corollary 50: the coefficients exactly (34 s), numerical checks (5 minutes; mpmath); python3 probe.py for the two probes of v190 §5
 cd ../v191 && python3 radial.py           # Lemmas P195 to P197, Theorems 199, 200: the radial limits of the false theta function and of V_e (25 s; mpmath)
 cd ../v192 && python3 theta.py            # Lemmas P198, P199, Theorem 201, Corollaries 52, 53: c(n) and p(n) against the tetrahedron series (10 s; mpmath)
+cd ../v193 && python3 quantum.py          # Lemma P200, Theorems 202, 203, Corollary 54: the false theta function with Dawson's function, its values at 44 roots of unity (1 minute; mpmath)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

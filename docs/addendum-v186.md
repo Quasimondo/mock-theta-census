@@ -18,14 +18,14 @@ and V₀ of v185 is V₋₁. φ(h/N) is the radial limit of v184. e(x) = e^{2πi
 
 1. **Lemma P182 (a tail of the false theta series; proved; §1).** For n ≥ 1 and |q| < 1: A(q^{−n}) = 2·(−1)^n·q^{−n(n−1)/2}·(−q)_{n−1}·Σ_{m≥n} a_m.
 2. **Theorem 192 (a single sum; proved; §1).** f_e = Σ_{m≥0} a_m·V_e^{(m)}: the series Σ a_m with its m-th term multiplied by the m-th partial sum of V_e.
-3. **The two ingredients (§2).** (a) Σ_{m≥0} a_m = Ψ(q) := Σ_{n≥0} q^{n(3n+1)/2}(1 − q^{2n+1}) = q^{−1/24}·Σ_{k≥1} ψ(k)q^{k²/24}, with ψ the odd character modulo 6 (ψ(1) = 1, ψ(5) = −1): Rogers' false theta function with the pentagonal exponents (**classical, from memory**; verified to q^159). It is Euler's series for (q)_∞ with the signs changed so that they alternate. (b) **(proved)** V₋₁ = 1 + 2·Σ_{N≥1} q^N·Σ_{n | N, n ≤ √N} (−1)^{N/n}, a signed count of the divisors below the square root, and V₋₁ = (1 + θ₄)/2 + 2L(q²) − L(q) + 2·Σ_{n≥1} (−1)^{n+1} q^{n(n+1)}/(1 − q^{2n}) with L = Σ d(N)q^N and θ₄ = Σ_{n∈ℤ} (−1)^n q^{n²}; the coefficient of Q^M in the last sum (Q = q²) counts the ways to write M as a sum of consecutive positive integers, odd length minus even length.
+3. **The two ingredients (§2).** (a) Σ_{m≥0} a_m = Ψ(q) := Σ_{n≥0} q^{n(3n+1)/2}(1 − q^{2n+1}) = q^{−1/24}·Σ_{k≥1} ψ(k)q^{k²/24}, with ψ the odd character modulo 6 (ψ(1) = 1, ψ(5) = −1): Rogers' false theta function with the pentagonal exponents (**classical, from memory** here; verified to q^159; it is a special case of the Rogers–Fine identity, written out as Lemma P200 of v193). It is Euler's series for (q)_∞ with the signs changed so that they alternate. (b) **(proved)** V₋₁ = 1 + 2·Σ_{N≥1} q^N·Σ_{n | N, n ≤ √N} (−1)^{N/n}, a signed count of the divisors below the square root, and V₋₁ = (1 + θ₄)/2 + 2L(q²) − L(q) + 2·Σ_{n≥1} (−1)^{n+1} q^{n(n+1)}/(1 − q^{2n}) with L = Σ d(N)q^N and θ₄ = Σ_{n∈ℤ} (−1)^n q^{n²}; the coefficient of Q^M in the last sum (Q = q²) counts the ways to write M as a sum of consecutive positive integers, odd length minus even length.
 4. **The answer.** V₀ is not a mock theta function and not a modular form. It is a Lambert series of divisor type, cut in half by the condition n ≤ √N. What the four functions contain is a false theta function, not a mock theta function. The shape of Theorem 192, a theta-like series weighted by partial sums of a divisor series, is that of the "sums of tails" identities (**from memory**: Zagier's strange identity; Andrews, Jiménez-Urroz and Ono), in which also a false theta function of weight ½ and the divisor function meet; no identification with one of those identities was made.
 5. **Observation M70 (the values at the roots of odd order; proved in part: the algebra proved here, the equality with φ proved in v187, Theorem 193, given Theorem 156 of v165; §3).** For N odd and ζ a primitive N-th root of unity, the series of Theorem 192 converges at q = ζ, and its sum is
 
        −2·Ψ°(ζ)·V_e°(ζ) + 2·Σ_{m<N} a_m(ζ)·V_e^{(m)}(ζ),        Ψ°(ζ) = (2/3)·Σ_{m<N} a_m(ζ),     V_e°(ζ) = 1 + Σ_{r=1}^{N} (−1)^r ζ^{r² + (e+1)r/2}/(1 + ζ^r).
 
    It equals φ (Theorem 193 of v187; here checked for the four functions, N = 7, 15, 41, 99, to 10⁻³⁸). Ψ°(ζ) and V_e°(ζ) are the radial limits of Ψ and V_e (a derivation here, checked at e(−1/7); proved in v191, Theorem 200 and Lemma P197 there).
-6. **Observation M71 (sizes, and the term of rate 0; verified; §4).** At ζ = e(−1/N), N odd:
+6. **Observation M71 (sizes, and the term of rate 0; verified here; proved in part: the size of Ψ° is Corollary 54 of v193; §4).** At ζ = e(−1/N), N odd:
 
        Ψ°(ζ) = −(1/3)·e^{iπ/4}·N^{1/2}·e^{iπN/3} + 2/3 + o(1),        V₋₁°(ζ) ≈ −N/2,        V₁°(ζ) ≈ +N/2
 
@@ -79,7 +79,7 @@ That the sum of the series at ζ is the radial limit φ of f_e is verified here 
 
 ## 4. Sizes, and the term of rate 0
 
-**Observation M71 (verified).** The statement of §0 item 6.
+**Observation M71 (verified here; proved in part: the size of Ψ° is Corollary 54 of v193).** The statement of §0 item 6.
 
 `falsetheta.py`, part 3 (w = e^{−iπN/3}; −(1/3)e^{iπ/4} = −0.2357 − 0.2357i):
 

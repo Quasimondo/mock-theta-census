@@ -32,7 +32,7 @@ as in v186. For N = 2M even, P(i) = (−ζ; ζ)_i. e(x) = e^{2πix}, w = e^{iπ/
 
    and Δ_{−e} = −Δ_e. The sum is the sum over all negative indices, because a_m(ζ) = 0 below −M.
 4. **The answer.** The factor 4 is exact. The sum over the N indices below 0 carries the growing term, and what Theorem 193 adds to it is 4Ψ°V_e° exactly: 4 = 6 − 2, where −2 is the coefficient in the formula of v186 and 6Ψ°V_e° is the difference between twice the sum over 0 ≤ m < N and the sum over −N ≤ m < 0 (§2). At even order the place of 4Ψ°V_e° is taken by Δ_e, a product of two finite sums of the products (−ζ; ζ)_i.
-5. **Observation M72 (the size of Δ, and the false theta function at even order; verified; §4).** At ζ = e(−1/N), N = 2M:
+5. **Observation M72 (the size of Δ, and the false theta function at even order; verified here; proved in part: the value of Ψ is Theorem 199 of v191, its size Corollary 54 of v193; §4).** At ζ = e(−1/N), N = 2M:
 
        Δ₋₁ = −2w·N^{3/2}·e^{iπN/3}·(1 + o(1))
 
@@ -118,7 +118,7 @@ Here 4·Σ_{k=1}^{M−1} c_k(−e)R_k = 4·Σ_{i<M} (−1)^i P(i)·Σ_{k=1}^{i} 
 
 ## 4. The size of Δ
 
-**Observation M72 (verified).** The statements of §0 item 5.
+**Observation M72 (verified here; proved in part: the value of Ψ is Theorem 199 of v191, its size Corollary 54 of v193).** The statements of §0 item 5.
 
 `roots.py`, part 4, at ζ = e(−1/N) (−2w = −1.41421 − 1.41421i, −w/2 = −0.35355 − 0.35355i, −w/√2 = −0.5 − 0.5i):
 
