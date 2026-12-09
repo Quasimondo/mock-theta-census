@@ -414,4 +414,116 @@ theorem corollary21 (h2 : (2 : K) ≠ 0) (K' ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (h�
         𝓛 (Cm (K' + 2) ℓ ρ) * frakN (K' + 2) (((K' + 2 : ℕ) : ℤ) + 1) ρ) :=
   ⟨corollary21_a h2 K' ℓ hℓ1 hℓ, corollary21_b h2 K' ℓ hℓ1 hℓ⟩
 
+/-- **Observation M29** (v143), (a) and (b): `m29a` (`F₁`, in the form `M29a`, which is the
+text's) and `m29b_T3` (`F₃`, with `T³_ℓ[s, κ]` as `T3`).
+
+Scope: in `K((s))`, `Q = s²`, over any field `K`; `k = K' + 2`, `1 ≤ ℓ ≤ k`, all `s ≥ 0`, `κ ≥ 0`
+for (a), `κ ≥ 1` (written `κ + 1`) for (b); the sums over all `1 ≤ ρ ≤ k` (the terms of the other
+parity are `0`).
+
+[formalises: v143 Observation M29] -/
+theorem observationM29 (K' ℓ : ℕ) (hℓ : 1 ≤ ℓ) (hℓk : ℓ ≤ K' + 2) :
+    M29a K K' ℓ ∧ ∀ s κ : ℕ,
+      (-1 : K⸨X⸩) ^ (s + 1) * 𝓛 (((X : K⟦X⟧) ^ 2; X ^ 2)_s) * 𝓛 (((X : K⟦X⟧) ^ 2; X ^ 2)_κ) *
+          T3 ℓ K' s (κ + 1) =
+        ∑ ρ ∈ Icc (1 : ℤ) (K' + 2),
+          sL ^ (((s : ℤ) ^ 2 + ((κ : ℤ) + 1) ^ 2 - 6 * ((κ : ℤ) + 1) + (ℓ : ℤ) ^ 2 + 2 * ℓ
+            - 2 * ℓ * ρ + 2 * ((K' : ℤ) + 1) * ρ - ((K' : ℤ) + 2) ^ 2 + 1) / 2) *
+            Xq (K' + 2) s ℓ ρ * Xt (K' + 2) κ 1 ((K' : ℤ) + 2 + 1 - ρ) :=
+  ⟨m29a K' ℓ hℓ hℓk, m29b_T3 K' ℓ hℓ hℓk⟩
+
+/-- **Theorem 143** (v146), (a) and (b): (a) is `theorem143_a` (`Φ` and `Φ³` as sums over the
+paths), (b) is `observationM29` (Observation M29 (a), (b) of v143).
+
+Scope: as the parts: (a) at `Q = t²` over any field (`t ≠ 0`), here at `t = s` in `K((s))`
+(`theorem143_a` holds for every field and `t`); (b) in `K((s))` over any field; `k = K' + 2`,
+`1 ≤ ℓ ≤ k`.
+
+[formalises: v146 Theorem 143] -/
+theorem theorem143 (K' ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ K' + 2) :
+    (∀ {F : Type*} [Field F] (t : F), t ≠ 0 → ∀ m N : ℕ,
+      PhiR (t ^ 2) ℓ 0 (K' + 1) m N =
+        t ^ (((ℓ : ℤ) - 1 - N) / 2) * pS t ((K' + 2 : ℕ) : ℤ) ℓ 1 m N ∧
+      PhiR (t ^ 2) ℓ 1 (K' + 1) m N =
+        t ^ (((N : ℤ) - ((K' + 2 : ℕ) - ℓ)) / 2) *
+          pS t ((K' + 2 : ℕ) : ℤ) ℓ ((K' + 2 : ℕ) : ℤ) m N) ∧
+    M29a K K' ℓ ∧ ∀ s κ : ℕ,
+      (-1 : K⸨X⸩) ^ (s + 1) * 𝓛 (((X : K⟦X⟧) ^ 2; X ^ 2)_s) * 𝓛 (((X : K⟦X⟧) ^ 2; X ^ 2)_κ) *
+          T3 ℓ K' s (κ + 1) =
+        ∑ ρ ∈ Icc (1 : ℤ) (K' + 2),
+          sL ^ (((s : ℤ) ^ 2 + ((κ : ℤ) + 1) ^ 2 - 6 * ((κ : ℤ) + 1) + (ℓ : ℤ) ^ 2 + 2 * ℓ
+            - 2 * ℓ * ρ + 2 * ((K' : ℤ) + 1) * ρ - ((K' : ℤ) + 2) ^ 2 + 1) / 2) *
+            Xq (K' + 2) s ℓ ρ * Xt (K' + 2) κ 1 ((K' : ℤ) + 2 + 1 - ρ) :=
+  ⟨fun t ht m N ↦ theorem143_a t ht K' ℓ hℓ1 hℓ m N, observationM29 K' ℓ hℓ1 hℓ⟩
+
+/-- **Corollary 23 (a)** (v146), whole: `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ`,
+`R^{(3)}_{k,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ`, `rule(B_α) = Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r]`,
+`rule(A_α) = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α]`, and the rows `B_{2k+1}`, `A₃`, `A₁`.
+
+Scope: as `corollary23_a` and `corollary23_a_rows`: in `K((s))`, `Q = s²`, `K` a field with
+`2 ≠ 0`, `k = K' + 2`, `1 ≤ ℓ ≤ k`, every `r` and `α = 2n + 1`; `R^{(3)}_{k,ℓ}` is `R3`.
+
+[formalises: v146 Corollary 23 (a)] -/
+theorem corollary23_a_whole (h2 : (2 : K) ≠ 0) (K' ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ K' + 2) :
+    (ruleB K' ℓ 1 = ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakN (K' + 2) 1 ρ ∧
+    (∀ r : ℕ, ruleB K' ℓ (psiV (((sU ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) r) =
+      ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakM (K' + 2) r ρ) ∧
+    ∀ n : ℕ, ruleA K' ℓ (phiV ((((sU : (K⸨X⸩)ˣ) ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) n) =
+      -sL * ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakM3 (K' + 2) n ρ) ∧
+    (R3 K' ℓ = -sL * ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakM3 (K' + 2) 0 ρ ∧
+    ruleB K' ℓ (psiV (((sU ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) 1) =
+      ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakN (K' + 2) 1 ρ ∧
+    ruleA K' ℓ (phiV ((((sU : (K⸨X⸩)ˣ) ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) 1) =
+      -sL ^ (1 - ((K' + 2 : ℕ) : ℤ)) *
+        ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakN (K' + 2) ((K' + 2 : ℕ) : ℤ) ρ ∧
+    ruleA K' ℓ (phiV ((((sU : (K⸨X⸩)ˣ) ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) 0) =
+      -sL ^ (-((K' + 2 : ℕ) : ℤ)) * ∑ ρ ∈ Icc (1 : ℤ) (K' + 2),
+        𝓛 (Cm (K' + 2) ℓ ρ) * frakN (K' + 2) (((K' + 2 : ℕ) : ℤ) + 1) ρ) :=
+  ⟨corollary23_a h2 K' ℓ hℓ1 hℓ, corollary23_a_rows h2 K' ℓ hℓ1 hℓ⟩
+
+/-- **Theorem 141** (v145): (a) the exponents of the terms of the rules and their summability
+(`theorem141_a`); (b) the convergence of `𝔑_{r,ρ}` and of the weighted sums (`theorem141_b`);
+(c) given Observation M29 (a), `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ` and `rule(B_α) = Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r]`;
+given M29 (b), `R^{(3)}_{k,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ` and
+`rule(A_α) = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α]`.
+
+Scope: as the parts, in `K((s))`, `Q = s²`, `K` a field with `2 ≠ 0` (used for `A_α` in (c));
+`k = K' + 2`, `1 ≤ ℓ ≤ k`. (a) for every Laurent polynomial weight `W` and in the form of
+`theorem141_a` (the bound of the coefficients in place of the factorisation `Q^E·ℚ[[Q]]`);
+(b) for every integer `r` and `0 ≤ ρ ≤ k + 1`; (c) with M29 (a), (b) as the hypotheses `M29a`,
+`M29b` (both proved: `observationM29`, `m29b`), `R^{(3)}_{k,ℓ}` is `R3 = rule(A₁)`.
+
+[formalises: v145 Theorem 141] -/
+theorem theorem141 (h2 : (2 : K) ≠ 0) (K' ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ K' + 2) :
+    (∀ W : LaurentPolynomial K⸨X⸩,
+      (∀ b ≤ 1, ∀ (e : ℕ → ℕ) (j : ℤ), expo ℓ b K' e j =
+        -(2 * ∑ i ∈ range K', ((nN e i : ℤ) ^ 2 - nN e i + chiR ℓ i * nN e i) +
+          ((nN e K' : ℤ) ^ 2 - 2 * nN e K') + (cN ℓ b e K' - j - nN e K') ^ 2 +
+          (cN ℓ b e K' - j) + 2 * chiR ℓ K' * nN e K')) ∧
+      (∀ b ≤ 1, ∀ (e : ℕ → ℕ) (j : ℤ), j ≤ cN ℓ b e K' → expo ℓ b K' e j ≤ 0) ∧
+      (∀ b : ℕ, ∀ (e : ℕ → ℕ) (j : ℤ),
+        Valued.v ((LaurentPolynomial.C (constH (K := K) ℓ b K' e) *
+          nPoly (cN ℓ b e K') (nN e K')).coeff j) ≤
+          if 0 ≤ j ∧ j ≤ cN ℓ b e K' then WithZero.exp (expo ℓ b K' e j) else 0) ∧
+      Summable (ruleBt (K := K) (K' := K') ℓ W) ∧ Summable (ruleAt (K := K) (K' := K') ℓ W)) ∧
+    (∀ (r ρ : ℤ), 0 ≤ ρ → ρ ≤ ((K' + 2 : ℕ) : ℤ) + 1 →
+      (∀ κ : ℕ, Valued.v (frakT (K := K) (K' + 2) r ρ κ) ≤ WithZero.exp (-(κ : ℤ))) ∧
+      Summable (frakT (K := K) (K' + 2) r ρ) ∧
+      (∀ r' : ℕ, Summable (frakMt (K := K) (K' + 2) r' ρ)) ∧
+      (∀ W : LaurentPolynomial K⸨X⸩, Summable (frakNwt (K := K) (K' + 2) r ρ W))) ∧
+    (M29a K K' ℓ →
+      ruleB K' ℓ 1 = ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakN (K' + 2) 1 ρ ∧
+      ∀ r : ℕ, ruleB K' ℓ (psiV (((sU ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) r) =
+        ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakM (K' + 2) r ρ) ∧
+    (M29b K K' ℓ →
+      R3 K' ℓ = -sL * ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakM3 (K' + 2) 0 ρ ∧
+      ∀ n : ℕ, ruleA K' ℓ (phiV ((((sU : (K⸨X⸩)ˣ) ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) n) =
+        -sL * ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakM3 (K' + 2) n ρ) :=
+  ⟨fun W ↦ theorem141_a K' ℓ W, fun r ρ h0 h1 ↦ theorem141_b (K' + 2) r ρ h0 h1,
+    fun h29 ↦ ⟨(theorem141_c_B K' ℓ hℓ1 hℓ h29).1, (theorem141_c_B K' ℓ hℓ1 hℓ h29).2.1⟩,
+    fun h29 ↦ ⟨by
+        rw [R3, ← phiV_zero ((((sU : (K⸨X⸩)ˣ) ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩)]
+        exact theorem141_c_A h2 K' ℓ hℓ1 hℓ h29 0,
+      theorem141_c_A h2 K' ℓ hℓ1 hℓ h29⟩⟩
+
 end MockTheta.V152

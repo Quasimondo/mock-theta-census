@@ -585,8 +585,8 @@ converge, for every Laurent polynomial `w`.
 Scope: in `K((s))`, `Q = s²`, over any field `K`; for every integer `r` and `0 ≤ ρ ≤ k + 1` (the
 text has `1 ≤ r ≤ k + 1`, `1 ≤ ρ ≤ k`); the order of the term `κ` of `𝔑_{r,ρ}[w]` is bounded
 below by `κ/2` minus a constant of `w` (`v_frakNwt`). `𝔐³_ρ[w]` is covered in the form
-`Q^{−(k+1)/2}𝔑_{k+1,ρ}[w]` of Lemma P118 of v144; that lemma (the identification with the form
-`frakM3` of Theorem 148, whose convergence is `summable_frakM3t` there) is not formalised.
+`Q^{−(k+1)/2}𝔑_{k+1,ρ}[w]` of Lemma P118 of v144 (formalised as `lemmaP118` in
+`Corollary23.lean`; the form `frakM3` of Theorem 148 converges by `summable_frakM3t` there).
 
 [formalises: v145 Theorem 141 (b)] -/
 theorem theorem141_b (k : ℕ) (r ρ : ℤ) (h0 : 0 ≤ ρ) (h1 : ρ ≤ k + 1) :

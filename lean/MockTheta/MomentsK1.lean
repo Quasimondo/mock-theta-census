@@ -550,4 +550,20 @@ theorem lemmaP127_iii (i : ℕ) : HasSum (fun m ↦ qChoose (X ^ 2 : K⟦X⟧) m
     exact hm ⟨m - i, by simp only; omega⟩
   rw [qChoose_eq_zero_of_lt this]; ring
 
+/-- **Lemma P127** (v149): (i) `x_m = Q^m·Σ_{j≥0}(−1)ʲQ^{j(j+1)/2}e_{m,j}γ_{m+2j}`;
+(ii) `x_{m+2} = Q^{m+2}x_m + 2Q^{m+2}(Q)_mφ_m(1)`; (iii) `Σ_{m≥i}[m; i]Q^mφ_m(1) = Qⁱ`.
+
+Scope: as the three parts (`hasSum_xm`, `lemmaP127_ii`, `lemmaP127_iii`): in `K[[s]]`, `Q = s²`,
+over any field `K`, sums in the coefficientwise topology; that `x_m` has integer coefficients is
+not stated (as in (i)).
+
+[formalises: v149 Lemma P127] -/
+theorem lemmaP127 (m i : ℕ) :
+    HasSum (fun j : ℕ ↦ X ^ (2 * m) * ((-1) ^ j * X ^ (j * (j + 1)) * eC m j * γ (m + 2 * j)))
+      (xm m : K⟦X⟧) ∧
+    (xm (m + 2) : K⟦X⟧) =
+      X ^ (2 * (m + 2)) * xm m + 2 * X ^ (2 * (m + 2)) * (X ^ 2; X ^ 2)_m * φ1 m ∧
+    HasSum (fun m ↦ qChoose (X ^ 2 : K⟦X⟧) m i * X ^ (2 * m) * φ1 m) ((X : K⟦X⟧) ^ (2 * i)) :=
+  ⟨hasSum_xm m, lemmaP127_ii m, lemmaP127_iii i⟩
+
 end MockTheta.ZS
