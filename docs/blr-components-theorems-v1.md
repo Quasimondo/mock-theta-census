@@ -429,7 +429,8 @@ Generated from `lean/lean-status.json` (written by the Lean instance; status fro
 | Theorem 118 | v107 | Lean: proved ([file](../lean/MockTheta/Characters.lean#L732); [review](../docs/lean-review.md#v107-theorem-118)) |
 | Lemma P89 | v109 | Lean: proved ([file](../lean/MockTheta/LemmaP89.lean#L269); [review](../docs/lean-review.md#v109-lemma-p89)) |
 | Lemma P104 | v128 | Lean: in part (φ_α; ψ_m) ([file](../lean/MockTheta/LemmaP104.lean#L352); [review](../docs/lean-review.md#v128-lemma-p104)) |
-| Theorem 141 | v145 | Lean: in part (a; b) ([file](../lean/MockTheta/Theorem141.lean#L434); [review](../docs/lean-review.md#v145-theorem-141)) |
+| Lemma P117 | v143 | Lean: in part (1 ≤ r, s ≤ k), not yet reviewed ([file](../lean/MockTheta/Theorem141c.lean#L503)) |
+| Theorem 141 | v145 | Lean: in part (a; b; c, the rules of F₁ and B_α) ([file](../lean/MockTheta/Theorem141.lean#L434); [review](../docs/lean-review.md#v145-theorem-141)) |
 | Lemma P123 | v148 | Lean: in part (i; ii) ([file](../lean/MockTheta/LemmaP123.lean#L327); [review](../docs/lean-review.md#v148-lemma-p123)) |
 | Lemma P124 | v148 | Lean: in part (i, recurrence) ([file](../lean/MockTheta/MomentsK1.lean#L177); [review](../docs/lean-review.md#v148-lemma-p124)) |
 | Lemma P126 | v149 | Lean: in part (i; ii, N ≢ m mod 2; ii, j ≥ 0; ii, −m < j < 0; iii, j ≥ 0) ([file](../lean/MockTheta/MomentsK1.lean#L135); [review](../docs/lean-review.md#v149-lemma-p126)) |
