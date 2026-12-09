@@ -1579,6 +1579,24 @@
      "scope": "**Theorem 147** (v152). For `k ≥ 1`, `1 ≤ ℓ ≤ k` and `1 ≤ r ≤ k + 1` (`α = 2k + 3 − 2r`, `β = 2k + 1 − 2ℓ`, `e = r − ℓ − 1`): `Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] = −𝒩⁻_{(α,β)} + Σ_{i=0}^{e} Q^{i(e−i)}`."
     }
    ]
+  },
+  {
+   "id": "Lemma P144",
+   "v": 153,
+   "kind": "Lemma",
+   "label": "P144",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.lemmaP144",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP144.lean",
+     "line": 434,
+     "scope": "**Lemma P144** (v153). For `n ≥ 0`: `m_n(x′ = 1/Q) = Q^{n+1}γ_{n+1} − Qⁿγ_n`, and so `Σ_{i=−1}^{n} m_i(1/Q) = 1 + Q^{n+1}γ_{n+1}`, with `γ_r = Σ_{i<r} Q^{i(r−1−i)}`."
+    }
+   ]
   }
  ]
 }
