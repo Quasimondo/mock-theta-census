@@ -1,0 +1,20 @@
+{
+  "request": "S2 of docs/search-requests.md (9 Dec 2026): negative coefficients of the families of Bringmann-Lovejoy-Rolen",
+  "groups": {
+    "S2 BLR families": [
+      "On some special families of q-hypergeometric Maass forms",
+      "Torus knots and quantum modular forms",
+      "Bailey pairs and indefinite quadratic forms",
+      "Mock Maass theta functions",
+      "On a relation between certain q-hypergeometric series and Maass waveforms"
+    ]
+  },
+  "negative": [],
+  "keywords": {
+    "3": ["negative coefficients", "q -> 1/q", "q → 1/q", "q^{-1}", "outside the unit disc",
+          "outside the unit disk", "habiro", "sigma*", "σ*"],
+    "1": ["quantum modular", "maass", "bailey pair", "andrews-gordon", "torus knot"]
+  },
+  "collect": "both",
+  "since": 2017
+}

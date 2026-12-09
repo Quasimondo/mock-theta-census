@@ -20,6 +20,7 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   - "Quantum modular forms from real-quadratic double sums" (Bringmann, Nazaroglu)
 - **Keywords:** "sqrt(3)", "√3", "Q(sqrt 3)", "discriminant 12", "sigma(-q)", "σ(−q)", "sigma*", "Andrews-Dyson-Hickerson", "Hecke-type", "indefinite quadratic form", "real quadratic", "Hecke character".
 - **Also wanted:** whether Cohen 1988 and Corson et al. 2004 have open-access PDFs (the triage needs both in full).
+- *Status (local instance, 9 Dec 2026): queued; spec `psi_star/literature/specs/S1.json`. How requests are run and what they may contain: `psi_star/literature/requests.md`.*
 
 ### S2 (9 Dec 2026). Negative coefficients of the families of Bringmann–Lovejoy–Rolen (Corollary 63 of v200, Theorem 214 of v202)
 
@@ -32,6 +33,7 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   - "On a relation between certain q-hypergeometric series and Maass waveforms" (Krauel, Rolen, Woodbury)
 - **Keywords:** "negative coefficients", "q -> 1/q", "q^{-1}", "outside the unit disc", "Habiro", "quantum modular", "Maass", "Bailey pair", "Andrews-Gordon", "torus knot", "sigma*".
 - **Note.** The search of 6 Dec 2026 (`psi_star/literature/candidates-2026-12-06.md`) used the first anchor among others; a list restricted to its forward citations since 2017, with abstracts, is enough here.
+- *Status (local instance, 9 Dec 2026): queued; spec `psi_star/literature/specs/S2.json`. How requests are run and what they may contain: `psi_star/literature/requests.md`.*
 
 ### S3 (9 Dec 2026). Identities of Hecke type proved by power series alone (Theorems 212, 213 of v201)
 
@@ -44,6 +46,7 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   - "Bailey pairs and indefinite quadratic forms" (Lovejoy 2014)
   - "Continuous q-Hermite polynomials" / "q-Hermite polynomials and classical orthogonal polynomials" (Ismail, Stanton, Viennot; whichever resolves)
 - **Keywords:** "constant term", "q-Hermite", "moments", "Kronecker", "Hecke-type", "indefinite theta", "elementary proof", "formal power series", "recurrence".
+- *Status (local instance, 9 Dec 2026): queued; spec `psi_star/literature/specs/S3.json`. How requests are run and what they may contain: `psi_star/literature/requests.md`.*
 
 ## Done
 

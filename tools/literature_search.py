@@ -212,11 +212,12 @@ class S2:
         """A paper by Semantic Scholar id, `arXiv:...` id, or title."""
         if re.fullmatch(r"[0-9a-f]{40}", ident) or ident.lower().startswith("arxiv:"):
             pid = "ARXIV:" + ident[6:] if ident.lower().startswith("arxiv:") else ident
-            return self.call("GET", f"/graph/v1/paper/{pid}", params={"fields": FIELDS})
+            return self.call("GET", f"/graph/v1/paper/{pid}", params={"fields": FIELDS + ",openAccessPdf"})
         m = self.match(ident)
         if not m:
             return None
-        return self.call("GET", f"/graph/v1/paper/{m['paperId']}", params={"fields": FIELDS})
+        return self.call("GET", f"/graph/v1/paper/{m['paperId']}",
+                         params={"fields": FIELDS + ",openAccessPdf"})
 
     def references(self, pid, limit=1000):
         path_kind = "references"
@@ -272,6 +273,9 @@ def main():
                     help="raw results are stored here; with --rerank they are read back")
     ap.add_argument("--rerank", action="store_true",
                     help="no network: re-score and rewrite the list from the cache (after editing keywords or the threshold)")
+    ap.add_argument("--spec", default=None,
+                    help="JSON file of one request: groups (name -> anchor titles), negative, keywords "
+                         "(weight -> words), collect (both|cites|recs), since (year)")
     ap.add_argument("--search", action="append", default=[], help="keyword search (repeatable)")
     ap.add_argument("--lookup", action="append", default=[], help="one paper by title or id (repeatable)")
     ap.add_argument("--cites", action="append", default=[], help="papers citing this one (repeatable)")
@@ -282,6 +286,17 @@ def main():
     signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))  # killed: still log the summary
     if a.search or a.lookup or a.cites or a.refs:
         return requests_mode(a)
+    global GROUPS, NEGATIVE, KEYWORDS
+    a.collect, a.since = "both", None
+    if a.spec:
+        sp = json.load(open(a.spec, encoding="utf-8"))
+        GROUPS = sp["groups"]
+        NEGATIVE = sp.get("negative", [])
+        if "keywords" in sp:
+            KEYWORDS = {int(w): words for w, words in sp["keywords"].items()}
+        a.collect, a.since = sp.get("collect", "both"), sp.get("since")
+        print(f"spec {a.spec}: {sum(len(t) for t in GROUPS.values())} anchors, collect {a.collect}"
+              + (f", since {a.since}" if a.since else ""))
     if a.rerank:
         c = json.load(open(a.cache, encoding="utf-8"))
         anchors, neg, unresolved = c["anchors"], c["neg"], c["unresolved"]
@@ -318,12 +333,12 @@ def main():
         c["via"].add(via)
 
     print("recommendations ...")
-    for g in GROUPS:
+    for g in (GROUPS if a.collect in ("both", "recs") else []):
         pos = [pid for pid, (gg, _, _) in anchors.items() if gg == g]
         for p in s2.recommend(pos, neg):
             add(p, f"rec: {g}")
     print("forward citations ...")
-    for pid, (g, title, _) in anchors.items():
+    for pid, (g, title, _) in (anchors.items() if a.collect in ("both", "cites") else []):
         cites = s2.citations(pid)
         print(f"  {len(cites):4d} cite {title[:60]}")
         for p in cites:
@@ -337,11 +352,19 @@ def main():
 
 def write(a, anchors, neg, unresolved, cand):
     lib_ids, lib_titles = library_index(a.library)
-    rows, known = [], []
+    rows, known, early = [], [], 0
+    since = getattr(a, "since", None)
     for pid, c in cand.items():
         p = c["p"]
-        text = norm((p.get("title") or "") + " " + (p.get("abstract") or ""))
-        kw = sum(w for w, words in KEYWORDS.items() for k in words if norm(k) and norm(k) in text)
+        if since and (p.get("year") or 0) < since:
+            early += 1
+            continue
+        raw = ((p.get("title") or "") + " " + (p.get("abstract") or "")).lower()
+        text = norm(raw)
+        # a keyword hits if it occurs literally (so "√3", "σ(−q)" work) or, when its normal form
+        # keeps at least 4 characters, in the normalised text (not "3" or "q" alone)
+        hit = lambda k: k.lower() in raw or (len(norm(k)) >= 4 and norm(k) in text)
+        kw = sum(w for w, words in KEYWORDS.items() for k in words if hit(k))
         score = 2 * len(c["via"]) + kw
         arx = (p.get("externalIds") or {}).get("ArXiv")
         in_lib = (arx in lib_ids) or norm(p.get("title")) in {norm(t) for t in lib_titles}
@@ -362,6 +385,9 @@ def write(a, anchors, neg, unresolved, cand):
                 f"score = 2 × (number of anchors/groups it comes from) + keyword weight.\n\n")
         if unresolved:
             f.write("Unresolved titles: " + "; ".join(unresolved) + "\n\n")
+        if since:
+            f.write(f"Only papers from {since} on: {early} earlier candidates (or without a year) "
+                    f"are left out.\n\n")
         above = sum(1 for r in rows if r[0] >= a.min_score)
         below = len(rows) - above
         hist = {}
@@ -398,8 +424,10 @@ def requests_mode(a):
         link = f"arXiv:{arx}" if arx else (p.get("url") or "")
         mark = " **[in library]**" if (arx in lib_ids or norm(p.get("title")) in lib_norm) else ""
         ab = (p.get("abstract") or "").replace("\n", " ")
+        oa = (p.get("openAccessPdf") or {}).get("url")
+        oa = f"; open-access PDF: {oa}" if oa else ("; no open-access PDF known" if "openAccessPdf" in p else "")
         return (f"- **{p.get('title')}** — {au} ({p.get('year')}), {link}; cited by "
-                f"{p.get('citationCount')}{mark}\n"
+                f"{p.get('citationCount')}{mark}{oa}\n"
                 + (f"  - {ab[:400]}{'…' if len(ab) > 400 else ''}\n" if ab else ""))
 
     out = ["# Semantic Scholar requests\n"]

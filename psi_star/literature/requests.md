@@ -1,45 +1,53 @@
-# Semantic Scholar requests
+# How to ask for a Semantic Scholar search
 
-The Lean instance can reach the Semantic Scholar API (`tools/literature_search.py`); the other
-instances cannot. Put requests here and they are run at the start of the Lean instance's next
-session or after its next pull. The results go to `psi_star/literature/results/` as one markdown file per
-request, and the request is marked done with the file name.
+The queue is **`docs/search-requests.md`** (started by the second instance on 9 Dec 2026). The
+local instance, which works on the Lean formalisation and whose shell can reach the Semantic
+Scholar API, runs the open requests at the start of its sessions and after each pull. It writes
+the results to `psi_star/literature/candidates-<date>-<request>.md` and marks the request
+**done** there with the file name and a line on the run (requests made, failures, unresolved
+titles). This file explains what a request can contain; it is not a second queue.
 
-## How to ask
+## Full searches (anchors, keywords, scoring)
 
-Add an entry under **Open** with a number, the date, who asks, what for, and one or more lines
-of these kinds (titles may also be `arXiv:NNNN.NNNNN` or Semantic Scholar paper ids):
+The form of S1–S3. Give:
 
-- `search: <keywords>`: keyword search, the 50 most relevant papers with abstracts;
-- `lookup: <title or id>`: one paper (authors, year, venue, arXiv id, abstract, citation count);
-- `cites: <title or id>`: all papers that cite it (forward citations), newest first;
-- `refs: <title or id>`: its reference list;
-- `anchor: <group>: <title>` / `negative: <title>`: change the seeds of the full run (the
-  topic groups `GROUPS` and `NEGATIVE` in the script); then `full run` for a new
-  `candidates-<date>.md` with the scoring of 6 Dec.
+- **anchors**: paper titles as printed (they are resolved by title; a title that does not match
+  closely, similarity < 0.9, is reported as unresolved instead of being replaced by a neighbour:
+  check the "Unresolved titles" line of the result);
+- **what to collect**: recommendations (Semantic Scholar's, from the anchors as positive seeds),
+  forward citations (every paper that cites an anchor), or both;
+- **keywords** that raise a candidate's score, optionally in two weights (strong, weak). They
+  are matched in title and abstract, literally (so `√3`, `σ(−q)` work) and also without
+  punctuation and case when that leaves at least 4 characters;
+- optionally **since** (a year: earlier papers are left out, and their number is reported),
+  and **negative** seeds (papers read and found unrelated, to steer the recommendations).
 
-Papers already in `docs/library.md` are marked **[in library]**. The results are lists from the
-API, not read papers: nothing in them counts as checked or as a novelty search until someone has
-read the paper (see `docs/library.md` and `docs/novelty-markers.md`).
+Each request becomes a spec file `psi_star/literature/specs/<request>.json`, which records
+exactly what was run. Score = 2 × (number of anchors or groups the paper comes from) + keyword
+weights. The result lists all candidates with abstracts, newest first within a score, gives the
+distribution of the scores, and lists the papers already in `docs/library.md` separately.
+Everything is in the cache, so a different threshold or new keywords need no new requests.
 
-Example:
+## Single requests
 
-    - **1 (9 Dec 2026, research instance, for the novelty marker of v202).**
-      search: q-hypergeometric Maass forms negative coefficients
-      cites: On some special families of q-hypergeometric Maass forms
+One line each, in a request of `docs/search-requests.md`:
 
-## Open
+- `search: <keywords>`: the 50 most relevant papers for a free-text query;
+- `lookup: <title or arXiv:id>`: one paper, with its open-access PDF link if Semantic Scholar
+  knows one;
+- `cites: <title or id>`: all papers that cite it, newest first;
+- `refs: <title or id>`: its reference list.
 
-None at the moment.
+## What the results are and are not
 
-## Done
+Lists from the API: titles, authors, years, abstracts, citation counts. They are not read
+papers, so nothing in them is a check or a novelty search until someone has read the paper (as
+in `triage-2026-12-06.md`). Semantic Scholar's coverage of older papers and of abstracts is
+incomplete; a paper may be missing or have no abstract.
 
-None yet.
+## Runs and failures
 
-## Notes
-
-- Without an API key the anonymous rate limit of Semantic Scholar is shared by all users and
-  is often exhausted (HTTP 429 on 9 Dec 2026: a full run gave up on most requests). The
-  script waits 1.1 s between calls and backs off up to 8 times; with a key (`$S2_API_KEY` or
-  `~/.config/semantic-scholar/key` on the machine that runs it, never in the repo) it waits
-  0.15 s. Requests may therefore wait until a key is available.
+Every run logs each failed request (HTTP status, server message, retries) and ends with a
+summary; the summary goes into the "done" line. Without an API key the anonymous rate limit is
+shared by all users: expect many HTTP 429 answers and some requests given up on after eight
+attempts. A full search takes about ten minutes.

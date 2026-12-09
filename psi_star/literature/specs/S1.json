@@ -1,0 +1,23 @@
+{
+  "request": "S1 of docs/search-requests.md (9 Dec 2026): sigma(-q), sigma*(q^2) over a cone in Q(sqrt 3)",
+  "groups": {
+    "S1 real quadratic, sigma": [
+      "Partitions and indefinite quadratic forms",
+      "q-identities for Maass waveforms",
+      "Overpartitions and real quadratic fields",
+      "Characters and q-series in Q(sqrt(2))",
+      "Real quadratic double sums",
+      "Multiplicative q-hypergeometric series arising from real quadratic fields",
+      "New identities involving sums of the tails related to real quadratic fields",
+      "Quantum modular forms from real-quadratic double sums"
+    ]
+  },
+  "negative": [],
+  "keywords": {
+    "3": ["sqrt(3)", "√3", "q(sqrt 3)", "q(√3)", "discriminant 12", "discriminant 48",
+          "sigma(-q)", "σ(−q)", "σ(-q)", "sigma*", "σ*"],
+    "1": ["andrews-dyson-hickerson", "hecke-type", "indefinite quadratic form", "real quadratic",
+          "hecke character", "maass"]
+  },
+  "collect": "both"
+}
