@@ -1500,7 +1500,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Corollary 60 (proved, given P135, P136 of v151): with W₀ = −½𝒩⁻_{(2,1)}, W₋₁ = −½Q𝒩⁻_{(0,1)} of (4,3) and the recurrence, Σ_ρC𝔑_{r,ρ}[W] = −½Q^{(r−1)/2}𝒩⁻_{(2k+2−2r,β)} for every k. No observation.
 - Corollary 61 (proved): (H) ⟺ M78 at k = 1 ⟺ M79; each gives M78 for every k (with Corollary 21 of v144).
 - OPEN, the only step left for M78: (H1) σ(−Q) = Σ_{|8n|<|6ν+1|}(−1)^{ν+n}Q^{ν(3ν+1)/2−2n²}; (H2) σ*(Q²) = Σ_{|8n+2|<|6ν+1|}(−1)^{ν+n}Q^{ν(3ν+1)/2−n(2n+1)}. Literature (BLR Prop. 3.2, k = 1; checked numerically): σ*(−q) = 2Σ_{n≥1,−n≤ν<n}(−1)^{n+ν}q^{2n²−ν(3ν+1)/2}, the same form on the other side. Routes: Bailey pair; or ℤ[√3]: multiplication by 1+√3 (norm −2) maps the lattice (0,1) positive side to the lattice (2,1) negative side with the right exponents, but one linear map does not match the regions (slopes −1/3..5/9 against −1/2..1/2) and the lattice of (H2) is invariant under 97+56√3 only, not 7+4√3 (derivation).
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v199.py`; no gap).
 - Next free numbers: addendum v200, Theorem 210, Lemma P214, Observation M80, Corollary 62.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.

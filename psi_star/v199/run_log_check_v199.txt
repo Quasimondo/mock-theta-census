@@ -1,0 +1,7 @@
+ok   1. (P1), (P2) and (G4)_i = Delta_i + (Q^{i+1} - Q) Delta_{i-1} (i >= 1), symbolically
+ok   2. x~_m: the definition (constant term) equals the sum over j, m <= 13; Lemma P212, m <= 12 (below s^54)
+ok   3. Lemma P213, i <= 10 (below s^30, the order to which the sums over l are complete)
+ok   4. Theorem 209: y~_(k+2) = (Q^2 + Q^(k+2)) y~_k + 2 Q^(k+2), k <= 12 (below s^54)
+ok   5. Corollary 60: W from the two cone sums of (4, 3) and the recurrence; sum_rho C N_(r,rho)[W] = -1/2 Q^((r-1)/2) N^-, k <= 4, all l, r (40 identities), below about Q^26
+ok   6. (H1) = sigma(-Q), (H2) = sigma*(Q^2) in the explicit forms; sigma*(-q) = 2 sum_{n>=1, -n<=nu<n} ... (literature), below Q^100
+ALL OK

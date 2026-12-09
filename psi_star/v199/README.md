@@ -6,3 +6,5 @@ Script of `docs/addendum-v199.md` (the recurrence (R) of v198 for the constant t
 - `run_log.txt` — the complete output; ends with "all checks passed: True".
 
 Run: `python3 recur.py > run_log.txt`.
+
+- `check_v199.py` (Claude Opus, 9 Dec 2026): independent check; output in `run_log_check_v199.txt`.
