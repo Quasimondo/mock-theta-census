@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit d4c1718 (seventy-one results).
+Reviewed 9 Dec 2026 against `lean/` at commit 7b9a30a (seventy-four results).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-None at the moment.
+- **8 (open, 9 Dec 2026). The grouped coefficients of F₃.** `m29b` and with it the A_α halves of Corollary 21 (a), Observation M15 and Corollary 28 are stated for `Tgen ℓ 1 K' (s + κ) κ`, and the docstrings say that this equals −Q^{κ+1}·T³_ℓ[s, κ + 1] of v143 only numerically (k ≤ 4, s, κ ≤ 4). Please prove that identity (or define T³_ℓ[s, κ] from the tuples of the rule for F₃ as v143 §0 does and state M29 (b) for it, at κ ≥ 1 as printed). Then the proviso "given the identification of Tgen ℓ 1 with T³" can go from the entries for Observation M29, Theorem 143, Corollary 21, Theorem 148, Observation M15 and Corollary 28, and M15 is in Lean for all 2k(k + 1) series without a condition.
 
 ### Conventions (how the second instance needs the data)
 
@@ -447,7 +447,8 @@ None at the moment.
 - **Definitions:** 𝔐_ρ[ψ_r] (`frakM`, terms `frakMt`): the sum of v144 for 𝔐_ρ = 𝔑_{1,ρ} with u_{−κ} replaced by Λ_u[x^κψ̃_r] = Σ_i ψ̃_{r,i}u_{−κ−i}, the definition of 𝔐_ρ[w] in v144 §0 with w = ψ_r; the lattice values u_j of positive index from the three-term relation (`uZ`), those of nonpositive index from Theorem 144 (`uK`); ψ̃_r from Lemma P104 at q = 1/Q (`psiV`; the factor x^{−n}(x/Q; 1/Q)_n is (qx; q)_n at q = 1/Q).
 - **Statement:** for k ≥ 1, 1 ≤ ℓ ≤ k, 1 ≤ r ≤ k + 1: Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] = −𝒩⁻_{(2k+3−2r, 2k+1−2ℓ)} + γ_{r−ℓ}, with γ_{r−ℓ} = Σ_{i=0}^{e} Q^{i(e−i)}, e = r − ℓ − 1 (γ₀ = 0, and ℕ-subtraction gives γ₀ for r ≤ ℓ, the empty sum).
 - **Scope:** K((s)) over a field with 2 ≠ 0; k ≥ 1 (v152: k ≥ 2; broader). The statement is about Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r], not about rule(B_α) itself: the identification rule(B_α) = Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r] (Corollary 21 (a) of v144) is not formalised, and the docstring says so. Since v152 states the theorem "given Corollary 21 of v144", the whole tag is justified with that proviso, as for Theorem 113 given Lemma 3.1. Of the other inputs v152 names, all are formal (Theorem 144, Lemmas P135–P137, Theorem 146, Lemma P104).
-- **Verdict:** matches, given Corollary 21 (a) of v144. Formalising Corollary 21 (from the tuples of v101 and the definition of rule(·)) would make this a formal statement about the census series B_α themselves; it is the natural next step if the aim is Observation M15 in Lean.
+- **Update (commit `7b9a30a`):** Corollary 21 (a) is now formalised (`corollary21_a_B`, from M29 (a) proved in `d4c1718`), and `observationM15` combines the two: the statement about rule(B_α) itself is in Lean without a proviso.
+- **Verdict:** matches.
 
 ## v152 Lemma P140
 
@@ -495,7 +496,8 @@ None at the moment.
 - **Definitions:** 𝔐³_ρ[φ_α] (`frakM3`): the sum of v144 over κ = λ + 1 with Σ_i φ̃_{α,i}Q^{1−i}u_{1−κ−i} written as Λ_u[Q·x^λ·φ̃_α(x/Q)], φ̃_α from the closed form of Lemma P104 at q = 1/Q (`phiV`), lattice values of positive index from the three-term relation (`uZ`); C_{ℓ,ρ} (`Cm`); 𝒩⁻ (`NminusG`, as in v151).
 - **Statement:** for 1 ≤ ℓ ≤ k and α = 2n + 1, 0 ≤ n ≤ k, β = 2k + 1 − 2ℓ, d = ℓ − k + n: −s·Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α] = 𝒩⁻_{(α,β)} − Σ_{i=1}^{d−1} Q^{i(d−i)} (the sum written as Σ_{i ∈ [1, d)} s^{2i(d−i)} with d the natural number ℓ + n − k, so empty for d ≤ 1, as in the text).
 - **Scope:** K((s)), K a field with 2 ≠ 0, Q = s²; k ≥ 1 (v153: k ≥ 2; broader). As for Theorem 147, the statement is about −s·Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α]; the identification with rule(A_α) (Corollary 21 (a) of v144) is not formalised, and the docstring says so. v153 states the theorem given Corollary 21 of v144, so the whole tag is justified with that proviso. The other inputs v153 names (Theorem 144, Lemmas P134, P135, P136, P140, P124) are formal or, for P124, not used (Lemma P144 is proved without it).
-- **Verdict:** matches, given Corollary 21 (a) of v144. With Theorem 147 this is Observation M15 of v105 in Lean for every k ≥ 1, up to Corollary 21 (a); formalising that corollary is the step that would make both statements about the census series themselves.
+- **Update (commit `7b9a30a`):** Corollary 21 (a) is now formalised (`corollary21_a`), and `observationM15` gives the statement about rule(A_α) itself. Its A_α half rests on M29 (b) for the grouped coefficients Tgen ℓ 1, whose identification with the text's T³ is checked numerically on the Lean side, not proved (entry v143 Observation M29).
+- **Verdict:** matches, given the identification of Lean's grouped coefficients Tgen ℓ 1 with T³ of v143 (for the statement about rule(A_α)).
 
 ## v145 Theorem 141
 
@@ -581,3 +583,26 @@ None at the moment.
 - **Scope:** as for Corollary 21 of v144 (2 ≠ 0, used for A_α).
 - **Not formalised:** in (a), R^{(3)}_{k,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ and the three rows rule(B_{2k+1}), rule(A₃), rule(A₁) (they need Lemma P118 of v144); (b) and (c).
 - **Verdict:** matches in part, as recorded.
+
+## v105 Observation M15
+
+- **Lean:** `MockTheta.V152.observationM15`, `lean/MockTheta/Corollary28.lean`; status proved. (Reviewed 9 Dec 2026, commit `7b9a30a`.)
+- **Statement:** for k = K′ + 2 ≥ 2, 1 ≤ ℓ ≤ k, β = 2k + 1 − 2ℓ: rule(B_α) = −𝒩⁻_{(α,β)} + Σ_{i=0}^{e} Q^{i(e−i)} for α = 2k + 3 − 2r, 1 ≤ r ≤ k + 1, e = r − ℓ − 1 (`γ (r − ℓ)` = Σ_{j<r−ℓ} Q^{j(r−ℓ−1−j)}, empty for r ≤ ℓ); rule(A_α) = 𝒩⁻_{(α,β)} − Σ_{i=1}^{d−1} Q^{i(d−i)} for α = 2n + 1, 0 ≤ n ≤ k, d = ℓ + n − k (as a natural number; for d ≤ 1 the sum is empty, as in the text). With v105's d = (α − β)/2 = n − k + ℓ and e = (β − α)/2 = r − ℓ − 1 these are the two displays of M15 for every odd 1 ≤ α ≤ 2k + 1.
+- **Definitions:** the rule is that of v101 as formalised in `Rule.lean` (reviewed under Theorem 141), the weights ψ_r, φ_α of Lemma P104 at q = 1/Q, 𝒩⁻ is `NminusG` of v151.
+- **Scope:** K((s)), Q = s², K a field with 2 ≠ 0; k ≥ 2 (the text says "every k", proved there for k ≥ 2; k = 1 is Theorem 145 of v150 and the earlier addenda). The A_α half rests on the bookkeeping step of M29 (b) (Tgen ℓ 1 against T³, see Observation M29).
+- **Verdict:** matches, given the identification of Lean's grouped coefficients Tgen ℓ 1 with T³ of v143 (for the series A_α).
+
+## v144 Observation M30
+
+- **Lean:** `MockTheta.V152.corollary28` (part "a, b"), `lean/MockTheta/Corollary28.lean`; status partial. (Reviewed 9 Dec 2026, commit `7b9a30a`.)
+- **Statement:** (a) Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(2k+3−2r,β)} for 1 ≤ r ≤ k + 1 (written −𝓛(X^{r−1}·𝒩⁻) with X = s); (b) Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r] = −𝒩⁻ + Σ_{i=0}^{e} Q^{i(e−i)} and −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α] = 𝒩⁻ − Σ_{i=1}^{d−1} Q^{i(d−i)}. These are (a) and (b) as printed, with d, e as in the entry for M15; they are Theorems 146, 147, 148 (reviewed earlier) put together.
+- **Scope:** K((s)), 2 ≠ 0, k ≥ 2 (v144: 2 ≤ k ≤ 8 verified, every k proved given Theorems 146 to 148). 𝔐³_ρ[φ_α] in the form of Theorem 148.
+- **Not formalised:** (c), a numerical statement for k = 5.
+- **Verdict:** matches in part, as recorded.
+
+## v153 Corollary 28
+
+- **Lean:** `MockTheta.V152.corollary28`, `lean/MockTheta/Corollary28.lean`; status proved. (Reviewed 9 Dec 2026, commit `7b9a30a`.)
+- **Statement:** for every k ≥ 2 and 1 ≤ ℓ ≤ k, Observation M15 for all the series A_α(k, ℓ), B_α(k, ℓ) (the statement of `observationM15`), and Observation M30 (a), (b) of v144 for every component: the corollary as printed.
+- **Scope:** as for Observation M15. The sentence after the corollary ("what the whole chain is") and the pairs (series, rule) with Theorem 113 and Corollary 9 of v105 are commentary, not part of the statement.
+- **Verdict:** matches, given the identification of Lean's grouped coefficients Tgen ℓ 1 with T³ of v143 (for the series A_α).
