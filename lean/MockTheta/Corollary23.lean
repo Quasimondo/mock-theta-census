@@ -153,6 +153,85 @@ theorem frakN_k (h2 : (2 : K) ≠ 0) (k : ℕ) (ρ : ℤ) (hρ : 1 ≤ ρ ∧ ρ
     funext (frakT_k k · ρ hρ)] at hs
   rw [← hs.tsum_eq, tsum_mul_left, frakM3]
 
+lemma Pinv_zero' : (Pinv 0 : K⟦X⟧) = 1 := by
+  have h := poch_mul_Pinv (K := K) 0
+  rwa [qPochhammer_zero, one_mul] at h
+
+/-- The ratio form of Lemma P118 (v144):
+`X̃_κ(k + 1, ρ)/(Q)_κ = Q^{k+1−ρ−κ}·X̃_{κ−1}(1, k + 1 − ρ)/(Q)_{κ−1}` for `κ ≥ 1` (written `M + 1`)
+and `1 ≤ ρ ≤ k`. -/
+lemma Xt_top_ratio (k M : ℕ) (ρ : ℤ) (hρ : 1 ≤ ρ ∧ ρ ≤ k) :
+    Xt (K := K) k (M + 1) ((k : ℤ) + 1) ρ * 𝓛 (Pinv (M + 1)) =
+      ((sL : K⸨X⸩) ^ 2) ^ ((k : ℤ) + 1 - ρ - (M + 1 : ℕ)) * Xt k M 1 ((k : ℤ) + 1 - ρ) *
+        𝓛 (Pinv M) := by
+  rw [Xt_eq, Xt_eq, lemmaP118_X _ (inv_ne_zero sL_ne_zero) k M ρ hρ, ← Pinv_succ M]
+  set X0 := XX ((sL : K⸨X⸩)⁻¹ ^ 2) k M 1 ((k : ℤ) + 1 - ρ)
+  have hs : (sL : K⸨X⸩) ≠ 0 := sL_ne_zero
+  have f1 : ((sL : K⸨X⸩)⁻¹ ^ 2) ^ (ρ - k - 1) = sL ^ (2 * ((k : ℤ) + 1 - ρ)) := by
+    rw [sq_zpow, inv_zpow', show -(2 * (ρ - k - 1)) = 2 * ((k : ℤ) + 1 - ρ) by ring]
+  have f2 : ((sL : K⸨X⸩)⁻¹ ^ 2) ^ (M + 1) * sL ^ (2 * (M + 1)) = 1 := by
+    rw [← pow_mul, ← mul_pow, inv_mul_cancel₀ hs, one_pow]
+  have f3 : ((sL : K⸨X⸩) ^ 2) ^ ((k : ℤ) + 1 - ρ - (M + 1 : ℕ)) * sL ^ (2 * (M + 1)) =
+      sL ^ (2 * ((k : ℤ) + 1 - ρ)) := by
+    rw [sq_zpow, ← zpow_natCast sL (2 * (M + 1)), ← zpow_add₀ hs]; congr 1; push_cast; ring
+  rw [f1]
+  linear_combination ((1 - ((sL : K⸨X⸩)⁻¹ ^ 2) ^ (M + 1)) * (X0 * 𝓛 (Pinv (M + 1)))) * f3 +
+    (((sL : K⸨X⸩) ^ 2) ^ ((k : ℤ) + 1 - ρ - (M + 1 : ℕ)) * (X0 * 𝓛 (Pinv (M + 1)))) * f2
+
+/-- `𝔑_{1,1} = u₀` for `k = 1` (Lemma P118 of v144). -/
+lemma frakN_one_one (h2 : (2 : K) ≠ 0) : frakN (K := K) 1 1 1 = 𝓛 (uK 0) := by
+  have hs := (lemmaP137_i (K := K) h2 1 1 1 le_rfl (by norm_num)).1
+  have h0 : ∀ b ≠ 0, frakT (K := K) 1 1 1 b = 0 := fun b hb ↦ by
+    rw [frakT, Xt_eq, XX_one_one _ (inv_ne_zero sL_ne_zero), ite_eq_right hb]; simp
+  rw [hs.unique (hasSum_single 0 h0), frakT, Xt_eq, XX_one_one _ (inv_ne_zero sL_ne_zero),
+    Pinv_zero']
+  simp
+
+/-- `𝔑_{2,1} = Q^{−1/2}·u₋₁` for `k = 1` (Lemma P118 of v144). -/
+lemma frakN_two_one (h2 : (2 : K) ≠ 0) : frakN (K := K) 1 2 1 = (sL : K⸨X⸩)⁻¹ * 𝓛 (uK 1) := by
+  have h := frakN_top (K := K) h2 1 1 (by norm_num)
+  norm_num at h
+  rw [h, frakM3, tsum_eq_single 0 fun b hb ↦ by
+    rw [frakM3t, Xt_eq, show ((1 : ℕ) : ℤ) + 1 - 1 = 1 by norm_num,
+      XX_one_one _ (inv_ne_zero sL_ne_zero), ite_eq_right hb]; simp]
+  rw [frakM3t, Xt_eq, show ((1 : ℕ) : ℤ) + 1 - 1 = 1 by norm_num,
+    XX_one_one _ (inv_ne_zero sL_ne_zero), Lam_phiV_zero, Pinv_zero']
+  norm_num
+  have hs : (sL : K⸨X⸩) ≠ 0 := sL_ne_zero
+  field_simp
+
+/-- **Lemma P118** (v144). For `1 ≤ s ≤ k` and `L ≥ 1`:
+`X_L(k + 1, s) = −Q^{s−k−1}(1 − Q^L)·X_{L−1}(1, k + 1 − s)`, so
+`X̃_κ(k + 1, ρ)/(Q)_κ = Q^{k+1−ρ−κ}·X̃_{κ−1}(1, k + 1 − ρ)/(Q)_{κ−1}`; for `1 ≤ ρ ≤ k`,
+`𝔑_{k+1,ρ} = Q^{(k+1)/2}·𝔐³_ρ` and `𝔑_{k,ρ} = Q^{k/2}·𝔐³_ρ[1]`; and for `k = 1`:
+`X^{(1)}_L(1, 1) = δ_{L,0}`, `𝔑_{1,1} = u₀`, `𝔑_{2,1} = Q^{−1/2}u₋₁`.
+
+Scope: in `K((s))`, `Q = s²`, `K` a field with `2 ≠ 0` (convergence of the row sums); every `k`
+(the identity also over any field at `Q = t²`: `lemmaP118_X`); `L = M + 1`, `κ = M + 1`, no
+parity condition (for the other parity both sides are `0`). `X_L = Xq` at `Q`, `X̃ = Xt` at
+`1/Q`; `𝔑_{r,ρ} = frakN`, `𝔐³_ρ = frakM3 k 0 ρ`, `𝔐³_ρ[1] = frakM3 k 1 ρ`, `u_{−κ} = uK κ`.
+The closing remark (M30 (a) at `k = 1` reads `u₀ = −𝒩⁻_{(3,1)}`, `u₋₁ = −Q𝒩⁻_{(1,1)}`) is
+Theorem 146 (`theorem146`) at `k = 1` and is not restated.
+
+[formalises: v144 Lemma P118] -/
+theorem lemmaP118 (h2 : (2 : K) ≠ 0) (k : ℕ) :
+    (∀ (M : ℕ) (s : ℤ), 1 ≤ s ∧ s ≤ k →
+      Xq (K := K) k (M + 1) ((k : ℤ) + 1) s = -((sL : K⸨X⸩) ^ 2) ^ (s - k - 1) *
+        (1 - ((sL : K⸨X⸩) ^ 2) ^ (M + 1)) * Xq k M 1 ((k : ℤ) + 1 - s) ∧
+      Xt (K := K) k (M + 1) ((k : ℤ) + 1) s * 𝓛 (Pinv (M + 1)) =
+        ((sL : K⸨X⸩) ^ 2) ^ ((k : ℤ) + 1 - s - (M + 1 : ℕ)) * Xt k M 1 ((k : ℤ) + 1 - s) *
+          𝓛 (Pinv M)) ∧
+    (∀ ρ : ℤ, 1 ≤ ρ ∧ ρ ≤ k →
+      frakN (K := K) k ((k : ℤ) + 1) ρ = sL ^ ((k : ℤ) + 1) * frakM3 k 0 ρ ∧
+      frakN (K := K) k (k : ℤ) ρ = sL ^ (k : ℤ) * frakM3 k 1 ρ) ∧
+    (k = 1 → (∀ L : ℕ, Xq (K := K) 1 L 1 1 = if L = 0 then 1 else 0) ∧
+      frakN (K := K) 1 1 1 = 𝓛 (uK 0) ∧ frakN (K := K) 1 2 1 = (sL : K⸨X⸩)⁻¹ * 𝓛 (uK 1)) :=
+  ⟨fun M s hs ↦ ⟨by rw [Xq_eq, Xq_eq]; exact lemmaP118_X _ sL_ne_zero k M s hs,
+      Xt_top_ratio k M s hs⟩,
+    fun ρ hρ ↦ ⟨frakN_top h2 k ρ hρ, frakN_k h2 k ρ hρ⟩,
+    fun _ ↦ ⟨fun L ↦ by rw [Xq_eq]; exact XX_one_one _ sL_ne_zero L, frakN_one_one h2,
+      frakN_two_one h2⟩⟩
+
 /-- `R^{(3)}_{k,ℓ}` (v101 §1), `k = K' + 2`: the rule of `F₃(k, ℓ) = A₁(k, ℓ)` (v105), that is the
 rule of `A_α` with the weight `φ₁ = x`: `F₃ = Σ_{n≥1}(q)_{n−1}(−1)ⁿq^{n(n+1)/2}H_n(k, ℓ; 1; q)`, and
 `Σ_{n≥1} Q^{jn}Q^{−n²}(Q)_{n−1} := Q^{j−1}u_{j−1}`. -/
@@ -295,5 +374,44 @@ theorem corollary23_a_rows (h2 : (2 : K) ≠ 0) (K' ℓ : ℕ) (hℓ1 : 1 ≤ �
     have e : (sL : K⸨X⸩) ^ (-((K' + 2 : ℕ) : ℤ)) * sL ^ (((K' + 2 : ℕ) : ℤ) + 1) = sL := by
       rw [← zpow_add₀ hs, neg_add_cancel_left, zpow_one]
     linear_combination (-(𝓛 (Cm (K' + 2) ℓ ρ) * frakM3 (K' + 2) 0 ρ)) * e.symm
+
+/-- **Corollary 21 (b)** (v144): `rule(B_{2k+1}) = Σ_ρ C_{ℓ,ρ}·𝔑_{1,ρ}`,
+`rule(A₃) = −Q^{(1−k)/2}·Σ_ρ C_{ℓ,ρ}·𝔑_{k,ρ}`, `rule(A₁) = −Q^{−k/2}·Σ_ρ C_{ℓ,ρ}·𝔑_{k+1,ρ}`.
+
+Scope: as `corollary23_a_rows` (the same three rows): `K` a field with `2 ≠ 0`, `k = K' + 2`,
+`1 ≤ ℓ ≤ k`; the weights `ψ₁ = 1`, `φ₃ = 1`, `φ₁ = x` at `q = 1/Q`.
+
+[formalises: v144 Corollary 21 (b)] -/
+theorem corollary21_b (h2 : (2 : K) ≠ 0) (K' ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ K' + 2) :
+    ruleB K' ℓ (psiV (((sU ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) 1) =
+      ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakN (K' + 2) 1 ρ ∧
+    ruleA K' ℓ (phiV ((((sU : (K⸨X⸩)ˣ) ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) 1) =
+      -sL ^ (1 - ((K' + 2 : ℕ) : ℤ)) *
+        ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakN (K' + 2) ((K' + 2 : ℕ) : ℤ) ρ ∧
+    ruleA K' ℓ (phiV ((((sU : (K⸨X⸩)ˣ) ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) 0) =
+      -sL ^ (-((K' + 2 : ℕ) : ℤ)) * ∑ ρ ∈ Icc (1 : ℤ) (K' + 2),
+        𝓛 (Cm (K' + 2) ℓ ρ) * frakN (K' + 2) (((K' + 2 : ℕ) : ℤ) + 1) ρ :=
+  (corollary23_a_rows h2 K' ℓ hℓ1 hℓ).2
+
+/-- **Corollary 21** (v144), (a) and (b): `corollary21_a` and `corollary21_b`.
+
+Scope: as the two parts: in `K((s))`, `Q = s²`, `K` a field with `2 ≠ 0`, `k = K' + 2`,
+`1 ≤ ℓ ≤ k`, every `r` and `α = 2n + 1`.
+
+[formalises: v144 Corollary 21] -/
+theorem corollary21 (h2 : (2 : K) ≠ 0) (K' ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ K' + 2) :
+    ((∀ r : ℕ, ruleB K' ℓ (psiV (((sU ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) r) =
+      ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakM (K' + 2) r ρ) ∧
+    ∀ n : ℕ, ruleA K' ℓ (phiV ((((sU : (K⸨X⸩)ˣ) ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) n) =
+      -sL * ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakM3 (K' + 2) n ρ) ∧
+    (ruleB K' ℓ (psiV (((sU ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) 1) =
+      ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakN (K' + 2) 1 ρ ∧
+    ruleA K' ℓ (phiV ((((sU : (K⸨X⸩)ˣ) ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) 1) =
+      -sL ^ (1 - ((K' + 2 : ℕ) : ℤ)) *
+        ∑ ρ ∈ Icc (1 : ℤ) (K' + 2), 𝓛 (Cm (K' + 2) ℓ ρ) * frakN (K' + 2) ((K' + 2 : ℕ) : ℤ) ρ ∧
+    ruleA K' ℓ (phiV ((((sU : (K⸨X⸩)ˣ) ^ 2)⁻¹ : (K⸨X⸩)ˣ) : K⸨X⸩) 0) =
+      -sL ^ (-((K' + 2 : ℕ) : ℤ)) * ∑ ρ ∈ Icc (1 : ℤ) (K' + 2),
+        𝓛 (Cm (K' + 2) ℓ ρ) * frakN (K' + 2) (((K' + 2 : ℕ) : ℤ) + 1) ρ) :=
+  ⟨corollary21_a h2 K' ℓ hℓ1 hℓ, corollary21_b h2 K' ℓ hℓ1 hℓ⟩
 
 end MockTheta.V152

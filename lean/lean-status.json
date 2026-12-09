@@ -1158,7 +1158,7 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/Corollary23.lean",
-     "line": 230,
+     "line": 309,
      "scope": "**Observation M29 (b)** (v143), **Theorem 143 (b)** of v146 for `F₃`, in the text's form: `(−1)^{s+1}(Q)_s(Q)_{κ−1}·T³_ℓ[s, κ] = Σ_ρ Q^{E}·X_s(ℓ, ρ)·X̃_{κ−1}(1, k + 1 − ρ)` for `κ ≥ 1`, `E = (s² + κ² − 6κ + ℓ² + 2ℓ − 2ℓρ + 2(k − 1)ρ − k² + 1)/4`."
     },
     {
@@ -1184,11 +1184,28 @@
    "v": 144,
    "kind": "Corollary",
    "label": "21",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V152.corollary21_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary23.lean",
+     "line": 385,
+     "scope": "**Corollary 21 (b)** (v144): `rule(B_{2k+1}) = Σ_ρ C_{ℓ,ρ}·𝔑_{1,ρ}`, `rule(A₃) = −Q^{(1−k)/2}·Σ_ρ C_{ℓ,ρ}·𝔑_{k,ρ}`, `rule(A₁) = −Q^{−k/2}·Σ_ρ C_{ℓ,ρ}·𝔑_{k+1,ρ}`."
+    },
+    {
+     "name": "MockTheta.V152.corollary21",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary23.lean",
+     "line": 402,
+     "scope": "**Corollary 21** (v144), (a) and (b): `corollary21_a` and `corollary21_b`."
+    },
     {
      "name": "MockTheta.V152.corollary21_a",
      "part": "a",
@@ -1204,7 +1221,7 @@
    "v": 144,
    "kind": "Lemma",
    "label": "P118",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the identity for X_L of k+1 and s": "proved",
     "the row sum 𝔑_k+1,ρ": "proved",
@@ -1226,6 +1243,14 @@
      "file": "lean/MockTheta/Corollary23.lean",
      "line": 149,
      "scope": "**Lemma P118** (v144), the row `k`: `𝔑_{k,ρ} = Q^{k/2}·𝔐³_ρ[1]` for `1 ≤ ρ ≤ k`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP118",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary23.lean",
+     "line": 217,
+     "scope": "**Lemma P118** (v144). For `1 ≤ s ≤ k` and `L ≥ 1`: `X_L(k + 1, s) = −Q^{s−k−1}(1 − Q^L)·X_{L−1}(1, k + 1 − s)`, so `X̃_κ(k + 1, ρ)/(Q)_κ = Q^{k+1−ρ−κ}·X̃_{κ−1}(1, k + 1 − ρ)/(Q)_{κ−1}`; for `1 ≤ ρ ≤ k`, `𝔑_{k+1,ρ} = Q^{(k+1)/2}·𝔐³_ρ` and `𝔑_{k,ρ} = Q^{k/2}·𝔐³_ρ[1]`; and for `k = 1`: `X^{(1)}_L(1, 1) = δ_{L,0}`, `𝔑_{1,1} = u₀`, `𝔑_{2,1} = Q^{−1/2}u₋₁`."
     },
     {
      "name": "MockTheta.Paths.lemmaP118_X",
@@ -1320,7 +1345,7 @@
      "part": "a, R³_k,ℓ and the rows B_2k+1, A₃, A₁",
      "status": "proved",
      "file": "lean/MockTheta/Corollary23.lean",
-     "line": 269,
+     "line": 348,
      "scope": "**Corollary 23 (a)** (v146), the parts for `R^{(3)}_{k,ℓ}` and the rows `B_{2k+1}`, `A₃`, `A₁`: `R^{(3)}_{k,ℓ} = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ`, `rule(B_{2k+1}) = Σ_ρ C_{ℓ,ρ}·𝔑_{1,ρ}`, `rule(A₃) = −Q^{(1−k)/2}·Σ_ρ C_{ℓ,ρ}·𝔑_{k,ρ}` and `rule(A₁) = −Q^{−k/2}·Σ_ρ C_{ℓ,ρ}·𝔑_{k+1,ρ}`."
     },
     {
@@ -1409,7 +1434,7 @@
      "part": "b, F₃",
      "status": "proved",
      "file": "lean/MockTheta/Corollary23.lean",
-     "line": 230,
+     "line": 309,
      "scope": "**Observation M29 (b)** (v143), **Theorem 143 (b)** of v146 for `F₃`, in the text's form: `(−1)^{s+1}(Q)_s(Q)_{κ−1}·T³_ℓ[s, κ] = Σ_ρ Q^{E}·X_s(ℓ, ρ)·X̃_{κ−1}(1, k + 1 − ρ)` for `κ ≥ 1`, `E = (s² + κ² − 6κ + ℓ² + 2ℓ − 2ℓρ + 2(k − 1)ρ − k² + 1)/4`."
     },
     {

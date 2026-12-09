@@ -89,4 +89,13 @@ lemma XX_zero_top (q : F) (k : ℕ) (s : ℤ) (hs : 1 ≤ s ∧ s ≤ k) : XX q 
   · intro h; rcases le_or_gt 0 j with hj | hj <;> nlinarith
   · intro h; rcases le_or_gt 0 j with hj | hj <;> nlinarith
 
+/-- `X^{(1)}_L(1, 1) = δ_{L,0}` (Lemma P118 of v144, `k = 1`). -/
+lemma XX_one_one (t : F) (ht : t ≠ 0) (L : ℕ) :
+    XX (t ^ 2) 1 L 1 1 = if L = 0 then 1 else 0 := by
+  cases L with
+  | zero => rw [XX_zero_L _ 1 _ _ (by omega) (by omega)]; simp
+  | succ L =>
+    rw [XX_succ t ht, show ((1 : ℕ) : ℤ) - 1 = 0 by norm_num, XX_zero_r, sub_self, XX_zero_r]
+    simp
+
 end MockTheta.Paths
