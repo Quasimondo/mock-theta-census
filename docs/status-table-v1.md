@@ -210,7 +210,7 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 138 | v142 | proved, given | proved, given the Durfee rectangle identity, classical; §3 |  |  | — |
 | Theorem 139 | v142 | proved, given | proved, given the Macdonald identity of type C₄, literature (read); §4 |  |  | — |
 | Theorem 140 | v143 | proved, given | part (a) proved; part (b) proved, given Theorem 131 of v137, Theorem 132 of v138, Theorem 136 of v141 and Theorem 137 of v142; §3 | Theorem 131 (v137), Theorem 132 (v138), Theorem 136 (v141), Theorem 137 (v142) |  | — |
-| Theorem 141 | v145 | proved | proved; §1 |  |  | Lean: in part (a) ([file](../lean/MockTheta/Theorem141.lean#L434); [review](../docs/lean-review.md#v145-theorem-141)) |
+| Theorem 141 | v145 | proved | proved; §1 |  |  | Lean: in part (a; b) ([file](../lean/MockTheta/Theorem141.lean#L434); [review](../docs/lean-review.md#v145-theorem-141)) |
 | Theorem 142 | v145 | proved, given | k = 3; proved, given Theorem 125 of v125 and the Durfee rectangle identity, classical; §2 | Theorem 125 (v125) |  | — |
 | Theorem 143 | v146 | proved | proved; part (a) is in the literature in other coordinates, Foda and Welsh 1998; part (b) was not found there; §3 |  |  | — |
 | Theorem 144 | v149 | proved | proved; §4 |  |  | Lean: proved ([file](../lean/MockTheta/LemmaP130.lean#L565); [review](../docs/lean-review.md#v149-theorem-144)) |
@@ -1679,7 +1679,7 @@ Check: check note, `psi_star/v145/check_v144_145.py`. In the consolidated docume
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 141 | proved | proved; §1 |  |  | Lean: in part (a) ([file](../lean/MockTheta/Theorem141.lean#L434); [review](../docs/lean-review.md#v145-theorem-141)) |
+| Theorem 141 | proved | proved; §1 |  |  | Lean: in part (a; b) ([file](../lean/MockTheta/Theorem141.lean#L434); [review](../docs/lean-review.md#v145-theorem-141)) |
 | Theorem 142 | proved, given | k = 3; proved, given Theorem 125 of v125 and the Durfee rectangle identity, classical; §2 | Theorem 125 (v125) |  | — |
 | Lemma P119 | proved | proved |  |  | — |
 | Observation M31 | proved in part | verified below Q¹¹⁰ to Q¹⁵⁰; proved in part: by Theorem 151 of v157 the sums 𝔑_{r,ρ}[a], 𝔑_{r,ρ}[b] are the kernel coefficients ξ_{d₀} of v156 times single theta series, for every k; the size of the coefficients in (b), (c) has n… |  |  | — |
