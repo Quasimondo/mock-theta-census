@@ -1067,6 +1067,26 @@
    ]
   },
   {
+   "id": "Lemma P117",
+   "v": 143,
+   "kind": "Lemma",
+   "label": "P117",
+   "status": "partial",
+   "parts": {
+    "1 ≤ r, s ≤ k": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.lemmaP117",
+     "part": "1 ≤ r, s ≤ k",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem141c.lean",
+     "line": 503,
+     "scope": "**Lemma P117** (v143) for `1 ≤ r, s ≤ k`, in the form used in Theorem 141 (c): with `α_ρ(s) = (−1)ˢQ^{(s²+(ℓ−1)(ℓ+3−2ρ)+(ρ−1)²)/4}X_s(ℓ, ρ)/(Q)_s`, `Σ_s α_ρ(s) = C_{ℓ,ρ} = (−1)^{ℓ−ρ}Q^{((ℓ−ρ)²+ℓ−1)/2}N^{(k)}(ρ, 2ℓ)/(Q)∞`. This is the lemma for `(r, s) = (ℓ, ρ)` times `(−1)^{ℓ−ρ}Q^{((ℓ−ρ)²+2ℓ−2)/4}` (only `L ≡ ℓ − ρ mod 2` contributes)."
+    }
+   ]
+  },
+  {
    "id": "Theorem 141",
    "v": 145,
    "kind": "Theorem",
@@ -1074,7 +1094,8 @@
    "status": "partial",
    "parts": {
     "a": "proved",
-    "b": "proved"
+    "b": "proved",
+    "c, the rules of F₁ and B_α": "proved"
    },
    "decls": [
     {
@@ -1092,6 +1113,14 @@
      "file": "lean/MockTheta/Theorem141.lean",
      "line": 592,
      "scope": "**Theorem 141 (b)** (v145): the term `κ` of `𝔑_{r,ρ}` has order at least `κ/2` in `Q`, and the sums `𝔑_{r,ρ}`, `𝔐_ρ[w]` and `𝔑_{r,ρ}[w]` (so `𝔐³_ρ[w] = Q^{−(k+1)/2}𝔑_{k+1,ρ}[w]`) converge, for every Laurent polynomial `w`."
+    },
+    {
+     "name": "MockTheta.V152.theorem141_c_B",
+     "part": "c, the rules of F₁ and B_α",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem141c.lean",
+     "line": 518,
+     "scope": "**Theorem 141 (c)** (v145), for the rules of `F₁(k, ℓ)` and of `B_α`: if Observation M29 (a) holds for `k` and `ℓ`, then `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ` and `rule(B_α) = Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r]`; more generally the rule with any Laurent polynomial weight `w` is `Σ_ρ C_{ℓ,ρ}𝔐_ρ[w]`."
     }
    ]
   },
