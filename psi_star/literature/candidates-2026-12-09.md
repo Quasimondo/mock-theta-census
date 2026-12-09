@@ -1,0 +1,4904 @@
+# Literature candidates (Semantic Scholar)
+
+24 anchors, 4 negative seeds, 1774 candidates; score = 2 × (number of anchors/groups it comes from) + keyword weight.
+
+Unresolved titles: Quantum modular forms; Ramanujan's radial limits; Real quadratic double sums
+
+**Incomplete:** 3 request(s) given up after eight attempts (see the log): the searches for the three unresolved anchors, whose title match had returned another paper (Quantum Modular Forms and Resurgence; Ramanujan's Radial Limits and Mixed Mock Modular Bilateral q-Hypergeometric Series; Quantum modular forms from real-quadratic double sums). This run predates the automatic note; added by hand.
+
+**Cut at a limit** (more papers exist): recommendations for each of the three groups (limit 100).
+
+Earlier lists compared: candidates-2026-12-06, triage-2026-12-06; 460 of the new candidates are already in one of them (marked).
+
+New candidates: 1749, of them 1749 with score ≥ 2 (listed) and 0 below (not listed; `--rerank --min-score N` lists them from the cache without new requests). Already in the library: 25.
+
+Scores of the new candidates (score: count): 24: 1, 20: 2, 18: 7, 17: 6, 16: 3, 15: 6, 14: 9, 13: 17, 12: 12, 11: 23, 10: 19, 9: 33, 8: 56, 7: 57, 6: 60, 5: 211, 4: 118, 3: 107, 2: 1002
+
+## New (score ≥ 2)
+
+- **Quantum Modularity for a Closed Hyperbolic 3-Manifold** — Campbell Wheeler (2023), arXiv:2308.03265; score 24, cited by 8; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F; cites: The dilogarithm function.; cites: Vassiliev invariants and a strange identity relate; cites: Volumes of hyperbolic three-manifolds
+  - This paper proves quantum modularity of both functions from $\mathbb{Q}$ and $q$-series associated to the closed manifold obtained by $-\frac{1}{2}$ surgery on the figure-eight knot, $4_1(-1,2)$. In a sense, this is a companion to work of Garoufalidis-Zagier, where similar statements were studied in detail for some simple knots. It is shown that quantum modularity for closed manifolds provides a u…
+- **Quantum q-series identities** — Jeremy Lovejoy (2022), https://www.semanticscholar.org/paper/7be1651f163ef14223c2214f387c6326d4ce6d96; score 20, cited by 10; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+  - As analytic statements, classical $q$-series identities are equalities between power series for $|q|<1$. This paper concerns a different kind of identity, which we call a quantum $q$-series identity. By a quantum $q$-series identity we mean an identity which does not hold as an equality between power series inside the unit disk in the classical sense, but does hold on a dense subset of the boundar…
+- **MOCK THETA FUNCTIONS AND QUANTUM MODULAR FORMS** — Amanda Folsom, Ken Ono, Robert C. Rhoades (2013), https://www.semanticscholar.org/paper/19e3e5075ff51711a1083d581e3ac3eca19cc9c3; score 20, cited by 93; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - Abstract Ramanujan’s last letter to Hardy concerns the asymptotic properties of modular forms and his ‘mock theta functions’. For the mock theta function $f(q)$, Ramanujan claims that as $q$ approaches an even-order $2k$ root of unity, we have $$\begin{eqnarray*}f(q)- (- 1)^{k} (1- q)(1- {q}^{3} )(1- {q}^{5} )\cdots (1- 2q+ 2{q}^{4} - \cdots )= O(1).\end{eqnarray*}$$ We prove Ramanujan’s claim as …
+- **Real quadratic fields and finite quantum dilogarithms II: traces of quantum modular cocycles** — Stavros Garoufalidis, D. Radchenko, Campbell Wheeler (2026), arXiv:2611.12257; score 18, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: The Habiro ring of a number field; rec: fifth order mock theta, state integrals, quantum modularity
+  - We study traces of quantum modular cocycles at fixed points of hyperbolic elements $\gamma\in\operatorname{SL}_2(\mathbb{Z})$, formulate an algebraicity conjecture for these traces, and prove it for the cocycles associated to 1-dimensional state-integrals. In addition, we analyse a finite TQFT associated with $\gamma$ and conjecture that its invariants for 3-manifolds agree with the traces of thei…
+- **Modular resurgent structures** — Veronica Fantini, C. Rella (2024), arXiv:2404.11550; score 18, cited by 6; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: On some special families of $q$-hypergeometric Maa; cites: Resurgence of Chern–Simons Theory at the Trivial F; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+  - The theory of resurgence uniquely associates a factorially divergent formal power series with a collection of exponentially small non-perturbative corrections paired with a set of complex numbers known as Stokes constants. When the Borel plane displays a single infinite tower of singularities, the secondary resurgent series are trivial, and the Stokes constants are coefficients of an $L$-function,…
+- **Remarks on Nahm sums for symmetrizable matrices** — Yuma Mizuno (2023), arXiv:2305.02267; score 18, cited by 19
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Nahm sums are specific q-hypergeometric series associated with symmetric positive definite matrices. In this paper we study Nahm sums associated with symmetrizable matrices. We show that one direction of Nahm’s conjecture, which was proven by Calegari, Garoufalidis, and Zagier for the symmetric case, also holds for the symmetrizable case. This asserts that the modularity of a Nahm sum implies that…
+- **Eulerian series, zeta functions and the arithmetic of partitions** — Robert Schneider (2020), arXiv:2008.04243; score 18, cited by 23; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Renormalization and quantum modular forms, part I:; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - In this Ph.D. dissertation (2018, Emory University) we prove theorems at the intersection of the additive and multiplicative branches of number theory, bringing together ideas from partition theory, $q$-series, algebra, modular forms and analytic number theory. We present a natural multiplicative theory of integer partitions (which are usually considered in terms of addition), and explore new clas…
+- **On q-series identities for false theta series** — Chris Jennings-Shaffer, A. Milas (2020), arXiv:2001.11368; score 18, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.; cites: Torus knots and quantum modular forms
+  - We prove several infinite families of $q$-series identities for false theta functions and related series. These identities are motivated by considerations of characters of modules of vertex operator superalgebras and of quantum dilogarithms. We also obtain closely related modular identities of the Gollnitz-Gordon-Andrews type. As a byproduct of our identities, we establish several identities for t…
+- **Asymptotics of Nahm sums at roots of unity** — Stavros Garoufalidis, D. Zagier (2020), https://www.semanticscholar.org/paper/61210a7b634e76291e581655af5faee13ebc4cf7; score 18, cited by 1
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We give a formula for the radial asymptotics to all orders of the special q-hypergeometric series known as Nahm sums at complex roots of unity. This result is used in Calegari et al. (Bloch groups, algebraic K-theory, units and Nahm’s conjecture. arXiv:1712.04887, 2017) to prove Nahm’s conjecture relating the modularity of Nahm sums to the vanishing of a certain invariant in K-theory. The power se…
+- **Congruences for Taylor expansions of quantum modular forms** — P. Guerzhoy, Zachary A. Kent, Larry Rolen (2014), arXiv:1411.1047; score 18, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part II; cites: Torus knots and quantum modular forms; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+  - Recently, a beautiful paper of Andrews and Sellers has established linear congruences for the Fishburn numbers modulo an infinite set of primes. Since then, a number of authors have proven refined results, for example, extending all of these congruences to arbitrary powers of the primes involved. Here, we take a different perspective and explain the general theory of such congruences in the contex…
+- **Bailey pairs, Eichler integrals and unified Witten-Reshetikhin-Turaev invariants** — Jeremy Lovejoy, Robert Osburn, Matthias Storzer (2026), arXiv:2605.15740; score 17, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+  - In 1999, Lawrence and Zagier expressed the Witten-Reshetikhin-Turaev (WRT) invariant of the Poincar\'e homology sphere as the limiting value of the Eichler integral of a weight 3/2 modular form. Habiro's construction of the unified WRT invariant subsequently recast this result as an identity for a $q$-hypergeometric series at roots of unity. This motivated Hikami to prove analogous $q$-series iden…
+- **Peak positions of strongly unimodal sequences** — Kathrin Bringmann, Chris Jennings-Shaffer, Karl Mahlburg, Robert C. Rhoades (2018), arXiv:1806.03217; score 17, cited by 19; **already in candidates-2026-12-06**
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: q-Identities for Maass waveforms
+  - We study combinatorial and asymptotic properties of the rank of strongly unimodal sequences. We find a generating function for the rank enumeration function and give a new combinatorial interpretation of the ospt-function introduced by Andrews, Chan, and Kim. We conjecture that the enumeration function for the number of unimodal sequences of a fixed size and varying rank is log-concave, and we pro…
+- **Maass wave forms, quantum modular forms and Hecke operators** — Seewoo Lee (2018), arXiv:1804.10773; score 17, cited by 2; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part I:; cites: q-Identities for Maass waveforms
+  - We prove that Cohen’s Maass wave form and Li–Ngo–Rhoades’ Maass wave form are Hecke eigenforms with respect to certain Hecke operators. As a corollary, we find new identities of the pth coefficients of these Maass wave forms in terms of pth root of unity.
+- **Alternating “strange” functions** — Robert Schneider (2017), arXiv:1701.05126; score 17, cited by 2
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - We consider infinite series similar to the “strange” function F(q) of Kontsevich studied by Zagier, Bryson–Ono–Pitman–Rhoades, Bringmann–Folsom–Rhoades, Rolen–Schneider, and others in connection to quantum modular forms. Here we show that a class of “strange” alternating series that are well-defined almost nowhere in the complex plane can be added (using a modified definition of limits) to familia…
+- **The Mordell integral, quantum modular forms, and mock Jacobi forms** — Bobbie Chern, Robert C. Rhoades (2015), https://www.semanticscholar.org/paper/19c91d5a71d94e9bc8628b5736d31ade52621435; score 17, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Vassiliev invariants and a strange identity relate
+  - AbstractIt is explained how the Mordell integral ∫Reπiτx2−2πzxcosh(πx)dx  $$\int_{\mathbb R} \frac{e^{\pi i \tau x^{2} - 2\pi zx}}{\cosh(\pi x)} dx $$     unifies the mock theta functions, partial (or false) theta functions, and some of Zagier’s quantum modular forms. As an application, we exploit the connections between q-hypergeometric series and mock and partial theta functions to obtain finite…
+- **q-Terms, singularities and the extended Bloch group** — Stavros Garoufalidis (2007), arXiv:0708.0018; score 17, cited by 8
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Volumes of hyperbolic three-manifolds
+  - Our paper originated from a generalization of the Volume Conjecture to multisums of $q$-hypergeometric terms. This generalization was sketched by Kontsevich in a problem list in Aarhus University in 2006; \cite{Ko}. We introduce the notion of a $q$-hypergeometric term (in short, $q$-term). The latter is a product of ratios of $q$-factorials in linear forms in several variables. In the first part o…
+- **Bailey pairs and strange identities** — Jeremy Lovejoy (2022), arXiv:2203.14391; score 16, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate
+  - Zagier introduced the term"strange identity"to describe an asymptotic relation between a certain $q$-hypergeometric series and a partial theta function at roots of unity. We show that behind Zagier's strange identity lies a statement about Bailey pairs. Using the iterative machinery of Bailey pairs then leads to many families of multisum strange identities, including Hikami's generalization of Zag…
+- **The colored Jones polynomial and Kontsevich-Zagier series for double twist knots, II** — Jeremy Lovejoy, Robert Osburn (2019), arXiv:1903.05060; score 16, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+  - Let $K_{(m,p)}$ denote the family of double twist knots where $2m-1$ and $2p$ are non-zero integers denoting the number of half-twists in each region. Using a result of Takata, we prove a formula for the colored Jones polynomial of $K_{(-m,-p)}$ and $K_{(-m,p)}$. The latter case leads to new families of $q$-hypergeometric series generalizing the Kontsevich-Zagier series. We also use Bailey pairs a…
+- **A family of vector-valued quantum modular forms of depth two** — Joshua Males (2018), arXiv:1810.01341; score 16, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Torus knots and quantum modular forms; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - We introduce and investigate an infinite family of functions which are shown to have generalized quantum modular properties. We realize their “companions” in the lower half plane both as double Eichler integrals and as non-holomorphic theta functions with coefficients given by double error functions. Further, we view these Eichler integrals in a modular setting as parts of certain weight two indef…
+- **Bloch torsion and modular combinations of Nahm sums** — Xue-Jun Guo (2026), arXiv:2610.15587; score 15, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We construct a positive-definite symmetric integral $12\times12$ matrix $A$ such that, for every solution $Q$ of Nahm's equations $1-Q=Q^A$ with $Q_i\ne0,1$ for all $i$, the associated element $\sum_i[Q_i]$ is torsion in the Bloch group of $\mathbb{Q}(Q_1,\ldots,Q_{12})$. However, the Nahm sum $F_{A,B,C}(\tau)$ is nonmodular for every $B\in\mathbb{Q}^{12}$ and $C\in\mathbb{Q}$. Thus the torsion co…
+- **A uniform degree bound for modular rank-two Nahm sums** — Cetin Hakimoglu-Brown (2026), arXiv:2610.02743; score 15, cited by 0
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Let $F$ be a rank-two symmetrizable Nahm sum, with any symmetrizer $\operatorname{diag}(d_1,d_2)$, a positive-definite rational matrix and rational shifts, and let $K$ be the field generated by its Nahm point; write $m=d_2/d_1$. We prove that if $q^cF$ is modular, then $[K:\mathbb{Q}]\le 24$. Modularity forces the higher coefficients of the logarithmic radial asymptotic expansion to vanish; we stu…
+- **Periodic $Y$-Systems and Nahm Sums: The Rank 2 Case** — Yuma Mizuno (2023), arXiv:2301.13239; score 15, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Knots, Perturbative Series and Quantum Modularity; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We classify periodic $Y$-systems of rank 2 satisfying the symplectic property. We find that there are six such $Y$-systems. In all cases, the periodicity follows from the existence of two reddening sequences associated with the time evolution of the $Y$-systems in positive and negative directions, which gives rise to quantum dilogarithm identities associated with Donaldson-Thomas invariants. We al…
+- **Asymptotics of parity biases for partitions into distinct parts via Nahm sums** — Kathrin Bringmann, Siu-Hang Man, Larry Rolen, Matthias Storzer (2023), arXiv:2305.02928; score 15, cited by 6
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - For a random partition, one of the most basic questions is: what can one expect about the parts that arise? For example, what is the distribution of the parts of random partitions modulo N$N$ ? As most partitions contain a 1, and indeed many 1s arise as parts of a random partition, it is natural to expect a skew toward 1(modN)$1\ (\mathrm{mod} \, N)$ . This is indeed the case. For instance, Kim, K…
+- **Integer partitions, probabilities and quantum modular forms** — Hieu T. Ngo, Robert C. Rhoades (2017), https://www.semanticscholar.org/paper/88498bc93bdcefacb04c3a4d02a575e21bc454b8; score 15, cited by 41; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part I:; cites: Renormalization and quantum modular forms, part II; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+  - What is the probability that the smallest part of a random integer partition of N is odd? What is the expected value of the smallest part of a random integer partition of N? It is straightforward to see that the answers to these questions are both 1, to leading order. This paper shows that the precise asymptotic expansion of each answer is dictated by special values of an arithmetic L-function. Al…
+- **HARMONIC MAASS FORMS , MOCK MODULAR FORMS , AND QUANTUM MODULAR FORMS** — Ken Ono (2012), https://www.semanticscholar.org/paper/40efdaf8777634c2cb315b2318d77c26f33a0043; score 15, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+- **Arborescent links and modular tails** — Robert Osburn, Matthias Storzer (2025), arXiv:2504.18060; score 14, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Knots, Perturbative Series and Quantum Modularity; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We prove an explicit formula for the tail of the colored Jones polynomial for a class of arborescent links in terms of a product of theta functions and/or false theta functions. We also provide numerical evidence toward a conjectural classification of the modularity of tails of the colored Jones polynomial for alternating knots.
+- **Some New Modular Rank Four Nahm Sums as Lift-dual of Rank Three Examples** — Zhineng Cao, Liu-Quan Wang (2025), arXiv:2508.12468; score 14, cited by 6
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We find nine new sets of rank four Nahm sums associated with nine different numeric matrices which are likely to be modular. They are discovered by applying the lift-dual operation to some modular rank three Nahm sums in the works of Zagier and the authors. We prove the modularity of four sets of these Nahm sums by establishing Rogers--Ramanujan type identities which express them as modular infini…
+- **Proofs of Mizuno's conjectures on rank three Nahm sums of index (1,2,2)** — Bo-Yi Wang, Liu-Quan Wang (2024), arXiv:2407.21725; score 14, cited by 12
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Mizuno provided 15 examples of generalized rank three Nahm sums with symmetrizer $\mathrm{diag}(1,2,2)$ which are conjecturally modular. Using the theory of Bailey pairs and some $q$-series techniques, we establish a number of triple sum Rogers--Ramanujan type identities. These identities confirm the modularity of all of Mizuno's examples except that two Nahm sums are sums of modular forms of weig…
+- **Mizuno's rank three Nahm sums I: identities of index $(1,1,2)$** — Bo-Yi Wang, Liu-Quan Wang (2024), arXiv:2402.06253; score 14, cited by 3
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Mizuno provided 19 examples of generalized rank three Nahm sums with symmetrizer $\mathrm{diag}(1,1,2)$ which are conjecturally modular. We confirm their modularity by establishing Rogers--Ramanujan type identities of index $(1,1,2)$ for these examples. We first reduce these Nahm sums to some double sums or single sums, and then we use known results or apply the theory of Bailey pairs to prove the…
+- **From 3-dimensional skein theory to functions near <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mml:mi>ℚ</mml:mi></mml:math>** — Stavros Garoufalidis, T. Lê (2023), arXiv:2307.09135; score 14, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Knots, Perturbative Series and Quantum Modularity; cites: The Habiro ring of a number field; cites: The dilogarithm function.
+  - Motivated by the Quantum Modularity Conjecture and its arithmetic aspects related to the Habiro ring of a number field, we define a map from the Kauffman bracket skein module of an integer homology 3-sphere to the Habiro ring, and use Witten’s conjecture (now a theorem) to show that the image is an effectively computable module of finite rank that can be used to phrase the quantum modularity conje…
+- **Resurgence, Habiro elements and strange identities** — Samuel C. Crew, Veronica Fantini, Ankush Goswami, Robert Osburn (2023), arXiv:2304.07001; score 14, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F; cites: Vassiliev invariants and a strange identity relate
+  - We prove resurgence properties for the Borel transform of a formal power series associated to elements in the Habiro ring that come from radial limits of partial theta series via strange identities. As an application, we prove a conjecture in quantum topology due to Costin and Garoufalidis for two families of torus knots.
+- **A general formula for Hecke-type false theta functions** — Eric T. Mortenson (2022), arXiv:2212.13236; score 14, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+  - <p>In recent work where Matsusaka generalized the relationship between Habiro-type series and false theta functions after Hikami, he decomposed five families of Hecke-type double-sums of the form <disp-formula content-type="math/mathml"> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" alttext="left-parenthesis sigma-summation Underscript r comma s greater-than-or-equal-to 0 Endscripts min…
+- **Odd-balanced unimodal sequences and related functions: parity, mock modularity and quantum modularity** — Byungchan Kim, Subong Lim, Jeremy Lovejoy (2016), https://www.semanticscholar.org/paper/6145463e469d46bcde50b22a1aa6b5233ad587e4; score 14, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+- **Resurgence of the Kontsevich-Zagier power series** — O. Costin, Stavros Garoufalidis (2006), arXiv:math/0609619; score 14, cited by 27
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+  - The paper is concerned with the Kontsevich-Zagier formal power series $$ f(q)=\sum_{n=0}^\infty (1-q)... (1-q^n) $$ and its analytic properties. To begin with, we give an explicit formula for the Borel transform of the associated formal power series $F(x)=e^{-1/(24x)}f(e^{-1/x})$ from which its analytic continuation, its singularities and their structure can be manifestly determined. This gives ri…
+- **A lift of Baxter's cyclic summation identity with applications to quantum topology** — Calvin McPhail-Snyder (2026), arXiv:2611.16987; score 13, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: The dilogarithm function.; rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - While studying the chiral Potts model Baxter discovered a cyclic analogue of Ramanujan's ${}_1\psi_{1}$ summation identity. This identity was subsequently interpreted by Faddeev and Kashaev as a pentagon relation for the quantum dilogarithm function, a key ingredient in cyclic quantizations of Teichm\"uller theory. Existing forms of the identity involve multivalued functions so one must either acc…
+- **Restricted Overpartitions and concave compositions: their modularity and asymptotics** — Koustav Banerjee, Kathrin Bringmann, Atul Dixit (2026), arXiv:2601.03998; score 13, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper we study restricted overpartitions and concave compositions. In several cases the resulting generating functions involve simultaneously modular forms, mock theta functions, mock Maass theta functions, and false theta functions, illustrating the appearance of mixed modular structures in restricted partition problems. Moreover, we obtain their asymptotic main terms. We also study relat…
+- **Dynkin diagrams, generalized Nahm sums and 2d CFTs** — Kai-Wen Sun, Hao-Wu Wang (2026), arXiv:2604.00847; score 13, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Knots, Perturbative Series and Quantum Modularity; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - A folklore conjecture states that the Nahm sum associated with a pair of Dynkin diagrams of type $ADET$ is a modular function. In this paper, we extend this conjecture to Dynkin diagrams of type $ABCDEFGT$ in the context of generalized Nahm sums. The modular Nahm sums are closely related to the characters of 2d rational conformal field theories. In this work, we identify many specific generalized …
+- **Machine-Guided Recurrence Boundary Theory for Nahm Sums** — Ankush Goswami (2026), arXiv:2608.08347; score 13, cited by 0
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We develop a proof-carrying recurrence--boundary method for affine families of positive-definite Nahm sums. A universal coordinate-contiguous relation provides exact algebraic cells for finite certificates; a tropical face-limit theorem identifies parameter directions along which a higher-rank Nahm sum degenerates to a lower-rank theta or theta--hypergeometric boundary value; and a recurrence--bou…
+- **Bailey pairs and quantum q-series identities. I. The classical identities** — Jehanne Dousse, Jeremy Lovejoy (2025), arXiv:2509.21230; score 13, cited by 1; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Unimodal sequences and quantum and mock modular fo; cites: q-Identities for Maass waveforms
+  - We use Bailey pairs to prove q-series identities at roots of unity due to Cohen and Bryson–Ono–Pitman–Rhoades. The proofs use Bailey pairs with quadratic forms developed in the study of mock theta functions. In addition to the standard Bailey lemma, we require some changes-of-base established by Bressoud–Ismail–Stanton. We then embed the identities in infinite families using the Bailey chain.
+- **Proofs of Two Conjectural Identities on Partial Nahm Sums** — Changsong Shi, Liu-Quan Wang (2025), arXiv:2507.20270; score 13, cited by 1
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Recently, Wang and Zeng investigated modularity of partial Nahm sums and discovered 14 modular families of such sums. They confirmed modularity for 13 families and proposed a conjecture consisting of two Rogers--Ramanujan type identities for the remaining family. We prove these conjectural identities in two steps. First, employing a transformation formula involving two Bailey pairs, we transform t…
+- **Unimodal sequences and mixed false theta functions** — Kevin Allen, Robert Osburn (2024), arXiv:2408.09789; score 13, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Unimodal sequences and quantum and mock modular fo
+  - We consider two-parameter generalizations of Hecke-Appell type expansions for the generating functions of unimodal and special unimodal sequences. We then determine their explicit representations which involve mixed false theta functions. These results complement recent striking work of Mortenson and Zwegers on the mixed mock modularity of the generalized $U$-function due to Hikami and Lovejoy. As…
+- **Periodic partial theta functions and q-hypergeometric knot multisums as quantum Jacobi forms** — Amanda Folsom (2023), https://www.semanticscholar.org/paper/9c6629b80fb2dd375abe4fff904a9e260ec0b458; score 13, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Torus knots and quantum modular forms
+  - . We prove that general two-variable partial theta functions with periodic coefficients are quantum Jacobi forms, and establish their explicit transformation and analytic properties. As applications, we also prove that seven infinite families of q -hypergeometric multisums and related partial theta functions of interest arising from certain knot colored Jones polynomials, Kashaev invariants for to…
+- **The mixed mock modularity of certain duals of generalized quantum modular forms of Hikami and Lovejoy** — Eric T. Mortenson, S. Zwegers (2022), arXiv:2207.02591; score 13, cited by 12; **already in candidates-2026-12-06**
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Torus knots and quantum modular forms; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - We express a family of Hecke--Appell-type sums of Hikami and Lovejoy in terms of mixed mock modular forms; in particular, we express the sums in terms of Appell functions and theta functions. Hikami and Lovejoy's family of Hecke--Appell-type sums was obtained by considering certain duals of generalized quantum modular forms.
+- **Resurgence in complex Chern-Simons theory at generic levels** — Zhi-Hao Duan, Jie Gu (2022), arXiv:2208.14188; score 13, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F; cites: Volumes of hyperbolic three-manifolds
+  - In this note we study the resurgent structure of sl (2 , ℂ) Chern-Simons state integral model on knot complements S ^3\ 4 _1 , S ^3\ 5 _2 with generic discrete level k ≥ 1 and with small boundary holonomy deformation. The coefficients of the saddle point expansions are in the trace field of the knot extended by the holonomy parameter. Despite increasing complication of the asymptotic series as the…
+- **Asymptotics and sign patterns for coefficients in expansions of Habiro elements** — Ankush Goswami, Abhas Jha, Byungchan Kim, Robert Osburn (2022), arXiv:2204.02628; score 13, cited by 3
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+  - We prove asymptotics and study sign patterns for coefficients in expansions of elements in the Habiro ring which satisfy a strange identity. As an application, we prove asymptotics and discuss positivity for the generalized Fishburn numbers which arise from the Kontsevich–Zagier series associated to the colored Jones polynomial for a family of torus knots. This extends Zagier’s result on asymptoti…
+- **Higher depth mock theta functions and q-hypergeometric series** — Joshua Males, Andreas Mono, Larry Rolen (2021), arXiv:2101.04991; score 13, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: Partial theta functions and mock modular forms as ; cites: The dilogarithm function.
+  - Abstract In the theory of harmonic Maaß forms and mock modular forms, mock theta functions are distinguished examples which arose from q-hypergeometric examples of Ramanujan. Recently, there has been a body of work on higher depth mock modular forms. Here, we introduce distinguished examples of these forms, which we call higher depth mock theta functions, and develop q-hypergeometric expressions f…
+- **Asymptotics and Ramanujan's mock theta functions: then and now** — Amanda Folsom (2019), https://www.semanticscholar.org/paper/2b267dad0bff69c0bb365c18016e891e2bfcb8ac; score 13, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Unimodal sequences and quantum and mock modular fo
+  - This article is in commemoration of Ramanujan's election as Fellow of The Royal Society 100 years ago, as celebrated at the October 2018 scientific meeting at the Royal Society in London. Ramanujan's last letter to Hardy, written shortly after his election, surrounds his mock theta functions. While these functions have been of great importance and interest in the decades following Ramanujan's deat…
+- **“Strange” combinatorial quantum modular forms** — Amanda Folsom, Caleb Ki, Yen Nhi Truong Vu, Bo-Wen Yang (2017), https://www.semanticscholar.org/paper/1989fddcb6c6687fa136ecd4602af0448f31951c; score 13, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+- **Small Values of Coefficients of a Half Lerch Sum** — Xin-Hua Xiong (2016), arXiv:1605.09508; score 13, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: MOCK MAASS THETA FUNCTIONS; cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Andrews, Dyson and Hickerson proved many interesting properties of coefficients for a Ramanujan's $q$-hypergeometric series by relating it to real quadratic field $\Q(\sqrt{6})$ and using the arithmetic of $\Q(\sqrt{6})$, hence solved a conjecture of Andrews on the distributions of its Fourier coefficients. Motivated by Andrews's conjecture, we discuss an interesting $q$-hypergeometric series whic…
+- **Jacobi’s triple product, mock theta functions, unimodal sequences and the q-bracket** — Robert Schneider (2016), arXiv:1608.07842; score 13, cited by 7; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Renormalization and quantum modular forms, part I:; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo
+  - In Ramanujan’s final letter to Hardy, he listed examples of a strange new class of infinite series he called “mock theta functions”. It turns out all of these examples are essentially specializations of a so-called universal mock theta function [Formula: see text] of Gordon–McIntosh. Here we show that [Formula: see text] arises naturally from the reciprocal of the classical Jacobi triple product—a…
+- **New representations for $\sigma(q)$ via reciprocity theorems** — Koustav Banerjee, Atul Dixit (2016), arXiv:1607.05651; score 13, cited by 2; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: On a relation between certain $q$-hypergeometric s; cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part I:; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+  - Two new representations for Ramanujan's function $\sigma(q)$ are obtained. The proof of the first one uses the three-variable reciprocity theorem due to Soon-Yi Kang and a transformation due to R.P. Agarwal while that of the second uses the four-variable reciprocity theorem due to George Andrews and a generalization of a recent transformation of Andrews, Schultz, Yee and the second author. The adv…
+- **Radial Limits and Euler Exponents of a False Theta Series with Character Modulo 8** — K. S. Raghava (2026), arXiv:2609.18956; score 12, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - Let $T_k=k(k+1)/2$ and let $N_n(q)$ be the series with terms $(-1)^{T_k}(2k+1)^{2n+1}q^{T_k}$ for $k\ge 0$. We study the false theta function $D=N_0$ and the moment quotients $N_n/D$. We prove an exact transformation formula for twists of even order. It expresses each moment as a convergent series of derivatives of the Dawson integral, with the dual twist and its phase determined by a quadratic Ga…
+- **Modular Nahm Sums for the Inverse Cartan Matrix of Type $D_r$** — Liu-Quan Wang, Shang-Wen Wang (2026), arXiv:2607.08606; score 12, cited by 0
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - For $r\geq 3$ we denote by $\mathcal{C}(D_r)$ the Cartan matrix of type $D_r$. Recently, Sun and Wang conjectured a Rogers--Ramanujan type identity for the Nahm sum associated with $\mathcal{C}(D_r)^{-1}$ and the zero vector. They further conjecture that there exist $r-1$ companion modular Nahm sums associated with nonzero vectors. We partially prove this conjecture by constructing $\lfloor (r+4)/…
+- **Hikami's observations on unified WRT invariants and false theta functions** — T. Matsusaka (2022), arXiv:2212.06337; score 12, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+  - The object of this article is a family of $q$-series originating from Habiro's work on the Witten-Reshetikhin-Turaev invariants. The $q$-series usually make sense only when $q$ is a root of unity, but for some instances, it also determines a holomorphic function on the open unit disc. Such an example is Habiro's unified WRT invariant $H(q)$ for the Poincar\'{e} homology sphere. In 2007, Hikami obs…
+- **Witten-Reshetikhin-Turaev invariants and indefinite false theta functions for plumbing indefinite H-graphs** — Yuya Murakami (2022), arXiv:2212.09972; score 12, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Partitions and indefinite quadratic forms; cites: Quantum modular forms from real-quadratic double s; cites: Torus knots and quantum modular forms
+  - Gukov--Pei--Putrov--Vafa conjectured the existence of $ q $-series whose radial limits are Witten--Reshetikhin--Turaev invariants and called them homological blocks. For weakly negative definite plumbed 3-manifolds, Gukov--Pei--Putrov--Vafa and Gukov-Manolescu constructed homological blocks. In this paper, we construct indefinite false theta functions which are candidates of homological blocks for…
+- **Resurgence and Partial Theta Series** — Li Han, Yong Li, D. Sauzin, Shan-Zhong Sun (2021), arXiv:2112.15223; score 12, cited by 7
+  - via: cites: The dilogarithm function.; cites: Vassiliev invariants and a strange identity relate
+  - We consider partial theta series associated with periodic sequences of coefficients, namely, \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\Theta(\tau):= \sum_{n>0} n^\nu f(n) e^{i\pi n^2\tau/M}$$\end{document}, wher…
+- **Maass wave forms, quantum modular forms and Hecke operators** — Seewoo Lee (2018), https://www.semanticscholar.org/paper/a996ab2e10011b2553e13367f9b88e2c81301947; score 12, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part I:
+- **Negative index Jacobi forms and quantum modular forms** — Kathrin Bringmann, T. Creutzig, Larry Rolen (2014), arXiv:1401.7189; score 12, cited by 43; **already in candidates-2026-12-06**
+  - via: cites: Renormalization and quantum modular forms, part II; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - In this paper, we consider the Fourier coefficients of a special class of meromorphic Jacobi forms of negative index considered by Kac and Wakimoto. Much recent work has been done on such coefficients in the case of Jacobi forms of positive index, but almost nothing is known for Jacobi forms of negative index. In this paper we show, from two different perspectives, that their Fourier coefficients …
+- **Dissections of a "strange" function** — S. Ahlgren, Byungchan Kim (2014), arXiv:1408.1334; score 12, cited by 12
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - The "strange" function of Kontsevich and Zagier is defined by \[F(q):=\sum_{n=0}^\infty(1-q)(1-q^2)\dots(1-q^n).\] This series is defined only when $q$ is a root of unity, and provides an example of what Zagier has called a "quantum modular form." In their recent work on congruences for the Fishburn numbers $\xi(n)$ (whose generating function is $F(1-q)$), Andrews and Sellers recorded a speculatio…
+- **F-zeta geometry, Tate motives, and the Habiro ring** — C. Lo, M. Marcolli (2013), arXiv:1310.2261; score 12, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate
+  - In this paper we propose different notions of F_zeta-geometry, for zeta a root of unity, generalizing notions of F_1-geometry (geometry over the "field with one element") based on the behavior of the counting functions of points over finite fields, the Grothendieck class, and the notion of torification. We relate F_zeta-geometry to formal roots of Tate motives, and to functions in the Habiro ring,…
+- **Ramanujan's Radial Limits and Mixed Mock Modular Bilateral q-Hypergeometric Series** — Eric T. Mortenson (2013), arXiv:1309.4162; score 12, cited by 16
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  - Abstract Using results from Ramanujan's lost notebook, Zudilin recently gave an insightful proof of a radial limit result of Folsom et al. for mock theta functions. Here we see that Mortenson's previous work on the dual nature of Appell–Lerch sums and partial theta functions and on constructing bilateral q-series with mixed mock modular behaviour is well suited for such radial limits. We present f…
+- **Nahm sums, stability and the colored Jones polynomial** — Stavros Garoufalidis, T. Lê (2011), arXiv:1112.3905; score 12, cited by 84
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Nahm sums are q-series of a special hypergeometric type that appear in character formulas in the conformal field theory, and give rise to elements of the Bloch group, and have interesting modularity properties. In our paper, we show how Nahm sums arise naturally in the quantum knot theory - we prove the stability of the coefficients of the colored Jones polynomial of an alternating link and presen…
+- **A combinatorial invariant for Spherical CR structures** — E. Falbel, Qingxue Wang (2010), arXiv:1007.5228; score 12, cited by 9
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We study a cross-ratio of four generic points of $S^3$ which comes from spherical CR geometry. We construct a homomorphism from a certain group generated by generic configurations of four points in $S^3$ to the pre-Bloch group $\mathcal {P}(\C)$. If $M$ is a $3$-dimensional spherical CR manifold with a CR triangulation, by our homomorphism, we get a $\mathcal {P}(\C)$-valued invariant for $M$. We …
+- **On a conjecture of Andrews and almost alternating sign patterns** — Jayashree Kalita, Debanjana Kundu, Matthias Storzer, Xintong Wang (2026), arXiv:2607.01210; score 11, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Partitions and indefinite quadratic forms; cites: The dilogarithm function.; cites: q-Identities for Maass waveforms
+  - In this paper, we prove a sign phenomenon first observed by Andrews for certain $q$-series from Ramanujan's Lost Notebook. For three of the series considered by Andrews, namely $v_2(q)$, $v_3(q)$, and $v_4(q)$, we show that the coefficients are alternating in sign, with only a density-zero set of exceptions. Our approach yields precise asymptotic formulas for the coefficients via an adapted circle…
+- **Two-term dilogarithms, mixed-base Nahm sums, and Fricke symmetry** — Cetin Hakimoglu-Brown (2026), arXiv:2609.14940; score 11, cited by 1
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We study the arithmetic constraints that two-term Rogers dilogarithm relations impose on rank-two Nahm systems with mixed denominator steps. Monomial complement equations give a uniform conversion to quadratic data in every algebraic degree. Within a specified ten-record simplest-cubic family, positive coupling, positive definiteness, and integer-valued exponents leave, for m>2, exactly the steps …
+- **Nahm sum identities for Cartan matrices of type Dk\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$D_k$$\end{document}** — Liu-Quan Wang, Shang-Wen Wang (2025), arXiv:2512.07790; score 11, cited by 1
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Around 2007, Warnaar proved four identities related to Nahm sums associated with twice the inverse of the Cartan matrix of type Dk\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$D_k$$\end{document}. Three of these had …
+- **Perturbative invariants of cusped hyperbolic 3-manifolds** — Stavros Garoufalidis, Matthias Storzer, Campbell Wheeler (2023), arXiv:2305.14884; score 11, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Knots, Perturbative Series and Quantum Modularity; cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We prove that a formal power series associated to an ideally triangulated cusped hyperbolic 3-manifold (together with some further choices) is a topological invariant. This formal power series is conjectured to agree to all orders in perturbation theory with two important topological invariants of hyperbolic knots, namely the Kashaev invariant and the Andersen--Kashaev invariant (also known as the…
+- **Hyperbolic 3-manifolds, the Bloch group, and the work of Walter Neumann** — Stavros Garoufalidis, D. Zagier (2023), arXiv:2304.12545; score 11, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Knots, Perturbative Series and Quantum Modularity; cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - This is an article about the work of Walter Neumann on hyperbolic geometry, ideal triangulations of 3-manifolds, the volume and Chern-Simons invariants of 3-manifolds and their elements of the the Bloch group. The article focuses on the relations of these classical invariants and the impact of Neumann's work to quantum topology and to mathematical physics.
+- **Proofs of Mizuno’s conjectures on generalized rank two Nahm sums** — Bo-Yi Wang, Liu-Quan Wang (2023), arXiv:2308.14728; score 11, cited by 20
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Recently, Mizuno studied generalized Nahm sums associated with symmetrizable matrices. He provided 14 sets of candidates of modular Nahm sums in rank two and justified four of them. We prove the modularity for eight other sets of candidates and present conjectural formulas for the remaining two sets of candidates. This is achieved by finding Rogers–Ramanujan type identities associated with these N…
+- **On quantum modular forms of non-zero weights** — S. Bettin, S. Drappeau (2022), arXiv:2210.07854; score 11, cited by 0
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Vassiliev invariants and a strange identity relate
+  - We study functions $f$ on $\mathbb Q$ which statisfy a ``quantum modularity'' relation of the shape $$ f(x+1)=f(x), \qquad f(x) - |x|^{-k} f(-1/x) = h(x) $$ where $h:\mathbb R_{\neq 0} \to \mathbb C$ is a function satisfying various regularity conditions. We study the case $\Re(k)\neq 0$. We prove the existence of a limiting function $f^*$ which extends continuously $f$ to $\mathbb R$ in some sens…
+- **Asymptotic expansions, partial theta functions, and radial limit differences of mock modular and modular forms** — Amanda Folsom (2020), https://www.semanticscholar.org/paper/65e8a8f5bf4eea2355764288591b2c9b2bf74c7a; score 11, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - In 1920, Ramanujan studied the asymptotic differences between his mock theta functions and modular theta functions, as [Formula: see text] tends towards roots of unity singularities radially from within the unit disk. In 2013, the bounded asymptotic differences predicted by Ramanujan with respect to his mock theta function [Formula: see text] were established by Ono, Rhoades, and the author, as a …
+- **Quantum modularity of partial theta series with periodic coefficients** — Ankush Goswami, Robert Osburn (2020), arXiv:2012.02457; score 11, cited by 24
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Abstract We explicitly prove the quantum modularity of partial theta series with even or odd periodic coefficients. As an application, we show that the Kontsevich–Zagier series ℱt⁢(q){\mathscr{F}_{t}(q)} which matches (at a root of unity) the colored Jones polynomial for the family of torus knots T⁢(3,2t){T(3,2^{t})}, t≥2{t\geq 2}, is a weight 32{\frac{3}{2}} quantum modular form. This generalizes…
+- **Richaud–Degert Real Quadratic Fields and Maass Waveforms** — Larry Rolen, Karen Taylor (2019), https://www.semanticscholar.org/paper/870448d3079eebbe1f815dd2b97f60f606ff793e; score 11, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Limit laws for rational continued fractions and value distribution of quantum modular forms** — S. Bettin, S. Drappeau (2019), arXiv:1903.00457; score 11, cited by 43; **already in candidates-2026-12-06**
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - We study the limiting distributions of Birkhoff sums of a large class of cost functions (observables) evaluated along orbits, under the Gauss map, of rational numbers in (0, 1] ordered by denominators. We show convergence to a stable law in a general setting, by proving an estimate with power‐saving error term for the associated characteristic function. This extends results of Baladi and Vallée on…
+- **Partitions and the Maximal Excludant** — Shane Chern (2019), arXiv:1905.06304; score 11, cited by 16; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - For each nonempty integer partition $\pi$, we define the maximal excludant of $\pi$ as the largest nonnegative integer smaller than the largest part of $\pi$ that is not itself a part. Let $\sigma\!\operatorname{maex}(n)$ be the sum of maximal excludants over all partitions of $n$. We show that the generating function of $\sigma\!\operatorname{maex}(n)$ is closely related to a mock theta function …
+- **A short note on higher Mordell integrals** — Joshua Males (2019), arXiv:1906.05618; score 11, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - In this short note we show that techniques of Bringmann, Kaszian, and Milas hold for computing the higher Mordell integrals associated to a general family of quantum modular forms of depth two and weight one.
+- **A framework for modular properties of false theta functions** — Kathrin Bringmann, Caner Nazaroglu (2019), arXiv:1904.05377; score 11, cited by 38
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - False theta functions closely resemble ordinary theta functions; however, they do not have the modular transformation properties that theta functions have. In this paper, we find modular completions for false theta functions, which among other things gives an efficient way to compute their obstruction to modularity. This has potential applications for a variety of contexts where false and partial …
+- **Dissections of Strange q-Series** — S. Ahlgren, Byungchan Kim, Jeremy Lovejoy (2018), arXiv:1812.02922; score 11, cited by 6
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+  - In a study of congruences for the Fishburn numbers, Andrews and Sellers observed empirically that certain polynomials appearing in the dissections of the partial sums of the Kontsevich–Zagier series are divisible by a certain q-factorial. This was proved by the first two authors. In this paper, we extend this strong divisibility property to two generic families of q-hypergeometric series which, li…
+- **Perspectives on mock modular forms** — Amanda Folsom (2017), https://www.semanticscholar.org/paper/db3619feb093f0be72f41b2310bdf691429d549a; score 11, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo
+- **Real quadratic double sums** — Jeremy Lovejoy, Robert Osburn (2015), arXiv:1502.01109; score 11, cited by 10; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: MOCK MAASS THETA FUNCTIONS; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In 1988, Andrews, Dyson and Hickerson initiated the study of q-hypergeometric series whose coefficients are dictated by the arithmetic in real quadratic fields. In this paper, we provide a dozen q-hypergeometric double sums which are generating functions for the number of ideals of a given norm in rings of integers of real quadratic fields and prove some related identities.
+- **On a partial theta function and its spectrum** — V. Kostov (2015), arXiv:1504.05798; score 11, cited by 31; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The bivariate series defines a partial theta function. For fixed q (∣q∣ < 1), θ(q, ·) is an entire function. For q ∈ (–1, 0) the function θ(q, ·) has infinitely many negative and infinitely many positive real zeros. There exists a sequence of values of q tending to –1+ such that has a double real zero (the rest of its real zeros being simple). For k odd (respectively, k even) has a local minimum (…
+- **Faddeev’s Quantum Dilogarithm and State-Integrals on Shaped Triangulations** — J. Andersen, R. Kashaev (2015), https://www.semanticscholar.org/paper/c9c60a86eef0517242ccf94b5afd6ce5dcc0289a; score 11, cited by 9
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Nahm's conjecture and Y-systems** — Chul-hee Lee (2011), arXiv:1109.3667; score 11, cited by 10
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Nahm's conjecture relates $q$-hypergeometric modular functions to torsion elements in the Bloch group. An interesting class of such functions can be (conjecturally) obtained from a pair $(X,X')$ of diagrams, each of which is either a Dynkin diagram of type $ADE$ or a diagram of type $T$. Using properties of Y-systems, we prove that for a matrix of the form $A=\mathcal{C}(X)\otimes \mathcal{C}(X')^…
+- **Refined BPS invariants, Chern-Simons theory, and the quantum dilogarithm** — Tudor Dimofte (2010), https://www.semanticscholar.org/paper/5dd891b80d145aaf6ea1bb8702a449b285ac9c53; score 11, cited by 13
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: The dilogarithm function.; cites: Vassiliev invariants and a strange identity relate; cites: Volumes of hyperbolic three-manifolds
+- **QHI Theory, II: Dilogarithmic and Quantum Hyperbolic Invariants of 3-Manifolds with PSL(2,C)-Characters** — S. Baseilhac, R. Benedetti (2002), arXiv:math/0211061; score 11, cited by 50
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We give parallel constructions of an invariant R(W,f), based on the classical Rogers dilogarithm, and of quantum hyperbolic invariants (QHI), based on the Faddeev-Kashaev quantum dilogarithms, for flat PSL(2,C)-bundles f over closed oriented 3-manifolds W. All these invariants are explicitely computed as a sum or state sums over the same hyperbolic ideal tetrahedra of the idealization of any fixed…
+- **Quantum hyperbolic state sum invariants of 3-manifolds** — S. Baseilhac, R. Benedetti (2001), arXiv:math/0101234; score 11, cited by 7
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - Any triple $(W,L,\rho)$, where $W$ is a compact closed oriented 3-manifold, $L$ is a link in $W$ and $\rho$ is a flat principal $B$-bundle over $W$ ($B$ is the Borel subgroup of upper triangular matrices of $SL(2,\mc)$), can be encoded by suitable {\it distinguished} and {\it decorated} triangulations ${\cal T}=(T,H,{\cal D})$. For each $\cal T$, for each odd integer $N\geq 3$, one defines a state…
+- **Real quadratic fields and finite quantum dilogarithms I** — D. Radchenko, Campbell Wheeler (2026), arXiv:2609.21892; score 10, cited by 6; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: The dilogarithm function.
+  - We prove that Stark--Shintani ray class invariants (Stark units) associated to real quadratic fields are algebraic numbers. These invariants are given by special values of Faddeev's modular quantum dilogarithm, introduced by Garoufalidis--Kashaev--Zagier. Our main discovery is that special values of the modular quantum dilogarithm satisfy an explicit overdetermined system of polynomial equations, …
+- **An Explicit Cohen-Style Threefield Identity** — Lucas Perryman-Deskins (2025), arXiv:2508.12152; score 10, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In 1988, Andrews, Dyson, and Hickerson showed that a $q$-series $\sigma$ found in Ramanujan's lost notebook and related to partitions could be interpreted as counting ideals in $\mathbb{Q}(\sqrt{6})$, and found similar formulas for $\sigma$ in terms of ideals of $\mathbb{Q}(\sqrt{2})$ and $\mathbb{Q}(\sqrt{3})$. Cohen followed this by showing more generally that for certain triples of quadratic fi…
+- **Explicit classes in Habiro cohomology** — Stavros Garoufalidis, Campbell Wheeler (2025), arXiv:2505.19885; score 10, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: The Habiro ring of a number field
+  - We propose a cycle description of the Habiro cohomology of a smooth variety $X$ over the spectrum $B$ of an \'etale $Z[\lambda]$-algebra and construct explicit nontrivial cycles using either the Picard-Fuchs equation on $X/B$ of a hypergeometric motive, or a push-forward of elements of the Habiro ring of $X/B$. In particular, we give explicit classes for 1-parameter Calabi--Yau families. The $q$-h…
+- **Algebraic aspects of holomorphic quantum modular forms** — Ni An, Stavros Garoufalidis, Shana Yunsheng Li (2024), arXiv:2403.02880; score 10, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - Matrix-valued holomorphic quantum modular forms are intricate objects associated to 3-manifolds (in particular to knot complements) that arise in successive refinements of the volume conjecture of knots and involve three holomorphic, asymptotic and arithmetic realizations. It is expected that the algebraic properties of these objects can be deduced from the algebraic properties of descendant state…
+- **Counterexamples to Zagier's Duality Conjecture on Nahm Sums** — Liu-Quan Wang (2024), arXiv:2411.09701; score 10, cited by 2
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Given any positive integer $r$, Nahm's problem is to determine all $r\times r$ rational positive definite matrix $A$, $r$-dimensional rational vector $B$ and rational scalar $C$ such that the rank $r$ Nahm sum associated with $(A,B,C)$ is modular. Around 2007, Zagier conjectured that if the rank $r$ Nahm sum for $(A,B,C)$ is modular, then so is the dual Nahm sum associated with $(A^{-1},A^{-1}B,B^…
+- **Three dimensional topological field theories and Nahm sum formulas** — Dong-Min Gang, Hee-Cheol Kim, Byoungyoon Park, Spencer Stubbs (2024), arXiv:2411.06081; score 10, cited by 13
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - <jats:p>                     It is known that a large class of characters of 2d conformal field theories (CFTs) can be written in the form of a Nahm sum. In [D. Zagier, in Frontiers in number theory, physics, and geometry II, Springer, Berlin (2007)], D. Zagier identified a list of Nahm sum expressions that are modular functions under a congruence subgroup of                     <jats:inline-formu…
+- **Quantum dilogarithms over local fields and invariants of 3-manifolds** — Stavros Garoufalidis, R. Kashaev (2023), arXiv:2306.01331; score 10, cited by 6
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - To each local field (including the real or complex numbers) we associate a quantum dilogarithm and show that it satisfies a pentagon identity and some symmetries. Using an angled version of these quantum dilogarithms, we construct three generalized TQFTs in 2+1 dimensions, one given by a face state-integral and two given by edge state-integrals. Their partition functions rise to distributional inv…
+- **The descendant colored Jones polynomials** — Stavros Garoufalidis, R. Kashaev (2021), arXiv:2108.07553; score 10, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We discuss two realizations of the colored Jones polynomials of a knot, one from an unnoticed work of the second author in 1994 on quantum R-matrices at roots of unity obtained from solutions of the pentagon identity, and another one from recent work of D. Zagier and the first author regarding the Refined Quantum Modularity Conjecture, more precisely, the mysterious top row of a matrix of conjectu…
+- **Graph schemes, graph series, and modularity** — Kathrin Bringmann, Chris Jennings-Shaffer, A. Milas (2021), arXiv:2105.05660; score 10, cited by 2
+  - via: cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - To a simple graph we associate a so-called graph series, which can be viewed as the Hilbert--Poincar\'e series of a certain infinite jet scheme. We study new $q$-representations and examine modular properties of several examples including Dynkin diagrams of finite and affine type. Notably, we obtain new formulas for graph series of type $A_7$ and $A_8$ in terms of"sum of tails"series, and of type …
+- **Resurgence of Faddeev’s quantum dilogarithm** — Stavros Garoufalidis, R. Kashaev (2020), arXiv:2008.12465; score 10, cited by 19; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - The quantum dilogarithm function of Faddeev is a special function that plays a key role as the building block of quantum invariants of knots and 3-manifolds, of quantum Teichmuller theory and of complex Chern-Simons theory. Motivated by conjectures on resurgence and recent interest in wall-crossing phenomena, we prove that the Borel summation of a formal power series solution of a linear differenc…
+- **Extending a catalog of mock and quantum modular forms to an infinite class** — Allison Arnold-Roksandich, B. Díaz, Erin Ellefsen, Holly Swisher (2019), arXiv:1909.08731; score 10, cited by 0
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - Utilizing a classification due to Lemke Oliver of eta-quotients which are also theta functions (here called eta-theta functions), Folsom, Garthwaite, Kang, Treneer, and the fourth author constructed a catalog of mock modular forms $$V_{mn}$$ V mn having weight 3/2 eta-theta function shadows and showed that these mock modular forms when viewed on certain sets of rationals, transform as quantum modu…
+- **The colored Jones polynomial and Kontsevich–Zagier series for double twist knots** — Jeremy Lovejoy, Robert Osburn (2017), arXiv:1710.04865; score 10, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+  - Using a result of Takata, we prove a formula for the colored Jones polynomial of the double twist knots [Formula: see text] and [Formula: see text] where [Formula: see text] and [Formula: see text] are positive integers. In the [Formula: see text] case, this leads to new families of [Formula: see text]-hypergeometric series generalizing the Kontsevich–Zagier series. Comparing with the cyclotomic e…
+- **Higher depth quantum modular forms, multiple Eichler integrals, and $$\mathfrak {sl}_3$$sl3 false theta functions** — Kathrin Bringmann, Jonas Kaszian, A. Milas (2017), arXiv:1704.06891; score 10, cited by 23; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Vassiliev invariants and a strange identity relate
+  - We introduce and study higher depth quantum modular forms. We construct two families of examples coming from rank two false theta functions, whose “companions” in the lower half-plane can be also realized both as double Eichler integrals and as non-holomorphic theta series having values of “double error” functions as coefficients. In particular, we prove that the false theta functions of $$\mathfr…
+- **Higher depth quantum modular forms, multiple Eichler integrals, and $\frak{sl}_3$ false theta functions.** — Kathrin Bringmann, Jonas Kaszian, A. Milas (2017), https://www.semanticscholar.org/paper/67c45c085b3c14753ece340998a6ba5e3522df97; score 10, cited by 35; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Vassiliev invariants and a strange identity relate
+- **On the dual nature of partial theta functions and Appell-Lerch sums** — Eric T. Mortenson (2012), arXiv:1208.6316; score 10, cited by 58; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Abstract In recent work, Hickerson and the author demonstrated that it is useful to think of Appell–Lerch sums as partial theta functions. This notion can be used to relate identities involving partial theta functions with identities involving Appell–Lerch sums. In this sense, Appell–Lerch sums and partial theta functions appear to be dual to each other. This duality theory is not unlike that foun…
+- **Pre-Bloch invariants of 3-manifolds with boundary** — Yuichi Kabaya (2007), https://www.semanticscholar.org/paper/632f03b185e68fbecd6ff633e071a24fa8cb7527; score 10, cited by 7
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - Abstract Let M be an oriented hyperbolic 3-manifold with finite volume. In [W.D. Neumann, J. Yang, Bloch invariants of hyperbolic 3-manifolds, Duke Math. J. 96 (1999) 29–59. [9]], Neumann and Yang defined an element β ( M ) of Bloch group B ( C ) for M. For this β ( M ) , volume and Chern–Simons invariant of M is represented by a transcendental function. In this paper, we define β ( M , ρ , C , o …
+- **Generalized volume conjecture and the A-polynomials: The Neumann–Zagier potential function as a classical limit of the partition function** — K. Hikami (2006), arXiv:math/0604094; score 10, cited by 96
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - Abstract We introduce and study the partition function Z γ ( M ) for the cusped hyperbolic 3-manifold M . We construct formally this partition function based on an oriented ideal triangulation of M by assigning to each tetrahedron the quantum dilogarithm function, which is introduced by Faddeev in his studies of the modular double of the quantum group. Following Thurston and Neumann–Zagier, we def…
+- **Extended Bloch group and the Cheeger-Chern-Simons class** — W. Neumann (2003), arXiv:math/0307092; score 10, cited by 110
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - We dene an extended Bloch group and show it is naturally isomorphic to H3(PSL(2;C);Z). Using the Rogers dilogarithm function this leads to an exact simplicial formula for the universal Cheeger{Chern{Simons class on this homology group. It also leads to an independent proof of the analytic relationship between volume and Chern{Simons invariant of hyperbolic 3{manifolds conjectured in [16] and prove…
+- **Classical and quantum dilogarithmic invariants of flat PSL(2,C) -bundles over 3-manifolds** — S. Baseilhac, R. Benedetti (2003), arXiv:math/0306283; score 10, cited by 56
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - We introduce a family of matrix dilogarithms, which are automorphisms of C N ⊗ C N , N being any odd positive integer, associated to hyperbolic ideal tetrahedra equipped with an additional decoration. The matrix dilogarithms satisfy fundamental five-term identities that correspond to decorated versions of the 2 → 3 move on 3–dimensional triangulations. Together with the decoration, they arise from…
+- **Cyclotomic expansions of colored $SU(n)$ invariants of two-strand torus knots and Bailey transforms** — Chu-Wen Wang (2026), arXiv:2609.13766; score 9, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Torus knots and quantum modular forms
+  - Habiro's cyclotomic expansion of the colored Jones polynomial has a higher rank analogue conjectured by Chen--Liu--Zhu for colored $SU(n)$ invariants. We prove this conjecture for torus knots $T(2,2p+1)$ and give a Bailey theoretic realization of the cyclotomic coefficients. For $n\geq2$ and $K_p=T(2,2p+1)$, the colored $SU(n)$ invariants admit an expansion $$ J_N^{SU(n)}(K_p;q) = \sum_{m=0}^{N} \…
+- **Proofs of eighteen conjectural identities related to the modulo nine Kanade--Russell identities** — Ernest X. W. Xia (2026), arXiv:2609.24129; score 9, cited by 0
+  - via: cites: The dilogarithm function.
+  - Uncu and Zudilin studied reflections of finite forms of the modulo nine Kanade--Russell identities under $q\mapsto q^{-1}$, leading to ten conjectural sum--product evaluations, including two proposed by Warnaar. Hickerson conjectured four further identities in his study of contiguous relations for the associated parameterized double sums. By constructing finite forms of Hickerson's sums and studyi…
+- **Rank-two Nahm sums, modularity obstructions, and the McKay--Thompson series $T_{31A}$** — Cetin Hakimoglu-Brown (2026), arXiv:2609.28509; score 9, cited by 0
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We conjecture a positive four-shift identity for rank-two Nahm sums with denominator steps $(1,31)$, giving a mixed-base realization of the Monster McKay--Thompson series $T_{31A}$ through the classical Rogers--Ramanujan function $U(1,31)$. A theta dissection directly derives the modular target. For the underlying quadratic exponent $3r^2+31rs+93s^2$, we prove nonmodularity of every individual sum…
+- **Proofs of five conjectural identities on modular rank four Nahm sums** — Hai-Jun Li (2026), arXiv:2606.25866; score 9, cited by 0
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Nahm sums and Rogers-Ramanujan type identities have attracted considerable attention in recent years. In this paper, we provide analytic proofs of five conjectural identities on modular rank four Nahm sums that were proposed by Cao and Wang. Moreover, we reveal that the conjectures of Shi-Wang and Cao-Wang are closely related.
+- **Some new modular Nahm sums of ranks 3 and 4** — Zhineng Cao, Liu-Quan Wang (2026), arXiv:2606.13590; score 9, cited by 0
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We discover six new families of modular Nahm sums in ranks 3 and 4. Two of them are rank three sums obtained by modifying two of Zagier's rank three examples. Three rank four families are derived by applying the lift-dual operation to the rank three tadpole Nahm sums studied by Milas and Wang, while the other rank four family is found by the constant term method. To prove modularity, we establish …
+- **Heisenberg-Euler and the quantum dilogarithm** — G. Dunne (2025), arXiv:2512.14915; score 9, cited by 6
+  - via: cites: The dilogarithm function.
+  - A dispersion integral representation of the Heisenberg-Euler QED effective lagrangian is derived, with Faddeev's quantum dilogarithm as a generalized Borel kernel. The nonperturbative imaginary part of the effective lagrangian is expressed as the quantum dilogarithm, while the real part has the form of a dispersion integral involving both the quantum dilogarithm and its modular dual, a manifestati…
+- **Modularity of tadpole Nahm sums in ranks 4 and 5** — Changsong Shi, Liu-Quan Wang (2025), arXiv:2504.17737; score 9, cited by 7
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Around 2016, Calinescu, Milas and Penn conjectured that the rank $r$ Nahm sum associated with the $r\times r$ tadpole Cartan matrix is modular, and they provided a proof for $r=2$. The $r=3$ case was recently resolved by Milas and Wang. We prove this conjecture for the next cases $r=4,5$. We also prove the modularity of some companion Nahm sums by establishing the corresponding Rogers--Ramanujan t…
+- **Rogers--Ramanujan Type Identities for Rank Two Partial Nahm Sums** — Liu-Quan Wang, Wentao Zeng (2025), arXiv:2502.19309; score 9, cited by 2
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Let $A$ be a $r\times r$ rational nonzero symmetric matrix, $B$ a rational column vector, $C$ a rational scalar. For any integer lattice $L$ and vector $v$ of $\mathbb{Z}^r$, we define Nahm sum on the lattice coset $v+L\in \mathbb{Z}^r/L$: \begin{align*}\label{eq-lattice-sum} f_{A,B,C,v+L}(q):=\sum_{n=(n_1,\dots,n_r)^\mathrm{T} \in v+L} \frac{q^{\frac{1}{2}n^\mathrm{T} An+n^\mathrm{T} B+C}}{(q;q)_…
+- **On the Bonahon--Wong--Yang invariants of pseudo-Anosov maps** — Stavros Garoufalidis, Tao Yu (2024), arXiv:2501.00250; score 9, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: The Habiro ring of a number field; cites: Volumes of hyperbolic three-manifolds
+  - We conjecture (and prove for once-punctured torus bundles) that the Bonahon--Wong--Yang invariants of pseudo-Anosov homeomorphisms of a punctured surface at roots of unity coincide with the 1-loop invariant of their mapping torus at roots of unity. This explains the topological invariance of the BWY invariants and how their volume conjecture, to all orders, and with exponentially small terms inclu…
+- **Summability for State Integrals of hyperbolic knots** — Veronica Fantini, Campbell Wheeler (2024), arXiv:2410.20973; score 9, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Vassiliev invariants and a strange identity relate
+  - We prove conjectures of Garoufalidis-Gu-Mari\~no that perturbative series associated with the hyperbolic knots $4_1$ and $5_2$ are resurgent and Borel summable. In the process, we give an algorithm that can be used to explicitly compute the Borel-Laplace resummation as a combination of state integrals of Andersen-Kashaev. This gives a complete description of the resurgent structure in these exampl…
+- **On some double Nahm sums of Zagier** — Zhineng Cao, H. Rosengren, Liu-Quan Wang (2023), arXiv:2303.01333; score 9, cited by 27
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Zagier provided eleven conjectural rank two examples for Nahm's problem. All of them have been proved in the literature except for the fifth example, and there is no $q$-series proof for the tenth example. We prove that the fifth and the tenth examples are in fact equivalent. Then we give a $q$-series proof for the fifth example, which confirms a recent conjecture of Wang. This also serves as the …
+- **Modularity of Nahm Sums for the Tadpole Diagram** — A. Milas, Liu-Quan Wang (2023), arXiv:2301.04532; score 9, cited by 11
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We prove Rogers-Ramanujan type identities for the Nahm sums associated with the tadpole Cartan matrix of rank $3$. These identities reveal the modularity of these sums, and thereby we confirm a conjecture of Penn, Calinescu and the first author in this case. We show that these Nahm sums together with some shifted sums can be combined into a vector-valued modular function on the full modular group.…
+- **Modular $q$-holonomic modules** — Stavros Garoufalidis, Campbell Wheeler (2022), arXiv:2203.17029; score 9, cited by 13; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F; cites: The dilogarithm function.
+  - We introduce the notion of modular $q$-holonomic modules whose fundamental matrices define a cocycle with improved analyticity properties and show that the generalised $q$-hypergeometric equation, as well as three key $q$-holonomic modules of complex Chern--Simons theory are modular. This notion explains conceptually recent structural properties of quantum invariants of knots and 3-manifolds, and …
+- **Explicit forms and proofs of Zagier's rank three examples for Nahm's problem** — Liu-Quan Wang (2022), arXiv:2211.04375; score 9, cited by 33
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Let $r\geq 1$ be a positive integer, $A$ a real positive semi-definite symmetric $r\times r$ rational matrix, $B$ a rational vector of length $r$, and $C$ a rational scalar. Nahm's problem is to find all triples $(A,B,C)$ such that the $r$-fold $q$-hypergeometric series $$f_{A,B,C}(q):=\sum_{n=(n_1,\dots,n_r)^\mathrm{T}\in (\mathbb{Z}_{\geq 0})^r} \frac{q^{\frac{1}{2}n^\mathrm{T} An+n^\mathrm{T} B…
+- **Identities on Zagier’s rank two examples for Nahm’s problem** — Liu-Quan Wang (2022), arXiv:2210.10748; score 9, cited by 23
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Let r≥1\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$r\ge 1$$\end{document} be a positive integer, A a real positive definite symmetric r×r\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usep…
+- **A general double sum identity, mock theta functions, and Bailey pairs** — A. Patkowski (2020), arXiv:2004.12044; score 9, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We obtain some Bailey pairs associated with indefinite quadratic forms with the $\beta_n$ connected to a finite sum. A new general identity is given, which provides identities for $q$-hypergeometric series, including mock theta functions.
+- **The singular support of the Ising model** — G. Andrews, Jethro van Ekeren, Reimundo Heluani (2020), arXiv:2005.10769; score 9, cited by 19
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We prove a new Fermionic quasiparticle sum expression for the character of the Ising model vertex algebra, related to the Jackson-Slater $q$-series identity of Rogers-Ramanujan type and to Nahm sums for the matrix $\left( \begin{smallmatrix} 8 & 3 \\ 3 & 2 \end{smallmatrix} \right)$. We find, as consequences, an explicit monomial basis for the Ising model, and a description of its singular support…
+- **Combinatorics of Nahm sums, quiver resultants and the K-theoretic condition** — Dmitry Noshchenko (2020), arXiv:2007.15398; score 9, cited by 2
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - Algebraic Nahm equations, considered in the paper, are polynomial equations, governing the q → 1 limit of the q -hypergeometric Nahm sums. They make an appearance in various fields: hyperbolic geometry, knot theory, quiver representation theory, topological strings and conformal field theory. In this paper we focus primarily on Nahm sums and Nahm equations that arise in relation with symmetric qui…
+- **Extending a catalog of mock and quantum modular forms to an infinite class** — Allison Arnold-Roksandich, B. Díaz, Erin Ellefsen, Holly Swisher (2020), https://www.semanticscholar.org/paper/5a0c01e3937aec788bb6a221c4b4ae194623a3dd; score 9, cited by 0
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+- **A diagrammatic approach to the AJ Conjecture** — Renaud Detcherry, Stavros Garoufalidis (2019), arXiv:1903.01732; score 9, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The AJ Conjecture relates a quantum invariant, a minimal order recursion for the colored Jones polynomial of a knot (known as the $$\hat{A}$$ A ^ polynomial), with a classical invariant, namely the defining polynomial A of the $${\mathrm {PSL}_2(\mathbb {C})}$$ PSL 2 ( C ) character variety of a knot. More precisely, the AJ Conjecture asserts that the set of irreducible factors of the $$\hat{A}$$ …
+- **Combinatorial proof of a partial theta function identity of Warnaar** — K. Q. Ji, Byungchan Kim, J. Kim (2016), https://www.semanticscholar.org/paper/148e12b30a8d13fff8ce8b58dbccd48e1b4230c5; score 9, cited by 3
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+- **F_ζ-geometry, Tate motives, and the Habiro ring** — C. Lo, M. Marcolli (2015), https://www.semanticscholar.org/paper/60a06869dd1e5c3f2f806ef32ba98d2237bebb67; score 9, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate
+- **MOCK THETA DOUBLE SUMS** — Jeremy Lovejoy, Robert Osburn (2015), arXiv:1502.00387; score 9, cited by 15; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Abstract We prove a general result on Bailey pairs and show that two Bailey pairs of Bringmann and Kane are special cases. We also show how to use a change of base formula to pass from the pairs of Bringmann and Kane to pairs used by Andrews in his study of Ramanujan's seventh order mock theta functions. We derive several more Bailey pairs of a similar type and use these to construct a number of n…
+- **Inverse theta functions as quantum modular forms** — Kathrin Bringmann, T. Creutzig, Larry Rolen (2014), https://www.semanticscholar.org/paper/0dbd19267b9bea2bd106eb8445e64777edd48f61; score 9, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Renormalization and quantum modular forms, part II; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+- **A “strange” vector-valued quantum modular form** — Larry Rolen, Robert Schneider (2013), arXiv:1304.1210; score 9, cited by 20
+  - via: cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - Since their definition in 2010 by Zagier, quantum modular forms have been connected to numerous topics such as strongly unimodal sequences, ranks, cranks, and asymptotics for mock theta functions near roots of unity. These are functions that are not necessarily defined on the upper half plane but a priori are defined only on a subset of $${\mathbb{Q}}$$Q, and whose obstruction to modularity is som…
+- **Rogers–Ramanujan type identities and Nil-DAHA** — I. Cherednik, B. Feigin (2012), arXiv:1209.1978; score 9, cited by 62
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Abstract Using the DAHA-Fourier transform of q-Hermite polynomials multiplied by level-one theta functions, we obtain expansions of products of any number of such theta functions in terms of the q-Hermite polynomials. An ample family of modular functions satisfying Rogers–Ramanujan type identities for arbitrary (reduced, twisted) affine root systems is obtained as an application. A relation to Rog…
+- **A refined Bloch group and the third homology of SL2 of a field** — Kevin Hutchinson (2011), arXiv:1101.3279; score 9, cited by 28
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We use the properties of the refined Bloch group to study the structure of H3(SL2(F ), Z) for a field F . We compute this group up to 2-torsion when F is a local field with finite residue field of odd order, and we show that for any global field F it is not finitely-generated.
+- **On the colored Jones polynomials of ribbon links, boundary links and Brunnian links** — Sakie Suzuki (2011), arXiv:1111.6408; score 9, cited by 3
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - Habiro gave principal ideals of Z[q,q^{-1}] in which certain linear combinations of the colored Jones polynomials of algebraically-split links take values. The author proved that the same linear combinations for ribbon links, boundary links and Brunnian links are contained in smaller ideals of Z[q,q^{-1}] generated by several elements. In this paper, we prove that these ideals also are principal, …
+- **Quantum modular forms** — D. Zagier (2010), https://www.semanticscholar.org/paper/a0b9bb322fbfbd4033600ed23a3b558192020573; score 9, cited by 238; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+- **Unearthing the visions of a master: harmonic Maass forms and number theory** — Ken Ono (2008), https://www.semanticscholar.org/paper/2c03a20b9196a21c463e1e0ec97964b1945a4d59; score 9, cited by 239; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+- **Chern-Simons theory, analytic continuation and arithmetic** — Stavros Garoufalidis (2007), arXiv:0711.1716; score 9, cited by 53
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: The dilogarithm function.; cites: Vassiliev invariants and a strange identity relate; cites: Volumes of hyperbolic three-manifolds
+  - The purpose of the paper is to introduce some conjectures re- garding the analytic continuation and the arithmetic properties of quantum invariants of knotted objects. More precisely, we package the perturbative and nonperturbative invariants of knots and 3-manifolds into two power series of type P and NP, convergent in a neighborhood of zero, and we postulate their arithmetic resurgence. By the l…
+- **Polylogarithms and Hyperbolic volumes** — M. Laĺın (2007), https://www.semanticscholar.org/paper/94bcedf815c678db065ab880d7f033eff9bc1209; score 9, cited by 2
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+- **QHI Theory, I: 3-Manifolds Scissors Congruence Classes and Quantum Hyperbolic Invariants** — S. Baseilhac, R. Benedetti (2002), arXiv:math/0201240; score 9, cited by 3
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - For any triple $(W,L,\rho)$, where W is a closed connected and oriented 3-manifold, L is a link in W and $\rho$ is a flat principal B-bundle over W (B is the Borel subgroup of $SL(2,\mc)$), one constructs a $\Dd$-scissors congruence class $\cG_{\Dd}(W,L,\rho)$ which belongs to a (pre)-Bloch group $\Pp (\Dd)$. The class $\cG_{\Dd}(W,L,\rho)$ may be represented by $\Dd$-triangulations $\Tt=(T,H,\Dd)…
+- **Consecutive Rankin-Cohen Bases, Full-Spark Periods, and Divisor-Tau Congruences** — Kelvin Lam (2026), arXiv:2610.10052; score 8, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For $r\ge1$, let $K=2r+14$ and $d=\dim S_K$. We prove strict positivity for determinants of Mellin period functionals, yielding a full-spark theorem for periods in a fundamental half-range and, in particular, the mixed odd--even period independence conjecture of Xue. As a consequence, the consecutive first Rankin--Cohen brackets $[E_{2r+10-2j},E_{2j+2}]_1$, $1\le j\le d$, form a basis of $S_K$, an…
+- **Moments of partition statistics, Bell polynomials and Eisenstein-type series** — Soon-Yi Kang, Byungchan Kim, Chanhee Lee (2026), arXiv:2605.30801; score 8, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: Partitions and indefinite quadratic forms; cites: Unimodal sequences and quantum and mock modular fo; cites: q-Identities for Maass waveforms
+  - We develop a systematic method to express generating functions for moments of combinatorial statistics in terms of partition traces. We employ an algebraic approach based on the complete Bell polynomials and their inversion formula, alongside an analytic approach via Fa\`a di Bruno's formula. Our approach can be applied to a wide class of combinatorial statistics, such as the largest part of an in…
+- **Combinatorial decompositions of strict partitions and multi-sum Rogers-Ramanujan type identities** — Hai-Jun Li (2026), arXiv:2610.35234; score 8, cited by 1
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - While multi-sum Rogers-Ramanujan type identities have been extensively investigated through Bailey pairs, the constant term method, complex contour integration, and related techniques, many still lack an intrinsic combinatorial understanding. In this paper, we establish combinatorial interpretations for several families of triple-sum identities via structural decompositions of strict partitions. F…
+- **Mellin transforms of powers of M\"obius transformations and complete elliptic integrals** — K. S. Raghava (2026), arXiv:2609.20201; score 8, cited by 0
+  - via: cites: The dilogarithm function.
+  - We study Mellin integrals of powers of two reciprocal M\"obius maps, one positive on the integration interval and one with an interior zero and pole. For the positive map, multiplying the transform by $\sin(\pi a)$ gives a function symmetric in the Mellin weight $a$ and the exponent. An expansion in Mittag-Leffler polynomials yields a transformation extending Landen's identity. At half weight the …
+- **Tadpole Nahm sum as a Wronskian** — Shane Chern, Chanh Tran, T. Wakhare (2026), arXiv:2607.22904; score 8, cited by 0
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We show that the tadpole Nahm sum is essentially a specialization of a series studied by Bartlett and Warnaar. This overlooked connection was first discovered by the internal model mathvision-harness-0.3 at MathVision AI. We then use Macdonald-type identities for the Bartlett-Warnaar series to express the principal tadpole Nahm sum and its twisted version in terms of a Wronskian of generalized the…
+- **On a conjecture due to Kanade related to Nahm sums** — Cetin Hakimoglu-Brown (2026), arXiv:2603.00836; score 8, cited by 0
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Kanade explored the construction of modular companions to $q$-series identities, using the asymptotics of Nahm sums, and Mizuno [Ramanujan J. 66 (2025), Article 62, 31 pp.] recently obtained a generalization of Kanade's asymptotic formula for symmetrizable Nahm sums. A related conjecture from Kanade concerning the dilogarithm function and related to the work of Kur\c{s}ung\"oz on Andrews--Gordon-t…
+- **State integrals for the quantized $\operatorname{SL}_2(\mathbb{C})$ Chern-Simons invariant** — Calvin McPhail-Snyder (2026), arXiv:2601.05136; score 8, cited by 0
+  - via: cites: The dilogarithm function.
+  - Previous work of the author and N.\ Reshetikhin defines an invariant $\operatorname{Z}_{N}^{\psi}(K, \rho, \mu)$ of a knot $K$, a representation $\rho \colon \pi_{1}(S^{3} \setminus K) \to \operatorname{SL}_{2}(\mathbb{C})$, and a logarithm $\mu$ of a meridian eigenvalue of $\rho$. It can be interpreted as a geometric twist of the Kashaev invariant or as a quantization of the $\operatorname{SL}_{2…
+- **A lift of the colored Jones polynomial of a knot** — Stavros Garoufalidis, Campbell Wheeler (2026), arXiv:2603.01619; score 8, cited by 1
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: The Habiro ring of a number field
+  - Habiro lifted the Witten-Reshetikhin-Turaev invariant of an integer homology 3-sphere (a complex-valued function on the set of complex roots of unity) to an element of the Habiro ring. We lift the colored Jones polynomial of a knot, with Alexander polynomial $\Delta(t)$, to the recently introduced Habiro ring of the \'etale map $\mathbb{Z}[t^{\pm 1}]\to \mathbb{Z}[t^{\pm 1},\Delta(t)^{-1}]$ (with …
+- **Overpartitions with parts separated by parity** — Kathrin Bringmann, Catherine H. Cossaboom, William Craig (2025), arXiv:2507.16769; score 8, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Abstract In this article, we generalize Andrews’ partitions separated by parity to overpartitions in two ways. We investigate the generating functions for 16  $16$  16 overpartition families whose parts are separated by parity, and we prove various q-series identities for these functions. These identities include relations to modular forms, q-hypergeometric series, and mock modular forms.
+- **Quantum Modular Forms and Resurgence** — Eleanor McSpirit, Larry Rolen (2025), arXiv:2505.00799; score 8, cited by 3
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: q-Identities for Maass waveforms
+  - In 2010, Zagier described a new phenomenon which he called quantum modularity. This connected various examples coming from disparate fields which exhibit near-modular behavior. In the fifteen years since, Zagier's philosophy has informed new developments in areas such as knot theory, 3-dimensional topology, combinatorics, and physics. More recently, the concept of holomorphic quantum modularity ha…
+- **Modular resurgence, q-Pochhammer symbols, and quantum operators from mirror curves** — Veronica Fantini, C. Rella (2025), arXiv:2506.08265; score 8, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - Building on the results of [1, 2], we study the resurgence of q-Pochhammer symbols and determine their summability and quantum modularity properties. We construct a new, infinite family of pairs of modular resurgent series from the asymptotic expansions of sums of q-Pochhammer symbols weighted by suitable Dirichlet characters. These weighted sums fit into the modular resurgence paradigm and provid…
+- **On quantum modular forms of non-zero weights** — S. Bettin, S. Drappeau (2025), https://www.semanticscholar.org/paper/35778c690233a92825fcaa0954d65ec69d6aae5e; score 8, cited by 1
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Vassiliev invariants and a strange identity relate
+  - Abstract We study functions f on  $\mathbb{Q}$  which satisfy a ‘quantum modularity’ relation of the shape  $ f(x+1)=f(x)$  and  $f(x) - {| {x} |}^{-k} f(-1/x) = h(x)$  , where  $h:\mathbb{R}_{\neq 0} \to \mathbb{C}$  is a function satisfying various regularity conditions. We study the case  $\operatorname{Re}(k)\neq 0$  . We prove the existence of a limiting function, denoted by  $f^\triangleleft…
+- **Modularity of some Nahm sums as vector-valued functions** — Liu-Quan Wang, Huohong Zhang (2024), arXiv:2412.18590; score 8, cited by 3
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Zagier observed that modular Nahm sums associated with the same matrix may form a vector-valued modular function on some congruence subgroup. We establish modular transformation formulas for several families of Nahm sums by viewing them as vector-valued functions, and thereby we show that they are indeed modular on the congruence subgroup Γ0(N)\documentclass[12pt]{minimal} \usepackage{amsmath} \us…
+- **An edge-type state integral over local field and A-polynomials** — Honghuai Fang (2024), arXiv:2403.02098; score 8, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - To each local field, Garoufalidis and Kashaev recently associate a quantum dilogarithm that satisfies a pentagon identity and some symmetries. By employing an angled version of these quantum dilogarithms, they developed three generalized TQFTs, one given by a face state-integral and others by edge state integrals. These TQFTs produce distributional invariants for one-cusped three-manifolds, which …
+- **Mock Maass Forms Revisited** — Ying-Kun Li, C. Roehrig (2023), arXiv:2304.10797; score 8, cited by 3; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: q-Identities for Maass waveforms
+  - In this paper, we use theta integrals to give a different construction of mock Maass forms studied by Sander Zwegers. With this method, we construct new real-analytic modular forms, whose Fourier coefficients are logarithms of algebraic numbers in a real quadratic field.
+- **TEICHM ¨ULLER TQFT PERTURBATION THEORY** — Stavros Garoufalidis, Matthias Storzer, Campbell Wheeler (2023), https://www.semanticscholar.org/paper/0372a867ea5428299a8b4fef12bc0a8435a5d729; score 8, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Knots, Perturbative Series and Quantum Modularity; cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+- **x-y duality in topological recursion for exponential variables via quantum dilogarithm** — Alexander Hock (2023), arXiv:2311.11761; score 8, cited by 11
+  - via: cites: The dilogarithm function.
+  - <jats:p>For a given spectral curve, the theory of topological recursion generates two different families <jats:inline-formula><jats:alternatives><jats:tex-math>\omega_{g,n}</jats:tex-math><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline"><mml:msub><mml:mi>ω</mml:mi><mml:mrow><mml:mi>g</mml:mi><mml:mo>,</mml:mo><mml:mi>n</mml:mi></mml:mrow></mml:msub></mml:math></jats:altern…
+- **Multimodal sequences and their generating functions** — Philip Cuthbertson, Robert Schneider (2023), arXiv:2310.02796; score 8, cited by 0
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo
+  - We define integer multimodal sequences, which are generalizations of unimodal sequences having multiple local peaks of equal size. The generating functions for multimodal sequences represent novel types of $q$-series that combine generating functions for both integer partitions and integer compositions. We prove a bijection between multimodal sequences of equal size (sum), and show that multimodal…
+- **The renormalization of volume and Chern-Simons invariant for hyperbolic 3-manifolds** — Dongha Lee (2023), arXiv:2310.04776; score 8, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We renormalize the Chern-Simons invariant for convex-cocompact hyperbolic 3-manifolds by finding the asymptotics along an equidistance foliation. We prove that the metric Chern-Simons invariant has an exponentially divergent term given by the integral of the torsion 2-form with respect to a Weitzenb\"ock connection. This produces the asymptotics of hyperbolic volume plus the metric Chern-Simons in…
+- **The colored Jones polynomial of the figure-eight knot and a quantum modularity** — H. Murakami (2022), arXiv:2209.07751; score 8, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Volumes of hyperbolic three-manifolds
+  - Abstract We study the asymptotic behavior of the N-dimensional colored Jones polynomial of the figure-eight knot evaluated at  $\exp \bigl ((u+2p\pi \sqrt {-1})/N\bigr )$  , where u is a small real number and p is a positive integer. We show that it is asymptotically equivalent to the product of the p-dimensional colored Jones polynomial evaluated at  $\exp \bigl (4N\pi ^2/(u+2p\pi \sqrt {-1})\big…
+- **Quantum Jacobi forms and sums of tails identities** — Amanda Folsom, E. Pratt, N. Solomon, Andrew R. Tawfeek (2021), https://www.semanticscholar.org/paper/a5a1a0d8f65897e724b340b0ff545fa8e330f860; score 8, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+- **Peacock patterns and new integer invariants in topological string theory** — Jie Gu, M. Mariño (2021), arXiv:2104.07437; score 8, cited by 31; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - Topological string theory near the conifold point of a Calabi--Yau threefold gives rise to factorially divergent  power series which encode the all-genus enumerative information. These series lead to infinite towers of singularities in  their Borel plane (also known as ``peacock patterns"), and we conjecture that the corresponding Stokes constants are  integer invariants of the Calabi--Yau threefo…
+- **The reduced Dijkgraaf–Witten invariant of double twist knots in the Bloch group of 𝔽p** — Hiroaki Karuo (2021), https://www.semanticscholar.org/paper/be7328eee3d4b63ef940410a5f4b8255b1d0b2a8; score 8, cited by 1
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - In 2004, Neumann showed that the complex hyperbolic volume of a hyperbolic 3-manifold [Formula: see text] can be obtained as the image of the Dijkgraaf–Witten invariant of [Formula: see text] by a certain 3-cocycle. After that, Zickert gave an analogue of Neumann’s work for free fields containing finite fields. The author formulated a geometric method to calculate a weaker version of Zickert’s ana…
+- **On sum-of-tails identities** — Rajat Gupta (2020), arXiv:2002.00447; score 8, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate
+  - In this article, a finite analogue of the generalized sum-of-tails identity of Andrews and Freitas is obtained. We derive several interesting results as special cases of this analogue, in particular, a recent identity of Dixit, Eyyyunni, Maji and Sood. We derive a new extension of Abel's lemma with the help of which we obtain a one-parameter generalization of a sum-of-tails identity of Andrews, Ga…
+- **Nahm sums, quiver A-polynomials and topological recursion** — H. Larraguível, D. Noshchenko, M. Panfil, Piotr Sułkowski (2020), arXiv:2005.01776; score 8, cited by 8
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: The dilogarithm function.
+  - We consider a large class of q-series that have the structure of Nahm sums, or equivalently motivic generating series for quivers. First, we initiate a systematic analysis and classification of classical and quantum A-polynomials associated to such q-series. These quantum quiver A-polynomials encode recursion relations satisfied by the above series, while classical A-polynomials encode asymptotic …
+- **Partitions with Parts Separated by Parity** — G. Andrews (2019), https://www.semanticscholar.org/paper/0783e6af670fccdeaf801b6906bb20ed2882975f; score 8, cited by 29; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part I:; cites: Renormalization and quantum modular forms, part II; cites: q-Identities for Maass waveforms
+- **Three-manifold quantum invariants and mock theta functions** — Miranda C. N. Cheng, Francesca Ferrari, G. Sgroi (2019), arXiv:1912.07997; score 8, cited by 21; **already in candidates-2026-12-06**
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Partial theta functions and mock modular forms as ; cites: Torus knots and quantum modular forms
+  - Mock modular forms have found applications in numerous branches of mathematical sciences since they were first introduced by Ramanujan nearly a century ago. In this proceeding, we highlight a new area where mock modular forms start to play an important role, namely the study of three-manifold invariants. For a certain class of Seifert three-manifolds, we describe a conjecture on the mock modular p…
+- **3d modularity** — Miranda C. N. Cheng, Sungbong Chun, Francesca Ferrari, S. Gukov (2018), arXiv:1809.10148; score 8, cited by 109; **already in candidates-2026-12-06**
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Partial theta functions and mock modular forms as 
+  - We find and propose an explanation for a large variety of modularity-related symmetries in problems of 3-manifold topology and physics of 3d N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document…
+- **On the Andrews-Warnaar identities for partial theta functions** — Jin Wang, Xin-Rong Ma (2018), https://www.semanticscholar.org/paper/534ee4c7a3977390d2b9f962bba8dcd41db16618; score 8, cited by 13; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Abstract In this paper we set up a bivariate representation of partial theta functions which not only unifies some famous identities for partial theta functions due to Andrews and Warnaar but also unveils a new characteristic of such identities. As further applications, we establish a general form of Warnaar's identity and a general q-series transformation associated with Bailey pairs via the use …
+- **Harmonic Maass Forms and Mock Modular Forms: Theory and Applications** — Kathrin Bringmann, Amanda Folsom, Ken Ono, Larry Rolen (2017), https://www.semanticscholar.org/paper/f9e18a8b22bbc8e0cba9861a358fed9178007cfc; score 8, cited by 283; **already in candidates-2026-12-06**
+  - via: cites: Renormalization and quantum modular forms, part I:; cites: Torus knots and quantum modular forms
+- **NEW REPRESENTATIONS FOR σ(q) VIA RECIPROCITY THEOREMS** — Soon-Yi Kang (2017), https://www.semanticscholar.org/paper/54136ba4bfa76ded9799fdb534376169e1852fd3; score 8, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: On a relation between certain $q$-hypergeometric s; cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+- **On Andrews--Warnaar's identities of partial theta functions** — Jin Wang, Xin-Rong Ma (2017), arXiv:1709.07389; score 8, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - In this paper we set up a bivariate representation of partial theta functions which not only unifies some famous identities for partial theta functions due to Andrews and Warnaar, et al. but also unveils a new characteristic of such identities. As further applications, we establish a general form of Warnaar's identity and a general $q$--series transformation associated with Bailey pairs via the us…
+- **Liouville Action and Holography on Quasi-Fuchsian Deformation Spaces** — Jinsung Park, L. Teo (2017), arXiv:1709.08787; score 8, cited by 8
+  - via: cites: The dilogarithm function.
+  - We study the Liouville action for quasi-Fuchsian groups with parabolic and elliptic elements. In particular, when the group is Fuchsian, the contribution of elliptic elements to the classical Liouville action is derived in terms of the Bloch–Wigner functions. We prove the first and second variation formulas for the classical Liouville action on the quasi-Fuchsian deformation space. We prove an equ…
+- **Quantum Jacobi forms and finite evaluations of unimodal rank generating functions** — Kathrin Bringmann, Amanda Folsom (2016), https://www.semanticscholar.org/paper/194c3d351a0e3953b542b52a39ba87c1985ab503; score 8, cited by 18; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+- **On the irrationality of generalized q-logarithm** — W. Zudilin (2016), arXiv:1601.02688; score 8, cited by 7
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - For integer p, |p|>1, and generic rational x and z, we establish the irrationality of the series $$\begin{aligned} \ell _p(x,z)=x\sum _{n=1}^\infty \frac{z^n}{p^n-x}. \end{aligned}$$ℓp(x,z)=x∑n=1∞znpn-x.It is a symmetric ($$\ell _p(x,z)=\ell _p(z,x)$$ℓp(x,z)=ℓp(z,x)) generalization of the q-logarithmic function ($$x=1$$x=1 and $$p=1/q$$p=1/q where $$|q|<1$$|q|<1), which in turn generalizes the q-h…
+- **3d N=2$$ \mathcal{N}=2 $$ minimal SCFTs from wrapped M5-branes** — J. Bae, Dongmin Gang, Jaehoon Lee (2016), arXiv:1610.09259; score 8, cited by 23
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - A bstractWe study CFT data of 3-dimensional superconformal field theories (SCFTs) arising from wrapped two M5-branes on closed hyperbolic 3-manifolds. Via so-called 3d/3d correspondence, central charges of these SCFTs are related to a SL(2) Chern-Simons (CS) invariant on the 3-manifolds. After developing a state-integral model for the invariant, we numerically evaluate the central charges for seve…
+- **Mock modular forms and quantum modular forms** — D. Choi, Subong Lim, Robert C. Rhoades (2015), https://www.semanticscholar.org/paper/edc613ef99f9786b60669f615b4bf9b514de0b64; score 8, cited by 29
+  - via: cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+- **On the Fourier coefficients of negative index meromorphic Jacobi forms** — Kathrin Bringmann, Larry Rolen, S. Zwegers (2015), arXiv:1501.04476; score 8, cited by 20
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - In this paper, we consider the Fourier coefficients of meromorphic Jacobi forms of negative index. This extends recent work of Creutzig and the first two authors for the special case of Kac–Wakimoto characters which occur naturally in Lie theory and yields, as easy corollaries, many important PDEs arising in combinatorics such as the famous rank–crank PDE of Atkin and Garvan. Moreover, we discuss …
+- **-Algebras, False Theta Functions and Quantum Modular Forms, I** — Kathrin Bringmann, A. Milas (2015), https://www.semanticscholar.org/paper/fef782897bf8f7ed91f796fbf790aa4af5b30a1a; score 8, cited by 45
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **W-algebras , false theta functions and quantum modular forms** — A. Milas (2015), https://www.semanticscholar.org/paper/fbe79ff0387d20dd6e7bd87ac94a877adec87947; score 8, cited by 45
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Asymptotics for the number of row-Fishburn matrices** — Kathrin Bringmann, Ying-Kun Li, Robert C. Rhoades (2014), https://www.semanticscholar.org/paper/93d1632c9578b6fb0c5e16af4407e38796be8575; score 8, cited by 12; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+- **Ramanujan-type partial theta identities and conjugate Bailey pairs** — Jeremy Lovejoy (2012), https://www.semanticscholar.org/paper/df4f0a69fea9547ef56079a965f50a8c028da62c; score 8, cited by 47; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Ramanujan-type partial theta identities and conjugate Bailey pairs** — Jeremy Lovejoy (2012), https://www.semanticscholar.org/paper/f7bd39166dd237071f4211784977b2ee3a77254c; score 8, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Homological and Bloch invariants for Q-rank one spaces and flag structures** — Inkang Kim, Sungwoon Kim, Thilo Kuessner (2012), arXiv:1210.7058; score 8, cited by 3
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We use group homology to define invariants in algebraic K-theory and in an analogue of the Bloch group for Q-rank one lattices and for some other geometric structures. We also show that the Bloch invariants of CR structures and of flag structures can be recovered by a fundamental class construction.
+- **The Volume Conjecture, Perturbative Knot Invariants, and Recursion Relations for Topological Strings** — R. Dijkgraaf, Hiroyuki Fuji, M. Manabe (2010), arXiv:1010.4542; score 8, cited by 123
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We study the relation between perturbative knot invariants and the free energies defined by topological string theory on the character variety of the knot. Such a correspondence between SL(2;C) Chern-Simons gauge theory and the topological open string theory was proposed earlier on the basis of the volume conjecture and AJ conjecture. In this paper we discuss this correspondence beyond the sublead…
+- **Exact results for perturbative Chern-Simons theory with complex gauge group.** — Tudor Dimofte, S. Gukov, J. Lenells, D. Zagier (2009), arXiv:0903.2472; score 8, cited by 344
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: The dilogarithm function.; cites: Vassiliev invariants and a strange identity relate; cites: Volumes of hyperbolic three-manifolds
+  - We develop several methods that allow us to compute all-loop partition functions in perturbative Chern-Simons theory with complex gauge group G_C, sometimes  in multiple ways. In the background of a non-abelian irreducible flat connection, perturbative G_C invariants turn out to be interesting topological invariants, which are very different from finite type (Vassiliev) invariants obtained in a th…
+- **Modular Forms on Schiermonnikoog: Mock theta functions, weak Maass forms, and applications** — Kathrin Bringmann (2008), https://www.semanticscholar.org/paper/da9747505ddb0bbf0f4c24c56f9d9ba0741ed6eb; score 8, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Mock Theta Functions Ranks and Maass Forms** — Ken Ono (2008), https://www.semanticscholar.org/paper/2342321434ff8a0cf9f565d91afde677d9b513cc; score 8, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Overpartitions and class numbers of binary quadratic forms** — Kathrin Bringmann, Jeremy Lovejoy (2007), arXiv:0712.0631; score 8, cited by 72; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We show that the Zagier–Eisenstein series shares its nonholomorphic part with certain weak Maass forms whose holomorphic parts are generating functions for overpartition rank differences. This has a number of consequences, including exact formulas, asymptotics, and congruences for the rank differences as well as q-series identities of the mock theta type.
+- **MOCK THETA FUNCTIONS , RANKS , AND MAASS FORMS** — Ken Ono (2007), https://www.semanticscholar.org/paper/b0f38ee46e99e2afcd41ccecfeaa20215e03efc2; score 8, cited by 7; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **IS THE JONES POLYNOMIAL OF A KNOT REALLY A POLYNOMIAL** — Stavros Garoufalidis, T. Lê (2006), arXiv:math/0601139; score 8, cited by 6
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+  - The Jones polynomial of a knot in 3-space is a Laurent polynomial in q, with integer coefficients. Many people have pondered why this is so, and what a proper generalization of the Jones polynomial for knots in other closed 3-manifolds is. Our paper centers around this question. After reviewing several existing definitions of the Jones polynomial, we argue that the Jones polynomial is really an an…
+- **Quantum Hyperbolic Invariants Of 3-Manifolds With PSL(2,C)-Characters** — S. Baseilhac, R. Benedetti (2003), arXiv:math/0306280; score 8, cited by 10
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We construct {\it quantum hyperbolic invariants} (QHI) for triples $(W,L,\rho)$, where $W$ is a compact closed oriented 3-manifold, $\rho$ is a flat principal bundle over $W$ with structural group $PSL(2,\mc)$, and $L$ is a non-empty link in $W$. These invariants are based on the Faddeev-Kashaev's {\it quantum dilogarithms}, interpreted as matrix valued functions of suitably decorated hyperbolic i…
+- **Extended Bloch group and the Chern-Simons class (Incomplete working version)** — W. Neumann (2002), arXiv:math/0212147; score 8, cited by 12
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We define an extended Bloch group and show it is isomorphic to $H_3(PSL(2,C)^\delta;Z)$. Using the Rogers dilogarithm function this leads to an exact simplicial formula for the universal Cheeger-Simons class on this homology group. It also leads to an independent proof of the analytic relationship between volume and Chern-Simons invariant of hyperbolic manifolds conjectured in \cite{neumann-zagier…
+- **HYPERBOLIC STRUCTURE ARISING FROM A KNOT INVARIANT** — K. Hikami (2001), arXiv:math-ph/0105039; score 8, cited by 55
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - We study the knot invariant based on the quantum dilogarithm function. This invariant can be regarded as a noncompact analog of Kashaev's invariant, or the colored Jones invariant, and is defined by an integral form. The three-dimensional picture of our invariant originates from the pentagon identity of the quantum dilogarithm function, and we show that the hyperbolicity consistency conditions in …
+- **ANNALES DE L’INSTITUT FOURIER** —  (None), https://www.semanticscholar.org/paper/4b6c84fc949159074f64e96cc278dc3a91a49b96; score 8, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Knots, Perturbative Series and Quantum Modularity; cites: The Habiro ring of a number field; cites: The dilogarithm function.
+- **ANNALES DE L’INSTITUT FOURIER** —  (None), https://www.semanticscholar.org/paper/053146189bf4c40cc1b9f4bf8561d48c6ba95835; score 8, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Knots, Perturbative Series and Quantum Modularity; cites: The Habiro ring of a number field; cites: The dilogarithm function.
+- **$\ell$-adic properties of modular forms of half-integral weight with eta-quotient multipliers** — Wei Wang (2026), arXiv:2611.36247; score 7, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We establish general criteria for prime-power congruences and coefficient recurrences for half-integral weight modular forms with multiplier systems induced by eta-quotients. The results concern weakly holomorphic forms of weight at least $3/2$ and harmonic weak Maass forms of weight $3/2$ whose shadows are multiples of holomorphic eta-quotients of weight $1/2$. The criteria combine a common quadr…
+- **The enhanced polylogarithm conjecture in weight two for imaginary quadratic fields** — Nobuo Sato (2026), arXiv:2611.06002; score 7, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Zagier's polylogarithm conjecture predicts that special values of Dedekind zeta functions can be expressed in terms of polylogarithms at algebraic arguments. For imaginary quadratic fields, Zagier and Gangl refined it by lifting both sides to complex values modulo rational multiples of a power of $2\pi i$. In previous work, the author extended their enhanced zeta values from ideal classes to ray c…
+- **An Enhanced Higher Green's Function on the Modular Curve** — N. Sakharova (2026), arXiv:2610.17258; score 7, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs; rec: fifth order mock theta, state integrals, quantum modularity
+  - The higher Green's functions $G_{k/2}(z,w)$ on the modular curve are real-valued eigenfunctions of the hyperbolic Laplacian in each variable, with logarithmic singularities along the diagonal. Gross and Zagier conjectured that their values at CM points, after multiplication by suitable powers of the discriminants, are logarithms of absolute values of algebraic numbers. The conjecture was proved by…
+- **Some convolution identities for mock modular forms arising from the theory of holomorphic projection** — J. G. Bradley-Thrush, F. Garvan, Jayashree Kalita, Larry Rolen (2026), arXiv:2608.13324; score 7, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Convolution identities and recursive formulas have long played a role in the theory of holomorphic modular forms and their applications. These have served both as striking formulas and as fundamentally useful tools for applications to combinatorics. Recently, there has been renewed interest in examples arising from non-holomorphic modular forms. These include the famous Hurwitz-Kronecker class num…
+- **On new identities associated with mock theta functions** — Hanfei Song, Chun Wang (2026), https://www.semanticscholar.org/paper/447e4ef625bbee124b54af8ead360c1970ad3b4b; score 7, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Torus knots and quantum modular forms; cites: Unimodal sequences and quantum and mock modular fo
+- **The modulo 9 Kanade--Russell identities and their Nahm-sum duals** — Ernest X. W. Xia (2026), arXiv:2609.08816; score 7, cited by 6
+  - via: cites: The dilogarithm function.
+  - Kanade and Russell initiated a family of conjectural Rogers--Ramanujan type identities of moduli $9$ and $12$, which ultimately comprised five modulo $9$ identities and eleven modulo $12$ identities. The eleven modulo $12$ conjectures were subsequently settled through the work of Bringmann, Jennings-Shaffer, and Mahlburg and of Rosengren. In this paper, we prove all five modulo $9$ Kanade--Russell…
+- **Inequalities for the number of $t$-hooks in two partition classes arising from sum-product identities** — Aritram Dhar, Byungchan Kim, Eunmi Kim, A. Yee (2026), arXiv:2603.01112; score 7, cited by 0
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Motivated by recent study on the number of $t$-hooks in partitions arising from Euler's partition identity, we investigate the number of $t$-hooks in the sets from the first Rogers-Ramanujan identity and the first little G\"ollitz identity. In particular, for $t=1,2$, we obtain the generating functions for the number of $t$-hooks and prove $t$-hook inequalities by deriving asymptotic formulas.
+- **Some identities of the sums-of-tails type** — Atul Dixit, Gaurav Kumar, Aviral Srivastava (2025), arXiv:2508.04365; score 7, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+  - A new sums-of-tails identity involving two parameters b and d is obtained and is used to derive more results of similar type. One of Ramanujan’s sums-of-tails identities from the Lost Notebook is shown to be a special case of our result. In the course of deriving Ramanujan’s identity, we obtain a new result of combinatorial significance. Two new representations for an infinite series associated to…
+- **Some multi-sum Rogers–Ramanujan type identities with one parameter** — Su-Ping Cui, Julia Q. D. Du (2025), https://www.semanticscholar.org/paper/d39173a73043ff6358d5eef5b1a618e7107689b5; score 7, cited by 1
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+- **Congruences of coefficients in expansions of non-Habiro ring elements** — Ankush Goswami, Jeffery Opoku (2025), https://www.semanticscholar.org/paper/c37c673fef47409db7e396858afed749368a8a4c; score 7, cited by 0
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+- **Strongly unimodal sequences and Hecke-type identities** — Su-Ping Cui, Hai-Xing Du, Nancy S. S. Gu (2024), https://www.semanticscholar.org/paper/5bb3bc8ab2f3ea203f2aa1896df3d55edd2a4f8a; score 7, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+- **Quantum q-series and mock theta functions** — Amanda Folsom, David Metacarpa (2024), https://www.semanticscholar.org/paper/98ec23186ff5ab399cb8779b51de0f342d9f2c0e; score 7, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Torus knots and quantum modular forms; cites: Vassiliev invariants and a strange identity relate
+- **The Andersen-Kashaev volume conjecture for FAMED geometric triangulations** — Fathi ben Aribi, Ka-Ho Wong (2024), arXiv:2410.10776; score 7, cited by 6
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We investigate the Andersen-Kashaev volume conjecture by introducing the notion of FAMED triangulations, a class of ideal triangulations of $3$-manifolds satisfying certain specific combinatorial properties. For any FAMED triangulation of a one-cusped hyperbolic $3$-manifold $M$ with trivial second homology, we prove the existence of the Jones function in the Teichm\"uller TQFT of $M$. For FAMED g…
+- **A formula for the volume of two-bridge knots** — Julien Marché (2024), arXiv:2403.07133; score 7, cited by 1
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: The dilogarithm function.
+  - We give a closed formula for the volume of a two-bridge knot, more precisely for its Bloch invariant. We obtain this formula without triangulating the complement: instead, we derive it from the Hopf formula for the second homology of the fundamental group of the complement and a systematic use of Fox derivatives.
+- **The mixed mock modularity of a new $U$-type function related to the Andrews-Gordon identities** — Nikolay Borozenets (2022), arXiv:2209.12768; score 7, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Torus knots and quantum modular forms
+  - In this paper we resolve a question by Bringmann, Lovejoy, and Rolen on a new vector-valued $U$-type function. We obtain an expression for a corresponding family of Hecke--Appell-type sums in terms of mixed mock modular forms; that is, we express the sum in terms of Appell functions and theta functions. This $U$-type function appears from considering the special polynomials related to generating f…
+- **Expressing q-series in terms of building blocks of Hecke-type double-sums** — Eric T. Mortenson, Ankita Sahu (2022), arXiv:2208.00796; score 7, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We express recent double-sums studied by Wang, Yee, and Liu in terms of two types of Hecke-type double-sum building blocks. When possible we determine the (mock) modularity. We also express a recent $q$-hypergeometric function of Andrews as a mixed mock modular form.
+- **Euclidean volumes of hyperbolic knots** — N. Abrosimov, A. Kolpakov, A. Mednykh (2021), arXiv:2107.03275; score 7, cited by 0
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - The hyperbolic structure on a 3-dimensional cone-manifold with a knot as singularity can often be deformed into a limiting Euclidean structure. In the present paper we show that the respective normalised Euclidean volume is always an algebraic number. This stands in contrast to hyperbolic volumes whose number-theoretic nature is usually quite complicated.
+- **Hecke-Rogers double-sums and false theta functions** — Eric T. Mortenson (2020), arXiv:2010.09699; score 7, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We develop a setting in which one can evaluate certain Hecke-Rogers series in terms of false theta functions. We apply our setting to recent false theta function identities of Chan and Kim as well as Andrews and Warnaar.
+- **Generalized Fishburn numbers and torus knots** — C. Bijaoui, Hans U Boden, Beckham Myers, Robert Osburn (2020), arXiv:2002.00635; score 7, cited by 10
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Andrews and Sellers recently initiated the study of arithmetic properties of Fishburn numbers. In this paper, we prove prime power congruences for generalized Fishburn numbers. These numbers are the coefficients in the $1-q$ expansion of the Kontsevich-Zagier series $\mathscr{F}_{t}(q)$ for the torus knots $T(3,2^t)$, $t \geq 2$. The proof uses a strong divisibility result of Ahlgren, Kim and Love…
+- **An analogue of $k$-marked Durfee symbols for strongly unimodal sequences** — Savana Ammons, Y. Kim, Laura Seaberg, Holly Swisher (2020), arXiv:2009.10850; score 7, cited by 0
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo
+  - In a seminal 2007 paper, Andrews introduced a class of combinatorial objects that generalize partitions called $k$-marked Durfee symbols. Multivariate rank generating functions for these objects have been shown by many to have interesting modularity properties at certain vectors of roots of unity. Motivated by recent studies of rank generating functions for strongly unimodal sequences, we apply me…
+- **RANK GENERATING FUNCTIONS FOR ODD-BALANCED UNIMODAL SEQUENCES, QUANTUM JACOBI FORMS, AND MOCK JACOBI FORMS** — Michael Barnett, Amanda Folsom, William J. Wesley (2020), https://www.semanticscholar.org/paper/c4fb8f814909ba882b7d77fd5d5ee2f3dde75a3a; score 7, cited by 6
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo
+  - Let $\unicode[STIX]{x1D707}(m,n)$ (respectively, $\unicode[STIX]{x1D702}(m,n)$) denote the number of odd-balanced unimodal sequences of size $2n$ and rank $m$ with even parts congruent to $2\!\!\hspace{0.6em}{\rm mod}\hspace{0.2em}4$ (respectively, $0\!\!\hspace{0.6em}{\rm mod}\hspace{0.2em}4$) and odd parts at most half the peak. We prove that two-variable generating functions for $\unicode[STIX]…
+- **Thermodynamics of isoradial quivers and hyperbolic 3-manifolds** — A. Zahabi (2019), arXiv:1912.13245; score 7, cited by 3
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - The BPS sector of [Formula: see text], [Formula: see text] toric quiver gauge theories, and its corresponding D6-D2-D0 branes on Calabi–Yau threefolds, have been previously studied using integrable lattice models such as the crystal melting model and the dimer model. The asymptotics of the BPS sector, in the large [Formula: see text] limit, can be studied using the Mahler measure theory.[Formula: …
+- **Functional relations for elliptic polylogarithms** — Johannes Broedel, Andr'e Kaderli (2019), arXiv:1906.11857; score 7, cited by 36
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - Numerous examples of functional relations for multiple polylogarithms are known. For elliptic polylogarithms, however, tools for the exploration of functional relations are available, but only very few relations are identified. Starting from an approach of Zagier and Gangl, which in turn is based on considerations about an elliptic version of the Bloch group, we explore functional relations betwee…
+- **Hyperbolic tessellations and generators of ${K}_{\textbf {3}}$ for imaginary quadratic fields** — D. Burns, R. de Jeu, H. Gangl, A. Rahm (2019), arXiv:1909.09091; score 7, cited by 4
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - Abstract We develop methods for constructing explicit generators, modulo torsion, of the $K_3$-groups of imaginary quadratic number fields. These methods are based on either tessellations of hyperbolic $3$-space or on direct calculations in suitable pre-Bloch groups and lead to the very first proven examples of explicit generators, modulo torsion, of any infinite $K_3$-group of a number field. As …
+- **Quantum modular forms and plumbing graphs of 3-manifolds** — Kathrin Bringmann, Karl Mahlburg, A. Milas (2018), https://www.semanticscholar.org/paper/1a538bfd8b6b9fa8e8595f92a13828895cf8f219; score 7, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Vassiliev invariants and a strange identity relate
+  - In this paper, we study quantum modular forms in connection to quantum invariants of plumbed 3-manifolds introduced recently by Gukov, Pei, Putrov, and Vafa. We explicitly compute these invariants for any $3$-leg star plumbing graphs whose associated matrix is unimodular and positive definite. For these graphs we confirm a quantum modularity conjecture of Gukov. We also analyze the invariants for …
+- **Quantum modular forms and plumbing graphs of 3-manifolds** — Kathrin Bringmann, Karl Mahlburg, A. Milas (2018), arXiv:1810.05612; score 7, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Vassiliev invariants and a strange identity relate
+  - In this paper, we study quantum modular forms in connection to quantum invariants of plumbed 3-manifolds introduced recently by Gukov, Pei, Putrov, and Vafa. We explicitly compute these invariants for $3$-spider graphs. For these graphs we confirm a quantum modularity conjecture of Gukov. We also analyze general $n$-spider graphs, $n \geq 4$ and prove that they can be expressed in terms of quantum…
+- **PARTIAL INDEFINITE THETA IDENTITIES** — Byungchan Kim, Jeremy Lovejoy (2016), https://www.semanticscholar.org/paper/94e3fcf2f753ad28cfb27ab117dd4130971056e2; score 7, cited by 10; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Torus knots and quantum modular forms
+- **Resurgence in complex Chern-Simons theory** — S. Gukov, M. Mariño, Pavel Putrov (2016), arXiv:1605.07615; score 7, cited by 97
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We study resurgence properties of partition function of SU(2) Chern-Simons  theory (WRT invariant) on closed three-manifolds. We check explicitly that in  various examples Borel transforms of asymptotic expansions posses expected  analytic properties. In examples that we study we observe that contribution of  irreducible flat connections to the path integral can be recovered from  asymptotic expan…
+- **H\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\mathrm {H}}$$\end{document}-Harmonic Maaß-Jacobi forms of degree 1** — Martin Westerholt-Raum (2015), https://www.semanticscholar.org/paper/59927b1402abe4a8eab9ab443ec3ad442f4bf59b; score 7, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+  - It was shown in previous work that the one-variable μ^\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\widehat{\mu }$$\end{document}- function defined by Zwegers (and Zagier) and his indefinite theta series attached to…
+- **Quantum modularity and complex Chern-Simons theory** — Tudor Dimofte, Stavros Garoufalidis (2015), arXiv:1511.05628; score 7, cited by 32
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - The Quantum Modularity Conjecture of Zagier predicts the existence of a formal power series with arithmetically interesting coefficients that appears in the asymptotics of the Kashaev invariant at each root of unity. Our goal is to construct a power series from a Neumann-Zagier datum (i.e., an ideal triangulation of the knot complement and a geometric solution to the gluing equations) and a comple…
+- **Braiding operator via quantum cluster algebra** — K. Hikami, Rei Inoue (2014), arXiv:1404.2009; score 7, cited by 23
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We construct a braiding operator in terms of the quantum dilogarithm function based on the quantum cluster algebra. We show that it is a q-deformation of the R ?> -operator for which hyperbolic octahedron is assigned. Also shown is that, by taking q to be a root of unity, our braiding operator reduces to the Kashaev R K ?> -matrix up to a simple gauge-transformation. This article is part of a spec…
+- **Half-integral weight Eichler integrals and quantum modular forms** — Kathrin Bringmann, Larry Rolen (2014), arXiv:1409.3781; score 7, cited by 43
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Vassiliev invariants and a strange identity relate
+  - In analogy with the classical theory of Eichler integrals for integral weight modular forms, Lawrence and Zagier considered examples of Eichler integrals of certain half-integral weight modular forms. These served as early prototypes of a new type of object, which Zagier later called a quantum modular form. Since then, a number of others have studied similar examples. Here we develop the theory in…
+- **Radial limits of mock theta functions** — Kathrin Bringmann, Larry Rolen (2014), arXiv:1409.3782; score 7, cited by 27; **already in candidates-2026-12-06**
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Inspired by the original definition of mock theta functions by Ramanujan, a number of authors have considered the question of explicitly determining their behavior at the cusps. Moreover, these examples have been connected to important objects such as quantum modular forms and ranks and cranks by Folsom, Ono, and Rhoades. Here, we solve the general problem of understanding Ramanujan’s definition e…
+- **On the q-Pell sequences and sums of tails** — A. Patkowski (2013), arXiv:1312.0134; score 7, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part II; cites: q-Identities for Maass waveforms
+  - We examine the q-Pell sequences and their applications to weighted partition theorems and values of L-functions. We also put them into perspective with sums of tails. It is shown that there is a deeper structure between two-variable generalizations of Rogers-Ramanujan identities and sums of tails, by offering examples of an operator equation considered in a paper published by the present author. T…
+- **A pr 2 01 3 FROM STATE INTEGRALS TO q-SERIES** — Stavros Garoufalidis (2013), https://www.semanticscholar.org/paper/476fbebcf7a9b4cccc49e9af17dfe49ba72eec44; score 7, cited by 0
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+- **Asymptotic expansions, $L$-values and a new Quantum Modular Form** — Edgar Costa, K. Debaene, João Guerreiro (2013), arXiv:1311.3469; score 7, cited by 1
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - In 2010 Zagier introduced the notion of a quantum modular form. One of his first examples was the "strange" function $F(q)$ of Kontsevich. Here we produce a new example of a quantum modular form by making use of some of Ramanujan's mock theta functions. Using these functions and their transformation behaviour, we also compute asymptotic expansions similar to expansions of $F(q)$.
+- **A “strange” vector-valued quantum modular form** — Larry Rolen, Robert Schneider (2013), https://www.semanticscholar.org/paper/2d22788b7a5e22690f46b2718292c2a045d3dcbd; score 7, cited by 0
+  - via: cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+- **Mixed mock modular q-series** — Jeremy Lovejoy, Robert Osburn (2013), arXiv:1304.1905; score 7, cited by 14
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  - Mixed mock modular forms are functions which lie in the tensor space of mock modular forms and modular forms. As q-hypergeometric series, mixed mock modular forms appear to be much more common than mock theta functions. In this survey, we discuss some of the ways such series arise.
+- **Quantum knot invariants** — Stavros Garoufalidis (2012), arXiv:1201.3314; score 7, cited by 26
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.; cites: Vassiliev invariants and a strange identity relate
+  - This is a survey talk on one of the best known quantum knot invariants, the colored Jones polynomial of a knot, and its relation to the algebraic/geometric topology and hyperbolic geometry of the knot complement. We review several aspects of the colored Jones polynomial, emphasizing modularity, stability and effective computations. The talk was given in the Mathematische Arbeitstagung June 24–July…
+- **Modular forms arising from Q(n) and Dyson's rank** — Maria Monks, Ken Ono (2011), https://www.semanticscholar.org/paper/273dd5491db2aa18a8a4aa25f4e72b7a0079b2a3; score 7, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Let R(w;q) be Dyson@?s generating function for partition ranks. For roots of unity @z 1, it is known that R(@z;q) and R(@z;1/q) are given by harmonic Maass forms, Eichler integrals, and modular units. We show that modular forms arise from G(w;q), the generating function for ranks of partitions into distinct parts, in a similar way. If D(w;q):=(1+w)G(w;q)+(1-w)G(-w;q), then for roots of unity @z +/…
+- **Nahm’s conjecture and coset models: a systematic search for matching parameters** — Sinéad Keegan, W. Nahm (2011), arXiv:1103.4986; score 7, cited by 4
+  - via: cites: The dilogarithm function.
+  - When is a q-series modular? This is an interesting open question in mathematics that has deep connections to conformal field theory. In this paper, we define a particular r-fold q-hypergeometric series fA, B, C, with data given by a matrix A, a vector B and a scalar C, all rational, and ask when fA, B, C is modular. In the past much work has been done to predict which values of A give rise to modu…
+- **Tetrahedra of flags, volume and homology of SL.3/** — N. Bergeron, E. Falbel, Antonin Guilloux (2011), arXiv:1101.2742; score 7, cited by 48
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - In the paper we define a “volume” for simplicial complexes of flag tetrahedra. This generalizes and unifies the classical volume of hyperbolic manifolds and the volume of CR tetrahedral complexes considered in Falbel [6], and Falbel and Wang [8]. We describe when this volume belongs to the Bloch group and more generally describe a variation formula in terms of boundary data. In doing so, we recove…
+- **A Unified Partial and Mock Theta Function** — Robert C. Rhoades (2011), arXiv:1111.1495; score 7, cited by 3
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Unary theta functions have played a significant role in the theory of holomorphic modular forms and modular $L$-functions. A partial theta functions is defined analogously, but the sum is over part of the integer lattice. Such sums fail to have modular properties. We give a construction which unifies these partial theta functions with the mock theta function introduced by Ramanujan. The modularity…
+- **3-Manifolds and 3d Indices** — Tudor Dimofte, D. Gaiotto, S. Gukov (2011), arXiv:1112.5179; score 7, cited by 393
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - We identify a large class R of three-dimensional N = 2 superconformal  field theories. This class includes the effective theories T_M of M5-branes  wrapped on 3-manifolds M, discussed in previous work by the authors,  and more generally comprises theories that admit a UV description as  abelian Chern–Simons-matter theories with (possibly non-perturbative)  superpotential. Mathematically, class R m…
+- **Dyson’s ranks and Maass forms** — Kathrin Bringmann, Ken Ono (2010), https://www.semanticscholar.org/paper/3ff99b4689d1c2e554c7f4bdcfb7ec0d16fee641; score 7, cited by 241; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **New identities involving sums of the tails related to real quadratic fields** — Kathrin Bringmann, B. Kane (2010), https://www.semanticscholar.org/paper/e07d19dbe3b1c1862838da31828f8a19842e2b1e; score 7, cited by 7; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate
+  - In previous work, the authors discovered new examples of q-hypergeometric series related to the arithmetic of $\mathbb {Q}(\sqrt{2})$ and $\mathbb{Q}(\sqrt{3})$. Building on this work, we construct in this paper sum of the tails identities for which some which some of these functions occur as error terms. As an application, we obtain formulas for the generating function of a certain zeta functions…
+- **The extended Bloch group and algebraic K-theory** — Christian K. Zickert (2009), arXiv:0910.4005; score 7, cited by 22
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: The dilogarithm function.
+  - We define an extended Bloch group for an arbitrary field F, and show that this group is canonically isomorphic to K_3^ind(F) if F is a number field. This gives an explicit description of K_3^ind(F) in terms of generators and relations. We give a concrete formula for the regulator, and derive concrete symbol expressions generating the torsion. As an application, we show that a hyperbolic 3-manifold…
+- **A Volume Function for CR Tetrahedra** — E. Falbel (2009), arXiv:0907.2305; score 7, cited by 5
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We define a volume function on configurations of four points in the 3-sphere which is invariant under the action of PU(2,1), the automorphism group of the CR structure defined on the sphere by its embedding in complex 2-space. We show that the volume function, constructed using appropriate combinations of the dilogathm function of Bloch-Wigner, satisfies a five term relation in a more general cont…
+- **(non)commutative f-un geometry** — L. le Bruyn (2009), arXiv:0909.2522; score 7, cited by 1
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+  - Stressing the role of dual coalgebras, we modify the definition of affine schemes over the 'field with one element'. This clarifies the appearance of Habiro-type rings in the commutative case, and, allows a natural noncommutative generalization, the study of representations of discrete groups and their profinite completions being our main motivation.
+- **MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FROM REAL QUADRATIC FIELDS** — Kathrin Bringmann, B. Kane (2008), arXiv:0812.4397; score 7, cited by 28; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Andrews, Dyson, and Hickerson showed that 2 q-hypergeometric series, going back to Ramanujan, are related to real quadratic fields, which explains interesting properties of their Fourier coefficients. There is also an interesting relation of such series to automorphic forms. Here we construct more such examples arising from interesting combinatorial statistics.
+- **DURFEE SYMBOLS AND WEAK MAASS FORMS** — Kathrin Bringmann (2008), https://www.semanticscholar.org/paper/9dd85aca6e9f51ba2029a381d6de793095a3303f; score 7, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **ON THE EXPLICIT CONSTRUCTION OF HIGHER DEFORMATIONS OF PARTITION STATISTICS** — Kathrin Bringmann (2007), arXiv:0707.1717; score 7, cited by 144; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - The modularity of the partition generating function has many important consequences, for example asymptotics and congruences for p(n). In a series of papers the author and Ono (12, 13) connected the rank, a partition statistic introduced by Dyson, to weak Maass forms, a new class of functions which are related to modular forms and which were rst considered in (11). Here we do a further step toward…
+- **Andrew's 2-marked Durfee symbols and weak Maass forms** — Kathrin Bringmann (2007), https://www.semanticscholar.org/paper/88a326e1b4b96a85c099552bb0cda00e4b6e6f05; score 7, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Conformal Field Theory and Torsion Elements of the Bloch Group** — W. Nahm (2004), arXiv:hep-th/0404120; score 7, cited by 109
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We argue that rational conformally invariant quantum field theories in two dimensions are closely related to torsion elements of the algebraic K-theory group K_3(C). If such a theory has an integrable matrix perturbation with purely elastic scattering matrix, then the partition function has a canonical sum representation. Its asymptotic behaviour is given in terms of the solution of an algebraic e…
+- **DIFFERENCE EQUATION OF THE COLORED JONES POLYNOMIAL FOR TORUS KNOT** — K. Hikami (2004), arXiv:math/0403224; score 7, cited by 60
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We prove that the N-colored Jones polynomial for the torus knot satisfies the second order difference equation, which reduces to the first order difference equation for a case of . We show that the A-polynomial of the torus knot can be derived from the difference equation. Also constructed is a q-hypergeometric type expression of the colored Jones polynomial for .
+- **A-polynomial and Bloch invariants of hyperbolic 3-manifolds** — Abhijit Champanerkar (2003), https://www.semanticscholar.org/paper/26afbffed31d6b00ffefc92c178ddeceed14bc00; score 7, cited by 54
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+- **Hilbert’s 3rd Problem and Invariants of 3–manifolds** — W. Neumann (1997), arXiv:math/9712226; score 7, cited by 49
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - This paper is an expansion of my lecture for David Epstein’s birthday, which traced a logical progression from ideas of Euclid on subdividing polygons to some recent research on invariants of hyperbolic 3– manifolds. This “logical progression” makes a good story but distorts history a bit: the ultimate aims of the characters in the story were often far from 3–manifold theory. We start in section 1…
+- **Higher moments of twisted Kloosterman sums and the arithmetic of algebraic varieties** — M. Dutta, N. Saikia (2026), arXiv:2611.16713; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs; rec: fifth order mock theta, state integrals, quantum modularity
+  - For an odd prime $p,$ consider the affine varieties $X_k: \sum\limits_{i=1}^{k}(x_i+x_i^{-1})=0$ over the finite field $\F_p.$ In this paper, a key feature of our work is arithmetic interpretation between the higher power moments of Kloosterman sums, modular forms and arithmetic geometry of the varieties $X_5$ and $X_6$ through their rational point counts. Our main results provide two distinct exp…
+- **The WZ pair and finite congruences** — Xiang Chen, Jun-Yan Liu, Heng-Fei Lu (2026), arXiv:2610.16844; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs; rec: fifth order mock theta, state integrals, quantum modularity
+  - We construct a meromorphic Wilf--Zeilberger pair for the hypergeometric series for \(3\ln 2\), completing the WZ proof left open by Guillera and Rogers. The same pair yields a one-parameter identity and, after a half-integer shift and differentiation, an inverse-binomial series for \(\zeta(3)\). We also study the finite truncations of the logarithmic series. For every prime \(p\ge 5\), we prove th…
+- **Quasimodularity of $q$-series associated to root lattices** — A. Milas, Jan-Willem M. van Ittersum (2026), arXiv:2610.40034; score 6, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs; rec: fifth order mock theta, state integrals, quantum modularity
+  - Motivated by conjectures arising in part from the study of class-$\mathcal{S}$ vertex algebras associated with four-dimensional supersymmetric field theories, we study multiple $q$-zeta functions attached to finite-dimensional simple Lie algebras. We prove their conjectured quasimodularity for all classical Lie algebras of types $A$, $B$, $C$, and $D$, as well as a more general Weyl-symmetrized ve…
+- **From Inverse Vandermonde Matrices to the Shift Structure of the Dirichlet Eta and Beta Functions** — Serge Iovleff (2026), arXiv:2610.26408; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs; rec: fifth order mock theta, state integrals, quantum modularity
+  - We investigate the asymptotic behavior of the inverse of Vandermonde matrices with nodes drawn from the quadratic sequences $u\_n = n^2$ and $u\_n = (n -1/2 )^2$. We derive new limiting formulas for the entries of the inverses, expressed through the even and odd central factorial numbers. These formulas are then used to study the asymptotic behavior of a ratio of determinants involving a modified …
+- **Cabling and equisingularity for lattice counts on plane curve singularities** — A. Oblomkov (2026), arXiv:2611.39280; score 6, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $A\subset\mathbb{F}_q[[t]]$ be a plane branch with delta invariant $\delta$, and let $E_A(n)$ count the $A$-submodules of $\mathbb{F}_q[[t]]^n$ which generate the whole module over $\mathbb{F}_q[[t]]$. In every characteristic, we prove that $E_A(n)$ is a polynomial in $q$ with integer coefficients determined by $n$ and the multiplicity sequence of $A$, and give a finite algorithm for its compu…
+- **The commuting scheme of $\mathfrak{g}_2$ and a degree formula for commuting schemes** — Pallav Goyal (2026), arXiv:2610.05018; score 6, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Over a field of characteristic zero, we show that the commuting scheme of the exceptional Lie algebra $\mathfrak{g}_2$ is Cohen-Macaulay and normal (in particular, reduced). We determine its Hilbert series, show that it has degree $1825$ and is not Gorenstein, and determine an explicit linear system of parameters. A crucial ingredient of (one of) our proofs is a root theoretic formula for the degr…
+- **Exceptional Sign Pairs in Oscillatory Asymptotics and Conjectures of Andrews** — Jayashree Kalita (2026), arXiv:2607.20858; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The dilogarithm function.; cites: q-Identities for Maass waveforms
+  - In this paper, we prove an \emph{exceptional sign pair phenomenon} for a general family of integer sequences with exponentially growing oscillatory asymptotics. This resolves, in particular, conjectural sign patterns proposed by Andrews in a 1986 paper for three $q$-series from Ramanujan's Lost Notebook, namely $v_2(q), v_3(q),$ and $v_4(q)$. Recent work of Kundu, Storzer, Wang, and the author est…
+- **Two roles of Alexander in two Kashaev phases** — D. Galakhov, A. Morozov (2026), arXiv:2605.31588; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - The crucial feature of resurgence theory is the ambiguity of non-perturbative behavior, reflected either in the different choices of integration contours or in the existence of several solutions to Ward identities. This is well illustrated by considering exactly solvable models, of which the prominent example is Chern-Simons theory. Its important chapter, which should have a direct generalization …
+- **3d-3d correspondence and abelian flat connection** — Hee-Joong Chung (2026), arXiv:2603.05236; score 6, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We realize a homological block of a knot complement in S3 for Gℂ = SL(2, ℂ) as a half-index of a 3d N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document} = 2 theory via an expression of the hom…
+- **Odd unimodal sequences** — Kathrin Bringmann, Jeremy Lovejoy (2025), https://www.semanticscholar.org/paper/d146718afcc109ddd3b03f49a50d9f25a8d211bf; score 6, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo
+  - . In this paper we study odd unimodal and odd strongly unimodal sequences. We use q -series methods to (cid:28)nd several fundamental generating functions. Employing the Euler(cid:21)Maclaurin summation formula we obtain the asymptotic main term for both types of sequences. We also (cid:28)nd families of congruences modulo 4 for the number of odd strongly unimodal sequences.
+- **On the behavior of the colored Jones polynomial of the figure-eight knot under modular transformations** — C. Aistleitner, Manuel Hauke (2025), arXiv:2510.02188; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - The colored Jones polynomial $J_{K,N}$ is an important quantum knot invariant in low-dimensional topology. In his seminal paper on quantum modular forms, Zagier predicted the behavior of $J_{K,0}(e^{2 \pi i x})$ under the action of $SL_2(\mathbb{Z})$ on $x \in \mathbb{Q}$. More precisely, Zagier made a prediction on the asymptotic value of the quotient $J_{K,0}(e^{2 \pi i \gamma(x)})/ J_{K,0}(e^{2…
+- **Mirror symmetry and level-rank duality for 3d N=4\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\mathcal {N} = 4$$\en** — T. Creutzig, Niklas Garner, Hee-Cheol Kim (2024), arXiv:2406.00138; score 6, cited by 9
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We introduce a family of 3d N=4\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\mathcal {N}=4$$\end{document} superconformal field theories that have zero-dimensional Coulomb and Higgs branches and propose that the rat…
+- **A general $q$-series transformation and its applications to multi-sum Rogers-Ramanujan-Slater identities** — Jia-Nan Xu, Xin-Rong Ma (2024), arXiv:2403.01064; score 6, cited by 0
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - In the present paper, we establish a general transformation for $q$-series which contains L. Wang et al's transformation involved in Nahm series. As direct applications, some concrete new transformation formulas for the ${}_{r+1}\phi_r$ series as well as $q$-identities of multi-sum Rogers-Ramanujan-Slater type are presented.
+- **Odd unimodal sequeneces** — Kathrin Bringmann, Jeremy Lovejoy (2023), arXiv:2308.11556; score 6, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo
+  - In this paper we study odd unimodal and odd strongly unimodal sequences. We use $q$-series methods to find several fundamental generating functions. Employing the Euler--Maclaurin summation formula we obtain the asymptotic main term for both types of sequences. We also find families of congruences modulo $4$ for the number of odd strongly unimodal sequences.
+- **A domain free of the zeros of the partial theta function** — V. Kostov (2023), https://www.semanticscholar.org/paper/cc42b97830927e033ca7bd79905f02b230352ccf; score 6, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The partial theta function is the sum of the series \medskip\centerline{$\displaystyle\theta (q,x):=\sum\nolimits _{j=0}^{\infty}q^{j(j+1)/2}x^j$,}\medskip\noi where $q$is a real or complex parameter ($|q|<1$). Its name is due to similaritieswith the formula for the Jacobi theta function$\Theta (q,x):=\sum _{j=-\infty}^{\infty}q^{j^2}x^j$. The function $\theta$ has been considered in Ramanujan's l…
+- **Distributions of parity differences and biases in partitions into distinct parts** — Siu-Hang Man (2023), arXiv:2306.11909; score 6, cited by 0
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - For a partition $\lambda \vdash n$, we let $\operatorname{pd}(\lambda)$, the parity difference of $\lambda$, be the number of odd parts of $\lambda$ minus the number of even parts of $\lambda$. We prove for $c_0\in\mathbb{R}$ an asymptotic expansion for the number of partitions of $n$ into distinct parts with normalised parity difference $n^{- 1/4}\operatorname{pd}(\lambda)$ greater than $c_0$ as …
+- **Torus links $T_{2s,2t}$ and $(s,t)$-log VOA** — K. Hikami, Shoma Sugimoto (2023), arXiv:2306.03338; score 6, cited by 2
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We reveal an intimate connection between the torus link $T_{2s,2t}$ and the logarithmic $(s,t)$ VOA. We show that the singlet character of $(s,t)$-log VOA at the root of unity coincides with the Kashaev invariant and that it has a property of the quantum modularity. Also shown is that the tail of the $N$-colored Jones polynomial gives the character. Furthermore we propose a geometric method to com…
+- **The Descendants of the 3d-Index** — Zhi-Hao Duan, Stavros Garoufalidis, Jie Gu (2022), arXiv:2301.00098; score 6, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F; cites: Volumes of hyperbolic three-manifolds
+  - In the study of 3d-3d correspondence occurs a natural $q$-Weyl algebra associated to an ideal triangulation of a 3-manifold with torus boundary components, and a module of it. We study the action of this module on the (rotated) 3d-index of Dimofte-Gaiotto-Gukov and we conjecture some structural properties: bilinear factorization in terms of holomorphic blocks, pair of linear $q$-difference equatio…
+- **Two New Bailey Lattices and Their Applications** — Zeya Jia, B. Khan, Praveen Agarwal, Qiuxia Hu (2021), https://www.semanticscholar.org/paper/b97186679907c45526c0a8bfc51e7f4ad9c3c611; score 6, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - In our present investigation, we develop two new Bailey lattices. We describe a number of q-multisums new forms with multiple variables for the basic hypergeometric series which arise as consequences of these two new Bailey lattices. As applications, two new transformations for basic hypergeometric by using the unit Bailey pair are derived. Besides it, we use this Bailey lattice to get some kind o…
+- **Asymptotics for Bailey-type mock theta functions** — Taylor Garnowski (2021), arXiv:2101.03136; score 6, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - We compute asymptotic estimates for the Fourier coefficients of two mock theta functions, which come from Bailey pairs derived by Lovejoy and Osburn. To do so, we employ the circle method due to Wright and a modified Tauberian theorem. We encounter cancelation in our estimates for one of the mock theta functions due to the auxiliary function θn,p\documentclass[12pt]{minimal} \usepackage{amsmath} \…
+- **Asymptotic distribution of odd balanced unimodal sequences with rank congruent to a modulo c** — Taylor Garnowski (2021), arXiv:2106.10320; score 6, cited by 0
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  - Kim et al. (Proc Am Math Soc 144:687–3700, 2016) introduced the notion of odd-balance unimodal sequences in 2016. Like was shown by Bryson et al. (Proc Natl Acad Sci USA 109:16063–16067, 2012) for the generating function of strongly unimodal sequences, the generating function for odd-balanced unimodal sequences also has quantum modular behavior. Odd-balanced unimodal sequences thus appear to be a …
+- **On Certain Series of Hecke-Type** — H. Chan, Zhi-Guo Liu (2020), https://www.semanticscholar.org/paper/92839253982390f3739ef27d635fdb1fa22ac4f8; score 6, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  -      Around 2004, J. Lovejoy proved three Hecke-type series identities using Bailey pairs. In this article, we prove Lovejoy’s identities using transformation formulas for q-series discovered by Z.G. Liu in 2013. Some new Hecke-type series are also derived. Our approach also allows us to derive some new Hecke-type identities.      
+- **Non-semisimple invariants and Habiro’s series** — A. Beliakova, K. Hikami (2020), arXiv:2009.13285; score 6, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+  - In this paper we establish an explicit relationship between Habiro's cyclotomic expansion of the colored Jones polynomial (evaluated at a p-th root of unity) and the Akutsu-Deguchi-Ohtsuki (ADO) invariants of the double twist knots. This allows us to compare the Witten-Reshetikhin-Turaev (WRT) and Costantino-Geer-Patureau (CGP) invariants of 3-manifolds obtained by 0-surgery on these knots. The di…
+- **Rademacher's conjecture and expansions at roots of unity of products generating restricted partitions** — Cormac O'Sullivan (2020), arXiv:2001.08115; score 6, cited by 2
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: The dilogarithm function.; cites: Vassiliev invariants and a strange identity relate
+  - The generating function for restricted partitions is a finite product with a Laurent expansion at each root of unity. The question of the behavior of these Laurent coefficients as the size of the product increases goes back to Rademacher and his work on partitions. Building on the methods of Drmota, Gerhold and previous results of the author, we complete this description and give the full asymptot…
+- **A unification of the ADO and colored Jones polynomials of a knot** — Sonny Willetts (2020), arXiv:2003.09854; score 6, cited by 22
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - In this paper we prove that the family of colored Jones polynomials of a knot in $S^3$ determines the family of ADO polynomials of this knot. More precisely, we construct a two variables knot invariant unifying both the ADO and the colored Jones polynomials. On one hand, the first variable $q$ can be evaluated at $2r$ roots of unity with $r \in \Bbb N^*$ and we obtain the ADO polynomial over the A…
+- **Further 𝑞-series identities and conjectures
+ relating false theta functions and
+ characters** — Chris Jennings-Shaffer, A. Milas (2020), arXiv:2005.13620; score 6, cited by 8
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - In this short note, a companion of [20], we discuss several families of $q$-series identities in connection to false and mock theta functions, characters of modules of vertex algebras, and "sum of tails".
+- **Quantum Jacobi forms in number theory, topology, and mathematical physics** — Amanda Folsom (2019), https://www.semanticscholar.org/paper/0b48107e97bfd2845b927dca56857e16f3fcc126; score 6, cited by 9; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms; cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo
+- **BPS invariants for 3-manifolds at rational level K** — Hee-Joong Chung (2019), arXiv:1906.12344; score 6, cited by 12
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: The dilogarithm function.; cites: Vassiliev invariants and a strange identity relate
+  - We consider the Witten-Reshetikhin-Turaev invariants or Chern-Simons partition functions at or around roots of unity q=e2πiK\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ q={e}^{\frac{2\pi i}{K}} $$\end{document} wit…
+- **Searching for modular companions** — S. Kanade (2019), arXiv:1902.05199; score 6, cited by 8
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou
+  - In this note, we report on the results of a computer search performed to find possible modular companions to certain $q$-series identities and conjectures. For the search, we use conditions arising from the asymptotics of Nahm sums. We focus on two sets of identities: Capparelli's identities, and certain partition conjectures made by the author jointly with Matthew C. Russell.
+- **Asymptotics of some quantum invariants of the Whitehead chains.** — Ka Ho Wong (2019), arXiv:1912.10638; score 6, cited by 9
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper, we study the generalized volume conjecture of the colored Jones polynomials of the Whitehead chains with one belt colored by $M_1$ and all the clasps colored by $M_2$, evaluated at $(N+\frac{1}{2})$-th root of unity, where $M_1$ and $M_2$ are sequences of integers in $N$. By considering the limiting ratios, $s_1$ and $s_2$, of $M_1$ and $M_2$ to $(N+\frac{1}{2})$, we show that the e…
+- **NATURAL MAPS FOR MEASURABLE COCYCLES OF COMPACT HYPERBOLIC MANIFOLDS** — A. Savini (2019), arXiv:1909.07712; score 6, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Abstract Let  $\operatorname {\mathrm {{\rm G}}}(n)$  be equal to either  $\operatorname {\mathrm {{\rm PO}}}(n,1),\operatorname {\mathrm {{\rm PU}}}(n,1)$  or  $\operatorname {\mathrm {\textrm {PSp}}}(n,1)$  and let  $\Gamma \leq \operatorname {\mathrm {{\rm G}}}(n)$  be a uniform lattice. Denote by  $\operatorname {\mathrm {\mathbb {H}^n_{{\rm K}}}}$  the hyperbolic space associated to  $\operat…
+- **Exponents Associated with Y-Systems and their Relationship with q-Series** — Yuma Mizuno (2018), arXiv:1812.05863; score 6, cited by 2
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Let $X_r$ be a finite type Dynkin diagram, and $\ell$ be a positive integer greater than or equal to two. The $Y$-system of type $X_r$ with level $\ell$ is a system of algebraic relations, whose solutions have been proved to have periodicity. For any pair $(X_r, \ell)$, we define an integer sequence called exponents using formulation of the $Y$-system by cluster algebras. We give a conjectural for…
+- **Alternating “strange” functions** — Robert Schneider (2018), https://www.semanticscholar.org/paper/488a81d62987d15d006e5dc05c9e381804903556; score 6, cited by 0
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+- **On the q-Pell sequences and sums of tails** — A. Patkowski (2017), https://www.semanticscholar.org/paper/520b5b38ef287746deec0a1ef8e13d994e90241d; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part II; cites: q-Identities for Maass waveforms
+- **The importance of being "strange"** — R. Schneider (2017), https://www.semanticscholar.org/paper/ea50a601a6306a4883f945b8b9d8a38813db3a97; score 6, cited by 0
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+- **More on some Mock theta double sums** — A. Patkowski (2016), arXiv:1611.09429; score 6, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - We offer some further applications of some Bailey pairs related to some mock theta functions which were established in a recent study. We discuss and offer some double-sum $q$-series, with new relationships among mock theta functions. We also offer a new relationship between the Bailey pair of Bringmann and Kane with that of Andrews.
+- **Indefinite theta series and generalized error functions** — S. Alexandrov, Sibasish Banerjee, Jan Manschot, B. Pioline (2016), arXiv:1606.05495; score 6, cited by 59; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+  - Theta series for lattices with indefinite signature $$(n_+,n_-)$$(n+,n-) arise in many areas of mathematics including representation theory and enumerative algebraic geometry. Their modular properties are well understood in the Lorentzian case ($$n_+=1$$n+=1), but have remained obscure when $$n_+\ge 2$$n+≥2. Using a higher-dimensional generalization of the usual (complementary) error function, dis…
+- **Radial Limits of the Universal Mock Theta Function $g_3$** — Min-Joo Jang, Steffen Löbrich (2015), arXiv:1504.05365; score 6, cited by 19; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Referring to Ramanujan's original definition of a mock theta function, Rhoades asked for explicit formulas for radial limits of the universal mock theta functions $g_2$ and $g_3$. Recently, Bringmann and Rolen found such formulas for specializations of $g_2$. Here we treat the case of $g_3$, generalizing radial limit results for the rank generating function of Folsom, Ono, and Rhoades. Furthermore…
+- **The Bailey transform and Hecke-Rogers identities for the universal mock theta functions** — K. Q. Ji, Alice X. H. Zhao (2014), arXiv:1406.4398; score 6, cited by 10; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Recently, Garvan obtained two-variable Hecke-Rogers identities for three universal mock theta functions g 2 ( z ; q ) , g 3 ( z ; q ) , K ( z ; q ) by using basic hypergeometric functions, and he proposed a problem of finding direct proofs of these identities by using Bailey pair technology. In this paper, we give proofs of Garvan's identities by applying Bailey's transform with the conjugate Bail…
+- **About a Partial Theta Function** — V. Kostov (2013), https://www.semanticscholar.org/paper/4e2daebfc4e74d0f17f542f448d331dfded3b811; score 6, cited by 20; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Partial theta functions are of interest to statistical physics and combinatorics, to Ramanujan type $q$-series, to asymptotic analysis and to the theory of (mock) modular forms. One such function is de ned by the series $g_q(x) :=\sum _{k=0}^{\infty}q^{k^2}x^k$. We study the real analytic in $(-1, 1)$ function $-1+2g_q(-1)$ which appears in paper [4] when the relationship of partial theta function…
+- **On the Cohomological Hall Algebra of Dynkin quivers** — Richárd Rimányi (2013), arXiv:1303.3399; score 6, cited by 27
+  - via: cites: The dilogarithm function.
+  - Consider the Cohomological Hall Algebra as defined by Kontsevich and Soibelman, associated with a Dynkin quiver. We reinterpret the geometry behind the multiplication map in the COHA, and give an iterated residue formula for it. We show natural subalgebras whose product is the whole COHA (except in the $E_8$ case). The dimension count version of this statement is an identity for quantum dilogarith…
+- **K-RUN OVERPARTITIONS AND MOCK THETA FUNCTIONS** — Kathrin Bringmann, A. Holroyd, Karl Mahlburg, M. Vlasenko (2012), arXiv:1203.6344; score 6, cited by 17
+  - via: cites: The dilogarithm function.
+  - In this paper we introduce k-run overpartitions as natural analogs to partitions without k-sequences, which were first defined and studied by Holroyd, Liggett, and Romik. Following their work as well as that of Andrews, we prove a number of results for k-run overpartitions, beginning with a double summation q-hypergeometric series representation for the generating functions. In the special case of…
+- **All-order asymptotics of hyperbolic knot invariants from non-perturbative topological recursion of A-polynomials** — G. Borot, B. Eynard (2012), arXiv:1205.2261; score 6, cited by 93
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - We propose a conjecture to compute the all-order asymptotic expansion of the colored Jones polynomial of the complement of a hyperbolic knot, J_N(q = exp(2u/N)) when N goes to infinity. Our conjecture claims that the asymptotic expansion of the colored Jones polynomial is a the formal wave function of an integrable system whose semiclassical spectral curve S would be the SL_2(C) character variety …
+- **Wall-crossing, Rogers dilogarithm, and the QK/HK correspondence** — S. Alexandrov, Daniel Persson, B. Pioline (2011), arXiv:1110.0466; score 6, cited by 81
+  - via: cites: The dilogarithm function.
+  - A bstractWhen formulated in twistor space, the D-instanton corrected hypermultiplet moduli space in $ \mathcal{N} = {2} $ string vacua and the Coulomb branch of rigid $ \mathcal{N} = {2} $ gauge theories on R3 × S1 are strikingly similar and, to a large extent, dictated by consistency with wall-crossing. We elucidate this similarity by showing that these two spaces are related under a general dual…
+- **From polygons and symbols to polylogarithmic functions** — C. Duhr, H. Gangl, J. Rhodes (2011), arXiv:1110.0458; score 6, cited by 349
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - A bstractWe present a review of the symbol map, a mathematical tool introduced by Goncharov and used by him and collaborators in the context of $ \mathcal{N} $ = 4 SYM for simplifying expressions among multiple polylogarithms, and we recall its main properties. A recipe is given for how to obtain the symbol of a multiple polylogarithm in terms of the combinatorial properties of an associated roote…
+- **On cluster theory and quantum dilogarithm identities** — B. Keller (2011), arXiv:1102.4148; score 6, cited by 56
+  - via: cites: The dilogarithm function.
+  - These are expanded notes from three survey lectures given at the 14th International Conference on Representations of Algebras (ICRA XIV) held in Tokyo in August 2010. We first study identities between products of quantum dilogarithm series associated with Dynkin quivers following Reineke. We then examine similar identities for quivers with potential and link them to Fomin-Zelevinsky's theory of cl…
+- **Resurgence of the Kontsevich-Zagier series** — O. Costin, Stavros Garoufalidis (2011), https://www.semanticscholar.org/paper/151b6457f0e5a35f895fe2de74bb97335399f8d2; score 6, cited by 23
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+- **Quantum Field Theory and the Volume Conjecture** — Tudor Dimofte, S. Gukov (2010), arXiv:1003.4808; score 6, cited by 47
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The volume conjecture states that for a hyperbolic knot K in the three-sphere S^3 the asymptotic growth of the colored Jones polynomial of K is governed by the hyperbolic volume of the knot complement S^3\K. The conjecture relates two topological invariants, one combinatorial and one geometric, in a very nonobvious, nontrivial manner. The goal of the present lectures is to review the original stat…
+- **Number theoretic properties of generating functions related to Dyson's rank for partitions into distinct parts** — Maria Monks (2009), https://www.semanticscholar.org/paper/67f8225cfe1cee5bcb0552d9d7a1671f5b2d2a9c; score 6, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+- **DYSON’S RANK FOR** — Maria Monks (2009), https://www.semanticscholar.org/paper/6d57521d50f08cdfc2bf872a91677f341411443e; score 6, cited by 24; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+- **50 Years of Bailey’s Lemma** — S. O. Warnaar (2009), arXiv:0910.2062; score 6, cited by 127; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Half a century ago, The Proceedings of the London Mathematical Society published W. N. Bailey’s influential paper Identities of the Rogers-Ramanujan type [16]. The main result therein, which was inspired by Rogers’ second proof of the Rogers-Ramanujan identities [49] (and also [48,28,15]), is what is now known as Bailey’s lemma. To celebrate the occasion of the lemma’s fiftiest birthday we present…
+- **Hecke Type Formula for Unified Witten–Reshetikhin–Turaev Invariants as Higher-Order Mock Theta Functions** — K. Hikami (2007), https://www.semanticscholar.org/paper/ebde800430486081b08af2c8e0f06c35c5e7ad74; score 6, cited by 22
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+- **Gevrey series in quantum topology** — Stavros Garoufalidis, T. Lê (2006), arXiv:math/0609618; score 6, cited by 13
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+  - Abstract Our aim is to prove that two formal power series of importance to quantum topology are Gevrey. These series are the Kashaev invariant of a knot (reformulated by Huynh and the second author) and the Gromov norm of the LMO of an integral homology 3-sphere. It follows that the power series associated to a simple Lie algebra and a homology sphere is Gevrey. Contrary to the case of analysis, o…
+- **GENERALIZED ORIENTATIONS AND THE BLOCH INVARIANT** — M. Matthey, W. Pitsch, J. Scherer (2006), arXiv:math/0607496; score 6, cited by 4
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - For compact hyperbolic 3-manifolds we lift the Bloch invariant defined by Neumann and Yang to an integral class in K3(C). Applying the Borel and the Bloch regulators, one gets back the volume and the Chern-Simons invariant of the manifold. We also discuss the non-compact case, in which there appears a Z/2-ambiguity.
+- **ON HABIRO'S CYCLOTOMIC EXPANSIONS OF THE OHTSUKI INVARIANT** — R. Lawrence, Ofer Ron (2005), arXiv:math/0501549; score 6, cited by 5
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - We give a self-contained treatment of Le and Habiro's approach to the Jones function of a knot and Habiro's cyclotomic form of the Ohtsuki invariant for manifolds obtained by surgery around a knot. On the way we reproduce a state sum formula of Garoufalidis and Le for the colored Jones function of a knot. As a corollary, we obtain bounds on the growth of coefficients in the Ohtsuki series for mani…
+- **Mock (false) theta functions as quantum invariants** — K. Hikami (2005), arXiv:math-ph/0506073; score 6, cited by 56
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We show a correspondence between the SU(2) Witten--Reshetikhin--Turaev invariant for the Seifert manifold M(p,q,r) and Ramanujan's mock theta functions.
+- **On the colored Jones polynomial and the Kashaev invariant** — Vu Q. Huynh, T. Lê (2005), arXiv:math/0503296; score 6, cited by 38
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We express the colored Jones polynomial as the inverse of the quantum determinant of a matrix with entries in the q-Weyl algebra of q-operators, evaluated at the trivial function (plus simple substitutions). The Kashaev invariant is proved to be equal to another special evaluation of the determinant. We also discuss the similarity between our determinant formula of the Kashaev invariant and the de…
+- **Asymptotics of the colored Jones polynomial and the A-polynomial** — K. Hikami (2004), arXiv:math-ph/0407043; score 6, cited by 13
+  - via: cites: Vassiliev invariants and a strange identity relate; cites: Volumes of hyperbolic three-manifolds
+  - Abstract We study Gukov's conjecture, which relates an asymptotics of the colored Jones polynomial to the A-polynomial, in the case of twist knots. We show that an asymptotics of the N -colored Jones polynomial with q = exp ( 2 π i r / N ) in large N limit is dominated by the Neumann–Zagier potential function which gives the A-polynomial. We also discuss a case of torus knots.
+- **Kashaev's Conjecture and the Chern-Simons Invariants of Knots and Links** — H. Murakami, J. Murakami, M. Okamoto, T. Takata (2002), arXiv:math/0203119; score 6, cited by 112
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - R. M. Kashaev conjectured that the asymptotic behavior of the link invariant he introduced [Kashaev 951, which equals the colored Jones polynomial evaluated at a root of unity, determines the hyperbolic volume of any hyperbolic link complement. We observe numerically that for knots 63, 89 and 820 and for the Whitehead link, the colored Jones polynomials are related to the hyperbolic volumes and th…
+- **Max-Planck-Institut für Mathematik Bonn Resurgence of Habiro elements** — Samuel C. Crew, A. Goswami, Robert Osburn (None), https://www.semanticscholar.org/paper/51ed824fa770f354e3db5a0aef1143458453cd95; score 6, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Certain Results Involving Continued Fractions of Bilateral q-hypergeometric Series** — G. Pant (2026), https://www.semanticscholar.org/paper/ecfa07c63d6cb02a1f8c28fa941f0ddbf56ebfac; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, making use of certain results of Ramanujan, results involving bilateral q-series and continued fractions have been established with the help of Ramanujan's summation formula in simple technique. These results are quite interesting and useful. Continued fractions for unilateral q-series have been established by many mathematicians but continued fractions for bilateral q- series are r…
+- **Frobenius-Stickelberger-type determinant identities for $(n,s)$ curves with one unrestricted Abelian argument** — G. Hesketh (2026), arXiv:2611.40921; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Frobenius-Stickelberger identities express products of elliptic sigma functions as determinants. We develop a corresponding formula for $(n,s)$ curves in which one argument vector is unrestricted, while the remaining arguments come from points on the curve. The determinant's top rows contain curve-point coordinates, and its bottom rows are explicit linear combinations of Kleinian functions and the…
+- **Cohen-Lenstra heuristics and vanishing of zeta functions for superelliptic curves over finite fields** — Hyun Jong Kim (2026), arXiv:2610.16112; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove a Cohen-Lenstra type result commenting on the distribution of class group structures amongst function fields of superelliptic curves over finite fields. We also prove a result commenting on the sparsity of such superelliptic curves whose zeta functions vanish at a fixed complex number. These results are proven via point-counting techniques on certain Hurwitz schemes generalizing technique…
+- **Towards a twistless converse theorem** — A. Booker, Min Lee, Nina Zubrilina (2026), arXiv:2611.07921; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove a finiteness theorem for Dirichlet series satisfying the Euler product, analytic continuation, and functional equation expected of a holomorphic newform. For any fixed level $N$, even weight $k$, and exponent $\sigma$, only finitely many such series have Dirichlet coefficients $\ll n^\sigma$. No hypotheses on twists by Dirichlet characters are assumed. The proof combines a combinatorial s…
+- **Orthogonality relation between $GL(3)$ coefficients and additive characters with linear and non-linear phases** — K. Venkatasubbareddy (2026), arXiv:2610.18928; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study the distribution and oscillatory properties of prime-supported Fourier coefficients attached to a Hecke--Maass form for $\mathrm{SL}(3, \mathbb{Z})$ twisted by additive characters. For linear phases involving irrationals of finite type, we construct an automorphic variant of Vaughan's identity and exploit bilinear cancellation to obtain an unconditional power-saving estimate. For non-line…
+- **The first moment of symmetric cube $L$-functions** — Bing-Rong Huang, Anders Södergren (2026), arXiv:2611.32350; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We establish a power saving asymptotic formula for the first moment of symmetric cube central $L$-values over Hecke--Maass forms in short spectral windows. As applications, we prove quantitative non-vanishing, an almost-all Lindel\"of bound, and almost-all decay of cubic periods. We also prove the corresponding first moment asymptotic for central derivatives in the holomorphic weight aspect. Our p…
+- **Dirichlet walls beyond JT gravity and their quantum group interpretation** — L. Griguolo, Jacopo Papalini, Lorenzo Russo, D. Seminara (2026), arXiv:2611.30567; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We canonically quantize sinh dilaton gravity with finite Dirichlet boundary conditions. The reduced phase space is formulated in terms of the length of a two-sided spacelike geodesic in an effective AdS$_2$ geometry and its conjugate momentum. Canonical quantization leads to a finite-difference Schr\"odinger equation whose wavefunctions of the universe are given by $q$-hypergeometric functions. Th…
+- **The smallest-parts function and elliptic curves** — Ajitanshu Singh (2026), arXiv:2611.04387; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Recently, Ono established a new connection between partition congruences and the arithmetic of elliptic curves by expressing the partition function p(n) as a CM trace on the modular curve X0(6)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-6…
+- **Central values of additive twists of automorphic $L$-series** — S. Bettin, S. Drappeau, Jungwon Lee (2026), arXiv:2610.42008; score 5, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study series $L(x,s):=\sum_n \rho(n)e^{2\pi i n x}/n^s$, where $\rho(n)$ are Fourier coefficients of an automorphic form $\phi$ for a discrete cofinite subgroup $\Gamma\subset \mathrm{SL}(2,\mathbb{R})$ and $x\in\mathbb{R}$. Let $\mathfrak{b}\in\mathbb{R}\cup\{\infty\}$ represent a cusp of $\Gamma$. Ordering the orbit $\Gamma\mathfrak{b}$ by increasing denominators, we prove that the values $L(…
+- **A vertex operator algebra for the S-fold realisation of a non-unitary Haagerup--Izumi modular fusion category** — D. Evans (2026), arXiv:2610.26341; score 5, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We show that there exists a strongly rational vertex operator algebra $V_{11}$, proposed by Flohr, whose representation theory $\mathrm{Rep}\,V_{11}\simeq\mathrm{Sem}\otimes\mathcal Z(\sigma_2\mathcal F)$ as braided categories. Here $\mathrm{Sem}$ is the semion category (with the spherical structure in which its generator has dimension $-1$), $\mathcal F$ is Ostrik's twisted Haagerup category and …
+- **Inverse problem in difference Galois theory** — Ru-Yong Feng (2026), arXiv:2611.11397; score 5, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $C$ be an algebraically closed field of characteristic zero, and let $K=C(x)$ with $\sigma(x)=x+1$. We show that every closed subgroup $G\subseteq\GL_n(C)$ with cyclic component group $G/G^\circ$ can be realized as the \PV{} group of a system $\sigma Y=A(x)Y$. Here $G^\circ$ denotes the identity component of $G$. Moreover, we can choose the coefficient matrix to have the formal expansion $A(x)…
+- **Integral Forms of Twisted Quantum Affine Algebras and Quantum Frobenius** — Zi-Yang Jiang, N. Jing (2026), arXiv:2610.36605; score 5, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For twisted quantum affine algebras, we compare Lusztig's restricted integral form with the integral form generated by group-like toral elements and divided powers of real Drinfeld current modes. The two forms coincide over $\mathbb{Z}[q,q^{-1}]$ outside type $A_{2n}^{(2)}$. In type $A_{2n}^{(2)}$, the smallest ordinary localization over which they coincide is $\mathbb{Z}[q,q^{-1}][\Phi_{4r}(q)^{-…
+- **Graph binomial coefficients and a positivity conjecture of Guo and Krattenthaler** — M. Mirzavaziri, D. Yaqubi (2026), arXiv:2610.19249; score 5, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We investigate Conjecture 7.4 of Guo and Krattenthaler \cite{GK}, which predicts that for every positive integer $n$, the polynomial \[ P_n(q) = \frac{(1-q)^2}{(1-q^{10n-1})(1-q^{15n-1})}\qbin{30n}{5n} \] has non-negative coefficients, except for $q^1$ and $q^{125n^2-25n+3}$, which equal $-1$. We study this problem through three main perspectives: First, by linking the boundary coefficients to the…
+- **Twisted Poincar\'e series at zero on surfaces** — Tristan Humbert, Thibault Lefeuvre, Sebastián Muñoz-Thon, Zhong-Kai Tao (2026), arXiv:2611.32648; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $(\Sigma,g)$ be a closed, connected, oriented, Riemannian Anosov surface. We show that there exists an open subset $\mathcal V_g$ of the space of finite-dimensional irreducible representations of the fundamental group of $\Sigma$, whose complement has complex codimension at least one, such that the following holds: for all $x,y\in \Sigma$, $\rho \in \mathcal{V}_g$, the meromorphic extension of…
+- **Ray class groups in the cyclotomic tower** — Su Hu, Min-Soo Kim (2026), arXiv:2610.17649; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $p$ be an odd prime and let $\Sigma$ be a nonempty finite set of rational primes different from $p$. In the cyclotomic tower $\mathbb{Q}(\mu_{p^{n+1}})$, we determine the kernels of the natural maps from the minus $p$-primary ray class groups, with modulus the product of the primes above $\Sigma$, to the corresponding ordinary minus $p$-primary class groups. We give their character components …
+- **Spectral zeta functions in positive characteristic** — Su Hu, Min-Soo Kim (2026), arXiv:2610.35306; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Spectral zeta functions and zeta-regularized determinants encode the spectrum of an operator in analytic functions. Over the completion $\mathbb C_\infty$ of an algebraic closure of $\mathbb F_q((\pi))$, two features of characteristic $p$ break this classical picture. Complex powers have exponents that vary only continuously in $\mathbb Z_p$, not analytically. Scalar traces record eigenvalue multi…
+- **Characteristic cycles and Gevrey irregularity in hypergeometric families** — Sheng Tan (2026), arXiv:2610.12330; score 5, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We show that the characteristic cycle multiplicities of $A$-hypergeometric systems are upper semicontinuous in the parameter for every rational projective weight, thereby proving a conjecture of Schulze and Walther [Duke Math. J. 142 (2008), 465--509]. The proof uses a specialization formula for filtered families satisfying a fixed product support condition, expressing the difference between the s…
+- **A Hypergeometric RM Surface: Integral Monodromy and Level-11 Covers** — Devendra Tiwari (2026), arXiv:2611.07849; score 5, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We study the Jacobians of a genus-two family with real multiplication by $K=\Q(\sqrt5)$. We realize these abelian surfaces as factors of cyclic-cover Jacobians and determine their integral rank-two monodromy. For the real embedding with $\sqrt5>0$, the projective image is the Hecke group $\Delta(2,5,\infty)$; the conjugate real image is nondiscrete. After a finite base change, we give an explicit …
+- **On some problems concerning the growth of Betti numbers** — Kaito Kimura (2026), arXiv:2610.29309; score 5, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We investigate several problems concerning the growth of Betti numbers over commutative noetherian rings. First, we establish uniform positive lower and finite upper bounds for the ratios of consecutive Betti numbers of finitely generated modules of infinite projective dimension over an arbitrary local ring, giving an affirmative answer to a question of Avramov. We also prove the upper semicontinu…
+- **Parameters and lim CM sequences: the Q-sequence conjecture and Lech's formula** — M. Hochster, Olivia Strahan (2026), arXiv:2611.01439; score 5, cited by 1
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We prove that if a local ring has a weakly lim Cohen-Macaulay sequence of modules, then it satisfies the conjecture that every system of parameters is a Q-sequence. We also give a generalization of Lech's formula for the multiplicity of a local ring $(R,m)$ with respect to a system of parameters that allows a very large class of sequences of $m$-primary ideals generated by monomials in the paramet…
+- **Reconstructing Numerical Semigroups from Circulant Spectral Dimensions** — Juan Diego Vélez Caicedo, Carlos A. Cadavid (2026), arXiv:2611.14316; score 5, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - The polynomial algebra generated by the spectral moments of a family of circulant graphs consists of all eventually polynomial sequences in the graph order; as an unfiltered algebra, it therefore carries little information about the jumps. We show that its natural power-sum weight filtration retains substantially finer arithmetic data. For a finite jump set $S$ with $\gcd(S)=1$ and $M=\max S$, the…
+- **Exclusion zones for the zeros of the partial theta function** — V. Kostov (2026), arXiv:2611.36097; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - For $q\in (-1,0)$, all complex conjugate pairs of zeros of the partial theta function $\theta (q,x)=\sum_{j=0}^{\infty}q^{j(j+1)/2}x^j$ belong to the disk $\mathbb{D}_{61.64}$. For $q\in (0,1)$, all its conjugate pairs with positive real parts belong to the set $\{ |x|<5$, Re$x<2.4\}$ and avoid a set containing the right unit half-disk. Its conjugate pairs with negative real parts are known to bel…
+- **Where not to find the spectrum of the partial theta function** — Y. Gati, V. Kostov (2026), arXiv:2605.29903; score 5, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The spectrum of Ramanujan's partial theta function $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$, $q\in \mathbb{D}_1$ (the unit disk centered at the origin), $x\in \mathbb{C}$, is the set of values of the parameter $q$ for which $\theta (q,.)$ has a multiple zero. We show that there is no spectral value in the set $\mathbb{S}\cup \mathbb{D}_{c_0}$, $c_0=0.2078750206\ldots$, where $\mathbb{S}…
+- **Some analytic properties of the partial theta function** — V. Kostov (2026), arXiv:2604.05559; score 5, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We prove new properties of the zero set of Ramanujan's partial theta function $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$, $q\in (-1,0)\cup (0,1)$, $x\in \mathbb{R}$. We show that for each $q\in (0,1)$, there exists a line Re$x=-a$, $a\geq 5$, such that all real zeros of $\theta(q,.)$ lie to its left and all complex zeros to its right. A similar property is proved for $q\in (-1,0)$. For $q…
+- **BPS invariants from resurgent topological string** — Jie Gu (2026), arXiv:2611.15480; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We review recent progress on the conjectural relation between the resurgent structure of topological string free energies and BPS invariants of type II string theory compactified on the same Calabi-Yau threefold. In this picture, Borel singularities are located at integral periods associated with central charges of stable D-brane bound states, while Stokes constants encode their BPS indices, or ge…
+- **3d-3d correspondence for knot complements with finite and large N** — Hee-Joong Chung (2026), arXiv:2607.21479; score 5, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - For G = SU(N) at finite and large N, with a totally symmetric representation, we realize the homological block FK for a knot complement S3\K, given in the form of the inverted Habiro series, as a half-index of a 3d 𝒩 = 2 theory, which is expected to provide a UV description of T[M3]. From the half-index expression, it is also possible to realize the colored HOMFLY-PT polynomial by summing the resi…
+- **Skeins, $q$-series, and modularity** — Sunghyuk Park (2026), arXiv:2601.18042; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We study BPS $q$-series associated to 3-manifolds decorated by a line defect along an embedded link. We prove that these $q$-series depend only on the class of the link in the skein module, thereby defining a homomorphism from the skein module to the space of $q$-series. The image of this homomorphism is conjectured to be holomorphically quantum modular, and we verify this conjecture in an explici…
+- **Two-term Rogers dilogarithm identities over cubic fields** — Cetin Hakimoglu-Brown (2026), arXiv:2611.29740; score 5, cited by 1
+  - via: cites: The dilogarithm function.
+  - We study normalized two-term Rogers dilogarithm relations in cubic fields. For integral, nonunimodular rank-two monomial configurations whose base argument generates a totally real cubic field, finite-prime valuations force the arguments and their complements to be units. Normalization preserves the generated order and reduces the problem to two cubic families without a maximal-order assumption. I…
+- **Random complex cross ratios** — T. Marshall, G. Martin (2026), arXiv:2611.07670; score 5, cited by 0
+  - via: cites: The dilogarithm function.
+  - We study the cross ratio of four independent points chosen uniformly on the Riemann sphere. A positive integral over a two-dimensional simplex gives its normalized planar density. We then evaluate this integral in terms of the Bloch--Wigner dilogarithm, providing a closed formula. We describe its symmetries, real-axis values, moment bounds and geometric interpretations. We use these to evaluate th…
+- **Discrete Laplacian structure and kernel reduction of the gap equation in odd-dimensional large-N vector models at imaginary chemical potential** — E. Filothodoros (2026), https://www.semanticscholar.org/paper/46ab1bfe8c7f2d52501568d4f17f2033f561b8c6; score 5, cited by 0
+  - via: cites: The dilogarithm function.
+  - We identify a mathematical structure in the gap equations of the large-N Gross–Neveu model at imaginary chemical potential in odd spacetime dimensions. Using this model as the primary example, the central observation is an elementary dimensional ladder: a single centred first difference with respect to σ2\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} …
+- **Collapsing Fifty Dilogarithm Arguments to Five Terms over $\mathbb{Q}\bigl(u,\sqrt{4-3u^{2}}\bigr)$** — Cetin Hakimoglu-Brown (2026), arXiv:2608.23792; score 5, cited by 0
+  - via: cites: The dilogarithm function.
+  - We give a one-parameter functional equation for the real Rogers dilogarithm, with arguments in $\mathbb{Q}\bigl(u,\sqrt{4-3u^{2}}\bigr)$, and prove it by an explicit array of ten instances of Rogers'five-term relation: the fifty arguments so contributed cancel down to the five of the identity, which admit no shorter relation among themselves. The equation comes from a pair of integrals whose equal…
+- **Computations in weight 3 of higher Bloch groups** — H. Gangl, Paul E. Gunnells, Dan Yasaki (2026), arXiv:2610.36136; score 5, cited by 0
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah
+  - We computationally investigate a weight 3 analogue of the relationship between higher Bloch groups, algebraic K-theory, higher regulators, and special values of Dedekind zeta functions. In particular, for F a number field F, we define the pruned Bloch group B _3(F) and compare the covolume of its regulator lattice with zeta_F(3). We define a quantity kappa_3(F), which is conjecturally an integer, …
+- **The cyclosyntomic regulator of a number field** — Tess Bouis, Quentin Gazda (2026), arXiv:2602.21894; score 5, cited by 0
+  - via: cites: The Habiro ring of a number field
+  - We construct a q-deformation of the p-adic regulator of a number field, called the cyclosyntomic regulator, building on the Habiro ring of Garoufalidis-Scholze-Wheeler-Zagier. The key new ingredient in our construction is a refinement of Sulyma's norm maps in prismatic cohomology, which interpolate between classical powers and Frobenius maps at various prime numbers p. Furthermore, we compute the …
+- **Cyclotomic Newton Expansions and a Rank-Uniform Integer-Valued Newton Completion** — Hong-Huai Fang, Tian Zhou (2026), arXiv:2608.29585; score 5, cited by 2
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - Let $J_r^{SU(n)}(K;q)$ denote the reduced $SU(n)$ quantum invariant of a zero-framed knot $K$, colored by the $r$th symmetric power of the defining representation and normalized to be $1$ for the unknot. For every fixed $n\ge2$ we prove the Chen--Liu--Zhu cyclotomic expansion conjecture: there are unique coefficients $H_k^{(n)}(K;q)\in\mathbb{Z}[q^{\pm1}]$ such that \[ J_r^{SU(n)}(K;q)=\sum_{k=0}^…
+- **Deferred Cyclotomic Representation for Stable and Exact Evaluation of q-Hypergeometric Series** — S. K. Asante (2026), arXiv:2604.13196; score 5, cited by 1
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  -   We introduce a cyclotomic representation for finite      q    q        -hypergeometric series and      q    q        -deformed amplitudes that separates algebraic structure from evaluation. By expressing each summand in a sparse exponent basis over irreducible cyclotomic polynomials, all products and ratios of quantum factorials reduce to integer vector arithmetic. This ensures that cancellation…
+- **Teichm\"uller TQFT version of the 3D-index** — Davide Saccardo (2026), arXiv:2612.07573; score 5, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The Woronowicz quantum dilogarithm on $\mathbb{T}\times\mathbb{Z}$ gives rise to a face-type TQFT and two edge-type TQFTs. Garoufalidis and Kashaev constructed the $\mathbb{T}\times\mathbb{T}$ edge theory, which recovers their meromorphic 3D-index, while the other two theories remained missing. By extending the angle group from $\mathbb{R}$ to $\mathbb{R}\times\mathbb{Z}$, we construct the face th…
+- **Infinite circle patterns in the Weil-Petersson class** — Wai-Yeung Lam (2026), arXiv:2603.09639; score 5, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Analogous to Weil-Petersson quasicircles, we investigate infinite circle patterns in the Euclidean plane parameterized by discrete harmonic functions of finite Dirichlet energy. The space of such circle patterns forms an infinite-dimensional Hilbert manifold homeomorphic to the Sobolev space of half-differentiable functions on the unit circle. The Hilbert manifold is equipped with a Riemannian met…
+- **RAMANUJAN, q-SERIES, AND MOCK THETA FUNCTIONS AT SPbU** — Eric T. Mortenson (2025), https://www.semanticscholar.org/paper/8d4134dc7131e8ea60332227bd764953998be1b6; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Torus knots and quantum modular forms
+- **Non-Rascoe partitions and a rank parity function associated to the Rogers-Ramanujan partitions** — Atul Dixit, Gaurav Kumar, Aviral Srivastava (2025), arXiv:2508.04359; score 5, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We study the generating function of the excess number of Rogers-Ramanujan partitions with odd rank over those with even rank, and, using combinatorial and analytical techniques, show that this generating function is closely connected with an interesting class of restricted partitions, namely, partitions into distinct parts where the number of parts is not a part. We derive arithmetic properties of…
+- **On Minimal Excludant over Overpartitions** — Judy Ann L. Donato (2025), arXiv:2507.04402; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - A partition of a positive integer $n$ is a non-increasing sequence of positive integers which sum to $n$. A recently studied aspect of partitions is the minimal excludant of a partition, which is defined to be the smallest positive integer that is not a part of the partition. In 2024, Aricheta and Donato studied the minimal excludant of the non-overlined parts of an overpartition, where an overpar…
+- **New parameterized mock theta functions and Hecke-type double sums** — Li-Jun Hao, Liang-Liang Xu (2025), https://www.semanticscholar.org/paper/535f27d8731ae70fb7cd2a3c131ec7a2f8762634; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - In this paper we express two new mock theta functions with one parameter as the Appell-Lerch sums using the Bailey mechanism. Meanwhile, we also obtain some Hecke-type double sums for some new $q$-series. In addition, we establish the relationships between the mock theta functions and the classical sixth and eighth order mock theta functions.Furthermore, we give the Hecke-type double sums for the …
+- **On the location of the complex conjugate zeros of the partial theta function** — V. Kostov (2025), arXiv:2501.15866; score 5, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We prove that for any \(q\in (0,1)\), all complex conjugate pairs of zeros of the partial theta function \(\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j\) with non-negative real part belong to the half-annulus \(\{{\rm Re}(x)\geq 0,~1<|x|<5\}\), where the outer radius cannot be replaced by a number smaller than \(e^{\pi /2}=4.810477382\ldots\), and that for \(q\in  (0,0.2^{1/4}=0.6687403050\ld…
+- **On Quantum Modularity for Geometric 3-Manifolds** — Pavel Putrov, Ayush Singh (2025), arXiv:2512.10768; score 5, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - The quantum modularity conjecture, first introduced by Don Zagier, is a general statement about a relation between $\mathfrak{sl}_2$ quantum invariants of links and 3-manifolds at roots of unity related by a modular transformation. In this note we formulate a strong version of the conjecture for Witten--Reshetikhin--Turaev invariants of closed geometric, not necessarily hyperbolic, 3-manifolds. Th…
+- **Inverted Habiro Series and its Residues** — Josef Svoboda (2025), arXiv:2509.22610; score 5, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - We study the Gukov--Manolescu (GM) series of knots and the inverted Habiro series (IHS) proposed by S. Park. We give a new formula for IHS in terms of coefficients of the GM series and truncated theta functions. We prove a multiplication formula for IHS, constructing a natural ring, in analogy with work of Habiro. We study the residues of IHS and apply them to Dehn surgery formulas. We also give a…
+- **On a Generating Function of Niebur–Poincaré Series** — Kathrin Bringmann, J. Jorgenson, L. Smajlović (2025), arXiv:2512.13167; score 5, cited by 1
+  - via: cites: The dilogarithm function.
+  - Let Γ⊂PSL2(R)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\Gamma \subset {\textrm{PSL}}_2(\mathbb {R})$$\end{document} be a Fuchsian group of the first kind which has a cusp i∞\documentclass[12pt]{minimal} \usepacka…
+- **A construction of single-valued elliptic polylogarithms** — Konstantin Baune, Johannes Broedel, Yannis Moeckli (2025), arXiv:2511.15240; score 5, cited by 2
+  - via: cites: The dilogarithm function.
+  - We establish a general construction of single-valued elliptic polylogarithms as functions on the once-punctured elliptic curve. Our formalism is an extension of Brown’s construction of genus-zero single-valued polylogarithms to the elliptic curve: the condition of trivial monodromy for solutions to the Knizhnik–Zamolodchikov–Bernard equation is expressed in terms of elliptic associators and involv…
+- **Modularity from $q$-series** — Ken Ono (2025), arXiv:2509.20316; score 5, cited by 1
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: The dilogarithm function.
+  - In 1975, G. E. Andrews challenged the mathematics community to address L. Ehrenpreis'problem, which was to directly prove the modularity of the Rogers-Ramanujan $q$-series'summatory forms. This question is important because many different $q$-series appearing in combinatorics, representation theory, and physics often seem to be mysteriously modular, yet there is no general test to confirm this dir…
+- **The holonomy braiding for $\mathcal{U}_\xi(\mathfrak{sl}_2)$ in terms of geometric quantum dilogarithms** — Calvin McPhail-Snyder, N. Reshetikhin (2025), arXiv:2509.02354; score 5, cited by 0
+  - via: cites: The dilogarithm function.
+  - We derive an explicit formula for the holonomy $R$-matrix of quantum $\mathfrak{sl}_2$ at a root of unity. We show it factorizes into a product of four quantum dilogarithms and satisfies a holonomy Yang-Baxter equation. This factorization extends previously known results and we collect many existing results needed for our computation.
+- **Cusps in 3d gravity** — D. Stanford, Cynthia Yan (2025), arXiv:2510.19920; score 5, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Three dimensional hyperbolic manifolds have accumulation points in the spectrum of their volumes, leading to a divergence in the sum over topologies. The limit points are cusped hyperbolic manifolds, and we propose to renormalize the sum by including the cusped manifold as a counterterm. This gives a reinterpretation of the zeta-function regularization procedure used by Maloney and Witten in the s…
+- **Approach to low-dimensional topology from singularity theory: Evaluation of hyperbolic volume by stable mapping** — M. Ishikawa (2025), https://www.semanticscholar.org/paper/cc33a11bec10917ee655a011a2191b726c14be1c; score 5, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This is an introductory article on studies of the evaluation of the Gromov norm of a 3-dimensional manifold, especially from a point of view of singularity theory. We will explain that the Gromov norm can be evaluated by the number of certain singular fibers of stable maps from the 3-dimensional manifold to the real plane under a certain condition. Polyhedrons obtained as the Stein factorizations …
+- **A Dilogarithm Series and a Generalization of a Theorem of Bridgeman** — Chance Sanford (2024), arXiv:2410.21619; score 5, cited by 0
+  - via: cites: The dilogarithm function.
+  - Using Abel's five-term relation, we derive a new two-parameter series identity for the Rogers dilogarithm. By specializing this identity, we obtain dilogarithm series involving Lucas sequences. These results generalize certain series identities of Bridgeman related to solutions of Pell's equations, which were obtained via a completely different approach.
+- **Distribution of hooks in self-conjugate partitions** — William Craig, Ken Ono, Ajit Singh (2024), arXiv:2406.09059; score 5, cited by 7
+  - via: cites: The dilogarithm function.
+  - We confirm the speculation that the distribution of $t$-hooks among unrestricted integer partitions essentially descends to self-conjugate partitions. Namely, we prove that the number of hooks of length $t$ among the size $n$ self-conjugate partitions is asymptotically normally distributed with mean $\mu_t(n) \sim \frac{\sqrt{6n}}{\pi} + \frac{3}{\pi^2} - \frac{t}{2}+\frac{\delta_t}{4}$ and varian…
+- **Fermionic and Bosonic Partition Functions at Imaginary Chemical Potential as Bloch Functions** — E. Filothodoros (2024), arXiv:2405.09686; score 5, cited by 0
+  - via: cites: The dilogarithm function.
+  - In this work it is pointed out that the phase transitions of the <i>d</i>+1 Gross-Neveu (fermionic) and <I>CP<SUP>N</SUP></I><sup>−1</sup> (bosonic) models at finite temperature and imaginary chemical potential can be mapped to transformations of Hubbard-like regular hexagonal to square lattice with the intermediate steps to be specific surfaces (irregular hexagonal kind) with an ordered construct…
+- **Cyclotomic expansions for glN\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\mathfrak {gl}_N$$\end{document} link inv** — A. Beliakova, E. Gorsky (2024), https://www.semanticscholar.org/paper/2b5d53b1434e151847d498f50d5ed2a84d082464; score 5, cited by 0
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - In this paper we construct a new basis for the cyclotomic completion of the center of the quantum glN\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\mathfrak {gl}_N$$\end{document} in terms of the interpolation Macdon…
+- **A strange identity of an MF (Mahler function)** — W. Zudilin (2024), arXiv:2403.13604; score 5, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We relate two different solutions of a Mahler equation; one solution is only defined at certain roots of unity, while the other is an analytic function inside the unit disk.
+- **Unimodality and certain bivariate formal Laurent series** — Nian-Hong Zhou (2024), arXiv:2408.04433; score 5, cited by 2
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  - In this paper, we examine the unimodality and strict unimodality of certain formal bivariate Laurent series with non-negative coefficients. We show that the sets of these formal bivariate Laurent series form commutative semirings under the operations of addition and multiplication of formal Laurent series. This result is used to establish the unimodality of sequences involving Gauss polynomials an…
+- **Exploring topological entanglement through Dehn surgery** — Aditya Dwivedi, Siddharth Dwivedi, Vivek Kumar Singh, P. Ramadevi (2024), arXiv:2402.07459; score 5, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We compute the $\text{PSL}(2,\mathbb{C})$ Chern-Simons partition function of a closed 3-manifold obtained from Dehn fillings of the link complement $\mathbf S^3\backslash {\mathcal{L}}$, where $\mathcal{L}=\mathcal{K}# H$ is the connected sum of the knot $\mathcal {K}$ with the Hopf link $H$. Motivated by our earlier work on topological entanglement and the reduced density matrix $\sigma$ for such…
+- **Asymptotics for $d$-fold partition diamonds and related infinite products** — Kathrin Bringmann, William Craig, Joshua Males (2023), arXiv:2311.11805; score 5, cited by 1
+  - via: cites: The dilogarithm function.
+  - We prove an asymptotic formula for the number of $d$-fold partition diamonds of $n$ and their Schmidt-type counterparts. In order to do so, we study the asymptotic behavior of certain infinite products. We also remark on interesting potential connections with mathematical physics and Bloch groups.
+- **A non-unitary bulk-boundary correspondence: Non-unitary Haagerup RCFTs from S-fold SCFTs** — Dong-Min Gang, Dongyeob Kim, Sungjay Lee (2023), arXiv:2310.14877; score 5, cited by 13
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We introduce a novel class of two-dimensional non-unitary rational conformal field theories (RCFTs) whose modular data are identical to the generalized Haagerup-Izumi modular data. Via the bulk-boundary correspondence, they are related to the three-dimensional non-unitary Haagerup topological field theories, recently constructed by a topological twisting of three-dimensional N=4 rank-zero supercon…
+- **Arithmetic properties of the Herglotz-Zagier-Novikov function** — Y. Choie, Rahul Kumar (2023), arXiv:2309.10634; score 5, cited by 7
+  - via: cites: The dilogarithm function.
+  - In this article, we undertake the study of the function $\mathscr{F}(x;u,v)$, which we refer to as the Herglotz-Zagier-Novikov function. This function appears in Novikov's work on the Kronecker limit formula, which was motivated by Zagier's paper where he obtained the Kronecker limit formula in terms of the Herglotz function $F(x)$. Two, three, and six-term functional equations satisfied by $\math…
+- **Generalized Mahler measures of Laurent polynomials** — S. Roy (2023), arXiv:2308.04601; score 5, cited by 2
+  - via: cites: The dilogarithm function.
+  - Following the work of Lalín and Mittal on the Mahler measure over arbitrary tori, we investigate the definition of the generalized Mahler measure for all Laurent polynomials in two variables when they do not vanish on the integration torus. We establish certain relations between the standard Mahler measure and the generalized Mahler measure of such polynomials. Later we focus our investigation on …
+- **A trilogy of mapping class group representations from three-dimensional quantum gravity** — H. Kim (2023), arXiv:2308.02934; score 5, cited by 0
+  - via: cites: The dilogarithm function.
+  - For a punctured surface $\mathfrak{S}$, the author and Scarinci (arXiv:2112.13329) have recently constructed a quantization of a moduli space of Lorentzian metrics on the 3-manifold $\mathfrak{S} \times \mathbb{R}$ of constant sectional curvature $\Lambda \in \{-1,0,1\}$. The invariance of this quantization under the action of the mapping class group ${\rm MCG}(\mathfrak{S})$ of $\mathfrak{S}$ yie…
+- **Rogers–Ramanujan type identities involving double, triple and quadruple sums** — Zhi Li, Liu-Quan Wang (2023), arXiv:2306.17085; score 5, cited by 12
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We prove a number of new Rogers–Ramanujan type identities involving double, triple and quadruple sums. They were discovered after an extensive search using Maple. The main idea of proofs is to reduce them to some known identities in the literature. This is achieved by direct summation or the constant term method. We also obtain some new single-sum identities as consequences.
+- **Wild quantum dilogarithm identities** — M. Reineke (2023), arXiv:2302.12062; score 5, cited by 4
+  - via: cites: The dilogarithm function.
+  - We exhibit and discuss"wild"analogues of the five-term quantum dilogarithm identity. We derive these from the representation theory of quivers, using motivic wall-crossing, the geometricity of motivic Donaldson-Thomas invariants, and special properties of Kronecker moduli
+- **The fermion-boson map for large $d$ and its connection to lattice transformations** — E. Filothodoros (2023), arXiv:2302.07013; score 5, cited by 2
+  - via: cites: The dilogarithm function.
+  - I point out that the phase transitions of the $d+1$ Gross-Neveu and $CP^{N-1}$ models at finite temperature and imaginary chemical potential can be mapped to transformations of regular hexagonal and regular triangular lattices to square lattice. The duality elements of two continuous models of fermions and bosons and two discrete lattice models make their appearance offering a new view of their ph…
+- **Circle-Valued Angle Structures and Obstruction Theory** — Craig D. Hodgson, A. Kricker, Rafal M. Siejakowski (2023), arXiv:2303.04380; score 5, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We study spaces of circle-valued angle structures, introduced by Feng Luo, on ideal triangulations of 3-manifolds. We prove that the connected components of these spaces are enumerated by certain cohomology groups of the 3-manifold with $\mathbb{Z}_2$-coefficients. Our main theorem shows that this establishes a geometrically natural bijection between the connected components of the spaces of circl…
+- **THE MIXED MOCK MODULARITY OF A NEW GENERALIZATION OF THE GENERATING FUNCTION FOR STRONGLY UNIMODAL SEQUENCES RELATED TO THE ANDREWS–GORDON IDENTITIES** — Nikolay Borozenets (2022), https://www.semanticscholar.org/paper/9ef08c7fd0e59fca8c144278ae93e234af905995; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Torus knots and quantum modular forms
+- **A GENERAL FORMULA FOR INDEFINITE FALSE THETA FUNCTIONS** — Eric T. Mortenson (2022), https://www.semanticscholar.org/paper/50b02069e960c36961389800dc95be395a4dccf8; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+- **A domain free of the zeros of the partial theta function** — V. Kostov (2022), arXiv:2210.16214; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We prove that for $q\in (0,1)$, the partial theta function $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ has no zeros in the closed domain $\{ \{ |x|\leq 3\} \cap \{${\rm Re}$x\leq 0\} \cap \{ |${\rm Im}$x|\leq 3/\sqrt{2}\} \} \subset \mathbb{C}$ and no real zeros $\geq -5$.
+- **No zeros of the partial theta function in the unit disk** — V. Kostov (2022), arXiv:2208.09400; score 5, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We prove that for $q\in  (-1,0)\cup (0,1)$, the partial theta function $\theta (q,x):=\sum  _{j=0}^{\infty}q^{j(j+1)/2}x^j$ has no zeros in the closed unit  disk.
+- **On the potential function of the colored Jones polynomial with arbitrary colors** — Shun Sawabe (2022), arXiv:2207.00992; score 5, cited by 3
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We consider the potential function of the colored Jones polynomial for a link with arbitrary colors and obtain the cone-manifold structure for the link complement. In addition, we establish a relationship between a saddle point equation and hyperbolicity of the link complement. This provides evidence for the Chen-Yang conjecture on the link complement.
+- **Bipyramid Volume, Mahler Measure and Some $\mathbb{Z}^2$-periodic Links** — Hong-Chuan Gan (2022), arXiv:2202.10218; score 5, cited by 0
+  - via: cites: The dilogarithm function.
+  - Champanerkar, Kofman and Laĺın conjectured an inequality between bipyramid volume of links and Mahler measure of associated dimer models induced from alternating links on torus. Hyperbolic volume and Mahler measure can be related for isoradial graphs, which allows us to confirm the conjecture for two examples. By exploiting a connection between perfect matchings of dimer models and spanning trees …
+- **IDENTITIES ON ZAGIER’S RANK TWO EXAMPLES FOR NAHM’S CONJECTURE** — Liu-Quan Wang (2022), https://www.semanticscholar.org/paper/d5ea622f6452667a753be756d789ca202fc80253; score 5, cited by 9
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+- **Accurate localization of Kosterlitz-Thouless-type quantum phase transitions for one-dimensional spinless fermions** — F. Gebhard, Kevin Bauerbach, Ö. Legeza (2022), arXiv:2208.07620; score 5, cited by 9
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - We investigate the charge-density wave (CDW) transition for one-dimensional spinless fermions at half band-filling with nearest-neighbor electron transfer amplitude $t$ and interaction $V$. The model is equivalent to the anisotropic XXZ Heisenberg model for which the Bethe Ansatz provides an exact solution. For $V>V_{\rm c}= 2t$, the CDW order parameter and the single-particle gap are finite but e…
+- **Pattern-Avoiding Fishburn Permutations and Ascent Sequences** — E. Egge (2022), arXiv:2208.01484; score 5, cited by 6
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - A Fishburn permutation is a permutation which avoids the bivincular pattern $(231, \{1\}, \{1\})$, while an ascent sequence is a sequence of nonnegative integers in which each entry is less than or equal to one more than the number of ascents to its left. Fishburn permutations and ascent sequences are linked by a bijection $g$ of Bousquet-M\'elou, Claesson, Dukes, and Kitaev. We write $F_n(\sigma_…
+- **Overpartition ranks and quantum modular forms** — Anna M. Dietrich, Amanda Folsom, K. Ng, Chloe Stewart (2022), https://www.semanticscholar.org/paper/4dbb684936c606c5450ee6ffcf97d5ad6c412178; score 5, cited by 1
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Quantum trace map for 3-manifolds and a 'length conjecture'** — P. Agarwal, Dongmin Gang, Sang-Min Lee, Mauricio Romo (2022), arXiv:2203.15985; score 5, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - . We introduce a quantum trace map for an ideally triangulated hyperbolic knot complement S 3 \K . The map assigns a quantum operator to each element of Kauﬀmann Skein module of the 3-manifold. The quantum op- erator lives in a module generated by products of quantized edge parameters of the ideal triangulation modulo some equivalence relations determined by gluing equations. Combining the quantum…
+- **Asymptotics of Generalized Partial Theta Functions with a Dirichlet Character** — Su Hu, Min-Soo Kim (2021), https://www.semanticscholar.org/paper/0031fad14e1cd646ac725ab5fd7df862b727cfe6; score 5, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **PARTIAL THETA FUNCTIONS** — S. O. Warnaar (2021), https://www.semanticscholar.org/paper/0f02964ea1b1edadd2c92de0a308457483d04816; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Graphical functions in even dimensions** — M. Borinsky, O. Schnetz (2021), arXiv:2105.05015; score 5, cited by 33
+  - via: cites: The dilogarithm function.
+  - Graphical functions are special position space Feynman integrals, which can be used to calculate Feynman periods and one- or two-scale processes at high loop orders. With graphical functions, renormalization constants have been calculated to loop orders seven and eight in four-dimensional $\phi^4$ theory and to order five in six-dimensional $\phi^3$ theory. In this article we present the theory of…
+- **Holographic correlators with multi-particle states** — Nejc Čeplak, S. Giusto, Marcel R. R. Hughes, Rodolfo Russo (2021), arXiv:2105.04670; score 5, cited by 28
+  - via: cites: The dilogarithm function.
+  - We derive the connected tree-level part of 4-point holographic correlators in AdS3 × S3 × M\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{M} $$\end{document} (where M\documentclass[12pt]{minimal} \usepackage…
+- **Cyclotomic expansions for $\mathfrak{gl}_N$ knot invariants via interpolation Macdonald polynomials** — A. Beliakova, E. Gorsky (2021), arXiv:2101.08243; score 5, cited by 1
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - In this paper we construct a new basis for the cyclotomic completion of the center of the quantum gl N in terms of the interpolation Macdonald polynomials. Then we use a result of Okounkov to provide a dual basis with respect to the quantum Killing form (or Hopf pairing). Two main applications are: 1) a cyclotomic expansion of the universal glN knot invariant and 2) an explicit construction of the…
+- **The false theta functions of Rodgers and their modularity** — Kathrin Bringmann (2021), https://www.semanticscholar.org/paper/a9b04b9856eead9762f36eb06f22cb831b6349ee; score 5, cited by 1
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - In this survey article, we explain how false theta functions can be embedded into a modular framework and show some of the applications of this modularity.
+- **Twisted Neumann–Zagier matrices** — Stavros Garoufalidis, Seokbeom Yoon (2021), arXiv:2109.00379; score 5, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The Neumann–Zagier matrices of an ideal triangulation are integer matrices with symplectic properties whose entries encode the number of tetrahedra that wind around each edge of the triangulation. They can be used as input data for the construction of a number of quantum invariants that include the loop invariants, the 3D-index and state-integrals. We define a twisted version of Neumann–Zagier mat…
+- **End‐periodic homeomorphisms and volumes of mapping tori** — Elizabeth Field, Heejoung Kim, C. Leininger, Marissa Loving (2021), arXiv:2106.15642; score 5, cited by 21
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Given an irreducible, end‐periodic homeomorphism f:S→S$f: S \rightarrow S$ of a surface with finitely many ends, all accumulated by genus, the mapping torus, Mf$M_f$ , is the interior of a compact, irreducible, atoroidal 3‐manifold M¯f$\overline{M}_f$ with incompressible boundary. Our main result is an upper bound on the infimal hyperbolic volume of M¯f$\overline{M}_f$ in terms of the translation …
+- **Partial Theta Function and Separation in Modulus Property of its Zeros** — V. Kostov (2020), https://www.semanticscholar.org/paper/bd1e3d6e5aa1bddebd7b8524ce15e5fc656e3440; score 5, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Partial Theta Function and Separation in Modulus Property of its Zeros** — V. Kostov (2020), https://www.semanticscholar.org/paper/e3094b7ba179177efcf762a1c98bb7b548bfa8be; score 5, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Minkowski box from Yangian bootstrap** — Luke Corcoran, Florian Loebbert, Julian Miczajka, M. Staudacher (2020), arXiv:2012.07852; score 5, cited by 16
+  - via: cites: The dilogarithm function.
+  - We extend the recently developed Yangian bootstrap for Feynman integrals to Minkowski space, focusing on the case of the one-loop box integral. The space of Yangian invariants is spanned by the Bloch-Wigner function and its discontinuities. Using only input from symmetries, we constrain the functional form of the box integral in all 64 kinematic regions up to twelve (out of a priori 256) undetermi…
+- **On the planar limit of 3d $T_\rho^\sigma[SU(N)]$** — Lorenzo Coccia, C. Uhlemann (2020), arXiv:2011.10050; score 5, cited by 12
+  - via: cites: The dilogarithm function.
+  - We discuss a limit of 3d $T_\rho^\sigma[SU(N)]$ quiver gauge theories in which the number of nodes is large and the ranks scale quadratically with the length of the quiver. The sphere free energies and topologically twisted indices are obtained using supersymmetric localization. Both scale quartically with the length of the quiver and quadratically with $N$, with trilogarithm functions depending o…
+- **Evidence for a 5d F-theorem** — Martin Fluder, C. Uhlemann (2020), arXiv:2011.00006; score 5, cited by 23
+  - via: cites: The dilogarithm function.
+  - Renormalization group flows are studied between 5d SCFTs engineered by (p, q) 5-brane webs with large numbers of external 5-branes. A general expression for the free energy on S5 in terms of single-valued trilogarithm functions is derived from their supergravity duals, which are characterized by the 5-brane charges and additional geometric parameters. The additional geometric parameters are fixed …
+- **Jet schemes, Quantum dilogarithm and Feigin-Stoyanovsky's principal subspaces** — Hao Li, A. Milas (2020), arXiv:2010.02143; score 5, cited by 11
+  - via: cites: The dilogarithm function.
+  - We analyze the structure of the infinite jet algebra, or arc algebra, associated to level one Feigin-Stoyanovsky's principal subspaces. For $A$-series, we show that their Hilbert series can be computed either using the quantum dilogarithm or as certain generating functions over finite-dimensional representations of $A$-type quivers. In particular, we obtain new fermionic character formulas for lev…
+- **Describing all multivariable functional equations of dilogarithms** — R. de Jeu (2020), arXiv:2007.11014; score 5, cited by 5
+  - via: cites: The dilogarithm function.
+  - We prove quite general statements about functional equations in any number of variables for the dilogarithms defined by Bloch-Wigner, Rogers, and Coleman, showing that they follow from certain 5-term and 2-term relations in a precise way. Unlike many other references, we use arbitrary coefficients, do not ignore any torsion, and get sharp results. For the Bloch-Wigner dilogarithm, we also consider…
+- **The dilogarithm and abelian Chern–Simons** — D. Freed, Andrew Neitzke (2020), arXiv:2006.12565; score 5, cited by 1
+  - via: cites: The dilogarithm function.
+  - We construct the (enhanced Rogers) dilogarithm function from the spin Chern-Simons invariant of C*-connections. This leads to geometric proofs of basic dilogarithm identities and a geometric context for other properties, such as the branching structure.
+- **The dual conformal box integral in Minkowski space** — Luke Corcoran, M. Staudacher (2020), arXiv:2006.11292; score 5, cited by 8
+  - via: cites: The dilogarithm function.
+  - The dual conformal box integral in Minkowski space is not fully determined by the conformal invariants $z$ and $\bar{z}$. Depending on the kinematic region its value is on a 'branch' of the Bloch-Wigner function which occurs in the Euclidean case. Dual special conformal transformations in Minkowski space can change the kinematic region in such a way that the value of the integral jumps to another …
+- **Wilson loops in 5d long quiver gauge theories** — C. Uhlemann (2020), arXiv:2006.01142; score 5, cited by 39
+  - via: cites: The dilogarithm function.
+  - Quiver gauge theories with a large number of nodes host a wealth of Wilson loop operators. Expectation values are obtained, using supersymmetric localization, for Wilson loops in the antisymmetric representations associated with each individual gauge node, for a sample of 5d long quiver gauge theories whose UV fixed points have holographic duals in Type IIB. The sample includes the TN theories and…
+- **Deformed $$\sigma $$-models, Ricci flow and Toda field theories** — D. Bykov, D. Lüst (2020), arXiv:2005.01812; score 5, cited by 8
+  - via: cites: The dilogarithm function.
+  - <jats:p>It is shown that the Pohlmeyer map of a <jats:inline-formula><jats:alternatives><jats:tex-math>$$\sigma $$</jats:tex-math><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">                   <mml:mi>σ</mml:mi>                 </mml:math></jats:alternatives></jats:inline-formula>-model with a toric two-dimensional target space naturally leads to the ‘sausage’ metric. We then elaborat…
+- **On the Enumerative Structures in Quantum Field Theory** — Ali Assem Mahmoud (2020), arXiv:2008.11661; score 5, cited by 3
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - This thesis addresses a number of enumerative problems that arise in the context of quantum field theory and in the process of renormalization. In particular, the enumeration of rooted connected chord diagrams is further studied and new applications in quenched QED and Yukawa theories are introduced. Chord diagrams appear in quantum field theory in the context of Dyson-Schwinger equations, where, …
+- **The twist-cofinite topology on the mapping class group of a surface** — Ingrid Irmer (2020), arXiv:2003.11212; score 5, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  -   A topology is defined on the mapping class group    \mathrm{Mod}(\Sigma)    of a compact, connected, orientable surface     \Sigma    . It is shown that a notion of “genericity” on subsets of    \mathrm{Mod}(\Sigma)    arises from this definition. Many plausible results follow from this notion easily; for example, the set of pseudo-Anosov maps is shown to be generic and can be assumed to have ar…
+- **Two properties of the partial theta function** — V. Kostov (2019), arXiv:1911.08841; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - For the partial theta function $\theta(q,z):=\sum_{j=0}^{\infty}q^{j(j+1)/2}z^j$, $q$, $z\in\mathbb{C}$, $|q|<1$, we prove that its zero locus is connected. This set is smooth at every point $(q^{\flat},z^{\flat})$ such that $z^{\flat}$ is a simple or double zero of $\theta(q^{\flat},.)$. For $q\in (0,1)$, $q\to 1^-$ and $a\geq e^{\pi}$, there are $o(1/(1-q))$ and $(\ln(a/e^{\pi}))/(1-q)+o(1/(1-q)…
+- **On the Complex Conjugate Zeros of the Partial Theta Function** — V. P. Rostov (2019), https://www.semanticscholar.org/paper/a179650bd86894eee5e90b2687eee6479dde8760; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **On the complex conjugate zeros of the partial theta function** — V. Kostov (2019), arXiv:1902.01726; score 5, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We prove that 1) for any $q\in (0,1)$, all complex conjugate pairs of zeros of the partial theta function $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ belong to the set $\{$~Re\,$x\in (-5792.7,0),$~$|$Im\,$x|<132~\}$ $\cup$ $\{ ~|x|<18~\}$ and 2) for any $q\in (-1,0)$, they belong to the rectangle $\{$~$|$Re\,$x|< 364.2,$~$|$Im\,$x|<132~\}$.
+- **Double copy structure and the flat space limit of conformal correlators in even dimensions** — A. Lipstein, Paul L. McFadden (2019), arXiv:1912.10046; score 5, cited by 62
+  - via: cites: The dilogarithm function.
+  - We analyze the flat space limit of 3-point correlators in momentum space for general conformal field theories in even spacetime dimensions, and show they exhibit a double copy structure similar to that found in odd dimensions. In even dimensions, the situation is more complicated because correlators contain branch cuts and divergences which need to be renormalized. We describe the analytic continu…
+- **Difference equations arising from cluster algebras** — Yuma Mizuno (2019), arXiv:1912.05710; score 5, cited by 5
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We characterize Y/T-system-type difference equations arising from cluster algebras by triples of matrices, which we call T-data, that have a certain symplectic property. We show that all mutation loops are essentially obtained from T-data, which generalizes the general solution for period 1 quivers given by Fordy and Marsh. We also show that any T-datum associated with a periodic Y/T-system has th…
+- **Modularity and value distribution of quantum invariants of hyperbolic knots** — S. Bettin, S. Drappeau (2019), arXiv:1905.02045; score 5, cited by 20
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: The dilogarithm function.
+  - We obtain an exact modularity relation for the q -Pochhammer symbol. Using this formula, we show that Zagier’s modularity conjecture for a knot K essentially reduces to the arithmeticity conjecture for K . In particular, we show that Zagier’s conjecture holds for hyperbolic knots $$K\ne 7_2$$ K ≠ 7 2 with at most seven crossings. For $$K=4_1$$ K = 4 1 , we also prove a complementary reciprocity fo…
+- **Holomorphic polylogarithms and Bloch complexes** — Christian K. Zickert (2019), arXiv:1902.03971; score 5, cited by 4
+  - via: cites: The dilogarithm function.
+  - Abstract For an integer n ≥ 2 {n\geq 2} we define a polylogarithm ℒ ^ n {\widehat{\mathcal{L}}_{n}} , which is a holomorphic function on the universal abelian cover of ℂ ∖ { 0 , 1 } {\mathbb{C}\setminus\{0,1\}} defined modulo ( 2 ⁢ π ⁢ i ) n / ( n - 1 ) ! {(2\pi i)^{n}/(n-1)!} . We use the formal properties of its functional relations to define groups ℬ ^ k ⁢ ( F ^ ) {\widehat{\mathcal{B}}_{k}(\wi…
+- **Algebraic relations between partition functions and the j-function** — Alice Lin, Eleanor McSpirit, Adit Vishnu (2019), arXiv:1907.07763; score 5, cited by 1
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  - We obtain identities and relationships between the modular j-function, the generating functions for the classical partition function and the Andrews spt-function, and two functions related to unimodal sequences and a new partition statistic we call the “signed triangular weight” of a partition. These results follow from the closed formula we obtain for the Hecke action on a distinguished harmonic …
+- **Unimodal sequence generating functions arising from partition ranks** — Kathrin Bringmann, Chris Jennings-Shaffer (2018), arXiv:1812.03709; score 5, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Unimodal sequences and quantum and mock modular fo
+  - In this paper we study generating functions resembling the rank of strongly unimodal sequences. We give combinatorial interpretations, identities in terms of mock modular forms, asymptotics, and a parity result. Our functions imitate a relation between the rank of strongly unimodal sequences and the rank of integer partitions.
+- **On some double-sum false theta series** — Song-Heng Chan, Byungchan Kim (2018), https://www.semanticscholar.org/paper/938c18608dfcf224dd5a82d39cbbde503bd9c4ff; score 5, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Abstract We compute false theta series obtained from the double-sum g a , b , c ( x , y , q ) = ( ∑ r , s ≥ 0 + ∑ r , s 0 ) ( − 1 ) r + s x r y s q a ( r 2 ) + b r s + c ( s 2 ) . We investigate its number-theoretic and combinatorial implications using q-series and unimodal sequences.
+- **Indefinite theta series and generalized error functions** — S. Alexandrov, Sibasish Banerjee, Jan Manschot, B. Pioline (2018), https://www.semanticscholar.org/paper/fe125cdaf8913c58d80a8abd4a3792d9f8a70243; score 5, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+- **Universal mock theta functions as quantum Jacobi forms** — Gregory Carroll, J. Corbett, Amanda Folsom, Ellie Thieu (2018), https://www.semanticscholar.org/paper/9e830ec9d229a595b98f876a20f4097e1a842fe5; score 5, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Unimodal sequences and quantum and mock modular fo
+- **Universal mock theta functions as quantum Jacobi forms** — Gregory Carroll, James Corbett, Amanda Folsom, Ellie Thieu (2018), https://www.semanticscholar.org/paper/9c504d8aa1a72fabd6348690d1d4830b9ccb1d0d; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Unimodal sequences and quantum and mock modular fo
+- **On the growth of Artin-Tits monoids and the partial theta function** — Ramón J. Flores, Juan González-Meneses (2018), arXiv:1808.03066; score 5, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We present a new procedure to determine the growth function of a homogeneous Garside monoid, with respect to the finite generating set formed by the atoms. In particular, we present a formula for the growth function of each Artin--Tits monoid of spherical type (hence of each braid monoid) with respect to the standard generators, as the inverse of the determinant of a very simple matrix.  Using thi…
+- **On the zero set of the partial theta function.** — V. Kostov (2018), arXiv:1807.01564; score 5, cited by 9; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We consider the partial theta function $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$, where $q\in (-1,0)\cup (0,1)$ and either $x\in \mathbb{R}$ or $x\in \mathbb{C}$. We prove that for $x\in \mathbb{R}$, in each of the two cases $q\in (-1,0)$ and $q\in (0,1)$, its zero set consists of countably-many smooth curves in the $(q,x)$-plane each of which (with the exception of one curve for $q\in (…
+- **A Separation in Modulus Property of the Zeros of a Partial Theta Function** — V. Kostov (2018), https://www.semanticscholar.org/paper/bf01de5333d0414ef88e6d82e5d23c062d45eae5; score 5, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Asymptotics of Certain q-Series.** — Rui-Ming Zhang (2018), arXiv:1901.01109; score 5, cited by 0
+  - via: cites: The dilogarithm function.
+  - In this work we study complete asymptotic expansions for the q-series $\sum_{n=1}^{\infty}\frac{1}{n^{b}}q^{n^{a}}$ and $\sum_{n=1}^{\infty}\frac{\sigma_{\alpha}(n)}{n^{b}}q^{n^{a}}$ in the scale function $(\log q)^{n}$ as $q\to1^{-}$, where $a>0,\ q\in(0,1),\,b,\alpha\in\mathbb{C}$ and $\sigma_{\alpha}(n)$ is the divisor function $\sigma_{\alpha}(n)=\sum_{d\vert n}d^{\alpha}$.
+- **Interpolating factorizations for acyclic Donaldson--Thomas invariants.** — J. Allman (2018), arXiv:1807.02179; score 5, cited by 1
+  - via: cites: The dilogarithm function.
+  - We prove a family of factorization formulas for the combinatorial Donaldson--Thomas invariant for an acyclic quiver. A quantum dilogarithm identity due to Reineke, later interpreted by Rimanyi by counting codimensions of quiver loci, gives two extremal cases of our formulation in the Dynkin case. We establish our interpolating factorizations explicitly with a dimension counting argument by definin…
+- **The fermion–boson map for large d** — E. Filothodoros, A. Petkou, N. Vlachos (2018), arXiv:1803.05950; score 5, cited by 20
+  - via: cites: The dilogarithm function.
+  - Abstract We show that the three-dimensional map between fermions and bosons at finite temperature generalises for all odd dimensions d > 3 . We further argue that such a map has a nontrivial large d limit. Evidence comes from studying the gap equations, the free energies and the partition functions of the U ( N ) Gross–Neveu and CP N − 1 models for odd d ≥ 3 in the presence of imaginary chemical p…
+- **Nonsymmetric Rogers-Ramanujan sums and thick Demazure modules** — I. Cherednik, Syu Kato (2018), arXiv:1802.03819; score 5, cited by 8
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We consider expansions of products of theta-functions associated with arbitrary root systems in terms of nonsymmetric Macdonald polynomials at $t=\infty$ divided by their norms. The latter are identified with the graded characters of Demazure slices, some canonical quotients of thick (upper) level-one Demazure modules, directly related to recent theory of generalized (nonsymmetric) global Weyl mod…
+- **BPS invariants for Seifert manifolds** — Hee-Joong Chung (2018), arXiv:1811.08863; score 5, cited by 30
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We calculate the homological blocks for Seifert manifolds from the exact ex- pression for the G = SU( N ) Witten-Reshetikhin-Turaev invariants of Seifert manifolds obtained by Lawrence, Rozansky, and Mariño. For the G = SU(2) case, it is possible to ex- press them in terms of the false theta functions and their derivatives. For G = SU( N ), we calculate them as a series expansion and also discuss …
+- **Vector-valued higher depth quantum modular forms and higher Mordell integrals** — Kathrin Bringmann, Jonas Kaszian, A. Milas (2018), arXiv:1803.06261; score 5, cited by 13
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - In this paper, we prove vector-valued higher depth quantum modular properties arising from characters of certain vertex algebras. We then find two-dimensional Mordell integral representations for their errors of modularity.
+- **The extended Bloch groups of biquadratic and dihedral number fields** — Xue-Jun Guo, Hourong Qin (2018), https://www.semanticscholar.org/paper/ef0171684b59dff7cf02e2aed96d5f94a5e399c2; score 5, cited by 3
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - Abstract In this paper, we study the Galois action on the extended Bloch groups of biquadratic and dihedral number fields. We prove that if F is a biquadratic number field, then the index Q 2 ( F ) in Browkin and Gangl's formulas on the Brauer–Kuroda relation can only be 1 or 2. This is exactly what Browkin and Gangl predicted in their paper. Moreover we give the explicit criteria for Q 2 ( F ) = …
+- **Quantum modular forms and Hecke operators** — Seewoo Lee (2017), arXiv:1706.05824; score 5, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+  - It is known that there are one-to-one correspondences among the space of cusp forms, the space of homogeneous period polynomials and the space of Dedekind symbols with polynomial reciprocity laws. We add one more space, the space of quantum modular forms with polynomial period functions, to extend results from Fukuhara. Also, we consider Hecke operators on the space of quantum modular forms and co…
+- **Remarks on a Bailey Pair with One Free Parameter** — A. Patkowski (2017), https://www.semanticscholar.org/paper/3ab3679046083e869d19611516c09f9a89685130; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **A domain containing all zeros of the partial theta function** — V. Kostov (2017), arXiv:1710.01575; score 5, cited by 12; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We consider the partial theta function, i.e. the sum of the bivariate series $\theta (q,z):=\sum_{j=0}^{\infty}q^{j(j+1)/2}z^j$ for $q\in (0,1)$, $z\in \mathbb{C}$. We show that for any value of the parameter $q\in (0,1)$ all zeros of the function $\theta (q,.)$ belong to the domain $\{ {\rm Re}~z<0, |{\rm Im}~z|\leq 132\}$$\cup$$\{ {\rm Re}~z\geq 0, |z|\leq 18\}$.
+- **A Separation in Modulus Property of the Zeros of a Partial Theta Function** — V. Kostov (2017), arXiv:1812.02644; score 5, cited by 13; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We consider the partial theta function $$\theta (q,z): = \sum\nolimits_{j = 0} \infty {{q {j(j + 1)/2}}{z j}} $$θ(q,z):=∑j=0∞qj(j+1)/2zj, where z ∈ ℂ is a variable and q ∈ ℂ, 0 < |q| < 1, is a parameter. Set $$\alpha 0: = \sqrt 3 /2\pi = 0.2756644477....$$α0:=3/2π=0.2756644477.... We show that, for n ≥ 5, for |q| ≤ 1 − 1/(α0n) and for k ≥ n there exists a unique zero ξk of θ(q,.) satisfying the in…
+- **Renormalization of position space amplitudes in a massless QFT** — I. Todorov (2017), https://www.semanticscholar.org/paper/603830a9863bb6b6b9dd912b88d262597b43ad37; score 5, cited by 3
+  - via: cites: The dilogarithm function.
+  - Ultraviolet renormalization of position space massless Feynman amplitudes has been shown to yield associate homogeneous distributions. Their degree is determined by the degree of divergence while their order—the highest power of logarithm in the dilation anomaly—is given by the number of (sub)divergences. In the present paper we review these results and observe that (convergent) integration over i…
+- **q-Deformations of statistical mechanical systems and motives over finite fields** — M. Marcolli, Z. Ren (2017), arXiv:1704.06367; score 5, cited by 2
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - We consider q-deformations of Witt rings, based on geometric operations on zeta functions of motives over finite fields, and we use these deformations to construct q-analogs of the Bost-Connes quantum statistical mechanical system. We show that the q-deformations obtained in this way can be related to Habiro ring constructions of analytic functions over F1 and to categorifications of Bost-Connes s…
+- **W-algebras, higher rank false theta functions, and quantum dimensions** — Kathrin Bringmann, A. Milas (2017), https://www.semanticscholar.org/paper/ebd05cc851cc4660c328907760a71c10095dab0c; score 5, cited by 30
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Volume rigidity ad ideal points of the character variety of hyperbolic 3-manifolds** — Stefano Francaviglia, A. Savini (2017), arXiv:1706.07347; score 5, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Given the fundamental group $\Gamma$ of a finite-volume complete hyperbolic $3$-manifold $M$, it is possible to associate to any representation $\rho:\Gamma \rightarrow \text{Isom}(\mathbb{H}^3)$ a numerical invariant called volume. This invariant is bounded by the hyperbolic volume of $M$ and satisfies a rigidity condition: if the volume of $\rho$ is maximal, then $\rho$ must be conjugated to the…
+- **Mock and mixed mock modular forms in the lower half-plane** — Amanda Folsom (2016), https://www.semanticscholar.org/paper/5807da14e57afd9071ef80c7af75d38e7f7859bc; score 5, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Unimodal sequences and quantum and mock modular fo
+- **Mock and mixed mock modular forms in the lower half-plane** — Amanda Folsom (2016), https://www.semanticscholar.org/paper/7eaa2c247266a154b58b60875c28d0b39e08d6ea; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as ; cites: Unimodal sequences and quantum and mock modular fo
+- **Uniform bounds on locations of zeros of partial theta function** — V. Kostov (2016), arXiv:1607.05453; score 5, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We consider the partial theta function $\theta (q,z):=\sum _{j=0}^{\infty}q^{j(j+1)/2}z^j$, where $(q,z)\in \mathbb{C}^2$, $|q|<1$. We show that for any $0<\delta _0<\delta <1$, there exists $n_0\in \mathbb{N}$ such that for any $q$ with $\delta _0\leq |q|\leq \delta$ and for any $n\geq n_0$ the function $\theta$ has exactly $n$ zeros with modulus $<|q|^{-n-1/2}$ counted with multiplicity.
+- **The closest to $0$ spectral number of the partial theta function** — V. Kostov (2016), arXiv:1605.05469; score 5, cited by 20; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The {\em spectrum} of the partial theta function $\theta :=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ is the set of values of $q\in \mathbb{C}$, $0<|q|<1$, for which $\theta (q,.)$ has a multiple zero. We show that the only element of the spectrum belonging to the disk $\mathbb{D}_{0.31}$ is $0.3092493386\ldots$.
+- **On multiple zeros of a partial theta function** — V. Kostov (2016), https://www.semanticscholar.org/paper/185f330c105235fafa742c67b23ecbf4fe7f6e73; score 5, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **On multiple zeros of a partial theta function** — V. Kostov (2016), arXiv:1602.08937; score 5, cited by 17; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We consider the partial theta function θ(q, x) := ∑j=0∞qj(j+1)/2xj, where x ∈ ℂ is a variable and q ∈ ℂ, 0 < |q| < 1, is a parameter. We show that, for any fixed q, if ζ is a multiple zero of the function θ(q, · ), then |ζ| ≤ 811.
+- **Comments on Exchange Graphs in Cluster Algebras** — H. Kim, M. Yamazaki (2016), arXiv:1612.00145; score 5, cited by 8
+  - via: cites: The dilogarithm function.
+  - ABSTRACT An important problem in the theory of cluster algebras is to compute the fundamental group of the exchange graph. A non-trivial closed loop in the exchange graph, for example, generates a non-trivial identity for the classical and quantum dilogarithm functions. An interesting conjecture, partly motivated by dilogarithm functions, is that this fundamental group is generated by closed loops…
+- **Hamiltonian and Lagrangian formalisms of mutations in cluster algebras and application to dilogarithm identities** — M. Gekhtman, T. Nakanishi, Dylan Rupel (2016), arXiv:1611.02813; score 5, cited by 17
+  - via: cites: The dilogarithm function.
+  - We introduce and study a Hamiltonian formalism of mutations in cluster algebras using canonical variables, where the Hamiltonian is given by the Euler dilogarithm. The corresponding Lagrangian, restricted to a certain subspace of the phase space, coincides with the Rogers dilogarithm. As an application, we show how the dilogarithm identity associated with a period of mutations in a cluster algebra…
+- **3d fermion-boson map with imaginary chemical potential** — E. Filothodoros, A. Petkou, N. Vlachos (2016), arXiv:1608.07795; score 5, cited by 25
+  - via: cites: The dilogarithm function.
+  - We study the three-dimensional $U(N)$ Gross-Neveu and CP$^{N-1}$ models in the canonical formalism with fixed $U(1)$ charge. For large-$N$ this is closely related to coupling the models to abelian Chern-Simons in a monopole background. We show that the presence of the imaginary chemical potential for the $U(1)$ charge makes the phase structure of the models remarkably similar. We calculate their r…
+- **Rogers dilogarithms of higher degree and generalized cluster algebras** — T. Nakanishi (2016), arXiv:1605.04777; score 5, cited by 7
+  - via: cites: The dilogarithm function.
+  - In connection with generalized cluster algebras we introduce a certain generalization of the celebrated Rogers dilogarithm, which we call the Rogers dilogarithms of higher degree. We show that there is an identity of these generalized Rogers dilogarithms associated with any period of seeds of a generalized cluster algebra.
+- **Perturbations of the Spence–Abel equation and deformations of the dilogarithm function** — Tobias Hartnick, A. Ott (2016), arXiv:1601.07109; score 5, cited by 3
+  - via: cites: The dilogarithm function.
+  - We analyze existence, uniqueness and regularity of solutions for perturbations of the Spence–Abel equation for the Rogers’ dilogarithm. As an application we deduce a version of Hyers–Ulam stability for the Spence–Abel equation. Our analysis makes use of a well-known cohomological interpretation of the Spence–Abel equation and is based on our recent results on continuous bounded cohomology of $$\ma…
+- **W-algebras, higher rank false theta functions, and quantum dimensions** — Kathrin Bringmann, A. Milas (2016), https://www.semanticscholar.org/paper/756de3de68d26901b9cf1c38160ae15de0747f4b; score 5, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Asymptotic behavior of partial and false theta functions arising from Jacobi forms and regularized characters** — Kathrin Bringmann, Amanda Folsom, A. Milas (2016), arXiv:1604.01977; score 5, cited by 34
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We prove several asymptotic results for partial and false theta functions arising from Jacobi forms, as the modular variable $\tau$ tends to $0$ along the imaginary axis, and the elliptic variable $z$ is unrestricted in the complex plane. We observe that these functions exhibit Stokes' phenomenon - the asymptotic behavior of these functions sharply differs depending on where the elliptic variable …
+- **On the Asymptotics of Partial Theta Functions** — Susie Kimport (2016), https://www.semanticscholar.org/paper/1d29cfaa8f9414bcc7b321475b5df4ec17f844cf; score 5, cited by 1
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Jacobi's triple product, mock theta functions, and the $q$-bracket** — Robert Schneider (2016), https://www.semanticscholar.org/paper/c60377e393893eeb2cad0c456c11d20ef6d81874; score 5, cited by 0
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo
+- **Octahedral developing of knot complement I: Pseudo-hyperbolic structure** — Hyuk Kim, Seonhwa Kim, Seokbeom Yoon (2016), arXiv:1612.02928; score 5, cited by 22
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - It is known that a knot complement can be decomposed into ideal octahedra along a knot diagram. A solution to the gluing equations applied to this decomposition gives a pseudo-developing map of the knot complement, which will be called a pseudo-hyperbolic structure. In this paper, we study these in terms of segment and region variables which are motivated by the volume conjecture so that we can co…
+- **Stabilization of the asymptotic expansions of the zeros of a partial theta function** — V. Kostov (2015), arXiv:1510.02584; score 5, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The bivariate series $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ defines a {\em partial theta function}. For fixed $q$ ($|q|<1$), $\theta (q,.)$ is an entire function. We prove a property of stabilization of the coefficients of the Laurent series in $q$ of the zeros of $\theta$. These series are of the form $-q^{-j}+(-1)^jq^{j(j-1)/2}(1+\sum _{k=1}^{\infty}g_{j,k}q^k)$. The coefficients of…
+- **On the double zeros of a partial theta function** — V. Kostov (2015), arXiv:1504.05786; score 5, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The series $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ converges for $q\in [0,1)$, $x\in \mathbb{R}$, and defines a {\em partial theta function}. For any fixed $q\in (0,1)$ it has infinitely many negative zeros. For $q$ taking one of the {\em spectral} values $\tilde{q}_1$, $\tilde{q}_2$, $\ldots$ (where $0.3092493386\ldots =\tilde{q}_1<\tilde{q}_2<\cdots <1$, $\lim _{j\rightarrow \infty}\…
+- **A property of a partial theta function** — V. Kostov (2015), arXiv:1504.01524; score 5, cited by 30; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The series $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ converges for $|q|<1$ and defines a {\em partial theta function}. For any fixed $q\in (0,1)$ it has infinitely many negative zeros. It is known that for $q$ taking one of the {\em spectral} values $\tilde{q}_1$, $\tilde{q}_2$, $\ldots$ (where $0.3092493386\ldots =\tilde{q}_1<\tilde{q}_2<\cdots <1$, $\lim _{j\rightarrow \infty}\tilde{q}…
+- **Asymptotic expansions of zeros of a partial theta function** — V. Kostov (2015), arXiv:1504.00883; score 5, cited by 23; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The bivariate series $\theta (q,x):=\sum _{j=0}^{\infty}q^{j(j+1)/2}x^j$ defines a {\em partial theta function}. For fixed $q$ ($|q|<1$), $\theta (q,.)$ is an entire function. We prove a property of stabilization of the coefficients of the Laurent series in $q$ of the zeros of $\theta$. The coefficients $r_k$ of the stabilized series are positive integers. They are the elements of a known increasi…
+- **Nahm's conjecture in the Cartan case** — Alexander Dunn (2015), https://www.semanticscholar.org/paper/cf413d270afeb44b17851ab2323030678c3fc402; score 5, cited by 1
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+- **Functional equations for Rogers dilogarithm** — Ismael Soudères (2015), arXiv:1509.02869; score 5, cited by 3
+  - via: cites: The dilogarithm function.
+  - This paper proves a "new" family of functional equations (Eqn) for Rogers dilogarithm. These equations rely on the combinatorics of dihedral coordinates on moduli spaces of curves of genus 0, M 0,n. For n = 4 we find back the duality relation while n = 5 gives back the 5 terms relation. It is then proved that the whole family reduces to the 5 terms relation. In the author's knownledge, it is the f…
+- **T‐duality, Quotients and Currents for Non‐Geometric Closed Strings** — I. Bakas, D. Lüst (2015), arXiv:1505.04004; score 5, cited by 27
+  - via: cites: The dilogarithm function.
+  - We use the canonical description of T‐duality as well as the formulation of T‐duality in terms of chiral currents to investigate the geometric and non‐geometric faces of closed string backgrounds originating from principal torus bundles with constant H‐flux. Employing conformal field theory techniques, the non‐commutative and non‐associative structures among generalized coordinates in the so calle…
+- **Fundamental classes of 3-manifold group representations in SL(4,R)** — Thilo Kuessner (2015), arXiv:1503.07821; score 5, cited by 2
+  - via: cites: The dilogarithm function.
+  - We compute the fundamental class (in the extended Bloch group) for representations of fundamental groups of 3-manifolds to SL(4,R) that factor over SL(2,C), in particular for those factoring over the isomorphism PSL(2,C) = S0(3,1). We also discuss consequences for the number of connected components of SL(4,R)-character varieties, and we show that there are knots with arbitrarily many components of…
+- **Remarks on a Bailey Pair with One Free Parameter** — A. Patkowski (2014), arXiv:1401.0842; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We offer a more general Bailey pair than the pair obtained in [G. E. Andrews, Adv. Combin., Waterloo Workshop in Comput. Algebra (May 26–29, 2011), Springer (2013), pp. 57–76] and [A. E. Patkowski, Discrete Math., 310, 961–965 (2010)] by two different methods.
+- **On the spectrum of a partial theta function** — V. Kostov (2014), arXiv:1504.00885; score 5, cited by 27; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - The bivariate series defines a partial theta function. For fixed q, θ(q, ·) is an entire function. We show that for ∣q∣ ≤ 0.108 the function θ(q, ·) has no multiple zeros.
+- **Asymptotics of the spectrum of partial theta function** — V. Kostov (2014), https://www.semanticscholar.org/paper/a071a28846cf1aa41ab252ce425f33e09bc40642; score 5, cited by 28; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **On the Hecke eigenvalues of Maass forms** — Wen-Zhi Luo, Fan Zhou (2014), arXiv:1405.4937; score 5, cited by 4
+  - via: cites: The dilogarithm function.
+  - Abstract:Let $\phi$ denote a primitive Hecke-Maass cusp form for $\Gamma_0(N)$ with the Laplacian eigenvalue $\lambda_\phi={1\over 4}+t_{\phi}^2$. In~this~work we show that there exists a prime $p$ such that {$p\!\not|\ N$,} $|\alpha_{p}|=|\beta_{p}|=1$, and $p\ll(N(1+|t_{\phi}|))^c$, where $\{\alpha_p,\,\beta_p\}$ is the Satake parameter of $\phi$ at $p$, and $c$ is an absolute constant with $0<c…
+- **Improved Epstein-Glaser renormalization in x-space versus differential renormalization** — J. Gracia-Bondía, Heidy Gutiérrez, J. C. Várilly (2014), arXiv:1403.1785; score 5, cited by 18
+  - via: cites: The dilogarithm function.
+  - Abstract Renormalization of massless Feynman amplitudes in x-space is reexamined here, using almost exclusively real-variable methods. We compute a wealth of concrete examples by means of recursive extension of distributions. This allows us to show perturbative expansions for the four-point and two-point functions at several loop order. To deal with internal vertices, we expound and expand on conv…
+- **The Habiro ring** — J. D. de Groot (2014), https://www.semanticscholar.org/paper/cbcb317be59533c5621840fb91a62621c1f2609a; score 5, cited by 0
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+- **The rank of a unimodal sequence and a partial theta identity of Ramanujan** — Byungchan Kim, Jeremy Lovejoy (2014), https://www.semanticscholar.org/paper/d08cfd94103984c5f4ad1ebe480b08652cd4c72b; score 5, cited by 24
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+- **Duality and invariants of representations of fundamental groups of 3‐manifolds into PGL (3,C)** — E. Falbel, Qingxue Wang (2014), arXiv:1412.7591; score 5, cited by 7
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We determine the explicit transformation under duality of generic configurations of four flags in PGL (3,C) in cross‐ratio coordinates. As an application, we prove the invariance under duality of an invariant in the Bloch group obtained from decorated triangulations of 3‐manifolds.
+- **Complex Chern–Simons Theory at Level k via the 3d–3d Correspondence** — Tudor Dimofte (2014), arXiv:1409.0857; score 5, cited by 114
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We use the 3d–3d correspondence together with the DGG construction of theories Tn[M] labelled by 3-manifolds M to define a non-perturbative state-integral model for $${SL(n,\mathbb{C})}$$SL(n,C) Chern–Simons theory at any level k, based on ideal triangulations. The resulting partition functions generalize a widely studied k = 1 state-integral, as well as the 3d index, which is k = 0. The Chern–Sim…
+- **Variants of classical q-hypergeometric identities and partition implications** — K. Alladi (2013), https://www.semanticscholar.org/paper/0a3b9d1bee1819c705d7adc38deedd5e2f610269; score 5, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **On the zeros of a partial theta function** — V. Kostov (2013), https://www.semanticscholar.org/paper/bc145eb2c82ab694e0b6032ea66f32004609a42b; score 5, cited by 49; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Asymptotics of the spectrum of partial theta function** — V. Kostov (2013), https://www.semanticscholar.org/paper/02d46e139fb37d078b91037e8bd3bc9ae2276c4b; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Absolute geometry and the Habiro topology** — L. le Bruyn (2013), arXiv:1304.6532; score 5, cited by 5
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - Lecture notes of a course on A. Smirnov's approach to the ABC-conjecture via F1-geometry and an attempt to relate this to Jim Borger's F1-geometry based on lambda-rings.
+- **Asymptotic expansions, L-values and a new quantum modular form** — Edgar Costa, K. Debaene, João Guerreiro (2013), https://www.semanticscholar.org/paper/9c4e4424b6332530cb854353614d6d107e47405b; score 5, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **The third homology of SL_2 of local rings** — Kevin Hutchinson (2013), arXiv:1309.5010; score 5, cited by 12
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We describe the third homology of SL_2 of local rings over Z[1/2] in terms of a refined Bloch group. We use this to derive a localization sequence for the third homology of SL_2 of certain discrete valuation rings, and to make explicit computations for p-adic integers and other local rings.
+- **Variants of classical q-hypergeometric identities and partition implications** — K. Alladi (2012), https://www.semanticscholar.org/paper/7bc86e62347741fed03ae2cae66c8e5e2bf72434; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Cluster algebras and derived categories** — B. Keller (2012), arXiv:1202.4161; score 5, cited by 157
+  - via: cites: The dilogarithm function.
+  - This is an introductory survey on cluster algebras and their (additive) categorification using derived categories of Ginzburg algebras. After a gentle introduction to cluster combinatorics, we review important examples of coordinate rings admitting a cluster algebra structure. We then present the general definition of a cluster algebra and describe the interplay between cluster variables, coeffici…
+- **Coefficients of Harmonic Maass Forms** — Kathrin Bringmann, Ken Ono (2012), https://www.semanticscholar.org/paper/e2fe6dd1dd683bdc4ac412a54e4bbb8d8595719f; score 5, cited by 15
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Tau function and Chern-Simons invariant** — Andrew McIntyre, Jinsung Park (2012), arXiv:1209.4158; score 5, cited by 12
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We define a Chern-Simons invariant for a certain class of infinite volume hyperbolic 3-manifolds. We then prove an expression relating the Bergman tau function on a cover of the Hurwitz space, to the lifting of the function $F$ defined by Zograf on Teichm\"uller space, and another holomorphic function on the cover of the Hurwitz space which we introduce. If the point in cover of the Hurwitz space …
+- **HARDY-PETROVITCH-HUTCHINSON'S PROBLEM AND PARTIAL THETA FUNCTION** — V. Kostov, B. Shapiro (2011), arXiv:1106.6262; score 5, cited by 76; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - In 1907, M. Petrovitch initiated the study of a class of entire functions all whose finite sections (i.e., truncations) are real-rooted polynomials. He was motivated by previous studies of E. Laguerre on uniform limits of sequences of real-rooted polynomials and by an interesting result of G. H. Hardy. An explicit description of this class in terms of the coefficients of a series is impossible sin…
+- **A Bloch-Wigner complex for SL_2** — Kevin Hutchinson (2011), arXiv:1107.0264; score 5, cited by 40
+  - via: cites: The dilogarithm function.
+  - We introduce a refinement of the Bloch-Wigner complex of a field F. This is a complex of modules over the multiplicative group of the field. Instead of computing K_2 and indecomposable K_3 - as the classical Bloch-Wigner complex does - it calculates the second and third integral homology of SL_2 of the field. On passing to coinvariants for the action of the multiplicative group we recover the clas…
+- **Fonction zêta d’Epstein et dilogarithme de Bloch-Wigner** — M. Bertin (2011), https://www.semanticscholar.org/paper/2d943a55e270c756399417db70e8cabcd01ff7b2; score 5, cited by 2
+  - via: cites: The dilogarithm function.
+- **ON THE UNIFICATION OF QUANTUM 3-MANIFOLD INVARIANTS** — A. Beliakova, T. Lê (2011), arXiv:1106.6298; score 5, cited by 4
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - In 2006 Habiro initiated a construction of generating functions for Witten- Reshetikhin-Turaev (WRT) invariants known as unified WRT invariants. In a series of papers together with Irmgard Buhler and Christian Blanchet we extended his construc- tion to a larger class of 3-manifolds. The unified invariants provide a strong tool to study properties of the whole collection of WRT invariants, e.g. the…
+- **Asymptotic expansions of certain partial theta functions** — B. Berndt, Byungchan Kim (2011), https://www.semanticscholar.org/paper/873bc28a06869a88ae85b518c465c093bb6e0c3a; score 5, cited by 62
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We establish an asymptotic expansion for a class of partial theta functions generalizing a result found in Ramanujan’s second notebook. Properties of the coefficients in this more general asymptotic expansion are studied, with connections made to combinatorics and a certain Dirichlet series.
+- **A Bloch–Wigner theorem over rings with many units II** — B. Mirzaii, F. Y. Mokari (2011), arXiv:1108.5452; score 5, cited by 13
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - The Bloch–Wigner theorem over an algebraically closed field F determines a connection between the third homology of SL2(F) and the group describing the nontrivial relations on the tensors of the form \({{x\otimes(1-x) (x \in F^\times \backslash \{1\})}}\). The purpose of this article is to provide a version of this theorem over rings with large number of unites, for examples semi-local rings with …
+- **The complex volume of SL(n,C)-representations of 3-manifolds** — Stavros Garoufalidis, D. Thurston, Christian K. Zickert (2011), arXiv:1111.2828; score 5, cited by 76
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - For a compact 3-manifold M with arbitrary (possibly empty) boundary, we give a parametrization of the set of conjugacy classes of boundary-unipotent representations of the fundamental group of M into SL(n,C). Our parametrization uses Ptolemy coordinates, which are inspired by coordinates on higher Teichmueller spaces due to Fock and Goncharov. We show that a boundary-unipotent representation deter…
+- **Semiclassical analysis of the 3d/3d relation** — Yuji Terashima, M. Yamazaki (2011), arXiv:1106.3066; score 5, cited by 67
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We provide quantitative evidence for our previous conjecture which states an equivalence of the partition function of a 3d N=2 gauge theory on a duality wall and that of the SL(2,R) Chern-Simons theory on a mapping torus, for a class of examples associated with once-punctured torus. In particular, we demonstrate that a limit of the 3d N=2 partition function reproduces the hyperbolic volume and the…
+- **Quantum Riemann Surfaces in Chern-Simons Theory** — Tudor Dimofte (2011), arXiv:1102.4847; score 5, cited by 151
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We construct from first principles the operators $\hat A_M$ that annihilate the partition functions (or wavefunctions) of three-dimensional Chern-Simons theory with gauge groups $SU(2)$, $SL(2,\mathbb{R})$, or $SL(2,\mathbb{C})$ on knot complements $M$. The operator $\hat A_M$ is a quantization of a knot complement's classical $A$-polynomial $A_M(\ell,m)$. The construction proceeds by decomposing …
+- **Amplitudes at weak coupling as polytopes in AdS5** — L. Mason, D. Skinner (2010), arXiv:1004.3498; score 5, cited by 69
+  - via: cites: The dilogarithm function.
+  - We show that one-loop scalar box functions can be interpreted as volumes of geodesic tetrahedra embedded in a copy of AdS5 that has dual conformal spacetime as boundary. When the tetrahedron is space-like, it lies in a totally geodesic hyperbolic three-space inside AdS5, with its four vertices on the boundary. It is a classical result that the volume of such a tetrahedron is given by the Bloch–Wig…
+- **An Introduction to the Volume Conjecture** — H. Murakami (2010), arXiv:1002.0126; score 5, cited by 67
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - This is an introduction to the Volume Conjecture and its generalizations for nonexperts. The Volume Conjecture states that a certain limit of the colored Jones polynomial of a knot would give the volume of its complement. If we deform the parameter of the colored Jones polynomial we also conjecture that it would also give the volume and the Chern-Simons invariant of a three-manifold obtained by De…
+- **Simplicial volume and fillings of hyperbolic manifolds** — Koji Fujiwara, J. F. Manning (2010), arXiv:1012.1039; score 5, cited by 38
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let M be a hyperbolic n-manifold whose cusps have torus cross-sections. In arXiv:0901.0056, the authors constructed a variety of nonpositively and negatively curved spaces as "2\pi-fillings" of M by replacing the cusps of M with compact "partial cones" of their boundaries. These 2\pi-fillings are closed pseudomanifolds, and so have a fundamental class. We show that the simplicial volume of any suc…
+- **Cyclotomy and endomotives** — M. Marcolli (2009), arXiv:0901.3167; score 5, cited by 26
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - AbstractWe compare two different models of noncommutative geometry of the cyclotomic tower, both based on an arithmetic algebra of functions of roots of unity and an action by endomorphisms, the first based on the Bost-Connes (BC) quantum statistical mechanical system and the second on the Habiro ring, where the Habiro functions have, in addition to evaluations at roots of unity, also full Taylor …
+- **COEFFICIENTS OF HARMONIC MAASS FORMS** — Ken Ono (2009), https://www.semanticscholar.org/paper/f74232cdb05d276951c389fbd3891eacfd1c9438; score 5, cited by 45
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **A new general conjugate Bailey pair** — Michael J. Rowell (2008), https://www.semanticscholar.org/paper/ab9ffeb0adb8ccfd58b1002537185bc1bf7236b5; score 5, cited by 15; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **On the LMO conjecture** — Takahito Kuriya (2008), arXiv:0803.1732; score 5, cited by 2
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - We give a proof of the LMO conjecture which say that for any simply connectd simple Lie group $G$, the LMO invariant of rational homology 3-spheres recovers the perturvative invariant $\tau^{PG}$. By Habiro-Le theorem, this implies that the LMO invariant is the universal quantum invariant of integral homology 3-spheres.
+- **A unified quantum SO(3) invariant for rational homology 3-spheres** — A. Beliakova, I. Bühler, T. Lê (2008), arXiv:0801.3893; score 5, cited by 17
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - Given a rational homology 3-sphere M with |H1(M,ℤ)|=b and a link L inside M, colored by odd numbers, we construct a unified invariant IM,L belonging to a modification of the Habiro ring where b is inverted. Our unified invariant dominates the whole set of the SO(3) Witten–Reshetikhin–Turaev invariants of the pair (M,L). If b=1 and L=∅, IM coincides with Habiro’s invariant of integral homology 3-sp…
+- **Bloch–Wigner theorem over rings with many units** — B. Mirzaii (2008), arXiv:0807.2039; score 5, cited by 18
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - The Bloch–Wigner theorem over an algebraically closed field F determines a connection between the third homology of SL2(F) and the group describing the nontrivial relations on the tensors of the form $${{x\otimes(1-x) (x \in F^\times \backslash \{1\})}}$$. The purpose of this article is to provide a version of this theorem over rings with large number of unites, for examples semi-local rings with …
+- **Incompressible surfaces, hyperbolic volume, Heegaard genus and homology** — M. Culler, Jason DeBlois, P. Shalen (2008), arXiv:0807.4718; score 5, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We show that if M is a complete, finite-volume, hyperbolic 3-manifold having exactly one cusp, and if H_1(M;Z_2) has dimension at least 6, then M has volume greater than 5.06. We also show that if M is a closed, orientable hyperbolic 3-manifold such that H_1(M;Z_2) has dimension at least 4, and if the image of the cup product map in H^2(M;Z_2) has dimension at most 1, then M has volume greater tha…
+- **The Bailey transform and conjugate Bailey pairs** — Michael J. Rowell (2007), https://www.semanticscholar.org/paper/e8d8f3a54fee013ea9df9426fb3c65834008d8d9; score 5, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Algebraic K-Theory and Partition Functions in Conformal Field Theory** — Sinéad Keegan (2007), arXiv:0705.4423; score 5, cited by 5
+  - via: cites: The dilogarithm function.
+  - Certain integrable models are described by pairs (X,Y) of ADET Dynkin diagrams. At high energy these models are expected to have a conformally invariant limit. The S-matrix of the model determines algebraic equations, whose solutions are mapped to the central charge and scaling dimensions of the corresponding conformal field theory. We study the equations of the (D_m,A_n) model and find all soluti…
+- **The f(q) mock theta function conjecture and partition ranks** — Kathrin Bringmann, Ken Ono (2006), https://www.semanticscholar.org/paper/24acc86c42d03c1384f1c781df74cc038afd4555; score 5, cited by 80; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **MOCK THETA FUNCTION CONJECTURE AND PARTITION RANKS** — Kathrin Bringmann, Ken Ono (2005), https://www.semanticscholar.org/paper/bd482f3acb4241373862660c710cf60a5a74c9dc; score 5, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **THE f(q) MOCK THETA FUNCTION CONJECTURE AND PARTITION RANKS** — Ken Ono (2005), https://www.semanticscholar.org/paper/8562c0df90579e686fee20b86c4ef39b0c90cc98; score 5, cited by 194; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Strong integrality of quantum invariants of 3-manifolds** — T. Lê (2005), arXiv:math/0512433; score 5, cited by 10
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - We prove that the quantum SO(3)-invariant of an arbitrary 3-manifold M is always an algebraic integer if the order of the quantum parameter is co-prime with the order of the torsion part of H 1 (M,Z). An even stronger integrality, known as cyclotomic integrality, was established by Habiro for integral homology 3-spheres. Here we also generalize Habiro's result to all rational homology 3-spheres.
+- **Laplace transform and universal sl(2) invariants** — A. Beliakova, C. Blanchet, T. Lê (2005), arXiv:math/0509394; score 5, cited by 11
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - We develop a Laplace transform method for constructing universal invariants of 3-manifolds. As an application, we recover Habiro's theory of integer homology 3-spheres and extend it to some classes of rational homology 3-spheres with cyclic homology. If |H_1|=2, we give explicit formulas for universal invariants dominating the sl(2) and SO(3) Witten--Reshetikhin--Turaev invariants, as well as thei…
+- **Some relations of Mahler measure with hyperbolic volumes and special values of L-functions** — M. Laĺın (2005), https://www.semanticscholar.org/paper/e7bbd9d4f2e1daac7bbd33737e0ee59fb89b1ff1; score 5, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Torus knot and minimal model** — K. Hikami, A. Kirillov (2003), arXiv:hep-th/0308152; score 5, cited by 47
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Abstract We reveal an intimate connection between the quantum knot invariant for torus knot T(s,t) and the character of the minimal model M (s,t) , where s and t are relatively prime integers. We show that Kashaev's invariant, i.e., the N-colored Jones polynomial at the Nth root of unity, coincides with the Eichler integral of the character.
+- **THE BLOCH INVARIANT AS A CHARACTERISTIC CLASS IN B(SL2(C);T)** — J. Cisneros-Molina, J. Jones (2003), https://www.semanticscholar.org/paper/d27f3654774dbb3c063c002489d6d89337cf4a22; score 5, cited by 5
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **Hyperbolic volume of representations of fundamental groups of cusped 3-manifolds** — Stefano Francaviglia (2003), arXiv:math/0305275; score 5, cited by 86
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let W be a compact manifold and let ρ be a representation of its fundamental group into PSL(2, C). Then the volume of ρ is defined by taking any ρ-equivariant map from the universal cover W~ to ℍ 3 and then by integrating the pullback of the hyperbolic volume form on a fundamental domain. It turns out that such a volume does not depend on the choice of the equivariant map. Dunfield extended this c…
+- **Knots of genus two** — A. Stoimenow (2003), arXiv:math/0303012; score 5, cited by 12
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We classify all knot diagrams of genus two and three, and give applications to positive, alternating and homogeneous knots, including a classification of achiral genus 2 alternating knots, slice or achiral 2-almost positive knots, a proof of the 3- and 4-move conjectures, and the calculation of the maximal hyperbolic volume for weak genus two knots. We also study the values of the link polynomials…
+- **Conjugate Bailey pairs. From configuration sums and fractional-level string functions to Bailey's lemma** — A. Schilling, S. O. Warnaar (2002), https://www.semanticscholar.org/paper/39dbdf45be0fcf9d7900f023f12717a746771342; score 5, cited by 31; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Mahler Measure of Alexander Polynomials** — D. Silver, Susan G. Williams (2001), arXiv:math/0105234; score 5, cited by 51
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let l be an oriented link of d components in a homology 3‐sphere. For any nonnegative integer q, let l(q) be the link of d−1 components obtained from l by performing 1/q surgery on its dth component ld. The Mahler measure of the multivariable Alexander polynomial Δl(q) converges to the Mahler measure of Δl as q goes to infinity, provided that ld has nonzero linking number with some other component…
+- **Conjugate Bailey pairs** — A. Schilling, S. O. Warnaar (1999), arXiv:math/9906092; score 5, cited by 22; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper it is shown that the one-dimensional configuration sums of the  solvable lattice models of Andrews, Baxter and Forrester and the string functions  associated with admissible representations of the affine Lie algebra A$_1^{(1)}$ as  introduced by Kac and Wakimoto can be exploited to yield a very general class of conjugate  Bailey pairs. Using the recently established fermionic or cons…
+- **Determinations of rational Dedekind-zeta invariants of hyperbolic manifolds and Feynman knots and links** — J. Borwein, D. Broadhurst (1998), arXiv:hep-th/9811173; score 5, cited by 15
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We identify 998 closed hyperbolic 3-manifolds whose volumes are rationally related to Dedekind zeta values, with coprime integers $a$ and $b$ giving $$\frac{a}{b}\,{\rm vol}({\cal M})=\frac{(-D)^{3/2}}{(2\pi)^{2n-4}}\,\frac {\zeta_K(2)}{2\zeta(2)}$$ for a manifold ${\cal M}$ whose invariant trace field $K$ has a single complex place, discriminant $D$, degree $n$, and Dedekind zeta value $\zeta_K(2…
+- **The moduli space of hyperbolic cone structures** — Qing Zhou (1998), arXiv:math/9805129; score 5, cited by 17
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let $\Sigma$ be a hyperbolic link with $m$ components in a 3-dimensional manifold $X$. In this paper, we will show that the moduli space of marked hyperbolic cone structures on the pair $(X, \Sigma)$ with all cone angle less than $2\pi /3$ is an $m$-dimensional open cube, parameterized naturally by the $m$ cone angles. As a corollary, we will give a proof of a special case of Thurston's geometriza…
+- **Remarks on the quantum dilogarithm** — V. Bazhanov, N. Reshetikhin (1995), https://www.semanticscholar.org/paper/d7c4519caf68a57974e0e7113530607f93e0193d; score 5, cited by 44
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Hyperbolic volumes of Fibonacci manifolds** — A. Vesnin, A. Mednykh (1995), https://www.semanticscholar.org/paper/3b8c4372ab57ad79bb808ebc7b0ee378da6d6025; score 5, cited by 32
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **ANTIQUANTUM q -SERIES AND MOCK THETA FUNCTIONS** — Amanda Folsom, David Metacarpa (None), https://www.semanticscholar.org/paper/ca45b9d9a5381382e6f3076fcd0a211a7b7d97c4; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Unimodal sequences and quantum and mock modular fo; cites: q-Identities for Maass waveforms
+- **Rank on strongly unimodal sequences** — Wenston J. T. Zang (2027), https://www.semanticscholar.org/paper/090fe1baf6defeb35a60f31f94551b15d0b6cdf1; score 4, cited by 1
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo
+- **Kloosterman Sums for Powers of the Eta Multiplier through the Weil Representation** — Clayton Williams (2026), arXiv:2611.38576; score 4, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - In this paper we give a family of explicit finite quadratic modules $ \mathfrak{D}_r $, $ (r,6)=1 $, such that powers of Dedekind's eta multiplier $ \nu_\eta^r $ can be written as a linear combination of the matrix coefficient functions for the Weil representation attached to $ \mathfrak{D}_r $. By adapting the constructions of Andersen, Anderson, and Woodall, we define Weil-theoretic Kloosterman …
+- **Deformation and Symmetry in Two Hypergeometric Supercongruences** — Dian-Bin Bao (2026), arXiv:2610.15176; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We prove two supercongruence conjectures of Li--Long--Tu concerning truncated very-well-poised ${}_7F_6(1)$ series and Fourier coefficients of modular forms. The proofs are based on a common deformation method. By deforming the original truncated hypergeometric series to suitable terminating series, we are able to apply classical hypergeometric transformations together with Mishev's $W(D_5)$ symme…
+- **Heavy Heisenberg Algebras, Zero Modes and Modularity** — Darlayne Addabbo, Christoph A. Keller (2026), arXiv:2610.35749; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - It is known due to a result of Miyamoto that zero mode correlators of weight $1$ vectors of vertex operator algebras are quasi-modular forms, and that their generating series are Jacobi forms. In this article we generalize this to higher weight vectors. We consider weight 2 vectors that generate what we call heavy Heisenberg algebras. We prove that their zero mode correlators are a specific type o…
+- **An Algebraic Proof of the Non-Modularity of Solutions to the Canonical Modular Differential Equation** — Yuichi Sakai, Hiroyuki Tsutsumi (2026), arXiv:2610.05668; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - In this paper, we provide an algebraic proof of the condition for the existence of modular form solutions to the Kaneko-Zagier differential equation of weight $k$. Unlike previous representation-theoretic approaches relying on $SL_2(\mathbb{Z})$, our method employs the connection matrices of the principal congruence subgroup $\Gamma(N)$. By deriving a condition for simultaneous triangularizability…
+- **Diophantine definitions of nonsplitting for central simple algebras over global fields** — Guang Hu (2026), arXiv:2611.10924; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - For every global field and every fixed degree, we prove that the structure constants defining nonsplit central simple algebras form a diophantine set. We formulate a local witness principle separating reliable localization, exact localization, and local detection. Adapted Kummer and Artin--Schreier presentations provide a common construction of witnesses through a uniform radical formula and ramif…
+- **Some applications of the quasi-Riemann hypothesis to class groups and small generators of number fields** — Christopher Frei, E. Sofos, M. Widmer (2026), arXiv:2610.18491; score 4, cited by 8; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We prove an effective version of the Chebotarev density theorem, conditional on the quasi-Riemann hypothesis for the Dedekind zeta function. Drawing on recent breakthroughs of OpenAI and Cureton--Thorner, we make unconditional the Ellenberg--Venkatesh bounds on $\ell$-torsion in class groups of number fields and extend an averaged result of Lemke Oliver--Smith to arbitrary families of degree-$d$-f…
+- **A number field extension of Ramanujan's identity and its integral representation via the generalized Riemann $\Xi$-function** — Diksha Rani Bansal (2026), arXiv:2610.21800; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - On pages 219--220 of Ramanujan's Lost Notebook appears an intriguing modular transformation whose integral representation is expressed in terms of the Riemann $\Xi$-function. In this paper, we establish a number field analogue of this identity. We also obtain an integral representation for the transformation formula associated with the functional equation of the higher power of the Dedekind zeta f…
+- **The Borisov--Nuer conjecture and root decompositions in even unimodular Lorentzian lattices** — Hao-Wu Wang, Shaoyun Yi (2026), arXiv:2610.38414; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We prove that every vector of $\mathrm{II}_{8n+1,1}$, with $n\ge1$, is a sum of two roots if and only if $n=1$ or $2$. This settles the Borisov--Nuer conjecture and implies the existence of Ulrich line bundles for every very ample polarization on a complex unnodal Enriques surface. For vectors of negative norm, we express the number of root decompositions as a Fourier coefficient of a vector-value…
+- **The strong Ramanujan bound for Drinfeld modular forms** — Sjoerd de Vries (2026), arXiv:2610.14458; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - The Ramanujan bound states that the degree of the trace of the $\mathfrak{p}$-Hecke operator on a space of weight $k$ Drinfeld cusp forms is at most $d(k-2)/2$, where $\mathfrak{p}$ is a prime of degree $d$ in $\mathbb{F}_q[T]$. We prove the strong Ramanujan bound, which states that at level 1, this bound can be improved to $d(k-(q+1))/2$. In addition, we classify when the strong Ramanujan bound i…
+- **The existence of small defining polynomials for number fields** — M. Bhargava, Sameera Vemulapalli (2026), arXiv:2610.20600; score 4, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We prove that every number field of degree $n$ and absolute discriminant $D$ has a defining integral polynomial of degree $n$ whose coefficients are all $O_n(\sqrt D)$ in size, thus resolving a 1998 conjecture of Ruppert. Our proof compares ideal lattices with their trace duals, via which we handle all number fields with the exception of CM fields whose maximal totally real subfields have small di…
+- **Lifting ethereal Bianchi modular forms** — Lewis Combes, Håvard Damm-Johnsen (2026), arXiv:2610.07445; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Mod $p$ Hecke eigenforms for congruence subgroups of $\operatorname{SL}_2(\mathbb{Z})$ which do not lift to characteristic $0$ have received much attention, and were named ethereal modular forms by G. Schaeffer. In this paper, we study liftability for mod $p$ Bianchi modular forms: computations suggest that a lift to characteristic zero may always be possible by increasing the level, as in the cas…
+- **Operations on $G$-sets and the Dress map** — Thomas Brazelton, Ben Spitz (2026), arXiv:2610.23758; score 4, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We study versions of binomial and multichoose coefficients for finite $G$-sets, extending a result of Siebeneicher from the 1970s concerning the duality between these operations. If the group $G$ comes from a finite Galois extension of fields, the Dress map provides a bridge from $G$-sets to quadratic forms over the base field. We show that this Dress map is compatible with binomial coefficients o…
+- **Legendre and Chebyshev Polynomials on a Hyperelliptic Curve: an Elementary Account** — Felipe Albino dos Santos, Guillaume Byamwezi Munigwa (2026), https://www.semanticscholar.org/paper/27f7a95179e6c4a781a70f9caa1045d92e8ffa7a; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  -   Cox and Zhao showed that two classical families of orthogonal polynomials are naturally encoded in the coordinate ring A = ℂ[x  ±1  , u | u  2  = p(x)] of a hyperelliptic curve. The Legendre polynomials arise from the quotient A/∂A, where ∂ = u d/dx, while the Chebyshev polynomials describe the group of units of A. Their results are obtained in the broader context of universal central extensions…
+- **Equivariant $K$-homology of affine Grassmannians of orthogonal groups** — Koushik Brahma, Takeshi Ikeda, M. Shimozono (2026), arXiv:2611.34174; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We construct explicit symmetric-function realizations of the torus-equivariant $K$-homology of affine Grassmannians of types B and D. More precisely, we realize the extended $K$-theoretic Peterson algebras as subalgebras of a completed ring of equivariant symmetric functions and identify their Schubert classes in terms of symmetric functions. We introduce two new families of equivariant symmetric …
+- **Eisenstein series for orthogonal groups and Kneser neighbours** — Manuel K.-H. Müller, Nils R. Scheithauer (2026), arXiv:2610.26697; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs; rec: fifth order mock theta, state integrals, quantum modularity
+  - We study Eisenstein series for orthogonal groups of even unimodular lattices of signature $(n,2)$ which arise as lifts of elliptic modular forms for $\mathrm{SL}_2(\mathbb{Z})$ on 1-dimensional cusps. When the weight is small they have to be defined by analytic continuation. In general, they will be smooth but non-holomorphic after regularization. We show exactly in which cases we obtain holomorph…
+- **Gromov-Witten theory of the local model of the standard flop** — Alex Dänzer, Yannik Schuler (2026), arXiv:2611.01260; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs; rec: fifth order mock theta, state integrals, quantum modularity
+  - We conjecture that the generating series of equivariant Gromov-Witten invariants of the local Calabi-Yau $(2n-1)$-fold $\operatorname{Tot} \mathcal{O}_{\mathbb{P}^{n-1}} (-1)^{\oplus n}$ at fixed genus can be presented as a linear combination of polylogarithms, generalising a well-known property of the resolved conifold. We prove this conjecture for two specialisations of the equivariant parameter…
+- **Class polynomial obstructions to canonical congruences for the smallest parts function** — Larry Rolen (2026), arXiv:2610.27145; score 4, cited by 3; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs; rec: fifth order mock theta, state integrals, quantum modularity
+  - We resolve an open conjecture by proving that the only"canonical''Ramanujan congruence primes for the Andrews'smallest parts function, $\operatorname{spt}(n)$, are $\ell= 5, 7, 13$. Building on work of Ahlgren and Kim, we show that any such congruence forces square-index coefficients of certain weakly holomorphic forms of weight $1/2$ to vanish modulo the congruence prime. A normalized Borcherds p…
+- **Root sharing and $2$-adic interpolation for Legendre polynomials** — Borys Kadets, Dan Mangoubi (2026), arXiv:2611.09312; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs; rec: fifth order mock theta, state integrals, quantum modularity
+  - Stieltjes's conjecture on Legendre polynomials asserts that no two distinct Legendre polynomials can share a nonzero root. This question is, surprisingly, connected to a number of disparate mathematical areas. From the point of view of spectral geometry, this question concerns zero-sets of spherical harmonics. A disk counterpart to the conjecture is a famous theorem of Siegel on nonexistence of no…
+- **Independence of Hasse--Weil $L$-functions over rings of Dirichlet series** — Shou Yoshikawa (2026), arXiv:2611.12541; score 4, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs; rec: fifth order mock theta, state integrals, quantum modularity
+  - We study linear and algebraic independence of Hasse--Weil $L$-functions of abelian varieties over $\mathbb{Q}$, with Dirichlet series as coefficients. For nonzero varieties that are pairwise non-isogenous over $\overline{\mathbb{Q}}$, we prove that their $L$-functions with arbitrary Dirichlet twists, together with all their derivatives and $1$, are linearly independent when the coefficient series …
+- **On the motivic approach to the Abhyankar rectifiability problem and concrete rectifications** — A. S. Frolov, I. Dorofeev (2026), arXiv:2610.38474; score 4, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs; rec: fifth order mock theta, state integrals, quantum modularity
+  - We study closed embeddings of the complex affine line into affine three-space. We prove that, for every such embedding, the complete-intersection normal map identifies the $\mathbb{A}^1$-fundamental sheaf of its complement with $\mathbf{K}_2^{\mathrm{MW}}$. The proof compares torsors under arbitrary strongly $\mathbb{A}^1$-invariant group sheaves. A nodal projection expresses a torsor by a normal …
+- **Higher-order tangent and secant numbers, special-value integrals, and a common zero attractor** — Luc Ramsès Talla Waffo (2026), arXiv:2610.30208; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs; rec: fifth order mock theta, state integrals, quantum modularity
+  - We study two families of coefficients associated with powers of the tangent function and with products of the secant and tangent functions, and develop a unified treatment of the corresponding higher-order tangent and secant numbers. The first part establishes a common identity for even derivatives of $\tanh x$ and odd derivatives of $\operatorname{sech}x$. Combined with integral formulae for thes…
+- **Analytic quantum invariants** — R. Kashaev, V. Mangazeev, M. Mariño (2026), arXiv:2610.24247; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Using a deformed Borel-Laplace resummation, we propose a framework for repackaging quantum invariants as analytic invariants. We illustrate our approach through a detailed analysis of the coloured Jones polynomials of several simple knots, deriving explicit expressions for the resulting analytic invariants in terms of $(q,X)$-series. These invariants are closely related to, but generally distinct …
+- **k-Almost consecutive partitions and quantum Jacobi forms** — Amanda Folsom, John Joire, Torin Steciuk, Alexandre van Lidth (2026), https://www.semanticscholar.org/paper/e6b61a0e385730e7eace82c30c7e5ff75374f978; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: q-Identities for Maass waveforms
+- **Dimensional (In)dependence of Lorentzian Quantum Cosmology** — Masazumi Honda, Hiroki Matsui, Kota Numajiri, Kazumasa Okabayashi (2026), arXiv:2609.33452; score 4, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We study transition amplitudes of the quantum universe in $D$-dimensional spacetime within the de Sitter minisuperspace approximation in Einstein gravity. Using the Lorentzian path integral combined with Picard-Lefschetz theory, we identify the saddle points that contribute to the integral and derive a well-defined transition amplitude under Dirichlet boundary conditions. We further show numerical…
+- **Modularity of resurgent topological string** — Geng Guo, Jia-Shen Chen, Jie Gu (2026), arXiv:2607.00880; score 4, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - Topological string free energy has a rich collection of non-perturbative contributions which are labeled by D-brane charge vectors, and the associated Stokes constants are conjectured to coincide with BPS or DT invariants, i.e. D-brane multiplicities. In this paper, we provide additional evidence to this conjecture by studying modular properties of non-perturbative contributions. We argue using re…
+- **On the Kashaev--Luo--Vartanov Partition Function for Cusped 3-Manifolds: Asymptotics and a squared norm property** — Ka Ho Wong (2026), arXiv:2609.33922; score 4, cited by 0
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We study the asymptotic and TQFT-type properties of the Kashaev--Luo--Vartanov (KLV) partition function. We show that the partition function depends on the prescribed angle structure only through its peripheral angular holonomies. For any geometric triangulation of a cusped 3-manifold realizing a possibly incomplete hyperbolic structure, we express the exponential decay rate and the 1-loop term of…
+- **Ising the way into de Sitter** — Giovanni Galati, Stathis Vitouladitis (2026), arXiv:2607.14219; score 4, cited by 2
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We study the two-dimensional Ising model deformed by the relevant thermal operator and placed on de Sitter (dS) spacetime. Despite being strongly interacting in its original formulation, the theory is exactly solvable on account of fermionisation. We compute exact cosmological correlators and compare them with conformal perturbation theory. In the Euclidean formulation of the model, we first compu…
+- **Almost TQFTs via colored ribbon graphs** — W. Davis, Olivia Dumitrescu (2026), arXiv:2603.12389; score 4, cited by 0
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: The Habiro ring of a number field
+  - In this paper, we introduce ribbon TQFTs via Edge Contraction/Construction Axioms of colored ribbon graphs as an extension of the 2D TQFT axioms for ribbon graphs formulated in arXiv:1508.05922. We investigate nearly Frobenius structures and Almost TQFTs defined in arXiv:1907.05470 together with ribbon TQFTs. We give a classification result for ribbon TQFTs that extends the one obtained for Froben…
+- **Geometric ideal triangulations of hyperbolic 3-manifolds** — Hua-Bin Ge (2026), arXiv:2609.27635; score 4, cited by 1
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - We resolve the longstanding geometric ideal triangulation conjecture arising from Thurston's theory of hyperbolic 3-manifolds: every finite-volume cusped hyperbolic 3-manifold admits a finite geometric ideal triangulation realizing its complete hyperbolic structure.
+- **Hyperbolic manifolds without positive spun triangulations** — David Futer, Jessica S. Purcell, S. Schleimer (2026), arXiv:2607.08473; score 4, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - Using a result of Choi, we provide the first examples of pairs consisting of a closed hyperbolic three-manifold and a simple closed geodesic, such that there is no positive spun ideal triangulation for the manifold, spun about the chosen geodesic. In our first two examples, the closed manifold is the third manifold in the SnapPy census, also known as Vol3, and the geodesics are its systole and sec…
+- **Asymptotics aspects of Teichm\"{u}ller TQFT for generalized FAMED semi-geometric triangulations** — Ka Ho Wong (2025), arXiv:2512.23198; score 4, cited by 2
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We introduce a generalized FAMED property for ideal triangulations of hyperbolic knot complements in $\mathbb{S}^3$. Given a hyperbolic knot $K$ in $\mathbb{S}^3$ and a semi-geometric triangulation $X$ of $\mathbb{S}^3 \setminus K$ that is generalized FAMED with respect to the longitude. We prove that in the semi-classical limit $\hbar \to 0^+$, for any angle structure $\alpha$, the partition func…
+- **Some Multi-Sum Rogers–Ramanujan Type Identities and Mock Theta Functions** — Su-Ping Cui (2025), https://www.semanticscholar.org/paper/123e3f87cd9e6e46748611390d9719c5a61210b3; score 4, cited by 0
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou
+- **Two-dimensional topological quantum field theories of rank two over Dedekind domains** — Fabian Espinoza, M. S. Im, M. Khovanov (2025), arXiv:2502.04502; score 4, cited by 0
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: The Habiro ring of a number field
+  - We give examples of Frobenius algebras of rank two over ground Dedekind rings which are projective but not free and discuss possible applications of these algebras to link homology.
+- **Multimodal sequences and their generating functions** — Philip Cuthbertson, Robert Schneider (2025), https://www.semanticscholar.org/paper/fbea8572c9da1309de62df55a31fcb88d4aad152; score 4, cited by 1
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo
+- **Resurgence in Lorentzian quantum cosmology: No-boundary saddles and resummation of quantum gravity corrections around tunneling saddle points** — Masazumi Honda, Hiroki Matsui, Kazumasa Okabayashi, Takahiro Terada (2024), arXiv:2402.09981; score 4, cited by 18; **already in candidates-2026-12-06**
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We revisit the path-integral approach to the wave function of the Universe by utilizing Lefschetz thimble analyses and resurgence theory. The traditional Euclidean path-integral of gravity has the notorious ambiguity of the direction of Wick rotation. In contrast, the Lorentzian method can be formulated concretely with the Picard-Lefschetz theory. Yet, a challenge remains: the physical parameter s…
+- **Generalized Bonahon-Wong-Yang volume conjecture of quantum invariants of surface diffeomorphisms I: the figure eight knot complement** — Tushar Pandey, Ka Ho Wong (2024), arXiv:2402.04483; score 4, cited by 0
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We propose a generalization of the Bonahon-Wong-Yang volume conjecture of quantum invariants of surface diffeomorphisms, by relating the asymptotics of the invariants with certain hyperbolic cone structure on the mapping torus determined by the choice of the invariant puncture weights. We prove the conjecture for the once-punctured torus bundle with the diffeomorphism given by the word $LR$.
+- **Unimodality of the Rank on Strongly Unimodal Sequences** — Wenston J. T. Zang (2024), arXiv:2407.18186; score 4, cited by 1
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo
+  - Let $\{a_i\}_{i=1}^\ell$ be a strongly unimodal positive integer sequence with peak position $k$. The rank of such sequence is defined to be $\ell-2k+1$. Let $u(m,n)$ denote the number of sequences $\{a_i\}_{i=1}^\ell$ with rank $m$ and $\sum_{i=1}^{\ell} a_i=n$. Bringmann, Jennings-Shaffer, Mahlburg and Rhoades conjectured that $\{u(m,n)\}_m$ is strongly log-concave for any fixed $n$. Motivated b…
+- **Generalizations of Mock Theta Functions and Appell–Lerch Sums** — Su-Ping Cui, Nancy S. S. Gu, Da-Zhao Tang (2023), https://www.semanticscholar.org/paper/bd87538fdb8749eb7d05aa3db964913518e209a0; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Geometry of fundamental shadow link complements and applications to the 1-loop conjecture** — Tushar Pandey, Ka Ho Wong (2023), arXiv:2308.06643; score 4, cited by 6
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We construct a geometric ideal triangulation for every fundamental shadow link complement and solve the gluing equation explicitly in terms of the logarithmic holonomies of the meridians of the link for any generic character in the distinguished component of the $\mathrm{PSL}(2;\mathbb{C})$-character variety of the link complement. As immediate applications, we obtain a new formula for the volume …
+- **Hyperbolic Dehn filling, volume, and transcendentality** — BoGwang Jeon, Sunul Oh (2023), arXiv:2308.11574; score 4, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - Let $M$ be a 1-cusped hyperbolic 3-manifold. In this paper, we study the behavior of $N_M(v)$, the number of Dehn fillings of $M$ with a given volume $v(\in \mathbb{R})$. We conduct extensive computational experiments to estimate $N_M$ and propose a theoretical framework to explain its behavior. Further, we prove that the growth of $N_M$ is slower than any power of its filling coefficient.
+- **Asymptotically multiplicative quantum invariants** — Stavros Garoufalidis, Seokbeom Yoon (2022), arXiv:2211.00270; score 4, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Volumes of hyperbolic three-manifolds
+  - The Euler characteristic and the volume are two best-known multiplicative invariants of manifolds under finite covers. On the other hand, quantum invariants of 3-manifolds are not multiplicative. We show that a perturbative power series, introduced by Dimofte and the first author and shown to be a topological invariant of cusped hyperbolic 3-manifolds by Storzer--Wheeler and the first author, and …
+- **Periods, the meromorphic 3D-index and the Turaev-Viro invariant** — Stavros Garoufalidis, Campbell Wheeler (2022), arXiv:2209.02843; score 4, cited by 9; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - The 3D-index of Dimofte-Gaiotto-Gukov is an interesting collection of $q$-series with integer coefficients parametrised by a pair of integers and associated to a 3-manifold with torus boundary. In this note, we explain the structure of the asymptotic expansions of the 3D-index when $q=e^{2\pi i\tau}$ and $\tau$ tends to zero (to all orders and with exponentially small terms included), and discover…
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2021), https://www.semanticscholar.org/paper/c7bdcc2cdea2e583044e88276b89b4b5e9f8a85b; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Hecke-type triple sums associated with mock theta functions** — Hanfei Song, Chun Wang (2021), https://www.semanticscholar.org/paper/75aada067118c0157e2e46e6a63355460c69cd23; score 4, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **On the asymptotic expansion for the relative Reshetikhin-Turaev invariants of fundamental shadow link pairs** — Tushar Pandey, Ka Ho Wong (2021), arXiv:2105.08805; score 4, cited by 0
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We verify the leading order term in the asymptotic expansion conjecture of the relative ReshetikhinTuraev invariants proposed in [56] for all pairs (M,L) satisfying the properties that MrL is homeomorphic to some fundamental shadow link complement and the 3-manifold M is obtained by doing rational Dehn filling on some boundary components of the fundamental shadow link complement, under the assumpt…
+- **Bounds for d-distinct partitions** — Soon-Yi Kang, Y. Kim (2021), https://www.semanticscholar.org/paper/301c54d2fc4731d80a6890f3c5affd7181b3b890; score 4, cited by 5
+  - via: cites: The dilogarithm function.
+  - International audience    Euler's identity and the Rogers-Ramanujan identities are perhaps the most famous results in the theory of partitions. According to them, 1-distinct and 2-distinct partitions of n are equinumerous with partitions of n into parts congruent to ±1 modulo 4 and partitions of n into parts congruent to ±1 modulo 5, respectively. Furthermore, their generating functions are modula…
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2020), https://www.semanticscholar.org/paper/56e7e750c2f3059de9279824790e2a63dfa17309; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Relative Reshetikhin-Turaev invariants, hyperbolic cone metrics and discrete Fourier transforms II** — Ka Ho Wong, Tian Yang (2020), arXiv:2009.07046; score 4, cited by 3
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We propose the Volume Conjecture for the relative Reshetikhin-Turaev invariants of a closed oriented $3$-manifold with a colored framed link inside it whose asymptotic behavior is related to the volume and the Chern-Simons invariant of the hyperbolic cone metric on the manifold with singular locus the link and cone angles determined by the coloring. We prove the conjecture in the case that the amb…
+- **Relative Reshetikhin–Turaev Invariants, Hyperbolic Cone Metrics and Discrete Fourier Transforms I** — Ka Ho Wong, Tian Yang (2020), arXiv:2008.05045; score 4, cited by 18
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We propose the Volume Conjecture for the relative Reshetikhin–Turaev invariants of a closed oriented 3-manifold with a colored framed link inside it whose asymptotic behavior is related to the volume and the Chern–Simons invariant of the hyperbolic cone metric on the manifold with singular locus the link and cone angles determined by the coloring. We prove the conjecture in the case that the ambie…
+- **On the volume conjecture for hyperbolic Dehn-filled 3-manifolds along the figure-eight knot** — Ka Ho Wong, Tian Yang (2020), arXiv:2003.10053; score 4, cited by 21
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - Using Ohtsuki’s method, we prove the asymptotic expansion conjecture and the volume conjecture of the Reshetikhin–Turaev and the Turaev–Viro invariants for all hyperbolic 3-manifolds obtained by doing a Dehn-surgery along the figure-8 knot.
+- **Hyperbolic Knot Theory** — Jessica S. Purcell (2020), arXiv:2002.12652; score 4, cited by 48
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - This book is an introduction to hyperbolic geometry in dimension three, and its applications to knot theory and to geometric problems arising in knot theory. It has three parts. The first part covers basic tools in hyperbolic geometry and geometric structures on 3-manifolds. The second part focuses on families of knots and links that have been amenable to study via hyperbolic geometry, particularl…
+- **Congruences for generalized Fishburn
+numbers at roots of unity** — Ankush Goswami (2020), arXiv:2006.09659; score 4, cited by 4
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - There has been significant recent interest in the arithmetic properties of the coefficients of $F(1-q)$ and $\mathscr{F}_t(1-q)$ where $F(q)$ is the Kontsevich-Zagier strange series and $\mathscr{F}_t(q)$ is the strange series associated to a family of torus knots as studied by Bijaoui, Boden, Myers, Osburn, Rushworth, Tronsgard and Zhou. In this paper, we prove prime power congruences for two fam…
+- **Dehn surgery and hyperbolic knot complements without hidden symmetries.** — Eric B. Chesebro, Jason DeBlois, Neil R. Hoffman, Christian Millichap (2020), arXiv:2009.14765; score 4, cited by 1
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - Neumann and Reid conjecture that there are exactly three knot complements which admit hidden symmetries. This paper establishes several results that provide evidence for the conjecture. Our main technical tools provide obstructions to having infinitely many fillings of a cusped manifold produce knot complements admitting hidden symmetries. Applying these tools, we show for any two-bridge link comp…
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2019), https://www.semanticscholar.org/paper/c6f0ecb97aff575cc701ebbd27e21bfb894afd12; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Asymptotics and statistics on Fishburn matrices and their generalizations** — Hsien-Kuei Hwang, E. Y. Jin (2019), arXiv:1911.06690; score 4, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate
+  - A direct saddle-point analysis (without relying on any modular forms, identities or functional equations) is developed to establish the asymptotics of Fishburn matrices and a large number of other variants with a similar sum of-finite-product form for their (formal) general functions. In addition to solving some conjectures, the application of our saddle-point approach to the distributional aspect…
+- **Asymptotics of certain double series in Eulerian form** — Byungchan Kim, Eunmi Kim (2019), https://www.semanticscholar.org/paper/b06d874092998ab0fa171c368419ff6a465cbc57; score 4, cited by 0
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We examine the asymptotic behavior of [Formula: see text] where [Formula: see text], [Formula: see text], and [Formula: see text], [Formula: see text], [Formula: see text], [Formula: see text] are rational numbers satisfying some conditions while [Formula: see text] is not necessarily positive-definite. As an application, we obtain non-modularities of certain double-sum Eulerian series.
+- **Octahedral developing of knot complement II: Ptolemy coordinates and applications** — Hyuk Kim, Seonhwa Kim, Seokbeom Yoon (2019), arXiv:1904.06622; score 4, cited by 5
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - It is known that a knot complement (minus two points) decomposes into ideal octahedra with respect to a given knot diagram.  In this paper, we study the Ptolemy variety for such an octahedral decomposition in perspective of Thurston's gluing equation variety.  More precisely, we compute explicit Ptolemy coordinates in terms of segment and region variables, the coordinates of the gluing equation va…
+- **Geometric triangulations and the Teichm\"uller TQFT volume conjecture for twist knots.** — Fathi ben Aribi, François Guéritaud, Eiichi Piguet-Nakazawa (2019), arXiv:1903.09480; score 4, cited by 7
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - We construct a new infinite family of ideal triangulations and H-triangulations for the complements of twist knots, using a method originating from Thurston and Kashaev-Luo-Vartanov. These triangulations provide a new upper bound for the Matveev complexity of the twist knot complements. We then prove that these ideal triangulations are geometric. The proof uses techniques of Futer and the second a…
+- **HU-EP-19 / 18 HU-Mathematik-2019-03 Functional relations for elliptic polylogarithms** — Johannes Broedel, Andr'e Kaderli (2019), https://www.semanticscholar.org/paper/930a58957581ee544e99ef365f9cb6864f7503a8; score 4, cited by 0
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+- **Partition implications of a three-parameter q-series identity** — Atul Dixit, B. Maji (2018), arXiv:1806.04424; score 4, cited by 13; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate
+  - A generalization of a beautiful q-series identity found in the unorganized portion of Ramanujan’s second and third notebooks is obtained. As a consequence, we derive a three-parameter identity which is a rich source of partition-theoretic information. In particular, we use this identity to obtain a generalization of a recent result of Andrews et al., which itself generalizes the famous result of F…
+- **A meromorphic extension of the 3D index** — Stavros Garoufalidis, R. Kashaev (2018), https://www.semanticscholar.org/paper/84bb924b0fc7b718e1ea7f50300b9d240ff089d5; score 4, cited by 0
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - Using the locally compact abelian group T×Z\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\mathbb {T}\times \mathbb {Z}$$\end{document}, we assign a meromorphic function to each ideal triangulation of a 3-manifold wit…
+- **Jacobian matrices of Y-seed mutations** — Yuma Mizuno (2018), arXiv:1805.00044; score 4, cited by 4
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: Volumes of hyperbolic three-manifolds
+  - For any quiver mutation sequence, we define a pair of matrices that describe a fixed point equation of a cluster transformation determined from the mutation sequence. We give an explicit relationship between this pair of matrices and the Jacobian matrix of the cluster transformation. Furthermore, we show that this relationship reduces to a relationship between the pair of matrices and the $C$-matr…
+- **Traversing three-manifold triangulations and spines** — J. Rubinstein, Henry Segerman, Stephan Tillmann (2018), arXiv:1812.02806; score 4, cited by 15
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - A celebrated result concerning triangulations of a given closed 3-manifold is that any two triangulations with the same number of vertices are connected by a sequence of so-called 2-3 and 3-2 moves. A similar result is known for ideal triangulations of topologically finite non-compact 3-manifolds. These results build on classical work that goes back to Alexander, Newman, Moise, and Pachner. The ke…
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2017), https://www.semanticscholar.org/paper/7b9ea6746ce18f88f39130aa06c40b368b90169e; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Asymptotic formulae for Eulerian series** — Nian-Hong Zhou (2017), arXiv:1709.08550; score 4, cited by 0
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - Let $(a;q)_{\infty}$ be the $q$-Pochhammer symbol and $\mathrm{li}_2(x)$ be the dilogarithm function. Let $\prod_{\alpha,\beta,\gamma}$ be a finite product with every triple $(\alpha,\beta,\gamma)\in(\mathbb{R}_{>0})^3$ and $S_{\alpha\beta\gamma}\in\mathbb{R}$. Also let the triple $(A,B,v)\in\left(\mathbb{R}_{>0}\times\mathbb{R}^2\right)\cup\left(\{0\}^2\times\mathbb{R}_{>0}\right)\cup\left(\{0\}\…
+- **A meromorphic extension of the 3D index** — Stavros Garoufalidis, R. Kashaev (2017), arXiv:1706.08132; score 4, cited by 18
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - Using the locally compact abelian group $$\mathbb {T}\times \mathbb {Z}$$T×Z, we assign a meromorphic function to each ideal triangulation of a 3-manifold with torus boundary components. The function is invariant under all 2–3 Pachner moves, and thus is a topological invariant of the underlying manifold. If the ideal triangulation has a strict angle structure, our meromorphic function can be expan…
+- **Reidemeister torsion, Complex volume, and Zograf infinite product for hyperbolic 3-manifolds with cusps** — Jinsung Park (2017), arXiv:1712.08270; score 4, cited by 8
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - In this paper, we prove an equality which involves Reidemeister torsion, complex volume, and Zograf infinite product for hyperbolic 3-manifolds with cusps.
+- **A double-sum Kronecker-type identity** — Eric T. Mortenson (2016), arXiv:1601.01913; score 4, cited by 16; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+  - We prove a double-sum analog of an identity known to Kronecker and then express it in terms of functions studied by Appell and Kronecker's student Lerch, in so doing we show that the double-sum analog is of mixed mock modular form. We also give related symmetric generalizations.
+- **Vertex algebraic structure of principal subspaces of basic A2n(2)-modules** — C. Calinescu, A. Milas, Michael Penn (2016), https://www.semanticscholar.org/paper/4e213467e1feac37ca69098966978efc91c2a41d; score 4, cited by 33
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+- **Cone theta functions and spherical polytopes with rational volumes** — Amanda Folsom, W. Kohnen, S. Robins (2015), https://www.semanticscholar.org/paper/c49b21b8985981f06113057b8a8cf7e382aa8eb5; score 4, cited by 3
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+- **Workshop: Low-dimensional Topology and Number Theory Table of Contents** — Paul E. Gunnells, A. Sikora, J. E. Andersen, G. Borot (2015), https://www.semanticscholar.org/paper/df35ec823b572cdf17053d8c7932c8d3a2bce1d6; score 4, cited by 0
+  - via: cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+- **Graded dimensions of principal subspaces and modular Andrews–Gordon-type series** — Kathrin Bringmann, C. Calinescu, Amanda Folsom, Susie Kimport (2014), https://www.semanticscholar.org/paper/76ac962b34d2a33873441e4f65d0f2614194ad2d; score 4, cited by 17
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+- **CLUSTER ALGEBRA AND COMPLEX VOLUME OF ONCE-PUNCTURED TORUS BUNDLES AND 2-BRIDGE LINKS** — K. Hikami, Rei Inoue (2014), https://www.semanticscholar.org/paper/5452700c665401f15eee9f9c164746ca565c29a8; score 4, cited by 8
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+- **Congruences for Fishburn numbers modulo prime powers** — A. Straub (2014), arXiv:1407.7521; score 4, cited by 17
+  - via: cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - The Fishburn numbers $\xi (n)$ are defined by the formal power series \[ \sum_{n \geq 0} \xi (n) q^n = \sum_{n \geq 0} \prod_{j = 1}^n (1 - (1 - q)^j). \] Recently, G. Andrews and J. Sellers discovered congruences of the form $\xi (p m + j) \equiv 0$ modulo $p$, valid for all $m \geq 0$. These congruences have then been complemented and generalized to the case of $r$-Fishburn numbers by F. Garvan.…
+- **CONGRUENCES FOR THE FISHBURN NUMBERS** — G. Andrews, James A. Sellers (2014), arXiv:1401.5345; score 4, cited by 20
+  - via: cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - The Fishburn numbers, (n); are dened by a formal power series expansion 1 X n=0 (n)q n = 1 + 1 X n=1 n Y j=1
+- **The Colored Jones Polynomial, the Chern–Simons Invariant, and the Reidemeister Torsion of a Twice–Iterated Torus Knot** — H. Murakami (2014), https://www.semanticscholar.org/paper/b7bedd92eb8390ee708c749e48152d526b398058; score 4, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **The Colored Jones Polynomial, the Chern–Simons Invariant, and the Reidemeister Torsion of a Twice–Iterated Torus Knot** — H. Murakami (2014), arXiv:1402.2714; score 4, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - A generalization of the volume conjecture relates the asymptotic behavior of the colored Jones polynomial of a knot to the Chern–Simons invariant and the Reidemeister torsion of the knot complement associated with a representation of the fundamental group to the special linear group of degree two over complex numbers. If the knot is hyperbolic, the representation can be regarded as a deformation o…
+- **Scissors Congruence Groups and the third homology of SL_2 of local rings and fields** — Kevin Hutchinson (2013), https://www.semanticscholar.org/paper/8693696e92b6be1f3f89ce5673f6fcd656bef12c; score 4, cited by 4
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: The dilogarithm function.
+- **Schur's partition theorem and mixed mock modular forms** — Kathrin Bringmann, Karl Mahlburg (2013), arXiv:1307.1800; score 4, cited by 7
+  - via: cites: The dilogarithm function.
+  - We study families of partitions with gap conditions that were introduced by Schur and Andrews, and describe their fundamental connections to combinatorial q-series and automorphic forms. In particular, we show that the generating functions for these families naturally lead to deep identities for theta functions and Hickerson's universal mock theta function, which provides a very general answer to …
+- **MODULARITY OF THE CONCAVE COMPOSITION GENERATING FUNCTION** — G. Andrews, Robert C. Rhoades, S. Zwegers (2013), https://www.semanticscholar.org/paper/9ddfb7e68a0b8b1876c209ade366c646b227a7a5; score 4, cited by 41
+  - via: cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+- **Threefield identities and simultaneous representations of primes by binary quadratic forms** — Eric T. Mortenson (2012), arXiv:1208.1412; score 4, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Abstract Kaplansky [2003] proved a theorem on the simultaneous representation of a prime p by two different principal binary quadratic forms. Later, Brink found five more like theorems and claimed that there were no others. By putting Kaplansky-like theorems into the context of threefield identities after Andrews, Dyson, and Hickerson, we find that there are at least two similar results not on Bri…
+- **q-Orthogonal polynomials, Rogers-Ramanujan identities, and mock theta functions** — G. Andrews (2012), https://www.semanticscholar.org/paper/564f9120bfaa147816d70080d8d6e90edc8b8859; score 4, cited by 62; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **q-Orthogonal polynomials, Rogers-Ramanujan identities, and mock theta functions** — G. Andrews (2012), https://www.semanticscholar.org/paper/862ad90320fc73eb520ebba3d6836a3b2f9a50da; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **The 3D index of an ideal triangulation and angle structures** — Stavros Garoufalidis (2012), arXiv:1208.1663; score 4, cited by 39
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+  - The 3D index of Dimofte–Gaiotto–Gukov is a partially defined function on the set of ideal triangulations of 3-manifolds with r tori boundary components. For a fixed 2r tuple of integers, the index takes values in the set of q-series with integer coefficients. Our goal is to give an axiomatic definition of the tetrahedron index and a proof that the domain of the 3D index consists precisely of the s…
+- **The third homology of SL_2 of higher-dimensional local fields** — Kevin Hutchinson (2012), https://www.semanticscholar.org/paper/61212312c6cb2dcfcf99887a8ea10fb9addcec1e; score 4, cited by 2
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: The dilogarithm function.
+- **Workshop: Low-Dimensional Topology and Number Theory Table of Contents** — A. Sikora, S. Baseilhac, R. Benedetti, C. Frohman (2012), https://www.semanticscholar.org/paper/263c8db6006528158d4ffca18ccb81da452ad2dc; score 4, cited by 0
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+- **Construction of non-geometric veering triangulations of bered hyperbolic 3-manifolds** — Ahmad Issa (2012), https://www.semanticscholar.org/paper/eca7174f0b4d0fc1d33787c42f2dc6a960daee46; score 4, cited by 4
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+- **A VOLUME FUNCTION FOR SPHERICAL CR TETRAHEDRA** — E. Falbel (2011), https://www.semanticscholar.org/paper/815081dfd12bd810db957574cc8ee0746070bd5a; score 4, cited by 6
+  - via: cites: The dilogarithm function.; cites: Volumes of hyperbolic three-manifolds
+- **Pseudo-Developing Maps for Ideal Triangulations I: Essential Edges and Generalised Hyperbolic Gluing Equations** — Henry Segerman, Stephan Tillmann (2011), arXiv:1107.1030; score 4, cited by 25
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - Let N be a topologically finite, orientable 3-manifold with ideal triangulation. We show that if there is a solution to the hyperbolic gluing equations, then all edges in the triangulation are essential. This result is extended to a generalisation of the hyperbolic gluing equations, which enables the construction of hyperbolic cone-manifold structures on N with singular locus contained in the 1-sk…
+- **ON CURIOUS GENERATING FUNCTIONS FOR VALUES OF L-FUNCTIONS** — A. Patkowski (2010), https://www.semanticscholar.org/paper/d8509b89fd299a3aaf3de1e34056d8a077ffd5e9; score 4, cited by 7; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate
+- **Representations and the colored Jones polynomial of a torus knot** — K. Hikami, H. Murakami (2010), arXiv:1001.2680; score 4, cited by 13
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We show that for a torus knot the SL(2;C) Chern-Simons invariants and the SL(2;C) twisted Reidemeister torsions appear in an asymptotic expansion of the colored Jones polynomial. This suggests a generalization of the volume conjecture that relates the asymptotic behavior of the colored Jones polynomial of a knot to the volume of the knot complement.
+- **MODULAR FORMS ARISING FROM Q(n) AND DYSON’S RANK** — Ken Ono (2009), https://www.semanticscholar.org/paper/abb5ba08fafbd28a947db251e4ae5c0e5c791137; score 4, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Your hit parade: The top ten most fascinating formulas in Ramanujan's lost notebook** — G. Andrews, B. Berndt (2008), https://www.semanticscholar.org/paper/d2603b7536d8d9a25ce3fe5e1251b36d908ef0e2; score 4, cited by 14; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate
+- **Cyclotomy and analytic geometry over F_1** — Y. Manin (2008), arXiv:0809.1564; score 4, cited by 47
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+  - Geometry over non--existent "field with one element" $F_1$ conceived by Jacques Tits [Ti] half a century ago recently found an incarnation, in at least two related but different guises. In this paper I analyze the crucial role of roots of unity in this geometry and propose a version of the notion of "analytic functions" over $F_1$. The paper combines a focused survey with some new constructions.  …
+- **Finite surgeries on three-tangle pretzel knots** — David Futer, M. Ishikawa, Yuichi Kabaya, T. Mattman (2008), arXiv:0809.4278; score 4, cited by 18
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - We classify Dehn surgeries on (p, q, r) pretzel knots that result in a manifold of finite funda- mental group. The only hyperbolic pretzel knots that admit non-trivial finite surgeries are ( 2,3,7) and ( 2,3,9). Agol and Lackenby's 6-theorem reduces the argument to knots with small indices p, q, r. We treat these using the Culler-Shalen norm of the SL(2, C)-character variety. In particular, we int…
+- **Dedekind zeta motives for totally real number fields** — F. Brown (2008), arXiv:0804.1654; score 4, cited by 10
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - Let k be a totally real number field. For every odd n≥3, we construct an element in the category MT(k) of mixed Tate motives over k out of the quotient of a product of hyperbolic spaces by an arithmetic group. By a volume calculation, we prove that its period is a rational multiple of \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb}…
+- **An introduction to the volume conjecture and its generalizations** — H. Murakami (2008), arXiv:0802.0039; score 4, cited by 26
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper we give an introduction to the volume conjecture and its generalizations. Especially we discuss relations of the asymptotic behaviors of the colored Jones polynomials of a knot with different parameters to representations of the fundamental group of the knot complement at the special linear group over complex numbers by taking the figure-eight knot and torus knots as examples.
+- **Partitions weighted by the parity of the crank** — D. Choi, Soon-Yi Kang, Jeremy Lovejoy (2007), arXiv:math/0703266; score 4, cited by 32; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - The 'crank' is a partition statistic which originally arose to give combinatorial interpretations for Ramanujan's famous partition congruences. In this paper, we establish an asymptotic formula and a family of Ramanujan type congruences satisfied by the number of partitions of n with even crank M"e(n) minus the number of partitions of n with odd crank M"o(n). We also discuss the combinatorial impl…
+- **Gevrey Series in Quantum Topology** — Stavros Garoufalidis, And Thang, T. Lê (2007), https://www.semanticscholar.org/paper/96a03be8e02508a519dfd5d8a6fd4988ea6db8e3; score 4, cited by 0
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+- **Resurgence of the Euler-MacLaurin summation formula** — O. Costin, Stavros Garoufalidis (2007), arXiv:math/0703641; score 4, cited by 7
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - The Euler-MacLaurin summation formula compares the sum of a function over the lattice points of an interval with its corresponding integral, plus a remainder term. The remainder term has an asymptotic expansion, and for a typical analytic function, it is a divergent (Gevrey-1) series. Under some decay assumptions of the function in a half-plane (resp. in the vertical strip containing the summation…
+- **IS THE JONES POLYNOMIAL OF A KNOT REALLY A POLYNOMIAL?** — Stavros Garoufalidis, Thang Tq (2006), https://www.semanticscholar.org/paper/0b1db65b93b24ab0a6ff8817d63200f8243eb9fe; score 4, cited by 0
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+- **Gevrey Series in Quantum Topology** — Stavros Garoufalidis, And Thang, T. Lê (2006), https://www.semanticscholar.org/paper/fdc662c5e1ce9e7a0c24267aefad1a4182b60bd7; score 4, cited by 0
+  - via: cites: Cyclotomic Completions of Polynomial Rings; cites: Vassiliev invariants and a strange identity relate
+- **A version of the volume conjecture** — H. Murakami (2006), arXiv:math/0603217; score 4, cited by 16
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Abstract We propose a version of the volume conjecture that would relate a certain limit of the colored Jones polynomials of a knot to the volume function defined by a representation of the fundamental group of the knot complement to the special linear group of degree two over complex numbers. We also confirm the conjecture for the figure-eight knot and torus knots. This version is different from …
+- **Ramanujan's Lost Notebook: Part I** — G. Andrews, B. Berndt (2005), https://www.semanticscholar.org/paper/66e7a4a9d8a2f5876020acc0d3b5593a0dcf0659; score 4, cited by 812; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Overpartitions and real quadratic fields** — Jeremy Lovejoy (2004), https://www.semanticscholar.org/paper/d48b036480a9cd5821940707036271fcf0123f62; score 4, cited by 61; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Problems on invariants of knots and 3-manifolds** — J. Andersen, N. Askitas, D. Bar-Natan, S. Baseilhac (2004), arXiv:math/0406190; score 4, cited by 134
+  - via: cites: Vassiliev invariants and a strange identity relate; cites: Volumes of hyperbolic three-manifolds
+  - This is a list of open problems on invariants of knots and 3-manifolds with expositions of their history, background, significance, or importance. This list was made by editing open problems given in problem sessions in the workshop and seminars on `Invariants of Knots and 3-Manifolds' held at Kyoto in 2001.
+- **Asymptotic behaviors of the colored Jones polynomials of a torus knot** — H. Murakami (2004), arXiv:math/0405126; score 4, cited by 32
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We study the asymptotic behaviors of the colored Jones polynomials of torus knots. Contrary to the works by R. Kashaev, O. Tirkkonen, Y. Yokota, and the author, they do not seem to give the volumes or the Chern-Simons invariants of the three-manifolds obtained by Dehn surgeries. On the other hand it is proved that in some cases the limits give the inverse of the Alexander polynomial.
+- **Volume Conjecture and Asymptotic Expansion of q-Series** — K. Hikami (2003), https://www.semanticscholar.org/paper/b2a8f43317e0e96bec9ce6a382e27bf07561cd79; score 4, cited by 42
+  - via: cites: Vassiliev invariants and a strange identity relate; cites: Volumes of hyperbolic three-manifolds
+- **Lacunary partition functions** — Jeremy Lovejoy (2002), https://www.semanticscholar.org/paper/34f94afaf5af4db00846078aaf2181dcb7647bd1; score 4, cited by 35; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Mahler’s Measure and the Dilogarithm (I)** — D. Boyd, F. Rodriguez-Villegas, N. Dunfield (2002), arXiv:math/0308041; score 4, cited by 104
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - Abstract An explicit formula is derived for the logarithmic Mahler measure $m(P)$ of $P(x,\,y)\,=\,P(x)y-q(x)$ , where $p(x)$ and $q(x)$ are cyclotomic. This is used to find many examples of such polynomials for which $m(P)$ is rationally related to the Dedekind zeta value ${{\text{ }\!\!\zeta\!\!\text{ }}_{F}}(2)$ for certain quadratic and quartic fields.
+- **Hyperbolicity of partition function and quantum gravity** — K. Hikami (2001), arXiv:hep-th/0108009; score 4, cited by 26
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+  - Abstract We study a geometry of the partition function which is defined in terms of a solution of the five-term relation. It is shown that the 3-dimensional hyperbolic structure or the Euclidean AdS 3 naturally arises in the classical limit of this invariant. We discuss that the oriented ideal tetrahedron can be assigned to the partition function of string.
+- **Computing Arithmetic Invariants of 3-Manifolds** — D. Coulson, Oliver Goodman, Craig D. Hodgson, W. Neumann (2000), https://www.semanticscholar.org/paper/8121373b7de796452c1aee8dd73404e44c0ba577; score 4, cited by 107
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+- **Invariants from triangulations of hyperbolic 3-manifolds** — W. Neumann, Jun Yang (1995), https://www.semanticscholar.org/paper/04d5a7e8b198f86cdc4c19c62cca1a707a767b84; score 4, cited by 13
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS; cites: Volumes of hyperbolic three-manifolds
+- **Ramanujan and hypergeometric and basic hypergeometric series** — R. Askey (1990), https://www.semanticscholar.org/paper/729ca6e692e0c740436d498bc134b4b8f107f0a7; score 4, cited by 48; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Multiplicative properties of η-products** — B. Gordon, Dale Sinor (1989), https://www.semanticscholar.org/paper/27e29fd24a989475c65c1e61fd14d7b6d8d768e0; score 4, cited by 72; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **The Birch and Swinnerton-Dyer Conjecture and Related Problems** — Ashay A. Burungale, Ana Caraiana (None), https://www.semanticscholar.org/paper/df37c2948df889286134c5ca1a1084ec02069a55; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+- **ON A HYPERELLIPTIC CURVE: AN ELEMENTARY ACCOUNT** — Felipe Albino, Dos Santos, Guillaume Byamwezi Munigwa (None), https://www.semanticscholar.org/paper/77e01323e362955a59f31a1d54f2a078af67749e; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q; rec: Nahm sums, Bloch groups, volumes, mirror pairs
+- **The bivariate generating function for cylindric partitions of rank three** — Shane Chern, T. Nguyen, Chanh Tran, T. Wakhare (2026), arXiv:2610.40079; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Using a rational analogue of an $\mathrm{A}_2^{(1)}$ Rogers--Ramanujan type identity discovered by Warnaar, we establish sum-like expressions for a bivariate generating function for cylindric partitions of rank three. These expressions provide the finishing touch towards conjectures of Warnaar and Kanade--Russell.
+- **Three combinatorial identities of the Rogers-Ramanujan type** — S. Capparelli, A. Meurman, M. Primc (2026), arXiv:2611.32425; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - The purpose of the present paper is to establish three combinatorial Rogers--Ramanujan type identities. Although their motivation comes from the representation theory of affine Lie algebra of type $A_2^{(2)}$, our proofs are entirely combinatorial and analytic. They follow the automata-theoretic approach introduced by Takigiku and Tsuchioka in their proof of Nandi's conjecture and adapt it to the …
+- **On transformations of Kamp\'e de F\'eriet functions with integral parameter differences** — K. Bakhtin (2026), arXiv:2610.34066; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We obtain analogues of the first Miller--Paris transformation for three classes of Kamp\'e de F\'eriet functions with unit parameter differences associated with the Appell function $F_1$. We also derive representations of the Appell function $F_1$ in terms of Kamp\'e de F\'eriet functions and reduction formulas expressing certain Kamp\'e de F\'eriet functions with integral parameter differences in…
+- **The Apostol Appell-Fibonacci matrix polynomials** — Efruz Özlem Mersin, Mustafa Bahşi (2026), https://www.semanticscholar.org/paper/aabfbd2d71943df447d6c55409f4d29576f7682f; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In our previous work, we introduced the Apostol-type Bernoulli, Euler, and Genocchi-Fibonacci matrix polynomials and studied their basic properties. In this paper, we show that these polynomials are special cases of a more general class: the Apostol-type Appell-Fibonacci matrix polynomials. We investigate some new properties of this general class, which naturally extend our earlier results. Moreov…
+- **$\mathcal{N}=2^*$ Partition Function on $\mathbb{S}^4$ and Gauss-deformed Zeta functions** — Timothé Alezraa, S. Hohenegger, T. Kimura (2026), arXiv:2611.37723; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Using localisation techniques, the partition function of $\mathcal{N}=2^*$ Super-Yang-Mills theory on $\mathbb{S}^4$ with gauge group $U(2)$, can be computed explicitly in integral form. At any fixed order in the mass expansion, its contributions take the form of asymptotic series in the gauge coupling, with vanishing radius of convergence. Resurgence techniques can be further used to provide phys…
+- **Higher-rank local mixing for cusped positive representations** — Dongryul M. Kim, Hee Oh, Wen-Yu Pan (2026), arXiv:2610.12254; score 3, cited by 2; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $\Gamma<\operatorname{PSL}_2(\mathbb R)$ be a torsion-free, non-elementary, finitely generated Fuchsian group with parabolic elements, and let $\rho:\Gamma\to G$ be a type-preserving, Zariski dense, positive representation into a connected split semisimple real algebraic group. We prove quantitative local mixing for Bowen--Margulis--Sullivan measures on $\rho(\Gamma)\backslash G/M$, where $M$ …
+- **Vanishing near the virtual cohomological dimension of $\mathrm{SL}_n(\mathbb Z)$** — Tai-Wang Deng (2026), arXiv:2610.39960; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove the Church--Farb--Putman conjecture that \[ H^{N_n-i}(\mathrm{SL}_n(\mathbb Z);\mathbb Q)=0, \qquad N_n=\binom n2,\quad n\ge2,\quad 0\le i<n-1. \] The proof relies on Franke's filtration of the weighted automorphic cochain complex, developed in his proof of Borel's conjecture. We treat trivial and nontrivial cuspidal support separately. For nontrivial support, we combine a degree calculat…
+- **The generalized Dixmier conjecture and the two-dimensional Jacobian conjecture** — A. Kanel-Belov, Timofey Fedorov (2026), arXiv:2610.33919; score 3, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove that the two-dimensional Jacobian conjecture $\mathrm{JC}_2$ implies the generalized Dixmier conjecture $\mathrm{DC}'_1$ for the first Weyl algebra $A_1$, which states, in one of several equivalent formulations, that every endomorphism of the two-by-two matrix ring $\operatorname{Mat}_2(A_1)$ is invertible. To study the converse, we associate to each endomorphism of $\mathbb A^2_{\mathbb …
+- **Top coefficients of ADO invariants are Murasugi-sum multiplicative** — Daniel Neumann, R. van der Veen (2026), arXiv:2610.08638; score 3, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The Akutsu-Deguchi-Ohtsuki (ADO) invariants of links are a non-semisimple version of the colored Jones polynomials. We prove that the top coefficients of the ADO invariants of links in $S^3$ are multiplicative under Murasugi-sum along connected minimal genus Seifert surfaces. More generally, for any simple complex Lie algebra $\mathfrak{g}$ of type ADE and any $r\geq 3$, we prove that the top coef…
+- **Singular Loci of SL2(C)-Representation Varieties of Torus Knot Groups** — S. Liriano (2026), arXiv:2610.32064; score 3, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $T(q,p)=\langle x,y\mid x^p=y^q\rangle$, where $p,q>1$ are relatively prime, and let \[ R=\Hom(T(q,p),\mathrm{SL}_2(\mathbb C)). \] We compute the integral homology of the singular locus of $R$. We show that this locus has complex dimension $2$ and is a disjoint union of $\mu=(p-1)(q-1)$ smooth affine surfaces, each homotopy equivalent to the two-dimensional sphere. Consequently, \[ H_0(\Sing …
+- **Braid group invariance of quantum tori and applications** — Francesca Paganelli (2026), arXiv:2610.06384; score 3, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We establish that the skew-symmetric bicharacter on the group of $\ell$-weights of a quantum affine algebra is invariant under Chari's braid group action. Furthermore, we define an extension of this bicharacter to the group generated by prefundamental $\ell$-weights and show that this invariance continues to hold under the extended braid group action of Frenkel-Hernandez. As immediate applications…
+- **Borel combinatorics of $\mathbb{N}^{\ell}$-shift actions and hypersmooth equivalence relations** — S. Schneider (2026), arXiv:2611.20267; score 3, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We conjecture that for each integer $\ell\geq 2$, the equivalence relation arising from the shift action of $\mathbb{N}^{\ell}$ on $2^{\omega^{\ell}}$ is hypersmooth. We prove this conjecture for $\ell=2$, reduce the general case to a problem in Borel graph colorings, and establish the general case in measure. We also show that under certain mild hypotheses on a hypersmooth equivalence relation $E…
+- **Cohomological modularity of Noether--Lefschetz cycles on $\mathcal{A}_g(N)$** — Han-Yu Yao (2026), arXiv:2611.37619; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove that for every $g \geq 2$, the generating series of $d$-elliptic Noether--Lefschetz cycles on $\mathcal{A}_g(N)$ is a modular form of weight $2g$ valued in cohomology. For any class $[C] \in H_{2g-2}(\mathcal{A}_g(N),\mathbb{Q})$, we use the Borel--Serre boundary to construct a capped homology class $[\widehat C]$ in an orthogonal arithmetic quotient whose pairing with the Kudla--Millson …
+- **The Kodaira dimension and minimal models of $\mathcal{A}_6$** — Hao-Wu Wang (2026), arXiv:2610.40136; score 3, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove that the moduli space $\mathcal{A}_6$ of principally polarized abelian sixfolds has Kodaira dimension zero, determining the remaining case in the Kodaira classification of the spaces $\mathcal{A}_g$. More precisely, every nonzero scalar Siegel modular form of genus six, weight $k$ and positive boundary order $b$ satisfies $k\geq 7b$, with equality precisely for powers of the weight-fourte…
+- **Lagrangian Construction of the Enveloping Superalgebra $U(\mathfrak{gl}_{m|n})$** — Yang Yang (2026), arXiv:2611.28832; score 3, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We give a Lagrangian construction of the enveloping superalgebra $U(\mathfrak{gl}_{m|n})$. More precisely, we realize the Schur superalgebra $S(m|n,r)$, the image of $U(\mathfrak{gl}_{m|n})$ on $(\mathbb Q^{m|n})^{\otimes r}$, via the top Borel--Moore homology of mixed Steinberg varieties. Their top-dimensional components are indexed by the admissible matrices of Du and Rui and meet a natural symp…
+- **Borel's computation of the ranks of $K$-theory revisited** — Jan Hesse (2026), arXiv:2610.26885; score 3, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We reprove Borel's computation of the rank of the $K$-groups of rings of algebraic integers $\mathcal{O}_F$ for certain number fields, e.g., $F = \mathbb{Q}(\mu_{l^k})$ for $l$ an odd regular prime number. The idea is to recover a simple formula for $l$-adic {\'e}tale cohomology groups of $\mathcal{O}_F$ in terms of Iwasawa theoretic objects without using Borel's result as an input.
+- **On explicit formulas for Grassmannian polylogarithms and Gelfand-MacPherson forms** — Juan Diego Rojas (2026), arXiv:2610.35754; score 3, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We answer a question of Goncharov by showing that his Grassmannian $n$-logarithm can be recovered by integrating the Borel invariant form on the symmetric space $\mathrm{SL}_{n}(\mathbf{C})/\mathrm{SU}(n)$ over a naturally defined ideal simplex. As corollaries, we recover the finiteness of primitive canonical integrals of Brown and the evaluation for wheel graphs of Brown and Schnetz. We also comp…
+- **Hypergeometric Abelian Surfaces and Triangle-Group Levels** — Devendra Tiwari (2026), arXiv:2611.30864; score 3, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We study three families of hypergeometric abelian surfaces with real multiplication by $K=\Q(\sqrt5)$. We determine their integral homology lattices and monodromy, including the choice of lattice at the ramified prime above $5$ in the plus family. One family is isomorphic to an explicit quadratic twist of a genus-two Frey Jacobian, with the two real-multiplication embeddings exchanged. The specifi…
+- **Fibered-knot braids and symplectic fake quadrics** — A. Akhmedov, B. D. Park, Sai-Kee Yeung (2026), arXiv:2611.31820; score 3, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We construct aspherical symplectic four-manifolds with the rational cohomology ring of $S^2\times S^2$ by summing ruled surfaces along braided multisections. For each $m\geq1$, we form two symplectic sums with the same gluing map in the chosen surface markings and normal framings, using a stabilized braid for the trefoil in one sum and for the torus knot $T(2,7)$ in the other. Both sums have integ…
+- **Real Fr{\o}yshov invariants and lattice homology** — Woohyeok Jo (2026), arXiv:2611.24670; score 3, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - For a class of almost rational plumbing 4-manifolds equipped with smooth involutions, we give a description of the Real Fr{\o}yshov invariants of their boundaries in terms of lattice homology. Our approach uses the $S^1$-stable equivalence between Seiberg-Witten Floer spectra and lattice spectra constructed by Dai-Sasahira-Stoffregen, and the $\operatorname{O}(2)$-equivariant versions of these spe…
+- **Motivic Invariants of Automorphisms and the Plane Cremona Group** — Ran Azouri, Anubhav Nanavaty, Jesse Pajwani (2026), arXiv:2611.18222; score 3, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Recent work of Campbell and Zakharevich studies the $K$-theory spectrum of varieties. In previous work, the second author constructs a derived version of the $\mathbb{A}^1$-Euler characteristic, giving a map out of this spectrum. We analyse the morphism that the derived $\mathbb{A}^1$-Euler characteristic induces out of $K_1(\mathrm{Var}_k)$. We obtain an explicit description of this map, which en…
+- **Total Cohomology of Hilbert schemes of Orbisurfaces I: Reduction to Stacky Loci** — Shuo Gao (2026), arXiv:2610.15688; score 3, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We generalize Nakajima's theory of Hilbert schemes of points on surfaces to Hilbert schemes of points on \textit{orbisurfaces}, and obtain initial factorization based on stratification by stabilizers. While the usual formula is retained for the trivial stabilizer stratum and for those strata of codimension $1$, genuine difficulties arise with stacky points strata. In the local picture of an isolat…
+- **Several new families of two-parameter mock theta functions** — Hanfei Song, Chun Wang (2026), https://www.semanticscholar.org/paper/a12685b764514f1507c3af38e004f4ffa533754c; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Analytic Continuation of Conformal Integrals in Momentum Space** — Jonathan Gräfe, Prashanth Raman, Denis Werth (2026), arXiv:2608.18073; score 3, cited by 0
+  - via: cites: The dilogarithm function.
+  - Conformal symmetry strongly constrains correlation functions. In momentum space, the conformal Ward identities are solved for three-point functions by integrals of a product of three Bessel functions ("triple-$K$ integrals"); more generally, integrals of this type ("multiple-$K$ integrals"), serve as the building blocks of a wide class of higher-point conformal correlators. These integrals belong …
+- **Limit values of mock modular forms** — D. Choi, Yeong-Wook Kwon, Subong Lim (2026), https://www.semanticscholar.org/paper/c57d3b105bbccd1f997dbf010a32305623b22814; score 3, cited by 0
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  -                    <jats:p>                     For                     <jats:inline-formula>                       <jats:alternatives>                         <jats:inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="png" mimetype="image" content-type="simple" xlink:href="S0013091526101552_inline1.png">                           <jats:alt-text content-type="machine-generated">…
+- **3d $\mathcal{N}=$ 4 rank-0 SCFT from punctured lens space** — Sungjoon Kim (2026), arXiv:2608.13300; score 3, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - {\it Gang-Kim-Stubbs} theory $\mathcal{T}_n$ --- a pioneering 3d bulk description of $M(2n+3,2)$ Virasoro minimal model as $\mathcal{N}=4$ rank-0 superconformal field theory upon topological A-twist --- is derived from the compactification of a pair of parallel M5-branes on {\it lens space} $L(2n+3,2)$ with a single vertex removed. From this perspective, we propose a family of 3d $\mathcal{N}=2$ a…
+- **Restricted divisor functions and half Appell sums in higher-level** — Meng-Juan Tian, Nian-Hong Zhou (2025), arXiv:2509.06032; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We examine the value distributions of coefficients in certain q-series related to half Appell sums in higher-level and the first moment of the Garvan’s k-rank of partitions. We prove that these coefficients equal certain restricted divisor functions and can take any nonnegative integer value infinitely many times. As applications, we confirm a conjecture of Xiong on the coefficients of a half Lerc…
+- **Lambert series and double Lambert series** — T. Amdeberhan, G. Andrews, Cristina M. Ballantine (2025), arXiv:2506.18712; score 3, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We consider relationships between classical Lambert series, multiple Lambert series and classical $q$-series of the Rogers-Ramanujan type. We conclude with a contemplation on the Andrews-Dixit-Schultz-Yee conjecture.
+- **On Bilateral Multiple Sums and Rogers-Ramanujan Type Identities** — Dan-Dan Chen, Tian-Jian Xu (2025), arXiv:2510.17209; score 3, cited by 0
+  - via: cites: The dilogarithm function.
+  - We establish some new bilateral double-sum Rogers-Ramanujan identities involving parameters. As applications, these identities yield several new multi-sum Rogers-Ramanujan type identities. Our proofs utilize the theory of basic hypergeometric series in conjunction with the integral method.
+- **Infinitesimal Dilogarithm Satisfies Cluster Identities** — Sı̇nan Ünver (2025), arXiv:2510.00016; score 3, cited by 0
+  - via: cites: The dilogarithm function.
+  - In this paper, we show that the infinitesimal dilogarithm and Kontsevich's one-and-a-half logarithm function satisfies the identities which result from periods in cluster patterns. We also prove that these cluster identities are a consequence of the pentagon relation in the infinitesimal case.
+- **100 Years of mock theta functions** — G. Andrews (2024), https://www.semanticscholar.org/paper/11e31c7be12ac45d3ca9da3f3b620d728e383a0c; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **On a Transformation of Triple $q$-Series and Rogers-Hecke Type Series** — Zhi-Guo Liu (2024), arXiv:2401.14099; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Using the method of the $q$-exponential differential operator, we give an extension of the Sears $_4\phi_3$ transformation formula. Based on this extended formula and a $q$-series expansion formula for an analytic function around the origin, we present a transformation formula for triple $q$-series, which includes several interesting special cases, especially a double $q$-series summation formula.…
+- **Les Houches lectures on non-perturbative topological strings** — Marco Marino (2024), arXiv:2411.16211; score 3, cited by 7; **already in candidates-2026-12-06**
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - In these lecture notes for the Les Houches School on Quantum Geometry I give an introductory overview of non-perturbative aspects of topological string theory. After a short summary of the perturbative aspects, I first consider the non-perturbative sectors of the theory as unveiled by the theory of resurgence. I give a self-contained derivation of recent results on non-perturbative amplitudes, and…
+- **Rogers-Ramanujan Type Identities Involving Double Sums** — Dan-Dan Chen, Si-Yu Yin (2024), arXiv:2408.00377; score 3, cited by 1
+  - via: cites: The dilogarithm function.
+  - We prove four new Rogers-Ramanujan-type identities for double series. They follow from the classical Rogers-Ramanujan identities using the constant term method and properties of Rogers-Szegő polynomials.
+- **A new class of Borel monogenic functions** — Mauricio D. Garay, D. van Straten (2024), arXiv:2410.04583; score 3, cited by 0
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - Spaces of quasi-analytic classes are defined by the existence and uniqueness of Taylor expansions, which are not necessarily convergent. First examples were given by Borel in his theory of monogenic functions, a generalisation of holomorphic functions defined on locally closed sets. Denjoy and Carleman then gave simpler examples of quasi-analytic classes which are now widely known. Unfortunately, …
+- **Resurgence and Mould Calculus** — D. Sauzin (2023), arXiv:2310.15029; score 3, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - Resurgence Theory and Mould Calculus were invented by J. Ecalle around 1980 in the context of analytic dynamical systems and are increasingly more used in the mathematical physics community, especially since the 2010s. We review the mathematical formalism and touch on the applications. This is an invited contribution to the 2nd edition of the Encyclopedia of Mathematical Physics.
+- **Black holes and modular forms in string theory** — Sameer Murthy (2023), arXiv:2305.11732; score 3, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - The study of black holes in string theory has led to the discovery of deep and surprising connections between black holes and modular forms -- which are two classical, a priori unrelated, subjects. This article explains the main physical and mathematical ideas behind these connections. It is known from the pioneering work of J.Bekenstein and S.Hawking in the 1970s that black holes have thermodynam…
+- **Non-Perturbative Real Topological Strings** — Marcos Mariño, Maximilian Schwick (2023), arXiv:2309.12046; score 3, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - We study the resurgent structure of Walcher's real topological string on general Calabi-Yau manifolds. We find trans-series solutions to the corresponding holomorphic anomaly equations, at all orders in the string coupling constant, by extending the operator formalism of the closed topological string, and we obtain explicit formulae for multi-instanton amplitudes. We find that the integer invarian…
+- **Three-Dimensional Topological Field Theories and Nonunitary Minimal Models.** — Dong-Min Gang, Hee-Cheol Kim, Spencer Stubbs (2023), arXiv:2310.09080; score 3, cited by 26
+  - via: cites: The dilogarithm function.
+  - We find an intriguing relation between a class of three-dimensional nonunitary topological field theories (TFTs) and Virasoro minimal models M(2,2r+3) with r≥1. The TFTs are constructed by topologically twisting 3D N=4 superconformal field theories (SCFTs) of rank-0, i.e., having zero-dimensional Coulomb and Higgs branches. We present ultraviolet (UV) field theory descriptions of the SCFTs with ma…
+- **The chromatic Lagrangian: Wavefunctions and open Gromov-Witten conjectures** — G. Schrader, Li-Chien Shen, Eric Zaslow (2023), arXiv:2302.00159; score 3, cited by 4
+  - via: cites: The dilogarithm function.
+  - Inside a symplectic leaf of the cluster Poisson variety of Borel-decorated $PGL_2$ local systems on a punctured surface is an isotropic subvariety we will call the chromatic Lagrangian. Local charts for the quantized cluster variety are quantum tori defined by cubic planar graphs, and can be put in standard form after some additional markings giving the notion of a framed seed. The mutation struct…
+- **Some identities of certain basic hypergeometric series and their applications to mock theta functions** — Zhi-Zheng Zhang, Hanfei Song (2022), https://www.semanticscholar.org/paper/e656612b64632d90447faa340a1696ed5b4a3f9c; score 3, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Exact multi-instantons in topological string theory** — Jie Gu, M. Mariño (2022), arXiv:2211.01403; score 3, cited by 25; **already in candidates-2026-12-06**
+  - via: cites: Resurgence of Chern–Simons Theory at the Trivial F
+  - Topological string theory has multi-instanton sectors which lead to non-perturbative effects in the string coupling constant and control the large order behavior of the perturbative genus expansion. As proposed by Couso, Edelstein, Schiappa and Vonk, these sectors can be described by a trans-series extension of the BCOV holomorphic anomaly equations. In this paper we find exact, closed form soluti…
+- **J an 2 02 1 ASYMPTOTIC EXPANSIONS FOR BAILEY-TYPE MOCK THETA FUNCTIONS** — Taylor Garnowski (2021), https://www.semanticscholar.org/paper/a90b618791ba81c0090fc022e098cd8b2b66cd4e; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms
+- **Yangian Ward identities for fishnet four-point integrals** — Luke Corcoran, Florian Loebbert, Julian Miczajka (2021), arXiv:2112.06928; score 3, cited by 14
+  - via: cites: The dilogarithm function.
+  - We derive and study Yangian Ward identities for the infinite class of four-point ladder integrals and their Basso-Dixon generalisations. These symmetry equations follow from interpreting the respective Feynman integrals as correlation functions in the biscalar fishnet theory. Alternatively, the presented identities can be understood as anomaly equations for a momentum space conformal symmetry. The…
+- **BPS indices, modularity and perturbations in quantum K-theory** — H. Jockers, P. Mayr, Urmi Ninad, Alexander Tabler (2021), arXiv:2106.07670; score 3, cited by 11
+  - via: cites: The dilogarithm function.
+  - We study a perturbation family of N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document} = 2 3d gauge theories and its relation to quantum K-theory. A 3d version of the Intriligator-Vafa formula…
+- **Twisting, ladder graphs and A-polynomials** — Em K. Thompson (2021), arXiv:2107.11028; score 3, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We extend recent work by Howie, Mathews and Purcell to simplify the calculation of A-polynomials for any family of hyperbolic knots related by twisting. The main result follows from the observation that equations defining the deformation variety that correspond to the twisting are reminiscent of exchange relations in a cluster algebra. We prove two additional results with analogues in the context …
+- **A-Polynomials of Fillings of the Whitehead Sister** — Joshua A. Howie, Daniel V. Mathews, Jessica S. Purcell, Em K. Thompson (2021), arXiv:2106.13462; score 3, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Knots obtained by Dehn filling the Whitehead sister link include some of the smallest volume twisted torus knots. Here, using results on A-polynomials of Dehn fillings, we give formulas to compute the A-polynomials of these knots. Our methods also apply to more general Dehn fillings of the Whitehead sister.
+- **The Resurgent Structure of Quantum Knot Invariants** — Stavros Garoufalidis, Jie Gu, M. Mariño (2020), arXiv:2007.10190; score 3, cited by 44
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - The asymptotic expansion of quantum knot invariants in complex Chern–Simons theory gives rise to factorially divergent formal power series. We conjecture that these series are resurgent functions whose Stokes automorphism is given by a pair of matrices of q-series with integer coefficients, which are determined explicitly by the fundamental solutions of a pair of linear q-difference equations. We …
+- **The ADO Invariants are a q-Holonomic Family** — J. Brown, Tudor Dimofte, Stavros Garoufalidis, Nathan Geer (2020), arXiv:2005.08176; score 3, cited by 12
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - We investigate the $q$-holonomic properties of a class of link invariants based on quantum group representations with vanishing quantum dimensions, motivated by the search for the invariants' realization in physics. Some of the best known invariants of this type, constructed from `typical' representations of the unrolled quantum group $\mathcal U^H_{\zeta_{2r}}(\mathfrak{sl}_2)$ at a $2r$-th root …
+- **Large color R-matrix for knot complements and strange identities** — Sunghyuk Park (2020), arXiv:2004.02087; score 3, cited by 34
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - The Gukov–Manolescu series, denoted by [Formula: see text], is a conjectural invariant of knot complements that, in a sense, analytically continues the colored Jones polynomials. In this paper we use the large color [Formula: see text]-matrix to study [Formula: see text] for some simple links. Specifically, we give a definition of [Formula: see text] for positive braid knots, and compute [Formula:…
+- **CONGRUENCES MODULO 4 FOR WEIGHT 
+$\textbf{3/2}$
+ ETA-PRODUCTS** — Rong Chen, F. Garvan (2020), https://www.semanticscholar.org/paper/89b8b4fd80e1da037c0ee8cfc16ce1552103a79a; score 3, cited by 1
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  - Abstract We find and prove a class of congruences modulo 4 for eta-products associated with certain ternary quadratic forms. This study was inspired by similar conjectured congruences modulo 4 for certain mock theta functions.
+- **A diagrammatic approach to the AJ Conjecture** — Renaud Detcherry, Stavros Garoufalidis (2020), https://www.semanticscholar.org/paper/0c6eaad7d157f3d82aee74150e530feb53f8dcfe; score 3, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The AJ Conjecture relates a quantum invariant, a minimal order recursion for the colored Jones polynomial of a knot (known as the A^\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\hat{A}$$\end{document} polynomial), w…
+- **Almost partition identities** — G. Andrews, Cristina M. Ballantine (2019), https://www.semanticscholar.org/paper/42c0e0de52f1738e5f35af2ba11058dcab70efb6; score 3, cited by 15; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Significance In the past, what we call “almost partition identities” were immediate corollaries of classical theta series identities, such as Jacobi’s triple product. Consequently, they were always of this form: “The number of partitions of n from a certain class with a given partition statistic even” equals “the number of partitions of n from the same class with the given partitions statistic odd…
+- **Multi-cover skeins, quivers, and 3d N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document} = 2** — Tobias Ekholm, P. Kucharski, Pietro Longhi (2019), arXiv:1910.06193; score 3, cited by 10
+  - via: cites: The dilogarithm function.
+  - The relation between open topological strings and representation theory of symmetric quivers is explored beyond the original setting of the knot-quiver correspondence. Multiple cover generalizations of the skein relation for boundaries of holomorphic disks on a Lagrangian brane are observed to generate dual quiver descriptions of the geometry. Embedding into M-theory, a large class of dualities of…
+- **Volume conjecture, geometric decomposition and deformation of hyperbolic structures** — Ka Ho Wong (2019), arXiv:1912.11779; score 3, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper, we study the generalized volume conjectures of the colored Jones polynomials of links with complements containing more than one hyperbolic pieces. First of all, we construct an infinite family of prime links by considering the cabling on the figure eight knot by the Whitehead chains. The complement of these links consists of two hyperbolic pieces in their JSJ decompositions. We show…
+- **The quantum tropical vertex** — Pierrick Bousseau (2018), arXiv:1806.11495; score 3, cited by 63
+  - via: cites: The dilogarithm function.
+  - Gross-Pandharipande-Siebert have shown that the 2-dimensional Kontsevich-Soibelman scattering diagrams compute certain genus zero log Gromov-Witten invariants of log Calabi-Yau surfaces. We show that the $q$-refined 2-dimensional Kontsevich-Soibelman scattering diagrams compute, after the change of variables $q=e^{i \hbar}$, generating series of certain higher genus log Gromov-Witten invariants of…
+- **A unified approach to partial and mock theta functions** — Robert C. Rhoades (2018), https://www.semanticscholar.org/paper/4632c2cd480565cb16515ff544f90672a57f66f7; score 3, cited by 4
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Recent Work on Mock Theta Functions** — G. Andrews, B. Berndt (2018), https://www.semanticscholar.org/paper/5ffb064e3bd2bb5e5f39ec5b3982d579136f95b2; score 3, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Entanglement entropy and the colored Jones polynomial** — V. Balasubramanian, M. DeCross, Jackson R. Fliss, Arjun Kar (2018), https://www.semanticscholar.org/paper/e4893018703acd03b9925668a408c5e338a709ac; score 3, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We study the multi-party entanglement structure of states in Chern-Simons theory created by performing the path integral on 3-manifolds with linked torus boundaries, called link complements. For gauge group SU(2), the wavefunctions of these states (in a particular basis) are the colored Jones polynomials of the corresponding links. We first review the case of U(1) Chern-Simons theory where these a…
+- **Entanglement entropy and the colored Jones polynomial** — V. Balasubramanian, M. DeCross, Jackson R. Fliss, Arjun Kar (2018), arXiv:1801.01131; score 3, cited by 53
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - A bstractWe study the multi-party entanglement structure of states in Chern-Simons theory created by performing the path integral on 3-manifolds with linked torus boundaries, called link complements. For gauge group SU(2), the wavefunctions of these states (in a particular basis) are the colored Jones polynomials of the corresponding links. We first review the case of U(1) Chern-Simons theory wher…
+- **Vafa–Witten Theory and Iterated Integrals of Modular Forms** — Jan Manschot (2017), arXiv:1709.10098; score 3, cited by 27; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+  - Vafa–Witten (VW) theory is a topologically twisted version of $${\mathcal{N}=4}$$N=4 supersymmetric Yang–Mills theory. S-duality suggests that the partition function of VW theory with gauge group SU(N) transforms as a modular form under duality transformations. Interestingly, Vafa and Witten demonstrated the presence of a modular anomaly, when the theory has gauge group SU(2) and is considered on …
+- **Hecke-type formulas for families of unified Witten-Reshetikhin-Turaev invariants** — K. Hikami, Jeremy Lovejoy (2017), https://www.semanticscholar.org/paper/28f17e978fd56d0f72e26896a67a57588afd84bf; score 3, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+- **An algebraic approach to minimal models in CFTs** — Marianne Leitner (2017), arXiv:1705.08294; score 3, cited by 4
+  - via: cites: The dilogarithm function.
+  - CFTs are naturally defined on Riemann surfaces. The rational ones can be solved using methods from algebraic geometry. One particular feature is the covariance of the partition function under the mapping class group. In genus $g=1$, this yields modular forms, which can be linked to ordinary differential equations of hypergeometric type with algebraic solutions.
+- **Families of multisums as mock theta functions** — Nancy S. S. Gu, Jing Liu (2016), https://www.semanticscholar.org/paper/3b2d794e427c64893c79f7acfcd8a93d6c999b87; score 3, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms
+- **Further Multivariate Generalizations of Euler's Pentagonal Number Theorem and the Rogers-Ramanujan Identities** — Karthik Nataraj (2016), https://www.semanticscholar.org/paper/63818ff8bee077ad3619f8a518bd5ff489cbc91b; score 3, cited by 1
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Statistical Structure of Concave Compositions** — Avinash Dalal, Amanda Lohss, Daniel T. Parry (2016), arXiv:1605.00343; score 3, cited by 1
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  - In this paper, we study concave compositions, an extension of partitions that were considered by Andrews, Rhoades, and Zwegers. They presented several open problems regarding the statistical structure of concave compositions including the distribution of the perimeter and tilt, the number of summands, and the shape of the graph of a typical concave composition. We present solutions to these proble…
+- **Partitions associated with the Ramanujan/Watson mock theta functions ω(q), ν(q)and ϕ(q)** — G. Andrews, Atul Dixit, A. Yee (2015), https://www.semanticscholar.org/paper/a82a705b0c49c7bf2f4b171a8cdb289c1a2fc7fd; score 3, cited by 87; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - The generating function of partitions with repeated (resp. distinct) parts such that each odd part is less than twice the smallest part is shown to be the third order mock theta function ω(q) (resp. ν(−q)). Similar results for partitions with the corresponding restriction on each even part are also obtained, one of which involves the third order mock theta function ϕ(q). Congruences for the smalle…
+- **On the Andrews-Zagier asymptotics for partitions without sequences** — Kathrin Bringmann, B. Kane, Daniel T. Parry, Robert C. Rhoades (2015), arXiv:1511.07855; score 3, cited by 2
+  - via: cites: The dilogarithm function.
+  - Abstract In this paper, we establish asymptotics of radial limits for certain functions of Wright. These functions appear in bootstrap percolation and the generating function for partitions without sequences of k consecutive part sizes. We specifically establish asymptotics numerically obtained by Zagier in the case k = 3 .
+- **Distinct Parts Partitions without Sequences** — Kathrin Bringmann, Karl Mahlburg, Karthik Nataraj (2015), arXiv:1501.02305; score 3, cited by 12
+  - via: cites: The dilogarithm function.
+  - Partitions without sequences of consecutive integers as parts have been studied recently by many authors, including Andrews, Holroyd, Liggett, and Romik, among others. Their results include a description of combinatorial properties, hypergeometric representations for the generating functions, and asymptotic formulas for the enumeration functions. We complete a similar investigation of partitions i…
+- **Reidemeister transformations of the potential function and the solution** — Jinseok Cho, J. Murakami (2015), arXiv:1509.02378; score 3, cited by 4
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - The potential function of the optimistic limit of the colored Jones polynomial and the construction of the solution of the hyperbolicity equations were defined in the authors' previous articles. In this article, we define the Reidemeister transformations of the potential function and the solution by the changes of them under the Reidemeister moves of the link diagram and show the explicit formulas…
+- **Almost a Century of Answering the Question: What Is a Mock Theta Function?** — W. Duke (2014), https://www.semanticscholar.org/paper/65e83f5b660c7196383a8ed8cedb9b80969fc2a3; score 3, cited by 22; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **Universal mock theta functions and two-variable Hecke–Rogers identities** — F. Garvan (2014), https://www.semanticscholar.org/paper/e8ef2f8ba4e7b0dada58e37f38f552f9c53d0fb6; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms
+- **Mock modular forms and d-distinct partitions** — Amanda Folsom (2014), https://www.semanticscholar.org/paper/7fc25996ee25c2ec7f75fdf6892720dbe4a050e4; score 3, cited by 5
+  - via: cites: The dilogarithm function.
+- **On the $q$-derivative and $q$-series expansions** — Zhi-Guo Liu (2013), arXiv:1805.04618; score 3, cited by 32; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Using a general $q$-series expansion, we derive some nontrivial $q$-formulas involving many infinite products. A multitude of Hecke--type series identities are derived. Some general formulas for sums of any number of squares are given. A new representation for the generating function for sums of three triangular numbers is derived, which is slightly different from that of Andrews, also implies the…
+- **Notes on a New Construction of Hyperkahler Metrics** — Andrew Neitzke (2013), arXiv:1308.2198; score 3, cited by 38
+  - via: cites: The dilogarithm function.
+  - I briefly review a new construction of hyperkahler metrics on total spaces of complex integrable systems, which we described in joint work with Davide Gaiotto and Greg Moore. The key ingredient in the construction is a collection of integers which govern “quantum corrections” to the metric, and which obey the wall-crossing formula of Kontsevich and Soibelman. The construction is not yet mathematic…
+- **Hall-Littlewood polynomials and characters of affine Lie algebras** — N. Bartlett, S. O. Warnaar (2013), arXiv:1304.1602; score 3, cited by 25
+  - via: cites: The dilogarithm function.
+  - The Weyl-Kac character formula gives a beautiful closed-form expression for the characters of integrable highest-weight modules of Kac-Moody algebras. It is not, however, a formula that is combinatorial in nature, obscuring positivity. In this paper we show that the theory of Hall-Littlewood polynomials may be employed to prove Littlewood-type combinatorial formulas for the characters of certain h…
+- **Classification of congruences for mock theta functions and weakly holomorphic modular forms** — N. Andersen (2013), arXiv:1307.0169; score 3, cited by 18
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  - Let $f(q)$ denote Ramanujan's mock theta function \[f(q) = \sum_{n=0}^{\infty} a(n) q^{n} := 1+\sum_{n=1}^{\infty} \frac{q^{n^{2}}}{(1+q)^{2}(1+q^{2})^{2}\cdots(1+q^{n})^{2}}.\] It is known that there are many linear congruences for the coefficients of $f(q)$ and other mock theta functions. We prove that if the linear congruence $a(mn+t) \equiv 0 \pmod{\ell}$ holds for some prime $\ell \geq 5$, th…
+- **Effective Congruences for Mock Theta Functions** — N. Andersen, H. Friedlander, Jeremy Fuller, Heidi Goodson (2013), arXiv:1304.3136; score 3, cited by 5
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  - Let M(q) =∑ c(n)q n be one of Ramanujan’s mock theta functions. We establish the existence of infinitely many linear congruences of the form: c(An + B) ≡ 0 (mod l j ) where A is a multiple of l and an auxiliary prime, p. Moreover, we give an effectively computable upper bound on the smallest such p for which these congruences hold. The effective nature of our results is based on the prior works of…
+- **Contemporary Mathematics Ramanujan ’ s radial limits** — Amanda Folsom, Ken Ono, Robert C. Rhoades (2013), https://www.semanticscholar.org/paper/a0b30b7aaab4939a84bf43a25a1e1fa9c31db62c; score 3, cited by 0
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+- **RAMANUJAN’S RADIAL LIMITS** — Amanda Folsom, Ken Ono, Robert C. Rhoades (2013), https://www.semanticscholar.org/paper/e9ce236b0b74f08dfbb983970f11d28d87872228; score 3, cited by 16
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+- **Local height probabilities in a composite Andrews–Baxter–Forrester model** — J. Nissinen, E. Ardonne (2012), arXiv:1206.0649; score 3, cited by 1
+  - via: cites: The dilogarithm function.
+  - We study the local height probabilities in a composite height model, derived from the restricted solid-on-solid model introduced by Andrews, Baxter and Forrester, and their connection with conformal field theory characters. The obtained conformal field theories also describe the critical behavior of the model at two different critical points. In addition, at criticality, the model is equivalent to…
+- **Introduction to Vassiliev Knot Invariants** — S. Chmutov, S. Duzhin, J. Mostovoy (2011), arXiv:1103.5628; score 3, cited by 245
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - 1. Knots and their relatives 2. Knot invariants 3. Finite type invariants 4. Chord diagrams 5. Jacobi diagrams 6. Lie algebra weight systems 7. Algebra of 3-graphs 8. The Kontsevich integral 9. Framed knots and cabling operations 10. The Drinfeld associator 11. The Kontsevich integral: advanced features 12. Braids and string links 13. Gauss diagrams 14. Miscellany 15. The space of all knots Append…
+- **Automorphic properties of generating functions for generalized odd rank moments and odd Durfee symbols** — Claudia Alfes, Kathrin Bringmann, Jeremy Lovejoy (2010), arXiv:1008.3474; score 3, cited by 14
+  - via: cites: The dilogarithm function.
+  - Abstract We define two-parameter generalizations of Andrews' (k+1)-marked odd Durfee symbols and 2kth symmetrized odd rank moments, and study the automorphic properties of some of their generating functions. When k = 0 we obtain families of modular forms and mock modular forms. When k ≥ 1, we find quasimodular forms and quasimock modular forms.
+- **A Note on Nahm's Conjecture in Rank 2 Case** — An Huang, Chul-hee Lee (2010), arXiv:1008.4981; score 3, cited by 2
+  - via: cites: The dilogarithm function.
+  - The aim of this paper is to get a complete list of positive definite symmetric matrices with integer entries $\a&b\b&d\$ such that all complex solutions to the system of equations $1-x_1=x_1^ax_2^b\ 1-x_2=x_1^bx_2^d$ are real. This result is related to Nahm's conjecture in rank 2 case.
+- **Yokota theory, the invariant trace fields of hyperbolic knots and the Borel regulator map** — Jinseok Cho (2010), arXiv:1005.3094; score 3, cited by 5
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - For a hyperbolic link complement with a triangulation, there are hyperbolicity equations of the triangulation, which guarantee the hyperbolic structure of the link complement. In this paper, we explain that the number of the essential solutions of the equations is equal to or bigger than the extension degree of the invariant trace field of the link.  On the other hand, Yokota suggested a potential…
+- **On Some Partitions Related to Q(√2)** — A. Patkowski (2009), https://www.semanticscholar.org/paper/e4e68b89a470a63f2f3ecb5017d4b777cb8abdab; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We offer some new identities for a bipartition function, which has a relation to a Hecke-type identity of Andrews. Further, we show this partition function is lacunary, and relate it to a real quadratic field.
+- **On Some Partition Functions Related to Some Mock Theta Functions** — A. Patkowski (2009), https://www.semanticscholar.org/paper/3f5b631ce52e11980f4c1fa38c45004ecde241c7; score 3, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **n-color overpartitions, twister divisor functions, and Rogers-Ramanujan identities** — Jeremy Lovejoy, Olivier Mallet (2008), https://www.semanticscholar.org/paper/cfdfd2700dbf660adf417bbebf3fa26f5fdc1dad; score 3, cited by 17; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Automorphic Properties of Generating Functions for Generalized Rank Moments and Durfee Symbols** — Kathrin Bringmann, Jeremy Lovejoy, Robert Osburn (2008), arXiv:0802.3277; score 3, cited by 54
+  - via: cites: The dilogarithm function.
+  - We define two-parameter generalizations of Andrews' (k+1)-marked odd Durfee sym- bols and 2kth symmetrized odd rank moments, and study the automorphic properties of some of their generating functions. When k = 0 we obtain families of modular forms and mock modular forms. When k � 1, we find quasimodular forms and quasimock modular forms.
+- **S L ( 2 , C ) Chern–Simons Theory and the Asymptotic Behavior of the Colored Jones Polynomial** — S. Gukov, H. Murakami (2008), https://www.semanticscholar.org/paper/6498bcc6f37d28c5cc75a50c14e6bc1191923982; score 3, cited by 42
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Resurgence of the fractional polylogarithms** — O. Costin, Stavros Garoufalidis (2007), arXiv:math/0701743; score 3, cited by 18
+  - via: cites: The dilogarithm function.
+  - The fractional polylogarithms, depending on a complex parameter �, are defined by a series which is analytic inside the unit disk. After an elementary conversion of the series into an integral presen- tation, we show that the fractional polylogarithms are multivalued analytic functions in the complex plane minus 0 and 1. For non-integer values of �, we prove the analytic continuation, compute the …
+- **$${SL(2, \mathbb{C})}$$ Chern–Simons Theory and the Asymptotic Behavior of the Colored Jones Polynomial** — S. Gukov, H. Murakami (2006), arXiv:math/0608324; score 3, cited by 50
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - It has been proposed that the asymptotic behavior of the colored Jones polynomial is equal to the perturbative expansion of the Chern–Simons gauge theory with complex gauge group $${SL(2, \mathbb{C})}$$ on the hyperbolic knot complement. In this note we make the first step toward verifying this relation beyond the semi-classical approximation. This requires a careful understanding of some delicate…
+- **THE COLORED JONES POLYNOMIALS OF 2-BRIDGE LINK AND HYPERBOLICITY EQUATIONS OF IT'S COMPLEMENTS** — Koji Ohnuki (2005), https://www.semanticscholar.org/paper/28fdcd11a12f097bc6e3e786295b307198a05635; score 3, cited by 8
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Hypergeometric generating function of l-function, slater’s identities, and quantum invariant** — K. Hikami, A. Kirillov (2004), arXiv:math-ph/0406042; score 3, cited by 11
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We study certain connections between the quantum invariants of the torus knots T3;2k and some q›series identities. In particular, we obtain new generalizations of Slater's identities (83) and (86).
+- **Finite-order Invariants for (n, 2)-Torus Knots and the Curve \({Y^2}={X^3}+{X^2}\)** — S. Tyurina, A. Varchenko (2004), arXiv:math/0402185; score 3, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - . We describe the algebra of ﬁnite order invariants on the set of all ( n, 2)-torus knots.
+- **The colored Jones polynomials of the figure-eight knot and its Dehn surgery spaces** — H. Murakami, Y. Yokota (2004), arXiv:math/0401084; score 3, cited by 51
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Abstract We calculate limits of the colored Jones polynomials of the figure-eight knot and conclude that in most cases they determine the volumes and the Chern-Simons invariants of the three-manifolds obtained by Dehn surgeries along it.
+- **The colored Jones polynomials of the figure-eight knot and the volumes of three-manifolds obtained by Dehn surgeries** — H. Murakami (2004), https://www.semanticscholar.org/paper/c8c8c9fedf00a6ef9602b6a7044716a7e08735ed; score 3, cited by 9
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Quantum Invariant for Torus Link and Modular Forms** — K. Hikami (2003), arXiv:math-ph/0305039; score 3, cited by 49
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We consider an asymptotic expansion of Kashaev’s invariant or of the colored Jones function for the torus link T(2,2m). We shall give q-series identity related to these invariants, and show that the invariant is regarded as a limit of q being N-th root of unity of the Eichler integral of a modular form of weight 3/2 which is related to the character.
+- **q-Series and L-functions related to half-derivatives of the Andrews-Gordon identity** — K. Hikami (2003), arXiv:math/0303250; score 3, cited by 48
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Studied is a generalization of Zagier’s q-series identity. We introduce a generating function of L-functions at non-positive integers, which is regarded as a half-differential of the Andrews-Gordon q-series. When q is a root of unity, the generating function coincides with the quantum invariant for the torus knot.
+- **Three-Dimensional Quantum Gravity, Chern-Simons Theory, and the A-Polynomial** — S. Gukov (2003), arXiv:hep-th/0306165; score 3, cited by 342
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We study three-dimensional Chern-Simons theory with complex gauge group SL(2,ℂ), which has many interesting connections with three-dimensional quantum gravity and geometry of hyperbolic 3-manifolds. We show that, in the presence of a single knotted Wilson loop in an infinite-dimensional representation of the gauge group, the classical and quantum properties of such theory are described by an algeb…
+- **On the characteristic and deformation varieties of a knot** — Stavros Garoufalidis (2003), arXiv:math/0306230; score 3, cited by 238
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The colored Jones function of a knot is a sequence of Laurent polynomials in one variable, whose nth term is the Jones polynomial of the knot colored with the n-dimensional irreducible representation of sl2. It was recently shown by TTQ Le and the author that the colored Jones function of a knot is q-holonomic, ie, that it satisfies a nontrivial linear recursion relation with appropriate coefficie…
+- **Volumes of hyperbolic manifolds and mixed Tate motives** — A. Goncharov (1996), arXiv:alg-geom/9601021; score 3, cited by 141
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Two different constructions of an invariant of an odd dimensional hyperbolic manifold in the K-group $K_{2n-1}(\bar \Bbb Q)\otimes \Bbb Q$ are given. The volume of the manifold is equal to the value of the Borel regulator on that element. The scissor congruence groups in non euclidian geometries are studied and their relationship with algebraic K-theory of the field of complex numbers is discussed…
+- **The $\bal$\ and $\bcl$\ Bailey Transform and Lemma** — S. C. Milne, G. M. Lilly (1992), arXiv:math/9204236; score 3, cited by 27; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We announce a higher-dimensional generalization of the Bailey Transform, Bailey Lemma, and iterative ``Bailey chain'' concept in the setting of basic hypergeometric series very well-poised on unitary $A_{\ell}$ or symplectic $C_{\ell}$ groups. The classical case, corresponding to $A_1$ or equivalently $\roman U(2)$, contains an immense amount of the theory and application of one-variable basic hyp…
+- **On the Proofs of the Rogers-Ramanujan Identities** — G. Andrews (1989), https://www.semanticscholar.org/paper/7e6a67977a7d3f6aacf56dc5e4cc866c81f69112; score 3, cited by 38; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Ramanujan’s Mock Theta Functions and Their Applications** —  (None), https://www.semanticscholar.org/paper/df7b6030bc349543f4e1b8acb37b053b11819b27; score 3, cited by 167
+  - via: cites: The dilogarithm function.
+- **QUANTUM INVARIANT FOR TORUS KNOT AND MODULAR FORM** — K. Hikami (None), https://www.semanticscholar.org/paper/f6e870e152c31932c830ca9420d5807ec8515249; score 3, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Resurgence of the Euler-maclaurin Summation Formula** — O. Costin, Stavros Garoufalidis (None), https://www.semanticscholar.org/paper/5c99dacacb8a9d1fb4bc19889c56b6bcb07a76ac; score 3, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Geometric Proofs of Riemann-Type Theta Relations** — S. Zwegers (2026), arXiv:2610.40408; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We present a geometric method for deriving theta function identities from automorphisms of positive definite quadratic forms. Given an automorphism of a quadratic form with matrix $A$, we construct a rational isometry of $I_n\otimes A$ that fixes the diagonal subspace pointwise. Elementary lattice decompositions and finite character sums then yield explicit transformation formulas for the associat…
+- **Rising factorials and hypergeometric functions** — C. D. da Fonseca, A. G. Shannon (2026), https://www.semanticscholar.org/paper/4bb1b6e3061e4ac46acdd429364ecc418ecc9c22; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - This note considers factorial binomial coefficients, focusing on both rising and falling factorial powers and their generalisations. We recall a factorial-binomial formulation of classical hypergeometric identities, including Saalschütz’s ₃F₂ summation, and highlight the combinatorial structure underlying the coefficients. For Type 2 rising factorial binomial coefficients we establish a Pascal-typ…
+- **Ninth degree analogue of Ramanujan’s septic theta function identity** — Sun Kim, Örs Rebák (2026), https://www.semanticscholar.org/paper/c2b37dced1e642ad7094e3c5cc2cced021412e7e; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - On page 206 in his lost notebook, Ramanujan recorded a seventh degree identity for his theta function φ(q). We give an analogous ninth degree identity. We also provide an application of an entry from his second notebook on a cubic equation and an interpretation with theta functions for some of his trigonometric identities. Lastly, we calculate five examples for φ(e−πn√).
+- **A Kohnen-Zagier Formula in Level 1** — Clayton Williams (2026), arXiv:2610.38051; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In 1985 Kohnen used the Shimura correspondence to prove a general formula relating the coefficients of half-integral weight modular forms of level $ 4N $ transforming with respect to the theta multiplier to central values of $ L $-functions for twists of newforms of level $ N $. This generalized previous work with Zagier. In this paper, we prove a Kohnen-Zagier type formula using Yang's Shimura co…
+- **Kitaoka's conjecture for real cyclotomic fields** — Jakub Krásenský (2026), arXiv:2610.15109; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove Kitaoka's conjecture for all real cyclotomic fields, i.e. for fields of the form $\mathbb{Q}(\zeta_k+\zeta_k^{-1})$ where $\zeta_k$ is a primitive $k$th root of unity. More precisely, we show that such a field admits a universal classical ternary quadratic form if and only if it is a real quadratic field.
+- **$q$-Supercongruences Modulo the Third and Fifth Powers of a Cyclotomic Polynomial** — Liton Karmakar, Arijit Jana (2026), arXiv:2610.11778; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we establish several $q$-supercongruences for basic hypergeometric series modulo the third and fifth powers of a cyclotomic polynomial. These results extend several existing supercongruences related to the $\mathrm{(A.2)}$ and $\mathrm{(C.2)}$ supercongruences of Van Hamme. Our proofs employ the creative microscoping method developed by Guo and Zudilin \cite{guo2019q}, together with…
+- **Kitaoka's Conjecture on universal quadratic forms is true** — V. Kala, S. Kominers, M. Oller, Pavlo Yatsyna (2026), arXiv:2611.37744; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove that the only totally real number fields admitting a universal classical ternary quadratic form are $\mathbb{Q}(\sqrt2)$, $\mathbb{Q}(\sqrt3)$, and $\mathbb{Q}(\sqrt5)$, settling a conjecture by Kitaoka from the early 1990s.
+- **Automatic partition identities** — L. Bartholdi (2026), arXiv:2611.04020; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We encode certain sets of partitions by regular languages of boundary words, so that their generating functions become rational series in the quantum plane $RU=qUR$. An equality between two partition counts is certified by writing the difference of their series as $(1-U)a+b(1-R)$, with $a,b$ converging $q$-adically. We show that $a,b$ may be chosen as solutions of finite holonomic systems of $q$-d…
+- **Modularity criteria for multiple Eisenstein series** — Jin-Bo Yu (2026), arXiv:2610.21291; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We give two criteria for a linear combination of multiple Eisenstein series of fixed weight to be a modular form, one in terms of its Fourier coefficients and one in terms of its $L$-function. The first criterion follows from an exact transformation formula under $SL_2(\mathbb{Z})$, which describes the modular defect of multiple Eisenstein series explicitly. The second criterion is a Hecke convers…
+- **The action of Hecke operators on Hermitian theta series** — Thanasis Bouganis, Rafail Psyroukis (2026), arXiv:2611.35807; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove $\mathrm{GU}$-Hecke stability results for spaces spanned by Hermitian theta series associated to positive definite lattices over an arbitrary quadratic imaginary number field. We also prove the stability of the space spanned by theta series attached to lattices in a fixed genus under a certain subalgebra of $\mathrm{GU}$-Hecke operators, the even subalgebra. Finally, we explicitly compute…
+- **The cross quadratic bisectional curvature of K\"{a}hler $C$-spaces of classical type** — Run-Qiang Jian, Zhu-Hong Zhang (2026), arXiv:2610.39012; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we show that any K\"{a}hler $C$-space of classical type has nonnegative cross quadratic bisectional curvature and positive dual cross quadratic bisectional curvature. As a consequence, such manifolds are Fano. This confirms a substantial part of a conjecture of Ni-Zheng (Conjecture 1.5 in \cite{NZ}).
+- **Computing Theta Characteristics and their Galois action on general curves of moderate genus** — Thibaut Misme (2026), arXiv:2610.29449; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this article, we present an algorithm that, given a smooth curve $X$ defined over $\mathbb{Q}$, returns an explicit arithmetic representation of both odd and even Theta Characteristics split by parity. It allows us to retrieve their Galois action and \'etale algebra. The output includes the Theta Hyperplanes of the Theta Characteristics when they are finite, their associated proof functions as …
+- **Holonomic sequences arising from meromorphic modular forms** — Kam Cheong Au (2026), arXiv:2610.17240; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We introduce a systematic framework for constructing holonomic recurrences from meromorphic modular forms. Its central ingredient is a modular analogue of creative telescoping, which turns finite-dimensional quotients of spaces of meromorphic modular forms into explicit recurrence operators. This provides a common explanation for several previously isolated examples: it recovers Ap\'ery's recurren…
+- **Polynomial Identities for Generalized Fibonacci Sequences** — Joey Glampe, A. Joshi, Swagat Malla, Matthew P. Richey (2026), arXiv:2610.15131; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - The Fibonacci, Lucas, and Pell sequences satisfy certain families of ``polynomial''identities. While a few members of these families are well-known, we are not able to find a general statement of these identities in the mathematical literature. We show that such polynomial identities exist for many generalized Fibonacci sequences, and we classify sequences that have these identities obtained by tw…
+- **Reciprocity formulas for generalized Dedekind character sums** — Yuan He (2026), arXiv:2610.39075; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we apply the Fourier series technique to establish a new formula for the product of the generalized Bernoulli function and the Bernoulli function. As applications, we derive some reciprocity formulas for generalized Dedekind character sums. In particular, we show that the reciprocity formulas of Berndt, Can, and others follow as special cases.
+- **The $e$-expansion of integral form Macdonald polynomials** — J. Haglund, J. Kim, Jaeseong Oh, Meesue Yoo (2026), arXiv:2610.34772; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we investigate the expansion of the integral form Macdonald polynomials $J_\mu (x;q,t)$ in the elementary symmetric function basis. Motivated by the connection between chromatic symmetric functions and LLT polynomials, we conjecture the $e$-positivity of a normalization of $J_\mu (x;q,t)$. We verify the conjecture when $\mu$ is either a hook or a two-column partition. In the hook ca…
+- **On the Iwasawa invariants of admissible quadratic twists of elliptic curves at ordinary Eisenstein primes** — Mu-Lun Yin (2026), arXiv:2610.42137; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study the Iwasawa $\mu$- and $\lambda$-invariants of quadratic twists of rational elliptic curves at Eisenstein primes $p\geq 3$. We verify Greenberg's $\mu=0$ conjecture for all such twists, which gives an Euler system free proof of Mazur's cotorsion conjecture, and study the $\lambda$-invariants when the twist is admissible in the sense of [GV00]. As a consequence, we prove the cyclotomic Iwa…
+- **Differential equations for Macdonald's hypergeometric series via Dunkl operators of type A** — Fan Liu (2026), arXiv:2611.29289; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We solve an eigenvalue problem for a family of trigonometric Dunkl operators depending on a parameter, extending the result of Ref.[16] to the case of a general parameter. We introduce families of nonsymmetric W-type operators closely related to Dunkl operators and analyze their algebraic structure, various representations and symmetrization. We then use these operators to characterize non-symmetr…
+- **Character expansions and affine Jacobi-Trudi identities** — Ilse Fischer, Moritz Gangl, Álvaro Gutiérrez, Nishu Kumari (2026), arXiv:2610.08500; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We provide character expansions of certain specialisations of multiparameter Hall--Littlewood polynomials of types $\mathrm{B}_n$, $\mathrm{C}_n$, and $\mathrm{BC}_n$ for rectangular shapes. We use these expansions to establish the six Jacobi-Trudi-type identities conjectured by Ole Warnaar in 2025.
+- **Coefficient inequalities of Certain Bi-Univalent Functions subordinate to q-Bernoulli Polynomials** — Pankaj Kumar, S. R. Swamy (2026), https://www.semanticscholar.org/paper/92c9555ec6524370fe260ca117639270becd7888; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - This paper introduces and investigates an original category of analytic bi-univalent functions within the open unit disk $\mathfrak{U} = \{\zeta \in \mathbb{C} : |\zeta| 1\}$. The formulation of this class relies on a subordination framework governed by the $q$-Bernoulli polynomial generating function. For this class of functions, we obtain inequalities for the starting Taylor–Maclaurin coefficien…
+- **$6$ powers of $2$ in the Linnik--Goldbach problem** — Hui-Xi Li, Zhi-Xin Liu (2026), arXiv:2610.15784; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Linnik's approximation to Goldbach's conjecture concerns the representation of sufficiently large even integers as the sum of two primes and a bounded number of powers of two. We prove that $6$ powers of $2$ suffice unconditionally and that $5$ suffice under the GRH, improving previous works.
+- **Euler systems for self-dual Hecke characters over biquadratic fields with applications** — Kim Tuan Do (2026), arXiv:2610.28196; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We construct a new Euler system attached to a self-dual Hecke character $\chi$ over an imaginary biquadratic field $K_0$. The Euler system is anticyclotomic in the sense of Jetchev--Nekov\'a{\v r}--Skinner. As arithmetic applications, we deduce instances of the Bloch--Kato conjecture in analytic ranks $0$, $1$, and $2$ (the last one for certain CM abelian surfaces). In addition, we establish the f…
+- **Gaudin's determinantal norm formula and Hall--Littlewood polynomials** — J. F. van Diejen (2026), arXiv:2611.30987; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - The Hall--Littlewood polynomials are orthogonal with respect to a discrete measure stemming from a discretization of the Lieb--Liniger model that describes $q$-bosons on the circle. This note establishes a previously conjectured Gaudin-type determinantal formula for their quadratic norms.
+- **Universality of $\mathsf{CohFT}$ of $\mathsf{Hilb}_n(S)$** — D. Nesterov, Hsian-Hua Tseng (2026), arXiv:2610.17028; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - By virtue of their relation to Fulton--MacPherson compactifications, the cohomological field theory of Hilbert schemes of points on a surface, in extremal curve classes, is universally and effectively determined by the characteristic numbers of the surface and by the corresponding theory of Hilbert schemes of the affine plane. As a consequence, we compute the extremal genus 1 Gromov--Witten invari…
+- **Integrals over Hilbert schemes and multiple $q$-zeta values** — Sergey Mozgovoy (2026), arXiv:2611.16768; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We establish a version of Okounkov's conjecture on multiple $q$-zeta values arising from integrals over Hilbert schemes of points on smooth projective surfaces. We prove that normalized generating series of integrals involving products of Chern characters of tautological bundles belong to the algebra $\mathcal Z_q$ of multiple $q$-zeta values, without restrictions on the canonical class of the sur…
+- **Dual Gauss-Thakur sums for Drinfeld modules** — Athena Bassil, Matthew A. Papanikolas (2026), arXiv:2611.24675; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We define dual Gauss-Thakur sums for Drinfeld modules, building on constructions of Gauss-Thakur sums due to Thakur, in the case of the Carlitz module, and Gazda and Maurischat, for general Anderson $t$-modules. Using results of Ferraro, we demonstrate that these sums can be obtained by evaluations of dual special functions at elements of finite fields. Our main results are matrix identities assem…
+- **Genus character $L$-functions of orders in quadratic function fields** — Jigu Kim, Yoshinori Mizuno (2026), arXiv:2610.20214; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We define genus character $L$-functions of orders in quadratic function fields of odd characteristic. We express each as a product of two quadratic $L$-functions and explicit local factors at primes dividing the conductor, with a possible shift of the variable in one of the two quadratic $L$-functions. This product formula yields meromorphic continuation and functional equations. In the real case,…
+- **A Master Identity for Forsyth-Glaisher-Type Series for $1/\pi$** — K. Adegoke (2026), arXiv:2611.14874; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We derive a novel three-parameter master identity for Forsyth-Glaisher-type series for $1/\pi$. By unifying disparate results from the literature into a single overarching framework, we demonstrate that Glaisher's original series and numerous known variations emerge naturally as special cases through systematic choices of the parameters. This master identity simplifies the derivation of existing f…
+- **A Unified Quadratic Algebraic Approach to Hadamard–Fibonacci Transformations** — S. Taş, Abdullah Çağman, Kadirhan Polat (2026), https://www.semanticscholar.org/paper/aaebf194b569a49bea421ab9173e8514cfdbd8de; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we introduce and study a Hadamard-type transformation associated with quadratic Fibonacci numbers over the parametrized quadratic algebra Kp=R[h]/(h2−p) for p∈R. Rather than generalizing the scalar recurrence relation itself, we change the algebra in which the sequence takes its values and define the quadratic Fibonacci elements by Fn(p):=Fn+hFn+1, inspired by the relation αn=Fnα+Fn…
+- **A new proof of Merel's uniform boundedness theorem** — Jit Wu Yap (2026), arXiv:2611.39721; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We give a new proof of Merel's uniform boundedness theorem for $p$-torsion points of elliptic curves for prime $p$. Our proof constructs holomorphic differentials on $X_0(p)$ from CM points with supersingular reduction at $p$, and show that their $p$-adic Chabuty--Coleman integrals vanish on $J_0(p)(\mathbb{Q})$. This vanishing follows from studying the action of Frobenius $\operatorname{Frob}_{\e…
+- **A relative Schinzel-Zassenhaus bound for the polynomial $T^2 - 1$** — Alessio Cangini (2026), arXiv:2610.28782; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - For $f(T) = T^2 - 1$, we establish a lower bound for the relative dynamical house of wandering algebraic integers. This bound depends on the degree over the maximal abelian extension of the rationals. Our proof follows Dimitrov's approach to the Schinzel-Zassenhaus Conjecture and its generalization by Habegger-Schmidt.
+- **Schwinger-Dyson recursion, Gr\"obner elimination and graph combinatorics** — O. Evnin (2026), arXiv:2611.34114; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Schwinger-Dyson equations are a central topic in quantum field theory (QFT). Derived using integration by parts, they capture relations between correlators of different orders, forming an open, infinite-dimensional system. In zero-dimensional QFTs with polynomial actions, which is just a physical interpretation for multivariate Gaussian integrals with polynomial insertions, all higher-order correl…
+- **Brauer groups of generalised Markoff surfaces** — Zhe-Shuai Tian, Da-Sheng Wei (2026), arXiv:2611.07454; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Let $k$ be a field of characteristic zero with $a,b,c\in k^\times$ and let $m\in k\setminus\{0,4abc\}$. We compute the Brauer group of the generalised Markoff surface $ax^2+by^2+cz^2-xyz=m$. We also construct several counterexamples to the integral Hasse principle, which are explained by the Brauer--Manin obstruction.
+- **Rational point counts arising in the modular isomorphism problem** — C. Kao, Wei-Liang Sun (2026), arXiv:2611.38589; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - An explicit formula for the number of rational points on the common zero sets of certain multivariate polynomials over finite fields of characteristic $2$ is provided. As an application, finite $2$-groups of nilpotency class $2$ with cyclic center are determined by their modular group algebras. Consequently, the modular isomorphism problem has a positive answer for finite $p$-groups of nilpotency …
+- **Finite Cotangent Power Sums Weighted by Additive Characters With Application to Mean Values of Additive-and-Multiplicatively Twisted $L$-Functions** — A. Bayad, S. Rihane (2026), arXiv:2611.01801; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We derive explicit formulas for finite sums of powers of cotangents, both at rational and arbitrary arguments, together with their alternating counterparts, weighted by additive characters. Our method relies on Apostol--Bernoulli polynomials and on the partial fraction expansion of trigonometric functions. As applications, we solve the problem posed by Berndt, Kim and Zaharescu \cite{BKZ:2023} on …
+- **Non-archimedean generalisations of the Kuznetsov formulas** — Matteo Di Scipio (2026), arXiv:2611.34689; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper we develop non-archimedean analogues of the Petersson-Kuznetsov formulas. Specifically, choosing a particular test function on either the geometric or spectral side of the formula, one may express the other side in terms of integral transforms. Such transforms involve representation theoretic Bessel functions attached to irreducible unitary admissible representations of $\text{PGL}_2…
+- **Theta Relations** — Rong Chen, Hai-Gang Zhou, Xiao-Jie Zhu (2026), arXiv:2610.27959; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Motivated by the classical quartic and cubic theta identities, we establish a product formula for Siegel--Jacobi theta series associated with rationally isometric positive-definite quadratic spaces. Our main theorem expresses a product of theta series of arbitrary Siegel degree as a finite double character sum over quotients of commensurable lattices. For the root lattice $A_2$, it yields a finite…
+- **Mellin Transform formulas for special values of Goss $L$-functions** — O. Gezmi̇ş, Nathan Green (2026), arXiv:2611.09821; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In the present paper, we provide formulas for the special values of dual Goss $L$-functions of Drinfeld modules at any non-negative integer in terms of the determinant of the values of a motivic map, extensively studied by both authors in 2026, for a large class of Anderson modules. Our result may be seen as a function field analogue of conjectural formulas for special values of motivic $L$-functi…
+- **Local vanishing density of order $1$ and Divisor moments** — Wonwoong Lee (2026), arXiv:2611.10489; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We establish a general framework relating local vanishing densities of order $1$ to logarithmic growth of divisor moments on regular arithmetic curves. As applications, we recover classical divisor moment estimates for polynomial values and establish their function field analogue. Furthermore, under GRH, we obtain a result on divisor moments for polynomials in the Fourier coefficients of non-CM cu…
+- **A Local Fourier-Transform Proof of Offen's Spherical Transfer Theorem** — Zheng-Yu Mao, Wan Chen (2026), arXiv:2610.40819; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Let $E/F$ be an unramified quadratic extension of non-archimedean local fields of characteristic zero and odd residual characteristic. Offen proved that, on the full spherical space of nondegenerate Hermitian matrices, equality of the Hironaka and Satake transforms implies Jacquet--Ye matching. We give a purely local proof of this theorem. The argument combines Jacquet's compatibility of matching …
+- **Counting quaternion extensions by multi-heights** — Willem Hansen (2026), arXiv:2610.18815; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We prove a case of a conjecture of Gundlach on the number of Galois extensions over $\QQ$ with bounded multi-invariants for the group $G=Q_8$. We also obtain results when imposing local conditions at the wildly ramified place. As an application, we prove asymptotics for the number of $Q_8$-extensions with bounded product of ramified primes.
+- **Classifying Leibniz racks** — M. Elhamdadi, Bryce Virgin (2026), arXiv:2610.35534; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Lie quandles were defined by T. Fritz as a nonlinear generalization of Lie algebras, to serve as a nonlinear algebras of observables in generalized form of Hamiltonian mechanics. These objects were subsequently generalized in a prequel article to objects referred to as smooth Lie group families of smooth racks by the authors. In this article, we investigate a particular system of nonlinear functio…
+- **Folding to the Bessel-Clifford system, and Equivariant Topological Recursion** — Mohamad Alameddine, Alexander Hock (2026), arXiv:2610.23320; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study the interplay between symmetry reductions of meromorphic connections, folding, and topological recursion. As a motivating example, we realize the Bessel-Clifford system as a folding of a symmetry-invariant subspace of the $0-$member of the Painlev\'e IV hierarchy. We introduce equivariant topological recursion for spectral curves with a Klein four-group $\mathbb Z_2\times\mathbb Z_2$ symm…
+- **A hook and content pair bijection** — Seamus Albion Ferlinc, Michał Szwej (2026), arXiv:2611.36209; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Inspired by an isomorphism of $\mathrm{SL}_2(\mathbb{C})$-plethysms due to King, we give two proofs of a new hook and content pair multiset identity. Our first proof is by an explicit bijection and the second is based on the complementation symmetry for Macdonald polynomials. Along the way we give new interpretations of a bijection for hook pairs due to Bessenrodt and Krattenthaler's ``master bije…
+- **A Diophantine generalisation of Fourier's irrationality trick** — Archan Chattopadhyay, C. Chattopadhyay (2026), arXiv:2610.40698; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We revisit Fourier's method for proving the irrationality of $e$ and generalize it into a unified Diophantine framework, which applies to a broad class of series with bounded or mildly growing integer numerators, and suitably growing, divisible denominators. Using integer linear forms, we establish a general criterion that recovers classical irrationality results while also generating new ones wit…
+- **Two q-Deformations of Narayana Polynomials: Rogers Moments, Hankel Positivity, and q-Narayana Kernels** — Jiang Zeng (2026), arXiv:2610.28691; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study two $q$-deformations of the continuous interpolation between type $B$ and shifted type $A$ Narayana polynomials, both based on the continuous $q$-ultraspherical (Rogers) functional. For the affine-moment deformation, we establish coefficientwise Hankel total positivity via a continuant criterion and determine Hankel determinants and extremal coefficients of minors. The Askey--Wilson basis…
+- **Mixed moment of twisted modular $L$-functions and Dirichlet $L$-functions** — Zhao-Yan Chen (2026), arXiv:2611.31886; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Let $f$ be a Hecke holomorphic cusp form for $\mathrm{SL}(2,\mathbb{Z})$. Let $q=p^\gamma$ be a prime power, where $p$ is an arbitrary prime and $\gamma \geq 2$. We establish an asymptotic formula for the mixed moment of $L(s,f\otimes\chi)$ and $L(s,\chi)$ on the central point. We also establish an upper bound for the smoothed sum of Hecke eigenvalues twisted by hyper-Kloosterman sums modulo power…
+- **Landau's problems through ratios of $L$-functions** — Hao-Zhe Gou, Victor Y. Wang, Max Wenqiang Xu (2026), arXiv:2611.18825; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Very recently, Lee announced a proof of the Twin Prime Conjecture assuming the Ratios Conjecture for the Riemann zeta function. We obtain conditional asymptotic formulas with power-saving errors for each of Landau's four prime problems. In the function field setting, using Sawin's estimates for factorization functions in squarefree progressions and a discriminant cohomology argument, we obtain unc…
+- **Geometric Combinatorics of Polynomials with Rotationally Symmetric Roots** — Benedict Lee (2026), arXiv:2611.14841; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In a recent paper by Dougherty and McCammond, the authors introduced a piecewise Euclidean cell structure for the space of monic centered polynomials. This was achieved by studying the relationship between the polynomials and their critical values, using the Lyashko-Looijenga (LL) map, as well as the noncrossing combinatorics of the polynomials. In this paper, we extend their results to the space …
+- **Factorization of Elliptic Divisibility Sequences via Modular Curves** — B. Gezer, İpek Çolak, O. Bi̇zi̇m (2026), arXiv:2610.37191; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we give a structural factorization of elliptic divisibility sequences in terms of finitely many modular functions on the modular curve $X_1(N)$. More precisely, we express the functions obtained by pulling back division polynomials along the universal torsion section as products of fixed modular factors. Then we show that this factorization is compatible with the natural action of $…
+- **Irrationality and differential equations: the work of Calegari, Dimitrov, and Tang** — Daniel Litt (2026), arXiv:2611.31507; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - Beautiful recent work of Calegari, Dimitrov, and Tang has given new methods for proving irrationality of certain arithmetically interesting constants, notably $L(2, \chi_{-3})$, building on ideas of Siegel, Andr\'e, Bost-Charles, and others. This note is meant to explain some of this work for the 2027 JMM Current Events Bulletin, and to situate it in context of some results and conjectures in arit…
+- **The Extension groups of one $\rm K$-type representations of graded Hecke algebra** — Quan-Yong Chen (2026), arXiv:2611.04535; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study the extension groups between one $\rm K$-type representations of the graded Hecke algebra $\mathbb H$. A one $\rm K$-type representation is a Hermitian representation of $\mbb H$ whose restriction to the Weyl group is irreducible. Using a Koszul-type resolution of $\mathbb H$-modules, we reduce the computation of $\operatorname{Ext}_{\mathbb H}^j(X,Y)$ to a combinatorial count, yielding e…
+- **The unit and spherical Hecke fundamental lemmas for the Friedberg--Jacquet comparison** — Zheng-Yu Mao, Wan Chen (2026), arXiv:2611.39863; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We give a proof of the general rank fundamental lemma (of regular orbits) for the whole spherical Hecke algebra, for the Friedberg-Jacquet relative trace formula. The proof uses a new strategy of a family of Hankel transforms satisfying Fourier compatibility relation. The construction of the transforms uses Godement-Jacquet transform on the general linear group side, and the Langlands-Shahidi theo…
+- **Identities for generalized Bernoulli numbers from a Lie model of the 2-disk** — Urtzi Buijs, J. Moreno-Fernández (2026), arXiv:2611.00825; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We define generalized Bernoulli numbers as appropriate coefficients of the Baker--Campbell--Hausdorff (BCH) product formula, extending the classical sequence of rational numbers to a 2-dimensional setting. We give an identity involving these numbers and the classical Bernoulli numbers which is equivalent to the existence of a particular complete differential graded Lie algebra modelling a cell dec…
+- **Spectral Curves for Semisimple Conformal Frobenius Manifolds** — Ding-Kang Xiong, Jian Zhou (2026), arXiv:2610.24985; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We construct connected spectral curves for semisimple conformal Frobenius manifolds with flat unit, using the periods of the second structure equation. Eynard-Orantin topological recursion on these curves reproduces the stable ancestor correlators of Givental-Teleman reconstruction. The spectral curves are defined on simply connected domains in the complex plane. We apply the construction to the q…
+- **Gerbe-corrected stringy E-functions** — M. Groechenig, Evan Sundbo (2026), arXiv:2611.33418; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We define an invariant of $\mathbb{Q}$-Gorenstein complex varieties with at worst log-terminal singularities equipped with a rational Brauer class $\alpha$ that generalizes existing versions of the $\alpha$-corrected stringy $E$-polynomial, which are defined only for quotients of quasi-projective varieties by finite groups. Using recent results from $p$-adic integration, this new invariant can be …
+- **On Hecke algebras at exceptional Eisenstein primes** — Alexandre Maksoud (2026), arXiv:2610.35559; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study the structure over $\mathbb{Z}_p$ of the Hecke algebra acting on ordinary cusp forms in the Eisenstein, non-$p$-distinguished case. Our results and methods draw on four complementary approaches: deformation theory, through $R=\mathbf{T}$ theorems; Iwasawa theory, through connections to Sharifi's conjecture; $p$-adic $L$-functions, through an exceptional zero formula; and computational exp…
+- **Functional Relations between Hermite and Theta Functions** — Hemant Masal, S. Kendre, H. Bhate (2026), https://www.semanticscholar.org/paper/1c7cbbff01dd2ad299f5bb56720638565cdb005c; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - The discrete Fourier transform (DFT) matrix has exactly four distinct eigenvalues: 1, i,−1,−i, each with specific multiplicities. In this article, we present a simple and explicit construction of eigenvectors corresponding to all these eigenvalues. Furthermore, we establish the functional relations between Hermite functions and theta functions using the multiplicities of the eigenvalues of the DFT…
+- **Numerical verification for harmonic maps: Counterexamples to Eells'conjecture** — Edward Hirst, Daniel E. Platt, Henrique N. Sá Earp, J. Stein (2026), arXiv:2611.17697; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - This paper develops a framework to construct harmonic maps $S^3 \rightarrow S^2$ numerically, which is used to construct approximate harmonic maps in homotopy classes with Hopf invariant $2,3,4,5,6$. By using a rigorous fixed-point argument, it is shown that there exist genuine harmonic maps with the same Hopf invariant close to these approximate solutions, thus producing a family of counterexampl…
+- **Reflection equations and Littlewood identities for spin Hall-Littlewood and $q$-Whittaker functions** — С. И. Гаврилова, S. Korotkikh (2026), arXiv:2610.36644; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We describe two-parametric Littlewood identities for inhomogeneous stable spin Hall-Littlewood and inhomogeneous spin $q$-Whittaker symmetric functions. These identities generalize the Littlewood identity found by Warnaar (2006) for the ordinary Hall-Littlewood polynomials. However, instead of Rogers-Szeg\"o coefficients used by Warnaar, coefficients in our identities are given by products of Al-S…
+- **Second moment of incomplete Eisenstein series revisited** — Dubi Kelmer, Shucheng Yu (2026), arXiv:2611.05764; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We revisit Yu's second moment formula for incomplete Eisenstein series and give uniform bounds for secondary terms appearing in this formula. We use these bounds to improve results on distribution of integer points on the light cone corresponding to an indefinite quadratic form, as well as intrinsic Diophantine approximation on ellipsoids, and counting holonomy vectors of saddle connections of Vee…
+- **Cocycle Relations and Elliptic Gamma Values** — T. Gray (2026), arXiv:2610.10365; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In the recent work of Bergeron-Charollois-Garc\'{\i}a \cite{BCG23}, a conjectural analytic expression for elliptic units for complex cubic fields was proposed: namely, as the value of a smoothed quotient of elliptic Gamma functions. The complex number depended on the conductor ideal, ray class group element, smoothing ideal, and a `torsion point'$h$. If this analytic function is to fit into the fr…
+- **Integral and higher-genus quantum McKay correspondence in type D** — A. Brini, Jing Ma (2026), arXiv:2610.22359; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We establish Iritani's integral form of the $\mathbb{C}^\times$-equivariant Crepant Transformation Conjecture (CTC) for the minimal resolution of the surface singularity $\mathbb{C}^2/\mathbb{BD}_{4n}$, where $\mathbb{BD}_{4n}$ is the binary dihedral group of order $4n$. We then use Givental's quantisation formalism to prove the all-genus full-descendent CTC in that case. As an application, we ded…
+- **Equivariant iterated Eisenstein integrals for congruence subgroups of level 2** — Emiel Claasen, Mehregan Doroudiani, C. Duhr, Axel Kleinschmidt (2026), arXiv:2611.26597; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The modular properties of holomorphic Eisenstein series for $\mathrm{SL}_2(\mathbb{Z})$ and its congruence subgroups do not carry over to their primitives. Instead, the transformation of iterated Eisenstein integrals under congruence subgroups of level $N$ introduces inhomogeneous terms comprising (among others) cyclotomic multiple zeta values of level $N$. We combine iterated Eisenstein integrals…
+- **On connection between associators and 6j-symbols** — E. Lanina, Artem Novokhatnii, A. Sleptsov, R. Stepanov (2026), arXiv:2610.08044; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We propose a new formula relating the rationalized Drinfeld associators obtained from the Knizhnik--Zamolodchikov equation to the quantum $6j$-symbols of the algebra $\mathcal{U}_q(\mathfrak{g})$: $ U_{q} = U \cdot \Phi^{KZ}_{\mathbb{Q}} $. We prove this relation in the case of the $\mathfrak{sl}_N$ Lie algebra for the tensor cube of the fundamental and the first symmetric representation. We also …
+- **Blowup relations and q-Painlevé VI** — Artem Stoyan (2026), https://www.semanticscholar.org/paper/f7138f925b0984afe8570b3c20c132fe35cfa1e3; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We propose and study blowup relations obeyed by the partition functions of 5dN\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document} = 1 (quiver) SYM theories with SU (2) gauge group and four fla…
+- **Noncommutative $\mathcal{R}(p,q)-$deformed beta functions of first and second kind : beta gamma relations, shift identities and symmetrisation** — Kawèyim Lankpetre, I. Aremua, Joseph Désiré Bukweli Kyemba (2026), arXiv:2611.32404; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We develop the theory of the beta functions attached to the $\mathcal{R}(p,q)-$deformed quantum algebras of Hounkonnou and Bukweli Kyemba, for structure functions whose deformed numbers are generated by two deformation functions $\phi_{1}>\phi_{2}>0$. Working with the Jackson type series representation of the deformed integral, we define a first kind beta function on $[0,1]$ from the deformed powe…
+- **Computing q+1Fq via rational conformal maps** — John López, R. M. Slevinsky (2026), arXiv:2610.35577; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - It is well-known that certain M\"obius (linear fractional) transformations provide analytic continuation of the Gauss hypergeometric function. These transformations work by exchanging the roles of the three regular singular points and $0$, $1$, and $\infty$ of the Gauss hypergeometric differential equation. Not one of these transformations, however, brings the points $e^{\pm{\rm i}\pi/3}$ closer t…
+- **What a knot sees at a root of unity** — Ya.Kononov, A. Morozov (2026), arXiv:2610.08242; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - HOMFLY-PT polynomials describe analytic continuation of Wilson averages in Chern-Simons theory to arbitrary complex values of two independent parameters $q$ and $A$. They also depend on the knot and representation of the gauge group. However, when $q^2$ is a primitive $m$-th root of unity, e.g. $q=\pm e^{i\pi/m}$, these polynomials exhibit a universal (knot-independent) factorization: $H_R$ become…
+- **Elliptic hypergeometric sum/integrals for orthogonal groups and Seiberg duality on the lens space** — A. P. Kels, M. Yamazaki (2026), arXiv:2611.13803; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We derive new transformation formulas for elliptic hypergeometric sum/integrals associated with the orthogonal groups $\mathrm{SO}(N)$. The sum/integrals are written in terms of the lens elliptic gamma function, which depends on an integer $r\geq 1$ in addition to the usual complex variables, and they reduce to the elliptic hypergeometric integrals of Spiridonov and Vartanov for $r=1$. The derivat…
+- **A family of algebras that connects positroids, the Theta conjecture, the Delta conjecture, and Eulerian quasisymmetric functions** — Hai Zhu (2026), arXiv:2610.21894; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We define a family of algebras $\mathbb{Q}[\mathbf{x}_n]/I_{n,a,b}$ whose Hilbert series, when $n\le a+b\le n+2$, $a>0$, and $0<b<n$, enumerate certain positroid cells by codimension. Equivalently, these series enumerate certain affine permutations by length. We determine the graded $\mathfrak{S}_n$-module structure of these algebras by using exact sequences to derive an invertible recursion for t…
+- **Zeros of $E_2$, quasi-periods, and Schwarz maps** — A. Sebbar (2026), arXiv:2610.30025; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the zeros of the Eisenstein series $E_2$, their distribution near rational cusps, and the values of modular functions at these zeros. Using Watson's inversion formula, we prove that the number of zeros in $0\leq\operatorname{Re}\tau<1$ with imaginary part at least $Y$ satisfies \[ N(Y)=\frac{1}{2\pi Y} +O\!\left(Y^{-1/2}\log\frac1Y\right) \qquad(Y\to0^+). \] We also determine the limiting…
+- **Asymptotics for generalized integer partitions** — Armanzhan Onggarbay, D. Yeliussizov (2026), arXiv:2611.24595; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the asymptotic behavior of weighted partition functions $p_f(n)$, defined by the generating function $\prod_{n \geq 1} (1 - q^{n})^{-f(n)}$ with non-negative real weights $f(n)$. We assume that the associated Dirichlet series $D(s) = \sum_{n \geq 1} f(n) n^{-s}$ admits a meromorphic continuation to a half-plane $\Re(s) \geq -\varepsilon$, with finitely many real poles of arbitrary orders,…
+- **Real-analytic actions of lattices in $\mathrm{SL}(n,\mathbb R)$ on compact $n$-manifolds** — F. Hertz, Zhi-Ren Wang (2026), arXiv:2611.27055; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We classify real-analytic actions of arbitrary lattices in $\mathrm{SL}(n,\mathbb R)$ on compact connected $n$-manifolds without boundary, $n\geq 3$, with no invariant-volume assumption. After finite-index restriction, the action has finite image, extends to a connected Lie group locally isomorphic to $\mathrm{SL}(n,\mathbb R)$ with an equivariant finite cover when needed, or is obtained by analyt…
+- **Observing minimal submanifolds with isolated singularities on open sets of metrics** — Alessandro Carlotto, Yang-Yang Li, Zhi-Han Wang (2026), arXiv:2610.22229; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We develop a perturbative theory for minimal submanifolds with only (strongly) isolated singularities, with respect to varying background Riemannian metrics. As an application, we obtain a general"sporadic persistence"criterion, thus naturally complementing the non-persistence theorem by the authors. In particular, such a criterion is satisfied by the spherical suspension in $\mathbb{S}^{3m+2}$ of…
+- **Zeros of Katz's p-adic Eisenstein series E2** — A. Sebbar, Khalil Besrour (2026), arXiv:2611.14502; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For every prime $p\geq5$, the zeros of Katz's $p$-adic Eisenstein series $E_2$ on elliptic curves with good ordinary reduction have exactly $\lfloor p/12\rfloor+1$ distinct $j$-invariants. We prove that all these invariants lie in finite unramified extensions of $\mathbf{Q}_p$. Their reductions are given by a classical formula involving the supersingular polynomial, and each nonelliptic residue cl…
+- **Equal-mass sunset integrals and genus-zero local Gromov--Witten theory of Calabi--Yau $n$-folds** — H. Maennel, P. Vanhove (2026), arXiv:2610.10828; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove an exact identity, as convergent logarithmic germs at large Euclidean momentum, between the equal-mass two-dimensional $(n-1)$-loop sunset Feynman integral, with $n\geq4$, and the genus-zero one-point descendant invariants of the local Calabi--Yau $n$-fold $X_n=\operatorname{Tot}(K_{F_n})$, where $F_n\subset(\mathbb P^1)^{n}$ is a smooth $(1,\ldots,1)$ hypersurface. Writing $s$ for the mo…
+- **From Z to all: cyclic sum rules for thermal CFT partition functions** — Arnav Advant, H. Anand, Nathan Benjamin, Abhijit Gadde (2026), arXiv:2611.05281; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The high-temperature expansion of twisted $S^{d-1}\times S^1$ partition functions of CFT$_d$, $d = 2\kappa$, has recently been shown to obey an infinite tower of universal constraints. We determine these constraints explicitly and demonstrate that they can be packaged into a single equation involving a large conformal diffeomorphism isomorphic to $\mathbb{Z}_{\kappa+1}$, which cyclically permutes …
+- **Traces of Green's functions on $\mathbb{H}^q$ over point-hypersurface pairs** — Claudia Alfes, Jens Funke, S. Herrero, Ö. Imamoḡlu (2026), arXiv:2610.32825; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The famous algebraicity conjecture of Gross and Zagier for the values at CM points of higher Green's functions was recently proven by Bruinier, Li and Yang. Motivated by this the values of the automorphic Green's function at pairs of special points in hyperbolic $3$-space $\mathbb{H}^3$ were studied by Herrero, Imamo\={g}lu, von Pippich and Schwagenscheidt, and an analogous algebraicity result for…
+- **Stochastic quantization and Osterwalder-Schrader axioms for quantum field theory models** — Azam Jahandideh (2026), arXiv:2610.34063; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - This PhD thesis constructs the $P(\Phi)_2$ Euclidean quantum field theory on $\mathscr{S}'(\mathbb{R}^2)$. We first construct the finite-volume measure of the $P(\Phi)_2$ model on $\mathscr{D}'(\mathbb{S}_R)$, where $\mathbb{S}_R$ is a two-dimensional sphere of radius $R\in\mathbb{N}_+$. To this end, we rely on Nelson's hypercontractivity estimate. We then use parabolic stochastic quantization and…
+- **Extending Donaldson's HyperK\"ahler Structure via Minimal Surfaces into $\mathrm{PSL}(2,\mathbb{C})$** — Christian El Emam, Filippo Mazzoli, Nicholas Rungi, A. Seppi (2026), arXiv:2610.22288; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We construct a deformation space for minimal immersions into $\mathrm{PSL}(2,\mathbb{C})$ with its holomorphic Killing form, and define an explicit, mapping class group invariant, complex hyperK\"ahler structure on such deformation space. Such complex hyperK\"ahler structure restricts to: Donaldson's hyperK\"ahler structure on a totally real copy of almost-Fuchsian space, Mazzoli-Seppi-Tamburelli'…
+- **Centres and semisimple deformations of contraction algebras** — J. Karmazyn, Sheng-Yong Pan (2026), arXiv:2611.09220; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $A_{\rm{con}}$ be the contraction algebra of a $3$-fold flop of an irreducible curve, with genus-zero Gopakumar-Vafa invariants $n_1, \dots, n_l$. We show that $\prod_j M_j(\mathbb{C})^{n_j}$ is the only semisimple algebra to which $A_{\rm{con}}$ deforms. Hence $A_{\rm{con}}$ encodes its Gopakumar-Vafa invariants intrinsically, answering a question of Wemyss. Hua and Toda showed that this defo…
+- **The non-stationary $\widehat{\mathfrak{gl}}_N$ affine Laumon function and its difference equation** — P. Di Francesco, R. Kedem (2026), arXiv:2611.17719; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We present an explicit $q$-Givental type formula for the $\widehat{\mathfrak{gl}}_N$ non-stationary affine relativistic Toda or affine Laumon function introduced by Shiraishi. We prove the conjecture of [J. Shiraishi, Affine screening operators, affine Laumon spaces and conjectures concerning non-stationary Ruijsenaars functions. J. of Int. Systems, 4 (2019)], that this function obeys a non-statio…
+- **The Zelevinsky involution, co-standard modules for quantum affine algebras and interval symmetric functions** — Matheus Brito, Vyjayanthi Chari (2026), arXiv:2611.05588; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $\mathscr{F}_n$ be the subcategory of finite-dimensional representations of the quantum loop algebra of $\mathfrak{sl}_{n+1}$ whose simple modules are indexed by multisegments consisting of intervals $[a,b]$, where $a,b$ are integers and $0<b-a\le n$. We define the co-standard module associated to a multisegment $\mathbf{s}$ to be the tensor product of the Kirillov--Reshetikhin modules, associ…
+- **Equivariant harmonic maps from $\mathbb{S}^3$ to $\mathbb{S}^2$: on a counterexample to a conjecture of J. Eells** — Qi Guo, M. Magliaro, Luciano Mari, A. Savas-Halilaj (2026), arXiv:2611.32603; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The present paper builds on a remarkable AI-generated counterexample to a long-standing conjecture of James Eells. We present the rigorous construction of a smooth harmonic map $f:\mathbb{S}^3\to \mathbb{S}^2$ between the round spheres which does not factor through a Hopf fibration, and improve some arguments to get that the Hopf invariant of $f$ is either $0$ or $\pm 6$. The construction is based…
+- **Stable reduction and large Nielsen orbits on generalized Markoff surfaces** — William Y. C. Chen (2026), arXiv:2610.16407; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We establish lower bounds on the orbit cardinalities of $\text{SL}(2,\mathbb{Z})$ on the $\mathbb{F}_p$-points of the generalized Markoff surfaces given by $x^2 + y^2 + z^2 - xyz = \tau+2$. We show that outside of the reductions of a certain exceptional finite set of $\overline{\mathbb{Q}}$-points found by Dubrovin and Mazzocco, every orbit has cardinality $\ge p$. Together with a recent result of…
+- **Correlators of the Jacobi Unitary Ensemble on a General Interval and Hurwitz Numbers** — M. Sushkov (2026), arXiv:2611.02795; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study correlators of the Jacobi Unitary Ensemble $\mathbf J(p,q,\alpha,\beta,N)$ of Hermitian matrices with spectrum in an arbitrary real interval $[p,q]$. For $(p,q)=(0,1)$, Gisonni, Grava and Ruzza expressed the large-$N$ expansion of the correlators $\langle\prod_j \mathrm{tr}\,X^{\lambda_j}\rangle$ through triple monotone Hurwitz numbers. We extend this genus expansion to arbitrary $p,q$ wi…
+- **5d $\mathbb{Z}_{n}$ S-folds, quotient curves, and isogenies** — Sung-Soo Kim, Song Liu, Mudassar Sabir, F. Yagi (2026), arXiv:2611.22811; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We construct Seiberg--Witten curves for the $\mathbb{Z}_3$, $\mathbb{Z}_4$, and $\mathbb{Z}_6$ S-folds of 5d rank-1 superconformal theories. Compared with the $\mathbb{Z}_2$ case arXiv:2611.09804, $\mathbb{Z}_{3,4,6}$ S-folds require stronger constraints on the mass parameters. We provide a systematic procedure of realizing the S-foldings at the mirror curve level. We obtain the same elliptic curv…
+- **A rank-zero $2$-converse to the Gross--Zagier and Kolyvagin theorem for elliptic curves** — Ashay A. Burungale, Ye Tian (2026), arXiv:2611.11566; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $E/\mathbb{Q}$ be an elliptic curve. We show that $$ {\mathrm corank}_{\mathbb{Z}_2}{\mathrm Sel}_{2^\infty}(E/\mathbb{Q})=0\implies L(E,1)\ne0 . $$ Combined with Smith's work on $2^\infty$-Selmer coranks, this yields the even parity Goldfeld conjecture: half of the quadratic twists of $E$ have analytic rank zero, in natural density. We also establish Kato's main conjecture at the augmentation…
+- **Asymptotics of matrix orthogonal polynomials with non-scalar varying exponential weights** — Victor Alves (2026), arXiv:2611.12262; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the $2\times2$ matrix orthogonal polynomials $\mathbf{P}_N$ on the real line with respect to the varying weights $e^{-N\mathbf{Q}(z)}\mathbf{B}(z)$, where $\mathbf{Q}$ and $\mathbf{B}$ are real symmetric matrix polynomials that commute with a Hermite-type matrix weight, $\mathbf{Q}$ is not scalar and $\mathbf{B}$ is positive definite. We are motivated by the non-Abelian Toda deformation o…
+- **Gamma conjecture II and explicit Stokes data for a quadric projective bundle** — Xiao-Bing Li (2026), arXiv:2610.13331; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the connection problem for the quantum differential equation of the Fano fourfold $X=\PP_{Q^3}(\OO\oplus\OO(1))$. The problem is to identify its canonical asymptotic solutions with exceptional objects and compute the associated Stokes data. We use exact Mellin--Bessel integral representations and uniform vector asymptotics on sectors wider than $\pi$, followed by analytic continuation tha…
+- **Dynamical relations on $\mathbb{P}^1$, higher bifurcations, and arithmetic bigness** — Laura G. DeMarco, N. Mavraki (2026), arXiv:2610.40147; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - In this article, we study algebraic relations among rational maps on $\mathbb{P}^1$ and among their preperiodic points. Working over $\mathbb{C}$, we characterize algebraic families of positive-dimensional varieties in $(\mathbb{P}^1)^N$ and tuples of maps $(f_1, \ldots, f_N)$ for which the subvariety is dynamically special for a Zariski-dense set of parameters. Moreover, outside of well-understoo…
+- **Archimedean Asai Zeta Integrals and Cohomological Test Vectors** — Bing-Chen Lin, Dong-Ming She (2026), arXiv:2610.38191; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We construct explicit test vectors in the minimal $U(n)$-types of cohomological principal series representations of $\mathrm{GL}_n(\mathbb C)$, together with Schwartz functions, for which the Flicker zeta integrals equal the corresponding Asai $L$-factors. Both the vectors and the Schwartz functions are independent of $s$, with all normalization constants given explicitly. We construct the vectors…
+- **Schubert compactifications of matrix pencils** — Vincenzo Galgano, Fulvio Gesmundo, Hanieh Keneshlou (2026), arXiv:2610.07164; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The Schubert compactification of a linear space of matrices $L \subseteq \textrm{Mat}_{n\times m}$ is a natural compactification of $L$ in the Grassmannian $\textrm{Gr}(n, n+m)$. This construction generalises classical Schubert varieties and matroid Schubert varieties, and it turns invariants of linear matrix spaces into projective and intersection-theoretic invariants of the associated variety. W…
+- **Positive Einstein metrics on infinitely many four-manifolds** — Tristan Ozuch (2026), arXiv:2610.08052; score 2, cited by 5
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We construct smooth Einstein metrics with positive scalar curvature on $\#_k({\mathbb S^2}\times {\mathbb S^2})$ and on $k\mathbb{CP}^2\#(2k+1)\overline{\mathbb{CP}}{}^{2}$, for $k\geqslant2$. In particular, we show that positive Einstein metrics exist on infinitely many homeomorphism types of closed $4$-manifolds. The first family shows that any simply connected spin $4$-manifold carrying metrics…
+- **Higgs-branch Giant Gravitons and Equivariant Volume** — Paul Luis Roehl, Canberk Şanlı (2026), arXiv:2611.39494; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the giant graviton expansion of the superconformal index for M2 branes probing the orbifold singularity $X_4=\mathbb C^2/\mathbb Z_K\times\mathbb C^2/\mathbb Z_L$ in the Higgs-branch limit, where the index reduces to the Hilbert series of the Higgs-branch moduli space of $U(K)$ instantons on $\mathbb{C}^2 / \mathbb{Z}_L$. In this limit, the giant graviton coefficients are governed by affi…
+- **A reduction theorem for L\^e's conjecture** — P. P. Cuadrado (2026), arXiv:2610.10418; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $\boldsymbol{n}=(n_1,n_2,n_3):(\mathbb{C}^2,0)\to(\mathbb{C}^3,0)$ be a holomorphic map germ admitting an injective representative. We prove that if $(d\boldsymbol{n})_0=0$, then $\mathrm{ord}_0(\boldsymbol{n})\in\{2,3,4\}$. This reduces L\^e's conjecture to excluding potential counterexamples $\boldsymbol{n}$ of orders $2$, $3$, and $4$. The proof combines techniques from the theory of plane …
+- **Cycles on the universal moduli of rank 2 bundles over the hyperelliptic locus** — Soumik Ghosh, Shubham Saha (2026), arXiv:2611.20620; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We establish a strong Franchetta property for the universal moduli stack of rank two vector bundles over smooth hyperelliptic curves and identify the image of the Chow ring in the cohomology of a fiber via restriction and the cycle class map as precisely the monodromy invariant cohomology classes. More precisely, for every genus $g\geq 2$, degree $d$, and hyperelliptic curve $C$ of genus $g$, we s…
+- **The Askey-Wilson Function is the Laplace Transform of a Positive Measure** — Aaron Agulnick (2026), arXiv:2611.03907; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The Askey-Wilson function $\phi(x, \gamma)$ is a meromorphic continuation of the Askey-Wilson polynomials in their spectral variable off the lattice $\gamma = \tilde{a} q^m, m \in \mathbb{Z}_+$. We show that the analytic part of the Askey-Wilson function $\phi^{an}(x, \tilde{a} q^\gamma)$ is the Laplace transform of a positive measure of total measure $\phi^{an}(x, s_0)<\infty$, under certain cond…
+- **The structure of irreducible cuspidal eta quotients** — Soumya Bhattacharya (2026), arXiv:2610.10576; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We show that an ir{\-}reducible cuspidal eta quotient of level~$N$ is uniquely identified by its orders of vanishing at $O((\log_2 N)^{r-1})$ cusps, where $r$ denotes the number of distinct prime divisors of $N$. In particular, all such eta quotients which are Fricke eigenforms of a prime power level, are uniquely identified only by their orders of vanishing at~$\infty$. We also prove that for all…
+- **Zero-free half-planes for Hecke $L$-functions over number fields and Quasi-Riemann Hypothesis** — Bai-Ying Liu (2026), arXiv:2610.26835; score 2, cited by 3
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - In [Liu26a], varying the length and moment parameters in the cubic-theta argument of [Ope26a] gave the zero-free half-plane $Re(s)>B_{\mathrm{new}}=0.874957019420098946\ldots$ for finite-order Hecke $L$-functions over $\mathbb Q(\sqrt{-3})$ and for Dirichlet $L$-functions, and its optimality in the specified exponent comparison system. In this paper, we extend the argument to finite-order Hecke $L…
+- **A Combinatorial Formula and a Hilbert Scheme Realization of a Rank-One Virasoro Irregular Conformal Block** — H. Nagoya (2026), arXiv:2610.39786; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For general central charge, we give a combinatorial formula and a geometric realization of the formal expansion of the rank-one Virasoro irregular conformal block of type $(0,0,1)$ at its irregular singular point. We realize the normalized block as a coefficientwise matrix element on the localized equivariant Hilbert--Fock space associated with Hilbert schemes of points on $\mathbb C^2$. At $c=1$,…
+- **Polar states in AdS$_3$ holography** — Ji-Hoon Lee, Wei Li (2026), arXiv:2611.17437; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Modularity determines the elliptic genus of $\textrm{Sym}^N(\mathrm{K3})$ at finite $N$ from the indexed degeneracies of polar states, which are states that lie below the black hole threshold in AdS$_3$/CFT$_2$. We propose that each polar degeneracy is reproduced exactly by one-loop contributions from a finite set of asymmetric $(\mathrm{AdS}_3 \times \mathrm{S}^3)/\mathbb{Z}_K \times \mathrm{K3}$…
+- **Analytic centralisers of quadratic germs and the Brjuno dichotomy** — Wen Si (2026), arXiv:2610.18667; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For $Q_\alpha(z)=e^{2\pi i\alpha}z+z^2$ with $\alpha$ irrational, we prove that the analytic centraliser of $Q_\alpha$ is trivial whenever $Q_\alpha$ is not analytically linearizable. Together with the quadratic Brjuno--Yoccoz theorem this gives a complete dichotomy, for the centraliser is infinite cyclic at the non-Brjuno parameters and conjugate to the group of nonzero complex dilations at the B…
+- **Resolutions of orbifold generalised triangle groups** — S. P. Carroll, Thomas Csizmadia, J. Schillewaert (2026), arXiv:2610.20932; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $T=\langle f,g\mid f^{l}=g^{m}=W^{n}=1\rangle$ be a generalised triangle group in which $W$ is the Farey word of a rational slope $q=r/s$, and suppose that $T$ is the fundamental group of a hyperbolic $3$-orbifold whose singular locus has no spherical vertices. Let $G=\langle f,g\mid f^{l}=g^{m}=W^{n}\rangle$ be the associated central extension. We compute an explicit free resolution of the tr…
+- **Splitting fields of complex hyperbolic groups: matrix extraction, Hermitian descent, and spectral fields** — A. Cano, Hector Castro, N. Gusevskii (2026), arXiv:2610.10894; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $\Gamma<\mathrm{SU}(n,1)$, $n\ge2$, be Zariski-dense and contain a regular loxodromic element $A$. The splitting-field problem asks how far traces and spectra determine a field of definition for $\Gamma$. We show first that traces together with the spectrum of $A$ always give a linear realization over $K=\mathbb{Q}(\textrm{tr}\Gamma,E(A))$. We also prove that every complex-irreducible subgroup…
+- **$q$-deformed Weil-Petersson volumes from the spectral edge of DSSYK and supersymmetric extensions** — Wasif Ahmed, J. Naskar, Krishan Saraswat (2026), arXiv:2610.13899; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The $q$-deformed Weil-Petersson volumes of Do and Norbury are the top-degree parts of Okuyama's discrete volumes, which are defined by topological recursion on the spectral curve of the double-scaled SYK (DSSYK) model. We show that the same $q$-deformed volumes can also be obtained from a double-scaled matrix model whose disk density is found by zooming in on the soft edges of the DSSYK density. A…
+- **A corank one Lipschitz normally embedded surface in $\mathbb{R}^4$ with non-trivial link** — L. Birbrair, Rodrigo Mendes, J. Nuño-Ballesteros (2026), arXiv:2611.30544; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We show that the knot-triviality theorem for Lipschitz normally embedded (LNE) corank one surface singularities in $\mathbb{R}^4$ proved by Birbrair, Mendes and Nu\~no-Ballesteros (2018) does not generalize unrestrictedly. More precisely, we exhibit a polynomial map germ $F:(\mathbb{R}^2,0)\to(\mathbb{R}^4,0)$ of corank one at the origin, with isolated singularity and $2$-jet $(x,0,0,0)$, whose im…
+- **On the Structure of Quantum Affine Superalgebra $U_{v}(\mathrm{A}(0,2)^{(4)})$** — Feng-Chang Li (2026), https://www.semanticscholar.org/paper/94dc1f5c6fb99758bc51f7108890a6abb368ba16; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  -   We study the quantum affine superalgebra    U_{v}(\mathrm{A}(0,2)^{(4)})    defined abstractly by Yamane, when    v    is not a root of unity. We prove that the defining relations satisfied by the Chevalley generators of    U_{v}^{+}(\mathrm{A}(0,2)^{(4)})    , or equivalently the corresponding Nichols algebra    B(\mathbb{V})    , are the quantum Serre relations, which means the Drinfeld–Jimbo-…
+- **Free modules of vector-valued modular forms and applications to Jacobi forms** — Jia-Lin Li, Hao-Wu Wang, Bo-Han Zhang (2026), arXiv:2610.39270; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The space $M(\rho;\mathcal{E})$ of weakly holomorphic modular forms for a dimension-$r$ complex representation $\rho$ of $\mathrm{SL}_2(\mathbb{Z})$ with growth prescribed by $\mathcal{E}$ at the cusp is a free module over $\mathbb{C}[E_4,E_6]$. We first prove that a $\mathbb{C}[E_4,E_6]$-linearly independent homogeneous family $F_1,\ldots,F_r$ in this module gives a basis if and only if $\sum_{i=…
+- **Reproducing kernel and matrix representation of the deformed quantum optical density operator of $\mathcal{R}(p,q)-$super-coherent states on $\mathcal{B}_0\oplus\mathcal{B}_1$ fermionic quantum algebra** — Kawèyim Lankpetre, I. Aremua, Joseph Désiré Bukweli Kyemba, Bienvenu Gnim Adewi (2026), arXiv:2611.30576; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the $\mathcal{R}(p,q)-$super-coherent states with two Grassmann variables $(\zeta_1,\zeta_2)$ built on the superalgebra $\mathcal{B}_0\oplus\mathcal{B}_1$ associated with the $\mathcal{R}(p,q)-$deformed quantum algebras of Hounkonnou and Bukweli-Kyemba, the two dilation parameters $\phi_1(p,q)$ and $\phi_2(p,q)$ being meromorphic functions of two variables evaluated at $(p,q)$. The graded…
+- **Residue formulas for equivariant Euler characteristics on parabolic $\mathrm{SL}_2$- and $\mathrm{SL}_3$-Higgs moduli spaces** — O. Trapeznikova (2026), arXiv:2611.39075; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We obtain explicit residue formulas for the equivariant Euler characteristics of line bundles and their twists by tautological $K$-theory classes on moduli spaces of stable strongly parabolic $\mathrm{SL}_2$- and $\mathrm{SL}_3$-Higgs bundles on a curve. For line bundles, these formulas provide an alternative to the equivariant Verlinde formula, which takes the form of a finite sum over the soluti…
+- **Non-archimedean and hybrid dynamics of regular polynomial automorphisms** — Reimi Irokawa (2026), arXiv:2610.06821; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - In this paper, we study the weak limit of the invariant measures attached to an analytic family $\{f_t\}_{t\in\mathbb{D}^*}$ of regular polynomial automorphisms over $\mathbb{C}^N$ parametrized by the unit punctured disk which may degenerate at the origin, by using the techniques called hybrid spaces developed by Boucksom--Favre--Jonsson. For each $t$, the invariant measure $\mu_t$ is constructed …
+- **Skew fields of non-commutative meromorphic functions affiliated to finite operator algebras** — M. Augat, Robert T. W. Martin, Maximilian Tornes, E. Shamovich (2026), arXiv:2610.21004; score 2, cited by 1
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We embed skew fields of meromorphic functions in several non-commuting variables into the topological $*-$algebra of closed linear operators affiliated to a finite von Neumann algebra, $\mathfrak{M}$, with faithful, normal tracial state, $\tau$. Namely, let $\mathscr{O} _d (r)$, $r \in (0, +\infty]$, denote the rings of formal power series in $d \in \mathbb{N}$ non-commuting variables with"radius …
+- **Beyond Finite Dimensions: Duflo-Serganova Cohomology, the Formal Superdimension, and a Kac-Wakimoto Theorem for Unitarizable Supermodules** — Steffen Schmidt (2026), arXiv:2611.20729; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The main results of this manuscript are fourfold. First, we introduce relative holomorphic discrete series supermodules over basic classical Lie superalgebras $\mathfrak{g}$ and $\mathfrak{sl}(n\vert n)$. These are unitarizable highest weight supermodules whose $\mathfrak{g}_{\bar{0}}$-constituents are Harish-Chandra modules of relative holomorphic discrete series representations. We show that the…
+- **Gromov-Witten Nonvanishing and Symplectic Deformations of Toric Varieties** — N. Tausik (2026), arXiv:2611.13422; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $A$ be nonzero in the cohomology ring of a smooth projective toric variety $X$. In this note, we observe the existence of a nonzero Gromov-Witten invariant of the form $\langle A, A, \ldots\rangle_{0, n,\beta}^X$ as a consequence of Iritani's work on the big quantum cohomology ring of $X$. This implies Koll\'ar's conjecture on the symplectic deformation invariance of rational connectedness in …
+- **On the Cohomological Amplitude of the Locally Analytic Jacquet--Langlands Functor** — Yu Xiao (2026), arXiv:2611.12608; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We prove a local cohomological bound $R\Gamma_{\mathrm{pro\acute et}}(X,\mathcal F)\in D^{[0,\dim X]}$ for a pro-\'etale sheaf with a derived $p$-complete integral lattice whose modulo $p^m$ reductions are filtered colimits of finite local systems on an affinoid topologically of finite type over $C$. For $G=\mathrm{GL}_n(F)$, with $n\geq2$ and $F/\mathbb Q_p$ finite, we apply these local bounds to…
+- **The index from a super-point** — Dhanvarsh Annamalai, Hyunook Hur, Thomas Hussel, M. Kang (2026), arXiv:2611.28204; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We extend the algebro-geometric construction of filtered graded rings that encode both the Higgs branch and the Macdonald index of 4d $\mathcal{N}=2$ superconformal field theories to theories whose Schur sector contains fermionic generators. The rings are then $\mathbb{Z}_2$-graded-commutative, and the index is reproduced by the Hilbert series of a generalized arc space, whose defining ideal may c…
+- **Conformal field theory from automorphic forms on a quantum group** — Dalimil Mazáč (2026), arXiv:2611.06907; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We reformulate two-dimensional conformal field theory (2d CFT) in the language of noncommutative geometry. To this end, we introduce automorphic forms for the von Neumann algebraic quantum group $\mathrm{SL}^+_b(2,\mathbb{R})$. A quantum measure space is a von Neumann algebra equipped with a weight. We study such spaces carrying a weight-preserving action of $\mathrm{SL}^+_b(2,\mathbb{R})$. We arg…
+- **Twisted Yangians of quasi-split type DI and Drinfeld type current relations** — V. Regelskis (2026), arXiv:2611.08357; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - We study the twisted Yangian associated with the quasi-split symmetric pair $(\mathfrak{o}_{2n}, \mathfrak{o}_{n-1}\oplus \mathfrak{o}_{n+1})$ of type DI. Working in the transposed $R$-matrix presentation of arXiv:2607.14692, we show that the generating matrix $S(u)$ admits no Gaussian decomposition. We decompose instead the matrix $\widehat{S}(u) = G\,S(u)$, where $G$ is the constant term of $S(u…
+- **Tensor powers of the Steinberg character of $GL_n(\mathbb{F}_q)$, zonotopal algebras, and quiver varieties** — Emmanuel Letellier, F. Rodriguez-Villegas (2026), arXiv:2611.31602; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - In this paper we study the $m$-th tensor power ${\rm St}^{\otimes m}$ of the Steinberg character of $GL_n(q)$. To do that we use the connection between tensor products of unipotent characters and the cohomology of certain quiver varieties for star-shaped quivers \cite{L2}\cite{LRV}. We prove that the cohomology ring of the quiver variety associated to ${\rm St}^{\otimes m}$ is generated by its tau…
+- **On the rank-one limit sets for maps in the constant-Jacobian shear group of $\mathbb{C}^2$** — Luka Boc Thaler (2026), arXiv:2610.17335; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - Let $\mathcal{S}_c$ be the subgroup of $Aut(\mathbb{C}^2)$ generated by affine maps and shear automorphisms with constant Jacobian. We determine the possible conformal types of the rank-one limit set of an invariant recurrent Fatou component when the induced dynamics has infinite order. In particular we show that, under this infinite-order hypothesis, the limit set of a finite composition of H\'en…
+- **Riemann functions for almost primes and their counting errors** — M. Belton (2026), arXiv:2610.11024; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - The real-axis jump of the prime-zeta function gives an integral form of Gram's series for Riemann's $R$-function. Applying the same operation to the almost-prime Dirichlet series defines functions $R_k$, with $R_1=R$. We prove absolute convergence, recover the classical fixed-order Selberg-Delange expansion, and identify the complementary Perron contribution to the exact count. A convergent incomp…
+- **Effective equidistribution of polynomial trajectories in $\operatorname{SL}_3(\mathbb R)/\operatorname{SL}_3(\mathbb Z)$** — Hao Xing (2026), arXiv:2610.20513; score 2, cited by 0
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - For a fixed matrix-polynomial trajectory in $\operatorname{SL}_3(\mathbb R)/\operatorname{SL}_3(\mathbb Z)$, we give a necessary and sufficient intrinsic Diophantine condition for its time averages to equidistribute at a power rate on its homogeneous orbit closure. The condition uses a lattice in the space of polynomial functions on the normalized orbit-closure group, each admitting a representati…
+- **A subfamily of $q$-starlike and $q$-bounded turning functions defined by subordination to the $k$-leaf polynomial** — Khalid M. K. Alshammari, A. Shammaky, T. Seoudy (2026), https://www.semanticscholar.org/paper/77d972a3a21307298e7dd4c93f5489dab3202210; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: fifth order mock theta, state integrals, quantum modularity
+  - In this work, we introduced a new subfamily $\mathcal{SR}_{q}\left(\lambda, k\right) $ of normalized analytic functions in the open unit disk, consisting of functions that were $q$-starlike and of $q$-bounded turning, defined via the $q$-difference operator and incorporating an $k$-leaf polynomial structure, thereby generalizing several classical subfamilies of holomorphic functions by unifying ge…
+- **Convergence of the big J-function of a GKM manifold** — T. Milanov (2026), arXiv:2611.23650; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - The genus-$0$ equivariant Gromov--Witten (GW) invariants of a GKM manifold can be computed recursively by a recursion discovered by Brown and studied further by Coates--Corti--Iritani--Tseng. In this paper, we prove a slightly modified version of this result by realizing the J-function as a solution to a fixed-point problem. As an application, we prove that both the equivariant and the non-equivar…
+- **Critical L-values and genus-zero Gromov--Witten invariants** — Wu-Yen Chuang, Yi-Jing Tseng (2026), arXiv:2611.15696; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We establish a period comparison for a two-dimensional rational Hodge summand of type $(3,0)+(0,3)$ in a smooth projective threefold over $\mathbb Q$ with $h^{3,0}=1$. Given an algebraic projector onto the summand and a correspondence whose action on the motive of a rational weight-four newform is nonzero after projection to the summand, restriction to the holomorphic de Rham lines identifies moti…
+- **Integral Brauer--Manin Obstruction for Fermat Near Misses** — Jessica Alessandrì, Jia-Zhi He (2026), arXiv:2610.40815; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We study the integral Hasse principle for the affine surfaces given by $x^4+y^4-w^2=m^2$, where $m>1$ is odd and squarefree. We give a criterion to determine if there is an integral Brauer--Manin obstruction, which depends only on simple congruence conditions on the prime factors of $m$ modulo $8$. We use this to show that for $100\%$ of such surfaces there is no integral Brauer--Manin obstruction…
+- **Weighted, GIT and N\'eron--Tate heights on genus-two moduli and Jacobians** — S. Salami (2026), arXiv:2610.13850; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We compare three heights attached to a curve of genus two: the weighted height of its Igusa--Clebsch invariants, the GIT height of a binary sextic defining it, and the N\'eron--Tate height on its Jacobian. For a morphism from an abelian variety to a weighted projective space we define a weighted N\'eron--Tate height and show that the weighted height differs from it by a linear form and a bounded f…
+- **On bordism classes of symmetric products of surfaces** — G. Chernykh, D. Gugnin (2026), arXiv:2611.07813; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We explicitly determine the complex bordism class of the $n$-th symmetric product of a complex curve of genus $g$. In particular, we provide an explicit formula expressing this class as an integral linear combination of bordism classes of products of complex projective spaces. Similarly, we determine the unoriented bordism class of the $n$-th symmetric product of a non-orientable surface of genus …
+- **Cohomology Endomorphisms and the Fixed Point Property of Flag Manifolds** — Wang-Yang Lin (2026), arXiv:2611.35297; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We study graded endomorphisms of cohomology rings and the fixed point property (FPP) of flag manifolds. Using the deformation to quantum cohomology and its curious duality, we prove Hoffman's conjecture on the cohomology rings of complex Grassmannians. More generally, we show that, uniformly over all complex Grassmannians, every graded endomorphism annihilating the first Chern class of the tautolo…
+- **All totally real abelian number fields of class number one are Euclidean** — Harald Grobner (2026), arXiv:2610.24900; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - It is a famous result of Narkiewicz that there are at most two real quadratic and at most one totally real cubic Galois extensions $K/\mathbb Q$, whose ring of integers $\mathcal O_K$ is a unique factorization domain (UFD), but not Euclidean. As predicted by another famous result due to Weinberger, these exceptions should in fact not exist, as their existence would contradict a version of the Exte…
+- **Geometrically Abelian Sections on Higher-Dimensional Varieties** — Daebeom Choi (2026), arXiv:2610.12344; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We investigate how much arithmetic information about a variety can be detected by sections of the geometrically abelian fundamental groups of sufficiently small open subvarieties. Over a \(p\)-adic field, such a section determines a rational point on the Albanese torsor, and, under a conjectural assumption, this point is represented by a \(0\)-cycle of degree \(1\) on the original variety if the v…
+- **Simple abelian varieties with prescribed endomorphism ratio** — Saeed Tafazolian (2026), arXiv:2611.20040; score 2, cited by 1
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Let $A$ be a simple abelian variety over an algebraically closed field, and set $m(A)=2\dim A/[\operatorname{End}^0(A):\mathbb Q]$. We prove that, for every prime $p$ and every positive rational number $\mu$, there exist simple abelian varieties of characteristic $p$ with endomorphism ratio $\mu$, both of $p$-rank zero and of positive $p$-rank. In particular, we answer a question of Oort in a stro…
+- **Representation Theory and the Algebraic K-Theory of Geometric Fields** — G. Carlsson, R. Joshua (2026), arXiv:2611.15605; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We apply a derived completion construction for commutative ring spectra to give a description of the K-theory spectrum of a geometric field F (i.e. containing an algebraically closed subfield $k$) of characteristic zero purely in terms of the representation theory of its absolute Galois group $G_F$. A result that follows is that the l-adically completed Milnor K-theory of F is isomorphic to the de…
+- **A Barsotti-Weil isomorphism for Taelman units** — Quentin Gazda (2026), arXiv:2611.32767; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - The positive-characteristic analogue of motivic cohomology with coefficients in an Anderson A-motive M over a function field of transcendence degree one was introduced in an earlier work of the author. In this paper, we prove that, when M arises as the dual of the A-motive of an Anderson module E that is abelian, uniformizable, and has everywhere good reduction, the corresponding A-motivic cohomol…
+- **Mahler Method and Vanishing Theorem** — K. Nishioka, Taka-aki Tanaka, Yusuke Tanuma (2026), arXiv:2610.23435; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - This paper is motivated by the recent work of Adamczewski and Faverjon [5], who established the algebraic independence of values of Mahler functions satisfying linear functional equations. While their work is a landmark result, some proofs are long and complex. The primary aim of this paper is to simplify those proofs and provide new applications. In their proofs, a vanishing theorem for polynomia…
+- **Elliptic curves attached to Jacobians with imaginary multiplication** — F. Fité, Francesc Pedret (2026), arXiv:2610.19069; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Let M be an imaginary quadratic field and A be an abelian variety of odd dimension g defined over Q for which there is a unitary algebra embedding of M in End^0(A_M) of signature ((g+1)/2,(g-1)/2). Extending a result by Fit\'e and Goodman, we show the existence of an elliptic curve E over Q with complex multiplication by M such that H_et^1(E_Qbar, Q_l) is a G_Q-subrepresentation of H_et^g ( A_Qbar…
+- **The vector fields problem on smooth affine quadrics** — A. Ananyevskiy, J. Fasel (2026), arXiv:2611.35285; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We study the problem of trivializing the tangent bundle to smooth affine quadrics over a perfect field $k$ of characteristic different from 2. We obtain complete answers and explicit formulas in dimensions 2 and 3, and necessary and sufficient conditions in higher dimensions. In particular, we show that in the even-dimensional case the tangent bundle is trivial if and only if it admits a nowhere v…
+- **Effective Chebotarev-Sato-Tate distribution for Abelian varieties with applications** — Mohammed Amin Amri (2026), arXiv:2610.36464; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - In this paper, we aim to establish a uniform effective form of the Chebotarev-Sato-Tate distribution for abelian varieties with a connected Sato-Tate group, conditional on standard analytic conjectures for L-functions attached to the relevant irreducible representations. This improves on the exponent of Bucur, Fite, and Kedlaya (Theorem 1.1, 2024) whenever the Sato-Tate group has rank greater than…
+- **On Intersection of Character Varieties Associated to Dehn Fillings of the Whitehead Link and Its Generalization** — Jia-Yu Wan, Charles Katerba (2026), arXiv:2610.16731; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - The canonical component of the character variety of a hyperbolic 2-bridge link complement M is an algebraic surface, from the work of Thurston. If we fix a boundary component T of M and perform a Dehn-filling on T, we get a 1-cusped manifold whose character variety is commonly a generalized curve that is naturally embedded in the character variety of M. If we perform distinct Dehn-fillings on M, w…
+- **Properness of the Cuspidal Hilbert Eigenvariety** — Yi Zhu (2026), arXiv:2610.12605; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We prove that for any prime $p$ and tame level $N\geq4$, the weight map from the cuspidal Hilbert eigenvariety constructed by Andreatta--Iovita--Pilloni for a totally real field $F$ to the weight space is proper in the sense of Buzzard--Calegari, under a non-vanishing hypothesis on certain Sen polynomials of Galois representations at the primes above $p$. In particular, this yields the properness …
+- **Integral forms for Yangians of classical type** — Hao Chang, Hong-Mei Hu, Yue Hu (2026), arXiv:2610.05988; score 2, cited by 1
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Let $\mathfrak g$ be a simple Lie algebra of classical type. We construct a $\mathbb Z[1/2]$-integral form of the Yangian $Y(\mathfrak g)$ generated by divided powers of the positive and negative Drinfeld generators, and establish its triangular decomposition and PBW basis. Under the loop filtration, its associated graded algebra is the current algebra part of Garland's integral form. As applicati…
+- **Moore spaces, polyhedral products, and positive scalar curvature** — Satyanath Howladar, Lorenzo Ruffoni (2026), arXiv:2611.29073; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Gromov conjectured that the macroscopic dimension of the universal cover of a closed $n$-manifold of positive scalar curvature is at most $n-2$. Gromov's conjecture holds for a closed spin manifold of dimension $n\geq 5$, provided that its fundamental group has property $(*)_m$, i.e., its classifying space is stably homotopy equivalent to a wedge of Moore spaces. We prove property $(*)_m$ for a la…
+- **$K3$ Picard--Fuchs equations with initial conditions in the Hodge line** — Fei Ren (2026), arXiv:2611.31120; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Lam and Litt conjectured that a formal horizontal section of a Gauss--Manin connection is algebraic if and only if it is integral, if and only if it is $\omega(p)$-integral. We prove it for families of $K3$ surfaces over a finitely generated $\mathbb Z$-algebra in a number field, when the initial condition lies in the Hodge line. In this case, all three conditions are equivalent to the vanishing o…
+- **Semisimplicity, purity and Mumford-Tate conjecture for hyper-K\"ahler varieties** — K. Ito, Hai-Tao Zou (2026), arXiv:2610.07890; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We prove the Mumford-Tate conjecture in every degree for hyper-K\"ahler varieties over fields finitely generated over $\mathbb{Q}$. The proof establishes semisimplicity of $\ell$-adic cohomology by eliminating the unipotent radical of the algebraic monodromy group of total cohomology. We also prove the weight-monodromy conjecture for hyper-K\"ahler varieties over $p$-adic fields. For hyper-K\"ahle…
+- **Non-Pseudo-Arithmetic Hyperbolic 4-Manifolds** — A. Kolpakov (2026), arXiv:2611.05795; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We give three explicit finite-volume hyperbolic Coxeter lattices in dimension four whose adjoint trace fields are not totally real. They are the reflection groups of the Ma--Zheng polytopes $P_{11,6}$, $P_{11,7}$, $P_{11,8}$. The obstruction is contained in two cyclic products of the doubled unit-normal Gram matrix $A=2G$. Those products recover elements $s=\sqrt5$ and $u$ satisfying $$ (s-1)u^2+2…
+- **The monodromy conjecture for high order poles, and norms of residue antiderivatives** — A. Esterov (2026), arXiv:2610.22111; score 2, cited by 1
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We prove the strong local monodromy conjecture for poles of order at least $n-1$ of the naive motivic zeta-function for a complex polynomial of $n$ variables. Moreover, for every such pole $s$, we construct an explicit homology $\exp(2\pi i s)$-eigencycle in a neighborhood of any given 1-dimensional exceptional stratum contributing the pole. The proof combines topological techniques developed by t…
+- **The Harish-Chandra centre and the Azumaya locus of the second Witt--Jacobson Lie algebra** — Chao Ma, A. Premet (2026), arXiv:2611.41193; score 2, cited by 2
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Let $\mathcal{L}$ be the derivation algebra of the truncated polynomial ring $k[X,Y]/(X^p, Y^p)$ over an algebraically closed field of characteristic $p>3$. We give an explicit presentation of the centre $Z$ of the universal enveloping algebra $U(\mathcal{L})$ and determine its singularities. As a consequence, we describe the Azumaya locus of $Z$.
+- **Counting higher-rank sheaves on toric threefolds** — N. Piazzalunga, A. Sheshmani, Shing-Tung Yau (2026), arXiv:2610.04965; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We develop an equivariant K-theoretic vertex formalism for a colored, abelianized higher-rank sector on smooth projective toric threefolds $X$. Nonzero first Chern classes are encoded as magnetic fluxes and absorbed into line-bundle twists, after which the virtual character is redistributed into finite perturbative, vertex, and edge contributions. We compute the resulting (unreduced and trace-free…
+- **Functoriality probes over number fields by mixed zero correlations** — Yang-Bo Ye (2026), arXiv:2611.02071; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We use an automorphic L-function over one number field as a probe for the functorial structure of another automorphic L-function over a possibly different field. No automorphic induction is assumed. We first determine the mixed Euler factors arising from the explicit formula, including the residue-degree multiplicities that occur when local traces are grouped by absolute norm. This local analysis …
+- **Profinite recognition of uniformity** — Holger Kammeyer (2026), arXiv:2610.17041; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Let $G$ be a semisimple Lie group that is not isogenous to the isometry group of real or complex hyperbolic $n$-space. We show that the rational rank is a profinite invariant for irreducible lattices in $G$, unless $G$ has type $D_{2n}$ which forms a genuine exception. In particular, profinitely isomorphic lattices in $G$ of type $D_{2n}$ can have differing virtual cohomological dimension. As anot…
+- **The equivariant Ehrhart theory of polytopes with order-two symmetries: Part II** — Oliver Clarke (2026), arXiv:2610.17988; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We give two counterexamples to Stapledon's Effectiveness Conjecture. Each counterexample is a $6$-dimensional lattice polytope with an order-two symmetry whose equivariant $H^*$-series $\varphi[t]$ is a polynomial with one coefficient that is not effective. For polytopes with a symmetry of order two, the goal of this paper is to build up a picture of the landscape of results for when the Effective…
+- **Counter-examples to Conjectures on NCCRs via a Reductive McKay Correspondence** — Matthew Satriano, Jeremy Usatine (2026), arXiv:2611.12679; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We disprove three conjectures appearing in Van den Bergh's plenary ICM survey, posed by De Deyn and Van den Bergh, which concern the interplay between non-commutative crepant resolutions (NCCRs) and the stringy Euler characteristic. Our counter-examples are applications of a new McKay correspondence for reductive groups that we prove in this paper, extending the classical McKay correspondence for …
+- **Functionals commuting with reparametrizations** — P. Chaput, D. D. dos Santos Ferreira, Valentin Féray (2026), arXiv:2611.30506; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Motivated by the study of tangent curve bundles of algebraic varieties, we consider the following simple-looking problem: given a space $E$ of functions, describe functionals from $E^n$ to $E$ which commutes with reparametrizations, i.e. with the right-composition with an element of $E$. Our main result is a complete description of the algebraic solutions of this problem when $E$ is the space of p…
+- **Zero-cycles and holomorphic forms in families** — Andrew Burke (2026), arXiv:2611.34774; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We establish parallel Chow and Hodge-theoretic rigidity theorems for dominant projective morphisms between smooth complex varieties. For instance, if the general fiber satisfies $CH_0(F) = \mathbb{Z}$, then the same is true of every fiber. Similarly, if the general fiber is connected with $H^0(F, \Omega_F^p) = 0$ for $p>0$, then the same is true of every fiber. This extends the case of rationally …
+- **The Lebrun--Salamon conjecture is true in dimension up to 56** — Jordi Daura Serrano, A. Gohr, Marie-Amélie Lawn, Travis Schedler (2026), arXiv:2610.06336; score 2, cited by 1
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We prove the LeBrun--Salamon conjecture for positive quaternionic K\"ahler manifolds of quaternionic dimension n<= 14. To do so, we first show that the isometry group Isom(M) of any minimal counterexample M has rank at most one, hence dimension at most three. On the other hand, we consider a characteristic number which equals dim Isom(M) - (n+3) if n is even and dim Isom(M) - (n+1) if n is odd, an…
+- **A cyclotomic Artin-Tate formula and sphere packing for K3 surfaces** — Asher Auel, Sair Shaikh (2026), arXiv:2611.13468; score 2, cited by 1
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We give new necessary conditions on the Weil polynomial of a K3 surface over a finite field using techniques from the theory of sphere packing. By comparing the Artin-Tate formula over a finite extension, we derive a special values formula at roots of unity that involves the discriminant of the Frobenius coinvariant lattice. Known bounds on the minimum discriminants of even rootless lattices then …
+- **On the Type E case of the Brown Wemyss realization conjecture** — Shu-Tao Bi (2026), arXiv:2611.25467; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We consider the remaining Type E case of the Brown-Wemyss numerical realization conjecture. The noncommutative splitting lemma and the Type A and D classifications of Brown and Wemyss leave two-generator cyclic potentials with cubic part $x^3$. For these remaining potentials, we construct geometric realizations under the hypothesis of radical growth dimension at most one. The construction combines…
+- **Convergence and semisimplicity of big quantum cohomology of flag varieties** — Chang-Zheng Li, Zhao-Yang Liu, Tony Yue Yu, Chi Zhang (2026), arXiv:2610.28418; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We prove the folklore conjecture that the big quantum cohomology of a flag variety $G/P$ of general Lie type is convergent near the large-radius limit and is generically semisimple. The convergence relies on a slightly modified version of Iritani's reconstruction theorem, together with Cauchy's formula that avoids directly taking the non-equivariant limit at the origin. Generic semisimplicity foll…
+- **A Sharp Bound for the Second Betti Number of Hyperk\"ahler Sixfolds** — Jie Fu, Bin Wang, Shi-Hao Wang, Zhi-Wei Zheng (2026), arXiv:2610.15803; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Let $X$ be a smooth compact irreducible hyperk\"ahler manifold of dimension six. We prove that the second Betti number satisfies $b_2(X) \le 23$. Furthermore, we show that the third cohomology vanishes whenever $b_2(X) \ge 19$, and that all odd cohomology vanishes when $b_2(X) = 23$. If the second Chern class lies in the subalgebra generated by $H^2(X,\mathbb{Q})$, then $b_2(X) \in \{5,8,23\}$. Th…
+- **An Arithmetic Property of Intertwining Operators for Real Reductive Groups** — A. Raghuram, Xin Zou (2026), arXiv:2610.40261; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Let $G$ be the group of complex points of a connected split reductive group defined over ${\mathbb Q}$. We study the standard intertwining operator between representations parabolically induced from essentially tempered cohomological representations of Levi subgroups of maximal parabolic subgroups. Under certain algebraicity, purity, and criticality hypotheses, the operator is holomorphic and inve…
+- **Twisted $\mathbb{A}^1$-degrees of Wronski maps** — Thomas Brazelton, Jake Levinson (2026), arXiv:2610.23816; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - The Wronski map is a central object of study in osculating Schubert calculus, and has been the focus of much work in real algebraic geometry over the last few decades due to its remarkable reality properties. In this work, we study it over arbitrary fields through the lens of quadratically-enriched enumerative geometry. A basic obstruction is that the Wronski map is not oriented in general, so exi…
+- **Quantum K-structure constants and cylindric Grothendieck polynomials for Grassmannians** — V. Gorbounov, C. Korff, L. Mihalcea (2026), arXiv:2610.31607; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We use the partition functions of a five-vertex exactly solvable lattice model from statistical mechanics to give new combinatorial formulae for the Schubert structure constants of torus-equivariant quantum K-theory rings of Grassmannians. The proofs build on our earlier results where we identified the transfer matrices of these lattice models geometrically as multiplications by the Hirzebruch $\l…
+- **Lie weights for CM curves and unipotent Selmer dimensions** — Andersson Martin (2026), arXiv:2610.12013; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We prove an equidistribution result for Galois characters in the graded Lie components $L_n$ associated to the $\mathbf{Q}_p$-fundamental group of a projective hyperbolic curve $X$ over a number field $k$ with geometrically CM Jacobian. That is, we consider the $p$-adic completion of a fixed character lattice, where we define measures $\mu_n$ counting normalized character multiplicities in $L_n$, …
+- **ECPack.wl: A Mathematica Package for Elliptic Curves over the Rationals and Finite Fields** — B. Ananthanarayan, Darsh R.Bhatt, Parastoo Taghizadeh Asl (2026), arXiv:2611.20548; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We present a Mathematica package entitled ECPack.wl, where we implement many important properties and commands relevant to the study of elliptic curves over the rationals and finite fields, namely $\mathbb{Q}$ and $\mathbb{F}_q$, where $q=p^r$ and $p$ is prime. By streamlining the analysis of general elliptic curves and their transformations, ECPack.wl offers foundational computational tools for a…
+- **Super $q$-Immanants and the Center of the Reflection Equation Algebra** — Zheng Li, Ming Liu, Jian Zhang (2026), arXiv:2611.40758; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We construct super $q$-immanants for the quantum general linear superalgebra $U_q(\gl_{M|N})$, associated with primitive idempotents of the Hecke algebra and parameterized by Young diagrams. Their coefficients are central elements whose Harish--Chandra images are expressed in terms of factorial supersymmetric Schur polynomials. We also determine the center of the reflection equation subalgebra gen…
+- **Finite holomorphic pullbacks, Segre numbers, and generic L\^e numbers** — Z. Jelonek, V. Jorge Pérez, R. N. Araújo dos Santos (2026), arXiv:2610.07528; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We study numerical comparisons for hypersurface singularities under finite holomorphic maps between smooth germs. We retain Jelonek's topological proof of the Milnor-number inequality in the isolated case and give an algebraic proof using a cyclic factorization, Brieskorn modules, and trace. For a reduced divisor-theoretic pullback, we prove lexicographic monotonicity of Segre numbers. Componentwi…
+- **Bernstein-Sato polynomials of generic Pfaffian ideals** — Yifan Chen Huaiqing Zuo (2026), arXiv:2611.07571; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We determine all roots and their multiplicities in the Bernstein--Sato polynomial of every generic Pfaffian ideal. In the nonmaximal case, the roots lie in explicit rational windows indexed by the rank strata. Integral roots retain their label multiplicities, whereas every nonintegral root is simple, including values with several labels. The proof combines graph-module relations, skew Capelli oper…
+- **Capelli Operators and the Bernstein-Sato polynomials of Minors** — Yi-Fan Chen, Huai-Qing Zuo (2026), arXiv:2611.06030; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - For every ideal of minors of a generic complex matrix, we determine all roots and their multiplicities in the Bernstein-Sato polynomial. These roots lie in explicit rational intervals indexed by the rank strata. Every nonintegral root is simple, whereas the multiplicity of each integral root equals the number of labels producing that root. We deduce the strong motivic monodromy conjecture, includi…
+- **The asymptotic surjective number and F-surjective signature** — Ilya Smirnov, Kevin Tucker (2026), arXiv:2610.22104; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We study two invariants measuring the asymptotic abundance of surjections between modules. We prove that Hashimoto's asymptotic surjective number is attained over local rings, hence it is a rational number. We also prove that its associated function is constructible in families and on spectra; on the latter, it is moreover lower semicontinuous on the support of the target. We establish the existen…
+- **Pieri rules in the torus-equivariant $K$-homology of affine Grassmannians of type $A$** — Koushik Brahma (2026), arXiv:2611.40579; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - In this paper, we give explicit Pieri rules in the Schubert structure-sheaf and boundary ideal-sheaf bases of the torus-equivariant $K$-homology of the affine Grassmannians of $SL_{n+1}$. We express both Pieri classes explicitly in terms of translation elements on signed coordinate characters using the star action on the $K$-theoretic Peterson algebra and polynomial interpolation. A classification…
+- **Grassmannians of absolute Banach-Colmez Spaces** — Ze-Cheng Yi (2026), arXiv:2610.42110; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We introduce Grassmannians of absolute Banach--Colmez spaces and prove the $k$-Grassmannian is perfectoid if and only if the space has slope $<1/k$. For $d=1$, this proves a conjecture of Hansen--Mann. The key ingredient is a Pl\"{u}cker morphism, which realizes the $k$-Grassmannian of a slope $d/n$ space as a Zariski closed subspace of the projectivization of a slope $kd/n$ space. We also introdu…
+- **Twisted pencils of quartics, braid monodromy factorizations, and non-Hopfian Hurwitz curves** — Alexander I. Suciu (2026), arXiv:2611.11092; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We study which groups arise as fundamental groups of complements of affine Hurwitz curves. In every such group the product of the meridians is central and maps to the vector of component degrees in homology; this rules out, for instance, the Baumslag-Solitar groups $\operatorname{BS}(p,q)$ with $\lvert p\rvert\neq\lvert q\rvert$, and the groups of links with at least two components and vanishing l…
+- **A quotient of the Bruhat-Tits building classifying maximal matrix orders over curves** — L. Arenas-Carmona, Claudio Bravo, Ignacio Saavedra (2026), arXiv:2610.15147; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - In a previous work, we defined a quotient graph of the Bruhat-Tits tree associated to the degree two special linear group over a local field whose vertex set is in correspondence with the maximal orders in a certain number of spinor genera. This graph has been applied to the study of the structure of some arithmetic groups, their presentations and their (co)homology groups. The genera of Eichler o…
+- **Ergodicity of the mapping class group action on components with small nonzero Euler number** — Xue-Yuan Wan (2026), arXiv:2611.34353; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We study the action of the mapping class group on the $\mathrm{PSL}_2(\mathbb{R})$ character variety of a closed oriented surface of genus $g$. On the components considered here, the infimum of the translation lengths of essential simple closed curves is zero almost everywhere for every invariant positive Radon measure. For Goldman measure we show that almost every character sends some such curve …
+- **Triangular prism equations for near-group categories: algebraic solutions and a unitary conjecture** — Hui-Xuan He, Zheng-Wei Liu, Fan Lu, S. Palcoux (2026), arXiv:2610.11652; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We derive the triangular prism equations (TPE) for near-group fusion rules of type $G+|G|$, where $G$ is a finite abelian group. We prove that spherical categorification with trivial Frobenius--Schur indicator over any field in which $|G|$ is invertible is equivalent to the solvability of the TPE system. For every cyclic group, we construct an explicit solution to the TPE system using hyperbolic g…
+- **Proof of the Quasi Riemann Hypothesis using $\mathbb Q[i]$** — Xin-Hang Ji (2026), arXiv:2611.16665; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Using quartic Gauss sums in place of the cubic Gauss sums in OpenAI's original proof, we prove that the Dedekind $\zeta$-function $\zeta_{\mathbb Q(i)}(s)$ of $\mathbb Q(i)$ has no zeros in the half-plane $\Re s>599/600$, thereby obtaining the same zero-free half-plane for the Riemann $\zeta$-function.We obtain the upper bound for the smoothed sum by applying Poisson summation twice and using the …
+- **Effective Gromov-Witten computations for GKM spaces and a semisimple application** — Daniel Holmes, G. Muratore (2026), arXiv:2610.37273; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We report a major update to our original software GKMtools and record multiple improvements in the computation of Gromov--Witten invariants of GKM spaces. This includes a refined divisor equation that reduces the complexity from exponential to linear in the number of marked points, three tricks to accelerate the computation of curve class relations in the GKM graph, and an implementation of Mihalc…
+- **Complex Projective Spaces in Rational $SO(2)$-Equivariant Stable Homotopy Theory** — Kian Lush (2026), arXiv:2610.28039; score 2, cited by 0
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - We show that for almost every finite dimensional complex representation $W$ of $SO(2)$ the associated complex projective space $\mathbb{C}P(W)_+$ does not have the rational stable homotopy type of a specific wedge of representation spheres constructed from a chosen filtration of $\mathbb{C}P(W)_+$. This contrasts with the case for representations of finite Abelian groups where such an equivalence …
+- **The canonical class and Chern character operators on Hilbert schemes of points** — Wei-Ping Li, Zhong-Yi Shi (2026), arXiv:2610.14491; score 2, cited by 1
+  - via: rec: Nahm sums, Bloch groups, volumes, mirror pairs
+  - Let $X$ be a smooth projective complex surface. We obtain explicit formulas for the Chern character operators on the Hilbert schemes of points $X^{[n]}$ in terms of Nakajima operators, determining in particular the coefficients of the terms involving the canonical class $K_X$ and its square. Consequently, the cohomology ring structure of the Hilbert scheme is determined. As an application, we give…
+- **Quantum Pick's Theorem in two dimensions** — Moris Metin Bardavid, R. Lawrence (2026), arXiv:2610.15234; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - Consider an $n$-dimensional sum of the form $S_k=\sum{q^{f({\bf z})}}$ over lattice points ${\bf z}$ which lie in $K{\mathcal P}$, the $K$ scaling of an $n$-dimensional rational polytope $\mathcal P$. We formulate a conjecture on the structure of $S_K$ considered for $K$ prime, as a power series in $h=q-1$ modulo the $K^{th}$ cyclotomic polynomial, and in particular the existence of a decompositio…
+- **Rotation fixed points of undecorated braid varieties and fusion rings of affine Lie algebras** — Yuma Mizuno (2026), arXiv:2610.02034; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - Let $G$ be a simply connected semisimple algebraic group. On the (undecorated) braid variety associated with a power of a Coxeter element, there is a finite-order autoequivalence, called the Zamolodchikov transformation, induced by cyclic rotation of words. In this paper, we show that the coarse moduli space of the fixed-point stack of this autoequivalence is isomorphic to the spectrum of the fusi…
+- **Adjoint Reidemeister torsion of 3-manifolds with torus boundary for semisimple algebraic groups** — Tsukasa Ishibashi, Yuma Mizuno (2026), arXiv:2603.00816; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - Let $M$ be a compact oriented $3$-manifold with boundary consisting of tori, and let $G$ be a semisimple algebraic group. We define the adjoint torsion function on the moduli stack of $G$-local systems on $M$ satisfying a certain regularity condition, extending the construction by Porti for $G = \mathrm{SL}_2$. When $M$ is a cusped hyperbolic manifold, we prove that the local system associated wit…
+- **Parity biases for missing and present integers in partitions** — Julia Q. D. Du, Gurinder Singh (2026), arXiv:2611.40580; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - Bhoria, Eyyunni and Santra proved that, for each positive integer $k$, the total number of distinct positive integers not exceeding the largest part and occurring fewer than $k$ times in partitions of $n$ equals the total number of parts different from $k$. We establish an overpartition analogue in which the corresponding total is twice a statistic defined by the parity of the nonoverlined parts, …
+- **Averages in Projectile Motion with Linear and Quadratic Drag** — H. Yıldırım (2026), https://www.semanticscholar.org/paper/e726369d0782b5b7292fb9edb1dba4232efdc1b5; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Ziv: A Language for Correctly Rounded Math Libraries** — Lucas Yunkyu Lee, Sungjin Hwang, Wonyeol Lee (2026), arXiv:2611.30346; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - Developing performant, correctly rounded math libraries is challenging. Such implementations often rely on extended-precision arithmetic for correct rounding and precomputed constants for performance. Existing implementation languages, however, provide limited support for (i) high-level abstractions for such arithmetic and (ii) staged computation to combine precomputation and runtime computation i…
+- **The parity of the number of missing integers in partitions** — Julia Q. D. Du, Gurinder Singh (2026), arXiv:2611.07908; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - Missing integers in partitions have been studied by many authors. A missing integer of a partition is a positive integer smaller than its largest part that does not occur as a part. We investigate parity biases for the number of missing integers in partitions and overpartitions. For every integer $c\ge2$, we prove that the coefficients $a_c(n)$ of $(-cq;q)_\infty/(-q;q)_\infty$ are eventually stri…
+- **Partition-theoretic density formulas: radial Tauberian theory and non-radial instability** — Mohammad F. Marashdeh (2026), arXiv:2610.10570; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - Ono, Schneider and Wagner found a partition-theoretic analogue of Alladi's duality formula: for many sets $S\subseteq\N$, the series $-\sum\mu_{\mathcal P}(\lambda)q^{|\lambda|}$ over partitions into distinct parts with smallest part in $S$ tends to the density of $S$ as $q\to1$. We determine when this happens. Radially, the summation kernel is a Gumbel density, and Wiener's theorem shows that for…
+- **Abelian Relations are Liouvillian** — Gabriel Fazoli, Jorge Vitório Pereira (2026), arXiv:2609.21007; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We prove that every germ of an abelian relation of a codimension-one web on a complex projective manifold is defined over a Liouvillian extension of the function field.
+- **Mellin space reflections, modularity of elliptic Gamma functions and beyond** — Yang Lei, Taotao Li (2026), arXiv:2608.24083; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We study modular transformation formulas from the viewpoint of Mellin space. The basic observation is that the functional relation between the Hurwitz zeta function and the polylogarithm can be used to organize modular transformations as reflection identities of Mellin kernels, while the accompanying polynomial anomalies arise from contour deformations. We first illustrate this mechanism for the $…
+- **A compact analytic formula for the one-loop triangle cosmological correlator** — J. Henn, Jia-Jie Mei, Qing-Lin Yang (2026), arXiv:2608.17877; score 2, cited by 9
+  - via: cites: The dilogarithm function.
+  - We derive a compact analytic formula for the one-loop triangle correlator of conformally coupled scalars in de Sitter space. The result is organised as six leading-singularity prefactors multiplying pure weight-two functions of the six energy variables. It contains forty-two dilogarithms, compared with approximately one hundred and twenty in the previously known closed-form representation, and req…
+- **${}_5F_4$ evaluations and a family of $\pi^2+\log^2$ identities** — Cetin Hakimoglu-Brown (2026), arXiv:2608.19276; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We evaluate the series $\sum_{n\ge1} z^n\big/\!\big(n^2\binom{4n}{n}\big)$, equal to $-\tfrac{z}{4}\,{}_5F_4\!\left(1,1,1,\tfrac43,\tfrac53;\tfrac54,\tfrac32,\tfrac74,2;\tfrac{27z}{256}\right)$, in closed form at an infinite family of algebraic points indexed by a rational angle $\theta=j\pi/N$. Each value equals $c\,\pi^2$ plus a universal rational quadratic form in three logarithms, with $c=-\tf…
+- **Non-unitary Haagerup-like TQFTs and RCFTs from generalized S-fold SCFTs** — K. Jeong, Huijoon Sohn (2026), arXiv:2608.11946; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - Building on earlier work by Gang, Kim, and Lee, we extend the known class of 3-dimensional non-unitary topological quantum field theories (TQFTs) and 2-dimensional non-unitary rational conformal field theories (RCFTs). The TQFTs are obtained by applying topological twist to generalized S-fold superconformal field theories (SCFTs). They are related to the RCFTs through the bulk-boundary corresponde…
+- **Polylogarithmic structure of Bragg diffraction in finite-coherence lattices** — E. Filothodoros (2026), arXiv:2606.05886; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We develop a polylogarithmic structure for Bragg diffraction based on a weighted multi-plane interference model. Within this kind of construction, the scattering amplitude is expressed as a polylogarithmic generating function. By introducing extra contributions with power-law and the usual exponential decay, it takes the form F(q)=Limeiqd-ϵ\documentclass[12pt]{minimal} \usepackage{amsmath} \usepac…
+- **Phylogenetic dynamics of MRCA ages and empirical moments of a Brownian trait** — Gilles Didier (2026), arXiv:2605.29736; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - We study the temporal dynamics of the first two empirical moments of Brownian traits on phylogenetic trees. For a fixed tree, we characterize the distributions of their empirical mean and empirical variance across all lineages extant at any given time. In particular, we show that the variance of the empirical mean and the expected empirical variance are piecewise linear between diversification eve…
+- **Discrete Laplacian Structure and Kernel Reduction of the Gap Equation in $d=4k+3$ Gross--Neveu Model at Imaginary Chemical Potential** — E. Filothodoros (2026), arXiv:2605.24615; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We observe a remarkable mathematical structure in the gap equations of the large-$N$ Gross--Neveu model at imaginary chemical potential in odd spacetime dimensions $d = 4k+3$. We show they can be written as the sum of two parts: one defined by higher-order discrete Laplacian patterns and a cut-off dependent part given by truncated asymptotic expansion of a hypergeometric function. We argue that th…
+- **Fermionic trace relations and supersymmetric indices at finite $N$** — Giorgos Eleftheriou, Zi-Ming Ji, Sameer Murthy (2026), arXiv:2605.08085; score 2, cited by 3
+  - via: cites: The dilogarithm function.
+  - We study invariants of bosonic and fermionic (Grassmann-valued) matrices under the adjoint action of $U(N)$, weighted by the fermion number. Such models naturally appear as the supersymmetric indices of supersymmetric gauge theories and are captured by $U(N)$ matrix models. We discuss two features of the fermionic models that are qualitatively different from bosonic models. Firstly, the $2N^\text{…
+- **On the generalized inverse tangent integral and Catalan's constant** — Petr Vlachopulos (2026), arXiv:2605.01830; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - In this paper, we develop new identities for the inverse tangent integral by connecting it to the dilogarithmic (polylogarithmic) structure and to a carefully designed auxiliary arctangent integral $Ti_2(a)$ with a tunable endpoint. The core idea is based on the introduction of an auxiliary integral depending on two parameters and analyzing it via a generating-function perspective. This converts t…
+- **A general class of bounded diffusion processes with applications in the biosciences.** — Karl Larsson (2026), https://www.semanticscholar.org/paper/077fd781a1f6dbfcf5f74be71950344b10150172; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - This paper develops and analyzes a unified class of bounded continuous-time diffusion processes defined by stochastic differential equations. The models share a common random component but differ in their drift specification, encompassing polynomial drift of arbitrary order as well as generalized logistic and Gompertz growth dynamics. The polynomial drift class unifies and extends several widely u…
+- **Functional Dilogarithm Identities in Quadratic Fields** — Cetin Hakimoglu-Brown (2026), arXiv:2604.24588; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We derive three- and six-term functional dilogarithm identities whose arguments lie in $\mathbb{Q}(u,\sqrt{4-3u^2})$ and $\mathbb{Q}(u,\sqrt{u(4-3u)})$. Our approach is based on an integral-to-${}_4F_3$ correspondence that converts families of cubic and sextic integrals into hypergeometric identities, providing a systematic method for constructing functional equations for the dilogarithm over quad…
+- **Proofs for Andrews'Conjectures 5 and 6 on $v_1(q)$** — M. el Bachraoui (2026), arXiv:2604.08013; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - Folsom, Males, Rolen, and Storzer recently proved Andrews'Conjecture~4 for the coefficients of \[ v_1(q)=\sum_{n\ge 0}\frac{q^{n(n+1)/2}}{(-q^2;q^2)_n}=\sum_{n\ge 0}V_1(n)q^n. \] They also proved a refined density-one version of Andrews'Conjecture~3. In this paper we prove Andrews'Conjectures~5 and~6. Our proof relies on an investigation of the simple zeros of the trigonometric factor in the Folso…
+- **Critical dimensions and small cycle dominance from all-orders asymptotics of d-matrix theory** — Yang Lei, S. Ramgoolam (2026), arXiv:2603.29610; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - Supersymmetric sectors of N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document} = 4 super-Yang-Mills theory motivate the study of the partition function for the counting of gauge-invariant func…
+- **Recursion formula for the volumes of moduli spaces of compact hyperbolic surfaces with cone points** — Hao-Yang Jiang, Li-Xing Liu (2026), arXiv:2603.11785; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - Let $V_{g,m,n}(\overrightarrow L,\overrightarrow \theta)$ be the Weil-Petersson volume of the moduli space of hyperbolic surfaces of genus g with m geodesic boundary components of length $\overrightarrow L=(\ell_1,...,\ell_m)$ and $n$ cone points of angle $\overrightarrow \theta=(\theta_1,...\theta_n)$. By using the generalized McShane's identities, we show that $V_{g,m,n}(\overrightarrow L,\overr…
+- **A Recursion Backbone for Circular and Elliptic Clausen Hierarchies** — Ken Nagai (2026), arXiv:2603.06701; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We introduce an elliptic extension of Clausen-type functions based on a unified recursive framework. Starting from the polylogarithmic master function, we construct a pair of circular functions whose real and imaginary parts correspond to the classical Clausen-type structures. Replacing the trigonometric seed with a Jacobi theta function yields an elliptic deformation that preserves the same recur…
+- **Self-duality of massless scalar three-point amplitudes** — O. Schnetz (2026), arXiv:2602.21057; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We prove that off-shell massless scalar three-point Feynman integrals are self-dual under Fourier transformation. This implies that a momentum space integral can be expressed as the position space integral of the same Feynman graph with transformed edge-weights (not the dual graph) if external vertices are labeled accordingly. In particular, any off-shell massless scalar three-point Feynman integr…
+- **Machine learning modularity** — Yi-Hao Fan, Vishnu Jejjala, Lei Yang (2026), arXiv:2601.01779; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - Based on a transformer based sequence-to-sequence architecture combined with a dynamic batching algorithm, this work introduces a machine learning framework for automatically simplifying complex expressions involving multiple elliptic Gamma functions, including the $q$-$\theta$ function and the elliptic Gamma function. The model learns to apply algebraic identities, particularly the SL$(2,\mathbb{…
+- **A new method for simultaneous measurement of droplet or particle surface area and velocity** — L. Milton-McGurk, Shao-Hui Cheng, D. Farina, Hak-Kim Chan (2026), https://www.semanticscholar.org/paper/7353be70cf080b47df29b23c4db240ba03f9b986; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+- **Improved asymptotics for moments of reciprocal sums for partitions into distinct parts** — Kathrin Bringmann, Byungchan Kim, Eunmi Kim (2026), https://www.semanticscholar.org/paper/9767aca57443310b99635598b6d0d08c379d751e; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **A New Product Formula for $$(z;q)_\infty $$, with Applications to Asymptotics** — Arash Arabi Ardehali, H. Rosengren (2026), arXiv:2602.11329; score 2, cited by 1
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  -                    <jats:p>                     We express the                     <jats:italic>q</jats:italic>                     -Pochhammer symbol                     <jats:inline-formula>                       <jats:alternatives>                         <jats:tex-math>$$(z;q)_\infty $$</jats:tex-math>                         <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">           …
+- **A relation between the Baseilhac-Benedetti and the Bonahon-Liu-Wong-Yang invariants** — Stavros Garoufalidis, Tao Yu (2026), arXiv:2601.03554; score 2, cited by 2
+  - via: cites: The Habiro ring of a number field
+  - Baseilhac-Benedetti, following ideas of Kashaev, introduced invariants of pseudo-Anosov homeomorphisms of punctured hyperbolic surfaces that depend on a complex root of unity of odd order. Around the same time, Bonahon-Liu introduced another set of invariants of pseudo-Anosov homeomorphisms at roots of unity. A little later, Dimofte and the first author introduced invariants of cusped hyperbolic 3…
+- **The Gorsky-Oblomkov-Rasmussen conjecture over $\mathbb{Q}$** — Qiu-Yu Ren, Hong-Jian Yang (2026), arXiv:2611.10885; score 2, cited by 0
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - We prove a generation theorem for the homology of certain Koszul complexes which naturally arise as the $E^1$ pages of the stable Rasmussen spectral sequence of torus links. Combining this theorem with recent work of Ballinger, Gorsky, Hogancamp, and Wang, we compute the stable Khovanov-Rozansky $\mathfrak{gl}_N$ homology of torus links and determine its Poincar\'e series, resolving conjectures of…
+- **Fishburn Numbers Count Homogeneous Games** — Marnix Joris (2026), arXiv:2611.28133; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We prove a new combinatorial interpretation for Fishburn numbers, in that they count the number of homogeneous games; specifically homogeneous games without dummy players, which we show extends to homogeneous games via the partial sums of Fishburn numbers. In doing so, we settle two conjectures commented in the OEIS A189359 entry, and finish off by providing some immediate consequences on homogene…
+- **Signed counting of partition matrices** — Shane Chern, Shishuo Fu (2026), https://www.semanticscholar.org/paper/ec282265d8ef7fb48f6cb304d87132ac4f5f414a; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **The species of interval orders** — Anders Claesson (2026), arXiv:2608.22125; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We show that, in the ring of virtual species, \[ \mathcal{I}=\sum_{m\geq 0}(-1)^m\prod_{i=1}^{m}\bigl((E^{-1})^i-1\bigr), \] where $\mathcal{I}$ is the species of interval orders and $E^{-1}$ is the multiplicative inverse of the species $E$ of sets. The right-hand side is the virtual species of signed ballot matrices introduced by Claesson and Hannah. They showed that its signed cardinality counts…
+- **Eulerian-type polynomials over matchings and matching permutations** — Shi-Mei Ma, S. Kitaev, Jean Yeh, Yeong-Nan Yeh (2026), arXiv:2601.20665; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Claesson and Linusson [Proc. Am. Math. Soc., 139 (2011), 435-449] observed that there are n! matchings on [2n] with no left-nestings. Inspired by this result, this paper is devoted to exploring a deeper connection between matchings and permutations. We first discover that a quadruple statistic over matchings corresponds to the well known quadruple statistic (exc,drop,fix,cyc) over permutations, wh…
+- **Rank Inequalities for Odd Strongly Unimodal Sequences** — Wen-Xia Qu, Wenston J. T. Zang (2026), arXiv:2612.08996; score 2, cited by 0
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  - In this paper, we study rank inequalities for odd strongly unimodal sequences. We first give a new combinatorial interpretation of the number $ou^*(m,n)$ of odd strongly unimodal sequences of weight $n$ and rank $m$. Based on this interpretation, we refine a monotonicity result of Zhou by establishing the inequalities $ou^*(m+1,n+1)\leq ou^*(m,n)$ and, for $m\geq 1$, $ou^*(m,n)\leq ou^*(m-1,n+1)$,…
+- **Conguences for Odd Unimodal Sequences and a Problem of Bringmann And Lovejoy** — Koustav Banerjee, Manosij G. Dastidar (2026), arXiv:2610.20135; score 2, cited by 0
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  - In this paper, we give a family of the arithmetic progressions in which the numbers of odd unimodal and odd strongly unimodal sequences are divisible by 2 and by 4. In particular, we answer a question of Bringmann and Lovejoy on the existence of such arithmetic progressions for odd strongly unimodal sequences modulo 4.
+- **Using Transformers to Generate 3-Manifold Triangulations** — Daniel Bruwel, Keeley Hoek, Ashvni Narayanan, J. Spreer (2026), arXiv:2611.07514; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Using dehydration signatures as an encoding, we train GPT-2-style transformers to generate triangulations of 3-dimensional manifolds. Our main runs each use approximately 3 exaFLOPs, spanning a 200 million parameter model trained on 60 million sphere triangulations to an 11 million parameter model trained on 1.1 billion sphere triangulations. The optimal model has 10 blocks, width 640 and generate…
+- **Integral face-edge duality for knot triangulations** — Sai Kambampati (2026), arXiv:2610.04103; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - For an ordered ideal triangulation of a knot exterior in $S^3$, we give a cochain construction relating its face matrix $C$ to its preferred-longitude gluing matrices $A,B$. The obstruction to uniqueness is the first cohomology of the ideal compactification. Its vanishing yields nullity doubling and the FAMED matrix identity, including a constrained formulation for singular face matrices. A separa…
+- **Adjoint Reidemeister torsion from hyperbolic gluing equations** — Shuang Ming, Bao-Jun Wu (2026), arXiv:2609.29299; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Motivated by the study of asymptotics of quantum invariants, Dimofte and Garoufalidis introduced a power series associated to a suitable ideal triangulation of a cusped hyperbolic $3$-manifold. They proved that its constant term can be written in terms of Neumann-Zagier data and the complex shape parameters of ideal tetrahedra, and conjectured that it equals the adjoint twisted Reidemeister torsio…
+- **Finiteness of closed arithmetic hyperbolic surface bundles** — Tamunonye Cheetham-West, Ho-Min Lee, N. Miller (2026), arXiv:2609.28188; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - For each $g\ge 2$, we show that there are finitely many cyclic commensurability classes of closed, fibered arithmetic hyperbolic $3$-manifolds with genus $g$ fiber. More generally, we show that there are only finitely many conjugacy classes of admissible surface subgroups of PSL$_2(\mathbb{C})$ whose image is contained in the fundamental group of some arithmetic hyperbolic $3$-manifold. We also gi…
+- **Chern-Simons invariants and volumes of representations in Nil, Sol, and Euclidean geometries** — Taiju Suzuki (2026), arXiv:2609.21266; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper, we realize volumes of representations as real-valued Chern-Simons invariants in Nil, Sol, and Euclidean geometries. To this end, we formulate a Chern-Simons invariant of a pair of connections on a principal bundle that need not be trivial. For a connected closed oriented 3-manifold $M$ and a representation $\rho\colon\pi_1(M)\to G$ into the identity component $G$ of the isometry gro…
+- **On the length conjecture for twist knots** — Samuel Panitch, Mauricio Romo (2026), arXiv:2609.02706; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Using the newly developed $3$d quantum trace map, we compile more evidence for the length conjecture, a refinement of the all-order volume conjecture that incorporates insertions of additional links in the skein module of the knot complement. In particular, we prove that the length conjecture holds up to first order for an infinite family of twist knots. Along the way, we form a conjecture that th…
+- **One-cusped Dehn fillings of the sisters of the Whitehead and $6^2_2$ link complements** — Priyadip Mondal (2026), arXiv:2607.08764; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this article, we investigate the arithmeticity of the one-cusped Dehn fillings of the $(-2,3,8)$-pretzel link complement and of the Berge manifold, which respectively are the sisters of the Whitehead and $6^2_2$ link complements. We show that for each such one-cusped hyperbolic Dehn filling, the cusp field, the trace field and the invariant trace field coincide. Moreover, we establish that no o…
+- **Volumes of ideal hyperbolic drums** — Eric B. Chesebro, Justin Lanier, Emma N. McQuire, James Morgan (2026), arXiv:2602.22389; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Milnor computed the volumes of ideal hyperbolic prisms as part of an effort to construct 3-manifolds whose volumes are finite rational sums of the Lobachevsky function evaluated at rational multiples of pi. Motivated by these results and with an eye to related applications, we prove a volume formula for arbitrary ideal hyperbolic antiprisms, also called drums.
+- **Linear volume bounds for drilling and filling** — Gabriele Viaggi (2026), arXiv:2602.10676; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  -   We prove uniform linear bounds on the volume variation under drilling and filling operations on finite volume hyperbolic 3-manifolds.
+- **Lagrangian slice disks with symplectomorphic exteriors** — J. Breen (2026), arXiv:2601.02524; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  -   By modifying a construction of Abe and Tange, we exhibit arbitrarily large families of Lagrangian slice disks with Weinstein deformation equivalent exteriors. This answers a Lagrangian version of a question of Hitt and Sumners. We raise other open questions related to Lagrangian slice disks and their exteriors.
+- **The Newtonian kernel at the intersection of two discs** — Andrés Miniguano-Trujillo (2025), arXiv:2512.17734; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - We present an exact, closed-form expression for the Newtonian potential of the characteristic function associated with two overlapping discs in the plane. This setting naturally arises when discretising nonlocal interaction terms present in models of phase separation, aggregation dynamics, and quantum systems. We characterise the convolution integral as a piecewise function on the distance between…
+- **Analytic results for one-loop integrals in dimensional regularisation** — C. Duhr, Paul Mork (2025), arXiv:2512.14363; score 2, cited by 3
+  - via: cites: The dilogarithm function.
+  - We present a method to obtain analytic results in terms of multiple polylogarithms for one-loop triangle, box and pentagon integrals depending on an arbitrary number of scales and to any desired order in the Laurent expansion in the dimensional regulator ε. Our method leverages the fact that for ε = 0 one-loop integrals compute volumes of simplices in hyperbolic spaces, which can always be evaluat…
+- **Pancake-Like Series for Polylogarithmic Constants Involving Harmonic Numbers** — Y. Saouter (2025), https://www.semanticscholar.org/paper/764e1b2cfcf19eb2aebe06f4ced99a04190d9819; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - Summary In this article, new series for polylogarithmic constants of degree 2 are derived. These series involve harmonic numbers in their general terms. They were obtained by the evaluation of a new type of integrals involving so-called pancake functions.
+- **The Linear Reliability Channel** — Alexander Mariona, K. Duffy, M. Médard (2025), arXiv:2509.08079; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - We introduce and analyze a discrete soft-decision channel called the linear reliability channel (LRC) in which the soft information is the rank-ordering of the received symbol reliabilities. We prove that the LRC is an appropriate approximation to a general class of binary-input, continuous-output channels when the noise variance is high. The central feature of the LRC is that its combinatorial na…
+- **Explorations of universality in the entropy and Hawking radiation of non-extremal Kerr AdS4 Black Holes** — J. Nian, L. A. Pando Zayas, Wen-Ni Zheng (2025), arXiv:2508.05322; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - We comprehensively discuss various microscopic approaches to the Bekenstein-Hawking entropy for rotating, electrically charged, asymptotically AdS4non-extremal black holes in gauged supergravity. We apply the covariant phase space formalism to the near-horizon region to obtain a Cardy-formula-based microscopic explanation for the entropy, consistent with the Kerr/CFT correspondence. From the dual …
+- **Pricing energy spread options with variance gamma-driven Ornstein-Uhlenbeck dynamics** — Tim Leung, Kevin Lu (2025), arXiv:2507.11480; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We consider the pricing of energy spread options for spot prices following an exponential Ornstein-Uhlenbeck process driven by a sum of independent multivariate variance gamma processes, which gives rise to mean-reverting, infinite activity price dynamics. Within this class of driving processes, the Esscher transform is used to obtain an equivalent martingale measure with a focus on the weak varia…
+- **Accessibility of a dilogarithm identity related to hyperbolic functions** — F. M. B. Lima (2025), https://www.semanticscholar.org/paper/eaa7d5cb1c160b40e7dadfbb710569252f9a191f; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - In some recent works, Campbell and Stewart, working independently and using different techniques, have found distinct proofs for a two-term dilogarithm identity involving $ \mathrm {Li}_2\left (\sqrt {2} -1\right ) +\mathrm {Li}_2\left (1 -1/\sqrt {2}\right ) $ Li2(2−1)+Li2(1−1/2), which was derived by this author in 2012 from an integral of the hyperbolic tangent function. In particular, the corr…
+- **Mordell-Tornheim zeta functions and functional equations for Herglotz-Zagier type functions** — Atul Dixit, Sumukha Sathyanarayana, N. Sharan (2025), https://www.semanticscholar.org/paper/ab19d965a8d68add56f9a96c6e77d1e99a57b5bf; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+- **Analytic Dilogarithm Identities** — Cetin Hakimoglu-Brown (2025), arXiv:2506.10206; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - We introduce dilogarithm identities through a beta integral-based technique that we apply to provide analytic proofs of previously conjectured dilogarithm relations, solving open problems given by both Bytsko and Campbell, and that we further apply to construct and prove new ladder relations with quartic and sextic bases. We also apply our method to introduce and prove two-term $\operatorname{Li}_…
+- **Nonlinear thermal and thermoelectric transport from quantum geometry** — Yuan Fang, Shouvik Sur, Yong-Long Xie, Q. Si (2025), arXiv:2505.16999; score 2, cited by 5
+  - via: cites: The dilogarithm function.
+  - Quantum geometry may enable the development of quantum phases ranging from superconductivity to correlated topological states. One powerful probe of quantum geometry is the nonlinear Hall response which detects Berry curvature dipole in systems with time-reversal invariance and broken inversion symmetry. With broken time-reversal symmetry, this response is also associated with quantum metric dipol…
+- **Intersections of Random Chords of a Circle** — Cynthia Bortolotto, Victor Souza (2025), arXiv:2504.12866; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - Abstract Where are the intersection points of diagonals of a regular n-gon located? What is the distribution of the intersection point of two random chords of a circle? We investigate these and related new questions in geometric probability, extend a largely forgotten result of Karamata, and elucidate its connection to the Bertrand paradox.
+- **The Brjuno and Wilton functions** — Claire Burrin, S. Lee, S. Marmi (2025), arXiv:2503.08206; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - The Brjuno and Wilton functions bear a striking resemblance, despite their very different origins; while the Brjuno function B(x)$B(x)$ is a fundamental tool in one‐dimensional holomorphic dynamics, the Wilton function W(x)$W(x)$ stems from the study of divisor sums and self‐correlation functions in analytic number theory. We show that these perspectives are unified by the semi‐Brjuno function B0(…
+- **Notes on certain binomial harmonic sums of Sun’s type** — Ya-Jun Zhou (2025), arXiv:2503.05599; score 2, cited by 8
+  - via: cites: The dilogarithm function.
+  - We prove and generalize some recent conjectures of Z.-W. Sun on infinite series whose summands involve products of harmonic numbers and several binomial coefficients. We evaluate various classes of infinite sums in closed form by interpreting them as automorphic objects on the moduli spaces for Legendre curves $Y^{ g+1}=(1-X)^{ g}X(1-t X)$ of positive genera $ g\in\{1,2,3,5\}$.
+- **On the mean-field antiferromagnetic gap for the half-filled 2D Hubbard model at zero temperature** — E. Langmann, J. Lenells (2025), arXiv:2501.18141; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - We consider the antiferromagnetic gap for the half-filled two-dimensional (2D) Hubbard model (on a square lattice) at zero temperature in Hartree–Fock theory. It was conjectured by Hirsch in 1985 that this gap, Δ\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength…
+- **Distribution of alternating sums of parts in partitions** — William Craig, Run-Qiao Li (2025), arXiv:2501.17065; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - Recently, many authors have investigated how various partition statistics distribute as the size of the partition grows. In this work, we look at a particular statistic arising from the recent rejuvenation of MacMahon’s partition analysis. More specifically, we compute all the moments of the alternating sum statistic for partitions. We prove these results using the Circle Method. We also propose a…
+- **Distribution of hooks in self-conjugate partitions** — William Craig, Ken Ono, Ajit Singh (2025), https://www.semanticscholar.org/paper/cdc5996c45d6eb8825254c26a8cee1b1325c24e1; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+- **Residue sums for superconformal indices** — Sam van Leuven, Kayleigh Mathieson, Pratik Roy (2025), arXiv:2511.10732; score 2, cited by 4
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - We study superconformal indices of four-dimensional SU (N) gauge theories with N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document} = 1, 2, 4 supersymmetry. The usual representation of a gauge…
+- **Fixed points of DT transformations, cluster exponents and degrees of Weyl groups** — A. de Saint Germain, Jiang-Hua Lu (2025), arXiv:2503.11391; score 2, cited by 3
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou
+  - Inspired by a recent work of Y. Mizuno, we show that the DT transformations on a cluster ensemble of finite type admit unique totally positive fixed points, and that the exponents of the linearizations of the DT transformations at the fixed points are precisely the degrees of the Weyl group of the corresponding finite root system.
+- **A q-analogue of Mirzakhani's recursion for Weil-Petersson volumes** — N. Do, Paul T. Norbury (2025), arXiv:2510.12431; score 2, cited by 4
+  - via: cites: The Habiro ring of a number field
+  - We define q-analogues of Mirzakhani's recursion for Weil-Petersson volumes and the Stanford-Witten recursion for super Weil-Petersson volumes. Okuyama recently introduced a q-deformation of the Gaussian Hermitian matrix model which produces quasi-polynomials that recover the Weil-Petersson volumes via a rescaled q to 1 limit. The q-deformations of the Weil-Petersson volumes produced here agree wit…
+- **Signed counting of partition matrices** — Shane Chern, Shi-Shuo Fu (2025), arXiv:2508.21318; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We prove that the signed counting (with respect to the parity of the ``$\operatorname{inv}$''statistic) of partition matrices equals the cardinality of a subclass of inversion sequences. In the course of establishing this result, we introduce an interesting class of partition matrices called improper partition matrices. We further show that a subset of improper partition matrices is equinumerous w…
+- **Modified ascent sequences avoiding a pattern of length 4** — Zhicong Lin, Yongchun Zang, Dapao Zhou (2025), https://www.semanticscholar.org/paper/c74dae342b9a20c529eb45dec29f5199196b4f49; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Abstract Modified ascent sequences, initially defined as the bijective images of ascent sequences under a certain hat map, have also been characterized as Cayley permutations where each entry is a leftmost copy if and only if it is an ascent top. These sequences play a significant role in the study of Fishburn structures. In this paper, we investigate (primitive) modified ascent sequences avoiding…
+- **Quivers and BPS States in 3d and 4d** — P. Kucharski, Pietro Longhi, D. Noshchenko, Sunghyuk Park (2025), arXiv:2508.09729; score 2, cited by 3
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We propose a symmetrization relation between BPS quivers encoding 4d N=2\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\mathcal {N}=2$$\end{document} theories and symmetric quivers associated to 3d N=2\documentclass[1…
+- **Surgery and statistics in 3D gravity** — J. de Boer, Joshua Kames-King, Boris Post (2025), arXiv:2506.04151; score 2, cited by 10
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We extend the correspondence between universal statistical features of large-c 2d CFTs and surgery methods in pure AdS3 quantum gravity. In particular, we introduce a method that we call RMT surgery, which relates a large class of off-shell partition functions in 3D gravity to the spectral statistics of general CFT observables. We apply this method to construct and compute an off-shell Euclidean w…
+- **On geometric bases for A-polynomials II: su3\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\mathfrak {su}_3$$\end{doc** — D. Galakhov, A. Morozov (2025), arXiv:2505.20260; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We continue the study of quantum A-polynomials – equations for knot polynomials with respect to their coloring (representation-dependence) – as the relations between different links, obtained by hanging additional “simple” components on the original knot. Depending on the choice of this “decoration”, the knot polynomial is either multiplied by a number or decomposes into a sum over “surrounding” r…
+- **On Geometric triangulations of double twist knots** — Dionne Ibarra, Daniel V. Mathews, Jessica S. Purcell (2025), arXiv:2504.09901; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper we construct two different explicit triangulations of the family of double twist knots $K(p,q)$ using methods of triangulating Dehn fillings, with layered solid tori and their double covers. One construction yields the canonical triangulation, and one yields a triangulation that we conjecture is minimal. We prove that both are geometric, meaning they are built of positively oriented …
+- **Knots not detected by any trace** — Kenneth L. Baker, M. Kegel, Kimihiko Motegi (2025), arXiv:2503.14172; score 2, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The first and last named authors have demonstrated the existence of knots for which every integral slope is non-characterizing. In this short note, we extend this result in two ways. There exists a knot that shares for every integer n the same n-trace with infinitely many mutually distinct knots. Moreover, every knot is concordant to a knot that is not detected by any of its traces.
+- **Hypergeometric series, lemniscate functions, q-extensions and Jacobi elliptic functions** — M. Cantarini (2024), https://www.semanticscholar.org/paper/de4cc977555bf30cf0e994bd283b530a484ef957; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - In this paper, we provide a solution to an open problem posed by Campbell and Chu [12] concerning the explicit evaluation of a constant known as the 'lemniscate-like constant.' We demonstrate that by utilizing tools related to the primary Jacobi elliptic functions, we can derive a closed-form expression in terms of q-generalizations of Zeta and Polylogarithm functions and well-known mathematical c…
+- **Overpartitions with Separated Overlined Parts and Non-overlined Parts** — Y.-H. Chen, T. Y. He, Y. Hu, Y.-X. Xie (2024), arXiv:2412.16941; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+  - Recently, Andrews considered the partitions with parts separated by parity, in which parts of a given parity are all smaller than those of the other parity. Inspired from the partitions with parts separated by parity, we investigate the overpartitions with separated overlined parts and non-overlined parts, in which the sizes of overlined parts (resp. non-overlined parts) are greater than or equal …
+- **The 3d-index of the 3d-skein module via the quantum trace map** — Stavros Garoufalidis, Tao Yu (2024), arXiv:2406.04918; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity
+  - We define a map from the skein module of a cusped hyperbolic 3-manifold to the ring of Laurent series in one variable with integer coefficients that satisfies two properties: its evaluation at peripheral curves coincides with the Dimofte--Gaiotto--Gukov 3d-index, and it factors through the 3d-quantum trace map associated to a suitable ideal triangulation of the manifold. The map fulfills a supersy…
+- **Verlinde rings and cluster algebras arising from quantum affine algebras** — Chul-hee Lee, Jian-Rong Li, E. Park (2024), arXiv:2412.14601; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We formulate a positivity conjecture relating the Verlinde ring associated with an untwisted affine Lie algebra at a positive integer level and a subcategory of finite-dimensional representations over the corresponding quantum affine algebra with a cluster algebra structure. Specifically, we consider a ring homomorphism from the Grothendieck ring of this representation category to the Verlinde rin…
+- **Angular integrals with three denominators via IBP, mass reduction, dimensional shift, and differential equations** — Juliane Haug, F. Wunder (2024), arXiv:2410.18177; score 2, cited by 8
+  - via: cites: The dilogarithm function.
+  - Angular integrals arise in a wide range of perturbative quantum field theory calculations. In this work we investigate angular integrals with three denominators in d = 4 – 2ε dimensions. We derive integration-by-parts relations for this class of integrals, leading to explicit recursion relations and a reduction to a small set of master integrals. Using a differential equation approach we establish…
+- **About the Hardy-Ramanujan partition function asymptotics** — S. Starr (2024), arXiv:2408.08269; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - The Hardy-Ramanujan partition function asymptotics is a famous result in the asymptotics of combinatorial sequences. It was originally derived using complex analysis and number-theoretic ideas by Hardy and Ramanujan. It was later re-derived by Paul Erd\H{o}s using real analytic methods. Later still, D.J.~Newman used just the usual Hayman saddle-point approach, ubiquitous in asymptotic analysis. Fr…
+- **An exact family of bivariate polynomials and variants of Chinburg’s Conjectures** — M. Bertin, Mahya Mehrabdollahei (2024), arXiv:2407.20634; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - This article provides partial solutions to Chinburg’s conjectures by studying a sequence of multivariate polynomials. These conjectures assert that for every odd quadratic Dirichlet character of conductor f, χ-f=-f.\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlen…
+- **All Planar Two-Loop Amplitudes in Maximally Supersymmetric Yang-Mills Theory.** — Anne Spiering, Matthias Wilhelm, Chi Zhang (2024), arXiv:2406.15549; score 2, cited by 11
+  - via: cites: The dilogarithm function.
+  - We calculate the general planar dual-conformally invariant double-pentagon and pentabox integrals in four dimensions. Concretely, we derive onefold integral representations for these elliptic integrals over polylogarithms of weight three. These integral representations allow us to determine the respective symbols using consistency conditions alone. Together with the previously calculated double-bo…
+- **On extremal problems associated with random chords on a circle** — Cynthia Bortolotto, João P. G. Ramos (2024), arXiv:2406.06771; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - Inspired by the work of Karamata, we consider an extremization problem associated with the probability of intersecting two random chords inside a circle of radius r,r∈(0,1]$r, \, r \in (0,1]$ , where the endpoints of the chords are drawn according to a given probability distribution on S1$\mathbb {S}^1$ . We show that, for r=1$r=1$ , the problem is degenerated in the sense that any continuous meas…
+- **Octahedral coordinates from the Wirtinger presentation** — Calvin McPhail-Snyder (2024), arXiv:2404.19155; score 2, cited by 5
+  - via: cites: The dilogarithm function.
+  - Let ρ\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\rho $$\end{document} be a representation of a knot group (or more generally, the fundamental group of a tangle complement) into SL2(C)\documentclass[12pt]{minimal} …
+- **About the Moments of the Generalized Ulam Problem** — Samen Hossein, Shannon Starr (2024), arXiv:2404.05860; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - Given $\pi \in S_n$, let $Z_{n,k}(\pi)=\sum_{1\leq i_1<\dots<i_k\leq n} \mathbf{1}(\{ \pi_{i_1}<\dots<\pi_{i_k}\}$ denote the number of increasing subsequences of length $k$. Consider the"generalized Ulam problem,"studying the distribution of $Z_{n,k}$ for general $k$ and $n$. For the 2nd moment, Ross Pinsky initiated a combinatorial study by considering a pair of subsequences $i^{(r)}_1<\dots<i^{…
+- **Loops in de Sitter space** — S. Cacciatori, H. Epstein, U. Moschella (2024), arXiv:2403.13145; score 2, cited by 21
+  - via: cites: The dilogarithm function.
+  - We discuss general one and two-loops banana diagrams with arbitrary masses on the de Sitter spacetime by using direct methods of dS quantum field theory in the dimensional regularization approach. In the one-loop case we also compute the effective potential for an O(N) model in d = 4 dimension as an explicit function of the cosmological constant Λ, both exactly and perturbatively up to order Λ. Fo…
+- **Mahler measure of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"><mml:msub><mml:mi>P</mml:mi> <mml:mi>d</mml:mi> </mml:msub></mml:math> polynomials** — Mahya Mehrabdollahei (2024), https://www.semanticscholar.org/paper/84cf1999aa0aebabe73a5310bb79c4eaab487be1; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+- **The dynamics of casual groups can keep free-riders at bay.** — J. Fontanari, Mauro Santos (2024), arXiv:2401.15759; score 2, cited by 8
+  - via: cites: The dilogarithm function.
+  - Understanding the conditions for maintaining cooperation in groups of unrelated individuals despite the presence of non-cooperative members is a major research topic in contemporary biological, sociological, and economic theory. The N-person snowdrift game models the type of social dilemma where cooperative actions are costly, but there is a reward for performing them. We study this game in a scen…
+- **Two formulas for certain double and multiple polylogarithms in two variables** — M. Kaneko, Hirofumi Tsumura (2024), arXiv:2401.03213; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We give a weighted sum formula for the double polylogarithm in two variables, from which we can recover the classical weighted sum formulas for double zeta values, double $T$-values, and some double $L$-values. Also presented is a connection-type formula for a two-variable multiple polylogarithm, which specializes to previously known single-variable formulas. This identity can also be regarded as …
+- **A fractal model for characterizing multi-scaling particle diffusion behaviors in alkali-activated materials system** — Sheng-Jie Yan, Yingjie Liang (2024), https://www.semanticscholar.org/paper/b39f94502092678d848e3395188dda6dbf144c3d; score 2, cited by 23
+  - via: cites: The dilogarithm function.
+- **A remarkable basic hypergeometric identity** — C. Krattenthaler, W. Zudilin (2024), arXiv:2406.02954; score 2, cited by 1
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - We give a closed form for quotients of truncated basic hypergeometric series where the base q is evaluated at roots of unity.
+- **The Schwarzian from gauge theories** — A. Cabo-Bizet (2024), arXiv:2404.01540; score 2, cited by 2
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - The continuum of holographic dual gravitational charges is recovered out of the discrete spectrum of U(N) N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document} = 4 SYM on ℝ × S3. In such a limi…
+- **Canonical Construction of Invariant Differential Operators: A Review** — V. Dobrev (2024), https://www.semanticscholar.org/paper/134846580174d8ec11e4a83f90f994957c780f89; score 2, cited by 1
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - In the present paper, we review the progress of the project of the classification and construction of invariant differential operators for non-compact, semisimple Lie groups. Our starting point is the class of algebras which we called earlier ‘conformal Lie algebras’ (CLA), which have very similar properties to the conformal algebras of Minkowski space-time, though our aim is to go beyond this cla…
+- **Modularity of Taylor coefficients of non-holomorphic Jacobi forms arising from partitions** — Seokho Jin, Sihun Jo (2024), https://www.semanticscholar.org/paper/cc2c928ce44c9411d5788e38f1a257df3fdc4161; score 2, cited by 0
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+- **Connecting essential triangulations II: via 2-3 moves only** — Tejas Kalelkar, S. Schleimer, Henry Segerman (2024), arXiv:2407.16509; score 2, cited by 2
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - In previous work we showed that for a manifold $M$, whose universal cover has infinitely many boundary components, the set of essential ideal triangulations of $M$ is connected via 2-3, 3-2, 0-2, and 2-0 moves. Here we show that this set is also connected via 2-3 and 3-2 moves alone, if we ignore those triangulations for which no 2-3 move preserves essentiality. If we also allow V-moves and their …
+- **Pullback of symplectic forms to the space of circle patterns** — Wai-Yeung Lam (2024), arXiv:2404.17458; score 2, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We consider circle patterns on surfaces with complex projective structures. We investigate two symplectic forms pulled back to the deformation space of circle patterns. The first one is Goldman's symplectic form on the space of complex projective structures on closed surfaces. The other is the Weil-Petersson symplectic form on the Teichm\"uller space of punctured surfaces. We show that their pullb…
+- **A quantum trace map for 3-manifolds** — Stavros Garoufalidis, Tao Yu (2024), arXiv:2403.12424; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We define a quantum trace map from the skein module of a 3-manifold with torus boundary components to a module (left and right quotient of a quantum torus) constructed from an ideal triangulation. Our map is a 3-dimensional version of the well-known quantum trace map on surfaces introduced by Bonahon and Wong and further developed by L\^e.
+- **On a volume invariant of 3-manifolds** — M. Kegel, Arunima Ray, J. Spreer, Em K. Thompson (2024), arXiv:2402.04839; score 2, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This paper investigates a real-valued topological invariant of 3-manifolds called topological volume. For a given 3-manifold M it is defined as the smallest volume of the complement of a (possibly empty) hyperbolic link in M. Various refinements of this invariant are given, asymptotically tight upper and lower bounds are determined, and all non-hyperbolic closed 3-manifolds with topological volume…
+- **3d gravity from Virasoro TQFT: Holography, wormholes and knots** — Scott Collier, L. Eberhardt, Mengyang Zhang (2024), arXiv:2401.13900; score 2, cited by 41
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We further develop the description of three-dimensional quantum gravity with negative cosmological constant in terms of Virasoro TQFT formulated in our previous paper [SciPost Phys. 15, 151 (2023)]. We compare the partition functions computed in the Virasoro TQFT formalism to the semiclassical evaluation of Euclidean gravity partition functions. This matching is highly non-trivial, but can be chec…
+- **Complexity of equal 0-surgeries** — Tetsuya Abe, M. Kegel, Nicolas Weiss (2024), arXiv:2401.06015; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We say that two knots are friends if they share the same 0-surgery. Two friends with different sliceness status would provide a counterexample to the 4-dimensional smooth Poincar\'e conjecture. Here we create a census of all friends with small crossing numbers c and tetrahedral complexities t, and compute their smooth 4-genera. In particular, we compute the minimum of c(K)+c(K') and of t(K)+t(K') …
+- **The (twisted/ L2$L^2$ )‐Alexander polynomial of ideally triangulated 3‐manifolds** — Stavros Garoufalidis, Seokbeom Yoon (2024), arXiv:2401.01536; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We establish a connection between the Alexander polynomial of a knot and its twisted and L2$L^2$ ‐versions with the triangulations that appear in the three‐dimensional hyperbolic geometry. Specifically, we introduce twisted Neumann–Zagier matrices of ordered ideal triangulations and use them to provide formulas for the Alexander polynomial and its variants, the twisted Alexander polynomial and the…
+- **On the Constant Terms of Certain Laurent Series** — Barry Brent (2023), https://www.semanticscholar.org/paper/eeb52cbcc3ca15fb40f0b358f6968264a8fb12c6; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+  - We study the divisibility properties of the constant terms of certain meromorphic modular forms for Hecke groups and relate those properties to several O.E.I.S. sequences and several other sequences, the members of which appear in congruences of Ramanujan. At the end of the article, we construct from elementary arithmetic functions some meromorphic but not necessarily modular functions and study t…
+- **On the A 2 Andrews–Schilling–Warnaar identities** — S. Kanade (2023), https://www.semanticscholar.org/paper/ddffa47b7eb8b0f45a7c1b5a6a756b61c6810507; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+- **The giant graviton expansion in $AdS_5 \times S^5$** — Giorgos Eleftheriou, Sameer Murthy, M. Rosselló (2023), arXiv:2312.14921; score 2, cited by 5
+  - via: cites: The dilogarithm function.
+  - The superconformal index of \frac1212-BPS states of \mathcal{N}=4𝒩=4U(N)U(N) super Yang-Mills theory has a known infinite qq-series expression with successive terms suppressed by q^NqN. We derive a holographic bulk interpretation of this series by evaluating the corresponding functional integral in the dual AdS_5 × S^55×S5. The integral localizes to a product of small fluctuations of the vacuum an…
+- **The conformal manifold of S-folds in string theory** — Nikolay Bobev, F. F. Gautason, J. van Muiden (2023), arXiv:2312.13370; score 2, cited by 13
+  - via: cites: The dilogarithm function.
+  - We continue the holographic exploration of the conformal manifold of 3d N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document} = 2 S-fold SCFTs constructed by gauging the flavor symmetry of the …
+- **A simplified Parisi Ansatz II: Random Energy Model universality** — Simone Franchini (2023), arXiv:2312.07808; score 2, cited by 6
+  - via: cites: The dilogarithm function.
+  - In a previous work [A simplified Parisi Ansatz, Franchini, S., Commun. Theor. Phys., 73, 055601 (2021)] we introduced a simple method to compute the Random Overlap Structure of Aizenmann, Simm and Stars and the full RSB Parisi formula for the Sherrington-Kirkpatrick Model without using replica theory. The method consists in partitioning the system into smaller sub-systems that we call layers, and …
+- **Crank equidistribution and $(k,j)$-overlined partitions** — Adithya Chakravarthy, Joshua Males, Shu Shen (2023), arXiv:2311.02383; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - In a paper published in 2023, Wagner introduced and studied Jacobi forms with complex multiplication, and gave several applications. One such application was in constructing a new doubly-infinite family of partition-theoretic objects, called $(k,j)$-coloured overpartitions and labelled by $\overline{p}_{k,j}$, and using the Jacobi forms to construct crank functions which explain the Ramanujan-type…
+- **Tracial joint spectral measures** — Otte Heinävaara (2023), arXiv:2310.03227; score 2, cited by 23
+  - via: cites: The dilogarithm function.
+  - Given two Hermitian matrices, A\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$A$\end{document} and B\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \us…
+- **Asymptotics of quantum $6j$-symbols and generalized hyperbolic tetrahedra** — Giulio Belletti, Tian Yang (2023), arXiv:2308.13864; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - We establish the geometry behind the quantum $6j$-symbols under only the admissibility conditions as in the definition of the Turaev-Viro invariants of $3$-manifolds. As a classification, we show that the $6$-tuples in the quantum $6j$-symbols give in a precise way to the dihedral angles of (1) a spherical tetrahedron, (2) a generalized Euclidean tetrahedron, (3) a generalized hyperbolic tetrahedr…
+- **Strongly coupled fermions in odd dimensions and the running cut-off $Λ_d$** — E. Filothodoros (2023), arXiv:2306.14652; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - I study the fermionic $U(N)$ Gross-Neveu model at imaginary chemical potential and finite temperature for odd $d$ dimensions, in the strong coupling regime, by using the gap (saddle point) equation for the fermion condensate of the model. This equation describes the phase transitions from weak to strong coupling regime. I point out that the higher odd dimensional gap equations are linear combinati…
+- **Dynamic space packing** — R. Dandekar, P. Krapivsky (2023), arXiv:2306.14358; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - Dynamic space packing (DSP) is a random process with sequential addition and removal of identical objects into space. In the lattice version, objects are particles occupying single lattice sites, and adding a particle to a lattice site leads to the removal of particles on neighboring sites. We show that the model is solvable and determine the steady-state occupancy, correlation functions, desorpti…
+- **3d defects in 5d: RG flows and defect F-maximization** — Leonardo Santilli, C. Uhlemann (2023), arXiv:2305.01004; score 2, cited by 9
+  - via: cites: The dilogarithm function.
+  - We use a combination of AdS/CFT and supersymmetric localization to study codimension-2 defects in 5d SCFTs and their gauge theory deformations. The 5d SCFTs are engineered by (p, q) 5-brane webs, with defects realized by D3-branes ending on the 5-brane webs. We obtain the defect free energies and find that gauge theory descriptions of the combined 5d/3d systems can be connected to the UV defect SC…
+- **Relations for the difference of two dilogarithms** — J. Pain (2023), arXiv:2304.03349; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - In this work, we propose a double-series representation of the difference between two dilogarithms with specific arguments. The summation is derived combining a formula we recently found for the so-called Grotendieck-Krivine constant, and an identity obtained by Lima for the difference of two dilogarithms with arguments $\sqrt{2}-1$ and $1-\sqrt{2}$ respectively. We also give an integral represent…
+- **The Degree-Three Bounded Cohomology of Complex Lie Groups of Classical Type** — Carlos De la Cruz Mengual (2023), arXiv:2304.00607; score 2, cited by 6
+  - via: cites: The dilogarithm function.
+  - We establish Monod's isomorphism conjecture in degree-three bounded cohomology for every complex simple Lie group of classical type. Our main ingredient is a bounded-cohomological stability theorem with an optimal range in degree three that we bootstrap from previous stability results by the author and Hartnick. The bootstrapping procedure relies on the occurrence in our setting of a variant of th…
+- **Banana integrals in configuration space** — S. Cacciatori, H. Epstein, U. Moschella (2023), arXiv:2304.00624; score 2, cited by 10
+  - via: cites: The dilogarithm function.
+  - We reconsider the computation of banana integrals at different loops, by working in the configuration space, in any dimension. We show how the 2-loop banana integral can be computed directly from the configuration space representation, without the need to resort to differential equations, and we include the analytic extension of the diagram in the space of complex masses. We also determine explici…
+- **Likelihood inference for geometric lifetimes of components of <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="d1e1410" altimg="si633.svg"><mml:mi>k</mml:mi></mml:math>-out-of-<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="d1e1415" altimg="** — A. Dembińska, Krzysztof Jasiński (2023), https://www.semanticscholar.org/paper/73b5a4eabee233f219f320e48bb42f3400cccde5; score 2, cited by 10
+  - via: cites: The dilogarithm function.
+- **Ресургентность и частичные тета-ряды** — Lila Khan, Li Han, Юн Ли, Yong Li (2023), https://www.semanticscholar.org/paper/ccf2a85075ebd6e1516b924174ade2aab993bc3d; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - Рассматриваются частичные тета-ряды, ассоциированные с периодическими последовательностями коэффициентов, вида $\Theta(\tau) := \sum_{n>0} n^\nu f(n) e^{i\pi n^2\tau/M}$, где $\nu\in\mathbb{Z}_{\ge0}$ и $f\colon\mathbb{Z} \to \mathbb{C}$ есть $M$-периодическая функция. Такие ряды представляют аналитические функции в полуплоскости $\{\operatorname{Im}\tau>0\}$, и асимптотика функции $\Theta(\tau)$ …
+- **Generalized Mahler measure of Laurent polynomials** — Subham Roy (2023), https://www.semanticscholar.org/paper/e520844bf45ae4fe622f3748bd2e0d83719009f5; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Thermodynamics of black holes with probe D-branes** — A. Cabo-Bizet, Marina David, A. González Lezcano (2023), arXiv:2312.12533; score 2, cited by 12
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - Understanding how the thermodynamic properties of a black hole are modified when probed by D-branes is an important problem in AdS/CFT. This work focuses on a recently proposed black hole/D3-brane system in AdS5×S5, which is dual to four-dimensional N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{ma…
+- **Supersymmetric phases of AdS4/CFT3** — Pietro Benetti Genolini, A. Cabo-Bizet, Sameer Murthy (2023), arXiv:2301.00763; score 2, cited by 4
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - We exhibit an infinite family of supersymmetric phases in the three-dimensional ABJM superconformal field theory and the dual asymptotically AdS4 gravity. They are interpreted as partially deconfined phases which generalize the confined/pure AdS phase and deconfined/supersymmetric black hole phase. Our analysis involves finding a family of saddle-points of the superconformal index labelled by rati…
+- **Difference ascent sequences** — M. Dukes, Bruce E. Sagan (2023), arXiv:2311.15370; score 2, cited by 5
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Let alpha = a_1 a_2 ... a_n be a sequence of nonnegative integers. The ascent set of alpha, Asc(alpha), consists of all indices k where a_{k+1}>a_k. An ascent sequence is alpha where the growth of the a_k is bounded by the elements of Asc(alpha). These sequences were introduced by Bousquet-M\'elou, Claesson, Dukes and Kitaev and have many wonderful properties. In particular, they are in bijection …
+- **Modified Ascent Sequences and Bell Numbers** — Giulio Cerbai (2023), arXiv:2305.10820; score 2, cited by 8
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - In 2011, Duncan and Steingrímsson conjectured that modified ascent sequences avoiding any of the patterns 212, 1212, 2132, 2213, 2231 and 2321 are counted by the Bell numbers. Furthermore, the distribution of the number of ascents is the reverse of the distribution of blocks on set partitions. We solve the conjecture for all the patterns except 2321. We describe the corresponding sets of Fishburn …
+- **Tubings, chord diagrams, and Dyson–Schwinger equations** — Paul-Hermann Balduf, Amelia Cantwell, K. Ebrahimi-Fard, Lukas Nabergall (2023), arXiv:2302.02019; score 2, cited by 6
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We give series solutions to single insertion place propagator‐type systems of Dyson–Schwinger equations using binary tubings of rooted trees. These solutions are combinatorially transparent in the sense that each tubing has a straightforward contribution. The Dyson–Schwinger equations solved here are more general than those previously solved by chord diagram techniques, including systems and nonin…
+- **Ap\'ery-like sequences defined by four-term recurrence relations** — Shaun Cooper (2023), arXiv:2302.00757; score 2, cited by 6
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - The Ap\'ery numbers may be defined by a cubic three-term recurrence relation, that is, a three-term relation where the coefficients are polynomials in the index of degree $3$. In this work, we first provide a systematic review of Ap\'ery numbers and other related sequences that satisfy quadratic or cubic three-term recurrence relations, and show how they are interrelated and how they may be classi…
+- **Taut foliations, braid positivity, and unknot detection** — Siddhi Krishna (2023), arXiv:2312.00196; score 2, cited by 10
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We study positive braid knots (the knots in the three-sphere realized as positive braid closures) through the lens of the L-space conjecture. This conjecture predicts that if $K$ is a non-trivial positive braid knot, then for all $r<2g(K)-1$, the 3-manifold obtained via $r$-framed Dehn surgery along $K$ admits a taut foliation. Our main result provides some positive evidence towards this conjectur…
+- **The Bonahon-Wong-Yang volume conjecture for the four-puncture sphere** — Tushar Pandey (2023), arXiv:2311.13151; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We compute the Bonahon-Wong-Yang quantum invariant for self-diffeomorphisms of the four-puncture sphere explicitly, based on the representation theory of the Checkov-Fock algebra. As an application of the computation, we verify the volume conjecture proposed by Bonahon-Wong-Yang for the four puncture sphere bundles with some technical conditions. Together with the one-puncture torus bundles, this …
+- **Thurston norms, $L^2$-norms, geodesic laminations, and Lipschitz maps** — X. Han (2023), arXiv:2310.18093; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - For closed hyperbolic $3$-manifolds $M$ with volume less than a constant $V$, we prove an inequality regarding the geometric $L^2$-norm and the topological Thurston norm, which is qualitatively sharp and verifies a conjecture of Brock and Dunfield in this case. Generically, we show that the $L^2$-norm is less than a constant $c(V)$ times the Thurston norm by showing that any least area closed surf…
+- **Stretch laminations and hyperbolic Dehn surgery** — C. Rudd (2023), arXiv:2308.16850; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We study maximal stretch laminations associated to certain best Lipschitz circle valued maps in Dehn surgery families of hyperbolic 3-manifolds. For these maps, we give a criterion based on the Thurston norm and Dehn filling slope length to determine when such a stretch lamination is a union of Dehn filling core curves. We use this to show there exist infinitely many examples where the homotopy cl…
+- **Hypergeometrically Represented Responsive and Reliable Cloud Service Model for Personal and Private Clouds** — Rohit Sharma, Prateek Gupta, Raghuraj Singh (2022), https://www.semanticscholar.org/paper/7a4c2cbbdce1f99c18a37630bbc3cf80e49047cb; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: On some special families of $q$-hypergeometric Maa
+- **Hook length and symplectic content in partitions** — T. Amdeberhan, G. Andrews, Cristina M. Ballantine (2022), arXiv:2205.07322; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - The dimension of an irreducible representation of $GL(n,\mathbb{C})$, $Sp(2n)$, or $SO(n)$ is given by the respective hook-length and content formulas for the corresponding partition. The first author, inspired by the Nekrasov-Okounkov formula, conjectured combinatorial interpretations of analogous expressions involving hook-lengths and symplectic/orthogonal contents. We prove special cases of the…
+- **Number of partitions of n with a given parity of the smallest part** — Damanvir Singh Binner (2022), arXiv:2204.07218; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We obtain a combinatorial proof of a surprising weighted partition equality of Berkovich and Uncu. Our proof naturally leads to a formula for the number of partitions of n with a given parity of the smallest part, in terms of S ( i ), the number of partitions of i into distinct parts with even rank minus the number with odd rank, for which there is an almost closed formula by Andrews, Dyson and Hi…
+- **Differential expansion for antiparallel triple pretzels: the way the factorization is deformed** — A. Morozov, N. Tselousov (2022), arXiv:2205.12238; score 2, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+  - For a peculiar family of double braid knots there is a remarkable factorization formula for the coefficients of the differential (cyclotomic) expansion (DE), which nowadays is widely used to construct the exclusive Racah matrices S and S¯\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usep…
+- **Evolution properties of the knot’s defect** — A. Morozov, N. Tselousov (2022), arXiv:2204.05977; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+  - The defect of differential (cyclotomic) expansion for colored HOMFLY-PT polynomials is conjectured to be invariant under any antiparallel evolution and change linearly with the evolution in any parallel direction. In other words, each R\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepac…
+- **Webs by conics on del Pezzo surfaces and hyperlogarithmic functional identities** — Luc Pirio (2022), arXiv:2212.02556; score 2, cited by 3
+  - via: cites: The dilogarithm function.
+  - A bstract . For d ranging from 2 to 6, we prove that the web by conics naturally deﬁned on any smooth del Pezzo surface of degree d carries an interesting functional identity whose components all are a certain antisymmetric hyperlogarithm of weight 7 − d . Our approach is uniform with respect to d and at the end relies on classical results about the action of Weyl groups on the set of lines contai…
+- **One-loop hexagon integral to higher orders in the dimensional regulator** — J. Henn, Antonela Matijašić, Julian Miczajka (2022), arXiv:2210.13505; score 2, cited by 18
+  - via: cites: The dilogarithm function.
+  - The state-of-the-art in current two-loop QCD amplitude calculations is at five-particle scattering. Computing two-loop six-particle processes requires knowledge of the corresponding one-loop amplitudes to higher orders in the dimensional regulator. In this paper we compute analytically the one-loop hexagon integral via differential equations. In particular we identify its function alphabet for gen…
+- **Yangian-Invariant Fishnet Integrals in Two Dimensions as Volumes of Calabi-Yau Varieties.** — C. Duhr, A. Klemm, Florian Loebbert, Christoph Nega (2022), arXiv:2209.05291; score 2, cited by 45
+  - via: cites: The dilogarithm function.
+  - We argue that ℓ-loop Yangian-invariant fishnet integrals in two dimensions are connected to a family of Calabi-Yau ℓ folds. The value of the integral can be computed from the periods of the Calabi-Yau, while the Yangian generators provide its Picard-Fuchs differential ideal. Using mirror symmetry, we can identify the value of the integral as the quantum volume of the mirror Calabi-Yau. We find tha…
+- **The pseudoinverse of the Laplacian matrix: Asymptotic behavior of its trace** — F. Ecevit, C. Y. Yıldırım (2022), arXiv:2208.08563; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - In this paper we are concerned with the asymptotic behavior of tr(ℒsq+)=14∑j,k=0(j,k)≠(0,0)n−111−12(cos2πjn+cos2πkn),\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\rm{tr}}({\cal L}_{{\rm{sq}}}^ + ) = {1 \over 4}\sum…
+- **"Proper" Shift Rules for Derivatives of Perturbed-Parametric Quantum Evolutions** — Dirk Oliver Theis (2022), arXiv:2207.01587; score 2, cited by 7
+  - via: cites: The dilogarithm function.
+  - Banchi & Crooks (Quantum, 2021) have given methods to estimate derivatives of expectation values depending on a parameter that enters via what we call a "perturbed" quantum evolution x↦ei(xA+B)/ℏ. Their methods require modifications, beyond merely changing parameters, to the unitaries that appear. Moreover, in the case when the B-term is unavoidable, no exact method (unbiased estimator) for the de…
+- **Tight Bounds and the Role of Optical Loss in Polariton-Mediated Near-Field Heat Transfer** — Mariano Pascale, G. Papadakis (2022), arXiv:2207.01386; score 2, cited by 7
+  - via: cites: The dilogarithm function.
+  - We introduce an analytical framework for near-field radiative heat transfer in bulk plasmonic and polar media. Considering material dispersion, we derive a closed-form expression for the radiative thermal conductance, which disentangles the role of optical loss from other material dispersion characteristics, such as the spectral width of the Reststrahlen band in polar dielectrics, as well as from …
+- **Simplifying Polylogarithms with Machine Learning** — Aurélien Dersy, M. Schwartz, Xiao-Yan Zhang (2022), arXiv:2206.04115; score 2, cited by 31
+  - via: cites: The dilogarithm function.
+  - Polylogrithmic functions, such as the logarithm or dilogarithm, satisfy a number of algebraic identities. For the logarithm, all the identities follow from the product rule. For the dilogarithm and higher-weight classical polylogarithms, the identities can involve five functions or more. In many calculations relevant to particle physics, complicated combinations of polylogarithms often arise from …
+- **Analytical evaluation of cosmological correlation functions** — Till Heckelbacher, I. Sachs, E. Skvortsov, P. Vanhove (2022), arXiv:2204.07217; score 2, cited by 33
+  - via: cites: The dilogarithm function.
+  - Using the Schwinger-Keldysh-formalism, reformulated in [1] as an effective field theory in Euclidean anti-de Sitter, we evaluate the one-loop cosmological four-point function of a conformally coupled interacting scalar field in de Sitter. Recasting the Witten cosmological correlator as flat space Feynman integrals, we evaluate the one-loop cosmological four-point functions in de Sitter space in te…
+- **Derived Zeta Functions for Curves over Finite Fields** — L. Weng (2022), arXiv:2203.11488; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - For each (m + 1)-tuple nm = (n0, n1, . . . , nm) of positive integers, the nm-derived zeta function ζ̂ (nm) X,Fq (s) is defined for a curve X over Fq, motivated by the theory of rank n non-abelian zeta function ζ̂X,Fq ;n(s) of X/Fq. This derived zeta function satisfies standard zeta properties such as the rationality, the functional equation and admits only two singularities, namely, two simple po…
+- **Unitary matrix models, free fermion ensembles, and the giant graviton expansion** — Sameer Murthy (2022), arXiv:2202.06897; score 2, cited by 25
+  - via: cites: The dilogarithm function.
+  - We consider a class of matrix integrals over the unitary group $U(N)$ with an infinite set of couplings characterized by a series $f(q)=\sum_{n \ge 1} a_n q^n$, with $a_n \in \mathbb{Z}$. Such integrals arise in physics as the partition functions of free four-dimensional gauge theories on $S^3$ and, in particular, as the superconformal index of super Yang-Mills theory. We show that any such model …
+- **On a series of Ramanujan, dilogarithm values, and solitons** — K. Boyadzhiev, S. Manns (2022), arXiv:2201.11076; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - We discuss several topics related to polylogarithms with focus on dilogarithms. The topics are: a generating function with harmonic numbers coming from Ramanujan, extending the dilogarithm to complex numbers beyond the unit disk, and relating polylogarithms to Bernoulli polynomials and to solitons. Several improvements and corrections are made to existing representations. 2020 Mathematics subject …
+- **Analytical evaluation of AdS4 Witten diagrams as flat space multi-loop Feynman integrals** — Till Heckelbacher, I. Sachs, E. Skvortsov, P. Vanhove (2022), arXiv:2201.09626; score 2, cited by 21
+  - via: cites: The dilogarithm function.
+  - We describe a systematic approach for the evaluation of Witten diagrams for multi-loop scattering amplitudes of a conformally coupled scalar ϕ4-theory in Euclidean AdS4, by recasting the Witten diagrams as flat space Feynman integrals. We derive closed form expressions for the anomalous dimensions for all double-trace operators up to the second order in the coupling constant. We explain the relati…
+- **HIGH 3-SPHERE** — Lynn Heller, S. Heller, Martin Traizet (2022), https://www.semanticscholar.org/paper/9307be1689b1ca1948ce02fd2a30d39717d12d09; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **DOUBLE SERIES TRANSFORMS DERIVED FROM FOURIER–LEGENDRE THEORY** — J. Campbell, W. Chu (2022), https://www.semanticscholar.org/paper/136fac4f950c48fd143c79c98d0c5c5f27b19d28; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+- **The role of optical loss and tight bounds in polariton-mediated near-ﬁeld heat transfer** — Mariano Pascale, G. Papadakis (2022), https://www.semanticscholar.org/paper/d3aad1c0f62c5024882432151c7ac1256b517fb2; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+- **Some simple proofs of Lima's two-term dilogarithm identity** — S. Stewart (2022), https://www.semanticscholar.org/paper/c76afd1cd9c0661fe986d6868e140cd67ddfe2a5; score 2, cited by 7
+  - via: cites: The dilogarithm function.
+  - . Recently, Lima found a remarkable two-term dilogarithm identity whose proof was based on a hyperbolic form of a proof for the Basel problem given by Beukers, Kolk, and Calabi. A number of simple proofs for this identity that make use of known functional relations for the dilogarithm function are given and an application of Lima’s identity to another two-term dilogarithm evaluation is presented.
+- **Some nontrivial two-term dilogarithm identities** — J. Campbell (2022), https://www.semanticscholar.org/paper/b8e3565ddaff1fda7b94841b87a29934a2ad49a3; score 2, cited by 5
+  - via: cites: The dilogarithm function.
+- **Mathematical Proceedings of the Cambridge Philosophical Society** — Ming Hong, P. Jaipong, M.-L. Lang, S. P. Tan (2022), https://www.semanticscholar.org/paper/bc62c5ab10eb2be7ce034c932ea5aa1f7b9af9b6; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+- **Cardy expansion of 3d superconformal indices and corrections to the dual black hole entropy** — A. González Lezcano, Max Jerdee, L. A. Pando Zayas (2022), arXiv:2210.12065; score 2, cited by 14
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - We consider the superconformal index of three-dimensional N $$ \mathcal{N} $$ = 2 supersymmetric field theories computed via localization on S ^1 × S ^2. We systematically develop an expansion where the ratio of the radius of S ^1 to the radius of S ^2 is taken very small — a Cardy-like expansion. We emphasize the sub-leading structures in this Cardy-like expansion as well as their interplay with …
+- **Root of unity asymptotics for Schur indices of 4d Lagrangian theories** — Giorgos Eleftheriou (2022), arXiv:2207.14271; score 2, cited by 5
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - The Schur index of a 4 dimensional N $$ \mathcal{N} $$ = 2 superconformal field theory counts (with sign) bosonic and fermionic states that preserve 4 supercharges. We consider the Schur indices of 4d N $$ \mathcal{N} $$ = 4 super Yang-Mills and N $$ \mathcal{N} $$ = 2 circular quiver gauge theories with gauge groups U( N ) or SU( N ). We calculate the exponentially dominant part of their asymptot…
+- **$\mathbb{Q}/\mathbb{Z}$ symmetry** — Pavel Putrov (2022), arXiv:2208.12071; score 2, cited by 0
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - We summarize basic features of quantum field theories with discrete symmetry $\mathbb{Q}/\mathbb{Z}$ (possibly higher form, global or gauged). The classification of representations and anomalies is quite rich and involves the ring of profinite integers. As a main example we consider in detail 3d topological Dijkgraaf-Witten $\mathbb{Q}/\mathbb{Z}$ gauge theories. We also briefly discuss relevance …
+- **Symmetric generating functions and Euler-Stirling statistics on permutations** — E. Y. Jin (2022), arXiv:2210.08789; score 2, cited by 3
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We present (bi-)symmetric generating functions for the joint distributions of Euler-Stirling statistics on permutations, including the number of descents ($\mathsf{des}$), inverse descents ($\mathsf{ides}$), the number of left-to-right maxima ($\mathsf{lmax}$), the number of right-to-left maxima ($\mathsf{rmax}$) and the number of left-to-right minima ($\mathsf{lmin}$). We also show how they recov…
+- **Enumeration of interval graphs and d-representable complexes** — Boris Bukh, R. A. Jeffs (2022), arXiv:2203.12063; score 2, cited by 4
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - For each fixed d ≥ 1, we obtain asymptotic estimates for the number of d-representable simplicial complexes on n vertices as a function of n. The case d = 1 corresponds to counting interval graphs, and we obtain new results in this well-studied case as well. Our results imply that the d-representable complexes comprise a vanishingly small fraction of d-collapsible complexes.
+- **Garnowski, Taylor Asymptotic distribution of odd balanced unimodal sequences with rank** —  (2022), https://www.semanticscholar.org/paper/aeb1c4a2c13c2ec4b9fa67c9b3790c402ce9e576; score 2, cited by 0
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+- **Surgery calculus for classical $\operatorname{SL}_2(\mathbb{C})$ Chern-Simons theory** — Calvin McPhail-Snyder (2022), arXiv:2210.09469; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Classical SL 2 ( C ) -Chern-Simons theory assigns a 3 -manifold M with representation ρ : π 1 ( M ) → SL 2 ( C ) its complex volume V( M, ρ ) ∈ C / 2 π 2 i Z , with real part the volume and imaginary part the Chern-Simons invariant. The existing literature focuses on computing V using a triangulation. In this paper we show how to compute V( M, L, ρ ) directly from a surgery diagram for M a compact…
+- **Factorization of polynomials in hyperbolic geometry and dynamics** — M. Filaseta, Stavros Garoufalidis (2022), arXiv:2209.08449; score 2, cited by 3
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - . Using factorization theorems for sparse polynomials, we compute the trace ﬁeld of Dehn ﬁllings of the Whitehead link, and (assuming Lehmer’s Conjecture) the minimal polynomial of the small dilatation pseudo-Anosov maps and the trace ﬁeld of ﬁllings of the ﬁgure-8 knot. These results depend on the degrees of the trace ﬁelds over Q being suﬃciently large.
+- **Classification of hyperbolic Dehn fillings I** — BoGwang Jeon (2022), arXiv:2208.09911; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let M$\mathcal {M}$ be a 2‐cusped hyperbolic 3‐manifold. By the work of Thurston, the product of the derivatives of the holonomies of core geodesics of each Dehn filling of M$\mathcal {M}$ is an invariant of it. In this paper, we classify Dehn fillings of M$\mathcal {M}$ with sufficiently large coefficients using this invariant. Further, for any given two Dehn fillings of M$\mathcal {M}$ (with suf…
+- **A symplectic basis for 3-manifold triangulations** — Daniel V. Mathews, Jessica S. Purcell (2022), arXiv:2208.06969; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In the 1980s, Neumann and Zagier introduced a symplectic vector space associated to an ideal triangulation of a cusped 3-manifold, such as a knot complement. We give a geometric interpretation for this symplectic structure in terms of the topology of the 3-manifold, via intersections of certain curves on a Heegaard surface. We also give an algorithm to construct curves forming a symplectic basis.
+- **Volume Conjecture and WKB Asymptotics** — A. Aptekarev, T. V. Dudnikova, D. Tulyakov (2022), https://www.semanticscholar.org/paper/26fe90d6fa337eee0754ea555ab89e768e67b1de; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Surface slices and homology spheres** — Clayton McDonald (2022), arXiv:2202.02696; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We develop the theory of the diagrammatics of surface cross sections to prove that there are an infinite number of homology 3-spheres smoothly embeddable in a homology 4-sphere but not in a homotopy 4-sphere. Our primary obstruction comes from work of Taubes.
+- **Minimal excludant over partitions into distinct parts** — Prabhsimar Kaur, Subhash Chand Bhoria, Pramod Eyyunni, B. Maji (2021), arXiv:2105.13875; score 2, cited by 18; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - . The average size of the “smallest gap” of a partition was studied by Grabner and Knopfmacher in 2006. Recently, Andrews and Newman, motivated by the work of Fraenkel and Peled, studied the concept of the “smallest gap” under the name “minimal excludant” of a partition and rediscovered a result of Grabner and Knopfmacher. In the present paper, we study the sum of the minimal excludants over parti…
+- **On weighted overpartitions related to some q-series in Ramanujan’s lost notebook** — Byungchan Kim, Eunmi Kim, Jeremy Lovejoy (2021), https://www.semanticscholar.org/paper/cb32a288837033a40e5eb7d41b83aa4e7c7761c1; score 2, cited by 9; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Motivated by certain [Formula: see text]-series of Ramanujan, we examine two overpartition difference functions. We give both combinatorial and asymptotic formulas for the differences and show that they are always positive. We also briefly discuss similar differences for some other types of partitions. Our main tools are elementary [Formula: see text]-series transformations and Ingham’s Tauberian …
+- **Ortho-integral surfaces** — N. Doan (2021), arXiv:2112.10694; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - This paper introduces a combinatorial structure of orthogeodesics on hyperbolic surfaces and presents several relations among them. As a primary application, we propose a recursive method for computing the trace (the hyperbolic cosine of the length) of orthogeodesics and establish the existence of surfaces where the trace of each orthogeodesic is an integer. These surfaces and their orthogeodesics…
+- **Limiting Betti distributions of Hilbert schemes on n points** — Michael J. Griffin, Ken Ono, Larry Rolen, Wei-Lun Tsai (2021), arXiv:2112.05279; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - Abstract Hausel and Rodriguez-Villegas (2015, Astérisque 370, 113–156) recently observed that work of Göttsche, combined with a classical result of Erdös and Lehner on integer partitions, implies that the limiting Betti distribution for the Hilbert schemes  $(\mathbb {C}^{2})^{[n]}$  on  $n$  points, as  $n\rightarrow +\infty ,$  is a Gumbel distribution. In view of this example, they ask for furt…
+- **Generalized single-valued hyperlogarithms** — O. Schnetz (2021), arXiv:2111.11246; score 2, cited by 14
+  - via: cites: The dilogarithm function.
+  - Single-valued hyperlogarithms are generalized to include primitives of differential forms dz/(azz + bz + cz + d), a, b, c, d ∈ C, where z is the complex conjugate of the variable z ∈ C. The construction of these generalized single-valued hyperlogarithms (GSVHs) relies on a commutative hexagon which allows one to express primitives as anti-primitives. The article provides a proved constructive theo…
+- **DILOGARITHM IDENTITIES IN CLUSTER SCATTERING DIAGRAMS** — T. Nakanishi (2021), arXiv:2111.09555; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - Abstract We extend the notion of y-variables (coefficients) in cluster algebras to cluster scattering diagrams (CSDs). Accordingly, we extend the dilogarithm identity associated with a period in a cluster pattern to the one associated with a loop in a CSD. We show that these identities are constructed from and reduced to trivial ones by applying the pentagon identity possibly infinitely many times…
+- **On the spacetime structure of infrared divergencies in QED** — Christian Gaß, K. Rehren, Felix C. Tippner (2021), arXiv:2109.10148; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - We investigate analytic properties of string-integrated massless correlation functions and propagators with emphasis on their infrared behaviour. These are relevant in various models of quantum field theory with massless fields, including QED.
+- **Integral representations for local dilogarithm and trilogarithm functions** — M. Kobayashi (2021), arXiv:2108.12543; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - We show new integral representations for dilogarithm and trilogarithm functions on the unit interval. As a consequence, we also prove (1) new integral representations for Apéry, Catalan constants and Legendre \(\chi\) functions of order 2, 3, (2) a lower bound for the dilogarithm function on the unit interval, (3) new Euler sums.
+- **Complete families of embedded high genus CMC surfaces in the 3-sphere (with an appendix by Steven Charlton)** — Lynn Heller, S. Heller, Martin Traizet (2021), arXiv:2108.10214; score 2, cited by 5
+  - via: cites: The dilogarithm function.
+  - For every $g \gg 1$, we show the existence of a complete and smooth family of closed constant mean curvature surfaces $f_\varphi^g,$ $ \varphi \in [0, \tfrac{\pi}{2}],$ in the round $3$-sphere deforming the Lawson surface $\xi_{1, g}$ to a doubly covered geodesic 2-sphere with monotonically increasing Willmore energy. To construct these we use an implicit function theorem argument in the parameter…
+- **Correction to: In the Shadow of Euler’s Greatness: Adventures in the Rediscovery of an Intriguing Sum** — S. Stewart (2021), https://www.semanticscholar.org/paper/37ab34fb2f372d5c80920203055e40be74bc0c89; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **In The Shadow of Euler’s Greatness: Adventures in the Rediscovery of an Intriguing Sum** — S. Stewart (2021), https://www.semanticscholar.org/paper/7f5cbfd05b0f6e6542c53eae8d018f58190e908a; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+- **ON AN INTEGRAL OF 
+$\boldsymbol {J}$
+ -BESSEL FUNCTIONS AND ITS APPLICATION TO MAHLER MEASURE** — George Anton, Jessen A. Malathu, Shelby Stinson, J. S. Friedman (2021), https://www.semanticscholar.org/paper/9e2213980cfef70d53ffda747dec2bfc8233746b; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - Abstract Cogdell et al. [‘Evaluating the Mahler measure of linear forms via Kronecker limit formulas on complex projective space’, Trans. Amer. Math. Soc. (2021), to appear] developed infinite series representations for the logarithmic Mahler measure of a complex linear form with four or more variables. We establish the case of three variables by bounding an integral with integrand involving the r…
+- **The trifecta of Hilbert spaces on Unit Disc** — Himanshu Singh (2021), arXiv:2105.02107; score 2, cited by 3
+  - via: cites: The dilogarithm function.
+  - Abstract. The Hilbert spaces are common. But the direct connection between them is rare. The aim of this paper is to establish a direct relation among the three Hilbert spaces, that are Hardy, Bergman and Dirichlet, without defining any of the Hilbert space in weighted sense. In order to accomplish this goal, this paper develops the LittlewoodPaley type Identities for Bergman and Dirichlet space. …
+- **Duality for real and multivariate exponential families** — G. Letac (2021), arXiv:2104.05510; score 2, cited by 7
+  - via: cites: The dilogarithm function.
+  - Consider a measure $\mu$ on $\R^n$ generating a natural exponential family $F(\mu)$ with variance function $V_{F(\mu)}(m)$ and Laplace transform $$ \exp(\ell_{\mu}(s))=\int_{\R^n} \exp(-\)\mu(dx).$$ A dual measure $\mu^*$ satisfies $-\ell'_{\mu^*}(-\ell'_{\mu}(s))=s.$ Such a dual measure does not always exist. One important property is $\ell"_{\mu^*}(m)=(V_{F(\mu)}(m))^{-1},$ leading to the notion…
+- **On the least common multiple of shifted powers** — C. Sanna (2021), arXiv:2103.07967; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - n≥1 ; while (2) follows from [6, Théorème] applied to the companion Lucas sequence (an + 1)n≥1. We generalize (1) and (2) by giving asymptotic formulas for least common multiples of sequences of shifted powers (an + sn)n≥1, where (sn)n≥1 is a sequence of shifts in {−1,+1}. This is somehow similar to a previous work of the author [15], in which least common multiples of the sequence of shifted Fibo…
+- **Multivariable connected sums and multiple polylogarithms** — H. Kawamura, Takumi Maesaka, Shin-ichiro Seki (2021), arXiv:2103.05492; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - We introduce the multivariable connected sum which is a generalization of Seki–Yamamoto’s connected sum and prove the fundamental identity for these sums by series manipulation. This identity yields explicit procedures for evaluating multivariable connected sums and for giving relations among special values of multiple polylogarithms. In particular, our class of relations contains Ohno’s relations…
+- **The Regge limit of AdS3 holographic correlators with heavy states: towards the black hole regime** — Nejc Čeplak, Marcel R. R. Hughes (2021), arXiv:2102.09549; score 2, cited by 11
+  - via: cites: The dilogarithm function.
+  - We examine the Regge limit of holographic 4-point correlation functions in AdS3× S3 involving two heavy and two light operators. In this kinematic regime such correlators can be reconstructed from the bulk phase shift accumulated by the light probe as it traverses the geometry dual to the heavy operator. We work perturbatively — but to arbitrary orders — in the ratio of the heavy operator’s confor…
+- **Mahler measure of $P_d$ polynomials** — Mahya Mehrabdollahei (2021), arXiv:2101.07675; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - This article investigates the Mahler measure of a family of 2-variate polynomials, denoted by $P_d, d\geq 1$, unbounded in both degree and genus. By using a closed formula for the Mahler measure introduced in"Volume function and Mahler measure of exact polynomials"(by Guilloux and March\'e), we are able to compute $m(P_d)$, for arbitrary $d$, as a sum of the values of dilogarithm at special roots …
+- **BIASES IN INTEGER PARTITIONS** — Byungchan Kim, Eunmi Kim (2021), https://www.semanticscholar.org/paper/b3a9abb4f9b51975ff2fbcd56a6fb66c08c0860f; score 2, cited by 8
+  - via: cites: The dilogarithm function.
+  - Abstract We show that there are biases in the number of appearances of the parts in two residue classes in the set of ordinary partitions. More precisely, let  $p_{j,k,m} (n)$  be the number of partitions of n such that there are more parts congruent to j modulo m than parts congruent to k modulo m for  $m \geq 2$  . We prove that  $p_{1,0,m} (n)$  is in general larger than  $p_{0,1,m} (n)$  . We …
+- **The genus-zero five-vertex model** — R. Kenyon, István Prause (2021), arXiv:2101.04195; score 2, cited by 10
+  - via: cites: The dilogarithm function.
+  - We study the free energy and limit shape problem for the five-vertex model with periodic"genus zero"weights. We derive the exact phase diagram, free energy and surface tension for this model. We show that its surface tension has trivial potential and use this to give explicit parameterizations of limit shapes.
+- **A pr 2 02 1 Duality between exponential families The real case : from large deviations to dilogarithms** — G. Letac (2021), https://www.semanticscholar.org/paper/878d6303f40e1a3f1576eca650410cfb4db80fa4; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Deformed (cid:2) -models, Ricci ﬂow and Toda ﬁeld theories** — D. Bykov, D. Lüst (2021), https://www.semanticscholar.org/paper/2b10e3ae0337ce2e03aabc39135e409efa15d7ea; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+- **Modularity and value distribution of quantum invariants of hyperbolic knots** — S. Bettin, S. Drappeau (2021), https://www.semanticscholar.org/paper/41b2f085e8f36aa1ad2498189dcaeee7cceb4c1a; score 2, cited by 0
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah
+- **Knot Polynomials from 
+ 
+ 
+ 
+ $$\mathcal{R}$$
+ 
+ -Matrices: Wherefore This Mathematics?** — A. Anokhina (2021), https://www.semanticscholar.org/paper/eb8ed105d6ea9201f96dc50d13484e626f12242b; score 2, cited by 0
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah
+- **Knot Polynomials from -Matrices: Wherefore This Mathematics?** — A. Anokhina (2021), https://www.semanticscholar.org/paper/35574153f2839d4f81da60e4b9d4e58be6dc48e4; score 2, cited by 1
+  - via: cites: Bloch groups, algebraic $K$-theory, units, and Nah
+- **Cyclotomic expansions for glN knot invariants via interpolation Macdonald polynomials** — A. Beliakova, E. Gorsky (2021), https://www.semanticscholar.org/paper/911021dd1848ab65715105a78d3ea87f2875023d; score 2, cited by 11
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+- **Pattern-Avoiding Ascent Sequences of Length 3** — A. Conway, Miles Conway, Andrew Elvey Price, A. J. Guttmann (2021), arXiv:2111.01279; score 2, cited by 7
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Pattern-avoiding ascent sequences have recently been related to set-partition problems and stack-sorting problems. While the generating functions for several length-3 pattern-avoiding ascent sequences are known, those avoiding 000, 100, 110, 120 are not known. We have generated extensive series expansions for these four cases, and analysed them in order to conjecture the asymptotic behaviour.  We …
+- **On the impossibility of four-dimensional complex-hyperbolic Einstein Dehn filling** — L. D. di Cerbo, Marco Golla (2021), arXiv:2111.12667; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We show that the complex-hyperbolic Einstein Dehn filling compactification cannot possibly be performed in dimension four.
+- **Stein traces and characterizing slopes** — Roger Casals, John B. Etnyre, M. Kegel (2021), arXiv:2111.00265; score 2, cited by 18
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We show that there exists an infinite family of pairwise non-isotopic Legendrian knots in the standard contact 3-sphere whose Stein traces are equivalent. This is the first example of such phenomenon. Different constructions are developed in the article, including a contact annulus twist, explicit Weinstein handlebody equivalences, and a discussion on dualizable patterns in the contact setting. Th…
+- **Wrapped M5-branes and complex saddle points** — Pietro Benetti Genolini (2021), arXiv:2110.15955; score 2, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We study the effects of the introduction of a ϑ term in minimal gauged supergravity in four dimensions. We show why this term is not present in supergravity duals of field theories arising on wrapped M 2-branes, but is there in the case of M 5-branes wrapping hyperbolic manifolds Σ 3 , and compute the higher-derivative corrections. Having proved that the on-shell supergravity action of any supersy…
+- **The twisted 1-loop invariant and the Jacobian of Ptolemy varieties** — Seokbeom Yoon (2021), arXiv:2110.11003; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We reformulate the twisted 1-loop invariant in terms of Ptolemy coordinates. In addition, we prove that the twisted 1-loop invariant is equal to the adjoint twisted Alexander polynomial for all hyperbolic once-punctured torus bundles. This shows that the 1-loop conjecture proposed by Dimofte and Garoufalidis holds for all hyperbolic once-punctured torus bundles.
+- **Hyperbolic 3-manifolds of low cusp volume** — D. Gabai, R. Haraway, Robert Meyerhoff, Nathaniel J. Thurston (2021), arXiv:2109.14570; score 2, cited by 12
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Our main topological results are that the figure-8 knot complement is the unique cusped hyperbolic 3-manifold with more than eight nonhyperbolic fillings on a single cusp, answering a long-standing conjecture of Gordon, and that 3 is the smallest volume of a maximal cusp of a complete hyperbolic 3-manifold, with this bound realized exactly by the figure-8 knot complement and its sister. We introdu…
+- **Cosmetic operations and Khovanov multicurves** — Artem Kotelskiy, Tye Lidman, Allison H. Moore, Liam Watson (2021), arXiv:2109.14049; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We prove an equivariant version of the Cosmetic Surgery Conjecture for strongly invertible knots. Our proof combines a recent result of Hanselman with the Khovanov multicurve invariants Kh~\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt}…
+- **Finiteness Theorems for Gromov-Hyperbolic Spaces and Groups** — G. Besson, G. Courtois, S. Gallot, Andrea Sambusetti (2021), arXiv:2109.13025; score 2, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this article we prove that the set of torsion-free groups acting by isometries on a hyperbolic metric space whose entropy is bounded above and with a compact quotient is finite. The number of such groups can be estimated in terms of the hyperbolicity constant and of an upper bound of the entropy of the space and of an upper bound of the diameter of its quotient. As a consequence we show that th…
+- **The Thurston norm via spun-normal immersions** — D. Cooper, Stephan Tillmann, William Worden (2021), arXiv:2109.04498; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - A theory of transversely oriented spun-normal immersed surfaces in ideally triangulated 3–manifolds is developed in this paper, including linear functionals determining the boundary curves, Euler characteristic and homology class of these immersions. This is used to develop and implement an algorithm to compute the unit ball of the Thurston norm for cusped hyperbolic 3–manifolds of finite volume. …
+- **Quantization of Classical Spectral Curves via Topological Recursion** — B. Eynard, Elba Garcia-Failde, O. Marchal, N. Orantin (2021), arXiv:2106.04339; score 2, cited by 30
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We prove that the topological recursion formalism can be used to quantize any generic classical spectral curve with smooth ramification points and simply ramified away from poles. For this purpose, we build both the associated quantum curve, i.e. the differential operator quantizing the algebraic equation defining the classical spectral curve considered, and a basis of wave functions, that is to s…
+- **Adjoint twisted Reidemeister torsion and Gram matrices** — Ka Ho Wong, Tian Yang (2021), arXiv:2103.04254; score 2, cited by 3
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We compute the adjoint twisted Reidemeister torsion for closed oriented hyperbolic $3$-manifolds and for hyperbolic $3$-manifolds with toroidal boundary. In our formula, we consider the manifold as obtained by doing a Dehn-filling along suitable boundary components of a fundamental shadow link complement, and the formula is in terms of the logarithmic holonomy of the meridians of the boundary comp…
+- **On the trace fields of hyperbolic Dehn fillings** — Stavros Garoufalidis, BoGwang Jeon (2021), arXiv:2103.00767; score 2, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Assuming Lehmer's conjecture, we estimate the degree of the trace field K(Mp/q)$K(M_{p/q})$ of a hyperbolic Dehn filling Mp/q$M_{p/q}$ of a 1‐cusped hyperbolic 3‐manifold M$M$ by 1C(max{|p|,|q|})⩽degK(Mp/q)⩽C(max{|p|,|q|}),$$\begin{equation*} \frac{1}{C}(\max \;\lbrace |p|,|q|\rbrace)\leqslant \text{deg }K(M_{p/q}) \leqslant C(\max \;\lbrace |p|,|q|\rbrace), \end{equation*}$$where C=CM$C=C_M$ is a…
+- **Infinitely many virtual geometric triangulations** — David Futer, Emily Hamilton, Neil R. Hoffman (2021), arXiv:2102.12524; score 2, cited by 8
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We prove that every cusped hyperbolic 3‐manifold has a finite cover admitting infinitely many geometric ideal triangulations. Furthermore, every long Dehn filling of one cusp in this cover admits infinitely many geometric ideal triangulations. This cover is constructed in several stages, using results about separability of peripheral subgroups and their double cosets, in addition to a new conjugac…
+- **THE TWISTED 1-LOOP INVARIANT AND THE JACOBIAN OF PTOLEMY COORDINATES** — Seokbeom Yoon (2021), https://www.semanticscholar.org/paper/9f782f87f9a4523e9cae2bc5bc8c5bb7b734ead2; score 2, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Galois theoretic study on simultaneous representation of primes by binary quadratic forms** — Hiroto Horiba, Masanari Kida, Genki Koda (2020), https://www.semanticscholar.org/paper/a4a94c8cb9c58dd88c12535f6234bddfa880905a; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Abstract We study intrinsic Galois structure behind theorems by Kaplansky, Brink, and Mortenson on simultaneous representation of primes by binary quadratic forms with different discriminants. This study brings new theorems like theirs also in indefinite quadratic forms.
+- **N=2 superconformal characters as the residue of sl̂(2|1) affine Lie superalgebra characters by defining a new vocabulary for Jacobi theta functions** — M. Bahraminasab, M. Ghominejad (2020), https://www.semanticscholar.org/paper/21d5bfe443f9f757c5d4055d061021c262491c94; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Abstract In this paper, by defining a new vocabulary for Jacobi theta functions, namely “spectral theta functions”, we show that how remarkably the N = 2 superconformal characters are extracted by imposing a residue calculation on s l ( 2 | 1 ) affine Lie superalgebra characters in their non-unitary (non-trivial) cases. Therefore, to have more versatility in conformal quantum field theory context,…
+- **Arithmetic properties of the Herglotz function** — D. Radchenko, D. Zagier (2020), arXiv:2012.15805; score 2, cited by 17
+  - via: cites: The dilogarithm function.
+  - Abstract In this paper we study two functions F ⁢ ( x ) {F(x)} and J ⁢ ( x ) {J(x)} , originally found by Herglotz in 1923 and later rediscovered and used by one of the authors in connection with the Kronecker limit formula for real quadratic fields. We discuss many interesting properties of these functions, including special values at rational or quadratic irrational arguments as rational linear …
+- **Entropy and Diversity: The Axiomatic Approach** — T. Leinster (2020), arXiv:2012.02113; score 2, cited by 119
+  - via: cites: The dilogarithm function.
+  - The global biodiversity crisis is one of humanity's most urgent problems, but even quantifying biological diversity is a difficult mathematical and conceptual challenge. This book brings new mathematical rigour to the ongoing debate. It was born of research in category theory, is given strength by information theory, and is fed by the ancient field of functional equations. It applies the power of …
+- **A functional analysis approach to the static replication of European options** — S. Bossu, P. Carr, A. Papanicolaou (2020), https://www.semanticscholar.org/paper/15c9cc83ea6e6d0b99c9e15d4668c9351a936224; score 2, cited by 9
+  - via: cites: The dilogarithm function.
+  - The replication of any European contingent claim by a static portfolio of calls and puts with strikes forming a continuum, formally proven by Carr and Madan [Towards a theory of volatility trading. In Volatility: New Estimation Techniques for Pricing Derivatives, edited by R.A. Jarrow, Vol. 29, pp. 417–427, 1998 (Risk books)], is part of the more general theory of integral equations. We use spectr…
+- **Parity bias in partitions** — Byungchan Kim, Eunmi Kim, Jeremy Lovejoy (2020), https://www.semanticscholar.org/paper/261e562f692eb9f6d933a501a860c75c6278cd87; score 2, cited by 23
+  - via: cites: The dilogarithm function.
+  - Abstract Let p o ( n ) denote the number of partitions of n with more odd parts than even parts and let p e ( n ) denote the number of partitions of n with more even parts than odd parts. Using q -series transformations we find a generating function for p o ( n ) − p e ( n ) , which implies that p o ( n ) > p e ( n ) for all positive integers n ≠ 2 . Using combinatorial mappings we prove a stronge…
+- **Asymptotic Evaluation of a Lattice Sum Associated with the Laplacian Matrix** — Arzu Boysal, F. Ecevit, C. Y. Yıldırım (2020), arXiv:2009.05364; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - The Laplacian matrix is of fundamental importance in the study of graphs, networks, random walks on lattices, and arithmetic of curves. In certain cases, the trace of its pseudoinverse appears as the only non-trivial term in computing some of the intrinsic graph invariants. Here we study a double sum Fn which is associated with the trace of the pseudo inverse of the Laplacian matrix for certain gr…
+- **A relative version of the Turaev–Viro invariants and the volume of hyperbolic polyhedral 3‐manifolds** — Tian Yang (2020), arXiv:2009.04813; score 2, cited by 6
+  - via: cites: The dilogarithm function.
+  - We define a relative version of the Turaev–Viro invariants for an ideally triangulated compact 3‐manifold with nonempty boundary and a coloring on the edges, generalizing the Turaev–Viro invariants [36] of the manifold. We also propose the volume conjecture for these invariants whose asymptotic behavior is related to the volume of the manifold in the hyperbolic polyhedral metric [22, 23] with sing…
+- **Discrete Fourier transforms, quantum $6j$-symbols and deeply truncated tetrahedra** — Giulio Belletti, Tian Yang (2020), arXiv:2009.03684; score 2, cited by 10
+  - via: cites: The dilogarithm function.
+  - The asymptotic behavior of quantum $6j$-symbols is closely related to the volume of truncated hyperideal tetrahedra\,\cite{C}, and plays a central role in understanding the asymptotics of the Turaev-Viro invariants of $3$-manifolds. In this paper, we propose a conjecture relating the asymptotics of the discrete Fourier transforms of quantum $6j$-symbols on one hand, and the volume of deeply trunca…
+- **Geometric structures and configurations of flags in orbits of real forms** — E. Falbel, Antonin Guilloux, Qingxue Wang (2020), https://www.semanticscholar.org/paper/53cd7039783969201681cfb577f5c90532b2f53b; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+- **A classical complex ϕ4 scalar field in a gauge background** — N. Mohammedi (2020), arXiv:2007.12476; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We solve the equations of motion of a complex [Formula: see text] theory coupled to some given gauge field background. The solutions are given in both cylindrical and spherical coordinates and have finite energy.
+- **Groundstate finite-size corrections and dilogarithm identities for the twisted A1(1) , A2(1) and A2(2) models** — Alexi Morin-Duchesne, A. Klümper, P. A. Pearce (2020), arXiv:2006.08233; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - We consider the Y-systems satisfied by the A1(1) , A2(1) , A2(2) vertex and loop models at roots of unity with twisted boundary conditions on the cylinder. The vertex models are the 6-, 15- and Izergin–Korepin 19-vertex models respectively. The corresponding loop models are the dense, fully packed and dilute Temperley–Lieb loop models respectively. For all three models, our focus is on roots of un…
+- **The FKB invariant is the 3d index** — Stavros Garoufalidis, R. van der Veen (2020), arXiv:2003.00283; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We identify the q-series associated to an 1-efficient ideal triangulation of a cusped hyperbolic 3-manifold by Frohman and Kania-Bartoszynska with the 3D-index of Dimofte-Gaiotto-Gukov. This implies the topological invariance of the $q$-series of Frohman and Kania-Bartoszynska for cusped hyperbolic 3-manifolds. Conversely, we identify the tetrahedron index of Dimofte-Gaiotto-Gukov as a limit of qu…
+- **Higher-rank zeta functions for elliptic curves** — L. Weng, D. Zagier (2020), https://www.semanticscholar.org/paper/6ef52c8edb66652191921a999166c5659d12b913; score 2, cited by 6
+  - via: cites: The dilogarithm function.
+  - Significance The Riemann zeta function and the Riemann hypothesis concerning its zeros are perhaps the most famous function and most famous conjecture in all of number theory. Almost 100 years ago, Artin defined an analog, the “Artin zeta function,” for a curve (one-dimensional variety) over a finite field. In 2005, L.W. found a whole series of zeta functions for curves over finite fields, includi…
+- **Bernoulli Operators and Dirichlet Series** — B. Ion (2020), arXiv:2002.03879; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - We introduce and study some (infinite order) discrete derivative operators called Bernoulli operators. They are associated to a class of power series (tame power series), which include power series that converge in the unit disk, have at most a pole singularity at $z=1$, and have analytic continuation to the unit disk centered at $z=1$ with possible isolated singularities of Mittag-Leffler type. W…
+- **Topics in Stochastic Geometry Convex Hullls of Random Walks** — J. Randon-Furling (2020), https://www.semanticscholar.org/paper/f93fc11c61684dff6128ee66e9062aefb723e647; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Topological conformal field theories from gauge-fixed topological gauge theories: a case study** — D. R. Youmans (2020), https://www.semanticscholar.org/paper/3cb918185e55f888e222cc44bbeb086c5497db5a; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **l-restricted Q-systems and quantum affine algebras** — Anne-Sophie Gleitz (2020), https://www.semanticscholar.org/paper/b03a8c67724ec76a448ecdecf7506debc7d5231d; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Algebra of quantum $$ \mathcal{C} $$-polynomials** — A. Mironov, A. Morozov (2020), arXiv:2009.11641; score 2, cited by 0
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - Knot polynomials colored with symmetric representations of $SL_q(N)$ satisfy difference equations as functions of representation parameter, which look like quantization of classical ${\cal A}$-polynomials. However, they are quite difficult to derive and investigate. Much simpler should be the equations for coefficients of differential expansion nicknamed quantum ${\cal C}$-polynomials. It turns ou…
+- **Differential transcendence of Bell numbers and relatives: A Galois theoretic approach** — A. Bostan, L. Di Vizio, K. Raschel (2020), arXiv:2012.15292; score 2, cited by 9
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - abstract:In 2003 Klazar proved that the ordinary generating function of the sequence of Bell numbers is differentially transcendental over the field $\C(\{t\})$ of meromorphic functions at $0$. We show that Klazar's result is an instance of a general phenomenon that can be proven in a compact way using difference Galois theory. We present the main principles of this theory in order to prove a gene…
+- **Asymptotics and statistics on Fishburn matrices: Dimension distribution and a conjecture of Stoimenow** — Hsien-Kuei Hwang, E. Y. Jin, M. Schlosser (2020), arXiv:2012.13570; score 2, cited by 4
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We establish the asymptotic normality of the dimension of large‐size random Fishburn matrices by a complex‐analytic approach. The corresponding dual problem of size distribution under large dimension is also addressed and follows a quadratic type normal limit law. These results represent the first of their kind and solve two open questions raised in the combinatorial literature. They are presented…
+- **Proof of a bi-symmetric septuple equidistribution on ascent sequences** — E. Y. Jin, M. Schlosser (2020), arXiv:2010.01435; score 2, cited by 5
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - It is well known since the seminal work by Bousquet-Melou, Claesson, Dukes and Kitaev (2010) that certain refinements of the ascent sequences with respect to several natural statistics are in bijection with corresponding refinements of $({\bf2+2})$-free posets and permutations that avoid a bivincular pattern. Different multiply-refined enumerations of ascent sequences and other bijectively equival…
+- **Transport of patterns by Burge transpose** — Giulio Cerbai, Anders Claesson (2020), arXiv:2005.07950; score 2, cited by 21
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We take the first steps in developing a theory of transport of patterns from Fishburn permutations to (modified) ascent sequences. Given a set of pattern avoiding Fishburn permutations, we provide an explicit construction for the basis of the corresponding set of modified ascent sequences. Our approach is in fact more general and can transport patterns between permutations and equivalence classes …
+- **Masur–Veech volumes of quadratic differentials and their asymptotics** — Di Yang, D. Zagier, You-Jin Zhang (2020), arXiv:2005.02275; score 2, cited by 17
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Based on the Chen--Moller--Sauvaget formula, we apply the theory of integrable systems to derive three equations for the generating series of the Masur--Veech volumes ${\rm Vol} \, \mathcal{Q}_{g,n}$ associated with the principal strata of the moduli spaces of quadratic differentials, and propose refinements of the conjectural formulas given in [12,4] for the large genus asymptotics of ${\rm Vol} …
+- **Black holes and large N complex saddles in 3D-3D correspondence** — Sunjin Choi, Dongmin Gang, Nakwoo Kim (2020), arXiv:2012.10944; score 2, cited by 8
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We study the large N sign oscillation of the twisted indices for 3D theories of class ℛ obtained from M5-branes wrapped on a hyperbolic 3-manifold. Holographically, the oscillatory behavior can be understood from the imaginary part of on-shell actions for the two Euclidean supergravity solutions, Bolt± with p = 0, which are Wick rotation of magnetically charged AdS4 black holes. The two solutions …
+- **Angle structures on $3$-manifolds** — A. Mellit (2020), arXiv:2011.12279; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Given a compact oriented triangulated $3$-manifold we find a non-trivial condition satisfied by certain labelings of the tetrahedra by elements of an arbitrary abelian group which we call angle structures. Smoothness of the manifold is used in an essential way. This is inspired by the notion of the volume of hyperbolic manifolds, which would correspond to the case when the abelian group is the mul…
+- **The deformation space of nonorientable
+hyperbolic 3–manifolds** — Juan Luis Dur'an Batalla, J. Porti (2020), arXiv:2011.01027; score 2, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We consider non-orientable hyperbolic 3-manifolds of finite volume $M^3$. When $M^3$ has an ideal triangulation $\Delta$, we compute the deformation space of the pair $(M^3, \Delta)$ (its Neumann Zagier parameter space). We also determine the variety of representations of $\pi_1(M^3)$ in $\mathrm{Isom}(\mathbb{H}^3)$ in a neighborhood of the holonomy. As a consequence, when some ends are non-orien…
+- **Twisted $L^2$-torsion on the character variety** — Léo Bénard, Jean Raimbault (2020), arXiv:2009.06581; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We define a twisted $L^2$-torsion on the character variety of 3-manifold $M$ and study some of its properties. In the case where $M$ is hyperbolic of finite volume, we prove that the $L^2$-torsion is a real analytic function on a neighborhood of any lift of the holonomy representation.
+- **Towards Super Teichm\"uller Spin TQFT** — Nezhla Aghaei, M. Pawelkiewicz, M. Yamazaki (2020), arXiv:2008.09829; score 2, cited by 3
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The quantization of the Teichm\"uller theory has led to the formulation of the so-called Teichm\"uller TQFT for 3-manifolds. In this paper we initiate the study of "supersymmetrization" of the Teichm\"uller TQFT, which we call the super Teichm\"uller spin TQFT. We obtain concrete expressions for the partition functions of the super Teichm\"uller spin TQFT for a class of spin 3-manifold geometries,…
+- **Geometric triangulations and highly twisted links** — Sophie L. Ham, Jessica S. Purcell (2020), arXiv:2005.11899; score 2, cited by 16
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - It is conjectured that every cusped hyperbolic 3-manifold admits a geometric triangulation, i.e. it is decomposed into positive volume ideal hyperbolic tetrahedra. Here, we show that sufficiently highly twisted knots admit a geometric triangulation. In addition, by extending work of Gueritaud and Schleimer, we also give quantified versions of this result for infinite families of examples.
+- **On anomalous subvarieties of A-polynomials of hyperbolic 3-manifolds** — BoGwang Jeon (2020), https://www.semanticscholar.org/paper/4439e38b468ad82330aa0db74acc4322cab05873; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **On anomalous subvarieties of holonomy varieties of hyperbolic 3-manifolds** — BoGwang Jeon (2020), arXiv:2005.02481; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The goal of this paper is to explore the interplay between two seemingly distinct fields. More precisely, let $\mathcal{M}$ be an $n$-cusped hyperbolic $3$-manifold with rationally independent cusp shapes, and $\mathcal{X}$ be its holonomy variety. We study the structure of anomalous subvarieties of $\mathcal{X}$, a concept originating in arithmetic geometry, and relate it to various geometric pro…
+- **A-polynomials, Ptolemy varieties and Dehn filling** — Joshua A. Howie, Daniel V. Mathews, Jessica S. Purcell (2020), https://www.semanticscholar.org/paper/c6412a3b8475d6b84ed28d01aa380d4b3e3d51dc; score 2, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **A-polynomials, Ptolemy equations and Dehn filling** — Joshua A. Howie, Daniel V. Mathews, Jessica S. Purcell (2020), arXiv:2002.10356; score 2, cited by 8
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The A-polynomial encodes hyperbolic geometric information on knots and related manifolds. Historically, it has been difficult to compute, and particularly difficult to determine A-polynomials of infinite families of knots. Here, we compute A-polynomials by starting with a triangulation of a manifold, then using symplectic properties of the Neumann-Zagier matrix encoding the gluings to change the b…
+- **A Survey of the Impact of Thurston’s Work on Knot Theory** — M. Sakuma (2020), arXiv:2002.00564; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This is a survey of the impact of Thurston's work on knot theory, laying emphasis on the two characteristic features, rigidity and flexibility, of 3-dimensional hyperbolic structures. We also lay emphasis on the role of the classical invariants, the Alexander polynomial and the homology of finite branched/unbranched coverings.
+- **C O ] 1 5 M ay 2 01 9 Partitions and the maximal excludant** — Shane Chern (2019), https://www.semanticscholar.org/paper/af5fad49126ff84c62a91368e8572be8c4d381b3; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **Some Elementary Partition Inequalities and Their Implications** — A. Berkovich, A. Uncu (2019), https://www.semanticscholar.org/paper/386e39ef0834d97037904d58d6562357b167ed11; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We prove various inequalities between the number of partitions with the bound on the largest part and some restrictions on occurrences of parts. We explore many interesting consequences of these partition inequalities. In particular, we show that for L≥1\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage…
+- **Vanishing of the coefficients of a half Lerch sum** — Shi-Chao Chen (2019), https://www.semanticscholar.org/paper/cc52d40cc332bbb2016e7fb3e0dc17fda4799b96; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We consider the vanishing problem on a [Formula: see text]-series related to Lerch sum and the first moment of crank partitions and overpartitions. We prove that almost all of the coefficients of this series vanish. We also bound the small values of the coefficients, which improve recent work of Xiong.
+- **Vafa–Witten Theory and Iterated Integrals of Modular Forms** — Jan Manschot (2019), https://www.semanticscholar.org/paper/c8d3e53754a355b1e48b5359d848ce3260f57534; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+- **Sequences, q-multinomial Identities, Integer Partitions with Kinds, and Generalized Galois Numbers** — Adrian Avalos, M. Bly (2019), arXiv:1910.11286; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - Using sequences of finite length with positive integer entries and the inversion statistic on such sequences, a collection of binomial and multinomial identities are extended to their q-analog form via combinatorial proofs. Using the major index statistic on sequences, a connection between finite differences of the coefficients of generalized Galois numbers and integer partitions with kinds is est…
+- **Three point energy correlators in the collinear limit: symmetries, dualities and analytic results** — Hao Chen, M. Luo, I. Moult, Tong-Zhi Yang (2019), arXiv:1912.11050; score 2, cited by 74
+  - via: cites: The dilogarithm function.
+  - Energy Correlators measure the energy deposited in multiple detectors as a function of the angles between the detectors. In this paper, we analytically compute the three particle correlator in the collinear limit in QCD for quark and gluon jets, and also in N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepa…
+- **Extended Goldman symplectic structure in Fock–Goncharov coordinates** — M. Bertola, D. Korotkin (2019), arXiv:1910.06744; score 2, cited by 11
+  - via: cites: The dilogarithm function.
+  - Given an oriented graph on a punctured Riemann surface of arbitrary genus, we define a canonical symplectic structure over the set of flat connections on the dual graph, and show that it is invariant under natural transformations. We use this notion to identify the canonical non-degenerate extension of Goldman's symplectic form on the $SL(n)$ character variety with a the form associated to a suita…
+- **Next-to-Leading Order QCD Corrections to Heavy-Flavour Production in Neutral Current DIS** — F. Hekhorn (2019), arXiv:1910.01536; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - The calculations for the production of heavy quarks in deeply inelastic scattering (DIS) can be seen as an illustrative example in the framework of perturbative Quantum Chromo Dynamics (pQCD). In this thesis, I give an overview of all steps that are required for this computation. First, I give an introduction to the fundamental theoretical basics. Next, I present the calculation of the matrix elem…
+- **On the l.c.m. of random terms of binary recurrence sequences** — C. Sanna (2019), arXiv:1909.04342; score 2, cited by 9
+  - via: cites: The dilogarithm function.
+  - For every positive integer $n$ and every $\delta \in [0,1]$, let $B(n, \delta)$ denote the probabilistic model in which a random set $A \subseteq \{1, \dots, n\}$ is constructed by choosing independently every element of $\{1, \dots, n\}$ with probability $\delta$. Moreover, let $(u_k)_{k \geq 0}$ be an integer sequence satisfying $u_k = a_1 u_{k - 1} + a_2 u_{k - 2}$, for every integer $k \geq 2$…
+- **Independence polynomials and hypergeometric series** — D. Radchenko, F. Rodriguez-Villegas (2019), arXiv:1908.11231; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - Let Γ be a simple graph and IΓ(x) its multivariate independence polynomial. The main result of this paper is the characterization of chordal graphs as the only Γ for which the power series expansion of IΓ−1(x) is Horn hypergeometric.
+- **On functional equations for Nielsen polylogarithms** — Steven Charlton, H. Gangl, D. Radchenko (2019), arXiv:1908.04770; score 2, cited by 14
+  - via: cites: The dilogarithm function.
+  - We derive new functional equations for Nielsen polylogarithms. We show that, when viewed modulo $\mathrm{Li}_5$ and products of lower weight functions, the weight $5$ Nielsen polylogarithm $S_{3,2}$ satisfies the dilogarithm five-term relation. We also give some functional equations and evaluations for Nielsen polylogarithms in weights up to 8, and general families of identities in higher weight.
+- **Improved Estimation of the Distance between Covariance Matrices** — Malik Tiomoko, Romain Couillet, E. Moisan, S. Zozor (2019), https://www.semanticscholar.org/paper/e4b8d7dad7aa5fdd3d53ca0bd0f1ab7f3fe7c6b2; score 2, cited by 6
+  - via: cites: The dilogarithm function.
+  - A wide range of machine learning and signal processing applications involve data discrimination through covariance matrices. A broad family of metrics, among which the Frobe-nius, Fisher, Bhattacharyya distances, as well as the Kullback-Leibler or Rényi divergences, are regularly exploited. Not being directly accessible, these metrics are usually assessed through empirical sample covariances. We s…
+- **Dilogarithm identities for solutions to Pell’s equation in terms of continued fraction convergents** — M. Bridgeman (2019), arXiv:1903.04074; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - We describe a new connection between the dilogarithm function and the solutions of Pell’s equation x2-ny2=±1\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$x^2-ny^2 = \pm 1$$\end{document}. For each solution x, y to Pe…
+- **Polylogarithms, Bloch complexes, and quiver mutations** — Christian K. Zickert (2019), https://www.semanticscholar.org/paper/e07c6361fd91b4b666ddc640ea58d34a4f107286; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Two-Dimensional Non-abelian BF Theory in Lorenz Gauge as a Solvable Logarithmic TCFT** — A. Losev, P. Mnev, D. R. Youmans (2019), arXiv:1902.02738; score 2, cited by 3
+  - via: cites: The dilogarithm function.
+  - We study two-dimensional non-abelian BF theory in Lorenz gauge and prove that it is a topological conformal field theory. This opens the possibility to compute topological string amplitudes (Gromov–Witten invariants). We found that the theory is exactly solvable in the sense that all correlators are given by finite-dimensional convergent integrals. Surprisingly, this theory turns out to be logarit…
+- **Logarithm and dilogarithm** — J. Kramer, Anna-Maria von Pippich (2019), https://www.semanticscholar.org/paper/c4589fc761011247d3fc3b6fa37d7f45886a28ad; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Toric quiver asymptotics and Mahler measure: N = 2 BPS states** — A. Zahabi (2019), https://www.semanticscholar.org/paper/00cc214b40d047c641ba096e690e55b68bb6fe49; score 2, cited by 9
+  - via: cites: The dilogarithm function.
+- **A Survey on the Conjecture of Lehmer and the Conjecture of Schinzel-Zassenhaus** — J. Verger-Gaugry (2019), https://www.semanticscholar.org/paper/0647f0ddf36a40edd05fdd12eb8897ae0eb32ef3; score 2, cited by 8
+  - via: cites: The dilogarithm function.
+- **Microscopic entropy of rotating electrically charged AdS4 black holes from field theory localization** — J. Nian, L. A. Pando Zayas (2019), arXiv:1909.07943; score 2, cited by 74
+  - via: cites: Asymptotics of Nahm sums at roots of unity
+  - We employ supersymmetric localization to determine the exact partition function of 3d N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document} = 2 gauge theories on a background given by a round S…
+- **Quantum Statistical Mechanics of the Absolute Galois Group** — Y. Manin, M. Marcolli (2019), arXiv:1907.13545; score 2, cited by 6
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - We present possible extensions of the quantum statistical mechanical formulation of class field theory to the non-abelian case, based on the action of the absolute Galois group on Grothendieck's dessins d'enfant, the embedding in the Grothendieck-Teichmuller group, and the Drinfeld-Ihara involution.
+- **A new decomposition of ascent sequences and Euler-Stirling statistics** — Shi-Shuo Fu, E. Y. Jin, Zhi-Cong Lin, Sherry H. F. Yan (2019), arXiv:1909.07277; score 2, cited by 21
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - As shown by Bousquet-Melou--Claesson--Dukes--Kitaev (2010), ascent sequences can be used to encode $({\bf2+2})$-free posets. It is known that ascent sequences are enumerated by the Fishburn numbers, which appear as the coefficients of the formal power series $$\sum_{m=1}^{\infty}\prod_{i=1}^m (1-(1-t)^i).$$ In this paper, we present a novel way to recursively decompose ascent sequences, which lead…
+- **Counting self-dual interval orders Vít Jelínek** — V. Jelínek (2019), https://www.semanticscholar.org/paper/c3887b68ae5e918f1251a1a7f7e3a07a43a19c18; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Equidistributed statistics on Fishburn matrices and permutations Dandan** — Chen, Sherry H. F. Yan (2019), https://www.semanticscholar.org/paper/79a9125499bf93347468c6e2a93db7a9ac84bca2; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **On the Asymptotics of Connected Chord Diagrams** — Ali Assem Mahmoud (2019), https://www.semanticscholar.org/paper/2dd479898c95c87ded9d725bafc79bea2e261853; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Appendix A Background on Modules and Linear Algebra** —  (2019), https://www.semanticscholar.org/paper/8b7585aacb9387834e11082ef59925c5eba5fc90; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **University of Birmingham Connected chord diagrams and bridgeless maps** — J. Courtiel (2019), https://www.semanticscholar.org/paper/9c415fc87db8d182b83cdc2e5756b79c4f969643; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **The Trace Field of Hyperbolic Gluings** — Olivier Mila (2019), arXiv:1911.13157; score 2, cited by 9
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  -   We determine the adjoint trace field of gluings of general hyperbolic manifolds. This provides a new method to prove the nonarithmeticity of gluings, which can be applied to the classical construction of Gromov and Piatetski-Shapiro (and generalizations) as well as certain gluings of pieces of commensurable arithmetic manifolds. As an application, we give many new examples of nonarithmetic gluin…
+- **Low dilatation pseudo-Anosovs on punctured surfaces and volume.** — Shi-Xuan Li (2019), arXiv:1912.13299; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - For a pseudo-Anosov homeomorphism f on a closed surface of genus $$g\ge 2$$ g ≥ 2 , for which the entropy is on the order $$\frac{1}{g}$$ 1 g (the lowest possible order), Farb-Leininger-Margalit showed that the volume of the mapping torus is bounded, independent of g . We show that the analogous result fails for a surface of fixed genus g with n punctures, by constructing pseudo-Anosov homeomorphi…
+- **Reidemeister torsion, complex volume and the
+Zograf infinite product for hyperbolic 3–manifolds** — Jinsung Park (2019), https://www.semanticscholar.org/paper/43f2aaf911a9f788912483bc397a4a662a43773b; score 2, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We prove an equality which involves Reidemeister torsion, complex volume and the Zograf inﬁnite product for hyperbolic 3 –manifolds.
+- **Gluing equations for real projective structures on 3-manifolds** — Samuel A. Ballas, Alex Casella (2019), arXiv:1912.12508; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Given an orientable ideally triangulated 3-manifold M, we define a system of real valued equations and inequalities whose solutions can be used to construct projective structures on M. These equations represent a unifying framework for the classical Thurston gluing equations in hyperbolic geometry and their more recent counterparts in Anti-de Sitter and half-pipe geometry. Moreover, these equation…
+- **From veering triangulations to link spaces and back again** — S. Schleimer, Henry Segerman (2019), arXiv:1911.00006; score 2, cited by 21
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Agol introduced veering triangulations of mapping tori as a tool for understanding the surgery parents of pseudo-Anosov mapping tori. Gueritaud gave a new construction of veering triangulations of mapping tori using the orbit spaces of their suspension flows. Generalizing this, Agol and Gueritaud announced a method that, given a closed manifold with a pseudo-Anosov flow (without perfect fits), pro…
+- **Rigidity in hyperbolic Dehn filling** — Ian Agol, BoGwang Jeon (2019), arXiv:1910.11159; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This paper concerns with a rigidity of core geodesics in hyperbolic Dehn fillings. For instance, for an $n$-cusped hyperbolic $3$-manifold $M$ having non-symmetric cusp shapes, we show any Dehn filling of $M$ with sufficiently large coefficient is uniquely determined by the product of the holonomies of its core geodesics. We also explore various implications of the main results. An appendix by I. …
+- **Generic hyperbolic knot complements without hidden symmetries** — Eric B. Chesebro, Jason DeBlois, Priyadip Mondal (2019), arXiv:1910.04712; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We establish a pair of criteria for proving that most knot complements obtained as Dehn fillings of a given two-component hyperbolic link complement lack hidden symmetries. To do this, we use certain rational functions on varieties associated to the link. We apply our criteria to show that among certain infinite families of knot complements, all but finitely many members lack hidden symmetries.
+- **Lightlike and ideal tetrahedra** — C. Meusburger, C. Scarinci (2019), arXiv:1909.00932; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We give a unified description of tetrahedra with lightlike faces in 3d anti-de Sitter, de Sitter and Minkowski spaces and of their duals in 3d anti-de Sitter, hyperbolic and half-pipe spaces. We show that both types of tetrahedra are determined by a generalized cross-ratio with values in a commutative 2d real algebra that generalizes the complex numbers. Equivalently, tetrahedra with lightlike fac…
+- **Exotic Mazur manifolds and knot trace invariants** — Kyle Hayden, Thomas E. Mark, Lisa Piccirillo (2019), arXiv:1908.05269; score 2, cited by 26
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - From a handlebody-theoretic perspective, the simplest compact, contractible 4-manifolds, other than the 4-ball, are Mazur manifolds. We produce the first pairs of Mazur manifolds that are homeomorphic but not diffeomorphic. Our diffeomorphism obstruction comes from our proof that the knot Floer homology concordance invariant $\nu$ is an invariant of the smooth 4-manifold associated to a knot in th…
+- **Effective bilipschitz bounds on drilling and filling** — David Futer, Jessica S. Purcell, S. Schleimer (2019), arXiv:1907.13502; score 2, cited by 54
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This paper proves explicit bilipschitz bounds on the change in metric between the thick part of a cusped hyperbolic 3-manifold N and the thick part of any of its long Dehn fillings. Given a bilipschitz constant J > 1 and a thickness constant epsilon > 0, we quantify how long a Dehn filling suffices to guarantee a J-bilipschitz map on epsilon-thick parts. A similar theorem without quantitative cont…
+- **Verified computations for closed hyperbolic 3‐manifolds** — Matthias Goerner (2019), arXiv:1904.12095; score 2, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Extending methods first used by Casson, we show how to verify a hyperbolic structure on a finite triangulation of a closed 3‐manifold using interval arithmetic methods. A key ingredient is a new theoretical result (akin to a theorem by Neumann–Zagier and Moser for ideal triangulations on which HIKMOT is based) showing that there is a redundancy among the edge equations if the edges avoid ‘gimbal l…
+- **Jointly primitive knots and surgeries between lens spaces** — K. L. Baker, Neil R. Hoffman, Joan E. Licata (2019), arXiv:1904.03268; score 2, cited by 3
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This paper describes a Dehn surgery approach to generating asymmetric hyperbolic manifolds with two distinct lens space fillings. Such manifolds were first identified  in work of Dunfield-Hoffman-Licata as the result of a computer search of the SnapPy census, but the current work establishes a topological framework for constructing vastly many more such examples. We introduce the notion of a ``joi…
+- **New geometric triangulations for complements of twist knots** — Fathi ben Aribi, Eiichi Piguet-Nakazawa (2019), https://www.semanticscholar.org/paper/c2e15ba54204549133f5e649b51dd57f75a990d7; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Limits of sequences of pseudo-Anosov maps and
+of hyperbolic 3–manifolds** — S. Bonnot, A. D. de Carvalho, Juan González-Meneses, T. Hall (2019), arXiv:1902.05513; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - There are two objects naturally associated with a braid $\beta\in B_n$ of pseudo-Anosov type: a (relative) pseudo-Anosov homeomorphism $\varphi_\beta\colon S^2\to S^2$; and the finite volume complete hyperbolic structure on the 3-manifold $M_\beta$ obtained by excising the braid closure of $\beta$, together with its braid axis, from $S^3$. We show the disconnect between these objects, by exhibitin…
+- **BRANCHED CAUCHY–RIEMANN STRUCTURES ON ONCE-PUNCTURED TORUS BUNDLES** — Alex Casella (2019), arXiv:1902.03662; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Unlike in hyperbolic geometry, the monodromy ideal triangulation of a hyperbolic once-punctured torus bundle $M_f$ has no natural geometric realisation in Cauchy-Riemann (CR) space. By introducing a new type of $3$--cell, we construct a different cell decomposition $\mathcal{D}_f$ of $M_f$ that is always realisable in CR space. As a consequence, we show that every hyperbolic once-punctured torus b…
+- **Hyperbolic Geometry and Knot Theory** — Jessica S. Purcell (2019), https://www.semanticscholar.org/paper/43cc18f0f2598ed99c3926e8eb5620abb07bd3bf; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Modular forms and Quantum knot invariants** — K. Hikami (2018), https://www.semanticscholar.org/paper/a98d960c9609c6d5a5a1b92d67c2b58c0a0d3d5c; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Torus knots and quantum modular forms
+- **Temperature-reflection II: Modular Invariance and T-reflection** — David A. McGady (2018), arXiv:1806.09873; score 2, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - In this paper, we present robust evidence that general finite temperature quantum field theory (QFT) path integrals are invariant under reflecting temperatures to negative values (T-reflection), up to a possible anomaly phase. Our main focus is on two-dimensional conformal field theories (2d CFTs) on the two-torus. Modular invariance for 2d CFT path integrals follows from demanding invariance unde…
+- **A glimpse of 2D and 3D quantum field theories through number theory** — F. Ferrari (2018), https://www.semanticscholar.org/paper/895d112d13f3c953c378a832662aa02fd781cfb4; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Limit Shapes for the Asymmetric Five Vertex Model** — J. de Gier, R. Kenyon, Samuel S. Watson (2018), arXiv:1812.11934; score 2, cited by 38
+  - via: cites: The dilogarithm function.
+  - We compute the free energy and surface tension function for the five-vertex model, a model of non-intersecting monotone lattice paths on the grid in which each corner gets a weight r>0\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \beg…
+- **Toric quiver asymptotics and Mahler measure: $$ \mathcal{N}=2 $$ BPS states** — A. Zahabi (2018), arXiv:1812.10287; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - Abstract    The BPS sector in     $$ \mathcal{N}=2 $$    N  =  2      , four-dimensional toric quiver gauge theories has previously been studied using the crystal melting model and dimer model. We introduce the Mahler measure associated with the statistical dimer model to study the large N limit of these quiver gauge theories. In this limit, the generating function of BPS states in a general toric…
+- **Hermite–Hadamard inequalities and their applications** — M. Mihai, M. Awan, M. Noor, Jong Kyu Kim (2018), https://www.semanticscholar.org/paper/404d256a6181e29034d284f61dbb80c8ec40bc39; score 2, cited by 20
+  - via: cites: The dilogarithm function.
+  - New Hermite–Hadamard type inequalities are established. Some corresponding examples are also discussed in detail.
+- **Exploring 5d BPS Spectra with Exponential Networks** — Sibasish Banerjee, Pietro Longhi, Mauricio Romo (2018), arXiv:1811.02875; score 2, cited by 40
+  - via: cites: The dilogarithm function.
+  - We develop geometric techniques for counting BPS states in five-dimensional gauge theories engineered by M theory on a toric Calabi–Yau threefold. The problem is approached by studying framed 3d–5d wall-crossing in the presence of a single M5 brane wrapping a special Lagrangian submanifold L. The spectrum of 3d–5d BPS states is encoded by the geometry of the manifold of vacua of the 3d–5d system, …
+- **A Variational Perspective on Continuum Limits of ABS and Lattice GD Equations** — Mats Vermeeren (2018), arXiv:1811.01855; score 2, cited by 12
+  - via: cites: The dilogarithm function.
+  - A pluri-Lagrangian structure is an attribute of integrability for lattice equations and for hierarchies of differential equations. It combines the notion of multi-dimensional consistency (in the discrete case) or commutativity of the flows (in the continuous case) with a variational principle. Recently we developed a continuum limit procedure for pluri-Lagrangian systems, which we now apply to mos…
+- **On the potential functions for a link diagram** — Seokbeom Yoon (2018), arXiv:1810.09080; score 2, cited by 5
+  - via: cites: The dilogarithm function.
+  - Cho and Murakami defined the potential function for a link [Formula: see text] in [Formula: see text] whose critical point, slightly different from the usual sense, corresponds to a boundary-parabolic representation [Formula: see text]. They also showed that the volume and Chern–Simons invariant of [Formula: see text] can be computed from the potential function with its partial derivatives. In thi…
+- **Random matrix-improved estimation of covariance matrix distances** — Romain Couillet, Malik Tiomoko, S. Zozor, E. Moisan (2018), arXiv:1810.04534; score 2, cited by 13
+  - via: cites: The dilogarithm function.
+  - Given two sets $x_1^{(1)},\ldots,x_{n_1}^{(1)}$ and $x_1^{(2)},\ldots,x_{n_2}^{(2)}\in\mathbb{R}^p$ (or $\mathbb{C}^p$) of random vectors with zero mean and positive definite covariance matrices $C_1$ and $C_2\in\mathbb{R}^{p\times p}$ (or $\mathbb{C}^{p\times p}$), respectively, this article provides novel estimators for a wide range of distances between $C_1$ and $C_2$ (along with divergences be…
+- **Gate-Recessed E-mode p-Channel HFET With High On-Current Based on GaN/AlN 2D Hole Gas** — S. Bader, R. Chaudhuri, K. Nomoto, A. Hickman (2018), arXiv:1809.04012; score 2, cited by 85
+  - via: cites: The dilogarithm function.
+  - High-performance p-channel transistors are crucial to implementing efficient complementary circuits in wide-bandgap electronics, but progress on such devices has lagged far behind their powerful electron-based counterparts due to the inherent challenges of manipulating holes in wide-gap semiconductors. Building on recent advances in materials growth, this work sets simultaneous records in both on-…
+- **Quantum mirrors of log Calabi–Yau surfaces and higher-genus curve counting** — Pierrick Bousseau (2018), arXiv:1808.07336; score 2, cited by 26
+  - via: cites: The dilogarithm function.
+  - Gross, Hacking and Keel have constructed mirrors of log Calabi–Yau surfaces in terms of counts of rational curves. Using $q$-deformed scattering diagrams defined in terms of higher-genus log Gromov–Witten invariants, we construct deformation quantizations of these mirrors and we produce canonical bases of the corresponding non-commutative algebras of functions.
+- **A lattice sum involving the cosine function** — Arzu Boysal, F. Ecevit, C. Y. Yıldırım (2018), https://www.semanticscholar.org/paper/a9f062429b1c0405d44c143823db01b932f423f6; score 2, cited by 3
+  - via: cites: The dilogarithm function.
+  - Abstract In this article we prove that, as n → ∞ , ∑ j , k = 1 n − 1 1 3 − cos ⁡ 2 π j n − cos ⁡ 2 π k n − cos ⁡ 2 π ( j + k ) n ∼ n 2 log ⁡ n 3 π . We also obtain the secondary term of size ≍ n 2 to be followed by an error term of size O ( log ⁡ n ) . In this work, results and techniques from classical analysis involving roles by several special functions, from number theory, and from numerical a…
+- **On the interplay between hypergeometric series, Fourier–Legendre expansions and Euler sums** — M. Cantarini, Jacopo D’Aurizio (2018), arXiv:1806.08411; score 2, cited by 54
+  - via: cites: The dilogarithm function.
+  - In this work we continue the investigation, started in Campbell et al. (On the interplay between hypergeometric functions, complete elliptic integrals and Fourier–Legendre series expansions, arXiv:1710.03221, 2017), about the interplay between hypergeometric functions and Fourier–Legendre (FL\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{a…
+- **Liouville Action and Holography on Quasi-Fuchsian Deformation Spaces** — Jinsung Park, L. Teo (2018), https://www.semanticscholar.org/paper/39eca94c0d1188a96a788f47ad6a668b928be47f; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **General Relativity from Scattering Amplitudes.** — N. Bjerrum-Bohr, P. Damgaard, G. Festuccia, L. Planté (2018), arXiv:1806.04920; score 2, cited by 287
+  - via: cites: The dilogarithm function.
+  - Weoutline the program to apply modern quantum field theory methods to calculate observables in classical general relativity through a truncation to classical terms of the multigraviton, two-body, on-shell scattering amplitudes between massive fields. Since only long-distance interactions corresponding to nonanalytic pieces need to be included, unitarity cuts provide substantial simplifications for…
+- **Principal subspaces of twisted modules for certain lattice vertex operator algebras** — Michael Penn, Christopher Sadowski, Gautam Webb (2018), arXiv:1804.09230; score 2, cited by 11
+  - via: cites: The dilogarithm function.
+  - This is the third in a series of papers studying the vertex-algebraic structure of principal subspaces of twisted modules for lattice vertex operator algebras. We focus primarily on lattices [Formula: see text] whose Gram matrix contains only non-negative entries. We develop further ideas originally presented by Calinescu, Lepowsky, and Milas to find presentations (generators and relations) of the…
+- **Wavefunctions for a Class of Branes in Three-space** — Eric Zaslow (2018), arXiv:1803.02462; score 2, cited by 6
+  - via: cites: The dilogarithm function.
+  - Wavefunctions are proposed for a class of Lagrangian branes in three complex-dimensional space. The branes are asymptotic to Legendrian surfaces of genus g. The expansion of these wavefunctions in appropriate coordinates conjecturally encodes all-genus open Gromov-Witten invariants, i.e. the free energy of the topological open string.  This paper is written in physics language, but tries to welcom…
+- **Distributed order Hausdorff derivative diffusion model to characterize non-Fickian diffusion in porous media** — Ying-Jie Liang, Wen Chen, Wei Xu, Hong-Guang Sun (2018), arXiv:1801.09352; score 2, cited by 39
+  - via: cites: The dilogarithm function.
+  - Abstract Many theoretical and experimental results show that solute transport in heterogeneous porous media exhibits multi-scaling behaviors. To describe such non-Fickian diffusion, this work provides a distributed order Hausdorff diffusion model to describe the tracer transport in porous media. This model is proved to be equivalent with the diffusion equation model with a nonlinear time dependent…
+- **1 – 10 `-restricted Q-systems and quantum affine algebras** — Anne-Sophie Gleitz (2018), https://www.semanticscholar.org/paper/f66ca9502b999302cb2b9692ae5054511f0712c0; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Fe b 20 18 Totally positive matrices and dilogarithm identities** — A. Bytsko, A. Volkov (2018), https://www.semanticscholar.org/paper/ef116b654db6268e5644e0366365086c0f69fdfa; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Continuum limits of variational systems** — Mats Vermeeren (2018), https://www.semanticscholar.org/paper/788d723d4c873ebe37497464718e1b788c6c018d; score 2, cited by 6
+  - via: cites: The dilogarithm function.
+- **HALL–LITTLEWOOD POLYNOMIALS AND CHARACTERS OF AFFINE LIE ALGEBRAS** — S. Ole (2018), https://www.semanticscholar.org/paper/823e190f6a9059904c8a6cc5bc02505777a821e2; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+- **Équations fonctionnelles du dilogarithme** — Ismael Soudères (2018), https://www.semanticscholar.org/paper/586cee0118d48ec46bfa07b5aed62bc05d7a100f; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+  - Cet article demontre une " nouvelle " famille d'equations fonctionnelles (Eq_n) (n≥ 4) satisfaites par le dilogarithme de Rogers. Ces equations fonctionnelles refletent la combinatoire des coordonnees diedrales des espaces de modules de courbes de genres 0. Pour n = 4, on retrouve la relation de dualite et pour n = 5, la relation a 5 termes du dilogarithme. Dans une seconde partie, on demontre que…
+- **Cyclotomic factors of necklace polynomials** — T. Hyde (2018), arXiv:1811.08601; score 2, cited by 5
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - Necklace polynomials $M_d(x)$ play an important role in number theory, combinatorics, dynamics, and representation theory. In this paper we introduce and analyze the \emph{cyclotomic factor phenomenon}: the observation that for all $d\geq 1$ the $d$th necklace polynomial $M_d(x)$ is highly reducible over $\mathbb{Q}$ with the majority of their irreducible factors being cyclotomic polynomials. We s…
+- **Untrodden pathways in the theory of the restricted partition function p(n, N)** — Atul Dixit, Pramod Eyyunni, B. Maji, Garima Sood (2018), arXiv:1812.01424; score 2, cited by 9
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We obtain a finite analogue of a recent generalization of an identity in Ramanujan's Notebooks. Differentiating it with respect to one of the parameters leads to a result whose limiting case gives a finite analogue of Andrews' famous identity for $\textup{spt}(n)$. The latter motivates us to extend the theory of the restricted partition function $p(n, N)$, namely, the number of partitions of $n$ w…
+- **On Bollobás‐Riordan random pairing model of preferential attachment graph** — B. Pittel (2018), arXiv:1811.10764; score 2, cited by 3
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Bollobás‐Riordan random pairing model of a preferential attachment graph Gmn is studied. Let {Wj}j ≤ mn + 1 be the process of sums of independent exponentials with mean 1. We prove that the degrees of the first νmn≔nmm+2−ε vertices are jointly, and uniformly, asymptotic to {2(mn)1/2(Wmj1/2−Wm(j−1)1/2)}j∈[νmn] , and that with high probability (whp) the smallest of these degrees is nε(m+2)2m , at le…
+- **Equidistributed Statistics on Fishburn Matrices and Permutations** — Dandan Chen, Sherry H. F. Yan, Robin D. P. Zhou (2018), arXiv:1808.04191; score 2, cited by 12
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Recently, Jelinek conjectured that there exists a bijection between certain restricted permutations and Fishburn matrices such that the bijection verifies the equidistribution of several statistics. The main objective of this paper is to establish such a bijection.
+- **An overpartition analogue of q-binomial coefficients, II: Combinatorial proofs and (q, t)-log concavity** — Jehanne Dousse, Byungchan Kim (2018), https://www.semanticscholar.org/paper/b4035002a78da44103d863d8c64b30bdbf480000; score 2, cited by 9
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Abstract In a previous paper, we studied an overpartition analogue of Gaussian polynomials as the generating function for overpartitions fitting inside an m × n rectangle. Here, we add one more parameter counting the number of overlined parts, obtaining a two-parameter generalization [ m + n n ] ‾ q , t of Gaussian polynomials, which is also a ( q , t ) -analogue of Delannoy numbers. First we obta…
+- **Hyperbolic manifolds and pseudo-arithmeticity** — Vincent Emery, Olivier Mila (2018), arXiv:1810.12837; score 2, cited by 7
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We introduce and motivate a notion of pseudo-arithmeticity, which possibly applies to all lattices in $\mathrm{PO}(n,1)$ with $n>3$. We further show that under an additional assumption (satisfied in all known cases), the covolumes of these lattices correspond to rational linear combinations of special values of $L$-functions.
+- **Random veering triangulations are not geometric** — David Futer, Samuel J. Taylor, William Worden (2018), arXiv:1808.05586; score 2, cited by 7
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - Every pseudo-Anosov mapping class $\varphi$ defines an associated veering triangulation $\tau_\varphi$ of a punctured mapping torus. We show that generically, $\tau_\varphi$ is not geometric. Here, the word "generic" can be taken either with respect to random walks in mapping class groups or with respect to counting geodesics in moduli space. Tools in the proof include Teichm\"uller theory, the En…
+- **On the number of hyperbolic Dehn fillings of a given volume** — BoGwang Jeon (2018), arXiv:1812.04788; score 2, cited by 3
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let M be a 1-cusped hyperbolic 3-manifold whose cusp shape is quadratic. We show that there exists c=c(M) such that the number of hyperbolic Dehn fillings of M with any given volume v is uniformly bounded by c.
+- **Volume of Representations and Birationality of Peripheral Holonomy** — Antonin Guilloux (2018), https://www.semanticscholar.org/paper/9c84eff5bc97d6ee830357515d8ba848b559a7f8; score 2, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Symmetry enhancement and closing of knots in 3d/3d correspondence** — Dongmin Gang, Kazuya Yonekura (2018), https://www.semanticscholar.org/paper/d3c841ab940b86c660a9e8ad6a512d7b62bfb456; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We revisit Dimofte-Gaiotto-Gukov’s construction of 3d gauge theories associated to 3-manifolds with a torus boundary. After clarifying their construction from a viewpoint of compactification of a 6d N=20\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddside…
+- **Branched CR Structures on Once-Punctured Torus Bundles** — Alex Casella (2018), https://www.semanticscholar.org/paper/d6327c5181d1a5b70d91f895ed2f1dceb5cf5803; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Quantum Approach to Dehn Surgery Problem** — Dongmin Gang (2018), arXiv:1803.11143; score 2, cited by 3
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We propose a new algorithm for Dehn surgery problem, finding exceptional Dehn filling slopes for a given hyperbolic 3-manifold with a torus boundary, using a quantum invariant called "3D index". The invariant is defined using an ideal triangulation of the cusped 3-manifold. We test the algorithm for many examples.
+- **All-Order Volume Conjecture for Closed 3-Manifolds from Complex Chern–Simons Theory** — Dongmin Gang, Mauricio Romo, M. Yamazaki (2018), https://www.semanticscholar.org/paper/62fa378d5821c65cd8f09f1e8813567293cff689; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Symmetry enhancement and closing of knots in 3d/3d correspondence** — Dongmin Gang, Kazuya Yonekura (2018), arXiv:1803.04009; score 2, cited by 55
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - A bstractWe revisit Dimofte-Gaiotto-Gukov’s construction of 3d gauge theories associated to 3-manifolds with a torus boundary. After clarifying their construction from a viewpoint of compactification of a 6d N=20$$ \mathcal{N}=\left(2,0\right) $$ theory of A1-type on a 3-manifold, we propose a topological criterion for SU(2)/SO(3) flavor symmetry enhancement for the u(1) symmetry in the theory ass…
+- **On the volume and the Chern-Simons invariant for the hyperbolic alternating knot orbifolds** — Ji-Young Ham, J. Lee (2018), arXiv:1803.01259; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We extend the Neumann's methods and give the explicit formulae for the volume and the Chern-Simons invariant for hyperbolic alternating knot orbifolds.
+- **The volume and Chern–Simons invariant of a Dehn-filled manifold** — Seokbeom Yoon (2018), arXiv:1801.08288; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Abstract For a compact 3-manifold N with non-empty boundary, Zickert [12] gave a combinatorial formula for computing the volume and Chern–Simons invariant of a boundary parabolic representation π 1 ( N ) → PSL ( 2 , C ) . In this paper, we introduce a notion of deformed Ptolemy varieties and extend the formula of Zickert to a representation that is not necessarily boundary parabolic. This allows u…
+- **The Zilber-Pink Conjecture and the Generalized Cosmetic Surgery Conjecture** — BoGwang Jeon (2018), arXiv:1801.07819; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper, we generalize the Cosmetic Surgery Conjecture to an $n$-cusped hyperbolic $3$-manifold and prove it under the assumption of another well-known conjecture in number theory, so called the Zilber-Pink Conjecture. For $n=1$ and $2$, we show them without the assumption.
+- **Representations of a Knot Group, Their Chern–Simons Invariants, and Their Reidemeister Torsions** — H. Murakami, Y. Yokota (2018), https://www.semanticscholar.org/paper/6a65645a321e056e8d2a4476be8093aaedefa27b; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Idea of “Proof”** — H. Murakami, Y. Yokota (2018), https://www.semanticscholar.org/paper/a97fa34eb49e158da8aecf96713ba76a81daaf8a; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Some Elementary Partition Inequalities and Their Implications** — A. Berkovich, A. Uncu (2017), arXiv:1708.01957; score 2, cited by 37; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We prove various inequalities between the number of partitions with the bound on the largest part and some restrictions on occurrences of parts. We explore many interesting consequences of these partition inequalities. In particular, we show that for $$L\ge 1$$L≥1, the number of partitions with $$l-s \le L$$l-s≤L and $$s=1$$s=1 is greater than the number of partitions with $$l-s\le L$$l-s≤L and $$…
+- **Bootstrapping pentagon functions** — D. Chicherin, J. Henn, V. Mitev (2017), arXiv:1712.09610; score 2, cited by 86
+  - via: cites: The dilogarithm function.
+  - In Phys. Rev. Lett.116 (2016) 062001, the space of planar pentagon functions that describes all two-loop on-shell five-particle scattering amplitudes was introduced. In the present paper we present a natural extension of this space to non-planar pentagon functions. This provides the basis for our pentagon bootstrap program. We classify the relevant functions up to weight four, which is relevant fo…
+- **On the viscous flows of leak-out and spherical cap natation** — Rolf J. Ryham (2017), https://www.semanticscholar.org/paper/9308b17c23aeadeb0bc74fd8d8ad7c071cb06070; score 2, cited by 8
+  - via: cites: The dilogarithm function.
+- **On the Accessibility of Khoi’s Dilogarithm Identity Involving the Golden Ratio** — Fábio M. S. Lima (2017), https://www.semanticscholar.org/paper/28c21c8b79a7a71a80fe000055d53f9f80031506; score 2, cited by 6
+  - via: cites: The dilogarithm function.
+- **A proof of the Conjecture of Lehmer and of the Conjecture of Schinzel-Zassenhaus** — J. Verger-Gaugry (2017), arXiv:1709.03771; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - The conjecture of Lehmer is proved to be true. The proof mainly relies upon: (i) the properties of the Parry Upper functions f α (z) associated with the dynamical zeta functions ζ α (z) of the Renyi–Parry arithmetical dynamical systems, for α an algebraic integer α of house α greater than 1, (ii) the discovery of lenticuli of poles of ζ α (z) which uniformly equidistribute at the limit on a limit …
+- **Totally positive matrices and dilogarithm identities** — A. Bytsko, A. Volkov (2017), arXiv:1708.08445; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We show that two involutions on the variety $N_n^+$ of upper triangular totally positive matrices are related, on the one hand, to the tetrahedron equation and, on the other hand, to the action of the symmetric group $S_3$ on some subvariety of $N_n^+$ and on the set of certain functions on $N_n^+$. Using these involutions, we obtain a family of dilogarithm identities involving minors of totally p…
+- **Yang–Lee zeros of the Yang–Lee model** — G. Mussardo, R. Bonsignori, A. Trombettoni (2017), arXiv:1708.06444; score 2, cited by 10
+  - via: cites: The dilogarithm function.
+  - To understand the distribution of the Yang–Lee zeros in quantum integrable field theories we analyse the simplest of these systems given by the 2D Yang–Lee model. The grand-canonical partition function of this quantum field theory, as a function of the fugacity z and the inverse temperature β, can be computed in terms of the thermodynamics Bethe Ansatz based on its exact S-matrix. We extract the Y…
+- **On the number of segregating sites** — H. Pitters (2017), arXiv:1708.05634; score 2, cited by 42
+  - via: cites: The dilogarithm function.
+  - Consider a sample of size n drawn from a large, neutral population of haploid individuals subject to mutation whose genealogy is governed by Kingmans n-coalescent. Let Sn count the number of segregating sites in this sample under the infinitely many sites model of Kimura. For fixed sample size n the main result about Sn is due to Watterson who computed its mean and variance. In our main result, Th…
+- **Surprising identities for the hypergeometric $${}_{4}F_{3}$$4F3 function** — Jacopo D’Aurizio, Sabino Di Trani (2017), arXiv:1708.04269; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - A convolution approach leading to an explicit computation of a value of a 4F3 function is outlined. We also investigate about the role of the dilogarithm reflection formula, leading to a remarkable consequence: in some cases, values of 4F3 are given by linear combinations of a squared arctangent and a squared logarithm.
+- **The Mahler measure of a Weierstrass form** — M. Laĺın, Frank Ramamonjisoa (2017), https://www.semanticscholar.org/paper/2ee3b960d2da0ec902d8b8e313d03a4faf0c73b8; score 2, cited by 8
+  - via: cites: The dilogarithm function.
+  - We prove an identity between Mahler measures of polynomials that was originally conjectured by Boyd. The combination of this identity with a result of Zudilin leads to a formula involving a Mahler measure of a Weierstrass form of conductor 17 given in terms of L′(E, 0). Our proof involves a non-trivial identity between regulators which leads to the elliptic curve L-function being expressed in term…
+- **From Euler's play with infinite series to the anomalous magnetic moment** — I. Todorov (2017), arXiv:1804.09553; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - During a first St. Petersburg period Leonhard Euler, in his early twenties, became interested in the Basel problem: summing the series of inverse squares (posed by Pietro Mengoli in mid 17th century). In the words of Andre Weil (1989) "as with most questions that ever attracted his attention, he never abandoned it". Euler introduced on the way the alternating "phi-series", the better converging co…
+- **Ratio sets of random sets** — J. Cilleruelo, Jorge Guijarro-Ordonez (2017), arXiv:2106.04036; score 2, cited by 14
+  - via: cites: The dilogarithm function.
+  - We study the typical behaviour of the size of the ratio set A / A for a random subset $$A\subset \{1,\dots , n\}$$A⊂{1,⋯,n}. For example, we prove that $$|A/A|\sim \frac{2\text {Li}_2(3/4)}{\pi ^2}n^2 $$|A/A|∼2Li2(3/4)π2n2 for almost all subsets $$A\subset \{1,\dots ,n\}$$A⊂{1,⋯,n}. We also prove that the proportion of visible lattice points in the lattice $$A_1\times \cdots \times A_d$$A1×⋯×Ad, w…
+- **Grout Spread and Injection Period of Silica Solution and Cement Mix in Rock Fractures** — M. El Tani, H. Stille (2017), https://www.semanticscholar.org/paper/e6974ab19ed711ea451af5b4d667ef158c891847; score 2, cited by 74
+  - via: cites: The dilogarithm function.
+- **Riemann‐Hilbert Problems for the Shapes Formed by Bodies Dissolving, Melting, and Eroding in Fluid Flows** — M. Moore (2017), https://www.semanticscholar.org/paper/cd93c59528c85f01253d57a151acc5e608eb9142; score 2, cited by 42
+  - via: cites: The dilogarithm function.
+- **Number theory meets high energy physics** — I. Todorov (2017), https://www.semanticscholar.org/paper/f25b5402464d1ce696e548a2123215a6fda229e9; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+- **Partitions and Sylvester waves** — Cormac O'Sullivan (2017), arXiv:1702.03611; score 2, cited by 9
+  - via: cites: The dilogarithm function.
+  - The restricted partition function pN(n)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$p_N(n)$$\end{document} counts the partitions of the integer n into at most N parts. In the nineteenth century, Sylvester described …
+- **Perturbations of the Spence–Abel equation and deformations of the dilogarithm function** — Tobias Hartnick, A. Ott (2017), https://www.semanticscholar.org/paper/eba43f1b0a11c76f7e193232fce333566b2e1ba6; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Verallgemeinerungen von Polylogarithmen in der Berechnung von Feynman-Integralen Habilitationsschrift zur Erlangung der Lehrbefähigung für das Fach Theoretische Physik** — C. Bogner (2017), https://www.semanticscholar.org/paper/36cf3c05edd04635fb6b76d7f1d9ee72862036f5; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Surprising identities for the hypergeometric 4 F 3 function** — Jacopo D’Aurizio, Sabino Di Trani (2017), https://www.semanticscholar.org/paper/721cdbe62afdb8136214d79b32fd1382c090279f; score 2, cited by 8
+  - via: cites: The dilogarithm function.
+- **Overpartitions into distinct parts without short sequences** — Youn-seo Choi, Byungchan Kim, Jeremy Lovejoy (2017), https://www.semanticscholar.org/paper/26ab21d3332d4af4bb254bc145e499a9a5333498; score 2, cited by 11
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou
+- **Linear recursive sequences and Spec(ℤ) over 𝔽1** — L. le Bruyn (2017), https://www.semanticscholar.org/paper/e8fa2f0f3c44b53e55f11a04780b31f1f72c47d8; score 2, cited by 1
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+- **Linear recursive sequences and Spec(ℤ) over 𝔽1** — L. le Bruyn (2017), https://www.semanticscholar.org/paper/516df46060c40093715ccd6cae0331a12aabc563; score 2, cited by 2
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+- **A unified quantum SO(3) invariant for rational homology 3-spheres** — Inventiones Mathematicae (2017), https://www.semanticscholar.org/paper/6d3b6ec4af069b7e97daa63f8f4756e312acf464; score 2, cited by 0
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+- **An overpartition analogue of $q$-binomial coefficients, II: combinatorial proofs and $(q,t)$-log concavity** — Jehanne Dousse, Byungchan Kim (2017), arXiv:1701.07915; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - In a previous paper, we studied an overpartition analogue of Gaussian polynomials as the generating function for overpartitions fitting inside an $m \times n$ rectangle. Here, we add one more parameter counting the number of overlined parts, obtaining a two-parameter generalization $\overline{{m+n \brack n}}_{q,t}$ of Gaussian polynomials, which is also a $(q,t)$-analogue of Delannoy numbers. Firs…
+- **Quantum Jacobi forms and balanced unimodal sequences** — Michael Barnett, Amanda Folsom, Obinna Ukogu, William J. Wesley (2017), https://www.semanticscholar.org/paper/80ebcf7dc5bfe982cf60a03f78cca623e81a6ee1; score 2, cited by 7
+  - via: cites: Unimodal sequences and "strange'' functions: a fam
+- **The spt-function of Andrews** — William Y. C. Chen (2017), arXiv:1707.04369; score 2, cited by 7
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+  - The spt-function spt($n$) was introduced by Andrews as the weighted counting of partitions of $n$ with respect to the number of occurrences of the smallest part. In this survey, we summarize recent developments in the study of spt($n$), including congruence properties established by Andrews, Bringmann, Folsom, Garvan, Lovejoy and Ono et al., a constructive proof of the Andrews-Dyson-Rhoades conjec…
+- **Commensurability of link complements** — H. Yoshida (2017), https://www.semanticscholar.org/paper/7fb1cbe18122ebde55050e453b95ebfcf0a67676; score 2, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **On volumes of quasi-arithmetic hyperbolic lattices** — Vincent Emery (2017), https://www.semanticscholar.org/paper/64c7043899437ad01fa72c86ec23b83987a518a9; score 2, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **Infinitesimal gluing equations and the adjoint hyperbolic Reidemeister torsion** — Rafal M. Siejakowski (2017), arXiv:1710.02109; score 2, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We establish a link between the holomorphic derivatives of Thurston's hyperbolic gluing equations on an ideally triangulated finite volume hyperbolic 3-manifold and the cohomology of the sheaf of infinitesimal isometries. Moreover, we provide a geometric reformulation of the non-abelian Reidemeister torsion corresponding to the adjoint of the monodromy representation of the hyperbolic structure. T…
+- **Asymmetric L–space knots** — K. L. Baker, J. Luecke (2017), arXiv:1710.01655; score 2, cited by 16
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We construct the first examples of asymmetric L-space knots in $S^3$. More specifically, we exhibit a construction of hyperbolic knots in $S^3$ with both (i) a surgery that may be realized as a surgery on a strongly invertible link such that the result of the surgery is the double branched cover of an alternating link and (ii) trivial isometry group. In particular, this produces L-space knots in $…
+- **Quantum Hall Effect and Langlands Program** — Kazuki Ikeda (2017), arXiv:1708.00419; score 2, cited by 15
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Recent advances in the Langlands program shed light on a vast area of modern mathematics from an unconventional viewpoint, including number theory, gauge theory, representation, knot theory and etc. By applying to physics, these novel perspectives endow with a unified account of the (integer/ fractional) quantum Hall effect. The plateaus of the Hall conductance are described by Hecke eigensheaves …
+- **Every knot has characterising slopes** — M. Lackenby (2017), arXiv:1707.00457; score 2, cited by 28
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let K be a knot in the 3-sphere. A slope p / q is said to be characterising for K if whenever p / q surgery on K is homeomorphic, via an orientation-preserving homeomorphism, to p / q surgery on another knot $$K'$$K′ in the 3-sphere, then K and $$K'$$K′ are isotopic. It was an old conjecture of Gordon, proved by Kronheimer, Mrowka, Ozsváth and Szabó, that every slope is characterising for the unkn…
+- **Norms on the cohomology of hyperbolic 3-manifolds** — Jeffrey F. Brock, N. Dunfield (2017), https://www.semanticscholar.org/paper/95f0be7ad71eccc24251d87c8e4d5621da73982e; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Volumes of SLn(ℂ)–representations of hyperbolic 3–manifolds** — W. Pitsch, J. Porti (2017), arXiv:1704.01321; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let $M$ be a compact oriented three-manifold whose interior is hyperbolic of finite volume. We prove a variation formula for the volume on the variety of representations of $M$ in $\operatorname{SL}_n(\mathbb C)$. Our proof follows the strategy of Reznikov's rigidity when $M$ is closed, in particular we use Fuks' approach to variations by means of Lie algebra cohomology. When $n=2$, we get back Ho…
+- **All-Order Volume Conjecture for Closed 3-Manifolds from Complex Chern–Simons Theory** — Dongmin Gang, Mauricio Romo, M. Yamazaki (2017), arXiv:1704.00918; score 2, cited by 30
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We propose an extension of the recently-proposed volume conjecture for closed hyperbolic 3-manifolds, to all orders in perturbative expansion. We first derive formulas for the perturbative expansion of the partition function of complex Chern–Simons theory around a hyperbolic flat connection, which produces infinitely-many perturbative invariants of the closed oriented 3-manifold. The conjecture is…
+- **GENERIC HYPERBOLIC KNOT COMPLEMENTS WITHOUT HIDDEN SYMMETRIES** — Jason DeBlois (2017), https://www.semanticscholar.org/paper/737d21e68adabcb7c72bda7f0eb5530c1dd9458d; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Volume rigidity at ideal points of the character variety of hyperbolic 3-manifolds** — Stefano Francaviglia, A. Savini (2017), https://www.semanticscholar.org/paper/012cc3503c8babf18b9945c91b0cebde23d87425; score 2, cited by 11
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Character varieties and knot symmetries** — J. Porti (2017), https://www.semanticscholar.org/paper/8e39fcfaeeaf038dd05ff0d7e4adff2e138511ae; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Those are notes of the mini-course given in the school Winter Braids VII, held in Caen from February 27th to March 2nd 2017. They overview the variety of representations and characters of a three-manifold in SL2C, putting emphasis on explicit computations. The notes also discuss the canonical component of a hyperbolic knot, and a recent joint work with Luisa Paoluzzi, on the invariant components o…
+- **On the Accessibility of Khoi’s Dilogarithm Identity Involving the Golden Ratio** — F. M. Lima (2016), https://www.semanticscholar.org/paper/4dc78c34cfd2b2dd086dcc8c0836728703b6547a; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Zeta series generating function transformations related to polylogarithm functions and the k-order harmonic numbers** — M. Schmidt (2016), arXiv:1610.09666; score 2, cited by 7
+  - via: cites: The dilogarithm function.
+  - We define a new class of generating function transformations related to polylogarithm functions, Dirichlet series, and Euler sums. These transformations are given by an infinite sum over the jth derivatives of a sequence generating function and sets of generalized coefficients satisfying a non-triangular recurrence relation in two variables. The generalized transformation coefficients share a numb…
+- **Secrecy Capacity Scaling by Jamming-Aided Hierarchical Cooperation in Ad Hoc Networks** — M. G. Kang, Young-bin Kim, Junghoon Lee, Wan Choi (2016), https://www.semanticscholar.org/paper/39aff86a184833315f6b5205df605a14fbeff598; score 2, cited by 5
+  - via: cites: The dilogarithm function.
+- **The dilogarithm function and the Abel functional equation** — Z. Daróczy, Gyula Maksa (2016), https://www.semanticscholar.org/paper/169e268e440f52300d8d4d1da46f97c6bafd4cc8; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **An Extended Note on the Comparison-optimal Dual Pivot Quickselect** — Daniel Krenn (2016), arXiv:1607.05008; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+  - In this note the precise minimum number of key comparisons any dual-pivot quickselect algorithm (without sampling) needs on average is determined. The result is in the form of exact as well as asymptotic formul\ae{} of this number of a comparison-optimal algorithm. It turns out that the main terms of these asymptotic expansions coincide with the main terms of the corresponding analysis of the clas…
+- **Singularities occuring in multimaterials with transparent boundary conditions** — P. Destuynder, C. Fabre (2016), https://www.semanticscholar.org/paper/698d2376954f0b72e10dae01d5459b156af456c9; score 2, cited by 7
+  - via: cites: The dilogarithm function.
+- **Vertex-algebraic structure of principal subspaces of the basic modules for twisted Affine Kac-Moody Lie algebras of type $A_{2n-1}^{(2)}, D_n^{(2)}, E_6^{(2)}$** — Michael Penn, Christopher Sadowski (2016), arXiv:1603.02737; score 2, cited by 8
+  - via: cites: The dilogarithm function.
+  - We obtain a presentation of principal subspaces of basic modules for the twisted affine Kac-Moody Lie algebras of type $A_{2n-1}^{(2)}$, $D_n^{(2)}$ and $E_6^{(2)}$. Using this presentation, we construct exact sequences among these principal subspaces, and use these exact sequences to obtain recursions satisfied by graded dimensions of the principal subspaces. Solving these recursions, we obtain t…
+- **Statistical mechanics of ontology based annotations** — D. Hoyle, A. Brass (2016), arXiv:1605.05402; score 2, cited by 5
+  - via: cites: The dilogarithm function.
+  - We present a statistical mechanical theory of the process of annotating an object with terms selected from an ontology. The term selection process is formulated as an ideal lattice gas model, but in a highly structured inhomogeneous field. The model enables us to explain patterns recently observed in real-world annotation data sets, in terms of the underlying graph structure of the ontology. By re…
+- **Electron Transport and Charge Control in Epitaxial Graphene** — M. Winters (2016), https://www.semanticscholar.org/paper/3a3088e6a26c7c46156ff59076397aaaa8f574dc; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Higher cross-ratios and geometric functional equations for polylogarithms** — D. Radchenko (2016), https://www.semanticscholar.org/paper/edc0fe04d585419e02f945a2579e063b4f6a80ee; score 2, cited by 3
+  - via: cites: The dilogarithm function.
+- **Graphene Field Effect Devices and Circuits** — Clemens Nyffeler (2016), https://www.semanticscholar.org/paper/0e353e17069f2167005b1299328fd5beeb30f972; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - Electronics today permeate our life and existence. It has become nearly impossible to evade any dependence on electronic devices that surround us every day - computers, phones, televisions. But also other objects become increasingly "smart" - watches, cars, coffee machines, even entire buildings. Without necessarily being aware of it, every person in our modern world is the owner of billions, prob…
+- **Local zeta factors and geometries under $\operatorname{Spec}\mathbf Z$@@@Local zeta factors and geometries under $\operatorname{Spec}\mathbf Z$** — Юрий Иванович Манин, Y. Manin (2016), https://www.semanticscholar.org/paper/9f0470e372aa595466bd10c915da6785e7c20318; score 2, cited by 4
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+- **Connected Chord Diagrams and Bridgeless Maps** — J. Courtiel, K. Yeats, N. Zeilberger (2016), arXiv:1611.04611; score 2, cited by 19
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We present a surprisingly new connection between two well-studied combinatorial classes: rooted connected chord diagrams on one hand, and rooted bridgeless combinatorial maps on the other hand. We describe a bijection between these two classes, which naturally extends to indecomposable diagrams and general rooted maps. As an application, this bijection provides a simplifying framework for some tec…
+- **Terminal chords in connected chord diagrams** — J. Courtiel, K. Yeats (2016), arXiv:1603.08596; score 2, cited by 17
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Rooted connected chord diagrams form a nice class of combinatorial objects. Recently they were shown to index solutions to certain Dyson-Schwinger equations in quantum field theory. Key to this indexing role are certain special chords which are called terminal chords. Terminal chords provide a number of combinatorially interesting parameters on rooted connected chord diagrams which have not been s…
+- **Determination of irreducibility of a holomorphic eta quotient** — Soumya Bhattacharya (2016), https://www.semanticscholar.org/paper/4b3530d7ba1461bc4de25ea28ddcf84e14cce1ec; score 2, cited by 2
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Statistical structures of concave compositions** — Avinash Dalal, Amanda Lohss, Daniel T. Parry (2016), https://www.semanticscholar.org/paper/d539d05b2c340a7688d289ad438676e9c7de0014; score 2, cited by 1
+  - via: cites: Unimodal sequences and quantum and mock modular fo
+- **On volumes of quasi-arithmetic hyperbolic lattices** — Vincent Emery (2016), arXiv:1603.07349; score 2, cited by 9
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We prove that the covolume of any quasi-arithmetic hyperbolic lattice (a notion that generalizes the definition of arithmetic subgroups) is a rational multiple of the covolume of an arithmetic subgroup. As a corollary, we obtain a good description for the shape of the volumes of most of the known hyperbolic n-manifolds with $$n >3$$n>3.
+- **Level N Teichm\"uller TQFT and Complex Chern-Simons Theory** — J. Andersen, Simone Marzioni (2016), arXiv:1612.06986; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this manuscript we review the construction of the Teichmuller TQFT in [AK1], upgrading it to a theory dependent on an extra odd integer $N$ using results developed in [AK3]. We also describe how this theory is related with quantum Chern--Simons Theory at level $N$ with gauge group $\rm{PSL}(2,\mathbb{C})$.
+- **An application of non-positively curved cubings of alternating links** — M. Sakuma, Y. Yokota (2016), arXiv:1612.06973; score 2, cited by 12
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - By using non-positively curved cubings of prime alternating link exteriors, we prove that certain ideal triangulations of their complements, derived from reduced alternating diagrams, are non-degenerate, in the sense that none of the edges is homotopic relative its endpoints to a peripheral arc. This guarantees that the hyperbolicity equations for those triangulations for hyperbolic alternating li…
+- **Reidemeister torsion, complex volume, and Zograf infinite product** — Jinsung Park (2016), arXiv:1612.06480; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper, we prove an equality which involves Reidemeister torsion, complex volume, and Zograf infinite product for closed hyperbolic 3-manifolds.
+- **Reidemeister torsion form on character varieties** — Léo Bénard (2016), https://www.semanticscholar.org/paper/10a3fcdac27a4d43861d4c1dad247ae0f6cfa09b; score 2, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper we define the adjoint Reidemeister torsion as a differential form on the character variety of a compact oriented 3-manifold with toral boundary, and prove it defines a regular volume form. Then we show that the torsion form can vanish only at singular points of the character variety. In fact, if the singular point corresponds to a reducible character, we show that the torsion does no…
+- **Non-peripheral ideal decompositions of alternating knots** — Stavros Garoufalidis, Iain Moffatt, D. Thurston (2016), arXiv:1610.09901; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - An ideal triangulation $\mathcal{T}$ of a hyperbolic 3-manifold $M$ with one cusp is non-peripheral if no edge of $\mathcal{T}$ is homotopic to a curve in the boundary torus of $M$. For such a triangulation, the gluing and completeness equations can be solved to recover the hyperbolic structure of $M$. A planar projection of a knot gives four ideal cell decompositions of its complement (minus 2 ba…
+- **Spectrally similar incommensurable 3‐manifolds** — David Futer, Christian Millichap (2016), arXiv:1609.00748; score 2, cited by 9
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Reid has asked whether hyperbolic manifolds with the same geodesic length spectrum must be commensurable. Building toward a negative answer to this question, we construct examples of hyperbolic 3‐manifolds that share an arbitrarily large portion of the length spectrum but are not commensurable. More precisely, for every n≫0 , we construct a pair of incommensurable hyperbolic 3‐manifolds Nn and Nnμ…
+- **Perturbative and nonperturbative aspects of complex Chern–Simons theory** — Tudor Dimofte (2016), arXiv:1608.02961; score 2, cited by 36
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We present an elementary review of some aspects of Chern–Simons theory with complex gauge group SL(N,C). We discuss some of the challenges in defining the theory as a full-fledged TQFT, as well as some successes inspired by the 3d–3d correspondence. The 3d–3d correspondence relates partition functions (and other aspects) of complex Chern–Simons theory on a 3-manifold M to supersymmetric partition …
+- **A Survey of Hyperbolic Knot Theory** — David Futer, Efstratia Kalfagianni, Jessica S. Purcell (2016), arXiv:1708.07201; score 2, cited by 9
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We survey some tools and techniques for determining geometric properties of a link complement from a link diagram. In particular, we survey the tools used to estimate geometric invariants in terms of basic diagrammatic link invariants. We focus on determining when a link is hyperbolic, estimating its volume, and bounding its cusp shape and cusp area. We give sample applications and state some open…
+- **Strict contractions and exotic SO0(d,1) quotients** — Grant S. Lakeland, C. Leininger (2016), arXiv:1606.02609; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - For d⩽4 , we describe an elementary construction of nonzero degree, strict contractions between closed, oriented hyperbolic d ‐orbifolds. Appealing to work of Guéritaud–Kassel and Tholozan, these examples determine exotic quotients of SO0(d,1) .
+- **A non-commutative generalisation of Thurston's gluing equations** — X. Morvan (2016), arXiv:1605.06815; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In his famous Princeton Notes, Thurston introduced the so-called gluing equations defining the deformation variety. Later, Kashaev defined a non-commutative ring from H-triangulations of 3-manifolds and observed that for trefoil and figure-eight knot complements the abelianization of this ring is isomorphic to the ring of regular functions on the deformation variety, \cite{Kashaev-definition_delta…
+- **Volumes of representations and birationality of the peripheral holonomy** — Antonin Guilloux (2016), arXiv:1605.05917; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We discuss here a generalization of a theorem by Dunfield stating that the peripheral holonomy map, from the character variety of a 3-manifold to the A-polynomial is birational. Dunfield's proof involves the rigidity of maximal volume. The volume is still an important ingredient in this paper. Unfortunately at this point no complete proof is done. Instead, a conjecture is stated about the volume f…
+- **The Unlikely Intersection Theory and the Cosmetic Surgery Conjecture** — BoGwang Jeon (2016), arXiv:1605.02258; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let M be a 1-cusped hyperbolic 3-manifold whose cusp shape is not quadratic, and M(p/q) be its p/q-Dehn filled manifold. We show that if p/q $\neq$ p'/q' for sufficiently large |p|+|q| and |p'|+|q'|, there is no orientation preserving isometry between M(p/q) and M(p'/q'). This resolves the conjecture of C. Gordon, which is so called the Cosmetic Surgery Conjecture, for hyperbolic 3-manifolds belon…
+- **On the cusp shape of hyperbolic knots** — Y. Yokota (2016), https://www.semanticscholar.org/paper/f234b34e8e6d9772a824f2fd044cb22721e0698a; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **THE 3D-INDEX AND NORMAL SURFACES** — Stavros Garoufalidis, Craig D. Hodgson, Neil R. Hoffman, J. Rubinstein (2016), arXiv:1604.02688; score 2, cited by 26
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Dimofte, Gaiotto and Gukov introduced a powerful invariant, the 3D-index, associated to a suitable ideal triangulation of a 3-manifold with torus boundary components. The 3D-index is a collection of formal power series in q with integer coefficients. Our goal is to explain how the 3D-index is a generating series of normal surfaces associated to the ideal triangulation. This shows a connection of t…
+- **VOLUMES OF CONVEX CORES OF HYPERBOLIC 3-MANIFOLDS (Topology, Geometry and Algebra of low-dimensional manifolds)** — G. McShane (2016), https://www.semanticscholar.org/paper/1bd712100d8ba458b7aec91cf54de788be917d9f; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **The 3D index of an ideal triangulation and angle structures** — Stavros Garoufalidis (2016), https://www.semanticscholar.org/paper/062a177e1b250f46c62ef31d6819ec55ec83e3e4; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Floer homology and covering spaces** — Tye Lidman, Ciprian Manolescu (2016), arXiv:1603.00584; score 2, cited by 21
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We prove a Smith-type inequality for regular covering spaces in monopole Floer homology. Using the monopole Floer / Heegaard Floer correspondence, we deduce that if a 3-manifold Y admits a p^n-sheeted regular cover that is a Z/pZ-L-space (for p prime), then Y is a Z/pZ-L-space. Further, we obtain constraints on surgeries on a knot being regular covers over other surgeries on the same knot, and ove…
+- **Computing hierarchical cosmological coupling constants from an alternative Seyfert-hyperbolic approach** — M. E. Mejía, C. Caretta, D. Stalder, R. Rosa (2016), https://www.semanticscholar.org/paper/cb84f54e2f21a36b889993bbeb576410bf6907d2; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **ON THE CLASS NUMBER FORMULA OF CERTAIN REAL QUADRATIC FIELDS** — K. Chakraborty, S. Kanemitsu, T. Kuzumaki (2015), https://www.semanticscholar.org/paper/f4e6094cb8bf16299e2f9763220036eb0eaa3327; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **Congruence properties of some partition functions** — M. Tamba (2015), https://www.semanticscholar.org/paper/832fc9b9a98d69ea05f66a3973250a646df2bf26; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Explaining Ramanujan's "Unclosed" Comment in His Last Letter to Hardy** — Daniel T. Parry (2015), arXiv:1512.07436; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We study the $q$-series $F(q) = \sum q^{m(m+1)/2}/(q)_m^2$ and offer some commentary on why Ramanujan may have thought $F(q)$ does not "close."
+- **Ratio sets of random sets** — J. Cilleruelo, Jorge Guijarro-Ordonez (2015), https://www.semanticscholar.org/paper/aad173b193a3eed6d07a1a5189e539924fd3c80a; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We study the typical behaviour of the size of the ratio set A / A for a random subset A⊂{1,⋯,n}\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$A\subset \{1,\dots , n\}$$\end{document}. For example, we prove that |A/A|∼…
+- **One-loop pentagon integral in d dimensions from differential equations in ϵ-form** — M. Kozlov, R. Lee (2015), arXiv:1512.01165; score 2, cited by 15
+  - via: cites: The dilogarithm function.
+  - A bstractWe apply the differential equation technique to the calculation of the one-loop massless diagram with five onshell legs. Using the reduction to ϵ-form, we manage to obtain a simple one-fold integral representation exact in space-time dimensionality. The expansion of the obtained result in ϵ and the analytical continuation to physical regions are discussed.
+- **The Impact of Environmental Fluctuations on Evolutionary Fitness Functions** — Anna Melbinger, M. Vergassola (2015), arXiv:1510.05664; score 2, cited by 91
+  - via: cites: The dilogarithm function.
+  - The concept of fitness as a measure for a species’ success in natural selection is central to the theory of evolution. We here investigate how reproduction rates which are not constant but vary in response to environmental fluctuations, influence a species’ prosperity and thereby its fitness. Interestingly, we find that not only larger growth rates but also reduced sensitivities to environmental c…
+- **Introducing the Polylogarithmic Hardy Space** — Joel A. Rosenfeld (2015), https://www.semanticscholar.org/paper/4787b87d6581aa64f50e401c61331f14b798ee28; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Asymptotics for the Partial Fractions of the Restricted Partition Generating Function II** — Cormac O'Sullivan (2015), arXiv:1507.07975; score 2, cited by 6
+  - via: cites: The dilogarithm function.
+  - The generating function for $p_N(n)$, the number of partitions of $n$ into at most $N$ parts, may be written as a product of $N$ factors. We find the behavior of coefficients in the partial fraction decomposition of this product as $N \to \infty$ by applying the saddle-point method, where the saddle-point we need is associated to a zero of the analytically continued dilogarithm. Our main result di…
+- **Zeros of the dilogarithm** — Cormac O'Sullivan (2015), arXiv:1507.07980; score 2, cited by 7
+  - via: cites: The dilogarithm function.
+  - We show that the dilogarithm has at most one zero on each branch, that each zero is close to a root of unity, and that they may be found to any precision with Newton's method. This work is motivated by applications to the asymptotics of coefficients in partial fraction decompositions considered by Rademacher. We also survey what is known about zeros of polylogarithms in general.
+- **The Lerch Zeta function III. Polylogarithms and special values** — J. Lagarias, Wen-Ching Winnie Li (2015), arXiv:1506.06161; score 2, cited by 19
+  - via: cites: The dilogarithm function.
+  - This paper studies algebraic and analytic structures associated with the Lerch zeta function, complex variables viewpoint taken in part II. The Lerch transcendent $$\Phi (s,z,c) := \sum _{n=0}^\infty \frac{z^n}{ (n+c)^{s}}$$Φ(s,z,c):=∑n=0∞zn(n+c)s is obtained from the Lerch zeta function $$\zeta (s, a, c)$$ζ(s,a,c) by the change of variable $$z = e^{2 \pi i a}$$z=e2πia. We show that it analyticall…
+- **Chern-Simons invariants of 3-manifold groups in SL(4,R)** — Thilo Kuessner (2015), https://www.semanticscholar.org/paper/6358104a64d7cf7b73e0d66d2ed9e87e94a27a07; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Feynman integrals and hyperlogarithms** — Erik Panzer (2015), arXiv:1506.07243; score 2, cited by 172
+  - via: cites: The dilogarithm function.
+  - We study Feynman integrals in the representation with Schwinger parameters and derive recursive integral formulas for massless 3- and 4-point functions. Properties of analytic (including dimensional) regularization are summarized and we prove that in the Euclidean region, each Feynman integral can be written as a linear combination of convergent Feynman integrals. This means that one can choose a …
+- **Introducing the Polylogarithmic Hardy Space** — Joel A. Rosenfeld (2015), arXiv:1503.01537; score 2, cited by 8
+  - via: cites: The dilogarithm function.
+  - In this paper we investigate the reproducing kernel Hilbert space where the polylogarithm appears as the kernel function. This investigation begins with the properties of functions in this space, and here a connection to the classical Hardy space is shown through the Bose–Einstein integral equation. Next we consider function theoretic operators over the polylogarithmic Hardy space, such as multipl…
+- **Hypermultiplet metric and D-instantons** — S. Alexandrov, Sibasish Banerjee (2015), https://www.semanticscholar.org/paper/01bd690bdf2c200a01aaec3f4bccce170ea9fd04; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - We use the twistorial construction of D-instantons in Calabi-Yau compactifications of type II string theory to compute an explicit expression for the metric on the hypermultiplet moduli space affected by these non-perturbative corrections. In this way we obtain an exact quaternion-Kähler metric which is a non-trivial deformation of the local c-map. In the four-dimensional case corresponding to the…
+- **Logarithms of algebraic numbers** — L. Kühne (2015), https://www.semanticscholar.org/paper/e8efbf7780325d8dcea4121b1c5f0d60cfdbb8bf; score 2, cited by 3
+  - via: cites: The dilogarithm function.
+- **Feynman integrals and hyperlogarithms** — Mathematisch-naturwissenschaftlichen Fakultät (2015), https://www.semanticscholar.org/paper/9905071186788d99a95412ad684d9cc49d09b9b3; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Feynman integrals and hyperlogarithms** — D. Broadhurst, F. Brown, D. Kreimer (2015), https://www.semanticscholar.org/paper/f03ec1119d248d8ca25018f9257b8d166949c706; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Supporting Information: The Impact of Environmental Fluctuations on Evolutionary Fitness Functions** — Anna Melbinger, M. Vergassola (2015), https://www.semanticscholar.org/paper/60c6713734f7a865766d065cc5a9059186012e94; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Unified quantum invariants for integral homology spheres associated with simple Lie algebras** — Kazuo Habiro, T. Lê (2015), arXiv:1503.03549; score 2, cited by 18
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - For each finite dimensional, simple, complex Lie algebra $\mathfrak g$ and each root of unity $\xi$ (with some mild restriction on the order) one can define the Witten-Reshetikhin-Turaev (WRT) quantum invariant $\tau_M^{\mathfrak g}(\xi)\in \mathbb C$ of oriented 3-manifolds $M$. In the present paper we construct an invariant $J_M$ of integral homology spheres $M$ with values in the cyclotomic com…
+- **Four Variations on Graded Posets** — Yan X. Zhang (2015), arXiv:1508.00318; score 2, cited by 1
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We explore the enumeration of some natural classes of graded posets, including all graded posets, (2+2)- and (3+1)-avoiding graded posets, (2+2)-avoiding graded posets, and (3+1)-avoiding graded posets. We obtain enumerative and structural theorems for all of them. Along the way, we discuss a situation when we can switch between enumeration of labeled and unlabeled objects with ease, generalize a …
+- **Native ultrametricity of sparse random ensembles** — V. Avetisov, P. Krapivsky, S. Nechaev (2015), arXiv:1506.05037; score 2, cited by 17
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We investigate the eigenvalue density in ensembles of large sparse Bernoulli random matrices. Analyzing in detail the spectral density of ensembles of linear subgraphs, we discuss its ultrametric nature and show that near the spectrum boundary, the tails of the spectral density exhibit a Lifshitz singularity typical for Anderson localization. We pay attention to an intriguing connection of the spe…
+- **p-Ascent Sequences** — S. Kitaev, J. Remmel (2015), arXiv:1503.00914; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - A sequence $(a_1, \ldots, a_n)$ of nonnegative integers is an {\em ascent sequence} if $a_0 =0$ and for all $i \geq 2$, $a_i$ is at most 1 plus the number of ascents in $(a_1, \ldots, a_{i-1})$. Ascent sequences were introduced by Bousquet-M\'elou, Claesson, Dukes, and Kitaev, who showed that these sequences of length $n$ are in 1-to-1 correspondence with \tpt-free posets of size $n$, which, in tu…
+- **Sieved Enumeration of Interval Orders and Other Fishburn Structures** — S. A. Hannah (2015), arXiv:1502.05340; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Following a result of Eriksen and Sj\"{o}strand (2014) we detail a technique to construct structures following the Fishburn distribution from appropriate Mahonian structures.  This technique is introduced on a bivincular pattern of Bousquet-M\'elou et al. (2010) and then used to introduce a previously unconsidered class of matchings; explicitly, zero alignment matchings according to the number of …
+- **Point sets with many non-crossing perfect matchings** — Andrei Asinowski, G. Rote (2015), arXiv:1502.04925; score 2, cited by 10
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Abstract The maximum number of non-crossing straight-line perfect matchings that a set of n points in the plane can have is known to be O ( 10.0438 n ) and Ω ⁎ ( 3 n ) . The lower bound, due to Garcia, Noy, and Tejel (2000), is attained by the double chain, which has Θ ( 3 n / n Θ ( 1 ) ) such matchings. We reprove this bound in a simplified way that uses the novel notion of down-free matchings. W…
+- **Catalan pairs and Fishburn triples** — V. Jelínek (2015), arXiv:1501.05157; score 2, cited by 13
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Disanto, Ferrari, Pinzani and Rinaldi have introduced the concept of 'Catalan pair', which is a pair of partial orders (S,R) satisfying certain axioms. They have shown that Catalan pairs provide a natural description of objects belonging to several classes enumerated by Catalan numbers.  In this paper, we first introduce another axiomatic structure (T,R), which we call the 'Catalan pair of type 2'…
+- **$\operatorname{SL}(2,\mathbb{C})$ Chern-Simons theory, flat connections, and four-dimensional quantum geometry** — Hal M. Haggard, Mu-Xin Han, W. Kamiński, Aldo Riello (2015), arXiv:1512.07690; score 2, cited by 11
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The present paper analyze SL(2,C) Chern-Simons theory on a class of graph complement 3- manifolds, and its relation with classical and quantum geometries on 4-dimensional manifolds. In classical theory, we explain the correspondence between a class of SL(2,C) flat connections on 3-manifold and the Lorentzian simplicial geometries in 4 dimensions. The class of flat connections on the graph compleme…
+- **Reidemeister torsion, hyperbolic three-manifolds, and character varieties** — J. Porti (2015), arXiv:1511.00400; score 2, cited by 39
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This is a survey on Reidemeister torsion for hyperbolic three-manifolds of finite volume. Torsions are viewed as topological invariants and also as functions on the variety of representations in $\operatorname{ SL}_2(\mathbb C)$. In both cases, the torsions may also be computed after composing with finite dimensional representations of $\operatorname{ SL}_2(\mathbb C)$. In addition the paper deals…
+- **Norms on the cohomology of hyperbolic 3-manifolds** — Jeffrey F. Brock, N. Dunfield (2015), arXiv:1510.06292; score 2, cited by 26
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We study the relationship between two norms on the first cohomology of a hyperbolic 3-manifold: the purely topological Thurston norm and the more geometric harmonic norm. Refining recent results of Bergeron, Şengün, and Venkatesh as well as older work of Kronheimer and Mrowka, we show that these norms are roughly proportional with explicit constants depending only on the volume and injectivity rad…
+- **Dimension of character varieties for $3$-manifolds** — E. Falbel, Antonin Guilloux (2015), arXiv:1510.00567; score 2, cited by 9
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let $M$ be a $3$-manifold, compact with boundary and $\Gamma$ its fundamental group. Consider a complex reductive algebraic group G. The character variety $X(\Gamma,G)$ is the GIT quotient $\mathrm{Hom}(\Gamma,G)//G$ of the space of morphisms $\Gamma\to G$ by the natural action by conjugation of $G$. In the case $G=\mathrm{SL}(2,\mathbb C)$ this space has been thoroughly studied.  Following work o…
+- **Pseudo-developing maps for ideal triangulations II: Positively oriented ideal triangulations of cone-manifolds** — Alex Casella, F. Luo, Stephan Tillmann (2015), arXiv:1509.02233; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We generalise work of Young-Eun Choi to the setting of ideal triangulations with vertex links of arbitrary genus, showing that the set of all (possibly incomplete) hyperbolic cone-manifold structures realised by positively oriented hyperbolic ideal tetrahedra on a given topological ideal triangulation and with prescribed cone angles at all edges is (if non-empty) a smooth complex manifold of dimen…
+- **Algorithmic homeomorphism of 3-manifolds as a corollary of geometrization** — G. Kuperberg (2015), arXiv:1508.06720; score 2, cited by 62
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper we prove two results, one semi-historical and the other new. The semi-historical result, which goes back to Thurston and Riley, is that the geometrization theorem implies that there is an algorithm for the homeomorphism problem for closed, oriented, triangulated 3-manifolds. We give a self-contained proof, with several variations at each stage, that uses only the statement of the geo…
+- **The lowest volume 3-orbifolds with high torsion** — Christopher K. Atkinson, David Futer (2015), arXiv:1507.07894; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - For each natural number n >= 4, we determine the unique lowest volume hyperbolic 3-orbifold whose torsion orders are bounded below by n. This lowest volume orbifold has base space the 3-sphere and singular locus the figure-8 knot, marked n. We apply this result to give sharp lower bounds on the volume of a hyperbolic manifold in terms of the order of elements in its symmetry group.
+- **Eigenvalue varieties of abelian trees of groups and link-manifolds** — François Malabre (2015), https://www.semanticscholar.org/paper/d1ac75152b1b2a2e1df17f24f3bd19887016b53e; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Topology through the centuries: Low dimensional manifolds** — J. Milnor (2015), https://www.semanticscholar.org/paper/ea74ae99734f45ec14c6b075d5f51f934f860725; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This note will provide a lightning tour through the centuries, concentrating on the study of manifolds of dimension 2, 3, and 4. Further comments and more technical details about many of the sections may be found in the Appendix. Part 1. Prelude to Topology The subject known as topology took shape in the 19th century, made dramatic progress during the 20th century, and is flourishing in the 21st. …
+- **Complex Chern–Simons Theory at Level k via the 3d–3d Correspondence** — Tudor Dimofte (2015), https://www.semanticscholar.org/paper/0846ea62071b6f64fe70b9e42cbcaa36eda73b7d; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Practical bounds for a Dehn parental test** — R. Haraway (2015), arXiv:1504.01674; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In their article "The shape of hyperbolic Dehn surgery space," Hodgson and Kerckhoff proved a powerful theorem, half of which they used to make Thurston's Dehn surgery theorem effective. The calculations derived here use both halves of Hodgson and Kerckhoff's theorem to give bounds leading towards a practical algorithm to tell, given two orientable hyperbolic 3-manifolds M, N of finite volume, whe…
+- **Exact Computation of the n-Loop Invariants of Knots** — Stavros Garoufalidis, Eric Sabo, Shane Scott (2015), arXiv:1503.02554; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Abstract The loop invariants of Dimofte–Garoufalidis is a formal power series with arithmetically interesting coefficients that conjecturally appears in the asymptotics of the Kashaev invariant of a knot to all orders in 1/N. We develop methods implemented in SnapPy that compute the first six coefficients of the formal power series of a knot. We give examples that illustrate our method and its res…
+- **QUANTUM CURVES AND TOPOLOGICAL RECURSION** — Paul T. Norbury (2015), arXiv:1502.04394; score 2, cited by 45
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This is a survey article describing the relationship between quantum curves and topological recursion. A quantum curve is a Schroperator-like noncommutative analogue of a plane curve which encodes (quantum) enumerative invariants in a new and interesting way. The Schroperator annihilates a wave function which can be constructed using the WKB method, and conjecturally constructed in a rather differ…
+- **A knot with destabilized bridge spheres of arbitrarily high bridge number** — Yeonhee Jang, Tsuyoshi Kobayashi, M. Ozawa, Kazuto Takao (2015), arXiv:1501.06263; score 2, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We show that there exists an infinite family of knots, each of which has, for each integer k⩾0 , a destabilized (2k+5) ‐bridge sphere. We also show that, for each integer n⩾4 , there exists a knot with a destabilized 3‐bridge sphere and a destabilized n ‐bridge sphere.
+- **NOTES ON KLEINIAN GROUPS** — Danny Calegari (2015), https://www.semanticscholar.org/paper/4774c9e46f7dfa32a7f291fe316467cd00cf4ade; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Note on a Partition Function Which Assumes All Integral Values** — M. Tamba (2014), https://www.semanticscholar.org/paper/c7adb0f612cd9ec8f1ba6fab120f7f87535024ad; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Hypermultiplet metric and D-instantons** — S. Alexandrov, Sibasish Banerjee (2014), arXiv:1412.8182; score 2, cited by 18
+  - via: cites: The dilogarithm function.
+  - A bstractWe use the twistorial construction of D-instantons in Calabi-Yau compactifications of type II string theory to compute an explicit expression for the metric on the hypermultiplet moduli space affected by these non-perturbative corrections. In this way we obtain an exact quaternion-Kähler metric which is a non-trivial deformation of the local c-map. In the four-dimensional case correspondi…
+- **Perturbative Quantum Field Theory Meets Number Theory** — I. Todorov (2014), https://www.semanticscholar.org/paper/89c1d4963f511bfc3f5445e725dc11e6a7338077; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+- **Quiver Mutation Loops and Partition q-Series** — Akishi Kato, Yuji Terashima (2014), https://www.semanticscholar.org/paper/a9b775a4b1843cbb7b8937153c9bd40b0145fe2f; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **MAHLER MEASURES OF HYPERGEOMETRIC FAMILIES OF CALABI-YAU VARIETIES** — Detchat Samart (2014), https://www.semanticscholar.org/paper/405c105763540354b7697f13d8e274ddc0664339; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+- **Characters of topological N=2 vertex algebras are Jacobi forms on the moduli space of elliptic supercurves** — Reimundo Heluani, Jethro van Ekeren (2014), arXiv:1405.6128; score 2, cited by 14
+  - via: cites: The dilogarithm function.
+  - We show that trace functions on modules of topological N=2 super vertex algebras give rise to conformal blocks on elliptic supercurves. We show that they satisfy a system of linear partial differential equations with respect to the modular parameters of the supercurves. Under some finiteness condition on the vertex algebra these differential equations can be interpreted as a connection on the vect…
+- **ASYMPTOTIC EXPANSIONS FOR CERTAIN $q$-SERIES, $q$-INTEGRALS, $q$-DIFFERENTIALS AND A FORMULA OF RAMANUJAN FOR SPECIFIC VALUES OF $\zeta(s)$ (Analytic Number Theory : Arithmetic Properties of Transcendental Functions and their Applications)** — M. Katsurada (2014), https://www.semanticscholar.org/paper/428566d2717975c5189b511e442a9fd6a16e46e7; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Virtual and real processes, the Kallen function, and the relation to dilogarithms** — L. Kaldamäe, S. Groote (2014), arXiv:1404.7714; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - We enlighten relations between the Kallen function, allowing in a simple way to distinguish between virtual and real processes involving massive particles, and the dilogarithms occurring as results of loop calculations for such kinds of processes.
+- **Abelianization of Fuchsian Systems on a 4-punctured sphere and applications** — Lynn Heller, S. Heller (2014), arXiv:1404.7707; score 2, cited by 13
+  - via: cites: The dilogarithm function.
+  - In this paper we consider special linear Fuchsian systems of rank $2$ on a $4-$punctured sphere and the corresponding parabolic structures. Through an explicit abelianization procedure we obtain a $2-$to$-1$ correspondence between flat line bundle connections on a torus and these Fuchsian systems. This naturally equips the moduli space of flat $SL(2,\mathbb C)-$connections on a $4-$punctured spher…
+- **On a generalization of close-to-convex functions** — S. Sahoo, N. L. Sharma (2014), arXiv:1404.3268; score 2, cited by 39
+  - via: cites: The dilogarithm function.
+  - A motivation comes from {\em M. Ismail and et al.: A generalization of starlike functions, Complex Variables Theory Appl., 14 (1990), 77--84} to study a generalization of close-to-convex functions by means of a $q$-analog of a difference operator acting on analytic functions in the unit disk $\mathbb{D}=\{z\in \mathbb{C}:\,|z|<1\}$. We use the terminology {\em $q$-close-to-convex functions} for th…
+- **Quiver Mutation Loops and Partition q-Series** — Akishi Kato, Yuji Terashima (2014), arXiv:1403.6569; score 2, cited by 11
+  - via: cites: The dilogarithm function.
+  - AbstractA quiver mutation loop is a sequence of mutations and vertex relabelings, along which a quiver transforms back to the original form. For a given mutation loop $$\gamma$$γ, we introduce a quantity called a partition q-series$${Z(\gamma)}$$Z(γ) which takes values in $${\mathbb{N}[[q^{1/ \Delta}]]}$$N[[q1/Δ]] where $$\Delta$$Δ is some positive integer. The partition q-series are invariant und…
+- **Lattice Vertex Superalgebras, I: Presentation of the Principal Subalgebra** — Michael Penn (2014), https://www.semanticscholar.org/paper/9adc403f1b832514879806da59495373c568d7f4; score 2, cited by 13
+  - via: cites: The dilogarithm function.
+- **The physics and the mixed Hodge structure of Feynman integrals** — P. Vanhove (2014), arXiv:1401.6438; score 2, cited by 56
+  - via: cites: The dilogarithm function.
+  - This expository text is an invitation to the relation between quantum field theory Feynman integrals and periods. We first describe the relation between the Feynman parametrization of loop amplitudes and world-line methods, by explaining that the first Symanzik polynomial is the determinant of the period matrix of the graph, and the second Symanzik polynomial is expressed in terms of world-line Gr…
+- **$\ell$-restricted $Q$-systems and quantum affine algebras** — Anne-Sophie Gleitz (2014), https://www.semanticscholar.org/paper/1c0155ffa140ffb31f57a72fc70a52276a0ef818; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - Kuniba, Nakanishi, and Suzuki (1994) have formulated a general conjecture expressing the positive solution of an $\ell$-restricted $Q$-system in terms of quantum dimensions of Kirillov-Reshetikhin modules. After presenting this conjecture, we sketch a proof for the exceptional type $E_6$ following our preprint (2013). In types $E_7$ and $E_8$, we prove positivity for a subset of the nodes of the D…
+- **Polylogarithms and Multizeta Values in Massless Feynman Amplitudes** — I. Todorov (2014), https://www.semanticscholar.org/paper/99258ae05152c9f4cc51d34c1ca28ecbc18ba61b; score 2, cited by 17
+  - via: cites: The dilogarithm function.
+- **Local zeta factors and geometries under** — Y. Manin (2014), arXiv:1407.4969; score 2, cited by 12
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - The first part of this note shows that the odd-period polynomial of each Hecke cusp eigenform for the full modular group produces via the Rodriguez-Villegas transform ([1]) a polynomial satisfying the functional equation of zeta type and having non- trivial zeros only in the middle line of its critical strip. The second part discusses the Chebyshev lambda- structure of the polynomial ring as Borge…
+- **LOCAL ZETA FACTORS AND GEOMETRIES UNDER Spec Z** —  (2014), https://www.semanticscholar.org/paper/c317d1ac46a4dd3bee8900c46a4d670e378fbc55; score 2, cited by 11
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+- **Neverending Fractions: An Introduction to Continued Fractions** — J. Borwein, A. J. van der Poorten, J. Shallit, W. Zudilin (2014), https://www.semanticscholar.org/paper/f9601569942d9fe35f8a8c6e84c9bccd3448a6ff; score 2, cited by 57
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Congruences and relations for r-Fishburn numbers** — F. Garvan (2014), arXiv:1406.5611; score 2, cited by 14
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Recently Andrews and Sellers proved some amazing congruences for the Fishburn numbers. We extend their results to a more general sequence of numbers. As a result we prove a new congruence mod 23 for the Fishburn numbers and prove their conjectured mod 5 congruence for a related sequence. We also extend and prove some unpublished conjectures of Garthwaite and Rhoades.
+- **Formation of a giant component in the intersection graph of a random chord diagram** — Hüseyin Acan, B. Pittel (2014), arXiv:1406.2867; score 2, cited by 4
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We study the number of chords and the number of crossings in the largest component of a random chord diagram when the chords are sparsely crossing. This is equivalent to studying the number of vertices and the number of edges in the largest component of the random intersection graph. Denoting the number of chords by n and the number of crossings by m, when m/nlog(n) tends to a limit in (0,2/\pi^2)…
+- **Decomposing Labeled Interval Orders as Pairs of Permutations** — Anders Claesson, S. A. Hannah (2014), arXiv:1405.2441; score 2, cited by 2
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We introduce ballot matrices, a signed combinatorial structure whose definition naturally follows from the generating function for labeled interval orders. A sign reversing involution on ballot matrices is defined. We show that matrices fixed under this involution are in bijection with labeled interval orders and that they decompose to a pair consisting of a permutation and an inversion table. To …
+- **Algebra & Number Theory** — A. Okounkov, E. Rains (2014), https://www.semanticscholar.org/paper/d10765454d027188f942a3b16f8e2c5e3b138150; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Quandle theory and the optimistic limits of the representations of link groups** — Jinseok Cho (2014), arXiv:1409.1764; score 2, cited by 10
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - When a boudnary-parabolic representation of a link group to PSL(2,$\mathbb{C}$) is given, Inoue and Kabaya suggested a combinatorial method to obtain the developing map of the representation using the octahedral triangulation and the shadow-coloring of certain quandle. Quandle is an algebraic system closely related with the Reidemeister moves, so their method changes quite naturally under the Reid…
+- **Non-geometric Veering Triangulations** — Craig D. Hodgson, Ahmad Issa, Henry Segerman (2014), arXiv:1406.6439; score 2, cited by 18
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - Recently, Ian Agol introduced a class of “veering” ideal triangulations for mapping tori of pseudo-Anosov homeomorphisms of surfaces punctured along the singular points. These triangulations have very special combinatorial properties, and Agol asked if these are “geometric”, i.e. realized in the complete hyperbolic metric with all tetrahedra positively oriented. This article describes a computer p…
+- **ON THE EQUIVALENCE OF THE DEFINITIONS OF VOLUME OF REPRESENTATIONS** — Sungwoon Kim (2014), arXiv:1404.3822; score 2, cited by 10
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - Let G be a rank 1 simple Lie group and M be a connected, orientable, aspherical, tame manifold. Assume that each end of M has amenable fundamental group. There are several definitions of volume of representations of π1(M) into G. We give a new definition of volume of representations and furthermore, show that all definitions so far are equivalent.
+- **William P. Thurston: “Three-dimensional manifolds, Kleinian groups and hyperbolic geometry”** — J. Otal (2014), https://www.semanticscholar.org/paper/6e0e52501d1d24caf71893f6c081390a0ed57f82; score 2, cited by 8
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **3d Superconformal Theories from Three-Manifolds** — Tudor Dimofte (2014), arXiv:1412.7129; score 2, cited by 41
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We review here some aspects of the 3d \(\mathcal {N}=2\) SCFT’s that arise from the compactification of M5 branes on 3-manifolds.
+- **Deformation of hyperbolic manifolds in $\mathrm {PGL}(n,\mathbf {C})$ and discreteness of the peripheral representations** — Antonin Guilloux (2014), arXiv:1609.07321; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let $ M$ be a cusped hyperbolic $ 3$-manifold, e.g. a knot complement. Thurston showed that the space of deformations of its fundamental group in $ \mathrm {PGL}(2,\mathbf {C})$ (up to conjugation) is of complex dimension the number $ \nu $ of cusps near the hyperbolic representation. It seems natural to ask whether some representations remain discrete after deformation. The answer is generically …
+- **Determining isotopy classes of crossing arcs in alternating links** — Anastasiia Tsvietkova (2014), arXiv:1411.0231; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Given a reduced alternating diagram for a link, we obtain conditions that guarantee that the link complement has a complete hyperbolic structure, crossing arcs are the edges of an ideal geodesic triangulation, and every crossing arc is isotopic to a simple geodesic. The latter was conjectured by Sakuma and Weeks in 1995. We provide infinite families of closed braids for which our conditions hold.
+- **Recurrent Sequences of Polynomials in Three-Dimensional Topology** — Stavros Garoufalidis (2014), https://www.semanticscholar.org/paper/c26c8c27c3860b6dcae5ea3142f1a523a1c31776; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Recurrent Sequences of Polynomials in Three-Dimensional Topology** — Stavros Garoufalidis (2014), https://www.semanticscholar.org/paper/483d88c7b4366a498da1be51fb83529bab5f410d; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Three-dimensional superconformal field theory, Chern-Simons theory, and their correspondence** — Hee-Joong Chung (2014), https://www.semanticscholar.org/paper/e842518363a374ff477e4ecc0926f8442b9c6e86; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **On Spherical CR Uniformization of 3-Manifolds** — M. Deraux (2014), arXiv:1410.0659; score 2, cited by 27
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We consider the discrete representations of 3-manifold groups into that appear in the Falbel–Koseleff–Rouillier census such that the peripheral subgroups have cyclic unipotent holonomy. We show that two of these representations have conjugate images, even though they represent different 3-manifold groups. This illustrates the fact that a discrete representation with cyclic unipotent boundary holon…
+- **Infinitely Many Knots Admitting the Same Integer Surgery and a Four-Dimensional Extension** — Tetsuya Abe, In Dae Jong, J. Luecke, J. Osoinach (2014), arXiv:1407.1529; score 2, cited by 21
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The construction of knots via annular twisting has been used to create families of knots yielding the same manifold via Dehn surgery. Prior examples have all involved Dehn surgery where the surgery slope is an integral multiple of 2. In this note we prove that for any integer $n$ there exist infinitely many different knots in $S^3$ such that $n$-surgery on those knots yields the same manifold. In …
+- **Integrality of volumes of representations** — M. Bucher, M. Burger, A. Iozzi (2014), arXiv:1407.0562; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let M be an oriented complete hyperbolic n-manifold of finite volume. Using the definition of volume of a representation previously given by the authors in [3] we show that the volume of a representation ρ:π1(M)→Isom+(Hn)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \…
+- **Mutations and short geodesics in hyperbolic 3-manifolds** — Christian Millichap (2014), arXiv:1406.6033; score 2, cited by 23
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper, we explicitly construct large classes of incommensurable hyperbolic knot complements with the same volume and the same initial (complex) length spectrum. Furthermore, we show that these knot complements are the only knot complements in their respective commensurabiltiy classes by analyzing their cusp shapes.  The knot complements in each class differ by a topological cut-and-paste o…
+- **Parametrization of $$\text{ PSL }(2,\mathbb C )$$PSL(2,C)-representations of surface groups** — Yuichi Kabaya (2014), https://www.semanticscholar.org/paper/4a92bfd8878e8377b251eb73d2ae7528a5b5c1d8; score 2, cited by 3
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **An Alternative Manifold for Cosmology Using Seifert Fibered and Hyperbolic Spaces** — M. E. Mejía, R. Rosa (2014), https://www.semanticscholar.org/paper/b7eff33246177b0a697b84630b01b8d523d877dd; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We propose a model with  3-dimensional spatial sections, constructed from hyperbolic cusp space glued to  Seifert manifolds which are in this case homology spheres. The topological part  of this research is based on Thurston’s conjecture which states that any  3-dimensional manifold has a canonical decomposition into parts, each of which  has a particular geometric structure. In our case, each par…
+- **A Spectral Perspective on Neumann-Zagier** — Tudor Dimofte, R. van der Veen (2014), arXiv:1403.5215; score 2, cited by 9
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We provide a new topological interpretation of the symplectic properties of glu- ing equations for triangulations of hyperbolic 3-manifolds, rst discovered by Neumann and
+- **Appendix to the paper “Some uniserial representations of certain special linear groups” by P. Sin and J.G. Thompson** — Tobias Finis (2014), https://www.semanticscholar.org/paper/7342e12f471576081a9b390bd7481c4a61567d1c; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **SELF-CONJUGATE VECTOR PARTITIONS AND THE PARITY OF THE SPT-FUNCTION** — G. Andrews, F. Garvan, Jie Liang (2013), https://www.semanticscholar.org/paper/e6e214e0ee45cf86411d9d047b82d215fbc7f987; score 2, cited by 47; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **˜ÓŒº‡‰ Ì‡ `œºª‡æŒ‡Ú‡ ‡Œ‡‰ÂÏˇ Ì‡ Ì‡ÛŒÚÂ Comptes rendus de l'Academie bulgare des Sciences** — V. Kostov (2013), https://www.semanticscholar.org/paper/566100a9273f57816f26f8126c2b0c0792ff6487; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **RANDOM WALKS, ELLIPTIC INTEGRALS AND RELATED CONSTANTS** — James G. Wan (2013), https://www.semanticscholar.org/paper/725bca0cb75fc9a628ff43ec86b852a6d89a4f50; score 2, cited by 14
+  - via: cites: The dilogarithm function.
+  - In the first quarter of this dissertation, we investigate the problem of how far a walker travels after n unit steps, each taken along a uniformly random direction; the short-step behaviour of this random walk was unknown. Utilising functional equations, we fully analyse the threeand four-step walks, finding the moments and densities of the distance from the origin. Our methods involve a blend of …
+- **Multiplicative differential algebraic $K$-theory and applications** — U. Bunke, Georg Tamme (2013), arXiv:1311.1421; score 2, cited by 5
+  - via: cites: The dilogarithm function.
+  - We construct a version of Beilinson's regulator as a map of sheaves of commutative ring spectra and use it to define a multiplicative variant of differential algebraic K-theory. We use this theory to give an interpretation of Bloch's construction of K_3-classes and the relation with dilogarithms. Furthermore, we provide a relation to Arakelov theory via the arithmetic degree of metrized line bundl…
+- **Polylogarithms, functional equations and more: The elusive essays of William Spence (1777–1815)** — A. D. D. Craik (2013), https://www.semanticscholar.org/paper/e9650d9996f3b1e37d666934a45d3b3876f80cdf; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+- **The elliptic trilogarithm and Mahler measures of K3 surfaces** — Detchat Samart (2013), arXiv:1309.7730; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - The aim of this paper is to derive explicitly a connection between the Zagier elliptic trilogarithm and Mahler measures of a certain family of three-variable polynomials defining K3 surfaces. In addition, we prove some linear relations satisfied by the elliptic trilogarithm evaluated at torsion points on elliptic curves. This result can be viewed as a higher dimensional analogue of exotic relation…
+- **The elliptic dilogarithm for the sunset graph** — S. Bloch, P. Vanhove (2013), arXiv:1309.5865; score 2, cited by 276
+  - via: cites: The dilogarithm function.
+  - Abstract We study the sunset graph defined as the scalar two-point self-energy at two-loop order. We evaluated the sunset integral for all identical internal masses in two dimensions. We give two calculations for the sunset amplitude; one based on an interpretation of the amplitude as an inhomogeneous solution of a classical Picard–Fuchs differential equation, and the other using arithmetic algebr…
+- **Asymptotic formulas for stacks and unimodal sequences** — Kathrin Bringmann, Karl Mahlburg (2013), arXiv:1308.6813; score 2, cited by 26
+  - via: cites: The dilogarithm function.
+  - Abstract We study enumeration functions for unimodal sequences of positive integers, where the size of a sequence is the sum of its terms. We survey known results for a number of natural variants of unimodal sequences, including Auluck's generalized Ferrers diagrams, Wright's stacks, and Andrews' convex compositions. These results describe combinatorial properties, generating functions, and asympt…
+- **What the characters of irreducible subrepresentations of Jordan cells can tell us about LCFT** — M. Flohr, Michael Koehn (2013), arXiv:1307.5844; score 2, cited by 22
+  - via: cites: The dilogarithm function.
+  - In this article, we review some aspects of logarithmic conformal field theories (LCFTs) which can be inferred from the characters of irreducible submodules of indecomposable modules. We will mainly consider the W(2,2p−1,2p−1,2p−1)?> series of triplet algebras and a bit logarithmic extensions of the minimal Virasoro models. Since in all known examples of LCFTs the vacuum representation of the maxim…
+- **Population dynamics with infinite Leslie matrices: finite time properties** — J. Alves, A. Bravo, H. Oliveira (2013), arXiv:1307.4036; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - Infinite Leslie matrices, introduced by Demetrius 40 years ago, are mathematical models of age-structured populations defined by a countable infinite number of age classes. This article is concerned with determining solutions of the discrete dynamical system in finite time. We address this problem by appealing to the concept of kneading matrices and kneading determinants. Our analysis is applicabl…
+- **On the Distribution of the spt-Crank** — G. Andrews, F. Dyson, Robert C. Rhoades (2013), https://www.semanticscholar.org/paper/460386cb1c595263ea98ea721d1e07d72baeefdf; score 2, cited by 20
+  - via: cites: The dilogarithm function.
+  - Andrews, Garvan and Liang introduced the spt-crank for vector partitions. We conjecture that for any n the sequence { N S (m , n) } m is unimodal, where N S (m , n) is the number of S-partitions of size n with crank m weight by the spt-crank. We relate this conjecture to a distributional result concerning the usual rank and crank of unrestricted partitions. This leads to a heuristic that suggests …
+- **Framing the Di-Logarithm (over Z)** — A. Schwarz, V. Vologodsky, J. Walcher (2013), arXiv:1306.4298; score 2, cited by 7
+  - via: cites: The dilogarithm function.
+  - Motivated by their role for integrality and integrability in topological string theory, we introduce the general mathematical notion of "s-functions" as integral linear combinations of poly-logarithms. 2-functions arise as disk amplitudes in Calabi-Yau D-brane backgrounds and form the simplest and most important special class. We describe s-functions in terms of the action of the Frobenius endomor…
+- **Soft asymptotics for generalized spt-functions** — Robert C. Rhoades (2013), https://www.semanticscholar.org/paper/cb889ae962e4a2edb092d23d0c9d12f3fae825fa; score 2, cited by 3
+  - via: cites: The dilogarithm function.
+- **Analytic and Algorithmic Aspects of Generalized Harmonic Sums and Polylogarithms** — J. Ablinger, J. Blümlein, Carsten Schneider (2013), arXiv:1302.0378; score 2, cited by 260
+  - via: cites: The dilogarithm function.
+  - In recent three-loop calculations of massive Feynman integrals within Quantum Chromodynamics (QCD) and, e.g., in recent combinatorial problems the so-called generalized harmonic sums (in short S-sums) arise. They are characterized by rational (or real) numerator weights also different from ±1. In this article we explore the algorithmic and analytic properties of these sums systematically. We work …
+- **HIGHER RANK ZETA FUNCTIONS AND RIEMANN HYPOTHESIS FOR ELLIPTIC CURVES** — L. Weng (2013), https://www.semanticscholar.org/paper/dfd26d94db6bf14e9a2f345c1799122d8a3babbb; score 2, cited by 5
+  - via: cites: The dilogarithm function.
+- **The Rare Decay of the Neutral Pion into a Dielectron** — Hazhar Ghaderi, S. Leupold (2013), https://www.semanticscholar.org/paper/69788c0581aef4499bea9c750f9f3fafe8d07b7a; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+- **Conic theta functions and their relations to theta functions** — Amanda Folsom, W. Kohnen, S. Robins (2013), https://www.semanticscholar.org/paper/4973482f2cd135561325aa7b4b6abc7498a3dc1b; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+- **Steenrod Structures on Categorified Quantum Groups** — A. Beliakova, Benjamin C. Cooper (2013), arXiv:1304.7152; score 2, cited by 8
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - Categorified quantum groups play an increasing role in quantum topology and representation theory. The Steenrod algebra is a fundamental component of algebraic topology. In this paper we show that categorified quantum groups can be extended to module categories over the Steenrod algebra in a natural way. This yields an intepretation of the small quantum group by Khovanov and Qi.
+- **On q-series identities related to interval orders** — G. Andrews, V. Jelínek (2013), arXiv:1309.6669; score 2, cited by 13
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We prove several power series identities involving the refined generating function of interval orders, as well as the refined generating function of the self-dual interval orders. These identities may be expressed as @?n>=0(1p;1q)"n=@?n>=0pq^n(p;q)"n(q;q)"n and @?n>=0(-1)^n(1p;1q)"n=@?n>=0pq^n(p;q)"n(-q;q)"n=@?n>=0(qp)^n(p;q^2)"n, where the equalities apply to the (purely formal) power series expa…
+- **Generation and Enumeration of Some Classes of Interval Orders** — F. Disanto, E. Pergola, R. Pinzani, S. Rinaldi (2013), https://www.semanticscholar.org/paper/00179256929f16c10da9c2d8782758b5ce07bf66; score 2, cited by 5
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Braids, Complex Volume, and Cluster Algebra** — K. Hikami, Rei Inoue (2013), arXiv:1304.4776; score 2, cited by 31
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We try to give a cluster algebraic interpretation of complex volume of knots. We construct the R-operator from the cluster mutations, and we show that it is regarded as a hyperbolic octahedron. The cluster variables are interpreted as edge parameters used by Zickert in computing complex volume.
+- **Ramanujan-type formulae for $1/\pi$: The art of translation** — Jesús Guillera, W. Zudilin (2013), arXiv:1302.0548; score 2, cited by 23
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We outline an elementary method for proving numerical hypergeometric identities, in particular, Ramanujan-type identities for $1/\pi$. The principal idea is using algebraic transformations of arithmetic hypergeometric series to translate non-singular points into singular ones, where the required constants can be computed using asymptotic analysis.
+- **An Enumerative-Probabilistic Study of Chord Diagrams** — Hüseyin Acan (2013), https://www.semanticscholar.org/paper/5b254636c0617d9c85282a2bb5d73451ea1f7888; score 2, cited by 7
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **BIBLIOGRAPHY OF VASSILIEV INVARIANTS** — D. Bar-Natan, S. Duzhin (2013), https://www.semanticscholar.org/paper/5c505a932bcc36df92d08a85d49e57cbca59f70c; score 2, cited by 1
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Fishburn diagrams, Fishburn numbers and their refined generating functions** — Paul Levande (2013), https://www.semanticscholar.org/paper/9d16d6c4f06b22d7ff8c6163c0c41196723fada7; score 2, cited by 31
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **On deformation spaces of nonuniform hyperbolic lattices** — Sungwoon Kim, Inkang Kim (2013), arXiv:1310.1154; score 2, cited by 7
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - Abstract Let Γ be a nonuniform lattice acting on the real hyperbolic n-space. We show that in dimension greater than or equal to 4, the volume of a representation is constant on each connected component of the representation variety of Γ in SO(n, 1). Furthermore, in dimensions 2 and 3, there is a semialgebraic subset of the representation variety such that the volume of a representation is constan…
+- **Quandle homology and complex volume** — Ayumu Inoue, Yuichi Kabaya (2013), https://www.semanticscholar.org/paper/aed8abba71b22f8935770b7d9fcda086e4b7152f; score 2, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **Invariants of hyperbolic 3-manifolds in relative group homology** — José Antonio Arciniega-Nevárez, J. Cisneros-Molina (2013), arXiv:1303.2986; score 2, cited by 5
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - Let $M$ be a complete oriented hyperbolic $3$--manifold of finite volume. Using classifying spaces for families of subgroups we construct a class $\beta_P(M)$ in the Adamson relative homology group $H_3([PSL_2(\mathbb{C}):\bar{P}];\mathbb{Z})$, where $\bar{P}$ is the subgroup of parabolic transformations which fix $\infty$ in the Riemann sphere. We also prove that the classes $F(M)$ in the Takasu …
+- **Gauge Theories Labelled by Three-Manifolds** — Tudor Dimofte, D. Gaiotto, S. Gukov (2013), https://www.semanticscholar.org/paper/ea27cbf09351732e93461c880263360f459391f0; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Verified Computations for Hyperbolic 3-Manifolds** — Neil R. Hoffman, K. Ichihara, Masahide Kashiwagi, Hidetoshi Masai (2013), arXiv:1310.3410; score 2, cited by 49
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - For a given cusped 3-manifold M admitting an ideal triangulation, we describe a method to rigorously prove that either M or a filling of M admits a complete hyperbolic structure via verified computer calculations. Central to our method is an implementation of interval arithmetic and Krawczyk’s test. These techniques represent an improvement over existing algorithms as they are faster while account…
+- **THE SYMPLECTIC PROPERTIES OF THE PGL(n;C)-GLUING EQUATIONS** — Stavros Garoufalidis, Christian K. Zickert (2013), arXiv:1310.2497; score 2, cited by 21
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In a previous article we studied PGL(n,C)-representations of a 3-manifold via a generalization of Thurston's gluing equations. Neumann has proved some symplectic properties of Thurston's gluing equations that play an important role in recent developments of exact and perturbative Chern-Simons theory. In this paper, we prove the symplectic properties of the PGL(n,C)-gluing equations for all ideal t…
+- **A birationality result for character varieties** — Ben Klaff, Stephan Tillmann (2013), arXiv:1309.6010; score 2, cited by 10
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let M be an orientable, cusped hyperbolic 3-manifold of finite volume. We show that the restriction map from a Dehn surgery component in the PSL(2,C)-character variety of M to the character variety of the boundary of M is a birational isomorphism onto its image. This generalises a result by Nathan Dunfield. A key step in our proof is the exactness of Craig Hodgson's volume differential on the eige…
+- **Ideal triangulations and geometric transitions** — Jeffrey Danciger (2013), arXiv:1305.5276; score 2, cited by 23
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Thurston introduced a technique for finding and deforming three‐dimensional hyperbolic structures by gluing together ideal tetrahedra. We generalize this technique to study families of geometric structures that transition from hyperbolic to anti‐de Sitter (AdS) geometry. Our approach involves solving Thurston's gluing equations over several different shape parameter algebras. In the case of a punc…
+- **Hyperbolic three manifolds of bounded volume and trace field degree** — BoGwang Jeon (2013), arXiv:1305.0611; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - . For a single cusped hyperbolic 3-manifold, Hodgson proved that there are only ﬁnitely many Dehn ﬁllings of it whose trace ﬁelds have bounded degree. In this paper, we conjecture the same for manifolds with more cusps, and give the ﬁrst positive results in this direction. For example, in the 2-cusped case, if a manifold has linearly independent cusp shapes, we show that the manifold has the desir…
+- **Non-simple genus minimizers in lens spaces** — J. Greene, Yi Ni (2013), arXiv:1305.0517; score 2, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Given a one-dimensional homology class in a lens space, a question related to  the Berge conjecture on lens space surgeries is to determine all knots  realizing the minimal rational genus of all knots in this homology class. It is  known that simple knots are rational genus minimizers. In this paper, we  construct many non-simple genus minimizers. This negatively answers a question  of Rasmussen.
+- **RG Domain Walls and Hybrid Triangulations** — Tudor Dimofte, D. Gaiotto, R. van der Veen (2013), arXiv:1304.6721; score 2, cited by 65
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This paper studies the interplay between the N=2 gauge theories in three and four dimensions that have a geometric description in terms of twisted compactification of the six-dimensional (2,0) SCFT. Our main goal is to construct the three-dimensional domain walls associated to any three-dimensional cobordism. We find that we can build a variety of 3d theories that represent the local degrees of fr…
+- **1-efficient triangulations and the index of a cusped hyperbolic 3-manifold** — Stavros Garoufalidis, Craig D. Hodgson, J. Rubinstein, Henry Segerman (2013), arXiv:1303.5278; score 2, cited by 57
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper we will promote the 3D index of an ideal triangulation T of an oriented cusped 3‐manifold M (a collection of q ‐series with integer coefficients, introduced by Dimofte, Gaiotto and Gukov) to a topological invariant of oriented cusped hyperbolic 3‐manifolds. To achieve our goal we show that (a) T admits an index structure if and only if T is 1‐efficient and (b) if M is hyperbolic, it …
+- **Optimistic limits of Kashaev invariants and complex volumes of hyperbolic links** — Jinseok Cho, Hyuk Kim, Seonhwa Kim (2013), arXiv:1301.6219; score 2, cited by 25
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Yokota suggested an optimistic limit method of the Kashaev invariants of hyperbolic knots and showed it determines the complex volumes of the knots. His method is very effective and gives almost combinatorial method of calculating the complex volumes. However, to describe the triangulation of the knot complement, he restricted his method to knot diagrams with certain conditions. Although these res…
+- **2 theories from cluster algebras** — Yuji Terashima, M. Yamazaki (2013), arXiv:1301.5902; score 2, cited by 24
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - b partition function of the theory coincides with the cluster partition function defined from the pair (Q,m). Our formalism includes the case where 3d N = 2 theories arise from the compact- ification of the 6d (2,0) AN−1 theory on a large class of 3-manifolds M, including complements of arbitrary links in S 3 . In this case the quiver is defined from a 2d ideal triangulation, the mutation sequence…
+- **K-decompositions and 3d gauge theories** — Tudor Dimofte, Maxime Gabella, A. Goncharov (2013), arXiv:1301.0192; score 2, cited by 109
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - A bstractThis paper combines several new constructions in mathematics and physics. Mathematically, we study framed flat PGL(K, ℂ)-connections on a large class of 3-manifolds M with boundary. We introduce a moduli space ℒK(M) of framed flat connections on the boundary ∂M that extend to M. Our goal is to understand an open part of ℒK(M) as a Lagrangian subvariety in the symplectic moduli space XKun∂…
+- **Deformation of hyperbolic manifolds in PGL( n, C ) and discreteness of the peripheral representations** — Antonin Guilloux (2013), https://www.semanticscholar.org/paper/1d14897cc391bb9bc4ac7ca5687cf100ae8ed506; score 2, cited by 8
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Combinatorial interpretations of congruences for the spt-function** — G. Andrews, F. Garvan, Jie Liang (2012), https://www.semanticscholar.org/paper/bcba13cf10e5ff794a1e211511e195c80516f04d; score 2, cited by 45; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Combinatorial interpretations of congruences for the spt-function** — G. Andrews, F. Garvan, Jie Liang (2012), https://www.semanticscholar.org/paper/71ce4394ac90c1cf012176e544ddac8b86539a01; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Complete asymptotic expansions for certain multiple q-integrals and q-differentials of Thomae-Jackson type** — M. Katsurada (2012), https://www.semanticscholar.org/paper/f83f3ec741ba5101d5d26481f2bef2f9fccc7f20; score 2, cited by 10
+  - via: cites: The dilogarithm function.
+- **Hyperfunctions, formal groups and generalized Lipschitz summation formulas** — S. Marmi, P. Tempesta (2012), https://www.semanticscholar.org/paper/e4c0aa2cd7359cf134203451342f184b08ab513d; score 2, cited by 5
+  - via: cites: The dilogarithm function.
+- **Analytic two-loop form factors in $ \mathcal{N} = 4 $ SYM** — A. Brandhuber, G. Travaglini, Gang Yang (2012), arXiv:1201.4170; score 2, cited by 69
+  - via: cites: The dilogarithm function.
+  - A bstractWe derive a compact expression for the three-point MHV form factors of half- BPS operators in $ \mathcal{N} = 4 $ super Yang-Mills at two loops. The main tools of our calculation are generalised unitarity applied at the form factor level, and the compact expressions for supersymmetric tree-level form factors and amplitudes entering the cuts. We confirm that infrared divergences exponentia…
+- **Lyness Cycles, Elliptic Curves, and Hikorski Triples** — J. Griths (2012), https://www.semanticscholar.org/paper/b6b809cad28210fe8e9ca1030eb8f64ef184ed8a; score 2, cited by 3
+  - via: cites: The dilogarithm function.
+- **Lyness cycles, elliptic curves,and Hikorski Triples** — J. Griffiths (2012), https://www.semanticscholar.org/paper/146cc8d4d2b277e4e705fa864b491c06a70dfb12; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+- **Analytic two-loop form factors in N = 4 SYM** — A. Brandhuber, G. Travaglini, Gang Yang (2012), https://www.semanticscholar.org/paper/1f4633ad6e5c8daab0bc004d04ba9c25d1ccbf19; score 2, cited by 137
+  - via: cites: The dilogarithm function.
+- **Exact Counting of Unlabeled Rigid Interval Posets Regarding or Disregarding Height** — S. Khamis (2012), https://www.semanticscholar.org/paper/0e19527299387e628b7571069a7af8e3e5800e46; score 2, cited by 9
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Generation and Enumeration of Some Classes of Interval Orders** — F. Disanto, E. Pergola, R. Pinzani, S. Rinaldi (2012), https://www.semanticscholar.org/paper/e1cee6482007fa4c2e70bd89d162ba0fca1ce8f3; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Combinatorial structures and generating functions of Fishburn numbers, parking functions, and Tesler matrices** — Paul Levande (2012), https://www.semanticscholar.org/paper/5370a3361bf40aa4a762b67f593da2fdc3fd2241; score 2, cited by 6
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Algebraic invariants, mutation, and commensurability of link complements** — Eric B. Chesebro, Jason DeBlois (2012), arXiv:1202.0765; score 2, cited by 16
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We construct a family of hyperbolic link complements by gluing tangles along totally geodesic four-punctured spheres, then investigate the commensurability relation among its members. Those with different volume are incommensurable, distinguished by their scissors congruence classes. Mutation produces arbitrarily large finite subfamilies of nonisometric manifolds with the same volume and scissors …
+- **Locally symmetric spaces and K – theory of number fields** — Thilo Kuessner, M. D. nGK, Thilo Kuessner (2012), https://www.semanticscholar.org/paper/90fc8496914c42b5745baf176808692a358d8d16; score 2, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **A Mini-Course on Recent Progress in Algebraic K-Theory and its Relationship with Topology and Analysis Jonathan** — Jonathan Rosenberg (2012), https://www.semanticscholar.org/paper/2ea664a4fea14a211bf29ec1de8e0a5854f30bd9; score 2, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **Cluster Algebra and Complex Volume of Once-Punctured Torus Bundles and Two-Bridge Knots** — K. Hikami, Rei Inoue (2012), arXiv:1212.6042; score 2, cited by 10
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We propose a method to compute complex volume of 2-bridge link complements. Our construction sheds light on a relationship between cluster variables with coefficients and canonical decompositions of link complements.
+- **Analytic families of quantum hyperbolic invariants** — S. Baseilhac, R. Benedetti (2012), arXiv:1212.4261; score 2, cited by 15
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - H hf;hc;kc N depending on a finite set of cohomological data.hf;hc;kc/ called weights. These functions are regular on a determined Abelian covering of degree N 2 of a Zariski open subset, canonically associated to M , of the geometric component of the variety of augmented PSL.2;C/‐characters of M . New combinatorial ingredients are a weak version of branchings which exists on every triangulation, …
+- **Lectures on Knot Homology and Quantum Curves** — S. Gukov, Ingmar Saberi (2012), arXiv:1211.6075; score 2, cited by 25
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Besides offering a friendly introduction to knot homologies and quantum curves, the goal of these lectures is to review some of the concrete predictions that follow from the physical interpretation of knot homologies. In particular, this interpretation allows one to pose questions that would not have been asked otherwise, such as, "Is there a direct relation between Khovanov homology and the A-pol…
+- **Holomorphic blocks in three dimensions** — Christopher Beem, Tudor Dimofte, S. Pasquetti (2012), arXiv:1211.1986; score 2, cited by 330
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - A bstractWe decompose sphere partition functions and indices of three-dimensional N$$ \mathcal{N} $$ = 2 gauge theories into a sum of products involving a universal set of “holomorphic blocks”. The blocks count BPS states and are in one-to-one correspondence with the theory’s massive vacua. We also propose a new, effective technique for calculating the holomorphic blocks, inspired by a reduction t…
+- **Super-A-polynomials for twist knots** — Satoshi Nawata, P. Ramadevi, Zodinmawia, Xin-Yu Sun (2012), arXiv:1209.1409; score 2, cited by 77
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - A bstractWe conjecture formulae of the colored superpolynomials for a class of twist knots Kp where p denotes the number of full twists. The validity of the formulae is checked by applying differentials and taking special limits. Using the formulae, we compute both the classical and quantum super-A-polynomials for the twist knots with small values of p. The results support the categorified version…
+- **Factorial growth rates for the number of hyperbolic 3-manifolds of a given volume** — Christian Millichap (2012), arXiv:1209.1042; score 2, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The work of J{\o}rgensen and Thurston shows that there is a finite number N(v) of orientable hyperbolic 3-manifolds with any given volume v. In this paper, we construct examples showing that the number of hyperbolic knot complements with a given volume v can grow at least factorially fast with v. A similar statement holds for closed hyperbolic 3-manifolds, obtained via Dehn surgery. Furthermore, w…
+- **Annulus twist and diffeomorphic 4-manifolds** — Tetsuya Abe, In Dae Jong, Yuka Omae, Masanori Takeuchi (2012), arXiv:1408.0092; score 2, cited by 33
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Abstract We give a method for obtaining infinitely many framed knots which represent a diffeomorphic 4-manifold. We also study a relationship between the n-shake genus and the 4-ball genus of a knot. Furthermore we give a construction of homotopy 4-spheres from a slice knot with unknotting number one.
+- **Gluing equations for PGL(n, ℂ)–representations of 3–manifolds** — Stavros Garoufalidis, Matthias Goerner, Christian K. Zickert (2012), arXiv:1207.6711; score 2, cited by 56
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Garoufalidis, Thurston and Zickert parametrized boundary-unipotent representations of a 3‐manifold group into SL.n;C/ using Ptolemy coordinates, which were inspired by A‐coordinates on higher Teichmuller space due to Fock and Goncharov. We parametrize representations into PGL.n;C/ using shape coordinates, which are a 3‐dimensional analogue of Fock and Goncharov’s X ‐coordinates. These coordinates …
+- **The boundary of a fibered face of the magic 3-manifold and the asymptotic behavior of the minimal pseudo-Anosovs dilatations** — Eiko Kin, M. Takasawa (2012), arXiv:1205.2956; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let $\delta_{g,n}$ be the minimal dilatation of pseudo-Anosovs defined on an orientable surface of genus $g$ with $n$ punctures. Tsai proved that for any fixed $g \ge 2$, the logarithm of the minimal dilatation $\log \delta_{g,n}$ is on the order of $\frac{\log n}{n}$. The main result of this paper is that if $2g+1$ is relatively prime to $s$ or $s+1$ for each $0 \le s \le g$, then $$\limsup_{n \t…
+- **The link volume of 3–manifolds** — Y. Rieck, Y. Yamashita (2012), arXiv:1205.1274; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We view closed orientable 3-manifolds as covers of S 3 branched over hyper- bolic links. For a cover M p →S 3 , of degree p and branched over a hyperbolic link L ⊂S 3 , we assign the complexity pVol(S 3 \L). We define an invariant of 3-manifolds, called the link volume and denoted LinkVol(M), that assigns to a 3-manifold M the infimum of the complexities of all possible covers M → S 3 , where the …
+- **On the number of hyperbolic 3-manifolds of a given volume** — Craig D. Hodgson, Hidetoshi Masai (2012), arXiv:1203.6551; score 2, cited by 8
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The work of Jorgensen and Thurston shows that there is a finite number N(v) of orientable hyperbolic 3-manifolds with any given volume v. We show that there is an infinite sequence of closed orientable hyperbolic 3-manifolds, obtained by Dehn filling on the figure eight knot complement, that are uniquely determined by their volumes. This gives a sequence of distinct volumes x_i converging to the v…
+- **The quantum content of the gluing equations** — Tudor Dimofte, Stavros Garoufalidis (2012), arXiv:1202.6268; score 2, cited by 125
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The gluing equations of a cusped hyperbolic 3-manifold $M$ are a system of polynomial equations in the shapes of an ideal triangulation $\calT$ of $M$ that describe the complete hyperbolic structure of $M$ and its deformations. Given a Neumann-Zagier datum (comprising the shapes together with the gluing equations in a particular canonical form) we define a formal power series with coefficients in …
+- **Notes on non-Euclidean geometry** — F. Herrlich (2012), https://www.semanticscholar.org/paper/4dce034fdb132ab162e500e58b3aa7566c2c4b73; score 2, cited by 12
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Solving Thurston's equation in a commutative ring** — F. Luo (2012), arXiv:1201.2228; score 2, cited by 10
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We show that solutions of Thurston's equation on triangulated 3‐manifolds in a commutative ring carry topological information. We also introduce a homogeneous Thurston's equation and a commutative ring associated to triangulated 3‐manifolds. It is shown that solutions to homogeneous equations over the real numbers are critical points of an entropy function.
+- **Stable complexity and simplicial volume of manifolds** — Stefano Francaviglia, R. Frigerio, Bruno Martelli (2012), arXiv:1201.0660; score 2, cited by 32
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let the Δ‐complexity σ(M) of a closed manifold M be the minimal number of simplices in a triangulation of M. Such a quantity is clearly submultiplicative with respect to finite coverings, and by taking the infimum on all finite coverings of M normalized by the covering degree, we can promote σ to a multiplicative invariant, a characteristic number already considered by Milnor and Thurston, which w…
+- **Deformations of Hyperbolic Structures and p-Adic Ordinary Modular Forms** — M. Morishita (2012), https://www.semanticscholar.org/paper/7d22c95aa03ca93e75775c2a227dd87287a2edaa; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **On the modularity of the unified WRT invariants of certain Seifert manifolds** — Kathrin Bringmann, K. Hikami, Jeremy Lovejoy (2011), https://www.semanticscholar.org/paper/90c433d206a4f1663d7647ef19bbfa3d359b0af2; score 2, cited by 28; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Tropicalization method in cluster algebras** — T. Nakanishi (2011), arXiv:1110.5472; score 2, cited by 13
+  - via: cites: The dilogarithm function.
+  - This is a brief survey on the recently developing tropicalization method in cluster algebras and its applications to the periodicities of Y-systems and the associated dilogarithm identities.
+- **Entropic derivation of the spectral Eddington factors** — W. Larecki, Z. Banach (2011), https://www.semanticscholar.org/paper/297fb0ba936e7a3fbe764d7cb0030cb58f520932; score 2, cited by 19
+  - via: cites: The dilogarithm function.
+- **Representations of Algebras and Related Topics** — P. Malicki, A. Skowroński (2011), https://www.semanticscholar.org/paper/62a0655616a2c33f3ef111a1e100f27d6c8ceb8c; score 2, cited by 212
+  - via: cites: The dilogarithm function.
+- **Horoball packings and their densities by generalized simplicial density function in the hyperbolic space** — J. Szirmai (2011), arXiv:1105.4315; score 2, cited by 35
+  - via: cites: The dilogarithm function.
+  - The aim of this paper is to determine the locally densest horoball packing arrangements and their densities with respect to fully asymptotic tetrahedra with at least one plane of symmetry in hyperbolic 3-space \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\…
+- **Introduction to motives** — Sujatha Ramdorai, Jorge Plazas, M. Marcolli (2011), https://www.semanticscholar.org/paper/e83d7c42836a80156a7816d6384f0bd073c1e201; score 2, cited by 3
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+- **Equidistributed Statistics on Matchings and Permutations** — Niklas Eriksen, Jonas Sjöstrand (2011), arXiv:1112.2120; score 2, cited by 4
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We show that the bistatistic of right nestings and right crossings in matchings without left nestings is equidistributed with the number of occurrences of two certain patterns in permutations, and ...
+- **Asymptotic Enumeration of Labelled Interval Orders** — G. Brightwell, Mitchel T. Keller (2011), arXiv:1111.6766; score 2, cited by 4
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Building on work by Zagier, Bousquet-M\'elou et al., and Khamis, we give an asymptotic formula for the number of labelled interval orders on an $n$-element set.
+- **Self-Dual Interval Orders and Row-Fishburn Matrices** — Sherry H. F. Yan, Yuexiao Xu (2011), arXiv:1111.4723; score 2, cited by 1
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Recently, Jelinek derived  that the number of self-dual interval orders of reduced size $n$ is twice the number of row-Fishburn matrices of size $n$ by using generating functions. In this paper, we present a bijective proof of this relation by establishing a bijection between two variations of upper-triangular matrices of nonnegative integers. Using the bijection, we provide a combinatorial proof …
+- **On partitions avoiding right crossings** — Sherry H. F. Yan, Yuexiao Xu (2011), arXiv:1110.0904; score 2, cited by 1
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Recently, Chen et al. derived the generating function for partitions avoiding right nestings and posed the problem of finding the generating function for partitions avoiding right crossings. In this paper, we derive the generating function for partitions avoiding right crossings via an intermediate structure of partial matchings avoiding 2-right crossings and right nestings. We show that there is …
+- **Counting general and self-dual interval orders** — V. Jelínek (2011), arXiv:1106.2261; score 2, cited by 23
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - In this paper, we present a new method to derive formulas for the generating functions of interval orders, counted with respect to their size, magnitude, and number of minimal and maximal elements. Our method allows us not only to generalize previous results on refined enumeration of general interval orders, but also to enumerate self-dual interval orders with respect to analogous statistics. Usin…
+- **On a conjecture about enumerating (2+2)-free posets** — Sherry H. F. Yan (2011), https://www.semanticscholar.org/paper/7db2d71c811d5a2fa2c9ad6f78384dfc90504dc6; score 2, cited by 5
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Curious q-series Identities** — Amanda Folsom, Robert C. Rhoades (2011), https://www.semanticscholar.org/paper/ea3e6b45f936a67be2f2ef0bc6dc2c5f95efc719; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Realizing arithmetic invariants of hyperbolic 3-manifolds** — W. Neumann (2011), arXiv:1108.0062; score 2, cited by 15
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - These are mostly expository notes based on the course of lectures on arithmetic invariants of hyperbolic manifolds given at the workshop associated with the final "Volume Conference," held at Columbia University, June 2009. Some new results are included.
+- **HYPERBOLIC 3-MANIFOLDS AND CLUSTER ALGEBRAS** — K. Nagao, Yuji Terashima, M. Yamazaki (2011), arXiv:1112.3106; score 2, cited by 14
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We advocate the use of cluster algebras and their $y$ -variables in the study of hyperbolic 3-manifolds. We study hyperbolic structures on the mapping tori of pseudo-Anosov mapping classes of punctured surfaces, and show that cluster $y$ -variables naturally give the solutions of the edge-gluing conditions of ideal tetrahedra. We also comment on the completeness of hyperbolic structures.
+- **Degenerations of ideal hyperbolic triangulations** — Stephan Tillmann (2011), https://www.semanticscholar.org/paper/857beab700718a614b72ff1939e676f3df65dfcf; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Parametrization of PSL(2,C)-representations of surface groups** — Yuichi Kabaya (2011), arXiv:1110.6674; score 2, cited by 18
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - For an oriented surface of genus g with b boundary components, we construct a rational map from a subset of C^{6g-6+3b} onto an open algebraic subset of the PSL(2,C)-character variety as an analogue of the Fenchel-Nielsen coordinates. After taking the quotient by an action of a finite group, we obtain a parametrization of a subset of the PSL(2,C)-character variety, and similarly for the SL(2,C)-ch…
+- **Small dilatation pseudo-Anosov homeomorphisms and 3-manifolds** — B. Farb, C. Leininger, D. Margalit (2011), https://www.semanticscholar.org/paper/b0998786422b816711140cb22eb157b490cbdb62; score 2, cited by 40
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **A TQFT from Quantum Teichmüller Theory** — J. Andersen, R. Kashaev (2011), arXiv:1109.6295; score 2, cited by 140
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - By using quantum Teichmüller theory, we construct a one parameter family of TQFTs on the categroid of admissible leveled shaped 3-manifolds.
+- **Gauge Theories Labelled by Three-Manifolds** — Tudor Dimofte, D. Gaiotto, S. Gukov (2011), arXiv:1108.4389; score 2, cited by 496
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We propose a dictionary between geometry of triangulated 3-manifolds and physics of three-dimensional $${\mathcal{N} = 2}$$N=2 gauge theories. Under this duality, standard operations on triangulated 3-manifolds and various invariants thereof (classical as well as quantum) find a natural interpretation in field theory. For example, independence of the SL(2) Chern-Simons partition function on the ch…
+- **A-polynomial, B-model, and quantization** — S. Gukov, Piotr Sułkowski (2011), arXiv:1108.0002; score 2, cited by 186
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Exact solution to many problems in mathematical physics and quantum field theory often can be expressed in terms of an algebraic curve equipped with a meromorphic differential. Typically, the geometry of the curve can be seen most clearly in a suitable semi-classical limit, as \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepac…
+- **ON THE COMPLEX VOLUME OF HYPERBOLIC KNOTS** — Y. Yokota (2011), https://www.semanticscholar.org/paper/9faa3c9dfce73ef8161fb4c22ef9cb06d7705648; score 2, cited by 30
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **The higher order terms in asymptotic expansion of color Jones polynomials** — Sheng-Mao Zhu (2011), arXiv:1104.0403; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Color Jones polynomial is one of the most important quantum invariants in knot theory. Finding the geometric information from the color Jones polynomial is an interesting topic. In this paper, we study the general expansion of color Jones polynomial which includes the volume conjecture expansion and the Melvin-Morton-Rozansky (MMR) expansion as two special cases. Following the recent works on SL(2…
+- **Grothendieck's problem for 3-manifold groups** — Darren D. Long, A. Reid (2011), https://www.semanticscholar.org/paper/df72d3f40065b9c5f85bca3e70eb3c72d5cc3457; score 2, cited by 27
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Incompressibility criteria for spun-normal surfaces** — N. Dunfield, Stavros Garoufalidis (2011), arXiv:1102.4588; score 2, cited by 35
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We give a simple sufficient condition for a spun-normal surface in an ideal triangulation to be incompressible, namely that it is a vertex surface with non-empty boundary which has a quadrilateral in each tetrahedron. While this condition is far from being necessary, it is powerful enough to give two new results: the existence of alternating knots with non-integer boundary slopes, and a proof of t…
+- **The coloured Jones polynomial, the Chern–Simons invariant, and the Reidemeister torsion of the figure‐eight knot** — H. Murakami (2011), arXiv:1102.3530; score 2, cited by 20
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We show that from the asymptotic behaviour of an evaluation of the coloured Jones polynomial of the figure‐eight knot we can extract the Chern–Simons invariant and the twisted Reidemeister torsion associated with a representation of the fundamental group of the knot complement to the two‐dimensional complex special linear group.
+- **THE NEWTON POLYGON OF A RECURRENCE SEQUENCE OF POLYNOMIALS AND ITS ROLE IN TQFT** — Stavros Garoufalidis (2011), arXiv:1102.1346; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The paper contains a combinatorial theorem (the sequence of Newton polygons of a reccurent sequence of polynomials is quasi-linear) and two applications of it in classical and quantum topology, namely in the behavior of the A-polynomial and a fixed quantum invariant (such as the Jones polynomial) under filling. Our combinatorial theorem, which complements results of Calegari-Walker (CW10) and the …
+- **A note on the rank parity function** — A. Patkowski (2010), https://www.semanticscholar.org/paper/ea4926f9628a7e421425fc4a6a1fd02b066110de; score 2, cited by 9; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **T-systems and Y-systems in integrable systems** — A. Kuniba, T. Nakanishi, J. Suzuki (2010), arXiv:1010.1344; score 2, cited by 274
+  - via: cites: The dilogarithm function.
+  - T- and Y-systems are ubiquitous structures in classical and quantum integrable systems. They are difference equations having a variety of aspects related to commuting transfer matrices in solvable lattice models, q-characters of Kirillov–Reshetikhin modules of quantum affine algebras, cluster algebras with coefficients, periodicity conjectures of Zamolodchikov and others, dilogarithm identities in…
+- **Periodicities in cluster algebras and dilogarithm identities** — T. Nakanishi (2010), arXiv:1006.0632; score 2, cited by 71
+  - via: cites: The dilogarithm function.
+  - We consider two kinds of periodicities of mutations in cluster algebras. For any sequence of mutations under which exchange matrices are periodic, we define the associated T- and Y-systems. When the sequence is `regular', they are particularly natural generalizations of the known `classic' T- and Y-systems. Furthermore, for any sequence of mutations under which seeds are periodic, we formulate the…
+- **New definite integrals and a two-term dilogarithm identity from a hyperbolic change of variables** — F. M. Lima (2010), arXiv:1003.2170; score 2, cited by 23
+  - via: cites: The dilogarithm function.
+  - AbstractAmong the several proofs known forP ∞n=1 1/n 2 = π 2 /6, the one by Cal-abi (1993) involves the evaluation ofR 10 R 10 1/(1−x 2 y 2 )dxdy. He startsby showing that this double integral over the unit square is equivalent toP ∞n=0 1/(2n+1) 2 = 34 P ∞n=1 1/n 2 , andthen heapplies thenon-trivial, trigono-metric change of variables x = sinu/cosv, y = sinv/cosu, transformingthatintegral intoRR T…
+- **New definite integrals and a two-term dilogarithm identity from a hyperbolic version of Calabi's change of variables** — F. M. Lima (2010), https://www.semanticscholar.org/paper/bd4ee28260fe6db690cebbf8c949905b40f4f0bb; score 2, cited by 0
+  - via: cites: The dilogarithm function.
+  - Among the several proofs known for  ∞ n = 1 1 / n 2 = π 2 / 6, the one given by Beukers, Calabi, and Kolk involves the evaluation of  10  10 1 /( 1 − x 2 y 2 ) d x d y . It starts by showing that this double integral is equivalent to 34  ∞ n = 1 1 / n 2 , and then a non-trivial trigonometric change of variables is applied which transforms that integral into   T 1d u d v , where T is a triang…
+- **Poly-Bernoulli numbers and related zeta functions** — M. Kaneko (2010), https://www.semanticscholar.org/paper/6e0332a18fda8833700db2a9b14dc2dd93ea417a; score 2, cited by 18
+  - via: cites: The dilogarithm function.
+- **PERIODICITIES OF T AND Y-SYSTEMS, DILOGARITHM IDENTITIES, AND CLUSTER ALGEBRAS I: TYPE Br** — Rei Inoue, O. Iyama, B. Keller, A. Kuniba (2010), arXiv:1001.1880; score 2, cited by 49
+  - via: cites: The dilogarithm function.
+  - We prove the periodicities of the restricted T and Y-systems asso- ciated with the quantum affine algebra of typeBr at any level. We also prove the dilogarithm identities for the Y-systems of type Br at any level. Our proof is based on the tropical Y-systems and the categorification of the cluster al- gebra associated with any skew-symmetric matrix by Plamondon. Using this new method, we also give…
+- **Unified Quantum SO(3) and SU(2) Invariants for Rational Homology 3-Spheres** — I. Bühler (2010), arXiv:1011.5652; score 2, cited by 4
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - In this thesis, we give a unification of the quantum WRT invariants. Given a rational homology 3-sphere M and a link L inside, we define the unified invariants, such that the evaluation of these invariants at a root of unity equals the corresponding quantum WRT invariant. In the SU(2) case, we assume the order of the first homology group of the manifold to be odd. Therefore, for rational homology …
+- **Noncommutative Geometry and Arithmetic** — M. Marcolli (2010), arXiv:1003.3662; score 2, cited by 2
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - This is an overview of recent results aimed at developing a geometry of noncommutative tori with real multiplication, with the purpose of providing a parallel, for real quadratic fields, of the classical theory of elliptic curves with complex multiplication for imaginary quadratic fields. This talk concentrates on two main aspects: the relation of Stark numbers to the geometry of noncommutative to…
+- **Enumeration of linear chord diagrams** — J. Andersen, R. Penner, C. Reidys, M. Waterman (2010), arXiv:1010.5614; score 2, cited by 8
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - A linear chord diagram canonically determines a fatgraph and hence has an associated genus $g$. We compute the natural generating function ${\bf C}_g(z)=\sum_{n\geq 0} {\bf c}_g(n)z^n$ for the number ${\bf c}_g(n)$ of linear chord diagrams of fixed genus $g\geq 1$ with a given number $n\geq 0$ of chords and find the remarkably simple formula ${\bf C}_g(z)=z^{2g}R_g(z) (1-4z)^{{1\over 2}-3g}$, wher…
+- **APPLICATION OF BRAIDING SEQUENCES, I: ON THE CHARACTERIZATION OF VASSILIEV AND POLYNOMIAL LINK INVARIANTS** — A. Stoimenow (2010), https://www.semanticscholar.org/paper/0ddaf4e45c9b92f82abda0097b4fcb18fb7616ad; score 2, cited by 3
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Two New Interpretations of the Fishburn Numbers and their Refined Generating Functions** — Paul Levande (2010), arXiv:1006.3013; score 2, cited by 7
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We show that two classes of combinatorial objects--inversion tables with no subsequence of decreasing consecutive numbers and matchings with no 2-nestings--are enumerated by the Fishburn numbers. In particular, we give a simple bijection between matchings with no 2-nestings and inversion tables with no subsequence of decreasing consecutive numbers. We then prove using the involution principle that…
+- **On a conjecture about enumerating (2+2)-free posets** — Sherry H. F. Yan (2010), arXiv:1006.1226; score 2, cited by 20
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Recently, Kitaev and Remmel posed a conjecture concerning the generating function for the number of unlabeled $(2+2)$-free posets with respect to number of elements and number of minimal elements. In this paper, we present a combinatorial proof of this conjecture.
+- **Partition and composition matrices** — Anders Claesson, M. Dukes, Martina Kubitzke (2010), arXiv:1006.1312; score 2, cited by 15
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - This paper introduces two matrix analogues for set partitions; partition and composition matrices. These two analogues are the natural result of lifting the mapping between ascent sequences and integer matrices given in Dukes & Parviainen (2010). We prove that partition matrices are in one-to-one correspondence with inversion tables. Non-decreasing inversion tables are shown to correspond to parti…
+- **Enumerating (2+2)-free posets by the number of minimal elements and other statistics** — S. Kitaev, J. Remmel (2010), arXiv:1004.3220; score 2, cited by 43
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - An unlabeled poset is said to be (2+2)-free if it does not contain an induced subposet that is isomorphic to 2+2, the union of two disjoint 2-element chains. Let p"n denote the number of (2+2)-free posets of size n. In a recent paper, Bousquet-Melou et al. [1] found, using the so called ascent sequences, the generating function for the number of (2+2)-free posets of size n: P(t)=@?"n">="0p"nt^n=@?…
+- **n! matchings, n! posets** — Anders Claesson, Svante Linusson (2010), arXiv:1003.4728; score 2, cited by 40
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We show that there are matchings on points without so-called left (neighbor) nestings. We also define a set of naturally labeled -free posets and show that there are such posets on elements. Our work was inspired by Bousquet-Melou, Claesson, Dukes and Kitaev [J. Combin. Theory Ser. A. 117 (2010) 884-909]. They gave bijections between four classes of combinatorial objects: matchings with no neighbo…
+- **An Observation on the Extension of Abel's Lemma** — A. Patkowski (2010), https://www.semanticscholar.org/paper/ff4e5cffbb7c5796689d43b6e5d81cee58e62f56; score 2, cited by 5
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **n! matchings, n! posets (extended abstract)** — Anders Claesson, Svante Linusson (2010), https://www.semanticscholar.org/paper/8096774a8978c8104d2cb6c8bbf0bee7fb266155; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Quandle homology and complex volume** — Ayumu Inoue, Yuichi Kabaya (2010), arXiv:1012.2923; score 2, cited by 42
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We introduce a new homology theory of quandles, called simplicial quandle homology, which is quite different from quandle homology developed by Carter et al. We construct a homomorphism from a quandle homology group to a simplicial quandle homology group. As an application, we obtain a method for computing the complex volume of a hyperbolic link only from its diagram.
+- **Group homology and ideal fundamental cycles** — Thilo Kuessner (2010), arXiv:1007.2680; score 2, cited by 4
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We prove that the group-homological version of the generalized Goncharov invariant of finite-volume locally rank one symmetric spaces determines their generalized Neumann-Yang invariant, which is defined using ideal fundamental cycles.
+- **A Seifert Fibered Manifold with Infinitely Many Knot-Surgery Descriptions** — M. Teragaito (2010), https://www.semanticscholar.org/paper/a7f81bc509810bc49852f9436b8fab43985aa0d1; score 2, cited by 32
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **From angled triangulations to hyperbolic structures** — David Futer, François Guéritaud (2010), arXiv:1004.0440; score 2, cited by 64
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This survey paper contains an elementary exposition of Casson and Rivin's technique for finding the hyperbolic metric on a 3-manifold M with toroidal boundary. We also survey a number of applications of this technique.  The method involves subdividing M into ideal tetrahedra and solving a system of gluing equations to find hyperbolic shapes for the tetrahedra. The gluing equations decompose into a…
+- **Algorithmic construction and recognition of hyperbolic 3-manifolds, links, and graphs** — C. Petronio (2010), arXiv:1003.4739; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This survey article describes the algorithmic approaches successfully used over the time to construct hyperbolic structures on 3-dimensional topological"objects"of various types, and to classify several classes of such objects using such structures.
+- **Triangulated 3-Manifolds: from Haken's normal surfaces to Thurston's algebraic equation** — F. Luo (2010), arXiv:1003.4413; score 2, cited by 9
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We give a brief summary of some of our work and our joint work with Stephan Tillmann on solving Thurston's equation and Haken equation on triangulated 3-manifolds in this paper. Several conjectures on the existence of solutions to Thurston's equation and Haken equation are made. Resolutions of these conjecture will lead to a new proof of the Poincar\'e conjecture without using the Ricci flow. We a…
+- **Knots and tropical curves** — Stavros Garoufalidis (2010), arXiv:1003.4436; score 2, cited by 8
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Using elementary ideas from Tropical Geometry, we assign a a tropical curve to every $q$-holonomic sequence of rational functions. In particular, we assign a tropical curve to every knot which is determined by the Jones polynomial of the knot and its parallels. The topical curve explains the relation between the AJ Conjecture and the Slope Conjecture (which relate the Jones polynomial of a knot an…
+- **Closed surface bundles of least volume** — John William Aaber, N. Dunfield (2010), arXiv:1002.3423; score 2, cited by 62
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Since the set of volumes of hyperbolic 3-manifolds is well ordered, for each fixed g there is a genus-g surface bundle over the circle of minimal volume. Here, we introduce an explicit family of genus-g bundles which we conjecture are the unique such manifolds of minimal volume. Conditional on a very plausible assumption, we prove that this is indeed the case when g is large. The proof combines a …
+- **Geometrisation of 3-Manifolds** — L. Bessières, G. Besson, M. Boileau, S. Maillot (2010), https://www.semanticscholar.org/paper/23b10b190df075d431e2455c423c2ff324582dff; score 2, cited by 151
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Manifestations of the Parseval identity** — K. Chakraborty, S. Kanemitsu, Jinhon Li, Xiaohan-H. Wang (2009), https://www.semanticscholar.org/paper/aa62efc35579672e13447e52725b2f7c9e21dea1; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **ON THE UNIFIED WRT INVARIANTS OF TWO SEIFERT MANIFOLDS** — K. Hikami, Jeremy Lovejoy (2009), https://www.semanticscholar.org/paper/f4058ead9cec507d053f88a049efe916bf5f27f3; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Partitions With Distinct Evens** — G. Andrews (2009), https://www.semanticscholar.org/paper/e3ea8a122ff9a2e9f9173a17ec92858e6a0f3226; score 2, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Dilogarithm identities for conformal field theories and cluster algebras: Simply laced case** — T. Nakanishi (2009), arXiv:0909.5480; score 2, cited by 33
+  - via: cites: The dilogarithm function.
+  - Abstract The dilogarithm identities for the central charges of conformal field theories of simply laced type were conjectured by Bazhanov, Kirillov, and Reshetikhin. Their functional generalizations were conjectured by Gliozzi and Tateo. They have been partly proved by various authors. We prove these identities in full generality for any pair of Dynkin diagrams of simply laced type based on the cl…
+- **Motives: an introductory survey for physicists** — A. Rej, M. Marcolli (2009), arXiv:0907.4046; score 2, cited by 8
+  - via: cites: The dilogarithm function.
+  - We survey certain accessible aspects of Grothendieck's theory of motives in arithmetic algebraic geometry for mathematical physicists, focussing on areas that have recently found applications in quantum field theory. An appendix (by Matilde Marcolli) sketches further connections between motivic theory and theoretical physics.
+- **Integrable deformations of CFTs and the discrete Hirota equations** — W. Nahm, Sinéad Keegan (2009), arXiv:0905.3776; score 2, cited by 18
+  - via: cites: The dilogarithm function.
+  - We solve the discrete Hirota equations (Kirillov-Reshetikhin Q-systems) for $A_r$, and their analogue for $D_r$, for the cases where the second variable ranges over either a finite set or over all integers. Until now only special solutions were known. We find all solutions for which no component vanishes, as required in the known applications. As an introduction we present the known solution where…
+- **A Conformal Field Theory for Eternal Inflation** — Ben Freivogel, M. Kleban (2009), arXiv:0903.2048; score 2, cited by 29
+  - via: cites: The dilogarithm function.
+  - We study a statistical model defined by a conformally invariant distribution of overlapping spheres in arbitrary dimension d. The model arises as the asymptotic distribution of cosmic bubbles in d+1 dimensional de Sitter space, and also as the asymptotic distribution of bubble collisions with the domain wall of a fiducial ``observation bubble'' in d+2 dimensional de Sitter space. In this note we c…
+- **Mapping F_1-land:An overview of geometries over the field with one element** — J. López Peña, Oliver Lorscheid (2009), arXiv:0909.0069; score 2, cited by 69
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - This paper gives an overview of the various approaches towards F_1-geometry. In a first part, we review all known theories in literature so far, which are: Deitmar's F_1-schemes, To\"en and Vaqui\'e's F_1-schemes, Haran's F-schemes, Durov's generalized schemes, Soul\'e's varieties over F_1 as well as his and Connes-Consani's variations of this theory, Connes and Consani's F_1-schemes, the author's…
+- **The meaning of Ramanujan now and for the future** — G. Andrews (2009), https://www.semanticscholar.org/paper/cb816accebd5f26516d940c228885298daabf199; score 2, cited by 4
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **$ \mathcal{N} = 4 $ superconformal algebra and the entropy of hyperKähler manifolds** — T. Eguchi, K. Hikami (2009), arXiv:0909.0410; score 2, cited by 16
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We study the elliptic genera of hyperKähler manifolds using the representation theory of $ \mathcal{N} = 4 $ superconformal algebra. We consider the decomposition of the elliptic genera in terms of $ \mathcal{N} = 4 $ irreducible characters, and derive the rate of increase of the multiplicities of half-BPS representations making use of Rademacher expansion. Exponential increase of the multiplicity…
+- **Asymptotics of classical spin networks** — Stavros Garoufalidis, R. van der Veen, D. Zagier (2009), arXiv:0902.3113; score 2, cited by 17
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - A spin network is a cubic ribbon graph labeled by representations of SU.2/. Spin networks are important in various areas of Mathematics (3‐dimensional Quantum Topology), Physics (Angular Momentum, Classical and Quantum Gravity) and Chemistry (Atomic Spectroscopy). The evaluation of a spin network is an integer number. The main results of our paper are: (a) an existence theorem for the asymptotics …
+- **ASYMPTOTICS OF CLASSICAL SPIN NETWORKS STAVROS GAROUFALIDIS AND ROLAND VAN DER VEEN** — R. van der Veen (2009), https://www.semanticscholar.org/paper/3942efea2155f665f29ff42c1879fddc0a3c9ed3; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Decomposition of Witten-Reshetikhin-Turaev invariant: Linking pairing and modular forms** — K. Hikami (2009), https://www.semanticscholar.org/paper/2cf77eea3a8b8029b983e84bdb05c5b3eff21ca6; score 2, cited by 9
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Locally symmetric spaces and K–theory of number fields** — Thilo Kuessner (2009), arXiv:0904.0919; score 2, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - For a closed locally symmetric space M=\Gamma\G/K and a representation of G we consider the push-forward of the fundamental class in the homology of the linear group and a related invariant in algebraic K-theory. We discuss the nontriviality of this invariant and we generalize the construction to cusped locally symmetric spaces of R-rank one.
+- **2 2 A pr 2 00 9 Locally symmetric spaces and K-theory of number fields** — Thilo Kuessner (2009), https://www.semanticscholar.org/paper/821f0c8628374a031c5732e2877fdfd44236214f; score 2, cited by 4
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **Infinitesimal projective rigidity under Dehn filling** — Michael Heusener, J. Porti (2009), arXiv:0908.2863; score 2, cited by 25
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - To a hyperbolic manifold one can associate a canonical projective structure and ask whether it can be deformed or not. In a cusped manifold, one can ask about the existence of deformations that are trivial on the boundary. We prove that if the canonical projective structure of a cusped manifold is infinitesimally projectively rigid relative to the boundary, then infinitely many Dehn fillings are p…
+- **RATIONALITY OF THE SL(2, C)-REIDEMEISTER TORSION IN DIMENSION 3** — J. Dubois, Stavros Garoufalidis (2009), arXiv:0908.1690; score 2, cited by 11
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - If M is a finite volume complete hyperbolic 3-manifold with one cusp and no 2-torsion, the geometric component XM of its SL(2, C)-character variety is an affine complex curve, which is smooth at the discrete faithful representation �0. Porti defined a non-abelian Reidemeister torsion in a neighborhood of �0 in XM and observed that it is an analytic map, which is the germ of a unique rational funct…
+- **Cross curvature flow on a negatively curved solid torus** — Jason DeBlois, Dan Knopf, Andrea Young (2009), arXiv:0906.4592; score 2, cited by 8
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The classic 2 ‐Theorem of Gromov and Thurston constructs a negatively curved metric on certain 3‐manifolds obtained by Dehn filling. By Geometrization, any such manifold admits a hyperbolic metric. We outline a program using cross curvature flow to construct a smooth one-parameter family of metrics between the “2 ‐metric” and the hyperbolic metric. We make partial progress in the program, proving …
+- **Small dilatation pseudo-Anosovs and 3-manifolds** — B. Farb, C. Leininger, D. Margalit (2009), arXiv:0905.0219; score 2, cited by 28
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The main result of this paper is a universal finiteness theorem for the set of all small dilatation pseudo-Anosov homeomorphisms φ : S → S, ranging over all surfaces S. More precisely, we consider pseudo-Anosovs φ : S → S with |χ(S)|log(λ(φ)) bounded above by some constant, and we prove that, after puncturing the surfaces at the singular points of the stable foliations, the resulting set of mappin…
+- **Knots and Primes, 3-Manifolds and Number Rings** — M. Morishita (2009), arXiv:0904.3399; score 2, cited by 17
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this chapter we explain the basic analogies between knots and primes, 3-manifolds and number rings and present a dictionary of these analogies, which will be fundamental and used throughout subsequent chapters.
+- **Some virtually special hyperbolic 3-manifold groups** — Eric B. Chesebro, Jason DeBlois, H. Wilton (2009), arXiv:0903.5288; score 2, cited by 45
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let M be a complete hyperbolic 3-manifold of finite volume that admits a decomposition into right-angled ideal polyhedra. We show that M has a deformation retraction that is a virtually special square complex, in the sense of Haglund and Wise and deduce that such manifolds are virtually fibered. We generalise a theorem of Haglund and Wise to the relatively hyperbolic setting and deduce that the fu…
+- **The volume conjecture and topological strings** — R. Dijkgraaf, Hiroyuki Fuji (2009), arXiv:0903.2084; score 2, cited by 47
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper, we discuss a relation between Jones‐Witten theory of knot invariants and topological open string theory on the basis of the volume conjecture. We find a similar Hamiltonian structure for both theories, and interpret the AJ conjecture as the 𝒟‐module structure for a D‐brane partition function. In order to verify our claim, we compute the free energy for the annulus contributions in t…
+- **Volume Optimization, Normal Surfaces and Thurston's Equation on Triangulated 3-Manifolds** — F. Luo (2009), arXiv:0903.1138; score 2, cited by 24
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We propose a finite dimensional variational principle on triangulated 3-manifolds so that its critical points are related to solutions to Thurston's gluing equation and Haken's normal surface equation. The action functional is the volume. This is a generalization of an earlier program by Casson and Rivin for compact 3-manifolds with torus boundary. Combining the result in this paper and the work o…
+- **Proving a manifold to be hyperbolic once** — H. Moser, D. Gabai, Robert Meyerhoff, C. Leininger (2009), https://www.semanticscholar.org/paper/98a1d6f718e1bd9262324dbc91ee9577043403f0; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Evaluation of Spannenintegrals of the product of zeta-functions** — S. Kanemitsu, Y. Tanigawa, Junhai Zhang (2008), https://www.semanticscholar.org/paper/afa15c6cfb46140d72295a6e750aa2f3e3d79df7; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **Chapter 2 Partitions With Distinct Evens** — G. Andrews (2008), https://www.semanticscholar.org/paper/31b4d0d3ab52ae8afa83a94f393c9dd66bfcfe30; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **A FAMILY OF LACUNARY PARTITION FUNCTIONS** — A. Patkowski (2008), https://www.semanticscholar.org/paper/4f6f9e43e3e769748ed8d2393e9cd9da9aa58618; score 2, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Low energy expansion of the four-particle genus-one amplitude in type II superstring theory** — Michael B. Green, J. Russo, P. Vanhove (2008), arXiv:0801.0322; score 2, cited by 180
+  - via: cites: The dilogarithm function.
+  - A diagrammatic expansion of coefficients in the low-momentum expansion of the genus-one four-particle amplitude in type II superstring theory is developed. This is applied to determine coefficients up to order s6 R4 (where s is a Mandelstam invariant and R the linearized super-curvature), and partial results are obtained beyond that order. This involves integrating powers of the scalar propagator …
+- **Functional equations of polylogarithms in motivic cohomology** — Doktors der Naturwissenschaften, F. Physik (2008), https://www.semanticscholar.org/paper/a737eea5af954e4821f7ebb4e3fc58da102aa134; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+- **Unified SO(3) Quantum Invariants for Rational Homology 3-Spheres** — A. Beliakova, Irmgard Buehler, T. Lê (2008), https://www.semanticscholar.org/paper/d6e98c422f495408640a65ed8387d10cfb4125f7; score 2, cited by 1
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+- **STRONG INTEGRALITY OF QUANTUM INVARIANTS OF 3-MANIFOLDS** — LÊ Thangt.q. (2008), https://www.semanticscholar.org/paper/7071473d6500f11096ca87d7ee2f711d26a93498; score 2, cited by 20
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+- **(2+2)-free Posets, Ascent Sequences and Pattern Avoiding Permutations** — M. Bousquet-Mélou, Anders Claesson, M. Dukes, S. Kitaev (2008), arXiv:0806.0666; score 2, cited by 58
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We present bijections between four classes of combinatorial objects. Two of them, the class of unlabeled (2+2)-free posets and a certain class of involutions (or chord diagrams), already appeared in the literature, but were apparently not known to be equinumerous. We present a direct bijection between them. The third class is a family of permutations defined in terms of a new type of pattern. An a…
+- **Unlabeled (2+2)-free posets, ascent sequences and pattern avoiding permutations** — Anders Claesson, M. Dukes, S. Kitaev (2008), https://www.semanticscholar.org/paper/8232df24de95e249e478d8d1476fca491ac5e349; score 2, cited by 151
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **11 O ct 2 00 2 GENERATING FUNCTIONS , FIBONACCI NUMBERS AND RATIONAL KNOTS** — A. Stoimenow (2008), https://www.semanticscholar.org/paper/124379f38c06b2b98fb396d02c25a28474510840; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **The Euler-MacLaurin summation formula** — O. Costin (2008), https://www.semanticscholar.org/paper/af3f6c8c564a77767bd79b2c88e4135a088809a4; score 2, cited by 27
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Topology Proceedings 40 (2012) pp. 239-258: Group Homology and Ideal Fundamental Cycles** —  (2008), https://www.semanticscholar.org/paper/92e5d0d385d8d39690dd1b411b46180a31b28d7a; score 2, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **Proving a manifold to be hyperbolic once it has been approximated to be so** — H. Moser (2008), arXiv:0809.1203; score 2, cited by 24
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The computer program SnapPea can approximate whether or not a three manifold whose boundary consists of tori has a complete hyperbolic structure, but it can not prove conclusively that this is so. This article provides a method for proving that such a manifold has a complete hyperbolic structure based on the approximations of SNAP, a program that includes the functionality of SnapPea plus other fe…
+- **A NOTE ON FUNDAMENTAL GROUPS OF SYMPLECTIC TORUS COMPLEMENTS IN 4-MANIFOLDS** — T. Etgü, B. Park (2008), https://www.semanticscholar.org/paper/42ab50cbba0b3f1920288bf6a7444a8e163292c2; score 2, cited by 3
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Casson-Walker invariants of cyclic covers branched along satellite knots** — Y. Tsutsumi (2008), https://www.semanticscholar.org/paper/a360cb900ca7a71248d896c2474e27d899d3f547; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We express the Casson-Walker invariants for the cyclic covering spaces of the three-dimensional sphere branched along satellite knots in terms of companions, patterns, and winding numbers.
+- **2 2 M ay 2 00 3 On volumes of hyperbolic 3-manifolds** — I. Nikolaev (2008), https://www.semanticscholar.org/paper/12fdf20db164b48f26cfc6e5e6fb915cf7fc1a39; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **The Volume Conjecture** — Sam Lewallen (2008), https://www.semanticscholar.org/paper/eab7839d58c035fa3805cc51988711a629dbf15b; score 2, cited by 39
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **6j –symbols, hyperbolic structures and the volume** — F. Costantino, F. Costantino (2008), https://www.semanticscholar.org/paper/3db3a203d60d331633c62734e12c8067a8f401d8; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Knots of (canonical) genus two** — A. Stoimenow (2008), https://www.semanticscholar.org/paper/dae85382c34d93f3261a2f81e84f7343419fba41; score 2, cited by 35
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **A pr 1 99 8 Examples of non-trivial roots of unity at ideal points of hyperbolic 3-manifolds** — N. Dunfield (2008), https://www.semanticscholar.org/paper/23d79a1a259409c001d99cc8f7614d2ff73f2bfc; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Generalizations of Ramanujan's reciprocity theorem and their applications** — Soon-Yi Kang (2007), https://www.semanticscholar.org/paper/40928b090eea2a1b4eec7d76988b059668544245; score 2, cited by 30; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Polylogarithms, hyperfunctions and generalized Lipschitz summation formulae** — S. Marmi, P. Tempesta (2007), arXiv:0712.1046; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - A generalization of the classical Lipschitz summation formula is proposed. It involves new polylogarithmic rational functions constructed via the Fourier expansion of certain sequences of Bernoulli--type polynomials. Related families of one--dimensional hyperfunctions are also constructed.
+- **Quaternionic analysis, representation theory and physics II** — I. Frenkel, M. Libine (2007), arXiv:1907.01594; score 2, cited by 26
+  - via: cites: The dilogarithm function.
+  - We develop further quaternionic analysis introducing left and right doubly regular functions. We derive Cauchy-Fueter type formulas for these doubly regular functions that can be regarded as another counterpart of Cauchy's integral formula for the second order pole, in addition to the one studied in the first paper with the same title. We also realize the doubly regular functions as a subspace of …
+- **Unified quantum invariants and their refinements for homology 3-spheres with 2-torsion** — A. Beliakova, C. Blanchet, T. Lê (2007), arXiv:0704.3669; score 2, cited by 17
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - For every rational homology 3-sphere with H1(M, Z) = (Z/2Z) n we construct a unified invariant (which takes values in a certain cyclotomic comple- tion of a polynomial ring), such that the evaluation of this invariant at any odd root of unity provides the SO(3) Witten-Reshetikhin-Turaev invariant at this root and at any even root of unity the SU(2) quantum invariant. Moreover, this uni- fied invar…
+- **Notes on Geometry and 3-manifolds Geometric Structures on 2-and 3-manifolds** — Paul T. Norbury (2007), https://www.semanticscholar.org/paper/6ddbb483247cdd96d98d7266aff9c7623e97ee62; score 2, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **The shape of hyperbolic Dehn surgery space** — Craig D. Hodgson, S. Kerckhoff (2007), arXiv:0709.3566; score 2, cited by 32
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper we develop a new theory of infinitesimal harmonic deformations for compact hyperbolic 3-manifolds with ``tubular boundary''. In particular, this applies to complements of tubes of radius at least $R_0 = \arctanh(1/\sqrt{3}) \approx 0.65848$ around the singular set of hyperbolic cone manifolds, removing the previous restrictions on cone angles.  We then apply this to obtain a new quan…
+- **A method to find ideal points from ideal triangulations** — Yuichi Kabaya (2007), arXiv:0706.0971; score 2, cited by 9
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We give a simple method to find ideal points of the character variety of a 3-manifold from an ideal triangulation.
+- **Geometric structures associated to triangulations as fixed point sets of involutions** — E. Falbel (2007), https://www.semanticscholar.org/paper/1e69a335d832999c67d07a8486cb3a46952aeb0a; score 2, cited by 36
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Geodesic ideal triangulations exist virtually** — F. Luo, S. Schleimer, Stephan Tillmann (2007), arXiv:math/0701431; score 2, cited by 29
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - It is shown that every non-compact hyperbolic manifold of finite volume has a finite cover admitting a geodesic ideal triangulation. Also, every hyperbolic manifold of finite volume with non-empty, totally geodesic boundary has a finite regular cover which has a geodesic partially truncated triangulation. The proofs use an extension of a result due to Long and Niblo concerning the separability of …
+- **G T ] 1 6 Ja n 20 07 Geodesic ideal triangulations exist virtually** — F. Luo, S. Schleimer, Stephan Tillmann (2007), https://www.semanticscholar.org/paper/ed6252d3f01b8eed939dcc4fae6088d6700d720b; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **OVERPARTITION PAIRS** — L'Institut Fourier, Jeremy Lovejoy (2006), https://www.semanticscholar.org/paper/c6a0a427cdd73f5e2447240d32efb1abd19f397c; score 2, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Fermionic expressions for the characters of cp,1 logarithmic conformal field theories** — M. Flohr, Carsten Grabow, Michael Koehn (2006), arXiv:hep-th/0611241; score 2, cited by 26
+  - via: cites: The dilogarithm function.
+  - Abstract We present fermionic quasi-particle sum representations consisting of a single fundamental fermionic form for all characters of the logarithmic conformal field theory models with central charge c p , 1 , p ⩾ 2 , and suggest a physical interpretation. We also show that it is possible to correctly extract dilogarithm identities.
+- **A unified Witten–Reshetikhin–Turaev invariant for integral homology spheres
+ 
+ 
+** — Kazuo Habiro (2006), arXiv:math/0605314; score 2, cited by 108
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - We construct an invariant JM of integral homology spheres M with values in a completion $\widehat{\mathbb{Z}[q]}$ of the polynomial ring ℤ[q] such that the evaluation at each root of unity ζ gives the the SU(2) Witten–Reshetikhin–Turaev invariant τζ(M) of M at ζ. Thus JM unifies all the SU(2) Witten–Reshetikhin–Turaev invariants of M. It also follows that τζ(M) as a function on ζ behaves like an “…
+- **An integral form of the quantized enveloping algebra of sl2 and its completions** — Kazuo Habiro (2006), arXiv:math/0605313; score 2, cited by 23
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - Abstract We introduce an integral form U of the quantized enveloping algebra of s l 2 . The algebra U is exactly large enough so that the quasi- R -matrix is contained in a completion of U ⊗ U . We study several completions of the algebra U , and determine their centers. This study is motivated by a study of integrality properties of the quantum s l 2 invariants of links and integral homology sphe…
+- **Sequences of Enumerative Geometry: Congruences and Asymptotics** — D. Grunberg, P. Moree, D. Zagier (2006), arXiv:math/0610286; score 2, cited by 23
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We study the integer sequence υn of numbers of lines in hypersurfaces of degree 2 n − 3 of ℙ n , n > 1. We prove a number of congruence properties of these numbers of several different types. Furthermore, the asymptotics of the υ n are described (in an appendix by Don Zagier). Finally, an attempt is made at carrying out a similar analysis for numbers of rational plane curves.
+- **q-Dedekind type sums related to q-zeta function and basic L-series☆** — Y. Şimşek (2006), https://www.semanticscholar.org/paper/a71f0e5a1aad4f849234c2b7446a380b9df39952; score 2, cited by 57
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Abstract The main purpose of this paper is to define new generating functions. By applying the Mellin transformation formula to these generating functions, we define q-analogue of Riemann zeta function, q-analogue Hurwitz zeta function, q-analogue Dirichlet L-function and two-variable q–L-function. In particular, by using these generating functions, we will construct new generating functions which…
+- **Quantum invariants, modular forms, and lattice points II** — K. Hikami (2006), arXiv:math/0604091; score 2, cited by 25
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We study the SU(2) Witten-Reshetikhin-Turaev (WRT) invariant for the Seifert fibered homology spheres with M-exceptional fibers. We show that the WRT invariant can be written in terms of (differential of) the Eichler integrals of modular forms with weight 1∕2 and 3∕2. By use of nearly modular property of the Eichler integrals we shall obtain asymptotic expansions of the WRT invariant in the large-…
+- **A dilogarithmic formula for the Cheeger-Chern-Simons class** — J. Dupont, Christian K. Zickert (2006), arXiv:0903.0284; score 2, cited by 32
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - We present a simplification of Neumann’s formula for the universal Cheeger‐ Chern‐Simons class of the second Chern polynomial. Our approach is completely algebraic, and the final formula can be applied directly on a homology class in the bar complex. 57M27; 57T30
+- **The algebraic crossing number and the braid index of knots and links** — Keiko Kawamuro (2006), arXiv:0907.1019; score 2, cited by 22
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - It has been conjectured that the algebraic crossing number of a link is uniquely determined in minimal braid representation. This conjecture is true for many classes of knots and links.  The Morton-Franks-Williams inequality gives a lower bound for braid index. And sharpness of the inequality on a knot type implies the truth of the conjecture for the knot type.  We prove that there are infinitely …
+- **Dehn filling, volume, and the Jones polynomial** — David Futer, Efstratia Kalfagianni, Jessica S. Purcell (2006), arXiv:math/0612138; score 2, cited by 146
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Given a hyperbolic 3–manifold with torus boundary, we bound the change in volume under a Dehn filling where all slopes have length at least 2π. This result is applied to give explicit diagrammatic bounds on the volumes of many knots and links, as well as their Dehn fillings and branched covers. Finally, we use this result to bound the volumes of knots in terms of the coefficients of their Jones po…
+- **6j–symbols, hyperbolic structures and the volume conjecture** — F. Costantino (2006), arXiv:math/0611399; score 2, cited by 46
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We compute the asymptotical growth rate of a large family of $U_q(sl_2)$ $6j$-symbols and we interpret our results in geometric terms by relating them to volumes of hyperbolic truncated tetrahedra. We address a question which is strictly related with S.Gukov's generalized volume conjecture and deals with the case of hyperbolic links in connected sums of $S^2\times S^1$. We answer this question for…
+- **Angled decompositions of arborescent link complements** — David Futer, François Guéritaud (2006), arXiv:math/0610775; score 2, cited by 50
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This paper describes a way to subdivide a 3‐manifold into angled blocks, namely polyhedral pieces that need not be simply connected. When the individual blocks carry dihedral angles that fit together in a consistent fashion, we prove that a manifold constructed from these blocks must be hyperbolic. The main application is a new proof of a classical, unpublished theorem of Bonahon and Siebenmann: t…
+- **Higgs Bundles, Gauge Theories and Quantum Groups** — A. Gerasimov, S. Shatashvili (2006), arXiv:hep-th/0609024; score 2, cited by 84
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The appearance of the Bethe Ansatz equation for the Nonlinear Schrödinger equation in the equivariant integration over the moduli space of Higgs bundles is revisited. We argue that the wave functions of the corresponding two-dimensional topological U(N) gauge theory reproduce quantum wave functions of the Nonlinear Schrödinger equation in the N-particle sector. This implies the full equivalence be…
+- **Manifolds obtained by surgery on an infinite number of knots in S3** — J. Osoinach (2006), https://www.semanticscholar.org/paper/f7f4c48b91a2b6626c75389f7a191ebe2bdc25f4; score 2, cited by 53
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Neumann and Zagier's symplectic relations** — Young-Eun Choi (2006), https://www.semanticscholar.org/paper/ae07dd392461908bcf66576e6de1c86776324c20; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Similarity structures on the torus and the Klein bottle via triangulations** — Stefano Francaviglia (2006), https://www.semanticscholar.org/paper/c6ec778e4685b12b3139e22a0697e929140bf43a; score 2, cited by 2
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Weighted forms of Euler's theorem** — William Y. C. Chen, K. Q. Ji (2005), arXiv:math/0510121; score 2, cited by 17; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In answer to a question of Andrews about finding combinatorial proofs of two identities in Ramanujan's ''lost'' notebook, we obtain weighted forms of Euler's theorem on partitions with odd parts and distinct parts. This work is inspired by the insight of Andrews on the connection between Ramanujan's identities and Euler's theorem. Our combinatorial formulations of Ramanujan's identities rely on th…
+- **Rank and Conjugation for a Second Frobenius Representation of an Overpartition** — Jeremy Lovejoy (2005), https://www.semanticscholar.org/paper/e8fbdfacc8d8a264bed9714904e4a5a655098379; score 2, cited by 106; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Rank and Conjugation for the Frobenius Representation of an Overpartition** — Jeremy Lovejoy (2005), https://www.semanticscholar.org/paper/87d4c9e27a44b3709577e475e3233904718435d3; score 2, cited by 109; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Finite type invariants of 3-manifolds** — T. Lê (2005), arXiv:math/0507145; score 2, cited by 11
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - This is a survey article on finite type invariants of 3-manifolds written for the Encyclopedia of Mathematical Physics to be published by Elsevier.
+- **Bottom tangles and universal invariants** — Kazuo Habiro (2005), arXiv:math/0505219; score 2, cited by 80
+  - via: cites: Cyclotomic Completions of Polynomial Rings
+  - A bottom tangle is a tangle in a cube consisting only of arc components, each of which has the two endpoints on the bottom line of the cube, placed next to each other. We introduce a subcategory B of the category of framed, oriented tangles, which acts on the set of bottom tangles. We give a finite set of generators of B, which provides an especially convenient way to generate all the bottom tangl…
+- **On the Quantum Invariants for the Spherical Seifert Manifolds** — K. Hikami (2005), arXiv:math-ph/0504082; score 2, cited by 36
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We study the Witten–Reshetikhin–Turaev SU(2) invariant for the Seifert manifolds S3/Gamma where Γ is a finite subgroup of SU(2). We show that the WRT invariants can be written in terms of the Eichler integral of modular forms with half-integral weight, and we give an exact asymptotic expansion of the invariants by use of the nearly modular property of the Eichler integral. We further discuss that …
+- **Fractional integrals of modular forms** — W. de Azevedo Pribitkin (2005), https://www.semanticscholar.org/paper/912cf80eec4de859f5e496eb56e6461bb015b840; score 2, cited by 9
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Lonesum (0,1)-matrices and poly-Bernoulli numbers of negative index** — Chad Brewbaker (2005), https://www.semanticscholar.org/paper/3abe9f4b35df5d339c498e50e6516b4f12dee7ae; score 2, cited by 17
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Non-sharpness of the Morton-Franks-Williams inequality** — Keiko Kawamuro (2005), arXiv:math/0509169; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We give conditions on a knot on which the Morton-Franks-Williams inequality is not sharp. As applications, we show infinitely many examples of knots where the inequality is not sharp and also prove (by giving examples) that the deficit of the inequality can be arbitrarily large.
+- **Degenerations of ideal hyperbolic triangulations** — Stephan Tillmann (2005), arXiv:math/0508295; score 2, cited by 33
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let M be a cusped 3-manifold, and let $${\mathcal{T}}$$ be an ideal triangulation of M. The deformation variety $${\mathfrak{D}(\mathcal{T})}$$ , a subset of which parameterises (incomplete) hyperbolic structures obtained on M using $${\mathcal{T}}$$ , is defined and compactified by adding certain projective classes of transversely measured singular codimension-one foliations of M. This leads to a…
+- **Similar fillings and isolation of cusps of hyperbolic 3-manifolds** — R. Frigerio (2005), arXiv:math/0504147; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We deepen the analysis of certain classes Mg,k of hyperbolic 3-manifolds that were introduced in a previous work by B. Martelli, C. Petronio and the author. Each element of Mg,k is an oriented complete finite-volume hyperbolic 3-manifold with compact connected geodesic boundary of genus g and k cusps. We prove that several elements in Mg,k admit nonhomeomorphic hyperbolic Dehn fillings sharing the…
+- **On deformations of hyperbolic 3-manifolds with geodesic boundary.** — R. Frigerio (2005), arXiv:math/0504116; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let M be a complete finite-volume hyperbolic 3‐manifold with compact non-empty geodesic boundary and k toric cusps, and let T be a geometric partially truncated triangulation of M . We show that the variety of solutions of consistency equations for T is a smooth manifold or real dimension 2k near the point representing the unique complete structure on M . As a consequence, the relation between def…
+- **Nonzero degree maps between closed orientable three-manifolds** — P. Derbez (2005), arXiv:math/0501124; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This paper adresses the following problem: Given a closed orientable three-manifold M, are there at most finitely many closed orientable three-manifolds 1-dominated by M? We solve this question for the class of closed orientable graph manifolds. More precisely the main result of this paper asserts that any closed orientable graph manifold 1-dominates at most finitely many orientable closed three-m…
+- **Angled triangulations of link complements** — David Futer (2005), https://www.semanticscholar.org/paper/accefdcb5ea37946c9538a19d4cef07cf58a9831; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Degeneration of hyperbolic structures on the figure-eight knot complement and points of finite order on an elliptic curve** — Michihiko Fujii (2005), https://www.semanticscholar.org/paper/d98c1dc4e570d105ecda80afdfb7f146e7ad99e9; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Partition congruences by involutions** — C. Bessenrodt, I. Pak (2004), https://www.semanticscholar.org/paper/9446166a1e94b695cfc2f9350eb08f70d9ef71d1; score 2, cited by 25; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Characters and q-series in Q2** — Daniel Corson, David Favero, Kate Liesinger, Sarah Zubairy (2004), https://www.semanticscholar.org/paper/cea85a0bcf670b9e5261efbb524a7bc61e387f46; score 2, cited by 39; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Characters and q-series in Q ffiffiffi p** — Daniel Corson, David Favero, Kate Liesinger, Sarah Zubairy (2004), https://www.semanticscholar.org/paper/517dac333960fb42f3fed9c764c05d5cf8dab279; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Quantum invariant, modular form, and lattice points** — K. Hikami (2004), arXiv:math-ph/0409016; score 2, cited by 33
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We study the Witten--Reshetikhin--Turaev SU(2) invariant for the Seifert manifold with 4-singular fibers. We define the Eichler integrals of the modular forms with half-integral weight, and we show that the invariant is rewritten as a sum of the Eichler integrals. Using a nearly modular property of the Eichler integral, we give an exact asymptotic expansion of the WRT invariant in $N\to\infty$. We…
+- **Finite Type Invariants** — D. Bar-Natan (2004), arXiv:math/0408182; score 2, cited by 11
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - This is an overview article on finite type invariants, written for the Encyclopedia of Mathematical Physics
+- **ON THE QUANTUM INVARIANT FOR THE BRIESKORN HOMOLOGY SPHERES** — K. Hikami (2004), arXiv:math-ph/0405028; score 2, cited by 49
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We study an exact asymptotic behavior of the Witten–Reshetikhin–Turaev SU(2) invariant for the Brieskorn homology spheres Σ(p1, p2, p3) by use of properties of the modular form following a method proposed by Lawrence and Zagier. Key observation is that the invariant coincides with a limiting value of the Eichler integral of the modular form with weight 3/2. We show that the Casson invariant is rel…
+- **Finite Type Invariants** — Lena C. Folwaczny (2004), https://www.semanticscholar.org/paper/0c14c2271e0f60d5ebee4b9d1bb8f3ce120d8071; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **ASYMPTOTIC BEHAVIOR OF THE WITTENRESHETIKHINTURAEV INVARIANT AND MODULAR FORM** — K. Hikami (2004), https://www.semanticscholar.org/paper/9d0b82f2b883b90bea500222aef3c7199620c36f; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **A q-SERIES IDENTITY AND THE ARITHMETIC OF HURWITZ ZETA FUNCTIONS** — Ken Ono (2004), https://www.semanticscholar.org/paper/78989d6829e49ddd303d3d7d2f600c31387a4d7c; score 2, cited by 14
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Quantum hyperbolic invariants of 3-manifolds with PSL(2; C)-characters** — S. Baseilhac, R. Benedetti (2004), https://www.semanticscholar.org/paper/8b49a0385bce2e34808478cd0bf24a2a921ab8d5; score 2, cited by 29
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **Algebraic and geometric solutions of hyperbolicity equations** — Stefano Francaviglia (2004), https://www.semanticscholar.org/paper/5dc78e0491f5fd7fc1dc27263f8839c65703675b; score 2, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Positively oriented ideal triangulations on hyperbolic three-manifolds** — Young-Eun Choi (2004), https://www.semanticscholar.org/paper/9aee9a3597e887f25b195fb736023834672ec1d1; score 2, cited by 48
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Abstract Let M3 be a non-compact hyperbolic 3-manifold that has a triangulation by positively oriented ideal tetrahedra. We show that the gluing variety defined by the gluing consistency equations is a smooth complex manifold with dimension equal to the number of boundary components of M3. Moreover, we show that the complex lengths of any collection of non-trivial boundary curves, one from each bo…
+- **On Canonical Triangulations of Once-Punctured Torus Bundles and Two-bridge link complements** — François Guéritaud, David Futer (2004), arXiv:math/0406242; score 2, cited by 141
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We prove the hyperbolization theorem for punctured-torus bun- dles and two-bridge links by decomposing them into ideal tetrahedra which are then given hyperbolic structures.
+- **KNOT GROUP EPIMORPHISMS** — D. Silver, W. Whitten (2004), arXiv:math/0405462; score 2, cited by 46
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let G be a finitely generated group, and let λ ∈ G. If there exists a knot k such that πk = π1(S3\k) can be mapped onto G sending the longitude to λ, then there exists infinitely many distinct prime knots with the property. Consequently, if πk is the group of any knot (possibly composite), then there exists an infinite number of prime knots k1, k2, … and epimorphisms ⋯ → πk2 → πk1 → πk each perser…
+- **Maximal tubes under the deformations of 3-dimensional hyperbolic cone-manifolds** — Suhyoung Choi, Jungkeun Lee (2004), arXiv:math/0405269; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Hodgson and Kerckhoff found a small bound on Dehn surgered 3-manifolds from hyperbolic knots not admitting hyperbolic structures using deformations of hyperbolic cone-manifolds. They asked whether the area normalized meridian length squared of maximal tubular neighborhoods of the singular locus of the cone-manifold is decreasing and that summed with the cone-angle squared is increasing as we defor…
+- **Noncyclic Covers of Knot Complements** — Nathan Broaddus (2004), arXiv:math/0401120; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Hempel has shown that the fundamental groups of knot complements are residually finite. This implies that every nontrivial knot must have a finite-sheeted, noncyclic cover. We give an explicit bound, Φ (c), such that if K is a nontrivial knot in the three-sphere with a diagram with c crossings then the complement of K has a finite-sheeted, noncyclic cover with at most Φ (c) sheets.
+- **Mahler Measure and Volumes in Hyperbolic Space** — M. Laĺın (2004), arXiv:math/0401010; score 2, cited by 12
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The Mahler measure of the polynomials tðx m � 1Þy �ð x n � 1 Þ2 C½x; yis essen- tially the sum of volumes of a certain collection of ideal hyperbolic polyhedra in H 3 , which can be determined a priori as a function on the parameter t. We obtain a formula that generalizes some previous formulas given by Cassaigne and Maillot (Mem. Soc. Math. Fr. ðN.S.Þ 80 (2000)), and Vandervelde (J. Number Theory…
+- **Mahler Measure and Volumes in Hyperbolic Space MATILDE LALÍN ?** — M. Laĺın (2004), https://www.semanticscholar.org/paper/30af5a14e886a36d76d1b1f1ea3d71cf4057698e; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **A Bailey lattice** — Jeremy Lovejoy (2003), https://www.semanticscholar.org/paper/139d03d514c1e1ab5a8803884d6c766ac29ede5c; score 2, cited by 96; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **More lacunary partition functions** — Jeremy Lovejoy (2003), https://www.semanticscholar.org/paper/a3d99def0ea009163f9857ef99e0b65332a47ee4; score 2, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Hypergeometric generating functions for values of Dirichlet and other L functions** — Jeremy Lovejoy, Ken Ono (2003), https://www.semanticscholar.org/paper/c5b342ce8806c55cda797fd44d74fc5e14a2cd1a; score 2, cited by 21
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **A New Class of q-Fibonacci Polynomials** — J. Cigler (2003), https://www.semanticscholar.org/paper/56e7e1cb7cad7e1e126db10d881a6dbecda59090; score 2, cited by 73
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Length and Torsion in Arithmetic Hyperbolic Orbifolds** — C. Maclachlan, A. Reid (2003), https://www.semanticscholar.org/paper/6a3706a4aef4793b4c43845245fd2b31ce9fb06f; score 2, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **On volumes of hyperbolic 3-manifolds** — I. Nikolaev (2003), arXiv:math/0305316; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - The main thrust of present note is a volume formula for hyperbolic surface bundle with the fundamental group G.  The novelty consists in a purely algebraic approach to the above problem. Initially, we concentrate on the Baum-Connes morphism m(G): K(BG)--> K(C*G) for our class of manifolds, and then classify m(G) in terms of the ideals in the ring of integers of a quadratic number field K. Next, we…
+- **Algebraic and geometric solutions of hyperbolic Dehn filling equations** — Stefano Francaviglia (2003), arXiv:math/0305077; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper we study the difference between algebraic and geometric solutions of the hyperbolic Dehn filling equations for ideally triangulated 3-manifolds. We show that any geometric solution is an algebraic one, and we prove the uniqueness of the geometric solutions. Then we do explicit calculations for three interesting examples. With the first two examples we see that not all algebraic solut…
+- **From the Jones Polynomial to the A-Polynomial of Hyperbolic Knots** — Y. Yokota (2003), https://www.semanticscholar.org/paper/64f293ba163392f7b87d1d87eaf9ba4cbf3745a8; score 2, cited by 24
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **2 J an 2 00 4 Mahler Measure and Volumes in Hyperbolic Space** — M. Laĺın (2003), https://www.semanticscholar.org/paper/120af834081a8d37ff2bb91a54f6a5be3ed3d86f; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **A QUANTUM INTRODUCTION TO KNOT THEORY** — H. Murakami (2003), https://www.semanticscholar.org/paper/d020aab490c33a25fd60a2d1206247bf6ea89602; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Generating functions, Fibonacci numbers and rational knots** — A. Stoimenow (2002), arXiv:math/0210174; score 2, cited by 15
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Abstract We describe rational knots with any of the possible combinations of the properties (a)chirality, (non-)positivity, (non-)fiberedness, and unknotting number one (or higher), and determine exactly their number for a given number of crossings in terms of their generating functions. We show in particular how Fibonacci numbers occur in the enumeration of fibered achiral and unknotting number o…
+- **A q-series identity and the arithmetic of Hurwitz zeta functions** — Gwynneth H. Coogan, Ken Ono (2002), https://www.semanticscholar.org/paper/44ed69b489ad2a11d09591291d77454d584c9368; score 2, cited by 6
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Cyclotomic Completions of Polynomial Rings** — Kazuo Habiro (2002), https://www.semanticscholar.org/paper/211aa5dd3877af68758cacbe3f810427ee5d2273; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **D ec 2 00 2 QHI Theory , II : Dilogarithmic and Quantum Hyperbolic Invariants of 3-Manifolds with PSL ( 2 , C )-Characters** — R. Benedetti (2002), https://www.semanticscholar.org/paper/ab44be12f53a6b31382da50dfb6c2fda814d335b; score 2, cited by 2
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **On the potential functions for the hyperbolic structures of a knot complement** — Y. Yokota (2002), arXiv:math/0211086; score 2, cited by 24
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We explain how to construct certain potential functions for the hyperbolic structures of a knot complement, which are closely related to the analytic functions on the deformation space of hyperbolic structures. AMS Classification 57M50; 57M25, 57M27
+- **Ideal triangulations of finite-volume hyperbolic 3-manifolds** — Jean-Marc Schlenker (2002), arXiv:math/0210100; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Any non-compact finite-volume hyperbolic 3-manifold has a finite cover which admits a nondegenerate ideal triangulation. As an application, we show that the volume of those manifolds is always a critical value of a function defined from the Lobachevskii function.
+- **Local rigidity of hyperbolic 3-manifolds after Dehn surgery** — Kevin P. Scannell (2002), https://www.semanticscholar.org/paper/bc89804465434f4d1a40c0ec47d1cc35a6bf0b37; score 2, cited by 15
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **A new invariant on hyperbolic Dehn surgery space** — J. Dowty (2002), arXiv:math/0207060; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper we dene a new invariant of the incomplete hy- perbolic structures on a 1-cusped nite volume hyperbolic 3-manifold M , called the ortholength invariant. We show that away from a (possibly empty) subvariety of excluded values this invariant both locally parame- terises equivalence classes of hyperbolic structures and is a complete invari- ant of the Dehn llings of M which admit a hyper…
+- **HYPERBOLIC STRUCTURE ARISING FROM A KNOT INVARIANT II: COMPLETENESS** — K. Hikami (2002), https://www.semanticscholar.org/paper/05b1e342cf5971bbd5ca5b580f5edf2103d070b8; score 2, cited by 4
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Universal bounds for hyperbolic Dehn surgery** — Craig D. Hodgson, S. Kerckhoff (2002), arXiv:math/0204345; score 2, cited by 126
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This paper gives a quantitative version of Thurston?s hyperbolic Dehn surgery theorem. Applications include the first universal bounds on the number of nonhyperbolic Dehn fillings on a cusped hyperbolic 3-manifold, and estimates on the changes in volume and core geodesic length during hyperbolic Dehn filling. The proofs involve the construction of a family of hyperbolic conemanifold structures, us…
+- **Hyperbolic Structure Arising from a Knot Invariant II** — K. Hikami (2002), https://www.semanticscholar.org/paper/e673ca1a5aea92bc85a355d2866a946756b6ed29; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Bailey’s Transform, Lemma, Chains and Tree** — G. Andrews (2001), https://www.semanticscholar.org/paper/b82ca3f09bcb488db6f442f52cd68174256fd25e; score 2, cited by 98; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Some Debts I Owe** — G. Andrews (2001), https://www.semanticscholar.org/paper/0f5d3f560043daff0bab52df953f7490d37bf9c8; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Combinatorial Proofs of q-Series Identities** — R. Chapman (2001), arXiv:math/0109010; score 2, cited by 11
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - We provide combinatorial proofs of several of the q-series identities proved by Andrews, Jimenez-Urroz, and Ono using the theory of basic hypergeometric series.
+- **On the Homology of Spaces of Long Knots** — Victor Tourtchine (2001), arXiv:math/0105140; score 2, cited by 38
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - This paper is a little more detailed version of math-QA/0010017 "Sur l'homologie des espaces de n\oe uds non-compacts", where the first term of the Vassiliev spectral sequence (computing the homology of the space of long knots in ${\mathbb R}^d$, $d\ge 3$) was described in terms of the Hochschild homology of the Poisson algebras operad for $d$ odd, and of the Gerstenhaber algebras operad for $d$ e…
+- **Continued fractions, modular symbols, and noncommutative geometry
+** — Y. Manin, M. Marcolli (2001), arXiv:math/0102006; score 2, cited by 116
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Abstract. Using techniques introduced by D. Mayer, we prove an extension of the classical Gauss-Kuzmin theorem about the distribution of continued fractions, which in particular allows one to take into account some congruence properties of successive convergents. This result has an application to the Mixmaster Universe model in general relativity. We then study some averages involving modular symb…
+- **On the distribution of continued fractions and modular symbols** — Y. Manin, M. Marcolli (2001), https://www.semanticscholar.org/paper/db039357da4b439f3858ae62ac2e44e35d97d6b1; score 2, cited by 2
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **on Geometry and 3-Manifolds** — W. Neumann (2001), https://www.semanticscholar.org/paper/dfaf850a1ce94c0329418f61e1e9a9c810289971; score 2, cited by 3
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **Hyperbolic manifolds with polyhedral boundary** — Jean-Marc Schlenker (2001), arXiv:math/0111136; score 2, cited by 37
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Let $(M, \partial M)$ be a compact 3-manifold with boundary which admits a complete, convex co-compact hyperbolic metric. For each hyperbolic metric $g$ on $M$ such that $\dr M$ is smooth and strictly convex, the induced metric on $\dr M$ has curvature $K>-1$, and each such metric on $\dr M$ is obtained for a unique choice of $g$. A dual statement is that, for each $g$ as above, the third fundamen…
+- **Statistical mechanics of 2+1 gravity from Riemann zeta function and Alexander polynomial: exact results** — A. Kholodenko (2001), https://www.semanticscholar.org/paper/1c7c8cc07388ef03f7c3e6d85c8756b752b92ce6; score 2, cited by 16
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Notes on Geometry and 3-Manifolds** — W. Neumann, Paul T. Norbury (2001), https://www.semanticscholar.org/paper/8a0c24f0c7d27737be548183831a851ac08290f3; score 2, cited by 38
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **eb 2 00 2 Hyperbolic manifolds with polyhedral boundary** — Jean-Marc Schlenker (2001), https://www.semanticscholar.org/paper/669468df70dc91698a8079c8ec7fce8754af0fd2; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Sur l'homologie des espaces de noeuds non-compacts** — Victor Tourtchine (2000), arXiv:math/0010017; score 2, cited by 15
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - The spectral sequence constructed by V.A.Vassiliev computes the homology of the spaces of non-compact knots in ${\bf R}^d$, $d\ge 3$. In this work the first term of this spectral sequence is described in terms of the homology of the Hochschild complex for the Poisson algebras operad, if d is odd (resp. for the Gerstenhaber algebras operads, if d is even). In particular the bialgebra of chord diagr…
+- **Franklin's Argument Proves an Identity of Zagier** — R. Chapman (2000), arXiv:math/0009036; score 2, cited by 9
+  - via: cites: Vassiliev invariants and a strange identity relate
+  - Recently Zagier proved a remarkable $q$-series identity. We show that this identity can also be proved by modifying Franklin's classical proof of Euler's pentagonal number theorem.
+- **Three Questions about Simplices in Spherical and Hyperbolic 3-Space** — J. Dupont, C. Sah (2000), https://www.semanticscholar.org/paper/857abb4c2880ecac04d820a40be2d630e3e7236d; score 2, cited by 11
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **Statistical Mechanics of 2+1 Gravity From Riemann Zeta Function and Alexander Polynomial:Exact Results** — Arkady L.Kholodenko (2000), arXiv:gr-qc/0010064; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In the recent publication (Journal of Geometry and Physics, 33 (2000) 23-102 ) we have demonstrated that dynamics of 2+1 gravity can be described in terms of train tracks. Train tracks were introduced by Thurston in connection with description of dynamics of surface automorphisms. In this work we provide an example of utilization of general formalism developed earlier. The complete exact solution …
+- **A variational principle for domino tilings** — Henry Cohn, R. Kenyon, J. Propp (2000), arXiv:math/0008220; score 2, cited by 372
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - 1.1. Description of results. A domino is a 1 x 2 (or 2 x 1) rectangle, and a tiling of a region by dominos is a way of covering that region with dominos so that there are no gaps or overlaps. In 1961, Kasteleyn [Kal] found a formula for the number of domino tilings of an m x n rectangle (with mn even), as shown in Figure 1 for rm = n = 68. Temperley and Fisher [TF] used a differenit method and arr…
+- **Kashaev's Invariant and the Volume of a Hyperbolic Knot after Y. Yokota** — H. Murakami (2000), arXiv:math/0008027; score 2, cited by 22
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - I follow Y. Yokota to explain how to obtain a tetrahedron decomposition of the complement of a hyperbolic knot and compare it with the asymptotic behavior of Kashaev's link invariant using the figure-eight knot as an example.
+- **Hyperbolic Structures on the Configuration Space of Six Points in the Projective Line** — B. Morin, Haruko Nishi (2000), https://www.semanticscholar.org/paper/fa0fcd472855806847b9749cb538015e7a028661; score 2, cited by 10
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Classical and Elliptic Polylogarithms and Special Values of L-Series** — D. Zagier, H. Gangl (2000), https://www.semanticscholar.org/paper/c9ceb61ec48308609b3c2e58ff29ee2e9d540694; score 2, cited by 76
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Ortholengths and hyperbolic Dehn surgery** — J. Dowty (2000), https://www.semanticscholar.org/paper/0b9fb1d1788991797ad8b77912f007d2b9d80775; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **FROM CONFIGURATION SUMS AND FRACTIONAL-LEVEL STRING FUNCTIONS TO** — A. Schilling, S. O. Warnaar (1999), https://www.semanticscholar.org/paper/dfd2318bf13cc168d6b1476cbd27a654685cf03a; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **MODULAR FORMS AND QUANTUM INVARIANTS OF 3-MANIFOLDS*** — R. Lawrence, D. Zagier (1999), https://www.semanticscholar.org/paper/c275d42fca2756cc1b56c94c33dc53ab0f0f516b; score 2, cited by 147
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Chord and Gau diagrams in the Theory of Knots** — A. Stoimenow (1999), https://www.semanticscholar.org/paper/9ac33def7917b0895e99eb7f065bd9f12b7b2b6f; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Napoleon in isolation** — Danny Calegari (1999), arXiv:math/9909106; score 2, cited by 11
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Napoleon's theorem in elementary geometry describes how certain linear operations on plane polygons of arbitrary shape always produce regular polygons. More generally, certain triangulations of a polygon that tiles R 2 admit deformations which keep fixed the symmetry group of the tiling. This gives rise to isolation phenomena in cusped hyperbolic 3-manifolds, where hyperbolic Dehn surgeries on som…
+- **Complex Hyperbolic Cone Structures on the Configuration Spaces** — Sadayoshi Kojima (1999), arXiv:math/9907147; score 2, cited by 13
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Summary. - The space of marked n distinct points on the complex projective line up to projective transformations will be called a configuration space. There are two families of complex hyperbolic structures on the configuration space constructed by DeligneMostow and by Thurston. We review that these families are the same, and then exhibit the families for n = 4,5 in constrast with the deformation …
+- **Combinatorial optimization in geometry** — Igor Rivin (1999), arXiv:math/9907032; score 2, cited by 77
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In this paper we extend and unify the results of [Rivin, Ann. of Math. 143 (1996)] and [Rivin, Ann. of Math. 139 (1994)]. As a consequence, the results of [Rivin, Ann. of Math. 143 (1996)] are generalized from the framework of ideal polyhedra in H^3 to that of singular Euclidean structures on surfaces, possibly with an infinite number of singularities (by contrast, the results of [Rivin, Ann. of M…
+- **Lower bounds on volumes of hyperbolic Haken 3-manifolds** — Ian Agol, N. Dunfield, Peter A. Storm, W. Thurston (1999), arXiv:math/9906182; score 2, cited by 145
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We prove a volume inequality for 3-manifolds having [C o] metrics ``bent'' along a surface and satisfying certain curvature conditions. The result makes use of Perelman's work on the Ricci flow and geometrization of closed 3-manifolds. Corollaries include a new proof of a conjecture of Bonahon about volumes of convex cores of Kleinian groups, improved volume estimates for certain Haken hyperbolic …
+- **Remarks on 2+1 self-dual Chern-Simons gravity** — H. García-Compeán, O. Obregón, C. Ramírez, M. Sabido (1999), arXiv:hep-th/9906154; score 2, cited by 21
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We study 2+1 Chern-Simons gravity at the classical action level. In particular we rederive the linear combinations of the ``standard'' and ``exotic'' Einstein actions, from the (anti-)self-duality of the ``internal'' Lorentzian indices. The relation to a genuine four-dimensional (anti-)self-dual topological theory greatly facilitates the analysis and its relation to hyperbolic three-dimensional ge…
+- **Achirality of knots and links** — Bo-Ju Jiang, Xiao-Xia Lin, Shi-Cheng Wang, Yingga Wu (1999), arXiv:math/9905158; score 2, cited by 17
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We will develop various methods, some are of geometric nature and some are of algebraic nature, to detect the various achiralities of knots and links in S 3 . For example, we show that the twisted Whitehead double of a knot is achiral if and only if the double is the unknot or the figure eight knot, and we show that all non-trivial links with 9 crossings are chiral except the Borromean rings. A si…
+- **On K3-Thurston 7-manifolds and their deformation space: A case study with remarks on general K3T and M-theory compactification** — Chien-Hao Liu (1999), arXiv:hep-th/9902092; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - M-theory suggests the study of 11-dimensional space-times compactified on some 7-manifolds. From its intimate relation to superstrings, one possible class of such 7-manifolds are those that have Calabi-Yau threefolds as boundary. In this article, we construct a special class of such 7-manifolds, named as {\it K3-Thurston} (K3T) 7-manifolds. The factor from the K3 part of the deformation space of t…
+- **Negatively Oriented Ideal Triangulations and a Proof of Thurston's Hyperbolic Dehn Filling Theorem** — C. Petronio, J. Porti (1999), arXiv:math/9901045; score 2, cited by 73
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - We give a complete proof of Thurston's celebrated hyperbolic Dehn filling theo- rem, following the ideal triangulation approach of Thurston and Neumann-Zagier. We avoid to assume that a genuine ideal triangulation always exists, using only a partially flat one, obtained by subdividing an Epstein-Penner decomposition. This forces us to deal with neg- atively oriented tetrahedra. Our analysis of the…
+- **Commensurability and the character variety** — Darren D. Long, A. Reid (1999), https://www.semanticscholar.org/paper/2d13c9b76e65944296f6d28aee6f250d9391f6ba; score 2, cited by 18
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **The mean curvature integral is invariant under bending** — F. Almgren, Igor Rivin (1998), arXiv:math/9810183; score 2, cited by 30
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - Suppose Mt is a smooth family of compact connected two dimensional submanifolds of Euclidean space E without boundary varying isometrically in their induced Riemannian metrics. Then we show that the mean curvature integrals ∫
+- **Configuration Spaces of Points on the Circle and Hyperbolic Dehn Fillings, II (Dedicated to Professor Mitsuyoshi Kato on his 60th birthday)/atl>
+** — Y. Yamashita, Haruko Nishi, Sadayoshi Kojima (1998), arXiv:math/9809147; score 2, cited by 17
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In our previous paper (Topology38 (1999), 497–516), we discussed the hyperbolization of the configuration space of n (≥ 5) marked points with weights in the projective line up to projective transformations. A variation of the weights induces a deformation. It was shown that this correspondence of the set of the weights to the Teichmüller space when n = 5 and to the Dehn filling space when n = 6 is…
+- **Free genus one knots with large volume** — Mark Brittenham (1998), arXiv:math/9809143; score 2, cited by 16
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - A Seifert surface F for a knot K is free if the complement of F is a handlebody (i.e., has free fundamental group). The free genus of K is the minimum genus among all free Seifert surfaces for K. In this paper we show that there exist families of hyperbolic knots with arbitrarily large volume, which each have free genus one. This implies that there are knots with free genus one but arbitrarily lar…
+- **Hyperbolic structures on knot complements** — P. Callahan, A. Reid (1998), https://www.semanticscholar.org/paper/2783848250ac65bb41d530b0c38ef4da957c29e8; score 2, cited by 26
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Dehn surgery on knots** — S. Boyer (1998), https://www.semanticscholar.org/paper/736ffa8d8281802a2940f3d83455c489563e3d51; score 2, cited by 522
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Hyperbolic 3-manifolds singular along knots** — Sadayoshi Kojima (1998), https://www.semanticscholar.org/paper/33972362bd928a8b4a9ede11ce1b1a449ca0f45e; score 2, cited by 25
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Regenerating hyperbolic and spherical cone structures from Euclidean ones** — J. Porti (1998), https://www.semanticscholar.org/paper/9459f32ca059fee418b8c2ca55a456b091de736e; score 2, cited by 38
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Cyclic surgery, degrees of maps of character curves, and volume rigidity for hyperbolic manifolds
+** — N. Dunfield (1998), arXiv:math/9802022; score 2, cited by 128
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - This paper proves a theorem about Dehn surgery using a new theorem about PSL2C character varieties. Confirming a conjecture of Boyer and Zhang, this p aper shows that a small hyperbolic knot in a homotopy sphere having a non-trivial cyclic slope r has an incompressible surface with non-integer boundary slope strictly between r − 1 and r + 1. A corollary is that any small knot which has only intege…
+- **EXAMPLES OF NON-TRIVIAL ROOTS OF UNITY AT IDEAL POINTS OF HYPERBOLIC 3-MANIFOLDS** — N. Dunfield (1998), arXiv:math/9801064; score 2, cited by 26
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Abstract This paper gives examples of hyperbolic 3-manifolds whose SL(2,  C ) character varieties have ideal points for which the associated roots of unity are not ±1. This answers a question of Cooper, Culler, Gillet, Long, and Shalen as to whether roots of unity other than ±1 occur.
+- **Balanced3ϕ2Summation Theorems forU(n) Basic Hypergeometric Series** — S. C. Milne (1997), https://www.semanticscholar.org/paper/8b4a9f8ce06f368f1a5624c96f89f2e7cef398b4; score 2, cited by 65; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Rationality problems for Chern-Simons invariants** — W. Neumann, Jun Yang (1997), arXiv:math/9712225; score 2, cited by 0
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+  - This paper makes certain observations regarding some conjectures of Milnor and Ramakrishnan in hyperbolic geometry and algebraic K-theory. As a consequence of our observations, we obtain new results and conjectures regarding the rationality and irrationality of Chern-Simons invariants of hyperbolic 3-manifolds.
+- **RECENT PROGRESS IN ALGEBRAIC K{THEORY AND ITS RELATIONSHIP WITH TOPOLOGY AND ANALYSIS** — Mini-Course Notes, Jonathan Rosenberg (1997), https://www.semanticscholar.org/paper/1ffd61b2a861abc0ae832aa05618651b86c1a3d2; score 2, cited by 3
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **A simplicial formula for the η-invariant of hyperbolic 3-manifolds** — Ming-Qing Ouyang (1997), https://www.semanticscholar.org/paper/5c6edba907a0cd684f34a5554bfefca282ea1ded; score 2, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Invariants from an analytic function on hyperbolic Dehn surgery space** — Ming-Qing Ouyang (1997), https://www.semanticscholar.org/paper/adfde008ff2c3bd0e9580a7a5f2d5e544356d2b4; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **CHARACTER VARIETY OF REPRESENTATIONS OF A FINITELY GENERATED GROUP IN SL2** — K. Saito (1996), https://www.semanticscholar.org/paper/a49cb658e1f96e1094f329a9aca5dd5edae1e473; score 2, cited by 21
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Flexible boundaries in deformations of hyperbolic 3-manifolds** — Michihiko Fujii, Sadayoshi Kojima (1996), https://www.semanticscholar.org/paper/ad67b01a8b439ac299f796492b49d46ec36092be; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Mutative hyperbolic homology 3-spheres with the same Floer homology** — A. Kawauchi (1996), https://www.semanticscholar.org/paper/d3356b0d26a279b2801998f6585d05a83ad58626; score 2, cited by 18
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **A note on strong geometric isolation in 3-orbitfolds** — Danny Calegari (1996), arXiv:math/0011126; score 2, cited by 7
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - Neuman and Reid describe a 2-cusped hyperbolic 3-orbifold in which the cusps are geometrically isolated. Based on numerical evidence provided by Jeff Weeks' “SnapPea” program, they conjecture that the cusps are strongly geometrically isolated, a fact which we establish here. We also give a parameterisation of the Dehn Surgery Space of this orbifold which has amusing properties.
+- **Spectral Convergence for Degenerating Sequences of Three Dimensional Hyperbolic Manifolds** — L. Ji (1996), https://www.semanticscholar.org/paper/a71f9fa7beb1a6c26991202d2ab2fa4d346f3164; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **On volumes and Chern-Simons invariants of geometric 3-manifolds** — H. Hilden, Teresa Lozano (1996), https://www.semanticscholar.org/paper/55dccddfa303bdfb36f5b44a06e4dd20bc227fab; score 2, cited by 29
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Consequences of the Al and Cl Bailey transform and Bailey lemma** — S. C. Milne, G. M. Lilly (1995), https://www.semanticscholar.org/paper/dbca305970aa1b3f861f2a8502c069a05ff59ea5; score 2, cited by 72; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **RATIONALITY PROBLEMS FOR K -THEORY AND CHERN-SIMONS INVARIANTS OF HYPERBOLIC 3-MANIFOLDS** — W. Neumann, Jun Yang (1995), https://www.semanticscholar.org/paper/87b882c5f984db1502af29c5764534d4b709023b; score 2, cited by 13
+  - via: cites: BLOCH INVARIANTS OF HYPERBOLIC 3-MANIFOLDS
+- **On the eta-invariant of some hyperbolic 3-manifolds** — Ming-Qing Ouyang (1995), https://www.semanticscholar.org/paper/2f3ecf05a8977dc3b4591ef4282a09a9ea5761fd; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Polylogarithms in Arithmetic and Geometry** — A. Goncharov (1995), https://www.semanticscholar.org/paper/824ba70d85c08748c9c73055f107b9a5eede5982; score 2, cited by 193
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Deformations of representations of discrete subgroups of SO(3, 1)** — M. Kapovich (1994), https://www.semanticscholar.org/paper/b521f39d2f0b1e9157f0d1f71eb66e8c7c6a74b5; score 2, cited by 43
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **TheCℓ Bailey transform and Bailey lemma** — Gleen M. Lilly, S. C. Milne (1993), https://www.semanticscholar.org/paper/1f331a8430f6395c3b884142ba635a5676e379d8; score 2, cited by 38; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Quasi-Fuchsian surfaces in hyperbolic knot complements** — Colin C. Adams, A. Reid (1993), https://www.semanticscholar.org/paper/dc0a79300fdd813cb517cf5a344053e66f668832; score 2, cited by 25
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Chern-Simons invariants of 3-manifolds decomposed along tori and the circle bundle over the representation space ofT2** — P. Kirk, Eric Klassen (1993), https://www.semanticscholar.org/paper/fb36ecb1c125345c6ef5bc6c737068ec9565c289; score 2, cited by 78
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Volumes of non-Euclidean polyhedra** — E. Vinberg (1993), https://www.semanticscholar.org/paper/8e1b44a46ccc0a6ea8a36d0bee978ecab45c964c; score 2, cited by 45
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Discrete Groups of Motions of Spaces of Constant Curvature** — E. Vinberg, O. Shvartsman (1993), https://www.semanticscholar.org/paper/33815a9d7b785d9da27ab8edfe11d2d165db0747; score 2, cited by 218
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **The Classical Polylogarithms, Algebraic K -Theory And ζ F ( n )** — A. Goncharov (1993), https://www.semanticscholar.org/paper/88decc84b8852c58abd50fc1f53e0fe51b8b8b57; score 2, cited by 23
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Rigidity of cusps in deformations of hyperbolic 3-orbifolds** — W. Neumann, A. Reid (1993), https://www.semanticscholar.org/paper/f21b1abd8d6c08bcc0b8d9fe7e7d2b295acaf5d7; score 2, cited by 47
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Volumes of non-Euclidean polyhedra** — E. Vinberg (1993), https://www.semanticscholar.org/paper/66dc896f2c9df88a5e0dcb0b81cb9c2d521c443e; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Note on a partition function** — M. Tamba (1992), https://www.semanticscholar.org/paper/412147abf938b1990186d1c1263ddcb395c9539b; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Bailey chains and generalized lambert series: I. Four identities of Ramanujan** — G. Andrews (1992), https://www.semanticscholar.org/paper/a99f3c3f611b5d45a403db38f617e32559fe4e89; score 2, cited by 39; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **On a partition function which assumes all integral values** — M. Tamba (1992), https://www.semanticscholar.org/paper/52a29d9489de3943996d3c938aec469ee75c0277; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **THE At AND Q BAILEY TRANSFORM AND LEMMA** — S. C. Milne, G. M. Lilly (1992), https://www.semanticscholar.org/paper/7024d5526f6ed2485433c8162c7ad2daee2836eb; score 2, cited by 22; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Geometrie invariants for 3-manifolds** — Robert Meyerhoff (1992), https://www.semanticscholar.org/paper/7b59d2913e2abb1299bd46f8afcf033353e690c3; score 2, cited by 8
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **An asymptotic formula for the eta invariants of hyperbolic 3-manifolds** — Robert Meyerhoff, W. Neumann (1992), https://www.semanticscholar.org/paper/5522f905a234a6ecbbc638b5b070dcc2092dfadf; score 2, cited by 27
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **An algorithm producing hyperbolicity equations for a link complement in S3** — C. Petronio (1992), https://www.semanticscholar.org/paper/eca6c0a42a83463b62c0fff27bb5b11f23eff999; score 2, cited by 6
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **The sum over topologies in three-dimensional Euclidean quantum gravity** — S. Carlip (1992), arXiv:hep-th/9206103; score 2, cited by 14
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - In the Euclidean path-integral approach to quantum gravity, the partition function for Hawking's 'volume canonical ensemble' is computed by summing contributions from all possible topologies. The behaviour such a sum can be estimated in three spacetime dimensions in the limit of small cosmological constant. The sum over topologies diverges for any sign of Lambda , but for dramatically different re…
+- **On totally geodesic boundaries of hyperbolic $3$-manifolds** — Michihiko Fujii (1992), https://www.semanticscholar.org/paper/a4dd1cc32a5aa5aac4a860cdb4e61fed57729897; score 2, cited by 8
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Arithmetic of Hyperbolic Manifolds** — W. Neumann, A. Reid (1992), https://www.semanticscholar.org/paper/657ae483ee95869199200c64460ff3f0fb0880bb; score 2, cited by 217
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Combinatorics of Triangulations and the Chern-Simons Invariant for Hyperbolic 3-Manifolds** — W. Neumann (1992), https://www.semanticscholar.org/paper/f1667723b2f1ba68a9b533b5febc0af6fd1da8b6; score 2, cited by 122
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Chern-Simons Invariant for Hyperbolic 3-Manifolds** — W. Neumann (1992), https://www.semanticscholar.org/paper/d1b93d92fd2a8c8d5418779aefaca39065bb9b90; score 2, cited by 5
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **On ideal points of deformation curves of hyperbolic 3-manifolds with one cusp** — Tomoyoshi Yoshida (1991), https://www.semanticscholar.org/paper/c732f2e9470ae65d53109b281f48a5a458ead2be; score 2, cited by 36
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - BY a hyperbolic 3-manifold we will mean an oriented complete hyperbolic 3-manifold of finite volume. In [I], Culler and Shalen investigated varieties of characters of representations of fundamental groups of hyperbolic 3-manifolds into S&(C). They showed that there corresponds an incompressible and boundary incompressible surface in the hyperbolic 3-manifold to each ideal point of an algebraic cur…
+- **Polylogarithms, Dedekind Zeta Functions, and the Algebraic K-Theory of Fields** — D. Zagier (1991), https://www.semanticscholar.org/paper/7d18ac726f1db5714be487b4a3d742c5da48ecb0; score 2, cited by 167
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Deformations of the representations of the fundamental groups of three-dimensional manifolds** — M. Kapovich (1991), https://www.semanticscholar.org/paper/fef3241737633d385719b83449af09f40947d3b1; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Ramanujan and hypergeometric and basic hypergeometric series** — R. Askey (1990), https://www.semanticscholar.org/paper/4548d98ac989566041a23b606e21734aef1729b8; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Hyperbolic 3-manifolds with totally geodesic boundary** — Michihiko Fujii (1990), https://www.semanticscholar.org/paper/db2310d40b2a785c4260093ddeab0829b516386b; score 2, cited by 70
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Ramanujan—100 years old (fashioned) or 100 years new (fangled)?** — B. Berndt (1988), https://www.semanticscholar.org/paper/88f671ceed47d29c81a763f7ab16fb59fcb5b303; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Hyperbolic 3-manifolds and surface automorphisms** — Darren D. Long, H. Morton (1986), https://www.semanticscholar.org/paper/1cdc43ffaa3e1035c214e944371030131a3048a8; score 2, cited by 26
+  - via: cites: Volumes of hyperbolic three-manifolds
+  - IN this paper, we exploit the close interplay between hyperbolic 3-manifolds and pseudoAnosov maps which arises via the mapping torus construction. This enables us to prove results in the theory of surface automorphisms which appear to be difficult to obtain directly. In this way we extend and unify some examples of Bonahon [l] and Morton [7], which are concerned with examining how the monodromy o…
+- **The η-invariant of hyperbolic 3-manifolds** — Tomoyoshi Yoshida (1985), https://www.semanticscholar.org/paper/803b258639140e360dfb6f94c5a55c349c85b945; score 2, cited by 103
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **On the number of primitive lattice points in plane domains** — B. Moroz (1985), https://www.semanticscholar.org/paper/3b840d43153028ac4e42825b79adb19cea89770e; score 2, cited by 20
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **CONGRUENCE RELATIONS CONNECTING TATE–SHAFAREVICH GROUPS WITH BERNOULLI–HURWITZ NUMBERS BY ELLIPTIC GAUSS SUMS IN THE EISENSTEIN INTEGERS CASE** — Akihiro Goto (None), https://www.semanticscholar.org/paper/490cfe80571414f5b6fd131898acd8cb78164575; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+- **A NOTE ON THE RAMIFICATION CHARACTER, RAMIFICATION POLYNOMIALS AND ASSOCIATED DIRICHLET L-FUNCTION** —  (None), https://www.semanticscholar.org/paper/0266348cc69b7e54ab8f149bc796aca6d471ad1a; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: BLR Maass forms and q -> 1/q
+- **On Some Partitions Related to Q(** — A. Patkowski (None), https://www.semanticscholar.org/paper/bb5cf8d62f8abce06538a9dec94b7bec31191e9e; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Strategic design of collection and delivery point networks for urban parcel distribution** — B. Rojas, Homero Larrain, Mathias A. Klapp (None), https://www.semanticscholar.org/paper/a20f82b87d9b299517711b58b54722bef7b6c249; score 2, cited by 2
+  - via: cites: The dilogarithm function.
+- **Analysis of quantities used in the graphical characterization of the critical inverse temperature in the annealed Potts model on rank-1 random graphs where the vertex weights have the indicator function of the unit interval as pdf** — A. Janssen (None), https://www.semanticscholar.org/paper/ef4ce2a0d7bcc26601d0b4f6404ee6d0ffa2a108; score 2, cited by 1
+  - via: cites: The dilogarithm function.
+- **Ramanujan for the Twenty First Century** — G. Andrews (None), https://www.semanticscholar.org/paper/574ad2423553aac6b03ca3c7327e54b6225b9e26; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **QUANTUM INVARIANTS FOR LINKS AND 3-MANIFOLDS** — K. Hikami, englishKAZUHIRO Hikami (None), https://www.semanticscholar.org/paper/99bb92c2e9dad14ca99dfb5864d5d8778a595aa7; score 2, cited by 0
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Some expansion formulas for q-series and their applications** — Bing-Ran He, Su-Zhen Wen (None), https://www.semanticscholar.org/paper/4a6cb1a42498f3b4cd2144f8aac529f2b840d642; score 2, cited by 1
+  - via: cites: Vassiliev invariants and a strange identity relate
+- **Knot Group** — D. Silver, W. Whitten (None), https://www.semanticscholar.org/paper/0ea6e7898f9b1bd470f02f71a2b78cfabf5836bb; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **Volumes of SL n . C / –representations of hyperbolic 3 –manifolds** — W. O. P. Itsch, J. O. P. Orti (None), https://www.semanticscholar.org/paper/ea9c3a3e6aab3edecc16e8968d0406193b91a048; score 2, cited by 0
+  - via: cites: Volumes of hyperbolic three-manifolds
+- **A-polynomials of ﬁllings of the Whitehead sister** —  (None), https://www.semanticscholar.org/paper/80bb864d47349c061b31fc0c8861c092f1ba2c3b; score 2, cited by 1
+  - via: cites: Volumes of hyperbolic three-manifolds
+
+## Already in docs/library.md
+
+- **Oscillating asymptotics and conjectures of Andrews** — Amanda Folsom, Joshua Males, Larry Rolen, Matthias Storzer (2023), arXiv:2305.16654; score 37, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: MOCK MAASS THETA FUNCTIONS; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: On a relation between certain $q$-hypergeometric s; cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: Renormalization and quantum modular forms, part I:; cites: The dilogarithm function.; cites: q-Identities for Maass waveforms
+  - In 1986, Andrews (Am Math Mon 93(9):708–711, 1986; Adv Math 61(2):156–164, 1986) studied the function σ(q)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\sigma (q)$$\end{document} from Ramanujan’s “Lost” Notebook, and…
+- **Precision Asymptotics for Partitions Featuring False-Indefinite Theta Functions** — Kathrin Bringmann, William Craig, Caner Nazaroglu (2024), arXiv:2409.17818; score 25, cited by 4; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: Quantum modular forms from real-quadratic double s; cites: q-Identities for Maass waveforms
+  - Andrews-Dyson-Hickerson, Cohen build a striking relation between q-hypergeometric series, real quadratic fields, and Maass forms. Thanks to the works of Lewis-Zagier and Zwegers we have a complete understanding on the part of these relations pertaining to Maass forms and false-indefinite theta functions. In particular, we can systematically distinguish and study the class of false-indefinite theta…
+- **Untrodden pathways in the study of partitions with parts separated by parity** — Nargish Punia, R. Kumar (2026), arXiv:2610.18319; score 22, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: MOCK MAASS THETA FUNCTIONS; cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms; rec: BLR Maass forms and q -> 1/q
+  - In this paper, we study a partition function with parts separated by parity from a family of partition functions introduced by Andrews in 2019. We first show that its generating function admit representation in terms of mock modular forms of weight $3/2$. We then initiate a study of smallest-part partition function analogues of partitions with parts separated by parity, which, to the best of our k…
+- **Bailey pairs and indefinite quadratic forms, II. False indefinite theta functions** — Jeremy Lovejoy (2022), https://www.semanticscholar.org/paper/90bc33ddbc7ffced0b019a1f1a31b379e5eb0ddc; score 16, cited by 5; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: On some special families of $q$-hypergeometric Maa; cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms; cites: q-Identities for Maass waveforms
+- **Maass waveforms arising from sigma and related indefinite theta functions** — S. Zwegers (2010), arXiv:1002.1175; score 16, cited by 1; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper we consider an example of a Maass waveform which was constructed by Cohen from a function $\sigma$, studied by Andrews, Dyson and Hickerson, and it's companion $\sigma^*$. We put this example in a more general framework.
+- **Knots and Their Related $q$-Series** — Stavros Garoufalidis, D. Zagier (2023), arXiv:2304.09377; score 16, cited by 29; **already in candidates-2026-12-06**
+  - via: cites: Asymptotics of Nahm sums at roots of unity; cites: Bloch groups, algebraic $K$-theory, units, and Nah; cites: Knots, Perturbative Series and Quantum Modularity; cites: Resurgence of Chern–Simons Theory at the Trivial F; cites: The dilogarithm function.
+  - We discuss a matrix of periodic holomorphic functions in the upper and lower half-plane which can be obtained from a factorization of an Andersen-Kashaev state integral of a knot complement with remarkable analytic and asymptotic properties that defines a ${\rm PSL}_2({\mathbb Z})$-cocycle on the space of matrix-valued piecewise analytic functions on the real numbers. We identify the corresponding…
+- **Indefinite theta vectors and generalized Nahm sums of arbitrary rank** — Dan-Dan Chen, Si-Yu Yin (2026), arXiv:2610.00967; score 14, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - We construct indefinite theta representations for a family of signed generalized Nahm sums of arbitrary rank \(r\geq2\). After explicit normalization and boundary correction, one signed branch gives the even components of a \((2r-1)\)-component holomorphic theta vector associated with a lattice of signature \((1,1)\). Euler-type multiple sums provide the odd components, yielding formulas uniform i…
+- **A proof of the mod 4 unimodal sequence conjectures and related mock theta functions** — Rong Chen, F. Garvan (2020), arXiv:2010.14315; score 13, cited by 21; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Torus knots and quantum modular forms; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - In 2012 Bryson, Ono, Pitman and Rhoades showed how the generating functions for certain strongly unimodal sequences are related to quantum modular and mock modular forms. They proved some parity results and conjectured some mod 4 congruences for the coefficients of these generating functions. In 2016 Kim, Lim and Lovejoy obtained similar results for odd-balanced unimodal sequences and made similar…
+- **Orientation reversal and the Chern-Simons natural boundary** — Griffen Adams, O. Costin, G. Dunne, S. Gukov (2025), arXiv:2505.14441; score 13, cited by 11; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+  - We show that the fundamental property of preservation of relations, underlying resurgent analysis, provides a new perspective on crossing a natural boundary, an important general problem in theoretical and mathematical physics. This reveals a deeper rigidity aspect of resurgence in a quantum field theory path integral. The physical context here is the non-perturbative completion of complex Chern-S…
+- **From state integrals to q-series** — Stavros Garoufalidis, R. Kashaev (2013), arXiv:1304.2705; score 13, cited by 39
+  - via: cites: Nahm's Conjecture: Asymptotic Computations and Cou; cites: The dilogarithm function.
+  - It is well-known to the experts that multi-dimensional state integrals of products of Faddeev's quantum dilogarithm which arise in Quantum Topology can be written as finite sums of products of basic hypergeometric series in q=e^{2\pi i\tau} and \tilde{q}=e^{-2\pi i/\tau}. We illustrate this fact by giving a detailed proof for a family of one-dimensional integrals which includes state-integral inva…
+- **Rogers–Ramanujan type identities and Chebyshev polynomials of the third kind** — L. H. Sun (2021), arXiv:2112.13482; score 12, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - It is known that q -orthogonal polynomials play an important role in the field of q -series and special functions. While studying Dyson’s “favorite” identity of Rogers–Ramanujan type, Andrews pointed out that the classical orthogonal polynomials also have surprising applications in the world of q . By introducing Chebyshev polynomials of the third and the fourth kinds into Bailey pairs, Andrews de…
+- **Parity of parts and excludant statistics in partitions** — Gargi Mukherjee (2026), arXiv:2603.13915; score 11, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper, we study restricted excludant statistics depending on its parity in partitions where parts with same parity are distinct. Using $q$-series transformations, we show that generating functions of these partition statistics are related to the quantum modular forms $\s(q)$, its companion $\sigma^*(q)$ introduced by Ramanujan, and $v_2(q)$, a Nahm-type sum, introduced by Andrews. Utilizin…
+- **MAASS WAVEFORMS ARISING FROM σ AND RELATED INDEFINITE THETA FUNCTIONS** — S. Zwegers (2010), https://www.semanticscholar.org/paper/12ae0854223a8560c2bd15ebbe7976a4389903c0; score 10, cited by 1; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Quantum mock modular forms arising from eta–theta functions** — Amanda Folsom, S. Garthwaite, Soon-Yi Kang, Holly Swisher (2016), arXiv:1604.00941; score 10, cited by 15
+  - via: cites: Unimodal sequences and "strange'' functions: a fam; cites: Unimodal sequences and quantum and mock modular fo; cites: Vassiliev invariants and a strange identity relate
+  - In 2013, Lemke Oliver classified all eta-quotients which are theta functions. In this paper, we unify the eta–theta functions by constructing mock modular forms from the eta–theta functions with even characters, such that the shadows of these mock modular forms are given by the eta–theta functions with odd characters. In addition, we prove that our mock modular forms are quantum modular forms. As …
+- **Mock theta functions and related combinatorics** — Cristina M. Ballantine, Hannah E. Burson, Amanda Folsom, Chi-Yun Hsu (2022), arXiv:2202.03329; score 9, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper we add to the literature on the combinatorial nature of the mock theta functions, a collection of curious $q$-hypergeometric series introduced by Ramanujan in his last letter to Hardy in 1920, which we now know to be important examples of mock modular forms. Our work is inspired by Beck's conjecture, now a theorem of Andrews, related to Euler's identity: the excess of the number of p…
+- **ceff from resurgence at the Stokes line** — Griffen Adams, O. Costin, G. Dunne, S. Gukov (2025), arXiv:2508.10112; score 9, cited by 7; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Partial theta functions and mock modular forms as 
+  - In recent papers [1, 2], a new method to cross the natural boundary has been proposed, and applied to Mordell-Borel integrals arising in the study of Chern-Simons theory, based on decompositions into resurgent cyclic orbits. Resurgent analysis on the Stokes line leads to a unique transseries decomposition in terms of unary false theta functions, which can be continued across the natural boundary t…
+- **Antiquantum q-series identities and mock theta functions** — Amanda Folsom, David Metacarpa (2025), arXiv:2507.03824; score 8, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Unimodal sequences and quantum and mock modular fo; cites: q-Identities for Maass waveforms
+  - Ramanujan’s original definition of mock theta functions from 1920 involves their asymptotic behaviors at roots of unity on the boundary of the disk of convergence |q|<1\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$|q…
+- **Peacock patterns and resurgence in complex Chern–Simons theory** — Stavros Garoufalidis, Jie Gu, M. Mariño (2020), arXiv:2012.00062; score 8, cited by 29; **already in candidates-2026-12-06**
+  - via: cites: Knots, Perturbative Series and Quantum Modularity; cites: Volumes of hyperbolic three-manifolds
+  - The partition function of complex Chern–Simons theory on a 3-manifold with torus boundary reduces to a finite-dimensional state-integral which is a holomorphic function of a complexified Planck’s constant $$\tau $$ τ in the complex cut plane and an entire function of a complex parameter u . This gives rise to a vector of factorially divergent perturbative formal power series whose Stokes rays form…
+- **q-series identities and values of certain L-functions** — G. Andrews, J. Urroz, Ken Ono (2001), https://www.semanticscholar.org/paper/caec5fc893e6a4c7811c116b2d697758218461f5; score 6, cited by 75; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Vassiliev invariants and a strange identity relate; cites: q-Identities for Maass waveforms
+- **Quantum modularity of mock theta functions of order 2** — Soon-Yi Kang (2017), https://www.semanticscholar.org/paper/35286b3090230461b9bf620ea3af2959a6901ec0; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partial theta functions and mock modular forms as 
+- **Representations of mock theta functions** — Dandan Chen, Liu-Quan Wang (2018), arXiv:1811.07686; score 5, cited by 22; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Motivated by the works of Liu, we provide a unified approach to find Appell-Lerch series and Hecke-type series representations for mock theta functions. We establish a number of parameterized identities with two parameters $a$ and $b$. Specializing the choices of $(a,b)$, we not only give various known and new representations for the mock theta functions of orders 2, 3, 5, 6 and 8, but also presen…
+- **On the Asymptotic Behavior for Partitions Separated by Parity** — Kathrin Bringmann, William Craig, Caner Nazaroglu (2024), arXiv:2403.00635; score 3, cited by 11; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: MOCK MAASS THETA FUNCTIONS
+  - The study of partitions with parts separated by parity was initiated by Andrews in connection with Ramanujan’s mock theta functions, and his variations on this theme have produced generating functions with a large variety of different modular properties. In this paper, we use Ingham’s Tauberian theorem to compute the asymptotic main term for each of the eight functions studied by Andrews.
+- **Parity of coefficients of mock theta functions** — Liu-Quan Wang (2020), arXiv:2007.03664; score 3, cited by 15; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We study the parity of coefficients of classical mock theta functions. Suppose $g$ is a formal power series with integer coefficients, and let $c(g;n)$ be the coefficient of $q^n$ in its series expansion. We say that $g$ is of parity type $(a,1-a)$ if $c(g;n)$ takes even values with probability $a$ for $n\geq 0$. We show that among the 44 classical mock theta functions, 21 of them are of parity ty…
+- **Universal mock theta functions and two-variable Hecke–Rogers identities** — F. Garvan (2014), arXiv:1402.1884; score 3, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - We obtain two-variable Hecke–Rogers identities for three universal mock theta functions. This implies that many of Ramanujan’s mock theta functions, including all the third-order functions, have a Hecke–Rogers-type double sum representation. We find new generating function identities for the Dyson rank function, the overpartition rank function, the $$M2$$M2-rank function and related spt-crank func…
+- **Asymptotic Behavior of Odd-Even Partitions** — Min-Joo Jang (2017), arXiv:1703.01837; score 2, cited by 4
+  - via: cites: The dilogarithm function.
+  - Andrews studied a function which appears in Ramanujan's identities. In Ramanujan's "Lost" Notebook, there are several formulas involving this function, but they are not as simple as the identities with other similar shape of functions. Nonetheless, Andrews found out that this function possesses combinatorial information, odd-even partition. In this paper, we provide the asymptotic formula for this…

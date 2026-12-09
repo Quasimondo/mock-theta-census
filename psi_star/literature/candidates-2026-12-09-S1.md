@@ -1,0 +1,832 @@
+# Literature candidates (Semantic Scholar)
+
+6 anchors, 0 negative seeds, 312 candidates; score = 2 × (number of anchors/groups it comes from) + keyword weight.
+
+Unresolved titles: Characters and q-series in Q(sqrt(2)); Real quadratic double sums
+
+**Incomplete:** 2 request(s) given up after eight attempts (see the log).
+
+**Cut at a limit** (more papers exist): recommendations for 6 seeds (limit 100)
+
+Earlier lists compared: candidates-2026-12-06, triage-2026-12-06; 178 of the new candidates are already in one of them (marked).
+
+New candidates: 293, of them 293 with score ≥ 2 (listed) and 0 below (not listed; `--rerank --min-score N` lists them from the cache without new requests). Already in the library: 19.
+
+Scores of the new candidates (score: count): 17: 1, 16: 1, 12: 1, 11: 1, 10: 3, 9: 1, 8: 2, 7: 1, 6: 7, 5: 16, 4: 42, 3: 18, 2: 199
+
+## New (score ≥ 2)
+
+- **An Explicit Cohen-Style Threefield Identity** — Lucas Perryman-Deskins (2025), arXiv:2508.12152; score 17, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In 1988, Andrews, Dyson, and Hickerson showed that a $q$-series $\sigma$ found in Ramanujan's lost notebook and related to partitions could be interpreted as counting ideals in $\mathbb{Q}(\sqrt{6})$, and found similar formulas for $\sigma$ in terms of ideals of $\mathbb{Q}(\sqrt{2})$ and $\mathbb{Q}(\sqrt{3})$. Cohen followed this by showing more generally that for certain triples of quadratic fi…
+- **New representations for $\sigma(q)$ via reciprocity theorems** — Koustav Banerjee, Atul Dixit (2016), arXiv:1607.05651; score 16, cited by 2; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: New identities involving sums of the tails related; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Two new representations for Ramanujan's function $\sigma(q)$ are obtained. The proof of the first one uses the three-variable reciprocity theorem due to Soon-Yi Kang and a transformation due to R.P. Agarwal while that of the second uses the four-variable reciprocity theorem due to George Andrews and a generalization of a recent transformation of Andrews, Schultz, Yee and the second author. The adv…
+- **On a relation between certain $q$-hypergeometric series and Maass waveforms** — Matthew Krauel, Larry Rolen, Michael Woodbury (2015), arXiv:1512.04452; score 12, cited by 4
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper, we answer a question of Li, Ngo, and Rhoades concerning a set of $q$-series related to the $q$-hypergeometric series $\sigma$ from Ramanajun's lost notebook. Our results parallel a theorem of Cohen which says that $\sigma$, along with its partner function $\sigma^*$, interpolate the coefficients of a Maass waveform of eigenvalue $1/4$.
+- **Small Values of Coefficients of a Half Lerch Sum** — Xin-Hua Xiong (2016), arXiv:1605.09508; score 11, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: New identities involving sums of the tails related; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Andrews, Dyson and Hickerson proved many interesting properties of coefficients for a Ramanujan's $q$-hypergeometric series by relating it to real quadratic field $\Q(\sqrt{6})$ and using the arithmetic of $\Q(\sqrt{6})$, hence solved a conjecture of Andrews on the distributions of its Fourier coefficients. Motivated by Andrews's conjecture, we discuss an interesting $q$-hypergeometric series whic…
+- **On the q-Pell sequences and sums of tails** — A. Patkowski (2017), https://www.semanticscholar.org/paper/520b5b38ef287746deec0a1ef8e13d994e90241d; score 10, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: New identities involving sums of the tails related; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **NEW REPRESENTATIONS FOR σ(q) VIA RECIPROCITY THEOREMS** — Soon-Yi Kang (2017), https://www.semanticscholar.org/paper/54136ba4bfa76ded9799fdb534376169e1852fd3; score 10, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: New identities involving sums of the tails related; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **On the q-Pell sequences and sums of tails** — A. Patkowski (2013), arXiv:1312.0134; score 10, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: New identities involving sums of the tails related; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We examine the q-Pell sequences and their applications to weighted partition theorems and values of L-functions. We also put them into perspective with sums of tails. It is shown that there is a deeper structure between two-variable generalizations of Rogers-Ramanujan identities and sums of tails, by offering examples of an operator equation considered in a paper published by the present author. T…
+- **Real quadratic double sums** — Jeremy Lovejoy, Robert Osburn (2015), arXiv:1502.01109; score 9, cited by 10; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In 1988, Andrews, Dyson and Hickerson initiated the study of q-hypergeometric series whose coefficients are dictated by the arithmetic in real quadratic fields. In this paper, we provide a dozen q-hypergeometric double sums which are generating functions for the number of ideals of a given norm in rings of integers of real quadratic fields and prove some related identities.
+- **On sum-of-tails identities** — Rajat Gupta (2020), arXiv:2002.00447; score 8, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this article, a finite analogue of the generalized sum-of-tails identity of Andrews and Freitas is obtained. We derive several interesting results as special cases of this analogue, in particular, a recent identity of Dixit, Eyyyunni, Maji and Sood. We derive a new extension of Abel's lemma with the help of which we obtain a one-parameter generalization of a sum-of-tails identity of Andrews, Ga…
+- **Asymptotics for the number of row-Fishburn matrices** — Kathrin Bringmann, Ying-Kun Li, Robert C. Rhoades (2014), https://www.semanticscholar.org/paper/93d1632c9578b6fb0c5e16af4407e38796be8575; score 8, cited by 12; **already in candidates-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Partitions and the Maximal Excludant** — Shane Chern (2019), arXiv:1905.06304; score 7, cited by 16; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - For each nonempty integer partition $\pi$, we define the maximal excludant of $\pi$ as the largest nonnegative integer smaller than the largest part of $\pi$ that is not itself a part. Let $\sigma\!\operatorname{maex}(n)$ be the sum of maximal excludants over all partitions of $n$. We show that the generating function of $\sigma\!\operatorname{maex}(n)$ is closely related to a mock theta function …
+- **Overpartitions with parts separated by parity** — Kathrin Bringmann, Catherine H. Cossaboom, William Craig (2025), arXiv:2507.16769; score 6, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Abstract In this article, we generalize Andrews’ partitions separated by parity to overpartitions in two ways. We investigate the generating functions for 16  $16$  16 overpartition families whose parts are separated by parity, and we prove various q-series identities for these functions. These identities include relations to modular forms, q-hypergeometric series, and mock modular forms.
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2021), https://www.semanticscholar.org/paper/c7bdcc2cdea2e583044e88276b89b4b5e9f8a85b; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2020), https://www.semanticscholar.org/paper/56e7e750c2f3059de9279824790e2a63dfa17309; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Richaud–Degert Real Quadratic Fields and Maass Waveforms** — Larry Rolen, Karen Taylor (2019), https://www.semanticscholar.org/paper/870448d3079eebbe1f815dd2b97f60f606ff793e; score 6, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2019), https://www.semanticscholar.org/paper/c6f0ecb97aff575cc701ebbd27e21bfb894afd12; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **On some double-sum false theta series** — Song-Heng Chan, Byungchan Kim (2018), https://www.semanticscholar.org/paper/938c18608dfcf224dd5a82d39cbbde503bd9c4ff; score 6, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms
+  - Abstract We compute false theta series obtained from the double-sum g a , b , c ( x , y , q ) = ( ∑ r , s ≥ 0 + ∑ r , s 0 ) ( − 1 ) r + s x r y s q a ( r 2 ) + b r s + c ( s 2 ) . We investigate its number-theoretic and combinatorial implications using q-series and unimodal sequences.
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2017), https://www.semanticscholar.org/paper/7b9ea6746ce18f88f39130aa06c40b368b90169e; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Restricted Overpartitions and concave compositions: their modularity and asymptotics** — Koustav Banerjee, Kathrin Bringmann, Atul Dixit (2026), arXiv:2601.03998; score 5, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper we study restricted overpartitions and concave compositions. In several cases the resulting generating functions involve simultaneously modular forms, mock theta functions, mock Maass theta functions, and false theta functions, illustrating the appearance of mixed modular structures in restricted partition problems. Moreover, we obtain their asymptotic main terms. We also study relat…
+- **On Minimal Excludant over Overpartitions** — Judy Ann L. Donato (2025), arXiv:2507.04402; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - A partition of a positive integer $n$ is a non-increasing sequence of positive integers which sum to $n$. A recently studied aspect of partitions is the minimal excludant of a partition, which is defined to be the smallest positive integer that is not a part of the partition. In 2024, Aricheta and Donato studied the minimal excludant of the non-overlined parts of an overpartition, where an overpar…
+- **On Certain Series of Hecke-Type** — H. Chan, Zhi-Guo Liu (2020), https://www.semanticscholar.org/paper/92839253982390f3739ef27d635fdb1fa22ac4f8; score 5, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms
+  -      Around 2004, J. Lovejoy proved three Hecke-type series identities using Bailey pairs. In this article, we prove Lovejoy’s identities using transformation formulas for q-series discovered by Z.G. Liu in 2013. Some new Hecke-type series are also derived. Our approach also allows us to derive some new Hecke-type identities.      
+- **Some further Hecke-type identities** — Zhi-Zheng Zhang, Hanfei Song (2020), https://www.semanticscholar.org/paper/8533f3cd0d49ae2197c349217c8eca8365da6731; score 5, cited by 1
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Overpartitions and real quadratic fields
+  - In this paper, we obtain some Hecke-type identities by using two [Formula: see text]-series expansion formulae. And, the identities can also be proved directly in terms of Bailey pairs. In particular, we show that certain partial theta functions and the theta functions can be expressed in terms of Hecke-type identities.
+- **Maass wave forms, quantum modular forms and Hecke operators** — Seewoo Lee (2018), arXiv:1804.10773; score 5, cited by 2; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We prove that Cohen’s Maass wave form and Li–Ngo–Rhoades’ Maass wave form are Hecke eigenforms with respect to certain Hecke operators. As a corollary, we find new identities of the pth coefficients of these Maass wave forms in terms of pth root of unity.
+- **HARMONIC MAASS FORMS , MOCK MODULAR FORMS , AND QUANTUM MODULAR FORMS** — Ken Ono (2012), https://www.semanticscholar.org/paper/40efdaf8777634c2cb315b2318d77c26f33a0043; score 5, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Modular forms arising from Q(n) and Dyson's rank** — Maria Monks, Ken Ono (2011), https://www.semanticscholar.org/paper/273dd5491db2aa18a8a4aa25f4e72b7a0079b2a3; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Let R(w;q) be Dyson@?s generating function for partition ranks. For roots of unity @z 1, it is known that R(@z;q) and R(@z;1/q) are given by harmonic Maass forms, Eichler integrals, and modular units. We show that modular forms arise from G(w;q), the generating function for ranks of partitions into distinct parts, in a similar way. If D(w;q):=(1+w)G(w;q)+(1-w)G(-w;q), then for roots of unity @z +/…
+- **Dyson’s ranks and Maass forms** — Kathrin Bringmann, Ken Ono (2010), https://www.semanticscholar.org/paper/3ff99b4689d1c2e554c7f4bdcfb7ec0d16fee641; score 5, cited by 241; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **DURFEE SYMBOLS AND WEAK MAASS FORMS** — Kathrin Bringmann (2008), https://www.semanticscholar.org/paper/9dd85aca6e9f51ba2029a381d6de793095a3303f; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Modular Forms on Schiermonnikoog: Mock theta functions, weak Maass forms, and applications** — Kathrin Bringmann (2008), https://www.semanticscholar.org/paper/da9747505ddb0bbf0f4c24c56f9d9ba0741ed6eb; score 5, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Unearthing the visions of a master: harmonic Maass forms and number theory** — Ken Ono (2008), https://www.semanticscholar.org/paper/2c03a20b9196a21c463e1e0ec97964b1945a4d59; score 5, cited by 239; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Mock Theta Functions Ranks and Maass Forms** — Ken Ono (2008), https://www.semanticscholar.org/paper/2342321434ff8a0cf9f565d91afde677d9b513cc; score 5, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Overpartitions and class numbers of binary quadratic forms** — Kathrin Bringmann, Jeremy Lovejoy (2007), arXiv:0712.0631; score 5, cited by 72; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We show that the Zagier–Eisenstein series shares its nonholomorphic part with certain weak Maass forms whose holomorphic parts are generating functions for overpartition rank differences. This has a number of consequences, including exact formulas, asymptotics, and congruences for the rank differences as well as q-series identities of the mock theta type.
+- **ON THE EXPLICIT CONSTRUCTION OF HIGHER DEFORMATIONS OF PARTITION STATISTICS** — Kathrin Bringmann (2007), arXiv:0707.1717; score 5, cited by 144; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - The modularity of the partition generating function has many important consequences, for example asymptotics and congruences for p(n). In a series of papers the author and Ono (12, 13) connected the rank, a partition statistic introduced by Dyson, to weak Maass forms, a new class of functions which are related to modular forms and which were rst considered in (11). Here we do a further step toward…
+- **Andrew's 2-marked Durfee symbols and weak Maass forms** — Kathrin Bringmann (2007), https://www.semanticscholar.org/paper/88a326e1b4b96a85c099552bb0cda00e4b6e6f05; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **MOCK THETA FUNCTIONS , RANKS , AND MAASS FORMS** — Ken Ono (2007), https://www.semanticscholar.org/paper/b0f38ee46e99e2afcd41ccecfeaa20215e03efc2; score 5, cited by 7; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Exceptional Sign Pairs in Oscillatory Asymptotics and Conjectures of Andrews** — Jayashree Kalita (2026), arXiv:2607.20858; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper, we prove an \emph{exceptional sign pair phenomenon} for a general family of integer sequences with exponentially growing oscillatory asymptotics. This resolves, in particular, conjectural sign patterns proposed by Andrews in a 1986 paper for three $q$-series from Ramanujan's Lost Notebook, namely $v_2(q), v_3(q),$ and $v_4(q)$. Recent work of Kundu, Storzer, Wang, and the author est…
+- **On a conjecture of Andrews and almost alternating sign patterns** — Jayashree Kalita, Debanjana Kundu, Matthias Storzer, Xintong Wang (2026), arXiv:2607.01210; score 4, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper, we prove a sign phenomenon first observed by Andrews for certain $q$-series from Ramanujan's Lost Notebook. For three of the series considered by Andrews, namely $v_2(q)$, $v_3(q)$, and $v_4(q)$, we show that the coefficients are alternating in sign, with only a density-zero set of exceptions. Our approach yields precise asymptotic formulas for the coefficients via an adapted circle…
+- **Moments of partition statistics, Bell polynomials and Eisenstein-type series** — Soon-Yi Kang, Byungchan Kim, Chanhee Lee (2026), arXiv:2605.30801; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We develop a systematic method to express generating functions for moments of combinatorial statistics in terms of partition traces. We employ an algebraic approach based on the complete Bell polynomials and their inversion formula, alongside an analytic approach via Fa\`a di Bruno's formula. Our approach can be applied to a wide class of combinatorial statistics, such as the largest part of an in…
+- **Bailey pairs, Eichler integrals and unified Witten-Reshetikhin-Turaev invariants** — Jeremy Lovejoy, Robert Osburn, Matthias Storzer (2026), arXiv:2605.15740; score 4, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In 1999, Lawrence and Zagier expressed the Witten-Reshetikhin-Turaev (WRT) invariant of the Poincar\'e homology sphere as the limiting value of the Eichler integral of a weight 3/2 modular form. Habiro's construction of the unified WRT invariant subsequently recast this result as an identity for a $q$-hypergeometric series at roots of unity. This motivated Hikami to prove analogous $q$-series iden…
+- **Some identities of the sums-of-tails type** — Atul Dixit, Gaurav Kumar, Aviral Srivastava (2025), arXiv:2508.04365; score 4, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - A new sums-of-tails identity involving two parameters b and d is obtained and is used to derive more results of similar type. One of Ramanujan’s sums-of-tails identities from the Lost Notebook is shown to be a special case of our result. In the course of deriving Ramanujan’s identity, we obtain a new result of combinatorial significance. Two new representations for an infinite series associated to…
+- **Non-Rascoe partitions and a rank parity function associated to the Rogers-Ramanujan partitions** — Atul Dixit, Gaurav Kumar, Aviral Srivastava (2025), arXiv:2508.04359; score 4, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We study the generating function of the excess number of Rogers-Ramanujan partitions with odd rank over those with even rank, and, using combinatorial and analytical techniques, show that this generating function is closely connected with an interesting class of restricted partitions, namely, partitions into distinct parts where the number of parts is not a part. We derive arithmetic properties of…
+- **Mock Maass Forms Revisited** — Ying-Kun Li, C. Roehrig (2023), arXiv:2304.10797; score 4, cited by 3; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+  - In this paper, we use theta integrals to give a different construction of mock Maass forms studied by Sander Zwegers. With this method, we construct new real-analytic modular forms, whose Fourier coefficients are logarithms of algebraic numbers in a real quadratic field.
+- **Witten-Reshetikhin-Turaev invariants and indefinite false theta functions for plumbing indefinite H-graphs** — Yuya Murakami (2022), arXiv:2212.09972; score 4, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: Quantum modular forms from real-quadratic double s
+  - Gukov--Pei--Putrov--Vafa conjectured the existence of $ q $-series whose radial limits are Witten--Reshetikhin--Turaev invariants and called them homological blocks. For weakly negative definite plumbed 3-manifolds, Gukov--Pei--Putrov--Vafa and Gukov-Manolescu constructed homological blocks. In this paper, we construct indefinite false theta functions which are candidates of homological blocks for…
+- **Hikami's observations on unified WRT invariants and false theta functions** — T. Matsusaka (2022), arXiv:2212.06337; score 4, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - The object of this article is a family of $q$-series originating from Habiro's work on the Witten-Reshetikhin-Turaev invariants. The $q$-series usually make sense only when $q$ is a root of unity, but for some instances, it also determines a holomorphic function on the open unit disc. Such an example is Habiro's unified WRT invariant $H(q)$ for the Poincar\'{e} homology sphere. In 2007, Hikami obs…
+- **Quantum q-series identities** — Jeremy Lovejoy (2022), https://www.semanticscholar.org/paper/7be1651f163ef14223c2214f387c6326d4ce6d96; score 4, cited by 10; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - As analytic statements, classical $q$-series identities are equalities between power series for $|q|<1$. This paper concerns a different kind of identity, which we call a quantum $q$-series identity. By a quantum $q$-series identity we mean an identity which does not hold as an equality between power series inside the unit disk in the classical sense, but does hold on a dense subset of the boundar…
+- **Quantum Jacobi forms and sums of tails identities** — Amanda Folsom, E. Pratt, N. Solomon, Andrew R. Tawfeek (2021), https://www.semanticscholar.org/paper/a5a1a0d8f65897e724b340b0ff545fa8e330f860; score 4, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Hecke-Rogers double-sums and false theta functions** — Eric T. Mortenson (2020), arXiv:2010.09699; score 4, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We develop a setting in which one can evaluate certain Hecke-Rogers series in terms of false theta functions. We apply our setting to recent false theta function identities of Chan and Kim as well as Andrews and Warnaar.
+- **Partitions with Parts Separated by Parity** — G. Andrews (2019), https://www.semanticscholar.org/paper/0783e6af670fccdeaf801b6906bb20ed2882975f; score 4, cited by 29; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Unimodal sequence generating functions arising from partition ranks** — Kathrin Bringmann, Chris Jennings-Shaffer (2018), arXiv:1812.03709; score 4, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms
+  - In this paper we study generating functions resembling the rank of strongly unimodal sequences. We give combinatorial interpretations, identities in terms of mock modular forms, asymptotics, and a parity result. Our functions imitate a relation between the rank of strongly unimodal sequences and the rank of integer partitions.
+- **Peak positions of strongly unimodal sequences** — Kathrin Bringmann, Chris Jennings-Shaffer, Karl Mahlburg, Robert C. Rhoades (2018), arXiv:1806.03217; score 4, cited by 19; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - We study combinatorial and asymptotic properties of the rank of strongly unimodal sequences. We find a generating function for the rank enumeration function and give a new combinatorial interpretation of the ospt-function introduced by Andrews, Chan, and Kim. We conjecture that the enumeration function for the number of unimodal sequences of a fixed size and varying rank is log-concave, and we pro…
+- **Integer partitions, probabilities and quantum modular forms** — Hieu T. Ngo, Robert C. Rhoades (2017), https://www.semanticscholar.org/paper/88498bc93bdcefacb04c3a4d02a575e21bc454b8; score 4, cited by 41; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - What is the probability that the smallest part of a random integer partition of N is odd? What is the expected value of the smallest part of a random integer partition of N? It is straightforward to see that the answers to these questions are both 1, to leading order. This paper shows that the precise asymptotic expansion of each answer is dictated by special values of an arithmetic L-function. Al…
+- **Remarks on a Bailey Pair with One Free Parameter** — A. Patkowski (2017), https://www.semanticscholar.org/paper/3ab3679046083e869d19611516c09f9a89685130; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Partitions and indefinite quadratic forms
+- **Odd-balanced unimodal sequences and related functions: parity, mock modularity and quantum modularity** — Byungchan Kim, Subong Lim, Jeremy Lovejoy (2016), https://www.semanticscholar.org/paper/6145463e469d46bcde50b22a1aa6b5233ad587e4; score 4, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms
+- **MOCK THETA DOUBLE SUMS** — Jeremy Lovejoy, Robert Osburn (2015), arXiv:1502.00387; score 4, cited by 15; **already in candidates-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Partitions and indefinite quadratic forms
+  - Abstract We prove a general result on Bailey pairs and show that two Bailey pairs of Bringmann and Kane are special cases. We also show how to use a change of base formula to pass from the pairs of Bringmann and Kane to pairs used by Andrews in his study of Ramanujan's seventh order mock theta functions. We derive several more Bailey pairs of a similar type and use these to construct a number of n…
+- **Congruences for Taylor expansions of quantum modular forms** — P. Guerzhoy, Zachary A. Kent, Larry Rolen (2014), arXiv:1411.1047; score 4, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Recently, a beautiful paper of Andrews and Sellers has established linear congruences for the Fishburn numbers modulo an infinite set of primes. Since then, a number of authors have proven refined results, for example, extending all of these congruences to arbitrary powers of the primes involved. Here, we take a different perspective and explain the general theory of such congruences in the contex…
+- **Remarks on a Bailey Pair with One Free Parameter** — A. Patkowski (2014), arXiv:1401.0842; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Partitions and indefinite quadratic forms
+  - We offer a more general Bailey pair than the pair obtained in [G. E. Andrews, Adv. Combin., Waterloo Workshop in Comput. Algebra (May 26–29, 2011), Springer (2013), pp. 57–76] and [A. E. Patkowski, Discrete Math., 310, 961–965 (2010)] by two different methods.
+- **Unimodal sequences and quantum and mock modular forms** — Jennifer Bryson, Ken Ono, Sarah Pitman, Robert C. Rhoades (2012), https://www.semanticscholar.org/paper/9114c4f5d7fc572c8863494bc98c37b689e8b511; score 4, cited by 85; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Threefield identities and simultaneous representations of primes by binary quadratic forms** — Eric T. Mortenson (2012), arXiv:1208.1412; score 4, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Abstract Kaplansky [2003] proved a theorem on the simultaneous representation of a prime p by two different principal binary quadratic forms. Later, Brink found five more like theorems and claimed that there were no others. By putting Kaplansky-like theorems into the context of threefield identities after Andrews, Dyson, and Hickerson, we find that there are at least two similar results not on Bri…
+- **A note on the rank parity function** — A. Patkowski (2010), https://www.semanticscholar.org/paper/ea4926f9628a7e421425fc4a6a1fd02b066110de; score 4, cited by 9; **already in candidates-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Partitions and indefinite quadratic forms
+- **Quantum modular forms** — D. Zagier (2010), https://www.semanticscholar.org/paper/a0b9bb322fbfbd4033600ed23a3b558192020573; score 4, cited by 238; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Number theoretic properties of generating functions related to Dyson's rank for partitions into distinct parts** — Maria Monks (2009), https://www.semanticscholar.org/paper/67f8225cfe1cee5bcb0552d9d7a1671f5b2d2a9c; score 4, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **On Some Partitions Related to Q(√2)** — A. Patkowski (2009), https://www.semanticscholar.org/paper/e4e68b89a470a63f2f3ecb5017d4b777cb8abdab; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We offer some new identities for a bipartition function, which has a relation to a Hecke-type identity of Andrews. Further, we show this partition function is lacunary, and relate it to a real quadratic field.
+- **MODULAR FORMS ARISING FROM Q(n) AND DYSON’S RANK** — Ken Ono (2009), https://www.semanticscholar.org/paper/abb5ba08fafbd28a947db251e4ae5c0e5c791137; score 4, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **DYSON’S RANK FOR** — Maria Monks (2009), https://www.semanticscholar.org/paper/6d57521d50f08cdfc2bf872a91677f341411443e; score 4, cited by 24; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **n-color overpartitions, twister divisor functions, and Rogers-Ramanujan identities** — Jeremy Lovejoy, Olivier Mallet (2008), https://www.semanticscholar.org/paper/cfdfd2700dbf660adf417bbebf3fa26f5fdc1dad; score 4, cited by 17; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms
+- **Partitions weighted by the parity of the crank** — D. Choi, Soon-Yi Kang, Jeremy Lovejoy (2007), arXiv:math/0703266; score 4, cited by 32; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - The 'crank' is a partition statistic which originally arose to give combinatorial interpretations for Ramanujan's famous partition congruences. In this paper, we establish an asymptotic formula and a family of Ramanujan type congruences satisfied by the number of partitions of n with even crank M"e(n) minus the number of partitions of n with odd crank M"o(n). We also discuss the combinatorial impl…
+- **Generalizations of Ramanujan's reciprocity theorem and their applications** — Soon-Yi Kang (2007), https://www.semanticscholar.org/paper/40928b090eea2a1b4eec7d76988b059668544245; score 4, cited by 30; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms
+- **The f(q) mock theta function conjecture and partition ranks** — Kathrin Bringmann, Ken Ono (2006), https://www.semanticscholar.org/paper/24acc86c42d03c1384f1c781df74cc038afd4555; score 4, cited by 80; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **OVERPARTITION PAIRS** — L'Institut Fourier, Jeremy Lovejoy (2006), https://www.semanticscholar.org/paper/c6a0a427cdd73f5e2447240d32efb1abd19f397c; score 4, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms
+- **Rank and Conjugation for a Second Frobenius Representation of an Overpartition** — Jeremy Lovejoy (2005), https://www.semanticscholar.org/paper/e8fbdfacc8d8a264bed9714904e4a5a655098379; score 4, cited by 106; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms
+- **Ramanujan's Lost Notebook: Part I** — G. Andrews, B. Berndt (2005), https://www.semanticscholar.org/paper/66e7a4a9d8a2f5876020acc0d3b5593a0dcf0659; score 4, cited by 812; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **MOCK THETA FUNCTION CONJECTURE AND PARTITION RANKS** — Kathrin Bringmann, Ken Ono (2005), https://www.semanticscholar.org/paper/bd482f3acb4241373862660c710cf60a5a74c9dc; score 4, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Rank and Conjugation for the Frobenius Representation of an Overpartition** — Jeremy Lovejoy (2005), https://www.semanticscholar.org/paper/87d4c9e27a44b3709577e475e3233904718435d3; score 4, cited by 109; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms
+- **THE f(q) MOCK THETA FUNCTION CONJECTURE AND PARTITION RANKS** — Ken Ono (2005), https://www.semanticscholar.org/paper/8562c0df90579e686fee20b86c4ef39b0c90cc98; score 4, cited by 194; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Lacunary partition functions** — Jeremy Lovejoy (2002), https://www.semanticscholar.org/paper/34f94afaf5af4db00846078aaf2181dcb7647bd1; score 4, cited by 35; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Ramanujan and hypergeometric and basic hypergeometric series** — R. Askey (1990), https://www.semanticscholar.org/paper/729ca6e692e0c740436d498bc134b4b8f107f0a7; score 4, cited by 48; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Multiplicative properties of η-products** — B. Gordon, Dale Sinor (1989), https://www.semanticscholar.org/paper/27e29fd24a989475c65c1e61fd14d7b6d8d768e0; score 4, cited by 72; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Bilinear sum involving $GL(3)$ Fourier coefficients** — Mohd Harun, Saurabh Kumar Singh (2026), arXiv:2611.30547; score 3, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - In this article, we use the circle method to establish non-trivial bounds for certain summatory functions and a bilinear sum involving the Fourier coefficients of a general Hecke-Maass cusp form on $SL(3,\mathbb{Z})$.
+- **Shifted moments of angular Hecke $L$-functions** — Peng Gao (2026), arXiv:2611.29401; score 3, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - In this paper, we establish upper bounds for shifted moments of angular Hecke $L$-function over imaginary quadratic number fields of class number one under the generalized Riemann hypothesis. The result is used to derive bounds for moments of angular Hecke character sums.
+- **Kitaoka's conjecture for real cyclotomic fields** — Jakub Krásenský (2026), arXiv:2610.15109; score 3, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - We prove Kitaoka's conjecture for all real cyclotomic fields, i.e. for fields of the form $\mathbb{Q}(\zeta_k+\zeta_k^{-1})$ where $\zeta_k$ is a primitive $k$th root of unity. More precisely, we show that such a field admits a universal classical ternary quadratic form if and only if it is a real quadratic field.
+- **Remarks on non-vanishing modulo $p$ of Hecke $L$-values for imaginary quadratic fields** — Takuya Tanaka (2026), arXiv:2611.39345; score 3, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We extend Lamplugh's nonvanishing theorem to Hecke characters of arbitrary critical weight over an imaginary quadratic field of class number one.
+- **Serre's conjectures for $\Q(\sqrt{13})$** — L. Dieulefait, A. Pacetti (2026), arXiv:2610.38884; score 3, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - The present article proves (assuming GRH and a minor technical result) the veracity of Serre's conjectures for the field $\Q(\sqrt{13})$. In doing so, we prove a ``reduction to level 1''result that holds for any real quadratic field with narrow class number one. However we can only establish the needed base cases for $\Q(\sqrt{13})$.
+- **Second moment of incomplete Eisenstein series revisited** — Dubi Kelmer, Shucheng Yu (2026), arXiv:2611.05764; score 3, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - We revisit Yu's second moment formula for incomplete Eisenstein series and give uniform bounds for secondary terms appearing in this formula. We use these bounds to improve results on distribution of integer points on the light cone corresponding to an indefinite quadratic form, as well as intrinsic Diophantine approximation on ellipsoids, and counting holonomy vectors of saddle connections of Vee…
+- **Some convolution identities for mock modular forms arising from the theory of holomorphic projection** — J. G. Bradley-Thrush, F. Garvan, Jayashree Kalita, Larry Rolen (2026), arXiv:2608.13324; score 3, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Convolution identities and recursive formulas have long played a role in the theory of holomorphic modular forms and their applications. These have served both as striking formulas and as fundamentally useful tools for applications to combinatorics. Recently, there has been renewed interest in examples arising from non-holomorphic modular forms. These include the famous Hurwitz-Kronecker class num…
+- **On a Transformation of Triple $q$-Series and Rogers-Hecke Type Series** — Zhi-Guo Liu (2024), arXiv:2401.14099; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Using the method of the $q$-exponential differential operator, we give an extension of the Sears $_4\phi_3$ transformation formula. Based on this extended formula and a $q$-series expansion formula for an analytic function around the origin, we present a transformation formula for triple $q$-series, which includes several interesting special cases, especially a double $q$-series summation formula.…
+- **Modular resurgent structures** — Veronica Fantini, C. Rella (2024), arXiv:2404.11550; score 3, cited by 6; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+  - The theory of resurgence uniquely associates a factorially divergent formal power series with a collection of exponentially small non-perturbative corrections paired with a set of complex numbers known as Stokes constants. When the Borel plane displays a single infinite tower of singularities, the secondary resurgent series are trivial, and the Stokes constants are coefficients of an $L$-function,…
+- **Expressing q-series in terms of building blocks of Hecke-type double-sums** — Eric T. Mortenson, Ankita Sahu (2022), arXiv:2208.00796; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We express recent double-sums studied by Wang, Yee, and Liu in terms of two types of Hecke-type double-sum building blocks. When possible we determine the (mock) modularity. We also express a recent $q$-hypergeometric function of Andrews as a mixed mock modular form.
+- **Hecke-type triple sums associated with mock theta functions** — Hanfei Song, Chun Wang (2021), https://www.semanticscholar.org/paper/75aada067118c0157e2e46e6a63355460c69cd23; score 3, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Galois theoretic study on simultaneous representation of primes by binary quadratic forms** — Hiroto Horiba, Masanari Kida, Genki Koda (2020), https://www.semanticscholar.org/paper/a4a94c8cb9c58dd88c12535f6234bddfa880905a; score 3, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Abstract We study intrinsic Galois structure behind theorems by Kaplansky, Brink, and Mortenson on simultaneous representation of primes by binary quadratic forms with different discriminants. This study brings new theorems like theirs also in indefinite quadratic forms.
+- **A general double sum identity, mock theta functions, and Bailey pairs** — A. Patkowski (2020), arXiv:2004.12044; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We obtain some Bailey pairs associated with indefinite quadratic forms with the $\beta_n$ connected to a finite sum. A new general identity is given, which provides identities for $q$-hypergeometric series, including mock theta functions.
+- **Maass wave forms, quantum modular forms and Hecke operators** — Seewoo Lee (2018), https://www.semanticscholar.org/paper/a996ab2e10011b2553e13367f9b88e2c81301947; score 3, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **ON THE CLASS NUMBER FORMULA OF CERTAIN REAL QUADRATIC FIELDS** — K. Chakraborty, S. Kanemitsu, T. Kuzumaki (2015), https://www.semanticscholar.org/paper/f4e6094cb8bf16299e2f9763220036eb0eaa3327; score 3, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **On the $q$-derivative and $q$-series expansions** — Zhi-Guo Liu (2013), arXiv:1805.04618; score 3, cited by 32; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Using a general $q$-series expansion, we derive some nontrivial $q$-formulas involving many infinite products. A multitude of Hecke--type series identities are derived. Some general formulas for sums of any number of squares are given. A new representation for the generating function for sums of three triangular numbers is derived, which is slightly different from that of Andrews, also implies the…
+- **q-HYPERGEOMETRIC DOUBLE SUMS AS MOCK THETA FUNCTIONS** — Jeremy Lovejoy, Robert Osburn (2012), arXiv:1204.2431; score 3, cited by 17
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO
+  - Recently, Bringmann and Kane established two new Bailey pairs and used them to relate certain q-hypergeometric series to real quadratic elds. We show how these pairs give rise to new mock theta functions in the form of q-hypergeometric double sums. Additionally, we prove an identity between one of these sums and two classical mock theta functions introduced by Gordon and McIntosh.
+- **DYSON'S RANK, OVERPARTITIONS, AND WEAK MAASS FORMS** — Kathrin Bringmann, Jeremy Lovejoy (2007), arXiv:0708.0692; score 3, cited by 60
+  - via: cites: Overpartitions and real quadratic fields
+  - In a series of papers the first author and Ono connected the rank, a partition statistic intro- duced by Dyson, to weak Maass forms, a new class of functions related to modular forms. Naturally it is of wide interest to find other explicit examples of Maass forms. Here we construct a new infinite family of such forms, arising from overpartitions. As applications we obtain combinatorial decompositi…
+- **Partition statistics and universal mixed mock modular forms** — Koustav Banerjee, Kathrin Bringmann (2026), arXiv:2611.00728; score 2, cited by 2
+  - via: rec: S1 real quadratic, sigma
+  - In this note, we construct combinatorial statistics in terms of partitions, overpartitions, and two-color partitions and relate the corresponding generating functions to the universal mock theta functions. Our framework primarily builds on two $q$-series identities of Fine.
+- **Conguences for Odd Unimodal Sequences and a Problem of Bringmann And Lovejoy** — Koustav Banerjee, Manosij G. Dastidar (2026), arXiv:2610.20135; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - In this paper, we give a family of the arithmetic progressions in which the numbers of odd unimodal and odd strongly unimodal sequences are divisible by 2 and by 4. In particular, we answer a question of Bringmann and Lovejoy on the existence of such arithmetic progressions for odd strongly unimodal sequences modulo 4.
+- **Partial sums of Rogers-Ramanujan functions** — D. Stanton (2026), arXiv:2611.26719; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - Explicit positive multisums on base q^5 for the Rogers-Ramanujan sum function and its partial sum are given. 32 combinatorial interpretations for these identities are given. The classical mod 5 Rogers-Ramanujan identities are recovered as a limiting case. These results are equivalent to a quintic basic hypergeometric identity.
+- **Two Companion $q$-Series Identities and Their Combinatorics** — Hai-Jun Li, Chen-Wei Wang (2026), arXiv:2610.19956; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - In this paper, we evaluate two companion $q$-series recently suggested for investigation by Andrews and El Bachraoui in the concluding remarks of their work. From these evaluations, we derive the corresponding partition identities and give combinatorial proofs.
+- **A short remark on a connection between Goldbach’s conjecture and quadratic forms** — M. Vassilev-Missana (2026), https://www.semanticscholar.org/paper/37a107eff1f64171ac7acc351cfcac2986bd9373; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - In the paper, a new version of the binary/strong Goldbach’s conjecture is considered and discussed. It is based on quadratic forms representation and on a new conjecture, that establishes equivalence.
+- **A note on Eisenstein series of level 16.** — R. Raksha, Nagarjun Prabhu (2026), https://www.semanticscholar.org/paper/3fdad6b9ab565064f94b7e027101ddacb63646ef; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - Ramanujan's Eisenstein series play an important role in the approximation of 1/\pi and incomplete elliptic integrals. In this paper, we establish some new Eisenstein series identities of level 16.
+- **The bivariate generating function for cylindric partitions of rank three** — Shane Chern, T. Nguyen, Chanh Tran, T. Wakhare (2026), arXiv:2610.40079; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - Using a rational analogue of an $\mathrm{A}_2^{(1)}$ Rogers--Ramanujan type identity discovered by Warnaar, we establish sum-like expressions for a bivariate generating function for cylindric partitions of rank three. These expressions provide the finishing touch towards conjectures of Warnaar and Kanade--Russell.
+- **Reciprocity formulas for generalized Dedekind character sums** — Yuan He (2026), arXiv:2610.39075; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - In this paper, we apply the Fourier series technique to establish a new formula for the product of the generalized Bernoulli function and the Bernoulli function. As applications, we derive some reciprocity formulas for generalized Dedekind character sums. In particular, we show that the reciprocity formulas of Berndt, Can, and others follow as special cases.
+- **$q$-Supercongruences Modulo the Third and Fifth Powers of a Cyclotomic Polynomial** — Liton Karmakar, Arijit Jana (2026), arXiv:2610.11778; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - In this paper, we establish several $q$-supercongruences for basic hypergeometric series modulo the third and fifth powers of a cyclotomic polynomial. These results extend several existing supercongruences related to the $\mathrm{(A.2)}$ and $\mathrm{(C.2)}$ supercongruences of Van Hamme. Our proofs employ the creative microscoping method developed by Guo and Zudilin \cite{guo2019q}, together with…
+- **On the Hasse-Sugawara problem and its application to Hilbert's twelfth problem** — Ho-Yun Jung, J. Koo, D. Shin (2026), arXiv:2611.02495; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We give an analytic proof of the Hasse-Sugawara problem by treating the seven remaining families of moduli. We also construct an explicit integer translate of a Weber value whose relative norms generate every intermediate field, and express these generators using extended form class groups.
+- **Congruences for $k$-Regular Partitions with designated Summands** — A. Paul, M. A. Sriraj, S. N. Fathima, Khaled A. A. Alloush (2026), https://www.semanticscholar.org/paper/3eff771f5b364b297160ed7a60d1cc0309d577df; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  -  In 2002, Andrews, Lewis, and Lovejoy examined the partition function $PD(n)$, which enumerates the number of partitions of $n$ with designated summands.   In this article, we investigate new families of infinitely many congruences for $k$-regular partitions with designated summands $PD_k(n)$.
+- **Uniform counting of quadratic fields with local conditions** — Takashi Taniguchi (2026), arXiv:2611.28448; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We sharpen the uniform counting estimates of Bhargava, Thorne, and the author for quadratic fields with prescribed local conditions. Combining the Burgess and P\'olya--Vinogradov bounds, we improve the dependence of the error term on the primes supporting the local conditions and make explicit the factors previously absorbed into an arbitrary $\epsilon$-power of their product. The resulting estima…
+- **Double sums involving quotients of binomial coefficients** — K. Adegoke, R. Frontczak, K. Gryszka (2026), arXiv:2611.10072; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - This paper is the third part of our detailed investigation of double sums where the inner sum is binomial but incomplete. We prove many identities for these double sums involving quotients of binomial coefficients and additional parameters. In addition, we evaluate some quadratic incomplete sums using Legendre polynomials.
+- **Kitaoka's Conjecture on universal quadratic forms is true** — V. Kala, S. Kominers, M. Oller, Pavlo Yatsyna (2026), arXiv:2611.37744; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - We prove that the only totally real number fields admitting a universal classical ternary quadratic form are $\mathbb{Q}(\sqrt2)$, $\mathbb{Q}(\sqrt3)$, and $\mathbb{Q}(\sqrt5)$, settling a conjecture by Kitaoka from the early 1990s.
+- **$6$ powers of $2$ in the Linnik--Goldbach problem** — Hui-Xi Li, Zhi-Xin Liu (2026), arXiv:2610.15784; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - Linnik's approximation to Goldbach's conjecture concerns the representation of sufficiently large even integers as the sum of two primes and a bounded number of powers of two. We prove that $6$ powers of $2$ suffice unconditionally and that $5$ suffice under the GRH, improving previous works.
+- **Certain Results Involving Continued Fractions of Bilateral q-hypergeometric Series** — G. Pant (2026), https://www.semanticscholar.org/paper/ecfa07c63d6cb02a1f8c28fa941f0ddbf56ebfac; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - In this paper, making use of certain results of Ramanujan, results involving bilateral q-series and continued fractions have been established with the help of Ramanujan's summation formula in simple technique. These results are quite interesting and useful. Continued fractions for unilateral q-series have been established by many mathematicians but continued fractions for bilateral q- series are r…
+- **Non-vanishing of central values of angular Hecke $L$-functions** — Peng Gao (2026), arXiv:2610.27493; score 2, cited by 1
+  - via: rec: S1 real quadratic, sigma
+  - In this paper, we evaluate asymptotically the first and second moment of central values of the family of Hecke $L$-functions associated to angular characters over imaginary quadratic number fields of class number one. We use our results to deduce a non-vanishing result concerning these $L$-functions.
+- **An elementary proof of the Artin--Springer theorem for generalized quadratic forms over quaternion algebras** — A. Nokhodkar (2026), arXiv:2610.05120; score 2, cited by 1
+  - via: rec: S1 real quadratic, sigma
+  - We give a short and simple proof that an anisotropic generalized quadratic form over a quaternion division algebra with involution of the first kind, in arbitrary characteristic, remains anisotropic after scalar extension to any odd-degree field extension.
+- **Modular Equations of Degree 25 and their Applications** — Harish Manjunath, N. Suman, Chandankumar Sathyanarayana (2026), https://www.semanticscholar.org/paper/493e8de8ea1eaf5a87018d9eadbb5c62f3c13f0b; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  -  In this paper, we present some new eta--function identities for Ramanujan's theta function akin to those recorded by Ramanujan in his notebooks. We also establish several new general formulas for the explicit evaluations of ratios of theta function.
+- **Character expansions and affine Jacobi-Trudi identities** — Ilse Fischer, Moritz Gangl, Álvaro Gutiérrez, Nishu Kumari (2026), arXiv:2610.08500; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - We provide character expansions of certain specialisations of multiparameter Hall--Littlewood polynomials of types $\mathrm{B}_n$, $\mathrm{C}_n$, and $\mathrm{BC}_n$ for rectangular shapes. We use these expansions to establish the six Jacobi-Trudi-type identities conjectured by Ole Warnaar in 2025.
+- **On the index of Farey fractions with denominators that are products of distinct primes** — Mei-Jie Lu (2026), https://www.semanticscholar.org/paper/ab8f714e01427476e68863778818876b8b3ed34e; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+- **Counting quaternion extensions by multi-heights** — Willem Hansen (2026), arXiv:2610.18815; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - We prove a case of a conjecture of Gundlach on the number of Galois extensions over $\QQ$ with bounded multi-invariants for the group $G=Q_8$. We also obtain results when imposing local conditions at the wildly ramified place. As an application, we prove asymptotics for the number of $Q_8$-extensions with bounded product of ramified primes.
+- **Theta Series with Half-integral Characteristics** — R. Salvati Manni (2026), arXiv:2610.06323; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We study theta series with half-integral characteristics attached to odd positive-definite unimodular lattices. In even rank, we get non-vanishing theta series with odd characteristics. We emphasize ranks divisible by four, where the involved rational lattices are integral unimodular neighbors.
+- **Sign changes of Fourier coefficients for holomorphic eta-quotients** — Kathrin Bringmann, Guo-Niu Han, Bernhard Heim, B. Kane (2026), https://www.semanticscholar.org/paper/63747f1fb963f745ae1c1db9e40a2aa7a40fa703; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  -     In this paper we study sign changes of an infinite class of    $$\eta $$    -quotients that are holomorphic modular forms. We also establish a connection with Hurwitz class numbers. 
+- **Non-archimedean generalisations of the Kuznetsov formulas** — Matteo Di Scipio (2026), arXiv:2611.34689; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - In this paper we develop non-archimedean analogues of the Petersson-Kuznetsov formulas. Specifically, choosing a particular test function on either the geometric or spectral side of the formula, one may express the other side in terms of integral transforms. Such transforms involve representation theoretic Bessel functions attached to irreducible unitary admissible representations of $\text{PGL}_2…
+- **On the evenness of coefficients of modular forms** — Sayantan Santra (2026), arXiv:2610.33296; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We study the density of primes such that $a_p$ is divisible by a prime above $2$ for modular forms $f = \sum_{n \ge 1} a_n q^n$ of small levels. First, we reduce the problem to low weight and odd level, or a mod $2$ CM type form. Then, we provide calculations for the evenness of particular newforms. In particular, we provide a list of levels where this"evenness"can be computed exactly for all the …
+- **Three combinatorial identities of the Rogers-Ramanujan type** — S. Capparelli, A. Meurman, M. Primc (2026), arXiv:2611.32425; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - The purpose of the present paper is to establish three combinatorial Rogers--Ramanujan type identities. Although their motivation comes from the representation theory of affine Lie algebra of type $A_2^{(2)}$, our proofs are entirely combinatorial and analytic. They follow the automata-theoretic approach introduced by Takigiku and Tsuchioka in their proof of Nandi's conjecture and adapt it to the …
+- **Linking numbers and special differential characters in arithmetic hyperbolic manifolds** — Mads Bjerge Christensen (2026), arXiv:2610.18503; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We construct non-holomorphic Siegel modular forms whose coefficients encode linking numbers in arithmetic hyperbolic manifolds of simplest type. Our proofs rely on an improved understanding of the transgression forms appearing in Kudla--Millson theory, and along the way we establish some structural properties including in particular their expected current equations.
+- **Arithmetic Properties Modulo  $5^k$ for Generalized Partitions** — A. Paul, S. N. Fathima, M. A. Sriraj, Khaled A. A. Alloush (2026), https://www.semanticscholar.org/paper/c9771377946df02f1de0830364f95305748bc25c; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  -  In this paper, we investigate the arithmetic properties of  $p_{[1^65^{l-6}]}(n)$ for higher powers of $5$, by defining the generating function for  $p_{[1^65^{l-6}]}(n)$ over suitable arithmetic progressions, we obtain infinite families of congruences modulo higher powers of $5$.
+- **Class-Two infinite series associated with h-functions.** — V. C., Ashwath Rao B (2026), https://www.semanticscholar.org/paper/08b58d7643fbb507f6b39c3ed509118bc4fb1a3a; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - In this article, we establish a set of intricate relations involving Ramanujan-Type Eisenstein series, thereby demonstrating their convergence to Ramanujan's functions. These relations are subsequently employed to derive new identities linking Class-Two infinite series with the associated  h-functions.
+- **Correlation of Generalized Divisor Functions** — Huan Xiao (2026), https://www.semanticscholar.org/paper/b5675a614ed1e85c0fa453088826340ced627077; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - By using Abel's transformation we study the correlation of generalized divisor functions dk(n) and obtain the correct main term order of the asymptotic estimate for the correlations.
+- **2-Selmer in arithmetic progressions** — Giacomo Bortolussi (2026), arXiv:2611.11413; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We prove uniform asymptotics for the 2-Selmer cardinality in the congruent number family $y^2=x^3-D^2x$ with twisting parameter $D$ restricted to long arithmetic progressions.
+- **Estimates of Lucas series and expansions in non-integer bases** — V. Komornik, M. Pedicini (2026), arXiv:2610.41658; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - Special Fibonacci and Lucas type expansions proved useful to ``correct''some theorems on the number of expansions in non-integer bases \cite{BaiKomLor2021, KomLorPed2024, KomLorPed2025}. The proof of a key lemma was non-constructive. It was made constructive in the Fibonacci case by giving a precise estimate of the growth of the partial sums of the series of the inverses of the Fibonacci numbers \…
+- **Gaudin's determinantal norm formula and Hall--Littlewood polynomials** — J. F. van Diejen (2026), arXiv:2611.30987; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - The Hall--Littlewood polynomials are orthogonal with respect to a discrete measure stemming from a discretization of the Lieb--Liniger model that describes $q$-bosons on the circle. This note establishes a previously conjectured Gaudin-type determinantal formula for their quadratic norms.
+- **Divisibility of Character Values of Wreath Products of Symmetric Groups** — J. Barman, Kamalakshya Mahatab (2026), arXiv:2611.24860; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - Let $G$ be a finite group whose character table is integer-valued, and let $K$ be any fixed positive integer. We prove that almost every entry of the character table of the wreath product $G\wr S_N$ is divisible by $K$ as $N\to\infty$.
+- **Zeta functions of quasi-split reductive algebraic groups over local fields** — M. D. du Sautoy (2026), arXiv:2611.03470; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We calculate zeta functions of quasi-split reductive algebraic groups over local fields using the classification of Tits and prove a functional equation. We give explicit exam- ples of these zeta functions for non-split unitary and orthogonal groups.
+- **A proof of Karp's conjecture on the zeros of Toeplitz determinants of rising factorial series** — Henry Zweiman (2026), arXiv:2610.18895; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - In 2012, D. Karp studied a family of polynomials constructed from Polya frequency sequences and conjectured that all their zeros are real and negative. We prove this conjecture for positive sequences and establish further results concerning the location of these zeros.
+- **A converse theorem for GL(2) over global fields without root numbers** — Shantanu Agarwal, M. Krishnamurthy (2026), arXiv:2611.02217; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We prove a converse theorem for GL(2) over global fields in which the root numbers in the twisted functional equations need not be prescribed. Instead, we allow nonzero scalar factors that are invariant under unramified twists. We show that these scalars are independent of the twisting character and obtain a unique isobaric automorphic representation with the prescribed unramified local components…
+- **On a Sine Series of Ramanujan** — H. Alzer, Man K. Kwong (2026), https://www.semanticscholar.org/paper/8ea626350903824b869896299da5f04c2e62562f; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We present sharp bounds for the partial sums of a special sine series studied by Ramanujan. Ramanujan’s method is used to deduce limits and inequalities for related sums.
+- **On $m$-fullness in number fields** — M. Horikx, Marta Pieropan (2026), arXiv:2610.12543; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We prove asymptotic formulas for the number of $m$-full ideals of bounded norm in a given ideal class and for the number of $m$-full algebraic integers of bounded Weil height.
+- **Some applications of the quasi-Riemann hypothesis to class groups and small generators of number fields** — Christopher Frei, E. Sofos, M. Widmer (2026), arXiv:2610.18491; score 2, cited by 8; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - We prove an effective version of the Chebotarev density theorem, conditional on the quasi-Riemann hypothesis for the Dedekind zeta function. Drawing on recent breakthroughs of OpenAI and Cureton--Thorner, we make unconditional the Ellenberg--Venkatesh bounds on $\ell$-torsion in class groups of number fields and extend an averaged result of Lemke Oliver--Smith to arbitrary families of degree-$d$-f…
+- **A proof of the framed LMOV conjecture for links** — Ke-Feng Liu, Pan Peng, Sheng-Mao Zhu (2026), arXiv:2610.18618; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We prove the Labastida--Mari\~no--Ooguri--Vafa conjecture for oriented links with arbitrary integer framings. Consequently, the framed reformulated invariants have finite integral LMOV expansions for every integer framing vector.
+- **On the Cohomology Classes of Certain Eisenstein-Kronecker Forms** — Zhi-Xuan Sheng, Jie Zhou (2026), arXiv:2610.13581; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We study the de Rham cohomology and Deligne splitting for a class of Eisenstein-Kronecker forms by introducing a modular weight grading. As an application, we compute a particular cohomology class that gives rise to generating series of Gromov-Witten invariants of elliptic curves.
+- **On the center of the Clifford Algebra** — C. Peters, H. Sterk (2026), arXiv:2610.23323; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - The center of a Clifford algebra associated to a non-degenerate quadratic form over a field is described in the existing literature, but an elementary proof of the result seems lacking. The aim of this paper is to provide such an elementary proof.
+- **Some Expressions involving Bernoulli, Harmonic, and Stirling Numbers** — H. Chua (2026), arXiv:2610.33073; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - In this paper, we establish several identities involving Bernoulli numbers, harmonic numbers, and Stirling numbers. Our approach extends the method developed by Kargin and Mutluer.
+- **The cohomology of finite simple groups is unbounded** — C. Bowman, D. de la Fuente, Nicolás Libedinsky, David Plaza (2026), arXiv:2611.11677; score 2, cited by 1
+  - via: rec: S1 real quadratic, sigma
+  - In every fixed positive degree, we show that the cohomology of finite simple groups, algebraic groups and quantum groups, with coefficients in simple modules, can have arbitrarily large dimension. In particular, we disprove Guralnick's conjecture.
+- **Genus of quaternion algebras over formally real fields** — S. Tikhonov (2026), arXiv:2610.05392; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We prove the finiteness of the genus of quaternion division algebras over some formally real fields. In particular, if $F$ is a formally real field and the second power of the fundamental ideal $I^2(F)$ is torsion-free, then the genus of any quaternion division $F$-algebra is trivial. For instance, this immediately implies that the genus vanishes for any quaternion division algebra over a formally…
+- **A zero-density estimate for the symmetric square $L$-functions in the weight aspect** — Song-Chen Yin (2026), arXiv:2610.37371; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - In this paper, we prove a zero-density estimate for the symmetric square $L$-functions associated with Hecke eigencuspforms in the weight aspect. The proofs are based on the mollified second moment of these $L$-functions.
+- **Dynamical degrees of automorphisms of non-projective hyperk\"ahler manifolds** — E. Bayer-Fluckiger, Stevell Muller, M. Schütt (2026), arXiv:2610.14243; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We determine the dynamical degrees of bimeromorphic automorphisms of hyperk\"ahler manifolds of all known deformation types with irreducible characteristic polynomial.
+- **Two Primes and Five Mixed Fibonacci-Lucas Summands** — Zhao Shen, Chen Xu (2026), arXiv:2610.12291; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - Using the circle method, we prove that every sufficiently large positive integer is a sum of two primes, $u$ Fibonacci numbers and $5-u$ Lucas numbers for each $u\in\{1,2,3,4\}$. All recurrence indices are positive, and terms may be repeated.
+- **Orbital Integrals on Unitary Groups and Zeta Values** — L. Cai, Xuan Cui (2026), arXiv:2611.29994; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We generalize Yun's interpolation formula for orbital integrals on $\mathrm{GL}_n$ in terms of Dedekind zeta functions to stable orbital integrals on unitary groups. Our approach combines Xiao's germ expansion of orbital integrals and the Jacquet-Rallis fundamental lemma.
+- **CM fibers of Shimura parametrizations and thirteen proofs of the class number one theorem** — Jing-Xuan Geng (2026), arXiv:2610.16953; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We determine thirteen entirely CM identity fibers of Shimura parametrizations attached to elliptic curves of rank two and conductor below $2000$. Each yields a proof of the imaginary quadratic class number one theorem. The argument combines the Gross--Zagier formula with the Ribet--Takahashi degree comparison to show that the fiber is completely explained by known CM points.
+- **A hook and content pair bijection** — Seamus Albion Ferlinc, Michał Szwej (2026), arXiv:2611.36209; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - Inspired by an isomorphism of $\mathrm{SL}_2(\mathbb{C})$-plethysms due to King, we give two proofs of a new hook and content pair multiset identity. Our first proof is by an explicit bijection and the second is based on the complementation symmetry for Macdonald polynomials. Along the way we give new interpretations of a bijection for hook pairs due to Bessenrodt and Krattenthaler's ``master bije…
+- **The average number of representations of an integer as a sum of three or more primes, over multiples of a fixed integer** — Alessandra Migliaccio, A. Zaccagnini (2026), arXiv:2610.08285; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We extend a result by Ikeda and Suriajaya (2025) to the average number of representations of an integer as a sum of an arbitrary number $j\ge 3$ of primes. We show that the corresponding asymptotic formula holds in the general case. In the proof we use new ingredients like averages for the singular series of the generalized Goldbach problem.
+- **Three-dimensional noncommutative Fano minifolds** — K. Loginov, Dmitri Orlov (2026), arXiv:2610.31250; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We give a construction of the previously announced family of three-dimensional noncommutative Fano minifolds of Euler degree $72$. We prove that their defining $\mathbb{Z}$-algebras are Koszul and Artin--Schelter regular, and compute the Hilbert series of their section algebras.
+- **A determinant formula for multiple harmonic sums and their linear independence** — Minoru Hirose, Hideki Murahara, Shingo Saito (2026), arXiv:2610.27767; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We explicitly evaluate a family of determinants whose entries are multiple harmonic sums. As a consequence, we prove that certain finite sequences of multiple harmonic sums are linearly independent. This result strengthens the previously known linear independence of the corresponding infinite sequences and stands in contrast to the abundance of linear relations among multiple zeta values.
+- **Arithmetic Siegel--Weil formula on the product of modular curves** — Ryan C. Chen, Bai-Qing Zhu (2026), arXiv:2610.20575; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We prove the full generating series arithmetic Siegel--Weil formula on the product of two modular curves, with arbitrarily singular coefficients. This is the case $\operatorname{GSpin}(2,2)$ in Kudla's program.
+- **Non-vanishing mod $p$ of derived Hecke algebras of multiplicative groups over number fields, II** — Jaesung Kwon (2026), arXiv:2610.21278; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We investigate the derived Hecke action on the cohomology of an arithmetic manifold associated to the multiplicative group over a number field. Under mild assumptions, we prove that the derived Hecke action is non-vanishing modulo $p$ in every degree. Moreover, the total cohomology ring with $\mathbb F_p$-coefficients is a free graded module of rank one over the derived Hecke algebra, generated in…
+- **Homomorphisms between Weyl modules for $\mathrm{GL}_3$ in characteristic $2$** — M. Maliakas, Dimitra-Dionysia Stergiopoulou (2026), arXiv:2611.19514; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We classify the homomorphism spaces between Weyl modules for the general linear group $\mathrm{GL}_3$ over an algebraically closed field of characteristic $2$. We prove that these spaces have dimension at most one and give an explicit recursive procedure that determines when they are nonzero and constructs generators in terms of semistandard tableaux. As a consequence, we determine the dimensions …
+- **Scopes arrangements and product formulas** — Huang Lin, Tao Qin (2026), arXiv:2611.06419; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We develop normalized abacus combinatorics for affine type \(C\). We also give explicit product formulas for the number of Scopes classes at every level and every positive depth in affine types \(A\) and \(C\).
+- **Counterexamples to a conjecture of Gao and Gu on weighted Catalan numbers** — Ryota Inagaki, Dimana Pramatarova (2026), arXiv:2611.26953; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We construct infinitely many counterexamples to a conjecture of Gao and Gu on when the 2-adic valuations of weighted Catalan numbers equal those of Catalan numbers.
+- **Binomial-Faulhaber Sums.** — Kantaphon Kuhapatanakul, Jiratheep Srichunpothikhun, Ponthiwat Waithayawan (2026), https://www.semanticscholar.org/paper/4de08ab9afff699418b294a3a8683e2bab19f905; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - Faulhaber's formula is the sum of the k-th powers of the first n positive integers. We provide formulas of sum-to-product of the binomial coefficients and Faulhaber's formula for k=1,2,3.
+- **A relative Schinzel-Zassenhaus bound for the polynomial $T^2 - 1$** — Alessio Cangini (2026), arXiv:2610.28782; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - For $f(T) = T^2 - 1$, we establish a lower bound for the relative dynamical house of wandering algebraic integers. This bound depends on the degree over the maximal abelian extension of the rationals. Our proof follows Dimitrov's approach to the Schinzel-Zassenhaus Conjecture and its generalization by Habegger-Schmidt.
+- **Remarks on the monodromy conjecture for symmetric determinantal hypersurfaces** — Renjie Lyu, Xi-Ping Zhang (2026), arXiv:2610.18395; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We compute the local and global Denef--Loeser topological zeta functions of the determinant on the space of symmetric matrices. It verifies the strong monodromy conjecture of the symmetric determinant function. The computation relates to the geometry of complete quadrics and wonderful embeddings.
+- **Real stable multivariate Delannoy polynomials and their Rayleigh differences** — Xi Chen, Rui-Qi Mao (2026), arXiv:2611.27395; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - The univariate Delannoy polynomials are known to have only real zeros. We construct a real stable multivariate refinement of these polynomials using weighted lattice paths and give both algebraic and combinatorial proofs of stability. More strongly, we show that every Rayleigh difference of the multivariate Delannoy polynomials is a perfect square and give an explicit factorization.
+- **Shifted convolutions of divisor functions** — M. N. Walsh (2026), arXiv:2610.40439; score 2, cited by 1
+  - via: rec: S1 real quadratic, sigma
+  - We establish the leading asymptotic for the shifted correlations of divisor functions.
+- **S-squareful values of binary quadratic forms** — Sarah Sophie Pohl (2026), arXiv:2610.20316; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - Shute showed that the leading constant in the asymptotic formula for squareful values of the form $ax^2+by^2$ does not match with the conjecture established by Pieropan, Smeets, Tanimoto and V\'arilly-Alvarado. In this paper, $S$-squareful values of this form are considered for $S$ the set of primes that divide $a$ and $b$. We prove an asymptotic formula for these numbers and show that the leading…
+- **Simple algebraic groups with good reduction, the genus problem, and unramified cohomology** — I. Rapinchuk (2026), arXiv:2611.11631; score 2, cited by 1
+  - via: rec: S1 real quadratic, sigma
+  - We obtain a number of new results on the arithmetic of linear algebraic groups over higher-dimensional fields. In particular, we resolve some key open questions over 2-dimensional global fields, such as the finiteness of the genus of spinor groups of quadratic forms of dimension $\geq 10$. We also extend various finiteness results to new classes of fields, including function fields of $p$-adic sur…
+- **Ramanujan Conjecture and Riemann Hypothesis for the unitary groups over function fields** — Luis Lomelí (2026), arXiv:2610.23985; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We establish generic local and global Langlands functoriality, namely stable base change, for the unitary groups in characteristic $p$. Main applications are the Ramanujan Conjecture and the Riemann Hypothesis for extended Langlands-Shahidi $L$-functions of the unitary groups over function fields.
+- **Hecke Relations from Self-Duality** — J. Kaidi (2026), arXiv:2611.05002; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - Hecke operators can be used to relate characters of rational conformal field theories with different central charges, but it has remained a mystery how to interpret these relations physically. We offer a simple explanation in terms of self-duality under asymmetric orbifolds. Self-dual orbifolds also give more general identities beyond the familiar Harvey-Wu construction, which we illustrate throug…
+- **Integers with many divisors in a dyadic interval** — Kevin Ford, M. Gabdullin, Kyle Pratt (2026), arXiv:2611.15534; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We find the correct order of magnitude for the number of $n\leq x$ having at least $r$ divisors in the interval $(y,2y]$, uniformly in a wide range of the parameters $x,y,r$.
+- **Non-dyadic Laver algebras** — Juan P. Aguilera, Martina Iannella (2026), arXiv:2610.06106; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We study finite Laver algebras, the generalizations of Laver tables on sets of cardinality not of the form $2^n$. We characterize the conditions under which projections and embeddings between Laver algebras exist and show that there are $2^{\aleph_0}$ pairwise non-isomorphic direct limits of finite Laver algebras.
+- **Macdonald intersections and the $N!/k$ conjecture** — Peter L. Guo, Ming-Yang Kang, Chang-Jian Su, Rui Xiong (2026), arXiv:2611.09638; score 2, cited by 1
+  - via: rec: S1 real quadratic, sigma
+  - We prove the Frobenius characteristic formula for the intersection of Garsia--Haiman modules predicted in the Science Fiction of Bergeron and Garsia. As a consequence, we resolve the $N!/k$ conjecture. The proof uses the geometry of the Hilbert scheme of points in the plane developed by Haiman.
+- **On Certain Relations among the Parts of the 11-Dissection of Ramanujan’s Theta Functions** — Vasuki Kaliyur Ranganna, Darshan Acchuthadas, Darshan Doddamadaiah (2026), https://www.semanticscholar.org/paper/4fa766bdc4a11a9ca2f5ce18ecf658d06710492e; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - In this article, we aim to establish certain relations among the parts of the 11-dissection of Ramanujan’s theta functions. This work is motivated by the works of B. C. Berndt, R. J. Evans, Z. G. Liu, Z. Cao, and M. Somos.
+- **Variation of Shafarevich-Tate groups in Hida families** — Enrico Da Ronche, M. Longo, S. Vigni, Francesco Zerman (2026), arXiv:2610.22226; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - Let $\mathbf{f}$ be a Hida family of cusp forms over a standard (power series) Iwasawa algebra. We determine the pseudo-isomorphism class of the big Shafarevich-Tate group attached to $\mathbf{f}$ over a suitable imaginary quadratic field by describing all its higher Fitting ideals; this description is given in terms of the universal Kolyvagin system of Howard's big Heegner points. As a second con…
+- **Brauer groups of generalised Markoff surfaces** — Zhe-Shuai Tian, Da-Sheng Wei (2026), arXiv:2611.07454; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - Let $k$ be a field of characteristic zero with $a,b,c\in k^\times$ and let $m\in k\setminus\{0,4abc\}$. We compute the Brauer group of the generalised Markoff surface $ax^2+by^2+cz^2-xyz=m$. We also construct several counterexamples to the integral Hasse principle, which are explained by the Brauer--Manin obstruction.
+- **Characterizations of Toeplitz operators on the annulus** — Sayan Adhikari, Susmita Das, Shubham P. Jain, Jaydeb Sarkar (2026), arXiv:2610.40118; score 2, cited by 2
+  - via: rec: S1 real quadratic, sigma
+  - We establish algebraic characterizations of Toeplitz operators on the Hardy space on the annulus. As an application, we characterize compact perturbations of Toeplitz operators and prove a zero-product result.
+- **On the proof of the Kozma-Nitzan conjecture** — Jean-Baptiste Gouéré (2026), arXiv:2610.30063; score 2, cited by 4
+  - via: rec: S1 real quadratic, sigma
+  - In this short note, we give an exposition of the recent proof of the Kozma-Nitzan conjecture provided by OpenAI.
+- **Betti numbers of powers of Ferrers ideals and edge ideals of threshold graphs** — Do Trong Hoang, T. Vũ (2026), arXiv:2611.19071; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We provide explicit formulas for the Betti numbers of all powers of Ferrers ideals and edge ideals of threshold graphs.
+- **k-Almost consecutive partitions and quantum Jacobi forms** — Amanda Folsom, John Joire, Torin Steciuk, Alexandre van Lidth (2026), https://www.semanticscholar.org/paper/e6b61a0e385730e7eace82c30c7e5ff75374f978; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **From Golomb to Schinzel** — Huan Xiao (2025), https://www.semanticscholar.org/paper/03e29501ad3fd90b3f7b5a86f07e2e2132661313; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - The Schinzel hypothesis is a conjecture on prime values in polynomials. We prove it by Golomb's method.
+- **Restricted divisor functions and half Appell sums in higher-level** — Meng-Juan Tian, Nian-Hong Zhou (2025), arXiv:2509.06032; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We examine the value distributions of coefficients in certain q-series related to half Appell sums in higher-level and the first moment of the Garvan’s k-rank of partitions. We prove that these coefficients equal certain restricted divisor functions and can take any nonnegative integer value infinitely many times. As applications, we confirm a conjecture of Xiong on the coefficients of a half Lerc…
+- **Lambert series and double Lambert series** — T. Amdeberhan, G. Andrews, Cristina M. Ballantine (2025), arXiv:2506.18712; score 2, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We consider relationships between classical Lambert series, multiple Lambert series and classical $q$-series of the Rogers-Ramanujan type. We conclude with a contemplation on the Andrews-Dixit-Schultz-Yee conjecture.
+- **Bailey pairs and quantum q-series identities. I. The classical identities** — Jehanne Dousse, Jeremy Lovejoy (2025), arXiv:2509.21230; score 2, cited by 1; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+  - We use Bailey pairs to prove q-series identities at roots of unity due to Cohen and Bryson–Ono–Pitman–Rhoades. The proofs use Bailey pairs with quadratic forms developed in the study of mock theta functions. In addition to the standard Bailey lemma, we require some changes-of-base established by Bressoud–Ismail–Stanton. We then embed the identities in infinite families using the Bailey chain.
+- **Quantum Modular Forms and Resurgence** — Eleanor McSpirit, Larry Rolen (2025), arXiv:2505.00799; score 2, cited by 3
+  - via: cites: q-Identities for Maass waveforms
+  - In 2010, Zagier described a new phenomenon which he called quantum modularity. This connected various examples coming from disparate fields which exhibit near-modular behavior. In the fifteen years since, Zagier's philosophy has informed new developments in areas such as knot theory, 3-dimensional topology, combinatorics, and physics. More recently, the concept of holomorphic quantum modularity ha…
+- **Hypergeometric series, lemniscate functions, q-extensions and Jacobi elliptic functions** — M. Cantarini (2024), https://www.semanticscholar.org/paper/de4cc977555bf30cf0e994bd283b530a484ef957; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - In this paper, we provide a solution to an open problem posed by Campbell and Chu [12] concerning the explicit evaluation of a constant known as the 'lemniscate-like constant.' We demonstrate that by utilizing tools related to the primary Jacobi elliptic functions, we can derive a closed-form expression in terms of q-generalizations of Zeta and Polylogarithm functions and well-known mathematical c…
+- **100 Years of mock theta functions** — G. Andrews (2024), https://www.semanticscholar.org/paper/11e31c7be12ac45d3ca9da3f3b620d728e383a0c; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **Overpartitions with Separated Overlined Parts and Non-overlined Parts** — Y.-H. Chen, T. Y. He, Y. Hu, Y.-X. Xie (2024), arXiv:2412.16941; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+  - Recently, Andrews considered the partitions with parts separated by parity, in which parts of a given parity are all smaller than those of the other parity. Inspired from the partitions with parts separated by parity, we investigate the overpartitions with separated overlined parts and non-overlined parts, in which the sizes of overlined parts (resp. non-overlined parts) are greater than or equal …
+- **On a problem on restricted k-colored partitions, II** — Wu-Xia Ma, Yong-Gao Chen (2024), https://www.semanticscholar.org/paper/6eb181c41ef0020d40f616b29232f9371b923101; score 2, cited by 1
+  - via: cites: Overpartitions and real quadratic fields
+- **On the Constant Terms of Certain Laurent Series** — Barry Brent (2023), https://www.semanticscholar.org/paper/eeb52cbcc3ca15fb40f0b358f6968264a8fb12c6; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S1 real quadratic, sigma
+  - We study the divisibility properties of the constant terms of certain meromorphic modular forms for Hecke groups and relate those properties to several O.E.I.S. sequences and several other sequences, the members of which appear in congruences of Ramanujan. At the end of the article, we construct from elementary arithmetic functions some meromorphic but not necessarily modular functions and study t…
+- **Extended Prudnikov generating function involving Euler's polynomial** — Robert C. Reynolds (2023), https://www.semanticscholar.org/paper/4a8808b64818e4b31f1b8e2d73c512d54d14961a; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - This research paper utilizes a technique called contour integral method to obtain and assess the infinite series of the Euler polynomial using the Hurwitz Zeta function. The paper provides equations for various types of infinite series of the Euler polynomial using the Riemann Zeta function and important mathematical constants, such as Catalan's constant.
+- **Several Tur\’{an}-type inequalities for the hypergeometric superhyperbolic functions** — Lu-Lu Geng, Xiao-Jun Yang (2022), https://www.semanticscholar.org/paper/46a6aacd9d9b68a8284562ce5093fd1788adeb49; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+- **Hook length and symplectic content in partitions** — T. Amdeberhan, G. Andrews, Cristina M. Ballantine (2022), arXiv:2205.07322; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - The dimension of an irreducible representation of $GL(n,\mathbb{C})$, $Sp(2n)$, or $SO(n)$ is given by the respective hook-length and content formulas for the corresponding partition. The first author, inspired by the Nekrasov-Okounkov formula, conjectured combinatorial interpretations of analogous expressions involving hook-lengths and symplectic/orthogonal contents. We prove special cases of the…
+- **Number of partitions of n with a given parity of the smallest part** — Damanvir Singh Binner (2022), arXiv:2204.07218; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We obtain a combinatorial proof of a surprising weighted partition equality of Berkovich and Uncu. Our proof naturally leads to a formula for the number of partitions of n with a given parity of the smallest part, in terms of S ( i ), the number of partitions of i into distinct parts with even rank minus the number with odd rank, for which there is an almost closed formula by Andrews, Dyson and Hi…
+- **Minimal excludant over partitions into distinct parts** — Prabhsimar Kaur, Subhash Chand Bhoria, Pramod Eyyunni, B. Maji (2021), arXiv:2105.13875; score 2, cited by 18; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - . The average size of the “smallest gap” of a partition was studied by Grabner and Knopfmacher in 2006. Recently, Andrews and Newman, motivated by the work of Fraenkel and Peled, studied the concept of the “smallest gap” under the name “minimal excludant” of a partition and rediscovered a result of Grabner and Knopfmacher. In the present paper, we study the sum of the minimal excludants over parti…
+- **On weighted overpartitions related to some q-series in Ramanujan’s lost notebook** — Byungchan Kim, Eunmi Kim, Jeremy Lovejoy (2021), https://www.semanticscholar.org/paper/cb32a288837033a40e5eb7d41b83aa4e7c7761c1; score 2, cited by 9; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Motivated by certain [Formula: see text]-series of Ramanujan, we examine two overpartition difference functions. We give both combinatorial and asymptotic formulas for the differences and show that they are always positive. We also briefly discuss similar differences for some other types of partitions. Our main tools are elementary [Formula: see text]-series transformations and Ingham’s Tauberian …
+- **Distinct partitions and overpartitions** — M. Merca (2021), https://www.semanticscholar.org/paper/f3f73523cec0fdf612a63916277ce5a23b482c36; score 2, cited by 4
+  - via: cites: Overpartitions and real quadratic fields
+  - In 1963, Peter Hagis, Jr. provided a Hardy-Ramanujan-Rademacher-type convergent series that can be used to compute an isolated value of the partition function $Q(n)$ which counts partitions of $n$ into distinct parts. Computing $Q(n)$ by this method requires arithmetic with very high-precision approximate real numbers and it is complicated. In this paper, we investigate new connections between par…
+- **OVERPARTITIONS RELATED TO THE MOCK THETA FUNCTION** — Bernard L. S. Lin (2020), https://www.semanticscholar.org/paper/ee916cb454c31862437ef52fea675b9fbe94921e; score 2, cited by 3
+  - via: cites: Overpartitions and real quadratic fields
+  - <jats:p>Recently, Brietzke, Silva and Sellers [‘Congruences related to an eighth order mock theta function of Gordon and McIntosh’, <jats:italic>J. Math. Anal. Appl.</jats:italic><jats:bold>479</jats:bold> (2019), 62–89] studied the number <jats:inline-formula><jats:alternatives><jats:inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="png" mimetype="image" xlink:href="S0004972…
+- **On a nonlinear relation for computing the overpartition function** — M. Merca (2020), arXiv:2009.06597; score 2, cited by 4
+  - via: cites: Overpartitions and real quadratic fields
+  - Abstract In 1939, H. S. Zuckerman provided a Hardy-Ramanujan-Rademacher-type convergent series that can be used to compute an isolated value of the overpartition function p(n). Computing p(n) by this method requires arithmetic with very high-precision approximate real numbers and it is complicated. In this paper, we provide a formula to compute the values of p(n) that requires only the values of p…
+- **Asymptotics and statistics on Fishburn matrices and their generalizations** — Hsien-Kuei Hwang, E. Y. Jin (2019), arXiv:1911.06690; score 2, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - A direct saddle-point analysis (without relying on any modular forms, identities or functional equations) is developed to establish the asymptotics of Fishburn matrices and a large number of other variants with a similar sum of-finite-product form for their (formal) general functions. In addition to solving some conjectures, the application of our saddle-point approach to the distributional aspect…
+- **Some Elementary Partition Inequalities and Their Implications** — A. Berkovich, A. Uncu (2019), https://www.semanticscholar.org/paper/386e39ef0834d97037904d58d6562357b167ed11; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We prove various inequalities between the number of partitions with the bound on the largest part and some restrictions on occurrences of parts. We explore many interesting consequences of these partition inequalities. In particular, we show that for L≥1\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage…
+- **Vanishing of the coefficients of a half Lerch sum** — Shi-Chao Chen (2019), https://www.semanticscholar.org/paper/cc52d40cc332bbb2016e7fb3e0dc17fda4799b96; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We consider the vanishing problem on a [Formula: see text]-series related to Lerch sum and the first moment of crank partitions and overpartitions. We prove that almost all of the coefficients of this series vanish. We also bound the small values of the coefficients, which improve recent work of Xiong.
+- **Almost partition identities** — G. Andrews, Cristina M. Ballantine (2019), https://www.semanticscholar.org/paper/42c0e0de52f1738e5f35af2ba11058dcab70efb6; score 2, cited by 15; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Significance In the past, what we call “almost partition identities” were immediate corollaries of classical theta series identities, such as Jacobi’s triple product. Consequently, they were always of this form: “The number of partitions of n from a certain class with a given partition statistic even” equals “the number of partitions of n from the same class with the given partitions statistic odd…
+- **The colored Jones polynomial and Kontsevich-Zagier series for double twist knots, II** — Jeremy Lovejoy, Robert Osburn (2019), arXiv:1903.05060; score 2, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+  - Let $K_{(m,p)}$ denote the family of double twist knots where $2m-1$ and $2p$ are non-zero integers denoting the number of half-twists in each region. Using a result of Takata, we prove a formula for the colored Jones polynomial of $K_{(-m,-p)}$ and $K_{(-m,p)}$. The latter case leads to new families of $q$-hypergeometric series generalizing the Kontsevich-Zagier series. We also use Bailey pairs a…
+- **C O ] 1 5 M ay 2 01 9 Partitions and the maximal excludant** — Shane Chern (2019), https://www.semanticscholar.org/paper/af5fad49126ff84c62a91368e8572be8c4d381b3; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **Some Hecke-Rogers type identities** — Liu-Quan Wang, A. Yee (2019), https://www.semanticscholar.org/paper/bac682656b270c9ca379610b15f4803b3d030170; score 2, cited by 14
+  - via: cites: Overpartitions and real quadratic fields
+  - Abstract Recently, a new partition function associated with Ramanujan's third order mock theta function ω ( q ) was discovered, and subsequently its overpartition analogue was introduced. In this paper, we prove an intriguing identity arising from the study of that analogue, which involves a double series of Hecke-Rogers type. In addition, two further identities will be given. Our proofs heavily r…
+- **Jacobi’s Four and Eight Squares Theorems and Partitions into Distinct Parts** — Cristina M. Ballantine, M. Merca (2019), https://www.semanticscholar.org/paper/1bbeb364aa8d4faed51c7fee77a8e8163f9813ae; score 2, cited by 1
+  - via: cites: Overpartitions and real quadratic fields
+- **Jacobi’s Four and Eight Squares Theorems and Partitions into Distinct Parts** — Cristina M. Ballantine, M. Merca (2019), https://www.semanticscholar.org/paper/fa5e450207bf7893520b87f41860d2e6812181b1; score 2, cited by 0
+  - via: cites: Overpartitions and real quadratic fields
+- **Partition implications of a three-parameter q-series identity** — Atul Dixit, B. Maji (2018), arXiv:1806.04424; score 2, cited by 13; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - A generalization of a beautiful q-series identity found in the unorganized portion of Ramanujan’s second and third notebooks is obtained. As a consequence, we derive a three-parameter identity which is a rich source of partition-theoretic information. In particular, we use this identity to obtain a generalization of a recent result of Andrews et al., which itself generalizes the famous result of F…
+- **Weighted Partition Identities and Divisor Sums** — F. Garvan (2018), https://www.semanticscholar.org/paper/643d863d83070eaf433f82ebac044d46c4eff9ba; score 2, cited by 11
+  - via: cites: Overpartitions and real quadratic fields
+- **Partitions Related to Positive Definite Binary Quadratic Forms** — A. Patkowski (2018), arXiv:1802.03073; score 2, cited by 1
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO
+  - The purpose of this paper is to present a collection of interesting generating functions for partitions which have connections to positive definite binary quadratic forms. In establishing our results we obtain some new Bailey pairs.
+- **Some Elementary Partition Inequalities and Their Implications** — A. Berkovich, A. Uncu (2017), arXiv:1708.01957; score 2, cited by 37; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We prove various inequalities between the number of partitions with the bound on the largest part and some restrictions on occurrences of parts. We explore many interesting consequences of these partition inequalities. In particular, we show that for $$L\ge 1$$L≥1, the number of partitions with $$l-s \le L$$l-s≤L and $$s=1$$s=1 is greater than the number of partitions with $$l-s\le L$$l-s≤L and $$…
+- **Perspectives on mock modular forms** — Amanda Folsom (2017), https://www.semanticscholar.org/paper/db3619feb093f0be72f41b2310bdf691429d549a; score 2, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **The colored Jones polynomial and Kontsevich–Zagier series for double twist knots** — Jeremy Lovejoy, Robert Osburn (2017), arXiv:1710.04865; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+  - Using a result of Takata, we prove a formula for the colored Jones polynomial of the double twist knots [Formula: see text] and [Formula: see text] where [Formula: see text] and [Formula: see text] are positive integers. In the [Formula: see text] case, this leads to new families of [Formula: see text]-hypergeometric series generalizing the Kontsevich–Zagier series. Comparing with the cyclotomic e…
+- **Quantum modular forms and Hecke operators** — Seewoo Lee (2017), arXiv:1706.05824; score 2, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+  - It is known that there are one-to-one correspondences among the space of cusp forms, the space of homogeneous period polynomials and the space of Dedekind symbols with polynomial reciprocity laws. We add one more space, the space of quantum modular forms with polynomial period functions, to extend results from Fukuhara. Also, we consider Hecke operators on the space of quantum modular forms and co…
+- **“Strange” combinatorial quantum modular forms** — Amanda Folsom, Caleb Ki, Yen Nhi Truong Vu, Bo-Wen Yang (2017), https://www.semanticscholar.org/paper/1989fddcb6c6687fa136ecd4602af0448f31951c; score 2, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **From a Rogers’s identity to overpartitions** — M. Merca (2017), https://www.semanticscholar.org/paper/6f5aed0f3fab32d4be9dc99ac68acc9578edf4e6; score 2, cited by 11
+  - via: cites: Overpartitions and real quadratic fields
+- **New relations for the number of partitions with distinct even parts** — M. Merca (2017), https://www.semanticscholar.org/paper/32afe70eaf8cfd30d287eadc4484d91227991742; score 2, cited by 28
+  - via: cites: Overpartitions and real quadratic fields
+- **Overpartitions and ternary quadratic forms** — Xin-Hua Xiong (2017), https://www.semanticscholar.org/paper/2464575ae3fba52f2ab04a7dbee3c6a9e1b03dd0; score 2, cited by 8
+  - via: cites: Overpartitions and real quadratic fields
+- **Mock theta functions in terms of q-hypergeometric double sums** — Zhi-Zheng Zhang, Xiao-Qian Li (2017), https://www.semanticscholar.org/paper/f71cc25032260675e50cde005ebde929250630a1; score 2, cited by 4
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO
+  - The main purpose of this paper is to present five mock theta functions by using the Bailey pair. Identities are established between the double sums and classical mock theta functions.
+- **SOME VARIATIONS OF JANOWSKI TYPE FUNCTIONS ASSOCIATED WITH M-SYMMETRIC POINTS** — K. Noor, N. Khan (2016), https://www.semanticscholar.org/paper/3060d5d03e42b2827984437eb0434e17c242e664; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - In the present paper, we introduce a new subclass S m s (b, γ, A, B), of starlike functions with respect to m-symmetric points. Some basic properties, Integral representations, first Hankel determinant and convolution properties for the functions belonging to this class are investigated.
+- **From a Rogers’s identity to overpartitions** — M. Merca (2016), https://www.semanticscholar.org/paper/8afb9efa13647ef72234ced7d04c4c02392cabe8; score 2, cited by 0
+  - via: cites: Overpartitions and real quadratic fields
+- **Overpartition function modulo 16 and some binary quadratic forms** — Xin-Hua Xiong (2016), https://www.semanticscholar.org/paper/2efe596ffad71cbd8da0c92538981d81b81351a5; score 2, cited by 8
+  - via: cites: Overpartitions and real quadratic fields
+- **Overpartitions and ternary quadratic forms** — Xin-Hua Xiong (2016), https://www.semanticscholar.org/paper/b52cb5f541b0dfa667cc0bb04d68366d36987b0b; score 2, cited by 0
+  - via: cites: Overpartitions and real quadratic fields
+- **More on some Mock theta double sums** — A. Patkowski (2016), arXiv:1611.09429; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO
+  - We offer some further applications of some Bailey pairs related to some mock theta functions which were established in a recent study. We discuss and offer some double-sum $q$-series, with new relationships among mock theta functions. We also offer a new relationship between the Bailey pair of Bringmann and Kane with that of Andrews.
+- **Partitions associated with the Ramanujan/Watson mock theta functions ω(q), ν(q)and ϕ(q)** — G. Andrews, Atul Dixit, A. Yee (2015), https://www.semanticscholar.org/paper/a82a705b0c49c7bf2f4b171a8cdb289c1a2fc7fd; score 2, cited by 87; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - The generating function of partitions with repeated (resp. distinct) parts such that each odd part is less than twice the smallest part is shown to be the third order mock theta function ω(q) (resp. ν(−q)). Similar results for partitions with the corresponding restriction on each even part are also obtained, one of which involves the third order mock theta function ϕ(q). Congruences for the smalle…
+- **F_ζ-geometry, Tate motives, and the Habiro ring** — C. Lo, M. Marcolli (2015), https://www.semanticscholar.org/paper/60a06869dd1e5c3f2f806ef32ba98d2237bebb67; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Congruence properties of some partition functions** — M. Tamba (2015), https://www.semanticscholar.org/paper/832fc9b9a98d69ea05f66a3973250a646df2bf26; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **A new look on the generating function for the number of divisors** — M. Merca (2015), https://www.semanticscholar.org/paper/c5260355a909a646d94aa9b4b36416919129a6ca; score 2, cited by 23
+  - via: cites: Overpartitions and real quadratic fields
+- **Note on a Partition Function Which Assumes All Integral Values** — M. Tamba (2014), https://www.semanticscholar.org/paper/c7adb0f612cd9ec8f1ba6fab120f7f87535024ad; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Almost a Century of Answering the Question: What Is a Mock Theta Function?** — W. Duke (2014), https://www.semanticscholar.org/paper/65e83f5b660c7196383a8ed8cedb9b80969fc2a3; score 2, cited by 22; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **On the number of overpartitions into odd parts** — Shi-Chao Chen (2014), https://www.semanticscholar.org/paper/c19d4e7f4ef67c22377c255c75a5a59a23adc105; score 2, cited by 22
+  - via: cites: Overpartitions and real quadratic fields
+- **Ramanujan-type congruences for overpartitions modulo 16** — William Y. C. Chen, Qing-Hu Hou, L. H. Sun, Li Zhang (2014), arXiv:1408.1597; score 2, cited by 42
+  - via: cites: Overpartitions and real quadratic fields
+  - Let p¯(n)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\bar{p}(n)$$\end{document} denote the number of overpartitions of n\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} …
+- **A note on the $l$-fold Bailey Lemma and Mixed Mock Modular forms** — A. Patkowski (2014), arXiv:1406.3394; score 2, cited by 1
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO
+  - In this paper we present a method for constructing multiple-sum $q$-series for what is known as Mixed Mock Modular forms.
+- **F-zeta geometry, Tate motives, and the Habiro ring** — C. Lo, M. Marcolli (2013), arXiv:1310.2261; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper we propose different notions of F_zeta-geometry, for zeta a root of unity, generalizing notions of F_1-geometry (geometry over the "field with one element") based on the behavior of the counting functions of points over finite fields, the Grothendieck class, and the notion of torification. We relate F_zeta-geometry to formal roots of Tate motives, and to functions in the Habiro ring,…
+- **Variants of classical q-hypergeometric identities and partition implications** — K. Alladi (2013), https://www.semanticscholar.org/paper/0a3b9d1bee1819c705d7adc38deedd5e2f610269; score 2, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **SELF-CONJUGATE VECTOR PARTITIONS AND THE PARITY OF THE SPT-FUNCTION** — G. Andrews, F. Garvan, Jie Liang (2013), https://www.semanticscholar.org/paper/e6e214e0ee45cf86411d9d047b82d215fbc7f987; score 2, cited by 47; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **New Ramanujan-like congruences modulo powers of 2 and 3 for overpartitions** — Olivia X. M. Yao, Ernest X. W. Xia (2013), https://www.semanticscholar.org/paper/d062a2bb102097f051096a00f6e41b62541349a2; score 2, cited by 94
+  - via: cites: Overpartitions and real quadratic fields
+- **Variants of classical q-hypergeometric identities and partition implications** — K. Alladi (2012), https://www.semanticscholar.org/paper/7bc86e62347741fed03ae2cae66c8e5e2bf72434; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Combinatorial interpretations of congruences for the spt-function** — G. Andrews, F. Garvan, Jie Liang (2012), https://www.semanticscholar.org/paper/bcba13cf10e5ff794a1e211511e195c80516f04d; score 2, cited by 45; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Combinatorial interpretations of congruences for the spt-function** — G. Andrews, F. Garvan, Jie Liang (2012), https://www.semanticscholar.org/paper/71ce4394ac90c1cf012176e544ddac8b86539a01; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Ramanujan-type partial theta identities and conjugate Bailey pairs** — Jeremy Lovejoy (2012), https://www.semanticscholar.org/paper/df4f0a69fea9547ef56079a965f50a8c028da62c; score 2, cited by 47; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Ramanujan-type partial theta identities and conjugate Bailey pairs** — Jeremy Lovejoy (2012), https://www.semanticscholar.org/paper/f7bd39166dd237071f4211784977b2ee3a77254c; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **q-Orthogonal polynomials, Rogers-Ramanujan identities, and mock theta functions** — G. Andrews (2012), https://www.semanticscholar.org/paper/564f9120bfaa147816d70080d8d6e90edc8b8859; score 2, cited by 62; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **q-Orthogonal polynomials, Rogers-Ramanujan identities, and mock theta functions** — G. Andrews (2012), https://www.semanticscholar.org/paper/862ad90320fc73eb520ebba3d6836a3b2f9a50da; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **On the modularity of the unified WRT invariants of certain Seifert manifolds** — Kathrin Bringmann, K. Hikami, Jeremy Lovejoy (2011), https://www.semanticscholar.org/paper/90c433d206a4f1663d7647ef19bbfa3d359b0af2; score 2, cited by 28; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **ON CURIOUS GENERATING FUNCTIONS FOR VALUES OF L-FUNCTIONS** — A. Patkowski (2010), https://www.semanticscholar.org/paper/d8509b89fd299a3aaf3de1e34056d8a077ffd5e9; score 2, cited by 7; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **A Rademacher Type Formula for Partitions and Overpartitions** — A. Sills (2010), arXiv:1312.0696; score 2, cited by 20
+  - via: cites: Overpartitions and real quadratic fields
+  - A Rademacher-type convergent series formula which generalizes the Hardy-Ramanujan-Rademacher formula for the number of partitions of 𝑛 and the Zuckerman formula for the Fourier coefficients of 𝜗4(0∣𝜏)−1 is presented.
+- **50 Years of Bailey’s Lemma** — S. O. Warnaar (2009), arXiv:0910.2062; score 2, cited by 127; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Half a century ago, The Proceedings of the London Mathematical Society published W. N. Bailey’s influential paper Identities of the Rogers-Ramanujan type [16]. The main result therein, which was inspired by Rogers’ second proof of the Rogers-Ramanujan identities [49] (and also [48,28,15]), is what is now known as Bailey’s lemma. To celebrate the occasion of the lemma’s fiftiest birthday we present…
+- **ON THE UNIFIED WRT INVARIANTS OF TWO SEIFERT MANIFOLDS** — K. Hikami, Jeremy Lovejoy (2009), https://www.semanticscholar.org/paper/f4058ead9cec507d053f88a049efe916bf5f27f3; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Partitions With Distinct Evens** — G. Andrews (2009), https://www.semanticscholar.org/paper/e3ea8a122ff9a2e9f9173a17ec92858e6a0f3226; score 2, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **On Some Partition Functions Related to Some Mock Theta Functions** — A. Patkowski (2009), https://www.semanticscholar.org/paper/3f5b631ce52e11980f4c1fa38c45004ecde241c7; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Manifestations of the Parseval identity** — K. Chakraborty, S. Kanemitsu, Jinhon Li, Xiaohan-H. Wang (2009), https://www.semanticscholar.org/paper/aa62efc35579672e13447e52725b2f7c9e21dea1; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **Some Overpartition k-tuple Congruence Properties** — Robert G. Vary (2009), https://www.semanticscholar.org/paper/d496ceddbe561a5e77dd6ec1c99257bd713e9a0e; score 2, cited by 2
+  - via: cites: Overpartitions and real quadratic fields
+- **Some Arithmetic Properties of Overpartition k-Tuples** — Derrick M. Keister, James A. Sellers, Robert G. Vary (2009), https://www.semanticscholar.org/paper/67b782ef37f84d03170b5b2f3f7345d7d2765576; score 2, cited by 17
+  - via: cites: Overpartitions and real quadratic fields
+- **A new general conjugate Bailey pair** — Michael J. Rowell (2008), https://www.semanticscholar.org/paper/ab9ffeb0adb8ccfd58b1002537185bc1bf7236b5; score 2, cited by 15; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Your hit parade: The top ten most fascinating formulas in Ramanujan's lost notebook** — G. Andrews, B. Berndt (2008), https://www.semanticscholar.org/paper/d2603b7536d8d9a25ce3fe5e1251b36d908ef0e2; score 2, cited by 14; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Chapter 2 Partitions With Distinct Evens** — G. Andrews (2008), https://www.semanticscholar.org/paper/31b4d0d3ab52ae8afa83a94f393c9dd66bfcfe30; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **A FAMILY OF LACUNARY PARTITION FUNCTIONS** — A. Patkowski (2008), https://www.semanticscholar.org/paper/4f6f9e43e3e769748ed8d2393e9cd9da9aa58618; score 2, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Evaluation of Spannenintegrals of the product of zeta-functions** — S. Kanemitsu, Y. Tanigawa, Junhai Zhang (2008), https://www.semanticscholar.org/paper/afa15c6cfb46140d72295a6e750aa2f3e3d79df7; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+- **QUADRATIC TWISTS AND THE COEFFICIENTS OF WEAKLY HOLOMORPHIC MODULAR FORMS** — Stephanie Treneer (2008), https://www.semanticscholar.org/paper/46a79d2d94b539b633c9193557574cb6d366d6c9; score 2, cited by 19
+  - via: cites: Overpartitions and real quadratic fields
+- **The Bailey transform and conjugate Bailey pairs** — Michael J. Rowell (2007), https://www.semanticscholar.org/paper/e8d8f3a54fee013ea9df9426fb3c65834008d8d9; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **RANK DIFFERENCES FOR OVERPARTITIONS** — Jeremy Lovejoy, Robert Osburn (2007), arXiv:math/0703326; score 2, cited by 55
+  - via: cites: Overpartitions and real quadratic fields
+  - In 1954, Atkin and Swinnerton-Dyer proved Dyson's conjectures on the rank of a partition by establishing formulae for the generating functions for rank differences in arithmetic progressions. In this paper, we prove formulae for the generating functions for rank differences for overpartitions. These are in terms of modular functions and generalized Lambert series.
+- **Arithmetic Properties of Overpartitions into Odd Parts** — M. Hirschhorn, James A. Sellers (2006), https://www.semanticscholar.org/paper/72b0789568271752487b5892b7c004c6a9694304; score 2, cited by 59
+  - via: cites: Overpartitions and real quadratic fields
+- **A Local Limit Theorem in the Theory of Overpartitions** — S. Corteel, William M. Y. Goh, P. Hitczenko (2006), https://www.semanticscholar.org/paper/3254d7a6848e5f815823881727238fa1425f2dff; score 2, cited by 11
+  - via: cites: Overpartitions and real quadratic fields
+- **Weighted forms of Euler's theorem** — William Y. C. Chen, K. Q. Ji (2005), arXiv:math/0510121; score 2, cited by 17; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In answer to a question of Andrews about finding combinatorial proofs of two identities in Ramanujan's ''lost'' notebook, we obtain weighted forms of Euler's theorem on partitions with odd parts and distinct parts. This work is inspired by the insight of Andrews on the connection between Ramanujan's identities and Euler's theorem. Our combinatorial formulations of Ramanujan's identities rely on th…
+- **AN INFINITE FAMILY OF OVERPARTITION CONGRUENCES MODULO 12** — M. Hirschhorn, James A. Sellers (2005), https://www.semanticscholar.org/paper/dfa8457a9c5b8d0e06103f9a36c3473456ba80f3; score 2, cited by 54
+  - via: cites: Overpartitions and real quadratic fields
+- **Partition congruences by involutions** — C. Bessenrodt, I. Pak (2004), https://www.semanticscholar.org/paper/9446166a1e94b695cfc2f9350eb08f70d9ef71d1; score 2, cited by 25; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Characters and q-series in Q2** — Daniel Corson, David Favero, Kate Liesinger, Sarah Zubairy (2004), https://www.semanticscholar.org/paper/cea85a0bcf670b9e5261efbb524a7bc61e387f46; score 2, cited by 39; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Characters and q-series in Q ffiffiffi p** — Daniel Corson, David Favero, Kate Liesinger, Sarah Zubairy (2004), https://www.semanticscholar.org/paper/517dac333960fb42f3fed9c764c05d5cf8dab279; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Multiplicity and Number of Parts in Overpartitions** — S. Corteel, P. Hitczenko (2004), https://www.semanticscholar.org/paper/08394ec269e0dd8c7fb5d39346a1311572870d9c; score 2, cited by 21
+  - via: cites: Overpartitions and real quadratic fields
+- **A Bailey lattice** — Jeremy Lovejoy (2003), https://www.semanticscholar.org/paper/139d03d514c1e1ab5a8803884d6c766ac29ede5c; score 2, cited by 96; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **More lacunary partition functions** — Jeremy Lovejoy (2003), https://www.semanticscholar.org/paper/a3d99def0ea009163f9857ef99e0b65332a47ee4; score 2, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Conjugate Bailey pairs. From configuration sums and fractional-level string functions to Bailey's lemma** — A. Schilling, S. O. Warnaar (2002), https://www.semanticscholar.org/paper/39dbdf45be0fcf9d7900f023f12717a746771342; score 2, cited by 31; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Bailey’s Transform, Lemma, Chains and Tree** — G. Andrews (2001), https://www.semanticscholar.org/paper/b82ca3f09bcb488db6f442f52cd68174256fd25e; score 2, cited by 98; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Some Debts I Owe** — G. Andrews (2001), https://www.semanticscholar.org/paper/0f5d3f560043daff0bab52df953f7490d37bf9c8; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Conjugate Bailey pairs** — A. Schilling, S. O. Warnaar (1999), arXiv:math/9906092; score 2, cited by 22; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper it is shown that the one-dimensional configuration sums of the  solvable lattice models of Andrews, Baxter and Forrester and the string functions  associated with admissible representations of the affine Lie algebra A$_1^{(1)}$ as  introduced by Kac and Wakimoto can be exploited to yield a very general class of conjugate  Bailey pairs. Using the recently established fermionic or cons…
+- **FROM CONFIGURATION SUMS AND FRACTIONAL-LEVEL STRING FUNCTIONS TO** — A. Schilling, S. O. Warnaar (1999), https://www.semanticscholar.org/paper/dfd2318bf13cc168d6b1476cbd27a654685cf03a; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Balanced3ϕ2Summation Theorems forU(n) Basic Hypergeometric Series** — S. C. Milne (1997), https://www.semanticscholar.org/paper/8b4a9f8ce06f368f1a5624c96f89f2e7cef398b4; score 2, cited by 65; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Consequences of the Al and Cl Bailey transform and Bailey lemma** — S. C. Milne, G. M. Lilly (1995), https://www.semanticscholar.org/paper/dbca305970aa1b3f861f2a8502c069a05ff59ea5; score 2, cited by 72; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **TheCℓ Bailey transform and Bailey lemma** — Gleen M. Lilly, S. C. Milne (1993), https://www.semanticscholar.org/paper/1f331a8430f6395c3b884142ba635a5676e379d8; score 2, cited by 38; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Note on a partition function** — M. Tamba (1992), https://www.semanticscholar.org/paper/412147abf938b1990186d1c1263ddcb395c9539b; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Bailey chains and generalized lambert series: I. Four identities of Ramanujan** — G. Andrews (1992), https://www.semanticscholar.org/paper/a99f3c3f611b5d45a403db38f617e32559fe4e89; score 2, cited by 39; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **On a partition function which assumes all integral values** — M. Tamba (1992), https://www.semanticscholar.org/paper/52a29d9489de3943996d3c938aec469ee75c0277; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **The $\bal$\ and $\bcl$\ Bailey Transform and Lemma** — S. C. Milne, G. M. Lilly (1992), arXiv:math/9204236; score 2, cited by 27; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We announce a higher-dimensional generalization of the Bailey Transform, Bailey Lemma, and iterative ``Bailey chain'' concept in the setting of basic hypergeometric series very well-poised on unitary $A_{\ell}$ or symplectic $C_{\ell}$ groups. The classical case, corresponding to $A_1$ or equivalently $\roman U(2)$, contains an immense amount of the theory and application of one-variable basic hyp…
+- **THE At AND Q BAILEY TRANSFORM AND LEMMA** — S. C. Milne, G. M. Lilly (1992), https://www.semanticscholar.org/paper/7024d5526f6ed2485433c8162c7ad2daee2836eb; score 2, cited by 22; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **A kind of asymptotic expansion using partitions** — Institut fur Mathematik Freie Universitat Berlin Fachbereich Mathematik, Wen-Chang Chu (1991), https://www.semanticscholar.org/paper/0280e8003fb014604edd74ea74e35fda3db167d9; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - It is shown that a certain algebraic identity involving a summation over partitions can be utilized to obtain a class of asymptotic expansions for large parameters A number of special formulas related to some well-known number sequences and classical polynomials are presented as illustrative examples.
+- **Ramanujan and hypergeometric and basic hypergeometric series** — R. Askey (1990), https://www.semanticscholar.org/paper/4548d98ac989566041a23b606e21734aef1729b8; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **On the Proofs of the Rogers-Ramanujan Identities** — G. Andrews (1989), https://www.semanticscholar.org/paper/7e6a67977a7d3f6aacf56dc5e4cc866c81f69112; score 2, cited by 38; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Ramanujan—100 years old (fashioned) or 100 years new (fangled)?** — B. Berndt (1988), https://www.semanticscholar.org/paper/88f671ceed47d29c81a763f7ab16fb59fcb5b303; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **New companions to Gordon identities from commutative algebra** — Pooneh Afsharijoo, Jehanne Dousse, F. Jouhet, HusseinMourtada (None), https://www.semanticscholar.org/paper/3ffae8c3eb0d64c340c88bdafea7a48e00617c72; score 2, cited by 1
+  - via: rec: S1 real quadratic, sigma
+- **INTRODUCTION TO MODULAR AND AUTOMORPHIC FORMS** — Aaron Pollack (None), https://www.semanticscholar.org/paper/57a86e31bf25104c616da20c651732fdfc0bb963; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+- **SCHATUNOWSKY-TYPE THEOREMS FOR IMAGINARY QUADRATIC INTEGER RINGS OF CLASS NUMBER ONE** — Hirofumi Nakai, Kenjiro Sasaki (None), https://www.semanticscholar.org/paper/b74a4482f5bc7df6e36da4a4e731ae0ac6b221e6; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+- **UNIFIED CATALAN-TYPE POLYNOMIALS WITH MATRIX FORMULATIONS AND APPLICATIONS** — M. A. Pathan, T. Usman (None), https://www.semanticscholar.org/paper/1146e009f3f56315824b60af1216f5e531955e06; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+- **A NOTE ON GAUSS’S THEOREM ON THE PRIMITIVE ROOTS MODULO p ℓ** — V. P. Ramesh, S. Sivakumar (None), https://www.semanticscholar.org/paper/c4adf1e4c18daeb10078c3a4ed4e9ae6e0d4f0bc; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+- **Journal of Pure and Applied Algebra** — R. Kaufmann, B. Ward (None), https://www.semanticscholar.org/paper/a1396c5313384a6cdd311c0a2c34031cef741913; score 2, cited by 0
+  - via: rec: S1 real quadratic, sigma
+- **Coeﬃcient Estimates for a New Subclasses of m-fold Symmetric Bi-Univalent Functions** — Aqeel Ketab (None), https://www.semanticscholar.org/paper/9d12d3018f1088b3fee59f09ca439d9908f6740f; score 2, cited by 2
+  - via: rec: S1 real quadratic, sigma
+- **On Some Partitions Related to Q(** — A. Patkowski (None), https://www.semanticscholar.org/paper/bb5cf8d62f8abce06538a9dec94b7bec31191e9e; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **ANTIQUANTUM q -SERIES AND MOCK THETA FUNCTIONS** — Amanda Folsom, David Metacarpa (None), https://www.semanticscholar.org/paper/ca45b9d9a5381382e6f3076fcd0a211a7b7d97c4; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+
+## Already in docs/library.md
+
+- **Oscillating asymptotics and conjectures of Andrews** — Amanda Folsom, Joshua Males, Larry Rolen, Matthias Storzer (2023), arXiv:2305.16654; score 17, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In 1986, Andrews (Am Math Mon 93(9):708–711, 1986; Adv Math 61(2):156–164, 1986) studied the function σ(q)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\sigma (q)$$\end{document} from Ramanujan’s “Lost” Notebook, and…
+- **Precision Asymptotics for Partitions Featuring False-Indefinite Theta Functions** — Kathrin Bringmann, William Craig, Caner Nazaroglu (2024), arXiv:2409.17818; score 13, cited by 4; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: Quantum modular forms from real-quadratic double s; cites: q-Identities for Maass waveforms
+  - Andrews-Dyson-Hickerson, Cohen build a striking relation between q-hypergeometric series, real quadratic fields, and Maass forms. Thanks to the works of Lewis-Zagier and Zwegers we have a complete understanding on the part of these relations pertaining to Maass forms and false-indefinite theta functions. In particular, we can systematically distinguish and study the class of false-indefinite theta…
+- **Maass waveforms arising from sigma and related indefinite theta functions** — S. Zwegers (2010), arXiv:1002.1175; score 12, cited by 1; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper we consider an example of a Maass waveform which was constructed by Cohen from a function $\sigma$, studied by Andrews, Dyson and Hickerson, and it's companion $\sigma^*$. We put this example in a more general framework.
+- **Untrodden pathways in the study of partitions with parts separated by parity** — Nargish Punia, R. Kumar (2026), arXiv:2610.18319; score 11, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper, we study a partition function with parts separated by parity from a family of partition functions introduced by Andrews in 2019. We first show that its generating function admit representation in terms of mock modular forms of weight $3/2$. We then initiate a study of smallest-part partition function analogues of partitions with parts separated by parity, which, to the best of our k…
+- **Parity of parts and excludant statistics in partitions** — Gargi Mukherjee (2026), arXiv:2603.13915; score 10, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper, we study restricted excludant statistics depending on its parity in partitions where parts with same parity are distinct. Using $q$-series transformations, we show that generating functions of these partition statistics are related to the quantum modular forms $\s(q)$, its companion $\sigma^*(q)$ introduced by Ramanujan, and $v_2(q)$, a Nahm-type sum, introduced by Andrews. Utilizin…
+- **Renormalization and quantum modular forms, part II: Mock theta functions** — Ying-Kun Li, Hieu T. Ngo, Robert C. Rhoades (2013), arXiv:1311.3044; score 9, cited by 7
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: New identities involving sums of the tails related; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Sander Zwegers showed that Ramanujan's mock theta functions are $q$-hypergeometric series, whose $q$-expansion coefficients are half of the Fourier coefficients of a non-holomorphic modular form. George Andrews, Henri Cohen, Freeman Dyson, and Dean Hickerson found a pair of $q$-hypergeometric series each of which contains half of the Fourier coefficients of Maass waveform of eigenvalue $1/4$.  Thi…
+- **Renormalization and quantum modular forms, part I: Maass wave forms** — Ying-Kun Li, Hieu T. Ngo, Robert C. Rhoades (2013), arXiv:1311.3043; score 9, cited by 11
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: New identities involving sums of the tails related; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Sander Zwegers showed that Ramanujan's mock theta functions are $q$-hypergeometric series, whose $q$-expansion coefficients are half of the Fourier coefficients of a non-holomorphic modular form. George Andrews, Henri Cohen, Freeman Dyson, and Dean Hickerson found a pair of $q$-hypergeometric series each of which contains half of the Fourier coefficients of Maass waveform of eigenvalue $1/4$.  Thi…
+- **MAASS WAVEFORMS ARISING FROM σ AND RELATED INDEFINITE THETA FUNCTIONS** — S. Zwegers (2010), https://www.semanticscholar.org/paper/12ae0854223a8560c2bd15ebbe7976a4389903c0; score 9, cited by 1; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Bailey pairs and indefinite quadratic forms** — Jeremy Lovejoy (2014), https://www.semanticscholar.org/paper/e4de9def4661b9ce69e5cdfd7e96af307a45fb6e; score 7, cited by 18
+  - via: cites: MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FRO; cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms
+- **On some special families of $q$-hypergeometric Maass forms** — Kathrin Bringmann, Jeremy Lovejoy, Larry Rolen (2016), arXiv:1603.01783; score 6, cited by 16
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - Using special polynomials introduced by Hikami and the second author in their study of torus knots, we construct classes of $q$-hypergeometric series lying in the Habiro ring. These give rise to new families of quantum modular forms, and their Fourier coefficients encode distinguished Maass cusp forms. The cuspidality of these Maass waveforms is proven by making use of the Habiro ring representati…
+- **Bailey pairs and indefinite quadratic forms, II. False indefinite theta functions** — Jeremy Lovejoy (2022), https://www.semanticscholar.org/paper/90bc33ddbc7ffced0b019a1f1a31b379e5eb0ddc; score 5, cited by 5; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Mock theta functions and related combinatorics** — Cristina M. Ballantine, Hannah E. Burson, Amanda Folsom, Chi-Yun Hsu (2022), arXiv:2202.03329; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+  - In this paper we add to the literature on the combinatorial nature of the mock theta functions, a collection of curious $q$-hypergeometric series introduced by Ramanujan in his last letter to Hardy in 1920, which we now know to be important examples of mock modular forms. Our work is inspired by Beck's conjecture, now a theorem of Andrews, related to Euler's identity: the excess of the number of p…
+- **A proof of the mod 4 unimodal sequence conjectures and related mock theta functions** — Rong Chen, F. Garvan (2020), arXiv:2010.14315; score 4, cited by 21; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms
+  - In 2012 Bryson, Ono, Pitman and Rhoades showed how the generating functions for certain strongly unimodal sequences are related to quantum modular and mock modular forms. They proved some parity results and conjectured some mod 4 congruences for the coefficients of these generating functions. In 2016 Kim, Lim and Lovejoy obtained similar results for odd-balanced unimodal sequences and made similar…
+- **Parity of coefficients of mock theta functions** — Liu-Quan Wang (2020), arXiv:2007.03664; score 4, cited by 15; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields; cites: Partitions and indefinite quadratic forms
+  - We study the parity of coefficients of classical mock theta functions. Suppose $g$ is a formal power series with integer coefficients, and let $c(g;n)$ be the coefficient of $q^n$ in its series expansion. We say that $g$ is of parity type $(a,1-a)$ if $c(g;n)$ takes even values with probability $a$ for $n\geq 0$. We show that among the 44 classical mock theta functions, 21 of them are of parity ty…
+- **q-series identities and values of certain L-functions** — G. Andrews, J. Urroz, Ken Ono (2001), https://www.semanticscholar.org/paper/caec5fc893e6a4c7811c116b2d697758218461f5; score 4, cited by 75; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: q-Identities for Maass waveforms
+- **Vector Valued Katok-Sarnak Formulas** — Rebekka Strathausen (2026), arXiv:2610.41298; score 3, cited by 0
+  - via: rec: S1 real quadratic, sigma
+  - We introduce a version of the Katok-Sarnak formula linking twisted traces of scalar valued Maass cusp forms for $\Gamma_0(N)$ with $N$ square-free to Fourier coefficients of vector valued Maass cusp forms for the metaplectic group $\operatorname{Mp}_2(\mathbb{Z})$ and the Weil representation associated to a lattice of signature $(2,1)$. We prove this by computing the Fourier coefficients of the ve…
+- **Representations of mock theta functions** — Dandan Chen, Liu-Quan Wang (2018), arXiv:1811.07686; score 3, cited by 22; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Motivated by the works of Liu, we provide a unified approach to find Appell-Lerch series and Hecke-type series representations for mock theta functions. We establish a number of parameterized identities with two parameters $a$ and $b$. Specializing the choices of $(a,b)$, we not only give various known and new representations for the mock theta functions of orders 2, 3, 5, 6 and 8, but also presen…
+- **Rogers–Ramanujan type identities and Chebyshev polynomials of the third kind** — L. H. Sun (2021), arXiv:2112.13482; score 3, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Overpartitions and real quadratic fields
+  - It is known that q -orthogonal polynomials play an important role in the field of q -series and special functions. While studying Dyson’s “favorite” identity of Rogers–Ramanujan type, Andrews pointed out that the classical orthogonal polynomials also have surprising applications in the world of q . By introducing Chebyshev polynomials of the third and the fourth kinds into Bailey pairs, Andrews de…
+- **Antiquantum q-series identities and mock theta functions** — Amanda Folsom, David Metacarpa (2025), arXiv:2507.03824; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: q-Identities for Maass waveforms
+  - Ramanujan’s original definition of mock theta functions from 1920 involves their asymptotic behaviors at roots of unity on the boundary of the disk of convergence |q|<1\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$|q…

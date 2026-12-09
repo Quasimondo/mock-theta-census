@@ -1,0 +1,1594 @@
+# Literature candidates (Semantic Scholar)
+
+6 anchors, 0 negative seeds, 609 candidates; score = 2 × (number of anchors/groups it comes from) + keyword weight.
+
+Unresolved titles: Continuous q-Hermite polynomials
+
+**Incomplete:** 2 request(s) given up after eight attempts (see the log).
+
+**Cut at a limit** (more papers exist): recommendations for 6 seeds (limit 100)
+
+Earlier lists compared: candidates-2026-12-06, triage-2026-12-06; 218 of the new candidates are already in one of them (marked).
+
+New candidates: 582, of them 582 with score ≥ 2 (listed) and 0 below (not listed; `--rerank --min-score N` lists them from the cache without new requests). Already in the library: 27.
+
+Scores of the new candidates (score: count): 11: 1, 8: 3, 7: 8, 6: 13, 5: 60, 4: 53, 3: 116, 2: 328
+
+## New (score ≥ 2)
+
+- **Small Values of Coefficients of a Half Lerch Sum** — Xin-Hua Xiong (2016), arXiv:1605.09508; score 11, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  - Andrews, Dyson and Hickerson proved many interesting properties of coefficients for a Ramanujan's $q$-hypergeometric series by relating it to real quadratic field $\Q(\sqrt{6})$ and using the arithmetic of $\Q(\sqrt{6})$, hence solved a conjecture of Andrews on the distributions of its Fourier coefficients. Motivated by Andrews's conjecture, we discuss an interesting $q$-hypergeometric series whic…
+- **Some convolution identities for mock modular forms arising from the theory of holomorphic projection** — J. G. Bradley-Thrush, F. Garvan, Jayashree Kalita, Larry Rolen (2026), arXiv:2608.13324; score 8, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms
+  - Convolution identities and recursive formulas have long played a role in the theory of holomorphic modular forms and their applications. These have served both as striking formulas and as fundamentally useful tools for applications to combinatorics. Recently, there has been renewed interest in examples arising from non-holomorphic modular forms. These include the famous Hurwitz-Kronecker class num…
+- **Hecke-type triple sums associated with mock theta functions** — Hanfei Song, Chun Wang (2021), https://www.semanticscholar.org/paper/75aada067118c0157e2e46e6a63355460c69cd23; score 8, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **ON SOME NEW MOCK THETA FUNCTIONS** — Nancy S. S. Gu, Li-Jun Hao (2018), https://www.semanticscholar.org/paper/a53ff265f0f7c11edb156e0019d6992e79016ff6; score 8, cited by 11
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In 1991, Andrews and Hickerson established a new Bailey pair and combined it with the constant term method to prove some results related to sixth-order mock theta functions. In this paper, we study how this pair gives rise to new mock theta functions in terms of Appell–Lerch sums. Furthermore, we establish some relations between these new mock theta functions and some second-order mock theta funct…
+- **Strongly unimodal sequences and Hecke-type identities** — Su-Ping Cui, Hai-Xing Du, Nancy S. S. Gu (2024), https://www.semanticscholar.org/paper/5bb3bc8ab2f3ea203f2aa1896df3d55edd2a4f8a; score 7, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions; cites: Universal mock theta functions and two-variable He
+- **Generalizations of Mock Theta Functions and Appell–Lerch Sums** — Su-Ping Cui, Nancy S. S. Gu, Da-Zhao Tang (2023), https://www.semanticscholar.org/paper/bd87538fdb8749eb7d05aa3db964913518e209a0; score 7, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions; cites: Universal mock theta functions and two-variable He
+- **A general double sum identity, mock theta functions, and Bailey pairs** — A. Patkowski (2020), arXiv:2004.12044; score 7, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  - We obtain some Bailey pairs associated with indefinite quadratic forms with the $\beta_n$ connected to a finite sum. A new general identity is given, which provides identities for $q$-hypergeometric series, including mock theta functions.
+- **On second and eighth order mock theta functions** — Su-Ping Cui, Nancy S. S. Gu, Li-Jun Hao (2018), https://www.semanticscholar.org/paper/c26483dd4829dd2e61a531c3c4ce5fae57522e45; score 7, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions; cites: Universal mock theta functions and two-variable He
+- **On second and eighth order mock theta functions** — Su-Ping Cui, Nancy S. S. Gu, Li-Jun Hao (2018), https://www.semanticscholar.org/paper/565ba3dcd322ef0005caee212bcd25b9ab01808b; score 7, cited by 6
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions; cites: Universal mock theta functions and two-variable He
+- **More on some Mock theta double sums** — A. Patkowski (2016), arXiv:1611.09429; score 7, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - We offer some further applications of some Bailey pairs related to some mock theta functions which were established in a recent study. We discuss and offer some double-sum $q$-series, with new relationships among mock theta functions. We also offer a new relationship between the Bailey pair of Bringmann and Kane with that of Andrews.
+- **PARTIAL INDEFINITE THETA IDENTITIES** — Byungchan Kim, Jeremy Lovejoy (2016), https://www.semanticscholar.org/paper/94e3fcf2f753ad28cfb27ab117dd4130971056e2; score 7, cited by 10; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+- **MOCK THETA DOUBLE SUMS** — Jeremy Lovejoy, Robert Osburn (2015), arXiv:1502.00387; score 7, cited by 15; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  - Abstract We prove a general result on Bailey pairs and show that two Bailey pairs of Bringmann and Kane are special cases. We also show how to use a change of base formula to pass from the pairs of Bringmann and Kane to pairs used by Andrews in his study of Ramanujan's seventh order mock theta functions. We derive several more Bailey pairs of a similar type and use these to construct a number of n…
+- **Orthogonal polynomials on two or more intervals: the Sprugnoli context** — P. Barry (2026), arXiv:2611.05673; score 6, cited by 1
+  - via: rec: S3 Hecke-type, constant terms
+  - We show how the group of Sprugnoli arrays on three elements can be used to define families of polynomials that are orthogonal on two intervals, and we indicate how the group can be extended in the hierarchy of Sprugnoli groups to yield families of orthogonal polynomials with more complex supports. In particular, we examine the defining three term recurrences and the Jacobi matrices of these famili…
+- **Hecke-type representations for universal mock theta functions and applications** — Hanfei Song, Chun Wang, Zhizheng Zhang (2025), https://www.semanticscholar.org/paper/98a00dba4ed61f30fba924cc424647be9b896246; score 6, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Universal mock theta functions and two-variable He
+- **New parameterized mock theta functions and Hecke-type double sums** — Li-Jun Hao, Liang-Liang Xu (2025), https://www.semanticscholar.org/paper/535f27d8731ae70fb7cd2a3c131ec7a2f8762634; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In this paper we express two new mock theta functions with one parameter as the Appell-Lerch sums using the Bailey mechanism. Meanwhile, we also obtain some Hecke-type double sums for some new $q$-series. In addition, we establish the relationships between the mock theta functions and the classical sixth and eighth order mock theta functions.Furthermore, we give the Hecke-type double sums for the …
+- **On q-Hermite Polynomials with Three Variables: Recurrence Relations, q-Differential Equations, Summation and Operational Formulas** — M. Fadel, N. Raza, Wei-Shih Du (2024), https://www.semanticscholar.org/paper/9a08a5016ab7e31152f046564387182ac52facb1; score 6, cited by 14
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - In the present study, we use several identities from the q-calculus to define the concept of q-Hermite polynomials with three variables and present their associated formalism. Many properties and new results of q-Hermite polynomials of three variables are established, including their generation function, series description, summation equations, recurrence relationships, q-differential formula and …
+- **Two generalizations of Jacobi’s triple product identity and their applications** — Chuan-An Wei, Yuanbo Yu, Qiuxia Hu (2022), https://www.semanticscholar.org/paper/3d8259eb37e5b57c1ef59bd3a5bd41921e234ac3; score 6, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions; cites: Universal mock theta functions and two-variable He
+- **On string functions and double-sum formulas** — Eric T. Mortenson, O. Postnova, D. P. Solovyev (2021), arXiv:2107.06225; score 6, cited by 10
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - String functions are important building blocks of characters of integrable highest modules over affine Kac–Moody algebras. Kac and Peterson computed string functions for affine Lie algebras of type A1(1)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddside…
+- **A new approach to the Dyson rank conjectures** — F. Garvan (2020), arXiv:2012.06676; score 6, cited by 4
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions; cites: Universal mock theta functions and two-variable He
+  - In 1944 Dyson defined the rank of a partition as the largest part minus the number of parts, and conjectured that the residue of the rank mod 5 divides the partitions of $$5n+4$$ 5 n + 4 into five classes of equal size. This gave a combinatorial explanation of Ramanujan’s famous partition congruence mod 5. He made an analogous conjecture for the rank mod 7 and the partitions of $$7n+5$$ 7 n + 5 . …
+- **Real quadratic double sums** — Jeremy Lovejoy, Robert Osburn (2015), arXiv:1502.01109; score 6, cited by 10; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  - In 1988, Andrews, Dyson and Hickerson initiated the study of q-hypergeometric series whose coefficients are dictated by the arithmetic in real quadratic fields. In this paper, we provide a dozen q-hypergeometric double sums which are generating functions for the number of ideals of a given norm in rings of integers of real quadratic fields and prove some related identities.
+- **Bootstrapping and Askey-Wilson polynomials** — J. Kim, D. Stanton (2014), arXiv:1403.0053; score 6, cited by 9
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - The mixed moments for the Askey-Wilson polynomials are found using a bootstrapping method and connection coefficients. A similar bootstrapping idea on generating functions gives a new Askey-Wilson generating function. An important special case of this hierarchy is a polynomial which satisfies a four term recurrence, and its combinatorics is studied.
+- **On three third order mock theta functions and Hecke-type double sums** — Eric T. Mortenson (2012), https://www.semanticscholar.org/paper/45944d9ed8902029664052d66c976fda584272b3; score 6, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+- **Ramanujan-type partial theta identities and conjugate Bailey pairs** — Jeremy Lovejoy (2012), https://www.semanticscholar.org/paper/df4f0a69fea9547ef56079a965f50a8c028da62c; score 6, cited by 47; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Ramanujan-type partial theta identities and conjugate Bailey pairs** — Jeremy Lovejoy (2012), https://www.semanticscholar.org/paper/f7bd39166dd237071f4211784977b2ee3a77254c; score 6, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Q-extension of some symmetrical and semi-classical orthogonal polynomials of class one** — M. Mejri (2009), https://www.semanticscholar.org/paper/d0fd4ccf16f11d01828b9a2970bc25a1622376aa; score 6, cited by 6
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - −12u(α) = 0, α∈ C.The aim of this contribution is to determine the symmetrical quasi-deﬁnitefunctional u(α) fulﬁlling the last equation. This latter is considered the q-analogousof the form v(α). When q→ 1, we meet again the form v(α). In fact the problem ofdeﬁning q-analogous of symmetrical MOPS has been the interest of some authorsfrom diﬀerent point of views [2, 3, 7, 10, 11, 14].The second se…
+- **Moment representations for generalized Lehmer polynomials** — Karin Ikeda, Hideki Murahara (2026), arXiv:2610.36409; score 5, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We represent normalized generalized Lehmer polynomials as moments of a random variable constructed from two independent negative binomial variables and an independent uniform variable. An integral form of their known exponential generating function yields mixtures of uniform distributions and convergent double series. We recover Eulerian polynomial identities and give a probabilistic interpretatio…
+- **Shifted moments of angular Hecke $L$-functions** — Peng Gao (2026), arXiv:2611.29401; score 5, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we establish upper bounds for shifted moments of angular Hecke $L$-function over imaginary quadratic number fields of class number one under the generalized Riemann hypothesis. The result is used to derive bounds for moments of angular Hecke character sums.
+- **Combinatorial decompositions of strict partitions and multi-sum Rogers-Ramanujan type identities** — Hai-Jun Li (2026), arXiv:2610.35234; score 5, cited by 1
+  - via: rec: S3 Hecke-type, constant terms
+  - While multi-sum Rogers-Ramanujan type identities have been extensively investigated through Bailey pairs, the constant term method, complex contour integration, and related techniques, many still lack an intrinsic combinatorial understanding. In this paper, we establish combinatorial interpretations for several families of triple-sum identities via structural decompositions of strict partitions. F…
+- **Lower bounds for mixed moments of modular and Dirichlet $L$-functions** — Yu-Hao Qiu, Nan-Xiang Wang (2026), arXiv:2611.27431; score 5, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - Let $f$ be a fixed holomorphic Hecke cusp form of level one. For every fixed positive integer $k$, we prove a lower bound of order $q(\log q)^{2k^2}$ for the $2k$-th moment of $L(1/2,f\otimes\chi)L(1/2,\chi)$ over primitive characters modulo a sufficiently large prime $q$.
+- **Novel properties of polynomials** — L. de Carli, M. Laporta (2026), arXiv:2610.37743; score 5, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We establish necessary and sufficient conditions for a complex polynomial to have a prescribed multiset of roots, expressed in terms of its coefficients and complete homogeneous symmetric polynomials. These conditions extend the classical Vieta formulas and yield explicit formulas for the coefficients of the corresponding quotient. We apply our results to obtain characterizations of Kronecker poly…
+- **Twisted second moments of Dirichlet $L$-functions with applications to weighted one-level density** — Naoto Inumaru, Shingo Sugiyama (2026), arXiv:2610.41394; score 5, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We give an asymptotic formula for the twisted second moment of a fixed Dirichlet $L$-function in the $t$-aspect. This is a generalization of Selberg's asymptotic formula for the twisted second moment of the Riemann zeta function. As an application, we observe the change and the stability of the weighted one-level density of zeros of a fixed Dirichlet $L$-function.
+- **On the Cohomology Classes of Certain Eisenstein-Kronecker Forms** — Zhi-Xuan Sheng, Jie Zhou (2026), arXiv:2610.13581; score 5, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We study the de Rham cohomology and Deligne splitting for a class of Eisenstein-Kronecker forms by introducing a modular weight grading. As an application, we compute a particular cohomology class that gives rise to generating series of Gromov-Witten invariants of elliptic curves.
+- **On new identities associated with mock theta functions** — Hanfei Song, Chun Wang (2026), https://www.semanticscholar.org/paper/447e4ef625bbee124b54af8ead360c1970ad3b4b; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Universal mock theta functions and two-variable He
+- **Eichler-Selberg relations for the third-order mock theta functions** — Wei Wang (2026), arXiv:2606.22458; score 5, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - Ramanujan's third-order mock theta function $f(q)$ admits the well-known Appell-Lerch series representation: \[ \sum_{n=0}^{\infty}\frac{q^{n^2}}{(-q;q)_n^2}=\frac{2}{(q;q)_{\infty}}\sum_{n=-\infty}^{\infty}\frac{(-1)^nq^{\frac{3}{2}n^2+\frac{1}{2}n}}{1+q^n}. \] In this paper, we establish a natural generalization of this classical identity by utilizing the theory of harmonic Maass forms. Furtherm…
+- **Appell function proofs of recent and old mock theta function identities** — Marioni Aroniia, Eric T. Mortenson (2026), arXiv:2605.05186; score 5, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - In this note we give new proofs of two recent mock theta function identities discovered by Garvan and Mukhopadhyay. We also give a new proof of an old mock theta function identity of Watson. Using the setting of Appell function properties as first introduced and developed by Hickerson and Mortenson, we demonstrate that the identities are similar to certain tenth-order and sixth-order mock theta fu…
+- **The constant term method and Rogers–Ramanujan type identities** — Su-Ping Cui (2026), https://www.semanticscholar.org/paper/cbd52351a61a9262d3e186f13b22d0dc1f99c8cc; score 5, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In this paper, by utilizing the integration method and constant term method, we give new proofs of some Rogers–Ramanujan type identities in Slater's classical list. In addition, we obtain some new ones. The method used here is motivated by Andrew's proof of eight Rogers–Ramanujan type identities.
+- **Moments of partition statistics, Bell polynomials and Eisenstein-type series** — Soon-Yi Kang, Byungchan Kim, Chanhee Lee (2026), arXiv:2605.30801; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We develop a systematic method to express generating functions for moments of combinatorial statistics in terms of partition traces. We employ an algebraic approach based on the complete Bell polynomials and their inversion formula, alongside an analytic approach via Fa\`a di Bruno's formula. Our approach can be applied to a wide class of combinatorial statistics, such as the largest part of an in…
+- **On string functions of the generalized parafermionic theories, mock theta functions, and false theta functions** — Nikolay Borozenets, Eric T. Mortenson (2024), arXiv:2409.14834; score 5, cited by 3
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - Kac and Wakimoto introduced the admissible highest weight representations in order to classify all modular invariant representations of the Kac--Moody algebras. For the Kac--Moody algebra $A_1^{(1)}$ the string functions of admissible representations are allowed to have certain rational levels and were realized by Ahn, Chung, and Tye as the characters of the generalized Fateev--Zamolodchikov paraf…
+- **Hecke-type double sums and the Bailey transform** — Su-Ping Cui, Hai-Xing Du, Nancy S. S. Gu, Liuquan Wang (2024), https://www.semanticscholar.org/paper/877c5ebc8c5efdb0efd093728da5fb78f321bac2; score 5, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Universal mock theta functions and two-variable He
+- **On a Transformation of Triple $q$-Series and Rogers-Hecke Type Series** — Zhi-Guo Liu (2024), arXiv:2401.14099; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  - Using the method of the $q$-exponential differential operator, we give an extension of the Sears $_4\phi_3$ transformation formula. Based on this extended formula and a $q$-series expansion formula for an analytic function around the origin, we present a transformation formula for triple $q$-series, which includes several interesting special cases, especially a double $q$-series summation formula.…
+- **Two-Variable q-Hermite-Based Appell Polynomials and Their Applications** — M. Fadel, M. Alatawi, W. Khan (2024), https://www.semanticscholar.org/paper/0497c6984fba585af97236dc73d0ba754d6f830d; score 5, cited by 17
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - A noteworthy advancement within the discipline of q-special function analysis involves the extension of the concept of the monomiality principle to q-special polynomials. This extension helps analyze the quasi-monomiality of many q-special polynomials. This extension is a helpful tool for considering the quasi-monomiality of several q-special polynomials. This study aims to identify and establish …
+- **On zero behavior of higher-order Sobolev-type discrete q-\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$q-$$\end{docu** — Edmundo J. Huertas, A. Lastra, A. Soria-Lorente, Víctor Soto-Larrosa (2024), arXiv:2402.03381; score 5, cited by 1
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - In this work, we investigate the sequence of monic q-Hermite I-Sobolev type orthogonal polynomials of higher-order, denoted by {Hn(x;q)}n≥0\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\{\mathbb {H}_{n}(x;q)\}_{n\ge …
+- **On the Constant Terms of Certain Laurent Series** — Barry Brent (2023), https://www.semanticscholar.org/paper/eeb52cbcc3ca15fb40f0b358f6968264a8fb12c6; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - We study the divisibility properties of the constant terms of certain meromorphic modular forms for Hecke groups and relate those properties to several O.E.I.S. sequences and several other sequences, the members of which appear in congruences of Ramanujan. At the end of the article, we construct from elementary arithmetic functions some meromorphic but not necessarily modular functions and study t…
+- **A new Andrews–Crandall-type identity and the number of integer solutions to x2+2y2+2z2=n\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} ** — M. Dospolova, Е. Ф. Кочеткова, Eric T. Mortenson (2023), arXiv:2307.05244; score 5, cited by 3
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Using a higher-dimensional analog of an identity known to Kronecker, we discover a new Andrews–Crandall-type identity and use it to count the number of integer solutions to x2+2y2+2z2=n\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \be…
+- **Deviation of the rank and crank modulo 11** — Nikolay Borozenets (2023), arXiv:2305.08751; score 5, cited by 5
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In this paper, we build on the recent results of Frank Garvan and Rishabh Sarma as well as classical results of Bruce Berndt in order to establish the 11-dissection of the deviations of the rank and crank modulo 11. Using our new dissections, we re-derive the results of Garvan, Atkin, Swinnerton-Dyer, Hussain, Ekin and Chern. By developing and exploiting positivity conditions for quotients of thet…
+- **Some identities of certain basic hypergeometric series and their applications to mock theta functions** — Zhi-Zheng Zhang, Hanfei Song (2022), https://www.semanticscholar.org/paper/e656612b64632d90447faa340a1696ed5b4a3f9c; score 5, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Universal mock theta functions and two-variable He
+- **Expressing q-series in terms of building blocks of Hecke-type double-sums** — Eric T. Mortenson, Ankita Sahu (2022), arXiv:2208.00796; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms
+  - We express recent double-sums studied by Wang, Yee, and Liu in terms of two types of Hecke-type double-sum building blocks. When possible we determine the (mock) modularity. We also express a recent $q$-hypergeometric function of Andrews as a mixed mock modular form.
+- **Generating functions of the Hurwitz class numbers associated with certain mock theta functions** — Dandan Chen, Rong Chen (2021), arXiv:2107.04809; score 5, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - We find Hecke–Rogers type series representations of generating functions of the Hurwitz class numbers which are similar to certain mock theta functions. We also prove two combinatorial interpretations of Hurwitz class numbers which appeared on OEIS (see A238872 and A321440).
+- **Asymptotics for Bailey-type mock theta functions** — Taylor Garnowski (2021), arXiv:2101.03136; score 5, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We compute asymptotic estimates for the Fourier coefficients of two mock theta functions, which come from Bailey pairs derived by Lovejoy and Osburn. To do so, we employ the circle method due to Wright and a modified Tauberian theorem. We encounter cancelation in our estimates for one of the mock theta functions due to the auxiliary function θn,p\documentclass[12pt]{minimal} \usepackage{amsmath} \…
+- **J an 2 02 1 ASYMPTOTIC EXPANSIONS FOR BAILEY-TYPE MOCK THETA FUNCTIONS** — Taylor Garnowski (2021), https://www.semanticscholar.org/paper/a90b618791ba81c0090fc022e098cd8b2b66cd4e; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **The annihilation operator for certain family of q-Hermite Sobolev-type orthogonal polynomials** — Carlos Hermoso, A. Soria-Lorente (2021), arXiv:2105.12779; score 5, cited by 0
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - We present a new family {Sn(x; q)}n≥0 of monic polynomials in x, orthogonal with respect to a Sobolev-type inner product related to the q-Hermite I orthogonal polynomials, involving a first-order q-derivative on a mass-point α ∈ R located out of the corresponding orthogonality interval [−1, 1], for some fixed real number q ∈ (0, 1). We present connection formulas, and the annihilation operator for…
+- **On 2-variable $ q $-Hermite polynomials** — N. Raza, M. Fadel, K. Nisar, M. Zakarya (2021), https://www.semanticscholar.org/paper/0c452feac1d2fbeef0434008a0cea2ddba52f26b; score 5, cited by 27
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Some further Hecke-type identities** — Zhi-Zheng Zhang, Hanfei Song (2020), https://www.semanticscholar.org/paper/8533f3cd0d49ae2197c349217c8eca8365da6731; score 5, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - In this paper, we obtain some Hecke-type identities by using two [Formula: see text]-series expansion formulae. And, the identities can also be proved directly in terms of Bailey pairs. In particular, we show that certain partial theta functions and the theta functions can be expressed in terms of Hecke-type identities.
+- **On sum-of-tails identities** — Rajat Gupta (2020), arXiv:2002.00447; score 5, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms
+  - In this article, a finite analogue of the generalized sum-of-tails identity of Andrews and Freitas is obtained. We derive several interesting results as special cases of this analogue, in particular, a recent identity of Dixit, Eyyyunni, Maji and Sood. We derive a new extension of Abel's lemma with the help of which we obtain a one-parameter generalization of a sum-of-tails identity of Andrews, Ga…
+- **On Certain Series of Hecke-Type** — H. Chan, Zhi-Guo Liu (2020), https://www.semanticscholar.org/paper/92839253982390f3739ef27d635fdb1fa22ac4f8; score 5, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  -      Around 2004, J. Lovejoy proved three Hecke-type series identities using Bailey pairs. In this article, we prove Lovejoy’s identities using transformation formulas for q-series discovered by Z.G. Liu in 2013. Some new Hecke-type series are also derived. Our approach also allows us to derive some new Hecke-type identities.      
+- **On the Orthogonality of the q-Derivatives of the Discrete q-Hermite I Polynomials** — Sakina Alwhishi, R. Sevinik Adıgüzel, M. Turan (2020), https://www.semanticscholar.org/paper/1ccdea5bb1b69022e5e4e69ffe35083afc4660b9; score 5, cited by 0
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - Discrete q-Hermite I polynomials are a member of the q-polynomials of the Hahn class. They are the polynomial solutions of a second order difference equation of hypergeometric type. These polynomials are one of the q-analogous of the Hermite polynomials. It is well known that the q-Hermite I polynomials approach the Hermite polynomials as q tends to 1. In this chapter, the orthogonality property o…
+- **Bilateral series and Ramanujan radial limits of mock (false) theta functions** — Bin Chen (2019), https://www.semanticscholar.org/paper/779cbd6bd356b8df06733dcf9e386d336ba32b84; score 5, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - Ramanujan gave a list of seventeen functions which he called mock theta functions. For one of the third-order mock theta functions [Formula: see text], he claimed that as [Formula: see text] approaches an even order [Formula: see text] root of unity [Formula: see text], then [Formula: see text] He also pointed at the existence of similar properties for other mock theta functions. Recently, [J. Baj…
+- **Mock theta functions and Appell–Lerch sums** — Bin Chen (2018), https://www.semanticscholar.org/paper/356b53917e9a23e104a591da43073871684988f3; score 5, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - Recently, Mortenson (Proc. Edinb. Math. Soc. 4:1–13, 2015) explored the bilateral series in terms of Appell–Lerch sums for the universal mock theta function g2(x,q)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$g_{2}{(…
+- **Asymptotic formulas related to the $$M_2$$-rank of partitions without repeated odd parts** — Chris Jennings-Shaffer, Dillon Reihill (2018), arXiv:1805.11319; score 5, cited by 5
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We give asymptotic expansions for the moments of the $M_2$-rank generating function and for the $M_2$-rank generating function at roots of unity. For this we apply the Hardy-Ramanujan circle method extended to mock modular forms. Our formulas for the $M_2$-rank at roots of unity lead to asymptotics for certain combinations of $N2(r,m,n)$ (the number of partitions without repeated odd parts of $n$ …
+- **On the dual nature theory of bilateral series associated to mock theta functions** — Bin Chen (2018), https://www.semanticscholar.org/paper/355a4f291e4e3d304457b3935283d066407105bd; score 5, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+- **Recent Work on Mock Theta Functions** — G. Andrews, B. Berndt (2018), https://www.semanticscholar.org/paper/5ffb064e3bd2bb5e5f39ec5b3982d579136f95b2; score 5, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Universal mock theta functions and two-variable He
+- **Fifth Order Mock Theta Functions: Proof of the Mock Theta Conjectures** — G. Andrews, B. Berndt (2018), https://www.semanticscholar.org/paper/93cf75c06056b16a80356da88f5d0bd620f3ae88; score 5, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+- **Mock theta functions in terms of q-hypergeometric double sums** — Zhi-Zheng Zhang, Xiao-Qian Li (2017), https://www.semanticscholar.org/paper/f71cc25032260675e50cde005ebde929250630a1; score 5, cited by 4
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - The main purpose of this paper is to present five mock theta functions by using the Bailey pair. Identities are established between the double sums and classical mock theta functions.
+- **A Kronecker‐type identity and the representations of a number as a sum of three squares** — Eric T. Mortenson (2017), arXiv:1702.01627; score 5, cited by 14
+  - via: cites: The fifth and seventh order mock theta functions
+  - By considering a limiting case of a Kronecker‐type identity, we obtain an identity found by both Andrews and Crandall. We then use the Andrews–Crandall identity to give a new proof of a formula of Gauss for the representations of a number as a sum of three squares. From the Kronecker‐type identity, we also deduce Gauss' theorem that every positive integer is representable as a sum of three triangu…
+- **ON THE TENTH-ORDER MOCK THETA FUNCTIONS** — Eric T. Mortenson (2016), arXiv:1609.04974; score 5, cited by 10
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - Using properties of Appell–Lerch functions, we give insightful proofs for six of Ramanujan’s identities for the tenth-order mock theta functions.
+- **Families of multisums as mock theta functions** — Nancy S. S. Gu, Jing Liu (2016), https://www.semanticscholar.org/paper/3b2d794e427c64893c79f7acfcd8a93d6c999b87; score 5, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **A double-sum Kronecker-type identity** — Eric T. Mortenson (2016), arXiv:1601.01913; score 5, cited by 16; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We prove a double-sum analog of an identity known to Kronecker and then express it in terms of functions studied by Appell and Kronecker's student Lerch, in so doing we show that the double-sum analog is of mixed mock modular form. We also give related symmetric generalizations.
+- **On some new Bailey pairs and new expansions for some mock theta functions** — A. Patkowski (2015), arXiv:1502.02470; score 5, cited by 3
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - In this paper we offer some new identities associated with mock theta functions and establish new Bailey pairs related to indefinite quadratic forms. We believe our proof is instructive use of changing base of Bailey pairs, and offers new information on some Bailey pairs that have proven important in the study of Mock theta functions.
+- **Universal mock theta functions and two-variable Hecke–Rogers identities** — F. Garvan (2014), https://www.semanticscholar.org/paper/e8ef2f8ba4e7b0dada58e37f38f552f9c53d0fb6; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **The Bailey transform and Hecke-Rogers identities for the universal mock theta functions** — K. Q. Ji, Alice X. H. Zhao (2014), arXiv:1406.4398; score 5, cited by 10; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Universal mock theta functions and two-variable He
+  - Recently, Garvan obtained two-variable Hecke-Rogers identities for three universal mock theta functions g 2 ( z ; q ) , g 3 ( z ; q ) , K ( z ; q ) by using basic hypergeometric functions, and he proposed a problem of finding direct proofs of these identities by using Bailey pair technology. In this paper, we give proofs of Garvan's identities by applying Bailey's transform with the conjugate Bail…
+- **Mixed mock modular q-series** — Jeremy Lovejoy, Robert Osburn (2013), arXiv:1304.1905; score 5, cited by 14
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - Mixed mock modular forms are functions which lie in the tensor space of mock modular forms and modular forms. As q-hypergeometric series, mixed mock modular forms appear to be much more common than mock theta functions. In this survey, we discuss some of the ways such series arise.
+- **On the $q$-derivative and $q$-series expansions** — Zhi-Guo Liu (2013), arXiv:1805.04618; score 5, cited by 32; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  - Using a general $q$-series expansion, we derive some nontrivial $q$-formulas involving many infinite products. A multitude of Hecke--type series identities are derived. Some general formulas for sums of any number of squares are given. A new representation for the generating function for sums of three triangular numbers is derived, which is slightly different from that of Andrews, also implies the…
+- **Some Integrals Involving $q$-Laguerre Polynomials and Applications** — Jianbing Cao (2013), https://www.semanticscholar.org/paper/62be96325205dabbe8f465d50b3fbabe1c9cf7cf; score 5, cited by 2
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - The integrals involving multivariate q-Laguerre polynomials and then auxiliary ones are studied. In addition, the representations of q-Hermite polynomials by q-Laguerre polynomials and their related integrals are given. At last, some generalized integrals associated with generalized q-Hermite polynomials are deduced.
+- **Ramanujan’s 1ψ1 summation, Hecke-type double sums, and Appell–Lerch sums** — Eric T. Mortenson (2012), arXiv:1208.1359; score 5, cited by 8
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - We use a specialization of Ramanujan’s 1ψ1 summation to give a new proof of a recent formula of Hickerson and Mortenson which expands a special family of Hecke-type double sums in terms of Appell–Lerch sums and theta functions.
+- **Ramanujan’s 1ψ1 summation, Hecke-type double sums, and Appell–Lerch sums** — Eric T. Mortenson (2012), https://www.semanticscholar.org/paper/868b628eae3b96587ac88a5f3fd16adda920616b; score 5, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+- **q-HYPERGEOMETRIC DOUBLE SUMS AS MOCK THETA FUNCTIONS** — Jeremy Lovejoy, Robert Osburn (2012), arXiv:1204.2431; score 5, cited by 17
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - Recently, Bringmann and Kane established two new Bailey pairs and used them to relate certain q-hypergeometric series to real quadratic elds. We show how these pairs give rise to new mock theta functions in the form of q-hypergeometric double sums. Additionally, we prove an identity between one of these sums and two classical mock theta functions introduced by Gordon and McIntosh.
+- **q-Orthogonal polynomials, Rogers-Ramanujan identities, and mock theta functions** — G. Andrews (2012), https://www.semanticscholar.org/paper/564f9120bfaa147816d70080d8d6e90edc8b8859; score 5, cited by 62; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **q-Orthogonal polynomials, Rogers-Ramanujan identities, and mock theta functions** — G. Andrews (2012), https://www.semanticscholar.org/paper/862ad90320fc73eb520ebba3d6836a3b2f9a50da; score 5, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Moments for Generating Functions of Al-Salam-Carlitz Polynomials** — Jianbing Cao (2012), https://www.semanticscholar.org/paper/c4a0af6b74bb5bceae9a6512a722e979f9c5ee31; score 5, cited by 5
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - We employ the moment representations for Al-Salam-Carlitz polynomials and show how to deduce bilinear, trilinear, and multilinear generating functions for Al-Salam-Carlitz polynomials. Moreover, we obtain two terminating generating functions for Al-Salam-Carlitz polynomials by the method of moments.
+- **On Some Partition Functions Related to Some Mock Theta Functions** — A. Patkowski (2009), https://www.semanticscholar.org/paper/3f5b631ce52e11980f4c1fa38c45004ecde241c7; score 5, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **PROBABILISTIC IMPLICATIONS OF SYMMETRIES OF q-HERMITE AND AL-SALAM CHIHARA POLYNOMIALS** — Pawe L J. Szab, Lowski (2009), https://www.semanticscholar.org/paper/cc45ac1a55615dc316b15399f7864a50c90c5b28; score 5, cited by 8
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Probabilistic implications of symmetries of q-Hermite and Al-Salam-Chihara polynomials** — P. Szabłowski (2007), https://www.semanticscholar.org/paper/96c28d3b3506afb3a8a4758492e515ab553b9b65; score 5, cited by 1
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Probabilistic implications of symmetries of q-Hermite and Al-Salam-Chihara polynomials** — P. Szabłowski (2007), arXiv:0708.0563; score 5, cited by 6
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - We prove the existence of stationary random fields with linear regressions for $q>1$ and thus close an open question posed by W. Bryc et al.. We prove this result by describing a discrete 1 dimensional conditional distribution and then checking Chapman-Kolmogorov equation. Support of this distribution consist of zeros of certain Al-Salam-Chihara polynomials. To find them we refer to and expose kno…
+- **Probabilistic aspects of Al-Salam–Chihara polynomials** — W. Bryc, W. Matysiak, P. Szabłowski (2003), arXiv:math/0304155; score 5, cited by 71
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - We solve the connection coefficient problem between the Al-Salam-Chihara polynomials and the q-Hermite polynomials, and we use the resulting identity to answer a question from probability theory. We also derive the distribution of some Al-Salam-Chihara polynomials, and compute determinants of related Hankel matrices.
+- **A Short Proof of Jacobi's Formula for the Number of Representations of an Integer as a Sum of Four Squares** — G. Andrews, Shalosh B. Ekhad, D. Zeilberger (1992), arXiv:math/9206203; score 5, cited by 26
+  - via: cites: The fifth and seventh order mock theta functions
+  - A short and elementary proof, and a finite-form generalization, are given of Jacobi's formula for the number of ways of writing an integer as a sum of four squares (that implies Lagrange's famous 1777 theorem.)
+- **New polar-finite forms of generalized Euler identities for A1(1)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$A_{1}^** — Stepan Konenkov, Eric T. Mortenson (2026), arXiv:2602.02242; score 4, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Determining the explicit forms and modularity for string functions and branching coefficients for Kac–Moody algebras after Kac, Peterson, and Wakimoto is an important problem. For positive admissible-level string functions for the affine Kac–Moody algebra A1(1)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \use…
+- **An Explicit Cohen-Style Threefield Identity** — Lucas Perryman-Deskins (2025), arXiv:2508.12152; score 4, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  - In 1988, Andrews, Dyson, and Hickerson showed that a $q$-series $\sigma$ found in Ramanujan's lost notebook and related to partitions could be interpreted as counting ideals in $\mathbb{Q}(\sqrt{6})$, and found similar formulas for $\sigma$ in terms of ideals of $\mathbb{Q}(\sqrt{2})$ and $\mathbb{Q}(\sqrt{3})$. Cohen followed this by showing more generally that for certain triples of quadratic fi…
+- **Non-Rascoe partitions and a rank parity function associated to the Rogers-Ramanujan partitions** — Atul Dixit, Gaurav Kumar, Aviral Srivastava (2025), arXiv:2508.04359; score 4, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  - We study the generating function of the excess number of Rogers-Ramanujan partitions with odd rank over those with even rank, and, using combinatorial and analytical techniques, show that this generating function is closely connected with an interesting class of restricted partitions, namely, partitions into distinct parts where the number of parts is not a part. We derive arithmetic properties of…
+- **Evaluation of Hecke–Rogers series and expansions of the rank function** — J. G. Bradley-Thrush (2024), https://www.semanticscholar.org/paper/037b05053bd54d1becd49af6b5c5cf8b646bb756; score 4, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Universal mock theta functions and two-variable He
+- **New mock theta functions and formulas for basic hypergeometric series** — Olivia X. M. Yao (2023), https://www.semanticscholar.org/paper/d120c58bc8943d9c8b87788177630673a1733257; score 4, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Abstract In recent years, mock theta functions in the modern sense have received great attention to seek examples of q-hypergeometric series and find their alternative representations. In this paper, we discover some new mock theta functions and express them in terms of Hecke-type double sums based on some basic hypergeometric series identities given by Z.G. Liu.
+- **New proofs for three identities of seventh order mock theta functions** — Li-Jun Hao (2023), https://www.semanticscholar.org/paper/ea1a95762ed52e3a6ac5686cbdb1278e07884d02; score 4, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - <abstract><p>Using the three-term Weierstrass relation for theta functions and the properties of Hecke-type double sums and Appell-Lerch sums, we give new and simple proofs for the seventh order mock theta conjectures.</p></abstract>
+- **Cone Vertex Algebras, Mock Theta Functions, and Umbral Moonshine Modules** — Miranda C. N. Cheng, G. Sgroi (2022), arXiv:2203.03052; score 4, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We describe a family of indefinite theta functions of signature (1, 1) that can be expressed in terms of trace functions of vertex algebras built from cones in lattices. The family of indefinite theta functions considered has interesting connections with mock theta functions and Appell–Lerch sums. We use these relations to write the McKay–Thompson series of umbral moonshine at lambency ℓ=8,12,16\d…
+- **Hikami's observations on unified WRT invariants and false theta functions** — T. Matsusaka (2022), arXiv:2212.06337; score 4, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  - The object of this article is a family of $q$-series originating from Habiro's work on the Witten-Reshetikhin-Turaev invariants. The $q$-series usually make sense only when $q$ is a root of unity, but for some instances, it also determines a holomorphic function on the open unit disc. Such an example is Habiro's unified WRT invariant $H(q)$ for the Poincar\'{e} homology sphere. In 2007, Hikami obs…
+- **On Hecke-type double-sums and general string functions for the affine Lie algebra A1(1)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \** — Eric T. Mortenson (2021), arXiv:2110.02615; score 4, cited by 5
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We demonstrate how formulas that express Hecke-type double-sums in terms of theta functions and Appell–Lerch functions—the building blocks of Ramanujan’s mock theta functions—can be used to give general string function formulas for the affine Lie algebra A1(1)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usep…
+- **Properties of the Appell–Lerch function (I)** — J. G. Bradley-Thrush (2021), https://www.semanticscholar.org/paper/c502eb0a8757e7c56834828900e05262202a5763; score 4, cited by 7
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Universal mock theta functions and two-variable He
+- **Properties of the Appell–Lerch function (I)** — J. G. Bradley-Thrush (2021), https://www.semanticscholar.org/paper/f5301ba5dbfe166ab49ed4e25bc82a7e60bde007; score 4, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Universal mock theta functions and two-variable He
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2021), https://www.semanticscholar.org/paper/c7bdcc2cdea2e583044e88276b89b4b5e9f8a85b; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Hecke-Rogers double-sums and false theta functions** — Eric T. Mortenson (2020), arXiv:2010.09699; score 4, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms
+  - We develop a setting in which one can evaluate certain Hecke-Rogers series in terms of false theta functions. We apply our setting to recent false theta function identities of Chan and Kim as well as Andrews and Warnaar.
+- **Ramanujan, His Lost Notebook, Its Importance** — B. Berndt (2020), https://www.semanticscholar.org/paper/68788407b143f66720d1afdb81a6a67da1e5eceb; score 4, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+- **Truncated Hecke-Rogers type series** — Chun Wang, A. Yee (2020), https://www.semanticscholar.org/paper/7c695d9f8b67020ca8968df828f7c74232ea6a3c; score 4, cited by 37
+  - via: cites: The fifth and seventh order mock theta functions; cites: Universal mock theta functions and two-variable He
+  - Abstract The recent work of George Andrews and Mircea Merca on the truncated version of Euler's pentagonal number theorem has opened up a new study on truncated theta series. Since then several papers on the topic have followed. The main purpose of this paper is to generalize the study to Hecke-Rogers type double series, which are associated with some interesting partition functions. Our proofs he…
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2020), https://www.semanticscholar.org/paper/56e7e750c2f3059de9279824790e2a63dfa17309; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2019), https://www.semanticscholar.org/paper/c6f0ecb97aff575cc701ebbd27e21bfb894afd12; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **On some double-sum false theta series** — Song-Heng Chan, Byungchan Kim (2018), https://www.semanticscholar.org/paper/938c18608dfcf224dd5a82d39cbbde503bd9c4ff; score 4, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms
+  - Abstract We compute false theta series obtained from the double-sum g a , b , c ( x , y , q ) = ( ∑ r , s ≥ 0 + ∑ r , s 0 ) ( − 1 ) r + s x r y s q a ( r 2 ) + b r s + c ( s 2 ) . We investigate its number-theoretic and combinatorial implications using q-series and unimodal sequences.
+- **Ramanujan-type partial theta identities and conjugate Bailey pairs, II. Multisums** — Byungchan Kim, Jeremy Lovejoy (2018), https://www.semanticscholar.org/paper/7208659bc1d27939c51383eee8c9df4a940d7c7b; score 4, cited by 12; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+- **Ramanujan-type partial theta identities and conjugate Bailey pairs, II. Multisums** — Byungchan Kim, Jeremy Lovejoy (2017), https://www.semanticscholar.org/paper/cc8615cff9a8b9b1ce387205c014c6c385f4bdc3; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+- **Perspectives on mock modular forms** — Amanda Folsom (2017), https://www.semanticscholar.org/paper/db3619feb093f0be72f41b2310bdf691429d549a; score 4, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms
+- **PDF hosted at the Radboud Repository of the Radboud University** — Kathrin Bringmann (2017), https://www.semanticscholar.org/paper/7b9ea6746ce18f88f39130aa06c40b368b90169e; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Odd-balanced unimodal sequences and related functions: parity, mock modularity and quantum modularity** — Byungchan Kim, Subong Lim, Jeremy Lovejoy (2016), https://www.semanticscholar.org/paper/6145463e469d46bcde50b22a1aa6b5233ad587e4; score 4, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms
+- **Exotic Bailey–Slater SPT-functions II: Hecke–Rogers-type double sums and Bailey pairs from groups A, C, E** — F. Garvan, Chris Jennings-Shaffer (2015), arXiv:1501.06843; score 4, cited by 21
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Universal mock theta functions and two-variable He
+  - Abstract We investigate spt-crank-type functions arising from Bailey pairs. We recall four spt-type functions corresponding to the Bailey pairs A1, A3, A5, and A7 of Slater and given four new spt-type functions corresponding to Bailey pairs C1, C5, E2, and E4. Each of these functions can be thought of as a count on the number of appearances of the smallest part in certain integer partitions. We pr…
+- **Threefield identities and simultaneous representations of primes by binary quadratic forms** — Eric T. Mortenson (2012), arXiv:1208.1412; score 4, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms
+  - Abstract Kaplansky [2003] proved a theorem on the simultaneous representation of a prime p by two different principal binary quadratic forms. Later, Brink found five more like theorems and claimed that there were no others. By putting Kaplansky-like theorems into the context of threefield identities after Andrews, Dyson, and Hickerson, we find that there are at least two similar results not on Bri…
+- **HARMONIC MAASS FORMS , MOCK MODULAR FORMS , AND QUANTUM MODULAR FORMS** — Ken Ono (2012), https://www.semanticscholar.org/paper/40efdaf8777634c2cb315b2318d77c26f33a0043; score 4, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **On the modularity of the unified WRT invariants of certain Seifert manifolds** — Kathrin Bringmann, K. Hikami, Jeremy Lovejoy (2011), https://www.semanticscholar.org/paper/90c433d206a4f1663d7647ef19bbfa3d359b0af2; score 4, cited by 28; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **A note on the rank parity function** — A. Patkowski (2010), https://www.semanticscholar.org/paper/ea4926f9628a7e421425fc4a6a1fd02b066110de; score 4, cited by 9; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **50 Years of Bailey’s Lemma** — S. O. Warnaar (2009), arXiv:0910.2062; score 4, cited by 127; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  - Half a century ago, The Proceedings of the London Mathematical Society published W. N. Bailey’s influential paper Identities of the Rogers-Ramanujan type [16]. The main result therein, which was inspired by Rogers’ second proof of the Rogers-Ramanujan identities [49] (and also [48,28,15]), is what is now known as Bailey’s lemma. To celebrate the occasion of the lemma’s fiftiest birthday we present…
+- **ON THE UNIFIED WRT INVARIANTS OF TWO SEIFERT MANIFOLDS** — K. Hikami, Jeremy Lovejoy (2009), https://www.semanticscholar.org/paper/f4058ead9cec507d053f88a049efe916bf5f27f3; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Partitions With Distinct Evens** — G. Andrews (2009), https://www.semanticscholar.org/paper/e3ea8a122ff9a2e9f9173a17ec92858e6a0f3226; score 4, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **MULTIPLICATIVE q-HYPERGEOMETRIC SERIES ARISING FROM REAL QUADRATIC FIELDS** — Kathrin Bringmann, B. Kane (2008), arXiv:0812.4397; score 4, cited by 28; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  - Andrews, Dyson, and Hickerson showed that 2 q-hypergeometric series, going back to Ramanujan, are related to real quadratic fields, which explains interesting properties of their Fourier coefficients. There is also an interesting relation of such series to automorphic forms. Here we construct more such examples arising from interesting combinatorial statistics.
+- **A new general conjugate Bailey pair** — Michael J. Rowell (2008), https://www.semanticscholar.org/paper/ab9ffeb0adb8ccfd58b1002537185bc1bf7236b5; score 4, cited by 15; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Unearthing the visions of a master: harmonic Maass forms and number theory** — Ken Ono (2008), https://www.semanticscholar.org/paper/2c03a20b9196a21c463e1e0ec97964b1945a4d59; score 4, cited by 239; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **A FAMILY OF LACUNARY PARTITION FUNCTIONS** — A. Patkowski (2008), https://www.semanticscholar.org/paper/4f6f9e43e3e769748ed8d2393e9cd9da9aa58618; score 4, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Your hit parade: The top ten most fascinating formulas in Ramanujan's lost notebook** — G. Andrews, B. Berndt (2008), https://www.semanticscholar.org/paper/d2603b7536d8d9a25ce3fe5e1251b36d908ef0e2; score 4, cited by 14; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Chapter 2 Partitions With Distinct Evens** — G. Andrews (2008), https://www.semanticscholar.org/paper/31b4d0d3ab52ae8afa83a94f393c9dd66bfcfe30; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **n-color overpartitions, twister divisor functions, and Rogers-Ramanujan identities** — Jeremy Lovejoy, Olivier Mallet (2008), https://www.semanticscholar.org/paper/cfdfd2700dbf660adf417bbebf3fa26f5fdc1dad; score 4, cited by 17; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Hecke Type Formula for Unified Witten–Reshetikhin–Turaev Invariants as Higher-Order Mock Theta Functions** — K. Hikami (2007), https://www.semanticscholar.org/paper/ebde800430486081b08af2c8e0f06c35c5e7ad74; score 4, cited by 22
+  - via: cites: The fifth and seventh order mock theta functions
+- **The Bailey transform and conjugate Bailey pairs** — Michael J. Rowell (2007), https://www.semanticscholar.org/paper/e8d8f3a54fee013ea9df9426fb3c65834008d8d9; score 4, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Conjugate Bailey pairs. From configuration sums and fractional-level string functions to Bailey's lemma** — A. Schilling, S. O. Warnaar (2002), https://www.semanticscholar.org/paper/39dbdf45be0fcf9d7900f023f12717a746771342; score 4, cited by 31; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Lacunary partition functions** — Jeremy Lovejoy (2002), https://www.semanticscholar.org/paper/34f94afaf5af4db00846078aaf2181dcb7647bd1; score 4, cited by 35; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Bailey’s Transform, Lemma, Chains and Tree** — G. Andrews (2001), https://www.semanticscholar.org/paper/b82ca3f09bcb488db6f442f52cd68174256fd25e; score 4, cited by 98; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Conjugate Bailey pairs** — A. Schilling, S. O. Warnaar (1999), arXiv:math/9906092; score 4, cited by 22; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+  - In this paper it is shown that the one-dimensional configuration sums of the  solvable lattice models of Andrews, Baxter and Forrester and the string functions  associated with admissible representations of the affine Lie algebra A$_1^{(1)}$ as  introduced by Kac and Wakimoto can be exploited to yield a very general class of conjugate  Bailey pairs. Using the recently established fermionic or cons…
+- **FROM CONFIGURATION SUMS AND FRACTIONAL-LEVEL STRING FUNCTIONS TO** — A. Schilling, S. O. Warnaar (1999), https://www.semanticscholar.org/paper/dfd2318bf13cc168d6b1476cbd27a654685cf03a; score 4, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Balanced3ϕ2Summation Theorems forU(n) Basic Hypergeometric Series** — S. C. Milne (1997), https://www.semanticscholar.org/paper/8b4a9f8ce06f368f1a5624c96f89f2e7cef398b4; score 4, cited by 65; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Consequences of the Al and Cl Bailey transform and Bailey lemma** — S. C. Milne, G. M. Lilly (1995), https://www.semanticscholar.org/paper/dbca305970aa1b3f861f2a8502c069a05ff59ea5; score 4, cited by 72; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **TheCℓ Bailey transform and Bailey lemma** — Gleen M. Lilly, S. C. Milne (1993), https://www.semanticscholar.org/paper/1f331a8430f6395c3b884142ba635a5676e379d8; score 4, cited by 38; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Ramanujan and hypergeometric and basic hypergeometric series** — R. Askey (1990), https://www.semanticscholar.org/paper/729ca6e692e0c740436d498bc134b4b8f107f0a7; score 4, cited by 48; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Ramanujan and hypergeometric and basic hypergeometric series** — R. Askey (1990), https://www.semanticscholar.org/paper/4548d98ac989566041a23b606e21734aef1729b8; score 4, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Multiplicative properties of η-products** — B. Gordon, Dale Sinor (1989), https://www.semanticscholar.org/paper/27e29fd24a989475c65c1e61fd14d7b6d8d768e0; score 4, cited by 72; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **On the Proofs of the Rogers-Ramanujan Identities** — G. Andrews (1989), https://www.semanticscholar.org/paper/7e6a67977a7d3f6aacf56dc5e4cc866c81f69112; score 4, cited by 38; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Ramanujan—100 years old (fashioned) or 100 years new (fangled)?** — B. Berndt (1988), https://www.semanticscholar.org/paper/88f671ceed47d29c81a763f7ab16fb59fcb5b303; score 4, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Recurrence coefficients of oscillatory Jacobi orthogonal polynomials and difference equations** — Xun Zhou, Shulin Lyu (2026), https://www.semanticscholar.org/paper/7609d66d7433dedb26e11f7302a7c0f21a021ced; score 3, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In recent work, ladder operators adapted to monic orthogonal polynomials of Jacobi-type with the parameters α, β > −1, both conventional and translated, have been constructed. Using these ladder operators alongside two compatibility conditions, we derive difference equations for the recurrence coefficients of the orthogonal polynomials associated with the classical and shifted Jacobi weight functi…
+- **On biorthogonal polynomials and deformed Volterra hierarchies** — Shi-Hao Li, Jin-Hao Zhang (2026), https://www.semanticscholar.org/paper/00ee0608d584fd38bc1f88929b36561bc7c82a21; score 3, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we investigate a family of biorthogonal polynomials arising from the Ising model coupled to two-dimensional quantum gravity. In contrast to the standard three-term recurrence relations characteristic of ordinary orthogonal polynomials, these biorthogonal polynomials satisfy a recurrence relation with a gap of 2. This structural peculiarity naturally gives rise to an integrable hiera…
+- **Rising factorials and hypergeometric functions** — C. D. da Fonseca, A. G. Shannon (2026), https://www.semanticscholar.org/paper/4bb1b6e3061e4ac46acdd429364ecc418ecc9c22; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - This note considers factorial binomial coefficients, focusing on both rising and falling factorial powers and their generalisations. We recall a factorial-binomial formulation of classical hypergeometric identities, including Saalschütz’s ₃F₂ summation, and highlight the combinatorial structure underlying the coefficients. For Type 2 rising factorial binomial coefficients we establish a Pascal-typ…
+- **Several new families of two-parameter mock theta functions** — Hanfei Song, Chun Wang (2026), https://www.semanticscholar.org/paper/a12685b764514f1507c3af38e004f4ffa533754c; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **On the modularity of the odd rank generating functions** — Ren-Rong Mao (2026), arXiv:2606.21870; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - To provide partition-theoretic interpretations to Watson's the third-order mock theta function $\omega(q)$, Andrews defined the odd Durfee symbols and odd ranks. Motivated by Andrews'work, arithmetic properties of odd ranks are widely studied recently. In this paper, we obtain transformation formulas of the odd rank generating functions, which are used to construct families of weak Maass forms and…
+- **Asymmetric bilateral Bailey pairs and Rogers-Ramanujan type identities** — Xiang-Xing Liu, Lisa Hui Sun (2026), arXiv:2605.06217; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - The theory of Bailey's transform provides a systematic method for deriving $q$-identities, the key factor of which is the Bailey pair. The concept of Bailey pair was first extended to bilateral version by Paule. In this paper, following Rogers'work on Fourier series, we derive two asymmetric bilateral Bailey pairs. By inserting them into the bilateral Bailey chains, we obtain several identities of…
+- **On two sixth-order mock theta function identities** — Hanfei Song (2026), https://www.semanticscholar.org/paper/3bec3faffdd19625afbfd2a36c7ca8d1c99432d3; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **On odd-spin $A_{1}^{(1)}$-string functions, cross-spin identities, and mock theta conjecture-like identities** — Stepan Konenkov, Eric T. Mortenson (2026), arXiv:2603.08437; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Determining the explicit forms and modularity for string functions and branching coefficients for Kac--Moody algebras after Kac, Peterson, and Wakimoto is a long-standing, yet wide-open, problem and recently a connection has been made between positive admissible-level $A_{1}^{(1)}$-string functions and Ramanujan's mock theta functions. In this paper we obtain the polar-finite decomposition for the…
+- **Restricted Overpartitions and concave compositions: their modularity and asymptotics** — Koustav Banerjee, Kathrin Bringmann, Atul Dixit (2026), arXiv:2601.03998; score 3, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper we study restricted overpartitions and concave compositions. In several cases the resulting generating functions involve simultaneously modular forms, mock theta functions, mock Maass theta functions, and false theta functions, illustrating the appearance of mixed modular structures in restricted partition problems. Moreover, we obtain their asymptotic main terms. We also study relat…
+- **New mock theta conjectures part II** — Richard J. McIntosh (2025), https://www.semanticscholar.org/paper/6abeab48d569e377505114274510dcd477321699; score 3, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Some Multi-Sum Rogers–Ramanujan Type Identities and Mock Theta Functions** — Su-Ping Cui (2025), https://www.semanticscholar.org/paper/123e3f87cd9e6e46748611390d9719c5a61210b3; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Bilateral Two-Parameter Mock Theta Functions and Related Applications** — Chun Wang (2025), arXiv:2510.15185; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In this paper, we investigate new relationships for bilateral series related to two-parameter mock theta functions, which lead to many identities concerning the bilateral mock theta functions. In addition, interesting relations between the classical mock theta functions and the bilateral series are also concluded.
+- **Congruences for the second order mock theta function B(q)** — Olivia X. M. Yao (2025), https://www.semanticscholar.org/paper/0d2c8f5e38072877ef75d05afd86c12323035257; score 3, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **RAMANUJAN, q-SERIES, AND MOCK THETA FUNCTIONS AT SPbU** — Eric T. Mortenson (2025), https://www.semanticscholar.org/paper/8d4134dc7131e8ea60332227bd764953998be1b6; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Proofs of Two Conjectural Identities on Partial Nahm Sums** — Changsong Shi, Liu-Quan Wang (2025), arXiv:2507.20270; score 3, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Recently, Wang and Zeng investigated modularity of partial Nahm sums and discovered 14 modular families of such sums. They confirmed modularity for 13 families and proposed a conjecture consisting of two Rogers--Ramanujan type identities for the remaining family. We prove these conjectural identities in two steps. First, employing a transformation formula involving two Bailey pairs, we transform t…
+- **Two 2/5-level mock theta conjecture-like identities** — Stepan Konenkov, Eric T. Mortenson (2025), arXiv:2506.01886; score 3, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Determining the explicit forms and modularity for string functions and branching coefficients for Kac–Moody algebras after Kac, Peterson, and Wakimoto is an important problem. In a pair of papers, Borozenets and Mortenson determined the explicit forms for fractional-level string functions for the Kac–Moody algebra A1(1)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepac…
+- **Symmetric relations related to mock theta functions** — Chun Wang (2025), https://www.semanticscholar.org/paper/3dec38f8f4302bf1744ce0081d8c4ec9b188c6be; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **The ranks of (a,b)-Fibonacci sequences and congruences for certain partition functions and Ramanujan's mock theta functions** — Ernest X. W. Xia (2025), https://www.semanticscholar.org/paper/205367d1d915f060dcb746eefedd7a22af6852cc; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Abstract In this paper, employing some identities due to Newman, we present a new method for discovering infinite families of congruences and strange congruences for c ⁢ ( n ) {c(n)} which is defined by ∑ n = 0 ∞ c ⁢ ( n ) ⁢ q n = ∏ k = 1 ∞ ( 1 - q k ) r ⁢ ( 1 - q k ⁢ t ) s . \sum_{n=0}^{\infty}c(n)q^{n}=\prod_{k=1}^{\infty}(1-q^{k})^{r}(1-q^{kt})^{s}. Here r , s , t {r,s,t} are some integers with…
+- **The bilateral Bailey pairs and Hecke-type series** — Li-Jun Hao, Jia-Yi Wei, Lan Xia (2025), https://www.semanticscholar.org/paper/2a630a6e8f0784e4c0369ee4f38c255520914348; score 3, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Bailey pairs and quantum q-series identities. I. The classical identities** — Jehanne Dousse, Jeremy Lovejoy (2025), arXiv:2509.21230; score 3, cited by 1; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: The fifth and seventh order mock theta functions
+  - We use Bailey pairs to prove q-series identities at roots of unity due to Cohen and Bryson–Ono–Pitman–Rhoades. The proofs use Bailey pairs with quadratic forms developed in the study of mock theta functions. In addition to the standard Bailey lemma, we require some changes-of-base established by Bressoud–Ismail–Stanton. We then embed the identities in infinite families using the Bailey chain.
+- **Some identities of the sums-of-tails type** — Atul Dixit, Gaurav Kumar, Aviral Srivastava (2025), arXiv:2508.04365; score 3, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - A new sums-of-tails identity involving two parameters b and d is obtained and is used to derive more results of similar type. One of Ramanujan’s sums-of-tails identities from the Lost Notebook is shown to be a special case of our result. In the course of deriving Ramanujan’s identity, we obtain a new result of combinatorial significance. Two new representations for an infinite series associated to…
+- **100 Years of mock theta functions** — G. Andrews (2024), https://www.semanticscholar.org/paper/11e31c7be12ac45d3ca9da3f3b620d728e383a0c; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **A note on two of Ramanujan’s mock theta functions** — Richard J. McIntosh (2024), https://www.semanticscholar.org/paper/0b1603dd155299e7f92e521d6d8aec062aec37e8; score 3, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In the “Lost” Notebook Ramanujan defined two mock theta functions (which we denote by ϕR\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\phi _{{}_R}$$\end{document} and ξR\documentclass[12pt]{minimal} \usepackage{amsma…
+- **Short proofs of Ramanujan-like identities for the eighth order mock theta function V0(q)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} ** — Eric T. Mortenson (2023), arXiv:2308.16144; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Using Appell function properties we give short proofs of Ramanujan-like identities for the eighth order mock theta function V0(q)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$V_0(q)$$\end{document} after work of Chan…
+- **Splitting Appell functions in terms of single quotients of theta functions** — Eric T. Mortenson, Dilshod Urazov (2023), arXiv:2305.08472; score 3, cited by 4
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Ramanujan's last letter to Hardy introduced the world to mock theta functions, and the mock theta function identities found in Ramanujan's lost notebook added to their intriguing nature. For example, we find the four tenth-order mock theta functions and their six identities. The six identities themselves are of a spectacular nature and were first proved by Choi. We also find over eight sixth-order…
+- **A general formula for Hecke-type false theta functions** — Eric T. Mortenson (2022), arXiv:2212.13236; score 3, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - <p>In recent work where Matsusaka generalized the relationship between Habiro-type series and false theta functions after Hikami, he decomposed five families of Hecke-type double-sums of the form <disp-formula content-type="math/mathml"> <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" alttext="left-parenthesis sigma-summation Underscript r comma s greater-than-or-equal-to 0 Endscripts min…
+- **An infinite family of vector-valued mock theta functions** — N. Andersen, Clayton Williams (2022), arXiv:2212.08574; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We exhibit an infinite family of vector-valued mock theta functions indexed by positive integers coprime to 6. These are built from specializations of Dyson’s rank generating function and related functions studied by Watson, Gordon, and McIntosh. The associated completed harmonic Maass forms transform according to the Weil representation attached to a rank one lattice. This strengthens a 2010 resu…
+- **New families of mock theta functions and partial fraction decomposition** — Olivia X. M. Yao (2022), https://www.semanticscholar.org/paper/6f837dff640190a0699978ee5f97330e01102795; score 3, cited by 3
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Quantum q-series identities** — Jeremy Lovejoy (2022), https://www.semanticscholar.org/paper/7be1651f163ef14223c2214f387c6326d4ce6d96; score 3, cited by 10; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - As analytic statements, classical $q$-series identities are equalities between power series for $|q|<1$. This paper concerns a different kind of identity, which we call a quantum $q$-series identity. By a quantum $q$-series identity we mean an identity which does not hold as an equality between power series inside the unit disk in the classical sense, but does hold on a dense subset of the boundar…
+- **Some new representations of Hikami's second-order mock theta function D5(q)  \mathfrak{D}_5(q)** — Qiuxia Hu (2021), https://www.semanticscholar.org/paper/e885f9deda936e6fa8f3b794e74ff61503b5021b; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Abstract: In this paper, a second-order mock theta function D5(q) given by Hikami [11] is studied. By using basic hypergeometric transformation formulae, we attain some new representations of Hikami’s mock theta function D5(q) . Meanwhile, dual nature of bilateral series associated to mock theta function D5(q) is also discussed.
+- **Generalizations of Dyson’s rank on overpartitions** — Alice X. H. Zhao (2021), arXiv:2108.08639; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We introduce a statistic on overpartitions called the [Formula: see text]-rank. When there are no overlined parts, this coincides with the [Formula: see text]-rank of a partition introduced by Garvan. Moreover, it reduces to the D-rank of an overpartition when [Formula: see text]. The generating function for the [Formula: see text]-rank of overpartitions is given. We also establish a relation betw…
+- **On the vanishing of some mock theta functions at odd roots of unity** — M. el Bachraoui (2021), arXiv:2106.12953; score 3, cited by 1
+  - via: cites: The fifth and seventh order mock theta functions
+  - We consider the problem of whether or not certain mock theta functions vanish at the roots of unity with an odd order. We prove for any such function f(q) that there exists a constant C>0\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \…
+- **Several new product identities in relation to Rogers–Ramanujan type sums and mock theta functions** — Alexandru Pascadi (2021), https://www.semanticscholar.org/paper/fc99728e45436eeb98716c57fc06238533e2b438; score 3, cited by 2
+  - via: cites: The fifth and seventh order mock theta functions
+- **Two New Bailey Lattices and Their Applications** — Zeya Jia, B. Khan, Praveen Agarwal, Qiuxia Hu (2021), https://www.semanticscholar.org/paper/b97186679907c45526c0a8bfc51e7f4ad9c3c611; score 3, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - In our present investigation, we develop two new Bailey lattices. We describe a number of q-multisums new forms with multiple variables for the basic hypergeometric series which arise as consequences of these two new Bailey lattices. As applications, two new transformations for basic hypergeometric by using the unit Bailey pair are derived. Besides it, we use this Bailey lattice to get some kind o…
+- **A heuristic guide to evaluating triple-sums** — Eric T. Mortenson (2020), arXiv:2012.05102; score 3, cited by 6
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - International audience    Using a heuristic that relates Appell-Lerch functions to divergent partial theta functions one can expand Hecke-type double-sums in terms of Appell-Lerch functions. We give examples where the heuristic can be used as a guide to evaluate analogous triple-sums in terms of Appell-Lerch functions or false theta functions. 
+- **OVERPARTITIONS RELATED TO THE MOCK THETA FUNCTION** — Bernard L. S. Lin (2020), https://www.semanticscholar.org/paper/ee916cb454c31862437ef52fea675b9fbe94921e; score 3, cited by 3
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - <jats:p>Recently, Brietzke, Silva and Sellers [‘Congruences related to an eighth order mock theta function of Gordon and McIntosh’, <jats:italic>J. Math. Anal. Appl.</jats:italic><jats:bold>479</jats:bold> (2019), 62–89] studied the number <jats:inline-formula><jats:alternatives><jats:inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" mime-subtype="png" mimetype="image" xlink:href="S0004972…
+- **Dyson’s rank, overpartitions, and universal mock theta functions** — Helen W. J. Zhang (2020), https://www.semanticscholar.org/paper/92e1418e8cc17a8e390730a58000353b789f25ae; score 3, cited by 6
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Abstract In this paper, we decompose  $\overline {D}(a,M)$  into modular and mock modular parts, so that it gives as a straightforward consequencethe celebrated results of Bringmann and Lovejoy on Maass forms. Let  $\overline {p}(n)$  be the number of partitions of n and  $\overline {N}(a,M,n)$  be the number of overpartitions of n with rank congruent to a modulo M. Motivated by Hickerson and Mort…
+- **Eulerian series, zeta functions and the arithmetic of partitions** — Robert Schneider (2020), arXiv:2008.04243; score 3, cited by 23; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In this Ph.D. dissertation (2018, Emory University) we prove theorems at the intersection of the additive and multiplicative branches of number theory, bringing together ideas from partition theory, $q$-series, algebra, modular forms and analytic number theory. We present a natural multiplicative theory of integer partitions (which are usually considered in terms of addition), and explore new clas…
+- **Several new product identities in relation to two-variable Rogers-Ramanujan type sums and mock theta functions** — Alexandru Pascadi (2020), arXiv:2009.05878; score 3, cited by 2
+  - via: cites: The fifth and seventh order mock theta functions
+  - Product identities in two variables $x, q$ expand infinite products as infinite sums, which are linear combinations of theta functions; famous examples include Jacobi's triple product identity, Watson's quintuple identity, and Hirschhorn's septuple identity. We view these series expansions as representations in canonical bases of certain vector spaces of quasiperiodic meromorphic functions (relate…
+- **Hecke-type identities associated with definite quadratic forms** — B. He (2020), arXiv:2003.07359; score 3, cited by 1
+  - via: cites: The fifth and seventh order mock theta functions
+  - Since the study by Jacobi and Hecke, Hecke-type series have received a lot of attention. Unlike such series associated with indefinite quadratic forms, identities on Hecke-type series associated with definite quadratic forms are quite rare in the literature. Motivated by the works of Liu, we first establish many parameterized identities with two parameters by employing different $q$-transformation…
+- **Hecke-type series involving infinite products** — B. He (2020), arXiv:2003.05418; score 3, cited by 2
+  - via: cites: The fifth and seventh order mock theta functions
+  - Since the study by Jacobi and Hecke, Hecke-type series have received extensive attention. Especially, Hecke-type series involving infinite products have attracted broad interest among many mathematicians including Kac, Peterson, Andrews, Bressoud and Liu. Motivated by the works of these people, we study Hecke-type series involving infinite products. In particular, we establish some Hecke-type seri…
+- **ON GENERALIZED THIRD ORDER MOCK THETA FUNCTIONS** — Pramod Kumar Rawat, H. Srivastava (2020), https://www.semanticscholar.org/paper/17d5a8c6c88ec976ad16fcb07af81d8a1ac79906; score 3, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Two identities on the mock theta function V0(q)** — Ren-Rong Mao (2019), https://www.semanticscholar.org/paper/ac7c30f1afd97f248239fd18d9b6c251470b342a; score 3, cited by 14
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Abstract In this paper, applying the theory of (mock) modular forms and Zwegers' results on Appell-Lerch sums, we establish two identities on the eighth-order mock theta function V 0 ( q ) . Using these identities, we prove some congruences for V 0 ( q ) .
+- **Third-order mock theta functions** — Qiuxia Hu, Hanfei Song, Zhi-Zheng Zhang (2019), https://www.semanticscholar.org/paper/7b0e9742918f7f73a46dc72f79a3ed8ef19a3e41; score 3, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In [G. E. Andrews and B. C. Berndt, Ramanujan’s Lost Notebook, Part II (Springer, New York, 2009), Entry 3.4.7, p. 67; Y.-S. Choi, The basic bilateral hypergeometric series and the mock theta functions, Ramanujan J. 24(3) (2011) 345–386; B. Chen, Mock theta functions and Appell–Lerch sums, J. Inequal Appl. 2018(1) (2018) 156; E. Mortenson, Ramanujan’s radial limits and mixed mock modular bilateral…
+- **ARITHMETIC PROPERTIES OF COEFFICIENTS OF THE MOCK THETA FUNCTION $B(q)$** — Ren-Rong Mao (2019), https://www.semanticscholar.org/paper/2ec6499c699d61cd7f69dfd5c9112b5c53401017; score 3, cited by 9
+  - via: cites: The fifth and seventh order mock theta functions
+  - We investigate the arithmetic properties of the second-order mock theta function $B(q)$ and establish two identities for the coefficients of this function along arithmetic progressions. As applications, we prove several congruences for these coefficients.
+- **Some q-transformation formulas and Hecke type identities** — C. Wang, Shane Chern (2019), https://www.semanticscholar.org/paper/7027e1b4876622cae8871d583a00c6161a07d545; score 3, cited by 7
+  - via: cites: The fifth and seventh order mock theta functions
+  - In this paper, we establish certain transformations on basic hypergeometric series. Some applications of these transformation formulas to Hecke type identities will be discussed. We also study other [Formula: see text]-series transformations that may lead to certain Rogers–Ramanujan type identities.
+- **New Fifth and Seventh Order Mock Theta Function Identities** — F. Garvan (2019), arXiv:1907.04803; score 3, cited by 9
+  - via: cites: The fifth and seventh order mock theta functions
+  - We give simple proofs of Hecke–Rogers indefinite binary theta series identities for the two Ramanujan’s fifth order mock theta functions χ0(q)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\chi _0(q)$$\end{document} a…
+- **Partitions and the Maximal Excludant** — Shane Chern (2019), arXiv:1905.06304; score 3, cited by 16; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - For each nonempty integer partition $\pi$, we define the maximal excludant of $\pi$ as the largest nonnegative integer smaller than the largest part of $\pi$ that is not itself a part. Let $\sigma\!\operatorname{maex}(n)$ be the sum of maximal excludants over all partitions of $n$. We show that the generating function of $\sigma\!\operatorname{maex}(n)$ is closely related to a mock theta function …
+- **Four identities related to third-order mock theta functions** — Su-Ping Cui, Nancy S. S. Gu, Chen-Yang Su (2018), arXiv:1812.00213; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Ramanujan presented four identities for third-order mock theta functions in his Lost Notebook. In 2005, with the aid of complex analysis, Yesilyurt first proved these four identities. Recently, Andrews et al. proved these identities by using q-series. In this paper, using some identities for the universal mock theta function g(x;q)=x-1-1+∑n=0∞qn2(x;q)n+1(qx-1;q)n,\documentclass[12pt]{minimal} \use…
+- **Properties of Lerch Sums and Ramanujan's Mock Theta Functions.** — N. Bagis (2018), arXiv:1808.07970; score 3, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In this article we study properties of Ramanujan's mock theta functions that can be expressed in Lerch sums. We mainly show that each Lerch sum is actually the integral of a Jacobian theta function (here we show that for $\vartheta_3(t,q)$ and $\vartheta_4(t,q)$) and the $\sec-$function. We also prove some modular relations and evaluate the Fourier coefficients of a class of Lerch sums.
+- **Proofs of some conjectures of Chan on Appell–Lerch sums** — Nayandeep Deka Baruah, N. Begum (2018), arXiv:1807.03957; score 3, cited by 5
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - On page 3 of his lost notebook, Ramanujan defines the Appell–Lerch sum $$\begin{aligned} \phi (q):=\sum _{n=0}^\infty \dfrac{(-q;q)_{2n}q^{n+1}}{(q;q^2)_{n+1}^2}, \end{aligned}$$ ϕ ( q ) : = ∑ n = 0 ∞ ( - q ; q ) 2 n q n + 1 ( q ; q 2 ) n + 1 2 , which is connected to some of his sixth order mock theta functions. Let $$\sum _{n=1}^\infty a(n)q^n:=\phi (q)$$ ∑ n = 1 ∞ a ( n ) q n : = ϕ ( q ) . In t…
+- **$M_2$-Ranks of overpartitions modulo $6$ and $10$** — Helen W. J. Zhang (2018), arXiv:1805.03780; score 3, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In this paper, we obtain inequalities on $M_2$-ranks of overpartitions modulo $6$. Let $\overline{N}_2(s,m,n)$ to be the number of overpartitions of $n$ whose $M_2$-rank is congruent to $s$ modulo $m$. For $M_2$-ranks modulo $3$, Lovejoy and Osburn derived the generating function of $\overline{N}_2(s,3,n)-\overline{N}_2(t,3,n)$, which implies the inequalities $\overline{N}_2(0,3,n)\geq\overline{N}…
+- **Generalized Lambert Series Identities and Applications in Rank Differences** — Bin Wei, Helen W. J. Zhang (2018), arXiv:1801.04643; score 3, cited by 3
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In this article, we prove two identities of generalized Lambert series. By introducing what we call $\mathcal{S}$-series, we establish relationships between multiple generalized Lambert series and multiple infinite products. Compared with Chan's work, these new identities are useful in generating various formulas for generalized Lambert series with the same poles. Using these formulas, we study th…
+- **Tenth Order Mock Theta Functions: Part IV** — G. Andrews, B. Berndt (2018), https://www.semanticscholar.org/paper/a9652f7dddad28d88dd77492a167c1b562f4d7b3; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Tenth Order Mock Theta Functions: Part I, The First Four Identities** — G. Andrews, B. Berndt (2018), https://www.semanticscholar.org/paper/0386feb45166ce20b18fd9ad866a99feb7d36967; score 3, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Mock Theta Functions in Ramanujan's Lost** — G. H. Hardy (2018), https://www.semanticscholar.org/paper/6115992af4fc9b3625359f92e9d33b6bf84550a3; score 3, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **On ranks and cranks of partitions modulo 4 and 8** — Eric T. Mortenson (2017), arXiv:1707.02674; score 3, cited by 24
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Abstract Denote by p ( n ) the number of partitions of n and by N ( a , M ; n ) the number of partitions of n with rank congruent to a modulo M. By considering the deviation D ( a , M ) : = ∑ n = 0 ∞ ( N ( a , M ; n ) − p ( n ) M ) q n , we give new proofs of recent results of Andrews, Berndt, Chan, Kim and Malik on mock theta functions and ranks of partitions. By considering deviations of cranks,…
+- **Some identities for Appell–Lerch sums and a universal mock theta function** — Richard J. McIntosh (2017), https://www.semanticscholar.org/paper/93b7b2390dcc49718217a34cd0bb5c5e820cceb1; score 3, cited by 6
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Hecke-type formulas for families of unified Witten-Reshetikhin-Turaev invariants** — K. Hikami, Jeremy Lovejoy (2017), https://www.semanticscholar.org/paper/28f17e978fd56d0f72e26896a67a57588afd84bf; score 3, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Jacobi’s triple product, mock theta functions, unimodal sequences and the q-bracket** — Robert Schneider (2016), arXiv:1608.07842; score 3, cited by 7; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In Ramanujan’s final letter to Hardy, he listed examples of a strange new class of infinite series he called “mock theta functions”. It turns out all of these examples are essentially specializations of a so-called universal mock theta function [Formula: see text] of Gordon–McIntosh. Here we show that [Formula: see text] arises naturally from the reciprocal of the classical Jacobi triple product—a…
+- **Jacobi's triple product, mock theta functions, and the $q$-bracket** — Robert Schneider (2016), https://www.semanticscholar.org/paper/c60377e393893eeb2cad0c456c11d20ef6d81874; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Optimal mock Jacobi theta functions** — Miranda C. N. Cheng, J. Duncan (2016), arXiv:1605.04480; score 3, cited by 111
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We classify the optimal mock Jacobi forms of weight one with rational coefficients. The space they span is thirty-four-dimensional, and admits a distinguished basis parameterized by genus zero groups of isometries of the hyperbolic plane. We show that their Fourier coefficients can be expressed explicitly in terms of singular moduli, and obtain positivity conditions which distinguish the optimal m…
+- **Mock Theta Function Identities Deriving from Bilateral Basic Hypergeometric Series** — J. Mc Laughlin (2016), arXiv:1906.11997; score 3, cited by 7; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - The bilateral series corresponding to many of the third-, fifth-, sixth- and eighth order mock theta functions may be derived as special cases of $_2\psi_2$ series \[ \sum_{n=-\infty}^{\infty}\frac{(a,c;q)_n}{(b,d;q)_n}z^n. \] Three transformation formulae for this series due to Bailey are used to derive various transformation and summation formulae for both these mock theta functions and the corr…
+- **On the Universal Mock Theta Function $$g_{{{\scriptstyle 2}}}$$ and Zwegers’ $$\mu $$-Function** — Richard J. McIntosh (2016), https://www.semanticscholar.org/paper/170a97e48c43e87954dc27cb82724e7d46700dc4; score 3, cited by 3
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Transformation properties for Dyson’s rank function** — F. Garvan (2016), arXiv:1601.05781; score 3, cited by 22
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - At the 1987 Ramanujan Centenary meeting Dyson asked for a coherent group-theoretical structure for Ramanujan's mock theta functions analogous to Hecke's theory of modular forms. Many of Ramanujan's mock theta functions can be written in terms of $R(\zeta,q)$, where $R(z,q)$ is the two-variable generating function of Dyson's rank function and $\zeta$ is a root of unity. Building on earlier work of …
+- **On the mock-theta behavior of Appell–Lerch series** — Changgui Zhang (2015), https://www.semanticscholar.org/paper/0b78e6db05c7eb0dd66b94fe8c3fa4997193c96f; score 3, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **The Mordell integral, quantum modular forms, and mock Jacobi forms** — Bobbie Chern, Robert C. Rhoades (2015), https://www.semanticscholar.org/paper/19c91d5a71d94e9bc8628b5736d31ade52621435; score 3, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - AbstractIt is explained how the Mordell integral ∫Reπiτx2−2πzxcosh(πx)dx  $$\int_{\mathbb R} \frac{e^{\pi i \tau x^{2} - 2\pi zx}}{\cosh(\pi x)} dx $$     unifies the mock theta functions, partial (or false) theta functions, and some of Zagier’s quantum modular forms. As an application, we exploit the connections between q-hypergeometric series and mock and partial theta functions to obtain finite…
+- **On recursions for coefficients of mock theta functions** — Song-Heng Chan, Ren-Rong Mao, Robert Osburn (2015), arXiv:1502.01429; score 3, cited by 3
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We use a generalized Lambert series identity due to the first author to present q-series proofs of recent results of Imamoğlu, Raum and Richter concerning recursive formulas for the coefficients of two 3rd order mock theta functions. Additionally, we discuss an application of this identity to other mock theta functions.Mathematics Subject ClassificationPrimary: 33D15; Secondary: 11F30
+- **Ramanujan’s fifth order and tenth order mock theta functions - a generalization** — Bhaskar Srivastava (2015), https://www.semanticscholar.org/paper/44712c4c40a047a10aa3e4804b22fa00ba6f1ded; score 3, cited by 1
+  - via: cites: The fifth and seventh order mock theta functions
+  - A generalization of Ramanujan’s fifth order and tenth order mock theta functions is given. It is shown that these belong to the family of Fq-functions. Using the properties of Fq-functions, relationship is given between these generalized fifth order mock theta functions of the first group with the generalized functions of the second group. The same is done for the generalized functions of the tent…
+- **Partitions associated with the Ramanujan/Watson mock theta functions ω(q), ν(q)and ϕ(q)** — G. Andrews, Atul Dixit, A. Yee (2015), https://www.semanticscholar.org/paper/a82a705b0c49c7bf2f4b171a8cdb289c1a2fc7fd; score 3, cited by 87; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - The generating function of partitions with repeated (resp. distinct) parts such that each odd part is less than twice the smallest part is shown to be the third order mock theta function ω(q) (resp. ν(−q)). Similar results for partitions with the corresponding restriction on each even part are also obtained, one of which involves the third order mock theta function ϕ(q). Congruences for the smalle…
+- **The Umbral Moonshine Module for the Unique Unimodular Niemeier Root System** — J. Duncan, J. Harvey (2014), arXiv:1412.8191; score 3, cited by 117
+  - via: cites: The fifth and seventh order mock theta functions
+  - We use canonically-twisted modules for a certain super vertex operator algebra to construct the umbral moonshine module for the unique Niemeier lattice that coincides with its root sublattice. In particular, we give explicit expressions for the vector-valued mock modular forms attached to automorphisms of this lattice by umbral moonshine. We also characterize the vector-valued mock modular forms a…
+- **Bailey Pairs With Free Parameters, Mock Theta Functions and Tubular Partitions** — G. Andrews (2014), https://www.semanticscholar.org/paper/147069360a4aa8bb638ea0b758dd1c7328a7ffd2; score 3, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Bailey Pairs With Free Parameters, Mock Theta Functions and Tubular Partitions** — G. Andrews (2014), https://www.semanticscholar.org/paper/36f77808ad1ee8f6433986aec0254f76d5ca3e03; score 3, cited by 8
+  - via: cites: The fifth and seventh order mock theta functions
+- **Ramanujan's Radial Limits and Mixed Mock Modular Bilateral q-Hypergeometric Series** — Eric T. Mortenson (2013), arXiv:1309.4162; score 3, cited by 16
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Abstract Using results from Ramanujan's lost notebook, Zudilin recently gave an insightful proof of a radial limit result of Folsom et al. for mock theta functions. Here we see that Mortenson's previous work on the dual nature of Appell–Lerch sums and partial theta functions and on constructing bilateral q-series with mixed mock modular behaviour is well suited for such radial limits. We present f…
+- **On two 10th-order mock theta identities** — Jeremy Lovejoy, Robert Osburn (2013), https://www.semanticscholar.org/paper/07599d8433d85329b3b5c245731224a4dab9e259; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Two-Variable Generalization of New Mock Theta Functions** — Bhaskar Srivastava (2013), https://www.semanticscholar.org/paper/ab503bacf5ae2febf37d761166a8e6c8ae8e8b18; score 3, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **On Ramanujan’s definition of mock theta function** — Robert C. Rhoades (2013), https://www.semanticscholar.org/paper/297937b818f682399275b22dbc1b86995efbdf86; score 3, cited by 19
+  - via: cites: The fifth and seventh order mock theta functions
+- **Bilateral Generalization of Fifth and Eighth Order Mock Theta Functions** — S. Saba (2013), https://www.semanticscholar.org/paper/2596150e7e21eb2403711dc79ab4ce57bf0c4029; score 3, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **On two 10th-order mock theta identities** — Jeremy Lovejoy, Robert Osburn (2012), arXiv:1209.2315; score 3, cited by 6
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We give short proofs of conjectural identities due to Gordon and McIntosh involving two 10th-order mock theta functions.
+- **On the dual nature of partial theta functions and Appell-Lerch sums** — Eric T. Mortenson (2012), arXiv:1208.6316; score 3, cited by 58; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Abstract In recent work, Hickerson and the author demonstrated that it is useful to think of Appell–Lerch sums as partial theta functions. This notion can be used to relate identities involving partial theta functions with identities involving Appell–Lerch sums. In this sense, Appell–Lerch sums and partial theta functions appear to be dual to each other. This duality theory is not unlike that foun…
+- **The Bailey chain and mock theta functions** — Jeremy Lovejoy, Robert Osburn (2012), arXiv:1201.6194; score 3, cited by 30
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Standard applications of the Bailey chain preserve mixed mock modularity but not mock modularity. After illustrating this with some examples, we show how to use a change of base in Bailey pairs due to Bressoud, Ismail and Stanton to explicitly construct families of q-hypergeometric multisums which are mock theta functions. We also prove identities involving some of these multisums and certain clas…
+- **A Survey of Classical Mock Theta Functions** — B. Gordon, Richard J. McIntosh (2012), https://www.semanticscholar.org/paper/1009aba096fcc2681602631ee5608da775c34781; score 3, cited by 157
+  - via: cites: The fifth and seventh order mock theta functions
+- **The Fourth and Eighth Order Mock Theta Functions** — Bhaskar Srivastava (2010), https://www.semanticscholar.org/paper/565dfbd0dad39c672c7fe84dfd7c79dfe21d47ec; score 3, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **On two fifth order mock theta functions** — S. Zwegers (2009), https://www.semanticscholar.org/paper/f289770bc552cb5511cc32d23d50b31697123e3c; score 3, cited by 16
+  - via: cites: The fifth and seventh order mock theta functions
+- **A Mock Theta Function of Second Order** — Bhaskar Srivastava (2009), https://www.semanticscholar.org/paper/b577013407fb5a2dbc96c3ca7fdbc2d92a16ef8b; score 3, cited by 2
+  - via: cites: The fifth and seventh order mock theta functions
+  - We consider the second-order mock theta function 𝒟5 (𝑞), which Hikami came across in his work on mathematical physics and quantum invariant of three manifold. We give their bilateral form, and show that it is the same as bilateral third-order mock theta function of Ramanujan. We also show that the mock theta function 𝒟5 (𝑞) outside the unit circle is a theta function and also write ℎ1(𝑞) as a coef…
+- **On Some Partitions Related to Q(√2)** — A. Patkowski (2009), https://www.semanticscholar.org/paper/e4e68b89a470a63f2f3ecb5017d4b777cb8abdab; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We offer some new identities for a bipartition function, which has a relation to a Hecke-type identity of Andrews. Further, we show this partition function is lacunary, and relate it to a real quadratic field.
+- **A short proof of the Mock Theta Conjectures using Maass forms** — Amanda Folsom (2008), https://www.semanticscholar.org/paper/d5744eb02fa453d91d7df12a74566abef49bf894; score 3, cited by 22
+  - via: cites: The fifth and seventh order mock theta functions
+- **Modular Forms on Schiermonnikoog: Mock theta functions, weak Maass forms, and applications** — Kathrin Bringmann (2008), https://www.semanticscholar.org/paper/da9747505ddb0bbf0f4c24c56f9d9ba0741ed6eb; score 3, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Mock Theta Functions Ranks and Maass Forms** — Ken Ono (2008), https://www.semanticscholar.org/paper/2342321434ff8a0cf9f565d91afde677d9b513cc; score 3, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Overpartitions and class numbers of binary quadratic forms** — Kathrin Bringmann, Jeremy Lovejoy (2007), arXiv:0712.0631; score 3, cited by 72; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We show that the Zagier–Eisenstein series shares its nonholomorphic part with certain weak Maass forms whose holomorphic parts are generating functions for overpartition rank differences. This has a number of consequences, including exact formulas, asymptotics, and congruences for the rank differences as well as q-series identities of the mock theta type.
+- **MOCK THETA FUNCTIONS , RANKS , AND MAASS FORMS** — Ken Ono (2007), https://www.semanticscholar.org/paper/b0f38ee46e99e2afcd41ccecfeaa20215e03efc2; score 3, cited by 7; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **The f(q) mock theta function conjecture and partition ranks** — Kathrin Bringmann, Ken Ono (2006), https://www.semanticscholar.org/paper/24acc86c42d03c1384f1c781df74cc038afd4555; score 3, cited by 80; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Hecke Modular Form Expansions for Eighth Order Mock Theta Functions** — Bhaskar Srivastava (2005), https://www.semanticscholar.org/paper/4abbff2bfc260c9ca5e75affa12c9d000c1e277e; score 3, cited by 3
+  - via: cites: The fifth and seventh order mock theta functions
+- **Mock (false) theta functions as quantum invariants** — K. Hikami (2005), arXiv:math-ph/0506073; score 3, cited by 56
+  - via: cites: The fifth and seventh order mock theta functions
+  - We show a correspondence between the SU(2) Witten--Reshetikhin--Turaev invariant for the Seifert manifold M(p,q,r) and Ramanujan's mock theta functions.
+- **Ramanujan's Mock Theta Functions** — Bhaskar Srivastava (2005), https://www.semanticscholar.org/paper/4f5947fd488f51d00d263af17c9279e805cb405c; score 3, cited by 2
+  - via: cites: The fifth and seventh order mock theta functions
+- **MOCK THETA FUNCTION CONJECTURE AND PARTITION RANKS** — Kathrin Bringmann, Ken Ono (2005), https://www.semanticscholar.org/paper/bd482f3acb4241373862660c710cf60a5a74c9dc; score 3, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **THE f(q) MOCK THETA FUNCTION CONJECTURE AND PARTITION RANKS** — Ken Ono (2005), https://www.semanticscholar.org/paper/8562c0df90579e686fee20b86c4ef39b0c90cc98; score 3, cited by 194; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Modular Transformations of Ramanujan's Fifth and Seventh Order Mock Theta Functions** — B. Gordon, Richard J. McIntosh (2003), https://www.semanticscholar.org/paper/e78617675a002c7b5e0a96626e3f4e1e2802a80d; score 3, cited by 53
+  - via: cites: The fifth and seventh order mock theta functions
+- **On q-orthogonal polynomials, dual to little and big q-Jacobi polynomials** — N. Atakishiyev, A. Klimyk (2003), arXiv:math/0307250; score 3, cited by 45
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - We derive discrete orthogonality relations for polynomials, dual to little and big q-Jacobi polynomials. This derivation essentially requires use of bases, consisting of eigenvectors of certain self-adjoint operators, which are representable by a Jacobi matrix. Recurrence relations for these polynomials are also given.
+- **Tenth order mock theta functions in Ramanujan's Lost Notebook** — Youn-seo Choi (1999), https://www.semanticscholar.org/paper/7d70ede3701199c8e49c4fa1fda4343f025ed427; score 3, cited by 135
+  - via: cites: The fifth and seventh order mock theta functions
+  - Ramanujan's lost notebook contains many results on mock theta functions. In particular, the lost notebook contains eight identities for tenth order mock theta functions. Previously, the author proved six of the eight tenth order mock theta function identities. It is the purpose of this paper to prove the fifth and sixth identities of Ramanujan's tenth order mock theta functions. The properties of …
+- **The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue** — R. Koekoek, Rene F. Swarttouw (1996), arXiv:math/9602214; score 3, cited by 1485
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - We list the so-called Askey-scheme of hypergeometric orthogonal polynomials. In chapter 1 we give the definition, the orthogonality relation, the three term recurrence relation and generating functions of all classes of orthogonal polynomials in this scheme. In chapeter 2 we give all limit relation between different classes of orthogonal polynomials listed in the Askey-scheme.  In chapter 3 we lis…
+- **Generalized orthogonality and continued fractions** — M. Ismail, D. Masson (1994), arXiv:math/9407213; score 3, cited by 138
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - Abstract The connection between continued fractions and orthogonality which is familiar for J -fractions and T -fractions is extended to what we call R -fractions of types I and II. These continued fractions are associated with recurrence relations that correspond to multipoint rational interpolants. A Favard type theorem is proved for each type. We then study explicit models which lead to biortho…
+- **On certain Ramanujan's mock theta functions** — Anju Gupta (1993), https://www.semanticscholar.org/paper/c5093bb95af64687c4a787c8159ba95cee32825d; score 3, cited by 6
+  - via: cites: The fifth and seventh order mock theta functions
+- **Ramanujan's lost notebook. VII, The sixth order mock theta functions** — G. Andrews, Dean R. Hickerson (1991), https://www.semanticscholar.org/paper/e1420b1b03d7404b2d580707934229e40a94aec3; score 3, cited by 183
+  - via: cites: The fifth and seventh order mock theta functions
+- **Ramanujan's "Lost" Notebook VI: The Mock Theta Conjectures** — G. Andrews, F. Garvan (1989), https://www.semanticscholar.org/paper/93f0e4de85d2e253313c548ba75828b2ec542133; score 3, cited by 96
+  - via: cites: The fifth and seventh order mock theta functions
+  - 1. INTRODUCTION In this paper we shall consider only Ramanujan’s two families of fifth- order mock theta functions. These functions were briefly described in Ramanujan’s last letter to G. H. Hardy [ 11, pp. 354-3551, and G. N. Watson subsequently [ 12, 131 proved all the assertions about these functions contained in the letter. Subsequently the identities Watson proved were greatly generalized in …
+- **A proof of the mock theta conjectures** — Dean R. Hickerson (1988), https://www.semanticscholar.org/paper/87549b56f9013c66cd37951c6e80989b410d1c18; score 3, cited by 174
+  - via: cites: The fifth and seventh order mock theta functions
+- **On the seventh order mock theta functions** — Dean R. Hickerson (1988), https://www.semanticscholar.org/paper/c4c21b11135857b7faf5b82a3ee1298c49251839; score 3, cited by 105
+  - via: cites: The fifth and seventh order mock theta functions
+- **UvA-DARE (Digital Academic Repository) Cone Vertex Algebras, Mock Theta Functions, and Umbral Moonshine Modules** — Miranda C. N. Cheng, G. Sgroi (None), https://www.semanticscholar.org/paper/44173502ae2b1e4cf5991781bdcbae3d857f3699; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **UvA-DARE (Digital Academic Repository) Cone Vertex Algebras, Mock Theta Functions, and Umbral Moonshine Modules** — Miranda C. N. Cheng, G. Sgroi (None), https://www.semanticscholar.org/paper/5be9bdcb8ffcf4b36d22719ba543f08204e3e52e; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **UvA-DARE (Digital Academic Repository) Cone Vertex Algebras, Mock Theta Functions, and Umbral Moonshine Modules** — Miranda C. N. Cheng, G. Sgroi (None), https://www.semanticscholar.org/paper/cc48aed69a3fe3b32834da2750acc4ca5ed0d033; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **UvA-DARE (Digital Academic Repository) Cone Vertex Algebras, Mock Theta Functions, and Umbral Moonshine Modules** — Miranda C. N. Cheng, G. Sgroi (None), https://www.semanticscholar.org/paper/25d1d21159628a8e155927af209badcf3b872815; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **UvA-DARE (Digital Academic Repository) Cone Vertex Algebras, Mock Theta Functions, and Umbral Moonshine Modules** — Miranda C. N. Cheng, G. Sgroi (None), https://www.semanticscholar.org/paper/7691a9ef28efc33bb5180e81f35a42437b709fc2; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **UvA-DARE (Digital Academic Repository) Cone Vertex Algebras, Mock Theta Functions, and Umbral Moonshine Modules** — Miranda C. N. Cheng, G. Sgroi (None), https://www.semanticscholar.org/paper/5b8f0b2a613ab4f617598fb25821372cc8d8973b; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **UvA-DARE (Digital Academic Repository) Cone Vertex Algebras, Mock Theta Functions, and Umbral Moonshine Modules** — Miranda C. N. Cheng, G. Sgroi (None), https://www.semanticscholar.org/paper/6593293309657b579aa76d9bab4af921a9634d3c; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **3 1 Ju l 2 01 9 Properties of Lerch Sums and Ramanujan ’ s Mock Theta Functions** — N. Bagis, Stenimahou (None), https://www.semanticscholar.org/paper/c9e058668ecc2743f54ca3e259df8ab6d37cc332; score 3, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Ramanujan’s Mock Theta Functions and Their Applications** —  (None), https://www.semanticscholar.org/paper/df7b6030bc349543f4e1b8acb37b053b11819b27; score 3, cited by 167
+  - via: cites: The fifth and seventh order mock theta functions
+- **Partial sums of Rogers-Ramanujan functions** — D. Stanton (2026), arXiv:2611.26719; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - Explicit positive multisums on base q^5 for the Rogers-Ramanujan sum function and its partial sum are given. 32 combinatorial interpretations for these identities are given. The classical mod 5 Rogers-Ramanujan identities are recovered as a limiting case. These results are equivalent to a quintic basic hypergeometric identity.
+- **The bivariate generating function for cylindric partitions of rank three** — Shane Chern, T. Nguyen, Chanh Tran, T. Wakhare (2026), arXiv:2610.40079; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - Using a rational analogue of an $\mathrm{A}_2^{(1)}$ Rogers--Ramanujan type identity discovered by Warnaar, we establish sum-like expressions for a bivariate generating function for cylindric partitions of rank three. These expressions provide the finishing touch towards conjectures of Warnaar and Kanade--Russell.
+- **Certain Results Involving Continued Fractions of Bilateral q-hypergeometric Series** — G. Pant (2026), https://www.semanticscholar.org/paper/ecfa07c63d6cb02a1f8c28fa941f0ddbf56ebfac; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, making use of certain results of Ramanujan, results involving bilateral q-series and continued fractions have been established with the help of Ramanujan's summation formula in simple technique. These results are quite interesting and useful. Continued fractions for unilateral q-series have been established by many mathematicians but continued fractions for bilateral q- series are r…
+- **Double sums involving quotients of binomial coefficients** — K. Adegoke, R. Frontczak, K. Gryszka (2026), arXiv:2611.10072; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - This paper is the third part of our detailed investigation of double sums where the inner sum is binomial but incomplete. We prove many identities for these double sums involving quotients of binomial coefficients and additional parameters. In addition, we evaluate some quadratic incomplete sums using Legendre polynomials.
+- **Excedances and Deficiencies of Integer Partitions** — G. Andrews, Brian Hopkins (2026), arXiv:2611.00435; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - The notion of a fixed point, applied by Blecher and Knopfmacher to integer partitions, can be considered as a permutation statistic. Here we apply two related permutation statistics, excedance and deficiency, to integer partitions. Using analytic and combinatorial techniques, we establish several generating functions and make connections to partition concepts including Dyson's crank statistic, ove…
+- **Two Companion $q$-Series Identities and Their Combinatorics** — Hai-Jun Li, Chen-Wei Wang (2026), arXiv:2610.19956; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we evaluate two companion $q$-series recently suggested for investigation by Andrews and El Bachraoui in the concluding remarks of their work. From these evaluations, we derive the corresponding partition identities and give combinatorial proofs.
+- **Ninth degree analogue of Ramanujan’s septic theta function identity** — Sun Kim, Örs Rebák (2026), https://www.semanticscholar.org/paper/c2b37dced1e642ad7094e3c5cc2cced021412e7e; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - On page 206 in his lost notebook, Ramanujan recorded a seventh degree identity for his theta function φ(q). We give an analogous ninth degree identity. We also provide an application of an entry from his second notebook on a cubic equation and an interpretation with theta functions for some of his trigonometric identities. Lastly, we calculate five examples for φ(e−πn√).
+- **Reciprocity formulas for generalized Dedekind character sums** — Yuan He (2026), arXiv:2610.39075; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we apply the Fourier series technique to establish a new formula for the product of the generalized Bernoulli function and the Bernoulli function. As applications, we derive some reciprocity formulas for generalized Dedekind character sums. In particular, we show that the reciprocity formulas of Berndt, Can, and others follow as special cases.
+- **Geometric Proofs of Riemann-Type Theta Relations** — S. Zwegers (2026), arXiv:2610.40408; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - We present a geometric method for deriving theta function identities from automorphisms of positive definite quadratic forms. Given an automorphism of a quadratic form with matrix $A$, we construct a rational isometry of $I_n\otimes A$ that fixes the diagonal subspace pointwise. Elementary lattice decompositions and finite character sums then yield explicit transformation formulas for the associat…
+- **A note on Eisenstein series of level 16.** — R. Raksha, Nagarjun Prabhu (2026), https://www.semanticscholar.org/paper/3fdad6b9ab565064f94b7e027101ddacb63646ef; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - Ramanujan's Eisenstein series play an important role in the approximation of 1/\pi and incomplete elliptic integrals. In this paper, we establish some new Eisenstein series identities of level 16.
+- **Modular Equations of Degree 25 and their Applications** — Harish Manjunath, N. Suman, Chandankumar Sathyanarayana (2026), https://www.semanticscholar.org/paper/493e8de8ea1eaf5a87018d9eadbb5c62f3c13f0b; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  -  In this paper, we present some new eta--function identities for Ramanujan's theta function akin to those recorded by Ramanujan in his notebooks. We also establish several new general formulas for the explicit evaluations of ratios of theta function.
+- **A number field extension of Ramanujan's identity and its integral representation via the generalized Riemann $\Xi$-function** — Diksha Rani Bansal (2026), arXiv:2610.21800; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - On pages 219--220 of Ramanujan's Lost Notebook appears an intriguing modular transformation whose integral representation is expressed in terms of the Riemann $\Xi$-function. In this paper, we establish a number field analogue of this identity. We also obtain an integral representation for the transformation formula associated with the functional equation of the higher power of the Dedekind zeta f…
+- **A Proof of the Baruah-Sarma Congruence Conjecture for the Rogers-Ramanujan Continued Fraction** — B. He (2026), arXiv:2611.39734; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - Recently, Baruah and Sarma studied congruences satisfied by four infinite products closely related to the celebrated Rogers-Ramanujan continued fraction and proposed a conjecture consisting of three families of congruences. In this paper, we prove this conjecture. Our proof is modular: we realize the relevant quotients as modular functions, construct associated holomorphic modular forms, and apply…
+- **Gaudin's determinantal norm formula and Hall--Littlewood polynomials** — J. F. van Diejen (2026), arXiv:2611.30987; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - The Hall--Littlewood polynomials are orthogonal with respect to a discrete measure stemming from a discretization of the Lieb--Liniger model that describes $q$-bosons on the circle. This note establishes a previously conjectured Gaudin-type determinantal formula for their quadratic norms.
+- **Bilinear sum involving $GL(3)$ Fourier coefficients** — Mohd Harun, Saurabh Kumar Singh (2026), arXiv:2611.30547; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this article, we use the circle method to establish non-trivial bounds for certain summatory functions and a bilinear sum involving the Fourier coefficients of a general Hecke-Maass cusp form on $SL(3,\mathbb{Z})$.
+- **Character expansions and affine Jacobi-Trudi identities** — Ilse Fischer, Moritz Gangl, Álvaro Gutiérrez, Nishu Kumari (2026), arXiv:2610.08500; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - We provide character expansions of certain specialisations of multiparameter Hall--Littlewood polynomials of types $\mathrm{B}_n$, $\mathrm{C}_n$, and $\mathrm{BC}_n$ for rectangular shapes. We use these expansions to establish the six Jacobi-Trudi-type identities conjectured by Ole Warnaar in 2025.
+- **Three combinatorial identities of the Rogers-Ramanujan type** — S. Capparelli, A. Meurman, M. Primc (2026), arXiv:2611.32425; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - The purpose of the present paper is to establish three combinatorial Rogers--Ramanujan type identities. Although their motivation comes from the representation theory of affine Lie algebra of type $A_2^{(2)}$, our proofs are entirely combinatorial and analytic. They follow the automata-theoretic approach introduced by Takigiku and Tsuchioka in their proof of Nandi's conjecture and adapt it to the …
+- **Class-Two infinite series associated with h-functions.** — V. C., Ashwath Rao B (2026), https://www.semanticscholar.org/paper/08b58d7643fbb507f6b39c3ed509118bc4fb1a3a; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this article, we establish a set of intricate relations involving Ramanujan-Type Eisenstein series, thereby demonstrating their convergence to Ramanujan's functions. These relations are subsequently employed to derive new identities linking Class-Two infinite series with the associated  h-functions.
+- **Remarks on non-vanishing modulo $p$ of Hecke $L$-values for imaginary quadratic fields** — Takuya Tanaka (2026), arXiv:2611.39345; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We extend Lamplugh's nonvanishing theorem to Hecke characters of arbitrary critical weight over an imaginary quadratic field of class number one.
+- **Discriminants and resultants of orthogonal polynomials** — Mourad E. H. Ismail, Jihyeug Jang, J. Kim, D. Stanton (2026), arXiv:2611.20962; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - The concept of a linked pair of two sequences of polynomials, one of which is orthogonal, is introduced. Such a pair always has a resultant that factors. Two methods for producing such linked pairs are given: one for general orthogonal polynomials and the other for any polynomial in the Askey scheme. Generalized discriminants are introduced and evaluated, including a general product formula for ea…
+- **On transformations of Kamp\'e de F\'eriet functions with integral parameter differences** — K. Bakhtin (2026), arXiv:2610.34066; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - We obtain analogues of the first Miller--Paris transformation for three classes of Kamp\'e de F\'eriet functions with unit parameter differences associated with the Appell function $F_1$. We also derive representations of the Appell function $F_1$ in terms of Kamp\'e de F\'eriet functions and reduction formulas expressing certain Kamp\'e de F\'eriet functions with integral parameter differences in…
+- **Genus character $L$-functions of orders in quadratic function fields** — Jigu Kim, Yoshinori Mizuno (2026), arXiv:2610.20214; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - We define genus character $L$-functions of orders in quadratic function fields of odd characteristic. We express each as a product of two quadratic $L$-functions and explicit local factors at primes dividing the conductor, with a possible shift of the variable in one of the two quadratic $L$-functions. This product formula yields meromorphic continuation and functional equations. In the real case,…
+- **Modularity criteria for multiple Eisenstein series** — Jin-Bo Yu (2026), arXiv:2610.21291; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - We give two criteria for a linear combination of multiple Eisenstein series of fixed weight to be a modular form, one in terms of its Fourier coefficients and one in terms of its $L$-function. The first criterion follows from an exact transformation formula under $SL_2(\mathbb{Z})$, which describes the modular defect of multiple Eisenstein series explicitly. The second criterion is a Hecke convers…
+- **Differential equations for Macdonald's hypergeometric series via Dunkl operators of type A** — Fan Liu (2026), arXiv:2611.29289; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - We solve an eigenvalue problem for a family of trigonometric Dunkl operators depending on a parameter, extending the result of Ref.[16] to the case of a general parameter. We introduce families of nonsymmetric W-type operators closely related to Dunkl operators and analyze their algebraic structure, various representations and symmetrization. We then use these operators to characterize non-symmetr…
+- **NEW CLASS OF GENERALIZED HERMITE POLYNOMIALS INVOLVING CUBIC HERMITE POLYNOMIALS** — Mushtaque Ahmed Pathan, R. C. Singh Chandel, H. Kumar (2026), https://www.semanticscholar.org/paper/da15a4caa37a86015b114b60383eaef3f302be96; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - The great success of the theory of an exponential generating function for generalized special polynomials has stimulated the development of a corresponding theory of Hermite polynomials of one and more variables. We use this type of a standard generating function to derive certain results for example, Rodrigues’ formula, integral representation, matrix representations and differential equations no…
+- **On Divisor Function Polynomials and Dirichlet Series** — M. Huxley, M. C. Lettington, K. M. Schmidt (2026), arXiv:2610.13864; score 2, cited by 1
+  - via: rec: S3 Hecke-type, constant terms
+  - We find the Dirichlet series and convergence bounds for the counting function of sum systems (collections of sets of non-negative integers whose Minkowski sum is an arithmetic progression). This motivates the definition and study of divisor function polynomials, which are generating functions for the non-trivial divisor function and for the balanced divisor function that counts, up to a sign, non-…
+- **THE SYMMETRIC BAILEY FRAMEWORK FOR KARLSSON-MINTON TO q-BASIC BILATERAL SERIES** — Rekha Rani, A. K. Shrivastav, Harwinder Kaur, Sonia Bajaj (2026), https://www.semanticscholar.org/paper/6f704fc46075098e5e8b03744bd0f72597477e2a; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - This article is devoted to deriving certain transformation identities in the theory of q-basic series and q-basic bilateral series. First, we use the symmetric Bailey transform and the Karlsson–Minton summation identity to establish several transformation identities. In the second part, we derive several useful special cases of these transformations. These findings unify and generalize existing re…
+- **On a Sine Series of Ramanujan** — H. Alzer, Man K. Kwong (2026), https://www.semanticscholar.org/paper/8ea626350903824b869896299da5f04c2e62562f; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We present sharp bounds for the partial sums of a special sine series studied by Ramanujan. Ramanujan’s method is used to deduce limits and inequalities for related sums.
+- **Theta Relations** — Rong Chen, Hai-Gang Zhou, Xiao-Jie Zhu (2026), arXiv:2610.27959; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - Motivated by the classical quartic and cubic theta identities, we establish a product formula for Siegel--Jacobi theta series associated with rationally isometric positive-definite quadratic spaces. Our main theorem expresses a product of theta series of arbitrary Siegel degree as a finite double character sum over quotients of commensurable lattices. For the root lattice $A_2$, it yields a finite…
+- **On the Hasse-Sugawara problem and its application to Hilbert's twelfth problem** — Ho-Yun Jung, J. Koo, D. Shin (2026), arXiv:2611.02495; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We give an analytic proof of the Hasse-Sugawara problem by treating the seven remaining families of moduli. We also construct an explicit integer translate of a Weber value whose relative norms generate every intermediate field, and express these generators using extended form class groups.
+- **On trace-zero norm forms of orders of rational quaternion algebras with applications** — Yi-Fan Luo, Tian-Ze Wang, Hai-Gang Zhou (2026), arXiv:2610.14613; score 2, cited by 1
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, by normalizing the trace-zero norm forms according to the parity of orders of definite rational quaternion algebras, we give an explicit formulation to the even Clifford correspondence followed by the reciprocity of ternary forms. We obtain an exact identity between ternary representation numbers and the number of elements of an order with prescribed reduced norm and trace, which ap…
+- **Non-vanishing of central values of angular Hecke $L$-functions** — Peng Gao (2026), arXiv:2610.27493; score 2, cited by 1
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we evaluate asymptotically the first and second moment of central values of the family of Hecke $L$-functions associated to angular characters over imaginary quadratic number fields of class number one. We use our results to deduce a non-vanishing result concerning these $L$-functions.
+- **On Hermite-Based Multi-Poly-Genocchi Polynomials with Parameters a, b, and c** — Rahima S. Edres, Jezer C. Fernandez (2026), https://www.semanticscholar.org/paper/05a4f969bf6133f82e56d7febe0f9c0b239444b5; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we introduced the Hermite-based multi-poly-Genocchi polynomials with parameters a, b, and c by means of multiple polylogarithm. We then derive some fundamental properties such as addition formula, explicit formula, implicit summation formulae, and derivative and integral formulas. Moreover, we establish the relationship between these polynomials with multi-poly-Bernoulli polynomials…
+- **On Certain Relations among the Parts of the 11-Dissection of Ramanujan’s Theta Functions** — Vasuki Kaliyur Ranganna, Darshan Acchuthadas, Darshan Doddamadaiah (2026), https://www.semanticscholar.org/paper/4fa766bdc4a11a9ca2f5ce18ecf658d06710492e; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this article, we aim to establish certain relations among the parts of the 11-dissection of Ramanujan’s theta functions. This work is motivated by the works of B. C. Berndt, R. J. Evans, Z. G. Liu, Z. Cao, and M. Somos.
+- **On Jacobi Type Matrix Polynomials** — S. Gajera, R. Jana, A. Shukla (2026), https://www.semanticscholar.org/paper/9279807b850bb9f450928bd2ebf56d0dd1686d97; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we discuss Jacobi matrix polynomials of type I and type II using the Wright hypergeometric matrix function, which yields a broader class of Jacobi matrix polynomials. Some fundamental properties, including integral representation, generating matrix relation, and Rodrigues type formula, have also been obtained.
+- **Bilateral Generating Relations Involving Generalized k-Cesaro Polynomials and k-Lauricella Functions** — N. Özmen, Yahya Çin (2026), https://www.semanticscholar.org/paper/560081c68080f735865c620f2f74454456fdaa54; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we introduce a class of k-Lauricella functions by means of the generalized k-Lauricella function and investigate some of their fundamental properties. Using these functions, we derive several families of bilateral generating relations involving the generalized k-Cesaro polynomials and the k-Lauricella functions. The obtained results establish new links between these families of k-sp…
+- **Dynamical Chowla conjecture for polynomials of several variables** — Biao Wang, Dao-Dao Yang (2026), arXiv:2610.34912; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In 1965, Chowla conjectured that the mean value of the Liouville function at non-square one-variable polynomials is zero. This conjecture is a generalization of the prime number theorem (PNT). In 2022, Bergelson and Richter established a dynamical generalization of this form of the PNT. For non-square multivariate polynomials, one also expects that Chowla's conjecture is true. In this article, we …
+- **The action of Hecke operators on Hermitian theta series** — Thanasis Bouganis, Rafail Psyroukis (2026), arXiv:2611.35807; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - We prove $\mathrm{GU}$-Hecke stability results for spaces spanned by Hermitian theta series associated to positive definite lattices over an arbitrary quadratic imaginary number field. We also prove the stability of the space spanned by theta series attached to lattices in a fixed genus under a certain subalgebra of $\mathrm{GU}$-Hecke operators, the even subalgebra. Finally, we explicitly compute…
+- **Landau's problems through ratios of $L$-functions** — Hao-Zhe Gou, Victor Y. Wang, Max Wenqiang Xu (2026), arXiv:2611.18825; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - Very recently, Lee announced a proof of the Twin Prime Conjecture assuming the Ratios Conjecture for the Riemann zeta function. We obtain conditional asymptotic formulas with power-saving errors for each of Landau's four prime problems. In the function field setting, using Sawin's estimates for factorization functions in squarefree progressions and a discriminant cohomology argument, we obtain unc…
+- **$6$ powers of $2$ in the Linnik--Goldbach problem** — Hui-Xi Li, Zhi-Xin Liu (2026), arXiv:2610.15784; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - Linnik's approximation to Goldbach's conjecture concerns the representation of sufficiently large even integers as the sum of two primes and a bounded number of powers of two. We prove that $6$ powers of $2$ suffice unconditionally and that $5$ suffice under the GRH, improving previous works.
+- **Translation formulae for the multiple zeta functions and special values at regular points** — Pawan Singh Mehta (2026), https://www.semanticscholar.org/paper/1a1646be66a80ac4b5d3ba6ea5d132723a8d709b; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+- **A zero-density estimate for the symmetric square $L$-functions in the weight aspect** — Song-Chen Yin (2026), arXiv:2610.37371; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we prove a zero-density estimate for the symmetric square $L$-functions associated with Hecke eigencuspforms in the weight aspect. The proofs are based on the mollified second moment of these $L$-functions.
+- **Polynomial Identities for Generalized Fibonacci Sequences** — Joey Glampe, A. Joshi, Swagat Malla, Matthew P. Richey (2026), arXiv:2610.15131; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - The Fibonacci, Lucas, and Pell sequences satisfy certain families of ``polynomial''identities. While a few members of these families are well-known, we are not able to find a general statement of these identities in the mathematical literature. We show that such polynomial identities exist for many generalized Fibonacci sequences, and we classify sequences that have these identities obtained by tw…
+- **Binomial-Faulhaber Sums.** — Kantaphon Kuhapatanakul, Jiratheep Srichunpothikhun, Ponthiwat Waithayawan (2026), https://www.semanticscholar.org/paper/4de08ab9afff699418b294a3a8683e2bab19f905; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - Faulhaber's formula is the sum of the k-th powers of the first n positive integers. We provide formulas of sum-to-product of the binomial coefficients and Faulhaber's formula for k=1,2,3.
+- **Kitaoka's Conjecture on universal quadratic forms is true** — V. Kala, S. Kominers, M. Oller, Pavlo Yatsyna (2026), arXiv:2611.37744; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - We prove that the only totally real number fields admitting a universal classical ternary quadratic form are $\mathbb{Q}(\sqrt2)$, $\mathbb{Q}(\sqrt3)$, and $\mathbb{Q}(\sqrt5)$, settling a conjecture by Kitaoka from the early 1990s.
+- **Theta Series with Half-integral Characteristics** — R. Salvati Manni (2026), arXiv:2610.06323; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We study theta series with half-integral characteristics attached to odd positive-definite unimodular lattices. In even rank, we get non-vanishing theta series with odd characteristics. We emphasize ranks divisible by four, where the involved rational lattices are integral unimodular neighbors.
+- **Arithmetic of Jacobi polynomials** — Khai-Hoan Nguyen-Dang (2026), arXiv:2611.35364; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We study the arithmetic of Jacobi polynomials. As applications, we prove the Mahlburg--Ono conjecture on the irreducibility and Galois groups of the four Kaneko--Zagier families, and the Cullinan--Hajir conjecture on the Galois groups of Legendre polynomials. Our argument also recovers Deng's irreducibility theorem for Legendre polynomials. Other applications concern common zeros of Jacobi polynom…
+- **Some Expressions involving Bernoulli, Harmonic, and Stirling Numbers** — H. Chua (2026), arXiv:2610.33073; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we establish several identities involving Bernoulli numbers, harmonic numbers, and Stirling numbers. Our approach extends the method developed by Kargin and Mutluer.
+- **Permutation symmetries and characteristic polynomials** — Nicolas Gilliers (2026), arXiv:2611.12606; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We compute certain multilinear functionals of permutation-invariant random matrices, following the work of Marcus and Geneson. As an application, we derive formulae for the average characteristic polynomial of the sum and the product of permutation-invariant random matrices.
+- **The q-Gegenbauer Polynomials Approach to p-Valent Functions Using Quasi-Subordination** — Marreta Azzahra, C. Karim, M. Darus (2026), https://www.semanticscholar.org/paper/6b4b0583ffd61d61391df8d890dff8f30278890e; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - A new subclass of p-valent analytic functions is introduced using the generating function of the q-Gegenbauer polynomials through a quasi-subordination condition. For functions belonging to this subclass, upper bounds for the coefficients |ap+1| and |ap+2| as well as a FeketeSzeg inequality are obtained. Specializing the parameters in the main results yields several known results as particular cas…
+- **On the invariants of L-functions of degree 2, II: twisted conductor** — J. Kaczorowski, A. Perelli (2026), arXiv:2611.21046; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We continue our study of the invariants of the $L$-functions of deree 2 twisted by Dirichlet characters. In a previous paper, we proved that twisting does not change degree and internal shift. Our aim now is to show a corresponding theorem for the conductor. This paper is intended as the second part of a series aiming to prove a general version of the Weil converse theorem with minimal assumptions…
+- **Correlation of Generalized Divisor Functions** — Huan Xiao (2026), https://www.semanticscholar.org/paper/b5675a614ed1e85c0fa453088826340ced627077; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - By using Abel's transformation we study the correlation of generalized divisor functions dk(n) and obtain the correct main term order of the asymptotic estimate for the correlations.
+- **Rational point counts arising in the modular isomorphism problem** — C. Kao, Wei-Liang Sun (2026), arXiv:2611.38589; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - An explicit formula for the number of rational points on the common zero sets of certain multivariate polynomials over finite fields of characteristic $2$ is provided. As an application, finite $2$-groups of nilpotency class $2$ with cyclic center are determined by their modular group algebras. Consequently, the modular isomorphism problem has a positive answer for finite $p$-groups of nilpotency …
+- **Estimates of Lucas series and expansions in non-integer bases** — V. Komornik, M. Pedicini (2026), arXiv:2610.41658; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - Special Fibonacci and Lucas type expansions proved useful to ``correct''some theorems on the number of expansions in non-integer bases \cite{BaiKomLor2021, KomLorPed2024, KomLorPed2025}. The proof of a key lemma was non-constructive. It was made constructive in the Fibonacci case by giving a precise estimate of the growth of the partial sums of the series of the inverses of the Fibonacci numbers \…
+- **Statistics of divisor functions over function fields** — Muhammad Afifurrahman (2026), arXiv:2610.11240; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - Extending recent works on the restricted divisor function over integers, we consider an analogue of this function over the function field. We provide some exact and asymptotic formulas related to this function.
+- **Spherical functions of the quantum symmetric pair of type FII** — Shao-Long Han (2026), arXiv:2611.19024; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We prove Schl\"osser's conjecture relating quantum FII spherical functions to Askey--Wilson polynomials for equal left and right coideal parameters and determine the corresponding radial operator. An explicit transport formula gives the shifted restrictions for arbitrary nonzero parameters.
+- **A hook and content pair bijection** — Seamus Albion Ferlinc, Michał Szwej (2026), arXiv:2611.36209; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - Inspired by an isomorphism of $\mathrm{SL}_2(\mathbb{C})$-plethysms due to King, we give two proofs of a new hook and content pair multiset identity. Our first proof is by an explicit bijection and the second is based on the complementation symmetry for Macdonald polynomials. Along the way we give new interpretations of a bijection for hook pairs due to Bessenrodt and Krattenthaler's ``master bije…
+- **A determinant formula for multiple harmonic sums and their linear independence** — Minoru Hirose, Hideki Murahara, Shingo Saito (2026), arXiv:2610.27767; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We explicitly evaluate a family of determinants whose entries are multiple harmonic sums. As a consequence, we prove that certain finite sequences of multiple harmonic sums are linearly independent. This result strengthens the previously known linear independence of the corresponding infinite sequences and stands in contrast to the abundance of linear relations among multiple zeta values.
+- **A proof of Karp's conjecture on the zeros of Toeplitz determinants of rising factorial series** — Henry Zweiman (2026), arXiv:2610.18895; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In 2012, D. Karp studied a family of polynomials constructed from Polya frequency sequences and conjectured that all their zeros are real and negative. We prove this conjecture for positive sequences and establish further results concerning the location of these zeros.
+- **Extreme values of derivatives of Dedekind zeta functions on the $1$-line** — Zi-Kang Dong, Qi-Yu Yang, Sheng-Bo Zhao, Guang-Liang Zhou (2026), arXiv:2611.02675; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we establish lower bounds for extreme values of derivatives of Dedekind zeta functions on the \(1\)-line over arbitrary fixed number fields. Our result extends Yang's corresponding estimate for the Riemann zeta function in 2024, with the leading constant involving residues of Dedekind zeta functions and a moment of the Dickman function. A key ingredient is a uniform asymptotic formu…
+- **Non-archimedean generalisations of the Kuznetsov formulas** — Matteo Di Scipio (2026), arXiv:2611.34689; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper we develop non-archimedean analogues of the Petersson-Kuznetsov formulas. Specifically, choosing a particular test function on either the geometric or spectral side of the formula, one may express the other side in terms of integral transforms. Such transforms involve representation theoretic Bessel functions attached to irreducible unitary admissible representations of $\text{PGL}_2…
+- **Siegel-Weil type identities for general linear groups related to parabolic induction from two Speh representations** — D. Ginzburg, D. Soudry (2026), arXiv:2611.01762; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We prove identities of Siegel-Weil type for Eisenstein series on general linear groups, attached to parabolic induction from two Speh representations corresponding to the same irreducible, cuspidal representation. Such an identity relates a residue, at a (simple) pole of an Eisenstein series, as above, to a value of a similarly structured Eisenstein series at a point of holomorphy.
+- **Symmetric identities and determinants for matrices composed of Legendre symbols** — Roman Le Lan, Keqin Liu (2026), arXiv:2611.33667; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we prove a series of identities and evaluate the determinants for a class of matrices composed of Legendre symbols given by Sun [10, Conjecture 3.2 (i)]. Together with [6] which proved Conjecture 3.2 (ii) in [10], these results provide a more general approach for a complete proof of Conjecture 3.2 in [10].
+- **Relative fundamental lemmas for spherical Hecke algebras and multiplicative Hitchin fibrations: the Jacquet–Rallis case** — X. G. Wang, Zhi-Yu Zhang (2026), https://www.semanticscholar.org/paper/eedeef190a85248559c6c7b772fb9f5fd289fa4c; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - Abstract We prove the Jacquet–Rallis fundamental lemma for spherical Hecke algebras over local function fields using multiplicative Hitchin fibrations. Our work is inspired by the proof by Zhiwei Yun in the Lie algebra case and builds upon the general framework of multiplicative Hitchin fibrations by the first-named author.
+- **Combinatorics of noncommutative harmonic oscillator determinant** — M. Wakayama, W. Zudilin (2026), arXiv:2611.07626; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We obtain an explicit evaluation of the determinants that appear in the denominators of the integrands for the iterated integrals expressing special values of the spectral zeta function of the noncommutative harmonic oscillator at integers greater than 1. The determinants in question are those of cyclic tridiagonal matrices; their explicit evaluation is carried out, in addition to the inclusion-ex…
+- **Counting quaternion extensions by multi-heights** — Willem Hansen (2026), arXiv:2610.18815; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - We prove a case of a conjecture of Gundlach on the number of Galois extensions over $\QQ$ with bounded multi-invariants for the group $G=Q_8$. We also obtain results when imposing local conditions at the wildly ramified place. As an application, we prove asymptotics for the number of $Q_8$-extensions with bounded product of ramified primes.
+- **Markoff spectra of Hecke groups** — Byungchul Cha, Dong Han Kim (2026), arXiv:2610.24331; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We study the initial discrete parts of the Markoff spectra of Hecke groups of index $q\ge 5$. Using a digit expansion associated with geodesics and a Perron-type formula, we classify all bi-infinite digit sequences whose Markoff values lie at or below the first accumulation point. We obtain explicit formulas for the discrete spectral values and identify the sequences realizing them, including thos…
+- **Ramanujan Conjecture and Riemann Hypothesis for the unitary groups over function fields** — Luis Lomelí (2026), arXiv:2610.23985; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We establish generic local and global Langlands functoriality, namely stable base change, for the unitary groups in characteristic $p$. Main applications are the Ramanujan Conjecture and the Riemann Hypothesis for extended Langlands-Shahidi $L$-functions of the unitary groups over function fields.
+- **Bicolored Eulerian quasisymmetric functions, affine lengths, and Theta operators** — Hsin-Chieh Liao, Hai Zhu (2026), arXiv:2610.19363; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We introduce a $q$-analogue of the bicolored Eulerian quasisymmetric functions by incorporating an additional grading arising from affine length, obtained by interpreting bicolored permutations as affine permutations. We also provide an intrinsic description of this refinement in terms of bicolored permutations by introducing notions of alignments and crossings, together with an explicit bijection…
+- **A converse theorem for GL(2) over global fields without root numbers** — Shantanu Agarwal, M. Krishnamurthy (2026), arXiv:2611.02217; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We prove a converse theorem for GL(2) over global fields in which the root numbers in the twisted functional equations need not be prescribed. Instead, we allow nonzero scalar factors that are invariant under unramified twists. We show that these scalars are independent of the twisting character and obtain a unique isobaric automorphic representation with the prescribed unramified local components…
+- **The existence of small defining polynomials for number fields** — M. Bhargava, Sameera Vemulapalli (2026), arXiv:2610.20600; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - We prove that every number field of degree $n$ and absolute discriminant $D$ has a defining integral polynomial of degree $n$ whose coefficients are all $O_n(\sqrt D)$ in size, thus resolving a 1998 conjecture of Ruppert. Our proof compares ideal lattices with their trace duals, via which we handle all number fields with the exception of CM fields whose maximal totally real subfields have small di…
+- **Boomerang identities and binomial transform** — Bernd C. Kellner (2026), arXiv:2611.32965; score 2, cited by 1
+  - via: rec: S3 Hecke-type, constant terms
+  - In Pascal's triangle, the boomerang identities, which were recently introduced, combine and extend the well-known hockey-stick identities of the binomial coefficients by allowing additional terms. We show that the binomial transform of sequences in a ring play a central role in this context. Subsequently, we show several applications to Bell and Bernoulli numbers and polynomials, Appell polynomial…
+- **Derivation of calculation formulas for Carlitz numbers and polynomials with their applications** — Neslıhan Kilar (2026), https://www.semanticscholar.org/paper/a345afd48e8a8d278f555e0ad349da737faf7c4a; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - Motivation of this paper is to investigate the Carlitz numbers and polynomials by using generating function techniques. Using these functions, some identities and relations are obtained. By applying the differential operator to these functions, several calculation formulas involving these numbers and polynomials are derived. Furthermore, for the calculation of values and plotting of graphs of the …
+- **The Apostol Appell-Fibonacci matrix polynomials** — Efruz Özlem Mersin, Mustafa Bahşi (2026), https://www.semanticscholar.org/paper/aabfbd2d71943df447d6c55409f4d29576f7682f; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - In our previous work, we introduced the Apostol-type Bernoulli, Euler, and Genocchi-Fibonacci matrix polynomials and studied their basic properties. In this paper, we show that these polynomials are special cases of a more general class: the Apostol-type Appell-Fibonacci matrix polynomials. We investigate some new properties of this general class, which naturally extend our earlier results. Moreov…
+- **Jacobi-weighted $L^2$ Markov inequality on the simplex** — Leonardo E. Figueroa, Brayan Sandoval-León (2026), arXiv:2611.35982; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We establish sharp Markov- and Schur-type inequalities in $L^2$ norms with Jacobi weights on the $d$-simplex. To this end, we exploit a Bernstein-type inequality established by Ge and Xu (Constr. Approx. 62:305-328, 2025) and certain structural properties of orthogonal polynomials. From among the latter, we make profuse use of the covariance between Jacobi weight parameters and affine maps that pe…
+- **Andrews-beck partition statistics for modular partitions** — Ren-Rong Mao (2026), https://www.semanticscholar.org/paper/fd6266796ba8d0e81826dd2435ae01c20225b27c; score 2, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Historical survey of sums of three squares and sums of three triangular numbers** — Zafer Selçuk Aygin, Kenneth S. Williams (2026), https://www.semanticscholar.org/paper/ff47c6f2d897c949a919cd354b01b5773e6708c8; score 2, cited by 1
+  - via: cites: The fifth and seventh order mock theta functions
+- **Exceptional Sign Pairs in Oscillatory Asymptotics and Conjectures of Andrews** — Jayashree Kalita (2026), arXiv:2607.20858; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper, we prove an \emph{exceptional sign pair phenomenon} for a general family of integer sequences with exponentially growing oscillatory asymptotics. This resolves, in particular, conjectural sign patterns proposed by Andrews in a 1986 paper for three $q$-series from Ramanujan's Lost Notebook, namely $v_2(q), v_3(q),$ and $v_4(q)$. Recent work of Kundu, Storzer, Wang, and the author est…
+- **On a conjecture of Andrews and almost alternating sign patterns** — Jayashree Kalita, Debanjana Kundu, Matthias Storzer, Xintong Wang (2026), arXiv:2607.01210; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper, we prove a sign phenomenon first observed by Andrews for certain $q$-series from Ramanujan's Lost Notebook. For three of the series considered by Andrews, namely $v_2(q)$, $v_3(q)$, and $v_4(q)$, we show that the coefficients are alternating in sign, with only a density-zero set of exceptions. Our approach yields precise asymptotic formulas for the coefficients via an adapted circle…
+- **Bailey pairs, Eichler integrals and unified Witten-Reshetikhin-Turaev invariants** — Jeremy Lovejoy, Robert Osburn, Matthias Storzer (2026), arXiv:2605.15740; score 2, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In 1999, Lawrence and Zagier expressed the Witten-Reshetikhin-Turaev (WRT) invariant of the Poincar\'e homology sphere as the limiting value of the Eichler integral of a weight 3/2 modular form. Habiro's construction of the unified WRT invariant subsequently recast this result as an identity for a $q$-hypergeometric series at roots of unity. This motivated Hikami to prove analogous $q$-series iden…
+- **The $q$-extension of iterated integrals and nested sums in quantum field theory** — J. Blümlein, A. Gavrilik, O. Mykhailiv, Carsten Schneider (2026), arXiv:2608.02702; score 2, cited by 0
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - Analytic calculations of zero- and single-scale quantities in perturbative quantum field theory result into special numbers and functions, the first of which have been revealed during the last decades. These are generalizations of the polylogarithm in form of Kummer-Poincar\'e iterative integrals over special alphabets and extensions thereof.With growing order in the coupling constant, the polylog…
+- **Constrained
+                    <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" altimg="si849.svg" display="inline" id="d1e69">
+                      <mml:mi mathvariant="bold">q</mml:mi>
+                    </mml:math>
+                    -fractal rational spline through
+                  ** — Richa Jain, Vijender Nallapu, M. Roychowdhury (2026), https://www.semanticscholar.org/paper/6780b43230c30e770278e0ac4f48574bf564c10a; score 2, cited by 0
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Integration of Hypergeometric Superhyperbolic Functions Using Generalized Hypergeometric Function and Its Applications** — Resham Prasad Paudel, N. Pahari, Ganesh Bahadur Basnet (2025), https://www.semanticscholar.org/paper/cf98458c64b180ec9d8a2883d59ff37d8fb54894; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this article , we explore the properties and relations of the hypergeometric superhyberbolic functions in terms of generalized hypergeometric functions. Then we express the hypergeometric superhyberbolic functions with the help of hypergeometric functions to obtain an integral representation related to classical results within the theory of generalized hypergeometric functions. The work emphasi…
+- **SOMEPROPERTIESON(q,h)-ANALOGUEOFEULER POLYNOMIALS** — Sumitkumar (2025), https://www.semanticscholar.org/paper/6c1b4e5990d8286a0c99616afd5c5e530f1d2c56; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - In this article, we define (q, h)-analogue of Euler polynomials andnumbers and determine their properties. Based on these numbers and polynomials,we also confirm that the structure of the approximate root changes accordingto changes in q and h. We find differential equations that have (q, h)-analogueof Euler polynomials as solutions and also find differential equations that haveother polynomials a…
+- **Hölder's Inequalities for a Class of Analytic Functions Connected with q-confluent Hypergeometric Distribution** — S. El-Deeb, G. Murugusundaramoorthy (2025), https://www.semanticscholar.org/paper/31e16cb2b34ab19a740484a41104f1c63b39cde3; score 2, cited by 1
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we introduce new a class of analytic functions connected with q−confluent hypergeometric distribution. The results on modified Hadamard product, H¨older’s inequalities some interesting convolution properties, closure properties under integral transforms, integral means and partial sums, are considered for functions belonging to these classes. Key words and phrases. q-Calculus, confl…
+- **Generalized rank deviations for overpartitions** — Kevin Allen, Robert Osburn, Matthias Storzer (2025), arXiv:2511.16396; score 2, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We prove formulas for generalized rank deviations for overpartitions. These formulas are in terms of Appell–Lerch series and sums of quotients of theta functions and extend work of Lovejoy and the second author. As an application, we compute a dissection.
+- **Parity results on the number of occurrences of the smallest parts in the partitions without repeated odd parts and with smallest part even** — Jing Jin, Eric H. Liu, Ernest X. W. Xia (2025), https://www.semanticscholar.org/paper/112871a04bc6bed5c39517d87c76fc5e946faa0b; score 2, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Generalizations of Rogers–Ramanujan type identities** — Su-Ping Cui, Nancy S. S. Gu, Qian Wang (2025), https://www.semanticscholar.org/paper/84b0438566a31867ef3059a6df28cca3611d0eac; score 2, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Some multi-sum Rogers–Ramanujan type identities with one parameter** — Su-Ping Cui, Julia Q. D. Du (2025), https://www.semanticscholar.org/paper/d39173a73043ff6358d5eef5b1a618e7107689b5; score 2, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Characterizations of congruences modulo 2 and 4 for the number of smallest parts in overpartitions with smallest part even** — Jing Jin, Eric H. Liu, Ernest X. W. Xia (2025), https://www.semanticscholar.org/paper/4ea2d6aea31e54d826bf0ce14cc7fe79281c9bc7; score 2, cited by 4
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Bilateral Bailey pairs and Rogers–Ramanujan type identities** — Xiang-Xing Liu, L. Sun (2025), arXiv:2501.12211; score 2, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Rogers–Ramanujan type identities occur in various branches of mathematics and physics. As a classic and powerful tool to deal with Rogers–Ramanujan type identities, the theory of the Bailey transform has been extensively studied and generalized. In this paper, we find a bilateral Bailey pair that naturally arises from the q-binomial theorem. By applying the bilateral versions of Bailey lemmas, Bai…
+- **Odd unimodal sequences** — Kathrin Bringmann, Jeremy Lovejoy (2025), https://www.semanticscholar.org/paper/d146718afcc109ddd3b03f49a50d9f25a8d211bf; score 2, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: The fifth and seventh order mock theta functions
+  - . In this paper we study odd unimodal and odd strongly unimodal sequences. We use q -series methods to (cid:28)nd several fundamental generating functions. Employing the Euler(cid:21)Maclaurin summation formula we obtain the asymptotic main term for both types of sequences. We also (cid:28)nd families of congruences modulo 4 for the number of odd strongly unimodal sequences.
+- **Truncated theta series related to the Jacobi Triple Product identity** — Cristina M. Ballantine, B. Feigon (2025), https://www.semanticscholar.org/paper/162245a15416eaa875ce5702477730a833f86c75; score 2, cited by 10
+  - via: cites: The fifth and seventh order mock theta functions
+- **Restricted divisor functions and half Appell sums in higher-level** — Meng-Juan Tian, Nian-Hong Zhou (2025), arXiv:2509.06032; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We examine the value distributions of coefficients in certain q-series related to half Appell sums in higher-level and the first moment of the Garvan’s k-rank of partitions. We prove that these coefficients equal certain restricted divisor functions and can take any nonnegative integer value infinitely many times. As applications, we confirm a conjecture of Xiong on the coefficients of a half Lerc…
+- **Overpartitions with parts separated by parity** — Kathrin Bringmann, Catherine H. Cossaboom, William Craig (2025), arXiv:2507.16769; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Abstract In this article, we generalize Andrews’ partitions separated by parity to overpartitions in two ways. We investigate the generating functions for 16  $16$  16 overpartition families whose parts are separated by parity, and we prove various q-series identities for these functions. These identities include relations to modular forms, q-hypergeometric series, and mock modular forms.
+- **On Minimal Excludant over Overpartitions** — Judy Ann L. Donato (2025), arXiv:2507.04402; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - A partition of a positive integer $n$ is a non-increasing sequence of positive integers which sum to $n$. A recently studied aspect of partitions is the minimal excludant of a partition, which is defined to be the smallest positive integer that is not a part of the partition. In 2024, Aricheta and Donato studied the minimal excludant of the non-overlined parts of an overpartition, where an overpar…
+- **Lambert series and double Lambert series** — T. Amdeberhan, G. Andrews, Cristina M. Ballantine (2025), arXiv:2506.18712; score 2, cited by 8; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We consider relationships between classical Lambert series, multiple Lambert series and classical $q$-series of the Rogers-Ramanujan type. We conclude with a contemplation on the Andrews-Dixit-Schultz-Yee conjecture.
+- **Homogeneous q-Laguerre type polynomials expansion for analytic functions via q-partial differential equations as well as generating functions and q-integrals** — Jian Cao (2025), https://www.semanticscholar.org/paper/524c9f180d2de965a1788068aca17611a1e3efdb; score 2, cited by 0
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **On monomiality property of q-Gould-Hopper-Appell polynomials** — N. Raza, M. Fadel, Subuhi Khan (2025), https://www.semanticscholar.org/paper/1157ee608c81db532f15bc6818129171bea7e4dc; score 2, cited by 6
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - Abstract Recently, in the theory of q-special functions, the extension of the monomiality concept to q-special polynomials is introduced. This extension can be a beneficial tool for considering the quasi-monomiality of certain q-special polynomials. The article intends to reframe the q-Gould Hopper-Appell polynomials via the extension of the monomiality principle concept and establish their proper…
+- **On 2-variable $q$-Legendre polynomials: the view point of the $q$-operational technique** — N. Raza, M. Fadel, C. Cesarano (2025), https://www.semanticscholar.org/paper/af975d6bb37f352a3333c64c3a04f35a8c9412f7; score 2, cited by 6
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - In this work, we exploit the methods of an operational formality and extension of quasi-monomials to describe and realize 2-variable $q$-Legendre polynomials. We introduce the generating function of 2-variable $q$-Legendre polynomials with a context of $0^{\text{th}}$ order $q$-Bessel Tricomi functions and obtain their properties such as series definition and $q$-differential equations. Also, we e…
+- **Hypergeometric series, lemniscate functions, q-extensions and Jacobi elliptic functions** — M. Cantarini (2024), https://www.semanticscholar.org/paper/de4cc977555bf30cf0e994bd283b530a484ef957; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+  - In this paper, we provide a solution to an open problem posed by Campbell and Chu [12] concerning the explicit evaluation of a constant known as the 'lemniscate-like constant.' We demonstrate that by utilizing tools related to the primary Jacobi elliptic functions, we can derive a closed-form expression in terms of q-generalizations of Zeta and Polylogarithm functions and well-known mathematical c…
+- **Unimodal sequences and mixed false theta functions** — Kevin Allen, Robert Osburn (2024), arXiv:2408.09789; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We consider two-parameter generalizations of Hecke-Appell type expansions for the generating functions of unimodal and special unimodal sequences. We then determine their explicit representations which involve mixed false theta functions. These results complement recent striking work of Mortenson and Zwegers on the mixed mock modularity of the generalized $U$-function due to Hikami and Lovejoy. As…
+- **A modular approach to Andrews-Beck partition statistics** — Renrong Mao (2024), https://www.semanticscholar.org/paper/ef646a77dc184068a6cd1d206790a49c8de2320e; score 2, cited by 6
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Line defect half-indices of SU(N) Chern-Simons theories** — Tadashi Okazaki, Douglas J. Smith (2024), arXiv:2403.03439; score 2, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We study the Wilson line defect half-indices of 3d N\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$ \mathcal{N} $$\end{document} = 2 supersymmetric SU(N) Chern-Simons theories of level k ≤ – N with Neumann boundary co…
+- **Quasi-Jacobi forms, Appell–Lerch functions, and false theta functions as q-brackets of functions on partitions** — Kathrin Bringmann, Jonas Kaszian, Jan-Willem M. van Ittersum (2024), arXiv:2401.02820; score 2, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We study certain algebras of theta-like functions on partitions, for which the corresponding generating functions give rise to theta functions, quasi-Jacobi forms, Appell–Lerch sums, and false theta functions.
+- **Limits of Random Motzkin Paths with KPZ Related Asymptotics** — W. Bryc, Alexey Kuznetsov, J. Wesołowski (2024), arXiv:2402.00265; score 2, cited by 2
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  -   We study Motzkin paths of length $L$ with general weights on the edges and endpoints. We investigate the limit behavior of the initial and final segments of the random Motzkin path viewed as a pair of processes starting from each of the two endpoints as $L$ becomes large. We then study macroscopic limits of the resulting processes, where in two different regimes we obtain Markov processes that a…
+- **Extended Prudnikov generating function involving Euler's polynomial** — Robert C. Reynolds (2023), https://www.semanticscholar.org/paper/4a8808b64818e4b31f1b8e2d73c512d54d14961a; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - This research paper utilizes a technique called contour integral method to obtain and assess the infinite series of the Euler polynomial using the Hurwitz Zeta function. The paper provides equations for various types of infinite series of the Euler polynomial using the Riemann Zeta function and important mathematical constants, such as Catalan's constant.
+- **Inequalities for the 
+ 
+ 
+ 
+ $$M_2$$
+ 
+ 
+ M
+ 2
+ 
+ 
+ -rank modulo 12 of partitions without repeated odd parts** — Yan Fan, Eric H. Liu, Ernest X. W. Xia (2023), https://www.semanticscholar.org/paper/873aceffadc6ae7581cbf460b45f64b300e1fcf0; score 2, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Rank deviations for overpartitions** — Jeremy Lovejoy, Robert Osburn (2023), arXiv:2307.03418; score 2, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We prove general fomulas for the deviations of two overpartition ranks from the average. These formulas are in terms of Appell–Lerch series and sums of quotients of theta functions and can be used, among other things, to recover any of the numerous overpartition rank difference identities in the literature. We give two illustrations.
+- **New equalities and inequalities for the ranks and cranks of partitions** — Yan Fan, Ernest X. W. Xia, Xiang Zhao (2023), https://www.semanticscholar.org/paper/bd1a0f1c18da23fe7d144073f09c1058d9eee36b; score 2, cited by 8
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Odd unimodal sequeneces** — Kathrin Bringmann, Jeremy Lovejoy (2023), arXiv:2308.11556; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: The fifth and seventh order mock theta functions
+  - In this paper we study odd unimodal and odd strongly unimodal sequences. We use $q$-series methods to find several fundamental generating functions. Employing the Euler--Maclaurin summation formula we obtain the asymptotic main term for both types of sequences. We also find families of congruences modulo $4$ for the number of odd strongly unimodal sequences.
+- **Several q-series transformation formulas and new Hecke–Rogers type series identities** — Ying Zhang, Wenlong Zhang, Jingjing Zhang (2023), https://www.semanticscholar.org/paper/deee57c75e882cadbd3ac1110b09fc824e58531b; score 2, cited by 1
+  - via: cites: The fifth and seventh order mock theta functions
+- **Characterizing q-Bessel Functions of the First Kind with Their New Summation and Integral Representations** — M. Fadel, N. Raza, Wei-Shih Du (2023), https://www.semanticscholar.org/paper/ab6b56475019cc70d5508190263437694a53741f; score 2, cited by 11
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - As a powerful tool for models of quantum computing, q-calculus has drawn the attention of many researchers in the discipline of special functions. In this paper, we present new properties and characterize q-Bessel functions of the first kind using some identities of q-calculus. The results presented in this article help us to obtain new expression results related to q-special functions. New summat…
+- **The mixed mock modularity of a new $U$-type function related to the Andrews-Gordon identities** — Nikolay Borozenets (2022), arXiv:2209.12768; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In this paper we resolve a question by Bringmann, Lovejoy, and Rolen on a new vector-valued $U$-type function. We obtain an expression for a corresponding family of Hecke--Appell-type sums in terms of mixed mock modular forms; that is, we express the sum in terms of Appell functions and theta functions. This $U$-type function appears from considering the special polynomials related to generating f…
+- **The mixed mock modularity of certain duals of generalized quantum modular forms of Hikami and Lovejoy** — Eric T. Mortenson, S. Zwegers (2022), arXiv:2207.02591; score 2, cited by 12; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We express a family of Hecke--Appell-type sums of Hikami and Lovejoy in terms of mixed mock modular forms; in particular, we express the sums in terms of Appell functions and theta functions. Hikami and Lovejoy's family of Hecke--Appell-type sums was obtained by considering certain duals of generalized quantum modular forms.
+- **Identities, inequalities and congruences for odd ranks and k-marked odd Durfee symbols** — Ernest X. W. Xia (2022), https://www.semanticscholar.org/paper/81798839faa8957fdb353e3cc6a123178ae8333f; score 2, cited by 8
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Garnowski, Taylor Asymptotic distribution of odd balanced unimodal sequences with rank** —  (2022), https://www.semanticscholar.org/paper/aeb1c4a2c13c2ec4b9fa67c9b3790c402ce9e576; score 2, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **THE MIXED MOCK MODULARITY OF A NEW GENERALIZATION OF THE GENERATING FUNCTION FOR STRONGLY UNIMODAL SEQUENCES RELATED TO THE ANDREWS–GORDON IDENTITIES** — Nikolay Borozenets (2022), https://www.semanticscholar.org/paper/9ef08c7fd0e59fca8c144278ae93e234af905995; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **A GENERAL FORMULA FOR INDEFINITE FALSE THETA FUNCTIONS** — Eric T. Mortenson (2022), https://www.semanticscholar.org/paper/50b02069e960c36961389800dc95be395a4dccf8; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Truncated sums for Hecke-Rogers type identities and Andrews-Hickerson's Bailey pair** — Olivia X. M. Yao (2022), https://www.semanticscholar.org/paper/eaa0fc88675137fd1cf1b500fc6f0b63b47b24ea; score 2, cited by 7
+  - via: cites: The fifth and seventh order mock theta functions
+- **Infinite families of Hecke-Rogers type series and their truncated representations** — Ernest X. W. Xia (2022), https://www.semanticscholar.org/paper/6dfb483af3bbd0b1651d32f9dbbfdc3dc9ceaa5c; score 2, cited by 14
+  - via: cites: The fifth and seventh order mock theta functions
+- **On q-series for principal characters of standard <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" altimg="si1.svg"><mml:msubsup><mml:mrow><mml:mi>A</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mn>2</mml:mn><mml:mo stretchy="false** — S. Kanade, Matthew C. Russell (2022), https://www.semanticscholar.org/paper/348e7ef143d06989915cd6a65e039f188ba826bb; score 2, cited by 3
+  - via: cites: The fifth and seventh order mock theta functions
+- **On an expansion formula of Liu** — B. He (2022), arXiv:2201.09301; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+  - . In this paper, we extend an expansion formula of Liu to multiple basic hypergeometric series over the root system A n . The usefulness of Liu’s expansion formula in special functions and number theory has been shown by Liu and many others. We ﬁrst establish a very general multiple expansion formula over the root system A n and then deduce several A n extensions of Liu’s expansion formula. From t…
+- **A n EXTENSIONS OF SOME EXPANSION FORMULAS OF LIU** — B. He (2022), https://www.semanticscholar.org/paper/029bd68aabaa77344060b16c068ad14e1b23f324; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Witten-Reshetikhin-Turaev invariants and indefinite false theta functions for plumbing indefinite H-graphs** — Yuya Murakami (2022), arXiv:2212.09972; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Gukov--Pei--Putrov--Vafa conjectured the existence of $ q $-series whose radial limits are Witten--Reshetikhin--Turaev invariants and called them homological blocks. For weakly negative definite plumbed 3-manifolds, Gukov--Pei--Putrov--Vafa and Gukov-Manolescu constructed homological blocks. In this paper, we construct indefinite false theta functions which are candidates of homological blocks for…
+- **Hook length and symplectic content in partitions** — T. Amdeberhan, G. Andrews, Cristina M. Ballantine (2022), arXiv:2205.07322; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - The dimension of an irreducible representation of $GL(n,\mathbb{C})$, $Sp(2n)$, or $SO(n)$ is given by the respective hook-length and content formulas for the corresponding partition. The first author, inspired by the Nekrasov-Okounkov formula, conjectured combinatorial interpretations of analogous expressions involving hook-lengths and symplectic/orthogonal contents. We prove special cases of the…
+- **Quantum modular forms from real-quadratic double sums** — Kathrin Bringmann, Caner Nazaroglu (2022), arXiv:2205.02643; score 2, cited by 2; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  -   In 2015, Lovejoy and Osburn discovered 12 q-hypergeometric series and proved that their Fourier coefficients can be understood as counting functions of ideals in certain quadratic fields. In this paper, we study their modular and quantum modular properties and show that they yield three vector-valued quantum modular forms on the group $\Gamma_0 (2)$.
+- **Number of partitions of n with a given parity of the smallest part** — Damanvir Singh Binner (2022), arXiv:2204.07218; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We obtain a combinatorial proof of a surprising weighted partition equality of Berkovich and Uncu. Our proof naturally leads to a formula for the number of partitions of n with a given parity of the smallest part, in terms of S ( i ), the number of partitions of i into distinct parts with even rank minus the number with odd rank, for which there is an almost closed formula by Andrews, Dyson and Hi…
+- **Bailey pairs and strange identities** — Jeremy Lovejoy (2022), arXiv:2203.14391; score 2, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - Zagier introduced the term"strange identity"to describe an asymptotic relation between a certain $q$-hypergeometric series and a partial theta function at roots of unity. We show that behind Zagier's strange identity lies a statement about Bailey pairs. Using the iterative machinery of Bailey pairs then leads to many families of multisum strange identities, including Hikami's generalization of Zag…
+- **A $q$-Multisum Identity Arising from Finite Chain Ring Probabilities** — Jehanne Dousse, Robert Osburn (2021), arXiv:2111.11123; score 2, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In this note, we prove a general identity between a $q$-multisum $B_N(q)$ and a sum of $N^2$ products of quotients of theta functions. The $q$-multisum $B_N(q)$ recently arose in the computation of a probability involving modules over finite chain rings.
+- **Arithmetic properties for Appell–Lerch sums** — Walter H. Ding, Ernest X. W. Xia (2021), https://www.semanticscholar.org/paper/74769a501928a54a6ba753ad527c1ff18f67df03; score 2, cited by 4
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Identities and inequalities for the $$M_2$$-rank of partitions without repeated odd parts modulo 8** — Ernest X. W. Xia, Xiang Zhao (2021), https://www.semanticscholar.org/paper/de3d4c9e16b51f6cf9c290cd6c1adb1f26efaaa9; score 2, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Asymptotic distribution of odd balanced unimodal sequences with rank congruent to a modulo c** — Taylor Garnowski (2021), arXiv:2106.10320; score 2, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Kim et al. (Proc Am Math Soc 144:687–3700, 2016) introduced the notion of odd-balance unimodal sequences in 2016. Like was shown by Bryson et al. (Proc Natl Acad Sci USA 109:16063–16067, 2012) for the generating function of strongly unimodal sequences, the generating function for odd-balanced unimodal sequences also has quantum modular behavior. Odd-balanced unimodal sequences thus appear to be a …
+- **Ranks, cranks for overpartitions and Appell–Lerch sums** — Min Bian, Hou-Qing Fang, Xiao-Qian Huang, Olivia X. M. Yao (2021), https://www.semanticscholar.org/paper/39580d2be1c321ba1627815ea397d344cce055b9; score 2, cited by 6
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Ranks, cranks for overpartitions and Appell–Lerch sums** — Min Bian, Hou-Qing Fang, Xiao-Qian Huang, Olivia X. M. Yao (2021), https://www.semanticscholar.org/paper/731ef915a711fbf4e69b8d65e18ddae3c49802a9; score 2, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Hecke–Rogers type series representations for infinite products** — Ying Zhang, Wenlong Zhang (2021), https://www.semanticscholar.org/paper/68fa7096d25d458a858ed8773efc0e6ab4c3784f; score 2, cited by 2
+  - via: cites: The fifth and seventh order mock theta functions
+- **Expansion formulas for multiple basic hypergeometric series over root systems** — G. Bhatnagar, Surbhi Rai (2021), arXiv:2109.02827; score 2, cited by 5
+  - via: cites: The fifth and seventh order mock theta functions
+  - We extend expansion formulas of Liu given in 2013 to the context of multiple series over root systems. Liu and others have shown the usefulness of these formulas in Special Functions and number-theoretic contexts. We extend Wang and Ma’s generalizations of Liu’s work which they obtained using q-Lagrange inversion. We use the An and Cn Bailey transformation and other summation theorems due to Gusta…
+- **Truncated Hecke–Rogers type series—part II** — Chun Wang, A. Yee (2021), https://www.semanticscholar.org/paper/34ff02d5c8c83cdfd7f51042031bfff263e39958; score 2, cited by 7
+  - via: cites: The fifth and seventh order mock theta functions
+- **Arithmetic and Analysis of the Series ∑n=1∞1nsinxn\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${ \sum _{n=1}^{\inft** — A. Sebbar, R. Gay (2021), https://www.semanticscholar.org/paper/528056f4317ebfe960ec5c6b1f8324621a390ac8; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Arithmetic and Analysis of the Series $${ \sum _{n=1}^{\infty } \frac{1}{n} \sin \frac{x}{n} }$$** — A. Sebbar, R. Gay (2021), https://www.semanticscholar.org/paper/557036e315b585bc7d877135520e39da34395742; score 2, cited by 1
+  - via: cites: The fifth and seventh order mock theta functions
+- **PARTIAL THETA FUNCTIONS** — S. O. Warnaar (2021), https://www.semanticscholar.org/paper/0f02964ea1b1edadd2c92de0a308457483d04816; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Universal mock theta functions and two-variable He
+- **Quantum Jacobi forms and sums of tails identities** — Amanda Folsom, E. Pratt, N. Solomon, Andrew R. Tawfeek (2021), https://www.semanticscholar.org/paper/a5a1a0d8f65897e724b340b0ff545fa8e330f860; score 2, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Minimal excludant over partitions into distinct parts** — Prabhsimar Kaur, Subhash Chand Bhoria, Pramod Eyyunni, B. Maji (2021), arXiv:2105.13875; score 2, cited by 18; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - . The average size of the “smallest gap” of a partition was studied by Grabner and Knopfmacher in 2006. Recently, Andrews and Newman, motivated by the work of Fraenkel and Peled, studied the concept of the “smallest gap” under the name “minimal excludant” of a partition and rediscovered a result of Grabner and Knopfmacher. In the present paper, we study the sum of the minimal excludants over parti…
+- **On weighted overpartitions related to some q-series in Ramanujan’s lost notebook** — Byungchan Kim, Eunmi Kim, Jeremy Lovejoy (2021), https://www.semanticscholar.org/paper/cb32a288837033a40e5eb7d41b83aa4e7c7761c1; score 2, cited by 9; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Motivated by certain [Formula: see text]-series of Ramanujan, we examine two overpartition difference functions. We give both combinatorial and asymptotic formulas for the differences and show that they are always positive. We also briefly discuss similar differences for some other types of partitions. Our main tools are elementary [Formula: see text]-series transformations and Ingham’s Tauberian …
+- **A note on Discrete q-Modified Hermite polynomials of Type-I** — Virender Singh, Archna Sharma (2021), https://www.semanticscholar.org/paper/1c132f76f7951dc8c3aaf1ce0ddeee712d038471; score 2, cited by 1
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - 3.
+- **Proof of a conjectural congruence of Chan for Appell–Lerch sums** — Yan Fan, Liu-Quan Wang, Ernest X. W. Xia (2020), https://www.semanticscholar.org/paper/1b59c652453625d8cdcecec7480af1f317751760; score 2, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In 2012, Chan posed six conjectures on congruences for Appell–Lerch sums and five of them were proved by mathematicians. In this paper, we confirm the remaining conjectural congruence of Chan by utilizing an identity due to Hickerson and Mortenson and the theory of modular forms.
+- **Ranks of overpartitions modulo 4 and 8** — Su-Ping Cui, Nancy S. S. Gu, Chen-Yang Su (2020), https://www.semanticscholar.org/paper/d99b0bef48502663e4bb69b179fa0b99a1095674; score 2, cited by 8
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - An overpartition of n is a partition of n in which the first occurrence of a number may be overlined. Then, the rank of an overpartition is defined as its largest part minus its number of parts. Le...
+- **Rank differences for overpartitions modulo $6$** — Bin Wei, Helen W. J. Zhang (2020), https://www.semanticscholar.org/paper/8ed34831d3337c2b3bd86f497c63e595e03a9441; score 2, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **$$M_2$$M2-ranks of overpartitions modulo 6 and 10** — Helen W. J. Zhang (2020), https://www.semanticscholar.org/paper/a58115c4dcacb104644dea510be7bf0e11b2e120; score 2, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **𝑀2-Ranks of overpartitions modulo 4 and 8** — Nancy S. S. Gu, Chen-Yang Su (2020), https://www.semanticscholar.org/paper/2b2b80ca7a678ffb1fec84de4f792aa887e199b2; score 2, cited by 5
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Fast Computation of the N-th Term of a q-Holonomic Sequence and Applications** — A. Bostan, Sergey Yurkevich (2020), arXiv:2012.08656; score 2, cited by 2
+  - via: cites: The fifth and seventh order mock theta functions
+  - In 1977, Strassen invented a famous baby-step/giant-step algorithm that computes the factorial $N!$ in arithmetic complexity quasi-linear in $\sqrt{N}$. In 1988, the Chudnovsky brothers generalized Strassen's algorithm to the computation of the $N$-th term of any holonomic sequence in essentially the same arithmetic complexity. We design $q$-analogues of these algorithms. We first extend Strassen'…
+- **Arithmetic and Analysis of the series $\displaystyle { \sum_{n=1}^{\infty} \frac{1}{n} \sin \frac{x}{n} }$** — A. Sebbar (2020), arXiv:2009.14070; score 2, cited by 1
+  - via: cites: The fifth and seventh order mock theta functions
+  - In this paper we connect a celebrated theorem of Nyman and Beurling on the equivalence between the Riemann hypothesis and the density of some functional space in $ L^2(0, 1)$ to a trigonometric series considered first by Hardy and Littlewood. We highlight some of its curious analytical and arithmetical properties.
+- **Computing the N-th term of a q-holonomic sequence** — A. Bostan (2020), https://www.semanticscholar.org/paper/73b08086a968a7530ce4bb26eaa5800421c9088e; score 2, cited by 6
+  - via: cites: The fifth and seventh order mock theta functions
+  - In 1977, Strassen invented a famous baby-step / giant-step algorithm that computes the factorial N! in arithmetic complexity quasi-linear in [EQUATION]. In 1988, the Chudnovsky brothers generalized Strassen's algorithm to the computation of the N-th term of any holonomic sequence in the same arithmetic complexity. We design q-analogues of these algorithms. We first extend Strassen's algorithm to t…
+- **Positive alternating sums of integer partitions** — M. el Bachraoui (2020), https://www.semanticscholar.org/paper/0ed53583381a575152acdf14fc99fd291689223c; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Positive alternating sums of integer partitions** — M. el Bachraoui (2020), arXiv:2003.02543; score 2, cited by 9
+  - via: cites: The fifth and seventh order mock theta functions
+  - We combine an extended version of Bailey's transform with an identity of Bressoud and with some identities of Berkovich and Warnaar to prove a variety of positivity results for alternating sums involving partition functions.
+- **Galois theoretic study on simultaneous representation of primes by binary quadratic forms** — Hiroto Horiba, Masanari Kida, Genki Koda (2020), https://www.semanticscholar.org/paper/a4a94c8cb9c58dd88c12535f6234bddfa880905a; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Abstract We study intrinsic Galois structure behind theorems by Kaplansky, Brink, and Mortenson on simultaneous representation of primes by binary quadratic forms with different discriminants. This study brings new theorems like theirs also in indefinite quadratic forms.
+- **Indeterminate moment problem associated with continuous dual q-Hahn polynomials** — K. Jordaan, M. Nangho (2020), arXiv:2012.04408; score 2, cited by 0
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - We study a limiting case of the Askey–Wilson polynomials when one of the parameters goes to infinity, namely continuous dual q-Hahn polynomials when q>1. Solutions to the associated indeterminate moment problem by general theory are found and an orthogonality relation is established.
+- **Fock space associated with
+quadrabasic Hermite orthogonal polynomials** — Wiktor Ejsmont (2020), arXiv:2004.08538; score 2, cited by 2
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - This paper introduces a new idea for constructing operators associated with a certain class of probability measures. Special cases include several know classical and noncommutative probability. The main example is derived from Feller [30, Page 503, Example 10], i.e. the hyperbolic secant distribution. In probability theory and statistics, the hyperbolic secant distribution is a continuous probabil…
+- **Solutions of the Al-Salam–Chihara and allied moment problems** — M. Ismail (2020), https://www.semanticscholar.org/paper/1857c0a8897abf858db840d18d676ef7f168d4f6; score 2, cited by 5
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - We study the moment problem associated with the Al-Salam–Chihara polynomials in some detail providing raising (creation) and lowering (annihilation) operators, Rodrigues formula, and a second-order operator equation involving the Askey–Wilson operator. A new infinite family of weight functions is also given. Sufficient conditions for functions to be weight functions for the [Formula: see text]-Her…
+- **Q-Analogs of Sinc Sums and Integrals** — Martina Nicholson (2019), arXiv:2010.02206; score 2, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - $q$-analogs of sum equals integral relations $\sum_{n\in\mathbb{Z}}f(n)=\int_{-\infty}^\infty f(x)dx$ for sinc functions and binomial coefficients are studied. Such analogs are already known in the context of $q$-hypergeometric series. This paper deals with multibasic `fractional' generalizations that are not $q$-hypergeometric functions.
+- **Proofs of some conjectures of Chan on Appell–Lerch sums** — Nayandeep Deka Baruah, N. Begum (2019), https://www.semanticscholar.org/paper/049637542b44dcada3df795a7e4265a4160eb658; score 2, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Asymptotics and statistics on Fishburn matrices and their generalizations** — Hsien-Kuei Hwang, E. Y. Jin (2019), arXiv:1911.06690; score 2, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - A direct saddle-point analysis (without relying on any modular forms, identities or functional equations) is developed to establish the asymptotics of Fishburn matrices and a large number of other variants with a similar sum of-finite-product form for their (formal) general functions. In addition to solving some conjectures, the application of our saddle-point approach to the distributional aspect…
+- **Richaud–Degert Real Quadratic Fields and Maass Waveforms** — Larry Rolen, Karen Taylor (2019), https://www.semanticscholar.org/paper/870448d3079eebbe1f815dd2b97f60f606ff793e; score 2, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Some Elementary Partition Inequalities and Their Implications** — A. Berkovich, A. Uncu (2019), https://www.semanticscholar.org/paper/386e39ef0834d97037904d58d6562357b167ed11; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We prove various inequalities between the number of partitions with the bound on the largest part and some restrictions on occurrences of parts. We explore many interesting consequences of these partition inequalities. In particular, we show that for L≥1\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage…
+- **Partitions with Parts Separated by Parity** — G. Andrews (2019), https://www.semanticscholar.org/paper/0783e6af670fccdeaf801b6906bb20ed2882975f; score 2, cited by 29; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Vanishing of the coefficients of a half Lerch sum** — Shi-Chao Chen (2019), https://www.semanticscholar.org/paper/cc52d40cc332bbb2016e7fb3e0dc17fda4799b96; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We consider the vanishing problem on a [Formula: see text]-series related to Lerch sum and the first moment of crank partitions and overpartitions. We prove that almost all of the coefficients of this series vanish. We also bound the small values of the coefficients, which improve recent work of Xiong.
+- **Almost partition identities** — G. Andrews, Cristina M. Ballantine (2019), https://www.semanticscholar.org/paper/42c0e0de52f1738e5f35af2ba11058dcab70efb6; score 2, cited by 15; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Significance In the past, what we call “almost partition identities” were immediate corollaries of classical theta series identities, such as Jacobi’s triple product. Consequently, they were always of this form: “The number of partitions of n from a certain class with a given partition statistic even” equals “the number of partitions of n from the same class with the given partitions statistic odd…
+- **Ranks of overpartitions modulo 6 and 10** — K. Q. Ji, Helen W. J. Zhang, Alice X. H. Zhao (2018), https://www.semanticscholar.org/paper/6587b5f5ec6c241a56c5ef3b42aa332629f99d74; score 2, cited by 10
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Some new expansions for certain truncated q-series** — Ren-Rong Mao (2018), https://www.semanticscholar.org/paper/8614c756c41004e9214858ef8fc597dc26265e4c; score 2, cited by 11
+  - via: cites: The fifth and seventh order mock theta functions
+- **The Continuing Mystery** — G. Andrews, B. Berndt (2018), https://www.semanticscholar.org/paper/093541ca17a287100f4e794536803edebbf77ce6; score 2, cited by 2
+  - via: cites: The fifth and seventh order mock theta functions
+- **On the Andrews-Warnaar identities for partial theta functions** — Jin Wang, Xin-Rong Ma (2018), https://www.semanticscholar.org/paper/534ee4c7a3977390d2b9f962bba8dcd41db16618; score 2, cited by 13; **already in candidates-2026-12-06**
+  - via: cites: Universal mock theta functions and two-variable He
+  - Abstract In this paper we set up a bivariate representation of partial theta functions which not only unifies some famous identities for partial theta functions due to Andrews and Warnaar but also unveils a new characteristic of such identities. As further applications, we establish a general form of Warnaar's identity and a general q-series transformation associated with Bailey pairs via the use …
+- **Unimodal sequence generating functions arising from partition ranks** — Kathrin Bringmann, Chris Jennings-Shaffer (2018), arXiv:1812.03709; score 2, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper we study generating functions resembling the rank of strongly unimodal sequences. We give combinatorial interpretations, identities in terms of mock modular forms, asymptotics, and a parity result. Our functions imitate a relation between the rank of strongly unimodal sequences and the rank of integer partitions.
+- **Maass wave forms, quantum modular forms and Hecke operators** — Seewoo Lee (2018), https://www.semanticscholar.org/paper/a996ab2e10011b2553e13367f9b88e2c81301947; score 2, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Partition implications of a three-parameter q-series identity** — Atul Dixit, B. Maji (2018), arXiv:1806.04424; score 2, cited by 13; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - A generalization of a beautiful q-series identity found in the unorganized portion of Ramanujan’s second and third notebooks is obtained. As a consequence, we derive a three-parameter identity which is a rich source of partition-theoretic information. In particular, we use this identity to obtain a generalization of a recent result of Andrews et al., which itself generalizes the famous result of F…
+- **Peak positions of strongly unimodal sequences** — Kathrin Bringmann, Chris Jennings-Shaffer, Karl Mahlburg, Robert C. Rhoades (2018), arXiv:1806.03217; score 2, cited by 19; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We study combinatorial and asymptotic properties of the rank of strongly unimodal sequences. We find a generating function for the rank enumeration function and give a new combinatorial interpretation of the ospt-function introduced by Andrews, Chan, and Kim. We conjecture that the enumeration function for the number of unimodal sequences of a fixed size and varying rank is log-concave, and we pro…
+- **Maass wave forms, quantum modular forms and Hecke operators** — Seewoo Lee (2018), arXiv:1804.10773; score 2, cited by 2; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We prove that Cohen’s Maass wave form and Li–Ngo–Rhoades’ Maass wave form are Hecke eigenforms with respect to certain Hecke operators. As a corollary, we find new identities of the pth coefficients of these Maass wave forms in terms of pth root of unity.
+- **Arithmetic properties of odd ranks and k-marked odd Durfee symbols** — Liu-Quan Wang (2017), arXiv:1712.09290; score 2, cited by 12
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Let $N^{0}(m,n)$ be the number of odd Durfee symbols of $n$ with odd rank $m$, and $N^{0}(a,M;n)$ be the number of odd Durfee symbols of $n$ with odd rank congruent to $a$ modulo $M$. We show that the odd rank can be expressed as a linear sum of ordinary ranks. We also give explicit formulas for the generating functions of $N^{0}(a,M;n)$ and their $\ell$-dissections where $0\le a \le M-1$ and $M, …
+- **Harmonic Maass Forms and Mock Modular Forms: Theory and Applications** — Kathrin Bringmann, Amanda Folsom, Ken Ono, Larry Rolen (2017), https://www.semanticscholar.org/paper/f9e18a8b22bbc8e0cba9861a358fed9178007cfc; score 2, cited by 283; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Group Actions on Partitions** — Byungchan Kim (2017), https://www.semanticscholar.org/paper/1d45fb71a392f1f4c68003c756aea19ec7ccf359; score 2, cited by 4
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We introduce group actions on the integer partitions and their variances. Using generating functions and Burnside's lemma, we study arithmetic properties of the counting functions arising from group actions. In particular, we find a modulo 4 congruence involving the number of ordinary partitions and the number of partitions into distinct parts.
+- **Asymptotic formulae for Eulerian series** — Nian-Hong Zhou (2017), arXiv:1709.08550; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+  - Let $(a;q)_{\infty}$ be the $q$-Pochhammer symbol and $\mathrm{li}_2(x)$ be the dilogarithm function. Let $\prod_{\alpha,\beta,\gamma}$ be a finite product with every triple $(\alpha,\beta,\gamma)\in(\mathbb{R}_{>0})^3$ and $S_{\alpha\beta\gamma}\in\mathbb{R}$. Also let the triple $(A,B,v)\in\left(\mathbb{R}_{>0}\times\mathbb{R}^2\right)\cup\left(\{0\}^2\times\mathbb{R}_{>0}\right)\cup\left(\{0\}\…
+- **Some new expansions for certain truncated q-series** — Ren-Rong Mao (2017), https://www.semanticscholar.org/paper/2395516103c624eba5b38be7be036659940b8d3b; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Constructive extensions of three summation formulas for q-series and their applications to Bailey pairs** — Jian-Feng Huang, Xin-Rong Ma (2017), https://www.semanticscholar.org/paper/1b3347fdab6f314a2c65f8ca840920c48814dc88; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Constructive extensions of three summation formulas for q-series and their applications to Bailey pairs** — Jian-Feng Huang, Xin-Rong Ma (2017), https://www.semanticscholar.org/paper/58c2068dc1ed570ff3c19d7a94569b8dc07ed6e5; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **On Andrews--Warnaar's identities of partial theta functions** — Jin Wang, Xin-Rong Ma (2017), arXiv:1709.07389; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Universal mock theta functions and two-variable He
+  - In this paper we set up a bivariate representation of partial theta functions which not only unifies some famous identities for partial theta functions due to Andrews and Warnaar, et al. but also unveils a new characteristic of such identities. As further applications, we establish a general form of Warnaar's identity and a general $q$--series transformation associated with Bailey pairs via the us…
+- **Some Elementary Partition Inequalities and Their Implications** — A. Berkovich, A. Uncu (2017), arXiv:1708.01957; score 2, cited by 37; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We prove various inequalities between the number of partitions with the bound on the largest part and some restrictions on occurrences of parts. We explore many interesting consequences of these partition inequalities. In particular, we show that for $$L\ge 1$$L≥1, the number of partitions with $$l-s \le L$$l-s≤L and $$s=1$$s=1 is greater than the number of partitions with $$l-s\le L$$l-s≤L and $$…
+- **Integer partitions, probabilities and quantum modular forms** — Hieu T. Ngo, Robert C. Rhoades (2017), https://www.semanticscholar.org/paper/88498bc93bdcefacb04c3a4d02a575e21bc454b8; score 2, cited by 41; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - What is the probability that the smallest part of a random integer partition of N is odd? What is the expected value of the smallest part of a random integer partition of N? It is straightforward to see that the answers to these questions are both 1, to leading order. This paper shows that the precise asymptotic expansion of each answer is dictated by special values of an arithmetic L-function. Al…
+- **Remarks on a Bailey Pair with One Free Parameter** — A. Patkowski (2017), https://www.semanticscholar.org/paper/3ab3679046083e869d19611516c09f9a89685130; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **On the q-Pell sequences and sums of tails** — A. Patkowski (2017), https://www.semanticscholar.org/paper/520b5b38ef287746deec0a1ef8e13d994e90241d; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **NEW REPRESENTATIONS FOR σ(q) VIA RECIPROCITY THEOREMS** — Soon-Yi Kang (2017), https://www.semanticscholar.org/paper/54136ba4bfa76ded9799fdb534376169e1852fd3; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **q-difference equations for Askey–Wilson type integrals via q-polynomials** — Jianbing Cao, Da-Wei Niu (2017), https://www.semanticscholar.org/paper/1d656a5de8e9bada3b362cb9ea8d79e9a36c4e4a; score 2, cited by 10
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **The rank and crank of partitions modulo 3** — Song-Heng Chan, Ren-Rong Mao (2016), https://www.semanticscholar.org/paper/89dba0501ba922409acc47194dd9652c97f6963d; score 2, cited by 9
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Dyson’s ranks and Appell–Lerch sums** — Dean R. Hickerson, Eric T. Mortenson (2016), https://www.semanticscholar.org/paper/4a066fcf5f1a9d4160f7b9401e170dbbb14772de; score 2, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Arithmetic of partitions and the $q$-bracket operator** — Robert Schneider (2016), arXiv:1601.07466; score 2, cited by 36
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We present a natural multiplicative theory of integer partitions (which are usually considered in terms of addition), and find many theorems of classical number theory arise as particular cases of extremely general combinatorial structure laws. We then see that the relatively recently-defined $q$-bracket operator $\left _q$, studied by Bloch-Okounkov, Zagier, and others for its quasimodular proper…
+- **Overpartition Rank Differences Modulo 7 By Maass Forms** — Chris Jennings-Shaffer (2016), arXiv:1601.06671; score 2, cited by 22
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Using that the overpartition rank function is the holomorphic part of a harmonic Maass form, we deduce formulas for the rank differences modulo 7. To do so we make improvements on the current state of the overpartition rank function in terms of harmonic Maass forms by giving simple formulas for the transformations under $\mbox{SL}_2(\mathbb{Z})$ as well as formulas for orders at cusps.
+- **The generating function of the ₂-rank of partitions without repeated odd parts as a mock modular form** — Chris Jennings-Shaffer (2016), arXiv:1601.06674; score 2, cited by 3
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - By work of Bringmann, Ono, and Rhoades it is known that the generating function of the $M_2$-rank of partitions without repeated odd parts is the so-called holomorphic part of a certain harmonic Maass form. Here we improve the standing of this function as a harmonic Maass form and show more can be done with this function. In particular we show the related harmonic Maass form transforms like the ge…
+- **The $M_2$-rank of partitions without repeated odd parts as a harmonic Maass form** — Chris Jennings-Shaffer (2016), https://www.semanticscholar.org/paper/0a967e49a84e8527b9f00a6374e7fda0c6a2545f; score 2, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **Bressoud polynomials, Rogers–Ramanujan type identities, and applications** — G. Andrews (2016), https://www.semanticscholar.org/paper/f19d7c0c433ed76098576aecce9cbf116a3287be; score 2, cited by 6
+  - via: cites: The fifth and seventh order mock theta functions
+- **On finite forms of Bailey's 2ψ2 transformation formulae and their applications** — A. Bayad, D. D. Somashekara, K. N. Murthy (2016), https://www.semanticscholar.org/paper/26a994c71a0dcc040b915a43f654489a8036b655; score 2, cited by 2
+  - via: cites: The fifth and seventh order mock theta functions
+- **Partition identities with mixed mock modular forms** — G. Andrews, Stephen Hill (2016), https://www.semanticscholar.org/paper/57b470de0268403b43a973b2c948036e98928ff3; score 2, cited by 1
+  - via: cites: The fifth and seventh order mock theta functions
+- **indefinite modular forms** — Sachin S. Sharma, S. Viswanath (2016), https://www.semanticscholar.org/paper/0f2e907171cabeb5dfac119c07ea9fb8d2676851; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **New representations for $\sigma(q)$ via reciprocity theorems** — Koustav Banerjee, Atul Dixit (2016), arXiv:1607.05651; score 2, cited by 2; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Two new representations for Ramanujan's function $\sigma(q)$ are obtained. The proof of the first one uses the three-variable reciprocity theorem due to Soon-Yi Kang and a transformation due to R.P. Agarwal while that of the second uses the four-variable reciprocity theorem due to George Andrews and a generalization of a recent transformation of Andrews, Schultz, Yee and the second author. The adv…
+- **Certain Formulas for Jacobi Polynomials of Several Variables** — A. Atash, S. Barahmah (2015), https://www.semanticscholar.org/paper/48cff67f6953c8a9b5f59d7827e3f331c75a3ead; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - The aim of this research paper is to derive some generating functions of Jacobi polynomials of several variables [4]. Many applications of our main results lead us to obtain some hypergeometric formulas of Jacobi polynomials of two, three and several variables.Some generating functions (known or new) of Jacobi polynomials have been obtained as special cases of our main results.
+- **Two Partition Functions with Congruences Modulo 3,5,7, and 13** — Chris Jennings-Shaffer (2015), arXiv:1505.06467; score 2, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We introduce two new integer partition functions, both of which are the number of partition quadruples of n with certain size restrictions. We prove both functions satisfy Ramanujan-type congruences modulo 3, 5, 7, and 13 by use of generalized Lambert series identities and q-series techniques.
+- **Bressoud polynomials, Rogers–Ramanujan type identities, and applications** — G. Andrews (2015), https://www.semanticscholar.org/paper/85343f91bc00d2367d627da3394b680832eeba71; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Some Smallest Parts Functions from Variations of Bailey's Lemma** — Chris Jennings-Shaffer (2015), arXiv:1506.05344; score 2, cited by 6
+  - via: cites: Universal mock theta functions and two-variable He
+  - We construct new smallest parts partition functions and smallest parts crank functions by considering variations of Bailey's Lemma and conjugate Bailey pairs. The functions we introduce satisfy simple linear congruences modulo $3$ and $5$. We introduce and give identities for two four variable $q$-hypergeometric functions; these functions specialize to some of our new spt-crank-type functions as w…
+- **Exotic Bailey-Slater SPT-Functions III: Bailey Pairs from Groups B, F, G, and J** — Chris Jennings-Shaffer (2015), arXiv:1504.05120; score 2, cited by 6
+  - via: cites: Universal mock theta functions and two-variable He
+  - We continue to investigate spt-type functions that arise from Bailey pairs. In this third paper on the subject, we proceed to introduce additional spt-type functions. We prove simple Ramanujan type congruences for these functions which can be explained by a spt-crank-type function. The spt-crank-type functions are actually defined first, with the spt-type functions coming from setting $z=1$ in the…
+- **On a relation between certain $q$-hypergeometric series and Maass waveforms** — Matthew Krauel, Larry Rolen, Michael Woodbury (2015), arXiv:1512.04452; score 2, cited by 4
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper, we answer a question of Li, Ngo, and Rhoades concerning a set of $q$-series related to the $q$-hypergeometric series $\sigma$ from Ramanajun's lost notebook. Our results parallel a theorem of Cohen which says that $\sigma$, along with its partner function $\sigma^*$, interpolate the coefficients of a Maass waveform of eigenvalue $1/4$.
+- **F_ζ-geometry, Tate motives, and the Habiro ring** — C. Lo, M. Marcolli (2015), https://www.semanticscholar.org/paper/60a06869dd1e5c3f2f806ef32ba98d2237bebb67; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Congruence properties of some partition functions** — M. Tamba (2015), https://www.semanticscholar.org/paper/832fc9b9a98d69ea05f66a3973250a646df2bf26; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Tridiagonalization of the hypergeometric operator and the Racah-Wilson algebra** — V. Genest, M. Ismail, L. Vinet, A. Zhedanov (2015), arXiv:1506.07803; score 2, cited by 35
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - The algebraic underpinning of the tridiagonalization procedure is investigated. The focus is put on the tridiagonalization of the hypergeometric operator and its associated quadratic Jacobi algebra. It is shown that under tridiagonalization, the quadratic Jacobi algebra becomes the quadratic Racah-Wilson algebra associated to the generic Racah/Wilson polynomials. A degenerate case leading to the H…
+- **Two expansion formulas involving the Rogers–Szegő polynomials with applications** — Zhi-Guo Liu, Jiang Zeng (2015), https://www.semanticscholar.org/paper/0f6f5b999d0e89d84b430d3310682c90dfded3bc; score 2, cited by 30
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - Using two expansion formulas for the Rogers–Szegő polynomials and the Stieltjes–Wigert polynomials, we give new proofs of a variety of important classical formulas including Bailey's 6ψ6 summation, the Askey–Wilson integral and its extension. Furthermore, we give nontrivial extensions of the Andrews multiple version of the Rogers–Selberg identity, as well as the Sylvester identity.
+- **Congruences for a Certain Partition Pair by a Crank** — Chris Jennings-Shaffer (2014), https://www.semanticscholar.org/paper/0be9a5965381c70cdc2d56b1198e27d79cb71b19; score 2, cited by 1
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+- **A note on the $l$-fold Bailey Lemma and Mixed Mock Modular forms** — A. Patkowski (2014), arXiv:1406.3394; score 2, cited by 1
+  - via: cites: The fifth and seventh order mock theta functions
+  - In this paper we present a method for constructing multiple-sum $q$-series for what is known as Mixed Mock Modular forms.
+- **Exotic Bailey-Slater SPT-Functions I: Group A** — Chris Jennings-Shaffer (2014), arXiv:1408.5395; score 2, cited by 11
+  - via: cites: Universal mock theta functions and two-variable He
+  - We introduce several spt-type functions that arise from Bailey pairs. We prove simple Ramanujan type congruences for these functions which can be explained by a spt-crank-type function. The spt-crank-type functions are constructed by adding an extra variable $z$ into the generating functions. We find dissections when $z$ is a certain root of unity, as has been done for many rank and crank differen…
+- **Note on a Partition Function Which Assumes All Integral Values** — M. Tamba (2014), https://www.semanticscholar.org/paper/c7adb0f612cd9ec8f1ba6fab120f7f87535024ad; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Congruences for Taylor expansions of quantum modular forms** — P. Guerzhoy, Zachary A. Kent, Larry Rolen (2014), arXiv:1411.1047; score 2, cited by 11; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Recently, a beautiful paper of Andrews and Sellers has established linear congruences for the Fishburn numbers modulo an infinite set of primes. Since then, a number of authors have proven refined results, for example, extending all of these congruences to arbitrary powers of the primes involved. Here, we take a different perspective and explain the general theory of such congruences in the contex…
+- **Asymptotics for the number of row-Fishburn matrices** — Kathrin Bringmann, Ying-Kun Li, Robert C. Rhoades (2014), https://www.semanticscholar.org/paper/93d1632c9578b6fb0c5e16af4407e38796be8575; score 2, cited by 12; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Remarks on a Bailey Pair with One Free Parameter** — A. Patkowski (2014), arXiv:1401.0842; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We offer a more general Bailey pair than the pair obtained in [G. E. Andrews, Adv. Combin., Waterloo Workshop in Comput. Algebra (May 26–29, 2011), Springer (2013), pp. 57–76] and [A. E. Patkowski, Discrete Math., 310, 961–965 (2010)] by two different methods.
+- **q-Difference equations of moment integrals for transformational identities and generating functions** — Jianbing Cao, T. Cai (2014), https://www.semanticscholar.org/paper/e70ced69610377fbcc874f925b8e8e34d35e4942; score 2, cited by 0
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **A note on moment integrals and some applications** — Jianbing Cao (2014), https://www.semanticscholar.org/paper/6274d26e1bb5d3cd1dd98eb8f62accfd307fd95e; score 2, cited by 8
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Dyson’s ranks and Appell–Lerch sums** — Dean R. Hickerson, Eric T. Mortenson (2013), arXiv:1309.1562; score 2, cited by 29
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Denote by p(n) the number of partitions of n and by N(a, M; n) the number of partitions of n with rank congruent to a modulo M. We find and prove a general formula for Dyson’s ranks by considering the deviation of the ranks from the average: $$\begin{aligned} D(a,M) := \sum _{n= 0}^{\infty }\left( N(a,M;n) - \frac{p(n)}{M}\right) q^n. \end{aligned}$$D(a,M):=∑n=0∞N(a,M;n)-p(n)Mqn.Using Appell–Lerch…
+- **Eulerian series as Modular forms revisited** — Eric T. Mortenson (2013), arXiv:1304.4012; score 2, cited by 4
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Recently, Bringmann, Ono, and Rhoades employed harmonic weak Maass forms to prove results on Eulerian series as modular forms. By changing the setting to Appell--Lerch sums, we shorten the proof of one of their main theorems. In addition we discuss connections to recent work of Kang.
+- **The t-analog of string functions for $$A_1^{(1)}$$A1(1) and Hecke indefinite modular forms** — Sachin S. Sharma, S. Viswanath (2013), arXiv:1302.6200; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+  - We study the generating functions for Lusztig’s t-analog of weight multiplicities associated to integrable highest weight representations of the simplest affine Lie algebra $$A_1^{(1)}$$A1(1). These generating series, termed t-string functions, are t-analogs of the string functions of $$A_1^{(1)}$$A1(1). String functions are well studied for all affine Lie algebras and have important modularity pr…
+- **The $t$-analogs of string functions for $A_1^{(1)}$ and Hecke indefinite modular forms** — Sachin S. Sharma, S. Viswanath (2013), https://www.semanticscholar.org/paper/d2f249e8917b64fe9bb032adea17a7329e08b981; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **A q-series expansion formula and the Askey–Wilson polynomials** — Zhi-Guo Liu (2013), https://www.semanticscholar.org/paper/7ad4689aee7f31741d78c8220eb665583095b562; score 2, cited by 40
+  - via: cites: The fifth and seventh order mock theta functions
+- **Duality and Differential Operators for Harmonic Maass Forms** — Kathrin Bringmann, B. Kane, Robert C. Rhoades (2013), https://www.semanticscholar.org/paper/0fbcc7fba5ebfb5aff7ea92c47ae6d1ece304c14; score 2, cited by 25
+  - via: cites: The fifth and seventh order mock theta functions
+  - Due to the graded ring nature of classical modular forms, there are many interesting relations between the coefficients of different modular forms. We discuss additional relations arising from Duality, Borcherds products, theta lifts. Using the explicit description of a lift for weakly holomorphic forms, we realize the differential operator \({D}^{k-1} := {( \frac{1} {2\pi \mathrm{i}} \frac{\parti…
+- **On ranks of partitions and congruences of special functions.** — Ren-Rong Mao (2013), https://www.semanticscholar.org/paper/586fbcdb7f699f7e01eae64871dd369845a466df; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **On the q-Pell sequences and sums of tails** — A. Patkowski (2013), arXiv:1312.0134; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We examine the q-Pell sequences and their applications to weighted partition theorems and values of L-functions. We also put them into perspective with sums of tails. It is shown that there is a deeper structure between two-variable generalizations of Rogers-Ramanujan identities and sums of tails, by offering examples of an operator equation considered in a paper published by the present author. T…
+- **F-zeta geometry, Tate motives, and the Habiro ring** — C. Lo, M. Marcolli (2013), arXiv:1310.2261; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper we propose different notions of F_zeta-geometry, for zeta a root of unity, generalizing notions of F_1-geometry (geometry over the "field with one element") based on the behavior of the counting functions of points over finite fields, the Grothendieck class, and the notion of torification. We relate F_zeta-geometry to formal roots of Tate motives, and to functions in the Habiro ring,…
+- **Variants of classical q-hypergeometric identities and partition implications** — K. Alladi (2013), https://www.semanticscholar.org/paper/0a3b9d1bee1819c705d7adc38deedd5e2f610269; score 2, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **SELF-CONJUGATE VECTOR PARTITIONS AND THE PARITY OF THE SPT-FUNCTION** — G. Andrews, F. Garvan, Jie Liang (2013), https://www.semanticscholar.org/paper/e6e214e0ee45cf86411d9d047b82d215fbc7f987; score 2, cited by 47; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **A q-series expansion formula and the Askey–Wilson polynomials** — Zhi-Guo Liu (2012), https://www.semanticscholar.org/paper/200e8725910e8ab348877c0f3f6c69386818dbb1; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **The truncated pentagonal number theorem** — G. Andrews, M. Merca (2012), https://www.semanticscholar.org/paper/2223d406851445930d634ee73b2294fb8de2f056; score 2, cited by 134
+  - via: cites: The fifth and seventh order mock theta functions
+- **Two truncated identities of Gauss** — Victor J. W. Guo, Jiang Zeng (2012), arXiv:1205.4340; score 2, cited by 90
+  - via: cites: The fifth and seventh order mock theta functions
+  - Two new expansions for partial sums of Gauss@? triangular and square numbers series are given. As a consequence, we derive a family of inequalities for the overpartition function p@?(n) and for the partition function pod(n) counting the partitions of n with distinct odd parts. Some further inequalities for variations of partition function are proposed as conjectures.
+- **Variants of classical q-hypergeometric identities and partition implications** — K. Alladi (2012), https://www.semanticscholar.org/paper/7bc86e62347741fed03ae2cae66c8e5e2bf72434; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Unimodal sequences and quantum and mock modular forms** — Jennifer Bryson, Ken Ono, Sarah Pitman, Robert C. Rhoades (2012), https://www.semanticscholar.org/paper/9114c4f5d7fc572c8863494bc98c37b689e8b511; score 2, cited by 85; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Combinatorial interpretations of congruences for the spt-function** — G. Andrews, F. Garvan, Jie Liang (2012), https://www.semanticscholar.org/paper/bcba13cf10e5ff794a1e211511e195c80516f04d; score 2, cited by 45; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Combinatorial interpretations of congruences for the spt-function** — G. Andrews, F. Garvan, Jie Liang (2012), https://www.semanticscholar.org/paper/71ce4394ac90c1cf012176e544ddac8b86539a01; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Identity for Sums of Five Squares** — Gao-Wen Xi (2011), https://www.semanticscholar.org/paper/13417312c2c3722d806e60a7ffd961da259a909c; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Modular forms arising from Q(n) and Dyson's rank** — Maria Monks, Ken Ono (2011), https://www.semanticscholar.org/paper/273dd5491db2aa18a8a4aa25f4e72b7a0079b2a3; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Let R(w;q) be Dyson@?s generating function for partition ranks. For roots of unity @z 1, it is known that R(@z;q) and R(@z;1/q) are given by harmonic Maass forms, Eichler integrals, and modular units. We show that modular forms arise from G(w;q), the generating function for ranks of partitions into distinct parts, in a similar way. If D(w;q):=(1+w)G(w;q)+(1-w)G(-w;q), then for roots of unity @z +/…
+- **ALTERNATIVE PROOFS OF GENERATING FUNCTIONS FOR HAHN POLYNOMIALS AND SOME APPLICATIONS** — Jianbing Cao (2011), https://www.semanticscholar.org/paper/d63b68c132b1de71cba62002d4eda9928b0efb9b; score 2, cited by 5
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Moment problems and orthogonal polynomials** — C. Berg (2011), https://www.semanticscholar.org/paper/80a95004f1fcd9aff1f7279893c37e33e40e1629; score 2, cited by 3
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **From sheaves on P2 to a generalization of the Rademacher expansion** — Kathrin Bringmann, Jan Manschot (2010), arXiv:1006.0915; score 2, cited by 67
+  - via: cites: The fifth and seventh order mock theta functions
+  - Moduli spaces of stable coherent sheaves on a surface are of much interest for both mathematics and physics. Yoshioka computed generating functions of Poincare polynomials of such moduli spaces if the surface is the projective plane P2 and the rank of the sheaves is 2. Motivated by physical arguments, this paper investigates the modular properties of these generating functions. It is shown that th…
+- **Parity in partition identities** — G. Andrews (2010), https://www.semanticscholar.org/paper/ccab45dfe7b507781b2c5a830a0905c1a5bf984c; score 2, cited by 63
+  - via: cites: The fifth and seventh order mock theta functions
+- **Mock modular forms as $p$-adic modular forms** — Kathrin Bringmann, P. Guerzhoy, B. Kane (2010), arXiv:1003.4465; score 2, cited by 13
+  - via: cites: The fifth and seventh order mock theta functions
+  - In this paper, we consider the question of correcting mock modular forms in order to obtain p-adic modular forms. In certain cases we show that a mock modular form M is a p-adic modular form. Furthermore, we prove that otherwise the unique correction of M is intimately related to the shadow of M.
+- **FROM SHEAVES ON P 2 TO A GENERALIZATION OF THE** — Rademacher Expansion, Kathrin Bringmann, Jan Manschot (2010), https://www.semanticscholar.org/paper/86727dc8d3de680de0518d709a0d80e602bfe55b; score 2, cited by 2
+  - via: cites: The fifth and seventh order mock theta functions
+- **TheLastWordsof aGenius** — Ken Ono, Madison His (2010), https://www.semanticscholar.org/paper/a89f7428cc9918cbae95f95ff9d4d98554b2d946; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **ON CURIOUS GENERATING FUNCTIONS FOR VALUES OF L-FUNCTIONS** — A. Patkowski (2010), https://www.semanticscholar.org/paper/d8509b89fd299a3aaf3de1e34056d8a077ffd5e9; score 2, cited by 7; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **New identities involving sums of the tails related to real quadratic fields** — Kathrin Bringmann, B. Kane (2010), https://www.semanticscholar.org/paper/e07d19dbe3b1c1862838da31828f8a19842e2b1e; score 2, cited by 7; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In previous work, the authors discovered new examples of q-hypergeometric series related to the arithmetic of $\mathbb {Q}(\sqrt{2})$ and $\mathbb{Q}(\sqrt{3})$. Building on this work, we construct in this paper sum of the tails identities for which some which some of these functions occur as error terms. As an application, we obtain formulas for the generating function of a certain zeta functions…
+- **Dyson’s ranks and Maass forms** — Kathrin Bringmann, Ken Ono (2010), https://www.semanticscholar.org/paper/3ff99b4689d1c2e554c7f4bdcfb7ec0d16fee641; score 2, cited by 241; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Quantum modular forms** — D. Zagier (2010), https://www.semanticscholar.org/paper/a0b9bb322fbfbd4033600ed23a3b558192020573; score 2, cited by 238; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **q-Extension of generalized Gegenbauer polynomials** — M. Mejri (2010), https://www.semanticscholar.org/paper/2d2ae791ab43339be56f6b583d4e6d5749486a05; score 2, cited by 5
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **On lifting q-difference operators in the Askey scheme of basic hypergeometric polynomials** — M. Atakishiyeva, N. Atakishiyev (2010), https://www.semanticscholar.org/paper/4545afdf4a2e27bd607c95ece1e8d81ef11d32f1; score 2, cited by 9
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Characterization of q-Dunkl Appell symmetric orthogonal q-polynomials** — A. Bouanani, L. Khériji, M. Tounsi (2010), https://www.semanticscholar.org/paper/d387bdca79648993f62e025259aeac8d248531c7; score 2, cited by 27
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Elliptic Functions and the Appell Theta Functions** — Zhi-Guo Liu (2009), https://www.semanticscholar.org/paper/c91d9cd88998fd737763da776ebc5ff27f83a27e; score 2, cited by 15
+  - via: cites: The fifth and seventh order mock theta functions
+- **Addition formulas for Jacobi theta functions, Dedekind’s eta function, and Ramanujan’s congruences** — Zhi-Guo Liu (2009), https://www.semanticscholar.org/paper/db5497037130b6cff34eee84bdea23fb0da9580a; score 2, cited by 26
+  - via: cites: The fifth and seventh order mock theta functions
+- **ON SOME PARTITIONS WHERE EVEN PARTS DO NOT REPEAT** — A. Patkowski (2009), https://www.semanticscholar.org/paper/7c3bb63125f9a4e7f2893909d55f59cbd4e637de; score 2, cited by 2
+  - via: cites: The fifth and seventh order mock theta functions
+  - We offer some new results on some partition functions in which even parts do not repeat. In particular, we show certain partition functions in this category are lacunary. Mathematics Subject Classification: 11B65, 11B75, 11P99
+- **Number theoretic properties of generating functions related to Dyson's rank for partitions into distinct parts** — Maria Monks (2009), https://www.semanticscholar.org/paper/67f8225cfe1cee5bcb0552d9d7a1671f5b2d2a9c; score 2, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **MODULAR FORMS ARISING FROM Q(n) AND DYSON’S RANK** — Ken Ono (2009), https://www.semanticscholar.org/paper/abb5ba08fafbd28a947db251e4ae5c0e5c791137; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **DYSON’S RANK FOR** — Maria Monks (2009), https://www.semanticscholar.org/paper/6d57521d50f08cdfc2bf872a91677f341411443e; score 2, cited by 24; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Eulerian series in q-series and modular forms** — Seongjun Choi (2008), https://www.semanticscholar.org/paper/f548cc08f200d4be73eb6945ebaa1d6d75a7995e; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **DURFEE SYMBOLS AND WEAK MAASS FORMS** — Kathrin Bringmann (2008), https://www.semanticscholar.org/paper/9dd85aca6e9f51ba2029a381d6de793095a3303f; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **A reciprocity theorem for certain q-series found in Ramanujan’s lost notebook** — B. Berndt, Song-Heng Chan, B. P. Yeap, A. Yee (2007), https://www.semanticscholar.org/paper/207a81665ae34c71ef22734ffe90a0e4c1704717; score 2, cited by 25
+  - via: cites: The fifth and seventh order mock theta functions
+- **ON THE EXPLICIT CONSTRUCTION OF HIGHER DEFORMATIONS OF PARTITION STATISTICS** — Kathrin Bringmann (2007), arXiv:0707.1717; score 2, cited by 144; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - The modularity of the partition generating function has many important consequences, for example asymptotics and congruences for p(n). In a series of papers the author and Ono (12, 13) connected the rank, a partition statistic introduced by Dyson, to weak Maass forms, a new class of functions which are related to modular forms and which were rst considered in (11). Here we do a further step toward…
+- **Andrew's 2-marked Durfee symbols and weak Maass forms** — Kathrin Bringmann (2007), https://www.semanticscholar.org/paper/88a326e1b4b96a85c099552bb0cda00e4b6e6f05; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Partitions weighted by the parity of the crank** — D. Choi, Soon-Yi Kang, Jeremy Lovejoy (2007), arXiv:math/0703266; score 2, cited by 32; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - The 'crank' is a partition statistic which originally arose to give combinatorial interpretations for Ramanujan's famous partition congruences. In this paper, we establish an asymptotic formula and a family of Ramanujan type congruences satisfied by the number of partitions of n with even crank M"e(n) minus the number of partitions of n with odd crank M"o(n). We also discuss the combinatorial impl…
+- **Generalizations of Ramanujan's reciprocity theorem and their applications** — Soon-Yi Kang (2007), https://www.semanticscholar.org/paper/40928b090eea2a1b4eec7d76988b059668544245; score 2, cited by 30; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **OVERPARTITION PAIRS** — L'Institut Fourier, Jeremy Lovejoy (2006), https://www.semanticscholar.org/paper/c6a0a427cdd73f5e2447240d32efb1abd19f397c; score 2, cited by 26; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **ON THE MATHEMATICS OF SALT** — J. Borwein, H. Ferguson (2005), https://www.semanticscholar.org/paper/c15f2c09a266ffb7dd19ad18229716492441783d; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Weighted forms of Euler's theorem** — William Y. C. Chen, K. Q. Ji (2005), arXiv:math/0510121; score 2, cited by 17; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In answer to a question of Andrews about finding combinatorial proofs of two identities in Ramanujan's ''lost'' notebook, we obtain weighted forms of Euler's theorem on partitions with odd parts and distinct parts. This work is inspired by the insight of Andrews on the connection between Ramanujan's identities and Euler's theorem. Our combinatorial formulations of Ramanujan's identities rely on th…
+- **Rank and Conjugation for a Second Frobenius Representation of an Overpartition** — Jeremy Lovejoy (2005), https://www.semanticscholar.org/paper/e8fbdfacc8d8a264bed9714904e4a5a655098379; score 2, cited by 106; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Ramanujan's Lost Notebook: Part I** — G. Andrews, B. Berndt (2005), https://www.semanticscholar.org/paper/66e7a4a9d8a2f5876020acc0d3b5593a0dcf0659; score 2, cited by 812; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Rank and Conjugation for the Frobenius Representation of an Overpartition** — Jeremy Lovejoy (2005), https://www.semanticscholar.org/paper/87d4c9e27a44b3709577e475e3233904718435d3; score 2, cited by 109; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **A moment problem and a family of integral evaluations** — J. S. Christiansen, M. Ismail (2005), https://www.semanticscholar.org/paper/18174ae00f8fcf085252baf08900b1a36fd7e298; score 2, cited by 38
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Connection problems via lowering operators** — Y. Ben Cheikh, H. Chaggara (2005), https://www.semanticscholar.org/paper/3c64f0887092dc0e10492b3bc5d3af7c5a13d9ed; score 2, cited by 39
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Partition congruences by involutions** — C. Bessenrodt, I. Pak (2004), https://www.semanticscholar.org/paper/9446166a1e94b695cfc2f9350eb08f70d9ef71d1; score 2, cited by 25; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Characters and q-series in Q2** — Daniel Corson, David Favero, Kate Liesinger, Sarah Zubairy (2004), https://www.semanticscholar.org/paper/cea85a0bcf670b9e5261efbb524a7bc61e387f46; score 2, cited by 39; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Overpartitions and real quadratic fields** — Jeremy Lovejoy (2004), https://www.semanticscholar.org/paper/d48b036480a9cd5821940707036271fcf0123f62; score 2, cited by 61; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Characters and q-series in Q ffiffiffi p** — Daniel Corson, David Favero, Kate Liesinger, Sarah Zubairy (2004), https://www.semanticscholar.org/paper/517dac333960fb42f3fed9c764c05d5cf8dab279; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Duality of q-polynomials, orthogonal on countable sets of points** — N. Atakishiyev, A. Klimyk (2004), arXiv:math/0411249; score 2, cited by 16
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - We review properties of q-orthogonal polynomials, related to their orthogonality, duality and connection with the theory of symmetric (self-adjoint) operators, represented by a Jacobi matrix. In particular, we show how one can naturally interpret the duality of families of q-polynomials, orthogonal on countable sets of points. In order to obtain orthogonality relations for dual sets of polynomials…
+- **On discrete q-ultraspherical polynomials and their duals** — N. Atakishiyev, A. Klimyk (2004), arXiv:math/0403159; score 2, cited by 9
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - Abstract A special case of the big q-Jacobi polynomials P n ( x ; a , b , c ; q ) , which corresponds to a = b = − c , is shown to satisfy a discrete orthogonality relation for imaginary values of the parameter a (outside of its commonly known domain 0 a q −1 ). Since P n ( x ; q α , q α , − q α ; q ) tend to Gegenbauer (or ultraspherical) polynomials in the limit as q → 1 , this family represents…
+- **Onq-orthogonal polynomials, dual to little and bi q-Jacobi polynomials** — N. M. Atakishiyeva (2004), https://www.semanticscholar.org/paper/c9e99b286c14aab2b1411b290b9ec83d51a2a240; score 2, cited by 0
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Hamiltonian Type Operators in Representations of the Quantum Algebra suq(1,1)** — N. Atakishiyev, A. Klimyk (2004), https://www.semanticscholar.org/paper/369f68055b62bc594b3d26993be2b03209ceb625; score 2, cited by 0
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Indeterminate Moment Problems within the Askey-scheme** — J. S. Christiansen (2004), https://www.semanticscholar.org/paper/529e9013b54c38fdd7ae3d10266c663459e8465c; score 2, cited by 30
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **On Dirichlet Series for Sums of Squares** — J. Borwein, K. Choi (2003), https://www.semanticscholar.org/paper/c3360426385c1c4b7c88127fc689e2ccd8c3fcec; score 2, cited by 30
+  - via: cites: The fifth and seventh order mock theta functions
+- **A Bailey lattice** — Jeremy Lovejoy (2003), https://www.semanticscholar.org/paper/139d03d514c1e1ab5a8803884d6c766ac29ede5c; score 2, cited by 96; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **More lacunary partition functions** — Jeremy Lovejoy (2003), https://www.semanticscholar.org/paper/a3d99def0ea009163f9857ef99e0b65332a47ee4; score 2, cited by 6; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Hamiltonian Type Operators in Representations of the Quantum Algebra U_q(su_{1,1})** — N. Atakishiyev, A. Klimyk (2003), arXiv:math/0305368; score 2, cited by 2
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - We study some classes of symmetric operators for the discrete series representations of the quantum algebra U_q(su_{1,1}), which may serve as Hamiltonians of various physical systems. The problem of diagonalization of these operators (eigenfunctions, spectra, overlap coefficients, etc.) is solved by expressing their overlap coefficients in terms of the known families of q-orthogonal polynomials. W…
+- **Difference ladder operators for a harmonic Schrödinger oscillator using unitary linear lattices** — A. Ruffing, Julian Lorenz, Konstantin Ziegler (2003), https://www.semanticscholar.org/paper/4a23480255843d5d42cf54d46e5f53900873ded9; score 2, cited by 14
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **FIXING THE LADDER OPERATORS ON TWO TYPES OF HERMITE FUNCTIONS** — K. Ey, A. Ruffing (2003), https://www.semanticscholar.org/paper/c5443c0d8b2bca8e9276323e81cc660e1c44b595; score 2, cited by 2
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **An Expansion Formula for q-Series and Applications** — Zhi-Guo Liu (2002), https://www.semanticscholar.org/paper/cfed35f9284bc3bc5776347bab8a99265a74c107; score 2, cited by 56
+  - via: cites: The fifth and seventh order mock theta functions
+- **The Hq-Classical Orthogonal Polynomials** — L. Khériji, P. Maroni (2002), https://www.semanticscholar.org/paper/7ae64e5d7c705d0ee435d46d4ae8116c333ec1fb; score 2, cited by 59
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Appell ’ s Function and Vector Bundles of Rank 2 on Elliptic Curves** — A. Polishchuk (2001), https://www.semanticscholar.org/paper/4aef7841fc86e1e2024c020094f75a1e6e9ef8f9; score 2, cited by 21
+  - via: cites: The fifth and seventh order mock theta functions
+- **The Work of George Andrews: A Madison Perspective** — R. Askey (2001), https://www.semanticscholar.org/paper/4aa9f8d8411fa9e1dac436a951ca439e08830a5f; score 2, cited by 6
+  - via: cites: The fifth and seventh order mock theta functions
+- **Some Debts I Owe** — G. Andrews (2001), https://www.semanticscholar.org/paper/0f5d3f560043daff0bab52df953f7490d37bf9c8; score 2, cited by 3; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Lectures on q-Orthogonal Polynomials** — M. Ismail (2001), https://www.semanticscholar.org/paper/e2926165165c422eda637d18142823239cfa984a; score 2, cited by 7
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **An Easy Proof of the Askey–Wilson Integral and Applications of the Method** — D. Bowman (2000), https://www.semanticscholar.org/paper/a5d8fcb30a7b07cdc8f9d2a352857a18f9f155bc; score 2, cited by 13
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Supernomial Coefficients, Bailey’s Lemma and Rogers—Ramanujan-type Identities** — S. O. Warnaar (1999), https://www.semanticscholar.org/paper/5c54010380bcd74183e05c94db2bd2f75802fa2c; score 2, cited by 12
+  - via: cites: The fifth and seventh order mock theta functions
+- **A Survey of Results and Open Problems** — S. O. Warnaar (1999), https://www.semanticscholar.org/paper/b5af43f7d0c2e24ef4fcc2045375af4207b1c0e9; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **New Representations for the Madelung Constant** — R. Crandall (1999), https://www.semanticscholar.org/paper/58b714a024b1dced0ab163bca07ae394a3852d8e; score 2, cited by 49
+  - via: cites: The fifth and seventh order mock theta functions
+- **A characterization of inverse relations** — S. C. Milne, G. Bhatnagar (1998), https://www.semanticscholar.org/paper/e81c278b6970e902417dc6e8a265ba36e5639833; score 2, cited by 26
+  - via: cites: The fifth and seventh order mock theta functions
+- **M.P. Appell's Function and Vector Bundles of Rank 2 on Elliptic Curves** — A. Polishchuk (1998), arXiv:math/9810084; score 2, cited by 31
+  - via: cites: The fifth and seventh order mock theta functions
+  - This paper is devoted to the function introduced by M.P. Appell in connection with decomposition of elliptic functions of the third kind into simple elements. We show that this function is related to global sections of rank-2 vector bundles on elliptic curves. We derive analogues of theta-identities for this function and prove the divisibility property for the action of the modular group, that sho…
+- **8 Lectures on quantum groups and q-special functions** — E. Koelink (1996), arXiv:q-alg/9608018; score 2, cited by 26
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - The lectures contain an introduction to quantum groups, q-special functions and their interplay. After generalities on Hopf algebras, ortogonal polynomials and basic hypergeometric series we work out the relation between the quantum SU(2) group and the Askey-Wilson polynomials out in detail as the main example. As an application we derive an addition formula for a two-parameter subfamily of Askey-…
+- **LETTER TO THE EDITOR: On a one-parameter family of q-exponential functions** — N. Atakishiyev (1996), https://www.semanticscholar.org/paper/37123dbf3510ee8e05ea5bd102ad50a849793c6f; score 2, cited by 53
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Ramanujan-type continuous measures for biorthogonal q-rational functions** — N. Atakishiyev (1996), https://www.semanticscholar.org/paper/bf8e1e440df929666d5999f9681d24fe22c908a3; score 2, cited by 3
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Continuous Solutions of Difference Equations and Their Orthogonality Relations** — N. Atakishiyev (1996), https://www.semanticscholar.org/paper/8d93a364e8099e973ca02711fdbb6543e10f0b09; score 2, cited by 0
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **QUANTUM GROUPS AND q-SPECIAL FUNCTIONS** — E. Koelink (1996), https://www.semanticscholar.org/paper/867769249d0ea3595e232b930e2ea6e1583bfbbe; score 2, cited by 33
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Ramanujan-type continuous measures for classicalq-polynomials** — N. Atakishiyev (1995), https://www.semanticscholar.org/paper/14cf422749573d29710fab56a8bc6b3630ce7fc8; score 2, cited by 6
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **Ladder operators for Szegö polynomials and related biorthogonal rational functions** — M. Ismail, Mizan Rahman (1994), arXiv:math/9406227; score 2, cited by 4
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+  - We find the raising and lowering operators for orthogonal polynomials on the unit circle introduced by Szeg\H{o} and for their four parameter generalization to ${}_4\phi_3$ biorthogonal rational functions on the unit circle.
+- **Classical partition functions and the U(n+1) Rogers-Selberg identity** — S. C. Milne (1992), https://www.semanticscholar.org/paper/70c16ed1d3477eb6adb3fd35ca8fae5be045ca28; score 2, cited by 22
+  - via: cites: The fifth and seventh order mock theta functions
+- **Note on a partition function** — M. Tamba (1992), https://www.semanticscholar.org/paper/412147abf938b1990186d1c1263ddcb395c9539b; score 2, cited by 2; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Bailey chains and generalized lambert series: I. Four identities of Ramanujan** — G. Andrews (1992), https://www.semanticscholar.org/paper/a99f3c3f611b5d45a403db38f617e32559fe4e89; score 2, cited by 39; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **On a partition function which assumes all integral values** — M. Tamba (1992), https://www.semanticscholar.org/paper/52a29d9489de3943996d3c938aec469ee75c0277; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **The $\bal$\ and $\bcl$\ Bailey Transform and Lemma** — S. C. Milne, G. M. Lilly (1992), arXiv:math/9204236; score 2, cited by 27; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - We announce a higher-dimensional generalization of the Bailey Transform, Bailey Lemma, and iterative ``Bailey chain'' concept in the setting of basic hypergeometric series very well-poised on unitary $A_{\ell}$ or symplectic $C_{\ell}$ groups. The classical case, corresponding to $A_1$ or equivalently $\roman U(2)$, contains an immense amount of the theory and application of one-variable basic hyp…
+- **THE At AND Q BAILEY TRANSFORM AND LEMMA** — S. C. Milne, G. M. Lilly (1992), https://www.semanticscholar.org/paper/7024d5526f6ed2485433c8162c7ad2daee2836eb; score 2, cited by 22; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **A kind of asymptotic expansion using partitions** — Institut fur Mathematik Freie Universitat Berlin Fachbereich Mathematik, Wen-Chang Chu (1991), https://www.semanticscholar.org/paper/0280e8003fb014604edd74ea74e35fda3db167d9; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - It is shown that a certain algebraic identity involving a summation over partitions can be utilized to obtain a class of asymptotic expansions for large parameters A number of special formulas related to some well-known number sequences and classical polynomials are presented as illustrative examples.
+- **q-Identities for Maass waveforms** — H. Cohen (1988), https://www.semanticscholar.org/paper/c060938ccfaef15838a278330f86b29d6a77b606; score 2, cited by 89
+  - via: cites: Partitions and indefinite quadratic forms
+- **EϒPHKA! num = Δ + Δ + Δ** — G. Andrews (1986), https://www.semanticscholar.org/paper/7d13db1cdad3a07f6a42ab954d5d660d71b1a788; score 2, cited by 12
+  - via: cites: The fifth and seventh order mock theta functions
+- **New companions to Gordon identities from commutative algebra** — Pooneh Afsharijoo, Jehanne Dousse, F. Jouhet, HusseinMourtada (None), https://www.semanticscholar.org/paper/3ffae8c3eb0d64c340c88bdafea7a48e00617c72; score 2, cited by 1
+  - via: rec: S3 Hecke-type, constant terms
+- **GENERALIZED APOSTOL-BERNOULLI FUNCTIONS AND THE EVALUATION OF CHARACTER SUMS** — Brad Isaacson, M. Nathanson, C. Pomerance (None), https://www.semanticscholar.org/paper/5ce0061fc14541f8071506233b9764d069020a67; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+- **UNIFIED CATALAN-TYPE POLYNOMIALS WITH MATRIX FORMULATIONS AND APPLICATIONS** — M. A. Pathan, T. Usman (None), https://www.semanticscholar.org/paper/1146e009f3f56315824b60af1216f5e531955e06; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+- **CONGRUENCE RELATIONS CONNECTING TATE–SHAFAREVICH GROUPS WITH BERNOULLI–HURWITZ NUMBERS BY ELLIPTIC GAUSS SUMS IN THE EISENSTEIN INTEGERS CASE** — Akihiro Goto (None), https://www.semanticscholar.org/paper/490cfe80571414f5b6fd131898acd8cb78164575; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S3 Hecke-type, constant terms
+- **MEAN SQUARE OF INVERSES OF DIRICHLET L -FUNCTIONS INVOLVING CONDUCTORS** — Iu-Iong Ng, Yuichiro Toma (None), https://www.semanticscholar.org/paper/493a6249d4adad972c622b923f5a8262f96bbcb2; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+- **’ S FUNCTION AND VECTOR BUNDLES OF RANK 2 ON ELLIPTIC CURVES** — M. Appell (None), https://www.semanticscholar.org/paper/49bf724c36aaf7c23b678463f7777be663537c22; score 2, cited by 0
+  - via: cites: The fifth and seventh order mock theta functions
+- **Some expansion formulas for q-series and their applications** — Bing-Ran He, Su-Zhen Wen (None), https://www.semanticscholar.org/paper/4a6cb1a42498f3b4cd2144f8aac529f2b840d642; score 2, cited by 1
+  - via: cites: The fifth and seventh order mock theta functions
+- **On Some Partitions Related to Q(** — A. Patkowski (None), https://www.semanticscholar.org/paper/bb5cf8d62f8abce06538a9dec94b7bec31191e9e; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Hamiltonian type operators in representations of the quantum algebra Uq(su1,1), e-arXiv: math.QA/0305368** — N. Atakishiyev, A. Klimyk (None), https://www.semanticscholar.org/paper/dde66d03a94910b75a156e61a26c68404bb80ef1; score 2, cited by 0
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+- **A note on q -truncated exponential polynomials** —  (None), https://www.semanticscholar.org/paper/16367e0e2e8f1350ab1b3d07ebf62da72bc76889; score 2, cited by 0
+  - via: cites: q-Hermite Polynomials and Classical Orthogonal Pol
+
+## Already in docs/library.md
+
+- **Parity of coefficients of mock theta functions** — Liu-Quan Wang (2020), arXiv:2007.03664; score 12, cited by 15; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions; cites: Universal mock theta functions and two-variable He
+  - We study the parity of coefficients of classical mock theta functions. Suppose $g$ is a formal power series with integer coefficients, and let $c(g;n)$ be the coefficient of $q^n$ in its series expansion. We say that $g$ is of parity type $(a,1-a)$ if $c(g;n)$ takes even values with probability $a$ for $n\geq 0$. We show that among the 44 classical mock theta functions, 21 of them are of parity ty…
+- **Representations of mock theta functions** — Dandan Chen, Liu-Quan Wang (2018), arXiv:1811.07686; score 10, cited by 22; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions; cites: Universal mock theta functions and two-variable He
+  - Motivated by the works of Liu, we provide a unified approach to find Appell-Lerch series and Hecke-type series representations for mock theta functions. We establish a number of parameterized identities with two parameters $a$ and $b$. Specializing the choices of $(a,b)$, we not only give various known and new representations for the mock theta functions of orders 2, 3, 5, 6 and 8, but also presen…
+- **A proof of the mod 4 unimodal sequence conjectures and related mock theta functions** — Rong Chen, F. Garvan (2020), arXiv:2010.14315; score 7, cited by 21; **already in candidates-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms; cites: Universal mock theta functions and two-variable He
+  - In 2012 Bryson, Ono, Pitman and Rhoades showed how the generating functions for certain strongly unimodal sequences are related to quantum modular and mock modular forms. They proved some parity results and conjectured some mod 4 congruences for the coefficients of these generating functions. In 2016 Kim, Lim and Lovejoy obtained similar results for odd-balanced unimodal sequences and made similar…
+- **Bailey pairs and indefinite quadratic forms, II. False indefinite theta functions** — Jeremy Lovejoy (2022), https://www.semanticscholar.org/paper/90bc33ddbc7ffced0b019a1f1a31b379e5eb0ddc; score 7, cited by 5; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Partitions and indefinite quadratic forms; cites: The fifth and seventh order mock theta functions
+- **Rogers–Ramanujan type identities and Chebyshev polynomials of the third kind** — L. H. Sun (2021), arXiv:2112.13482; score 6, cited by 5; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - It is known that q -orthogonal polynomials play an important role in the field of q -series and special functions. While studying Dyson’s “favorite” identity of Rogers–Ramanujan type, Andrews pointed out that the classical orthogonal polynomials also have surprising applications in the world of q . By introducing Chebyshev polynomials of the third and the fourth kinds into Bailey pairs, Andrews de…
+- **On three third order mock theta functions and Hecke-type double sums** — Eric T. Mortenson (2012), arXiv:1208.1330; score 6, cited by 38
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: The fifth and seventh order mock theta functions
+  - We obtain four Hecke-type double sums for three of Ramanujan’s third order mock theta functions. We discuss how these four are related to the new mock theta functions of Andrews’ work on q-orthogonal polynomials and Bringmann, Hikami, and Lovejoy’s work on unified Witten–Reshetikhin–Turaev invariants of certain Seifert manifolds. We then prove identities between these new mock theta functions by f…
+- **2- and 3-Dissections of Second-, Sixth-, and Eighth-Order Mock Theta Functions** — F. Garvan, H. Nath (2026), arXiv:2603.24646; score 5, cited by 0
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In this paper, we develop a systematic method for obtaining and proving $m$-dissections of mock theta functions. In 2014, Hickerson and Mortenson showed how to derive and prove identities for Ramanujan's mock theta functions and Hecke-type indefinite theta series using Appell--Lerch sums. We build on their transformation formula method, combining it with symbolic computations and algorithms for th…
+- **Renormalization and quantum modular forms, part II: Mock theta functions** — Ying-Kun Li, Hieu T. Ngo, Robert C. Rhoades (2013), arXiv:1311.3044; score 5, cited by 7
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc; cites: Partitions and indefinite quadratic forms
+  - Sander Zwegers showed that Ramanujan's mock theta functions are $q$-hypergeometric series, whose $q$-expansion coefficients are half of the Fourier coefficients of a non-holomorphic modular form. George Andrews, Henri Cohen, Freeman Dyson, and Dean Hickerson found a pair of $q$-hypergeometric series each of which contains half of the Fourier coefficients of Maass waveform of eigenvalue $1/4$.  Thi…
+- **Modular Transformations of Ramanujan's Tenth Order Mock Theta Functions** — Wynton E. Moore (2012), arXiv:1207.0909; score 5, cited by 7
+  - via: cites: The fifth and seventh order mock theta functions
+  - The modular transformations of Ramanujan's tenth order mock theta functions are computed, beginning from Choi's Hecke-type identites and using Zwegers' results on indefinite theta series. Explicit completions and shadows are found as an intermediate step. Our result for the modular transformations confirms numerical work by Gordon and McIntosh, and a recent conjecture by Cheng, Duncan, and Harvey.
+- **Orientation reversal and the Chern-Simons natural boundary** — Griffen Adams, O. Costin, G. Dunne, S. Gukov (2025), arXiv:2505.14441; score 4, cited by 11; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - We show that the fundamental property of preservation of relations, underlying resurgent analysis, provides a new perspective on crossing a natural boundary, an important general problem in theoretical and mathematical physics. This reveals a deeper rigidity aspect of resurgence in a quantum field theory path integral. The physical context here is the non-perturbative completion of complex Chern-S…
+- **Precision Asymptotics for Partitions Featuring False-Indefinite Theta Functions** — Kathrin Bringmann, William Craig, Caner Nazaroglu (2024), arXiv:2409.17818; score 4, cited by 4; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - Andrews-Dyson-Hickerson, Cohen build a striking relation between q-hypergeometric series, real quadratic fields, and Maass forms. Thanks to the works of Lewis-Zagier and Zwegers we have a complete understanding on the part of these relations pertaining to Maass forms and false-indefinite theta functions. In particular, we can systematically distinguish and study the class of false-indefinite theta…
+- **On some special families of $q$-hypergeometric Maass forms** — Kathrin Bringmann, Jeremy Lovejoy, Larry Rolen (2016), arXiv:1603.01783; score 4, cited by 16
+  - via: cites: Bailey pairs and indefinite quadratic forms; cites: Partitions and indefinite quadratic forms
+  - Using special polynomials introduced by Hikami and the second author in their study of torus knots, we construct classes of $q$-hypergeometric series lying in the Habiro ring. These give rise to new families of quantum modular forms, and their Fourier coefficients encode distinguished Maass cusp forms. The cuspidality of these Maass waveforms is proven by making use of the Habiro ring representati…
+- **Some identities on the second order mock theta functions** — X. Cai, Eric H. Liu, Olivia X. M. Yao (2026), arXiv:2601.01848; score 3, cited by 2
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Recently, Nath and Das investigated congruence properties for the second order mock theta function B(q). In their paper, they asked for analytic proofs of three identities on the second order mock theta functions A(q), B(q) and μ2(q)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackag…
+- **On Ramanujan's lost notebook and new tenth‐order like identities for second‐, sixth‐, and eighth‐order mock theta functions** — Eric T. Mortenson (2022), arXiv:2209.13472; score 3, cited by 10
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - Ramanujan's lost notebook contains many mock theta functions and mock theta function identities not mentioned in his last letter to Hardy. For example, we find the four tenth‐order mock theta functions and their six identities. The six identities themselves are of a spectacular nature and were first proved by Choi. We also find eight sixth‐order mock theta functions in the lost notebook, but among…
+- **Mock Theta Functions** — Mock Thetafuncties, B. Zagier, R. Bruggeman, S. Zwegers (2008), https://www.semanticscholar.org/paper/96273e8b71a4e657ec3b17e8fbefea20801f1763; score 3, cited by 335
+  - via: cites: The fifth and seventh order mock theta functions
+- **Untrodden pathways in the study of partitions with parts separated by parity** — Nargish Punia, R. Kumar (2026), arXiv:2610.18319; score 3, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper, we study a partition function with parts separated by parity from a family of partition functions introduced by Andrews in 2019. We first show that its generating function admit representation in terms of mock modular forms of weight $3/2$. We then initiate a study of smallest-part partition function analogues of partitions with parts separated by parity, which, to the best of our k…
+- **Mock theta functions and related combinatorics** — Cristina M. Ballantine, Hannah E. Burson, Amanda Folsom, Chi-Yun Hsu (2022), arXiv:2202.03329; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper we add to the literature on the combinatorial nature of the mock theta functions, a collection of curious $q$-hypergeometric series introduced by Ramanujan in his last letter to Hardy in 1920, which we now know to be important examples of mock modular forms. Our work is inspired by Beck's conjecture, now a theorem of Andrews, related to Euler's identity: the excess of the number of p…
+- **Renormalization and quantum modular forms, part I: Maass wave forms** — Ying-Kun Li, Hieu T. Ngo, Robert C. Rhoades (2013), arXiv:1311.3043; score 3, cited by 11
+  - via: cites: Partitions and indefinite quadratic forms
+  - Sander Zwegers showed that Ramanujan's mock theta functions are $q$-hypergeometric series, whose $q$-expansion coefficients are half of the Fourier coefficients of a non-holomorphic modular form. George Andrews, Henri Cohen, Freeman Dyson, and Dean Hickerson found a pair of $q$-hypergeometric series each of which contains half of the Fourier coefficients of Maass waveform of eigenvalue $1/4$.  Thi…
+- **Maass waveforms arising from sigma and related indefinite theta functions** — S. Zwegers (2010), arXiv:1002.1175; score 3, cited by 1; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper we consider an example of a Maass waveform which was constructed by Cohen from a function $\sigma$, studied by Andrews, Dyson and Hickerson, and it's companion $\sigma^*$. We put this example in a more general framework.
+- **MAASS WAVEFORMS ARISING FROM σ AND RELATED INDEFINITE THETA FUNCTIONS** — S. Zwegers (2010), https://www.semanticscholar.org/paper/12ae0854223a8560c2bd15ebbe7976a4389903c0; score 3, cited by 1; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+- **Indefinite theta vectors and generalized Nahm sums of arbitrary rank** — Dan-Dan Chen, Si-Yu Yin (2026), arXiv:2610.00967; score 3, cited by 0; **already in candidates-2026-12-06**
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - We construct indefinite theta representations for a family of signed generalized Nahm sums of arbitrary rank \(r\geq2\). After explicit normalization and boundary correction, one signed branch gives the even components of a \((2r-1)\)-component holomorphic theta vector associated with a lattice of signature \((1,1)\). Euler-type multiple sums provide the odd components, yielding formulas uniform i…
+- **Torus knots and quantum modular forms** — K. Hikami, Jeremy Lovejoy (2014), arXiv:1409.6243; score 3, cited by 52
+  - via: cites: Bailey pairs and indefinite quadratic forms
+  - AbstractIn this paper we compute a q-hypergeometric expression for the cyclotomic expansion of the colored Jones polynomial for the left-handed torus knot (2,2t+1). We use this to define a family of q-series, the simplest case of which is the generating function for strongly unimodal sequences. Special cases of these q-series are quantum modular forms, and at roots of unity, these are dual to the …
+- **Vector Valued Katok-Sarnak Formulas** — Rebekka Strathausen (2026), arXiv:2610.41298; score 2, cited by 0
+  - via: rec: S3 Hecke-type, constant terms
+  - We introduce a version of the Katok-Sarnak formula linking twisted traces of scalar valued Maass cusp forms for $\Gamma_0(N)$ with $N$ square-free to Fourier coefficients of vector valued Maass cusp forms for the metaplectic group $\operatorname{Mp}_2(\mathbb{Z})$ and the Weil representation associated to a lattice of signature $(2,1)$. We prove this by computing the Fourier coefficients of the ve…
+- **Quantum mock modular forms arising from eta–theta functions** — Amanda Folsom, S. Garthwaite, Soon-Yi Kang, Holly Swisher (2016), arXiv:1604.00941; score 2, cited by 15
+  - via: cites: Hecke‐type double sums, Appell–Lerch sums, and moc
+  - In 2013, Lemke Oliver classified all eta-quotients which are theta functions. In this paper, we unify the eta–theta functions by constructing mock modular forms from the eta–theta functions with even characters, such that the shadows of these mock modular forms are given by the eta–theta functions with odd characters. In addition, we prove that our mock modular forms are quantum modular forms. As …
+- **Parity of parts and excludant statistics in partitions** — Gargi Mukherjee (2026), arXiv:2603.13915; score 2, cited by 0; **already in candidates-2026-12-06, triage-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In this paper, we study restricted excludant statistics depending on its parity in partitions where parts with same parity are distinct. Using $q$-series transformations, we show that generating functions of these partition statistics are related to the quantum modular forms $\s(q)$, its companion $\sigma^*(q)$ introduced by Ramanujan, and $v_2(q)$, a Nahm-type sum, introduced by Andrews. Utilizin…
+- **Oscillating asymptotics and conjectures of Andrews** — Amanda Folsom, Joshua Males, Larry Rolen, Matthias Storzer (2023), arXiv:2305.16654; score 2, cited by 4; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms
+  - In 1986, Andrews (Am Math Mon 93(9):708–711, 1986; Adv Math 61(2):156–164, 1986) studied the function σ(q)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\sigma (q)$$\end{document} from Ramanujan’s “Lost” Notebook, and…
+- **q-series identities and values of certain L-functions** — G. Andrews, J. Urroz, Ken Ono (2001), https://www.semanticscholar.org/paper/caec5fc893e6a4c7811c116b2d697758218461f5; score 2, cited by 75; **already in candidates-2026-12-06**
+  - via: cites: Partitions and indefinite quadratic forms

@@ -56,3 +56,12 @@ Every run logs each failed request (HTTP status, server message, retries) and en
 summary; the summary goes into the "done" line. Without an API key the anonymous rate limit is
 shared by all users: expect many HTTP 429 answers and some requests given up on after eight
 attempts. A full search takes about ten minutes.
+
+What the runs of 9 Dec 2026 showed (trace of every attempt, `<cache>.trace.csv`): the refusals
+are not a quota of ours. No response carried a rate-limit or retry header; refusals come in
+spells of minutes regardless of how fast we ask (waiting 30 s or more did not help); and the
+endpoints differ: keyword search refused 23 of 24 attempts, title match 31 of 43, citation pages
+13 of 27, recommendations none. Semantic Scholar documents one rate limit shared by all anonymous
+users, which fits. So: an anchor that the title match resolves to another paper (the fallback is
+the keyword search) or a single `search:` request is the part most likely to fail; such requests
+are retried at a later hour, and an API key would remove the problem.
