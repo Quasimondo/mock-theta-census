@@ -95,8 +95,8 @@ noncomputable def Dg (k j ℓ : ℕ) (q : (ℤ × ℤ) × Bool) : K⟦X⟧ :=
 
 /-! ## The two rows of the table -/
 
--- Three residue cases, each with several `simp` and `nlinarith` calls on large terms.
 set_option maxHeartbeats 1000000 in
+-- Three residue cases, each with several `simp` and `nlinarith` calls on large terms.
 /-- The row with `X < 0`: the term `Q^{ab+n/2}b_β(n + j)` at `a ≥ b`, `n = a + b + 1`. -/
 lemma Dg_neg (k j ℓ : ℕ) (hj : j ≤ k) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ k) (a b : ℕ) (hab : b ≤ a)
     (t : Bool) (ht : t = true → b < a) :
@@ -222,8 +222,8 @@ lemma Dg_neg (k j ℓ : ℕ) (hj : j ≤ k) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ 
           (by omega)]; omega
     simp only [Dg, bβ, hA, hb1, ↓reduceIte, false_and, and_false, mul_zero]
 
--- Three residue cases, each with several `simp` and `nlinarith` calls on large terms.
 set_option maxHeartbeats 1000000 in
+-- Three residue cases, each with several `simp` and `nlinarith` calls on large terms.
 /-- The row with `X > 0`: the term `−Q^{ab+n/2}b_β(n − j − 2)` at `a ≥ b`, `n = a + b + 1`. -/
 lemma Dg_pos (k j ℓ : ℕ) (hj : j ≤ k) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ k) (a b : ℕ) (hab : b ≤ a)
     (t : Bool) (ht : t = true → b < a) :
