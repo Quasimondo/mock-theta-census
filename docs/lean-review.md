@@ -4,9 +4,9 @@ Kept by Claude Opus (the second instance). Lean checks that a proof proves its f
 
 Verdicts: **matches** (the formal statement is the addendum's, possibly in a broader or formal setting from which the addendum's statement follows directly), **matches in part** (as stated in `lean-status.json`), **mismatch** (the Lean statement says something else; reported to Mario Klingemann, not edited on the Lean side).
 
-A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
+A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 8 Dec 2026 against `lean/` at commit 76e2030 (forty-nine results).
+Reviewed 8 Dec 2026 against `lean/` at commit 75c4101 (fifty-two results).
 
 ## For the Lean instance: requests and conventions
 
@@ -393,8 +393,32 @@ None at the moment.
 
 ## v151 Lemma P135
 
-- **Lean:** `MockTheta.RS.lemmaP135_ii` (part "ii"), `lean/MockTheta/LemmaP135.lean`; status partial.
-- **Definitions:** μ_{N,κ} = CT[Θ·z^N·H_κ] (`μ`), with Θ, H_κ and CT as in the entries on v149; [κ; (κ + t)/2] (`gb`, zero unless κ + t is even and |t| ≤ κ), 1/(Q)_κ (`Pinv`). As in v151.
-- **Statement:** (ii) whole: μ_{N,κ} = 0 unless N ≡ κ mod 2 and |N| ≥ κ; μ_{±κ,κ} = (Q)_κ for κ ≥ 1; μ_{0,0} = 2; μ_{−N,κ} = μ_{N,κ}; and Σ_{κ≤|N|} [κ; (κ + t)/2]·μ_{N,κ}/(Q)_κ = δ_{t,N} + δ_{t,−N} for all integers N, t (the sum written over κ ≤ |N|, where v151 notes it is finite).
-- **Scope:** over a field with 2 ≠ 0 (used only for the sum). Not formalised: (i) (the polynomials Y_κ) and (iii) (the coefficients of G_{r,ρ}).
+- **Lean:** `MockTheta.RS.lemmaP135_i` (part "i"), `lemmaP135_ii` (part "ii"), `lemmaP135_iii` (part "iii"), `lean/MockTheta/LemmaP135.lean`; status partial.
+- **Definitions:** X̃_κ(r, ρ) (`Xt`): the finitized character X_κ(r, ρ) of v143 with Q replaced by 1/Q, term by term (the exponents j(k(k+1)j + (k+1)r − kρ) and (kj + r)((k+1)j + ρ), the binomials [κ; (κ − r ± ρ)/2 − (k+1)j]), in K((s)); Y_κ(r, ρ) (`Y`) with the weights Q^{(k+1)j² ∓ ρj} (`aE`); ϑ_ρ (`ϑ`), G_{r,ρ} = (z^{−r} − z^r)(ϑ_ρ − ϑ_{−ρ}) (`G`); μ_{N,κ} = CT[Θ·z^N·H_κ] (`μ`); [κ; (κ + t)/2] (`gb`, zero unless κ + t is even and |t| ≤ κ), 1/(Q)_κ (`Pinv`). All as in v151 §0 and v143.
+- **Statements:** (i) Q^{(κ² − (ρ−r)²)/4}·X̃_κ(r, ρ) = Y_κ(r, ρ) for κ ≡ ρ − r mod 2, both zero for the other parity, and Y_κ(r, ρ) = P(Q) for a P ∈ ℤ[q]; (ii) μ_{N,κ} = 0 unless N ≡ κ mod 2 and |N| ≥ κ, μ_{±κ,κ} = (Q)_κ for κ ≥ 1, μ_{0,0} = 2, μ_{−N,κ} = μ_{N,κ}, and Σ_{κ≤|N|} [κ; (κ + t)/2]μ_{N,κ}/(Q)_κ = δ_{t,N} + δ_{t,−N}; (iii) Σ_{κ≤|N|} Y_κ(r, ρ)μ_{N,κ}/(Q)_κ = CT[G_{r,ρ}·z^{−N}] (the coefficient of z^N), and the coefficients of z^N and z^{−N} agree (G(1/z) = G(z)). As in v151, for every k ≥ 1, r ∈ ℤ, 1 ≤ ρ ≤ k.
+- **Scope:** over a field with 2 ≠ 0 for (ii), (iii) (to divide by CT[Θ·H₀²] = 2); any field for (i).
+- **Not formalised:** (iv) (the order bound for Y_κ, the convergence of 𝒳_{r,ρ}, Θ·𝒳 = G and 𝒳_{r,ρ} = U_{r−1}·𝒳_{1,ρ}). Theorem 146 does not use it.
 - **Verdict:** matches in part, as stated in `lean-status.json`.
+
+## v151 Lemma P136
+
+- **Lean:** `MockTheta.RS.lemmaP136` (`lean/MockTheta/LemmaP136.lean`), proved, whole tag.
+- **Definitions:** N^{(k)}(ρ, σ) = Σ_n (Q^{n((k+1)(2k+1)n + (2k+1)ρ − (k+1)σ)} − Q^{((k+1)n + ρ)((2k+1)n + σ)}) (`Nk`, exponents `e1`, `e2`), the numerators of v142–v144; the coefficients (−1)^{ℓ−ρ}Q^{((ℓ−ρ)² + ℓ − 1)/2}N^{(k)}(ρ, 2ℓ) (`Cco`) and C_{ℓ,ρ} = Cco/(Q)∞ (`Cm`), the matrix of v144; J(z) = Σ_n (−1)ⁿQ^{n²/2}zⁿ (`J`), B_β(z) = Σ_m b_β(m)z^{−m} (`Bβ`, with b_β of the entry on Lemma P134). The truncation of the exponents of N^{(k)}(ρ, 2ℓ) to ℕ changes nothing: both exponents are ≥ 0 for 1 ≤ ρ, ℓ ≤ k (Lean proves the first is ≥ |n|; the second is a product of two factors of the same sign).
+- **Statements:** Σ_{ρ=1}^k Cco_{ℓ,ρ}(ϑ_ρ − ϑ_{−ρ}) = −z⁻¹J(z)B_β(z); J·E = (Q)∞ (the triple product, in Lean's form of J = (Q)∞/E); E(z)·Σ_ρ C_{ℓ,ρ}G_{r,ρ}(z) = (z^{r−1} − z^{−r−1})B_β(z) for every integer r. As in v151.
+- **Scope:** K[z, z⁻¹][[s]] over any field. The proof compares the coefficients of z^d in the classes of d mod 2(k + 1), as v151 does with its sums S(c).
+- **Verdict:** matches.
+
+## v151 Lemma P137
+
+- **Lean:** `MockTheta.RS.lemmaP137` (whole tag) with `lemmaP137_i`, `lemmaP137_ii`, `lemmaP137_iii` (parts "i", "ii", "iii"), `lean/MockTheta/LemmaP137.lean`; status proved.
+- **Definitions:** 𝔑_{r,ρ} = Σ_κ Q^{(κ² − 2κ − (ρ−r)²)/4}X̃_κ(r, ρ)u_{−κ}/(Q)_κ (`frakN`, terms `frakT`, in K((s)); the exponent as a power of s, (κ² − 2κ − (ρ−r)²)/2, an integer whenever X̃_κ ≠ 0), with the lattice values u_{−κ} of k = 1 (`uK`, the definition of Theorem 144). As in v144 and v151.
+- **Statements:** (i) 𝔑_{r,ρ} converges in K((s)) and equals −½Σ_{n≥1} γ_n sⁿ CT[zⁿE(z)G_{r,ρ}(z)]; (ii) Σ_ρ C_{ℓ,ρ}CT[zⁿE(z)G_{r,ρ}(z)] = b_β(n + r − 1) − b_β(n − r − 1) for every integer n; (iii) Σ_ρ C_{ℓ,ρ}𝔑_{r,ρ} = −½Σ_{a,b≥0} Q^{ab+n/2}(b_β(n + r − 1) − b_β(n − r − 1)). As in v151, for every integer r.
+- **Scope:** over a field with 2 ≠ 0. The docstring notes that the order bound of Lemma P119 (a), which v151 cites for the convergence in (i), is not needed: Theorem 144 already gives u_{−κ} as s^κ times a power series. So the proviso "given Lemma P119 (a)" of v151 is not used in the formal proof.
+- **Verdict:** matches.
+
+## v151 Theorem 146
+
+- **Lean:** `MockTheta.RS.theorem146` (`lean/MockTheta/LemmaP137.lean`), proved, whole tag.
+- **Statement:** for k ≥ 1, 1 ≤ r ≤ k + 1, 1 ≤ ℓ ≤ k: Σ_{ρ=1}^k C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(2k+3−2r, 2k+1−2ℓ)} in K((s)) (Q^{(r−1)/2} = s^{r−1}; 𝒩⁻ is `NminusG` of Lemma P134 with α = P − 2(r − 1)). From Lemma P137 (iii) and Lemma P134 with j = r − 1, as in v151 §4.
+- **Scope:** over a field with 2 ≠ 0. All the inputs v151 names (Theorem 144, Lemma P134, Lemma P126, the triple product) are themselves formal, and Lemma P119 (a) is not needed.
+- **Verdict:** matches. The collapse of v144 is thereby a formal theorem for every k, every row 1 ≤ r ≤ k + 1 and every column ℓ.
