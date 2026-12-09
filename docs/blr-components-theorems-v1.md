@@ -429,8 +429,16 @@ Generated from `lean/lean-status.json` (written by the Lean instance; status fro
 | Theorem 118 | v107 | Lean: proved ([file](../lean/MockTheta/Characters.lean#L732); [review](../docs/lean-review.md#v107-theorem-118)) |
 | Lemma P89 | v109 | Lean: proved ([file](../lean/MockTheta/LemmaP89.lean#L269); [review](../docs/lean-review.md#v109-lemma-p89)) |
 | Lemma P104 | v128 | Lean: in part (φ_α; ψ_m) ([file](../lean/MockTheta/LemmaP104.lean#L352); [review](../docs/lean-review.md#v128-lemma-p104)) |
-| Lemma P117 | v143 | Lean: in part (1 ≤ r, s ≤ k) ([file](../lean/MockTheta/Theorem141c.lean#L503); [review](../docs/lean-review.md#v143-lemma-p117)) |
+| Lemma P116 | v143 | Lean: in part (b; c) ([file](../lean/MockTheta/LemmaP120.lean#L181); [review](../docs/lean-review.md#v143-lemma-p116)) |
+| Lemma P117 | v143 | Lean: in part (1 ≤ r, s ≤ k) ([file](../lean/MockTheta/Theorem141c.lean#L504); [review](../docs/lean-review.md#v143-lemma-p117)) |
+| Observation M29 | v143 | Lean: in part (a; b, for the grouped coefficients Tgen ℓ 1) ([file](../lean/MockTheta/M29.lean#L500); [review](../docs/lean-review.md#v143-observation-m29)) |
+| Corollary 21 | v144 | Lean: in part (a) ([file](../lean/MockTheta/M29.lean#L677); [review](../docs/lean-review.md#v144-corollary-21)) |
 | Theorem 141 | v145 | Lean: in part (a; b; c, the rules of A_α; c, the rules of F₁ and B_α) ([file](../lean/MockTheta/Theorem141.lean#L434); [review](../docs/lean-review.md#v145-theorem-141)) |
+| Corollary 23 | v146 | Lean: in part (a, R_k,ℓ and the rules of B_α and A_α) ([file](../lean/MockTheta/M29.lean#L696); [review](../docs/lean-review.md#v146-corollary-23)) |
+| Lemma P120 | v146 | Lean: proved ([file](../lean/MockTheta/LemmaP120.lean#L376); [review](../docs/lean-review.md#v146-lemma-p120)) |
+| Lemma P121 | v146 | Lean: in part (the generating function of the cuttings) ([file](../lean/MockTheta/Paths.lean#L382); [review](../docs/lean-review.md#v146-lemma-p121)) |
+| Lemma P122 | v146 | Lean: in part (ii and iii, summed over the paths) ([file](../lean/MockTheta/Paths.lean#L669); [review](../docs/lean-review.md#v146-lemma-p122)) |
+| Theorem 143 | v146 | Lean: in part (a; b, F₁; b, F₃ for the grouped coefficients Tgen ℓ 1) ([file](../lean/MockTheta/M29.lean#L500); [review](../docs/lean-review.md#v146-theorem-143)) |
 | Lemma P123 | v148 | Lean: in part (i; ii) ([file](../lean/MockTheta/LemmaP123.lean#L327); [review](../docs/lean-review.md#v148-lemma-p123)) |
 | Lemma P124 | v148 | Lean: in part (i, recurrence) ([file](../lean/MockTheta/MomentsK1.lean#L177); [review](../docs/lean-review.md#v148-lemma-p124)) |
 | Lemma P126 | v149 | Lean: in part (i; ii, N ≢ m mod 2; ii, j ≥ 0; ii, −m < j < 0; iii, j ≥ 0) ([file](../lean/MockTheta/MomentsK1.lean#L135); [review](../docs/lean-review.md#v149-lemma-p126)) |
