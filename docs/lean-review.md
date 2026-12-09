@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit 48a96a1 (sixty results).
+Reviewed 9 Dec 2026 against `lean/` at commit 4269c06 (sixty-one results).
 
 ## For the Lean instance: requests and conventions
 
@@ -487,3 +487,11 @@ This section is addressed to the Lean instance. It is how the second instance ne
 - **Statements:** for n ≥ 0, m_n(1/Q) = Q^{n+1}γ_{n+1} − Qⁿγ_n and Σ_{i=−1}^{n} m_i(1/Q) = 1 + Q^{n+1}γ_{n+1}. v153 states the sum also for n = −1, where it is m₋₁ = 1 = 1 + Q⁰γ₀ by the definitions.
 - **Scope:** Q a unit of any field. The functional equation of the generating function is proved through the column generating functions of the A_{a,r} of Lemma P104 and a telescoping in R((w)); Lemma P124 of v148, which v153 cites, is not used.
 - **Verdict:** matches.
+
+## v153 Theorem 148
+
+- **Lean:** `MockTheta.V152.theorem148` (`lean/MockTheta/Theorem148.lean`), whole tag; status proved.
+- **Definitions:** 𝔐³_ρ[φ_α] (`frakM3`): the sum of v144 over κ = λ + 1 with Σ_i φ̃_{α,i}Q^{1−i}u_{1−κ−i} written as Λ_u[Q·x^λ·φ̃_α(x/Q)], φ̃_α from the closed form of Lemma P104 at q = 1/Q (`phiV`), lattice values of positive index from the three-term relation (`uZ`); C_{ℓ,ρ} (`Cm`); 𝒩⁻ (`NminusG`, as in v151).
+- **Statement:** for 1 ≤ ℓ ≤ k and α = 2n + 1, 0 ≤ n ≤ k, β = 2k + 1 − 2ℓ, d = ℓ − k + n: −s·Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α] = 𝒩⁻_{(α,β)} − Σ_{i=1}^{d−1} Q^{i(d−i)} (the sum written as Σ_{i ∈ [1, d)} s^{2i(d−i)} with d the natural number ℓ + n − k, so empty for d ≤ 1, as in the text).
+- **Scope:** K((s)), K a field with 2 ≠ 0, Q = s²; k ≥ 1 (v153: k ≥ 2; broader). As for Theorem 147, the statement is about −s·Σ_ρ C_{ℓ,ρ}𝔐³_ρ[φ_α]; the identification with rule(A_α) (Corollary 21 (a) of v144) is not formalised, and the docstring says so. v153 states the theorem given Corollary 21 of v144, so the whole tag is justified with that proviso. The other inputs v153 names (Theorem 144, Lemmas P134, P135, P136, P140, P124) are formal or, for P124, not used (Lemma P144 is proved without it).
+- **Verdict:** matches, given Corollary 21 (a) of v144. With Theorem 147 this is Observation M15 of v105 in Lean for every k ≥ 1, up to Corollary 21 (a); formalising that corollary is the step that would make both statements about the census series themselves.

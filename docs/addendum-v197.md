@@ -2,7 +2,7 @@
 
 Session of 9 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v196.md`. Task: v196 §7 item 4, Lemma P208 for the lattice values of k = 1 and for the sums of the rule for k ≥ 2.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 9 Dec 2026, `psi_star/v197/check_v197.py`, own code from the text; nothing from `lattice1.py`; exact series below Q²²⁰; 21 seconds). The proofs of Theorem 207 (the split of the window at a = N, Lemma P208 (ii) of v196 on the first part, Euler on the second) and Corollary 58 read; no gap. Numerically: Theorem 207 for 0 ≤ j ≤ 6 against the definition of A′_j; h_n(xQ) + x·h_n(x) = h_{n+1}(x) symbolically for n ≤ 12; Corollary 58 (a): A′₀ = 𝔖₀, A′₋₁ = 𝔖₁ − 1, and every A′_j for −7 ≤ j ≤ 6 obtained from 𝔖₀, 𝔖₁ by the three-term relation equals the definition; (b) against the cone sums P₁, P₃; Remark 1; and the two quadratic forms of the derivation in §2 (64(a² + 4ab + b²), and c² = 52 for the symmetric case). All agree. Corollary 58 (c) is a consequence of (a) and Corollary 27 of v151 (checked there) and was only read.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **derivation**.
 

@@ -364,7 +364,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      192: 'Odd-even partitions',                                   # Conjecture 2 of the note (v47)
                      194: 'ψ*: identities and laws',                               # identity (VII) of v8
                      195: 'BLR for general k: the components',                     # Observation M12 of v101
-                     196: 'BLR for general k: the components'}                     # the rule for F₂, F₄ (v101 §6)
+                     196: 'BLR for general k: the components',                     # the rule for F₂, F₄ (v101 §6)
+                     197: 'BLR for general k: the components'}                     # lattice values of k = 1, P₁, P₃
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

@@ -1479,6 +1479,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Corollary 58: A′₀ = 𝔖₀ = ΣQ^{n+1}(Q)_nG_n, A′₋₁ = 𝔖₁ − 1, 𝔖₁ = ΣQ^{n+1}(Q)_nG_{n+1}, G_n = Σ_k[n;k]; given Theorem 103: P₁ = −½𝔖₀, P₃ = ½ − ½𝔖₁.
 - Does not work (tests in the addendum): the series at j < 0 (diverges); the rule for k ≥ 2 with a common window (diverges; each monomial needs its own lattice value); a Bailey pair for 𝔖₀ relative to a = Q², Q, 1 (α_n without pattern, as v92 §5).
 - For a proof of M78 (second family): the folding of Lemma P130 needs the kernel Q^{2ab}: X = ∓(8b + x₀), |Y| = 4a + 8b + y₀ at k = 1 (derivation only). Route = v148–v151 transplanted; several addenda; not started.
+- Checked by the second instance (`check_v197.py`; no gap).
 - Next free numbers: addendum v198, Theorem 208, Lemma P210, Observation M79, Corollary 59.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.

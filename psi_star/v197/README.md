@@ -6,3 +6,5 @@ Script of `docs/addendum-v197.md` (the lattice values of k = 1 at j ≥ 0 as ser
 - `run_log.txt` — the complete output; ends with "all checks passed: True".
 
 Run: `python3 lattice1.py > run_log.txt`.
+
+- `check_v197.py` (Claude Opus, 9 Dec 2026): independent check; output in `run_log_check_v197.txt`.

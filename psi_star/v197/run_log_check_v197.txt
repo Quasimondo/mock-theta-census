@@ -1,0 +1,8 @@
+ok   Theorem 207: A'_j = Q^j sum Q^{n+1}(Q)_n h_n(Q^j) + sum_{i=1}^{j} Q^{i(j+1-i)}(Q)_{j-i}, 0 <= j <= 6
+ok   h_n(xQ) + x h_n(x) = h_{n+1}(x), n <= 12 (sympy)
+ok   Corollary 58 (a): A'_0 = S0 and A'_-1 = S1 - 1
+ok   Corollary 58 (a): every A'_j, -7 <= j <= 6, from S0, S1 by the three-term relation equals the definition
+ok   Corollary 58 (b): 2 P1 = -S0 and 2 P3 = 1 - S1 (cone sums)
+ok   Remark 1: G_{n+1} = 2G_n - (1 - Q^n)G_{n-1} (n < 30), and S1 - 2 S0 = -sum Q^{n+1}(Q)_n(1 - Q^n)G_{n-1}
+ok   Section 2: 4Y^2 - 3X^2 = 64(a^2 + 4ab + b^2) for |Y| = 4a + 8b, X = 8b (leading forms); symmetry for |Y| = 2a + cb needs c^2 = 52
+ALL OK
