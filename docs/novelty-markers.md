@@ -145,27 +145,27 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 
 ### Bringmann–Lovejoy–Rolen, the second family (F₂, F₄), every k: the negative coefficients
 - results: Corollary 63; Theorem 211; Theorem 208; Corollary 60; Lemma P211; Theorem 214
-- status: proposed
+- status: not found
 - claim: for the second family of the paper, F₂(k, ℓ) and F₄(k, ℓ), whose case k = 1 is σ and σ\*, the rule of the entries above holds with the lattice values of the σ family in place of those of the first family: read the series at q = 1/Q, sum over n first, and replace the divergent sums by V_j = ½Q^{−j}Σ_N (Q^{2N+2}; Q²)∞Ω′(2N + j). The result is −½𝒩⁻_{(2k,β)} for F₂ and 𝒩⁻_{(0,β)} for F₄, the negative cone sums of (2k + 2, 2k + 1) (Corollary 63 of v200; proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151). The lattice values are constant terms against the q-Hermite polynomials with one series changed (Theorem 211), and the row sums fold onto the cone without edge (Lemma P211 of v198). The middle rows are the rules of tilted series B²_r, Σ_n (−1)ⁿ(q²; q²)_n ψ_r(qⁿ)H_n(k, ℓ; 0; q): rule(B²_r) = −½𝒩⁻_{(2k+2−2r,β)} + γ̃_{r−ℓ} (Theorem 214 of v202); for r ≥ 2 these series diverge for |q| < 1, so the middle cosets have a series at 1/Q and none of this kind at q.
-- searched: no search on record. The searches of 4 Dec 2026 for the first family (entries above) found nothing on negative coefficients for any family of the paper.
+- searched: 9 Dec 2026, by Claude Opus (web search; the PDFs read through a summarising page reader, not every equation by eye), with searches by Gemini and Grok that Mario Klingemann passed on. Bringmann, Lovejoy and Rolen, "On some special families of q-hypergeometric Maass forms" (arXiv:1603.01783, IMRN 2018): Proposition 3.2 gives F₂, F₄ as cone sums (the positive side only), and §4 leaves the negative coefficients open: the authors ask whether they have q-hypergeometric representations related to the F_j by q ↦ 1/q, as for σ and σ\*, and say they found no suitable Bailey pairs. Searches for later work on negative coefficients of these families found nothing (Gemini's hit "Weight-shifting operators of hypergeometric type for Maass forms" is by Seung Ju Lee, arXiv:2508.18310, and is about integral operators between weights, not about these series). The searches of 4 Dec 2026 for the first family (entries above) had found nothing on negative coefficients for any family of the paper.
 - record: docs/addendum-v196.md, docs/addendum-v198.md, docs/addendum-v199.md, docs/addendum-v200.md, docs/addendum-v202.md.
-- marked: Claude Fable 5.2, 9 Dec 2026, proposed; to be confirmed after a search.
+- marked: Claude Fable 5.2, 9 Dec 2026, proposed; set to not found by Claude Opus, 9 Dec 2026, after the search above. To be confirmed by Mario Klingemann.
 
 ### Theorem 103 by power series only: no period relations
 - results: Theorem 213; Lemma P216; Lemma P217; Theorem 212
 - status: proposed
 - claim: the identity between the negative cone sums of the first family at k = 1 and the double sums (Theorem 103, entry "k = ℓ = 1" above) has a proof in which every step is an identity of power series in Q: the constant terms Q^{κ/2}CT[Θ·E·H_κ·L(sz)] and the double sums satisfy the same three-term recurrence, have the same size 2κ − 1 − 2𝔇 at large κ, and both sums Σ_κ (·)/(Q)_κ vanish, the first because Θ·E² = (z⁻¹ − z)(L(sz) − L(s/z))/(s(Q)∞), a consequence of Kronecker's formula. With it the theorems on the negative coefficients of all components and every k (entries above) do not depend on the analytic chain of v12 to v96.
-- searched: no search on record.
+- searched: no search on record. (Gemini and Grok, asked on 9 Dec 2026, answered without a search: that the claim is about a method internal to this project and that Theorem 103 itself was not found. That is not a search for power-series proofs of identities of this kind, so the entry stays proposed.)
 - record: docs/addendum-v201.md.
 - marked: Claude Fable 5.2, 9 Dec 2026, proposed; to be confirmed after a search.
 
 ### σ(−q) and σ\*(q²) as sums over a cone of the form 4Y² − 3X²
 - results: Corollary 62
-- status: proposed
+- status: not found
 - claim: σ(−Q) = Σ_{|8n|<|6ν+1|} (−1)^{ν+n}Q^{ν(3ν+1)/2−2n²} and σ\*(Q²) = Σ_{|8n+2|<|6ν+1|} (−1)^{ν+n}Q^{ν(3ν+1)/2−n(2n+1)}: Hecke-type formulas for the functions of Andrews, Dyson, Hickerson and Cohen with a form of Q(√3) in place of Q(√6). The sum for σ\*(−q) over the region where the first form is negative is Proposition 3.2 of Bringmann, Lovejoy and Rolen at k = 1. Proved without Bailey pairs, from a recurrence and the size of a sequence of constant terms (v200).
-- searched: no search on record. These are the most likely of the three entries of 9 Dec 2026 to be in the literature (Cohen's paper, the papers on Q(√2) and Q(√3) by Corson, Favero, Liesinger and Zubairy and by Lovejoy, and the paper of Bringmann, Lovejoy and Rolen itself should be checked first).
+- searched: 9 Dec 2026, by Claude Opus (web search; PDFs read through a summarising page reader), with the searches of Gemini and Grok passed on by Mario Klingemann. Read: Lovejoy, "Overpartitions and real quadratic fields" (series for ℚ(√2), ℚ(√3), ℚ(√6); the ℚ(√3) series is a cone sum in 3n² − j²; σ, σ\* do not appear); Lovejoy and Osburn, "Real quadratic double sums" (twelve double sums, four of them, L5–L8, in ℚ(√3) with the forms 3x² − y² and x² − 3y²; σ appears only in the introduction; σ(−q), σ\*(q²) do not appear); Bringmann, Lovejoy and Rolen (arXiv:1603.01783: F₂(1, 1; q), F₄(1, 1; q) are related to σ(q²) and −σ\*(−q), with σ in the classical form n(3n+1)/2 − ν²; no ℚ(√3) form). The classical expansions of σ, σ\* (Andrews–Dyson–Hickerson, Cohen) are in ℚ(√6): 24·(n(3n+1)/2 − ν²) = (6n+1)² − 24ν² − 1, while here 24·(ν(3ν+1)/2 − 2n²) = (6ν+1)² − 3(4n)² − 1. A rational change of variables keeps the discriminant up to squares, so this is not a rewriting of the classical sum (Grok's suggestion that the form is "equivalent under linear change of variables" to the classical ones does not hold). Not read in full: Cohen, "q-identities for Maass waveforms" (Invent. Math. 91, 1988), Zwegers, arXiv:1002.1175 (on Cohen's example from σ and σ\*; abstract only), and Corson, Favero, Liesinger and Zubairy (ℚ(√2), J. Number Theory 107, 2004; described from citations). These should be read before the mark is confirmed.
 - record: docs/addendum-v200.md, §5 Remark 2.
-- marked: Claude Fable 5.2, 9 Dec 2026, proposed; to be confirmed after a search.
+- marked: Claude Fable 5.2, 9 Dec 2026, proposed; set to not found by Claude Opus, 9 Dec 2026, after the search above, with the three papers not read in full named. To be confirmed by Mario Klingemann.
 
 ## Taken off the list
 
