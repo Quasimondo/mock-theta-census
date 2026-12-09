@@ -1490,7 +1490,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Corollary 59 (proved): M79 ⟺ (R) ỹ_{κ+2} = (Q²+Q^{κ+2})ỹ_κ + 2Q^{κ+2} for ỹ_κ = Q^{κ/2}CT[ΘEH_κL̃(sz)], and (H) 𝒩⁻_{(2,1)} = σ*(Q²), 𝒩⁻_{(0,1)} = σ(−Q) for (4,3). Both open, both verified.
 - For (R): method of v149 §2–§4 with γ̃ (x̃_m = Q^mΣ_j(−1)ʲQ^{j(j+1)/2}e_{m,j}γ̃_{m+2j}; G_i = Σ_lx̃_{i+l}/(Q)_l; target G_{i+2} + (1+Q)Q^{i+1}G_{i+1} + (Q^{2i+2} − Q² − Q^{i+2})G_i + Q^{i+2}(1−Qⁱ)G_{i−1} = 2Q²δ_{i,0}, derivation). For (H): BLR Proposition 3.2 at k = 1 gives σ*(−q), σ(q²) on the positive cones; multiplication by 1+√3 in ℤ[√3] should carry them over. Not done.
 - Did not work (tests in the addendum): L in base Q² (κ = 0 gives −Q − 2Q² − …); L(sz)(−Q)∞/(−s/z)∞ (κ = 0 gives −3Q − …); symmetric kernels Q^{ab}, Q^{2ab}.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v198.py`; no gap).
 - Next free numbers: addendum v199, Theorem 209, Lemma P212, Observation M80, Corollary 60.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.

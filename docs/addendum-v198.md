@@ -2,7 +2,7 @@
 
 Session of 9 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v197.md`. Task: a proof of Observation M78 of v196 (the rule of v101 for the second family of Bringmann, Lovejoy and Rolen).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 9 Dec 2026, `psi_star/v198/check_v198.py`, own code from the text; X_L, N^{(k)} and the series helpers of my check of v144, v145; the lattice sums A′_j, 𝒜_j from their definitions; nothing from `second.py` or `rows.py`; exact; one minute). The proofs of Lemma P210 (Euler's expansion of 1/(t²; Q²)∞ and the exchange of the sums), Lemma P211 (the table, the exponent identity, the cone without edge, the bijection, the signs), Corollary 59 and Theorem 208 (the transfer of Corollary 21 of v144 and of Lemma P137 of v151 to V) were read; no gap. Numerically: Lemma P210 for −12 ≤ j ≤ 2 below Q¹⁰⁰; Lemma P211 for k ≤ 4, all ℓ and 0 ≤ j ≤ k (40 cases) below Q³⁰; Observation M79 for 0 ≤ κ ≤ 12 below Q²⁸, with Θ from the triple product, E as a double series and the constant term taken directly; Corollary 59 (R) for κ ≤ 10 and (H) below Q¹⁰⁰; Theorem 208 for k ≤ 4, all ℓ and all rows r (40 identities) below about Q²⁶, with V_{−κ} from the definition, so without Observation M79. All agree. Observation M79 remains verified, not proved, as the text says; so Observation M78 for k ≥ 5 rests on it.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **verified**.
 

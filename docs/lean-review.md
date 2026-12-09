@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit 4269c06 (sixty-one results).
+Reviewed 9 Dec 2026 against `lean/` at commit 689105b (sixty-one results).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-7. **Lemma P140 (v152) as a whole** (9 Dec 2026). The lemma has exactly the two parts (i) and (ii), and both are proved (`lemmaP140_i`, `lemmaP140_ii`), but there is no whole tag, so `lean-status.json` says "partial". A combining theorem `lemmaP140` with `[formalises: v152 Lemma P140]` would make the status "proved" (convention 1).
+None at the moment.
 
 ### Conventions (how the second instance needs the data)
 
@@ -27,6 +27,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Done
 
+- Lemma P140 (v152) as a whole (request 7, 9 Dec 2026): `MockTheta.V152.lemmaP140` combines (i) and (ii) with the whole tag; status proved. Done in `689105b`.
 - Lemma P104 (v128), part names (request 5, 8 Dec 2026): the two tags are now `(φ_α)` and `(ψ_m)`. Done in `5c72f30`.
 - Theorem 113 (v105) as a whole (request 4, 8 Dec 2026): `MockTheta.V105.theorem113` combines (i) and (ii) with the whole tag; its scope line says "given Lemma 3.1 of the paper, as in the addendum". Done in `6dd0f39`, status "proved".
 - Lemma P83 (v104) for all x (request 2, 8 Dec 2026): `MockTheta.V104.lemmaP83_whole` with the whole tag; `lemmaP83` now tagged `(at x = 1)`. Done in `91a0176`.
@@ -450,11 +451,11 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v152 Lemma P140
 
-- **Lean:** `MockTheta.V152.lemmaP140_i` (part "i"), `lemmaP140_ii` (part "ii"), `lean/MockTheta/LemmaP140.lean`; status partial (no whole tag; request 7).
+- **Lean:** `MockTheta.V152.lemmaP140` (whole tag, added in `689105b`), `lemmaP140_i` (part "i"), `lemmaP140_ii` (part "ii"), `lean/MockTheta/LemmaP140.lean`; status proved.
 - **Definitions:** m_j(x′) through the closed form of Lemma P104 (`mV`, `mV_phiV`: m_j = φ̃_{2j+3}(x′)/x′ with q = 1/Q, x′ = x/Q, m₋₂ = 1); τ″ (`tau2`, τ″(H_λ) = x′^{λ+1}), M″_v = Λ_v∘τ″, Σ(f) = f(Y = 1) (the sum of the coefficients in the basis H_λ), U_n (`UopA`, `Ud`), the solutions v (`IsSol`). As in v152 §4.
 - **Statements:** (i) m₋₂ = m₋₁ = 1, m₀ = 1/x′, and m_j(x′) = (x′⁻¹ + x′)m_{j−1}(x′) + (1 − x′)m_{j−1}(x′/Q) − m_{j−2}(x′) for j ≥ 0 (the starting values are the definitions of v152); (ii) Λ_v[m_j·τ″f] = M″_v[(U_{j+1} − U_j)·f] + Σ_{i=−1}^{j−1} m_i(1/Q)·Σ(U_{j−1−i}·f) for every solution v, j ≥ −1 and f in Sym. As in v152.
 - **Scope:** any field with q = 1/Q a unit, in R[x′, x′⁻¹]. v152 states the lemma "given Lemma P104 of v128"; in Lean the m_j are defined from P104's closed form (P104 itself is formalised, reviewed above), so the proviso is the definition, as the docstring says.
-- **Verdict:** matches; only the whole tag is missing (request 7).
+- **Verdict:** matches.
 
 ## v153 Lemma P141
 

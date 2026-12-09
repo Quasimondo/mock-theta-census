@@ -1,0 +1,7 @@
+ok   1. Lemma P210: A_j = (-Q)_inf sum_i (-1)^i A'_(j+i)/(Q)_i, -12 <= j <= 2, below Q^100
+ok   2. Lemma P211: Q^(j/2) N^-_(alpha,beta) = the double sum with b_beta, k <= 4, all l, 0 <= j <= k (40 cases), below Q^30
+ok   3. Observation M79: V_(-kappa) = -1/2 y~_kappa, 0 <= kappa <= 12, below s^56
+ok   4. Corollary 59 (R): y~_(k+2) = (Q^2 + Q^(k+2)) y~_k + 2 Q^(k+2), k <= 10
+ok   4. Corollary 59 (H): N^-_(2,1) = sigma*(Q^2), N^-_(0,1) = sigma(-Q) for (4, 3), below Q^100
+ok   5. Theorem 208: sum_rho C N_(r,rho)[V] = -1/2 Q^((r-1)/2) N^-_(2k+2-2r, beta), k <= 4, all l, r (40 identities), V from the definition, below about Q^26
+ALL OK

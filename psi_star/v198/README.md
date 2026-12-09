@@ -8,3 +8,5 @@ Scripts of `docs/addendum-v198.md` (towards a proof of Observation M78 of v196 f
 - `run_log_rows.txt` — its output.
 
 Run: `python3 second.py > run_log.txt; python3 rows.py > run_log_rows.txt`.
+
+- `check_v198.py` (Claude Opus, 9 Dec 2026): independent check; output in `run_log_check_v198.txt`.
