@@ -1,0 +1,11 @@
+ok   v67 Lemma P26: S0(-1/u) = -(-iu)^{1/2} S0(u) at three u: 2.6e-29
+ok   v67 Lemma P26: s^h = 0 at seven points of Gamma_theta i, with nonzero derivative (first order): max |s^h| 1.24e-29, min |s^h'| 2.82
+ok   v67 Lemma P26: no zero of S0 on a grid of the fundamental domain away from i; one simple zero in |u - i| < 0.1: min on the grid 0.673, winding number 1.0
+ok   v67 Lemma P27: |s0(R)| <= e^{2/eps} and |(-R;R^2) m(-R)| <= (5/4)(1 - rho)^{-2} e^{(1 + pi^2/12)/eps}, |R| = 0.5, 0.8, 0.93, eight arguments each: largest ratio to the bound 0.0451
+ok   v68 Corollary J: the law F33(tau) = -(-i tau)^{-1/2} F33(-1/tau) + N33(tau), from (W3), at two tau: 2.29e-31
+ok   v68 Corollary J: E(Z) theta3 chi0 f^{-16} satisfies the homogeneous law (E = 1, Z, Z^2 + 1) and is R^{2/3} times a power series (R^{-2/3} y -> 1): 2.74e-29, 2.23e-30, R^(-2/3) y at 9i = (1.0 + 0.0j)
+ok   v68 Corollary J: |omega(-R)| <= (1 - |R|)^{-1} e^{2/eps}, |R| = 0.5, 0.8, 0.95: largest ratio 0.0972
+ok   v69 Lemma P29 (b): a1(0) = 1, a2(0) = -1, b1(0) = 11/60, b2(0) = 1/60 (at tau = 9i): 1.0, -1.0, 0.1833333333, 0.01666666667
+ok   v69 Lemma P30: u, u~ at tau = 1 - 1/w against kappa^ U (-18 q^{11/60}, -6 q^{-1/60}) and kappa^ U (-24 q^{11/60}, O(q^{59/60})), w = 3i, 0.4 + 4i, -0.3 + 5i: (w, relative error / |q_w|, |second comp of u~| / |q_w^(59/60)|), constant in w: [('(0.0 + 3.0j)', '8.0', '168.0'), ('(0.4 + 4.0j)', '8.0', '168.0'), ('(-0.3 + 5.0j)', '8.0', '168.0')]
+ok   v69 Lemma P30: |v0|, |v1| / (|w|^{1/2} e^{pi Y/30}) bounded and |det| / (|w| e^{-pi Y/3}) bounded below, Y = 2 ... 10: ['5.675', '5.657', '5.657', '5.657', '5.657']; ['3.2', '3.2', '3.2', '3.2', '3.2']
+ALL OK
