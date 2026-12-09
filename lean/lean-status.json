@@ -1367,6 +1367,24 @@
      "scope": "**Lemma P135 (i)** (v151). `Q^{(κ² − (ρ−r)²)/4}·X̃_κ(r, ρ) = Y_κ(r, ρ)`, a polynomial in `Q` with integer coefficients."
     }
    ]
+  },
+  {
+   "id": "Lemma P136",
+   "v": 151,
+   "kind": "Lemma",
+   "label": "P136",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RS.lemmaP136",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP136.lean",
+     "line": 582,
+     "scope": "**Lemma P136** (v151). For `k ≥ 1`, `1 ≤ ℓ ≤ k`, `P = 2k + 1`, `β = P − 2ℓ`: `Σ_{ρ=1}^{k} (−1)^{ℓ−ρ}Q^{((ℓ−ρ)²+ℓ−1)/2}N^{(k)}(ρ, 2ℓ)(ϑ_ρ(z) − ϑ_{−ρ}(z)) = −z⁻¹J(z)B_β(z)`, `J(z) = (Q)∞/E(z)`, and for every integer `r` `E(z)·Σ_ρ C_{ℓ,ρ}G_{r,ρ}(z) = (z^{r−1} − z^{−r−1})·B_β(z)`."
+    }
+   ]
   }
  ]
 }
