@@ -121,7 +121,8 @@ class S2:
         self.s = requests.Session()
         if key:
             self.s.headers["x-api-key"] = key
-        self.wait = 1.1 if not key else 0.15
+        # with a key: 1 request per second across all endpoints (the approval of 9 Dec 2026)
+        self.wait = 1.1
         self.stats = {"requests": 0, "ok": 0, "not found": 0, "retried": 0, "gave up": 0}
         self.status = {}  # HTTP status or exception name -> count of failed attempts
         self.truncated = []  # result lists that stopped at their limit
@@ -289,7 +290,7 @@ def library_index(path):
     return ids, titles
 
 
-def seen_index(out=None):
+def seen_index(out=None, exclude=()):
     """Earlier result lists in psi_star/literature (candidates-*.md, triage-*.md, but not the
     file being written): label -> (Semantic Scholar ids, arXiv ids, normalised titles)."""
     idx = {}
@@ -297,6 +298,8 @@ def seen_index(out=None):
         if not (f.name.startswith("candidates-") or f.name.startswith("triage-")):
             continue
         if out and Path(out).resolve() == f.resolve():
+            continue
+        if any(f.match(g) for g in exclude):
             continue
         text = f.read_text(encoding="utf-8")
         ids = set(re.findall(r"semanticscholar\.org/paper/([0-9a-f]{40})", text))
@@ -331,6 +334,9 @@ def main():
     ap.add_argument("--spec", default=None,
                     help="JSON file of one request: groups (name -> anchor titles), negative, keywords "
                          "(weight -> words), collect (both|cites|recs), since (year)")
+    ap.add_argument("--no-seen", action="append", default=[],
+                    help="earlier lists to leave out of the 'already in' comparison (glob, e.g. "
+                         "'candidates-2026-12-09*' when a list of that day is rerun)")
     ap.add_argument("--search", action="append", default=[], help="keyword search (repeatable)")
     ap.add_argument("--lookup", action="append", default=[], help="one paper by title or id (repeatable)")
     ap.add_argument("--cites", action="append", default=[], help="papers citing this one (repeatable)")
@@ -410,7 +416,7 @@ def main():
 
 def write(a, anchors, neg, unresolved, cand):
     lib_ids, lib_titles = library_index(a.library)
-    idx = seen_index(a.out)
+    idx = seen_index(a.out, a.no_seen)
     rows, known, early = [], [], 0
     since = getattr(a, "since", None)
     for pid, c in cand.items():
@@ -487,7 +493,7 @@ def requests_mode(a):
     atexit.register(s2.summary)
     lib_ids, lib_titles = library_index(a.library)
     lib_norm = {norm(t) for t in lib_titles}
-    idx = seen_index(a.out)
+    idx = seen_index(a.out, a.no_seen)
 
     def fmt(p):
         au = ", ".join(x["name"] for x in (p.get("authors") or [])[:4])
