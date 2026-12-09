@@ -18,3 +18,8 @@ Edit `overview_blr.md` or the addenda and run `python3 psi_star/theorems/assembl
 - `assemble_classes.py`: appends to it the proofs from `docs/addendum-v159.md` … `-v163`, `-v165` … `-v172` and `-v175`, in logical order, text unchanged, in nine parts.
 
 Edit `overview_classes.md` or the addenda and run `python3 psi_star/theorems/assemble_classes.py`; `--check` tells whether the file in `docs/` is current. A new result on this topic needs a line in §0.2 and §0.6 of the overview as well as a block in the script.
+
+# The Lean badges
+
+- `lean_badges.py`: reads `lean/lean-status.json` (written by the Lean instance with `lean/tools/lean_status.py`) and the verdicts of `docs/lean-review.md`, and decides nothing itself. `status_table.py` uses it for the Lean column of `docs/status-table-v1.md`; `assemble.py`, `assemble_blr.py`, `assemble_zfamily.py` and `assemble_classes.py` use it for the section "Formalised in Lean" after the overview. A badge says "proved" or "in part (parts)", repeats a "given …" proviso of the review, says "not yet reviewed" where there is no review entry, and links the Lean declaration and the review.
+- Run all five scripts again after a Lean commit that changes the tags and after a change of `docs/lean-review.md`; their `--check` reports the documents as out of date until then.
