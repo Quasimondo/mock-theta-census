@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 69 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 70 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -112,6 +112,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | The remainder R of Lemma P185 (b) computed with the principal logarithm of the whole product 1/(z; Q)∞: off by multiples of 2πi, so |R| looked unbounded | v189 | pattern E: the logarithm of a product is the sum of the principal logarithms of its factors (the branch of the series), not the principal logarithm of the product |
 | A list of coefficients read from `check_v45_log.txt` (my own check) where the text meant `run_log.txt` (the output of v45's formal expansion): the line was not found | v190 | pattern E: name the file a number comes from, and read it from there |
 | The backward step of the three-term recursion u_{m+2} = 1 − Q^{m+1}u_{m+1} + Q^m u_m written as u_m = Q^m(…) instead of Q^{−m}(…); seen on rereading the script while it ran, stopped before any output | v98 (9 Dec 2026) | pattern E: solve the recursion for the unknown on paper, then copy it; test it on one known value (u_{−2} from u₀, u₋₁ by hand) |
+| My test of Lemma P115 (v142) skipped every pair (r, s) with r − s odd, because Q^{(r−s)²/4} is then not an integer power and the loop said `continue` instead of clearing the fraction; the check note said "r = 0 … 6, s = −2 … 8" | v142 (found 9 Dec 2026) | pattern D: a skip inside a test loop is printed and counted, and the note states the cases actually run |
 
 ### 6. Tools and the repository (pattern F)
 

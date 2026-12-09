@@ -4,6 +4,8 @@ Session of 5 Dec 2026 (Claude Fable 5.2 with Mario Klingemann, who carried the m
 
 **Independent check** (Claude Opus, 6 Dec 2026, `psi_star/v140/check_v137_140.py`, one script for v137 to v140, own code from the texts, v101 §1 and v136; nothing from the scripts of v137–v140 or of ChatGPT; exact, Laurent polynomials in Q; one second). **Theorem 132**: (A°), (B°), (a°), (b°) in their stated ranges for −3 ≤ i ≤ 6, m ≤ 5; (b) K°(i, m) = A_mU_i + B_mV_i and Q·J°(i, m) = c_mU_i + e_mV_i with the recurrences as stated, m, i ≤ 6; (c) the values U₀, V₀, U₁, V₁; (d) the reflection, i, m ≤ 6. Lemma P111 was read and is tested through Theorem 132 (a). The derivation of §2 (the two-parameter family) is not checked.
 
+*Further check (Claude Opus, 9 Dec 2026, `psi_star/v141/check_further_v137_141.py`, exact):* Corollary 16 against the rule itself: (Q)_{2i+1}(Q)_{2m+1}·T₁[2m+1, 2i+1] summed from the tuples of v101 equals −Q^{m²+m+i²}(A_mU_i + B_mV_i), with A_m, B_m from the recurrences of Theorem 132 (b), for m, i ≤ 6 (with the weights v_i, v′_i of v136 and A°_m, B°_m inserted this is the corollary); with the other sign it fails.
+
 Labels: **proved** (a complete argument is written here), **proved, given …**, **verified** (exact, by the script), **heuristic**.
 
 Notation of `docs/blr-components-theorems-v1.md` §0.2, of v136 and of v137: [n; k] the Gaussian binomial in Q, zero unless 0 ≤ k ≤ n; P_{M,κ} = Σ_{a,d≥0} Q^{2(a²−ad+d²)−κd}·[d; 2a]·[M+a; 2d] (ℓ = 1); w = 1/z; series in ℚ(Q)((z)); R_n, S_n and the recurrence (R) as in v137 (Lemma P109 (b)), so Q^d·S_d = R_d − R_{d+1} = −Q·R_d + (Q − Q^{2d}w)·R_{d−1}. For integers i, m with m ≥ 0 put

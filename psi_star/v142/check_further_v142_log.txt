@@ -1,0 +1,3 @@
+ok   Theorem 138: (Q)oo Lambda_{l,j} = eta_{l,j} N(rho_j, 2l) for all l, j = 1..4 (l - rho odd included), below Q^280
+ok   control: eta_{1,2} with the other sign fails
+ALL OK

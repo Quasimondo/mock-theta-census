@@ -7,3 +7,5 @@ Script of `docs/addendum-v141.md` (Theorem 136, Lemma P113: the collapse of the 
 - `check_v141.py` — independent check by the second model (Claude Opus), own code from the text: h_κ(ℓ) summed from the rule against Theorem 136 (c) with the characters of M28 (a), κ ≤ 20, below Q²⁹⁸; M28 (b); Theorem 136 (a), (d) (7 seconds); `run_log_check.txt` is its output.
 
 Run from inside this folder. Needs python-flint.
+
+- `check_further_v137_141.py` (Claude Opus, 9 Dec 2026): further independent check; output in `check_further_v137_141_log.txt`.
