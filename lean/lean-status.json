@@ -1385,6 +1385,70 @@
      "scope": "**Lemma P136** (v151). For `k ≥ 1`, `1 ≤ ℓ ≤ k`, `P = 2k + 1`, `β = P − 2ℓ`: `Σ_{ρ=1}^{k} (−1)^{ℓ−ρ}Q^{((ℓ−ρ)²+ℓ−1)/2}N^{(k)}(ρ, 2ℓ)(ϑ_ρ(z) − ϑ_{−ρ}(z)) = −z⁻¹J(z)B_β(z)`, `J(z) = (Q)∞/E(z)`, and for every integer `r` `E(z)·Σ_ρ C_{ℓ,ρ}G_{r,ρ}(z) = (z^{r−1} − z^{−r−1})·B_β(z)`."
     }
    ]
+  },
+  {
+   "id": "Lemma P137",
+   "v": 151,
+   "kind": "Lemma",
+   "label": "P137",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.RS.lemmaP137_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP137.lean",
+     "line": 274,
+     "scope": "**Lemma P137 (i)** (v151). `𝔑_{r,ρ}` converges in `K((s))`, and `𝔑_{r,ρ} = −½·Σ_{n≥1} γ_n·sⁿ·CT[zⁿ·E(z)·G_{r,ρ}(z)]`."
+    },
+    {
+     "name": "MockTheta.RS.lemmaP137_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP137.lean",
+     "line": 309,
+     "scope": "**Lemma P137 (ii)** (v151). For every integer `n`: `Σ_ρ C_{ℓ,ρ}·CT[zⁿ·E(z)·G_{r,ρ}(z)] = b_β(n + r − 1) − b_β(n − r − 1)`."
+    },
+    {
+     "name": "MockTheta.RS.lemmaP137_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP137.lean",
+     "line": 339,
+     "scope": "**Lemma P137 (iii)** (v151). `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ} = −½·Σ_{a,b≥0} Q^{ab+n/2}·(b_β(n + r − 1) − b_β(n − r − 1))`."
+    },
+    {
+     "name": "MockTheta.RS.lemmaP137",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP137.lean",
+     "line": 384,
+     "scope": "**Lemma P137** (v151), all three parts: (i) `lemmaP137_i`, (ii) `lemmaP137_ii`, (iii) `lemmaP137_iii`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 146",
+   "v": 151,
+   "kind": "Theorem",
+   "label": "146",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RS.theorem146",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP137.lean",
+     "line": 403,
+     "scope": "**Theorem 146** (v151). For every `k ≥ 1`, every row `1 ≤ r ≤ k + 1` and every `1 ≤ ℓ ≤ k`: `Σ_{ρ=1}^{k} C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(2k+3−2r, 2k+1−2ℓ)}`."
+    }
+   ]
   }
  ]
 }
