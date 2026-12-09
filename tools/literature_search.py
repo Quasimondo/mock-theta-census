@@ -111,8 +111,13 @@ def log(msg):
 
 
 class S2:
-    def __init__(self, key=None):
+    def __init__(self, key=None, trace=None):
         key = find_key(key)
+        # one CSV line per HTTP attempt (time, endpoint, attempt, status, seconds, rate headers),
+        # to study when and why requests fail
+        self.trace = open(trace, "a", encoding="utf-8") if trace else None
+        if self.trace and self.trace.tell() == 0:
+            self.trace.write("time,method,endpoint,attempt,status,seconds,headers\n")
         self.s = requests.Session()
         if key:
             self.s.headers["x-api-key"] = key
@@ -130,9 +135,11 @@ class S2:
         self.stats["requests"] += 1
         for attempt in range(8):
             time.sleep(self.wait)
+            t0 = time.time()
             try:
                 r = self.s.request(method, API + path, timeout=40, **kw)
             except requests.RequestException as e:
+                self._trace(t0, method, path, attempt, type(e).__name__, None)
                 err = type(e).__name__
                 self.status[err] = self.status.get(err, 0) + 1
                 log(f"ERROR {what}: {err}: {str(e)[:200]}; attempt {attempt + 1}/8, "
@@ -140,6 +147,7 @@ class S2:
                 time.sleep(2 ** attempt)
                 continue
             code = r.status_code
+            self._trace(t0, method, path, attempt, code, r)
             if code == 200:
                 self.stats["ok"] += 1
                 if attempt:
@@ -163,6 +171,18 @@ class S2:
         self.stats["gave up"] += 1
         log(f"GAVE UP {what} after 8 attempts")
         return None
+
+    def _trace(self, t0, method, path, attempt, status, r):
+        if not self.trace:
+            return
+        ep = re.sub(r"/[0-9a-f]{40}/", "/ID/", re.sub(r"/ARXIV:[^/]+", "/ID", path))
+        hdr = ""
+        if r is not None:
+            hdr = ";".join(f"{k}={v}" for k, v in r.headers.items()
+                           if "rate" in k.lower() or "retry" in k.lower() or "limit" in k.lower())
+        self.trace.write(f"{time.strftime('%H:%M:%S', time.localtime(t0))},{method},{ep},"
+                         f"{attempt + 1},{status},{time.time() - t0:.2f},{hdr}\n")
+        self.trace.flush()
 
     def summary(self):
         log("summary: " + ", ".join(f"{k} {v}" for k, v in self.stats.items())
@@ -338,7 +358,7 @@ def main():
         cand = {pid: {"p": v["p"], "via": set(v["via"])} for pid, v in c["cand"].items()}
         a.truncated, a.gave_up = c.get("truncated", []), c.get("gave_up", 0)
         return write(a, anchors, neg, unresolved, cand)
-    s2 = S2(a.key)
+    s2 = S2(a.key, trace=a.cache + ".trace.csv")
     import atexit
     atexit.register(s2.summary)
 
@@ -462,7 +482,7 @@ def write(a, anchors, neg, unresolved, cand):
 
 def requests_mode(a):
     """Single requests: write one markdown section per request, no scoring."""
-    s2 = S2(a.key)
+    s2 = S2(a.key, trace=a.out + ".trace.csv")
     import atexit
     atexit.register(s2.summary)
     lib_ids, lib_titles = library_index(a.library)

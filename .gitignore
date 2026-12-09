@@ -8,3 +8,4 @@ psi_star/v48/layers.pkl
 literature_candidates.md
 literature_candidates.json
 literature_cache.json
+*.trace.csv
