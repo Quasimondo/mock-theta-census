@@ -1734,6 +1734,24 @@
      "scope": "**Lemma P144** (v153). For `n ≥ 0`: `m_n(x′ = 1/Q) = Q^{n+1}γ_{n+1} − Qⁿγ_n`, and so `Σ_{i=−1}^{n} m_i(1/Q) = 1 + Q^{n+1}γ_{n+1}`, with `γ_r = Σ_{i<r} Q^{i(r−1−i)}`."
     }
    ]
+  },
+  {
+   "id": "Theorem 148",
+   "v": 153,
+   "kind": "Theorem",
+   "label": "148",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.theorem148",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem148.lean",
+     "line": 385,
+     "scope": "**Theorem 148** (v153). For `k ≥ 1`, `1 ≤ ℓ ≤ k` and `0 ≤ n ≤ k` (`α = 2n + 1`, `β = 2k + 1 − 2ℓ`, `d = (α − β)/2 = ℓ − k + n`): `−s·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α] = 𝒩⁻_{(α,β)} − Σ_{i=1}^{d−1} Q^{i(d−i)}`."
+    }
+   ]
   }
  ]
 }
