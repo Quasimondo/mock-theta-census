@@ -69,5 +69,9 @@ are retried at a later hour.
 An API key (1 request per second, approved 9 Dec 2026, kept outside the repo) did not change
 this on the day: 30 requests with and 30 without the key, one every 2 s, got 13 and 9 answers.
 The key is recognised (a wrong key gets 403), so the refusals seem to come from the gateway in
-front of all users. Lists of runs that each lost requests are merged (`--merge CACHE1 CACHE2 --cache OUT`,
+front of all users. The script sends the key correctly (`x-api-key` header on every
+request, the documented host and endpoints; a refusal looks the same with and without it:
+`TooManyRequestsException` from the gateway). Requests are now paced with `--wait` (seconds
+between requests, default 1.1) and `--backoff` (first retry after a refusal, default 5 s,
+doubling up to 300 s); for unattended runs, e.g. `--wait 3`. Lists of runs that each lost requests are merged (`--merge CACHE1 CACHE2 --cache OUT`,
 which then reranks), so that what one run lost the other may supply; the header says so.

@@ -111,7 +111,7 @@ def log(msg):
 
 
 class S2:
-    def __init__(self, key=None, trace=None):
+    def __init__(self, key=None, trace=None, wait=1.1, backoff=5.0):
         key = find_key(key)
         # one CSV line per HTTP attempt (time, endpoint, attempt, status, seconds, rate headers),
         # to study when and why requests fail
@@ -122,11 +122,13 @@ class S2:
         if key:
             self.s.headers["x-api-key"] = key
         # with a key: 1 request per second across all endpoints (the approval of 9 Dec 2026)
-        self.wait = 1.1
+        # after a refusal: backoff, 2 backoff, 4 backoff, ... seconds, at most 300
+        self.wait, self.backoff = wait, backoff
         self.stats = {"requests": 0, "ok": 0, "not found": 0, "retried": 0, "gave up": 0}
         self.status = {}  # HTTP status or exception name -> count of failed attempts
         self.truncated = []  # result lists that stopped at their limit
-        log(f"API key: {'yes' if key else 'no'}; wait {self.wait} s between requests")
+        log(f"API key: {'yes' if key else 'no'}; wait {self.wait} s between requests, "
+            f"{self.backoff} s (doubling, at most 300 s) after a refusal")
 
     def call(self, method, path, **kw):
         what = f"{method} {path}"
@@ -144,8 +146,8 @@ class S2:
                 err = type(e).__name__
                 self.status[err] = self.status.get(err, 0) + 1
                 log(f"ERROR {what}: {err}: {str(e)[:200]}; attempt {attempt + 1}/8, "
-                    f"retry in {2 ** attempt} s")
-                time.sleep(2 ** attempt)
+                    f"retry in {self.pause(attempt):.0f} s")
+                time.sleep(self.pause(attempt))
                 continue
             code = r.status_code
             self._trace(t0, method, path, attempt, code, r)
@@ -163,8 +165,8 @@ class S2:
             body = r.text.replace("\n", " ")[:200]
             if code == 429 or code >= 500:
                 log(f"ERROR {what}: HTTP {code}: {body}; attempt {attempt + 1}/8, "
-                    f"retry in {2 ** attempt} s")
-                time.sleep(2 ** attempt)
+                    f"retry in {self.pause(attempt):.0f} s")
+                time.sleep(self.pause(attempt))
                 continue
             log(f"ERROR {what}: HTTP {code}: {body}; not retried")
             self.stats["gave up"] += 1
@@ -172,6 +174,9 @@ class S2:
         self.stats["gave up"] += 1
         log(f"GAVE UP {what} after 8 attempts")
         return None
+
+    def pause(self, attempt):
+        return min(300.0, self.backoff * 2 ** attempt)
 
     def _trace(self, t0, method, path, attempt, status, r):
         if not self.trace:
@@ -357,6 +362,11 @@ def main():
     ap.add_argument("--lookup", action="append", default=[], help="one paper by title or id (repeatable)")
     ap.add_argument("--cites", action="append", default=[], help="papers citing this one (repeatable)")
     ap.add_argument("--refs", action="append", default=[], help="references of this paper (repeatable)")
+    ap.add_argument("--wait", type=float, default=1.1,
+                    help="seconds between requests (a key allows 1 per second; default 1.1)")
+    ap.add_argument("--backoff", type=float, default=5.0,
+                    help="seconds before the first retry after a refusal, doubling, at most 300 "
+                         "(default 5: eight attempts span about 10 minutes)")
     ap.add_argument("--merge", nargs="+", metavar="CACHE",
                     help="merge these caches of earlier runs into --cache (candidates and anchors "
                          "of all, unresolved only if unresolved in each), then rerank: what one run "
@@ -387,7 +397,7 @@ def main():
         cand = {pid: {"p": v["p"], "via": set(v["via"])} for pid, v in c["cand"].items()}
         a.truncated, a.gave_up = c.get("truncated", []), c.get("gave_up", 0)
         return write(a, anchors, neg, unresolved, cand)
-    s2 = S2(a.key, trace=a.cache + ".trace.csv")
+    s2 = S2(a.key, trace=a.cache + ".trace.csv", wait=a.wait, backoff=a.backoff)
     import atexit
     atexit.register(s2.summary)
 
@@ -511,7 +521,7 @@ def write(a, anchors, neg, unresolved, cand):
 
 def requests_mode(a):
     """Single requests: write one markdown section per request, no scoring."""
-    s2 = S2(a.key, trace=a.out + ".trace.csv")
+    s2 = S2(a.key, trace=a.out + ".trace.csv", wait=a.wait, backoff=a.backoff)
     import atexit
     atexit.register(s2.summary)
     lib_ids, lib_titles = library_index(a.library)
