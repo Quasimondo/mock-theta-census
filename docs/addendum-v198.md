@@ -17,7 +17,7 @@ and, for a sequence w = (w_{−κ})_{κ≥0} of power series with ord w_{−κ} 
 ## 0. Summary
 
 1. **Lemma P210 (proved; §1).** For every integer j: V_j = (−Q)∞·Σ_{i≥0} (−Q)ⁱ·u_{j+i}/(Q)_i. The lattice values of the second family are an Euler transform, along the lattice, of those of the first.
-2. **Observation M79 (verified for κ ≤ 14 below Q⁷⁵, and by a numerical inversion for κ < 94 below Q⁴⁵; §2).** For every κ ≥ 0:
+2. **Observation M79 (verified here for κ ≤ 14 below Q⁷⁵, and by a numerical inversion for κ < 94 below Q⁴⁵; proved in v200, Theorem 211 there; §2).** For every κ ≥ 0:
 
        V_{−κ} = −½·Q^{κ/2}·CT[Θ(z)·E(z)·H_κ(z)·L̃(sz)].
 
@@ -32,8 +32,8 @@ and, for a sequence w = (w_{−κ})_{κ≥0} of power series with ord w_{−κ} 
        Σ_{ρ=1}^{k} C_{ℓ,ρ}·𝔑_{r,ρ}[V] = −½·Q^{(r−1)/2}·𝒩⁻_{(2k+2−2r, β)}.
 
    For r = 1 and r = k + 1 this is rule(F₂(k, ℓ)) = −½𝒩⁻_{(2k,β)} and rule(F₄(k, ℓ)) = 𝒩⁻_{(0,β)}: **Observation M78 of v196 for every k.**
-5. **Corollary 59 (proved; §2).** Observation M79 holds if and only if (R) ỹ_{κ+2} = (Q² + Q^{κ+2})·ỹ_κ + 2Q^{κ+2} for every κ ≥ 0, and (H) 𝒩⁻_{(2,1)} = σ\*(Q²) and 𝒩⁻_{(0,1)} = σ(−Q) for (p, P) = (4, 3). (H) is Observation M78 at k = 1. Both are verified (κ ≤ 12; Q²⁰⁰). (R) is proved in v199 (Theorem 209 there).
-6. **Where this stands.** Observation M78 for every k is reduced to (R), an identity of the kind of Theorem 144 of v149 about one explicit sequence of constant terms, and to its own case k = 1. Neither is proved here; v199 proves (R), so that M79, and M78 for every k, follow from the case k = 1 of M78.
+5. **Corollary 59 (proved; §2).** Observation M79 holds if and only if (R) ỹ_{κ+2} = (Q² + Q^{κ+2})·ỹ_κ + 2Q^{κ+2} for every κ ≥ 0, and (H) 𝒩⁻_{(2,1)} = σ\*(Q²) and 𝒩⁻_{(0,1)} = σ(−Q) for (p, P) = (4, 3). (H) is Observation M78 at k = 1. Both are verified (κ ≤ 12; Q²⁰⁰). (R) is proved in v199 (Theorem 209 there), (H) in v200 (Corollary 62 there).
+6. **Where this stands.** Observation M78 for every k is reduced to (R), an identity of the kind of Theorem 144 of v149 about one explicit sequence of constant terms, and to its own case k = 1. Neither is proved here; v199 proves (R) and v200 proves (H), so M79 and M78 for every k are theorems (Theorem 211 and Corollary 63 of v200).
 
 ---
 
@@ -49,7 +49,7 @@ and, for a sequence w = (w_{−κ})_{κ≥0} of power series with ord w_{−κ} 
 
 ## 2. The constant-term form
 
-**Observation M79 (verified).** V_{−κ} = −½·ỹ_κ for every κ ≥ 0.
+**Observation M79 (verified here; proved in v200, Theorem 211 there).** V_{−κ} = −½·ỹ_κ for every κ ≥ 0.
 
 *How it was found.* By the orthogonality of the H_κ against Θ (Lemma P126 of v149) a sequence w_{−κ} determines the symmetric part of the series M with w_{−κ} = Q^{κ/2}CT[Θ·E·H_κ·M]. Solving for M with the values V_{−κ} from their definition (κ < 94, below Q⁴⁵) gave −¼·Σ_n γ̃_n sⁿ(zⁿ + z⁻ⁿ) with γ̃₂ = 1 + Q, γ̃₃ = 1 + Q² + Q³, γ̃₄ = 1 + Q³ + Q⁵ + Q⁶, …; the same computation with u_{−κ} returns −¼·Σ γ_n sⁿ(zⁿ + z⁻ⁿ), which is Theorem 144. The statement was then checked directly (`second.py`, check 3).
 
@@ -132,7 +132,7 @@ Observation M78 itself: v196 (k ≤ 4).
 
 1. The check by the second instance.
 2. (R): the recurrence of ỹ_κ; proved in v199 (Theorem 209), through a three-term relation of the G_i (Lemma P213 there). The equivalent statement for G_i = Σ_l x̃_{i+l}/(Q)_l, x̃_m = Q^m·Σ_j (−1)ʲQ^{j(j+1)/2}e_{m,j}γ̃_{m+2j} (notation of v149), is G_{i+2} + (1 + Q)Q^{i+1}G_{i+1} + (Q^{2i+2} − Q² − Q^{i+2})G_i + Q^{i+2}(1 − Qⁱ)G_{i−1} = 2Q²·δ_{i,0} (derivation, by the generating function of Lemma P129 of v149).
-3. (H), the case k = 1. Open; in explicit form in v199 §3.
+3. (H), the case k = 1: proved in v200 (Corollary 62 there); in explicit form in v199 §3.
 4. The series of the second family that belong to the rows 2 ≤ r ≤ k.
 
 ## Scripts

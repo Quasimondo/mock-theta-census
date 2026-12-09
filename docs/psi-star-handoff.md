@@ -1501,7 +1501,19 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Corollary 61 (proved): (H) ⟺ M78 at k = 1 ⟺ M79; each gives M78 for every k (with Corollary 21 of v144).
 - OPEN, the only step left for M78: (H1) σ(−Q) = Σ_{|8n|<|6ν+1|}(−1)^{ν+n}Q^{ν(3ν+1)/2−2n²}; (H2) σ*(Q²) = Σ_{|8n+2|<|6ν+1|}(−1)^{ν+n}Q^{ν(3ν+1)/2−n(2n+1)}. Literature (BLR Prop. 3.2, k = 1; checked numerically): σ*(−q) = 2Σ_{n≥1,−n≤ν<n}(−1)^{n+ν}q^{2n²−ν(3ν+1)/2}, the same form on the other side. Routes: Bailey pair; or ℤ[√3]: multiplication by 1+√3 (norm −2) maps the lattice (0,1) positive side to the lattice (2,1) negative side with the right exponents, but one linear map does not match the regions (slopes −1/3..5/9 against −1/2..1/2) and the lattice of (H2) is invariant under 97+56√3 only, not 7+4√3 (derivation).
 - Checked by the second instance (`check_v199.py`; no gap).
-- Next free numbers: addendum v200, Theorem 210, Lemma P214, Observation M80, Corollary 62.
+- (numbers of v200 used: Theorems 210, 211, Lemmas P214, P215, Corollaries 62, 63)
+
+**v200 (9 Dec 2026): (H) proved; M79 and M78 (every k) are theorems. Script `psi_star/v200/limit.py`.**
+- Method: same step-two recurrence for η_κ = Q^{−κ}ỹ_κ and a_κ = −𝒜_{−κ} (η_{κ+2} = (1+Q^κ)η_κ + 2); both are κ − 2𝔇(Q²) + o(1); d = η − a satisfies d_{κ+2} = (1+Q^κ)d_κ and d_κ = O(Q^{κ−1}), so d = 0.
+- Lemma P214 (proved): E_i = s^{|i|}S(|i|)/(Q)∞², S(i) = Σ_j(−1)ʲQ^{j(j+1)/2+ji}; f = E(z)L̃(sz): φ(N) = (Q)∞²s^{−N}f_N = N + R + O(Q^N), ψ(N) = (Q)∞²s^{−N}f_{−N} = R + O(Q^{N+2}), R = Σ_iQ^{i(i+1)/2}/(1−Qⁱ) = 𝔇(Q) − 𝔇(Q²) (Sylvester).
+- Lemma P215 (proved): (Q)∞²η_κ = Σ_j(−1)ʲQ^{j(j+1)/2}e_{κ,j}(φ(κ+2j) + ψ(κ+2j)); Σ_j(−1)ʲjQ^{j(j+1)/2}/(Q)_j = −(Q)∞𝔇(Q).
+- Theorem 210 (proved): η_κ = κ − 2𝔇(Q²) + O(Q^κ), κ ≥ 1.
+- Theorem 211 (proved): ỹ_κ = −2V_{−κ} (= M79 of v198). Uses P204 of v195, P209 of v196 for the sizes of 𝒜_{−κ} and Σ[1−(Qⁱ)∞] = 𝔇 (classical).
+- Corollary 62 (proved): (H); σ(−Q), σ*(Q²) as sums over the cone of 4Y²−3X². Literature not checked. The remark of v196 that this is Cohen's theorem in other coordinates was corrected (no single linear map; v199 §5).
+- Corollary 63 (proved, given Corollary 21 of v144, P135, P136 of v151): M78 of v196 for every k.
+- IDEA FOR NEXT: the same method for the first family = Theorem 103 of v96 without the Maass-form chain. There the recurrence is three-term (two free constants in one chain); sizes: Lemma P207 of v195 (A′_{−κ} = −2κ+1+2𝔇+O(Q^{κ−1})) and the Laurent coefficients of E(z)L(sz) (γ_n = Σ_bQ^{b(n−1−b)}: Σ_{n≤N}γ_n grows like 2N). Not examined.
+- Not yet checked by the second instance.
+- Next free numbers: addendum v201, Theorem 212, Lemma P216, Observation M80, Corollary 64.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

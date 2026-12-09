@@ -39,12 +39,12 @@ with w = 1 for |X| < |Y| and w = ½ for |X| = |Y|. Here always (p, p′) = (2k +
 
    (b) (**proved**; in the literature) Ramanujan's identity Σ_{n≥0} [(−Q)∞ − 1/(Q; Q²)_{n+1}] = (−Q)∞·(−½ + 𝔇(Q²)) + ½σ(Q), from (c) and the limit of Lemma P209. (c) (**proved, given Theorem 103 of v96**) P₁ = −½·Σ_{n≥0} Q^{n+1}(Q)_n·Σ_{k=0}^{n} [n; k].
 4. **Lemma P209 (proved; §3).** 𝒜_j = (1 + Q^{−j−2})·𝒜_{j+2} − 2 for every integer j; 𝒜_{2i} is A_i of v195 in base Q²; 𝒜_{−2κ−1} = −2κ − 1 + 2𝔇(Q²) + O(Q^{2κ}).
-5. **Observation M78 (verified; §4).** For k = 1, 2, 3, 4, every 1 ≤ ℓ ≤ k and β = 2k + 1 − 2ℓ, with the cone sums of (p, p′) = (2k + 2, 2k + 1):
+5. **Observation M78 (verified here for k ≤ 4; proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151, for every k in v200, Corollary 63 there; §4).** For k = 1, 2, 3, 4, every 1 ≤ ℓ ≤ k and β = 2k + 1 − 2ℓ, with the cone sums of (p, p′) = (2k + 2, 2k + 1):
 
        rule(F₂(k, ℓ)) = −½·𝒩⁻_{(2k,β)},        rule(F₄(k, ℓ)) = +𝒩⁻_{(0,β)},
 
-   where the rule is that of v101 with the lattice values V_j in place of u_j (formulas in §4). Twenty identities; exact below Q³⁰⁰ (k = 1), Q²⁰⁰ (k = 2), Q⁹⁰ (k = 3), Q⁶⁰ (k = 4). By Corollary 57 (a) each left side is 𝔞·σ\*(Q²) + 𝔟·σ(−Q) + 𝔠 with explicit multiple sums 𝔞, 𝔟, 𝔠 of Gaussian binomials. For k = 1 the two identities are Cohen's theorem in these coordinates (classical; checked).
-6. **Not done.** A proof of M78 for k ≥ 2 (for the first family this took v144 to v151; for this family v198 and v199 prove it for every k, given the case k = 1: Theorem 208 of v198, Corollary 61 of v199). A direct proof of Theorem 103: (b) gives the double sum 𝔐 a single-index form, and the cone sum has the form of Corollary 24 of v148; the identity between the two is still Theorem 103.
+   where the rule is that of v101 with the lattice values V_j in place of u_j (formulas in §4). Twenty identities; exact below Q³⁰⁰ (k = 1), Q²⁰⁰ (k = 2), Q⁹⁰ (k = 3), Q⁶⁰ (k = 4). By Corollary 57 (a) each left side is 𝔞·σ\*(Q²) + 𝔟·σ(−Q) + 𝔠 with explicit multiple sums 𝔞, 𝔟, 𝔠 of Gaussian binomials. For k = 1 the two identities say that the cone sums of (4, 3) are σ\*(Q²) and σ(−Q) (checked here; proved in v200, Corollary 62 there). Proved for every k in v200 (Corollary 63 there).
+6. **Not done.** A proof of M78 for k ≥ 2 (for the first family this took v144 to v151; for this family v198 to v200 prove it for every k: Theorem 208 of v198, Theorem 209 of v199, Theorem 211 and Corollary 63 of v200). A direct proof of Theorem 103: (b) gives the double sum 𝔐 a single-index form, and the cone sum has the form of Corollary 24 of v148; the identity between the two is still Theorem 103.
 
 What this changes. The regularised double sums of the rule are ordinary q-hypergeometric series; for σ\* this makes M12 a short computation and puts a variable into it. The second family of Bringmann, Lovejoy and Rolen behaves under the rule exactly as the first (observation), and there the lattice values are classical functions.
 
@@ -129,11 +129,11 @@ At q = 1/Q: (−1)ⁿ(q²; q²)_n = Q^{−n(n+1)}(Q²; Q²)_n and 2(−q)ⁿ(q²
 
 with m = n_{k−1}, c = c_{k−1}, c_i = Σ_{r≤i} (2n_r + χ_r) − b·i (b = 0 for F₂, b = 1 for F₄; χ_r = 1 for r < ℓ and 0 otherwise; tuples with some c_i < 0 are left out), and e₀, e₀′ as in v101 §1. For k = 1: rule(F₂(1, 1)) = V₀ = −σ\*(Q²)/2 and rule(F₄(1, 1)) = −2Q⁻¹V₋₁ = −𝒜₋₁ = σ(−Q).
 
-**Observation M78 (verified).** For k = 1, 2, 3, 4, 1 ≤ ℓ ≤ k and β = 2k + 1 − 2ℓ, with (p, p′) = (2k + 2, 2k + 1):
+**Observation M78 (verified here for k ≤ 4; proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151, for every k in v200, Corollary 63 there).** For k = 1, 2, 3, 4, 1 ≤ ℓ ≤ k and β = 2k + 1 − 2ℓ, with (p, p′) = (2k + 2, 2k + 1):
 
     rule(F₂(k, ℓ)) = −½·𝒩⁻_{(2k,β)},        rule(F₄(k, ℓ)) = 𝒩⁻_{(0,β)}.
 
-*What is known.* For k = 1: 2F₂(1, 1; q) = σ(q²) and F₄(1, 1; q) = −σ\*(−q) (the paper, (1.5), (1.6)), and the two identities say 𝒩⁻_{(2,1)} = σ\*(Q²) and 𝒩⁻_{(0,1)} = σ(−Q) for (p, p′) = (4, 3): Cohen's theorem written on these lattices (classical; checked below Q³⁰⁰, the change of coordinates not written out). For k ≥ 2 the cone sums are the formula of the first family with p = 2k + 2 in place of 2k + 3; the pairs (α, β) = (2k, β) and (0, β) are the vectors a = (α/(2p), β/(2p′)) of the proof of Theorem 1.1 of the paper for F₂ and F₄ (checked by the second instance, `check_blr_full.py` part (e)). That 𝒩⁻ is the negative half of their Maass form is, for the first family, Lemma P74 of v95; for the second family I have not written that step.
+*What is known.* For k = 1: 2F₂(1, 1; q) = σ(q²) and F₄(1, 1; q) = −σ\*(−q) (the paper, (1.5), (1.6)), and the two identities say 𝒩⁻_{(2,1)} = σ\*(Q²) and 𝒩⁻_{(0,1)} = σ(−Q) for (p, p′) = (4, 3): the counterpart for the form 4Y² − 3X² of the theorem of Andrews, Dyson, Hickerson and Cohen for σ and σ\* (checked below Q³⁰⁰; proved in v200, Corollary 62 there; a change of coordinates from their form is not a single linear map, v199 §5). For k ≥ 2 the cone sums are the formula of the first family with p = 2k + 2 in place of 2k + 3; the pairs (α, β) = (2k, β) and (0, β) are the vectors a = (α/(2p), β/(2p′)) of the proof of Theorem 1.1 of the paper for F₂ and F₄ (checked by the second instance, `check_blr_full.py` part (e)). That 𝒩⁻ is the negative half of their Maass form is, for the first family, Lemma P74 of v95; for the second family I have not written that step.
 
 *What it says.* By Corollary 57 (a) the lattice values are V_{−2κ} = −Q^{2κ}[(−Q²; Q²)_{κ−1}σ\*(Q²) + Σ_i (−Q^{2i}; Q²)_{κ−i}] and V_{−2κ−1} = −½Q^{2κ+1}[(−Q; Q²)_κσ(−Q) + 2Σ_i (−Q^{2i+1}; Q²)_{κ−i}]. So for k ≥ 2 the negative coefficients of the second family are, as an observation, multiple sums of Gaussian binomials times Ramanujan's two functions: 𝔞·σ\*(Q²) + 𝔟·σ(−Q) + 𝔠. For k = 2, ℓ = 1 (c = 2m): j − c even gives σ\*(Q²), odd gives σ(−Q), and both occur.
 
@@ -173,7 +173,7 @@ In check 8 the lattice values come from Corollary 57 (a), the sums over n₁, �
 ## 7. Open
 
 1. The check by the second instance.
-2. A proof of Observation M78 for k ≥ 2 (v198, v199: proved for every k, given the case k = 1, which is open: Corollary 61 of v199); the step "𝒩⁻ is the negative half" for the second family.
+2. A proof of Observation M78 for k ≥ 2 (proved for every k in v198 to v200: Corollary 63 of v200); the step "𝒩⁻ is the negative half" for the second family.
 3. Theorem 103 directly: now the identity Σ_{a,b≥0} Q^{ab+n/2}θ_n = −Σ_{n≥0} Q^{n+1}(Q)_n h_n(1) (n = a + b + 1 on the left; Corollary 24 of v148 and Theorem 206 (b)).
 4. Lemma P208 for the lattice values of k = 1 with j ≠ 0, and for the sums of the rule for k ≥ 2 (Corollary 27 of v151): whether they become single q-hypergeometric multiple sums. (Done in v197: yes for j ≥ 0, Theorem 207 there, with P₃ = ½ − ½Σ Q^{n+1}(Q)_n G_{n+1}; no for j < 0 and for the rule sums with a common window.)
 5. Whether Theorem 206 (a), (b) are in the literature. Not searched.

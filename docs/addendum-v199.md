@@ -21,7 +21,7 @@ Notation of v198 and v149. s = Q^{1/2}; Θ, E, H_κ, CT as there; γ̃_n = Σ_{b
 3. **Theorem 209 (proved; §2).** For every κ ≥ 0: ỹ_{κ+2} = (Q² + Q^{κ+2})·ỹ_κ + 2·Q^{κ+2}. This is (R) of v198. With ỹ₀ = 𝒩⁻_{(2,1)} and ỹ₁ = Q·𝒩⁻_{(0,1)} (v198, Corollary 59) all ỹ_κ are fixed by the two cone sums of (4, 3).
 4. **Corollary 60 (proved, given Lemmas P135, P136 of v151; §3).** Let W₀ = −½𝒩⁻_{(2,1)}, W₋₁ = −½Q·𝒩⁻_{(0,1)} (cone sums of (4, 3)) and W_{−κ−2} = (Q² + Q^{κ+2})·W_{−κ} − Q^{κ+2}. Then for every k ≥ 1, 1 ≤ ℓ ≤ k, 1 ≤ r ≤ k + 1: Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ}[W] = −½·Q^{(r−1)/2}·𝒩⁻_{(2k+2−2r, β)}, the cone sums of (2k + 2, 2k + 1). No observation enters. By Corollary 21 of v144 the rows r = 1 and r = k + 1 are the rule of v101 with W in place of the lattice values: the rule produces the negative cone sums of the second family for every k from the two of k = 1. This is the counterpart of Theorem 146 of v151.
 5. **Corollary 61 (proved; §3).** Equivalent: (i) (H); (ii) Observation M78 of v196 at k = 1; (iii) Observation M79 of v198. Given Corollary 21 of v144 and Lemmas P135, P136 of v151, each of them implies Observation M78 of v196 for every k.
-6. **What is left.** (H): σ(−Q) = Σ_{|8n| < |6ν+1|} (−1)^{ν+n}·Q^{ν(3ν+1)/2 − 2n²} and σ\*(Q²) = Σ_{|8n+2| < |6ν+1|} (−1)^{ν+n}·Q^{ν(3ν+1)/2 − n(2n+1)} (verified below Q²⁰⁰ in v198). It is the counterpart of Theorem 103 of v96 for this family. Not proved.
+6. **What is left.** (H): σ(−Q) = Σ_{|8n| < |6ν+1|} (−1)^{ν+n}·Q^{ν(3ν+1)/2 − 2n²} and σ\*(Q²) = Σ_{|8n+2| < |6ν+1|} (−1)^{ν+n}·Q^{ν(3ν+1)/2 − n(2n+1)} (verified below Q²⁰⁰ in v198). It is the counterpart of Theorem 103 of v96 for this family. Not proved here; proved in v200 (Corollary 62 there), from the size of ỹ_κ at large κ.
 
 ---
 
@@ -118,12 +118,12 @@ Corollary 60 from the definitions: `psi_star/v198/rows.py` (k ≤ 5; there the f
 | Lemma P212 with two terms, x̃_{m+2} − c·x̃_m, as Lemma P127 (ii) of v149 | the linear system of §1 ("how it was found") with x̃_m and x̃_{m+2} only, S of degree 2: no solution | three terms are needed |
 | (H) from the proposition of Bringmann, Lovejoy and Rolen by one linear map of the lattice | multiplication by 1 + √3 (norm −2) carries the positive cone of the lattice of F₄(1, 1) to the cone of (H2) with the right exponents, but the region n ≥ 1, −n ≤ ν < n goes to the directions between slopes −1/3 and 5/9, not −1/2 and 1/2; the lattice of (H2) is not invariant under 7 + 4√3 (W ≡ 1 mod 4 becomes W ≡ 3 mod 4) | a proof on this route needs the unit 97 + 56√3 or the conjugation as well, and the invariance of the signs; not done (derivation, not checked numerically) |
 
-2. **Where the proof of M78 stands.** Everything that depends on k is proved. What is left is (H), which contains no k: two identities between σ, σ\* and sums over the lattice points of a cone. For the first family the corresponding step is Theorem 103 of v96, whose proof goes through the period relations of the Maass forms; for σ and σ\* the classical tools (Bailey pairs, or the arithmetic of Q(√3) together with the proposition of Bringmann, Lovejoy and Rolen) should be enough.
+2. **Where the proof of M78 stands.** Everything that depends on k is proved. What is left is (H), which contains no k: two identities between σ, σ\* and sums over the lattice points of a cone. For the first family the corresponding step is Theorem 103 of v96, whose proof goes through the period relations of the Maass forms; for σ and σ\* the classical tools (Bailey pairs, or the arithmetic of Q(√3) together with the proposition of Bringmann, Lovejoy and Rolen) should be enough. v200 proves (H) in another way: the recurrence of Theorem 209 and the size of ỹ_κ at large κ.
 
 ## 6. Open
 
 1. The check by the second instance.
-2. (H).
+2. (H): proved in v200 (Corollary 62 there).
 3. From v198: the series of the second family that belong to the rows 2 ≤ r ≤ k.
 
 ## Scripts

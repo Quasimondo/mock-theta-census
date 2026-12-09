@@ -1,0 +1,10 @@
+ok   1  Lemma P214 (i): sum_b Q^b/((Q)_b (Q)_(b+i)) = S(i)/(Q)_inf^2, 0 <= i <= 10, below Q^60
+ok   2  Lemma P214 (ii), (iii): phi(N) - N - R = O(Q^N), 1 <= N <= 24; psi(N) - R = O(Q^(N+2)), 0 <= N <= 24 (below Q^60; least order minus bound: 0, 1)
+ok   3  R = D(Q) - D(Q^2);  sum_i [1 - (Q^i)_inf] = D(Q);  sum_j (-1)^j j Q^(j(j+1)/2)/(Q)_j = -(Q)_inf D(Q), below Q^60
+ok   4  Lemma P215: (Q)_inf^2 Q^(-kappa) y~_kappa = sum_j (-1)^j Q^(j(j+1)/2) e_(kappa,j) (phi(kappa+2j) + psi(kappa+2j)), 1 <= kappa <= 12, below Q^48
+ok   5  Theorem 210: Q^(-kappa) y~_kappa - kappa + 2 D(Q^2) = O(Q^kappa), 1 <= kappa <= 12 (below Q^48; least order minus bound: 0)
+ok   6  -script-A_(-kappa) - kappa + 2 D(Q^2) = O(Q^(kappa-1)), 1 <= kappa <= 12 (least order minus bound: 1)
+ok   7  Theorem 211: Q^(-kappa) y~_kappa = -script-A_(-kappa), 0 <= kappa <= 12, below Q^48 (script-A from its definition)
+ok   8  (H): N^-_(2,1) = sigma*(Q^2) and N^-_(0,1) = sigma(-Q) for (p, P) = (4, 3), below Q^60
+time 0 s
+all checks passed: True

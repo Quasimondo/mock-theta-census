@@ -57,7 +57,7 @@ and (−Q)_n = Σ_k Q^{k(k+1)/2}[n; k], G_n = Σ_k [n; k].
 ## 4. Open
 
 1. The check by the second instance.
-2. A proof of Observation M78 of v196. The route is the one of v148 to v151: lattice values of the second family as constant terms, the finitized characters against the theta function, folding. v198 and v199 do this for every k, given the case k = 1 (Theorem 208 of v198, Corollary 61 of v199); the kernel is Q^{ab+b(b+1)/2}, not Q^{2ab}.
+2. A proof of Observation M78 of v196. The route is the one of v148 to v151: lattice values of the second family as constant terms, the finitized characters against the theta function, folding. v198 to v200 do this for every k (Theorem 208 of v198, Theorem 209 of v199, Theorem 211 and Corollary 63 of v200); the kernel is Q^{ab+b(b+1)/2}, not Q^{2ab}.
 3. Theorem 103 directly: 2P₁ = Σ_{a,b≥0} Q^{ab+n/2}θ_n against −𝔖₀.
 
 ## Scripts
