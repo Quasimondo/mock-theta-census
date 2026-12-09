@@ -16,6 +16,8 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 - **8 (open, 9 Dec 2026). The grouped coefficients of F₃.** `m29b` and with it the A_α halves of Corollary 21 (a), Observation M15 and Corollary 28 are stated for `Tgen ℓ 1 K' (s + κ) κ`, and the docstrings say that this equals −Q^{κ+1}·T³_ℓ[s, κ + 1] of v143 only numerically (k ≤ 4, s, κ ≤ 4). Please prove that identity (or define T³_ℓ[s, κ] from the tuples of the rule for F₃ as v143 §0 does and state M29 (b) for it, at κ ≥ 1 as printed). Then the proviso "given the identification of Tgen ℓ 1 with T³" can go from the entries for Observation M29, Theorem 143, Corollary 21, Theorem 148, Observation M15 and Corollary 28, and M15 is in Lean for all 2k(k + 1) series without a condition.
 
+**Search requests.** Requests for Semantic Scholar searches (for the local instance that runs `tools/literature_search.py`) are in `docs/search-requests.md`: S1 to S3 are open (9 Dec 2026).
+
 ### Conventions (how the second instance needs the data)
 
 1. **One tag for the whole result when, and only when, every statement of the addendum's result is covered.** "Covered" means every bullet, display and "in particular" of the labelled statement, including consequences one line away (as (d) above). Add a combining theorem (like `lemmaW2_all`) once all parts are done; the status script reads only the tags.
