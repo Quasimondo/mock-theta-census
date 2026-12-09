@@ -1,5 +1,7 @@
 # Literature candidates (Semantic Scholar)
 
+Data from Semantic Scholar (https://www.semanticscholar.org); R. Kinney et al., *The Semantic Scholar Open Data Platform*, arXiv:2301.10140 (2023).
+
 8 anchors, 0 negative seeds, 313 candidates; score = 2 × (number of anchors/groups it comes from) + keyword weight.
 
 Complete (second run of 9 Dec 2026, with the API key). Corson et al. is indexed by Semantic Scholar as *Characters and q-series in Q2*; the spec uses that title.

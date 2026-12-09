@@ -33,6 +33,8 @@ from pathlib import Path
 import requests
 
 API = "https://api.semanticscholar.org"
+CREDIT = ("Data from Semantic Scholar (https://www.semanticscholar.org); R. Kinney et al., "
+          "*The Semantic Scholar Open Data Platform*, arXiv:2301.10140 (2023).")
 FIELDS = "title,authors,year,abstract,citationCount,url,externalIds,venue"
 
 # Topic groups: anchors (positive seeds) per group.
@@ -496,6 +498,7 @@ def write(a, anchors, neg, unresolved, cand):
 
     with open(a.out, "w", encoding="utf-8") as f:
         f.write("# Literature candidates (Semantic Scholar)\n\n")
+        f.write(CREDIT + "\n\n")
         f.write(f"{len(anchors)} anchors, {len(neg)} negative seeds, {len(cand)} candidates; "
                 f"score = 2 × (number of anchors/groups it comes from) + keyword weight.\n\n")
         if unresolved:
@@ -556,7 +559,7 @@ def requests_mode(a):
                 f"{p.get('citationCount')}{mark}{oa}\n"
                 + (f"  - {ab[:400]}{'…' if len(ab) > 400 else ''}\n" if ab else ""))
 
-    out = ["# Semantic Scholar requests\n"]
+    out = ["# Semantic Scholar requests\n", CREDIT + "\n"]
     for q in a.search:
         res = s2.search(q)
         out.append(f"\n## Search: {q} ({len(res)} results)\n\n" + "".join(fmt(p) for p in res))

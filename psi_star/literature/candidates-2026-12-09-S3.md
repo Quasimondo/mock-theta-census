@@ -1,5 +1,7 @@
 # Literature candidates (Semantic Scholar)
 
+Data from Semantic Scholar (https://www.semanticscholar.org); R. Kinney et al., *The Semantic Scholar Open Data Platform*, arXiv:2301.10140 (2023).
+
 6 anchors, 0 negative seeds, 609 candidates; score = 2 × (number of anchors/groups it comes from) + keyword weight.
 
 Unresolved titles: Continuous q-Hermite polynomials

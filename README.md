@@ -86,6 +86,8 @@ The open questions are the project's task list, with the leads from the literatu
 
 How the results relate to other work (GGMW, dual false theta functions, 3d modularity, the odd-even partitions and the Lost Notebook), with what we checked in the papers: [`docs/related-work.md`](docs/related-work.md).
 
+The literature searches (`tools/literature_search.py`, lists in `psi_star/literature/`) use the Semantic Scholar Academic Graph API (https://www.semanticscholar.org); R. Kinney et al., *The Semantic Scholar Open Data Platform*, arXiv:2301.10140 (2023).
+
 ## Layout
 
 The folders, the scripts of each addendum and the list of all documents: [`docs/repository-guide.md`](docs/repository-guide.md).
