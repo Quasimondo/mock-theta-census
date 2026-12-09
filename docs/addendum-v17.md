@@ -201,7 +201,7 @@ The union of the discs in (ii) contains every t with −210° < arg t < 10° and
 2. **The Stokes jump** across arg t = −17.1° and the nature of the singularity at S (v10 §3).
 3. **Asymptotics of 𝓑ⱼ** (v7 §3 is a derivation). With it and Theorem 5 the laws of v5 for the one-sided sums become theorems.
 4. **Theorem A of v12 for |q| > 1.**
-5. Identity (VII); W, W₃ and 𝒥 in the bounded direction.
+5. Identity (VII) (proved in v194); W, W₃ and 𝒥 in the bounded direction.
 6. **An independent reader.** v12 and v14–v17 are proofs written and checked by one author. The chain is: v12 (kernel identity), v15 Proposition 1 and Lemma 3′, v16 Lemmas Φ, F, D and §4 (uniform bound), v17 (this file). v14, the rest of v15 and Lemma S of v16 are not needed for Theorems 4 and 5 if one takes aₖ = Σ (−1)ⁿ[tᵏ]τₙ as the definition of Φ.
 
 ---

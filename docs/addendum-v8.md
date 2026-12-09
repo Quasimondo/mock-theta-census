@@ -18,7 +18,7 @@ so F₀\* + G₀ = θ₄(q²)(−q;q)∞·X(q²) and q·F₁\* − G₁ = θ₄(
 
 1. **The prediction holds** (§1). The growing sector of the bilateral parts of F₀\*, F₁\*, computed from the four state integrals of v6/v7 with no free parameter, agrees with direct numerics: leading function, constant and first correction, on 20 points to 10⁻¹⁷.
 2. **The one-sided law is found too** (§2). F₀\* and q·F₁\* go to 𝒥(r) = Σ r^{2m²+m}/(−r²;r²)ₘ, and G₀, −G₁ go to 𝒦(r) = 2Σ r^{(n+1)²}(−r²;r²)ₙ, at the dual nome r. Both have integer coefficients; matched to 10⁻¹⁷.
-3. **A new bilateral identity (VII)** (§2, exact to r²⁹⁹): 𝒥 + 𝒦 = Σ_{n∈ℤ} r^{n²}(−1;r²)ₙ = ψ(r)·(r²;r⁴)∞·Σ r^{m(m+1)/2}/(r²;r²)ₘ.
+3. **A new bilateral identity (VII)** (§2, exact to r²⁹⁹ here; proved in v194, Theorem 204): 𝒥 + 𝒦 = Σ_{n∈ℤ} r^{n²}(−1;r²)ₙ = ψ(r)·(r²;r⁴)∞·Σ r^{m(m+1)/2}/(r²;r²)ₘ.
 4. **Pattern** (§3). The dual of the sign-twisted F₀\*, F₁\* is the *unsigned* fifth-order f/ψ family at a half-integer shift, just as the dual of the sign-twisted ψ\* is the W family. Sign on one side, half shift on the other.
 
 ---
@@ -59,7 +59,7 @@ Largest relative deviation of the 80 measured limits from 𝒥, 𝒦: 1.2·10⁻
 
 **Law (growing sector).** F₀\*(q) ≃ A(t)·𝒥(r)·(1 + (1/8 + i/(9√3))t + …),  q·F₁\*(q) ≃ e^{2πi/3}A(t)·𝒥(r)·(1 + (−13/24 + i/(9√3))t + …), and the same with 𝒦 for G₀ and −G₁.
 
-**Identity (VII)** (exact to r²⁹⁹). 𝒥 is the n ≤ 0 half and 𝒦 the n ≥ 1 half of one bilateral sum, since (−1;r²)₋ₘ = r^{m(m+1)}/(−r²;r²)ₘ:
+**Identity (VII)** (exact to r²⁹⁹; proved in v194). 𝒥 is the n ≤ 0 half and 𝒦 the n ≥ 1 half of one bilateral sum, since (−1;r²)₋ₘ = r^{m(m+1)}/(−r²;r²)ₘ:
 
   Σ_{n∈ℤ} r^{n²}(−1;r²)ₙ = 𝒥(r) + 𝒦(r) = ψ(r)·(r²;r⁴)∞·Σ_{m≥0} r^{m(m+1)/2}/(r²;r²)ₘ.
 
@@ -86,7 +86,7 @@ In the variable z of G(z) = Σ zʲq^{j²}(q;q²)ⱼ (v4 §1): the W family is G 
 
 ## 4. Open
 
-- Proof of (VII); decaying and trivial sectors for F\*.
+- Proof of (VII) (done in v194: Euler's expansion of the product, then a shift of the theta series); decaying and trivial sectors for F\*.
 - The unsigned 𝒥, 𝒦 at half shift: their own behaviour at roots of unity and their dual should close the loop back to F\* (not tested).
 - The one-sided halves in general (v7 §4, item 2) remain numerical.
 

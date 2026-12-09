@@ -227,7 +227,7 @@ Notes on the table.
 
 1. P·J(1/(2b)) = Borel sum of the perturbative series Φ (v10: verified to 55 digits). Needed: J is analytic in b in a sector around the positive axis (inference: the definition of J only uses Φ_b, which continues to real b, and the kernel poles stay off L), and its expansion at b → 0 is Φ with factorial bounds on a wide enough sector. Not written.
 2. The asymptotic laws of v5 for the one-sided sums. With the theorem they follow from item 1 and the stationary-phase expansion of 𝓑ⱼ (v7 §3, a derivation). Not written.
-3. The Stokes jump of v10 §3, identity (VII), W, 𝒥 in the bounded directions: untouched. For W, W₃ the natural guess is now the same construction with q and p exchanged (inference).
+3. The Stokes jump of v10 §3, identity (VII) (proved in v194), W, 𝒥 in the bounded directions: untouched. For W, W₃ the natural guess is now the same construction with q and p exchanged (inference).
 
 **The paper (arXiv:2111.04763v2).** I read §2.6–2.7 (pp. 19–22: eqs. (69)–(84), Theorem 7 and its proof) and the passage on twist knots around eq. (252); not the rest.
 

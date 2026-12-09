@@ -140,7 +140,7 @@ Watson's theorem (or Nevanlinna's version) gives P·J = Borel sum of Φ once the
 
 Until that is done, the statement "P·J is the Borel sum of Φ" remains verified (v10, v13, and §6 below at real x) and not proved.
 
-Also still open: Theorem A of v12 for |q| > 1; the asymptotics of 𝓑ⱼ; the Stokes jump; identity (VII).
+Also still open: Theorem A of v12 for |q| > 1; the asymptotics of 𝓑ⱼ; the Stokes jump; identity (VII) (proved in v194).
 
 ---
 

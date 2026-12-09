@@ -37,7 +37,7 @@ Not done: first corrections; the companion 𝒦 near r = 1 (expected: the same w
 | statement | status |
 |---|---|
 | Identities (I)–(VI), odd-root rule, q-difference modules, Casoratians, reformulation through H(z;q) | proved (v2–v6) |
-| Identity (VII) | exact to r²⁹⁹, no proof (v8) |
+| Identity (VII) | exact to r²⁹⁹ (v8); proved in v194 |
 | 𝓑₁…𝓑₄ = state integrals of Φ_b | derivation by residues, 10⁻²⁷…10⁻³¹ (v7) |
 | Two-sector law for R₀, R₁ and the bilateral parts of ψ\*, F\* | follows from the previous line plus stationary phase; both steps standard, neither written out (v7) |
 | One-sided laws: ψ\* ↔ (1, W, q̃W₃); f\* ↔ F_a, F_b; converse and mirror laws | numerical, 10⁻¹⁷…10⁻³⁰ (v5) |

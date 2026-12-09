@@ -241,7 +241,7 @@ qW_3(q)+\sum_{n\ge1}\frac{q^{2n^2-3n+1}}{(q;q^2)_n}=\psi(q)\,P_-(q)
 - Mathematica: `W[q_] := Sum[(-1)^j q^(j^2 + j) QPochhammer[q, q^2, j], {j, 0, Infinity}]`
 - The sums on the left are F_a(q) = Σ_{n≥1} q^{2n²−n}/(q;q²)ₙ and F_b(q) = Σ_{n≥1} q^{2n²−3n+1}/(q;q²)ₙ, the dual series of f₁\*, f₀\*. W = G(−q) and W₃ = G(−q³) in the family G(z) = Σ zʲ q^{j²} (q;q²)ⱼ.
 
-**The duals of F₀\*, F₁\* and (VII)** (`docs/addendum-v8.md`; (VII) is exact to r³²⁹ but not proved):
+**The duals of F₀\*, F₁\* and (VII)** (`docs/addendum-v8.md`; (VII) is proved in `docs/addendum-v194.md`):
 
 $$\mathcal J(r)=\sum_{m\ge0}\frac{r^{2m^2+m}}{(-r^2;r^2)_m},\qquad \mathcal K(r)=2\sum_{n\ge0}r^{(n+1)^2}(-r^2;r^2)_n,\qquad \mathcal J(r)+\mathcal K(r)=\psi(r)\,(r^2;r^4)_\infty\sum_{m\ge0}\frac{r^{m(m+1)/2}}{(r^2;r^2)_m}$$
 
