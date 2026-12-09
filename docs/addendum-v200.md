@@ -2,7 +2,7 @@
 
 Session of 9 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v199.md`. Task: a proof of Observation M78 of v196; here the last step, (H) of v198 and v199.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 9 Dec 2026, `psi_star/v200/check_v200.py`, own code; Θ, E, H_κ, the constant terms, the lattice sums and the cone sums of my check of v198; nothing from the scripts of v200; exact, series in Q^{1/2} below Q³⁰; one second). The proofs were read: Lemma P214 (the coefficients of E, the parts j = 0 and j ≥ 1 of φ(N), the cancellation by Σ_d Q^dS(d), ψ(N) = L̃(Q) + O(Q^{N+2}), and the bijection of (iv), which is Sylvester's theorem), Lemma P215, Theorem 210, and Theorem 211 (the homogeneous solutions Π(1 + Q^{2i}), Π(1 + Q^{2i+1}) have a nonzero constant term, so a difference of order → ∞ is 0); Corollaries 62, 63. No gap. Numerically: Lemma P214 (i) for |i| ≤ 14; (ii) and (iii) for N ≤ 14 (orders N and N + 2 attained); (iv), Σ_i [1 − (Qⁱ)∞] = 𝔇(Q) and Lemma P215 (b); Lemma P215 (a) for κ ≤ 12, with ỹ_κ from the constant terms; Theorem 210 for κ ≤ 12 (order κ attained); the sizes of a_κ = −𝒜_{−κ} from the definition; Theorem 211 for 0 ≤ κ ≤ 12, below Q²⁸; Corollary 62 below Q¹⁰⁰. With my checks of v196, v198, v199 (the rule for k ≤ 4 against the cone sums; Theorem 208 for k ≤ 4 with V from the definition) this confirms the chain to Corollary 63, Observation M78 of v196 for every k, given Corollary 21 of v144 and Lemmas P135, P136 of v151 as stated.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **classical**.
 

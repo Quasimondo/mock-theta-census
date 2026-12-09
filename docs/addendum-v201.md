@@ -2,7 +2,7 @@
 
 Session of 9 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v200.md`. Task: Theorem 103 of v96 by the method of v200.
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 9 Dec 2026, `psi_star/v201/check_v201.py`, own code; Θ, E, H_κ, the constant terms, the lattice sums and the cone sums of my check of v198; nothing from the scripts of v201; exact, series in Q^{1/2} below Q³⁰; one second). The proofs were read: Lemma P216 (Kronecker's formula at x = y = t, the two halves of L(t) − L(Q/t), Θ = (Q)∞(1 − t²/Q)ϑ(t²)), Lemma P217 (a) (the constant terms of (z⁻¹ − z)L(sz)² and of the symmetric L(sz)L(s/z)) and (b) (c_K = S(K)/(Q)∞², resp. Q^rS(r)/(Q)∞², and Ω′(r) = Q^rγ_r, Ω′(−r) = −γ_r), Lemma P218, Theorem 212 and Theorem 213 (δ_{κ+2} = δ_{κ+1} + Q^κδ_κ, the two conditions, the determinant with constant term −1); Corollary 64. No gap. Numerically: Lemma P216 for the coefficients of z^N, |N| ≤ 16; Lemma P217 (a) with every y_κ (κ < 30) from the constant terms and (b) with every A′_{−κ} from the definition, both 0 below Q³⁰ (control: at w = −1 the second sum is 2Q − 2Q² + …, not 0, as Remark 3 says); Lemma P218 for N ≤ 14; Theorem 212 and the size of −A′_{−κ} for κ ≤ 12; H·g\* − G·h\* = −1 below Q³⁰ (Remark 2, verified); the recurrence of the y_κ used in the proof for κ ≤ 12; Theorem 213 for κ ≤ 14; y₀ = 2P₁, y₁ = 2Q·P₃ with the cone sums, so Theorem 103 of v96 once more. So Theorem 103 now has a proof in which every step is an identity of power series, as the addendum says; the proof of v96 through the period relations stands beside it.
 
 Labels: **proved** (a complete argument is written here), **classical**.
 

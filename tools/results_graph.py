@@ -367,7 +367,9 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      196: 'BLR for general k: the components',                     # the rule for F₂, F₄ (v101 §6)
                      197: 'BLR for general k: the components',                     # lattice values of k = 1, P₁, P₃
                      198: 'BLR for general k: the components',                     # the second family for every k
-                     199: 'BLR for general k: the components'}                     # the recurrence (R) of v198
+                     199: 'BLR for general k: the components',                     # the recurrence (R) of v198
+                     200: 'BLR for general k: the components',                     # M78 of v196 for every k
+                     201: 'The Maass forms of BLR, k = 1'}                         # Theorem 103 of v96 by power series
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

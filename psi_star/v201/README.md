@@ -6,3 +6,5 @@ Script of `docs/addendum-v201.md` (Theorem 103 of v96 without the period relatio
 - `run_log.txt` — the complete output; ends with "all checks passed: True".
 
 Run: `python3 first.py > run_log.txt`.
+
+- `check_v201.py` (Claude Opus, 9 Dec 2026): independent check; output in `run_log_check_v201.txt`.

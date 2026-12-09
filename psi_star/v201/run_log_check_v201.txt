@@ -1,0 +1,8 @@
+ok   1. Lemma P216: s Theta E^2 = (z^-1 - z)(L(sz) - L(s/z))/(Q)_inf, coefficients of z^N, |N| <= 16
+ok   2 control: at w = -1 the sum over the double sums is not 0 (Remark 3: 2Q - 2Q^2 + ...)
+ok   2. Lemma P217 (a) sum y_k/(Q)_k = 0 and (b) sum Q^k A'_(-k)/(Q)_k = 0, below Q^30
+ok   3. Lemma P218 (phi_L: orders [4, 1, 2, 3, 4, 5, 6, 7]...), Theorem 212 (orders [2, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]), -A'_(-k) = 2k - 1 - 2D + O(Q^(k-1)) (orders [2, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11])
+ok   4. H g* - G h* = -1 below Q^30 (constant term -1 is what the proof uses); G is the Rogers-Ramanujan series
+ok   5. Theorem 213: y_k = -Q^k A'_(-k), k <= 14; y_0 = 2 P1, y_1 = 2 Q P3 (cone sums); 2 P1 = -A'_0, 2 P3 = -A'_-1 (Theorem 103)
+ok   6. the recurrence y_(k+2) = Q^(k+2)(y_k + 2) + Q y_(k+1), k <= 12
+ALL OK

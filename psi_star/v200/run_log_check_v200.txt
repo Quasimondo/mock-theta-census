@@ -1,0 +1,9 @@
+ok   1. Lemma P214 (i): E_i = E_-i = s^|i| S(|i|)/(Q)_inf^2, |i| <= 14
+ok   2. Lemma P214 (ii), (iii): ord_Q(phi(N) - N - R) >= N, ord_Q(psi(N) - R) >= N + 2, N <= 14 (orders found: [(1, 1, 4), (2, 2, 5), (3, 3, 6), (4, 4, 7), (5, 5, 8), (6, 6, 9)] ...)
+ok   3. Lemma P214 (iv) R = D(Q) - D(Q^2); sum_i [1 - (Q^i)_inf] = D(Q); Lemma P215 (b), both identities
+ok   4. Lemma P215 (a), kappa <= 12 (below the order where the j-sum and the shifts are complete)
+ok   5. Theorem 210: ord_Q(eta_kappa - kappa + 2 D(Q^2)) >= kappa, kappa <= 12 (orders [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])
+ok   6. a_kappa = -A_{-kappa} = kappa - 2 D(Q^2) + O(Q^{kappa-1}), kappa <= 12, A from its definition
+ok   7. Theorem 211: y~_kappa = -Q^kappa A_{-kappa}, 0 <= kappa <= 12
+ok   8. Corollary 62: N^-_(2,1) = sigma*(Q^2), N^-_(0,1) = sigma(-Q), below Q^100
+ALL OK

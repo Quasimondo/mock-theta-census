@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit e18929a (sixty-two results).
+Reviewed 9 Dec 2026 against `lean/` at commit 88ce46b (sixty-three results).
 
 ## For the Lean instance: requests and conventions
 
@@ -504,5 +504,14 @@ None at the moment.
 - **Statement:** (i) the exponent of a term is −2E with E = Σ_{i≤k−2}(n_i² − n_i + χ_in_i) + m²/2 − m + (p − m)²/2 + p/2 + χ_{k−1}m, where p is the j of the text (Lean indexes the coefficient of xʲ, p = c − j); (ii) E ≥ 0; (iii) each term times its constant factors has order at least E in Q; (iv) the terms of rule(B_α) and rule(A_α) are summable for every weight. This is (a) of v145: the same E, E ≥ 0, and the summability of R_{k,ℓ}, R^{(3)}_{k,ℓ} (W = 1, x) and of rule(A_α), rule(B_α).
 - **Scope:** K((s)), Q = s², any field K. Two differences, both stated in the docstring: the formula for e₀ = e₀′ alone is not stated (it is the part of the exponent without the coefficient of xʲ), and the factorisation "Q^E times an element of ℚ[[Q]]" is replaced by the order bound (iii), which is what the summability uses.
 - **(b):** the term κ of 𝔑_{r,ρ} has valuation ≤ e^{−κ} in s, that is order ≥ κ/2 in Q, and 𝔑_{r,ρ}, 𝔐_ρ[w], 𝔑_{r,ρ}[w] converge for every Laurent polynomial w, for every integer r and 0 ≤ ρ ≤ k + 1 (v145: 1 ≤ r ≤ k + 1, 1 ≤ ρ ≤ k; broader). 𝔐³_ρ[w] is covered in the form Q^{−(k+1)/2}𝔑_{k+1,ρ}[w] of Lemma P118 of v144; the identification of the two forms (Lemma P118) is not formalised, as the docstring says. As in v145.
-- **Not formalised:** (c) (the collapse given Observation M29) and Lemma P118 for the form of 𝔐³_ρ.
+- **(c), the half for F₁ and B_α** (added in `88ce46b`): `theorem141_c_B`, `lean/MockTheta/Theorem141c.lean`. If Observation M29 (a) holds for k = K′ + 2 ≥ 2 and ℓ (the hypothesis `M29a`, which is M29 (a) of v143 as printed: (−1)ˢ(Q)_s(Q)_κT_ℓ[s, κ] = Σ_ρ Q^{E₁}X_s(ℓ, ρ)X̃_κ(1, ρ) for all s, κ, with the coefficients T_ℓ grouped from the tuples of the rule), then R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ, rule(B_α) = Σ_ρ C_{ℓ,ρ}𝔐_ρ[ψ_r], and the rule with any Laurent polynomial weight w is Σ_ρ C_{ℓ,ρ}𝔐_ρ[w]. As in v145, where (c) assumes M29 for a given k and all ℓ, s, κ; here per ℓ, which is the same for each ℓ. M29 (a) itself (Theorem 143 of v146) is not formalised.
+- **Not formalised:** (c) for F₃ and A_α (given M29 (b), with 𝔐³_ρ and Lemma P118).
+- **Verdict:** matches in part, as recorded.
+
+## v143 Lemma P117
+
+- **Lean:** `MockTheta.V152.lemmaP117` (`lean/MockTheta/Theorem141c.lean`, part "1 ≤ r, s ≤ k"); status partial.
+- **Statement:** with α_ρ(s) = (−1)ˢQ^{(s²+(ℓ−1)(ℓ+3−2ρ)+(ρ−1)²)/4}X_s(ℓ, ρ)/(Q)_s, Σ_s α_ρ(s) = C_{ℓ,ρ} = (−1)^{ℓ−ρ}Q^{((ℓ−ρ)²+ℓ−1)/2}N^{(k)}(ρ, 2ℓ)/(Q)∞, for 1 ≤ ℓ, ρ ≤ k. This is Lemma P117 of v143 at (r, s) = (ℓ, ρ) multiplied by (−1)^{ℓ−ρ}Q^{((ℓ−ρ)²+2ℓ−2)/4}; the exponents agree: s²/4 + ((ℓ−1)(ℓ+3−2ρ) + (ρ−1)²)/4 = s²/4 + ((ℓ−ρ)²+2ℓ−2)/4, and the sign (−1)ˢ = (−1)^{ℓ−ρ} on the terms that occur (s ≡ ℓ − ρ mod 2).
+- **Scope:** K((s)), Q = s², any field; k ≥ 1 and 1 ≤ r, s ≤ k only (v143: all integers r, s). The Durfee rectangle identity, which v143 quotes as classical, is proved in Lean from Cauchy's summation.
+- **Not formalised:** the lemma for r or s outside 1 … k (used in v143 for the rows r = k + 1 through Lemma P118, and for the general statement of Theorem 139).
 - **Verdict:** matches in part, as recorded.
