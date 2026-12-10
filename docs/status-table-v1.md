@@ -268,12 +268,12 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 196 | v189 | proved | the arc at q = 1; proved; §7 |  | a note at the top of v189 | — |
 | Theorem 197 | v190 | proved, given | the parity term to every order; proved, given Theorem 195 of v189; §4 | Theorem 195 (v189) | a note at the top of v190 | — |
 | Theorem 198 | v190 | proved, given | the arc at q = 1 to every order; proved, given Lemmas P186 and P189 of v189; §4 | Lemma P186 (v189), Lemma P189 (v189) | a note at the top of v190 | — |
-| Theorem 199 | v191 | proved, given | Ψ at the roots of even order; proved, given Lemma P174 of v180 and Lemma P181 of v185; §1 | Lemma P174 (v180), Lemma P181 (v185) |  | — |
-| Theorem 200 | v191 | proved, given | Ψ at the roots of odd order; proved, given Lemma P183 of v187; §2 | Lemma P183 (v187) |  | — |
+| Theorem 199 | v191 | proved, given | Ψ at the roots of even order; proved, given Lemma P174 of v180 and Lemma P181 of v185; §1 | Lemma P174 (v180), Lemma P181 (v185) | a note at the top of v191 | — |
+| Theorem 200 | v191 | proved, given | Ψ at the roots of odd order; proved, given Lemma P183 of v187; §2 | Lemma P183 (v187) | a note at the top of v191 | — |
 | Theorem 201 | v192 | proved, given | the coefficients of θ₄·𝒪; proved, given Lemmas P186, P187, P189 of v189 and Lemma P192 of v190; §2 | Lemma P186 (v189), Lemma P187 (v189), Lemma P189 (v189), Lemma P192 (v190) | a note at the top of v192 | — |
-| Theorem 202 | v193 | proved, given | Ψ through Dawson's function; proved, given Lemma P200; §2 | Lemma P200 (v193) |  | — |
-| Theorem 203 | v193 | proved, given | the values at the roots of unity; proved, given Theorem 202; §3 | Theorem 202 (v193) |  | — |
-| Theorem 204 | v194 | proved | identity (VII); proved; §1 |  |  | — |
+| Theorem 202 | v193 | proved, given | Ψ through Dawson's function; proved, given Lemma P200; §2 | Lemma P200 (v193) | a note at the top of v193 | — |
+| Theorem 203 | v193 | proved, given | the values at the roots of unity; proved, given Theorem 202; §3 | Theorem 202 (v193) | a note at the top of v193 | — |
+| Theorem 204 | v194 | proved | identity (VII); proved; §1 |  | a note at the top of v194 | — |
 | Theorem 205 | v195 | proved | Observation M12 of v101; proved; §1 to §3 |  | a note at the top of v195 | — |
 | Theorem 206 | v196 | proved | proved; §2 |  | a note at the top of v196 | — |
 | Theorem 207 | v197 | proved | proved; §1 |  | a note at the top of v197 | — |
@@ -284,10 +284,10 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 212 | v201 | proved | proved; §3 |  | a note at the top of v201 | — |
 | Theorem 213 | v201 | proved | proved; §4 |  | a note at the top of v201 | — |
 | Theorem 214 | v202 | proved, given | proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151; §3 | Lemma P135 (v151), Lemma P136 (v151) | a note at the top of v202 | — |
-| Theorem 215 | v205 | proved | proved; it uses the orthogonality relation (O), which is Lemma P135 (ii) of v151 |  |  | — |
-| Theorem 216 | v206 | proved | proved; §1 |  |  | — |
-| Theorem 217 | v207 | proved | proved; Observation M83 of v206; §4 |  |  | — |
-| Theorem 218 | v208 | proved | proved; §2 |  |  | — |
+| Theorem 215 | v205 | proved | proved; it uses the orthogonality relation (O), which is Lemma P135 (ii) of v151 |  | a note at the top of v205 | — |
+| Theorem 216 | v206 | proved | proved; §1 |  | a note at the top of v206 | — |
+| Theorem 217 | v207 | proved | proved; Observation M83 of v206; §4 |  | a note at the top of v207 | — |
+| Theorem 218 | v208 | proved | proved; §2 |  | a note at the top of v208 | — |
 
 ## 4. All statements, by addendum
 
@@ -2216,16 +2216,16 @@ Check: check note, `psi_star/v190/check_v190.py`; stress-test note. In the conso
 
 ### v191. addendum v191 (the radial limits of the false theta function Ψ and of the divisor series V_e at the roots of unity, proved: at a root of even order the series of Ψ ends and the limit is 2·Σ_{i<M} (−1)^i(−ζ; ζ)_i, with an expansion in powers of t; at a root of odd order the series converges at the root, uniformly on the radius, to (2/3)·Σ_{i<N} (−1)^i(−ζ; ζ)_i; and V_e tends to V_e°)
 
-Check: check note, `psi_star/v191/check_v191.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v191/check_v191.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 199 | proved, given | Ψ at the roots of even order; proved, given Lemma P174 of v180 and Lemma P181 of v185; §1 | Lemma P174 (v180), Lemma P181 (v185) |  | — |
-| Theorem 200 | proved, given | Ψ at the roots of odd order; proved, given Lemma P183 of v187; §2 | Lemma P183 (v187) |  | — |
-| Lemma P195 | proved, given | proved, given Lemma P174 of v180 | Lemma P174 (v180) |  | — |
-| Lemma P196 | proved | proved |  |  | — |
-| Lemma P197 | proved | V_e at the roots of odd order; proved; §3 |  |  | — |
-| Corollary 51 | proved, given | proved, given Theorem 193 of v187; §4 | Theorem 193 (v187) |  | — |
+| Theorem 199 | proved, given | Ψ at the roots of even order; proved, given Lemma P174 of v180 and Lemma P181 of v185; §1 | Lemma P174 (v180), Lemma P181 (v185) | a note at the top of v191 | — |
+| Theorem 200 | proved, given | Ψ at the roots of odd order; proved, given Lemma P183 of v187; §2 | Lemma P183 (v187) | a note at the top of v191 | — |
+| Lemma P195 | proved, given | proved, given Lemma P174 of v180 | Lemma P174 (v180) | a note at the top of v191 | — |
+| Lemma P196 | proved | proved |  | a note at the top of v191 | — |
+| Lemma P197 | proved | V_e at the roots of odd order; proved; §3 |  | a note at the top of v191 | — |
+| Corollary 51 | proved, given | proved, given Theorem 193 of v187; §4 | Theorem 193 (v187) | a note at the top of v191 | — |
 
 ### v192. addendum v192 (the tetrahedron volume as the growth rate of an integer sequence, proved: the coefficients c(n) = Σ_j (−1)^j·OE(n − j²) of θ₄(q)·𝒪(q) are (−1)ⁿ·3^{−1/4}·n^{−1/2}·e^{√(Vn)}·[cos(√(Vn) + π/4) + O(n^{−1/2})], V = Cl₂(π/3), with an expansion to every order and no integral left in the statement; this is the first half of Conjecture 2 of the note, and the second half, on the coefficients of Ramanujan's P(q), follows from it with two results of the literature)
 
@@ -2241,23 +2241,23 @@ Check: check note, `psi_star/v192/check_v192.py`; stress-test note. In the conso
 
 ### v193. addendum v193 (the false theta function Ψ as a sum of values of Dawson's function, and its values at the roots of unity in closed form: at e(−h/N) the value is (N/h)^{1/2} times a sum of length 6h plus an analytic function Λ(N/h) = 2/3 + (5πi/54)(h/N) − …; this proves the constants −(1/3)e^{iπ/4} and −e^{iπ/4} of v186 and v187 and the quotient 3 between even and odd N)
 
-Check: check note, `psi_star/v193/check_v193.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v193/check_v193.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 202 | proved, given | Ψ through Dawson's function; proved, given Lemma P200; §2 | Lemma P200 (v193) |  | — |
-| Theorem 203 | proved, given | the values at the roots of unity; proved, given Theorem 202; §3 | Theorem 202 (v193) |  | — |
-| Lemma P200 | proved, given | the theta form of Ψ; proved, given the Rogers–Fine identity, classical, from memory, verified; §1 |  |  | — |
-| Corollary 54 | proved, given | h = 1; proved; for (b), (c) given Theorems 199, 200 of v191; §3 | Theorem 199 (v191), Theorem 200 (v191) |  | — |
+| Theorem 202 | proved, given | Ψ through Dawson's function; proved, given Lemma P200; §2 | Lemma P200 (v193) | a note at the top of v193 | — |
+| Theorem 203 | proved, given | the values at the roots of unity; proved, given Theorem 202; §3 | Theorem 202 (v193) | a note at the top of v193 | — |
+| Lemma P200 | proved, given | the theta form of Ψ; proved, given the Rogers–Fine identity, classical, from memory, verified; §1 |  | a note at the top of v193 | — |
+| Corollary 54 | proved, given | h = 1; proved; for (b), (c) given Theorems 199, 200 of v191; §3 | Theorem 199 (v191), Theorem 200 (v191) | a note at the top of v193 | — |
 
 ### v194. addendum v194 (identity (VII) of v8 proved: 𝒥(r) + 𝒦(r) = ψ(r)·(r²; r⁴)∞·𝒪(r), with 𝒪 the series of the odd-even partitions; the proof is Euler's expansion of the product and a shift of the theta series, and gives the same for a general variable z)
 
-Check: check note, `psi_star/v194/check_v194.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v194/check_v194.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 204 | proved | identity (VII); proved; §1 |  |  | — |
-| Lemma P201 | proved | the same with a variable; proved; §1 |  |  | — |
+| Theorem 204 | proved | identity (VII); proved; §1 |  | a note at the top of v194 | — |
+| Lemma P201 | proved | the same with a variable; proved; §1 |  | a note at the top of v194 | — |
 
 ### v195. addendum v195 (Observation M12 of v101 proved: σ\*(q) = −2·(q; q)∞·Σ_{c,d≥1} q^{c(2d−1)}/(q; q)_{c+d−1}; the proof is a recurrence on the lattice, a limit along it, and Euler's two series; the double sum of the rule is the sum of tails of Li, Ngo and Rhoades together with its correction term; for the double sums of k = 1 the same method gives the three-term relation and one linear relation, not Theorem 103)
 
@@ -2383,48 +2383,48 @@ Check: check note, `psi_star/v204/check_v204.py`; stress-test note. In the conso
 
 ### v205. addendum v205 (Observation M81 of v203 is proved: the homogeneous solutions of the lattice relation of the second family in closed form, h_κ = 2(Q²; Q²)∞·Q^κ·(−1; Q)_κ·(−Q^{κ+1}; Q²)∞; their row sums are unary theta series)
 
-Check: check note, `psi_star/v205/check_v205.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v205/check_v205.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 215 | proved | proved; it uses the orthogonality relation (O), which is Lemma P135 (ii) of v151 |  |  | — |
-| Lemma P226 | proved | proved; classical in content; §1 |  |  | — |
-| Corollary 68 | proved, given | proved, given Lemmas P135, P136 of v151; §3 | Lemma P135 (v151), Lemma P136 (v151) |  | — |
+| Theorem 215 | proved | proved; it uses the orthogonality relation (O), which is Lemma P135 (ii) of v151 |  | a note at the top of v205 | — |
+| Lemma P226 | proved | proved; classical in content; §1 |  | a note at the top of v205 | — |
+| Corollary 68 | proved, given | proved, given Lemmas P135, P136 of v151; §3 | Lemma P135 (v151), Lemma P136 (v151) | a note at the top of v205 | — |
 
 ### v206. addendum v206 (the companions of σ in ℚ(√2) and ℚ(√3): the rule of v101, applied to the series of Corson, Favero, Liesinger and Zubairy and to Lovejoy's series, gives their known companions; a one-parameter identity joins σ\* with them; for Lovejoy's series of ℚ(√3) the series at 1/q converges and is the negative cone sum, verified)
 
-Check: check note, `psi_star/v206/check_v206.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v206/check_v206.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 216 | proved | proved; §1 |  |  | — |
-| Lemma P227 | proved | proved |  |  | — |
-| Lemma P228 | proved | proved |  |  | — |
-| Lemma P229 | proved | proved; §2 |  |  | — |
-| Lemma P230 | proved | proved; §3 |  |  | — |
-| Observation M83 | proved | verified here below Q¹⁶⁰; proved in v207, Theorem 217 there; §4 |  | Theorem 217 (v207) | — |
-| Corollary 69 | proved | proved; §3 |  |  | — |
+| Theorem 216 | proved | proved; §1 |  | a note at the top of v206 | — |
+| Lemma P227 | proved | proved |  | a note at the top of v206 | — |
+| Lemma P228 | proved | proved |  | a note at the top of v206 | — |
+| Lemma P229 | proved | proved; §2 |  | a note at the top of v206 | — |
+| Lemma P230 | proved | proved; §3 |  | a note at the top of v206 | — |
+| Observation M83 | proved | verified here below Q¹⁶⁰; proved in v207, Theorem 217 there; §4 |  | Theorem 217 (v207); a note at the top of v206 | — |
+| Corollary 69 | proved | proved; §3 |  | a note at the top of v206 | — |
 
 ### v207. addendum v207 (Observation M83 of v206 is proved: the series at 1/q of Lovejoy's series of ℚ(√3) is the negative cone sum; the proof is Bailey's lemma with the Bailey pair of the seventh order mock theta function ℱ₀, and that pair is proved here from two telescoping identities)
 
-Check: check note, `psi_star/v207/check_v207.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v207/check_v207.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 217 | proved | proved; Observation M83 of v206; §4 |  |  | — |
-| Lemma P231 | proved | proved; §1 |  |  | — |
-| Lemma P232 | proved | proved; it uses the inversion of Bailey pairs, which is classical; in the literature: Andrews 1986, Lemma 12; §2 |  |  | — |
-| Lemma P233 | proved | proved; §3 |  |  | — |
-| Corollary 70 | proved, given | proved, given Lovejoy's identity (2.16), M₃(q) = Σ_{n≥1} Σ_{−n<j≤n} (−1)^{n+j+1}q^{3n²−j²}; literature, verified below q¹⁶⁰ in v206 |  |  | — |
+| Theorem 217 | proved | proved; Observation M83 of v206; §4 |  | a note at the top of v207 | — |
+| Lemma P231 | proved | proved; §1 |  | a note at the top of v207 | — |
+| Lemma P232 | proved | proved; it uses the inversion of Bailey pairs, which is classical; in the literature: Andrews 1986, Lemma 12; §2 |  | a note at the top of v207 | — |
+| Lemma P233 | proved | proved; §3 |  | a note at the top of v207 | — |
+| Corollary 70 | proved, given | proved, given Lovejoy's identity (2.16), M₃(q) = Σ_{n≥1} Σ_{−n<j≤n} (−1)^{n+j+1}q^{3n²−j²}; literature, verified below q¹⁶⁰ in v206 |  | a note at the top of v207 | — |
 
 ### v208. addendum v208 (a third series of ℚ(√3) from the Bailey pair of ℱ₂ does not exist in the form of v207; with one parameter of Bailey's lemma at infinity the three Bailey pairs of the seventh order mock theta functions give three q-hypergeometric series that count the ideals of ℚ(√5))
 
-Check: check note, `psi_star/v208/check_v208_neon.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v208/check_v208_neon.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 218 | proved | proved; §2 |  |  | — |
-| Lemma P234 | proved | proved; it uses the inversion of Bailey pairs, which is classical; in the literature: Andrews 1986, Lemma 12 |  |  | — |
-| Lemma P235 | proved | proved |  |  | — |
-| Lemma P236 | proved | proved, from these facts |  |  | — |
-| Corollary 71 | proved | proved, with the classical arithmetic of ℚ(√5); §3 |  |  | — |
+| Theorem 218 | proved | proved; §2 |  | a note at the top of v208 | — |
+| Lemma P234 | proved | proved; it uses the inversion of Bailey pairs, which is classical; in the literature: Andrews 1986, Lemma 12 |  | a note at the top of v208 | — |
+| Lemma P235 | proved | proved |  | a note at the top of v208 | — |
+| Lemma P236 | proved | proved, from these facts |  | a note at the top of v208 | — |
+| Corollary 71 | proved | proved, with the classical arithmetic of ℚ(√5); §3 |  | a note at the top of v208 | — |

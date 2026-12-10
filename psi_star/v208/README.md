@@ -8,3 +8,4 @@ Script of `docs/addendum-v208.md` (the Bailey pairs of the seventh order mock th
 Run: `python3 sqrt5.py > run_log.txt`.
 
 - `check_v208_neon.py` (Gemini Neon (high), 10 Dec 2026): independent check; output in `run_log_check_v208_neon.txt`.
+- `stress_v19_neon.py` (Gemini Neon (high), 10 Dec 2026): Round 19 adversarial stress test covering all 32 results of `v191`, `v193`, `v194`, `v205`–`v208` (87.7 s; completes `v189`–`v208`); output in `run_log_stress_v19_neon.txt`; report `docs/psi-star-stress-test-v19_neon.md`.

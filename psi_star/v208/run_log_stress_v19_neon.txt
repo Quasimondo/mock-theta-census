@@ -1,0 +1,59 @@
+Round 19 Adversarial Stress Test — Gemini Neon (high), 10 Dec 2026
+Target: addenda v191, v193, v194, v205, v206, v207, v208 (all 32 results; completes v189-v208)
+
+==============================================================================
+[   0.0s] SECTION 1: v191 — Radial limits of Psi & V_e (P195-P197, Thms 199-200, Cor 51)
+==============================================================================
+  Arb-ball & analytic audit (P195 A(V) >= V+V log(1/V), min gap 2.500e-09; P196 1+e^-1-1/16=1.305379 > 1.3): PASSED.
+  Lemma P195 (tail / t^(G/N - 1/2) decreasing for N = 2..10, G = N, 2N, 3N): PASSED.
+  Theorem 199 (28 even roots N = 2..20 + S_J expansion J = 1..4): PASSED.
+  Lemma P196 (N=1..9, t down to t0/100) & Theorem 200 (50 odd roots N = 1..19 + def series match): PASSED.
+  Lemma P197 (N=3..11, e=-3..5, confirming sharper O(t)) & Corollary 51 (a),(b) (end-to-end f_e): PASSED.
+
+==============================================================================
+[  13.6s] SECTION 2: v193 — Dawson formula & quantum modular values of Psi (P200, Thms 202-203, Cor 54)
+==============================================================================
+  Lemma P200 (exact integer power series below q^1000 + Rogers-Fine at 3 complex tuples to <1e-45): PASSED.
+  Theorem 202 (L_1..L_11; Dawson series at 6 tau max err 3.33e-36; PV integral at 2 tau max err 6.66e-41): PASSED.
+  Theorem 203 (220 primitive roots max err 2.93e-35; 6-term Lambda(y); direct theta limit): PASSED.
+  Corollary 54 (a)-(c) (G(N,1) N<=100; §3 table reproduced; finite sums EXTENDED to N = 2000, 2001 at 420 dps!): PASSED.
+
+==============================================================================
+[  46.3s] SECTION 3: v194 — Identity (VII) (Lemma P201 symbolic in Z[z^+-1][[Q]], Theorem 204 to r^3000!)
+==============================================================================
+  Lemma P201: PASSED SYMBOLICALLY in Z[z^+-1][[Q]] (17 powers of z, below Q^50) + 4 complex pairs (rel err 6.16e-56)!
+  Theorem 204 (Identity (VII): J + K = psi*(r^2;r^4)_inf*O): PASSED identically below r^3000!
+
+==============================================================================
+[  48.6s] SECTION 4: v205 — Lemma P226 (symbolic t^10!), Theorem 215 (k<=16), Corollary 68 (to k=5!)
+==============================================================================
+  Lemma P226 (5-term step symbolic; FULL symbolic in Z[z^+-1, beta][[Q]][[t]] to t^10, Q^40; Lebesgue symbolic in Z[a][[Q]] to Q^60): PASSED!
+  Theorem 215 (direct CT vs closed form 0<=k<=16, Q^40; (O) k,l<=10; special forms & rec k<=60, Q^200): PASSED!
+  Corollary 68 (EXTENDED to k = 1..5, ALL 115 identities (100 non-zero) for -1<=r<=k+2, both RHS forms, Q^24): PASSED!
+
+==============================================================================
+[  70.0s] SECTION 5: v206 — Q(sqrt 2) & Q(sqrt 3) companions (P227-P230, Thm 216 symbolic, Cor 69, M83)
+==============================================================================
+  Lemma P227 (1 <= l <= 20, T_0 = -sigma*/2, below Q^250): PASSED.
+  Lemma P228 & Theorem 216 (SYMBOLIC in Q[a][[Q]] to a^20, Q^80 + 6 specializations to Q^200): PASSED!
+  Lemma P229, Lemma P230 (-14<=j<=14, Q^180), Corollary 69 (W1, W2, LL, L, tails, Q^300): PASSED!
+  Observation M83 (symbolic q->1/Q n<=10; N3 = 1/2 N^- & M3 = 1/2 N^+ below Q^400): PASSED!
+
+==============================================================================
+[  73.1s] SECTION 6: v207 — Bailey pair of F_0 & proof of M83 (P231-P233, Thm 217, Cor 70)
+==============================================================================
+  Lemma P231 ((A)-(C) exact polynomials n <= 45, (D) n <= 46): PASSED!
+  Lemma P232 (V_n = alpha_n = closed form n <= 45; direct Bailey pair n <= 32, x^350): PASSED!
+  Lemma P233 ((i),(ii) to Q^400; (iii) on F_0 & adversarial synthetic pair to Q^260): PASSED!
+  Theorem 217 & Corollary 70 (both forms below Q^500; bijection exact on 10000 pairs a<=200): PASSED!
+
+==============================================================================
+[  85.0s] SECTION 7: v208 — Ideals of Q(sqrt 5) (P234-P236, Thm 218 & Cor 71 to x^1000, O_K |N|<=600)
+==============================================================================
+  Lemma P234 ((i),(ii) direct Bailey pair n <= 35 below x^400 + non-polynomial check at x=1): PASSED!
+  Lemma P235 ((i),(ii) on adversarial non-polynomial power-series Bailey pairs below x^350): PASSED!
+  Theorem 218 & Corollary 71 (below x^1000), Lemma P236 (all |N| <= 600), §4 T_3 (nonzero: 350/400 & 900/1000 vs G2 157/400 & 368/1000): PASSED!
+
+==============================================================================
+ALL ROUND 19 STRESS TEST CHECKS PASSED in 87.7 s.
+==============================================================================
