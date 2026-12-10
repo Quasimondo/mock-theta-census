@@ -1576,7 +1576,17 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - What failed: proof through the j-lattice alone (two conditions: size at −∞ and B₀ = Σ(−1)ⁱA_i from decay at +∞; no closed forms along the lattice); Heine on the inner sums (returns the same Lambert double sum).
 - Not searched in the literature: Theorem 216, the two sums of tails, N₃ as companion. Entry in `docs/novelty-markers.md` is "proposed".
 - Not yet checked by the second instance.
-- Next free numbers: addendum v207, Theorem 217, Lemma P231, Observation M84, Corollary 70.
+- (numbers of v207 used: Theorem 217, Lemmas P231 to P233, Corollary 70)
+
+**v207 (10 Dec 2026): Observation M83 of v206 proved. Script `psi_star/v207/sqrt3.py` (7 checks, < 1 s).**
+- Theorem 217 (proved): N₃(Q) = ΣQⁿ(Q²;Q²)_{n−1}/(−Q)_{2n} = Σ_{m≥1}(−1)^{m+1}Q^{m²} − Σ_{a≥1}Σ_{|b|≤a−2, b≡a(2)}(−1)^aQ^{(3a²−b²)/2} = ½[Σ_{|j|>3|n|} + ½Σ_{|j|=3|n|}](−1)^{n+j+1}Q^{j²−3n²}.
+- How: N₃ = Σ_{n≥1}(Q;p)_n(p;p)_{n−1}Qⁿβ_n with β_n = (x)_n/(x)_{2n} at x = p = Q²: Bailey's lemma, base Q², a = 1, ρ₁ = Q, ρ₂ → 1 (Lemma P233 (iii), written with the q-Gauss sum only): = Λ + ΣQⁿα_n/(1−Q^{2n}), Λ = Σ(−1)^{m+1}Q^m/(1−Q^m). The pair (Lemma P232; Andrews 1986 Lemma 12, the pair of the 7th order function ℱ₀): α_n = 2(−1)ⁿx^{n(n+1)/2} − (1−xⁿ)x^{2n−2}U_{n−1}. Then Λ + 2Σ(−1)ⁿQ^{n²+2n}/(1−Q^{2n}) = Σ(−1)^{m+1}Q^{m²} (divisor count) and the bijection (a,b) ↦ ((3a+b)/2, (a+b)/2) (multiplication by (1+√3)/2).
+- Lemma P231 (proved): U_n = Σ_{j=1}^n(−1)^{n−j}x^{C(n−j,2)}[n+j−1;2j−1](x)_{j−1}, W_n = Σ_{j=0}^n(−1)^{n−j}x^{C(n−j,2)}[n+j;2j](x)_j; (A) W_n + xⁿU_n + x^{2n−2}U_{n−1} = 0, (B) xⁿW_n + x^{2n}U_n + U_{n+1} = 2(−1)ⁿx^{n(n+1)/2}; each is Gaussian recurrences + one index shift (in (B) the boundary term is the right side). U_{2n} = −2x^{3n²−2n}Σ_{j<n}x^{−j²−j}, U_{2n+1} = x^{3n²+n}Σ_{|j|≤n}x^{−j²}.
+- Literature read through the page reader for this: Andrews 1986 (formulas partly garbled), Bringmann–Kane arXiv:0812.4397 (ar5iv, in four parts): their f₈ = Σ(q²;q²)_{n−1}qⁿ/(−q)_{2n−1} uses the pair of ℱ₁ (β_n = 1/(xⁿ)_n, α_n = (1−x^{2n})U_n) with the same case of Bailey's lemma; their Theorem 3.4 is the general pair of Andrews–Hickerson with β_n = 1/((bq)_n(cq)_n).
+- What failed: Bailey pairs relative to negative a in base Q (α not polynomial); Lovejoy's pair and its dual (N₃ is not a Bailey sum of it); the 2D relation (a−b)(R(a,b) − r₀) = R(a,bp) − R(ap,b) (true, not a route).
+- arXiv numbers confirmed by search: Bringmann–Kane 0812.4397; Lovejoy–Osburn "Real quadratic double sums" 1502.01109; Li–Ngo–Rhoades Part I 1311.3043; Krauel–Rolen–Woodbury 1512.04452; Bringmann–Nazaroglu 2205.02643; Garvan 1907.04803.
+- Not searched: whether Theorem 217 is in the literature. Not yet checked by the second instance.
+- Next free numbers: addendum v208, Theorem 218, Lemma P234, Observation M84, Corollary 71.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

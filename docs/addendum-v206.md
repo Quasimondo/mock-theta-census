@@ -45,7 +45,7 @@ and in ℚ(√3): M₃(q) = Σ_{n≥1} (q²; q²)_{n−1}(−1)ⁿq^{n²+n}/(−
        W₂(Q)·(−Q²; Q²)∞ = σ\*(Q)/2 − Σ_{i≥0} Q^{2i+1}·(−Q^{2i+2}; Q²)∞/(1 + Q^{2i+1}).
 
    They join series of ℚ(√2) with σ\* of ℚ(√6).
-6. **Observation M83 (verified below Q¹⁶⁰; §4).** In ℚ(√3) no rule is needed: read at q = 1/Q term by term, Lovejoy's series M₃ is −N₃(Q) with N₃(Q) = Σ_{n≥1} Qⁿ(Q²; Q²)_{n−1}/(−Q)_{2n}, a convergent series, and N₃ = ½𝒩⁻ for the form 3n² − j² (the cone |j| > 3|n| with weight ½ on its edge), while M₃ = ½𝒩⁺. Not proved.
+6. **Observation M83 (verified here below Q¹⁶⁰; proved in v207, Theorem 217 there; §4).** In ℚ(√3) no rule is needed: read at q = 1/Q term by term, Lovejoy's series M₃ is −N₃(Q) with N₃(Q) = Σ_{n≥1} Qⁿ(Q²; Q²)_{n−1}/(−Q)_{2n}, a convergent series, and N₃ = ½𝒩⁻ for the form 3n² − j² (the cone |j| > 3|n| with weight ½ on its edge), while M₃ = ½𝒩⁺. Proved in v207.
 
 ---
 
@@ -126,11 +126,11 @@ These are the two relations of the formal sums. Eliminating A: B_{j−1} = (1 + 
 
 At q = 1/Q: (q²; q²)_{n−1} = (−1)^{n−1}Q^{−n(n−1)}(Q²; Q²)_{n−1}, (−q)_{2n} = Q^{−n(2n+1)}(−Q)_{2n} and (−1)ⁿq^{n²+n} = (−1)ⁿQ^{−n²−n}. So the summand of M₃ becomes −Qⁿ(Q²; Q²)_{n−1}/(−Q)_{2n}: the series at 1/Q converges, as for σ.
 
-**Observation M83 (verified below Q¹⁶⁰).** With N₃(Q) = Σ_{n≥1} Qⁿ(Q²; Q²)_{n−1}/(−Q)_{2n} = Q − Q⁴ − Q⁶ + Q⁹ + 2Q¹³ − Q¹⁶ − …:
+**Observation M83 (verified here below Q¹⁶⁰; proved in v207, Theorem 217 there).** With N₃(Q) = Σ_{n≥1} Qⁿ(Q²; Q²)_{n−1}/(−Q)_{2n} = Q − Q⁴ − Q⁶ + Q⁹ + 2Q¹³ − Q¹⁶ − …:
 
     N₃(Q) = ½·[ Σ_{|j| > 3|n|} + ½·Σ_{|j| = 3|n|, n ≠ 0} ] (−1)^{n+j+1}·Q^{j²−3n²}        ((n, j) ∈ ℤ²).
 
-*What it says.* By Lovejoy's (2.16), M₃(q) = ½·[Σ_{|j| < |n|} + ½Σ_{|j| = |n|, n ≠ 0}] (−1)^{n+j+1}q^{3n²−j²} (the edge j = n carries −q^{2n²}). The two cones are those of Zwegers' function for the form 3n² − j², by the computation of Lemma P79 (i) of v99 with (p, p′) = (3, 1) (the positive cone |r₁| > |r₂|, the negative cone |3r₁| < |r₂|, weight ½ on the edges). So (M₃, M₃ at 1/q) = (½𝒩⁺, −½𝒩⁻), the pattern of σ and σ\*, and Σ_{n≥1} Qⁿ(Q²; Q²)_{n−1}/(−Q)_{2n} is a q-hypergeometric series for the other half of Lovejoy's form of ℚ(√3). Whether this companion is in the literature was not searched (Lovejoy's paper does not discuss q ↦ 1/q, in the reading of the page reader; Lovejoy and Osburn, *Real quadratic double sums*, have double sums for ℚ(√3)). A proof would need a Bailey pair or a Hecke-type argument for N₃; none was tried.
+*What it says.* By Lovejoy's (2.16), M₃(q) = ½·[Σ_{|j| < |n|} + ½Σ_{|j| = |n|, n ≠ 0}] (−1)^{n+j+1}q^{3n²−j²} (the edge j = n carries −q^{2n²}). The two cones are those of Zwegers' function for the form 3n² − j², by the computation of Lemma P79 (i) of v99 with (p, p′) = (3, 1) (the positive cone |r₁| > |r₂|, the negative cone |3r₁| < |r₂|, weight ½ on the edges). So (M₃, M₃ at 1/q) = (½𝒩⁺, −½𝒩⁻), the pattern of σ and σ\*, and Σ_{n≥1} Qⁿ(Q²; Q²)_{n−1}/(−Q)_{2n} is a q-hypergeometric series for the other half of Lovejoy's form of ℚ(√3). Whether this companion is in the literature was not searched (Lovejoy's paper does not discuss q ↦ 1/q, in the reading of the page reader; Lovejoy and Osburn, *Real quadratic double sums*, have double sums for ℚ(√3)). The proof is in v207: Bailey's lemma in base Q² with the Bailey pair of the seventh order mock theta function ℱ₀.
 
 ---
 
@@ -163,7 +163,7 @@ At q = 1/Q: (q²; q²)_{n−1} = (−1)^{n−1}Q^{−n(n−1)}(Q²; Q²)_{n−1}
 ## 6. Open
 
 1. The check by the second instance.
-2. A proof of Observation M83, and a search of the literature for N₃ and for Theorem 216 (both not searched).
+2. A proof of Observation M83 (done in v207), and a search of the literature for N₃ and for Theorem 216 (both not searched).
 3. The second parameter (Remark 3 of §1): a double sum whose single series is Σ Q^{n+1}(Q²; Q²)_n/((aQ; Q²)_{n+1}(bQ; Q²)_{n+1}).
 4. Families: Lovejoy's Bailey pairs (*Bailey pairs and indefinite quadratic forms*, Theorems 1.2 to 1.5) give multisums for other fields, as the pairs of Bringmann, Lovejoy and Rolen do for ℚ(√((2k+1)(2k+3))). Whether the rule with the lattice of §3 gives their negative halves was not looked at.
 5. The series f₅ to f₈ of Bringmann and Kane (ℚ(√2), ℚ(√3)), whose companions are known (Li, Ngo, Rhoades): not treated.

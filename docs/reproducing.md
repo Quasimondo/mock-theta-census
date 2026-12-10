@@ -216,6 +216,7 @@ cd ../v203 && python3 weights.py          # the weights of v202: closed form, th
 cd ../v204 && python3 maass2.py           # second family: cone sums and the Maass forms of the paper (a few seconds; numpy, scipy)
 cd ../v205 && python3 hom.py              # the homogeneous solutions of the second family in closed form (2 s; sympy, python-flint)
 cd ../v206 && python3 quad.py             # the companions of sigma in Q(sqrt 2), Q(sqrt 3) and the rule (4 s; python-flint)
+cd ../v207 && python3 sqrt3.py            # the companion in Q(sqrt 3): the Bailey pair of F_0 and the cone sum (under 1 s; python-flint)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

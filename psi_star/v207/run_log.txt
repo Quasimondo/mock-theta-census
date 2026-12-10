@@ -1,0 +1,10 @@
+ok   1  Lemma P231 (A) and (B), n <= 30
+ok   2  the closed forms of U_n (n <= 31) and V_n = W_n - x^(2n-1) W_(n-1) (n <= 30)
+ok   3  Lemma P232: alpha_n = V_n (the inversion), and sum_r alpha_r [2n; n-r] = (x)_n, i.e. the Bailey pair, n <= 30
+     alpha_1..4 = ['(-2)*x', 'x^4 + 2*x^3 + (-1)*x^2', '(-2)*x^8 + (-2)*x^6 + 2*x^5', 'x^14 + 2*x^13 + x^10 + (-2)*x^9']
+ok   4  Lemma P233 (i): sum_{n>=1} (Q;Q^2)_n Q^n/((Q^2;Q^2)_n (1 - Q^(2n))) = Lambda, below Q^200
+ok   5  Lemma P233 (ii): Lambda + 2 sum (-1)^n Q^(n^2+2n)/(1 - Q^(2n)) = sum_{m>=1} (-1)^(m+1) Q^(m^2), below Q^200
+ok   6  N_3(Q) = Lambda + sum_{n>=1} Q^n alpha_n(Q^2)/(1 - Q^(2n)), below Q^200 (13 values of n)
+ok   7  Theorem 217: N_3 = sum (-1)^(m+1) Q^(m^2) - sum_{a, b} (-1)^a Q^((3a^2-b^2)/2) = (1/2) N-, below Q^200
+time 0 s
+all checks passed: True
