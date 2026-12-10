@@ -1,0 +1,22 @@
+A. positive halves as exact power series
+  [pass] k = 1, all l: 2 F_2 = N+_(2k,be) and F_4 = -N+_(0,be) below q^120 (averages stable: True) 
+  [pass] k = 2, all l: 2 F_2 = N+_(2k,be) and F_4 = -N+_(0,be) below q^70 (averages stable: True) 
+  [pass] k = 3, all l: 2 F_2 = N+_(2k,be) and F_4 = -N+_(0,be) below q^40 (averages stable: True) 
+     k = 1: N-_(2,1) = [0, 0, -2, 0, -2, 0, -2, 0, 0, 0, 0, 0]  N-_(0,1) = [1, -1, -1, -2, -2, -1, 0, -1, -2, 0, 2, 0]
+B. weights and phases from the quoted definition
+  [pass] k = 1: c-perp = (1, -+1); rho = 1 on p'|X| > p|Y|, rho-perp = 1 on |X| < |Y|, no points on the edges; Q(r) = (p'X^2 - pY^2)/(4pp'); e(B(r,b)) = (-1)^(n+nu) e(B(a,b)) 
+  [pass] k = 2: c-perp = (1, -+1); rho = 1 on p'|X| > p|Y|, rho-perp = 1 on |X| < |Y|, no points on the edges; Q(r) = (p'X^2 - pY^2)/(4pp'); e(B(r,b)) = (-1)^(n+nu) e(B(a,b)) 
+  [pass] k = 3: c-perp = (1, -+1); rho = 1 on p'|X| > p|Y|, rho-perp = 1 on |X| < |Y|, no points on the edges; Q(r) = (p'X^2 - pY^2)/(4pp'); e(B(r,b)) = (-1)^(n+nu) e(B(a,b)) 
+  [pass] k = 4: c-perp = (1, -+1); rho = 1 on p'|X| > p|Y|, rho-perp = 1 on |X| < |Y|, no points on the edges; Q(r) = (p'X^2 - pY^2)/(4pp'); e(B(r,b)) = (-1)^(n+nu) e(B(a,b)) 
+C. Phi_{a,b}(-1/tau) against (S) with Phi on the right
+  [pass] first family (test of the program), k = 1, 2 components, two tau: largest difference 1.6e-15 (largest |Phi| 1.19) 
+  [pass] first family (test of the program), k = 2, 6 components, two tau: largest difference 7.5e-16 (largest |Phi| 1.61) 
+  [pass] second family, k = 1, 2 components, two tau: largest difference 8.3e-16 (largest |Phi| 0.96) 
+     (0,1): 8.3e-16  (2,1): 4.2e-16
+  [pass] second family, k = 2, 6 components, two tau: largest difference 1.3e-15 (largest |Phi| 1.37) 
+     (0,1): 1.2e-15  (0,3): 7.2e-16  (2,1): 1.3e-15  (2,3): 6.2e-16  (4,1): 4.0e-16  (4,3): 8.3e-16
+  [pass] second family, k = 3, 12 components, two tau: largest difference 2.9e-15 (largest |Phi| 1.66) 
+     (0,1): 2.9e-15  (0,3): 2.3e-16  (0,5): 1.4e-15  (2,1): 1.3e-15  (2,3): 9.3e-16  (2,5): 1.2e-15  (4,1): 9.0e-16  (4,3): 5.6e-16  (4,5): 5.0e-16  (6,1): 1.1e-15  (6,3): 4.1e-16  (6,5): 1.2e-15
+D. k = 1 and Cohen's form
+  [pass] u_(2,1)(-1/(32 tau)) = conj(u_(2,1)(tau)) at three tau: largest difference 4.6e-14 
+all checks passed: True

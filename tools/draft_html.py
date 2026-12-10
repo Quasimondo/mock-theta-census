@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the HTML page of a draft announcement from its markdown source.
 
-Usage: python3 tools/draft_html.py docs/draft-blr-negative-coefficients-v7.md
+Usage: python3 tools/draft_html.py docs/draft-blr-negative-coefficients-v8.md
 Writes the .html next to the .md.
 
 The source has LaTeX formulas: $...$ in the text and fenced blocks ```math for
@@ -51,11 +51,11 @@ META = {
         "author": "Mario Klingemann",
         "date": "2026-12-06",
     },
-    "draft-blr-negative-coefficients-v7": {
-        "description": "Research announcement (draft): two q-hypergeometric series for every component of the vector-valued Maass forms of Bringmann, Lovejoy and Rolen, the negative coefficients for k = 1 as q-hypergeometric double sums, and the negative coefficients of all components from the same series at 1/q, for every k. Proofs written by AI models, not yet verified by a mathematician.",
-        "keywords": "q-hypergeometric series, Maass forms, mock theta functions, quantum modular forms, Bringmann, Lovejoy, Rolen, Bailey pairs, indefinite theta series, Hecke-type double sums, q-Hermite polynomials, Virasoro minimal models, finitized characters, negative coefficients",
+    "draft-blr-negative-coefficients-v8": {
+        "description": "Research announcement (draft): two q-hypergeometric series for every component of the vector-valued Maass forms of Bringmann, Lovejoy and Rolen, the negative coefficients for k = 1 as q-hypergeometric double sums, and the negative coefficients of all components from the same series at 1/q, for every k; the same for their second family F_2, F_4, built on Ramanujan's functions sigma and sigma*. Proofs written by AI models, not yet verified by a mathematician.",
+        "keywords": "q-hypergeometric series, Maass forms, mock theta functions, quantum modular forms, Bringmann, Lovejoy, Rolen, Bailey pairs, indefinite theta series, Hecke-type double sums, q-Hermite polynomials, Virasoro minimal models, finitized characters, negative coefficients, Cohen's Maass form, sigma and sigma*, Andrews, Dyson, Hickerson",
         "author": "Mario Klingemann",
-        "date": "2026-12-06",
+        "date": "2026-12-10",
     },
 }
 CSS = """
