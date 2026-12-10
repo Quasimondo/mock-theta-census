@@ -50,4 +50,4 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
 
 ## Done
 
-S1, S2, S3, 9 Dec 2026: see the entries above. How requests are run, the marks in the lists and the rate limit: `psi_star/literature/requests.md`.
+S1, S2, S3, 9 Dec 2026: see the entries above. Triaged by the second instance on 10 Dec 2026: `psi_star/literature/triage-2026-12-10.md` (S1 led to withdrawing the mark of Corollary 62; S2 confirms its mark; S3 names two papers to read). How requests are run, the marks in the lists and the rate limit: `psi_star/literature/requests.md`.
