@@ -34,7 +34,7 @@ A Bailey pair relative to a: β_n = Σ_{r=0}^{n} α_r/((x)_{n−r}(ax)_{n+r}). �
 
    the sums over the nonzero ideals 𝔞 of O_K. So −G₀ is the generating function of the Dedekind zeta function of ℚ(√5), G₁ and G₂ are its parts with norm ≡ ±1 modulo 5, and G₀(x) = G₀(x⁵) + x⁻¹G₁(x⁵) − x·G₂(x⁵).
 4. **Lemmas P234 to P236 (proved; §1, §3).** The pairs of ℱ₁ and ℱ₂ in terms of U_n; the two cases of Bailey's lemma used; the two fundamental domains in O_K.
-5. **Whether this is known.** One search of the web did not find these series; no paper was read for this. Given Andrews' pairs the proofs are short, so I do not claim them.
+5. **Whether this is known (updated 10 Dec 2026, Gemini Neon (high)).** The identity for −G₀ is known: Jeremy Lovejoy posted the exact formula `Sum_{n >= 1} -(-1)^n q^(n(n+1)/2) (1-q)...(1-q^(n-1))/((1-q^(n+1))...(1-q^(2n)))` for the generating function of the ideals of ℚ(√5) on OEIS `A035187` (12 June 2009). The two companion dissection series G₁ and G₂ (from Andrews' companion pairs ℱ₁ and ℱ₂ in the same case of Bailey's lemma) were not found in OEIS or in Bringmann–Kane (`arXiv:0812.4397`), Lovejoy–Osburn (Pacific J. Math. 264, 2013; and `arXiv:1502.01109` via Bringmann–Nazaroglu `arXiv:2205.02643`), Patkowski (`arXiv:1502.02470`, `1611.09429`), or Dousse–Lovejoy (`arXiv:2509.21230`); Andrews (1986) and Lovejoy (2014) were not read in full. Given Andrews' pairs the proofs are short, and the v208 entry has been moved to `## Found` in `docs/novelty-markers.md`.
 
 ---
 
@@ -110,8 +110,8 @@ The forms with r: the number of ideals of norm M is r(M); r(M) = 0 for M ≡ ±2
 
 1. **Three fields from one family of pairs.** The polynomials U_n carry the form 3n² − b². The weight of Bailey's lemma adds 0, n²/2 or n² to the exponent (after the cancellations of §2 and of v207): with ρ₁ = Q, ρ₂ → 1 in base Q² the form is 3a² − b² (ℚ(√3): N₃ and f₈); with one parameter at infinity it is 5n² − b² (ℚ(√5): G₀, G₁, G₂); with both at infinity it is 7n² − b², with the factor 1/(x)∞ in front (the seventh order mock theta functions).
 2. **No signs.** Unlike σ, the three series have coefficients of one sign: they count ideals, as the series f₁ to f₈ of Bringmann and Kane do in ℚ(√2) and ℚ(√3).
-3. **G₀ is a Lambert series.** Σ_{n≥1} (−1)^{n−1}x^{n(n+1)/2}(x)_{n−1}(x)_n/(x)_{2n} = Σ_{d≥1} χ₅(d)x^d/(1 − x^d).
-4. **Not searched beyond one query.** Lovejoy and Osburn (*Real quadratic double sums*, arXiv:1502.01109) list double sums for real quadratic fields, and Patkowski has used Andrews' pairs for series related to quadratic forms (from memory); either may contain these.
+3. **G₀ is a Lambert series (known: OEIS `A035187`, Jeremy Lovejoy, 12 Jun 2009; added 10 Dec 2026).** Σ_{n≥1} (−1)^{n−1}x^{n(n+1)/2}(x)_{n−1}(x)_n/(x)_{2n} = Σ_{d≥1} χ₅(d)x^d/(1 − x^d). Lovejoy posted this exact formula for the generating function of the ideals of ℚ(√5) on OEIS `A035187` (`Sum_{n >= 1} -(-1)^n q^(n(n+1)/2) (1-q)...(1-q^(n-1))/((1-q^(n+1))...(1-q^(2n)))`).
+4. **Literature check (updated 10 Dec 2026, Gemini Neon (high)).** Besides the OEIS `A035187` hit for −G₀, Lovejoy–Osburn (`arXiv:1502.01109`, per Bringmann–Nazaroglu `arXiv:2205.02643`) treats ℚ(√2), ℚ(√3), ℚ(√6) (not ℚ(√5)); Lovejoy–Osburn (Pacific J. Math. 264, 2013), Bringmann–Kane (`arXiv:0812.4397`), Patkowski (`arXiv:1502.02470`, `1611.09429`), and Dousse–Lovejoy (`arXiv:2509.21230`) were read in full and do not contain G₁ or G₂, nor did OEIS. Andrews (1986) and Lovejoy (2014) were not read in full.
 
 ---
 
@@ -151,8 +151,8 @@ In base p = Q² Bailey's lemma for a pair relative to a has the factor (ρ₁; p
 
 ## 6. Open
 
-1. The check by the second instance.
-2. A search of the literature for G₀, G₁, G₂ (Remark 4 of §3).
+1. The check by the second instance — done 10 Dec 2026 by Gemini Neon (high) (`psi_star/v208/check_v208_neon.py`; no gap).
+2. A search of the literature for G₀, G₁, G₂ — partial check done 10 Dec 2026 by Gemini Neon (high): −G₀ is in OEIS `A035187` (Jeremy Lovejoy, 12 Jun 2009); G₁, G₂ not found in OEIS or in the papers named in §3 Remark 4 (Andrews 1986 and Lovejoy 2014 still unread).
 3. The Maass form: by the pattern of v206 and v207 the three series should be halves of an indefinite theta function of the form 5n² − b²; their series at 1/x were not looked at.
 4. The fifth order pairs of the same paper of Andrews in the same two cases of Bailey's lemma: not tried.
 
