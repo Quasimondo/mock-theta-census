@@ -1,0 +1,8 @@
+ok   1. Lemma P223: closed form = the recurrence of v202, r <= 14
+ok   1. the form in q (psi_r = psi~_r at Q = 1/q), r <= 12
+ok   2. Corollary 66, r <= 14
+ok   3. Lemma P224 (i): (star) for W and I (j, j' <= 4); T on the basis W_{J,0} gives T W_{j,j'} = I_{j,j'} for j + j' <= 6
+ok   3. Lemma P224 (ii): T(Z_q W_{j,j'}) = (1/x + qx) I_{j,j'}, j, j' <= 3
+ok   4. Corollary 65 (Observation M80): T psi_r = D_r, r <= 9
+ok   5. Observation M81: h_(kappa+2) = (Q^2 + Q^(kappa+2)) h_kappa for kappa <= 6, h from the definition, below Q^31; h0 = [2, 2, -2, 0, 0, -2]..., h1 = [0, 4, 0, 0, 0, -4]...
+ALL OK

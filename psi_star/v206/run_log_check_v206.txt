@@ -1,0 +1,12 @@
+ok   1. Lemma P227 (1 <= l <= 12), T_0 = -sigma*/2, and (1 - Q^{2l}) Phi_l = Phi_{l-1} - Q^l
+ok   2. Theorem 216: Phi(a) (sum over N; double sum) = R(a) = the sum-of-tails form, a = 0, 2, 1/3, -5/2, -7, -1, -Q, Q^3 - 2
+ok   2. Lemma P228 at the same eight a
+ok   3. Lemma P229: W2(Q) = -2R(-1) and L(Q) = R(-Q)
+ok   4. Omega(M + 1) = Q^{M+1}(Omega(M) + 2) for -12 <= M <= 19 (the oriented convention for M < 0)
+ok   4. Lemma P230 (I), (II) for -8 <= j <= 8, below Q^138
+ok   5. Corollary 69: A0 = -2 W2, B0 = 2 L, B1 = -2 W2 - 2 L, A1 = Q(2 + 2 W2 + 4 L)
+ok   5. the two sums of tails (item 5 of the summary)
+ok   6. LL(q) = L(-q), Lovejoy (2.11), and W1 = N+, W2 = N- for 2 r1^2 - r2^2 (Remark 2)
+ok   7. Observation M83: the summand of M3 at q = 1/Q (n <= 6, sympy); N3 = 1/2 N- with edge weight 1/2; M3 = 1/2 N+; Lovejoy (2.16)
+first coefficients of N3: [0, 1, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 2, 0, 0, -1]
+ALL OK

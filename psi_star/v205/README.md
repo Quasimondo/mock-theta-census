@@ -6,3 +6,5 @@ Script of `docs/addendum-v205.md` (Observation M81 of v203 proved: the homogeneo
 - `run_log.txt` — the complete output; ends with "all checks passed: True".
 
 Run: `python3 hom.py > run_log.txt`.
+
+- `check_v205.py` (Claude Opus, 10 Dec 2026): independent check; output in `run_log_check_v205.txt`.

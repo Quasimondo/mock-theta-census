@@ -2,7 +2,7 @@
 
 Session of 10 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v202.md`. Task: open item 3 of v202 (a proof of Observation M80, a closed form of ψ_r).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 10 Dec 2026, `psi_star/v203/check_v203.py`, own code (sympy; python-flint for the constant terms); nothing from `weights.py`; 60 seconds). The proofs of Lemma P223 (the recurrence of the coefficients and the identity of Gaussian binomials), Corollary 66, Lemma P224 (i), (ii) and Corollary 65 were read; no gap. Tested: **Lemma P223**, the closed form against my implementation of the recurrence of v202, r ≤ 14, and its form in q (r ≤ 12); **Corollary 66**, r ≤ 14; **Lemma P224** (i), (★) for W and for I (j, j′ ≤ 4) and 𝒯 defined on the basis W_{J,0} giving 𝒯W_{j,j′} = I_{j,j′} for j + j′ ≤ 6, (ii) 𝒯(𝒵_qW_{j,j′}) = (1/x + qx)·I_{j,j′} for j, j′ ≤ 3; **Corollary 65** (Observation M80 of v202) for r ≤ 9; **Observation M81** from the definition of h_κ (constant terms in s = Q^{1/2}), the recurrence for κ ≤ 6 below Q³¹, and h₀ = 2 + 2Q − 2Q² − 2Q⁵ − …, h₁ = 4Q − 4Q⁵ − … as printed (M81 is proved in v205; see the check there). No slips.
 
 Labels: **proved** (a complete argument is written here), **verified**.
 

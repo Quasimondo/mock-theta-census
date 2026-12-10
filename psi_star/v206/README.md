@@ -6,3 +6,5 @@ Script of `docs/addendum-v206.md` (the companions of σ in ℚ(√2) and ℚ(√
 - `run_log.txt` — the complete output; ends with "all checks passed: True".
 
 Run: `python3 quad.py > run_log.txt`.
+
+- `check_v206.py` (Claude Opus, 10 Dec 2026): independent check; output in `run_log_check_v206.txt`.

@@ -6,3 +6,5 @@ Script of `docs/addendum-v203.md` (the weights of v202: closed form, and the for
 - `run_log.txt` — the complete output; ends with "all checks passed: True".
 
 Run: `python3 weights.py > run_log.txt`.
+
+- `check_v203.py` (Claude Opus, 10 Dec 2026): independent check; output in `run_log_check_v203.txt`.

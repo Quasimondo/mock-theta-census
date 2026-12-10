@@ -2,7 +2,7 @@
 
 Session of 10 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v204.md`. Task: open item 2 of v203 (a proof of Observation M81, and what the row sums of the homogeneous solutions are).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 10 Dec 2026, `psi_star/v205/check_v205.py`, own code; the constant terms h_κ from their definition are those of my `check_v203.py`, and X_L, the numerators, C_{ℓ,ρ} and b_β of my `check_v198.py`; nothing from `hom.py`; 3 seconds). The proofs of Lemma P226 (the q-difference equation in β and the five-term identity), Lebesgue's identity, Theorem 215 and Corollary 68 were read; no gap. Tested: **Lemma P226**, all coefficients of t^N z^e for N ≤ 8 at ten rational β (so as a polynomial identity in β), below Q³⁷, with the left side through the q-binomial theorem; Lebesgue's identity for a = −Q^κ (κ ≤ 12) and a = 2, −3, 5, 1/7; (O) for κ, λ ≤ 6; **Theorem 215**, h_κ from the definition against the closed form for κ ≤ 8 below Q³¹, the special forms of h₀, h₁, h_{2m}, h_{2m+1} (m ≤ 10) and the recurrence (κ < 30); **Corollary 68** for k ≤ 3, every ℓ and r = −1, …, k + 2 (38 identities, 32 of them not 0 = 0), with h from the closed form, below about Q²⁰. No slips.
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **classical**, **from memory**.
 

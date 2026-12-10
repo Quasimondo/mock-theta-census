@@ -2,7 +2,7 @@
 
 Session of 10 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v205.md`. Task: open item 4 of v195 ("the other first-order cases": the companions of σ in ℚ(√2) and ℚ(√3)).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 10 Dec 2026, `psi_star/v206/check_v206.py`, own code (python-flint, exact rationals); nothing from `quad.py`; 50 seconds). The proofs of Lemmas P227, P228, Theorem 216, Lemma P229, Lemma P230 and Corollary 69 were read; no gap. Tested below Q¹⁵⁰ (Lemma P230 below Q¹³⁸): **Lemma P227** for 1 ≤ l ≤ 12 with T₀ = −σ\*/2, and the recurrence (1 − Q^{2l})Φ_l = Φ_{l−1} − Q^l of the proof; **Theorem 216**, both forms of Φ(a), R(a) and the sum-of-tails form, at a = 0, 2, 1/3, −5/2, −7, −1, −Q, Q³ − 2; **Lemma P228** at the same a; **Lemma P229**; the oriented Ω(M) for M < 0 through Ω(M + 1) = Q^{M+1}(Ω(M) + 2), then **Lemma P230** (I), (II) for −8 ≤ j ≤ 8; **Corollary 69** (A₀, B₀, B₁, A₁) and the two sums of tails of item 5; the identities used from the literature: LL(q) = L(−q), Lovejoy's (2.11) and (2.16), W₁ = 𝒩⁺ and W₂ = 𝒩⁻ for 2r₁² − r₂²; **Observation M83**: the summand of M₃ at q = 1/Q (n ≤ 6, symbolic), N₃ = ½𝒩⁻ with weight ½ on the edge, M₃ = ½𝒩⁺. No slips.
 
 Labels: **proved** (a complete argument is written here), **verified**, **literature** (read through a summarising page reader, not the PDF by eye: Lovejoy, *Overpartitions and real quadratic fields*, author's copy; Krauel, Rolen and Woodbury, arXiv:1512.04452v1, for the series of Corson, Favero, Liesinger and Zubairy and of Li, Ngo and Rhoades), **from memory**.
 

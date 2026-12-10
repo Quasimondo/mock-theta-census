@@ -370,7 +370,11 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      199: 'BLR for general k: the components',                     # the recurrence (R) of v198
                      200: 'BLR for general k: the components',                     # M78 of v196 for every k
                      201: 'The Maass forms of BLR, k = 1',                         # Theorem 103 of v96 by power series
-                     202: 'BLR for general k: the components'}                     # the middle rows of v198
+                     202: 'BLR for general k: the components',                     # the middle rows of v198
+                     203: 'BLR for general k: the components',
+                     204: 'BLR for general k: the components',                     # the second family as Maass forms
+                     205: 'BLR for general k: the components',
+                     206: 'The Maass forms of BLR, k = 1'}                         # the companions of sigma in Q(sqrt 2), Q(sqrt 3)
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

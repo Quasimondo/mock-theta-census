@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 78 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 79 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -131,6 +131,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | A Python dict literal `{1 + i: 1, 0: -1}` for the polynomial q^{1+i} − 1 has one key at i = −1 and silently keeps only the last value | build coefficient dicts by adding into a Counter |
 | The list of remote branches was stale (three already deleted) | `git fetch --prune` before talking about branches |
 | Dotted references "Theorem 5.1 of arXiv:…" became edges to our Theorem 5 | `DOTTED_PARTS` in `tools/results_graph.py`; check new dotted references there |
+| The weight ½ on the edges of Zwegers' cones decided by the sign of a floating-point difference: for cosets like (−1/16, −1/12) the edge |8r₁| = |6r₂| is hit exactly, the float difference is ±10⁻¹⁶ instead of 0, the weight became 1 or 0, and Observation M82 of v204 failed by 0.7 | v204 (10 Dec 2026) | compute every sign that decides a weight (cones, edges) in exact arithmetic (Fractions), and only the analytic factors in floats; a test that hits no edge (the first family) does not show the slip |
 | A helper named `pinf` ((a;q)∞) in a further check shadowed the `pinf` of `check_v34_36.py` (Π(1 + aq^k)), which Φ_b uses inside the exec'd N, M: every test failed, including the already checked Proposition T | v59 (9 Dec 2026) | after exec'ing an older script, give new helpers names that it does not use, and rerun one line that is known to pass |
 | A check note that does not name a result by its label leaves it "unchecked" in the results graph | name every result checked with its full label ("Lemma P162", "Observation M41") |
 | `tools/results_graph.py` dropped every reference to a result stated later in the same addendum as a forward mention, by order of first mention; when a summary names the theorems before their lemmas (v189, and about 60 theorems since v16) the lemmas used in a proof had no arrow, and a remark could give an arrow the wrong way | v189 | a reference before the first ∎ of a result is a dependency whatever the order; after the ∎, and in the summary, the order rule holds; compare the edges before and after any change to the generator |

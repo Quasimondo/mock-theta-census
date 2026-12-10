@@ -6,3 +6,5 @@ Script of `docs/addendum-v204.md` (the cone sums of the second family are the tw
 - `run_log.txt` — the complete output; ends with "all checks passed: True".
 
 Run: `python3 maass2.py > run_log.txt`.
+
+- `check_v204.py` (Claude Opus, 10 Dec 2026): independent check; output in `run_log_check_v204.txt`.

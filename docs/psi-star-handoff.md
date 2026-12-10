@@ -1542,7 +1542,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Observation M81 (verified κ ≤ 6): homogeneous solutions of (R₂) = Q^{κ/2}CT[ΘEH_κΣ_nQ^{n²/2}zⁿ]. Proof not written (should follow Lemma P212 of v199 with γ̂_n = Q^{n(n−1)/2}, γ̂_{n+1} = Qⁿγ̂_n, bilateral; m = 0 needs care).
 - Open: tilted F₄ (a = 1; the counterpart of Theorem 148 of v153, a long proof there: Lemmas P140 to P144); (q;q²)_n series.
 - Literature (Opus, 9/10 Dec): BLR §4 asks whether the negative coefficients have q-hypergeometric representations related by q ↦ 1/q; Corollary 62 of v200 is not new (ADH, Cohen); the second-family mark is confirmed.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v203.py`; no gap).
 - (numbers of v204 used: Lemma P225, Corollary 67, Observation M82; Theorem 215 is still free)
 
 **v204 (10 Dec 2026): the second family, the step from cone sums to the Maass forms of the paper. Script `psi_star/v204/maass2.py` (13 checks, a few seconds).**
@@ -1554,7 +1554,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - k = 1: u_{(2,1)}(τ) = ½φ₀(4τ) (Cohen's φ₀ from memory; given Corollary 62 of v200); u(−1/(32τ)) = conj u(τ) verified to 5·10⁻¹⁴.
 - Open: counterpart of Theorem 109 of v99 for the second family (needs the full vector, the Φ_{a′,a}); the group; whether the paper states it (ask Opus).
 - **Announcement v8** (`docs/draft-blr-negative-coefficients-v8.md`, .html, .pdf; replaces v7): new §5 "The second family" (Theorem D = Corollary 63 of v200; Theorem E = Theorem 214 of v202 with the weights ω_r = ψ_r of v203 written in q; lattice values defined there by V₀ = −½σ*(Q²), V₋₁ = −½Qσ(−Q), (1+Q^j)V_j = 1 + Q^{j−2}V_{j−2}); second proof of Theorem B (Theorem 213 of v201); the misprint in (1.4) named; old §5, §6 are now §6, §7. Build: `NODE_PATH=/opt/npm-tools/node_modules python3 tools/draft_html.py docs/draft-blr-negative-coefficients-v8.md`. PDF: Chrome headless `--print-to-pdf` of a copy of the page in which the KaTeX stylesheet link points to the local `katex/dist/katex.min.css` (the CDN is not reachable from the session; without the stylesheet the formulas print twice and garbled).
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v204.py`; no gap).
 - (numbers of v205 used: Theorem 215, Lemma P226, Corollary 68)
 
 **v205 (10 Dec 2026): Observation M81 of v203 proved, with a closed form. Script `psi_star/v205/hom.py` (10 checks, 2 s).**
@@ -1563,7 +1563,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Corollary 68 (proved, given P135, P136 of v151): Σ_ρC_{ℓ,ρ}𝔑_{r,ρ}[h] = Σ_{n∈ℤ}Q^{n²/2}(b_β(n+r−1) − b_β(n−r−1)), unary theta series (leading coefficient (2k+1)(k+1) in t). No factor −½ (v203's remark had one). Checked from the definitions k ≤ 4 (40 identities).
 - Meaning: (R₂) alone fixes row sums only up to such theta series; the size at large κ picks the cone sums.
 - Idea not used yet: Lemma P226 holds for every β, t; other products (βsz)∞(βs/z)∞/((sz)∞(s/z)∞) give other families with closed constant terms.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v205.py`; no gap).
 - (numbers of v206 used: Theorem 216, Lemmas P227 to P230, Corollary 69, Observation M83)
 
 **v206 (10 Dec 2026): the companions of σ in ℚ(√2), ℚ(√3) (open item 4 of v195). Script `psi_star/v206/quad.py` (9 checks, 4 s).**
@@ -1575,7 +1575,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - M83 (verified Q¹⁶⁰, not proved): M₃ at 1/Q termwise = −N₃, N₃ = ΣQⁿ(Q²;Q²)_{n−1}/(−Q)_{2n} = ½[Σ_{|j|>3|n|} + ½Σ_{|j|=3|n|}](−1)^{n+j+1}Q^{j²−3n²}. N₃ = Σ Q^{n+1}(Q²;Q²)_n/((aQ;Q²)_{n+1}(bQ;Q²)_{n+1}) at (a,b) = (−1,−Q): a two-parameter family of single series holds σ* (0,0), W₂, L (b = 0) and N₃.
 - What failed: proof through the j-lattice alone (two conditions: size at −∞ and B₀ = Σ(−1)ⁱA_i from decay at +∞; no closed forms along the lattice); Heine on the inner sums (returns the same Lambert double sum).
 - Not searched in the literature: Theorem 216, the two sums of tails, N₃ as companion. Entry in `docs/novelty-markers.md` is "proposed".
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v206.py`; no gap).
 - (numbers of v207 used: Theorem 217, Lemmas P231 to P233, Corollary 70)
 
 **v207 (10 Dec 2026): Observation M83 of v206 proved. Script `psi_star/v207/sqrt3.py` (7 checks, < 1 s).**

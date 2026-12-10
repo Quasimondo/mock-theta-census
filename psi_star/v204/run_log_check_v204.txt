@@ -1,0 +1,8 @@
+ok   A. 2F2 = N+_(2k,beta), F4 = -N+_(0,beta), k <= 3, every l, q = 0.23 and -0.31 (largest difference 8.54e-29)
+ok   B. Lemma P225 (i), (ii): the cones of rho_A, rho_A^perp, no edge points, Q(r) != 0, Q(r) in Q(a) + 2Z, e(B(r,b)) = (-1)^(n+nu) e(B(a,b)); k <= 6, all pairs, box |n|, |nu| <= 40
+ok   B. Lemma P225 (iii): gamma_M a = a*, gamma_M a* = a, gamma_M b = b*, gamma_M b* = b mod Z^2, B(a,(1,1)), B(a*,(1,1)) integers, a1 +- a2 not integers; k <= 8
+ok   C. Observation M82, k = 1, 2, every pair, two tau: Phi_(a,b)(-1/tau) = e(B(a,b))/sqrt(4pp') sum_a' Phi_(a',a)(tau) (largest difference 2.3e-15)
+ok   D. u_(2,1)(-1/(32 tau)) = conj u_(2,1)(tau) at three tau (Im tau 0.13 to 0.17, Im of the image 0.13 to 0.2): largest difference 3.0e-16
+E. Corollary 67: its table is Lemma P225 (ii) with Corollary 63 of v200 (rule(F2) = -1/2 N-_(2k,beta), rule(F4) = N-_(0,beta);
+   checked in check_v200.py) and Theorem 214 of v202 (2 rule(B2_r) = -N-_(2k+2-2r,beta) + 2 gamma~_{r-l}; checked in check_v202.py): read, consistent.
+ALL OK

@@ -1,0 +1,7 @@
+ok   1. Lemma P226, N <= 8, all powers of z, ten values of beta (a polynomial identity in beta of degree <= 8), below Q^37
+ok   2. Lebesgue: sum Q^{k(k+1)/2} (a)_k/(Q)_k = (aQ;Q^2)_inf (-Q)_inf, a = -Q^kappa (kappa <= 12), 2, -3, 5, 1/7
+ok   3. (O): CT[Theta H_kappa H_lambda] = 2 (Q)_kappa delta_{kappa lambda}, kappa, lambda <= 6
+ok   4. Theorem 215 for kappa <= 8: h from the definition = 2 (Q^2;Q^2) Q^kappa (-1;Q)_kappa (-Q^(kappa+1);Q^2), below Q^31
+ok   4. the special forms h0 = 2(-Q;-Q), h1 = 4Q(Q^4;Q^4), h_2m, h_2m+1 (m <= 10), and the recurrence (kappa < 30), from the closed form
+ok   5. Corollary 68: sum_rho C N_(r,rho)[h] = sum_n Q^(n^2/2)(b_beta(n+r-1) - b_beta(n-r-1)), k <= 3, all l, r = -1 ... k+2 (38 identities, 32 not 0 = 0), below about Q^20
+ALL OK
