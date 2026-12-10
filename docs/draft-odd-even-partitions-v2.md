@@ -158,7 +158,7 @@ Two exact identities (repository, addenda v48 and v49, Propositions K and K′) 
 
 where $J_0$, $J_2$ are two values of one state integral. They rest on a statement near $q=1$ and $q=-1$ (addendum v43, Proposition J) and on a factorisation theorem for these integrals (addendum v12). This is the known pattern for state integrals and Nahm sums (Garoufalidis–Kashaev; Garoufalidis–Zagier [GZ]).
 
-Not done: the asymptotic expansions of those integrals in sectors, and bounds on the rest of the circle. These are what a proof of the conjectures needs.
+Since 8–9 December 2026, a circle-method proof using an integral of Mordell's type (addenda v189, v190, v192) proves the leading parity term of Conjecture 1 and every fixed number of terms of $W(n)$ relative to the short-arc integral $M^*(n)$ at $q=1$ (with the coefficients of §2 for $j\le 20$), as well as the expansion of $c(n)$ and $-2p(n)$ in Conjecture 2 to every fixed order with no arc integral remaining. Still open: replacing $M^*(n)$ by the Bessel series $M(n)$ in Conjecture 1, the remainder $(-1)^nV_1(n)$ in Conjecture 2, equality of the coefficients for all $j$, and the other roots of unity in Conjecture 3.
 
 Numerically, at $q=1$ the complete expansion, including all exponentially small terms that we can test, is the exact formula with each integral replaced by one saddle. Its second term is the Galois conjugate of the first ($\sqrt5\to-\sqrt5$); it does not grow in the counts. At $q=-1$ the analogous identity holds, but there the observed dual factor is $\mathcal{O}(-p)$ on both exponentials, and we do not know why.
 

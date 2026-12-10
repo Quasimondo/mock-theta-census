@@ -357,7 +357,7 @@ function openBox(e){
   ${e.record ? `<div class="k" style="margin-top:6px">record</div><div class="muted">${esc(e.record)}</div>` : ''}
   ${e.marked ? `<div class="small" style="margin-top:6px">marked: ${esc(e.marked)}</div>` : ''}
   ${e.results.length > 1 ? `<div class="reflist" style="margin-top:6px">${e.results.map(x => refChip(x)).join('')}</div>` : ''}
-  <div class="small" style="margin-top:6px"><a href="${data.repo}/blob/main/docs/open-markers.md" target="_blank" rel="noopener">all open marks</a> · <a href="${data.repo}#open-questions" target="_blank" rel="noopener">README, Open questions</a></div></div>`;
+  <div class="small" style="margin-top:6px"><a href="${data.repo}/blob/main/docs/open-markers.md" target="_blank" rel="noopener">all open marks</a> · <a href="${data.repo}/blob/main/docs/open-questions.md" target="_blank" rel="noopener">docs/open-questions.md</a></div></div>`;
 }
 function leanBox(n){
   if (!n.lean) return '';
@@ -406,7 +406,7 @@ function overview(){
   <p class="small" style="margin-top:0">Results we think are important if true and did not find in the literature, marked by hand in <a href="${data.repo}/blob/main/docs/novelty-markers.md" target="_blank" rel="noopener">docs/novelty-markers.md</a>. Each mark records what was searched; searches can miss things. If you know a source for one of them, please tell us.</p>
   ${(data.novelty || []).filter(e => e.section === 'Marked').map(e => `<div class="claim" style="padding:7px 10px"><b>${e.status === 'not found' ? '★' : '☆'}</b> ${esc(e.title)}<div class="reflist" style="margin-top:4px">${e.results.map(x => refChip(x)).join('') || '<span class="small">no labelled result</span>'}</div></div>`).join('')}
   <h3>Open questions on the map</h3>
-  <p class="small" style="margin-top:0">Open questions and gaps that belong to a labelled result, marked by hand in <a href="${data.repo}/blob/main/docs/open-markers.md" target="_blank" rel="noopener">docs/open-markers.md</a>. The full list, with the questions that belong to no single result, is in the <a href="${data.repo}#open-questions" target="_blank" rel="noopener">README</a>.</p>
+  <p class="small" style="margin-top:0">Open questions and gaps that belong to a labelled result, marked by hand in <a href="${data.repo}/blob/main/docs/open-markers.md" target="_blank" rel="noopener">docs/open-markers.md</a>. The full list, with the questions that belong to no single result, is in <a href="${data.repo}/blob/main/docs/open-questions.md" target="_blank" rel="noopener">docs/open-questions.md</a>.</p>
   ${(data.openq || []).filter(e => e.section === 'Open').map(e => `<div class="oq${e.status === 'gap' ? ' gap' : ''}" style="padding:7px 10px"><b>?</b> ${esc(e.title)}<div class="reflist" style="margin-top:4px">${e.results.map(x => refChip(x)).join('') || '<span class="small">no labelled result</span>'}</div></div>`).join('')}
   <h3>Formalised in Lean</h3>
   <p class="small" style="margin-top:0">Results with a Lean 4 formalisation in <a href="${data.repo}/tree/main/lean" target="_blank" rel="noopener">lean/</a>${data.lean && data.lean.toolchain ? ' (' + esc(data.lean.toolchain) + ')' : ''}. The status is what Lean reports, read from <a href="${data.repo}/blob/main/lean/lean-status.json" target="_blank" rel="noopener">lean-status.json</a>; the formal statement can be narrower or broader than the addendum's, as the panel of each result says.</p>

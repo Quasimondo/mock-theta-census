@@ -46,7 +46,7 @@ META = {
         "date": "2026-12-06",
     },
     "draft-odd-even-partitions-v2": {
-        "description": "Research announcement (draft) of three conjectures: the number OE(n) of odd-even partitions of Andrews has, after Jang's main term, a parity term of size exp(sqrt(Cl2 n)) with Cl2 the volume of the regular ideal tetrahedron; the theta-weighted sums are led by it; a sum over all roots of unity with dual terms. Derived formally and tested against exact counts up to n = 40001. By AI models, not verified by a mathematician.",
+        "description": "Research announcement (draft) on the number OE(n) of odd-even partitions of Andrews: after Jang's main term, a parity term of size exp(sqrt(Cl2 n)) with Cl2 the volume of the regular ideal tetrahedron (proved to every fixed order relative to the short-arc integral at q = 1 in v189, v190); the theta-weighted sums c(n) are led by it (proved to every fixed order in v192); and a conjectured sum over all roots of unity with dual terms tested to n = 40001. By AI models, not verified by a mathematician.",
         "keywords": "odd-even partitions, partitions with alternating parity, partition asymptotics, Andrews, Jang, Nahm sums, asymptotics at roots of unity, circle method, Clausen function, ideal tetrahedron volume, state integrals, quantum dilogarithm, Ramanujan lost notebook",
         "author": "Mario Klingemann",
         "date": "2026-12-06",
