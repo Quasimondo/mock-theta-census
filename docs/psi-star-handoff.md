@@ -1585,7 +1585,8 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Literature read through the page reader for this: Andrews 1986 (formulas partly garbled), Bringmann–Kane arXiv:0812.4397 (ar5iv, in four parts): their f₈ = Σ(q²;q²)_{n−1}qⁿ/(−q)_{2n−1} uses the pair of ℱ₁ (β_n = 1/(xⁿ)_n, α_n = (1−x^{2n})U_n) with the same case of Bailey's lemma; their Theorem 3.4 is the general pair of Andrews–Hickerson with β_n = 1/((bq)_n(cq)_n).
 - What failed: Bailey pairs relative to negative a in base Q (α not polynomial); Lovejoy's pair and its dual (N₃ is not a Bailey sum of it); the 2D relation (a−b)(R(a,b) − r₀) = R(a,bp) − R(ap,b) (true, not a route).
 - arXiv numbers confirmed by search: Bringmann–Kane 0812.4397; Lovejoy–Osburn "Real quadratic double sums" 1502.01109; Li–Ngo–Rhoades Part I 1311.3043; Krauel–Rolen–Woodbury 1512.04452; Bringmann–Nazaroglu 2205.02643; Garvan 1907.04803.
-- Not searched: whether Theorem 217 is in the literature. Not yet checked by the second instance.
+- Not searched: whether Theorem 217 is in the literature.
+- Checked by the second instance (`check_v207.py`; no gap).
 - Next free numbers: addendum v208, Theorem 218, Lemma P234, Observation M84, Corollary 71.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
