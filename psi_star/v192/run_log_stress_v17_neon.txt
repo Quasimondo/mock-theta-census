@@ -1,0 +1,224 @@
+Round 17 Adversarial Stress Test — Gemini Neon (high), 10 Dec 2026
+Target: addenda v189, v190, v192 (odd-even partitions proof chain)
+
+==============================================================================
+SECTION 1: Certified Arb-ball audit of all printed constants & bounds (v189, v190, v192)
+==============================================================================
+--- v189 constants ---
+  [approx                              ] V = Cl_2(pi/3)                            : exact=1.0149416064, printed=1.0149416064 (diff=+9.654e-12) 
+  [approx                              ] sqrt(V)                                   : exact=1.0074431033, printed=1.00744 (diff=+3.103e-06) 
+  [approx                              ] C0 = (V/(6 pi^2))^(1/4)                   : exact=0.3618241205, printed=0.3618241205 (diff=+5.347e-12) 
+  [approx                              ] pi^2/48                                   : exact=0.2056167584, printed=0.2056 (diff=+1.676e-05) 
+  [approx                              ] V/4                                       : exact=0.2537354016, printed=0.2537 (diff=+3.540e-05) 
+  [approx                              ] lambda * sqrt(V/4) [angle coeff]          : exact=1.9509051807, printed=1.95 (diff=+9.052e-04) 
+  [OK (safe upper)                     ] P187(b): 0.15*(1+log(pi/0.3)) < V/2       : exact=0.5023054035, printed=0.5074708032048268 (diff=+5.165e-03) 
+  [OK (safe lower)                     ] P187(b): pi/3 + 0.15 >= 1.197             : exact=1.1971975512, printed=1.197 (diff=+1.976e-04) 
+  [OK (safe lower)                     ] P187(b): (3/8)*(1.197)^2 >= 0.537         : exact=0.5373033750, printed=0.537 (diff=+3.034e-04) 
+  [OK (safe upper)                     ] P187(b): discriminant < 0                 : exact=-0.0793668592, printed=0 (diff=+7.937e-02) 
+  [OK (safe lower)                     ] P187(c): r/2 >= 0.309                     : exact=0.3090169944, printed=0.309 (diff=+1.699e-05) 
+  [OK (safe upper)                     ] P187(c): phi^3/12 <= 0.354                : exact=0.3530056648, printed=0.354 (diff=+9.943e-04) 
+  [OK (safe upper)                     ] P187(c): 3L/2 <= 0.722                    : exact=0.7218177376, printed=0.722 (diff=+1.823e-04) 
+  [OK (safe upper)                     ] P187(c): f_c1(1) <= -0.288?               : exact=-0.2880465875, printed=-0.288 (diff=+4.659e-05) (exact -0.28815...)
+  [WRONG-WAY ROUNDING (val > printed!) ] P187(c): f_c1(1.45) <= -0.244?            : exact=-0.2438013943, printed=-0.244 (diff=-1.986e-04) (exact -0.24395...)
+  [OK (safe upper)                     ] P187(c): f_c1(1.45) <= -0.24              : exact=-0.2438013943, printed=-0.24 (diff=+3.801e-03) 
+  [OK (safe upper)                     ] P187(c): f_c2(1.45) <= -0.276?            : exact=-0.2761146443, printed=-0.276 (diff=+1.146e-04) (exact -0.27646...)
+  [OK (safe upper)                     ] P187(c): f_c2(3) <= -9/4 = -2.25          : exact=-2.9489076814, printed=-2.25 (diff=+6.989e-01) 
+  [OK (safe upper)                     ] P187(d) [1,1.2]: pi^2/24 <= 0.41124       : exact=0.4112335167, printed=0.41124 (diff=+6.483e-06) 
+  [OK (safe upper)                     ] P187(d) [1,1.2]: pi/12 <= 0.26180         : exact=0.2617993878, printed=0.26180 (diff=+6.122e-07) 
+  [OK (safe upper)                     ] P187(d) [1,1.2]: exp(-pi/2.4) <= 0.27010  : exact=0.2700908381, printed=0.27010 (diff=+9.162e-06) 
+  [OK (safe upper)                     ] P187(d) [1,1.2]: sum <= 0.4820            : exact=0.4819521800, printed=0.4820 (diff=+4.782e-05) 
+  [OK (safe upper)                     ] P187(d) [1.2,2]: pi^2/(12*2.44) <= 0.3371 : exact=0.3370766530, printed=0.3371 (diff=+2.335e-05) 
+  [OK (safe upper)                     ] P187(d) [1.2,2]: pi/6 <= 0.5236           : exact=0.5235987756, printed=0.5236 (diff=+1.224e-06) 
+  [OK (safe upper)                     ] P187(d) [1.2,2]: 1.2/2.44 <= 0.4919       : exact=0.4918032787, printed=0.4919 (diff=+9.672e-05) 
+  [OK (safe upper)                     ] P187(d) [1.2,2]: exp(-pi/4) <= 0.4560     : exact=0.4559381278, printed=0.4560 (diff=+6.187e-05) 
+  [OK (safe upper)                     ] P187(d) [1.2,2]: sum <= 0.455             : exact=0.4545468310, printed=0.455 (diff=+4.532e-04) 
+  [OK (safe upper)                     ] P187(d) [2,lam]: pi^2/60 <= 0.1645        : exact=0.1644934067, printed=0.1645 (diff=+6.593e-06) 
+  [OK (safe upper)                     ] P187(d) [2,lam]: exp(-pi/(2*lam)) <= 0.6666: exact=0.6665914979, printed=0.6666 (diff=+8.502e-06) 
+  [OK (safe upper)                     ] P187(d) [2,lam]: sum <= 0.305             : exact=0.3041127040, printed=0.305 (diff=+8.873e-04) 
+  [OK (safe upper)                     ] P187(d): lam*V/2 < 2                      : exact=1.9654259695, printed=2 (diff=+3.457e-02) 
+  [OK (safe upper)                     ] Thm 195: rest exp <= 0.912                : exact=0.9119168287, printed=0.912 (diff=+8.317e-05) 
+  [OK (safe lower)                     ] Thm 195: sigma<=0 gap >= 0.25             : exact=0.2518607758, printed=0.25 (diff=+1.861e-03) 
+  [OK (safe lower)                     ] Thm 195: rest gap >= 0.095                : exact=0.0954431033, printed=0.095 (diff=+4.431e-04) 
+  [OK (safe upper)                     ] Thm 196: ray at t1 < 1                    : exact=0.9951820869, printed=1 (diff=+4.818e-03) 
+  [WRONG-WAY ROUNDING (val > printed!) ] Thm 196 line 197: nt1+0.483/t1 <= 1.3900? : exact=1.3900440900, printed=1.3900 (diff=-4.409e-05) FINDING: printed 1.3900, exact 1.390044!
+  [OK (safe upper)                     ] Thm 196 line 201: nt1+0.483/t1 <= 1.391   : exact=1.3900440900, printed=1.391 (diff=+9.559e-04) (downstream line 201 is safe)
+  [OK (safe lower)                     ] Thm 196: pi/sqrt(5) - sqrt(V) >= 0.39     : exact=0.3975198429, printed=0.39 (diff=+7.520e-03) 
+--- v190 constants ---
+  [OK (safe lower)                     ] P194(b): 1 - 4/lam^3 >= 0.5               : exact=0.9311469627, printed=0.5 (diff=+4.311e-01) 
+  [OK (safe upper)                     ] P194(b): E(t)/sqrt(Vn) <= 0.7421          : exact=0.7420614591, printed=0.7421 (diff=+3.854e-05) 
+  [OK (safe upper)                     ] P194(c): (3pi/(4sqrt5)) <= 1.0538         : exact=1.0537222097, printed=1.0538 (diff=+7.779e-05) 
+  [OK (safe upper)                     ] Thm 197: 0.912/sqrt(V) <= 0.9053          : exact=0.9052620411, printed=0.9053 (diff=+3.796e-05) 
+--- v192 constants ---
+  [OK (safe lower)                     ] Thm 201: pi^2/20 > 0.482                  : exact=0.4934802201, printed=0.482 (diff=+1.148e-02) 
+  [OK (safe lower)                     ] Thm 201: pi^2/64 >= 0.154                 : exact=0.1542125688, printed=0.154 (diff=+2.126e-04) 
+  [WRONG-WAY ROUNDING (val > printed!) ] Thm 201 line 74: nt*t = V/4 <= 0.2537?    : exact=0.2537354016, printed=0.2537 (diff=-3.540e-05) FINDING: printed 0.2537, exact 0.2537354!
+  [OK (safe upper)                     ] Thm 201 line 74: (V/4+0.151) <= 0.405     : exact=0.4047354016, printed=0.405 (diff=+2.646e-04) (unrounded sum IS < 0.405)
+  [WRONG-WAY ROUNDING (val > printed!) ] Thm 201 line 74: 0.405/t in sqrt(Vn) <= 0.798?: exact=0.7980754704, printed=0.798 (diff=-7.547e-05) FINDING: 0.405*2/V = 0.798075 > 0.798!
+  [OK (safe upper)                     ] Thm 201 line 74: (V/4+0.151)*2/V <= 0.798 : exact=0.7975540643, printed=0.798 (diff=+4.459e-04) (true unrounded bound 0.79755 IS < 0.798)
+  [OK (safe upper)                     ] P199(b): 0.742061 <= 0.7422               : exact=0.7420614591, printed=0.7422 (diff=+1.385e-04) 
+
+==============================================================================
+SECTION 2: Lemma P184 (extreme angles) & Lemma P185 (implicit constants near z = 1)
+==============================================================================
+--- Lemma P184: direct quadrature vs q-series at extreme angles ---
+  c=1, sigma=0                          : |ser|=1.823453e+04, rel_err=4.358e-27 (32 panels)
+  c=i, sigma=+lambda (edge of S)        : |ser|=1.293930e+01, rel_err=1.664e-23 (83 panels)
+  c=i, sigma=-lambda (edge of S)        : |ser|=8.995668e-02, rel_err=1.360e-20 (83 panels)
+  c=e^{1.234i}, sigma=5 (outside S!)    : |ser|=7.584155e+00, rel_err=3.576e-24 (108 panels)
+  c=i, t=0.02, sigma=+lambda            : |ser|=5.053654e+02, rel_err=3.452e-17 (54 panels)
+
+--- Lemma P185(b): worst-case constants near z = 1 and sigma = +/-lambda ---
+  Max |R(z, tau)| on |z| = e^(-t/2): 0.812279 at (t, sig, ang)=(0.002, 3.873, 0.001)
+  Max |R(z, tau)|*|1-z|/|tau| on |z|=1: 0.445111 at (t, sig, ang)=(0.002, 3.873, 0.005)
+  Sup |1/(1 - e^(-w)) - 1/w| on Re w >= 0, |Im w| <= pi: 0.967034 (approaches 1 as Re w -> +inf)
+
+==============================================================================
+SECTION 3: Lemma P186 — Majorant S(t, beta) & |O(q)| at arc boundaries and rational peaks
+==============================================================================
+  SUMMARY t=0.05  (N= 4): max (S-main)/(t^-0.5 log(1/t)) = +0.19342, max t*log|O|=0.11035 at arc edge theta = pi - lam*t (bound pi^2/48=0.20562)
+  t=0.01 arc edge theta = lam*t          : k= 1, t*S=0.21852 (main=0.20562), excess_coeff=+0.0280, t*log|O|=0.03028
+  t=0.01 arc edge theta = pi - lam*t     : k= 1, t*S=0.21852 (main=0.20562), excess_coeff=+0.0280, t*log|O|=0.12015
+  t=0.01 q = i (k=2 peak)                : k= 2, t*S=0.22956 (main=0.20562), excess_coeff=+0.0520, t*log|O|=0.00071
+  t=0.01 q = i + 1/(2N) (Dirichlet edge) : k= 2, t*S=0.06995 (main=0.20562), excess_coeff=-0.2946, t*log|O|=0.02509
+  t=0.01 3rd root e(1/3)                 : k= 3, t*S=0.12150 (main=0.09139), excess_coeff=+0.0654, t*log|O|=0.05768
+  t=0.01 6th root e(1/6)                 : k= 3, t*S=0.12150 (main=0.09139), excess_coeff=+0.0654, t*log|O|=-0.00089
+  t=0.01 5th root e(1/5)                 : k= 5, t*S=0.06979 (main=0.03290), excess_coeff=+0.0801, t*log|O|=0.02069
+  t=0.01 8th root e(1/8)                 : k= 4, t*S=0.08602 (main=0.05140), excess_coeff=+0.0752, t*log|O|=-0.00287
+  t=0.01 irrational pi/phi               : k= 8, t*S=0.05107 (main=0.01285), excess_coeff=+0.0830, t*log|O|=0.00748
+  SUMMARY t=0.01  (N=10): max (S-main)/(t^-0.5 log(1/t)) = +0.08298, max t*log|O|=0.12015 at arc edge theta = pi - lam*t (bound pi^2/48=0.20562)
+  SUMMARY t=0.002 (N=22): max (S-main)/(t^-0.5 log(1/t)) = +0.04592
+
+==============================================================================
+SECTION 4: Lemma P187 — Global optimization of (a), (b), (c), (d) & v192 sub-intervals
+==============================================================================
+  (a) max [Re Phi_i(u) + 3/8(u+pi/6)^2] on [-20,20] = 3.553e-15 (outside [-pi/2,3pi/2]: -1.196e-02)
+  (b) max (Re Phi_i - s Im Phi_i)/(1+s^2) = 0.00832741 at (u=-1.8400, s=3.8730) vs bound V/8 = 0.12686770
+  (c) |v|<=1: max (F-A0)/v^2 = -0.564241 at v=-1.0000 (bound <= -0.14)
+  (c) 1<=|v|<=3: max (F-A0)  = -0.564241 at v=-1.0000 (bound <= -0.24)
+  (c) |v|>=3: max (F-A0)/v^2 = -0.402957 at v=-4.3920 (bound <= -0.25)
+  (d) s in [1, 1.2] (v189 & v192)  : max = 0.45692748 at (u=-0.1634, s=1.0000) vs proof bound 0.482
+  (d) s in [1.2, 2] (v189 & v192)  : max = 0.39496572 at (u=-0.2073, s=1.2000) vs proof bound 0.455
+  (d) s in [2, lam] (v189 & v192)  : max = 0.24393613 at (u=-0.3519, s=2.0000) vs proof bound 0.305
+  (d) |u|>=2pi: max (Re Phi_1 + lam|Im Phi_1|)/u^2 = -0.454257 (bound <= -0.25)
+
+==============================================================================
+SECTION 6: Exact arithmetic for Recipe (R) (v190) vs v45 formal saddle expansion to j = 25
+==============================================================================
+  Computed BOTH Recipe (R) and v45 formal expansion to j = 25 in 5.23 s.
+  EXACT MATCH a_j == alpha_j and b_j == beta_j for ALL 0 <= j <= 25 (extends v190's j<=20 by 5 orders)!
+  PARITY PATTERN a_j in Q*(sqrt 5)^j and b_j in Q*(sqrt -3)^j verified for ALL 0 <= j <= 25!
+  First 5 values:
+    j=0: a_j = 1,  b_j = 1
+    j=1: a_j = (-1/40)*sqrt(5),  b_j = (-17/216)*sqrt(-3)
+    j=2: a_j = 69/3200,  b_j = -4321/31104
+    j=3: a_j = (-1669/384000)*sqrt(5),  b_j = (16874869/100776960)*sqrt(-3)
+    j=4: a_j = 155187/20480000,  b_j = 25218124997/29023764480
+  Large-order ratios j = 21..25 (expected: a_{j+1}/(j a_j) -> -5/(2 pi^2) = -0.253303, b_{j+1}/(j b_j) -> -i/V = -0.985278 i):
+    j=20: a_(j+1)/(j a_j) = -0.2534297,  b_(j+1)/(j b_j) = -0.9856043i  (vs -0.2533030, -0.9852784i)
+    j=21: a_(j+1)/(j a_j) = -0.2534185,  b_(j+1)/(j b_j) = -0.9855746i  (vs -0.2533030, -0.9852784i)
+    j=22: a_(j+1)/(j a_j) = -0.2534087,  b_(j+1)/(j b_j) = -0.9855488i  (vs -0.2533030, -0.9852784i)
+    j=23: a_(j+1)/(j a_j) = -0.2534001,  b_(j+1)/(j b_j) = -0.9855262i  (vs -0.2533030, -0.9852784i)
+    j=24: a_(j+1)/(j a_j) = -0.2533925,  b_(j+1)/(j b_j) = -0.9855064i  (vs -0.2533030, -0.9852784i)
+
+==============================================================================
+SECTION 5: Lemmas P189, P191, P192 & Corollaries 49, 50 at exact sector edges
+==============================================================================
+--- Lemma P191: |R_K| * delta_0^(2K-1) / |tau|^(2K-1) at sector edges & near z = 1 ---
+  K=1: max |R_K| * delta_0^1 / |tau|^1 = 4.179188e-01 at (t, sig, |1-z|)=(0.004, 3.873, 0.05)
+  K=2: max |R_K| * delta_0^3 / |tau|^3 = 2.500744e+00 at (t, sig, |1-z|)=(0.004, 3.873, 0.05)
+  K=3: max |R_K| * delta_0^5 / |tau|^5 = 7.061497e+01 at (t, sig, |1-z|)=(0.002, 3.873, 0.05)
+  K=4: max |R_K| * delta_0^7 / |tau|^7 = 2.757966e+03 at (t, sig, |1-z|)=(0.002, 3.873, 0.05)
+  Non-perturbative term at sigma=lambda, t=0.02, z=e^(i pi/3): |R_2 - term2| = 3.4347e-05, e^(-(pi^2/3)Re(1/tau)) = 3.4284e-05
+
+--- Lemma P189(b) & (d) at exact boundaries ---
+  P189(b) g_i at t=0.005, sigma=-3.8730: t*log|g_i| = -0.122493 (bound <= V/8 = +0.126868)
+  P189(b) g_i at t=0.005, sigma=-2.0000: t*log|g_i| = -0.141877 (bound <= V/8 = +0.126868)
+  P189(b) g_i at t=0.005, sigma=-1.0000: t*log|g_i| = -0.016665 (bound <= V/8 = +0.126868)
+  P189(b) g_i at t=0.005, sigma=-0.1000: t*log|g_i| = +0.121563 (bound <= V/8 = +0.126868)
+  P189(b) g_i at t=0.005, sigma=+0.0000: t*log|g_i| = +0.126648 (bound <= V/8 = +0.126868)
+  P189(d) g_1 at t=0.005, sigma=+1.0000: t*log|g_1| = +0.246460 (v192 bound <= 0.482, v189 <= 0.483)
+  P189(d) g_1 at t=0.005, sigma=+1.2000: t*log|g_1| = +0.201966 (v192 bound <= 0.482, v189 <= 0.483)
+  P189(d) g_1 at t=0.005, sigma=+2.0000: t*log|g_1| = +0.098416 (v192 bound <= 0.482, v189 <= 0.483)
+  P189(d) g_1 at t=0.005, sigma=+3.0000: t*log|g_1| = +0.049068 (v192 bound <= 0.305, v189 <= 0.483)
+  P189(d) g_1 at t=0.005, sigma=+3.8730: t*log|g_1| = +0.030562 (v192 bound <= 0.305, v189 <= 0.483)
+
+--- Lemma P192(a) & (b) to J = 10 at exact sector edges (t = 0.002, 100 dps) ---
+  g_i at exact edge sigma = +sqrt(15), t = 0.002 (|tau|=0.00800):
+    J= 1: rem/(b_J tau^J) = +1.008015-0.002106i  (|q-1|/|tau| = 1.04)
+    J= 2: rem/(b_J tau^J) = +1.016531-0.004378i  (|q-1|/|tau| = 2.14)
+    J= 4: rem/(b_J tau^J) = +1.031890-0.008591i  (|q-1|/|tau| = 4.13)
+    J= 6: rem/(b_J tau^J) = +1.048370-0.013259i  (|q-1|/|tau| = 6.27)
+    J= 8: rem/(b_J tau^J) = +1.065377-0.018241i  (|q-1|/|tau| = 8.48)
+    J=10: rem/(b_J tau^J) = +1.082919-0.023557i  (|q-1|/|tau| = 10.78)
+  g_1 at exact edge sigma = +1, t = 0.002 (|tau|=0.00283):
+    J= 1: rem/(a_J tau^J) = +0.999229-0.000770i  (|q-1|/|tau| = 0.39)
+    J= 2: rem/(a_J tau^J) = +0.999099-0.000899i  (|q-1|/|tau| = 0.45)
+    J= 4: rem/(a_J tau^J) = +0.997977-0.002013i  (|q-1|/|tau| = 1.01)
+    J= 6: rem/(a_J tau^J) = +0.996950-0.003029i  (|q-1|/|tau| = 1.52)
+    J= 8: rem/(a_J tau^J) = +0.995937-0.004026i  (|q-1|/|tau| = 2.02)
+    J=10: rem/(a_J tau^J) = +0.994925-0.005019i  (|q-1|/|tau| = 2.52)
+
+--- Corollary 50 on the radius (sigma = 0, t = 0.002, 180 dps) to J = 15 ---
+    J= 1: |alt err|/scale_J = 0.04974,  |pos err|/scale_J = 0.99923
+    J= 5: |alt err|/scale_J = 0.04188,  |pos err|/scale_J = 0.99746
+    J=10: |alt err|/scale_J = 0.99925,  |pos err|/scale_J = 0.99495
+    J=15: |alt err|/scale_J = 0.02222,  |pos err|/scale_J = 0.99246
+
+==============================================================================
+SECTION 7: Lemma P194 (v190), Lemma P198 & Lemma P199 (v192)
+==============================================================================
+--- Lemma P198: Jacobi identity & bounds at y = Re(1/tau) = 1 (exact boundary!) ---
+  y=1, sig= 0.00: jac_err3=0.00e+00, jac_err4=0.00e+00, |vartheta|/e^(-pi^2)=2.000000 (<=3), |th4|/scale=2.000000 (<=3)
+  y=1, sig= 1.00: jac_err3=1.26e-66, jac_err4=1.66e-66, |vartheta|/e^(-pi^2)=2.000000 (<=3), |th4|/scale=2.000000 (<=3)
+  y=1, sig= 3.87: jac_err3=6.18e-61, jac_err4=3.65e-60, |vartheta|/e^(-pi^2)=2.000000 (<=3), |th4|/scale=2.000000 (<=3)
+
+--- Lemma P194(b) & P199(b): segment integral vs B_j and B^{1/2}_j (n = 400, j = 0, 2, 5, 10) ---
+  j= 0: |seg-B_j|/e^sqrt(Vn) = 2.306e-06, |seg-B^(1/2)_j|/e^sqrt(Vn) = 7.259e-06 (exp bound ~ 5.537e-03)
+  j= 2: |seg-B_j|/e^sqrt(Vn) = 2.332e-08, |seg-B^(1/2)_j|/e^sqrt(Vn) = 7.362e-08 (exp bound ~ 5.537e-03)
+  j= 5: |seg-B_j|/e^sqrt(Vn) = 2.349e-11, |seg-B^(1/2)_j|/e^sqrt(Vn) = 7.421e-11 (exp bound ~ 5.537e-03)
+  j=10: |seg-B_j|/e^sqrt(Vn) = 2.349e-16, |seg-B^(1/2)_j|/e^sqrt(Vn) = 7.434e-16 (exp bound ~ 5.537e-03)
+
+==============================================================================
+SECTION 8: Theorems 195-198, 201 & Corollaries 52-53 — exact integers to 10001 & near-zero attacks
+==============================================================================
+  Computed exact OE(n), c(n), V1(n), P(n) for ALL 0 <= n <= 10001 in 1.13 s.
+  Combinatorial count of odd-even partitions matches OE(n) for all 1 <= n <= 30.
+  Ramanujan's identity (L1) c(n) = (-1)^n V1(n) - 2 p(n) verified EXACTLY for ALL 0 <= n <= 10001!
+
+--- (L2) check on V1(n) for 400 <= n <= 10001 ---
+  max log|V1(n)|/sqrt(n) over 400..10001 = 0.458335 (sqrt(V)/2 = 0.503722, v192's 0.52 bound holds!)
+
+--- Adversarial near-zero n values ---
+  Near n=2500 for W(n): n = 2528 has |cos(sqrt(Vn) + 3pi/8)| = 4.72773e-03
+  Near n=10000 for c(n): n = 9496 has |cos(sqrt(Vn) + pi/4)|  = 2.03748e-03
+
+--- Theorems 195, 196, 197, 198: independent quadrature M*(n), W*(n) incl. adversarial n=2528 ---
+  n= 400: |OE-M*-(-1)^n W*|=1.726e+02 (bound e^(0.912 sqrt n)=8.347e+07), r_W*sqrt(n)=+0.0145, r_M*sqrt(n)=-0.3062
+         v190 Rem1 check (J=3): |W*-W_3|/amp=7.620e-05 (endpoint floor ~e^(-0.258 sqrt(Vn))=5.525e-03) vs |OE-M*-(-1)^n W_3|/amp=4.147e-07; Thm198 (M*-M_3)/M_term3=0.96311
+  [Quadrature convergence at n=2500: |dM*|=2.57e-21, |dW*|=3.41e-21]
+  n=2500: |OE-M*-(-1)^n W*|=1.295e+12 (bound e^(0.912 sqrt n)=6.365e+19), r_W*sqrt(n)=-0.1480, r_M*sqrt(n)=-0.3061
+         v190 Rem1 check (J=3): |W*-W_3|/amp=5.858e-07 (endpoint floor ~e^(-0.258 sqrt(Vn))=2.269e-06) vs |OE-M*-(-1)^n W_3|/amp=4.175e-07; Thm198 (M*-M_3)/M_term3=0.98986
+  n=2528: |OE-M*-(-1)^n W*|=2.106e+12 (bound e^(0.912 sqrt n)=8.211e+19), r_W*sqrt(n)=-0.1203, r_M*sqrt(n)=-0.3061
+         v190 Rem1 check (J=3): |W*-W_3|/amp=7.888e-07 (endpoint floor ~e^(-0.258 sqrt(Vn))=2.110e-06) vs |OE-M*-(-1)^n W_3|/amp=5.806e-07; Thm198 (M*-M_3)/M_term3=0.98991
+
+--- Theorem 201 & Corollary 53 at n = 10000, 10001 and adversarial near-zero n = 9496 ---
+  n=10000 (cos=+5.414e-01): (c/((-1)^n amp) - cos)*sqrt(n) = +0.094927
+    c(n)   rem/scale_J: J=1:+0.9775, J=2:+0.8396, J=5:-0.9188, J=10:+0.7527, J=15:+1.4359, J=20:+77121.2079
+    -2p(n) rem/scale_J: J=1:+0.9775, J=2:+0.8396, J=5:-0.9188, J=10:+0.7527, J=15:-0.4014, J=20:+0.1478
+    After J=20: (c - C_20)/((-1)^n V1) = 1.00000192,  (-2p - C_20)/amp = +2.393e-28
+  n=10001 (cos=+5.371e-01): (c/((-1)^n amp) - cos)*sqrt(n) = +0.094822
+    c(n)   rem/scale_J: J=1:-0.9764, J=2:-0.8423, J=5:+0.9175, J=10:-0.7541, J=15:-0.3184, J=20:-30312.5827
+    -2p(n) rem/scale_J: J=1:-0.9764, J=2:-0.8423, J=5:+0.9175, J=10:-0.7541, J=15:+0.4036, J=20:-0.1487
+    After J=20: (c - C_20)/((-1)^n V1) = 1.00000491,  (-2p - C_20)/amp = -2.405e-28
+  n= 9496 (cos=-2.037e-03): (c/((-1)^n amp) - cos)*sqrt(n) = -0.068827
+    c(n)   rem/scale_J: J=1:-0.7088, J=2:-0.9955, J=5:+0.6378, J=10:-0.7740, J=15:+7.1880, J=20:+244163.8970
+    -2p(n) rem/scale_J: J=1:-0.7088, J=2:-0.9955, J=5:+0.6378, J=10:-0.7741, J=15:+0.5682, J=20:-0.3055
+    After J=20: (c - C_20)/((-1)^n V1) = 0.99999875,  (-2p - C_20)/amp = -8.294e-28
+
+--- Corollary 52: growth rate & sign changes of (-1)^n c(n) up to n = 10001 ---
+  max log|c(n)|/sqrt(n) on [9000, 10001] = 0.958272 (with 3^(1/4)sqrt(n): 1.007451 vs sqrt(V)=1.007443)
+  sign changes of (-1)^n c(n) on [2000, 10000] = 17 (predicted sqrt(V)(100-sqrt(2000))/pi = 17.73)
+
+==============================================================================
+ALL STRESS TEST CHECKS PASSED in 422.3 s.
+==============================================================================

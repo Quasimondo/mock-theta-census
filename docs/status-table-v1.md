@@ -264,13 +264,13 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 192 | v186 | proved | a single sum; proved; §1 |  |  | — |
 | Theorem 193 | v187 | proved, given | the roots of odd order; proved, given Theorem 156 of v165; §2 | Theorem 156 (v165) |  | — |
 | Theorem 194 | v187 | proved, given | the roots of even order; proved, given Theorem 184 of v179; §3 | Theorem 184 (v179) |  | — |
-| Theorem 195 | v189 | proved | the parity term; proved; §6 |  |  | — |
-| Theorem 196 | v189 | proved | the arc at q = 1; proved; §7 |  |  | — |
-| Theorem 197 | v190 | proved, given | the parity term to every order; proved, given Theorem 195 of v189; §4 | Theorem 195 (v189) |  | — |
-| Theorem 198 | v190 | proved, given | the arc at q = 1 to every order; proved, given Lemmas P186 and P189 of v189; §4 | Lemma P186 (v189), Lemma P189 (v189) |  | — |
+| Theorem 195 | v189 | proved | the parity term; proved; §6 |  | a note at the top of v189 | — |
+| Theorem 196 | v189 | proved | the arc at q = 1; proved; §7 |  | a note at the top of v189 | — |
+| Theorem 197 | v190 | proved, given | the parity term to every order; proved, given Theorem 195 of v189; §4 | Theorem 195 (v189) | a note at the top of v190 | — |
+| Theorem 198 | v190 | proved, given | the arc at q = 1 to every order; proved, given Lemmas P186 and P189 of v189; §4 | Lemma P186 (v189), Lemma P189 (v189) | a note at the top of v190 | — |
 | Theorem 199 | v191 | proved, given | Ψ at the roots of even order; proved, given Lemma P174 of v180 and Lemma P181 of v185; §1 | Lemma P174 (v180), Lemma P181 (v185) |  | — |
 | Theorem 200 | v191 | proved, given | Ψ at the roots of odd order; proved, given Lemma P183 of v187; §2 | Lemma P183 (v187) |  | — |
-| Theorem 201 | v192 | proved, given | the coefficients of θ₄·𝒪; proved, given Lemmas P186, P187, P189 of v189 and Lemma P192 of v190; §2 | Lemma P186 (v189), Lemma P187 (v189), Lemma P189 (v189), Lemma P192 (v190) |  | — |
+| Theorem 201 | v192 | proved, given | the coefficients of θ₄·𝒪; proved, given Lemmas P186, P187, P189 of v189 and Lemma P192 of v190; §2 | Lemma P186 (v189), Lemma P187 (v189), Lemma P189 (v189), Lemma P192 (v190) | a note at the top of v192 | — |
 | Theorem 202 | v193 | proved, given | Ψ through Dawson's function; proved, given Lemma P200; §2 | Lemma P200 (v193) |  | — |
 | Theorem 203 | v193 | proved, given | the values at the roots of unity; proved, given Theorem 202; §3 | Theorem 202 (v193) |  | — |
 | Theorem 204 | v194 | proved | identity (VII); proved; §1 |  |  | — |
@@ -2185,34 +2185,34 @@ Check: check note, `psi_star/v188/check_v188.py`. In the consolidated documents:
 
 ### v189. addendum v189 (a proof of the parity term of the odd-even partitions: OE(n) is the integral over a short arc at q = 1 plus (−1)ⁿ·C₀·n^{−3/4}·e^{√(Vn)}·cos(√(Vn) + 3π/8), V = Cl₂(π/3), with an error bound; the tool is an integral of Mordell's type for 𝒪 in which the rest of the circle is bounded by a plain majorant)
 
-Check: check note, `psi_star/v189/check_v189.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v189/check_v189.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 195 | proved | the parity term; proved; §6 |  |  | — |
-| Theorem 196 | proved | the arc at q = 1; proved; §7 |  |  | — |
-| Lemma P184 | proved | proved |  |  | — |
+| Theorem 195 | proved | the parity term; proved; §6 |  | a note at the top of v189 | — |
+| Theorem 196 | proved | the arc at q = 1; proved; §7 |  | a note at the top of v189 | — |
+| Lemma P184 | proved | proved |  | a note at the top of v189 | — |
 | Lemma P185 | proved | proved |  |  | — |
-| Lemma P186 | proved | proved |  |  | — |
-| Lemma P187 | proved | proved |  |  | — |
+| Lemma P186 | proved | proved |  | a note at the top of v189 | — |
+| Lemma P187 | proved | proved |  | a note at the top of v189 | — |
 | Lemma P188 | classical / literature | classical; proof included |  |  | — |
-| Lemma P189 | proved | proved |  |  | — |
-| Corollary 49 | proved | the alternating sum; proved; §5 |  |  | — |
+| Lemma P189 | proved | proved |  | a note at the top of v189 | — |
+| Corollary 49 | proved | the alternating sum; proved; §5 |  | a note at the top of v189 | — |
 
 ### v190. addendum v190 (the parity term of the odd-even partitions to every order: OE(n) is the arc integral at q = 1 plus (−1)ⁿ times the sum of the first J Bessel terms of the series W of the note, with an error of the size of the next term, for every J; the same for the arc integral and the series M; the coefficients come from one recipe and are those of v45 for j ≤ 20, exactly)
 
-Check: check note, `psi_star/v190/check_v190.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v190/check_v190.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 197 | proved, given | the parity term to every order; proved, given Theorem 195 of v189; §4 | Theorem 195 (v189) |  | — |
-| Theorem 198 | proved, given | the arc at q = 1 to every order; proved, given Lemmas P186 and P189 of v189; §4 | Lemma P186 (v189), Lemma P189 (v189) |  | — |
-| Lemma P190 | classical / literature | classical; proof included |  |  | — |
+| Theorem 197 | proved, given | the parity term to every order; proved, given Theorem 195 of v189; §4 | Theorem 195 (v189) | a note at the top of v190 | — |
+| Theorem 198 | proved, given | the arc at q = 1 to every order; proved, given Lemmas P186 and P189 of v189; §4 | Lemma P186 (v189), Lemma P189 (v189) | a note at the top of v190 | — |
+| Lemma P190 | classical / literature | classical; proof included |  | a note at the top of v190 | — |
 | Lemma P191 | proved, given | proved, given Lemma P185 of v189 | Lemma P185 (v189) |  | — |
-| Lemma P192 | proved, given | the functions in the sector; proved, given Lemmas P184 and P187 of v189; §3 | Lemma P184 (v189), Lemma P187 (v189) |  | — |
+| Lemma P192 | proved, given | the functions in the sector; proved, given Lemmas P184 and P187 of v189; §3 | Lemma P184 (v189), Lemma P187 (v189) | a note at the top of v190 | — |
 | Lemma P193 | proved | the coefficients; proved; §3 |  |  | — |
-| Lemma P194 | proved | the Bessel terms; proved |  |  | — |
-| Corollary 50 | proved | the two sums on the radius to every order; proved; §3 |  |  | — |
+| Lemma P194 | proved | the Bessel terms; proved |  | a note at the top of v190 | — |
+| Corollary 50 | proved | the two sums on the radius to every order; proved; §3 |  | a note at the top of v190 | — |
 
 ### v191. addendum v191 (the radial limits of the false theta function Ψ and of the divisor series V_e at the roots of unity, proved: at a root of even order the series of Ψ ends and the limit is 2·Σ_{i<M} (−1)^i(−ζ; ζ)_i, with an expansion in powers of t; at a root of odd order the series converges at the root, uniformly on the radius, to (2/3)·Σ_{i<N} (−1)^i(−ζ; ζ)_i; and V_e tends to V_e°)
 
@@ -2229,15 +2229,15 @@ Check: check note, `psi_star/v191/check_v191.py`. In the consolidated documents:
 
 ### v192. addendum v192 (the tetrahedron volume as the growth rate of an integer sequence, proved: the coefficients c(n) = Σ_j (−1)^j·OE(n − j²) of θ₄(q)·𝒪(q) are (−1)ⁿ·3^{−1/4}·n^{−1/2}·e^{√(Vn)}·[cos(√(Vn) + π/4) + O(n^{−1/2})], V = Cl₂(π/3), with an expansion to every order and no integral left in the statement; this is the first half of Conjecture 2 of the note, and the second half, on the coefficients of Ramanujan's P(q), follows from it with two results of the literature)
 
-Check: check note, `psi_star/v192/check_v192.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v192/check_v192.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 201 | proved, given | the coefficients of θ₄·𝒪; proved, given Lemmas P186, P187, P189 of v189 and Lemma P192 of v190; §2 | Lemma P186 (v189), Lemma P187 (v189), Lemma P189 (v189), Lemma P192 (v190) |  | — |
-| Lemma P198 | classical / literature | classical |  |  | — |
-| Lemma P199 | proved | proved |  |  | — |
+| Theorem 201 | proved, given | the coefficients of θ₄·𝒪; proved, given Lemmas P186, P187, P189 of v189 and Lemma P192 of v190; §2 | Lemma P186 (v189), Lemma P187 (v189), Lemma P189 (v189), Lemma P192 (v190) | a note at the top of v192 | — |
+| Lemma P198 | classical / literature | classical |  | a note at the top of v192 | — |
+| Lemma P199 | proved | proved |  | a note at the top of v192 | — |
 | Corollary 52 | proved | proved; §3 |  |  | — |
-| Corollary 53 | proved, given | the coefficients of P; proved, given Ramanujan's identity θ₄·𝒪 = v₁(−q) − 2P and the theorem of Folsom, Males, Rolen and Storzer on V₁(n), both literature; §3 |  |  | — |
+| Corollary 53 | proved, given | the coefficients of P; proved, given Ramanujan's identity θ₄·𝒪 = v₁(−q) − 2P and the theorem of Folsom, Males, Rolen and Storzer on V₁(n), both literature; §3 |  | a note at the top of v192 | — |
 
 ### v193. addendum v193 (the false theta function Ψ as a sum of values of Dawson's function, and its values at the roots of unity in closed form: at e(−h/N) the value is (N/h)^{1/2} times a sum of length 6h plus an analytic function Λ(N/h) = 2/3 + (5πi/54)(h/N) − …; this proves the constants −(1/3)e^{iπ/4} and −e^{iπ/4} of v186 and v187 and the quotient 3 between even and odd N)
 
