@@ -274,16 +274,16 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 202 | v193 | proved, given | Ψ through Dawson's function; proved, given Lemma P200; §2 | Lemma P200 (v193) |  | — |
 | Theorem 203 | v193 | proved, given | the values at the roots of unity; proved, given Theorem 202; §3 | Theorem 202 (v193) |  | — |
 | Theorem 204 | v194 | proved | identity (VII); proved; §1 |  |  | — |
-| Theorem 205 | v195 | proved | Observation M12 of v101; proved; §1 to §3 |  |  | — |
-| Theorem 206 | v196 | proved | proved; §2 |  |  | — |
-| Theorem 207 | v197 | proved | proved; §1 |  |  | — |
-| Theorem 208 | v198 | proved, given | proved, given Observation M79, Corollary 21 of v144 and Lemmas P135, P136 of v151; §4 | Observation M79 (v198), Lemma P135 (v151), Lemma P136 (v151) |  | — |
-| Theorem 209 | v199 | proved | proved; §2 |  |  | — |
-| Theorem 210 | v200 | proved | proved; §2 |  |  | — |
-| Theorem 211 | v200 | proved | proved; §3 |  |  | — |
-| Theorem 212 | v201 | proved | proved; §3 |  |  | — |
-| Theorem 213 | v201 | proved | proved; §4 |  |  | — |
-| Theorem 214 | v202 | proved, given | proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151; §3 | Lemma P135 (v151), Lemma P136 (v151) |  | — |
+| Theorem 205 | v195 | proved | Observation M12 of v101; proved; §1 to §3 |  | a note at the top of v195 | — |
+| Theorem 206 | v196 | proved | proved; §2 |  | a note at the top of v196 | — |
+| Theorem 207 | v197 | proved | proved; §1 |  | a note at the top of v197 | — |
+| Theorem 208 | v198 | proved, given | proved, given Observation M79, Corollary 21 of v144 and Lemmas P135, P136 of v151; §4 | Observation M79 (v198), Lemma P135 (v151), Lemma P136 (v151) | a note at the top of v198 | — |
+| Theorem 209 | v199 | proved | proved; §2 |  | a note at the top of v199 | — |
+| Theorem 210 | v200 | proved | proved; §2 |  | a note at the top of v200 | — |
+| Theorem 211 | v200 | proved | proved; §3 |  | a note at the top of v200 | — |
+| Theorem 212 | v201 | proved | proved; §3 |  | a note at the top of v201 | — |
+| Theorem 213 | v201 | proved | proved; §4 |  | a note at the top of v201 | — |
+| Theorem 214 | v202 | proved, given | proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151; §3 | Lemma P135 (v151), Lemma P136 (v151) | a note at the top of v202 | — |
 | Theorem 215 | v205 | proved | proved; it uses the orthogonality relation (O), which is Lemma P135 (ii) of v151 |  |  | — |
 | Theorem 216 | v206 | proved | proved; §1 |  |  | — |
 | Theorem 217 | v207 | proved | proved; Observation M83 of v206; §4 |  |  | — |
@@ -2261,125 +2261,125 @@ Check: check note, `psi_star/v194/check_v194.py`. In the consolidated documents:
 
 ### v195. addendum v195 (Observation M12 of v101 proved: σ\*(q) = −2·(q; q)∞·Σ_{c,d≥1} q^{c(2d−1)}/(q; q)_{c+d−1}; the proof is a recurrence on the lattice, a limit along it, and Euler's two series; the double sum of the rule is the sum of tails of Li, Ngo and Rhoades together with its correction term; for the double sums of k = 1 the same method gives the three-term relation and one linear relation, not Theorem 103)
 
-Check: check note, `psi_star/v195/check_v195.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v195/check_v195.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 205 | proved | Observation M12 of v101; proved; §1 to §3 |  |  | — |
-| Lemma P202 | proved | proved |  |  | — |
-| Lemma P203 | proved | proved |  |  | — |
-| Lemma P204 | proved | proved |  |  | — |
-| Lemma P205 | proved | proved; §3 |  |  | — |
-| Lemma P206 | proved | proved; §3 |  |  | — |
-| Lemma P207 | proved | proved; §5 |  |  | — |
-| Corollary 55 | proved | §4: (a) literature**; **proved** here.; (b) proved**.; (c) proved**. [labels of the parts, from the statement] |  |  | — |
-| Corollary 56 | proved | proved; §5 |  |  | — |
+| Theorem 205 | proved | Observation M12 of v101; proved; §1 to §3 |  | a note at the top of v195 | — |
+| Lemma P202 | proved | proved |  | a note at the top of v195 | — |
+| Lemma P203 | proved | proved |  | a note at the top of v195 | — |
+| Lemma P204 | proved | proved |  | a note at the top of v195 | — |
+| Lemma P205 | proved | proved; §3 |  | a note at the top of v195 | — |
+| Lemma P206 | proved | proved; §3 |  | a note at the top of v195 | — |
+| Lemma P207 | proved | proved; §5 |  | a note at the top of v195 | — |
+| Corollary 55 | proved | §4: (a) literature**; **proved** here.; (b) proved**.; (c) proved**. [labels of the parts, from the statement] |  | a note at the top of v195 | — |
+| Corollary 56 | proved | proved; §5 |  | a note at the top of v195 | — |
 
 ### v196. addendum v196 (the window sums of the rule are q-hypergeometric series: one lemma and a variable x; a second proof of Observation M12 in five lines; σ and the unimodal series Σ qⁿ⁺¹(q)ₙ² as double sums; a single-index series for the double sum of k = 1; the rule of v101 for the second family F₂(k, ℓ), F₄(k, ℓ) of Bringmann, Lovejoy and Rolen gives the negative cone sums for k ≤ 4, with lattice values explicit in σ\*(Q²) and σ(−Q))
 
-Check: check note, `psi_star/v196/check_v196.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v196/check_v196.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 206 | proved | proved; §2 |  |  | — |
-| Lemma P208 | proved | proved; §1 |  |  | — |
-| Lemma P209 | proved | proved; §3 |  |  | — |
-| Observation M78 | proved, given | verified here for k ≤ 4; proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151, for every k in v200, Corollary 63 there; §4 | Lemma P135 (v151), Lemma P136 (v151) |  | — |
-| Corollary 57 | proved, given | §3: (a) proved; (b) proved**; in the literature; (c) proved, given Theorem 103 of v96 [labels of the parts, from the statement] | Theorem 103 (v96) |  | — |
+| Theorem 206 | proved | proved; §2 |  | a note at the top of v196 | — |
+| Lemma P208 | proved | proved; §1 |  | a note at the top of v196 | — |
+| Lemma P209 | proved | proved; §3 |  | a note at the top of v196 | — |
+| Observation M78 | proved, given | verified here for k ≤ 4; proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151, for every k in v200, Corollary 63 there; §4 | Lemma P135 (v151), Lemma P136 (v151) | a note at the top of v196 | — |
+| Corollary 57 | proved, given | §3: (a) proved; (b) proved**; in the literature; (c) proved, given Theorem 103 of v96 [labels of the parts, from the statement] | Theorem 103 (v96) | a note at the top of v196 | — |
 
 ### v197. addendum v197 (the lattice values of k = 1 at j ≥ 0 are series with Rogers–Szegő polynomials; given Theorem 103, P₁ = −½·Σ Q^{n+1}(Q)_n·G_n and P₃ = ½ − ½·Σ Q^{n+1}(Q)_n·G_{n+1} with the Galois numbers G_n = Σ_k [n; k]; what Lemma P208 does not do for k ≥ 2)
 
-Check: check note, `psi_star/v197/check_v197.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v197/check_v197.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 207 | proved | proved; §1 |  |  | — |
-| Corollary 58 | proved, given | §1: (a) proved; (b) proved, given Theorem 103 of v96; (c) proved, given Theorem 103 and Corollary 27 of v151 [labels of the parts, from the statement] | Theorem 103 (v96) |  | — |
+| Theorem 207 | proved | proved; §1 |  | a note at the top of v197 | — |
+| Corollary 58 | proved, given | §1: (a) proved; (b) proved, given Theorem 103 of v96; (c) proved, given Theorem 103 and Corollary 27 of v151 [labels of the parts, from the statement] | Theorem 103 (v96) | a note at the top of v197 | — |
 
 ### v198. addendum v198 (towards a proof of Observation M78 for every k: the lattice values of the second family are an Euler transform of those of the first; they have the constant-term form of Theorem 144 with one series changed (verified); the folding lemma for the cone sums of (2k + 2, 2k + 1); given the constant-term form, the rule for F₂(k, ℓ), F₄(k, ℓ) gives the negative cone sums for every k)
 
-Check: check note, `psi_star/v198/check_v198.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v198/check_v198.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 208 | proved, given | proved, given Observation M79, Corollary 21 of v144 and Lemmas P135, P136 of v151; §4 | Observation M79 (v198), Lemma P135 (v151), Lemma P136 (v151) |  | — |
-| Lemma P210 | proved | proved; §1 |  |  | — |
-| Lemma P211 | proved | the folding; proved; §3 |  |  | — |
-| Observation M79 | proved | verified here for κ ≤ 14 below Q⁷⁵, and by a numerical inversion for κ < 94 below Q⁴⁵; proved in v200, Theorem 211 there; §2 |  |  | — |
-| Corollary 59 | proved | proved; §2 |  |  | — |
+| Theorem 208 | proved, given | proved, given Observation M79, Corollary 21 of v144 and Lemmas P135, P136 of v151; §4 | Observation M79 (v198), Lemma P135 (v151), Lemma P136 (v151) | a note at the top of v198 | — |
+| Lemma P210 | proved | proved; §1 |  | a note at the top of v198 | — |
+| Lemma P211 | proved | the folding; proved; §3 |  | a note at the top of v198 | — |
+| Observation M79 | proved | verified here for κ ≤ 14 below Q⁷⁵, and by a numerical inversion for κ < 94 below Q⁴⁵; proved in v200, Theorem 211 there; §2 |  | a note at the top of v198 | — |
+| Corollary 59 | proved | proved; §2 |  | a note at the top of v198 | — |
 
 ### v199. addendum v199 (the recurrence of the constant terms of v198 is proved; Observation M79 of v198 and Observation M78 of v196 for every k now follow from the case k = 1 of M78, two Hecke-type identities for σ and σ\*)
 
-Check: check note, `psi_star/v199/check_v199.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v199/check_v199.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 209 | proved | proved; §2 |  |  | — |
-| Lemma P212 | proved | proved; §1 |  |  | — |
-| Lemma P213 | proved | proved; §2 |  |  | — |
-| Corollary 60 | proved, given | proved, given Lemmas P135, P136 of v151; §3 | Lemma P135 (v151), Lemma P136 (v151) |  | — |
+| Theorem 209 | proved | proved; §2 |  | a note at the top of v199 | — |
+| Lemma P212 | proved | proved; §1 |  | a note at the top of v199 | — |
+| Lemma P213 | proved | proved; §2 |  | a note at the top of v199 | — |
+| Corollary 60 | proved, given | proved, given Lemmas P135, P136 of v151; §3 | Lemma P135 (v151), Lemma P136 (v151) | a note at the top of v199 | — |
 | Corollary 61 | proved | proved; §3 |  |  | — |
 
 ### v200. addendum v200 (the rule for the second family of Bringmann, Lovejoy and Rolen is proved for every k: the constant terms of v198 at large κ fix the two starting values; Observation M79 of v198 and Observation M78 of v196 are theorems; two Hecke-type formulas for σ(−Q) and σ\*(Q²) with the form 4Y² − 3X²)
 
-Check: check note, `psi_star/v200/check_v200.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v200/check_v200.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 210 | proved | proved; §2 |  |  | — |
-| Theorem 211 | proved | proved; §3 |  |  | — |
-| Lemma P214 | proved | proved |  |  | — |
-| Lemma P215 | proved | proved |  |  | — |
-| Corollary 62 | proved | proved; §3 |  |  | — |
-| Corollary 63 | proved, given | proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151; §3 | Lemma P135 (v151), Lemma P136 (v151) |  | — |
+| Theorem 210 | proved | proved; §2 |  | a note at the top of v200 | — |
+| Theorem 211 | proved | proved; §3 |  | a note at the top of v200 | — |
+| Lemma P214 | proved | proved |  | a note at the top of v200 | — |
+| Lemma P215 | proved | proved |  | a note at the top of v200 | — |
+| Corollary 62 | proved | proved; §3 |  | a note at the top of v200 | — |
+| Corollary 63 | proved, given | proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151; §3 | Lemma P135 (v151), Lemma P136 (v151) | a note at the top of v200 | — |
 
 ### v201. addendum v201 (Theorem 103 of v96 without the period relations: the negative cone sums of the first family at k = 1 are the double sums, by the recurrence, the size at large κ, and one vanishing sum that follows from Kronecker's formula)
 
-Check: check note, `psi_star/v201/check_v201.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v201/check_v201.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 212 | proved | proved; §3 |  |  | — |
-| Theorem 213 | proved | proved; §4 |  |  | — |
-| Lemma P216 | proved | proved, from Kronecker's formula, classical; §1 |  |  | — |
-| Lemma P217 | proved | proved; §2 |  |  | — |
-| Lemma P218 | proved | proved |  |  | — |
-| Lemma P219 | proved | proved |  |  | — |
-| Corollary 64 | proved | proved; §4 |  |  | — |
+| Theorem 212 | proved | proved; §3 |  | a note at the top of v201 | — |
+| Theorem 213 | proved | proved; §4 |  | a note at the top of v201 | — |
+| Lemma P216 | proved | proved, from Kronecker's formula, classical; §1 |  | a note at the top of v201 | — |
+| Lemma P217 | proved | proved; §2 |  | a note at the top of v201 | — |
+| Lemma P218 | proved | proved |  | a note at the top of v201 | — |
+| Lemma P219 | proved | proved |  | a note at the top of v201 | — |
+| Corollary 64 | proved | proved; §4 |  | a note at the top of v201 | — |
 
 ### v202. addendum v202 (the middle rows of the second family: a tilted series for every row, with weights that come from the lattice relation, and its rule, −½𝒩⁻ + γ̃_{r−ℓ}, for every k; at q the tilted series diverge)
 
-Check: check note, `psi_star/v202/check_v202.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v202/check_v202.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 214 | proved, given | proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151; §3 | Lemma P135 (v151), Lemma P136 (v151) |  | — |
-| Lemma P220 | proved | proved; §1 |  |  | — |
-| Lemma P221 | proved | proved; §1 |  |  | — |
-| Lemma P222 | proved | proved; §2 |  |  | — |
-| Observation M80 | proved | verified here for r ≤ 7; proved in v203, Corollary 65 there; §4 |  |  | — |
+| Theorem 214 | proved, given | proved, given Corollary 21 of v144 and Lemmas P135, P136 of v151; §3 | Lemma P135 (v151), Lemma P136 (v151) | a note at the top of v202 | — |
+| Lemma P220 | proved | proved; §1 |  | a note at the top of v202 | — |
+| Lemma P221 | proved | proved; §1 |  | a note at the top of v202 | — |
+| Lemma P222 | proved | proved; §2 |  | a note at the top of v202 | — |
+| Observation M80 | proved | verified here for r ≤ 7; proved in v203, Corollary 65 there; §4 |  | a note at the top of v202 | — |
 
 ### v203. addendum v203 (the weights of v202 in closed form; Observation M80 of v202 is proved: they are the weights of the formal Bailey transform; the homogeneous solutions of the lattice relation of the second family are constant terms with a theta function, verified)
 
-Check: check note, `psi_star/v203/check_v203.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v203/check_v203.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Lemma P223 | proved | proved; §1 |  |  | — |
-| Lemma P224 | proved | proved; §2 |  |  | — |
-| Observation M81 | proved | verified here for κ ≤ 6 below Q⁶⁰; proved in v205, Theorem 215 there, with a closed form; §3 |  |  | — |
-| Corollary 65 | proved | proved; §2 |  |  | — |
-| Corollary 66 | proved | proved; §1 |  |  | — |
+| Lemma P223 | proved | proved; §1 |  | a note at the top of v203 | — |
+| Lemma P224 | proved | proved; §2 |  | a note at the top of v203 | — |
+| Observation M81 | proved | verified here for κ ≤ 6 below Q⁶⁰; proved in v205, Theorem 215 there, with a closed form; §3 |  | a note at the top of v203 | — |
+| Corollary 65 | proved | proved; §2 |  | a note at the top of v203 | — |
+| Corollary 66 | proved | proved; §1 |  | a note at the top of v203 | — |
 
 ### v204. addendum v204 (the second family: the cone sums of v196 to v202 are the two halves of the Maass forms of Bringmann, Lovejoy and Rolen for F₂ and F₄; the step that v196 left unwritten)
 
-Check: check note, `psi_star/v204/check_v204.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v204/check_v204.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Lemma P225 | proved, given | proved from the definitions quoted in v95 §1; part (iii): given the criterion of the paper as quoted in v99 §2; §1 |  |  | — |
-| Observation M82 | numerical | verified for k = 1, 2, 3, every pair (α, β), at τ = 0.3 + 0.9i and −0.4 + 1.1i: differences at most 3·10⁻¹⁵ with \|Φ\| up to 1.7 |  |  | — |
-| Corollary 67 | proved, given | proved, given Lemma P225, Proposition 3.2 of the paper and the proof of its first theorem, Corollary 63 of v200 and Theorem 214 of v202; §2 | Lemma P225 (v204), Theorem 214 (v202) |  | — |
+| Lemma P225 | proved, given | proved from the definitions quoted in v95 §1; part (iii): given the criterion of the paper as quoted in v99 §2; §1 |  | a note at the top of v204 | — |
+| Observation M82 | numerical | verified for k = 1, 2, 3, every pair (α, β), at τ = 0.3 + 0.9i and −0.4 + 1.1i: differences at most 3·10⁻¹⁵ with \|Φ\| up to 1.7 |  | a note at the top of v204 | — |
+| Corollary 67 | proved, given | proved, given Lemma P225, Proposition 3.2 of the paper and the proof of its first theorem, Corollary 63 of v200 and Theorem 214 of v202; §2 | Lemma P225 (v204), Theorem 214 (v202) | a note at the top of v204 | — |
 
 ### v205. addendum v205 (Observation M81 of v203 is proved: the homogeneous solutions of the lattice relation of the second family in closed form, h_κ = 2(Q²; Q²)∞·Q^κ·(−1; Q)_κ·(−Q^{κ+1}; Q²)∞; their row sums are unary theta series)
 

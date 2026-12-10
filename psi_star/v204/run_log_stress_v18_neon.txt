@@ -1,0 +1,91 @@
+Round 18 Adversarial Stress Test — Gemini Neon (high), 10 Dec 2026
+Target: addenda v195-v204 (BLR second family, M12, pure power-series proof of Theorem 103)
+
+==============================================================================
+[   0.0s] SECTION 1: v195 — Lemmas P202-P207, Theorem 205 (M12), Corollaries 55-56
+==============================================================================
+  Lemma P202 (i)-(iii): PASSED for ALL -20 <= M <= 20.
+  Lemma P203 (-16 <= j <= 6) & Lemma P204 (1 <= kappa <= 16, ALL attained exact order kappa): PASSED.
+  Theorem 205 (a),(b) (M12 to Q^600), Lemma P205, Lemma P206 (i),(ii) (i<=6): PASSED.
+  Corollary 55 (a), (b), (c): PASSED below Q^300.
+  Lemma P207 (i)-(iv) (-15 <= j <= 5, 1 <= kappa <= 16) & Corollary 56: PASSED below Q^300.
+
+==============================================================================
+[   9.3s] SECTION 2: v196 — Lemmas P208-P209, Theorem 206 (symbolic x), Cor 57, Obs M78 (to k=5!)
+==============================================================================
+  Lemma P208 (i) (k <= 12, Q^300) & (ii) (adversarial c_m, Q^180): PASSED.
+  Theorem 206 (a), (b): PASSED SYMBOLICALLY in Z[x][[Q]] (all 74 powers of x, below Q^75)!
+  Theorem 206 (c) & Lemma P209 (i)-(iii) (-20 <= j <= 4): PASSED.
+    (Exact attained orders of calA_{-2k-1} + 2k+1 - 2D(Q^2): k=1:3, k=2:5, k=3:7, k=4:9, k=5:11, k=6:13, k=7:15, k=8:17 — always 2k+1 >= 2k!)
+  Corollary 57 (a), (b), (c): PASSED below Q^300.
+  Testing Observation M78 directly from v101 tuples & V_j definitions for k = 1..5 (30 identities):
+    k=1 (2*1= 2 identities, below Q^200): ALL PASS (non-zero coeffs: 50..105)
+    k=2 (2*2= 4 identities, below Q^120): ALL PASS (non-zero coeffs: 41..64)
+    k=3 (2*3= 6 identities, below Q^ 60): ALL PASS (non-zero coeffs: 25..30)
+    k=4 (2*4= 8 identities, below Q^ 38): ALL PASS (non-zero coeffs: 11..20)
+    k=5 (2*5=10 identities, below Q^ 24): ALL PASS (non-zero coeffs: 7..11)
+  Observation M78 (k = 1..5, 30 identities + control): PASSED!
+
+==============================================================================
+[  19.0s] SECTION 3: v197 — Theorem 207 & Corollary 58
+==============================================================================
+  Theorem 207 (0 <= j <= 10, Q^240) & Corollary 58 (a)-(c): PASSED.
+
+==============================================================================
+[  27.6s] SECTIONS 4-6: v198, v199, v200 — Lemmas P210-P215, M79, Thms 208-211, Cors 59-63
+==============================================================================
+  Lemma P210 (Euler transform, -16 <= j <= 6, Q^120): PASSED.
+  Lemma P211 (symbolic exponents + 112 exact cases for k = 1..6, Q^90): PASSED!
+  Observation M79 & Theorem 211 (direct CT vs double sums, 0 <= kappa <= 16, Q^36): PASSED.
+  v199 symbolic (P1),(P2),(G4) + Lemma P212 (m<=14), Lemma P213 (i<=12), Theorem 209 (k<=14): PASSED.
+  Theorem 208 (from V defs) & Corollary 60 (from (4,3) cone sums): ALL 70 identities (k = 1..5, Q^36) PASSED!
+  v200 Lemma P214 (i)-(iv), Lemma P215 (a),(b), Theorem 210 (1<=k<=16, all attained), Corollary 62 & 63 (Q^300): PASSED!
+
+==============================================================================
+[  52.2s] SECTION 7: v201 — Pure Power-Series Proof of Theorem 103 (P216-P219, Thms 212-213, Cor 64)
+==============================================================================
+  Lemma P216 (Theta E^2 = (z^-1 - z)(L(sz)-L(s/z))/(s(Q)_inf), |N|<=24, s^72): PASSED.
+  Lemma P218 (N<=21), Theorem 212 (1<=k<=16, all attained) & Theorem 213 (direct CT vs A'_-k, 0<=k<=16): PASSED.
+  Lemma P217 (a) (Q^36), (b) (Q^70) & Remark 3 w=-1 control (Q(sqrt 2) Hecke sum): PASSED.
+  Lemma P219 (r_k for k<=17, Durfee square, H g* - G h* = -1 to Q^150) & Corollary 64 (Q^300): PASSED.
+
+==============================================================================
+[  53.1s] SECTIONS 8-9: v202 & v203 — Lemmas P220-P224, Thm 214 (to k=4!), Cors 65-66, M80, M81
+==============================================================================
+  Lemma P221 (i),(ii), Lemma P223 & Corollary 66 (symbolic r = 1..16 + telescoping n <= 5): PASSED!
+  Lemma P224 (i) (j+j'<=8), (ii) (j+j'<=6) & Corollary 65 / M80 (exact Z[x^+-1,q^+-1], r = 1..12): PASSED!
+  Observation M81 (direct CT, 0 <= k <= 10, Q^36, + v205 closed product match): PASSED!
+  Lemma P220 (12 pairs x 2 solutions) & Lemma P222 (84 cases on V and V_pert): PASSED!
+  Testing Theorem 214 directly from tuple rule for k = 1..4 (46 identities, incl. k=4 extension):
+    k=1 ( 3 identities, r=1..3, below Q^100): ALL PASS!
+    k=2 ( 8 identities, r=1..4, below Q^50): ALL PASS!
+    k=3 (15 identities, r=1..5, below Q^30): ALL PASS!
+    k=4 (20 identities, r=1..5, below Q^20): ALL PASS!
+  Adversarial boundary k=1, r=4,5 (beyond Theorem 214): confirmed exact polynomial shifts Q and Q^2+Q^3!
+
+==============================================================================
+[  97.8s] SECTION 10: v204 — Lemma P225 (k<=10), Corollary 67 (k<=4), Observation M82 (k<=4, 30+ dps Arb!)
+==============================================================================
+  Lemma P225 (i)-(iii): PASSED exactly for ALL k = 1..10 (110 pairs, box up to |n|,|nu| <= 50)!
+  Testing Proposition 3.2 positive halves 2*F2 = N^+_{(2k,b)}, F4 = -N^+_{(0,b)} for k = 1..4:
+    k=1 (2*1=2 exact power series below q^100): ALL PASS!
+    k=2 (2*2=4 exact power series below q^60): ALL PASS!
+    k=3 (2*3=6 exact power series below q^38): ALL PASS!
+    k=4 (2*4=8 exact power series below q^24): ALL PASS!
+  Complex off-axis check at q = 0.25*e^(0.7i) (k=1,2): max |diff| = 0.000e+00
+  Testing Observation M82 (Phi_{a,b}(-1/tau) law) in 65-dps C/Arb (30+ digit target) with exact edge detection (k = 1..4!):
+    k=1 ( 2 components,  48 cosets), tau=-0.40+1.10i (Arb dps=65, Q_cut=15.1): max |lhs-rhs| <= 8.305e-31 (max |Phi| = 0.9599)
+    k=1 ( 2 components,  48 cosets), tau=+0.37+0.30i (Arb dps=65, Q_cut=40.3): max |lhs-rhs| <= 1.293e-30 (max |Phi| = 0.7689)
+    k=2 ( 6 components, 120 cosets), tau=-0.40+1.10i (Arb dps=65, Q_cut=15.1): max |lhs-rhs| <= 8.396e-31 (max |Phi| = 1.3737)
+    k=2 ( 6 components, 120 cosets), tau=+0.37+0.35i (Arb dps=65, Q_cut=34.6): max |lhs-rhs| <= 1.816e-30 (max |Phi| = 1.2361)
+    k=3 (12 components, 224 cosets), tau=+0.30+0.90i (Arb dps=65, Q_cut=13.4): max |lhs-rhs| <= 1.391e-30 (max |Phi| = 1.6432)
+    k=3 (12 components, 224 cosets), tau=-0.40+1.10i (Arb dps=65, Q_cut=15.1): max |lhs-rhs| <= 1.382e-30 (max |Phi| = 1.6602)
+    k=4 (20 components, 360 cosets), tau=+0.30+0.90i (Arb dps=65, Q_cut=13.4): max |lhs-rhs| <= 1.897e-30 (max |Phi| = 1.8834)
+  Testing k = 1 Cohen law u_{(2,1)}(-1/(32 tau)) = conj(u_{(2,1)}(tau)) in 65-dps C/Arb:
+    tau=+0.13+0.18i (Im(-1/(32 tau))=0.1141): |u2 - conj(u1)| <= 2.016e-31
+    tau=-0.27+0.14i (Im(-1/(32 tau))=0.0473): |u2 - conj(u1)| <= 8.427e-31
+    tau=+0.41+0.22i (Im(-1/(32 tau))=0.0318): |u2 - conj(u1)| <= 7.820e-31
+
+==============================================================================
+ALL ROUND 18 STRESS TEST CHECKS PASSED in 106.7 s.
+==============================================================================
