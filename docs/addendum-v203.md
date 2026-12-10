@@ -27,7 +27,7 @@ and D_r = x^{1−r}(1 − q^r x^{2r})/(1 − qx²) = x^{1−r}·Σ_{t=0}^{r−1}
 2. **Corollary 66 (proved; §1).** Σ_t (−1)ᵗ·Q^{t²}·(−Q; Q)_{r−1−2t}·[r − 1 − t; t]_{Q²} = γ̃_r = Σ_{b=0}^{r−1} Q^{b(2r−1−b)/2}.
 3. **Lemma P224 (proved; §2).** (i) There is exactly one linear map 𝒯 on the Laurent polynomials in 1/x with 𝒯W_{j,j′} = I_{j,j′} for all j, j′ ≥ 0. (ii) 𝒯(𝒵_q ψ) = (1/x + qx)·𝒯ψ.
 4. **Corollary 65 (proved; §2).** 𝒯ψ_r = D_r for every r ≥ 1. This is Observation M80 of v202: the weights that the lattice relation produces are the weights that the formal Bailey transform assigns to the targets of v105.
-5. **Observation M81 (verified for κ ≤ 6 below Q⁶⁰; §3).** h_κ = Q^{κ/2}·CT[Θ·E·H_κ·Σ_{n∈ℤ} Q^{n²/2}zⁿ] satisfies h_{κ+2} = (Q² + Q^{κ+2})·h_κ: the homogeneous solutions of the lattice relation (R₂) are the constant terms of Theorem 211 of v200 with the theta function Σ_n Q^{n²/2}zⁿ in place of L̃(sz).
+5. **Observation M81 (verified here for κ ≤ 6 below Q⁶⁰; proved in v205, Theorem 215 there, with a closed form; §3).** h_κ = Q^{κ/2}·CT[Θ·E·H_κ·Σ_{n∈ℤ} Q^{n²/2}zⁿ] satisfies h_{κ+2} = (Q² + Q^{κ+2})·h_κ: the homogeneous solutions of the lattice relation (R₂) are the constant terms of Theorem 211 of v200 with the theta function Σ_n Q^{n²/2}zⁿ in place of L̃(sz).
 
 ---
 
@@ -83,9 +83,9 @@ because uv = q^J. ∎
 
 ## 3. The homogeneous solutions
 
-**Observation M81 (verified for κ ≤ 6 below Q⁶⁰).** Let h_κ = Q^{κ/2}·CT[Θ·E·H_κ·ϑ] with ϑ(z) = Σ_{n∈ℤ} Q^{n²/2}zⁿ. Then h_{κ+2} = (Q² + Q^{κ+2})·h_κ for κ ≥ 0, with h₀ = 2 + 2Q − 2Q² − 2Q⁵ − … and h₁ = 4Q − 4Q⁵ − ….
+**Observation M81 (verified here for κ ≤ 6 below Q⁶⁰; proved in v205, Theorem 215 there, with a closed form).** Let h_κ = Q^{κ/2}·CT[Θ·E·H_κ·ϑ] with ϑ(z) = Σ_{n∈ℤ} Q^{n²/2}zⁿ. Then h_{κ+2} = (Q² + Q^{κ+2})·h_κ for κ ≥ 0, with h₀ = 2 + 2Q − 2Q² − 2Q⁵ − … and h₁ = 4Q − 4Q⁵ − ….
 
-So the two solutions of the homogeneous relation (one for each parity of κ) have the constant-term form of Theorem 211 of v200 with the even and the odd part of ϑ in place of L̃(sz). ϑ(z) = M(sz) for M(x) = Σ_n Q^{n(n−1)/2}xⁿ, and M(x) = x·M(Qx) is the homogeneous form of L̃(x) = x/(1 − x) + x·L̃(Qx) (v198 §2). A proof along the lines of Lemma P212 of v199 (where the inhomogeneous terms come from the 1 in γ̃_{n+1} = 1 + Qⁿγ̃_n) was not written. By Lemmas P135, P136 of v151 the row sums of these solutions would be the theta series −½Σ_n Q^{n²/2}(b_β(n + r − 1) − b_β(n − r − 1)), n of one parity (derivation, not checked).
+So the two solutions of the homogeneous relation (one for each parity of κ) are the even and the odd members of one sequence, which has the constant-term form of Theorem 211 of v200 with ϑ in place of L̃(sz). ϑ(z) = M(sz) for M(x) = Σ_n Q^{n(n−1)/2}xⁿ, and M(x) = x·M(Qx) is the homogeneous form of L̃(x) = x/(1 − x) + x·L̃(Qx) (v198 §2). The proof is in v205 (Theorem 215 there: h_κ = 2(Q²; Q²)∞Q^κ(−1; Q)_κ(−Q^{κ+1}; Q²)∞, from the product form of ϑ; the route of Lemma P212 of v199 was not needed). By Lemmas P135, P136 of v151 the row sums of h are the theta series Σ_{n∈ℤ} Q^{n²/2}(b_β(n + r − 1) − b_β(n − r − 1)) (Corollary 68 of v205).
 
 ## 4. Numerics
 
@@ -104,7 +104,7 @@ So the two solutions of the homogeneous relation (one for each parity of κ) hav
 ## 5. Open
 
 1. The check by the second instance.
-2. A proof of Observation M81, and what the row sums of the homogeneous solutions say about the cone sums.
+2. A proof of Observation M81, and what the row sums of the homogeneous solutions say about the cone sums: done in v205.
 3. From v202: the tilted series of F₄; the series with (q; q²)_n.
 
 ## Scripts

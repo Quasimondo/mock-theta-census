@@ -1,0 +1,12 @@
+ok   1  Lemma P226: the coefficients of t^N z^e of both sides agree, N <= 10, at four rational points (Q, beta), exactly
+ok   2a Lemma P226 symbolically in Q, beta: N <= 4
+ok   2b the step of the proof: K(1 - bUK) - b(1 - K) - b(1 - U)K + (1 - K)(1 - bUK) = 1 - b  (U = Q^kappa, K = Q^k)
+ok   2c A(kappa,k;b) = A(kappa,k;Qb) + b^2 A(kappa,k-1;Qb) - b(1-Q^kappa) A(kappa-1,k;Qb) - b A(kappa+1,k-1;Qb), kappa, k <= 4
+ok   3  Lebesgue's identity for a = -Q^kappa (kappa <= 12) and a = 2, -3, 5, Q, below Q^80
+ok   4  CT[Theta H_kappa H_lambda] = 2 (Q)_kappa delta, kappa, lambda <= 6 (Q-series below Q^80)
+ok   5a Theorem 215: h_kappa from the definition = 2 (Q^2;Q^2)_inf Q^kappa (-1;Q)_kappa (-Q^(kappa+1);Q^2)_inf, kappa <= 8, below Q^80
+ok   5b h_0 = 2 (-Q;-Q)_inf and h_1 = 4 Q (Q^4;Q^4)_inf
+ok   5c h_(kappa+2) = (Q^2 + Q^(kappa+2)) h_kappa for the closed form, kappa <= 40
+ok   6  Corollary 68: sum_rho C N_{r,rho}[h] = sum_n Q^(n^2/2) (b_beta(n+r-1) - b_beta(n-r-1)): k <= 4, rows r <= k+1, all l: 40 identities below Q^26 (40 of the theta series are not zero there)
+time 1 s
+all checks passed: True

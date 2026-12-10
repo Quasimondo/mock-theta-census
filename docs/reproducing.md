@@ -214,6 +214,7 @@ cd ../v201 && python3 first.py            # Theorems 212, 213: Theorem 103 of v9
 cd ../v202 && python3 middle.py           # Theorem 214: the middle rows of the second family, k <= 3 (13 s; sympy)
 cd ../v203 && python3 weights.py          # the weights of v202: closed form, the formal Bailey transform (22 s; sympy)
 cd ../v204 && python3 maass2.py           # second family: cone sums and the Maass forms of the paper (a few seconds; numpy, scipy)
+cd ../v205 && python3 hom.py              # the homogeneous solutions of the second family in closed form (2 s; sympy, python-flint)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

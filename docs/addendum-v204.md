@@ -139,7 +139,7 @@ Parts C and D are in double precision. In C the lattice sums are cut at |Q(r)| �
 1. The check by the second instance.
 2. The counterpart of Theorem 109 of v99 for the second family: equal asymptotic expansions of the two halves at rational points. It needs the vector for the full modular group, so the functions Φ_{a′,a} of §3.
 3. The group of the forms u_{α,β}, and whether the paper states it (I cannot read the paper here; the second instance can).
-4. From v203: a proof of Observation M81; the tilted series of F₄; the series with (q; q²)_n.
+4. From v203: a proof of Observation M81 (done in v205); the tilted series of F₄; the series with (q; q²)_n.
 
 ## Scripts
 

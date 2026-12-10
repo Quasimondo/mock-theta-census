@@ -1555,7 +1555,16 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Open: counterpart of Theorem 109 of v99 for the second family (needs the full vector, the Φ_{a′,a}); the group; whether the paper states it (ask Opus).
 - **Announcement v8** (`docs/draft-blr-negative-coefficients-v8.md`, .html, .pdf; replaces v7): new §5 "The second family" (Theorem D = Corollary 63 of v200; Theorem E = Theorem 214 of v202 with the weights ω_r = ψ_r of v203 written in q; lattice values defined there by V₀ = −½σ*(Q²), V₋₁ = −½Qσ(−Q), (1+Q^j)V_j = 1 + Q^{j−2}V_{j−2}); second proof of Theorem B (Theorem 213 of v201); the misprint in (1.4) named; old §5, §6 are now §6, §7. Build: `NODE_PATH=/opt/npm-tools/node_modules python3 tools/draft_html.py docs/draft-blr-negative-coefficients-v8.md`. PDF: Chrome headless `--print-to-pdf` of a copy of the page in which the KaTeX stylesheet link points to the local `katex/dist/katex.min.css` (the CDN is not reachable from the session; without the stylesheet the formulas print twice and garbled).
 - Not yet checked by the second instance.
-- Next free numbers: addendum v205, Theorem 215, Lemma P226, Observation M83, Corollary 68.
+- (numbers of v205 used: Theorem 215, Lemma P226, Corollary 68)
+
+**v205 (10 Dec 2026): Observation M81 of v203 proved, with a closed form. Script `psi_star/v205/hom.py` (10 checks, 2 s).**
+- Theorem 215 (proved): h_κ = Q^{κ/2}CT[ΘEH_κϑ], ϑ = Σ_n Q^{n²/2}zⁿ, equals 2(Q²;Q²)∞Q^κ(−1;Q)_κ(−Q^{κ+1};Q²)∞. h₀ = 2(−Q;−Q)∞, h₁ = 4Q(Q⁴;Q⁴)∞. The even and odd members are the two homogeneous solutions; ϑ is NOT split by parity (v203 had said so; corrected there).
+- How: ϑ = (Q)∞(−sz)∞(−s/z)∞, so Eϑ/(Q)∞ is the generating function of Rogers' q-ultraspherical polynomials at β = −1, t = s. Lemma P226 (proved): (βtz)∞(βt/z)∞/((tz)∞(t/z)∞) = Σ_κ H_κ/(Q)_κ·t^κΣ_k(−β)ᵏQ^{k(k−1)/2}(β)_{κ+k}t^{2k}/(Q)_k, by the q-difference equation in β and one polynomial identity. Then orthogonality (CT[ΘH_κH_λ] = 2(Q)_κδ) and Lebesgue's identity. The recurrence route proposed in v203 was not needed.
+- Corollary 68 (proved, given P135, P136 of v151): Σ_ρC_{ℓ,ρ}𝔑_{r,ρ}[h] = Σ_{n∈ℤ}Q^{n²/2}(b_β(n+r−1) − b_β(n−r−1)), unary theta series (leading coefficient (2k+1)(k+1) in t). No factor −½ (v203's remark had one). Checked from the definitions k ≤ 4 (40 identities).
+- Meaning: (R₂) alone fixes row sums only up to such theta series; the size at large κ picks the cone sums.
+- Idea not used yet: Lemma P226 holds for every β, t; other products (βsz)∞(βs/z)∞/((sz)∞(s/z)∞) give other families with closed constant terms.
+- Not yet checked by the second instance.
+- Next free numbers: addendum v206, Theorem 216, Lemma P227, Observation M83, Corollary 69.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
