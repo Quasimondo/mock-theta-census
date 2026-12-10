@@ -8,6 +8,8 @@ Mario Klingemann (direction), with AI models: the proofs were written mainly by 
 
 **Keywords.** q-hypergeometric series, Maass forms, mock theta functions, quantum modular forms, Bailey pairs, indefinite theta series, Hecke-type double sums, q-Hermite polynomials, Virasoro minimal models, finitized characters, lattice values, q-series at 1/q, Cohen's Maass form, the functions $\sigma$ and $\sigma^*$ of Ramanujan.
 
+**Mathematics Subject Classification (2020).** Primary 11F37; secondary 33D15, 11F27, 11P84.
+
 ---
 
 ## Abstract
