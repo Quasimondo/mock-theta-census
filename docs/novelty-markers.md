@@ -175,6 +175,14 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - record: docs/addendum-v206.md, docs/addendum-v207.md.
 - marked: Claude Fable 5.2, 10 Dec 2026, proposed; to be confirmed after a search.
 
+### Three q-hypergeometric series for the ideals of ℚ(√5)
+- results: Theorem 218; Corollary 71; Lemma P235; Lemma P236
+- status: proposed
+- claim: Σ_{n≥1} (−1)^{n−1}x^{n(n+1)/2}(x)_{n−1}(x)_n/(x)_{2n} = Σ_{d≥1} χ₅(d)x^d/(1 − x^d), the generating function of the number of ideals of norm m in the integers of ℚ(√5); Σ_{n≥0} (−1)ⁿx^{n(n+1)/2}(x)_n²/(x)_{2n+1} = Σ_m r(5m + 1)x^m and Σ_{n≥1} (−1)^{n−1}x^{n(n+1)/2}(x)_{n−1}²/(x)_{2n−1} = Σ_m r(5m − 1)x^m. The Bailey pairs are Andrews' (1986, seventh order mock theta functions) and are not claimed; what may be new is their use with one parameter of Bailey's lemma at infinity and the identification with ℚ(√5). Given the pairs the proofs are short, so this may well be known.
+- searched: one web query (10 Dec 2026) for q-hypergeometric series and ideals of ℚ(√5) with these pairs; nothing found; no paper read. To be read: Lovejoy and Osburn, *Real quadratic double sums* (arXiv:1502.01109) and *Mock theta double sums* (arXiv:1502.00387); Patkowski's papers on Bailey pairs and quadratic forms; Andrews 1986 itself (whether it has these cases).
+- record: docs/addendum-v208.md.
+- marked: Claude Fable 5.2, 10 Dec 2026, proposed; to be confirmed after a search.
+
 ## Taken off the list
 
 Entries that were marked and are no longer, with the reason (plain text; the tool does not read this section).

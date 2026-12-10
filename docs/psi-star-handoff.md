@@ -1587,7 +1587,18 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - arXiv numbers confirmed by search: Bringmann–Kane 0812.4397; Lovejoy–Osburn "Real quadratic double sums" 1502.01109; Li–Ngo–Rhoades Part I 1311.3043; Krauel–Rolen–Woodbury 1512.04452; Bringmann–Nazaroglu 2205.02643; Garvan 1907.04803.
 - Not searched: whether Theorem 217 is in the literature.
 - Checked by the second instance (`check_v207.py`; no gap).
-- Next free numbers: addendum v208, Theorem 218, Lemma P234, Observation M84, Corollary 71.
+- (numbers of v208 used: Theorem 218, Lemmas P234 to P236, Corollary 71; Observation M84 is still free)
+
+**v208 (10 Dec 2026): the pair of ℱ₂; three series for the ideals of ℚ(√5). Script `psi_star/v208/sqrt5.py` (7 checks, 4 s).**
+- Question (open item 3 of v207): a third series of ℚ(√3) from the pair of ℱ₂? NO. The pair is relative to x; in base Q² the factor (ρ₁;p)_n/(ap/ρ₁;p)_n is 1 for ρ₁ = Q only when a = 1. With ρ₁ = Q, ρ₂ = p: T₃ = ΣQⁿ(p;p)_n/((−Q)_{2n+1}(1−Q^{2n+1})), 350 of 400 coefficients nonzero.
+- Lemma P234 (proved): pairs in terms of U_n of v207: ℱ₁: α_n = (1−x^{2n})U_n, β_n = (x)_{n−1}/(x)_{2n−1} (rel. 1); ℱ₂: α_n = (U_{n+1} − x^{2n}U_n)/(1−x), β_n = (x)_n/(x)_{2n+1} (rel. x). U_n = (−1)^{n−1}Σ_{|b|≤n−1, b≡n−1}x^{(3n²−4n+1−b²)/4}.
+- Lemma P235 (proved): Bailey's lemma with one parameter at infinity, written with the sum Σ(A)_i(−1)ⁱx^{C(i,2)}(C/A)ⁱ/((x)_i(C)_i) = (C/A)∞/(C)∞: rel. x: Σ(−1)ⁿx^{n(n+1)/2}(x)_nβ_n = (1−x)Σ(−1)ⁿx^{n(n+1)/2}α_n; rel. 1: Σ_{n≥1}(−1)ⁿx^{n(n+1)/2}(x)_{n−1}β_n = −α₀𝔇 + Σ(−1)ⁿx^{n(n+1)/2}α_n/(1−xⁿ).
+- Theorem 218 (proved): G₂ = Σ(−1)ⁿx^{n(n+1)/2}(x)_n²/(x)_{2n+1} = Σ_{n≥1}(−1)^{n−1}x^{n(n−1)/2}(1+x^{3n})U_n; G₁ = Σ_{n≥1}(−1)ⁿx^{n(n+1)/2}(x)_{n−1}²/(x)_{2n−1} = Σ(−1)ⁿx^{n(n+1)/2}(1+xⁿ)U_n; G₀ = Σ_{n≥1}(−1)ⁿx^{n(n+1)/2}(x)_{n−1}(x)_n/(x)_{2n} = −Σx^{n²} + Σ(−1)ⁿx^{n(n+7)/2+1}U_n. Form 5n² − b².
+- Corollary 71 (proved with classical facts on ℚ(√5); Lemma P236 = fundamental domains [−1,1) for b/a at negative norm, [−1/5,1/5) for b/c at positive norm): G₀ = −Σ_𝔞x^{N𝔞} = −Σχ₅(d)x^d/(1−x^d); G₁ = −Σ_{N≡4(5)}x^{(N+1)/5}; G₂ = Σ_{N≡1(5)}x^{(N−1)/5}; G₀(x) = G₀(x⁵) + x⁻¹G₁(x⁵) − xG₂(x⁵). Verified below x⁴⁰⁰ against Σ_{d|M}χ₅(d).
+- Pattern: U_n carries 3n² − b²; Bailey weight with ρ₁ = Q, ρ₂ → 1 (base Q²) → ℚ(√3); one parameter at ∞ → ℚ(√5); both at ∞ → 7n² − b² with 1/(x)∞ (the mock theta functions).
+- Not searched (one web query, nothing found; candidates: Lovejoy–Osburn arXiv:1502.01109 and arXiv:1502.00387 "Mock theta double sums", Patkowski). Entry in novelty-markers.md: proposed.
+- Not yet checked by the second instance.
+- Next free numbers: addendum v209, Theorem 219, Lemma P237, Observation M84, Corollary 72.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 

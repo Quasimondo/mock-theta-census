@@ -166,7 +166,7 @@ In the cone sum of the statement the terms with n = 0 are Σ_{j≥1} (−1)^{j+1
 
 1. The check by the second instance.
 2. A search of the literature for Theorem 217 (Remark 3).
-3. The same for the other series of this kind: with the pair of ℱ₂ (relative to x, β_n = 1/(x^{n+1})_{n+1}) the same case of Bailey's lemma should give a third series; not tried.
+3. The same for the other series of this kind: with the pair of ℱ₂ (relative to x, β_n = 1/(x^{n+1})_{n+1}) the same case of Bailey's lemma should give a third series. Tried in v208: it does not (the pair is relative to x, and the series that comes out is not lacunary); with one parameter at infinity the three pairs give three series for the ideals of ℚ(√5).
 4. From v206: the second parameter; Lovejoy's multisums for other fields.
 
 ## Scripts
