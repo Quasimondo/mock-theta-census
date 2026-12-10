@@ -34,7 +34,7 @@ Notation of v152, v196, v198 to v200. k ≥ 1, 1 ≤ ℓ ≤ k, β = 2k + 1 − 
 2. **Lemma P220 (proved; §1).** For every solution v and all Laurent polynomials m, F: Λ_v[m·𝐙F] = Λ_v[(𝒵̃m)·F] − s·m(1)·F(Q). With m = 1: multiplication by z + 1/z on the side of the constant terms is the shift by one lattice point with the factor 1 + Q, Λ_v[𝐙F] = s(1 + Q)·Λ_v[x⁻¹F] − s·F(Q).
 3. **Lemma P221 (proved; §1).** ψ̃_r contains only the powers x^{−i} with 0 ≤ i ≤ r − 1 and i ≡ r − 1 mod 2, and ψ̃_r(1) = γ̃_r.
 4. **Lemma P222 (proved; §2).** For every solution v, every r ≥ 0 and every f in Sym: Λ_v[ψ̃_r·τf] = M_v[𝒰_r·f] + (τ(P̃_r·f))(x = Q).
-5. **Observation M80 (verified for r ≤ 7; §4).** ψ_r is the weight that the formal Bailey transform with ρ₁ = q^{1+j}, ρ₂ = −q^{1+j′} assigns to the target x^{1−r}(1 − q^r x^{2r})/(1 − qx²) of v105. With it B²_r has, formally, the Hecke form of the coset α = 2k + 2 − 2r, equal to ½𝒩⁺_{(α,β)} + γ̃_{r−ℓ}(1/q) (derivation). For r ≥ 2 the argument of Bailey's lemma is −q^{1−r}, outside its range, and B²_r diverges for |q| < 1: the middle cosets have a series at 1/Q and none of this kind at q.
+5. **Observation M80 (verified here for r ≤ 7; proved in v203, Corollary 65 there; §4).** ψ_r is the weight that the formal Bailey transform with ρ₁ = q^{1+j}, ρ₂ = −q^{1+j′} assigns to the target x^{1−r}(1 − q^r x^{2r})/(1 − qx²) of v105. With it B²_r has, formally, the Hecke form of the coset α = 2k + 2 − 2r, equal to ½𝒩⁺_{(α,β)} + γ̃_{r−ℓ}(1/q) (derivation). For r ≥ 2 the argument of Bailey's lemma is −q^{1−r}, outside its range, and B²_r diverges for |q| < 1: the middle cosets have a series at 1/Q and none of this kind at q.
 6. **A second series for the component of F₄.** For r = k + 1: rule(B²_{k+1}) = −½𝒩⁻_{(0,β)} + γ̃_{k+1−ℓ}, and rule(F₄) = 𝒩⁻_{(0,β)} (Corollary 63 of v200).
 
 ---
@@ -107,7 +107,7 @@ k = 1: the rule of B²[w] is Λ[w̃] (v196 §4), so rule(B²_r) = Λ[ψ̃_r] = M
 
 ## 4. The weights and Bailey's lemma
 
-**Observation M80 (verified for r ≤ 7).** Let 𝒯 be the linear map on the Laurent polynomials in x⁻¹ with
+**Observation M80 (verified here for r ≤ 7; proved in v203, Corollary 65 there).** Let 𝒯 be the linear map on the Laurent polynomials in x⁻¹ with
 
     𝒯[x^{−J}(xq; q)_j(−xq; q)_{j′}] = (q^{J(J+1)/2}/(−q; q)_J)·x^{−J}·(xq^{1−j}; q)_{2j}·(−xq^{1−j′}; q)_{2j′},      J = j + j′.
 
@@ -132,7 +132,7 @@ The rows r = k + 2 (α = −2, the coset of α = 2) also satisfy the formula in 
 
 ## 6. Remarks
 
-1. **The weights.** ψ₄ = (1 + q)²(1 + q²)(1 − q + q²)/(q⁶x³) − (1 + q)(1 + q²)/(q⁴x). For r ≤ 6 the coefficient of x^{−(r−1−2t)} is ± a power of q times (−q; q)_{r−1−2t} times a Gaussian binomial in q² (computed; no closed form proved, and none is needed). The factors 1 + qⁱ are what the positive lattice points need: V_{j+2} = (V_j + Q^{−j})/(Q² + Q^{−j}), so for instance (1 + Q)(1 + Q²)·V₂ = (1 + Q)(V₀ + 1).
+1. **The weights.** ψ₄ = (1 + q)²(1 + q²)(1 − q + q²)/(q⁶x³) − (1 + q)(1 + q²)/(q⁴x). For r ≤ 6 the coefficient of x^{−(r−1−2t)} is ± a power of q times (−q; q)_{r−1−2t} times a Gaussian binomial in q² (computed; the closed form is Lemma P223 of v203). The factors 1 + qⁱ are what the positive lattice points need: V_{j+2} = (V_j + Q^{−j})/(Q² + Q^{−j}), so for instance (1 + Q)(1 + Q²)·V₂ = (1 + Q)(V₀ + 1).
 2. **What did not work, and what was not done.**
 
 | what was tried | test and outcome | what it means |
@@ -145,7 +145,7 @@ The rows r = k + 2 (α = −2, the coset of α = 2) also satisfy the formula in 
 
 1. The check by the second instance.
 2. The tilted series of F₄ (a = 1), and through them a second series for every row.
-3. A proof of Observation M80, and a closed form of ψ_r.
+3. A proof of Observation M80, and a closed form of ψ_r: both in v203.
 4. The series with (q; q²)_n in place of (q²; q²)_n (Bailey's lemma with ρ₁² an odd power of q; for a = q and ρ₁² = q its argument is −q, inside the range). Not examined.
 
 ## Scripts

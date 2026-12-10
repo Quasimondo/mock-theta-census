@@ -1,0 +1,10 @@
+ok   1  Lemma P223: the closed form of psi~_r against the recurrence of v202, 1 <= r <= 12
+ok   2  [n;t] = [n-1;t] + B^(-t) ([n-1;t-1] - (1 - B^(n-t+1)) [n;t-1]), 1 <= t <= n <= 9
+ok   3  Corollary 66: psi~_r(1) in closed form equals gamma~_r, 1 <= r <= 12
+ok   4  Lemma P224 (i): T W_(j,j'+1) - T W_(j+1,j') = (q^(j+1) + q^(j'+1)) T W_(j,j'), symbolically
+ok   5  Lemma P224 (ii): T[Z_q W_(j,j')] = (1/x + q x) T W_(j,j'), symbolically
+ok   6  the relation of the weights, its image, the form of Z_q W_(j,j') and the intertwining, written out for j, j' <= 3
+ok   7  Corollary 65: T psi_r = x^(1-r) (1 - q^r x^(2r))/(1 - q x^2), 1 <= r <= 8
+ok   8  Observation M81: h_kappa = Q^(kappa/2) CT[Theta E H_kappa sum_n s^(n^2) z^n] satisfies h_(kappa+2) = (Q^2 + Q^(kappa+2)) h_kappa, kappa <= 6, below Q^60; h_0 = 2 + 2Q - 2Q^2 - ..., h_1 = 4Q - 4Q^5 - ...
+time 22 s
+all checks passed: True

@@ -1534,7 +1534,16 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Observation M80 (verified r ≤ 7): ψ_r = weights of the formal Bailey transform (ρ₁ = q^{1+j}, ρ₂ = −q^{1+j′}, a = q): 𝒯[x^{−J}(xq)_j(−xq)_{j′}] = (q^{J(J+1)/2}/(−q)_J)x^{−J}(xq^{1−j})_{2j}(−xq^{1−j′})_{2j′}, target D_r of v105. Argument −q^{−J}: divergent for J ≥ 1.
 - Open: the a = 1 family (tilts of F₄; analogue of Theorem 148 of v153); proof of M80 and closed form of ψ_r; series with (q;q²)_n.
 - Checked by the second instance (`check_v202.py`; no gap).
-- Next free numbers: addendum v203, Theorem 215, Lemma P223, Observation M81, Corollary 65.
+- (numbers of v203 used: Lemmas P223, P224, Corollaries 65, 66, Observation M81)
+
+**v203 (10 Dec 2026): the weights of v202. Script `psi_star/v203/weights.py`.**
+- Lemma P223 (proved): ψ̃_r(x) = Σ_t(−1)ᵗQ^{t²}(−Q;Q)_{r−1−2t}[r−1−t;t]_{Q²}x^{−(r−1−2t)}. Corollary 66: at x = 1 this is γ̃_r.
+- Lemma P224 (proved): W_{j,j′} = x^{−J}(xq)_j(−xq)_{j′}, relation W_{j,j′+1} − W_{j+1,j′} = (q^{j+1}+q^{j′+1})W_{j,j′}, same for the images; 𝒯𝒵_q = (1/x + qx)𝒯. Corollary 65: 𝒯ψ_r = D_r (= M80 of v202).
+- Observation M81 (verified κ ≤ 6): homogeneous solutions of (R₂) = Q^{κ/2}CT[ΘEH_κΣ_nQ^{n²/2}zⁿ]. Proof not written (should follow Lemma P212 of v199 with γ̂_n = Q^{n(n−1)/2}, γ̂_{n+1} = Qⁿγ̂_n, bilateral; m = 0 needs care).
+- Open: tilted F₄ (a = 1; the counterpart of Theorem 148 of v153, a long proof there: Lemmas P140 to P144); (q;q²)_n series.
+- Literature (Opus, 9/10 Dec): BLR §4 asks whether the negative coefficients have q-hypergeometric representations related by q ↦ 1/q; Corollary 62 of v200 is not new (ADH, Cohen); the second-family mark is confirmed.
+- Not yet checked by the second instance.
+- Next free numbers: addendum v204, Theorem 215, Lemma P225, Observation M82, Corollary 67.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
