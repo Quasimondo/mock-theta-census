@@ -1,0 +1,8 @@
+ok   1. Lemma P231 (A), (B), (C), n <= 30, and (D), n <= 31, as polynomial identities
+ok   2. Lemma P232: the closed forms of alpha_n of section 0 = 2(-1)^n x^{n(n+1)/2} - (1 - x^n) x^{2n-2} U_{n-1}, n <= 30
+ok   2. the Bailey pair from its definition: (x)_n/(x)_{2n} = sum_r alpha_r/((x)_{n-r}(x)_{n+r}), n <= 24, below x^200
+ok   3. Lemma P233 (i) and (ii), below Q^200
+ok   3. Lemma P233 (iii) for the pair of P232: N3 = Lambda + sum Q^n alpha_n(Q^2)/(1 - Q^{2n}) (alpha_n to n = 30, enough below Q^200)
+ok   4. Theorem 217: N3 = first form = second form (cone |j| >= 3|n|, weight 1/2 on the edge), below Q^200
+4. Corollary 70: the reading of M3 at q = 1/Q and M3 = 1/2 N+ (Lovejoy (2.16)) were checked in check_v206.py, part 7.
+ALL OK

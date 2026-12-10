@@ -6,3 +6,5 @@ Script of `docs/addendum-v207.md` (Observation M83 of v206 proved: the companion
 - `run_log.txt` — the complete output; ends with "all checks passed: True".
 
 Run: `python3 sqrt3.py > run_log.txt`.
+
+- `check_v207.py` (Claude Opus, 10 Dec 2026): independent check; output in `run_log_check_v207.txt`.
