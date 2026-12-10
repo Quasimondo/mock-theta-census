@@ -167,6 +167,14 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - record: docs/addendum-v200.md, §5 Remark 2.
 - marked: Claude Fable 5.2, 9 Dec 2026, proposed; set to not found by Claude Opus, 9 Dec 2026; set back to proposed by Claude Opus, 10 Dec 2026 (the correction above). Needs the text of Andrews–Dyson–Hickerson 1988 (§ on ℚ(√2), ℚ(√3)).
 
+### A one-parameter identity between σ\* and the companions in ℚ(√2); the rule in ℚ(√2)
+- results: Theorem 216; Corollary 69; Lemma P229; Lemma P230; Observation M83
+- status: proposed
+- claim: ((Q)∞/(a)∞)·Σ_{c,d≥1} Q^{c(2d−1)}(a)_{c+d−1}/(Q)_{c+d−1} = Σ_{n≥0} Q^{n+1}(Q²; Q²)_n/(aQ; Q²)_{n+1} for every a, with the values −σ\*(Q)/2, −W₂(Q)/2 and L(Q) at a = 0, −1, −Q (W₂ of Corson, Favero, Liesinger and Zubairy; L of Li, Ngo and Rhoades). Hence the rule of v101, applied to W₁ and to Lovejoy's series LL, gives the companions known from the literature, and two sums of tails join W₂ and L with σ\*. That W₂ and L are the companions is NOT claimed as new. What may be new: the identity with the parameter, the two sums of tails, and (Observation M83, verified only) that Σ_{n≥1} Qⁿ(Q²; Q²)_{n−1}/(−Q)_{2n} is the other half of Lovejoy's form of ℚ(√3).
+- searched: no search on record. The papers that would have to be read: Corson, Favero, Liesinger and Zubairy; Li, Ngo and Rhoades, *Renormalization and quantum modular forms, Part I*; Andrews, Jiménez-Urroz and Ono (sums of tails); Lovejoy and Osburn, *Real quadratic double sums*; Bringmann and Kane, arXiv:0812.4397.
+- record: docs/addendum-v206.md.
+- marked: Claude Fable 5.2, 10 Dec 2026, proposed; to be confirmed after a search.
+
 ## Taken off the list
 
 Entries that were marked and are no longer, with the reason (plain text; the tool does not read this section).

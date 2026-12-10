@@ -1,0 +1,13 @@
+ok   1  Lemma P227: (1 + Q^l) T_l = T_(l-1) - Q^l (Q)_(l-1), 1 <= l <= 10, below Q^160
+ok      T_0 = -sigma*(Q)/2 (Theorem 205 (b) of v195)
+ok   2  Theorem 216 at a = 0, 2, 1/3, -5/2, -7: the double sum, the single series and the form with sigma* agree below Q^40
+ok   3  Theorem 216 at a = -1 and a = -Q, all three forms, below Q^160
+ok   4  Lemma P229: W_2(Q) = -2 sum_n Q^(n+1) (Q^2;Q^2)_n/(-Q;Q^2)_(n+1), below Q^160
+ok   5  Lemma P230: B_j + B_(j+1) = A_j and A_(j+1) = Q^(j+1) (2 + B_j - B_(j+1)), -6 <= j <= 6, below Q^150
+ok   6  Corollary 69: A_0 = -2 W_2(Q) and B_0 = 2 L(Q), below Q^160
+     A_0 = [0, 4, 0, 4, -4, 0, -4, 0, -4, 4, -4, 0]  B_0 = [0, 2, 2, 0, -2, 0, 0, -4, -2, 2, 0, 0]
+ok   7  LL(q) = L(-q); Lovejoy's double sum for LL; W_1 = N+ and W_2 = N- for 2 r1^2 - r2^2, below q^160
+ok   8  Lovejoy's double sum for M_3; Observation M83: 4 N_3(Q) = 2 N- (cone |j| > 3|n|, weight 1/2 on the edge), below Q^160
+     N_3 = [0, 1, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, 0, 2, 0, 0, -1, 0, 0, 0, 0, 0, -2, 0, -1, 1]
+time 4 s
+all checks passed: True

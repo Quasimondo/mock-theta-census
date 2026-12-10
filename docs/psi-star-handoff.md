@@ -1564,7 +1564,19 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Meaning: (R₂) alone fixes row sums only up to such theta series; the size at large κ picks the cone sums.
 - Idea not used yet: Lemma P226 holds for every β, t; other products (βsz)∞(βs/z)∞/((sz)∞(s/z)∞) give other families with closed constant terms.
 - Not yet checked by the second instance.
-- Next free numbers: addendum v206, Theorem 216, Lemma P227, Observation M83, Corollary 69.
+- (numbers of v206 used: Theorem 216, Lemmas P227 to P230, Corollary 69, Observation M83)
+
+**v206 (10 Dec 2026): the companions of σ in ℚ(√2), ℚ(√3) (open item 4 of v195). Script `psi_star/v206/quad.py` (9 checks, 4 s).**
+- Series (literature, through a page reader: Lovejoy "Overpartitions and real quadratic fields"; Krauel-Rolen-Woodbury arXiv:1512.04452): W₁ = Σ(q)_n(−1)ⁿq^{n(n+1)/2}/(−q)_n, W₂ = Σ_{n≥1}(−1;q²)_n(−q)ⁿ/(q;q²)_n (CFLZ); LL = Σ_{n≥1}(q)_{n−1}(−1)ⁿq^{n(n+1)/2}/(−q)_n (Lovejoy (1.8)), L = Σ_{n≥1}(q²;q²)_{n−1}qⁿ/(−q²;q²)_n (LNR); M₃ = Σ_{n≥1}(q²;q²)_{n−1}(−1)ⁿq^{n²+n}/(−q)_{2n} (Lovejoy (1.9)).
+- Theorem 216 (proved): Φ(a) := Σ_{N≥1}((Q^{N+1})∞/(aQ^N)∞)S_N = R(a) := Σ_n Q^{n+1}(Q²;Q²)_n/(aQ;Q²)_{n+1} = −σ*/(2(a;Q²)∞) − Σ_i aQ^{2i+1}/((1−aQ^{2i+1})(a;Q²)_{i+1}). Proof: T_l = Σ_N(Q^{N+1})∞Q^{Nl}S_N has (1+Q^l)T_l = T_{l−1} − Q^l(Q)_{l−1} (P227: shift N, S_{N+1} = Q^{N+1}(S_N+1), Euler); (1−a)R(a) = R(aQ²) − aQ/(1−aQ) (P228); same recurrence in powers of a, start T₀ = −σ*/2 (Theorem 205 (b) of v195).
+- P229 (proved): W₂(Q) = −2R(−1) (first-order equation of V°(z) = Σ_{n≥1}(−1;p)_nzⁿ/(Q;p)_n at z = −Q^{2i+1}, as the two forms of σ in v196). R(−Q) = L(Q) by definition.
+- Lattice: A_j = Σ_N w_NΩ(N+j), B_j = Σ_N τ_NΩ(N+j), τ_N = (Q^{N+1})∞/(−Q^{N+1})∞, w_N = t_∞(−1)_N/(Q)_N. P230 (proved): B_j + B_{j+1} = A_j, A_{j+1} = Q^{j+1}(2 + B_j − B_{j+1}). THREE-term in j (v195 had expected first order). Corollary 69 (proved): A₀ = −2W₂(Q), B₀ = 2L(Q), i.e. rule(W₁) = −W₂(Q), rule(LL) = −L(Q) = −LL(−Q).
+- Verified: W₁ = 𝒩⁺, W₂ = 𝒩⁻ for 2r₁² − r₂², r₁ ∈ ¼+ℤ (cones |4n+1| > 4|ν|, |4n+1| < 2|ν|); LL(q) = L(−q).
+- M83 (verified Q¹⁶⁰, not proved): M₃ at 1/Q termwise = −N₃, N₃ = ΣQⁿ(Q²;Q²)_{n−1}/(−Q)_{2n} = ½[Σ_{|j|>3|n|} + ½Σ_{|j|=3|n|}](−1)^{n+j+1}Q^{j²−3n²}. N₃ = Σ Q^{n+1}(Q²;Q²)_n/((aQ;Q²)_{n+1}(bQ;Q²)_{n+1}) at (a,b) = (−1,−Q): a two-parameter family of single series holds σ* (0,0), W₂, L (b = 0) and N₃.
+- What failed: proof through the j-lattice alone (two conditions: size at −∞ and B₀ = Σ(−1)ⁱA_i from decay at +∞; no closed forms along the lattice); Heine on the inner sums (returns the same Lambert double sum).
+- Not searched in the literature: Theorem 216, the two sums of tails, N₃ as companion. Entry in `docs/novelty-markers.md` is "proposed".
+- Not yet checked by the second instance.
+- Next free numbers: addendum v207, Theorem 217, Lemma P231, Observation M84, Corollary 70.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.
 
