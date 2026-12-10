@@ -1597,7 +1597,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Corollary 71 (proved with classical facts on ℚ(√5); Lemma P236 = fundamental domains [−1,1) for b/a at negative norm, [−1/5,1/5) for b/c at positive norm): G₀ = −Σ_𝔞x^{N𝔞} = −Σχ₅(d)x^d/(1−x^d); G₁ = −Σ_{N≡4(5)}x^{(N+1)/5}; G₂ = Σ_{N≡1(5)}x^{(N−1)/5}; G₀(x) = G₀(x⁵) + x⁻¹G₁(x⁵) − xG₂(x⁵). Verified below x⁴⁰⁰ against Σ_{d|M}χ₅(d).
 - Pattern: U_n carries 3n² − b²; Bailey weight with ρ₁ = Q, ρ₂ → 1 (base Q²) → ℚ(√3); one parameter at ∞ → ℚ(√5); both at ∞ → 7n² − b² with 1/(x)∞ (the mock theta functions).
 - Not searched (one web query, nothing found; candidates: Lovejoy–Osburn arXiv:1502.01109 and arXiv:1502.00387 "Mock theta double sums", Patkowski). Entry in novelty-markers.md: proposed.
-- Not yet checked by the second instance.
+- Checked by Gemini Neon (high) (`check_v208_neon.py`; no gap).
 - Next free numbers: addendum v209, Theorem 219, Lemma P237, Observation M84, Corollary 72.
 
 **Rounds 12a, 12b of the stress test and the spot check of v98–v102 (2 Dec 2026, evening).** Nothing violated in either round; the reports are `docs/psi-star-stress-test-v12a.md` and `-v12b.md`. Notes "Stress test (round 12a/12b)" were added to v35, v87, v88 and to v51, v52, v74, v86.

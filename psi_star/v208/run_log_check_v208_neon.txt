@@ -1,0 +1,12 @@
+ok   1. Notation: single-formula U_n == Gaussian-binomial definition for 0 <= n <= 32
+ok   2. Lemma P234 (i) & (ii) directly from Bailey pair definition (n <= 25, below x^250)
+ok   3. Lemma P235: q-Gauss limit, inner sums (r <= 14), and synthetic Bailey pairs (below x^250)
+ok   4. Theorem 218: G_0, G_1, G_2 == U_n sums == (n,b) double sums, and Durfee identity (below x^500)
+ok   5a. Lemma P236: direct O_K associate-class check (uniqueness in both domains & count == r(M), M <= 250)
+ok   5b. Fundamental-domain sums with exact boundary inequalities == G_0, G_1, G_2 (below x^500)
+ok   5c. Corollary 71: r(m), r(5m-1), r(5m+1), Lambert series, and 5-dissection (below x^500)
+ok   6a. Section 4: T_3(Q) identity below Q^500; nonzero below Q^400: T_3=350, G_2=157 (T_3 below Q^500: 440)
+ok   6b. 'What did not work' row 2 (rho_1=Q, rho_2->inf): Bailey sum below Q^200, head=[1, 0, 1, -1, 2, 0, 1, -1, 3, -2]
+ok   6c. 'What did not work' row 3 (pair of F_2 moved to a=1): 1/(1 - x^{2n+1}) formula holds & not polynomial
+time 3.3 s
+ALL OK

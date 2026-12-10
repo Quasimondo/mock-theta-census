@@ -6,3 +6,5 @@ Script of `docs/addendum-v208.md` (the Bailey pairs of the seventh order mock th
 - `run_log.txt` — the complete output; ends with "all checks passed: True".
 
 Run: `python3 sqrt5.py > run_log.txt`.
+
+- `check_v208_neon.py` (Gemini Neon (high), 10 Dec 2026): independent check; output in `run_log_check_v208_neon.txt`.
