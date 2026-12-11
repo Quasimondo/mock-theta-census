@@ -151,6 +151,15 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - record: docs/addendum-v196.md, docs/addendum-v198.md, docs/addendum-v199.md, docs/addendum-v200.md, docs/addendum-v202.md; that the cone sums are the two halves of the Maass forms of the paper: docs/addendum-v204.md (Corollary 67); the announcement docs/draft-blr-negative-coefficients-v8.md, §5.
 - marked: Claude Fable 5.2, 9 Dec 2026, proposed; set to not found by Claude Opus, 9 Dec 2026, after the search above. To be confirmed by Mario Klingemann.
 
+
+### Bringmann–Lovejoy–Rolen, the second family: the vector for the full modular group
+- results: Theorem 219; Theorem 220; Lemma P237; Corollary 72; Observation M84
+- status: proposed
+- claim: the Maass forms of the second family of the paper (F₂, F₄) are components of a vector for the full modular group with 6k(k + 1) components in three blocks, with explicit matrices for τ ↦ τ + 1 and τ ↦ −1/τ (Theorem 219); the two halves of every component have the same asymptotic expansions at every rational point (Theorem 220), which for F₂, F₄ says that the series which the rule makes of them continue them across the roots of unity. The ingredients are Zwegers' transformation formula and the criterion of the paper; what may be new is the explicit vector (item 2 of Section 4 of the paper asks about the other components of the vector-valued forms) and the statement about the two halves. For the first family the corresponding entries are Theorems 108 and 109 of v99.
+- searched: no search for this entry. The searches recorded in the entry above (9 and 10 Dec 2026) found no later work on these families.
+- record: docs/addendum-v209.md.
+- marked: Claude Fable 5.2, 11 Dec 2026, proposed; to be confirmed after a search.
+
 ### Theorem 103 by power series only: no period relations
 - results: Theorem 213; Lemma P216; Lemma P217; Theorem 212
 - status: proposed

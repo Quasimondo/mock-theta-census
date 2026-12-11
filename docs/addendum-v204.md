@@ -36,7 +36,7 @@ F₂(k, ℓ; q) = Σ_{n≥0} (−1)ⁿ(q²; q²)_n·H_n(k, ℓ; 0; q) (the avera
    | u_{(2k+2−2r,β)}, 2 ≤ r ≤ k | q^{Q(a)}·𝒩⁺(q²) | −2𝔔^{−Q(a)}·[rule(B²_r(k, ℓ)) − γ̃_{r−ℓ}](𝔔²) |
 
    So the statements of v196 to v202 about cone sums are statements about the negative coefficients of these Maass forms.
-3. **Observation M82 (verified for k = 1, 2, 3, every component, two points τ, to 3·10⁻¹⁵; §3).** Φ_{a,b}(−1/τ) equals the right side of Zwegers' formula (S) with Φ in place of Φ̂. The cosets on the right are not among the k(k + 1) pairs: the vector (u_{α,β}) is not closed under τ ↦ −1/τ, unlike the vector of the first family (Theorem 108 of v99).
+3. **Observation M82 (verified here for k = 1, 2, 3, every component, two points τ, to 3·10⁻¹⁵; proved, given Theorem 219 of v209: Corollary 72 (a) there; §3).** Φ_{a,b}(−1/τ) equals the right side of Zwegers' formula (S) with Φ in place of Φ̂. The cosets on the right are not among the k(k + 1) pairs: the vector (u_{α,β}) is not closed under τ ↦ −1/τ, unlike the vector of the first family (Theorem 108 of v99).
 4. **k = 1 (§4).** u_{(2,1)}(τ) is half of Cohen's form at 4τ (given Corollary 62 of v200 and Cohen's definition, from memory); its law under τ ↦ −1/(32τ) is verified to 5·10⁻¹⁴.
 
 ---
@@ -90,7 +90,7 @@ F₂(k, ℓ; q) = Σ_{n≥0} (−1)ⁿ(q²; q²)_n·H_n(k, ℓ; 0; q) (the avera
 
 In (S) of v95 §1, −det A = 4pp′ and A⁻¹ℤ²/ℤ² = (ℤ/2p) × (ℤ/2p′), so the right side is a sum over the 4pp′ cosets a′ = (j′/(4p), l′/(4p′)) with j′ and l′ odd, with second argument a.
 
-**Observation M82 (verified for k = 1, 2, 3, every pair (α, β), at τ = 0.3 + 0.9i and −0.4 + 1.1i: differences at most 3·10⁻¹⁵ with |Φ| up to 1.7).**
+**Observation M82 (verified here for k = 1, 2, 3, every pair (α, β), at τ = 0.3 + 0.9i and −0.4 + 1.1i: differences at most 3·10⁻¹⁵ with |Φ| up to 1.7; proved, given Theorem 219 of v209: Corollary 72 (a) there).**
 
     Φ_{a,b}(−1/τ) = (e(B(a, b))/√(4pp′))·Σ_{a′} Φ_{a′,a}(τ),
 
@@ -98,7 +98,7 @@ with Φ, not Φ̂, on both sides. On the right the weight ½ on the edge |p·r�
 
 *What it says.* The K₀-series of every component, also of those of Corollary 67 (c), behaves under τ ↦ −1/τ as Zwegers' theorem says for the completed functions. This is a test of Lemma P225 (iii) that does not use the criterion of the paper. The program was tested first on the first family (k = 1, 2), where the law is Theorem 108 of v99.
 
-*What it does not say.* The cosets a′ have odd numerators over 4p and 4p′, and a_{α,β} = (2α/(4p), 2β/(4p′)) has even ones. So the k(k + 1) functions u_{α,β} are not a vector for the full modular group; they are forms for a subgroup that is not determined here. (For k = 1 see §4.) A vector for the full modular group would contain the Φ_{a′,a}; they have not been looked at.
+*What it does not say.* The cosets a′ have odd numerators over 4p and 4p′, and a_{α,β} = (2α/(4p), 2β/(4p′)) has even ones. So the k(k + 1) functions u_{α,β} are not a vector for the full modular group; they are forms for a subgroup that is not determined here. (For k = 1 see §4.) The vector for the full modular group is in v209 (Theorem 219): it has 6k(k + 1) components in three blocks, the forms u_{α,β} with every α in [0, 2k + 1], the combinations V_{j,l} − V_{j,2p′−l} of the functions Φ_{a′,0}, and their images under τ ↦ τ + 1.
 
 ---
 
@@ -139,7 +139,7 @@ Parts C and D are in double precision. In C the lattice sums are cut at |Q(r)| �
 ## 6. Open
 
 1. The check by the second instance.
-2. The counterpart of Theorem 109 of v99 for the second family: equal asymptotic expansions of the two halves at rational points. It needs the vector for the full modular group, so the functions Φ_{a′,a} of §3.
+2. The counterpart of Theorem 109 of v99 for the second family: equal asymptotic expansions of the two halves at rational points. Done in v209 (Theorem 220), with the vector for the full modular group (Theorem 219 there).
 3. The group of the forms u_{α,β}, and whether the paper states it (I cannot read the paper here; the second instance can).
 4. From v203: a proof of Observation M81 (done in v205); the tilted series of F₄; the series with (q; q²)_n.
 

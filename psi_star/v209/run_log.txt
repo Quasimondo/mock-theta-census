@@ -1,0 +1,38 @@
+A. the Weil representation of the lattice {(n, nu): n = nu mod 2} with Q; the orbit of the k(k+1) vectors under S and T
+ok   k = 1 (order of the discriminant group 192): the orbit has dimension 12 = 6k(k+1); it is spanned by the blocks I, II, III; no u with even beta lies in it
+ok   k = 2 (order of the discriminant group 480): the orbit has dimension 36 = 6k(k+1); it is spanned by the blocks I, II, III; no u with even beta lies in it
+ok   k = 3 (order of the discriminant group 896): the orbit has dimension 72 = 6k(k+1); it is spanned by the blocks I, II, III; no u with even beta lies in it
+B. the matrices
+ok   k = 1: C1 C1^T = (p/2) diag(2,1,..,1), C2^2 = p'/4, K1^2 = p/2, K2^2 = p'/2, K2 symmetric, C Ci = 1, K^2 = 1 (9e-16); S^2 = 1, (ST)^3 = 1 on the 12 components (9e-16)
+ok   k = 2: C1 C1^T = (p/2) diag(2,1,..,1), C2^2 = p'/4, K1^2 = p/2, K2^2 = p'/2, K2 symmetric, C Ci = 1, K^2 = 1 (1e-15); S^2 = 1, (ST)^3 = 1 on the 36 components (2e-15)
+ok   k = 3: C1 C1^T = (p/2) diag(2,1,..,1), C2^2 = p'/4, K1^2 = p/2, K2^2 = p'/2, K2 symmetric, C Ci = 1, K^2 = 1 (4e-15); S^2 = 1, (ST)^3 = 1 on the 72 components (1e-15)
+ok   k = 4: C1 C1^T = (p/2) diag(2,1,..,1), C2^2 = p'/4, K1^2 = p/2, K2^2 = p'/2, K2 symmetric, C Ci = 1, K^2 = 1 (4e-15); S^2 = 1, (ST)^3 = 1 on the 120 components (2e-15)
+ok   k = 5: C1 C1^T = (p/2) diag(2,1,..,1), C2^2 = p'/4, K1^2 = p/2, K2^2 = p'/2, K2 symmetric, C Ci = 1, K^2 = 1 (7e-15); S^2 = 1, (ST)^3 = 1 on the 180 components (3e-15)
+ok   k = 6: C1 C1^T = (p/2) diag(2,1,..,1), C2^2 = p'/4, K1^2 = p/2, K2^2 = p'/2, K2 symmetric, C Ci = 1, K^2 = 1 (1e-14); S^2 = 1, (ST)^3 = 1 on the 252 components (3e-15)
+C. the laws for the K0-series (integer decisions for the weights)
+ok   k = 1, two tau, largest |function| 1.80: symmetries 2e-16; T 2e-16; S on U_a, every even a not in Z^2 (11 classes) 7e-16; S on block II 7e-16; S on U_y, every odd y (12 classes) 9e-16; S on block III folded 8e-16
+ok   k = 2, two tau, largest |function| 2.28: symmetries 1e-16; T 4e-16; S on U_a, every even a not in Z^2 (29 classes) 8e-16; S on block II 1e-15; S on U_y, every odd y (30 classes) 2e-15; S on block III folded 9e-16
+ok   k = 3, two tau, largest |function| 2.61: symmetries 2e-16; T 5e-16; S on U_a, every even a not in Z^2 (55 classes) 1e-15; S on block II 2e-15; S on U_y, every odd y (56 classes) 2e-15; S on block III folded 2e-15
+D. the hypotheses of the criterion (exact)
+ok   k = 1: gamma_M a = a*, gamma_M a* = a mod Z^2, B(a, mu) integral for the shifts mu of b (and mu = 0 for the second argument 0), a1 +- a2 not integral: for the 28 classes of the three blocks
+ok   k = 2: gamma_M a = a*, gamma_M a* = a mod Z^2, B(a, mu) integral for the shifts mu of b (and mu = 0 for the second argument 0), a1 +- a2 not integral: for the 72 classes of the three blocks
+ok   k = 3: gamma_M a = a*, gamma_M a* = a mod Z^2, B(a, mu) integral for the shifts mu of b (and mu = 0 for the second argument 0), a1 +- a2 not integral: for the 136 classes of the three blocks
+ok   k = 4: gamma_M a = a*, gamma_M a* = a mod Z^2, B(a, mu) integral for the shifts mu of b (and mu = 0 for the second argument 0), a1 +- a2 not integral: for the 220 classes of the three blocks
+ok   k = 5: gamma_M a = a*, gamma_M a* = a mod Z^2, B(a, mu) integral for the shifts mu of b (and mu = 0 for the second argument 0), a1 +- a2 not integral: for the 324 classes of the three blocks
+ok   k = 6: gamma_M a = a*, gamma_M a* = a mod Z^2, B(a, mu) integral for the shifts mu of b (and mu = 0 for the second argument 0), a1 +- a2 not integral: for the 448 classes of the three blocks
+ok   k = 7: gamma_M a = a*, gamma_M a* = a mod Z^2, B(a, mu) integral for the shifts mu of b (and mu = 0 for the second argument 0), a1 +- a2 not integral: for the 592 classes of the three blocks
+ok   k = 8: gamma_M a = a*, gamma_M a* = a mod Z^2, B(a, mu) integral for the shifts mu of b (and mu = 0 for the second argument 0), a1 +- a2 not integral: for the 756 classes of the three blocks
+E. frequencies; the first coefficients; rank
+ok   k = 1: 16pp'Q(r) is divisible by 4 in block I and odd in blocks II, III; none of the 12 functions has all coefficients 0 for |Q| <= 6
+ok   k = 2: 16pp'Q(r) is divisible by 4 in block I and odd in blocks II, III; none of the 36 functions has all coefficients 0 for |Q| <= 6
+ok   k = 3: 16pp'Q(r) is divisible by 4 in block I and odd in blocks II, III; none of the 72 functions has all coefficients 0 for |Q| <= 6
+ok   k = 4: 16pp'Q(r) is divisible by 4 in block I and odd in blocks II, III; none of the 120 functions has all coefficients 0 for |Q| <= 6
+ok   k = 5: 16pp'Q(r) is divisible by 4 in block I and odd in blocks II, III; none of the 180 functions has all coefficients 0 for |Q| <= 6
+ok   k = 1: the Fourier coefficients of the 12 functions for |Q| <= 4 (66 exponents, twice the coefficients as integers): rank 12 modulo a prime
+ok   k = 2: the Fourier coefficients of the 36 functions for |Q| <= 4 (135 exponents, twice the coefficients as integers): rank 36 modulo a prime
+ok   k = 3: the Fourier coefficients of the 72 functions for |Q| <= 4 (257 exponents, twice the coefficients as integers): rank 72 modulo a prime
+ok   k = 4: the Fourier coefficients of the 120 functions for |Q| <= 4 (328 exponents, twice the coefficients as integers): rank 120 modulo a prime
+F. k = 1: the components with odd alpha and Cohen's coefficients T(n)
+ok   the coefficient of e(-n u/48) in u_(1,1) (n = 1 mod 48) and u_(3,1) (n = 25 mod 48) is chi(n) T(n)/2, chi = +1 for n = 1, 25 and -1 for n = 49, 73 mod 96: 54 coefficients, |n| <= 960
+time 1 s
+all checks passed: True
