@@ -20,7 +20,7 @@ Notation. As in v211 and v210: τ = t(1 + iσ), ϰ = Re(1/τ) = 1/(t(1 + σ²)),
 3. **Lemma P250 (§2).** Lemmas P246 and P247 of v211 with these constants: g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}[∫₀^{0.2} e^{−σ/τ}σ^{−1/2}𝔟_i(σ)dσ + O(t^{−C}e^{−κ₀ϰ})] for 0 ≤ σ ≤ λ, 𝔟_i analytic and bounded in |σ| ≤ 0.28, and |b_j| ≤ K·j!·0.28^{−j}.
 4. **Theorem 224 (§3).** W\*(n) = W_{⌊√n/4⌋}(n) + O(n^C·e^{0.9·√V·√n}), and 0.9·√V = 0.9067.
 5. **Theorem 225 (§3).** OE(n) = M_{J(n)}(n) + (−1)ⁿ·W_{J′(n)}(n) + O(e^{0.994√n}), J(n) = ⌊0.5162·√n⌋, J′(n) = ⌊√n/4⌋; √V = 1.00744. The error is that of v210 for the main series.
-6. **Observation M85 (the two recipes; §4).** The formal recipe of v45, by which the coefficients α_j, β_j of the note are defined, gives for A = 0 (where the sum is an infinite product by Euler) exactly the known expansion of the product: verified to the order 8 at three rational points. With it the equality a_j = α_j, b_j = β_j for all j is reduced, in a plan that is not a proof, to this statement for all orders; a way to prove it is sketched.
+6. **Observation M85 (the two recipes; §4).** The formal recipe of v45, by which the coefficients α_j, β_j of the note are defined, gives for A = 0 (where the sum is an infinite product by Euler) exactly the known expansion of the product: verified to the order 8 at three rational points. With it the equality a_j = α_j, b_j = β_j for all j is reduced, in a plan that is not a proof, to this statement for all orders; a way to prove it is sketched. Both the observation for all orders and the equality are proved in v213 (Corollary 74 and Theorem 226 there), by another route: the recipe of v45 is justified for real s, where the terms are positive.
 
 ---
 
@@ -106,15 +106,15 @@ with A₀ = π²/20, A₁ = i·Cl₂(π/3)/2, and √(Cl₂(π/3)) = 1.00744. (T
 
 ## 4. Observation M85: the two recipes
 
-The coefficients α_j, β_j of the note are defined by the formal recipe of v45 (`psi_star/v45/formal.py`): in F_s(e^{−h}) = Σ_m s^m·Q^{Am²/2+Bm}/(Q; Q)_m, Q = e^{−h}, the summand is expanded with the series of Lemma P191 of v190, the sum over m is replaced by an integral, and the integral is expanded at the saddle. The coefficients a_j, b_j of the theorems are those of the recipe (R) of v190: the same for the integral of Lemma P184 of v189. They agree for j ≤ 20 (v190).
+The coefficients α_j, β_j of the note are defined by the formal recipe of v45 (`psi_star/v45/formal.py`): in F_s(e^{−h}) = Σ_m s^m·Q^{Am²/2+Bm}/(Q; Q)_m, Q = e^{−h}, the summand is expanded with the series of Lemma P191 of v190, the sum over m is replaced by an integral, and the integral is expanded at the saddle. The coefficients a_j, b_j of the theorems are those of the recipe (R) of v190: the same for the integral of Lemma P184 of v189. They agree for j ≤ 20 (v190), and for every j by Theorem 226 of v213.
 
-**Observation M85 (verified exactly, to the order 8, at s = 1/3, 3/4, 1/6).** For A = 0 and B = 0 the coefficients a₁, a₂, … of the recipe of v45 are those of exp(Σ_{k≥1} B_{2k}·h^{2k−1}·Li_{2−2k}(s)/(2k)!), that is of the expansion e^{Li₂(s)/h}·(1 − s)^{−1/2}·exp(Σ_k …) of the product 1/(s; Q)_∞ = Σ_m s^m/(Q; Q)_m (Euler).
+**Observation M85 (verified here exactly, to the order 8, at s = 1/3, 3/4, 1/6; proved, given Lemma P252 of v213: Corollary 74 there).** For A = 0 and B = 0 the coefficients a₁, a₂, … of the recipe of v45 are those of exp(Σ_{k≥1} B_{2k}·h^{2k−1}·Li_{2−2k}(s)/(2k)!), that is of the expansion e^{Li₂(s)/h}·(1 − s)^{−1/2}·exp(Σ_k …) of the product 1/(s; Q)_∞ = Σ_m s^m/(Q; Q)_m (Euler).
 
 `psi_star/v212/probe_formal.py`: a₁ = 1/24, a₂ = 1/1152, a₃ = −859/414720 at s = 1/3, and all eight coefficients agree at the three points.
 
 **Why this is the point (derivation; not a proof).** e^{−τm²/2} is exactly a Gaussian integral over u (the proof of Lemma P184), so the sum of the note is Σ_m ∫ du e^{−u²/(2τ)}·(z·e^{iu})^m/(Q; Q)_m. The recipe (R) sums over m first, exactly, by Euler, and then expands the integral over u. The recipe of v45 integrates over u first, exactly, and then replaces the sum over m by an integral and expands it. If "replace the sum over m by an integral and expand at the saddle" gives, for the inner sum Σ_m w^m/(Q; Q)_m alone, the expansion of its exact value 1/(w; Q)_∞, as formal series in τ with coefficients analytic in w (this is Observation M85 for all orders and all w), then both recipes are the two iterated expansions of one formal double integral at a non-degenerate critical point, and these agree (the formal version of Fubini's theorem for Gaussian expansions; **classical**, not written out here).
 
-**A way to prove Observation M85 for all orders (derivation).** Let 𝒢(w) be the formal expansion of ∫ w^m/(Q; Q)_m dm. (1) From (1 − Q^m)/(Q; Q)_m = 1/(Q; Q)_{m−1} and the invariance of a formal saddle-point expansion under the shift m ↦ m − 1: 𝒢(w) − 𝒢(wQ) = w·𝒢(w), the equation of 𝒫(w) = 1/(w; Q)_∞. (2) So the quotient ℛ = 𝒢/𝒫, a formal power series in τ with coefficients r_j(w) (the exponential factors agree: the saddle value is Li₂(w)/(2τ)), satisfies ℛ(w·e^{−2τ}) = ℛ(w); comparing powers of τ gives r_j′ = 0 for all j one after the other, so ℛ does not depend on w. (3) The constant series is found at one place, for instance in the limit w → −∞, where Li_{−n}(w) → 0 for n ≥ 1 and Li₂(w) is a quadratic polynomial in log(−w) up to Li₂(1/w), so that the integral over m becomes Gaussian in the limit. Step (3) was not carried out; M85 at three points and v190 for j ≤ 20 say that the constant is 1 to the orders tested.
+**A way to prove Observation M85 for all orders (derivation).** Let 𝒢(w) be the formal expansion of ∫ w^m/(Q; Q)_m dm. (1) From (1 − Q^m)/(Q; Q)_m = 1/(Q; Q)_{m−1} and the invariance of a formal saddle-point expansion under the shift m ↦ m − 1: 𝒢(w) − 𝒢(wQ) = w·𝒢(w), the equation of 𝒫(w) = 1/(w; Q)_∞. (2) So the quotient ℛ = 𝒢/𝒫, a formal power series in τ with coefficients r_j(w) (the exponential factors agree: the saddle value is Li₂(w)/(2τ)), satisfies ℛ(w·e^{−2τ}) = ℛ(w); comparing powers of τ gives r_j′ = 0 for all j one after the other, so ℛ does not depend on w. (3) The constant series is found at one place, for instance in the limit w → −∞, where Li_{−n}(w) → 0 for n ≥ 1 and Li₂(w) is a quadratic polynomial in log(−w) up to Li₂(1/w), so that the integral over m becomes Gaussian in the limit. Step (3) was not carried out, and v213 does not need it (it proves M85 from the positivity of the terms for 0 < s < 1); M85 at three points and v190 for j ≤ 20 say that the constant is 1 to the orders tested.
 
 ---
 
@@ -143,7 +143,7 @@ The formula of Lemma P250 (b) with σ₁ = 0.2 is the one tested numerically in 
 ## 6. Open
 
 1. The check by the second instance (with v210 and v211).
-2. Observation M85 for all orders (§4, step (3)), and with it a_j = α_j, b_j = β_j for all j; the formal Fubini step written out.
+2. Observation M85 for all orders (§4, step (3)), and with it a_j = α_j, b_j = β_j for all j; the formal Fubini step written out. Done in v213 by another route (Corollary 74, Theorem 226 there); the formal Fubini step is not used.
 3. A smaller error in Theorem 225: the estimate of v210 at |σ| = 1 (0.989 is within reach by its Remark 3; anything below about 0.91 needs the minor arcs of v189 and the roots of order 4).
 4. Conjectures 2 and 3 of the note.
 
