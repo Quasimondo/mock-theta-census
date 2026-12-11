@@ -13,3 +13,5 @@ Scripts of `docs/addendum-v188.md`: the growth of the coefficients for d3711.
 - `values_d3711_large.json`: the output of `data.py` (106 kB).
 
 Independent check (Claude Opus, 8 Dec 2026): `check_v188.py` (own code; log `run_log_check_v188.txt`); see the note at the top of the addendum.
+
+Stress test round 22 (Gemini Neon (high), 11 Dec 2026): `stress_v22_neon.py` (standalone script covering all 68 results across `v176`–`v188`, 785.2 s; log `run_log_stress_v22_neon.txt`; report `docs/psi-star-stress-test-v22_neon.md`).

@@ -1,0 +1,143 @@
+
+========================================================================
+SECTION 1 (v176): Lemma P170, Theorems 175–177, Cor 41, Obs M52
+========================================================================
+  [P170(b)] integral phi_theta = theta^2/4 (incl. 3pi/4): max err = 2.30e-41
+  [P170(d)] 1/2 int r^(-1/2+i*tau)/cosh(pi*tau) = 1/(1+r) (r in [0.05,50]): max err = 1.55e-34
+  [P170(b)] grid log|P(s)| - ((B(u+)+th^2/4)/t + C_log): max diff = -1.1734 < 0
+  [P170(c)] |P(s)/2^s - 1|/t across 4 pts (t=0.01..0.0025): max = 7.413
+  [Thm 175 / M52(a) table] (2,-1,0) n=6 t=0.05: |I_n-L_n|=1.44e-16 <= bnd=7.81e-15 (max term 5.0e+01)
+  [Thm 175 / M52(a) table] (1,1,1) n=10 t=0.05: |I_n-L_n|=4.28e-29 <= bnd=6.83e-28 (max term 1.2e+00)
+  [Thm 175 / M52(a) table] (3,2,1) n=4 t=0.05: |I_n-L_n|=3.12e-12 <= bnd=1.45e-11 (max term 1.2e+00)
+  [Thm 175 / M52(a) table] (2,-1,0) n=15 t=0.02: |I_n-L_n|=7.13e-40 <= bnd=1.51e-37 (max term 2.0e+04)
+  [Thm 175 / M52(a) NEW adv] (3,-1,1) n=12 t=0.02: |I_n-L_n|=3.59e-28 <= bnd=6.32e-27 (max term 4.3e+02)
+  [Cor 41] 300+228+194+194=916, 19 forms, min margins 0.689 at (3, -1, 1) and 1.170 at (3, 2, 2); 166/361 neither
+  [Thm 176 / M52(b)] all 194 funcs: max abs err = 1.60e-04, max census kappa err = 7.48e-10
+  [Thm 177 / M52(c)] all 194 funcs: max ext err = 8.57e-04, max|f-2/3|(0.005)=0.0223, slope in [-4.46,0.74]; synthetic s2=-1 -> 0.222222 (2/9=0.222222)
+  Section 1 PASSED in 4.8s
+
+========================================================================
+SECTION 2 (v177): Lemma P171, Theorems 178–180, Cor 42, Obs M53
+========================================================================
+  [Cor 42] 1,115 census cells of fam_179 at odd orders: max |kappa| = 3.68e-05
+  [P171] integer identity (<1e-35), (b) grid excess=-0.312, (c) O(t) ratios=23.58 OK
+  [Thm 178 / M53(a)] e(1/3) (2,-1,0) n=4: |I_n-L_n|=3.89e-08 < bnd=9.59e-07
+  [Thm 178 / M53(a)] e(1/3) (1,1,1) n=7: |I_n-L_n|=2.00e-14 < bnd=9.51e-13
+  [Thm 178 / M53(a)] e(2/5) (2,1,0) n=3: |I_n-L_n|=4.25e-08 < bnd=1.50e-06
+  [Thm 179 / M53(b)] max rel ext errs: e(1/3)=1.38e-03 (194), e(1/5)=1.82e-03 (194), e(2/5)=1.28e-03 (36), e(1/7)=2.16e-03 (36)
+  [Thm 180 / M53(c)] e(1/3) max err=1.54e-03 (194), e(2/5) max err=1.02e-03 (35)
+  [M53(c) EXT] Omega^- != 0 for all 194 funcs & odd N<=21 (18430 vals): min(N<=15)=0.1448 (d4219), min(N<=21)=0.0377 (d3986 at e(14/17))
+  Section 2 PASSED in 58.9s
+
+========================================================================
+SECTION 3 (v178): Lemma P172, Theorems 181–182, Cor 43, Obs M54
+========================================================================
+  [Cor 43] 15 classes, 144 R-type functions, 186 even-order census cells all 1/60 (max err 2.89e-09)
+  [P172] (a) recurrence to q^150 & limits at -1,i,e(1/6), (b) exact (<1e-35), (d) line max log excess=1.28 OK
+  [Thm 181 / M54(a)] all 4 samples x 3 N^2t x 3 J match table digits and O(t^J) scaling
+  [Thm 182 / M54(b)] all 144 at -1: max rel err=4.39e-04; 6 at i: max rel err=1.64e-04
+  [M54(c) EXT] C_f != 0 for all 144 funcs & even N<=28 (12528 vals): min(N<=20)=1.8366 (d966 at -1), min(N<=28)=1.8366 (d966 at e(1/2))
+  Section 3 PASSED in 38.6s
+
+========================================================================
+SECTION 4 (v179): Lemma P173, Theorems 183–184, Cor 44–45, Obs M55
+========================================================================
+  [P173 / Cor 45] Certified Arb 10^6-cell bounds: W(3)<=-0.4477, all 5 S_HH<0, S_v178<=0.3581 < pi^2/15=0.6580 OK
+  [Cor 44] 12 classes, 126 functions, 2,436 census cells all |kappa|<1e-5 (max 9.81e-06)
+  [Thm 183 / M55(a,b)] all 6 two-var samples (J=1,2,3 + 60N terms) match table orders and 10^-13..10^-19 remainders
+  [Thm 184 Rem 2 EXT] sigma(q) identity exact to q^300 & finite-sum identity exact in Q(zeta_N) for all even N<=60
+  [Thm 184 / M55(b)] all 126 at q=-e^-0.0025: 62 +4 / 64 -4, max|f-36terms|=1.53e-05, max|f-f^b|=0.0916
+  [M55(b)] all 8 functions at other even roots (N=4,6,8,10) match f^b and J=3 remainders
+  [M55(c) EXT] f^b != 0 for all 126 funcs & even N<=28 (10962 vals; 5670 for N<=20): min(N<=20)=1.6569, min(N<=28)=1.6569 (d4410 at e(1/8))
+  [M55(d)] all 126 exact to q^1000: max|coeff| in [6.18e+05 (d489), 1.11e+10 (d4495)]
+  Section 4 PASSED in 42.8s
+
+========================================================================
+SECTION 5 (v180): Lemmas P174–P175, Theorems 185–187, Cor 46, Obs M56
+========================================================================
+  [Cor 46] 62 classes / 616 funcs: A=272 (128 probed, 1536 cells=0), B=200 (0 probed), C=144 (66 signed; 126 cells=1/60); 916=598+288+30
+  [P174] (a) bounded w/ t^-1/2 & grows as t^-1/4, t^-1/3 w/o it (N=4,6), (b) exact N<=30, (c) falls ~t^(1/2) OK
+  [P175] all 12 case A forms verified; certified Arb 10^6-cell bounds S_F <= -0.4470 (grid -0.4498) for (a_g,-1,3)
+  [Thm 185 & 186 / M56(a)] all 9 samples (6 case A + 3 case B) match table orders
+  [M56(b)] at q=-e^-0.005: all 272 A max|f-sum|=6.08e-05 (136 +2), all 200 B max|f-sum|=2.61e-05
+  [Thm 187 / M56(b)] all 144 C at -1 max rel err=2.21e-04; 4 signed C at i max rel err=8.68e-05
+  [M56(c) EXT] N<=24 non-zero: A min=0.7579 (N<=20:0.758), B min=0.3504 (N<=20:0.350), C_signed min=1.3347 (N<=20:1.335)
+  Section 5 PASSED in 57.4s
+
+========================================================================
+SECTION 6 (v181): Theorems 188–189, Corollary 47, Observation M57
+========================================================================
+  [Cor 47] exact odd-order split 300+194+222+194+6=916; all 19 forms satisfy Thm 188 hypothesis
+  [Thm 188 / M57(a,b)] e(1/3): 208 max err=1.87e-03, 14 slow=9.91e-03, d451=2.52e-03; q=1:1.87e-04, e(2/5):1.06e-03, e(1/7):1.22e-04
+  [Thm 189 / M57(c)] all 6 at e(1/3) max err=4.61e-07, 2 at e(2/5) max err=1.71e-07
+  [M57(d) EXT] odd N<=21 (21090 Omega^+ vals): min Omega^+=0.0839 (N<=15:0.0839 d3596), min Xi^+=0.4982 (N<=15:0.4982 d1152)
+  Section 6 PASSED in 70.1s
+
+========================================================================
+SECTION 7 (v182): Lemma P176, Obs M58, Thms 190–191, Cor 48, Obs M59
+========================================================================
+  [P176 EXT] (a)-(d) exact flint power series verified to q^420 (extending q^300)
+  [M58] exact nullities mod 2^61-1 verified; d1152 F(t)->1, a1=0.08991483, a2=-0.001187 != a1^2/2=0.004042
+  [Cor 48] 528 vars = 144 pairs (72+48+24) + 60 non-pd + 324 out-of-range; 131 src, 136 dst, 19 double mirrors, 6 of d1152 exact
+  [Thm 190–191 / M59] all 144 pairs at -1 (min drop 3079x): (-q)<=1.95e-09, odd<=1.34e-08, even2<=4.08e-09; N=2,4,6 ~1e-19; e(1/3) ratio=3.24e+16; 1-var=4.46e-20
+  Section 7 PASSED in 53.1s
+
+========================================================================
+SECTION 8 (v183): Lemma P177, Observations M60–M62 (PARI + SnapPy)
+========================================================================
+  [P177(ii) EXT] k_c(v_c) = pi^2/12 + L(-y_c) for c=1..5: max err = 6.05e-122
+  [M60] 93 classes: 999 solutions (counting 1-var+2-var), 101 (field,vol>0) pairs in 33 fields (37 total incl. 4 zero-vol)
+  [P177(iii)] all 24 mirror class pairs among the 93 share identical non-zero volumes to <1e-30
+  [M61] all 6 one-complex-place fields (10 vols): V/B(F) in {6,12,18,24} exact to 9.41e-49
+  [M62] 223,672 SnapPy manifolds scanned: 17/17 matches confirmed to <1e-25 (16/17 shape-field contained; exception m082(1,3) D4 pair L-fn diff=4.01e-51)
+  Section 8 PASSED in 39.7s
+
+========================================================================
+SECTION 9 (v184): Lemma P178, Observations M63–M66
+========================================================================
+  [P178] 48 saddles (20+/8 zero/20-): H err=8.7e-81, G^2=16Gb^2 err=2.7e-76, K err=1.1e-75, 12 rho=(1,1) K exact OK
+  [M63-M65] P(r) max=0.828/X; C(X) err=2.3e-75; json30 err=3.0e-40; M65 fits res=1.7e-15/2.1e-15, h2=3.5e-08, h3=6.0e-05
+  [M66] 10 funcs X~150 OK; 504 vals (126 funcs = 86 2-var + 32 Weeks + 8 0.7916) max rel=0.1703; d694 ratio=2.999966; (2-s1)(2-s2) err=4.1e-56
+  Section 9 PASSED in 34.6s
+
+========================================================================
+SECTION 10 (v185): Lemmas P179–P181, Observations M67–M69
+========================================================================
+  [P179] (a)-(d) verified across all 48 saddles & all 126 funcs to 2.21e-75
+  [P180] (a) 1728 terms err=4.07e-71; (b) 196 cases err=2.65e-69
+  [M67] F_sigma radial limits: eta=1 ext=2.8e-04, e(1/3) ext=3.8e-04, e(1/5)&e(2/5) drop >16x, -1/i/e(1/6) linear, d4201 ext=6.8e-04
+  [M68 EXT] base 640/641: 2pi*c=1.015019/1.015018; EXT 1280/1281: 2pi*c=1.0149605/1.0149604 (tet=1.0149416), beta=0.99586/0.99587
+  [P181 EXT] (a) symbolic in Z[z][[q]] exact to q^120; (b) d437 = E - U*V0 exact to q^250
+  [M69] x=-1/2 exp=i*pi/3 (err=0.0e+00); vol-0 saddles 11pi/24,35pi/24; d437/d457 Z=∓2e^(i*pi/4),±(2/3)e^(i*pi/4); d681 scaled=[0.19,0.30]
+  Section 10 PASSED in 10.4s
+
+========================================================================
+SECTION 11 (v186): Lemma P182, Theorem 192, Observations M70–M71
+========================================================================
+  [P182 & Thm 192 EXT] P182 n=1..12 exact to q^200; Thm 192 (4 funcs), Psi, V_-1 exact to q^300; consec sums M<150 OK
+  [M70] phi match err=0.00e+00, 2 Psi^o formulas err=1.11e-52, 40-period OK, e(-1/7) ext=9.3e-07/3.2e-05
+  [M71 EXT] |Psi^o - asymp|<= 3.52e-03 (N<=1605), EXT N=3201..3205 <= 1.65e-03; mean T/(4Psi^o V^o): d437=1.033+0.013j, d457=1.025+0.042j
+  Section 11 PASSED in 4.2s
+
+========================================================================
+SECTION 12 (v187): Lemma P183, Thms 193–194, Observations M72–M74
+========================================================================
+  [P183 EXT] (a) i<=12, e=-7..7 err=4.4e-61; (b) odd roots err=2.0e-55; (c) even N=2..150 err=2.1e-58
+  [Thm 193 & 194] 35 odd roots err=0.0e+00; 41 even roots err=0.0e+00; |Delta/phi|=[0.108,4.34e-24]
+  [M72] Delta_-1 table N=40..6402 exact; 7 even roots Psi radial err=6.7e-20; mean Delta/(2NPsi)=0.999911-0.000419j
+  [M73] 26-coeff fit res=3.6e-57, c0 err=4.5e-43, max |r|/sqrt(N): odd=1.87<2, even=4.56<5
+  [M74] k=18 2pi*i*X1/tau1=[0.9979, 0.9975, 0.9974, 0.9973], 2pi*i*X2/tau2=[-0.996, -0.996, -1.043, -1.138]
+  Section 12 PASSED in 68.9s
+
+========================================================================
+SECTION 13 (v188): Observations M75–M77 (own 205-dps DFT + 8000-bit Arb fit)
+========================================================================
+  [DFT check] phi_fast_arb vs direct O(N^2) (3 funcs x 4 roots): max rel err = 0.00e+00
+  [242 values] own DFT computed all 242 values (N=1200..4801 @ 215 dps) in 198.7s; vs JSON max rel err = 3.99e-205
+  [Joint fit 8000b] (100.2s) res56=9.54e-157, res32=6.05e-143; c0 err=9.7e-115, d0 err=9.9e-49
+  [M75] 3-corr amp=1.0000024-0.0000028j u1=-0.0011+0.4453j (res=1.2e-07); 4-corr amp=1.0000015-0.0000006j u1=-0.0004+0.4452j (res=2.0e-08)
+  [M76] d_j vs c_i table (I=1,2,4,8; j=10..22) exact; I=8, j=22 quotient = -1.000011-0.000008i
+  [M77] golden saddles (2pi*i*G(phi)=4C/phi^4) & real Weeks root exact; |T3|/N in [0.314,4.47]; 6 windows OK, odd u1=[0.449, 0.445, 0.432]i
+  Section 13 PASSED in 301.6s
+
+ALL REQUESTED SECTIONS ([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]) PASSED in 785.2s!

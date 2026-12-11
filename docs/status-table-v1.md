@@ -244,26 +244,26 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 172 | v175 | proved, given | proved, given Lemma P156 of v161 and Lemma P169; §2 | Lemma P156 (v161), Lemma P169 (v175) | a note at the top of v175 | — |
 | Theorem 173 | v175 | proved, given | proved, given Theorem 172, Theorem 170 of v174 and Theorem 161 (i) of v168; §3 | Theorem 172 (v175), Theorem 170 (v174), Theorem 161 (v168) | a note at the top of v175 | — |
 | Theorem 174 | v175 | proved, given | proved, given Theorem 172 (c), Theorem 165 of v171 and Theorem 161 (i) of v168; §4 | Theorem 172 (v175), Theorem 165 (v171), Theorem 161 (v168) | a note at the top of v175 | — |
-| Theorem 175 | v176 | proved, given | the sum over m; proved, given Lemma P170; §2 | Lemma P170 (v176) |  | — |
-| Theorem 176 | v176 | proved, given | proved, given Theorem 175; §3 | Theorem 175 (v176) |  | — |
-| Theorem 177 | v176 | proved, given | proved, given Theorem 175; §3 | Theorem 175 (v176) |  | — |
-| Theorem 178 | v177 | proved, given | the sum over m; proved, given Lemma P171 and Lemma P170 (d) of v176; §2 | Lemma P171 (v177), Lemma P170 (v176) |  | — |
-| Theorem 179 | v177 | proved, given | the radial limit; proved, given Theorem 178, Lemma P166 of v172 and Lemma P155 of v159; §3 | Theorem 178 (v177), Lemma P166 (v172), Lemma P155 (v159) |  | — |
-| Theorem 180 | v177 | proved, given | proved, given Theorem 178 and Lemma P166 (a) of v172; §3 | Theorem 178 (v177), Lemma P166 (v172) |  | — |
-| Theorem 181 | v178 | proved, given | the alternating sum; proved, given Lemma P172; §2 | Lemma P172 (v178) |  | — |
-| Theorem 182 | v178 | proved, given | proved, given Theorem 181, Lemma P172 and Theorem 161 of v168; §3 | Theorem 181 (v178), Lemma P172 (v178), Theorem 161 (v168) |  | — |
-| Theorem 183 | v179 | proved, given | terms at negative indices; proved, given Lemma P172 of v178 and the proof of Theorem 181 of v178; §2 | Lemma P172 (v178), Theorem 181 (v178) |  | — |
-| Theorem 184 | v179 | proved, given | radial limits and expansions; proved, given Theorem 183; §3 | Theorem 183 (v179) |  | — |
-| Theorem 185 | v180 | proved, given | case A; proved, given Lemma P174 and Theorem 181 of v178; §2 | Lemma P174 (v180), Theorem 181 (v178) |  | — |
-| Theorem 186 | v180 | proved, given | case B; proved, given Lemma P174; §2 | Lemma P174 (v180) |  | — |
-| Theorem 187 | v180 | proved, given | case C with a sign; proved, given the proof of Theorem 171 of v174 and Lemma P172 (a) of v178; §3 | Theorem 171 (v174), Lemma P172 (v178) |  | — |
-| Theorem 188 | v181 | proved, given | a factor (−q) without a sign and a factor 1/(−q); proved, given Lemma P166 (a) of v172, Lemma P167 of v174 and the proof of Theorem 169 of v174; §1 | Lemma P166 (v172), Lemma P167 (v174), Theorem 169 (v174) |  | — |
-| Theorem 189 | v181 | proved, given | two factors (−q) without signs; proved, given Lemma P166 (a) of v172; §2 | Lemma P166 (v172) |  | — |
-| Theorem 190 | v182 | proved, given | the mirror, bounded functions; proved, given Theorem 183 of v179 and Theorems 185, 186 of v180; §2 | Theorem 183 (v179), Theorem 185 (v180), Theorem 186 (v180) |  | — |
-| Theorem 191 | v182 | proved, given | the mirror, growing functions; proved, given Theorem 181 of v178, the proof of Theorem 182 of v178 and Lemmas P167, P168 of v174; §2 | Theorem 181 (v178), Theorem 182 (v178), Lemma P167 (v174), Lemma P168 (v174) |  | — |
-| Theorem 192 | v186 | proved | a single sum; proved; §1 |  |  | — |
-| Theorem 193 | v187 | proved, given | the roots of odd order; proved, given Theorem 156 of v165; §2 | Theorem 156 (v165) |  | — |
-| Theorem 194 | v187 | proved, given | the roots of even order; proved, given Theorem 184 of v179; §3 | Theorem 184 (v179) |  | — |
+| Theorem 175 | v176 | proved, given | the sum over m; proved, given Lemma P170; §2 | Lemma P170 (v176) | a note at the top of v176 | — |
+| Theorem 176 | v176 | proved, given | proved, given Theorem 175; §3 | Theorem 175 (v176) | a note at the top of v176 | — |
+| Theorem 177 | v176 | proved, given | proved, given Theorem 175; §3 | Theorem 175 (v176) | a note at the top of v176 | — |
+| Theorem 178 | v177 | proved, given | the sum over m; proved, given Lemma P171 and Lemma P170 (d) of v176; §2 | Lemma P171 (v177), Lemma P170 (v176) | a note at the top of v177 | — |
+| Theorem 179 | v177 | proved, given | the radial limit; proved, given Theorem 178, Lemma P166 of v172 and Lemma P155 of v159; §3 | Theorem 178 (v177), Lemma P166 (v172), Lemma P155 (v159) | a note at the top of v177 | — |
+| Theorem 180 | v177 | proved, given | proved, given Theorem 178 and Lemma P166 (a) of v172; §3 | Theorem 178 (v177), Lemma P166 (v172) | a note at the top of v177 | — |
+| Theorem 181 | v178 | proved, given | the alternating sum; proved, given Lemma P172; §2 | Lemma P172 (v178) | a note at the top of v178 | — |
+| Theorem 182 | v178 | proved, given | proved, given Theorem 181, Lemma P172 and Theorem 161 of v168; §3 | Theorem 181 (v178), Lemma P172 (v178), Theorem 161 (v168) | a note at the top of v178 | — |
+| Theorem 183 | v179 | proved, given | terms at negative indices; proved, given Lemma P172 of v178 and the proof of Theorem 181 of v178; §2 | Lemma P172 (v178), Theorem 181 (v178) | a note at the top of v179 | — |
+| Theorem 184 | v179 | proved, given | radial limits and expansions; proved, given Theorem 183; §3 | Theorem 183 (v179) | a note at the top of v179 | — |
+| Theorem 185 | v180 | proved, given | case A; proved, given Lemma P174 and Theorem 181 of v178; §2 | Lemma P174 (v180), Theorem 181 (v178) | a note at the top of v180 | — |
+| Theorem 186 | v180 | proved, given | case B; proved, given Lemma P174; §2 | Lemma P174 (v180) | a note at the top of v180 | — |
+| Theorem 187 | v180 | proved, given | case C with a sign; proved, given the proof of Theorem 171 of v174 and Lemma P172 (a) of v178; §3 | Theorem 171 (v174), Lemma P172 (v178) | a note at the top of v180 | — |
+| Theorem 188 | v181 | proved, given | a factor (−q) without a sign and a factor 1/(−q); proved, given Lemma P166 (a) of v172, Lemma P167 of v174 and the proof of Theorem 169 of v174; §1 | Lemma P166 (v172), Lemma P167 (v174), Theorem 169 (v174) | a note at the top of v181 | — |
+| Theorem 189 | v181 | proved, given | two factors (−q) without signs; proved, given Lemma P166 (a) of v172; §2 | Lemma P166 (v172) | a note at the top of v181 | — |
+| Theorem 190 | v182 | proved, given | the mirror, bounded functions; proved, given Theorem 183 of v179 and Theorems 185, 186 of v180; §2 | Theorem 183 (v179), Theorem 185 (v180), Theorem 186 (v180) | a note at the top of v182 | — |
+| Theorem 191 | v182 | proved, given | the mirror, growing functions; proved, given Theorem 181 of v178, the proof of Theorem 182 of v178 and Lemmas P167, P168 of v174; §2 | Theorem 181 (v178), Theorem 182 (v178), Lemma P167 (v174), Lemma P168 (v174) | a note at the top of v182 | — |
+| Theorem 192 | v186 | proved | a single sum; proved; §1 |  | a note at the top of v186 | — |
+| Theorem 193 | v187 | proved, given | the roots of odd order; proved, given Theorem 156 of v165; §2 | Theorem 156 (v165) | a note at the top of v187 | — |
+| Theorem 194 | v187 | proved, given | the roots of even order; proved, given Theorem 184 of v179; §3 | Theorem 184 (v179) | a note at the top of v187 | — |
 | Theorem 195 | v189 | proved | the parity term; proved; §6 |  | a note at the top of v189 | — |
 | Theorem 196 | v189 | proved | the arc at q = 1; proved; §7 |  | a note at the top of v189 | — |
 | Theorem 197 | v190 | proved, given | the parity term to every order; proved, given Theorem 195 of v189; §4 | Theorem 195 (v189) | a note at the top of v190 | — |
@@ -2039,162 +2039,162 @@ Check: check note, `psi_star/v175/check_v175.py`; stress-test note. In the conso
 
 ### v176. addendum v176 (the functions below the termwise bound at q = 1: a sign (−1)^m on a variable with the factor (−q)_m removes the interior maximum, and the sum over m becomes its value at the boundary, 1/(1 + 2y^b), up to exponentially small terms; so the 194 census functions with the factors (−q)_m, (−q)_n and a sign grow with the exponent of the single sum over n, which for 166 functions of the class "neither" is again a dilogarithm value that is not rational, and the 194 functions with (−q)_m, 1/(−q)_n and a sign tend to 2/3; with this, all 916 functions of sign-twist type are settled at q = 1, and all 361 of the class "neither" have a proved exponent)
 
-Check: check note, `psi_star/v176/check_v176.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v176/check_v176.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 175 | proved, given | the sum over m; proved, given Lemma P170; §2 | Lemma P170 (v176) |  | — |
-| Theorem 176 | proved, given | proved, given Theorem 175; §3 | Theorem 175 (v176) |  | — |
-| Theorem 177 | proved, given | proved, given Theorem 175; §3 | Theorem 175 (v176) |  | — |
-| Lemma P170 | proved | proved; §1 |  |  | — |
-| Observation M52 | numerical | verified; §4 |  |  | — |
-| Corollary 41 | proved, given | proved, given Theorems 176, 177, Theorems 168, 169 of v173, v174 and Lemma P155 of v159; §4 | Theorem 176 (v176), Theorem 177 (v176), Theorem 168 (v173), Theorem 169 (v174), Lemma P155 (v159) |  | — |
+| Theorem 175 | proved, given | the sum over m; proved, given Lemma P170; §2 | Lemma P170 (v176) | a note at the top of v176 | — |
+| Theorem 176 | proved, given | proved, given Theorem 175; §3 | Theorem 175 (v176) | a note at the top of v176 | — |
+| Theorem 177 | proved, given | proved, given Theorem 175; §3 | Theorem 175 (v176) | a note at the top of v176 | — |
+| Lemma P170 | proved | proved; §1 |  | a note at the top of v176 | — |
+| Observation M52 | numerical | verified; §4 |  | a note at the top of v176 | — |
+| Corollary 41 | proved, given | proved, given Theorems 176, 177, Theorems 168, 169 of v173, v174 and Lemma P155 of v159; §4 | Theorem 176 (v176), Theorem 177 (v176), Theorem 168 (v173), Theorem 169 (v174), Lemma P155 (v159) | a note at the top of v176 | — |
 
 ### v177. addendum v177 (a sign on a variable with the factor (−q)_m at the roots of unity of odd order: the contour of v176 in the block index, with the same gain e^{−π²/((2a+1)N²t)}; the 194 census functions with (−q)_m, 1/(−q)_n and a sign have the radial limit f°(ζ), the regularised value of v159, at every root of odd order, which proves Observation M39 for this type; and the 194 functions with two factors (−q) and a sign grow there like e^{k_c(v_c)/(N²t)} with an explicit constant)
 
-Check: check note, `psi_star/v177/check_v177.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v177/check_v177.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 178 | proved, given | the sum over m; proved, given Lemma P171 and Lemma P170 (d) of v176; §2 | Lemma P171 (v177), Lemma P170 (v176) |  | — |
-| Theorem 179 | proved, given | the radial limit; proved, given Theorem 178, Lemma P166 of v172 and Lemma P155 of v159; §3 | Theorem 178 (v177), Lemma P166 (v172), Lemma P155 (v159) |  | — |
-| Theorem 180 | proved, given | proved, given Theorem 178 and Lemma P166 (a) of v172; §3 | Theorem 178 (v177), Lemma P166 (v172) |  | — |
-| Lemma P171 | proved | proved; §1 |  |  | — |
-| Observation M53 | numerical | verified; §4 |  |  | — |
-| Corollary 42 | proved, given | proved, given Theorems 179, 180; §4 | Theorem 179 (v177), Theorem 180 (v177) |  | — |
+| Theorem 178 | proved, given | the sum over m; proved, given Lemma P171 and Lemma P170 (d) of v176; §2 | Lemma P171 (v177), Lemma P170 (v176) | a note at the top of v177 | — |
+| Theorem 179 | proved, given | the radial limit; proved, given Theorem 178, Lemma P166 of v172 and Lemma P155 of v159; §3 | Theorem 178 (v177), Lemma P166 (v172), Lemma P155 (v159) | a note at the top of v177 | — |
+| Theorem 180 | proved, given | proved, given Theorem 178 and Lemma P166 (a) of v172; §3 | Theorem 178 (v177), Lemma P166 (v172) | a note at the top of v177 | — |
+| Lemma P171 | proved | proved; §1 |  | a note at the top of v177 | — |
+| Observation M53 | numerical | verified; §4 |  | a note at the top of v177 | — |
+| Corollary 42 | proved, given | proved, given Theorems 179, 180; §4 | Theorem 179 (v177), Theorem 180 (v177) | a note at the top of v177 | — |
 
 ### v178. addendum v178 (two factors 1/(−q) at the roots of unity of even order, one variable with an odd quadratic coefficient: its blocks of N terms alternate, and the contour of v176 and v177 shows that its sum is minus the sum of its terms continued to negative indices, up to a power of t; this gives the limits of 144 census functions of R type in 15 classes, all with the exponent 1/60, as finite sums of the fifth-order constants; it contains the classes (1, ±1, 2) of v166 to v168 with a new and uniform proof, and it completes the functions that stay below the termwise bound)
 
-Check: check note, `psi_star/v178/check_v178.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v178/check_v178.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 181 | proved, given | the alternating sum; proved, given Lemma P172; §2 | Lemma P172 (v178) |  | — |
-| Theorem 182 | proved, given | proved, given Theorem 181, Lemma P172 and Theorem 161 of v168; §3 | Theorem 181 (v178), Lemma P172 (v178), Theorem 161 (v168) |  | — |
-| Lemma P172 | proved, given | proved, given the proof of Theorem 161 and Lemma P162 of v168; §1 | Theorem 161 (v168), Lemma P162 (v168) |  | — |
-| Observation M54 | numerical | verified; §4 |  |  | — |
-| Corollary 43 | proved, given | §4: (i) proved; (ii) proved, given Lemma P173 (b) of v179, which proves the inequality S < π²/15 by bounds on the cells of a grid [labels of the parts, from the statement] | Lemma P173 (v179) |  | — |
+| Theorem 181 | proved, given | the alternating sum; proved, given Lemma P172; §2 | Lemma P172 (v178) | a note at the top of v178 | — |
+| Theorem 182 | proved, given | proved, given Theorem 181, Lemma P172 and Theorem 161 of v168; §3 | Theorem 181 (v178), Lemma P172 (v178), Theorem 161 (v168) | a note at the top of v178 | — |
+| Lemma P172 | proved, given | proved, given the proof of Theorem 161 and Lemma P162 of v168; §1 | Theorem 161 (v168), Lemma P162 (v168) | a note at the top of v178 | — |
+| Observation M54 | numerical | verified; §4 |  | a note at the top of v178 | — |
+| Corollary 43 | proved, given | §4: (i) proved; (ii) proved, given Lemma P173 (b) of v179, which proves the inequality S < π²/15 by bounds on the cells of a grid [labels of the parts, from the statement] | Lemma P173 (v179) | a note at the top of v178 | — |
 
 ### v179. addendum v179 (two factors 1/(−q) at the roots of unity of even order, both quadratic coefficients odd: both variables alternate, and a contour in two variables shows that the double sum is the sum of its terms continued to negative indices in both variables, up to any power of t; so the 126 census functions of this kind have at every root of even order the radial limit f^♭(ζ), a finite sum in ℤ[ζ], and an asymptotic expansion in t to all orders; the case of one variable contains σ(q) of Andrews, Dyson and Hickerson; the inequality that v178 had only on a grid is proved by a finite computation)
 
-Check: check note, `psi_star/v179/check_v179.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v179/check_v179.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 183 | proved, given | terms at negative indices; proved, given Lemma P172 of v178 and the proof of Theorem 181 of v178; §2 | Lemma P172 (v178), Theorem 181 (v178) |  | — |
-| Theorem 184 | proved, given | radial limits and expansions; proved, given Theorem 183; §3 | Theorem 183 (v179) |  | — |
-| Lemma P173 | proved, given | the inequalities; proved, given the computation of §1: bounds on the cells of a grid, with the grid values in ball arithmetic |  |  | — |
-| Observation M55 | numerical | verified; §4 |  |  | — |
-| Corollary 44 | proved, given | the census; proved, given Theorem 184, Lemma P173 (a) and, for the roots of odd order, Theorem 156 of v165; §4 | Theorem 184 (v179), Lemma P173 (v179), Theorem 156 (v165) |  | — |
-| Corollary 45 | proved, given | v178 completed; proved, given Lemma P173 (b) | Lemma P173 (v179) |  | — |
+| Theorem 183 | proved, given | terms at negative indices; proved, given Lemma P172 of v178 and the proof of Theorem 181 of v178; §2 | Lemma P172 (v178), Theorem 181 (v178) | a note at the top of v179 | — |
+| Theorem 184 | proved, given | radial limits and expansions; proved, given Theorem 183; §3 | Theorem 183 (v179) | a note at the top of v179 | — |
+| Lemma P173 | proved, given | the inequalities; proved, given the computation of §1: bounds on the cells of a grid, with the grid values in ball arithmetic |  | a note at the top of v179 | — |
+| Observation M55 | numerical | verified; §4 |  | a note at the top of v179 | — |
+| Corollary 44 | proved, given | the census; proved, given Theorem 184, Lemma P173 (a) and, for the roots of odd order, Theorem 156 of v165; §4 | Theorem 184 (v179), Lemma P173 (v179), Theorem 156 (v165) | a note at the top of v179 | — |
+| Corollary 45 | proved, given | v178 completed; proved, given Lemma P173 (b) | Lemma P173 (v179) | a note at the top of v179 | — |
 
 ### v180. addendum v180 (a factor (−q) at the roots of unity of even order: the weights (−q)_g vanish at ζ for g ≥ N/2, so the sum over such a variable is finite up to any power of t; with the alternating sum of v178 this gives 272 census functions as bounded there with an explicit limit; two factors (−q) give the terminating series at ζ itself, 200 functions; Theorem 171 of v174 holds with a sign on the growing variable, 66 functions; with v179 all 916 sign-twist functions of the census now have a proved leading behaviour at every root of even order)
 
-Check: check note, `psi_star/v180/check_v180.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v180/check_v180.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 185 | proved, given | case A; proved, given Lemma P174 and Theorem 181 of v178; §2 | Lemma P174 (v180), Theorem 181 (v178) |  | — |
-| Theorem 186 | proved, given | case B; proved, given Lemma P174; §2 | Lemma P174 (v180) |  | — |
-| Theorem 187 | proved, given | case C with a sign; proved, given the proof of Theorem 171 of v174 and Lemma P172 (a) of v178; §3 | Theorem 171 (v174), Lemma P172 (v178) |  | — |
-| Lemma P174 | proved | the weights (−q)_g; proved; §1 |  |  | — |
-| Lemma P175 | proved, given | the inequality S_F < 0; proved for b ≥ 0 and for α = 1; for α = 3 and b = −1 proved, given the computation of §1 on the cells of a grid |  |  | — |
-| Observation M56 | numerical | verified; §4 |  |  | — |
-| Corollary 46 | proved, given | the census; proved, given Theorem 185, Theorem 186, Theorem 187, Lemma P175 and Theorem 171 of v174; §4 | Theorem 185 (v180), Theorem 186 (v180), Theorem 187 (v180), Lemma P175 (v180), Theorem 171 (v174) |  | — |
+| Theorem 185 | proved, given | case A; proved, given Lemma P174 and Theorem 181 of v178; §2 | Lemma P174 (v180), Theorem 181 (v178) | a note at the top of v180 | — |
+| Theorem 186 | proved, given | case B; proved, given Lemma P174; §2 | Lemma P174 (v180) | a note at the top of v180 | — |
+| Theorem 187 | proved, given | case C with a sign; proved, given the proof of Theorem 171 of v174 and Lemma P172 (a) of v178; §3 | Theorem 171 (v174), Lemma P172 (v178) | a note at the top of v180 | — |
+| Lemma P174 | proved | the weights (−q)_g; proved; §1 |  | a note at the top of v180 | — |
+| Lemma P175 | proved, given | the inequality S_F < 0; proved for b ≥ 0 and for α = 1; for α = 3 and b = −1 proved, given the computation of §1 on the cells of a grid |  | a note at the top of v180 | — |
+| Observation M56 | numerical | verified; §4 |  | a note at the top of v180 | — |
+| Corollary 46 | proved, given | the census; proved, given Theorem 185, Theorem 186, Theorem 187, Lemma P175 and Theorem 171 of v174; §4 | Theorem 185 (v180), Theorem 186 (v180), Theorem 187 (v180), Lemma P175 (v180), Theorem 171 (v174) | a note at the top of v180 | — |
 
 ### v181. addendum v181 (the roots of unity of odd order, completed for the sign-twist functions: with a factor (−q) without a sign and a factor 1/(−q), the sum over the second variable is a convergent geometric series over the blocks, and f is a constant Ω⁺(ζ) times the sum E_β of the first, 222 census functions; two factors (−q) without signs have their maximiser in the interior, 6 functions with the exponent 1/120; with v165, v172, v177 and v180 every one of the 916 sign-twist functions of the census now has a proved leading behaviour at every root of unity)
 
-Check: check note, `psi_star/v181/check_v181.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v181/check_v181.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 188 | proved, given | a factor (−q) without a sign and a factor 1/(−q); proved, given Lemma P166 (a) of v172, Lemma P167 of v174 and the proof of Theorem 169 of v174; §1 | Lemma P166 (v172), Lemma P167 (v174), Theorem 169 (v174) |  | — |
-| Theorem 189 | proved, given | two factors (−q) without signs; proved, given Lemma P166 (a) of v172; §2 | Lemma P166 (v172) |  | — |
-| Observation M57 | numerical | verified; §3 |  |  | — |
-| Corollary 47 | proved, given | the census; proved, given Theorems 188, 189; §3 | Theorem 188 (v181), Theorem 189 (v181) |  | — |
+| Theorem 188 | proved, given | a factor (−q) without a sign and a factor 1/(−q); proved, given Lemma P166 (a) of v172, Lemma P167 of v174 and the proof of Theorem 169 of v174; §1 | Lemma P166 (v172), Lemma P167 (v174), Theorem 169 (v174) | a note at the top of v181 | — |
+| Theorem 189 | proved, given | two factors (−q) without signs; proved, given Lemma P166 (a) of v172; §2 | Lemma P166 (v172) | a note at the top of v181 | — |
+| Observation M57 | numerical | verified; §3 |  | a note at the top of v181 | — |
+| Corollary 47 | proved, given | the census; proved, given Theorems 188, 189; §3 | Theorem 188 (v181), Theorem 189 (v181) | a note at the top of v181 | — |
 
 ### v182. addendum v182 (the class of d1152, two factors (−q) with the form (2, −1, 2): no identity with modular or fifth-order functions is found, and the expansion at q = 1 is not that of a modular form; instead a mirror: replacing the index of an alternating variable by its negative turns a factor 1/(−q) with the coefficient 3 into a factor (−q) with the coefficient 2, and the two functions agree to all orders in t at every root of unity of even order; 144 such pairs are in the census, and the six functions of the class of d1152 are the double mirrors of six bounded functions with two factors 1/(−q))
 
-Check: check note, `psi_star/v182/check_v182.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v182/check_v182.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 190 | proved, given | the mirror, bounded functions; proved, given Theorem 183 of v179 and Theorems 185, 186 of v180; §2 | Theorem 183 (v179), Theorem 185 (v180), Theorem 186 (v180) |  | — |
-| Theorem 191 | proved, given | the mirror, growing functions; proved, given Theorem 181 of v178, the proof of Theorem 182 of v178 and Lemmas P167, P168 of v174; §2 | Theorem 181 (v178), Theorem 182 (v178), Lemma P167 (v174), Lemma P168 (v174) |  | — |
-| Lemma P176 | proved | relations in the class of d1152; proved; §1 |  |  | — |
-| Observation M58 | numerical | no identity found; verified; §1 |  |  | — |
-| Observation M59 | numerical | verified; §3 |  |  | — |
-| Corollary 48 | proved, given | the census; proved, given Theorems 190, 191, Lemmas P173 of v179 and P175 of v180; §3 | Theorem 190 (v182), Theorem 191 (v182), Lemma P173 (v179) |  | — |
+| Theorem 190 | proved, given | the mirror, bounded functions; proved, given Theorem 183 of v179 and Theorems 185, 186 of v180; §2 | Theorem 183 (v179), Theorem 185 (v180), Theorem 186 (v180) | a note at the top of v182 | — |
+| Theorem 191 | proved, given | the mirror, growing functions; proved, given Theorem 181 of v178, the proof of Theorem 182 of v178 and Lemmas P167, P168 of v174; §2 | Theorem 181 (v178), Theorem 182 (v178), Lemma P167 (v174), Lemma P168 (v174) | a note at the top of v182 | — |
+| Lemma P176 | proved | relations in the class of d1152; proved; §1 |  | a note at the top of v182 | — |
+| Observation M58 | numerical | no identity found; verified; §1 |  | a note at the top of v182 | — |
+| Observation M59 | numerical | verified; §3 |  | a note at the top of v182 | — |
+| Corollary 48 | proved, given | the census; proved, given Theorems 190, 191, Lemmas P173 of v179 and P175 of v180; §3 | Theorem 190 (v182), Theorem 191 (v182), Lemma P173 (v179) | a note at the top of v182 | — |
 
 ### v183. addendum v183 (the saddle volumes of v159 against hyperbolic 3-manifolds: every saddle of a sign-twist sum gives an element of the Bloch group of a number field; in the six fields with one complex place the volumes are 6, 12, 18 or 24 times |d|^{3/2}ζ_F(2)/(4π²)^{n−1}; 17 of the 101 volumes are, up to a factor 1, 2 or 4, volumes of manifolds of the SnapPy census to 25 digits, among them the three smallest closed manifolds: Weeks, Meyerhoff and m007(3,1); and the non-rational growth exponents 0.0024569 and 0.0017469 at odd order are the values of the Rogers dilogarithm at the real place of the fields whose complex place gives the volumes of the Weeks and of the Meyerhoff manifold)
 
-Check: check note, `psi_star/v183/check_v183.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v183/check_v183.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Lemma P177 | proved | the saddles as elements of the Bloch group; proved; §1 |  |  | — |
-| Observation M60 | numerical | the fields; verified, with exact factorisations; §2 |  |  | — |
-| Observation M61 | numerical | the fields with one complex place; verified to 25 digits; §2 |  |  | — |
-| Observation M62 | numerical | manifolds of the census; verified to 25 digits; §3 |  |  | — |
+| Lemma P177 | proved | the saddles as elements of the Bloch group; proved; §1 |  | a note at the top of v183 | — |
+| Observation M60 | numerical | the fields; verified, with exact factorisations; §2 |  | a note at the top of v183 | — |
+| Observation M61 | numerical | the fields with one complex place; verified to 25 digits; §2 |  | a note at the top of v183 | — |
+| Observation M62 | numerical | manifolds of the census; verified to 25 digits; §3 |  | a note at the top of v183 | — |
 
 ### v184. addendum v184 (the limit values of the 126 functions with two factors 1/(−q) at e(−h/p) for p → ∞: every saddle of the finite sum gives a term X^β e^{λX} times a power series in 1/X times a finite sum at the root of unity e(p/2h), with X = p/h; these finite sums are the values of a partner series with factors 1/(q; q²) at the roots where it converges, and of its terminating mirror at the roots of odd order; the roots of even and of odd order have the same saddles and the same power series; the volume of the Weeks manifold is the growth rate of 32 functions and the second rate of d3711)
 
-Check: check note, `psi_star/v184/check_v184.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v184/check_v184.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Lemma P178 | proved | the saddles of the two forms; (i) to (iii) proved here, (iv) proved in v185, Lemma P179; §1 |  |  | — |
-| Observation M63 | derivation | the term of a saddle; derivation in §2, verified |  |  | — |
+| Lemma P178 | proved | the saddles of the two forms; (i) to (iii) proved here, (iv) proved in v185, Lemma P179; §1 |  | a note at the top of v184 | — |
+| Observation M63 | derivation | the term of a saddle; derivation in §2, verified |  | a note at the top of v184 | — |
 | Observation M64 | derivation | edge terms; derivation in §3, verified |  |  | — |
-| Observation M65 | numerical | d3711 = (3, −1, 3; +, +; d = e = −1) at high precision; verified; §4.1 |  |  | — |
-| Observation M66 | numerical | the census; verified; §4.2, §4.3 |  |  | — |
+| Observation M65 | numerical | d3711 = (3, −1, 3; +, +; d = e = −1) at high precision; verified; §4.1 |  | a note at the top of v184 | — |
+| Observation M66 | numerical | the census; verified; §4.2, §4.3 |  | a note at the top of v184 | — |
 
 ### v185. addendum v185 (the open questions of v184: the two partner sums of a saddle are the sums of one summand over the positive and over the negative quadrant, and they are the radial limits of one series in the disc, as the two finite sums of f are; the mirror of a saddle in closed form, with λ − λ♭ and G/G♭; the partner of d3711 grows at e(−1/N) with the volume of the regular ideal tetrahedron as rate, so −1/X does not lead back to f; the unidentified term of d437 has the rate 0, the power N^{3/2} and the phase e^{iπN/3}, and it is not a term of a saddle of the list)
 
-Check: check note, `psi_star/v185/check_v185.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v185/check_v185.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Lemma P179 | proved | the mirror of a saddle in closed form; proved; §1 |  |  | — |
-| Lemma P180 | proved | the negative quadrant; proved; §2 |  |  | — |
-| Lemma P181 | proved | a series identity and a decomposition of d437; proved; §5 |  |  | — |
-| Observation M67 | numerical | the partner is the boundary function of one series; verified; §3 |  |  | — |
-| Observation M68 | numerical | the partner at e(−1/N); verified; §4 |  |  | — |
-| Observation M69 | numerical | the term of d437; verified; §5 |  |  | — |
+| Lemma P179 | proved | the mirror of a saddle in closed form; proved; §1 |  | a note at the top of v185 | — |
+| Lemma P180 | proved | the negative quadrant; proved; §2 |  | a note at the top of v185 | — |
+| Lemma P181 | proved | a series identity and a decomposition of d437; proved; §5 |  | a note at the top of v185 | — |
+| Observation M67 | numerical | the partner is the boundary function of one series; verified; §3 |  | a note at the top of v185 | — |
+| Observation M68 | numerical | the partner at e(−1/N); verified; §4 |  | a note at the top of v185 | — |
+| Observation M69 | numerical | the term of d437; verified; §5 |  | a note at the top of v185 | — |
 
 ### v186. addendum v186 (the classical objects inside d437: the four functions (1, −1, 3; −, +; d = 1) are Rogers' false theta function with its m-th term weighted by the m-th partial sum of a divisor series; there is no mock theta function in them; at the roots of odd order the false theta function is of the size N^{1/2} and the divisor series of the size N, and the term of rate 0 of v185 is four times their product)
 
-Check: check note, `psi_star/v186/check_v186.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v186/check_v186.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 192 | proved | a single sum; proved; §1 |  |  | — |
-| Lemma P182 | proved | a tail of the false theta series; proved; §1 |  |  | — |
-| Observation M70 | proved in part | the values at the roots of odd order; proved in part: the algebra proved here, the equality with φ proved in v187, Theorem 193, given Theorem 156 of v165; §3 | Theorem 156 (v165) |  | — |
-| Observation M71 | proved in part | sizes, and the term of rate 0; verified here; proved in part: the size of Ψ° is Corollary 54 of v193; §4 |  |  | — |
+| Theorem 192 | proved | a single sum; proved; §1 |  | a note at the top of v186 | — |
+| Lemma P182 | proved | a tail of the false theta series; proved; §1 |  | a note at the top of v186 | — |
+| Observation M70 | proved in part | the values at the roots of odd order; proved in part: the algebra proved here, the equality with φ proved in v187, Theorem 193, given Theorem 156 of v165; §3 | Theorem 156 (v165) | a note at the top of v186 | — |
+| Observation M71 | proved in part | sizes, and the term of rate 0; verified here; proved in part: the size of Ψ° is Corollary 54 of v193; §4 |  | a note at the top of v186 | — |
 
 ### v187. addendum v187 (the factor 4 is exact: at every root of unity the four functions (1, −1, 3; −, +; d = 1) are a sum over the negative indices of the single sum of v186, plus 4Ψ°V° at odd order and plus an explicit product Δ at even order; Observation M70 of v186 is proved; the terms of rate 0 of v185 are these two products and one saddle of volume 0; and the growth of the coefficients of the leading series reproduces them)
 
-Check: check note, `psi_star/v187/check_v187.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v187/check_v187.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 193 | proved, given | the roots of odd order; proved, given Theorem 156 of v165; §2 | Theorem 156 (v165) |  | — |
-| Theorem 194 | proved, given | the roots of even order; proved, given Theorem 184 of v179; §3 | Theorem 184 (v179) |  | — |
-| Lemma P183 | proved | the single sum on all integers; proved; §1 |  |  | — |
-| Observation M72 | proved in part | the size of Δ, and the false theta function at even order; verified here; proved in part: the value of Ψ is Theorem 199 of v191, its size Corollary 54 of v193; §4 |  |  | — |
-| Observation M73 | numerical | all terms of rate 0 down to the order N; verified; §5 |  |  | — |
-| Observation M74 | numerical | the series knows the terms of rate 0; verified; §6 |  |  | — |
+| Theorem 193 | proved, given | the roots of odd order; proved, given Theorem 156 of v165; §2 | Theorem 156 (v165) | a note at the top of v187 | — |
+| Theorem 194 | proved, given | the roots of even order; proved, given Theorem 184 of v179; §3 | Theorem 184 (v179) | a note at the top of v187 | — |
+| Lemma P183 | proved | the single sum on all integers; proved; §1 |  | a note at the top of v187 | — |
+| Observation M72 | proved in part | the size of Δ, and the false theta function at even order; verified here; proved in part: the value of Ψ is Theorem 199 of v191, its size Corollary 54 of v193; §4 |  | a note at the top of v187 | — |
+| Observation M73 | numerical | all terms of rate 0 down to the order N; verified; §5 |  | a note at the top of v187 | — |
+| Observation M74 | numerical | the series knows the terms of rate 0; verified; §6 |  | a note at the top of v187 | — |
 
 ### v188. addendum v188 (the growth of the coefficients for d3711, whose leading term is a pair of saddles in two variables: the leading series has one neighbour, the pair of saddles of volume 0, with the amplitude 2G to 2·10⁻⁶; the series of the edge term is the leading series over again, with the constant −1; the leading series does not see the edge term; and the terms of rate 0 are four, two of them saddles at golden-ratio points on the excluded lines, one of which is the expansion at q = 1 of the double mirror of v182)
 
-Check: check note, `psi_star/v188/check_v188.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v188/check_v188.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Observation M75 | numerical | the leading series and the saddles of volume 0; verified; §2 |  |  | — |
-| Observation M76 | numerical | the edge series is the leading series over again; verified; §3 |  |  | — |
-| Observation M77 | numerical | the terms of rate 0; verified; §4 |  |  | — |
+| Observation M75 | numerical | the leading series and the saddles of volume 0; verified; §2 |  | a note at the top of v188 | — |
+| Observation M76 | numerical | the edge series is the leading series over again; verified; §3 |  | a note at the top of v188 | — |
+| Observation M77 | numerical | the terms of rate 0; verified; §4 |  | a note at the top of v188 | — |
 
 ### v189. addendum v189 (a proof of the parity term of the odd-even partitions: OE(n) is the integral over a short arc at q = 1 plus (−1)ⁿ·C₀·n^{−3/4}·e^{√(Vn)}·cos(√(Vn) + 3π/8), V = Cl₂(π/3), with an error bound; the tool is an integral of Mordell's type for 𝒪 in which the rest of the circle is bounded by a plain majorant)
 
