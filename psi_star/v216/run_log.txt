@@ -1,0 +1,26 @@
+A. Lemma P261
+ok   w^(m(m+1)/2) and z6^(m(m+1)/2) as sums of characters (m < 12, m < 24)
+ok   the decompositions of O(w e^(-tau)), O(z6 e^(-tau)) and G^xi_c(tau) = conj G^(conj xi)_(conj c)(conj tau) at three tau   largest relative difference 1.65e-47
+B. Lemma P260
+ok   the remainder after K - 1 Bernoulli terms divided by the K-th is 1 + O(|tau|) (K = 1, 2, 3; xi = w, w^2; two points; sigma = 0, 1, -2, and 3.8 inside the disc; t = 0.002, 0.001)   largest deviation/|tau| = 5.26   [24 s]
+C. the recipe (R_N) in general form
+ok   N' = 1: exponent, constant and the first coefficients at q = 1 and q = -1 (alpha_1 = -sqrt5/40, alpha_2 = 0.0215625, beta_1 = -17 sqrt3 i/216)
+ok   N' = 2: the exponent iV/8, the constants and b_1, b_2 of v215 for c = z, -z
+D. order 6
+ok   the six saddles: value iV/18, the saddle equation
+ok   Lemma P263 (a): (G e^(-iV/(18 tau))/const - sum_(j<J) b_j tau^j)/(b_J tau^J) = 1 + O(|tau|), J = 1..4, six (xi, c), sigma = 0, 0.5, 1, 2, 3.8, t = 0.02, 0.01   largest deviation/|tau| = 54.2   [25 s]
+ok   Lemma P263 (b): t log|G| <= V/72 + 3 t log(1/t) for sigma = -0.3, -1, -2, -3.8   largest t log|G| = -0.002292, V/72 = 0.0141
+     d+_0, d+_1 = (1.50343014942686e-51 + 1.3363823550461e-51j), (0.774899011218882 + 0.774899011218882j)
+     d-_0, d-_1 = (0.645245371023925 + 0.645245371023925j), (0.0776109559695881 - 0.0776109559695881j)
+ok   order 6: d+_0 = 0, d+_1 = e^(i pi/4) 3^(1/12), d-_0 = e^(i pi/4) 3^(-1/12) (the closed forms of v48)
+ok   the identity behind d+_0 = 0: a^(1/3) c^(2/3) + a^(2/3) b^(1/3) = b^(2/3) c^(1/3), a b c = 1, 1 + a b = b for a, b, c = 2 sin(10, 50, 70 degrees)
+ok   Corollary 79: |O(z6 e^(-t)) - the two exponentials with J terms| <= 2 (|d+_J| + |d-_J|) t^J, J = 1..4   t = 0.04: 0.745 0.792 0.632 0.598;  t = 0.02: 0.947 0.811 0.859 0.749;  t = 0.01: 0.988 0.858 0.951 0.87
+E. order 3
+ok   the six saddles: value pi^2/180, the saddle equation
+ok   Lemma P264 (a): (G e^(-pi^2/(180 tau))/const - sum_(j<J) b_j tau^j)/(b_J tau^J) = 1 + O(|tau|), J = 1..4, six (xi, c), sigma = 0, +-0.5, +-1, t = 0.02, 0.01   largest deviation/|tau| = 8.39   [27 s]
+ok   Lemma P264 (b): t log|G| <= 0.483/9 + 3 t log(1/t) for |sigma| = 1, 1.5, 2, 3, 3.8   largest t log|G| = 0.03884, 0.483/9 = 0.05367, pi^2/360 = 0.02742
+     d_0 = (1.23799183847266 + 0.506192245964817j),  d_0^2 = (1.27639320225002 + 1.25332373840518j)
+ok   order 3: d_0^2 = 3/2 - sqrt5/10 + i (sqrt3/2 + sqrt15/10), d_1/d_0 = -11 sqrt5/40 - i sqrt3/20, d_2/d_0 = 4089/3200 + 17 i sqrt15/160 (the closed forms of v48)
+ok   Corollary 78: (O(w e^(-t)) e^(-pi^2/(180 t)) - sum_(j<J) d_j t^j)/(d_J t^J) -> 1, J = 1..4   t = 0.04: 0.9288 0.8382 0.7938 0.7405;  t = 0.02: 0.9613 0.9101 0.8819 0.8478;  t = 0.01: 0.9797 0.9523 0.9362 0.9164
+time 28 s
+all checks passed: True

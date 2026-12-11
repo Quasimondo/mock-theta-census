@@ -225,6 +225,7 @@ cd ../v212 && python3 explicit.py && python3 probe_formal.py   # explicit consta
 cd ../v213 && python3 recipes.py                              # the two recipes for the coefficients agree (exact, 18 s; mpmath)
 cd ../v214 && python3 large_orders.py 60 && python3 state_integral.py   # exact coefficients to the order 60, large orders (10 s; python-flint, mpmath); state integrals against the series (45 s; numpy)
 cd ../v215 && python3 fourth.py                               # the fourth roots of unity: integral, product, recipe, expansions (40 s; mpmath)
+cd ../v216 && python3 orders36.py                             # the orders 3 and 6: characters, product, general recipe, expansions (28 s; mpmath)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

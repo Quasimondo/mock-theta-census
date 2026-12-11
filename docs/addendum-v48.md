@@ -25,7 +25,7 @@ Notation. 𝒪(q) = Σ_{m≥0} q^{m(m+1)/2}/(q²;q²)_m = Σ OE(n)qⁿ, the gene
 2. **Closed forms at N = 3, 4, 6 (verified by PSLQ at 120 digits; §3).**
    - N = 3: c₀² = 3/2 − √5/10 + i·(√3/2 + √15/10), c₁/c₀ = −11√5/40 − i√3/20, c₂/c₀ = 4089/3200 + 17i√15/160. This confirms the stress test's fitted values, including the real part of c₂/c₀ that it could not identify.
    - N = 4: the two constants are (3(2 ± √3))^{−1/4}, and the first coefficients are those published by Folsom–Males–Rolen–Storzer for v₁, with z = −w.
-   - N = 6: c₀⁻ = e^{πi/4}·3^{−1/12}, and **c₀⁺ = 0**.
+   - N = 6: c₀⁻ = e^{πi/4}·3^{−1/12}, and **c₀⁺ = 0**. (The expansions at N = 3 and N = 6 are proved to every order in v216, Theorems 228 and 229, and c₀⁺ = 0 is Corollary 79 there.)
 3. **The irregularity at sixth roots of unity is explained (§4).** At ζ = e(1/6) the exponential e^{+iCl₂/(18w)} has leading constant zero. Its series starts one order later, w·e^{iCl₂/(18w)}·(c₁⁺ + …) with c₁⁺ = e^{πi/4}·3^{1/12}. A fit of the form C·e^{E/w} to such a function returns a shifted exponent, which is what the stress test saw.
 4. **Large orders (verified to 10⁻¹²–10⁻¹⁵; §5).**
    - The Borel singularity −2π²/5 of the q = 1 series is the second solution x = (3 + √5)/2 of the saddle equation (1 − x)² = x. The Stokes constant is 1/π. This answers open item 3 of v45.
