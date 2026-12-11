@@ -109,7 +109,7 @@ This is the picture of the stress test's P3.9 and P3.10, now with all constants.
   c₃/c₀ = −1137419√5/384000 − i·195559√3/192000,
   c₄/c₀ = 939698507/20480000 + i·5229373√15/1536000.
 
-**N = 4, ζ = i** (in ℚ(√3, i)):
+**N = 4, ζ = i** (in ℚ(√3, i); the expansion with these constants and coefficients is proved in v215, Theorem 227 and Corollary 77, to every order):
 
 | E | c₀ | c₁/c₀ | c₂/c₀ | c₃/c₀ |
 |---|---|---|---|---|
