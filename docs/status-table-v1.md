@@ -2505,7 +2505,7 @@ Check: **not yet checked**. In the consolidated documents: no.
 | Corollary 75 | proved, given | the series of the note; proved, given Theorem 226 | Theorem 226 (v213) |  | — |
 | Corollary 76 | proved, given | the parity; proved, given Lemma P254 and Theorem 226 | Lemma P254 (v213), Theorem 226 (v213) |  | — |
 
-### v214. addendum v214 (the odd-even partitions: the large orders of the coefficients α_j, β_j; with v213 the large-order relation of v48 becomes a relation of each series with itself, verified to 20 digits at the order 60; the saddles on all sheets; a singularity of the split integrand that cancels in the product; the rate Cl₂ of the β_j is not proved; the summability theorem of Fantini and Wheeler as a route)
+### v214. addendum v214 (the odd-even partitions: the large orders of the coefficients α_j, β_j; with v213 the large-order relation of v48 becomes a relation of each series with itself, verified to 20 digits at the order 60; the saddles on all sheets; a singularity of the split integrand that cancels in the product; the rate Cl₂ of the β_j is not proved; the summability theorem of Fantini and Wheeler as a route, with a numerical test: the state integral J₀ is its series in the cut plane, and jumps by 2i times the partner series)
 
 Check: **not yet checked**. In the consolidated documents: no.
 

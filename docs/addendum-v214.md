@@ -1,4 +1,4 @@
-# Mock theta search: addendum v214 (the odd-even partitions: the large orders of the coefficients α_j, β_j; with v213 the large-order relation of v48 becomes a relation of each series with itself, verified to 20 digits at the order 60; the saddles on all sheets; a singularity of the split integrand that cancels in the product; the rate Cl₂ of the β_j is not proved; the summability theorem of Fantini and Wheeler as a route)
+# Mock theta search: addendum v214 (the odd-even partitions: the large orders of the coefficients α_j, β_j; with v213 the large-order relation of v48 becomes a relation of each series with itself, verified to 20 digits at the order 60; the saddles on all sheets; a singularity of the split integrand that cancels in the product; the rate Cl₂ of the β_j is not proved; the summability theorem of Fantini and Wheeler as a route, with a numerical test: the state integral J₀ is its series in the cut plane, and jumps by 2i times the partner series)
 
 Session of 11 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v213.md`. Task: record the growth of the coefficients β_j at q = −1 and try to prove that its rate is Cl₂(π/3).
 
@@ -21,7 +21,7 @@ Notation. As in v213: α_j = 2^j·a_j(½, ¼; (√5 − 1)/2) and β_j = 2^j·a_
 3. **Lemma P255 (proved; §2).** The saddles of Φ₁ and Φ_i on all sheets of the dilogarithm and their values: A₀ + 2π²ℤ and 9π²/20 + 2π²ℤ at q = 1; A₁ + π²ℤ and Ā₁ + π²ℤ at q = −1. The nearest other value is at the distance 2π²/5, resp. V. These are the numbers S above.
 4. **A singularity that cancels (verified; §3).** If the Bernoulli terms of the recipe are dropped (the dilogarithm and the factor (1 − x)^{−1/2} alone), the coefficients grow at the rate |A| (V/2 = 0.5075 at q = −1, π²/20 = 0.4935 at q = 1), not V or 2π²/5. The point responsible is the branch point of the dilogarithm, the end m = 0 of the sum. So the two factors into which every proof so far splits the integrand are each singular at a distance where their product is not.
 5. **The rate is not proved (§4).** Proved remain |β_j| ≤ K·j!·0.28^{−j} (v212) and |α_j| ≤ K·j!·0.26^{−j} (v210). The method of v210 to v212 cannot pass the distance of the branch point (0.653 and 0.329 in that picture). No argument from the proved expansions in the sector can show a singularity either (§4).
-6. **The paper of Fantini and Wheeler (§5; literature, read in full).** arXiv:2410.20973 proves Borel–Laplace summability for formal Gaussian integrals of Faddeev's dilogarithm to a power B times a Gaussian with coefficient A, for positive integers A ≠ B, and identifies the sum with a combination of state integrals; the figure-eight knot is (A, B) = (1, 2). Both of our series belong to the pair (2, 1), but with half-integers where the paper has integers (a factor e(jz) with j = −½; at q = −1 also the sheet label m ∈ ½ + ℤ), so neither is covered as stated. And the theorem gives directions of singularities, not their positions: the rates would need the jump computation of the paper's examples, for which Propositions K and K′ (v48, v49) are the inputs. A plan with five steps; nothing of it is done.
+6. **The paper of Fantini and Wheeler (§5; literature, read in full).** arXiv:2410.20973 proves Borel–Laplace summability for formal Gaussian integrals of Faddeev's dilogarithm to a power B times a Gaussian with coefficient A, for positive integers A ≠ B, and identifies the sum with a combination of state integrals; the figure-eight knot is (A, B) = (1, 2). Both of our series belong to the pair (2, 1), but with half-integers where the paper has integers (a factor e(jz) with j = −½; at q = −1 also the sheet label m ∈ ½ + ℤ), so neither is covered as stated. And the theorem gives directions of singularities, not their positions: the rates would need the jump computation of the paper's examples, for which Propositions K and K′ (v48, v49) are the inputs. A plan with five steps; nothing of it is done. A numerical test agrees with what the theorem would give: the state integral J₀ of v43 matches its series through Re w < 0, and beyond the negative real axis differs from it by 2i times the partner series (to 10⁻⁶), the constant 1/π of item 2 seen in the integral.
 
 ---
 
@@ -140,6 +140,27 @@ So both series belong to the pair (2, 1), with two parameters at half-integers w
 2. *The rate.* By the proof of Proposition K′, J₀ = E₀·G(1; q) − O₀·G(−1; q). For real τ > 0 the series E₀, G(±1; q) are real and O₀ is i times a real series, so Im J₀ = −(O₀/i)·G(−1; q), of the exact order e^{−31π²/(20τ)} if J₂ is as in v49 §3. If J₀ is the sum from above, this is half the jump across the positive real axis: a singularity at +8π²/5 and none before it, as observed in v49 §4. The jump across the negative axis, at −2π²/5, needs the same formulas on the other side (Re τ_FW < 0, their integrals I⁻), that is Proposition J of v43 continued to |q| > 1. From the two jumps the radius of convergence 2π²/5 and the constant 1/π of Observation M86 would follow, by an argument that the support of the jump is the set of singularities (to be written).
 3. *q = −1.* The same with Proposition K of v48; the first ray is arg τ = π/2, on the boundary of the half-plane of g_i, so the jump has to be computed for the state integrals, which are analytic across it.
 
+**A test of item 1 and of the constant (verified; `state_integral.py`).** The state integrals J₀, J₂ of Proposition J (v43) are analytic for −3π/2 < arg w < π/2 (the cut of Faddeev's function is the positive imaginary axis of w; q = e^{−w}). If the variant of the theorem holds, each is the Borel sum of its series from the directions −π < ϑ < 0, in that whole region. The script computes them on |w| = 0.2 in 18 directions from arg w = 1.0 down to −4.3, through Re w < 0, by the trapezoidal rule in double precision on up to 52 lines per point (accepted if at least three lines agree to 10⁻⁹; they agree to 10⁻¹¹), and compares with T₀ = c₀e^{A₀/w}·Σ_{j<20} α_jw^j and T₂ = c₀e^{−A₀/w}·Σ_{j<20} α_j(−w)^j, cut at the smallest term 4.7·10⁻¹⁰. With S = 2π²/5:
+
+| arg w | \|J₀/T₀ − 1\| | 2·e^{S·cos(arg w)/\|w\|} | \|J₂/T₂ − 1\| | 2·e^{−S·cos(arg w)/\|w\|} |
+|---|---|---|---|---|
+| 1.0 | 2.7·10⁻¹⁰ | | 4.61·10⁻⁵ | 4.7·10⁻⁵ |
+| 0.5 | 2.5·10⁻¹⁰ | | 5.80·10⁻⁸ | 6.0·10⁻⁸ |
+| −0.5 | 2.5·10⁻¹⁰ | | 8.3·10⁻¹⁰ | |
+| −1.3 | 3.0·10⁻¹⁰ | | 3.9·10⁻¹⁰ | |
+| −2.3 | 5.5·10⁻¹⁰ | 3.9·10⁻⁶ | 2.6·10⁻¹⁰ | |
+| −π | 2.62·10⁻⁹ | 5.4·10⁻⁹ | 2.4·10⁻¹⁰ | |
+| −3.6 | 3.94·10⁻⁸ | 4.1·10⁻⁸ | 2.5·10⁻¹⁰ | |
+| −3.9 | 1.18·10⁻⁶ | 1.2·10⁻⁶ | 2.6·10⁻¹⁰ | |
+| −4.1 | 2.33·10⁻⁵ | 2.4·10⁻⁵ | 2.7·10⁻¹⁰ | |
+| −4.3 | 7.27·10⁻⁴ | 7.3·10⁻⁴ | 2.9·10⁻¹⁰ | |
+
+- J₀ equals its truncated series to the size of the smallest term from arg w = 1.0 to −2.3, far into Re w < 0, where e^{A₀/w} is exponentially small; J₂ does from −0.25 to −4.3.
+- Beyond the negative real axis, the ray of the singularity −2π²/5, J₀ − T₀ is the partner term: (J₀ − T₀)/(c₀·e^{(A₀+S)/w}·Σ α_j(−w)^j) = 1.00002i at arg w = −π (half, on the ray), 1.517i, 1.957i, 1.99962i, 2.00003i, 2.00000i at −3.3, −3.6, −3.9, −4.1, −4.3 (the last to 10⁻⁶). For J₂ and the ray arg w = 0 of its singularity +2π²/5: (J₂ − T₂)/(c₀·e^{−(A₀+S)/w}·Σ α_jw^j) = −1.731i, −1.973i, −2.00002i at arg w = 0.25, 0.5, 1.0.
+- So the jump of J₀ across the ray is 2i times the series at −w, which is the constant κ = 2i/(2πi) = 1/π of Observation M86, found here from the integral and there from the coefficients.
+
+What the test does not do: Proposition J is proved for Re w > 0 only, so for Re w < 0 the quadrature is checked by the agreement of the lines alone; one radius; double precision; the direction arg w = 0.8 for J₂ had too few lines. It is evidence that the two state integrals are the Borel sums in the cut plane, as the paper's theorem would give, not a proof.
+
 Needed: (a) Theorem 3.4 for j = −½ and m ∈ ½ + ℤ, by an argument that the proof applies, or from the authors; (b) the identification of the integrals J_k of Proposition J (v43) with their I_{m,ℓ}; (c) the algorithm in one direction on each side; (d) the bilinear formulas in the other half-plane; (e) the step from jumps to singularities. None of this is done here. **The rates are not "proved, given the paper" today.** What the reading gives is that the question is of a kind that has just been solved for the figure-eight knot, by a method whose inputs (state integrals with bilinear formulas) exist in the repository since v43, v48 and v49.
 
 ---
@@ -155,12 +176,14 @@ Needed: (a) Theorem 3.4 for j = −½ and m ∈ ½ + ℤ, by an argument that th
 | κ(60) − κ(59) | 2.2·10⁻²⁰, 8.7·10⁻²⁰ | part B |
 | saddles for −3 ≤ a ≤ 3, both points | equation and value to 10⁻³⁰ | part C |
 | rate without the Bernoulli terms, j = 40 | 0.508127 (V/2 = 0.507471), 0.494119 (π²/20 = 0.493480) | part D |
+| \|J₀/T₀ − 1\| on \|w\| = 0.2, arg w from 1.0 to −2.3 | 2.4·10⁻¹⁰ to 5.5·10⁻¹⁰ (smallest term 4.7·10⁻¹⁰) | `state_integral.py`, part A |
+| (J₀ − T₀)/(partner term) at arg w = −4.3; (J₂ − T₂)/(partner term) at arg w = 1.0 | 2.00000i; −2.00002i | `state_integral.py`, part B |
 
 ---
 
 ## 7. Open
 
-1. The rate V of the β_j and the rate 2π²/5 of the α_j; Observation M86 as a theorem. The steps (a) to (e) of §5, first at q = 1. A test that can be made before any proof: the state integral J₀ against the series for arg τ outside the right half-plane (the paper predicts the expansion in the plane cut along the negative imaginary axis); v49 §3 tested up to arg w = 1.
+1. The rate V of the β_j and the rate 2π²/5 of the α_j; Observation M86 as a theorem. The steps (a) to (e) of §5, first at q = 1. The numerical test of §5 (J₀, J₂ against their series in the cut plane, the jumps ±2i) agrees with the prediction; the same test at q = −1 with the integrals J_{±1} of Proposition K is not made.
 2. The same at q = −1, where the sheet label is a half-integer and the first Stokes ray is the imaginary axis.
 3. With either: cuts of the two series at their smallest terms (the clause on optimal truncation in Conjecture 1), and the convergence of the Bessel series for fixed n (v49).
 4. For the second instance: Lemma P255 (the sign and parity bookkeeping); that the recursion of part A is the recipe (S); the reading of §3.
@@ -169,4 +192,4 @@ Needed: (a) Theorem 3.4 for j = −½ and m ∈ ½ + ℤ, by an argument that th
 
 ## Scripts
 
-`psi_star/v214/large_orders.py` with `run_log.txt` (order 60; 4 checks, 10 seconds; python-flint, mpmath; imports `../v45/formal.py`); `psi_star/v214/README.md`.
+`psi_star/v214/large_orders.py` with `run_log.txt` (order 60; 4 checks, 10 seconds; python-flint, mpmath; imports `../v45/formal.py`); `psi_star/v214/state_integral.py` with `state_integral_log.txt` (4 checks, 45 seconds; numpy; imports `large_orders.py`); `psi_star/v214/README.md`.

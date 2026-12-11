@@ -8,4 +8,6 @@ Addendum: `docs/addendum-v214.md` (Lemma P255, Observation M86).
   - Part C: Lemma P255, the saddles on the sheets −3 ≤ a ≤ 3 and their values.
   - Part D (printed, no check): the same recursion without the Bernoulli terms; the rate is |A| (V/2, resp. π²/20), not V, resp. 2π²/5.
 
+- `state_integral.py` with `state_integral_log.txt`: 4 checks, 45 seconds. Needs numpy (and python-flint, mpmath through `large_orders.py`). The state integrals J₀, J₂ of Proposition J (v43) by the trapezoidal rule in double precision on |w| = 0.2, arg w from 1.0 to −4.3, against their optimally truncated series (addendum §5): agreement to the smallest term where no Stokes ray has been crossed, and the differences ±2i times the partner term beyond the rays.
+
 Run: `python3 large_orders.py 60 > run_log.txt` (`python3 large_orders.py 30` takes 2 seconds). The log ends with "all checks passed: True".
