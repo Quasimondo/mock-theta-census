@@ -1,0 +1,59 @@
+Round 21 Adversarial Stress Test (Gemini Neon (high), 11 Dec 2026)
+Scope: v159–v175 (17 addenda, all 59 results)
+Loaded census2: 4843 total candidates, 916 sign-twist without coupling.
+
+=== Section 1 (v159): Lemma P155, Observation M39, Observation M40 ===
+  [PASS] 254 quantum functions, 24 classes, 17 distinct volumes, 6 edge classes, Weeks/2G/d900/d1151 exact
+  [PASS] Lemma P155: (i) identity, fast Bluestein vs O(N^2) (<1e-65), and 16-period direct series
+  [PASS] Observation M39: 4 two-1/(-q) funcs (max rel 6.46e-04) + d900 in Arb (max rel 1.49e-03)
+  [PASS] Observation M40: all 24 classes at N=401,801,1601 (max non-osc err 2.07e-05, osc 1.33e-04), d1151 (2pi*c=-6.42e-05, beta=1.0043); all 254 at N<=801 (245/254 < 3e-3, 9 in osc 1.328182 classes) [44.9s]
+
+=== Section 2 (v160): Observation M41 + 5th-order non-match ===
+  [PASS] Observation M41: 916 funcs / 93 classes / exact split; 24 zero-vol max |2pi*c|=0.0185 (d376); 89 growing reps max err 0.0174; d459 osc [-2.72,-1.19]; 0/24 match shifted 5th-order (60 coeffs) [22.8s]
+
+=== Section 3 (v161): Lemma P156, Corollary 32, Lemma P157 ===
+  [PASS] Lemma P156 (4 classes), Corollary 32 (all 6 + compact to q^300), Lemma P157 (SymPy exact), rank 35/35, Rogers pentagonal to q^300 [2.6s]
+
+=== Section 4 (v162): Theorem 153 ===
+  [PASS] Theorem 153 (a)-(d) + (A),(B),(U) + S_d + Remark 5 to q^350; max|Theta|<200=8, max|Theta'|<200=12 [1.0s]
+
+=== Section 5 (v163): Lemma P158, Theorem 154, Theorem 155 ===
+  [PASS] Lemma P158 (i)-(iii) + ADH, Theorem 154 (all 6), Theorem 155 (all 3 + C0), class C z-family (all 6), rank 54/54 for all 12 to q^350 [3.0s]
+
+=== Section 6 (v164): Observation M42 ===
+  [PASS] Observation M42: Thm 154 <1e-55 at t=0.0125,0.0065,0.003; cancellation 10^59->10^25; cX=0.16463 (pi^2/60=0.16449), cP=0.41136 (pi^2/24=0.41123), X/f0-> 5.23698 vs 5.23607 [4.3s]
+
+=== Section 7 (v165): Theorem 156, Observation M43 ===
+  [PASS] Theorem 156 (proof inequalities + 300 funcs: 1525 odd Q, 252 even non-Q); Observation M43: f1/f0->-1.618034, (X-2f0+2f1)/(t*f0)->13.7180 vs 6phi+4=13.7082 [6.3s]
+
+=== Section 8 (v166): P159, Thm 157, P160, Thm 158, Cor 33, M44 ===
+  [PASS] Lemma P159 (i)-(iii), Thm 157 (q^250), Lemma P160 (max |Tn|/bnd=0.0215), Thm 158 & Cor 33 (J<=8), M44(a),(b) (ords at J=2,6,10: 1.22,2.39,3.54) [18.1s]
+
+=== Section 9 (v167): Lemma P161, Theorem 159, Corollary 34 ===
+  [PASS] Lemma P161 (a)-(e), Theorem 159 (f1/f0->-1.618034, |f0|t^.5 e^(-pi^2/60t)~0.932), Corollary 34 all 12 funcs (max err 7.64e-04) [0.9s]
+
+=== Section 10 (v168): P162, Thm 160, Thm 161, Cor 35, M45 (ext N<=30) ===
+  [PASS] Lemma P162, Thm 160, Thm 161 (i, e(1/6), e(1/10), e(3/10)), Cor 35 at i (max rel 4.84e-05), M45 extended to 95 roots N<=30 (min mod at N=22..30: [14.48, 14.27, 10.65, 18.32, 3.36]) [33.7s]
+
+=== Section 11 (v169): P163, Thm 162, M46 (ext N<=50), Cor 36, Thm 163 ===
+  [PASS] P163, Thm 162, M46 exact in Q(zeta_N) for ALL 263 primitive even roots N<=50 (207 non-5, 56 div-5); Cor 36 (q^250 + zeta=-1); Thm 163 all 6 funcs (max err 1.09e-06) [40.9s]
+
+=== Section 12 (v170): P164, Thm 164, Cor 37 exact in Q(zeta_N) for N <= 80 ===
+  [PASS] Lemma P164, Theorem 164, Corollary 37 exact in Q(zeta_N) for ALL 663 primitive even roots N<=80 (535 non-5, 128 div-5) + direct CF + Schur match [4.4s]
+
+=== Section 13 (v171): P165, Thm 165, Cor 38, M47 (ext N<=24) ===
+  [PASS] P165, Thm 165 & Cor 38 (all 6 at -1 + Remark 1 at i), M47(a) d1243/(t*d1151)->0.250000, M47(b) extended N<=24 (unique zero d1243 at -1) [6.5s]
+
+=== Section 14 (v172): P166, Thm 166, M48 (ext odd N <= 25) ===
+  [PASS] Lemma P166, Thm 166 (e(1/3), e(2/5), e(1/7), max rel 5.17e-06), M48 extended odd N<=25 (min mod 0.8950 at (3, 1, 349)) [22.0s]
+
+=== Section 15 (v173): Theorem 167, Theorem 168, Observation M49 ===
+  [PASS] Theorem 167, Theorem 168, Observation M49: 6544 cells, 0 above, exact 420(192+228)/1580/4544, q=1 228/194/194, 181 non-rat neither [11.1s]
+
+=== Section 16 (v174): P167, Thm 169, Thm 170, P168, Thm 171, Cor 39, M50 ===
+  [PASS] P167, P168, Thm 169 all 194 (max err 3.55e-06), Thm 170 all 30 (max err 9.88e-06) + Rem 2 (q^120), Thm 171 all 66 (max err 3.81e-05), Cor 39, M50 ext (N<=16 zeros, N<=22 min 66-const=1.1681) [15.7s]
+
+=== Section 17 (v175): P169, Thm 172, Thm 173, Thm 174, Cor 40, M51 (ext N<=160) ===
+  [PASS] P169 (s<=12, N<=30), Thm 172 (q^300, all 45 pairs), Thm 173 (45 roots N<=20, max def 1.08e-41), Thm 174 (Arb 172(c) rel 1.21e-106), Cor 40, M51(a) ext N<=160 (3320 zeros, 1890 for N<=120, 0 extra), M51(b) ranks exact [34.3s]
+
+ALL 17 SECTIONS (59 RESULTS, v159–v175) PASSED in 272.5 s!

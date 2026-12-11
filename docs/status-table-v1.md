@@ -222,28 +222,28 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 150 | v156 | proved, given | proved, given Lemma P135 of v151; §3 | Lemma P135 (v151) | a note at the top of v156 | — |
 | Theorem 151 | v157 | proved, given | proved, given Lemma P151, Lemma P135 of v151 and Theorem 150 of v156; §2 | Lemma P151 (v157), Lemma P135 (v151), Theorem 150 (v156) | a note at the top of v157 | — |
 | Theorem 152 | v158 | proved, given | proved, given Lemma P135 of v151; for k = 2 also Theorem 150 of v156; §3 | Lemma P135 (v151), Theorem 150 (v156) | a note at the top of v158 | — |
-| Theorem 153 | v162 | proved, given | proved, given S_d = (−1)^d(f − 2P_d) of `docs/d1151-identity.md`; §1 |  |  | — |
-| Theorem 154 | v163 | proved | class B; proved; §2 |  |  | — |
-| Theorem 155 | v163 | proved | class A; proved; the value of C₀ classical; §3 |  |  | — |
-| Theorem 156 | v165 | proved, given | proved, given Lemma P155 of v159; §1 | Lemma P155 (v159) |  | — |
-| Theorem 157 | v166 | proved, given | proved, given Lemma P159; §2 | Lemma P159 (v166) |  | — |
-| Theorem 158 | v166 | proved, given | proved, given Lemma P160 and Theorem 157; §4 | Lemma P160 (v166), Theorem 157 (v166) |  | — |
-| Theorem 159 | v167 | proved, given | proved, given Lemma P161 and Lemma P160 (c) of v166; §2 | Lemma P161 (v167), Lemma P160 (v166) |  | — |
-| Theorem 160 | v168 | proved, given | proved, given Lemma P162 and Theorem 157 of v166; §2 | Lemma P162 (v168), Theorem 157 (v166) |  | — |
-| Theorem 161 | v168 | proved, given | proved, given Lemma P162; §3 | Lemma P162 (v168) |  | — |
-| Theorem 162 | v169 | proved, given | proved, given Lemma P163 and Theorem 161 of v168; §1 | Lemma P163 (v169), Theorem 161 (v168) |  | — |
-| Theorem 163 | v169 | proved | proved; §4 |  |  | — |
-| Theorem 164 | v170 | proved, given | proved, given Lemma P164; §2 | Lemma P164 (v170) |  | — |
-| Theorem 165 | v171 | proved, given | proved, given Lemma P165; §2 | Lemma P165 (v171) |  | — |
-| Theorem 166 | v172 | proved, given | proved, given Lemma P166; §2 | Lemma P166 (v172) |  | — |
-| Theorem 167 | v173 | proved, given | proved, given Lemma P162 (d) of v168 and Lemma P166 (a) of v172; §1 | Lemma P162 (v168), Lemma P166 (v172) |  | — |
-| Theorem 168 | v173 | proved, given | proved, given Lemma P166 (a); §1 | Lemma P166 (v172) |  | — |
-| Theorem 169 | v174 | proved, given | proved, given Lemma P167; §2 | Lemma P167 (v174) |  | — |
-| Theorem 170 | v174 | proved, given | proved, given Lemma P162 (d) of v168; §3 | Lemma P162 (v168) |  | — |
-| Theorem 171 | v174 | proved, given | proved, given Lemmas P167, P168 and Theorem 161 of v168; §4 | Lemma P167 (v174), Lemma P168 (v174), Theorem 161 (v168) |  | — |
-| Theorem 172 | v175 | proved, given | proved, given Lemma P156 of v161 and Lemma P169; §2 | Lemma P156 (v161), Lemma P169 (v175) |  | — |
-| Theorem 173 | v175 | proved, given | proved, given Theorem 172, Theorem 170 of v174 and Theorem 161 (i) of v168; §3 | Theorem 172 (v175), Theorem 170 (v174), Theorem 161 (v168) |  | — |
-| Theorem 174 | v175 | proved, given | proved, given Theorem 172 (c), Theorem 165 of v171 and Theorem 161 (i) of v168; §4 | Theorem 172 (v175), Theorem 165 (v171), Theorem 161 (v168) |  | — |
+| Theorem 153 | v162 | proved, given | proved, given S_d = (−1)^d(f − 2P_d) of `docs/d1151-identity.md`; §1 |  | a note at the top of v162 | — |
+| Theorem 154 | v163 | proved | class B; proved; §2 |  | a note at the top of v163 | — |
+| Theorem 155 | v163 | proved | class A; proved; the value of C₀ classical; §3 |  | a note at the top of v163 | — |
+| Theorem 156 | v165 | proved, given | proved, given Lemma P155 of v159; §1 | Lemma P155 (v159) | a note at the top of v165 | — |
+| Theorem 157 | v166 | proved, given | proved, given Lemma P159; §2 | Lemma P159 (v166) | a note at the top of v166 | — |
+| Theorem 158 | v166 | proved, given | proved, given Lemma P160 and Theorem 157; §4 | Lemma P160 (v166), Theorem 157 (v166) | a note at the top of v166 | — |
+| Theorem 159 | v167 | proved, given | proved, given Lemma P161 and Lemma P160 (c) of v166; §2 | Lemma P161 (v167), Lemma P160 (v166) | a note at the top of v167 | — |
+| Theorem 160 | v168 | proved, given | proved, given Lemma P162 and Theorem 157 of v166; §2 | Lemma P162 (v168), Theorem 157 (v166) | a note at the top of v168 | — |
+| Theorem 161 | v168 | proved, given | proved, given Lemma P162; §3 | Lemma P162 (v168) | a note at the top of v168 | — |
+| Theorem 162 | v169 | proved, given | proved, given Lemma P163 and Theorem 161 of v168; §1 | Lemma P163 (v169), Theorem 161 (v168) | a note at the top of v169 | — |
+| Theorem 163 | v169 | proved | proved; §4 |  | a note at the top of v169 | — |
+| Theorem 164 | v170 | proved, given | proved, given Lemma P164; §2 | Lemma P164 (v170) | a note at the top of v170 | — |
+| Theorem 165 | v171 | proved, given | proved, given Lemma P165; §2 | Lemma P165 (v171) | a note at the top of v171 | — |
+| Theorem 166 | v172 | proved, given | proved, given Lemma P166; §2 | Lemma P166 (v172) | a note at the top of v172 | — |
+| Theorem 167 | v173 | proved, given | proved, given Lemma P162 (d) of v168 and Lemma P166 (a) of v172; §1 | Lemma P162 (v168), Lemma P166 (v172) | a note at the top of v173 | — |
+| Theorem 168 | v173 | proved, given | proved, given Lemma P166 (a); §1 | Lemma P166 (v172) | a note at the top of v173 | — |
+| Theorem 169 | v174 | proved, given | proved, given Lemma P167; §2 | Lemma P167 (v174) | a note at the top of v174 | — |
+| Theorem 170 | v174 | proved, given | proved, given Lemma P162 (d) of v168; §3 | Lemma P162 (v168) | a note at the top of v174 | — |
+| Theorem 171 | v174 | proved, given | proved, given Lemmas P167, P168 and Theorem 161 of v168; §4 | Lemma P167 (v174), Lemma P168 (v174), Theorem 161 (v168) | a note at the top of v174 | — |
+| Theorem 172 | v175 | proved, given | proved, given Lemma P156 of v161 and Lemma P169; §2 | Lemma P156 (v161), Lemma P169 (v175) | a note at the top of v175 | — |
+| Theorem 173 | v175 | proved, given | proved, given Theorem 172, Theorem 170 of v174 and Theorem 161 (i) of v168; §3 | Theorem 172 (v175), Theorem 170 (v174), Theorem 161 (v168) | a note at the top of v175 | — |
+| Theorem 174 | v175 | proved, given | proved, given Theorem 172 (c), Theorem 165 of v171 and Theorem 161 (i) of v168; §4 | Theorem 172 (v175), Theorem 165 (v171), Theorem 161 (v168) | a note at the top of v175 | — |
 | Theorem 175 | v176 | proved, given | the sum over m; proved, given Lemma P170; §2 | Lemma P170 (v176) |  | — |
 | Theorem 176 | v176 | proved, given | proved, given Theorem 175; §3 | Theorem 175 (v176) |  | — |
 | Theorem 177 | v176 | proved, given | proved, given Theorem 175; §3 | Theorem 175 (v176) |  | — |
@@ -1848,181 +1848,181 @@ Check: check note, `psi_star/v157/check_v157_158.py`; stress-test note. In the c
 
 ### v159. addendum v159 (the functions of quantum type of the rank-2 census: an exact value at the roots of unity of odd order, and a volume rule. All 254 functions of sign-twist type grow like e^{Vol·N/2π} at e^{2πi/N}, with Vol the largest dilogarithm volume of the saddle-point equations of the sum; they form 24 classes with 17 volumes; the mock candidate d1151 has no saddle and no growth)
 
-Check: check note, `psi_star/v159/check_v159.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v159/check_v159.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Lemma P155 | proved | proved; §1 |  |  | — |
-| Observation M39 | proved, given | verified here; proved, given Theorem 156 of v165 for two factors 1/(−q), and Theorem 179 of v177 for a factor (−q)_m with the sign −1 and a factor 1/(−q)_n, which together are this statement for the five functions named and for e… | Theorem 156 (v165), Theorem 179 (v177) |  | — |
-| Observation M40 | numerical | the volume rule; verified; §4 |  |  | — |
+| Lemma P155 | proved | proved; §1 |  | a note at the top of v159 | — |
+| Observation M39 | proved, given | verified here; proved, given Theorem 156 of v165 for two factors 1/(−q), and Theorem 179 of v177 for a factor (−q)_m with the sign −1 and a factor 1/(−q)_n, which together are this statement for the five functions named and for e… | Theorem 156 (v165), Theorem 179 (v177) | a note at the top of v159 | — |
+| Observation M40 | numerical | the volume rule; verified; §4 |  | a note at the top of v159 | — |
 
 ### v160. addendum v160 (the saddle test on all 916 functions of sign-twist type of the rank-2 census: the volume rule holds in every census class, and exactly four classes of six functions have no saddle of non-zero volume and no growth: the class of the mock candidate d1151, and three classes with the exponents 1/60 and 1/240)
 
-Check: check note, `psi_star/v160/check_v160.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v160/check_v160.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Observation M41 | numerical | verified; §1 |  |  | — |
+| Observation M41 | numerical | verified; §1 |  | a note at the top of v160 | — |
 
 ### v161. addendum v161 (the 24 functions without saddle volume: none is a combination of Appell–Lerch sums and known series; the members of a class satisfy two q-difference relations with single sums as inhomogeneous terms; in the class of d1151 the six functions are combinations of d1151, d1243, the fifth-order mock theta functions f₀, f₁ and 1, and one double sum of the class equals 2f₁)
 
-Check: check note, `psi_star/v161/check_v161.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v161/check_v161.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Lemma P156 | proved | proved; §2 |  |  | — |
-| Lemma P157 | proved | proved; argument of ChatGPT; §3 |  |  | — |
-| Corollary 32 | proved, given | the class of d1151; proved, given Lemma P156; §3 | Lemma P156 (v161) |  | — |
+| Lemma P156 | proved | proved; §2 |  | a note at the top of v161 | — |
+| Lemma P157 | proved | proved; argument of ChatGPT; §3 |  | a note at the top of v161 | — |
+| Corollary 32 | proved, given | the class of d1151; proved, given Lemma P156; §3 | Lemma P156 (v161) | a note at the top of v161 | — |
 
 ### v162. addendum v162 (d1243, the second generator of the class of d1151, by the diagonal method: (1 − q)·d1243 = Θ·f + 4R with f the third-order mock theta function, R a sum of tails, and Θ a sum over a cone of pairs of triangular numbers, not a theta function; so d1243 is of another kind than d1151 = θ₄·f + 4R)
 
-Check: check note, `psi_star/v162/check_v162.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v162/check_v162.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 153 | proved, given | proved, given S_d = (−1)^d(f − 2P_d) of `docs/d1151-identity.md`; §1 |  |  | — |
+| Theorem 153 | proved, given | proved, given S_d = (−1)^d(f − 2P_d) of `docs/d1151-identity.md`; §1 |  | a note at the top of v162 | — |
 
 ### v163. addendum v163 (the other classes without saddle volume: the class (1, 1, 2) is an eta quotient times the function σ of Andrews, Dyson and Hickerson plus a sum over the partial sums of Σ(−1)^k(q)_k; the class (1, −1, 2) is a Lambert-type series, for e = 0 the modular form (1 + θ₄²)/2, times a false theta function of Rogers plus a remainder; the fourth class is a sum over the z-family at its classical points)
 
-Check: check note, `psi_star/v163/check_v163_164.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v163/check_v163_164.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 154 | proved | class B; proved; §2 |  |  | — |
-| Theorem 155 | proved | class A; proved; the value of C₀ classical; §3 |  |  | — |
-| Lemma P158 | proved | proved; §1 |  |  | — |
+| Theorem 154 | proved | class B; proved; §2 |  | a note at the top of v163 | — |
+| Theorem 155 | proved | class A; proved; the value of C₀ classical; §3 |  | a note at the top of v163 | — |
+| Lemma P158 | proved | proved; §1 |  | a note at the top of v163 | — |
 
 ### v164. addendum v164 (Theorem 154 near q = −1: the term (q; q²)∞·σ grows like e^{π²/24t} and the remainder cancels it completely; what is left grows like t^{−1/2}e^{π²/60t} and is, numerically, (3 + √5) times the fifth-order mock theta function f₀; this is where the exponent 1/60 of the census comes from)
 
-Check: check note, `psi_star/v163/check_v163_164.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v163/check_v163_164.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Observation M42 | proved in part | verified here; proved in part: the exponent π²/60 in (c) and the limit (d) are Corollary 34 of v167; (a), (b) and the power of t in (c) are numerical; §1 |  |  | — |
+| Observation M42 | proved in part | verified here; proved in part: the exponent π²/60 in (c) and the limit (d) are Corollary 34 of v167; (a), (b) and the power of t in (c) are numerical; §1 |  | a note at the top of v164 | — |
 
 ### v165. addendum v165 (the radial limit of v159 proved for two factors 1/(−q): every such double sum with a positive definite form is bounded on every radius of odd order and tends to the finite sum f°(ζ); and near q = −1 the function d259 is 2(f₀ − f₁) up to a relative error of order t)
 
-Check: check note, `psi_star/v165/check_v165_168.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v165/check_v165_168.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 156 | proved, given | proved, given Lemma P155 of v159; §1 | Lemma P155 (v159) |  | — |
-| Observation M43 | proved, given | verified here; proved, given Theorem 159 and Corollary 34 (i) of v167, which are this statement; §2 | Theorem 159 (v167) |  | — |
+| Theorem 156 | proved, given | proved, given Lemma P155 of v159; §1 | Lemma P155 (v159) | a note at the top of v165 | — |
+| Observation M43 | proved, given | verified here; proved, given Theorem 159 and Corollary 34 (i) of v167, which are this statement; §2 | Theorem 159 (v167) | a note at the top of v165 | — |
 
 ### v166. addendum v166 (the two classes without saddle volume that are built on the fifth-order functions, written as sums over the shifted family Φ(e ± 2j) with the weights (−q; q)_{j−1}: for the class (1, −1, 2) this is an exact convergent formula, for the class (1, 1, 2) the series diverges but is the expansion near q = −1 to every order, with a proved error bound; the constant 3 + √5 and the coefficient 6φ + 4 follow)
 
-Check: check note, `psi_star/v165/check_v165_168.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v165/check_v165_168.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 157 | proved, given | proved, given Lemma P159; §2 | Lemma P159 (v166) |  | — |
-| Theorem 158 | proved, given | proved, given Lemma P160 and Theorem 157; §4 | Lemma P160 (v166), Theorem 157 (v166) |  | — |
-| Lemma P159 | proved, given | proved, given Lemma P158 (ii) of v163; §1 | Lemma P158 (v163) |  | — |
-| Lemma P160 | proved | proved; §3 |  |  | — |
-| Observation M44 | proved in part | verified here; proved in part: (b), at every root of even order, is Theorem 160 of v168; §5 |  |  | — |
-| Corollary 33 | proved, given | proved, given Theorem 158 and the hypothesis (H) on f₀, f₁ at q = −1, which is Theorem 159 of v167; §4 | Theorem 158 (v166), Theorem 159 (v167) |  | — |
+| Theorem 157 | proved, given | proved, given Lemma P159; §2 | Lemma P159 (v166) | a note at the top of v166 | — |
+| Theorem 158 | proved, given | proved, given Lemma P160 and Theorem 157; §4 | Lemma P160 (v166), Theorem 157 (v166) | a note at the top of v166 | — |
+| Lemma P159 | proved, given | proved, given Lemma P158 (ii) of v163; §1 | Lemma P158 (v163) | a note at the top of v166 | — |
+| Lemma P160 | proved | proved; §3 |  | a note at the top of v166 | — |
+| Observation M44 | proved in part | verified here; proved in part: (b), at every root of even order, is Theorem 160 of v168; §5 |  | a note at the top of v166 | — |
+| Corollary 33 | proved, given | proved, given Theorem 158 and the hypothesis (H) on f₀, f₁ at q = −1, which is Theorem 159 of v167; §4 | Theorem 158 (v166), Theorem 159 (v167) | a note at the top of v166 | — |
 
 ### v167. addendum v167 (the fifth-order mock theta functions at q = −1 by elementary means: f₁/f₀ → −φ and |f₀| ≥ c·t^{1/2}e^{π²/(60t)}; with v166 this proves the exponent 1/60 and the leading constant, one of ±2, ±2φ, ±2φ², ±2/φ, for each of the twelve census functions of the classes (1, 1, 2) and (1, −1, 2), among them d259/f₀ → 3 + √5)
 
-Check: check note, `psi_star/v165/check_v165_168.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v165/check_v165_168.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 159 | proved, given | proved, given Lemma P161 and Lemma P160 (c) of v166; §2 | Lemma P161 (v167), Lemma P160 (v166) |  | — |
-| Lemma P161 | proved | proved; §1 |  |  | — |
-| Corollary 34 | proved, given | proved, given Theorems 157, 158 of v166 and Theorem 159; §3 | Theorem 157 (v166), Theorem 158 (v166), Theorem 159 (v167) |  | — |
+| Theorem 159 | proved, given | proved, given Lemma P161 and Lemma P160 (c) of v166; §2 | Lemma P161 (v167), Lemma P160 (v166) | a note at the top of v167 | — |
+| Lemma P161 | proved | proved; §1 |  | a note at the top of v167 | — |
+| Corollary 34 | proved, given | proved, given Theorems 157, 158 of v166 and Theorem 159; §3 | Theorem 157 (v166), Theorem 158 (v166), Theorem 159 (v167) | a note at the top of v167 | — |
 
 ### v168. addendum v168 (v166 and v167 at every root of unity of even order N: the expansion of the classes (1, 1, 2) and (1, −1, 2) in the weights (−q; q)_{j−1}, the size e^{π²/(15N²t)} of the fifth-order family, and its leading coefficients as finite sums Λ_e(ζ) at x = φ^{−1/N}; so f₁/f₀ → i/φ at q = i, one of f₀, f₁ drops out when 5 | N, and each of the twelve census functions has the exponent 1/60 at every root where an explicit constant is not 0)
 
-Check: check note, `psi_star/v165/check_v165_168.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v165/check_v165_168.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 160 | proved, given | proved, given Lemma P162 and Theorem 157 of v166; §2 | Lemma P162 (v168), Theorem 157 (v166) |  | — |
-| Theorem 161 | proved, given | proved, given Lemma P162; §3 | Lemma P162 (v168) |  | — |
-| Lemma P162 | proved | proved; §1 |  |  | — |
-| Observation M45 | proved in part | verified here; proved in part: (a) is Theorem 162 of v169 with Theorem 164 of v170; (b) and (c) are numerical; §5 |  |  | — |
-| Corollary 35 | proved, given | proved, given Theorems 160, 161; §4 | Theorem 160 (v168), Theorem 161 (v168) |  | — |
+| Theorem 160 | proved, given | proved, given Lemma P162 and Theorem 157 of v166; §2 | Lemma P162 (v168), Theorem 157 (v166) | a note at the top of v168 | — |
+| Theorem 161 | proved, given | proved, given Lemma P162; §3 | Lemma P162 (v168) | a note at the top of v168 | — |
+| Lemma P162 | proved | proved; §1 |  | a note at the top of v168 | — |
+| Observation M45 | proved in part | verified here; proved in part: (a) is Theorem 162 of v169 with Theorem 164 of v170; (b) and (c) are numerical; §5 |  | a note at the top of v168 | — |
+| Corollary 35 | proved, given | proved, given Theorems 160, 161; §4 | Theorem 160 (v168), Theorem 161 (v168) | a note at the top of v168 | — |
 
 ### v169. addendum v169 (the limits Λ_e(ζ) of v168 form an eigenvector, for the eigenvalue 1/φ, of a 2×2 monodromy matrix over ℤ[ζ] with determinant −1 and trace −1: so for 5 ∤ N neither f₀ nor f₁ drops out and f₁/f₀ tends to a number of ℚ(ζ, √5); and the fourth class without saddle volume, (1, 1, 2) with (−q)_m in the numerator: at roots of even order it is a convergent sum over the fifth-order family, and at q = 1 it is 2φ/√5 times ψ₁ or ψ₀/q, which proves its census exponent 1/240)
 
-Check: check note, `psi_star/v169/check_v169.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v169/check_v169.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 162 | proved, given | proved, given Lemma P163 and Theorem 161 of v168; §1 | Lemma P163 (v169), Theorem 161 (v168) |  | — |
-| Theorem 163 | proved | proved; §4 |  |  | — |
-| Lemma P163 | proved, given | proved, given Corollary 35 of v168; §1 |  |  | — |
-| Observation M46 | proved, given | verified here by exact computation for all 173 primitive roots of even order N ≤ 40; proved, given Theorem 164 of v170, which is this statement; §2 | Theorem 164 (v170) |  | — |
-| Corollary 36 | proved, given | proved, given Lemma P162 and Theorem 161 of v168; §3 | Lemma P162 (v168), Theorem 161 (v168) |  | — |
+| Theorem 162 | proved, given | proved, given Lemma P163 and Theorem 161 of v168; §1 | Lemma P163 (v169), Theorem 161 (v168) | a note at the top of v169 | — |
+| Theorem 163 | proved | proved; §4 |  | a note at the top of v169 | — |
+| Lemma P163 | proved, given | proved, given Corollary 35 of v168; §1 |  | a note at the top of v169 | — |
+| Observation M46 | proved, given | verified here by exact computation for all 173 primitive roots of even order N ≤ 40; proved, given Theorem 164 of v170, which is this statement; §2 | Theorem 164 (v170) | a note at the top of v169 | — |
+| Corollary 36 | proved, given | proved, given Lemma P162 and Theorem 161 of v168; §3 | Lemma P162 (v168), Theorem 161 (v168) | a note at the top of v169 | — |
 
 ### v170. addendum v170 (Observation M46 of v169 proved inside the notes, from Schur's polynomial identities of v107: at a root ζ of even order N the limit of f₁/f₀ is −φ·ζ^{(N−2)/10}, −ζ^{−(N+1)/5}/φ, −ζ^{(N−1)/5}/φ, −φ·ζ^{−(N+2)/10} for N ≡ 2, 4, 6, 8 mod 10, and for 5 | N the monodromy is diagonal and f₁ or f₀ drops out according to h mod 5; as a by-product, Schur's theorem on the Rogers–Ramanujan continued fraction at these roots)
 
-Check: check note, `psi_star/v170/check_v170.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v170/check_v170.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 164 | proved, given | proved, given Lemma P164; §2 | Lemma P164 (v170) |  | — |
-| Lemma P164 | proved, given | proved, given Corollary 35 of v168, Lemma P163 and the proof of Theorem 162 (iii) of v169, and Lemma P88 of v107; §1 | Lemma P163 (v169), Theorem 162 (v169), Lemma P88 (v107) |  | — |
-| Corollary 37 | proved, given | proved, given Theorem 164; §3 | Theorem 164 (v170) |  | — |
+| Theorem 164 | proved, given | proved, given Lemma P164; §2 | Lemma P164 (v170) | a note at the top of v170 | — |
+| Lemma P164 | proved, given | proved, given Corollary 35 of v168, Lemma P163 and the proof of Theorem 162 (iii) of v169, and Lemma P88 of v107; §1 | Lemma P163 (v169), Theorem 162 (v169), Lemma P88 (v107) | a note at the top of v170 | — |
+| Corollary 37 | proved, given | proved, given Theorem 164; §3 | Theorem 164 (v170) | a note at the top of v170 | — |
 
 ### v171. addendum v171 (the class of d1151 at the roots of unity of even order N, by the method of v167 in two variables: the terms of the double sum peak at q^m = q^n = 2^{−1/N} with the size e^{π²/(6N²t)}, which is the census exponent 1/24, and each function tends to an explicit finite sum Ξ_{d,e}(ζ) times one part of d1151; at q = −1 the six functions are in the proportions 1, −1/2, 1/2, 0, −1/4, 1/4, and d1243 is smaller than d1151 by the factor t/4)
 
-Check: check note, `psi_star/v171/check_v171.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v171/check_v171.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 165 | proved, given | proved, given Lemma P165; §2 | Lemma P165 (v171) |  | — |
-| Lemma P165 | proved, given | proved, given Lemma P162 (d) of v168; §1 | Lemma P162 (v168) |  | — |
-| Observation M47 | proved in part | verified here; proved in part: the limit d1243/(t·d1151) → 1/4 of (a) is Theorem 174 of v175, and the zero of (b) belongs to the families of Theorem 173 there, which are all zeros for N ≤ 120; §4 |  |  | — |
-| Corollary 38 | proved, given | proved, given Theorem 165; §3 | Theorem 165 (v171) |  | — |
+| Theorem 165 | proved, given | proved, given Lemma P165; §2 | Lemma P165 (v171) | a note at the top of v171 | — |
+| Lemma P165 | proved, given | proved, given Lemma P162 (d) of v168; §1 | Lemma P162 (v168) | a note at the top of v171 | — |
+| Observation M47 | proved in part | verified here; proved in part: the limit d1243/(t·d1151) → 1/4 of (a) is Theorem 174 of v175, and the zero of (b) belongs to the families of Theorem 173 there, which are all zeros for N ≤ 120; §4 |  | a note at the top of v171 | — |
+| Corollary 38 | proved, given | proved, given Theorem 165; §3 | Theorem 165 (v171) | a note at the top of v171 | — |
 
 ### v172. addendum v172 (the class with (−q)_m at the roots of unity of odd order N: it grows like e^{π²/(60N²t)}, which is the exponent 1/240 of the census at every root of odd order and not only at q = 1, and each member tends to an explicit finite sum Ω_{d,e}(ζ) times one part of ψ₁ or ψ₀/q; with this the four classes without saddle volume are known at every root of unity)
 
-Check: check note, `psi_star/v172/check_v172.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v172/check_v172.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 166 | proved, given | proved, given Lemma P166; §2 | Lemma P166 (v172) |  | — |
-| Lemma P166 | proved, given | proved, given Lemma P155 (i) of v159; §1 | Lemma P155 (v159) |  | — |
-| Observation M48 | numerical | verified; §3 |  |  | — |
+| Theorem 166 | proved, given | proved, given Lemma P166; §2 | Lemma P166 (v172) | a note at the top of v172 | — |
+| Lemma P166 | proved, given | proved, given Lemma P155 (i) of v159; §1 | Lemma P155 (v159) | a note at the top of v172 | — |
+| Observation M48 | numerical | verified; §3 |  | a note at the top of v172 | — |
 
 ### v173. addendum v173 (a bound for the exponent of every sign-twist double sum of the census at every root of unity, from the size of the single terms, and a survey of where the census attains it: never above in 6,544 cells; attained at q = 1 exactly when no sign sits on a variable with the factor (−q)_m; attained with an exponent that is not rational, a dilogarithm value at a cubic or quartic number, by 181 of the 361 functions that the census could only file under "neither")
 
-Check: check note, `psi_star/v173/check_v173.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v173/check_v173.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 167 | proved, given | proved, given Lemma P162 (d) of v168 and Lemma P166 (a) of v172; §1 | Lemma P162 (v168), Lemma P166 (v172) |  | — |
-| Theorem 168 | proved, given | proved, given Lemma P166 (a); §1 | Lemma P166 (v172) |  | — |
-| Observation M49 | proved in part | verified here; proved in part: that the bound is attained, at q = 1 by the 228 functions and at q = −1 by 93 of the 96, is Corollary 39 of v174; §2 |  |  | — |
+| Theorem 167 | proved, given | proved, given Lemma P162 (d) of v168 and Lemma P166 (a) of v172; §1 | Lemma P162 (v168), Lemma P166 (v172) | a note at the top of v173 | — |
+| Theorem 168 | proved, given | proved, given Lemma P166 (a); §1 | Lemma P166 (v172) | a note at the top of v173 | — |
+| Observation M49 | proved in part | verified here; proved in part: that the bound is attained, at q = 1 by the 228 functions and at q = −1 by 93 of the 96, is Corollary 39 of v174; §2 |  | a note at the top of v173 | — |
 
 ### v174. addendum v174 (the bound of v173 is attained, with proofs and leading constants, in every class where the census found it attained: at q = 1 by the 194 functions with the factors 1/(−q)_m, (−q)_n and a sign on m, among them the 166 of the class "neither" with the exponents 0.0024569 and 0.0017469; at the roots of even order by the classes (2, ±1, 2) with two factors 1/(−q), among them the sign twist of the class of d1151 and the 15 "neither" functions with the exponent 0.0286958; and at the roots of even order by the seven classes with (−q)_m, 1/(−q)_n, which at q = −1 are f₀ times 1, −φ, 1/φ)
 
-Check: check note, `psi_star/v174/check_v174.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v174/check_v174.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 169 | proved, given | proved, given Lemma P167; §2 | Lemma P167 (v174) |  | — |
-| Theorem 170 | proved, given | proved, given Lemma P162 (d) of v168; §3 | Lemma P162 (v168) |  | — |
-| Theorem 171 | proved, given | proved, given Lemmas P167, P168 and Theorem 161 of v168; §4 | Lemma P167 (v174), Lemma P168 (v174), Theorem 161 (v168) |  | — |
-| Lemma P167 | proved, given | proved, given Lemma P162 (d) of v168 and Lemma P166 (a) of v172; §1 | Lemma P162 (v168), Lemma P166 (v172) |  | — |
-| Lemma P168 | proved | proved; §4 |  |  | — |
-| Observation M50 | proved in part | verified here; proved in part: the zeros of (a) for the form (2, −1, 2) are zeros for every N, by Theorem 173 of v175, and all zeros for N ≤ 120 by Observation M51 there; §5 |  |  | — |
-| Corollary 39 | proved, given | proved, given Theorem 168 of v173, Theorems 169, 170, 171 and Theorem 165 of v171; §5 | Theorem 168 (v173), Theorem 169 (v174), Theorem 170 (v174), Theorem 171 (v174), Theorem 165 (v171) |  | — |
+| Theorem 169 | proved, given | proved, given Lemma P167; §2 | Lemma P167 (v174) | a note at the top of v174 | — |
+| Theorem 170 | proved, given | proved, given Lemma P162 (d) of v168; §3 | Lemma P162 (v168) | a note at the top of v174 | — |
+| Theorem 171 | proved, given | proved, given Lemmas P167, P168 and Theorem 161 of v168; §4 | Lemma P167 (v174), Lemma P168 (v174), Theorem 161 (v168) | a note at the top of v174 | — |
+| Lemma P167 | proved, given | proved, given Lemma P162 (d) of v168 and Lemma P166 (a) of v172; §1 | Lemma P162 (v168), Lemma P166 (v172) | a note at the top of v174 | — |
+| Lemma P168 | proved | proved; §4 |  | a note at the top of v174 | — |
+| Observation M50 | proved in part | verified here; proved in part: the zeros of (a) for the form (2, −1, 2) are zeros for every N, by Theorem 173 of v175, and all zeros for N ≤ 120 by Observation M51 there; §5 |  | a note at the top of v174 | — |
+| Corollary 39 | proved, given | proved, given Theorem 168 of v173, Theorems 169, 170, 171 and Theorem 165 of v171; §5 | Theorem 168 (v173), Theorem 169 (v174), Theorem 170 (v174), Theorem 171 (v174), Theorem 165 (v171) | a note at the top of v174 | — |
 
 ### v175. addendum v175 (the class of d1151 at the roots of even order, finished: the contiguity relations make every member of weight d + e ≤ 0 an explicit Laurent polynomial times d1151 plus fifth-order functions; so all leading constants Ξ_{d,e}(ζ) are explicit multiples of Ξ_{0,0}(ζ), which is never 0 and has a closed form in ℚ(ζ, 2^{1/N}); d1151 has the exponent 1/24 at every root of even order; the zeros of the constants are explained; and d1243 at q = −1 is t/4 times d1151, with the exponent 1/24, which was the last of the 24 functions without saddle volume)
 
-Check: check note, `psi_star/v175/check_v175.py`. In the consolidated documents: no.
+Check: check note, `psi_star/v175/check_v175.py`; stress-test note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 172 | proved, given | proved, given Lemma P156 of v161 and Lemma P169; §2 | Lemma P156 (v161), Lemma P169 (v175) |  | — |
-| Theorem 173 | proved, given | proved, given Theorem 172, Theorem 170 of v174 and Theorem 161 (i) of v168; §3 | Theorem 172 (v175), Theorem 170 (v174), Theorem 161 (v168) |  | — |
-| Theorem 174 | proved, given | proved, given Theorem 172 (c), Theorem 165 of v171 and Theorem 161 (i) of v168; §4 | Theorem 172 (v175), Theorem 165 (v171), Theorem 161 (v168) |  | — |
-| Lemma P169 | proved | proved; §1 |  |  | — |
-| Observation M51 | numerical | verified; §5 |  |  | — |
-| Corollary 40 | proved, given | proved, given Theorems 173, 174 and the results named in the proof | Theorem 173 (v175), Theorem 174 (v175) |  | — |
+| Theorem 172 | proved, given | proved, given Lemma P156 of v161 and Lemma P169; §2 | Lemma P156 (v161), Lemma P169 (v175) | a note at the top of v175 | — |
+| Theorem 173 | proved, given | proved, given Theorem 172, Theorem 170 of v174 and Theorem 161 (i) of v168; §3 | Theorem 172 (v175), Theorem 170 (v174), Theorem 161 (v168) | a note at the top of v175 | — |
+| Theorem 174 | proved, given | proved, given Theorem 172 (c), Theorem 165 of v171 and Theorem 161 (i) of v168; §4 | Theorem 172 (v175), Theorem 165 (v171), Theorem 161 (v168) | a note at the top of v175 | — |
+| Lemma P169 | proved | proved; §1 |  | a note at the top of v175 | — |
+| Observation M51 | numerical | verified; §5 |  | a note at the top of v175 | — |
+| Corollary 40 | proved, given | proved, given Theorems 173, 174 and the results named in the proof | Theorem 173 (v175), Theorem 174 (v175) | a note at the top of v175 | — |
 
 ### v176. addendum v176 (the functions below the termwise bound at q = 1: a sign (−1)^m on a variable with the factor (−q)_m removes the interior maximum, and the sum over m becomes its value at the boundary, 1/(1 + 2y^b), up to exponentially small terms; so the 194 census functions with the factors (−q)_m, (−q)_n and a sign grow with the exponent of the single sum over n, which for 166 functions of the class "neither" is again a dilogarithm value that is not rational, and the 194 functions with (−q)_m, 1/(−q)_n and a sign tend to 2/3; with this, all 916 functions of sign-twist type are settled at q = 1, and all 361 of the class "neither" have a proved exponent)
 

@@ -12,3 +12,5 @@ Scripts of `docs/addendum-v175.md`: the class of d1151, F(d,e) = sum q^{m^2-mn+n
 - `run_log.txt`, `module_log.txt`: the complete outputs; both end with `all checks passed: True`.
 
 Independent check (Claude Opus, 7 Dec 2026): `check_v175.py` (own code; log `run_log_check_v175.txt`); see the note at the top of the addendum.
+
+Stress test (round 21, Gemini Neon (high), 11 Dec 2026): `stress_v21_neon.py` (standalone script covering all 59 results of `v159`–`v175`; log `run_log_stress_v21_neon.txt`, report `docs/psi-star-stress-test-v21_neon.md`).

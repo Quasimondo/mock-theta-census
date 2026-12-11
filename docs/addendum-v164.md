@@ -4,6 +4,8 @@ Session of 7 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-
 
 **Independent check** (Claude Opus, 7 Dec 2026, `psi_star/v163/check_v163_164.py`, own code; nothing from `minus1.py`; ball arithmetic; one minute). d259 at q = −e^{−t} from its double sum, not from Theorem 154; σ from its definition; (q; q²)∞ through Euler's pentagonal series (as a product it converges only like e^{−tj}, which my first version did not allow for). The table of §1 at t = 0.0125, 0.0065, 0.003 to the printed digits, and Theorem 154 at q = −e^{−t} to below 10⁻⁶⁰ relative. **Observation M42** from t = 0.0065, 0.003 and 0.002 (smaller than in the addendum): exponents 0.16453 (X), 0.16449 (f₀) against π²/60 = 0.16449, and 0.41127 for the product form against π²/24; X < 0; X/f₀ = 5.3355, 5.2804, 5.2653, extrapolated quadratically to 5.23617 against 3 + √5 = 5.23607.
 
+**Stress test (round 21)** (Gemini Neon (high), 11 Dec 2026; `docs/psi-star-stress-test-v21_neon.md`, standalone script `psi_star/v175/stress_v21_neon.py`): nothing violated. **Observation M42** verified in certified Arb ball arithmetic at `q = −e^{−t}` (`t = 0.0125, 0.0065, 0.003`), confirming Theorem 154 against the direct double sum to `< 10⁻⁵⁵` relative, cancellation from `10⁵⁹` to `10²⁵`, fitted exponents `0.16463` (`π²/60`) and `0.41136` (`π²/24`), and quadratic extrapolation `X/f₀ → 5.23698` vs `3 + √5 = 5.23607`.
+
 Labels: **verified** (numerically, no proof), **interpretation**, **from memory**.
 
 Notation of v163. X(q) := 𝔉_B(1, 0) = d259 = Σ q^{(m²+2mn+2n²+m)/2}/((−q)_m(−q)_n) = (q; q²)∞·σ − 2·Rem, Rem = Σ_{n≥1} (−1)^n q^{n²}Q_n/(q²; q²)_n. f₀ = Σ q^{n²}/(−q)_n is the fifth-order mock theta function. q = −e^{−t}, t → 0⁺.
