@@ -139,7 +139,7 @@ This is Observation M85 of v212 for all orders. The plan of v212 §4 (a q-differ
 
 *Proof.* The pair (½, ¼) is fixed by (A, B) ↦ (1 − A, ½ − B). With y = 1/y₀: −1 − y = −(1 + y₀)/y₀. For y = (√5 − 1)/2 the number −1 − y = −(√5 + 1)/2 is the conjugate of y in ℚ(√5), and a_j(½, ¼; ·) has rational coefficients; so the conjugate of a_j(½, ¼; y) is (−1)^j times itself. The same with y = e^{−2πi/3} = (−1 − √−3)/2 and −1 − y = (−1 + √−3)/2. ∎
 
-So β_j is real for even j and purely imaginary for odd j. *Check* (script, part E): Lemma P254 exactly for j ≤ 8, (A, B) = (½, ¼), (2, 0), (1, 1/3), (1/3, −2), (0, 0), (5/2, 7/4) and y = 2, 1/3, −5/3, 4/7; the parity for j ≤ 12 at the two points (for j ≤ 20 in v190).
+So β_j is real for even j and purely imaginary for odd j. At q = 1 the statement in the form S^σ(w) = S(−w) was found numerically in v50 §4 (40 coefficients). With it the large-order relation of v48 §5 becomes a relation of each series with itself (v214, Observation M86). *Check* (script, part E): Lemma P254 exactly for j ≤ 8, (A, B) = (½, ¼), (2, 0), (1, 1/3), (1/3, −2), (0, 0), (5/2, 7/4) and y = 2, 1/3, −5/3, 4/7; the parity for j ≤ 12 at the two points (for j ≤ 20 in v190).
 
 **Remark (interpretation).** The duality is q ↦ 1/q: (Q^{−1}; Q^{−1})_m = (−1)^m·Q^{−m(m+1)/2}·(Q; Q)_m gives, term by term, F_s^{(A,B)}(1/Q) = F_{−s}^{(1−A,½−B)}(Q), and at the saddle x ↦ 1/x is y ↦ −1 − y. For A = ½, B = ¼: g_s(−τ) = g_{−s}(τ) as series. The lemma does not use this: h ↦ −h has no meaning for the functions (they live in |Q| < 1), only for the formal series, and the proof is an identity of formal series. In the variable w₀ of the recipe (R) the map is w₀ ↦ w₀/(w₀ − 1), the map of Landen's formula for Li₂.
 

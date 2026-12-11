@@ -1,0 +1,29 @@
+A. exact coefficients to the order 60
+     q = 1: done   [4 s]
+     q = -1: done   [8 s]
+ok   the recursion against formal.coeffs of v45 for j <= 10 at both points
+ok   the parity (Corollary 76 of v213) for j <= 60 at both points
+     alpha_1, alpha_2 = -0.0559016994374947, 0.0215625;   beta_1, beta_2 = (0.0 - 0.136318813558662j), (-0.13892103909465 + 0.0j)
+B. Observation M86: the series against itself
+     q = -1, S = (0.0 + 1.01494160641j)
+       j = 20: kappa with K = 1, 2, 4, 8, j/2 terms: (0.15805555 + 0.0j)  (0.15921493 + 0.0j)  (0.15915621 + 0.0j)  (0.15915497 + 0.0j)  (0.159154956697786165836096 + 0.0j)
+       j = 30: kappa with K = 1, 2, 4, 8, j/2 terms: (0.1584217 + 0.0j)  (0.15918114 + 0.0j)  (0.15915517 + 0.0j)  (0.15915494 + 0.0j)  (0.159154943081062385595509 + 0.0j)
+       j = 40: kappa with K = 1, 2, 4, 8, j/2 terms: (0.15860488 + 0.0j)  (0.15916955 + 0.0j)  (0.15915501 + 0.0j)  (0.15915494 + 0.0j)  (0.159154943091904490258149 + 0.0j)
+       j = 50: kappa with K = 1, 2, 4, 8, j/2 terms: (0.15871483 + 0.0j)  (0.15916424 + 0.0j)  (0.15915497 + 0.0j)  (0.15915494 + 0.0j)  (0.15915494309189532777671 + 0.0j)
+       j = 60: kappa with K = 1, 2, 4, 8, j/2 terms: (0.15878814 + 0.0j)  (0.15916138 + 0.0j)  (0.15915496 + 0.0j)  (0.15915494 + 0.0j)  (0.159154943091895335776006 + 0.0j)
+       kappa(j = 60) - 1/(2 pi) = 4.48e-20 (relative);   kappa(60) - kappa(59) = 2.19e-20
+     q = 1, S = -3.94784176044
+       j = 20: kappa with K = 1, 2, 4, 8, j/2 terms: 0.3148977  0.31859832  0.31831498  0.31830999  0.318309940423152583863087
+       j = 30: kappa with K = 1, 2, 4, 8, j/2 terms: 0.31601148  0.31843478  0.31831078  0.31830989  0.318309886140566993165136
+       j = 40: kappa with K = 1, 2, 4, 8, j/2 terms: 0.31657763  0.31837926  0.31831015  0.31830989  0.318309886183827218619789
+       j = 50: kappa with K = 1, 2, 4, 8, j/2 terms: 0.31692012  0.31835395  0.31830999  0.31830989  0.318309886183790639619402
+       j = 60: kappa with K = 1, 2, 4, 8, j/2 terms: 0.31714957  0.31834033  0.31830994  0.31830989  0.318309886183790671566219
+       kappa(j = 60) - 1/pi = 8.94e-20 (relative);   kappa(60) - kappa(59) = 8.73e-20
+ok   kappa = 1/(2 pi) at q = -1 and 1/pi at q = 1, with the partner series (-1)^k c_k
+C. Lemma P255: the saddles on all sheets
+ok   the saddles and their values for -3 <= a <= 3 at q = -1 and q = 1 (b = 0)   nearest differences: Cl2 = 1.014941606 at q = -1, 2 pi^2/5 = 3.94784176 at q = 1
+D. the leading amplitude alone (the Bernoulli terms dropped)
+     q = -1: |c_j/c_(j-1)|/(j-1) for j = 20, 30, 40: 1.9657  1.9672  1.96801;   1/that: 0.508725  0.508336  0.508127
+     q = 1: |c_j/c_(j-1)|/(j-1) for j = 20, 30, 40: 2.02141  2.02297  2.0238;   1/that: 0.494704  0.494323  0.494119
+time 10 s
+all checks passed: True

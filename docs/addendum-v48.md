@@ -154,7 +154,7 @@ For a series e^{E/w}·(c₀ + c₁w + …) whose partner saddle has exponent E�
 
   c_j ~ (±1/(2πi))·Σ_k c_k′·Γ(j − k)/S^{j−k},  S = E − E′.
 
-All limits below are taken by Richardson extrapolation in 1/j (`b1_borel.py`).
+All limits below are taken by Richardson extrapolation in 1/j (`b1_borel.py`). At q = 1 and q = −1 the partner coefficients are c_k′ = (−1)^k·c_k·(c₀′/c₀) (v213, Corollary 76), and with them the relation holds with the constants 1/π and 1/(2π) to 10⁻¹⁹ at j = 60 (v214, Observation M86).
 
 | point | series | S | prediction | found |
 |---|---|---|---|---|

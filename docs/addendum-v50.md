@@ -84,7 +84,7 @@ In v49 §2 the series at the second saddle x = (3 + √5)/2 was found to be S^σ
 
   S^σ(w) = S(−w)
 
-as formal series (40 coefficients, 6·10⁻⁶⁰). Hence the asymptotic statements of v49 §3 read
+as formal series (40 coefficients, 6·10⁻⁶⁰; proved for all coefficients in v213, Corollary 76, together with the same statement for the complex conjugate series at q = −1). Hence the asymptotic statements of v49 §3 read
 
   J₀(w) ~ c₀·e^{π²/(20w)}·S(w),  J₂(w) ~ c₀·e^{π²/(20·(−w))}·S(−w):
 
