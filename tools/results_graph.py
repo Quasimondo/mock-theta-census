@@ -104,6 +104,8 @@ for f in files:
             if key in decl_index and (numbered or any(vv == v for vv, _ in decl_index[key])):
                 nid = decl_index[key][0][1] if numbered else [x for vv, x in decl_index[key] if vv == v][0]
             if nid is None:
+                if not line.lstrip().startswith('**') and not in_summary and not paren:
+                    continue
                 nid = f'{kind} {lab}' + ('' if numbered else f' (v{v})')
                 if nid in nodes: nid = f'{kind} {lab} (v{v})'
                 nodes[nid] = dict(id=nid, kind=kind, label=lab, v=v, status=status_of(paren, kind), paren=paren.strip(' ).')[:300],
@@ -376,7 +378,17 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      205: 'BLR for general k: the components',
                      206: 'The Maass forms of BLR, k = 1',
                      207: 'The Maass forms of BLR, k = 1',                         # the companions of sigma in Q(sqrt 2), Q(sqrt 3)
-                     208: 'The Maass forms of BLR, k = 1'}                         # three series for the ideals of Q(sqrt 5)
+                     208: 'The Maass forms of BLR, k = 1',                         # three series for the ideals of Q(sqrt 5)
+                     209: 'BLR for general k: the components',                     # second family as a 6k(k+1)-component SL_2(Z) vector
+                     210: 'Odd-even partitions',                                   # arc integral replaced by cut Bessel series M
+                     211: 'Odd-even partitions',                                   # Conjecture 1 with both series cut
+                     212: 'Odd-even partitions',                                   # explicit cuts and O(e^{0.994 sqrt n}) error
+                     213: 'Odd-even partitions',                                   # equality of the two coefficient recipes for every j
+                     214: 'Odd-even partitions',                                   # large orders of alpha_j, beta_j; Fantini-Wheeler
+                     215: 'Odd-even partitions',                                   # expansion at the fourth roots of unity q = +-i
+                     216: 'Odd-even partitions',                                   # expansions at roots of orders 3 and 6
+                     217: 'Odd-even partitions',                                   # majorant on the whole circle
+                     218: 'Odd-even partitions'}                                   # c(n) down to the fourth roots of unity
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

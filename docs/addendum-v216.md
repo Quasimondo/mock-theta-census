@@ -164,7 +164,7 @@ Let, with the a′_k of Lemma P261 (b),
 
 *Proof.* By Lemma P261 (b), (d): G^{ω}_{iω^k}(τ) = conj G^{ω²}_{−iω^{−k}}(τ̄). (a) Lemma P263 (a) for the functions G^{ω}_{−iω^k}(τ), and Lemma P263 (b) for G^{ω²}_{−iω^{−k}} at τ̄. (b) The other way round. (c) σ = 0 is in the range of (a) of the lemma for both. (d) Lemma P261 (d). ∎
 
-**Corollary 79 (the vanishing constant; proved). d⁺₀ = 0.** So for 0 ≤ σ ≤ λ: 𝒪(ζ·e^{−τ}) = τ·e^{iV/(18τ)}·(d⁺₁ + O(|τ|)) + O(t^{−C}e^{V/(72t)}).
+**Corollary 79 (the vanishing constant; proved).** d⁺₀ = 0. So for 0 ≤ σ ≤ λ: 𝒪(ζ·e^{−τ}) = τ·e^{iV/(18τ)}·(d⁺₁ + O(|τ|)) + O(t^{−C}e^{V/(72t)}).
 
 *Proof.* Write w_j = e^{−5πi/9}·ω^j (j modulo 3): w_0 = e^{−5πi/9}, w_1 = e^{iπ/9}, w_2 = e^{7πi/9}. The saddle point of the recipe for c = −iω^k is c·e^{−iπ/18} = w_k, and w_k·ω^r = w_{k+r}. So the product Π_r (1 − w_kω^r)^{−1/2} is the same number for the three k, and so are Φ″ and e^{iũ₀/2}; the three constants 𝔠(ω, −iω^k) differ by the factors T_k = u_{k+1}·u_{k+2}² only, u_j = (1 − w_j)^{1/3} (indices modulo 3). With a = 2 sin(π/18), b = 2 sin(5π/18), c = 2 sin(7π/18): 1 − w₀ = b·e^{2πi/9}, 1 − w₁ = a·e^{−4πi/9}, 1 − w₂ = c·e^{−iπ/9}, hence
 

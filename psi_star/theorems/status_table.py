@@ -40,7 +40,8 @@ def short(t, n=230): return t if len(t) <= n else t[:n - 1].rstrip() + "…"
 files = sorted(glob.glob(os.path.join(D, "addendum-v*.md")), key=vnum)
 consolidated = {"ψ*": open(os.path.join(D, "psi-star-theorems-v1.md"), encoding="utf-8").read(),
                 "family": open(os.path.join(D, "zfamily-theorems-v1.md"), encoding="utf-8").read(),
-                "BLR": open(os.path.join(D, "blr-components-theorems-v1.md"), encoding="utf-8").read()}
+                "BLR": open(os.path.join(D, "blr-components-theorems-v1.md"), encoding="utf-8").read(),
+                "classes": open(os.path.join(D, "census2-classes-theorems-v1.md"), encoding="utf-8").read()}
 add = {}                 # v -> info
 items = {}               # (v, kind, name) -> dict
 where = collections.defaultdict(list)   # (kind, name) -> [v, ...]

@@ -549,4 +549,5 @@ Moved out of the README on 7 Dec 2026 to keep the front page short; the text is 
   - `errata.md`: the errors we believe we found in other papers, graded (misprint, slip, unsettled), each with the place, the corrected form and the script that checks it; not confirmed by the authors, who have not been contacted
   - `library.md`: the project's library: which papers we have (PDFs held by Mario), who read them for what, and which are still wanted, with what depends on each. **All sessions: check it before quoting from memory, and update it.**
   - `future-directions.md`: speculative and expensive directions kept as reminders (higher rank, other orders, p-adic and Galois aspects, wall-crossing, physics)
+  - `writeup-notes.md`: quotes, framing, and conventions collected for an eventual write-up or preprint (not a draft)
   - `related-arithmetic.md`: the saddles as Bloch-group elements (Zagier's ζ_F(2) test), the Habiro ring of a number field (GSWZ), Ruijsenaars wavefunctions (DFKKSS)

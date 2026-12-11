@@ -290,6 +290,15 @@ cd ../theorems && python3 assemble.py --check     # docs/psi-star-theorems-v1.md
 python3 assemble_zfamily.py --check               # docs/zfamily-theorems-v1.md likewise
 python3 assemble_blr.py --check                   # docs/blr-components-theorems-v1.md likewise
 python3 assemble_classes.py --check               # docs/census2-classes-theorems-v1.md likewise
+python3 status_table.py --check                   # docs/status-table-v1.md is current with the addenda
+cd ../.. && python3 tools/results_graph.py        # regenerate docs/results-graph.json
+cd psi_star/v208 && python3 check_v208_neon.py    # independent check of v208 (Gemini Neon (high); 2 seconds)
+cd ../v192 && python3 stress_v17_neon.py          # stress test round 17: v189, v190, v192 (7 minutes)
+cd ../v204 && python3 stress_v18_neon.py          # stress test round 18: v195–v204 (2 minutes)
+cd ../v208 && python3 stress_v19_neon.py          # stress test round 19: v191, v193, v194, v205–v208 (1.5 minutes)
+cd ../v158 && python3 stress_v20_neon.py          # stress test round 20: v143–v158 (3 minutes)
+cd ../v175 && python3 stress_v21_neon.py          # stress test round 21: v159–v175 (4.5 minutes)
+cd ../v188 && python3 stress_v22_neon.py          # stress test round 22: v176–v188 (13 minutes)
 cd ../resurgence && python3 stokes_vs_tmin.py 400 2 && python3 stokes_products.py   # Stokes series of ψ₁* against T_min
 python3 index_bilinear.py                         # the T_min index as a Gram matrix of the blocks (2 minutes)
 ```

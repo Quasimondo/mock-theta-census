@@ -31,11 +31,11 @@ a{color:var(--teal)}
 <body><div class="wrap">
 <h1>mock-theta-census</h1>
 <p class="lede">A numerical census of Ramanujan-style q-series (8,869 single sums and 6,327 double sums) led to one two-variable family, 𝔉(z, y; q) = Σ zⁿq<sup>n(n+1)/2</sup>(y;q)<sub>n</sub>. It contains Ramanujan's fifth-order mock theta functions ψ₀, ψ₁, φ₀, φ₁, their sign twists ψ₁*, ψ₀*, and at y = q the Maass-form series of Bringmann, Lovejoy and Rolen. Every member has an exact state-integral formula in Faddeev's quantum dilogarithm, ideal-tetrahedron volume growth at roots of unity, and a 3 × 3 frame transforming under SL₂(ℤ). Continued across the real axis, the same kernel integrals turn the fifth-order mock theta functions into false theta functions of the Poincaré sphere (proved, given classical laws). Along the way: q-hypergeometric formulas for the negative coefficients of all Bringmann–Lovejoy–Rolen Maass forms (both families, every k), four proved rank-2 census classes, and a tetrahedron-volume parity term in the number of odd–even partitions.</p>
-<div class="note"><strong>Epistemic status.</strong> All proofs (addenda v3–v207) were written by an AI model (Claude Fable 5.2), independently rechecked with separate code by a second model (Claude Opus 5.5), and attacked in adversarial stress tests (rounds 1–16d). Part of the algebraic layer is formalised in <strong>Lean 4</strong> (75 statements, 58 completely proved). <strong>No mathematician has refereed any of this yet.</strong> Corrections and prior-art pointers are very welcome.</div>
+<div class="note"><strong>Epistemic status.</strong> All proofs (addenda v3–v218) were written by an AI model (Claude Fable 5.2). A second model independently rechecked each addendum through v208 with separate code (Claude Opus 5.5 through v207, Gemini Neon (high) for v208), and adversarial stress tests (rounds 1–22; rounds 17–22 by Gemini Neon (high) covering all of v143–v208) attacked the addenda through v86, selected intermediate chains, and the entire v143–v208 block; addenda v209–v218 are not yet rechecked by a second model. Part of the algebraic layer is formalised in <strong>Lean 4</strong> (75 statements, 58 completely proved). <strong>No mathematician has refereed any of this yet.</strong> Corrections and prior-art pointers are very welcome.</div>
 
 <h2>Interactive</h2>
 <div class="cards">
-<a href="results-v12.html"><b>Results map</b><span>Every theorem, lemma and observation of addenda v2–v207 as a dependency graph: status, independent checks, stress-test rounds, novelty stars, open-question marks, and Lean 4 badges.</span></a>
+<a href="results-v12.html"><b>Results map</b><span>Every theorem, lemma and observation of addenda v2–v218 as a dependency graph: status, independent checks, stress-test rounds, novelty stars, open-question marks, and Lean 4 badges.</span></a>
 <a href="explorer-v4.html"><b>Explorer</b><span>Mock theta functions on the unit disk: watch f(q) blow up at roots of unity, compare ψ₁ with ψ₁*, ψ₀*, and see the double sum D split into θ₄·f + 4R.</span></a>
 <a href="fingerprints-v3.html"><b>Fingerprints</b><span>The radial-growth classifier on 51 known functions, both censuses, the sign twists, and the double sum D.</span></a>
 <a href="https://github.com/Quasimondo/mock-theta-census/blob/main/docs/formulas.md"><b>Formula sheet</b><span>Key formulas in LaTeX, Unicode, plain text and Mathematica: q-series, identities (I)–(VII), state integrals, exact formulas, the volume rule and the laws at z = 1.</span></a>
@@ -45,7 +45,7 @@ a{color:var(--teal)}
 <div class="cards">
 <a href="draft-blr-negative-coefficients-v8.html"><b>Draft: BLR negative coefficients (v8)</b><span>Two q-series for every component of the Maass forms of Bringmann, Lovejoy and Rolen; negative coefficients for k = 1 as double sums (also proved by power series alone) and for every k via the 1/q rule, for both families F₁, F₃ and F₂, F₄.</span></a>
 <a href="draft-zfamily-v3.html"><b>Draft: the z-family (v3)</b><span>The two-variable family 𝔉(z, y; q): exact state-integral formula, ideal-tetrahedron volume rule, the classical fifth-order laws at z = 1, the SL₂(ℤ) cocycle, and crossing the real axis.</span></a>
-<a href="draft-odd-even-partitions-v2.html"><b>Draft: odd–even partitions (v2)</b><span>A parity term in OE(n) governed by the regular ideal tetrahedron volume, theta-weighted sums c(n), and an all-roots sum with dual terms. Proved in part (v189, v190, v192); full Bessel-series form of Conjecture 1 and all-roots sum remain conjectures.</span></a>
+<a href="draft-odd-even-partitions-v2.html"><b>Draft: odd–even partitions (v2)</b><span>A parity term in OE(n) governed by the regular ideal tetrahedron volume, theta-weighted sums c(n), and an all-roots sum with dual terms. Conjecture 1 is proved with both cut Bessel series (v189–v190, v210–v213) and c(n) down to the fourth roots of unity (v192, v218; v210–v218 not yet rechecked); the sharp exponent and all-roots sum remain open.</span></a>
 <a href="https://github.com/Quasimondo/mock-theta-census/blob/main/docs/odd-even-partitions-note-v4.md"><b>Note: odd–even partitions (v4)</b><span>Expanded standalone note for outside readers on OE(n), c(n), and the all-roots sum reproducing OE(40 000) to 116 digits.</span></a>
 </div>
 
@@ -62,12 +62,12 @@ a{color:var(--teal)}
 <a href="https://github.com/Quasimondo/mock-theta-census/blob/main/docs/status-table-v1.md"><b>Status table &amp; Lean 4</b><span>Generated status of every labelled statement: declared inputs, check status, stress-test coverage, and links to Lean 4 declarations and reviews.</span></a>
 <a href="https://github.com/Quasimondo/mock-theta-census/blob/main/docs/referee-questions-v1.md"><b>Referee questions</b><span>Questions a strict referee would ask, what is conceded, and a proposed minimal human-checkable core.</span></a>
 <a href="https://github.com/Quasimondo/mock-theta-census/blob/main/docs/related-work.md"><b>Related work &amp; novelty</b><span>Comparisons with Garoufalidis–Zagier, GGMW, Adams–Costin–Dunne–Gukov–Öner, Bringmann–Lovejoy–Rolen, and the novelty log.</span></a>
-<a href="https://github.com/Quasimondo/mock-theta-census"><b>Code and data (GitHub)</b><span>The census pipelines, addenda v2–v207, independent check scripts, Lean 4 project, and repository guide.</span></a>
+<a href="https://github.com/Quasimondo/mock-theta-census"><b>Code and data (GitHub)</b><span>The census pipelines, addenda v2–v218, independent check scripts, Lean 4 project, and repository guide.</span></a>
 </div>
 
 <p class="law">𝔉(z, y; q) = Σ zⁿ q<sup>n(n+1)/2</sup> (y;q)<sub>n</sub>, &nbsp; 𝐉(S·P) = Λ<sub>S</sub>·𝐉(P)·W(P)<sup>−1</sup></p>
 <p class="law">ψ₁*(q) = Σ (−1)ⁿ q<sup>n(n+1)/2</sup> (−q;q)<sub>n</sub>, &nbsp; 2ψ₁* = f₁* + θ₄·R₁</p>
 <p class="law">lim<sub>X even</sub> (1/X)·log|F(z; e<sup>2πi/X</sup>)| = Vol(z)/2π, &nbsp; W² + W = 1/z</p>
-<p class="small">Mario Klingemann, 2026. Developed with AI assistants (Claude Fable 5.2, Claude Opus 5.5, Gemini Neon). Code MIT, data and documents CC BY 4.0.</p>
+<p class="small">Mario Klingemann, 2026. Developed with AI assistants (Claude Fable 5.2, Claude Opus 5.5, Gemini Neon (high)). Code MIT, data and documents CC BY 4.0.</p>
 </div></body>
 </html>
