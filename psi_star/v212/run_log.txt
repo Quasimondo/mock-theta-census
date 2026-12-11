@@ -1,0 +1,8 @@
+V = Cl_2(pi/3) = [1.014941606409653625021203 +/- 4.46e-25]
+C. certified inequalities
+ok   C1: 40700 points on the boundary of G_i, spacing 2e-4: min |f_i| = 0.3866 (needed: above 0.30 + 6e-04); winding number [2.0000000 +/- 3e-12]; |f_i(x_0)| < 1e-25; distance of G_i from -pi/2: 0.1508
+ok   C2: x^- in [-1.170830807, -1.170830807], x^+ in [0.172992335, 0.172992335] (width 1e-12); 2 alpha^- = 0.66737, 2 alpha^+ = 0.42794; delta = x_0 - x^- >= 0.64723 (x^+ - x_0 >= 0.69659); kappa_0 = (3/8) delta^2 >= 0.15709; Re f_i(x^-) = [0.15709099 +/- 1.76e-9]; sigma_1 cos(2 alpha^-) = 0.15709
+D. the exponents of Theorem 224 (in units of 1/t; e^{nt} = e^{V/(4t)} included)
+ok   kappa = sqrt(V)/8 = 0.12593, 4 kappa/(e rho_i) = 0.662 < 1, kappa (1 + 2^2)/(e rho_i) = 0.827 < 1; lower end of the maximum: 0.2595 >= kappa_0; constant gain kappa_0: 0.4408; cut J' on 0 <= sigma <= 2: 0.4329 (at sigma = 1: 0.3682); 2 <= sigma <= sqrt 15: 0.4567 = 0.45 V; sigma <= 0 and the arc: 0.3806; all below V/2 = 0.5075; largest 0.4567, c_2 = 0.9 sqrt(V) = 0.9067; J'(1600) = 10
+time 1 s
+all checks passed: True

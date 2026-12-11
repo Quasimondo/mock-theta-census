@@ -221,6 +221,7 @@ cd ../v208 && python3 sqrt5.py            # three series for the ideals of Q(sqr
 cd ../v209 && python3 vector2.py          # the second family as a vector for the full modular group: matrices, laws for the K0-series (1 s; numpy, scipy)
 cd ../v210 && python3 borel.py            # odd-even partitions: the arc integral as a Bessel series; certified inequalities (35 s; numpy, mpmath, python-flint)
 cd ../v211 && python3 minus.py            # odd-even partitions at q = -1: illustrations of the lemmas (4 s; numpy, mpmath)
+cd ../v212 && python3 explicit.py && python3 probe_formal.py   # explicit constants at q = -1 (certified, 1 s; python-flint); the recipe of v45 at A = 0
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

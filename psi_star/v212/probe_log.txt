@@ -1,0 +1,4 @@
+ok   s = 1/3 (y0 = 2): the 8 coefficients of the recipe at A = 0 equal those of the product;  a_1, a_2, a_3 = 1/24, 1/1152, -859/414720
+ok   s = 3/4 (y0 = 1/3): the 8 coefficients of the recipe at A = 0 equal those of the product;  a_1, a_2, a_3 = 1/4, 1/32, -73/640
+ok   s = 1/6 (y0 = 5): the 8 coefficients of the recipe at A = 0 equal those of the product;  a_1, a_2, a_3 = 1/60, 1/7200, -3019/6480000
+all checks passed: True

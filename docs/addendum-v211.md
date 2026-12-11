@@ -28,7 +28,7 @@ Notation. As in v189, v190 and v210: 𝒪(q) = Σ_m q^{m(m+1)/2}/(q²; q²)_m = 
        OE(n) = M_{J(n)}(n) + (−1)ⁿ·W_{J′(n)}(n) + O(e^{c√n}),        J(n) = ⌊0.5162·√n⌋,    J′(n) = ⌊κ·(4n/V)^{1/2}⌋.
 
    M and W are the two series of the note, with the coefficients a_j, b_j of the recipe (R) of v190 (equal to the α_j, β_j of the note for j ≤ 20).
-7. **What is not proved.** The constants κ\* and c are not computed. a_j = α_j, b_j = β_j for all j (two recipes for the same formal series; v190). The true rates of the coefficients (3.95 and about 1.01, numerical) and cuts near the smallest terms. Conjectures 2 and 3 of the note.
+7. **What is not proved here.** The constants κ\* and c are not computed (they are in v212: J′(n) = ⌊√n/4⌋, c = 0.994). a_j = α_j, b_j = β_j for all j (two recipes for the same formal series; v190). The true rates of the coefficients (3.95 and about 1.01, numerical) and cuts near the smallest terms. Conjectures 2 and 3 of the note.
 
 ---
 
@@ -145,7 +145,7 @@ with J(n) = ⌊0.26·(4n/V)^{1/2}⌋ and J′(n) = ⌊κ·(4n/V)^{1/2}⌋.
 
 1. **Against the note.** Conjecture 1 there: OE(n) = M(n) + (−1)ⁿ·W(n) + O(e^{c√n}) for some c < √Cl₂, with the two series "in the sense of optimal truncation". Theorem 223 is this statement with the cuts J(n), J′(n) named, both below the smallest terms of the series (from the numerical rates of v45 and v48, a_{j+1}/a_j ≈ −j/3.95 and |b_{j+1}/b_j| ≈ 0.986·j, these are near j ≈ 3.95·(n/A₀)^{1/2} = 5.6·√n and j ≈ (2n/V)^{1/2}/0.986 = 1.4·√n). The second clause of the conjecture, "for every c > √Cl₂/2 by Conjecture 3", is not touched: the c of the theorem is close to √V (0.994 from v210 already), and the next terms, of the roots of unity of order 4 with the rate √V/2, are not reached.
 2. **The coefficients.** a_j, b_j are the coefficients of the asymptotic expansions of g₁ and g_i, computed by the recipe (R) of v190; that they equal the coefficients α_j, β_j of the formal derivation of the note (v45) is checked exactly for j ≤ 20 and open for all j. This is an identity between two formal procedures and does not affect the theorem.
-3. **Explicit constants.** κ\* depends on 𝗌₀ and σ₁, which are obtained here from the inverse function theorem and from continuity. They could be made explicit as in Lemma P240 of v210: the nearest obstruction for the inverse of Φ_i is the point u = −π/2 (z = 1), where |A₁ − Φ_i| = |π²/24 + iV/2| = 0.653. Not done; nothing depends on it.
+3. **Explicit constants (done in v212: J′(n) = ⌊√n/4⌋ and c = 0.994, Theorems 224, 225 there).** κ\* depends on 𝗌₀ and σ₁, which are obtained here from the inverse function theorem and from continuity. They could be made explicit as in Lemma P240 of v210: the nearest obstruction for the inverse of Φ_i is the point u = −π/2 (z = 1), where |A₁ − Φ_i| = |π²/24 + iV/2| = 0.653. Not done; nothing depends on it.
 4. **Lemma P247 (a)** is the first bound for the growth of the b_j: at most K·j!·ρ_i^{−j}. Numerically |b_{j+1}/b_j| ≈ 0.986·j (v45).
 
 ---
@@ -176,7 +176,7 @@ For σ₁ = 0.2 the angle 2α⁻ exceeds π/5, so this σ₁ is larger than the 
 ## 7. Open
 
 1. The check by the second instance. The points to look at: Lemma P244 (b) (the cut at s = 1 and the bound 1/(2t) for the kernel); the change of path in Lemma P246 (that 𝔪 is analytic on U, and the bounds on the arcs for all 0 ≤ σ ≤ λ); the use of the proof of Lemma P243 in Lemma P247.
-2. Explicit κ\* and c (Remark 3), and a larger c-gap: the exponent of v210 for the main series (0.994 against √V = 1.0074) is now the weaker of the two.
+2. Explicit κ\* and c (Remark 3): done in v212. A larger c-gap: the exponent of v210 for the main series (0.994 against √V = 1.0074) is now the weaker of the two.
 3. a_j = α_j, b_j = β_j for all j; the true rates.
 4. Conjecture 2 of the note (the sums c(n), v192) with the remainder (−1)ⁿV₁(n): the same method at q = −1 with the factor θ₄; and the roots of unity of higher order (Conjecture 3), where the first step would be the next term, of the rate √V/2, in Theorem 223.
 
