@@ -1,0 +1,124 @@
+Round 20 Adversarial Stress Test — Gemini Neon (high), 10 Dec 2026
+Target: addenda v143-v158 (ALL 74 results: complete BLR first-family all-k chain + v154-v158 extensions)
+
+==============================================================================
+[   0.0s] SECTION 1: v143 — Finitized characters M(k,k+1) & collapse (P116, P117, M29, Thm 140, Cor 20)
+==============================================================================
+  Lemma P116 (a)-(e) exact polynomials for k=1..9 (24896 checks): PASSED.
+  Lemma P117 exact power series for k=1..8 (484 cases, below Q^150): PASSED.
+  Observation M29 (a) (3267 cases, 1554 nz) & (b) (2938 cases, 1389 nz) for k=2..8 + control: PASSED.
+  Theorem 140 (a) (k=2) & (b) (k=4 K, J, U, V-(1+Q)U from v137/v138 defs, i<=12): PASSED.
+  Corollary 20 (exact det C = Q^{k(k-1)/4} EXTENDED to k = 1..7 below Q^80): PASSED!
+
+==============================================================================
+[   2.2s] SECTION 2: v144 — Middle components & one formula (P118, Cor 21, M30 to k=9!)
+==============================================================================
+  Lemma P118 (504 polynomial cases k=1..8, L<=28; k=1 base; N_{k+1}, N_k k=2..5): PASSED.
+  Corollary 21 (a),(b) DIRECT from v101 tuples for ALL middle weights psi_r & phi_alpha (k=2..4, 76 series): PASSED!
+  Observation M30 ((a) EXTENDED to k=2..9: 328 ids; (b) ALL middle A,B k=2..6: 220 ids; (c) k=5 tuples): PASSED!
+
+==============================================================================
+[  77.7s] SECTION 3: v145 — Summability, k=2,3 comparisons, homogeneous parts (P119, Thms 141-142, Cor 22, M31)
+==============================================================================
+  Lemma P119 ((a) kap<=100, j<=35; (b) 2521 polynomials k=2..7): PASSED.
+  Theorem 141 ((a) 4575 tuples k=2..5; (b) term orders k=2..6, kap<=40; (c) via Cor 21): PASSED.
+  Theorem 142 (k=3: (a) 5 products i<=18; (b) Z_l, zeta_l below Q^150; (c) U, U^o below Q^70): PASSED.
+  Corollary 22 (k=2 Rogers z00..z11 vs N^(2)/(Q)_inf below Q^200): PASSED.
+  Observation M31 ((a) k=2 M(5,7); (b) k=3..5 min_grow={3: 1670, 4: 223311, 5: 2359220}, max|(Q)_inf^2|<={3: 3, 4: 3, 5: 4}; (c) totals k=2..4): PASSED!
+
+==============================================================================
+[  86.0s] SECTION 4: v146 — Paths in a strip & proof of M29 (P120-P122, Thm 143, Cor 23)
+==============================================================================
+  Lemma P120 (1075 path sums k=1..8 + forms (F),(B) + wrong-tail control): PASSED.
+  Lemma P121 (all words C<=6, R<=8: 504 exact cutting identities): PASSED.
+  Lemma P122 DIRECT bijection & weight verification (2599 paths, w<=5, L<=11): PASSED!
+  Theorem 143 ((a) 685 path-vs-tuple cases k=2..7; (b) M29 at k=9,10: 1254 cases): PASSED.
+  Corollary 23 (a)-(c) (triangular rank (ceil(k/2), floor(k/2)) verified k=2..7): PASSED.
+
+==============================================================================
+[  86.4s] SECTION 5: v147 — Dual sequences & q-Hermite moments of S (M32, M33)
+==============================================================================
+  Observation M32 ((a) 522 cases r<=78; (b) 90 cases r<=36; (c) r=6m<=78 + control): PASSED.
+  Observation M33 (direct Laurent moments of 1/2 Theta*E*S vs 2*u_{-k} + pi_k, k<=12, Q^32): PASSED.
+
+==============================================================================
+[ 102.0s] SECTION 6: v148 — Closed form Phi_u = -1/2 E(L(sz)+L(s/z)) (M34, P123-P125, Cor 24, M35)
+==============================================================================
+  Lemma P123 ((i) product formula & (ii) CT[Theta*E*z^N]=tau(N)-tau(N-2), |N|<=40, s^100): PASSED.
+  Lemma P124 ((i) n<=60 exact; (ii) Kronecker at 3 complex (Q,z), max rel err 1.26e-62): PASSED.
+  Observation M34 ((a) kap<=12 below Q^28; (b) DIRECT S - Pi/E = g coeff-by-coeff |r|<=10, s^56): PASSED!
+  Corollary 24 ((i) P1 & Q*P3 EXTENDED to Q^1200; (ii) exact dual seq u_hat_r r<=24, Q^100): PASSED!
+  Lemma P125 ((alpha),(beta),(gamma) direct Laurent CT for kap<=12, s^56): PASSED.
+  Observation M35 ((a) 294 cases r<=60 + Mehler; (b) k=2 bounds={'c': 6, 'pi': 11, 'pitilde': 7}, nz in [81,105]/120): PASSED!
+
+==============================================================================
+[ 104.1s] SECTION 7: v149 — Proof of Theorem 144 (P126-P130, Thm 144, Cor 25)
+==============================================================================
+  Lemma P126 ((i) Theta product vs triple product; (ii),(iii) CT[Theta*H_m*z^N] & e_{m,j}): PASSED.
+  Lemma P127 ((C) m,j<=18; (i) m<=10; (ii) m<=65 below Q^180; (iii) i<=16 below Q^100): PASSED.
+  Lemma P128 ((i) SYMBOLIC q-Mehler in Z[z^+-1,t,u][[Q]] deg<=7, Q^24; (ii) G_i & 3-term rel i<=36, Q^90): PASSED!
+  Lemma P129 (both directions on arbitrary (v0, v1, c), kap<=20, Q^60): PASSED.
+  Lemma P130 (exact point-by-point bijection EXTENDED to exp < 600: 1302 points): PASSED!
+  Theorem 144 (kap<=30, Q^240), Corollary 25 (kap<=16), & §6 Remark 2 (m<=10): PASSED!
+
+==============================================================================
+[ 109.3s] SECTION 8: v150 — Proof for k=2 & general-k folding (P131-P134, Thm 145, Cor 26)
+==============================================================================
+  Lemmas P131 (i),(ii), P132, & P133 (-20<=m<=30; T1 T2 - Q T3 T4 = (Q)_inf^2 to Q^300): PASSED.
+  Lemma P131 (iii), Theorem 145, & Corollary 26 (all 6 k=2 rules & (*) below Q^294): PASSED.
+  Lemma P134 (general-k folding EXTENDED to P=3..13: ALL 112 components below Q^70): PASSED!
+
+==============================================================================
+[ 110.2s] SECTION 9: v151 — All-k proof of M30(a) & M11 (P135-P137, Thm 146, Cor 27, M36)
+==============================================================================
+  Lemma P135 ((i) 3039 cases k=1..7 + linear bound (iv); (ii),(iii) exact |N|<=20, k=1..6): PASSED.
+  Lemma P136 (EXTENDED to k = 1..12, all l, |d|<=44: 6942 series below Q^80): PASSED!
+  Lemma P137 (i)-(iii), Theorem 146, & Corollary 27 (k=1..9 via §2+§9; P137(i) direct k=1..4): PASSED.
+
+==============================================================================
+[ 112.7s] SECTION 10: v152 — Family B_alpha proved & A_alpha prepared (P138-P140, Thm 147)
+==============================================================================
+  Lemma P138 (v105 T1/T2 interpolation check + (i),(ii) r<=15 + symbolic telescoping): PASSED.
+  Lemma P139 (iii) IN FREE MODULE Z[s^+-1](1, v0, v_-1) (88 identities r<=7, kap<=10): PASSED!
+  Lemma P140 ((i) j<=9; (ii) IN FREE MODULE 72 identities -1<=j<=6, kap<=8) & Theorem 147 (via §2): PASSED!
+
+==============================================================================
+[ 114.3s] SECTION 11: v153 — Family A_alpha & Corollary 28 (P141-P144, Thm 148, Cor 28)
+==============================================================================
+  Lemma P141 ((i) kap<=16 exact; (ii) DIRECT lam<=12, |N|<=14; (iii) DIRECT lam<=14): PASSED!
+  Lemma P142 ((ii) k<=8, |d|<=50; (iii) DIRECT sum_rho,i vs w_c(n) k=2..5: 324 series): PASSED!
+  Lemma P143 ((i)-(iv) for k=2..7: 166 series below Q^50): PASSED.
+  Lemma P144 (n<=16 exact + symbolic telescoping), Theorem 148, & Corollary 28 (via §2 end-to-end): PASSED!
+
+==============================================================================
+[ 116.1s] SECTION 12: v154 — Proof of M33 & Pi(z) (P145-P147, Thm 149, Cor 29)
+==============================================================================
+  Lemmas P145-P147, Thm 149, Cor 29 (Laurent + 50-dps contour max err 1.77e-54; Cor 29(a) 40-dps 7.74e-40; P147 Q^450; Thm 149 k<=50, Q^300): PASSED!
+
+==============================================================================
+[ 128.4s] SECTION 13: v155 — Bracket <f>_r & negative result for k>=2 (P148, M37 to Q^140)
+==============================================================================
+  Lemma P148 & Observation M37 (70 <L>_r; direct P148 k=2,3; M37(a),(b) 68 cases to Q^140, min_nz=(95,67)/120): PASSED!
+
+==============================================================================
+[ 131.7s] SECTION 14: v156 — Formal theta-kernel & quadratic Y_k bound (P149-P150, Thm 150, Cor 30)
+==============================================================================
+  Lemmas P149-P150, Thm 150, Cor 30 (explicit 3-div k<=8; 987 Thm 150 rels; 50-dps contour k<=6 max err 2.03e-60; Cor 30(d) 2329 polys, 1070 tight): PASSED!
+
+==============================================================================
+[ 187.5s] SECTION 15: v157 — Homogeneous parts via kernel & Hecke double sums (P151-P152, Thm 151, M38)
+==============================================================================
+  Lemma P151 (a_kap, b_kap = s^kap CT[A,B * H_kap] as exact polynomials EXTENDED to kap<=80): PASSED!
+  Lemma P152 (Hecke-type (Q)_inf^3 * xi_d vs Lambda_2*N_2 for k=1..8, |d|<=2k+2: 500 series below Q^80): PASSED!
+  Theorem 151 (i)-(iii) & Observation M38 (a),(b) (ALL 332 cases k=2..7; grow k=6:148, k=7:2107; max|(Q)_inf^2 N| Q^50:3, Q^60:4): PASSED!
+
+==============================================================================
+[ 188.9s] SECTION 16: v158 — Formal 1/Theta'', simple fractions for S, Ising kernel (P153-P154, Thm 152, Cor 31)
+==============================================================================
+  Lemma P153 ((i) |m|<=40; (ii) [w^N](Theta''*R) = (Q)_inf^3 delta_{N,0} |N|<=16, Q^220): PASSED!
+  Lemma P154 ((i) SYMBOLIC for all (i,n); (ii)-(iii) i<=9, Q^220; (iv) raw S vs simple fractions |N|<=10): PASSED!
+  Theorem 152 (k=2,3 closed forms & Rocha-Caridi Ising M(3,4) to Q^150) & Corollary 31 (all 4 rows of k=3): PASSED!
+
+==============================================================================
+ALL ROUND 20 STRESS TEST CHECKS PASSED in 190.3 s.
+==============================================================================

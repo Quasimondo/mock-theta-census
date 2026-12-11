@@ -209,19 +209,19 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 137 | v142 | proved | proved; §2 |  |  | — |
 | Theorem 138 | v142 | proved, given | proved, given the Durfee rectangle identity, classical; §3 |  |  | — |
 | Theorem 139 | v142 | proved, given | proved, given the Macdonald identity of type C₄, literature (read); §4 |  |  | — |
-| Theorem 140 | v143 | proved, given | part (a) proved; part (b) proved, given Theorem 131 of v137, Theorem 132 of v138, Theorem 136 of v141 and Theorem 137 of v142; §3 | Theorem 131 (v137), Theorem 132 (v138), Theorem 136 (v141), Theorem 137 (v142) |  | — |
-| Theorem 141 | v145 | proved | proved; §1 |  |  | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L497); [review](../docs/lean-review.md#v145-theorem-141)) |
-| Theorem 142 | v145 | proved, given | k = 3; proved, given Theorem 125 of v125 and the Durfee rectangle identity, classical; §2 | Theorem 125 (v125) |  | — |
-| Theorem 143 | v146 | proved | proved; part (a) is in the literature in other coordinates, Foda and Welsh 1998; part (b) was not found there; §3 |  |  | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L443); [review](../docs/lean-review.md#v146-theorem-143)) |
-| Theorem 144 | v149 | proved | proved; §4 |  |  | Lean: proved ([file](../lean/MockTheta/LemmaP130.lean#L565); [review](../docs/lean-review.md#v149-theorem-144)) |
-| Theorem 145 | v150 | proved, given | proved, given Theorem 111 of v104, Theorem 114 of v105, Theorem 118 of v107, Lemma P83 of v104 and Theorem 144 of v149 | Theorem 111 (v104), Theorem 114 (v105), Theorem 118 (v107), Lemma P83 (v104), Theorem 144 (v149) |  | — |
-| Theorem 146 | v151 | proved, given | proved, given Theorem 144 of v149, Lemma P134 of v150, Lemma P126 of v149 and Lemma P119 of v145; §4 | Theorem 144 (v149), Lemma P134 (v150), Lemma P126 (v149), Lemma P119 (v145) |  | Lean: proved ([file](../lean/MockTheta/LemmaP137.lean#L403); [review](../docs/lean-review.md#v151-theorem-146)) |
-| Theorem 147 | v152 | proved, given | proved, given Corollary 21 of v144, Theorem 144 of v149, Lemmas P135 to P137 and Theorem 146 of v151, and Lemma P104 of v128; §3 | Theorem 144 (v149), Lemma P135 (v151), Theorem 146 (v151), Lemma P104 (v128) |  | Lean: proved ([file](../lean/MockTheta/Theorem147.lean#L538); [review](../docs/lean-review.md#v152-theorem-147)) |
-| Theorem 148 | v153 | proved, given | proved, given Corollary 21 of v144, Theorem 144 of v149, Lemma P134 of v150, Lemmas P135, P136 of v151, Lemma P140 of v152 and Lemma P124 of v148; §4 | Theorem 144 (v149), Lemma P134 (v150), Lemma P135 (v151), Lemma P136 (v151), Lemma P140 (v152), Lemma P124 (v148) |  | Lean: proved ([file](../lean/MockTheta/Theorem148.lean#L385); [review](../docs/lean-review.md#v153-theorem-148)) |
-| Theorem 149 | v154 | proved, given | proved, given Lemma P80 of v102; §4 | Lemma P80 (v102) |  | — |
-| Theorem 150 | v156 | proved, given | proved, given Lemma P135 of v151; §3 | Lemma P135 (v151) |  | — |
-| Theorem 151 | v157 | proved, given | proved, given Lemma P151, Lemma P135 of v151 and Theorem 150 of v156; §2 | Lemma P151 (v157), Lemma P135 (v151), Theorem 150 (v156) |  | — |
-| Theorem 152 | v158 | proved, given | proved, given Lemma P135 of v151; for k = 2 also Theorem 150 of v156; §3 | Lemma P135 (v151), Theorem 150 (v156) |  | — |
+| Theorem 140 | v143 | proved, given | part (a) proved; part (b) proved, given Theorem 131 of v137, Theorem 132 of v138, Theorem 136 of v141 and Theorem 137 of v142; §3 | Theorem 131 (v137), Theorem 132 (v138), Theorem 136 (v141), Theorem 137 (v142) | a note at the top of v143 | — |
+| Theorem 141 | v145 | proved | proved; §1 |  | a note at the top of v145 | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L497); [review](../docs/lean-review.md#v145-theorem-141)) |
+| Theorem 142 | v145 | proved, given | k = 3; proved, given Theorem 125 of v125 and the Durfee rectangle identity, classical; §2 | Theorem 125 (v125) | a note at the top of v145 | — |
+| Theorem 143 | v146 | proved | proved; part (a) is in the literature in other coordinates, Foda and Welsh 1998; part (b) was not found there; §3 |  | a note at the top of v146 | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L443); [review](../docs/lean-review.md#v146-theorem-143)) |
+| Theorem 144 | v149 | proved | proved; §4 |  | a note at the top of v149 | Lean: proved ([file](../lean/MockTheta/LemmaP130.lean#L565); [review](../docs/lean-review.md#v149-theorem-144)) |
+| Theorem 145 | v150 | proved, given | proved, given Theorem 111 of v104, Theorem 114 of v105, Theorem 118 of v107, Lemma P83 of v104 and Theorem 144 of v149 | Theorem 111 (v104), Theorem 114 (v105), Theorem 118 (v107), Lemma P83 (v104), Theorem 144 (v149) | a note at the top of v150 | — |
+| Theorem 146 | v151 | proved, given | proved, given Theorem 144 of v149, Lemma P134 of v150, Lemma P126 of v149 and Lemma P119 of v145; §4 | Theorem 144 (v149), Lemma P134 (v150), Lemma P126 (v149), Lemma P119 (v145) | a note at the top of v151 | Lean: proved ([file](../lean/MockTheta/LemmaP137.lean#L403); [review](../docs/lean-review.md#v151-theorem-146)) |
+| Theorem 147 | v152 | proved, given | proved, given Corollary 21 of v144, Theorem 144 of v149, Lemmas P135 to P137 and Theorem 146 of v151, and Lemma P104 of v128; §3 | Theorem 144 (v149), Lemma P135 (v151), Theorem 146 (v151), Lemma P104 (v128) | a note at the top of v152 | Lean: proved ([file](../lean/MockTheta/Theorem147.lean#L538); [review](../docs/lean-review.md#v152-theorem-147)) |
+| Theorem 148 | v153 | proved, given | proved, given Corollary 21 of v144, Theorem 144 of v149, Lemma P134 of v150, Lemmas P135, P136 of v151, Lemma P140 of v152 and Lemma P124 of v148; §4 | Theorem 144 (v149), Lemma P134 (v150), Lemma P135 (v151), Lemma P136 (v151), Lemma P140 (v152), Lemma P124 (v148) | a note at the top of v153 | Lean: proved ([file](../lean/MockTheta/Theorem148.lean#L385); [review](../docs/lean-review.md#v153-theorem-148)) |
+| Theorem 149 | v154 | proved, given | proved, given Lemma P80 of v102; §4 | Lemma P80 (v102) | a note at the top of v154 | — |
+| Theorem 150 | v156 | proved, given | proved, given Lemma P135 of v151; §3 | Lemma P135 (v151) | a note at the top of v156 | — |
+| Theorem 151 | v157 | proved, given | proved, given Lemma P151, Lemma P135 of v151 and Theorem 150 of v156; §2 | Lemma P151 (v157), Lemma P135 (v151), Theorem 150 (v156) | a note at the top of v157 | — |
+| Theorem 152 | v158 | proved, given | proved, given Lemma P135 of v151; for k = 2 also Theorem 150 of v156; §3 | Lemma P135 (v151), Theorem 150 (v156) | a note at the top of v158 | — |
 | Theorem 153 | v162 | proved, given | proved, given S_d = (−1)^d(f − 2P_d) of `docs/d1151-identity.md`; §1 |  |  | — |
 | Theorem 154 | v163 | proved | class B; proved; §2 |  |  | — |
 | Theorem 155 | v163 | proved | class A; proved; the value of C₀ classical; §3 |  |  | — |
@@ -1662,189 +1662,189 @@ Check: check note, `psi_star/v142/check_v142.py`. In the consolidated documents:
 
 ### v143. addendum v143 (every k: the terms of the rules for F₁(k, ℓ) and F₃(k, ℓ) are bilinear forms in the finitized characters of M(k, k+1), at Q in the index s and at 1/Q in the index κ of the lattice value; exact for 2 ≤ k ≤ 7 here, proved for k = 2 and for F₁ with k = 4 here and for every k in v146; so the coefficient matrix of the collapse is the matrix of characters of M(k+1, 2k+1), the same for F₁ and F₃)
 
-Check: check note, `psi_star/v143/check_v143.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v143/check_v143.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 140 | proved, given | part (a) proved; part (b) proved, given Theorem 131 of v137, Theorem 132 of v138, Theorem 136 of v141 and Theorem 137 of v142; §3 | Theorem 131 (v137), Theorem 132 (v138), Theorem 136 (v141), Theorem 137 (v142) |  | — |
-| Lemma P116 | proved | proved; §1 |  |  | Lean: proved ([file](../lean/MockTheta/LemmaP116.lean#L127); [review](../docs/lean-review.md#v143-lemma-p116)) |
-| Lemma P117 | proved, given | proved, given the Durfee rectangle identity, classical; §1 |  |  | Lean: in part (1 ≤ r, s ≤ k) ([file](../lean/MockTheta/Theorem141c.lean#L504); [review](../docs/lean-review.md#v143-lemma-p117)) |
-| Observation M29 | proved, given | verified here for 2 ≤ k ≤ 7; proved, given Theorem 143 of v146, which is this statement for every k; §2 | Theorem 143 (v146) |  | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L425); [review](../docs/lean-review.md#v143-observation-m29)) |
-| Corollary 20 | proved, given | proved, given Theorem 143 of v146 and Theorem 141 of v145: the terms are the bilinear forms of M29 and are summable; §4 | Theorem 143 (v146), Theorem 141 (v145) |  | — |
+| Theorem 140 | proved, given | part (a) proved; part (b) proved, given Theorem 131 of v137, Theorem 132 of v138, Theorem 136 of v141 and Theorem 137 of v142; §3 | Theorem 131 (v137), Theorem 132 (v138), Theorem 136 (v141), Theorem 137 (v142) | a note at the top of v143 | — |
+| Lemma P116 | proved | proved; §1 |  | a note at the top of v143 | Lean: proved ([file](../lean/MockTheta/LemmaP116.lean#L127); [review](../docs/lean-review.md#v143-lemma-p116)) |
+| Lemma P117 | proved, given | proved, given the Durfee rectangle identity, classical; §1 |  | a note at the top of v143 | Lean: in part (1 ≤ r, s ≤ k) ([file](../lean/MockTheta/Theorem141c.lean#L504); [review](../docs/lean-review.md#v143-lemma-p117)) |
+| Observation M29 | proved, given | verified here for 2 ≤ k ≤ 7; proved, given Theorem 143 of v146, which is this statement for every k; §2 | Theorem 143 (v146) | a note at the top of v143 | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L425); [review](../docs/lean-review.md#v143-observation-m29)) |
+| Corollary 20 | proved, given | proved, given Theorem 143 of v146 and Theorem 141 of v145: the terms are the bilinear forms of M29 and are summable; §4 | Theorem 143 (v146), Theorem 141 (v145) | a note at the top of v143 | — |
 
 ### v144. addendum v144 (the middle components: one formula for the negative coefficients of every component of the vector, for 2 ≤ k ≤ 8, a pairing of the lattice values with finitized characters of M(k, k+1) in the row r of the component, with the matrix of characters of M(k+1, 2k+1) in front and no correction polynomial; the collapsed rules of all series A_α, B_α agree with it)
 
-Check: check note, `psi_star/v145/check_v144_145.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v145/check_v144_145.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Lemma P118 | proved | proved; §2 |  |  | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L217); [review](../docs/lean-review.md#v144-lemma-p118)) |
-| Observation M30 | proved, given | verified here for 2 ≤ k ≤ 8; proved, given Theorem 146 of v151, which is (a) for every k and every row, and Theorems 147 of v152 and 148 of v153, which are (b) for every k and every component; (c) is a numerical statement | Theorem 146 (v151), Theorem 147 (v152) |  | Lean: in part (a, b) ([file](../lean/MockTheta/Corollary28.lean#L80); [review](../docs/lean-review.md#v144-observation-m30)) |
-| Corollary 21 | proved, given | proved, given Theorem 143 of v146 and Theorem 141 of v145: the terms are the bilinear forms of M29 and are summable; §2 | Theorem 143 (v146), Theorem 141 (v145) |  | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L402); [review](../docs/lean-review.md#v144-corollary-21)) |
+| Lemma P118 | proved | proved; §2 |  | a note at the top of v144 | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L217); [review](../docs/lean-review.md#v144-lemma-p118)) |
+| Observation M30 | proved, given | verified here for 2 ≤ k ≤ 8; proved, given Theorem 146 of v151, which is (a) for every k and every row, and Theorems 147 of v152 and 148 of v153, which are (b) for every k and every component; (c) is a numerical statement | Theorem 146 (v151), Theorem 147 (v152) | a note at the top of v144 | Lean: in part (a, b) ([file](../lean/MockTheta/Corollary28.lean#L80); [review](../docs/lean-review.md#v144-observation-m30)) |
+| Corollary 21 | proved, given | proved, given Theorem 143 of v146 and Theorem 141 of v145: the terms are the bilinear forms of M29 and are summable; §2 | Theorem 143 (v146), Theorem 141 (v145) | a note at the top of v144 | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L402); [review](../docs/lean-review.md#v144-corollary-21)) |
 
 ### v145. addendum v145 (five open questions answered: the terms of the rules are summable for every k; for k = 3 the proved collapse of v125 is the collapse with the characters of M(4,7), and its theta formulas get a second proof; for k = 2 Rogers' series are the characters of M(3,5) and the formula for all components is Observation M15; the homogeneous parts for k ≥ 3 are not characters over (Q)∞)
 
-Check: check note, `psi_star/v145/check_v144_145.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v145/check_v144_145.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 141 | proved | proved; §1 |  |  | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L497); [review](../docs/lean-review.md#v145-theorem-141)) |
-| Theorem 142 | proved, given | k = 3; proved, given Theorem 125 of v125 and the Durfee rectangle identity, classical; §2 | Theorem 125 (v125) |  | — |
-| Lemma P119 | proved | proved |  |  | — |
-| Observation M31 | proved in part | verified below Q¹¹⁰ to Q¹⁵⁰; proved in part: by Theorem 151 of v157 the sums 𝔑_{r,ρ}[a], 𝔑_{r,ρ}[b] are the kernel coefficients ξ_{d₀} of v156 times single theta series, for every k; the size of the coefficients in (b), (c) has n… |  |  | — |
-| Corollary 22 | proved, given | k = 2; proved, given the Durfee rectangle identity, classical; §3 |  |  | — |
+| Theorem 141 | proved | proved; §1 |  | a note at the top of v145 | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L497); [review](../docs/lean-review.md#v145-theorem-141)) |
+| Theorem 142 | proved, given | k = 3; proved, given Theorem 125 of v125 and the Durfee rectangle identity, classical; §2 | Theorem 125 (v125) | a note at the top of v145 | — |
+| Lemma P119 | proved | proved |  | a note at the top of v145 | — |
+| Observation M31 | proved in part | verified below Q¹¹⁰ to Q¹⁵⁰; proved in part: by Theorem 151 of v157 the sums 𝔑_{r,ρ}[a], 𝔑_{r,ρ}[b] are the kernel coefficients ξ_{d₀} of v156 times single theta series, for every k; the size of the coefficients in (b), (c) has n… |  | a note at the top of v145 | — |
+| Corollary 22 | proved, given | k = 2; proved, given the Durfee rectangle identity, classical; §3 |  | a note at the top of v145 | — |
 
 ### v146. addendum v146 (Observation M29 proved for every k: the multiple sums of the rule are generating functions of paths in a strip of k heights, one index of summation is one contraction of the path, and cutting the path at the step s gives the two finitized characters; so the collapse of the rule to the characters of M(k+1, 2k+1) is a theorem for every k and every component; the path sums and the contraction are those of Foda and Welsh, found again here from the rule, and the cut and the collapse were not found in the literature)
 
-Check: check note, `psi_star/v146/check_v146.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v146/check_v146.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 143 | proved | proved; part (a) is in the literature in other coordinates, Foda and Welsh 1998; part (b) was not found there; §3 |  |  | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L443); [review](../docs/lean-review.md#v146-theorem-143)) |
-| Lemma P120 | proved | proved; classical: the finitized formula of Andrews, Baxter and Forrester for regime III |  |  | Lean: proved ([file](../lean/MockTheta/LemmaP120.lean#L377); [review](../docs/lean-review.md#v146-lemma-p120)) |
-| Lemma P121 | proved | proved; in the literature: Foda and Welsh 1998, Lemma 3.6; the classical input is the generating function of the partitions in a box |  |  | Lean: in part (the generating function of the cuttings) ([file](../lean/MockTheta/Paths.lean#L382); [review](../docs/lean-review.md#v146-lemma-p121)) |
-| Lemma P122 | proved | the contraction; proved; in the literature: the ℬ-transform of Foda and Welsh 1998, read backwards |  |  | Lean: in part (ii and iii, summed over the paths) ([file](../lean/MockTheta/Paths.lean#L669); [review](../docs/lean-review.md#v146-lemma-p122)) |
-| Corollary 23 | proved, given | proved, given the Durfee rectangle identity, classical, which is behind Lemma P117 of v143 | Lemma P117 (v143) |  | Lean: in part (a; a, R_k,ℓ and the rules of B_α and A_α; a, R³_k,ℓ and the rows B_2k+1, A₃, A₁) ([file](../lean/MockTheta/Corollary23.lean#L348); [review](../docs/lean-review.md#v146-corollary-23)) |
+| Theorem 143 | proved | proved; part (a) is in the literature in other coordinates, Foda and Welsh 1998; part (b) was not found there; §3 |  | a note at the top of v146 | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L443); [review](../docs/lean-review.md#v146-theorem-143)) |
+| Lemma P120 | proved | proved; classical: the finitized formula of Andrews, Baxter and Forrester for regime III |  | a note at the top of v146 | Lean: proved ([file](../lean/MockTheta/LemmaP120.lean#L377); [review](../docs/lean-review.md#v146-lemma-p120)) |
+| Lemma P121 | proved | proved; in the literature: Foda and Welsh 1998, Lemma 3.6; the classical input is the generating function of the partitions in a box |  | a note at the top of v146 | Lean: in part (the generating function of the cuttings) ([file](../lean/MockTheta/Paths.lean#L382); [review](../docs/lean-review.md#v146-lemma-p121)) |
+| Lemma P122 | proved | the contraction; proved; in the literature: the ℬ-transform of Foda and Welsh 1998, read backwards |  | a note at the top of v146 | Lean: in part (ii and iii, summed over the paths) ([file](../lean/MockTheta/Paths.lean#L669); [review](../docs/lean-review.md#v146-lemma-p122)) |
+| Corollary 23 | proved, given | proved, given the Durfee rectangle identity, classical, which is behind Lemma P117 of v143 | Lemma P117 (v143) | a note at the top of v146 | Lean: in part (a; a, R_k,ℓ and the rules of B_α and A_α; a, R³_k,ℓ and the rows B_2k+1, A₃, A₁) ([file](../lean/MockTheta/Corollary23.lean#L348); [review](../docs/lean-review.md#v146-corollary-23)) |
 
 ### v147. addendum v147 (the remainder again: its dual sequence, and that of the lattice values of k = 1 themselves, is (Q)∞ times a sum with the indefinite form (r/2 + j)² − 7j²/2; and the lattice values are, up to the factor 2 and a polynomial, the q-Hermite moments of one convergent series in two variables)
 
-Check: check note, `psi_star/v147/check_v147.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v147/check_v147.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Observation M32 | numerical | verified; §1 |  |  | — |
-| Observation M33 | proved, given | verified here for κ ≤ 12 below Q³⁶; proved, given Theorem 149 of v154, which is this statement for every κ; §2 | Theorem 149 (v154) |  | — |
+| Observation M32 | numerical | verified; §1 |  | a note at the top of v147 | — |
+| Observation M33 | proved, given | verified here for κ ≤ 12 below Q³⁶; proved, given Theorem 149 of v154, which is this statement for every κ; §2 | Theorem 149 (v154) | a note at the top of v147 | — |
 
 ### v148. addendum v148 (the generating function of the lattice values of k = 1 in closed form: Φ_u(z) = −½·E(z)·(L(sz) + L(s/z)) with L(x) = Σ_{a,b≥0} Q^{ab}x^{a+b+1}; the cone sums of k = 1 as double sums over a, b ≥ 0; the correction polynomials of v147 do not have a product as generating function)
 
-Check: check note, `psi_star/v148/check_v148.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v148/check_v148.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Lemma P123 | proved | proved; §2 |  |  | Lean: in part (i; ii) ([file](../lean/MockTheta/LemmaP123.lean#L327); [review](../docs/lean-review.md#v148-lemma-p123)) |
-| Lemma P124 | proved | (i) proved; (ii) classical, from memory, verified numerically |  |  | Lean: in part (i, recurrence) ([file](../lean/MockTheta/MomentsK1.lean#L177); [review](../docs/lean-review.md#v148-lemma-p124)) |
-| Lemma P125 | proved | proved; §3 |  |  | — |
-| Observation M34 | proved, given | verified here; proved, given Theorem 144 of v149, which is (a) for every κ, and Corollary 29 of v154, which is (b); (b) is Observation M33 in another form | Theorem 144 (v149), Observation M33 (v147) |  | — |
-| Observation M35 | numerical | verified; §4 |  |  | — |
-| Corollary 24 | proved, given | proved, given Theorem 144 of v149, which is Observation M34 (a) for every κ; §3 | Theorem 144 (v149), Observation M34 (v148) |  | — |
+| Lemma P123 | proved | proved; §2 |  | a note at the top of v148 | Lean: in part (i; ii) ([file](../lean/MockTheta/LemmaP123.lean#L327); [review](../docs/lean-review.md#v148-lemma-p123)) |
+| Lemma P124 | proved | (i) proved; (ii) classical, from memory, verified numerically |  | a note at the top of v148 | Lean: in part (i, recurrence) ([file](../lean/MockTheta/MomentsK1.lean#L177); [review](../docs/lean-review.md#v148-lemma-p124)) |
+| Lemma P125 | proved | proved; §3 |  | a note at the top of v148 | — |
+| Observation M34 | proved, given | verified here; proved, given Theorem 144 of v149, which is (a) for every κ, and Corollary 29 of v154, which is (b); (b) is Observation M33 in another form | Theorem 144 (v149), Observation M33 (v147) | a note at the top of v148 | — |
+| Observation M35 | numerical | verified; §4 |  | a note at the top of v148 | — |
+| Corollary 24 | proved, given | proved, given Theorem 144 of v149, which is Observation M34 (a) for every κ; §3 | Theorem 144 (v149), Observation M34 (v148) | a note at the top of v148 | — |
 
 ### v149. addendum v149 (Observation M34 (a) proved for every κ: the lattice values of k = 1 are the q-Hermite moments of E(z)·L(sz) against Θ; the two starting values by a bijection between the quadrant a, b ≥ 0 folded along a = b and the cones of P₁, P₃; the recurrence through the moments against Θ alone, which satisfy a two-term recurrence, and the q-Mehler formula)
 
-Check: check note, `psi_star/v149/check_v149.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v149/check_v149.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 144 | proved | proved; §4 |  |  | Lean: proved ([file](../lean/MockTheta/LemmaP130.lean#L565); [review](../docs/lean-review.md#v149-theorem-144)) |
-| Lemma P126 | proved | proved |  |  | Lean: in part (i; ii, N ≢ m mod 2; ii, j ≥ 0; ii, −m < j < 0; iii, j ≥ 0) ([file](../lean/MockTheta/MomentsK1.lean#L135); [review](../docs/lean-review.md#v149-lemma-p126)) |
-| Lemma P127 | proved | proved |  |  | Lean: proved ([file](../lean/MockTheta/MomentsK1.lean#L561); [review](../docs/lean-review.md#v149-lemma-p127)) |
-| Lemma P128 | proved | (i) classical, with a proof; (ii) proved |  |  | Lean: in part (ii) ([file](../lean/MockTheta/LemmaP129.lean#L338); [review](../docs/lean-review.md#v149-lemma-p128)) |
-| Lemma P129 | proved | proved |  |  | Lean: proved ([file](../lean/MockTheta/LemmaP129.lean#L258); [review](../docs/lean-review.md#v149-lemma-p129)) |
-| Lemma P130 | proved | proved |  |  | Lean: proved ([file](../lean/MockTheta/LemmaP130.lean#L540); [review](../docs/lean-review.md#v149-lemma-p130)) |
-| Corollary 25 | proved, given | proved, given Lemma P80 of v102; §4 | Lemma P80 (v102) |  | — |
+| Theorem 144 | proved | proved; §4 |  | a note at the top of v149 | Lean: proved ([file](../lean/MockTheta/LemmaP130.lean#L565); [review](../docs/lean-review.md#v149-theorem-144)) |
+| Lemma P126 | proved | proved |  | a note at the top of v149 | Lean: in part (i; ii, N ≢ m mod 2; ii, j ≥ 0; ii, −m < j < 0; iii, j ≥ 0) ([file](../lean/MockTheta/MomentsK1.lean#L135); [review](../docs/lean-review.md#v149-lemma-p126)) |
+| Lemma P127 | proved | proved |  | a note at the top of v149 | Lean: proved ([file](../lean/MockTheta/MomentsK1.lean#L561); [review](../docs/lean-review.md#v149-lemma-p127)) |
+| Lemma P128 | proved | (i) classical, with a proof; (ii) proved |  | a note at the top of v149 | Lean: in part (ii) ([file](../lean/MockTheta/LemmaP129.lean#L338); [review](../docs/lean-review.md#v149-lemma-p128)) |
+| Lemma P129 | proved | proved |  | a note at the top of v149 | Lean: proved ([file](../lean/MockTheta/LemmaP129.lean#L258); [review](../docs/lean-review.md#v149-lemma-p129)) |
+| Lemma P130 | proved | proved |  | a note at the top of v149 | Lean: proved ([file](../lean/MockTheta/LemmaP130.lean#L540); [review](../docs/lean-review.md#v149-lemma-p130)) |
+| Corollary 25 | proved, given | proved, given Lemma P80 of v102; §4 | Lemma P80 (v102) | a note at the top of v149 | — |
 
 ### v150. addendum v150 (the conjecture proved for k = 2: the rules of the six series F₁(2, ℓ), A₃(2, ℓ), F₃(2, ℓ) are the negative cone sums; with Theorem 144 the six single sums over the lattice values are double sums over a, b ≥ 0 with theta coefficients, in the collapse the coefficients become signed powers of Q by z₀₀z₁₀ − Q·z₀₁z₁₁ = 1, and folding the quadrant along a = b gives the cones; the folding lemma holds for every k)
 
-Check: check note, `psi_star/v150/check_v150.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v150/check_v150.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 145 | proved, given | proved, given Theorem 111 of v104, Theorem 114 of v105, Theorem 118 of v107, Lemma P83 of v104 and Theorem 144 of v149 | Theorem 111 (v104), Theorem 114 (v105), Theorem 118 (v107), Lemma P83 (v104), Theorem 144 (v149) |  | — |
-| Lemma P131 | proved, given | (i) proved, given the Durfee rectangle identity; (ii) proved; (iii) proved, given Theorem 144 | Theorem 144 (v149) |  | — |
-| Lemma P132 | proved | proved |  |  | — |
-| Lemma P133 | proved, given | proved, given Theorem 118 of v107 and Lemma P83 of v104 | Theorem 118 (v107), Lemma P83 (v104) |  | — |
-| Lemma P134 | proved | proved |  |  | Lean: proved ([file](../lean/MockTheta/LemmaP134.lean#L659); [review](../docs/lean-review.md#v150-lemma-p134)) |
-| Corollary 26 | proved, given | proved, given Theorem 145 and the equivalences of v104, v112, v145; §5 | Theorem 145 (v150) |  | — |
+| Theorem 145 | proved, given | proved, given Theorem 111 of v104, Theorem 114 of v105, Theorem 118 of v107, Lemma P83 of v104 and Theorem 144 of v149 | Theorem 111 (v104), Theorem 114 (v105), Theorem 118 (v107), Lemma P83 (v104), Theorem 144 (v149) | a note at the top of v150 | — |
+| Lemma P131 | proved, given | (i) proved, given the Durfee rectangle identity; (ii) proved; (iii) proved, given Theorem 144 | Theorem 144 (v149) | a note at the top of v150 | — |
+| Lemma P132 | proved | proved |  | a note at the top of v150 | — |
+| Lemma P133 | proved, given | proved, given Theorem 118 of v107 and Lemma P83 of v104 | Theorem 118 (v107), Lemma P83 (v104) | a note at the top of v150 | — |
+| Lemma P134 | proved | proved |  | a note at the top of v150 | Lean: proved ([file](../lean/MockTheta/LemmaP134.lean#L659); [review](../docs/lean-review.md#v150-lemma-p134)) |
+| Corollary 26 | proved, given | proved, given Theorem 145 and the equivalences of v104, v112, v145; §5 | Theorem 145 (v150) | a note at the top of v150 | — |
 
 ### v151. addendum v151 (the conjecture proved for the forms of the paper, for every k: Observation M30 (a) holds for every k and every row, so the rule of v101 applied to the series F₁(k, ℓ), A₃(k, ℓ), F₃(k, ℓ) gives the negative cone sums; the finitized characters of M(k, k+1) paired with Θ give the numerator of the Weyl–Kac character of level k − 1, and the collapse with the characters of M(k+1, 2k+1) is then the product of two theta series written in other coordinates)
 
-Check: check note, `psi_star/v151/check_v151.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v151/check_v151.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 146 | proved, given | proved, given Theorem 144 of v149, Lemma P134 of v150, Lemma P126 of v149 and Lemma P119 of v145; §4 | Theorem 144 (v149), Lemma P134 (v150), Lemma P126 (v149), Lemma P119 (v145) |  | Lean: proved ([file](../lean/MockTheta/LemmaP137.lean#L403); [review](../docs/lean-review.md#v151-theorem-146)) |
-| Lemma P135 | proved, given | proved, given Lemma P126 of v149 | Lemma P126 (v149) | Theorem 215 (v205) | Lean: in part (i; ii; iii; iv, the bound) ([file](../lean/MockTheta/LemmaP135.lean#L293); [review](../docs/lean-review.md#v151-lemma-p135)) |
-| Lemma P136 | proved, given | proved, given the Jacobi triple product, classical |  |  | Lean: proved ([file](../lean/MockTheta/LemmaP136.lean#L582); [review](../docs/lean-review.md#v151-lemma-p136)) |
-| Lemma P137 | proved, given | (i) proved, given Theorem 144 of v149 and Lemma P119 (a) of v145; (ii) proved; (iii) proved, given the same | Theorem 144 (v149), Lemma P119 (v145) |  | Lean: proved ([file](../lean/MockTheta/LemmaP137.lean#L384); [review](../docs/lean-review.md#v151-lemma-p137)) |
-| Observation M36 | proved, given | verified for k ≤ 8; proved, given Theorem 150 of v156, which is (a) for every k, and Theorem 152 of v158, which is (b); §5 | Theorem 150 (v156), Theorem 152 (v158) |  | — |
-| Corollary 27 | proved, given | proved, given Theorem 146 and Corollary 21 of v144, which is proved, given Theorem 143 of v146 and Theorem 141 of v145 | Theorem 146 (v151), Theorem 143 (v146), Theorem 141 (v145) |  | — |
+| Theorem 146 | proved, given | proved, given Theorem 144 of v149, Lemma P134 of v150, Lemma P126 of v149 and Lemma P119 of v145; §4 | Theorem 144 (v149), Lemma P134 (v150), Lemma P126 (v149), Lemma P119 (v145) | a note at the top of v151 | Lean: proved ([file](../lean/MockTheta/LemmaP137.lean#L403); [review](../docs/lean-review.md#v151-theorem-146)) |
+| Lemma P135 | proved, given | proved, given Lemma P126 of v149 | Lemma P126 (v149) | Theorem 215 (v205); a note at the top of v151 | Lean: in part (i; ii; iii; iv, the bound) ([file](../lean/MockTheta/LemmaP135.lean#L293); [review](../docs/lean-review.md#v151-lemma-p135)) |
+| Lemma P136 | proved, given | proved, given the Jacobi triple product, classical |  | a note at the top of v151 | Lean: proved ([file](../lean/MockTheta/LemmaP136.lean#L582); [review](../docs/lean-review.md#v151-lemma-p136)) |
+| Lemma P137 | proved, given | (i) proved, given Theorem 144 of v149 and Lemma P119 (a) of v145; (ii) proved; (iii) proved, given the same | Theorem 144 (v149), Lemma P119 (v145) | a note at the top of v151 | Lean: proved ([file](../lean/MockTheta/LemmaP137.lean#L384); [review](../docs/lean-review.md#v151-lemma-p137)) |
+| Observation M36 | proved, given | verified for k ≤ 8; proved, given Theorem 150 of v156, which is (a) for every k, and Theorem 152 of v158, which is (b); §5 | Theorem 150 (v156), Theorem 152 (v158) | a note at the top of v151 | — |
+| Corollary 27 | proved, given | proved, given Theorem 146 and Corollary 21 of v144, which is proved, given Theorem 143 of v146 and Theorem 141 of v145 | Theorem 146 (v151), Theorem 143 (v146), Theorem 141 (v145) | a note at the top of v151 | — |
 
 ### v152. addendum v152 (the series with Laurent polynomials, first half: Observation M15 proved for every series B_α of every k; the weights ψ_r at q = 1/Q satisfy a recurrence that turns multiplication by ψ_r into multiplication by the character U_{r−1}(z) up to the three-term relation, and the constants of that relation add up to the polynomial Σ Q^{i(e−i)}; for the series A_α the same step is prepared)
 
-Check: check note, `psi_star/v152/check_v152.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v152/check_v152.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 147 | proved, given | proved, given Corollary 21 of v144, Theorem 144 of v149, Lemmas P135 to P137 and Theorem 146 of v151, and Lemma P104 of v128; §3 | Theorem 144 (v149), Lemma P135 (v151), Theorem 146 (v151), Lemma P104 (v128) |  | Lean: proved ([file](../lean/MockTheta/Theorem147.lean#L538); [review](../docs/lean-review.md#v152-theorem-147)) |
-| Lemma P138 | proved, given | proved, given Lemma P104 of v128; (ii) also uses Lemma P124 of v148 | Lemma P104 (v128), Lemma P124 (v148) |  | Lean: proved ([file](../lean/MockTheta/LemmaP138.lean#L542); [review](../docs/lean-review.md#v152-lemma-p138)) |
-| Lemma P139 | proved, given | proved, given Lemma P138; (ii) uses Lemma P126 of v149 | Lemma P138 (v152), Lemma P126 (v149) |  | Lean: proved ([file](../lean/MockTheta/Theorem147.lean#L331); [review](../docs/lean-review.md#v152-lemma-p139)) |
-| Lemma P140 | proved, given | proved, given Lemma P104 of v128 | Lemma P104 (v128) |  | Lean: proved ([file](../lean/MockTheta/LemmaP140.lean#L385); [review](../docs/lean-review.md#v152-lemma-p140)) |
+| Theorem 147 | proved, given | proved, given Corollary 21 of v144, Theorem 144 of v149, Lemmas P135 to P137 and Theorem 146 of v151, and Lemma P104 of v128; §3 | Theorem 144 (v149), Lemma P135 (v151), Theorem 146 (v151), Lemma P104 (v128) | a note at the top of v152 | Lean: proved ([file](../lean/MockTheta/Theorem147.lean#L538); [review](../docs/lean-review.md#v152-theorem-147)) |
+| Lemma P138 | proved, given | proved, given Lemma P104 of v128; (ii) also uses Lemma P124 of v148 | Lemma P104 (v128), Lemma P124 (v148) | a note at the top of v152 | Lean: proved ([file](../lean/MockTheta/LemmaP138.lean#L542); [review](../docs/lean-review.md#v152-lemma-p138)) |
+| Lemma P139 | proved, given | proved, given Lemma P138; (ii) uses Lemma P126 of v149 | Lemma P138 (v152), Lemma P126 (v149) | a note at the top of v152 | Lean: proved ([file](../lean/MockTheta/Theorem147.lean#L331); [review](../docs/lean-review.md#v152-lemma-p139)) |
+| Lemma P140 | proved, given | proved, given Lemma P104 of v128 | Lemma P104 (v128) | a note at the top of v152 | Lean: proved ([file](../lean/MockTheta/LemmaP140.lean#L385); [review](../docs/lean-review.md#v152-lemma-p140)) |
 
 ### v153. addendum v153 (the series with Laurent polynomials, second half: Observation M15 proved for every series A_α of every k, so the conjecture for the negative coefficients holds for all 2k(k+1) series of every k; raising the index of a q-Hermite polynomial is the adjoint of a divided difference, the sum over the characters is the product of v151 at the argument z/s, and the double sums for α and −α differ by a constant)
 
-Check: check note, `psi_star/v153/check_v153.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v153/check_v153.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 148 | proved, given | proved, given Corollary 21 of v144, Theorem 144 of v149, Lemma P134 of v150, Lemmas P135, P136 of v151, Lemma P140 of v152 and Lemma P124 of v148; §4 | Theorem 144 (v149), Lemma P134 (v150), Lemma P135 (v151), Lemma P136 (v151), Lemma P140 (v152), Lemma P124 (v148) |  | Lean: proved ([file](../lean/MockTheta/Theorem148.lean#L385); [review](../docs/lean-review.md#v153-theorem-148)) |
-| Lemma P141 | proved, given | proved, given Lemma P126 of v149 and the generating function of the q-Hermite polynomials, classical | Lemma P126 (v149) |  | Lean: proved ([file](../lean/MockTheta/LemmaP141.lean#L400); [review](../docs/lean-review.md#v153-lemma-p141)) |
-| Lemma P142 | proved, given | proved, given Theorem 144 of v149, Lemmas P135 (iii), (iv) and P136 of v151 and Lemma P141 | Theorem 144 (v149), Lemma P135 (v151), Lemma P141 (v153) |  | Lean: proved ([file](../lean/MockTheta/LemmaP142.lean#L943); [review](../docs/lean-review.md#v153-lemma-p142)) |
-| Lemma P143 | proved, given | proved, given Lemma P134 of v150 | Lemma P134 (v150) |  | Lean: proved ([file](../lean/MockTheta/LemmaP143.lean#L642); [review](../docs/lean-review.md#v153-lemma-p143)) |
-| Lemma P144 | proved, given | proved, given Lemma P140 (i) of v152 and Lemma P124 of v148 | Lemma P140 (v152), Lemma P124 (v148) |  | Lean: proved ([file](../lean/MockTheta/LemmaP144.lean#L434); [review](../docs/lean-review.md#v153-lemma-p144)) |
-| Corollary 28 | proved, given | proved, given Theorem 147 of v152 and Theorem 148 | Theorem 147 (v152), Theorem 148 (v153) |  | Lean: proved ([file](../lean/MockTheta/Corollary28.lean#L80); [review](../docs/lean-review.md#v153-corollary-28)) |
+| Theorem 148 | proved, given | proved, given Corollary 21 of v144, Theorem 144 of v149, Lemma P134 of v150, Lemmas P135, P136 of v151, Lemma P140 of v152 and Lemma P124 of v148; §4 | Theorem 144 (v149), Lemma P134 (v150), Lemma P135 (v151), Lemma P136 (v151), Lemma P140 (v152), Lemma P124 (v148) | a note at the top of v153 | Lean: proved ([file](../lean/MockTheta/Theorem148.lean#L385); [review](../docs/lean-review.md#v153-theorem-148)) |
+| Lemma P141 | proved, given | proved, given Lemma P126 of v149 and the generating function of the q-Hermite polynomials, classical | Lemma P126 (v149) | a note at the top of v153 | Lean: proved ([file](../lean/MockTheta/LemmaP141.lean#L400); [review](../docs/lean-review.md#v153-lemma-p141)) |
+| Lemma P142 | proved, given | proved, given Theorem 144 of v149, Lemmas P135 (iii), (iv) and P136 of v151 and Lemma P141 | Theorem 144 (v149), Lemma P135 (v151), Lemma P141 (v153) | a note at the top of v153 | Lean: proved ([file](../lean/MockTheta/LemmaP142.lean#L943); [review](../docs/lean-review.md#v153-lemma-p142)) |
+| Lemma P143 | proved, given | proved, given Lemma P134 of v150 | Lemma P134 (v150) | a note at the top of v153 | Lean: proved ([file](../lean/MockTheta/LemmaP143.lean#L642); [review](../docs/lean-review.md#v153-lemma-p143)) |
+| Lemma P144 | proved, given | proved, given Lemma P140 (i) of v152 and Lemma P124 of v148 | Lemma P140 (v152), Lemma P124 (v148) | a note at the top of v153 | Lean: proved ([file](../lean/MockTheta/LemmaP144.lean#L434); [review](../docs/lean-review.md#v153-lemma-p144)) |
+| Corollary 28 | proved, given | proved, given Theorem 147 of v152 and Theorem 148 | Theorem 147 (v152), Theorem 148 (v153) | a note at the top of v153 | Lean: proved ([file](../lean/MockTheta/Corollary28.lean#L80); [review](../docs/lean-review.md#v153-corollary-28)) |
 
 ### v154. addendum v154 (Observation M33 proved for every κ, and with it Observation M34 (b): the q-Hermite moments of Θ·E·S are 2u_{−κ} + π_κ, and Π(z) = E(z)·(S(z) + L(sz) + L(s/z)); the moments of each term of S satisfy a two-term relation in κ, which gives the moments in closed form, Q^κ·Σ_l (Q)_l Q^{l+1} H_{κ+l}(1); the two starting values are the double sums of Lemma P80 of v102)
 
-Check: check note, `psi_star/v154/check_v154.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v154/check_v154.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 149 | proved, given | proved, given Lemma P80 of v102; §4 | Lemma P80 (v102) |  | — |
-| Lemma P145 | proved | proved; §1, §2 |  |  | — |
-| Lemma P146 | proved | proved; §3 |  |  | — |
-| Lemma P147 | proved, given | proved, given Lemma P80 of v102; §3 | Lemma P80 (v102) |  | — |
-| Corollary 29 | proved, given | proved, given Theorem 149 and Theorem 144 of v149; §4 | Theorem 149 (v154), Theorem 144 (v149) |  | — |
+| Theorem 149 | proved, given | proved, given Lemma P80 of v102; §4 | Lemma P80 (v102) | a note at the top of v154 | — |
+| Lemma P145 | proved | proved; §1, §2 |  | a note at the top of v154 | — |
+| Lemma P146 | proved | proved; §3 |  | a note at the top of v154 | — |
+| Lemma P147 | proved, given | proved, given Lemma P80 of v102; §3 | Lemma P80 (v102) | a note at the top of v154 | — |
+| Corollary 29 | proved, given | proved, given Theorem 149 and Theorem 144 of v149; §4 | Theorem 149 (v154), Theorem 144 (v149) | a note at the top of v154 | — |
 
 ### v155. addendum v155 (the method of v154 for k ≥ 2, a negative result: the row sums with the moments of S in place of the lattice values differ from the negative cone sums by a series that is a polynomial for k = 1 and for no tested case with k ≥ 2; a partner of the theta functions of level 2k + 1 made of partial theta functions, which is S for k = 1, fails as well)
 
-Check: check note, `psi_star/v155/check_v155.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v155/check_v155.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Lemma P148 | proved, given | proved, given Lemmas P135, P136 of v151; §1 | Lemma P135 (v151), Lemma P136 (v151) |  | — |
-| Observation M37 | numerical | verified; §2 |  |  | — |
+| Lemma P148 | proved, given | proved, given Lemmas P135, P136 of v151; §1 | Lemma P135 (v151), Lemma P136 (v151) | a note at the top of v155 | — |
+| Observation M37 | numerical | verified; §2 |  | a note at the top of v155 | — |
 
 ### v156. addendum v156 (Observation M36 (a) of v151 proved for every k: the first row of the kernel, the generating function of the finitized characters of M(k, k+1) at 1/Q against the q-Hermite polynomials, consists of theta functions of degree 2(k − 1); the proof is formal: the numerator vanishes at the zeros of the denominator, so the quotient has coefficients of order ≥ |d|, and the two quasi-periodicities can be divided)
 
-Check: check note, `psi_star/v156/check_v156.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v156/check_v156.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 150 | proved, given | proved, given Lemma P135 of v151; §3 | Lemma P135 (v151) |  | — |
-| Lemma P149 | proved | proved; §1 |  |  | — |
-| Lemma P150 | proved, given | proved, given Lemma P135 of v151; §2 | Lemma P135 (v151) |  | — |
-| Corollary 30 | proved, given | proved, given Theorem 150; §3 | Theorem 150 (v156) |  | — |
+| Theorem 150 | proved, given | proved, given Lemma P135 of v151; §3 | Lemma P135 (v151) | a note at the top of v156 | — |
+| Lemma P149 | proved | proved; §1 |  | a note at the top of v156 | — |
+| Lemma P150 | proved, given | proved, given Lemma P135 of v151; §2 | Lemma P135 (v151) | a note at the top of v156 | — |
+| Corollary 30 | proved, given | proved, given Theorem 150; §3 | Theorem 150 (v156) | a note at the top of v156 | — |
 
 ### v157. addendum v157 (the homogeneous parts of the row sums for every k: they are the constant terms of the kernel against two fixed theta functions of level 5, so for k ≥ 2 they are combinations of the 2(k − 1) kernel coefficients ξ_{d₀} with single theta series; the ξ_{d₀} are double sums of Hecke type over (Q)∞³; Observation M31 of v145 proved in part and extended to k = 6, 7)
 
-Check: check note, `psi_star/v157/check_v157_158.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v157/check_v157_158.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 151 | proved, given | proved, given Lemma P151, Lemma P135 of v151 and Theorem 150 of v156; §2 | Lemma P151 (v157), Lemma P135 (v151), Theorem 150 (v156) |  | — |
-| Lemma P151 | proved, given | proved, given Lemma P82 of v104; §1 | Lemma P82 (v104) |  | — |
-| Lemma P152 | proved, given | proved, given Lemma P153 of v158, which is (C) in the form Θ″·R = (Q)∞³ | Lemma P153 (v158) |  | — |
-| Observation M38 | numerical | verified; §4 |  |  | — |
+| Theorem 151 | proved, given | proved, given Lemma P151, Lemma P135 of v151 and Theorem 150 of v156; §2 | Lemma P151 (v157), Lemma P135 (v151), Theorem 150 (v156) | a note at the top of v157 | — |
+| Lemma P151 | proved, given | proved, given Lemma P82 of v104; §1 | Lemma P82 (v104) | a note at the top of v157 | — |
+| Lemma P152 | proved, given | proved, given Lemma P153 of v158, which is (C) in the form Θ″·R = (Q)∞³ | Lemma P153 (v158) | a note at the top of v157 | — |
+| Observation M38 | numerical | verified; §4 |  | a note at the top of v157 | — |
 
 ### v158. addendum v158 (three loose ends closed: the expansion of the reciprocal of a theta function proved as a formal identity, so the Hecke-type formula for the kernel coefficients no longer rests on a quoted formula; the series S of v154 as a sum of simple fractions, by a telescoping sum; and the kernel for k = 2 and k = 3 in closed form by the Jacobi triple product, which is Observation M36 (b))
 
-Check: check note, `psi_star/v157/check_v157_158.py`. In the consolidated documents: BLR.
+Check: check note, `psi_star/v157/check_v157_158.py`; stress-test note. In the consolidated documents: BLR.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 152 | proved, given | proved, given Lemma P135 of v151; for k = 2 also Theorem 150 of v156; §3 | Lemma P135 (v151), Theorem 150 (v156) |  | — |
-| Lemma P153 | proved, given | proved, given Jacobi's identity for (Q)∞³; §1 |  |  | — |
-| Lemma P154 | proved | proved; §2 |  |  | — |
-| Corollary 31 | proved, given | proved, given Theorem 151 of v157 and Theorem 152; §3 | Theorem 151 (v157), Theorem 152 (v158) |  | — |
+| Theorem 152 | proved, given | proved, given Lemma P135 of v151; for k = 2 also Theorem 150 of v156; §3 | Lemma P135 (v151), Theorem 150 (v156) | a note at the top of v158 | — |
+| Lemma P153 | proved, given | proved, given Jacobi's identity for (Q)∞³; §1 |  | a note at the top of v158 | — |
+| Lemma P154 | proved | proved; §2 |  | a note at the top of v158 | — |
+| Corollary 31 | proved, given | proved, given Theorem 151 of v157 and Theorem 152; §3 | Theorem 151 (v157), Theorem 152 (v158) | a note at the top of v158 | — |
 
 ### v159. addendum v159 (the functions of quantum type of the rank-2 census: an exact value at the roots of unity of odd order, and a volume rule. All 254 functions of sign-twist type grow like e^{Vol·N/2π} at e^{2πi/N}, with Vol the largest dilogarithm volume of the saddle-point equations of the sum; they form 24 classes with 17 volumes; the mock candidate d1151 has no saddle and no growth)
 
