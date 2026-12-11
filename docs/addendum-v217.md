@@ -27,7 +27,7 @@ g_c(τ) = Σ_m c^m·e^{−τm(m+1)/2}/(Q; Q)_m, Φ₁(u) = −u²/2 + Li₂(e^{i
 5. **Lemma P267 (the wider sector at q = ±1; proved, given the lemmas of v189 and v190; §3).** The product lemmas of v189, v190 hold in every sector 𝒮_Λ. At q = −1 the expansion of g_i to every order holds for 0 ≤ σ ≤ Λ. At q = 1: |g₁(τ)| ≤ C·t^{−C}·e^{b(σ)/t} with b(σ) = (π²/12 + (π/6)|σ|·e^{−π/(2|σ|)})/(1 + σ²) for |σ| ≤ Λ.
 6. **What the numbers say beyond the proofs (verified; §5).** For 1 ≤ σ ≤ 15, t·log|g₁(τ)| is π²/(20(1 + σ²)) to three digits, far below b(σ): the expansion at q = 1 seems to hold in the whole wide sector, but the proof of v189 (a horizontal line through the saddle) does not give it for |σ| > 1. For σ < 0, |g_i(τ)| is of the size |e^{iV/(2τ)}|, exponentially small.
 7. **Checks (`psi_star/v217/circle.py`, 13 seconds, 9 checks).**
-8. **What is not done.** The expansion at q = 1 for 1 < |σ| ≤ Λ; anything about the coefficients. For Conjecture 2 the remaining input is the series at q = −1 cut with an error below e^{(√V/2)√n} in the wide sector (v215 §7, item 3).
+8. **What is not done.** The expansion at q = 1 for 1 < |σ| ≤ Λ; anything about the coefficients. For Conjecture 2 the remaining input is the series at q = −1 cut with an error below e^{(√V/2)√n} in the wide sector (v215 §7, item 3; done in v218 up to that size: Theorem 231 there).
 
 ---
 
@@ -138,7 +138,7 @@ So, for the coefficients c(n) of θ₄·𝒪 (Conjecture 2 of the note): on the 
 
 2. **Where the bound of Theorem 230 (a) is sharp.** At the roots of the order 3 (Theorem 228 of v216). The contribution of the edge of the sectors at ±1 has the same constant only because of the choice of Λ; by item 1 (ii) the truth there is π²/(20·225t).
 
-3. **What is closed, and what is left.** Closed: the majorant for all k (v216 §8, item 2 (i)); a bound for 𝒪 and for θ₄·𝒪 on the rest of the circle below e^{V/(16t)}; the lemmas at q = −1 in the wide sector, and a bound at q = 1 there (item 2 (ii)). Left: (i) for Conjecture 2, the series at q = −1 cut with an error below e^{(√V/2)√n}, now on the arc 0 ≤ |σ| ≤ Λ (the expansion term e^{σV/(2t(1+σ²))} is above e^{V/(16t)} for 0.13 < σ < 7.9); (ii) for the terms of the fourth roots in OE(n) itself, also the two main series at that accuracy and the true size of 𝒪 near q = 1 for 1 < |σ| ≤ Λ; (iii) the series P of Conjecture 2 at q = ±i.
+3. **What is closed, and what is left.** Closed: the majorant for all k (v216 §8, item 2 (i)); a bound for 𝒪 and for θ₄·𝒪 on the rest of the circle below e^{V/(16t)}; the lemmas at q = −1 in the wide sector, and a bound at q = 1 there (item 2 (ii)). Left: (i) for Conjecture 2, the series at q = −1 cut with an error below e^{(√V/2)√n} (done in v218, Lemmas P270, P271 and Theorem 231, with an error of that size), now on the arc 0 ≤ |σ| ≤ Λ (the expansion term e^{σV/(2t(1+σ²))} is above e^{V/(16t)} for 0.13 < σ < 7.9); (ii) for the terms of the fourth roots in OE(n) itself, also the two main series at that accuracy and the true size of 𝒪 near q = 1 for 1 < |σ| ≤ Λ; (iii) the series P of Conjecture 2 at q = ±i.
 
 4. **What needed care.**
 
