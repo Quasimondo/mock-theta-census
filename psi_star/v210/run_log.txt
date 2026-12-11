@@ -1,0 +1,21 @@
+A. Lemma P238
+ok   three pairs (z, tau): the two sides differ by at most 4.8e-11 (the sum over n cut at 400 with its tail at s = 0)
+B. Lemma P242: the piece of the thimble
+ok   b(0) Gamma(1/2)/sqrt(2 pi) = sqrt(2/sqrt 5): 0.945741609003, 0.945741609003;  on the piece: Im u between 0.4321 and 0.4812, max |rho| = 0.270, max |E| = 0.273
+     tau = 0.03+0i        sigma =  0.00  Re(1/tau) =  33.3  left side 0.40838882+0.00000000i  |difference| = 1.64e-05  e^(-sigma_1 Re(1/tau)) = 2.40e-04  (without the part with E: 2.96e-03)
+     tau = 0.02+0i        sigma =  0.00  Re(1/tau) =  50.0  left side 0.33404854+0.00000000i  |difference| = 8.78e-08  e^(-sigma_1 Re(1/tau)) = 3.73e-06  (without the part with E: 1.66e-03)
+     tau = 0.02+0.01i     sigma =  0.50  Re(1/tau) =  40.0  left side 0.34390945+0.08053235i  |difference| = 2.30e-06  e^(-sigma_1 Re(1/tau)) = 4.54e-05  (without the part with E: 1.97e-03)
+     tau = 0.02-0.02i     sigma = -1.00  Re(1/tau) =  25.0  left side 0.36755619-0.15069790i  |difference| = 1.27e-04  e^(-sigma_1 Re(1/tau)) = 1.93e-03  (without the part with E: 2.90e-03)
+     tau = 0.015+0.03i    sigma =  2.00  Re(1/tau) =  13.3  left side 0.36953940+0.22563476i  |difference| = 2.81e-03  e^(-sigma_1 Re(1/tau)) = 3.57e-02  (without the part with E: 6.21e-03)
+     tau = 0.01+0.03i     sigma =  3.00  Re(1/tau) =  10.0  left side 0.34269344+0.24419074i  |difference| = 6.15e-03  e^(-sigma_1 Re(1/tau)) = 8.21e-02  (without the part with E: 8.61e-03)
+ok   at the six tau the difference is below e^(-sigma_1 Re(1/tau))
+C. certified inequalities (python-flint, 100 bits)   [35 s]
+ok   C1: 28950 points on the boundary of G, spacing 2e-4: min |f| = 0.2892 (needed: above 0.27 + 6e-04); winding number [2.0000000 +/- 3e-12]
+     [35 s]
+ok   C2: grid of spacing 5e-4 on the box: min (|f| + pi |u|) = 0.3290 at (0.0, 0.005) (needed: above 0.26 + 2.7e-03)
+     [36 s]
+ok   C3: u_1 in the square with centre (0.5399596, 0.432084) and half side 2e-6 (min |f - 1/4| on its boundary 1.73e-06, winding number [1.00000 +/- 3e-11]); max (|Phi| + Re Phi)/2 on the line up to Re u = 3.5: 0.24348 at x = 0.0000 (+ 6.3e-04), A0 - 1/4 = 0.24348; beyond Re u = 3.5 at most 0.1628
+D. the exponents
+ok   tails 0.2445, end of the piece A0 - sigma_1 = 0.2435, remainder for |sigma| <= 1: 0.2335 (at sigma = 0: A0 - rho = 0.2335), outer part 1 <= |sigma| <= sqrt 15: 0.2467 = A0/2, closing arc 0.1313, minor arcs pi^2/48 = 0.2056; all below V/4 = 0.2537; the largest gives c = sqrt(V)/2 + A0/sqrt(V) = 0.9936 < sqrt(V) = 1.0074; J(1600) = 20
+time 36 s
+all checks passed: True
