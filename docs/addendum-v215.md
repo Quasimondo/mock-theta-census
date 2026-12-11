@@ -128,7 +128,7 @@ Let
 
 **Theorem 227 (the odd-even partitions at q = i; proved, given Lemmas P256 and P259).** For every J ≥ 1 there are t₀, C such that for τ = t(1 + iσ), 0 < t ≤ t₀:
 
-(a) for 0 ≤ σ ≤ λ: 𝒪(i·e^{−τ}) = e^{iV/(8τ)}·(Σ_{j<J} d⁺_j·τ^j + ε) + 𝔈, with |ε| ≤ C|τ|^J and |𝔈| ≤ C·t^{−C}·e^{V/(32t)};
+(a) for 0 ≤ σ ≤ λ: 𝒪(i·e^{−τ}) = e^{iV/(8τ)}·(Σ_{j<J} d⁺_j·τ^j + ε) + 𝔈, with |ε| ≤ C|τ|^J and |𝔈| ≤ C·t^{−C}·e^{V/(32t)} (v217, Theorem 230 (b): e^{0.035/(4t)});
 
 (b) for −λ ≤ σ ≤ 0: 𝒪(i·e^{−τ}) = e^{−iV/(8τ)}·(Σ_{j<J} d⁻_j·τ^j + ε) + 𝔈, with the same bounds;
 
@@ -172,7 +172,7 @@ with d⁺₀ = i·(3(2 + √3))^{−1/4} = 0.5466795·i and d⁻₀ = (3(2 − �
 
 1. **What this is in the note.** The expansion at the roots of order 4 was derived formally in v48 (and found numerically before by the second instance, stress test round 4b). It is now proved on the radius and in the sector |σ| ≤ √15 to every order. It is the first proved expansion of 𝒪 at a root of unity where 𝒪 stays bounded.
 
-2. **The coefficients OE(n) (not done).** By the circle method the two exponentials at q = ±i would contribute terms of the size e^{(√V/2)·√n} = e^{0.5037√n} (the terms Z₄(n) of v48 §6). To isolate them one needs (i) the two main series cut with an error below that size, where Theorem 225 has 0.994; (ii) a bound for 𝒪 on the rest of the circle below e^{V/(16t)}. For (ii) the majorant of Lemma P186 of v189 is not enough: at roots of order 3 and 6 of q it gives π²/(108t) = 0.091/t, above V/(16t) = 0.063/t, so these roots need the saddle point treatment too (done in v216: Corollary 80 there); from the order 8 on (π²/(192t) = 0.051/t) the majorant suffices.
+2. **The coefficients OE(n) (not done).** By the circle method the two exponentials at q = ±i would contribute terms of the size e^{(√V/2)·√n} = e^{0.5037√n} (the terms Z₄(n) of v48 §6). To isolate them one needs (i) the two main series cut with an error below that size, where Theorem 225 has 0.994; (ii) a bound for 𝒪 on the rest of the circle below e^{V/(16t)} (v217, Theorem 230: e^{π²/(180t)} outside sectors of the width √224·t at ±1 and √15·t at ±i). For (ii) the majorant of Lemma P186 of v189 is not enough: at roots of order 3 and 6 of q it gives π²/(108t) = 0.091/t, above V/(16t) = 0.063/t, so these roots need the saddle point treatment too (done in v216: Corollary 80 there); from the order 8 on (π²/(192t) = 0.051/t) the majorant suffices.
 
 3. **Conjecture 2.** For c(n), the coefficients of θ₄·𝒪, the main series at q = 1 is absent, and (i) is the cut of the tetrahedron series with an error below e^{(√V/2)√n}; this needs a rate of about 0.36 to 0.49 in the remainder bound of v212 (0.28 there). With Theorem 227 and the theorem of Folsom, Males, Rolen and Storzer the remainder would then be (−1)ⁿV₁(n) up to a relative error O(n^{−J/2}), not yet the statement of the conjecture, which needs the series P itself at q = ±i.
 
@@ -184,7 +184,7 @@ with d⁺₀ = i·(3(2 + √3))^{−1/4} = 0.5466795·i and d⁻₀ = (3(2 − �
 |---|---|---|
 | the eight characters of ℤ/8 | the coefficients of c = ±1 and of all even powers of z vanish (Lemma P256 (a)) | without this the terms e^{π²/(80τ)} would have to cancel by hand |
 | the product formula at σ = 3.8, t = 0.004, w on the unit circle | deviation 82 times the next term for K = 3; at t = 0.002 it is 0.003 | a term beyond all orders at the edge of the sector, as in v190; the check uses t ≤ 0.002 |
-| the bound (b) of Lemma P259 | the computed \|G_c\| for σ < 0 is exponentially small, not of the size e^{V/(32t)} | (b) is not sharp; presumably the expansion (a) continues to some σ < 0 |
+| the bound (b) of Lemma P259 | the computed \|G_c\| for σ < 0 is exponentially small, not of the size e^{V/(32t)} | (b) is not sharp; presumably the expansion (a) continues to some σ < 0; v217 (Lemma P266) improves V/32 to 0.035/4 |
 
 6. **For the second instance.** Lemma P256 (a), (b); that R(±w, 2τ) is bounded on |w| = e^{−t/2} (the proof of Lemma P257 (b)); the recipe (R₄) against the proof; the closed forms of d^±₀.
 

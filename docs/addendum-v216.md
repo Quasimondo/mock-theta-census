@@ -24,7 +24,7 @@ Notation. 𝒪(q) = Σ_{m≥0} q^{m(m+1)/2}/(q²; q²)_m. Q = e^{−2τ}, τ = t
 6. **Corollary 80 (the bounds near these roots; proved).** In the sector |σ| ≤ λ: |𝒪(ζ·e^{−τ})| ≤ C·t^{−C}·e^{π²/(180t)} for ζ of the order 3 (0.0548/t) and ≤ C·t^{−C}·e^{V/(36t)} for ζ of the order 6 (0.0282/t). Both are below V/(16t) = 0.0634/t, the size of the terms at q = ±i.
 7. **One recipe for all (verified).** The coefficients come from a recipe (R_{N′}) that is the recipe (R) of v190 for N′ = 1 and gives the coefficients of v215 for N′ = 2 (checked: α₁, α₂, β₁ and the b^±₁, b^±₂ of v215).
 8. **Checks (`psi_star/v216/orders36.py`, 28 seconds, 16 checks).**
-9. **What is not done.** The circle outside the sectors (the majorant of v189 with its case k = 1 extended to k = 2, 3, and a wider sector at q = ±1: §8); nothing about OE(n).
+9. **What is not done.** The circle outside the sectors (the majorant of v189 with its case k = 1 extended to k = 2, 3, and a wider sector at q = ±1: §8; done in v217); nothing about OE(n).
 
 ---
 
@@ -154,7 +154,7 @@ Let, with the a′_k of Lemma P261 (b),
 
 **Theorem 229 (the order 6; proved, given Lemmas P261 and P263).** Let ζ = e^{iπ/3}. For every J ≥ 1 there are t₀, C such that for 0 < t ≤ t₀:
 
-(a) for 0 ≤ σ ≤ λ: 𝒪(ζ·e^{−τ}) = e^{iV/(18τ)}·(Σ_{j<J} d⁺_j·τ^j + ε) + 𝔈, |ε| ≤ C|τ|^J, |𝔈| ≤ C·t^{−C}·e^{V/(72t)};
+(a) for 0 ≤ σ ≤ λ: 𝒪(ζ·e^{−τ}) = e^{iV/(18τ)}·(Σ_{j<J} d⁺_j·τ^j + ε) + 𝔈, |ε| ≤ C|τ|^J, |𝔈| ≤ C·t^{−C}·e^{V/(72t)} (v217, Lemma P266: e^{0.035/(9t)});
 
 (b) for −λ ≤ σ ≤ 0: 𝒪(ζ·e^{−τ}) = e^{−iV/(18τ)}·(Σ_{j<J} d⁻_j·τ^j + ε) + 𝔈, with the same bounds;
 
@@ -204,7 +204,7 @@ For comparison: V/16 = 0.0634 (the terms at q = ±i, v215), π²/180 = 0.0548, V
 
 1. **What is proved now on the circle.** Expansions with bounds in the sectors |σ| ≤ √15 at q = ±1 (v189, v190), ±i (v215), and at the roots of the orders 3 and 6 (here). In these sectors, away from ±1, the largest exponent is V/16 at ±i.
 
-2. **What is still needed for a bound of 𝒪 on the rest of the circle below e^{V/(16t)}** (not done). (i) Outside the sectors the majorant S(t, β) of Lemma P186 of v189: its case (b) (the decay π²/(6|2t − iβ₀|) away from the root) is written there for k = 1 only; it is needed for k = 2 and 3, where it gives π²/(48t·(1 + σ²)^{1/2}) and π²/(108t·(1 + σ²)^{1/2}) at the distance σt from the root: below V/(16t) for σ > 3.1, resp. σ > 1.04, so the sectors with λ = √15 suffice there. (ii) At q = ±1 the same majorant is π²/(12t·(1 + σ²)^{1/2}), below V/(16t) only for σ > 12.9: the lemmas of v189 at q = ±1 are needed in a sector with a larger λ (their proofs use λ = √15 in a few constants). (iii) For k ≥ 4 the majorant at the root is at most π²/(192t) = 0.0514/t, which is enough.
+2. **What is still needed for a bound of 𝒪 on the rest of the circle below e^{V/(16t)}** (not done here; done in v217: Lemma P265 for (i), Lemma P267 for (ii), Theorem 230). (i) Outside the sectors the majorant S(t, β) of Lemma P186 of v189: its case (b) (the decay π²/(6|2t − iβ₀|) away from the root) is written there for k = 1 only; it is needed for k = 2 and 3, where it gives π²/(48t·(1 + σ²)^{1/2}) and π²/(108t·(1 + σ²)^{1/2}) at the distance σt from the root: below V/(16t) for σ > 3.1, resp. σ > 1.04, so the sectors with λ = √15 suffice there. (ii) At q = ±1 the same majorant is π²/(12t·(1 + σ²)^{1/2}), below V/(16t) only for σ > 12.9: the lemmas of v189 at q = ±1 are needed in a sector with a larger λ (their proofs use λ = √15 in a few constants). (iii) For k ≥ 4 the majorant at the root is at most π²/(192t) = 0.0514/t, which is enough.
 
 3. **Other orders.** Lemma P260 and the recipe hold for every N′. The decomposition into characters and the exponent inequalities were done here case by case.
 

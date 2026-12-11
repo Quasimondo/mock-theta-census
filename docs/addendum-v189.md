@@ -80,7 +80,7 @@ V = Cl₂(π/3) = 1.0149416064, the maximum of the Clausen function; λ = √15;
 
 (c) By Lemma P184 with c = 1 and Lemma P185 (a), |𝒪(q)| ≤ (2π|τ|)^{−1/2}·e^{S(t, 2θ)}·∫_ℝ e^{−u²t/(2|τ|²)}du = (|τ|/t)^{1/2}·e^{S(t, 2θ)}, and |τ| ≤ (t² + π²)^{1/2} < 4. Take β = 2θ. If k ≥ 2, (a) gives S ≤ π²/(48t) + …. If k = 1, then |β₀| is twice the distance of θ from the multiples of π, at least 2λt, so |2t − iβ₀| ≥ 2t(1 + λ²)^{1/2} = 8t and (b) gives the same bound. ∎
 
-**Remark.** λ = √15 is the value for which the two cases give the same constant π²/48. What the proof of Theorem 195 needs is a constant below V/4: the majorant S, which forgets all signs, is already small enough once the two arcs are removed, because the next largest contribution to S comes from the roots of order 4 of q (k = 2) and is a quarter of the one at k = 1.
+**Remark.** λ = √15 is the value for which the two cases give the same constant π²/48. What the proof of Theorem 195 needs is a constant below V/4: the majorant S, which forgets all signs, is already small enough once the two arcs are removed, because the next largest contribution to S comes from the roots of order 4 of q (k = 2) and is a quarter of the one at k = 1. (v217: Lemma P265 has (b) for every k, and Theorem 230 there bounds 𝒪 by e^{π²/(180t)} outside sectors at ±1 and ±i; Lemma P266 there replaces the constant V/8 of Lemma P189 (b) by 0.035.)
 
 ---
 

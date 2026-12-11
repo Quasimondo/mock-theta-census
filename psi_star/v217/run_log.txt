@@ -1,0 +1,16 @@
+A. Lemma P265
+ok   S(t, beta) <= pi^2/(6 k^2 |2t - i beta_0|) + C t^(-1/2) log(1/t) for 834 admissible triples (t, beta, h/k), t = 0.01, 0.0025, 0.0009   largest (S - main term)/(t^(-1/2) log(1/t)) = 0.127
+B. Lemma P266
+ok   the Clausen function of the script (7 points, 1.2e-10) and max over the grid of (Re Phi_i - s Im Phi_i)/(1 + s^2), 0 <= s <= 60   largest value 0.02632 (bound 0.035)
+ok   the three bounds of the proof, divided by 1 + s^2, on 0 < s <= 200   largest values 0.02944, 0.02781, 0.00319
+C. Lemma P267 (c)
+ok   Re Phi_1 - s Im Phi_1 <= pi^2/12 + (pi/6)|s| e^(-pi/(2|s|)) on the grid, |s| <= 60   largest quotient 1.0000
+D. the wide sectors
+ok   g_i(tau) e^(-iV/(2 tau)) (2/sqrt3)^(-1/2) = 1 + beta_1 tau + O(tau^2) at sigma = 6, 10, 14   sigma = 6, t = 0.002: |g/lead - 1|/|tau| = 0.138, |g/lead - 1 - beta_1 tau|/|tau|^2 = 0.143; sigma = 10, t = 0.002: |g/lead - 1|/|tau| = 0.139, |g/lead - 1 - beta_1 tau|/|tau|^2 = 0.145; sigma = 14, t = 0.002: |g/lead - 1|/|tau| = 0.14, |g/lead - 1 - beta_1 tau|/|tau|^2 = 0.148   [2 s]
+ok   t log|g_i(tau)| for sigma < 0 (bound 0.035 + lower order)   -0.5: -0.157, -2: -0.203, -5: -0.0973, -8: -0.0622, -11: -0.035, -14: -0.0137
+ok   t log|g_1(tau)| for sigma >= 1 against b(sigma)   1: 0.247 (b = 0.4657, pi^2/(20(1+sigma^2)) = 0.2467), 2: 0.0986 (b = 0.2600, pi^2/(20(1+sigma^2)) = 0.0987), 4: 0.0289 (b = 0.1316, pi^2/(20(1+sigma^2)) = 0.0290), 8: 0.00748 (b = 0.0656, pi^2/(20(1+sigma^2)) = 0.0076), 12: 0.00329 (b = 0.0437, pi^2/(20(1+sigma^2)) = 0.0034), 15: 0.00207 (b = 0.0349, pi^2/(20(1+sigma^2)) = 0.0022)
+ok   order 4: t log|G_z(tau)| for sigma = -1, -3 (bound 0.035/4 = 0.00875 + lower order)   largest -0.0365   [3 s]
+E. Theorem 230 on the circle, t = 0.01
+ok   outside the sectors (theta >= 0.15 from 0 and pi, >= 0.039 from pi/2): largest t log|O| on 4 mrad steps   0.0563 at theta = 2.096 (2 pi/3 = 2.094); pi^2/180 = 0.0548; near 2pi/3, pi/3, pi/4, 2pi/5: 0.0563, 0.0036, -0.0007, 0.0206   [14 s]
+time 14 s
+all checks passed: True
