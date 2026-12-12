@@ -1,4 +1,4 @@
-# Mock theta search: addendum v224 (the odd-even partitions: the other side of the series, 𝒪(1/q) = Σ(−1)^m q^{m(m+1)/2}/(q²;q²)_m; no false theta function and no Poincaré sphere; its coefficients count odd-even partitions by the parity of the number of parts and carry the tetrahedron term alone)
+# Mock theta search: addendum v224 (the odd-even partitions: the other side of the series, 𝒪(1/q) = Σ(−1)^m q^{m(m+1)/2}/(q²;q²)_m; no false theta function and no Poincaré sphere; its coefficients count odd-even partitions by the parity of the number of parts and carry the tetrahedron term alone; the literature on p(n), and the second term: the signs change at t_m + 17√3/216)
 
 Session of 12 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v223.md`. Task: a short numerical experiment. For the fifth-order mock theta functions the other side of the real axis is a false theta function of the Poincaré homology sphere (v38, v51 to v55). Is there something of this kind for the odd-even series?
 
@@ -26,6 +26,8 @@ so that W_J(n) = Re[(1 + i)·Z_J(n)]; and W̃_J(n) := Re[(1 − i)·Z_J(n)] = Im
 4. **Interpretation.** The total number of odd-even partitions is governed by the golden ratio (q = 1), the split by the parity of the number of parts by the tetrahedron alone (q = −1): the complex number (1 + i)·Z_J(n) has the parity term of OE(n) as its real part and (−1)ⁿg(n) as its imaginary part.
 5. **What is not proved.** Observation M90. The part at q = −1 follows from the proved expansions of G(±i; ·); missing are G(−1; e^{−τ}) near q = 1 (no saddle on the path; the function is small there) and the rest of the circle.
 6. **The literature (§3; searched on 12 Dec 2026).** G(−1; q) is in Ramanujan's lost notebook and is the series v₅ of Kalita, Kundu, Storzer and Wang (arXiv:2607.01210, July 2026), who remark that its coefficients seem to follow a sign pattern and give no asymptotic formula; the formula of Observation M90 was not found. **The same paper, read in full, proves the leading term of the coefficients of P** (their v₄ = 1 − P) and of Andrews's T (their v₃), and the leading behaviour of P at every root of unity on rays. So the leading term of Theorem 233 of v220 is their theorem, of July 2026, and not new here; what v192 and v217 to v221 add is every order, the cut series with an error below e^{(√V/2)√n}, bounds on the whole circle, and the explicit term of the sixth roots. Their constants agree with ours and with the exact coefficients (part E of the script). The series 𝒪 and OE(n) do not occur in their paper.
+
+7. **Corollary 90 (the second term of c(n) and p(n); proved, given Theorem 201 of v192; §4).** c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}[(1 + κ/√n)cos(√(Vn) + π/4 − κ/√n) + O(1/n)], κ = 17√(3V)/432, and the same for −2p(n). So the signs change at t_m + 17√3/216, t_m = π²(4m + 1)²/(16V), not at t_m. **Observation M91 (verified; §4):** all 33 pairs of consecutive coefficients of V₄ = −p with the same sign below n = 12 000 are at ⌊t_m + 17√3/216⌋; at m = 27 and m = 32 this differs from ⌊t_m⌋. The paper of Kalita (arXiv:2607.20858, read in full), which proves Andrews's Conjectures 5 and 6 for v₂, v₃, v₄ from the leading term, places the pairs at ⌊t_m⌋ for the m with dist(t_m, ℤ) ≥ δ; for δ = ¼ its conclusion agrees with the data, and its proof needs the corrected form.
 
 ---
 
@@ -97,11 +99,37 @@ Searches of 12 Dec 2026 (web search): odd-even partitions by the number of parts
 - *Two remarks on their Theorem B* (our reading; **verified** numerically in part E). (i) The factor (1 + O(n^{−1/2})) has to be read as cos(·) + O(n^{−1/2}): for 3000 ≤ n < 3700 the quantity (V₄(n)/L(n) − cos(√(Vn) + π/4))·√n, L(n) = (−1)ⁿα₄n^{−1/2}e^{√(Vn)}, is ±0.069 at the n where the cosine is smallest (n = 3238, 3239, 3603, 3604), so at a zero of the cosine V₄(n) has the size n^{−1}e^{√(Vn)} and not e^{(√V/2)√n}/√n. This is the second term of the series C_J(n). Their sign statements need only the form cos + O(n^{−1/2}). (ii) The additive error O(e^{√n·Re√W}/√n) is not reached by the argument as it is written: next to the major arc, at the slope √2, the integrand has the size e^{0.971√(Vn)}, and no bound that is uniform on the circle is given. That the error is of this size after the whole series is subtracted is Theorem 233 of v220 (exponent 0.4999 < √V/2 = 0.5037), with the bounds on the circle of v217 and v220.
 - **Verified** (part E): their identity (10) to q³⁷⁰⁰; V₃(n) and V₄(n) divided by their leading terms: 0.9973, 1.0013, 1.0021, 1.0031, 1.0405 at n = 400, 900, 1600, 2500, 3600, the same for both.
 
-**Other papers** (**literature**, through automated summaries only). Jang (Electron. J. Combin. 24 (2017), P3.62): the parts of 𝒪 with m even and with m odd have the same leading behaviour as q → 1 (Theorem 5 there); the difference is not studied. J. Kalita, arXiv:2607.20858, and M. El Bachraoui, arXiv:2604.08013: further sign statements for v₂, v₃, v₄ and for v₁, from the leading terms. The paper of Folsom, Males, Rolen and Storzer has appeared (Math. Ann. 395 (2026); arXiv:2305.16654v5). The OEIS: A179049 is OE(n); a search for the first terms of g(n) found no entry (A058745 agrees on six consecutive terms and is a different sequence).
+**Other papers** (**literature**, through automated summaries only). Jang (Electron. J. Combin. 24 (2017), P3.62): the parts of 𝒪 with m even and with m odd have the same leading behaviour as q → 1 (Theorem 5 there); the difference is not studied. J. Kalita, arXiv:2607.20858, and M. El Bachraoui, arXiv:2604.08013: see §4. The paper of Folsom, Males, Rolen and Storzer has appeared (Math. Ann. 395 (2026); arXiv:2305.16654v5). The OEIS: A179049 is OE(n); a search for the first terms of g(n) found no entry (A058745 agrees on six consecutive terms and is a different sequence).
 
 ---
 
-## 4. Remarks
+## 4. The second term, and where the signs change
+
+**Corollary 90 (the second term; proved, given Theorem 201 of v192 with J = 2, Theorem 226 of v213 (b_j = β_j), Ramanujan's identity (L1) and the bound V₁(n) = O(e^{(√V/2)√n}) of Folsom, Males, Rolen and Storzer).** Let κ = 17√(3V)/432 = 0.068667. As n → ∞:
+
+    c(n) = (−1)ⁿ·3^{−1/4}·n^{−1/2}·e^{√(Vn)}·[(1 + κ/√n)·cos(√(Vn) + π/4) + (κ/√n)·sin(√(Vn) + π/4) + O(1/n)],
+
+and the same for −2p(n) = 2V₄(n) and for −V₃(n) (the coefficients of −T). The bracket is (1 + κ/√n)·cos(√(Vn) + π/4 − κ/√n) + O(1/n).
+
+*Proof.* Theorem 201 with J = 2: c(n) = (−1)ⁿ√π·Re[(1 + i)(2/√3)^{1/2}(β₀𝔅^{½}₀ + β₁𝔅^{½}₁)(A₁, n)] + O(n^{−3/2}e^{√(Vn)}), β₀ = 1, β₁ = −(17√3/216)·i (v45). With z = 2√(A₁n) = (1 + i)√(Vn): I_{−1/2}(z) = (2/(πz))^{1/2}cosh z and I_{−3/2}(z) = (2/(πz))^{1/2}(sinh z − cosh(z)/z), so the term j = 1 is the term j = 0 times β₁(A₁/n)^{1/2}(1 + O(n^{−1/2})), and β₁√A₁ = (17√3/216)(V/2)^{1/2}e^{−iπ/4} = κ(1 − i). The term j = 0 is 3^{−1/4}n^{−1/2}e^{√(Vn)}·Re[e^{i(√(Vn)+π/4)}] up to e^{−√(Vn)} (v192), and Re[e^{ix}(1 + κ(1 − i)/√n)] = (1 + κ/√n)cos x + (κ/√n)sin x. For p and T: c(n) = (−1)ⁿV₁(n) − 2p(n), T = v₁(−q) + 2P, and V₁(n) = O(e^{(√V/2)√n}). ∎
+
+So the sign of (−1)ⁿc(n) changes where √(Vn) + π/4 − κ/√n passes π/2 + mπ, that is at
+
+    n = t_m + 17√3/216 + O(m^{−1}),        t_m = π²(4m + 1)²/(16V),        17√3/216 = 0.136319,
+
+(2κ/√V = 17√3/216): the zeros t_m of the cosine of the leading term, moved by a constant.
+
+**Observation M91 (the exceptional pairs; verified: part F of the script).** For 40 ≤ n < 12 000 there are exactly 33 values of n with V₄(n)·V₄(n + 1) > 0, and they are n = ⌊t_m + 17√3/216⌋ for m = 2, …, 34. The numbers ⌊t_m⌋ are the same except for m = 27 (t_m = 7220.906, the pair is at 7221) and m = 32 (t_m = 10113.888, the pair is at 10114). The zero of the linear interpolant of (−1)ⁿV₄(n)√n·e^{−√(Vn)} between the two members of a pair lies at t_m + 0.13608, 0.13622, 0.13627 for m = 5, 15, 34. The two-term formula of Corollary 90: (V₄(n)/L(n) − [(1 + κ/√n)cos + (κ/√n)sin])·n is at most 0.0021 for 200 values of n between 3000 and 11 900.
+
+**J. Kalita, *Exceptional sign pairs in oscillatory asymptotics and conjectures of Andrews*, arXiv:2607.20858 (v2, 16 Sep 2026)** (**literature**, read in full; the PDF supplied by Mario Klingemann). For integer sequences with V(n) = (−1)ⁿα·n^{−1/2}e^{β√n}cos(λ√n + ϕ)(1 + O(n^{−1/2})) + O(e^{γ√n}/√n), β > γ > 0 (the form of Theorem B of [KKSW], taken from there), the paper proves: there are δ > 0 and an infinite set M of indices m with dist(t_m, ℤ) ≥ δ (δ = ¼ if π²/λ² is irrational; some δ > 0 in the rational case, by a lemma of El Bachraoui on D(e^{πi/3})), and for large m in M the numbers V(N_m), V(N_m + 1), N_m = ⌊t_m⌋, have the same sign, and one of them is a local minimum of |V|. This gives Andrews's Conjectures 5 and 6 for v₂, v₃, v₄.
+
+*How Corollary 90 and Observation M91 bear on it* (our reading). The proof uses the factor (1 + O(n^{−1/2})) as a positive factor of the cosine, so that the cosine alone gives the sign at N_m and N_m + 1, where it is of the size n^{−1/2}. By Corollary 90 the coefficients have the form cos(…) + O(n^{−1/2}) with a second term of exactly this size, and the sign changes are at t_m + 17√3/216. For δ = ¼ the conclusion is not affected: 0.1363 < ¼, so ⌊t_m + 17√3/216⌋ = ⌊t_m⌋ for the m of M, and in the data the two exceptions m = 27, 32 have dist(t_m, ℤ) = 0.094 and 0.112. In the rational case the δ of the paper could be smaller than 0.1363; with the positions t_m + 17√3/216 that case becomes easy (a rational number plus 17√3/216 is not an integer). The statement of the paper for v₃, v₄ holds in the data; its proof needs the corrected form of the asymptotics. For v₂ the constant is another one and was not computed here.
+
+**M. El Bachraoui, arXiv:2604.08013** (**literature**; only the abstract was available, the supplied file is the abstract page): Andrews's Conjectures 5 and 6 for v₁, from the zeros of the trigonometric factor in the asymptotic formula of Folsom, Males, Rolen and Storzer and a quadratic sequence that stays away from the integers. The same question (the second term of V₁(n), which Corollary 85 (b) of v220 gives) arises there; not examined.
+
+---
+
+## 5. Remarks
 
 1. **Why the two cases differ** (interpretation). A fifth-order mock theta function has finite limits and an asymptotic power series at roots of unity; the false theta function on the other side has the same series there (Lawrence–Zagier, **from memory**; v38 for the law). 𝒪 has no such limits: at q = 1 it is e^{π²/(20ε)} times a series, at q = −1 it oscillates like e^{±iV/(2ε)}. Its other side has the same two expansions with −ε in the place of ε: exponentially small at q = 1, the conjugate oscillation at q = −1. Under ε ↦ −ε the series at q = 1 goes to its conjugate under √5 ↦ −√5 (the parity of the α_j, Corollary 76 of v213), and the saddle (3 − √5)/2 of v45 to (3 + √5)/2; the series at q = −1 goes to its complex conjugate (β_j is i^j times a real number).
 
@@ -118,14 +146,15 @@ Searches of 12 Dec 2026 (web search): odd-even partitions by the number of parts
 
 ---
 
-## 5. Open
+## 6. Open
 
 1. **A proof of Observation M90 (b)**: G(−1; e^{−τ}) near q = 1 (remark 2).
 2. **The number of parts modulo 4**: the coefficients of G(i; q) (interpretation: by the same reasoning they would see the fourth roots of unity of q).
-3. **A full reading** of arXiv:2607.20858 and 2604.08013, and of Entry 9.4.1 of the lost notebook and the identity (36) of [KKSW] (an identity for v₅ could give a proof of Observation M90).
+3. **A full reading** of arXiv:2604.08013 (only its abstract was read), and of Entry 9.4.1 of the lost notebook and the identity (36) of [KKSW] (an identity for v₅ could give a proof of Observation M90).
+4. **The sign changes of V₁(n) and of V₂(n)** to the second order, as in Corollary 90.
 
 ---
 
 ## Scripts
 
-`psi_star/v224/mirror.py` with `run_log.txt` (9 checks, a few seconds; mpmath), `psi_star/v224/README.md`.
+`psi_star/v224/mirror.py` with `run_log.txt` (11 checks, a few seconds; mpmath), `psi_star/v224/README.md`.

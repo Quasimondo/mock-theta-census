@@ -11,7 +11,9 @@ Part C: the coefficients g(n) against (-1)^n times the series of q = -1 with the
 Part D: G(-1; q) is not a false theta function: the size and the number of its nonzero coefficients
 Part E: the literature (Kalita, Kundu, Storzer, Wang, arXiv:2607.01210, Theorem B as read on 12 Dec 2026): their v_3, v_4, v_5 are T, 1 - P and G(-1; q);
         the constants of their leading terms against the exact coefficients
-Usage: python3 mirror.py      (a few seconds; mpmath)
+Part F: Corollary 90 and Observation M91: the second term of p(n) = -V_4(n) and the positions of the sign changes, t_m + 17 sqrt(3)/216
+        (against J. Kalita, arXiv:2607.20858, where the positions are floor(t_m))
+Usage: python3 mirror.py      (about 10 seconds; mpmath)
 """
 import sys, os, time
 from mpmath import mp, mpf, mpc, exp, log, pi, sqrt, sin, cos, clsin, besseli, nstr, re
@@ -125,7 +127,7 @@ h = [g[n] + (g[n - 1] if n else 0) for n in range(401)]
 report("of the coefficients g(0..400), %d are not zero, the largest modulus is %d; (1 + q) G(-1; q) = %s ... (largest modulus to q^400: %d)" % (nz, big, h[:36], max(abs(c) for c in h)), nz > 380 and big > 10**6)
 # ------------------------------------------------------------------ Part E
 print("E. the series v_3, v_4, v_5 of arXiv:2607.01210")
-NE = 3700
+NE = 12000
 def inv1p(P, k, N):                                      # P/(1 + q^k)
     for i in range(k, N + 1): P[i] -= P[i - k]
 v3 = [0]*(NE + 1); P = [0]*(NE + 1); P[0] = 1; m = 0     # v_3 = T = sum (-1)^n q^{n(n+1)/2}/(-q; q)_n^2
@@ -145,7 +147,7 @@ while m*(m + 1)//2 <= NE:
     sh = m*(m + 1)//2
     for i in range(sh, NE + 1): v1[i] += P[i - sh]
     m += 1
-okE = all(v3[n] == (-1)**n*v1[n] - 2*v4[n] + (2 if n == 0 else 0) for n in range(NE + 1))      # their (10): v_3(q) = v_1(-q) - 2 v_4(q) + 2
+okE = all(v3[n] == (-1)**n*v1[n] - 2*v4[n] + (2 if n == 0 else 0) for n in range(3701))      # their (10): v_3(q) = v_1(-q) - 2 v_4(q) + 2
 okE &= all(g[n] == Gser(-1, 60)[n] for n in range(61))
 rows = []
 for n in (400, 900, 1600, 2500, 3600):
@@ -161,6 +163,32 @@ allv = [abs(d) for a, n, d in lo]
 report("the form of the remainder: (V_4(n)/L(n) - cos(sqrt(Vn) + pi/4)) sqrt(n), L(n) = (-1)^n alpha_4 n^{-1/2} e^{sqrt(Vn)}, for 3000 <= n < 3700: at most %s in modulus (smallest %s); at the four n with the smallest |cos| (n, |cos|, value): %s; "
        "so V_4 = L (cos + O(n^{-1/2})), and at a zero of the cosine V_4 is of the size n^{-1} e^{sqrt(Vn)}; the circle of the radius e^{-lambda}, lambda = sqrt(V)/(2 sqrt n): at the end of their major arc (slope sqrt 2) |e^{W/z}| e^{n lambda} = e^{%s sqrt(Vn)}"
        % (nstr(max(allv), 3), nstr(min(allv), 3), dev, nstr(mpf(1)/2 + sqrt(2)/3, 4)), max(allv) < 0.2 and all(0.05 < abs(d) < 0.09 for a, n, d in lo[:4]))
-report("v_3 = v_1(-q) - 2 v_4 + 2 to q^%d (their (10)); V_3(n) and V_4(n) divided by (-1)^n alpha_j n^{-1/2} e^{sqrt(Vn)} cos(sqrt(Vn) + pi/4) with alpha_3 = -3^{-1/4}, alpha_4 = 1/(2 3^{1/4}) (their Theorem B)" % NE, okE, "; ".join(rows))
+report("v_3 = v_1(-q) - 2 v_4 + 2 to q^%d (their (10)); V_3(n) and V_4(n) divided by (-1)^n alpha_j n^{-1/2} e^{sqrt(Vn)} cos(sqrt(Vn) + pi/4) with alpha_3 = -3^{-1/4}, alpha_4 = 1/(2 3^{1/4}) (their Theorem B)" % 3700, okE, "; ".join(rows))
+# ------------------------------------------------------------------ Part F
+print("F. the second term and the positions of the sign changes")
+kap = 17*sqrt(3*V)/432; DEL = 17*sqrt(mpf(3))/216
+dev2 = []
+for n in list(range(3000, 3700, 7)) + list(range(11000, 11900, 9)):
+    w = sqrt(V*n); L = (-1)**n*exp(w)/sqrt(mpf(n))/(2*mpf(3)**mpf('0.25'))
+    two = (1 + kap/sqrt(mpf(n)))*cos(w + pi/4) + kap/sqrt(mpf(n))*sin(w + pi/4)
+    dev2.append(abs((v4[n]/L - two)*n))
+report("Corollary 90: (V_4(n)/L(n) - [(1 + kappa/sqrt n) cos(sqrt(Vn) + pi/4) + (kappa/sqrt n) sin(sqrt(Vn) + pi/4)]) n, kappa = 17 sqrt(3V)/432 = %s, for 200 values of n between 3000 and 11900: at most %s"
+       % (nstr(kap, 8), nstr(max(dev2), 3)), max(dev2) < 0.5)
+pairs = [n for n in range(40, NE) if v4[n]*v4[n + 1] > 0]
+tm = lambda m: pi**2/V*(m + mpf(1)/4)**2
+rows = []; mism = []; shifts = []; okF = True; used = set()
+m = 2
+while tm(m) + 3 < NE:
+    t = tm(m); act = [n for n in pairs if abs(n - t) < 3]
+    okF &= len(act) == 1 and act[0] == int(mp.floor(t + DEL)); used.update(act)
+    if act and act[0] != int(mp.floor(t)): mism.append("m = %d: t_m = %s, pair at %d" % (m, nstr(t, 8), act[0]))
+    if act:
+        n = act[0]; ga = (-1)**n*v4[n]*sqrt(mpf(n))*exp(-sqrt(V*n)); gb = (-1)**(n + 1)*v4[n + 1]*sqrt(mpf(n + 1))*exp(-sqrt(V*(n + 1)))
+        shifts.append(n + ga/(ga - gb) - t)
+    m += 1
+okF &= used == set(pairs) and len(mism) == 2
+report("Observation M91: V_4(n) V_4(n+1) > 0 for exactly %d values of n in [40, %d): n = floor(t_m + 17 sqrt(3)/216), m = 2, ..., %d, t_m = pi^2 (4m+1)^2/(16 V); floor(t_m) is a different number for: %s; "
+       "the zero of the linear interpolant of (-1)^n V_4(n) sqrt(n) e^{-sqrt(Vn)} between the two members of a pair, minus t_m: %s, %s, %s at m = 5, 15, %d (17 sqrt(3)/216 = %s)"
+       % (len(pairs), NE, m - 1, "; ".join(mism), nstr(shifts[3], 6), nstr(shifts[13], 6), nstr(shifts[-1], 6), m - 1, nstr(DEL, 8)), okF and abs(shifts[-1] - DEL) < 2e-4)
 print("time %.0f s" % (time.time() - T0))
 print("all checks passed:", all(ALL))
