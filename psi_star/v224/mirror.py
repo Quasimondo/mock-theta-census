@@ -152,6 +152,15 @@ for n in (400, 900, 1600, 2500, 3600):
     w = sqrt(V*n); base = (-1)**n*exp(w)/sqrt(mpf(n))*cos(w + pi/4)
     r3 = v3[n]/(-base/mpf(3)**mpf('0.25')); r4 = v4[n]/(base/(2*mpf(3)**mpf('0.25')))
     rows.append("n = %d: %s, %s" % (n, nstr(r3, 6), nstr(r4, 6))); okE &= abs(r3 - 1) < 0.2 and abs(r4 - 1) < 0.2
+lo = []
+for n in range(3000, 3700):
+    w = sqrt(V*n); L = (-1)**n*exp(w)/sqrt(mpf(n))/(2*mpf(3)**mpf('0.25')); c = cos(w + pi/4)
+    lo.append((abs(c), n, (v4[n]/L - c)*sqrt(mpf(n))))
+lo.sort(); dev = [(n, nstr(a, 3), nstr(d, 4)) for a, n, d in lo[:4]]
+allv = [abs(d) for a, n, d in lo]
+report("the form of the remainder: (V_4(n)/L(n) - cos(sqrt(Vn) + pi/4)) sqrt(n), L(n) = (-1)^n alpha_4 n^{-1/2} e^{sqrt(Vn)}, for 3000 <= n < 3700: at most %s in modulus (smallest %s); at the four n with the smallest |cos| (n, |cos|, value): %s; "
+       "so V_4 = L (cos + O(n^{-1/2})), and at a zero of the cosine V_4 is of the size n^{-1} e^{sqrt(Vn)}; the circle of the radius e^{-lambda}, lambda = sqrt(V)/(2 sqrt n): at the end of their major arc (slope sqrt 2) |e^{W/z}| e^{n lambda} = e^{%s sqrt(Vn)}"
+       % (nstr(max(allv), 3), nstr(min(allv), 3), dev, nstr(mpf(1)/2 + sqrt(2)/3, 4)), max(allv) < 0.2 and all(0.05 < abs(d) < 0.09 for a, n, d in lo[:4]))
 report("v_3 = v_1(-q) - 2 v_4 + 2 to q^%d (their (10)); V_3(n) and V_4(n) divided by (-1)^n alpha_j n^{-1/2} e^{sqrt(Vn)} cos(sqrt(Vn) + pi/4) with alpha_3 = -3^{-1/4}, alpha_4 = 1/(2 3^{1/4}) (their Theorem B)" % NE, okE, "; ".join(rows))
 print("time %.0f s" % (time.time() - T0))
 print("all checks passed:", all(ALL))

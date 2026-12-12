@@ -10,6 +10,7 @@ ok   g(n) against (-1)^n W~_J(n), W~_J = Re[(1 - i) Z_J], and OE(n) against M_J 
 D. not a false theta function
 ok   of the coefficients g(0..400), 395 are not zero, the largest modulus is 1424802; (1 + q) G(-1; q) = [1, 0, -1, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, -1, 1, 0, 0, -1, 1, -1, 0, -1, 2, -1] ... (largest modulus to q^400: 24062)
 E. the series v_3, v_4, v_5 of arXiv:2607.01210
+ok   the form of the remainder: (V_4(n)/L(n) - cos(sqrt(Vn) + pi/4)) sqrt(n), L(n) = (-1)^n alpha_4 n^{-1/2} e^{sqrt(Vn)}, for 3000 <= n < 3700: at most 0.0971 in modulus (smallest 0.000138); at the four n with the smallest |cos| (n, |cos|, value): [(3239, '0.00175', '0.06858'), (3603, '0.00389', '-0.06896'), (3604, '0.0045', '-0.06839'), (3238, '0.0071', '0.06918')]; so V_4 = L (cos + O(n^{-1/2})), and at a zero of the cosine V_4 is of the size n^{-1} e^{sqrt(Vn)}; the circle of the radius e^{-lambda}, lambda = sqrt(V)/(2 sqrt n): at the end of their major arc (slope sqrt 2) |e^{W/z}| e^{n lambda} = e^{0.9714 sqrt(Vn)}
 ok   v_3 = v_1(-q) - 2 v_4 + 2 to q^3700 (their (10)); V_3(n) and V_4(n) divided by (-1)^n alpha_j n^{-1/2} e^{sqrt(Vn)} cos(sqrt(Vn) + pi/4) with alpha_3 = -3^{-1/4}, alpha_4 = 1/(2 3^{1/4}) (their Theorem B)   n = 400: 0.997333, 0.997351; n = 900: 1.0013, 1.0013; n = 1600: 1.00214, 1.00214; n = 2500: 1.00308, 1.00308; n = 3600: 1.04052, 1.04052
 time 3 s
 all checks passed: True
