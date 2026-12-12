@@ -1,0 +1,16 @@
+A. Lemma P272 (numerical)
+ok   1/(w; -Q)_inf against (1 - w)^(-1/2) e^{Li_2(w^2)/(8 tau)} exp(int e^{-s/tau} rhohat4 ds)   w = (0.6119 + 0.5154j), tau = (0.2633 + 0.1438j): quotient - 1 = 9.1e-10; w = (-0.5998 + 0.3609j), tau = (0.3821 - 0.1182j): quotient - 1 = 2.7e-9   [29 s]
+B. the recipe (R_4)
+ok   the coefficients to the order 12: b_1^+- as in v215 (difference 9.9e-16), d_0^+ = i a_+, d_0^- = a_- (difference 2.7e-81)   d_1^+ = (0.519770510954063 + 2.59432303136908e-81j), d_1^- = (3.16265938296916e-81 + 0.300050372539102j)   [31 s]
+ok   the quotients |d_j/d_{j-1}|/j for d^+ and d^- (4/V = 3.9411; the proved bound is K j! 0.096^-j, 1/0.096 = 10.4)   j = 4: 2.9684, 3.0113; j = 6: 3.2923, 3.3089; j = 8: 3.4529, 3.4627; j = 10: 3.5499, 3.5562; j = 12: 3.6147, 3.6191
+C. G_c against its expansion
+ok   |G_c e^{-iV/(8 tau)}/c_+- - sum_{j<J} b_j tau^j| divided by the next term, |tau| = 0.03, c = z (J = 4, 8) and c = -z (J = 4, 8)   sigma = 0: 0.8826, 0.7233, 0.8851, 0.7243; sigma = 1: 1.239, 1.195, 1.243, 1.197; sigma = 2: 1.514, 1.68, 1.517, 1.684; sigma = 3.8: 1.764, 2.246, 1.767, 2.253   [31 s]
+D. the coefficients
+ok   Ramanujan's identity c(n) = (-1)^n V_1(n) - 2 p(n) for n <= 6500 (V_1(0..7) = [1, 1, 0, 0, 0, 0, 1, -1])
+ok   (-1)^n times the main term of Theorem 1.3 of FMRS equals F_4(n) (n < 200; largest difference / e^{w}: 2.2e-70)
+ok   columns: (c - C_J - F_4) n e^{-w} | ((-1)^n V_1 - F_4) n e^{-w} | (c - C_J - C4_{J_4}) e^{-2w/3} | ((-1)^n V_1 - C4_{J_4}) e^{-2w/3} | (-2p - C_J) e^{-2w/3}   (w = sqrt(Vn)/2; e^{2w/3} = e^{sqrt(Vn)/3})   n = 400 (J = 10, J_4 = 2): 0.1829 | -0.05115 | 0.0239 | 0.00711 | 0.0168; n = 401 (J = 10, J_4 = 2): 0.2153 | -0.1163 | 0.018 | -0.00589 | 0.0239; n = 1600 (J = 20, J_4 = 5): 0.0786 | 0.05582 | 0.0116 | -0.000124 | 0.0118; n = 1601 (J = 20, J_4 = 5): 0.07593 | 0.05497 | 0.0114 | 0.000533 | 0.0108; n = 1602 (J = 20, J_4 = 5): -0.05502 | -0.05306 | -0.000764 | 0.000251 | -0.00101; n = 1603 (J = 20, J_4 = 5): -0.07665 | -0.05349 | -0.0117 | 0.00033 | -0.012; n = 3600 (J = 30, J_4 = 7): 0.0754 | 0.07605 | -0.00442 | -0.000119 | -0.0043; n = 3601 (J = 30, J_4 = 7): -0.05324 | -0.05192 | -0.00863 | 0.000107 | -0.00874; n = 6400 (J = 40, J_4 = 10): -0.1769 | -0.177 | 0.00598 | -8.28e-6 | 0.00598; n = 6401 (J = 40, J_4 = 10): 0.02891 | 0.0289 | 0.000621 | 3.16e-7 | 0.000621; n = 6402 (J = 40, J_4 = 10): 0.1776 | 0.1776 | -0.00537 | -3.91e-6 | -0.00536; n = 6403 (J = 40, J_4 = 10): -0.02866 | -0.0286 | -0.00598 | -1.31e-5 | -0.00597   [36 s]
+ok   n = 6400: |c - C_40 - C4_{J_4}| e^{-w} for other cuts   J_4 = 1: 2.76e-5, J_4 = 2: 1.54e-7, J_4 = 4: 9.86e-9, J_4 = 6: 8.77e-9, J_4 = 8: 8.76e-9, J_4 = 10: 8.76e-9, J_4 = 12: 8.76e-9; e^{2w/3 - w} = 1.47e-6
+E. the exponents of Theorem 232 (units 1/t, t = sqrt(V)/(4 sqrt n); the bound of the theorem is x* = V/16 + 4V/65)
+ok   kappa_4 = sqrt(V)/32 = 0.03148 (J_4 = floor(sqrt n/8)); 4 kappa_4/(e 0.096) = 0.4826 < 1; exponents at +-i: e^{-kappa_0 varkappa}: 0.11023; the cut at j = J_4: 0.11485; at j = 0.9 sigma_1 varkappa: 0.09864; ends of the sector 0.09414; upper ray 0.03172; other side 0.07218; the largest exponent of Theorem 231 away from +-i: 0.125892; x* = 0.125892; 4 x*/sqrt(V) = 0.499847; V/8 = 0.12687
+time 36 s
+all checks passed: True

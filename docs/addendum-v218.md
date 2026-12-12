@@ -29,7 +29,7 @@ is what the circle method needs: Vσ/(2m²) − γ/m ≤ V/16 − 0.02/m. R = 0.
 5. **Lemma P270 (the Laplace form in the direction of τ; proved (computer-assisted), given Lemmas P268, P269 and v189, v210 to v212; §3).** For 0.4 ≤ σ ≤ 8: g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}·[∫₀^{γe^{iφ}} e^{−ξ/τ}ξ^{−1/2}𝔟_i(ξ)dξ + O(t^{−C}e^{−γ/|τ|})]. The gain is in |τ|, not in ϰ = cos φ/|τ| as in v211 and v212.
 6. **Lemma P271 (the bound with factorials in every direction; §4).** |β_j| ≤ K·j!·0.385^{−j} (0.28 in v212), and for 0.4 ≤ σ ≤ 8 the remainder after J terms is at most C·t^{−C}·|e^{A₁/τ}|·(e^{−γ/|τ|} + J·max Γ(j + ½)(|τ|/0.385)^j).
 7. **Numerics (§7).** Lemma P268 at three points to 10⁻¹⁰; at n = 6400: (c(n) − C₄₀(n))·√n·e^{−√(Vn)/2} = −1.10241 and F₄ gives −1.1002; the difference times √n stays below 0.35 for the n tested, and does not depend on the cut between 20 and 60 terms.
-8. **What is not proved.** The form of Conjecture 2 with an error exponentially below e^{(√V/2)√n} (it needs the series of the fourth roots cut as well, and for p(n) the series P at q = ±i). Other cuts than ⌊√n/2⌋. The rate of the coefficients (0.385 against the numerical 1.015).
+8. **What is not proved.** The form of Conjecture 2 with an error exponentially below e^{(√V/2)√n} (it needs the series of the fourth roots cut as well: v219, Theorem 232; and for p(n) the series P at q = ±i). Other cuts than ⌊√n/2⌋. The rate of the coefficients (0.385 against the numerical 1.015).
 
 ---
 
@@ -181,7 +181,7 @@ All exponents are at most 0.12589 < V/8 = 0.12687 (part D of the script), so all
 
 *Proof.* (a) |F₄(n)| ≤ (a₊ + a₋)e^{w}/√(2n). For even n the bracket is (−1)^{n/2}(a₊ + a₋)cos(w + π/4), and w(n + 2) − w(n) → 0 while w → ∞, so cos(w + π/4) comes arbitrarily close to ±1 along even n. For odd n the amplitude is |a₊ − a₋| < a₊ + a₋. (b) c(n) = (−1)ⁿV₁(n) − 2p(n). ∎
 
-What this says about Conjecture 2: the first statement there, c(n) = C(n) + (−1)ⁿV₁(n) + O(e^{c′√n}) with c′ < √V/2, is now known in the weaker form c(n) = C_{J(n)}(n) + F₄(n) + O(n^{−1}e^{(√V/2)√n}); by the theorem of Folsom, Males, Rolen and Storzer on V₁(n) (**literature**; its main term was not compared with F₄ here) and by the numbers of v192, F₄(n) is the main term of (−1)ⁿV₁(n). An error below e^{(√V/2)√n} needs the two series at q = ±i cut in the same way, and for p(n) the series P at q = ±i.
+What this says about Conjecture 2: the first statement there, c(n) = C(n) + (−1)ⁿV₁(n) + O(e^{c′√n}) with c′ < √V/2, is now known in the weaker form c(n) = C_{J(n)}(n) + F₄(n) + O(n^{−1}e^{(√V/2)√n}); by the theorem of Folsom, Males, Rolen and Storzer on V₁(n) (**literature**; compared in v219, Corollary 83: (−1)ⁿ times its main term is F₄(n) identically) and by the numbers of v192, F₄(n) is the main term of (−1)ⁿV₁(n). An error below e^{(√V/2)√n} needs the two series at q = ±i cut in the same way, and for p(n) the series P at q = ±i.
 
 ---
 
@@ -224,7 +224,7 @@ What this says about Conjecture 2: the first statement there, c(n) = C(n) + (−
 
 ## 8. Open
 
-1. **The error below e^{(√V/2)√n}** in Conjecture 2: Theorem 227 of v215 gives every fixed number of terms at q = ±i; a cut with a bound needs the lemmas of §1 to §4 for the four functions G_c of v215. For p(n): the series P at q = ±i.
+1. **The error below e^{(√V/2)√n}** in Conjecture 2: Theorem 227 of v215 gives every fixed number of terms at q = ±i; a cut with a bound needs the lemmas of §1 to §4 for the four functions G_c of v215 (done in v219, Theorem 232, with the simpler lemmas of v212 at half the scale: c(n) = C_J(n) + C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n})). For p(n): the series P at q = ±i.
 2. **Other cuts.** The numbers do not depend on J between 20 and 60 at n = 6400; the proof uses J = ⌊√n/2⌋.
 3. **The first conjecture of the note with every c > √V/2**: the same lemmas for 𝒪 itself need, at q = 1, the expansion of g₁ for 1 < |σ| ≤ 8 (v217, §5) and the two cuts in every direction there.
 4. **The rate.** R = 0.385 is the radius of the disc of Lemma P248; the numerical rate is V = 1.015 (v214).
