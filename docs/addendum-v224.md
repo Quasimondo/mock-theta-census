@@ -4,7 +4,7 @@ Session of 12 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum
 
 Not yet checked by the second instance.
 
-Labels: **proved** (a complete argument is written here), **verified** (numerical agreement, with the precision stated), **from memory**, **heuristic**, **interpretation**.
+Labels: **proved** (a complete argument is written here), **verified** (numerical agreement, with the precision stated), **literature** (a statement of a paper; here read through automated summaries of the PDF on 12 Dec 2026, not yet in full), **from memory**, **heuristic**, **interpretation**.
 
 Notation. As in v45, v190: G(s; q) = Σ_m s^m q^{m(m+1)/2}/(q²;q²)_m, 𝒪(q) = G(1; q) = Σ OE(n)qⁿ; q = e^{−ε}; V = Cl₂(π/3), A₀ = π²/20, A₁ = iV/2; α_j, β_j the coefficients at q = 1 and q = −1: G(1; e^{−ε}) ~ (2/√5)^{1/2}e^{A₀/ε}Σα_jεʲ, G(i; e^{−ε}) ~ (2/√3)^{1/2}e^{A₁/ε}Σβ_jεʲ; M_J(n), W_J(n) the two series of v190, OE(n) ≈ M_J(n) + (−1)ⁿW_J(n). New here:
 
@@ -24,7 +24,8 @@ so that W_J(n) = Re[(1 + i)·Z_J(n)]; and W̃_J(n) := Re[(1 − i)·Z_J(n)] = Im
 
    the parity term of OE(n) with the sine in the place of the cosine, and without the term e^{π√(n/5)}.
 4. **Interpretation.** The total number of odd-even partitions is governed by the golden ratio (q = 1), the split by the parity of the number of parts by the tetrahedron alone (q = −1): the complex number (1 + i)·Z_J(n) has the parity term of OE(n) as its real part and (−1)ⁿg(n) as its imaginary part.
-5. **What is not proved.** Observation M90. The part at q = −1 follows from the proved expansions of G(±i; ·); missing are G(−1; e^{−τ}) near q = 1 (no saddle on the path; the function is small there) and the rest of the circle. No literature search was made for g(n).
+5. **What is not proved.** Observation M90. The part at q = −1 follows from the proved expansions of G(±i; ·); missing are G(−1; e^{−τ}) near q = 1 (no saddle on the path; the function is small there) and the rest of the circle.
+6. **The literature (§3; searched on 12 Dec 2026).** G(−1; q) is in Ramanujan's lost notebook and is the series v₅ of Kalita, Kundu, Storzer and Wang (arXiv:2607.01210, July 2026), who remark that its coefficients seem to follow a sign pattern and give no asymptotic formula; the formula of Observation M90 was not found. **The same paper proves the leading term of the coefficients of P** (their v₄ = 1 − P) and of Andrews's T (their v₃), with an additive error O(e^{(√V/2)√n}/√n). So the leading term of Theorem 233 of v220 is their theorem, of July 2026, and not new here; what v192 and v218 to v221 add is every order, the cut series, an error below e^{(√V/2)√n}, and the term of the sixth roots. Their constants agree with ours and with the exact coefficients (part E of the script).
 
 ---
 
@@ -77,7 +78,21 @@ so that W_J(n) = Re[(1 + i)·Z_J(n)]; and W̃_J(n) := Re[(1 − i)·Z_J(n)] = Im
 
 ---
 
-## 3. Remarks
+## 3. The literature
+
+Searches of 12 Dec 2026 (web search; the papers read through automated summaries of their PDF, **not yet in full**): odd-even partitions by the number of parts; the series Σ(−1)ⁿq^{n(n+1)/2}/(q²;q²)_n; the first terms of g(n) in the OEIS.
+
+- **J. Kalita, D. Kundu, M. Storzer, X. Wang, *On a conjecture of Andrews and almost alternating sign patterns*, arXiv:2607.01210 (July 2026).** (**literature**) They treat Andrews's series v₂(q) = Σ_{n≥1} q^{2n²−n}/(−q;q²)_n, v₃(q) = Σ(−1)ⁿq^{n(n+1)/2}/(−q;q)_n², v₄(q) = Σ(−1)ⁿq^{2n²}/(−q;q²)_{2n} and prove (their Theorem B), for j = 2, 3, 4: V_j(n) = (−1)ⁿα_j·n^{−1/2}·e^{2√n·Re√W_j}·cos(2√n·Im√W_j + π/4)·(1 + O(n^{−1/2})) + O(e^{√n·Re√W_j}/√n), with W₃ = W₄ = (i/2)·D(e^{πi/3}) = A₁, α₃ = −3^{−1/4}, α₄ = 1/(2·3^{1/4}), and from it sign patterns away from a set of density 0. In our notation v₃ = T (Andrews's series of v46), v₄ = 1 − P, and their identity v₃ = v₁(−q) − 2v₄ + 2 is T = v₁(−q) + 2P. So V₄(n) = −p(n) for n ≥ 1, and their Theorem B for j = 4 is the leading term of Theorem 233 of v220, −2p(n) = C_J(n) + …, with C_J(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}cos(√(Vn) + π/4)(1 + O(n^{−1/2})); their additive error has the exponent √V/2 = 0.5037, that of v220 is 0.4999. **Verified** (part E): their identity to q³⁷⁰⁰, and V₃(n), V₄(n) divided by their leading terms: 0.9973, 1.0013, 1.0021, 1.0031, 1.0405 at n = 400, 900, 1600, 2500, 3600, the same for both.
+- **The same paper, Section 7** (**literature**): v₅(q) = Σ(−1)ⁿq^{n(n+1)/2}/(q²;q²)_n, our G(−1; q), from Ramanujan's lost notebook (p. 10; Andrews–Berndt, Part I, Entry 9.4.1, as cited there; not looked up here). They say that its coefficients seem to follow a similar sign pattern, without a formula or a proof, and give an identity that expresses v₃ by v₅, a series of pentagonal exponents and a double sum (their (36), from Agarwal). Observation M90 (b) is a formula for these coefficients; it was not found in the literature.
+- **Jang (Electron. J. Combin. 24 (2017), P3.62)** (**literature**): the parts of 𝒪 with m even and with m odd have the same leading behaviour as q → 1 (Theorem 5 there), so E(n) and O(n) are each about half of OE(n); the difference is not studied.
+- **J. Kalita, arXiv:2607.20858**, and **M. El Bachraoui, arXiv:2604.08013** (**literature**): further sign statements for v₂, v₃, v₄ and for v₁, from the leading terms. The paper of Folsom, Males, Rolen and Storzer has appeared (Math. Ann. 395 (2026); arXiv:2305.16654v5).
+- **The OEIS**: A179049 is OE(n). A search for the first terms of g(n) found no entry (A058745 agrees on six consecutive terms and is a different sequence).
+
+**What this means for the novelty statements of the project** (to be confirmed by a full reading). Not new: the leading term of p(n) and of the coefficients of T. Not found: the parity term of OE(n) itself (Conjecture 1 of the note; 𝒪 is not among their series), the expansions to every order and the cut series, an error below e^{(√V/2)√n}, the term S₆(n), and the formula for g(n).
+
+---
+
+## 4. Remarks
 
 1. **Why the two cases differ** (interpretation). A fifth-order mock theta function has finite limits and an asymptotic power series at roots of unity; the false theta function on the other side has the same series there (Lawrence–Zagier, **from memory**; v38 for the law). 𝒪 has no such limits: at q = 1 it is e^{π²/(20ε)} times a series, at q = −1 it oscillates like e^{±iV/(2ε)}. Its other side has the same two expansions with −ε in the place of ε: exponentially small at q = 1, the conjugate oscillation at q = −1. Under ε ↦ −ε the series at q = 1 goes to its conjugate under √5 ↦ −√5 (the parity of the α_j, Corollary 76 of v213), and the saddle (3 − √5)/2 of v45 to (3 + √5)/2; the series at q = −1 goes to its complex conjugate (β_j is i^j times a real number).
 
@@ -90,18 +105,18 @@ so that W_J(n) = Re[(1 + i)·Z_J(n)]; and W̃_J(n) := Re[(1 − i)·Z_J(n)] = Im
 | a false theta function on the other side of 𝒪, as for the fifth-order functions in v38 | 395 of 401 coefficients of G(−1; q) are not zero and they grow like e^{√(Vn)}; at q = 1 the function is (2/√5)^{1/2}e^{−π²/(20ε)}(1 + …), not a power series | no quantum-modular behaviour, so no link of this kind to the Poincaré sphere or another Seifert manifold |
 | a sparse series after multiplication by 1 + q | begins 1 − q² − q⁶ + q¹¹ + q²², then fills up; modulus 24 062 by q⁴⁰⁰ | not a false theta function either |
 
-4. **For the second instance.** An own count of E(n) − O(n); the leading term of g(n), in particular the phase 3π/8 with the sine; whether g(n) is in the literature (odd-even partitions by the number of parts).
+4. **For the second instance.** An own count of E(n) − O(n); the leading term of g(n), in particular the phase 3π/8 with the sine. A full reading of arXiv:2607.01210: the exact statement and error term of Theorem B, the definitions of v₃, v₄, Section 7 on v₅, and Entry 9.4.1 of the lost notebook.
 
 ---
 
-## 4. Open
+## 5. Open
 
 1. **A proof of Observation M90 (b)**: G(−1; e^{−τ}) near q = 1 (remark 2).
 2. **The number of parts modulo 4**: the coefficients of G(i; q) (interpretation: by the same reasoning they would see the fourth roots of unity of q).
-3. **A literature search** for g(n).
+3. **A full reading** of arXiv:2607.01210, 2607.20858, 2604.08013, and of Entry 9.4.1 of the lost notebook (an identity for v₅ could give a proof of Observation M90).
 
 ---
 
 ## Scripts
 
-`psi_star/v224/mirror.py` with `run_log.txt` (7 checks, a few seconds; mpmath), `psi_star/v224/README.md`.
+`psi_star/v224/mirror.py` with `run_log.txt` (8 checks, a few seconds; mpmath), `psi_star/v224/README.md`.

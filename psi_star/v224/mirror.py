@@ -9,7 +9,9 @@ Part A: the identities (term by term; coefficients to q^400; a direct count for 
 Part B: q = 1: G(-1; e^{-eps}) against (2/sqrt 5)^{1/2} e^{-pi^2/(20 eps)} sum alpha_j (-eps)^j
 Part C: the coefficients g(n) against (-1)^n times the series of q = -1 with the factor (1 - i) in the place of (1 + i)
 Part D: G(-1; q) is not a false theta function: the size and the number of its nonzero coefficients
-Usage: python3 mirror.py      (about 40 seconds; mpmath)
+Part E: the literature (Kalita, Kundu, Storzer, Wang, arXiv:2607.01210, Theorem B as read on 12 Dec 2026): their v_3, v_4, v_5 are T, 1 - P and G(-1; q);
+        the constants of their leading terms against the exact coefficients
+Usage: python3 mirror.py      (a few seconds; mpmath)
 """
 import sys, os, time
 from mpmath import mp, mpf, mpc, exp, log, pi, sqrt, sin, cos, clsin, besseli, nstr, re
@@ -121,5 +123,35 @@ print("D. not a false theta function")
 nz = sum(1 for c in g[:401] if c != 0); big = max(abs(c) for c in g[:401])
 h = [g[n] + (g[n - 1] if n else 0) for n in range(401)]
 report("of the coefficients g(0..400), %d are not zero, the largest modulus is %d; (1 + q) G(-1; q) = %s ... (largest modulus to q^400: %d)" % (nz, big, h[:36], max(abs(c) for c in h)), nz > 380 and big > 10**6)
+# ------------------------------------------------------------------ Part E
+print("E. the series v_3, v_4, v_5 of arXiv:2607.01210")
+NE = 3700
+def inv1p(P, k, N):                                      # P/(1 + q^k)
+    for i in range(k, N + 1): P[i] -= P[i - k]
+v3 = [0]*(NE + 1); P = [0]*(NE + 1); P[0] = 1; m = 0     # v_3 = T = sum (-1)^n q^{n(n+1)/2}/(-q; q)_n^2
+while m*(m + 1)//2 <= NE:
+    if m > 0: inv1p(P, m, NE); inv1p(P, m, NE)
+    sh = m*(m + 1)//2
+    for i in range(sh, NE + 1): v3[i] += (-1)**m*P[i - sh]
+    m += 1
+v4 = [0]*(NE + 1); P = [0]*(NE + 1); P[0] = 1; m = 0; k = 0   # v_4 = sum (-1)^n q^{2n^2}/(-q; q^2)_{2n} = 1 - P
+while 2*m*m <= NE:
+    while k < 2*m: k += 1; inv1p(P, 2*k - 1, NE)
+    for i in range(2*m*m, NE + 1): v4[i] += (-1)**m*P[i - 2*m*m]
+    m += 1
+v1 = [0]*(NE + 1); P = [0]*(NE + 1); P[0] = 1; m = 0     # v_1 = sum q^{n(n+1)/2}/(-q^2; q^2)_n
+while m*(m + 1)//2 <= NE:
+    if m > 0: inv1p(P, 2*m, NE)
+    sh = m*(m + 1)//2
+    for i in range(sh, NE + 1): v1[i] += P[i - sh]
+    m += 1
+okE = all(v3[n] == (-1)**n*v1[n] - 2*v4[n] + (2 if n == 0 else 0) for n in range(NE + 1))      # their (10): v_3(q) = v_1(-q) - 2 v_4(q) + 2
+okE &= all(g[n] == Gser(-1, 60)[n] for n in range(61))
+rows = []
+for n in (400, 900, 1600, 2500, 3600):
+    w = sqrt(V*n); base = (-1)**n*exp(w)/sqrt(mpf(n))*cos(w + pi/4)
+    r3 = v3[n]/(-base/mpf(3)**mpf('0.25')); r4 = v4[n]/(base/(2*mpf(3)**mpf('0.25')))
+    rows.append("n = %d: %s, %s" % (n, nstr(r3, 6), nstr(r4, 6))); okE &= abs(r3 - 1) < 0.2 and abs(r4 - 1) < 0.2
+report("v_3 = v_1(-q) - 2 v_4 + 2 to q^%d (their (10)); V_3(n) and V_4(n) divided by (-1)^n alpha_j n^{-1/2} e^{sqrt(Vn)} cos(sqrt(Vn) + pi/4) with alpha_3 = -3^{-1/4}, alpha_4 = 1/(2 3^{1/4}) (their Theorem B)" % NE, okE, "; ".join(rows))
 print("time %.0f s" % (time.time() - T0))
 print("all checks passed:", all(ALL))

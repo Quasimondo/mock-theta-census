@@ -228,12 +228,13 @@ The expansions themselves, truncated at $w^{12}$, agree with the directly summed
 - **Jang [J]:** the leading term of $M$.
 - **Folsom, Males, Rolen and Storzer [FMRS]** (read in full) prove that $v_1$ is bounded at roots of unity of order not divisible by 4 and has two exponentials at roots of order divisible by 4; from this, by Wright's circle method, the main term of $V_1(n)$ with an error term, and Andrews' conjecture on the signs. They remark that $v_1$ is closely related to Jang's $\mathcal{O}$ and that the method should apply to similar series; they do not treat $\mathcal{O}$.
 - **How our statements relate to theirs.** Ramanujan's identity splits $\theta_4\,\mathcal{O}$ by the order of the roots of unity: $v_1$ carries the orders divisible by 4 (their theorem), $P$ the point $q=-1$ (our expansion). Conjecture 2 says exactly this at the level of coefficients. Our statements do not follow from theirs, because the identity contains $P$, about which their paper says nothing. As a check, our formal expansion reproduces the constants of their Theorem 1.2 (3) to 39 digits.
+- **Kalita, Kundu, Storzer and Wang [KKSW]** (found on 12 Dec 2026, after the statements above were written; read through automated summaries, not yet in full) prove the leading term of the coefficients of three more of Andrews's series, among them $v_4(q)=\sum(-1)^nq^{2n^2}/(-q;q^2)_{2n}=1-P(q)$: $V_4(n)=(-1)^n(2\cdot3^{1/4})^{-1}n^{-1/2}e^{\sqrt{\mathrm{Cl}_2 n}}\cos(\sqrt{\mathrm{Cl}_2 n}+\pi/4)(1+O(n^{-1/2}))+O(e^{(\sqrt{\mathrm{Cl}_2}/2)\sqrt n}/\sqrt n)$. **So the leading term of our statement for the coefficients of $P$ is their theorem, and with [FMRS] and Ramanujan's identity the leading term of $c(n)$ in Conjecture 2 follows from the literature.** Their constants agree with ours and with the exact coefficients. They do not treat $\mathcal O$ or OE(n). Not found in their paper: the expansions to every order, the cut series with an error below $e^{(\sqrt{\mathrm{Cl}_2}/2)\sqrt n}$, and the parity term of OE(n) (Conjecture 1).
 - **Zagier [Z], Garoufalidis–Zagier [GZ]:** asymptotics of Nahm sums at roots of unity. We expect that our expansions are instances of their theory, and that a proof of the conjectures is within reach of the method of [FMRS].
 - **A clash of names.** "Partitions with parts separated by parity" (Andrews; Bringmann–Craig–Nazaroglu, arXiv:2403.00635 and arXiv:2409.17818) are a different family, and the function called OE(n) by Punia and Kumar (arXiv:2610.18319) is a different one from the OE(n) of Andrews [A] and Jang [J] used here. These papers were read in full by the second model; there is no overlap.
 
 ## 8. Questions
 
-1. Is the tetrahedron term in OE(n), or in the coefficients of $P$, known? Can the method of [FMRS] be run for $\mathcal{O}$ at $q=\pm1$ to prove Conjectures 1 and 2?
+1. Is the tetrahedron term in OE(n) known? (For the coefficients of $P$ its leading term is in [KKSW].) Can the method of [FMRS] be run for $\mathcal{O}$ at $q=\pm1$ to prove Conjectures 1 and 2?
 2. Is there a combinatorial reason for an oscillation in $\sqrt n$ between the counts for even and odd n?
 3. Is there an exact formula of Rademacher type? The dual terms show that it cannot consist of the primary terms alone, and their series diverge, so it would need a prescription for summing them. Why is the dual series at a root of even order the function $\mathcal{O}$ itself, at $\bar\zeta\,p_N$?
 4. For N odd the numbers $(\sqrt5/2)\,|c_0(\zeta)|^2$ over the roots of order N have integer sum and product for N ≤ 15. Is there a closed formula for $c_0(\zeta)$, as for the cyclic quantum dilogarithm in [GZ]?
@@ -250,6 +251,7 @@ The expansions themselves, truncated at $w^{12}$, agree with the directly summed
 - [FMRS] A. Folsom, J. Males, L. Rolen, M. Storzer, Oscillating asymptotics and conjectures of Andrews, arXiv:2305.16654.
 - [GZ] S. Garoufalidis, D. Zagier, Asymptotics of Nahm sums at roots of unity, Ramanujan J. 55 (2021).
 - [J] M.-J. Jang, Asymptotic behavior of odd-even partitions, Electron. J. Combin. 24 (2017), P3.62; arXiv:1703.01837.
+- [KKSW] J. Kalita, D. Kundu, M. Storzer, X. Wang, On a conjecture of Andrews and almost alternating sign patterns, arXiv:2607.01210 (2026).
 - [Z] D. Zagier, The dilogarithm function, in: Frontiers in Number Theory, Physics, and Geometry II, Springer, 2007, 3–65.
 
 ## How to cite

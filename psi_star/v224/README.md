@@ -10,5 +10,6 @@ Parts:
 - B: at q = 1, G(-1; e^{-eps}) against (2/sqrt 5)^{1/2} e^{-pi^2/(20 eps)} sum alpha_j (-eps)^j.
 - C: the coefficients g(n) for n up to 6401 against (-1)^n Re[(1 - i) Z_J(n)].
 - D: G(-1; q) is not a false theta function.
+- E: the series v_3, v_4 of Kalita, Kundu, Storzer, Wang (arXiv:2607.01210) are T and 1 - P: their identity (10) to q^3700 and the constants of their Theorem B against the exact coefficients.
 
-`run_log.txt` is the complete output (7 checks, "all checks passed: True").
+`run_log.txt` is the complete output (8 checks, "all checks passed: True").
