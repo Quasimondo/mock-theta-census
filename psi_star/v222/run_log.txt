@@ -1,0 +1,12 @@
+V = Cl_2(pi/3) = [1.014941606409653625021203 +/- 4.46e-25]
+A. Lemma P281 (certified)
+ok   A1: 48900 points on the boundary of G' = [-1.54, 0.75] x [-1.4, 1.2], spacing 2e-4: smallest |f| on the sides: left 0.4833, bottom 0.6621, right 0.6496, top 0.6984; so |f| >= 0.4833 - 6e-04 on the boundary (needed: 0.482); largest step between neighbours 0.00039; winding number [2.0000000 +/- 3e-12]; |f(x_0)| < 1e-25   [1 s]
+ok   A2: 11410 points (step 0.002) on Re u in [-1.54, -1.40], |Im u| <= 0.162, which contains the part of G' with |uhat| <= 0.16 (Re uhat there is below 0.1708): smallest pi |uhat| + |f(u)| = 0.6801 at u = -1.540-0.006i; minus the variation in a cell (0.0129): 0.6671 (needed: 0.5); smallest |f| on the grid 0.3746; and pi 0.16 = 0.5027   [1 s]
+B. the bound for |f'| on G' (arithmetic of the proof)
+ok   0.0308 <= Re uhat <= 2.3208, -1.4 <= Im uhat <= 1.2: 0.0169 <= |1 - e^{i uhat}| <= 4.793, |log(1 - e^{i uhat})| <= 5.150, |u| <= 2.081, so |f'| <= 4.656 < 6
+C. numerics
+ok   |beta_j| 0.48^j / j! for j <= 60: largest 1.0 at j = 0; at j = 10, 20, 40, 60: 8.79e-6, 2.48e-9, 3.89e-16, 8.14e-23; |beta_j/beta_{j-1}|/j at j = 20, 40, 60: 0.93636, 0.96073, 0.96889 (1/V = 0.98528)
+ok   smallest |f| on the left, bottom, right, top side of rectangles (600 points a side, not certified): [-1.420, 0.55] x [-1.1, 1.0]: 0.3866, 0.4286, 0.4655, 0.4807 (winding 2.000) | [-1.520, 0.55] x [-1.4, 1.0]: 0.4675, 0.6621, 0.4655, 0.4807 (winding 2.000) | [-1.540, 0.75] x [-1.4, 1.2]: 0.4833, 0.6621, 0.6496, 0.6984 (winding 2.000) | [-1.550, 0.85] x [-1.5, 1.3]: 0.4912, 0.7491, 0.7527, 0.8226 (winding 2.000) | [-1.560, 1.20] x [-1.7, 1.7]: 0.4990, 0.9365, 1.1710, 1.4212 (winding 2.000) | [-1.565, 1.20] x [-1.7, 1.7]: 0.5030, 0.9365, 1.1710, 1.4212 (winding 2.000); |f| at the branch point uhat = 0: 0.6532
+ok   the term of the cut at j = J in Theorem 231 of v218 (units 1/t, t = sqrt(V)/(4 sqrt n), kappa_J = sqrt(V)/8): exponent 0.12207 with R = 0.385 and 0.09430 with R = 0.48 (V/8 = 0.12687; the bound of the theorem is 0.12589, from the arc 8 <= sigma <= sqrt(224))
+time 7 s
+all checks passed: True
