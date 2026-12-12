@@ -1,0 +1,9 @@
+A. Lemma P283 (certified)
+ok   8500 x 1569 cells (3 <= s <= 20, 0.005 <= y <= pi, sides 0.002): largest cell bound of N_0/(1 + s^2): 0.026337 (cell at s = 8.164, y = 0.515); of N_1/(1 + s^2): 0.010389 (cell at s = 19.998, y = 1.451); needed: at most 0.0265   [0 s]
+B. the pieces outside the grid, and the largest value
+ok   s <= 3: N_0 <= -0.0847 < 0 and N_1 <= -0.1225 < 0; s >= 20: N_0/(1 + s^2) <= 0.02618 and N_1/(1 + s^2) <= 0.02537 (needed: at most 0.0265); y <= 0.005 and s <= 20: N_0 <= -0.0963, N_1 <= -9.946; the other periods: the discriminant of 0.0265 s^2 - (V/2) s + 20.1 + 0.0265 is -1.876 < 0
+ok   the largest values (numerical, s to 60): N_0/(1 + s^2) = 0.026324 at s = 8.165, y = 0.5165; N_1/(1 + s^2) = 0.010580 at s = 22.88, y = 1.397; V/36 = 0.028193
+C. Observation M89: the cut at q = -1 on the circle t = sqrt(V)/(6 sqrt n) (arithmetic; units 1/t)
+ok   need(sigma) = V sigma/(2 m^2) - V/36 is positive up to sigma = 17.94, largest 0.2255 at sigma = 1; with one J: kappa <= e R/m(17.94) = 0.0726, and then the gain at sigma = 1 is 0.0409 below the need (R = 0.48); one J would do from R = 0.586 on; two cuts, kappa_2 = 0.15 for 0.37 <= sigma <= 5 and kappa_1 = 0.07 for 5 <= sigma <= 17.94: smallest gain minus need 0.0107 and 0.0013; the terms between the two cuts at sigma = 5: 0.0107; the gain gamma of the Laplace form: at most 0.3953, and 0.9 (1 + log(R/(0.9 gamma))) = 1.158 > 1 at gamma = 0.400; the Bessel terms at j = kappa/t: exponent -0.0190 (kappa = 0.07), -0.0244 (0.084), -0.0231 (0.15) against V/18 = 0.0564
+time 6 s
+all checks passed: True
