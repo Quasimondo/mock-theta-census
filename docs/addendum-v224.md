@@ -1,4 +1,4 @@
-# Mock theta search: addendum v224 (the odd-even partitions: the other side of the series, 𝒪(1/q) = Σ(−1)^m q^{m(m+1)/2}/(q²;q²)_m; no false theta function and no Poincaré sphere; its coefficients count odd-even partitions by the parity of the number of parts and carry the tetrahedron term alone; the literature on p(n), and the second term: the signs change at t_m + 17√3/216)
+# Mock theta search: addendum v224 (the odd-even partitions: the other side of the series, 𝒪(1/q) = Σ(−1)^m q^{m(m+1)/2}/(q²;q²)_m; no false theta function and no Poincaré sphere; its coefficients count odd-even partitions by the parity of the number of parts and carry the tetrahedron term alone; the literature on p(n), and the second term: the signs of p(n) change at t_m + 17√3/216, and the triples of V₁(n) are moved by 0.51 and −0.43)
 
 Session of 12 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v223.md`. Task: a short numerical experiment. For the fifth-order mock theta functions the other side of the real axis is a false theta function of the Poincaré homology sphere (v38, v51 to v55). Is there something of this kind for the odd-even series?
 
@@ -27,7 +27,7 @@ so that W_J(n) = Re[(1 + i)·Z_J(n)]; and W̃_J(n) := Re[(1 − i)·Z_J(n)] = Im
 5. **What is not proved.** Observation M90. The part at q = −1 follows from the proved expansions of G(±i; ·); missing are G(−1; e^{−τ}) near q = 1 (no saddle on the path; the function is small there) and the rest of the circle.
 6. **The literature (§3; searched on 12 Dec 2026).** G(−1; q) is in Ramanujan's lost notebook and is the series v₅ of Kalita, Kundu, Storzer and Wang (arXiv:2607.01210, July 2026), who remark that its coefficients seem to follow a sign pattern and give no asymptotic formula; the formula of Observation M90 was not found. **The same paper, read in full, proves the leading term of the coefficients of P** (their v₄ = 1 − P) and of Andrews's T (their v₃), and the leading behaviour of P at every root of unity on rays. So the leading term of Theorem 233 of v220 is their theorem, of July 2026, and not new here; what v192 and v217 to v221 add is every order, the cut series with an error below e^{(√V/2)√n}, bounds on the whole circle, and the explicit term of the sixth roots. Their constants agree with ours and with the exact coefficients (part E of the script). The series 𝒪 and OE(n) do not occur in their paper.
 
-7. **Corollary 90 (the second term of c(n) and p(n); proved, given Theorem 201 of v192; §4).** c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}[(1 + κ/√n)cos(√(Vn) + π/4 − κ/√n) + O(1/n)], κ = 17√(3V)/432, and the same for −2p(n). So the signs change at t_m + 17√3/216, t_m = π²(4m + 1)²/(16V), not at t_m. **Observation M91 (verified; §4):** all 33 pairs of consecutive coefficients of V₄ = −p with the same sign below n = 12 000 are at ⌊t_m + 17√3/216⌋; at m = 27 and m = 32 this differs from ⌊t_m⌋. The paper of Kalita (arXiv:2607.20858, read in full), which proves Andrews's Conjectures 5 and 6 for v₂, v₃, v₄ from the leading term, places the pairs at ⌊t_m⌋ for the m with dist(t_m, ℤ) ≥ δ; for δ = ¼ its conclusion agrees with the data, and its proof needs the corrected form.
+7. **Corollary 90 (the second term of c(n) and p(n); proved, given Theorem 201 of v192; §4).** c(n) = (−1)ⁿ3^{−1/4}n^{−1/2}e^{√(Vn)}[(1 + κ/√n)cos(√(Vn) + π/4 − κ/√n) + O(1/n)], κ = 17√(3V)/432, and the same for −2p(n). So the signs change at t_m + 17√3/216, t_m = π²(4m + 1)²/(16V), not at t_m. **Observation M91 (verified; §4):** all 33 pairs of consecutive coefficients of V₄ = −p with the same sign below n = 12 000 are at ⌊t_m + 17√3/216⌋; at m = 27 and m = 32 this differs from ⌊t_m⌋. The paper of Kalita (arXiv:2607.20858, read in full), which proves Andrews's Conjectures 5 and 6 for v₂, v₃, v₄ from the leading term, places the pairs at ⌊t_m⌋ for the m with dist(t_m, ℤ) ≥ δ; for δ = ¼ its conclusion agrees with the data, and its proof needs the corrected form. **Observation M92 (verified; §4):** for V₁(n) the shifts are 0.5115 (even n) and −0.4313 (odd n), larger than ¼; all 86 triples of consecutive coefficients of the same sign for 250 ≤ n < 80 000 are at the shifted places, and the places stated in Theorems 4 and 5 of El Bachraoui (arXiv:2604.08013, read in full) are wrong in nine cases that satisfy his condition (first at n = 25 791 and 28 882); Andrews's conjectures themselves are not affected.
 
 ---
 
@@ -125,7 +125,20 @@ So the sign of (−1)ⁿc(n) changes where √(Vn) + π/4 − κ/√n passes π/
 
 *How Corollary 90 and Observation M91 bear on it* (our reading). The proof uses the factor (1 + O(n^{−1/2})) as a positive factor of the cosine, so that the cosine alone gives the sign at N_m and N_m + 1, where it is of the size n^{−1/2}. By Corollary 90 the coefficients have the form cos(…) + O(n^{−1/2}) with a second term of exactly this size, and the sign changes are at t_m + 17√3/216. For δ = ¼ the conclusion is not affected: 0.1363 < ¼, so ⌊t_m + 17√3/216⌋ = ⌊t_m⌋ for the m of M, and in the data the two exceptions m = 27, 32 have dist(t_m, ℤ) = 0.094 and 0.112. In the rational case the δ of the paper could be smaller than 0.1363; with the positions t_m + 17√3/216 that case becomes easy (a rational number plus 17√3/216 is not an integer). The statement of the paper for v₃, v₄ holds in the data; its proof needs the corrected form of the asymptotics. For v₂ the constant is another one and was not computed here.
 
-**M. El Bachraoui, arXiv:2604.08013** (**literature**; only the abstract was available, the supplied file is the abstract page): Andrews's Conjectures 5 and 6 for v₁, from the zeros of the trigonometric factor in the asymptotic formula of Folsom, Males, Rolen and Storzer and a quadratic sequence that stays away from the integers. The same question (the second term of V₁(n), which Corollary 85 (b) of v220 gives) arises there; not examined.
+**M. El Bachraoui, *Proofs for Andrews' Conjectures 5 and 6 on v₁(q)*, arXiv:2604.08013 (v1, 9 Apr 2026)** (**literature**, read in full; the PDF supplied by Mario Klingemann). From Theorem 1.3 of Folsom, Males, Rolen and Storzer, V₁(n) = (−1)^{⌊n/2⌋}n^{−1/2}e^{c√n}(γ₊ + (−1)ⁿγ₋)(cos(c√n) − (−1)ⁿsin(c√n))·(1 + O(n^{−1/2})) + O(n^{−1/2}e^{c√n/2}), c = √V/2, the paper derives (its Corollary 1) V₁(n) = (−1)^{n/2}n^{−1/2}e^{c√n}A₀F₋(c√n) + O(e^{c√n}|F₋(c√n)|/n) + … for even n, F₋ = cos − sin, and the same with F₊ = cos + sin for odd n. With α = 4π²/V = 38.897, t_m = α(m + ¼)², u_m = α(m + ¾)²: there are δ_∓ > 0 and infinite sets M_∓ with dist(t_m, ℤ) ≥ δ₋ (m ∈ M₋), dist(u_m, ℤ) ≥ δ₊ (m ∈ M₊) (its Theorem 3; δ = ¼ if α is irrational); for large m ∈ M₋, with N_m = 2⌊t_m/2⌋, the numbers V₁(N_m), V₁(N_m + 1), V₁(N_m + 2) have the same sign and N_m, N_m + 2 are strict local minima of |V₁| (its Theorem 4); the same for M₊ with the odd number M_m = 2⌊(u_m − 1)/2⌋ + 1 (its Theorem 5). This gives Andrews's Conjectures 5 and 6 for v₁ (its Theorem 1), with N₅ = 293, N₆ = 410, N₇ = 545, N₈ = 702.
+
+**Observation M92 (V₁(n) to the second term, and where its triples are; a derivation from Corollary 85 (b) of v220, the bound for the terms j ≥ 2 of the series not written out; verified: part G of the script).** With x = √(Vn)/2, a_± = (3(2 ± √3))^{−1/4}, p_± = 77√3/216 ± 1/3, r_± = p_±·√V/4:
+
+    V₁(n) = (−1)^{n/2}·(e^{x}/(2√n))·[(a₊ + a₋)(cos x − sin x) + (2/√n)(a₊r₊ + a₋r₋)·cos x + O(1/n)]        (n even),
+    V₁(n) = −(−1)^{(n−1)/2}·(e^{x}/(2√n))·[(a₊ − a₋)(cos x + sin x) + (2/√n)(a₊r₊ − a₋r₋)·sin x + O(1/n)]    (n odd).
+
+(The first terms are the formula of Folsom, Males, Rolen and Storzer, γ_± = a_∓/2; the second come from d^±₁/d^±₀ = ∓… = −(1/3 ± 77√3/216)·i, v48, v215.) So the factor of the even terms changes its sign at n = t_m + Δ₋ and that of the odd terms at n = u_m + Δ₊,
+
+    Δ₋ = 77√3/216 − (√3 − √2)/3 = 0.511498,        Δ₊ = 77√3/216 − (√3 + √2)/3 = −0.431311,
+
+and the triples begin at 2⌊(t_m + Δ₋)/2⌋ and at 2⌊(u_m + Δ₊ − 1)/2⌋ + 1. Numbers: (V₁(n)/(e^{x}/(2√n)) − the two terms)·n is at most 0.085 for 800 values of n near 20 000 and 79 000. For 250 ≤ n < 80 000 there are exactly 86 values of n for which V₁(n), V₁(n + 1), V₁(n + 2) have the same sign; all 86 are the shifted indices (43 of each family). The indices of the paper agree with them in 35 and 32 cases. Among the 25 even-family m with dist(t_m, ℤ) ≥ ¼ the index of the paper is not a triple for 5: m = 27 (t_m = 28883.625: the signs of V₁(28882), …, V₁(28886) are +, +, −, −, −, the triple begins at 28884, not at 28882), m = 31, 32, 39, 43; among the 19 odd-family m with dist(u_m, ℤ) ≥ ¼ for 4: m = 25 (u_m = 25791.295: the triple begins at 25789, not at 25791), 26, 27, 40.
+
+*How this bears on the paper* (our reading). Its Corollary 1 takes the factor (1 + O(n^{−1/2})) of the cited theorem as a factor of the trigonometric term, so that the error is small where F_∓ is small; the second term of the series is not of this form. With the shifts 0.51 and −0.43, which are larger than ¼, the statements of its Theorems 4 and 5 fail for a part of the m that satisfy dist ≥ ¼ (the nine cases above, to n = 80 000; by the formula, for a positive proportion of all m if α is irrational). Its Theorem 1, the two conjectures of Andrews, is not affected in substance: the triples exist, at the shifted places, and the first four values 293, 410, 545, 702 are the shifted indices as well; the proof would have to choose the sets M_∓ by the distance of t_m + Δ₋ and u_m + Δ₊ from the even and the odd integers, and needs the asymptotic formula with its second term. The same imprecise form is in Theorem 1.3 of Folsom, Males, Rolen and Storzer, in Theorem B of [KKSW] and in the paper of Kalita above.
 
 ---
 
@@ -142,7 +155,7 @@ So the sign of (−1)ⁿc(n) changes where √(Vn) + π/4 − κ/√n passes π/
 | a false theta function on the other side of 𝒪, as for the fifth-order functions in v38 | 395 of 401 coefficients of G(−1; q) are not zero and they grow like e^{√(Vn)}; at q = 1 the function is (2/√5)^{1/2}e^{−π²/(20ε)}(1 + …), not a power series | no quantum-modular behaviour, so no link of this kind to the Poincaré sphere or another Seifert manifold |
 | a sparse series after multiplication by 1 + q | begins 1 − q² − q⁶ + q¹¹ + q²², then fills up; modulus 24 062 by q⁴⁰⁰ | not a false theta function either |
 
-4. **For the second instance.** An own count of E(n) − O(n); the leading term of g(n), in particular the phase 3π/8 with the sine. An own reading of arXiv:2607.01210, in particular of the two remarks on its Theorem B in §3, and of Entry 9.4.1 of the lost notebook.
+4. **For the second instance.** An own count of E(n) − O(n); the leading term of g(n), in particular the phase 3π/8 with the sine. An own reading of arXiv:2607.01210, in particular of the two remarks on its Theorem B in §3, and of Entry 9.4.1 of the lost notebook. Own computations for Observations M91 and M92: the pairs of V₄ and the triples of V₁ against the shifted and the unshifted places; the constants 17√3/216, 0.511498, −0.431311.
 
 ---
 
@@ -150,11 +163,11 @@ So the sign of (−1)ⁿc(n) changes where √(Vn) + π/4 − κ/√n passes π/
 
 1. **A proof of Observation M90 (b)**: G(−1; e^{−τ}) near q = 1 (remark 2).
 2. **The number of parts modulo 4**: the coefficients of G(i; q) (interpretation: by the same reasoning they would see the fourth roots of unity of q).
-3. **A full reading** of arXiv:2604.08013 (only its abstract was read), and of Entry 9.4.1 of the lost notebook and the identity (36) of [KKSW] (an identity for v₅ could give a proof of Observation M90).
-4. **The sign changes of V₁(n) and of V₂(n)** to the second order, as in Corollary 90.
+3. **Entry 9.4.1** of the lost notebook and the identity (36) of [KKSW] (an identity for v₅ could give a proof of Observation M90).
+4. **The sign changes of V₂(n)** to the second order, as in Corollary 90; and a written bound for the terms j ≥ 2 in Observation M92, which would make its formula a corollary of v220.
 
 ---
 
 ## Scripts
 
-`psi_star/v224/mirror.py` with `run_log.txt` (11 checks, a few seconds; mpmath), `psi_star/v224/README.md`.
+`psi_star/v224/mirror.py` with `run_log.txt` (12 checks, 10 seconds; mpmath), `psi_star/v224/README.md`.

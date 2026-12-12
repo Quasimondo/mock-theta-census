@@ -13,7 +13,9 @@ Part E: the literature (Kalita, Kundu, Storzer, Wang, arXiv:2607.01210, Theorem 
         the constants of their leading terms against the exact coefficients
 Part F: Corollary 90 and Observation M91: the second term of p(n) = -V_4(n) and the positions of the sign changes, t_m + 17 sqrt(3)/216
         (against J. Kalita, arXiv:2607.20858, where the positions are floor(t_m))
-Usage: python3 mirror.py      (about 10 seconds; mpmath)
+Part G: Observation M92: the same for V_1(n) (against M. El Bachraoui, arXiv:2604.08013): the two-term formula and the positions of the triples of
+        consecutive coefficients of the same sign, t_m + 0.5115 (even family) and u_m - 0.4313 (odd family), for n < 80000
+Usage: python3 mirror.py      (about 20 seconds; mpmath)
 """
 import sys, os, time
 from mpmath import mp, mpf, mpc, exp, log, pi, sqrt, sin, cos, clsin, besseli, nstr, re
@@ -190,5 +192,50 @@ okF &= used == set(pairs) and len(mism) == 2
 report("Observation M91: V_4(n) V_4(n+1) > 0 for exactly %d values of n in [40, %d): n = floor(t_m + 17 sqrt(3)/216), m = 2, ..., %d, t_m = pi^2 (4m+1)^2/(16 V); floor(t_m) is a different number for: %s; "
        "the zero of the linear interpolant of (-1)^n V_4(n) sqrt(n) e^{-sqrt(Vn)} between the two members of a pair, minus t_m: %s, %s, %s at m = 5, 15, %d (17 sqrt(3)/216 = %s)"
        % (len(pairs), NE, m - 1, "; ".join(mism), nstr(shifts[3], 6), nstr(shifts[13], 6), nstr(shifts[-1], 6), m - 1, nstr(DEL, 8)), okF and abs(shifts[-1] - DEL) < 2e-4)
+# ------------------------------------------------------------------ Part G
+print("G. V_1(n): the second term and the triples")
+NG = 80000
+w1 = [0]*(NG + 1); P = [0]*(NG + 1); P[0] = 1; m = 0
+while m*(m + 1)//2 <= NG:
+    if m > 0: inv1p(P, 2*m, NG)
+    sh = m*(m + 1)//2
+    for i in range(sh, NG + 1): w1[i] += P[i - sh]
+    m += 1
+ap = (3*(2 + sqrt(mpf(3))))**(-mpf(1)/4); am = (3*(2 - sqrt(mpf(3))))**(-mpf(1)/4)
+pp = mpf(1)/3 + 77*sqrt(mpf(3))/216; pm = 77*sqrt(mpf(3))/216 - mpf(1)/3; rp = pp*sqrt(V)/4; rm = pm*sqrt(V)/4
+Dev = 77*sqrt(mpf(3))/216 - (sqrt(mpf(3)) - sqrt(mpf(2)))/3; Dod = 77*sqrt(mpf(3))/216 - (sqrt(mpf(3)) + sqrt(mpf(2)))/3
+okG = abs((ap*pp + am*pm)/(ap + am) - Dev) < mpf(10)**(-40) and abs((ap*pp - am*pm)/(ap - am) - Dod) < mpf(10)**(-40)
+devs = []
+for n in list(range(20000, 20400)) + list(range(79000, 79400)):
+    x = sqrt(V*n)/2; sc = exp(x)/(2*sqrt(mpf(n))); k = n//2
+    if n % 2 == 0: two = (-1)**k*((ap + am)*(cos(x) - sin(x)) + 2*(ap*rp + am*rm)*cos(x)/sqrt(mpf(n)))
+    else: two = -(-1)**k*((ap - am)*(cos(x) + sin(x)) + 2*(ap*rp - am*rm)*sin(x)/sqrt(mpf(n)))
+    devs.append(abs((w1[n]/sc - two)*n))
+okG &= max(devs) < 5
+sg = lambda v: (v > 0) - (v < 0)
+trip = [n for n in range(250, NG - 2) if sg(w1[n]) == sg(w1[n + 1]) == sg(w1[n + 2]) != 0]
+alpha = 4*pi**2/V; used = set(); out = {}
+for fam, off, D in (("even", mpf(1)/4, Dev), ("odd", mpf(3)/4, Dod)):
+    m = 1; cnt = good = paper = inM = failM = 0; ex = []
+    while True:
+        t = alpha*(m + off)**2
+        if t + 4 > NG: break
+        if t > 250:
+            if fam == "even": Npap = 2*int(mp.floor(t/2)); Nnew = 2*int(mp.floor((t + D)/2))
+            else: Npap = 2*int(mp.floor((t - 1)/2)) + 1; Nnew = 2*int(mp.floor((t + D - 1)/2)) + 1
+            act = [n for n in trip if abs(n - t) < 4]; used.update(act); cnt += 1
+            good += act == [Nnew]; paper += act == [Npap]
+            if abs(t - mp.nint(t)) >= mpf(1)/4:
+                inM += 1
+                if act != [Npap]: failM += 1; ex.append("m = %d: %s, there %d, the triple begins at %d" % (m, nstr(t, 8), Npap, act[0]))
+        m += 1
+    out[fam] = (cnt, good, paper, inM, failM, ex); okG &= good == cnt
+okG &= used == set(trip)
+sig = lambda n0: ", ".join("%d: %s" % (n, "+" if w1[n] > 0 else "-") for n in range(n0, n0 + 5))
+report("Observation M92: the two-term formula for V_1: (V_1(n)/(e^{x}/(2 sqrt n)) - the two terms) n, x = sqrt(Vn)/2, for 800 values of n near 20000 and 79000: at most %s; "
+       "V_1(n), V_1(n+1), V_1(n+2) have the same sign for exactly %d values of n in [250, %d); even family (t_m = alpha (m + 1/4)^2, alpha = 4 pi^2/V = %s): %d values of m, the triple begins at 2 floor((t_m + %s)/2) in %d cases, at 2 floor(t_m/2) (the paper) in %d; "
+       "of the %d with dist(t_m, Z) >= 1/4 the paper's index fails for %d: %s; odd family (u_m = alpha (m + 3/4)^2): %d values of m, the shifted index (shift %s) in %d cases, the paper's in %d; of the %d with dist >= 1/4 it fails for %d: %s; signs: %s; %s"
+       % (nstr(max(devs), 3), len(trip), NG, nstr(alpha, 8), out["even"][0], nstr(Dev, 8), out["even"][1], out["even"][2], out["even"][3], out["even"][4], "; ".join(out["even"][5]),
+          out["odd"][0], nstr(Dod, 8), out["odd"][1], out["odd"][2], out["odd"][3], out["odd"][4], "; ".join(out["odd"][5]), sig(28881), sig(25788)), okG and out["even"][4] >= 3 and out["odd"][4] >= 3)
 print("time %.0f s" % (time.time() - T0))
 print("all checks passed:", all(ALL))
