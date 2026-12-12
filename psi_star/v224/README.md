@@ -1,0 +1,14 @@
+# v224: the other side of the odd-even series
+
+Script for `docs/addendum-v224.md` (a numerical experiment).
+
+    python3 mirror.py        # a few seconds; mpmath (imports the engine of ../v214)
+
+Parts:
+
+- A: O(1/q) = G(-1; q) term by term; the two combinations of G(i; q), G(-i; q) at -q; g(n) as a difference of two counts (n <= 30); the two neighbours of O in the family G(s; q) are Rogers's sums.
+- B: at q = 1, G(-1; e^{-eps}) against (2/sqrt 5)^{1/2} e^{-pi^2/(20 eps)} sum alpha_j (-eps)^j.
+- C: the coefficients g(n) for n up to 6401 against (-1)^n Re[(1 - i) Z_J(n)].
+- D: G(-1; q) is not a false theta function.
+
+`run_log.txt` is the complete output (7 checks, "all checks passed: True").
