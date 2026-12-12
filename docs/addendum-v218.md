@@ -224,7 +224,7 @@ What this says about Conjecture 2: the first statement there, c(n) = C(n) + (−
 
 ## 8. Open
 
-1. **The error below e^{(√V/2)√n}** in Conjecture 2: Theorem 227 of v215 gives every fixed number of terms at q = ±i; a cut with a bound needs the lemmas of §1 to §4 for the four functions G_c of v215 (done in v219, Theorem 232, with the simpler lemmas of v212 at half the scale: c(n) = C_J(n) + C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n})). For p(n): the series P at q = ±i.
+1. **The error below e^{(√V/2)√n}** in Conjecture 2: Theorem 227 of v215 gives every fixed number of terms at q = ±i; a cut with a bound needs the lemmas of §1 to §4 for the four functions G_c of v215 (done in v219, Theorem 232, with the simpler lemmas of v212 at half the scale: c(n) = C_J(n) + C⁽⁴⁾_{J₄}(n) + O(e^{0.4999√n})). For p(n): the series P at q = ±i (v220: a bound for P there suffices, and the series gives it term by term; Theorem 233).
 2. **Other cuts.** The numbers do not depend on J between 20 and 60 at n = 6400; the proof uses J = ⌊√n/2⌋.
 3. **The first conjecture of the note with every c > √V/2**: the same lemmas for 𝒪 itself need, at q = 1, the expansion of g₁ for 1 < |σ| ≤ 8 (v217, §5) and the two cuts in every direction there.
 4. **The rate.** R = 0.385 is the radius of the disc of Lemma P248; the numerical rate is V = 1.015 (v214).

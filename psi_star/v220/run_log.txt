@@ -1,0 +1,13 @@
+A. Lemma P274 (numerical)
+ok   (a): |-sum_{k<M} log|1 + q^(2k+1)| - Re[(Li_2(eps) - Li_2(eps e^{-2 nu M tau}))/(2 nu^2 tau)]| / log(2/t), largest value 0.235 over zeta = e^{0 pi i/1} (nu = 1, eps = -1); zeta = e^{1 pi i/1} (nu = 1, eps = +1); zeta = e^{1 pi i/2} (nu = 2, eps = -1); zeta = e^{1 pi i/3} (nu = 3, eps = +1); zeta = e^{2 pi i/3} (nu = 3, eps = -1); zeta = e^{1 pi i/4} (nu = 4, eps = -1); zeta = e^{1 pi i/5} (nu = 5, eps = +1); zeta = e^{2 pi i/5} (nu = 5, eps = -1); t = 0.004, 0.001; sigma = 0, 3, -12, 30; M t = 0.05, 0.3, 1, 3   [5 s]
+ok   (b): the same for -sum_{k<=M} log|1 + q^(2k)|, q = e^{-tau}: largest value 0.173
+B. Lemma P275 (certified)
+ok   E^+ <= 0.03 for 0 <= sigma <= 30 and E^- <= 0.058 for 10 <= sigma <= 30: 1500 x 374 cells (sigma step 0.02, Y from 0.01 to 2.620 in steps of 1.5 per cent); largest cell bound for E^+: 0.01910 (cell at sigma = 15.84, Y = 0.2646, value 0.01325); for E^-: 0.05343 (sigma = 10.00, Y = 0.1083, value 0.05044); for Y <= 0.01 both are at most 0.0281; for Y >= 2.620 at most -0.036   [15 s]
+ok   (c): the maximum of E^-(Y; 0) is at Y = 2 log(golden ratio) = 0.962424, with the value 0.493480220054468 = pi^2/20 = 0.493480220054468
+C. the sizes (numerical)
+ok   t log|P(zeta e^{-tau})| at t = 0.002 for some sigma   near -1 (bound 0.0580): 10: 0.0534, 12: 0.0449, 15: 0.0364, 20: 0.0277, 30: 0.0189; near 1 (bound 0.0300): 0: -0.0032, 10: -0.0032, 30: 0.0001; near i (bound 0.0075): 0: -0.0000, 3: 0.0000, 8: 0.0001; near e^{pi i/3} (bound 0.0549): 0: 0.0048, 1: 0.0212, 3.5: 0.0090; near e^{2 pi i/3} (bound 0.0034): 0: -0.0032, 1: -0.0032; near e^{pi i/4} (bound 0.0019): 0: -0.0018, 2: -0.0022; near e^{pi i/5} (bound 0.0198): 0: 0.0038, 1: 0.0140; t log|v_1(e^{-tau})|: 0: 0.0014, 5: 0.0014, 10: 0.0014, 30: 0.0020
+ok   scan at t = 0.004, 0 <= theta <= pi - 10t in steps of 0.0005: largest t log|P| = 0.0550 at theta = pi - 10.02 t (needed: below 4V/65 = 0.06246)   [19 s]
+D. thresholds and exponents
+ok   the bounds for P outside the sector of the width 10 at q = -1 (exponents in units 1/t): crude, k = 1, sigma = 30: 0.0548; crude, k >= 6: 0.0457; crude, k = 2, sigma = 30: 0.0137; sharp, k = 1 at q = 1 and k even: 0.0300; sharp, q = -1, 10 <= sigma <= 30: 0.0580; sharp, k = 3 or 5 (pi^2/180): 0.0548; largest 0.0580 < 4V/65 = 0.06246; exponents of Theorem 233: V/16 + 0.058 = 0.12143, V/16 + 0.03 = 0.09343, x* = V/16 + 4V/65 = 0.125892, V/8 = 0.12687
+time 19 s
+all checks passed: True

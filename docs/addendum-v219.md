@@ -25,7 +25,7 @@ Its first term is F₄(n) + O(n^{−1/2}e^{−w}) (v218, the end of the proof of
 3. **Corollary 84 (the two statements of Conjecture 2 are equivalent; proved, given Theorem 232 and Ramanujan's identity; §4).** For every c′ ≥ 0.4999: (−1)ⁿV₁(n) = C⁽⁴⁾_{J₄(n)}(n) + O(e^{c′√n}) if and only if −2p(n) = C_{J(n)}(n) + O(e^{c′√n}).
 4. **Lemma P272 (the product in the base −Q as a Laplace integral; proved; §1)** and **Lemma P273 (the Laplace form and the bound with factorials for G_{±z}; proved, given the lemmas of v211, v212, v218; §2)**: |d^±_j| ≤ K·j!·0.096^{−j}, and the remainder of the expansion at q = ±i after J terms is at most C·t^{−C}|e^{iV/(8τ)}|(e^{−0.0392ϰ} + J·max Γ(j + ½)(0.096ϰ)^{−j}). No new certified computation: Φ⁽⁴⁾(u) = ¼Φ_i(2u), so the geometry of v212 and v218 is used at half the scale.
 5. **Numerics (§5).** The coefficients d^±_j to j = 12 (quotients |d_j/d_{j−1}|/j rising to 3.62, towards 4/V = 3.94). At n = 6400 (J = 40, J₄ = 10): c − C_J − C⁽⁴⁾_{J₄} = 0.00598·e^{√(Vn)/3}, and −2p − C_J is the same number to three digits; (−1)ⁿV₁ − C⁽⁴⁾_{J₄} = −8·10⁻⁶·e^{√(Vn)/3}. So numerically both statements of Corollary 84 hold far below the proved error, with what looks like the terms of the sixth roots in p(n).
-6. **What is not proved.** The statements of Corollary 84 themselves (each needs the series P, or v₁, at q = ±i with a cut); an error below e^{0.4999√n}, down to the terms of the sixth roots.
+6. **What is not proved.** The statements of Corollary 84 themselves (proved in v220, Theorem 233 and Corollary 85: P needs only a bound at q = ±i, which its series gives term by term); an error below e^{0.4999√n}, down to the terms of the sixth roots.
 
 ---
 
@@ -127,7 +127,7 @@ So the term of the fourth roots in c(n), found in v218 from 𝒪 and θ₄, is t
 
 *Proof.* (−1)ⁿV₁(n) − C⁽⁴⁾_{J₄}(n) = c(n) − C_J(n) − C⁽⁴⁾_{J₄}(n) + (2p(n) + C_J(n)), and the first three terms are O(e^{0.4999√n}). ∎
 
-The first statement is about v₁ alone (the series of FMRS at the roots of the order 4, cut), the second about P alone. Conjecture 2 of the note asked for c(n) = C(n) + (−1)ⁿV₁(n) + O(e^{c′√n}) with c′ < √V/2 and for −2p(n) = C(n) + O(e^{c′√n}); with the series cut, the first of these is the second statement above.
+The first statement is about v₁ alone (the series of FMRS at the roots of the order 4, cut), the second about P alone. Conjecture 2 of the note asked for c(n) = C(n) + (−1)ⁿV₁(n) + O(e^{c′√n}) with c′ < √V/2 and for −2p(n) = C(n) + O(e^{c′√n}); with the series cut, the first of these is the second statement above. Both are proved in v220.
 
 ---
 
@@ -161,7 +161,7 @@ The first statement is about v₁ alone (the series of FMRS at the roots of the 
 
 ## 6. Open
 
-1. **Either statement of Corollary 84.** For V₁: the method of Folsom, Males, Rolen and Storzer gives the series at the roots of the order 4 to every fixed order; a cut with a bound would give the first statement, and with it the second. For P directly: the series P at q = ±i.
+1. **Either statement of Corollary 84** (done in v220: −2p(n) = C_J(n) + O(e^{0.4999√n}), by a bound for P on the circle away from q = −1 and for v₁ near q = 1; no expansion of P or v₁ is needed).
 2. **The error down to the sixth roots** (remark 3).
 3. **The term of the sixth roots in p(n)**, which the numbers show: its leading term from Theorem 229 of v216 and θ₄ at the sixth roots; not evaluated.
 
