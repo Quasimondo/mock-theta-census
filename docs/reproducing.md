@@ -230,6 +230,7 @@ cd ../v217 && python3 circle.py                               # the whole circle
 cd ../v218 && python3 cut.py                                  # the cut series at q = -1 in every direction, c(n) down to the fourth roots (26 s; python-flint, numpy, mpmath)
 cd ../v219 && python3 fourth_cut.py                           # the series of the fourth roots cut; c(n), V_1(n), p(n) against the two cut series (36 s; mpmath, numpy, python-flint)
 cd ../v220 && python3 pbound.py                               # P and v_1 on the circle by their partial products; the inequalities of Lemma P275 (19 s; python-flint, numpy, mpmath)
+cd ../v221 && python3 sixth.py                                # the sixth roots in p(n): the inequalities of Lemma P278, S_6 and the series C6 against p(n), the circle by quadrature (90 s; python-flint, numpy, mpmath)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

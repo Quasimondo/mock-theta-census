@@ -162,8 +162,8 @@ The first statement is about v₁ alone (the series of FMRS at the roots of the 
 ## 6. Open
 
 1. **Either statement of Corollary 84** (done in v220: −2p(n) = C_J(n) + O(e^{0.4999√n}), by a bound for P on the circle away from q = −1 and for v₁ near q = 1; no expansion of P or v₁ is needed).
-2. **The error down to the sixth roots** (remark 3).
-3. **The term of the sixth roots in p(n)**, which the numbers show: its leading term from Theorem 229 of v216 and θ₄ at the sixth roots; not evaluated.
+2. **The error down to the sixth roots** (remark 3; v221 reduces it to the arc at q = −1, Corollary 88 there).
+3. **The term of the sixth roots in p(n)**, which the numbers show: its leading term from Theorem 229 of v216 and θ₄ at the sixth roots (evaluated in v221: S₆(n) = 3^{−7/12}n^{−1/2}e^{√(Vn)/3}cos(√(Vn)/3 + πn/3 + π/4), and the whole series tested against p(n)).
 
 ---
 

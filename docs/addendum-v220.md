@@ -27,7 +27,7 @@ S(t, β) is the majorant of Lemma P186 of v189. Two functions of Y ≥ 0 and σ:
 4. **Lemma P274 (the partial products near a root of unity; proved; §1)**: −Σ_{k<M} log|1 + q^{2k+1}| = Re[(Li₂(ε) − Li₂(εe^{−2νMτ}))/(2ν²τ)] + O(log(1/t)) for q = ζe^{−τ}, uniformly in M. **Lemma P275 (two inequalities; proved (computer-assisted); §2)**: E⁺ ≤ 0.03 for |σ| ≤ 30, E⁻ ≤ 0.058 for 10 ≤ |σ| ≤ 30, and E⁻ ≤ π²/20 always. **Lemma P276 (P and v₁ on the circle; §2)**: |v₁(e^{−τ})| ≤ C·t^{−C}e^{0.03/t} for |σ| ≤ 30, and |P(q)| ≤ exp(0.058/t + …) outside the sector of the width 10 at q = −1.
 5. **Corollary 86 (v₁ and θ₄·𝒪 near q = ±i; proved, given Lemma P276 and (L1); §4).** For q = ±i·e^{−τ}, |σ| ≤ 30: |v₁(−q) − θ₄(q)𝒪(q)| ≤ C·t^{−C}e^{0.0075/t}, while both functions have the size e^{Vσ/(8t(1+σ²))}. So the expansion of v₁ at ±i (Theorem 1.2 of Folsom, Males, Rolen and Storzer) is that of θ₄·𝒪 (v215, v219), to every order and with the bounds of Lemma P273 of v219.
 6. **Numerics (§5).** At t = 0.002: t·log|P| is 0.0534 at the edge of the sector at −1 (bound 0.058), 0.0000 near ±i, at most 0.021 near the sixth roots; t·log|v₁| ≤ 0.002 near q = 1. For the coefficients see v219, part D: at n = 6400, −2p − C_J = 0.006·e^{√(Vn)/3}.
-7. **What is not proved.** The true size of the error (numerically e^{√(Vn)/3} for p(n), the sixth roots); Conjecture 3 of the note; and everything here rests on v218, which is not yet checked.
+7. **What is not proved.** The true size of the error (numerically e^{√(Vn)/3} for p(n), the sixth roots; v221 gives the term S₆(n) and proves it up to the arc at q = −1, Theorem 234 there); Conjecture 3 of the note; and everything here rests on v218, which is not yet checked.
 
 ---
 
@@ -138,7 +138,7 @@ So at q = ±i the expansion of v₁(−q) in powers of τ is that of θ₄·𝒪
 
 1. **Why this was overlooked.** v192, v218 and v219 name "the series P at q = ±i" as the missing input, as if an expansion of P there were needed. It is not: P has no small denominators at ±i, and a bound is all the circle method needs. In the conversation before this addendum I had said that v₁ at q = i has the same product as 𝒪 at q = −1; that was wrong (the base is q² = −Q, and Σ x^m/(−b; b)_m is not a product), and the route through v₁ was abandoned for the one through P.
 
-2. **What limits the error.** As in v219: the arc 8 ≤ σ ≤ 10 at q = −1 and the cut there (x\*). The bound for P outside is 0.058 against 4V/65 = 0.0625. Numerically the error of Theorem 233 is of the size e^{√(Vn)/3}, the sixth roots; to prove that, one needs a better arc at q = −1 and, at the sixth roots, the expansions of v216 in the place of the bound π²/180.
+2. **What limits the error.** As in v219: the arc 8 ≤ σ ≤ 10 at q = −1 and the cut there (x\*). The bound for P outside is 0.058 against 4V/65 = 0.0625. Numerically the error of Theorem 233 is of the size e^{√(Vn)/3}, the sixth roots; to prove that, one needs a better arc at q = −1 and, at the sixth roots, the expansions of v216 in the place of the bound π²/180 (the second is done in v221 on the circle of the radius √V/(6√n); the first is open, Corollary 88 and Observation M88 there).
 
 3. **What did not work.**
 
@@ -155,7 +155,7 @@ So at q = ±i the expansion of v₁(−q) in powers of τ is that of θ₄·𝒪
 ## 6. Open
 
 1. **A check of v218.** Theorem 233 and Corollary 85 depend on Theorem 231 of v218 (the cut at q = −1), which is new and unchecked.
-2. **The true error**: the terms of the sixth roots in p(n) and of the eighth roots in V₁(n).
+2. **The true error**: the terms of the sixth roots in p(n) (v221: the series C⁽⁶⁾ and its leading term S₆(n), proved up to the arc at q = −1) and of the eighth roots in V₁(n).
 3. **Conjecture 3 of the note, and Conjecture 1 with every c > √V/2.**
 
 ---
