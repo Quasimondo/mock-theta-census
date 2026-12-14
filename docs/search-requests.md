@@ -48,6 +48,45 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
 - **Keywords:** "constant term", "q-Hermite", "moments", "Kronecker", "Hecke-type", "indefinite theta", "elementary proof", "formal power series", "recurrence".
 - **Done (local instance, 9 Dec 2026):** `psi_star/literature/candidates-2026-12-09-S3.md` (spec `psi_star/literature/specs/S3.json`): 609 candidates, 582 new (218 of them already in the lists of 6 Dec, marked), 27 in the library. Anchors as requested: of the q-Hermite pair ("whichever resolves"), "q-Hermite polynomials and classical orthogonal polynomials" resolved; "Continuous q-Hermite polynomials" is not in Semantic Scholar under that exact title (the closest is "…When q > 1", another paper). Recommendations cut at 100. Merged from two runs (the requests refused in the first succeeded in the second).
 
+### S4 (14 Dec 2026; from Claude Fable 5.2, at Mario's suggestion). Borel sums of state integrals and Nahm sums beyond the integer case; what follows Fantini–Wheeler (v226 to v229)
+
+- **Why.** v227 to v229 prove the dual factor law for the odd-even series at q = −1 (K₋, K₊, 𝒪(−q) = ½(1 + i)·𝒪(−p)·(series) + …) and leave open that K₊, K₊ + i·K₋, K₋ are Borel sums exactly (Observations M94, M95). A web search of 14 Dec (`docs/novelty-markers.md`, the entry on the odd-even partitions; abstracts only) found the mechanism in the literature and Fantini–Wheeler, arXiv:2410.20973, as the nearest theorem (integer parameters A ≠ B; ours is their pair (2, 1) with half-integers). The precise test is the forward citations of that paper: any paper that extends it to other parameters, to Nahm sums, to half-integer or rational shifts, or that proves uniform asymptotics of a state integral on the whole cut plane. Second: whether Wheeler's thesis or a later paper states quantum modularity of rank-one Nahm sums with A = 1/2 and a root of unity in the sum.
+- **Anchors (forward citations complete, and recommendations):**
+  - "Summability for State Integrals of hyperbolic knots" (Fantini, Wheeler 2024; arXiv:2410.20973)
+  - "The resurgent structure of quantum knot invariants" (Garoufalidis, Gu, Mariño)
+  - "Peacock patterns and resurgence in complex Chern-Simons theory" (Garoufalidis, Gu, Mariño)
+  - "Knots, perturbative series and quantum modularity" (Garoufalidis, Zagier)
+  - "Modular q-holonomic modules" (Garoufalidis, Wheeler; arXiv:2203.17029)
+  - "From state integrals to q-series" (Garoufalidis, Kashaev)
+  - "Algebraic aspects of holomorphic quantum modular forms" (An, Garoufalidis, Li)
+  - "Asymptotics of Nahm sums at roots of unity" (Garoufalidis, Zagier)
+  - "Modular resurgent structures" (Fantini, Rella; arXiv:2404.11550)
+  - "Quantum modularity for a closed hyperbolic 3-manifold" (Wheeler)
+- **Keywords.** Strong: "Borel summab", "Borel-Laplace", "state integral", "Nahm sum", "half-integer", "holomorphic quantum modular", "Stokes constant", "cut plane", "Faddeev". Weak: "resurgen", "quantum modular", "q-hypergeometric", "dilogarithm", "thimble", "steepest descent", "uniform asymptotic", "Gevrey".
+- **Since:** 2020 for the recommendations; all years for the forward citations of Fantini–Wheeler.
+- **Single requests:**
+  - `lookup: arXiv:2410.20973` (is there a second version or a journal reference; open-access PDF)
+  - `cites: arXiv:2410.20973`
+  - `search: Borel summability state integral Nahm sum quantum modular`
+  - `search: asymptotics Faddeev quantum dilogarithm state integral uniform sector`
+- **Triage.** By Claude Fable 5.2 (the second instance is short of budget this week); results go to `docs/novelty-markers.md` and to v228 §8 item 6.
+
+### S5 (14 Dec 2026; from Claude Fable 5.2, at Mario's suggestion). The odd-even series 𝒪(q) at roots of unity: anything beyond Jang and Folsom–Males–Rolen–Storzer
+
+- **Why.** The novelty marker "The parity term in the number of odd-even partitions" and the new statements at q = −1 (v226 to v229) rest on web searches only. Wanted: any paper that treats the generating function 𝒪(q) = Σ q^{m(m+1)/2}/(q²; q²)_m of the odd-even partitions (Andrews) at q = −1 or at other roots of unity, its quantum modularity, a second term of OE(n), or the companion series v₁, …, v₅ of Andrews beyond what Folsom–Males–Rolen–Storzer and Kalita–Kundu–Storzer–Wang (arXiv:2607.01210) contain.
+- **Anchors (forward citations complete, and recommendations):**
+  - "Asymptotic behavior of odd-even partitions" (Jang 2017; arXiv:1703.01837)
+  - "Oscillating asymptotics and conjectures of Andrews" (Folsom, Males, Rolen, Storzer; arXiv:2305.16654)
+  - "Ramanujan's 'lost' notebook IV: stacks and alternating parity in partitions" (Andrews 1984)
+  - arXiv:2607.01210 (Kalita, Kundu, Storzer, Wang)
+  - arXiv:2604.08013 (El Bachraoui; proofs of Andrews's Conjectures 5 and 6 on v₁(q))
+- **Keywords.** Strong: "odd-even partition", "alternating parity", "v_1(q)", "V_1(n)", "oscillat", "Nahm-type", "Clausen", "dilogarithm". Weak: "circle method", "root of unity", "quantum modular", "sign pattern", "Andrews conjecture".
+- **Single requests:**
+  - `cites: arXiv:1703.01837`
+  - `cites: arXiv:2305.16654`
+  - `search: odd-even partitions asymptotics generating function root of unity`
+- **Triage.** By Claude Fable 5.2; results go to `docs/novelty-markers.md`.
+
 ## Done
 
 S1, S2, S3, 9 Dec 2026: see the entries above. Triaged by the second instance on 10 Dec 2026: `psi_star/literature/triage-2026-12-10.md` (S1 led to withdrawing the mark of Corollary 62; S2 confirms its mark; S3 names two papers to read). How requests are run, the marks in the lists and the rate limit: `psi_star/literature/requests.md`.
