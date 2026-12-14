@@ -192,7 +192,7 @@ The expansions themselves: truncated at w¹², they agree with the directly summ
 
 1. Is the tetrahedron term in OE(n), or in the coefficients of P, known? For the coefficients of P: yes, since July 2026 (the leading term, [KKSW], found on 12 Dec 2026, see the entry above). For OE(n) we have not found it. It does not follow from [FMRS] as far as we can see. Can the method of [FMRS] be run for 𝒪 at q = ±1 to prove Conjectures 1 and 2?
 2. Is there a combinatorial reason for an oscillation in √n between the counts for even and odd n?
-3. With the terms of all roots of unity and the dual terms, the sum is within about 1 of OE(n) for n ≤ 6000 (§4), but not exact by rounding. Is there an exact formula of Rademacher type? The dual terms show that it cannot consist of the primary terms alone, and their series diverge, so it would need a prescription for summing them. Why is the dual series at a root of even order the function 𝒪 itself, at ζ̄·p_N?
+3. With the terms of all roots of unity and the dual terms, the sum is within about 1 of OE(n) for n ≤ 6000 (§4), but not exact by rounding. Is there an exact formula of Rademacher type? The dual terms show that it cannot consist of the primary terms alone, and their series diverge, so it would need a prescription for summing them. Why is the dual series at a root of even order the function 𝒪 itself, at ζ̄·p_N? (A first numerical step at q = −1, addendum v226: the two functions G(±i; q) that make up 𝒪(−q) carry the even and the odd terms of 𝒪(−p) separately.)
 4. For N odd the numbers (√5/2)·|c₀(ζ)|² over the roots of order N have integer sum and product for N ≤ 15 (2; 5, 5; 11, 13; 15, 19; …). Is there a closed formula for c₀(ζ), as for the cyclic quantum dilogarithm in [GZ]?
 
 ## 7. How to check
