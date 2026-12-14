@@ -15,3 +15,4 @@ Parts:
 - F: Corollary 90 (the two-term formula for V_4 = -p) and Observation M91 (the 33 exceptional pairs of V_4 below 12000 are at floor(t_m + 17 sqrt(3)/216)).
 
 `run_log.txt` is the complete output (12 checks, "all checks passed: True").
+- `check_v224.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v224.txt`.

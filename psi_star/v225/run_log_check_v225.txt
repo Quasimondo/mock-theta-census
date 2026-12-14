@@ -1,0 +1,43 @@
+Part A. Lemma P285
+OK   P285 (a): min |f| on the sides of G'' (bottom, right, top, left) = 0.5017, 0.6496, 0.6984, 0.4833; certified 0.4827 > 0.482; winding number [2.0000000 +/- 3e-12]; 46900 points
+OK   P285 (b): f(x_flat) = 0.335878 + 0.341419i, |f| = 0.47894 <= 0.4790; f(p) = 0.47 e^(i pi/3) to 1e-9; arg p-hat = 9.63 deg
+OK   P285 (c): on Gamma_R, r <= 16: |f| >= 0.46937, arg f in [59.923, 65.684] deg (local Lipschitz margins); |delta| <= 0.0789 for r >= 16
+    f at 688746 nodes in 0 s (double precision; the series for Li2 agrees with mpmath to 2e-16 at five points)
+OK   P285 (d) (K): 688746 nodes, 383279 candidates, 41535764 pairs with sigma; smallest D = 0.0408, smallest D minus the allowances = 0.0335 at sigma = 0.350, u-hat = 0.455+0.152j; no pairs beyond sigma = 1.966
+OK   P285 (e): the margins (e1)..(e7) with my allowances: 0.0321, 0.0655, 0.0630, 0.0951, 0.0075, 0.2120, 0.3090 (text 0.0321, 0.0655, 0.063, 0.0951, 0.0075, 0.212, 0.309); each above its constant
+OK   P285 (f), facts: max gamma = 0.397152 at 2.517, max m need = 0.395264 at the root 2.4937 of s(1+s^2) = 18; the bounds 0.4525, 0.4590, 0.1763, 0.0102; 0.9255 and 50.98 deg  0 false
+Part B. the exponents of Theorem 236
+    sigma<=0: 0.05469
+    sigma>=20: 0.05350
+    theta: 0.03471
+    sigma<=0.35 kappa0: 0.04648
+    sigma<=0.35 J2: -0.09837
+    Laplace: 0.05569
+    cut J2: 0.04143
+    cut J1: 0.04047
+    turn: 0.04143
+    upper rays: 0.02534
+    between: 0.04964
+OK   Thm 236: all exponents of the proof at or below the values of the text (mine are up to 1e-4 smaller; largest V/18 - delta0 = 0.055686, e^{0.98759 x}); the margins of the cuts 0.0150, 0.0159, 0.0150; the constants 1.16, 0.557, 0.767, 0.7742, 0.0166, 0.169  false at []
+Part C. Lemma P286, Lemma P287 (c), Theorem 236, Corollary 91
+    sigma = 0.35, gamma = 0.1385, |tau| = 0.05: |difference| = 0.173 e^(-gamma/|tau|)
+    sigma = 1, gamma = 0.3200, |tau| = 0.05: |difference| = 0.127 e^(-gamma/|tau|)
+    sigma = 2.5, gamma = 0.3971, |tau| = 0.05: |difference| = 0.127 e^(-gamma/|tau|)
+    sigma = 5.5, gamma = 0.3456, |tau| = 0.05: |difference| = 0.138 e^(-gamma/|tau|)
+    sigma = 10, gamma = 0.2287, |tau| = 0.05: |difference| = 0.158 e^(-gamma/|tau|)
+OK   P286: g_i = Laplace integral along the ray of direction phi up to gamma(sigma) (Borel sum from 61 beta_j) up to O(e^{-gamma/|tau|}), sigma = 0.35, 1, 2.5, 5.5, 10
+OK   P287 (c): |B_j(A1, n)| <= min_r [r^(j+1/2) e^((V/(2r))^2 + (nr)^2)^(1/2) + Gamma(j+1/2) n^(-j-1/2)] for n = 400, 1600, j = 2, 10, 25
+    n = 400, J = 10, J' = 15: (-2p - C_J - S6) n e^(-x) = -0.02085, (C_J' - C_J) e^(-x) = -2.1e-7
+    n = 401, J = 10, J' = 15: (-2p - C_J - S6) n e^(-x) = -0.8125, (C_J' - C_J) e^(-x) = 2.4e-7
+    n = 1600, J = 20, J' = 30: (-2p - C_J - S6) n e^(-x) = -0.2306, (C_J' - C_J) e^(-x) = -1.1e-10
+    n = 1602, J = 20, J' = 30: (-2p - C_J - S6) n e^(-x) = 0.2531, (C_J' - C_J) e^(-x) = -1.1e-10
+    n = 3600, J = 30, J' = 46: (-2p - C_J - S6) n e^(-x) = 0.04916, (C_J' - C_J) e^(-x) = -1.4e-14
+    n = 3601, J = 30, J' = 46: (-2p - C_J - S6) n e^(-x) = 0.1416, (C_J' - C_J) e^(-x) = 1.4e-14
+    n = 6400, J = 40, J' = 61: (-2p - C_J - S6) n e^(-x) = -0.1314, (C_J' - C_J) e^(-x) = -3.4e-19
+    n = 6402, J = 40, J' = 61: (-2p - C_J - S6) n e^(-x) = -0.02066, (C_J' - C_J) e^(-x) = -3.1e-19
+OK   Cor 91 (b) and Theorem 236 with other cuts: the table of section 6 at eight n
+OK   Cor 91 (c): 3^(-7/12) = 0.52684
+OK   Sec. 4 Remark: the two forms of the cut series (J = 61, n = 6400) differ by 7.01e-38 (e^(-0.17 sqrt n) = 1.24e-6); 0.4204
+
+12/12 checks passed; 77 s
+ALL OK

@@ -388,7 +388,14 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      215: 'Odd-even partitions',                                   # expansion at the fourth roots of unity q = +-i
                      216: 'Odd-even partitions',                                   # expansions at roots of orders 3 and 6
                      217: 'Odd-even partitions',                                   # majorant on the whole circle
-                     218: 'Odd-even partitions'}                                   # c(n) down to the fourth roots of unity
+                     218: 'Odd-even partitions',                                   # c(n) down to the fourth roots of unity
+                     219: 'Odd-even partitions',                                   # the series of the fourth roots cut; FMRS
+                     220: 'Odd-even partitions',                                   # Conjecture 2 with the series cut
+                     221: 'Odd-even partitions',                                   # the sixth roots in p(n)
+                     222: 'Odd-even partitions',                                   # the radius 0.48 at q = -1
+                     223: 'Odd-even partitions',                                   # the small side 0.0265; two cuts
+                     224: 'Odd-even partitions',                                   # the other side G(-1; q); the second term of p(n)
+                     225: 'Odd-even partitions'}                                   # the arc at q = -1 at the level of the sixth roots
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

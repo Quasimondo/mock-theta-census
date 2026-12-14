@@ -1,0 +1,29 @@
+Part A. Lemma P284
+OK   P284 (b): g(n) = E(n) - O(n) by a direct count for n <= 30; the first 25 values as printed
+OK   P284 (a): the term-by-term identity at q = 0.37 for m <= 11
+OK   P284 (c): G(-1; -q) = (1-i)/2 G(i) + (1+i)/2 G(-i), O(-q) = (1+i)/2 G(i) + (1-i)/2 G(-i), exact to q^400
+OK   M90 (c): 395 of g(0..400) are not zero, max |g| = 1424802; (1+q)G(-1;q) begins 1, 0, -1, 0, 0, 0, -1, 0, 0, 0, 0, 1; largest |coefficient| up to q^400 = 24062
+OK   The family: G(q^{-1/2}; q) and G(q^{1/2}; q) are the two Rogers-Ramanujan type products at q = 0.3
+Part B. Observation M90
+OK   M90 (a): R(eps) at eps = 1/8 .. 1/64 and the quotients for J = 1, 2, 4, 8 as in the table
+    n = 100: (-1)^n g/(lead) = 0.98254, (g - (-1)^n W~_J) e^(-sqrt(Vn)/2) = 0.0041
+    n = 400: (-1)^n g/(lead) = 0.986196, (g - (-1)^n W~_J) e^(-sqrt(Vn)/2) = -0.0036
+    n = 401: (-1)^n g/(lead) = 0.985775, (g - (-1)^n W~_J) e^(-sqrt(Vn)/2) = 0.0045
+    n = 1600: (-1)^n g/(lead) = 1.00115, (g - (-1)^n W~_J) e^(-sqrt(Vn)/2) = 0.00054
+    n = 1601: (-1)^n g/(lead) = 1.00104, (g - (-1)^n W~_J) e^(-sqrt(Vn)/2) = -0.0013
+    n = 6400: (-1)^n g/(lead) = 1.01462, (g - (-1)^n W~_J) e^(-sqrt(Vn)/2) = -0.00045
+    n = 6401: (-1)^n g/(lead) = 1.01358, (g - (-1)^n W~_J) e^(-sqrt(Vn)/2) = 0.00018
+OK   M90 (b): g(n) = (-1)^n W~_J(n) + O(e^(sqrt(Vn)/2)) and the leading term with the sine and 3 pi/8, at seven n as in the table
+Part C. KKSW identity (10), Corollary 90, Observation M91
+OK   KKSW (10): T = v1(-q) + 2P, exact to q^3700 (P from (L1))
+OK   KKSW Theorem B, alpha_4 = 1/(2 3^{1/4}): V4/(leading term) at n = 400, 900, 1600, 2500, 3600: 0.99735, 1.0013, 1.0021, 1.0031, 1.0405 (text 0.9973, 1.0013, 1.0021, 1.0031, 1.0405)
+OK   Sec. 3 remark (i): (V4/L - cos)sqrt(n) at n = 3238, 3239, 3603, 3604: 0.0692, 0.0686, -0.069, -0.0684
+OK   Cor 90: kappa = 17 sqrt(3V)/432 = 0.0686667, 2 kappa/sqrt V = 17 sqrt3/216 = 0.136319, beta_1 = -17 sqrt3 i/216
+OK   M91: 33 pairs with V4(n)V4(n+1) > 0 for 40 <= n < 12000; they are floor(t_m + 17 sqrt3/216), m = 2..34: True; the unshifted floor differs at m = [27, 32]; two-term formula: max |...| n = 0.00207 (text 0.0021)
+Part D. Observation M92
+    V1(n) to n = 80000 in 4 s
+OK   M92: 86 triples of the same sign for 250 <= n < 80000; equal to the shifted indices (43 even, 43 odd): True; Delta- = 0.511498, Delta+ = -0.431311; alpha = 4 pi^2/V = 38.897
+OK   M92: the indices of El Bachraoui (2 floor(t_m/2), 2 floor((u_m - 1)/2) + 1) with dist >= 1/4 that are not triples: even m = [27, 31, 32, 39, 43], odd m = [25, 26, 27, 40] (text: 27, 31, 32, 39, 43 and 25, 26, 27, 40); V1(28882..28886) signs ++---
+
+14/14 checks passed; 5 s
+ALL OK
