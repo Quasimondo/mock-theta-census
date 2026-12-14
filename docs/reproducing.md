@@ -238,6 +238,7 @@ cd ../v225 && python3 arc.py                                  # the arc at q = -
 cd ../v226 && python3 stokes.py && python3 borel.py && python3 integrals.py   # the dual factor at q = -1: Observations M93, M94 (7 min)
 cd ../v227 && python3 recessive.py                            # the recessive combination K_- at q = -1: the line of descent (ball arithmetic), the integral, the leading term (10 s)
 cd ../v228 && python3 dominant.py && python3 lateral.py       # the dual factor law at q = -1: the fixed line of descent, K_+ with the beta_j on horocycles, the lateral Borel sums (3.5 min)
+cd ../v229 && python3 factorial.py                            # the Laplace form of K_+ + i K_- along a fixed ray and the remainders with factorials (2 min)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)
