@@ -1,0 +1,14 @@
+ok     A1 |f~| on the boundary of G~  min over 103004 points 2.01045; minus 7.2*delta/2: 2.00973 > 2.0
+ok     A2 winding number of f~  [2.000000000 +/- 1.5e-21]; largest step of f~ between grid points 0.00065
+ok     A3 the saddle  u-hat* = pi - i log(phi), z = -phi; |f~| <= 8.9e-27, |f~'| <= 6.5e-27; f~'' = 1 - 1/(2 phi) = 0.6909830056
+ok     A4 the distance of G~ from 2 pi Z  pi - 2.45 = 0.69159; pi times it = 2.17270 > 2.0
+ok     A5 the Lipschitz constant  |uh - pi| <= 4.0302, |1 - z| >= 0.6378, |log| <= 2.2639; |f~'| <= 7.1773 < 7.2
+ok     B1 the recipe at y = e^{2 pi i/3}  beta_1 = (7.17464813734e-42 - 0.136318813559j) (exact -(17 sqrt3/216) i), |beta_2| = 0.13892104
+ok     B2 the recipe at y = phi against the exact alpha_j  j <= 9: 2.04e-31; alpha_1 = -0.0559016994375 = -sqrt5/40, alpha_2 = 0.0215625 = 69/3200
+ok     B3 the conjugate saddle y = -1/phi: T^sigma(tau) = e^{-tau/4} T(-tau)  j <= 9: 2.06e-31
+       T_j       : 1.0 -0.180902 0.0363627 -0.0131763 0.00898916 -0.00869676 0.0107893 -0.0161821 0.0284443 -0.0572763
+       T^sigma_j : 1.0 -0.0690983 0.0223873 0.00713464 0.00652308 0.00678784 0.00886648 0.013735 0.0247146 0.0506442
+ok     C1 |alpha_j| 1.95^j / j! for j <= 80  largest 1.0 at j = 0; at j = 80: 1.24e-27; (|alpha_j|/j!)^(1/j) at j = 20, 40, 60, 80: 0.20582, 0.22444, 0.23211, 0.23639 (5/(2 pi^2) = 0.2533)
+       for comparison, with the radius 0.26 of v210: |alpha_80| 0.26^80/80! = 1.22e-97
+time 23 s
+all checks passed: True
