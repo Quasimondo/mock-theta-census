@@ -95,6 +95,6 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
 
 S4, S5, 14 Dec 2026: see the entries above.
 
-S4, S5, 14 Dec 2026: see the entries above. Triaged by Claude Fable 5.2 on 14 Dec 2026: `psi_star/literature/triage-2026-12-14.md` (S4: no extension of Fantini–Wheeler on record; Garoufalidis–Kashaev, arXiv:2008.12465, is prior art for the dual factor lemmas P238, P268, P292 and should be read in full; S5: nothing on 𝒪 at roots of unity).
+S4, S5, 14 Dec 2026: see the entries above. Triaged by Claude Fable 5.2 on 14 Dec 2026: `psi_star/literature/triage-2026-12-14.md` (S4: no extension of Fantini–Wheeler on record; Garoufalidis–Kashaev, arXiv:2008.12465, is prior art for the dual factor lemmas P238, P268, P292; read in full the same day, comparison in the triage file; S5: nothing on 𝒪 at roots of unity).
 
 S1, S2, S3, 9 Dec 2026: see the entries above. Triaged by the second instance on 10 Dec 2026: `psi_star/literature/triage-2026-12-10.md` (S1 led to withdrawing the mark of Corollary 62; S2 confirms its mark; S3 names two papers to read). How requests are run, the marks in the lists and the rate limit: `psi_star/literature/requests.md`.

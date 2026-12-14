@@ -12,4 +12,5 @@ Scripts for `docs/addendum-v228.md`: the dominant combination at q = −1 and th
 `lateral.py`: the Borel sum of the series S₊ along rays at 125°, 135°, 145° (Padé approximants of the Borel transform, as in `psi_star/v226/borel.py`) against K₊ + i·K₋ at 6 points; the quotient (sum − K₊)/K₋ is i.
 
 The functions are summed directly in ball arithmetic (`dominant.py`) or with mpmath at 60 digits (`lateral.py`); the β_j come from the engine of `psi_star/v214/large_orders.py`.
+`gk_compare.py` (added 14 Dec 2026; `python3 gk_compare.py > run_log_gk.txt`, 8 seconds, numpy and mpmath): the comparison with Garoufalidis–Kashaev, arXiv:2008.12465. The quotient (z̃₀; p²)_∞/(z; Q)_∞ against Faddeev's function by the paper's formula (53); the paper's Theorem 1.3 at b² = −iτ/π; the same in our variables; Lemma P292 (b) for the directions π/2, π/4, π/12; the paper's formula (24) with and without the dilogarithm term; Lemma P238 (a) of v210. Double precision.
 - `check_v228.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v228.txt`. With `cert_v228.py`.
