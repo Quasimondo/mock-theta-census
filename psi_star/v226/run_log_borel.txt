@@ -1,0 +1,36 @@
+beta_j, j <= 110 (exact)   [58 s]
+A. K_- against the cut series S_-
+   1/|tau|   |p|       last term (rel.)   |K_-/S_- - 1|   |K_-/S_- - A_1(p) O(-p)|   |K_+/S_+ - 1|   |K_-/G(i; q)|
+     40    1.01e-04   1.5e-19            7.3e-20         1.0e-08                    1.0e-18         2.3e-18
+     40    1.01e-03   1.5e-19            7.3e-20         1.0e-06                    1.1e-18         2.3e-18
+     40    1.01e-02   1.5e-19            7.3e-20         1.0e-04                    1.1e-18         2.3e-18
+     40    2.02e-02   1.5e-19            7.3e-20         4.2e-04                    1.1e-18         2.3e-18
+     40    4.08e-02   1.5e-19            7.3e-20         1.7e-03                    1.1e-18         2.3e-18
+     40    8.21e-02   1.5e-19            7.3e-20         7.3e-03                    1.1e-18         2.3e-18
+     50    1.01e-04   5.1e-24            2.6e-24         1.0e-08                    4.1e-23         9.2e-23
+     50    1.01e-03   5.1e-24            2.6e-24         1.0e-06                    4.2e-23         9.1e-23
+     50    1.01e-02   5.1e-24            2.6e-24         9.9e-05                    4.3e-23         9.1e-23
+     50    2.02e-02   5.1e-24            2.6e-24         3.9e-04                    4.4e-23         9.1e-23
+     50    4.08e-02   5.1e-24            2.6e-24         1.5e-03                    4.4e-23         9.1e-23
+     50    8.21e-02   5.1e-24            2.6e-24         5.7e-03                    4.4e-23         9.1e-23
+ok   A: at 12 points K_-/S_- = 1 up to at most 0.50 times the last term of the series, for |p| from 1e-4 to 0.082; the alternative A_1(p) O(-p) is off by about |p|^2; K_+/S_+ = 1 up to the last term   [144 s]
+B. the Borel sums (Pade-Borel) against K_+ and K_-
+   |tau|  arg   |p|        |S_-/S_+|   spread of the sums (rel.): S_+, S_-    |K_+/S_+^B - 1|   |(K_+ - S_+^B)/K_-|   |K_-/S_-^B - 1|
+   0.10   60   3.7e-22   0.000149    9.3e-30, 1.6e-50                  4.8e-34          3.2e-30             2.6e-52
+   0.10   80   3.6e-8   4.44e-5    8.0e-26, 3.0e-51                  1.2e-29          2.7e-25             6.3e-53
+   0.15   80   1.09e-5   0.00122    4.9e-21, 1.7e-43                  9.9e-24          8.1e-21             2.1e-44
+   0.15   85   0.00323   0.00113    3.5e-20, 1.4e-43                  8.3e-23          7.3e-20             2.3e-44
+   0.20   80   0.00019   0.00638    5.1e-18, 1.7e-38                  4.5e-20          7.0e-18             3.5e-39
+   0.20   85   0.0136   0.00601    2.6e-17, 1.5e-38                  2.5e-19          4.2e-17             3.8e-39
+   0.20   87   0.0756   0.00593    5.2e-17, 1.5e-38                  5.1e-19          8.6e-17             4.0e-39
+   0.30   85   0.0569   0.0315    9.0e-14, 2.4e-32                  3.7e-15          1.2e-13             6.2e-33
+   0.30   87   0.179   0.0312    1.5e-13, 2.4e-32                  6.3e-15          2.0e-13             6.2e-33
+ok   B: at 9 points K_+ = S_+^B and K_- = S_-^B within the spread of the Pade-Borel sums; the coefficient of S_- in K_+ - S_+^B is below 1e-11 (|p| up to 0.18, |S_-/S_+| up to 0.03)   [274 s]
+C. the order p^0 at moderate directions; the determinant
+ok   C: the coefficient of S_- in G(i; q) has no term of the order p^0, and G(-i; q) = S_- there; e_1 e_2 - o_1 o_2 = 1 at the 9 points of part B to 2.3e-61   1/|tau| = 30, arg 30: |S_-/S_+| = 2.4e-7, last term 4.3e-15: (G(i; q) - S_+)/S_- = (-6.0e-9 - 1.6e-8j), G(-i; q)/S_- - 1 = (3.5e-18 - 2.5e-15j); 1/|tau| = 30, arg 45: |S_-/S_+| = 4.4e-10, last term 4.3e-15: (G(i; q) - S_+)/S_- = (1.1e-6 + 1.2e-5j), G(-i; q)/S_- - 1 = (2.2e-15 + 8.9e-16j); 1/|tau| = 40, arg 45: |S_-/S_+| = 3.4e-13, last term 1.5e-19: (G(i; q) - S_+)/S_- = (3.7e-7 + 3.9e-7j), G(-i; q)/S_- - 1 = (3.0e-20 - 7.3e-20j)
+time 275 s
+all checks passed: True
+
+real	4m34.790s
+user	4m30.163s
+sys	0m0.061s

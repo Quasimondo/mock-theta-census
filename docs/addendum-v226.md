@@ -1,37 +1,43 @@
-# Mock theta search: addendum v226 (the odd-even partitions: the dual factor at q = −1 for the two functions G(i; q) and G(−i; q) separately; the factor 𝒪(−p) is the sum of two pieces, and the even and odd parts of G(i; ·) obey a law with a constant matrix; numerical)
+# Mock theta search: addendum v226 (the odd-even partitions: the dual factor at q = −1 resolved numerically: the two functions G(±i; q) carry the even and the odd terms of 𝒪(−p); two combinations of them with series in the dual nome are the Borel sums of the two saddle series; so the state integrals of Proposition K are single Borel-summed saddles on one side of the real axis, the leading exponential carries 𝒪(−p) and the other one A₃(p))
 
-Session of 14 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v225.md`. Task: a first way into the question why the expansion of 𝒪 at q = −1 is multiplied by 𝒪(−p) (v48 §7, v49 §8 item 1; question 3 of the note): measure the factor for G(i; q) and G(−i; q) one at a time.
+Session of 14 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v225.md`. Task: a way into the question why the expansion of 𝒪 at q = −1 is multiplied by 𝒪(−p) (v48 §7, v49 §8 item 1; question 3 of the note): first the factor for G(i; q) and G(−i; q) one at a time, then the coefficients of the second exponential, with the Borel sums themselves.
 
 Not yet checked by the second instance.
 
-Labels: **numerical** (computed at the stated points with the stated precision; no proof), **derivation** (follows by algebra from the statement named), **proved** (in the addendum named), **heuristic**.
+Labels: **numerical** (computed at the stated points with the stated precision; no proof), **derivation** (follows by algebra from the statements named), **proved** (in the addendum named), **heuristic**.
 
-Notation. G(s; q) = Σ_m s^m q^{m(m+1)/2}/(q²; q²)_m, q = e^{−τ}; 𝒪(−q) = ½(1 + i)·G(i; q) + ½(1 − i)·G(−i; q); G(±i; e^{−τ}) is the function g_{±i}(τ) of v189 to v225. The dual nome is p = e^{−π²/τ}. V = Cl₂(π/3), β_j the coefficients of the series at q = −1, and
+Notation. G(s; q) = Σ_m s^m q^{m(m+1)/2}/(q²; q²)_m, q = e^{−τ}; 𝒪(−q) = ½(1 + i)·G(i; q) + ½(1 − i)·G(−i; q); G(±i; e^{−τ}) is the function g_{±i}(τ) of v189 to v225. The dual nome is p = e^{−π²/τ}. V = Cl₂(π/3), β_j the coefficients of the series at q = −1. The two formal series are
 
-    𝔖₊(τ) = (2/√3)^{1/2}·e^{iV/(2τ)}·Σ_{j<J*} β_jτ^j,        𝔖₋(τ) = (2/√3)^{1/2}·e^{−iV/(2τ)}·Σ_{j<J*} conj(β_j)·τ^j,
+    S₊ = (2/√3)^{1/2}·e^{iV/(2τ)}·Σ_j β_jτ^j,        S₋ = (2/√3)^{1/2}·e^{−iV/(2τ)}·Σ_j conj(β_j)·τ^j;
 
-cut at the smallest term (J* ≈ V/|τ|; the relative error of such a sum is of the order e^{−V/|τ|}, which is also the relative size of the other exponential near the imaginary axis). e₁(p) and o₁(p) are the parts with even and with odd n of G(i; p) = Σ_n iⁿp^{n(n+1)/2}/(p²; p²)_n:
+𝔖_±(τ) denotes such a series cut at its smallest term (J* ≈ V/|τ| terms; relative error of the order e^{−V/|τ|}), and 𝔖^B_±(τ) its Borel sum: (2/√3)^{1/2}e^{±iV/(2τ)}·τ^{−1}∫₀^{∞e^{iψ}} e^{−ξ/τ}B_±(ξ)dξ with B₊(ξ) = Σ β_jξ^j/j!, continued along the ray (here: for arg τ between 60° and 87°, along rays ψ = 35°, 45°, 55°, which give the same values). The "upper directions" are those of τ near the positive imaginary axis, more generally 0 < arg τ < π/2 away from the real axis; the "lower" ones their mirror images. The series in the dual nome:
 
-    e₁(p) = 1 − p³ − p⁵ − 2p⁷ − 2p⁹ − …,        o₁(p) = i·(p + p³ + p⁵ − p⁶ + p⁷ − p⁸ + p⁹ − …),        e₁ + i·o₁ = 𝒪(−p),    e₁ ± o₁ = G(±i; p).
+    e₁(p), o₁(p): the parts with even and with odd n of G(i; p) = Σ_n iⁿp^{n(n+1)/2}/(p²; p²)_n:    e₁ = 1 − p³ − p⁵ − 2p⁷ − …,    o₁ = i·(p + p³ + p⁵ − p⁶ + …),
+    e₂(p), o₂(p): the same for G(ip; p) = Σ_n iⁿp^{n(n+3)/2}/(p²; p²)_n:    e₂ = 1 − p⁵ − p⁷ − …,    o₂ = i·(p² + p⁴ + p⁶ + …),
+    B₁ = e₁ + i·o₁ = 𝒪(−p) = 1 − p − 2p³ − …,    A₁ = e₁ − i·o₁,    A₃ = e₂ − i·o₂ = 1 + p² + p⁴ − p⁵ + …,    e₁e₂ − o₁o₂ = 1  (Theorem 31 of v41),
 
-(These are the series e₁, o₁ of the proof of Proposition K of v48; there q = e^{πix}, p = e^{−πi/x}, which is p = e^{−π²/τ} for q = e^{−τ}.)
+and the matrix W(p) = [[e₁, −o₁], [−o₂, e₂]] of Proposition J of v43: (J₁, J₋₁)ᵀ = W(p)·(G(i; q), G(−i; q))ᵀ for its two state integrals. (These are the series of the proof of Proposition K of v48; there q = e^{πix}, p = e^{−πi/x}, which is p = e^{−π²/τ} for q = e^{−τ}.) Two combinations are used throughout:
+
+    K₊(τ) = e₂(p)·G(i; q) + o₂(p)·G(−i; q),        K₋(τ) = o₁(p)·G(i; q) + e₁(p)·G(−i; q)        (K₊(τ) = conj J₋₁(τ̄),  K₋(τ) = conj J₁(τ̄)).
 
 ---
 
 ## 0. Summary
 
-1. **Observation M93 (the dual factor, one function at a time; numerical: 21 points, errors 10⁻¹⁸ to 10⁻²⁷; §1).** On rays arg τ = θ with 1.547 ≤ θ ≤ 1.566 (near the positive imaginary axis), |τ| = 1/40, 1/50, 1/60, |p| from 10⁻⁴ to 0.04:
+1. **Observation M93 (the dual factor, one function at a time; numerical: 21 points, errors 10⁻¹⁸ to 10⁻²⁷; §1).** On rays arg τ = θ with 1.547 ≤ θ ≤ 1.566, |τ| = 1/40, 1/50, 1/60, |p| from 10⁻⁴ to 0.04: G(i; q) = e₁(p)·𝔖₊(τ)·(1 + ε) and G(−i; q) = −o₁(p)·𝔖₊(τ) + ε′·𝔖₊(τ), with |ε|, |ε′| at most 20 times the relative size of the last term of the series, independent of p. So G(i; q) carries only the terms with even n of 𝒪(−p), and G(−i; q) those with odd n.
+2. **Observation M94 (the two Borel sums; numerical; §2).** In the upper directions
 
-       G(i; q) = e₁(p)·𝔖₊(τ)·(1 + ε),        G(−i; q) = −o₁(p)·𝔖₊(τ) + ε′·𝔖₊(τ),
+       K₊(τ) = 𝔖^B₊(τ),        K₋(τ) = 𝔖^B₋(τ).
 
-   with |ε|, |ε′| at most 20 times the relative size of the last term of the series (1.5·10⁻¹⁹, 5·10⁻²⁴, 2·10⁻²⁸ for the three values of |τ|), independent of p. So the function G(i; q) carries only the terms with even n of 𝒪(−p), and G(−i; q), which has no term of the order p⁰ on this exponential, carries the terms with odd n.
-2. **What follows (derivations, given Observation M93; §2).** (a) The factor 𝒪(−p) on 𝒪(−q), found in v48 and by round 5 of the stress test, is ½(1 + i)[e₁ + i·o₁]: the sum of the two pieces. (b) Near the negative imaginary axis, by complex conjugation: G(−i; q) = e₁(p)·𝔖₋ and G(i; q) = o₁(p)·𝔖₋. (c) For the even and odd parts e₁(q), o₁(q) of G(i; q) itself:
+   Tested: (a) K₋ against the cut series 𝔖₋ at 12 points near the imaginary axis (|τ| = 1/40, 1/50, |p| from 10⁻⁴ to 0.082): equal to 7·10⁻²⁰ and 3·10⁻²⁴, half the last term of the series, although K₋ is smaller than each of its two terms by the factor e^{−V/|τ|} ≈ 10⁻¹⁸, 10⁻²²; (b) K₊ and K₋ against Padé–Borel sums at 9 points with |τ| = 0.1 to 0.3, arg τ = 60° to 87° (|p| up to 0.18, |𝔖₋/𝔖₊| up to 0.03): K₊/𝔖^B₊ − 1 between 5·10⁻³⁴ and 6·10⁻¹⁵, K₋/𝔖^B₋ − 1 between 3·10⁻⁵² and 6·10⁻³³, in each case within the accuracy of the sums; the coefficient of 𝔖₋ in K₊ − 𝔖^B₊ is below 2·10⁻¹³.
+3. **The complete expansion (derivations, given Observation M94 and e₁e₂ − o₁o₂ = 1; §3).** In the upper directions
 
-       e₁(q) = ½·𝔖₊(τ)·G(−i; p),    o₁(q) = ½·𝔖₊(τ)·G(i; p),    that is    (e₁, o₁)ᵀ(q) = 𝔖₊(τ)·M·(e₁, o₁)ᵀ(p),    M = ½·[[1, −1], [1, 1]],
+       (G(i; q), G(−i; q))ᵀ = W(p)ᵀ·(𝔖^B₊, 𝔖^B₋)ᵀ:    G(i; q) = e₁𝔖^B₊ − o₂𝔖^B₋,    G(−i; q) = −o₁𝔖^B₊ + e₂𝔖^B₋,
+       𝒪(−q) = ½(1 + i)·𝒪(−p)·𝔖^B₊(τ) + ½(1 − i)·A₃(p)·𝔖^B₋(τ).
 
-   near the positive imaginary axis, and with 𝔖₋ and the transposed matrix near the negative one: a law under τ → π²/τ with a constant matrix, the series 𝔖_± in the place of an automorphy factor. (d) With Proposition J of v43: the state integrals are J₁ = A₁(p)·𝒪(−p)·𝔖₊ and J₋₁ = −(e₂o₁ + o₂e₁)(p)·𝔖₊ there; the first is what v48 §7 had inferred from the counts.
-3. **What this does to the question.** "Why 𝒪(−p)?" becomes: why does G(i; q) see exactly the even terms of its own dual series, and G(−i; q) the odd ones. That is the shape one expects if the n-th term of the dual series belongs to the saddle of the function with the sign (−1)ⁿ·i (the shift of the integration variable by π that exchanges i and −i; §3): **heuristic**, not derived.
-4. **What is not known.** The coefficient of the other exponential 𝔖₋ in the same directions: it is of the size of the error of 𝔖₊ and cannot be seen by this method. Two candidates are named in §3. No proof of anything here.
+   Its first column is Observation M93. In the lower directions, by complex conjugation, 𝒪(−q) = ½(1 + i)·A₃(p)·𝔖^B₊ + ½(1 − i)·𝒪(−p)·𝔖^B₋, which is Proposition K of v48 with J₁ = 𝔖^B₊ and J₋₁ = 𝔖^B₋: **below the real axis the two state integrals of Proposition K are the Borel sums of the two saddle series**. Above it, (J₁, J₋₁)ᵀ = W·Wᵀ·(𝔖^B₊, 𝔖^B₋)ᵀ: the passage across the real axis multiplies the pair of Borel sums by the symmetric matrix W(p)W(p)ᵀ of series in the dual nome.
+4. **What this answers.** "The factor 𝒪(−p) on both exponentials" (v48 §7, round 5 of the stress test) is one statement seen from two sides: in each half-plane the leading exponential carries 𝒪(−p) and the other one carries A₃(p) = 1 + p² + …, which could not be seen before because it has the size of the error of the cut series. And q = −1 does not differ from q = 1 in kind (v49 §8 item 1): the state integrals are single saddles here too, but only on one side of the real axis; v48 looked at them on the other side and on the real axis, where J₁ = A₁(p)·𝒪(−p)·𝔖₊ − …. With Proposition K (proved), the whole law of the dual factor at q = −1 follows from the one statement of Observation M94.
+5. **What is not proved.** Observations M93 and M94. M94 is a statement of a standard kind (a state integral is the Borel sum of its saddle series in a half-plane); the tools would be those of v218 and v225 with the Laplace integral taken to infinity. The directions between about ±6° around the real axis, where the Borel transforms have singularities, are not examined. What the terms with A₃(p) contribute to the counts OE(n) is not examined.
 
 ---
 
@@ -53,48 +59,100 @@ The size of the differences, about 7 and 15 times the last term, is what the cut
 
 ---
 
-## 2. What follows
+## 2. The two Borel sums
 
-All of this is algebra on Observation M93 and holds with its errors, in its directions.
+**Observation M94 (numerical: `psi_star/v226/borel.py`).** In the upper directions K₊(τ) = 𝔖^B₊(τ) and K₋(τ) = 𝔖^B₋(τ).
 
-(a) 𝒪(−q) = ½(1 + i)G(i; q) + ½(1 − i)G(−i; q) = 𝔖₊·[½(1 + i)e₁ − ½(1 − i)o₁] = ½(1 + i)·𝔖₊·(e₁ + i·o₁) = ½(1 + i)·𝔖₊(τ)·𝒪(−p). This is the statement of v48 §7 as measured by round 5 (through p⁹, the first coefficient to 6·10⁻¹⁷). Observation M93 is finer: it holds for the two functions separately.
+*(a) K₋ against the cut series (part A; ball arithmetic).* At |τ| = 1/40 and 1/50, arg τ chosen so that log|p| ∈ {−9.2, −6.9, −4.6, −3.9, −3.2, −2.5}:
 
-(b) G(−i; e^{−τ}) = conj G(i; e^{−τ̄}), p(τ̄) = conj p(τ), e₁ has real and o₁ imaginary coefficients, and conj 𝔖₊(τ̄) = 𝔖₋(τ). So for τ near the negative imaginary axis: G(−i; q) = e₁(p)·𝔖₋(τ), G(i; q) = o₁(p)·𝔖₋(τ).
+| 1/\|τ\| | last term (relative) | \|K₋/𝔖₋ − 1\| | \|K₋/𝔖₋ − A₁(p)𝒪(−p)\| | \|K₊/𝔖₊ − 1\| | \|K₋/G(i; q)\| |
+|---|---|---|---|---|---|
+| 40 | 1.5·10⁻¹⁹ | 7.3·10⁻²⁰ (all six p) | 1.0·10⁻⁸ to 7.3·10⁻³ (≈ \|p\|²) | 1.0·10⁻¹⁸ to 1.1·10⁻¹⁸ | 2.3·10⁻¹⁸ |
+| 50 | 5.1·10⁻²⁴ | 2.6·10⁻²⁴ (all six p) | 1.0·10⁻⁸ to 5.7·10⁻³ | 4.1·10⁻²³ to 4.4·10⁻²³ | 9.1·10⁻²³ |
 
-(c) G(±i; q) = e₁(q) ± o₁(q), so e₁(q) = ½(G(i; q) + G(−i; q)) = ½𝔖₊·(e₁ − o₁)(p) = ½𝔖₊(τ)·G(−i; p) and o₁(q) = ½𝔖₊·(e₁ + o₁)(p) = ½𝔖₊(τ)·G(i; p). In the lower directions: e₁(q) = ½𝔖₋·G(i; p), o₁(q) = −½𝔖₋·G(−i; p).
+The last column shows the cancellation: K₋ is 10⁻¹⁸ to 10⁻²² times its two terms, and still equals 𝔖₋ to half its last term. So the parts of G(i; q) and G(−i; q) with the leading exponential are in the ratio e₁ : −o₁ to a relative accuracy of about e^{−2V/|τ|} (10⁻³⁷, 10⁻⁴⁶), far beyond what Observation M93 could show.
 
-(d) Proposition J of v43 (proved): J₁ = e₁(p)G(i; q) − o₁(p)G(−i; q), J₋₁ = e₂(p)G(−i; q) − o₂(p)G(i; q). With M93: J₁ = (e₁² + o₁²)·𝔖₊ = (e₁ − i·o₁)(e₁ + i·o₁)·𝔖₊ = A₁(p)·𝒪(−p)·𝔖₊, and J₋₁ = −(e₂o₁ + o₂e₁)·𝔖₊. In the matrix form of Proposition J, (J₁, J₋₁)ᵀ = W(p)·(G(i; q), G(−i; q))ᵀ with W = [[e₁, −o₁], [−o₂, e₂]] (det W = 1, Theorem 31 of v41): the vector (e₁, −o₁) of M93 is the first row of W.
+*(b) Both against Borel sums (part B; mpmath, 60 digits).* The Borel transforms B_± are replaced by their Padé approximants [40/40], [50/50], [55/55] from the exact β_j, j ≤ 110, and the Laplace integrals are taken along ψ = 35°, 45°, 55°; the "spread" is the largest relative difference among these sums.
+
+| \|τ\| | arg τ | \|p\| | \|𝔖₋/𝔖₊\| | spread (𝔖^B₊; 𝔖^B₋) | \|K₊/𝔖^B₊ − 1\| | \|(K₊ − 𝔖^B₊)/K₋\| | \|K₋/𝔖^B₋ − 1\| |
+|---|---|---|---|---|---|---|---|
+| 0.10 | 60° | 3.7·10⁻²² | 1.5·10⁻⁴ | 9·10⁻³⁰; 2·10⁻⁵⁰ | 4.8·10⁻³⁴ | 3.2·10⁻³⁰ | 2.6·10⁻⁵² |
+| 0.10 | 80° | 3.6·10⁻⁸ | 4.4·10⁻⁵ | 8·10⁻²⁶; 3·10⁻⁵¹ | 1.2·10⁻²⁹ | 2.7·10⁻²⁵ | 6.3·10⁻⁵³ |
+| 0.15 | 80° | 1.1·10⁻⁵ | 1.2·10⁻³ | 5·10⁻²¹; 2·10⁻⁴³ | 9.9·10⁻²⁴ | 8.1·10⁻²¹ | 2.1·10⁻⁴⁴ |
+| 0.15 | 85° | 3.2·10⁻³ | 1.1·10⁻³ | 4·10⁻²⁰; 1·10⁻⁴³ | 8.3·10⁻²³ | 7.3·10⁻²⁰ | 2.3·10⁻⁴⁴ |
+| 0.20 | 80° | 1.9·10⁻⁴ | 6.4·10⁻³ | 5·10⁻¹⁸; 2·10⁻³⁸ | 4.5·10⁻²⁰ | 7.0·10⁻¹⁸ | 3.5·10⁻³⁹ |
+| 0.20 | 85° | 0.0136 | 6.0·10⁻³ | 3·10⁻¹⁷; 2·10⁻³⁸ | 2.5·10⁻¹⁹ | 4.2·10⁻¹⁷ | 3.8·10⁻³⁹ |
+| 0.20 | 87° | 0.0756 | 5.9·10⁻³ | 5·10⁻¹⁷; 2·10⁻³⁸ | 5.1·10⁻¹⁹ | 8.6·10⁻¹⁷ | 4.0·10⁻³⁹ |
+| 0.30 | 85° | 0.0569 | 0.0315 | 9·10⁻¹⁴; 2·10⁻³² | 3.7·10⁻¹⁵ | 1.2·10⁻¹³ | 6.2·10⁻³³ |
+| 0.30 | 87° | 0.179 | 0.0312 | 2·10⁻¹³; 2·10⁻³² | 6.3·10⁻¹⁵ | 2.0·10⁻¹³ | 6.2·10⁻³³ |
+
+The seventh column is the coefficient that a multiple of 𝔖₋ in K₊ − 𝔖^B₊ would have; it is zero to the accuracy of the sums, at points where p is as large as 0.18. (The sums of S₋ are far more accurate than those of S₊, because the Borel transform of S₋ has its nearest singularity at −iV, on the other side.)
+
+*(c) The order p⁰ at moderate directions (part C).* At |τ| = 1/30, arg τ = 30° and 45°, and |τ| = 1/40, arg τ = 45°, where p is negligible and |𝔖₋/𝔖₊| = 2·10⁻⁷, 4·10⁻¹⁰, 3·10⁻¹³ is far above the last term of the series (4·10⁻¹⁵, 10⁻¹⁹): (G(i; q) − 𝔖₊)/𝔖₋ = 10⁻⁸, 10⁻⁵, 10⁻⁷ in modulus (zero within the error of 𝔖₊), and G(−i; q)/𝔖₋ = 1 to 10⁻¹⁵. So in G(i; q) the second exponential has no term of the order p⁰.
 
 ---
 
-## 3. Remarks
+## 3. What follows
 
-1. **The second exponential.** In the upper directions G(i; q) and G(−i; q) also contain 𝔖₋ with some series in p; relative to 𝔖₊ it has the size e^{−V sin θ/|τ|}, the size of the error of the cut series, so the method of §1 cannot see it. Two candidates, **heuristic**, neither tested: (i) the coefficients of the lower directions, (G(i), G(−i)) = (e₁𝔖₊ + o₁𝔖₋, −o₁𝔖₊ + e₁𝔖₋), which would mean that nothing changes between the two sectors and that J₁ = A₁·𝒪(−p)·𝔖₊ has no part with 𝔖₋ at all; (ii) the transposed matrix of Proposition J, (G(i), G(−i))ᵀ = W(p)ᵀ·(𝔖₊, 𝔖₋)ᵀ, which would make (J₁, J₋₁)ᵀ = W·Wᵀ·(𝔖₊, 𝔖₋)ᵀ with a symmetric matrix of series in the dual nome (a shape known for state integrals of knots: Garoufalidis, Gu and Mariño; from memory, not looked up). Between the two sectors lie the directions near the real axis, where the Borel transform has singularities (v49 §1: near π² + iV), so (i) is not automatic. To decide, the Borel sum itself is needed, to an accuracy beyond e^{−V/|τ|}: for instance through the exact integrand of Lemma P268 of v218.
+All of this is algebra on Observations M93 and M94 (with the proved identities e₁e₂ − o₁o₂ = 1 of v41 and Propositions J, K of v43, v48) and holds in their directions, with their accuracy.
 
-2. **Why the parity of n could matter (heuristic).** By Lemma P268 of v218 the integrand of g_i is a model function divided by the product Π(1 − z̃_k) = (z̃₀; p²)_∞ in the dual variable z̃₀ = e^{−πû/τ}, and 1/(z̃₀; p²)_∞ = Σ_n z̃₀ⁿ/(p²; p²)_n: the denominators of the dual series. The factor z̃₀ⁿ shifts the Gaussian of the integrand by nπ, and a shift by π changes i·e^{iu} into −i·e^{iu}, the function G(i; ·) into G(−i; ·), whose saddle has the exponent −iV/2. So the terms with even n would go with e^{iV/(2τ)} and those with odd n with e^{−iV/(2τ)}, as in M93. A calculation of the first moments along these lines did not close (the recurrence between the moments that follows from the quasi-periodicity of the model has negative powers of p, and the expansion in z̃₀ is not valid on the left part of the contour); it is recorded here as the place to continue, not as a derivation.
+(a) *The complete expansion.* (K₊, K₋)ᵀ = [[e₂, o₂], [o₁, e₁]]·(G(i; q), G(−i; q))ᵀ, and the matrix has the determinant e₁e₂ − o₁o₂ = 1 and the inverse [[e₁, −o₂], [−o₁, e₂]] = W(p)ᵀ. With M94:
 
-3. **What did not work / was not done.**
+    G(i; q) = e₁(p)·𝔖^B₊ − o₂(p)·𝔖^B₋,        G(−i; q) = −o₁(p)·𝔖^B₊ + e₂(p)·𝔖^B₋        (upper directions).
+
+The first column is Observation M93. The second says: in G(i; q) the other exponential begins with −i·p², in G(−i; q) it carries 1 − p⁵ − ….
+
+(b) *The sum.* 𝒪(−q) = ½(1 + i)G(i; q) + ½(1 − i)G(−i; q) = ½(1 + i)(e₁ + i·o₁)·𝔖^B₊ + ½(1 − i)(e₂ − i·o₂)·𝔖^B₋ = ½(1 + i)·𝒪(−p)·𝔖^B₊ + ½(1 − i)·A₃(p)·𝔖^B₋. The first term is the statement of v48 §7 as measured by round 5 (through p⁹); the second is new.
+
+(c) *The lower directions.* G(−i; e^{−τ}) = conj G(i; e^{−τ̄}), p(τ̄) = conj p(τ); e₁, e₂ have real and o₁, o₂ imaginary coefficients; conj 𝔖^B₊(τ̄) is the Borel sum of S₋ at τ and conversely. So for τ in the lower directions K₋(τ̄) = 𝔖^B₋(τ̄) becomes J₁(τ) = e₁G(i; q) − o₁G(−i; q) = 𝔖^B₊(τ), and K₊(τ̄) = 𝔖^B₊(τ̄) becomes J₋₁(τ) = e₂G(−i; q) − o₂G(i; q) = 𝔖^B₋(τ). **Below the real axis the two state integrals of Proposition J are the Borel sums of the two series**, and Proposition K of v48, 𝒪(−q) = ½(1 + i)·J₁·A₃(p) + ½(1 − i)·J₋₁·𝒪(−p), is the complete expansion there: the leading exponential (now e^{−iV/(2τ)}) carries 𝒪(−p), the other one A₃(p).
+
+(d) *Across the real axis.* The identities of Proposition J hold for all τ with Re τ > 0. In the upper directions (J₁, J₋₁)ᵀ = W·(G(i), G(−i))ᵀ = W(p)W(p)ᵀ·(𝔖^B₊, 𝔖^B₋)ᵀ with
+
+    W·Wᵀ = [[e₁² + o₁², −(e₁o₂ + o₁e₂)], [−(e₁o₂ + o₁e₂), e₂² + o₂²]],    e₁² + o₁² = A₁(p)·𝒪(−p) = 1 − p² − 2p³ − …,
+
+a symmetric matrix of the determinant 1. So the Borel sums of the lower directions, continued to the upper ones, are W·Wᵀ times the Borel sums there. The entry A₁·𝒪(−p) is the factor of J₁ that v48 §7 inferred from the counts.
+
+(e) *The even and odd parts* (from M93, as before). e₁(q) = ½(G(i; q) + G(−i; q)), o₁(q) = ½(G(i; q) − G(−i; q)); their parts with the leading exponential in the upper directions are ½𝔖₊·G(−i; p) and ½𝔖₊·G(i; p): (e₁, o₁)ᵀ(q) = 𝔖₊(τ)·½[[1, −1], [1, 1]]·(e₁, o₁)ᵀ(p) + (terms with 𝔖₋).
+
+---
+
+## 4. Remarks
+
+1. **How the result was reached, and what was excluded.** After Observation M93 two candidates for the second exponential were at hand: (i) the coefficients (o₁, e₁) of the lower directions, (ii) the transposed matrix of Proposition J. They differ in K₋: under (i) K₋ = A₁(p)𝒪(−p)·𝔖₋, under (ii) K₋ = 𝔖₋. Part A decides: (i) is off by |p|² (7·10⁻³ at |p| = 0.08), (ii) holds to 10⁻¹⁹. A third candidate came from the integral of remark 2 with the product over k ≤ 0, K₊ + i·K₋ = 𝔖^B₊; it would put −i·𝔖₋ of the order p⁰ into G(i; q), and part C excludes it.
+
+2. **The combinations as integrals (derivation).** With 𝔦(u) = e^{−u²/(2τ)}e^{iu/2}/(i·e^{iu}; Q)_∞, the integrand of g_i (Lemma P184 of v189), and z̃₀ = e^{−π(u+π/2)/τ}: the shift u → u − nπ gives ∫𝔦·z̃₀ⁿ du = (−i)ⁿp^{−n(n−1)/2}·∫𝔦_n du, where 𝔦_n is the integrand of g_i for even n and of g_{−i} for odd n. With Euler's identity (x; p²)_∞ = Σ_n (−1)ⁿp^{n(n−1)}xⁿ/(p²; p²)_n, term by term:
+
+       ∫ 𝔦·(z̃₀p²; p²)_∞ du ∝ K₊,        ∫ 𝔦·i·z̃₀·(z̃₀p²; p²)_∞ du ∝ K₋,        ∫ 𝔦·(z̃₀; p²)_∞ du ∝ K₊ + i·K₋
+
+   (the same factor (2πτ)^{−1/2}e^{τ/8} everywhere). The product (z̃₀; p²)_∞ = Π_{k≤0}(1 − z̃_k) is the dual factor of Lemma P268 of v218, which makes the integrand the Borel-summed one in the strip between the lines through û = 0 and û = 2π; (z̃₀p²; p²)_∞ does the same in the strip to the left of it, which contains the saddle û = −π/3 of the function with −i. So K₋ is the integral of the integrand that is Borel-summed around the saddle of G(−i; q): that it is the Borel sum 𝔖^B₋ is what one expects. That K₊, the integral with the product of the left strip, and not K₊ + i·K₋ with the product of the strip of the saddle û = π/3, is 𝔖^B₊ in the upper directions is the less obvious half; in the lower directions the roles are exchanged. This is a description, not a proof. The three integral formulas were checked numerically at τ = 0.35·e^{70°i} (`integrals.py`: the integral of 𝔦 gives G(i; q) to 2·10⁻³⁶, the second gives K₊ to 2·10⁻³⁶, the third K₋ to 2·10⁻²³); the term-by-term integration is not written out.
+
+3. **Why earlier tests did not see this.** The factor of the second exponential multiplies a term of the relative size e^{−V sin θ/|τ|}, which near the imaginary axis is the size of the error of the cut series: invisible in v48, round 5 and Observation M93. It becomes accessible in two ways used here: a combination in which the leading exponential cancels exactly (K₋), and Borel sums instead of cut series.
+
+4. **What did not work / was not done.**
 
 | what was tried | test and outcome | what it means |
 |---|---|---|
 | the factor 𝒪(−p) on G(i; q) alone | \|F_i − 𝒪(−p)\| = 0.041 at \|p\| = 0.04 | the factor of v48 belongs to the sum 𝒪(−q), not to its two parts |
-| the series of G(ip; p) (the second row of Proposition J) on this exponential | \|F_i − e₂\| = \|p\|³, \|F_{−i} + o₂\| = 0.040 | the first row of W, not the second |
-| the coefficient of 𝔖₋ | hidden: its size equals the error of the cut series | needs a Borel sum, remark 1 |
-| the moments of the model function with z̃₀ⁿ (remark 2), by hand | no consistent first-order result | not pursued in this session |
+| the series of G(ip; p) on the leading exponential | \|F_i − e₂\| = \|p\|³, \|F_{−i} + o₂\| = 0.040 | the first row of W on the leading exponential; the second row belongs to the other one |
+| the second exponential with the coefficients of the lower directions (o₁, e₁) | K₋/𝔖₋ would be A₁(p)𝒪(−p); off by \|p\|² | excluded |
+| K₊ + i·K₋ (the product over k ≤ 0) as the Borel sum of S₊ | would give G(i; q) ∋ −i·𝔖₋ at the order p⁰; (G(i; q) − 𝔖₊)/𝔖₋ = 10⁻⁸ at arg τ = 30° | excluded; the Borel sum is K₊ |
+| the moments ∫𝔐·z̃₀ⁿ of the model function by the saddle point method, by hand | no consistent result: their saddles lie where \|z̃₀\| > 1 | replaced by the exact shift of remark 2 |
+| Padé–Borel sums of S₊ near its singular direction (ray at 85° to 87°) | not used: the singularity at iV lies 3° to 5° from the ray | the sums are taken along 35° to 55°; they are the same function of τ |
 
-4. **For the second instance.** An own computation of F_i and F_{−i} at a few points (own sum of G, own β_j), and the algebra of §2 (c), (d). Whether the directions 1.547 ≤ θ ≤ 1.566 can be widened (round 5 saw the factor of the sum from θ = 1.50 on at |w| = 1/40).
+5. **For the second instance.** An own computation of K₋/𝔖₋ at a few points of part A (own sum of G, own β_j), and of one Borel sum of part B by another method (another order of the approximant, or a conformal map). The algebra of §3. Whether the statement extends down to arg τ near 6°, and what happens between −6° and 6°.
 
 ---
 
-## 4. Open
+## 5. Open
 
-1. **The coefficients of 𝔖₋** in the upper directions (remark 1), and with them the full expansion of the two state integrals J₁, J₋₁.
-2. **A proof of Observation M93.** The tools would be those of v218 and v225 with the dual product kept instead of estimated (remark 2).
-3. **The same at the other roots of even order** (N = 4, 6, 8: the factor of the sum is 𝒪(ζ̄·p_N), round 5), and the analogue at q = 1, where Proposition K′ of v49 has the two series A and B.
-4. **Whether the law of §2 (c)** is an instance of the quantum modularity of Nahm sums of Garoufalidis and Zagier and of Wheeler (the matrix M and the cocycle); no literature search was made for this addendum.
+1. **A proof of Observation M94**: that K₋ (the integral of remark 2 with the product of the left strip and the weight i·z̃₀) is the Borel sum of S₋, and K₊ that of S₊, in the upper directions. With Propositions J and K this would prove the whole dual factor law at q = −1, Observation M93 included.
+2. **The directions near the real axis** (|arg τ| below about 6°), where the Borel transforms have the singularities π²k and π²k ± iV: how W·Wᵀ is built up there.
+3. **The counts.** Conjecture 3 of the note has the dual terms with 𝒪(−p) on both exponentials; the terms with A₃(p) on the smaller exponential of each half of the arc are not in it. What they contribute to OE(n), and whether they are what is missing for an exact formula (v49 §8 item 4), is not examined.
+4. **The other roots of even order** (N = 4, 6, 8) and q = 1 (Proposition K′ of v49): the analogous matrices.
+5. **The literature.** Stokes matrices of state integrals as products of matrices of q-series in the dual nome are known for knots (Garoufalidis, Gu and Mariño; from memory, not looked up), and the Borel summability of state integrals has been proved in some cases; no search was made for this addendum, and whether the statement for this Nahm sum is covered by known results is not known to us.
 
 ---
 
 ## Scripts
 
-`psi_star/v226/stokes.py` with `run_log.txt` (3 checks, 2.5 minutes; python-flint, numpy; it imports the engine of `psi_star/v214/large_orders.py`), `psi_star/v226/README.md`.
+`psi_star/v226/stokes.py` with `run_log.txt` (Observation M93; 3 checks, 2.5 minutes), `psi_star/v226/borel.py` with `run_log_borel.txt` (Observation M94; 3 checks, 4.5 minutes; python-flint, mpmath), `psi_star/v226/integrals.py` with `run_log_integrals.txt` (remark 2 of §4; a few seconds), `psi_star/v226/README.md`. The first two import the engine of `psi_star/v214/large_orders.py`.
