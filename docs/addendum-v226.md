@@ -149,7 +149,7 @@ a symmetric matrix of the determinant 1. So the Borel sums of the lower directio
 2. **The directions near the real axis** (|arg τ| below about 6°), where the Borel transforms have the singularities π²k and π²k ± iV: how W·Wᵀ is built up there.
 3. **The counts.** Conjecture 3 of the note has the dual terms with 𝒪(−p) on both exponentials; the terms with A₃(p) on the smaller exponential of each half of the arc are not in it. What they contribute to OE(n), and whether they are what is missing for an exact formula (v49 §8 item 4), is not examined.
 4. **The other roots of even order** (N = 4, 6, 8) and q = 1 (Proposition K′ of v49): the analogous matrices.
-5. **The literature.** Stokes matrices of state integrals as products of matrices of q-series in the dual nome are known for knots (Garoufalidis, Gu and Mariño; from memory, not looked up), and the Borel summability of state integrals has been proved in some cases; no search was made for this addendum, and whether the statement for this Nahm sum is covered by known results is not known to us.
+5. **The literature.** Stokes matrices of state integrals as products of matrices of q-series in the dual nome are known for knots (Garoufalidis, Gu and Mariño; from memory, not looked up), and the Borel summability of state integrals has been proved in some cases; no search was made for this addendum. A search was made on 14 Dec 2026 (recorded in v228 §8 item 6 and in `docs/novelty-markers.md`): the mechanism is known, the nearest theorem is that of Fantini–Wheeler (arXiv:2410.20973) for integer parameters, and this sum, with half-integer parameters, was not found.
 
 ---
 

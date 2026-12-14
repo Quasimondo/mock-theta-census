@@ -173,7 +173,7 @@ The last column is 2.6 to 2.8 times |τ|, as the lemma says (|ε| ≤ C|τ|e^{�
 1. **The exact Borel sums** (Observations M94, M95). What is missing is now specific: the continuation of 𝔟_i along a ray beyond the disc, with a bound of exponential type, that is the lifts of the whole ray instead of the two straight rays Γ_±. This needs the coordinate 𝗌 = (2f)^{1/2} one-to-one on a domain that contains those lifts, a global statement about f (v222 has it on the rectangle G′ only).
 2. **A larger certified disc for 𝗌**, which would raise the rate 0.362 (remark 2).
 3. **The directions below ψ₀** uniformly (remark 3), and K₋ beyond its leading term.
-4. **The counts**, the other roots of unity, the literature: as in v228 §8.
+4. **The counts**, the other roots of unity: as in v228 §8. **The literature:** searched on 14 Dec 2026 (v228 §8 item 6; `docs/novelty-markers.md`). For item 1 the method of Fantini–Wheeler (arXiv:2410.20973), which proves the corresponding statement for integer parameters by following the steepest descent curves on a Riemann surface of the dilogarithm and replacing their pieces by contours of state integrals, is the first thing to try; it gives remainders with factorials in a sector of opening larger than π, which Theorem 239 does not.
 
 ---
 
