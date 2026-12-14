@@ -1,0 +1,46 @@
+0. normalization and the equations
+  K/(-E;B) against the q-Borel sum of Theorem 78 (E = 0.2 - 0.3i): 3.97e-23  ok
+  L_{-1} R_mu: 4.19e-23  ok
+  L_{-1} U_mu - 1: 1.07e-22  ok
+  L_{-1} G~_mu - 1: 1.13e-22  ok
+1. Lemma P63
+  x = (0.3 - 0.6j): max |B0(1/2)| at four a (|J0| = 0.144): 7.58e-21  ok
+  x = (-0.4 - 0.7j): max |B0(1/2)| at four a (|J0| = 0.278): 1.21e-19  ok
+2. Theorem 91
+  x = (0.3 - 0.6j), a = (0.37 + 0.1j)
+    (a) alpha = (0.2 + 0.1j): |R| = 0.601, control 1.1; relative: 3.31e-22  ok
+    (b) U: |U| = 0.398, control 1.4; relative: 2.22e-19  ok
+    (b) G~: |G~| = 0.723; relative: 1.22e-19  ok
+    (a) alpha = (-0.33 + 0.27j): |R| = 0.0791, control 1.1; relative: 2.39e-21  ok
+    (b) U: |U| = 0.255, control 1.6; relative: 3.44e-19  ok
+    (b) G~: |G~| = 0.19; relative: 4.63e-19  ok
+    (c) L_h[n^P] - J_P2 n^Q/(x^2 J_Q) (relative): 1.91e-23  ok
+    (c) G°_Q = L[G°_P] + (i/(2 pi x J_Q)) n^Q (|G°| = 0.0865; without the correction 1.1); relative: 1.02e-18  ok
+  x = (0.3 - 0.6j), a = (0.6 - 0.05j)
+    (a) alpha = (0.2 + 0.1j): |R| = 0.387, control 0.75; relative: 9.2e-23  ok
+    (b) U: |U| = 0.249, control 1.6; relative: 3.73e-19  ok
+    (b) G~: |G~| = 0.647; relative: 1.43e-19  ok
+    (a) alpha = (-0.33 + 0.27j): |R| = 0.198, control 0.97; relative: 1.77e-22  ok
+    (b) U: |U| = 0.136, control 1.9; relative: 6.82e-19  ok
+    (b) G~: |G~| = 0.159; relative: 5.83e-19  ok
+    (c) L_h[n^P] - J_P2 n^Q/(x^2 J_Q) (relative): 1.67e-22  ok
+    (c) G°_Q = L[G°_P] + (i/(2 pi x J_Q)) n^Q (|G°| = 0.0747; without the correction 1.0); relative: 1.24e-18  ok
+  x = (-0.4 - 0.7j), a = (0.37 + 0.1j)
+    (a) alpha = (0.2 + 0.1j): |R| = 0.738, control 0.96; relative: 1.65e-22  ok
+    (b) U: |U| = 0.413, control 1.7; relative: 1.37e-20  ok
+    (b) G~: |G~| = 0.757; relative: 7.03e-21  ok
+    (a) alpha = (-0.33 + 0.27j): |R| = 0.233, control 0.38; relative: 7.3e-22  ok
+    (b) U: |U| = 0.108, control 1.3; relative: 5.02e-20  ok
+    (b) G~: |G~| = 0.28; relative: 2.06e-20  ok
+    (c) L_h[n^P] - J_P2 n^Q/(x^2 J_Q) (relative): 1.13e-22  ok
+    (c) G°_Q = L[G°_P] + (i/(2 pi x J_Q)) n^Q (|G°| = 0.0441; without the correction 0.88); relative: 1.2e-19  ok
+  x = (-0.4 - 0.7j), a = (0.6 - 0.05j)
+    (a) alpha = (0.2 + 0.1j): |R| = 0.398, control 0.68; relative: 1.49e-22  ok
+    (b) U: |U| = 0.255, control 1.7; relative: 1.34e-20  ok
+    (b) G~: |G~| = 0.713; relative: 4.58e-21  ok
+    (a) alpha = (-0.33 + 0.27j): |R| = 0.201, control 0.28; relative: 2.89e-22  ok
+    (b) U: |U| = 0.0403, control 1.6; relative: 8.51e-20  ok
+    (b) G~: |G~| = 0.254; relative: 1.36e-20  ok
+    (c) L_h[n^P] - J_P2 n^Q/(x^2 J_Q) (relative): 1.66e-22  ok
+    (c) G°_Q = L[G°_P] + (i/(2 pi x J_Q)) n^Q (|G°| = 0.0396; without the correction 0.91); relative: 8.51e-20  ok
+ALL OK  (665 s)

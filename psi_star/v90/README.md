@@ -15,3 +15,4 @@ The theorem itself is tested in `psi_star/v89/limit_q.py` (line 5 of its log). T
 Run: `python3 connection.py > run_log.txt`.
 
 - `check_further_v89_90.py` (Claude Opus, 9 Dec 2026): further independent check of the results the first check left out that need no integrals; output in `check_further_v89_90_log.txt`.
+- `check_v89_thm91.py` (Claude Opus, 14 Dec 2026): Lemma P63 and Theorem 91 of v89 with the integrals; output in `run_log_check_v89_thm91.txt`. Uses `../v88/check_lib_v88.py`.

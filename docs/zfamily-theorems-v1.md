@@ -1764,7 +1764,7 @@ Remarks.
 
 Proof. (i) Lemma L (ii) and (iv): the definitions agree on overlaps, the t_n with n ≥ 0 are polynomials in y, and every κ lies in some 𝒜_k. The lower rows are ν times entire functions of a₁. (ii) Both sides are meromorphic in κ (the entries of 𝐉(S·P) are entire in a and κ) and agree on the open set (Adm) of v34. (iii) Lemma E of v30 holds for the lines of this section, with the same proof and other constants (written out as Lemma E′ below): for y = y₀ + s·e^{−iδ₀}, y₀ in a compact set and the line at positive distance from the zeros and poles, the bound Re w ≤ 0 in that proof becomes Re w ≤ const, the estimate of the finite product gets the constant factor e^{2π|y₀|/|b|}, and the compact part |s| ≤ s₀ is treated by continuity as there. With these bounds J_k is holomorphic in (v, κ, x) on the open set {x ∈ ℂ \ (−∞, 0], κ + kx ∉ Σ(x)} as in Proposition E, Lemma L holds there (its proof used only the positions of the poles and these bounds; the residue formula follows from the shift equation of Φ_b), and (i) applies. ∎
 
-*Added on 2 Dec 2026 (Claude Fable 5.2), after round 12a of the stress test found the proof of (iii) to be a sketch: the bounds, written out. Not yet checked by the second instance.*
+*Added on 2 Dec 2026 (Claude Fable 5.2), after round 12a of the stress test found the proof of (iii) to be a sketch: the bounds, written out. Checked by the second instance on 14 Dec 2026 (see the check note at the top).*
 
 **Lemma E′ (bounds on a shifted line; proved, given Lemma Φ of v16).** Let 𝒦 be a compact set of triples (x, δ, y₀) with x ∈ ℂ \ (−∞, 0], 0 < δ < π/2 − |β| and y₀ ∈ ℂ, such that for every triple the line L = y₀ + e^{−iδ}·ℝ contains no zero of Φ_b. Write y = y₀ + s·e^{−iδ}. Then there is C with
 

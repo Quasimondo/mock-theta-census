@@ -10,3 +10,4 @@ Python 3 with mpmath, numpy and sympy. Run from inside this folder. `run_log.txt
 - `u1_series.py [N]`: exact coefficients of U(z; r) = Σ zⁿ r^{n(n+1)} (−r; r²)ₙ at z = ±1/r, ±1, ±r.
 - `lines.py`: the height of a point over a direction, the window of admissible heights for the strip k (`window`), the choice of the line (`choose`), the integral over it (`gline`, break points on a uniform grid), the kernel integral J_k (`Jk`), 𝐒_y with these lines (`Smat2`), the sector test (`in_sector`).
 - `geny.py`: from v34, unchanged. `fad.py`, `common.py`, `a1_formula.py`: from v30, unchanged.
+- `check_v35_lemmaE.py` (Claude Opus, 14 Dec 2026): independent check of Lemma E′ (added 2 Dec); output in `run_log_check_v35_lemmaE.txt`.
