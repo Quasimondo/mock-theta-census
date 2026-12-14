@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 82 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 83 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -44,6 +44,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | List of b[M] cut too low for the tails T_i | v155 | the tail needs e₂ up to SB + 2i(i+1); be generous with sparse lists |
 | Sum over j stopped at j = 60, terms only of order q^j | v166 | linear decay: index up to the order |
 | σ = 1 + Σ(−1)ⁿq^{n+1}(q)_n summed to n < 50 | v163 (also Fable's slip in `classes_ab.py`) | the same |
+| Quadrature of the state integrals over (−∞, ∞) with mpmath: at the far nodes of tanh-sinh the infinite products for 1/Φ_b need astronomically many factors, and the run never finished | v86–v88 (14 Dec 2026) | pattern A: integrate over a finite range fixed by the Gaussian decay (|t| ≤ 12 there), and confirm with a smaller range |
 | (q; q²)∞ as a product, and the ADH series for σ, near q = −1 | v164 | they converge like e^{−tj}; use the pentagonal series or the quadratic definition |
 | Sums at q = e^{−t} cut at m ≈ √(120/t) | v169 | (−q)_m grows like e^{π²/(12t)}; terms die off only past mt ≈ 1.3 |
 | Rogers series stopped at j < 12, enough only below Q¹²⁰ | v150 | widen with the order |

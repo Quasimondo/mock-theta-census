@@ -1,0 +1,19 @@
+x = (0.3 - 0.6j): G = ((0.11665915 + 0.015072917j), (-0.00010111005 - 0.00017414391j)), m - c^ = (0.053792847 + 0.12217699j)
+  k = -3: |F°| = 1.004 (table 1.0); Psi°_k vs F°: 8.28e-25; F° vs the formula with Psi^_k: 2.17e-25  ok
+  k = -2: |F°| = 0.9832 (table 0.98); Psi°_k vs F°: 2.25e-25; F° vs the formula with Psi^_k: 2.11e-25  ok
+  k = -1: |F°| = 0.5046 (table 0.51); Psi°_k vs F°: 1.15e-25; F° vs the formula with Psi^_k: 3.52e-26  ok
+  k =  0: |F°| = 0.05626 (table 0.056); Psi°_k vs F°: 7.71e-25; F° vs the formula with Psi^_k: 6.99e-25  ok
+  k =  1: |F°| = 0.01103 (table 0.011); Psi°_k vs F°: 1.46e-25; F° vs the formula with Psi^_k: 1.46e-25  ok
+  k =  2: |F°| = 0.0002682 (table 0.00027); Psi°_k vs F°: 2.1e-25; F° vs the formula with Psi^_k: 1.33e-25  ok
+  k =  3: |F°| = 6.129e-6 (table 6.1e-06); Psi°_k vs F°: 5.79e-25; F° vs the formula with Psi^_k: 2.88e-25  ok
+  k =  4: |F°| = 1.412e-7 (table 1.4e-07); Psi°_k vs F°: 6.06e-25; F° vs the formula with Psi^_k: 3.73e-25  ok
+x = (-0.4 - 0.7j): G = ((0.11291717 - 0.036746449j), (-0.00075802571 + 0.00066265953j)), m - c^ = (0.058340893 - 0.039516771j)
+  k = -3: |F°| = 1.005 (table 1.0); Psi°_k vs F°: 4.41e-25; F° vs the formula with Psi^_k: 2.92e-25  ok
+  k = -2: |F°| = 0.9806 (table 0.98); Psi°_k vs F°: 1.14e-25; F° vs the formula with Psi^_k: 1.75e-25  ok
+  k = -1: |F°| = 0.5049 (table 0.51); Psi°_k vs F°: 3.3e-25; F° vs the formula with Psi^_k: 2.63e-25  ok
+  k =  0: |F°| = 0.02979 (table 0.03); Psi°_k vs F°: 9.7e-25; F° vs the formula with Psi^_k: 8.75e-25  ok
+  k =  1: |F°| = 0.005794 (table 0.0058); Psi°_k vs F°: 4.18e-25; F° vs the formula with Psi^_k: 4.46e-25  ok
+  k =  2: |F°| = 7.637e-5 (table 7.6e-05); Psi°_k vs F°: 4.07e-25; F° vs the formula with Psi^_k: 4.13e-26  ok
+  k =  3: |F°| = 9.302e-7 (table 9.3e-07); Psi°_k vs F°: 7.5e-25; F° vs the formula with Psi^_k: 2.37e-25  ok
+  k =  4: |F°| = 1.144e-8 (table 1.1e-08); Psi°_k vs F°: 8.52e-25; F° vs the formula with Psi^_k: 5.75e-25  ok
+ALL OK  (114 s)

@@ -19,3 +19,4 @@ Scripts for `docs/addendum-v226.md`: the dual factor at q = −1 (Observations M
 `integrals.py`: the three integral formulas for G(i; q), K₊, K₋ at one point.
 
 The functions are summed directly in ball arithmetic (up to 13 000 bits); the β_j come from the engine of `psi_star/v214/large_orders.py`.
+- `check_v226.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v226.txt`.

@@ -1,0 +1,59 @@
+x = (0.3 - 0.6j)
+  1. Theorem 88, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |g_mu| = 0.5868, sign of v84 off by 1.07; relative difference: 4.65e-23  ok
+  1. Theorem 88, a = (0.37 + 0.1j), alpha = (-0.33 + 0.27j): |g_mu| = 0.1029, sign of v84 off by 1.29; relative difference: 1.62e-22  ok
+  1. Theorem 88, a = (0.37 + 0.1j), alpha = (0.71 - 0.05j): |g_mu| = 0.3914, sign of v84 off by 0.61; relative difference: 1.89e-23  ok
+  1. Theorem 88, a = (0.37 + 0.1j), alpha = 0.5: |g_mu| = 0.3222, sign of v84 off by 2.05e-23; relative difference: 2.12e-23  ok
+  1. Theorem 88, a = (0.6 - 0.05j), alpha = (0.2 + 0.1j): |g_mu| = 0.358, sign of v84 off by 0.734; relative difference: 5.85e-23  ok
+  1. Theorem 88, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |g_mu| = 0.173, sign of v84 off by 1.04; relative difference: 6.05e-23  ok
+  1. Theorem 88, a = (0.6 - 0.05j), alpha = (0.71 - 0.05j): |g_mu| = 0.377, sign of v84 off by 0.44; relative difference: 1.24e-22  ok
+  1. Theorem 88, a = (0.6 - 0.05j), alpha = 0.5: |g_mu| = 0.1998, sign of v84 off by 2.65e-23; relative difference: 2.34e-23  ok
+  1. Theorem 88, a = (0.45 + 0.2j), alpha = (0.2 + 0.1j): |g_mu| = 0.4844, sign of v84 off by 0.895; relative difference: 1.29e-22  ok
+  1. Theorem 88, a = (0.45 + 0.2j), alpha = (-0.33 + 0.27j): |g_mu| = 0.4937, sign of v84 off by 1.75; relative difference: 1.2e-22  ok
+  1. Theorem 88, a = (0.45 + 0.2j), alpha = (0.71 - 0.05j): |g_mu| = 0.5149, sign of v84 off by 0.761; relative difference: 6.55e-23  ok
+  1. Theorem 88, a = (0.45 + 0.2j), alpha = 0.5: |g_mu| = 0.3561, sign of v84 off by 5.34e-23; relative difference: 5.17e-23  ok
+  1. lattice a = 0.5: both signs: 2.65e-23  ok
+  1. lattice a = (0.8 - 0.6j): both signs: 6.49e-23  ok
+  2. Lemma P54 (a): |L_R j0 - 1|: 7.49e-23  ok
+  2. Lemma P54 (a): |L_R i0 - 0|: 1.15e-22  ok
+  2. Lemma P54 (a): |L_R i1 - 0|: 4.43e-19  ok
+  2. Lemma P54 (b): j0(a+1) + i0(a+1) - j0(a): 9.96e-24  ok
+     -T i0(a+1) + i1(a+1) - i0(a): 1.67e-22  ok
+     -(T/P) i0(a+1) - i1(a): 1.72e-21  ok
+  3. Lemma P55: spread of K[n_P]/n_R over three a (relative): 2.35e-22  ok
+     against kappa = x rho_+ Pi_R J_Q^3/(Pi_P J_P2^3) = (0.44794066 + 1.2780414j) (relative): 2.76e-23  ok
+     kappa against (-P;P^2)/(x (-R;Q)) of v91 (relative): 6.56e-23  ok
+  4. Corollary: U_R(z) = Phi[U_P](a) at a = (0.37 + 0.1j) (relative): 5.7e-23  ok
+  4. Corollary: U_R(z) = Phi[U_P](a) at a = (0.6 - 0.05j) (relative): 6.83e-23  ok
+  4. points of order two, mu = -1 -> P (relative): 5.13e-24  ok
+  4. points of order two, mu = R -> -1 (relative): 3.85e-23  ok
+  4. points of order two, mu = -R -> -P (relative): 1.57e-23  ok
+x = (-0.4 - 0.7j)
+  1. Theorem 88, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |g_mu| = 0.7306, sign of v84 off by 0.962; relative difference: 3.62e-23  ok
+  1. Theorem 88, a = (0.37 + 0.1j), alpha = (-0.33 + 0.27j): |g_mu| = 0.2194, sign of v84 off by 0.397; relative difference: 1.93e-22  ok
+  1. Theorem 88, a = (0.37 + 0.1j), alpha = (0.71 - 0.05j): |g_mu| = 0.4139, sign of v84 off by 0.667; relative difference: 1.79e-23  ok
+  1. Theorem 88, a = (0.37 + 0.1j), alpha = 0.5: |g_mu| = 0.3267, sign of v84 off by 8.14e-23; relative difference: 6.16e-23  ok
+  1. Theorem 88, a = (0.6 - 0.05j), alpha = (0.2 + 0.1j): |g_mu| = 0.3805, sign of v84 off by 0.695; relative difference: 1.23e-22  ok
+  1. Theorem 88, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |g_mu| = 0.1975, sign of v84 off by 0.276; relative difference: 9.77e-23  ok
+  1. Theorem 88, a = (0.6 - 0.05j), alpha = (0.71 - 0.05j): |g_mu| = 0.4035, sign of v84 off by 0.48; relative difference: 5.5e-23  ok
+  1. Theorem 88, a = (0.6 - 0.05j), alpha = 0.5: |g_mu| = 0.2063, sign of v84 off by 3.31e-23; relative difference: 3.59e-23  ok
+  1. Theorem 88, a = (0.45 + 0.2j), alpha = (0.2 + 0.1j): |g_mu| = 0.6509, sign of v84 off by 1.0; relative difference: 5.4e-23  ok
+  1. Theorem 88, a = (0.45 + 0.2j), alpha = (-0.33 + 0.27j): |g_mu| = 0.3435, sign of v84 off by 0.431; relative difference: 1.25e-22  ok
+  1. Theorem 88, a = (0.45 + 0.2j), alpha = (0.71 - 0.05j): |g_mu| = 0.5638, sign of v84 off by 0.852; relative difference: 7.26e-23  ok
+  1. Theorem 88, a = (0.45 + 0.2j), alpha = 0.5: |g_mu| = 0.3552, sign of v84 off by 4.33e-23; relative difference: 6.49e-23  ok
+  1. lattice a = 0.5: both signs: 1.44e-22  ok
+  1. lattice a = (0.1 - 0.7j): both signs: 1.95e-22  ok
+  2. Lemma P54 (a): |L_R j0 - 1|: 5.34e-23  ok
+  2. Lemma P54 (a): |L_R i0 - 0|: 2.61e-21  ok
+  2. Lemma P54 (a): |L_R i1 - 0|: 7.65e-20  ok
+  2. Lemma P54 (b): j0(a+1) + i0(a+1) - j0(a): 9.1e-24  ok
+     -T i0(a+1) + i1(a+1) - i0(a): 3.06e-23  ok
+     -(T/P) i0(a+1) - i1(a): 4.24e-22  ok
+  3. Lemma P55: spread of K[n_P]/n_R over three a (relative): 1.35e-22  ok
+     against kappa = x rho_+ Pi_R J_Q^3/(Pi_P J_P2^3) = (-0.44474659 + 1.0936632j) (relative): 2.17e-22  ok
+     kappa against (-P;P^2)/(x (-R;Q)) of v91 (relative): 3.33e-22  ok
+  4. Corollary: U_R(z) = Phi[U_P](a) at a = (0.37 + 0.1j) (relative): 1.2e-22  ok
+  4. Corollary: U_R(z) = Phi[U_P](a) at a = (0.6 - 0.05j) (relative): 9.6e-23  ok
+  4. points of order two, mu = -1 -> P (relative): 6.1e-23  ok
+  4. points of order two, mu = R -> -1 (relative): 1.78e-22  ok
+  4. points of order two, mu = -R -> -P (relative): 1.23e-22  ok
+ALL OK  (281 s)

@@ -1,0 +1,57 @@
+m. (m1), (m2), (m3) with B = 0.21 + 0.13i at three (x, d): 8.04e-33  ok
+m. Theorem 87 (a) d = (-1.0 + 0.0j): 1.85e-32  ok
+   Theorem 87 (b): 1.38e-32  ok
+   Theorem 87 (c) (Nahm sum with Appell-Lerch weights): 5.73e-33  ok
+   equation G_d(z) = 1 + (z/Q) G_d(z/Q) - (z/Q^2) G_d(z/Q^2) at three z: 6.48e-32  ok
+m. Theorem 87 (a) d = (0.4 + 0.9j): 1.23e-32  ok
+   Theorem 87 (b): 3.95e-32  ok
+   Theorem 87 (c) (Nahm sum with Appell-Lerch weights): 2.76e-32  ok
+   equation G_d(z) = 1 + (z/Q) G_d(z/Q) - (z/Q^2) G_d(z/Q^2) at three z: 8.32e-32  ok
+m. Theorem 87 (a) d = (-0.0974 + 0.698j): 1.08e-32  ok
+   Theorem 87 (b): 1.4e-32  ok
+   Theorem 87 (c) (Nahm sum with Appell-Lerch weights): 4.87e-33  ok
+   equation G_d(z) = 1 + (z/Q) G_d(z/Q) - (z/Q^2) G_d(z/Q^2) at three z: 1.36e-31  ok
+m. lattice z = -Q^-1: |G1 - G2|, |G2 - G3| (|G| = 0.08441): 7.65e-33  ok
+m. lattice z = -Q^0: |G1 - G2|, |G2 - G3| (|G| = 0.1834): 3.97e-33  ok
+m. lattice z = -Q^1: |G1 - G2|, |G2 - G3| (|G| = 0.6256): 9.52e-33  ok
+m. lattice z = -Q^2: |G1 - G2|, |G2 - G3| (|G| = 1.013): 1.76e-32  ok
+   off the lattice (z = 0.7 - 0.4i): |G1 - G2| = 1.3, |G2 - G3| = 0.89
+   G^(1) near its pole set: |G((1.94 - 0.551j) (1 + 1e-8))| = 2.09e+7
+   G^(2) near its pole set: |G((-1.94 + 0.551j) (1 + 1e-8))| = 2.08e+7
+   G^(3) near its pole set: |G((3.44 - 2.13j) (1 + 1e-8))| = 2.46e+7
+M4 x = (0.3 - 0.6j), a = (0.37 + 0.1j): |B0(1/2)| = 2.6e-23; |G| = 0.0724, 0.151, 0.0408; controls G2 - L[G2]: 0.17, G1 - L[G2]: 0.071; max of |G1 - L[G1]|, |G2 - L[G3]|, |G3 - L[G2]|: 6.77e-18  ok
+M4 x = (0.3 - 0.6j), a = (0.45 + 0.2j): |B0(1/2)| = 6.6e-24; |G| = 0.127, 0.301, 0.0757; controls G2 - L[G2]: 0.37, G1 - L[G2]: 0.11; max of |G1 - L[G1]|, |G2 - L[G3]|, |G3 - L[G2]|: 9.01e-19  ok
+M4 x = (0.3 - 0.6j), a = 0.5: |B0(1/2)| = 0.0; |G| = 0.0114, 0.0114, 0.0114; controls G2 - L[G2]: 6.9e-19, G1 - L[G2]: 6.9e-19; max of |G1 - L[G1]|, |G2 - L[G3]|, |G3 - L[G2]|: 6.92e-19  ok
+M4 x = (-0.4 - 0.7j), a = (0.6 - 0.05j): |B0(1/2)| = 9.4e-24; |G| = 0.0265, 0.0384, 0.00718; controls G2 - L[G2]: 0.038, G1 - L[G2]: 0.032; max of |G1 - L[G1]|, |G2 - L[G3]|, |G3 - L[G2]|: 2.84e-20  ok
+M4 x = (-0.4 - 0.7j), a = (0.1 - 0.7j): |B0(1/2)| = 1.0e-23; |G| = 0.00627, 0.00627, 0.00627; controls G2 - L[G2]: 2.4e-21, G1 - L[G2]: 2.4e-21; max of |G1 - L[G1]|, |G2 - L[G3]|, |G3 - L[G2]|: 2.84e-21  ok
+M5 x = (0.3 - 0.6j), z = (0.7 - 0.4j): smallest of the six other differences 0.14; G1(x+1) - G2(x), G2(x+1) - G1(x), G3(x+1) - G3(x): 1.94e-33  ok
+M5 x = (0.3 - 0.6j), z = (1.07 + 0.73j): smallest of the six other differences 0.125; G1(x+1) - G2(x), G2(x+1) - G1(x), G3(x+1) - G3(x): 1.7e-33  ok
+M5 x = (-0.4 - 0.7j), z = (0.7 - 0.4j): smallest of the six other differences 0.0991; G1(x+1) - G2(x), G2(x+1) - G1(x), G3(x+1) - G3(x): 1.44e-33  ok
+M5 x = (-0.4 - 0.7j), z = (1.07 + 0.73j): smallest of the six other differences 0.0721; G1(x+1) - G2(x), G2(x+1) - G1(x), G3(x+1) - G3(x): 2.5e-33  ok
+M6 Q = e^-eps, eps = 1/40, z = (0.7 - 0.4j): |G2 - 1| = 0.0202, |G1| = 1.63e+7, |G3| = 1.63e+7, |G1 - G3| = 9.2e-30
+M6 Q = e^-eps, eps = 1/40, z = (0.825 + 0.565j): |G2 - 1| = 0.0249, |G1| = 5.65e+6, |G3| = 5.65e+6, |G1 - G3| = 5.01e-37
+M6 Q = e^-eps, eps = 1/40, z = (2.0 + 0.5j): |G2 - 1| = 0.0485, |G1| = 6.44e+10, |G3| = 6.44e+10, |G1 - G3| = 1.06e-9
+M6 Q = e^-eps, eps = 1/40, z = (-0.5 + 0.3j): |G2 - 1| = 0.0156, |G1| = 1.01, |G3| = 1.01, |G1 - G3| = 3.96e-72
+M6 Q = e^-eps, eps = 1/80, z = (0.7 - 0.4j): |G2 - 1| = 0.0101, |G1| = 5.51e+12, |G3| = 5.51e+12, |G1 - G3| = 7.72e-61
+M6 Q = e^-eps, eps = 1/80, z = (0.825 + 0.565j): |G2 - 1| = 0.0125, |G1| = 7.48e+11, |G3| = 7.48e+11, |G1 - G3| = 2.49e-75
+M6 Q = e^-eps, eps = 1/80, z = (2.0 + 0.5j): |G2 - 1| = 0.025, |G1| = 1.22e+20, |G3| = 1.22e+20, |G1 - G3| = 1.45e-20
+M6 Q = e^-eps, eps = 1/80, z = (-0.5 + 0.3j): |G2 - 1| = 0.00752, |G1| = 1.01, |G3| = 1.01, |G1 - G3| = 1.51e-101
+M6 Q = e^-eps, eps = 1/120, z = (0.7 - 0.4j): |G2 - 1| = 0.00672, |G1| = 1.39e+18, |G3| = 1.39e+18, |G1 - G3| = 4.85e-92
+M6 Q = e^-eps, eps = 1/120, z = (0.825 + 0.565j): |G2 - 1| = 0.00832, |G1| = 7.41e+16, |G3| = 7.41e+16, |G1 - G3| = 9.22e-114
+M6 Q = e^-eps, eps = 1/120, z = (2.0 + 0.5j): |G2 - 1| = 0.0168, |G1| = 1.74e+29, |G3| = 1.74e+29, |G1 - G3| = 1.49e-31
+M6 Q = e^-eps, eps = 1/120, z = (-0.5 + 0.3j): |G2 - 1| = 0.00496, |G1| = 1.0, |G3| = 1.0, |G1 - G3| = 7.54e-132
+M6 z = (0.7 - 0.4j): |G2 - 1| at eps = 1/40, 1/80, 1/120: 0.02, 0.01, 0.0067; quadratic extrapolation to eps = 0, |lim - 1|: 6.18e-6  ok
+M6 z = (0.825 + 0.565j): |G2 - 1| at eps = 1/40, 1/80, 1/120: 0.025, 0.012, 0.0083; quadratic extrapolation to eps = 0, |lim - 1|: 9.89e-6  ok
+M6 z = (2.0 + 0.5j): |G2 - 1| at eps = 1/40, 1/80, 1/120: 0.049, 0.025, 0.017; quadratic extrapolation to eps = 0, |lim - 1|: 4.33e-5  ok
+M6 z = (-0.5 + 0.3j): |G2 - 1| at eps = 1/40, 1/80, 1/120: 0.016, 0.0075, 0.005; quadratic extrapolation to eps = 0, |lim - 1|: 1.47e-5  ok
+M6 Q = -e^-eps, eps = 1/40, z = 0.7 - 0.4i: G1, G2, G3 = (-0.39876946 + 0.87619248j), (-0.39876946 + 0.87619248j), (-0.40289698 + 0.89591562j) (the member at q = -1: 1 - 2z = -0.4 + 0.8i)
+M6 Q = -e^-eps, eps = 1/80, z = 0.7 - 0.4i: G1, G2, G3 = (-0.40706924 + 0.84394762j), (-0.40706924 + 0.84394762j), (-0.40707868 + 0.84397575j) (the member at q = -1: 1 - 2z = -0.4 + 0.8i)
+z1 eps = 0.02: max |G(1;q)| = 16.95 at |arg q|/2pi = 0.0912 (text 17.0, 0.091); max |G(-1;q)| = 8.447 (text 8.4)  ok
+z1 eps = 0.01: max |G(1;q)| = 49.88 at |arg q|/2pi = 0.0485 (text 49.9, 0.049); max |G(-1;q)| = 12.6 (text 12.6)  ok
+z1 eps = 0.005: max |G(1;q)| = 316.4 at |arg q|/2pi = 0.0277 (text 316, 0.028); max |G(-1;q)| = 17.84 (text 17.9)  ok
+z1 radial value at q = zeta e^-0.0025, zeta = 1: 1.0025; finite sum 1.0000 (text 1)
+z1 radial value at q = zeta e^-0.0025, zeta = -1: -0.9830; finite sum -1.0000 (text -1)
+z1 radial value at q = zeta e^-0.0025, zeta = (-0.5+0.866j): 4.0548+1.7625j; finite sum 4.0000+1.7321j (text (4+1.732j))
+z1 radial value at q = zeta e^-0.0025, zeta = (0.309+0.9511j): 9.6566+3.1060j; finite sum 9.3541+2.9919j (text (9.354+2.992j))
+z1 radial value at q = zeta e^-0.0025, zeta = (-0.809+0.5878j): 2.6608+6.0804j; finite sum 2.6459+5.7921j (text (2.646+5.792j))
+ALL OK  (1062 s)

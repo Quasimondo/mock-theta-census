@@ -14,3 +14,4 @@ Scripts for `docs/addendum-v88.md`: the formula of Theorem Y below the axis for 
 Uses `psi_star/v56/y1_below.py` (class `BelowY`: the formula of Theorem 38 for the kernel integral) and `psi_star/v55/k1_below.py` (class `Below`: Theorem 37); the q-Borel sums are computed here from Theorem 78.
 
 Run: `python3 family.py > run_log.txt`.
+- `check_v88.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v88.txt`. With `check_lib_v88.py`.

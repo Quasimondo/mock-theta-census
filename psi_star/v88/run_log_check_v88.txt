@@ -1,0 +1,90 @@
+1. Theorem 89: |f_mu(z) - Phi_y[g_nu](a)| relative; control with nu = e^{-2 pi i alpha/x}
+  x = (0.3 - 0.6j), c0 = 0.13+0.1i, khat = 0.333, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.4459, control 1.05; Theorem 89: 2.99e-23  ok
+  x = (0.3 - 0.6j), c0 = 0.13+0.1i, khat = 0.333, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.1261, control 1.09; Theorem 89: 2.62e-23  ok
+  x = (0.3 - 0.6j), c0 = -0.21+0.05i, khat = 0.417, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.4867, control 1.06; Theorem 89: 1.92e-23  ok
+  x = (0.3 - 0.6j), c0 = -0.21+0.05i, khat = 0.417, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.1439, control 1.01; Theorem 89: 4.6e-23  ok
+  x = (0.3 - 0.6j), c0 = 0.4-0.1i, khat = 0.667, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.4452, control 1.1; Theorem 89: 4.24e-23  ok
+  x = (0.3 - 0.6j), c0 = 0.4-0.1i, khat = 0.667, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.1546, control 0.972; Theorem 89: 7.72e-23  ok
+  x = (0.3 - 0.6j), c0 = 0 (y=-q), khat = 0.5, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.3354, control 1.0; Theorem 89: 4.41e-23  ok
+  x = (0.3 - 0.6j), c0 = 0 (y=-q), khat = 0.5, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.08959, control 1.11; Theorem 89: 7.85e-23  ok
+  x = (0.3 - 0.6j), c0 = -x/2 (y=-q^1/2), khat = 0.0, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.5868, control 1.07; Theorem 89: 6.58e-23  ok
+  x = (0.3 - 0.6j), c0 = -x/2 (y=-q^1/2), khat = 0.0, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.173, control 1.04; Theorem 89: 6.22e-23  ok
+  x = (0.3 - 0.6j), c0 = 1/2-x/2 (y=q^1/2), khat = 0.0, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.6825, control 1.08; Theorem 89: 9.55e-23  ok
+  x = (0.3 - 0.6j), c0 = 1/2-x/2 (y=q^1/2), khat = 0.0, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.204, control 1.04; Theorem 89: 1.3e-22  ok
+  x = (0.3 - 0.6j), c0 = 1, khat = 0.5, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.3354, control 1.0; Theorem 89: 1.01e-22  ok
+  x = (0.3 - 0.6j), c0 = 1, khat = 0.5, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.08959, control 1.11; Theorem 89: 8.47e-23  ok
+  x = (-0.4 - 0.7j), c0 = 0.13+0.1i, khat = 0.357, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.5443, control 0.956; Theorem 89: 4.13e-23  ok
+  x = (-0.4 - 0.7j), c0 = 0.13+0.1i, khat = 0.357, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.1448, control 0.278; Theorem 89: 8.24e-23  ok
+  x = (-0.4 - 0.7j), c0 = -0.21+0.05i, khat = 0.429, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.5394, control 0.986; Theorem 89: 2.74e-23  ok
+  x = (-0.4 - 0.7j), c0 = -0.21+0.05i, khat = 0.429, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.1527, control 0.266; Theorem 89: 9.19e-23  ok
+  x = (-0.4 - 0.7j), c0 = 0.4-0.1i, khat = 0.643, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.621, control 0.921; Theorem 89: 5.17e-23  ok
+  x = (-0.4 - 0.7j), c0 = 0.4-0.1i, khat = 0.643, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.158, control 0.293; Theorem 89: 8.39e-23  ok
+  x = (-0.4 - 0.7j), c0 = 0 (y=-q), khat = 0.5, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.3877, control 0.972; Theorem 89: 5.19e-23  ok
+  x = (-0.4 - 0.7j), c0 = 0 (y=-q), khat = 0.5, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.1055, control 0.271; Theorem 89: 9.57e-23  ok
+  x = (-0.4 - 0.7j), c0 = -x/2 (y=-q^1/2), khat = 0.0, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.7306, control 0.962; Theorem 89: 1.15e-22  ok
+  x = (-0.4 - 0.7j), c0 = -x/2 (y=-q^1/2), khat = 0.0, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.1975, control 0.276; Theorem 89: 1.1e-22  ok
+  x = (-0.4 - 0.7j), c0 = 1/2-x/2 (y=q^1/2), khat = 0.0, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.7753, control 0.967; Theorem 89: 7.63e-23  ok
+  x = (-0.4 - 0.7j), c0 = 1/2-x/2 (y=q^1/2), khat = 0.0, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.2121, control 0.274; Theorem 89: 9.1e-23  ok
+  x = (-0.4 - 0.7j), c0 = 1, khat = 0.5, a = (0.37 + 0.1j), alpha = (0.2 + 0.1j): |f| = 0.3877, control 0.972; Theorem 89: 1.28e-22  ok
+  x = (-0.4 - 0.7j), c0 = 1, khat = 0.5, a = (0.6 - 0.05j), alpha = (-0.33 + 0.27j): |f| = 0.1055, control 0.271; Theorem 89: 2.31e-22  ok
+2. Lemma P56 at x = (0.3 - 0.6j), c0 = 0.13+0.1i: |nu_y (J0 - J1) - 1|: 5.93e-23  ok
+   shift relation J1 = e^(pi i x)(z/E)[J0(v+b) + e^(pi i x) J0(v+2b)] (relative): 7.18e-23  ok
+   L_E j0 - 1: 8.74e-23  ok
+3. Lemma P57 (a) at x = (0.3 - 0.6j), c0 = 0.13+0.1i: |L_E i0| (|i0| = 1.66): 1.28e-22  ok
+3. Lemma P57 (a) at x = (0.3 - 0.6j), c0 = 0.13+0.1i: |L_E i1| (|i1| = 18.0): 1.77e-20  ok
+   Lemma P57 (b) j0(a+1) + i0(a+1) - j0(a): 2.48e-24  ok
+   Lemma P57 (b) -T i0(a+1) + i1(a+1) - i0(a): 5.92e-23  ok
+   Lemma P57 (b) (wt T/P) i0(a+1) - i1(a): 5.29e-23  ok
+2. Lemma P56 at x = (0.3 - 0.6j), c0 = 1/2-x/2: |nu_y (J0 - J1) - 1|: 8.07e-23  ok
+   shift relation J1 = e^(pi i x)(z/E)[J0(v+b) + e^(pi i x) J0(v+2b)] (relative): 4.97e-23  ok
+   L_E j0 - 1: 5.3e-23  ok
+3. Lemma P57 (a) at x = (0.3 - 0.6j), c0 = 1/2-x/2: |L_E i0| (|i0| = 2.58): 1.49e-22  ok
+3. Lemma P57 (a) at x = (0.3 - 0.6j), c0 = 1/2-x/2: |L_E i1| (|i1| = 2.51): 1.98e-21  ok
+   Lemma P57 (b) j0(a+1) + i0(a+1) - j0(a): 3.48e-23  ok
+   Lemma P57 (b) -T i0(a+1) + i1(a+1) - i0(a): 2.25e-22  ok
+   Lemma P57 (b) (wt T/P) i0(a+1) - i1(a): 5.11e-22  ok
+2. Lemma P56 at x = (-0.4 - 0.7j), c0 = 0.13+0.1i: |nu_y (J0 - J1) - 1|: 1.57e-23  ok
+   shift relation J1 = e^(pi i x)(z/E)[J0(v+b) + e^(pi i x) J0(v+2b)] (relative): 8.62e-23  ok
+   L_E j0 - 1: 1.41e-22  ok
+3. Lemma P57 (a) at x = (-0.4 - 0.7j), c0 = 0.13+0.1i: |L_E i0| (|i0| = 0.751): 8.4e-23  ok
+3. Lemma P57 (a) at x = (-0.4 - 0.7j), c0 = 0.13+0.1i: |L_E i1| (|i1| = 9.02): 6.45e-21  ok
+   Lemma P57 (b) j0(a+1) + i0(a+1) - j0(a): 7.07e-24  ok
+   Lemma P57 (b) -T i0(a+1) + i1(a+1) - i0(a): 4.5e-23  ok
+   Lemma P57 (b) (wt T/P) i0(a+1) - i1(a): 4.74e-22  ok
+2. Lemma P56 at x = (-0.4 - 0.7j), c0 = 1/2-x/2: |nu_y (J0 - J1) - 1|: 8.55e-23  ok
+   shift relation J1 = e^(pi i x)(z/E)[J0(v+b) + e^(pi i x) J0(v+2b)] (relative): 6.1e-23  ok
+   L_E j0 - 1: 8.84e-23  ok
+3. Lemma P57 (a) at x = (-0.4 - 0.7j), c0 = 1/2-x/2: |L_E i0| (|i0| = 1.05): 6.57e-23  ok
+3. Lemma P57 (a) at x = (-0.4 - 0.7j), c0 = 1/2-x/2: |L_E i1| (|i1| = 1.3): 3.5e-20  ok
+   Lemma P57 (b) j0(a+1) + i0(a+1) - j0(a): 1.01e-23  ok
+   Lemma P57 (b) -T i0(a+1) + i1(a+1) - i0(a): 5.78e-23  ok
+   Lemma P57 (b) (wt T/P) i0(a+1) - i1(a): 9.54e-23  ok
+4. Lemma P58 at x = (0.3 - 0.6j): I on the line turned by 0.15 against the line of v55 (relative): 0.0  ok
+   J0 on the line turned by 0.15 against the line of v56 (relative): 0.0  ok
+   J0 with L = 8 against L = 12 (relative): 0.0  ok
+4. Lemma P58 at x = (-0.4 - 0.7j): I on the line turned by 0.15 against the line of v55 (relative): 0.0  ok
+   J0 on the line turned by 0.15 against the line of v56 (relative): 0.0  ok
+   J0 with L = 8 against L = 12 (relative): 0.0  ok
+5. Lemma P59 at x = (0.3 - 0.6j), c0 = 0: spread of K_y[n_P]/n_Q over three a (relative): 1.58e-22  ok
+   against the closed form (wt P;P^2)/(x(-E;Q)) (relative): 4.37e-23  ok
+   step 2: kappa_y e_P(-T) - e_Q(z) (relative, |e_Q| = 0.0715): 1.46e-22  ok
+5. Lemma P59 at x = (0.3 - 0.6j), c0 = 0.13+0.1i: spread of K_y[n_P]/n_Q over three a (relative): 1.65e-22  ok
+   against the closed form (wt P;P^2)/(x(-E;Q)) (relative): 3.58e-23  ok
+   against kappa_0 (wt P;P^2)(-1;Q)/((P;P^2)(-E;Q)) (relative): 4.57e-23  ok
+   step 2: kappa_y e_P(-T) - e_Q(z) (relative, |e_Q| = 0.0994): 1.83e-22  ok
+5. Lemma P59 at x = (0.3 - 0.6j), c0 = 1/2-x/2: spread of K_y[n_P]/n_Q over three a (relative): 1.99e-22  ok
+   against the closed form (wt P;P^2)/(x(-E;Q)) (relative): 1.64e-22  ok
+   against kappa_0 (wt P;P^2)(-1;Q)/((P;P^2)(-E;Q)) (relative): 1.17e-22  ok
+   step 2: kappa_y e_P(-T) - e_Q(z) (relative, |e_Q| = 0.154): 1.29e-22  ok
+5. Lemma P59 at x = (-0.4 - 0.7j), c0 = 0: spread of K_y[n_P]/n_Q over three a (relative): 1.22e-22  ok
+   against the closed form (wt P;P^2)/(x(-E;Q)) (relative): 8.6e-23  ok
+   step 2: kappa_y e_P(-T) - e_Q(z) (relative, |e_Q| = 0.0681): 1.03e-22  ok
+5. Lemma P59 at x = (-0.4 - 0.7j), c0 = 0.13+0.1i: spread of K_y[n_P]/n_Q over three a (relative): 9.16e-23  ok
+   against the closed form (wt P;P^2)/(x(-E;Q)) (relative): 1.03e-22  ok
+   against kappa_0 (wt P;P^2)(-1;Q)/((P;P^2)(-E;Q)) (relative): 2.09e-23  ok
+   step 2: kappa_y e_P(-T) - e_Q(z) (relative, |e_Q| = 0.0956): 5.19e-23  ok
+5. Lemma P59 at x = (-0.4 - 0.7j), c0 = 1/2-x/2: spread of K_y[n_P]/n_Q over three a (relative): 1.97e-22  ok
+   against the closed form (wt P;P^2)/(x(-E;Q)) (relative): 1.08e-22  ok
+   against kappa_0 (wt P;P^2)(-1;Q)/((P;P^2)(-E;Q)) (relative): 5.59e-23  ok
+   step 2: kappa_y e_P(-T) - e_Q(z) (relative, |e_Q| = 0.139): 4.92e-23  ok
+ALL OK  (471 s)

@@ -8,3 +8,4 @@ Requires: Python 3 with mpmath. Uses `psi_star/v55/k1_below.py` and `psi_star/v5
 |---|---|---|
 | `pair_law.py` | 25 digits, x = 0.3 − 0.6i and −0.4 − 0.7i. (1) Theorem 88 at five a (two on the lattice) and four directions, with ν = e^{2πiα/x} and, as control, e^{−2πiα/x}. (2) Lemma P54: the six relations of j₀, i₀, i₁. (3) Lemma P55 with the constant κ♮; the flat solution. (4) The elliptic factors and the differences of the sums. (5) The lattice: Φ♮[G(P)] = G(R) and the rows of M on V₊. | 3 min |
 | `run_log.txt` | complete output | |
+- `check_v87.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v87.txt`. Uses `../v88/check_lib_v88.py`.

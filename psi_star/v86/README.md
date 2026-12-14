@@ -10,3 +10,4 @@ Requires: Python 3 with mpmath. Part 3 uses `psi_star/v35` (the kernel and state
 | `law_q.py long` | additionally Q → −1 at two z for the three solutions (500 digits) | 20 min more |
 | `run_log.txt` | complete output of the short run | |
 | `run_log_long.txt` | the session run for Q → −1 (same class `Side`; the direction sets were C₂, C₁ and one further symmetric mean) | |
+- `check_v86.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v86.txt`. Uses `../v88/check_lib_v88.py`.
