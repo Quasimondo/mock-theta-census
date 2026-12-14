@@ -1,5 +1,6 @@
 # Comparison of the dual factor lemmas (P238 of v210, P268 of v218, P292 of v228) with
 # S. Garoufalidis, R. Kashaev, "Resurgence of Faddeev's quantum dilogarithm", arXiv:2008.12465v2.
+# Part D: the same for M. Aljanabi, K. Mondal, arXiv:2611.36965v1.
 # Numerical checks of the dictionary. Double precision (numpy); Laplace integrals by Gauss-Legendre
 # quadrature on panels; the sums over n cut at N = 2000 with the tail of sum 1/n^2 added at s = 0.
 import numpy as np, mpmath as mp, sys, time
@@ -88,6 +89,39 @@ jump = np.log(1 + np.exp((zG - 1j * pi) / tG))
 print("    tau = 0.4 + 0.6i; line at %.2f deg, next at %.2f deg; |log(1 + e^(z/tau) q~^(1/2))| = %.4f" % (np.degrees(wall), np.degrees(nxt), abs(jump)))
 print("    |f_1 - f_0 - log(...)| = %.1e;  |f_0 - f_1 - log(...)| (as printed in (23)) = %.4f" % (abs(f1 - f0 - jump), abs(f0 - f1 - jump)))
 ok = ok and abs(f1 - f0 - jump) < 1e-9 and abs(f0 - f1 - jump) > 0.01
+print("D. Aljanabi-Mondal, arXiv:2611.36965v1: Proposition 3.1 and Theorem 3.8, formula (3.10), in their variables")
+def e1(x): return np.exp(2j * pi * x)
+def BAM(xi, r1, r2):          # their Proposition 3.1, sum over n != 0 cut at N with the tail added at xi = 0
+    full = li2(e1(r2)) + li2(e1(-r2)) if r2 % 1 else pi**2 / 3
+    tot = np.sum(e1(n * r2) / n**2 / (1 - e1(r1) * np.exp(-xi[None, :] / n)) + e1(-n * r2) / n**2 / (1 - e1(r1) * np.exp(xi[None, :] / n)), axis=0)
+    tl = full - np.sum(e1(n * r2) / n**2 + e1(-n * r2) / n**2)
+    return (tot + tl / (1 - e1(r1))) / (2j * pi)
+def fAM(r1, r2, tA):
+    tot = 0j
+    for k in range(4000):
+        x = e1((k + r2) * tA - r1)
+        tot += np.log(1 - x)
+        if abs(x) < 1e-18: break
+    return tot
+for tau, uh, r2 in [(0.3 * np.exp(1j * pi / 3), pi / 3, 0.0), (0.2 * np.exp(1j * pi / 6), 2.0, 0.0), (0.3 * np.exp(1j * pi / 3), pi / 3, 0.5), (0.3 * np.exp(1j * pi / 3), 4.0, 0.3)]:
+    tA = 1j * tau / pi; r1 = -uh / (2 * pi)                # Re tA < 0, Im tA > 0; e(-r1) = e^{i u-hat}
+    a = (-1 / tA).real; r, w = nodes(40 / a)
+    Spi = -np.sum(w * np.exp(r / tA) * BAM(-r, r1, r2))    # Laplace integral over the negative axis
+    lhs = li2(e1(-r1)) / (2j * pi * tA) - (r2 - 0.5) * np.log(1 - e1(-r1)) + Spi
+    rho1 = r2 % 1; rho2 = -r1 - np.ceil(-r1) + 1           # {-S r}
+    rhs = fAM(r1, r2, tA) - fAM(rho1, rho2, -1 / tA)
+    d = close(lhs, rhs)
+    extra = ""
+    if r2 == 0.0:
+        z = np.exp(1j * uh)
+        quot = poch(np.exp(-pi * uh / tau), np.exp(-2 * pi**2 / tau)) / poch(z, np.exp(-2 * tau))
+        dq = close(-rhs, np.log(quot))
+        # their Borel transform against rho-hat: -B(psi)(xi) d xi = rho-hat(z, s) ds with xi = i s/pi
+        sv = np.array([0.3, 1.1 + 0.4j, 2.5j]); db = np.max(np.abs(-BAM(1j * sv / pi, r1, 0.0) * 1j / pi - rho(z, sv, 1)))
+        extra = ";  -(f_r - f_{-Sr}) against log of our quotient: %.1e;  -B(psi) dxi/ds against rho-hat: %.1e" % (dq, db)
+        ok = ok and dq < 1e-10 and db < 1e-10
+    print("    tau = %.4f%+.4fi, u-hat = %.4f, r2 = %.1f: (3.10): %.1e%s" % (tau.real, tau.imag, uh, r2, d, extra))
+    ok = ok and d < 1e-8
 print("time %.0f s" % (time.time() - t0))
 print("all checks passed: %s" % ok)
 sys.exit(0 if ok else 1)

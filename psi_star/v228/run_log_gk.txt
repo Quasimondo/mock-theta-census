@@ -25,5 +25,10 @@ C. The residues of G (formula (10) of the paper) and the jump across one line (f
     n =  3, m =  1: residue/C_n = -1.000000000000-1.3e-16i
     tau = 0.4 + 0.6i; line at 80.02 deg, next at 86.86 deg; |log(1 + e^(z/tau) q~^(1/2))| = 0.0257
     |f_1 - f_0 - log(...)| = 4.6e-17;  |f_0 - f_1 - log(...)| (as printed in (23)) = 0.0513
-time 8 s
+D. Aljanabi-Mondal, arXiv:2611.36965v1: Proposition 3.1 and Theorem 3.8, formula (3.10), in their variables
+    tau = 0.1500+0.2598i, u-hat = 1.0472, r2 = 0.0: (3.10): 2.0e-14;  -(f_r - f_{-Sr}) against log of our quotient: 6.0e-16;  -B(psi) dxi/ds against rho-hat: 6.9e-16
+    tau = 0.1732+0.1000i, u-hat = 2.0000, r2 = 0.0: (3.10): 9.9e-16;  -(f_r - f_{-Sr}) against log of our quotient: 0.0e+00;  -B(psi) dxi/ds against rho-hat: 5.2e-16
+    tau = 0.1500+0.2598i, u-hat = 1.0472, r2 = 0.5: (3.10): 5.6e-16
+    tau = 0.1500+0.2598i, u-hat = 4.0000, r2 = 0.3: (3.10): 4.0e-14
+time 9 s
 all checks passed: True
