@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 81 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 82 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -95,6 +95,7 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | The Mordell integral μ(c) by quadrature with breakpoints at |s| ≤ 2 only, used at c − k − ½ for k up to 13 (Lemma P10 (ii), v55): the integrand peaks near s ≈ Re(c)/|Im x|, far outside, and the result was off by 10¹⁰ times its size; with breakpoints to |s| = 40 it passes | v55 (9 Dec 2026) | pattern A: place quadrature breakpoints from where the integrand is large, which moves with the parameter |
 | python-flint's `acb.polylog(s, z)` is a method of its first argument: `acb.polylog(acb(2), w)` computes Li_w(2), not Li₂(w); the certified boundary minimum of Lemma P240 came out 0.88 instead of 0.2892 and the winding number 0 | v210 (14 Dec 2026) | in python-flint write `w.polylog(2)`; compare one value with mpmath before a certified run |
 | The logarithm of a product (w; −Q)_∞ on |w| = 1 taken as the principal logarithm of the whole product: it differs from the analytic branch of the formula by multiples of 2πi, and the Bernoulli remainder of Lemma P257 came out 10¹⁸ times too large | v215 (14 Dec 2026) | take the logarithm of a product as the sum of the principal logarithms of its factors |
+| A q-series stopped when the term fell below 10⁻²⁵ times the partial sum, where the sum (g_i at σ < 0, of size e^{−0.2/t}) is exponentially smaller than its largest terms (e^{0.44/t}): the values depended on the working precision and on the rounding of τ | v217 (14 Dec 2026) | where cancellation is expected, set the precision and the stopping rule from the largest term, and check that the value is stable under a change of precision |
 
 ### 5. Conventions and reading (patterns B, E)
 

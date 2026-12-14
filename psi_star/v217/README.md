@@ -10,3 +10,4 @@ Addendum: `docs/addendum-v217.md` (Lemmas P265 to P267, Theorem 230, Corollary 8
   - Part E: t log|O(q)| on the circle at t = 0.01, outside the sectors of Theorem 230.
 
 Run: `python3 circle.py > run_log.txt`. The log ends with "all checks passed: True".
+- `check_v217.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v217.txt`.

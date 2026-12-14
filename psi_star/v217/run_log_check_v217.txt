@@ -1,0 +1,24 @@
+Part A. Lemma P265
+OK   P265: (S - pi^2/(6k^2|y|))/(t^(-1/2) log(1/t)) <= 0.120 over 750 (t, beta) (random and near h/k, k <= 5)
+OK   P265: |1/(1 - e^-w) - 1/w| <= 0.967 on Re w > 0, |Im w| <= pi (grid)
+Part B. Lemma P266
+OK   P266: max (Re Phi_i - s Im Phi_i)/(1 + s^2) on |u| <= 14, 0 <= s <= 60 = 0.0263 <= 0.035
+OK   P266: the arithmetic of the four cases (interval table, 0.749, 0.753, 9.39, negative discriminant); the three bounds / (1+s^2) at most 0.0294, 0.0278, 0.0032  0 false
+Part C. Lemma P267 (c)
+OK   P267 (c): max of Re Phi_1 - s Im Phi_1 - (pi^2/12 + (pi/6)|s| e^(-pi/(2|s|))) on |u| <= 30, |s| <= 60 = -2.88e-11 <= 0
+OK   P267 (c): b(1), b(sqrt15), b(15) = 0.466, 0.136, 0.035 (text 0.466, 0.136, 0.035)
+Part D. Lemma P267 (b) and section 5
+OK   P267 (b): g_i in the wide sector, |g/lead - 1 - beta_1 tau|/|tau|^2 at sigma = 6, 10, 14 (t = 0.002): 0.143, 0.145, 0.148
+OK   P267 (b): t log|g_i| at sigma < 0: -0.203, -0.203, -0.097, -0.062, -0.035, -0.014 (below 0.035; equal to sigma V/(2(1+sigma^2)) to 0.003 for sigma = -0.5 to -8, larger beyond; the table of sec. 5 has -0.157 at sigma = -0.5)
+OK   P267 (c), sec. 5 item 1 (ii): t log|g_1| at sigma = 1 .. 15: 0.2466, 0.0986, 0.0289, 0.0075, 0.0033, 0.0021 (below b(sigma), close to pi^2/(20(1+sigma^2)))
+Part E. Theorem 230 (a)
+OK   Thm 230 (a): largest t log|O(q)| outside the sectors at t = 0.01 is 0.0563 at theta = 2.096 (2pi/3 = 2.094; pi^2/180 = 0.0548 plus the t^(-1/2)log(1/t) term)
+    near pi/3, pi/4, 2pi/5: pi/4: -0.0015, pi/3: 0.0036, 2pi/5: 0.0206
+OK   Thm 230 (a), (b): the cases k = 1, 2, 3, >= 4 of the proof (pi^2/180, /192, /432, /192), (1 + Lambda^2)^(1/2) = 15, 0.035/4
+Part F. Corollary 81
+OK   Cor 81: max ((pi/6) sigma - pi^2/6)/(1 + sigma^2) = 0.0407 at sigma = 6.44 < pi^2/180
+OK   Cor 81: theta_4(e^-tau) = (pi/tau)^(1/2) sum e^(-pi^2 (n+1/2)^2/tau) at two tau
+OK   Cor 81: largest t log|theta_4 O| outside the sectors at -1, +-i (t = 0.01) = 0.0489
+
+14/14 checks passed; 27 s
+ALL OK

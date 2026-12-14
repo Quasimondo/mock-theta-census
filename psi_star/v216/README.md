@@ -10,3 +10,4 @@ Addendum: `docs/addendum-v216.md` (Lemmas P260 to P264, Theorems 228, 229, Corol
   - Part E: the order 3: Lemma P264, Theorem 228 on the radius, the closed forms of v48.
 
 Run: `python3 orders36.py > run_log.txt`. The log ends with "all checks passed: True".
+- `check_v216.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v216.txt`.

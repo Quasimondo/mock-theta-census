@@ -1700,7 +1700,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - STILL NEEDED for a bound of O on the rest of the circle below e^{V/(16t)}: (i) P186 (b) of v189 (decay of the majorant away from the root) for k = 2, 3: pi^2/(12 k^2 t sqrt(1+sigma^2)); fine with lambda = sqrt15; (ii) at q = +-1 the majorant needs sigma > 12.9, so the sector lemmas of v189/v190 at +-1 are needed with a larger lambda (their proofs use sqrt15 in a few constants); (iii) k >= 4: majorant at the root <= pi^2/(192 t) = 0.0514/t, enough.
 - Pitfalls: product check with base Q^3 on the unit circle at sigma = 3.8 fails at t = 0.002 (beyond-all-orders term); mpc values as dict keys fail (use integer keys).
 - Pointers updated: v48 (N = 3, N = 6), v215 (item on orders 3, 6), note v4, draft v2 (html, pdf), open-questions, main-results.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v216.py`; no gap).
 - (numbers of v217 used: Theorem 230, Lemmas P265 to P267, Corollary 81)
 
 **v217 (11 Dec 2026): O on the whole circle. Script `psi_star/v217/circle.py` (9 checks, 13 s; mpmath, numpy).**
@@ -1712,7 +1712,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - VERIFIED, NOT PROVED: t log|g_1(tau)| = pi^2/(20(1+sigma^2)) for sigma up to 15 (the expansion at q = 1 seems to hold in the whole wide sector; proof would need a turned line, direction arg(tau)/2); t log|g_i| = sigma V/(2(1+sigma^2)) for sigma < 0.
 - LEFT for Conjecture 2: the series at q = -1 cut with error below e^{(sqrt V/2) sqrt n} on the arc 0 <= |sigma| <= Lambda (the term e^{sigma V/(2t(1+sigma^2))} is above e^{V/(16t)} for 0.13 < sigma < 7.9); the series P at +-i for the exact remainder V_1.
 - Pointers updated: v189 (remark after P186), v215, v216, open-questions, the note v4, the draft v2.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v217.py`; no gap).
 - (numbers of v218 used: Theorem 231, Lemmas P268 to P271, Corollary 82)
 
 **v218 (11 Dec 2026): the series at q = -1 cut at floor(sqrt(n)/2) terms; c(n) down to the fourth roots. Script `psi_star/v218/cut.py` (11 checks, 26 s; python-flint, numpy, mpmath).**
