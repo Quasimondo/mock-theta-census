@@ -1,0 +1,50 @@
+A. Lemma P293: the line uh = pi/3 + lam e^{i pi/12} is a line of descent for phi = pi/12 and phi = pi/2
+ok   A1 phi = pi/12: h'' >= 0.1 on |lam| <= 0.5   20 intervals, smallest 0.05, smallest certified h'' - 0.1 = 0.201
+ok   A2 phi = pi/12: h >= 0.05 min(lam^2, |lam|) on 0.5 <= |lam| <= 13   66 + 336 intervals, smallest 0.00781, smallest certified difference 0.0005
+ok   A3 phi = pi/12: h'(13) >= 0.05, -h'(-13) >= 0.05, h(13), h(-13) >= 0.65   h'(13) = 12.049, -h'(-13) = 5.770, h(13) = 75.07, h(-13) = 34.01
+ok   A1 phi = pi/2: h'' >= 0.1 on |lam| <= 0.5   20 intervals, smallest 0.05, smallest certified h'' - 0.1 = 0.513
+ok   A2 phi = pi/2: h >= 0.05 min(lam^2, |lam|) on 0.5 <= |lam| <= 13   62 + 60 intervals, smallest 0.0312, smallest certified difference 0.0024
+ok   A3 phi = pi/2: h'(13) >= 0.05, -h'(-13) >= 0.05, h(13), h(-13) >= 0.65   h'(13) = 6.360, -h'(-13) = 3.127, h(13) = 40.98, h(-13) = 19.86
+ok   A4 the tail: for |Y| >= 12 sin(pi/12): h'' >= cos(al)(3/4 - coth(|Y|/2)/4) - |sin al|/(4(cosh Y - 1)) > 0, al = pi/12 and -pi/3   Y = 3.1058, the bounds 0.4540, 0.2170
+B. numerical checks
+ok   B1 the saddle: Phi(-pi/6) = iV/2, -Phi'' = (sqrt(3)/2) e^{i pi/6}, A F_2^{-1/2} = (2/sqrt 3)^{1/2}   5.6e-17, 5.8e-17
+   smallest h/min(lam^2, |lam|) on |lam| <= 40, by direction (degrees): 15: 0.074 (lam = -1.91), min h'' = -1.13; 20: 0.118 (lam = -1.93), min h'' = -1.11; 30: 0.203 (lam = -1.96), min h'' = -1.07; 45: 0.317 (lam = -2.04), min h'' = -1.01; 60: 0.407 (lam = -2.18), min h'' = -0.93; 75: 0.385 (lam = 1.00), min h'' = -0.86; 85: 0.351 (lam = 1.00), min h'' = -0.81; 89: 0.334 (lam = 1.00), min h'' = -0.79; 90: 0.330 (lam = 1.00), min h'' = -0.79
+ok   B2 h from the continued Phi against h'' integrated twice; h >= 0.05 min(lam^2, |lam|) on the grid (9 directions)   largest relative difference 5.7e-08; smallest quotient 0.0737
+   the integral over L against the series, both times e^{-iV/(2 tau)}; the factor B_theta on L
+   |tau|   phi       |p|        (K_+ + i K_-) e^{-iV/(2 tau)} (series)   integral/(K_+ + i K_-) - 1   integral/K_+ - 1   max|B - 1|/|tau|   factors of (z; Q)
+   0.25   15.0000   2.75e-17   +0.8219733489 -0.3067704926i            7.7e-16                      3.4e-01            0.605              99
+   0.15   30.0000   1.79e-25   +1.0675372024 +0.0112157320i            4.2e-16                      3.3e-02            0.650              184
+   0.20   60.0000   1.92e-11   +1.1082693692 -0.0332631762i            7.9e-16                      1.2e-02            0.662              239
+   0.35   70.0000   6.48e-05   +1.1811834424 -0.0073184969i            2.9e-16                      6.0e-02            0.649              200
+   0.10   85.0000   1.84e-04   +1.0911128761 -0.0016751389i            1.2e-15                      4.0e-05            0.702              2741
+   0.20   87.3256   1.00e-01   +1.1153883307 +0.0007341382i            5.2e-15                      5.9e-03            0.719              2560
+   0.30   89.0000   5.63e-01   +1.1415042308 +0.0163830964i            1.8e-14                      3.1e-02            0.734              4562
+   0.50   89.0000   7.09e-01   +1.1745784007 +0.0663239692i            2.0e-14                      1.1e-01            0.715              2737
+ok   B3 the integral of M over L equals K_+ + i K_- (8 points, |p| up to 0.71); B_theta - 1 = O(|tau|) on L   largest difference 2.0e-14, largest |B - 1|/|tau| = 0.734   [11 s]
+   beta_j: +1.00000+0.00000i, +0.00000-0.13632i, -0.13892+0.00000i, +0.00000+0.29003i, +0.86888+0.00000i
+   Theorem 238 (c): r_+ = K_+ / ((2/sqrt 3)^{1/2} e^{iV/(2 tau)});  d_J = |r_+ - sum_{j<J} beta_j tau^j| / |tau|^J
+   |tau|    phi (deg)   |p|        d_1      d_2      d_3      d_4      |beta_1| .. |beta_4| = 0.136 0.139 0.290 0.869
+   0.200    60.0000    1.92e-11   0.1612   0.1874   0.4140   1.2643
+   0.100    60.0000    3.70e-22   0.1497   0.1681   0.3790   1.2213
+   0.050    60.0000    1.37e-43   0.1427   0.1528   0.3329   1.0442
+   0.200    87.3256    1.00e-01   0.1847   0.2536   0.6442   2.1909
+   0.100    88.6632    1.00e-01   0.1547   0.1841   0.4525   1.6381
+   0.050    89.3316    1.00e-01   0.1441   0.1562   0.3452   1.1044
+   0.200    89.1952    5.00e-01   0.1865   0.2601   0.6695   2.2994
+   0.100    89.5976    5.00e-01   0.1547   0.1843   0.4546   1.6547
+   0.050    89.7988    5.00e-01   0.1441   0.1562   0.3453   1.1045
+   0.200    89.5000    6.50e-01   0.1868   0.2612   0.6738   2.3180
+   0.100    89.8000    7.09e-01   0.1548   0.1844   0.4551   1.6583
+ok   B4 K_+ = (2/sqrt 3)^{1/2} e^{iV/(2 tau)} (sum_{j<J} beta_j tau^j + O(|tau|^J)), J = 1..4, at 11 points (a fixed direction, horocycles |p| = 0.1 and 0.5, near the axis)   [23 s]
+   Corollary 93: the dual factor.  F = O(-q) / ((1+i)/2 (2/sqrt 3)^{1/2} e^{iV/(2 tau)} sum_{j<5} beta_j tau^j)  against  O(-p) = e_1 + i o_1
+   |tau|    phi (deg)   |p|        |O(-p) - 1|   |F - O(-p)|   |F - 1|      |G(i; q)/(...) - e_1(p)|   |G(-i; q)/(...) + o_1(p)|
+   0.200    87.3256    1.00e-01   9.928e-02     8.45e-03      9.30e-02     2.78e-03                   5.71e-03
+   0.100    88.6632    1.00e-01   9.834e-02     9.03e-05      9.83e-02     7.75e-05                   3.13e-05
+   0.050    89.3316    1.00e-01   1.009e-01     1.59e-06      1.01e-01     1.46e-06                   1.47e-07
+   0.200    89.1952    5.00e-01   4.489e-01     7.60e-03      4.41e-01     2.54e-03                   5.13e-03
+   0.100    89.5976    5.00e-01   3.405e-01     8.85e-05      3.40e-01     7.48e-05                   1.46e-05
+   0.050    89.7988    5.00e-01   6.107e-01     2.09e-06      6.11e-01     1.41e-06                   7.88e-07
+   0.200    89.5000    6.50e-01   5.834e-01     7.34e-03      5.76e-01     2.36e-03                   5.17e-03
+   0.100    89.8000    7.09e-01   4.430e-01     7.94e-05      4.43e-01     6.54e-05                   1.45e-05
+ok   B5 O(-q), G(i; q), G(-i; q) carry O(-p), e_1(p), -o_1(p) on the leading exponential (8 points; tolerance 9 |beta_5| |tau|^5 + 9 e^{-V sin(phi)/|tau|})   [23 s]
+all checks passed: True
