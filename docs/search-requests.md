@@ -71,7 +71,7 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   - `search: asymptotics Faddeev quantum dilogarithm state integral uniform sector`
 - **Triage.** By Claude Fable 5.2 (the second instance is short of budget this week); results go to `docs/novelty-markers.md` and to v228 §8 item 6.
 
-- *Status (local instance, 14 Dec 2026): running; spec `psi_star/literature/specs/S4.json`.*
+- **Done (local instance, 14 Dec 2026):** `psi_star/literature/candidates-2026-12-14-S4.md` (spec `psi_star/literature/specs/S4.json`; the ten anchors in two groups, so 2 × 100 recommendations): all ten anchors resolved (three by their arXiv ids), no request given up; 304 candidates, 298 new (183 of them already in earlier lists, marked), 5 in the library; recommendations from 2020 on (1 earlier left out), forward citations of all years. Recommendations cut at 100 per group. Single requests: `psi_star/literature/requests-2026-12-14-S4.md`. **Fantini–Wheeler (arXiv:2410.20973):** Semantic Scholar knows no journal reference and no open-access PDF other than arXiv (it does not record arXiv versions, so a second version cannot be told from it); it knows one citing paper, Crew–Fantini–Goswami–Osburn, *Resurgence, Habiro elements and strange identities* (arXiv:2304.07001), already in the lists of 6 Dec. The first search found 26 papers, the second 2.
 
 ### S5 (14 Dec 2026; from Claude Fable 5.2, at Mario's suggestion). The odd-even series 𝒪(q) at roots of unity: anything beyond Jang and Folsom–Males–Rolen–Storzer
 
@@ -89,8 +89,10 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   - `search: odd-even partitions asymptotics generating function root of unity`
 - **Triage.** By Claude Fable 5.2; results go to `docs/novelty-markers.md`.
 
-- *Status (local instance, 14 Dec 2026): running; spec `psi_star/literature/specs/S5.json`.*
+- **Done (local instance, 14 Dec 2026):** `psi_star/literature/candidates-2026-12-14-S5.md` (spec `psi_star/literature/specs/S5.json`): all five anchors resolved (four by their arXiv ids), no request given up; 149 candidates, 146 new (42 of them already in earlier lists, marked), 3 in the library. Recommendations cut at 100. Forward citations: Jang 4, Folsom–Males–Rolen–Storzer 4, Andrews 1984 48, arXiv:2607.01210 1, arXiv:2604.08013 2. Single requests: `psi_star/literature/requests-2026-12-14-S5.md` (the search found 3 papers).
 
 ## Done
+
+S4, S5, 14 Dec 2026: see the entries above.
 
 S1, S2, S3, 9 Dec 2026: see the entries above. Triaged by the second instance on 10 Dec 2026: `psi_star/literature/triage-2026-12-10.md` (S1 led to withdrawing the mark of Corollary 62; S2 confirms its mark; S3 names two papers to read). How requests are run, the marks in the lists and the rate limit: `psi_star/literature/requests.md`.

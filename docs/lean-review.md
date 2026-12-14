@@ -16,7 +16,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 None at the moment.
 
-**Search requests.** Requests for Semantic Scholar searches (for the local instance that runs `tools/literature_search.py`) are in `docs/search-requests.md`: S1 to S3 are done (9 Dec 2026; lists in `psi_star/literature/candidates-2026-12-09-S*.md`), none open.
+**Search requests.** Requests for Semantic Scholar searches (for the local instance that runs `tools/literature_search.py`) are in `docs/search-requests.md`: S1 to S5 are done (9 and 14 Dec 2026; lists in `psi_star/literature/candidates-2026-12-*-S*.md`), none open.
 
 ### Conventions (how the second instance needs the data)
 

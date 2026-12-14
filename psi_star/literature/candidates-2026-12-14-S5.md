@@ -1,0 +1,441 @@
+# Literature candidates (Semantic Scholar)
+
+Data from Semantic Scholar (https://www.semanticscholar.org); R. Kinney et al., *The Semantic Scholar Open Data Platform*, arXiv:2301.10140 (2023).
+
+5 anchors, 0 negative seeds, 149 candidates; score = 2 × (number of anchors/groups it comes from) + keyword weight.
+
+**Cut at a limit** (more papers exist): recommendations for 5 seeds (limit 100)
+
+Earlier lists compared: candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09, triage-2026-12-06, triage-2026-12-10; 42 of the new candidates are already in one of them (marked).
+
+New candidates: 146, of them 146 with score ≥ 2 (listed) and 0 below (not listed; `--rerank --min-score N` lists them from the cache without new requests). Already in the library: 3.
+
+Scores of the new candidates (score: count): 13: 1, 5: 4, 4: 1, 3: 3, 2: 137
+
+## New (score ≥ 2)
+
+- **Exceptional Sign Pairs in Oscillatory Asymptotics and Conjectures of Andrews** — Jayashree Kalita (2026), arXiv:2607.20858; score 13, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: On a conjecture of Andrews and almost alternating ; cites: Oscillating asymptotics and conjectures of Andrews; cites: Proofs for Andrews'Conjectures 5 and 6 on $v_1(q)$; cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - In this paper, we prove an \emph{exceptional sign pair phenomenon} for a general family of integer sequences with exponentially growing oscillatory asymptotics. This resolves, in particular, conjectural sign patterns proposed by Andrews in a 1986 paper for three $q$-series from Ramanujan's Lost Notebook, namely $v_2(q), v_3(q),$ and $v_4(q)$. Recent work of Kundu, Storzer, Wang, and the author est…
+- **Distinct parts of Plancherel random partitions: exact formulas and complete asymptotic expansions** — Guo-Niu Han, Huan Xiong (2026), arXiv:2611.40999; score 5, cited by 1
+  - via: rec: S5 odd-even series
+  - Bufetov proved that, for a Plancherel random partition of $n$, the number of boxes with hook length $h$, divided by $\sqrt n$, converges in probability to $\frac{32h^2}{(4h^2-1)\pi^2}$; for $h=1$ this is the number of distinct parts. For the expectation we obtain an exact formula in terms of Catalan numbers, valid for every $n$ and $h$, an elementary proof of the leading term, and the complete asy…
+- **On a positivity conjecture of Fasi and Higham for Padé approximants to the matrix exponential** — F. Scardino (2026), arXiv:2610.39051; score 5, cited by 0
+  - via: rec: S5 odd-even series
+  - We study the positivity conjecture of Fasi and Higham [SIAM J. Matrix Anal. Appl. 40 (2019), Conjecture 3.2], which concerns the Taylor coefficients of the reciprocal of the denominator $q_{k,m}(z)$ of the Pad\'e approximant to the matrix exponential. The conjecture asserts that these coefficients are positive whenever $m$ is odd. We prove full positivity for $k=0$ and eventual positivity whenever…
+- **From Inverse Vandermonde Matrices to the Shift Structure of the Dirichlet Eta and Beta Functions** — Serge Iovleff (2026), arXiv:2610.26408; score 5, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - We investigate the asymptotic behavior of the inverse of Vandermonde matrices with nodes drawn from the quadratic sequences $u\_n = n^2$ and $u\_n = (n -1/2 )^2$. We derive new limiting formulas for the entries of the inverses, expressed through the even and odd central factorial numbers. These formulas are then used to study the asymptotic behavior of a ratio of determinants involving a modified …
+- **Orthogonality relation between $GL(3)$ coefficients and additive characters with linear and non-linear phases** — K. Venkatasubbareddy (2026), arXiv:2610.18928; score 5, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S2, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - We study the distribution and oscillatory properties of prime-supported Fourier coefficients attached to a Hecke--Maass form for $\mathrm{SL}(3, \mathbb{Z})$ twisted by additive characters. For linear phases involving irrationals of finite type, we construct an automorphic variant of Vaughan's identity and exploit bilinear cancellation to obtain an unconditional power-saving estimate. For non-line…
+- **Unlimited parity alternating partitions** — Shane Chern (2018), arXiv:1803.01031; score 4, cited by 2
+  - via: cites: Asymptotic Behavior of Odd-Even Partitions; cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - Abstract We introduce a new type of partition that consists of partitions whose different parts alternate in parity (e.g., 3 + 2 + 2 + 1 + 1). Various properties of this partition function are studied. In particular, we obtain its asymptotic behavior by employing Ingham’s Tauberian theorem.
+- **All four Liouville sign patterns occur in the binary decompositions of every integer N ≥ 11** — L. Meng (2026), https://www.semanticscholar.org/paper/ad6967b3f90ae3c136542d0f25789b518936b80a; score 3, cited by 0
+  - via: rec: S5 odd-even series
+  - Let λ be the Liouville function. We prove that for every integer N ≥ 2 outside the set E = {2,3,4,5,6,9,10} and every (s,t) in {±1}^2 there are positive integers a, b with a+b = N, λ(a) = s and λ(b) = t, and that each N in E misses at least one of the four patterns. For this qualitative existence statement, we remove both the Generalised Riemann Hypothesis and the friability restriction from a the…
+- **The Corners of Ramanujan: Partial- and False-Theta Companions to Third-Order Mock Theta Functions** — G. Andrews, M. el Bachraoui (2026), arXiv:2610.25380; score 3, cited by 0
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - Most of the traditional third-order mock theta functions occur naturally as specialized values of partition-rank generating functions. The same finite rank kernels also occur in the ordinary and odd unimodal-rank series studied previously in the literature. We organize a parallel collection of corner series by retaining these kernels and replacing their quadratic core weights by linear peak weight…
+- **Quantum Modularity for a Closed Hyperbolic 3-Manifold** — Campbell Wheeler (2023), arXiv:2308.03265; score 3, cited by 8; **already in candidates-2026-12-06, candidates-2026-12-09, triage-2026-12-06**
+  - via: cites: Oscillating asymptotics and conjectures of Andrews
+  - This paper proves quantum modularity of both functions from $\mathbb{Q}$ and $q$-series associated to the closed manifold obtained by $-\frac{1}{2}$ surgery on the figure-eight knot, $4_1(-1,2)$. In a sense, this is a companion to work of Garoufalidis-Zagier, where similar statements were studied in detail for some simple knots. It is shown that quantum modularity for closed manifolds provides a u…
+- **Infinitely many negative terms in two weighted partition sequences** — Meng-Yao Li, Su-Ping Cui (2026), arXiv:2611.02389; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Recently, Andrews and El Bachraoui introduced partition-counting functions $a_2(n)$ and $b_2(n)$, together with their signed analogues $a'_2(n)$ and $b'_2(n)$, and proved that $a'_2(n), b'_2(n)>0$ for all $n\geq 3$. For $m\geq 2$, the latter functions extend naturally to $a'_m(n)$ and $b'_m(n)$, defined by \begin{align*} \sum_{n\geq 0} a'_m(n)q^n&= -\frac{q}{1-q} \frac{(q^m;q^m)_\infty}{(q;q^m)_\i…
+- **Proofs of four Takigiku--Tsuchioka conjectures on level $2$ principal characters of $A_{2\ell-1}^{(2)}$** — Liu-Quan Wang (2026), arXiv:2610.18666; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We prove four conjectures of Takigiku and Tsuchioka consisting of eight Rogers--Ramanujan type identities. Two conjectures involve triple sums and a third involves quadruple sums, and their product sides are certain level $2$ principal characters of $A_{13}^{(2)}$. The fourth conjecture gives multisum representations of certain level $2$ principal characters of $A_{2\ell-1}^{(2)}$. The proofs rely…
+- **Graph binomial coefficients and a positivity conjecture of Guo and Krattenthaler** — M. Mirzavaziri, D. Yaqubi (2026), arXiv:2610.19249; score 2, cited by 0; **already in candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - We investigate Conjecture 7.4 of Guo and Krattenthaler \cite{GK}, which predicts that for every positive integer $n$, the polynomial \[ P_n(q) = \frac{(1-q)^2}{(1-q^{10n-1})(1-q^{15n-1})}\qbin{30n}{5n} \] has non-negative coefficients, except for $q^1$ and $q^{125n^2-25n+3}$, which equal $-1$. We study this problem through three main perspectives: First, by linking the boundary coefficients to the…
+- **Asymptotics for partitions over the Fibonacci numbers and related sequences, II** — M. Coons, S. Kristensen, M. L. Laursen (2026), arXiv:2611.04869; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - In a recent paper of the same title, we considered nondistinct partitions of integers over the Fibonacci sequence and related linearly recurrent sequences. In this paper, continuing this story, we apply the same method, but consider distinct partitions. In particular, let $q_F(m)$ denote the number of ways of writing $m$ as the sum of distinct Fibonacci numbers. It is well-known that, while $q_F(m…
+- **On Berndt-Straub conjectures about zeros of generalized Ramanujan polynomials** — Siddhi S. Pathak (2026), arXiv:2610.18065; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We settle two conjectures of Berndt and Straub asserting that all nonzero zeros of the generalized Ramanujan polynomials $R_k(x;\chi,\psi)$ and $S_{2n}(x;\chi,\chi)$ lie on the unit circle for real nonprincipal Dirichlet characters. We prove their conjecture for $R_k$. For $S_{2n}$, we prove that at most four nonzero zeros lie off the unit circle, all purely imaginary. If $\chi_{163}=\left(\frac{\…
+- **Coefficient arithmetic and Mellin moments of the Rogers-Ramanujan continued fraction** — K. S. Raghava (2026), arXiv:2610.10578; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We study the signs of logarithmic coefficients associated with the Rogers-Ramanujan continued fraction. An explicit criterion involving a finite product determines whether all coefficients in an arithmetic progression are negative or both signs occur with positive natural density. On the sets $n=5^a m$, $5\nmid m$, negative coefficients occur with positive relative density $\delta_a^-$ at every fi…
+- **A Combinatorial Proof of Partition Identities for the Number of Distinct Part Sizes** — Archit Agarwal, Meghali Garg (2026), arXiv:2610.18371; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - In 1984, Bressoud and Subbarao established an interesting weighted partition identity connecting the partition function and the divisor function. Recently, the first author, jointly with Bhoria, Eyyunni, and Maji, extended the work of Bressoud and Subbarao and obtained the following analogous weighted partition identity. For any $n \in \mathbb{N}$, they obtained \begin{equation*} p^{(2)}(n) = \sum…
+- **Stieltjes constants for Hurwitz-type L-series attached to periodic arithmetic functions** — A. Bayad, S. Rihane (2026), arXiv:2610.13136; score 2, cited by 0; **already in candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - We investigate generalized Stieltjes constants attached to Hurwitz-type Dirichlet series of the form $$ L(s, f, x)=\sum_{n \geq 0} \frac{f(n)}{(n+x)^s} $$ where $f$ is a periodic arithmetic function and $x\in\mathbb C\backslash\{0,-1,-2,\dots\}.$ We prove that these series admit meromorphic continuation to the whole complex plane, with at most a simple pole at $s=1$. We further derive functional e…
+- **Binomially Weighted Partition Statistics: Generating Functions, Asymptotics, and Dominance** — Grant Kopitzke, Alex Phillippi, Derek Scheiderer (2026), arXiv:2611.23536; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - For an integer partition $\lambda=(\lambda_1,\lambda_2,\ldots)$, we consider $M_m(\lambda)=\sum_{i\geq1}\binom{i+m}{m+1}\lambda_i$, where $m\geq0$. We prove conjugation and Frobenius-coordinate identities for this family and obtain its ordinary and bivariate generating functions. Differentiating the bivariate product gives exact formulas for the mean and variance under uniform sampling of partitio…
+- **$q$-Analogues of some supercongruences related to Van Hamme's (E.2) and (F.2) supercongruences** — Liton Karmakar, Arijit Jana (2026), arXiv:2610.11786; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - In this paper, we present a one-parameter extension of some supercongruences related to Van Hamme's $\mathrm{(E.2)}$ and $\mathrm{(F.2)}$ supercongruences. To deduce these results, we first establish the corresponding $q$-supercongruences modulo the third power of a cyclotomic polynomial. Our proofs rely on the \emph{creative microscoping} method devised by Guo and Zudilin~\cite{guo2019q}, togethe…
+- **Nonexistence of Constant Congruences for the Cumulative Partition Function** — K. Q. Ji (2026), arXiv:2610.31102; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Let $p(n)$ be the ordinary partition function and let $c(n)=\sum_{k=0}^{n-1}p(k)$, with $c(0)=0$. We prove that, for every $a\geq1$, $b\geq0$, and $m\geq2$, the sequence $c(an+b)$ is not eventually constant modulo $m$, thereby answering a question posed by Chen. The proof combines the algebraicity over $\mathbb C(j)$ of modular functions for finite-index subgroups of $\mathrm{SL}_2(\mathbb Z)$ wit…
+- **An Asymptotic for Non-Wieferich Numbers** — C. Siegel (2026), arXiv:2610.28685; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - A cyclic number is a positive integer $n$ such that $\gcd(n, \varphi(n)) = 1$. Erd\H{o}s showed that the number of cyclic numbers up to $x$, $C(x)$, has $C(x) \sim e^{-\gamma}x/\log_3(x)$ asymptotically as $x$ tends to infinity. We define Wieferich numbers to be odd, positive integers $n$ such that $(n, (2^{\ell(n)}-1)/n)>1$, where $\ell(n)$ is the smallest positive integer with $2^{\ell(n)} \equi…
+- **The smallest-parts function and elliptic curves** — Ajitanshu Singh (2026), arXiv:2611.04387; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - Recently, Ono established a new connection between partition congruences and the arithmetic of elliptic curves by expressing the partition function p(n) as a CM trace on the modular curve X0(6)\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-6…
+- **On Arithmetic-Progression Biases in Random Partitions: Limiting Laws and the Li-Zhao Conjecture** — Ji-You Li, Si-Yu Zhao (2026), arXiv:2610.30700; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Let $\cR=\{r+jm:j\geq0\}$ and $\cS=\{s+jm:j\geq0\}$ be disjoint arithmetic progressions of positive integers, and choose a partition of $n$ uniformly at random. We determine the limiting probability that the number of parts in $\cR$ is larger than the number of parts in $\cS$. More precisely, if $a=r/m$ and $b=s/m$, then this probability converges to $I_{1/2}(a,b)$, the regularized incomplete beta…
+- **Asymptotics for the rectangle and box partition functions** — Krystian Gajdzica, Robin Visser, M. Zakarczemny, B. Żmija (2026), arXiv:2611.37813; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - In this paper, we study the box partition function $p(m_1,\ldots,m_d)$ that counts the multisets of boxes with positive integer side lengths that admit an axis-parallel partition of the integer-sided box $[0,m_1]\times\cdots\times[0,m_d]$, where two partitions are indistinguishable if they consist of the same multiset of boxes up to coordinate permutations. For every $d\ge1$, we derive the asympto…
+- **Proof of a nonnegativity conjecture of Prellberg--Stanton** — Hong-Zhang Ai, Li-Li Mu, Bao-Xuan Zhu (2026), arXiv:2610.18377; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - In 1994, Friedman, Joichi and Stanton conjectured that coefficients of the power-series $q+(1-q)\prod_{i=n}^{2n-1}\frac{1}{1-q^{i}}$ are nonnegative for $n\geq3$ and $n$ being odd. Let $\qbinom nm$ denote the Gaussian polynomial. In 2003, Prellberg and Stanton conjectured that coefficients of the power-series $(1-q)\qbinom nm\prod_{i=0}^{m-1}\frac{1}{1-q^{i+m}}$ are nonnegative for $0<m<n$, except…
+- **Disproof of a conjecture of Ruscheweyh et al. on universal convexity of Ramanujan generating function** — B. He (2026), arXiv:2611.07479; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We disprove a conjecture of Ruscheweyh, Salinas and Sugawa concerning the universal convexity of the normalized generating function associated with the Ramanujan sequence $\theta(n).$ More precisely, we prove that the function \[ \sigma(z)=\frac{1}{\theta(1)-1/3}\sum_{n\geq1}(\theta(n)-1/3)z^{n} \] is not universally convex on the slit domain $\mathbb{C}\backslash[1,\infty).$ The proof uses Watson…
+- **The Sudler Products Revisited: Strict monotonicity of the largest absolute coefficient of $(q;q)_m$** — A. Berkovich, A. Uncu (2026), arXiv:2611.36662; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Let $M_m$ be the largest absolute value of a coefficient of the polynomial $(1-q)(1-q^2)\cdots(1-q^m)$. We prove that $M_{m+1}~>~M_m$ for every $m\ge 25$. To that end, we analyze the Sudler products $\prod_{r\le m}~|1~-~e^{ir\theta}|$.
+- **The asymptotic number of zonotopes** — Olivier Bodini, Théophile Buffière (2026), arXiv:2610.39900; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - We provide a sharp estimate for the asymptotic number of lattice zonotopes inscribed in [0, n] d as n tends to infinity. Our estimate refines the logarithmic equivalent established by B{\'a}r{\'a}ny, Bureaux, and Lund when the sum of the generators of the zonotope is prescribed. As we shall see, the exponential part of our estimate is a polynomial of degree d in n 1/(d+1) , plus a term involving t…
+- **A positivity conjecture of Prellberg and Stanton** — T. Prellberg (2026), arXiv:2610.26878; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We prove the conjecture of Prellberg and Stanton (2003) that $\frac{1-q}{(q^n;q)_m}\genfrac{[}{]}{0pt}{}{n}{m}_{q}$ has nonnegative power-series coefficients for $0<m<n$, except when $n$ is even and $m\in\{2,n-2\}$. We obtain a polynomial version by bounding a M\"obius correction by first differences of Gaussian coefficients. The proof uses partitions and quadratic and cubic semi-invariants of bin…
+- **On a series related to the M\"obius function** — Deep Thakur (2026), arXiv:2610.23660; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - For a natural number $n>1$, let $P^-(n)$ denote its smallest prime divisor. Alladi and Johnson proved that $\sum_{P^{-}(n)\equiv l \pmod{k}} \frac{\mu(n)\omega(n)}{n} = 0$ for $(l,k)=1$. This was subsequently generalized by Tenenbaum, he proved that $\sum_{P^{-}(n) \in \mathcal{P}} \frac{\mu(n)\omega(n)}{n} = 0$ when $\mathcal{P}$ is a set of primes with a natural density. Moreover if we have $\su…
+- **A proof of the Berkovich-Dhar conjecture modulo three** — Shu-Tao Jiang (2026), arXiv:2610.08496; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Let $P_n(q)=\prod_{j=1}^n(1-q^{3j-2})(1-q^{3j-1})$. For each $p\in\{4,5,6,7,8\}$, we prove that the coefficients of $P_n(q)^p$ in residue class $0$ modulo $3$ are nonnegative, and that those in residue class $2$, after zero terms are omitted, change sign exactly once, from positive to negative. The residue-$0$ coefficients are in fact strictly positive for $5\le p\le8$. This proves Conjecture 2.1 …
+- **The WZ pair and finite congruences** — Xiang Chen, Jun-Yan Liu, Heng-Fei Lu (2026), arXiv:2610.16844; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - We construct a meromorphic Wilf--Zeilberger pair for the hypergeometric series for \(3\ln 2\), completing the WZ proof left open by Guillera and Rogers. The same pair yields a one-parameter identity and, after a half-integer shift and differentiation, an inverse-binomial series for \(\zeta(3)\). We also study the finite truncations of the logarithmic series. For every prime \(p\ge 5\), we prove th…
+- **Unimodality of the $q$-super Catalan polynomials** — Chun-Yan Qin (2026), arXiv:2611.38062; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We prove Allen's conjecture that the $q$-super Catalan polynomial $A_{m,n}(q)=[2m]_q![2n]_q!/([m]_q![n]_q![m+n]_q!)$ is unimodal for all nonnegative integers $m,n$. If $N=\max(m,n)\ge1000$, its coefficients increase strictly from degree $N$ to $\lfloor(m^2+n^2-mn)/2\rfloor$. The proof combines a positive recurrence with uniform Fourier estimates for adjacent coefficient differences and exact finit…
+- **Mixed moment of twisted modular $L$-functions and Dirichlet $L$-functions** — Zhao-Yan Chen (2026), arXiv:2611.31886; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S2, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - Let $f$ be a Hecke holomorphic cusp form for $\mathrm{SL}(2,\mathbb{Z})$. Let $q=p^\gamma$ be a prime power, where $p$ is an arbitrary prime and $\gamma \geq 2$. We establish an asymptotic formula for the mixed moment of $L(s,f\otimes\chi)$ and $L(s,\chi)$ on the central point. We also establish an upper bound for the smoothed sum of Hecke eigenvalues twisted by hyper-Kloosterman sums modulo power…
+- **Sharp Euler-factor positivity for the BG-rank-refined five-core crank** — Huan Xiong (2026), arXiv:2610.28186; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - In this paper, we complete the resolution of Stanton's problem OPAC--005 by proving its fixed-BG-rank assertion. We further establish a sharp nine-factor positivity theorem for the joint generating function. Let $K_{n,j}(z)$ enumerate partitions of $5n+4$ with BG-rank $j$ by the integer five-core crank prescribed in OPAC--005, and put $[5]_z=1+z+z^2+z^3+z^4$. We prove that $K_{n,j}(z)/[5]_z$ has n…
+- **The factorial separation conjecture** — Valmir Krasniqi (2026), arXiv:2610.25661; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We propose the Factorial Separation Conjecture (FSC), a strict strengthening of earlier factorial gap conjectures: \[ |n!-m^k|>n \] for all integers $n\ge8$ and $m,k\ge2$. The inequality excludes every displacement up to and including the factorial index. We prove the conjecture unconditionally for exponents divisible by three, for even exponents at least four, and for every exponent at least two …
+- **A folklore conjecture on multiplicative exponential sums** — Nicolas Robles (2026), arXiv:2610.19464; score 2, cited by 1
+  - via: rec: S5 odd-even series
+  - We prove a folklore conjecture on exponential sums with multiplicative coefficients: if $f$ is multiplicative with $|f(n)|\le1$, $(a,q)=1$, $|\alpha-a/q|\le q^{-2}$ and $q\le N/(\log N)^2$, then \[ \sum_{n\le N}f(n)\operatorname{e}(n\alpha)\ll\frac N{\log N}+\frac N{\sqrt q}. \] Complete multiplicativity is not required. We also prove two related conjectured bounds: the refinement in which $q$ is …
+- **Local Factors in the BSD Conjecture: A Unified Statistical View** — David Kurniadi Angdinata, Kenny Lau, Ken Ono, A. Swaminathan (2026), arXiv:2610.10243; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - For elliptic curves $E/\mathbb{Q}$ in short Weierstrass form \[ E=E(a_4,a_6): y^2=x^3+a_4x+a_6, \] we derive a multivariable Euler product generating function which encodes the Tamagawa product $Tam(E)=\prod_p c_p(E)$. Using this generating function, we compute limiting distributions, exact covariances, and moment and tail bounds for four important statistics on the Tamagawa number; for example we…
+- **Higher-Derivative Conjectures of Sendov** — M. Ismoilov, Zhi-Qiang Li, K. Rakhimov, Cheng-Liang Tan (2026), arXiv:2611.23039; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We prove Conjectures~3 and~8 of Sendov's 2002 survey and deduce Conjecture~9. More precisely, let $p$ be a polynomial of degree $n$ whose zeros lie in the closed unit disk. For every integer $s$ with $1\le s<n$, we prove that each zero of $p$ lies within distance $2s/(s+1)$ of a zero of $p^{(s)}$. For quartics, we obtain the sharp bound $2/\sqrt3$ for the second derivative and determine all polyno…
+- **Note on the largest prime factors of consecutive integers** — Zhi-Yuan Yang (2026), arXiv:2610.23280; score 2, cited by 1
+  - via: rec: S5 odd-even series
+  - In this paper, we give an alternative proof of Tao-Ter\"av\"ainen's results by showing \begin{align*}&\#\{n\leq x:P^+(n-1)\max_iP^+(n+a_i)\}\gg x,\\&\#\{n\leq x:P^+(n-1)>P^+(n)\max_iP^+(n+a_i)\}\gg x, \end{align*} where the $a_i$ are at most finite in number, with $|a_i| = O(1)$. We also obtain some comparison results for five numbers under the Elliott-Halberstam conjecture for friable integers. F…
+- **Proof of Stanley's Conjecture on the Leading Ehrhart Coefficients of the Birkhoff Polytope** — Jia-Hang Liu, Jin-Long Tang (2026), arXiv:2611.25973; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Let $c(n,k)$ denote the coefficient of $r^{(n-1)^2-k}$ in the Ehrhart polynomial of the $n\times n$ Birkhoff polytope. For every fixed nonnegative integer $k$, we prove that $c(n,k)/c(n,0)\sim n^{3k}/(2^k k!)$ as $n\to\infty$, confirming a conjecture of Stanley.
+- **Kloosterman Sums for Powers of the Eta Multiplier through the Weil Representation** — Clayton Williams (2026), arXiv:2611.38576; score 2, cited by 1; **already in candidates-2026-12-06, candidates-2026-12-09-S2, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - In this paper we give a family of explicit finite quadratic modules $ \mathfrak{D}_r $, $ (r,6)=1 $, such that powers of Dedekind's eta multiplier $ \nu_\eta^r $ can be written as a linear combination of the matrix coefficient functions for the Weil representation attached to $ \mathfrak{D}_r $. By adapting the constructions of Andersen, Anderson, and Woodall, we define Weil-theoretic Kloosterman …
+- **Asymptotics for generalized integer partitions** — Armanzhan Onggarbay, D. Yeliussizov (2026), arXiv:2611.24595; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - We study the asymptotic behavior of weighted partition functions $p_f(n)$, defined by the generating function $\prod_{n \geq 1} (1 - q^{n})^{-f(n)}$ with non-negative real weights $f(n)$. We assume that the associated Dirichlet series $D(s) = \sum_{n \geq 1} f(n) n^{-s}$ admits a meromorphic continuation to a half-plane $\Re(s) \geq -\varepsilon$, with finitely many real poles of arbitrary orders,…
+- **A proof of the Auluck-Chowla-Gupta Conjecture** — Jaideep Sai Padhi (2026), arXiv:2610.14084; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Let p(n,k) denote the number of partitions of n into exactly k parts. In 1942 Auluck, Chowla and Gupta conjectured that for every n the sequence p(n,1), p(n,2), ..., p(n,n) is unimodal. Szekeres proved this for all sufficiently large n, but with a threshold that was never made explicit. We prove the conjecture for every n>= 1. For n>= 10^5 we give an analytic argument with fully explicit constants…
+- **The Schur positivity of Lucas binomial differences** — Li-Lan Dai, Dun Qiu, Wei-Chen Wang, Min-Hao Zhang (2026), arXiv:2610.35465; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - For positive integers $a\le b\le c\le d$ with $ad=bc$, we prove that the Lucas binomial coefficients satisfy $(-1)^{a+1}(L_{b,c}[X]-L_{a,d}[X])\in\mathbb{N}[e_1[X],e_2[X],h_2[X]]$, resolving Bergeron's conjecture on Schur positivity in two variables. We also prove the same positivity for $L_{u,v}[X]-e_1[X]^{uv-rs}L_{r,s}[X]$ when $rs<uv$. Using Lucas atoms, we establish $e$-positivity for degree-a…
+- **Consecutive Rankin-Cohen Bases, Full-Spark Periods, and Divisor-Tau Congruences** — Kelvin Lam (2026), arXiv:2610.10052; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - For $r\ge1$, let $K=2r+14$ and $d=\dim S_K$. We prove strict positivity for determinants of Mellin period functionals, yielding a full-spark theorem for periods in a fundamental half-range and, in particular, the mixed odd--even period independence conjecture of Xue. As a consequence, the consecutive first Rankin--Cohen brackets $[E_{2r+10-2j},E_{2j+2}]_1$, $1\le j\le d$, form a basis of $S_K$, an…
+- **Sun's conjecture on a certain ternary quadratic form** — Shi-Lun Wang (2026), arXiv:2611.14161; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We establish an asymptotic form of Sun's conjecture concerning representations by the ternary quadratic polynomial \[ P(x,y,z)=x(5x+1)+\dfrac{y(5y+1)}{2}+\dfrac{z(5z+1)}{2}. \] More precisely, we prove that every sufficiently large integer is represented by $P$, with an effectively computable threshold. The proof begins by reducing the representation problem to that of a positive definite ternary …
+- **Counting with Hiccup Sequences** — B. Cloitre (2026), arXiv:2610.13908; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - The $(0,x,1,2)$-hiccup sequence starts at $x$ and increases by 1 when the current index has already appeared as a value, and by 2 otherwise. We prove directly that for $x\geq3$ the gaps between its missing values are $1,2,3,\ldots$, each repeated $x-2$ times, and we derive closed formulas, an explicit error bound, and a generating function in terms of Ramanujan's theta functions. The counting func…
+- **On short averages of the Fibonacci partition function** — Sam Chow, Owen Jones (2026), arXiv:2610.39817; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We show that short averages of the Fibonacci partition function over $(H, H + H^\alpha]$ can be significantly smaller than long averages over $(0,H]$, for any constant $\alpha \in (0,1)$. This provides a negative answer to a question that we asked in our previous work on this topic (Journal of Number Theory, 2024).
+- **An asymptotic Jensen-Polya criterion for GRH** — Ken Ono (2026), arXiv:2610.38870; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - The Jensen--P\'olya criterion expresses the generalized Riemann hypothesis (GRH) for Dedekind zeta-functions as a real-rootedness condition on their Jensen polynomials. Previous asymptotic results require large shifts, while computations establish real-rootedness in the Riemann case through a finite range of degrees. Here we study the unshifted family as the degree tends to infinity. For every num…
+- **Distribution of central values of Hecke $L$-functions of $n$-th order characters** — Lewis McGoldrick (2026), arXiv:2610.17144; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We prove a one-sided central limit theorem for $\log |L(\tfrac 12,\chi)|$ in a thin family of $n$-th order Hecke characters, for $n \geq 3$. The proof combines the method of Radziwi{\l}{\l} and Soundararajan with a recent asymptotic formula of Diaconu, Ion, Pa\c{s}ol, and Popa for the twisted second moment with a power-saving error term. We also obtain upper bounds of the conjectured order of magn…
+- **Higher moments of twisted Kloosterman sums and the arithmetic of algebraic varieties** — M. Dutta, N. Saikia (2026), arXiv:2611.16713; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S2, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - For an odd prime $p,$ consider the affine varieties $X_k: \sum\limits_{i=1}^{k}(x_i+x_i^{-1})=0$ over the finite field $\F_p.$ In this paper, a key feature of our work is arithmetic interpretation between the higher power moments of Kloosterman sums, modular forms and arithmetic geometry of the varieties $X_5$ and $X_6$ through their rational point counts. Our main results provide two distinct exp…
+- **A unified approach to infinite log-concavity of combinatorial sequences** — Matthew H. Y. Xie, Candice X. T. Zhang, Philip B. Zhang (2026), arXiv:2610.12237; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We establish a sufficient condition for infinite log-concavity and apply it to five families of combinatorial sequences. We give a new proof of infinite log-concavity for the Boros--Moll coefficient sequences $(d_k(n))_{k=0}^n$ for fixed $n$. For the transposed sequences $(d_\ell(\ell+k))_{k\ge0}$, we prove Zhao's conjecture on infinite log-concavity for every fixed integer $\ell\ge3$. For the nor…
+- **The $e$-expansion of integral form Macdonald polynomials** — J. Haglund, J. Kim, Jaeseong Oh, Meesue Yoo (2026), arXiv:2610.34772; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S2, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - In this paper, we investigate the expansion of the integral form Macdonald polynomials $J_\mu (x;q,t)$ in the elementary symmetric function basis. Motivated by the connection between chromatic symmetric functions and LLT polynomials, we conjecture the $e$-positivity of a normalization of $J_\mu (x;q,t)$. We verify the conjecture when $\mu$ is either a hook or a two-column partition. In the hook ca…
+- **An Asymptotic for E. P. Stein Numbers** — Cameron Rampell (2026), arXiv:2611.05898; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Epstein's put-or-take-a-square game is an impartial combinatorial game in which a player may, in each turn, add or subtract the largest square not exceeding the current integer. We study E. P. Stein numbers, the positions from which both legal moves lead directly to positive squares, and prove the following asymptotic formula for the counting function $S_2(X)$ of these positions: \[ S_2(X)=\frac{1…
+- **Higher-order tangent and secant numbers, special-value integrals, and a common zero attractor** — Luc Ramsès Talla Waffo (2026), arXiv:2610.30208; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - We study two families of coefficients associated with powers of the tangent function and with products of the secant and tangent functions, and develop a unified treatment of the corresponding higher-order tangent and secant numbers. The first part establishes a common identity for even derivatives of $\tanh x$ and odd derivatives of $\operatorname{sech}x$. Combined with integral formulae for thes…
+- **Deterministic Polynomial-Time Primality Testing with a Single Binomial Congruence** — Joseph M. Shunia (2026), arXiv:2611.02280; score 2, cited by 1
+  - via: rec: S5 odd-even series
+  - We give a deterministic polynomial-time primality test whose main verification is the congruence $(1+X)^n=1+X^n$ in $C_n[X]/(X^r-b(Y))$, where $C_n=(\mathbb{Z}/n\mathbb{Z})[Y]/(\Phi_r(Y))$. Two identities in the coefficient ring normalize $b$ and ensure compatibility with the main congruence. A finite-field root count and a lattice bound show that an accepted input is a prime power; elementary pre…
+- **A Bounded-Defect Construction for the Mondrian Art Problem** — Cooper O'Kuhn, Freeman Slaughter (2026), arXiv:2610.19193; score 2, cited by 1
+  - via: rec: S5 odd-even series
+  - We construct an infinite family of solutions to the Mondrian art problem with absolute defect bounded above by $280$, of side lengths $n_0 = 315$, $n_1 = 106785$, and $n_{j+2} = 340n_{j+1} - n_j$, where $n_j$ is congruent to $315 \pmod{630}$. This absolute bound shows that the minimum defect does not necessarily increase with $n$, providing a counterexample to a conjecture which has been open sinc…
+- **A Zero-Free Sum of Cauchy Kernels with Positive Coefficients** — Vladimir Shemyakov (2026), arXiv:2611.10492; score 2, cited by 1; **already in candidates-2026-12-06**
+  - via: rec: S5 odd-even series
+  - We construct a zero-free meromorphic function \[ f(z)=\sum_n\frac{c_n}{z-a_n},\qquad c_n>0,\qquad |a_n|\to\infty,\qquad \sum_{a_n\ne0}\frac{c_n}{|a_n|}<\infty, \] thereby disproving the Clunie--Eremenko--Rossi conjecture. The construction starts from a product of two rotated Airy functions. The zeros of this product are shifted simultaneously so that all residues of $f$ are positive. The poles lie…
+- **On Lehmer's Problem** — Piyush Kumar Jha, R. Thangadurai (2026), arXiv:2610.33631; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Let $m\geq 2$ be an integer, and let $d\geq 2$ be an even integer. We study monic, reciprocal, non-cyclotomic polynomials $$ P(x)=x^d+a_{d-1}x^{d-1}+\cdots+a_1x+1\in\mathbb{Z}[x]. $$ For a fixed residue class $r\in\{0,1,\ldots,m-1\}$, we prove that there exists an effectively computable constant $c_{r,m}>1$ such that the Mahler measure $$ M(P)\geq c_{r,m} $$ for every irreducible polynomial $Q$ wh…
+- **Counting elliptic curves by discriminant** — Stephanie Chan, P. Koymans (2026), arXiv:2611.31390; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We prove an asymptotic formula with a power saving for the number of $\mathbb{Q}$-isomorphism classes of elliptic curves $E/\mathbb{Q}$ ordered by minimal discriminant, assuming the $abc$ conjecture. Unconditionally, we obtain the same asymptotic for the curves with $|\Delta_{\min}(E)| \le X$ and $c_4(E) \le X^{8/3 - \delta}$ for any fixed $\delta>0$, by obtaining new bounds for the number of inte…
+- **Forms and polynomial covers in many variables** — Yi-Jie Diao, Lena Wurzinger (2026), arXiv:2611.33114; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Let $F \in \mathbb{Z}[x_1,\ldots,x_n]$ be a homogeneous form of degree $d \ge 2$, and let $\sigma$ be the affine dimension of the singular locus of $F = 0$. We prove that the hypersurface $F = 0$ satisfies the smooth Hasse principle whenever \[ n - \sigma \ge 2^{d + 1} - 3. \] This is the first improvement in the order of magnitude of Birch's classical result. We also apply the method to the count…
+- **The strong Ramanujan bound for Drinfeld modular forms** — Sjoerd de Vries (2026), arXiv:2610.14458; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S2, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - The Ramanujan bound states that the degree of the trace of the $\mathfrak{p}$-Hecke operator on a space of weight $k$ Drinfeld cusp forms is at most $d(k-2)/2$, where $\mathfrak{p}$ is a prime of degree $d$ in $\mathbb{F}_q[T]$. We prove the strong Ramanujan bound, which states that at level 1, this bound can be improved to $d(k-(q+1))/2$. In addition, we classify when the strong Ramanujan bound i…
+- **Infinite families and sporadic solutions of the equation $\varphi(n)=c+\alpha\sum_{p\mid n}\varphi(p)$** — H. Belbachir, R. Ranjan, S. Singh (2026), arXiv:2610.36260; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Ranjan and Singh proved that for every composite $n$ which is not twice an odd prime, $\varphi(n)$ is at least one plus the sum of $\varphi$ over the prime divisors of $n$, with equality exactly for $n=4,12,30$. \new{We study the weighted equation $\varphi(n)=c+\alpha\sum_{p\mid n}\varphi(p)$. We determine the parameters $(c,\alpha)$ admitting infinite families of solutions, prove that all remaini…
+- **Combinatorial and arithmetic properties of nr-partitions: A unified analytic generalization** — MATEUS Alegri, A. Christopher, E. V. Pereira Spreafico (2026), https://www.semanticscholar.org/paper/ce7222710b5572e78d4cc77faf8232dc0940a5c7; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - This paper presents a comprehensive study of $n^r$-partitions, defined by the generating function $\prod_{n=1}^{\infty} (1 - q^n)^{-n^r}$, which interpolates analytically between ordinary partitions ($r=0$), plane partitions ($r=1$), and higher-dimensional combinatorial structures ($r\geq2$).  Our main contributions include: (1) explicit formulas relating $p_{(r)}(n)$ to divisor sums $\sigma_{r+1}…
+- **Proof of the Quasi Riemann Hypothesis using $\mathbb Q[i]$** — Xin-Hang Ji (2026), arXiv:2611.16665; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - Using quartic Gauss sums in place of the cubic Gauss sums in OpenAI's original proof, we prove that the Dedekind $\zeta$-function $\zeta_{\mathbb Q(i)}(s)$ of $\mathbb Q(i)$ has no zeros in the half-plane $\Re s>599/600$, thereby obtaining the same zero-free half-plane for the Riemann $\zeta$-function.We obtain the upper bound for the smoothed sum by applying Poisson summation twice and using the …
+- **Class polynomial obstructions to canonical congruences for the smallest parts function** — Larry Rolen (2026), arXiv:2610.27145; score 2, cited by 3; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - We resolve an open conjecture by proving that the only"canonical''Ramanujan congruence primes for the Andrews'smallest parts function, $\operatorname{spt}(n)$, are $\ell= 5, 7, 13$. Building on work of Ahlgren and Kim, we show that any such congruence forces square-index coefficients of certain weakly holomorphic forms of weight $1/2$ to vanish modulo the congruence prime. A normalized Borcherds p…
+- **Character recurrences and level one formulas for $B_2^{(1)}$** — Miroslav Jerković (2026), arXiv:2610.08251; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We obtain recurrence relations for formal characters of Feigin-Stoyanovsky type subspaces of standard $B_2^{(1)}$-modules at fixed level. The recurrences are derived directly from the combinatorial bases described by difference and initial conditions. Unlike in type $A_\ell^{(1)}$, the right side in general involves several shifted characters. We give explicit polynomial coefficients and prove tha…
+- **$p$-adic Fourier theory for unramified extensions of $\mathbb{Q}_p$ and weighted Monna maps** — Yu Katagiri (2026), arXiv:2611.25978; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We generalize a recent result of Ardakov and Berger on the $p$-adic valuations of Schneider--Teitelbaum polynomials evaluated at Lubin--Tate periods over the unramified quadratic extension of $\mathbb{Q}_p$. For finite unramified extensions of $\mathbb{Q}_p$ of degree $f \geq 2$, we introduce a weighted analogue of the Monna map and show that it determines the valuations of these polynomial values…
+- **On a variant of the Piatetski-Shapiro prime number theorem** — Li Long, Jin-Jia Li, Min Zhang (2026), arXiv:2610.15140; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Denote by $\Pi_\gamma(x)$ the number of primes $p \leqslant x$ such that $[p^{1/\gamma}]$ is also a prime. In this paper, it is proved that the expected asymptotic formula \begin{equation*} \Pi_\gamma(x)=\frac{\gamma x}{(\log x)^2} (1+o(1)) \end{equation*} holds for $\gamma>15/13$, which constitutes an improvement upon the previous result of Balog [2] who showed that the above asymptotic formula h…
+- **The Borisov--Nuer conjecture and root decompositions in even unimodular Lorentzian lattices** — Hao-Wu Wang, Shaoyun Yi (2026), arXiv:2610.38414; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - We prove that every vector of $\mathrm{II}_{8n+1,1}$, with $n\ge1$, is a sum of two roots if and only if $n=1$ or $2$. This settles the Borisov--Nuer conjecture and implies the existence of Ulrich line bundles for every very ample polarization on a complex unnodal Enriques surface. For vectors of negative norm, we express the number of root decompositions as a Fourier coefficient of a vector-value…
+- **Cram\'er's Conjecture and Beurling's Conjecture Are Incompatible** — V. Pavlenkov (2026), arXiv:2611.36417; score 2, cited by 1
+  - via: rec: S5 odd-even series
+  - Beurling conjectured that a system of generalized primes with associated integer-counting function $N(x)=x+o(\log x)$ must coincide with the classical prime system. We construct a nonclassical system satisfying this asymptotic relation under the assumption that the gaps between consecutive ordinary primes are $O(p_n^\theta)$ for some $\theta<1/2$. In particular, Cram\'er's conjecture implies that …
+- **Maximal Absolute Monotonicity of Balanced Rational Functions with a Single Repeated Pole** — Rachid Ait-Haddou (2026), arXiv:2611.06941; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We study the radius of absolute monotonicity of rational approximations to the exponential of the form \[ \phi(z)=\frac{P(z)}{(1-z/b)^s}, \qquad b>0,\qquad \deg P\le s, \] with approximation orders two and three. For second-order approximation, we prove that the maximal radius in degree $s=5$ is $10$ and determine the unique extremizer. Hence the conjectured value $2s$ by L\'oczi and Ketcheson (LM…
+- **Improved Omega results for Riesz sums of a class of $L$-functions** — Arindam Roy, J. Sahoo, A. Vatwani (2026), arXiv:2611.28981; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S5 odd-even series
+  - We investigate a general class of $L$-functions satisfying functional equations with multiple gamma factors, and establish sharper lower bounds for the error terms associated with the Riesz sums of their coefficients. By integrating the resonance method with Riesz smoothing, we improve upon previously known omega results for the corresponding Riesz sums. We prove these estimates within a unified a…
+- **On the probability that the integer parts of polynomials are coprime** — Philippa Holdridge (2026), arXiv:2611.02223; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We prove that for any $s\ge 2$ and polynomials $f_{1}(x),\dots,f_{s-1}(x)\in \mathbb{R}[x]$ satisfying a certain equidistribution condition, the natural density of the numbers $n\in \mathbb{N}$ such that $n,\lfloor f_{1}(n)\rfloor,\dots,\lfloor f_{s-1}(n)\rfloor$ are mutually coprime is $1/\zeta(s)$. This generalises a recent result of Champagne, in which this was proven under the assumption that …
+- **On the inverse Goldbach problem** — P. Leonetti (2026), arXiv:2610.15758; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We establish two quantitative results concerning additive decompositions of the set $\mathbb{P}$ of primes. First, we prove that, if $A,B\subseteq\mathbb N$ have at least two elements and $A+B$ differs from the primes by only finitely many elements, then $$ \frac{\sqrt{x}}{\log x}\ll A(x),B(x) \ll \sqrt{x}. $$ Second, we show that, if $k\ge 3$ and $A_1,\ldots,A_k\subseteq\mathbb N$ have at least t…
+- **Arithmetic Upper and Lower Bounds for the Denumerant Function III** — Gerardo Ballesio (2026), arXiv:2611.25316; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We extend the denumerant to a weighted denumerant, the sum of a function $\mu$ over the solutions in non-negative integers of $a_1x_1+\cdots+a_kx_k=n$. For the monomial weights $x_1^{\alpha_1}\cdots x_k^{\alpha_k}$, with exponents $\alpha_i\in\mathbb{R}_{\geq0}$, we prove upper and lower bounds of the kind of those of the first paper of this series (arXiv:2204.13689), with an explicit constant and…
+- **Note on the largest prime factors of consecutive integers II** — Zhi-Yuan Yang (2026), arXiv:2611.25495; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - For an integer $n>1$, let $P^+(n)$ be the largest prime factor of $n$. We show that a positive proportion of integers $n\leq x$ satisfy\begin{align*} P^+(n-1)P^+(n+1)P^+(n+3). \end{align*} The proof employs Selberg's upper-bound sieve and the multidimensional Selberg sieve developed in the Polymath8b work.
+- **An Analytic Evaluation of Euler Sharp Sums** — Zhen-Lu Wang, Ce Xu, Jian-Qiang Zhao (2026), arXiv:2611.11972; score 2, cited by 0; **already in candidates-2026-12-09-S2**
+  - via: rec: S5 odd-even series
+  - We give a direct analytic evaluation of the Euler sharp sums $\zeta^\sharp(2,\{1\}^{d-3},\overline{2})$ for all even integers $d\ge4$, expressing them in terms of ordinary multiple zeta values of depth at most two. The proof reduces these sharp sums to a harmonic-number series and evaluates it using a generating-function identity, thereby proving the even-depth case of a conjecture of Xu and Zhao.
+- **Square-root logarithmic bounds for the arithmetic complexity of factorial multiples** — Liang Zhang (2026), arXiv:2610.36588; score 2, cited by 1
+  - via: rec: S5 odd-even series
+  - Assume that the Riemann zeta function has no zeros in $\Re(s)>1-\delta$, $s\neq1$, for some fixed $0<\delta\leq1/2$. We prove that, for every sufficiently large integer $k$, a positive multiple $m_k k!$ has arithmetic complexity $\tau(m_k k!)\leq\exp(C\sqrt{\log k\log\log k})$, where $C$ depends only on $\delta$. We first establish a smooth-number asymptotic at every sufficiently large center $x$ …
+- **On Sufficient Conditions for Rank Zero in Families of Elliptic Curves** — Shamik Das, Debajyoti De, Arup Mondal (2026), arXiv:2611.08029; score 2, cited by 1
+  - via: rec: S5 odd-even series
+  - In this article, we study the Mordell Weil ranks of elliptic curves in the family $E_D:y^2=x^3+Dx$, where $D\in\mathbb{Z}\setminus\{0\}$. Under suitable congruence conditions on $D$ and its prime divisors, we use $2$-descent via a rational $2$-isogeny to study the rank of $E_D$. Under our congruence hypotheses, the ranks of these matrices give sufficient conditions for $E_D$ to have rank zero. We …
+- **On S\'{a}rk\"{o}zy's Local Extrema Conjectures** — Alexander P. Mangerel (2026), arXiv:2610.08424; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Let $f: \mathbb{N} \rightarrow (0,\infty)$ be a multiplicative function, and let $\omega>0$. We consider the frequency with which patterns of the form $$ f(n)>\omega \max\{f(n-1),f(n+1)\}, \quad f(n)<\frac{1}{\omega}\min\{f(n-1),f(n+1)\} $$ occur in the sequence $(f(n))_n$, and give necessary conditions on $f$ so that the set of occurrences of at least one of these patterns has logarithmic density…
+- **The existence of small defining polynomials for number fields, II** — M. Bhargava, Sameera Vemulapalli (2026), arXiv:2611.09031; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We prove that every number field of odd degree $n\geq 3$ and absolute discriminant $D$ has an integral defining polynomial whose coefficients are $O_n(D^{(n-1)/(2n-1)})$ in size. This strengthens, in odd-degree cases, the recently established bound of $O_n(D^{1/2})$ for all degrees $n$, which was conjectured in 1998 by Ruppert and is now known to be optimal in even degrees. More generally, we prov…
+- **Quasimodularity of $q$-series associated to root lattices** — A. Milas, Jan-Willem M. van Ittersum (2026), arXiv:2610.40034; score 2, cited by 1; **already in candidates-2026-12-06, candidates-2026-12-09-S2, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - Motivated by conjectures arising in part from the study of class-$\mathcal{S}$ vertex algebras associated with four-dimensional supersymmetric field theories, we study multiple $q$-zeta functions attached to finite-dimensional simple Lie algebras. We prove their conjectured quasimodularity for all classical Lie algebras of types $A$, $B$, $C$, and $D$, as well as a more general Weyl-symmetrized ve…
+- **Fixed-endpoint triple singular series along a dyadic family** — Bahar Uğurdoğan (2026), arXiv:2611.37224; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Let $\mathfrak S$ denote the Hardy--Littlewood singular series. We determine the logarithmic term in the sum over triples with endpoints $0$ and $h=3\cdot 2^k$. As $k\to\infty$, for each fixed $0<\varepsilon<1/9$ we have $\sum_{1\le a<h}\mathfrak S(\{0,a,h\})=\mathfrak S(\{0,h\})(h-\log h)+O_\varepsilon((\log h)^{8/9+\varepsilon})$. After removing the local factors at $2$ and $3$, the triple sum s…
+- **On Chen's conjecture for the log-concavity of the longest increasing subsequence distribution** — Ernest X. W. Xia (2026), arXiv:2610.18235; score 2, cited by 1
+  - via: rec: S5 odd-even series
+  - Let $P_{n,k}$ count permutations of $[n]=\{1,\ldots,n\}$ whose longest increasing subsequence has length $k$. Chen conjectured that $(P_{n,k})_{k=1}^n$ is log-concave for every positive integer $n$. In this paper, we prove that Chen's conjecture is true when $n\ge 10^{10^{65}}$. The proof combines Gessel's determinantal formula with quantitative coefficient extraction, Tracy--Widom density estimat…
+- **Divisibility Estimates for Gaussian Norms and Almost-Prime Orders of a CM Elliptic Curve** — Seung-Ju Lee (2026), arXiv:2610.20010; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Let $E:y^2=x^3-x$. We prove that $\#E(\mathbf{F}_p)/8$ is squarefree and has at most two prime factors for $\gg X/(\log X)^2$ primes $p\le X$. The proof follows the Gaussian CM sieve framework of Iwaniec and Jim\'enez Urroz and incorporates the intersection terms identified by Xie. For a squarefree Gaussian ideal $\mathfrak{a}$, we separate its largest rational ideal factor and use the resulting d…
+- **Statistics of Fundamental Fourier Coefficients of Cusp Forms** — S. Das, Animesh Sarkar (2026), arXiv:2611.30687; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We study sign changes of Fourier coefficients of elliptic and Siegel modular forms in considerable generality. For any $N \geq 1$ and an arbitrary non-zero elliptic cusp form $f\in S_\kappa (\Gamma_1(N))$ ($\kappa \in \frac{1}{2} \mathbb{Z}$) with real Fourier coefficients, we show that a positive proportion of its non-zero Fourier coefficients change sign if $\kappa \geq 1$ is integral. If $\kapp…
+- **Root sharing and $2$-adic interpolation for Legendre polynomials** — Borys Kadets, Dan Mangoubi (2026), arXiv:2611.09312; score 2, cited by 1; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - Stieltjes's conjecture on Legendre polynomials asserts that no two distinct Legendre polynomials can share a nonzero root. This question is, surprisingly, connected to a number of disparate mathematical areas. From the point of view of spectral geometry, this question concerns zero-sets of spherical harmonics. A disk counterpart to the conjecture is a famous theorem of Siegel on nonexistence of no…
+- **The Goldbach exceptional set: an exponent 7/12 and conditional refinement** — J. Pintz, I. Althöfer (2026), arXiv:2610.15559; score 2, cited by 2
+  - via: rec: S5 odd-even series
+  - Let \(E(X)\) count the even integers between \(4\) and \(X\) that are not sums of two primes. We combine Pintz's explicit formula for the major arcs with the exponential-sum estimate of Maynard, Pandey, and Radziwi{\l}{\l} to prove \(E(X)\ll_\varepsilon X^{7/12+\varepsilon}\) whenever all Dirichlet \(L\)-functions have a common fixed zero-free half-plane \(\Rea s>\theta_0\), with \(\theta_0<1\). T…
+- **An asymptotic formula for primes of the form $u^2+v^2+1$** — Yu-Jiao Jiang, Yuk-Kam Lau, Guang-Shi Lu (2026), arXiv:2611.12467; score 2, cited by 1
+  - via: rec: S5 odd-even series
+  - We prove Motohashi's conjecture on primes of the form $u^2+v^2+1$, with Iwaniec's corrected constant. Let $b$ denote the characteristic function of the positive integers representable as a sum of two squares. Then, as $x\to\infty$, \[ \sum_{p\le x}b(p-1) =\kappa\Spr\frac{x}{(\log x)^{3/2}} +O\!\left(\frac{x}{(\log x)^{3/2}\sqrt{\log\log x}}\right), \] where $\kappa$ is the Landau--Ramanujan consta…
+- **A concise proof of the 8 case of Sylvester's conjecture** — Hong-Bo Yin (2026), arXiv:2610.08015; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - The 150 years old Sylvester's conjecture asserts that every prime $p\equiv 4,7,8\mod 9$ is the sum of two rational cubes. Recently, a proof of this old problem is obtained by the work of mine for the case 4,7 \cite{Yin} and the work of Burungale-Tian for the case 8 \cite{BT}. In this paper we give a shorter proof by deep mining my result in \cite{Yin} combining with the ideas of my previous work o…
+- **Kronecker coefficients of large degree and Littlewood-Richardson inequalities** — Zachary Slonim (2026), arXiv:2611.11593; score 2, cited by 1
+  - via: rec: S5 odd-even series
+  - We prove that Kronecker coefficients are uniformly asymptotic to $f^\lambda f^\mu f^\nu/n!$ when all three irreducible dimensions are at least $\sqrt{n!}\,e^{-A\sqrt n}$, for any fixed $A>0$. This strengthens a conjecture of Pak, Panova and Yeliussizov. For triple staircase and triple square partitions, we obtain relative asymptotics with respective limiting factors $e^{-1/24}$ and $e^{-1/3}$. For…
+- **Nonlinear twists of Rankin-Selberg coefficients in the eigenvalue aspect** — Yang-Bo Ye (2026), arXiv:2610.15979; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Let $g$ be a fixed primitive Hecke--Maass cusp form, and let $f$ vary with spectral parameter $k_f=K$, at a fixed level and with trivial nebentypus. We study smooth sums of $\lambda_f(n)\lambda_g(n)e(\alpha n^\beta)$ for fixed real $\alpha\ne0$. The crucial input is the smooth spectral second moment of Lau, Liu, and Ye, for which the window length can be taken to be $L=K^{1/3+a}$ for arbitrarily s…
+- **Harper's beyond square-root conjecture for random matrices** — W. Verreault, M. Xu (2026), arXiv:2611.09753; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - For a Haar unitary matrix $U_N$ of size $N$, we prove that the first absolute moment of $\operatorname{tr}(\operatorname{Sym}^k U_N)$ tends to zero as $\min(N,k)\to\infty$. This settles the random matrix version of Harper's beyond square-root conjecture formulated by Wang and Xu, with no restriction on $k/N$. The proof is elementary and self-contained, combining exact weighted trace moments with a…
+- **A linear independence criterion for $p$-adic Hurwitz zeta values at odd integers** — Makoto Kawashima, Anthony Poels (2026), arXiv:2610.15525; score 2, cited by 0; **already in candidates-2026-12-06**
+  - via: rec: S5 odd-even series
+  - In this article, a new criterion is established to obtain the linear independence of some values of the $p$-adic Hurwitz zeta function at odd integers $s\geq 3$. We generalize a theorem of F.~Beukers, who gave, among others, an alternative proof---using Pad\'{e} approximation theory---of a result originally due to F.~Calegari on the irrationality of the $p$-adic Riemann zeta value $\zeta_p(3)$ for…
+- **The Covering Radius of the Reed-Muller Code RM(1,9) is 242** — Qi-Chun Wang, Yueying Lou, Zi-Fan Wang (2026), arXiv:2610.17871; score 2, cited by 1
+  - via: rec: S5 odd-even series
+  - What is the covering radius of the Reed--Muller code RM(1,9) ? This is a long-standing open problem in cryptography and coding theory. In this paper, we resolve this problem, and prove that the covering radius of RM(1,9) is 242. We exclude nonlinearity 244 by obtaining a cubic Boolean function achieving a sharp Walsh $\ell^1$ bound. Its equality cases reduce either to an impossible cubic hyperplan…
+- **A new arrangement inequality (revised and extended version)** — M. Javaheri (2026), arXiv:2610.33653; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - We study the cyclic inequality \[ \sum_{i=1}^n x_i\,\sum_{i=1}^n x_i^a x_{i+1}^b\;\le\;\Big(\sum_{i=1}^n x_i^{(1+a+b)/2}\Big)^2, \] where $x_1,\dots,x_n\ge 0$ and indices are taken modulo $n$. Let $N(a,b)$ be the largest $n$ for which the inequality holds for all nonnegative $x_i$. We show that $N(a,b)$ is bounded above by an explicit quantity $N^*(a,b)$ obtained from the second variation at the c…
+- **Becker's Conjecture on Compositions of Higher Degree Diagonal Forms** — Hua-Lin Huang, Yi-Ming Liu, Hua-Jun Lu, Yi-Lun Tang (2026), arXiv:2611.11750; score 2, cited by 0
+  - via: rec: S5 odd-even series
+  - Becker's conjecture asserts that a rational composition of sums of $d$-th powers of size $[r,s,n]$, with $d>2$, requires $n \ge rs$. We show that this formulation fails over every characteristic-zero field in odd degree, and in every degree over a suitable finite extension of $\Q$. Over formally real fields in even degree, however, we prove that every polynomial composition satisfies $n\ge rs$.
+- **A generic approach to proving Turán-type inequalities for sequences that admit exact formulas, with an application to unimodal sequences** — Koustav Banerjee, Kathrin Bringmann, B. Kane (2026), https://www.semanticscholar.org/paper/6e43ce658fb401d4d0778dbb61a39a2f4755bc9e; score 2, cited by 0
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **FURTHER ANALOGUES OF ANDREWS’ SPT-FUNCTION IDENTITY** — R. Sarma (2026), https://www.semanticscholar.org/paper/2474d7f050d868f1cedceb258873b4dd570069c8; score 2, cited by 0
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - Abstract We give new analogues of Andrews’ celebrated spt-function identity using basic hypergeometric transformations due to Verma and Jain [‘Transformations between basic hypergeometric series on different bases and identities of Rogers–Ramanujan type’, J. Math. Anal. Appl. 76(1) (1980), 230–269].
+- **Restricted Overpartitions and concave compositions: their modularity and asymptotics** — Koustav Banerjee, Kathrin Bringmann, Atul Dixit (2026), arXiv:2601.03998; score 2, cited by 3; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - In this paper we study restricted overpartitions and concave compositions. In several cases the resulting generating functions involve simultaneously modular forms, mock theta functions, mock Maass theta functions, and false theta functions, illustrating the appearance of mixed modular structures in restricted partition problems. Moreover, we obtain their asymptotic main terms. We also study relat…
+- **From Chebyshev to Primorials: Establishing the Riemann Hypothesis** — Frank Vega (2025), https://www.semanticscholar.org/paper/9d8547c28e1061313f7575f98ce6cd8e6aa92e85; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09**
+  - via: rec: S5 odd-even series
+  - The Riemann Hypothesis, one of the most celebrated open problems in mathematics, asserts that all non-trivial zeros of the Riemann zeta function lie on the critical line \( \Re(s) = \frac{1}{2} \) and has profound consequences for the distribution of prime numbers. Since Riemann's original 1859 paper, a vast body of work has attempted to settle the question, frequently by examining the asymptotic …
+- **Asymptotics and Limiting Distributions of Several Overpartition Statistics** — Helen W. J. Zhang, Ying Zhong (2025), https://www.semanticscholar.org/paper/00ab59aa6292117338e26d01cda89c7cba57bb15; score 2, cited by 0
+  - via: cites: Asymptotic Behavior of Odd-Even Partitions
+- **A generic approach to proving Tur\'{a}n-type inequalities for sequences that admit exact formulas, with an application to unimodal sequences** — Koustav Banerjee, Kathrin Bringmann, B. Kane (2025), arXiv:2505.15236; score 2, cited by 1
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - We derive an asymptotic expansion with effective error bound for $u(n)$, counting the number of unimodal sequences of size $n$. We prove that $u(n)$ satisfies the higher order Tur\'{a}n inequalities for $n\geq33$ and that certain second $j$-shifted difference of $u(n)$ are positive.
+- **Unimodal sequences and mixed false theta functions** — Kevin Allen, Robert Osburn (2024), arXiv:2408.09789; score 2, cited by 1; **already in candidates-2026-12-06, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - We consider two-parameter generalizations of Hecke-Appell type expansions for the generating functions of unimodal and special unimodal sequences. We then determine their explicit representations which involve mixed false theta functions. These results complement recent striking work of Mortenson and Zwegers on the mixed mock modularity of the generalized $U$-function due to Hikami and Lovejoy. As…
+- **Log concavity for unimodal sequences** — Walter Bridges, Kathrin Bringmann (2023), arXiv:2307.05120; score 2, cited by 4
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - In this paper, we prove that the number of unimodal sequences of size n is log-concave. These are coefficients of a mixed false modular form and have a Rademacher-type exact formula due to recent work of the second author and Nazaroglu on false theta functions. Log-concavity and higher Turán inequalities have been well-studied for (restricted) partitions and coefficients of weakly holomorphic modu…
+- **Asymptotic formula for the $M_2$-ranks of overpartitions** — Helen W. J. Zhang, Ying Zhong (2022), arXiv:2206.02167; score 2, cited by 0
+  - via: cites: Asymptotic Behavior of Odd-Even Partitions
+  - Let N2(a, c, n) be the number of overpartitions of n whose the M2-rank is congruent to a modulo c. In this paper, we obtain the asymptotic formula of N2(a, c, n) utilizing the Ingham Tauberian Theorem. As applications, we derive inequalities concerning with N2(a, c, n) including its strict concavity and log-concavity. Mathematics Subject Classification: 05A17, 11P72, 11P82
+- **Number of partitions of n with a given parity of the smallest part** — Damanvir Singh Binner (2022), arXiv:2204.07218; score 2, cited by 1; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - We obtain a combinatorial proof of a surprising weighted partition equality of Berkovich and Uncu. Our proof naturally leads to a formula for the number of partitions of n with a given parity of the smallest part, in terms of S ( i ), the number of partitions of i into distinct parts with even rank minus the number with odd rank, for which there is an almost closed formula by Andrews, Dyson and Hi…
+- **NEW q-SUPERCONGRUENCES FROM THE BAILEY TRANSFORMATION** — Xiao-Xia Wang, Chang Xu (2022), arXiv:2201.05378; score 2, cited by 2
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - . Inspired by the recent work of Guo, we establish some new q -supercongruences including q -analogues of some Ramanujan-type supercongruences, by using the Bailey transformation formula and the ‘creative microscoping’ method recently introduced by Guo and Zudilin.
+- **Some q-supercongruences from the Bailey transformation** — Victor J. W. Guo (2022), https://www.semanticscholar.org/paper/511da0a96c867d46536875175a1d3d833b8292ef; score 2, cited by 3
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Some q-supercongruences on double and triple sums** — Xiao-Xia Wang, Chang Xu (2021), arXiv:2112.08585; score 2, cited by 0
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - Abstract. In this paper, we investigate a number of q-supercongruences on double and triple sums. By means of a lemma devised by El Bachraoui and its generalization, we transform some q-supercongruences on double and triple sums into the q-supercongruences of the square and cube of truncated basic hypergeometric series. Our main tools still involve the ‘creative microscoping’ method introduced by …
+- **On weighted overpartitions related to some q-series in Ramanujan’s lost notebook** — Byungchan Kim, Eunmi Kim, Jeremy Lovejoy (2021), https://www.semanticscholar.org/paper/cb32a288837033a40e5eb7d41b83aa4e7c7761c1; score 2, cited by 9; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - Motivated by certain [Formula: see text]-series of Ramanujan, we examine two overpartition difference functions. We give both combinatorial and asymptotic formulas for the differences and show that they are always positive. We also briefly discuss similar differences for some other types of partitions. Our main tools are elementary [Formula: see text]-series transformations and Ingham’s Tauberian …
+- **q-SUPERCONGRUENCES FROM THE SQUARE AND CUBE OF TRUNCATED BASIC HYPERGEOMETRIC SERIES** — Xiao-Xia Wang (2021), https://www.semanticscholar.org/paper/aee1a414afff2fe7f0a54aaa64854fad4ea1ebe9; score 2, cited by 0
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Combinatorics of continuants of continued fractions with 3 limits** — D. Bowman, Herman D. Schaumburg (2020), arXiv:2007.08499; score 2, cited by 1
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - We give combinatorial descriptions of the terms occurring in continuants of general continued fractions that diverge to three limits. Equating these with the usual combinatorial descriptions due to Euler, Sylvester, and Minding induces nontrivial polynomial identities. Special cases and applications to counting sequences are given.
+- **The Asymptotic Distribution of the Rank for Unimodal Sequences** — Kathrin Bringmann, Chris Jennings-Shaffer, Karl Mahlburg (2019), arXiv:1910.10790; score 2, cited by 15
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - We study the asymptotic behavior of the rank statistic for unimodal sequences. We use analytic techniques involving asymptotic expansions in order to prove asymptotic formulas for the moments of the rank. Furthermore, when appropriately normalized, the values of the unimodal rank asymptotically follow a logistic distribution. We also prove similar results for Durfee unimodal sequences and semi-str…
+- **Unimodal sequence generating functions arising from partition ranks** — Kathrin Bringmann, Chris Jennings-Shaffer (2018), arXiv:1812.03709; score 2, cited by 6; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - In this paper we study generating functions resembling the rank of strongly unimodal sequences. We give combinatorial interpretations, identities in terms of mock modular forms, asymptotics, and a parity result. Our functions imitate a relation between the rank of strongly unimodal sequences and the rank of integer partitions.
+- **PARITY RESULTS FOR PARTITIONS WHEREIN EACH PART APPEARS AN ODD NUMBER OF TIMES** — M. Hirschhorn, James A. Sellers (2018), https://www.semanticscholar.org/paper/2fe7bcda8d7b837e8a110bf553e95a3426006ae7; score 2, cited by 4
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - We consider the function $f(n)$ that enumerates partitions of weight $n$ wherein each part appears an odd number of times. Chern [‘Unlimited parity alternating partitions’, Quaest. Math. (to appear)] noted that such partitions can be placed in one-to-one correspondence with the partitions of $n$ which he calls unlimited parity alternating partitions with smallest part odd. Our goal is to study the…
+- **Combinatorics of certain restricted n-color composition functions** — Rachna Sachdeva, A. Agarwal (2017), https://www.semanticscholar.org/paper/f9975f6ed34ac20b95def918b159545ff4459d11; score 2, cited by 12
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Overpartitions related to the mock theta function $\omega(q)$** — G. Andrews, Atul Dixit, D. Schultz, A. Yee (2016), arXiv:1603.04352; score 2, cited by 21
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - It was recently shown that $q\omega(q)$, where $\omega(q)$ is one of the third order mock theta functions, is the generating function of $p_{\omega}(n)$, the number of partitions of a positive integer $n$ such that all odd parts are less than twice the smallest part. In this paper, we study the overpartition analogue of $p_{\omega}(n)$, and express its generating function in terms of a ${}_3\phi_{…
+- **Partitions associated with the Ramanujan/Watson mock theta functions ω(q), ν(q)and ϕ(q)** — G. Andrews, Atul Dixit, A. Yee (2015), https://www.semanticscholar.org/paper/a82a705b0c49c7bf2f4b171a8cdb289c1a2fc7fd; score 2, cited by 88; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - The generating function of partitions with repeated (resp. distinct) parts such that each odd part is less than twice the smallest part is shown to be the third order mock theta function ω(q) (resp. ν(−q)). Similar results for partitions with the corresponding restriction on each even part are also obtained, one of which involves the third order mock theta function ϕ(q). Congruences for the smalle…
+- **Partitions associated with the Ramanujan/Watson mock theta functions $\omega(q), \nu(q)$ and $\phi(q)$** — G. Andrews, Atul Dixit, A. Yee (2015), arXiv:1502.06860; score 2, cited by 18
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - The generating function of partitions with repeated (resp. distinct) parts such that each odd part is less than twice the smallest part is shown to be the third order mock theta function $\omega(q)$ (resp. $\nu(-q)$). Similar results for partitions with the corresponding restriction on each even part are also obtained, one of which involves the third order mock theta function $\phi(q)$. Congruence…
+- **Some Parity Statistics in Integer Partitions** — A. Blecher, T. Mansour, Augustine O. Munagi (2015), https://www.semanticscholar.org/paper/63f5d41d271100a341c1b1866f29bb3376d5907e; score 2, cited by 0
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Asymptotic formulas for stacks and unimodal sequences** — Kathrin Bringmann, Karl Mahlburg (2013), arXiv:1308.6813; score 2, cited by 26; **already in candidates-2026-12-09**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - Abstract We study enumeration functions for unimodal sequences of positive integers, where the size of a sequence is the sum of its terms. We survey known results for a number of natural variants of unimodal sequences, including Auluck's generalized Ferrers diagrams, Wright's stacks, and Andrews' convex compositions. These results describe combinatorial properties, generating functions, and asympt…
+- **Combinatorial interpretations as two-line array for the mock theta functions** — Eduardo H. M. Brietzke, J. P. O. Santos, R. da Silva (2013), https://www.semanticscholar.org/paper/4a3175901e2d08de13b599025efc6393f3fc4a8a; score 2, cited by 17
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Combinatorial interpretations as two-line array for the mock theta functions** — Eduardo H. M. Brietzke, J. P. O. Santos, R. da Silva (2013), https://www.semanticscholar.org/paper/6163dd82b0cabb6aa004dcd8f422344bbb29a29e; score 2, cited by 0
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Mixed mock modular q-series** — Jeremy Lovejoy, Robert Osburn (2013), arXiv:1304.1905; score 2, cited by 14; **already in candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - Mixed mock modular forms are functions which lie in the tensor space of mock modular forms and modular forms. As q-hypergeometric series, mixed mock modular forms appear to be much more common than mock theta functions. In this survey, we discuss some of the ways such series arise.
+- **Some Identities and Recurrences of Compositions** — Xiao-Fang Xu, Hai-Qing Han (2013), https://www.semanticscholar.org/paper/92d28ea4061324ec50780a07844fda4e856fa638; score 2, cited by 0
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - An identity between partitions and compositions was obtained by Agarwal (2003). Subsequently, other identities between partitions and compositions were obtained. In this study, some recurrences and new identities between partitions and compositions are obtained, by using combination method.
+- **On the identities of modulo-p partitions** — Yufei Huang, Bo-Lian Liu (2011), https://www.semanticscholar.org/paper/7b88703d262b7fca2d56bc96bb2377240088583f; score 2, cited by 0
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **A new approach and generalizations to some results about mock theta functions** — Eduardo H. M. Brietzke, J. P. O. Santos, Ricardo Correa da Silva (2011), https://www.semanticscholar.org/paper/c02221385614f3acd4b624df6185f3f2ebf1afc2; score 2, cited by 9
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Ramanujan's lost notebook: Combinatorial proofs of identities associated with Heine's transformation or partial theta functions** — B. Berndt, Byungchan Kim, A. Yee (2010), https://www.semanticscholar.org/paper/19fb01b5c173a55068cfca452e3ed1bea2fbfde3; score 2, cited by 80
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Parity in partition identities** — G. Andrews (2010), https://www.semanticscholar.org/paper/ccab45dfe7b507781b2c5a830a0905c1a5bf984c; score 2, cited by 63; **already in candidates-2026-12-09-S3**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **On the subpartitions of the ordinary partitions** — Byungchan Kim (2010), https://www.semanticscholar.org/paper/ba0207534ff8ede5b0ca5a70c1f67a6c9786d811; score 2, cited by 7
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **BIJECTIVE PROOFS OF A THEOREM OF FINE AND RELATED PARTITION IDENTITIES** — A. Yee (2009), https://www.semanticscholar.org/paper/56a51b13bedd7d9a90905be61046562441a48be2; score 2, cited by 5
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **BIJECTIVE PROOFS OF A THEOREM OF FINE AND RELATED PARTITION IDENTITIES** — Ja Ae, Yee (2007), https://www.semanticscholar.org/paper/21994a93814e55becbd1b4498218c103e7f8f7bd; score 2, cited by 6
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Rank and Conjugation for a Second Frobenius Representation of an Overpartition** — Jeremy Lovejoy (2005), https://www.semanticscholar.org/paper/e8fbdfacc8d8a264bed9714904e4a5a655098379; score 2, cited by 106; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Ramanujan's Lost Notebook: Part I** — G. Andrews, B. Berndt (2005), https://www.semanticscholar.org/paper/66e7a4a9d8a2f5876020acc0d3b5593a0dcf0659; score 2, cited by 814; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Rank and Conjugation for the Frobenius Representation of an Overpartition** — Jeremy Lovejoy (2005), https://www.semanticscholar.org/paper/87d4c9e27a44b3709577e475e3233904718435d3; score 2, cited by 109; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **An analogue of Euler's identity and new combinatorial properties of n -colour compositions** — A. Agarwal (2003), https://www.semanticscholar.org/paper/b6c0233fcb3dcf31e5b781212085d5c060600e9d; score 2, cited by 21
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Classical partition functions and the U(n+1) Rogers-Selberg identity** — S. C. Milne (1992), https://www.semanticscholar.org/paper/70c16ed1d3477eb6adb3fd35ca8fae5be045ca28; score 2, cited by 22; **already in candidates-2026-12-09-S3**
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Q-functional Equations and Some Partition Identities** — A. Agarwal (1991), https://www.semanticscholar.org/paper/51cd09f8c4765918cf2e1a240e464535b334b10d; score 2, cited by 5
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **Questions and conjectures in partition theory** — G. Andrews (1986), https://www.semanticscholar.org/paper/e2057974525ee83f4b6f06f786bd3f8c01eb5874; score 2, cited by 33
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+- **The Hardy–Littlewood asymptotic for primes p and p + 4 from a uniform zeta-ratios conjecture** — Seung-Ju Lee (None), https://www.semanticscholar.org/paper/43205f88d9964a305e372160ac01db0f3c29c82c; score 2, cited by 0
+  - via: rec: S5 odd-even series
+- **The Midpoint Formulation of Goldbach’s Conjecture: Residue Constraints on Symmetric Prime Offsets** — Chaiya Tantisukarom (None), https://www.semanticscholar.org/paper/69c5caa429bd22aa7cde4fcba0f2a83d1af8b2cb; score 2, cited by 0
+  - via: rec: S5 odd-even series
+- **Journal of Number Theory** — F. Chung, Ron Graham, Sam Spiro (None), https://www.semanticscholar.org/paper/629f4128162b71e11df0d4c4e2fac07341a9483d; score 2, cited by 0
+  - via: rec: S5 odd-even series
+- **Meshfree approximation methods with Matlab** — A. Mart́ınez-Finkelshtein (None), https://www.semanticscholar.org/paper/5a0df1aa53466b5a0cc69b75f2a7d27051837863; score 2, cited by 4
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - discontinuous Galerkin
+
+## Already in docs/library.md
+
+- **Parity of parts and excludant statistics in partitions** — Gargi Mukherjee (2026), arXiv:2603.13915; score 6, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S3, candidates-2026-12-09, triage-2026-12-06**
+  - via: cites: Oscillating asymptotics and conjectures of Andrews
+  - In this paper, we study restricted excludant statistics depending on its parity in partitions where parts with same parity are distinct. Using $q$-series transformations, we show that generating functions of these partition statistics are related to the quantum modular forms $\s(q)$, its companion $\sigma^*(q)$ introduced by Ramanujan, and $v_2(q)$, a Nahm-type sum, introduced by Andrews. Utilizin…
+- **Untrodden pathways in the study of partitions with parts separated by parity** — Nargish Punia, R. Kumar (2026), arXiv:2610.18319; score 2, cited by 0; **already in candidates-2026-12-06, candidates-2026-12-09-S1, candidates-2026-12-09-S2, candidates-2026-12-09-S3, candidates-2026-12-09, triage-2026-12-06**
+  - via: rec: S5 odd-even series
+  - In this paper, we study a partition function with parts separated by parity from a family of partition functions introduced by Andrews in 2019. We first show that its generating function admit representation in terms of mock modular forms of weight $3/2$. We then initiate a study of smallest-part partition function analogues of partitions with parts separated by parity, which, to the best of our k…
+- **The Rogers–Ramanujan dissection of a theta function** — Atul Dixit, Gaurav Kumar (2024), arXiv:2411.06412; score 2, cited by 2
+  - via: cites: Ramanujan's “Lost” notebook IV. Stacks and alterna
+  - Page 27 of Ramanujan’s Lost Notebook contains a beautiful identity which, as shown by Andrews, not only gives a famous modular relation between the Rogers–Ramanujan functions G(q) and H(q) as a corollary but also a relation between two fifth order mock theta functions and G(q) and H(q). We generalize Ramanujan’s relation with the help of a parameter s to get an infinite family of such identities. …
