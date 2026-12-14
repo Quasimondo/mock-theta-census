@@ -12,3 +12,4 @@ Addendum: `docs/addendum-v213.md` (Lemmas P251 to P254, Theorem 226, Corollaries
 Run: `python3 recipes.py > run_log.txt`. The log ends with "all checks passed: True".
 
 The checks are tests of the statements at points; the proofs are in the addendum and use no computation.
+- `check_v213.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v213.txt`.

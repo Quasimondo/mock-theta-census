@@ -6,7 +6,7 @@ The rule behind all of it: **when a check fails, find the cause before reporting
 
 ## 1. Six patterns
 
-The 79 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
+The 81 entries of §2 to §6 come down to six kinds of mistake. Each rule below names the entries it covers. The tables stay as the record.
 
 **A. Every range comes from the size of the terms.** Before a sum is written, write down the size of its terms as a function of the index (there is almost always an exponent function H, G or k_c for it) and derive from it where the sum starts, where it may stop, and its lowest order. Never a habitual cut-off, never a cut before a shift, never a loop that runs on until something overflows. Covers all of §2, all of §3, the memory entry of §4 (v155, v156) and the overflow to nan (v172).
 
@@ -93,6 +93,8 @@ When a check fails anyway: find the cause before reporting, fix it, and add the 
 | π²/20 computed at 30 digits and the coefficients a_j at 40, then used in sums at 60 and 90 digits: the sum of 20 Bessel terms at n = 6400 (size 10⁴⁸) was off by 10²⁰, above the remainder being tested, and an order-14 test failed by a factor 10⁶ | v190 | pattern C: recompute every constant after raising the precision (one function that sets them all) |
 | The integral ∫₀^∞ g(−τ + is)(is)^{−1/2} ds of Lemma P3 (v51) left to tanh-sinh with the endpoint singularity: 10⁻¹⁵ at 25 digits | v51 (9 Dec 2026) | pattern C: remove an endpoint power singularity by substitution (s = t²) before trusting the integrator |
 | The Mordell integral μ(c) by quadrature with breakpoints at |s| ≤ 2 only, used at c − k − ½ for k up to 13 (Lemma P10 (ii), v55): the integrand peaks near s ≈ Re(c)/|Im x|, far outside, and the result was off by 10¹⁰ times its size; with breakpoints to |s| = 40 it passes | v55 (9 Dec 2026) | pattern A: place quadrature breakpoints from where the integrand is large, which moves with the parameter |
+| python-flint's `acb.polylog(s, z)` is a method of its first argument: `acb.polylog(acb(2), w)` computes Li_w(2), not Li₂(w); the certified boundary minimum of Lemma P240 came out 0.88 instead of 0.2892 and the winding number 0 | v210 (14 Dec 2026) | in python-flint write `w.polylog(2)`; compare one value with mpmath before a certified run |
+| The logarithm of a product (w; −Q)_∞ on |w| = 1 taken as the principal logarithm of the whole product: it differs from the analytic branch of the formula by multiples of 2πi, and the Bernoulli remainder of Lemma P257 came out 10¹⁸ times too large | v215 (14 Dec 2026) | take the logarithm of a product as the sum of the principal logarithms of its factors |
 
 ### 5. Conventions and reading (patterns B, E)
 

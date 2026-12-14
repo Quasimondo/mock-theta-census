@@ -1,0 +1,23 @@
+Part 1. Lemma P248
+OK   P248: arb and mpmath agree on f_i (principal Li2) at four points of G_i, two with |z| > 1
+OK   P248 (a): min |f_i| on the boundary of G_i at 40700 points = 0.3866; minus 6d/2 > 0.30; winding number [2.0000000 +/- 3e-12] (rad 3e-19)
+OK   P248 (a): 0.091 <= |1 - e^(i u-hat)| <= 3.7 (0.091, 3.628); |f_i'| <= 3.771 < 6 (sampled max 1.58)
+OK   P248 (c): pi/2 - 1.42 = 0.1508 >= 0.1508, pi*0.1508 = 0.4738 > 0.4
+OK   P248 (a): x0 a double zero, f_i''(x0) = (sqrt3/2) e^{i pi/6}
+Part 2. Lemma P249
+    x- = -1.170830807, x+ = 0.172992335 (brackets 3e-14); 2alpha- = 0.667365, 2alpha+ = 0.427938; delta = 0.647232; kappa0 = 0.157091
+OK   P249 (a): x-, x+, 2alpha-, 2alpha+, delta, kappa0 = (3/8) delta^2 = sigma_1 cos(2 alpha-), as in the text; both points in G_i
+OK   P249 (b): min cos(2 alpha - theta)/cos theta = 0.78545 >= cos(2 alpha-) = 0.78545
+OK   P249 (c): t Re(Phi_i(x)/tau) <= t Re(A1/tau) - kappa0 t kappa outside (x-, x+), sigma in [0, lambda] (grid; max of lhs - rhs 9.86e-32)
+Part 3. constants of Lemma P250 and Theorem 224
+OK   P250, Thm 224: 3.5; kappa = sqrt(V)/8; 0.662, 0.827; 0.4408; max G on [0,2] = 0.4328 at 2, G(1) = 0.3682; 0.2595; 0.45V = 0.4567; 3V/8; all < V/2; 0.9 sqrt V = 0.9067; J' = floor(sqrt n/4)  0 false
+Part 4. Theorems 224, 225 against my check of v211
+    n = 400: W* - W_J' = e^(0.2647 sqrt n) against 0.9067; OE - M_J - (-1)^n W_J' = e^(0.1064 sqrt n) against 0.994
+    n = 900: W* - W_J' = e^(0.475 sqrt n) against 0.9067; OE - M_J - (-1)^n W_J' = e^(0.2899 sqrt n) against 0.994
+    n = 1600: W* - W_J' = e^(0.5089 sqrt n) against 0.9067; OE - M_J - (-1)^n W_J' = e^(0.3296 sqrt n) against 0.994
+    n = 2500: OE - M_J - (-1)^n W_J' = e^(0.357 sqrt n) against 0.994
+    n = 2501: OE - M_J - (-1)^n W_J' = e^(0.3217 sqrt n) against 0.994
+OK   Theorems 224, 225: the observed exponents are below 0.9067 and 0.994 (n = 400, 900, 1600, 2500, 2501)
+
+10/10 checks passed; 3 s
+ALL OK

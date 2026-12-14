@@ -1,0 +1,41 @@
+Part 1. Lemma P238
+OK   P238 (a): log 1/(z;Q) = Li2/(2tau) - log(1-z)/2 + Laplace integral of rho-hat, four (z, tau)  rel. diff 3.75e-18
+OK   P238 (a): |rho-hat(z, s)| <= |z|/(6(1-|z|)) at 16 points
+OK   P238 Remark 1: rho-hat is the Borel transform of the series of Lemma P191 (exact for k <= 8; Taylor of rho-hat for k <= 3)
+Part 2. Lemma P240 (arb)
+OK   P240 (a): |f| on the boundary of G >= 0.2892 at 14476 points, margin 6d/2 = 1.2e-03; > rho_G
+OK   P240 (a): winding number of f along the boundary of G = 2 (enclosure [2.0000000 +/- 3e-12] +- 1.2e-19)
+OK   P240 (a): |f'| on G-bar: sampled max 2.645; analytic bound 1.53 + (|ln(1-e^-0.005)| + pi/2)/2 = 4.966 < 6
+OK   P240 (a): u0 = i log phi: f(u0) = 0, f'(u0) = 0, f''(u0) = 1 + phi/2
+OK   P240 (c): min(|f| + pi|u|) on the box near 0 = 0.3290 (grid 0.001), minus 9.2*dd/sqrt2 = 0.3225 > rho = 0.26; pi*0.085 = 0.2670 > rho
+OK   P240 (c) margin note: f(0) = A0 - Li2(1)/2 = A0 - pi^2/12  = -0.329
+Part 3. Lemma P241 and the path
+OK   P241 (b)/P242: u1 = u(s1) = (0.53995962 + 0.43208402j), f(u1) = 1/4, u(-s1) = -conj(u1), Phi real on Gamma_0; Im u on Gamma_0 in [0.43208, 0.48121]
+OK   P241 (b): max H on the line u1 + x, x up to Re u = 3.5: 0.24348 at x = 0.00 (A0 - sigma_1 = 0.24348)
+OK   P241 (b): beyond Re u = 3.5: c_L = 0.4024 < 0.42, H <= bound, bound decreasing, bound(3.5) = 0.1628
+OK   P241 (a), (b): t Re(Phi/tau) <= H; for X >= 8, |sigma| <= lambda: t Re(Phi/tau) <= -X^2/64 (grid X <= 60)
+Part 4. Lemma P242
+OK   P242 (a): b(0) Gamma(1/2)/(2 pi)^{1/2} = (2/sqrt5)^{1/2}  0.945741609003
+    tau=(0.08 + 0.0j): |g1 - integral over Gamma|/|g1| = 5.5e-17, |tails| t^{1/2} e^{-0.2445/t} = 0.0608
+    tau=(0.06 + 0.04j): |g1 - integral over Gamma|/|g1| = 5.6e-17, |tails| t^{1/2} e^{-0.2445/t} = 0.0147
+    tau=(0.05 - 0.08j): |g1 - integral over Gamma|/|g1| = 5.8e-17, |tails| t^{1/2} e^{-0.2445/t} = 0.0016
+OK   P242 (b): g_1 = (2 pi tau)^{-1/2} e^{tau/8} integral over Gamma (the path of the proof); the tails are O(t^{-1/2} e^{0.2445/t})
+Part 5. the coefficients and the constants
+    |b_j/b_{j-2}|^{1/2}, j = 4..: 0.168, 0.228, 0.238, 0.242, 0.244, 0.246, 0.247, 0.248
+OK   P243 (a): b_0 from the a_j = sqrt2 phi^(1/2)(1+phi/2)^(-1/2); the b_j decay (root ratio <= 0.248 << 1/rho); |a_j| rho^j/j! <= 1.0 (j <= 26)
+    tau = 0.03: |g1 (2 pi tau)^(1/2) e^(-tau/8 - A0/tau) - int_0^sigma1 e^(-sigma/tau) sigma^(-1/2) b(sigma)| = 0.0687 e^(-sigma_1 kappa)
+    tau = 0.02: |g1 (2 pi tau)^(1/2) e^(-tau/8 - A0/tau) - int_0^sigma1 e^(-sigma/tau) sigma^(-1/2) b(sigma)| = 0.0467 e^(-sigma_1 kappa)
+    tau = (0.02 + 0.01j): |g1 (2 pi tau)^(1/2) e^(-tau/8 - A0/tau) - int_0^sigma1 e^(-sigma/tau) sigma^(-1/2) b(sigma)| = 0.0522 e^(-sigma_1 kappa)
+    tau = (0.02 - 0.02j): |g1 (2 pi tau)^(1/2) e^(-tau/8 - A0/tau) - int_0^sigma1 e^(-sigma/tau) sigma^(-1/2) b(sigma)| = 0.0659 e^(-sigma_1 kappa)
+    tau = (0.015 + 0.03j): |g1 (2 pi tau)^(1/2) e^(-tau/8 - A0/tau) - int_0^sigma1 e^(-sigma/tau) sigma^(-1/2) b(sigma)| = 0.0787 e^(-sigma_1 kappa)
+OK   P242 (b) as a formula: the Laplace integral over [0, sigma_1] of the Borel sum b (from the a_j) equals g_1 up to O(e^{-sigma_1 kappa}), five tau
+OK   P243, Thm 221: the constants (26, 1.03, 0.2435, 0.2335, 0.167, 0.2467, 0.131, all < V/4, c1 = 0.99355 < sqrt V, 0.5162, E on [0,1])  0 false
+Part 6. Theorem 221 and Corollary 73
+    n = 400: J(n) = 10; |M* - M_J| = e^(0.1446 sqrt n), bound e^(0.994 sqrt n); Cor 73 (b), J' = 2: |OE - M_J - (-1)^n W_2| / (amp |b_2| V/(2n)) = 0.5137   [195 s]
+    n = 900: J(n) = 15; |M* - M_J| = e^(0.2907 sqrt n), bound e^(0.994 sqrt n); Cor 73 (b), J' = 2: |OE - M_J - (-1)^n W_2| / (amp |b_2| V/(2n)) = 0.02229   [208 s]
+    n = 1600: J(n) = 20; |M* - M_J| = e^(0.3398 sqrt n), bound e^(0.994 sqrt n); Cor 73 (b), J' = 2: |OE - M_J - (-1)^n W_2| / (amp |b_2| V/(2n)) = 0.5999   [222 s]
+    n = 2500: J(n) = 25; Cor 73 (b), J' = 2: |OE - M_J - (-1)^n W_2| / (amp |b_2| V/(2n)) = 0.9444   [222 s]
+OK   Theorem 221 at n = 400, 900, 1600 (M* by quadrature); Corollary 73 (b) with J' = 2 at n = 1600, 2500 against exact OE(n) (quotient below 1.05)
+
+19/19 checks passed; 222 s
+ALL OK

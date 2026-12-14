@@ -1,0 +1,19 @@
+    alpha_j, beta_j, j <= 60: 1.5 s, 8.5 s; largest relative radius 1.9e-80
+OK   A: alpha_j, beta_j in balls (j <= 60) contain the exact values of the recipe (R) for j <= 26; radii < 1e-60
+OK   A: parity (Cor 76 of v213) for j <= 60: beta_j real for even j and imaginary for odd j; alpha_j at the conjugate y is (-1)^j alpha_j
+Part B. Observation M86
+    j = 20: kappa at q = -1: 0.1591549566977861658361 (imag 7.5e-162); at q = 1: 0.3183099404231525838631
+    j = 40: kappa at q = -1: 0.1591549430919044902581 (imag -3.5e-138); at q = 1: 0.3183098861838272186198
+    j = 60: kappa at q = -1: 0.1591549430918953357760 (imag 6.4e-112); at q = 1: 0.3183098861837906715662
+OK   B (M86): kappa(60, 30) = 1/(2 pi) to 4.5e-20 at q = -1 and 1/pi to 8.9e-20 at q = 1 (text: 4.5e-20, 9e-20); the row j = 20 of the table
+Part C. Lemma P255
+OK   C (P255): saddle equation and value on all sheets for -3 <= a <= 3, |b| <= 1, at q = 1 and q = -1
+OK   C (P255 (c)): nearest other value from A0 at 3.9478418 = 2 pi^2/5, from A1 at 1.0149416 = V; 9 pi^2/20 = -A0 + pi^2/2
+Part D. without the Bernoulli terms
+    j = 20: (j-1)|c_(j-1)/c_j| = 0.508725 (q = -1, V/2 = 0.507471), 0.494704 (q = 1, pi^2/20 = 0.493480)
+    j = 30: (j-1)|c_(j-1)/c_j| = 0.508336 (q = -1, V/2 = 0.507471), 0.494323 (q = 1, pi^2/20 = 0.493480)
+    j = 40: (j-1)|c_(j-1)/c_j| = 0.508127 (q = -1, V/2 = 0.507471), 0.494119 (q = 1, pi^2/20 = 0.493480)
+OK   D (section 3): without the Bernoulli terms the rate tends to |A| (V/2, pi^2/20); the table values at j = 20, 40
+
+6/6 checks passed; 22 s
+ALL OK

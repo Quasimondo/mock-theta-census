@@ -2,7 +2,7 @@
 
 Session of 11 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v213.md`. Task: record the growth of the coefficients β_j at q = −1 and try to prove that its rate is Cl₂(π/3).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 14 Dec 2026, `psi_star/v214/check_v214.py`, own code: the recipe (S) in ball arithmetic (python-flint acb_poly, 600 bits, with t = √h·x as in §1), checked against my exact recipe (R) for j ≤ 26; nothing from `large_orders.py`, `state_integral.py` or `formal.py`; 22 seconds). The proof of **Lemma P255** was read (the sign and parity bookkeeping of §7 item 4: the values for even and odd a, a² mod 4 and mod 8, a(a − 1)/2 + 2b); no gap. Tested: α_j, β_j for j ≤ 60 (relative radii below 10⁻⁷⁹), containing the exact values for j ≤ 26; the parity of Corollary 76 of v213 for j ≤ 60; **Observation M86**: κ(60, 30) = 1/(2π) to 4.5·10⁻²⁰ at q = −1 and 1/π to 8.9·10⁻²⁰ at q = 1, and the row j = 20 of the table; **Lemma P255**: the saddle equation and the value for −3 ≤ a ≤ 3, |b| ≤ 1 at both points, and the nearest distances 2π²/5 and V; **§3**: without the Bernoulli terms (j − 1)|c_{j−1}/c_j| = 0.508725, 0.508336, 0.508127 at q = −1 and 0.494704, 0.494323, 0.494119 at q = 1 for j = 20, 30, 40, as in the table. Not repeated: the test with the state integrals J₀, J₂ in §5 (evidence, not a proof step). The reading of the Fantini–Wheeler paper was not checked against the paper.
 
 Labels: **proved** (a complete argument is written here), **verified** (numerical or exact computation at finitely many orders), **derivation**, **interpretation**, **literature** (one preprint, read in full, described in my words).
 

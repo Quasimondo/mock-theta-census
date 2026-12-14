@@ -11,3 +11,4 @@ Addendum: `docs/addendum-v215.md` (Lemmas P256 to P259, Theorem 227, Corollary 7
   - Part F: Corollary 77 for J <= 5 at t = 0.04, 0.02, 0.01.
 
 Run: `python3 fourth.py > run_log.txt`. The log ends with "all checks passed: True".
+- `check_v215.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v215.txt`.

@@ -1624,7 +1624,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Pitfalls met: e^{2 sqrt(cs)} <= e^{s kappa/2 + ...} loses half the exponent (use epsilon = t); the tail integrals int_{sigma_1}^inf e^{-sigma kappa} sigma^{j-1/2} need two cases (j <= 0.9 sigma_1 kappa: log-concavity; else Gamma); a remainder bound on the whole segment fails at |sigma| >= 2.
 - NOT done: the same at q = -1 (saddle on |z| = 1; any positive rate suffices; needs P238 truncated at small s_1 for |z| -> 1 with a bound for the rest); this would give Conjecture 1 in full. a_j = alpha_j for all j; the true rate 3.95; Conjecture 2 (v192) with V_1; other roots.
 - Pointers updated: note v4 (status), draft v2 (status and section 4; html and pdf rebuilt), open-questions, main-results.
-- Not yet checked by the second instance. Points for the check: exchange of sum and integral in P238; P240 (b); the two cases in P243; the closed path of Theorem 221.
+- Checked by the second instance (`check_v210.py`; no gap).
 - (numbers of v211 used: Theorems 222, 223, Lemmas P244 to P247; Observation M85 and Corollary 74 are still free)
 
 **v211 (11 Dec 2026): odd-even partitions at q = -1; Conjecture 1 of the note with both series cut. Script `psi_star/v211/minus.py` (3 checks, 4 s; illustration only). No certified computation; constants not explicit.**
@@ -1638,7 +1638,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Corrected in v210 and here: the smallest term of M is near j = 3.95 (n/A0)^{1/2} = 5.6 sqrt n (v210 first said 7.84 sqrt n, from 3.95/t_n with the wrong radius); of W near 1.4 sqrt n.
 - NOT done: explicit kappa*, c (nearest obstruction for Phi_i: u = -pi/2, |A_1 - Phi_i| = 0.653; a certified computation as in P240 would do); the clause "every c > sqrt(V)/2" (roots of order 4); a_j = alpha_j, b_j = beta_j for all j; Conjectures 2, 3.
 - Pointers updated: note v4, draft v2 (html, pdf), open-questions, main-results, novelty-markers, v210 (items 6 and §8).
-- Not yet checked by the second instance. Points for the check: P244 (b); the change of path in P246; the reference to the proof of P243 in P247.
+- Checked by the second instance (`check_v211.py`; no gap).
 - (numbers of v212 used: Theorems 224, 225, Lemmas P248 to P250, Observation M85; Corollary 74 is still free)
 
 **v212 (11 Dec 2026): explicit constants at q = -1; a probe of a_j = alpha_j. Scripts `psi_star/v212/explicit.py` (3 checks, 1 s; python-flint), `probe_formal.py`.**
@@ -1651,7 +1651,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Observation M85 (verified, order 8, s = 1/3, 3/4, 1/6): `formal.coeffs(0, 0, y0, 8)` of v45 = coefficients of exp(sum B_2k h^{2k-1} Li_{2-2k}(s)/(2k)!), i.e. the v45 recipe applied to the Euler sum gives the expansion of the product. PLAN for a_j = alpha_j (not a proof): both recipes are iterated expansions of sum_m int du e^{-u^2/(2 tau)} (z e^{iu})^m/(Q;Q)_m; they agree if M85 holds to all orders (formal Fubini). Route to M85: G(w) := formal expansion of int w^m/(Q;Q)_m dm satisfies G(wQ) = (1-w)G(w) (shift m -> m-1), like 1/(w;Q)_inf; the quotient is then independent of w (compare powers of tau); the constant at w -> -infinity (Li_{-n}(w) -> 0, the integral becomes Gaussian). Step 3 not done.
 - Did not work: the remainder with cut J' on all of 0 <= sigma <= lambda (0.499 at sigma = lambda, too close to V/2); an mpmath scan with 60 x 400 points (too slow).
 - Pointers updated: v211 (Remark 3, summary, open), note v4, draft v2 (html, pdf), open-questions, main-results.
-- Not yet checked by the second instance (v210, v211, v212 belong together).
+- Checked by the second instance (`check_v212.py`; no gap).
 - (numbers of v213 used: Theorem 226, Lemmas P251 to P254, Corollaries 74 to 76)
 
 **v213 (11 Dec 2026): a_j = alpha_j, b_j = beta_j for ALL j. Script `psi_star/v213/recipes.py` (6 checks, 18 s; mpmath; imports v190/recipe.py, v45/formal.py).**
@@ -1661,7 +1661,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - P254 (duality, formal): a_j(1 - A, 1/2 - B; -1 - y) = (-1)^j a_j(A, B; y) (S(-t, -h; 1-A, 1/2-B, -1-y) = S(t, h; A, B, y) term by term; D -> -D; this is q -> 1/q, Landen's map w0 -> w0/(w0 - 1) in (R)). Corollary 76: alpha_j rational for even j, in Q sqrt5 for odd j; beta_j likewise with sqrt(-3) (conjugation is y -> -1 - y at both points).
 - Did not work / not used: recipe (S) directly at s = i (terms oscillate, sum O(1) for real t; no computation made); the q-difference plan of v212 section 4 (step (3) not needed); parity via true asymptotics at -s (line Im u = L is a descent line only for |w0| < 2/3, and s <-> -s is tau -> -tau, outside the disc).
 - Pointers updated: v190 (summary, P193, remark, open), v210, v211, v212 (M85 header), note v4, draft v2 (html, pdf), open-questions, main-results, novelty-markers.
-- Not yet checked by the second instance (v210 to v213 belong together). Points for the check: v213 section 7 item 1.
+- Checked by the second instance (`check_v213.py`; no gap).
 - (numbers of v214 used: Lemma P255, Observation M86; no theorem)
 
 **v214 (11 Dec 2026): large orders of alpha_j, beta_j; the rate Cl2 of beta_j is NOT proved. Script `psi_star/v214/large_orders.py` (4 checks, 10 s at order 60; python-flint, mpmath).**
@@ -1675,7 +1675,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - DICTIONARY (checked at saddles): hbar = -2 tau; their q~ = our Q, their q = e^{-2 pi^2/tau}; arg tau_FW = pi/2 - arg tau; u~ = 2 pi (z + (1+m)/2); OURS = (A,B) = (2,1), c = e^{-i pi (1+m)}, j = -1/2 (sign of the m-term as in their (10); (8) has a typo). q = 1: m odd, saddle (i log(phi)/(2 pi), -1); A = pi^2/12 - 2 pi^2 V, V = 1/60, -11/60 mod Z; all real => all Borel singularities on the real axis, Stokes directions arg tau = 0, pi only. q = -1: m in 1/2 + Z, saddle (-5/6, 1/2), other one at m = -1/2 (c = -i); -x^2 = 1 - x; V mod Z/2 (the pi^2 of P255 (b)); peacock rays accumulating at real tau, first at arg tau = pi/2. NOT covered as stated: j = -1/2 (both), half-integer m (q = -1).
 - PLAN (nothing done): (a) Thm 3.4 for j = -1/2, m half-integer (their proof seems not to use integrality except in relation (14)); (b) identify J_k of Proposition J (v43) with I_{m,l}; (c) algorithm in one direction per side (expect J_0 alone at q = 1, cf. v49 section 3); (d) bilinear formulas for Re tau_FW < 0 (I^-), i.e. Prop J continued to |q| > 1; (e) jumps => singularities (Paley-Wiener type). Known piece: for real tau > 0, Im J_0 = -(O_0/i) G(-1; q) ~ e^{-31 pi^2/(20 tau)}: jump at +8 pi^2/5 (v49 section 4). TEST DONE (`psi_star/v214/state_integral.py`, numpy double precision, trapezoid on up to 52 lines, |w| = 0.2): J_0, J_2 are analytic for -3 pi/2 < arg w < pi/2 (cut = positive imaginary w-axis; product formula for Phi_b inverted for Im x < 0). |J_0/T_0 - 1| = 2.4e-10..5.5e-10 for arg w from 1.0 to -2.3 (smallest term 4.7e-10); beyond arg w = -pi: (J_0 - T_0)/(c0 e^{(A0 + 2 pi^2/5)/w} S(-w)) = 1.00002i on the ray, 2.00000i at arg w = -4.3 (1e-6). J_2: (J_2 - T_2)/partner = -2.00002i at arg w = 1.0; J_2 = T_2 for -0.25 >= arg w >= -4.3. So J_0, J_2 behave as the Borel sums from directions -pi < theta < 0 and the Stokes constant is 2i = 2 pi i kappa, kappa = 1/pi (M86). Pitfall: J_2 needs shifted lines (u = b/2 + 1/b is large); default line of v12/common.py fails for arg w <= -0.5. Not done: the same at q = -1 with J_{+-1}.
 - Pointers updated: v213 (Corollary 76: v50 section 4, v48 section 5), v48 section 5, v50 section 4, open-questions, main-results.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v214.py`; no gap).
 - (numbers of v215 used: Theorem 227, Lemmas P256 to P259, Corollary 77)
 
 **v215 (11 Dec 2026): O at the fourth roots of unity, proved to every order in the sector. Script `psi_star/v215/fourth.py` (10 checks, 40 s; mpmath).**
@@ -1687,7 +1687,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - NOT done: coefficients OE(n) (Z_4(n) ~ e^{0.504 sqrt n} is below the error 0.994 of Theorem 225); needed: (i) main series cut below that size (for Conjecture 2: rate 0.36-0.49 in the remainder of v212, 0.28 proved), (ii) rest of the circle below e^{V/(16t)}: majorant of P186 gives pi^2/(108 t) = 0.091/t at orders 3, 6 (too big; V/16 = 0.063), fine from order 8 on (0.051); so orders 3 and 6 need the saddle treatment too. Same steps work at any root (base zeta^2 Q = N' products in base Q^{N'}).
 - Pitfall: product check at sigma = 3.8 needs t <= 0.002 on the unit circle (beyond-all-orders term).
 - Pointers updated: v48 (N = 4), note v4, draft v2 (html, pdf), open-questions, main-results, novelty-markers.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v215.py`; no gap).
 - (numbers of v216 used: Theorems 228, 229, Lemmas P260 to P264, Corollaries 78 to 80)
 
 **v216 (11 Dec 2026): O at the roots of the orders 3 and 6. Script `psi_star/v216/orders36.py` (16 checks, 28 s; mpmath).**

@@ -1,0 +1,23 @@
+Part A. Lemma P256
+OK   P256 (a): i^{m(m+1)/2} = z^{3m} (m even), z^{m+1} (m odd), m < 400
+OK   P256 (b), (d): the decomposition and the conjugations, three tau
+OK   P256 (c): G_c = (2 pi tau)^{-1/2} int e^{-u^2/(2 tau)}/(c e^{-tau/2+iu}; -Q) du, two (c, tau)
+Part B. Lemma P257
+OK   P257 (a): (w; -Q) = (w; Q^2)(-wQ; Q^2), (-w; Q) = (-w; Q^2)(-wQ; Q^2)
+OK   P257 (b), (c): log 1/(w; -Q) = Li2(w^2)/(8 tau) - log(1-w)/2 + Bernoulli terms; R_K = (term K)(1 + r), |r| <= 0.399 |tau| (K <= 3, four w, two on |w| = 1)
+Part C. Lemma P258
+OK   P258 (a), (b): saddle, value iV/8, Phi''; Re <= -(3/8)(u + pi/12)^2 (= on [-pi/4, 3pi/4]); Im = Cl2(2u + pi/2)/8; max (Re - s Im)/(1 + s^2) = 0.00208 <= V/32 = 0.0317
+Part D. the recipe (R4)
+OK   D: b^+_1, b^+_2, b^-_1, b^-_2 of my recipe (R4) are those of the table  b+_1 = (0.12200847 - 0.49543557j)
+OK   Cor 77: d+_0 = i (3(2+sqrt3))^{-1/4}, d-_0 = (3(2-sqrt3))^{-1/4} (to 1e-50)  (2.56756948509e-63 + 0.546679513721j), (1.05610372201 - 1.94469227433e-62j)
+OK   D: d^+-_j/d^+-_0 (j = 1, 2, 3) equal the closed forms of v48 sec. 3 (upper sign for +iV/8): max difference 5.31e-60
+Part E, F. Lemma P259, Theorem 227, Corollary 77
+OK   P259 (a): G_c e^(-iV/(8 tau))/c_+- = sum_(j<J) b_j tau^j + b_J tau^J (1 + r), |r| <= 32.3 |tau| (c = +-z, five sigma, t = 0.02, 0.01, J <= 4)
+OK   P259 (b): max t log|G_c| at sigma < 0 = -0.0238 <= V/32 = 0.0317 (not sharp)
+OK   Cor 77: |O(i e^-t) - two sums| / ((|d+_J| + |d-_J|) t^J) in [0.3, 0.82] (J <= 5, t = 0.04, 0.02, 0.01); O(i e^-0.01) = (0.9882079 + 0.4192325j)
+    t = 0.02, sigma = 1: |O - main| = 0.0424, |main| = 13.3, e^(V/(32t)) = 4.88
+    t = 0.01, sigma = 1: |O - main| = 0.00641, |main| = 314.0, e^(V/(32t)) = 23.8
+OK   Thm 227 (a) at sigma = 1: O(i e^{-tau}) = e^{iV/(8 tau)} (4 terms) + O(|tau|^4 e^{...}) + O(e^{V/(32t)})
+
+13/13 checks passed; 100 s
+ALL OK
