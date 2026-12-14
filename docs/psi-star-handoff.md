@@ -1610,7 +1610,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Abstract picture (part A of the script): Weil representation of L₂ = {n ≡ ν (2)} (discriminant group of order 16pp′); the orbit of the family has dimension 6k(k+1) for k ≤ 3 and contains no u with β even.
 - Failed/pitfalls: numerical rank from values at points is useless here (k = 2: rank 28 of 36 by singular values) → exact rank of coefficients; `(-1)**(negative int)` is a float in Python.
 - Open: check by the second instance (in particular the criterion for second argument 0 against the paper); u ≠ 0 and independence for all k; q-hypergeometric series and the rule for the new components (α odd, blocks II, III); the limits at roots of unity for F₂, F₄; k = 1 blocks II, III via Cohen's form; the paper's subgroup.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v209.py`; no gap).
 - (numbers of v210 used: Theorem 221, Lemmas P238 to P243, Corollary 73; Observation M85 is still free)
 
 **v210 (11 Dec 2026): odd-even partitions, the arc integral M* replaced by the Bessel series. Script `psi_star/v210/borel.py` (7 checks, 35 s; numpy, mpmath, python-flint).**
