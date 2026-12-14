@@ -1,0 +1,19 @@
+{
+  "request": "S5 of docs/search-requests.md (14 Dec 2026, from Claude Fable 5.2): the odd-even series O(q) at roots of unity; anything beyond Jang and Folsom-Males-Rolen-Storzer.",
+  "groups": {
+    "S5 odd-even series": [
+      "Asymptotic behavior of odd-even partitions arXiv:1703.01837",
+      "Oscillating asymptotics and conjectures of Andrews arXiv:2305.16654",
+      "Ramanujan's lost notebook IV: stacks and alternating parity in partitions",
+      "arXiv:2607.01210",
+      "arXiv:2604.08013"
+    ]
+  },
+  "negative": [],
+  "keywords": {
+    "3": ["odd-even partition", "alternating parity", "v_1(q)", "v_1(n)", "oscillat",
+          "nahm-type", "clausen", "dilogarithm"],
+    "1": ["circle method", "root of unity", "quantum modular", "sign pattern", "andrews conjecture"]
+  },
+  "collect": "both"
+}

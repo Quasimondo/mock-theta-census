@@ -197,6 +197,21 @@ class S2:
             + "; failed attempts by cause: "
             + (", ".join(f"{k}: {v}" for k, v in sorted(self.status.items(), key=str)) or "none"))
 
+    def anchor(self, t):
+        """An anchor: by its arXiv id if the text carries one ("arXiv:2410.20973", alone or after
+        the title), else by title."""
+        m = re.search(r"arXiv:\s*(\d{4}\.\d{4,5})", t, re.I)
+        if m:
+            d = self.call("GET", f"/graph/v1/paper/ARXIV:{m.group(1)}",
+                          params={"fields": "title,year,externalIds"})
+            if d and d.get("paperId"):
+                log(f"anchor by arXiv id: [{t[:60]}] -> [{(d.get('title') or '')[:60]}] ({d.get('year')})")
+                return d
+            log(f"arXiv id not found: [{t[:60]}]" + ("; trying the title" if t.strip()[:6].lower() != "arxiv:" else ""))
+            title = re.sub(r"[\s(\[;,]*arXiv:\s*\d{4}\.\d{4,5}[)\]]*", "", t, flags=re.I).strip()
+            return self.match(title) if title else None
+        return self.match(t)
+
     def match(self, title):
         """The paper with this title. The match endpoint returns the closest title, which may be
         another paper: accept it only if the titles agree (similarity ≥ 0.9 after normalising),
@@ -258,12 +273,12 @@ class S2:
         """A paper by Semantic Scholar id, `arXiv:...` id, or title."""
         if re.fullmatch(r"[0-9a-f]{40}", ident) or ident.lower().startswith("arxiv:"):
             pid = "ARXIV:" + ident[6:] if ident.lower().startswith("arxiv:") else ident
-            return self.call("GET", f"/graph/v1/paper/{pid}", params={"fields": FIELDS + ",openAccessPdf"})
+            return self.call("GET", f"/graph/v1/paper/{pid}", params={"fields": FIELDS + ",openAccessPdf,journal,publicationDate"})
         m = self.match(ident)
         if not m:
             return None
         return self.call("GET", f"/graph/v1/paper/{m['paperId']}",
-                         params={"fields": FIELDS + ",openAccessPdf"})
+                         params={"fields": FIELDS + ",openAccessPdf,journal,publicationDate"})
 
     def references(self, pid, limit=1000):
         path_kind = "references"
@@ -397,7 +412,7 @@ def main():
     if a.search or a.lookup or a.cites or a.refs:
         return requests_mode(a)
     global GROUPS, NEGATIVE, KEYWORDS
-    a.collect, a.since = "both", None
+    a.collect, a.since, a.since_recs = "both", None, None
     if a.spec:
         sp = json.load(open(a.spec, encoding="utf-8"))
         GROUPS = sp["groups"]
@@ -405,6 +420,7 @@ def main():
         if "keywords" in sp:
             KEYWORDS = {int(w): words for w, words in sp["keywords"].items()}
         a.collect, a.since = sp.get("collect", "both"), sp.get("since")
+        a.since_recs = sp.get("since_recs")
         print(f"spec {a.spec}: {sum(len(t) for t in GROUPS.values())} anchors, collect {a.collect}"
               + (f", since {a.since}" if a.since else ""))
     if a.rerank:
@@ -421,7 +437,7 @@ def main():
     anchors, unresolved = {}, []
     for g, titles in GROUPS.items():
         for t in titles:
-            m = s2.match(t)
+            m = s2.anchor(t)
             if m:
                 anchors[m["paperId"]] = (g, m["title"], m.get("year"))
                 print(f"  [{g[:12]}] {m['title']} ({m.get('year')})")
@@ -429,7 +445,7 @@ def main():
                 unresolved.append(t)
     neg = []
     for t in NEGATIVE:
-        m = s2.match(t)
+        m = s2.anchor(t)
         if m:
             neg.append(m["paperId"])
         else:
@@ -468,10 +484,16 @@ def write(a, anchors, neg, unresolved, cand):
     idx = seen_index(a.out, a.no_seen)
     rows, known, early = [], [], 0
     since = getattr(a, "since", None)
+    since_recs = getattr(a, "since_recs", None)
+    early_recs = 0
     for pid, c in cand.items():
         p = c["p"]
         if since and (p.get("year") or 0) < since:
             early += 1
+            continue
+        if since_recs and all(v.startswith("rec:") for v in c["via"]) \
+                and (p.get("year") or 0) < since_recs:
+            early_recs += 1
             continue
         raw = ((p.get("title") or "") + " " + (p.get("abstract") or "")).lower()
         text = norm(raw)
@@ -511,6 +533,9 @@ def write(a, anchors, neg, unresolved, cand):
         if idx:
             f.write(f"Earlier lists compared: {', '.join(idx)}; {n_seen} of the new candidates are "
                     f"already in one of them (marked).\n\n")
+        if since_recs:
+            f.write(f"Recommendations only from {since_recs} on: {early_recs} earlier ones (or without a "
+                    f"year) left out; forward citations of all years.\n\n")
         if since:
             f.write(f"Only papers from {since} on: {early} earlier candidates (or without a year) "
                     f"are left out.\n\n")
@@ -555,6 +580,12 @@ def requests_mode(a):
         ab = (p.get("abstract") or "").replace("\n", " ")
         oa = (p.get("openAccessPdf") or {}).get("url")
         oa = f"; open-access PDF: {oa}" if oa else ("; no open-access PDF known" if "openAccessPdf" in p else "")
+        j = p.get("journal") or {}
+        if "journal" in p:
+            jr = ", ".join(str(x) for x in (j.get("name"), j.get("volume"), j.get("pages")) if x)
+            oa += f"; journal: {jr}" if jr else "; no journal reference known"
+            doi = (p.get("externalIds") or {}).get("DOI")
+            oa += f" (DOI {doi})" if doi else ""
         return (f"- **{p.get('title')}** — {au} ({p.get('year')}), {link}; cited by "
                 f"{p.get('citationCount')}{mark}{oa}\n"
                 + (f"  - {ab[:400]}{'…' if len(ab) > 400 else ''}\n" if ab else ""))

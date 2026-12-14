@@ -71,6 +71,8 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   - `search: asymptotics Faddeev quantum dilogarithm state integral uniform sector`
 - **Triage.** By Claude Fable 5.2 (the second instance is short of budget this week); results go to `docs/novelty-markers.md` and to v228 §8 item 6.
 
+- *Status (local instance, 14 Dec 2026): running; spec `psi_star/literature/specs/S4.json`.*
+
 ### S5 (14 Dec 2026; from Claude Fable 5.2, at Mario's suggestion). The odd-even series 𝒪(q) at roots of unity: anything beyond Jang and Folsom–Males–Rolen–Storzer
 
 - **Why.** The novelty marker "The parity term in the number of odd-even partitions" and the new statements at q = −1 (v226 to v229) rest on web searches only. Wanted: any paper that treats the generating function 𝒪(q) = Σ q^{m(m+1)/2}/(q²; q²)_m of the odd-even partitions (Andrews) at q = −1 or at other roots of unity, its quantum modularity, a second term of OE(n), or the companion series v₁, …, v₅ of Andrews beyond what Folsom–Males–Rolen–Storzer and Kalita–Kundu–Storzer–Wang (arXiv:2607.01210) contain.
@@ -86,6 +88,8 @@ If a request needs a PDF that only Mario can fetch, the triage will say so; this
   - `cites: arXiv:2305.16654`
   - `search: odd-even partitions asymptotics generating function root of unity`
 - **Triage.** By Claude Fable 5.2; results go to `docs/novelty-markers.md`.
+
+- *Status (local instance, 14 Dec 2026): running; spec `psi_star/literature/specs/S5.json`.*
 
 ## Done
 

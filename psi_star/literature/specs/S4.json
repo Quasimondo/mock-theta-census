@@ -1,0 +1,28 @@
+{
+  "request": "S4 of docs/search-requests.md (14 Dec 2026, from Claude Fable 5.2): Borel sums of state integrals and Nahm sums beyond the integer case; what follows Fantini-Wheeler. Ten anchors in two groups (recommendations stop at 100 per group).",
+  "groups": {
+    "S4 state integrals, resurgence": [
+      "Summability for State Integrals of hyperbolic knots arXiv:2410.20973",
+      "The resurgent structure of quantum knot invariants",
+      "Peacock patterns and resurgence in complex Chern-Simons theory",
+      "From state integrals to q-series",
+      "Modular resurgent structures arXiv:2404.11550"
+    ],
+    "S4 quantum modularity, Nahm sums": [
+      "Knots, perturbative series and quantum modularity",
+      "Modular q-holonomic modules arXiv:2203.17029",
+      "Algebraic aspects of holomorphic quantum modular forms",
+      "Asymptotics of Nahm sums at roots of unity",
+      "Quantum modularity for a closed hyperbolic 3-manifold"
+    ]
+  },
+  "negative": [],
+  "keywords": {
+    "3": ["borel summab", "borel-laplace", "state integral", "nahm sum", "half-integer",
+          "holomorphic quantum modular", "stokes constant", "cut plane", "faddeev"],
+    "1": ["resurgen", "quantum modular", "q-hypergeometric", "dilogarithm", "thimble",
+          "steepest descent", "uniform asymptotic", "gevrey"]
+  },
+  "collect": "both",
+  "since_recs": 2020
+}
