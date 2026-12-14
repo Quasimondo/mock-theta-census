@@ -236,6 +236,7 @@ cd ../v223 && python3 side.py                                 # Lemma P283 (the 
 cd ../v224 && python3 mirror.py                               # the other side of the odd-even series: G(-1; q) at q = 1 and its coefficients (a few seconds; mpmath)
 cd ../v225 && python3 arc.py                                  # the arc at q = -1 at the level of the sixth roots: the certified contour, the exponents, p(n) (45 s)
 cd ../v226 && python3 stokes.py && python3 borel.py && python3 integrals.py   # the dual factor at q = -1: Observations M93, M94 (7 min)
+cd ../v227 && python3 recessive.py                            # the recessive combination K_- at q = -1: the line of descent (ball arithmetic), the integral, the leading term (10 s)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

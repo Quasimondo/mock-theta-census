@@ -1,0 +1,37 @@
+A. Lemma P290 (b): h'' >= 0.3 e^{-|lam|} for pi/12 <= phi <= pi/2, |lam| <= 20
+ok   A1 F > 0 on [pi/12, pi/2] x [-20, 20]   boxes evaluated 3170, certified 2865, smallest side 1.02e-02, smallest certified lower bound of F 0.0005   [0 s]
+   (float) the smallest value of h'' e^{|lam|} on the grid: 0.4330 at phi = 90 deg, lam = 0   (sqrt(3)/4 = 0.4330)
+ok   A2 the tail: 20 sin(pi/12) >= 0.7, eta = e^{-Y}/(2 sin(pi/12)(1 - e^{-Y})^2) at Y = 20 sin(pi/12), 0.3(1 - e^{-20}) - eta >= 0.288   Y = 5.1764, eta = 0.01104, 0.3(1 - e^{-20}) - eta = 0.28896
+ok   A3 x - 1 + e^{-x} >= x^2/3 on (0, 1] and >= x/3 on [1, 60] (grid; the proof is in the text)   smallest quotients 1.1036, 1.1036
+B. numerical checks
+ok   B1 the saddle: Psi(7 pi/6) - pi^2 = -iV/2, Psi'' = -(sqrt(3)/2) e^{-i pi/6}, -i A F_2^{-1/2} = (2/sqrt 3)^{1/2}   0.0e+00, 2.2e-16
+ok   B2 h from the continued Psi against h'' integrated twice; the two forms of h''; h >= 0.1 min(lam^2, |lam|) for |lam| <= 40 (9 directions)   largest relative difference 4.4e-08; forms of h'' differ by 9.3e-15; smallest h/min(lam^2, |lam|) = 0.1895
+   the integral over L' against the series (K_- e^{iV/(2 tau)}), and the factor B_phi on the line
+   |tau|   phi     |p|        K_- e^{iV/(2 tau)} (series)        integral/series - 1    max|B - 1|/|tau|   ends/max   factors of (z; Q)
+   0.25    15.0   2.75e-17   +1.0603436041 +0.0296150701i   9.8e-16                0.527              3e-95     91
+   0.15    30.0   1.79e-25   +1.0626961713 +0.0163422272i   4.3e-15                0.257              1e-143     181
+   0.20    60.0   1.92e-11   +1.0519032799 +0.0111195280i   1.6e-15                0.167              9e-69     261
+   0.35    70.0   6.48e-05   +1.0359450924 +0.0113340235i   1.3e-15                0.172              5e-30     223
+   0.10    85.0   1.84e-04   +1.0612108720 +0.0010762838i   4.9e-15                0.187              7e-49     3095
+   0.20    87.3   9.78e-02   +1.0496398576 +0.0010222062i   6.2e-15                0.190              1e-20     2866
+ok   B3 the integral over L' equals K_- (6 points); B_phi - 1 = O(|tau|) on the line   largest difference 6.2e-15, largest |B - 1|/|tau| = 0.527   [4 s]
+   beta_1 = +0.000000 -0.136319i   (conj beta_1 is the next coefficient of S_-)
+   Theorem 237 (c): r = K_- / ((2/sqrt 3)^{1/2} e^{-iV/(2 tau)})
+   |tau|    phi (deg)   |p|        |K_-/K_+|   |r - 1|/|tau|   |r - 1 - conj(beta_1) tau|/|tau|^2   |G(-i; q) + (o_1/e_1) G(i; q)| e^{V sin phi/(2|tau|)} |e_1|
+   0.400    60.0000    4.39e-06   1.03e-01    0.1052          0.0837                               1.033482
+   0.200    60.0000    1.92e-11   1.18e-02    0.1175          0.1034                               1.051962
+   0.100    60.0000    3.70e-22   1.49e-04    0.1258          0.1181                               1.062622
+   0.050    60.0000    1.37e-43   2.29e-08    0.1307          0.1275                               1.068417
+   0.300    85.9866    1.00e-01   3.13e-02    0.1093          0.0901                               1.039389
+   0.200    87.3256    1.00e-01   5.93e-03    0.1161          0.1012                               1.049640
+   0.100    88.6632    1.00e-01   3.81e-05    0.1247          0.1163                               1.061174
+   0.050    89.3316    1.00e-01   1.51e-09    0.1300          0.1262                               1.067585
+   0.300    89.0000    5.63e-01   3.10e-02    0.1093          0.0901                               1.039339
+   0.300    89.5000    7.50e-01   3.09e-02    0.1093          0.0901                               1.039336
+   0.500    15.0000    5.24e-09   5.79e-01    0.1087          0.0892                               1.045212
+   0.500    89.0000    7.09e-01   1.15e-01    0.0991          0.0745                               1.021349
+ok   B4 K_- = (2/sqrt 3)^{1/2} e^{-iV/(2 tau)} (1 + conj(beta_1) tau + O(|tau|^2)) at 12 points (fixed direction, horocycle |p| = 0.1, near the axis)   [5 s]
+   tau = 0.2 e^{60.0 deg i}: |G(i)G(-iq) + G(-i)G(iq) - 2| = 1e-122, |K_+ K''_- - K_- K''_+ + 2| = 1e-122, K_+ K''_- = -1.0706-0.5360i, K_- K''_+ = +0.9294-0.5360i
+   tau = 0.2 e^{87.3 deg i}: |G(i)G(-iq) + G(-i)G(iq) - 2| = 1e-155, |K_+ K''_- - K_- K''_+ + 2| = 1e-155, K_+ K''_- = -1.0851-0.5771i, K_- K''_+ = +0.9149-0.5771i
+ok   B5 K_+ K''_- - K_- K''_+ = -2 with K''_+ = e_2 G(iq; q) - o_2 G(-iq; q), K''_- = o_1 G(iq; q) - e_1 G(-iq; q); both products are of the order 1   [5 s]
+all checks passed: True
