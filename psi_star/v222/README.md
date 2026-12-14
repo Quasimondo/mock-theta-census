@@ -11,3 +11,4 @@ Parts:
 - C (numerical): |beta_j| 0.48^j / j! for j <= 60; the boundary values for other rectangles; the term of the cut of Theorem 231 of v218 with the new radius.
 
 `run_log.txt` is the complete output (6 checks, "all checks passed: True").
+- `check_v222.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v222.txt`.

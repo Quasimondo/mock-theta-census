@@ -14,3 +14,4 @@ Parts:
 - F (numerical, not certified): the gain the cut at q = -1 would need at this radius; the smallest |f| on the sides of enlarged rectangles; the condition at each point.
 
 `run_log.txt` is the complete output (11 checks, "all checks passed: True").
+- `check_v221.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v221.txt`.

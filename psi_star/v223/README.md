@@ -11,3 +11,4 @@ Parts:
 - C: Observation M89, the arithmetic of the cut at q = -1 on the circle of the radius sqrt(V)/(6 sqrt n) with R = 0.48: one J does not suffice, two cuts do.
 
 `run_log.txt` is the complete output (4 checks, "all checks passed: True").
+- `check_v223.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v223.txt`.

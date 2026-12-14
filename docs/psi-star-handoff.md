@@ -1769,7 +1769,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - PROVENANCE: S_6, the radius t_6, an inequality like P278 (c) and the rectangle -1.45 were proposed by ChatGPT (relayed by Mario, 12 Dec 2026); derived again, tested and corrected here. ChatGPT's table had "existing bound 0.0101 for k >= 7" (wrong: the existing bound was the crude one) and "the five inequalities are unchanged" (wrong).
 - OPEN: (ii) of Corollary 88 = the arc at q = -1 at the level of the sixth roots (needs: radius > 0.3953 [done v222], P270 for about 0.37 <= sigma <= 18, [sector lemmas: nothing needed, P267 of v217 holds for every fixed Lambda], a new contour, P266 of v217 sharper than 0.0282 (grid max there 0.0263)); the tenth roots in p(n); checks of v216, v218.
 - Pointers updated: v218, v219, v220, open-questions, main-results, novelty-markers, the note v4, the draft v2.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v221.py`; no gap).
 - (numbers of v222 used: Theorem 235, Lemmas P281, P282)
 
 **v222 (12 Dec 2026): the radius 0.48 of the Borel transform at q = -1. Script `psi_star/v222/radius.py` (6 checks, 10 s).**
@@ -1780,7 +1780,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - FAILED (with the test): product domain with left side beyond -1.44 (v221: at -1.45 boundary 0.4111 but pi x distance = 0.3795); a lower bound for pi |uhat| alone (0.097 on G').
 - OPEN for (ii) of Corollary 88 of v221 (arc at q = -1 at the level of the sixth roots, radius t_6): Laplace form in the direction of tau with gain > V(sigma/(2m) - m/36) (max 0.3953) on about 0.37 <= sigma <= 20 with a NEW contour (contour points of v218 have |f| <= 0.3752) -- G' and P281 (c) are ready for it; [sector lemmas: nothing needed, P267 of v217 holds for every fixed Lambda]; P266 of v217 with a constant below V/36 = 0.0282 [done v223: 0.0265] (grid max there 0.0263; in case j = 0 use the exact formula -pi^2/24 - (3/8)y^2 - (3 pi/4) y + (s/2) Cl_2(y)).
 - Pointers updated: v214, v218, v221, open-questions, main-results.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v222.py`; no gap).
 - (numbers of v223 used: Lemma P283, Observation M89, Corollary 89)
 
 **v223 (12 Dec 2026): the small side with 0.0265; the arithmetic of the cut at the radius t_6. Script `psi_star/v223/side.py` (4 checks, 10 s).**
@@ -1791,7 +1791,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - FAILED (with the test): one J (above); P266's constant 0.035 at this level (V/36 + 0.035 = 0.0632 > 0.0564); P266's three analytic bounds (reach 0.0294 > V/36).
 - OPEN: the ONE remaining piece of (ii) of Corollary 88 of v221: the Laplace form of g_i in the direction of tau with gain > V(sigma/(2m) - m/36) on about 0.37 <= sigma <= 18, new contour in G' of v222; then the circle method with two cuts. Recommended first: Opus check of v216, v218.
 - Pointers updated: v217, v221, v222, open-questions, main-results.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v223.py`; no gap).
 - (numbers of v224 used: Lemma P284, Observation M90)
 
 **v224 (12 Dec 2026): the other side of the odd-even series (numerical experiment, asked by Mario after a question about the Poincare sphere). Script `psi_star/v224/mirror.py` (7 checks, 4 s).**

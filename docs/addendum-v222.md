@@ -2,7 +2,7 @@
 
 Session of 12 Dec 2026 (Claude Fable 5.2 with Mario Klingemann). After `addendum-v221.md`. Task: the certified radius, the first of the things that the arc at q = −1 needs at the level of the sixth roots (Observation M88 of v221).
 
-Not yet checked by the second instance.
+**Independent check** (Claude Opus, 14 Dec 2026, `psi_star/v222/check_v222.py`, own code (python-flint ball arithmetic, mpmath); nothing from the script of v222; the β_j from my check of v214; 8 seconds). The proofs of **Lemmas P281, P282** and **Theorem 235** were read; no gap. The new point, that in the integral defining 𝔟_i only the pairs with |s| ≤ |ξ| − |f(u)| occur, so that the condition π|û| + |f(u)| ≥ 0.5 replaces the product domain of v212, is correct as written; the compact set K and the margin 0.5 − ρ′ are enough. Tested: **Lemma P281** in ball arithmetic: the minima of |f| on the four sides of G′ (0.6621, 0.6496, 0.6984 and 0.4833 on the left side; certified bound 0.4827 ≥ 0.482, 48 900 points), the winding number [2.0000000 ± 3·10⁻¹²], the bounds 0.0169 ≤ |1 − e^{iû}| ≤ 4.79 and |f′| ≤ 4.656 < 4.66, and (c): min π|û| + |f| = 0.6801 near the branch point (at u = −1.540 − 0.006i), certified 0.667; f″(x₀); **Theorem 235** (a): |β_j|·0.48^j/j! at j = 0, 10, 20, 40, 60 and |β_j/β_{j−1}|/j at 20, 40, 60 as in the table; the term of the cut in Theorem 231 at σ = 8: 0.1221 with R = 0.385 and 0.0943 with R = 0.48, and the constants 3.3, 1.8.
 
 Labels: **proved** (a complete argument is written here), **proved (computer-assisted)** (the argument uses inequalities certified by the script: ball arithmetic at grid points and proved Lipschitz bounds), **proved, given …**, **verified** (numerical), **heuristic**.
 

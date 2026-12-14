@@ -1,0 +1,9 @@
+OK   P281 (a): min |f| on the sides (bottom, right, top, left) = 0.6621, 0.6496, 0.6984, 0.4833; certified bound 0.4827 >= 0.482; winding number [2.0000000 +/- 3e-12] (rad 3e-19); 48900 points
+OK   P281 (a): 0.0169 <= |1 - e^(i u-hat)| <= 4.80 (0.0169, 4.793); |log| <= 5.150 < 5.15; |f'| <= 4.656 < 4.66 (sampled max 1.946); 6 used as the Lipschitz constant
+OK   P281 (c): min pi|u-hat| + |f| near the branch point = 0.6801 at u = -1.540-0.006i; minus (pi + 6) 0.002/sqrt2 = 0.6671 >= 0.5; pi*0.16 = 0.5027; Re u-hat >= 0.0308; |u-hat| < 2.72 < pi
+OK   P281 (b): f''(x0) = (sqrt3/2) e^{i pi/6}, so s'(x0) = (sqrt3/2)^{1/2} e^{i pi/12}
+OK   Thm 235 (a), sec. 4: |beta_j| 0.48^j/j! at j = 0, 10, 20, 40, 60: 1.0, 8.8e-6, 2.5e-9, 3.9e-16, 8.1e-23; |beta_j/beta_(j-1)|/j at 20, 40, 60: 0.9364, 0.9607, 0.9689
+OK   Thm 235: the term of the cut in Theorem 231 at sigma = 8: 0.1221 with R = 0.385, 0.0943 with R = 0.48; 1/(1 - 0.334/0.48) = 3.29, 1/(1 - 0.2/0.48) = 1.71
+
+6/6 checks passed; 8 s
+ALL OK
