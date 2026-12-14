@@ -52,6 +52,8 @@ Notation. As in v189 and v190: 𝒪(q) = Σ_m q^{m(m+1)/2}/(q²; q²)_m = Σ_n O
 
 2. **This removes the obstacle of v190, Remark 3.** There the factor exp(Σ_k B_{2k}(2τ)^{2k−1}Li_{2−2k}(z)/(2k)!) was expanded in τ at each point of a circle in the plane of 𝗌, and the expansion has the rate π·Im u, which is small near u = 0. Here the factor is not expanded: it is a Laplace integral in the same variable 1/τ as the Gaussian weight, and the two integrals are combined into one (Lemma P242). The singular points of ρ̂ in s, at ±πn(2πk − u), are those rates; what enters now is only that they stay outside a disc (Lemma P240 (c)).
 
+3. **Literature (found 14 Dec 2026, `psi_star/literature/triage-2026-12-14.md`).** For Faddeev's quantum dilogarithm this is known: Garoufalidis and Kashaev, *Resurgence of Faddeev's quantum dilogarithm*, arXiv:2008.12465 (2020), give the Borel transform of the corresponding series in closed form (their Theorem 1.1, of the same shape as ρ̂), bounds for it and for the remainders (Theorem 1.2), the Laplace transform along the positive axis and along any ray off the lines of poles as Faddeev's function (Theorem 1.3), and the change across those lines. The lemmas here are the analogue for the one-sided product 1/(z; Q)_∞; they were found without the paper and have not been compared with it line by line (statements seen through a page reader only).
+
 ---
 
 ## 2. Lemma P239: the exponential
