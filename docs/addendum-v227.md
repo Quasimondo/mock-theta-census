@@ -177,7 +177,7 @@ and in each case the difference is K₋ times the series in p of (a), with K₋ 
 
 (d) Let π²/V < Λ₂ < Λ. There are t₀, C such that for 0 < t ≤ t₀ and Λ₂ ≤ σ ≤ Λ: G(−i; e^{−τ}) = −i·p·(2/√3)^{1/2}·e^{iV/(2τ)}·(1 + ε), |ε| ≤ C|τ|.
 
-*Proof.* (a) The first line is the definition of K₋ solved for G(−i; q), and 𝒪(−q) = ½(1 + i)g_i + ½(1 − i)g_{−i} = ½(1 + i)g_i·(1 + i·o₁/e₁) + ½(1 − i)K₋/e₁. K₊ = e₂g_i + o₂(K₋ − o₁g_i)/e₁ = g_i·(e₁e₂ − o₁o₂)/e₁ + (o₂/e₁)K₋. The matrix [[e₂, o₂], [o₁, e₁]] has the determinant 1 and the inverse [[e₁, −o₂], [−o₁, e₂]]; the formula for 𝒪(−q) follows as in v226 §3 (b). The bounds: |e₁ − 1| ≤ Σ_{n≥2 even} r^{n(n+1)/2}/(r²; r²)_n = 0.1792 at r = ½, and the sums for o₁, o₂ are 0.6893, 0.3807.
+*Proof.* (a) The first line is the definition of K₋ solved for G(−i; q), and 𝒪(−q) = ½(1 + i)g_i + ½(1 − i)g_{−i} = ½(1 + i)g_i·(1 + i·o₁/e₁) + ½(1 − i)K₋/e₁. K₊ = e₂g_i + o₂(K₋ − o₁g_i)/e₁ = g_i·(e₁e₂ − o₁o₂)/e₁ + (o₂/e₁)K₋. The matrix [[e₂, o₂], [o₁, e₁]] has the determinant 1 and the inverse [[e₁, −o₂], [−o₁, e₂]]; the formula for 𝒪(−q) follows as in v226 §3 (b). The bounds: |e₁ − 1| ≤ Σ_{n≥2 even} r^{n(n+1)/2}/(r²; r²)_n = 0.1792 at r = ½, and the sums for o₁, o₂ are 0.6893, 0.3362 (0.3807 is the sum over all n ≥ 1 for G(ip; p), a bound for both |o₂| and |e₂ − 1|).
 
 (b) (a) with Theorem 237 (b), (c); |o₂(p)| ≤ C|p|².
 
