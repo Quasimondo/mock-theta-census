@@ -127,7 +127,7 @@ So at q = ±i the expansion of v₁(−q) in powers of τ is that of θ₄·𝒪
 | quantity | value | where |
 |---|---|---|
 | Lemma P274: largest deviation / log(2/t) | 0.235 (a), 0.173 (b) | part A |
-| largest cell bound for E⁺, \|σ\| ≤ 30 | 0.0191 (largest value 0.0133 at σ = 15.84, Y = 0.265) | part B |
+| largest cell bound for E⁺, \|σ\| ≤ 30 | 0.0191 (at the cell σ = 15.84, Y = 0.265, where the value is 0.0133; the largest value of E⁺ is 0.01358, at σ = 18.24, Y = 0.228, as the second instance found) | part B |
 | largest cell bound for E⁻, 10 ≤ \|σ\| ≤ 30 | 0.0534 (largest value 0.0504 at σ = 10, Y = 0.108) | part B |
 | max E⁻(Y; 0) | 0.493480220054 = π²/20 at Y = 2 log φ | part B |
 | t·log\|P\| at t = 0.002, ζ = −1, σ = 10, 12, 15, 20, 30 | 0.0534, 0.0449, 0.0364, 0.0277, 0.0189 (Vσ/(2(1 + σ²)) = 0.0502, 0.0420, 0.0337, 0.0253, 0.0169) | part C |
