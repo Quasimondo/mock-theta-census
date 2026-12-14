@@ -9,3 +9,4 @@ Addendum: `docs/addendum-v220.md` (Lemmas P274 to P276, Theorem 233, Corollaries
   - Part D: the thresholds of Lemma P276 and the exponents of Theorem 233.
 
 Run: `python3 pbound.py > run_log.txt`. The log ends with "all checks passed: True". The numbers for p(n) and V_1(n) themselves are in `../v219/run_log.txt` (part D).
+- `check_v220.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v220.txt`.

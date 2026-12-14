@@ -1,0 +1,23 @@
+Part A. Lemma P272 (a)
+OK   P272 (a): log 1/(w; -Q) = Li2(w^2)/(8 tau) - log(1-w)/2 + int e^{-s/tau} rho4; the bound 5|w|/(6(1-|w|))  diffs 2.3e-14, 1.8e-13
+Part B. the coefficients d^+-_j
+OK   B: d+_1, d-_1 and |d_j/d_(j-1)|/j at j = 4, 8, 12 as in the table: 2.968 (3.011); 3.453 (3.463); 3.615 (3.619)
+OK   P273 (c): |d^+-_j| 0.096^j/j! <= 0.547 (j <= 13)
+Part C. Lemma P273
+OK   P273 (c): at |tau| = 0.03, sigma = 0, 1, 2, 3.8, the remainder after 4 and 8 terms is 0.723 to 2.25 times the next term (text: 0.72 to 2.3)
+OK   P273: x^+-_(4) = x^+-/2 = -0.5854154, 0.08649617; constants sigma1/4, rho_G/4 = 0.096375, kappa0/4 = 0.03927, 1/(1 - 0.05/0.096) = 2.087; (pi/2) * 0.0754 = 0.1184 > 0.1
+Part D, F. Corollaries 83, 84, Theorem 232
+OK   Cor 83 (a): (-1)^n M(n) = F4(n) for n < 200 (with gamma+ = a-/2, gamma- = a+/2)
+OK   Ramanujan's identity as used: (-1)^n V1(n) - c(n) is even for n <= 6500 (p(n) defined by it)
+    n = 1600, J = 20, J4 = 5: (c - C_J - C4)e^(-sqrt(Vn)/3) = 0.01163, (-2p - C_J) ... = 0.01176, ((-1)^n V1 - C4) ... = -0.000124
+    n = 3600, J = 30, J4 = 7: (c - C_J - C4)e^(-sqrt(Vn)/3) = -0.004422, (-2p - C_J) ... = -0.004303, ((-1)^n V1 - C4) ... = -0.000119
+    n = 6400, J = 40, J4 = 10: (c - C_J - C4)e^(-sqrt(Vn)/3) = 0.005975, (-2p - C_J) ... = 0.005983, ((-1)^n V1 - C4) ... = -8.28e-6
+    n = 6401, J = 40, J4 = 10: (c - C_J - C4)e^(-sqrt(Vn)/3) = 0.0006215, (-2p - C_J) ... = 0.0006211, ((-1)^n V1 - C4) ... = 3.22e-7
+OK   Thm 232, Cor 84: the table of section 5 at n = 1600, 3600, 6400, 6401; |c - C_J - C4_J4| < e^(0.4999 sqrt n)
+OK   Sec. 5: n = 6400, |c - C_40 - C4_J4| e^(-w), J4 = 1, 2, 4, 6, 8, 10, 12: 2.8e-5, 1.5e-7, 9.9e-9, 8.8e-9, 8.8e-9, 8.8e-9, 8.8e-9
+OK   Sec. 5: ((-1)^n V1 - F4) n e^(-w) at n = 6400..6403: -0.177, 0.0289, 0.1776, -0.0286
+Part E. the exponents of Theorem 232
+OK   Thm 232: the exponents at +-i (0.11023, 0.11485 at lambda, 0.0791, 0.09864, 0.09414), 0.483, x* = 0.125892, 129 sqrt(V)/260 = 0.499847, n - J4/(4t) > 0  0 false
+
+11/11 checks passed; 281 s
+ALL OK

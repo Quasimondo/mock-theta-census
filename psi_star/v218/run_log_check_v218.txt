@@ -1,0 +1,40 @@
+Part A. Lemma P268
+OK   P268 (a): the rotation of the Laplace integral for one n (n = 1, 2) at tau = 0.5 e^{i pi/4}, u-hat = 1 + 0.3i
+    u-hat = (0.747 - 0.2j): |z0~| = 0.0807, |log(quotient)| = 2.28e-16
+    u-hat = (1.3 - 0.15j): |z0~| = 0.0663, |log(quotient)| = 4.09e-17
+    u-hat = (1.0 + 0.3j): |z0~| = 0.00035, |log(quotient)| = 1.27e-16
+    u-hat = (0.5 - 0.05j): |z0~| = 0.121, |log(quotient)| = 6.46e-16
+OK   P268 (b): prod_{k<=0}(1 - z~_k)/(z;Q) = (1-z)^{-1/2} e^{Li2/(2tau)} exp(int along the ray of direction phi of e^{-s/tau} rho-hat), four points of D_phi (three with Im u-hat < 0)
+Part B. Lemma P269
+OK   P269 (b): |f(x_flat)| = 0.37520 <= 0.3752 (arg 42.74 deg); f(p) = 0.375 e^(i pi/3) to 1e-9; Re p-hat > pi/3, arg p-hat = 8.91 deg
+OK   P269 (a): min |f| on the boundary of G_i = 0.3866, minus 6 d/2 = 0.3860 >= 0.3855 (winding number: my check of v212)
+OK   P269 (c): on Gamma_R, r <= 14: |f| >= 0.3744, arg f in [59.91, 66.45] deg (margins for the Lipschitz bound included); for r >= 14 |delta| <= 0.0748 <= 0.075
+OK   P269 (d) (K): 72588 grid points of Z, 1066 values of phi: min D = 0.0522 > 0.0170 + 0.0027
+OK   P269 (e): margins 0.0171, 0.0418, 0.0336, 0.3881, 0.1988 (all >= 0 after the stated constants: 0.0011, 0.0018, 0.0036, 0.0081, 0.0188); max gamma = 0.3330 at sigma = 1.834
+OK   P269, elementary facts (i), (iii), (iv) on grids
+Part C. Lemma P270
+    sigma = 0.5, |tau| = 0.07: |difference| = 0.213 e^(-gamma/|tau|)
+    sigma = 0.5, |tau| = 0.05: |difference| = 0.158 e^(-gamma/|tau|)
+    sigma = 1, |tau| = 0.07: |difference| = 0.181 e^(-gamma/|tau|)
+    sigma = 1, |tau| = 0.05: |difference| = 0.132 e^(-gamma/|tau|)
+    sigma = 2, |tau| = 0.07: |difference| = 0.183 e^(-gamma/|tau|)
+    sigma = 2, |tau| = 0.05: |difference| = 0.133 e^(-gamma/|tau|)
+    sigma = 4, |tau| = 0.07: |difference| = 0.208 e^(-gamma/|tau|)
+    sigma = 4, |tau| = 0.05: |difference| = 0.151 e^(-gamma/|tau|)
+    sigma = 8, |tau| = 0.07: |difference| = 0.434 e^(-gamma/|tau|)
+    sigma = 8, |tau| = 0.05: |difference| = 0.338 e^(-gamma/|tau|)
+OK   P270: g_i (2 pi tau)^{1/2} e^{-tau/8 - A1/tau} = Laplace integral along the ray of direction phi up to gamma, up to O(e^{-gamma/|tau|}) (five sigma in [0.4, 8], |tau| = 0.07, 0.05)
+Part D. Lemma P271 and the exponents of Theorem 231
+OK   P271, Theorem 231: the exponents and constants of the proof (0.11827, 0.09843, 0.12589, 0.12445, 0.12217, 0.10318, 0.03066, 0.9701, 1.12, 0.09619; all < V/8)
+OK   P271 (a): |beta_j| 0.385^j / j! <= 1.0 for j <= 60
+Part E. Theorem 231, Corollary 82
+    n = 1600, J = 20: (c - C_J) sqrt(n) e^(-sqrt(Vn)/2) = -0.5551665, F4 in the same unit -0.5571315; (c - C_J - F4) n e^(-sqrt(Vn)/2) = 0.0786
+    n = 6400, J = 40: (c - C_J) sqrt(n) e^(-sqrt(Vn)/2) = -1.102412, F4 in the same unit -1.100201; (c - C_J - F4) n e^(-sqrt(Vn)/2) = -0.1769
+    n = 6401, J = 40: (c - C_J) sqrt(n) e^(-sqrt(Vn)/2) = 0.08793205, F4 in the same unit 0.08757075; (c - C_J - F4) n e^(-sqrt(Vn)/2) = 0.02891
+OK   Thm 231: the table values at n = 1600, 6400, 6401; |c - C_J - F4| n e^(-sqrt(Vn)/2) <= 0.293 for 11 n from 400 to 6403
+OK   Sec. 7 item 2: at n = 6400 the remainder (c - C_J - F4) n e^(-sqrt(Vn)/2) for J = 20, 30, 40, 50, 60: -0.1769, -0.1769, -0.1769, -0.1769, -0.1769
+OK   Cor 82 (a): (a+ + a-)/sqrt2 = 1.1333
+OK   Sec. 5 Remark: the two forms of the cut series (I_(j+1/2) and I_(-j-1/2)) differ by 4.44e-20 at n = 1600 (e^(-0.6 sqrt n) = 3.78e-11)
+
+15/15 checks passed; 297 s
+ALL OK

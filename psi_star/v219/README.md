@@ -10,3 +10,4 @@ Addendum: `docs/addendum-v219.md` (Lemmas P272, P273, Theorem 232, Corollaries 8
   - Part E: the exponents of Theorem 232.
 
 Run: `python3 fourth_cut.py > run_log.txt`. The log ends with "all checks passed: True".
+- `check_v219.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v219.txt`.

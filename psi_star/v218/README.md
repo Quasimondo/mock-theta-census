@@ -11,3 +11,4 @@ Addendum: `docs/addendum-v218.md` (Lemmas P268 to P271, Theorem 231, Corollary 8
   - Part D: the exponents in the proof of Theorem 231.
 
 Run: `python3 cut.py > run_log.txt`. The log ends with "all checks passed: True".
+- `check_v218.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v218.txt`.

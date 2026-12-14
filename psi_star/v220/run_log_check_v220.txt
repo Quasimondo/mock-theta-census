@@ -1,0 +1,26 @@
+Part A. (L1)
+OK   (L1): theta_4 O = v1(-q) - 2P with P from its definition, exact to q^3000
+Part B. Lemma P274
+OK   P274 (a): |difference| <= 0.235 log(2/t) for 20 roots (k <= 5), t = 0.004, 0.001, sigma = 0, 3, -12, 30, Mt = 0.05 .. 3; (b): <= 0.173 log(2/t)
+OK   P274: nu = k and epsilon = (-1)^(h+k) for zeta = e^{i pi h/k}
+Part C. Lemma P275
+OK   P275 (c): the maximum of E^-(Y; 0) is at Y = 2 log phi with the value pi^2/20 (e = 0.4934802201); Li2(phi^-2) = pi^2/15 - log^2 phi
+OK   P275 (a): max E+ on the grid = 0.0136 at sigma = 18.26, Y = 0.228 (mpmath at (18.24, 0.228): 0.01358; the text names 0.0133 at 15.84, 0.265, a smaller local maximum); with the cell variation 0.0175 <= 0.03
+OK   P275 (b): max E- on the grid for 10 <= sigma <= 30 = 0.0505 at sigma = 10.00, Y = 0.104 (text 0.0504 at 10, 0.108); with the cell variation 0.0525 <= 0.058
+OK   P275: the two forms of E+ and E- agree (three points)
+OK   P275: Y <= 0.01 gives E <= 0.0281; Y >= 2.62 gives E < 0
+Part D. Lemma P276, Corollary 86
+OK   P276: t log|P| at zeta = -1, sigma = 10..30: 0.0534, 0.0449, 0.0364, 0.0277, 0.0189; near i: -0.0000, 0.0000, -0.0000, 0.0003; at e^(i pi/3): 0.0048, 0.0212, 0.0090; t log|v1| near 1: 0.0014, 0.0014, 0.0014, 0.0020
+OK   P276 (b): scan of 0 <= theta <= pi - 10t at t = 0.004: max t log|P| = 0.0550 at theta = 3.1015 (pi - 10t = 3.1016); bound 0.058
+OK   Cor 86 (a): t log(2|P(+-i e^-tau)|) <= 0.0039 for |sigma| <= 30 (bound 0.0075 + log terms)
+Part E. the exponents
+OK   Thm 233: x = V/16 + 0.058 = 0.12143 < x* = 0.125892; the crude-bound constants 0.0457, 0.0548; (pi^2/20)/9; 0.03/4  0 false
+Part F. Theorem 233, Corollary 85 against my check of v219
+    n = 1600: (-2p - C_J) e^(-sqrt(Vn)/3) = 0.01176, ((-1)^n V1 - C4) e^(-sqrt(Vn)/3) = -0.000124
+    n = 3600: (-2p - C_J) e^(-sqrt(Vn)/3) = -0.004303, ((-1)^n V1 - C4) e^(-sqrt(Vn)/3) = -0.000119
+    n = 6400: (-2p - C_J) e^(-sqrt(Vn)/3) = 0.005983, ((-1)^n V1 - C4) e^(-sqrt(Vn)/3) = -8.28e-6
+    n = 6401: (-2p - C_J) e^(-sqrt(Vn)/3) = 0.0006211, ((-1)^n V1 - C4) e^(-sqrt(Vn)/3) = 3.22e-7
+OK   Thm 233, Cor 85: at n = 1600 .. 6401, -2p - C_J and (-1)^n V1 - C4 are of the size e^(sqrt(Vn)/3) or less, far below e^(0.4999 sqrt n)
+
+13/13 checks passed; 150 s
+ALL OK

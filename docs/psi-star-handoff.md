@@ -1729,7 +1729,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - NOT proved: error exponentially below e^{(sqrt V/2) sqrt n} (needs the cut at +-i: the same lemmas for the four G_c of v215; for p(n) the series P at +-i); other cuts J; the rate (0.385 vs numerical 1.015); Conjecture 1 with every c > sqrt(V)/2 (needs g_1 for 1 < |sigma| <= 8 at q = 1).
 - Verified, not evaluated: next term at +-i: (c - C_J - F_4) n e^{-w} = -0.1769 at n = 6400.
 - Pointers updated: v192, v214, v215, v217, open-questions, main-results, the note v4, the draft v2.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v218.py`; no gap).
 - (numbers of v219 used: Theorem 232, Lemmas P272, P273, Corollaries 83, 84)
 
 **v219 (12 Dec 2026): the series of the fourth roots cut; comparison with FMRS. Script `psi_star/v219/fourth_cut.py` (9 checks, 36 s).**
@@ -1741,7 +1741,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - VERIFIED: n = 6400 (J = 40, J_4 = 10): (c - C_J - C4) e^{-sqrt(Vn)/3} = 0.00598 = (-2p - C_J) e^{-sqrt(Vn)/3}; ((-1)^n V_1 - C4) e^{-sqrt(Vn)/3} = -8e-6. Reading (interpretation): the rest is the sixth-root term of p(n). No order-3 terms in c(n) because theta_4 is exponentially small at odd orders; so the bound pi^2/180 of Corollary 81 of v217 is not sharp for theta_4 O.
 - OPEN: either side of Corollary 84 (cut of the FMRS series for v_1 at the order 4, or P at +-i); error down to the sixth roots (needs: longer arc with the cut at -1, i.e. larger R; a theta_4-aware bound on the rest of the circle; the sixth-root series); the leading sixth-root term of p(n) (from Theorem 229 of v216), not evaluated.
 - Pointers updated: v218, open-questions, main-results, novelty-markers, the note v4, the draft v2.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v219.py`; no gap).
 - (numbers of v220 used: Theorem 233, Lemmas P274 to P276, Corollaries 85, 86)
 
 **v220 (12 Dec 2026): Conjecture 2 with the series cut. Script `psi_star/v220/pbound.py` (7 checks, 19 s).**
@@ -1755,7 +1755,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - FAILED / WRONG TURN (with the test): v_1 at q = i by the integral of v189: (-q^2;q^2)_m = (Q; -Q)_m, and sum x^m/(-b;b)_m = [1 + 2 sum_k (-1)^k ((b^{k+1}x;b)_inf - 1)]/(x;b)_inf is not a product; my earlier statement that v_1 at i "has the same product as O at -1" was wrong. The crude majorant alone for P: below 4V/65 near -1 only for |sigma| >= 26. Sector of width 8 at -1: E^- = 0.0629 > 0.0625.
 - OPEN: check of v218 (everything rests on Theorem 231); the true error (sixth roots for p(n), numerically 0.006 e^{sqrt(Vn)/3} at n = 6400; eighth roots for V_1); Conjecture 3; Conjecture 1 with every c > sqrt(V)/2.
 - Pointers updated: v192, v218, v219, open-questions, main-results, novelty-markers, the note v4, the draft v2.
-- Not yet checked by the second instance.
+- Checked by the second instance (`check_v220.py`; no gap).
 - (numbers of v221 used: Theorem 234, Lemmas P277 to P280, Observations M87, M88, Corollaries 87, 88)
 
 **v221 (12 Dec 2026): the terms of the sixth roots of unity in p(n). Script `psi_star/v221/sixth.py` (11 checks, 90 s).**
