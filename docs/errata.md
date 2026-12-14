@@ -23,6 +23,7 @@ When a library row or an addendum records a new one, add it here as well. Our ow
 | 7 | J. Lovejoy, *Bailey pairs and indefinite quadratic forms, II. False indefinite theta functions*, author's draft of 29 Nov 2021 | (1.10), the definition of sgn | misprint (in the draft; journal version not seen) | Opus, 6 Dec; `psi_star/literature/check_lovejoy_false.py` |
 | 8 | N. Punia, R. Kumar, *Untrodden pathways in the study of partitions with parts separated by parity*, arXiv:2610.18319v1 | Theorem 1.12 (cause: (1.16)) | slip (factor 2) | Opus, 6 Dec; `psi_star/literature/check_pk_theorem112.py` |
 | 9 | G. Mukherjee, *Parity of parts and excludant statistics in partitions*, arXiv:2603.13915v1 | Theorem 1.3, second formula of (1.6) | slip (main term) | Opus, 6 Dec; `psi_star/literature/check_parity_papers.py` |
+| 10 | S. Garoufalidis, R. Kashaev, *Resurgence of Faddeev's quantum dilogarithm*, arXiv:2008.12465v2 (IRMA Lect. Math. Theor. Phys. 33, 2021; the printed version not seen) | (10), the residue C_n; (22), (23), the sign of the jump; (24), a missing dilogarithm term | misprint (three linked places; the theorems are not affected) | Fable, 14 Dec; `psi_star/v228/gk_compare.py` |
 
 ## Details
 
@@ -55,3 +56,11 @@ With Cohen's σ, the printed right side misses σ(q⁻¹) at primitive 5th, 7th,
     a^e_od(n) ∼ (π/4)·n^{−3/2}·e^{π√(n/2)}.
 
 The exact counts approach this form only slowly: the ratio is 0.73 at n = 3000, and fits with corrections in n^{−1/2} extrapolate to about 0.95. The first formula of (1.6) is consistent with the counts, with a fitted limit of 0.993. (`docs/library.md`.)
+
+**10. Garoufalidis–Kashaev, (10), (22)–(24).** Read in full from the arXiv PDF (v2). Three places in the part on the Stokes phenomenon, all in the introduction; Theorems 1.1 to 1.3 as stated are not affected, and we verified Theorem 1.3 numerically.
+
+- *(10).* The residue of G(·, z) at ξ = n·ξ_m(z) is −C_n = −(−1)ⁿ/(2πin), not C_n. From (9): near ξ = nξ_m, 1 + e^{ξ/n−z} = −(ξ − nξ_m)/n + …, so the first term gives (1/(2πi))·((−1)ⁿ/n²)·(−n); the second term gives the same at −n. Numerically the quotient residue/C_n is −1 to 12 digits at four poles.
+- *(22), (23).* With (10) as printed, (23) reads f_m − f_{m+1} = log(1 + e^{z/τ}·q̃^{m+1/2}). With the residue −C_n it is f_{m+1} − f_m = log(1 + e^{z/τ}·q̃^{m+1/2}), and then the sum in (22) telescopes to L^{π/2}G − L⁰G as its left side says (as printed, Σ(f_m − f_{m+1}) telescopes to L⁰G − L^{π/2}G). At τ = 0.4 + 0.6i, z = −0.5 + 0.3i, for the first line met between the directions 0 and π/2: f₁ − f₀ − log(1 + e^{z/τ}q̃^{1/2}) = 5·10⁻¹⁷, while the printed sign misses by 0.051, twice the jump.
+- *(24).* The left side lacks the term of (16): Li₂(−e^z)/(2πiτ) + (L^{π/2}G)(τ, z) = log(−q^{1/2}e^z; q)_∞. This is what (21), (22) and the corrected (23) give. At τ = 0.05 + 0.1i, z = −0.5 + 0.3i the printed form misses by 0.76 and the form with the term holds to 4·10⁻¹⁶.
+
+The end result, that the Laplace transform along the imaginary axis gives the one-sided product, is right; it is what our Lemma P238 of v210 states in other variables. (`psi_star/literature/triage-2026-12-14.md`; `psi_star/v228/gk_compare.py`, parts B and C.)

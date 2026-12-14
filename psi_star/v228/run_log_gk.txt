@@ -18,5 +18,12 @@ B. The one-sided product: formula (24) of the paper and Lemma P238 (a)
     |log(-q^(1/2)e^z; q) - L^(pi/2)G|, as printed in (24)            : 0.76
     with the term Li2(-e^z)/(2 pi i tau) added                       : 4.0e-16
     Lemma P238 (a) at tau = 0.3e^(i pi/5), z = 0.3 + 0.4i            : 1.5e-14
-time 7 s
+C. The residues of G (formula (10) of the paper) and the jump across one line (formula (23))
+    n =  1, m =  0: residue/C_n = -1.000000000000-2.2e-18i
+    n =  2, m =  0: residue/C_n = -1.000000000000+6.6e-17i
+    n = -1, m = -1: residue/C_n = -1.000000000000+6.9e-17i
+    n =  3, m =  1: residue/C_n = -1.000000000000-1.3e-16i
+    tau = 0.4 + 0.6i; line at 80.02 deg, next at 86.86 deg; |log(1 + e^(z/tau) q~^(1/2))| = 0.0257
+    |f_1 - f_0 - log(...)| = 4.6e-17;  |f_0 - f_1 - log(...)| (as printed in (23)) = 0.0513
+time 8 s
 all checks passed: True

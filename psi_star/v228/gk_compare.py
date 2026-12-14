@@ -71,6 +71,23 @@ tau = 0.3 * np.exp(1j * pi / 5); z = 0.3 + 0.4j
 dC = close(li2(z) / (2 * tau) - np.log(1 - z) / 2 + laplace_rho(z, tau, 0.0, 1), -np.log(poch(z, np.exp(-2 * tau))))
 print("    Lemma P238 (a) at tau = 0.3e^(i pi/5), z = 0.3 + 0.4i            : %.1e" % dC)
 ok = ok and dC < 1e-8
+print("C. The residues of G (formula (10) of the paper) and the jump across one line (formula (23))")
+zG = -0.5 + 0.3j; tG = 0.05 + 0.1j
+for nn, m in [(1, 0), (2, 0), (-1, -1), (3, 1)]:
+    xi0 = nn * (zG + (2 * m + 1) * 1j * pi)
+    ph = np.exp(2j * pi * (np.arange(400) + 0.5) / 400); rad = 0.05
+    res = np.sum(G(xi0 + rad * ph, zG) * rad * ph) / 400
+    Cn = (-1)**nn / (2j * pi * nn)
+    print("    n = %2d, m = %2d: residue/C_n = %.12f%+.1ei" % (nn, m, (res / Cn).real, (res / Cn).imag))
+    ok = ok and abs(res / Cn + 1) < 1e-9
+# rays on both sides of the line through -xi_{-1} = -(zG - i pi) (the first line met when turning from 0 to pi/2)
+wall = np.angle(-(zG - 1j * pi)); nxt = np.angle(-(zG - 3j * pi))
+tG = 0.4 + 0.6j
+f0 = laplace_G(zG, tG, wall - 0.2); f1 = laplace_G(zG, tG, (wall + nxt) / 2)
+jump = np.log(1 + np.exp((zG - 1j * pi) / tG))
+print("    tau = 0.4 + 0.6i; line at %.2f deg, next at %.2f deg; |log(1 + e^(z/tau) q~^(1/2))| = %.4f" % (np.degrees(wall), np.degrees(nxt), abs(jump)))
+print("    |f_1 - f_0 - log(...)| = %.1e;  |f_0 - f_1 - log(...)| (as printed in (23)) = %.4f" % (abs(f1 - f0 - jump), abs(f0 - f1 - jump)))
+ok = ok and abs(f1 - f0 - jump) < 1e-9 and abs(f0 - f1 - jump) > 0.01
 print("time %.0f s" % (time.time() - t0))
 print("all checks passed: %s" % ok)
 sys.exit(0 if ok else 1)
