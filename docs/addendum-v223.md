@@ -18,7 +18,7 @@ Notation. As in v217, v218, v221, v222: V = Cl₂(π/3), Φ_i(u) = −u²/2 + Li
 2. **Corollary 89 (proved, given Lemma P283 and the proofs of v217; §2).** For every fixed Λ and −Λ ≤ σ ≤ 0: |g_i(τ)| ≤ C·t^{−C}·e^{0.0265/t}. So on the circle t = √V/(6√n) the part of 𝒪(−e^{−τ}) with the small exponential contributes the exponent V/36 + 0.0265 = 0.0547 < V/18 = 0.0564. The error terms of Theorem 227 of v215 and Theorem 229 of v216 are e^{0.0265/(4t)} and e^{0.0265/(9t)}.
 3. **The sector lemmas need nothing.** Lemma P267 of v217 is stated and proved for every fixed Λ ≥ √15; Λ = √224 was only the choice of Theorem 230 there. The entries "the sector lemmas of v217 to 20" in v221 and v222 were wrong and are removed.
 4. **Observation M89 (the arithmetic of the cut; verified; the plan is heuristic; §3).** On the circle t = √V/(6√n) the remainder of the cut series must gain more than need(σ) = Vσ/(2m²) − V/36 against |e^{A₁/τ}|, for σ up to 17.94. With one number J of terms for the whole arc this is impossible with R = 0.48: the end σ = 17.94 allows J·t ≤ eR/m = 0.0726, and then the gain at σ = 1 is 0.041 short; one J would need R ≥ 0.586, and rectangles give at most about 0.50 (v222). With two cuts, J₂ = ⌊0.15/t⌋ terms for 0.37 ≤ σ ≤ 5 and J₁ = ⌊0.07/t⌋ for 5 ≤ σ ≤ 17.94, the inequalities hold, with the margins 0.0107 and 0.0013; the terms between the two cuts are small enough at σ = 5, where their contour can turn (0.0107).
-5. **What is not proved.** Statement (ii) of Corollary 88 of v221. After v222 and this addendum it needs one thing: the Laplace form of g_i in the direction of τ with the gain need(σ)·m plus a margin (at most 0.40) on about 0.37 ≤ σ ≤ 18, with a new contour; and then the circle method with two cuts.
+5. **What is not proved here.** Statement (ii) of Corollary 88 of v221. After v222 and this addendum it needs one thing: the Laplace form of g_i in the direction of τ with the gain need(σ)·m plus a margin (at most 0.40) on about 0.37 ≤ σ ≤ 18, with a new contour; and then the circle method with two cuts. (Done in v225: Lemma P286 and Theorem 236.)
 
 ---
 
@@ -70,7 +70,7 @@ Notation. As in v217, v218, v221, v222: V = Cl₂(π/3), Φ_i(u) = −u²/2 + Li
 
 (b) *One J does not suffice with R = 0.48.* At the end σ = 17.94 the gain must not be negative: κ ≤ eR/m = 0.0726. With this κ, G_κ(1) = 0.1846 < 0.2255: short by 0.0409. One J would suffice from R = 0.586 on; the rectangles of v222 give at most about 0.50.
 
-(c) *Two cuts* (heuristic plan). κ₂ = 0.15 for 0.37 ≤ σ ≤ 5 and κ₁ = 0.07 for 5 ≤ σ ≤ 17.94: the smallest value of G_κ(σ) − need(σ) is 0.0107 on the first range and 0.0013 on the second (at its end). The terms with κ₁/t ≤ j < κ₂/t, which the second range does not use, are integrated on a contour that turns at σ = 5: there G_κ(5) − need(5) ≥ 0.0107 for all κ between κ₁ and κ₂ (G is concave in κ). The gain γ of the Laplace form has to exceed need(σ)·m = V(σ/(2m) − m/36), at most 0.3953; with γ ≤ 0.40 the factor 0.9(1 + log(R/(0.9γ))) of the estimates is 1.158 > 1. The series C_J(n) with different J differ by terms far below the level: the Bessel term at j = κ/t has the exponent V/12 + κ(log(κ·(6/√2)/R) − 1), which is −0.019, −0.024, −0.023 for κ = 0.07, 0.084 (J = ⌊√n/2⌋), 0.15, against V/18 = 0.0564.
+(c) *Two cuts* (heuristic plan). κ₂ = 0.15 for 0.37 ≤ σ ≤ 5 and κ₁ = 0.07 for 5 ≤ σ ≤ 17.94: the smallest value of G_κ(σ) − need(σ) is 0.0107 on the first range and 0.0013 on the second (at its end). The terms with κ₁/t ≤ j < κ₂/t, which the second range does not use, are integrated on a contour that turns at σ = 5: there G_κ(5) − need(5) ≥ 0.0107 for all κ between κ₁ and κ₂ (G is concave in κ). The gain γ of the Laplace form has to exceed need(σ)·m = V(σ/(2m) − m/36), at most 0.3953; with γ ≤ 0.40 the factor 0.9(1 + log(R/(0.9γ))) of the estimates is 1.158 > 1. The series C_J(n) with different J: by Lemma P287 (c) of v225 the Bessel term at j = κ/t has at most the exponent min_c [κ(log(κc/R) − 1) + ((V/(2c))² + (Vc/36)²)^{1/2}] (the leading exponential is e^{√(Vn)} = e^{V/(6t)}), which is 0.0583, 0.0496, 0.0273 for κ = 0.07, 0.084 (J = ⌊√n/2⌋), 0.15, against V/18 = 0.0564: the terms from ⌊√n/2⌋ on are below the level, those at 0.07/t are not bounded below it (the bound passes V/18 at κ = 0.0728). So the final series has to be cut at 0.0728/t or later. (Done in v225, Theorem 236, with κ₁ = 0.05, κ₂ = 0.13 and the turn at σ = 5.5.)
 
 ---
 
@@ -104,7 +104,7 @@ Notation. As in v217, v218, v221, v222: V = Cl₂(π/3), Φ_i(u) = −u²/2 + Li
 
 ## 5. Open
 
-1. **The Laplace form of g_i in the direction of τ at the level of the sixth roots**: gain above V(σ/(2m) − m/36), on about 0.37 ≤ σ ≤ 18, with a new contour in the rectangle G′ of v222. This is the one remaining piece of statement (ii) of Corollary 88 of v221, apart from the circle method with two cuts.
+1. **The Laplace form of g_i in the direction of τ at the level of the sixth roots**: gain above V(σ/(2m) − m/36), on about 0.37 ≤ σ ≤ 18, with a new contour in the rectangle G′ of v222. This is the one remaining piece of statement (ii) of Corollary 88 of v221, apart from the circle method with two cuts. (Done in v225.)
 2. **A check of v216 and v218** by the second instance, before that proof is built on the pattern of v218.
 
 ---

@@ -234,6 +234,7 @@ cd ../v221 && python3 sixth.py                                # the sixth roots 
 cd ../v222 && python3 radius.py                               # the rectangle G' and the radius 0.48 of the Borel transform at q = -1 (10 s; python-flint, mpmath, numpy)
 cd ../v223 && python3 side.py                                 # Lemma P283 (the small side with 0.0265) on a grid; the arithmetic of the cut with one and two numbers of terms (10 s; python-flint, numpy, mpmath)
 cd ../v224 && python3 mirror.py                               # the other side of the odd-even series: G(-1; q) at q = 1 and its coefficients (a few seconds; mpmath)
+cd ../v225 && python3 arc.py                                  # the arc at q = -1 at the level of the sixth roots: the certified contour, the exponents, p(n) (45 s)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

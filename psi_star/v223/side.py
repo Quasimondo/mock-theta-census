@@ -94,12 +94,13 @@ mb = math.sqrt(1 + SB*SB); needb = V*SB/(2*mb*mb) - V/36
 kk = np.linspace(K1, K2, 400); marb = float((fk(kk, mb) - needb).min())                          # the terms J_1 <= j < J_2 at the point where their contour turns (sigma = 5)
 gam = V*(sg/(2*m) - m/36); gmax = float(gam.max())
 low9 = 0.9*(1 + math.log(R/(0.9*(gmax + 0.005))))
-# the Bessel terms: |beta_j B_j(A_1, n)| ~ (j |tau_s|/(e R))^j e^{w}, |tau_s| = sqrt(V/(2n)) = (6/sqrt 2) t, w = sqrt(Vn)/2 = (V/12)/t
-ts = 6/math.sqrt(2); bes = lambda k: V/12 + k*(math.log(k*ts/R) - 1)
+# the Bessel terms: |beta_j B_j(A_1, n)| <= K j! R^(-j) r^(j+1/2) exp(sqrt((V/(2r))^2 + (nr)^2)) + (a bounded term) for every r > 0 (Lemma P287 (c) of v225); with j = k/t, r = c t, n = V/(36 t^2)
+# the exponent is k (log(k c/R) - 1) + sqrt((V/(2c))^2 + (V c/36)^2); the leading exponential is e^{sqrt(Vn)} = e^{V/(6t)}
+cs = np.arange(1.0, 8.0, 1e-3); bes = lambda k: float((k*(np.log(k*cs/R) - 1) + np.hypot(V/(2*cs), V*cs/36)).min())
 report("need(sigma) = V sigma/(2 m^2) - V/36 is positive up to sigma = %.2f, largest %.4f at sigma = 1; with one J: kappa <= e R/m(17.94) = %.4f, and then the gain at sigma = 1 is %.4f below the need (R = 0.48); one J would do from R = %.3f on; "
        "two cuts, kappa_2 = %.2f for 0.37 <= sigma <= %.0f and kappa_1 = %.2f for %.0f <= sigma <= 17.94: smallest gain minus need %.4f and %.4f; the terms between the two cuts at sigma = %.0f: %.4f; "
-       "the gain gamma of the Laplace form: at most %.4f, and 0.9 (1 + log(R/(0.9 gamma))) = %.3f > 1 at gamma = %.3f; the Bessel terms at j = kappa/t: exponent %.4f (kappa = 0.07), %.4f (0.084), %.4f (0.15) against V/18 = %.4f"
+       "the gain gamma of the Laplace form: at most %.4f, and 0.9 (1 + log(R/(0.9 gamma))) = %.3f > 1 at gamma = %.3f; the Bessel terms at j = kappa/t: best exponent of the bound of Lemma P287 (c) of v225: %.4f (kappa = 0.07), %.4f (0.084), %.4f (0.15) against V/18 = %.4f"
        % (s18, float(need.max()), k1, -m1, Rmin, K2, SB, K1, SB, mar2, mar1, SB, marb, gmax, low9, gmax + 0.005, bes(0.07), bes(math.sqrt(V)/12), bes(0.15), V/18),
-       m1 < 0 and 0.58 < Rmin < 0.6 and mar2 > 0 and mar1 > 0 and marb > 0 and low9 > 1 and max(bes(0.07), bes(0.15)) < V/18 and abs(gmax - 0.3953) < 1e-3)
+       m1 < 0 and 0.58 < Rmin < 0.6 and mar2 > 0 and mar1 > 0 and marb > 0 and low9 > 1 and bes(0.07) > V/18 and max(bes(math.sqrt(V)/12), bes(0.15)) < V/18 and abs(gmax - 0.3953) < 1e-3)
 print("time %.0f s" % (time.time() - T0))
 print("all checks passed:", all(ALL))

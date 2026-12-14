@@ -22,7 +22,7 @@ Notation. As in v211, v212, v218: V = Cl₂(π/3), A₁ = iV/2, Φ_i(u) = −u²
 2. **Lemma P281 (the rectangle G′; proved (computer-assisted); §1).** |f| ≥ 0.482 on the boundary of G′ and the winding number of f along it is 2; so the inverse u(𝗌) exists on |𝗌|²/2 < 0.482 with values in G′. And π·|û| + |f(u)| ≥ 0.5 for every u in G′.
 3. **Lemma P282 (𝔟_i on the larger disc; proved, given Lemma P281 and Lemmas P238, P239 of v210; §2).** 𝔟_i is analytic and bounded on |ξ| ≤ 0.48.
 4. **What changed in the method.** v212 used the second factor E_i on the product Ḡ_i × {|s| ≤ 0.4}, which ties the left side of the rectangle to the distance 0.4/π from the branch point. In the integral that defines 𝔟_i(ξ) the point u = u(±(2ϑξ)^{1/2}) has |f(u)| = ϑ|ξ| and the second variable is s = (1 − ϑ)ξ, so only |s| ≤ |ξ| − |f(u)| occurs; the condition π|û| + |f(u)| ≥ 0.5 keeps these pairs in a compact subset of Ω. This is the form that Lemma P240 (c) of v210 has at q = 1. With it the left side can be moved to −1.54 (0.031 from the branch point).
-5. **For the arc at q = −1 at the level of the sixth roots** (Corollary 88 of v221): the gain needed there, 0.3953, is now below the radius. Still needed, and not done here: the Laplace form in the direction of τ with that gain and a new contour, for about 0.37 ≤ σ ≤ 18; a sharper form of Lemma P266 of v217 (done in v223, Lemma P283); and the cut needs two numbers of terms (v223, Observation M89).
+5. **For the arc at q = −1 at the level of the sixth roots** (Corollary 88 of v221): the gain needed there, 0.3953, is now below the radius. Still needed, and not done here: the Laplace form in the direction of τ with that gain and a new contour, for about 0.37 ≤ σ ≤ 18 (done in v225, Lemma P286, for 0.35 ≤ σ ≤ 20); a sharper form of Lemma P266 of v217 (done in v223, Lemma P283); and the cut needs two numbers of terms (v223, Observation M89; v225, Theorem 236).
 6. **Numerics (§4).** |β_j|·0.48^j/j! is largest at j = 0 (value 1) and falls to 8·10⁻²³ at j = 60; the quotients |β_j/β_{j−1}|/j rise to 0.969 at j = 60 (1/V = 0.985). Rectangles of this kind reach about 0.50 on the boundary (left side −1.565); |f| = 0.653 at the branch point.
 
 ---
@@ -117,7 +117,7 @@ Other rectangles (smallest |f| on the left, bottom, right and top side; 600 poin
 
 ## 5. Open
 
-1. **The arc at q = −1 at the level of the sixth roots** (statement (ii) of Corollary 88 of v221). After this addendum it needs: the Laplace form in the direction of τ with the gain V(σ/(2m) − m/36) plus a margin, on about 0.37 ≤ σ ≤ 18, with a new contour (the points of the contour of v218 have |f| ≤ 0.3752); Lemma P266 of v217 with a constant below V/36 = 0.0282 (done in v223: 0.0265); the circle method with two cuts (v223, Observation M89).
+1. **The arc at q = −1 at the level of the sixth roots** (statement (ii) of Corollary 88 of v221). After this addendum it needs: the Laplace form in the direction of τ with the gain V(σ/(2m) − m/36) plus a margin, on about 0.37 ≤ σ ≤ 18, with a new contour (the points of the contour of v218 have |f| ≤ 0.3752); Lemma P266 of v217 with a constant below V/36 = 0.0282 (done in v223: 0.0265); the circle method with two cuts (v223, Observation M89). (Done in v225: Theorem 236.)
 2. **The true radius.** Numerically V = 1.015; proved 0.48.
 3. **The same at q = 1** (the coefficients α_j): v210 has the rate 0.26 there, the numerical rate is 2π²/5.
 

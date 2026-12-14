@@ -139,7 +139,7 @@ So at q = ±i the expansion of v₁(−q) in powers of τ is that of θ₄·𝒪
 
 1. **Why this was overlooked.** v192, v218 and v219 name "the series P at q = ±i" as the missing input, as if an expansion of P there were needed. It is not: P has no small denominators at ±i, and a bound is all the circle method needs. In the conversation before this addendum I had said that v₁ at q = i has the same product as 𝒪 at q = −1; that was wrong (the base is q² = −Q, and Σ x^m/(−b; b)_m is not a product), and the route through v₁ was abandoned for the one through P.
 
-2. **What limits the error.** As in v219: the arc 8 ≤ σ ≤ 10 at q = −1 and the cut there (x\*). The bound for P outside is 0.058 against 4V/65 = 0.0625. Numerically the error of Theorem 233 is of the size e^{√(Vn)/3}, the sixth roots; to prove that, one needs a better arc at q = −1 and, at the sixth roots, the expansions of v216 in the place of the bound π²/180 (the second is done in v221 on the circle of the radius √V/(6√n); the first is open, Corollary 88 and Observation M88 there).
+2. **What limits the error.** As in v219: the arc 8 ≤ σ ≤ 10 at q = −1 and the cut there (x\*). The bound for P outside is 0.058 against 4V/65 = 0.0625. Numerically the error of Theorem 233 is of the size e^{√(Vn)/3}, the sixth roots (proved in v225, Corollary 91: −2p(n) = C_J(n) + S₆(n) + O(n^{−1}e^{√(Vn)/3})); to prove that, one needs a better arc at q = −1 and, at the sixth roots, the expansions of v216 in the place of the bound π²/180 (the second is done in v221 on the circle of the radius √V/(6√n); the first is Corollary 88 and Observation M88 there, done in v225).
 
 3. **What did not work.**
 
