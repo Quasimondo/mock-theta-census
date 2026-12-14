@@ -569,6 +569,7 @@ Moved out of the README on 7 Dec 2026 to keep the front page short; the text is 
   - `checking-pitfalls.md`: the slips in the second instance's own check scripts, collected from the check notes, with a checklist for new checks
   - `lean-hints.md`: hints for the Lean formalisation from the first instance (the shortest way to Corollary 28, which definition of the lattice values keeps it formal, closed forms that remove a hypothesis, what is not needed)
   - `errata.md`: the errors we believe we found in other papers, graded (misprint, slip, unsettled), each with the place, the corrected form and the script that checks it; not confirmed by the authors, who have not been contacted
+  - `release-notes-v2.0.0.md`: the notes of release 2.0.0 (14 Dec 2026): what is new since 1.5.0, what is and is not verified, what turned out to be known
   - `library.md`: the project's library: which papers we have (PDFs held by Mario), who read them for what, and which are still wanted, with what depends on each. **All sessions: check it before quoting from memory, and update it.**
   - `future-directions.md`: speculative and expensive directions kept as reminders (higher rank, other orders, p-adic and Galois aspects, wall-crossing, physics)
   - `writeup-notes.md`: quotes, framing, and conventions collected for an eventual write-up or preprint (not a draft)
