@@ -1,0 +1,25 @@
+A. Lemma P296
+  (b) P^+ = (1.929986432176 + 0.374690687491j): interval Newton proves one solution in the ball of radius 1e-35: True; distance of the ray from e^(i psi0) R = 1.6528
+  (b) P^- = (0.151106926803 - 0.1680427833546j): interval Newton proves one solution in the ball of radius 1e-35: True; distance of the ray from e^(i psi0) R = 0.20271
+  (c) reduction to phi = psi0, pi/2 (largest violation of the combination and of a + b >= 1): 4.4005702581664905e-41  ok
+  (c) Gamma_+, phi = psi0: g' >= 0.05 on [0, 0.15] (1 boxes), g > 0.01 r on [0.15, 6] (21 boxes, smallest 0.0229), g'(6) = [2.586 +/- 4.23e-4]  ok
+  (c) Gamma_+, phi = pi/2: g' >= 0.05 on [0, 0.15] (1 boxes), g > 0.01 r on [0.15, 6] (15 boxes, smallest 0.0457), g'(6) = [4.610 +/- 1.89e-4]  ok
+  (c) Gamma_-, phi = psi0: g' >= 0.05 on [0, 0.15] (9 boxes), g > 0.01 r on [0.15, 6] (469 boxes, smallest 0.00571), g'(6) = [1.037 +/- 2.14e-4]  ok
+  (c) Gamma_-, phi = pi/2: g' >= 0.05 on [0, 0.15] (1 boxes), g > 0.01 r on [0.15, 6] (65 boxes, smallest 0.0229), g'(6) = [2.028 +/- 4.26e-4]  ok
+  (c) (iv) cos(psi0)(3/4 - coth(2)/4) - 1/(4(cosh 4 - 1)) = [0.1727 +/- 2.81e-5] (text 0.173); |Im uh| at r = 6: Gamma_+ 5.946, Gamma_- -5.739
+  smallest g/r on Gamma_- at phi = psi0 (grid): 0.03951 at r = 0.9 (text 0.0395 near 0.9)
+  (a) lift u_+: end point (1.929986432 + 0.3746906875j) (= P^+: 7.1e-42)
+  (a) lift u_-: end point (0.1511069268 - 0.1680427834j) (= P^-: 6.3e-42)
+  (a) on the lifts (400 points): smallest distance from e^(i psi0) R 0.2027 (>= 0.004), from 2 pi + e^(i psi0) R 4.181 (>= 0.17), inside G'': True  ok
+B. Lemma P297
+  max_j |b_(i,j)| 0.48^j = 1.52 (text 1.52); |b_(i,59)| 0.48^59 = 3.63e-21; |b_(i,59)|^(-1/59) = 1.066 (radius about 1.05)
+  |tau| = 0.3, phi = 70: |p| = 1.3e-5, k = 3.332, e^(-gamma0 k) = 0.273, |eps| = 0.231, |eps| e^(gamma0 k)/|tau| = 2.82; Theorem 239 (a): max_J |r_J|/(e^(-gamma0 k) + J M_J) = 0.0646; (c) J0 = 1: |r_J0| = 0.0534; smallest remainder 0.011 at J = 4  ok
+  |tau| = 0.2, phi = 80: |p| = 0.00019, k = 4.894, e^(-gamma0 k) = 0.148, |eps| = 0.0786, |eps| e^(gamma0 k)/|tau| = 2.65; Theorem 239 (a): max_J |r_J|/(e^(-gamma0 k) + J M_J) = 0.0677; (c) J0 = 1: |r_J0| = 0.0356; smallest remainder 0.0023 at J = 6  ok
+  |tau| = 0.2, phi = 87.33: |p| = 0.1, k = 4.724, e^(-gamma0 k) = 0.158, |eps| = 0.0831, |eps| e^(gamma0 k)/|tau| = 2.62; Theorem 239 (a): max_J |r_J|/(e^(-gamma0 k) + J M_J) = 0.0672; (c) J0 = 1: |r_J0| = 0.0369; smallest remainder 0.0028 at J = 6  ok
+  |tau| = 0.1, phi = 88.66: |p| = 0.099, k = 9.369, e^(-gamma0 k) = 0.0259, |eps| = 0.0066, |eps| e^(gamma0 k)/|tau| = 2.55; Theorem 239 (a): max_J |r_J|/(e^(-gamma0 k) + J M_J) = 0.0694; (c) J0 = 3: |r_J0| = 0.000453; smallest remainder 1.8e-5 at J = 11  ok
+  |tau| = 0.05, phi = 89.33: |p| = 0.099, k = 18.66, e^(-gamma0 k) = 0.000692, |eps| = 8.95e-5, |eps| e^(gamma0 k)/|tau| = 2.58; Theorem 239 (a): max_J |r_J|/(e^(-gamma0 k) + J M_J) = 0.0723; (c) J0 = 6: |r_J0| = 3.95e-7; smallest remainder 7.3e-10 at J = 21  ok
+C. the constants
+  gamma0 sin(psi0) = 0.36211, 0.9 gamma0 (log(0.9 gamma0/R) - 1) = -0.46086, 1/(1 - gamma0/R) = 5.333, sin(psi0) = 0.9285 (0.3621, -0.4609, 5.4 (rounded up: 5.33), 0.9285): 6.63e-5  ok
+D. Corollary 94 (b)
+  |tau| = 0.1, |p| = 0.5, J0 = 3: |eps| for O(-q) = 0.000455 against e^(-gamma0 k) = 0.0265 (ratio): 0.0172  ok
+ALL OK  (31 s)

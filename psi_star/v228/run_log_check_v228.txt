@@ -1,0 +1,30 @@
+A. Lemma P293
+  reduction: (cos, sin)(phi) = a (cos, sin)(pi/12) + b (cos, sin)(pi/2), a, b >= 0, a + b >= 1 (largest violation, 49 directions): 1.8891884884219174e-29  ok
+  phi = pi/12: (i) 1 box(es); (ii) 33 + 339 boxes (smallest 0.0061); (iii) h(13) - h(12) = [11.56 +/- 4.21e-4], h(-13) - h(-12) = [5.532 +/- 3.96e-4] (lower bounds for h'(13), -h'(-13) by convexity); (iv) h'' >= 0 on 12 <= |lambda| <= 60: True (32 boxes)  ok
+  phi = pi/2: (i) 1 box(es); (ii) 29 + 49 boxes (smallest 0.0488); (iii) h(13) - h(12) = [6.101 +/- 1.09e-4], h(-13) - h(-12) = [2.994 +/- 2.54e-4] (lower bounds for h'(13), -h'(-13) by convexity); (iv) h'' >= 0 on 12 <= |lambda| <= 60: True (32 boxes)  ok
+  (iv) the lower bound cos(a)(3/4 - coth(|Y|/2)/4) - |sin a|/(4(cosh Y - 1)) at |Y| = 3.106, alpha = pi/12: [0.4540 +/- 2.89e-5] (text 0.454, 0.217); |Y| >= 12 sin(pi/12) = [3.106 +/- 1.72e-4]
+  (iv) the lower bound cos(a)(3/4 - coth(|Y|/2)/4) - |sin a|/(4(cosh Y - 1)) at |Y| = 3.106, alpha = -pi/3: [0.2170 +/- 2.95e-5] (text 0.454, 0.217); |Y| >= 12 sin(pi/12) = [3.106 +/- 1.72e-4]
+  smallest h/min(lambda^2, |lambda|) at phi = 15 deg on a grid of step 0.01: 0.0737 at lambda = -1.91 (text: 0.074 at -1.9)
+B. the saddle and the integral over L
+  Phi'(u_s), Phi(u_s) - iV/2, Phi''(u_s) + 3/4 + (sqrt3/4)i: 9.18e-27  ok
+  beta = (sqrt3/2) e^(i pi/3), a(0) = e^(i pi/12), e^(i theta) beta^(-1/2) a(0) = (2/sqrt3)^(1/2): 2.35e-26  ok
+  |tau| = 0.25, phi = 15 deg, |p| = 2.75e-17: (K+ + iK-) e^(-iV/(2 tau)) = (0.821973 - 0.30677j), |K-/K+| = 0.34, max |B_theta - 1|/|tau| = 0.603; integral over L against K+ + iK- (relative): 2.64e-21  ok
+  |tau| = 0.2, phi = 60 deg, |p| = 1.92e-11: (K+ + iK-) e^(-iV/(2 tau)) = (1.10827 - 0.0332632j), |K-/K+| = 0.012, max |B_theta - 1|/|tau| = 0.649; integral over L against K+ + iK- (relative): 2.25e-21  ok
+  |tau| = 0.35, phi = 70 deg, |p| = 6.48e-5: (K+ + iK-) e^(-iV/(2 tau)) = (1.18118 - 0.0073185j), |K-/K+| = 0.06, max |B_theta - 1|/|tau| = 0.614; integral over L against K+ + iK- (relative): 6.48e-22  ok
+  |tau| = 0.2, phi = 87.33 deg, |p| = 0.1: (K+ + iK-) e^(-iV/(2 tau)) = (1.11539 + 0.000738451j), |K-/K+| = 0.0059, max |B_theta - 1|/|tau| = 0.694; integral over L against K+ + iK- (relative): 2.27e-21  ok
+  |tau| = 0.3, phi = 89 deg, |p| = 0.563: (K+ + iK-) e^(-iV/(2 tau)) = (1.1415 + 0.0163831j), |K-/K+| = 0.031, max |B_theta - 1|/|tau| = 0.678; integral over L against K+ + iK- (relative): 1.18e-19  ok
+C. Theorem 238 (b), (c)
+  beta_1 .. beta_4 moduli: 0.136, 0.139, 0.29, 0.869 (text 0.136, 0.139, 0.290, 0.869)
+  60 deg, |tau| = 0.2, 0.1, 0.05: d1 = 0.161, 0.15, 0.143; d2 = 0.187, 0.168, 0.153; d3 = 0.414, 0.379, 0.333; d4 = 1.26, 1.22, 1.04  ok
+  |p| = 0.1, |tau| = 0.2, 0.1, 0.05: d1 = 0.185, 0.155, 0.144; d2 = 0.254, 0.184, 0.156; d3 = 0.644, 0.453, 0.345; d4 = 2.19, 1.64, 1.1  ok
+  |p| = 0.5, |tau| = 0.2, 0.1, 0.05: d1 = 0.186, 0.155, 0.144; d2 = 0.26, 0.184, 0.156; d3 = 0.669, 0.455, 0.345; d4 = 2.3, 1.65, 1.1  ok
+D. Corollary 93
+  (a) G(i) = e1 K+ - o2 K-, G(-i) = -o1 K+ + e2 K-, O(-q) = (1+i)/2 O(-p) K+ + (1-i)/2 A3(p) K-: 4.59e-41  ok
+  (b) |tau| = 0.2, |p| = 0.1: |O(-p) - 1| = 0.0993, |F - O(-p)| = 0.00845, |G(i)/(...) - e1| = 0.00278, |G(-i)/(...) + o1| = 0.00571
+  (b) |tau| = 0.1, |p| = 0.1: |O(-p) - 1| = 0.0983, |F - O(-p)| = 9.03e-5, |G(i)/(...) - e1| = 7.75e-5, |G(-i)/(...) + o1| = 3.13e-5
+  (b) |tau| = 0.1, |p| = 0.5: |O(-p) - 1| = 0.341, |F - O(-p)| = 8.85e-5, |G(i)/(...) - e1| = 7.48e-5, |G(-i)/(...) + o1| = 1.46e-5
+  (b) |tau| = 0.2, |p| = 0.65: |O(-p) - 1| = 0.583, |F - O(-p)| = 0.00734, |G(i)/(...) - e1| = 0.00236, |G(-i)/(...) + o1| = 0.00517
+  (d) max of (V sigma/2 - pi^2)/(1 + sigma^2) = 0.0065189 at sigma = 38.92; sum |o1| coefficients at |p| = 1/2 divided by |p| = 1.379 <= 1.38, |e2| <= 1.045 <= 1.39: 8.04e-8  ok
+E. Observation M95 at one point
+  |tau| = 0.2, 85 deg: spread of my sums along 125, 135, 145 deg 3.6e-11; (S^(B,135) - K+)/K- = (-1.0000786e-9 + 1.0j); |(S^(B,45) - K+)/K-| = 1.3e-9; |(S^(B,135) - K+)/K- - i|: 1.3e-8  ok
+ALL OK  (663 s)

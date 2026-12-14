@@ -12,3 +12,4 @@ Scripts for `docs/addendum-v228.md`: the dominant combination at q = −1 and th
 `lateral.py`: the Borel sum of the series S₊ along rays at 125°, 135°, 145° (Padé approximants of the Borel transform, as in `psi_star/v226/borel.py`) against K₊ + i·K₋ at 6 points; the quotient (sum − K₊)/K₋ is i.
 
 The functions are summed directly in ball arithmetic (`dominant.py`) or with mpmath at 60 digits (`lateral.py`); the β_j come from the engine of `psi_star/v214/large_orders.py`.
+- `check_v228.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v228.txt`. With `cert_v228.py`.

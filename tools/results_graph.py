@@ -395,9 +395,11 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      222: 'Odd-even partitions',                                   # the radius 0.48 at q = -1
                      223: 'Odd-even partitions',                                   # the small side 0.0265; two cuts
                      224: 'Odd-even partitions',                                   # the other side G(-1; q); the second term of p(n)
-                     225: 'Odd-even partitions',
+                     225: 'Odd-even partitions',                                   # the arc at q = -1 at the level of the sixth roots
                      226: 'Odd-even partitions',                                   # the dual factor at q = -1, G(i; q) and G(-i; q) separately
-                     227: 'Odd-even partitions'}                                   # the recessive combination K_- at q = -1                                   # the arc at q = -1 at the level of the sixth roots
+                     227: 'Odd-even partitions',                                   # the recessive combination K_- at q = -1
+                     228: 'Odd-even partitions',                                   # the dual factor law at q = -1 on the leading exponential
+                     229: 'Odd-even partitions'}                                   # remainders with factorials for the dual factor law
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

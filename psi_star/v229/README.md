@@ -9,3 +9,4 @@ Script for `docs/addendum-v229.md`: the Laplace form of K₊ + i·K₋ at q = �
 - B (numerical): the lifts followed from the saddle end at P_±; c₀ times the integral of 𝔐 over the contour (Γ₋, the two lifts, Γ₊) against K₊ + i·K₋ from the series at 8 points (10⁻¹¹; |p| up to 0.56); the Laplace form with 𝔟_i by its series to ξ⁸⁰ (from the exact β_j): |ε|·e^{γ₀𝗄} ≈ 2.7·|τ|; the remainders of K₊ against e^{−γ₀𝗄} + J·𝔐_J for all J ≤ 60 (quotient at most 0.072).
 
 K_± are summed directly in ball arithmetic; the contour integral is taken in double precision from the logarithms of the products; the β_j come from the engine of `psi_star/v214/large_orders.py`.
+- `check_v229.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v229.txt`. With `cert_v229.py`.
