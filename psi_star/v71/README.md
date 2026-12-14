@@ -10,3 +10,4 @@ Requirements: Python 3, mpmath.
 | `sharp_b.py` | 60 digits (later remark in the addendum, after round 8 of the stress test): at R = e^{−ε}, ε = 0.4 … 0.015, the sum c(ε) = s₀(R) + (−R;R²)∞R^{1/8}N₂(u) of the two large terms of Lemma P35 (iii) stays bounded and oscillates, so δ of Theorem 62 (b) has the size of 1/ρ₊. Output in `sharp_b_log.txt`. | 20 s |
 
 `run_log.txt` is the complete output of `radial_rates.py`.
+- `check_v70_full.py`, `check_v71_full.py` (Claude Opus, 14 Dec 2026): complete independent checks of v70, v71; output in `run_log_check_v70_full.txt`, `run_log_check_v71_full.txt`.

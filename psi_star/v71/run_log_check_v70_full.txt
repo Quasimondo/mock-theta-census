@@ -1,0 +1,49 @@
+1. Lemma P31
+  tau = (0.3 + 0.8j): (a) E(tau) + sigma^2 Et(sigma)/2: 2.11e-31  ok
+      (a) h1(tau) - 2^(-3/2)(-i sigma)^(-3/2) h1t(sigma) (relative): 1.18e-30  ok
+      (c) K (h, g)(sigma) - (-h, g)(tau); K D(h, g)(sigma) - tau^2 D(-h, g)(tau): 3.02e-31  ok
+      E((a tau + b)/(c tau + d)) = (c tau + d)^2 E(tau) for (1, 0, 2, 1) in Gamma_0(2) (relative): 4.55e-31  ok
+      E((a tau + b)/(c tau + d)) = (c tau + d)^2 E(tau) for (1, 1, 2, 3) in Gamma_0(2) (relative): 1.15e-30  ok
+      E((a tau + b)/(c tau + d)) = (c tau + d)^2 E(tau) for (3, -1, 4, -1) in Gamma_0(2) (relative): 4.01e-31  ok
+  tau = (-1.2 + 0.7j): (a) E(tau) + sigma^2 Et(sigma)/2: 2.96e-31  ok
+      (a) h1(tau) - 2^(-3/2)(-i sigma)^(-3/2) h1t(sigma) (relative): 2.34e-30  ok
+      (c) K (h, g)(sigma) - (-h, g)(tau); K D(h, g)(sigma) - tau^2 D(-h, g)(tau): 2.77e-31  ok
+      E((a tau + b)/(c tau + d)) = (c tau + d)^2 E(tau) for (1, 0, 2, 1) in Gamma_0(2) (relative): 2.01e-31  ok
+      E((a tau + b)/(c tau + d)) = (c tau + d)^2 E(tau) for (1, 1, 2, 3) in Gamma_0(2) (relative): 2.72e-31  ok
+      E((a tau + b)/(c tau + d)) = (c tau + d)^2 E(tau) for (3, -1, 4, -1) in Gamma_0(2) (relative): 8.33e-31  ok
+  tau = (2.1 + 1.1j): (a) E(tau) + sigma^2 Et(sigma)/2: 1.36e-31  ok
+      (a) h1(tau) - 2^(-3/2)(-i sigma)^(-3/2) h1t(sigma) (relative): 1.73e-30  ok
+      (c) K (h, g)(sigma) - (-h, g)(tau); K D(h, g)(sigma) - tau^2 D(-h, g)(tau): 5.89e-31  ok
+      E((a tau + b)/(c tau + d)) = (c tau + d)^2 E(tau) for (1, 0, 2, 1) in Gamma_0(2) (relative): 3.45e-31  ok
+      E((a tau + b)/(c tau + d)) = (c tau + d)^2 E(tau) for (1, 1, 2, 3) in Gamma_0(2) (relative): 1.29e-30  ok
+      E((a tau + b)/(c tau + d)) = (c tau + d)^2 E(tau) for (3, -1, 4, -1) in Gamma_0(2) (relative): 6.96e-31  ok
+  (b) E(tau0) at tau0 = (-1 + i)/2 (E'(tau0) = 6.0979, |h1(tau0)| = 0.77981): 4.27e-31  ok
+  (b) the expansions: (E - 1)/q -> 24, (h1 - 1)/q -> 6 at tau = 4i, (Et - 1)/p -> 24, (p^(3/8) h1t - 1)/p -> -3 at sigma = 4i: 8.37e-5  ok
+2. Lemma P32 for (A_h, B_h)
+  tau = (0.3 + 0.8j): A, B rebuilt from alpha_j, beta_j: 6.25e-31  ok
+      alpha_0 = sqrt2 (-i tau)^(-1/2) beta_0(sigma), alpha_1 = sqrt2 (-i tau)^(-1/2) tau^2 beta_1(sigma): 1.91e-29  ok
+      alpha_1/h1 = c1 = (-20.0 - 4.5339214e-31j), alpha_0/(E h1) = c0 = (0.66666667 - 2.0149373e-32j): |c1 + 30 c0|: 3.29e-30  ok
+  tau = (-1.2 + 0.7j): A, B rebuilt from alpha_j, beta_j: 1.03e-30  ok
+      alpha_0 = sqrt2 (-i tau)^(-1/2) beta_0(sigma), alpha_1 = sqrt2 (-i tau)^(-1/2) tau^2 beta_1(sigma): 7.05e-29  ok
+      alpha_1/h1 = c1 = (-20.0 + 3.3931711e-30j), alpha_0/(E h1) = c0 = (0.66666667 - 1.0840643e-31j): |c1 + 30 c0|: 6.32e-30  ok
+  leading coefficients at sigma = 5i: b = (1.0 + 0.0j), p^(3/8) beta_0 = (0.0833336 + 0.0j) (b/12), p^(3/8) beta_1 = (5.0 + 0.0j) (5b): 1.51e-6  ok
+3. Theorem 60
+  tau = (0.3 + 0.8j): (F), (Psi), and both with c (A_h, B_h) added (|M| = 1.06): 1.73e-30  ok
+  tau = (-1.2 + 0.7j): (F), (Psi), and both with c (A_h, B_h) added (|M| = 0.949): 3.41e-30  ok
+  tau = (2.1 + 1.1j): (F), (Psi), and both with c (A_h, B_h) added (|M| = 0.825): 2.03e-30  ok
+  leading coefficients (A^f: 1.0, 1.0; B^F: 2.3e-14 (no constant term), 1.0; A^psi: 2.0, 4.5e-14 (psi_0 = q + ...); B^phi: 1.0, phi_1(-p)/(-p) = 1.0) -> 1, 1, 0, 1 and 2, 0, 1, -1 (B^phi_2 starts with p^(-49/120) (-p) = -p^(71/120))
+4. Corollary K (a)
+  sigma = (0.2 + 0.9j): diag(1,-1) B_h(sigma) - D0 u(sigma+1)/12; B^phi(sigma) - D0 Phi~(sigma+1): 3.44e-31  ok
+  sigma = (-0.6 + 1.3j): diag(1,-1) B_h(sigma) - D0 u(sigma+1)/12; B^phi(sigma) - D0 Phi~(sigma+1): 1.81e-30  ok
+  sigma = (1.4 + 0.7j): diag(1,-1) B_h(sigma) - D0 u(sigma+1)/12; B^phi(sigma) - D0 Phi~(sigma+1): 3.84e-30  ok
+5. Lemma P33 and the constant of Theorem 61 (b)
+  r = 0.2, alpha = (2.0 + 3.0j): alpha L(r, alpha) - turned integral (|alpha L| = 2.1338 <= C_r = 11.165): 3.94e-31  ok
+  r = 0.2, alpha = (0.5 - 4.0j): alpha L(r, alpha) - turned integral (|alpha L| = 2.2641 <= C_r = 11.165): 1.32e-19  ok
+  r = 0.2, alpha = (40.0 + 25.0j): alpha L(r, alpha) - turned integral (|alpha L| = 4.8569 <= C_r = 11.165): 9.86e-32  ok
+  r = 0.2: (alpha L - C_r)/(pi/3) at |alpha| = 1.04e4: 0.254
+  r = 0.4, alpha = (2.0 + 3.0j): alpha L(r, alpha) - turned integral (|alpha L| = 1.7949 <= C_r = 2.6356): 0.0  ok
+  r = 0.4, alpha = (0.5 - 4.0j): alpha L(r, alpha) - turned integral (|alpha L| = 1.9398 <= C_r = 2.6356): 2.62e-20  ok
+  r = 0.4, alpha = (40.0 + 25.0j): alpha L(r, alpha) - turned integral (|alpha L| = 2.4721 <= C_r = 2.6356): 1.23e-32  ok
+  r = 0.4: (alpha L - C_r)/(pi/3) at |alpha| = 1.04e4: 0.000991
+  Theorem 61 (b): (sqrt15/30) S (sec 4pi/15 + sec pi/15, sec 7pi/15 + sec 2pi/15) - (1, -1): 1.2e-30  ok
+ALL OK  (13 s)
