@@ -9,7 +9,9 @@ with `Q = s²`.
 Status of the formalisation (updated the same day): Theorem 213 is formalised without conditions
 (`theorem213` in `lean/MockTheta/Kronecker.lean`), together with Lemma P207 (ii), (iii) of v195,
 Lemmas P214 (i), P215 (a) (with L), P215 (b) of v200, and Theorem 212, Lemmas P216, P217, P218 of
-v201. Lemma P216 has a new, purely formal proof (note 5). See `lean/PLAN.md`, order item 5.
+v201. Lemma P216 has a new, purely formal proof (note 5). With it Theorem 103 of v96
+(`theorem103`), Corollary 56 of v195 and Corollary 64 of v201 are formalised as well
+(note 6). See `lean/PLAN.md`, order item 5.
 
 ## 1. Lemma P217 (b) without Lemma P214 (i)
 
@@ -137,6 +139,46 @@ text. Its last step, the symmetry of L(sz)L(s/z), is the swap of the double sum
 
 Lean: `hasSum_U`, `ε_rec`, `uT_rec`, `hasSum_uT`, `wT_rec`, `φT_rec`, `dT_eq_zero`,
 `lemmaP216`, `lemmaP217_a`, `theorem213` in `lean/MockTheta/Kronecker.lean`.
+
+## 6. Corollary 56 of v195 without Schur's polynomials or limits
+
+**Statement.** H·A′₀ + G·A′₋₁ = 2𝔇 + 2𝔭 − 1, with g, h, p and 𝔭 as in v195.
+
+The text identifies g_κ and h_κ with Schur's polynomials, uses their limits g_κ → G, h_κ → H,
+and passes to the limit κ → ∞ in a_κ + κ → ½ + 𝔇. A shorter route replaces each limit by a
+congruence modulo Q^k for every k.
+
+**The functional equation.** Let G(x) = Σ_n xⁿQ^{n²}/(Q)_n and G_m = G(Q^m), so G = G₀ and H = G₁.
+Since (1 − Qⁿ)/(Q)_n = 1/(Q)_{n−1},
+
+    G(x) − G(xQ) = Σ_{n≥1} xⁿQ^{n²}/(Q)_{n−1} = xQ·G(xQ²),   that is   G_m = G_{m+1} + Q^{m+1}G_{m+2}.
+
+**G and H through g and h.** For every κ ≥ 0,
+
+    G = g_{κ+1}·G_κ + Q^κ·g_κ·G_{κ+1},      H = h_{κ+2}·G_{κ+1} + Q^{κ+1}·h_{κ+1}·G_{κ+2}.
+
+Both hold at κ = 0, since g₁ = 1, g₀ = 0, h₂ = 1, h₁ = 0. For the step, insert the functional
+equation for the first term and use g_{κ+2} = g_{κ+1} + Q^κg_κ (resp. the recurrence for h).
+Since G_m = 1 + O(Q^{m+1}), this gives
+
+    G ≡ g_{κ+1}  (mod Q^κ),      H ≡ h_{κ+2}  (mod Q^{κ+1}).
+
+This is the limit statement for Schur's polynomials with an explicit rate. The explicit form
+g_{κ+1} = Σ_n Q^{n²}[κ − n; n] is not needed.
+
+**The corollary.** By Lemma P207 (ii), A′_{−κ} = g_κA′₋₁ + h_κA′₀ − 2p_κ (induction, two steps).
+By Lemma P207 (iii), −A′_{−κ} = 2κ − 1 − 2𝔇 + O(Q^{κ−1}). From the recurrence for p,
+p_κ − (κ − 1) = Σ_{j<κ−1} Q^jp_j, so 𝔭 − (p_κ − κ + 1) = O(Q^{κ−1}). Put these together with the
+two congruences at index κ (G ≡ g_κ, H ≡ h_κ mod Q^{κ−1}):
+
+    H·A′₀ + G·A′₋₁ − (2𝔇 + 2𝔭 − 1) = O(Q^{κ−1})   for every κ ≥ 2,
+
+so the left side is 0. There is no division by 2, so the corollary holds over any field. (The
+consequence Corollary 64, H·P₁ + G·P₃ = ½ − 𝔇 − 𝔭, needs 2 ≠ 0, as it does on paper.)
+
+Lean: `Gm_rec`, `G_eq`, `H_eq`, `G_cong`, `H_cong`, `Ap_gh`, `frakp_cong`, `corollary56`,
+`corollary64` in `lean/MockTheta/Corollary64.lean`; `theorem103` in
+`lean/MockTheta/Theorem103.lean`.
 
 ## Applied
 
