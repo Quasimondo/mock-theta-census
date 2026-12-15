@@ -70,3 +70,4 @@ public import MockTheta.ForMathlib.ValuedNonarchimedean
 public import MockTheta.Theorem213
 public import MockTheta.EulerDeriv
 public import MockTheta.LemmaP207iii
+public import MockTheta.LemmaP217
