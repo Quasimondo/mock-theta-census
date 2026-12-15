@@ -161,7 +161,8 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
 | Theorem 215 (v205), closed form | `MockTheta.ZS.theorem215` in `MockTheta/Theorem215.lean` | `h_κ = 2(Q²; Q²)∞·Q^κ·(−1; Q)_κ·(−Q^{κ+1}; Q²)∞`, any field; Lemma P226 at `β = −1`, (O) of v151, Lebesgue's identity (`hasSum_lebesgue`, proved as in v205). |
 | Theorem 215 (v205), special forms | `MockTheta.ZS.theorem215_special` in `MockTheta/Theorem215.lean` | `h₀ = 2(−Q; −Q)∞`, `h_{2m}` (`m ≥ 1`), `h_{2m+1}`. |
 | Theorem 215 (v205) | `MockTheta.ZS.theorem215_whole` in `MockTheta/Theorem215.lean` | Closed form, recurrence and special forms together. |
-| Corollary 68 (v205), first form | `MockTheta.RS.corollary68` in `MockTheta/Corollary68.lean` | `2 ≠ 0`: `Σ_ρ C_{ℓ,ρ}𝔑_{r,ρ}[h] = Σ_{n∈ℤ} Q^{n²/2}(b_β(n + r − 1) − b_β(n − r − 1))` for all `k ≥ 1`, `1 ≤ ℓ ≤ k`, `r ∈ ℤ`, by `hasSum_kappa` with `F = E·ϑ` and Lemma P137 (ii); the second form (sum over `t`, `ε`) not formalised. |
+| Corollary 68 (v205), first form | `MockTheta.RS.corollary68` in `MockTheta/Corollary68.lean` | `2 ≠ 0`: `Σ_ρ C_{ℓ,ρ}𝔑_{r,ρ}[h] = Σ_{n∈ℤ} Q^{n²/2}(b_β(n + r − 1) − b_β(n − r − 1))` for all `k ≥ 1`, `1 ≤ ℓ ≤ k`, `r ∈ ℤ`, by `hasSum_kappa` with `F = E·ϑ` and Lemma P137 (ii). |
+| Corollary 68 (v205), second form | `MockTheta.RS.corollary68_ii` in `MockTheta/Corollary68.lean` | `Σ_t Σ_{ε=±1} ε(−1)ᵗQ^{((Pt+εℓ)²−ℓ²)/(2P)+(ℓ−1)/2}(Q^{(Pt+εℓ−r)²/2} − Q^{(Pt+εℓ+r)²/2})`, by reindexing `n + r = Pt + εℓ` where `b_β ≠ 0`; both forms together are `corollary68_whole`. |
 | Lemma P134 (v150) | `MockTheta.RS.lemmaP134` in `MockTheta/LemmaP134.lean` | In `K[[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`, for all `k ≥ 1`, `0 ≤ j ≤ k`, `1 ≤ ℓ ≤ k` (`P = 2k + 1`, `α = P − 2j`, `β = P − 2ℓ`); `𝒩⁻` with `p = 2k + 3`, `p′ = P` as `tsum` over `ℤ²` (`NminusG`, which is `Nminus` for `k = 1`), `b_β` with its exponent as `((m + 1)² − ℓ²)/P + ℓ − 1` (`bβ`). The folding as for Lemma P130, with the residues of `m + 1` mod `P`. Remark 3 is not stated. |
 | Lemma P135 (ii) (v151) | `MockTheta.RS.lemmaP135_ii` in `MockTheta/LemmaP135.lean` | In `K[z, z⁻¹][[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`; `μ_{N,κ} = CT[Θ·H_κ·z^N]` (`μ`), `[κ; (κ+t)/2]` as `gb` (0 off parity or for `|t| > κ`), `1/(Q)_κ` as `Pinv`; the sum written over `κ ≤ |N|` (the rest vanish by the first statement). Via orthogonality of the `H_κ` against `Θ` and the expansion `z^N + z^{−N} = Σ_κ μ_{N,κ}H_κ/(Q)_κ` (`expand_z`). (iv) not yet. |
 | Lemma P135 (i) (v151) | `MockTheta.RS.lemmaP135_i` in `MockTheta/LemmaP135.lean` | In `K((s))`, `Q = s²`, `K` any field, `1 ≤ ρ ≤ k`; `X̃_κ(r, ρ)` written directly at `1/Q` (`Xt`, the finitized character of v143), `Y_κ(r, ρ)` (`Y`), both as sums over `|j| ≤ κ + |r| + |ρ|` (the other terms vanish: `Xt_win`, `Y_win`). The identity for `κ ≡ ρ − r mod 2`; for the other parity both are `0`. Integer coefficients as `Y = P(Q)`, `P ∈ ℤ[q]`. Via `[n; m]_{1/q} = q^{−m(n−m)}[n; m]_q` (`qChoose_inv`). |
@@ -236,7 +237,7 @@ Each stage uses only what the earlier stages provide.
    Then Lemma P224 and Corollary 65 of v203: the formal Bailey transform `𝒯` and `𝒯ψ_r = D_r`
    (Observation M80 of v202, `MockTheta/LemmaP224.lean`).
    Then v205: Theorem 215 (the homogeneous solutions `h_κ` in closed form, with Lemma P226 at
-   `β = −Q^j` and Lebesgue's identity), Observation M81 of v203, and Corollary 68 in its first form
+   `β = −Q^j` and Lebesgue's identity), Observation M81 of v203, and Corollary 68 (both forms)
    (`MockTheta/Theorem215.lean`, `MockTheta/Corollary68.lean`).
    Lemma P224 and Corollary 65 of v203, the formal Bailey transform (`MockTheta/LemmaP224.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,

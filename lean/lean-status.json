@@ -3053,9 +3053,10 @@
    "v": 205,
    "kind": "Corollary",
    "label": "68",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "first form": "proved"
+    "first form": "proved",
+    "second form": "proved"
    },
    "decls": [
     {
@@ -3065,6 +3066,22 @@
      "file": "lean/MockTheta/Corollary68.lean",
      "line": 98,
      "scope": "**Corollary 68** (v205): for every `k ≥ 1`, `1 ≤ ℓ ≤ k` and every integer `r`, `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ}[h] = Σ_{n∈ℤ} Q^{n²/2}·(b_β(n + r − 1) − b_β(n − r − 1))`."
+    },
+    {
+     "name": "MockTheta.RS.corollary68_ii",
+     "part": "second form",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary68.lean",
+     "line": 224,
+     "scope": "**Corollary 68** (v205), the second form: the theta series of `corollary68` is `Σ_{t∈ℤ} Σ_{ε=±1} ε(−1)ᵗQ^{((Pt+εℓ)² − ℓ²)/(2P) + (ℓ−1)/2}·(Q^{(Pt+εℓ−r)²/2} − Q^{(Pt+εℓ+r)²/2})`."
+    },
+    {
+     "name": "MockTheta.RS.corollary68_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary68.lean",
+     "line": 258,
+     "scope": "**Corollary 68** (v205), both forms."
     }
    ]
   },
