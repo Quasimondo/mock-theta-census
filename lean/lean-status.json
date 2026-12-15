@@ -2363,6 +2363,7 @@
    "label": "P215",
    "status": "partial",
    "parts": {
+    "a": "proved",
     "a, with L": "proved",
     "b": "proved"
    },
@@ -2382,6 +2383,32 @@
      "file": "lean/MockTheta/LemmaP215a.lean",
      "line": 187,
      "scope": "**Lemma P215 (a)** of v200, with `L` in place of `L̃` (as in the proof of Theorem 212 of v201): for `κ ≥ 1`, `Q^{−κ}y_κ = Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}·e_{κ,j}·(Φ(κ + 2j) + Ψ(κ + 2j))`, where `(Q)∞²Φ(N)`, `(Q)∞²Ψ(N)` are the `φ_L(N)`, `ψ_L(N)` of Lemma P218."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP215_aG",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem210.lean",
+     "line": 41,
+     "scope": "**Lemma P215 (a)** (v200): for `κ ≥ 1`, `(Q)∞²·η_κ = Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}·e_{κ,j}·(φ(κ + 2j) + ψ(κ + 2j))`, here for any coefficient sequence `c` in place of `γ̃`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 210",
+   "v": 200,
+   "kind": "Theorem",
+   "label": "210",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.theorem210",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem210.lean",
+     "line": 151,
+     "scope": "**Theorem 210** (v200): `η_κ = Q^{−κ}ỹ_κ = κ − 2𝔇(Q²) + O(Q^κ)` for every `κ ≥ 1`."
     }
    ]
   },
