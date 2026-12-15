@@ -2311,6 +2311,35 @@
    ]
   },
   {
+   "id": "Lemma P209",
+   "v": 196,
+   "kind": "Lemma",
+   "label": "P209",
+   "status": "partial",
+   "parts": {
+    "i, j ≤ −2": "proved",
+    "iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP209_i",
+     "part": "i, j ≤ −2",
+     "status": "proved",
+     "file": "lean/MockTheta/LatticeA.lean",
+     "line": 125,
+     "scope": "**Lemma P209 (i)** (v196) at `j = −κ − 2`: `𝒜_{−κ−2} = (1 + Q^κ)·𝒜_{−κ} − 2` for every `κ ≥ 0`. By `Ω′(K + 2) = Q^{K+2}(Ω′(K) + 2)` and summation by parts, as in v196."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP209_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/LatticeA.lean",
+     "line": 268,
+     "scope": "**Lemma P209 (iii)** (v196), with the even case (Lemma P204 of v195 in base `Q²`, through Lemma P209 (ii)) proved in the same way: `−𝒜_{−κ} = κ − 2𝔇(Q²) + O(Q^{κ−1})` for every `κ ≥ 1` (for odd `κ` this is `𝒜_{−κ} = −κ + 2𝔇(Q²) + O(Q^{κ−1})`, that is (iii))."
+    }
+   ]
+  },
+  {
    "id": "Lemma P212",
    "v": 199,
    "kind": "Lemma",
@@ -2463,6 +2492,24 @@
      "file": "lean/MockTheta/Theorem210.lean",
      "line": 152,
      "scope": "**Theorem 210** (v200): `η_κ = Q^{−κ}ỹ_κ = κ − 2𝔇(Q²) + O(Q^κ)` for every `κ ≥ 1`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 211",
+   "v": 200,
+   "kind": "Theorem",
+   "label": "211",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.theorem211",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LatticeA.lean",
+     "line": 339,
+     "scope": "**Theorem 211** (v200): `ỹ_κ = −Q^κ·𝒜_{−κ} = −2V_{−κ}` for every `κ ≥ 0`."
     }
    ]
   },
