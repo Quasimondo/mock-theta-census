@@ -3141,6 +3141,125 @@
      "scope": "**Theorem 215** (v205), whole: the closed form (`theorem215`), the recurrence `h_{κ+2} = (Q² + Q^{κ+2})·h_κ` (`observationM81`) and the special forms (`theorem215_special`)."
     }
    ]
+  },
+  {
+   "id": "Corollary 69",
+   "v": 206,
+   "kind": "Corollary",
+   "label": "69",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V206.corollary69",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem216.lean",
+     "line": 901,
+     "scope": "**Corollary 69** (v206): `A₀ = −2W₂(Q)` and `B₀ = 2L(Q)`; and `B₁ = −2W₂ − 2L`, `A₁ = Q(2 + 2W₂ + 4L)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P227",
+   "v": 206,
+   "kind": "Lemma",
+   "label": "P227",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V206.lemmaP227",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem216.lean",
+     "line": 196,
+     "scope": "**Lemma P227** (v206): `(1 + Q^l)·T_l = T_{l−1} − Q^l·(Q)_{l−1}` for `l ≥ 1`, and `T₀ = −σ*(Q)/2`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P228",
+   "v": 206,
+   "kind": "Lemma",
+   "label": "P228",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V206.lemmaP228",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem216.lean",
+     "line": 318,
+     "scope": "**Lemma P228** (v206): `(1 − a)·R(a) = R(aQ²) − aQ/(1 − aQ)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P229",
+   "v": 206,
+   "kind": "Lemma",
+   "label": "P229",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V206.lemmaP229",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem216.lean",
+     "line": 628,
+     "scope": "**Lemma P229** (v206): `W₂(Q) = −2R(−1)`, that is `Σ_{n≥1} (−1; Q²)_n(−Q)ⁿ/(Q; Q²)_n = −2Σ_{n≥0} Q^{n+1}(Q²; Q²)_n/(−Q; Q²)_{n+1}`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P230",
+   "v": 206,
+   "kind": "Lemma",
+   "label": "P230",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V206.lemmaP230",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem216.lean",
+     "line": 836,
+     "scope": "**Lemma P230** (v206): for every integer `j`, (I) `B_j + B_{j+1} = A_j`; (II) `A_{j+1} = Q^{j+1}·(2 + B_j − B_{j+1})`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 216",
+   "v": 206,
+   "kind": "Theorem",
+   "label": "216",
+   "status": "partial",
+   "parts": {
+    "sum of tails": "proved",
+    "the two sums of tails": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V206.theorem216_tails",
+     "part": "sum of tails",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem216.lean",
+     "line": 518,
+     "scope": "**Theorem 216** (v206), the sum-of-tails form: `R(a) = −σ*(Q)/(2(a; Q²)∞) − Σ_{i≥0} aQ^{2i+1}/((1 − aQ^{2i+1})(a; Q²)_{i+1})`."
+    },
+    {
+     "name": "MockTheta.V206.theorem216_two_tails",
+     "part": "the two sums of tails",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem216.lean",
+     "line": 949,
+     "scope": "**Theorem 216** (v206), the two sums of tails (§0 item 5): `L(Q)·(−Q; Q²)∞ = −σ*(Q)/2 + Σ_i Q^{2i+2}(−Q^{2i+3}; Q²)∞/(1 + Q^{2i+2})` and `W₂(Q)·(−Q²; Q²)∞ = σ*(Q)/2 − Σ_i Q^{2i+1}(−Q^{2i+2}; Q²)∞/(1 + Q^{2i+1})`."
+    }
+   ]
   }
  ]
 }
