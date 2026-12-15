@@ -33,7 +33,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 LEAN = os.path.join(ROOT, "lean")
 OUT = os.path.join(LEAN, "lean-status.json")
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
-TAG = re.compile(r"\[formalises:\s*v(\d+)\s+(Theorem|Lemma|Proposition|Corollary|Observation|Conjecture)\s+([^\s\]()]+)\s*(?:\(([^)]+)\))?\s*\]")
+TAG = re.compile(r"\[formalises:\s*v(\d+)\s+(Theorem|Lemma|Proposition|Corollary|Observation|Conjecture)\s+([^\s\]()]+)\s*(?:\(((?:[^()\n]|\([^()\n]*\))+)\))?\s*\]")
+TAG_START = re.compile(r"\[formalises:")
 DOC_DECL = re.compile(r"/--(.*?)-/\s*(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable)\s+)*(theorem|lemma|def|abbrev)\s+([^\s(:{\[]+)", re.S)
 
 def lake():
@@ -64,6 +65,10 @@ def collect():
         for m in DOC_DECL.finditer(text):
             doc, name = m.group(1), m.group(3)
             tags = TAG.findall(doc)
+            if len(tags) != len(TAG_START.findall(doc)):
+                line = text.count("\n", 0, m.start(2)) + 1
+                sys.exit(f"{os.path.relpath(path, ROOT)}:{line}: a [formalises: ...] tag does not parse"
+                         " (part names may nest parentheses one level deep)")
             if not tags: continue
             ns = ns_at(marks, m.start())
             full = f"{ns}.{name}" if ns else name

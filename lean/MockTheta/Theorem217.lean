@@ -1575,7 +1575,7 @@ Scope: in `K[[q]]` (`q = X`), `K` any field, with `M₃` the series of v206 (`M3
 (2.16) as the hypothesis `h216` (literature, not proved here); the cone sum over `ℤ²` with integer
 weights `2`, `1`, `0` equals `4M₃`.
 
-[formalises: v207 Corollary 70 (M₃ = ½𝒩⁺, given Lovejoy 2.16)] -/
+[formalises: v207 Corollary 70 (M₃ = ½𝒩⁺, given (2.16))] -/
 theorem corollary70_plus (h216 : HasSum L216 (M3 : K⟦X⟧)) : HasSum conePlus (4 * M3 : K⟦X⟧) := by
   set A : ℤ × ℤ → K⟦X⟧ := fun q ↦ if 1 ≤ q.1 ∧ q.2.natAbs < q.1 then tP q else 0
   set E : ℤ × ℤ → K⟦X⟧ := fun q ↦ if 1 ≤ q.1 ∧ q.2 = q.1 then tP q else 0

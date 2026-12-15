@@ -3240,9 +3240,18 @@
    "status": "partial",
    "parts": {
     "sum of tails": "proved",
-    "the two sums of tails": "proved"
+    "the two sums of tails": "proved",
+    "Φ(a) = R(a), for every a": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V206.theorem216",
+     "part": "Φ(a) = R(a), for every a",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem216.lean",
+     "line": 479,
+     "scope": "**Theorem 216** (v206), first part: `Φ(a) = R(a)`, and `R(a) = Σ_l Φ_l·a^l` with `Φ_l = T_l/(Q)_l`."
+    },
     {
      "name": "MockTheta.V206.theorem216_tails",
      "part": "sum of tails",
@@ -3268,13 +3277,13 @@
    "label": "70",
    "status": "proved",
    "parts": {
-    "M₃ = ½𝒩⁺, given Lovejoy 2.16": "proved",
+    "M₃ = ½𝒩⁺, given (2.16)": "proved",
     "M₃ at q = 1/Q, term by term": "proved"
    },
    "decls": [
     {
      "name": "MockTheta.V207.corollary70_plus",
-     "part": "M₃ = ½𝒩⁺, given Lovejoy 2.16",
+     "part": "M₃ = ½𝒩⁺, given (2.16)",
      "status": "proved",
      "file": "lean/MockTheta/Theorem217.lean",
      "line": 1579,
