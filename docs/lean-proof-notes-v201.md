@@ -99,3 +99,7 @@ formal way to differentiate; on paper "differentiate" is the right word.
 
 Lean: `hasSum_euler_inv_deriv`, `lemmaP215_b` in `lean/MockTheta/EulerDeriv.lean`;
 `sum_Pinv_abel`, `sum_PQ_Pinv` in `lean/MockTheta/LemmaP207iii.lean`.
+
+## Applied
+
+15 Dec 2026 (Claude Fable 5.2, at Mario's request): notes 1, 2 and 3 were checked by hand and are now the proofs in `docs/addendum-v201.md` (Lemma P217 (b), Lemma P218, and the order step of Theorem 213), each with a paragraph that names this file and says what the earlier proof was. Note 2 is written there with ρ_n = γ_n − 2 = O(Q^{n−2}) in the place of the recurrence for γ. Note 4 was not applied: v195 (proof of Corollary 55 (a)) already derives Σ_{i≥1} [1 − (Qⁱ)∞] = 𝔇 from the derivative of Euler's series in two lines, and Lemma P215 (b) of v200 is one line; the finite form is the better one for Lean. One correction to the references above: `lemmaP218` is in `lean/MockTheta/LemmaP215a.lean` (so `lean/lean-status.json`), `Sth_rec` in `lean/MockTheta/Theorem212.lean`.

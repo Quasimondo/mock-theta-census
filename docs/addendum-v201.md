@@ -57,11 +57,13 @@ With t = sz: E(z) = 1/ϑ(t) and Θ(z) = (Q)∞(t²/Q)∞(Q/t²)∞ = (Q)∞(1 �
 
 L(sz)² contains only the powers z², z³, …, so the first constant term is 0. L(sz)·L(s/z) is symmetric under z → 1/z, so its coefficients of z and z⁻¹ are equal and the second constant term is 0.
 
-(b) (Q^{N+1})∞ = (Q)∞/(Q)_N, so A′_{−κ} = (Q)∞·Σ_{K≥−κ} Ω′(K)/(Q)_{K+κ} and
+(b) (Q^{N+1})∞ = (Q)∞/(Q)_N, so A′_{−κ} = (Q)∞·Σ_{K≥−κ} Ω′(K)/(Q)_{K+κ}, and with N = K + κ
 
-    Σ_κ Q^κA′_{−κ}/(Q)_κ = (Q)∞·Σ_{K∈ℤ} Ω′(K)·c_K,        c_K = Σ_{κ≥max(0,−K)} Q^κ/((Q)_κ(Q)_{K+κ})
+    Σ_κ Q^κA′_{−κ}/(Q)_κ = (Q)∞·Σ_{κ,N≥0} F(κ, N),        F(κ, N) = Q^κ·Ω′(N − κ)/((Q)_κ(Q)_N).
 
-(for a fixed power of Q only finitely many pairs (κ, K) contribute: the term has order at least κ, and at least κ + K for K ≥ 1). By Lemma P214 (i) of v200, c_K = S(K)/(Q)∞² for K ≥ 0, and for K = −r < 0, with κ = r + b, c_{−r} = Q^r·S(r)/(Q)∞². Ω′(0) = 0, and for r ≥ 1: Ω′(r) = Q^r·γ_r (a = b + 1: (b + 1)(r − b) = r + b(r − 1 − b)) and Ω′(−r) = −γ_r (the oriented sum; a = −b: (−b)(1 − r + b) = b(r − 1 − b)). So the sum is (1/(Q)∞)·Σ_{r≥1} (Q^rγ_r·S(r) − γ_r·Q^rS(r)) = 0. ∎
+Ω′(0) = 0, and for r ≥ 1: Ω′(r) = Q^r·γ_r (a = b + 1: (b + 1)(r − b) = r + b(r − 1 − b)) and Ω′(−r) = −γ_r (the oriented sum; a = −b: (−b)(1 − r + b) = b(r − 1 − b)). So F(κ, N) has order at least max(κ, N) (for a fixed power of Q only finitely many pairs contribute, and the double sum may be rearranged), and F is antisymmetric: F(κ, κ) = 0, and for N = κ + r, r ≥ 1: Q^κ·Ω′(N − κ) = Q^κ·Q^rγ_r = Q^Nγ_r = −Q^N·Ω′(κ − N), with the same denominator, so F(κ, N) = −F(N, κ). The sum over all pairs is therefore 0. ∎
+
+*On this proof of (b).* It is the one found by the Lean instance while formalising the lemma (`MockTheta.ZS.lemmaP217_b` with `Ωp_anti`, `hasSum_F217` in `lean/MockTheta/LemmaP217.lean`; `docs/lean-proof-notes-v201.md`, note 1) and it is checked in Lean. The proof written here before (in the release 2.0.0, and the one read by the second instance and in the stress tests) summed over K first, with c_K = Σ_κ Q^κ/((Q)_κ(Q)_{K+κ}) evaluated by Lemma P214 (i) of v200 as S(K)/(Q)∞² and Q^rS(r)/(Q)∞²; the cancellation Q^rγ_r·S(r) − γ_r·Q^rS(r) is the same one, but the inner sums need not be evaluated, and Lemma P214 (i) is not used.
 
 *Remark.* (b) is the symmetry of 1/((t)∞(Q/t)∞) under t → Q/t against the antisymmetry of Σ_K Ω′(K)t^{−K} = L(Q/t) − L(t). By Lemma P216 the same function L(t) − L(Q/t) is the theta quotient on the other side.
 
@@ -69,7 +71,19 @@ L(sz)² contains only the powers z², z³, …, so the first constant term is 0.
 
 **Lemma P218 (proved).** Let φ_L(N) = (Q)∞²·s^{−N}·[z^N](E(z)L(sz)) for N ≥ 1 and ψ_L(N) = (Q)∞²·s^{−N}·[z^{−N}](E(z)L(sz)) for N ≥ 0. Then φ_L(N) = 2N − 1 + 𝔇 + O(Q^{N−1}) and ψ_L(N) = 𝔇 + O(Q^{N+2}).
 
-*Proof.* As Lemma P214 (ii), (iii) of v200, with γ in place of γ̃: φ_L(N) = Σ_{n=1}^{N} γ_n·S(N − n) + Σ_{d≥1} γ_{N+d}·Q^d·S(d) and ψ_L(N) = Σ_{n≥1} γ_n·Qⁿ·S(N + n). Here γ₁ = 1 and γ_n = 2 + ρ_n for n ≥ 2 with ρ_n = Σ_{b=1}^{n−2} Q^{b(n−1−b)} = O(Q^{n−2}), and Σ_{n≥2} ρ_n = Σ_{b,c≥1} Q^{bc} = 𝔇. The part with j = 0 of the first sum is Σ_{n=1}^{N} γ_n = 2N − 1 + 𝔇 + O(Q^{N−1}). The part with j ≥ 1 is (−1)ʲQ^{j(j+1)/2}·Σ_{d=0}^{N−1} γ_{N−d}Q^{jd} = 2·(−1)ʲQ^{j(j+1)/2}/(1 − Qʲ) + O(Q^{N−1}). The second sum is 2·Σ_{d≥1} Q^dS(d) + O(Q^N) = −2·Σ_{i≥1} (−1)ⁱQ^{i(i+1)/2}/(1 − Qⁱ) + O(Q^N), which cancels the parts with j ≥ 1. And ψ_L(N) = L(Q) + O(Q^{N+2}), L(Q) = Σ_{a,b≥0} Q^{(a+1)(b+1)} = 𝔇. ∎
+*Proof.* As in Lemma P214 (ii), (iii) of v200, with γ in place of γ̃: φ_L(N) = Σ_{n=1}^{N} γ_n·S(N − n) + Σ_{d≥1} γ_{N+d}·Q^d·S(d) and ψ_L(N) = Σ_{n≥1} γ_n·Qⁿ·S(N + n). Here γ₁ = 1 and γ_n = 2 + ρ_n for n ≥ 2 with ρ_n = Σ_{b=1}^{n−2} Q^{b(n−1−b)} = O(Q^{n−2}), and Σ_{n≥2} ρ_n = Σ_{b,c≥1} Q^{bc} = 𝔇.
+
+*The identity S(i) = 1 − Q^{i+1}·S(i + 1) for i ≥ 0.* In S(i) = Σ_{j≥0} (−1)ʲQ^{j(j+1)/2+ij} the term j = 0 is 1, and with j = j′ + 1: (j′ + 1)(j′ + 2)/2 + i(j′ + 1) = (i + 1) + j′(j′ + 1)/2 + (i + 1)j′. In particular S(i) = 1 + O(Q^{i+1}).
+
+*φ_L.* Apply the identity to every S(N − n) of the first sum and put d = N − n + 1:
+
+    φ_L(N) = Σ_{n=1}^{N} γ_n + Σ_{d≥1} (γ_{N+d} − [d ≤ N]·γ_{N+1−d})·Q^d·S(d).
+
+Every term of the second sum is O(Q^{N−1}): for d ≤ N − 1 both indices are at least 2 and γ_{N+d} − γ_{N+1−d} = ρ_{N+d} − ρ_{N+1−d} = O(Q^{N−1−d}), which the factor Q^d brings to O(Q^{N−1}); for d ≥ N the factor Q^d is enough. And Σ_{n=1}^{N} γ_n = 1 + 2(N − 1) + Σ_{n=2}^{N} ρ_n = 2N − 1 + 𝔇 + O(Q^{N−1}).
+
+*ψ_L.* ψ_L(N) = Σ_{n≥1} γ_nQⁿ·(1 + O(Q^{N+n+1})) = L(Q) + O(Q^{N+3}), and L(Q) = Σ_{a,b≥0} Q^{(a+1)(b+1)} = 𝔇. (One order better than stated; the statement is kept.) ∎
+
+*On this proof.* The termwise cancellation through S(i) = 1 − Q^{i+1}S(i + 1) was found by the Lean instance (`Sth_rec` in `lean/MockTheta/Theorem212.lean`, `MockTheta.ZS.lemmaP218` in `lean/MockTheta/LemmaP215a.lean`; `docs/lean-proof-notes-v201.md`, note 2; there with the recurrence γ_{m+2} = Q^mγ_m + 2 in the place of the ρ_n) and is checked in Lean. The proof written here before (in the release 2.0.0, read by the second instance and in the stress tests) expanded S over j, summed 2·(−1)ʲQ^{j(j+1)/2}/(1 − Qʲ) for the first sum, evaluated 2·Σ_{d≥1} Q^dS(d) for the second, and cancelled the two. The same shortening applies to Lemma P214 (ii) of v200 (there γ̃_n = 1 + ρ_n with ρ_n = O(Q^{n−1}), and the terms of the second sum are O(Q^N)); the text of v200 is left as it is.
 
 **Theorem 212 (proved).** Q^{−κ}·y_κ = 2κ − 1 − 2𝔇 + O(Q^{κ−1}) for every κ ≥ 1.
 
@@ -83,7 +97,7 @@ L(sz)² contains only the powers z², z³, …, so the first constant term is 0.
 
 *Proof.* *The recurrences.* y_{κ+2} = Q^{κ+2}·(y_κ + 2) + Q·y_{κ+1} for κ ≥ 0: this is part (γ) of the proof of Theorem 144 of v149 (Lemmas P126 to P129 there; it does not involve the cone sums). The sequence a_κ = −Q^κA′_{−κ} satisfies the same: Lemma P207 (ii) of v195 at j = −κ − 1 is A′_{−κ−2} = A′_{−κ−1} + Q^κA′_{−κ} − 2.
 
-Both sequences have order at least κ (y_κ by Lemma P215 (a) of v200, whose right side is a power series; A′_{−κ} is a power series by its definition), so δ_κ = Q^{−κ}·(y_κ − a_κ) is a power series, and δ_{κ+2} = δ_{κ+1} + Q^κ·δ_κ. Hence δ_κ = δ₀·h_κ + δ₁·g_κ.
+The difference d_κ = y_κ − a_κ satisfies d_{κ+2} = Q^{κ+2}·d_κ + Q·d_{κ+1}, and Q divides d₁ = 2Q·P₃ + Q·A′₋₁ (y₁ = 2Q·P₃ by Lemma P130 of v149). If Q^κ divides d_κ and Q^{κ+1} divides d_{κ+1}, then Q^{κ+2} divides d_{κ+2}; so by induction Q^κ divides d_κ for every κ, δ_κ = Q^{−κ}·d_κ is a power series, and δ_{κ+2} = δ_{κ+1} + Q^κ·δ_κ. (This step is from the Lean formalisation, `theorem213_of` in `lean/MockTheta/Theorem213.lean`; before, the order of y_κ was taken from Lemma P215 (a) of v200, which is now used only through Theorem 212.) Hence δ_κ = δ₀·h_κ + δ₁·g_κ.
 
 *First condition.* By Theorem 212 and Lemma P207 (iii) of v195, δ_κ = O(Q^{κ−1}) for κ ≥ 1. Since h_κ → H and g_κ → G: H·δ₀ + G·δ₁ = 0.
 
