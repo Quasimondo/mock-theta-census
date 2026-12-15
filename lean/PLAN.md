@@ -154,6 +154,8 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
 | Theorem 214 (v202) | `MockTheta.V152.theorem214_whole` in `MockTheta/Theorem214.lean` | The parts `k = 1` and `k ≥ 2` together. |
 | Lemma P223 (v203) | `MockTheta.V152.lemmaP223` in `MockTheta/LemmaP221.lean` | Over any field with `s` a unit: the closed form (`psiW`, Gaussian binomials `gb` by Pascal's rule) satisfies `ψ̃₀ = 0`, `ψ̃₁ = 1` and the recurrence of v202 (`psiW_rec`, coefficientwise by Pascal's rule and absorption, `cψ_rec`). |
 | Corollary 66 (v203) | `MockTheta.V152.corollary66` in `MockTheta/LemmaP221.lean` | In any field, `Q = s²`, every `r`: `Σ_t (−1)ᵗQ^{t²}(−Q; Q)_{r−1−2t}[r − 1 − t; t]_{Q²} = γ̃_r`; proved by a three-term recurrence of the summands, not from Lemmas P221 and P223. |
+| Lemma P224 (v203) | `MockTheta.V152.lemmaP224` in `MockTheta/LemmaP224.lean` | Over a field with `q ≠ 0`, `1 + q^{n+1} ≠ 0`; Laurent polynomials in `1/x` as polynomials in `y = 1/x`: (i) `𝒯 = Ψ∘Φ` (coordinates in the basis `W_{J,0}`, then `W_{J,0} ↦ I_{J,0}`) has `𝒯W_{j,j′} = I_{j,j′}` for all `j, j′` (by `(★)` for `W` and `I`) and is the only such linear map; (ii) `𝒯(𝒵_qψ) = (1/x + qx)·𝒯ψ`, proved on the basis `W_{J,0}` (`Zy_Wy`). |
+| Corollary 65 (v203) | `MockTheta.V152.corollary65` in `MockTheta/LemmaP224.lean` | `𝒯ψ_r = D_r` for every `r` (Observation M80 of v202), `ψ_r` by the recurrence of v203 in `y = 1/x`, `D_r = x^{1−r}Σ_{t<r}(qx²)ᵗ`. |
 | Lemma P134 (v150) | `MockTheta.RS.lemmaP134` in `MockTheta/LemmaP134.lean` | In `K[[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`, for all `k ≥ 1`, `0 ≤ j ≤ k`, `1 ≤ ℓ ≤ k` (`P = 2k + 1`, `α = P − 2j`, `β = P − 2ℓ`); `𝒩⁻` with `p = 2k + 3`, `p′ = P` as `tsum` over `ℤ²` (`NminusG`, which is `Nminus` for `k = 1`), `b_β` with its exponent as `((m + 1)² − ℓ²)/P + ℓ − 1` (`bβ`). The folding as for Lemma P130, with the residues of `m + 1` mod `P`. Remark 3 is not stated. |
 | Lemma P135 (ii) (v151) | `MockTheta.RS.lemmaP135_ii` in `MockTheta/LemmaP135.lean` | In `K[z, z⁻¹][[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`; `μ_{N,κ} = CT[Θ·H_κ·z^N]` (`μ`), `[κ; (κ+t)/2]` as `gb` (0 off parity or for `|t| > κ`), `1/(Q)_κ` as `Pinv`; the sum written over `κ ≤ |N|` (the rest vanish by the first statement). Via orthogonality of the `H_κ` against `Θ` and the expansion `z^N + z^{−N} = Σ_κ μ_{N,κ}H_κ/(Q)_κ` (`expand_z`). (iv) not yet. |
 | Lemma P135 (i) (v151) | `MockTheta.RS.lemmaP135_i` in `MockTheta/LemmaP135.lean` | In `K((s))`, `Q = s²`, `K` any field, `1 ≤ ρ ≤ k`; `X̃_κ(r, ρ)` written directly at `1/Q` (`Xt`, the finitized character of v143), `Y_κ(r, ρ)` (`Y`), both as sums over `|j| ≤ κ + |r| + |ρ|` (the other terms vanish: `Xt_win`, `Y_win`). The identity for `κ ≡ ρ − r mod 2`; for the other parity both are `0`. Integer coefficients as `Y = P(Q)`, `P ∈ ℤ[q]`. Via `[n; m]_{1/q} = q^{−m(n−m)}[n; m]_q` (`qChoose_inv`). |
@@ -225,6 +227,9 @@ Each stage uses only what the earlier stages provide.
    redone for any lattice values (`MockTheta/Corollary63.lean`). v200 is complete. Then v202:
    Lemmas P220–P222 and Theorem 214 (the middle rows, with `V_j` at `j > 0` from `(R₂)`), with
    Lemma P223 and Corollary 66 of v203 (`MockTheta/LemmaP221.lean`, `MockTheta/Theorem214.lean`).
+   Then Lemma P224 and Corollary 65 of v203: the formal Bailey transform `𝒯` and `𝒯ψ_r = D_r`
+   (Observation M80 of v202, `MockTheta/LemmaP224.lean`).
+   Lemma P224 and Corollary 65 of v203, the formal Bailey transform (`MockTheta/LemmaP224.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
    Theorem 192).

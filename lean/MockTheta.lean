@@ -88,3 +88,4 @@ public import MockTheta.Theorem208
 public import MockTheta.Corollary63
 public import MockTheta.LemmaP221
 public import MockTheta.Theorem214
+public import MockTheta.LemmaP224

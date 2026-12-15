@@ -2959,6 +2959,24 @@
    ]
   },
   {
+   "id": "Corollary 65",
+   "v": 203,
+   "kind": "Corollary",
+   "label": "65",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.corollary65",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP224.lean",
+     "line": 382,
+     "scope": "[formalises: v203 Corollary 65] `𝒯ψ_r = D_r = x^{1−r}(1 − q^r x^{2r})/(1 − qx²)` for every `r` (Observation M80 of v202)."
+    }
+   ]
+  },
+  {
    "id": "Corollary 66",
    "v": 203,
    "kind": "Corollary",
@@ -2991,6 +3009,24 @@
      "file": "lean/MockTheta/LemmaP221.lean",
      "line": 566,
      "scope": "**Lemma P223** (v203): the closed form `ψ̃_r = Σ_t (−1)ᵗQ^{t²}(−Q; Q)_{r−1−2t} [r − 1 − t; t]_{Q²}·x^{−(r−1−2t)}` satisfies the definition of the weights in v202: `ψ̃₀ = 0`, `ψ̃₁ = 1` and `ψ̃_{r+2}(x) = (x/Q + 1/x)ψ̃_{r+1}(x) − (x/Q − Q/x)ψ̃_{r+1}(x/Q) − Q⁻¹ψ̃_r(x)`; so it is `ψ̃_r` for every `r`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P224",
+   "v": 203,
+   "kind": "Lemma",
+   "label": "P224",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.lemmaP224",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP224.lean",
+     "line": 364,
+     "scope": "[formalises: v203 Lemma P224] (i) `𝒯W_{j,j′} = I_{j,j′}` for all `j, j′`, and `𝒯` is the only linear map with `𝒯W_{J,0} = I_{J,0}`; (ii) `𝒯(𝒵_qψ) = (1/x + qx)·𝒯ψ`."
     }
    ]
   }
