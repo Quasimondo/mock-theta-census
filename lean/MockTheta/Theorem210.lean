@@ -30,8 +30,9 @@ lemma FcoG_neg (c : ℕ → K⟦X⟧) (M : ℕ) (hM : 1 ≤ M) :
   rw [show -((m + 1 : ℕ) : ℤ) = Int.negSucc m by rw [Int.negSucc_eq]; push_cast; ring]
   rfl
 
-/-- **Lemma P215 (a)** (v200): for `κ ≥ 1`, `(Q)∞²·η_κ = Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}·e_{κ,j}·(φ(κ + 2j)
-+ ψ(κ + 2j))`, here for any coefficient sequence `c` in place of `γ̃`.
+/-- **Lemma P215 (a)** (v200): for `κ ≥ 1`,
+`(Q)∞²·η_κ = Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}·e_{κ,j}·(φ(κ + 2j) + ψ(κ + 2j))`, here for any
+coefficient sequence `c` in place of `γ̃`.
 
 Scope: in `K[z, z⁻¹][[s]]` (`K` any field), `Q = s²`; `ỹ_κ = ytG c κ` (`c = γt` is v200's),
 `φ`, `ψ` as `(Q)∞²·ΦG c`, `(Q)∞²·ΨG c` (`lemmaP214_ii_iii`), stated divided by `(Q)∞²` and

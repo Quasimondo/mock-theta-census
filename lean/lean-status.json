@@ -2389,7 +2389,7 @@
      "part": "a",
      "status": "proved",
      "file": "lean/MockTheta/Theorem210.lean",
-     "line": 41,
+     "line": 42,
      "scope": "**Lemma P215 (a)** (v200): for `κ ≥ 1`, `(Q)∞²·η_κ = Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}·e_{κ,j}·(φ(κ + 2j) + ψ(κ + 2j))`, here for any coefficient sequence `c` in place of `γ̃`."
     }
    ]
@@ -2407,7 +2407,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Theorem210.lean",
-     "line": 151,
+     "line": 152,
      "scope": "**Theorem 210** (v200): `η_κ = Q^{−κ}ỹ_κ = κ − 2𝔇(Q²) + O(Q^κ)` for every `κ ≥ 1`."
     }
    ]
