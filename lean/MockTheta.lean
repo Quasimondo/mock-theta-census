@@ -83,3 +83,5 @@ public import MockTheta.Theorem209
 public import MockTheta.LatticeA
 public import MockTheta.LemmaP211
 public import MockTheta.Corollary57
+public import MockTheta.LemmaP211g
+public import MockTheta.Theorem208
