@@ -2311,6 +2311,55 @@
    ]
   },
   {
+   "id": "Corollary 57",
+   "v": 196,
+   "kind": "Corollary",
+   "label": "57",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.corollary57_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary57.lean",
+     "line": 566,
+     "scope": "**Corollary 57 (a)** (v196): all lattice values with `j ≤ 0`. `𝒜₀ = −σ*(Q²)`, `𝒜₋₁ = −σ(−Q)`, and for `κ ≥ 1` (here `κ + 1`, and `κ` for the odd ones) `𝒜_{−2κ} = −2(−Q²; Q²)_{κ−1}σ*(Q²) − 2Σ_{i=1}^{κ} (−Q^{2i}; Q²)_{κ−i}`, `𝒜_{−2κ−1} = −(−Q; Q²)_κσ(−Q) − 2Σ_{i=1}^{κ} (−Q^{2i+1}; Q²)_{κ−i}`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P208",
+   "v": 196,
+   "kind": "Lemma",
+   "label": "P208",
+   "status": "partial",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP208_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary57.lean",
+     "line": 149,
+     "scope": "**Lemma P208 (i)** (v196): `Σ_{N>k} Q^{(k+1)N}(Q^{N+1})∞ = Q^{k(k+1)}Σ_{n≥k} Q^{n+1}(Q)_n[n; k]`, over `N = M + k + 1` and `n = k + i`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP208_ii2",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary57.lean",
+     "line": 194,
+     "scope": "**Lemma P208 (ii)** (v196), in base `Q²` and with `d_k = c_{k+1}Q^{2k(k+1)}`: `Σ_{N≥1} (Q^{2N+2}; Q²)∞·Σ_{k<N} d_k·Q^{2(k+1)(N−k)} = Σ_{n≥0} Q^{2n+2}(Q²; Q²)_n·Σ_{k≤n} d_k[n; k]_{Q²}` for every sequence `d` (over `N = m + 1`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P209",
    "v": 196,
    "kind": "Lemma",
@@ -2336,6 +2385,35 @@
      "file": "lean/MockTheta/LatticeA.lean",
      "line": 268,
      "scope": "**Lemma P209 (iii)** (v196), with the even case (Lemma P204 of v195 in base `Q²`, through Lemma P209 (ii)) proved in the same way: `−𝒜_{−κ} = κ − 2𝔇(Q²) + O(Q^{κ−1})` for every `κ ≥ 1` (for odd `κ` this is `𝒜_{−κ} = −κ + 2𝔇(Q²) + O(Q^{κ−1})`, that is (iii))."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 206",
+   "v": 196,
+   "kind": "Theorem",
+   "label": "206",
+   "status": "partial",
+   "parts": {
+    "a, x = 1": "proved",
+    "c, second form": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.theorem206_a",
+     "part": "a, x = 1",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary57.lean",
+     "line": 295,
+     "scope": "**Theorem 206 (a)** (v196) at `x = 1`, for the variable `Q²`: `Σ_{N≥1} (Q^{2N+2}; Q²)∞·Σ_{m=1}^{N} Q^{m(2N+1−m)} = Σ_{n≥0} Q^{2n+2}(Q⁴; Q⁴)_n`."
+    },
+    {
+     "name": "MockTheta.ZS.Acal_neg_one",
+     "part": "c, second form",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary57.lean",
+     "line": 454,
+     "scope": "**Theorem 206 (c)** (v196), second form: `𝒜₋₁ = −σ(−Q)`."
     }
    ]
   },
@@ -2410,6 +2488,24 @@
      "file": "lean/MockTheta/Theorem209.lean",
      "line": 305,
      "scope": "**Theorem 209** (v199): `ỹ_{κ+2} = (Q² + Q^{κ+2})·ỹ_κ + 2Q^{κ+2}` for every `κ ≥ 0`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 62",
+   "v": 200,
+   "kind": "Corollary",
+   "label": "62",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.corollary62",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary57.lean",
+     "line": 587,
+     "scope": "**Corollary 62** (v200): for `(p, P) = (4, 3)`, `𝒩⁻_{(2,1)} = σ*(Q²)` and `𝒩⁻_{(0,1)} = σ(−Q)`; explicitly `σ*(Q²) = Σ_{|8n+2| < |6ν+1|} (−1)^{ν+n}Q^{ν(3ν+1)/2 − n(2n+1)}` and `σ(−Q) = Σ_{|8n| < |6ν+1|} (−1)^{ν+n}Q^{ν(3ν+1)/2 − 2n²}` (`Nminus2`, `coneE2`)."
     }
    ]
   },
