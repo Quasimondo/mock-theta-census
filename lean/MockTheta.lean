@@ -93,3 +93,4 @@ public import MockTheta.Theorem215
 public import MockTheta.Corollary68
 public import MockTheta.Theorem216
 public import MockTheta.Theorem217
+public import MockTheta.Theorem218
