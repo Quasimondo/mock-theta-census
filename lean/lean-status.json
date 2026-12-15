@@ -3260,6 +3260,199 @@
      "scope": "**Theorem 216** (v206), the two sums of tails (§0 item 5): `L(Q)·(−Q; Q²)∞ = −σ*(Q)/2 + Σ_i Q^{2i+2}(−Q^{2i+3}; Q²)∞/(1 + Q^{2i+2})` and `W₂(Q)·(−Q²; Q²)∞ = σ*(Q)/2 − Σ_i Q^{2i+1}(−Q^{2i+2}; Q²)∞/(1 + Q^{2i+1})`."
     }
    ]
+  },
+  {
+   "id": "Corollary 70",
+   "v": 207,
+   "kind": "Corollary",
+   "label": "70",
+   "status": "proved",
+   "parts": {
+    "M₃ = ½𝒩⁺, given Lovejoy 2.16": "proved",
+    "M₃ at q = 1/Q, term by term": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V207.corollary70_plus",
+     "part": "M₃ = ½𝒩⁺, given Lovejoy 2.16",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 1579,
+     "scope": "**Corollary 70 (first statement)**, given Lovejoy's identity (2.16) `M₃(q) = Σ_{n≥1} Σ_{−n<j≤n} (−1)^{n+j+1}q^{3n²−j²}`: `M₃(q) = ½·[Σ_{|j|<|n|} + ½Σ_{|j|=|n|, n≠0}] (−1)^{n+j+1}q^{3n²−j²}`, stated with the weights doubled and twice over."
+    },
+    {
+     "name": "MockTheta.V207.corollary70_term",
+     "part": "M₃ at q = 1/Q, term by term",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 1634,
+     "scope": "**Corollary 70 (second statement), term by term**: in any field, the summand of `M₃` read at `q = 1/Q` is `−Qⁿ(Q²; Q²)_{n−1}/(−Q)_{2n}`, the summand of `−N₃(Q)` (`n = m + 1`, `q·Q = 1`)."
+    },
+    {
+     "name": "MockTheta.V207.corollary70",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 1674,
+     "scope": "**Corollary 70**, both statements: given Lovejoy's (2.16), `M₃ = ½𝒩⁺`; and term by term `M₃` at `q = 1/Q` is `−N₃(Q) = −½𝒩⁻(Q)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P231",
+   "v": 207,
+   "kind": "Lemma",
+   "label": "P231",
+   "status": "proved",
+   "parts": {
+    "A": "proved",
+    "B": "proved",
+    "C": "proved",
+    "D": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V207.lemmaP231_A",
+     "part": "A",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 125,
+     "scope": "**Lemma P231 (A)**: `W_n + xⁿU_n + x^{2n−2}U_{n−1} = 0` for `n ≥ 1`, here `n = m + 1`."
+    },
+    {
+     "name": "MockTheta.V207.lemmaP231_B",
+     "part": "B",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 165,
+     "scope": "**Lemma P231 (B)**: `xⁿW_n + x^{2n}U_n + U_{n+1} = 2(−1)ⁿx^{n(n+1)/2}`."
+    },
+    {
+     "name": "MockTheta.V207.lemmaP231_C",
+     "part": "C",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 200,
+     "scope": "**Lemma P231 (C)**: `U_{n+1} − x^{3n−2}U_{n−1} = 2(−1)ⁿx^{n(n+1)/2}` for `n ≥ 1` (`n = m + 1`)."
+    },
+    {
+     "name": "MockTheta.V207.lemmaP231_D",
+     "part": "D",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 229,
+     "scope": "**Lemma P231 (D)**: `U_{2n} = −2x^{3n²−2n}Σ_{j<n} x^{−j²−j}` and `U_{2n+1} = x^{3n²+n}Σ_{|j|≤n} x^{−j²}`, with the exponents written as natural numbers."
+    },
+    {
+     "name": "MockTheta.V207.lemmaP231",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 274,
+     "scope": "**Lemma P231**, all four parts: (A) `W_n + xⁿU_n + x^{2n−2}U_{n−1} = 0` (`n ≥ 1`), (B) `xⁿW_n + x^{2n}U_n + U_{n+1} = 2(−1)ⁿx^{n(n+1)/2}`, (C) `U_{n+1} − x^{3n−2}U_{n−1} = 2(−1)ⁿx^{n(n+1)/2}` (`n ≥ 1`) and (D) the closed forms of `U_{2n}`, `U_{2n+1}`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P232",
+   "v": 207,
+   "kind": "Lemma",
+   "label": "P232",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V207.lemmaP232",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 498,
+     "scope": "**Lemma P232**: `β_n = (x)_n/(x)_{2n}`, `α₀ = 1`, `α_n = 2(−1)ⁿx^{n(n+1)/2} − (1 − xⁿ)x^{2n−2}U_{n−1}` is a Bailey pair relative to `1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P233",
+   "v": 207,
+   "kind": "Lemma",
+   "label": "P233",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V207.lemmaP233_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 643,
+     "scope": "**Lemma P233 (i)**: `Σ_{n≥1} (Q; p)_n·Qⁿ/((p; p)_n(1 − pⁿ)) = Λ`, `p = Q²`. Proof: q-Gauss with `a = ρ`, `b = Q`, `c = ρp` over `K[ε]/(ε²)`, at `ρ = 1 − ε`."
+    },
+    {
+     "name": "MockTheta.V207.lemmaP233_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 786,
+     "scope": "**Lemma P233 (ii)**: `Λ + 2Σ_{n≥1} (−1)ⁿQ^{n²+2n}/(1 − Q^{2n}) = Σ_{m≥1} (−1)^{m+1}Q^{m²}`."
+    },
+    {
+     "name": "MockTheta.V207.lemmaP233_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 1016,
+     "scope": "**Lemma P233 (iii)**: for a Bailey pair `(α, β)` relative to `1` in base `p = Q²` with `α₀ = 1`, `Σ_{n≥1} (Q; p)_n(p; p)_{n−1}Qⁿβ_n = Λ + Σ_{n≥1} Qⁿα_n/(1 − Q^{2n})`."
+    },
+    {
+     "name": "MockTheta.V207.lemmaP233",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 1051,
+     "scope": "**Lemma P233**, all three parts: (i) `Σ_{n≥1} (Q; p)_nQⁿ/((p; p)_n(1 − pⁿ)) = Λ`, (ii) `Λ + 2Σ_{n≥1} (−1)ⁿQ^{n²+2n}/(1 − Q^{2n}) = Σ_{m≥1} (−1)^{m+1}Q^{m²}` and (iii) the Bailey sum `Σ_{n≥1} (Q; p)_n(p; p)_{n−1}Qⁿβ_n = Λ + Σ_{n≥1} Qⁿα_n/(1 − Q^{2n})`, `p = Q²`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 217",
+   "v": 207,
+   "kind": "Theorem",
+   "label": "217",
+   "status": "proved",
+   "parts": {
+    "first form": "proved",
+    "second form": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V207.theorem217_first",
+     "part": "first form",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 1376,
+     "scope": "**Theorem 217 (first form)**: `N₃(Q) = Σ_{m≥1} (−1)^{m+1}Q^{m²} − Σ_{a≥1} Σ_{|b|≤a−2, b≡a (2)} (−1)^a Q^{(3a²−b²)/2}`."
+    },
+    {
+     "name": "MockTheta.V207.theorem217_second",
+     "part": "second form",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 1494,
+     "scope": "**Theorem 217 (second form)**: `N₃(Q) = ½·[Σ_{|j|>3|n|} + ½·Σ_{|j|=3|n|, n≠0}] (−1)^{n+j+1}Q^{j²−3n²}`, stated with the weights doubled and twice over: `Σ_{(n,j)∈ℤ²} 2w(n, j)(−1)^{n+j+1}Q^{j²−3n²} = 4N₃(Q)`."
+    },
+    {
+     "name": "MockTheta.V207.theorem217",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem217.lean",
+     "line": 1661,
+     "scope": "**Theorem 217**, both forms: `N₃(Q) = Σ_{m≥1} (−1)^{m+1}Q^{m²} − Σ_{a,b} (−1)^aQ^{(3a²−b²)/2} = ½·[Σ_{|j|>3|n|} + ½Σ_{|j|=3|n|, n≠0}] (−1)^{n+j+1}Q^{j²−3n²}`."
+    }
+   ]
   }
  ]
 }
