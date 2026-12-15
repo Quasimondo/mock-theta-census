@@ -2323,7 +2323,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Theorem209.lean",
-     "line": 136,
+     "line": 138,
      "scope": "**Lemma P212** (v199): `x̃_{m+2} = Q^{m+2}x̃_m − Q·x̃_{m+1} + 2Q^{m+2}(Q)_mφ_m(1)`."
     }
    ]
@@ -2341,7 +2341,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Theorem209.lean",
-     "line": 210,
+     "line": 212,
      "scope": "**Lemma P213** (v199): `G̃_{i+2} + (Q + Q^{i+2})·G̃_{i+1} − Q^{i+2}·G̃_i = 2Q^{i+2}(Q)_i`."
     }
    ]
@@ -2359,7 +2359,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Theorem209.lean",
-     "line": 303,
+     "line": 305,
      "scope": "**Theorem 209** (v199): `ỹ_{κ+2} = (Q² + Q^{κ+2})·ỹ_κ + 2Q^{κ+2}` for every `κ ≥ 0`."
     }
    ]

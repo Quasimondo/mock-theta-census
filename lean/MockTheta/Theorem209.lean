@@ -32,7 +32,8 @@ variable {K : Type*} [Field K]
 noncomputable def xmG (c : ℕ → K⟦X⟧) (m : ℕ) : K⟦X⟧ := X ^ m * CT (Θ * (H m * LszG c))
 
 /-- Lemma P127 (i) of v149 for any coefficients with `c 0 = 0`. -/
-theorem hasSum_xmG (c : ℕ → K⟦X⟧) (hc : c 0 = 0) (m : ℕ) : HasSum (fun j : ℕ ↦ X ^ (2 * m) * ((-1) ^ j * X ^ (j * (j + 1)) *
+theorem hasSum_xmG (c : ℕ → K⟦X⟧) (hc : c 0 = 0) (m : ℕ) :
+    HasSum (fun j : ℕ ↦ X ^ (2 * m) * ((-1) ^ j * X ^ (j * (j + 1)) *
     eC m j * c (m + 2 * j))) (xmG c m : K⟦X⟧) := by
   have h := (hasSum_CT (((hasSum_LszG (K := K) c).mul_left (H m)).mul_left Θ)).mul_left
     ((X : K⟦X⟧) ^ m)
@@ -92,7 +93,8 @@ lemma P212_term (m j : ℕ) :
   have pa2 : ((X : K⟦X⟧) ^ (2 * j); X ^ 2)_(m + 2) =
       (1 - X ^ (2 * j)) * (B * (1 - X ^ (2 * j + 2) * X ^ (2 * m))) := by
     rw [qPochhammer_succ, qPochhammer_succ', hB]; ring_nf
-  have pb1 : ((X : K⟦X⟧) ^ (2 * j + 2); X ^ 2)_(m + 1) = B * (1 - X ^ (2 * j + 2) * X ^ (2 * m)) := by
+  have pb1 : ((X : K⟦X⟧) ^ (2 * j + 2); X ^ 2)_(m + 1) =
+      B * (1 - X ^ (2 * j + 2) * X ^ (2 * m)) := by
     rw [qPochhammer_succ', hB]; ring_nf
   have pb2 : ((X : K⟦X⟧) ^ (2 * j + 2); X ^ 2)_(m + 2) = B * (1 - X ^ (2 * j + 2) * X ^ (2 * m)) *
       (1 - X ^ (2 * j + 2) * X ^ (2 * m + 2)) := by
