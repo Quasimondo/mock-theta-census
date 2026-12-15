@@ -1,0 +1,116 @@
+module
+
+public import MockTheta.Theorem215
+public import MockTheta.Theorem208
+import Mathlib.Tactic
+
+/-!
+# Corollary 68 of v205: the row sums of the homogeneous solutions
+
+`𝔑_{r,ρ}[h] = Σ_κ Q^{−κ/2}·Y_κ(r, ρ)·h_κ/(Q)_κ` (in the form `Q^{(κ² − 2κ − (ρ−r)²)/4}·X̃_κ(r, ρ)`
+of v144, as `frakNV` of v198 with `h_κ` in place of `V_{−κ}`). With `Q^{−κ/2}h_κ = CT[Θ·E·H_κ·ϑ]`
+the proof of Lemma P137 (i) of v151 goes through with `ϑ` in place of `−½L(sz)` (`hasSum_kappa`
+is stated for any `F` whose coefficient of `z^N` has order `≥ |N|`), and Lemma P137 (ii) of v151
+gives the theta series.
+-/
+
+@[expose] public section
+
+open PowerSeries Finset Filter Topology
+open scoped QTheory PowerSeries.DiscreteTopology LaurentSeries
+
+namespace MockTheta.RS
+
+open MockTheta.ZS
+
+variable {K : Type*} [Field K]
+
+local notation "𝓛" => HahnSeries.ofPowerSeries ℤ K
+
+/-- The terms of `𝔑_{r,ρ}[h]`: `Q^{(κ² − 2κ − (ρ−r)²)/4}·X̃_κ(r, ρ)·h_κ/(Q)_κ`. -/
+noncomputable def frakTh (k : ℕ) (r ρ : ℤ) (κ : ℕ) : K⸨X⸩ :=
+  sL ^ ((((κ : ℤ) ^ 2 - 2 * κ - (ρ - r) ^ 2) / 2)) * Xt k κ r ρ * 𝓛 (hh κ) * 𝓛 (Pinv κ)
+
+/-- `𝔑_{r,ρ}[h]`, in `K((s))`. -/
+noncomputable def frakNh (k : ℕ) (r ρ : ℤ) : K⸨X⸩ := ∑' κ : ℕ, frakTh k r ρ κ
+
+lemma hasSum_thU' : HasSum (fun n : ℤ ↦ (ι (X ^ (n.natAbs ^ 2)) * z n : ZR K)) thU :=
+  hasSum_thU.summable.hasSum
+
+lemma isCone_thU : IsCone (thU : ZR K) :=
+  isCone_of_hasSum hasSum_thU' fun n ↦ by
+    rw [map_pow, ι_X, mul_comm]
+    exact isCone_z_X _ _ (by
+      rw [Int.abs_eq_natAbs]
+      exact_mod_cast Nat.le_self_pow two_ne_zero n.natAbs)
+
+lemma frakTh_eq (k : ℕ) (r ρ : ℤ) (hρ1 : 1 ≤ ρ) (hρ : ρ ≤ k) (κ : ℕ) :
+    (frakTh k r ρ κ : K⸨X⸩) = 𝓛 (Y k κ r ρ * Pinv κ * CT (Θ * (H κ * (E * thU)))) := by
+  have hi := lemmaP135_i (K := K) k κ r ρ hρ1 hρ
+  rw [frakTh, hh, show (Θ * (E * (H κ * thU)) : ZR K) = Θ * (H κ * (E * thU)) by ring]
+  by_cases hp : ((κ : ℤ) + ρ - r) % 2 = 0
+  · obtain ⟨c, hc⟩ : ∃ c : ℤ, (κ : ℤ) = ρ - r + 2 * c := ⟨((κ : ℤ) - (ρ - r)) / 2, by omega⟩
+    have he : ((κ : ℤ) ^ 2 - 2 * κ - (ρ - r) ^ 2) / 2 = 2 * (c * (ρ - r + c)) + -κ :=
+      ediv_of_eq _ (by rw [hc]; ring) le_rfl (by norm_num)
+    have he4 : ((κ : ℤ) ^ 2 - (ρ - r) ^ 2) / 4 = c * (ρ - r + c) :=
+      ediv_of_eq _ (by rw [hc]; ring) le_rfl (by norm_num)
+    have hY := hi.1.1 hp
+    rw [he4, Qt_eq, ← zpow_mul] at hY
+    rw [he, zpow_add₀ sL_ne_zero, mul_right_comm (sL ^ _) (sL ^ _), hY]
+    simp only [map_mul, map_pow]
+    rw [show HahnSeries.ofPowerSeries ℤ K X = sL from rfl]
+    have hk : (sL : K⸨X⸩) ^ (-(κ : ℤ)) * sL ^ κ = 1 := by
+      rw [zpow_neg, zpow_natCast, inv_mul_cancel₀ (pow_ne_zero _ sL_ne_zero)]
+    linear_combination (HahnSeries.ofPowerSeries ℤ K (Y k κ r ρ) *
+      HahnSeries.ofPowerSeries ℤ K (Pinv κ) *
+      HahnSeries.ofPowerSeries ℤ K (CT (Θ * (H κ * (E * thU))))) * hk
+  · rw [(hi.1.2 hp).1, (hi.1.2 hp).2]
+    simp
+
+/-- Lemma P137 (i) of v151 with `h`: `𝔑_{r,ρ}[h] = Σ_{n∈ℤ} Q^{n²/2}·CT[zⁿ·E(z)·G_{r,ρ}(z)]`. -/
+theorem frakNh_eq (h2 : (2 : K) ≠ 0) (k : ℕ) (r ρ : ℤ) (hρ1 : 1 ≤ ρ) (hρ : ρ ≤ k) :
+    HasSum (frakTh k r ρ) (frakNh (K := K) k r ρ) ∧
+    HasSum (fun n : ℤ ↦ X ^ (n.natAbs ^ 2) * CT (z n * E * G k r ρ))
+      (CT (E * G (K := K) k r ρ * thU)) ∧
+    frakNh (K := K) k r ρ = 𝓛 (CT (E * G k r ρ * thU)) := by
+  have hK := hasSum_kappa h2 k r ρ hρ1 hρ ((isCone_E (K := K)).mul isCone_thU)
+  rw [show (G k r ρ * (E * thU) : ZR K) = E * G k r ρ * thU by ring] at hK
+  have hT : HasSum (frakTh k r ρ) (𝓛 (CT (E * G k r ρ * thU))) :=
+    (hasSum_coe hK).congr_fun fun κ ↦ by rw [frakTh_eq k r ρ hρ1 hρ κ]
+  have hN : frakNh (K := K) k r ρ = _ := hT.tsum_eq
+  refine ⟨hN ▸ hT, ?_, hN⟩
+  have := hasSum_CT ((hasSum_thU' (K := K)).mul_left (E * G k r ρ))
+  refine this.congr_fun fun n ↦ ?_
+  rw [show E * G k r ρ * (ι (X ^ (n.natAbs ^ 2)) * z n) =
+    ι (X ^ (n.natAbs ^ 2)) * (z n * E * G (K := K) k r ρ) by ring, CT_ι_mul]
+
+/-- **Corollary 68** (v205): for every `k ≥ 1`, `1 ≤ ℓ ≤ k` and every integer `r`,
+`Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ}[h] = Σ_{n∈ℤ} Q^{n²/2}·(b_β(n + r − 1) − b_β(n − r − 1))`.
+
+Scope: `K` a field with `2 ≠ 0`, `Q = s²`; the row sums `𝔑_{r,ρ}[h]` (`frakNh`) in `K((s))` in the
+form of v144 (`Q^{(κ² − 2κ − (ρ−r)²)/4}·X̃_κ(r, ρ)`, which is `Q^{−κ/2}·Y_κ(r, ρ)` by
+Lemma P135 (i)),
+`h_κ` as `hh` (its size is not used: the double sum converges because the coefficient of `z^N` in
+`E·ϑ` has order `≥ |N|`). Only the first form of the right side is stated; the second (the sum
+over `t` and `ε`) is a rewriting of `b_β` and is not formalised.
+
+[formalises: v205 Corollary 68 (first form)] -/
+theorem corollary68 (h2 : (2 : K) ≠ 0) (k ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ k) (r : ℤ) :
+    HasSum (fun n : ℤ ↦ X ^ (n.natAbs ^ 2) * (bβ k ℓ (n + r - 1) - bβ k ℓ (n - r - 1)))
+      (∑ ρ ∈ Icc 1 k, Cm k ℓ ρ * CT (E * G (K := K) k r ρ * thU)) ∧
+    ∑ ρ ∈ Icc 1 k, 𝓛 (Cm k ℓ ρ) * frakNh k r ρ =
+      𝓛 (∑ ρ ∈ Icc 1 k, Cm k ℓ ρ * CT (E * G (K := K) k r ρ * thU)) := by
+  have hρ' : ∀ ρ ∈ Icc 1 k, 1 ≤ (ρ : ℤ) ∧ (ρ : ℤ) ≤ k := fun ρ hρ ↦ by
+    rw [mem_Icc] at hρ; exact ⟨by exact_mod_cast hρ.1, by exact_mod_cast hρ.2⟩
+  refine ⟨?_, ?_⟩
+  · have := hasSum_sum (s := Icc 1 k) fun ρ hρ ↦
+      ((frakNh_eq (K := K) h2 k r ρ (hρ' ρ hρ).1 (hρ' ρ hρ).2).2.1.mul_left (Cm k ℓ ρ))
+    refine this.congr_fun fun n ↦ ?_
+    rw [← lemmaP137_ii k ℓ hℓ1 hℓ r n, mul_sum]
+    exact sum_congr rfl fun ρ _ ↦ by ring
+  · rw [map_sum]
+    exact sum_congr rfl fun ρ hρ ↦ by
+      rw [(frakNh_eq (K := K) h2 k r ρ (hρ' ρ hρ).1 (hρ' ρ hρ).2).2.2]
+      exact (map_mul _ _ _).symm
+
+end MockTheta.RS

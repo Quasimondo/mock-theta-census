@@ -3029,6 +3029,101 @@
      "scope": "[formalises: v203 Lemma P224] (i) `𝒯W_{j,j′} = I_{j,j′}` for all `j, j′`, and `𝒯` is the only linear map with `𝒯W_{J,0} = I_{J,0}`; (ii) `𝒯(𝒵_qψ) = (1/x + qx)·𝒯ψ`."
     }
    ]
+  },
+  {
+   "id": "Observation M81",
+   "v": 203,
+   "kind": "Observation",
+   "label": "M81",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.observationM81",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem215.lean",
+     "line": 502,
+     "scope": "**Observation M81** (v203), from Theorem 215: `h_{κ+2} = (Q² + Q^{κ+2})·h_κ`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 68",
+   "v": 205,
+   "kind": "Corollary",
+   "label": "68",
+   "status": "partial",
+   "parts": {
+    "first form": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.RS.corollary68",
+     "part": "first form",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary68.lean",
+     "line": 98,
+     "scope": "**Corollary 68** (v205): for every `k ≥ 1`, `1 ≤ ℓ ≤ k` and every integer `r`, `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ}[h] = Σ_{n∈ℤ} Q^{n²/2}·(b_β(n + r − 1) − b_β(n − r − 1))`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P226",
+   "v": 205,
+   "kind": "Lemma",
+   "label": "P226",
+   "status": "partial",
+   "parts": {
+    "β = −Q^j, t = s": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP226",
+     "part": "β = −Q^j, t = s",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem215.lean",
+     "line": 297,
+     "scope": "**Lemma P226** (v205) at `t = s`, `β = −Q^j`: `(−Q^j sz; Q)∞(−Q^j s/z; Q)∞·E(z) = Σ_κ c_{j,κ}s^κH_κ(z)/(Q)_κ`, `c_{j,κ} = Σ_k Q^{jk + k(k−1)/2 + k}(−Q^j; Q)_{κ+k}/(Q)_k`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 215",
+   "v": 205,
+   "kind": "Theorem",
+   "label": "215",
+   "status": "proved",
+   "parts": {
+    "closed form": "proved",
+    "special forms": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.theorem215",
+     "part": "closed form",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem215.lean",
+     "line": 490,
+     "scope": "**Theorem 215** (v205): `h_κ = 2·(Q²; Q²)∞·Q^κ·(−1; Q)_κ·(−Q^{κ+1}; Q²)∞` for every `κ ≥ 0`."
+    },
+    {
+     "name": "MockTheta.ZS.theorem215_special",
+     "part": "special forms",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem215.lean",
+     "line": 552,
+     "scope": "**Theorem 215** (v205), the special forms: `h₀ = 2(−Q; −Q)∞`, `h_{2m} = 4Q^{2m}(−Q²; Q²)_{m−1}(−Q; −Q)∞` for `m ≥ 1` and `h_{2m+1} = 4Q^{2m+1}(−Q; Q²)_m(Q⁴; Q⁴)∞` (so `h₁ = 4Q(Q⁴; Q⁴)∞`)."
+    },
+    {
+     "name": "MockTheta.ZS.theorem215_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem215.lean",
+     "line": 579,
+     "scope": "**Theorem 215** (v205), whole: the closed form (`theorem215`), the recurrence `h_{κ+2} = (Q² + Q^{κ+2})·h_κ` (`observationM81`) and the special forms (`theorem215_special`)."
+    }
+   ]
   }
  ]
 }
