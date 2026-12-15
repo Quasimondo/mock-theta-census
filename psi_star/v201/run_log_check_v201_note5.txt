@@ -1,0 +1,9 @@
+Lemma P216: s (Q)_inf Theta E^2 = (1/z - z)(L(sz) - L(s/z)) below s^44: True
+eps_n + Q^(n+1) eps_(n+1) = 1/(Q)_inf^2 for |n| <= 8: True
+U = Theta0 E = sum tau(M) z^M (Lemma P123 of v148) for |M| <= 9: True
+u_M = -Q^(M-2) u_(M-3) for -6 <= M <= 9: True
+sum_M u_M = 2 (Q)_inf (|M| <= 12, below s^18): True
+w_N - Q^(N-1) w_(N-2) = 2/(Q)_inf for -6 <= N <= 7 (W = U E): True
+phi_(N+2) - Q^N phi_N = 2 for -6 <= N <= 7: True; phi_(-N) = -Q^N phi_N for N <= 7: True
+z^2 W(z) = -W(1/z) in the coordinates: w_(-N-1) = -Q^N w_(N-1) for N <= 7: True
+ALL OK  (0.2 s)

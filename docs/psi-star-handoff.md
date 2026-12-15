@@ -1897,6 +1897,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 ### 15 Dec 2026: shorter proofs from the Lean formalisation applied to v201
 - docs/lean-proof-notes-v201.md (Lean instance): (1) Lemma P217 (b) by antisymmetry of F(kappa, N) = Q^kappa Omega'(N - kappa)/((Q)_kappa (Q)_N), no Lemma P214 (i); (2) Lemma P218 by S(i) = 1 - Q^(i+1) S(i+1), termwise cancellation; (3) Theorem 213: Q^kappa | y_kappa - a_kappa from the recurrence and Q | d_1; (4) finite form of sum [1 - (Q^i)_inf] = D. Checked by hand (Fable); 1-3 are now the proofs in docs/addendum-v201.md, each with a paragraph naming the earlier proof (which is the one in release 2.0.0, read by Opus and in stress-test round 18). 4 not applied (v195 already has the two-line derivation). Statements unchanged. WHEN THE LEAN INSTANCE LEAVES SUCH NOTES: check them by hand, apply if shorter, keep the provenance paragraph.
 - Read by the second instance (15 Dec 2026): the three shorter proofs (antisymmetry F(kappa, N) = -F(N, kappa) with the order max(kappa, N); S(i) = 1 - Q^(i+1) S(i+1) and the termwise O(Q^(N-1)), d = N included; Q | d_1 and the induction on (kappa, kappa + 1)); no gap.
+- Note 5 (Lemma P216 without the analytic Kronecker formula; Lean `Kronecker.lean`): read by the second instance (15 Dec 2026), no gap; every step checked exactly below s^44 (`psi_star/v201/check_v201_note5.py`).
 
 - Next free numbers: addendum v231, Theorem 241, Lemma P300, Observation M96, Corollary 96.
 

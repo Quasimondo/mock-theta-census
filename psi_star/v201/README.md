@@ -8,3 +8,4 @@ Script of `docs/addendum-v201.md` (Theorem 103 of v96 without the period relatio
 Run: `python3 first.py > run_log.txt`.
 
 - `check_v201.py` (Claude Opus, 9 Dec 2026): independent check; output in `run_log_check_v201.txt`.
+- `check_v201_note5.py` (Claude Opus, 15 Dec 2026): the steps of note 5 of `docs/lean-proof-notes-v201.md` (formal proof of Lemma P216), exactly in Z[z, 1/z][[s]]; output in `run_log_check_v201_note5.txt`.
