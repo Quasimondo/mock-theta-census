@@ -53,7 +53,8 @@ Scope: in `K[[s]]` (`K` a field with `2 ≠ 0`), `Q = s²`; `P₁ = 𝒩⁻_{(3,
 cone sums as in Lemma P130 (`Nminus`); stated as `2P₁ = −(Q)∞·D`, `D` the double sum (a
 `HasSum` over `(a − 1, b − 1) ∈ ℕ²`), and `2P₃ = −A′₋₁` with `A′₋₁` as `Ap (-1)` (Lemma P207 of
 v195). v96 writes the second as `P₃ = −Q⁻¹Ĝ(−1/Q)` with the double sum `Ĝ` of Theorem 94 (b) of
-v92; that `Ĝ(−1/Q) = ½Q·A′₋₁` (Lemma P80 of v102) is not formalised here. The proof is that of
+v92; that `Ĝ(−1/Q) = ½Q·A′₋₁` (Lemma P80 of v102) is `lemmaP80`, and v96's form is
+`theorem103_v96` (`MockTheta/LemmaP80.lean`). The proof is that of
 v201 (Theorem 213 with Lemma P130 of v149), not the analytic one of v96.
 
 [formalises: v96 Theorem 103] -/

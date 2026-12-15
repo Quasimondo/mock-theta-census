@@ -727,12 +727,40 @@
    "parts": {},
    "decls": [
     {
+     "name": "MockTheta.ZS.theorem103_v96",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP80.lean",
+     "line": 213,
+     "scope": "**Theorem 103** (v96) in the form of v96: `P₁ = −Ĝ(−1)` and `P₃ = −Q⁻¹Ĝ(−1/Q)`, with `Ĝ(−1)`, `Ĝ(−1/Q)` the double sums of Theorem 94 (b) of v92."
+    },
+    {
      "name": "MockTheta.ZS.theorem103",
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Theorem103.lean",
-     "line": 60,
+     "line": 61,
      "scope": "**Theorem 103** (v96): `P₁ = −½(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1}` and `P₃ = −½A′₋₁`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P80",
+   "v": 102,
+   "kind": "Lemma",
+   "label": "P80",
+   "status": "partial",
+   "parts": {
+    "k = 0, −1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP80",
+     "part": "k = 0, −1",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP80.lean",
+     "line": 199,
+     "scope": "**Lemma P80** (v102) at `k = 0` and `k = −1`: `2u_k = Q^{−k}A′_k`, that is `u_k = ½Q^{−k}(Q)∞·[Σ_{a,B≥1} − Σ_{a,B≤0}] Q^{aB}/(Q)_{a+B−k−1}`, with `u_k = Ĝ(−Q^k)` the double sums of Theorem 94 (b) of v92."
     }
    ]
   },

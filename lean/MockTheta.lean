@@ -77,3 +77,4 @@ public import MockTheta.Kronecker
 public import MockTheta.Theorem103
 public import MockTheta.Corollary64
 public import MockTheta.LemmaP214
+public import MockTheta.LemmaP80
