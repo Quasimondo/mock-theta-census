@@ -3462,6 +3462,228 @@
      "scope": "**Theorem 217**, both forms: `N₃(Q) = Σ_{m≥1} (−1)^{m+1}Q^{m²} − Σ_{a,b} (−1)^aQ^{(3a²−b²)/2} = ½·[Σ_{|j|>3|n|} + ½Σ_{|j|=3|n|, n≠0}] (−1)^{n+j+1}Q^{j²−3n²}`."
     }
    ]
+  },
+  {
+   "id": "Corollary 71",
+   "v": 208,
+   "kind": "Corollary",
+   "label": "71",
+   "status": "partial",
+   "parts": {
+    "G₀ over the domain of P236 (i)": "proved",
+    "G₁ over the domain of P236 (ii)": "proved",
+    "G₂ over the domain of P236 (ii)": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V208.corollary71_G0",
+     "part": "G₀ over the domain of P236 (i)",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1569,
+     "scope": "**Corollary 71 (`G₀`), over the domain of Lemma P236 (i)**: `−G₀ = Σ_γ x^{−N(γ)}`, the sum over `γ = m + aφ` with `N(γ) < 0`, `a ≥ 1`, `−a ≤ b < a`."
+    },
+    {
+     "name": "MockTheta.V208.corollary71_G2",
+     "part": "G₂ over the domain of P236 (ii)",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1665,
+     "scope": "**Corollary 71 (`G₂`), over the domain of Lemma P236 (ii)**: `G₂ = Σ_γ x^{(N(γ)−1)/5}`, the sum over `γ = (c + b√5)/2` with `N(γ) > 0`, `c ≥ 1`, `−c/5 ≤ b < c/5` and `N(γ) ≡ 1 (5)`."
+    },
+    {
+     "name": "MockTheta.V208.corollary71_G1",
+     "part": "G₁ over the domain of P236 (ii)",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1710,
+     "scope": "**Corollary 71 (`G₁`), over the domain of Lemma P236 (ii)**: `−G₁ = Σ_γ x^{(N(γ)+1)/5}`, the sum over `γ = (c + b√5)/2` with `N(γ) > 0`, `c ≥ 1`, `−c/5 ≤ b < c/5` and `N(γ) ≡ 4 (5)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P234",
+   "v": 208,
+   "kind": "Lemma",
+   "label": "P234",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V208.lemmaP234_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 190,
+     "scope": "**Lemma P234 (i)**: `α₀ = 0`, `α_n = (1 − x^{2n})U_n`, `β₀ = 0`, `β_n = (x)_{n−1}/(x)_{2n−1}` is a Bailey pair relative to `1` (the pair of `ℱ₁`)."
+    },
+    {
+     "name": "MockTheta.V208.lemmaP234_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 280,
+     "scope": "**Lemma P234 (ii)**: `α_n = (U_{n+1} − x^{2n}U_n)/(1 − x)`, `β_n = (x)_n/(x)_{2n+1}` is a Bailey pair relative to `x` (the pair of `ℱ₂`)."
+    },
+    {
+     "name": "MockTheta.V208.lemmaP234",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1761,
+     "scope": "**Lemma P234**, both pairs: the pair of `ℱ₁` relative to `1` and the pair of `ℱ₂` relative to `x`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P235",
+   "v": 208,
+   "kind": "Lemma",
+   "label": "P235",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V208.lemmaP235_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 685,
+     "scope": "**Lemma P235 (i)**: if `(α, β)` is a Bailey pair relative to `x`, then `Σ_n (−1)ⁿx^{n(n+1)/2}(x)_nβ_n = (1 − x)Σ_n (−1)ⁿx^{n(n+1)/2}α_n`."
+    },
+    {
+     "name": "MockTheta.V208.lemmaP235_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 722,
+     "scope": "**Lemma P235 (ii)**: if `(α, β)` is a Bailey pair relative to `1`, then `Σ_{n≥1} (−1)ⁿx^{n(n+1)/2}(x)_{n−1}β_n = −α₀𝔇 + Σ_{n≥1} (−1)ⁿx^{n(n+1)/2}α_n/(1 − xⁿ)` (`n = m + 1`)."
+    },
+    {
+     "name": "MockTheta.V208.lemmaP235",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1774,
+     "scope": "**Lemma P235**, both cases of Bailey's lemma (`ρ₁ = x, ρ₂ → ∞` with `a = x`, and `ρ₁ → 1, ρ₂ → ∞` with `a = 1`)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P236",
+   "v": 208,
+   "kind": "Lemma",
+   "label": "P236",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V208.lemmaP236_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1404,
+     "scope": "**Lemma P236 (i)**, element form: every `γ = m + aφ ∈ O_K` of norm `≠ 0` has exactly one associate `±ε^jγ` in the domain `N < 0`, `a ≥ 1`, `−a ≤ b < a` (`b = 2m + a`)."
+    },
+    {
+     "name": "MockTheta.V208.lemmaP236_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1473,
+     "scope": "**Lemma P236 (ii)**, element form: every `γ = m + aφ = (c + b√5)/2 ∈ O_K` of norm `≠ 0` has exactly one associate `±ε^jγ` in the domain `N > 0`, `c ≥ 1`, `−c/5 ≤ b < c/5`."
+    },
+    {
+     "name": "MockTheta.V208.lemmaP236",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1808,
+     "scope": "**Lemma P236**, both domains, for every `γ ≠ 0`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 218",
+   "v": 208,
+   "kind": "Theorem",
+   "label": "218",
+   "status": "proved",
+   "parts": {
+    "G₀ as a double sum": "proved",
+    "G₀ with U_n": "proved",
+    "G₁ as a double sum": "proved",
+    "G₁ with U_n": "proved",
+    "G₂ as a double sum": "proved",
+    "G₂ with U_n": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V208.theorem218_G2",
+     "part": "G₂ with U_n",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 933,
+     "scope": "**Theorem 218 (`G₂`, with `U_n`)**: `G₂ = Σ_{n≥1} (−1)^{n−1}x^{n(n−1)/2}(1 + x^{3n})U_n`, `n = m + 1`."
+    },
+    {
+     "name": "MockTheta.V208.theorem218_G1",
+     "part": "G₁ with U_n",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 973,
+     "scope": "**Theorem 218 (`G₁`, with `U_n`)**: `G₁ = Σ_{n≥1} (−1)ⁿx^{n(n+1)/2}(1 + xⁿ)U_n`, `n = m + 1`."
+    },
+    {
+     "name": "MockTheta.V208.theorem218_G0",
+     "part": "G₀ with U_n",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1003,
+     "scope": "**Theorem 218 (`G₀`, with `U_n`)**: `G₀ = −Σ_{n≥1} x^{n²} + Σ_{n≥1} (−1)ⁿx^{n(n+7)/2+1}U_n`, stated termwise (`n(n+7)/2 + 1 = C(n+2, 2) + 2n`; the term `n = 0` is `U₀ = 0`)."
+    },
+    {
+     "name": "MockTheta.V208.theorem218_G2_double",
+     "part": "G₂ as a double sum",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1081,
+     "scope": "**Theorem 218 (`G₂`, double sum)**: `G₂ = Σ_{n≥1} Σ_b (x^{(5n²−6n+1−b²)/4} + x^{(5n²+6n+1−b²)/4})` over `|b| ≤ n − 1`, `b ≡ n − 1 (2)`."
+    },
+    {
+     "name": "MockTheta.V208.theorem218_G1_double",
+     "part": "G₁ as a double sum",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1117,
+     "scope": "**Theorem 218 (`G₁`, double sum)**: `G₁ = −Σ_{n≥1} Σ_b (x^{(5n²−2n+1−b²)/4} + x^{(5n²+2n+1−b²)/4})` over `|b| ≤ n − 1`, `b ≡ n − 1 (2)`; stated as `Σ = −G₁`."
+    },
+    {
+     "name": "MockTheta.V208.theorem218_G0_double",
+     "part": "G₀ as a double sum",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1154,
+     "scope": "**Theorem 218 (`G₀`, double sum)**: `G₀ = −Σ_{n≥1} x^{n²} − Σ_{n≥1} Σ_b x^{(5(n+1)²−b²)/4}` over `|b| ≤ n − 1`, `b ≡ n − 1 (2)`; stated as `Σ = −G₀ − Σ_{n≥1} x^{n²}`."
+    },
+    {
+     "name": "MockTheta.V208.theorem218",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem218.lean",
+     "line": 1790,
+     "scope": "**Theorem 218**: `G₂`, `G₁`, `G₀` as sums with `U_n` and as double sums with the quadratic form `5n² − b²`."
+    }
+   ]
   }
  ]
 }

@@ -180,7 +180,13 @@ lemma invA_βF1 (hx : ∀ k, IsUnit (x; x)_k) : invA (x := x) (βF1 x) = αF1 x 
   ring
 
 /-- **Lemma P234 (i)**: `α₀ = 0`, `α_n = (1 − x^{2n})U_n`, `β₀ = 0`, `β_n = (x)_{n−1}/(x)_{2n−1}`
-is a Bailey pair relative to `1` (the pair of `ℱ₁`). -/
+is a Bailey pair relative to `1` (the pair of `ℱ₁`).
+
+Scope: over any commutative ring `R`, for `x` with every `(x; x)_k` a unit (`hx`; e.g. `x = X` in
+`K⟦X⟧`); `U` is `U` of v207; `β₀ = 0` by definition of `βF1`. The inversion of Bailey pairs for
+general `a` (classical) is proved here (`isBaileyPair_invAa`).
+
+[formalises: v208 Lemma P234 (i)] -/
 theorem lemmaP234_i (hx : ∀ k, IsUnit (x; x)_k) : Bailey.IsBaileyPair 1 x (αF1 x) (βF1 x) := by
   rw [← invA_βF1 hx]
   exact isBaileyPair_invA hx _
@@ -264,7 +270,13 @@ lemma invAa_βF2 (hx : ∀ k, IsUnit (x; x)_k) : invAa (x := x) x (βF2 x) = αF
     ring
 
 /-- **Lemma P234 (ii)**: `α_n = (U_{n+1} − x^{2n}U_n)/(1 − x)`, `β_n = (x)_n/(x)_{2n+1}` is a Bailey
-pair relative to `x` (the pair of `ℱ₂`). -/
+pair relative to `x` (the pair of `ℱ₂`).
+
+Scope: over any commutative ring `R`, for `x` with every `(x; x)_k` a unit (`hx`; e.g. `x = X` in
+`K⟦X⟧`); `U` is `U` of v207; `1/(1 − x)` is `bInv (1 − x)` (a unit by `hx 1`). The inversion of
+Bailey pairs for general `a` (classical) is proved here (`isBaileyPair_invAa`).
+
+[formalises: v208 Lemma P234 (ii)] -/
 theorem lemmaP234_ii (hx : ∀ k, IsUnit (x; x)_k) : Bailey.IsBaileyPair x x (αF2 x) (βF2 x) := by
   rw [← invAa_βF2 hx]
   exact isBaileyPair_invAa hx (isUnit_xx hx) _
@@ -663,7 +675,13 @@ lemma hasSum_G2_succ (α : ℕ → K⟦X⟧) (s : ℕ) :
   linear_combination (-(α (s + 1) * ((-1) ^ (s + 1) * X ^ ((s + 2).choose 2)))) * e'
 
 /-- **Lemma P235 (i)**: if `(α, β)` is a Bailey pair relative to `x`, then
-`Σ_n (−1)ⁿx^{n(n+1)/2}(x)_nβ_n = (1 − x)Σ_n (−1)ⁿx^{n(n+1)/2}α_n`. -/
+`Σ_n (−1)ⁿx^{n(n+1)/2}(x)_nβ_n = (1 − x)Σ_n (−1)ⁿx^{n(n+1)/2}α_n`.
+
+Scope: in `K⟦X⟧` (`x = X`), `K` any field, for every Bailey pair of power series (the condition
+`x^{n(n+1)/2}α_n → 0` holds in the `X`-adic topology); the `b → ∞` case of the q-Gauss sum is proved
+(`hasSum_phi11`).
+
+[formalises: v208 Lemma P235 (i)] -/
 theorem lemmaP235_i (α β : ℕ → K⟦X⟧) (h : Bailey.IsBaileyPair X X α β) :
     HasSum (fun n ↦ (-1) ^ n * X ^ ((n + 1).choose 2) * ((X : K⟦X⟧); X)_n * β n)
       ((1 - X) * ∑' n, (-1) ^ n * X ^ ((n + 1).choose 2) * α n) := by
@@ -693,7 +711,14 @@ theorem lemmaP235_i (α β : ℕ → K⟦X⟧) (h : Bailey.IsBaileyPair X X α �
 
 /-- **Lemma P235 (ii)**: if `(α, β)` is a Bailey pair relative to `1`, then
 `Σ_{n≥1} (−1)ⁿx^{n(n+1)/2}(x)_{n−1}β_n = −α₀𝔇 + Σ_{n≥1} (−1)ⁿx^{n(n+1)/2}α_n/(1 − xⁿ)`
-(`n = m + 1`). -/
+(`n = m + 1`).
+
+Scope: in `K⟦X⟧` (`x = X`), `K` any field, for every Bailey pair of power series (the condition
+`x^{n(n+1)/2}α_n → 0` holds in the `X`-adic topology); `𝔇 = Σ_{n≥1} xⁿ/(1 − xⁿ)` is `Dser`; both
+sums indexed by `m = n − 1`; the `b → ∞` q-Gauss sum is proved (`hasSum_phi11`) and the derivative
+at `ρ = 1` is taken over the dual numbers.
+
+[formalises: v208 Lemma P235 (ii)] -/
 theorem lemmaP235_ii (α β : ℕ → K⟦X⟧) (h : Bailey.IsBaileyPair 1 X α β) :
     HasSum (fun m ↦ (-1) ^ (m + 1) * X ^ ((m + 2).choose 2) * ((X : K⟦X⟧); X)_m * β (m + 1))
       (-(α 0 * Dser) + ∑' m, (-1) ^ (m + 1) * X ^ ((m + 2).choose 2) * α (m + 1) *
@@ -722,6 +747,60 @@ theorem lemmaP235_ii (α β : ℕ → K⟦X⟧) (h : Bailey.IsBaileyPair 1 X α 
   ring
 
 end P235
+
+/-! ## `U_n` in one formula -/
+
+section UOne
+
+variable {R : Type*} [CommRing R] (x : R)
+
+lemma ch_succ (k : ℕ) : (k + 1).choose 2 = k.choose 2 + k := by
+  rw [Nat.choose_succ_succ', Nat.choose_one_right]; ring
+
+lemma U_step (n : ℕ)
+    (h : U x (n + 1) = (-1) ^ n * ∑ c ∈ range (n + 1), x ^ ((n + 1).choose 2 + c * (n - c))) :
+    U x (n + 3) = (-1) ^ (n + 2) *
+      ∑ c ∈ range (n + 3), x ^ ((n + 3).choose 2 + c * (n + 2 - c)) := by
+  have hC := lemmaP231_C x (n + 1)
+  rw [show n + 1 + 2 = n + 3 by ring, show n + 1 + 1 = n + 2 by ring] at hC
+  rw [sub_eq_iff_eq_add.1 hC, h,
+    sum_range_succ (fun c ↦ x ^ ((n + 3).choose 2 + c * (n + 2 - c))) (n + 2),
+    sum_range_succ' (fun c ↦ x ^ ((n + 3).choose 2 + c * (n + 2 - c))) (n + 1), mul_sum, mul_sum]
+  have e : ∀ c ∈ range (n + 1), x ^ (3 * (n + 1) + 1) * ((-1) ^ n *
+      x ^ ((n + 1).choose 2 + c * (n - c))) =
+      (-1) ^ (n + 2) * x ^ ((n + 3).choose 2 + (c + 1) * (n + 2 - (c + 1))) := by
+    intro c hc
+    have hc' := mem_range.1 hc
+    obtain ⟨d, rfl⟩ : ∃ d, n = c + d := ⟨n - c, by omega⟩
+    have ex : (c + d + 3).choose 2 + (c + 1) * (c + d + 2 - (c + 1)) =
+        (3 * (c + d + 1) + 1) + ((c + d + 1).choose 2 + c * (c + d - c)) := by
+      rw [show c + d - c = d by omega, show c + d + 2 - (c + 1) = d + 1 by omega,
+        show (c + d + 3).choose 2 = (c + d + 1).choose 2 + (c + d + 1) + (c + d + 2) by
+          rw [ch_succ (c + d + 2), ch_succ (c + d + 1)]]
+      ring
+    rw [ex, pow_add x, pow_add (-1 : R) (c + d) 2]
+    ring
+  rw [sum_congr rfl e, ← mul_sum]
+  simp only [Nat.sub_self, mul_zero, zero_mul, add_zero]
+  ring
+
+/-- **The formula for `U_n` of the notation of v208**, with `b = n − 1 − 2c`:
+`U_{n+1} = (−1)ⁿΣ_{c=0}^{n} x^{C(n+1,2) + c(n−c)}`, which is
+`U_n = (−1)^{n−1}Σ_{|b|≤n−1, b≡n−1 (2)} x^{(3n²−4n+1−b²)/4}`. -/
+theorem U_succ_eq (n : ℕ) :
+    U x (n + 1) = (-1) ^ n * ∑ c ∈ range (n + 1), x ^ ((n + 1).choose 2 + c * (n - c)) := by
+  induction n using Nat.strong_induction_on with
+  | _ n ih =>
+    rcases n with _ | _ | n
+    · simp [U_one]
+    · have c := lemmaP231_C x 0
+      simp only [U_zero, mul_zero, sub_zero] at c
+      rw [c]
+      simp [sum_range_succ]
+      ring
+    · exact U_step x n (ih n (by omega))
+
+end UOne
 
 /-! ## Theorem 218 -/
 
@@ -845,7 +924,12 @@ lemma dvd_choose_two (n k : ℕ) (h : k + 1 ≤ n) : (X : K⟦X⟧) ^ k ∣ X ^ 
 lemma one_sub_X_isUnit : IsUnit (1 - (X : K⟦X⟧)) := isUnit_of_cc (by simp)
 
 /-- **Theorem 218 (`G₂`, with `U_n`)**: `G₂ = Σ_{n≥1} (−1)^{n−1}x^{n(n−1)/2}(1 + x^{3n})U_n`,
-`n = m + 1`. -/
+`n = m + 1`.
+
+Scope: in `K⟦X⟧` (`x = X`), `K` any field; `G₀`, `G₁`, `G₂` are `G0s`, `G1s`, `G2s` (the `∑'` of
+their terms), and the sums are indexed by `m = n − 1`.
+
+[formalises: v208 Theorem 218 (G₂ with U_n)] -/
 theorem theorem218_G2 :
     HasSum (fun m ↦ (-1) ^ m * (X : K⟦X⟧) ^ ((m + 1).choose 2) * (1 + X ^ (3 * (m + 1))) *
       U X (m + 1)) G2s := by
@@ -880,7 +964,12 @@ theorem theorem218_G2 :
   rw [Nat.choose_succ_succ' (m + 1), Nat.choose_one_right]
   ring
 
-/-- **Theorem 218 (`G₁`, with `U_n`)**: `G₁ = Σ_{n≥1} (−1)ⁿx^{n(n+1)/2}(1 + xⁿ)U_n`, `n = m + 1`. -/
+/-- **Theorem 218 (`G₁`, with `U_n`)**: `G₁ = Σ_{n≥1} (−1)ⁿx^{n(n+1)/2}(1 + xⁿ)U_n`, `n = m + 1`.
+
+Scope: in `K⟦X⟧` (`x = X`), `K` any field; `G₀`, `G₁`, `G₂` are `G0s`, `G1s`, `G2s` (the `∑'` of
+their terms), and the sums are indexed by `m = n − 1`.
+
+[formalises: v208 Theorem 218 (G₁ with U_n)] -/
 theorem theorem218_G1 :
     HasSum (fun m ↦ (-1) ^ (m + 1) * (X : K⟦X⟧) ^ ((m + 2).choose 2) * (1 + X ^ (m + 1)) *
       U X (m + 1)) G1s := by
@@ -904,7 +993,13 @@ theorem theorem218_G1 :
     (dvd_choose_two _ _ (by omega)) _) _) _).hasSum
 
 /-- **Theorem 218 (`G₀`, with `U_n`)**: `G₀ = −Σ_{n≥1} x^{n²} + Σ_{n≥1} (−1)ⁿx^{n(n+7)/2+1}U_n`,
-stated termwise (`n(n+7)/2 + 1 = C(n+2, 2) + 2n`; the term `n = 0` is `U₀ = 0`). -/
+stated termwise (`n(n+7)/2 + 1 = C(n+2, 2) + 2n`; the term `n = 0` is `U₀ = 0`).
+
+Scope: in `K⟦X⟧` (`x = X`), `K` any field; `G₀`, `G₁`, `G₂` are `G0s`, `G1s`, `G2s` (the `∑'` of
+their terms), and the sums are indexed by `m = n − 1`. The proof uses
+`𝔇 = Σ x^{n²} + 2Σ x^{n(n+1)}/(1 − xⁿ)` (`hasSum_sq_Dser`).
+
+[formalises: v208 Theorem 218 (G₀ with U_n)] -/
 theorem theorem218_G0 :
     HasSum (fun m ↦ -(X : K⟦X⟧) ^ ((m + 1) ^ 2) +
       (-1) ^ m * X ^ ((m + 2).choose 2 + 2 * m) * U X m) G0s := by
@@ -938,6 +1033,783 @@ theorem theorem218_G0 :
   convert (hasSum_sq_Dser (K := K)).neg.add hv.hasSum using 1
   ring
 
+/-! ### The double sums of Theorem 218, with `b = n − 1 − 2c`, `0 ≤ c ≤ n − 1` -/
+
+lemma two_choose_two (n : ℕ) : 2 * (n + 1).choose 2 = n * (n + 1) := by
+  induction n with
+  | zero => simp
+  | succ n ih => rw [ch_succ]; nlinarith [ih]
+
+lemma summable_tri (f : ℕ × ℕ → K⟦X⟧) (h : ∀ p : ℕ × ℕ, p.2 ≤ p.1 → (X : K⟦X⟧) ^ p.1 ∣ f p)
+    (h0 : ∀ p : ℕ × ℕ, ¬ p.2 ≤ p.1 → f p = 0) : Summable f := by
+  refine summable_of_dvd' (n := fun q ↦ (q.1 + q.2) / 2) ?_ fun q ↦ ?_
+  · refine tendsto_atTop.2 fun b ↦ ?_
+    exact ((tendsto_atTop.1 tendsto_add_cofinite) (2 * b)).mono fun q hq ↦ by omega
+  · by_cases hq : q.2 ≤ q.1
+    · exact (pow_dvd_pow _ (by omega)).trans (h q hq)
+    · rw [h0 q hq]; exact dvd_zero _
+
+lemma hasSum_rowT (f : ℕ × ℕ → K⟦X⟧) (h0 : ∀ p : ℕ × ℕ, ¬ p.2 ≤ p.1 → f p = 0) (m : ℕ) :
+    HasSum (fun c ↦ f (m, c)) (∑ c ∈ range (m + 1), f (m, c)) :=
+  hasSum_sum_of_ne_finset_zero (L := .unconditional ℕ) fun c hc ↦
+    h0 (m, c) (by have := mem_range.not.1 hc; simp only; omega)
+
+/-- The terms `x^{(5n²−6n+1−b²)/4} + x^{(5n²+6n+1−b²)/4}` of the double sum for `G₂`
+(`n = p.1 + 1`, `b = n − 1 − 2c`, `c = p.2`). -/
+noncomputable def F2d (p : ℕ × ℕ) : K⟦X⟧ :=
+  if p.2 ≤ p.1 then X ^ (p.1 * (p.1 + 1) + p.2 * (p.1 - p.2)) +
+    X ^ ((p.1 + 1) * (p.1 + 3) + p.2 * (p.1 - p.2)) else 0
+
+/-- The terms `x^{(5n²−2n+1−b²)/4} + x^{(5n²+2n+1−b²)/4}` of the double sum for `G₁`. -/
+noncomputable def F1d (p : ℕ × ℕ) : K⟦X⟧ :=
+  if p.2 ≤ p.1 then X ^ ((p.1 + 1) ^ 2 + p.2 * (p.1 - p.2)) +
+    X ^ ((p.1 + 1) * (p.1 + 2) + p.2 * (p.1 - p.2)) else 0
+
+/-- The terms `x^{(5(n+1)²−b²)/4}` of the double sum for `G₀`. -/
+noncomputable def F0d (p : ℕ × ℕ) : K⟦X⟧ :=
+  if p.2 ≤ p.1 then X ^ ((p.1 + 1) ^ 2 + 3 * (p.1 + 1) + 1 + p.2 * (p.1 - p.2)) else 0
+
+/-- **Theorem 218 (`G₂`, double sum)**:
+`G₂ = Σ_{n≥1} Σ_b (x^{(5n²−6n+1−b²)/4} + x^{(5n²+6n+1−b²)/4})`
+over `|b| ≤ n − 1`, `b ≡ n − 1 (2)`.
+
+Scope: in `K⟦X⟧`, `K` any field; the double sum is a sum over `(n − 1, c) ∈ ℕ × ℕ` with `c ≤ n − 1`
+(zero elsewhere) and `b = n − 1 − 2c`, the exponents written in `n − 1` and `c`; it follows from the
+`U_n` form and the formula for `U_n` (`U_succ_eq`).
+
+[formalises: v208 Theorem 218 (G₂ as a double sum)] -/
+theorem theorem218_G2_double : HasSum (F2d (K := K)) G2s := by
+  have h0 : ∀ p : ℕ × ℕ, ¬ p.2 ≤ p.1 → F2d (K := K) p = 0 := fun p hp ↦ by
+    rw [F2d, ite_eq_right_iff.2 fun h ↦ absurd h hp]
+  have hs : Summable (F2d (K := K)) := summable_tri _ (fun p hp ↦ by
+    rw [F2d, ite_eq_left_iff.2 fun h ↦ absurd hp h]
+    exact dvd_add (pow_dvd_pow _ (by nlinarith)) (pow_dvd_pow _ (by nlinarith))) h0
+  have hr := hs.hasSum.prod_fiberwise (hasSum_rowT _ h0)
+  have e : (fun m ↦ ∑ c ∈ range (m + 1), F2d (K := K) (m, c)) = fun m ↦ (-1) ^ m *
+      (X : K⟦X⟧) ^ ((m + 1).choose 2) * (1 + X ^ (3 * (m + 1))) * U X (m + 1) := by
+    funext m
+    rw [U_succ_eq, mul_sum, mul_sum]
+    refine sum_congr rfl fun c hc ↦ ?_
+    have hc' := mem_range.1 hc
+    have t := two_choose_two m
+    rw [F2d, ite_eq_left_iff.2 fun h ↦ absurd (by omega) h,
+      show m * (m + 1) + c * (m - c) = (m + 1).choose 2 + ((m + 1).choose 2 + c * (m - c)) by
+        omega,
+      show (m + 1) * (m + 3) + c * (m - c) =
+        (m + 1).choose 2 + 3 * (m + 1) + ((m + 1).choose 2 + c * (m - c)) by nlinarith,
+      ]
+    have sg : ((-1 : K⟦X⟧) ^ m) * (-1) ^ m = 1 := by rw [← pow_add, ← two_mul, pow_mul]; simp
+    simp only [pow_add]
+    linear_combination (-(X ^ (m + 1).choose 2 * (1 + X ^ 3 * (X ^ m) ^ 3) * X ^ (m + 1).choose 2 *
+      X ^ (c * (m - c)))) * sg
+  rw [e] at hr
+  rw [(theorem218_G2 (K := K)).unique hr]
+  exact hs.hasSum
+
+/-- **Theorem 218 (`G₁`, double sum)**: `G₁ = −Σ_{n≥1} Σ_b (x^{(5n²−2n+1−b²)/4} +
+x^{(5n²+2n+1−b²)/4})` over `|b| ≤ n − 1`, `b ≡ n − 1 (2)`; stated as `Σ = −G₁`.
+
+Scope: in `K⟦X⟧`, `K` any field; the double sum is a sum over `(n − 1, c) ∈ ℕ × ℕ` with `c ≤ n − 1`
+(zero elsewhere) and `b = n − 1 − 2c`, the exponents written in `n − 1` and `c`; it follows from the
+`U_n` form and the formula for `U_n` (`U_succ_eq`).
+
+[formalises: v208 Theorem 218 (G₁ as a double sum)] -/
+theorem theorem218_G1_double : HasSum (F1d (K := K)) (-G1s) := by
+  have h0 : ∀ p : ℕ × ℕ, ¬ p.2 ≤ p.1 → F1d (K := K) p = 0 := fun p hp ↦ by
+    rw [F1d, ite_eq_right_iff.2 fun h ↦ absurd h hp]
+  have hs : Summable (F1d (K := K)) := summable_tri _ (fun p hp ↦ by
+    rw [F1d, ite_eq_left_iff.2 fun h ↦ absurd hp h]
+    exact dvd_add (pow_dvd_pow _ (by nlinarith)) (pow_dvd_pow _ (by nlinarith))) h0
+  have hr := hs.hasSum.prod_fiberwise (hasSum_rowT _ h0)
+  have e : (fun m ↦ ∑ c ∈ range (m + 1), F1d (K := K) (m, c)) = fun m ↦ -((-1) ^ (m + 1) *
+      (X : K⟦X⟧) ^ ((m + 2).choose 2) * (1 + X ^ (m + 1)) * U X (m + 1)) := by
+    funext m
+    rw [U_succ_eq, mul_sum, mul_sum, ← sum_neg_distrib]
+    refine sum_congr rfl fun c hc ↦ ?_
+    have hc' := mem_range.1 hc
+    have t := two_choose_two m
+    have t2 := ch_succ (m + 1)
+    rw [F1d, ite_eq_left_iff.2 fun h ↦ absurd (by omega) h,
+      show (m + 1) ^ 2 + c * (m - c) = (m + 2).choose 2 + ((m + 1).choose 2 + c * (m - c)) by
+        nlinarith,
+      show (m + 1) * (m + 2) + c * (m - c) =
+        (m + 2).choose 2 + (m + 1) + ((m + 1).choose 2 + c * (m - c)) by nlinarith]
+    have sg : ((-1 : K⟦X⟧) ^ (m + 1)) * (-1) ^ m = -1 := by
+      rw [← pow_add, show m + 1 + m = 2 * m + 1 by ring, pow_succ, pow_mul]; simp
+    simp only [pow_add]
+    linear_combination (X ^ (m + 2).choose 2 * (1 + X * X ^ m) * X ^ (m + 1).choose 2 *
+      X ^ (c * (m - c))) * sg
+  rw [e] at hr
+  rw [(theorem218_G1 (K := K)).neg.unique hr]
+  exact hs.hasSum
+
+/-- **Theorem 218 (`G₀`, double sum)**: `G₀ = −Σ_{n≥1} x^{n²} − Σ_{n≥1} Σ_b x^{(5(n+1)²−b²)/4}`
+over `|b| ≤ n − 1`, `b ≡ n − 1 (2)`; stated as `Σ = −G₀ − Σ_{n≥1} x^{n²}`.
+
+Scope: in `K⟦X⟧`, `K` any field; the double sum is a sum over `(n − 1, c) ∈ ℕ × ℕ` with `c ≤ n − 1`
+(zero elsewhere) and `b = n − 1 − 2c`, the exponents written in `n − 1` and `c`; it follows from the
+`U_n` form and the formula for `U_n` (`U_succ_eq`).
+
+[formalises: v208 Theorem 218 (G₀ as a double sum)] -/
+theorem theorem218_G0_double :
+    HasSum (F0d (K := K)) (-(G0s + ∑' m, (X : K⟦X⟧) ^ ((m + 1) ^ 2))) := by
+  have h0 : ∀ p : ℕ × ℕ, ¬ p.2 ≤ p.1 → F0d (K := K) p = 0 := fun p hp ↦ by
+    rw [F0d, ite_eq_right_iff.2 fun h ↦ absurd h hp]
+  have hs : Summable (F0d (K := K)) := summable_tri _ (fun p hp ↦ by
+    rw [F0d, ite_eq_left_iff.2 fun h ↦ absurd hp h]
+    exact pow_dvd_pow _ (by nlinarith)) h0
+  have hr := hs.hasSum.prod_fiberwise (hasSum_rowT _ h0)
+  have hA : Summable fun m ↦ (X : K⟦X⟧) ^ ((m + 1) ^ 2) :=
+    summable_of_dvd fun m ↦ pow_dvd_pow _ (by nlinarith)
+  set v : ℕ → K⟦X⟧ := fun m ↦ (-1) ^ m * X ^ ((m + 2).choose 2 + 2 * m) * U X m
+  have hv : HasSum v (G0s + ∑' m, (X : K⟦X⟧) ^ ((m + 1) ^ 2)) := by
+    convert (theorem218_G0 (K := K)).add hA.hasSum using 1
+    funext m; simp only [v]; ring
+  have hv1 := (hasSum_nat_add_iff' 1).2 hv
+  rw [Finset.sum_range_one, show v 0 = 0 by simp [v, U_zero], sub_zero] at hv1
+  have e : (fun m ↦ ∑ c ∈ range (m + 1), F0d (K := K) (m, c)) = fun m ↦ -v (m + 1) := by
+    funext m
+    simp only [v]
+    rw [U_succ_eq, mul_sum, mul_sum, ← sum_neg_distrib]
+    refine sum_congr rfl fun c hc ↦ ?_
+    have hc' := mem_range.1 hc
+    have t := two_choose_two m
+    have t2 := ch_succ (m + 1)
+    have t3 := ch_succ (m + 2)
+    rw [F0d, ite_eq_left_iff.2 fun h ↦ absurd (by omega) h,
+      show (m + 1) ^ 2 + 3 * (m + 1) + 1 + c * (m - c) =
+        (m + 1 + 2).choose 2 + 2 * (m + 1) + ((m + 1).choose 2 + c * (m - c)) by nlinarith]
+    have sg : ((-1 : K⟦X⟧) ^ (m + 1)) * (-1) ^ m = -1 := by
+      rw [← pow_add, show m + 1 + m = 2 * m + 1 by ring, pow_succ, pow_mul]; simp
+    simp only [pow_add]
+    linear_combination (X ^ (m + 1 + 2).choose 2 * (X ^ 2) * X ^ (2 * m) * X ^ (m + 1).choose 2 *
+      X ^ (c * (m - c))) * sg
+  rw [e] at hr
+  rw [hv1.neg.unique hr]
+  exact hs.hasSum
+
 end T218
+
+/-! ## Lemma P236 -/
+
+section P236
+
+/-- The norm of `γ = m + aφ = ((2m + a) + a√5)/2`, `φ = (1 + √5)/2`:
+`N(γ) = m² + ma − a² = ((2m + a)² − 5a²)/4`. -/
+def nrmK (p : ℤ × ℤ) : ℤ := p.1 ^ 2 + p.1 * p.2 - p.2 ^ 2
+
+/-- Multiplication by the fundamental unit `ε = φ` in the coordinates `γ = m + aφ`:
+`(m + aφ)φ = a + (m + a)φ`. -/
+def epsK : (ℤ × ℤ) ≃ₗ[ℤ] (ℤ × ℤ) where
+  toFun p := (p.2, p.1 + p.2)
+  invFun p := (p.2 - p.1, p.1)
+  map_add' p q := by ext <;> simp; ring
+  map_smul' c p := by ext <;> simp; ring
+  left_inv p := by ext <;> simp
+  right_inv p := by ext <;> simp
+
+lemma epsK_apply (p : ℤ × ℤ) : epsK p = (p.2, p.1 + p.2) := rfl
+
+lemma epsK_symm_apply (p : ℤ × ℤ) : epsK.symm p = (p.2 - p.1, p.1) := rfl
+
+lemma nrmK_epsK (p : ℤ × ℤ) : nrmK (epsK p) = -nrmK p := by
+  simp only [nrmK, epsK_apply]; ring
+
+lemma zpow_preserves (M : (ℤ × ℤ) ≃ₗ[ℤ] (ℤ × ℤ)) (g : ℤ × ℤ → ℤ) (h : ∀ p, g (M p) = g p)
+    (k : ℤ) (p : ℤ × ℤ) : g ((M ^ k) p) = g p := by
+  have hi : ∀ p, g (M⁻¹ p) = g p := fun p ↦ by
+    rw [← h (M⁻¹ p), ← mul_apply_eq_comp, mul_inv_cancel, FunLike.coe_one_eq_id, id_eq]
+  induction k using Int.induction_on generalizing p with
+  | zero => simp
+  | succ n ih => rw [zpow_add_one, mul_apply_eq_comp, ih, h]
+  | pred n ih => rw [zpow_sub_one, mul_apply_eq_comp, ih, hi]
+
+/-- `ε²`: `(m + aφ)φ² = (m + a) + (m + 2a)φ`. -/
+lemma epsK_sq_apply (p : ℤ × ℤ) : (epsK ^ 2) p = (p.1 + p.2, p.1 + 2 * p.2) := by
+  rw [sq, mul_apply_eq_comp, epsK_apply, epsK_apply]; ext <;> simp; ring
+
+lemma epsK_sq_inv_apply (p : ℤ × ℤ) : (epsK ^ 2)⁻¹ p = (2 * p.1 - p.2, p.2 - p.1) := by
+  apply (epsK ^ 2).injective
+  rw [← mul_apply_eq_comp, mul_inv_cancel, FunLike.coe_one_eq_id, id_eq, epsK_sq_apply]
+  ext <;> simp <;> ring
+
+lemma nrmK_even (k : ℤ) (p : ℤ × ℤ) : nrmK ((epsK ^ (2 * k)) p) = nrmK p := by
+  rw [zpow_mul]
+  exact zpow_preserves _ nrmK (fun q ↦ by
+    rw [show ((epsK ^ (2 : ℤ)) : (ℤ × ℤ) ≃ₗ[ℤ] (ℤ × ℤ)) = epsK ^ 2 from zpow_natCast _ 2,
+      epsK_sq_apply]; simp only [nrmK]; ring) k p
+
+lemma nrmK_odd (k : ℤ) (p : ℤ × ℤ) : nrmK ((epsK ^ (2 * k + 1)) p) = -nrmK p := by
+  rw [zpow_add_one, mul_apply_eq_comp, nrmK_even, nrmK_epsK]
+
+lemma epsK_zpow_two_mul (k : ℤ) : epsK ^ (2 * k) = (epsK ^ 2) ^ k := by
+  rw [zpow_mul]; rfl
+
+lemma nrmK_sq (p : ℤ × ℤ) : nrmK ((epsK ^ 2) p) = nrmK p := by
+  rw [epsK_sq_apply]; simp only [nrmK]; ring
+
+lemma nrmK_sq_zpow (k : ℤ) (p : ℤ × ℤ) : nrmK (((epsK ^ 2) ^ k) p) = nrmK p :=
+  zpow_preserves _ nrmK nrmK_sq k p
+
+lemma nrmK_smul (u : ℤˣ) (p : ℤ × ℤ) : nrmK ((u : ℤ) • p) = nrmK p := by
+  rcases Int.units_eq_one_or u with rfl | rfl <;> simp [nrmK]
+
+/-- `N(γ) = 0` only for `γ = 0` (`√5` is irrational: compare the `5`-adic valuations of
+`(2m + a)²` and `5a²`). -/
+lemma nrmK_ne_zero {p : ℤ × ℤ} (hp : p ≠ 0) : nrmK p ≠ 0 := by
+  obtain ⟨m, a⟩ := p
+  intro h
+  simp only [nrmK] at h
+  have e : (2 * m + a) ^ 2 = 5 * a ^ 2 := by linear_combination 4 * h
+  by_cases ha : a = 0
+  · subst ha
+    exact hp (by ext <;> simp; nlinarith)
+  have hb : 2 * m + a ≠ 0 := fun hb ↦ ha (by rw [hb] at e; simpa using e)
+  have e' : (2 * m + a).natAbs * (2 * m + a).natAbs = 5 * (a.natAbs * a.natAbs) := by
+    have := congrArg Int.natAbs e
+    rwa [sq, sq, Int.natAbs_mul, Int.natAbs_mul, Int.natAbs_mul] at this
+  have hb' := Int.natAbs_ne_zero.2 hb
+  have ha' := Int.natAbs_ne_zero.2 ha
+  have v := congrArg (fun n ↦ n.factorization 5) e'
+  rw [Nat.factorization_mul hb' hb', Nat.factorization_mul (by norm_num) (mul_ne_zero ha' ha'),
+    Nat.factorization_mul ha' ha', Finsupp.add_apply, Finsupp.add_apply, Finsupp.add_apply,
+    Nat.Prime.factorization_self (by norm_num)] at v
+  omega
+
+/-- The domain of Lemma P236 (i): `N(γ) < 0`, `a ≥ 1`, `−a ≤ b < a`, `b = 2m + a`. -/
+def domI (p : ℤ × ℤ) : Prop :=
+  nrmK p < 0 ∧ 1 ≤ p.2 ∧ -p.2 ≤ 2 * p.1 + p.2 ∧ 2 * p.1 + p.2 < p.2
+
+/-- The domain of Lemma P236 (ii): `N(γ) > 0`, `c ≥ 1`, `−c/5 ≤ b < c/5`, `c = 2m + a`,
+`b = a`. -/
+def domII (p : ℤ × ℤ) : Prop :=
+  0 < nrmK p ∧ 1 ≤ 2 * p.1 + p.2 ∧ -(2 * p.1 + p.2) ≤ 5 * p.2 ∧ 5 * p.2 < 2 * p.1 + p.2
+
+lemma pow_succ_apply (M : (ℤ × ℤ) ≃ₗ[ℤ] (ℤ × ℤ)) (n : ℕ) (p : ℤ × ℤ) :
+    (M ^ (n + 1)) p = M ((M ^ n) p) := by
+  rw [pow_succ', mul_apply_eq_comp]
+
+/-- Iterating a map that sends a region `A` into a region `B ⊆ A`. -/
+lemma iter_region (M : (ℤ × ℤ) ≃ₗ[ℤ] (ℤ × ℤ)) (A B : ℤ × ℤ → Prop) (hBA : ∀ p, B p → A p)
+    (h : ∀ p, A p → B (M p)) (n : ℕ) (p : ℤ × ℤ) (hp : A p) : B ((M ^ (n + 1)) p) := by
+  induction n with
+  | zero => simpa using h p hp
+  | succ n ih => rw [pow_succ_apply]; exact h _ (hBA _ ih)
+
+/-- `ε^{2k}` with `k ≠ 0` moves the domain `D` off itself, given regions on both sides. -/
+lemma unique_core (D A B A' B' : ℤ × ℤ → Prop) (hBA : ∀ p, B p → A p) (hB'A' : ∀ p, B' p → A' p)
+    (hDA : ∀ p, D p → A p) (hDA' : ∀ p, D p → A' p)
+    (hf : ∀ p, A p → B ((epsK ^ 2) p)) (hb : ∀ p, A' p → B' ((epsK ^ 2)⁻¹ p))
+    (hBD : ∀ (u : ℤˣ) p, B p → ¬ D ((u : ℤ) • p)) (hB'D : ∀ (u : ℤˣ) p, B' p → ¬ D ((u : ℤ) • p))
+    (hneg : ∀ p, D p → ¬ D (-p)) (q : ℤ × ℤ) (hq : D q) (u : ℤˣ) (k : ℤ)
+    (h : D ((u : ℤ) • ((epsK ^ 2) ^ k) q)) : u = 1 ∧ k = 0 := by
+  rcases lt_trichotomy k 0 with hk | rfl | hk
+  · obtain ⟨n, rfl⟩ : ∃ n : ℕ, k = -(n + 1 : ℕ) := ⟨(-k - 1).toNat, by omega⟩
+    rw [zpow_neg, zpow_natCast, ← inv_pow] at h
+    exact absurd h (hB'D u _ (iter_region _ A' B' hB'A' hb n q (hDA' q hq)))
+  · rcases Int.units_eq_one_or u with rfl | rfl
+    · exact ⟨rfl, rfl⟩
+    · simp only [zpow_zero, FunLike.coe_one_eq_id, id_eq, Units.val_neg, Units.val_one,
+        neg_smul, one_smul] at h
+      exact absurd h (hneg q hq)
+  · obtain ⟨n, rfl⟩ : ∃ n : ℕ, k = (n + 1 : ℕ) := ⟨(k - 1).toNat, by omega⟩
+    rw [zpow_natCast] at h
+    exact absurd h (hBD u _ (iter_region _ A B hBA hf n q (hDA q hq)))
+
+lemma smul_apply_comm (u : ℤ) (M : (ℤ × ℤ) ≃ₗ[ℤ] (ℤ × ℤ)) (p : ℤ × ℤ) :
+    M (u • p) = u • M p := map_smul M u p
+
+/-- From `∃ k, D(ε^{2k}q)` for every `q` with `N(q)` of the sign of `D`, and uniqueness at
+one point, the generator in `D` of every element of nonzero norm. -/
+lemma exists_unique_dom (D : ℤ × ℤ → Prop) (sgn : ℤ → Prop) (hD : ∀ p, D p → sgn (nrmK p))
+    (hsg : ∀ t, t ≠ 0 → (sgn t ∨ sgn (-t))) (hsg' : ∀ t, sgn t → ¬ sgn (-t))
+    (hex : ∀ q, sgn (nrmK q) → ∃ (u : ℤˣ) (k : ℤ), D ((u : ℤ) • ((epsK ^ 2) ^ k) q))
+    (huniq : ∀ q, D q → ∀ (u : ℤˣ) (k : ℤ), D ((u : ℤ) • ((epsK ^ 2) ^ k) q) → u = 1 ∧ k = 0)
+    (p : ℤ × ℤ) (hp : nrmK p ≠ 0) :
+    ∃! v : ℤˣ × ℤ, D ((v.1 : ℤ) • (epsK ^ v.2) p) := by
+  have rel : ∀ (v w : ℤˣ × ℤ), (w.1 : ℤ) • (epsK ^ w.2) p =
+      ((w.1 * v.1 : ℤˣ) : ℤ) • (epsK ^ (w.2 - v.2)) ((v.1 : ℤ) • (epsK ^ v.2) p) := by
+    intro v w
+    rw [map_smul, ← mul_apply_eq_comp, ← zpow_add, sub_add_cancel, smul_smul, Units.val_mul,
+      mul_assoc, ← Units.val_mul, Int.units_mul_self, Units.val_one, mul_one]
+  refine existsUnique_of_exists_of_unique ?_ fun v w hv hw ↦ ?_
+  · rcases hsg _ hp with h | h
+    · obtain ⟨u, k, hk⟩ := hex p h
+      exact ⟨(u, 2 * k), by rwa [epsK_zpow_two_mul]⟩
+    · rw [← nrmK_epsK] at h
+      obtain ⟨u, k, hk⟩ := hex _ h
+      refine ⟨(u, 2 * k + 1), ?_⟩
+      rwa [zpow_add_one, mul_apply_eq_comp, epsK_zpow_two_mul]
+  · rw [rel v w] at hw
+    set q := (v.1 : ℤ) • (epsK ^ v.2) p
+    obtain ⟨k, hk | hk⟩ := Int.even_or_odd' (w.2 - v.2)
+    · rw [hk, epsK_zpow_two_mul] at hw
+      obtain ⟨h1, h2⟩ := huniq q hv _ k hw
+      have e1 : w.1 = v.1 := by
+        rw [← mul_one v.1, ← h1, mul_comm w.1, ← mul_assoc, Int.units_mul_self, one_mul]
+      exact Prod.ext e1.symm (by omega)
+    · rw [hk] at hw
+      have := hD _ hw
+      rw [nrmK_smul, nrmK_odd] at this
+      exact absurd this (hsg' _ (hD q hv))
+
+lemma zpow_sub_one_apply (k : ℤ) (p : ℤ × ℤ) :
+    ((epsK ^ 2) ^ (k - 1)) p = ((epsK ^ 2) ^ k) ((epsK ^ 2)⁻¹ p) := by
+  rw [zpow_sub_one, mul_apply_eq_comp]
+
+lemma zpow_add_one_apply (k : ℤ) (p : ℤ × ℤ) :
+    ((epsK ^ 2) ^ (k + 1)) p = ((epsK ^ 2) ^ k) ((epsK ^ 2) p) := by
+  rw [zpow_add_one, mul_apply_eq_comp]
+
+lemma nrmK_sq_inv (p : ℤ × ℤ) : nrmK ((epsK ^ 2)⁻¹ p) = nrmK p := by
+  rw [epsK_sq_inv_apply]; simp only [nrmK]; ring
+
+/-- The descent of Lemma P236 (i) on `a`. -/
+lemma exists_domI (N : ℕ) : ∀ q : ℤ × ℤ, q.2 = N → 0 < q.2 → nrmK q < 0 →
+    ∃ k : ℤ, domI (((epsK ^ 2) ^ k) q) := by
+  induction N using Nat.strong_induction_on with
+  | _ N ih =>
+  intro q hN ha hn
+  obtain ⟨m, a⟩ := q
+  simp only [nrmK] at hN ha hn
+  rcases lt_trichotomy m 0 with hm | rfl | hm
+  · by_cases hma : -a ≤ m
+    · exact ⟨0, by simp only [zpow_zero, FunLike.coe_one_eq_id, id_eq, domI, nrmK]; omega⟩
+    · -- `b < −a`: apply `ε²`, which lowers `a`
+      have h1 : 0 < m + 2 * a := by nlinarith
+      obtain ⟨k, hk⟩ := ih (m + 2 * a).toNat (by omega) ((epsK ^ 2) (m, a))
+        (by rw [epsK_sq_apply]; simp only; omega) (by rw [epsK_sq_apply]; simp only; omega)
+        (by rw [nrmK_sq]; simpa [nrmK] using hn)
+      exact ⟨k + 1, by rwa [zpow_add_one_apply]⟩
+  · refine ⟨-1, ?_⟩
+    rw [zpow_neg_one, epsK_sq_inv_apply]
+    simp only [domI, nrmK]
+    refine ⟨by nlinarith, by omega, by omega, by omega⟩
+  · -- `b > a`: apply `ε^{−2}`, which lowers `a`
+    have h1 : m < a := by nlinarith
+    obtain ⟨k, hk⟩ := ih (a - m).toNat (by omega) ((epsK ^ 2)⁻¹ (m, a))
+      (by rw [epsK_sq_inv_apply]; simp only; omega) (by rw [epsK_sq_inv_apply]; simp only; omega)
+      (by rw [nrmK_sq_inv]; simpa [nrmK] using hn)
+    exact ⟨k - 1, by rwa [zpow_sub_one_apply]⟩
+
+/-- **Lemma P236 (i)**, element form: every `γ = m + aφ ∈ O_K` of norm `≠ 0` has exactly one
+associate `±ε^jγ` in the domain `N < 0`, `a ≥ 1`, `−a ≤ b < a` (`b = 2m + a`).
+
+Scope: `O_K = ℤ[φ]`, `φ = (1 + √5)/2`, in the coordinates `γ = m + aφ ↔ (m, a) ∈ ℤ × ℤ`, so
+`γ = (b + a√5)/2` with `b = 2m + a`; `N` is `nrmK`, multiplication by `ε = φ` is `epsK`. Stated for
+elements: exactly one `(±1, j)` puts `±ε^jγ` in the domain. That `O_K` is a principal ideal domain
+with units `±ε^k` (classical) is not formalised; with it this is the statement about ideals.
+
+[formalises: v208 Lemma P236 (i)] -/
+theorem lemmaP236_i (p : ℤ × ℤ) (hp : nrmK p ≠ 0) :
+    ∃! v : ℤˣ × ℤ, domI ((v.1 : ℤ) • (epsK ^ v.2) p) := by
+  refine exists_unique_dom domI (· < 0) (fun p h ↦ h.1) (fun t ht ↦ by omega)
+    (fun t ht ↦ by omega) ?_ ?_ p hp
+  · intro q hq
+    rcases lt_trichotomy q.2 0 with h | h | h
+    · obtain ⟨k, hk⟩ := exists_domI (-q.2).toNat (-q) (by simp; omega) (by simp; omega)
+        (by rwa [show -q = ((-1 : ℤˣ) : ℤ) • q by simp, nrmK_smul])
+      refine ⟨-1, k, ?_⟩
+      rwa [Units.val_neg, Units.val_one, neg_one_smul, ← map_neg]
+    · exfalso
+      obtain ⟨m, a⟩ := q
+      simp only [nrmK] at hq h
+      subst h; nlinarith
+    · obtain ⟨k, hk⟩ := exists_domI q.2.toNat q (by omega) h hq
+      exact ⟨1, k, by rwa [Units.val_one, one_smul]⟩
+  · intro q hq u k h
+    refine unique_core domI (fun p ↦ 0 < p.2 ∧ -p.2 ≤ p.1) (fun p ↦ 0 < p.2 ∧ 0 ≤ p.1)
+      (fun p ↦ 0 < p.2 ∧ p.1 < 0) (fun p ↦ 0 < p.2 ∧ p.1 < -p.2)
+      (fun p h ↦ ⟨h.1, by omega⟩) (fun p h ↦ ⟨h.1, by omega⟩)
+      (fun p h ↦ ⟨by have := h.2.1; omega, by have := h.2.2; omega⟩)
+      (fun p h ↦ ⟨by have := h.2.1; omega, by have := h.2.2.2; omega⟩)
+      (fun p h ↦ by rw [epsK_sq_apply]; exact ⟨by omega, by omega⟩)
+      (fun p h ↦ by rw [epsK_sq_inv_apply]; exact ⟨by omega, by omega⟩) ?_ ?_ ?_ q hq u k h
+    · intro u p hp hD
+      rcases Int.units_eq_one_or u with rfl | rfl <;> simp [domI] at hD <;> omega
+    · intro u p hp hD
+      rcases Int.units_eq_one_or u with rfl | rfl <;> simp [domI] at hD <;> omega
+    · intro p hp hD
+      simp [domI] at hD hp; omega
+
+/-- The descent of Lemma P236 (ii) on `c`. -/
+lemma exists_domII (N : ℕ) : ∀ q : ℤ × ℤ, 2 * q.1 + q.2 = N → 0 < 2 * q.1 + q.2 →
+    0 < nrmK q → ∃ k : ℤ, domII (((epsK ^ 2) ^ k) q) := by
+  induction N using Nat.strong_induction_on with
+  | _ N ih =>
+  intro q hN hc hn
+  obtain ⟨m, a⟩ := q
+  simp only [nrmK] at hN hc hn
+  rcases lt_trichotomy (5 * a) (2 * m + a) with h | h | h
+  · by_cases hl : -(2 * m + a) ≤ 5 * a
+    · exact ⟨0, by simp only [zpow_zero, FunLike.coe_one_eq_id, id_eq, domII, nrmK]; omega⟩
+    · -- `5b < −c`: apply `ε²`, which lowers `c`
+      have h1 : 0 < 3 * m + 4 * a := by nlinarith
+      obtain ⟨k, hk⟩ := ih (3 * m + 4 * a).toNat (by omega) ((epsK ^ 2) (m, a))
+        (by rw [epsK_sq_apply]; simp only; omega) (by rw [epsK_sq_apply]; simp only; omega)
+        (by rw [nrmK_sq]; simpa [nrmK] using hn)
+      exact ⟨k + 1, by rwa [zpow_add_one_apply]⟩
+  · refine ⟨-1, ?_⟩
+    rw [zpow_neg_one, epsK_sq_inv_apply]
+    simp only [domII, nrmK]
+    refine ⟨by nlinarith, by omega, by omega, by omega⟩
+  · -- `5b > c`: apply `ε^{−2}`, which lowers `c`
+    have h1 : 0 < 3 * m - a := by nlinarith
+    obtain ⟨k, hk⟩ := ih (3 * m - a).toNat (by omega) ((epsK ^ 2)⁻¹ (m, a))
+      (by rw [epsK_sq_inv_apply]; simp only; omega) (by rw [epsK_sq_inv_apply]; simp only; omega)
+      (by rw [nrmK_sq_inv]; simpa [nrmK] using hn)
+    exact ⟨k - 1, by rwa [zpow_sub_one_apply]⟩
+
+/-- **Lemma P236 (ii)**, element form: every `γ = m + aφ = (c + b√5)/2 ∈ O_K` of norm `≠ 0` has
+exactly one associate `±ε^jγ` in the domain `N > 0`, `c ≥ 1`, `−c/5 ≤ b < c/5`.
+
+Scope: `O_K = ℤ[φ]`, `φ = (1 + √5)/2`, in the coordinates `γ = m + aφ ↔ (m, a) ∈ ℤ × ℤ`, so
+`γ = (c + b√5)/2` with `c = 2m + a`, `b = a`; `N` is `nrmK`, multiplication by `ε = φ` is `epsK`.
+Stated for elements: exactly one `(±1, j)` puts `±ε^jγ` in the domain. That `O_K` is a principal
+ideal domain with units `±ε^k` (classical) is not formalised; with it this is the statement about
+ideals.
+
+[formalises: v208 Lemma P236 (ii)] -/
+theorem lemmaP236_ii (p : ℤ × ℤ) (hp : nrmK p ≠ 0) :
+    ∃! v : ℤˣ × ℤ, domII ((v.1 : ℤ) • (epsK ^ v.2) p) := by
+  refine exists_unique_dom domII (0 < ·) (fun p h ↦ h.1) (fun t ht ↦ by omega)
+    (fun t ht ↦ by omega) ?_ ?_ p hp
+  · intro q hq
+    rcases lt_trichotomy (2 * q.1 + q.2) 0 with h | h | h
+    · obtain ⟨k, hk⟩ := exists_domII (-(2 * q.1 + q.2)).toNat (-q) (by simp; omega)
+        (by simp; omega) (by rwa [show -q = ((-1 : ℤˣ) : ℤ) • q by simp, nrmK_smul])
+      refine ⟨-1, k, ?_⟩
+      rwa [Units.val_neg, Units.val_one, neg_one_smul, ← map_neg]
+    · exfalso
+      obtain ⟨m, a⟩ := q
+      simp only [nrmK] at hq h
+      have : a = -2 * m := by omega
+      subst this; nlinarith
+    · obtain ⟨k, hk⟩ := exists_domII (2 * q.1 + q.2).toNat q (by omega) h hq
+      exact ⟨1, k, by rwa [Units.val_one, one_smul]⟩
+  · intro q hq u k h
+    refine unique_core domII (fun p ↦ 0 < 2 * p.1 + p.2 ∧ -(2 * p.1 + p.2) ≤ 5 * p.2)
+      (fun p ↦ 0 < 2 * p.1 + p.2 ∧ 2 * p.1 + p.2 ≤ 5 * p.2)
+      (fun p ↦ 0 < 2 * p.1 + p.2 ∧ 5 * p.2 < 2 * p.1 + p.2)
+      (fun p ↦ 0 < 2 * p.1 + p.2 ∧ 5 * p.2 < -(2 * p.1 + p.2))
+      (fun p h ↦ ⟨h.1, by omega⟩) (fun p h ↦ ⟨h.1, by omega⟩)
+      (fun p h ↦ ⟨by have := h.2.1; omega, by have := h.2.2.1; omega⟩)
+      (fun p h ↦ ⟨by have := h.2.1; omega, by have := h.2.2.2; omega⟩)
+      (fun p h ↦ by rw [epsK_sq_apply]; exact ⟨by omega, by omega⟩)
+      (fun p h ↦ by rw [epsK_sq_inv_apply]; exact ⟨by omega, by omega⟩) ?_ ?_ ?_ q hq u k h
+    · intro u p hp hD
+      rcases Int.units_eq_one_or u with rfl | rfl <;> simp [domII] at hD <;> omega
+    · intro u p hp hD
+      rcases Int.units_eq_one_or u with rfl | rfl <;> simp [domII] at hD <;> omega
+    · intro p hp hD
+      simp [domII] at hD hp; omega
+
+end P236
+
+/-! ## Corollary 71, as sums over the domains of Lemma P236 -/
+
+section Cor71
+
+open PowerSeries
+open scoped PowerSeries.DiscreteTopology
+
+instance : DecidablePred domI := fun p ↦ by unfold domI; infer_instance
+
+instance : DecidablePred domII := fun p ↦ by unfold domII; infer_instance
+
+variable {K : Type*} [Field K]
+
+lemma hasSum_reindexZ {β γ : Type*} {f : β → K⟦X⟧} {g : γ → K⟦X⟧} (i : γ → β) (S : Set γ)
+    (hg : ∀ x ∉ S, g x = 0) (hi : Set.InjOn i S) (hf : ∀ p, f p ≠ 0 → ∃ x ∈ S, i x = p)
+    (hfg : ∀ x ∈ S, f (i x) = g x) {s : K⟦X⟧} (h : HasSum g s) : HasSum f s := by
+  have mem : ∀ x : Function.support g, x.1 ∈ S := fun x ↦ by
+    by_contra hx; exact x.2 (hg _ hx)
+  refine (hasSum_iff_hasSum_of_ne_zero_bij (fun x : Function.support g ↦ i x.1)
+    (fun x y hxy ↦ Subtype.ext (hi (mem x) (mem y) hxy)) (fun p hp ↦ ?_)
+    (fun x ↦ hfg x.1 (mem x))).2 h
+  obtain ⟨x, hx, rfl⟩ := hf p hp
+  exact ⟨⟨x, by rw [Function.mem_support, ← hfg x hx]; exact hp⟩, rfl⟩
+
+/-- `N(γ)` modulo `5` from `c = 2m + a` modulo `5`: `4N(γ) = c² − 5a²`. -/
+lemma nrmK_mod_five (p : ℤ × ℤ) :
+    (nrmK p % 5 = 1 ↔ (2 * p.1 + p.2) % 5 = 2 ∨ (2 * p.1 + p.2) % 5 = 3) ∧
+    (nrmK p % 5 = 4 ↔ (2 * p.1 + p.2) % 5 = 1 ∨ (2 * p.1 + p.2) % 5 = 4) := by
+  obtain ⟨m, a⟩ := p
+  obtain ⟨q1, r1, h1, h1', rfl⟩ : ∃ q r, 0 ≤ r ∧ r < 5 ∧ m = 5 * q + r :=
+    ⟨m / 5, m % 5, by omega, by omega, by omega⟩
+  obtain ⟨q2, r2, h2, h2', rfl⟩ : ∃ q r, 0 ≤ r ∧ r < 5 ∧ a = 5 * q + r :=
+    ⟨a / 5, a % 5, by omega, by omega, by omega⟩
+  have e : nrmK (5 * q1 + r1, 5 * q2 + r2) = 5 * (5 * q1 ^ 2 + 2 * q1 * r1 + r1 * q2 + q1 * r2 +
+      5 * q1 * q2 - 2 * q2 * r2 - 5 * q2 ^ 2) + (r1 ^ 2 + r1 * r2 - r2 ^ 2) := by
+    simp only [nrmK]; ring
+  rw [e]
+  generalize 5 * q1 ^ 2 + 2 * q1 * r1 + r1 * q2 + q1 * r2 + 5 * q1 * q2 - 2 * q2 * r2 -
+    5 * q2 ^ 2 = t
+  interval_cases r1 <;> interval_cases r2 <;> omega
+
+lemma iteT {α : Type*} {c : Prop} [Decidable c] {a b : α} (h : c) : (if c then a else b) = a :=
+  ite_eq_left_of_eq_true _ _ (eq_true h)
+
+lemma iteF {α : Type*} {c : Prop} [Decidable c] {a b : α} (h : ¬ c) : (if c then a else b) = b :=
+  ite_eq_right_of_eq_false _ _ (eq_false h)
+
+lemma X_pow_ne_zero (e : ℕ) : (X : K⟦X⟧) ^ e ≠ 0 := pow_ne_zero _ X_ne_zero
+
+lemma toNat_eq_of_eq {t : ℤ} {e : ℕ} (h : t = e) : t.toNat = e := by omega
+
+/-- **Corollary 71 (`G₀`), over the domain of Lemma P236 (i)**:
+`−G₀ = Σ_γ x^{−N(γ)}`, the sum over `γ = m + aφ` with `N(γ) < 0`, `a ≥ 1`, `−a ≤ b < a`.
+
+Scope: partial: in `K⟦X⟧`, `K` any field, the sum over the domain of Lemma P236 (i) in the
+coordinates of `lemmaP236_i`, which is the step of the proof from Theorem 218. The passage to ideals
+(Lemma P236 with the classical facts on `O_K`), the forms with `r(m)` and the Lambert series, and
+the 5-dissection are classical arithmetic of `ℚ(√5)` and not formalised.
+
+[formalises: v208 Corollary 71 (G₀ over the domain of P236 (i))] -/
+theorem corollary71_G0 :
+    HasSum (fun p : ℤ × ℤ ↦ if domI p then (X : K⟦X⟧) ^ (-nrmK p).toNat else 0) (-G0s) := by
+  have hA : Summable fun m ↦ (X : K⟦X⟧) ^ ((m + 1) ^ 2) :=
+    MockTheta.ZS.summable_of_dvd fun m ↦ pow_dvd_pow _ (by nlinarith)
+  have hin : HasSum (fun p : ℤ × ℤ ↦ if domI p ∧ -p.2 < p.1 then (X : K⟦X⟧) ^ (-nrmK p).toNat
+      else 0) (-(G0s + ∑' m, (X : K⟦X⟧) ^ ((m + 1) ^ 2))) := by
+    refine hasSum_reindexZ (fun x : ℕ × ℕ ↦ (-(x.2 : ℤ) - 1, (x.1 : ℤ) + 2)) {x | x.2 ≤ x.1}
+      (fun x hx ↦ iteF hx) (fun x _ y _ h ↦ ?_) (fun p hp ↦ ?_) (fun x hxS ↦ ?_)
+      theorem218_G0_double
+    · simp only [Prod.mk.injEq] at h; ext <;> omega
+    · obtain ⟨⟨_, h1, h2, h3⟩, h4⟩ := (ne_eq _ _ ▸ ite_ne_right_iff).1 hp |>.1
+      exact ⟨((p.2 - 2).toNat, (-p.1 - 1).toNat),
+        (show (-p.1 - 1).toNat ≤ (p.2 - 2).toNat by omega), by ext <;> simp <;> omega⟩
+    · have hx : x.2 ≤ x.1 := hxS
+      have hN : nrmK (-(x.2 : ℤ) - 1, (x.1 : ℤ) + 2) =
+          -(((x.1 + 1) ^ 2 + 3 * (x.1 + 1) + 1 + x.2 * (x.1 - x.2) : ℕ) : ℤ) := by
+        simp only [nrmK]; push_cast [Nat.cast_sub hx]; ring
+      have hp : 0 < (x.1 + 1) ^ 2 + 3 * (x.1 + 1) + 1 + x.2 * (x.1 - x.2) := by positivity
+      have hd : domI (-(x.2 : ℤ) - 1, (x.1 : ℤ) + 2) := ⟨by rw [hN]; omega, by simp only; omega,
+        by simp only; omega, by simp only; omega⟩
+      rw [iteT hxS, iteT ⟨hd, by simp only; omega⟩, hN, neg_neg, Int.toNat_natCast]
+  have hbd : HasSum (fun p : ℤ × ℤ ↦ if domI p ∧ p.1 = -p.2 then (X : K⟦X⟧) ^ (-nrmK p).toNat
+      else 0) (∑' m, (X : K⟦X⟧) ^ ((m + 1) ^ 2)) := by
+    refine hasSum_reindexZ (fun k : ℕ ↦ (-(k : ℤ) - 1, (k : ℤ) + 1)) Set.univ
+      (fun x hx ↦ absurd (Set.mem_univ x) hx) (fun x _ y _ h ↦ ?_) (fun p hp ↦ ?_)
+      (fun k _ ↦ ?_) hA.hasSum
+    · simp only [Prod.mk.injEq] at h; omega
+    · obtain ⟨⟨_, h1, h2, h3⟩, h4⟩ := (ne_eq _ _ ▸ ite_ne_right_iff).1 hp |>.1
+      exact ⟨(p.2 - 1).toNat, Set.mem_univ _, by ext <;> simp <;> omega⟩
+    · have hN : nrmK (-(k : ℤ) - 1, (k : ℤ) + 1) = -(((k + 1) ^ 2 : ℕ) : ℤ) := by
+        simp only [nrmK]; push_cast; ring
+      have hp : 0 < (k + 1) ^ 2 := by positivity
+      have hd : domI (-(k : ℤ) - 1, (k : ℤ) + 1) := ⟨by rw [hN]; omega, by simp only; omega,
+        by simp only; omega, by simp only; omega⟩
+      rw [iteT ⟨hd, by simp only; omega⟩, hN, neg_neg, Int.toNat_natCast]
+  convert hin.add hbd using 1
+  · funext p
+    by_cases h : domI p
+    · have := h.2.2.1
+      by_cases h' : -p.2 < p.1
+      · rw [iteT h, iteT ⟨h, h'⟩, iteF (fun h'' ↦ by omega), add_zero]
+      · rw [iteT h, iteF (fun h'' ↦ h' h''.2), iteT ⟨h, by omega⟩, zero_add]
+    · rw [iteF h, iteF (fun h'' ↦ h h''.1), iteF (fun h'' ↦ h h''.1), add_zero]
+  · ring
+
+/-- The element `γ = (2n + u + c) + (n − 2c)φ = (5n + 2u + (n − 2c)√5)/2` for the term `(n, c)`
+of a double sum of Theorem 218 (`n = x.1`, `c = x.2`). -/
+def iU (u : ℕ) (x : ℕ × ℕ) : ℤ × ℤ := (2 * x.1 + u + x.2, (x.1 : ℤ) - 2 * x.2)
+
+lemma nrmK_iU (u : ℕ) (x : ℕ × ℕ) (hx : x.2 ≤ x.1) :
+    nrmK (iU u x) = 5 * ((x.1 ^ 2 + u * x.1 + x.2 * (x.1 - x.2) : ℕ) : ℤ) + u ^ 2 := by
+  simp only [nrmK, iU]; push_cast [Nat.cast_sub hx]; ring
+
+/-- The terms of a double sum of Theorem 218 with `c = 5n + 2u` are the elements of the domain of
+Lemma P236 (ii) with `c ≡ 2u (5)`. -/
+lemma hasSum_domII_reindex (u : ℕ) (hu1 : 1 ≤ u) (hu4 : u ≤ 4) (E : ℤ → ℤ) (eg : ℕ × ℕ → ℕ)
+    (hE : ∀ x : ℕ × ℕ, x.2 ≤ x.1 → E (nrmK (iU u x)) = eg x) {s : K⟦X⟧}
+    (h : HasSum (fun x : ℕ × ℕ ↦ if x.2 ≤ x.1 then (X : K⟦X⟧) ^ eg x else 0) s) :
+    HasSum (fun p : ℤ × ℤ ↦ if domII p ∧ (2 * p.1 + p.2) % 5 = (2 * u : ℤ) % 5 then
+      (X : K⟦X⟧) ^ (E (nrmK p)).toNat else 0) s := by
+  refine hasSum_reindexZ (iU u) {x | x.2 ≤ x.1} (fun x hx ↦ iteF hx) (fun x _ y _ h ↦ ?_)
+    (fun p hp ↦ ?_) (fun x hxS ↦ ?_) h
+  · simp only [iU, Prod.mk.injEq] at h; ext <;> omega
+  · obtain ⟨⟨_, h1, h2, h3⟩, h4⟩ := (ne_eq _ _ ▸ ite_ne_right_iff).1 hp |>.1
+    refine ⟨(((2 * p.1 + p.2 - 2 * u) / 5).toNat,
+      ((((2 * p.1 + p.2 - 2 * u) / 5) - p.2) / 2).toNat),
+      (show _ ≤ ((2 * p.1 + p.2 - 2 * u) / 5).toNat by omega), ?_⟩
+    simp only [iU]; ext <;> simp <;> omega
+  · have hx : x.2 ≤ x.1 := hxS
+    have hN := nrmK_iU u x hx
+    have hp : 0 < nrmK (iU u x) := by rw [hN]; positivity
+    have hd : domII (iU u x) := ⟨hp, by simp only [iU]; omega, by simp only [iU]; omega,
+      by simp only [iU]; omega⟩
+    rw [iteT hxS, iteT ⟨hd, by simp only [iU]; omega⟩, hE x hx]
+    rfl
+
+/-- `G₂` split into its two monomials. -/
+lemma hasSum_splitT {F Fa Fb : ℕ × ℕ → K⟦X⟧} (hF : ∀ x, F x = Fa x + Fb x) (ha : Summable Fa)
+    (hb : Summable Fb) {s : K⟦X⟧} (h : HasSum F s) : s = ∑' x, Fa x + ∑' x, Fb x :=
+  h.unique (by rw [funext hF]; exact ha.hasSum.add hb.hasSum)
+
+lemma summable_triX (e : ℕ × ℕ → ℕ) (he : ∀ x : ℕ × ℕ, x.2 ≤ x.1 → x.1 ≤ e x) :
+    Summable fun x : ℕ × ℕ ↦ if x.2 ≤ x.1 then (X : K⟦X⟧) ^ e x else 0 :=
+  summable_tri _ (fun x hx ↦ by rw [iteT hx]; exact pow_dvd_pow _ (he x hx))
+    (fun x hx ↦ iteF hx)
+
+/-- **Corollary 71 (`G₂`), over the domain of Lemma P236 (ii)**:
+`G₂ = Σ_γ x^{(N(γ)−1)/5}`, the sum over `γ = (c + b√5)/2` with `N(γ) > 0`, `c ≥ 1`,
+`−c/5 ≤ b < c/5` and `N(γ) ≡ 1 (5)`.
+
+Scope: partial: in `K⟦X⟧`, `K` any field, the sum over the domain of Lemma P236 (ii) in the
+coordinates of `lemmaP236_ii`, which is the step of the proof from Theorem 218. The passage to
+ideals (Lemma P236 with the classical facts on `O_K`), the forms with `r(m)` and the Lambert series,
+and the 5-dissection are classical arithmetic of `ℚ(√5)` and not formalised.
+
+[formalises: v208 Corollary 71 (G₂ over the domain of P236 (ii))] -/
+theorem corollary71_G2 :
+    HasSum (fun p : ℤ × ℤ ↦ if domII p ∧ nrmK p % 5 = 1 then
+      (X : K⟦X⟧) ^ ((nrmK p - 1) / 5).toNat else 0) G2s := by
+  set ea : ℕ × ℕ → ℕ := fun x ↦ x.1 * (x.1 + 1) + x.2 * (x.1 - x.2)
+  set eb : ℕ × ℕ → ℕ := fun x ↦ (x.1 + 1) * (x.1 + 3) + x.2 * (x.1 - x.2)
+  have sa := summable_triX (K := K) ea fun x _ ↦ by simp only [ea]; nlinarith
+  have sb := summable_triX (K := K) eb fun x _ ↦ by simp only [eb]; nlinarith
+  have e := hasSum_splitT (fun x ↦ ?_) sa sb (theorem218_G2_double (K := K))
+  · have hA := hasSum_domII_reindex (K := K) 1 le_rfl (by norm_num) (fun N ↦ (N - 1) / 5) ea
+      (fun x hx ↦ by
+        rw [nrmK_iU 1 x hx]
+        have : ea x = x.1 ^ 2 + 1 * x.1 + x.2 * (x.1 - x.2) := by simp only [ea]; ring
+        rw [this]; generalize x.1 ^ 2 + 1 * x.1 + x.2 * (x.1 - x.2) = t; push_cast; omega)
+      sa.hasSum
+    have hB := hasSum_domII_reindex (K := K) 4 (by norm_num) le_rfl (fun N ↦ (N - 1) / 5) eb
+      (fun x hx ↦ by
+        rw [nrmK_iU 4 x hx]
+        have : eb x = x.1 ^ 2 + 4 * x.1 + x.2 * (x.1 - x.2) + 3 := by simp only [eb]; ring
+        rw [this]; generalize x.1 ^ 2 + 4 * x.1 + x.2 * (x.1 - x.2) = t; push_cast; omega)
+      sb.hasSum
+    rw [e]
+    convert hA.add hB using 1
+    funext p
+    have hm := (nrmK_mod_five p).1
+    by_cases hd : domII p
+    · by_cases h1 : nrmK p % 5 = 1
+      · rcases hm.1 h1 with h | h
+        · rw [iteT ⟨hd, h1⟩, iteT ⟨hd, by omega⟩, iteF (fun h' ↦ by omega), add_zero]
+        · rw [iteT ⟨hd, h1⟩, iteF (fun h' ↦ by omega), iteT ⟨hd, by omega⟩, zero_add]
+      · rw [iteF (fun h' ↦ h1 h'.2), iteF (fun h' ↦ h1 (hm.2 (Or.inl (by omega)))),
+          iteF (fun h' ↦ h1 (hm.2 (Or.inr (by omega)))), add_zero]
+    · rw [iteF (fun h' ↦ hd h'.1), iteF (fun h' ↦ hd h'.1), iteF (fun h' ↦ hd h'.1), add_zero]
+  · simp only [F2d, ea, eb]
+    split_ifs <;> simp
+
+/-- **Corollary 71 (`G₁`), over the domain of Lemma P236 (ii)**:
+`−G₁ = Σ_γ x^{(N(γ)+1)/5}`, the sum over `γ = (c + b√5)/2` with `N(γ) > 0`, `c ≥ 1`,
+`−c/5 ≤ b < c/5` and `N(γ) ≡ 4 (5)`.
+
+Scope: partial: in `K⟦X⟧`, `K` any field, the sum over the domain of Lemma P236 (ii) in the
+coordinates of `lemmaP236_ii`, which is the step of the proof from Theorem 218. The passage to
+ideals (Lemma P236 with the classical facts on `O_K`), the forms with `r(m)` and the Lambert series,
+and the 5-dissection are classical arithmetic of `ℚ(√5)` and not formalised.
+
+[formalises: v208 Corollary 71 (G₁ over the domain of P236 (ii))] -/
+theorem corollary71_G1 :
+    HasSum (fun p : ℤ × ℤ ↦ if domII p ∧ nrmK p % 5 = 4 then
+      (X : K⟦X⟧) ^ ((nrmK p + 1) / 5).toNat else 0) (-G1s) := by
+  set ea : ℕ × ℕ → ℕ := fun x ↦ (x.1 + 1) ^ 2 + x.2 * (x.1 - x.2)
+  set eb : ℕ × ℕ → ℕ := fun x ↦ (x.1 + 1) * (x.1 + 2) + x.2 * (x.1 - x.2)
+  have sa := summable_triX (K := K) ea fun x _ ↦ by simp only [ea]; nlinarith
+  have sb := summable_triX (K := K) eb fun x _ ↦ by simp only [eb]; nlinarith
+  have e := hasSum_splitT (fun x ↦ ?_) sa sb (theorem218_G1_double (K := K))
+  · have hA := hasSum_domII_reindex (K := K) 2 (by norm_num) (by norm_num) (fun N ↦ (N + 1) / 5)
+      ea (fun x hx ↦ by
+        rw [nrmK_iU 2 x hx]
+        have : ea x = x.1 ^ 2 + 2 * x.1 + x.2 * (x.1 - x.2) + 1 := by simp only [ea]; ring
+        rw [this]; generalize x.1 ^ 2 + 2 * x.1 + x.2 * (x.1 - x.2) = t; push_cast; omega)
+      sa.hasSum
+    have hB := hasSum_domII_reindex (K := K) 3 (by norm_num) (by norm_num) (fun N ↦ (N + 1) / 5)
+      eb (fun x hx ↦ by
+        rw [nrmK_iU 3 x hx]
+        have : eb x = x.1 ^ 2 + 3 * x.1 + x.2 * (x.1 - x.2) + 2 := by simp only [eb]; ring
+        rw [this]; generalize x.1 ^ 2 + 3 * x.1 + x.2 * (x.1 - x.2) = t; push_cast; omega)
+      sb.hasSum
+    rw [e]
+    convert hA.add hB using 1
+    funext p
+    have hm := (nrmK_mod_five p).2
+    by_cases hd : domII p
+    · by_cases h1 : nrmK p % 5 = 4
+      · rcases hm.1 h1 with h | h
+        · rw [iteT ⟨hd, h1⟩, iteF (fun h' ↦ by omega), iteT ⟨hd, by omega⟩, zero_add]
+        · rw [iteT ⟨hd, h1⟩, iteT ⟨hd, by omega⟩, iteF (fun h' ↦ by omega), add_zero]
+      · rw [iteF (fun h' ↦ h1 h'.2), iteF (fun h' ↦ h1 (hm.2 (Or.inr (by omega)))),
+          iteF (fun h' ↦ h1 (hm.2 (Or.inl (by omega)))), add_zero]
+    · rw [iteF (fun h' ↦ hd h'.1), iteF (fun h' ↦ hd h'.1), iteF (fun h' ↦ hd h'.1), add_zero]
+  · simp only [F1d, ea, eb]
+    split_ifs <;> simp
+
+end Cor71
+
+/-! ## The whole statements -/
+
+section Whole
+
+open PowerSeries
+open scoped PowerSeries.DiscreteTopology
+
+/-- **Lemma P234**, both pairs: the pair of `ℱ₁` relative to `1` and the pair of `ℱ₂` relative
+to `x`.
+
+Scope: over any commutative ring `R`, for `x` with every `(x; x)_k` a unit (e.g. `x = X` in
+`K⟦X⟧`); the inversion of Bailey pairs for general `a` (classical) is proved here.
+
+[formalises: v208 Lemma P234] -/
+theorem lemmaP234 {R : Type*} [CommRing R] {x : R} (hx : ∀ k, IsUnit (x; x)_k) :
+    Bailey.IsBaileyPair 1 x (αF1 x) (βF1 x) ∧ Bailey.IsBaileyPair x x (αF2 x) (βF2 x) :=
+  ⟨lemmaP234_i hx, lemmaP234_ii hx⟩
+
+variable {K : Type*} [Field K]
+
+/-- **Lemma P235**, both cases of Bailey's lemma (`ρ₁ = x, ρ₂ → ∞` with `a = x`, and
+`ρ₁ → 1, ρ₂ → ∞` with `a = 1`).
+
+Scope: in `K⟦X⟧` (`x = X`), `K` any field, for Bailey pairs of power series; `𝔇` is `Dser`; the
+sums of (ii) indexed by `m = n − 1`.
+
+[formalises: v208 Lemma P235] -/
+theorem lemmaP235 (α β α' β' : ℕ → K⟦X⟧) (h : Bailey.IsBaileyPair X X α β)
+    (h' : Bailey.IsBaileyPair 1 X α' β') :
+    HasSum (fun n ↦ (-1) ^ n * X ^ ((n + 1).choose 2) * (X; X)_n * β n)
+      ((1 - X) * ∑' n, (-1) ^ n * X ^ ((n + 1).choose 2) * α n) ∧
+    HasSum (fun m ↦ (-1) ^ (m + 1) * X ^ ((m + 2).choose 2) * (X; X)_m * β' (m + 1))
+      (-(α' 0 * Dser) + ∑' m, (-1) ^ (m + 1) * X ^ ((m + 2).choose 2) * α' (m + 1) *
+        bInv (1 - X ^ (m + 1))) :=
+  ⟨lemmaP235_i α β h, lemmaP235_ii α' β' h'⟩
+
+/-- **Theorem 218**: `G₂`, `G₁`, `G₀` as sums with `U_n` and as double sums with the quadratic
+form `5n² − b²`.
+
+Scope: in `K⟦X⟧` (`x = X`), `K` any field; `G₀`, `G₁`, `G₂` are `G0s`, `G1s`, `G2s`; the sums
+indexed by `m = n − 1`, the double sums over `(n − 1, c)`, `c ≤ n − 1`, `b = n − 1 − 2c`.
+
+[formalises: v208 Theorem 218] -/
+theorem theorem218 :
+    (HasSum (fun m ↦ (-1) ^ m * (X : K⟦X⟧) ^ ((m + 1).choose 2) * (1 + X ^ (3 * (m + 1))) *
+      MockTheta.V207.U X (m + 1)) G2s ∧ HasSum (F2d (K := K)) G2s) ∧
+    (HasSum (fun m ↦ (-1) ^ (m + 1) * (X : K⟦X⟧) ^ ((m + 2).choose 2) * (1 + X ^ (m + 1)) *
+      MockTheta.V207.U X (m + 1)) G1s ∧ HasSum (F1d (K := K)) (-G1s)) ∧
+    (HasSum (fun m ↦ -(X : K⟦X⟧) ^ ((m + 1) ^ 2) +
+      (-1) ^ m * X ^ ((m + 2).choose 2 + 2 * m) * MockTheta.V207.U X m) G0s ∧
+      HasSum (F0d (K := K)) (-(G0s + ∑' m, (X : K⟦X⟧) ^ ((m + 1) ^ 2)))) :=
+  ⟨⟨theorem218_G2, theorem218_G2_double⟩, ⟨theorem218_G1, theorem218_G1_double⟩,
+    ⟨theorem218_G0, theorem218_G0_double⟩⟩
+
+/-- **Lemma P236**, both domains, for every `γ ≠ 0`.
+
+Scope: `O_K = ℤ[φ]` in the coordinates `γ = m + aφ`; stated for elements (exactly one `±ε^jγ` in
+each domain); that `O_K` is a principal ideal domain with units `±ε^k` (classical) is not
+formalised, and with it this is the statement about ideals.
+
+[formalises: v208 Lemma P236] -/
+theorem lemmaP236 (p : ℤ × ℤ) (hp : p ≠ 0) :
+    (∃! v : ℤˣ × ℤ, domI ((v.1 : ℤ) • (epsK ^ v.2) p)) ∧
+    (∃! v : ℤˣ × ℤ, domII ((v.1 : ℤ) • (epsK ^ v.2) p)) :=
+  ⟨lemmaP236_i p (nrmK_ne_zero hp), lemmaP236_ii p (nrmK_ne_zero hp)⟩
+
+end Whole
 
 end MockTheta.V208
