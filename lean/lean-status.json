@@ -719,6 +719,24 @@
    ]
   },
   {
+   "id": "Theorem 103",
+   "v": 96,
+   "kind": "Theorem",
+   "label": "103",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.theorem103",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem103.lean",
+     "line": 60,
+     "scope": "**Theorem 103** (v96): `P₁ = −½(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1}` and `P₃ = −½A′₋₁`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 8",
    "v": 104,
    "kind": "Corollary",
@@ -2218,6 +2236,24 @@
    ]
   },
   {
+   "id": "Corollary 56",
+   "v": 195,
+   "kind": "Corollary",
+   "label": "56",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.corollary56",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary64.lean",
+     "line": 161,
+     "scope": "**Corollary 56** (v195): `H·A′₀ + G·A′₋₁ = 2𝔇 + 2𝔭 − 1`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P207",
    "v": 195,
    "kind": "Lemma",
@@ -2292,6 +2328,24 @@
      "file": "lean/MockTheta/LemmaP215a.lean",
      "line": 187,
      "scope": "**Lemma P215 (a)** of v200, with `L` in place of `L̃` (as in the proof of Theorem 212 of v201): for `κ ≥ 1`, `Q^{−κ}y_κ = Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}·e_{κ,j}·(Φ(κ + 2j) + Ψ(κ + 2j))`, where `(Q)∞²Φ(N)`, `(Q)∞²Ψ(N)` are the `φ_L(N)`, `ψ_L(N)` of Lemma P218."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 64",
+   "v": 201,
+   "kind": "Corollary",
+   "label": "64",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.corollary64",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary64.lean",
+     "line": 182,
+     "scope": "**Corollary 64** (v201): `H·P₁ + G·P₃ = ½ − 𝔇 − 𝔭`."
     }
    ]
   },

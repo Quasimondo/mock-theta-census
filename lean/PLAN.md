@@ -31,7 +31,8 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
   Lean will show this exactly.
 - An exact identity whose only proof is analytic is class C even if its statement is formal
   (v96 Theorem 103, v92 Observation M8, v93 M9: the cone sums for k = 1, proved through Maass
-  forms). A formal proof of these would be new.
+  forms). A formal proof of these would be new. *Update (15 Dec 2026):* v201 gave one by power
+  series, and it is now formalised (`theorem103`, see order item 5).
 - The early addenda v2–v11 state their results as numbered identities, which the status table
   does not list. Their exact identities, (I), (II) of v2 and (III), (IV) of `docs/twists.md`, are
   class A and are added to the order below.
@@ -48,8 +49,9 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
    Corollary 28 (the negative coefficients for every k and every series, through Theorems 145–148).
    Its starting point, Theorem 113 of v105, is proved from Bailey pairs, and Bailey's lemma is
    in the dependency. This is the best candidate for a formally verified result of the project.
-3. **The case k = 1 is the exception**: Theorem 103 (v96) is a formal identity proved only
-   through Maass forms and period functions. A formal proof of it would be a separate project.
+3. **The case k = 1 was the exception**: Theorem 103 (v96) was a formal identity proved only
+   through Maass forms and period functions. v201 proved it by power series, and that proof is
+   now formalised (`theorem103` in `MockTheta/Theorem103.lean`, 15 Dec 2026).
 
 ## Formalised
 
@@ -107,6 +109,9 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
 | Lemma P216 (v201) | `MockTheta.ZS.lemmaP216` in `MockTheta/Kronecker.lean` | In `K[z, z⁻¹][[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`: `s(Q)∞·Θ·E² = (z⁻¹ − z)(L(sz) − L(s/z))`. Not through the analytic Kronecker formula / `₁ψ₁` of the text: `Θ₀E = Σ τ(M)z^M` (Lemma P123 of v148, `hasSum_U`); in the coordinate `t = sz` (coefficients in `K((s))`) the coefficients of `E`, `U`, `W = UE` and `F = L(sz) − L(s/z)` satisfy `ε_n + Q^{n+1}ε_{n+1} = 1/(Q)∞²`, `u_M = −Q^{M−2}u_{M−3}`, `Σu = 2(Q)∞` (pentagonal), `w_N − Q^{N−1}w_{N−2} = 2/(Q)∞`, `φ_{N+2} − Q^Nφ_N = 2`; both sides odd under `z ↦ 1/z`, so the difference vanishes (`dT_eq_zero`). |
 | Lemma P217 (v201), part: (a) | `MockTheta.ZS.lemmaP217_a` in `MockTheta/Kronecker.lean` | In `K[[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`: `Σ_κ y_κ/(Q)_κ = 0`, as in v201 (`Σ s^κH_κ/(Q)_κ = E`, Lemma P216, `CT[(z⁻¹ − z)L(sz)²] = 0`, the symmetry of `L(sz)L(s/z)` as a swap of the double sum). |
 | Theorem 213 (v201) | `MockTheta.ZS.theorem213` in `MockTheta/Kronecker.lean` | In `K[[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`: `y_κ = −Q^κ·A′_{−κ}` for every `κ ≥ 0`, `y_κ` from the constant terms in `K[z, z⁻¹][[s]]`, `A′_j` as `Ap`. The argument of v201 §4 (`theorem213_of`) with Theorem 212, Lemma P207 (iii) of v195, Lemma P217 (a), (b). |
+| Theorem 103 (v96) | `MockTheta.ZS.theorem103` in `MockTheta/Theorem103.lean` | In `K[[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`: `2P₁ = −(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1}` (the double sum as `HasSum` over `ℕ²`) and `2P₃ = −A′₋₁` (`Ap (-1)`), `P₁ = 𝒩⁻_{(3,1)}`, `P₃ = 𝒩⁻_{(1,1)}` as in Lemma P130. The proof of v201 (Theorem 213 and Lemma P130 of v149), not the analytic one of v96. Not formalised: `Ĝ(−1/Q) = ½Q·A′₋₁` (Lemma P80 of v102), which turns the second identity into v96's `P₃ = −Q⁻¹Ĝ(−1/Q)`. |
+| Corollary 56 (v195) | `MockTheta.ZS.corollary56` in `MockTheta/Corollary64.lean` | In `K[[s]]`, `Q = s²`, `K` any field: `H·A′₀ + G·A′₋₁ = 2𝔇 + 2𝔭 − 1`, `G`, `H` the Rogers–Ramanujan series (`Gm 0`, `Gm 1`), `𝔭 = Σ Q^κp_κ` (`frakp`). The limits of the text are replaced by congruences modulo every `Q^k`; `G ≡ g_{κ+1}`, `H ≡ h_{κ+2}` come from `G(x) = G(xQ) + xQ·G(xQ²)` (`Gm_rec`, `G_eq`, `H_eq`) instead of Schur's polynomials. The consequence "given Theorem 103" is Corollary 64 of v201. |
+| Corollary 64 (v201) | `MockTheta.ZS.corollary64` in `MockTheta/Corollary64.lean` | In `K[[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`: `2(H·P₁ + G·P₃) = 1 − 2𝔇 − 2𝔭`, from Corollary 56 and Theorem 213 (through `theorem103`). |
 | Theorem 212 (v201) | `MockTheta.ZS.theorem212` in `MockTheta/LemmaP215a.lean` | In `K[[s]]`, `Q = s²`, `K` any field: `y_κ = Q^κ·(2κ − 1 − 2𝔇 + O(Q^{κ−1}))` for `κ ≥ 1`, `y_κ` from the constant terms in `K[z, z⁻¹][[s]]`, the error an explicit multiple. As in v201: Lemma P215 (a), Lemma P218, `e_{κ,j} = (Q)∞/(Q)_j + O(Q^κ)` (`eC_cong`) and Lemma P215 (b) (`size_of_hasSum`). With it `theorem213_of_P217a`: Theorem 213 from Lemma P217 (a) alone. |
 | Lemma P218 (v201) | `MockTheta.ZS.lemmaP218` (`Φ_size`, `Ψ_size`) in `MockTheta/Theorem212.lean`; the coefficients `Fco`, `hasSum_EL` in `MockTheta/LemmaP215a.lean` | `φ_L(N) = (Q)∞²Φ(N) = 2N − 1 + 𝔇 + O(Q^{N−1})` (`N ≥ 1`), `ψ_L(N) = (Q)∞²Ψ(N) = 𝔇 + O(Q^{N+2})`, with `Φ`, `Ψ` the normalised Laurent coefficients of `E(z)·L(sz)`. The cancellation of the terms `j ≥ 1` is made termwise by `S(i) = 1 − Q^{i+1}S(i+1)` (`Sth_rec`) in place of the sums over `j` of the text; `L(Q) = 𝔇` is `hasSum_LQ`. |
 | Lemma P215 (v200), part: (a), with `L` | `MockTheta.ZS.lemmaP215_a` in `MockTheta/LemmaP215a.lean` | In `K[z, z⁻¹][[s]]`, `Q = s²`: `Q^{−κ}y_κ = Σ_j (−1)ʲQ^{j(j+1)/2}e_{κ,j}(Φ(κ + 2j) + Ψ(κ + 2j))` for `κ ≥ 1` (stated times `Q^κ`), with `L` in place of `L̃` as Theorem 212 of v201 uses it; the case `N = −(κ + 2j)` of Lemma P126 (ii) by the symmetry `z ↦ 1/z` (`CT_Θ_H_negN`). The version with `L̃` (`η_κ`) is not stated. |
@@ -170,8 +175,10 @@ Each stage uses only what the earlier stages provide.
 5. **Theorem 103 by power series (v201).** Done: Theorem 213, `y_κ = −Q^κ·A′_{−κ}` (`theorem213`),
    with Lemma P207 (ii), (iii) (v195); Lemmas P214 (i), P215 (a) with `L`, (b) (v200); Theorem 212,
    Lemmas P216, P217, P218 (v201). Lemma P216 (Kronecker's formula at `x = y`) is proved formally
-   by recurrences in `t = sz` and the pentagonal number theorem (`MockTheta/Kronecker.lean`). Next:
-   P₁ = −½A′₀, P₃ = −½A′₋₁ and Corollary 64.
+   by recurrences in `t = sz` and the pentagonal number theorem (`MockTheta/Kronecker.lean`). With
+   it Theorem 103 of v96 (`theorem103`, a formal proof of what v96 proved through Maass forms),
+   Corollary 56 of v195 and Corollary 64 of v201. Open: Lemma P80 of v102 (`Ĝ(−1/Q)` against
+   `A′₋₁`), so that the second identity of Theorem 103 also reads as in v96.
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
    Theorem 192).
