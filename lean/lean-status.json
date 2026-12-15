@@ -2311,6 +2311,60 @@
    ]
   },
   {
+   "id": "Lemma P212",
+   "v": 199,
+   "kind": "Lemma",
+   "label": "P212",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP212",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem209.lean",
+     "line": 136,
+     "scope": "**Lemma P212** (v199): `x̃_{m+2} = Q^{m+2}x̃_m − Q·x̃_{m+1} + 2Q^{m+2}(Q)_mφ_m(1)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P213",
+   "v": 199,
+   "kind": "Lemma",
+   "label": "P213",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP213",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem209.lean",
+     "line": 210,
+     "scope": "**Lemma P213** (v199): `G̃_{i+2} + (Q + Q^{i+2})·G̃_{i+1} − Q^{i+2}·G̃_i = 2Q^{i+2}(Q)_i`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 209",
+   "v": 199,
+   "kind": "Theorem",
+   "label": "209",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.theorem209",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem209.lean",
+     "line": 303,
+     "scope": "**Theorem 209** (v199): `ỹ_{κ+2} = (Q² + Q^{κ+2})·ỹ_κ + 2Q^{κ+2}` for every `κ ≥ 0`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P214",
    "v": 200,
    "kind": "Lemma",
