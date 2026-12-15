@@ -100,6 +100,7 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
 | Theorem 144 (v149), part: (γ) | `MockTheta.ZS.theorem144_γ` in `MockTheta/LemmaP129.lean` | `ỹ_{κ+2} = Q^{κ+2}(ỹ_κ + 2) + Q·ỹ_{κ+1}` from Lemmas P127 (ii), (iii), P128 (ii), P129 with `c = −2`, through `G_{i+2} + Q^{i+2}G_{i+1} − Q^{i+2}G_i = 2Q^{i+2}(Q)_i` (`Gp_rel`). (α), (β) are Lemma P130; the whole theorem is `theorem144`. |
 | Lemma P130 (v149) | `MockTheta.ZS.lemmaP130` (parts `lemmaP130_α`, `lemmaP130_β`) in `MockTheta/LemmaP130.lean` | In `K[[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`; `P₁ = 𝒩⁻_{(3,1)}`, `P₃ = 𝒩⁻_{(1,1)}` as `tsum` over `(ν, n′) ∈ ℤ²` with the weight `½` on the edge (`Nminus`); the double sums as `HasSum` over `ℕ × ℕ`. The folding is an injection into the points `(X, \|Y\|)` with a flag for `a < b`. |
 | Theorem 144 (v149) | `MockTheta.ZS.theorem144` in `MockTheta/LemmaP130.lean` | `u_{−κ} = −½·ỹ_κ` for every `κ`, with `u` defined from the cone sums and the three-term relation (`uK`), `K` a field with `2 ≠ 0`. From (γ) and Lemma P130. |
+| Lemma P207 (v195), part: (ii), j ≤ −1 | `MockTheta.ZS.lemmaP207_ii` in `MockTheta/Theorem213.lean` | In `K[[s]]`, `Q = s²`, `K` any field. `A′_j = Σ_N (Q^{N+1})∞·Ω′(N + j)` as `Ap` (with `(Q^{N+1})∞ = (Q)∞/(Q)_N`), `Ω′` the oriented window sum (`Ωp`, equal to `Qⁿγ_n` and `−γ_r`). The relation at `j = −κ − 1` multiplied by `Q^κ`: `A′_{−κ−2} = A′_{−κ−1} + Q^κA′_{−κ} − 2`, the form Theorem 213 of v201 uses; (i) in the same multiplied form (`Ωp_rec`). Not stated: (ii) for `j ≥ 0`, (iii), (iv). |
 | Lemma P134 (v150) | `MockTheta.RS.lemmaP134` in `MockTheta/LemmaP134.lean` | In `K[[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`, for all `k ≥ 1`, `0 ≤ j ≤ k`, `1 ≤ ℓ ≤ k` (`P = 2k + 1`, `α = P − 2j`, `β = P − 2ℓ`); `𝒩⁻` with `p = 2k + 3`, `p′ = P` as `tsum` over `ℤ²` (`NminusG`, which is `Nminus` for `k = 1`), `b_β` with its exponent as `((m + 1)² − ℓ²)/P + ℓ − 1` (`bβ`). The folding as for Lemma P130, with the residues of `m + 1` mod `P`. Remark 3 is not stated. |
 | Lemma P135 (ii) (v151) | `MockTheta.RS.lemmaP135_ii` in `MockTheta/LemmaP135.lean` | In `K[z, z⁻¹][[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`; `μ_{N,κ} = CT[Θ·H_κ·z^N]` (`μ`), `[κ; (κ+t)/2]` as `gb` (0 off parity or for `|t| > κ`), `1/(Q)_κ` as `Pinv`; the sum written over `κ ≤ |N|` (the rest vanish by the first statement). Via orthogonality of the `H_κ` against `Θ` and the expansion `z^N + z^{−N} = Σ_κ μ_{N,κ}H_κ/(Q)_κ` (`expand_z`). (iv) not yet. |
 | Lemma P135 (i) (v151) | `MockTheta.RS.lemmaP135_i` in `MockTheta/LemmaP135.lean` | In `K((s))`, `Q = s²`, `K` any field, `1 ≤ ρ ≤ k`; `X̃_κ(r, ρ)` written directly at `1/Q` (`Xt`, the finitized character of v143), `Y_κ(r, ρ)` (`Y`), both as sums over `|j| ≤ κ + |r| + |ρ|` (the other terms vanish: `Xt_win`, `Y_win`). The identity for `κ ≡ ρ − r mod 2`; for the other parity both are `0`. Integer coefficients as `Y = P(Q)`, `P ∈ ℤ[q]`. Via `[n; m]_{1/q} = q^{−m(n−m)}[n; m]_q` (`qChoose_inv`). |
@@ -156,7 +157,13 @@ Each stage uses only what the earlier stages provide.
 4. **The Maass forms of Bringmann, Lovejoy and Rolen.** From Theorem 113 (v105, Bailey pairs)
    through the arrays of v137–v140 (Theorems 131–135) to Theorems 145–148 and Corollary 28
    (v150–v153). Its own order is the chain of `docs/blr-components-theorems-v1.md` §0.3.
-5. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
+5. **Theorem 103 by power series (v201).** Theorem 213: `y_κ = −Q^κ·A′_{−κ}`. Done: the double
+   sums and Lemma P207 (ii) (v195); the argument of v201 §4 (`theorem213_of`: the Schur
+   polynomials and their limits, `δ_κ`, the two conditions, the determinant), with four inputs as
+   hypotheses. To do: Lemma P207 (iii) (as Lemma P204 of v195); Lemma P217 (b) (with Lemma P214 (i)
+   of v200); Kronecker's formula, Lemmas P216, P217 (a); Lemmas P214, P215 of v200, P218 and
+   Theorem 212 (the size of `y_κ`).
+6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
    Theorem 192).
 

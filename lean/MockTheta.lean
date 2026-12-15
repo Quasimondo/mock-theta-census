@@ -67,3 +67,4 @@ public import MockTheta.ForMathlib.GaussAlternating
 public import MockTheta.ForMathlib.ValuedStrong
 public import MockTheta.ForMathlib.PowerSeriesHasSum
 public import MockTheta.ForMathlib.ValuedNonarchimedean
+public import MockTheta.Theorem213

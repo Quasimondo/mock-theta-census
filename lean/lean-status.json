@@ -2216,6 +2216,26 @@
      "scope": "**Theorem 148** (v153). For `k ≥ 1`, `1 ≤ ℓ ≤ k` and `0 ≤ n ≤ k` (`α = 2n + 1`, `β = 2k + 1 − 2ℓ`, `d = (α − β)/2 = ℓ − k + n`): `−s·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α] = 𝒩⁻_{(α,β)} − Σ_{i=1}^{d−1} Q^{i(d−i)}`."
     }
    ]
+  },
+  {
+   "id": "Lemma P207",
+   "v": 195,
+   "kind": "Lemma",
+   "label": "P207",
+   "status": "partial",
+   "parts": {
+    "ii, j ≤ −1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP207_ii",
+     "part": "ii, j ≤ −1",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem213.lean",
+     "line": 137,
+     "scope": "**Lemma P207 (ii)** (v195) at `j = −κ − 1`, the form the proof of Theorem 213 uses: `A′_{−κ−2} = A′_{−κ−1} + Q^κ·A′_{−κ} − 2` for every `κ ≥ 0`. By summation by parts and Euler's `Σ_N Q^N/(Q)_N = 1/(Q)∞`, as in v195 (Lemma P203 there)."
+    }
+   ]
   }
  ]
 }
