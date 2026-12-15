@@ -11,7 +11,8 @@ Status of the formalisation (updated the same day): Theorem 213 is formalised wi
 Lemmas P214 (i), P215 (a) (with L), P215 (b) of v200, and Theorem 212, Lemmas P216, P217, P218 of
 v201. Lemma P216 has a new, purely formal proof (note 5). With it Theorem 103 of v96
 (`theorem103`), Corollary 56 of v195 and Corollary 64 of v201 are formalised as well
-(note 6). See `lean/PLAN.md`, order item 5.
+(note 6), and Lemma P214 (ii), (iii) of v200 by the cancellation of note 2 (note 7). See
+`lean/PLAN.md`, order item 5.
 
 ## 1. Lemma P217 (b) without Lemma P214 (i)
 
@@ -179,6 +180,28 @@ consequence Corollary 64, H·P₁ + G·P₃ = ½ − 𝔇 − 𝔭, needs 2 ≠ 
 Lean: `Gm_rec`, `G_eq`, `H_eq`, `G_cong`, `H_cong`, `Ap_gh`, `frakp_cong`, `corollary56`,
 `corollary64` in `lean/MockTheta/Corollary64.lean`; `theorem103` in
 `lean/MockTheta/Theorem103.lean`.
+
+## 7. Lemma P214 (ii), (iii) of v200 by the same cancellation
+
+Note 2 for γ̃ in place of γ; now formalised as well. Write γ̃_n = 1 + ρ_n. The recurrence
+γ̃_{n+1} = 1 + Qⁿγ̃_n gives ρ_{n+1} = Qⁿγ̃_n, so ρ_n = O(Q^{n−1}) and Σ_{n≥1} ρ_n = L̃(Q) = R.
+
+**(ii).** As in note 2,
+
+    φ(N) = Σ_{n=1}^{N} γ̃_n + Σ_{d≥1} (γ̃_{N+d} − [d ≤ N]·γ̃_{N+1−d})·Q^d·S(d).
+
+For d ≤ N the difference is Q^{N+d−1}γ̃_{N+d−1} − Q^{N−d}γ̃_{N−d}; times Q^d it is O(Q^N). For
+d > N the factor Q^d is enough. The first sum is N + Σ_{m<N} Q^mγ̃_m = N + R + O(Q^N). So
+φ(N) = N + R + O(Q^N) with no expansion of S over j, no geometric sums 1/(1 − Qʲ) and no
+evaluation of Σ_d Q^dS(d).
+
+**(iii).** As in the text: ψ(N) = Σ_{n≥1} γ̃_nQⁿS(N + n) and S(i) = 1 + O(Q^{i+1}) (from the
+identity of note 2), so ψ(N) = L̃(Q) + O(Q^{N+2}). As in note 2 the bound is in fact O(Q^{N+3}),
+since γ̃₀ = 0. L̃(Q) = R is the regrouping n = b + 1 + m of the text.
+
+Lean: `lemmaP214_ii_iii` (`Φt_size`, `Ψt_size`, `hasSum_LtQ`, `γt_succ`) in
+`lean/MockTheta/LemmaP214.lean`. The Laurent coefficients are proved there for any sequence c_n in
+place of γ̃_n (`hasSum_ELG`). (iv), R = 𝔇(Q) − 𝔇(Q²), is not formalised.
 
 ## Applied
 

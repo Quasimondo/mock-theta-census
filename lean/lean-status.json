@@ -2289,9 +2289,18 @@
    "label": "P214",
    "status": "partial",
    "parts": {
-    "i": "proved"
+    "i": "proved",
+    "ii, iii": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP214_ii_iii",
+     "part": "ii, iii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP214.lean",
+     "line": 258,
+     "scope": "**Lemma P214 (ii), (iii)** (v200): with `f(z) = E(z)·L̃(sz) = Σ_N f_N z^N`, `φ(N) = (Q)∞²·s^{−N}f_N` and `ψ(N) = (Q)∞²·s^{−N}f_{−N}`: `φ(N) = N + R + O(Q^N)` for `N ≥ 1` (here `N = k + 1`) and `ψ(N) = R + O(Q^{N+2})` for `N ≥ 0`, with `R = Σ_{i≥1} Q^{i(i+1)/2}/(1 − Qⁱ)`."
+    },
     {
      "name": "MockTheta.ZS.lemmaP214_i",
      "part": "i",
