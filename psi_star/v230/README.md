@@ -9,3 +9,4 @@ Script for `docs/addendum-v230.md`: the conjugate saddle at q = 1 and the bound 
 - C (Theorem 240 (c), numerical): |α_j|·1.95^j/j! for j ≤ 80 from the exact α_j, and the root test.
 
 Below the real axis Li₂(e^{iû}) is continued by the inversion formula (function `li2c`).
+- `check_v230.py` (Claude Opus, 15 Dec 2026): independent check; output in `run_log_check_v230.txt`.

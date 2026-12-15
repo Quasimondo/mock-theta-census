@@ -1,0 +1,22 @@
+A. Lemma P299
+  the principal Li2(e^(i uh)) below the axis equals the continuation formula of the text (15 points): 5.13e-41  ok
+  f~(pi - i log phi), f~'(pi - i log phi), f~'' - (1 - 1/(2 phi)) (f~'' = (0.690983005625 + 4.87960089594e-44j)): 1.23e-42  ok
+  boundary of G~: 454 segments, each enclosed as a whole; smallest lower bound of |f~| on a segment 2.00007 (> 2.0); winding number [2.00000000000 +/- 3e-16] +- 5.3e-33  ok
+  pi dist(G~, 2piZ) = pi (pi - 2.45) = [2.17270 +/- 2.40e-6] > 2.0 >= 1.95 (margin): 0.8272976002056348  ok
+  max |f~'| on a 61 x 61 grid of the closed rectangle = 3.2353 (the text bounds it by 7.2): -3.96  ok
+  §2 remark: at i log phi and 2 pi + i log phi (z = 1/phi), |f~| = 4.2274, 4.2274 (text 4.23), but f~' = (-3.14159 - 2.49004e-42j), (3.14159 - 2.49004e-42j): they are critical points of Phi (sheet 0), not of Phi^(-1)
+  critical points of Phi^(-1) found in the strip from 25 starting points: [(3.14159265, -0.48121183)] (only pi - i log phi; z^2 + z = 1 and the branch leave no other): 0  ok
+B. Lemma P298 and Theorem 240 (a): a second implementation of the saddle series
+  rho_j(phi), j <= 5: 1.0, -0.1809017, 0.03636271, -0.01317631, 0.00898916, -0.008696761 (text 1, -0.180902, 0.0363627, -0.0131763, 0.00898916, -0.00869676)
+  rho_j(-1/phi), j <= 5: 1.0, -0.0690983, 0.02238729, 0.007134642, 0.00652308, 0.006787841 (text 1, -0.0690983, 0.0223873, 0.00713464, 0.00652308, 0.00678784)
+  (b) at y = phi: e^(tau/8) sum rho_j tau^j against my alpha_j, j <= 6 (alpha_1 = -0.05590169944 = -sqrt5/40, alpha_2 = 0.0215625 = 69/3200): 2.36e-46  ok
+  at y = e^(2 pi i/3) (the saddle pi/3): e^(tau/8) sum rho_j tau^j against my beta_j, j <= 6 (beta_1 = (1.67047794381e-52 - 0.136318813559j), -17 sqrt3 i/216 = -0.136318813559 i): 7.32e-48  ok
+  (c) and Theorem 240 (a): sum rho_j(-1/phi) tau^j - e^(-tau/4) sum rho_j(phi) (-tau)^j, j <= 6: 2.37e-46  ok
+  without the factor e^(-tau/4) (control): |rho_1(-1/phi) + rho_1(phi)| must not vanish: 4.0  ok
+C. Theorem 240 (b), (c) on the coefficients; Corollary 95
+  max_j<=60 |alpha_j| 1.95^j/j! = 1.0 (at j = 0); at j = 60: 2.21e-21: 0.0  ok
+  (|alpha_j|/j!)^(1/j) at j = 20, 40, 60: 0.20582, 0.22444, 0.23211 (text 0.20582, 0.22444, 0.23211; limit 5/(2 pi^2) = 0.2533)
+  Gamma(i + 1/2) <= 2 Gamma(j + 1/2) for 0 <= i <= j <= 60: 0.0  ok
+  (a) n = 50: |term_j|/((A0/1.95)^j e^(2 sqrt(A0 n))) <= 0.0114 for j < 60, last term / M = 1.4e-60; M(n) = 234.686453403, OE(n) = 224, |OE - M|/e^(0.994 sqrt n) = 0.00947  ok
+  (a) n = 400: |term_j|/((A0/1.95)^j e^(2 sqrt(A0 n))) <= 0.00247 for j < 60, last term / M = 1.3e-66; M(n) = 3931807051.17, OE(n) = 3930015413, |OE - M|/e^(0.994 sqrt n) = 0.00416  ok
+ALL OK  (440 s)

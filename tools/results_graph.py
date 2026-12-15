@@ -399,7 +399,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      226: 'Odd-even partitions',                                   # the dual factor at q = -1, G(i; q) and G(-i; q) separately
                      227: 'Odd-even partitions',                                   # the recessive combination K_- at q = -1
                      228: 'Odd-even partitions',                                   # the dual factor law at q = -1 on the leading exponential
-                     229: 'Odd-even partitions'}                                   # remainders with factorials for the dual factor law
+                     229: 'Odd-even partitions',                                   # remainders with factorials for the dual factor law
+                     230: 'Odd-even partitions'}                                   # the conjugate saddle at q = 1
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:
