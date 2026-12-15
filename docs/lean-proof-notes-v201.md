@@ -201,7 +201,8 @@ since γ̃₀ = 0. L̃(Q) = R is the regrouping n = b + 1 + m of the text.
 
 Lean: `lemmaP214_ii_iii` (`Φt_size`, `Ψt_size`, `hasSum_LtQ`, `γt_succ`) in
 `lean/MockTheta/LemmaP214.lean`. The Laurent coefficients are proved there for any sequence c_n in
-place of γ̃_n (`hasSum_ELG`). (iv), R = 𝔇(Q) − 𝔇(Q²), is not formalised.
+place of γ̃_n (`hasSum_ELG`). (iv), R = 𝔇(Q) − 𝔇(Q²), is formalised with the bijection of the
+text unchanged (`lemmaP214_iv`, same file), so all of Lemma P214 is now in Lean.
 
 ## Applied
 

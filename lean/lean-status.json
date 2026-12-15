@@ -2287,10 +2287,11 @@
    "v": 200,
    "kind": "Lemma",
    "label": "P214",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
-    "ii, iii": "proved"
+    "ii, iii": "proved",
+    "iv": "proved"
    },
    "decls": [
     {
@@ -2298,8 +2299,24 @@
      "part": "ii, iii",
      "status": "proved",
      "file": "lean/MockTheta/LemmaP214.lean",
-     "line": 258,
+     "line": 259,
      "scope": "**Lemma P214 (ii), (iii)** (v200): with `f(z) = E(z)·L̃(sz) = Σ_N f_N z^N`, `φ(N) = (Q)∞²·s^{−N}f_N` and `ψ(N) = (Q)∞²·s^{−N}f_{−N}`: `φ(N) = N + R + O(Q^N)` for `N ≥ 1` (here `N = k + 1`) and `ψ(N) = R + O(Q^{N+2})` for `N ≥ 0`, with `R = Σ_{i≥1} Q^{i(i+1)/2}/(1 − Qⁱ)`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP214_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP214.lean",
+     "line": 338,
+     "scope": "**Lemma P214 (iv)** (v200, classical): `R = 𝔇(Q) − 𝔇(Q²) = Σ_{n≥1} Qⁿ/(1 − Q^{2n})`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP214",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP214.lean",
+     "line": 350,
+     "scope": "**Lemma P214** (v200), the whole: (i) `E_i = E_{−i} = s^{|i|}S(|i|)/(Q)∞²`; (ii) `φ(N) = N + R + O(Q^N)` for `N ≥ 1`; (iii) `ψ(N) = R + O(Q^{N+2})` for `N ≥ 0`; (iv) `R = 𝔇(Q) − 𝔇(Q²)`."
     },
     {
      "name": "MockTheta.ZS.lemmaP214_i",

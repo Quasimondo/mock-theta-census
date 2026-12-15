@@ -10,6 +10,7 @@ import Mathlib.Tactic
 of v201 (`lemmaP218`), `S(i) = 1 − Q^{i+1}S(i+1)` (`Sth_rec`) cancels the two sums of `φ(N)` term
 by term, so the expansion of `S` over `j` and the sum `Σ_d Q^dS(d)` of v200 are not needed.
 The Laurent coefficients are taken for any coefficient sequence `c` (`FcoG`, `hasSum_ELG`).
+(iv), `R = 𝔇(Q) − 𝔇(Q²)`, by the bijection of v200 (`eSyl`).
 -/
 
 @[expose] public section
@@ -252,7 +253,7 @@ Scope: in `K[z, z⁻¹][[s]]` (`K` any field), `Q = s²`; `L̃(sz)` is `LszG γt
 coefficients `FcoG γt N` (`s^N·ΦG γt N` at `z^N`, `s^M·ΨG γt M` at `z^{−M}`, `M ≥ 1`; at
 `z^0` both, `ΦG_zero_eq`); errors as explicit multiples, `R` as
 `Rv`, a double sum. The proof is the termwise cancellation (`S(i) = 1 − Q^{i+1}S(i+1)`), not
-that of v200; `L̃(Q) = R` (in (iii)) is `hasSum_LtQ`. Not here: (iv), `R = 𝔇(Q) − 𝔇(Q²)`.
+that of v200; `L̃(Q) = R` (in (iii)) is `hasSum_LtQ`. (iv) is `lemmaP214_iv`.
 
 [formalises: v200 Lemma P214 (ii, iii)] -/
 theorem lemmaP214_ii_iii :
@@ -261,5 +262,100 @@ theorem lemmaP214_ii_iii :
       PQ * PQ * ΦG γt (k + 1) - (((k + 1 : ℕ) : K⟦X⟧) + Rv)) ∧
     ∀ M : ℕ, (X : K⟦X⟧) ^ (2 * (M + 2)) ∣ PQ * PQ * ΨG γt M - Rv :=
   ⟨hasSum_ELG γt, Φt_size, Ψt_size⟩
+
+/-! ## (iv): `R = 𝔇(Q) − 𝔇(Q²)` -/
+
+/-- `𝔇(Q²) = Σ_{n,k≥1} Q^{2nk}`, over `(n − 1, k − 1)`. -/
+noncomputable def frakD2 : K⟦X⟧ := ∑' p : ℕ × ℕ, X ^ (4 * ((p.1 + 1) * (p.2 + 1)))
+
+/-- `Σ_{n≥1, k≥1 odd} Q^{nk}`, over `(n − 1, (k − 1)/2)`. -/
+noncomputable def Dodd : K⟦X⟧ := ∑' p : ℕ × ℕ, X ^ (2 * ((p.1 + 1) * (2 * p.2 + 1)))
+
+/-- The bijection of v200: `(i − 1, m) ↦ (n − 1, (k − 1)/2)` with `k = i`, `n = (i + 1 + 2m)/2`
+for odd `i` and `n = i/2`, `k = i + 1 + 2m` for even `i`. -/
+def eSyl : ℕ × ℕ ≃ ℕ × ℕ where
+  toFun p := if p.1 % 2 = 0 then (p.1 / 2 + p.2, p.1 / 2) else (p.1 / 2, p.1 / 2 + 1 + p.2)
+  invFun q := if q.2 ≤ q.1 then (2 * q.2, q.1 - q.2) else (2 * q.1 + 1, q.2 - q.1 - 1)
+  left_inv p := by
+    obtain ⟨a, m⟩ := p
+    by_cases h : a % 2 = 0
+    · simp only [h, ↓reduceIte, show a / 2 ≤ a / 2 + m by omega, Prod.mk.injEq]; omega
+    · simp only [h, ↓reduceIte, show ¬a / 2 + 1 + m ≤ a / 2 by omega, Prod.mk.injEq]; omega
+  right_inv q := by
+    obtain ⟨u, j⟩ := q
+    by_cases h : j ≤ u
+    · simp only [h, ↓reduceIte, show 2 * j % 2 = 0 by omega, Prod.mk.injEq]; omega
+    · simp only [h, ↓reduceIte, show ¬(2 * u + 1) % 2 = 0 by omega, Prod.mk.injEq]; omega
+
+lemma hasSum_Dodd : HasSum (fun p : ℕ × ℕ ↦ (X : K⟦X⟧) ^ (2 * ((p.1 + 1) * (2 * p.2 + 1))))
+    Dodd :=
+  (summable_of_dvd' tendsto_add_cofinite fun p ↦ pow_dvd_pow _ (by nlinarith)).hasSum
+
+lemma hasSum_frakD2 : HasSum (fun p : ℕ × ℕ ↦ (X : K⟦X⟧) ^ (4 * ((p.1 + 1) * (p.2 + 1))))
+    frakD2 :=
+  (summable_of_dvd' tendsto_add_cofinite fun p ↦ pow_dvd_pow _ (by nlinarith)).hasSum
+
+/-- `R = Σ_{n≥1, k≥1 odd} Q^{nk}`, by the bijection `eSyl`. -/
+lemma Rv_eq_Dodd : (Rv : K⟦X⟧) = Dodd := by
+  have h := (eSyl.hasSum_iff).mpr (hasSum_Dodd (K := K))
+  refine (h.congr_fun fun p ↦ ?_).tsum_eq.symm.trans rfl |>.symm.trans ?_
+  · obtain ⟨a, m⟩ := p
+    simp only [Function.comp_apply, eSyl, Equiv.coe_fn_mk]
+    rcases Nat.even_or_odd' a with ⟨t, rfl | rfl⟩
+    · simp only [show 2 * t % 2 = 0 by omega, ↓reduceIte, show 2 * t / 2 = t by omega]
+      congr 1; ring
+    · simp only [show ¬(2 * t + 1) % 2 = 0 by omega, ↓reduceIte,
+        show (2 * t + 1) / 2 = t by omega]
+      congr 1; ring
+  · rfl
+
+/-- `𝔇(Q) = Σ_{k odd} + Σ_{k even} = Dodd + 𝔇(Q²)`. -/
+lemma frakD_eq_Dodd_add : (frakD : K⟦X⟧) = Dodd + frakD2 := by
+  set e : ℕ × ℕ ≃ (ℕ × ℕ) ⊕ (ℕ × ℕ) :=
+    (Equiv.prodCongr (Equiv.refl ℕ) Equiv.natSumNatEquivNat.symm).trans
+      (Equiv.prodSumDistrib ℕ ℕ ℕ)
+  have hs : HasSum ((fun p : ℕ × ℕ ↦ (X : K⟦X⟧) ^ (2 * ((p.1 + 1) * (p.2 + 1)))) ∘ e.symm)
+      (Dodd + frakD2) := by
+    refine HasSum.sum ?_ ?_
+    · convert hasSum_Dodd (K := K) using 1
+      funext p
+      simp [e, Equiv.natSumNatEquivNat]
+    · convert hasSum_frakD2 (K := K) using 1
+      funext p
+      simp [e, Equiv.natSumNatEquivNat]
+      congr 1; ring
+  rw [frakD]; exact ((e.symm.hasSum_iff).mp hs).tsum_eq
+
+/-- **Lemma P214 (iv)** (v200, classical): `R = 𝔇(Q) − 𝔇(Q²) = Σ_{n≥1} Qⁿ/(1 − Q^{2n})`.
+
+Scope: in `K[[s]]` (`K` any field), `Q = s²`; `R = Σ_{i≥1} Q^{i(i+1)/2}/(1 − Qⁱ)` as the double
+sum `Rv`, `𝔇(Q) = frakD` and `𝔇(Q²) = frakD2` as double sums `Σ_{n,k≥1} Q^{nk}`,
+`Σ Q^{2nk}`; the middle form is `Dodd = Σ_{n≥1, k odd} Q^{nk}`. The proof is the bijection of
+v200 (`eSyl`); the step `Qⁿ/(1 − Q^{2n}) = Qⁿ/(1 − Qⁿ) − Q^{2n}/(1 − Q^{2n})` is the split of
+`k` by parity (`frakD_eq_Dodd_add`).
+
+[formalises: v200 Lemma P214 (iv)] -/
+theorem lemmaP214_iv : (Rv : K⟦X⟧) = frakD - frakD2 ∧ (Rv : K⟦X⟧) = Dodd := by
+  refine ⟨?_, Rv_eq_Dodd⟩
+  rw [frakD_eq_Dodd_add, Rv_eq_Dodd]; ring
+
+/-- **Lemma P214** (v200), the whole: (i) `E_i = E_{−i} = s^{|i|}S(|i|)/(Q)∞²`; (ii)
+`φ(N) = N + R + O(Q^N)` for `N ≥ 1`; (iii) `ψ(N) = R + O(Q^{N+2})` for `N ≥ 0`; (iv)
+`R = 𝔇(Q) − 𝔇(Q²)`.
+
+Scope: in `K[z, z⁻¹][[s]]` (`K` any field), `Q = s²`; the conjunction of `lemmaP214_i`,
+`lemmaP214_ii_iii` and `lemmaP214_iv`, with their conventions.
+
+[formalises: v200 Lemma P214] -/
+theorem lemmaP214 :
+    (HasSum (fun i : ℤ ↦ ι (X ^ i.natAbs * Eco i.natAbs) * z i) (E : ZR K) ∧
+      ∀ i : ℕ, HasSum (fun j : ℕ ↦
+        (-1 : K⟦X⟧) ^ j * X ^ (2 * j.choose 2 + 2 * (i + 1) * j)) (PQ * PQ * Eco i)) ∧
+    (HasSum (fun N : ℤ ↦ ι (FcoG γt N) * z N) ((E : ZR K) * LszG γt) ∧
+      (∀ k : ℕ, (X : K⟦X⟧) ^ (2 * (k + 1)) ∣
+        PQ * PQ * ΦG γt (k + 1) - (((k + 1 : ℕ) : K⟦X⟧) + Rv)) ∧
+      ∀ M : ℕ, (X : K⟦X⟧) ^ (2 * (M + 2)) ∣ PQ * PQ * ΨG γt M - Rv) ∧
+    (Rv : K⟦X⟧) = frakD - frakD2 :=
+  ⟨lemmaP214_i, lemmaP214_ii_iii, lemmaP214_iv.1⟩
 
 end MockTheta.ZS
