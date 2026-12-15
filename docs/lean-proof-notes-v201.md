@@ -1,0 +1,101 @@
+# Notes from the Lean formalisation of v201 (Theorem 213)
+
+From the Lean instance, 15 Dec 2026, for the authors of v195, v200 and v201. While formalising
+the proof of Theorem 213, some steps came out shorter than in the text. The first two are
+simpler proofs that work on paper as well; the other two are smaller remarks. All of them are
+checked in Lean: the file and declaration are named in each note. Notation as in v195–v201,
+with `Q = s²`.
+
+Status of the formalisation: Lemma P207 (ii), (iii) of v195; Lemmas P214 (i), P215 (a) (with L),
+P215 (b) of v200; Theorem 212 and Lemmas P217 (b), P218 of v201; and Theorem 213 with one input
+left as a hypothesis, Lemma P217 (a), which needs Kronecker's formula (Lemma P216). See
+`lean/PLAN.md`, order item 5.
+
+## 1. Lemma P217 (b) without Lemma P214 (i)
+
+**Statement.** Σ_{κ≥0} Q^κ·A′_{−κ}/(Q)_κ = 0.
+
+**Shorter proof.** Since (Q^{N+1})∞ = (Q)∞/(Q)_N,
+
+    Σ_κ Q^κA′_{−κ}/(Q)_κ = (Q)∞ · Σ_{κ,N≥0} F(κ, N),    F(κ, N) = Q^κ·Ω′(N − κ)/((Q)_κ(Q)_N).
+
+The double sum converges absolutely in the s-adic sense: F(κ, N) has order at least κ + N.
+F is **antisymmetric** under κ ↔ N, because
+
+    Q^κ·Ω′(N − κ) = −Q^N·Ω′(κ − N).
+
+Indeed, for N = κ + r with r ≥ 1 the left side is Q^κ·Q^rγ_r = Q^Nγ_r, and the right side is
+−Q^N·Ω′(−r) = Q^Nγ_r. Here Ω′(r) = Q^rγ_r and Ω′(−r) = −γ_r, both already in the proof of the
+text. For r = 0 both sides vanish (Ω′(0) = 0). So the double sum is 0.
+
+This is the same cancellation as in the text, Q^rγ_r·S(r) against γ_r·Q^rS(r). The inner sums
+c_K never need to be evaluated, so Lemma P214 (i) is not used. In characteristic 2 the argument
+still works if the sum is written as Σ_{κ<N} (F(κ, N) + F(N, κ)) plus the diagonal, which is 0.
+
+Lean: `MockTheta.ZS.Ωp_anti`, `hasSum_F217`, `lemmaP217_b` in `lean/MockTheta/LemmaP217.lean`.
+
+## 2. Lemma P218 (and P214 (ii) of v200): the cancellation is termwise
+
+Write S(i) = Σ_{j≥0} (−1)ʲQ^{j(j+1)/2 + ij}, so that E_{±i} = s^i·S(i)/(Q)∞² (Lemma P214 (i)).
+
+**The key identity.**
+
+    S(i) = 1 − Q^{i+1}·S(i + 1)        (i ≥ 0).
+
+Proof: drop the term j = 0 and put j = j′ + 1. Then (j′+1)(j′+2)/2 + i(j′+1) is
+(i + 1) + j′(j′+1)/2 + (i+1)j′, so Σ_{j≥1} = −Q^{i+1}·S(i+1).
+
+**Shorter proof of φ_L(N) = 2N − 1 + 𝔇 + O(Q^{N−1}).** From the text,
+
+    φ_L(N) = Σ_{n=1}^{N} γ_n·S(N − n) + Σ_{d≥1} γ_{N+d}·Q^d·S(d).
+
+Apply the identity to each S(N − n) of the first sum and put d = N − n + 1:
+
+    φ_L(N) = Σ_{n=1}^{N} γ_n + Σ_{d≥1} (γ_{N+d} − [d ≤ N]·γ_{N+1−d})·Q^d·S(d).
+
+Every term of the second sum is O(Q^{N−1}):
+
+- For d ≤ N − 1: γ_{N+d} − γ_{N+1−d} = Q^{N+d−2}γ_{N+d−2} − Q^{N−1−d}γ_{N−1−d}, by
+  γ_{m+2} = Q^mγ_m + 2. Times Q^d this has order at least N − 1.
+- For d ≥ N: the factor Q^d is enough.
+
+The first sum is 1 + Σ_{n=2}^{N} (2 + Q^{n−2}γ_{n−2}) = 2N − 1 + Σ_{m<N−1} Q^mγ_m, which is
+2N − 1 + 𝔇 + O(Q^{N−1}) since Σ_m Q^mγ_m = L(Q) = 𝔇.
+
+This replaces the expansion of S over j, the geometric sums 2/(1 − Qʲ), and the separate
+evaluation of Σ_{d≥1} Q^dS(d). Those parts now cancel term by term.
+
+**Aside.** The same identity gives S(i) = 1 + O(Q^{i+1}) at once. In ψ_L(N) = Σ_{n≥1} γ_nQ^nS(N + n)
+the term n = 0 is absent (γ₀ = 0), so ψ_L(N) = 𝔇 + O(Q^{N+3}), one order better than the stated
+O(Q^{N+2}). The Lean statement keeps O(Q^{N+2}).
+
+Lean: `Sth_rec`, `Φ_size`, `Ψ_size`, `lemmaP218` in `lean/MockTheta/Theorem212.lean`.
+
+## 3. Theorem 213: the orders of y_κ and A′_{−κ} come from the recurrence
+
+The proof says that "both sequences have order at least κ (y_κ by Lemma P215 (a) of v200, …), so
+δ_κ = Q^{−κ}(y_κ − a_κ) is a power series". This follows from the common recurrence alone. Write
+d_κ = y_κ − a_κ. Then
+
+    d_{κ+2} = Q^{κ+2}·d_κ + Q·d_{κ+1}.
+
+Q⁰ | d₀ trivially, and Q | d₁ because y₁ = 2Q·P₃ (Lemma P130 of v149) and a₁ = −Q·A′₋₁. So by
+induction Q^κ | d_κ and Q^{κ+1} | d_{κ+1}. Lemma P215 (a) is needed only for Theorem 212.
+
+Lean: `ddvd` in the proof of `theorem213_of` in `lean/MockTheta/Theorem213.lean`.
+
+## 4. The classical sums with 𝔇: short self-contained proofs
+
+The text quotes Σ_{i≥1} [1 − (Qⁱ)∞] = 𝔇 (v195, v200) as classical, and Lemma P215 (b) by "x·d/dx".
+A proof needing only Euler's two series:
+
+- Differentiating 1/(xQ; Q)∞ = Σ_n xⁿQⁿ/(Q)_n at x = 1 gives Σ_n n·Qⁿ/(Q)_n = 𝔇/(Q)∞.
+- Summation by parts, Σ_{N<κ} 1/(Q)_N + Σ_{n<κ} nQⁿ/(Q)_n = κ/(Q)_{κ−1}, then gives
+  Σ_{N<κ} (Q^{N+1})∞ = κ − 𝔇 + O(Q^κ). This is the finite form that Lemma P204 and
+  Lemma P207 (iii) actually use.
+
+In Lean the derivative is taken by evaluating at x = 1 + ε over K[ε]/(ε²). That is only the
+formal way to differentiate; on paper "differentiate" is the right word.
+
+Lean: `hasSum_euler_inv_deriv`, `lemmaP215_b` in `lean/MockTheta/EulerDeriv.lean`;
+`sum_Pinv_abel`, `sum_PQ_Pinv` in `lean/MockTheta/LemmaP207iii.lean`.
