@@ -2296,15 +2296,42 @@
    ]
   },
   {
+   "id": "Lemma P216",
+   "v": 201,
+   "kind": "Lemma",
+   "label": "P216",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP216",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Kronecker.lean",
+     "line": 561,
+     "scope": "**Lemma P216** (v201): `Θ(z)·E(z)² = (z⁻¹ − z)·(L(sz) − L(s/z))/(s·(Q)∞)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P217",
    "v": 201,
    "kind": "Lemma",
    "label": "P217",
    "status": "partial",
    "parts": {
+    "a": "proved",
     "b": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP217_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/Kronecker.lean",
+     "line": 634,
+     "scope": "**Lemma P217 (a)** (v201): `Σ_{κ≥0} y_κ/(Q)_κ = 0`."
+    },
     {
      "name": "MockTheta.ZS.lemmaP217_b",
      "part": "b",
@@ -2348,6 +2375,24 @@
      "file": "lean/MockTheta/LemmaP215a.lean",
      "line": 264,
      "scope": "**Theorem 212** (v201): `Q^{−κ}·y_κ = 2κ − 1 − 2𝔇 + O(Q^{κ−1})` for every `κ ≥ 1`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 213",
+   "v": 201,
+   "kind": "Theorem",
+   "label": "213",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.theorem213",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Kronecker.lean",
+     "line": 655,
+     "scope": "**Theorem 213** (v201): `y_κ = −Q^κ·A′_{−κ}` for every `κ ≥ 0`."
     }
    ]
   }

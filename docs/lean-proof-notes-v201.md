@@ -6,10 +6,10 @@ simpler proofs that work on paper as well; the other two are smaller remarks. Al
 checked in Lean: the file and declaration are named in each note. Notation as in v195–v201,
 with `Q = s²`.
 
-Status of the formalisation: Lemma P207 (ii), (iii) of v195; Lemmas P214 (i), P215 (a) (with L),
-P215 (b) of v200; Theorem 212 and Lemmas P217 (b), P218 of v201; and Theorem 213 with one input
-left as a hypothesis, Lemma P217 (a), which needs Kronecker's formula (Lemma P216). See
-`lean/PLAN.md`, order item 5.
+Status of the formalisation (updated the same day): Theorem 213 is formalised without conditions
+(`theorem213` in `lean/MockTheta/Kronecker.lean`), together with Lemma P207 (ii), (iii) of v195,
+Lemmas P214 (i), P215 (a) (with L), P215 (b) of v200, and Theorem 212, Lemmas P216, P217, P218 of
+v201. Lemma P216 has a new, purely formal proof (note 5). See `lean/PLAN.md`, order item 5.
 
 ## 1. Lemma P217 (b) without Lemma P214 (i)
 
@@ -69,7 +69,8 @@ evaluation of Σ_{d≥1} Q^dS(d). Those parts now cancel term by term.
 the term n = 0 is absent (γ₀ = 0), so ψ_L(N) = 𝔇 + O(Q^{N+3}), one order better than the stated
 O(Q^{N+2}). The Lean statement keeps O(Q^{N+2}).
 
-Lean: `Sth_rec`, `Φ_size`, `Ψ_size`, `lemmaP218` in `lean/MockTheta/Theorem212.lean`.
+Lean: `Sth_rec`, `Φ_size`, `Ψ_size` in `lean/MockTheta/Theorem212.lean`, `lemmaP218` in
+`lean/MockTheta/LemmaP215a.lean`.
 
 ## 3. Theorem 213: the orders of y_κ and A′_{−κ} come from the recurrence
 
@@ -99,6 +100,43 @@ formal way to differentiate; on paper "differentiate" is the right word.
 
 Lean: `hasSum_euler_inv_deriv`, `lemmaP215_b` in `lean/MockTheta/EulerDeriv.lean`;
 `sum_Pinv_abel`, `sum_PQ_Pinv` in `lean/MockTheta/LemmaP207iii.lean`.
+
+## 5. Lemma P216 without the analytic Kronecker formula
+
+The text proves Lemma P216 from Kronecker's formula (the case a = y, b = yQ of the ₁ψ₁ sum) and
+an argument that both sides are analytic in an annulus. Here is a proof that stays inside
+K[z, z⁻¹][[s]] and uses only Lemma P123 of v148 and Euler's pentagonal number theorem.
+
+**Reduction.** With Θ = (1 − z²)Θ₀, Θ₀ = (Q)∞(z⁻²; Q)∞(Qz²; Q)∞, and 1 − z² = z(z⁻¹ − z), the
+lemma is s(Q)∞·z·Θ₀·E² = F with F = L(sz) − L(s/z). This is because z⁻¹ − z is not a zero
+divisor.
+
+**U = Θ₀E is known.** Lemma P123 (ii) gives the coefficients of Θ·E as τ(N) − τ(N − 2), so
+U = Θ₀E = Σ_M τ(M)z^M. Here τ(N) = (−1)^{⌊N/3⌋}s^{N(N+2)/3} for N ≢ 2 mod 3, and 0 otherwise.
+(The difference of the coefficients is 2-periodic in M and tends to 0.)
+
+**Coordinates t = sz.** Write x_N = s^{−N}·[z^N] in K((s)). In these coordinates:
+
+- E: ε_n + Q^{n+1}ε_{n+1} = 1/(Q)∞² for all n ∈ ℤ. This is S(i) = 1 − Q^{i+1}S(i+1) (note 2),
+  read on both sides of 0.
+- U: u_M = −Q^{M−2}u_{M−3}, read off from τ. Also Σ_M u_M = 2(Q)∞: the classes M ≡ 0 and
+  M ≡ 1 mod 3 are the two halves of the pentagonal series, each summing to (Q)∞.
+- W = U·E: w_N = Σ_M u_M ε_{N−M}. Insert the recurrence of ε and shift M by 3 using that of u.
+  This gives w_N − Q^{N−1}w_{N−2} = Σ_M u_M/(Q)∞² = 2/(Q)∞.
+- F: φ_{N+2} − Q^Nφ_N = 2 for all N ∈ ℤ, by γ_{n+2} = Qⁿγ_n + 2 (and φ_{−N} = −Q^Nφ_N).
+
+So d_N = (Q)∞·w_{N−1} − φ_N satisfies d_{N+2} = Q^N d_N. Both W and F are odd under z ↦ 1/z
+(z²W(z) = −W(1/z) and F(1/z) = −F(z)), and this gives d_{−N} = −Q^N d_N. Hence d₀ = −d₀ and
+d₁ = −d₁, so d₀ = d₁ = 0 (in characteristic ≠ 2), and the recurrence gives d = 0. In the original
+coordinates, s(Q)∞·[z^{N−1}]W = [z^N]F for all N, which is the lemma.
+
+There are no Hecke-type double sums and no analytic continuation. The only theta-function input
+is the pentagonal number theorem, through Lemma P123. Lemma P217 (a) then follows as in the
+text. Its last step, the symmetry of L(sz)L(s/z), is the swap of the double sum
+Σ_{n,m} γ_nγ_m s^{n+m}z^{m−n}.
+
+Lean: `hasSum_U`, `ε_rec`, `uT_rec`, `hasSum_uT`, `wT_rec`, `φT_rec`, `dT_eq_zero`,
+`lemmaP216`, `lemmaP217_a`, `theorem213` in `lean/MockTheta/Kronecker.lean`.
 
 ## Applied
 
