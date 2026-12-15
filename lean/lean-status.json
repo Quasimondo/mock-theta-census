@@ -2340,6 +2340,26 @@
    ]
   },
   {
+   "id": "Lemma P211",
+   "v": 198,
+   "kind": "Lemma",
+   "label": "P211",
+   "status": "partial",
+   "parts": {
+    "P = 3": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP211_P3",
+     "part": "P = 3",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP211.lean",
+     "line": 400,
+     "scope": "**Lemma P211** (v198) at `P = 3`, `β = 1`, `j = c ∈ {0, 1}`: `Q^{j/2}·𝒩⁻_{(α,1)} = Σ_{a,b≥0} Q^{ab+b(b+1)/2+n/2}(τ(n + j) − τ(n − j − 2))`, `α = 2 − 2j`, `n = a + b + 1`, `b₁ = τ`; here multiplied by `s^j`, so that no half powers occur."
+    }
+   ]
+  },
+  {
    "id": "Lemma P212",
    "v": 199,
    "kind": "Lemma",
