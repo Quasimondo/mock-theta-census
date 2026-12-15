@@ -1,0 +1,9 @@
+note 6: G_m = G_{m+1} + Q^{m+1} G_{m+2} for m < 30: ok
+note 6: G = g_{k+1} G_k + Q^k g_k G_{k+1}, H = h_{k+2} G_{k+1} + Q^{k+1} h_{k+1} G_{k+2} for k < 30: ok
+note 6: order(G - g_{k+1}) = k + ... >= k, order(H - h_{k+2}) >= k + 1 for k < 30 (and the orders are attained: 1, 2, 3, 4, 5, 6 for k = 1..6): ok
+note 6: A'_{-k} = g_k A'_{-1} + h_k A'_0 - 2 p_k for k <= 12: ok
+note 6: p_k - (k - 1) = sum_{j < k-1} Q^j p_j for 1 <= k <= 30: ok
+note 6: Corollary 56, H A'_0 + G A'_{-1} = 2 D + 2 p - 1 below Q^60: ok
+note 7: gt_{n+1} = 1 + Q^n gt_n for n < 40: ok
+note 7: order of phi(N) - N - R >= N and of psi(N) - R >= N + 3 for N <= 11; (N, ord phi, ord psi) = (1, 1, 4), (2, 2, 5), (3, 3, 6), (4, 4, 7), (5, 5, 8), (6, 6, 9), (7, 7, 10), (8, 8, 11), (9, 9, 12), (10, 10, 13), (11, 11, 14): ok
+ALL OK
