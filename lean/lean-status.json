@@ -2389,6 +2389,43 @@
    ]
   },
   {
+   "id": "Observation M78",
+   "v": 196,
+   "kind": "Observation",
+   "label": "M78",
+   "status": "proved",
+   "parts": {
+    "k = 1": "proved",
+    "k ≥ 2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.corollary63",
+     "part": "k ≥ 2",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary63.lean",
+     "line": 390,
+     "scope": "**Corollary 63** (v200), Observation M78 of v196 for every `k ≥ 2`: for `1 ≤ ℓ ≤ k` and `β = 2k + 1 − 2ℓ`, with the cone sums of `(2k + 2, 2k + 1)`: `rule(F₂(k, ℓ)) = −½·𝒩⁻_{(2k,β)}` and `rule(F₄(k, ℓ)) = 𝒩⁻_{(0,β)}`."
+    },
+    {
+     "name": "MockTheta.V152.corollary63_one",
+     "part": "k = 1",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary63.lean",
+     "line": 452,
+     "scope": "**Corollary 63** (v200) at `k = 1` (Observation M78 of v196 at `k = 1`): the rules of `F₂(1, 1)` and `F₄(1, 1)` are `V₀` and `−2Q⁻¹V₋₁` (v196 §4, there are no tuples), and `V₀ = −½·𝒩⁻_{(2,1)}`, `−2Q⁻¹V₋₁ = 𝒩⁻_{(0,1)}` for `(p, P) = (4, 3)`."
+    },
+    {
+     "name": "MockTheta.V152.corollary63_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary63.lean",
+     "line": 478,
+     "scope": "**Corollary 63** (v200), all of it, and **Theorem 208** (v198) without its hypothesis: for every `k ≥ 1`, `1 ≤ ℓ ≤ k`, `β = 2k + 1 − 2ℓ`, with the cone sums of `(2k + 2, 2k + 1)`, `rule(F₂(k, ℓ)) = −½·𝒩⁻_{(2k,β)}`, `rule(F₄(k, ℓ)) = 𝒩⁻_{(0,β)}`, and `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ}[V] = −½·Q^{(r−1)/2}·𝒩⁻_{(2k+2−2r,β)}` for `1 ≤ r ≤ k + 1`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 206",
    "v": 196,
    "kind": "Theorem",
@@ -2450,11 +2487,19 @@
    "v": 198,
    "kind": "Theorem",
    "label": "208",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "the row sums": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V152.corollary63_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary63.lean",
+     "line": 478,
+     "scope": "**Corollary 63** (v200), all of it, and **Theorem 208** (v198) without its hypothesis: for every `k ≥ 1`, `1 ≤ ℓ ≤ k`, `β = 2k + 1 − 2ℓ`, with the cone sums of `(2k + 2, 2k + 1)`, `rule(F₂(k, ℓ)) = −½·𝒩⁻_{(2k,β)}`, `rule(F₄(k, ℓ)) = 𝒩⁻_{(0,β)}`, and `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ}[V] = −½·Q^{(r−1)/2}·𝒩⁻_{(2k+2−2r,β)}` for `1 ≤ r ≤ k + 1`."
+    },
     {
      "name": "MockTheta.RS.theorem208_rows",
      "part": "the row sums",
@@ -2542,11 +2587,37 @@
    "v": 200,
    "kind": "Corollary",
    "label": "63",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "k = 1": "proved",
+    "k ≥ 2": "proved",
     "the row sums": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V152.corollary63",
+     "part": "k ≥ 2",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary63.lean",
+     "line": 390,
+     "scope": "**Corollary 63** (v200), Observation M78 of v196 for every `k ≥ 2`: for `1 ≤ ℓ ≤ k` and `β = 2k + 1 − 2ℓ`, with the cone sums of `(2k + 2, 2k + 1)`: `rule(F₂(k, ℓ)) = −½·𝒩⁻_{(2k,β)}` and `rule(F₄(k, ℓ)) = 𝒩⁻_{(0,β)}`."
+    },
+    {
+     "name": "MockTheta.V152.corollary63_one",
+     "part": "k = 1",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary63.lean",
+     "line": 452,
+     "scope": "**Corollary 63** (v200) at `k = 1` (Observation M78 of v196 at `k = 1`): the rules of `F₂(1, 1)` and `F₄(1, 1)` are `V₀` and `−2Q⁻¹V₋₁` (v196 §4, there are no tuples), and `V₀ = −½·𝒩⁻_{(2,1)}`, `−2Q⁻¹V₋₁ = 𝒩⁻_{(0,1)}` for `(p, P) = (4, 3)`."
+    },
+    {
+     "name": "MockTheta.V152.corollary63_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary63.lean",
+     "line": 478,
+     "scope": "**Corollary 63** (v200), all of it, and **Theorem 208** (v198) without its hypothesis: for every `k ≥ 1`, `1 ≤ ℓ ≤ k`, `β = 2k + 1 − 2ℓ`, with the cone sums of `(2k + 2, 2k + 1)`, `rule(F₂(k, ℓ)) = −½·𝒩⁻_{(2k,β)}`, `rule(F₄(k, ℓ)) = 𝒩⁻_{(0,β)}`, and `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ}[V] = −½·Q^{(r−1)/2}·𝒩⁻_{(2k+2−2r,β)}` for `1 ≤ r ≤ k + 1`."
+    },
     {
      "name": "MockTheta.RS.theorem208_rows",
      "part": "the row sums",
