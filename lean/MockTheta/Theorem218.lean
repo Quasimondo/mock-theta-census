@@ -723,4 +723,221 @@ theorem lemmaP235_ii (α β : ℕ → K⟦X⟧) (h : Bailey.IsBaileyPair 1 X α 
 
 end P235
 
+/-! ## Theorem 218 -/
+
+section T218
+
+open PowerSeries Filter Topology MockTheta.V206
+open MockTheta.ZS (summable_of_dvd summable_of_dvd' tendsto_add_cofinite)
+open scoped PowerSeries.DiscreteTopology
+
+variable {K : Type*} [Field K]
+
+/-- `E = Σ_{n≥1} x^{n(n+1)}/(1 − xⁿ)` (`n = m + 1`). -/
+noncomputable def Eser : K⟦X⟧ := ∑' m, (X : K⟦X⟧) ^ ((m + 1) * (m + 2)) * bInv (1 - X ^ (m + 1))
+
+lemma hasSum_Eser : HasSum (fun m ↦ (X : K⟦X⟧) ^ ((m + 1) * (m + 2)) * bInv (1 - X ^ (m + 1)))
+    Eser :=
+  (summable_of_dvd fun m ↦ dvd_mul_of_dvd_left (pow_dvd_pow _ (by nlinarith)) _).hasSum
+
+/-- `𝔇 = Σ_{n≥1} x^{n²} + 2Σ_{n≥1} x^{n(n+1)}/(1 − xⁿ)`: the pairs `d = e` and `d ≠ e` of
+`𝔇 = Σ_{d,e≥1} x^{de}`. -/
+lemma hasSum_sq_Dser : HasSum (fun m ↦ (X : K⟦X⟧) ^ ((m + 1) ^ 2)) (Dser - 2 * Eser) := by
+  set F : ℕ × ℕ → K⟦X⟧ := fun p ↦ X ^ ((p.1 + 1) * (p.2 + 1)) with hF
+  have dv : ∀ p : ℕ × ℕ, (X : K⟦X⟧) ^ (p.1 + p.2) ∣ F p := fun p ↦
+    pow_dvd_pow _ (by nlinarith)
+  have hs : Summable F := summable_of_dvd' tendsto_add_cofinite dv
+  have hD : HasSum F Dser := by
+    have h1 : HasSum (fun d ↦ (X : K⟦X⟧) * X ^ d * bInv (1 - X * X ^ d)) (∑' p, F p) :=
+      hs.hasSum.prod_fiberwise fun d ↦ by
+        convert hasSum_geomX (K := K) 1 (d + 1) (by omega) using 1
+        · funext e; simp [hF]
+        · rw [one_mul, pow_succ']
+    rw [hasSum_Dser.unique h1]
+    exact hs.hasSum
+  set Fd : ℕ × ℕ → K⟦X⟧ := fun p ↦ if p.1 = p.2 then F p else 0
+  set Flt : ℕ × ℕ → K⟦X⟧ := fun p ↦ if p.1 < p.2 then F p else 0
+  set Fgt : ℕ × ℕ → K⟦X⟧ := fun p ↦ if p.2 < p.1 then F p else 0
+  have sd : Summable Fd := summable_ite _ _ dv
+  have sl : Summable Flt := summable_ite _ _ dv
+  have sg : Summable Fgt := summable_ite _ _ dv
+  have hsplit : HasSum F (∑' p, Fd p + ∑' p, Flt p + ∑' p, Fgt p) := by
+    convert (sd.hasSum.add sl.hasSum).add sg.hasSum using 1
+    funext p
+    simp only [Fd, Flt, Fgt]
+    rcases lt_trichotomy p.1 p.2 with h | h | h
+    · simp [h, h.ne, not_lt.2 h.le]
+    · simp [h]
+    · simp [h, h.ne', not_lt.2 h.le]
+  have hdiag : HasSum (fun m ↦ (X : K⟦X⟧) ^ ((m + 1) ^ 2)) (∑' p, Fd p) := by
+    have inj : Function.Injective fun m : ℕ ↦ (m, m) := fun a b h ↦ by simpa using h
+    have hf : ∀ p ∉ Set.range (fun m : ℕ ↦ (m, m)), Fd p = 0 := fun p hp ↦ by
+      simp only [Fd]
+      rw [ite_eq_right_iff]
+      intro h
+      exact absurd ⟨p.1, by ext <;> simp [h]⟩ hp
+    convert (inj.hasSum_iff hf).2 sd.hasSum using 1
+    funext m
+    simp [Fd, hF, sq]
+  -- the triangle `d < e`, row by row
+  have htri : ∀ (G : ℕ × ℕ → K⟦X⟧), Summable G →
+      (∀ p : ℕ × ℕ, G p = if p.1 < p.2 then F p else 0) → HasSum G Eser := by
+    intro G hG hGe
+    have inj : Function.Injective fun p : ℕ × ℕ ↦ (p.1, p.1 + p.2 + 1) := fun a b h ↦ by
+      simp only [Prod.mk.injEq] at h
+      ext <;> omega
+    have hf : ∀ p ∉ Set.range (fun p : ℕ × ℕ ↦ (p.1, p.1 + p.2 + 1)), G p = 0 := by
+      intro p hp
+      rw [hGe, ite_eq_right_iff]
+      intro h
+      exact absurd ⟨(p.1, p.2 - p.1 - 1), by ext <;> simp; omega⟩ hp
+    have h := (inj.hasSum_iff hf).2 hG.hasSum
+    have hr := h.prod_fiberwise fun d ↦ by
+      convert hasSum_geomX (K := K) (X ^ ((d + 1) * (d + 1))) (d + 1) (by omega) using 1
+      funext k
+      simp only [Function.comp, hGe, show d < d + k + 1 by omega, ↓reduceIte, hF]
+      rw [← pow_add]; congr 1; ring
+    have hr' : HasSum (fun m ↦ (X : K⟦X⟧) ^ ((m + 1) * (m + 2)) * bInv (1 - X ^ (m + 1)))
+        (∑' p, G p) := by
+      convert hr using 1
+      funext d
+      rw [← pow_add, show (d + 1) * (d + 1) + (d + 1) = (d + 1) * (d + 2) by ring]
+    rw [hasSum_Eser.unique hr']
+    exact hG.hasSum
+  have hlt : HasSum Flt Eser := htri Flt sl fun p ↦ rfl
+  have hgt : HasSum Fgt Eser := by
+    rw [← (Equiv.prodComm ℕ ℕ).hasSum_iff]
+    refine htri _ ((Equiv.prodComm ℕ ℕ).summable_iff.2 sg) fun p ↦ ?_
+    simp only [Function.comp, Equiv.prodComm_apply, Prod.fst_swap, Prod.snd_swap, Fgt, hF]
+    split_ifs <;> first | rfl | ring_nf
+  have e := hsplit.unique hD
+  rw [hlt.tsum_eq, hgt.tsum_eq] at e
+  rw [show Dser - 2 * Eser = ∑' p, Fd p by linear_combination -e]
+  exact hdiag
+
+/-- The terms `(−1)ⁿx^{n(n+1)/2}(x)_n²/(x)_{2n+1}` of `G₂`. -/
+noncomputable def g2T (n : ℕ) : K⟦X⟧ :=
+  (-1) ^ n * X ^ ((n + 1).choose 2) * ((X : K⟦X⟧); X)_n * ((X : K⟦X⟧); X)_n *
+    bInv ((X : K⟦X⟧); X)_(2 * n + 1)
+
+/-- `G₂(x) = Σ_{n≥0} (−1)ⁿx^{n(n+1)/2}(x)_n²/(x)_{2n+1}`. -/
+noncomputable def G2s : K⟦X⟧ := ∑' n, g2T n
+
+/-- The terms `(−1)ⁿx^{n(n+1)/2}(x)_{n−1}²/(x)_{2n−1}` of `G₁`, `n = m + 1`. -/
+noncomputable def g1T (m : ℕ) : K⟦X⟧ :=
+  (-1) ^ (m + 1) * X ^ ((m + 2).choose 2) * ((X : K⟦X⟧); X)_m * ((X : K⟦X⟧); X)_m *
+    bInv ((X : K⟦X⟧); X)_(2 * m + 1)
+
+/-- `G₁(x) = Σ_{n≥1} (−1)ⁿx^{n(n+1)/2}(x)_{n−1}²/(x)_{2n−1}`. -/
+noncomputable def G1s : K⟦X⟧ := ∑' m, g1T m
+
+/-- The terms `(−1)ⁿx^{n(n+1)/2}(x)_{n−1}(x)_n/(x)_{2n}` of `G₀`, `n = m + 1`. -/
+noncomputable def g0T (m : ℕ) : K⟦X⟧ :=
+  (-1) ^ (m + 1) * X ^ ((m + 2).choose 2) * ((X : K⟦X⟧); X)_m * ((X : K⟦X⟧); X)_(m + 1) *
+    bInv ((X : K⟦X⟧); X)_(2 * (m + 1))
+
+/-- `G₀(x) = Σ_{n≥1} (−1)ⁿx^{n(n+1)/2}(x)_{n−1}(x)_n/(x)_{2n}`. -/
+noncomputable def G0s : K⟦X⟧ := ∑' m, g0T m
+
+lemma dvd_choose_two (n k : ℕ) (h : k + 1 ≤ n) : (X : K⟦X⟧) ^ k ∣ X ^ n.choose 2 :=
+  pow_dvd_pow _ (by have := sub_one_le_choose_two n; omega)
+
+lemma one_sub_X_isUnit : IsUnit (1 - (X : K⟦X⟧)) := isUnit_of_cc (by simp)
+
+/-- **Theorem 218 (`G₂`, with `U_n`)**: `G₂ = Σ_{n≥1} (−1)^{n−1}x^{n(n−1)/2}(1 + x^{3n})U_n`,
+`n = m + 1`. -/
+theorem theorem218_G2 :
+    HasSum (fun m ↦ (-1) ^ m * (X : K⟦X⟧) ^ ((m + 1).choose 2) * (1 + X ^ (3 * (m + 1))) *
+      U X (m + 1)) G2s := by
+  have P := lemmaP235_i (K := K) (αF2 X) (βF2 X) (lemmaP234_ii isUnit_pX)
+  have hG : HasSum (g2T (K := K)) ((1 - X) * ∑' n, (-1) ^ n * X ^ ((n + 1).choose 2) *
+      αF2 (X : K⟦X⟧) n) := by
+    convert P using 1; funext n; simp only [g2T, βF2]; ring
+  set a : ℕ → K⟦X⟧ := fun n ↦ (-1) ^ n * X ^ ((n + 1).choose 2) * U X (n + 1)
+  set b : ℕ → K⟦X⟧ := fun n ↦ (-1) ^ n * X ^ ((n + 1).choose 2) * X ^ (2 * n) * U X n
+  have ha : Summable a := summable_of_dvd fun n ↦
+    dvd_mul_of_dvd_left (dvd_mul_of_dvd_right (dvd_choose_two _ _ (by omega)) _) _
+  have hb : Summable b := summable_of_dvd fun n ↦ dvd_mul_of_dvd_left (dvd_mul_of_dvd_left
+    (dvd_mul_of_dvd_right (dvd_choose_two _ _ (by omega)) _) _) _
+  have hT : Summable fun n ↦ (-1) ^ n * (X : K⟦X⟧) ^ ((n + 1).choose 2) * αF2 X n :=
+    summable_of_dvd fun n ↦ dvd_mul_of_dvd_left (dvd_mul_of_dvd_right
+      (dvd_choose_two _ _ (by omega)) _) _
+  have hab : HasSum (fun n ↦ a n - b n) ((1 - X) * ∑' n, (-1) ^ n * X ^ ((n + 1).choose 2) *
+      αF2 (X : K⟦X⟧) n) := by
+    convert hT.hasSum.mul_left (1 - X) using 1
+    funext n
+    simp only [a, b, αF2]
+    linear_combination (-((-1) ^ n * X ^ ((n + 1).choose 2) * (U X (n + 1) -
+      X ^ (2 * n) * U X n))) * (one_sub_X_isUnit (K := K)).mul_bInv_cancel
+  have e := hab.unique (ha.hasSum.sub hb.hasSum)
+  have hb' : HasSum (fun m ↦ b (m + 1)) (∑' n, b n) := by
+    have := (hasSum_nat_add_iff' 1).2 hb.hasSum
+    rwa [Finset.sum_range_one, show b 0 = 0 by simp [b, U_zero], sub_zero] at this
+  rw [G2s, hG.tsum_eq, e]
+  convert ha.hasSum.sub hb' using 1
+  funext m
+  simp only [a, b]
+  rw [Nat.choose_succ_succ' (m + 1), Nat.choose_one_right]
+  ring
+
+/-- **Theorem 218 (`G₁`, with `U_n`)**: `G₁ = Σ_{n≥1} (−1)ⁿx^{n(n+1)/2}(1 + xⁿ)U_n`, `n = m + 1`. -/
+theorem theorem218_G1 :
+    HasSum (fun m ↦ (-1) ^ (m + 1) * (X : K⟦X⟧) ^ ((m + 2).choose 2) * (1 + X ^ (m + 1)) *
+      U X (m + 1)) G1s := by
+  have P := lemmaP235_ii (K := K) (αF1 X) (βF1 X) (lemmaP234_i isUnit_pX)
+  have hG : HasSum (g1T (K := K)) (∑' m, (-1) ^ (m + 1) * X ^ ((m + 2).choose 2) *
+      (1 + X ^ (m + 1)) * U X (m + 1)) := by
+    convert P using 1
+    · funext m
+      simp only [g1T, βF1, ite_eq_right_of_eq_false _ _ (eq_false (show m + 1 ≠ 0 by omega)),
+        show m + 1 - 1 = m by omega, show 2 * (m + 1) - 1 = 2 * m + 1 by omega]
+      ring
+    · rw [αF1, pow_zero, sub_self, zero_mul, zero_mul, neg_zero, zero_add]
+      congr 1
+      funext m
+      have u1 : IsUnit (1 - (X : K⟦X⟧) ^ (m + 1)) := isUnit_of_cc (by simp)
+      rw [αF1]
+      linear_combination (-((-1) ^ (m + 1) * X ^ ((m + 2).choose 2) * (1 + X ^ (m + 1)) *
+        U X (m + 1))) * u1.mul_bInv_cancel
+  rw [G1s, hG.tsum_eq]
+  exact (summable_of_dvd fun m ↦ dvd_mul_of_dvd_left (dvd_mul_of_dvd_left (dvd_mul_of_dvd_right
+    (dvd_choose_two _ _ (by omega)) _) _) _).hasSum
+
+/-- **Theorem 218 (`G₀`, with `U_n`)**: `G₀ = −Σ_{n≥1} x^{n²} + Σ_{n≥1} (−1)ⁿx^{n(n+7)/2+1}U_n`,
+stated termwise (`n(n+7)/2 + 1 = C(n+2, 2) + 2n`; the term `n = 0` is `U₀ = 0`). -/
+theorem theorem218_G0 :
+    HasSum (fun m ↦ -(X : K⟦X⟧) ^ ((m + 1) ^ 2) +
+      (-1) ^ m * X ^ ((m + 2).choose 2 + 2 * m) * U X m) G0s := by
+  have P := lemmaP235_ii (K := K) (αP X) (βP X) (lemmaP232 isUnit_pX)
+  set v : ℕ → K⟦X⟧ := fun m ↦ (-1) ^ m * X ^ ((m + 2).choose 2 + 2 * m) * U X m
+  have hv : Summable v := summable_of_dvd fun m ↦
+    dvd_mul_of_dvd_left (dvd_mul_of_dvd_right (pow_dvd_pow _ (by omega)) _) _
+  have hpt : ∀ m, (-1) ^ (m + 1) * (X : K⟦X⟧) ^ ((m + 2).choose 2) * αP X (m + 1) *
+      bInv (1 - X ^ (m + 1)) =
+      2 * ((X : K⟦X⟧) ^ ((m + 1) * (m + 2)) * bInv (1 - X ^ (m + 1))) + v m := by
+    intro m
+    have u1 : IsUnit (1 - (X : K⟦X⟧) ^ (m + 1)) := isUnit_of_cc (by simp)
+    have e2 : (X : K⟦X⟧) ^ ((m + 1) * (m + 2)) =
+        X ^ ((m + 2).choose 2) * X ^ ((m + 2).choose 2) := by
+      rw [← pow_add]; congr 1
+      have := two_mul_choose m
+      nlinarith [this]
+    have s2 : ((-1 : K⟦X⟧) ^ (m + 1)) ^ 2 = 1 := by rw [← pow_mul, pow_mul']; simp
+    simp only [αP, ite_eq_right_of_eq_false _ _ (eq_false (show m + 1 ≠ 0 by omega)),
+      show m + 1 - 1 = m by omega, show 2 * (m + 1) - 2 = 2 * m by omega, v]
+    rw [e2, pow_add]
+    linear_combination (2 * X ^ ((m + 2).choose 2) * X ^ ((m + 2).choose 2) *
+      bInv (1 - X ^ (m + 1))) * s2 - ((-1) ^ (m + 1) * X ^ ((m + 2).choose 2) * X ^ (2 * m) *
+      U X m) * u1.mul_bInv_cancel
+  have ht := (hasSum_Eser (K := K)).mul_left 2 |>.add hv.hasSum
+  rw [← funext hpt] at ht
+  have e1 : (fun m ↦ (-1) ^ (m + 1) * (X : K⟦X⟧) ^ ((m + 2).choose 2) * ((X : K⟦X⟧); X)_m *
+      βP X (m + 1)) = g0T := funext fun m ↦ by simp only [g0T, βP]; ring
+  rw [e1, ht.tsum_eq, αP, ite_eq_left_iff.2 (fun h ↦ absurd rfl h), one_mul] at P
+  rw [G0s, P.tsum_eq]
+  convert (hasSum_sq_Dser (K := K)).neg.add hv.hasSum using 1
+  ring
+
+end T218
+
 end MockTheta.V208
