@@ -68,3 +68,5 @@ public import MockTheta.ForMathlib.ValuedStrong
 public import MockTheta.ForMathlib.PowerSeriesHasSum
 public import MockTheta.ForMathlib.ValuedNonarchimedean
 public import MockTheta.Theorem213
+public import MockTheta.EulerDeriv
+public import MockTheta.LemmaP207iii

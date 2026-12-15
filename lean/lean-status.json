@@ -2224,9 +2224,18 @@
    "label": "P207",
    "status": "partial",
    "parts": {
-    "ii, j ≤ −1": "proved"
+    "ii, j ≤ −1": "proved",
+    "iii": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP207_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP207iii.lean",
+     "line": 112,
+     "scope": "**Lemma P207 (iii)** of v195: `A′_{−κ} = −2κ + 1 + 2𝔇 + O(Q^{κ−1})` for `κ ≥ 1`, here at `κ = k + 1`. As in Lemma P204 of v195, with the classical `Σ_{i≥1} [1 − (Qⁱ)∞] = 𝔇` in the finite form `sum_PQ_Pinv`."
+    },
     {
      "name": "MockTheta.ZS.lemmaP207_ii",
      "part": "ii, j ≤ −1",
@@ -2234,6 +2243,26 @@
      "file": "lean/MockTheta/Theorem213.lean",
      "line": 137,
      "scope": "**Lemma P207 (ii)** (v195) at `j = −κ − 1`, the form the proof of Theorem 213 uses: `A′_{−κ−2} = A′_{−κ−1} + Q^κ·A′_{−κ} − 2` for every `κ ≥ 0`. By summation by parts and Euler's `Σ_N Q^N/(Q)_N = 1/(Q)∞`, as in v195 (Lemma P203 there)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P215",
+   "v": 200,
+   "kind": "Lemma",
+   "label": "P215",
+   "status": "partial",
+   "parts": {
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP215_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/EulerDeriv.lean",
+     "line": 261,
+     "scope": "**Lemma P215 (b)** of v200: `Σ_j (−1)ʲQ^{j(j+1)/2}/(Q)_j = (Q)∞` and `Σ_j (−1)ʲ·j·Q^{j(j+1)/2}/(Q)_j = −(Q)∞·𝔇(Q)`. The second is the derivative of Euler's `(xQ; Q)∞ = Σ_j (−1)ʲQ^{j(j+1)/2}xʲ/(Q)_j` at `x = 1`, taken over the dual numbers."
     }
    ]
   }

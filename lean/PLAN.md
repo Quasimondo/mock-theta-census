@@ -101,6 +101,8 @@ v169 Theorem 162). So **184 statements are formalisable now**, by this reading.
 | Lemma P130 (v149) | `MockTheta.ZS.lemmaP130` (parts `lemmaP130_α`, `lemmaP130_β`) in `MockTheta/LemmaP130.lean` | In `K[[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`; `P₁ = 𝒩⁻_{(3,1)}`, `P₃ = 𝒩⁻_{(1,1)}` as `tsum` over `(ν, n′) ∈ ℤ²` with the weight `½` on the edge (`Nminus`); the double sums as `HasSum` over `ℕ × ℕ`. The folding is an injection into the points `(X, \|Y\|)` with a flag for `a < b`. |
 | Theorem 144 (v149) | `MockTheta.ZS.theorem144` in `MockTheta/LemmaP130.lean` | `u_{−κ} = −½·ỹ_κ` for every `κ`, with `u` defined from the cone sums and the three-term relation (`uK`), `K` a field with `2 ≠ 0`. From (γ) and Lemma P130. |
 | Lemma P207 (v195), part: (ii), j ≤ −1 | `MockTheta.ZS.lemmaP207_ii` in `MockTheta/Theorem213.lean` | In `K[[s]]`, `Q = s²`, `K` any field. `A′_j = Σ_N (Q^{N+1})∞·Ω′(N + j)` as `Ap` (with `(Q^{N+1})∞ = (Q)∞/(Q)_N`), `Ω′` the oriented window sum (`Ωp`, equal to `Qⁿγ_n` and `−γ_r`). The relation at `j = −κ − 1` multiplied by `Q^κ`: `A′_{−κ−2} = A′_{−κ−1} + Q^κA′_{−κ} − 2`, the form Theorem 213 of v201 uses; (i) in the same multiplied form (`Ωp_rec`). Not stated: (ii) for `j ≥ 0`, (iii), (iv). |
+| Lemma P207 (v195), part: (iii) | `MockTheta.ZS.lemmaP207_iii` (and `lemmaP207_iii'`, the form `theorem213_of` uses) in `MockTheta/LemmaP207iii.lean` | In `K[[s]]`, `Q = s²`, `K` any field. `A′_{−κ} = −2κ + 1 + 2𝔇 + O(Q^{κ−1})` for `κ ≥ 1`, the error an explicit multiple of `Q^{κ−1}`, `𝔇 = Σ_{b,c≥1} Q^{bc}` (`frakD`). Split at `N = κ` as in Lemma P204; the classical `Σ_{i≥1} [1 − (Qⁱ)∞] = 𝔇` is used in the finite form `Σ_{N<κ} (Q^{N+1})∞ = κ − 𝔇 + O(Q^κ)` (`sum_PQ_Pinv`), proved from `Σ_n n·Qⁿ/(Q)_n = 𝔇/(Q)∞` by summation by parts. |
+| Lemma P215 (v200), part: (b) | `MockTheta.ZS.lemmaP215_b` (`hasSum_euler`, `hasSum_euler_deriv`) in `MockTheta/EulerDeriv.lean` | In `K[[s]]`, `Q = s²`, `K` any field: `Σ_j (−1)ʲQ^{j(j+1)/2}/(Q)_j = (Q)∞` and `Σ_j (−1)ʲ·j·Q^{j(j+1)/2}/(Q)_j = −(Q)∞·𝔇`. The derivative at `x = 1` is taken by evaluating Euler's two series of the library over the dual numbers `K[ε]` at `x = 1 + ε`; the same gives `Σ_n n·Qⁿ/(Q)_n = 𝔇/(Q)∞` (`hasSum_euler_inv_deriv`). |
 | Lemma P134 (v150) | `MockTheta.RS.lemmaP134` in `MockTheta/LemmaP134.lean` | In `K[[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`, for all `k ≥ 1`, `0 ≤ j ≤ k`, `1 ≤ ℓ ≤ k` (`P = 2k + 1`, `α = P − 2j`, `β = P − 2ℓ`); `𝒩⁻` with `p = 2k + 3`, `p′ = P` as `tsum` over `ℤ²` (`NminusG`, which is `Nminus` for `k = 1`), `b_β` with its exponent as `((m + 1)² − ℓ²)/P + ℓ − 1` (`bβ`). The folding as for Lemma P130, with the residues of `m + 1` mod `P`. Remark 3 is not stated. |
 | Lemma P135 (ii) (v151) | `MockTheta.RS.lemmaP135_ii` in `MockTheta/LemmaP135.lean` | In `K[z, z⁻¹][[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`; `μ_{N,κ} = CT[Θ·H_κ·z^N]` (`μ`), `[κ; (κ+t)/2]` as `gb` (0 off parity or for `|t| > κ`), `1/(Q)_κ` as `Pinv`; the sum written over `κ ≤ |N|` (the rest vanish by the first statement). Via orthogonality of the `H_κ` against `Θ` and the expansion `z^N + z^{−N} = Σ_κ μ_{N,κ}H_κ/(Q)_κ` (`expand_z`). (iv) not yet. |
 | Lemma P135 (i) (v151) | `MockTheta.RS.lemmaP135_i` in `MockTheta/LemmaP135.lean` | In `K((s))`, `Q = s²`, `K` any field, `1 ≤ ρ ≤ k`; `X̃_κ(r, ρ)` written directly at `1/Q` (`Xt`, the finitized character of v143), `Y_κ(r, ρ)` (`Y`), both as sums over `|j| ≤ κ + |r| + |ρ|` (the other terms vanish: `Xt_win`, `Y_win`). The identity for `κ ≡ ρ − r mod 2`; for the other parity both are `0`. Integer coefficients as `Y = P(Q)`, `P ∈ ℤ[q]`. Via `[n; m]_{1/q} = q^{−m(n−m)}[n; m]_q` (`qChoose_inv`). |
@@ -158,11 +160,11 @@ Each stage uses only what the earlier stages provide.
    through the arrays of v137–v140 (Theorems 131–135) to Theorems 145–148 and Corollary 28
    (v150–v153). Its own order is the chain of `docs/blr-components-theorems-v1.md` §0.3.
 5. **Theorem 103 by power series (v201).** Theorem 213: `y_κ = −Q^κ·A′_{−κ}`. Done: the double
-   sums and Lemma P207 (ii) (v195); the argument of v201 §4 (`theorem213_of`: the Schur
-   polynomials and their limits, `δ_κ`, the two conditions, the determinant), with four inputs as
-   hypotheses. To do: Lemma P207 (iii) (as Lemma P204 of v195); Lemma P217 (b) (with Lemma P214 (i)
-   of v200); Kronecker's formula, Lemmas P216, P217 (a); Lemmas P214, P215 of v200, P218 and
-   Theorem 212 (the size of `y_κ`).
+   sums and Lemma P207 (ii), (iii) (v195); Lemma P215 (b) of v200 (Euler differentiated, over the
+   dual numbers); the argument of v201 §4 (`theorem213_of`: the Schur polynomials and their
+   limits, `δ_κ`, the two conditions, the determinant), with three inputs left as hypotheses.
+   To do: Lemma P217 (b) (with Lemma P214 (i) of v200); Kronecker's formula, Lemmas P216,
+   P217 (a); Lemmas P214 (ii), (iii), P215 (a) of v200, P218 and Theorem 212 (the size of `y_κ`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
    Theorem 192).
