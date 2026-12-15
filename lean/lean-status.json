@@ -2247,12 +2247,33 @@
    ]
   },
   {
+   "id": "Lemma P214",
+   "v": 200,
+   "kind": "Lemma",
+   "label": "P214",
+   "status": "partial",
+   "parts": {
+    "i": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP214_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP215a.lean",
+     "line": 159,
+     "scope": "**Lemma P214 (i)** of v200 in the form used here: `E(z) = Σ_{i∈ℤ} s^{|i|}·Eco |i|·zⁱ` and `(Q)∞²·Eco i = S(i) = Σ_j (−1)ʲQ^{j(j+1)/2 + ij}`, that is `E_i = E_{−i} = s^{|i|}S(|i|)/(Q)∞²`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P215",
    "v": 200,
    "kind": "Lemma",
    "label": "P215",
    "status": "partial",
    "parts": {
+    "a, with L": "proved",
     "b": "proved"
    },
    "decls": [
@@ -2263,6 +2284,14 @@
      "file": "lean/MockTheta/EulerDeriv.lean",
      "line": 261,
      "scope": "**Lemma P215 (b)** of v200: `Σ_j (−1)ʲQ^{j(j+1)/2}/(Q)_j = (Q)∞` and `Σ_j (−1)ʲ·j·Q^{j(j+1)/2}/(Q)_j = −(Q)∞·𝔇(Q)`. The second is the derivative of Euler's `(xQ; Q)∞ = Σ_j (−1)ʲQ^{j(j+1)/2}xʲ/(Q)_j` at `x = 1`, taken over the dual numbers."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP215_a",
+     "part": "a, with L",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP215a.lean",
+     "line": 187,
+     "scope": "**Lemma P215 (a)** of v200, with `L` in place of `L̃` (as in the proof of Theorem 212 of v201): for `κ ≥ 1`, `Q^{−κ}y_κ = Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}·e_{κ,j}·(Φ(κ + 2j) + Ψ(κ + 2j))`, where `(Q)∞²Φ(N)`, `(Q)∞²Ψ(N)` are the `φ_L(N)`, `ψ_L(N)` of Lemma P218."
     }
    ]
   },
@@ -2283,6 +2312,42 @@
      "file": "lean/MockTheta/LemmaP217.lean",
      "line": 95,
      "scope": "**Lemma P217 (b)** of v201: `Σ_{κ≥0} Q^κ·A′_{−κ}/(Q)_κ = 0`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P218",
+   "v": 201,
+   "kind": "Lemma",
+   "label": "P218",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP218",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP215a.lean",
+     "line": 173,
+     "scope": "**Lemma P218** (v201): with `φ_L(N) = (Q)∞²·Φ(N)` and `ψ_L(N) = (Q)∞²·Ψ(N)` the normalised Laurent coefficients of `E(z)·L(sz)` at `z^N`, `z^{−N}` (`hasSum_EL`, `Fco`): `φ_L(N) = 2N − 1 + 𝔇 + O(Q^{N−1})` for `N ≥ 1` (here `N = k + 1`) and `ψ_L(N) = 𝔇 + O(Q^{N+2})`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 212",
+   "v": 201,
+   "kind": "Theorem",
+   "label": "212",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.theorem212",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP215a.lean",
+     "line": 264,
+     "scope": "**Theorem 212** (v201): `Q^{−κ}·y_κ = 2κ − 1 − 2𝔇 + O(Q^{κ−1})` for every `κ ≥ 1`."
     }
    ]
   }
