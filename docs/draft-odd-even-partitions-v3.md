@@ -75,9 +75,11 @@ where $F_4$ is the contribution of the fourth roots of unity,
 ```math
 \begin{aligned}
 F_4(n)&=2\operatorname{Re}\Big\{i^{-n}\big[\,i\,a_+B_0(i\,\mathrm{Cl}_2/8,n)+a_-B_0(-i\,\mathrm{Cl}_2/8,n)\big]\Big\}\\
-&=\frac{\mathrm{Cl}_2^{1/4}}{2^{3/4}\sqrt\pi}\;n^{-3/4}e^{w}\Big[a_+\cos\!\big(w+\tfrac{5\pi}{8}-\tfrac{\pi n}{2}\big)+a_-\cos\!\big(w+\tfrac{\pi}{8}+\tfrac{\pi n}{2}\big)\Big]\big(1+O(n^{-1/2})\big),\qquad w=\tfrac12\sqrt{\mathrm{Cl}_2\,n}.
+&=\frac{\mathrm{Cl}_2^{1/4}}{2^{3/4}\sqrt\pi}\;n^{-3/4}e^{w}\Big[a_+\cos\!\big(w+\tfrac{5\pi}{8}-\tfrac{\pi n}{2}\big)+a_-\cos\!\big(w+\tfrac{\pi}{8}+\tfrac{\pi n}{2}\big)\Big]\big(1+O(n^{-1/2})\big),
 \end{aligned}
 ```
+
+with $w=\tfrac12\sqrt{\mathrm{Cl}_2\,n}$.
 
 Consequently $\mathrm{OE}(n)=M(n)+(-1)^nW_J(n)+O(n^{-3/4}e^{(\sqrt{\mathrm{Cl}_2}/2)\sqrt n})$, and the exponent cannot be lowered:
 
@@ -161,7 +163,7 @@ In decreasing order: N = 1 (1.405), 2 (1.007), 4 (0.504), 3 (0.468), 6 (0.336), 
 At $q=-1$ this is $\mathcal{O}(-p)=1-p-2p^3-2p^5+p^6-\dots$ with $p=e^{-\pi^2/w}$. We first saw it in the counts. The recheck measured it directly in the $w$-plane, at N = 2, 4, 6 and 8, through nine coefficients, the first to $6\cdot10^{-17}$. The term $\mathrm{OE}(T)\,\bar\zeta^{\,T}p_N^{\,T}$ contributes
 
 ```math
-D_{N,T}(n)=\sum_{\zeta\text{ of order }N}\mathrm{OE}(T)\,\bar\zeta^{\,T}\cdot\Big[\text{the sum for }\zeta\text{ in }Z_N(n)\text{ with each }E\text{ replaced by }E-\frac{4\pi^2T}{N^2}\Big],
+D_{N,T}(n)=\sum_{\zeta\text{ of order }N}\mathrm{OE}(T)\,\bar\zeta^{\,T}\cdot\Big[\text{the sum for }\zeta\text{ in }Z_N(n)\text{ with }E\to E-\frac{4\pi^2T}{N^2}\Big],
 ```
 
 of size $e^{\rho\sqrt n}$ with $\rho\approx\mathrm{Cl}_2/(\pi N\sqrt T)$: 0.1615 for (N, T) = (2, 1), 0.0933 for (2, 3), 0.0808 for (4, 1). These terms are exponentially small beyond all orders near $\zeta$ on the radius, and still contribute to the coefficients, because their exponents are not real. (Their Bessel series diverge and are truncated at the smallest term; those of the $Z_N$ converge numerically, which is proved for $Z_1=M$.)

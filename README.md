@@ -29,9 +29,9 @@ The status, the inputs, the check and the Lean declaration of every single state
 ## Where to start
 
 ### Research announcements (drafts)
-* **Negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen (v8, 10 Dec 2026):** [HTML](https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v8.html) · [PDF](docs/draft-blr-negative-coefficients-v8.pdf) · [Markdown](docs/draft-blr-negative-coefficients-v8.md) (both families)
-* **The $z$-family $\mathfrak{F}(z, y; q)$ (v3):** [HTML](https://quasimondo.github.io/mock-theta-census/draft-zfamily-v3.html) · [PDF](docs/draft-zfamily-v3.pdf) · [Markdown](docs/draft-zfamily-v3.md)
-* **Odd–even partitions (v3):** [HTML](https://quasimondo.github.io/mock-theta-census/draft-odd-even-partitions-v3.html) · [PDF](docs/draft-odd-even-partitions-v3.pdf) · [Markdown](docs/draft-odd-even-partitions-v3.md)
+* **Negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen (v8, 10 Dec 2026):** [HTML](https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v8.html) · [PDF](docs/draft-blr-negative-coefficients-v8.pdf) · [Markdown](docs/draft-blr-negative-coefficients-v8.md) · [LaTeX](docs/draft-blr-negative-coefficients-v8.tex) (both families)
+* **The $z$-family $\mathfrak{F}(z, y; q)$ (v3):** [HTML](https://quasimondo.github.io/mock-theta-census/draft-zfamily-v3.html) · [PDF](docs/draft-zfamily-v3.pdf) · [Markdown](docs/draft-zfamily-v3.md) · [LaTeX](docs/draft-zfamily-v3.tex)
+* **Odd–even partitions (v3):** [HTML](https://quasimondo.github.io/mock-theta-census/draft-odd-even-partitions-v3.html) · [PDF](docs/draft-odd-even-partitions-v3.pdf) · [Markdown](docs/draft-odd-even-partitions-v3.md) · [LaTeX](docs/draft-odd-even-partitions-v3.tex)
 
 ### Consolidated theorem documents (for referees)
 * **[docs/zfamily-theorems-v1.md](docs/zfamily-theorems-v1.md)** — the whole $z$-family in logical order (Parts 1–13) with a map of the proofs and where a referee should look first (§0.6).
