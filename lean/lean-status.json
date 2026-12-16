@@ -2369,11 +2369,46 @@
    "v": 189,
    "kind": "Lemma",
    "label": "P187",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "c": "proved"
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V189.lemmaP187_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP187.lean",
+     "line": 140,
+     "scope": "**Lemma P187 (a)** of v189."
+    },
+    {
+     "name": "MockTheta.V189.lemmaP187_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP187.lean",
+     "line": 238,
+     "scope": "**Lemma P187 (b)** of v189."
+    },
+    {
+     "name": "MockTheta.V189.lemmaP187_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP187.lean",
+     "line": 404,
+     "scope": "**Lemma P187 (d)** of v189."
+    },
+    {
+     "name": "MockTheta.V189.lemmaP187",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP187.lean",
+     "line": 438,
+     "scope": "**Lemma P187** of v189, whole."
+    },
     {
      "name": "MockTheta.V189.lemmaP187_c",
      "part": "c",
@@ -4124,7 +4159,7 @@
      "part": "a",
      "status": "proved",
      "file": "lean/MockTheta/Corollary73.lean",
-     "line": 311,
+     "line": 179,
      "scope": "**Corollary 73 (a)** of v210: `OE(n) = M_{J(n)}(n) + (−1)ⁿW*(n) + O(e^{0.994√n})`."
     },
     {
@@ -4132,7 +4167,7 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/Corollary73.lean",
-     "line": 335,
+     "line": 203,
      "scope": "**Corollary 73 (b)** of v210: for every `J′ ≥ 1`, `OE(n) = M_{J(n)}(n) + (−1)ⁿRe[(1 + i)(2/√3)^{1/2}Σ_{j<J′} b_jB_j(A₁, n)] + O(n^{−3/4−J′/2}e^{√(Vn)})`."
     },
     {
@@ -4140,7 +4175,7 @@
      "part": "c",
      "status": "proved",
      "file": "lean/MockTheta/Corollary73.lean",
-     "line": 353,
+     "line": 221,
      "scope": "**Corollary 73 (c)** of v210: `OE(n) = M_{J(n)}(n) + (−1)ⁿ(V/(6π²))^{1/4}n^{−3/4}e^{√(Vn)}[cos(√(Vn) + 3π/8) + O(n^{−1/2})]`."
     }
    ]
