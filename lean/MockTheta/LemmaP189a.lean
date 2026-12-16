@@ -726,7 +726,7 @@ theorem lemmaP189_a : ∃ C, ∀ t σ : ℝ, 0 < t → t ≤ 1 / 20 → 0 ≤ σ
       _ = _ := by ring
   · rw [hg, show ∫ v, h v = err + P * aA 0 by rw [herrdef]; ring]
     have e : cexp (V210.Vcl / 2 * I / τ) = cexp (I * V210.Vcl / (2 * τ)) := by
-      congr 1; ring
+      congr 1; ring_nf
     rw [e]
     linear_combination cexp (I * V210.Vcl / (2 * τ)) * hm
 

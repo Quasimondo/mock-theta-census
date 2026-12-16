@@ -1,6 +1,6 @@
 module
 
-public import MockTheta.Theorem221
+public import MockTheta.Theorem195
 public import MockTheta.Clausen
 import Mathlib.Tactic
 
@@ -54,48 +54,11 @@ lemma c1_lt_sqrtV : √Vcl / 2 + A0 / √Vcl < √Vcl := by
   have : A0 / √Vcl ≤ A0 := div_le_self (by rw [A0]; positivity) h1
   linarith
 
-/-! ### Absorbing powers -/
-
-lemma rpow_le_exp_sqrt {δ : ℝ} (hδ : 0 < δ) (a : ℝ) :
-    ∃ C, 0 ≤ C ∧ ∀ x : ℝ, 1 ≤ x → x ^ a ≤ C * Real.exp (δ * √x) := by
-  obtain ⟨k, hk⟩ := exists_nat_ge (2 * a)
-  refine ⟨k.factorial / δ ^ k, by positivity, fun x hx ↦ ?_⟩
-  have h1 : x ^ a ≤ x ^ ((k : ℝ) / 2) := Real.rpow_le_rpow_of_exponent_le hx (by linarith)
-  have h2 : x ^ ((k : ℝ) / 2) = √x ^ k := by
-    rw [Real.sqrt_eq_rpow, ← Real.rpow_natCast, ← Real.rpow_mul (by linarith)]; ring_nf
-  have h3 := Real.pow_div_factorial_le_exp (x := δ * √x) (by positivity) k
-  rw [div_le_iff₀ (by positivity), mul_pow] at h3
-  have hδk : 0 < δ ^ k := by positivity
-  calc x ^ a ≤ √x ^ k := h1.trans h2.le
-    _ = (δ ^ k * √x ^ k) / δ ^ k := by field_simp
-    _ ≤ (Real.exp (δ * √x) * k.factorial) / δ ^ k := by gcongr
-    _ = k.factorial / δ ^ k * Real.exp (δ * √x) := by ring
-
 /-! ### The objects of Theorems 195 and 197 -/
-
-/-- `𝒪(−e^{−τ}) = ½(1 + i)g_i(τ) + ½(1 − i)g_{−i}(τ)`. -/
-def Ominus (τ : ℂ) : ℂ := (1 + I) / 2 * V189.gc I τ + (1 - I) / 2 * V189.gc (-I) τ
-
-/-- `W*(n)`: the integral of `𝒪(−e^{−τ})e^{nτ}/(2πi)` along the segment from `t_n(1 − iλ)` to
-`t_n(1 + iλ)`, the arc of `|q| = e^{−t_n}` within the angle `λt_n` of `q = −1`. -/
-def Wstar (V n : ℝ) : ℂ :=
-  (2 * π * I)⁻¹ * ∫ σ in (-lamB)..lamB, Ominus ((tn V n : ℂ) * (1 + σ * I)) *
-    cexp (n * ((tn V n : ℂ) * (1 + σ * I))) * ((tn V n : ℂ) * I)
-
-/-- `C₀ = (V/(6π²))^{1/4}`. -/
-def C0 : ℝ := (Vcl / (6 * π ^ 2)) ^ (1 / 4 : ℝ)
-
-/-- The parity term of Theorem 195: `C₀n^{−3/4}e^{√(Vn)}cos(√(Vn) + 3π/8)`. -/
-def W0 (n : ℝ) : ℝ :=
-  C0 * n ^ (-(3 / 4) : ℝ) * Real.exp (√(Vcl * n)) * Real.cos (√(Vcl * n) + 3 * π / 8)
 
 /-- `W_J(n) = Re[(1 + i)(2/√3)^{1/2}Σ_{j<J} b_jB_j(A₁, n)]`, `A₁ = iV/2`. -/
 def WJ (b : ℕ → ℂ) (J : ℕ) (n : ℝ) : ℝ :=
   ((1 + I) * ((√(2 / √3) : ℝ) : ℂ) * ∑ j ∈ Finset.range J, b j * Bj (I * (Vcl / 2 : ℝ)) n j).re
-
-/-- `OE(n)` are the coefficients of `𝒪(q) = Σ OE(n)qⁿ`: `g₁(τ) = 𝒪(e^{−τ})`. -/
-def IsOE (OE : ℕ → ℝ) : Prop :=
-  ∀ τ : ℂ, 0 < τ.re → HasSum (fun n : ℕ ↦ (OE n : ℂ) * cexp (-(n : ℂ) * τ)) (V189.gc 1 τ)
 
 /-- The statements of Theorem 195 of v189 (and of its proof) for a sequence `OE`. -/
 structure Hyp195 (OE : ℕ → ℝ) : Prop where

@@ -680,6 +680,47 @@ lemma Vcl_le : Vcl ≤ 1.025 := by
         gcongr; linarith
     _ ≤ 1.025 := by norm_num
 
+lemma gB_le_tele {m : ℕ} (hm : 1 ≤ m) :
+    gB m ≤ 1 / (36 * (m : ℝ) ^ 2) - 1 / (36 * ((m : ℝ) + 1) ^ 2) := by
+  obtain ⟨j, rfl⟩ : ∃ j, m = j + 1 := ⟨m - 1, by omega⟩
+  have hj : (0 : ℝ) ≤ j := Nat.cast_nonneg j
+  rw [gB, sub_nonneg.symm, show (((j + 1 : ℕ) : ℝ)) = (j : ℝ) + 1 by push_cast; ring]
+  have key : 0 ≤ (16 * (69984 * (j : ℝ) ^ 7 + 734832 * j ^ 6 + 3286332 * j ^ 5 + 8113770 * j ^ 4 +
+      11942784 * j ^ 3 + 10479294 * j ^ 2 + 5075300 * j + 1046604)) /
+      (36 * ((j : ℝ) + 1) ^ 2 * ((j : ℝ) + 2) ^ 2 * (6 * ((j : ℝ) + 1) + 1) ^ 2 *
+        (6 * ((j : ℝ) + 1) + 2) ^ 2 * (6 * ((j : ℝ) + 1) + 4) ^ 2 *
+        (6 * ((j : ℝ) + 1) + 5) ^ 2) := by positivity
+  convert key using 1
+  field_simp
+  ring
+
+/-- The sharper bound `V ≤ 1.01496` (`V = 1.014942…`). -/
+lemma Vcl_le' : Vcl ≤ 1.01496 := by
+  have hq : ∀ k : ℕ, ∑ m ∈ Finset.range (k + 4), gB m ≤
+      gB 0 + gB 1 + gB 2 + gB 3 + 1 / (36 * 4 ^ 2) - 1 / (36 * ((k : ℝ) + 4) ^ 2) := by
+    intro k
+    induction k with
+    | zero => simp [Finset.sum_range_succ]
+    | succ k ih =>
+      rw [show k + 1 + 4 = (k + 4) + 1 by ring, Finset.sum_range_succ]
+      have hg := gB_le_tele (m := k + 4) (by omega)
+      push_cast at hg ⊢
+      rw [show (k : ℝ) + 1 + 4 = k + 4 + 1 by ring]
+      linarith
+  refine le_of_tendsto Vcl_tendsto (eventually_atTop.2 ⟨4, fun M hM ↦ ?_⟩)
+  obtain ⟨k, rfl⟩ : ∃ k, M = k + 4 := ⟨M - 4, by omega⟩
+  rw [← Finset.mul_sum]
+  have h := hq k
+  have hk : 0 ≤ 1 / (36 * ((k : ℝ) + 4) ^ 2) := by positivity
+  have hs3 : √3 ≤ 1.7320509 := Real.sqrt_le_iff.2 ⟨by norm_num, by norm_num⟩
+  have hval : gB 0 + gB 1 + gB 2 + gB 3 + 1 / (36 * 4 ^ 2) ≤ 1.171972 := by
+    simp only [gB]; norm_num
+  have hsum0 : 0 ≤ ∑ m ∈ Finset.range (k + 4), gB m :=
+    Finset.sum_nonneg fun m _ ↦ gB_nonneg m
+  calc √3 / 2 * ∑ m ∈ Finset.range (k + 4), gB m ≤ 1.7320509 / 2 * 1.171972 := by
+        gcongr; linarith
+    _ ≤ 1.01496 := by norm_num
+
 /-- `V = Cl₂(π/3)`. -/
 lemma Vcl_eq : Vcl = V189.Cl2 (π / 3) := by
   refine tsum_congr fun k ↦ ?_

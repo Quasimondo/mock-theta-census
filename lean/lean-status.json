@@ -2493,6 +2493,24 @@
    ]
   },
   {
+   "id": "Theorem 195",
+   "v": 189,
+   "kind": "Theorem",
+   "label": "195",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V210.theorem195",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem195.lean",
+     "line": 966,
+     "scope": "**Theorem 195** of v189."
+    }
+   ]
+  },
+  {
    "id": "Lemma P190",
    "v": 190,
    "kind": "Lemma",
@@ -4194,7 +4212,7 @@
      "part": "a",
      "status": "proved",
      "file": "lean/MockTheta/Corollary73.lean",
-     "line": 179,
+     "line": 142,
      "scope": "**Corollary 73 (a)** of v210: `OE(n) = M_{J(n)}(n) + (−1)ⁿW*(n) + O(e^{0.994√n})`."
     },
     {
@@ -4202,7 +4220,7 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/Corollary73.lean",
-     "line": 203,
+     "line": 166,
      "scope": "**Corollary 73 (b)** of v210: for every `J′ ≥ 1`, `OE(n) = M_{J(n)}(n) + (−1)ⁿRe[(1 + i)(2/√3)^{1/2}Σ_{j<J′} b_jB_j(A₁, n)] + O(n^{−3/4−J′/2}e^{√(Vn)})`."
     },
     {
@@ -4210,7 +4228,7 @@
      "part": "c",
      "status": "proved",
      "file": "lean/MockTheta/Corollary73.lean",
-     "line": 221,
+     "line": 184,
      "scope": "**Corollary 73 (c)** of v210: `OE(n) = M_{J(n)}(n) + (−1)ⁿ(V/(6π²))^{1/4}n^{−3/4}e^{√(Vn)}[cos(√(Vn) + 3π/8) + O(n^{−1/2})]`."
     }
    ]

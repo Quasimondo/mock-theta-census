@@ -111,6 +111,7 @@ public import MockTheta.Clausen
 public import MockTheta.LemmaP187
 public import MockTheta.LemmaP189bd
 public import MockTheta.LemmaP189a
+public import MockTheta.OddEven
 public import MockTheta.LemmaP188
 public import MockTheta.LemmaP189c
 public import MockTheta.LemmaP190
@@ -119,4 +120,5 @@ public import MockTheta.LemmaP192b
 public import MockTheta.LemmaP242
 public import MockTheta.LemmaP243
 public import MockTheta.Theorem221
+public import MockTheta.Theorem195
 public import MockTheta.Corollary73
