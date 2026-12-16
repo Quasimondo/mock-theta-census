@@ -105,3 +105,4 @@ public import MockTheta.LemmaP241
 public import MockTheta.LemmaP184
 public import MockTheta.Dilog
 public import MockTheta.LemmaP187c
+public import MockTheta.LemmaP185
