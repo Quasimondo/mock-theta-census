@@ -2282,6 +2282,81 @@
    ]
   },
   {
+   "id": "Lemma P185",
+   "v": 189,
+   "kind": "Lemma",
+   "label": "P185",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V189.lemmaP185_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP185.lean",
+     "line": 627,
+     "scope": "**Lemma P185 (a)** of v189."
+    },
+    {
+     "name": "MockTheta.V189.lemmaP185_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP185.lean",
+     "line": 660,
+     "scope": "**Lemma P185 (b)** of v189."
+    },
+    {
+     "name": "MockTheta.V189.lemmaP185",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP185.lean",
+     "line": 680,
+     "scope": "**Lemma P185** of v189, whole."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P187",
+   "v": 189,
+   "kind": "Lemma",
+   "label": "P187",
+   "status": "partial",
+   "parts": {
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V189.lemmaP187_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP187c.lean",
+     "line": 468,
+     "scope": "**Lemma P187 (c)** of v189."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P188",
+   "v": 189,
+   "kind": "Lemma",
+   "label": "P188",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V189.lemmaP188",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP188.lean",
+     "line": 500,
+     "scope": "**Lemma P188** of v189 (Laplace's method with a complex parameter)."
+    }
+   ]
+  },
+  {
    "id": "Corollary 56",
    "v": 195,
    "kind": "Corollary",
