@@ -110,6 +110,7 @@ public import MockTheta.LemmaP186
 public import MockTheta.Clausen
 public import MockTheta.LemmaP187
 public import MockTheta.LemmaP189bd
+public import MockTheta.LemmaP189a
 public import MockTheta.LemmaP188
 public import MockTheta.LemmaP189c
 public import MockTheta.LemmaP190
