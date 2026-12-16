@@ -4183,6 +4183,35 @@
      "scope": "**Lemma P242 (a)** of v210, from the hypothesis `Hyp240`."
     }
    ]
+  },
+  {
+   "id": "Lemma P243",
+   "v": 210,
+   "kind": "Lemma",
+   "label": "P243",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V210.lemmaP243_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP243.lean",
+     "line": 901,
+     "scope": "**Lemma P243 (a)** of v210, from the hypotheses `Hyp240`, `Hyp241b`."
+    },
+    {
+     "name": "MockTheta.V210.lemmaP243_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP243.lean",
+     "line": 1259,
+     "scope": "**Lemma P243 (b)** of v210, from the hypotheses `Hyp240`, `Hyp241b`."
+    }
+   ]
   }
  ]
 }
