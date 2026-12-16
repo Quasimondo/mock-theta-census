@@ -4154,6 +4154,35 @@
      "scope": "**Lemma P241 (a)**: for every real `σ`, with `τ = t(1 + iσ)`, `t > 0`: `t·Re(Φ(u)/τ) = (Re Φ + σ·Im Φ)/(1 + σ²) ≤ H(u)`."
     }
    ]
+  },
+  {
+   "id": "Lemma P242",
+   "v": 210,
+   "kind": "Lemma",
+   "label": "P242",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V210.lemmaP242_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP242.lean",
+     "line": 1237,
+     "scope": "**Lemma P242 (b)** of v210, from the hypotheses `Hyp240`, `Hyp241b`."
+    },
+    {
+     "name": "MockTheta.V210.lemmaP242_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP242.lean",
+     "line": 1692,
+     "scope": "**Lemma P242 (a)** of v210, from the hypothesis `Hyp240`."
+    }
+   ]
   }
  ]
 }
