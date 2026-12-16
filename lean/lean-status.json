@@ -2623,6 +2623,24 @@
    ]
   },
   {
+   "id": "Theorem 197",
+   "v": 190,
+   "kind": "Theorem",
+   "label": "197",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V210.theorem197",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem197.lean",
+     "line": 262,
+     "scope": "**Theorem 197** of v190."
+    }
+   ]
+  },
+  {
    "id": "Theorem 198",
    "v": 190,
    "kind": "Theorem",
