@@ -1,6 +1,7 @@
 module
 
 public import MockTheta.Theorem221
+public import MockTheta.Clausen
 import Mathlib.Tactic
 
 /-!
@@ -14,7 +15,7 @@ With `J(n) = ⌊ρ/t_n⌋` and `V = Cl₂(π/3)`:
 Theorems 195 (v189) and 197 (v190) are taken as hypotheses (`Hyp195`, `Hyp197`), with `OE` the
 coefficients of `𝒪` and `W*(n)` the arc integral at `q = −1`, both defined here. Theorem 221
 replaces `M*(n)` by `M_{J(n)}(n)` with an error `O(n^{3/2}e^{c₁√n})`; `c₁ < 0.994` and `c₁ < √V`
-come from `1 ≤ V ≤ 1.025`, proved from the Clausen series in blocks of six terms.
+come from `1 ≤ V ≤ 1.025` (`MockTheta/Clausen.lean`).
 -/
 
 @[expose] public section
@@ -25,139 +26,6 @@ open scoped Interval
 noncomputable section
 
 namespace MockTheta.V210
-
-/-! ### `V = Cl₂(π/3)` and the bounds `1 ≤ V ≤ 1.05` -/
-
-/-- The terms `sin(kπ/3)/k²`, `k ≥ 1`. -/
-def clT (k : ℕ) : ℝ := Real.sin (((k : ℝ) + 1) * π / 3) / ((k : ℝ) + 1) ^ 2
-
-/-- `V = Cl₂(π/3) = Σ_{k≥1} sin(kπ/3)/k²`. -/
-def Vcl : ℝ := ∑' k : ℕ, clT k
-
-lemma summable_clT : Summable clT := by
-  refine Summable.of_norm_bounded (g := fun k : ℕ ↦ 1 / ((k : ℝ) + 1) ^ 2) ?_ fun k ↦ ?_
-  · exact_mod_cast (summable_nat_add_iff 1).2 (Real.summable_one_div_nat_pow.2 one_lt_two)
-  · rw [clT, Real.norm_eq_abs, abs_div, abs_of_pos (by positivity : (0 : ℝ) < ((k : ℝ) + 1) ^ 2)]
-    exact div_le_div_of_nonneg_right (Real.abs_sin_le_one _) (by positivity)
-
-/-- `g(m) = 1/(6m+1)² + 1/(6m+2)² − 1/(6m+4)² − 1/(6m+5)²`. -/
-def gB (m : ℕ) : ℝ := 1 / (6 * (m : ℝ) + 1) ^ 2 + 1 / (6 * (m : ℝ) + 2) ^ 2 -
-  1 / (6 * (m : ℝ) + 4) ^ 2 - 1 / (6 * (m : ℝ) + 5) ^ 2
-
-lemma clT_block (m : ℕ) : ∑ r ∈ Finset.range 6, clT (6 * m + r) = √3 / 2 * gB m := by
-  have hs : ∀ r : ℕ, Real.sin ((((6 * m + r : ℕ) : ℝ) + 1) * π / 3) =
-      Real.sin (((r : ℝ) + 1) * π / 3) := fun r ↦ by
-    rw [show (((6 * m + r : ℕ) : ℝ) + 1) * π / 3 = ((r : ℝ) + 1) * π / 3 + m * (2 * π) by
-      push_cast; ring, Real.sin_add_nat_mul_two_pi]
-  simp only [clT, hs, Finset.sum_range_succ, Finset.sum_range_zero, zero_add]
-  have h1 : Real.sin (((0 : ℕ) + 1 : ℝ) * π / 3) = √3 / 2 := by
-    rw [show (((0 : ℕ) : ℝ) + 1) * π / 3 = π / 3 by push_cast; ring, Real.sin_pi_div_three]
-  have h2 : Real.sin ((((1 : ℕ) : ℝ) + 1) * π / 3) = √3 / 2 := by
-    rw [show (((1 : ℕ) : ℝ) + 1) * π / 3 = π - π / 3 by push_cast; ring, Real.sin_pi_sub,
-      Real.sin_pi_div_three]
-  have h3 : Real.sin ((((2 : ℕ) : ℝ) + 1) * π / 3) = 0 := by
-    rw [show (((2 : ℕ) : ℝ) + 1) * π / 3 = π by push_cast; ring, Real.sin_pi]
-  have h4 : Real.sin ((((3 : ℕ) : ℝ) + 1) * π / 3) = -(√3 / 2) := by
-    rw [show (((3 : ℕ) : ℝ) + 1) * π / 3 = π / 3 + π by push_cast; ring, Real.sin_add_pi,
-      Real.sin_pi_div_three]
-  have h5 : Real.sin ((((4 : ℕ) : ℝ) + 1) * π / 3) = -(√3 / 2) := by
-    rw [show (((4 : ℕ) : ℝ) + 1) * π / 3 = 2 * π - π / 3 by push_cast; ring, Real.sin_two_pi_sub,
-      Real.sin_pi_div_three]
-  have h6 : Real.sin ((((5 : ℕ) : ℝ) + 1) * π / 3) = 0 := by
-    rw [show (((5 : ℕ) : ℝ) + 1) * π / 3 = 2 * π by push_cast; ring, Real.sin_two_pi]
-  rw [h1, h2, h3, h4, h5, h6, gB]
-  push_cast
-  ring
-
-lemma gB_nonneg (m : ℕ) : 0 ≤ gB m := by
-  have hm : (0 : ℝ) ≤ m := Nat.cast_nonneg m
-  have a : 1 / (6 * (m : ℝ) + 4) ^ 2 ≤ 1 / (6 * (m : ℝ) + 1) ^ 2 :=
-    one_div_le_one_div_of_le (by positivity) (by nlinarith)
-  have b : 1 / (6 * (m : ℝ) + 5) ^ 2 ≤ 1 / (6 * (m : ℝ) + 2) ^ 2 :=
-    one_div_le_one_div_of_le (by positivity) (by nlinarith)
-  rw [gB]; linarith
-
-lemma diff_sq_le {x a : ℝ} (hx : 0 < x) (ha : 0 ≤ a) (k : ℝ) (hk : 0 ≤ k) :
-    1 / (x + a) ^ 2 - 1 / (x + a + k) ^ 2 ≤ k * (2 * (x + a) + k) / x ^ 4 := by
-  have h1 : 1 / (x + a) ^ 2 - 1 / (x + a + k) ^ 2 =
-      k * (2 * (x + a) + k) / ((x + a) ^ 2 * (x + a + k) ^ 2) := by
-    field_simp; ring
-  rw [h1]
-  refine div_le_div_of_nonneg_left (by positivity) (by positivity) ?_
-  have h2 : x ^ 2 ≤ (x + a) ^ 2 := pow_le_pow_left₀ hx.le (by linarith) 2
-  have h3 : x ^ 2 ≤ (x + a + k) ^ 2 := pow_le_pow_left₀ hx.le (by linarith) 2
-  calc x ^ 4 = x ^ 2 * x ^ 2 := by ring
-    _ ≤ (x + a) ^ 2 * (x + a + k) ^ 2 := mul_le_mul h2 h3 (by positivity) (by positivity)
-
-lemma gB_le {m : ℕ} (hm : 1 ≤ m) : gB m ≤ 1 / (12 * (m : ℝ) ^ 3) := by
-  have hm1 : (1 : ℝ) ≤ m := by exact_mod_cast hm
-  set x := 6 * (m : ℝ)
-  have hx : 0 < x := by positivity
-  have e1 := diff_sq_le hx (a := 1) (by norm_num) 3 (by norm_num)
-  have e2 := diff_sq_le hx (a := 2) (by norm_num) 3 (by norm_num)
-  have hg : gB m = (1 / (x + 1) ^ 2 - 1 / (x + 1 + 3) ^ 2) + (1 / (x + 2) ^ 2 -
-      1 / (x + 2 + 3) ^ 2) := by
-    rw [gB]; simp only [x]; ring_nf
-  rw [hg]
-  have hsum : 3 * (2 * (x + 1) + 3) / x ^ 4 + 3 * (2 * (x + 2) + 3) / x ^ 4 ≤
-      1 / (12 * (m : ℝ) ^ 3) := by
-    rw [← add_div, div_le_div_iff₀ (by positivity) (by positivity)]
-    simp only [x]
-    nlinarith [pow_pos (show (0 : ℝ) < m by linarith) 3, pow_pos (show (0 : ℝ) < m by linarith) 4]
-  linarith
-
-lemma Vcl_tendsto : Tendsto (fun M : ℕ ↦ ∑ m ∈ Finset.range M, √3 / 2 * gB m) atTop (𝓝 Vcl) := by
-  have h := summable_clT.hasSum.tendsto_sum_nat
-  have h6 : Tendsto (fun M : ℕ ↦ 6 * M) atTop atTop :=
-    tendsto_atTop_atTop.2 fun b ↦ ⟨b, fun a ha ↦ by omega⟩
-  refine (h.comp h6).congr fun M ↦ ?_
-  simp only [Function.comp_apply]
-  induction M with
-  | zero => simp
-  | succ M ih =>
-    rw [show 6 * (M + 1) = 6 * M + 6 by ring, Finset.sum_range_add, ih, Finset.sum_range_succ _ M,
-      clT_block]
-
-lemma Vcl_ge : 1 ≤ Vcl := by
-  refine ge_of_tendsto Vcl_tendsto (eventually_atTop.2 ⟨2, fun M hM ↦ ?_⟩)
-  have h2 : ∑ m ∈ Finset.range 2, √3 / 2 * gB m ≤ ∑ m ∈ Finset.range M, √3 / 2 * gB m :=
-    Finset.sum_le_sum_of_subset_of_nonneg (Finset.range_subset_range.2 hM) fun m _ _ ↦
-      mul_nonneg (by positivity) (gB_nonneg m)
-  refine le_trans ?_ h2
-  have hs3 : (1.732 : ℝ) ≤ √3 := Real.le_sqrt_of_sq_le (by norm_num)
-  simp only [Finset.sum_range_succ, Finset.sum_range_zero, gB]
-  norm_num
-  nlinarith
-
-lemma Vcl_le : Vcl ≤ 1.025 := by
-  have hq : ∀ k : ℕ, ∑ m ∈ Finset.range (k + 3), gB m ≤
-      gB 0 + gB 1 + gB 2 + 1 / 72 - 1 / (36 * ((k : ℝ) + 2)) := by
-    intro k
-    induction k with
-    | zero => simp [Finset.sum_range_succ]; norm_num
-    | succ k ih =>
-      rw [show k + 1 + 3 = (k + 3) + 1 by ring, Finset.sum_range_succ]
-      have hg := gB_le (m := k + 3) (by omega)
-      have hk : (0 : ℝ) ≤ k := Nat.cast_nonneg k
-      have ht : 1 / (12 * (((k + 3 : ℕ) : ℝ)) ^ 3) ≤
-          1 / (36 * ((k : ℝ) + 2)) - 1 / (36 * (((k + 1 : ℕ) : ℝ) + 2)) := by
-        push_cast
-        rw [div_sub_div _ _ (by positivity) (by positivity), div_le_div_iff₀ (by positivity)
-          (by positivity)]
-        nlinarith [pow_pos (show (0 : ℝ) < k + 3 by linarith) 2]
-      linarith
-  refine le_of_tendsto Vcl_tendsto (eventually_atTop.2 ⟨3, fun M hM ↦ ?_⟩)
-  obtain ⟨k, rfl⟩ : ∃ k, M = k + 3 := ⟨M - 3, by omega⟩
-  rw [← Finset.mul_sum]
-  have h := hq k
-  have hk : 0 ≤ 1 / (36 * ((k : ℝ) + 2)) := by positivity
-  have hs3 : √3 ≤ 1.73206 := Real.sqrt_le_iff.2 ⟨by norm_num, by norm_num⟩
-  have hval : gB 0 + gB 1 + gB 2 + 1 / 72 ≤ 1.18282 := by simp only [gB]; norm_num
-  have hsum0 : 0 ≤ ∑ m ∈ Finset.range (k + 3), gB m :=
-    Finset.sum_nonneg fun m _ ↦ gB_nonneg m
-  calc √3 / 2 * ∑ m ∈ Finset.range (k + 3), gB m ≤ 1.73206 / 2 * 1.18282 := by
-        gcongr; linarith
-    _ ≤ 1.025 := by norm_num
 
 /-! ### The constants -/
 
