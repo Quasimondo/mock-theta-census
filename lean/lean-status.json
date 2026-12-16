@@ -2357,6 +2357,26 @@
    ]
   },
   {
+   "id": "Lemma P189",
+   "v": 189,
+   "kind": "Lemma",
+   "label": "P189",
+   "status": "partial",
+   "parts": {
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V189.lemmaP189_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP189c.lean",
+     "line": 533,
+     "scope": "**Lemma P189 (c)** of v189."
+    }
+   ]
+  },
+  {
    "id": "Corollary 56",
    "v": 195,
    "kind": "Corollary",
