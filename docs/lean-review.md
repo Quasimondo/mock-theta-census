@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results).
+Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded.
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,8 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-None at the moment.
+9. **A stale sentence in a docstring (16 Dec 2026).** The scope line of `MockTheta.V209.lemmaP237_d` (`MockTheta/Theorem219Analytic.lean`) ends "`Φ̂ = Φ` (part (e)) is not formalised". Part (e) is now `lemmaP237_e_full` (`MockTheta/LemmaP237e.lean`). Please replace the sentence by a pointer to it, as in the scope lines of `lemmaP237_a` and `lemmaP237_b`. Open.
+10. **Whole tags for two complete lemmas (16 Dec 2026).** Lemma P215 of v200 is (a) and (b), and both are formalised (`lemmaP215_aG`, `lemmaP215_b`); Lemma P217 of v201 is (a) and (b), and both are formalised (`lemmaP217_a`, `lemmaP217_b`). Under convention 1 each could get a combining theorem with the whole tag, so that the status becomes "proved". Open.
 
 **Search requests.** Requests for Semantic Scholar searches (for the local instance that runs `tools/literature_search.py`) are in `docs/search-requests.md`: S1 to S5 are done (9 and 14 Dec 2026; lists in `psi_star/literature/candidates-2026-12-*-S*.md`), none open.
 
@@ -610,4 +611,396 @@ None at the moment.
 - **Lean:** `MockTheta.V152.lemmaP118` (whole, `lean/MockTheta/Corollary23.lean`), with `MockTheta.Paths.lemmaP118_X` (the identity for X_L, any field), `frakN_top` (the row k + 1), `frakN_k` (the row k); status proved. (Reviewed 9 Dec 2026, commits `d5d7f9f`, `013b071`.)
 - **Statement:** for 1 ≤ s ≤ k and L ≥ 1, X_L(k + 1, s) = −Q^{s−k−1}(1 − Q^L)·X_{L−1}(1, k + 1 − s), and X̃_κ(k + 1, ρ)/(Q)_κ = Q^{k+1−ρ−κ}·X̃_{κ−1}(1, k + 1 − ρ)/(Q)_{κ−1}; for 1 ≤ ρ ≤ k, 𝔑_{k+1,ρ} = Q^{(k+1)/2}·𝔐³_ρ and 𝔑_{k,ρ} = Q^{k/2}·𝔐³_ρ[1]; for k = 1, X^{(1)}_L(1, 1) = δ_{L,0}, 𝔑_{1,1} = u₀, 𝔑_{2,1} = Q^{−1/2}u₋₁. As printed.
 - **Scope:** K((s)), Q = s², 2 ≠ 0 (convergence of the row sums); every k; no parity condition on L (the text: L ≡ k + 1 − s mod 2; for the other parity both sides are 0). The closing remark of the lemma (M30 (a) at k = 1) is Theorem 146 at k = 1 and is not restated.
+- **Verdict:** matches.
+
+## v96 Theorem 103
+
+- **Lean:** `MockTheta.ZS.theorem103_v96`, `MockTheta.ZS.theorem103`, `lean/MockTheta/LemmaP80.lean`, `lean/MockTheta/Theorem103.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** P₁ = −½(Q)∞·Σ_{a,b≥1} Q^{ab}/(Q)_{a+b−1} and P₃ = −Q⁻¹Ĝ(−1/Q) with P₁ = 𝒩⁻_{(3,1)}, P₃ = 𝒩⁻_{(1,1)} the cone sums of (5, 3) (`Nminus`, weight ½ on the edge as in the text); in `theorem103` the second as 2P₃ = −A′₋₁, in `theorem103_v96` in v96's own form with the double sums of Theorem 94 (b) of v92 (`G0`, `G1`, `G2`), joined by `lemmaP80`.
+- **Scope:** K[[s]], Q = s², 2 ≠ 0, both identities times 2. The proof formalised is v201's (Theorem 213), not v96's analytic one; the statement is the same.
+- **Verdict:** matches.
+
+## v102 Lemma P80
+
+- **Lean:** `MockTheta.ZS.lemmaP80` (part "k = 0, −1"), `lean/MockTheta/LemmaP80.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** u_k = ½Q^{−k}(Q)∞·[Σ_{a,B≥1} − Σ_{a,B≤0}] Q^{aB}/(Q)_{a+B−k−1} at k = 0 and k = −1 only, with u_k the double sums of Theorem 94 (b) of v92, times 2.
+- **Scope:** K[[s]], any field. That these double sums are Ĝ(−Q^k) defined through the rule of v85 is Theorem 94 (b) of v92 (analytic) and is not formalised; the lemma as printed is stated for the double sums, so nothing is assumed.
+- **Verdict:** matches in part, as recorded (k = 0, −1; the other k are not stated).
+
+## v195 Corollary 56
+
+- **Lean:** `MockTheta.ZS.corollary56`, `lean/MockTheta/Corollary64.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** H·A′₀ + G·A′₋₁ = 2𝔇 + 2𝔭 − 1 with G = Gm 0, H = Gm 1, 𝔭 = Σ_κ Q^κp_κ (`frakp`, `pS`).
+- **Scope:** K[[s]], any field. The second sentence of the corollary (given Theorem 103: H·P₁ + G·P₃ = ½ − 𝔇 − 𝔭) is Corollary 64 of v201 (`corollary64`, reviewed below), one line away with `theorem103`; it is not under this tag.
+- **Verdict:** matches.
+
+## v195 Lemma P207
+
+- **Lean:** `MockTheta.ZS.lemmaP207_iii` (part "iii"), `MockTheta.ZS.lemmaP207_ii` (part "ii, j ≤ −1"), `lean/MockTheta/LemmaP207iii.lean`, `lean/MockTheta/Theorem213.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (ii) A′_{−κ−2} = A′_{−κ−1} + Q^κA′_{−κ} − 2 for κ ≥ 0, which is A′_{j+1} = Q^{j+1}(A′_{j−1} − A′_j + 2) for j ≤ −1 multiplied by Q^{−j−1}; (iii) A′_{−κ} = −2κ + 1 + 2𝔇 + O(Q^{κ−1}), the error an explicit multiple.
+- **Scope:** K[[s]], any field. Not formalised: (ii) for j ≥ 0, and the first statement Ĝ(−Q^k) = ½Q^{−k}A′_k except k = 0, −1 (Lemma P80 above).
+- **Verdict:** matches in part, as recorded.
+
+## v196 Corollary 57
+
+- **Lean:** `MockTheta.ZS.corollary57_a` (part "a"), `lean/MockTheta/Corollary57.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (a): 𝒜₀ = −σ*(Q²), 𝒜₋₁ = −σ(−Q), and the closed forms of 𝒜_{−2κ}, 𝒜_{−2κ−1} for κ ≥ 1 with the sums over i shifted to start at 0 (checked: Π_κ/Π_i = (−Q^{2i}; Q²)_{κ−i}, resp. (−Q^{2i+1}; Q²)_{κ−i}, as in the proof).
+- **Scope:** K[[s]], Q = s², any field; σ*, σ as their q-series (`sigmaStar`, `sigmaQ`). (b), (c) not formalised.
+- **Verdict:** matches in part, as recorded.
+
+## v196 Lemma P208
+
+- **Lean:** `MockTheta.ZS.lemmaP208_i` (part "i"), `MockTheta.ZS.lemmaP208_ii2` (part "ii"), `lean/MockTheta/Corollary57.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (i) Σ_{N>k} Q^{(k+1)N}(Q^{N+1})∞ = Q^{k(k+1)}Σ_{n≥k} Q^{n+1}(Q)_n[n; k]; (ii) the exchanged double sum in base p = Q² for any sequence d_k = c_{k+1}p^{k(k+1)} of power series.
+- **Scope:** K[[s]], any field; both sides as one `HasSum` value. (ii) is stated for the d_k that are power series, which covers the uses in v196 (Theorem 206 (a), (c)) but not a c_m with c_m·p^{mN} a Laurent series for small N.
+- **Verdict:** matches in part, as recorded.
+
+## v196 Lemma P209
+
+- **Lean:** `MockTheta.ZS.lemmaP209_i` (part "i, j ≤ −2"), `MockTheta.ZS.lemmaP209_iii` (part "iii"), `lean/MockTheta/LatticeA.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (i) for j ≤ −2: 𝒜_{−κ−2} = (1 + Q^κ)𝒜_{−κ} − 2; (iii) −𝒜_{−κ} = κ − 2𝔇(Q²) + O(Q^{κ−1}) for every κ ≥ 1, which at κ = 2κ′ + 1 is the text's 𝒜_{−2κ′−1} = −2κ′ − 1 + 2𝔇(Q²) + O(Q^{2κ′}).
+- **Scope:** K[[s]], any field; the even κ in (iii) are an extension. (i) for j ≥ −1 (negative powers of Q) and (ii) not stated.
+- **Verdict:** matches in part, as recorded.
+
+## v196 Observation M78
+
+- **Lean:** `MockTheta.V152.corollary63` (part "k ≥ 2"), `MockTheta.V152.corollary63_one` (part "k = 1"), `MockTheta.V152.corollary63_whole`, `lean/MockTheta/Corollary63.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** rule(F₂(k, ℓ)) = −½𝒩⁻_{(2k,β)} and rule(F₄(k, ℓ)) = 𝒩⁻_{(0,β)} for every k ≥ 1 (the observation is for k ≤ 4); k = 1 as V₀ and −2Q⁻¹V₋₁ (no tuples).
+- **Scope:** K((s)), 2 ≠ 0. The rules are the tuple sums of `Rule.lean` (reviewed under Theorem 141) with the lattice values V_j = ½Q^{−j}𝒜_j; the identification of rule(F₂), rule(F₄) with these tuple sums is the one of v196 §4, as for v105.
+- **Verdict:** matches (for every k, so broader than the observation).
+
+## v196 Theorem 206
+
+- **Lean:** `MockTheta.ZS.theorem206_a` (part "a, x = 1"), `MockTheta.ZS.Acal_neg_one` (part "c, second form"), `lean/MockTheta/Corollary57.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (a) at x = 1 in the variable p = Q²: Σ_N (p^{N+1}; p)∞Σ_{m=1}^{N} p^{m(2N+1−m)/2} = Σ_n p^{n+1}(p²; p²)_n; (c) second form: 𝒜₋₁ = −σ(−Q).
+- **Scope:** K[[s]], any field. Not formalised: (a) for general x, (b), the first form of (c).
+- **Verdict:** matches in part, as recorded.
+
+## v198 Lemma P211
+
+- **Lean:** `MockTheta.ZS.lemmaP211_P3` (part "P = 3"), `MockTheta.RS.lemmaP211`, `lean/MockTheta/LemmaP211.lean`, `lean/MockTheta/LemmaP211g.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** Q^{j/2}𝒩⁻_{(α,β)} = Σ_{a,b≥0} Q^{ab+b(b+1)/2+n/2}(b_β(n + j) − b_β(n − j − 2)), n = a + b + 1, α = P − 1 − 2j, for P = 2k + 1 ≥ 3, 0 ≤ j ≤ k, 1 ≤ ℓ ≤ k; the exponent ab + b(b+1)/2 + n/2 appears as s^{2ab + b(b+1) + n}, j/2 as s^j. `lemmaP211_P3` is the case P = 3 with its own cone sum `Nminus2`.
+- **Scope:** K[[s]], any field (no point on the edge of the cone, so the weight ½ is never used). `NminusS`, `bβ` as reviewed under v151.
+- **Verdict:** matches.
+
+## v198 Theorem 208
+
+- **Lean:** `MockTheta.V152.corollary63_whole`, `MockTheta.RS.theorem208_rows` (part "the row sums"), `lean/MockTheta/Corollary63.lean`, `lean/MockTheta/Theorem208.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** Σ_ρ C_{ℓ,ρ}𝔑_{r,ρ}[V] = −½Q^{(r−1)/2}𝒩⁻_{(2k+2−2r,β)} for 1 ≤ r ≤ k + 1 (`theorem208_rows`), and with `corollary63_whole` the rules of F₂, F₄ (r = 1, r = k + 1).
+- **Scope:** K((s)), 2 ≠ 0. The hypothesis of the theorem in v198 (Observation M79) is Theorem 211 of v200, proved, so the Lean statement has none: broader than the text.
+- **Verdict:** matches.
+
+## v199 Lemma P212
+
+- **Lean:** `MockTheta.ZS.lemmaP212`, `lean/MockTheta/Theorem209.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** x̃_{m+2} = Q^{m+2}x̃_m − Q·x̃_{m+1} + 2Q^{m+2}(Q)_mφ_m(1) for every m ≥ 0, x̃_m = s^m·CT[Θ·H_m·L̃(sz)].
+- **Scope:** K[[s]], any field.
+- **Verdict:** matches.
+
+## v199 Lemma P213
+
+- **Lean:** `MockTheta.ZS.lemmaP213`, `lean/MockTheta/Theorem209.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** G̃_{i+2} + (Q + Q^{i+2})G̃_{i+1} − Q^{i+2}G̃_i = 2Q^{i+2}(Q)_i, G̃_i = Σ_l x̃_{i+l}/(Q)_l.
+- **Scope:** K[[s]], any field.
+- **Verdict:** matches.
+
+## v199 Theorem 209
+
+- **Lean:** `MockTheta.ZS.theorem209`, `lean/MockTheta/Theorem209.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** ỹ_{κ+2} = (Q² + Q^{κ+2})ỹ_κ + 2Q^{κ+2}, ỹ_κ = s^κ·CT[Θ·E·H_κ·L̃(sz)].
+- **Scope:** K[[s]], any field; constant terms in K[z, z⁻¹][[s]].
+- **Verdict:** matches.
+
+## v200 Corollary 62
+
+- **Lean:** `MockTheta.ZS.corollary62`, `lean/MockTheta/Corollary57.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** 𝒩⁻_{(2,1)} = σ*(Q²) and 𝒩⁻_{(0,1)} = σ(−Q) for (p, P) = (4, 3).
+- **Scope:** K[[s]], 2 ≠ 0; σ*, σ their q-series. The explicit cone sums of the text are the definition of `Nminus2` (reviewed under Lemma P211).
+- **Verdict:** matches.
+
+## v200 Corollary 63
+
+- **Lean:** `MockTheta.V152.corollary63` (part "k ≥ 2"), `MockTheta.V152.corollary63_one` (part "k = 1"), `MockTheta.V152.corollary63_whole`, `MockTheta.RS.theorem208_rows` (part "the row sums"), `lean/MockTheta/Corollary63.lean`, `lean/MockTheta/Theorem208.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** for every k ≥ 1, 1 ≤ ℓ ≤ k: rule(F₂) = −½𝒩⁻_{(2k,β)}, rule(F₄) = 𝒩⁻_{(0,β)}, and the row sums of Theorem 208.
+- **Scope:** K((s)), 2 ≠ 0; the rules as for Observation M78 above.
+- **Verdict:** matches.
+
+## v200 Lemma P214
+
+- **Lean:** `MockTheta.ZS.lemmaP214_ii_iii` (part "ii, iii"), `MockTheta.ZS.lemmaP214_iv` (part "iv"), `MockTheta.ZS.lemmaP214`, `MockTheta.ZS.lemmaP214_i` (part "i"), `lean/MockTheta/LemmaP214.lean`, `lean/MockTheta/LemmaP215a.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (i) E_i = E_{−i} = s^{|i|}S(|i|)/(Q)∞²; (ii) φ(N) = N + R + O(Q^N), N ≥ 1; (iii) ψ(N) = R + O(Q^{N+2}), N ≥ 0; (iv) R = 𝔇(Q) − 𝔇(Q²) = Σ Qⁿ/(1 − Q^{2n}).
+- **Scope:** K[z, z⁻¹][[s]], any field; errors as explicit multiples, R as a double sum (`Rv`).
+- **Verdict:** matches.
+
+## v200 Lemma P215
+
+- **Lean:** `MockTheta.ZS.lemmaP215_b` (part "b"), `MockTheta.ZS.lemmaP215_a` (part "a, with L"), `MockTheta.ZS.lemmaP215_aG` (part "a"), `lean/MockTheta/EulerDeriv.lean`, `lean/MockTheta/LemmaP215a.lean`, `lean/MockTheta/Theorem210.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (a) for κ ≥ 1, (Q)∞²η_κ = Σ_j (−1)ʲQ^{j(j+1)/2}e_{κ,j}(φ(κ + 2j) + ψ(κ + 2j)), for any coefficient sequence in place of γ̃ (`lemmaP215_aG`), and the variant with L (`lemmaP215_a`); (b) the two sums with Euler's product and its derivative at x = 1.
+- **Scope:** K[[s]], any field; (a) divided by (Q)∞² and multiplied by Q^κ.
+- **Verdict:** matches in part, as recorded (the status file lists (a) and (b) as proved and keeps the result partial; (a) and (b) are the whole printed lemma, so a whole tag could be added (request 10 above).
+
+## v200 Theorem 210
+
+- **Lean:** `MockTheta.ZS.theorem210`, `lean/MockTheta/Theorem210.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** η_κ = Q^{−κ}ỹ_κ = κ − 2𝔇(Q²) + O(Q^κ) for κ ≥ 1, multiplied by Q^κ, the error an explicit multiple.
+- **Scope:** K[[s]], any field.
+- **Verdict:** matches.
+
+## v200 Theorem 211
+
+- **Lean:** `MockTheta.ZS.theorem211`, `lean/MockTheta/LatticeA.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** ỹ_κ = −Q^κ𝒜_{−κ} = −2V_{−κ} for every κ ≥ 0.
+- **Scope:** K[[s]], 2 ≠ 0 (the factor 1 + Q⁰ at κ = 0).
+- **Verdict:** matches.
+
+## v201 Corollary 64
+
+- **Lean:** `MockTheta.ZS.corollary64`, `lean/MockTheta/Corollary64.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** H·P₁ + G·P₃ = ½ − 𝔇 − 𝔭, times 2, with P₁, P₃ the cone sums.
+- **Scope:** K[[s]], 2 ≠ 0.
+- **Verdict:** matches.
+
+## v201 Lemma P216
+
+- **Lean:** `MockTheta.ZS.lemmaP216`, `lean/MockTheta/Kronecker.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** Θ(z)E(z)² = (z⁻¹ − z)(L(sz) − L(s/z))/(s(Q)∞), multiplied by s(Q)∞.
+- **Scope:** K[z, z⁻¹][[s]], 2 ≠ 0; formal proof (my check of 15 Dec read the same argument, note 5 of v201).
+- **Verdict:** matches.
+
+## v201 Lemma P217
+
+- **Lean:** `MockTheta.ZS.lemmaP217_a` (part "a"), `MockTheta.ZS.lemmaP217_b` (part "b"), `lean/MockTheta/Kronecker.lean`, `lean/MockTheta/LemmaP217.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (a) Σ_κ y_κ/(Q)_κ = 0; (b) Σ_κ Q^κA′_{−κ}/(Q)_κ = 0.
+- **Scope:** K[[s]]; (a) with 2 ≠ 0, (b) any field.
+- **Verdict:** matches in part, as recorded (the status file lists (a) and (b), which is the whole printed lemma, so a whole tag could be added (request 10 above).
+
+## v201 Lemma P218
+
+- **Lean:** `MockTheta.ZS.lemmaP218`, `lean/MockTheta/LemmaP215a.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** φ_L(N) = 2N − 1 + 𝔇 + O(Q^{N−1}) for N ≥ 1, ψ_L(N) = 𝔇 + O(Q^{N+2}) for N ≥ 0.
+- **Scope:** K[[s]], any field; errors as explicit multiples.
+- **Verdict:** matches.
+
+## v201 Theorem 212
+
+- **Lean:** `MockTheta.ZS.theorem212`, `lean/MockTheta/LemmaP215a.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** Q^{−κ}y_κ = 2κ − 1 − 2𝔇 + O(Q^{κ−1}) for κ ≥ 1, multiplied by Q^κ.
+- **Scope:** K[[s]], any field.
+- **Verdict:** matches.
+
+## v201 Theorem 213
+
+- **Lean:** `MockTheta.ZS.theorem213`, `lean/MockTheta/Kronecker.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** y_κ = −Q^κA′_{−κ} for every κ ≥ 0, y_κ = Q^{κ/2}CT[Θ·E·H_κ·L(sz)].
+- **Scope:** K[[s]], 2 ≠ 0.
+- **Verdict:** matches.
+
+## v202 Lemma P220
+
+- **Lean:** `MockTheta.V152.lemmaP220`, `lean/MockTheta/LemmaP221.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** Λ_v[m·𝐙F] = Λ_v[(𝒵̃m)·F] − s·m(1)·F(Q) for every solution v of (R₂) and Laurent polynomials m, F.
+- **Scope:** any field with s a unit.
+- **Verdict:** matches.
+
+## v202 Lemma P221
+
+- **Lean:** `MockTheta.V152.lemmaP221`, `lean/MockTheta/LemmaP221.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (i) ψ̃_r has only the powers x^{−i}, 0 ≤ i ≤ r − 1, i ≡ r − 1 (2); (ii) ψ̃_r(1) = γ̃_r.
+- **Scope:** any field with s a unit; coefficients in R (the text: ℤ[Q, Q⁻¹]).
+- **Verdict:** matches.
+
+## v202 Lemma P222
+
+- **Lean:** `MockTheta.V152.lemmaP222`, `lean/MockTheta/LemmaP221.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** Λ_v[ψ̃_r·τf] = M_v[𝒰_r·f] + (τ(P̃_r·f))(x = Q) for every solution v of (R₂), r ≥ 0, f ∈ Sym.
+- **Scope:** any field with s a unit; Sym in the basis H_κ as in `LemmaP139.lean` (reviewed under v152).
+- **Verdict:** matches.
+
+## v202 Theorem 214
+
+- **Lean:** `MockTheta.V152.theorem214` (part "k ≥ 2"), `MockTheta.V152.theorem214_one` (part "k = 1"), `MockTheta.V152.theorem214_whole`, `lean/MockTheta/Theorem214.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** rule(B²_r(k, ℓ)) = −½𝒩⁻_{(2k+2−2r,β)} + γ̃_{r−ℓ} for k ≥ 1, 1 ≤ ℓ ≤ k, 1 ≤ r ≤ k + 1.
+- **Scope:** K((s)), 2 ≠ 0. rule(B²_r) is the tuple sum with the weight ψ̃_r and the lattice values V_j extended to j > 0 by (R₂); that this is the rule of the series B²_r is the identification of v202 §0, not derived from the series (as the docstring says).
+- **Verdict:** matches.
+
+## v203 Corollary 65
+
+- **Lean:** `MockTheta.V152.corollary65`, `lean/MockTheta/LemmaP224.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** 𝒯ψ_r = D_r = x^{1−r}Σ_{t<r}(qx²)ᵗ for every r.
+- **Scope:** a field with q ≠ 0 and 1 + q^{n+1} ≠ 0; ψ_r by the recurrence of v203 in y = 1/x.
+- **Verdict:** matches.
+
+## v203 Corollary 66
+
+- **Lean:** `MockTheta.V152.corollary66`, `lean/MockTheta/LemmaP221.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** Σ_t (−1)ᵗQ^{t²}(−Q; Q)_{r−1−2t}[r − 1 − t; t]_{Q²} = γ̃_r = Σ_{b<r} Q^{b(2r−1−b)/2}.
+- **Scope:** any field, Q = s² for any s.
+- **Verdict:** matches.
+
+## v203 Lemma P223
+
+- **Lean:** `MockTheta.V152.lemmaP223`, `lean/MockTheta/LemmaP221.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** the closed form of ψ̃_r satisfies ψ̃₀ = 0, ψ̃₁ = 1 and the recurrence of v202.
+- **Scope:** any field with s a unit, in R[x, x⁻¹].
+- **Verdict:** matches.
+
+## v203 Lemma P224
+
+- **Lean:** `MockTheta.V152.lemmaP224`, `lean/MockTheta/LemmaP224.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (i) 𝒯W_{j,j′} = I_{j,j′} for all j, j′, and every linear map with this property is 𝒯; (ii) 𝒯(𝒵_qψ) = (1/x + qx)·𝒯ψ.
+- **Scope:** a field with q ≠ 0 and 1 + q^{n+1} ≠ 0 (so that c_J is defined); Laurent polynomials in 1/x as polynomials in y = 1/x. (i) is the text's "exactly one linear map".
+- **Verdict:** matches.
+
+## v203 Observation M81
+
+- **Lean:** `MockTheta.ZS.observationM81`, `lean/MockTheta/Theorem215.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** h_{κ+2} = (Q² + Q^{κ+2})h_κ.
+- **Scope:** as Theorem 215 of v205.
+- **Verdict:** matches.
+
+## v205 Corollary 68
+
+- **Lean:** `MockTheta.RS.corollary68` (part "first form"), `MockTheta.RS.corollary68_ii` (part "second form"), `MockTheta.RS.corollary68_whole`, `lean/MockTheta/Corollary68.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** Σ_ρ C_{ℓ,ρ}𝔑_{r,ρ}[h] = Σ_n Q^{n²/2}(b_β(n + r − 1) − b_β(n − r − 1)) = Σ_t Σ_{ε=±1} ε(−1)ᵗQ^{((Pt+εℓ)²−ℓ²)/(2P)+(ℓ−1)/2}(Q^{(Pt+εℓ−r)²/2} − Q^{(Pt+εℓ+r)²/2}) for k ≥ 1, 1 ≤ ℓ ≤ k, every integer r. 𝔑_{r,ρ}[h] (`frakNh`) has the terms s^{(κ²−2κ−(ρ−r)²)/2}X̃_κ(r, ρ)h_κ/(Q)_κ, the v144 form of Q^{−κ/2}Y_κh_κ/(Q)_κ. In the second form I checked the sign: for ε = −1, ⌊(Pt − ℓ − 1)/P⌋ = t − 1, so (−1)^{⌊m/P⌋} = ε(−1)ᵗ; and the exponent of s, ((Pt+εℓ)² − ℓ²)/P + ℓ − 1, is a nonnegative integer (|2ℓ| < P), so the truncation `toNat` does nothing.
+- **Scope:** K((s)), Q = s², 2 ≠ 0.
+- **Verdict:** matches.
+
+## v205 Lemma P226
+
+- **Lean:** `MockTheta.ZS.lemmaP226` (part "β = −Q^j, t = s"), `lean/MockTheta/Theorem215.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** at t = s and β = −Q^j (j ≥ 0): (−Q^jsz)∞(−Q^js/z)∞E(z) = Σ_κ c_{j,κ}s^κH_κ/(Q)_κ with c_{j,κ} = Σ_k Q^{jk+k(k−1)/2+k}(−Q^j)_{κ+k}/(Q)_k; this is the lemma's c_κ(β) at these values ((−β)ᵏ = Q^{jk}, t^{2k} = Qᵏ).
+- **Scope:** K[z, z⁻¹][[s]], any field. Formal β and t (the lemma as printed, in ℚ[[Q]][z, z⁻¹, β][[t]]) are not formalised; the case used by Theorem 215 is j = 0.
+- **Verdict:** matches in part, as recorded.
+
+## v205 Theorem 215
+
+- **Lean:** `MockTheta.ZS.theorem215` (part "closed form"), `MockTheta.ZS.theorem215_special` (part "special forms"), `MockTheta.ZS.theorem215_whole`, `lean/MockTheta/Theorem215.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** h_κ = 2(Q²; Q²)∞Q^κ(−1; Q)_κ(−Q^{κ+1}; Q²)∞ for κ ≥ 0, with h_κ = s^κCT[Θ·E·H_κ·ϑ] (`hh`); the recurrence and the special forms h₀ = 2(−Q; −Q)∞, h_{2m} = 4Q^{2m}(−Q²; Q²)_{m−1}(−Q; −Q)∞ (m ≥ 1), h_{2m+1} = 4Q^{2m+1}(−Q; Q²)_m(Q⁴; Q⁴)∞.
+- **Scope:** K[[s]], Q = s², any field (no 2 ≠ 0, unlike Lemma P135 (ii)).
+- **Verdict:** matches.
+
+## v206 Corollary 69
+
+- **Lean:** `MockTheta.V206.corollary69`, `lean/MockTheta/Theorem216.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** A₀ = −2W₂(Q), B₀ = 2L(Q), B₁ = −2W₂ − 2L, A₁ = Q(2 + 2W₂ + 4L), with A_j = Σ_N w_NΩ(N + j), B_j = Σ_N τ_NΩ(N + j) as in the notation of v206.
+- **Scope:** K[[Q]], any field; W₂ and L as their q-series (`W2`, `Lq`, as in the notation). The reading rule(W₁) = ½A₀ = −W₂, rule(LL) = −½B₀ = −L is the definition of the rule (v206 §3) applied to these values; S_N is defined by S₀ = 0, S_{N+1} = Q^{N+1}(S_N + 1) (Lemma P202 of v195) in place of the closed form, and Ω(M) for M < 0 by the orientation Ω(M + 1) = Q^{M+1}(Ω(M) + 2) (I checked Ω(−1) = −2, Ω(−2) = −2 − 2Q against the recursion of `Ωneg`).
+- **Verdict:** matches.
+
+## v206 Lemma P227
+
+- **Lean:** `MockTheta.V206.lemmaP227`, `lean/MockTheta/Theorem216.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (1 + Q^l)T_l = T_{l−1} − Q^l(Q)_{l−1} for l ≥ 1, and T₀ = −σ*(Q)/2 (as σ* = −2T₀).
+- **Scope:** K[[Q]], any field.
+- **Verdict:** matches.
+
+## v206 Lemma P228
+
+- **Lean:** `MockTheta.V206.lemmaP228`, `lean/MockTheta/Theorem216.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (1 − a)R(a) = R(aQ²) − aQ/(1 − aQ) for every a in K[[Q]].
+- **Scope:** K[[Q]], any field; a formal a is not formalised (the text states the lemma without saying which; the proof of Theorem 216 uses it coefficientwise in a, which `theorem216` replaces by a uniqueness argument).
+- **Verdict:** matches.
+
+## v206 Lemma P229
+
+- **Lean:** `MockTheta.V206.lemmaP229`, `lean/MockTheta/Theorem216.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** W₂(Q) = −2R(−1).
+- **Scope:** K[[Q]], any field.
+- **Verdict:** matches.
+
+## v206 Lemma P230
+
+- **Lean:** `MockTheta.V206.lemmaP230`, `lean/MockTheta/Theorem216.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** for every integer j: (I) B_j + B_{j+1} = A_j; (II) A_{j+1} = Q^{j+1}(2 + B_j − B_{j+1}), multiplied by Q^{max(0,−j−1)}.
+- **Scope:** K[[Q]], any field; Ω oriented for M < 0 as above.
+- **Verdict:** matches.
+
+## v206 Theorem 216
+
+- **Lean:** `MockTheta.V206.theorem216` (part "Φ(a) = R(a), for every a"), `MockTheta.V206.theorem216_tails` (part "sum of tails"), `MockTheta.V206.theorem216_two_tails` (part "the two sums of tails"), `lean/MockTheta/Theorem216.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** Φ(a) = R(a) and R(a) = Σ_l Φ_la^l for every a in K[[Q]]; the sum-of-tails form for every a with 1 − a a unit; the two sums of tails of §0 item 5.
+- **Scope:** K[[Q]]; the second sum of tails needs 2 ≠ 0. Not formalised: the identity as power series in a formal a over K[[Q]].
+- **Verdict:** matches in part, as recorded.
+
+## v207 Corollary 70
+
+- **Lean:** `MockTheta.V207.corollary70_plus` (part "M₃ = ½𝒩⁺, given (2.16)"), `MockTheta.V207.corollary70_term` (part "M₃ at q = 1/Q, term by term"), `MockTheta.V207.corollary70`, `lean/MockTheta/Theorem217.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** given Lovejoy's (2.16) as a hypothesis (`h216`, the sum over 1 ≤ n, −n < j ≤ n): Σ_{ℤ²} 2w(n, j)(−1)^{n+j+1}q^{3n²−j²} = 4M₃ with 2w = 2, 1, 0 for |j| < |n|, |j| = |n| ≠ 0, otherwise; and the summand of M₃ at q = 1/Q is the summand of −N₃(Q), in any field with qQ = 1, with Theorem 217 for −N₃ = −½𝒩⁻.
+- **Scope:** K[[q]], any field; (2.16) is literature in the addendum too ("proved, given …"). The second statement is the termwise reading, which is all the corollary claims.
+- **Verdict:** matches.
+
+## v207 Lemma P231
+
+- **Lean:** `MockTheta.V207.lemmaP231_A` (part "A"), `MockTheta.V207.lemmaP231_B` (part "B"), `MockTheta.V207.lemmaP231_C` (part "C"), `MockTheta.V207.lemmaP231_D` (part "D"), `MockTheta.V207.lemmaP231`, `lean/MockTheta/Theorem217.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (A)–(D) for U_n, W_n of the notation (U with the summation index shifted by one, which I checked against the definition); in (D) the negative exponents absorbed: U_{2n} = −2Σ_{j<n} x^{3n²−2n−j²−j}, U_{2n+1} = x^{3n²+n} + 2Σ_{j<n} x^{3n²+n−(j+1)²}.
+- **Scope:** any commutative ring. I also checked (D) in this indexing against the definition of U for n ≤ 5 (`psi_star/v208/check_lean_reindex.py`, sympy, exact).
+- **Verdict:** matches.
+
+## v207 Lemma P232
+
+- **Lean:** `MockTheta.V207.lemmaP232`, `lean/MockTheta/Theorem217.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** β_n = (x)_n/(x)_{2n}, α₀ = 1, α_n = 2(−1)ⁿx^{n(n+1)/2} − (1 − xⁿ)x^{2n−2}U_{n−1} is a Bailey pair relative to 1.
+- **Scope:** any commutative ring with every (x; x)_k a unit; the inversion of Bailey pairs is proved.
+- **Verdict:** matches.
+
+## v207 Lemma P233
+
+- **Lean:** `MockTheta.V207.lemmaP233_i` (part "i"), `MockTheta.V207.lemmaP233_ii` (part "ii"), `MockTheta.V207.lemmaP233_iii` (part "iii"), `MockTheta.V207.lemmaP233`, `lean/MockTheta/Theorem217.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (i) Σ_{n≥1}(Q; p)_nQⁿ/((p; p)_n(1 − pⁿ)) = Λ; (ii) Λ + 2Σ(−1)ⁿQ^{n²+2n}/(1 − Q^{2n}) = Σ(−1)^{m+1}Q^{m²}; (iii) the Bailey sum for any pair relative to 1 in base Q² with α₀ = 1. Λ is written as Σ_i [Q^{2i+1}/(1 − Q^{2i+1}) − Q^{2i+2}/(1 − Q^{2i+2})], the notation's Σ(−1)^{m+1}Q^m/(1 − Q^m) grouped in pairs.
+- **Scope:** K[[Q]], any field; (iii) without the hypothesis ord α_n → ∞ (not needed), so broader.
+- **Verdict:** matches.
+
+## v207 Theorem 217
+
+- **Lean:** `MockTheta.V207.theorem217_first` (part "first form"), `MockTheta.V207.theorem217_second` (part "second form"), `MockTheta.V207.theorem217`, `lean/MockTheta/Theorem217.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** first form as θ = N₃ + Σ_{(a,b)} E_{a,b} with θ = Σ(−1)^{m+1}Q^{m²} and E_{a,b} = (−1)^aQ^{(3a²−b²)/2} on |b| ≤ a − 2, b ≡ a (2); second form Σ_{ℤ²} 2w(n, j)(−1)^{n+j+1}Q^{j²−3n²} = 4N₃ with 2w = 2, 1, 0 for |j| > 3|n|, |j| = 3|n| ≠ 0, otherwise.
+- **Scope:** K[[Q]], any field (integer weights, so no 2 ≠ 0).
+- **Verdict:** matches.
+
+## v208 Corollary 71
+
+- **Lean:** `MockTheta.V208.corollary71_G0` (part "G₀ over the domain of P236 (i)"), `MockTheta.V208.corollary71_G2` (part "G₂ over the domain of P236 (ii)"), `MockTheta.V208.corollary71_G1` (part "G₁ over the domain of P236 (ii)"), `lean/MockTheta/Theorem218.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** −G₀ = Σ x^{−N(γ)} over the domain of Lemma P236 (i); G₂ = Σ x^{(N(γ)−1)/5} and −G₁ = Σ x^{(N(γ)+1)/5} over the domain of Lemma P236 (ii) with N(γ) ≡ 1, resp. 4 (5); γ = m + aφ as (m, a), N = m² + ma − a².
+- **Scope:** K[[X]], any field. Not formalised: the passage to ideals (O_K principal, units ±εᵏ), the forms with r(m), the Lambert series and the 5-dissection.
+- **Verdict:** matches in part, as recorded.
+
+## v208 Lemma P234
+
+- **Lean:** `MockTheta.V208.lemmaP234_i` (part "i"), `MockTheta.V208.lemmaP234_ii` (part "ii"), `MockTheta.V208.lemmaP234`, `lean/MockTheta/Theorem218.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (i) α₀ = 0, α_n = (1 − x^{2n})U_n, β₀ = 0, β_n = (x)_{n−1}/(x)_{2n−1}, relative to 1; (ii) α_n = (U_{n+1} − x^{2n}U_n)/(1 − x), β_n = (x)_n/(x)_{2n+1}, relative to x.
+- **Scope:** any commutative ring with every (x; x)_k a unit; the inversion for general a is proved.
+- **Verdict:** matches.
+
+## v208 Lemma P235
+
+- **Lean:** `MockTheta.V208.lemmaP235_i` (part "i"), `MockTheta.V208.lemmaP235_ii` (part "ii"), `MockTheta.V208.lemmaP235`, `lean/MockTheta/Theorem218.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (i) Σ(−1)ⁿx^{n(n+1)/2}(x)_nβ_n = (1 − x)Σ(−1)ⁿx^{n(n+1)/2}α_n for a pair relative to x; (ii) Σ_{n≥1}(−1)ⁿx^{n(n+1)/2}(x)_{n−1}β_n = −α₀𝔇 + Σ_{n≥1}(−1)ⁿx^{n(n+1)/2}α_n/(1 − xⁿ) for a pair relative to 1.
+- **Scope:** K[[X]], any field, every Bailey pair of power series (the convergence condition of the text holds X-adically).
+- **Verdict:** matches.
+
+## v208 Lemma P236
+
+- **Lean:** `MockTheta.V208.lemmaP236_i` (part "i"), `MockTheta.V208.lemmaP236_ii` (part "ii"), `MockTheta.V208.lemmaP236`, `lean/MockTheta/Theorem218.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** every γ = m + aφ with N(γ) ≠ 0 has exactly one associate ±εʲγ in the domain (i) N < 0, a ≥ 1, −a ≤ b < a (b = 2m + a), and exactly one in the domain (ii) N > 0, c ≥ 1, −c/5 ≤ b < c/5 (c = 2m + a, b = a).
+- **Scope:** elements of ℤ[φ] in coordinates; the statement about ideals needs O_K principal with units ±εᵏ (classical, as the addendum says: "proved, from these facts"), not formalised. The whole tag has the hypothesis γ ≠ 0, the parts N(γ) ≠ 0; the same, the norm form being anisotropic.
+- **Verdict:** matches.
+
+## v208 Theorem 218
+
+- **Lean:** `MockTheta.V208.theorem218_G2` (part "G₂ with U_n"), `MockTheta.V208.theorem218_G1` (part "G₁ with U_n"), `MockTheta.V208.theorem218_G0` (part "G₀ with U_n"), `MockTheta.V208.theorem218_G2_double` (part "G₂ as a double sum"), `MockTheta.V208.theorem218_G1_double` (part "G₁ as a double sum"), `MockTheta.V208.theorem218_G0_double` (part "G₀ as a double sum"), `MockTheta.V208.theorem218`, `lean/MockTheta/Theorem218.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** G₂, G₁, G₀ with U_n and as double sums with 5n² − b², indexed by m = n − 1 and (n − 1, c), b = n − 1 − 2c. G₀ termwise: −x^{(m+1)²} + (−1)^mx^{C(m+2,2)+2m}U_m, the text's (−1)ⁿx^{n(n+7)/2+1}U_n with n = m (the term n = 0 is U₀ = 0).
+- **Scope:** K[[X]], any field. G₀, G₁, G₂ as in the notation of v208 (checked). The termwise forms of G₀ and G₁ in this indexing agree with the series below x⁴⁰ (`psi_star/v208/check_lean_reindex.py`, sympy, exact).
+- **Verdict:** matches.
+
+## v209 Lemma P237
+
+- **Lean:** `MockTheta.V209.lemmaP237_e_full` (part "e"), `MockTheta.V209.lemmaP237_e` (part "e, the hypotheses of the criterion"), `MockTheta.V209.lemmaP237_a` (part "a"), `MockTheta.V209.lemmaP237_b` (part "b"), `MockTheta.V209.lemmaP237_d` (part "d"), `lean/MockTheta/LemmaP237e.lean`, `lean/MockTheta/Theorem219.lean`, `lean/MockTheta/Theorem219Analytic.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (a), (b) for Φ̂ of (2.7) along any continuous symmetric path on Q(c) = −1 (`ZPath`), for every x ∈ ℝ² in (a); (d) both displays and the cosine forms, with the formula (S) proved (`ZwegersS.Phihat_S`) rather than quoted; (e) Û_a = U_a for all integers α and odd β, Û_y = U_y, V̂_y = V_y for the odd classes, along the hyperbola c(x) = (sinh x/√p, −cosh x/√p′) from c(−T) to c(T), T = arsinh √p′, with the paper's criterion proved for this path. U, V are the K₀-series of (c) (`Uk`, `Vk`); their weight ρ_A + ρ_A^⊥ is the definition quoted in v95 §1, and `wt_eq` shows it is the weight w of (c) decided by the signs of α = r₁ + r₂, β = r₂ − r₁ and γ, δ (I read the case analysis). The classes: N1 = 2p, N2 = 2p′, so `ev k α β` = (α/(2p), β/(2p′)), `od k j l` = (j/(4p), l/(4p′)), b = (1/(4p), 1/(4p′)), B = diag(2p, −2p′).
+- **Scope:** every k ≥ 1 (k = 0 allowed), τ in the upper half-plane; broader than the text in (a) and (e) (all x, all α). Not formalised: (c) as a statement about Zwegers' Φ (in Lean the K₀-series is the definition of U, V; the series is Φ by the definition quoted from the paper).
+- **Verdict:** matches in part, as recorded. One stale sentence on the Lean side: the docstring of `lemmaP237_d` (`MockTheta/Theorem219Analytic.lean`) still ends "`Φ̂ = Φ` (part (e)) is not formalised"; (e) is now `lemmaP237_e_full` in `MockTheta/LemmaP237e.lean` (request 9 above).
+
+## v209 Theorem 219
+
+- **Lean:** `MockTheta.V209.theorem219_a` (part "a"), `MockTheta.V209.theorem219_b_full` (part "b"), `MockTheta.V209.theorem219_c_full` (part "c"), `MockTheta.V209.theorem219_d` (part "d"), `MockTheta.V209.theorem219_e` (part "e"), `MockTheta.V209.theorem219`, `MockTheta.V209.theorem219_b` (part "b, the matrices"), `MockTheta.V209.theorem219_c` (part "c, the matrices"), `MockTheta.V209.theorem219_a_hat` (part "a, for Û, V̂"), `MockTheta.V209.theorem219_b_hat` (part "b, the law for Û, V̂"), `MockTheta.V209.theorem219_c_hat` (part "c, the law for Û"), `MockTheta.V209.theorem219_d_hat` (part "d, for Û, V̂"), `lean/MockTheta/LemmaP237e.lean`, `lean/MockTheta/Theorem219.lean`, `lean/MockTheta/Theorem219Analytic.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Statement:** (a)–(e) for the blocks u_{α,β} = U_a (0 ≤ α ≤ p − 1, β = 2b + 1 ≤ 2k − 1), 𝔳_{j,l} = V_{j,l} − V_{j,2p′−l}, 𝔴_{j,l} = U_{j,l} − (−1)^{(p′−l)/2}U_{j,2p′−l} (j = 2i + 1 ≤ 2p − 1, l = 2t + 1 ≤ 2k − 1; I checked 2p′ − l = 4k − 2t + 1 and (−1)^{(p′−l)/2} = (−1)^{k−t}); the matrices C, C⁻¹, K and S² = 1; the frequencies. Also the same laws for Û, V̂ along any symmetric path (`theorem219_a_hat` …).
+- **Scope:** every k, τ in the upper half-plane, with U, V the K₀-series as in Lemma P237. The addendum's "given Lemma P237" is discharged: (a), (b), (d), (e) of the lemma are proved, and (c) enters only as the definition of U, V.
 - **Verdict:** matches.
