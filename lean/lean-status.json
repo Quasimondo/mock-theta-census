@@ -2569,7 +2569,7 @@
    "v": 190,
    "kind": "Lemma",
    "label": "P192",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved"
@@ -2582,6 +2582,14 @@
      "file": "lean/MockTheta/LemmaP192a.lean",
      "line": 587,
      "scope": "**Lemma P192 (a)** of v190."
+    },
+    {
+     "name": "MockTheta.V190.lemmaP192",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP192a.lean",
+     "line": 832,
+     "scope": "**Lemma P192** of v190, whole."
     },
     {
      "name": "MockTheta.V190.lemmaP192_b",
@@ -4304,7 +4312,7 @@
      "part": "a",
      "status": "proved",
      "file": "lean/MockTheta/Corollary73.lean",
-     "line": 142,
+     "line": 143,
      "scope": "**Corollary 73 (a)** of v210: `OE(n) = M_{J(n)}(n) + (−1)ⁿW*(n) + O(e^{0.994√n})`."
     },
     {
@@ -4312,7 +4320,7 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/Corollary73.lean",
-     "line": 166,
+     "line": 167,
      "scope": "**Corollary 73 (b)** of v210: for every `J′ ≥ 1`, `OE(n) = M_{J(n)}(n) + (−1)ⁿRe[(1 + i)(2/√3)^{1/2}Σ_{j<J′} b_jB_j(A₁, n)] + O(n^{−3/4−J′/2}e^{√(Vn)})`."
     },
     {
@@ -4320,8 +4328,32 @@
      "part": "c",
      "status": "proved",
      "file": "lean/MockTheta/Corollary73.lean",
-     "line": 184,
+     "line": 185,
      "scope": "**Corollary 73 (c)** of v210: `OE(n) = M_{J(n)}(n) + (−1)ⁿ(V/(6π²))^{1/4}n^{−3/4}e^{√(Vn)}[cos(√(Vn) + 3π/8) + O(n^{−1/2})]`."
+    },
+    {
+     "name": "MockTheta.V210.corollary73_a_OE",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary73OE.lean",
+     "line": 34,
+     "scope": "**Corollary 73 (a)** of v210 for `OE(n)`: `OE(n) = M_{J(n)}(n) + (−1)ⁿW*(n) + O(e^{0.994√n})`."
+    },
+    {
+     "name": "MockTheta.V210.corollary73_b_OE",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary73OE.lean",
+     "line": 50,
+     "scope": "**Corollary 73 (b)** of v210 for `OE(n)`: for every `J′ ≥ 1`, `OE(n) = M_{J(n)}(n) + (−1)ⁿRe[(1 + i)(2/√3)^{1/2}Σ_{j<J′} b_jB_j(A₁, n)] + O(n^{−3/4−J′/2}e^{√(Vn)})`."
+    },
+    {
+     "name": "MockTheta.V210.corollary73_c_OE",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary73OE.lean",
+     "line": 64,
+     "scope": "**Corollary 73 (c)** of v210 for `OE(n)`: `OE(n) = M_{J(n)}(n) + (−1)ⁿ(V/(6π²))^{1/4}n^{−3/4}e^{√(Vn)}[cos(√(Vn) + 3π/8) + O(n^{−1/2})]`."
     }
    ]
   },

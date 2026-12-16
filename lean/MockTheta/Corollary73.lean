@@ -15,7 +15,8 @@ With `J(n) = ⌊ρ/t_n⌋` and `V = Cl₂(π/3)`:
 Theorems 195 (v189) and 197 (v190) are taken as hypotheses (`Hyp195`, `Hyp197`), with `OE` the
 coefficients of `𝒪` and `W*(n)` the arc integral at `q = −1`, both defined here. Theorem 221
 replaces `M*(n)` by `M_{J(n)}(n)` with an error `O(n^{3/2}e^{c₁√n})`; `c₁ < 0.994` and `c₁ < √V`
-come from `1 ≤ V ≤ 1.025` (`MockTheta/Clausen.lean`).
+come from `1 ≤ V ≤ 1.025` (`MockTheta/Clausen.lean`). For the coefficients of `𝒪` (`V189.OE`)
+both hypotheses are proved (`MockTheta/Corollary73OE.lean`).
 -/
 
 @[expose] public section

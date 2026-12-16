@@ -823,4 +823,13 @@ theorem lemmaP192_a (J : ℕ) : ∃ C, ∀ t σ : ℝ, 0 < t → t ≤ 1 / 20 �
     field_simp
     linear_combination E * S * hm
 
+/-- **Lemma P192** of v190, whole.
+
+[formalises: v190 Lemma P192]
+
+Scope: the conjunction of `lemmaP192_a` (`t₀ = 1/20`, `0 ≤ σ ≤ √15`) and `lemmaP192_b`
+(`t₀ = 1/2`, `|σ| ≤ 1`), for every `J`; see their scope lines. -/
+theorem lemmaP192 : type_of% lemmaP192_a ∧ type_of% lemmaP192_b :=
+  ⟨lemmaP192_a, lemmaP192_b⟩
+
 end MockTheta.V190
