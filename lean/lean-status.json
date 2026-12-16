@@ -2264,6 +2264,24 @@
    ]
   },
   {
+   "id": "Lemma P184",
+   "v": 189,
+   "kind": "Lemma",
+   "label": "P184",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V189.lemmaP184",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP184.lean",
+     "line": 294,
+     "scope": "**Lemma P184**: for `Re τ > 0` and `|c| = 1`, `g_c(τ) = (2πτ)^{−1/2}·∫_ℝ e^{−u²/(2τ)}/(c·e^{−τ/2+iu}; Q)_∞ du`, and (the remark) with `ũ = u + iτ/2` the integrand is `e^{τ/8}·e^{iũ/2}·e^{−ũ²/(2τ)}/(c·e^{iũ}; Q)_∞`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 56",
    "v": 195,
    "kind": "Corollary",
