@@ -15,7 +15,7 @@ from formula (S), which is proved in `MockTheta.ZwegersS`; and Theorem 219 (a)�
 `u`, `𝔳`, `𝔴` built from `Û`, `V̂`, with the matrices of `MockTheta.Theorem219`.
 
 `Φ̂ = Φ` (Lemma P237 (e)) and Theorem 219 for `U`, `V` are in `MockTheta.LemmaP237e`.
-Not formalised: Lemma P237 (c).
+Lemma P237 (c), the `K₀`-series, is in `MockTheta.LemmaP237c`.
 -/
 
 @[expose] public section

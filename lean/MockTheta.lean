@@ -98,3 +98,4 @@ public import MockTheta.Theorem219
 public import MockTheta.ZwegersS
 public import MockTheta.Theorem219Analytic
 public import MockTheta.LemmaP237e
+public import MockTheta.LemmaP237c

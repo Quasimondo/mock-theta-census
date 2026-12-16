@@ -3706,15 +3706,32 @@
    "v": 209,
    "kind": "Lemma",
    "label": "P237",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
+    "c": "proved",
     "d": "proved",
     "e": "proved",
     "e, the hypotheses of the criterion": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V209.lemmaP237_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP237c.lean",
+     "line": 551,
+     "scope": "**Lemma P237 (c)**: the weights, `Q ≠ 0`, the series, the cases that do not occur, and convergence, the size of the coefficients and decay."
+    },
+    {
+     "name": "MockTheta.V209.lemmaP237",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP237c.lean",
+     "line": 592,
+     "scope": "**Lemma P237**, (a)–(e)."
+    },
     {
      "name": "MockTheta.V209.lemmaP237_e_full",
      "part": "e",
