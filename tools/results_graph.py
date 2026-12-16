@@ -401,7 +401,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      228: 'Odd-even partitions',                                   # the dual factor law at q = -1 on the leading exponential
                      229: 'Odd-even partitions',                                   # remainders with factorials for the dual factor law
                      230: 'Odd-even partitions',                                   # the conjugate saddle at q = 1
-                     231: 'The z-family, roots of unity'}                          # radial growth of F(z) at a root of any order
+                     231: 'The z-family, roots of unity',                          # radial growth of F(z) at a root of any order
+                     232: 'Odd-even partitions'}                                   # Conjecture 1 with the sharp exponent
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

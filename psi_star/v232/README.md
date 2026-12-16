@@ -10,3 +10,4 @@ Script for `docs/addendum-v232.md`: the odd-even partitions, Conjecture 1 with t
 - D: the exponents of the proof (the table of §4), and the tail of M (Corollary 97 (c)).
 
 Part C needs the constants A₀, V to 90 digits (M_J is of the size 10⁴⁹ at n = 6400, the difference tested 10¹⁴).
+- `check_v232.py` (Claude Opus, 16 Dec 2026): independent check; output in `run_log_check_v232.txt`.

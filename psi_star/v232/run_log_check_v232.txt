@@ -1,0 +1,38 @@
+A. Lemma P303
+PASS (a) Re Phi'(x + iy) + x <= 0 on 199 x times 63 y (y = 0 included): max -0.000372
+PASS (a) Im Phi(x + iy) changes sign exactly once in 0 <= y <= 4 (30 values of x)
+PASS (c) on the graph Phi is real (4.38e-33) and strictly decreasing at 299 points
+PASS (b) y(1e-8) - log phi = -1.95e-17; Phi_c(1e-8) - A0 = -9.05e-17
+PASS (c) Phi_c(pi - 1e-6) + 13 pi^2/24 = 3.18e-6
+PASS (a) y(x) <= Cl2(x)/(2x) <= (pi - x) log2/(2x) at 299 points
+PASS (e) y3 = y(2.8) = 0.040753463 < 0.0424; Cl2(2.8)/5.6 = 0.041983629
+PASS (e) on x + i y3, 2.8 <= x <= 42.7: Re Phi < 0, H <= h; max H = 0.009301, max h = h(2.8) = 0.031657 < 0.032
+PASS (e) t Re(Phi/tau) <= -x^2/(4(1 + Lambda^2)) for x >= X_Lambda = 4 Lambda + 4 = 63.867, 7 values of sigma, Lambda = sqrt 224
+PASS (d) u(s), 0 < s <= 0.73, continued from the saddle: Re u > 0 and Im u = y(Re u) to 1.51e-33
+PASS (d) u1 of v210: A0 - Phi(u1) = (0.250001 - 3.41953e-6j), Im u1 - y(Re u1) = -3.96e-6
+PASS beta_1 = (0.0 - 0.136318813559j) against -17 sqrt3 i/216 = -0.136318813559 i; alpha_1 = (-0.05590169944 + 0.0j) = -sqrt5/40
+B. Lemmas P304 (b), P305
+PASS (P305 b) |g1(tau)|/e^(A0 kappa) at t = 0.02, 0.01, sigma = 2.5, 4, 7, 10.5, 13, 14.9, -6, -14.9: from 0.9347 to 0.9702 (bound C t^(-1/2) with C = 1 holds)
+PASS (P305 a) |g1 - S_J| at |sigma| <= 3 below t^(-1/2) e^(0.032/t): t=0.01, sigma=0, J=12: 0.00216; t=0.01, sigma=1.5, J=12: 3.7e-15; t=0.01, sigma=-3, J=12: 1.11e-16; t=0.005, sigma=0, J=25: 0.000177; t=0.005, sigma=1.5, J=25: 2.55e-30; t=0.005, sigma=-3, J=25: 4.01e-33
+C. The exponents of Theorem 243
+     rest: 0.118265
+     q=1, 3<=|s|<=L: 0.112782
+     q=1, e^0.032: 0.0954339
+     q=1, J-term (max over m^2 in [1,10]): 0.0859526
+     q=1, arc r1 = sqrt10 t: 0.112782
+     q=i, upper ray: 0.0961909
+     q=i, E: 0.0721839
+PASS all these below the limit V/8 = 0.126868; the J-term maximum 0.085953 (text 0.08595, at sigma = 0)
+PASS 0.9 (1 + ln(rho1/(0.9 gamma0))) = 2.2315 >= 1; kappa_J m^2/(e rho1) <= 0.2376 < 1; J r1/(e rho1) <= 0.07513 < 1
+PASS n - J/r1 = (V/16 - kappa_J/sqrt10)/t^2 = 0.023611/t^2 > 0
+PASS q = i: Re(iV/(8 tau)) + nt <= V/(8t) - (V/(256 t))(1 - sigma)^2 on 0 <= sigma <= sqrt15: max excess 0.0
+PASS Corollary 97 (c): 2 A0 - ln(rho1/A0)/2 = 0.29991 < sqrt(V)/2 = 0.503722
+D, E. Theorem 243 and Corollary 97 at new n
+     (OE - M_J - (-1)^n W_J - F4) n^(5/4) e^(-w): 900: 3.303, 901: -0.5709, 902: -2.807, 903: 3.518, 2500: -0.3602, 2501: -2.344, 2502: 2.769, 2503: -0.4817, 4900: -0.3006, 4901: -1.719, 4902: 1.972, 4903: -0.2393, 8100: 1.213, 8101: -0.1763, 8102: -1.031, 8103: 1.239
+PASS Theorem 243: the remainder in the unit n^(-5/4) e^(w) at 16 new n stays bounded (max 3.518) and does not grow from n = 900 to 8100
+     (OE - M_J - (-1)^n W_J) n^(3/4) e^(-w): 900: -0.26923, 901: -0.26152, 902: 0.28395, 903: 0.3543, 2500: 0.23, 2501: -0.039327, 2502: -0.17863, 2503: -0.013176, 4900: -0.0011306, 4901: 0.20914, 4902: 0.022133, 4903: -0.23943, 8100: -0.22987, 8101: -0.38337, 8102: 0.23366, 8103: 0.39582
+PASS Corollary 97 (b): |that| <= 0.40042 (1 + 3 n^(-1/2)) at all 16 n (largest 0.39582)
+PASS Corollary 97 (a): (F4 - its leading form) n^(5/4) e^(-w) bounded: max 0.2119
+PASS a+^2 + a-^2 - sqrt2 = 0.0; K4 2^(1/4) = 0.40042421 = V^(1/4)/sqrt(2 pi) = 0.40042421
+PASS n = 8100, cuts J = 25, 35, 45, 50: 1.2134638, 1.2134638, 1.2134638, 1.2134638
+ALL PASSED  (129 s)

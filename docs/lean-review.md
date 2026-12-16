@@ -1082,3 +1082,10 @@ None at the moment.
 - **Statement:** (a) only: t·Re(Φ(u)/τ) = (Re Φ + σ·Im Φ)/(1 + σ²) ≤ H(u) = (|Φ| + Re Φ)/2, τ = t(1 + iσ), for every real σ and every u.
 - **Scope:** Φ(u) = −u²/2 + Li₂(e^{iu})/2 with Li₂ the series; the inequality holds for any complex value in place of Φ(u), so the convergence of the series (Im u ≥ 0) does not matter. (b), the computer-assisted part, not formalised.
 - **Verdict:** matches in part, as recorded.
+
+## v210 Lemma P242
+
+- **Lean:** `MockTheta.V210.lemmaP242_b` (part "b"), `MockTheta.V210.lemmaP242_a` (part "a"), `lean/MockTheta/LemmaP242.lean`; status partial. (Reviewed 16 Dec 2026, commit `de0a786`.)
+- **Statement:** (a) 𝔟 analytic and bounded on |σ| ≤ ρ = 0.26, 𝔟(0) = √2·φ^{1/2}(1 + φ/2)^{−1/2}, 𝔟(0)Γ(½)/(2π)^{1/2} = (2/√5)^{1/2}; (b) the Laplace form of g₁ with |ε₁| ≤ Ct·e^{−σ₁ϰ}, |ε₂| ≤ Ct^{−1/2}e^{0.2445/t}, for 0 < t ≤ 1/2 (t₀ explicit), |σ| ≤ √15.
+- **Scope:** given the hypotheses `Hyp240` and `Hyp241b`, which are the certified computations of Lemmas P240 (b), (c) and P241 (b), as the text says ("proved, given Lemmas P239, P240, P241"). I compared the hypotheses with the text: `Hyp240` is P240 (b) (u analytic on the disc |𝗌| < (2ρ_G)^{1/2} with values in G, Φ(u(𝗌)) = A₀ − 𝗌²/2, u(0) = u₀, u′(0) > 0), the symmetry only at 𝗌₁ (weaker than the text's for all 𝗌, so the Lean statement is stronger) and P240 (c); `Hyp241b` is P241 (b) word for word. Lemmas P184, P238, P239, P241 (a) are used as formalised. 𝔟 is written in the variable ϑ = y², the same function.
+- **Verdict:** matches, given the two certified lemmas (status partial for that reason).

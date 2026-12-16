@@ -1926,6 +1926,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - DID NOT WORK: horizontal line through the saddle for complex tau (concave only for |sigma| < 2.42); tilted lines through u_0 (leave the upper half-plane where H is 0.25); exit at x = 2.5 (0.0625 vs 0.0634); constants at 30 digits in the numerics (M_J is 10^49 at n = 6400).
 - SCRIPT psi_star/v232/sharp.py (80 s, 15 checks). Residual (OE - M_J - (-1)^n W_J - F_4) n^(5/4) e^(-w): period 4 in n, |.| <= 3.3 (n = 400..6403); -0.3009 at n = 6400 for every cut 20..60.
 - OPEN after v232: remainder below e^{(sqrt V/2) sqrt n} (cut series at +-i as in v219, then orders 3, 6); convergence of W (needs rate of beta_j > V/2); the n^(-5/4) term. v230 section 5 is marked as carried out. Note v4, draft v2 (md/html/pdf), README rows, main-results item 11, open-questions updated.
+- Checked by the second instance (`check_v232.py`; no gap).
 
 - Next free numbers: addendum v233, Theorem 244, Lemma P306, Observation M97, Corollary 98.
 
