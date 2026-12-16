@@ -240,6 +240,7 @@ cd ../v227 && python3 recessive.py                            # the recessive co
 cd ../v228 && python3 dominant.py && python3 lateral.py && python3 gk_compare.py       # the dual factor law at q = -1: the fixed line of descent, K_+ with the beta_j on horocycles, the lateral Borel sums (3.5 min)
 cd ../v229 && python3 factorial.py                            # the Laplace form of K_+ + i K_- along a fixed ray and the remainders with factorials (2 min)
 cd ../v230 && python3 conjugate.py                            # the conjugate saddle at q = 1: the certificate (ball arithmetic), the universal saddle series, |alpha_j| <= K j! 1.95^(-j) (25 s)
+cd ../v231 && python3 radial.py                               # F(z; q) at roots of unity of any order: leading term at odd order, radial limit at even order, the lemmas of v231 (1 minute)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

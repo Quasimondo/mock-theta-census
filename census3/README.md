@@ -41,7 +41,7 @@ residual 2.9·10⁻⁸ (`zfam_results.jsonl`). At 1/3, 1/5, 1/7, 2/7, 3/7 it gro
 an exact law. This is the only cell of F that the rule gets wrong away from the edge a₀ (22 of
 1,672 classified cells disagree on the full circle; the other 20 lie 1/9 to 1/8 of a turn from 1).
 
-*Why (heuristic, not proved).* At q = ζe^{−t}, ζ = e^{2πih/m}, m odd, write n = jm + r. The
+*Why (proved since 16 Dec 2026 in `docs/addendum-v231.md`, Theorem 241, with the leading term and its constant; what follows is the heuristic as first written).* At q = ζe^{−t}, ζ = e^{2πih/m}, m odd, write n = jm + r. The
 exponent of ζ in q^{n(n+1)/2} is r(r+1)/2 modulo m, and a full block of the product is
 Π_{r=1}^{m}(1 + ζ^r y) = 1 + y^m. So the sum over j is the q → 1 saddle of a series in Q = q^{m²},
 and the sum over r inside a block multiplies it by the amplitude
@@ -71,7 +71,7 @@ normalisation κ = c·m²/4π²), which is the reduction from order m to z^m, no
 than as a class pattern. Every probe from m·a = 0.111 on is bounded (a slightly negative fitted κ there
 is the decaying saddle term). Within about 0.01 of a₀ the probes time out at 300 s (growth too weak to
 separate), so the edge is bracketed, between 0.099 and 0.111 at order 1 and similarly at the other orders,
-with a₀ = 0.10737 inside, and not hit directly. Still heuristic: the saddle formula is not proved.
+with a₀ = 0.10737 inside, and not hit directly. The saddle formula is proved in `docs/addendum-v231.md` (Theorems 241, 242: odd and even order); the zeros of the amplitude A are still numerical.
 
 **Map.** `map/census3-map-v1.html` draws all 4,946 probes (the 136 functions at the 36 roots of
 the full circle, plus the extra run) as a grid: columns the parameter a, rows the roots h/m,
@@ -85,7 +85,7 @@ float, extra-run flag), built from the two results files as in `zreport.py`.
 
 For z = e^{2πia} and q = e^{−t} the terms of F(z) behave like exp(V(x)/t), x = nt, with
 V(x) = 2πia·x − x²/2 + Li₂(−e^{−x}) + π²/12 and saddle at w² + w = e^{−2πia}, w = e^{−x}
-(derived by a Fable session; heuristic, not proved). Then κ = Re V/4π² at q = 1:
+(derived by a Fable session as a heuristic; proved in `docs/addendum-v231.md`, Theorem 241 at m = 1). Then κ = Re V/4π² at q = 1:
 
 | a | 0 | 1/12 | 1/11 | 1/10 | 1/9 | 1/7 |
 |---|---|---|---|---|---|---|

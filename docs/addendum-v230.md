@@ -88,7 +88,7 @@ where the g_{i,k} are obtained from y\* by a procedure that does not involve D, 
 
 (d) As Lemma P242 (a) of v210: by (c), E is analytic and bounded at the arguments that occur (Lemmas P238 (b), P239 (a) of v210), a(𝗌) is analytic on |𝗌|²/2 ≤ 1.95, ã and ẽ are even in 𝗌 and so analytic in r, and ϑ^{−1/2} is integrable. Cauchy's estimate on |σ| = 1.95 gives the bound for the coefficients. ∎
 
-*Remark (why here and not at u₀).* The real saddle u₀ = i·0.4812 lies at the distance 0.48 from the branch point û = 0, and f(0) = A₀ − π²/12 = −π²/30: no region around u₀ that avoids û = 0 is mapped by f onto a disc of a radius above 0.329. The conjugate saddle lies in the middle of the strip, at the distance |π − i·log φ| = 3.18 from 0 and 2π, where |f̃| = |−A₀ + π²/2 − π²/12| = 3.62; the other critical points of Φ⁽⁻¹⁾ on the closure of 𝕊 are û = i·log φ and 2π + i·log φ (z = 1/φ), with |f̃| = 4.23.
+*Remark (why here and not at u₀).* The real saddle u₀ = i·0.4812 lies at the distance 0.48 from the branch point û = 0, and f(0) = A₀ − π²/12 = −π²/30: no region around u₀ that avoids û = 0 is mapped by f onto a disc of a radius above 0.329. The conjugate saddle lies in the middle of the strip, at the distance |π − i·log φ| = 3.18 from 0 and 2π, where |f̃| = |−A₀ + π²/2 − π²/12| = 3.62; Φ⁽⁻¹⁾ has no other critical point in 𝕊 (z² + z = 1 on the principal branch excludes z = 1/φ), and at the critical points û = i·log φ and 2π + i·log φ of Φ itself (z = 1/φ) |f̃| = 4.23.
 
 ---
 
