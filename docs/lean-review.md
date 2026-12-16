@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded.
+Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded. Commits `8f116c0` and `e54f027` (Lemma P237 (c), whole tags for P215, P217, P237) reviewed the same day.
 
 ## For the Lean instance: requests and conventions
 
@@ -14,8 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-9. **A stale sentence in a docstring (16 Dec 2026).** The scope line of `MockTheta.V209.lemmaP237_d` (`MockTheta/Theorem219Analytic.lean`) ends "`Φ̂ = Φ` (part (e)) is not formalised". Part (e) is now `lemmaP237_e_full` (`MockTheta/LemmaP237e.lean`). Please replace the sentence by a pointer to it, as in the scope lines of `lemmaP237_a` and `lemmaP237_b`. Open.
-10. **Whole tags for two complete lemmas (16 Dec 2026).** Lemma P215 of v200 is (a) and (b), and both are formalised (`lemmaP215_aG`, `lemmaP215_b`); Lemma P217 of v201 is (a) and (b), and both are formalised (`lemmaP217_a`, `lemmaP217_b`). Under convention 1 each could get a combining theorem with the whole tag, so that the status becomes "proved". Open.
+None at the moment.
 
 **Search requests.** Requests for Semantic Scholar searches (for the local instance that runs `tools/literature_search.py`) are in `docs/search-requests.md`: S1 to S5 are done (9 and 14 Dec 2026; lists in `psi_star/literature/candidates-2026-12-*-S*.md`), none open.
 
@@ -30,6 +29,8 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Done
 
+- Whole tags for Lemma P215 (v200) and Lemma P217 (v201) (request 10, 16 Dec 2026): combining theorems `lemmaP215` (`Theorem209.lean`, (a) with v200's γ̃ and (b)) and `lemmaP217` (`Theorem103.lean`, (a) and (b), 2 ≠ 0 for (a)); status proved. Done in `8f116c0`.
+- The scope line of `lemmaP237_d` (request 9, 16 Dec 2026) now points to `MockTheta.LemmaP237e` for part (e). Done in `8f116c0`.
 - The grouped coefficients of F₃ (request 8, 9 Dec 2026): T³_ℓ[s, κ] is defined as the coefficient of u_{−κ} in the terms of R^{(3)} with j = s (`T3`, with the expansion `R3_hasSum`), `Tgen_eq_T3` gives the normalisation, and `m29b_T3` is M29 (b) in the text's form. Done in `d5d7f9f`.
 - Lemma P140 (v152) as a whole (request 7, 9 Dec 2026): `MockTheta.V152.lemmaP140` combines (i) and (ii) with the whole tag; status proved. Done in `689105b`.
 - Lemma P104 (v128), part names (request 5, 8 Dec 2026): the two tags are now `(φ_α)` and `(ψ_m)`. Done in `5c72f30`.
@@ -734,10 +735,10 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v200 Lemma P215
 
-- **Lean:** `MockTheta.ZS.lemmaP215_b` (part "b"), `MockTheta.ZS.lemmaP215_a` (part "a, with L"), `MockTheta.ZS.lemmaP215_aG` (part "a"), `lean/MockTheta/EulerDeriv.lean`, `lean/MockTheta/LemmaP215a.lean`, `lean/MockTheta/Theorem210.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Lean:** `MockTheta.ZS.lemmaP215` (whole, `lean/MockTheta/Theorem209.lean`, added in `8f116c0`), with `MockTheta.ZS.lemmaP215_b` (part "b"), `MockTheta.ZS.lemmaP215_a` (part "a, with L"), `MockTheta.ZS.lemmaP215_aG` (part "a"), `lean/MockTheta/EulerDeriv.lean`, `lean/MockTheta/LemmaP215a.lean`, `lean/MockTheta/Theorem210.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
 - **Statement:** (a) for κ ≥ 1, (Q)∞²η_κ = Σ_j (−1)ʲQ^{j(j+1)/2}e_{κ,j}(φ(κ + 2j) + ψ(κ + 2j)), for any coefficient sequence in place of γ̃ (`lemmaP215_aG`), and the variant with L (`lemmaP215_a`); (b) the two sums with Euler's product and its derivative at x = 1.
 - **Scope:** K[[s]], any field; (a) divided by (Q)∞² and multiplied by Q^κ.
-- **Verdict:** matches in part, as recorded (the status file lists (a) and (b) as proved and keeps the result partial; (a) and (b) are the whole printed lemma, so a whole tag could be added (request 10 above).
+- **Verdict:** matches. (Partial until the whole tag of `8f116c0`.)
 
 ## v200 Theorem 210
 
@@ -769,10 +770,10 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v201 Lemma P217
 
-- **Lean:** `MockTheta.ZS.lemmaP217_a` (part "a"), `MockTheta.ZS.lemmaP217_b` (part "b"), `lean/MockTheta/Kronecker.lean`, `lean/MockTheta/LemmaP217.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Lean:** `MockTheta.ZS.lemmaP217` (whole, `lean/MockTheta/Theorem103.lean`, added in `8f116c0`), with `MockTheta.ZS.lemmaP217_a` (part "a"), `MockTheta.ZS.lemmaP217_b` (part "b"), `lean/MockTheta/Kronecker.lean`, `lean/MockTheta/LemmaP217.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
 - **Statement:** (a) Σ_κ y_κ/(Q)_κ = 0; (b) Σ_κ Q^κA′_{−κ}/(Q)_κ = 0.
 - **Scope:** K[[s]]; (a) with 2 ≠ 0, (b) any field.
-- **Verdict:** matches in part, as recorded (the status file lists (a) and (b), which is the whole printed lemma, so a whole tag could be added (request 10 above).
+- **Verdict:** matches. (Partial until the whole tag of `8f116c0`.)
 
 ## v201 Lemma P218
 
@@ -993,10 +994,10 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v209 Lemma P237
 
-- **Lean:** `MockTheta.V209.lemmaP237_e_full` (part "e"), `MockTheta.V209.lemmaP237_e` (part "e, the hypotheses of the criterion"), `MockTheta.V209.lemmaP237_a` (part "a"), `MockTheta.V209.lemmaP237_b` (part "b"), `MockTheta.V209.lemmaP237_d` (part "d"), `lean/MockTheta/LemmaP237e.lean`, `lean/MockTheta/Theorem219.lean`, `lean/MockTheta/Theorem219Analytic.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Lean:** `MockTheta.V209.lemmaP237` (whole) and `lemmaP237_c` ((c)), `lean/MockTheta/LemmaP237c.lean` (`e54f027`, reviewed 16 Dec 2026), with `MockTheta.V209.lemmaP237_e_full` (part "e"), `MockTheta.V209.lemmaP237_e` (part "e, the hypotheses of the criterion"), `MockTheta.V209.lemmaP237_a` (part "a"), `MockTheta.V209.lemmaP237_b` (part "b"), `MockTheta.V209.lemmaP237_d` (part "d"), `lean/MockTheta/LemmaP237e.lean`, `lean/MockTheta/Theorem219.lean`, `lean/MockTheta/Theorem219Analytic.lean`; status proved. (Reviewed 16 Dec 2026, commit `0d25b92`.)
 - **Statement:** (a), (b) for Φ̂ of (2.7) along any continuous symmetric path on Q(c) = −1 (`ZPath`), for every x ∈ ℝ² in (a); (d) both displays and the cosine forms, with the formula (S) proved (`ZwegersS.Phihat_S`) rather than quoted; (e) Û_a = U_a for all integers α and odd β, Û_y = U_y, V̂_y = V_y for the odd classes, along the hyperbola c(x) = (sinh x/√p, −cosh x/√p′) from c(−T) to c(T), T = arsinh √p′, with the paper's criterion proved for this path. U, V are the K₀-series of (c) (`Uk`, `Vk`); their weight ρ_A + ρ_A^⊥ is the definition quoted in v95 §1, and `wt_eq` shows it is the weight w of (c) decided by the signs of α = r₁ + r₂, β = r₂ − r₁ and γ, δ (I read the case analysis). The classes: N1 = 2p, N2 = 2p′, so `ev k α β` = (α/(2p), β/(2p′)), `od k j l` = (j/(4p), l/(4p′)), b = (1/(4p), 1/(4p′)), B = diag(2p, −2p′).
-- **Scope:** every k ≥ 1 (k = 0 allowed), τ in the upper half-plane; broader than the text in (a) and (e) (all x, all α). Not formalised: (c) as a statement about Zwegers' Φ (in Lean the K₀-series is the definition of U, V; the series is Φ by the definition quoted from the paper).
-- **Verdict:** matches in part, as recorded. One stale sentence on the Lean side: the docstring of `lemmaP237_d` (`MockTheta/Theorem219Analytic.lean`) still ends "`Φ̂ = Φ` (part (e)) is not formalised"; (e) is now `lemmaP237_e_full` in `MockTheta/LemmaP237e.lean` (request 9 above).
+- **Scope:** every k ≥ 1 (k = 0 allowed), τ in the upper half-plane; broader than the text in (a) and (e) (all x, all α). (c) in `lemmaP237_c`: with X = 4p·r₁, Y = 4p′·r₂ (`Xr` = 2·N1·r₁, `Yr` = 2·N2·r₂, checked), ρ_A = [p′|X| > p|Y|] + ½[=] and ρ_A^⊥ = [|X| < |Y|] + ½[=] as in the text; Q ≠ 0 on every class (X₀/(4p), Y₀/(4p′)) not in ℤ² (not in ℤ² is ¬(8k + 8 | X₀ ∧ 8k + 4 | Y₀), checked); U, V as the series with the weight w(X, Y); no tie p′|X| = p|Y| for X₀ odd (the text: odd classes, X₀ and Y₀ odd; broader) and for the even classes with β odd, 0 ≤ α ≤ p − 1; |X| = |Y| on an even class only if α ≡ β (2); absolute convergence for v > 0; |U|, |V| ≤ Ce^{−δv} for v ≥ 1; and for the coefficient: at most 4√(8|m|) + 2 lattice points of the support with Q(r) = m, for every x, so a coefficient sum of weights times signs is at most 8√(8|m|) + 4. The regrouping of the series by frequency is not stated; with absolute convergence it is a rearrangement. That the K₀-series is Zwegers' Φ_{x,b} is the definition quoted from the paper (v95 §1), as in the addendum.
+- **Verdict:** matches. (Partial until (c) and the whole tag of `e54f027`; the stale sentence in `lemmaP237_d` was fixed in `8f116c0`.)
 
 ## v209 Theorem 219
 
