@@ -3891,6 +3891,26 @@
      "scope": "**Theorem 219 (d), for `Û`, `V̂`**: `u_{α,β}(τ + 1) = e(α²/(4p) − β²/(4p′))·u_{α,β}(τ)`, `𝔳_{j,l}(τ + 1) = e(j²/(16p) − l²/(16p′))·𝔴_{j,l}(τ)` and `𝔴_{j,l}(τ + 1) = e(j²/(16p) − l²/(16p′))·𝔳_{j,l}(τ)`; so `𝔳 ± 𝔴` are multiplied by `±e(…)`."
     }
    ]
+  },
+  {
+   "id": "Lemma P238",
+   "v": 210,
+   "kind": "Lemma",
+   "label": "P238",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V210.lemmaP238_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP238.lean",
+     "line": 506,
+     "scope": "**Lemma P238 (a)**: `log 1/(z; Q)_∞ = Li₂(z)/(2τ) − ½·log(1 − z) + ∫₀^∞ e^{−s/τ}·ρ̂(z, s) ds`, and `|ρ̂(z, s)| ≤ |z|/(6(1 − |z|))` for `s ≥ 0`."
+    }
+   ]
   }
  ]
 }
