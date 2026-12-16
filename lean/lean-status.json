@@ -2319,6 +2319,52 @@
    ]
   },
   {
+   "id": "Lemma P186",
+   "v": 189,
+   "kind": "Lemma",
+   "label": "P186",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V189.lemmaP186_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP186.lean",
+     "line": 468,
+     "scope": "**Lemma P186 (a)** of v189."
+    },
+    {
+     "name": "MockTheta.V189.lemmaP186_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP186.lean",
+     "line": 542,
+     "scope": "**Lemma P186 (b)** of v189."
+    },
+    {
+     "name": "MockTheta.V189.lemmaP186_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP186.lean",
+     "line": 671,
+     "scope": "**Lemma P186 (c)** of v189."
+    },
+    {
+     "name": "MockTheta.V189.lemmaP186",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP186.lean",
+     "line": 764,
+     "scope": "**Lemma P186** of v189, whole."
+    }
+   ]
+  },
+  {
    "id": "Lemma P187",
    "v": 189,
    "kind": "Lemma",
