@@ -1089,3 +1089,10 @@ None at the moment.
 - **Statement:** (a) 𝔟 analytic and bounded on |σ| ≤ ρ = 0.26, 𝔟(0) = √2·φ^{1/2}(1 + φ/2)^{−1/2}, 𝔟(0)Γ(½)/(2π)^{1/2} = (2/√5)^{1/2}; (b) the Laplace form of g₁ with |ε₁| ≤ Ct·e^{−σ₁ϰ}, |ε₂| ≤ Ct^{−1/2}e^{0.2445/t}, for 0 < t ≤ 1/2 (t₀ explicit), |σ| ≤ √15.
 - **Scope:** given the hypotheses `Hyp240` and `Hyp241b`, which are the certified computations of Lemmas P240 (b), (c) and P241 (b), as the text says ("proved, given Lemmas P239, P240, P241"). I compared the hypotheses with the text: `Hyp240` is P240 (b) (u analytic on the disc |𝗌| < (2ρ_G)^{1/2} with values in G, Φ(u(𝗌)) = A₀ − 𝗌²/2, u(0) = u₀, u′(0) > 0), the symmetry only at 𝗌₁ (weaker than the text's for all 𝗌, so the Lean statement is stronger) and P240 (c); `Hyp241b` is P241 (b) word for word. Lemmas P184, P238, P239, P241 (a) are used as formalised. 𝔟 is written in the variable ϑ = y², the same function.
 - **Verdict:** matches, given the two certified lemmas (status partial for that reason).
+
+## v210 Lemma P243
+
+- **Lean:** `MockTheta.V210.lemmaP243_a` (part "a"), `MockTheta.V210.lemmaP243_b` (part "b"), `lean/MockTheta/LemmaP243.lean`; status partial. (Reviewed 16 Dec 2026, commit `7dfe100`.)
+- **Statement:** (a) the identity of formal series (2/√5)^{1/2}Σa_jτ^j = (2π)^{−1/2}e^{τ/8}Σ𝔟_jΓ(j + ½)τ^j, coefficientwise as (2/√5)^{1/2}a_j = Σ_{i+m=j} c_i/(8^m m!), c_i = (2π)^{−1/2}𝔟_iΓ(i + ½) (the coefficient of τ^j of the product, checked), and |a_j| ≤ K·j!·ρ^{−j}, ρ = 0.26; (b) the bound for g₁ minus the cut series with 𝔐_J as in the text, σ₁ = 1/4, for 0 < t ≤ 1/2, |σ| ≤ √15, every J ≥ 1, with one constant C for all J.
+- **Scope:** a_j are the coefficients of Lemma P192 (b) of v190 as formalised (`aP`), 𝔟_j the Taylor coefficients of 𝔟 of Lemma P242. Given the hypotheses `Hyp240`, `Hyp241b` of Lemma P242 (the certified Lemmas P240 (b), (c), P241 (b); reviewed there), as in the text ("proved, given Lemma P242").
+- **Verdict:** matches, given the two certified lemmas (status partial for that reason).
