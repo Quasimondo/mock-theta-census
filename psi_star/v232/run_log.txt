@@ -1,0 +1,44 @@
+A. The curve of steepest descent through u_0 = i log phi is the graph y(x), |x| < pi (Lemma P303)
+   [ok] A1 -arg(1 - e^(-y+ix))/2 >= 0 on a grid of 0 < x < pi, 0 <= y <= 3 (smallest 0.000745); hence dF/dy >= x > 0
+      x = 0.015708: y = 0.48116368, Phi = 0.49325705; x = 0.31416: y = 0.46299758, Phi = 0.40601151; x = 0.7854: y = 0.38912662, Phi = -0.0130904; x = 1.5708: y = 0.23680205, Phi = -1.2738958; x = 2.3562: y = 0.10283542, Phi = -3.0743921; x = 3.1259: y = 0.0017393658, Phi = -5.2961763
+   [ok] A2 at x = k pi/200, k = 1..199: one zero y(x) of Im Phi, F(0+) < 0, Phi real there (|Im Phi| <= 1.1e-25) and decreasing in x
+   [ok] A3 the ends: y(0+) = 0.4812118251 (log phi = 0.4812118251), Phi(u_0) = A_0; Phi at x -> pi: -5.3460325 (-13 pi^2/24 = -5.3460357), so A_0 - Phi -> 71 pi^2/120 = 5.8395159
+   [ok] A4 the end point u_1 of the piece of v210 lies on the curve: y(0.53996) = 0.432084, A_0 - Phi = 0.25 (1/4)
+      Phi = 0 on the curve at x = 0.77440899, y = 0.39117603 (the end of the Laplace piece, gamma_0 = A_0)
+   [ok] A5 the exit point x_3 = 2.8: y(2.8) = 0.0407535 <= Cl_2(2.8)/5.6 = 0.0419836 <= (pi - 2.8) log 2/5.6 = 0.0422811 < 0.0424; Phi there: -4.3022
+   [ok] A5' y(x) <= Cl_2(x)/(2x) at x = k pi/100 (largest difference -8.81e-6)
+   [ok] A6 the tail u = x + i y_3, x >= 2.8: largest H on 2.8 <= x <= 42.8: 0.009301; the bound h(x) of the text is above H, decreasing, h(2.8) = 0.031657 < 0.032
+B. The cut series at q = 1 (Lemma P305): |g_1(tau) - S_J(tau)| against 1, for |sigma| <= 3
+   [ok] B0 alpha_1 = -sqrt(5)/40, alpha_2 = 69/3200, beta_1 = -(17 sqrt 3/216) i
+      t = 0.02, sigma = 0, J = 6: 0.0298 (|e^(A_0/tau)| = 5.2e+10); t = 0.02, sigma = 1, J = 6: 1.05e-6 (|e^(A_0/tau)| = 2.28e+5); t = 0.02, sigma = 2, J = 6: 9.95e-9 (|e^(A_0/tau)| = 139.0); t = 0.02, sigma = 3, J = 6: 6.73e-9 (|e^(A_0/tau)| = 11.8); t = 0.01, sigma = 0, J = 12: 0.00216 (|e^(A_0/tau)| = 2.7e+21); t = 0.01, sigma = 1, J = 12: 2.66e-12 (|e^(A_0/tau)| = 5.2e+10); t = 0.01, sigma = 2, J = 12: 2.41e-16 (|e^(A_0/tau)| = 1.93e+4); t = 0.01, sigma = 3, J = 12: 1.11e-16 (|e^(A_0/tau)| = 139.0)
+   [ok] B1 the remainder after J = floor(sqrt(V)/(8t)) terms is below 5 t^(-1/2) e^(0.032/t) at these 8 points
+      |g_1(tau)| (and e^(A_0 kappa)): t = 0.01, sigma = 3: 131.43 (139.05); t = 0.01, sigma = 4: 17.227 (18.226); t = 0.01, sigma = 6: 3.587 (3.7952); t = 0.01, sigma = 8: 2.0193 (2.1366); t = 0.01, sigma = 11: 1.4161 (1.4985); t = 0.01, sigma = 14.9: 1.1777 (1.2477); t = 0.005, sigma = 3: 18279.0 (19334.0); t = 0.005, sigma = 4: 314.06 (332.17); t = 0.005, sigma = 6: 13.618 (14.403); t = 0.005, sigma = 8: 4.3159 (4.5649); t = 0.005, sigma = 11: 2.1231 (2.2456); t = 0.005, sigma = 14.9: 1.4717 (1.5567)
+   [ok] B2 Lemma P305 (b) beyond sigma = 3: |g_1(tau)| <= e^(A_0 kappa) at these 12 points, up to sigma = 14.9
+C. Theorem 243 against the exact OE(n)
+   [ok] C0 OE(0..12) = [1, 1, 0, 2, 0, 2, 1, 3, 1, 3, 3, 4, 4]; the coefficients c(0..9) of theta_4 O are 1, -1, -2, 2, -2, 4, -3, 5, -5, 3 as in v218
+      (OE - M_J - (-1)^n W_J) and F_4^OE, both divided by n^(-3/4) e^(sqrt(Vn)/2), and their difference times sqrt n:
+      n = 400 (J = 10): -0.0322001, -0.0122658, -0.399
+      n = 401 (J = 10): 0.0882645, 0.220913, -2.66
+      n = 402 (J = 10): 0.164962, 0.00240078, 3.26
+      n = 403 (J = 10): -0.241797, -0.229004, -0.257
+      n = 1600 (J = 20): -0.239128, -0.226749, -0.495
+      n = 1601 (J = 20): -0.441815, -0.373927, -2.72
+      n = 1602 (J = 20): 0.31181, 0.230828, 3.24
+      n = 1603 (J = 20): 0.363697, 0.375566, -0.475
+      n = 3600 (J = 30): 0.419059, 0.378248, 2.45
+      n = 3601 (J = 30): 0.374511, 0.379736, -0.314
+      n = 6400 (J = 40): -0.38055, -0.376789, -0.301
+      n = 6401 (J = 40): -0.24922, -0.231607, -1.41
+      n = 6402 (J = 40): 0.396513, 0.375964, 1.64
+      n = 6403 (J = 40): 0.22751, 0.229561, -0.164
+   [ok] C1 |OE(n) - M_J(n) - (-1)^n W_J(n) - F_4^OE(n)| n^(5/4) e^(-sqrt(Vn)/2) <= 4 at these 14 values of n (largest 3.26)
+   [ok] C2 F_4^OE against its leading form: difference times n^(5/4) e^(-sqrt(Vn)/2) below 1
+      n = 6400, other cuts: J = 20: -0.3009, J = 30: -0.3009, J = 40: -0.3009, J = 50: -0.3009, J = 60: -0.3009
+      n = 6400: |sum_{40 <= j < 62} of the terms of M| = 5.67e-19 (e^(0.3 sqrt n) = 2.65e+10, e^(sqrt(Vn)/2) = 3.17e+17)
+D. The exponents of the proof of Theorem 243 (units of 1/t, t = sqrt(V)/(4 sqrt n); e^(nt) = e^(V/(16t)) included; the limit is V/8)
+      q = 1: cut on |sigma| <= 3: 0.08595; gain: 0.06343; tails: 0.09543; 3 <= |sigma| <= Lambda and the arcs |tau| = sqrt(10) t: 0.11278; 0.9(1 + ln(rho/(0.9 gamma_0))) = 2.232; kappa_J sqrt(10)/(e rho) = 0.0751; kappa_J/sqrt(10) = 0.03982 < V/16 = 0.06343
+      q = -1: cut on [0.4, 8]: 0.12207; gain on [0.4, 8]: 0.12435; [0, 0.4]: 0.10308 and 0.03056; [8, Lambda]: 0.12589; sigma <= 0: 0.09843
+      rest of the circle: 0.11826; q = +-i: upper ray 0.09619, error term 0.07218
+   [ok] D1 all exponents below V/8 = 0.12687: largest 0.12589 (margin 0.00098); the auxiliary inequalities hold
+   [ok] D2 the tail of M beyond J = sqrt(n)/2: exponent 2 A_0 - (1/2) ln(rho/A_0) = 0.29991 < sqrt(V)/2 = 0.50372
+all checks passed: True   [79 s]

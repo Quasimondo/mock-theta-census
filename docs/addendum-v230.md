@@ -142,7 +142,7 @@ of the note converges absolutely, and |M(n) − M_J(n)| ≤ C·(A₀/1.95)^J·e^
 
 ## 5. The sharp exponent in Conjecture 1: what is needed (derivation)
 
-Nothing in this section is proved. It records the plan for which Theorem 240 was needed, with the numbers that were computed.
+Carried out in v232 (Theorem 243 there), with items 2 and 4 below replaced by a shorter argument: the path of steepest descent is a graph over the real axis, so no lift and no tail has to be certified, and the gain is A₀ itself. What follows is the plan as it was written on 14 Dec; nothing in this section is itself a proof.
 
 *The frame* is that of Theorem 231 of v218, with 𝒪 in the place of θ₄·𝒪: the circle of the radius t = √V/(4√n), nt = V/(16t), the limit V/8 = 0.12687 for the exponents (in units of 1/t), sectors of the width Λ at q = ±1 and λ at q = ±i, and the rest by Theorem 230 (a) of v217 (exponent V/16 + π²/180 = 0.11827). The sectors at q = −1 and at q = ±i are those of v218 without the factor θ₄ (the Bessel functions get the index of v211; the term of the fourth roots for OE(n) has the size n^{−3/4}e^{(√V/2)√n}).
 
