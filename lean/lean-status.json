@@ -3684,6 +3684,55 @@
      "scope": "**Theorem 218**: `G₂`, `G₁`, `G₀` as sums with `U_n` and as double sums with the quadratic form `5n² − b²`."
     }
    ]
+  },
+  {
+   "id": "Lemma P237",
+   "v": 209,
+   "kind": "Lemma",
+   "label": "P237",
+   "status": "partial",
+   "parts": {
+    "e, the hypotheses of the criterion": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V209.lemmaP237_e",
+     "part": "e, the hypotheses of the criterion",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem219.lean",
+     "line": 577,
+     "scope": "**Lemma P237 (e), the hypotheses of the criterion**, for the odd classes and for the even classes of block I."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 219",
+   "v": 209,
+   "kind": "Theorem",
+   "label": "219",
+   "status": "partial",
+   "parts": {
+    "b, the matrices": "proved",
+    "c, the matrices": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V209.theorem219_b",
+     "part": "b, the matrices",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem219.lean",
+     "line": 547,
+     "scope": "**Theorem 219 (b), the matrices**: `C₁C₁ᵀ = (p/2)·diag(2, 1, …, 1)`, `C₂² = (p′/4)·1`, and `C⁻¹ = (4/√(pp′))·(C₁ᵀ·diag(ε)) ⊗ C₂` is the inverse of `C = (2/√(pp′))·C₁ ⊗ C₂`."
+    },
+    {
+     "name": "MockTheta.V209.theorem219_c",
+     "part": "c, the matrices",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem219.lean",
+     "line": 563,
+     "scope": "**Theorem 219 (c), the matrices**: `K₁² = (p/2)·1`, `K₂` is symmetric, and `K² = 1` for `K = (2/√(pp′))·K₁ ⊗ K₂` (through `K₂² = (p′/2)·1`)."
+    }
+   ]
   }
  ]
 }
