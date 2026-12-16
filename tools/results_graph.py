@@ -450,7 +450,43 @@ try:
     print(nlean, 'results with a Lean formalisation (lean/lean-status.json)')
 except FileNotFoundError:
     pass
-out = dict(lean=lean_info, novelty=novelty, openq=openq, built=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), repo='https://github.com/Quasimondo/mock-theta-census',
+# Paper drafts: which results each draft states, read by hand from its section "Where the proofs are" (or "How the
+# theorems are proved"). 'stated': the draft's theorem is this result; 'used': in the dependency closure (deps only,
+# not guessed links) of a stated result. Keep in step with the drafts when they change (Claude Opus, 16 Dec 2026).
+DRAFTS = [
+    dict(key='blr', file='docs/draft-blr-negative-coefficients-v8.md', title='Negative coefficients of the BLR forms (draft v8)', stated={
+        'Theorem A': ['Theorem 113', 'Corollary 9'],
+        'Theorem B': ['Corollary 29', 'Theorem 213'],
+        'Theorem C': ['Corollary 28', 'Theorem 146', 'Theorem 147', 'Theorem 148', 'Corollary 27'],
+        'Theorem D': ['Corollary 63'],
+        'Theorem E': ['Theorem 214']}),
+    dict(key='zfamily', file='docs/draft-zfamily-v3.md', title='The z-family (draft v3)', stated={
+        'Theorem 1': ['Theorem Z (v18)'],
+        'Theorem 2': ['Theorem Y (v34)', 'Theorem Y′ (v35)'],
+        'Theorem 3': ['Theorem 13', 'Theorem 14', 'Theorem 15', 'Theorem 15′', 'Theorem 7′', 'Lemma J (v23)', 'Lemma J (v27)'],
+        'Theorem 4': ['Proposition M (v24)', 'Theorem 16', 'Theorem 17', 'Theorem 19'],
+        'Theorem 5': ['Theorem 20', 'Theorem 21', 'Theorem 22', 'Theorem 23', 'Theorem 24', 'Theorem 25', 'Theorem 30', 'Proposition T (v33)'],
+        'Theorem 6': ['Theorem 26', 'Theorem 28', 'Theorem 29'],
+        '§6': ['Proposition X (v38)', 'Theorem 33', 'Theorem 34', 'Theorem 35']}),
+    dict(key='oddeven', file='docs/draft-odd-even-partitions-v3.md', title='Odd-even partitions (draft v3)', stated={
+        'Theorem 1': ['Theorem 243', 'Corollary 97'],
+        'Theorem 2': ['Theorem 232', 'Theorem 233', 'Corollary 85', 'Theorem 234', 'Theorem 236', 'Corollary 91'],
+        'Conjecture 3 (evidence)': ['Proposition K (v48)', 'Proposition K′ (v49)']}),
+]
+for D in DRAFTS:
+    seen, stack = {}, []
+    for lab, ids in D['stated'].items():
+        for i in ids:
+            if i not in nodes: print(D['file'] + ': no result', repr(i), 'in the map'); continue
+            seen[i] = ('stated', lab); stack.append(i)
+    while stack:
+        for d in nodes[stack.pop()]['deps']:
+            if d in nodes and d not in seen: seen[d] = ('used', None); stack.append(d)
+    for i, (role, lab) in seen.items():
+        nodes[i].setdefault('drafts', []).append([D['key'], role, lab])
+    print(D['key'] + ':', sum(r == 'stated' for r, _ in seen.values()), 'stated,', sum(r == 'used' for r, _ in seen.values()), 'used')
+draft_info = [dict(key=D['key'], file=D['file'], title=D['title'], labels=list(D['stated'])) for D in DRAFTS]
+out = dict(lean=lean_info, novelty=novelty, openq=openq, drafts=draft_info, built=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), repo='https://github.com/Quasimondo/mock-theta-census',
            addenda={v: titles[v] for v in titles}, topics=[t[2] for t in TOPICS], nodes=[nodes[i] for i in order])
 for n in out['nodes']:
     n['deps'] = sorted(set(n['deps']), key=order.index); n['guess'] = sorted(set(n['guess']), key=order.index); n.pop('_from_summary', None)
