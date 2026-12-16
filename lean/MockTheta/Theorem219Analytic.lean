@@ -14,7 +14,8 @@ under `τ ↦ τ + 1` (Lemma P237 (a), (b)); the law under `τ ↦ −1/τ` in b
 from formula (S), which is proved in `MockTheta.ZwegersS`; and Theorem 219 (a)–(d) for the blocks
 `u`, `𝔳`, `𝔴` built from `Û`, `V̂`, with the matrices of `MockTheta.Theorem219`.
 
-Not formalised: `Φ̂ = Φ` (Lemma P237 (e), Zwegers' criterion), the `K₀`-series (Lemma P237 (c)).
+`Φ̂ = Φ` (Lemma P237 (e)) and Theorem 219 for `U`, `V` are in `MockTheta.LemmaP237e`.
+Not formalised: Lemma P237 (c).
 -/
 
 @[expose] public section
@@ -942,7 +943,8 @@ each coordinate of `x`; `Û_x = 0` if `x₁ ∈ ½ + ℤ` or `x₂ ∈ ½ + ℤ`
 
 Scope: for every `k` and every `x ∈ ℝ²` (not only the classes), with `Φ̂` defined by (2.7) as the
 lattice sum of the integrals along any continuous path `c` on `Q(c) = −1` with `c(−x) = c(x)*`
-(`ZPath`); evenness in `x₂` is `Û_{−x*} = Û_x`. The step `Φ̂ = Φ` (part (e)) is not formalised.
+(`ZPath`); evenness in `x₂` is `Û_{−x*} = Û_x`. The step `Φ̂ = Φ` (part (e)) is in
+`MockTheta.LemmaP237e`.
 
 [formalises: v209 Lemma P237 (a)] -/
 theorem lemmaP237_a :
@@ -960,7 +962,7 @@ theorem lemmaP237_a :
 `y = (j/(4p), l/(4p′))`.
 
 Scope: for every `k`, all integers `α, β` and all odd `j, l`, every `τ ∈ ℂ`; `Φ̂` by (2.7) along
-any continuous symmetric path as in (a). `Φ̂ = Φ` (part (e)) is not formalised.
+any continuous symmetric path as in (a). `Φ̂ = Φ` (part (e)) is in `MockTheta.LemmaP237e`.
 
 [formalises: v209 Lemma P237 (b)] -/
 theorem lemmaP237_b :
@@ -1014,7 +1016,7 @@ Scope: for every `k` and `τ` in the upper half-plane, with the blocks `u_{α,β
 (`0 ≤ α ≤ p − 1`, `β = 2b + 1 ≤ 2k − 1`) and `𝔳_{j,l} = V̂_{j,l} − V̂_{j,2p′−l}` built from `Φ̂`
 of (2.7) along any continuous symmetric path (Lemma P237 (a)); `C` is `Cmat` of
 `MockTheta/Theorem219.lean`. The addendum's blocks are built from `U`, `V`; that they agree is
-Lemma P237 (e), which is not formalised.
+Lemma P237 (e), proved in `MockTheta.LemmaP237e` for the hyperbola path (`theorem219_a`).
 
 [formalises: v209 Theorem 219 (a, for Û, V̂)] -/
 theorem theorem219_a_hat (τ : ℂ) (hτ : 0 < τ.im) (α : Fin (2 * k + 2)) (b : Fin k) :
@@ -1024,7 +1026,7 @@ theorem theorem219_a_hat (τ : ℂ) (hτ : 0 < τ.im) (α : Fin (2 * k + 2)) (b 
 /-- **Theorem 219 (b), the law for `Û`, `V̂`**: `𝔳(−1/τ) = C⁻¹·u(τ)`.
 
 Scope: as in `theorem219_a_hat`; `C⁻¹` is `Cinv`, and the proof is (a) at `−1/τ` with
-`C⁻¹·C = 1` (`Cinv_mul_Cmat`). Lemma P237 (e) is not formalised.
+`C⁻¹·C = 1` (`Cinv_mul_Cmat`). For `U`, `V`: `MockTheta.LemmaP237e`.
 
 [formalises: v209 Theorem 219 (b, the law for Û, V̂)] -/
 theorem theorem219_b_hat (τ : ℂ) (hτ : 0 < τ.im) (i : Fin (2 * k + 2)) (t : Fin k) :
@@ -1036,7 +1038,7 @@ theorem theorem219_b_hat (τ : ℂ) (hτ : 0 < τ.im) (i : Fin (2 * k + 2)) (t :
 Scope: for every `k` and `τ` in the upper half-plane, with
 `𝔴_{j,l} = Û_{j,l} − (−1)^{(p′−l)/2}·Û_{j,2p′−l}` built from `Φ̂` of (2.7) as in
 `theorem219_a_hat`; `K` is `Kmat`, and the passage from `K₁′` to `K₂` is `KcP_mul_Vm`. Lemma
-P237 (e) is not formalised.
+P237 (e) and the blocks of `U`, `V`: `MockTheta.LemmaP237e`.
 
 [formalises: v209 Theorem 219 (c, the law for Û)] -/
 theorem theorem219_c_hat (τ : ℂ) (hτ : 0 < τ.im) (i : Fin (2 * k + 2)) (t : Fin k) :
@@ -1047,8 +1049,8 @@ theorem theorem219_c_hat (τ : ℂ) (hτ : 0 < τ.im) (i : Fin (2 * k + 2)) (t :
 `𝔳_{j,l}(τ + 1) = e(j²/(16p) − l²/(16p′))·𝔴_{j,l}(τ)` and
 `𝔴_{j,l}(τ + 1) = e(j²/(16p) − l²/(16p′))·𝔳_{j,l}(τ)`; so `𝔳 ± 𝔴` are multiplied by `±e(…)`.
 
-Scope: for every `k` and every `τ ∈ ℂ`, the blocks as in `theorem219_a_hat`. Lemma P237 (e) is not
-formalised.
+Scope: for every `k` and every `τ ∈ ℂ`, the blocks as in `theorem219_a_hat`. Lemma P237 (e)
+and the blocks of `U`, `V`: `MockTheta.LemmaP237e`.
 
 [formalises: v209 Theorem 219 (d, for Û, V̂)] -/
 theorem theorem219_d_hat (τ : ℂ) :

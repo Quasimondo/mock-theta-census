@@ -541,7 +541,8 @@ theorem lemmaP237_e_even (α β : ℤ) (hα : 0 ≤ α) (hα' : α ≤ 2 * k + 1
 
 Scope: for every `k` (`p = 2k + 2`, `p′ = 2k + 1`), real matrices indexed by `Fin p`, `Fin k`
 (`j = 2i + 1`, `β = 2b + 1`, `l = 2t + 1`); the Kronecker product over `Fin p × Fin k`. The law
-`𝔳(−1/τ) = C⁻¹·u(τ)` itself (from Lemma P237 (d), Zwegers' functions) is not formalised.
+`𝔳(−1/τ) = C⁻¹·u(τ)` itself (from Lemma P237 (d), Zwegers' functions) is in
+`MockTheta.LemmaP237e`.
 
 [formalises: v209 Theorem 219 (b, the matrices)] -/
 theorem theorem219_b (k : ℕ) :
@@ -557,7 +558,7 @@ theorem theorem219_b (k : ℕ) :
 Scope: for every `k`, real matrices as in (b); `K₂² = (p′/2)·1` is proved as in the addendum, by
 the invariant span of the `e_l − s_l·e_{2p′−l}` under `K₁′ = [cos(πll′/(4p′))]`, including the
 relation `c(l, 2p′ − l′) = −s_{l′}·c(l, l′)` (`KcP_mul_Vm`). The law `𝔴(−1/τ) = K·𝔴(τ)` itself is
-not formalised.
+in `MockTheta.LemmaP237e`.
 
 [formalises: v209 Theorem 219 (c, the matrices)] -/
 theorem theorem219_c (k : ℕ) :
@@ -571,7 +572,8 @@ classes of block I.
 Scope: for every `k`, in `ℚ²`, with `γ_M`, `x*`, `B` written out (`gM`, `starQ`, `Bq`); the
 congruences modulo `ℤ²` as shifts by `ℤ(1, 1)`. The shifts `μ` of the second argument are
 `(1, 1)` and `0`, and `b` itself is the odd class `j = l = 1`. The criterion of the paper (a
-statement about Zwegers' functions), and with it the conclusion `Φ̂ = Φ`, is not formalised.
+statement about Zwegers' functions), and with it the conclusion `Φ̂ = Φ`, is
+in `MockTheta.LemmaP237e`.
 
 [formalises: v209 Lemma P237 (e, the hypotheses of the criterion)] -/
 theorem lemmaP237_e (k : ℕ) :
