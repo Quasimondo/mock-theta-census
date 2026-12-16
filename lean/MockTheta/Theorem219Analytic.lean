@@ -982,8 +982,8 @@ and `Û_y(−1/τ) = (4pp′)^{−1/2}·Σ_{y′} e(B(y, y′))·Û_{y′}(τ)` 
 Scope: for every `k`, all integers `α, β` (also `a ∈ ℤ²`, which the addendum excludes) and all odd
 `j, l`, every `τ` in the upper half-plane; `Φ̂` by (2.7) along any continuous symmetric path on
 `Q(c) = −1` as in (a). The formula (S) is not quoted but proved (`ZwegersS.Phihat_S`, by Poisson
-summation on the positive-definite majorant at each point of the path). `Φ̂ = Φ` (part (e)) is not
-formalised.
+summation on the positive-definite majorant at each point of the path). `Φ̂ = Φ` (part (e)) is in
+`MockTheta.LemmaP237e`.
 
 [formalises: v209 Lemma P237 (d)] -/
 theorem lemmaP237_d :

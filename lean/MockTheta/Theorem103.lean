@@ -71,4 +71,16 @@ theorem theorem103 (h2 : (2 : K) ≠ 0) :
     simp only [mul_one, Nat.cast_one] at h
     exact mul_left_cancel₀ (pow_ne_zero 2 X_ne_zero) (by linear_combination h)
 
+/-- **Lemma P217** of v201, (a) and (b): `Σ_κ y_κ/(Q)_κ = 0` and `Σ_κ Q^κ·A′_{−κ}/(Q)_κ = 0`.
+
+Scope: as in its parts: in `K[[s]]` (`K` a field with `2 ≠ 0`, which (a) needs), `Q = s²`,
+`y_κ = yt κ`, `A′` as `Ap`, `1/(Q)_κ` as `Pinv κ`, the sums in the coefficientwise topology
+(`lemmaP217_a`, `lemmaP217_b`).
+
+[formalises: v201 Lemma P217] -/
+theorem lemmaP217 (h2 : (2 : K) ≠ 0) :
+    HasSum (fun κ : ℕ ↦ (yt κ * Pinv κ : K⟦X⟧)) 0 ∧
+      HasSum (fun κ : ℕ ↦ (X ^ (2 * κ) * Ap (-(κ : ℤ)) * Pinv κ : K⟦X⟧)) 0 :=
+  ⟨lemmaP217_a h2, lemmaP217_b⟩
+
 end MockTheta.ZS

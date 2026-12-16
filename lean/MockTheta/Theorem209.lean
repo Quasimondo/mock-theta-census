@@ -317,4 +317,20 @@ theorem theorem209 (κ : ℕ) : (ytG γt (κ + 2) : K⟦X⟧) =
   rw [Lop2_mkP, mkP_eq_zero] at hL
   linear_combination hL κ
 
+/-- **Lemma P215** of v200, (a) and (b).
+
+Scope: as in its parts: in `K[z, z⁻¹][[s]]` and `K[[s]]` (`K` any field), `Q = s²`; (a) with v200's
+`γ̃` (`γt`), for every `κ ≥ 1`, divided by `(Q)∞²` and multiplied by `Q^κ` (`lemmaP215_aG`);
+(b) whole (`lemmaP215_b`).
+
+[formalises: v200 Lemma P215] -/
+theorem lemmaP215 :
+    (∀ κ : ℕ, 1 ≤ κ → HasSum (fun j : ℕ ↦ X ^ (2 * κ) *
+      ((-1 : K⟦X⟧) ^ j * X ^ (2 * j + 2 * j.choose 2) * eC κ j *
+        (ΦG γt (κ + 2 * j) + ΨG γt (κ + 2 * j)))) (ytG γt κ)) ∧
+    (HasSum (fun k : ℕ ↦ (-1 : K⟦X⟧) ^ k * X ^ (2 * k + 2 * k.choose 2) * Pinv k) PQ ∧
+      HasSum (fun k : ℕ ↦
+        (k : K⟦X⟧) * (-1) ^ k * X ^ (2 * k + 2 * k.choose 2) * Pinv k) (-(PQ * frakD))) :=
+  ⟨fun κ hκ ↦ lemmaP215_aG γt κ hκ, lemmaP215_b⟩
+
 end MockTheta.ZS

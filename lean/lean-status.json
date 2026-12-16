@@ -2679,7 +2679,7 @@
    "v": 200,
    "kind": "Lemma",
    "label": "P215",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "a, with L": "proved",
@@ -2701,6 +2701,14 @@
      "file": "lean/MockTheta/LemmaP215a.lean",
      "line": 187,
      "scope": "**Lemma P215 (a)** of v200, with `L` in place of `L̃` (as in the proof of Theorem 212 of v201): for `κ ≥ 1`, `Q^{−κ}y_κ = Σ_{j≥0} (−1)ʲQ^{j(j+1)/2}·e_{κ,j}·(Φ(κ + 2j) + Ψ(κ + 2j))`, where `(Q)∞²Φ(N)`, `(Q)∞²Ψ(N)` are the `φ_L(N)`, `ψ_L(N)` of Lemma P218."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP215",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem209.lean",
+     "line": 327,
+     "scope": "**Lemma P215** of v200, (a) and (b)."
     },
     {
      "name": "MockTheta.ZS.lemmaP215_aG",
@@ -2789,7 +2797,7 @@
    "v": 201,
    "kind": "Lemma",
    "label": "P217",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved"
@@ -2810,6 +2818,14 @@
      "file": "lean/MockTheta/LemmaP217.lean",
      "line": 95,
      "scope": "**Lemma P217 (b)** of v201: `Σ_{κ≥0} Q^κ·A′_{−κ}/(Q)_κ = 0`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP217",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem103.lean",
+     "line": 81,
+     "scope": "**Lemma P217** of v201, (a) and (b): `Σ_κ y_κ/(Q)_κ = 0` and `Σ_κ Q^κ·A′_{−κ}/(Q)_κ = 0`."
     }
    ]
   },
