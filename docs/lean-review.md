@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded. Commits `8f116c0` and `e54f027` (Lemma P237 (c), whole tags for P215, P217, P237) reviewed the same day.
+Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded. Commits `8f116c0` and `e54f027` (Lemma P237 (c), whole tags for P215, P217, P237) reviewed the same day, and eleven more (v189 Lemmas P184, P185, P187–P189, v190 Lemmas P190–P192, v210 Lemmas P238, P239, P241) at commit `e5a6b0b`.
 
 ## For the Lean instance: requests and conventions
 
@@ -1005,3 +1005,80 @@ None at the moment.
 - **Statement:** (a)–(e) for the blocks u_{α,β} = U_a (0 ≤ α ≤ p − 1, β = 2b + 1 ≤ 2k − 1), 𝔳_{j,l} = V_{j,l} − V_{j,2p′−l}, 𝔴_{j,l} = U_{j,l} − (−1)^{(p′−l)/2}U_{j,2p′−l} (j = 2i + 1 ≤ 2p − 1, l = 2t + 1 ≤ 2k − 1; I checked 2p′ − l = 4k − 2t + 1 and (−1)^{(p′−l)/2} = (−1)^{k−t}); the matrices C, C⁻¹, K and S² = 1; the frequencies. Also the same laws for Û, V̂ along any symmetric path (`theorem219_a_hat` …).
 - **Scope:** every k, τ in the upper half-plane, with U, V the K₀-series as in Lemma P237. The addendum's "given Lemma P237" is discharged: (a), (b), (d), (e) of the lemma are proved, and (c) enters only as the definition of U, V.
 - **Verdict:** matches.
+
+## v189 Lemma P184
+
+- **Lean:** `MockTheta.V189.lemmaP184`, `lean/MockTheta/LemmaP184.lean`; status proved. (Reviewed 16 Dec 2026, commit `e5a6b0b`.)
+- **Statement:** g_c(τ) = (2πτ)^{−1/2}·∫_ℝ e^{−u²/(2τ)}/(c·e^{−τ/2+iu}; Q)_∞ du for Re τ > 0, |c| = 1, Q = e^{−2τ}, principal root; and the remark (the integrand at ũ = u + iτ/2 is e^{τ/8}e^{iũ/2}e^{−ũ²/(2τ)}/(ce^{iũ}; Q)_∞), pointwise.
+- **Scope:** g_c the series Σ cⁿe^{−τn(n+1)/2}/(Q; Q)_n of the notation of v189; the product as a `tprod`. The remark is stated for the integrands, not as the shifted line integral; with the first statement it is a change of variable.
+- **Verdict:** matches.
+
+## v189 Lemma P185
+
+- **Lean:** `MockTheta.V189.lemmaP185_a` (part "a"), `MockTheta.V189.lemmaP185_b` (part "b"), `MockTheta.V189.lemmaP185`, `lean/MockTheta/LemmaP185.lean`; status proved. (Reviewed 16 Dec 2026, commit `e5a6b0b`.)
+- **Statement:** (a) (z; Q)_∞ = exp(−Σ_{m≥1} z^m/(m(1 − Q^m))) for |z|, |Q| < 1, and log|1/(z; Q)_∞| ≤ S(t, β) for |z| = e^{−t/2}, Q = e^{−2t+iβ}, S as in the text; (b) for τ ∈ 𝒮 = {t(1 + iσ): |σ| ≤ √15}: the formula with R(z, τ) = Σ z^m r(2mτ)/m, for |z| < 1 as a sum and for |z| ≤ 1, z ≠ 1 as the limit of the partial sums (by summation by parts), and the two bounds with the explicit constant C = 16/3.
+- **Scope:** complex z, τ; the identity on |z| = 1 as a product equal to exp(−(…)) with the principal logarithm, which is what the text's log 1/(z; Q)_∞ means there.
+- **Verdict:** matches (explicit constants; broader than the text).
+
+## v189 Lemma P187
+
+- **Lean:** `MockTheta.V189.lemmaP187_c` (part "c"), `lean/MockTheta/LemmaP187c.lean`; status partial. (Reviewed 16 Dec 2026, commit `e5a6b0b`.)
+- **Statement:** (c) only: for |s| ≤ 1 and real v the three bounds for F = Re Φ₁(v + iL) − s·Im Φ₁(v + iL), Φ₁(iL) = π²/20, Φ₁′(iL) = 0, and Φ₁″(iL) = −(1 + φ/2) as the derivative at iL of the explicit Φ₁′(u) = −u − (i/2)log(1 − e^{iu}) (I checked that this is Φ₁′, and that its derivative at iL is −1 − ½·e^{−L}/(1 − e^{−L}) = −1 − φ/2).
+- **Scope:** Φ₁(ũ) = −ũ²/2 + ½Li₂(e^{iũ}). Li₂(1/φ) = π²/10 − L² is proved (`Dilog.lean`), not quoted. (a), (b), (d) not formalised.
+- **Verdict:** matches in part, as recorded.
+
+## v189 Lemma P188
+
+- **Lean:** `MockTheta.V189.lemmaP188`, `lean/MockTheta/LemmaP188.lean`; status proved. (Reviewed 16 Dec 2026, commit `e5a6b0b`.)
+- **Statement:** Laplace's method with a complex parameter as in the text: for τ → 0 in T, ∫_{−δ}^{δ}A·e^{Ψ/τ}dv = (2πτ/β)^{1/2}(a(0) + O(|τ|)), the root with positive real part.
+- **Scope:** Ψ, a : ℂ → ℂ analytic at 0 and continuous on [−δ, δ]. The hypothesis β ≠ 0 is dropped (it follows from the others), so broader. The proof differs from the text's (pointwise comparison on the whole line), which does not change the statement.
+- **Verdict:** matches.
+
+## v189 Lemma P189
+
+- **Lean:** `MockTheta.V189.lemmaP189_c` (part "c"), `lean/MockTheta/LemmaP189c.lean`; status partial. (Reviewed 16 Dec 2026, commit `e5a6b0b`.)
+- **Statement:** (c) only: g₁(τ) = e^{π²/(20τ)}((2/√5)^{1/2} + ε), |ε| ≤ Ct, for τ = t(1 + iσ), |σ| ≤ 1, 0 < t ≤ t₀ with t₀ = 1/2 explicit.
+- **Scope:** g₁ the series of Lemma P184 at c = 1. (a), (b), (d) not formalised.
+- **Verdict:** matches in part, as recorded.
+
+## v190 Lemma P190
+
+- **Lean:** `MockTheta.V190.lemmaP190`, `lean/MockTheta/LemmaP190.lean`; status proved. (Reviewed 16 Dec 2026, commit `e5a6b0b`.)
+- **Statement:** Laplace's method to every order: ∫A·e^{Ψ/τ} = (2πτ/β)^{1/2}(Σ_{j<J} c_jτ^j + O(|τ|^J)), with c_j the text's sum over p/2 + k − l = j, written over the finite range k ≤ j, l ≤ 2j, p ≤ 6j (the text's own remark that the other terms vanish).
+- **Scope:** as Lemma P188; β ≠ 0 not assumed. The truncations of the proof differ from the text's; the statement is the same.
+- **Verdict:** matches.
+
+## v190 Lemma P191
+
+- **Lean:** `MockTheta.V190.lemmaP191`, `lean/MockTheta/LemmaP191.lean`; status proved. (Reviewed 16 Dec 2026, commit `e5a6b0b`.)
+- **Statement:** log 1/(z; Q)_∞ = Li₂(z)/(2τ) − ½log(1 − z) + Σ_{k=1}^{K−1} B_{2k}(2τ)^{2k−1}Li_{2−2k}(z)/(2k)! + R_K, for |z| < 1 as an identity of `logPoch` and for |z| ≤ 1, z ≠ 1 as a product; |R_K| ≤ C|τ|^{2K−1}/|1 − z|^{2K−1}, hence ≤ C|τ|^{2K−1}/δ₀^{2K−1} when |1 − z| ≥ δ₀. The index j = k − 1 (`bc (j + 1)`, `Lneg (2j)` = Li_{−2j}), checked against the text's k.
+- **Scope:** τ ∈ 𝒮 (|σ| ≤ √15), with C depending on K only. Broader than the text: the restriction |τ| ≤ 1/(4K) and δ₀ ≤ 1 are not needed. Li_{−n} is defined as the rational function and shown equal to Σ mⁿz^m for |z| < 1.
+- **Verdict:** matches.
+
+## v190 Lemma P192
+
+- **Lean:** `MockTheta.V190.lemmaP192_b` (part "b"), `lean/MockTheta/LemmaP192b.lean`; status partial. (Reviewed 16 Dec 2026, commit `e5a6b0b`.)
+- **Statement:** (b) only: g₁(τ) = e^{π²/(20τ)}(2/√5)^{1/2}(Σ_{j<J} a_jτ^j + ε), |ε| ≤ Ct^J (≤ C|τ|^J, so slightly stronger), for |σ| ≤ 1 and 0 < t ≤ 1/2, every J. a_j = c_j/c₀ with the c_j of Lemma P190 for this Ψ and amplitude, a₀ = 1; that is how the text defines them in its proof.
+- **Scope:** the identification of the a_j with the recipe (R) of Lemma P193 is not part of P192 and not formalised. (a) not formalised.
+- **Verdict:** matches in part, as recorded.
+
+## v210 Lemma P238
+
+- **Lean:** `MockTheta.V210.lemmaP238_b` (part "b"), `MockTheta.V210.lemmaP238_a` (part "a"), `MockTheta.V210.lemmaP238`, `lean/MockTheta/LemmaP238.lean`; status proved. (Reviewed 16 Dec 2026, commit `e5a6b0b`.)
+- **Statement:** (a) the product (z; Q)_∞ = exp(−Σ z^m/(m(1 − Q^m))) and log 1/(z; Q)_∞ = Li₂(z)/(2τ) − ½log(1 − z) + ∫₀^∞ e^{−s/τ}ρ̂(z, s) ds for |z| < 1, Re τ > 0, with |ρ̂| ≤ |z|/(6(1 − |z|)) (for every real s, broader); (b) (u, s) ↦ ρ̂(e^{iu}, s) holomorphic on Ω ⊂ ℂ², even in s, bounded on compact subsets.
+- **Scope:** ρ̂ as the series of the notation of v210 (`rhoTerm`, checked: 1/(2π²n²)·[y(ze^{is/(πn)}) + y(ze^{−is/(πn)})]). "Analytic" as complex-differentiable on the open set Ω, which in two variables is the same (Hartogs/Osgood, classical; the docstring says so).
+- **Verdict:** matches.
+
+## v210 Lemma P239
+
+- **Lean:** `MockTheta.V210.lemmaP239_b` (part "b"), `MockTheta.V210.lemmaP239_a` (part "a"), `MockTheta.V210.lemmaP239`, `lean/MockTheta/LemmaP239.lean`; status proved. (Reviewed 16 Dec 2026, commit `e5a6b0b`.)
+- **Statement:** (a) E = Σ_{k≥1}ρ̂^{∗k}/k! holomorphic on Ω, and |E(u, s)| ≤ c·e^{2(c|s|)^{1/2}} when |ρ̂| ≤ c on the segment [0, s] (for all (u, s), broader); (b) for Im u > 0, Re τ > 0: 1/(z; Q)_∞ = (1 − z)^{−1/2}e^{Li₂(z)/(2τ)}[1 + ∫₀^∞ e^{−s/τ}E ds], with the bound exp(|z|/(6(1 − |z|)ϰ)), ϰ = Re(1/τ).
+- **Scope:** ρ̂^{∗k} by the recursion of the convolution along the segment (the simplex integral unfolded); principal power (1 − z)^{−1/2}.
+- **Verdict:** matches.
+
+## v210 Lemma P241
+
+- **Lean:** `MockTheta.V210.lemmaP241_a` (part "a"), `lean/MockTheta/LemmaP241.lean`; status partial. (Reviewed 16 Dec 2026, commit `e5a6b0b`.)
+- **Statement:** (a) only: t·Re(Φ(u)/τ) = (Re Φ + σ·Im Φ)/(1 + σ²) ≤ H(u) = (|Φ| + Re Φ)/2, τ = t(1 + iσ), for every real σ and every u.
+- **Scope:** Φ(u) = −u²/2 + Li₂(e^{iu})/2 with Li₂ the series; the inequality holds for any complex value in place of Φ(u), so the convergence of the series (Im u ≥ 0) does not matter. (b), the computer-assisted part, not formalised.
+- **Verdict:** matches in part, as recorded.
