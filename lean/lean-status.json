@@ -3928,6 +3928,43 @@
      "scope": "**Lemma P238**, (a) and (b)."
     }
    ]
+  },
+  {
+   "id": "Lemma P239",
+   "v": 210,
+   "kind": "Lemma",
+   "label": "P239",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V210.lemmaP239_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP239.lean",
+     "line": 629,
+     "scope": "**Lemma P239 (b)**: for `Im u > 0`, `z = e^{iu}`, `Re τ > 0`: `1/(z; Q)_∞ = (1 − z)^{−1/2}·e^{Li₂(z)/(2τ)}·[1 + ∫₀^∞ e^{−s/τ}E(u, s) ds]`, and the bracket is at most `exp(|z|/(6(1 − |z|)ϰ))`, `ϰ = Re(1/τ)`."
+    },
+    {
+     "name": "MockTheta.V210.lemmaP239_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP239.lean",
+     "line": 675,
+     "scope": "**Lemma P239 (a)**: `E` is holomorphic on `Ω`, and `|E(u, s)| ≤ c·e^{2(c|s|)^{1/2}}` when `|ρ̂(e^{iu}, s′)| ≤ c` for all `s′` on the segment `[0, s]`."
+    },
+    {
+     "name": "MockTheta.V210.lemmaP239",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP239.lean",
+     "line": 686,
+     "scope": "**Lemma P239**, (a) and (b)."
+    }
+   ]
   }
  ]
 }

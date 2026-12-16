@@ -100,3 +100,4 @@ public import MockTheta.Theorem219Analytic
 public import MockTheta.LemmaP237e
 public import MockTheta.LemmaP237c
 public import MockTheta.LemmaP238
+public import MockTheta.LemmaP239
