@@ -61,9 +61,23 @@ Ramanujan's fifth-order mock theta function, and a statement of this kind (bound
 of order divisible by 5 with h ≡ ±2 mod 5) may well be classical; the transformation law of
 Theorem 16 (v24) is the law at the cusp 0 only, so it does not decide this by itself.
 
+**The edges, tested (Claude Opus, 16 Dec 2026; `edges/`).** 54 new probes of F at orders 1, 3, 5, 7, 9,
+at ten values of m·a straddling the predicted edge a₀ (and four at the edge around j = 2 for order 5);
+`edges/edge_probe.py`, results `edges/edge_results.jsonl`, comparison `edges/summarize.py` → `edges/summary.txt`,
+prediction `edges/predict.py` (the saddle formula above). On the growing side the measured κ equals
+κ₁(m·a), the q → 1 value at m·a, to a relative 2·10⁻¹² or better at all 21 resolved points, for every
+order and both edges tested. So the exponent at an odd root of order m is κ₁(m·a) (in the census
+normalisation κ = c·m²/4π²), which is the reduction from order m to z^m, now seen to 12 digits rather
+than as a class pattern. Every probe from m·a = 0.111 on is bounded (a slightly negative fitted κ there
+is the decaying saddle term). Within about 0.01 of a₀ the probes time out at 300 s (growth too weak to
+separate), so the edge is bracketed, between 0.099 and 0.111 at order 1 and similarly at the other orders,
+with a₀ = 0.10737 inside, and not hit directly. Still heuristic: the saddle formula is not proved.
+
 **Map.** `map/census3-map-v1.html` draws all 4,946 probes (the 136 functions at the 36 roots of
 the full circle, plus the extra run) as a grid: columns the parameter a, rows the roots h/m,
-colour the class of `zfam.ct`, with the predicted growth of the rule outlined. `map/cells-v1.json`
+colour the class of `zfam.ct`, with the predicted growth of the rule outlined. `map/census3-polar-v1.html` is the polar view (the z-circle with the predicted arcs for a chosen order,
+the q-disc with a ray per root for a chosen z, and the edge test as a chart; data `map/edges-v1.json`).
+`map/cells-v1.json`
 is its data (one record per cell: family, a as numerator and denominator, h, m, class, κ, κ as a
 float, extra-run flag), built from the two results files as in `zreport.py`.
 

@@ -1,0 +1,64 @@
+order 1
+  j=0 m*a-j = 0.04737  X  kappa +0.003355  predicted +0.003355  rel.dev 4.1e-14
+  j=0 m*a-j = 0.06737  X  kappa +0.002525  predicted +0.002525  rel.dev 4.9e-14
+  j=0 m*a-j = 0.08237  X  kappa +0.001713  predicted +0.001713  rel.dev 3.5e-14
+  j=0 m*a-j = 0.09237  X  kappa +0.001082  predicted +0.001082  rel.dev 1.8e-14
+  j=0 m*a-j = 0.09937  X  kappa +0.000597  predicted +0.000597  rel.dev 5.6e-15
+  j=0 m*a-j = 0.10337  ?  kappa timeout  predicted +0.000304
+  j=0 m*a-j = 0.11137  X  kappa -0.000137  predicted -0.000316
+  j=0 m*a-j = 0.11537  Q  kappa +0.000000  predicted -0.000644
+  j=0 m*a-j = 0.12237  Q  kappa +0.000000  predicted -0.001244
+  j=0 m*a-j = 0.13737  Q  kappa -0.000053  predicted -0.002650
+  edge between 0.09937 (last clean growth) and 0.11537 (first bounded); a0 = 0.10737
+order 3
+  j=0 m*a-j = 0.04737  X  kappa +0.003355  predicted +0.003355  rel.dev 2.0e-12
+  j=0 m*a-j = 0.06738  X  kappa +0.002525  predicted +0.002525  rel.dev 1.7e-12
+  j=0 m*a-j = 0.08238  X  kappa +0.001713  predicted +0.001713  rel.dev 1.0e-12
+  j=0 m*a-j = 0.09237  X  kappa +0.001082  predicted +0.001082  rel.dev 4.7e-13
+  j=0 m*a-j = 0.09936  ?  kappa timeout  predicted +0.000598
+  j=0 m*a-j = 0.10338  ?  kappa timeout  predicted +0.000303
+  j=0 m*a-j = 0.11136  Q  kappa +0.000029  predicted -0.000315
+  j=0 m*a-j = 0.11538  Q  kappa +0.000000  predicted -0.000645
+  j=0 m*a-j = 0.12237  ?  kappa timeout  predicted -0.001244
+  j=0 m*a-j = 0.13737  Q  kappa -0.000051  predicted -0.002650
+  edge between 0.09237 (last clean growth) and 0.11136 (first bounded); a0 = 0.10737
+order 5
+  j=0 m*a-j = 0.04735  X  kappa +0.003356  predicted +0.003356  rel.dev 6.8e-15
+  j=0 m*a-j = 0.06735  X  kappa +0.002526  predicted +0.002526  rel.dev 1.5e-14
+  j=0 m*a-j = 0.08235  X  kappa +0.001714  predicted +0.001714  rel.dev 1.3e-14
+  j=0 m*a-j = 0.09235  X  kappa +0.001083  predicted +0.001083  rel.dev 7.2e-15
+  j=0 m*a-j = 0.09935  ?  kappa timeout  predicted +0.000598
+  j=0 m*a-j = 0.10335  ?  kappa timeout  predicted +0.000306
+  j=0 m*a-j = 0.11135  X  kappa -0.000121  predicted -0.000315
+  j=0 m*a-j = 0.11535  Q  kappa +0.000000  predicted -0.000642
+  j=0 m*a-j = 0.12235  ?  kappa timeout  predicted -0.001243
+  j=0 m*a-j = 0.13735  Q  kappa -0.000051  predicted -0.002648
+  j=2 m*a-j = 0.08235  X  kappa +0.001714  predicted +0.001714  rel.dev 7.1e-13
+  j=2 m*a-j = 0.09935  ?  kappa timeout  predicted +0.000598
+  j=2 m*a-j = 0.11535  Q  kappa +0.000000  predicted -0.000642
+  j=2 m*a-j = 0.13735  Q  kappa -0.000047  predicted -0.002648
+  edge between 0.09235 (last clean growth) and 0.11535 (first bounded); a0 = 0.10737
+order 7
+  j=0 m*a-j = 0.04739  X  kappa +0.003354  predicted +0.003354  rel.dev 8.0e-13
+  j=0 m*a-j = 0.06734  X  kappa +0.002527  predicted +0.002527  rel.dev 6.5e-13
+  j=0 m*a-j = 0.08239  X  kappa +0.001712  predicted +0.001712  rel.dev 3.7e-13
+  j=0 m*a-j = 0.09240  X  kappa +0.001080  predicted +0.001080  rel.dev 1.6e-13
+  j=0 m*a-j = 0.09940  ?  kappa timeout  predicted +0.000595
+  j=0 m*a-j = 0.10339  ?  kappa timeout  predicted +0.000303
+  j=0 m*a-j = 0.11137  Q  kappa -0.000076  predicted -0.000316
+  j=0 m*a-j = 0.11536  Q  kappa +0.000000  predicted -0.000643
+  j=0 m*a-j = 0.12236  ?  kappa timeout  predicted -0.001243
+  j=0 m*a-j = 0.13734  Q  kappa -0.000068  predicted -0.002647
+  edge between 0.09240 (last clean growth) and 0.11137 (first bounded); a0 = 0.10737
+order 9
+  j=0 m*a-j = 0.04734  X  kappa +0.003356  predicted +0.003356  rel.dev 7.8e-13
+  j=0 m*a-j = 0.06741  X  kappa +0.002523  predicted +0.002523  rel.dev 6.5e-13
+  j=0 m*a-j = 0.08235  X  kappa +0.001714  predicted +0.001714  rel.dev 3.8e-13
+  j=0 m*a-j = 0.09234  ?  kappa timeout  predicted +0.001084
+  j=0 m*a-j = 0.09936  ?  kappa timeout  predicted +0.000598
+  j=0 m*a-j = 0.10341  ?  kappa timeout  predicted +0.000301
+  j=0 m*a-j = 0.11133  Q  kappa -0.000040  predicted -0.000313
+  j=0 m*a-j = 0.11538  Q  kappa +0.000000  predicted -0.000645
+  j=0 m*a-j = 0.12240  ?  kappa timeout  predicted -0.001247
+  j=0 m*a-j = 0.13734  Q  kappa -0.000048  predicted -0.002647
+  edge between 0.08235 (last clean growth) and 0.11133 (first bounded); a0 = 0.10737
