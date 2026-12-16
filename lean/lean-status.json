@@ -2377,6 +2377,24 @@
    ]
   },
   {
+   "id": "Lemma P190",
+   "v": 190,
+   "kind": "Lemma",
+   "label": "P190",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V190.lemmaP190",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP190.lean",
+     "line": 889,
+     "scope": "**Lemma P190** of v190 (Laplace's method with a complex parameter, to every order)."
+    }
+   ]
+  },
+  {
    "id": "Corollary 56",
    "v": 195,
    "kind": "Corollary",
