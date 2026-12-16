@@ -4212,6 +4212,24 @@
      "scope": "**Lemma P243 (b)** of v210, from the hypotheses `Hyp240`, `Hyp241b`."
     }
    ]
+  },
+  {
+   "id": "Theorem 221",
+   "v": 210,
+   "kind": "Theorem",
+   "label": "221",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V210.theorem221",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem221.lean",
+     "line": 1064,
+     "scope": "**Theorem 221** of v210, from the hypotheses `Hyp240`, `Hyp241b`."
+    }
+   ]
   }
  ]
 }
