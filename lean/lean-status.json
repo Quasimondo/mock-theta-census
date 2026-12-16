@@ -2511,6 +2511,24 @@
    ]
   },
   {
+   "id": "Theorem 196",
+   "v": 189,
+   "kind": "Theorem",
+   "label": "196",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V210.theorem196",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem196.lean",
+     "line": 701,
+     "scope": "**Theorem 196** of v189."
+    }
+   ]
+  },
+  {
    "id": "Lemma P190",
    "v": 190,
    "kind": "Lemma",
