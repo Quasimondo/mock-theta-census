@@ -3692,6 +3692,9 @@
    "label": "P237",
    "status": "partial",
    "parts": {
+    "a": "proved",
+    "b": "proved",
+    "d": "proved",
     "e, the hypotheses of the criterion": "proved"
    },
    "decls": [
@@ -3702,6 +3705,30 @@
      "file": "lean/MockTheta/Theorem219.lean",
      "line": 577,
      "scope": "**Lemma P237 (e), the hypotheses of the criterion**, for the odd classes and for the even classes of block I."
+    },
+    {
+     "name": "MockTheta.V209.lemmaP237_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem219Analytic.lean",
+     "line": 948,
+     "scope": "**Lemma P237 (a)**: `V̂_{x+λ} = V̂_x`, `Û_{x+λ} = (−1)^{λ₁+λ₂}·Û_x`; `V̂`, `Û` are even in each coordinate of `x`; `Û_x = 0` if `x₁ ∈ ½ + ℤ` or `x₂ ∈ ½ + ℤ`."
+    },
+    {
+     "name": "MockTheta.V209.lemmaP237_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem219Analytic.lean",
+     "line": 966,
+     "scope": "**Lemma P237 (b)**: `Û_a(τ + 1) = e(Q(a))·Û_a(τ)` for an even class `a = (α/(2p), β/(2p′))`; `V̂_y(τ + 1) = e(Q(y))·Û_y(τ)` and `Û_y(τ + 1) = e(Q(y))·V̂_y(τ)` for an odd class `y = (j/(4p), l/(4p′))`."
+    },
+    {
+     "name": "MockTheta.V209.lemmaP237_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem219Analytic.lean",
+     "line": 987,
+     "scope": "**Lemma P237 (d)**: both displays. `Û_a(−1/τ) = (4pp′)^{−1/2}·Σ_{y′} e(B(y′, a))·V̂_{y′}(τ)` and `Û_y(−1/τ) = (4pp′)^{−1/2}·Σ_{y′} e(B(y, y′))·Û_{y′}(τ)` over the `4pp′` odd classes `y′ = −b + (j′/(2p), l′/(2p′))`; and the cosine forms over `j′ = 2i + 1 ≤ 2p − 1`, `l′ = 2t + 1 ≤ 2p′ − 1`."
     }
    ]
   },
@@ -3712,8 +3739,12 @@
    "label": "219",
    "status": "partial",
    "parts": {
+    "a, for Û, V̂": "proved",
+    "b, the law for Û, V̂": "proved",
     "b, the matrices": "proved",
-    "c, the matrices": "proved"
+    "c, the law for Û": "proved",
+    "c, the matrices": "proved",
+    "d, for Û, V̂": "proved"
    },
    "decls": [
     {
@@ -3731,6 +3762,38 @@
      "file": "lean/MockTheta/Theorem219.lean",
      "line": 563,
      "scope": "**Theorem 219 (c), the matrices**: `K₁² = (p/2)·1`, `K₂` is symmetric, and `K² = 1` for `K = (2/√(pp′))·K₁ ⊗ K₂` (through `K₂² = (p′/2)·1`)."
+    },
+    {
+     "name": "MockTheta.V209.theorem219_a_hat",
+     "part": "a, for Û, V̂",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem219Analytic.lean",
+     "line": 1020,
+     "scope": "**Theorem 219 (a), for `Û`, `V̂`**: `u(−1/τ) = C·𝔳(τ)`, `C = (2/√(pp′))·C₁ ⊗ C₂`."
+    },
+    {
+     "name": "MockTheta.V209.theorem219_b_hat",
+     "part": "b, the law for Û, V̂",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem219Analytic.lean",
+     "line": 1030,
+     "scope": "**Theorem 219 (b), the law for `Û`, `V̂`**: `𝔳(−1/τ) = C⁻¹·u(τ)`."
+    },
+    {
+     "name": "MockTheta.V209.theorem219_c_hat",
+     "part": "c, the law for Û",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem219Analytic.lean",
+     "line": 1042,
+     "scope": "**Theorem 219 (c), the law for `Û`**: `𝔴(−1/τ) = K·𝔴(τ)`, `K = (2/√(pp′))·K₁ ⊗ K₂`."
+    },
+    {
+     "name": "MockTheta.V209.theorem219_d_hat",
+     "part": "d, for Û, V̂",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem219Analytic.lean",
+     "line": 1054,
+     "scope": "**Theorem 219 (d), for `Û`, `V̂`**: `u_{α,β}(τ + 1) = e(α²/(4p) − β²/(4p′))·u_{α,β}(τ)`, `𝔳_{j,l}(τ + 1) = e(j²/(16p) − l²/(16p′))·𝔴_{j,l}(τ)` and `𝔴_{j,l}(τ + 1) = e(j²/(16p) − l²/(16p′))·𝔳_{j,l}(τ)`; so `𝔳 ± 𝔴` are multiplied by `±e(…)`."
     }
    ]
   }
