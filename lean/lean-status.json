@@ -3965,6 +3965,26 @@
      "scope": "**Lemma P239**, (a) and (b)."
     }
    ]
+  },
+  {
+   "id": "Lemma P241",
+   "v": 210,
+   "kind": "Lemma",
+   "label": "P241",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V210.lemmaP241_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP241.lean",
+     "line": 59,
+     "scope": "**Lemma P241 (a)**: for every real `σ`, with `τ = t(1 + iσ)`, `t > 0`: `t·Re(Φ(u)/τ) = (Re Φ + σ·Im Φ)/(1 + σ²) ≤ H(u)`."
+    }
+   ]
   }
  ]
 }
