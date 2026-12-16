@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Census 3 polar view</title>
+<meta name="claude:search" content="A polar view of the census 3 classification of three q-series families at roots of unity. A dial shows the parameter z on its unit circle with the arcs where a saddle-point rule predicts growth for a chosen root order, and a disc shows q with a ray at every root, coloured by the growth class. A chart compares the measured growth exponents near the arc edges with the predicted curve.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#666,#a5a5a5);--line:light-dark(#d9d9d9,#2c2c2c);
+--Q:light-dark(#cfcfcf,#3a3a3a);--E:light-dark(#2f6bff,#5a8cff);--R:light-dark(#111,#f2f2f2);--X:#ff5a1f;--arc:light-dark(rgba(255,90,31,.16),rgba(255,90,31,.24))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
+.band{padding-block:clamp(24px,4vw,48px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+p{max-width:70ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#top h1{font-size:clamp(28px,4.2vw,44px);max-width:26ch}
+.lede{color:var(--mute);margin:12px 0 0}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:20px 0 6px}
+.seg{display:inline-flex;flex-wrap:wrap;border:1.5px solid var(--ink);border-radius:22px;overflow:hidden}
+.seg button{font:600 15px Inter,sans-serif;min-height:44px;min-width:44px;padding:0 14px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible,input:focus-visible{outline:3px solid var(--E);outline-offset:2px}
+.lab{font-size:14px;color:var(--mute)}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px 40px;margin-top:14px}
+.pair h2{font-size:19px;margin-bottom:4px}
+.pair p{font-size:14px;color:var(--mute);margin:0 0 6px}
+svg{display:block;width:100%;height:auto;font-family:Inter,sans-serif}
+#zrow{display:flex;gap:12px;align-items:center;margin-top:8px}
+#zrow input{flex:1;height:44px;accent-color:var(--ink)}
+#zval{font:600 16px Inter,sans-serif;min-width:9ch}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-top:14px}
+.legend span{display:inline-flex;gap:7px;align-items:center}
+.sw{width:14px;height:14px;border-radius:50%;display:inline-block}
+</style>
+<section class="band" id="top"><div class="wrap">
+<h1>Growth of F(z) at a root of order m happens on m arcs of the z-circle</h1>
+<p class="lede">Both parameters live on circles: z = e<sup>2πia</sup> on its own unit circle, and q approaching a root of unity e<sup>2πih/m</sup> on the rim of the q-disc. Pick a root order to see the arcs; pick a z to see which roots of the q-disc grow.</p>
+<div class="ctl">
+ <span class="lab">Family</span>
+ <div class="seg" role="group" aria-label="Family" id="fam"><button id="f-F" data-f="F" aria-pressed="true">F(z)</button><button id="f-g2" data-f="g2" aria-pressed="false">g₂(x)</button><button id="f-g3" data-f="g3" aria-pressed="false">g₃(x)</button></div>
+ <span class="lab">Root order m</span>
+ <div class="seg" role="group" aria-label="Root order" id="ords"></div>
+</div>
+<div class="pair">
+ <div><h2 id="dt">The z-circle at order m</h2><p id="dp"></p><svg id="dial" viewBox="0 0 400 400" role="img" aria-label="z circle"></svg></div>
+ <div><h2>The q-disc for one z</h2><p>Each ray is a root of unity, coloured by the class found as q approaches it. Longer rays are lower orders.</p><svg id="disc" viewBox="0 0 400 400" role="img" aria-label="q disc"></svg>
+ <div id="zrow"><label for="zs" class="lab">z</label><input type="range" id="zs" min="0" max="45" step="1" value="0"><span id="zval"></span></div></div>
+</div>
+<div class="legend" id="legend"></div>
+<p class="lab" style="margin-top:10px;max-width:80ch">Hollow rings are not results that differ: just outside an arc the probe sees the decaying saddle term and either fits a small negative κ (solid ring, bounded) or runs out of time (dashed ring). The one real break in the pattern is at z = 1 for order 5: ψ₁ = F(1) stays bounded at the roots 2/5 and 3/5 while it grows at 1/5 and 4/5. Conjugation maps a to 1 − a and h/m to (m − h)/m together, so mirror-image stacks of dots appear in reversed order.</p>
+</div></section>
+
+<style>
+#edge{border-top:1.5px solid var(--ink)}
+#edge h2{font-size:clamp(22px,2.8vw,32px);max-width:30ch}
+#edge .note{font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="edge"><div class="wrap">
+<h2 id="eh">The edges of the arcs</h2>
+<p id="ep">Dense probes next to the predicted edge at each order, plotted against m·a, with the saddle-point curve κ₁ of q → 1 in black. If the rule is right, every order falls on that one curve. Each order is a ring of its own size, so where the rings are concentric the orders agree.</p>
+<svg id="chart" role="img" aria-label="Measured and predicted growth exponent near the edge"></svg>
+<p class="note" id="enote"></p>
+</div></section>
+
+<script>
+{
+const A0 = 0.107365841812;
+const CL = {Q:'Bounded',E:'Exact law',R:'Rational κ, inexact law',X:'Irrational κ',"?":'Timeout'};
+const CV = {Q:'var(--Q)',E:'var(--E)',R:'var(--R)',X:'var(--X)',N:'var(--Q)',"?":'var(--mute)'};
+const CL2 = {...CL, N:'Bounded (fit gave κ < 0, edge artifact)'};
+// display class: an 'irrational' fit with negative kappa is the decaying saddle term, i.e. bounded
+const dc = c => (c.c==='X' && c.kf!=null && c.kf<0) ? 'N' : c.c;
+// SVG paint for a display class: filled, or a hollow ring for the artifact and the timeouts
+const paint = (k,sw) => k==='N' ? `fill="var(--bg)" stroke="var(--Q)" stroke-width="${sw}"` :
+  k==='?' ? `fill="var(--bg)" stroke="var(--mute)" stroke-width="${sw*0.8}" stroke-dasharray="2 1.5"` : `fill="${CV[k]}"`;
+const st = {f:'F', m:5, zi:0};
+let cells = [], edges = [], kcurve = [];
+const $ = id => document.getElementById(id);
+const frac = (n,d) => d===1 ? String(n) : n+'/'+d;
+const P = (r,t) => [200 + r*Math.cos(2*Math.PI*t), 200 - r*Math.sin(2*Math.PI*t)];
+const ORD = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];
+function zlist(){ return [...new Map(cells.filter(c=>c.f===st.f).map(c=>[c.n+'/'+c.d,c])).values()].sort((p,q)=>p.a-q.a); }
+function arcPath(r1,r2,t0,t1){
+  const n=24, pts=[]; for(let i=0;i<=n;i++) pts.push(P(r2,t0+(t1-t0)*i/n));
+  for(let i=n;i>=0;i--) pts.push(P(r1,t0+(t1-t0)*i/n));
+  return 'M'+pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join('L')+'Z';
+}
+function dial(){
+  const m = st.m, R = 150; let s = `<circle cx="200" cy="200" r="${R}" fill="none" stroke="var(--line)" stroke-width="1.5"/>`;
+  if (st.f==='F' && m%2===1) for (let j=0;j<m;j++) s += `<path d="${arcPath(R-26,R+26,(j-A0)/m,(j+A0)/m)}" fill="var(--arc)"/>`;
+  for (let j=0;j<m;j++){ const [x,y]=P(R+34,j/m); s+=`<circle cx="${P(R,j/m)[0]}" cy="${P(R,j/m)[1]}" r="2.5" fill="var(--ink)"/>`; if(m<=12) s+=`<text x="${x}" y="${y+4}" font-size="13" text-anchor="middle" fill="var(--mute)">${j===0?'1':frac(j,m)}</text>`; }
+  const here = cells.filter(c=>c.f===st.f && c.m===m);
+  const byA = new Map(); for (const c of here){ const k=c.n+'/'+c.d; if(!byA.has(k)) byA.set(k,[]); byA.get(k).push(c); }
+  for (const [k,cs] of byA){ const a=cs[0].a; cs.forEach((c,i)=>{ const [x,y]=P(R-8-i*9,a); const k=dc(c); s+=`<circle cx="${x}" cy="${y}" r="${k==='N'||k==='?'?3.4:4}" ${paint(k,1.6)}><title>${CL2[k]} at z = e^(2πi·${frac(c.n,c.d)}), root ${frac(c.h,c.m)}${c.k!==null?', κ = '+c.k:''}</title></circle>`; }); }
+  if (st.f==='F') for (const e of edges.filter(e=>e.m===m)){ const [x,y]=P(R+12,e.a); const k=dc(e); s+=`<rect x="${x-3.5}" y="${y-3.5}" width="7" height="7" ${k==='N'||k==='?'?paint(k,1.4):`fill="${CV[k]}" stroke="var(--ink)" stroke-width=".8"`}><title>edge probe a = ${e.a.toFixed(5)}: ${CL2[k]}${e.k!==null?', κ = '+e.k.toExponential(2):''}</title></rect>`; }
+  const z = zlist()[st.zi]; if (z){ const [x,y]=P(R-56,z.a); s+=`<line x1="200" y1="200" x2="${x}" y2="${y}" stroke="var(--ink)" stroke-width="1.5"/><circle cx="${x}" cy="${y}" r="5" fill="var(--ink)"/>`; }
+  s += `<text x="200" y="205" font-size="14" text-anchor="middle" fill="var(--mute)">order ${m}</text>`;
+  $('dial').innerHTML = s;
+  $('dt').textContent = `The z-circle at order ${m}`;
+  $('dp').textContent = st.f!=='F' ? 'Dots: the census values of x at the roots of this order, coloured by class (inner dots: further roots of the same order).' :
+    m%2 ? `Shaded: the ${m} arcs where the rule predicts growth, centred on the ${m===1?'point 1':m+'th roots of unity'}, half-width a₀/${m}. Dots: census probes; squares outside the circle: the new edge probes.` :
+    'Even order: the rule predicts no growth anywhere. Dots: census probes at the roots of this order.';
+}
+function disc(){
+  const zs = zlist(), z = zs[st.zi]; if(!z) return;
+  $('zs').max = zs.length-1; $('zval').textContent = (st.f==='F'?'z':'x')+' = e^(2πi·'+frac(z.n,z.d)+')';
+  let s = `<circle cx="200" cy="200" r="160" fill="none" stroke="var(--line)" stroke-width="1.5"/><circle cx="200" cy="200" r="2" fill="var(--mute)"/>`;
+  for (const c of cells.filter(c=>c.f===st.f && c.n===z.n && c.d===z.d)){
+    const t=c.h/c.m, L = 70/Math.sqrt(c.m), [x1,y1]=P(160-L,t), [x2,y2]=P(160,t);
+    const k=dc(c); s+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${CV[k]}" stroke-width="${c.m<=3?4:2.5}" stroke-linecap="round"${k==='?'||k==='N'?' stroke-dasharray="3 3"':''}><title>root ${frac(c.h,c.m)}: ${CL2[k]}${c.k!==null?', κ = '+c.k:''}</title></line>`;
+    if (c.m<=6){ const [x,y]=P(178,t); s+=`<text x="${x}" y="${y+4}" font-size="13" text-anchor="middle" fill="var(--mute)">${frac(c.h,c.m)}</text>`; }
+  }
+  s += `<text x="200" y="230" font-size="14" text-anchor="middle" fill="var(--mute)">q-disc</text>`;
+  $('disc').innerHTML = s;
+}
+function legend(){
+  const used = new Set(cells.filter(c=>c.f===st.f).map(dc));
+  $('legend').innerHTML = ['Q','E','R','X','N','?'].filter(k=>used.has(k)).map(k=>`<span><i class="sw" style="${k==='N'?'border:2px solid var(--Q)':k==='?'?'border:1.5px dashed var(--mute)':'background:'+CV[k]}"></i>${CL2[k]}</span>`).join('') +
+    (st.f==='F' ? '<span><i class="sw" style="background:var(--arc);border-radius:2px"></i>Predicted growth arc</span>' : '');
+}
+function chart(){
+  const svg=$('chart'), W=Math.max(svg.parentNode.clientWidth,320), H=Math.round(Math.min(420,W*.6)), L=62, B=40, T=14, Rr=14;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  const x0=0.04, x1=0.15, y0=-0.0006, y1=0.0036;
+  const X=v=>L+(v-x0)/(x1-x0)*(W-L-Rr), Y=v=>T+(y1-v)/(y1-y0)*(H-T-B);
+  let s=`<line x1="${L}" x2="${W-Rr}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/>`;
+  for (const v of [0.05,0.075,0.1,0.125,0.15]) s+=`<text x="${X(v)}" y="${H-B+20}" font-size="13" text-anchor="middle" fill="var(--mute)">${v}</text>`;
+  s+=`<text x="${W-Rr}" y="${H-4}" font-size="13" text-anchor="end" fill="var(--mute)">m·a (distance of z^m from 1, in turns)</text>`;
+  for (const v of [0,0.001,0.002,0.003]) s+=`<text x="${L-8}" y="${Y(v)+4}" font-size="13" text-anchor="end" fill="var(--mute)">${v}</text>`;
+  s+=`<text x="${L}" y="${T-2}" font-size="13" fill="var(--mute)">κ</text>`;
+  s+=`<line x1="${X(A0)}" x2="${X(A0)}" y1="${T}" y2="${H-B}" stroke="var(--X)" stroke-dasharray="4 4"/><text x="${X(A0)+6}" y="${T+14}" font-size="13" fill="var(--X)">a₀</text>`;
+  s+=`<path d="M${kcurve.filter(p=>p[0]>=x0&&p[0]<=x1&&p[1]>=y0).map(p=>X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('L')}" fill="none" stroke="var(--ink)" stroke-width="2"/>`;
+  const RR={1:3,3:5.5,5:8,7:10.5,9:13};
+  for (const e of edges){ if(e.k===null) continue; const u=((e.m*e.a)%1+1)%1, uu=u>0.5?1-u:u;
+    const px=X(uu), py=Y(Math.max(y0,Math.min(y1,e.k)));
+    s+=`<circle cx="${px}" cy="${py}" r="${RR[e.m]||6}" fill="none" stroke="${CV[e.c]}" stroke-width="1.6"><title>order ${e.m}, m·a = ${(e.m*e.a).toFixed(4)}: ${CL[e.c]}, κ = ${e.k.toExponential(2)}</title></circle>`; }
+  let lx=W-Rr-250, ly=T+40; s+=`<text x="${lx}" y="${ly}" font-size="13" fill="var(--mute)">ring size = root order</text>`;
+  [1,3,5,7,9].forEach((m,i)=>{ const cx=lx+12+i*36; s+=`<circle cx="${cx}" cy="${ly+22}" r="${RR[m]}" fill="none" stroke="var(--ink)" stroke-width="1.6"/><text x="${cx+15}" y="${ly+27}" font-size="13" fill="var(--mute)">${m}</text>`; });
+  svg.innerHTML=s;
+}
+function draw(){ dial(); disc(); legend(); }
+$('ords').innerHTML = ORD.map(m=>`<button id="m-${m}" data-m="${m}" aria-pressed="${m===st.m}">${m}</button>`).join('');
+for (const b of $('ords').querySelectorAll('button')) b.addEventListener('click',()=>{st.m=+b.dataset.m; for(const o of $('ords').querySelectorAll('button')) o.setAttribute('aria-pressed',o===b); draw();});
+for (const b of $('fam').querySelectorAll('button')) b.addEventListener('click',()=>{st.f=b.dataset.f; st.zi=0; for(const o of $('fam').querySelectorAll('button')) o.setAttribute('aria-pressed',o===b); $('zs').value=0; draw();});
+$('zs').addEventListener('input',e=>{st.zi=+e.target.value; draw();});
+const ro=new ResizeObserver(()=>edges.length&&chart()); ro.observe($('edge'));
+Promise.all([fetch('cells-v1.json').then(r=>r.json()), fetch('edges-v1.json').then(r=>r.json())]).then(([c,e])=>{
+  cells=c.map(r=>({f:r[0],n:r[1],d:r[2],a:r[1]/r[2],h:r[3],m:r[4],c:r[5],k:r[6],kf:r[7]}));
+  edges=e.probes.map(r=>({m:r[0],h:r[1],a:r[2],c:r[3],k:r[4],kf:r[4],j:r[5]})); kcurve=e.curve;
+  const zs=zlist(); st.zi=Math.max(0,zs.findIndex(z=>z.n===1&&z.d===12)); $('zs').value=st.zi;
+  $('eh').textContent=e.title; $('enote').textContent=e.note;
+  draw(); chart();
+}).catch(()=>{$('dp').textContent='The data files could not be loaded.';});
+}
+</script>
+</body>
+</html>
