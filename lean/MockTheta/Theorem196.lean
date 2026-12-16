@@ -687,30 +687,31 @@ lemma central_bound : ∃ C, 0 ≤ C ∧ ∀ n : ℕ, (1e60 : ℝ) ≤ n →
     _ = 6 * max CL 0 * (t1 n * (t1 n * √(t1 n))) * Real.exp (π * √(n / 5)) := by ring
     _ ≤ 6 * max CL 0 * (n : ℝ) ^ (-(5 / 4) : ℝ) * Real.exp (π * √((n : ℝ) / 5)) := by gcongr
 
-/-- **Theorem 196** of v189.
+lemma norm_two_pi_inv_le : ‖(2 * π : ℂ)⁻¹‖ ≤ 1 := by
+  rw [norm_inv]
+  have : ‖(2 * π : ℂ)‖ = 2 * π := by
+    rw [show (2 * π : ℂ) = ((2 * π : ℝ) : ℂ) by push_cast; ring, Complex.norm_real,
+      Real.norm_eq_abs, abs_of_pos (by positivity)]
+  rw [this]; exact inv_le_one_of_one_le₀ (by nlinarith [Real.pi_gt_three])
 
-[formalises: v189 Theorem 196]
-
-Scope: `M*(n) = e^{π√(n/5)}/(2√5·n^{3/4}) + O(n^{−5/4}e^{π√(n/5)})`, i.e.
-`M*(n) = e^{π√(n/5)}/(2√5·n^{3/4})·(1 + O(n^{−1/2}))`, for the `M*` of Theorem 195 (`V = Vcl`,
-`λ = √15`). The contour is moved from `Re τ = t_n` to `Re τ = t₁ = π/(20n)^{1/2}` by Cauchy's
-theorem on the rectangle `[t_n, t₁] × [−λt₁, λt₁]` instead of along two rays; the horizontal
-sides and the extra pieces `λt_n ≤ |Im τ| ≤ λt₁` of `Re τ = t_n` are bounded by Lemma P186 (c),
-`1 ≤ |σ| ≤ λ` on `Re τ = t₁` by Lemma P189 (d), and `|σ| ≤ 1` by Lemma P189 (c) and Lemma P188.
-The constants are not explicit; the statement holds for `n ≥ N`. -/
-theorem theorem196 : ∃ C N : ℝ, ∀ n : ℕ, N ≤ n →
-    ‖Mstar Vcl n - (M0 n : ℂ)‖ ≤ C * (n : ℝ) ^ (-(5 / 4) : ℝ) * Real.exp (π * √((n : ℝ) / 5)) := by
+/-- The pieces off the saddle: the line `Re τ = t₁`, `1 ≤ |σ| ≤ λ`, the horizontal sides and
+the extra pieces of `Re τ = t_n` are `O(n²e^{1.391√n})`. -/
+lemma pieces_bound : ∃ K', 0 ≤ K' ∧ ∀ n : ℕ, (1e60 : ℝ) ≤ n → ∀ H : ℝ, H = lamB * t1 n →
+    ‖(t1 n : ℂ) * ((∫ σ in (-lamB)..(-1), fM n ((t1 n : ℂ) * (1 + σ * I))) +
+          ∫ σ in (1 : ℝ)..lamB, fM n ((t1 n : ℂ) * (1 + σ * I))) -
+        I * ((∫ x in (tn Vcl n)..(t1 n), fM n (x + (-H) * I)) -
+          ∫ x in (tn Vcl n)..(t1 n), fM n (x + H * I)) -
+        (∫ y in (-H)..(-(lamB * tn Vcl n)), fM n (tn Vcl n + y * I)) -
+        (∫ y in (lamB * tn Vcl n)..H, fM n (tn Vcl n + y * I))‖ ≤
+      K' * (n : ℝ) ^ 2 * Real.exp (1.391 * √(n : ℝ)) := by
   obtain ⟨K, hK0, hK⟩ := line_bound
-  obtain ⟨Cc, hCc0, hCc⟩ := central_bound
-  obtain ⟨Ca, hCa0, hCa⟩ := absorb
-  refine ⟨(8 * K + 20) * Ca + Cc, 1e60, fun n hn ↦ ?_⟩
+  refine ⟨8 * K + 20, by positivity, fun n hn H hH ↦ ?_⟩
   have hn0 : (0 : ℝ) < n := by linarith
   obtain ⟨ht, htt, ht1⟩ := sizes hn
   have ht₁ := t1_pos hn0
   have hl : lamB = √15 := rfl
   have hl4 : lamB ≤ 4 := by rw [hl]; exact Real.sqrt_le_iff.2 ⟨by norm_num, by norm_num⟩
   have hl1 : 1 ≤ lamB := by rw [hl]; exact Real.le_sqrt_of_sq_le (by norm_num)
-  obtain ⟨H, hH⟩ : ∃ H, H = lamB * t1 n := ⟨_, rfl⟩
   have hH0 : 0 ≤ H := by rw [hH]; exact mul_nonneg (by linarith) ht₁.le
   have hH4 : H ≤ 4 := by
     calc H = lamB * t1 n := hH
@@ -719,7 +720,6 @@ theorem theorem196 : ∃ C N : ℝ, ∀ n : ℕ, N ≤ n →
   have hlt : lamB * tn Vcl n ≤ H := by rw [hH]; gcongr
   obtain ⟨E, hEd⟩ : ∃ E, E = Real.exp (1.391 * √(n : ℝ)) := ⟨_, rfl⟩
   have hE : 0 ≤ E := hEd ▸ (Real.exp_pos _).le
-  rw [decomp n hn H hH]
   -- the line `Re τ = t₁`, `1 ≤ |σ| ≤ λ`
   have hL1 : ‖∫ σ in (-lamB)..(-1), fM n ((t1 n : ℂ) * (1 + σ * I))‖ ≤ K * n * E * 4 := by
     refine (intervalIntegral.norm_integral_le_of_norm_le_const (C := K * n * E)
@@ -765,17 +765,12 @@ theorem theorem196 : ∃ C N : ℝ, ∀ n : ℕ, N ≤ n →
       exact hEd ▸ side_bound n hn le_rfl htt (by rw [abs_of_pos hy0]; linarith [hy.1])
         (by rw [abs_of_pos hy0, ← hH]; linarith [hy.2])
     · gcongr; rw [abs_le]; constructor <;> nlinarith
-  have hC := hCc n hn
-  have hA := hCa n (by linarith)
-  rw [← hEd] at hA
-  have hπ : ‖(2 * π : ℂ)⁻¹‖ ≤ 1 := by
-    rw [norm_inv]
-    have : ‖(2 * π : ℂ)‖ = 2 * π := by
-      rw [show (2 * π : ℂ) = ((2 * π : ℝ) : ℂ) by push_cast; ring, Complex.norm_real,
-        Real.norm_eq_abs, abs_of_pos (by positivity)]
-    rw [this]; exact inv_le_one_of_one_le₀ (by nlinarith [Real.pi_gt_three])
-  rw [norm_mul]
-  refine (mul_le_of_le_one_left (norm_nonneg _) hπ).trans ((norm5 _ _ _ _ _).trans ?_)
+  have h4 : ∀ a b c d : ℂ, ‖a - b - c - d‖ ≤ ‖a‖ + ‖b‖ + ‖c‖ + ‖d‖ := fun a b c d ↦ by
+    have := norm_sub_le (a - b - c) d
+    have := norm_sub_le (a - b) c
+    have := norm_sub_le a b
+    linarith
+  refine (h4 _ _ _ _).trans ?_
   rw [norm_mul, norm_mul, Complex.norm_I, one_mul, Complex.norm_real, Real.norm_eq_abs,
     abs_of_pos ht₁]
   have h1 := norm_add_le (∫ σ in (-lamB)..(-1), fM n ((t1 n : ℂ) * (1 + σ * I)))
@@ -792,10 +787,35 @@ theorem theorem196 : ∃ C N : ℝ, ∀ n : ℕ, N ≤ n →
       _ ≤ 8 * K * ((n : ℝ) ^ 2 * E) := by nlinarith
   have hn2 : (1 : ℝ) ≤ (n : ℝ) ^ 2 := by nlinarith
   have hE2' : E ≤ (n : ℝ) ^ 2 * E := le_mul_of_one_le_left hE hn2
-  have hpos : 0 ≤ (n : ℝ) ^ (-(5 / 4) : ℝ) * Real.exp (π * √((n : ℝ) / 5)) := by positivity
-  have hfin : (8 * K + 20) * ((n : ℝ) ^ 2 * E) ≤
-      (8 * K + 20) * (Ca * (n : ℝ) ^ (-(5 / 4) : ℝ) * Real.exp (π * √((n : ℝ) / 5))) := by
-    gcongr
+  rw [← hEd]
   linarith [h2.trans (add_le_add hB hT)]
+
+/-- **Theorem 196** of v189.
+
+[formalises: v189 Theorem 196]
+
+Scope: `M*(n) = e^{π√(n/5)}/(2√5·n^{3/4}) + O(n^{−5/4}e^{π√(n/5)})`, i.e.
+`M*(n) = e^{π√(n/5)}/(2√5·n^{3/4})·(1 + O(n^{−1/2}))`, for the `M*` of Theorem 195 (`V = Vcl`,
+`λ = √15`). The contour is moved from `Re τ = t_n` to `Re τ = t₁ = π/(20n)^{1/2}` by Cauchy's
+theorem on the rectangle `[t_n, t₁] × [−λt₁, λt₁]` instead of along two rays; the horizontal
+sides and the extra pieces `λt_n ≤ |Im τ| ≤ λt₁` of `Re τ = t_n` are bounded by Lemma P186 (c),
+`1 ≤ |σ| ≤ λ` on `Re τ = t₁` by Lemma P189 (d), and `|σ| ≤ 1` by Lemma P189 (c) and Lemma P188.
+The constants are not explicit; the statement holds for `n ≥ N`. -/
+theorem theorem196 : ∃ C N : ℝ, ∀ n : ℕ, N ≤ n →
+    ‖Mstar Vcl n - (M0 n : ℂ)‖ ≤ C * (n : ℝ) ^ (-(5 / 4) : ℝ) * Real.exp (π * √((n : ℝ) / 5)) := by
+  obtain ⟨K, hK0, hK⟩ := pieces_bound
+  obtain ⟨Cc, hCc0, hCc⟩ := central_bound
+  obtain ⟨Ca, hCa0, hCa⟩ := absorb
+  refine ⟨K * Ca + Cc, 1e60, fun n hn ↦ ?_⟩
+  have hn0 : (0 : ℝ) < n := by linarith
+  rw [decomp n hn _ rfl, norm_mul]
+  refine (mul_le_of_le_one_left (norm_nonneg _) norm_two_pi_inv_le).trans
+    ((norm_add_le _ _).trans ?_)
+  have h1 := hK n hn _ rfl
+  have h2 := hCc n hn
+  have hA := hCa n (by linarith)
+  have hfin : K * ((n : ℝ) ^ 2 * Real.exp (1.391 * √(n : ℝ))) ≤
+      K * (Ca * (n : ℝ) ^ (-(5 / 4) : ℝ) * Real.exp (π * √((n : ℝ) / 5))) := by gcongr
+  nlinarith
 
 end MockTheta.V210

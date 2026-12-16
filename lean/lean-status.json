@@ -2523,7 +2523,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Theorem196.lean",
-     "line": 701,
+     "line": 804,
      "scope": "**Theorem 196** of v189."
     }
    ]
@@ -2581,6 +2581,53 @@
      "file": "lean/MockTheta/LemmaP192b.lean",
      "line": 462,
      "scope": "**Lemma P192 (b)** of v190."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P194",
+   "v": 190,
+   "kind": "Lemma",
+   "label": "P194",
+   "status": "partial",
+   "parts": {
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V210.lemmaP194_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP194.lean",
+     "line": 207,
+     "scope": "**Lemma P194 (b)** of v190."
+    },
+    {
+     "name": "MockTheta.V210.lemmaP194_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP194.lean",
+     "line": 252,
+     "scope": "**Lemma P194 (c)** of v190."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 198",
+   "v": 190,
+   "kind": "Theorem",
+   "label": "198",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V210.theorem198",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem198.lean",
+     "line": 240,
+     "scope": "**Theorem 198** of v190."
     }
    ]
   },
