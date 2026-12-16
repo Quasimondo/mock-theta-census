@@ -1914,6 +1914,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - NOT USED: the Gamma_0(2) cocycle route (Theorems 21, 24, 30 of the z-family document) that reduces odd m to q' -> 1; would give A as a state integral at a rational point.
 - SCRIPT psi_star/v231/radial.py (56 s, mpmath, 13 checks). Precision must grow like pi^2/(60 m^2 t ln 10) digits (cancellation in the series).
 - Also 16 Dec: the slip in a remark of v230 section 2 found by the second instance is corrected in place.
+- Checked by the second instance (`check_v231.py`; no gap).
 
 - Next free numbers: addendum v232, Theorem 243, Lemma P303, Observation M97, Corollary 97.
 

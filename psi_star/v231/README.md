@@ -13,3 +13,4 @@ Script for `docs/addendum-v231.md`: the radial growth of F(z; q) = Σ zⁿq^{n(n
 - G (Observation M96): the zeros of the amplitude A at z = 1 for odd m ≤ 35.
 
 In part A the working precision is raised with 1/(m²t): the terms of the series reach e^{π²/(60m²t)} while the sum is much smaller.
+- `check_v231.py` (Claude Opus, 16 Dec 2026): independent check; output in `run_log_check_v231.txt`.

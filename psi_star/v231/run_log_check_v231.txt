@@ -1,0 +1,43 @@
+--- 1  Lemma P300 (a)
+PASS n(n+1)/2 = r(r+1)/2 mod m and the factor count per residue class, odd m <= 21, n < 6m
+PASS f_r(j) = term n = jm + r (3 cases, j = 0, 1, 3, all r): max rel. dev 5.99e-29
+--- 2  Lemma P300 (b)
+PASS m=3, h=1, a=0.04, X=(0.6 + 1.5j): max_r |ratio - 1|/t = 4.082, 4.107, 4.119
+PASS m=7, h=3, a=0.3, X=(0.35 - 1.9j): max_r |ratio - 1|/t = 26.99, 27.89, 28.36
+PASS m=5, h=2, a=0.61, X=(1.4 + 0.2j): max_r |ratio - 1|/t = 11.49, 11.65, 11.74
+--- 3  Lemma P301
+PASS summation formula, eta0=0.3, eta+=0.5, eta-=0.4: |difference| = 1.63e-26
+PASS summation formula, eta0=-0.2, eta+=0.25, eta-=0.7: |difference| = 1.53e-25
+--- 4  Lemma P302
+PASS (a) V'(X*) = 0 at alpha = 0, 0.001, ..., 0.499 (closed form and numerical derivative): max 5.14e-31
+PASS (a) s* > 0, 0 <= y* < 2 pi/3, y* > 0 for alpha > 0
+PASS (b) Phi*(alpha) strictly decreasing on the grid
+PASS (b) Phi*(0) = pi^2/60, a0 = 0.107365841812
+PASS (b) Phi*(1/2 - 1e-12) + pi^2/3 = 1.32e-11
+PASS (c) max Re V'' on s in [0, 6], |y| <= 2pi/3: -0.922678; bound -2 + 2/sqrt3 = -0.845299
+PASS (d) max of Phi - bound on the grid (y < 0 included): 7.89e-31
+PASS (d) equality at s = 0 (y = -2.5, -1, 0.7, 3): 9.86e-32
+PASS (e) the three bounds on U for s in [0, 10]: max excess 0.0
+--- 5  constants of the proof
+PASS kernel exponents -0.45633 < -0.45, -0.14217 < -0.14 (alpha <= 1/2)
+PASS integral of e^((min(pi^2/60, pi^2/12 - s^2/2) - pi^2/60)/T) <= 3 for T <= 1: max 1.7553 (at T = 1)
+PASS Theorem 242: (log 1.6)^2/2 = 0.11045 < log(2.5)/4 = 0.22907
+PASS vertical parts of the kernel integrals: 3/40 < 2pi and pi + 3/40 < 2pi
+--- 6  Theorem 241 (a), new points
+PASS m=1, h=0, a=-0.06 (alpha=-0.06, |A|=1.0): |F/L - 1|/t = 0.198, 0.1836, 0.1836
+PASS m=3, h=2, a=0.31 (alpha=-0.07, |A|=1.73): |F/L - 1|/t = 0.2718, 0.03095, 0.0343
+PASS m=5, h=4, a=0.585 (alpha=-0.075, |A|=2.57): |F/L - 1|/t = 1.919, 0.5244, 0.4929
+PASS m=7, h=3, a=0.4314 (alpha=0.0198, |A|=2.15): |F/L - 1|/t = 0.8132, 0.7525, 0.7527
+PASS m=9, h=4, a=0.4555 (alpha=0.0995, |A|=1.67): |F/L - 1|/t = 52.5, 21.84, 5.776
+--- 7  Theorem 241 (b): beyond a0
+PASS m=3, h=1, a=0.05 (|alpha|=0.15 > a0): |F| = 0.554329, 0.554341, 0.554321
+PASS m=5, h=2, a=0.43 (|alpha|=0.15 > a0): |F| = 2.07122, 2.07139, 2.07137
+PASS m=7, h=6, a=0.32 (|alpha|=0.24 > a0): |F| = 2.01286, 2.01246, 2.01225
+--- 8  Theorem 242
+PASS m=4, h=3, a=0.3: (F - S)/t = (-15.7188 - 14.2795j), (-15.7198 - 14.3683j), (-15.7199 - 14.413j)
+PASS m=6, h=5, a=0.77: (F - S)/t = (20.7487 - 6.24612j), (20.7257 - 6.32783j), (20.7139 - 6.36851j)
+PASS m=10, h=3, a=0.123: (F - S)/t = (82.898 + 21.666j), (82.9615 + 21.9691j), (82.9922 + 22.1217j)
+PASS m=2, h=1, a=0.5: (F - S)/t = (-0.986702 + 0.0j), (-0.993301 + 0.0j), (-0.996638 + 0.0j)
+--- 9  Theorem 242: the block bound
+PASS B_l <= (8/5) min(1, lT) for m = 4, 6, 8, 12, two t, l up to 10^4: max B/bound = 0.9363
+ALL PASSED
