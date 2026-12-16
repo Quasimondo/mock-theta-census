@@ -114,3 +114,4 @@ public import MockTheta.LemmaP192b
 public import MockTheta.LemmaP242
 public import MockTheta.LemmaP243
 public import MockTheta.Theorem221
+public import MockTheta.Corollary73

@@ -306,7 +306,7 @@ def tn (V n : ℝ) : ℝ := √(V / (4 * n))
 def Jn (V n : ℝ) : ℕ := ⌊rhoB / tn V n⌋₊
 
 /-- `B_j(A, n) = (1/2πi)∮ e^{A/τ+nτ}τ^j dτ`, on the circle `|τ| = 1`. -/
-def Bj (A n : ℝ) (j : ℕ) : ℂ :=
+def Bj (A : ℂ) (n : ℝ) (j : ℕ) : ℂ :=
   (2 * π * I)⁻¹ * ∮ z in C(0, 1), cexp (A / z + n * z) * z ^ j
 
 /-- `M_J(n) = (2/√5)^{1/2}Σ_{j<J} a_jB_j(A₀, n)`. -/
@@ -323,7 +323,7 @@ def Mstar (V n : ℝ) : ℂ :=
   (2 * π * I)⁻¹ * ∫ σ in (-lamB)..lamB, V189.gc 1 ((tn V n : ℂ) * (1 + σ * I)) *
     cexp (n * ((tn V n : ℂ) * (1 + σ * I))) * ((tn V n : ℂ) * I)
 
-lemma differentiableOn_Bj_integrand (A n : ℝ) (j : ℕ) :
+lemma differentiableOn_Bj_integrand (A : ℂ) (n : ℝ) (j : ℕ) :
     DifferentiableOn ℂ (fun z : ℂ ↦ cexp (A / z + n * z) * z ^ j) {0}ᶜ := by
   intro z hz
   have hz0 : z ≠ 0 := hz
@@ -332,7 +332,7 @@ lemma differentiableOn_Bj_integrand (A n : ℝ) (j : ℕ) :
     (differentiableAt_id.pow j) |>.differentiableWithinAt
 
 /-- The radius in `B_j` is arbitrary. -/
-lemma Bj_radius (A n : ℝ) (j : ℕ) {R : ℝ} (hR : 0 < R) :
+lemma Bj_radius (A : ℂ) (n : ℝ) (j : ℕ) {R : ℝ} (hR : 0 < R) :
     (∮ z in C(0, R), cexp (A / z + n * z) * z ^ j) = 2 * π * I * Bj A n j := by
   have h2 : (2 * π * I : ℂ) ≠ 0 := by
     simp [Real.pi_ne_zero, I_ne_zero]
