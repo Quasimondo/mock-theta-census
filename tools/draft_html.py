@@ -45,11 +45,11 @@ META = {
         "author": "Mario Klingemann",
         "date": "2026-12-06",
     },
-    "draft-odd-even-partitions-v2": {
-        "description": "Research announcement (draft) on the number OE(n) of odd-even partitions of Andrews: after Jang's main term, a parity term of size exp(sqrt(Cl2 n)) with Cl2 the volume of the regular ideal tetrahedron (proved to every fixed order relative to the short-arc integral at q = 1 in v189, v190); the theta-weighted sums c(n) are led by it (proved to every fixed order in v192); and a conjectured sum over all roots of unity with dual terms tested to n = 40001. By AI models, not verified by a mathematician.",
+    "draft-odd-even-partitions-v3": {
+        "description": "Research announcement (draft) on the number OE(n) of odd-even partitions of Andrews: after Jang's main term, a parity term of size exp(sqrt(Cl2 n)) with Cl2 the volume of the regular ideal tetrahedron. Theorem 1: OE(n) = M(n) + (-1)^n W_J(n) + F_4(n) + O(n^(-5/4) exp((sqrt(Cl2)/2) sqrt n)) with a convergent Bessel series M, a second Bessel series cut after floor(sqrt(n)/2) terms and an explicit term of the fourth roots of unity. Theorem 2: the theta-weighted sums c(n) are led by the tetrahedron term, down to the sixth roots of unity. A conjecture for all roots of unity with dual terms. Proofs by AI models, rechecked by a second model, not verified by a mathematician.",
         "keywords": "odd-even partitions, partitions with alternating parity, partition asymptotics, Andrews, Jang, Nahm sums, asymptotics at roots of unity, circle method, Clausen function, ideal tetrahedron volume, state integrals, quantum dilogarithm, Ramanujan lost notebook",
         "author": "Mario Klingemann",
-        "date": "2026-12-06",
+        "date": "2026-12-16",
     },
     "draft-blr-negative-coefficients-v8": {
         "description": "Research announcement (draft): two q-hypergeometric series for every component of the vector-valued Maass forms of Bringmann, Lovejoy and Rolen, the negative coefficients for k = 1 as q-hypergeometric double sums, and the negative coefficients of all components from the same series at 1/q, for every k; the same for their second family F_2, F_4, built on Ramanujan's functions sigma and sigma*. Proofs written by AI models, not yet verified by a mathematician.",
