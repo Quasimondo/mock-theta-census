@@ -23,7 +23,7 @@ At q = 1 the exponent follows a clean law in a = k/N (taking a ≤ 1/2; a and 1 
 | Root of order m | z^m | Cells |
 |---|---|---|
 | even | any | Q: 540 of 540 |
-| odd | exactly 1 | R, κ = 1/240 (as for ψ₁ = F(1) at q = 1, but with an inexact law): 28 of 28 |
+| odd | exactly 1 | z ≠ 1: R, κ = 1/240 (as for ψ₁ = F(1) at q = 1, but with an inexact law): 28 of 28 (h ≤ m/2). z = 1: E, κ = 1/240, at 1/3, 1/5, 1/7, 2/7, 3/7, but **Q at 2/5** (see below) |
 | odd | within 1/10 of a turn of 1 | X (irrational κ, dilogarithm type): 26 of 26 |
 | odd | 1/9 to 1/8 of a turn from 1 | X, Q and timeouts mixed: a classifier artifact (see below), the true class is Q |
 | odd | at least 1/7 of a turn from 1 | Q: 233 of 233 |
@@ -34,6 +34,21 @@ order N: the roots of order N itself (N odd) or of order m with z^m near 1 give 
 F(e^{2πi·5/11}) and F(e^{2πi·6/11}) look bounded at all 19 standard roots, but `zextra.py`
 shows them growing at roots of order 9 (X) and 11 (R, κ = 1/240). So the bounded companions
 in this family are exactly ψ₁* = F(−1) and the already known F(i), F(−ω) with their conjugates.
+
+**An exception to the rule (Claude Opus, 16 Dec 2026, found on the map below).** ψ₁ = F(1) is
+bounded at q → e^{2πi·2/5} (and so at 3/5), although z⁵ = 1 there: κ = −3.6·10⁻¹⁰ ± 3.6·10⁻¹⁰,
+residual 2.9·10⁻⁸ (`zfam_results.jsonl`). At 1/3, 1/5, 1/7, 2/7, 3/7 it grows with κ = 1/240 and
+an exact law. So for z = 1 the growth at an odd root depends on h, not only on m and z^m. This is
+the only cell of F that the rule gets wrong away from the edge a₀ (22 of 1,672 classified cells
+disagree on the full circle; the other 20 lie 1/9 to 1/8 of a turn from 1). Not yet explained;
+a probe at the other roots of order 5 in `zextra.py` style, and at order 9, 11 for z = 1, would
+show whether this is a pattern in h.
+
+**Map.** `map/census3-map-v1.html` draws all 4,946 probes (the 136 functions at the 36 roots of
+the full circle, plus the extra run) as a grid: columns the parameter a, rows the roots h/m,
+colour the class of `zfam.ct`, with the predicted growth of the rule outlined. `map/cells-v1.json`
+is its data (one record per cell: family, a as numerator and denominator, h, m, class, κ, κ as a
+float, extra-run flag), built from the two results files as in `zreport.py`.
 
 ### The threshold (saddle point, 2026-11-26)
 

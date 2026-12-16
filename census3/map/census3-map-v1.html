@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Census 3 root map</title>
+<meta name="claude:search" content="An interactive map of the census 3 classification: three one-parameter q-series families, F(z), g2(x) and g3(x), probed at roots of unity. Columns are the parameter on the unit circle, rows are the roots of unity, and each cell is coloured by the growth class found there. Tap a cell for its exponent; for F an outline marks where a saddle-point rule predicts growth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#666,#a5a5a5);--line:light-dark(#d9d9d9,#2c2c2c);
+--Q:light-dark(#ececec,#262626);--E:light-dark(#2f6bff,#5a8cff);--R:light-dark(#111,#f2f2f2);--X:#ff5a1f;--U:light-dark(#fff,#0b0b0b);--ring:light-dark(#111,#fff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
+.band{padding-block:clamp(24px,4vw,48px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+p{max-width:70ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#top h1{font-size:clamp(28px,4.4vw,46px);max-width:24ch}
+#top .lede{color:var(--mute);margin:12px 0 0}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:22px 0 10px}
+.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden}
+.seg button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible,label:focus-within{outline:3px solid var(--E);outline-offset:2px}
+label.ck{display:inline-flex;gap:8px;align-items:center;min-height:44px;font-size:15px;cursor:pointer}
+label.ck input{width:20px;height:20px;accent-color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:4px 0 12px}
+.legend span{display:inline-flex;gap:7px;align-items:center}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block;border:1px solid var(--line)}
+.legend b{font-variant-numeric:tabular-nums}
+#mapbox{position:relative;overflow-x:auto}
+#map{display:block;width:100%;font-family:Inter,sans-serif}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.4;padding:8px 10px;border-radius:6px;max-width:260px;display:none;z-index:2}
+#note{font-size:14px;color:var(--mute);margin-top:8px}
+</style>
+<section class="band" id="top"><div class="wrap">
+<h1 id="h">F(z) grows only at odd-order roots where z<sup>m</sup> is close to 1</h1>
+<p class="lede" id="lede">Census 3 probed three one-parameter families at roots of unity. Each column is one value of the parameter on the unit circle, each row one root h/m where q tends to e<sup>2πih/m</sup>, and each cell the growth class found there.</p>
+<div class="ctl">
+ <div class="seg" role="group" aria-label="Family" id="fam">
+  <button id="f-F" data-f="F" aria-pressed="true">F(z)</button><button id="f-g2" data-f="g2" aria-pressed="false">g₂(x)</button><button id="f-g3" data-f="g3" aria-pressed="false">g₃(x)</button>
+ </div>
+ <div class="seg" role="group" aria-label="Row order" id="ord">
+  <button id="o-pos" data-o="pos" aria-pressed="true">Rows by h/m</button><button id="o-ord" data-o="ord" aria-pressed="false">Rows by order m</button>
+ </div>
+ <label class="ck" id="rulebox"><input type="checkbox" id="rule" checked> Outline the predicted growth</label>
+</div>
+<div class="legend" id="legend"></div>
+<div id="mapbox"><svg id="map" role="img" aria-label="Classification map"></svg><div id="tip"></div></div>
+<p id="note">Loading the 4,946 probes…</p>
+</div></section>
+
+<style>
+#about{border-top:1.5px solid var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 48px;margin-top:20px}
+#about h2{font-size:clamp(22px,2.6vw,30px)}
+#about h3{font:700 17px "Space Grotesk",Inter,sans-serif;margin:0 0 6px}
+#about p{margin:0 0 12px}
+.big{font:700 clamp(30px,4vw,44px)/1 "Space Grotesk",sans-serif}
+</style>
+<section class="band" id="about"><div class="wrap">
+<h2>How to read it</h2>
+<div class="cols">
+ <div>
+  <h3>The classes</h3>
+  <p><b>Bounded</b>: the exponent κ is 0 at that root. <b>Exact law</b>: κ is rational and the asymptotic expansion fits exactly, as for modular and mock modular functions. <b>Rational κ, inexact law</b>: κ is rational but the fit leaves power-series corrections (as for R₀, R₁ at q = −1). <b>Irrational κ</b>: growth of dilogarithm type. <b>Timeout</b>: the probe did not finish.</p>
+  <p>The rows marked + (orders 9, 11, 13, 15) come from the extra run <code>zextra.py</code>, only for a few values of z.</p>
+ </div>
+ <div>
+  <h3>The rule for F(z)</h3>
+  <p>With z = e<sup>2πia</sup>, a saddle-point estimate gives growth at q → 1 exactly when a is closer than a₀ to an integer, with</p>
+  <p class="big">a₀ ≈ 0.10737</p>
+  <p>For a root of odd order m the same test is applied to m·a (z<sup>m</sup> close to 1). At even orders F stays bounded. The outlined cells are where this predicts growth. The rule fits every clean cell but two, and those two are not noise: ψ₁ = F(1) is bounded at q → e<sup>2πi·2/5</sup> and e<sup>2πi·3/5</sup>, although z<sup>5</sup> = 1 there, while it grows at 1/5 and 4/5. The reduction from order m to z<sup>m</sup> is not derived, and the bound itself is heuristic.</p>
+ </div>
+ <div>
+  <h3>Known artifacts</h3>
+  <p>Where z<sup>m</sup> is between about 1/9 and 1/8 of a turn from 1, right at the edge a₀, the classifier mixes irrational κ, bounded and timeouts. The decaying saddle term gives a small negative κ there. The true class is bounded.</p>
+  <p>g₂ and g₃ are the universal mock theta functions. As expected, every cell is either bounded or has an exact law. x = 1 is a pole and is left out.</p>
+ </div>
+</div>
+<p id="src" style="color:var(--mute);font-size:14px;margin-top:18px">Data: <code>census3/zfam_results.jsonl</code> and <code>zextra_results.jsonl</code>; classes as in <code>zfam.ct</code>. The cells on the second half of the circle are read from the conjugate parameter at h/m, as in <code>zreport.py</code>.</p>
+</div></section>
+
+<script>
+{
+const A0 = 0.107365841812;
+const CL = {Q:'Bounded',E:'Exact law',R:'Rational κ, inexact law',X:'Irrational κ',"?":'Timeout'};
+const CV = {Q:'var(--Q)',E:'var(--E)',R:'var(--R)',X:'var(--X)',"?":'var(--U)'};
+const FN = {F:'F(z)',g2:'g₂(x)',g3:'g₃(x)'};
+const HEAD = {
+ F:'F(z) grows only at odd-order roots where z<sup>m</sup> is close to 1',
+ g2:'g₂(x) has an exact law or stays bounded at every root',
+ g3:'g₃(x) has an exact law or stays bounded at every root'};
+const st = {f:'F', o:'pos', rule:true};
+let cells = [];
+const svg = document.getElementById('map'), tip = document.getElementById('tip'), box = document.getElementById('mapbox');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const frac = (n,d) => d===1 ? String(n) : n+'/'+d;
+const dist = x => Math.abs(x - Math.round(x));
+const pred = c => c.f==='F' && c.m%2===1 && dist(c.m*c.a) < A0;
+
+function rowsFor(list){
+  const seen = new Map();
+  for (const c of list){ const k=c.h+'/'+c.m; if(!seen.has(k)) seen.set(k,{h:c.h,m:c.m,x:c.x}); }
+  const r=[...seen.values()];
+  r.sort(st.o==='pos' ? (p,q)=>p.h/p.m-q.h/q.m || p.m-q.m : (p,q)=>p.m-q.m || p.h-q.h);
+  return r;
+}
+function draw(){
+  const list = cells.filter(c=>c.f===st.f);
+  const rows = rowsFor(list);
+  const cols = [...new Map(list.map(c=>[c.n+'/'+c.d,{n:c.n,d:c.d,a:c.a}])).values()].sort((p,q)=>p.a-q.a);
+  const W = Math.max(svg.parentNode.clientWidth, 360), L = 56, T = 46;
+  const cw = (W-L-6)/cols.length, ch = Math.max(9, Math.min(15, cw*1.1)), H = T + rows.length*ch + 8;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.style.height = H+'px';
+  const ci = new Map(cols.map((c,i)=>[c.n+'/'+c.d,i])), ri = new Map(rows.map((r,i)=>[r.h+'/'+r.m,i]));
+  const ticks = [[0,1],[1,6],[1,4],[1,3],[1,2],[2,3],[3,4],[5,6]];
+  let s = '';
+  for (const [n,d] of ticks){ const i=ci.get(n+'/'+d); if(i===undefined) continue;
+    const x=L+(i+.5)*cw; s+=`<line x1="${x}" x2="${x}" y1="${T-6}" y2="${T-1}" stroke="var(--mute)"/><text x="${x}" y="${T-10}" font-size="13" text-anchor="middle" fill="var(--mute)">${frac(n,d)}</text>`; }
+  s += `<text x="${L}" y="12" font-size="13" fill="var(--mute)">parameter a, ${st.f==='F'?'z':'x'} = e^(2πia) →</text>`;
+  let lastM = null;
+  rows.forEach((r,i)=>{ const y=T+i*ch;
+    if (st.o==='ord' && r.m!==lastM && i>0) s+=`<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="var(--line)"/>`;
+    lastM = r.m;
+    if (ch>=11 || i%2===0) s+=`<text x="${L-6}" y="${y+ch*.78}" font-size="${ch>=13?13:11}" text-anchor="end" fill="var(--mute)">${r.x?'+':''}${frac(r.h,r.m)}</text>`; });
+  const g = Math.max(0.6, Math.min(1.5, cw*.12));
+  for (const c of list){
+    const x=L+ci.get(c.n+'/'+c.d)*cw, y=T+ri.get(c.h+'/'+c.m)*ch, p=st.rule&&pred(c);
+    s+=`<rect data-k="${c.i}" x="${x+g}" y="${y+g}" width="${cw-2*g}" height="${ch-2*g}" rx="1.5" fill="${CV[c.c]}"${c.c==='?'?' stroke="var(--mute)" stroke-dasharray="2 2"':''}${p?' stroke="var(--ring)" stroke-width="1.6"':''}/>`;
+  }
+  svg.innerHTML = s;
+  const cnt = {}; for (const c of list) cnt[c.c]=(cnt[c.c]||0)+1;
+  document.getElementById('legend').innerHTML = Object.keys(CL).filter(k=>cnt[k]).map(k=>
+    `<span><i class="sw" style="background:${CV[k]}"></i>${CL[k]} <b>${cnt[k]}</b></span>`).join('') +
+    (st.f==='F'&&st.rule ? `<span><i class="sw" style="background:transparent;border:2px solid var(--ring)"></i>Predicted growth</span>` : '');
+  document.getElementById('h').innerHTML = HEAD[st.f];
+  document.getElementById('rulebox').style.display = st.f==='F' ? '' : 'none';
+  if (st.f==='F'){
+    const cl = list.filter(c=>c.c==='Q'||c.c==='X'||c.c==='R'||c.c==='E');
+    const grow = c => c.c==='X'||c.c==='R'||(c.c==='E'&&c.k!=='0');
+    const bad = cl.filter(c=>grow(c)!==pred(c));
+    const edge = bad.filter(c=>dist(c.m*c.a)>0.1).length;
+    document.getElementById('note').textContent = `${list.length} probes of F. The rule agrees with ${cl.length-bad.length} of the ${cl.length} classified cells. Of the ${bad.length} others, ${edge} lie at the edge (1/9 to 1/8 of a turn from 1), where the classifier is unreliable, and ${bad.length-edge} are ψ₁ = F(1) at the roots 2/5 and 3/5, bounded against the rule. Tap a cell for details.`;
+  } else document.getElementById('note').textContent = `${list.length} probes of ${FN[st.f]}. Tap a cell for details.`;
+}
+function show(ev){
+  const k = ev.target.dataset && ev.target.dataset.k; if (k===undefined){ tip.style.display='none'; return; }
+  const c = cells[+k], b = box.getBoundingClientRect();
+  tip.innerHTML = `<b>${esc(FN[c.f].replace(/\(.\)/,''))}(e^(2πi·${esc(frac(c.n,c.d))}))</b><br>root q → e^(2πi·${esc(frac(c.h,c.m))}), order ${c.m}${c.x?' (extra run)':''}<br>${esc(CL[c.c])}${c.k!==null?`, κ = ${esc(c.k)}${c.c==='X'?` ≈ ${esc(c.kf)}`:''}`:''}` +
+    (c.f==='F' ? `<br>‖m·a‖ = ${dist(c.m*c.a).toFixed(4)} ${dist(c.m*c.a)<A0&&c.m%2?'&lt;':'≥'} a₀${c.m%2?'':' (even order)'}` : '');
+  tip.style.display='block';
+  let x = ev.clientX-b.left+box.scrollLeft+12, y = ev.clientY-b.top+12;
+  if (x+tip.offsetWidth > box.clientWidth) x = Math.max(4, ev.clientX-b.left-tip.offsetWidth-12);
+  tip.style.left=x+'px'; tip.style.top=y+'px';
+}
+svg.addEventListener('pointermove', show); svg.addEventListener('click', show);
+svg.addEventListener('pointerleave', ()=>tip.style.display='none');
+for (const b of document.querySelectorAll('#fam button')) b.addEventListener('click',()=>{st.f=b.dataset.f;
+  for (const o of document.querySelectorAll('#fam button')) o.setAttribute('aria-pressed', o===b); draw();});
+for (const b of document.querySelectorAll('#ord button')) b.addEventListener('click',()=>{st.o=b.dataset.o;
+  for (const o of document.querySelectorAll('#ord button')) o.setAttribute('aria-pressed', o===b); draw();});
+document.getElementById('rule').addEventListener('change', e=>{st.rule=e.target.checked; draw();});
+const ro = new ResizeObserver(()=>cells.length&&draw()); ro.observe(box);
+fetch('cells-v1.json').then(r=>r.json()).then(d=>{
+  cells = d.map((r,i)=>({i,f:r[0],n:r[1],d:r[2],a:r[1]/r[2],h:r[3],m:r[4],c:r[5],k:r[6],kf:r[7],x:r[8]}));
+  draw();
+}).catch(()=>{document.getElementById('note').textContent='The data file could not be loaded.';});
+}
+</script>
+</body>
+</html>
