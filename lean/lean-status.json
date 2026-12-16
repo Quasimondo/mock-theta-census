@@ -2413,6 +2413,26 @@
    ]
   },
   {
+   "id": "Lemma P192",
+   "v": 190,
+   "kind": "Lemma",
+   "label": "P192",
+   "status": "partial",
+   "parts": {
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V190.lemmaP192_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP192b.lean",
+     "line": 462,
+     "scope": "**Lemma P192 (b)** of v190."
+    }
+   ]
+  },
+  {
    "id": "Corollary 56",
    "v": 195,
    "kind": "Corollary",

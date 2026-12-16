@@ -110,3 +110,4 @@ public import MockTheta.LemmaP188
 public import MockTheta.LemmaP189c
 public import MockTheta.LemmaP190
 public import MockTheta.LemmaP191
+public import MockTheta.LemmaP192b
