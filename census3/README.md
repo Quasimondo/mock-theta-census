@@ -75,7 +75,7 @@ with a₀ = 0.10737 inside, and not hit directly. The saddle formula is proved i
 
 **Map.** `map/census3-map-v1.html` draws all 4,946 probes (the 136 functions at the 36 roots of
 the full circle, plus the extra run) as a grid: columns the parameter a, rows the roots h/m,
-colour the class of `zfam.ct`, with the predicted growth of the rule outlined. `map/census3-polar-v2.html` is the polar view (v1 kept; v2 draws the edge artifacts as hollow rings) (the z-circle with the predicted arcs for a chosen order,
+colour the class of `zfam.ct`, with the predicted growth of the rule outlined. `map/census3-polar-v3.html` is the polar view (v1, v2 kept; v2 draws the edge artifacts as hollow rings; v3 separates the proved layer, the arcs shaded by κ₁(m·a) with the irrational edges (j ± a₀)/m of Theorem 241, from the measured probes; data `map/edges-v2.json` with a table of κ₁) (the z-circle with the predicted arcs for a chosen order,
 the q-disc with a ray per root for a chosen z, and the edge test as a chart; data `map/edges-v1.json`).
 `map/cells-v1.json`
 is its data (one record per cell: family, a as numerator and denominator, h, m, class, κ, κ as a
