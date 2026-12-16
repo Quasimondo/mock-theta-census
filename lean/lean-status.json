@@ -2571,9 +2571,18 @@
    "label": "P192",
    "status": "partial",
    "parts": {
+    "a": "proved",
     "b": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V190.lemmaP192_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP192a.lean",
+     "line": 587,
+     "scope": "**Lemma P192 (a)** of v190."
+    },
     {
      "name": "MockTheta.V190.lemmaP192_b",
      "part": "b",
