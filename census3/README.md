@@ -35,14 +35,31 @@ F(e^{2πi·5/11}) and F(e^{2πi·6/11}) look bounded at all 19 standard roots, b
 shows them growing at roots of order 9 (X) and 11 (R, κ = 1/240). So the bounded companions
 in this family are exactly ψ₁* = F(−1) and the already known F(i), F(−ω) with their conjugates.
 
-**An exception to the rule (Claude Opus, 16 Dec 2026, found on the map below).** ψ₁ = F(1) is
+**An exception to the rule, and its explanation (Claude Opus, 16 Dec 2026).** ψ₁ = F(1) is
 bounded at q → e^{2πi·2/5} (and so at 3/5), although z⁵ = 1 there: κ = −3.6·10⁻¹⁰ ± 3.6·10⁻¹⁰,
 residual 2.9·10⁻⁸ (`zfam_results.jsonl`). At 1/3, 1/5, 1/7, 2/7, 3/7 it grows with κ = 1/240 and
-an exact law. So for z = 1 the growth at an odd root depends on h, not only on m and z^m. This is
-the only cell of F that the rule gets wrong away from the edge a₀ (22 of 1,672 classified cells
-disagree on the full circle; the other 20 lie 1/9 to 1/8 of a turn from 1). Not yet explained;
-a probe at the other roots of order 5 in `zextra.py` style, and at order 9, 11 for z = 1, would
-show whether this is a pattern in h.
+an exact law. This is the only cell of F that the rule gets wrong away from the edge a₀ (22 of
+1,672 classified cells disagree on the full circle; the other 20 lie 1/9 to 1/8 of a turn from 1).
+
+*Why (heuristic, not proved).* At q = ζe^{−t}, ζ = e^{2πih/m}, m odd, write n = jm + r. The
+exponent of ζ in q^{n(n+1)/2} is r(r+1)/2 modulo m, and a full block of the product is
+Π_{r=1}^{m}(1 + ζ^r y) = 1 + y^m. So the sum over j is the q → 1 saddle of a series in Q = q^{m²},
+and the sum over r inside a block multiplies it by the amplitude
+
+    A(h/m) = Σ_{r=0}^{m−1} ζ^{r(r+1)/2}·Π_{k=1}^{r} y(1 + ζ^k y),   y^m(1 + y^m) = 1 (the saddle).
+
+The leading growth carries the factor A. `psi1_amp.py` evaluates it: A = 0 (to 40 digits) exactly
+when 5 | m and h ≡ ±2 (mod 5), for every odd m ≤ 45 tested, and |A| ≥ 0.85 otherwise. (y^m is
+1/φ, φ the golden ratio, which is where the 5 comes from.) The same block argument with z^n in the
+terms gives the factor z^{jm}, so it is also a derivation, at this level, of the reduction from
+order m to z^m that the rule above uses.
+
+*Test of the prediction* (`psi1_probe.py`, new probes, `psi1_extra_results.jsonl`): bounded
+(κ ≈ −3·10⁻¹⁰, class Q) at 2/15, 7/15, 2/25, 3/35; growing with κ = 1/240 and an exact law at
+1/15, 4/15, 1/25, 1/35. All eight as predicted. Not checked against the literature: ψ₁ is
+Ramanujan's fifth-order mock theta function, and a statement of this kind (bounded at the roots
+of order divisible by 5 with h ≡ ±2 mod 5) may well be classical; the transformation law of
+Theorem 16 (v24) is the law at the cusp 0 only, so it does not decide this by itself.
 
 **Map.** `map/census3-map-v1.html` draws all 4,946 probes (the 136 functions at the 36 roots of
 the full circle, plus the extra run) as a grid: columns the parameter a, rows the roots h/m,
