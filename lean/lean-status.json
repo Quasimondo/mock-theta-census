@@ -2444,9 +2444,27 @@
    "label": "P189",
    "status": "partial",
    "parts": {
-    "c": "proved"
+    "b": "proved",
+    "c": "proved",
+    "d": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V189.lemmaP189_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP189bd.lean",
+     "line": 281,
+     "scope": "**Lemma P189 (b)** of v189."
+    },
+    {
+     "name": "MockTheta.V189.lemmaP189_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP189bd.lean",
+     "line": 331,
+     "scope": "**Lemma P189 (d)** of v189."
+    },
     {
      "name": "MockTheta.V189.lemmaP189_c",
      "part": "c",
