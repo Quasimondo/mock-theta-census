@@ -2395,6 +2395,24 @@
    ]
   },
   {
+   "id": "Lemma P191",
+   "v": 190,
+   "kind": "Lemma",
+   "label": "P191",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V190.lemmaP191",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP191.lean",
+     "line": 824,
+     "scope": "**Lemma P191** of v190 (the product `(z; Q)_∞` to every order)."
+    }
+   ]
+  },
+  {
    "id": "Corollary 56",
    "v": 195,
    "kind": "Corollary",
