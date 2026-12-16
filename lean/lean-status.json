@@ -3897,18 +3897,35 @@
    "v": 210,
    "kind": "Lemma",
    "label": "P238",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V210.lemmaP238_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP238.lean",
+     "line": 731,
+     "scope": "**Lemma P238 (b)**: `(u, s) ↦ ρ̂(e^{iu}, s)` is analytic on `Ω = {(u, s) : u ∉ 2πℤ, |s| < π·dist(u, 2πℤ)}`, even in `s`, and bounded on compact subsets of `Ω`."
+    },
     {
      "name": "MockTheta.V210.lemmaP238_a",
      "part": "a",
      "status": "proved",
      "file": "lean/MockTheta/LemmaP238.lean",
-     "line": 506,
+     "line": 747,
      "scope": "**Lemma P238 (a)**: `log 1/(z; Q)_∞ = Li₂(z)/(2τ) − ½·log(1 − z) + ∫₀^∞ e^{−s/τ}·ρ̂(z, s) ds`, and `|ρ̂(z, s)| ≤ |z|/(6(1 − |z|))` for `s ≥ 0`."
+    },
+    {
+     "name": "MockTheta.V210.lemmaP238",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP238.lean",
+     "line": 759,
+     "scope": "**Lemma P238**, (a) and (b)."
     }
    ]
   }

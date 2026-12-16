@@ -8,10 +8,12 @@ public import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 public import Mathlib.Analysis.SpecialFunctions.Log.Summable
 public import Mathlib.NumberTheory.ZetaValues
 public import Mathlib.Analysis.PSeries
+public import Mathlib.Analysis.Calculus.SmoothSeries
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
 import Mathlib.Tactic
 
 /-!
-# v210: Lemma P238, the remainder of `1/(z; Q)_∞` as a Laplace integral
+# v210: Lemma P238, the remainder of `1/(z; Q)_∞` as a Laplace integral; `ρ̂` holomorphic
 
 For `|z| < 1`, `Re τ > 0`, `Q = e^{−2τ}`:
 `log 1/(z; Q)_∞ = Li₂(z)/(2τ) − ½·log(1 − z) + ∫₀^∞ e^{−s/τ}·ρ̂(z, s) ds`, with
@@ -26,7 +28,7 @@ convergence (`integral_tsum_of_summable_integral_norm`). `log 1/(z; Q)_∞` is t
 
 @[expose] public section
 
-open Complex MeasureTheory Set Filter Topology
+open Complex MeasureTheory Set Filter Topology Metric
 open scoped Real
 
 noncomputable section
@@ -494,6 +496,245 @@ theorem hasProd_poch {z τ : ℂ} (hz : ‖z‖ < 1) (hτ : 0 < τ.re) :
     HasProd (fun k : ℕ ↦ 1 - z * cexp (-2 * τ) ^ k) (cexp (-logPoch z τ)) :=
   hasProd_q hz (norm_q_lt hτ)
 
+
+/-- `2πℤ ⊂ ℂ`. -/
+def S2pi : Set ℂ := range fun k : ℤ ↦ (2 * π * k : ℂ)
+
+/-- `Ω = {(u, s) : |s| < π·dist(u, 2πℤ)}`; it forces `u ∉ 2πℤ`. -/
+def Omega : Set (ℂ × ℂ) := {p | ‖p.2‖ < π * infDist p.1 S2pi}
+
+lemma isOpen_Omega : IsOpen Omega :=
+  isOpen_lt (continuous_norm.comp continuous_snd)
+    (continuous_const.mul ((continuous_infDist_pt S2pi).comp continuous_fst))
+
+/-- `g(v) = y(e^{iv})`. -/
+def gy (v : ℂ) : ℂ := yf (cexp (I * v))
+
+lemma rhoTerm_eq (u s : ℂ) (n : ℕ) : rhoTerm (cexp (I * u)) s n =
+    1 / (2 * π ^ 2 * ((n : ℂ) + 1) ^ 2) *
+      (gy (u + (1 / (π * ((n : ℂ) + 1))) * s) + gy (u + (-(1 / (π * ((n : ℂ) + 1)))) * s)) := by
+  rw [rhoTerm, gy, gy, ← Complex.exp_add, ← Complex.exp_add,
+    show I * u + I * s / (π * ((n : ℂ) + 1)) = I * (u + (1 / (π * ((n : ℂ) + 1))) * s) by ring,
+    show I * u + -(I * s / (π * ((n : ℂ) + 1))) =
+      I * (u + (-(1 / (π * ((n : ℂ) + 1)))) * s) by ring]
+
+/-- On `Ω`, `u + ts ∉ 2πℤ` for `|t| ≤ 1/π`. -/
+lemma one_sub_ne {p : ℂ × ℂ} (hp : p ∈ Omega) {t : ℂ} (ht : ‖t‖ ≤ 1 / π) :
+    1 - cexp (I * (p.1 + t * p.2)) ≠ 0 := by
+  intro h0
+  obtain ⟨n, hn⟩ := Complex.exp_eq_one_iff.1 (sub_eq_zero.1 h0).symm
+  have hv : p.1 + t * p.2 = 2 * π * n :=
+    mul_left_cancel₀ I_ne_zero (by rw [hn]; ring)
+  have hmem : p.1 + t * p.2 ∈ S2pi := ⟨n, hv.symm⟩
+  have h1 := infDist_le_dist_of_mem (x := p.1) hmem
+  rw [dist_eq_norm, show p.1 - (p.1 + t * p.2) = -(t * p.2) by ring, norm_neg, norm_mul] at h1
+  have hp' : ‖p.2‖ < π * infDist p.1 S2pi := hp
+  have : ‖t‖ * ‖p.2‖ ≤ ‖p.2‖ / π := by
+    calc ‖t‖ * ‖p.2‖ ≤ 1 / π * ‖p.2‖ := mul_le_mul_of_nonneg_right ht (norm_nonneg _)
+      _ = ‖p.2‖ / π := by ring
+  have := mul_le_mul_of_nonneg_left (h1.trans this) Real.pi_pos.le
+  rw [mul_div_cancel₀ _ Real.pi_ne_zero] at this
+  linarith
+
+/-- Uniform bounds on a compact subset of `Ω`. -/
+lemma compact_bounds {K : Set (ℂ × ℂ)} (hK : IsCompact K) (hKΩ : K ⊆ Omega) :
+    ∃ δ M : ℝ, 0 < δ ∧ ∀ p ∈ K, ∀ t : ℂ, ‖t‖ ≤ 1 / π →
+      δ ≤ ‖1 - cexp (I * (p.1 + t * p.2))‖ ∧ ‖cexp (I * (p.1 + t * p.2))‖ ≤ M := by
+  set D : Set ℂ := closedBall 0 (1 / π)
+  set L : Set ℂ := (fun q : (ℂ × ℂ) × ℂ ↦ q.1.1 + q.2 * q.1.2) '' (K ×ˢ D)
+  have hL : IsCompact L := (hK.prod (isCompact_closedBall _ _)).image (by fun_prop)
+  have hne : ∀ v ∈ L, 1 - cexp (I * v) ≠ 0 := by
+    rintro _ ⟨⟨p, t⟩, ⟨hp, ht⟩, rfl⟩
+    exact one_sub_ne (hKΩ hp) (by simpa [D] using ht)
+  obtain ⟨C, hC⟩ := hL.exists_bound_of_continuousOn (f := fun v ↦ (1 - cexp (I * v))⁻¹)
+    (ContinuousOn.inv₀ (by fun_prop) hne)
+  obtain ⟨M, hM⟩ := hL.exists_bound_of_continuousOn (f := fun v ↦ cexp (I * v)) (by fun_prop)
+  refine ⟨1 / max C 1, M, by positivity, fun p hp t ht ↦ ⟨?_, hM _ ⟨(p, t), ⟨hp, by simpa [D]
+    using ht⟩, rfl⟩⟩⟩
+  have hv : p.1 + t * p.2 ∈ L := ⟨(p, t), ⟨hp, by simpa [D] using ht⟩, rfl⟩
+  have h1 := hC _ hv
+  have h0 := hne _ hv
+  rw [norm_inv] at h1
+  have hpos : 0 < ‖1 - cexp (I * (p.1 + t * p.2))‖ := norm_pos_iff.2 h0
+  rw [div_le_iff₀ (by positivity)]
+  have : ‖1 - cexp (I * (p.1 + t * p.2))‖⁻¹ ≤ max C 1 := h1.trans (le_max_left _ _)
+  rw [inv_le_iff_one_le_mul₀ hpos] at this
+  linarith
+
+/-- `g′(v) = i·e^{iv}/(1 − e^{iv})²`. -/
+def gy' (v : ℂ) : ℂ := I * cexp (I * v) / (1 - cexp (I * v)) ^ 2
+
+lemma hasDerivAt_gy {v : ℂ} (h : 1 - cexp (I * v) ≠ 0) : HasDerivAt gy (gy' v) v := by
+  have he : HasDerivAt (fun w ↦ cexp (I * w)) (cexp (I * v) * I) v :=
+    ((hasDerivAt_id v).const_mul I).cexp.congr_deriv (by simp)
+  have := he.div ((hasDerivAt_const v (1 : ℂ)).sub he) h
+  convert this using 1
+  · funext w; simp only [gy, yf, Pi.div_apply, Pi.sub_apply]
+  · simp only [gy', Pi.sub_apply]; field_simp; ring
+
+/-- The linear map `(u, s) ↦ u + a·s`. -/
+def Lin (a : ℂ) : ℂ × ℂ →L[ℂ] ℂ :=
+  ContinuousLinearMap.fst ℂ ℂ ℂ + a • ContinuousLinearMap.snd ℂ ℂ ℂ
+
+lemma Lin_apply (a : ℂ) (p : ℂ × ℂ) : Lin a p = p.1 + a * p.2 := by
+  simp [Lin]
+
+lemma norm_Lin_le (a : ℂ) : ‖Lin a‖ ≤ 1 + ‖a‖ := by
+  refine (ContinuousLinearMap.opNorm_le_bound _ (by positivity) fun p ↦ ?_)
+  rw [Lin_apply]
+  calc ‖p.1 + a * p.2‖ ≤ ‖p.1‖ + ‖a‖ * ‖p.2‖ := by
+        rw [← norm_mul]; exact norm_add_le _ _
+    _ ≤ ‖p‖ + ‖a‖ * ‖p‖ := by
+        gcongr; exacts [norm_fst_le p, norm_snd_le p]
+    _ = (1 + ‖a‖) * ‖p‖ := by ring
+
+lemma norm_coef_le (n : ℕ) : ‖(1 : ℂ) / (π * ((n : ℂ) + 1))‖ ≤ 1 / π := by
+  rw [show (1 : ℂ) / (π * ((n : ℂ) + 1)) = ((1 / (π * ((n : ℝ) + 1)) : ℝ) : ℂ) by push_cast; rfl,
+    norm_real, Real.norm_of_nonneg (by positivity)]
+  exact one_div_le_one_div_of_le Real.pi_pos (le_mul_of_one_le_right Real.pi_pos.le
+    (by have := (Nat.cast_nonneg n : (0 : ℝ) ≤ n); linarith))
+
+/-- The `n`-th term as a function on `ℂ²`. -/
+def fT (n : ℕ) (p : ℂ × ℂ) : ℂ := rhoTerm (cexp (I * p.1)) p.2 n
+
+/-- Its derivative. -/
+def fT' (n : ℕ) (p : ℂ × ℂ) : ℂ × ℂ →L[ℂ] ℂ :=
+  (1 / (2 * π ^ 2 * ((n : ℂ) + 1) ^ 2)) •
+    (gy' (p.1 + (1 / (π * ((n : ℂ) + 1))) * p.2) • Lin (1 / (π * ((n : ℂ) + 1))) +
+      gy' (p.1 + (-(1 / (π * ((n : ℂ) + 1)))) * p.2) • Lin (-(1 / (π * ((n : ℂ) + 1)))))
+
+lemma hasFDerivAt_pair {p : ℂ × ℂ} (hp : p ∈ Omega) {a : ℂ} (ha : ‖a‖ ≤ 1 / π) :
+    HasFDerivAt (fun q : ℂ × ℂ ↦ gy (q.1 + a * q.2)) (gy' (p.1 + a * p.2) • Lin a) p := by
+  have hL : HasFDerivAt (fun q : ℂ × ℂ ↦ q.1 + a * q.2) (Lin a) p :=
+    (Lin a).hasFDerivAt.congr_of_eventuallyEq (Eventually.of_forall fun q ↦ (Lin_apply a q).symm)
+  exact HasDerivAt.comp_hasFDerivAt (h₂ := gy) (f := fun q : ℂ × ℂ ↦ q.1 + a * q.2) p
+    (hasDerivAt_gy (one_sub_ne hp ha)) hL
+
+lemma hasFDerivAt_fT {p : ℂ × ℂ} (hp : p ∈ Omega) (n : ℕ) : HasFDerivAt (fT n) (fT' n p) p := by
+  have ha := norm_coef_le n
+  have ha' : ‖-(1 / (π * ((n : ℂ) + 1)))‖ ≤ 1 / π := by rw [norm_neg]; exact ha
+  have h := ((hasFDerivAt_pair hp ha).add (hasFDerivAt_pair hp ha')).const_mul
+    (1 / (2 * π ^ 2 * ((n : ℂ) + 1) ^ 2))
+  have hf : fT n = fun q : ℂ × ℂ ↦ 1 / (2 * π ^ 2 * ((n : ℂ) + 1) ^ 2) *
+      (gy (q.1 + (1 / (π * ((n : ℂ) + 1))) * q.2) +
+        gy (q.1 + (-(1 / (π * ((n : ℂ) + 1)))) * q.2)) := by
+    funext q; rw [fT, rhoTerm_eq]
+  rw [hf]; exact h
+
+lemma norm_coef2 (n : ℕ) : ‖(1 : ℂ) / (2 * π ^ 2 * ((n : ℂ) + 1) ^ 2)‖ =
+    1 / (2 * π ^ 2 * ((n : ℝ) + 1) ^ 2) := by
+  rw [show (1 : ℂ) / (2 * π ^ 2 * ((n : ℂ) + 1) ^ 2) =
+    ((1 / (2 * π ^ 2 * ((n : ℝ) + 1) ^ 2) : ℝ) : ℂ) by push_cast; rfl, norm_real,
+    Real.norm_of_nonneg (by positivity)]
+
+/-- Bounds for one term and its derivative on a compact subset of `Ω`. -/
+lemma term_bounds {K : Set (ℂ × ℂ)} {δ M : ℝ} (hδ : 0 < δ)
+    (hb : ∀ p ∈ K, ∀ t : ℂ, ‖t‖ ≤ 1 / π →
+      δ ≤ ‖1 - cexp (I * (p.1 + t * p.2))‖ ∧ ‖cexp (I * (p.1 + t * p.2))‖ ≤ M)
+    {p : ℂ × ℂ} (hp : p ∈ K) (n : ℕ) :
+    ‖fT n p‖ ≤ 1 / (2 * π ^ 2 * ((n : ℝ) + 1) ^ 2) * (2 * (M / δ)) ∧
+      ‖fT' n p‖ ≤ 1 / (2 * π ^ 2 * ((n : ℝ) + 1) ^ 2) * (2 * (M / δ ^ 2 * (1 + 1 / π))) := by
+  have ha := norm_coef_le n
+  have ha' : ‖-(1 / (π * ((n : ℂ) + 1)))‖ ≤ 1 / π := by rw [norm_neg]; exact ha
+  have hg : ∀ t : ℂ, ‖t‖ ≤ 1 / π → ‖gy (p.1 + t * p.2)‖ ≤ M / δ ∧
+      ‖gy' (p.1 + t * p.2)‖ ≤ M / δ ^ 2 := by
+    intro t ht
+    obtain ⟨h1, h2⟩ := hb p hp t ht
+    have hM : 0 ≤ M := (norm_nonneg _).trans h2
+    constructor
+    · rw [gy, yf, norm_div]
+      exact div_le_div₀ hM h2 hδ h1
+    · rw [gy', norm_div, norm_mul, norm_I, one_mul, norm_pow]
+      exact div_le_div₀ hM h2 (by positivity) (pow_le_pow_left₀ hδ.le h1 2)
+  obtain ⟨g1, g1'⟩ := hg _ ha
+  obtain ⟨g2, g2'⟩ := hg _ ha'
+  have hc := norm_coef2 n
+  constructor
+  · rw [fT, rhoTerm_eq, norm_mul, hc]
+    gcongr
+    calc _ ≤ ‖gy (p.1 + 1 / (π * ((n : ℂ) + 1)) * p.2)‖ +
+          ‖gy (p.1 + -(1 / (π * ((n : ℂ) + 1))) * p.2)‖ := norm_add_le _ _
+      _ ≤ M / δ + M / δ := add_le_add g1 g2
+      _ = _ := by ring
+  · rw [fT', norm_smul, hc]
+    gcongr
+    have l1 := norm_Lin_le (1 / (π * ((n : ℂ) + 1)))
+    have l2 := norm_Lin_le (-(1 / (π * ((n : ℂ) + 1))))
+    calc _ ≤ ‖gy' (p.1 + 1 / (π * ((n : ℂ) + 1)) * p.2) • Lin (1 / (π * ((n : ℂ) + 1)))‖ +
+          ‖gy' (p.1 + -(1 / (π * ((n : ℂ) + 1))) * p.2) • Lin (-(1 / (π * ((n : ℂ) + 1))))‖ :=
+          norm_add_le _ _
+      _ ≤ M / δ ^ 2 * (1 + 1 / π) + M / δ ^ 2 * (1 + 1 / π) := by
+          rw [norm_smul, norm_smul]
+          gcongr
+          · exact (norm_nonneg _).trans g1'
+          · exact l1.trans (by linarith)
+          · exact (norm_nonneg _).trans g2'
+          · exact l2.trans (by linarith)
+      _ = _ := by ring
+
+/-- **Lemma P238 (b)**, holomorphy: `(u, s) ↦ ρ̂(e^{iu}, s)` is complex-differentiable on `Ω`. -/
+theorem rhoHat_differentiableOn :
+    DifferentiableOn ℂ (fun p : ℂ × ℂ ↦ rhoHat (cexp (I * p.1)) p.2) Omega := by
+  intro p0 hp0
+  obtain ⟨ε, hε, hball⟩ := Metric.isOpen_iff.1 isOpen_Omega p0 hp0
+  have hcb : closedBall p0 (ε / 2) ⊆ Omega :=
+    (closedBall_subset_ball (by linarith)).trans hball
+  obtain ⟨δ, M, hδ, hb⟩ := compact_bounds (isCompact_closedBall p0 (ε / 2)) hcb
+  have hu : Summable fun n : ℕ ↦
+      1 / (2 * π ^ 2 * ((n : ℝ) + 1) ^ 2) * (2 * (M / δ ^ 2 * (1 + 1 / π))) :=
+    (summable_inv_sq.mul_left (1 / (2 * π ^ 2))).mul_right (2 * (M / δ ^ 2 * (1 + 1 / π)))
+      |>.congr fun n ↦ by
+        have : (n : ℝ) + 1 ≠ 0 := by positivity
+        field_simp
+  have hu0 : Summable fun n : ℕ ↦ 1 / (2 * π ^ 2 * ((n : ℝ) + 1) ^ 2) * (2 * (M / δ)) :=
+    (summable_inv_sq.mul_left (1 / (2 * π ^ 2))).mul_right (2 * (M / δ)) |>.congr fun n ↦ by
+      have : (n : ℝ) + 1 ≠ 0 := by positivity
+      field_simp
+  have hsub : ball p0 (ε / 2) ⊆ closedBall p0 (ε / 2) := ball_subset_closedBall
+  have hD := hasFDerivAt_tsum_of_isPreconnected (f := fT) (f' := fT') hu isOpen_ball
+    (convex_ball p0 (ε / 2)).isPreconnected
+    (fun n x hx ↦ hasFDerivAt_fT (hcb (hsub hx)) n)
+    (fun n x hx ↦ (term_bounds hδ hb (hsub hx) n).2) (mem_ball_self (by linarith))
+    (Summable.of_norm_bounded hu0 fun n ↦ (term_bounds hδ hb (hsub (mem_ball_self
+      (by linarith))) n).1)
+    (mem_ball_self (by linarith))
+  exact hD.differentiableAt.differentiableWithinAt
+
+/-- **Lemma P238 (b)**, boundedness on compact subsets of `Ω`. -/
+theorem rhoHat_bdd {K : Set (ℂ × ℂ)} (hK : IsCompact K) (hKΩ : K ⊆ Omega) :
+    ∃ C : ℝ, ∀ p ∈ K, ‖rhoHat (cexp (I * p.1)) p.2‖ ≤ C := by
+  obtain ⟨δ, M, hδ, hb⟩ := compact_bounds hK hKΩ
+  have hu0 : Summable fun n : ℕ ↦ 1 / (2 * π ^ 2 * ((n : ℝ) + 1) ^ 2) * (2 * (M / δ)) :=
+    (summable_inv_sq.mul_left (1 / (2 * π ^ 2))).mul_right (2 * (M / δ)) |>.congr fun n ↦ by
+      have : (n : ℝ) + 1 ≠ 0 := by positivity
+      field_simp
+  exact ⟨_, fun p hp ↦ tsum_of_norm_bounded hu0.hasSum fun n ↦ (term_bounds hδ hb hp n).1⟩
+
+/-- **Lemma P238 (b)**, evenness in `s`. -/
+theorem rhoHat_even (z s : ℂ) : rhoHat z (-s) = rhoHat z s := by
+  refine tsum_congr fun n ↦ ?_
+  rw [rhoTerm, rhoTerm, show I * -s / (π * ((n : ℂ) + 1)) = -(I * s / (π * ((n : ℂ) + 1))) by
+    ring, neg_neg, add_comm (yf _)]
+
+/-- **Lemma P238 (b)**: `(u, s) ↦ ρ̂(e^{iu}, s)` is analytic on
+`Ω = {(u, s) : u ∉ 2πℤ, |s| < π·dist(u, 2πℤ)}`, even in `s`, and bounded on compact subsets of `Ω`.
+
+Scope: `Ω` is `{(u, s) ∈ ℂ² : |s| < π·infDist(u, 2πℤ)}` (`Omega`), which forces `u ∉ 2πℤ`.
+"Analytic" is stated as holomorphic: complex-differentiable on the open set `Ω ⊂ ℂ²`
+(`DifferentiableOn ℂ`); that this is analyticity in two variables is classical and not used
+here. The proof is the addendum's (the terms are `O(1/n²)` uniformly on compact subsets), with
+the derivatives of the terms bounded the same way (`hasFDerivAt_tsum_of_isPreconnected`); the
+bounds `|1 − e^{i(u ± s/(πn))}| ≥ δ` on a compact set come from compactness, not from an
+explicit formula. Evenness holds for every `z`, `s`.
+
+[formalises: v210 Lemma P238 (b)] -/
+theorem lemmaP238_b :
+    DifferentiableOn ℂ (fun p : ℂ × ℂ ↦ rhoHat (cexp (I * p.1)) p.2) Omega ∧
+    (∀ z s : ℂ, rhoHat z (-s) = rhoHat z s) ∧
+    ∀ K : Set (ℂ × ℂ), IsCompact K → K ⊆ Omega →
+      ∃ C : ℝ, ∀ p ∈ K, ‖rhoHat (cexp (I * p.1)) p.2‖ ≤ C :=
+  ⟨rhoHat_differentiableOn, rhoHat_even, fun _ hK hKΩ ↦ rhoHat_bdd hK hKΩ⟩
+
 /-- **Lemma P238 (a)**: `log 1/(z; Q)_∞ = Li₂(z)/(2τ) − ½·log(1 − z) + ∫₀^∞ e^{−s/τ}·ρ̂(z, s) ds`,
 and `|ρ̂(z, s)| ≤ |z|/(6(1 − |z|))` for `s ≥ 0`.
 
@@ -509,6 +750,23 @@ theorem lemmaP238_a {z τ : ℂ} (hz : ‖z‖ < 1) (hτ : 0 < τ.re) :
       ∫ s in Ioi (0 : ℝ), cexp (-(s : ℂ) / τ) * rhoHat z s ∧
     ∀ s : ℝ, ‖rhoHat z s‖ ≤ ‖z‖ / (6 * (1 - ‖z‖)) :=
   ⟨hasProd_poch hz hτ, logPoch_eq hz hτ, norm_rhoHat_le hz⟩
+
+/-- **Lemma P238**, (a) and (b).
+
+Scope: as in `lemmaP238_a` and `lemmaP238_b`.
+
+[formalises: v210 Lemma P238] -/
+theorem lemmaP238 :
+    (∀ z τ : ℂ, ‖z‖ < 1 → 0 < τ.re →
+      HasProd (fun k : ℕ ↦ 1 - z * cexp (-2 * τ) ^ k) (cexp (-logPoch z τ)) ∧
+      logPoch z τ = Li2 z / (2 * τ) - log (1 - z) / 2 +
+        ∫ s in Ioi (0 : ℝ), cexp (-(s : ℂ) / τ) * rhoHat z s ∧
+      ∀ s : ℝ, ‖rhoHat z s‖ ≤ ‖z‖ / (6 * (1 - ‖z‖))) ∧
+    (DifferentiableOn ℂ (fun p : ℂ × ℂ ↦ rhoHat (cexp (I * p.1)) p.2) Omega ∧
+    (∀ z s : ℂ, rhoHat z (-s) = rhoHat z s) ∧
+    ∀ K : Set (ℂ × ℂ), IsCompact K → K ⊆ Omega →
+      ∃ C : ℝ, ∀ p ∈ K, ‖rhoHat (cexp (I * p.1)) p.2‖ ≤ C) :=
+  ⟨fun _ _ hz hτ ↦ lemmaP238_a hz hτ, lemmaP238_b⟩
 
 end MockTheta.V210
 
