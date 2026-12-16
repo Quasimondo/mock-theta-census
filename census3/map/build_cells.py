@@ -5,6 +5,7 @@ Cells at (m-h)/m are read off the conjugate parameter at h/m, as in zreport.py."
 import json, sys
 from fractions import Fraction
 sys.argv = sys.argv[:1]
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.dirname(__import__("os").path.abspath(__file__))))
 import probe
 from zfam import ct
 
