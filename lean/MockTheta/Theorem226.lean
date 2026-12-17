@@ -333,9 +333,9 @@ theorem theorem226 (j : ℕ) {y0 : ℂ} (h0 : y0 ≠ 0) (h2 : y0 ≠ -2) :
 [formalises: v213 Corollary 75 (the identities a_j = α_j and b_j = β_j)]
 
 Scope: `α_j`, `β_j` are taken in the form of the addendum's notation paragraph, through the recipe
-(S) (`aS`). The parts (a) to (c) of the corollary, that the series `M` and `W` of the cited
-theorems are those of the note, are these identities substituted into the earlier statements; they
-are not restated. -/
+(S) (`aS`). The parts (a) to (c) of the corollary, these identities substituted into the earlier
+statements, are `corollary75_a`, `corollary75_b`, `corollary75_c` (`MockTheta/Corollary75.lean`).
+-/
 theorem corollary75 (j : ℕ) :
     aP j = 2 ^ j * aS (1 / 2) (1 / 4) (((√5 - 1) / 2 : ℝ) : ℂ) j ∧
       bP j = 2 ^ j * aS (1 / 2) (1 / 4) (cexp (-(2 * π / 3 * I))) j := by

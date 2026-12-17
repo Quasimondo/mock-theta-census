@@ -400,6 +400,9 @@ Each stage uses only what the earlier stages provide.
    Corollary 76, the fields: `a_j ∈ ℚ` or `ℚ·√5`, `b_j ∈ ℚ` or `ℚ·√−3` by the parity of `j`, through
    conjugate pairs `(c + e·r, c − e·r)`, which the recipe (S) preserves
    (`MockTheta/Corollary76.lean`).
+   Corollary 75 (a) to (c): Theorems 197, 198 of v190, Theorem 221 and Corollary 73 of v210 restated
+   with the coefficients `α_j`, `β_j` of the note, and Corollary 50 of v190 (proved here from Lemma
+   P192 at `σ = 0`) with them (`MockTheta/Corollary75.lean`).
    Lemma P224 and Corollary 65 of v203, the formal Bailey transform (`MockTheta/LemmaP224.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,

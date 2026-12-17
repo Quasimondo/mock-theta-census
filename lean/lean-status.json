@@ -2529,6 +2529,24 @@
    ]
   },
   {
+   "id": "Corollary 50",
+   "v": 190,
+   "kind": "Corollary",
+   "label": "50",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V213.corollary50",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary75.lean",
+     "line": 99,
+     "scope": "**Corollary 50** of v190: for every `J`, as `t → 0+`, `Σ_n (−1)ⁿOE(n)e^{−nt} = (2/√3)^{1/2}·Re[(1 + i)e^{iV/(2t)}Σ_{j<J} b_jt^j] + O(t^J)` and `Σ_n OE(n)e^{−nt} = (2/√5)^{1/2}e^{π²/(20t)}(Σ_{j<J} a_jt^j + O(t^J))`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P190",
    "v": 190,
    "kind": "Lemma",
@@ -4614,9 +4632,36 @@
    "label": "75",
    "status": "partial",
    "parts": {
+    "a": "proved",
+    "b, for Theorems 197, 198, 221 and Corollary 73": "proved",
+    "c": "proved",
     "the identities a_j = α_j and b_j = β_j": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V213.corollary75_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary75.lean",
+     "line": 48,
+     "scope": "**Corollary 75 (a)**: Lemma P193 (ii) of v190 for every `j`, `a_j = α_j` and `b_j = β_j`."
+    },
+    {
+     "name": "MockTheta.V213.corollary75_b",
+     "part": "b, for Theorems 197, 198, 221 and Corollary 73",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary75.lean",
+     "line": 65,
+     "scope": "**Corollary 75 (b)**: Theorems 197, 198 of v190 and Theorem 221, Corollary 73 of v210 with the series `M` and `W` of the note (the coefficients `α_j`, `β_j`)."
+    },
+    {
+     "name": "MockTheta.V213.corollary75_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary75.lean",
+     "line": 163,
+     "scope": "**Corollary 75 (c)**: Corollary 50 of v190 with the coefficients `α_j`, `β_j` of the note, so the formal expansions of v45 at `q = 1` and `q = −1` are asymptotic expansions to every order."
+    },
     {
      "name": "MockTheta.V213.corollary75",
      "part": "the identities a_j = α_j and b_j = β_j",

@@ -150,3 +150,4 @@ public import MockTheta.LemmaP252e
 public import MockTheta.LemmaP252f
 public import MockTheta.Theorem226
 public import MockTheta.Corollary76
+public import MockTheta.Corollary75
