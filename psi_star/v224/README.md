@@ -16,4 +16,4 @@ Parts:
 
 `run_log.txt` is the complete output (12 checks, "all checks passed: True").
 - `check_v224.py` (Claude Opus, 14 Dec 2026): independent check; output in `run_log_check_v224.txt`.
-- `check_kksw_reading.py` (Claude Opus, 17 Dec 2026): checks made while reading arXiv:2607.01210 (identity (36) as printed fails; the end of the major arc); output in `run_log_check_kksw_reading.txt`.
+- `check_kksw_reading.py` (Claude Opus, 17 Dec 2026): checks made while reading arXiv:2607.01210 (identity (36) as printed fails, its corrected form holds to q^400; the end of the major arc); output in `run_log_check_kksw_reading.txt`.

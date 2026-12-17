@@ -1,7 +1,8 @@
 A. (36) as printed: (-q;q)_inf v3 = v5 w + 2D to q^400 holds: False ; first failing powers [0, 1, 2, 4, 5]
    lhs [1, 0, 2, 1, 2, 1, 4, 5]  rhs [3, -1, 3, 1, 3, 2, 6, 7]
+A'. corrected (36): (-q;q)_inf v3 = v5 w - 2 sum_n q^{n(n+1)/2}/(q;q)_n sum_{m>=1} (-1)^m q^{m(m+1)/2+nm}/(q^{2n+2};q^2)_m, exactly to q^400: True
    w begins [1, -1, 1, 0, 0, -1, 0, 1, 0, 0, 0, 0, -1, 0, 0, 1]
    v5 begins [1, -1, 0, 0, 0, 0, -1, 1, -1, 1, -1, 2, -2, 2, -2, 2]
 B. end of major arc: Re(W/z+nz)/sqrt(Vn) = 0.971404520791031682933896241403 (main term 1, additive error 1/2)
-C. eps=0.2: (-q;q)v3=3.488009e+01  2D=5.378177e+01  v5*w=5.536366e-02  v5=8.118e-02  e^{-pi^2/(20eps)}=8.480e-02
-C. eps=0.1: (-q;q)v3=2.120400e+03  2D=3.223013e+03  v5*w=4.612366e-03  v5=6.841e-03  e^{-pi^2/(20eps)}=7.192e-03
+C. eps=0.2: (-q;q)v3=3.488009e+01  -2D'=3.482473e+01  v5*w=5.536366e-02  v5=8.118e-02  (-q;q)_inf=4.356e+01
+C. eps=0.1: (-q;q)v3=2.120400e+03  -2D'=2.120395e+03  v5*w=4.612366e-03  v5=6.841e-03  (-q;q)_inf=2.650e+03

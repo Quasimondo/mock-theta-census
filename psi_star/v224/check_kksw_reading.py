@@ -4,7 +4,10 @@ A. identity (36) as printed, exactly as power series to q^N. It FAILS (q^0: 1 vs
    other quadratic exponents; signs; coefficient of D free) found no form that holds
    (/tmp scripts, not kept; recorded in docs/library.md).
 B. the end of their major arc: exponent of |e^{W/z+nz}| at z = sqrt(|W|/n)-arc ends, W = iV/2.
-C. size of the three terms of (36) at q = e^{-eps}: does (36) see v5 near q = 1?
+A'. the corrected form, found by a search for linear relations (Opus, 17 Dec 2026):
+   (-q;q)_inf v3 = v5 w - 2 D', D' = sum_n q^{n(n+1)/2}/(q;q)_n sum_{m>=1} (-1)^m q^{m(m+1)/2+nm}/(q^{2n+2};q^2)_m;
+   w = sum (-1)^n q^{n(n+1)/2}/(-q;q)_n is Entry 9.4.2 of Andrews-Berndt I (a = 1 in Entry 9.4.1).
+C. size of the three terms of the corrected (36) at q = e^{-eps}: does it see v5 near q = 1?
 """
 from mpmath import mp, mpf, sqrt, pi, clsin, exp, nsum, inf
 N = 400
@@ -67,11 +70,24 @@ while n*(n+1)//2 <= N:
         m += 1
     D = add(D, mul(mul(mono(n*(n+1)//2), qn), inner))
     n += 1
+# corrected double sum: (q^{n+1};q)_m (-q^{n+1};q)_m = (q^{2n+2};q^2)_m, inner sum from m >= 1
+Ds = [0]*(N+1); n = 0
+while n*(n+1)//2 + 1 + n <= N:
+    qn = inv(poch(lambda k: add(one, mono(k+1), -1), n))
+    inner = [0]*(N+1); m = 1
+    while n*(n+1)//2 + m*(m+1)//2 + n*m <= N:
+        den = poch(lambda k: add(one, mono(2*n+2+2*k), -1), m)
+        inner = add(inner, mul(mono(m*(m+1)//2 + n*m, (-1)**m), inv(den)))
+        m += 1
+    Ds = add(Ds, mul(mul(mono(n*(n+1)//2), qn), inner))
+    n += 1
 lhs = mul(mq, v3)
 rhs = add(mul(v5, w), [2*x for x in D])
 bad = [i for i in range(N+1) if lhs[i] != rhs[i]]
 print("A. (36) as printed: (-q;q)_inf v3 = v5 w + 2D to q^%d holds:" % N, not bad, "; first failing powers", bad[:5])
 print("   lhs", [int(x) for x in lhs[:8]], " rhs", [int(x) for x in rhs[:8]])
+okc = lhs == add(mul(v5, w), [-2*x for x in Ds])
+print("A'. corrected (36): (-q;q)_inf v3 = v5 w - 2 sum_n q^{n(n+1)/2}/(q;q)_n sum_{m>=1} (-1)^m q^{m(m+1)/2+nm}/(q^{2n+2};q^2)_m, exactly to q^%d:" % N, okc)
 print("   w begins", w[:16]); print("   v5 begins", v5[:16])
 mp.dps = 30
 V = 2*clsin(2, pi/3)
@@ -79,4 +95,4 @@ print("B. end of major arc: Re(W/z+nz)/sqrt(Vn) =", sqrt(2)/3 + mpf(1)/2, "(main
 for eps in [mpf('0.2'), mpf('0.1')]:  # q^400 truncation is negligible only here
     q = exp(-eps)
     ev = lambda a: sum(mpf(x)*q**i for i, x in enumerate(a))
-    print("C. eps=%s: (-q;q)v3=%.6e  2D=%.6e  v5*w=%.6e  v5=%.3e  e^{-pi^2/(20eps)}=%.3e" % (eps, ev(lhs), 2*ev(D), ev(mul(v5, w)), ev(v5), exp(-pi**2/(20*eps))))
+    print("C. eps=%s: (-q;q)v3=%.6e  -2D'=%.6e  v5*w=%.6e  v5=%.3e  (-q;q)_inf=%.3e" % (eps, ev(lhs), -2*ev(Ds), ev(mul(v5, w)), ev(v5), ev(mq)))
