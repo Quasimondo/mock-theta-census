@@ -147,3 +147,4 @@ public import MockTheta.LemmaP252b
 public import MockTheta.LemmaP252c
 public import MockTheta.LemmaP252d
 public import MockTheta.LemmaP252e
+public import MockTheta.LemmaP252f

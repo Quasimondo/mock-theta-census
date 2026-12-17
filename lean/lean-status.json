@@ -4626,6 +4626,26 @@
    ]
   },
   {
+   "id": "Lemma P252",
+   "v": 213,
+   "kind": "Lemma",
+   "label": "P252",
+   "status": "partial",
+   "parts": {
+    "b, the case A = ½, B = ¼": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V213.P252.lemmaP252_half",
+     "part": "b, the case A = ½, B = ¼",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP252f.lean",
+     "line": 347,
+     "scope": "**Lemma P252 (b)** for `A = ½`, `B = ¼`: for `0 < w₀ < 1`, `s = w₀e^L` and `y = (1 − w₀)/w₀`, `g_s(h/2) = e^{Ψ*/h}·K·(Σ_{j<J} a_j(½, ¼; y)h^j + O(h^J))` as `h → 0+`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P254",
    "v": 213,
    "kind": "Lemma",

@@ -392,7 +392,8 @@ Each stage uses only what the earlier stages provide.
    Part 4: the Taylor series of the phase and the amplitude in `x₀e^{−v}` are the recipe (S)
    in `−v`, so `lapCoef = e^{g(0)}·a_j(½, ¼; y)` (`MockTheta/LemmaP252d.lean`). Part 5: the
    amplitude expansion near `μ*` and Lemma P190 on `[μ* − μ*/4, μ* + μ*/4]`
-   (`MockTheta/LemmaP252e.lean`).
+   (`MockTheta/LemmaP252e.lean`). Part 6: the assembly, Lemma P252 (b) for `A = ½`, `B = ¼`
+   (`MockTheta/LemmaP252f.lean`).
    Lemma P224 and Corollary 65 of v203, the formal Bailey transform (`MockTheta/LemmaP224.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
