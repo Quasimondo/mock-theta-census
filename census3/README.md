@@ -71,7 +71,7 @@ normalisation κ = c·m²/4π²), which is the reduction from order m to z^m, no
 than as a class pattern. Every probe from m·a = 0.111 on is bounded (a slightly negative fitted κ there
 is the decaying saddle term). Within about 0.01 of a₀ the probes time out at 300 s (growth too weak to
 separate), so the edge is bracketed, between 0.099 and 0.111 at order 1 and similarly at the other orders,
-with a₀ = 0.10737 inside, and not hit directly. The saddle formula is proved in `docs/addendum-v231.md` (Theorems 241, 242: odd and even order); the zeros of the amplitude A are still numerical.
+with a₀ = 0.10737 inside, and not hit directly. The saddle formula is proved in `docs/addendum-v231.md` (Theorems 241, 242: odd and even order); the zeros of the amplitude A at z = 1 are proved in `docs/addendum-v233.md` (exactly 5 | m, h ≡ ±2 mod 5; ψ₁ bounded exactly there); for z ≠ 1 they are open.
 
 **Map.** `map/census3-map-v1.html` draws all 4,946 probes (the 136 functions at the 36 roots of
 the full circle, plus the extra run) as a grid: columns the parameter a, rows the roots h/m,

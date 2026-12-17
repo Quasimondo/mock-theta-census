@@ -1,6 +1,6 @@
 # A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group
 
-**Research announcement. Draft v4, 17 December 2026.** (New against v3 of 6 December: §7, the growth along the radius at every root of unity, Theorems 7 and 8. Sections 1 to 6 are unchanged.)
+**Research announcement. Draft v5, 17 December 2026.** (New against v3 of 6 December: §7, the growth along the radius at every root of unity, Theorems 7, 8 and 9. Sections 1 to 6 are unchanged.)
 
 Mario Klingemann (direction), with AI models: the proofs were written by Claude Fable 5.2 (Anthropic); the numerical statements were rechecked by a second model, Claude Opus 5.5, with separate code, in several adversarial rounds whose reports are in the repository.
 
@@ -22,7 +22,7 @@ contains Ramanujan's fifth-order mock theta functions $\psi_1,\psi_0$ ($y=-q$; $
 
 1. **An exact formula.** Every member is a state integral of Faddeev's quantum dilogarithm plus state integrals times the same family at the dual point.
 2. **A volume rule.** For $|z|=1$, $z\ne1$, the growth of $\mathfrak{F}(z,-q;q)$ at the roots of unity $q=e^{2\pi i/X}$, $X$ even, is $\mathrm{Vol}(z)/2\pi$, where $\mathrm{Vol}(z)$ is the volume of the ideal tetrahedron with shape $W$, $W^2+W=1/z$. At $z=-1$ this is the regular ideal tetrahedron; at $z=1$ the volume is 0.
-3. **Every root of unity.** Along the radius to a root of unity of odd order $m$, $\mathfrak{F}(z,-q;q)$ grows like $t^{-1/2}e^{R/(m^2t)}$ exactly when $z^m$ is closer to 1 than $a_0=0.10737$ of a turn (apart from the zeros of an explicit amplitude), and is bounded otherwise; $R$ is the real part of the saddle value of one dilogarithm potential, whose imaginary part is $\pm\mathrm{Vol}(z^m)$. At even order the function tends to the finite sum of the volume rule.
+3. **Every root of unity.** Along the radius to a root of unity of odd order $m$, $\mathfrak{F}(z,-q;q)$ grows like $t^{-1/2}e^{R/(m^2t)}$ exactly when $z^m$ is closer to 1 than $a_0=0.10737$ of a turn (apart from the zeros of an explicit amplitude; at $z=1$ these are the roots with $5\mid m$ and $h\equiv\pm2\pmod 5$), and is bounded otherwise; $R$ is the real part of the saddle value of one dilogarithm potential, whose imaginary part is $\pm\mathrm{Vol}(z^m)$. At even order the function tends to the finite sum of the volume rule.
 4. **The classical laws as the endpoint.** At $z=1$ and $z=q$ the exact formula becomes the transformation laws of $\psi_1,\psi_0,f_1,f_0$ of Zwegers and Gordon–McIntosh: the state integrals become entries of the S-matrix of the Rogers–Ramanujan functions, and the kernel integral becomes the Mordell integral.
 5. **The modular group.** $(1,F(z),F(zq))$ is the first row of a $3\times3$ matrix of q-series that transforms under $\Gamma_0(2)$ with a cocycle of state integrals, holomorphic on a cut plane, with $z$ as a continuous Jacobi variable. With $y$ free, one frame transforms under the generators $S$ and $T$ of $\mathrm{SL}_2(\mathbb{Z})$, with two Jacobi variables.
 
@@ -164,9 +164,25 @@ F(z;\zeta e^{-t})=\sum_{n<m/2}z^n\,\zeta^{n(n+1)/2}\,(-\zeta;\zeta)_n+O(t).
 
 So at a root of unity of odd order $m$ the function $F(z;\cdot)$ grows along the radius on $m$ arcs of the $z$-circle, of half-width $a_0/m$ around the $m$-th roots of unity, except at the zeros of the amplitude $A$, and is bounded outside their closures. At even order it does not grow for any $z$, and its radial limit is the finite sum of Theorem 3 (there for $h=1$), whose size for large order is given by the volume. One saddle value carries both rules: its imaginary part is the rate of Theorem 3, its real part the rate of Theorem 7.
 
-At $z=1$ the function is $\psi_1$ and Theorem 7 gives the growth $t^{-1/2}e^{\pi^2/(60m^2t)}$ at odd $m$ whenever $A\ne0$. Numerically (odd $m\le45$) $A$ vanishes at $z=1$ exactly when $5\mid m$ and $h\equiv\pm2\pmod 5$, and there $\psi_1$ stays bounded. This is not proved here; Theorem 7 only removes the leading term at a zero of $A$.
+At $z=1$ the function is $\psi_1$, and the zeros of the amplitude are known. Let $s_j=\sin(j\pi/5)$.
 
-The proof does not use the state integrals. With $n=jm+r$ the terms of the series are an analytic function of $j$; the sum over $j$ is one integral plus two kernel integrals that are exponentially small; and the real part of the potential is concave along horizontal lines, so the saddle is the only maximum on its line. There is no computer-assisted step. Theorem 8 is elementary: at even order the factor $1+q^{m/2}$ of $(-q;q)_n$ vanishes at the root.
+**Theorem 9** ($z=1$; proved, given the classical laws of Theorem 4). Let $m$ be odd and $\zeta=e^{2\pi ih/m}$. As $t\to0^+$,
+
+```math
+\psi_1(\zeta e^{-t})=E(t)\,c_{h/m}+O(1),\qquad |E(t)|=\Big(\frac{\pi}{mt}\Big)^{1/2}e^{\pi^2/(60m^2t)}\,(1+O(t)),
+```
+
+where $c_{h/m}$ is an entry of the Rogers–Ramanujan representation of the modular group at a matrix with the lower left entry $m$, and
+
+```math
+|c_{h/m}|=\begin{cases}\tfrac{2}{\sqrt5}\,s_2=0.8507&m\equiv\pm1\pmod 5,\\[2pt]\tfrac{2}{\sqrt5}\,s_1=0.5257&m\equiv\pm2\pmod 5,\\[2pt]1&5\mid m,\ h\equiv\pm1\pmod 5,\\[2pt]0&5\mid m,\ h\equiv\pm2\pmod 5.\end{cases}
+```
+
+So $\psi_1$ is bounded along the radius at a root of unity of odd order exactly when $5\mid m$ and $h\equiv\pm2\pmod 5$. The amplitude of Theorem 7 at $z=1$ satisfies $|\mathfrak{g}\,A|=(m/2)^{1/2}\,|c_{h/m}|/(\tfrac{2}{\sqrt5}s_2)$; in particular $A=0$ exactly at these roots. For $\psi_0(q)=q\,F(q;q)$ the same holds with the first two lines of the table exchanged and the last two exchanged.
+
+The error in Theorem 9 is $O(1)$, not a relative error. The proof chains the law of Theorem 4 under $x\to-1/x$: with the two periods it gives an action of $\Gamma_0(2)$ on the pair $(\psi_1,\psi_0)$ by the Rogers–Ramanujan representation, up to Mordell integrals, which are bounded on the whole upper half-plane; a Euclidean descent carries the cusp $h/m$ to 0. The vanishing of $A$ is a finite identity (a sum of $m$ terms in $\mathbb{Q}(\zeta,\varphi^{1/m})$, $\varphi$ the golden ratio); we know no direct proof of it. For $z\ne1$ the zeros of $A$ are not determined.
+
+The proof of Theorems 7 and 8 does not use the state integrals. With $n=jm+r$ the terms of the series are an analytic function of $j$; the sum over $j$ is one integral plus two kernel integrals that are exponentially small; and the real part of the potential is concave along horizontal lines, so the saddle is the only maximum on its line. There is no computer-assisted step. Theorem 8 is elementary: at even order the factor $1+q^{m/2}$ of $(-q;q)_n$ vanishes at the root.
 
 ## 8. Relation to the literature, and what is not claimed
 
@@ -180,11 +196,11 @@ The proof does not use the state integrals. With $n=jm+r$ the terms of the serie
 ## 9. Where the proofs are
 
 - Statements, chain of dependencies and proofs in one document: [`docs/zfamily-theorems-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/zfamily-theorems-v1.md). Theorem 1 is Theorem Z there; Theorem 2 is Theorems Y, Y′; Theorem 3 is Theorems 13, 14, 15, 15′ with Theorem 7′ and Lemma J; Theorem 4 is Proposition M and Theorems 16, 17, 19; Theorem 5 is Theorems 20 to 25 and 30 with Proposition T; Theorem 6 is Theorems 26, 28, 29; §6 is Proposition X and Theorems 33 to 35.
-- Theorems 7 and 8 are Theorems 241 and 242 of [`docs/addendum-v231.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v231.md) (16 December 2026). The exponent, the threshold and the amplitude were first found numerically by the second model, which stated them as a conjecture and afterwards checked the proof with its own code.
+- Theorems 7 and 8 are Theorems 241 and 242 of [`docs/addendum-v231.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v231.md) (16 December 2026). The exponent, the threshold, the amplitude and the place of its zeros at $z=1$ were first found numerically by the second model, which stated them as a conjecture and afterwards checked the proof of Theorems 7 and 8 with its own code. Theorem 9 is Theorem 244 and Corollary 98 of [`docs/addendum-v233.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v233.md) (17 December 2026; not yet checked by the second model).
 - The case $z=-1$ in full: [`docs/psi-star-theorems-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/psi-star-theorems-v1.md).
 - The comparison with Garoufalidis–Gu–Mariño–Wheeler: [`docs/related-ggmw.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/related-ggmw.md); the record of the searches: [`docs/novelty-markers.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/novelty-markers.md).
 - The family was found through a computational census of Ramanujan-style q-series; the census, an interactive explorer and a map of all results are at [quasimondo.github.io/mock-theta-census](https://quasimondo.github.io/mock-theta-census/).
 
 ## How to cite
 
-M. Klingemann, with Claude Fable 5.2 (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v4, 17 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v4.html
+M. Klingemann, with Claude Fable 5.2 (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v5, 17 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v5.html

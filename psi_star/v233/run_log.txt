@@ -1,0 +1,33 @@
+A. Theorem 16 in vector form: Psi(x) = (pi/t)^(1/2) S Phi(-1/x) - M(x)/2
+   [ok] A1 at four points of the upper half-plane, both rows (largest defect 4.44e-31)
+   [ok] A2 Lemma P306 (c): inf of |2 cosh(z) - 1| e^(-Re z) over |arg z| <= pi/4 on a grid: 0.65684 > 0.5; largest |M_1|, |M_0| at 43 points of the upper half-plane, down to Im x = 10^-8 and near x = 0: 2.0
+B. The representation rho: rho(T) = diag(e(-1/60), e(11/60)), rho(S) = (2/sqrt 5)[[s2, s1], [s1, -s2]]
+   [ok] B1 rho(S)^2 = 1, (rho(S) rho(T))^3 = 1, rho(T)^5 = e(-1/12) (scalar)
+      |rho(g)_11| by (c mod 5, d mod 5 if 5 | c): (0, 1): 1.0, (0, 2): 1.5499965e-31, (0, 3): 1.9327642e-31, (0, 4): 1.0, (1, None): 0.85065081, (2, None): 0.52573111, (3, None): 0.52573111, (4, None): 0.85065081
+   [ok] B2 Lemma P307 at all 372 matrices with entries in [-6, 6]: |rho_11| is 1 or 0 for 5 | c (d = +-1 or +-2 mod 5), (2/sqrt 5) s2 or s1 for c = +-1 or +-2 mod 5
+   [ok] B3 rho(gh) = +-rho(g) rho(h) for 40 random pairs (the word algorithm is a homomorphism of PSL2(Z))
+C. The two relations of Lemma P306
+   [ok] C1 (T): Psi(x + l) = e(l/6) rho(T^-l) Psi(x) (defect 3.43e-31)
+   [ok] C2 (E): Psi(x/(1-2kx)) = (1-2kx)^(1/2) e(-k/24) rho(gamma_2^k) (Psi(x) + M(x)/2) - M(x/(1-2kx))/2, 12 cases (defect 1.14e-30); the factor is the principal root
+D. Theorem 244: psi_1, psi_0 at zeta e^(-t), odd m, against |rho(gamma)_11|, |rho(gamma)_21| (pi/(m t))^(1/2) e^(pi^2/(60 m^2 t))
+      at m^2 t = 0.04, |psi|/scale and in brackets the predicted |rho| entry:
+      0/1: psi_1 0.855232 (0.850651), psi_0 0.523647 (0.525731)
+      1/3: psi_1 0.525219 (0.525731), psi_0 0.848667 (0.850651)
+      2/3: psi_1 0.525219 (0.525731), psi_0 0.848667 (0.850651)
+      1/5: psi_1 0.998345 (1.0), psi_0 bounded: 0.38174 (2.73775e-31)
+      2/5: psi_1 bounded: 0.38114 (2.50289e-31), psi_0 0.99806 (1.0)
+      3/5: psi_1 bounded: 0.38114 (2.23438e-31), psi_0 0.99806 (1.0)
+      4/5: psi_1 0.998345 (1.0), psi_0 bounded: 0.38174 (1.06789e-31)
+      1/7: psi_1 0.524996 (0.525731), psi_0 0.848669 (0.850651)
+      3/7: psi_1 0.524392 (0.525731), psi_0 0.849289 (0.850651)
+      2/9: psi_1 0.849197 (0.850651), psi_0 0.5245 (0.525731)
+      4/11: psi_1 0.849012 (0.850651), psi_0 0.524982 (0.525731)
+      2/15: psi_1 bounded: 0.55421 (3.85759e-31), psi_0 0.997712 (1.0)
+      4/15: psi_1 0.997932 (1.0), psi_0 bounded: 0.76212 (3.05685e-31)
+      7/15: psi_1 bounded: 1.2499 (3.03471e-31), psi_0 0.997743 (1.0)
+      3/25: psi_1 bounded: 1.2231 (2.44657e-31), psi_0 0.997973 (1.0)
+   [ok] D1 at 15 cusps: the scaled values approach the entries as t decreases (within 0.02 at m^2 t = 0.04); where the entry is 0 the function is below 3 (largest 1.25)
+E. Corollary 98: |g A(h/m; 1)| = (m/2)^(1/2) |rho(gamma)_11| / ((2/sqrt 5) s2), odd m <= 35
+   [ok] E1 at all 257 fractions (largest difference 5.33e-28); 28 zeros, all with 5 | m and h = +-2 mod 5
+   [ok] E2 (1+w)/(1+2w) = ((2/sqrt 5) s2)^2 = phi/sqrt 5, s2/s1 = phi
+all checks passed: True
