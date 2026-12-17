@@ -1948,6 +1948,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Z-FAMILY DRAFT v5 (17 Dec): Theorem 9 (z = 1) added to section 7; replaces v4.
 - SCRIPT psi_star/v233/cusps.py (15 s, 10 checks).
 - OPEN: direct proof of the finite identity; zeros of A(h/m; z) for z != 1; Theorem 241 for z = q (psi_0).
+- Checked by the second instance (`check_v233.py`; no gap).
 
 - Next free numbers: addendum v234, Theorem 245, Lemma P308, Observation M97, Corollary 99.
 

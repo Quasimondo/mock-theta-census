@@ -1,0 +1,34 @@
+A. the law Psi~(x) = (pi/t)^{1/2} S Phi~(-1/x) - M(x)/2
+PASS law at x = (0.31 + 0.07j): defect 4.1e-41 (|Psi~| = 0.694)
+PASS law at x = (-0.43 + 0.21j): defect 1.6e-41 (|Psi~| = 0.629)
+PASS law at x = (0.123 + 0.5j): defect 1.2e-41 (|Psi~| = 0.58)
+PASS law at x = (0.2857 + 0.012j): defect 1.6e-40 (|Psi~| = 1.11)
+PASS law at x = (-0.05 + 0.9j): defect 2.3e-41 (|Psi~| = 0.356)
+B. Lemma P306 (c)
+PASS min of |2cosh Z - 1| e^{-Re Z} on |arg Z| <= pi/4, |Z| <= 60: 0.6568
+PASS sup of |M1|, |M0| at 56 points down to Im x = 1e-9: 2.0000 (bound 2/c = 3.045)
+C. Lemma P307
+PASS S^2 = 1
+PASS (S rho(T))^3 = 1
+PASS rho(T)^5 = e(-1/12)
+PASS the word map is a homomorphism up to scalars (40 random pairs, entries up to 30)
+PASS Lemma P307 (c) at all 846 matrices of SL2(Z) with entries in [-9, 9]
+PASS rho(g) depends on g mod 5 up to a scalar (40 random g, g' = g T^{5j} (1 0; 5l 1))
+D. Theorem 244: the vector
+PASS h/m = 3/7: |rho(gamma)_11|, |_21| = 0.52573, 0.85065 (table ok: True); at m^2 t = 0.03 |psi1|/|E| = 0.52541, |psi0|/|E| = 0.85035; |det[Psi~, v]| = 0.753, 0.754 while |E| = 297, 6514
+PASS h/m = 2/9: |rho(gamma)_11|, |_21| = 0.85065, 0.52573 (table ok: True); at m^2 t = 0.03 |psi1|/|E| = 0.85031, |psi0|/|E| = 0.52546; |det[Psi~, v]| = 0.604, 0.605 while |E| = 337, 7386
+PASS h/m = 4/11: |rho(gamma)_11|, |_21| = 0.85065, 0.52573 (table ok: True); at m^2 t = 0.03 |psi1|/|E| = 0.85027, |psi0|/|E| = 0.52556; |det[Psi~, v]| = 0.469, 0.470 while |E| = 372, 8166
+PASS h/m = 6/13: |rho(gamma)_11|, |_21| = 0.52573, 0.85065 (table ok: True); at m^2 t = 0.03 |psi1|/|E| = 0.52551, |psi0|/|E| = 0.85017; |det[Psi~, v]| = 1.026, 1.027 while |E| = 405, 8877
+PASS h/m = 1/15: |rho(gamma)_11|, |_21| = 1.00000, 0.00000 (table ok: True); at m^2 t = 0.03 |psi1|/|E| = 0.99959, |psi0|/|E| = 0.00008; |det[Psi~, v]| = 0.762, 0.763 while |E| = 435, 9536
+PASS h/m = 7/15: |rho(gamma)_11|, |_21| = 0.00000, 1.00000 (table ok: True); at m^2 t = 0.03 |psi1|/|E| = 0.00013, |psi0|/|E| = 0.99949; |det[Psi~, v]| = 1.249, 1.250 while |E| = 435, 9536
+PASS h/m = 4/17: |rho(gamma)_11|, |_21| = 0.52573, 0.85065 (table ok: True); at m^2 t = 0.03 |psi1|/|E| = 0.52548, |psi0|/|E| = 0.85021; |det[Psi~, v]| = 0.832, 0.833 while |E| = 463, 10151
+PASS h/m = 2/21: |rho(gamma)_11|, |_21| = 0.85065, 0.52573 (table ok: True); at m^2 t = 0.03 |psi1|/|E| = 0.85030, |psi0|/|E| = 0.52542; |det[Psi~, v]| = 1.266, 1.267 while |E| = 514, 11283
+PASS h/m = 3/25: |rho(gamma)_11|, |_21| = 0.00000, 1.00000 (table ok: True); at m^2 t = 0.03 |psi1|/|E| = 0.00010, |psi0|/|E| = 0.99954; |det[Psi~, v]| = 1.222, 1.224 while |E| = 561, 12310
+PASS h/m = 11/25: |rho(gamma)_11|, |_21| = 1.00000, 0.00000 (table ok: True); at m^2 t = 0.03 |psi1|/|E| = 0.99950, |psi0|/|E| = 0.00010; |det[Psi~, v]| = 1.172, 1.173 while |E| = 561, 12310
+PASS h/m = 8/35: |rho(gamma)_11|, |_21| = 0.00000, 1.00000 (table ok: True); at m^2 t = 0.03 |psi1|/|E| = 0.00007, |psi0|/|E| = 0.99953; |det[Psi~, v]| = 1.028, 1.029 while |E| = 664, 14566
+PASS h/m = 12/35: |rho(gamma)_11|, |_21| = 0.00000, 1.00000 (table ok: True); at m^2 t = 0.03 |psi1|/|E| = 0.00007, |psi0|/|E| = 0.99959; |det[Psi~, v]| = 1.079, 1.081 while |E| = 664, 14566
+E. Corollary 98 and the zeros of A
+PASS |g A(h/m;1)| = (m/2)^{1/2}|rho(gamma)_11|/((2/sqrt5)s2) at all 423 fractions with odd m <= 45: largest difference 2.9e-37
+PASS A(h/m;1) = 0 (to 1e-30) exactly at 5 | m, h = +-2 mod 5, for odd m <= 55: 60 zeros
+
+27 of 27 checks passed

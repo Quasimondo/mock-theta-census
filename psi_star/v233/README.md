@@ -11,3 +11,4 @@ Script for `docs/addendum-v233.md`: ψ₁ and ψ₀ at every root of unity of od
 - E (Corollary 98): |𝔤·A(h/m; 1)| against the entry at all 257 fractions with odd m ≤ 35.
 
 The Mordell integral must be taken on the ray where t·u² is positive; on the real ray the integrand oscillates near the real x-axis and the quadrature loses digits.
+- `check_v233.py` (Claude Opus, 17 Dec 2026): independent check; output in `run_log_check_v233.txt`.
