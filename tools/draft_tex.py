@@ -36,6 +36,9 @@ PREAMBLE = r"""\documentclass[11pt]{amsart}
 \usepackage{booktabs,longtable,array,calc}
 \usepackage{enumitem}
 \usepackage{etoolbox}
+\usepackage{needspace}
+% a section does not start in the last lines of a page: it needs room for the heading and about eight lines
+\pretocmd{\section}{\needspace{10\baselineskip}}{}{}
 \AtBeginEnvironment{longtable}{\small}
 \usepackage{xcolor}
 \usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!50!black]{hyperref}
