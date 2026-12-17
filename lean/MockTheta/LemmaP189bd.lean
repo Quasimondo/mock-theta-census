@@ -246,7 +246,7 @@ theorem star_bound {κ K : ℝ} (hκ : 0 < κ) : ∃ C, ∀ (c : ℂ) (t σ E : 
   set τ : ℂ := t * (1 + σ * I) with hτdef
   have hre : τ.re = t := by simp [τ]
   have hτ : 0 < τ.re := hre ▸ ht
-  rw [gc_eq_integral_line hc hτ (L := t / 2) (by positivity)]
+  rw [gc_eq_integral_line hc.le hτ (L := t / 2) (by positivity)]
   set G : ℝ → ℝ := fun v ↦ 4 / t * M * Real.exp (E / t) * Real.exp (-(κ / 2) * v ^ 2)
   have hG : Integrable G := (integrable_exp_neg_mul_sq (by positivity)).const_mul _
   have hI := norm_integral_le_of_norm_le hG

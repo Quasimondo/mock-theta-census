@@ -54,8 +54,9 @@ lemma gauss_line {τ : ℂ} (hτ : 0 < τ.re) (n : ℕ) (L : ℝ) :
 
 /-- Lemma P184 on the line `ℝ + iL`, `L > 0`: `g_c(τ) = (2πτ)^{−1/2}e^{τ/8}·∫_ℝ`
 `e^{iũ/2}·e^{−ũ²/(2τ)}/(c·e^{iũ}; Q)_∞ dv`, `ũ = v + iL`. Proved like P184, with the
-Gaussian integral on the line, so no contour shift is needed. -/
-theorem gc_eq_integral_line {c τ : ℂ} {L : ℝ} (hc : ‖c‖ = 1) (hτ : 0 < τ.re) (hL : 0 < L) :
+Gaussian integral on the line, so no contour shift is needed. It needs of `c` only
+`‖c‖·e^{−L} < 1`. -/
+theorem gc_eq_integral_line' {c τ : ℂ} {L : ℝ} (hc : ‖c‖ * Real.exp (-L) < 1) (hτ : 0 < τ.re) :
     gc c τ = (2 * π * τ) ^ (-(1 / 2 : ℂ)) * cexp (τ / 8) *
       ∫ v : ℝ, cexp (I * (v + L * I) / 2) * cexp (-(v + L * I) ^ 2 / (2 * τ)) *
         (∏' k : ℕ, (1 - c * cexp (I * (v + L * I)) * cexp (-2 * τ) ^ k))⁻¹ := by
@@ -64,9 +65,8 @@ theorem gc_eq_integral_line {c τ : ℂ} {L : ℝ} (hc : ‖c‖ = 1) (hτ : 0 <
   set z := c * Real.exp (-L)
   have hQ : ‖Q‖ < 1 := norm_Q_lt hτ
   have hz : ‖z‖ < 1 := by
-    rw [norm_mul, hc, one_mul, Complex.norm_real, Real.norm_eq_abs,
-      abs_of_pos (Real.exp_pos _)]
-    exact Real.exp_lt_one_iff.2 (by linarith)
+    rw [norm_mul, Complex.norm_real, Real.norm_eq_abs, abs_of_pos (Real.exp_pos _)]
+    exact hc
   set B := Real.exp (‖Q‖ / (1 - ‖Q‖) ^ 2)
   have hw : ∀ v : ℝ, c * cexp (I * (v + L * I)) = z * cexp (I * v) := fun v ↦ by
     simp only [z]
@@ -115,15 +115,19 @@ theorem gc_eq_integral_line {c τ : ℂ} {L : ℝ} (hc : ‖c‖ = 1) (hτ : 0 <
     rw [e, norm_mul, norm_mul, Complex.norm_exp]
     congr 3
     simp
-  have ha : ∀ n, ‖a n‖ * Real.exp (-((n + 1 / 2) * L)) ≤ B * Real.exp (-L) ^ n := fun n ↦ by
-    simp only [a]; rw [div_eq_mul_inv, norm_mul, norm_pow, hc, one_pow, one_mul]
-    have h1 : Real.exp (-((n + 1 / 2) * L)) ≤ Real.exp (-L) ^ n := by
-      rw [← Real.exp_nat_mul]; exact Real.exp_le_exp.2 (by nlinarith)
-    exact mul_le_mul (norm_inv_pochQ_le hQ n) h1 (by positivity) (by positivity)
+  have ha : ∀ n, ‖a n‖ * Real.exp (-((n + 1 / 2) * L)) ≤
+      B * Real.exp (-L / 2) * (‖c‖ * Real.exp (-L)) ^ n := fun n ↦ by
+    simp only [a]; rw [div_eq_mul_inv, norm_mul, norm_pow]
+    have h1 : Real.exp (-((n + 1 / 2) * L)) = Real.exp (-L / 2) * Real.exp (-L) ^ n := by
+      rw [← Real.exp_nat_mul, ← Real.exp_add]; ring_nf
+    rw [h1]
+    calc ‖c‖ ^ n * ‖(pochQ Q n)⁻¹‖ * (Real.exp (-L / 2) * Real.exp (-L) ^ n)
+        ≤ ‖c‖ ^ n * B * (Real.exp (-L / 2) * Real.exp (-L) ^ n) := by
+          gcongr; exact norm_inv_pochQ_le hQ n
+      _ = B * Real.exp (-L / 2) * (‖c‖ * Real.exp (-L)) ^ n := by rw [mul_pow]; ring
   have hsa : Summable fun n ↦ ‖a n‖ * Real.exp (-((n + 1 / 2) * L)) :=
     Summable.of_nonneg_of_le (fun _ ↦ by positivity) ha
-      ((summable_geometric_of_lt_one (by positivity)
-        (Real.exp_lt_one_iff.2 (by linarith))).mul_left B)
+      ((summable_geometric_of_lt_one (by positivity) hc).mul_left _)
   have hsum : Summable fun n ↦ ∫ v, ‖F n v‖ := by
     simp_rw [hnF, integral_const_mul]
     exact hsa.mul_right _
@@ -133,6 +137,14 @@ theorem gc_eq_integral_line {c τ : ℂ} {L : ℝ} (hc : ‖c‖ = 1) (hτ : 0 <
   rw [integral_const_mul, mul_left_comm, gauss_line hτ n L]
   simp only [a]
   ring
+
+/-- `gc_eq_integral_line'` for `‖c‖ ≤ 1` and `L > 0`. -/
+theorem gc_eq_integral_line {c τ : ℂ} {L : ℝ} (hc : ‖c‖ ≤ 1) (hτ : 0 < τ.re) (hL : 0 < L) :
+    gc c τ = (2 * π * τ) ^ (-(1 / 2 : ℂ)) * cexp (τ / 8) *
+      ∫ v : ℝ, cexp (I * (v + L * I) / 2) * cexp (-(v + L * I) ^ 2 / (2 * τ)) *
+        (∏' k : ℕ, (1 - c * cexp (I * (v + L * I)) * cexp (-2 * τ) ^ k))⁻¹ :=
+  gc_eq_integral_line' (calc ‖c‖ * Real.exp (-L) ≤ 1 * Real.exp (-L) := by gcongr
+    _ < 1 := by rw [one_mul]; exact Real.exp_lt_one_iff.2 (by linarith)) hτ
 
 
 /-- `ũ = x + iL`, `L = log φ`. -/

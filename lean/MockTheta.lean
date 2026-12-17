@@ -141,3 +141,4 @@ public import MockTheta.LemmaP284
 public import MockTheta.Theorem242
 public import MockTheta.RecipeR
 public import MockTheta.RecipeS
+public import MockTheta.LemmaP251

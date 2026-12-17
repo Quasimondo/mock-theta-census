@@ -2487,7 +2487,7 @@
      "part": "c",
      "status": "proved",
      "file": "lean/MockTheta/LemmaP189c.lean",
-     "line": 533,
+     "line": 545,
      "scope": "**Lemma P189 (c)** of v189."
     }
    ]
@@ -4604,6 +4604,24 @@
      "file": "lean/MockTheta/Theorem221.lean",
      "line": 1064,
      "scope": "**Theorem 221** of v210, from the hypotheses `Hyp240`, `Hyp241b`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P251",
+   "v": 213,
+   "kind": "Lemma",
+   "label": "P251",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V213.P251.lemmaP251",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP251.lean",
+     "line": 448,
+     "scope": "**Lemma P251** (the recipe (R) for real `s`): for `0 < w₀ < 1`, `L = −½·log(1 − w₀)`, `s = w₀e^L` and `y₀ = w₀/(1 − w₀)`, for every `J` there is `C` with `g_s(t) = e^{(L² + Li₂(w₀))/(2t)}·(1 − w₀)^{1/4}(1 − w₀/2)^{−1/2}·(Σ_{j<J} c_j(y₀)t^j + ε)`, `|ε| ≤ Ct^J`, for `0 < t ≤ 1`."
     }
    ]
   },
