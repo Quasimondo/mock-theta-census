@@ -472,7 +472,7 @@ DRAFTS = [
         'Theorem 7': ['Theorem 241'],
         'Theorem 8': ['Theorem 242'],
         'Theorem 9': ['Theorem 244', 'Corollary 98']}),
-    dict(key='oddeven', file='docs/draft-odd-even-partitions-v3.md', title='Odd-even partitions (draft v3)', stated={
+    dict(key='oddeven', file='docs/draft-odd-even-partitions-v4.md', title='Odd-even partitions (draft v4)', stated={
         'Theorem 1': ['Theorem 243', 'Corollary 97'],
         'Theorem 2': ['Theorem 232', 'Theorem 233', 'Corollary 85', 'Theorem 234', 'Theorem 236', 'Corollary 91'],
         'Conjecture 3 (evidence)': ['Proposition K (v48)', 'Proposition K′ (v49)']}),

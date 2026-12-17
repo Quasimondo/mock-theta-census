@@ -1,10 +1,10 @@
 # A parity term in the number of odd-even partitions, governed by the volume of the ideal tetrahedron
 
-**Research announcement. Draft v3, 16 December 2026.** (Draft v2 of 6 December stated the results of §2 as conjectures; they are now theorems, and the text is rearranged accordingly. The formulas and numbers are unchanged.)
+**Research announcement. Draft v4, 17 December 2026.** (Draft v2 of 6 December stated the results of §2 as conjectures; they are now theorems, and the text is rearranged accordingly. New in v4: a weaker form of Theorem 1 is formalised in Lean 4, see the end of §4. The formulas and numbers are unchanged.)
 
 Mario Klingemann (direction), with AI models: the mathematics and the text were produced by Claude Fable 5.2 (Anthropic); a second model, Claude Opus 5.5, reread every proof and recomputed the numbers with its own code; its reports are in the repository.
 
-**Status of this draft.** Theorems 1 and 2 have complete written proofs in the repository (the addenda named in §4), several of them computer-assisted (inequalities certified in ball arithmetic). Every addendum named here was rechecked by the second AI model with its own code, the last on 16 December 2026; no gap was found. **No proof has been verified by a mathematician.** Conjecture 3 is open. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: [github.com/Quasimondo/mock-theta-census](https://github.com/Quasimondo/mock-theta-census).
+**Status of this draft.** Theorems 1 and 2 have complete written proofs in the repository (the addenda named in §4), several of them computer-assisted (inequalities certified in ball arithmetic). Every addendum named here was rechecked by the second AI model with its own code, the last on 16 December 2026; no gap was found. A weaker form of Theorem 1, which contains the parity term to every fixed order, is formalised in Lean 4 and accepted by its kernel (§4, at the end); the sharp form of Theorem 1 and Theorem 2 are not. **No proof has been verified by a mathematician.** Conjecture 3 is open. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: [github.com/Quasimondo/mock-theta-census](https://github.com/Quasimondo/mock-theta-census).
 
 **Keywords.** odd-even partitions, partitions with alternating parity, partition asymptotics, Nahm sums, asymptotics at roots of unity, circle method, Clausen function, volume of the ideal tetrahedron, state integrals, quantum dilogarithm, Ramanujan's lost notebook.
 
@@ -12,7 +12,7 @@ Mario Klingemann (direction), with AI models: the mathematics and the text were 
 
 ## Abstract
 
-Let OE(n) be the number of partitions of n whose parts alternate in parity, with the smallest part odd (Andrews). Jang proved $\mathrm{OE}(n)\sim e^{\pi\sqrt{n/5}}/(2\sqrt5\,n^{3/4})$. We prove a second term: the counts for even and for odd n differ by an oscillating term of size $n^{-3/4}e^{\sqrt{\mathrm{Cl}_2\,n}}$, where $\mathrm{Cl}_2=\mathrm{Cl}_2(\pi/3)=1.0149416\ldots$ is the volume of the regular ideal tetrahedron. It comes from the point $q=-1$ of the generating function, where the exponent of the expansion is purely imaginary. More precisely, OE(n) is a convergent Bessel series $M(n)$, plus $(-1)^n$ times a second Bessel series cut after $\lfloor\sqrt n/2\rfloor$ terms, plus an explicit term of the fourth roots of unity of size $n^{-3/4}e^{(\sqrt{\mathrm{Cl}_2}/2)\sqrt n}$, up to $O(n^{-5/4}e^{(\sqrt{\mathrm{Cl}_2}/2)\sqrt n})$; at n = 6000 the parity term matches what is left of the exact count to 16 digits. A second theorem says that the theta-weighted sums $\sum_j(-1)^j\,\mathrm{OE}(n-j^2)$ have this oscillation as their leading term, with what is left identified down to the sixth roots of unity. A conjecture extends the formula to a sum over all roots of unity, with dual terms; it reproduces OE(40 000), a number of 118 digits, to a relative error of $6\cdot10^{-116}$, and is an approximation, not an exact formula.
+Let OE(n) be the number of partitions of n whose parts alternate in parity, with the smallest part odd (Andrews). Jang proved $\mathrm{OE}(n)\sim e^{\pi\sqrt{n/5}}/(2\sqrt5\,n^{3/4})$. We prove a second term: the counts for even and for odd n differ by an oscillating term of size $n^{-3/4}e^{\sqrt{\mathrm{Cl}_2\,n}}$, where $\mathrm{Cl}_2=\mathrm{Cl}_2(\pi/3)=1.0149416\ldots$ is the volume of the regular ideal tetrahedron. It comes from the point $q=-1$ of the generating function, where the exponent of the expansion is purely imaginary. More precisely, OE(n) is a convergent Bessel series $M(n)$, plus $(-1)^n$ times a second Bessel series cut after $\lfloor\sqrt n/2\rfloor$ terms, plus an explicit term of the fourth roots of unity of size $n^{-3/4}e^{(\sqrt{\mathrm{Cl}_2}/2)\sqrt n}$, up to $O(n^{-5/4}e^{(\sqrt{\mathrm{Cl}_2}/2)\sqrt n})$; at n = 6000 the parity term matches what is left of the exact count to 16 digits. The existence of the parity term, with its leading form and every fixed number of its terms, is also formalised in the proof assistant Lean 4. A second theorem says that the theta-weighted sums $\sum_j(-1)^j\,\mathrm{OE}(n-j^2)$ have this oscillation as their leading term, with what is left identified down to the sixth roots of unity. A conjecture extends the formula to a sum over all roots of unity, with dual terms; it reproduces OE(40 000), a number of 118 digits, to a relative error of $6\cdot10^{-116}$, and is an approximation, not an exact formula.
 
 In one line:
 
@@ -202,6 +202,14 @@ For Theorem 2 the same is done for $\theta_4\mathcal O$ (v192, v218, v219). The 
 
 In Theorem 1 the certified computations are the regions at $q=-1$ (v212, v218) and the discs at $q=1$ and at the conjugate saddle (v210, v230).
 
+**What is checked by a proof assistant.** A third AI session (Claude Opus 5.5, separate from the session that rechecks the proofs) formalised a part of this in Lean 4 with Mathlib. The following is proved there without hypotheses, and Lean reports only its three standard axioms; the certified computations are evaluated in the kernel, in ball arithmetic with integer centres. Let $J(n)=\lfloor 0.52\,\sqrt{n/\mathrm{Cl}_2}\rfloor$ and let $M_{J(n)}(n)$ be the series $M$ cut after $J(n)$ terms. For every fixed $K\ge1$,
+
+```math
+\mathrm{OE}(n)=M_{J(n)}(n)+(-1)^n\,W_K(n)+O\big(n^{-3/4-K/2}\,e^{\sqrt{\mathrm{Cl}_2\,n}}\big),
+```
+
+in particular with the leading term $(\mathrm{Cl}_2/(6\pi^2))^{1/4}n^{-3/4}e^{\sqrt{\mathrm{Cl}_2 n}}\cos(\sqrt{\mathrm{Cl}_2 n}+3\pi/8)$ of §2 and the error $O(n^{-5/4}e^{\sqrt{\mathrm{Cl}_2 n}})$; and with the whole contribution of the sector at $q=-1$ (an integral over an arc) in the place of $W_K$, the error is $O(e^{0.994\sqrt n})$. These are Corollary 73 of v210 and the chain v189, v190, v210 behind it, from the definition of $\mathrm{OE}(n)$ to the end ([`lean/MockTheta/Corollary73Final.lean`](https://github.com/Quasimondo/mock-theta-census/blob/main/lean/MockTheta/Corollary73Final.lean)). The rechecking session compared each Lean statement with the text ([`docs/lean-review.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/lean-review.md)). Three things are to be read with it. $\mathrm{OE}(n)$ is defined there as the coefficient of $\mathcal O(q)$; Andrews' generating function is taken as the definition, the partitions do not occur. The coefficients are defined as the Laplace coefficients at the two saddles, and $B_j$ as an integral over a circle; that these are the numbers $\alpha_j,\beta_j$ of §2 (v213) and the Bessel functions is not formalised. And the proofs of the two certified lemmas differ from the written ones (a contraction and the mean value theorem in the place of the argument principle). Not formalised: the error term of Theorem 1 with the term $F_4$ (v215 to v218, v230, v232), the convergence of $M$, and Theorem 2.
+
 **Two exact identities** (addenda v48 and v49, Propositions K and K′) express $\mathcal{O}(-q)$ and $\mathcal{O}(q)$ by state integrals of Faddeev's quantum dilogarithm times q-series in the dual nome. With $q=e^{-w}$ and $P=e^{-2\pi^2/w}$:
 
 ```math
@@ -309,6 +317,7 @@ The expansions themselves, truncated at $w^{12}$, agree with the directly summed
 - The proofs: the addenda named in §4, in `docs/`; the status of every statement and its dependencies: `docs/status-table-v1.md`. The original note, with more detail on the formal side: [`docs/odd-even-partitions-note-v4.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/odd-even-partitions-note-v4.md); the derivations are addenda v43 to v49.
 - Scripts: `psi_star/v45/formal.py` (exact coefficients, no external modules) and `psi_star/v45/t1_test.py` (the first table of Theorem 1) run in a few seconds; `psi_star/v232/sharp.py` (Theorem 1 with the term of the fourth roots, and the exponents of its proof; 80 seconds); `psi_star/v47/c1_theta.py` (Theorem 2); `psi_star/v48/roots.py` and `n1_counts.py` (Conjecture 3; about 20 minutes). Every addendum has its script and the second model's check script in `psi_star/vN/`.
 - The second model's reports: `docs/psi-star-stress-test-v4.md`, `-v4b.md`, `-v5.md`.
+- The Lean 4 formalisation: `lean/` (the statements of §4 are `corollary73_a_final`, `corollary73_b_final` and `corollary73_c_final` there); what is formalised, statement by statement: `lean/lean-status.json` and `docs/lean-review.md`.
 
 ## References
 
@@ -324,4 +333,4 @@ The expansions themselves, truncated at $w^{12}$, agree with the directly summed
 
 ## How to cite
 
-M. Klingemann, with Claude Fable 5.2 (Anthropic), *A parity term in the number of odd-even partitions, governed by the volume of the ideal tetrahedron*, research announcement, draft v3, 16 December 2026. https://quasimondo.github.io/mock-theta-census/draft-odd-even-partitions-v3.html
+M. Klingemann, with Claude Fable 5.2 (Anthropic), *A parity term in the number of odd-even partitions, governed by the volume of the ideal tetrahedron*, research announcement, draft v4, 17 December 2026. https://quasimondo.github.io/mock-theta-census/draft-odd-even-partitions-v4.html
