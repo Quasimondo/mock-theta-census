@@ -368,8 +368,7 @@ theorem corollary75 (j : ℕ) :
 
 Scope: the identity for `c_j` is stated for `y₀ ≠ 0, −1, −2` (the poles left out, as in
 `theorem226`). The consequences for the fields, `α_j ∈ ℚ` for even `j` and `∈ ℚ·√5` for odd `j`
-(and the same for `β_j` with `√−3`), need the rationality of the coefficients of the recipe (S)
-and are not formalised here. -/
+(and the same for `β_j` with `√−3`), are `corollary76_fields` (`MockTheta/Corollary76.lean`). -/
 theorem corollary76 (j : ℕ) :
     (∀ y : ℂ, aS (1 / 2) (1 / 4) (-1 - y) j = (-1) ^ j * aS (1 / 2) (1 / 4) y j) ∧
       ∀ y0 : ℂ, y0 ≠ 0 → y0 ≠ -1 → y0 ≠ -2 → cR (-y0 / (1 + y0)) j = (-1) ^ j * cR y0 j := by

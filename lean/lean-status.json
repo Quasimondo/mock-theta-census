@@ -4632,17 +4632,34 @@
    "v": 213,
    "kind": "Corollary",
    "label": "76",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "the fields of α_j and β_j": "proved",
     "the two identities": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V213.corollary76_fields",
+     "part": "the fields of α_j and β_j",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary76.lean",
+     "line": 256,
+     "scope": "**Corollary 76**, the fields: `α_j = a_j` is rational for even `j` and a rational multiple of `√5` for odd `j`; `β_j = b_j` is rational for even `j` and a rational multiple of `√−3 = i√3` for odd `j`."
+    },
+    {
+     "name": "MockTheta.V213.corollary76_full",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary76.lean",
+     "line": 297,
+     "scope": "**Corollary 76** in full: the duality at `(½, ¼)`, the parity of `c_j`, and the fields of the coefficients `a_j = α_j`, `b_j = β_j`."
+    },
     {
      "name": "MockTheta.V213.corollary76",
      "part": "the two identities",
      "status": "proved",
      "file": "lean/MockTheta/Theorem226.lean",
-     "line": 373,
+     "line": 372,
      "scope": "**Corollary 76**: `a_j(½, ¼; −1 − y) = (−1)^j·a_j(½, ¼; y)` and `c_j(−y₀/(1 + y₀)) = (−1)^j·c_j(y₀)`."
     }
    ]
