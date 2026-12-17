@@ -151,3 +151,7 @@ public import MockTheta.LemmaP252f
 public import MockTheta.Theorem226
 public import MockTheta.Corollary76
 public import MockTheta.Corollary75
+public import MockTheta.MinusSaddle
+public import MockTheta.MinusModel
+public import MockTheta.MinusLaplaceA
+public import MockTheta.MinusLaplaceB

@@ -403,6 +403,11 @@ Each stage uses only what the earlier stages provide.
    Corollary 75 (a) to (c): Theorems 197, 198 of v190, Theorem 221 and Corollary 73 of v210 restated
    with the coefficients `α_j`, `β_j` of the note, and Corollary 50 of v190 (proved here from Lemma
    P192 at `σ = 0`) with them (`MockTheta/Corollary75.lean`).
+   v211, towards Theorems 222, 223 (soft form, no explicit constants): the holomorphic Morse lemma
+   (`MockTheta/MinusSaddle.lean`); the saddle `π/3` of `Φ̂`, the line integrand of `g_i` and
+   Lemma P244 (b) (`MockTheta/MinusModel.lean`); the piece `Γ₀` in Laplace form and the
+   holomorphy of `𝔟_i` (`MockTheta/MinusLaplaceA.lean`); Lemma P246 (b), soft
+   (`MockTheta/MinusLaplaceB.lean`).
    Lemma P224 and Corollary 65 of v203, the formal Bailey transform (`MockTheta/LemmaP224.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,

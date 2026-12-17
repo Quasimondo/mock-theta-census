@@ -4626,6 +4626,26 @@
    ]
   },
   {
+   "id": "Lemma P246",
+   "v": 211,
+   "kind": "Lemma",
+   "label": "P246",
+   "status": "partial",
+   "parts": {
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V211.lemmaP246_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/MinusLaplaceB.lean",
+     "line": 844,
+     "scope": "**Lemma P246 (b)** of v211, a soft form: the constants are not explicit."
+    }
+   ]
+  },
+  {
    "id": "Corollary 75",
    "v": 213,
    "kind": "Corollary",
