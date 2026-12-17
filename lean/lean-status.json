@@ -4332,6 +4332,30 @@
      "scope": "**Corollary 73 (c)** of v210: `OE(n) = M_{J(n)}(n) + (−1)ⁿ(V/(6π²))^{1/4}n^{−3/4}e^{√(Vn)}[cos(√(Vn) + 3π/8) + O(n^{−1/2})]`."
     },
     {
+     "name": "MockTheta.V210.corollary73_a_final",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary73Final.lean",
+     "line": 29,
+     "scope": "**Corollary 73 (a)** of v210 for `OE(n)`: `OE(n) = M_{J(n)}(n) + (−1)ⁿW*(n) + O(e^{0.994√n})`."
+    },
+    {
+     "name": "MockTheta.V210.corollary73_b_final",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary73Final.lean",
+     "line": 44,
+     "scope": "**Corollary 73 (b)** of v210 for `OE(n)`: for every `J′ ≥ 1`, `OE(n) = M_{J(n)}(n) + (−1)ⁿRe[(1 + i)(2/√3)^{1/2}Σ_{j<J′} b_jB_j(A₁, n)] + O(n^{−3/4−J′/2}e^{√(Vn)})`."
+    },
+    {
+     "name": "MockTheta.V210.corollary73_c_final",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary73Final.lean",
+     "line": 57,
+     "scope": "**Corollary 73 (c)** of v210 for `OE(n)`: `OE(n) = M_{J(n)}(n) + (−1)ⁿ(V/(6π²))^{1/4}n^{−3/4}e^{√(Vn)}[cos(√(Vn) + 3π/8) + O(n^{−1/2})]`."
+    },
+    {
      "name": "MockTheta.V210.corollary73_a_OE",
      "part": "a",
      "status": "proved",
@@ -4467,7 +4491,8 @@
    "label": "P241",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved"
    },
    "decls": [
     {
@@ -4477,6 +4502,14 @@
      "file": "lean/MockTheta/LemmaP241.lean",
      "line": 59,
      "scope": "**Lemma P241 (a)**: for every real `σ`, with `τ = t(1 + iσ)`, `t > 0`: `t·Re(Φ(u)/τ) = (Re Φ + σ·Im Φ)/(1 + σ²) ≤ H(u)`."
+    },
+    {
+     "name": "MockTheta.V210.lemmaP241_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP241bFinal.lean",
+     "line": 49,
+     "scope": "**Lemma P241 (b)** of v210, for the function `u` of Lemma P240, with `|u₁ − (0.53995962 + 0.43208402i)| < 10⁻⁸`."
     }
    ]
   },

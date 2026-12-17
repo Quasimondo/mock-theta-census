@@ -132,3 +132,5 @@ public import MockTheta.Ball
 public import MockTheta.BallF
 public import MockTheta.LemmaP240
 public import MockTheta.LemmaP240Final
+public import MockTheta.LemmaP241bFinal
+public import MockTheta.Corollary73Final
