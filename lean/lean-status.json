@@ -2572,7 +2572,9 @@
    "status": "proved",
    "parts": {
     "a": "proved",
-    "b": "proved"
+    "a, the recipe (R)": "proved",
+    "b": "proved",
+    "b, the recipe (R)": "proved"
    },
    "decls": [
     {
@@ -2598,6 +2600,22 @@
      "file": "lean/MockTheta/LemmaP192b.lean",
      "line": 462,
      "scope": "**Lemma P192 (b)** of v190."
+    },
+    {
+     "name": "MockTheta.V190.aP_eq_cR",
+     "part": "b, the recipe (R)",
+     "status": "proved",
+     "file": "lean/MockTheta/RecipeR.lean",
+     "line": 657,
+     "scope": "**The recipe (R) for `a_j`** (v190, Lemma P193 and the identification in the proof of Lemma P192): `a_j = c_j(φ)`, the coefficient of `τ^j` of the recipe at `y₀ = φ`."
+    },
+    {
+     "name": "MockTheta.V190.bP_eq_cR",
+     "part": "a, the recipe (R)",
+     "status": "proved",
+     "file": "lean/MockTheta/RecipeR.lean",
+     "line": 744,
+     "scope": "**The recipe (R) for `b_j`** (v190, Lemma P193 and the identification in the proof of Lemma P192): `b_j = c_j(e^{2πi/3})`, the coefficient of `τ^j` of the recipe at `y₀ = e^{2πi/3}`."
     }
    ]
   },
