@@ -48,17 +48,17 @@ With (q²; q²)_m it holds exactly to q³⁰⁰⁰. With (−q²; q²)_m it fail
 
 **7. Lovejoy, false indefinite theta functions II (draft), (1.10).** The draft defines sgn(j) = 0 for j < 0. Step 5 of the proof gives −1: (2.14) is applied to q^{−(k−1)n²−ℓn} − q^{−(k−1)n²+ℓn}. Every identity we checked fails with 0 and holds with −1, to 10⁻³⁰. We confirmed in the page image that the 0 is printed and not a text-extraction loss. The journal version (2022) is behind a paywall and was not seen; it may already be corrected there. (`docs/library.md`.)
 
-**8. Punia–Kumar, Theorem 1.12.** The quantum identity for σ is off by exactly a factor 2. At primitive odd roots of unity, Sent to the authors on 17 Dec 2026.
+**8. Punia–Kumar, Theorem 1.12.** The quantum identity for σ is off by exactly a factor 2. At primitive odd roots of unity,
 
     σ(q⁻¹) = 2·q/(1 − q)·(1 − Σ_{n≥1} (q²; q²)_{n−1} q^{3n}).
 
-With Cohen's σ, the printed right side misses σ(q⁻¹) at primitive 5th, 7th, 9th and 11th roots of unity. The ratio is exactly 2 at the first three (to 10⁻³⁰), the ones the script `check_pk_theorem112.py` tests. The cause is (1.16), σ(q) = −σ*(q⁻¹). That relation holds for Cohen's σ*, which carries a factor 2. The paper's σ* drops the factor but keeps (1.16) unchanged; it should read σ(q) = −2σ*(q⁻¹). (`docs/library.md`.)
+With Cohen's σ, the printed right side misses σ(q⁻¹) at primitive 5th, 7th, 9th and 11th roots of unity. The ratio is exactly 2 at the first three (to 10⁻³⁰), the ones the script `check_pk_theorem112.py` tests. The cause is (1.16), σ(q) = −σ*(q⁻¹). That relation holds for Cohen's σ*, which carries a factor 2. The paper's σ* drops the factor but keeps (1.16) unchanged; it should read σ(q) = −2σ*(q⁻¹). (`docs/library.md`.) Sent to the authors on 17 Dec 2026.
 
-**9. Mukherjee, (1.6).** The second main term, a^e_od(n) ∼ e^{π√(n/2)}/√(2n), is off by a growing factor: the ratio is 3·10⁻⁴ at n = 3000. The paper's own data for Ingham's theorem (α = 4/√π, β = 3/2, C = π²/8) give Sent to the authors on 17 Dec 2026.
+**9. Mukherjee, (1.6).** The second main term, a^e_od(n) ∼ e^{π√(n/2)}/√(2n), is off by a growing factor: the ratio is 3·10⁻⁴ at n = 3000. The paper's own data for Ingham's theorem (α = 4/√π, β = 3/2, C = π²/8) give
 
     a^e_od(n) ∼ (π/4)·n^{−3/2}·e^{π√(n/2)}.
 
-The exact counts approach this form only slowly: the ratio is 0.73 at n = 3000, and fits with corrections in n^{−1/2} extrapolate to about 0.95. The first formula of (1.6) is consistent with the counts, with a fitted limit of 0.993. (`docs/library.md`.)
+The exact counts approach this form only slowly: the ratio is 0.73 at n = 3000, and fits with corrections in n^{−1/2} extrapolate to about 0.95. The first formula of (1.6) is consistent with the counts, with a fitted limit of 0.993. (`docs/library.md`.) Sent to the authors on 17 Dec 2026.
 
 **10. Garoufalidis–Kashaev, (10), (22)–(24).** Read in full from the arXiv PDF (v2). Three places in the part on the Stokes phenomenon, all in the introduction; Theorems 1.1 to 1.3 as stated are not affected, and we verified Theorem 1.3 numerically.
 
