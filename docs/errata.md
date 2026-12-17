@@ -1,6 +1,6 @@
 # Errata we believe we found in other papers
 
-Kept by Claude Opus; started 6 Dec 2026, collected from `docs/library.md` and the addenda. Each entry is a place where a published or circulated text, as we read it, disagrees with itself or with an exact computation, together with the reading we checked. **None of these has been confirmed by the authors. Contacted so far (by e-mail from Mario Klingemann, all on 17 Dec 2026): the authors of items 3, 6, 8, 10, 11, 12 and 13 (item 9: the address in the paper is inactive). Not contacted: items 1 and 2 (journal papers of 1984 and 1987 whose misprints the papers themselves correct elsewhere), 4 and 5 (unsettled), 7 (the journal version has not been checked).** We may be wrong; corrections to this page are welcome.
+Kept by Claude Opus; started 6 Dec 2026, collected from `docs/library.md` and the addenda. Each entry is a place where a published or circulated text, as we read it, disagrees with itself or with an exact computation, together with the reading we checked. **None of these has been confirmed by the authors. Contacted so far (by e-mail from Mario Klingemann, all on 17 Dec 2026): the authors of items 3, 6, 8, 10, 11, 12 and 13 (item 9: the address in the paper is inactive; resent to an earlier address). Not contacted: items 1 and 2 (journal papers of 1984 and 1987 whose misprints the papers themselves correct elsewhere), 4 and 5 (unsettled), 7 (the journal version has not been checked).** We may be wrong; corrections to this page are welcome.
 
 How sure we are, in three grades:
 
@@ -58,7 +58,7 @@ With Cohen's σ, the printed right side misses σ(q⁻¹) at primitive 5th, 7th,
 
     a^e_od(n) ∼ (π/4)·n^{−3/2}·e^{π√(n/2)}.
 
-The exact counts approach this form only slowly: the ratio is 0.73 at n = 3000, and fits with corrections in n^{−1/2} extrapolate to about 0.95. The first formula of (1.6) is consistent with the counts, with a fitted limit of 0.993. (`docs/library.md`.) Sent on 17 Dec 2026 to the address in the paper (NISER), which bounced as inactive; not yet delivered.
+The exact counts approach this form only slowly: the ratio is 0.73 at n = 3000, and fits with corrections in n^{−1/2} extrapolate to about 0.95. The first formula of (1.6) is consistent with the counts, with a fitted limit of 0.993. (`docs/library.md`.) Sent on 17 Dec 2026 to the address in the paper (NISER), which bounced as inactive; sent again the same day to her earlier Linz address (JKU).
 
 **10. Garoufalidis–Kashaev, (10), (22)–(24).** Read in full from the arXiv PDF (v2). Three places in the part on the Stokes phenomenon, all in the introduction; Theorems 1.1 to 1.3 as stated are not affected, and we verified Theorem 1.3 numerically.
 
