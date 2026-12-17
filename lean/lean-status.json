@@ -4608,6 +4608,46 @@
    ]
   },
   {
+   "id": "Corollary 75",
+   "v": 213,
+   "kind": "Corollary",
+   "label": "75",
+   "status": "partial",
+   "parts": {
+    "the identities a_j = α_j and b_j = β_j": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V213.corollary75",
+     "part": "the identities a_j = α_j and b_j = β_j",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem226.lean",
+     "line": 339,
+     "scope": "**Corollary 75**: the coefficients `a_j` (Lemma P192 (b), `aP`) and `b_j` (Lemma P192 (a), `bP`) of the proved expansions are the coefficients of the note, `α_j = 2^j·a_j(½, ¼; (√5 − 1)/2)` and `β_j = 2^j·a_j(½, ¼; e^{−2πi/3})`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 76",
+   "v": 213,
+   "kind": "Corollary",
+   "label": "76",
+   "status": "partial",
+   "parts": {
+    "the two identities": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V213.corollary76",
+     "part": "the two identities",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem226.lean",
+     "line": 373,
+     "scope": "**Corollary 76**: `a_j(½, ¼; −1 − y) = (−1)^j·a_j(½, ¼; y)` and `c_j(−y₀/(1 + y₀)) = (−1)^j·c_j(y₀)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P251",
    "v": 213,
    "kind": "Lemma",
@@ -4660,6 +4700,24 @@
      "file": "lean/MockTheta/RecipeS.lean",
      "line": 190,
      "scope": "**Lemma P254** (the duality of the formal recipe): `a_j(1 − A, ½ − B; −1 − y) = (−1)^j·a_j(A, B; y)` for all `A, B, y` and every `j`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 226",
+   "v": 213,
+   "kind": "Theorem",
+   "label": "226",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V213.theorem226",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem226.lean",
+     "line": 304,
+     "scope": "**Theorem 226**: `c_j(y₀) = 2^j·a_j(½, ¼; 1/y₀)` for every `j` and every `y₀ ≠ 0, −2`."
     }
    ]
   },

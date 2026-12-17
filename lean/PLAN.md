@@ -394,6 +394,9 @@ Each stage uses only what the earlier stages provide.
    amplitude expansion near `μ*` and Lemma P190 on `[μ* − μ*/4, μ* + μ*/4]`
    (`MockTheta/LemmaP252e.lean`). Part 6: the assembly, Lemma P252 (b) for `A = ½`, `B = ¼`
    (`MockTheta/LemmaP252f.lean`).
+   v213 Theorem 226, `c_j(y₀) = 2^j·a_j(½, ¼; 1/y₀)` on `ℂ ∖ {0, −2}` (uniqueness of asymptotic
+   coefficients, then the identity theorem), and Corollaries 75 (`a_j = α_j`, `b_j = β_j`) and 76
+   (the two parity identities) (`MockTheta/Theorem226.lean`).
    Lemma P224 and Corollary 65 of v203, the formal Bailey transform (`MockTheta/LemmaP224.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
