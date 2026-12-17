@@ -4729,6 +4729,24 @@
      "scope": "**Lemma P284 (c)**: for `|q| < 1`, `G(−1; −q) = ½(1 − i)·G(i; q) + ½(1 + i)·G(−i; q)` and `𝒪(−q) = ½(1 + i)·G(i; q) + ½(1 − i)·G(−i; q)`."
     }
    ]
+  },
+  {
+   "id": "Theorem 242",
+   "v": 231,
+   "kind": "Theorem",
+   "label": "242",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V231.theorem242",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem242.lean",
+     "line": 585,
+     "scope": "**Theorem 242**: let `m` be even, `gcd(h, m) = 1`, `ζ = e^{2πih/m}`, `|z| = 1`. There are `t₀ > 0` and `C` depending on `m` only such that for `0 < t ≤ t₀` `|F(z; ζe^{−t}) − Σ_{n=0}^{m/2−1} zⁿζ^{n(n+1)/2}(−ζ; ζ)_n| ≤ C·t`."
+    }
+   ]
   }
  ]
 }

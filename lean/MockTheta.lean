@@ -138,3 +138,4 @@ public import MockTheta.LemmaP256
 public import MockTheta.LemmaP261
 public import MockTheta.LemmaP280
 public import MockTheta.LemmaP284
+public import MockTheta.Theorem242
