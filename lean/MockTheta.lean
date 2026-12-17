@@ -129,3 +129,5 @@ public import MockTheta.Corollary73
 public import MockTheta.Theorem197
 public import MockTheta.Corollary73OE
 public import MockTheta.Ball
+public import MockTheta.BallF
+public import MockTheta.LemmaP240

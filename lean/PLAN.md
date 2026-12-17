@@ -352,6 +352,9 @@ Each stage uses only what the earlier stages provide.
    (`MockTheta/Corollary73OE.lean`).
    Then ball arithmetic in `ℂ` checked by the kernel (`decide +kernel`), for the certified
    computations of Lemmas P240 and P241 (b) (`MockTheta/Ball.lean`).
+   Then Lemma P240 from checks on the circle `|𝗌| = R`: `u(𝗌) = u₀ + 𝗌v(𝗌)` with `v` the fixed
+   point of `v ↦ v − U(𝗌)(v²Q₂(𝗌v) − ½)` (`hyp240_of`, `MockTheta/LemmaP240.lean`; ball
+   arithmetic for `f`, `f′` in `MockTheta/BallF.lean`).
    Lemma P224 and Corollary 65 of v203, the formal Bailey transform (`MockTheta/LemmaP224.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
