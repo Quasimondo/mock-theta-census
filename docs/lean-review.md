@@ -1078,10 +1078,10 @@ None at the moment.
 
 ## v210 Lemma P241
 
-- **Lean:** `MockTheta.V210.lemmaP241_a` (part "a"), `lean/MockTheta/LemmaP241.lean`; status partial. (Reviewed 16 Dec 2026, commit `e5a6b0b`.)
-- **Statement:** (a) only: t·Re(Φ(u)/τ) = (Re Φ + σ·Im Φ)/(1 + σ²) ≤ H(u) = (|Φ| + Re Φ)/2, τ = t(1 + iσ), for every real σ and every u.
-- **Scope:** Φ(u) = −u²/2 + Li₂(e^{iu})/2 with Li₂ the series; the inequality holds for any complex value in place of Φ(u), so the convergence of the series (Im u ≥ 0) does not matter. (b), the computer-assisted part, not formalised.
-- **Verdict:** matches in part, as recorded.
+- **Lean:** `MockTheta.V210.lemmaP241_a` (part "a"), `lean/MockTheta/LemmaP241.lean` (reviewed 16 Dec 2026, commit `e5a6b0b`); `MockTheta.V210.lemmaP241_b` (part "b"), `lean/MockTheta/LemmaP241bFinal.lean` (reviewed 17 Dec 2026, commit `a4d19d9`).
+- **Statement:** (a): t·Re(Φ(u)/τ) = (Re Φ + σ·Im Φ)/(1 + σ²) ≤ H(u) = (|Φ| + Re Φ)/2, τ = t(1 + iσ), for every real σ and every u. (b): for u = `uL`, the function of Lemma P240 below, and u₁ = u(𝗌₁), 𝗌₁ = 2^{−1/2} (so 𝗌₁²/2 = σ₁ = ¼, as in the text): `Hyp241b uL`, i.e. H(u₁ + x) ≤ 0.2445 for all x ≥ 0 and Re(Φ(u₁ + x)/τ) ≤ −(Re(u₁ + x))²/(64t) for Re(u₁ + x) ≥ 8, |σ| ≤ λ, t > 0; and |u₁ − (0.53995962 + 0.43208402i)| < 10⁻⁸.
+- **Scope:** Φ(u) = −u²/2 + Li₂(e^{iu})/2 with Li₂ the series; in (a) the inequality holds for any complex value in place of Φ(u). (b) is the text's (b) word for word (the fields of `Hyp241b`, compared with the text under Lemma P242), with the point u₁ given as u(𝗌₁) for the Lean function, which is the text's u (see Lemma P240); the proof is not the text's: u₁ is enclosed by f(u₁) = ¼ and a Lipschitz bound for f′ instead of the winding number, H is certified on 1201 cells up to Re(u₁ + x) = 3 (the text: a grid up to 3.5) and beyond by |Li₂(z)| ≤ |z| + |z|²/(4(1 − |z|)) (the text: |δ| ≤ Li₂(e^{−y₁})/2). That u₁ lies on the path of steepest descent is said in the text's proof, not in the statement, and is not formalised.
+- **Verdict:** matches; (a) and (b) complete.
 
 ## v210 Lemma P242
 
@@ -1141,10 +1141,10 @@ None at the moment.
 
 ## v210 Corollary 73
 
-- **Lean:** `MockTheta.V210.corollary73_a` (part "a"), `MockTheta.V210.corollary73_b` (part "b"), `MockTheta.V210.corollary73_c` (part "c"), `MockTheta.V210.corollary73_a_OE` (part "a"), `MockTheta.V210.corollary73_b_OE` (part "b"), `MockTheta.V210.corollary73_c_OE` (part "c"), `lean/MockTheta/Corollary73.lean`, `lean/MockTheta/Corollary73OE.lean`; status partial. (Reviewed 17 Dec 2026, commit `47e7677`.)
-- **Statement:** (a), (b), (c) as in the text, with B_j(A, n) the circle integral in (b) (the text writes its Bessel form; they agree by Lemma P194 (a) of v190, not formalised) and the error of (c) written outside the bracket. Two versions: `corollary73_*` with Theorems 195, 197 as hypotheses, and `corollary73_*_OE` with them proved, so given only the certified Lemmas P240 and P241 (b).
-- **Scope:** given `Hyp240`, `Hyp241b` (reviewed under Lemma P242); V as the Clausen series with 1 ≤ V ≤ 1.025 proved, which gives c₁ < 0.994.
-- **Verdict:** matches, given the two certified lemmas (status partial for that reason).
+- **Lean:** `MockTheta.V210.corollary73_a` (part "a"), `MockTheta.V210.corollary73_b` (part "b"), `MockTheta.V210.corollary73_c` (part "c"), `MockTheta.V210.corollary73_a_OE` (part "a"), `MockTheta.V210.corollary73_b_OE` (part "b"), `MockTheta.V210.corollary73_c_OE` (part "c"), `lean/MockTheta/Corollary73.lean`, `lean/MockTheta/Corollary73OE.lean` (reviewed 17 Dec 2026, commit `47e7677`); `MockTheta.V210.corollary73_a_final`, `corollary73_b_final`, `corollary73_c_final`, `lean/MockTheta/Corollary73Final.lean` (reviewed 17 Dec 2026, commit `a4d19d9`).
+- **Statement:** (a), (b), (c) as in the text, with B_j(A, n) the circle integral in (b) (the text writes its Bessel form; they agree by Lemma P194 (a) of v190, not formalised) and the error of (c) written outside the bracket. Three versions: `corollary73_*` with Theorems 195, 197 as hypotheses; `corollary73_*_OE` with them proved, given `Hyp240`, `Hyp241b`; and `corollary73_*_final`, the same statements without hypotheses, obtained by applying `corollary73_*_OE` to `hyp240_uL`, `hyp241b_uL` for one and the same function `uL` (checked: the three proofs are one line each, and the statements are those of `corollary73_*_OE`, reviewed before).
+- **Scope:** V as the Clausen series with 1 ≤ V ≤ 1.025 proved, which gives c₁ < 0.994; the coefficients b_j of (b) are those of Lemma P192 (a) of v190 (the identification with the recipe (R) not formalised), a_j those of Lemma P192 (b).
+- **Verdict:** matches; without hypotheses since commit `a4d19d9`.
 
 ## v210 Theorem 221
 
@@ -1152,3 +1152,10 @@ None at the moment.
 - **Statement:** M\*(n) = M_{J(n)}(n) + O(n^{3/2}e^{c₁√n}), c₁ = √V/2 + A₀/√V, J(n) = ⌊0.26/t_n⌋, for every V > 0 (broader), with B_j the circle integral.
 - **Scope:** given `Hyp240`, `Hyp241b` (the text: given Lemmas P242, P243, which rest on the same two certified lemmas); the decimal c₁ = 0.99355 and the Bessel form are not formalised; n^C is n^{3/2}.
 - **Verdict:** matches, given the two certified lemmas.
+
+## v210 Lemma P240
+
+- **Lean:** `MockTheta.V210.lemmaP240` (parts "b", "c"), `lean/MockTheta/LemmaP240Final.lean`; the function `uL = uP Vf Uf` and `hyp240_uL` in `lean/MockTheta/LemmaP241b.lean`. (Reviewed 17 Dec 2026, commits `6ecc6d5`, `a4d19d9`.)
+- **Statement:** ∃ u, `Hyp240 u`: u analytic on the disc |𝗌| < (2ρ_G)^{1/2}, ρ_G = 0.27, with values in G = {|Re u| < 0.8, 0.005 < Im u < 1.3}, Φ(u(𝗌)) = A₀ − 𝗌²/2, u(0) = u₀ = i·log φ, u′(0) > 0, u(−𝗌₁) = −\overline{u(𝗌₁)}, and |𝗌|²/2 + π|u(𝗌)| > ρ = 0.26 for |𝗌|²/2 ≤ ρ.
+- **Scope:** (b) without the injectivity of 𝗌 on a subdomain of G and without the sign of Re u(𝗌) for real 𝗌; the symmetry at 𝗌₁ only (the fields of `Hyp240`, compared with the text under Lemma P242); (c) without its second sentence (the compact subset of Ω, which Lemma P242 proves from the first); (a) not formalised and not needed. The function is constructed differently: as the limit of a contraction whose conditions are certified on a circle |𝗌| = 12043/16384 > (2ρ_G)^{1/2} (4432 cells) and near u = 0 (298 cells), not by the argument principle. It is the text's u: an analytic u with Φ(u(𝗌)) = A₀ − 𝗌²/2, u(0) = u₀ and u′(0) > 0 is the local inverse of the text's 𝗌 near 0, and by uniqueness of analytic continuation on the disc the two agree. Standard axioms only (as recorded in the commit).
+- **Verdict:** matches in part ((b), (c) as used by Lemma P242); with Lemma P241 (b), the two hypotheses of Lemmas P242, P243, Theorem 221 and Corollary 73 are now discharged in Lean for the same function.
