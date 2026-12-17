@@ -386,6 +386,9 @@ Each stage uses only what the earlier stages provide.
    Lemma P251 of v213, the recipe (R) for real `s` (`MockTheta/LemmaP251.lean`).
    Lemma P252 of v213, part 1: the summand of `g_s(h/2)` as `F(hm, h)` via η, the saddle
    `μ* = 2L`, `Ψ(μ* + v) ≤ Ψ(μ*) − v²/4`, and the tails (`MockTheta/LemmaP252a.lean`).
+   Part 2: `Re Ψ(x + iy) ≤ Ψ(x) + C·y²`, holomorphy and Cauchy's estimate for `F(hz)`
+   (`MockTheta/LemmaP252b.lean`). Part 3: Poisson's formula for `χ(hx)F(hx)` with the error
+   `O(h^{N/2 − 1}e^{Ψ*/h})` from `N` partial integrations (`MockTheta/LemmaP252c.lean`).
    Lemma P224 and Corollary 65 of v203, the formal Bailey transform (`MockTheta/LemmaP224.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
