@@ -136,3 +136,5 @@ public import MockTheta.LemmaP241bFinal
 public import MockTheta.Corollary73Final
 public import MockTheta.LemmaP256
 public import MockTheta.LemmaP261
+public import MockTheta.LemmaP280
+public import MockTheta.LemmaP284
