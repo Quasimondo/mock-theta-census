@@ -9,8 +9,8 @@
 \usepackage{enumitem}
 \usepackage{etoolbox}
 \usepackage{needspace}
-% a section does not start in the last lines of a page: it needs room for the heading and about eight lines
-\pretocmd{\section}{\needspace{10\baselineskip}}{}{}
+% a section does not start in the last lines of a page: see the \needspace before each section in the body
+\raggedbottom
 \AtBeginEnvironment{longtable}{\small}
 \usepackage{xcolor}
 \usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!50!black]{hyperref}
@@ -65,12 +65,14 @@ The rule is a definition, not a statement about analytic continuation. The proof
 
 \maketitle
 
+\needspace{6\baselineskip}
 \section*{Authorship and status}
 Mario Klingemann (direction), with AI models: the proofs were written mainly by Claude Fable 5.2 (Anthropic), with contributions from other models that are named in the repository; they were checked numerically by a second model, Claude Opus 5.5, with its own code, and read in part by a third (ChatGPT).
 
 \textbf{Status of this draft.} Every proof behind this announcement was written by an AI model. None has been verified by a mathematician. ``Proved'' below means that a complete argument is written in the repository; it does not mean refereed. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: \href{https://github.com/Quasimondo/mock-theta-census}{github.com/Quasimondo/mock-theta-census}.
 
 
+\needspace{10\baselineskip}
 \section{Setting}
 Let \(k\ge 1\), \(1\le \ell\le k\), and put \(p=2k+3\), \(p'=2k+1\), \(\beta=2k-2\ell+1\). Write \((x)_n=(x;q)_n\) and \(\genfrac{[}{]}{0pt}{}{A}{B}\) for the Gaussian binomial coefficient. With \(\chi_r=1\) for \(r<\ell\) and \(\chi_r=0\) otherwise, the polynomials of (1.1) of the paper are, for \(b\in\lbrace 0,1\rbrace\),
 \[
@@ -100,6 +102,7 @@ By a theorem of Zwegers \cite{Z} and the criterion of the paper, \(q^{c}\mathcal
 Sections 2 to 4 are about this first family. The series \(F_2\), \(F_4\) of the paper are the subject of §5.
 
 
+\needspace{10\baselineskip}
 \section{Two series for every component}
 For \(j\ge 0\) and \(m\ge 1\) define the Laurent polynomials
 \[
@@ -127,6 +130,7 @@ A_\alpha=-\mathcal{N}^{+}_{(\alpha,\beta)}-\sum_{i=1}^{d-1}q^{-i(d-i)},\qquad B_
 The proof uses the Bailey pairs of the paper; the polynomials \(\varphi_\alpha\), \(\psi_m\) are what the specialisation of Bailey's lemma at a zero of the infinite product leaves over.
 
 
+\needspace{10\baselineskip}
 \section{The rule}
 The series \(A_\alpha\), \(B_\alpha\) do not converge for \(|q|>1\). Formally, the sums \(s_j=\sum_{n\ge 0}Q^{jn}\,Q^{-n(n+1)}(Q)_n\) satisfy a three-term relation: with \((Q)_n=(Q)_{n-1}(1-Q^n)\) for \(n\ge1\) and the shift \(n\to n+1\),
 \[
@@ -193,6 +197,7 @@ So the pair (series, rule of the series) is \((\mp\mathcal{N}^{+},\pm\mathcal{N}
 \textbf{Numerical evidence (independent of the proof).} Before the proof was found, the statement was a conjecture, verified as an identity of exact power series for all 38 components with \(k=2,3,4\) and both series each: 76 identities, to \(Q^{300}\) for \(k=2,3\) and to \(Q^{100}\) for \(k=4\).
 
 
+\needspace{10\baselineskip}
 \section{Outline of the proof of Theorem C}
 Notation: \(s=Q^{1/2}\); \(H_\kappa(z)=\sum_m\genfrac{[}{]}{0pt}{}{\kappa}{m}z^{\kappa-2m}\) the continuous q-Hermite polynomials; \(\mathrm{CT}\) the constant term in \(z\); and
 \[
@@ -220,6 +225,7 @@ E(z)&=\frac{1}{(sz;Q)_\infty(s/z;Q)_\infty},\qquad L(x)=\sum_{a,b\ge 0}Q^{ab}x^{
 \end{enumerate}
 
 
+\needspace{10\baselineskip}
 \section{The second family: \(F_2\) and \(F_4\)}
 \textbf{The series.} With \(H_n\) as in §1,
 \[
@@ -299,6 +305,7 @@ so \(\omega_1=1\), \(\omega_2=(1+q)/(qx)\), \(\omega_3=(1+q)(1+q^2)/(q^3x^2)-1/q
 So every one of the \(k(k+1)\) forms \(u_{\alpha,\beta}\) has a series whose rule gives its negative coefficients, up to a polynomial; \(r=1\) is \(F_2\), and \(r=k+1\) is a second series for the form of \(F_4\). The weights \(\omega_r\) are produced by the relation of the lattice values, and they are also the weights that Bailey's lemma, applied formally to the Bailey pair of the paper, assigns to the coset \(\alpha=2k+2-2r\). But for \(r\ge2\) the terms of \(T_r\) grow like \(q^{-(r-1)n}\): the lemma is used outside its range and the series diverges for \(|q|<1\). For these forms the half at \(1/Q\) is a statement about a series, and the half at \(q\) is not; no q-hypergeometric series for their positive coefficients is given here.
 
 
+\needspace{10\baselineskip}
 \section{Relation to the questions of the paper, and what is not claimed}
 \begin{itemize}
 \tightlist
@@ -321,6 +328,7 @@ So every one of the \(k(k+1)\) forms \(u_{\alpha,\beta}\) has a series whose rul
 \end{itemize}
 
 
+\needspace{10\baselineskip}
 \section{Where the proofs are}
 \begin{itemize}
 \tightlist
@@ -337,6 +345,7 @@ So every one of the \(k(k+1)\) forms \(u_{\alpha,\beta}\) has a series whose rul
 \textbf{Also in the repository, for the same forms:} for \(k=2\) the part of the rule that is linear in \(u_0\), \(u_{-1}\) consists of characters of the minimal model \(M(5,7)\); for every \(k\) it is a constant term of the kernel of step 3 against two theta functions, and this kernel consists of theta functions of degree \(2(k-1)\), with Ising characters as coefficients for \(k=3\).
 
 
+\needspace{8\baselineskip}
 \begin{thebibliography}{ADH}
 \bibitem[ADH]{ADH} G. E. Andrews, F. J. Dyson, D. Hickerson, Partitions and indefinite quadratic forms, Invent. Math. 91 (1988), 391--407.
 \bibitem[ABF]{ABF} G. E. Andrews, R. J. Baxter, P. J. Forrester, Eight-vertex SOS model and generalized Rogers--Ramanujan-type identities, J. Stat. Phys. 35 (1984), 193--266.

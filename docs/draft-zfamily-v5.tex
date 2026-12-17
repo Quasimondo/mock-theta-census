@@ -9,8 +9,8 @@
 \usepackage{enumitem}
 \usepackage{etoolbox}
 \usepackage{needspace}
-% a section does not start in the last lines of a page: it needs room for the heading and about eight lines
-\pretocmd{\section}{\needspace{10\baselineskip}}{}{}
+% a section does not start in the last lines of a page: see the \needspace before each section in the body
+\raggedbottom
 \AtBeginEnvironment{longtable}{\small}
 \usepackage{xcolor}
 \usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!50!black]{hyperref}
@@ -68,12 +68,14 @@ So one kernel integral interpolates between the Borel sum of a divergent series 
 
 \maketitle
 
+\needspace{6\baselineskip}
 \section*{Authorship and status}
 Mario Klingemann (direction), with AI models: the proofs were written by Claude Fable 5.2 (Anthropic); the numerical statements were rechecked by a second model, Claude Opus 5.5, with separate code, in several adversarial rounds whose reports are in the repository.
 
 \textbf{Status of this draft.} Every proof behind this announcement was written by an AI model. None has been verified by a mathematician. ``Proved'' below means that a complete argument is written in the repository; it does not mean refereed. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: \href{https://github.com/Quasimondo/mock-theta-census}{github.com/Quasimondo/mock-theta-census}.
 
 
+\needspace{10\baselineskip}
 \section{The family}
 For \(|q|<1\) put \(F(z;q)=\mathfrak{F}(z,-q;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n\). Then
 \[
@@ -95,6 +97,7 @@ along a contour \(L\) specified in the repository, and \(P=2^{-1/2}e^{\pi^2/(12t
 \]
 
 
+\needspace{10\baselineskip}
 \section{The exact formula}
 \begin{statement}{Theorem 1}{proved}For every \(a\in\mathbb{C}\) and \(\operatorname{Im}x>0\),
 \[
@@ -118,6 +121,7 @@ with an elementary factor \(\nu\) and a kernel integral \(J(v;w)\) whose kernel 
 \end{statement}
 
 
+\needspace{10\baselineskip}
 \section{The volume rule}
 For \(z=e^{2\pi ia}\), \(0<a<1\), let \(W\) be the root of
 \[
@@ -142,6 +146,7 @@ Its leading term is explicit, with a relative error \(O(1/X)\) for fixed \(a\), 
 The proof is a saddle-point analysis of the growing and of the decaying state integral on explicit contours, with no computer-assisted step, and a bound for the kernel integral that uses \(|\Phi_b|=1\) on the real line for real \(b\). What happens when the root of unity is fixed and \(q\) tends to it along the radius is the subject of §7.
 
 
+\needspace{10\baselineskip}
 \section{The classical points}
 \begin{statement}{Theorem 4}{proved, given classical identities and the known transformation law of \(\chi_0,\chi_1\)}At \(z=1\) and \(z=q\):
 
@@ -161,6 +166,7 @@ The proof is a saddle-point analysis of the growing and of the decaying state in
 At the other end, \(z=-1\), the kernel integral is the Borel sum of a divergent series, and \(\psi_1^*\) is not a modular form, a mock modular form, a false theta function, or a finite sum of products of such (proved, given standard growth bounds).
 
 
+\needspace{10\baselineskip}
 \section{The modular group}
 \begin{statement}{Theorem 5}{proved}There is a \(3\times3\) matrix \(\mathbf{J}(a;x)\) of q-series, with first row \((1,F(z),F(zq))\) and lower rows built from the Nahm sum \(H\), such that \(\mathbf{J}(a;x+1)=C_T\,\mathbf{J}(a;x)\) and, for \(\gamma=\begin{pmatrix}1&0\\2&1\end{pmatrix}\) acting by \((a,x)\mapsto(a/(2x+1),\,x/(2x+1))\),
 \[
@@ -173,10 +179,12 @@ with \(\Lambda\) elementary and \(\Omega_\gamma\) a matrix of state integrals. \
 \end{statement}
 
 
+\needspace{10\baselineskip}
 \section{Across the real axis}
 The same kernel integrals continue to \(|q|>1\). There the transformation law has one solution, a pair of false theta functions. The reason (proved, given the classical laws): the kernel integrals are the period integral of one theta pair of weight 3/2, which is the shadow of \((\varphi_0,\varphi_1)\) above the axis and whose Eichler integral is the false theta pair below it. So the state integrals realise the correspondence between mock and false theta functions under \(q\to1/q\), for all ten fifth-order functions.
 
 
+\needspace{10\baselineskip}
 \section{Radial growth at every root of unity}
 In Theorem 3 the variable \(q\) is a root of unity and its order grows. Here the root is fixed and \(q\) tends to it along the radius. Let \(\zeta=e^{2\pi ih/m}\) with \(\gcd(h,m)=1\), let \(z=e^{2\pi ia}\) with real \(a\), and let \(\alpha\in(-\tfrac12,\tfrac12]\) be \(ma\) modulo 1, so that \(z^m=e^{2\pi i\alpha}\). For \(|\alpha|<\tfrac12\) the equation \(w^2+w=z^{-m}\) (the shape equation of §3 for \(z^m\)) has exactly one root \(w\) in the open unit disc. Put
 \[
@@ -223,6 +231,7 @@ The error in Theorem 9 is \(O(1)\), not a relative error. The proof chains the l
 The proof of Theorems 7 and 8 does not use the state integrals. With \(n=jm+r\) the terms of the series are an analytic function of \(j\); the sum over \(j\) is one integral plus two kernel integrals that are exponentially small; and the real part of the potential is concave along horizontal lines, so the saddle is the only maximum on its line. There is no computer-assisted step. Theorem 8 is elementary: at even order the factor \(1+q^{m/2}\) of \((-q;q)_n\) vanishes at the root.
 
 
+\needspace{10\baselineskip}
 \section{Relation to the literature, and what is not claimed}
 \begin{itemize}
 \tightlist
@@ -241,6 +250,7 @@ The proof of Theorems 7 and 8 does not use the state integrals. With \(n=jm+r\) 
 \end{itemize}
 
 
+\needspace{10\baselineskip}
 \section{Where the proofs are}
 \begin{itemize}
 \tightlist

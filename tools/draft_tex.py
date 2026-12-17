@@ -37,8 +37,8 @@ PREAMBLE = r"""\documentclass[11pt]{amsart}
 \usepackage{enumitem}
 \usepackage{etoolbox}
 \usepackage{needspace}
-% a section does not start in the last lines of a page: it needs room for the heading and about eight lines
-\pretocmd{\section}{\needspace{10\baselineskip}}{}{}
+% a section does not start in the last lines of a page: see the \needspace before each section in the body
+\raggedbottom
 \AtBeginEnvironment{longtable}{\small}
 \usepackage{xcolor}
 \usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!50!black]{hyperref}
@@ -191,12 +191,13 @@ def main(path):
     out.append("\\begin{document}")
     out.append("\\begin{abstract}\n" + cites(convert(abstract), keys).strip() + "\n\\end{abstract}")
     out.append("\\maketitle")
-    if notes: out.append("\\section*{Authorship and status}\n" + cites(convert(notes), keys))
+    # room that a heading needs below it, in lines; the status section is plain text and may start lower on page 1
+    if notes: out.append("\\needspace{6\\baselineskip}\n\\section*{Authorship and status}\n" + cites(convert(notes), keys))
     for name, bl in body:
-        out.append("\\section{%s}\n" % pandoc(name).strip() + cites(convert(bl), keys))
+        out.append("\\needspace{10\\baselineskip}\n\\section{%s}\n" % pandoc(name).strip() + cites(convert(bl), keys))
     if items:
         longest = max(keys, key=len)
-        bib = ["\\begin{thebibliography}{%s}" % longest]
+        bib = ["\\needspace{8\\baselineskip}\n\\begin{thebibliography}{%s}" % longest]
         for k, t in items: bib.append("\\bibitem[%s]{%s} %s" % (k, k, pandoc(t).strip()))
         bib.append("\\end{thebibliography}")
         out.append("\n".join(bib))

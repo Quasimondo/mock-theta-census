@@ -9,8 +9,8 @@
 \usepackage{enumitem}
 \usepackage{etoolbox}
 \usepackage{needspace}
-% a section does not start in the last lines of a page: it needs room for the heading and about eight lines
-\pretocmd{\section}{\needspace{10\baselineskip}}{}{}
+% a section does not start in the last lines of a page: see the \needspace before each section in the body
+\raggedbottom
 \AtBeginEnvironment{longtable}{\small}
 \usepackage{xcolor}
 \usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!50!black]{hyperref}
@@ -52,12 +52,14 @@ In one line:
 
 \maketitle
 
+\needspace{6\baselineskip}
 \section*{Authorship and status}
 Mario Klingemann (direction), with AI models: the mathematics and the text were produced by Claude Fable 5.2 (Anthropic); a second model, Claude Opus 5.5, reread every proof and recomputed the numbers with its own code; its reports are in the repository.
 
 \textbf{Status of this draft.} Theorems 1 and 2 have complete written proofs in the repository (the addenda named in §4), several of them computer-assisted (inequalities certified in ball arithmetic). Every addendum named here was rechecked by the second AI model with its own code, the last on 16 December 2026; no gap was found. A weaker form of Theorem 1, which contains the parity term to every fixed order, is formalised in Lean 4 and accepted by its kernel (§4, at the end); the sharp form of Theorem 1 and Theorem 2 are not. \textbf{No proof has been verified by a mathematician.} Conjecture 3 is open. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: \href{https://github.com/Quasimondo/mock-theta-census}{github.com/Quasimondo/mock-theta-census}.
 
 
+\needspace{10\baselineskip}
 \section{Setting}
 The generating function of \(\mathrm{OE}(n)\) is
 \[
@@ -70,6 +72,7 @@ a Nahm sum (\(A=\tfrac12\), \(B=\tfrac14\) in the nome \(q^2\)) that is not modu
 by a Tauberian argument, and remarks that the circle method is hard here for lack of bounds at the other roots of unity.
 
 
+\needspace{10\baselineskip}
 \section{The parity term}
 Let \(A_0=\pi^2/20\) and \(A_1=i\,\mathrm{Cl}_2/2\), let \(I_\nu\) be the modified Bessel function, and
 \[
@@ -142,6 +145,7 @@ c(n)&=C_J(n)+(-1)^n\,V_1(n)+S_6(n)+O\big(n^{-1}e^{x}\big).
 \(S_6\) is the term of the sixth roots of unity, and \(\limsup|{-2p(n)}-C_J(n)|\sqrt n\,e^{-x}=3^{-7/12}\). In particular \(\limsup\log|c(n)|/\sqrt n=\sqrt{\mathrm{Cl}_2}\): the square root of the volume of the regular ideal tetrahedron is the exponential growth rate of the integer sequence \(c(n)\). The two lines are equivalent by Ramanujan's identity \(\theta_4(q)\,\mathcal{O}(q)=v_1(-q)-2P(q)\) (\cite{A}, (1.10) and (1.11)). Moreover \((-1)^nV_1(n)\) equals the Bessel series of the expansion at \(q=\pm i\), cut after \(\lfloor\sqrt n/8\rfloor\) terms, up to \(O(e^{0.4999\sqrt n})\); its first term is the main term of \cite{FMRS}.
 
 
+\needspace{10\baselineskip}
 \section{All roots of unity}
 Write \(e(t)=e^{2\pi it}\), and let \(\zeta=e(p/N)\) be a primitive \(N\)-th root of unity.
 
@@ -195,6 +199,7 @@ of size \(e^{\rho\sqrt n}\) with \(\rho\approx\mathrm{Cl}_2/(\pi N\sqrt T)\): 0.
 Theorem 1 is this statement for \(\rho\) just below \(\rho_4\), with \(Z_1=M\), \(Z_2=(-1)^nW\) cut, and \(F_4\) the term \(j=0\) of \(Z_4\). At \(q=-1\) the dual factor \(\mathcal O(-p)\) is proved as an asymptotic statement (§4). Everything else in the conjecture is open.
 
 
+\needspace{10\baselineskip}
 \section{How the theorems are proved}
 The proofs are in the addenda of the repository (\texttt{docs/\allowbreak addendum-\allowbreak vN.md}); this section says how they go and where each part is.
 
@@ -252,6 +257,7 @@ where \(J_0\), \(J_2\) are two values of one state integral. They rest on a stat
 \textbf{History.} The three statements were announced as conjectures on 30 November 2026, from the formal expansions of §5 and the numbers of §6. The proofs were found between 8 and 16 December 2026, in this order: the leading parity term relative to an arc integral (v189), every fixed order (v190, v192), the cut series with the error \(e^{0.994\sqrt n}\) (v210 to v212), Theorem 2 (v218 to v225), and Theorem 1 in its sharp form (v230, v232).
 
 
+\needspace{10\baselineskip}
 \section{Where the formulas come from}
 \begin{itemize}
 \tightlist
@@ -266,6 +272,7 @@ where \(J_0\), \(J_2\) are two values of one state integral. They rest on a stat
 \end{itemize}
 
 
+\needspace{10\baselineskip}
 \section{Evidence}
 \(\mathrm{OE}(n)\) was computed exactly (integers) up to \(n=40\,001\). The tables of the two theorems were made before the proofs, with a fixed number of terms; they are kept as they were.
 
@@ -355,6 +362,7 @@ With all 34 terms of rate ≥ 0.067, what is left of \(\mathrm{OE}(n)\) is of or
 The expansions themselves, truncated at \(w^{12}\), agree with the directly summed \(\mathcal{O}(\zeta e^{-w})\) on five rays with errors of the size of the first omitted term, for all roots of order \(N\le 12\).
 
 
+\needspace{10\baselineskip}
 \section{Relation to the literature}
 \begin{itemize}
 \tightlist
@@ -377,6 +385,7 @@ The expansions themselves, truncated at \(w^{12}\), agree with the directly summ
 \end{itemize}
 
 
+\needspace{10\baselineskip}
 \section{Questions}
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
@@ -392,6 +401,7 @@ The expansions themselves, truncated at \(w^{12}\), agree with the directly summ
 \end{enumerate}
 
 
+\needspace{10\baselineskip}
 \section{Where to check}
 \begin{itemize}
 \tightlist
@@ -406,6 +416,7 @@ The expansions themselves, truncated at \(w^{12}\), agree with the directly summ
 \end{itemize}
 
 
+\needspace{8\baselineskip}
 \begin{thebibliography}{FMRS}
 \bibitem[A]{A} G. E. Andrews, Ramanujan's ``Lost'' Notebook IV: Stacks and alternating parity in partitions, Adv. Math. 53 (1984), 55--74.
 \bibitem[AM]{AM} M. Aljanabi, K. Mondal, Quantum modularity and resurgence of the q-Pochhammer symbol, arXiv:2611.36965 (2026).
