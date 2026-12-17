@@ -4432,6 +4432,35 @@
    ]
   },
   {
+   "id": "Lemma P240",
+   "v": 210,
+   "kind": "Lemma",
+   "label": "P240",
+   "status": "partial",
+   "parts": {
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V210.lemmaP240",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP240Final.lean",
+     "line": 77,
+     "scope": "**Lemma P240 (b), (c)** of v210: the inverse `u(𝗌)` (`Hyp240`), certified in ball arithmetic."
+    },
+    {
+     "name": "MockTheta.V210.lemmaP240",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP240Final.lean",
+     "line": 77,
+     "scope": "**Lemma P240 (b), (c)** of v210: the inverse `u(𝗌)` (`Hyp240`), certified in ball arithmetic."
+    }
+   ]
+  },
+  {
    "id": "Lemma P241",
    "v": 210,
    "kind": "Lemma",
