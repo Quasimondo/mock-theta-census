@@ -4675,6 +4675,42 @@
    ]
   },
   {
+   "id": "Theorem 222",
+   "v": 211,
+   "kind": "Theorem",
+   "label": "222",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V211.theorem222",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem222.lean",
+     "line": 671,
+     "scope": "**Theorem 222** of v211, a soft form."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 223",
+   "v": 211,
+   "kind": "Theorem",
+   "label": "223",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V211.theorem223",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem222.lean",
+     "line": 772,
+     "scope": "**Theorem 223** of v211 (Conjecture 1 with cut series), a soft form."
+    }
+   ]
+  },
+  {
    "id": "Corollary 75",
    "v": 213,
    "kind": "Corollary",
