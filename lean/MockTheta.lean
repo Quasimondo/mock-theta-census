@@ -155,3 +155,4 @@ public import MockTheta.MinusSaddle
 public import MockTheta.MinusModel
 public import MockTheta.MinusLaplaceA
 public import MockTheta.MinusLaplaceB
+public import MockTheta.MinusP247

@@ -408,6 +408,8 @@ Each stage uses only what the earlier stages provide.
    Lemma P244 (b) (`MockTheta/MinusModel.lean`); the piece `Γ₀` in Laplace form and the
    holomorphy of `𝔟_i` (`MockTheta/MinusLaplaceA.lean`); Lemma P246 (b), soft
    (`MockTheta/MinusLaplaceB.lean`).
+   Lemma P247 (a), (b), soft: the proof of Lemma P243 for an abstract `𝔟` (`BD`), the
+   coefficients against Lemma P192 (a) of v190 (`MockTheta/MinusP247.lean`).
    Lemma P224 and Corollary 65 of v203, the formal Bailey transform (`MockTheta/LemmaP224.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,

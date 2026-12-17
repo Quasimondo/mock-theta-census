@@ -4646,6 +4646,35 @@
    ]
   },
   {
+   "id": "Lemma P247",
+   "v": 211,
+   "kind": "Lemma",
+   "label": "P247",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V211.lemmaP247_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/MinusP247.lean",
+     "line": 1071,
+     "scope": "**Lemma P247 (a)** of v211, a soft form."
+    },
+    {
+     "name": "MockTheta.V211.lemmaP247_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/MinusP247.lean",
+     "line": 1087,
+     "scope": "**Lemma P247 (b)** of v211, a soft form."
+    }
+   ]
+  },
+  {
    "id": "Corollary 75",
    "v": 213,
    "kind": "Corollary",
