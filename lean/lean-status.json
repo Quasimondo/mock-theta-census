@@ -4719,6 +4719,7 @@
    "parts": {
     "a": "proved",
     "b, for Theorems 197, 198, 221 and Corollary 73": "proved",
+    "b, for Theorems 222 and 223": "proved",
     "c": "proved",
     "the identities a_j = α_j and b_j = β_j": "proved"
    },
@@ -4746,6 +4747,14 @@
      "file": "lean/MockTheta/Corollary75.lean",
      "line": 163,
      "scope": "**Corollary 75 (c)**: Corollary 50 of v190 with the coefficients `α_j`, `β_j` of the note, so the formal expansions of v45 at `q = 1` and `q = −1` are asymptotic expansions to every order."
+    },
+    {
+     "name": "MockTheta.V213.corollary75_b_soft",
+     "part": "b, for Theorems 222 and 223",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary75Soft.lean",
+     "line": 33,
+     "scope": "**Corollary 75 (b)** for Theorems 222 and 223 of v211: the soft forms with the series `M` and `W` of the note."
     },
     {
      "name": "MockTheta.V213.corollary75",
