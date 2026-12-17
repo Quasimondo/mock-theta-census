@@ -159,6 +159,8 @@ Together: F = (2π/(Tβ))^{1/2}·e^{V_α(X\*)/T}·(𝔤(y)A + O(t)) + e^{Φ\*/T}
 
 4. If A = 0, (a) gives F = O(t^{1/2}·e^{Φ\*/(m²t)}) + O(1) only. The next terms of Laplace's method would each have to vanish for F to be bounded.
 
+5. (The volume; proved; added 17 Dec 2026 for the draft v4 of the z-family.) Im V_α(X\*) = D(−w), with D the Bloch–Wigner dilogarithm D(x) = Im Li₂(x) + arg(1 − x)·log|x|, and |D(−w)| is the volume Vol(z^m) of `docs/zfamily-theorems-v1.md` (the ideal tetrahedron with the shape W, W² + W = z^{−m}). Proof: V_α(X\*) = Li₂(−w) − ½log²w − 2πiα·log w + π²/12, so Im V_α(X\*) = Im Li₂(−w) − log|w|·(arg w + 2πα) = Im Li₂(−w) + log|w|·arg(1 + w), by arg w + arg(1 + w) = −2πα (proof of Lemma P302 (a); for α < 0 by conjugation). The other root of the equation is W = −1 − w, and D(1 + w) = D(1 − (−w)) = −D(−w) (classical), so |D(−W)| = |D(−w)| for both roots. Checked numerically at α = 0.05, 0.2, 0.37 (12 digits). So the saddle value is V = 4π²κ₁ ± i·Vol: its imaginary part is the rate of the growth with the order at the even roots of unity themselves (Theorem 15 there), its real part the rate of the radial growth at a fixed odd root.
+
 ---
 
 ## 5. Even order

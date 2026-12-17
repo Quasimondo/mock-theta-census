@@ -1,12 +1,12 @@
 # A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group
 
-**Research announcement. Draft v3, 6 December 2026.**
+**Research announcement. Draft v4, 17 December 2026.** (New against v3 of 6 December: §7, the growth along the radius at every root of unity, Theorems 7 and 8. Sections 1 to 6 are unchanged.)
 
 Mario Klingemann (direction), with AI models: the proofs were written by Claude Fable 5.2 (Anthropic); the numerical statements were rechecked by a second model, Claude Opus 5.5, with separate code, in several adversarial rounds whose reports are in the repository.
 
 **Status of this draft.** Every proof behind this announcement was written by an AI model. None has been verified by a mathematician. "Proved" below means that a complete argument is written in the repository; it does not mean refereed. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: [github.com/Quasimondo/mock-theta-census](https://github.com/Quasimondo/mock-theta-census).
 
-**Keywords.** mock theta functions, fifth-order mock theta functions, Ramanujan, state integrals, Faddeev quantum dilogarithm, Nahm sums, quantum modular forms, holomorphic quantum modular forms, Jacobi variable, Mordell integrals, false theta functions, ideal tetrahedron, Bloch–Wigner dilogarithm, volume conjecture, resurgence.
+**Keywords.** mock theta functions, fifth-order mock theta functions, Ramanujan, state integrals, Faddeev quantum dilogarithm, Nahm sums, quantum modular forms, holomorphic quantum modular forms, Jacobi variable, Mordell integrals, false theta functions, ideal tetrahedron, Bloch–Wigner dilogarithm, volume conjecture, resurgence, radial limits at roots of unity.
 
 ---
 
@@ -22,8 +22,9 @@ contains Ramanujan's fifth-order mock theta functions $\psi_1,\psi_0$ ($y=-q$; $
 
 1. **An exact formula.** Every member is a state integral of Faddeev's quantum dilogarithm plus state integrals times the same family at the dual point.
 2. **A volume rule.** For $|z|=1$, $z\ne1$, the growth of $\mathfrak{F}(z,-q;q)$ at the roots of unity $q=e^{2\pi i/X}$, $X$ even, is $\mathrm{Vol}(z)/2\pi$, where $\mathrm{Vol}(z)$ is the volume of the ideal tetrahedron with shape $W$, $W^2+W=1/z$. At $z=-1$ this is the regular ideal tetrahedron; at $z=1$ the volume is 0.
-3. **The classical laws as the endpoint.** At $z=1$ and $z=q$ the exact formula becomes the transformation laws of $\psi_1,\psi_0,f_1,f_0$ of Zwegers and Gordon–McIntosh: the state integrals become entries of the S-matrix of the Rogers–Ramanujan functions, and the kernel integral becomes the Mordell integral.
-4. **The modular group.** $(1,F(z),F(zq))$ is the first row of a $3\times3$ matrix of q-series that transforms under $\Gamma_0(2)$ with a cocycle of state integrals, holomorphic on a cut plane, with $z$ as a continuous Jacobi variable. With $y$ free, one frame transforms under the generators $S$ and $T$ of $\mathrm{SL}_2(\mathbb{Z})$, with two Jacobi variables.
+3. **Every root of unity.** Along the radius to a root of unity of odd order $m$, $\mathfrak{F}(z,-q;q)$ grows like $t^{-1/2}e^{R/(m^2t)}$ exactly when $z^m$ is closer to 1 than $a_0=0.10737$ of a turn (apart from the zeros of an explicit amplitude), and is bounded otherwise; $R$ is the real part of the saddle value of one dilogarithm potential, whose imaginary part is $\pm\mathrm{Vol}(z^m)$. At even order the function tends to the finite sum of the volume rule.
+4. **The classical laws as the endpoint.** At $z=1$ and $z=q$ the exact formula becomes the transformation laws of $\psi_1,\psi_0,f_1,f_0$ of Zwegers and Gordon–McIntosh: the state integrals become entries of the S-matrix of the Rogers–Ramanujan functions, and the kernel integral becomes the Mordell integral.
+5. **The modular group.** $(1,F(z),F(zq))$ is the first row of a $3\times3$ matrix of q-series that transforms under $\Gamma_0(2)$ with a cocycle of state integrals, holomorphic on a cut plane, with $z$ as a continuous Jacobi variable. With $y$ free, one frame transforms under the generators $S$ and $T$ of $\mathrm{SL}_2(\mathbb{Z})$, with two Jacobi variables.
 
 So one kernel integral interpolates between the Borel sum of a divergent series at $z=-1$ and a Mordell integral at $z=1$, and the state integrals interpolate between carrying a hyperbolic volume and being S-matrix entries.
 
@@ -102,7 +103,7 @@ Its leading term is explicit, with a relative error $O(1/X)$ for fixed $a$, and
 \lim_{X\to\infty,\ X\text{ even}}\ \frac1X\,\log\big|F(z;e^{2\pi i/X})\big|=\frac{\mathrm{Vol}(z)}{2\pi}.
 ```
 
-The proof is a saddle-point analysis of the growing and of the decaying state integral on explicit contours, with no computer-assisted step, and a bound for the kernel integral that uses $|\Phi_b|=1$ on the real line for real $b$.
+The proof is a saddle-point analysis of the growing and of the decaying state integral on explicit contours, with no computer-assisted step, and a bound for the kernel integral that uses $|\Phi_b|=1$ on the real line for real $b$. What happens when the root of unity is fixed and $q$ tends to it along the radius is the subject of §7.
 
 ## 4. The classical points
 
@@ -131,21 +132,59 @@ with $\Lambda$ elementary and $\Omega_\gamma$ a matrix of state integrals. $\Ome
 
 The same kernel integrals continue to $|q|>1$. There the transformation law has one solution, a pair of false theta functions. The reason (proved, given the classical laws): the kernel integrals are the period integral of one theta pair of weight 3/2, which is the shadow of $(\varphi_0,\varphi_1)$ above the axis and whose Eichler integral is the false theta pair below it. So the state integrals realise the correspondence between mock and false theta functions under $q\to1/q$, for all ten fifth-order functions.
 
-## 7. Relation to the literature, and what is not claimed
+## 7. Radial growth at every root of unity
+
+In Theorem 3 the variable $q$ is a root of unity and its order grows. Here the root is fixed and $q$ tends to it along the radius. Let $\zeta=e^{2\pi ih/m}$ with $\gcd(h,m)=1$, let $z=e^{2\pi ia}$ with real $a$, and let $\alpha\in(-\tfrac12,\tfrac12]$ be $ma$ modulo 1, so that $z^m=e^{2\pi i\alpha}$. For $|\alpha|<\tfrac12$ the equation $w^2+w=z^{-m}$ (the shape equation of §3 for $z^m$) has exactly one root $w$ in the open unit disc. Put
+
+```math
+V(\alpha)=\mathrm{Li}_2(-w)-\tfrac12\log^2w-2\pi i\alpha\,\log w+\frac{\pi^2}{12},\qquad R(\alpha)=\operatorname{Re}V(\alpha),
+```
+
+with principal logarithms. This is the value of the potential $2\pi i\alpha X-X^2/2+\mathrm{Li}_2(-e^{-X})+\pi^2/12$ at its saddle $X=-\log w$. Its imaginary part is the volume of §3: $\operatorname{Im}V(\alpha)=D(-w)$ and $|D(-w)|=\mathrm{Vol}(z^m)$, because $\arg w+\arg(1+w)=-2\pi\alpha$, the other root of the shape equation is $-1-w$, and $D(1+w)=-D(-w)$. The real part $R$ is even, strictly decreasing on $[0,\tfrac12)$ from $R(0)=\pi^2/60$ to $-\pi^2/3$, and has exactly one zero, $a_0=0.1073658\ldots$
+
+**Theorem 7** (odd order; proved). Let $m$ be odd and $|\alpha|<\tfrac12$, and let $y=w^{1/m}$ (principal root). As $t\to0^+$,
+
+```math
+F(z;\zeta e^{-t})=\Big(\frac{2\pi\,(1+w)}{m^2t\,(1+2w)}\Big)^{1/2}e^{V(\alpha)/(m^2t)}\,\big(\mathfrak{g}\,A+O(t)\big)+O(1),
+```
+
+with
+
+```math
+A=\sum_{r=0}^{m-1}\zeta^{r(r+1)/2}\prod_{k=1}^{r}z\,y\,(1+\zeta^ky),\qquad \mathfrak{g}=y^{1/2}\prod_{\rho=1}^{m}\Big(\frac{1+\zeta^\rho y}{1+\zeta^\rho}\Big)^{\rho/m-1/2}.
+```
+
+So for $|\alpha|<a_0$ and $A\ne0$: $\log|F(z;\zeta e^{-t})|=R(\alpha)/(m^2t)+\tfrac12\log(1/t)+O(1)$; and for $a_0<|\alpha|\le\tfrac12$ the function stays bounded. For $m=1$ the leading term is $(1+w)\,w^{1/2}\,(\pi/(t(1+2w)))^{1/2}\,e^{V(\alpha)/t}$.
+
+**Theorem 8** (even order; proved). Let $m$ be even. For every $z$ on the unit circle, as $t\to0^+$,
+
+```math
+F(z;\zeta e^{-t})=\sum_{n<m/2}z^n\,\zeta^{n(n+1)/2}\,(-\zeta;\zeta)_n+O(t).
+```
+
+So at a root of unity of odd order $m$ the function $F(z;\cdot)$ grows along the radius on $m$ arcs of the $z$-circle, of half-width $a_0/m$ around the $m$-th roots of unity, except at the zeros of the amplitude $A$, and is bounded outside their closures. At even order it does not grow for any $z$, and its radial limit is the finite sum of Theorem 3 (there for $h=1$), whose size for large order is given by the volume. One saddle value carries both rules: its imaginary part is the rate of Theorem 3, its real part the rate of Theorem 7.
+
+At $z=1$ the function is $\psi_1$ and Theorem 7 gives the growth $t^{-1/2}e^{\pi^2/(60m^2t)}$ at odd $m$ whenever $A\ne0$. Numerically (odd $m\le45$) $A$ vanishes at $z=1$ exactly when $5\mid m$ and $h\equiv\pm2\pmod 5$, and there $\psi_1$ stays bounded. This is not proved here; Theorem 7 only removes the leading term at a zero of $A$.
+
+The proof does not use the state integrals. With $n=jm+r$ the terms of the series are an analytic function of $j$; the sum over $j$ is one integral plus two kernel integrals that are exponentially small; and the real part of the potential is concave along horizontal lines, so the saddle is the only maximum on its line. There is no computer-assisted step. Theorem 8 is elementary: at even order the factor $1+q^{m/2}$ of $(-q;q)_n$ vanishes at the root.
+
+## 8. Relation to the literature, and what is not claimed
 
 - **The structure is known from knots.** Garoufalidis, Gu, Mariño and Wheeler (arXiv:2111.04763) describe, for the figure-eight knot, a $3\times3$ matrix with a trivial row, a state integral with a tanh-type kernel, its factorisation into q-series and dual series, and a perturbative series whose Borel singularities are the non-trivial actions. The sign twist $\psi_1^*$ fits this structure almost point by point (a dictionary is in the repository). The present family is an instance of that structure that does not come from a knot. What differs: the asymptotics and Borel summability that are conjectures there for the figure-eight knot are proved here for $\psi_1^*$, and the Jacobi variable ends, at $z=1$, in Ramanujan's functions and a Mordell integral.
 - **The state integrals** are bilinear in a rank-one Nahm sum with a Jacobi variable, of the kind treated by Wheeler (thesis, Bonn 2023) and Garoufalidis–Zagier (arXiv:2111.06645). Matrix-valued holomorphic quantum modular forms are theirs, and those of An–Garoufalidis–Li (arXiv:2403.02880); in the examples we found there is no Jacobi variable and no mock theta function.
 - **The laws at $z=1$** are those of Zwegers and Gordon–McIntosh; they are not new. What is announced is the family that contains them and the formula that specialises to them.
 - **Mock and false:** the crossing of the real axis is related to work of Jagadale, Costin–Dunne–Saraeb and Cheng et al. on dual false theta functions; the comparison is in the repository.
+- **The radial growth** at $z=1$ is the behaviour of $\psi_1$ at the cusps, which follows from its mock modularity (Zwegers; Gordon–McIntosh). For general $z$ on the unit circle we have not searched the literature for Theorems 7 and 8.
 - **What we did not find** in a partial search (recorded in the repository, 4 December 2026): a treatment of the family $\mathfrak{F}(z,y;q)$ as a whole, of its exact formula, of the volume rule for it, of its frame under $\mathrm{SL}_2(\mathbb{Z})$, or of the passage from $z=-1$ to $z=1$. This is no claim of priority.
 
-## 8. Where the proofs are
+## 9. Where the proofs are
 
 - Statements, chain of dependencies and proofs in one document: [`docs/zfamily-theorems-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/zfamily-theorems-v1.md). Theorem 1 is Theorem Z there; Theorem 2 is Theorems Y, Y′; Theorem 3 is Theorems 13, 14, 15, 15′ with Theorem 7′ and Lemma J; Theorem 4 is Proposition M and Theorems 16, 17, 19; Theorem 5 is Theorems 20 to 25 and 30 with Proposition T; Theorem 6 is Theorems 26, 28, 29; §6 is Proposition X and Theorems 33 to 35.
+- Theorems 7 and 8 are Theorems 241 and 242 of [`docs/addendum-v231.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v231.md) (16 December 2026). The exponent, the threshold and the amplitude were first found numerically by the second model, which stated them as a conjecture and afterwards checked the proof with its own code.
 - The case $z=-1$ in full: [`docs/psi-star-theorems-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/psi-star-theorems-v1.md).
 - The comparison with Garoufalidis–Gu–Mariño–Wheeler: [`docs/related-ggmw.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/related-ggmw.md); the record of the searches: [`docs/novelty-markers.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/novelty-markers.md).
 - The family was found through a computational census of Ramanujan-style q-series; the census, an interactive explorer and a map of all results are at [quasimondo.github.io/mock-theta-census](https://quasimondo.github.io/mock-theta-census/).
 
 ## How to cite
 
-M. Klingemann, with Claude Fable 5.2 (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v3, 6 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v3.html
+M. Klingemann, with Claude Fable 5.2 (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v4, 17 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v4.html

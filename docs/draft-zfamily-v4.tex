@@ -32,9 +32,9 @@
 
 \author{Mario Klingemann}
 
-\date{Draft v3, 6 December 2026}
+\date{Draft v4, 17 December 2026}
 
-\keywords{mock theta functions, fifth-order mock theta functions, Ramanujan, state integrals, Faddeev quantum dilogarithm, Nahm sums, quantum modular forms, holomorphic quantum modular forms, Jacobi variable, Mordell integrals, false theta functions, ideal tetrahedron, Bloch--Wigner dilogarithm, volume conjecture, resurgence}
+\keywords{mock theta functions, fifth-order mock theta functions, Ramanujan, state integrals, Faddeev quantum dilogarithm, Nahm sums, quantum modular forms, holomorphic quantum modular forms, Jacobi variable, Mordell integrals, false theta functions, ideal tetrahedron, Bloch--Wigner dilogarithm, volume conjecture, resurgence, radial limits at roots of unity}
 
 \begin{document}
 
@@ -52,6 +52,8 @@ contains Ramanujan's fifth-order mock theta functions \(\psi_1,\psi_0\) (\(y=-q\
   \textbf{An exact formula.} Every member is a state integral of Faddeev's quantum dilogarithm plus state integrals times the same family at the dual point.
 \item
   \textbf{A volume rule.} For \(|z|=1\), \(z\ne1\), the growth of \(\mathfrak{F}(z,-q;q)\) at the roots of unity \(q=e^{2\pi i/X}\), \(X\) even, is \(\mathrm{Vol}(z)/2\pi\), where \(\mathrm{Vol}(z)\) is the volume of the ideal tetrahedron with shape \(W\), \(W^2+W=1/z\). At \(z=-1\) this is the regular ideal tetrahedron; at \(z=1\) the volume is 0.
+\item
+  \textbf{Every root of unity.} Along the radius to a root of unity of odd order \(m\), \(\mathfrak{F}(z,-q;q)\) grows like \(t^{-1/2}e^{R/(m^2t)}\) exactly when \(z^m\) is closer to 1 than \(a_0=0.10737\) of a turn (apart from the zeros of an explicit amplitude), and is bounded otherwise; \(R\) is the real part of the saddle value of one dilogarithm potential, whose imaginary part is \(\pm\mathrm{Vol}(z^m)\). At even order the function tends to the finite sum of the volume rule.
 \item
   \textbf{The classical laws as the endpoint.} At \(z=1\) and \(z=q\) the exact formula becomes the transformation laws of \(\psi_1,\psi_0,f_1,f_0\) of Zwegers and Gordon--McIntosh: the state integrals become entries of the S-matrix of the Rogers--Ramanujan functions, and the kernel integral becomes the Mordell integral.
 \item
@@ -134,7 +136,7 @@ Its leading term is explicit, with a relative error \(O(1/X)\) for fixed \(a\), 
 \lim_{X\to\infty,\ X\text{ even}}\ \frac1X\,\log\big|F(z;e^{2\pi i/X})\big|=\frac{\mathrm{Vol}(z)}{2\pi}.
 \]
 
-The proof is a saddle-point analysis of the growing and of the decaying state integral on explicit contours, with no computer-assisted step, and a bound for the kernel integral that uses \(|\Phi_b|=1\) on the real line for real \(b\).
+The proof is a saddle-point analysis of the growing and of the decaying state integral on explicit contours, with no computer-assisted step, and a bound for the kernel integral that uses \(|\Phi_b|=1\) on the real line for real \(b\). What happens when the root of unity is fixed and \(q\) tends to it along the radius is the subject of §7.
 
 
 \section{The classical points}
@@ -172,6 +174,38 @@ with \(\Lambda\) elementary and \(\Omega_\gamma\) a matrix of state integrals. \
 The same kernel integrals continue to \(|q|>1\). There the transformation law has one solution, a pair of false theta functions. The reason (proved, given the classical laws): the kernel integrals are the period integral of one theta pair of weight 3/2, which is the shadow of \((\varphi_0,\varphi_1)\) above the axis and whose Eichler integral is the false theta pair below it. So the state integrals realise the correspondence between mock and false theta functions under \(q\to1/q\), for all ten fifth-order functions.
 
 
+\section{Radial growth at every root of unity}
+In Theorem 3 the variable \(q\) is a root of unity and its order grows. Here the root is fixed and \(q\) tends to it along the radius. Let \(\zeta=e^{2\pi ih/m}\) with \(\gcd(h,m)=1\), let \(z=e^{2\pi ia}\) with real \(a\), and let \(\alpha\in(-\tfrac12,\tfrac12]\) be \(ma\) modulo 1, so that \(z^m=e^{2\pi i\alpha}\). For \(|\alpha|<\tfrac12\) the equation \(w^2+w=z^{-m}\) (the shape equation of §3 for \(z^m\)) has exactly one root \(w\) in the open unit disc. Put
+\[
+V(\alpha)=\mathrm{Li}_2(-w)-\tfrac12\log^2w-2\pi i\alpha\,\log w+\frac{\pi^2}{12},\qquad R(\alpha)=\operatorname{Re}V(\alpha),
+\]
+with principal logarithms. This is the value of the potential \(2\pi i\alpha X-X^2/2+\mathrm{Li}_2(-e^{-X})+\pi^2/12\) at its saddle \(X=-\log w\). Its imaginary part is the volume of §3: \(\operatorname{Im}V(\alpha)=D(-w)\) and \(|D(-w)|=\mathrm{Vol}(z^m)\), because \(\arg w+\arg(1+w)=-2\pi\alpha\), the other root of the shape equation is \(-1-w\), and \(D(1+w)=-D(-w)\). The real part \(R\) is even, strictly decreasing on \([0,\tfrac12)\) from \(R(0)=\pi^2/60\) to \(-\pi^2/3\), and has exactly one zero, \(a_0=0.1073658\ldots\)
+
+\begin{statement}{Theorem 7}{odd order; proved}Let \(m\) be odd and \(|\alpha|<\tfrac12\), and let \(y=w^{1/m}\) (principal root). As \(t\to0^+\),
+\[
+F(z;\zeta e^{-t})=\Big(\frac{2\pi\,(1+w)}{m^2t\,(1+2w)}\Big)^{1/2}e^{V(\alpha)/(m^2t)}\,\big(\mathfrak{g}\,A+O(t)\big)+O(1),
+\]
+with
+\[
+A=\sum_{r=0}^{m-1}\zeta^{r(r+1)/2}\prod_{k=1}^{r}z\,y\,(1+\zeta^ky),\qquad \mathfrak{g}=y^{1/2}\prod_{\rho=1}^{m}\Big(\frac{1+\zeta^\rho y}{1+\zeta^\rho}\Big)^{\rho/m-1/2}.
+\]
+\end{statement}
+
+So for \(|\alpha|<a_0\) and \(A\ne0\): \(\log|F(z;\zeta e^{-t})|=R(\alpha)/(m^2t)+\tfrac12\log(1/t)+O(1)\); and for \(a_0<|\alpha|\le\tfrac12\) the function stays bounded. For \(m=1\) the leading term is \((1+w)\,w^{1/2}\,(\pi/(t(1+2w)))^{1/2}\,e^{V(\alpha)/t}\).
+
+\begin{statement}{Theorem 8}{even order; proved}Let \(m\) be even. For every \(z\) on the unit circle, as \(t\to0^+\),
+\[
+F(z;\zeta e^{-t})=\sum_{n<m/2}z^n\,\zeta^{n(n+1)/2}\,(-\zeta;\zeta)_n+O(t).
+\]
+\end{statement}
+
+So at a root of unity of odd order \(m\) the function \(F(z;\cdot)\) grows along the radius on \(m\) arcs of the \(z\)-circle, of half-width \(a_0/m\) around the \(m\)-th roots of unity, except at the zeros of the amplitude \(A\), and is bounded outside their closures. At even order it does not grow for any \(z\), and its radial limit is the finite sum of Theorem 3 (there for \(h=1\)), whose size for large order is given by the volume. One saddle value carries both rules: its imaginary part is the rate of Theorem 3, its real part the rate of Theorem 7.
+
+At \(z=1\) the function is \(\psi_1\) and Theorem 7 gives the growth \(t^{-1/2}e^{\pi^2/(60m^2t)}\) at odd \(m\) whenever \(A\ne0\). Numerically (odd \(m\le45\)) \(A\) vanishes at \(z=1\) exactly when \(5\mid m\) and \(h\equiv\pm2\pmod 5\), and there \(\psi_1\) stays bounded. This is not proved here; Theorem 7 only removes the leading term at a zero of \(A\).
+
+The proof does not use the state integrals. With \(n=jm+r\) the terms of the series are an analytic function of \(j\); the sum over \(j\) is one integral plus two kernel integrals that are exponentially small; and the real part of the potential is concave along horizontal lines, so the saddle is the only maximum on its line. There is no computer-assisted step. Theorem 8 is elementary: at even order the factor \(1+q^{m/2}\) of \((-q;q)_n\) vanishes at the root.
+
+
 \section{Relation to the literature, and what is not claimed}
 \begin{itemize}
 \tightlist
@@ -184,6 +218,8 @@ The same kernel integrals continue to \(|q|>1\). There the transformation law ha
 \item
   \textbf{Mock and false:} the crossing of the real axis is related to work of Jagadale, Costin--Dunne--Saraeb and Cheng et al.~on dual false theta functions; the comparison is in the repository.
 \item
+  \textbf{The radial growth} at \(z=1\) is the behaviour of \(\psi_1\) at the cusps, which follows from its mock modularity (Zwegers; Gordon--McIntosh). For general \(z\) on the unit circle we have not searched the literature for Theorems 7 and 8.
+\item
   \textbf{What we did not find} in a partial search (recorded in the repository, 4 December 2026): a treatment of the family \(\mathfrak{F}(z,y;q)\) as a whole, of its exact formula, of the volume rule for it, of its frame under \(\mathrm{SL}_2(\mathbb{Z})\), or of the passage from \(z=-1\) to \(z=1\). This is no claim of priority.
 \end{itemize}
 
@@ -193,6 +229,8 @@ The same kernel integrals continue to \(|q|>1\). There the transformation law ha
 \tightlist
 \item
   Statements, chain of dependencies and proofs in one document: \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/zfamily-theorems-v1.md}{\texttt{docs/\allowbreak zfamily-\allowbreak theorems-\allowbreak v1.md}}. Theorem 1 is Theorem Z there; Theorem 2 is Theorems Y, Y′; Theorem 3 is Theorems 13, 14, 15, 15′ with Theorem 7′ and Lemma J; Theorem 4 is Proposition M and Theorems 16, 17, 19; Theorem 5 is Theorems 20 to 25 and 30 with Proposition T; Theorem 6 is Theorems 26, 28, 29; §6 is Proposition X and Theorems 33 to 35.
+\item
+  Theorems 7 and 8 are Theorems 241 and 242 of \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v231.md}{\texttt{docs/\allowbreak addendum-\allowbreak v231.md}} (16 December 2026). The exponent, the threshold and the amplitude were first found numerically by the second model, which stated them as a conjecture and afterwards checked the proof with its own code.
 \item
   The case \(z=-1\) in full: \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/psi-star-theorems-v1.md}{\texttt{docs/\allowbreak psi-\allowbreak star-\allowbreak theorems-\allowbreak v1.md}}.
 \item
