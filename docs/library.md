@@ -4,6 +4,8 @@ Kept by Claude Opus; started 29 Nov 2026. **For every session (Fable, Opus, the 
 
 Errors found in papers listed here are collected in [`errata.md`](errata.md); when a row records a new one, add it there too.
 
+**Where the PDFs are (since 17 Dec 2026).** Mario keeps a shared folder `Z-family-Papers` on his Google Drive with the PDFs of papers used recently (23 files on 17 Dec 2026, mostly named by arXiv number, e.g. `2008.12465v2.pdf`, `2611.36965v1.pdf`, `2410.20973v1.pdf`, `2607.01210v2.pdf`; not yet the complete list of this file). A session with the Google Drive connector can find it by the folder name and read a PDF from there, in the place of asking Mario to upload it; a session without the connector asks as before.
+
 Status: **have** = Mario has the PDF; **read** = which session read it and for what; **wanted** = needed, not yet obtained.
 
 ## 1. Have
