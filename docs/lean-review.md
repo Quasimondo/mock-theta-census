@@ -1096,3 +1096,59 @@ None at the moment.
 - **Statement:** (a) the identity of formal series (2/√5)^{1/2}Σa_jτ^j = (2π)^{−1/2}e^{τ/8}Σ𝔟_jΓ(j + ½)τ^j, coefficientwise as (2/√5)^{1/2}a_j = Σ_{i+m=j} c_i/(8^m m!), c_i = (2π)^{−1/2}𝔟_iΓ(i + ½) (the coefficient of τ^j of the product, checked), and |a_j| ≤ K·j!·ρ^{−j}, ρ = 0.26; (b) the bound for g₁ minus the cut series with 𝔐_J as in the text, σ₁ = 1/4, for 0 < t ≤ 1/2, |σ| ≤ √15, every J ≥ 1, with one constant C for all J.
 - **Scope:** a_j are the coefficients of Lemma P192 (b) of v190 as formalised (`aP`), 𝔟_j the Taylor coefficients of 𝔟 of Lemma P242. Given the hypotheses `Hyp240`, `Hyp241b` of Lemma P242 (the certified Lemmas P240 (b), (c), P241 (b); reviewed there), as in the text ("proved, given Lemma P242").
 - **Verdict:** matches, given the two certified lemmas (status partial for that reason).
+
+## v189 Lemma P186
+
+- **Lean:** `MockTheta.V189.lemmaP186_a` (part "a"), `MockTheta.V189.lemmaP186_b` (part "b"), `MockTheta.V189.lemmaP186_c` (part "c"), `MockTheta.V189.lemmaP186`, `lean/MockTheta/LemmaP186.lean`; status proved. (Reviewed 17 Dec 2026, commit `47e7677`.)
+- **Statement:** (a) k ≥ 2: S(t, β) ≤ π²/(12k²t) + C·t^{−1/2}log(1/t); (b) k = 1: S ≤ π²/(6|2t − iβ₀|) + C·t^{−1/2}log(1/t); (c) |𝒪(q)| ≤ 2t^{−1/2}exp(π²/(48t) + C·t^{−1/2}log(1/t)) for λt ≤ |θ| ≤ π − λt; with the Dirichlet data of the text and C = 20 explicit.
+- **Scope:** S the majorant of Lemma P185 (a) (`Smaj`, reviewed there); 𝒪(e^{−t+iθ}) = g₁(t − iθ).
+- **Verdict:** matches (explicit constant).
+
+## v189 Theorem 195
+
+- **Lean:** `MockTheta.V210.theorem195`, `lean/MockTheta/Theorem195.lean`; status proved. (Reviewed 17 Dec 2026, commit `47e7677`.)
+- **Statement:** §0 item 1 of v189 in its three parts: OE(n) = M\*(n) + (−1)ⁿW\*(n) + O(e^{0.912√n}); W\* = C₀n^{−3/4}e^{√(Vn)}cos(√(Vn) + 3π/8) + O(n^{−5/4}e^{√(Vn)}); and the combination. OE is defined as a partition count and its generating function is proved to be 𝒪.
+- **Scope:** the O as ∃ C, N; V = Cl₂(π/3) as the Clausen series with V ≤ 1.01496 proved (needed for 0.912).
+- **Verdict:** matches.
+
+## v189 Theorem 196
+
+- **Lean:** `MockTheta.V210.theorem196`, `lean/MockTheta/Theorem196.lean`; status proved. (Reviewed 17 Dec 2026, commit `47e7677`.)
+- **Statement:** M\*(n) = e^{π√(n/5)}/(2√5·n^{3/4}) + O(n^{−5/4}e^{π√(n/5)}), the text's (1 + O(n^{−1/2})) form.
+- **Scope:** the contour moved by a rectangle in place of the text's two rays (same estimates, Lemmas P186 (c), P188, P189 (c), (d)); constants not explicit.
+- **Verdict:** matches.
+
+## v190 Lemma P194
+
+- **Lean:** `MockTheta.V210.lemmaP194_b` (part "b"), `MockTheta.V210.lemmaP194_c` (part "c"), `lean/MockTheta/LemmaP194.lean`; status partial. (Reviewed 17 Dec 2026, commit `47e7677`.)
+- **Statement:** (b) and (c) only, in a modified form: the integral over the whole segment from t(1 − iλ) to t(1 + iλ) (the text: its upper half Γ⁺; on the lower half |e^{A₁/τ}| ≤ 1) equals 𝔅_j(A₁, n) + O(e^{0.75√(Vn)}) with the constant 4^{j+1} (the text: 0.7421); (c) with 1.054 (the text: 1.0538) and 2^{j+1}. 𝔅_j is the circle integral, which is the text's first form of 𝔅_j.
+- **Scope:** (a), the Bessel form of 𝔅_j, is not formalised. The weaker exponents are what the circles through the ends of the segment give; they are still below the exponents the proofs of Theorems 197, 198 need (1 and π/√5).
+- **Verdict:** matches in part, as recorded; the formal (b), (c) are slightly weaker than the text's (exponents 0.75, 1.054 in place of 0.7421, 1.0538) and stated for the whole segment, which is the form Theorem 197 uses.
+
+## v190 Theorem 197
+
+- **Lean:** `MockTheta.V210.theorem197`, `lean/MockTheta/Theorem197.lean`; status proved. (Reviewed 17 Dec 2026, commit `47e7677`.)
+- **Statement:** §0 item 1 of v190: for every J, |OE(n) − M\*(n) − (−1)ⁿW_J(n)| ≤ C·n^{−3/4−J/2}e^{√(Vn)} for n ≥ N, W_J with the coefficients b_j of Lemma P192 (a) and 𝔅_j the circle integral.
+- **Scope:** the Bessel form of 𝔅_j (Lemma P194 (a)) and the identification of the b_j with the recipe (R) are not formalised; with them, this is the text's statement. Proved from the formalised Theorem 195, not assumed.
+- **Verdict:** matches.
+
+## v190 Theorem 198
+
+- **Lean:** `MockTheta.V210.theorem198`, `lean/MockTheta/Theorem198.lean`; status proved. (Reviewed 17 Dec 2026, commit `47e7677`.)
+- **Statement:** §0 item 2 of v190: for every J ≥ 1, M\*(n) = (2/√5)^{1/2}Σ_{j<J}a_jB_j(A₀, n) + O(n^{−3/4−J/2}e^{π√(n/5)}).
+- **Scope:** B_j the circle integral, a_j of Lemma P192 (b); the rectangle in place of the rays as in Theorem 196.
+- **Verdict:** matches.
+
+## v210 Corollary 73
+
+- **Lean:** `MockTheta.V210.corollary73_a` (part "a"), `MockTheta.V210.corollary73_b` (part "b"), `MockTheta.V210.corollary73_c` (part "c"), `MockTheta.V210.corollary73_a_OE` (part "a"), `MockTheta.V210.corollary73_b_OE` (part "b"), `MockTheta.V210.corollary73_c_OE` (part "c"), `lean/MockTheta/Corollary73.lean`, `lean/MockTheta/Corollary73OE.lean`; status partial. (Reviewed 17 Dec 2026, commit `47e7677`.)
+- **Statement:** (a), (b), (c) as in the text, with B_j(A, n) the circle integral in (b) (the text writes its Bessel form; they agree by Lemma P194 (a) of v190, not formalised) and the error of (c) written outside the bracket. Two versions: `corollary73_*` with Theorems 195, 197 as hypotheses, and `corollary73_*_OE` with them proved, so given only the certified Lemmas P240 and P241 (b).
+- **Scope:** given `Hyp240`, `Hyp241b` (reviewed under Lemma P242); V as the Clausen series with 1 ≤ V ≤ 1.025 proved, which gives c₁ < 0.994.
+- **Verdict:** matches, given the two certified lemmas (status partial for that reason).
+
+## v210 Theorem 221
+
+- **Lean:** `MockTheta.V210.theorem221`, `lean/MockTheta/Theorem221.lean`; status proved. (Reviewed 17 Dec 2026, commit `47e7677`.)
+- **Statement:** M\*(n) = M_{J(n)}(n) + O(n^{3/2}e^{c₁√n}), c₁ = √V/2 + A₀/√V, J(n) = ⌊0.26/t_n⌋, for every V > 0 (broader), with B_j the circle integral.
+- **Scope:** given `Hyp240`, `Hyp241b` (the text: given Lemmas P242, P243, which rest on the same two certified lemmas); the decimal c₁ = 0.99355 and the Bessel form are not formalised; n^C is n^{3/2}.
+- **Verdict:** matches, given the two certified lemmas.
