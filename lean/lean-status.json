@@ -4588,6 +4588,100 @@
      "scope": "**Theorem 221** of v210, from the hypotheses `Hyp240`, `Hyp241b`."
     }
    ]
+  },
+  {
+   "id": "Lemma P256",
+   "v": 215,
+   "kind": "Lemma",
+   "label": "P256",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V215.lemmaP256_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP256.lean",
+     "line": 220,
+     "scope": "**Lemma P256 (a)**: for `m ≥ 0`, `i^{m(m+1)/2} = z^{3m}` if `m` is even and `= z^{m+1}` if `m` is odd, `z = e^{iπ/4}`."
+    },
+    {
+     "name": "MockTheta.V215.lemmaP256_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP256.lean",
+     "line": 257,
+     "scope": "**Lemma P256 (b)**: for `Re τ > 0`, `𝒪(i·e^{−τ}) = ½·[z·G_z(τ) + G_{z³}(τ) − z·G_{−z}(τ) + G_{−z³}(τ)]`, `G_c = G^{−1}_c`."
+    },
+    {
+     "name": "MockTheta.V215.lemmaP256_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP256.lean",
+     "line": 282,
+     "scope": "**Lemma P256 (c)**: for `Re τ > 0` and `|c| = 1`, `G_c(τ) = (2πτ)^{−1/2}·∫_ℝ e^{−u²/(2τ)}/(c·e^{−τ/2+iu}; −Q)_∞ du`, and with `ũ = u + iτ/2` the integrand is `e^{τ/8}·e^{iũ/2}·e^{−ũ²/(2τ)}/(c·e^{iũ}; −Q)_∞`."
+    },
+    {
+     "name": "MockTheta.V215.lemmaP256_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP256.lean",
+     "line": 296,
+     "scope": "**Lemma P256 (d)**: `G_{c̄}(τ̄) = conj G_c(τ)`; `z̄³ = −z` and `−z̄³ = z`, so `G_{z³}(τ) = conj G_{−z}(τ̄)` and `G_{−z³}(τ) = conj G_z(τ̄)`; and `𝒪(−i·e^{−τ}) = conj 𝒪(i·e^{−τ̄})`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P261",
+   "v": 216,
+   "kind": "Lemma",
+   "label": "P261",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V216.lemmaP261_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP261.lean",
+     "line": 112,
+     "scope": "**Lemma P261 (a)** (the order 3): `ω^{m(m+1)/2} = Σ_{k<3} a_k·ω^{km}` with `a₀ = a₁ = (2 + ω)/3`, `a₂ = (1 + 2ω²)/3`; hence `𝒪(ω·e^{−τ}) = Σ_k a_k·G^{ω²}_{ω^k}(τ)` for `Re τ > 0`."
+    },
+    {
+     "name": "MockTheta.V216.lemmaP261_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP261.lean",
+     "line": 130,
+     "scope": "**Lemma P261 (b)** (the order 6): with `ζ = e^{iπ/3} = −ω²`, `ζ^{m(m+1)/2} = Σ_{s=±i} ½(1 + s)·Σ_{k<3} a′_k·(s·ω^k)^m`, `a′₀ = a′₂ = (2 + ω²)/3`, `a′₁ = (1 + 2ω)/3`; hence `𝒪(ζ·e^{−τ}) = ½(1 − i)·Σ_k a′_k·G^ω_{−iω^k}(τ) + ½(1 + i)·Σ_k a′_k·G^ω_{iω^k}(τ)` for `Re τ > 0`."
+    },
+    {
+     "name": "MockTheta.V216.lemmaP261_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP261.lean",
+     "line": 171,
+     "scope": "**Lemma P261 (c)**: for `Re τ > 0`, a root of unity `ξ` and `|c| = 1`, `G^ξ_c(τ) = (2πτ)^{−1/2}·∫_ℝ e^{−u²/(2τ)}/(c·e^{−τ/2+iu}; ξQ)_∞ du`, and with `ũ = u + iτ/2` the integrand is `e^{τ/8}·e^{iũ/2}·e^{−ũ²/(2τ)}/(c·e^{iũ}; ξQ)_∞`."
+    },
+    {
+     "name": "MockTheta.V216.lemmaP261_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/LemmaP261.lean",
+     "line": 188,
+     "scope": "**Lemma P261 (d)**: `G^{ξ̄}_{c̄}(τ̄) = conj G^ξ_c(τ)`, and `𝒪(ζ̄·e^{−τ}) = conj 𝒪(ζ·e^{−τ̄})`."
+    }
+   ]
   }
  ]
 }
