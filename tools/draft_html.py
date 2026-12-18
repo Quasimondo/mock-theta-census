@@ -39,7 +39,7 @@ def typeset(text):
 
 SITE = "https://quasimondo.github.io/mock-theta-census/"
 META = {
-    "draft-zfamily-v7": {
+    "draft-zfamily-v8": {
         "description": "Research announcement (draft): the two-variable q-series F(z,y;q) = sum z^n q^(n(n+1)/2) (y;q)_n contains Ramanujan's fifth-order mock theta functions; an exact formula by state integrals of Faddeev's quantum dilogarithm, growth at roots of unity given by the volume of an ideal tetrahedron, the growth along the radius at every root of unity (a threshold at odd order, a finite limit at even order), the classical transformation laws at z = 1, and a matrix-valued holomorphic quantum modular form with Jacobi variables. Proofs written by AI models, not yet verified by a mathematician.",
         "keywords": "mock theta functions, fifth-order mock theta functions, Ramanujan, state integrals, Faddeev quantum dilogarithm, Nahm sums, quantum modular forms, holomorphic quantum modular forms, Jacobi variable, Mordell integral, false theta functions, ideal tetrahedron, Bloch-Wigner dilogarithm, volume conjecture, resurgence, radial limits at roots of unity",
         "author": "Mario Klingemann",

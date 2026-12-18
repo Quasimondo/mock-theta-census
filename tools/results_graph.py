@@ -465,7 +465,7 @@ DRAFTS = [
         'Theorem C': ['Corollary 28', 'Theorem 146', 'Theorem 147', 'Theorem 148', 'Corollary 27'],
         'Theorem D': ['Corollary 63'],
         'Theorem E': ['Theorem 214']}),
-    dict(key='zfamily', file='docs/draft-zfamily-v7.md', title='The z-family (draft v7)', stated={
+    dict(key='zfamily', file='docs/draft-zfamily-v8.md', title='The z-family (draft v8)', stated={
         'Theorem 1': ['Theorem Z (v18)'],
         'Theorem 2': ['Theorem Y (v34)', 'Theorem Y′ (v35)'],
         'Theorem 3': ['Theorem 13', 'Theorem 14', 'Theorem 15', 'Theorem 15′', 'Theorem 7′', 'Lemma J (v23)', 'Lemma J (v27)'],
@@ -475,7 +475,8 @@ DRAFTS = [
         '§6': ['Proposition X (v38)', 'Theorem 33', 'Theorem 34', 'Theorem 35'],
         'Theorem 7': ['Theorem 241'],
         'Theorem 8': ['Theorem 242'],
-        'Theorem 9': ['Theorem 244', 'Corollary 98', 'Theorem 245', 'Corollary 99']}),
+        'Theorem 9': ['Theorem 244', 'Corollary 98', 'Theorem 245', 'Corollary 99', 'Theorem 249'],
+        'Theorem 10': ['Theorem 247', 'Lemma P314', 'Theorem 248']}),
     dict(key='oddeven', file='docs/draft-odd-even-partitions-v5.md', title='Odd-even partitions (draft v5)', stated={
         'Theorem 1': ['Theorem 243', 'Corollary 97'],
         'Theorem 2': ['Theorem 232', 'Theorem 233', 'Corollary 85', 'Theorem 234', 'Theorem 236', 'Corollary 91'],

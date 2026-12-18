@@ -35,7 +35,7 @@
 
 \author{Mario Klingemann}
 
-\date{Draft v7, 18 December 2026}
+\date{Draft v8, 18 December 2026}
 
 \keywords{mock theta functions, fifth-order mock theta functions, Ramanujan, state integrals, Faddeev quantum dilogarithm, Nahm sums, quantum modular forms, holomorphic quantum modular forms, Jacobi variable, Mordell integrals, false theta functions, ideal tetrahedron, Bloch--Wigner dilogarithm, volume conjecture, resurgence, radial limits at roots of unity}
 
@@ -56,7 +56,7 @@ contains Ramanujan's fifth-order mock theta functions \(\psi_1,\psi_0\) (\(y=-q\
 \item
   \textbf{A volume rule.} For \(|z|=1\), \(z\ne1\), the growth of \(\mathfrak{F}(z,-q;q)\) at the roots of unity \(q=e^{2\pi i/X}\), \(X\) even, is \(\mathrm{Vol}(z)/2\pi\), where \(\mathrm{Vol}(z)\) is the volume of the ideal tetrahedron with shape \(W\), \(W^2+W=1/z\). At \(z=-1\) this is the regular ideal tetrahedron; at \(z=1\) the volume is 0.
 \item
-  \textbf{Every root of unity.} Along the radius to a root of unity of odd order \(m\), \(\mathfrak{F}(z,-q;q)\) grows like \(t^{-1/2}e^{R/(m^2t)}\) exactly when \(z^m\) is closer to 1 than \(a_0=0.10737\) of a turn (apart from the zeros of an explicit amplitude; at \(z=1\) these are the roots with \(5\mid m\) and \(h\equiv\pm2\pmod 5\)), and is bounded otherwise; \(R\) is the real part of the saddle value of one dilogarithm potential, whose imaginary part is \(\pm\mathrm{Vol}(z^m)\). At even order the function tends to the finite sum of the volume rule.
+  \textbf{Every root of unity.} Along the radius to a root of unity of odd order \(m\), \(\mathfrak{F}(z,-q;q)\) grows like \(t^{-1/2}e^{R/(m^2t)}\) exactly when \(z^m\) is closer to 1 than \(a_0=0.10737\) of a turn (apart from the zeros of an explicit amplitude; at \(z=1\) these are the roots with \(5\mid m\) and \(h\equiv\pm2\pmod 5\)), and is bounded otherwise, with a finite sum divided by \(1-2z^m\) as its limit; \(R\) is the real part of the saddle value of one dilogarithm potential, whose imaginary part is \(\pm\mathrm{Vol}(z^m)\). At even order the function tends to the finite sum of the volume rule.
 \item
   \textbf{The classical laws as the endpoint.} At \(z=1\) and \(z=q\) the exact formula becomes the transformation laws of \(\psi_1,\psi_0,f_1,f_0\) of Zwegers and Gordon--McIntosh: the state integrals become entries of the S-matrix of the Rogers--Ramanujan functions, and the kernel integral becomes the Mordell integral.
 \item
@@ -70,9 +70,9 @@ So one kernel integral interpolates between the Borel sum of a divergent series 
 
 \needspace{6\baselineskip}
 \section*{Authorship and status}
-Mario Klingemann (direction), with AI models: the proofs were written by Claude Fable 5.2 (Anthropic); the numerical statements were rechecked by a second model, Claude Opus 5.5, with separate code, in several adversarial rounds whose reports are in the repository.
+Mario Klingemann (direction), with AI models: the proofs were written by Claude Fable 5.2 (Anthropic), and those of Theorem 10 and of the growth at the zero \(z=\zeta\) in §7 by Gemini (in Antigravity); the numerical statements were rechecked by a second model, Claude Opus 5.5, with separate code, in several adversarial rounds whose reports are in the repository.
 
-\textbf{Status of this draft.} Every proof behind this announcement was written by an AI model. None has been verified by a mathematician. ``Proved'' below means that a complete argument is written in the repository; it does not mean refereed. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: \href{https://github.com/Quasimondo/mock-theta-census}{github.com/Quasimondo/mock-theta-census}.
+\textbf{Status of this draft.} Every proof behind this announcement was written by an AI model. None has been verified by a mathematician. ``Proved'' below means that a complete argument is written in the repository; it does not mean refereed. Only Theorem 8 and some algebraic steps are formalised in a proof assistant (§9). The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: \href{https://github.com/Quasimondo/mock-theta-census}{github.com/Quasimondo/mock-theta-census}.
 
 
 \needspace{10\baselineskip}
@@ -228,6 +228,18 @@ So \(\psi_1\) is bounded along the radius at a root of unity of odd order exactl
 
 The error in Theorem 9 is \(O(1)\), not a relative error. The proof chains the law of Theorem 4 under \(x\to-1/x\): with the two periods it gives an action of \(\Gamma_0(2)\) on the pair \((\psi_1,\psi_0)\) by the Rogers--Ramanujan representation, up to Mordell integrals, which are bounded on the whole upper half-plane; a Euclidean descent carries the cusp \(h/m\) to 0.
 
+Where the function is bounded it has a limit, and the limit is a finite sum. Let \(F_{[m]}(z;\zeta)=\sum_{n=0}^{m-1}z^n\,\zeta^{n(n+1)/2}\,(-\zeta;\zeta)_n\), the first \(m\) terms of the series at \(q=\zeta\).
+
+\begin{statement}{Theorem 10}{the bounded term; proved}Let \(m\) be odd and \(0<|\alpha|<\tfrac12\). The term \(O(1)\) of Theorem 7 is
+\[
+\frac{F_{[m]}(z;\zeta)}{1-2z^m}+O(t)\;=\;-\frac{1}{2z}\sum_{n\ge0}\frac{z^{-n}\,\zeta^{n^2+n}}{(-\zeta;\zeta)_n}+O(t).
+\]
+\end{statement}
+
+So for \(a_0<|\alpha|<\tfrac12\) this is the limit of \(F(z;\zeta e^{-t})\), with error \(O(t)\); and for \(\alpha=\tfrac12\), that is \(z^m=-1\), \(F(z;\zeta e^{-t})=\tfrac13F_{[m]}(z;\zeta)+O(t)\).
+
+The series on the right converges at the root of unity: from one block of \(m\) terms to the next it is multiplied by \(1/(2z^m)\). It is the root-of-unity value of the other half of the bilateral series \(\sum_{n\in\mathbb{Z}}z^nq^{n(n+1)/2}(-q;q)_n\); so on the arcs where \(F\) is bounded the bilateral series tends to 0 along the radius. The constant \(\tfrac13\) at \(z^m=-1\) is the one found earlier for the sign twist \(\psi_1^*\). At \(z=1\), where \(\alpha=0\) and Theorem 10 does not apply, the same formula holds at the roots where \(c_{h/m}=0\): for \(5\mid m\) and \(h\equiv\pm2\pmod 5\), \(\psi_1(\zeta e^{-t})\to-F_{[m]}(1;\zeta)\) (proved, given the classical laws of Theorem 4; this limit is in substance in \cite{BKLMR}, see §8).
+
 \textbf{The amplitude as a cyclic system} (proved). The amplitude also has a finite description, which gives its size at \(z=1\) without asymptotics and without the laws of Theorem 4. Let \(c_0=1\), \(c_{r+1}=c_r\,zy\,\zeta^{r+1}(1+\zeta^{r+1}y)\); this sequence has period \(m\), which is the saddle equation. Let \(W_j=\sum_{r \bmod m}c_r\zeta^{jr}\), so that \(A=W_0\), and \(V_j=(zy)^j\zeta^{j(j+1)/2}W_j\). Then
 \[
 V_j=V_{j+1}+z^{-1}\zeta^{-(j+1)}\,V_{j+2},\qquad V_{j+m}=\frac{V_j}{1+w}:
@@ -239,7 +251,13 @@ the recurrence of the Rogers--Ramanujan continued fraction at a root of unity, w
 
 For \(z\ne1\) the amplitude also vanishes at \(z=\zeta\) when \(5\mid m\) and \(h\equiv\pm1\pmod 5\). Numerically (odd \(m\le27\)) these are the only zeros of \(A\) on the unit circle; this is not proved.
 
-The proof of Theorems 7 and 8 does not use the state integrals. With \(n=jm+r\) the terms of the series are an analytic function of \(j\); the sum over \(j\) is one integral plus two kernel integrals that are exponentially small; and the real part of the potential is concave along horizontal lines, so the saddle is the only maximum on its line. There is no computer-assisted step. Theorem 8 is elementary: at even order the factor \(1+q^{m/2}\) of \((-q;q)_n\) vanishes at the root.
+A zero of the amplitude does not by itself make the function bounded. At the zero \(z=\zeta\), with \(z\) held fixed (proved, given Theorems 7 and 9): for \(5\mid m\) and \(h\equiv\pm1\pmod 5\),
+\[
+\big|F(\zeta;\zeta e^{-t})\big|=\Big(\frac{\pi t}{5m}\Big)^{1/2}\varphi^{1/m}\,\big|S_{m-1}'(1;\zeta)\big|\,e^{\pi^2/(60m^2t)}+O\big(t\,e^{\pi^2/(60m^2t)}\big),
+\]
+where the prime is the derivative in \(x\). So the exponential rate is the same and the power of \(t\) is \(t^{1/2}\) in the place of \(t^{-1/2}\), as long as \(S_{m-1}'(1;\zeta)\ne0\); this is proved for \(m=5\), where the modulus is \(2\sin(\pi/5)\), and holds numerically for all odd \(m\le125\) divisible by 5. By contrast \(\psi_0(q)=q\,F(q;q)\), where \(z\) moves with \(q\), is bounded at these roots (Theorem 9).
+
+The proof of Theorems 7 and 8 does not use the state integrals. With \(n=jm+r\) the terms of the series are an analytic function of \(j\); the sum over \(j\) is one integral plus two kernel integrals that are exponentially small; and the real part of the potential is concave along horizontal lines, so the saddle is the only maximum on its line. There is no computer-assisted step. For Theorem 10 the same decomposition is used once more: besides the integral through the saddle it has three integrals along a vertical line, on which the terms are to first order a geometric progression with ratio \(2z^m\), and Euler's partial fractions sum the three to \(2z^m/(1-2z^m)\) times \(F_{[m]}\). Theorem 8 is elementary: at even order the factor \(1+q^{m/2}\) of \((-q;q)_n\) vanishes at the root.
 
 
 \needspace{10\baselineskip}
@@ -255,7 +273,7 @@ The proof of Theorems 7 and 8 does not use the state integrals. With \(n=jm+r\) 
 \item
   \textbf{Mock and false:} the crossing of the real axis is related to work of Jagadale \cite{J}, Costin--Dunne--Saraeb \cite{CDS} and Cheng et al.~\cite{CCKPS} on dual false theta functions; the comparison is in the repository.
 \item
-  \textbf{The radial growth} at \(z=1\) is the behaviour of \(\psi_1\) at the cusps, which follows from its mock modularity (\cite{Zw}, \cite{GM}). More directly, by \cite{BKLMR} the bilateral series \(\psi_1+\tfrac12 f_1\) is a modular form of weight \(\tfrac12\) and \(f_1\) is continuous at the roots of odd order, so \(\psi_1(\zeta e^{-t})\) is a modular form minus \(\tfrac12 f_1(\zeta)+o(1)\); this gives the shape of Theorem 9, with its bounded term, and \cite{JL} has further expressions for such radial limits. The constants \(c_{h/m}\) at the cusps, and the roots where they vanish, are not computed there. For general \(z\) on the unit circle we have not searched the literature for Theorems 7 and 8. The finite description of the amplitude follows the method of §4 of Hakimoglu-Brown \cite{HB}, where the leading amplitudes of a double sum at a root of unity are treated as the solution line of a cyclic system; at \(z=1\) the evaluation is that of Schur \cite{S} for the Rogers--Ramanujan continued fraction at roots of unity (see \cite{BM}). We have not searched the literature for the amplitude formula itself.
+  \textbf{The radial growth} at \(z=1\) is the behaviour of \(\psi_1\) at the cusps, which follows from its mock modularity (\cite{Zw}, \cite{GM}). More directly, by \cite{BKLMR} the bilateral series \(\psi_1+\tfrac12 f_1\) is a modular form of weight \(\tfrac12\) and \(f_1\) is continuous at the roots of odd order, so \(\psi_1(\zeta e^{-t})\) is a modular form minus \(\tfrac12 f_1(\zeta)+o(1)\); this gives the shape of Theorem 9, with its bounded term, and \cite{JL} has further expressions for such radial limits. The constants \(c_{h/m}\) at the cusps, and the roots where they vanish, are not computed there. For general \(z\) on the unit circle we have not searched the literature for Theorems 7 and 8. The equality of the two expressions in Theorem 10 is an identity of the kind that Folsom and Metacarpa \cite{FM} call antiquantum and prove for third-order mock theta functions: a series that converges at the root of unity equals a constant times the first \(m\) terms of one that diverges there; their constant \(\tfrac13\) also comes from a factor of the form \(1/(2-b^m)\). At \(z=1\) the limits of this kind for the fifth-order functions are in \cite{BKLMR}, and \cite{JL} has a formula with a block ratio for a universal mock theta function at parameters that are roots of unity times integer powers of \(q\); we did not find one with a continuous variable \(z\). The finite description of the amplitude follows the method of §4 of Hakimoglu-Brown \cite{HB}, where the leading amplitudes of a double sum at a root of unity are treated as the solution line of a cyclic system; at \(z=1\) the evaluation is that of Schur \cite{S} for the Rogers--Ramanujan continued fraction at roots of unity (see \cite{BM}). We have not searched the literature for the amplitude formula itself.
 \item
   \textbf{What we did not find} in a partial search (recorded in the repository, 4 December 2026): a treatment of the family \(\mathfrak{F}(z,y;q)\) as a whole, of its exact formula, of the volume rule for it, of its frame under \(\mathrm{SL}_2(\mathbb{Z})\), or of the passage from \(z=-1\) to \(z=1\). This is no claim of priority.
 \end{itemize}
@@ -268,7 +286,9 @@ The proof of Theorems 7 and 8 does not use the state integrals. With \(n=jm+r\) 
 \item
   Statements, chain of dependencies and proofs in one document: \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/zfamily-theorems-v1.md}{\texttt{docs/\allowbreak zfamily-\allowbreak theorems-\allowbreak v1.md}}. Theorem 1 is Theorem Z there; Theorem 2 is Theorems Y, Y′; Theorem 3 is Theorems 13, 14, 15, 15′ with Theorem 7′ and Lemma J; Theorem 4 is Proposition M and Theorems 16, 17, 19; Theorem 5 is Theorems 20 to 25 and 30 with Proposition T; Theorem 6 is Theorems 26, 28, 29; §6 is Proposition X and Theorems 33 to 35.
 \item
-  Theorems 7 and 8 are Theorems 241 and 242 of \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v231.md}{\texttt{docs/\allowbreak addendum-\allowbreak v231.md}} (16 December 2026). The exponent, the threshold, the amplitude and the place of its zeros at \(z=1\) were first found numerically by the second model, which stated them as a conjecture and afterwards checked the proof of Theorems 7 and 8 with its own code. Theorem 9 is Theorem 244 and Corollary 98 of \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v233.md}{\texttt{docs/\allowbreak addendum-\allowbreak v233.md}} (17 December 2026; checked by the second model). The finite description of the amplitude is Theorem 245 and Corollary 99 of \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v234.md}{\texttt{docs/\allowbreak addendum-\allowbreak v234.md}} (18 December 2026; not yet checked by the second model).
+  Theorems 7 and 8 are Theorems 241 and 242 of \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v231.md}{\texttt{docs/\allowbreak addendum-\allowbreak v231.md}} (16 December 2026). The exponent, the threshold, the amplitude and the place of its zeros at \(z=1\) were first found numerically by the second model, which stated them as a conjecture and afterwards checked the proof of Theorems 7 and 8 with its own code. Theorem 9 is Theorem 244 and Corollary 98 of \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v233.md}{\texttt{docs/\allowbreak addendum-\allowbreak v233.md}} (17 December 2026; checked by the second model). The finite description of the amplitude is Theorem 245 and Corollary 99 of \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v234.md}{\texttt{docs/\allowbreak addendum-\allowbreak v234.md}} (18 December 2026; checked by the second model). Theorem 10 is Theorem 247 of \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v236.md}{\texttt{docs/\allowbreak addendum-\allowbreak v236.md}}, with Lemma P314 there for the convergent series, and the limit at \(z=1\) is Theorem 248 (a); the growth at the zero \(z=\zeta\) is Theorem 249 of \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v237.md}{\texttt{docs/\allowbreak addendum-\allowbreak v237.md}}, with Observation M99 for the numerical statement (both 18 December 2026, written by Gemini; read by Claude Fable 5.2 and checked by the second model with its own code).
+\item
+  \textbf{What is checked by a proof assistant.} A further AI session (Claude Opus 5.5, separate from the session that rechecks the proofs) formalises parts of the repository in Lean 4 with Mathlib. Of this draft, Theorem 8 is formalised word for word (\texttt{MockTheta.V231.theorem242} in \href{https://github.com/Quasimondo/mock-theta-census/blob/main/lean/MockTheta/Theorem242.lean}{\texttt{lean/\allowbreak MockTheta/\allowbreak Theorem242.lean}}), and so are some algebraic steps behind Theorems 5, 6 and §6, in an abstract form (Proposition C1, the two Lemmas W, Lemma W2, Propositions X and H; see \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/lean-review.md}{\texttt{docs/\allowbreak lean-\allowbreak review.md}}). Nothing else is: not the exact formula, the state integrals, the volume rule, or Theorems 7, 9 and 10.
 \item
   The case \(z=-1\) in full: \href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/psi-star-theorems-v1.md}{\texttt{docs/\allowbreak psi-\allowbreak star-\allowbreak theorems-\allowbreak v1.md}}.
 \item
@@ -287,6 +307,7 @@ The proof of Theorems 7 and 8 does not use the state integrals. With \(n=jm+r\) 
 \bibitem[CCKPS]{CCKPS} M. C. N. Cheng, I. Coman, P. Kucharski, D. Passaro, G. Sgroi, 3d modularity revisited, arXiv:2403.14920 (2024).
 \bibitem[CDS]{CDS} O. Costin, G. V. Dunne, A. Saraeb, Resurgent rigidity of mock theta functions, arXiv:2609.40276 (2026).
 \bibitem[F]{F} L. D. Faddeev, Discrete Heisenberg--Weyl group and modular group, Lett. Math. Phys. 34 (1995), 249--254; arXiv:hep-th/9504111.
+\bibitem[FM]{FM} A. Folsom, D. Metacarpa, Antiquantum q-series identities and mock theta functions, arXiv:2507.03824.
 \bibitem[GGMW]{GGMW} S. Garoufalidis, J. Gu, M. Mariño, C. Wheeler, Resurgence of Chern--Simons theory at the trivial flat connection, arXiv:2111.04763 (2021).
 \bibitem[GM]{GM} B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, q-Series, and Modular Forms, Dev. Math. 23, Springer, 2012.
 \bibitem[GZ]{GZ} S. Garoufalidis, D. Zagier, Knots, perturbative series and quantum modularity, SIGMA 20 (2024), 055; arXiv:2111.06645.
