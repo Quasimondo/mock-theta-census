@@ -1,0 +1,28 @@
+=== Check 1: Lemma P326(a) Fermat-curve product identity & two-variable identities ===
+  Verified 18 pairs (m, h) for m = 1..10: product rel err <= 8.32e-50, reversal err <= 2.63e-49, telescoping err <= 5.58e-50: PASS
+
+=== Check 2: Lemma P326(b) exact algebraic identity L_EM = C_0 + 3(1/2 - A/B) R ===
+  Verified 128 boundary tuples (m = 1..9, both alpha = 1/6, 5/6): L_EM err <= 1.89e-64, Laurent err <= 1.83e-31: PASS
+
+=== Check 3: Lemma P327 exponential decay of AL_eps at ||alpha|| = 1/6 ===
+  k'=1, hB'=1, al=1/6             : |AL(.08)|=9.90e-04, |AL(.04)|=1.08e-06, rate=0.54593 (pi^2/18=0.54831): PASS
+  k'=5, hB'=2, al=5/6             : |AL(.08)|=2.13e-03, |AL(.04)|=2.32e-06, rate=0.54600 (pi^2/18=0.54831): PASS
+  k'=3, hB'=2 (3|k'), al=1/6      : |AL(.08)|=2.22e-03, |AL(.04)|=2.40e-06, rate=0.54655 (pi^2/18=0.54831): PASS
+  k'=2 (even), hB'=1, al=1/6      : |AL(.08)|=1.74e-03, |AL(.04)|=1.88e-06, rate=0.54645 (pi^2/18=0.54831): PASS
+  k'=4 (even), hB'=3(!=1), al=5/6 : |AL(.08)|=1.47e-03, |AL(.04)|=1.61e-06, rate=0.54552 (pi^2/18=0.54831): PASS
+  k'=5, A=-2<0, hB'=6==1, al=5/6  : |AL(.08)|=2.73e-03, |AL(.04)|=2.95e-06, rate=0.54630 (pi^2/18=0.54831): PASS
+
+=== Check 4: Theorem 260 direct radial limits of g_3 - (1/2) M_eps at ||alpha|| = 1/6 ===
+  k'=1, hB'=1, A=0, al=1/6            : |err(.08)|=2.92e-03, |err(.04)|=1.47e-03, ratio=1.9871: PASS
+  k'=1, hB'=1, A/B=1/2, al=1/6        : |err(.08)|=3.01e-03, |err(.04)|=1.49e-03, ratio=2.0165: PASS
+  k'=1, hB'=1, A/B=2/3, al=1/6        : |err(.08)|=6.00e-03, |err(.04)|=2.98e-03, ratio=2.0133: PASS
+  k'=5, hB'=2(!=1), al=5/6            : |err(.08)|=3.93e-03, |err(.04)|=1.98e-03, ratio=1.9833: PASS
+  k'=5, hB'=3(!=1), al=5/6            : |err(.08)|=3.93e-03, |err(.04)|=1.98e-03, ratio=1.9833: PASS
+  k'=7, hB'=2(!=1), al=1/6            : |err(.08)|=4.40e-03, |err(.04)|=2.22e-03, ratio=1.9826: PASS
+  k'=3 (3|k'), hB'=2(!=1), al=1/6     : |err(.08)|=2.87e-03, |err(.04)|=1.45e-03, ratio=1.9825: PASS
+  k'=2 (even), hB'=1, al=1/6          : |err(.08)|=2.50e-03, |err(.04)|=1.26e-03, ratio=1.9832: PASS
+  k'=4 (even), hB'=3(!=1), al=5/6     : |err(.08)|=2.51e-03, |err(.04)|=1.27e-03, ratio=1.9793: PASS
+  k'=5, A=-1<0, hB'=4(!=1), al=5/6    : |err(.08)|=3.96e-03, |err(.04)|=2.00e-03, ratio=1.9796: PASS
+  k'=5, A=4>B=3, hB'=3(!=1), al=5/6   : |err(.08)|=4.23e-03, |err(.04)|=2.13e-03, ratio=1.9824: PASS
+
+ALL 4 CHECKS PASSED in 10.58s.
