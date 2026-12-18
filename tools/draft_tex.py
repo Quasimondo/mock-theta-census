@@ -198,7 +198,7 @@ def main(path):
     if items:
         longest = max(keys, key=len)
         bib = ["\\needspace{8\\baselineskip}\n\\begin{thebibliography}{%s}" % longest]
-        for k, t in items: bib.append("\\bibitem[%s]{%s} %s" % (k, k, pandoc(t).strip()))
+        for k, t in items: bib.append("\\bibitem[%s]{%s} %s" % (k, k, cites(pandoc(t).strip(), keys)))
         bib.append("\\end{thebibliography}")
         out.append("\n".join(bib))
     out.append("\\end{document}\n")

@@ -38,7 +38,7 @@ For $|q|<1$ put $F(z;q)=\mathfrak{F}(z,-q;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n
 
 and with $U(z;r)=\mathfrak{F}(z,-r;r^2)=\sum_n z^nr^{n(n+1)}(-r;r^2)_n$: $\varphi_0(r)=U(1/r;r)$, $\varphi_1(r)=r\,U(r;r)$.
 
-**Notation.** $q=e^{2\pi ix}$ with $\operatorname{Im}x>0$; $b=\sqrt x$, $t=-2\pi ix$, $p=e^{-\pi i/x}$; $z=e^{2\pi ia}$ and $T=e^{\pi i(2a-1)/x}$. Faddeev's quantum dilogarithm and the two integrals are
+**Notation.** $q=e^{2\pi ix}$ with $\operatorname{Im}x>0$; $b=\sqrt x$, $t=-2\pi ix$, $p=e^{-\pi i/x}$; $z=e^{2\pi ia}$ and $T=e^{\pi i(2a-1)/x}$. Faddeev's quantum dilogarithm [F] and the two integrals are
 
 ```math
 \begin{aligned}
@@ -112,7 +112,7 @@ The proof is a saddle-point analysis of the growing and of the decaying state in
 - the state integrals $I(0)$, $I(1/b)$, $I(b)$, $I(b+1/b)$ are powers of $q$ and $p$ times $\tfrac{2}{\sqrt5}\sin\tfrac{\pi}{5}$, $\tfrac{2}{\sqrt5}\sin\tfrac{2\pi}{5}$, the entries of the S-matrix of the Rogers–Ramanujan functions;
 - the dual series become $\varphi_0(-p)$, $\varphi_1(-p)$ (and $F_0$, $F_1$ on the other route);
 - the kernel integrals are Mordell integrals: $2i\,q^{11/60}P\,J(1/b)=(60t/\pi)^{1/2}L(2/5,10t)$ and $2i\,q^{29/60}P\,J(b+1/b)=(60t/\pi)^{1/2}L(1/5,10t)$, with $L(r,\alpha)$ the Mordell integral of the fifth-order laws;
-- Theorem 1 becomes the four transformation laws of $f_1,\psi_1,f_0,\psi_0$ of Zwegers (thesis, 2002) and Gordon–McIntosh (2012), term by term.
+- Theorem 1 becomes the four transformation laws of $f_1,\psi_1,f_0,\psi_0$ of Zwegers [Zw] and Gordon–McIntosh [GM], term by term.
 
 At the other end, $z=-1$, the kernel integral is the Borel sum of a divergent series, and $\psi_1^*$ is not a modular form, a mock modular form, a false theta function, or a finite sum of products of such (proved, given standard growth bounds).
 
@@ -124,7 +124,7 @@ At the other end, $z=-1$, the kernel integral is the Borel sum of a divergent se
 \mathbf{J}(\gamma(a;x))=\Lambda\cdot\mathbf{J}(a;x)\cdot\Omega_\gamma(a,x),
 ```
 
-with $\Lambda$ elementary and $\Omega_\gamma$ a matrix of state integrals. $\Omega_\gamma$ continues holomorphically to $x\in\mathbb{C}\setminus(-\infty,-\tfrac12]$, and this is its exact domain. For every $g\in\Gamma_0(2)$ there is a product formula for $\Omega_g$, and on $\Gamma_0(2)$ it is a cocycle. So $(1,F(z),F(zq))$ is the first row of a matrix-valued holomorphic quantum modular form in the sense of Garoufalidis and Zagier, of weight $\tfrac12$, with a Jacobi variable (not to be confused with the quantum Jacobi forms of Bringmann and Folsom, which are scalar functions on $\mathbb{Q}\times\mathbb{Q}$). The divergent perturbative series of $F$ at $x=0$ transforms by the convergent Taylor series of $\Omega_\gamma$.
+with $\Lambda$ elementary and $\Omega_\gamma$ a matrix of state integrals. $\Omega_\gamma$ continues holomorphically to $x\in\mathbb{C}\setminus(-\infty,-\tfrac12]$, and this is its exact domain. For every $g\in\Gamma_0(2)$ there is a product formula for $\Omega_g$, and on $\Gamma_0(2)$ it is a cocycle. So $(1,F(z),F(zq))$ is the first row of a matrix-valued holomorphic quantum modular form in the sense of Garoufalidis and Zagier [GZ], of weight $\tfrac12$, with a Jacobi variable (not to be confused with the quantum Jacobi forms of Bringmann and Folsom [BF], which are scalar functions on $\mathbb{Q}\times\mathbb{Q}$). The divergent perturbative series of $F$ at $x=0$ transforms by the convergent Taylor series of $\Omega_\gamma$.
 
 **Theorem 6** (two Jacobi variables; proved, the statement on $\varphi_0,\varphi_1$ given the classical inputs of Theorem 4). For $\mathfrak{F}(z,y;q)$ with $z=-e^{2\pi ia_0}$, $y=-q^{1/2}e^{2\pi i\kappa}$ there is one frame $\mathbf{J}$ on which $S$ acts by $(a_0,\kappa,x)\mapsto(a_0/x,\kappa/x,-1/x)$ and $T$ by a constant matrix, with a matrix of state integrals in the law for $S$; for every $g\in\mathrm{SL}_2(\mathbb{Z})$ with lower left entry $C>0$ there is a matrix $\Omega_g$ along a Euclidean word. $\Gamma_0(2)$ is the stabiliser of $y=-q$, and $y=-q^{1/2}$, the fixed point of $S$, is the family of $\varphi_0,\varphi_1$, which transform into themselves with the Rogers–Ramanujan S-matrix. The cocycle property for general $y$ is open.
 
@@ -200,11 +200,11 @@ The proof of Theorems 7 and 8 does not use the state integrals. With $n=jm+r$ th
 
 ## 8. Relation to the literature, and what is not claimed
 
-- **The structure is known from knots.** Garoufalidis, Gu, Mariño and Wheeler (arXiv:2111.04763) describe, for the figure-eight knot, a $3\times3$ matrix with a trivial row, a state integral with a tanh-type kernel, its factorisation into q-series and dual series, and a perturbative series whose Borel singularities are the non-trivial actions. The sign twist $\psi_1^*$ fits this structure almost point by point (a dictionary is in the repository). The present family is an instance of that structure that does not come from a knot. What differs: the asymptotics and Borel summability that are conjectures there for the figure-eight knot are proved here for $\psi_1^*$, and the Jacobi variable ends, at $z=1$, in Ramanujan's functions and a Mordell integral.
-- **The state integrals** are bilinear in a rank-one Nahm sum with a Jacobi variable, of the kind treated by Wheeler (thesis, Bonn 2023) and Garoufalidis–Zagier (arXiv:2111.06645). Matrix-valued holomorphic quantum modular forms are theirs, and those of An–Garoufalidis–Li (arXiv:2403.02880); in the examples we found there is no Jacobi variable and no mock theta function.
-- **The laws at $z=1$** are those of Zwegers and Gordon–McIntosh; they are not new. What is announced is the family that contains them and the formula that specialises to them.
-- **Mock and false:** the crossing of the real axis is related to work of Jagadale, Costin–Dunne–Saraeb and Cheng et al. on dual false theta functions; the comparison is in the repository.
-- **The radial growth** at $z=1$ is the behaviour of $\psi_1$ at the cusps, which follows from its mock modularity (Zwegers; Gordon–McIntosh). For general $z$ on the unit circle we have not searched the literature for Theorems 7 and 8. The finite description of the amplitude follows the method of §4 of C. Hakimoglu-Brown, *Three mixed-base Rogers–Ramanujan identities of modulus thirteen* (Hexagon repository, hexagon:2612.02952v1, December 2026), where the leading amplitudes of a double sum at a root of unity are treated as the solution line of a cyclic system; at $z=1$ the evaluation is that of I. Schur (1917) for the Rogers–Ramanujan continued fraction at roots of unity. We have not searched the literature for the amplitude formula itself.
+- **The structure is known from knots.** Garoufalidis, Gu, Mariño and Wheeler [GGMW] describe, for the figure-eight knot, a $3\times3$ matrix with a trivial row, a state integral with a tanh-type kernel, its factorisation into q-series and dual series, and a perturbative series whose Borel singularities are the non-trivial actions. The sign twist $\psi_1^*$ fits this structure almost point by point (a dictionary is in the repository). The present family is an instance of that structure that does not come from a knot. What differs: the asymptotics and Borel summability that are conjectures there for the figure-eight knot are proved here for $\psi_1^*$, and the Jacobi variable ends, at $z=1$, in Ramanujan's functions and a Mordell integral.
+- **The state integrals** are bilinear in a rank-one Nahm sum with a Jacobi variable, of the kind treated by Wheeler [W] and Garoufalidis–Zagier [GZ]. Matrix-valued holomorphic quantum modular forms are theirs, and those of An–Garoufalidis–Li [AGL]; in the examples we found there is no Jacobi variable and no mock theta function.
+- **The laws at $z=1$** are those of Zwegers [Zw] and Gordon–McIntosh [GM]; they are not new. What is announced is the family that contains them and the formula that specialises to them.
+- **Mock and false:** the crossing of the real axis is related to work of Jagadale [J], Costin–Dunne–Saraeb [CDS] and Cheng et al. [CCKPS] on dual false theta functions; the comparison is in the repository.
+- **The radial growth** at $z=1$ is the behaviour of $\psi_1$ at the cusps, which follows from its mock modularity ([Zw], [GM]). For general $z$ on the unit circle we have not searched the literature for Theorems 7 and 8. The finite description of the amplitude follows the method of §4 of Hakimoglu-Brown [HB], where the leading amplitudes of a double sum at a root of unity are treated as the solution line of a cyclic system; at $z=1$ the evaluation is that of Schur [S] for the Rogers–Ramanujan continued fraction at roots of unity (see [BM]). We have not searched the literature for the amplitude formula itself.
 - **What we did not find** in a partial search (recorded in the repository, 4 December 2026): a treatment of the family $\mathfrak{F}(z,y;q)$ as a whole, of its exact formula, of the volume rule for it, of its frame under $\mathrm{SL}_2(\mathbb{Z})$, or of the passage from $z=-1$ to $z=1$. This is no claim of priority.
 
 ## 9. Where the proofs are
@@ -212,8 +212,25 @@ The proof of Theorems 7 and 8 does not use the state integrals. With $n=jm+r$ th
 - Statements, chain of dependencies and proofs in one document: [`docs/zfamily-theorems-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/zfamily-theorems-v1.md). Theorem 1 is Theorem Z there; Theorem 2 is Theorems Y, Y′; Theorem 3 is Theorems 13, 14, 15, 15′ with Theorem 7′ and Lemma J; Theorem 4 is Proposition M and Theorems 16, 17, 19; Theorem 5 is Theorems 20 to 25 and 30 with Proposition T; Theorem 6 is Theorems 26, 28, 29; §6 is Proposition X and Theorems 33 to 35.
 - Theorems 7 and 8 are Theorems 241 and 242 of [`docs/addendum-v231.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v231.md) (16 December 2026). The exponent, the threshold, the amplitude and the place of its zeros at $z=1$ were first found numerically by the second model, which stated them as a conjecture and afterwards checked the proof of Theorems 7 and 8 with its own code. Theorem 9 is Theorem 244 and Corollary 98 of [`docs/addendum-v233.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v233.md) (17 December 2026; checked by the second model). The finite description of the amplitude is Theorem 245 and Corollary 99 of [`docs/addendum-v234.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v234.md) (18 December 2026; not yet checked by the second model).
 - The case $z=-1$ in full: [`docs/psi-star-theorems-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/psi-star-theorems-v1.md).
-- The comparison with Garoufalidis–Gu–Mariño–Wheeler: [`docs/related-ggmw.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/related-ggmw.md); the record of the searches: [`docs/novelty-markers.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/novelty-markers.md).
+- The comparison with [GGMW]: [`docs/related-ggmw.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/related-ggmw.md); the record of the searches: [`docs/novelty-markers.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/novelty-markers.md).
 - The family was found through a computational census of Ramanujan-style q-series; the census, an interactive explorer and a map of all results are at [quasimondo.github.io/mock-theta-census](https://quasimondo.github.io/mock-theta-census/).
+
+## References
+
+- [AGL] N. An, S. Garoufalidis, S. Y. Li, Algebraic aspects of holomorphic quantum modular forms, arXiv:2403.02880 (2024).
+- [BF] K. Bringmann, A. Folsom, Quantum Jacobi forms and finite evaluations of unimodal rank generating functions, Arch. Math. 107 (2016).
+- [BM] D. Bowman, J. Mc Laughlin, On the divergence of the Rogers–Ramanujan continued fraction on the unit circle, Trans. Amer. Math. Soc. 356 (2004), 3325–3347; arXiv:math/0107043.
+- [CCKPS] M. C. N. Cheng, I. Coman, P. Kucharski, D. Passaro, G. Sgroi, 3d modularity revisited, arXiv:2403.14920 (2024).
+- [CDS] O. Costin, G. V. Dunne, A. Saraeb, Resurgent rigidity of mock theta functions, arXiv:2609.40276 (2026).
+- [F] L. D. Faddeev, Discrete Heisenberg–Weyl group and modular group, Lett. Math. Phys. 34 (1995), 249–254; arXiv:hep-th/9504111.
+- [GGMW] S. Garoufalidis, J. Gu, M. Mariño, C. Wheeler, Resurgence of Chern–Simons theory at the trivial flat connection, arXiv:2111.04763 (2021).
+- [GM] B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, q-Series, and Modular Forms, Dev. Math. 23, Springer, 2012.
+- [GZ] S. Garoufalidis, D. Zagier, Knots, perturbative series and quantum modularity, SIGMA 20 (2024), 055; arXiv:2111.06645.
+- [HB] C. Hakimoglu-Brown, Three mixed-base Rogers–Ramanujan identities of modulus thirteen, Hexagon repository, hexagon:2612.02952v1 (December 2026).
+- [J] M. Jagadale, Mock modularity, resurgence, and dual false theta functions, arXiv:2610.00516 (2026).
+- [S] I. Schur, Ein Beitrag zur additiven Zahlentheorie und zur Theorie der Kettenbrüche, Sitzungsber. Preuss. Akad. Wiss., Phys.-Math. Kl. (1917); quoted here from [BM].
+- [W] C. Wheeler, Modular q-difference equations and quantum invariants of hyperbolic three-manifolds, dissertation, Rheinische Friedrich-Wilhelms-Universität Bonn, 2023.
+- [Zw] S. Zwegers, Mock theta functions, PhD thesis, Universiteit Utrecht, 2002; arXiv:0807.4834.
 
 ## How to cite
 

@@ -2777,6 +2777,6 @@ Check: **not yet checked**. In the consolidated documents: no.
 | Theorem 245 | proved | proved |  |  | — |
 | Lemma P308 | proved | the system; proved |  |  | — |
 | Lemma P309 | proved | the polynomials; proved |  |  | — |
-| Lemma P310 | proved, given | Schur's polynomials at a root of unity; proved, given Lemma P88 of v107; classical: I. Schur 1917, from memory | Lemma P88 (v107) |  | — |
+| Lemma P310 | proved, given | Schur's polynomials at a root of unity; proved, given Lemma P88 of v107; classical: I. Schur 1917, as quoted by Bowman–Mc Laughlin | Lemma P88 (v107) |  | — |
 | Observation M97 | numerical | numerical |  |  | — |
 | Corollary 99 | proved, given | proved, given Lemma P88 of v107; part (e) also given Theorem 241 of v231 | Lemma P88 (v107), Theorem 241 (v231) |  | — |
