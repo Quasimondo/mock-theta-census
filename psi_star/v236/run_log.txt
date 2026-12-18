@@ -1,0 +1,40 @@
+[Check 1] Lemma P314 reversal identity (odd m <= 15, 4 z each): max err = 1.2919e-47
+[Check 1] Lemma P314 O(t) radial continuity slope stability: max rel diff = 0.047129
+[Check 2a] Theorem 247 vertical-integral identity: max err = 1.3364e-51
+[Check 2b] Theorem 247 bounded arcs (a0 < |alpha| <= 1/2):
+  h/m=0/1, a=+0.2500: |B(0.04)|= 1.0604e-7, |B(0.02)|=2.1051e-15, slope rel diff=0.007417
+  h/m=0/1, a=+0.5000: |B(0.04)|=1.2476e-35, |B(0.02)|=4.5417e-71, slope rel diff=0.0006297
+  h/m=1/3, a=+0.1000: |B(0.04)|=3.4366e-12, |B(0.02)|=4.3197e-24, slope rel diff=0.0162
+  h/m=1/3, a=+0.1667: |B(0.04)|=2.6754e-35, |B(0.02)|=7.1586e-71, slope rel diff=0.005488
+  h/m=2/5, a=+0.0700: |B(0.04)|=8.3418e-17, |B(0.02)|=1.2616e-33, slope rel diff=0.01445
+  h/m=3/7, a=-0.0400: |B(0.04)|=4.8683e-10, |B(0.02)|=3.5948e-20, slope rel diff=0.02546
+[Check 3a] Lemma P315 S-law B(x) = sqrt(pi/t)*S*D(-1/x) (4 points in H): max err = 5.3455e-51
+[Check 3b] Lemma P315 exact decay asymptotics at 5 | m:
+  2psi1+f1       at  2/ 5 (m^2 t=0.25): |val|=1.63452e-19, ratio val/pred=1.001835
+  2psi1+f1       at  7/15 (m^2 t=0.25): |val|=2.82646e-19, ratio val/pred=1.0002037
+  2psi1+f1       at  3/25 (m^2 t=0.25): |val|=3.64847e-19, ratio val/pred=1.0000733
+  2psi0+f0       at  1/ 5 (m^2 t=0.25): |val|=1.63125e-19, ratio val/pred=0.99983335
+  2psi0+f0       at  4/15 (m^2 t=0.25): |val|=2.82583e-19, ratio val/pred=0.99998148
+  2psi0+f0       at  1/25 (m^2 t=0.25): |val|=3.64817e-19, ratio val/pred=0.99999333
+  phi0+F0(-q)-1  at  1/ 5 (m^2 t=0.25): |val|=1.13712e-9, ratio val/pred=0.99991667
+  phi0+F0(-q)-1  at  4/15 (m^2 t=0.25): |val|=1.96969e-9, ratio val/pred=0.99999074
+  phi1+q*F1(-q)  at  2/ 5 (m^2 t=0.25): |val|=1.13258e-9, ratio val/pred=0.99592499
+  phi1+q*F1(-q)  at  7/15 (m^2 t=0.25): |val|=1.96882e-9, ratio val/pred=0.9995464
+[Check 4a] Theorem 248 reversals F0(-om)=1+phi0_[m](om), F1(-om)=om^-1*phi1_[m](om) (odd m<=17): max err = 1.1473e-47
+[Check 4b] Theorem 248 antiquantum radial limits at m^2 t = 0.02:
+  psi1 -> -psi1_[m]  at  2/ 5: |err(t1)|=0.00043846, |err(t2)|=0.00021966, ratio=1.996
+  psi1 -> -psi1_[m]  at  7/15: |err(t1)|=0.00098691, |err(t2)|=0.00049427, ratio=1.9967
+  psi0 -> -psi0_[m]  at  1/ 5: |err(t1)|=0.00042503, |err(t2)|=0.00021295, ratio=1.9959
+  psi0 -> -psi0_[m]  at  4/15: |err(t1)|=0.00091788, |err(t2)|=0.00045974, ratio=1.9965
+  phi0 -> -phi0_[m]  at  1/ 5: |err(t1)|=0.001271, |err(t2)|=0.00063795, ratio=1.9923
+  phi0 -> -phi0_[m]  at  4/15: |err(t1)|=0.0021434, |err(t2)|=0.0010759, ratio=1.9921
+  phi1 -> -phi1_[m]  at  2/ 5: |err(t1)|=0.0018114, |err(t2)|=0.00090842, ratio=1.994
+  phi1 -> -phi1_[m]  at  7/15: |err(t1)|=0.0030548, |err(t2)|=0.001532, ratio=1.9939
+[Check 5a] Corollary 101 finite identities (all primitive odd roots m<=21): max err = 5.453e-48, 7.9087e-48
+[Check 5b] Corollary 101 radial limits of F0, chi0, F1, chi1 at 5 | m:
+  omega=e^(2pi i*2/5) (from h=1): |F0-(1-psi0_[m])|=0.00021295, |chi0-(2-3psi0_[m])|=0.00063886
+  omega=e^(2pi i*8/15) (from h=4): |F0-(1-psi0_[m])|=0.00045974, |chi0-(2-3psi0_[m])|=0.0013792
+  omega=e^(2pi i*4/5) (from h=2): |F1+psi1_[m]/z|=8.8447e-5, |chi1+3psi1_[m]/z|=0.00026534
+  omega=e^(2pi i*14/15) (from h=7): |F1+psi1_[m]/z|=0.00044264, |chi1+3psi1_[m]/z|=0.0013279
+
+ALL 5 CHECKS PASSED in 6.97s.
