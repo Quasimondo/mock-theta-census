@@ -1,0 +1,37 @@
+=== Check 1: Lemma P325(a) ordered sums and P325(b) K_r matrix identity ===
+  1a. All 15 ordered-sum tuples with k + sum(a_i) <= 4 vanish mod 5: PASS
+  1b. Length-4 column sums mod 5 = [4, 3, 2, 1] == [-1,-2,-3,-4] mod 5: PASS
+  1c. Coordinate-free K_r matrix identity (arbitrary tr(C)) in M_2(F_5): PASS
+
+=== Check 2: Lemma P325 & Theorem 258 in R_r[pi] (odd m = 5^a r) ===
+  m=  5 (5^1* 1): N_m = 3I + pi^ 2*D_r + O(pi^3), N'_m = pi^ 1*K_r + O(pi^2), v_p5(S'_{m-1}) =  1: PASS
+  m= 15 (5^1* 3): N_m = 3I + pi^ 2*D_r + O(pi^3), N'_m = pi^ 1*K_r + O(pi^2), v_p5(S'_{m-1}) =  1: PASS
+  m= 25 (5^2* 1): N_m = 3I + pi^10*D_r + O(pi^11), N'_m = pi^ 9*K_r + O(pi^10), v_p5(S'_{m-1}) =  9: PASS
+  m= 35 (5^1* 7): N_m = 3I + pi^ 2*D_r + O(pi^3), N'_m = pi^ 1*K_r + O(pi^2), v_p5(S'_{m-1}) =  1: PASS
+  m= 45 (5^1* 9): N_m = 3I + pi^ 2*D_r + O(pi^3), N'_m = pi^ 1*K_r + O(pi^2), v_p5(S'_{m-1}) =  1: PASS
+  m= 55 (5^1*11): N_m = 3I + pi^ 2*D_r + O(pi^3), N'_m = pi^ 1*K_r + O(pi^2), v_p5(S'_{m-1}) =  1: PASS
+  m= 65 (5^1*13): N_m = 3I + pi^ 2*D_r + O(pi^3), N'_m = pi^ 1*K_r + O(pi^2), v_p5(S'_{m-1}) =  1: PASS
+  m= 75 (5^2* 3): N_m = 3I + pi^10*D_r + O(pi^11), N'_m = pi^ 9*K_r + O(pi^10), v_p5(S'_{m-1}) =  9: PASS
+  m=125 (5^3* 1): N_m = 3I + pi^50*D_r + O(pi^51), N'_m = pi^49*K_r + O(pi^50), v_p5(S'_{m-1}) = 49: PASS
+  m=175 (5^2* 7): N_m = 3I + pi^10*D_r + O(pi^11), N'_m = pi^ 9*K_r + O(pi^10), v_p5(S'_{m-1}) =  9: PASS
+
+=== Check 3: Theorem 259 (psi_0 radial asymptotics at odd and even roots) ===
+  3a. |g(y) V_1|/sqrt(m/2) exact across all 257 odd fractions m <= 35 (max err 1.74e-48): PASS
+  3b. Direct v234 identities for 5|m, h==+-2 (m=5,15,25,35; max err 6.81e-47): PASS
+  3c. Odd growing  0/ 1 (m==1 mod 5     ): |psi_0/L - 1|/t = 0.0167, 0.0167: PASS
+  3c. Odd growing  2/11 (m==1 mod 5     ): |psi_0/L - 1|/t = 0.0167, 0.0167: PASS
+  3c. Odd growing  2/ 9 (m==4 mod 5     ): |psi_0/L - 1|/t = 0.0167, 0.0167: PASS
+  3c. Odd growing  1/ 3 (m==3 mod 5     ): |psi_0/L - 1|/t = 0.0167, 0.0167: PASS
+  3c. Odd growing  2/ 7 (m==2 mod 5     ): |psi_0/L - 1|/t = 0.0167, 0.0167: PASS
+  3c. Odd growing  2/ 5 (5|m, h==2 mod 5): |psi_0/L - 1|/t = 0.0167, 0.0167: PASS
+  3c. Odd growing  2/15 (5|m, h==2 mod 5): |psi_0/L - 1|/t = 0.0168, 0.0167: PASS
+  3c. Odd bounded  1/ 5 (5|m, h==1 mod 5): |psi_0 - lim|/t = 0.5291, 0.5313: PASS
+  3c. Odd bounded  4/15 (5|m, h==4 mod 5): |psi_0 - lim|/t = 10.2906, 10.3262: PASS
+  3d. Even root    1/ 2: |psi_0 - psi_0(zeta)|/t = 1.8427, 1.9162: PASS
+  3d. Even root    1/ 4: |psi_0 - psi_0(zeta)|/t = 16.5628, 17.2341: PASS
+  3d. Even root    3/ 4: |psi_0 - psi_0(zeta)|/t = 16.5628, 17.2341: PASS
+  3d. Even root    1/ 6: |psi_0 - psi_0(zeta)|/t = 45.7998, 47.6493: PASS
+  3d. Even root    3/ 8: |psi_0 - psi_0(zeta)|/t = 57.7469, 60.0929: PASS
+  3d. Even root    3/10: |psi_0 - psi_0(zeta)|/t = 0.5324, 0.5329: PASS
+
+ALL 3 CHECKS PASSED in 6.52s.
