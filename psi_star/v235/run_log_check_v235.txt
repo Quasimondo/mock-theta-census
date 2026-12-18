@@ -1,0 +1,19 @@
+A. Lemma P311
+PASS c(f0; 2m+1) = c(psi0; 2m+1), c(f1; 2m) = c(psi1; 2m) (mod 2^61 - 1; the coefficients stay below 2^60 there, so exactly), n < 2000
+PASS P311 (a): sum c(psi0; 2m+1) q^m = (q)J_{2,10} theta4 and sum c(psi1; 2m) q^m = (q)J_{4,10} theta4 mod 4, m < 3000
+PASS P311 (b): both Hecke-Rogers identities to q^600 (mod 2^31 - 1, largest coefficient 4, so exact)
+B. Lemma P312
+PASS P312 (a): -F3(1,1;q) = sum (A0 - B0)(60n - 1) q^n and F1(1,1;q) = sum (A1 - B1)(60n + 11) q^n, n < 4000
+PASS P312 (b): R = A + B = (1/2) sum_{d|D} (15/d), same range
+PASS P312 (c): c(psi0; n) = R0(60n - 1), c(psi1; n) = R1(60n + 11) mod 2, same range
+C. Lemma P313
+PASS P313 (a): chi0 multiplicative on 3000 random pairs prime to 30, chi0(-1) = chi0(4 + sqrt15) = 1, conjugation invariant
+PASS P313 (c): the table of chi0 on x mod 30 (y = x + 1 mod 2)
+PASS P313 (d): T(D) mod 4 by the case rule at all 41597 admissible D = 60n - 1, 60n + 11, n <= 30000
+D. Observation M98
+PASS M98: (M0) for 1 <= n < 5000 and (M1) for 0 <= n < 5000 with H(D) from reduced forms (9999 values): 0 + 0 mismatches
+E. Theorem 246 and Corollary 100, directly
+PASS Theorem 246 at all 60001 values (n <= 30000, psi0 and psi1): odd 18404, = 2 mod 4: 14337, = 0 mod 4: 27260; mismatches 0; mixed pairs 0
+PASS Corollary 100 (a)-(d): hits [15119, 27736, 5356, 13313], all c(n) = 0 mod 4
+
+12 of 12 checks passed

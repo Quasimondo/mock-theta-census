@@ -10,3 +10,4 @@ Script for `docs/addendum-v235.md`: mod-4 congruences for Ramanujan's fifth-orde
 - Check 4 (Lemma P312): residue-class sign rule mod 30; exact ℤ[[q]] identities −F₃(1, 1; q) = Σ(A₀ − B₀)qⁿ and F₁(1, 1; q) = Σ(A₁ − B₁)qⁿ, and R(D) = ½Σ_{d|D}(15/d) (n < 2000).
 - Check 5 (Observation M98): master mod-4 congruences (M0)–(M1) for all n < 10 000 (19 999 values, D < 600 000).
 - Check 6 (Theorem 246, Corollary 100): complete mod-4 classification of all even coefficients and all four congruence families across all 16 coprime residue classes mod 60 for all n ≤ 30 000 (60 001 values).
+- `check_v235.py` with `hurwitz_forms.c` (Claude Opus, 18 Dec 2026): independent check; output in `run_log_check_v235.txt`.
