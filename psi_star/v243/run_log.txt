@@ -1,0 +1,69 @@
+========================================================================
+CHECK 1: Lemma P328 symbolic F_c Pade, R(u) polynomial identity, and negative base
+========================================================================
+  [OK] F_c [M/M] Pade vanishing & exact remainder verified symbolically for M=1 (m <= 6)
+  [OK] F_c [M/M] Pade vanishing & exact remainder verified symbolically for M=2 (m <= 8)
+  [OK] F_c [M/M] Pade vanishing & exact remainder verified symbolically for M=3 (m <= 10)
+  [OK] Exact polynomial identity for R(u) verified symbolically for s=0 (deg <= 4)
+  [OK] Exact polynomial identity for R(u) verified symbolically for s=1 (deg <= 5)
+  [OK] Exact polynomial identity for R(u) verified symbolically for s=2 (deg <= 6)
+  [OK] Exact polynomial identity for R(u) verified symbolically for s=3 (deg <= 7)
+  [OK] Negative base b=-2: max_{d<=60} |log_2|Phi_d(-2)| - phi(d)| = 1.000000 (O_b(1))
+  [OK] Negative base b=-3: max_{d<=60} |log_3|Phi_d(-3)| - phi(d)| = 0.369070 (O_b(1))
+  [OK] Negative base b=-5: max_{d<=60} |log_5|Phi_d(-5)| - phi(d)| = 0.138647 (O_b(1))
+  [OK] Consecutive-term ratio bounds at |b|>=2: delta=1 (M>=2) <= 0.285714 < 1/3; delta=2 (M>=1) <= 0.177430 < 1/5
+CHECK 1 PASSED.
+
+========================================================================
+CHECK 2: Theorem 261 — Analytic global kappa-optimality & flint checks
+========================================================================
+  [OK] Euler product: kappa*=3/2 globally optimal, mu* = 2.282804450943181
+       [1,3/2]: A=0.0524871>0, f(1)=0.0757933>0, f'(3/2)=-0.125343<0
+       [3/2,2]: A=0.129586>0, f'(3/2)=0.105953>0; [2,inf): mu >= 7/3
+  [OK] Cohen sigma*: kappa*=3/2 globally optimal, mu* = 2.842035191173551
+       [1/2,5/4]: A=0.46163>0, f(5/4)=0.040295>0, f'(5/4)=-0.52999<0
+       [5/4,3/2]: A=0.55378>0, f'(3/2)=-0.022735<0; [3/2,2]: A=0.80974>0, f'(3/2)=0.74515>0
+  [OK] False theta Psi_3: kappa*=1 globally optimal, mu* = 7/3 (A=0.558>0, f'(1)=0.44932>0)
+  [OK] W_2 and L IMPROVED: kappa* = 0.93478179512577, mu* = 6.5037980901191 (was 6.5585471058782)
+       [1,3/2] cert: A=5.2718>0, f(1)=0.050086>0, f'(1)=1.536>0
+  [OK] Fine-grid scan (1991 pts): min_eul=2.282804, min_sig=2.842035, min_psi3=2.333333, min_W2=6.503806 at k=0.9340
+  [OK] W_2(+/-1/2) at k=floor(kappa* M) (M=8,12,16): exact degree, double divisibility, and +/-1/2 linear forms verified
+  [OK] L(+/-1/2) at k=floor(kappa* M) (M=8,12,16): exact degree, double divisibility, and +/-1/2 linear forms verified
+  [OK] Negative-base exact integer forms for (-1/2; -1/2)_inf (mu_obs=2.1991) and sigma*(-1/2) (mu_obs=2.7251) verified
+CHECK 2 PASSED.
+
+========================================================================
+CHECK 3: Theorem 262 — Rogers-Fine first-order series identities (110 dps)
+========================================================================
+  [OK] b=+2: f, omega, chi, rho all match F_c(z; Q) to < 1e-100
+  [OK] b=-2: f, omega, chi, rho all match F_c(z; Q) to < 1e-100
+  [OK] b=+3: f, omega, chi, rho all match F_c(z; Q) to < 1e-100
+  [OK] b=-3: f, omega, chi, rho all match F_c(z; Q) to < 1e-100
+CHECK 3 PASSED.
+
+========================================================================
+CHECK 4: Theorem 262 — Exact divisibility & linear forms for f, omega
+========================================================================
+  [OK] f(q): exact gcd(B_{M,M}, A_{M,M}) = g_M for M = 4, 6, 8, 10, 12 (M=12: deg=28)
+  [OK] omega(q): exact gcd(B_{M,M}, A_{M,M}) = g_M for M = 4, 6, 8, 10, 12 (M=12: deg=50 = sum odd(n))
+  [OK] f(+/-1/2, +/-1/3) at M=12: exact integer divisibility, non-zero error, mu_obs=2.7891 < 3
+  [OK] omega(+/-1/2, +/-1/3) at M=12: exact integer divisibility, non-zero error, mu_obs=2.9060 < 3
+CHECK 4 PASSED.
+
+========================================================================
+CHECK 5: Theorem 262 — Double disjoint cyclotomic content & Z[omega_3] forms for chi, rho
+========================================================================
+  [OK] chi M= 6: exact Z[q]-gcd deg =   5 = deg(g0)= 2 + deg(g1)= 3 (exhausted!)
+  [OK] chi M=12: exact Z[q]-gcd deg =  18 = deg(g0)= 8 + deg(g1)=10 (exhausted!)
+  [OK] chi M=18: exact Z[q]-gcd deg =  35 = deg(g0)=16 + deg(g1)=19 (exhausted!)
+  [OK] chi M=24: exact Z[q]-gcd deg =  66 = deg(g0)=30 + deg(g1)=36 (exhausted!)
+  [OK] rho M= 6: exact Z[q]-gcd deg =   9 = deg(g0)= 4 + deg(g1)= 5 (exhausted!)
+  [OK] rho M=12: exact Z[q]-gcd deg =  34 = deg(g0)=14 + deg(g1)=20 (exhausted!)
+  [OK] rho M=18: exact Z[q]-gcd deg =  75 = deg(g0)=32 + deg(g1)=43 (exhausted!)
+  [OK] rho M=24: exact Z[q]-gcd deg = 124 = deg(g0)=48 + deg(g1)=76 (exhausted!)
+  [OK] Asymptotics at M=2000: chi=0.104140 (5/48=0.104167), rho=0.208480 (5/24=0.208333)
+  [OK] chi(+/-1/2, +/-1/3) at M=18: Z[omega_3] linear forms verified (mu_obs=3.0057 < 168/53 = 3.1698); rational control |err|>=1/2
+  [OK] rho(+/-1/2, +/-1/3) at M=18: Z[omega_3] linear forms verified (mu_obs=3.0952 < 168/53 = 3.1698); rational control |err|>=1/2
+CHECK 5 PASSED.
+
+ALL 5 CHECKS PASSED in 23.63 s.
