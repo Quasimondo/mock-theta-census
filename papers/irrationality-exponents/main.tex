@@ -1,0 +1,978 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\setlist{leftmargin=2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+\makeatletter
+\def\subsection{\@startsection{subsection}{2}{\z@}{.8\linespacing\@plus.4\linespacing}{.4\linespacing}{\normalfont\bfseries}}
+\makeatother
+
+\title[Irrationality exponents of Euler's product and of mock theta values]{Irrationality exponents of Euler's product, of Ramanujan's third-order mock theta functions and of related $q$-series at $q=\pm1/b$}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{18 December 2026}
+\subjclass[2020]{Primary 11J82; Secondary 11J72, 33D15, 11F37, 41A21}
+\keywords{irrationality exponent, Euler's product, mock theta functions, false theta functions, $q$-series, Pad\'e approximation, cyclotomic polynomials}
+
+\begin{document}
+
+\begin{abstract}
+We prove upper bounds for the irrationality exponents of values of classical $q$-series at $q=1/b$, for every integer $b$ with $|b|\ge2$. For Euler's product we obtain $\mu\bigl(\prod_{n\ge1}(1-b^{-n})\bigr)\le 41\pi^2/(21\pi^2-30)=2.2828\ldots$, where the best earlier bound we know is Bundschuh's $7/3$. For the seven third-order mock theta functions of Ramanujan and Watson we obtain $\mu\le3$ for $f,\phi,\psi,\nu,\omega$ and $\mu\le168/53$ for $\chi,\rho$, where the earlier bounds of Matala-aho and V\"a\"an\"anen are $7/2$ and $2+\sqrt2$. We also obtain $\mu\le2.8420\ldots$ for Cohen's function $\sigma^*$, $\mu\le7/3$ for the false theta function $\Psi_3$, and $\mu\le6.5038\ldots$ for two $q$-series attached to Maass forms of $\mathbb{Q}(\sqrt2)$. The proofs use the Pad\'e approximants of Matala-aho and V\"a\"an\"anen and, following Krisman, divide them by common cyclotomic factors; we find further sources of such factors, one of which rests on $1+\omega_3+\omega_3^2=0$ and approximants over the Eisenstein integers.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+For an irrational real number \(\xi\), the irrationality exponent \(\mu(\xi)\) is the supremum of the real numbers \(\mu\) for which \(|\xi-p/q|<q^{-\mu}\) has infinitely many solutions in integers \(p,q\) with \(q\ge1\). One has \(\mu(\xi)\ge2\) always, and \(\mu(\xi)=2\) for almost all \(\xi\). This paper gives upper bounds for \(\mu\) at values of some classical \(q\)-series at \(q=1/b\), where \(b\) is an integer with \(|b|\ge2\); so \(q\) may be negative.
+
+\textbf{Notation.} \((a;q)_n=\prod_{i=0}^{n-1}(1-aq^i)\), \((a;q)_\infty=\prod_{i\ge0}(1-aq^i)\), \(\Phi_d\) is the \(d\)-th cyclotomic polynomial, \(\varphi\) is Euler\textquotesingle s totient function and \(\omega_3=e^{2\pi i/3}\). The third-order mock theta functions of Ramanujan and Watson \cite{Wa} are
+
+\[f(q)=\sum_{n\ge0}\frac{q^{n^2}}{(-q;q)_n^2},\qquad \phi(q)=\sum_{n\ge0}\frac{q^{n^2}}{(-q^2;q^2)_n},\qquad \psi(q)=\sum_{n\ge1}\frac{q^{n^2}}{(q;q^2)_n},\]
+
+\[\chi(q)=\sum_{n\ge0}\frac{q^{n^2}(-q;q)_n}{(-q^3;q^3)_n},\qquad \omega(q)=\sum_{n\ge0}\frac{q^{2n^2+2n}}{(q;q^2)_{n+1}^2},\]
+
+\[\nu(q)=\sum_{n\ge0}\frac{q^{n^2+n}}{(-q;q^2)_{n+1}},\qquad \rho(q)=\sum_{n\ge0}\frac{q^{2n^2+2n}(q;q^2)_{n+1}}{(q^3;q^6)_{n+1}}.\]
+
+We also consider
+
+\[\sigma^*(q)=2\sum_{n\ge1}\frac{(-1)^nq^{n^2}}{(q;q^2)_n},\qquad \Psi_3(q)=\sum_{n\ge0}(q;q^2)_n\,q^n=\sum_{k\ge0}(-1)^k\bigl(q^{k(3k+2)}+q^{(k+1)(3k+1)}\bigr),\]
+
+\[W_2(q)=\sum_{n\ge1}\frac{(-1;q^2)_n(-q)^n}{(q;q^2)_n},\qquad L(q)=\sum_{n\ge1}\frac{(q^2;q^2)_{n-1}\,q^n}{(-q^2;q^2)_n}.\]
+
+Here \(\sigma^*\) is the companion of Ramanujan\textquotesingle s function \(\sigma\) in the work of Andrews, Dyson and Hickerson \cite{ADH} and Cohen \cite{Co}, \(\Psi_3\) is a false theta function, and \(W_2\) (Corson, Favero, Liesinger and Zubairy \cite{CFLZ}) and \(L\) (Li, Ngo and Rhoades \cite{LNR}) are \(q\)-series attached to Maass forms of \(\mathbb{Q}(\sqrt2)\).
+
+\subsection{Results}
+
+\textbf{Theorem 1.1.} For every integer \(b\) with \(|b|\ge2\), Euler\textquotesingle s product \((1/b;1/b)_\infty=\prod_{n\ge1}(1-b^{-n})\) is irrational and \[\mu\bigl((1/b;1/b)_\infty\bigr)\le\frac{41\pi^2}{21\pi^2-30}=2.28280445\ldots\]
+
+The irrationality exponent is unchanged under \(\xi\mapsto(r\xi+s)/(t\xi+u)\) with rational \(r,s,t,u\), \(ru-st\ne0\). So the bound of Theorem 1.1 also holds for \(\sum_{n\ge0}p(n)\,b^{-n}=1/(1/b;1/b)_\infty\), the generating function of the partition numbers at \(1/b\). The best earlier bound that we found is \(7/3\), due to Bundschuh \cite{Bu}; see Section 1.3.
+
+\textbf{Theorem 1.2.} For every integer \(b\) with \(|b|\ge2\), the numbers \(\sigma^*(1/b)\) and \(\Psi_3(1/b)\) are irrational and \[\mu\bigl(\sigma^*(1/b)\bigr)\le\frac{1025\pi^2}{525\pi^2-1622}=2.84203519\ldots,\qquad \mu\bigl(\Psi_3(1/b)\bigr)\le\frac73 .\]
+
+\textbf{Theorem 1.3.} For every integer \(b\) with \(|b|\ge2\), the seven numbers \(f(1/b)\), \(\phi(1/b)\), \(\psi(1/b)\), \(\nu(1/b)\), \(\omega(1/b)\), \(\chi(1/b)\), \(\rho(1/b)\) are irrational, and \[\mu\le 3\ \text{ for } f,\phi,\psi,\nu,\omega,\qquad \mu\le\frac{168}{53}=3.16981\ldots\ \text{ for }\chi,\rho .\]
+
+\textbf{Theorem 1.4.} For every integer \(b\) with \(|b|\ge2\), the numbers \(W_2(1/b)\) and \(L(1/b)\) are irrational and \[\mu\bigl(W_2(1/b)\bigr),\ \mu\bigl(L(1/b)\bigr)\le\frac{4\pi^2}{5\pi^2+8-\sqrt{(\pi^2+8)(35\pi^2+96)/3}}=6.50379809\ldots\]
+
+None of these bounds is claimed to be sharp; one expects \(\mu=2\) in every case, as conjectured for \(\sigma(1/b)\) and \(f(1/b)\) in \cite[Remark 5.6]{K1}.
+
+\subsection{The method}
+
+The proofs follow Matala-aho and Väänänen \cite{MV} and Krisman \cite{K1}. Each function above is, up to a rational affine change, a value of one of three series in a second variable, \[G_a(z;Q)=\sum_{n\ge0}\frac{(Q;Q)_n}{(a;Q)_n}z^n,\qquad H_u(z;Q)=\sum_{n\ge0}(u;Q)_nz^n,\qquad F_c(z;Q)=\sum_{n\ge0}\frac{z^n}{(c;Q)_n},\] with \(Q=q\) or \(Q=q^2\). Each series satisfies a first-order \(q\)-difference equation in \(z\) and has explicit diagonal Padé approximants \(Q_M(z)\Xi(z)-P_M(z)=O(z^{2M+1})\) with remainder in closed form \cite[Lemma 1]{MV}. Applying the \(q\)-difference equation \(k=\lfloor\kappa M\rfloor\) times moves the approximation to the point of interest \cite[\S4]{MV} and gives polynomials \(B_M,A_M\) in \(q\) of degree at most \(DM^2+O(M)\) with \(B_M\Xi-A_M\) of exact order \(q^{EM^2+O(M)}\). If a product \(g_M\) of cyclotomic polynomials of degree \(CM^2+O(M\log M)\) divides both \(B_M\) and \(A_M\), then dividing it out gives \[\mu\le\frac{E}{E-D+C}.\] Without \(g_M\) this is the method of \cite{MV}; the division by \(g_M\) is the idea of \cite{K1}, where it is carried out for \(\sigma(1/b)\) and \(f(1/b)\), \(b\ge2\). Theorem 1.1 is the argument of \cite{K1} for \(\sigma\) at the point \(z=+q\) in place of \(z=-q\). What is added here are further sources of common cyclotomic factors:
+
+\begin{itemize}
+\tightlist
+\item
+  for \(H_u\): modulo \(\Phi_d(q)^N\) the series \(H_u(z;q^2)\) is a rational function of \(z\), which gives \(\Phi_d^{\lfloor M/p\rfloor}\mid B_M,A_M\) with \(p=d/\gcd(d,2)\), for \(d\) of either parity (Lemma 4.1);
+\item
+  for \(F_c\): if \(c^p+z^p\equiv1\pmod{\Phi_d}\), then \(\Phi_d^{\lfloor M/(2p)\rfloor}\) divides the Padé polynomials (Lemma 5.1(c)); for \(\chi\) and \(\rho\) this condition is \(1+\omega_3+\omega_3^2=0\), and the approximants have coefficients in \(\mathbb{Z}[\omega_3]\);
+\item
+  for \(W_2\) and \(L\): two coprime divisors, one on even and one on odd indices (Lemmas 3.1 and 4.4), and a number of iterations \(k\approx0.93478\,M\) that is not the obvious one (Theorem 5.2(e)).
+\end{itemize}
+
+The constants are collected in Table 1.
+
+\begin{table}[h]
+\small
+\begin{tabular}{llccccl}
+\toprule
+function & series & $\kappa$ & $D$ & $E$ & $C$ & bound \\
+\midrule
+$(q;q)_\infty$ & $G_0(q;q)$ & $3/2$ & $29/8$ & $41/8$ & $\tfrac98-\tfrac{15}{4\pi^2}$ & $2.2828\ldots$ \\
+$\sigma^*$ & $G_0(q;q^2)$ & $3/2$ & $29/4$ & $41/4$ & $\tfrac94-\tfrac{811}{50\pi^2}$ & $2.8420\ldots$ \\
+$\Psi_3$ & $H_q(q;q^2)$ & $1$ & $5$ & $7$ & $1$ & $7/3$ \\
+$\psi,\phi,\nu$ & $H_u(z_0;q^2)$ & $1$ & $5$ & $7$ & $1/3$ & $3$ \\
+$f$ & $F_{-q}(-q;q)$ & $1$ & $5/2$ & $7/2$ & $1/6$ & $3$ \\
+$\omega$ & $F_{q^3}(q;q^2)$ & $1$ & $5$ & $7$ & $1/3$ & $3$ \\
+$\chi$ & $F_{-q\omega_3}(-q\omega_3^2;q)$ & $1$ & $5/2$ & $7/2$ & $5/48$ & $168/53$ \\
+$\rho$ & $F_{q^3\omega_3}(q\omega_3^2;q^2)$ & $1$ & $5$ & $7$ & $5/24$ & $168/53$ \\
+$W_2$, $L$ & $G_{-q^s}(q;q^2)$, $s=3,4$ & $0.9348\ldots$ & $5.7476\ldots$ & $5.7391\ldots$ & $0.8909\ldots$ & $6.5038\ldots$ \\
+\bottomrule
+\end{tabular}
+\caption{The number of iterations $k=\kappa M$, the degree $DM^2$, the order $EM^2$ of the remainder and the degree $CM^2$ of the common cyclotomic divisor.}
+\end{table}
+
+\subsection{Earlier results}
+
+For Euler\textquotesingle s product, Bundschuh \cite{Bu} proved \(\mu\le7/3\); Leinonen, Leinonen and Matala-aho \cite{LLM} made this explicit, and Leinonen and Leinonen \cite{LL} (2023) describe it as still the best known bound. The smaller number \(2.1547\ldots\) of \cite{LLM} concerns approximation by fractions of the special form \(b^s/N\) and is not an irrationality exponent.
+
+Matala-aho and Väänänen \cite[Theorem 1]{MV} obtain, among other cases, \(\mu\le7/2\) for values of \(\sum z^n/(c;q)_n\) and \(\mu\le2+\sqrt2\) for values of \(\sum(a;q)_nz^n\), over number fields and also \(p\)-adically. They state \(7/2\) for \(f\), \(\phi\), \(\chi\) and \(2+\sqrt2\) for \(\psi\). Through the representations used below, the first case also contains \(\omega\) and \(\rho\), and the second contains \(\phi\), \(\nu\), \(\Psi_3\), \(\sigma\) and \(\sigma^*\). Krisman \cite{K1} proves \(\mu(\sigma(1/b))\le2.8420\ldots\) and \(\mu(f(1/b))\le3\) for \(b\ge2\); so for \(f(1/b)\) with \(b\ge2\) the bound of Theorem 1.3 is his. Irrationality of the seven mock theta values, without a measure, is due to Mingarelli \cite{Mi} by a different method. For \(W_2\) and \(L\) we found no earlier bound; these two series are not among the cases of \cite{MV}. Related recent results for other \(q\)-series, with different approximants, are in \cite{KY} and \cite{K2}.
+
+Our search of the literature after \cite{LL} was limited to web searches and the Hexagon repository; we found no later bound for Euler\textquotesingle s product. For \(\Psi_3\), which is a sum of two partial theta values, bounds from the literature on the Tschakaloff function may apply that we have not compared with.
+
+\subsection{Organisation and status of the claims}
+
+Sections 2 to 5 contain complete proofs. Theorem 1.1 is Theorem 2.4 for \(b\ge2\) and Theorem 5.2(a) in general. Theorem 1.2 is Theorems 2.3 and 4.3 with Theorem 5.2(b), (d). Theorem 1.3 is Theorem 4.2 with Theorem 5.2(c) for \(\psi,\phi,\nu\), and Theorem 5.3 for \(f,\omega,\chi,\rho\). Theorem 1.4 is Theorem 5.2(e); Propositions 3.2 and 4.5 are two weaker bounds on the way to it, kept because the proof of Theorem 5.2(e) uses their steps. Statements about computations are marked as such; they are collected in Section 6 and are not used in the proofs. Section 7 contains remarks and open questions.
+
+\textbf{Acknowledgement.} This work was prompted by the preprint \cite{K1}, whose Remark 5.7 asks for the congruence argument at other parameters.
+
+\section{The series $G_a$: Euler's product and $\sigma^*$}
+
+\subsection{Pad\'e approximants}
+
+\textbf{Lemma 2.1.} Let \(G_a(z; Q) := \sum_{n \ge 0} \frac{(Q; Q)_n}{(a; Q)_n} z^n\) as a formal power series in \(z\) over \(\mathbb{Q}(a, Q)\).
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\item
+  \emph{(First-order \(q\)-difference equation.)} \(G_a(z; Q)\) satisfies \[(1 - z) G_a(z; Q) = \left(1 - \frac{a}{Q}\right) + \left(\frac{a}{Q} - Qz\right) G_a(Qz; Q).\]
+\item
+  \emph{(Closed-form diagonal Padé approximants.)} For every integer \(M \ge 1\), define \(Q_M(z) := \sum_{j=0}^M e_j z^j\) and \(P_M(z) := \sum_{m=0}^M p_m z^m\) in \(\mathbb{Z}[a, Q][z]\) by \[e_j := (-1)^j \begin{bmatrix}M \\ j\end{bmatrix}_Q Q^{\binom{j}{2}} (Q^{M+2-j}; Q)_j (a; Q)_{2M - j} \qquad (0 \le j \le M),\] \[p_m := \sum_{j=0}^m (-1)^j \begin{bmatrix}M \\ j\end{bmatrix}_Q Q^{\binom{j}{2}} (Q^{M+2-j}; Q)_j (Q; Q)_{m-j} (a Q^{m-j}; Q)_{2M - m} \qquad (0 \le m \le M).\] Then \(Q_M(z) G_a(z; Q) - P_M(z) = \sum_{m \ge 2M+1} r_m^{\mathrm{full}} z^m\), where for every \(m \ge 2M + 1\), \[r_m^{\mathrm{full}} = Q^{M(M+1)-1}(Q - a) \, \frac{(Q; Q)_{m-M} (Q; Q)_{m-M-1}}{(Q; Q)_{m-2M-1}} \cdot \frac{(a; Q)_{M-1}}{(a Q^M; Q)_{m-M}},\] and \(r_m^{\mathrm{full}} = 0\) for all \(M + 1 \le m \le 2M\).
+\end{enumerate}
+
+\emph{Proof.}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\item
+  Write \(c_n := (Q; Q)_n / (a; Q)_n\) (\(c_0 = 1\)). At \(z^0\) the equation reads \(1 = (1 - a/Q) + a/Q\). For \(n \ge 1\), the coefficient of \(z^n\) on the left is \(c_n - c_{n-1}\), and on the right is \((a/Q) Q^n c_n - Q \cdot Q^{n-1} c_{n-1} = a Q^{n-1} c_n - Q^n c_{n-1}\). Their difference is \((1 - a Q^{n-1}) c_n - (1 - Q^n) c_{n-1} = 0\), since \(c_n / c_{n-1} = (1 - Q^n) / (1 - a Q^{n-1})\).
+\item
+  For \(0 \le m \le M\), the coefficient of \(z^m\) in \(Q_M(z) G_a(z; Q)\) is \(\sum_{j=0}^m e_j c_{m-j} = p_m\) because \((a; Q)_{2M - j} / (a; Q)_{m - j} = (a Q^{m-j}; Q)_{2M - m}\) (as \(2M - j \ge m - j\)). Hence \([z^m](Q_M(z) G_a(z; Q) - P_M(z)) = 0\) for \(0 \le m \le M\).
+\end{enumerate}
+
+For any \(m \ge M + 1\), let \(r_m^{\mathrm{full}} := [z^m](Q_M(z) G_a(z; Q)) = \sum_{j=0}^M e_j c_{m-j}\). Using the reversal identities \begin{gather*}\begin{bmatrix}M \\ j\end{bmatrix}_Q = (-1)^j Q^{Mj - \binom{j}{2}} \frac{(Q^{-M}; Q)_j}{(Q; Q)_j}, \\ (Q^{M+2-j}; Q)_j = (-1)^j Q^{(M+2)j - \binom{j+1}{2}} (Q^{-M-1}; Q)_j,\end{gather*} \begin{gather*}\frac{(Q; Q)_{m-j}}{(Q; Q)_m} = \frac{(-1)^j Q^{-mj + \binom{j}{2}}}{(Q^{-m}; Q)_j}, \\ \frac{(a; Q)_{2M - j}}{(a; Q)_{2M}} = \frac{(-a)^{-j} Q^{-2Mj + \binom{j+1}{2}}}{(Q^{1-2M}/a; Q)_j}, \\ \frac{(a; Q)_m}{(a; Q)_{m-j}} = (-a)^j Q^{mj - \binom{j+1}{2}} (Q^{1-m}/a; Q)_j,\end{gather*} the signs and powers of \(a\) cancel identically, and the total power of \(Q\) in the \(j\)-th ratio is \begin{gather*}\begin{aligned} & \binom{j}{2} + \left(Mj - \binom{j}{2}\right) + \left((M+2)j - \binom{j+1}{2}\right) \\ & \qquad + \left(-mj + \binom{j}{2}\right) + \left(-2Mj + \binom{j+1}{2}\right) + \left(mj - \binom{j+1}{2}\right) \\ &\quad = j \end{aligned}\end{gather*} (using \(\binom{j}{2} - \binom{j+1}{2} = -j\)). Thus, setting \(T_0 := (a; Q)_{2M} \frac{(Q; Q)_m}{(a; Q)_m}\), we obtain a balanced terminating \({}_3\phi_2\): \begin{gather*}\begin{aligned} & r_m^{\mathrm{full}} \\ &\quad = T_0 \sum_{j=0}^M \frac{(Q^{-M}; Q)_j (Q^{-M-1}; Q)_j (Q^{1-m}/a; Q)_j}{(Q; Q)_j (Q^{-m}; Q)_j (Q^{1-2M}/a; Q)_j} Q^j \\ &\quad = T_0 \, {}_3\phi_2\left[\begin{matrix} Q^{-M-1}, \; Q^{1-m}/a, \; Q^{-M} \\ Q^{-m}, \; Q^{1-2M}/a \end{matrix}; Q, \; Q\right]. \end{aligned}\end{gather*} Set \(A = Q^{-M-1}\), \(B = Q^{1-m}/a\), \(C = Q^{-m}\); then \(AB Q^{1-M} / C = Q^{1-2M}/a\), so the sum is balanced. By the classical \(q\)-Pfaff--Saalschütz formula (Gasper--Rahman, \emph{Basic Hypergeometric Series}, eq. (II.12)): \begin{gather*}\begin{aligned} & r_m^{\mathrm{full}} = T_0 \, \frac{(C/A; Q)_M (C/B; Q)_M}{(C; Q)_M (C/(AB); Q)_M} \\ &\quad = (a; Q)_{2M} \frac{(Q; Q)_m}{(a; Q)_m} \cdot \frac{(Q^{M+1-m}; Q)_M (a Q^{-1}; Q)_M}{(Q^{-m}; Q)_M (a Q^M; Q)_M}. \end{aligned}\end{gather*}
+
+\begin{itemize}
+\tightlist
+\item
+  If \(M + 1 \le m \le 2M\), then \(1 - M \le M + 1 - m \le 0\), so \((Q^{M+1-m}; Q)_M\) contains the factor \((1 - Q^0) = 0\), while the denominator \((Q^{-m}; Q)_M\) has no zero factor (as \(m > M\)). Hence \(r_m^{\mathrm{full}} = 0\) for \(M + 1 \le m \le 2M\).
+\item
+  If \(m \ge 2M + 1\), write \((Q^{M+1-m}; Q)_M = (-1)^M Q^{(M+1-m)M + \binom{M}{2}} \frac{(Q; Q)_{m-M-1}}{(Q; Q)_{m-2M-1}}\) and \((Q^{-m}; Q)_M = (-1)^M Q^{-mM + \binom{M}{2}} \frac{(Q; Q)_m}{(Q; Q)_{m-M}}\); the \((-1)^M\), \(Q^{-mM + \binom{M}{2}}\), and \((Q; Q)_m\) cancel, leaving \(Q^{M(M+1)}\). Meanwhile \((a Q^{-1}; Q)_M = (1 - a Q^{-1})(a; Q)_{M-1} = Q^{-1}(Q - a)(a; Q)_{M-1}\), and \(\frac{(a; Q)_{2M}}{(a; Q)_m (a Q^M; Q)_M} = \frac{(a; Q)_M}{(a; Q)_m} = \frac{1}{(a Q^M; Q)_{m-M}}\) (since \((a; Q)_{2M} = (a; Q)_M (a Q^M; Q)_M\) and \(m > M\)). Multiplying yields the stated formula. \qed
+\end{itemize}
+
+\subsection{Iteration, cyclotomic divisibility and the criterion}
+
+Let \(\delta \in \{1, 2\}\), \(Q = q^\delta\), \(z_i := q^{\delta i + 1}\) (\(i \ge 0\)), and \(a \in \{0\} \cup \{-q^s : s \ge 3\}\). Define polynomials \(W_k, U_k, V_k \in \mathbb{Z}[q]\) recursively by \(W_0 = 1\), \(U_0 = 0\), \(V_0 = 1\), and for \(i = 0, 1, \dots, k - 1\):
+
+\begin{itemize}
+\tightlist
+\item
+  when \(a = 0\): \[W_{i+1} = q^{\delta(i+1)+1} W_i, \qquad U_{i+1} = W_i - (1 - q^{\delta i + 1}) U_i, \qquad V_{i+1} = -(1 - q^{\delta i + 1}) V_i;\]
+\item
+  when \(a = -q^s\) (\(s \ge 3\), \(\delta = 2\)): \[W_{i+1} = (-q^{s-2} - q^{2i+3}) W_i, \qquad U_{i+1} = -(1 + q^{s-2}) W_i + (1 - q^{2i+1}) U_i, \qquad V_{i+1} = (1 - q^{2i+1}) V_i.\] In both cases, iterating Lemma 2.1(a) from \(z_0 = q\) to \(z_k = q^{\delta k + 1}\) yields the identity of formal power series \[W_k(q) G_a(z_k; Q) = U_k(q) + V_k(q) G_a(q; Q),\] with \(V_k(q) = (\pm 1)^k \prod_{i=0}^{k-1}(1 - q^{\delta i + 1})\). Setting \[B_{M, k}(q) := Q_M(z_k) V_k(q) \in \mathbb{Z}[q], \qquad A_{M, k}(q) := W_k(q) P_M(z_k) - Q_M(z_k) U_k(q) \in \mathbb{Z}[q],\] and \(R_M(z) := Q_M(z) G_a(z; Q) - P_M(z) = \sum_{m \ge 2M+1} r_m^{\mathrm{full}} z^m\), we obtain \[B_{M, k}(q) G_a(q; Q) - A_{M, k}(q) = W_k(q) R_M(z_k). \tag{2.1}\]
+\end{itemize}
+
+\textbf{Lemma 2.2.}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\item
+  \emph{(Post-acceleration cyclotomic divisibility.)} Let \(M, k \ge 1\) and let \(d \ge 1\) be any integer if \((\delta, a) = (1, 0)\), or any \textbf{odd} integer if \(\delta = 2\) and \(a \in \{0\} \cup \{-q^s : s \ge 3\}\). Set \[\nu_d(k) := \#\{0 \le i \le k - 1 : d \mid (\delta i + 1)\} = \begin{cases} \lfloor k / d \rfloor & (\delta = 1), \\ \lfloor k / d + \tfrac{1}{2} \rfloor & (\delta = 2, \; d \text{ odd}), \end{cases}\] and \(N_d := \min\bigl(\lfloor(M+1)/d\rfloor + \lfloor M/d\rfloor, \; \nu_d(k)\bigr)\). Then \(\Phi_d(q)^{N_d}\) divides both \(B_{M, k}(q)\) and \(A_{M, k}(q)\) in \(\mathbb{Z}[q]\).
+\item
+  \emph{(Cyclotomic evaluation asymptotic.)} For any integer \(b \ge 2\) and any product \(g(q) = \prod_{d \ge 1} \Phi_d(q)^{n_d}\) with \(n_d \ge 0\) finitely supported, \[\bigl|\log_b |g(b)| - \deg(g)\bigr| \le C_b \sum_{d \ge 1} n_d, \qquad C_b := \sum_{m=1}^\infty \bigl|\log_b(1 - b^{-m})\bigr| < \infty.\]
+\item
+  \emph{(Irrationality-exponent criterion.)} Let \(\xi \in \mathbb{R}\), let \((a_M)_{M \ge 1}\) be a sequence of positive reals with \(a_M \to \infty\) and \(a_M / a_{M-1} \to 1\), and let \((p_M, q_M) \in \mathbb{Z}^2\) satisfy \(\mathcal{L}_M := q_M \xi - p_M \neq 0\) for all large \(M\), \[\limsup_{M \to \infty} \frac{\log \max(1, |q_M|)}{a_M} \le \alpha, \qquad \lim_{M \to \infty} \frac{-\log |\mathcal{L}_M|}{a_M} = \beta > 0,\] with \(\alpha \ge 0\). Then \(\xi \notin \mathbb{Q}\) and \(\mu(\xi) \le 1 + \alpha / \beta\).
+\end{enumerate}
+
+\emph{Proof.}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\tightlist
+\item
+  If \(N_d = 0\) there is nothing to prove; assume \(N_d \ge 1\). First, since \(\Phi_d(q) \mid (1 - q^n)\) whenever \(d \mid n\), the product \(V_k(q) = (\pm 1)^k \prod_{i=0}^{k-1}(1 - q^{\delta i + 1})\) is divisible by \(\Phi_d(q)^{\nu_d(k)}\) in \(\mathbb{Z}[q]\). Since \(\nu_d(k) \ge N_d\), \(\Phi_d(q)^{N_d} \mid V_k(q)\) and hence \(\Phi_d(q)^{N_d} \mid B_{M, k}(q) = Q_M(z_k) V_k(q)\). (For \(\delta = 2\) and \(d\) odd, the odd multiples of \(d\) in \(\{1, 3, \dots, 2k - 1\}\) are \((2r + 1)d \le 2k - 1 \iff r \le k/d - 1/2\), whose count is \(\lfloor k/d - 1/2 \rfloor + 1 = \lfloor k/d + 1/2 \rfloor\).)
+\end{enumerate}
+
+Second, work in the localization \(\mathcal{O}_d := \mathbb{Q}[q]_{(\Phi_d)}\) of rational functions whose denominator is coprime to \(\Phi_d(q)\) in \(\mathbb{Q}[q]\). For every \(m \ge 1\), if \(a = -q^s\) and \(d\) is odd, then every root \(\zeta\) of \(\Phi_d(q)\) has odd order \(d\), so \(\zeta^m \neq -1\) and \(\gcd(\Phi_d(q), 1 + q^m) = 1\) in \(\mathbb{Q}[q]\); hence every factor \((1 - a Q^i)\) is a unit in \(\mathcal{O}_d\). For \(a = 0\), \((a; Q)_n = 1\) is trivially a unit. Choose \(L := \max(2M + 1, d N_d + M)\) and define the finite truncation \(G_a^{(L)}(z; Q) := \sum_{n=0}^{L-1} c_n z^n \in \mathcal{O}_d[z]\), where \(c_n = (Q; Q)_n / (a; Q)_n \in \mathcal{O}_d\).
+
+\begin{itemize}
+\tightlist
+\item
+  For every \(n \ge d N_d\), \((Q; Q)_n = \prod_{j=1}^n (1 - q^{\delta j})\) contains at least \(\lfloor n / d \rfloor \ge N_d\) factors with \(d \mid j\) (hence \(d \mid \delta j\)), so \(c_n \equiv 0 \pmod{\Phi_d^{N_d}}\) in \(\mathcal{O}_d\).
+\item
+  By Lemma 2.1(a), for each \(0 \le i \le k - 1\), \begin{gather*}\begin{aligned} & (1 - z_i) G_a^{(L)}(z_i; Q) - (1 - a/Q) - (a/Q - Q z_i) G_a^{(L)}(z_{i+1}; Q) \\ &\quad = -(1 - a Q^{L-1}) c_L z_i^L \equiv 0 \pmod{\Phi_d^{N_d}} \end{aligned}\end{gather*} in \(\mathcal{O}_d\) (since \(L \ge d N_d\)). By induction on \(k\), \[W_k G_a^{(L)}(z_k; Q) - U_k - V_k G_a^{(L)}(q; Q) \equiv 0 \pmod{\Phi_d^{N_d}} \quad \text{in } \mathcal{O}_d. \tag{2.2}\]
+\item
+  Expanding \(Q_M(z_k) G_a^{(L)}(z_k; Q) - P_M(z_k)\) gives \[Q_M(z_k) G_a^{(L)}(z_k; Q) - P_M(z_k) = \sum_{m=2M+1}^{L-1} r_m^{\mathrm{full}} z_k^m + \sum_{m=L}^{L+M-1} \Bigl(\sum_{j=m-L+1}^M e_j c_{m-j}\Bigr) z_k^m.\] In the second sum, \(m - j \ge L - M \ge d N_d\), so every \(c_{m-j} \equiv 0 \pmod{\Phi_d^{N_d}}\). In the first sum (\(m \ge 2M + 1\)), Lemma 2.1(b) gives \[\frac{(Q; Q)_{m-M}(Q; Q)_{m-M-1}}{(Q; Q)_{m-2M-1}} = (Q; Q)_{m-M} \cdot (Q^{m-2M}; Q)_M = \prod_{j=1}^{m-M} (1 - q^{\delta j}) \cdot \prod_{j=m-2M}^{m-M-1} (1 - q^{\delta j}).\] Since \(m - M \ge M + 1\), the first product contains at least \(\lfloor(M+1)/d\rfloor\) indices divisible by \(d\); the second product runs over \(M\) consecutive positive integers and therefore contains at least \(\lfloor M / d \rfloor\) indices divisible by \(d\). Thus the numerator of \(r_m^{\mathrm{full}}\) is divisible by \(\Phi_d^{\lfloor(M+1)/d\rfloor + \lfloor M/d\rfloor}\), hence by \(\Phi_d^{N_d}\), while the denominator \((a Q^M; Q)_{m-M}\) is a unit in \(\mathcal{O}_d\). Therefore \(r_m^{\mathrm{full}} \equiv 0 \pmod{\Phi_d^{N_d}}\) in \(\mathcal{O}_d\) for every \(m \ge 2M + 1\), and \[Q_M(z_k) G_a^{(L)}(z_k; Q) - P_M(z_k) \equiv 0 \pmod{\Phi_d^{N_d}} \quad \text{in } \mathcal{O}_d. \tag{2.3}\]
+\item
+  Multiplying (2.3) by \(W_k\), subtracting \(Q_M(z_k)\) times (2.2), and using \(V_k \equiv 0 \pmod{\Phi_d^{N_d}}\) gives \[A_{M, k} = W_k P_M(z_k) - Q_M(z_k) U_k \equiv Q_M(z_k) V_k G_a^{(L)}(q; Q) \equiv 0 \pmod{\Phi_d^{N_d}} \quad \text{in } \mathcal{O}_d.\] Thus \(\Phi_d(q)^{N_d}\) divides \(A_{M, k}(q)\) in \(\mathbb{Q}[q]\). Since \(A_{M, k}(q) \in \mathbb{Z}[q]\) and \(\Phi_d(q)^{N_d} \in \mathbb{Z}[q]\) is monic, Gauss\textquotesingle s lemma gives \(\Phi_d(q)^{N_d} \mid A_{M, k}(q)\) in \(\mathbb{Z}[q]\).
+\end{itemize}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{1}
+\item
+  By Möbius inversion, \(\Phi_d(b) = \prod_{m \mid d} (b^m - 1)^{\mu(d/m)} = b^{\varphi(d)} \prod_{m \mid d} (1 - b^{-m})^{\mu(d/m)} > 0\). Taking \(\log_b\) gives \[\bigl|\log_b \Phi_d(b) - \varphi(d)\bigr| \le \sum_{m \mid d} |\log_b(1 - b^{-m})| \le \sum_{m=1}^\infty |\log_b(1 - b^{-m})| = C_b,\] and summing over \(d\) with weights \(n_d\) proves (b).
+\item
+  If \(\xi = u/v \in \mathbb{Q}\) (\(v > 0\)), then \(0 < |\mathcal{L}_M| = |q_M u - p_M v|/v \ge 1/v\), contradicting \(\mathcal{L}_M \to 0\); thus \(\xi \notin \mathbb{Q}\). Fix any \(\varepsilon \in (0, \beta/2)\). Choose \(M_0\) so that for all \(M \ge M_0\): \[e^{-(\beta + \varepsilon) a_M} \le |\mathcal{L}_M| \le e^{-(\beta - \varepsilon) a_M}, \qquad \max(1, |q_M|) \le e^{(\alpha + \varepsilon) a_M}, \qquad a_M \le (1 + \varepsilon) a_{M-1}.\] For any rational \(p/q\) with \(q > \frac{1}{2} |\mathcal{L}_{M_0}|^{-1}\), let \(M > M_0\) be the smallest index with \(q |\mathcal{L}_M| < 1/2\). By minimality, \(q |\mathcal{L}_{M-1}| \ge 1/2\), whence \(e^{(\beta - \varepsilon) a_{M-1}} \le |\mathcal{L}_{M-1}|^{-1} \le 2q\) and \[a_M \le (1 + \varepsilon) a_{M-1} \le \frac{1 + \varepsilon}{\beta - \varepsilon} \log(2q).\]
+\end{enumerate}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Case 1: \(q p_M - p q_M \neq 0\).} Then \(1 \le |q p_M - p q_M| = |q(p_M - q_M \xi) + q_M(q \xi - p)| \le q |\mathcal{L}_M| + |q_M| |q \xi - p| < \frac{1}{2} + q |q_M| |\xi - p/q|\), so \[\left|\xi - \frac{p}{q}\right| > \frac{1}{2q |q_M|} \ge \frac{1}{2q} e^{-(\alpha + \varepsilon) a_M} \ge \frac{1}{2q} (2q)^{-\frac{(\alpha + \varepsilon)(1 + \varepsilon)}{\beta - \varepsilon}}.\]
+\item
+  \emph{Case 2: \(q p_M - p q_M = 0\).} Since \(\mathcal{L}_M \neq 0\) and \(q > 0\), we have \(q_M \neq 0\) (else \(p_M = 0\) and \(\mathcal{L}_M = 0\)). Hence \(p/q = p_M/q_M\) and \[\left|\xi - \frac{p}{q}\right| = \frac{|\mathcal{L}_M|}{|q_M|} \ge \frac{e^{-(\beta + \varepsilon) a_M}}{e^{(\alpha + \varepsilon) a_M}} = e^{-(\alpha + \beta + 2\varepsilon) a_M} \ge (2q)^{-\frac{(\alpha + \beta + 2\varepsilon)(1 + \varepsilon)}{\beta - \varepsilon}}.\] In both cases the exponent of \(q^{-1}\) approaches \(1 + \alpha/\beta = (\alpha + \beta)/\beta\) as \(\varepsilon \to 0^+\), so \(\mu(\xi) \le 1 + \alpha/\beta\). \qed
+\end{itemize}
+
+\subsection{Degrees, sizes and the two theorems}
+
+For \(a = 0\) and \(Q = q^\delta\) (\(\delta \in \{1, 2\}\)), we record the exact degrees and remainder valuations for any \(M, k \ge 1\).
+
+\begin{itemize}
+\tightlist
+\item
+  From Lemma 2.1(b) at \(a = 0\): \(\deg_Q(e_j) = j(M - j) + \binom{j}{2} + j(M + 2 - j) + \binom{j}{2} = j(2M + 1 - j)\), so \(\deg_q(e_j) = \delta j(2M + 1 - j)\) and \(\deg_q(e_j z_k^j) = \delta j(2M + 1 - j) + (\delta k + 1)j\) is strictly increasing on \(0 \le j \le M\) (since \(2M + 1 - 2j + k \ge k + 1 > 0\)), maximized at \(j = M\): \[\deg_q Q_M(z_k) = \delta M(M + 1) + (\delta k + 1) M.\]
+\item
+  In \(p_m = \sum_{j=0}^m e_j (Q; Q)_{m-j}\), each summand has \(Q\)-degree \(j(2M + 1 - j) + \binom{m-j+1}{2} \le m(2M + 1 - m)\) (attained at \(j = m\), since moving \(j \to j - 1\) changes the \(Q\)-degree by \(-(2M + 2 - 2j) + (m - j + 1) = -(2M + 1 - m - j) < 0\) for \(j \le m \le M\)). Hence \(\deg_q(p_m z_k^m) \le \delta m(2M + 1 - m) + (\delta k + 1) m\), maximized at \(m = M\): \(\deg_q P_M(z_k) \le \delta M(M + 1) + (\delta k + 1) M\).
+\item
+  From the \(a = 0\) recursion for \(W_k, U_k, V_k\): \[\deg_q V_k = \sum_{i=0}^{k-1} (\delta i + 1) = \delta \binom{k}{2} + k, \qquad W_k(q) = q^{\sum_{i=0}^{k-1}(\delta(i+1) + 1)} = q^{\delta \binom{k+1}{2} + k},\] and by induction \(\deg_q U_i \le \delta \binom{i}{2} + i\) (base \(U_0 = 0\); step: \(\deg_q W_i = \delta \binom{i+1}{2} + i \le \delta \binom{i+1}{2} + (i+1)\) and \(\deg_q((1 - q^{\delta i + 1}) U_i) \le \delta i + 1 + \delta \binom{i}{2} + i = \delta \binom{i+1}{2} + i + 1\)).
+\item
+  Therefore both \(B_{M, k} = Q_M(z_k) V_k\) and \(A_{M, k} = W_k P_M(z_k) - Q_M(z_k) U_k\) satisfy \[\deg_q B_{M, k}, \; \deg_q A_{M, k} \le D_\delta(M, k) := \delta M(M + 1) + (\delta k + 1) M + \delta \binom{k+1}{2} + k. \tag{2.4}\] Specifically:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    for \(\delta = 1\): \(D_1(M, k) = M(M + k + 2) + \frac{k(k + 3)}{2}\);
+  \item
+    for \(\delta = 2\): \(D_2(M, k) = 2M^2 + 2Mk + k^2 + 3M + 2k\).
+  \end{itemize}
+\item
+  From Lemma 2.1(b) at \(a = 0\), every term \(r_m^{\mathrm{full}} z_k^m\) (\(m \ge 2M + 1\)) of \(R_M(z_k)\) is \textbf{strictly positive} for \(0 < q < 1\): \[r_m^{\mathrm{full}} z_k^m = Q^{M(M+1)} \frac{(Q; Q)_{m-M}(Q; Q)_{m-M-1}}{(Q; Q)_{m-2M-1}} q^{(\delta k + 1) m} > 0,\] with consecutive term ratio \(\frac{(1 - Q^{m-M+1})(1 - Q^{m-M})}{1 - Q^{m-2M}} q^{\delta k + 1} \le \frac{q^{\delta k + 1}}{1 - q^\delta} \le \frac{1}{2}\) for all \(q = 1/b \le 1/2\) and \(k \ge 1\). Hence \(R_M(z_k)\) lies between \(1\) and \(2\) times its leading (\(m = 2M + 1\)) term, so at \(q = 1/b\): \begin{gather*}|W_k(1/b) R_M(z_k)| = \Theta_{b, \delta}\bigl(b^{-E_\delta(M, k)}\bigr), \\ E_\delta(M, k) := \delta M(M + 1) + (\delta k + 1)(2M + 1) + \delta \binom{k+1}{2} + k. \tag{2.5}\end{gather*} Notice \(E_\delta(M, k) - D_\delta(M, k) = (\delta k + 1)(M + 1)\).
+\item
+  Finally, for \(q = 1/b \in (0, 1/2]\), \(|V_k(1/b)| \le 1\) and \(|e_j| \le (Q; Q)_\infty^{-2}\) for every \(0 \le j \le M\), so \(|B_{M, k}(1/b)| \le (M + 1)(Q; Q)_\infty^{-2} = O_b(M)\).
+\end{itemize}
+
+To compute the cyclotomic degree asymptotics uniformly, recall the classical totient sum estimates \(\sum_{d \le x} \varphi(d) = \frac{3}{\pi^2} x^2 + O(x \log x)\) and \(\sum_{d \le x,\, d \text{ odd}} \varphi(d) = \frac{2}{\pi^2} x^2 + O(x \log x)\) (and hence \(\sum_{d \le x,\, d \text{ even}} \varphi(d) = \frac{1}{\pi^2} x^2 + O(x \log x)\)). If \(S_w(x) := \sum_{d \le x} w(d) = c x^2 + O(x \log x)\) with \(w(d) \ge 0\), and \(f : (0, \infty) \to \mathbb{Z}_{\ge 0}\) is a right-continuous step function vanishing on \((0, 1)\) with positive jumps \(+j_r\) at points \(0 < x_1 < x_2 < \dots\) satisfying \(\sum_{r \ge 1} j_r / x_r < \infty\), then expressing \(f(M/d) = \sum_{x_r \le M/d} j_r\) and swapping sums gives \[\sum_{d \ge 1} w(d) f(M/d) = \sum_{r \ge 1} j_r \, S_w(M / x_r) = c M^2 \sum_{r \ge 1} \frac{j_r}{x_r^2} + O(M \log M). \tag{2.6}\] (For \(\lfloor (M+1)/d \rfloor + \lfloor M/d \rfloor\) versus \(2\lfloor M/d \rfloor\), the difference is \(\mathbf{1}_{d \mid (M+1)}\), which contributes at most \(\sum_{d \mid (M+1)} \varphi(d) = M + 1 = O(M)\).)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Theorem 2.3.} For every integer \(b \ge 2\), Cohen\textquotesingle s \(q\)-series value \(\sigma^*(1/b) = 2 \sum_{n \ge 1} \frac{(-1)^n b^{-n^2}}{(1/b; 1/b^2)_n}\) is irrational and satisfies \[\mu\bigl(\sigma^*(1/b)\bigr) \le \frac{1025\pi^2}{525\pi^2 - 1622} = 2.8420351911735514\ldots\]
+
+\emph{Proof.} First, we verify \(\sigma^*(q) = -2q \, G_0(q; q^2)\) for \(|q| < 1\). Consider \(F(z) := 2 \sum_{n \ge 1} \frac{(-1)^n z^n q^{n(n-1)}}{(z; q^2)_n}\). Splitting \((z; q^2)_n^{-1} = (1 - z)^{-1} (z q^2; q^2)_{n-1}^{-1}\) and shifting \(n = m + 1\) (\(m \ge 1\), using \((m + 1)m = 2m + m(m - 1)\)) gives \[(1 - z) F(z) = -2z + 2 \sum_{m \ge 1} \frac{(-1)^{m+1} z^{m+1} q^{2m + m(m-1)}}{(z q^2; q^2)_m} = -2z - z F(z q^2).\] On the other hand, multiplying Lemma 2.1(a) at \(a = 0, Q = q^2\) --- namely \((1 - z) G_0(z; q^2) = 1 - q^2 z G_0(z q^2; q^2)\) --- by \(-2z\) gives \((1 - z)(-2z G_0(z; q^2)) = -2z - z(-2(z q^2) G_0(z q^2; q^2))\). Since both formal power series in \(z\) vanish at \(z = 0\) and the recursion determines every coefficient \([z^n]\) uniquely, \(F(z) = -2z G_0(z; q^2)\) for all \(|z|, |q| < 1\). Setting \(z = q\) yields \(\sigma^*(q) = F(q) = -2q G_0(q; q^2)\).
+
+Hence \(\mu(\sigma^*(1/b)) = \mu(\xi)\) where \(\xi := G_0(1/b; 1/b^2)\). Apply Lemma 2.2(a) with \(\delta = 2\), \(a = 0\), and \(k := \lfloor 3M/2 \rfloor\) (\(M \ge 2\)). Let \[g_M(q) := \prod_{\substack{1 \le d \le 2M + 1 \\ d \text{ odd}}} \Phi_d(q)^{N_d}, \qquad N_d := \min\left(\left\lfloor\frac{M+1}{d}\right\rfloor + \left\lfloor\frac{M}{d}\right\rfloor, \; \left\lfloor\frac{k}{d} + \frac{1}{2}\right\rfloor\right).\] By Lemma 2.2(a), \(g_M(q)\) divides both \(B_{M, k}(q)\) and \(A_{M, k}(q)\) in \(\mathbb{Z}[q]\). Since every \(\Phi_d\) (\(d \ge 2\)) is palindromic (\(q^{\varphi(d)} \Phi_d(1/q) = \Phi_d(q)\)) and \(q \Phi_1(1/q) = -\Phi_1(q)\), setting \(D := D_2(M, k)\) from (2.4), the integer polynomials \(q^D B_{M, k}(1/q)\) and \(q^D A_{M, k}(1/q)\) are both divisible by \(g_M(q)\) in \(\mathbb{Z}[q]\). Evaluating at \(q = b\), the positive integer \(g_M(b)\) divides both \(b^D B_{M, k}(1/b)\) and \(b^D A_{M, k}(1/b)\). Define the reduced integers \[q_M := \frac{b^D B_{M, k}(1/b)}{g_M(b)} \in \mathbb{Z}, \qquad p_M := \frac{b^D A_{M, k}(1/b)}{g_M(b)} \in \mathbb{Z}.\] By (2.1) and (2.5), \(\mathcal{L}_M := q_M \xi - p_M = \frac{b^D W_k(1/b) R_M(z_k)}{g_M(b)} \neq 0\), with \[|\mathcal{L}_M| = \Theta_b\bigl(b^{D - E_2(M, k)} / g_M(b)\bigr), \qquad |q_M| \le O_b(M) \cdot b^D / g_M(b).\] Now evaluate \(\deg(g_M)\) via (2.6). With \(k = \lfloor 3M/2 \rfloor\), we have \(\frac{3M - 1}{2} \le k \le \frac{3M}{2}\), so replacing \(k\) by \(\frac{3M}{2}\) shifts each jump threshold \(M / x_r\) by at most \(O(1/x_r)\) and changes \(S_{\mathrm{odd}}(M/x_r)\) by \(O(M/x_r)\), whose sum over \(r \ge 1\) is \(O(M \log M)\). Thus \(\deg(g_M) = \sum_{d \text{ odd}} \varphi(d) f(M/d) + O(M \log M)\), where \(f(x) := \min(2\lfloor x \rfloor, \lfloor \frac{3}{2} x + \frac{1}{2}\rfloor)\).
+
+\begin{itemize}
+\tightlist
+\item
+  On \((0, 1)\), \(f(x) = 0\).
+\item
+  On \([1, 2)\), \(2\lfloor x \rfloor = 2 \le \lfloor \frac{3}{2} x + \frac{1}{2}\rfloor\), so \(f(x) = 2\) (jump \(+2\) at \(x = 1\)).
+\item
+  On \([2, \frac{7}{3})\), \(2\lfloor x \rfloor = 4\) and \(\lfloor \frac{3}{2} x + \frac{1}{2}\rfloor = 3\), so \(f(x) = 3\) (jump \(+1\) at \(x = 2\)).
+\item
+  For every \(x \ge \frac{7}{3}\), write \(n = \lfloor x \rfloor \ge 2\): if \(n = 2\) and \(x \in [\frac{7}{3}, 3)\) then \(\frac{3}{2}x + \frac{1}{2} \in [4, 5)\), so \(\lfloor \frac{3}{2}x + \frac{1}{2}\rfloor = 4 = 2\lfloor x \rfloor\); if \(n \ge 3\) then \(\frac{3}{2} x + \frac{1}{2} < \frac{3}{2}(n + 1) + \frac{1}{2} = \frac{3}{2} n + 2 \le 2n + \frac{1}{2}\), so \(\lfloor \frac{3}{2} x + \frac{1}{2}\rfloor \le 2n = 2\lfloor x \rfloor\). Thus \(f(x) = \lfloor \frac{3}{2} x + \frac{1}{2}\rfloor\) for all \(x \ge \frac{7}{3}\), which jumps by \(+1\) at \(x = \frac{2m - 1}{3}\) for every integer \(m \ge 4\) (starting at \(x = \frac{7}{3}, 3, \frac{11}{3}, \dots\)).
+\end{itemize}
+
+Applying (2.6) with \(c = 2/\pi^2\) and \(\sum_{m \ge 1} \frac{1}{(2m-1)^2} = \frac{\pi^2}{8}\) yields \begin{gather*}\begin{aligned} & \frac{\deg(g_M)}{M^2} \\ &\quad = \frac{2}{\pi^2}\left(\frac{2}{1^2} + \frac{1}{2^2} + \sum_{m=4}^\infty \frac{9}{(2m - 1)^2}\right) + O\left(\frac{\log M}{M}\right) \\ &\quad = \frac{2}{\pi^2}\left(\frac{9}{4} + 9\left(\frac{\pi^2}{8} - 1 - \frac{1}{9} - \frac{1}{25}\right)\right) + o(1) \\ &\quad = \frac{9}{4} - \frac{811}{50\pi^2} + o(1). \end{aligned}\end{gather*} Since \(\sum_{d \le 2M+1} N_d \le \sum_{d \le 2M+1} \frac{2M+1}{d} = O(M \log M)\), Lemma 2.2(b) gives \(\log_b g_M(b) = C_{\sigma^*} M^2 + O_b(M \log M)\) with \(C_{\sigma^*} := \frac{9}{4} - \frac{811}{50\pi^2} = 0.60657040\ldots\). Meanwhile, at \(k = \lfloor 3M/2 \rfloor\), \begin{gather*}D_2(M, k) = \frac{29}{4} M^2 + O(M), \\ E_2(M, k) = \frac{41}{4} M^2 + O(M), \\ E_2(M, k) - D_2(M, k) = 3 M^2 + O(M).\end{gather*} Applying Lemma 2.2(c) with \(a_M = M^2 \log b\), \(\alpha = \frac{29}{4} - C_{\sigma^*}\), and \(\beta = 3 + C_{\sigma^*} > 0\) gives \(\sigma^*(1/b) \notin \mathbb{Q}\) and \begin{gather*}\begin{aligned} & \mu\bigl(\sigma^*(1/b)\bigr) \le 1 + \frac{\alpha}{\beta} \\ &\quad = \frac{41/4}{3 + \frac{9}{4} - \frac{811}{50\pi^2}} \\ &\quad = \frac{1025\pi^2}{525\pi^2 - 1622} = 2.8420351911735514\ldots \qquad \square \end{aligned}\end{gather*}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Theorem 2.4.} For every integer \(b \ge 2\), Euler\textquotesingle s infinite product \((1/b; 1/b)_\infty = \prod_{n \ge 1} (1 - b^{-n})\) is irrational and satisfies \[\mu\bigl((1/b; 1/b)_\infty\bigr) \le \frac{41\pi^2}{21\pi^2 - 30} = 2.2828044509431810\ldots\]
+
+\emph{Proof.} From \((q; q)_\infty = 1 - \sum_{n \ge 1} (q; q)_{n-1} q^n = 1 - q \sum_{m \ge 0} (q; q)_m q^m = 1 - q G_0(q; q)\) (telescoping \((q; q)_{n-1} - (q; q)_n = (q; q)_{n-1} q^n\)), we have \(\mu((1/b; 1/b)_\infty) = \mu(\xi)\) where \(\xi := G_0(1/b; 1/b)\). Apply Lemma 2.2(a) with \(\delta = 1\), \(a = 0\), and \(k := \lfloor 3M/2 \rfloor\). Set \[g_M(q) := \prod_{1 \le d \le 2M + 1} \Phi_d(q)^{N_d}, \qquad N_d := \min\left(\left\lfloor\frac{M+1}{d}\right\rfloor + \left\lfloor\frac{M}{d}\right\rfloor, \; \left\lfloor\frac{k}{d}\right\rfloor\right).\] By Lemma 2.2(a), \(g_M(q)\) divides both \(B_{M, k}(q)\) and \(A_{M, k}(q)\) in \(\mathbb{Z}[q]\). Defining \(D := D_1(M, k)\), \(q_M := b^D B_{M, k}(1/b)/g_M(b) \in \mathbb{Z}\), and \(p_M := b^D A_{M, k}(1/b)/g_M(b) \in \mathbb{Z}\) as in Theorem 2.3, we compute \(\deg(g_M)\) via (2.6) with \(w(d) = \varphi(d)\) (\(c = 3/\pi^2\)) and \(f(x) := \min(2\lfloor x \rfloor, \lfloor \frac{3}{2} x \rfloor)\):
+
+\begin{itemize}
+\tightlist
+\item
+  On \((0, 1)\), \(f(x) = 0\).
+\item
+  For \(x \in [1, 2)\), \(2\lfloor x \rfloor = 2 \ge \lfloor \frac{3}{2} x \rfloor\), and for \(x \ge 2\) with \(n = \lfloor x \rfloor \ge 2\), \(\frac{3}{2} x < \frac{3}{2}(n + 1) \le 2n + \frac{1}{2}\), so \(\lfloor \frac{3}{2} x \rfloor \le 2n = 2\lfloor x \rfloor\). Thus \(f(x) = \lfloor \frac{3}{2} x \rfloor\) for all \(x \ge 1\).
+\item
+  Its jumps are \(+1\) at \(x = 1\) (since \(f(1) = 1\)) and \(+1\) at \(x = \frac{2m}{3}\) for every integer \(m \ge 2\) (starting at \(\frac{4}{3}, 2, \frac{8}{3}, \dots\)).
+\end{itemize}
+
+Applying (2.6) with \(c = 3/\pi^2\) and \(\sum_{m \ge 1} m^{-2} = \frac{\pi^2}{6}\) yields \begin{gather*}\begin{aligned} & \frac{\deg(g_M)}{M^2} \\ &\quad = \frac{3}{\pi^2}\left(1 + \sum_{m=2}^\infty \frac{9}{4m^2}\right) + o(1) \\ &\quad = \frac{3}{\pi^2}\left(1 + \frac{9}{4}\left(\frac{\pi^2}{6} - 1\right)\right) + o(1) \\ &\quad = \frac{9}{8} - \frac{15}{4\pi^2} + o(1). \end{aligned}\end{gather*} By Lemma 2.2(b), \(\log_b g_M(b) = C_{\mathrm{Eul}} M^2 + O_b(M \log M)\) with \(C_{\mathrm{Eul}} := \frac{9}{8} - \frac{15}{4\pi^2} = 0.74504556\ldots\). At \(k = \lfloor 3M/2 \rfloor\), (2.4)--(2.5) give \begin{gather*}D_1(M, k) = \frac{29}{8} M^2 + O(M), \\ E_1(M, k) = \frac{41}{8} M^2 + O(M), \\ E_1(M, k) - D_1(M, k) = \frac{3}{2} M^2 + O(M).\end{gather*} Applying Lemma 2.2(c) with \(a_M = M^2 \log b\), \(\alpha = \frac{29}{8} - C_{\mathrm{Eul}}\), and \(\beta = \frac{3}{2} + C_{\mathrm{Eul}} > 0\) gives \((1/b; 1/b)_\infty \notin \mathbb{Q}\) and \begin{gather*}\begin{aligned} & \mu\bigl((1/b; 1/b)_\infty\bigr) \\ &\quad \le \frac{41/8}{\frac{3}{2} + \frac{9}{8} - \frac{15}{4\pi^2}} \\ &\quad = \frac{41\pi^2}{21\pi^2 - 30} = 2.2828044509431810\ldots \qquad \square \end{aligned}\end{gather*}
+
+\section{The series $W_2$ and $L$: a first bound}
+
+We now turn to \(a = -q^s\) (\(s \in \{3, 4\}\)) and \(Q = q^2\) at \(k = M\) (\(z_M = q^{2M+1}\)). Here a naive termwise degree bound on \(p_m\) overshoots by \(M^2\) (giving \(7M^2\) instead of \(6M^2\), which would destroy positivity of \(\beta\)). Lemma 3.1 establishes both the sharp degree cancellation in \(p_m\) and the pre-acceleration cyclotomic window divisor \(g_M^{(0)}\).
+
+\textbf{Lemma 3.1.} Let \(Q = q^2\), \(a = -q^s\) with \(s \in \{3, 4\}\), and \(M \ge 1\).
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\item
+  \emph{(Sharp degree bound on \(p_m\), \(B_{M, M}\), and \(A_{M, M}\).)} For every \(0 \le m \le M\), the Padé numerator coefficient \(p_m\) of Lemma 2.1(b) satisfies \[\deg_q(p_m) \le 4M^2 + 2(s - 1) M - m(m + s - 1).\] Consequently, at \(k = M\) (\(z_M = q^{2M+1}\)), both \(B_{M, M}(q)\) and \(A_{M, M}(q)\) satisfy \[\deg_q B_{M, M}, \; \deg_q A_{M, M} \le D_s(M) := 6M^2 + (s + 2) M + (s - 3).\]
+\item
+  \emph{(Pre-acceleration window divisor \(g_M^{(0)}\).)} Define \[g_M^{(0)}(q) := \begin{cases} \displaystyle\prod_{\substack{1 \le r \le M \\ r \text{ odd}}} \Phi_{2r}(q)^{n_0(r)} & (s = 3), \\[10pt] \displaystyle\prod_{\substack{2 \le e \le M \\ e \text{ even}}} \Phi_{2e}(q)^{n_0(e)} & (s = 4), \end{cases} \qquad n_0(p) := \max\left(\left\lfloor\frac{M}{p}\right\rfloor, \; \left\lfloor\frac{2M}{p}\right\rfloor - 2\right).\] Then \(g_M^{(0)}(q)\) divides every coefficient \(e_j\) (\(0 \le j \le M\)) and \(p_m\) (\(0 \le m \le M\)) in \(\mathbb{Z}[q]\), and hence divides both \(B_{M, M}(q)\) and \(A_{M, M}(q)\) in \(\mathbb{Z}[q]\). Moreover, \(g_M^{(0)}(q)\) is coprime in \(\mathbb{Z}[q]\) to the odd-index divisor \(g_M^{(1)}(q) := \prod_{d \text{ odd}} \Phi_d(q)^{N_d}\) of Lemma 2.2(a).
+\end{enumerate}
+
+\emph{Proof.}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\tightlist
+\item
+  Expanding \((a Q^{m-j}; Q)_{2M - m} = \sum_{r=0}^{2M - m} (-1)^r \begin{bmatrix}2M - m \\ r\end{bmatrix}_Q Q^{\binom{r}{2} + r(m-j)} a^r\) by the \(q\)-binomial theorem in the formula for \(p_m\) gives \[p_m = \sum_{r=0}^{2M - m} (-1)^r \begin{bmatrix}2M - m \\ r\end{bmatrix}_Q Q^{\binom{r}{2} + rm} a^r \cdot S_{M, m}(r), \tag{3.1}\] where for all \(0 \le m \le M\) and \(r \in \mathbb{Z}\), \[S_{M, m}(r) := \sum_{j=0}^m (-1)^j \begin{bmatrix}M \\ j\end{bmatrix}_Q Q^{\binom{j}{2} - rj} (Q^{M+2-j}; Q)_j (Q; Q)_{m-j} \in \mathbb{Z}[Q, Q^{-1}].\] We claim that for all \(0 \le m \le M\) and all \(0 \le t \le 2M - m\) (writing \(r = 2M - m - t\)), \[\deg_Q S_{M, m}(2M - m - t) \le t m + \frac{t(t + 1)}{2}. \tag{3.2}\] We prove (3.2) in four steps:
+\end{enumerate}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \emph{Palindromic functional equation.} Replacing \(Q \mapsto Q^{-1}\) in each summand of \(S_{M, m}(r)\) uses \(\begin{bmatrix}M \\ j\end{bmatrix}_{Q^{-1}} = Q^{-j(M-j)} \begin{bmatrix}M \\ j\end{bmatrix}_Q\), \((Q^{-(M+2-j)}; Q^{-1})_j = (-1)^j Q^{-j(M+2-j) - \binom{j}{2}} (Q^{M+2-j}; Q)_j\), and \((Q^{-1}; Q^{-1})_{m-j} = (-1)^{m-j} Q^{-\binom{m-j+1}{2}} (Q; Q)_{m-j}\). Since \(\binom{m-j+1}{2} = \binom{m+1}{2} - mj + \binom{j}{2}\) and \(j^2 - \binom{j}{2} = \binom{j}{2} + j\), the exponent of \(Q\) becomes \[-\Bigl[j(M-j) + \binom{j}{2} - rj + j(M+2-j) + \binom{j}{2} + \binom{m-j+1}{2}\Bigr] = -\binom{m+1}{2} + \binom{j}{2} - (2M - m - r)j,\] and the sign is \((-1)^j \cdot (-1)^j \cdot (-1)^{m-j} = (-1)^m (-1)^j\). Hence \[S_{M, m}(r)\Big|_{Q \mapsto Q^{-1}} = (-1)^m Q^{-\binom{m+1}{2}} S_{M, m}(2M - m - r). \tag{3.3}\]
+\item
+  \emph{Base case \(t = 0\) (\(r = 2M - m\), all \(0 \le m \le M\)).} By (3.3), \(\deg_Q S_{M, m}(2M - m) = \binom{m+1}{2} - v_Q(S_{M, m}(0))\), so \(\deg_Q S_{M, m}(2M - m) \le 0\) is equivalent to \(v_Q(S_{M, m}(0)) \ge \binom{m+1}{2}\). Notice \(S_{M, m}(0) = [z^m](Q_M(z; 0, Q) G_0(z; Q))\). Expanding \((Q^{M+2-j}; Q)_j = \sum_{k=0}^j (-1)^k \begin{bmatrix}j \\ k\end{bmatrix}_Q Q^{\binom{k}{2} + k(M+2-j)}\) in \(Q_M(z; 0, Q)\) and setting \(\ell = j - k\) (using \(\binom{k+\ell}{2} - k(k+\ell) = \binom{\ell}{2} - \binom{k+1}{2}\)) gives \[Q_M(z; 0, Q) = \sum_{k=0}^M \begin{bmatrix}M \\ k\end{bmatrix}_Q Q^{k(M+1)} z^k (z; Q)_{M - k}.\] Writing \((z; Q)_{M-k} = \frac{(z; Q)_\infty}{(Q^{M-k} z; Q)_\infty} = (z; Q)_\infty \sum_{n \ge 0} \frac{Q^{n(M-k)}}{(Q; Q)_n} z^n\) (Euler\textquotesingle s identity) and \(H(z) := (z; Q)_\infty G_0(z; Q) = \sum_{i \ge 0} h_i z^i \in \mathbb{Z}[[Q]][[z]]\), multiplying Lemma 2.1(a) (\(a = 0\)) by \((Qz; Q)_\infty\) yields \(H(z) = (Qz; Q)_\infty - Qz H(Qz)\). Comparing \([z^i]\) gives \(h_0 = 1\) and \(h_i = (-1)^i \frac{Q^{\binom{i+1}{2}}}{(Q; Q)_i} - Q^i h_{i-1}\) (\(i \ge 1\)), so \(v_Q(h_i) \ge \binom{i+1}{2}\) by induction on \(i\). Extracting \([z^m](Q_M(z; 0, Q) G_0(z; Q))\) sums over triples \((k, n, i) \in \mathbb{Z}_{\ge 0}^3\) with \(k + n + i = m\), and each summand has \(Q\)-adic valuation at least \begin{gather*}\begin{aligned} & k(M + 1) + n(M - k) + \binom{i+1}{2} \ge k(m + 1) + n(m - k) + \binom{i+1}{2} \\ &\quad = \binom{m+1}{2} + \binom{k+1}{2} + \binom{n}{2} \ge \binom{m+1}{2} \end{aligned}\end{gather*} (since \(\binom{m+1}{2} - \binom{i+1}{2} = (k+n)m - \binom{k+n}{2}\) and \(\binom{k+n}{2} - kn = \binom{k}{2} + \binom{n}{2}\)). Hence \(v_Q(S_{M, m}(0)) \ge \binom{m+1}{2}\) and \(\deg_Q S_{M, m}(2M - m) \le 0\).
+\item
+  \emph{Base case \(m = M\) (\(0 \le t \le M\), so \(0 \le r \le M\)).} For \(0 \le r \le M\), \(\frac{x^{M-r}}{(x; Q)_{M+1}}\) is a strictly proper rational function of \(x\) with simple poles at \(x = Q^{-u}\) (\(0 \le u \le M\)). Its partial fraction decomposition is \[\frac{x^{M-r}}{(x; Q)_{M+1}} = \frac{1}{(Q; Q)_M} \sum_{u=0}^M (-1)^u \begin{bmatrix}M \\ u\end{bmatrix}_Q \frac{Q^{\binom{u+1}{2} - u(M-r)}}{1 - x Q^u}.\] Evaluating at \(x = Q\), substituting \(j = M - u\) (using \(\binom{M-j+1}{2} - (M-j)(M-r) = \binom{M+1}{2} - M(M-r) + \binom{j}{2} - rj\)), and noting \((Q^{M+2-j}; Q)_j (Q; Q)_{M-j} = \frac{(Q; Q)_{M+1}}{1 - Q^{M+1-j}}\) gives \[S_{M, M}(r) = (-1)^M Q^{\binom{M+1}{2} - r(M+1)} (Q; Q)_M.\] With \(r = M - t\), \(\deg_Q S_{M, M}(M - t) = 2\binom{M+1}{2} - (M - t)(M + 1) = t(M + 1) \le tM + \frac{t(t+1)}{2}\) for all \(t \ge 0\).
+\item
+  \emph{Recurrence and downward induction.} For \(0 \le m \le M - 1\), splitting \((Q; Q)_{m+1-j} = (1 - Q^{m+1-j})(Q; Q)_{m-j}\) in the definition of \(S_{M, m+1}(r)\) gives \[S_{M, m}(r) = Q^{m+1} S_{M, m}(r + 1) + S_{M, m+1}(r) - T_{M, m+1}(r),\] where \(T_{M, m+1}(r) := (-1)^{m+1} \begin{bmatrix}M \\ m+1\end{bmatrix}_Q Q^{\binom{m+1}{2} - r(m+1)} (Q^{M+1-m}; Q)_{m+1}\) has exact \(Q\)-degree \begin{gather*}\begin{aligned} & \deg_Q T_{M, m+1}(r) \\ &\quad = (m + 1)(M - m - 1) + \binom{m+1}{2} - r(m + 1) + (m + 1)(M + 1 - m) + \binom{m+1}{2} \\ &\quad = (m + 1)(2M - m - r) = (m + 1) t. \end{aligned}\end{gather*} For \(0 \le m \le M - 1\) and \(t \ge 1\), assuming (3.2) for \((m, t - 1)\) and \((m + 1, t - 1)\) by induction on \((M - m) + t\):
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \(\deg_Q(Q^{m+1} S_{M, m}(r + 1)) \le (m + 1) + (t - 1) m + \frac{(t - 1)t}{2} = t m + \frac{t(t + 1)}{2} - (t - 1) \le t m + \frac{t(t + 1)}{2}\),
+  \item
+    \(\deg_Q S_{M, m+1}(r) \le (t - 1)(m + 1) + \frac{(t - 1)t}{2} = t m + \frac{t(t + 1)}{2} - (m + 1) < t m + \frac{t(t + 1)}{2}\),
+  \item
+    \(\deg_Q T_{M, m+1}(r) = (m + 1) t = t m + t \le t m + \frac{t(t + 1)}{2}\). This proves (3.2).
+  \end{itemize}
+\end{enumerate}
+
+Now substitute \(Q = q^2\) and \(a = -q^s\) into (3.1). Writing \(r = 2M - m - t\) (\(0 \le t \le 2M - m\)), the \(r\)-th summand has \(q\)-degree \begin{gather*}\begin{aligned} & sr + 2\left[r(2M - m - r) + \binom{r}{2} + rm + \deg_Q S_{M, m}(r)\right] \\ &\quad = (4M + s - 1) r - r^2 + 2\deg_Q S_{M, m}(2M - m - t). \end{aligned}\end{gather*} Using \((4M + s - 1)(2M - m - t) - (2M - m - t)^2 = \bigl[4M^2 + 2(s - 1)M - m(m + s - 1)\bigr] - t(2m + s - 1 + t)\) together with (3.2), this is at most \[\bigl[4M^2 + 2(s - 1)M - m(m + s - 1)\bigr] - t(s - 2) \le 4M^2 + 2(s - 1)M - m(m + s - 1)\] since \(s \ge 3\) and \(t \ge 0\). This proves the stated bound on \(\deg_q(p_m)\).
+
+Now deduce \(\deg_q B_{M, M}, \deg_q A_{M, M} \le D_s(M)\) for \(k = M\) (\(z_M = q^{2M+1}\)) and \(s \in \{3, 4\}\):
+
+\begin{itemize}
+\tightlist
+\item
+  \(\deg_q(e_j) = 2j(2M + 1 - j) + (2M - j)(2M - j + s - 1) = 4M^2 + 2(s - 1)M + (3 - s)j - j^2\), so \(\deg_q(e_j z_M^j) = 4M^2 + 2(s - 1)M + (2M + 4 - s)j - j^2\), increasing on \(0 \le j \le M\) (derivative \(2M + 4 - s - 2j \ge 4 - s \ge 0\)), hence \(\deg_q Q_M(z_M) \le 5M^2 + (s + 2)M\).
+\item
+  \(\deg_q(p_m z_M^m) \le 4M^2 + 2(s - 1)M + (2M + 2 - s)m - m^2\). For \(s = 3\), \((2M - 1)m - m^2 \le M^2 - M\), giving \(\deg_q P_M(z_M) \le 5M^2 + 3M\). For \(s = 4\), \((2M - 2)m - m^2 \le (M - 1)^2 = M^2 - 2M + 1\), giving \(\deg_q P_M(z_M) \le 5M^2 + 4M + 1\). Together: \(\deg_q P_M(z_M) \le 5M^2 + sM + (s - 3)\).
+\item
+  From the recursion in \S 2: \(\deg_q V_M = \sum_{i=0}^{M-1}(2i + 1) = M^2\), \(\deg_q W_M = \sum_{i=0}^{M-1}(2i + 3) = M^2 + 2M\) (since \(2i + 3 \ge 3 > s - 2\)), and by induction \(\deg_q U_i \le i^2 + s - 3\) (base \(U_0 = 0, U_1 = -(1 + q^{s-2})\); step: \(\deg_q((1 + q^{s-2})W_i) = i^2 + 2i + s - 2 = (i+1)^2 + s - 3\) and \(\deg_q((1 - q^{2i+1})U_i) \le (i+1)^2 + s - 3\)).
+\item
+  Therefore \(\deg_q(Q_M(z_M) V_M) \le 6M^2 + (s + 2)M \le D_s(M)\), \(\deg_q(Q_M(z_M) U_M) \le 6M^2 + (s + 2)M + (s - 3) = D_s(M)\), and \(\deg_q(W_M P_M(z_M)) \le 6M^2 + (s + 2)M + (s - 3) = D_s(M)\).
+\end{itemize}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  Let \(p\) denote \(r\) (odd) when \(s = 3\), or \(e\) (even) when \(s = 4\). Recall \(1 + q^N = \prod_{d \mid 2N,\, d \nmid N} \Phi_d(q)\) and \(1 - q^{2k} = \prod_{d \mid 2k} \Phi_d(q)\).
+\end{enumerate}
+
+\begin{itemize}
+\tightlist
+\item
+  For \(s = 3\) and \(p = r\) odd: \(\Phi_{2r} \mid (1 + q^{3 + 2i}) \iff r \mid (3 + 2i)\) (since \(3 + 2i\) is always odd), a single congruence class mod \(r\) (as \(\gcd(2, r) = 1\)); and \(\Phi_{2r} \mid (1 - q^{2k}) \iff r \mid k\).
+\item
+  For \(s = 4\) and \(p = e\) even: \(\Phi_{2e} \mid (1 + q^{4 + 2i}) \iff e \mid (4 + 2i)\) and \(2e \nmid (4 + 2i) \iff i + 2 \equiv e/2 \pmod{e}\), again a single congruence class mod \(e\); and \(\Phi_{2e} \mid (1 - q^{2k}) \iff e \mid k\).
+\end{itemize}
+
+Thus in both cases, any block of \(L\) consecutive integers \(i\) in \(\prod (1 + q^{s + 2i})\) or consecutive integers \(k\) in \(\prod (1 - q^{2k})\) contributes at least \(\lfloor L / p \rfloor\) factors of \(\Phi_{2p}(q)\).
+
+\begin{itemize}
+\tightlist
+\item
+  In \(e_j\) (\(0 \le j \le M\)): the factors \((q^{2(M+2-j)}; q^2)_j\) and \((-q^s; q^2)_{2M - j}\) contribute at least \(\lfloor j/p \rfloor + \lfloor (2M - j)/p \rfloor \ge \lfloor 2M/p \rfloor - 1 \ge \lfloor 2M/p \rfloor - 2\), and the second factor alone contributes at least \(\lfloor (2M - j)/p \rfloor \ge \lfloor M/p \rfloor\).
+\item
+  In the \(j\)-th summand of \(p_m\) (\(0 \le j \le m \le M\)): the three factors \((q^{2(M+2-j)}; q^2)_j\), \((q^2; q^2)_{m-j}\), and \((-q^{s + 2(m-j)}; q^2)_{2M - m}\) contribute at least \[\left\lfloor\frac{j}{p}\right\rfloor + \left\lfloor\frac{m - j}{p}\right\rfloor + \left\lfloor\frac{2M - m}{p}\right\rfloor \ge \left\lfloor\frac{2M}{p}\right\rfloor - 2\] (using \(\lfloor x \rfloor + \lfloor y \rfloor + \lfloor z \rfloor \ge \lfloor x + y + z \rfloor - 2\)), and the third factor alone contributes at least \(\lfloor (2M - m)/p \rfloor \ge \lfloor M/p \rfloor\).
+\end{itemize}
+
+Hence \(\Phi_{2p}^{n_0(p)}\) divides every \(e_j\) and every \(p_m\) in \(\mathbb{Z}[q]\), so \(g_M^{(0)}(q)\) divides \(Q_M(z_M)\) and \(P_M(z_M)\), and therefore divides both \(B_{M, M} = Q_M(z_M) V_M\) and \(A_{M, M} = W_M P_M(z_M) - Q_M(z_M) U_M\) in \(\mathbb{Z}[q]\). Finally, every cyclotomic factor \(\Phi_{2p}\) of \(g_M^{(0)}\) has even index \(2p\), whereas every factor \(\Phi_d\) of \(g_M^{(1)}\) has odd index \(d\); since distinct cyclotomic polynomials are irreducible in \(\mathbb{Q}[q]\) and monic in \(\mathbb{Z}[q]\), \(\gcd(g_M^{(0)}, g_M^{(1)}) = 1\) in \(\mathbb{Z}[q]\). \qed
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Proposition 3.2.} For every integer \(b \ge 2\), the \(\mathbb{Q}(\sqrt{2})\) Maass-form companion values \begin{gather*}W_2(1/b) = \sum_{n \ge 1} \frac{(-1; 1/b^2)_n (-1/b)^n}{(1/b; 1/b^2)_n}, \\ L(1/b) = \sum_{n \ge 1} \frac{(1/b^2; 1/b^2)_{n-1} (1/b)^n}{(-1/b^2; 1/b^2)_n}\end{gather*} are both irrational and satisfy \begin{gather*}\mu\bigl(W_2(1/b)\bigr) \le \frac{54\pi^2}{21\pi^2 - 134} = 7.2747246211910455\ldots, \\ \mu\bigl(L(1/b)\bigr) \le \frac{54\pi^2}{21\pi^2 - 134} = 7.2747246211910455\ldots\end{gather*}
+
+\emph{Proof.} \emph{Step 1 (Series identifications with \(G_{-q^s}(q; q^2)\)).}
+
+\begin{itemize}
+\tightlist
+\item
+  For \(L(q)\) (\(s = 4\)): shifting \(n = m + 1\) (\(m \ge 0\)) directly gives \[L(q) = \sum_{m \ge 0} \frac{(q^2; q^2)_m q^{m+1}}{(1 + q^2)(-q^4; q^2)_m} = \frac{q}{1 + q^2} G_{-q^4}(q; q^2).\]
+\item
+  For \(W_2(q)\) (\(s = 3\)): shifting \(n = m + 1\) (\(m \ge 0\)) gives \begin{gather*}\begin{aligned} & W_2(q) = \frac{-2q}{1 - q} \sum_{m \ge 0} \frac{(-q^2; q^2)_m (-q)^m}{(q^3; q^2)_m} \\ &\quad = \frac{-2q}{1 - q} \, {}_2\phi_1\left[\begin{matrix} -q^2, \; q^2 \\ q^3 \end{matrix}; q^2, \; -q\right]. \end{aligned}\end{gather*} Applying Heine\textquotesingle s second transformation (Gasper--Rahman, eq. (III.2)), \begin{gather*}\begin{aligned} & {}_2\phi_1\left[\begin{matrix} A, \; B \\ C \end{matrix}; Q, \; Z\right] \\ &\quad = \frac{(C/B, BZ; Q)_\infty}{(C, Z; Q)_\infty} \, {}_2\phi_1\left[\begin{matrix} ABZ/C, \; B \\ BZ \end{matrix}; Q, \; \frac{C}{B}\right], \end{aligned}\end{gather*} with \(Q = q^2\), \(A = -q^2\), \(B = q^2\), \(C = q^3\), \(Z = -q\) (so \(C/B = q\), \(BZ = -q^3\), \(ABZ/C = q^2\)) yields \begin{gather*}\begin{aligned} & W_2(q) \\ &\quad = \frac{-2q}{1 - q} \cdot \frac{(q, -q^3; q^2)_\infty}{(q^3, -q; q^2)_\infty} \, {}_2\phi_1\left[\begin{matrix} q^2, \; q^2 \\ -q^3 \end{matrix}; q^2, \; q\right] \\ &\quad = \frac{-2q}{1 - q} \cdot \frac{1 - q}{1 + q} \sum_{n \ge 0} \frac{(q^2; q^2)_n}{(-q^3; q^2)_n} q^n \\ &\quad = \frac{-2q}{1 + q} G_{-q^3}(q; q^2). \end{aligned}\end{gather*}
+\end{itemize}
+
+Thus for every integer \(b \ge 2\), \(\mu(W_2(1/b)) = \mu(G_{-b^{-3}}(b^{-1}; b^{-2}))\) and \(\mu(L(1/b)) = \mu(G_{-b^{-4}}(b^{-1}; b^{-2}))\).
+
+\emph{Step 2 (Reduced integer linear forms via double disjoint cyclotomic content).} Fix \(s \in \{3, 4\}\), \(Q = q^2\), \(a = -q^s\), \(k = M\) (\(z_M = q^{2M+1}\)), and \(\xi := G_{-b^{-s}}(b^{-1}; b^{-2})\). By Lemma 2.2(a) and Lemma 3.1(b), the coprime divisors \(g_M^{(0)}(q)\) and \(g_M^{(1)}(q)\) both divide \(B_{M, M}(q)\) and \(A_{M, M}(q)\) in \(\mathbb{Z}[q]\), so their product \(g_M(q) := g_M^{(0)}(q) g_M^{(1)}(q)\) divides both \(B_{M, M}(q)\) and \(A_{M, M}(q)\) in \(\mathbb{Z}[q]\). By Lemma 3.1(a), \(\deg_q B_{M, M}, \deg_q A_{M, M} \le D_s(M) = 6M^2 + (s + 2)M + (s - 3)\). Evaluating the reciprocal polynomials \(q^{D_s(M)} B_{M, M}(1/q)\) and \(q^{D_s(M)} A_{M, M}(1/q)\) at \(q = b\), the positive integer \(g_M(b)\) divides both \(b^{D_s(M)} B_{M, M}(1/b)\) and \(b^{D_s(M)} A_{M, M}(1/b)\), giving reduced integers \begin{gather*}q_M := \frac{b^{D_s(M)} B_{M, M}(1/b)}{g_M(b)} \in \mathbb{Z}, \\ p_M := \frac{b^{D_s(M)} A_{M, M}(1/b)}{g_M(b)} \in \mathbb{Z}, \\ \mathcal{L}_M := q_M \xi - p_M = \frac{b^{D_s(M)} W_M(1/b) R_M(z_M)}{g_M(b)}.\end{gather*}
+
+\emph{Step 3 (Size estimates for \(|q_M|\) and \(|\mathcal{L}_M|\)).} At \(q = 1/b \in (0, 1/2]\) and \(Q = q^2\):
+
+\begin{itemize}
+\tightlist
+\item
+  \(|V_M(1/b)| \le 1\), and each coefficient of \(Q_M(z_M)\) satisfies \(|e_j| \le (Q; Q)_\infty^{-2} (-q^s; q^2)_\infty\), so \(|B_{M, M}(1/b)| = O_b(M)\) and hence \[|q_M| \le O_b(M) \cdot b^{D_s(M)} / g_M(b).\]
+\item
+  For \(W_M(q) = (-1)^M q^{(s-2)M} \prod_{i=0}^{M-1}(1 + q^{2i + 5 - s})\), we have \(1 \le \prod_{i=0}^{M-1}(1 + q^{2i + 5 - s}) \le (-q; q^2)_\infty\), so \(|W_M(1/b)| = \Theta_b(b^{-(s-2)M})\).
+\item
+  In \(R_M(z_M) = \sum_{m \ge 2M+1} r_m^{\mathrm{full}} z_M^m\), by Lemma 2.1(b) with \(Q = q^2\), \(a = -q^s < 0\), every term is \textbf{strictly positive} for \(0 < q < 1\): \[r_m^{\mathrm{full}} z_M^m = q^{2M(M+1)-2} (q^2 + q^s) \frac{(q^2; q^2)_{m-M} (q^2; q^2)_{m-M-1}}{(q^2; q^2)_{m-2M-1}} \frac{(-q^s; q^2)_{M-1}}{(-q^{s+2M}; q^2)_{m-M}} q^{(2M+1)m} > 0,\] with consecutive term ratio \(\frac{(1 - q^{2(m-M+1)})(1 - q^{2(m-M)})}{(1 - q^{2(m-2M)})(1 + q^{s + 2m})} q^{2M+1} \le \frac{q^{2M+1}}{1 - q^2} \le \frac{4}{3} \cdot 2^{-3} = \frac{1}{6}\) for all \(M \ge 1, b \ge 2\). Therefore \(R_M(z_M)\) lies between \(1\) and \(\frac{6}{5}\) times its \(m = 2M + 1\) term, which has exact valuation \(2M(M+1) + (2M+1)^2 = 6M^2 + 6M + 1\) and positive factor bounded above and below by positive constants depending only on \(b, s\). Multiplying by \(|W_M(1/b)| = \Theta_b(b^{-(s-2)M})\) yields \(\mathcal{L}_M \neq 0\) and \[|W_M(1/b) R_M(z_M)| = \Theta_{b, s}\bigl(b^{-E_s(M)}\bigr), \qquad E_s(M) := 6M^2 + (s + 4) M + 1.\] Notice \(E_s(M) - D_s(M) = 2M + 4 - s = O(M)\)!
+\end{itemize}
+
+\emph{Step 4 (Asymptotic degree of \(g_M = g_M^{(0)} g_M^{(1)}\)).}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Window divisor \(g_M^{(0)}\):} For \(s = 3\), the weight is \(w(r) = \varphi(2r) = \varphi(r)\) supported on odd \(r\), so \(S_w(x) = \sum_{r \le x,\, r \text{ odd}} \varphi(r) = \frac{2}{\pi^2} x^2 + O(x \log x)\). For \(s = 4\), the weight is \(w(e) = \varphi(2e) = 2\varphi(e)\) supported on even \(e\), so \(S_w(x) = 2 \sum_{e \le x,\, e \text{ even}} \varphi(e) = 2 \cdot \frac{1}{\pi^2} x^2 + O(x \log x) = \frac{2}{\pi^2} x^2 + O(x \log x)\), with the same leading coefficient \(c = 2/\pi^2\). Let \(f_0(x) := \max(\lfloor x \rfloor, \lfloor 2x \rfloor - 2)\) for \(x > 0\):
+
+  \begin{itemize}
+  \tightlist
+  \item
+    On \((0, 1)\), \(f_0(x) = 0\).
+  \item
+    On \([1, 2)\), \(\lfloor x \rfloor = 1 \ge \lfloor 2x \rfloor - 2 \in \{0, 1\}\), so \(f_0(x) = 1\) (jump \(+1\) at \(x = 1\)).
+  \item
+    For all \(x \ge 2\), write \(n = \lfloor x \rfloor \ge 2\): \(\lfloor 2x \rfloor - 2 = 2n + \lfloor 2\{x\}\rfloor - 2 \ge n\) always, so \(f_0(x) = \lfloor 2x \rfloor - 2\), which jumps by \(+1\) at \(x = m/2\) for every integer \(m \ge 4\) (starting at \(x = 2, \frac{5}{2}, 3, \dots\)). By (2.6) with \(c = 2/\pi^2\): \begin{gather*}\begin{aligned} & \frac{\deg(g_M^{(0)})}{M^2} \\ &\quad = \frac{2}{\pi^2}\left(1 + \sum_{m=4}^\infty \frac{4}{m^2}\right) + o(1) \\ &\quad = \frac{2}{\pi^2}\left(1 + 4\left(\frac{\pi^2}{6} - 1 - \frac{1}{4} - \frac{1}{9}\right)\right) + o(1) \\ &\quad = \frac{4}{3} - \frac{80}{9\pi^2} + o(1). \end{aligned}\end{gather*}
+  \end{itemize}
+\item
+  \emph{Odd-index congruence divisor \(g_M^{(1)}\):} Here \(k = M\), \(c = 2/\pi^2\), and \(f_1(x) := \min(2\lfloor x \rfloor, \lfloor x + \frac{1}{2}\rfloor)\). On \((0, 1)\), \(f_1(x) = 0\); for all \(x \ge 1\), \(\lfloor x + \frac{1}{2}\rfloor \le \lfloor x \rfloor + 1 \le 2\lfloor x \rfloor\), so \(f_1(x) = \lfloor x + \frac{1}{2}\rfloor\), with jumps \(+1\) at \(x = 1\) and \(+1\) at \(x = \frac{2m - 1}{2}\) for every integer \(m \ge 2\) (\(\frac{3}{2}, \frac{5}{2}, \dots\)). By (2.6): \[\frac{\deg(g_M^{(1)})}{M^2} = \frac{2}{\pi^2}\left(1 + \sum_{m=2}^\infty \frac{4}{(2m - 1)^2}\right) + o(1) = \frac{2}{\pi^2}\left(1 + 4\left(\frac{\pi^2}{8} - 1\right)\right) + o(1) = 1 - \frac{6}{\pi^2} + o(1).\]
+\item
+  \emph{Combined saving:} Summing the two coprime divisors and applying Lemma 2.2(b) (since the sum of multiplicities is \(O(M \log M)\)) yields \begin{gather*}\log_b g_M(b) = C_{\mathrm{tot}} M^2 + O_b(M \log M), \\ \begin{aligned} & C_{\mathrm{tot}} \\ &\quad := \left(\frac{4}{3} - \frac{80}{9\pi^2}\right) + \left(1 - \frac{6}{\pi^2}\right) \\ &\quad = \frac{7}{3} - \frac{134}{9\pi^2} = 0.82477348\ldots > 0. \end{aligned}\end{gather*}
+\end{itemize}
+
+\emph{Step 5 (Conclusion).} Applying Lemma 2.2(c) with \(a_M = M^2 \log b\), \(\alpha = 6 - C_{\mathrm{tot}}\), and \(\beta = C_{\mathrm{tot}} > 0\) (since \(E_s(M) - D_s(M) = O(M)\)) proves that \(\xi \notin \mathbb{Q}\) and \[\mu(\xi) \le 1 + \frac{6 - C_{\mathrm{tot}}}{C_{\mathrm{tot}}} = \frac{6}{C_{\mathrm{tot}}} = \frac{6}{\frac{7}{3} - \frac{134}{9\pi^2}} = \frac{54\pi^2}{21\pi^2 - 134} = 7.2747246211910455\ldots \qquad \square\]
+
+\emph{Remark.} At \(k = \kappa M\) with \(\kappa \neq 1\), one has \(E_s(M) - D_s(M) = -(\kappa - 1)^2 M^2 + O(M)\) for \(\kappa > 1\) and \(-2(\kappa - 1)^2 M^2 + O(M)\) for \(\kappa < 1\), so \(\kappa = 1\) is the unique point where \(E_s - D_s\) achieves its maximum \(0\). Tuning \(\kappa\) slightly below \(1\) (around \(\kappa \approx 0.95\)) trades a small quadratic loss \(-2(\kappa - 1)^2\) for a slightly larger \(g_M^{(1)}\) slope, lowering \(7.2747\ldots\) marginally to \(\approx 7.215\) at the cost of a substantially messier constant; we keep \(\kappa = 1\) for its clean closed form.
+
+\section{The series $H_u$: $\psi$, $\phi$, $\nu$ and $\Psi_3$; $W_2$ and $L$ again}
+
+\subsection{Pad\'e approximants and rationality modulo $\Phi_d^N$}
+
+\textbf{Lemma 4.1.} Let \(H_{u_0}(z; Q) := \sum_{n \ge 0} (u_0; Q)_n z^n\) as a formal power series in \(z\) over \(\mathbb{Q}(u_0, Q)\).
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\item
+  \emph{(First-order \(q\)-difference equation and \([M/M]\) Padé approximants.)} \(H_{u_0}(z; Q)\) satisfies \((1 - z) H_{u_0}(z; Q) = 1 - u_0 z H_{u_0}(Qz; Q)\). For every integer \(M \ge 1\), set \(Q_M(z) := \sum_{j=0}^M e_j z^j\) and \(P_M(z) := \sum_{m=0}^M p_m z^m\) in \(\mathbb{Z}[u_0, Q][z]\) by \[e_j := (-1)^j \begin{bmatrix}M \\ j\end{bmatrix}_Q Q^{\binom{j}{2}} (u_0 Q^{M+1-j}; Q)_j, \qquad p_m := \sum_{j=0}^m e_j (u_0; Q)_{m-j}.\] Then \(Q_M(z) H_{u_0}(z; Q) - P_M(z) = \sum_{m \ge 2M+1} r_m^{\mathrm{full}} z^m\), where \(r_m^{\mathrm{full}} = 0\) for \(M + 1 \le m \le 2M\) and \[r_m^{\mathrm{full}} = u_0^M Q^{M^2} (Q^{m-2M}; Q)_M (u_0; Q)_{m-M} \qquad (m \ge 2M + 1).\]
+\item
+  \emph{(Quasi-periodic rationality congruence modulo \(\Phi_d^N\).)} Specialize \(Q = q^2\), \(u_0 = u_{\mathrm{sign}} q^{u_{\mathrm{pow}}}\), and \(z_0 = z_{\mathrm{sign}} q^{z_{\mathrm{pow}}}\) with \(u_{\mathrm{sign}}, z_{\mathrm{sign}} \in \{+1, -1\}\) and \(u_{\mathrm{pow}}, z_{\mathrm{pow}} \in \{1, 2\}\). Define \(W_k(z, q), U_k(z, q), V_k(z, q) \in \mathbb{Z}[q][z]\) by \(W_0 = 1\), \(U_0 = 0\), \(V_0 = 1\), and \[W_{i+1} = (u_0 q^{2i} z) W_i, \qquad U_{i+1} = W_i - (1 - q^{2i} z) U_i, \qquad V_{i+1} = -(1 - q^{2i} z) V_i \qquad (i \ge 0),\] and set \(B_{M, M}(q) := Q_M(q^{2M} z_0) V_M(z_0, q)\) and \(A_{M, M}(q) := W_M(z_0, q) P_M(q^{2M} z_0) - Q_M(q^{2M} z_0) U_M(z_0, q) \in \mathbb{Z}[q]\). Then:
+\end{enumerate}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \emph{(Degrees and remainder.)} Both \(B_{M, M}\) and \(A_{M, M}\) have \(q\)-degree at most \(D(M) := 5M^2 + (2 u_{\mathrm{pow}} + 2 z_{\mathrm{pow}} - 1)M\), and \(B_{M, M}(q) H_{u_0}(z_0; q^2) - A_{M, M}(q) = W_M(z_0, q) R_M(q^{2M} z_0)\), where for every integer \(b \ge 2\) at \(q = 1/b\): \[|B_{M, M}(1/b)| = O_b(M), \qquad |W_M(z_0, 1/b) R_M(q^{2M} z_0)| = \Theta_b\bigl(b^{-E(M)}\bigr),\] with \(E(M) := 7M^2 + (2 u_{\mathrm{pow}} + 3 z_{\mathrm{pow}} + 1) M + z_{\mathrm{pow}}\) (so \(E(M) - D(M) = 2M^2 + O(M)\)).
+\item
+  \emph{(Quasi-periodic cyclotomic divisibility.)} Let \(d, p \ge 1\) be integers such that \(d \mid 2p\) and \(\Phi_d(q) \mid (z_0; q^2)_p\) in \(\mathbb{Z}[q]\), and set \(N := \lfloor M / p \rfloor\). Then \(\Phi_d(q)^N\) divides both \(B_{M, M}(q)\) and \(A_{M, M}(q)\) in \(\mathbb{Z}[q]\).
+\end{enumerate}
+
+\emph{Proof.}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\tightlist
+\item
+  Comparing \([z^n]\) in \((1 - z) H_{u_0}(z; Q) = 1 - u_0 z H_{u_0}(Qz; Q)\) gives \(1 = 1\) at \(n = 0\) and \((u_0; Q)_n - (u_0; Q)_{n-1} = -u_0 Q^{n-1} (u_0; Q)_{n-1}\) for \(n \ge 1\). For \(m \ge M + 1\), using \(\begin{bmatrix}M \\ j\end{bmatrix}_Q = (-1)^j Q^{Mj - \binom{j}{2}} \frac{(Q^{-M}; Q)_j}{(Q; Q)_j}\), \((u_0 Q^{M+1-j}; Q)_j = (-u_0)^j Q^{(M+1)j - \binom{j+1}{2}} (Q^{-M}/u_0; Q)_j\), and \(\frac{(u_0; Q)_{m-j}}{(u_0; Q)_m} = (-u_0)^{-j} Q^{-mj + \binom{j+1}{2}} / (Q^{1-m}/u_0; Q)_j\), all signs and powers of \(u_0\) cancel and the \(Q\)-exponent is \((2M + 1 - m)j\). Thus, by the \(q\)-Chu--Vandermonde sum (Gasper--Rahman, eq. (II.6), with \(A = Q^{-M}/u_0\), \(C = Q^{1-m}/u_0\), \(C Q^M / A = Q^{2M+1-m}\)), \[r_m^{\mathrm{full}} = (u_0; Q)_m \, {}_2\phi_1\left[\begin{matrix} Q^{-M}, \; Q^{-M}/u_0 \\ Q^{1-m}/u_0 \end{matrix}; Q, \; Q^{2M+1-m}\right] = (u_0; Q)_m \frac{(Q^{M+1-m}; Q)_M}{(Q^{1-m}/u_0; Q)_M}.\] For \(M + 1 \le m \le 2M\), \((Q^{M+1-m}; Q)_M = 0\). For \(m \ge 2M + 1\), reversing \((Q^{M+1-m}; Q)_M = (-1)^M Q^{(M+1-m)M + \binom{M}{2}} (Q^{m-2M}; Q)_M\) and \((Q^{1-m}/u_0; Q)_M = (-u_0)^{-M} Q^{(1-m)M + \binom{M}{2}} (u_0; Q)_m / (u_0; Q)_{m-M}\) yields \(r_m^{\mathrm{full}} = u_0^M Q^{M^2} (Q^{m-2M}; Q)_M (u_0; Q)_{m-M}\).
+\end{enumerate}
+
+(b1) By induction on \(k\), \(W_k(z, q) H_{u_0}(q^{2k} z; q^2) = U_k(z, q) + V_k(z, q) H_{u_0}(z; q^2)\), with \(V_k(z, q) = (-1)^k (z; q^2)_k\) and \(W_k(z, q) = u_0^k q^{k(k-1)} z^k\). Hence at \(k = M\) and \(z = z_0\), \(B_{M, M} H_{u_0}(z_0; q^2) - A_{M, M} = W_M(z_0, q) R_M(q^{2M} z_0)\). For the degrees: \(\deg_q(e_j) = 2j(M - j) + j(j - 1) + j u_{\mathrm{pow}} + 2j(M + 1 - j) + j(j - 1) = 4Mj - 2j^2 + u_{\mathrm{pow}} j\), so \(\deg_q(e_j (q^{2M} z_0)^j) = (6M + u_{\mathrm{pow}} + z_{\mathrm{pow}})j - 2j^2\) is maximized at \(j = M\), giving \(\deg_q Q_M(q^{2M} z_0) \le 4M^2 + (u_{\mathrm{pow}} + z_{\mathrm{pow}})M\). In \(p_m = \sum_{j=0}^m e_j (u_0; q^2)_{m-j}\), the \(j\)-th summand has \(q\)-degree \(m u_{\mathrm{pow}} + m(m - 1) + (4M - 2m + 1)j - j^2\), strictly increasing on \(0 \le j \le m\), hence maximized at \(j = m\), so \(\deg_q P_M(q^{2M} z_0) \le 4M^2 + (u_{\mathrm{pow}} + z_{\mathrm{pow}})M\) as well. Next, \(\deg_q V_M(z_0, q) = M^2 + (z_{\mathrm{pow}} - 1)M\), \(\deg_q W_M(z_0, q) = M^2 + (u_{\mathrm{pow}} + z_{\mathrm{pow}} - 1)M\), and induction on \(i\) gives \(\deg_q U_i(z_0, q) \le i^2 + (u_{\mathrm{pow}} + z_{\mathrm{pow}} - 1)i\) (base \(U_0 = 0\); step: \(\deg W_i \le (i+1)^2 + (u_{\mathrm{pow}} + z_{\mathrm{pow}} - 1)(i+1)\) and \(\deg(z_i U_i) \le (2i + z_{\mathrm{pow}}) + i^2 + (u_{\mathrm{pow}} + z_{\mathrm{pow}} - 1)i = (i+1)^2 + (u_{\mathrm{pow}} + z_{\mathrm{pow}} - 1)(i+1) - u_{\mathrm{pow}}\)). Combining gives \(\deg_q B_{M, M}, \deg_q A_{M, M} \le D(M) = 5M^2 + (2 u_{\mathrm{pow}} + 2 z_{\mathrm{pow}} - 1)M\).
+
+At \(q = 1/b \in (0, 1/2]\), \(|V_M(z_0, 1/b)| \le (-1/b; 1/b^2)_\infty = O_b(1)\) and \(|e_j| \le (1/b^2; 1/b^2)_\infty^{-2} (-1/b; 1/b^2)_\infty = O_b(1)\), so \(|B_{M, M}(1/b)| = O_b(M)\). For \(R_M(q^{2M} z_0) = \sum_{m \ge 2M+1} r_m^{\mathrm{full}} (q^{2M} z_0)^m\), the consecutive term ratio for \(m \ge 2M + 1\) satisfies \[\left|\frac{r_{m+1}^{\mathrm{full}} (q^{2M} z_0)^{m+1}}{r_m^{\mathrm{full}} (q^{2M} z_0)^m}\right| = \left|\frac{(1 - q^{2(m-M)})(1 - u_0 q^{2(m-M)})}{1 - q^{2(m-2M)}} q^{2M} z_0\right| \le \frac{1 + q}{1 - q^2} q^{2M + 1} = \frac{q^{2M+1}}{1 - q} \le \frac{1}{4}\] for all \(M \ge 1\) and \(b \ge 2\). Thus \(R_M(q^{2M} z_0)\) lies between \(\frac{3}{4}\) and \(\frac{5}{4}\) of its leading (\(m = 2M + 1\)) term, whose valuation is \(u_{\mathrm{pow}} M + 2M^2 + (2M + z_{\mathrm{pow}})(2M + 1) = 6M^2 + (u_{\mathrm{pow}} + 2 z_{\mathrm{pow}} + 2)M + z_{\mathrm{pow}}\) and whose remaining Pochhammer factor \((q^2; q^2)_M (u_0; q^2)_{M+1}\) is bounded above and below by positive constants depending only on \(b\). Multiplying by \(|W_M(z_0, 1/b)| = b^{-(M^2 + (u_{\mathrm{pow}} + z_{\mathrm{pow}} - 1)M)}\) gives \(|W_M(z_0, 1/b) R_M(q^{2M} z_0)| = \Theta_b(b^{-E(M)})\).
+
+(b2) If \(N = 0\) there is nothing to prove; assume \(N \ge 1\). Set \(\mathcal{O}_d := \mathbb{Q}[q]_{(\Phi_d)}\) and \(R_n := \mathcal{O}_d / (\Phi_d^n)\) for \(1 \le n \le N\). Since \(d \mid 2p\), we have \(q^{2p} = 1 + \delta\) with \(\delta \in \Phi_d \mathcal{O}_d\) (so \(\delta^n = 0\) in \(R_n\)).
+
+\begin{itemize}
+\tightlist
+\item
+  First, for every \(a \ge 0\), \(q^{2ap} \equiv 1 \pmod{\Phi_d}\) implies \((z_0 q^{2ap}; q^2)_p \equiv (z_0; q^2)_p \equiv 0 \pmod{\Phi_d}\). Splitting \(V_M(z_0, q) = (-1)^M (z_0; q^2)_M\) into \(N = \lfloor M / p \rfloor\) disjoint blocks of length \(p\) (plus a remainder) shows \(\Phi_d(q)^N \mid V_M(z_0, q)\) in \(\mathbb{Z}[q]\), hence \(\Phi_d(q)^N \mid B_{M, M}(q)\).
+\item
+  Second, iterating \((1 - z) H_{u_0}(z; q^2) = 1 - u_0 z H_{u_0}(q^2 z; q^2)\) \(p\) times yields \[(z; q^2)_p H_{u_0}(z; q^2) - (-u_0)^p q^{p(p-1)} z^p H_{u_0}(q^{2p} z; q^2) = S_p(z, q) \in \mathbb{Z}[q][z].\] Set \(\Delta_p(z) := (z; q^2)_p - (-u_0)^p q^{p(p-1)} z^p \in \mathbb{Z}[q][z]\); note \(\Delta_p(0) = 1\), so \(\Delta_p(z)\) is a unit in \(R_n[[z]]\) and the natural map \(R_n[z, \Delta_p(z)^{-1}] \hookrightarrow R_n[[z]]\) is injective. In \(R_n[[z]]\), since \((1 + \delta)^m = \sum_{r=0}^{n-1} \binom{m}{r} \delta^r\), formal Taylor expansion gives \(H_{u_0}((1 + \delta)z; q^2) = \sum_{r=0}^{n-1} \frac{\delta^r z^r}{r!} H_{u_0}^{(r)}(z; q^2)\) (where \(H_{u_0}^{(r)}\) is the \(r\)-th formal \(z\)-derivative), so \[\Delta_p(z) H_{u_0}(z; q^2) = S_p(z, q) + (-u_0)^p q^{p(p-1)} z^p \sum_{r=1}^{n-1} \frac{\delta^r z^r}{r!} H_{u_0}^{(r)}(z; q^2) \quad \text{in } R_n[[z]].\] We deduce by induction on \(n \in \{1, \dots, N\}\) that \(H_{u_0}(z; q^2) \in R_n[z, \Delta_p(z)^{-1}]\): at \(n = 1\), \(\delta = 0\) gives \(H_{u_0}(z; q^2) = S_p(z, q)/\Delta_p(z)\); for \(n \ge 2\), each term \(\delta^r H_{u_0}^{(r)}\) (\(r \ge 1\)) depends only on \(H_{u_0} \bmod \Phi_d^{n-1}\), which by induction lies in \(R_{n-1}[z, \Delta_p(z)^{-1}]\), and formal differentiation preserves \(R_n[z, \Delta_p(z)^{-1}]\), so dividing by \(\Delta_p(z)\) puts \(H_{u_0}(z; q^2) \in R_n[z, \Delta_p(z)^{-1}]\).
+\item
+  Third, consider the formal power series identity in \(R_N[[z]]\): \begin{gather*}\begin{aligned} & Q_M(q^{2M} z) V_M(z, q) H_{u_0}(z; q^2) - \bigl(W_M(z, q) P_M(q^{2M} z) - Q_M(q^{2M} z) U_M(z, q)\bigr) \\ &\quad = W_M(z, q) R_M(q^{2M} z). \end{aligned}\end{gather*} By (a), every coefficient \(r_m^{\mathrm{full}}\) (\(m \ge 2M + 1\)) contains \((q^{2(m-2M)}; q^2)_M\), a product of \(M\) consecutive factors \((1 - q^{2j})\); at least \(\lfloor M / p \rfloor = N\) of those indices \(j\) satisfy \(p \mid j\), hence \(d \mid 2p \mid 2j\) and \(\Phi_d(q) \mid (1 - q^{2j})\). Therefore \(R_M(q^{2M} z) = 0\) in \(R_N[[z]]\). Since the left-hand side lies in \(R_N[z, \Delta_p(z)^{-1}] \hookrightarrow R_N[[z]]\), it vanishes identically in \(R_N[z, \Delta_p(z)^{-1}]\).
+\item
+  Finally, since \(\Phi_d(q) \mid (z_0; q^2)_p\), we have \(\Delta_p(z_0) \equiv -(-u_0)^p q^{p(p-1)} z_0^p = \pm q^{p(u_{\mathrm{pow}} + z_{\mathrm{pow}} + p - 1)} \pmod{\Phi_d}\). Since \(\Phi_d(0) = \pm 1\), \(q\) is a unit in \(R_N\), so \(\Delta_p(z_0)\) is a unit in \(R_N\). Thus evaluation \(z \mapsto z_0\) is a well-defined ring homomorphism \(R_N[z, \Delta_p(z)^{-1}] \to R_N\). Applying it to the vanishing identity above and using \(V_M(z_0, q) = 0\) in \(R_N\) gives \(A_{M, M}(q) = 0\) in \(R_N\). Hence \(\Phi_d(q)^N \mid A_{M, M}(q)\) in \(\mathbb{Q}[q]\), and by Gauss\textquotesingle s lemma (as \(\Phi_d^N \in \mathbb{Z}[q]\) is monic) \(\Phi_d(q)^N \mid A_{M, M}(q)\) in \(\mathbb{Z}[q]\). \qed
+\end{itemize}
+
+\subsection{The mock theta functions $\psi$, $\phi$, $\nu$ and the false theta function $\Psi_3$}
+
+\textbf{Theorem 4.2.} For every integer \(b \ge 2\), the six values of Ramanujan\textquotesingle s third-order mock theta functions \[\psi(\pm 1/b), \qquad \phi(\pm 1/b), \qquad \nu(\pm 1/b)\] are irrational and satisfy \[\mu\bigl(\psi(\pm 1/b)\bigr) \le 3, \qquad \mu\bigl(\phi(\pm 1/b)\bigr) \le 3, \qquad \mu\bigl(\nu(\pm 1/b)\bigr) \le 3.\]
+
+\emph{Proof.} \emph{Step 1 (Series identifications with \(H_{u_0}(z_0; q^2)\)).} For \(|z|, |q| < 1\):
+
+\begin{itemize}
+\tightlist
+\item
+  Let \(F_1(z) := \sum_{n \ge 1} \frac{z^n q^{n(n-1)}}{(z; q^2)_n}\). Splitting \((z; q^2)_n^{-1} = (1 - z)^{-1}(z q^2; q^2)_{n-1}^{-1}\) and shifting \(n = m + 1\) gives \((1 - z) F_1(z) = z + z F_1(z q^2)\). Dividing by \(z\) shows \(F_1(z)/z\) satisfies Lemma 4.1(a) with \(u_0 = -q^2\), \(Q = q^2\) and constant term \(1\), so \(F_1(z) = z H_{-q^2}(z; q^2)\). Evaluating at \(z = q\) and \(z = -q\) (noting \((-q)^n q^{n(n-1)} = (-q)^{n^2}\) as \(n^2 \equiv n \pmod 2\)) gives \[\psi(q) = q H_{-q^2}(q; q^2), \qquad \psi(-q) = -q H_{-q^2}(-q; q^2).\]
+\item
+  Let \(F_2(z) := \sum_{n \ge 0} \frac{z^n q^{n(n-1)}}{(-zq; q^2)_n}\). Separating \(n = 0\) and shifting \(n = m + 1\) gives \((1 + zq) F_2(z) = (1 + zq) + z F_2(z q^2)\). Setting \(F_2(z) = 1 + z \widetilde{H}(-zq)\) gives \((1 - w) \widetilde{H}(w) = 1 - q w \widetilde{H}(q^2 w)\) (\(w = -zq\)), so \(\widetilde{H}(w) = H_q(w; q^2)\) and \(F_2(z) = 1 + z H_q(-zq; q^2)\). Setting \(z = q\) gives \(\phi(q) = 1 + q H_q(-q^2; q^2)\), and replacing \(q \mapsto -q\) gives \(\phi(-q) = 1 - q H_{-q}(-q^2; q^2)\).
+\item
+  Let \(F_3(z) := \sum_{n \ge 0} \frac{z^n q^{n^2}}{(-z; q^2)_{n+1}}\). Splitting \((-z; q^2)_{n+1}^{-1} = (1 + z)^{-1}(-z q^2; q^2)_n^{-1}\) gives \((1 + z) F_3(z) = 1 + q z F_3(z q^2)\), so \(F_3(-w) = H_q(w; q^2)\), i.e. \(F_3(z) = H_q(-z; q^2)\). Setting \(z = q\) gives \(\nu(q) = H_q(-q; q^2)\), and replacing \(q \mapsto -q\) gives \(\nu(-q) = H_{-q}(q; q^2)\).
+\end{itemize}
+
+Thus every one of the six values \(\psi(\pm 1/b), \phi(\pm 1/b), \nu(\pm 1/b)\) has the same irrationality exponent as \(\xi := H_{u_0}(z_0; b^{-2})\) for \((u_0, z_0) \in \{(-q^2, q), (-q^2, -q), (q, -q^2), (-q, -q^2), (q, -q), (-q, q)\}\) evaluated at \(q = 1/b\).
+
+\emph{Step 2 (Cyclotomic divisors and exact Gauss-identity degree evaluation).} In each of the three \(z_0\)-classes, we check the hypothesis \(d \mid 2p\) and \(\Phi_d(q) \mid (z_0; q^2)_p\) of Lemma 4.1(b2):
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\(z_0 = q\) (\(\psi(1/b), \nu(-1/b)\)):} Take \(d = p\) odd (\(1 \le p \le M\)). At any primitive \(p\)-th root of unity \(\zeta\), \(\zeta^{2i+1}\) runs over all \(p\)-th roots of unity (including \(1\)) as \(0 \le i \le p - 1\), so \(\Phi_p \mid (q; q^2)_p\). Set \(g_M(q) := \prod_{1 \le p \le M,\, p \text{ odd}} \Phi_p(q)^{\lfloor M/p \rfloor}\).
+\item
+  \textbf{\(z_0 = -q\) (\(\psi(-1/b), \nu(1/b)\)):} Take \(d = 2p\) with \(p\) odd (\(1 \le p \le M\)). At any primitive \(2p\)-th root of unity \(\zeta\), \(\zeta^p = -1\) and \(\zeta^{2i+1}\) runs over all \(p\)-th roots of \(-1\) (including \(-1\)) as \(0 \le i \le p - 1\), so \(\Phi_{2p} \mid (-q; q^2)_p\). Set \(g_M(q) := \prod_{1 \le p \le M,\, p \text{ odd}} \Phi_{2p}(q)^{\lfloor M/p \rfloor}\).
+\item
+  \textbf{\(z_0 = -q^2\) (\(\phi(1/b), \phi(-1/b)\)):} Take \(d = 2p\) with \(p\) even (\(2 \le p \le M\)). At any primitive \(2p\)-th root of unity \(\zeta\), \(\zeta^p = -1\), so \(i = p/2 - 1 \in \{0, \dots, p - 1\}\) gives \(1 + \zeta^{2i+2} = 1 + \zeta^p = 0\), hence \(\Phi_{2p} \mid (-q^2; q^2)_p\). Set \(g_M(q) := \prod_{2 \le p \le M,\, p \text{ even}} \Phi_{2p}(q)^{\lfloor M/p \rfloor}\).
+\end{itemize}
+
+By Lemma 4.1(b2), \(g_M(q)\) divides both \(B_{M, M}(q)\) and \(A_{M, M}(q)\) in \(\mathbb{Z}[q]\). We evaluate \(\deg(g_M)\) directly via Gauss\textquotesingle s identity \(\sum_{d \mid n} \varphi(d) = n\):
+
+\begin{itemize}
+\tightlist
+\item
+  For \(z_0 = q\) and \(z_0 = -q\) (since \(\varphi(2p) = \varphi(p)\) for odd \(p\)): \[\deg(g_M) = \sum_{\substack{1 \le p \le M \\ p \text{ odd}}} \varphi(p) \left\lfloor\frac{M}{p}\right\rfloor = \sum_{n=1}^M \sum_{\substack{p \mid n \\ p \text{ odd}}} \varphi(p) = \sum_{n=1}^M \mathrm{odd}(n).\] Let \(S(M) := \sum_{n=1}^M \mathrm{odd}(n)\). Separating odd \(n\) (sum \(\lceil M/2 \rceil^2\)) from even \(n = 2m\) (where \(\mathrm{odd}(2m) = \mathrm{odd}(m)\)) gives the exact recursion \(S(M) = \lceil M/2 \rceil^2 + S(\lfloor M/2 \rfloor)\). Inducting on \(M\) (or iterating \(\lfloor \log_2 M \rfloor\) times) yields \(S(M) = \frac{M^2}{4}\sum_{j \ge 0} 4^{-j} + O(M) = \frac{1}{3} M^2 + O(M)\).
+\item
+  For \(z_0 = -q^2\) (since \(\varphi(2p) = 2\varphi(p)\) for even \(p\)): \begin{gather*}\begin{aligned} & \deg(g_M) \\ &\quad = \sum_{\substack{2 \le p \le M \\ p \text{ even}}} 2\varphi(p) \left\lfloor\frac{M}{p}\right\rfloor \\ &\quad = 2 \sum_{n=1}^M \sum_{\substack{p \mid n \\ p \text{ even}}} \varphi(p) \\ &\quad = 2 \sum_{n=1}^M \bigl(n - \mathrm{odd}(n)\bigr) \\ &\quad = 2\left(\frac{M(M+1)}{2} - S(M)\right) = \frac{1}{3} M^2 + O(M). \end{aligned}\end{gather*}
+\end{itemize}
+
+\emph{Step 3 (Conclusion).} Evaluating the reciprocal polynomials \(q^{D(M)} B_{M, M}(1/q)\) and \(q^{D(M)} A_{M, M}(1/q)\) at \(q = b\) and dividing by \(g_M(b)\) produces integers \(q_M, p_M \in \mathbb{Z}\) with \(\mathcal{L}_M := q_M \xi - p_M \neq 0\). Since the sum of multiplicities of \(g_M\) is at most \(\sum_{p \le M} M/p = O(M \log M)\), Lemma 2.2(b) gives \(\log_b g_M(b) = \frac{1}{3} M^2 + O_b(M \log M)\). By Lemma 4.1(b1), \(D(M) = 5M^2 + O(M)\) and \(E(M) = 7M^2 + O(M)\), so \[\limsup_{M \to \infty} \frac{\log_b \max(1, |q_M|)}{M^2} \le 5 - \frac{1}{3} = \frac{14}{3}, \qquad \lim_{M \to \infty} \frac{-\log_b |\mathcal{L}_M|}{M^2} = (7 - 5) + \frac{1}{3} = \frac{7}{3}.\] Applying Lemma 2.2(c) with \(a_M = M^2 \log b\) proves \(\xi \notin \mathbb{Q}\) and \(\mu(\xi) \le 1 + \frac{14/3}{7/3} = 3\). \qed
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Theorem 4.3.} For every integer \(b \ge 2\), Ramanujan\textquotesingle s false theta value \[\Psi_3(1/b) := \sum_{k=0}^\infty (-1)^k \left(b^{-k(3k+2)} + b^{-(k+1)(3k+1)}\right) = \sum_{n=0}^\infty (1/b; 1/b^2)_n b^{-n} = \sum_{n=0}^\infty \frac{(-1)^n b^{-(n^2+n)}}{(1/b; 1/b^2)_{n+1}}\] is irrational and satisfies \(\mu(\Psi_3(1/b)) \le \frac{7}{3}\).
+
+\emph{Proof.} First, in the proof of Theorem 4.2 we saw \(F_3(z) = \sum_{n \ge 0} \frac{z^n q^{n^2}}{(-z; q^2)_{n+1}} = H_q(-z; q^2)\); evaluating at \(z = -q\) gives \(\sum_{n \ge 0} \frac{(-1)^n q^{n^2+n}}{(q; q^2)_{n+1}} = H_q(q; q^2) = \sum_{n \ge 0} (q; q^2)_n q^n\). For the false theta representation, take \(b \to 0\) in the Rogers--Fine identity \(\sum_{n \ge 0} \frac{(a; Q)_n}{(b; Q)_n} t^n = \sum_{n \ge 0} \frac{(a; Q)_n (atQ/b; Q)_n b^n t^n Q^{n^2-n}(1 - atQ^{2n})}{(b; Q)_n (t; Q)_{n+1}}\), which gives \[\sum_{n \ge 0} (a; Q)_n t^n = \sum_{n \ge 0} (-1)^n a^n t^{2n} Q^{n(3n-1)/2} (1 - atQ^{2n}) \frac{(a; Q)_n}{(t; Q)_{n+1}}\] (or verify directly by observing both sides satisfy \((1 - t) f(t) = 1 - at f(Qt)\) with \(f(0) = 1\): at \(a = t = q, Q = q^2\), the factor \((1 - q^{4n+2})/(1 - q^{2n+1}) = 1 + q^{2n+1}\) cancels \((q; q^2)_n/(q; q^2)_{n+1}\) identically, leaving \(\sum_{n \ge 0} (-1)^n q^{3n^2 + 2n}(1 + q^{2n+1}) = \Psi_3(q)\)).
+
+Now apply Lemma 4.1 with \(u_0 = q\), \(z_0 = q\), \(k = M\). For every \textbf{odd} \(d \ge 1\), set \(N_d := \lfloor M / d + \frac{1}{2} \rfloor = \lfloor (2M + d)/(2d) \rfloor = \#\{0 \le i \le M - 1 : d \mid (2i + 1)\}\).
+
+\begin{itemize}
+\tightlist
+\item
+  In \(V_M(q, q) = (-1)^M (q; q^2)_M\), \(\Phi_d(q)\) divides \(1 - q^{2i+1}\) for each of the \(N_d\) indices \(i\) with \(d \mid (2i + 1)\), so \(\Phi_d(q)^{N_d} \mid B_{M, M}(q)\).
+\item
+  In \(R_M(q^{2M+1})\), by Lemma 4.1(a) every \(r_m^{\mathrm{full}}\) (\(m \ge 2M + 1\)) contains \((q^{2(m-2M)}; q^2)_M (q; q^2)_{m-M}\), where \((q; q^2)_{m-M}\) (\(m - M \ge M + 1\)) already contains at least \(\lfloor (M + 1)/d + \frac{1}{2} \rfloor \ge N_d\) factors divisible by \(\Phi_d(q)\). Moreover, \((q; q^2)_n \equiv 0 \pmod{\Phi_d^{N_d}}\) for all \(n \ge d N_d\). By the exact finite-truncation argument of Lemma 2.2(a) (with \(L = \max(2M + 1, d N_d + M)\), no denominators to localize), \(\Phi_d(q)^{N_d} \mid A_{M, M}(q)\) in \(\mathbb{Z}[q]\).
+\end{itemize}
+
+Setting \(g_M(q) := \prod_{1 \le d \le 2M - 1,\, d \text{ odd}} \Phi_d(q)^{N_d}\), Gauss\textquotesingle s identity \(\sum_{d \mid n} \varphi(d) = n\) gives the \textbf{exact} degree for every \(M \ge 1\): \begin{gather*}\begin{aligned} & \deg(g_M) \\ &\quad = \sum_{\substack{1 \le d \le 2M - 1 \\ d \text{ odd}}} \varphi(d) \cdot \#\{\text{odd } n \le 2M - 1 : d \mid n\} \\ &\quad = \sum_{\substack{1 \le n \le 2M - 1 \\ n \text{ odd}}} \sum_{d \mid n} \varphi(d) \\ &\quad = \sum_{j=0}^{M-1} (2j + 1) = M^2. \end{aligned}\end{gather*} By Lemma 2.2(b), \(\log_b g_M(b) = M^2 + O_b(M \log M)\). With \(D(M) = 5M^2 + 3M\) and \(E(M) = 7M^2 + 6M + 1\) from Lemma 4.1(b1), Lemma 2.2(c) with \(\alpha = 5 - 1 = 4\) and \(\beta = (7 - 5) + 1 = 3\) yields \(\Psi_3(1/b) \notin \mathbb{Q}\) and \(\mu(\Psi_3(1/b)) \le 1 + \frac{4}{3} = \frac{7}{3}\). \qed
+
+\subsection{A larger window divisor for $W_2$ and $L$}
+
+We now enlarge the window divisor of Lemma 3.1 by including Kummer\textquotesingle s valuation of \(\begin{bmatrix}M \\ j\end{bmatrix}_{q^2}\) and the residue-coupled exact count of \(\Phi_{2p}\) in the shifted Pochhammer block of \(p_m\).
+
+\textbf{Lemma 4.4.} Let \(Q = q^2\), \(a = -q^s\) (\(s \in \{3, 4\}\)), \(M \ge 1\), and let \(e_j\) (\(0 \le j \le M\)) and \(p_m\) (\(0 \le m \le M\)) be the diagonal Padé coefficients of \(G_{-q^s}(z; q^2)\) from Lemma 2.1(b). Define \[g_M^{(0, \mathrm{sharp})}(q) := \begin{cases} \displaystyle\prod_{\substack{1 \le r \le M \\ r \text{ odd}}} \Phi_{2r}(q)^{n_0^{\mathrm{sharp}}(r)} & (s = 3), \\[10pt] \displaystyle\prod_{\substack{2 \le e \le M \\ e \text{ even}}} \Phi_{2e}(q)^{n_0^{\mathrm{sharp}}(e)} & (s = 4), \end{cases} \qquad n_0^{\mathrm{sharp}}(p) := \max\left(\left\lfloor\frac{M}{p}\right\rfloor, \; \left\lfloor\frac{2M}{p}\right\rfloor - 1\right).\] Then \(g_M^{(0, \mathrm{sharp})}(q)\) divides every \(e_j\) and every \(p_m\) in \(\mathbb{Z}[q]\), hence divides both \(B_{M, M}(q)\) and \(A_{M, M}(q)\) in \(\mathbb{Z}[q]\), and is coprime to \(g_M^{(1)}(q)\) of Lemma 2.2(a).
+
+\emph{Proof.} Let \(p\) denote odd \(r \le M\) when \(s = 3\), or even \(e \le M\) when \(s = 4\). For \(e_j\), Lemma 3.1(b) already proved \(v_{\Phi_{2p}}(e_j) \ge \max(\lfloor M/p \rfloor, \lfloor 2M/p \rfloor - 1)\). For \(p_m\), the third factor alone already gives \(\lfloor (2M - m)/p \rfloor \ge \lfloor M/p \rfloor\), so it suffices to prove that the \(j\)-th summand of \(p_m\), \[(-1)^j \begin{bmatrix}M \\ j\end{bmatrix}_{q^2} q^{j(j-1)} (q^{2(M+2-j)}; q^2)_j (q^2; q^2)_{m-j} (-q^{s + 2(m-j)}; q^2)_{2M - m},\] has \(\Phi_{2p}\)-valuation at least \(\lfloor 2M / p \rfloor - 1\) for every \(0 \le j \le m \le M\).
+
+As shown in Lemma 3.1(b), \(\Phi_{2p} \mid (1 - q^{2k}) \iff p \mid k\), and \(\Phi_{2p} \mid (1 + q^{s + 2i}) \iff i \equiv \rho \pmod{p}\), where:
+
+\begin{itemize}
+\tightlist
+\item
+  for \(s = 3\), \(p = 1\): \(\rho = 0\) and the exact valuation is \(2M \ge 2M - 1\) trivially;
+\item
+  for \(s = 3\), \(p \ge 3\) odd: \(3 + 2i \equiv 0 \pmod{p} \iff i \equiv \rho := \frac{p - 3}{2} \pmod{p}\), so \(c := 1 + \rho = \frac{p - 1}{2}\);
+\item
+  for \(s = 4\), \(p \ge 4\) even: \(i + 2 \equiv \frac{p}{2} \pmod{p} \iff i \equiv \rho := \frac{p}{2} - 2 \pmod{p}\), so \(c := 1 + \rho = \frac{p}{2} - 1\);
+\item
+  for \(s = 4\), \(p = 2\): \(\rho = 1\), so \(c := 1 + \rho = 2\).
+\end{itemize}
+
+Write \(M = q_M p + r_M\), \(j = q_j p + r_j\), and \(m - j = q_a p + r_a\) with \(r_M, r_j, r_a \in \{0, \dots, p - 1\}\). The exact \(\Phi_{2p}\)-valuations of the four factors are:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \(v_1 := v_{\Phi_{2p}}\bigl(\begin{bmatrix}M \\ j\end{bmatrix}_{q^2}\bigr) = \lfloor M/p \rfloor - \lfloor j/p \rfloor - \lfloor (M - j)/p \rfloor = \mathbf{1}_{r_j > r_M}\);
+\item
+  \(v_2 := v_{\Phi_{2p}}\bigl((q^{2(M+2-j)}; q^2)_j\bigr) = \lfloor (M + 1)/p \rfloor - \lfloor (M + 1 - j)/p \rfloor = q_j + \lfloor (r_M + 1)/p \rfloor - \lfloor (r_M + 1 - r_j)/p \rfloor\);
+\item
+  \(v_3 := v_{\Phi_{2p}}\bigl((q^2; q^2)_{m-j}\bigr) = \lfloor (m - j)/p \rfloor = q_a\);
+\item
+  \(v_4 := v_{\Phi_{2p}}\bigl((-q^{s + 2(m-j)}; q^2)_{2M - m}\bigr) = \#\{i \in [m - j, \, 2M - j - 1] : i \equiv \rho \pmod{p}\} = \lfloor (2M - j - c)/p \rfloor - \lfloor (m - j - c)/p \rfloor = (2q_M - q_j - q_a) + \lfloor (2r_M - r_j - c)/p \rfloor - \lfloor (r_a - c)/p \rfloor\).
+\end{enumerate}
+
+Summing \(v_1 + v_2 + v_3 + v_4\), the quotients \(q_j\) and \(q_a\) cancel identically. Subtracting \(\lfloor 2M/p \rfloor = 2q_M + \lfloor 2r_M/p \rfloor\) gives \begin{gather*}\begin{aligned} & D := (v_1 + v_2 + v_3 + v_4) - \left\lfloor\frac{2M}{p}\right\rfloor \\ &\quad = \mathbf{1}_{r_j > r_M} + \left\lfloor\frac{r_M + 1}{p}\right\rfloor - \left\lfloor\frac{r_M + 1 - r_j}{p}\right\rfloor \\ &\quad \qquad + \left\lfloor\frac{2r_M - r_j - c}{p}\right\rfloor - \left\lfloor\frac{r_a - c}{p}\right\rfloor - \left\lfloor\frac{2r_M}{p}\right\rfloor. \end{aligned}\end{gather*}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Case \(p = 2\) (\(s = 4, c = 2\)):} Since \(r_a \in \{0, 1\}\), \(-\lfloor (r_a - 2)/2 \rfloor = +1\). Checking all four pairs \((r_M, r_j) \in \{0, 1\}^2\): \((0, 0) \mapsto 0 + 0 - 0 - 1 + 1 - 0 = 0\); \((0, 1) \mapsto 1 + 0 - 0 - 2 + 1 - 0 = 0\); \((1, 0) \mapsto 0 + 1 - 1 + 0 + 1 - 1 = 0\); \((1, 1) \mapsto 0 + 1 - 0 - 1 + 1 - 1 = 0\). Hence \(D = 0 \ge -1\).
+\item
+  \textbf{Case \(p \ge 3\) (\(0 \le c \le \frac{p - 1}{2}\)):} Since \(-p < -c \le r_a - c \le p - 1\), we have \(-\lfloor (r_a - c)/p \rfloor \ge 0\).
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \emph{Subcase 1: \(r_j \le r_M\).} Then \(1 \le r_M + 1 - r_j \le r_M + 1 \le p\), so \(\lfloor (r_M + 1)/p \rfloor - \lfloor (r_M + 1 - r_j)/p \rfloor \ge 0\).
+
+    \begin{itemize}
+    \tightlist
+    \item
+      If \(2r_M < p\): \(\lfloor 2r_M/p \rfloor = 0\) and \(2r_M - r_j - c \ge r_M - c \ge -c > -p\), so \(\lfloor (2r_M - r_j - c)/p \rfloor \ge -1\), giving \(D \ge -1\).
+    \item
+      If \(2r_M \ge p\): \(\lfloor 2r_M/p \rfloor = 1\) and \(2r_M - r_j - c \ge r_M - c \ge \frac{p}{2} - \frac{p - 1}{2} = \frac{1}{2} > 0\), so \(\lfloor (2r_M - r_j - c)/p \rfloor \ge 0\), giving \(D \ge 0 - 1 = -1\).
+    \end{itemize}
+  \item
+    \emph{Subcase 2: \(r_j > r_M\).} Then \(\mathbf{1}_{r_j > r_M} = 1\), \(r_M \le p - 2\) (so \(\lfloor (r_M + 1)/p \rfloor = 0\)), and \(-(p - 2) \le r_M + 1 - r_j \le 0\) (so \(-\lfloor (r_M + 1 - r_j)/p \rfloor \ge 0\)).
+
+    \begin{itemize}
+    \tightlist
+    \item
+      If \(2r_M < p\): \(\lfloor 2r_M/p \rfloor = 0\) and \(2r_M - r_j - c \ge -(p - 1) - \frac{p - 1}{2} > -2p\), so \(\lfloor (2r_M - r_j - c)/p \rfloor \ge -2\), giving \(D \ge 1 - 2 = -1\).
+    \item
+      If \(2r_M \ge p\): \(\lfloor 2r_M/p \rfloor = 1\) and \(2r_M - r_j - c \ge p - (p - 1) - \frac{p - 1}{2} = \frac{3 - p}{2} > -p\), so \(\lfloor (2r_M - r_j - c)/p \rfloor \ge -1\), giving \(D \ge 1 - 1 - 1 = -1\).
+    \end{itemize}
+  \end{itemize}
+\end{itemize}
+
+Thus \(D \ge -1\) in all cases, proving the divisibility. Coprimality with \(g_M^{(1)}\) is immediate since \(g_M^{(0, \mathrm{sharp})}\) uses only even cyclotomic indices. \qed
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{Proposition 4.5.} For every integer \(b \ge 2\), the \(\mathbb{Q}(\sqrt{2})\) Maass-form companion values \(W_2(1/b)\) and \(L(1/b)\) satisfy \begin{gather*}\mu\bigl(W_2(1/b)\bigr) \le \frac{18\pi^2}{7(\pi^2 - 6)} = 6.55854710587825\ldots, \\ \mu\bigl(L(1/b)\bigr) \le \frac{18\pi^2}{7(\pi^2 - 6)} = 6.55854710587825\ldots\end{gather*}
+
+\emph{Proof.} Replace \(g_M^{(0)}\) by \(g_M^{(0, \mathrm{sharp})}\) (Lemma 4.4) in Step 4 of the proof of Proposition 3.2. The step function \(f_0^{\mathrm{sharp}}(x) := \max(\lfloor x \rfloor, \lfloor 2x \rfloor - 1)\) vanishes on \((0, 1)\), equals \(1\) on \([1, \frac{3}{2})\), and equals \(\lfloor 2x \rfloor - 1\) for all \(x \ge \frac{3}{2}\) (writing \(n = \lfloor x \rfloor \ge 1\): if \(n = 1\) and \(x \ge \frac{3}{2}\), \(\lfloor 2x \rfloor - 1 = 2 > 1\); if \(n \ge 2\), \(\lfloor 2x \rfloor - 1 \ge 2n - 1 > n\)). Its jumps are \(+1\) at \(x = 1\) and \(+1\) at \(x = m/2\) for every integer \(m \ge 3\) (\(\frac{3}{2}, 2, \frac{5}{2}, \dots\)). By (2.6) with \(c = 2/\pi^2\) (for both \(W_2\) and \(L\)), \begin{gather*}\begin{aligned} & \frac{\deg(g_M^{(0, \mathrm{sharp})})}{M^2} \\ &\quad = \frac{2}{\pi^2}\left(1 + \sum_{m=3}^\infty \frac{4}{m^2}\right) + o(1) \\ &\quad = \frac{2}{\pi^2}\left(1 + 4\left(\frac{\pi^2}{6} - 1 - \frac{1}{4}\right)\right) + o(1) \\ &\quad = \frac{4}{3} - \frac{8}{\pi^2} + o(1). \end{aligned}\end{gather*} Adding \(\frac{\deg(g_M^{(1)})}{M^2} = 1 - \frac{6}{\pi^2} + o(1)\) from the proof of Proposition 3.2 gives total cyclotomic saving \(C_{\mathrm{tot}}^{\mathrm{sharp}} = \frac{7}{3} - \frac{14}{\pi^2} = 0.91484122\ldots\). By Lemma 2.2(c) with \(\alpha = 6 - C_{\mathrm{tot}}^{\mathrm{sharp}}\) and \(\beta = C_{\mathrm{tot}}^{\mathrm{sharp}}\), \begin{gather*}\begin{aligned} & \mu\bigl(W_2(1/b)\bigr), \; \mu\bigl(L(1/b)\bigr) \\ &\quad \le \frac{6}{C_{\mathrm{tot}}^{\mathrm{sharp}}} \\ &\quad = \frac{6}{\frac{7}{3} - \frac{14}{\pi^2}} = \frac{18\pi^2}{7(\pi^2 - 6)} \\ &\quad = 6.55854710587825\ldots \qquad \square \end{aligned}\end{gather*}
+
+\section{The series $F_c$, the number of iterations, and negative bases}
+
+\subsection{The criterion over $\mathbb{Z}[\omega_3]$, Pad\'e approximants of $F_c$, and a resonance}
+
+\textbf{Lemma 5.1.}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\tightlist
+\item
+  \emph{(Irrationality-exponent criterion over \(\mathbb{Z}\) and \(\mathbb{Z}[\omega_3]\), and negative-base cyclotomic estimate.)}
+\end{enumerate}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Let \(\mathcal{O} \in \{\mathbb{Z}, \mathbb{Z}[\omega_3]\}\), let \(\xi \in \mathbb{R}\), and let \(B > 1\). Suppose there exist \(\alpha, \beta > 0\) and a sequence \((p_M, q_M) \in \mathcal{O}^2\) (\(M \ge M_0\)) such that \[|q_M| \le B^{\alpha M^2 + o(M^2)}, \qquad B^{-\beta M^2 - o(M^2)} \le |q_M \xi - p_M| \le B^{-\beta M^2 + o(M^2)} \qquad (M \to \infty).\] Then \(\xi \notin \mathbb{Q}\) and \(\mu(\xi) \le 1 + \alpha/\beta\). Moreover, if \(\xi' = r_1 + r_2 \xi \in \mathbb{R}\) with \(r_1, r_2 \in \mathrm{Frac}(\mathcal{O})\), \(r_2 \neq 0\), then \(\xi' \notin \mathbb{Q}\) and \(\mu(\xi') \le 1 + \alpha/\beta\).
+\item
+  For every integer \(b\) with \(|b| \ge 2\), there exists a constant \(C'_b > 0\) depending only on \(|b|\) such that for every integer \(d \ge 1\), \[\bigl|\log_{|b|} |\Phi_d(b)| - \varphi(d)\bigr| \le C'_b.\]
+\end{enumerate}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  \emph{(Master diagonal \([M/M]\) Padé approximants for \(F_c(z; Q) := \sum_{n \ge 0} \frac{z^n}{(c; Q)_n}\).)} \(F_c(z; Q)\) satisfies \((1 - z) F_c(z; Q) = (1 - c/Q) + (c/Q) F_c(Qz; Q)\). For every integer \(M \ge 1\), define \(Q_M(z) := \sum_{j=0}^M e_j z^j\) and \(P_M(z) := \sum_{m=0}^M p_m z^m\) in \(\mathbb{Z}[c, Q][z]\) by \[e_j := (-1)^j \begin{bmatrix}M \\ j\end{bmatrix}_Q Q^{\binom{j}{2}} (c; Q)_{2M - j}, \qquad p_m := \sum_{j=0}^m (-1)^j \begin{bmatrix}M \\ j\end{bmatrix}_Q Q^{\binom{j}{2}} (c Q^{m-j}; Q)_{2M - m}.\] Then \(Q_M(z) F_c(z; Q) - P_M(z) = \sum_{m \ge 2M+1} r_m^{\mathrm{full}} z^m\), where \(r_m^{\mathrm{full}} = 0\) for \(M + 1 \le m \le 2M\) and \[r_m^{\mathrm{full}} = (-1)^M c^M Q^{\frac{M(3M-1)}{2}} \frac{(Q^{m-2M}; Q)_M}{(c Q^M; Q)_{m-M}} \qquad (m \ge 2M + 1).\] Now specialize \(Q = q^\delta\) (\(\delta \in \{1, 2\}\)), \(c = \epsilon_c q^{2\delta - 1}\), \(z_0 = \epsilon_z q\) with \(\epsilon_c, \epsilon_z \in \mathbb{Z}[\omega_3]^\times\) (so \(|\epsilon_c| = |\epsilon_z| = 1\) and \(c/Q = \epsilon_c q^{\delta - 1}\)), and define \(W_k, U_k, V_k \in \mathbb{Z}[\omega_3][q]\) by \(W_0 = 1, U_0 = 0, V_0 = 1\), and \[W_{i+1} = (c/Q) W_i, \qquad U_{i+1} = -(1 - c/Q) W_i + (1 - Q^i z_0) U_i, \qquad V_{i+1} = (1 - Q^i z_0) V_i,\] and set \(B_{M, k}(q) := Q_M(Q^k z_0) V_k(q)\) and \(A_{M, k}(q) := W_k(q) P_M(Q^k z_0) - Q_M(Q^k z_0) U_k(q)\). Then:
+\end{enumerate}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \emph{(Degrees and remainder.)} For \(k = \lfloor \kappa M \rfloor\) (\(\kappa > 0\)), \(\deg_q B_{M, k}, \deg_q A_{M, k} \le D(\kappa) M^2 + O(M)\) with \begin{gather*}\begin{aligned} & D(\kappa) \\ &\quad := \begin{cases} \delta\bigl(2 + \frac{1}{2}\kappa^2\bigr) & (0 < \kappa \le 1), \\ \delta\bigl(1 + \kappa + \frac{1}{2}\kappa^2\bigr) & (\kappa \ge 1), \end{cases} \end{aligned}\end{gather*} and at \(q = 1/b\) for every integer \(b\) with \(|b| \ge 2\): \(|B_{M, k}(1/b)| = O_b(M)\) and \begin{gather*}\begin{aligned} & \bigl|B_{M, k}(1/b) F_c(z_0; Q) - A_{M, k}(1/b)\bigr| \\ &\quad = \bigl|W_k(1/b) R_M(Q^k z_0)\bigr| \\ &\quad = \Theta_b\bigl(|b|^{-E(\kappa) M^2 + O(M)}\bigr), \end{aligned} \\ E(\kappa) := \delta\bigl(\tfrac{3}{2} + 2\kappa\bigr).\end{gather*}
+\item
+  \emph{(Strict optimality of \(\kappa = 1\).)} If \(B_{M, k}\) and \(A_{M, k}\) share a \(k\)-independent cyclotomic divisor \(g_M(q) \in \mathbb{Z}[q]\) of degree \(\delta c_0 M^2 + O(M)\) with \(c_0 \in [0, 3/4)\), then the resulting irrationality-exponent function \(\mu(\kappa) = E(\kappa) / (E(\kappa) - D(\kappa) + \delta c_0)\) attains its unique strict global minimum on \(\{\kappa > 0 : \beta(\kappa) > 0\}\) at \textbf{\(\kappa^* = 1\)}, with value \(\mu(1) = \frac{7/2}{1 + c_0}\).
+\end{enumerate}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{2}
+\tightlist
+\item
+  \emph{(Eisenstein-resonance cyclotomic divisibility.)} Let \(Q = q^\delta\) (\(\delta \in \{1, 2\}\)), \(c, z \in \mathbb{Z}[\omega_3][q]\), and let \(d \ge 1\) be an integer with \(3 \nmid d\) and \(p := d / \gcd(d, \delta) \ge 1\). Suppose that:
+\end{enumerate}
+
+\begin{itemize}
+\tightlist
+\item
+  \((c; Q)_n\) is coprime to \(\Phi_d(q)\) in \(\mathbb{Z}[\omega_3][q]\) for every \(n \ge 1\); and
+\item
+  \(c^p + z^p \equiv 1 \pmod{\Phi_d(q)}\) in \(\mathbb{Z}[\omega_3][q]\).
+\end{itemize}
+
+Then for every integer \(M \ge 1\), \[\Phi_d(q)^{\lceil \lfloor M/p \rfloor / 2 \rceil} \;\Big|\; Q_M(z), \qquad \Phi_d(q)^{\lfloor M / (2p) \rfloor} \;\Big|\; P_M(z) \qquad \text{in } \mathbb{Z}[\omega_3][q].\]
+
+\emph{Proof.} (a1) Since \(\mathcal{O} \in \{\mathbb{Z}, \mathbb{Z}[\omega_3]\}\), every nonzero element \(x \in \mathcal{O}\) has norm \(|x|^2 \in \mathbb{Z}_{\ge 1}\), hence \(|x| \ge 1\). If \(\xi = P/Q \in \mathbb{Q}\) (\(P \in \mathbb{Z}\), \(Q \in \mathbb{Z}_{>0}\)), then \(\Delta_M := q_M P - p_M Q \in \mathcal{O}\) satisfies \(0 < |\Delta_M| = Q |q_M \xi - p_M| \to 0\) as \(M \to \infty\), contradicting \(|\Delta_M| \ge 1\); thus \(\xi \notin \mathbb{Q}\). Now let \(P/Q \in \mathbb{Q}\) (\(Q \in \mathbb{Z}_{>0}\)) be large, and choose \(M \ge M_0 + 1\) minimal such that \(Q |q_M \xi - p_M| < \frac{1}{2}\). By minimality, \(Q |q_{M-1} \xi - p_{M-1}| \ge \frac{1}{2}\), so \(Q \ge \frac{1}{2} B^{\beta (M-1)^2 - o(M^2)} = B^{\beta M^2 - o(M^2)}\), whence \(\beta M^2 \le (1 + o(1)) \log_B Q\) as \(Q \to \infty\). Note \(q_M \neq 0\) (otherwise \(1 \le |p_M| Q = Q |q_M \xi - p_M| < \frac{1}{2}\), impossible). Set \(\Delta_M := q_M P - p_M Q \in \mathcal{O}\).
+
+\begin{itemize}
+\tightlist
+\item
+  If \(\Delta_M = 0\), then \(q_M (P/Q) = p_M\), so \[\left|\xi - \frac{P}{Q}\right| = \frac{|q_M \xi - p_M|}{|q_M|} \ge B^{-(\alpha + \beta) M^2 - o(M^2)} \ge Q^{-(1 + \alpha/\beta) - o(1)}.\]
+\item
+  If \(\Delta_M \neq 0\), then \(|\Delta_M| \ge 1\), so \[1 \le |\Delta_M| = \bigl|q_M Q (P/Q - \xi) + Q (q_M \xi - p_M)\bigr| < |q_M| Q \left|\xi - \frac{P}{Q}\right| + \frac{1}{2},\] hence \(|\xi - P/Q| > (2 |q_M| Q)^{-1} \ge Q^{-(1 + \alpha/\beta) - o(1)}\).
+\end{itemize}
+
+In both cases \(\mu(\xi) \le 1 + \alpha/\beta\). For \(\xi' = r_1 + r_2 \xi\) with \(r_1 = a_1/d_0\), \(r_2 = a_2/d_0\) (\(a_1, a_2, d_0 \in \mathcal{O}\), \(a_2, d_0 \neq 0\)), setting \(q'_M := d_0 q_M \in \mathcal{O}\) and \(p'_M := a_1 q_M + a_2 p_M \in \mathcal{O}\) gives \(q'_M \xi' - p'_M = a_2 (q_M \xi - p_M)\), preserving both bounds up to fixed nonzero factors \(|d_0|\) and \(|a_2|\).
+
+(a2) By Möbius inversion, \(\Phi_d(b) = \prod_{k \mid d} (b^k - 1)^{\mu(d/k)}\) (for \(d \ge 1\)). Since \(|b^k - 1| = |b|^k |1 - b^{-k}|\) and \(\sum_{k \mid d} k \mu(d/k) = \varphi(d)\), taking \(\log_{|b|} |\cdot|\) yields \[\bigl|\log_{|b|} |\Phi_d(b)| - \varphi(d)\bigr| \le \sum_{k \mid d} \bigl|\log_{|b|} |1 - b^{-k}|\bigr| \le \sum_{k=1}^\infty \bigl|\log_{|b|}(1 - |b|^{-k})\bigr| =: C'_b < \infty\] (using \(1 - |b|^{-k} \le |1 - b^{-k}| \le 1 + |b|^{-k} \le (1 - |b|^{-k})^{-1}\) for \(|b| \ge 2\)).
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  The \(q\)-difference equation and Padé formulas are those of Matala-aho and Väänänen \cite[Lemma 1]{MV} (the case \(a = b = d = 1\)); we include the short verification for completeness. Comparing \([z^n]\) in \((1 - z) F_c(z; Q) = (1 - c/Q) + (c/Q) F_c(Qz; Q)\) gives \((1 - c Q^{n-1})/(c; Q)_n = 1/(c; Q)_{n-1}\). For \(0 \le m \le M\), \([z^m](Q_M F_c) = \sum_{j=0}^m e_j / (c; Q)_{m-j} = p_m\) since \((c; Q)_{2M - j}/(c; Q)_{m - j} = (c Q^{m-j}; Q)_{2M - m}\). For \(m \ge M + 1\), reversing \(\begin{bmatrix}M \\ j\end{bmatrix}_Q = (-1)^j Q^{Mj - \binom{j}{2}} \frac{(Q^{-M}; Q)_j}{(Q; Q)_j}\), \(\frac{(c; Q)_{2M - j}}{(c; Q)_{2M}} = \frac{(-c)^{-j} Q^{-2Mj + \binom{j+1}{2}}}{(Q^{1-2M}/c; Q)_j}\), and \(\frac{(c; Q)_m}{(c; Q)_{m-j}} = (-c)^j Q^{mj - \binom{j+1}{2}} (Q^{1-m}/c; Q)_j\) converts \(r_m^{\mathrm{full}} = \sum_{j=0}^M e_j / (c; Q)_{m-j}\) into a terminating \({}_2\phi_1\) summed by \(q\)-Chu--Vandermonde (Gasper--Rahman, eq. (II.6)): \[r_m^{\mathrm{full}} = \frac{(c; Q)_{2M}}{(c; Q)_m} \, {}_2\phi_1\left[\begin{matrix} Q^{-M}, \; Q^{1-m}/c \\ Q^{1-2M}/c \end{matrix}; Q, \; Q^{m-M}\right] = \frac{(c; Q)_{2M}}{(c; Q)_m} \cdot \frac{(Q^{m-2M}; Q)_M}{(Q^{1-2M}/c; Q)_M}.\] This vanishes for \(M + 1 \le m \le 2M\) (since \((Q^{m-2M}; Q)_M\) contains \(1 - Q^0 = 0\)), while for \(m \ge 2M + 1\), reversing \((Q^{1-2M}/c; Q)_M = (-c)^{-M} Q^{-\frac{M(3M-1)}{2}} (c Q^M; Q)_M\) and canceling \((c; Q)_{2M} / ((c; Q)_m (c Q^M; Q)_M) = 1/(c Q^M; Q)_{m - M}\) yields the stated formula.
+\end{enumerate}
+
+(b1) By induction on \(k\), \(W_k F_c(Q^k z_0; Q) = U_k + V_k F_c(z_0; Q)\), with \(W_k = (c/Q)^k = \epsilon_c^k q^{(\delta - 1)k}\) and \(V_k = (z_0; Q)_k\), so \(B_{M, k} F_c(z_0; Q) - A_{M, k} = W_k R_M(Q^k z_0)\). Using \(c_{\mathrm{pow}} := 2\delta - 1\):
+
+\begin{itemize}
+\tightlist
+\item
+  \(\deg_q(e_j) = \delta\bigl(j(M - j) + \binom{j}{2} + \binom{2M - j}{2}\bigr) + (2M - j) c_{\mathrm{pow}} = \delta(2M^2 - Mj - M) + (2M - j) c_{\mathrm{pow}}\), so \(\deg_q(e_j z_k^j) = \delta(2M^2 - M) + 2M c_{\mathrm{pow}} + (\delta(k - M) + 1 - c_{\mathrm{pow}}) j\). Its maximum over \(0 \le j \le M\) is \(2\delta M^2 + O(M)\) if \(k \le M\), and \(\delta(M^2 + Mk) + O(M)\) if \(k \ge M\).
+\item
+  In \(p_m\), the \(j\)-th summand has \(q\)-degree \(\delta\bigl(Mj - \frac{j^2 + j}{2} + (m - j)(2M - m) + \binom{2M - m}{2}\bigr) + (2M - m) c_{\mathrm{pow}}\), strictly decreasing in \(j \in \{0, \dots, m\}\) (coefficient of \(j\) is \(\delta(m - M - \frac{1}{2}) < 0\)), hence maximized at \(j = 0\): \(\deg_q(p_m) = \delta(2M^2 - \frac{m^2}{2} - M + \frac{m}{2}) + (2M - m) c_{\mathrm{pow}}\). Thus \(\deg_q(p_m z_k^m) = \delta(2M^2 + km - \frac{m^2}{2}) + O(M)\), maximized on \(0 \le m \le M\) at \(m \approx \min(k, M)\) with value \(\delta(2M^2 + \frac{1}{2}k^2) + O(M)\) (\(k \le M\)) or \(\delta(\frac{3}{2}M^2 + Mk) + O(M)\) (\(k \ge M\)).
+\item
+  Finally \(\deg_q V_k = \frac{\delta}{2} k^2 + O(k)\), \(\deg_q W_k = (\delta - 1)k = O(k)\), and \(\deg_q U_k \le \frac{\delta}{2} k^2 + O(k)\) by induction. Combining gives \(\deg_q B_{M, k}, \deg_q A_{M, k} \le D(\kappa) M^2 + O(M)\) in both regimes.
+\end{itemize}
+
+At \(q = 1/b\) (\(|b| \ge 2\)): \(|V_k(1/b)| \le (-|q|; |Q|)_\infty = O_b(1)\) and \(|e_j(1/b)| \le (|Q|; |Q|)_\infty^{-2} (-|c|; |Q|)_\infty = O_b(1)\), so \(|B_{M, k}(1/b)| = O_b(M)\). For \(R_M(Q^k z_0) = \sum_{m \ge 2M+1} r_m^{\mathrm{full}} (Q^k z_0)^m\), the consecutive term ratio for \(m \ge 2M + 1\) satisfies \[\left|\frac{r_{m+1}^{\mathrm{full}} z_k^{m+1}}{r_m^{\mathrm{full}} z_k^m}\right| = \left|\frac{1 - Q^{m-M}}{(1 - Q^{m-2M})(1 - c Q^m)} Q^k z_0\right| \le \frac{1 + |Q|^{M+1}}{(1 - |Q|)(1 - |c| |Q|^{2M+1})} |Q|^k |q|,\] which is \(\le \frac{1}{2}\) for all large \(M\) (in fact for \(k = M\): \(\le \frac{2}{7}\) for \(\delta = 1, M \ge 2\) and \(\le \frac{1}{5}\) for \(\delta = 2, M \ge 1\) at \(|b| \ge 2\)). Hence \(|R_M(z_k)| = \Theta_b(|r_{2M+1}^{\mathrm{full}} z_k^{2M+1}|)\). Since \(|W_k(1/b)| = |b|^{-(\delta - 1)k}\) and the leading term \(r_{2M+1}^{\mathrm{full}} z_k^{2M+1}\) has \(|b|\)-adic order \(\delta\bigl(\frac{3}{2} M^2 + 2Mk\bigr) + O(M)\) with Pochhammer factor \((Q; Q)_M / (c Q^M; Q)_{M+1} = \Theta_b(1)\), we obtain \(|W_k R_M(z_k)| = \Theta_b(|b|^{-E(\kappa) M^2 + O(M)})\).
+
+(b2) Cancel \(\delta\) from \(\mu(\kappa) = E(\kappa) / (E(\kappa) - D(\kappa) + \delta c_0)\):
+
+\begin{itemize}
+\tightlist
+\item
+  On \((0, 1]\): \(\mu(\kappa) = \frac{\frac{3}{2} + 2\kappa}{c_0 - \frac{1}{2} + 2\kappa - \frac{1}{2}\kappa^2}\). The numerator of \(\mu'(\kappa)\) is \(\kappa^2 + \frac{3}{2}\kappa + (2c_0 - 4) \le 1 + \frac{3}{2} + \frac{3}{2} - 4 = 0\), strictly negative for \(c_0 < \frac{3}{4}\). Thus \(\mu\) is strictly decreasing on \(\{\kappa \in (0, 1] : \beta(\kappa) > 0\}\).
+\item
+  On \([1, \infty)\): \(\mu(\kappa) = \frac{\frac{3}{2} + 2\kappa}{\frac{1}{2} + c_0 + \kappa - \frac{1}{2}\kappa^2}\). The numerator of \(\mu'(\kappa)\) is \(\kappa^2 + \frac{3}{2}\kappa + (2c_0 - \frac{1}{2}) \ge 2 > 0\) for all \(\kappa \ge 1\) and \(c_0 \ge 0\). Thus \(\mu\) is strictly increasing on \(\{\kappa \ge 1 : \beta(\kappa) > 0\}\).
+\end{itemize}
+
+Hence \(\kappa^* = 1\) is the unique strict global minimum, with \(\mu(1) = \frac{7/2}{1 + c_0}\).
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{2}
+\tightlist
+\item
+  Since \(3 \nmid d\), the discriminant of \(\mathbb{Q}(\omega_3)\) is \(-3\) while all primes ramified in \(\mathbb{Q}(\zeta_d)\) divide \(d\), so \(\mathbb{Q}(\zeta_d) \cap \mathbb{Q}(\omega_3) = \mathbb{Q}\) and \(\Phi_d(q)\) is irreducible in \(\mathbb{Q}(\omega_3)[q]\). Thus the localization \(\mathcal{O}_d := \mathbb{Q}(\omega_3)[q]_{(\Phi_d)}\) is a discrete valuation ring with uniformizer \(\pi := \Phi_d(q)\) and residue field \(\mathbb{Q}(\omega_3, \zeta_d)\) of characteristic \(0\). By hypothesis, \((c; Q)_n \in \mathcal{O}_d^\times\) for all \(n \ge 1\). Moreover, since \(Q^p = q^{\mathrm{lcm}(d, \delta)}\) and \(q^N - 1\) is squarefree in \(\mathbb{Q}[q]\), we have \(Q^p = 1 + \delta_0\) with \(v_\pi(\delta_0) = 1\); since \(\mathcal{O}_d\) has characteristic \(0\), \(1 - Q^{pM} = -M\delta_0 - \sum_{j=2}^M \binom{M}{j}\delta_0^j\) has \textbf{\(v_\pi(1 - Q^{pM}) = 1\)} for every integer \(M \ge 1\), and \(v_\pi\bigl((Q; Q)_M\bigr) = \lfloor M / p \rfloor\).
+\end{enumerate}
+
+Fix an auxiliary integer \(s \ge 0\) and set \(x := c Q^s \in \mathbb{Z}[\omega_3][q]\). Since \(Q^p \equiv 1 \pmod{\pi}\), we have \(x^p + z^p \equiv c^p + z^p \equiv 1 \pmod{\pi}\), and since \(Q \bmod \pi\) is a primitive \(p\)-th root of unity, \((y; Q)_p \equiv 1 - y^p \pmod{\pi}\) in \((\mathcal{O}_d / \pi)[y]\). Therefore, in \(\mathcal{O}_d[u]\), \begin{gather*}(u; Q)_p = 1 - u^p + \pi A(u), \\ (zu; Q)_p (xu; Q)_p = (1 - z^p u^p)(1 - x^p u^p) + \pi B_0(u) = 1 - u^p + (xz)^p u^{2p} + \pi B(u),\end{gather*} where \(A(u), B(u) \in \mathcal{O}_d[u]\) satisfy \(A(0) = B(0) = 0\), \(\deg A \le p\), and \(\deg B \le 2p\).
+
+\emph{Step 1 (Proof for \(Q_M(z)\)).} Factor \((c; Q)_{2M - j} = (c; Q)_M (c Q^M; Q)_{M - j}\) so that \(Q_M(z) = (c; Q)_M F_M(c Q^M, z; Q)\), where for any \(x\), \[F_M(x, z; Q) := \sum_{j=0}^M (-1)^j \begin{bmatrix}M \\ j\end{bmatrix}_Q Q^{\binom{j}{2}} (x; Q)_{M - j} z^j.\] By Euler\textquotesingle s \(q\)-exponential identity \(\sum_{j \ge 0} (-1)^j Q^{\binom{j}{2}} (zu)^j / (Q; Q)_j = (zu; Q)_\infty\) and the \(q\)-binomial theorem \(\sum_{n \ge 0} (x; Q)_n u^n / (Q; Q)_n = (xu; Q)_\infty / (u; Q)_\infty\), the generating function \(G(u) := \sum_{M \ge 0} a_M u^M\) with \(a_M := F_M(x, z; Q)/(Q; Q)_M\) equals \(G(u) = \frac{(zu; Q)_\infty (xu; Q)_\infty}{(u; Q)_\infty}\). Hence \((1 - u) G(u) = (1 - zu)(1 - xu) G(Qu)\), and iterating \(p\) times yields \[(u; Q)_p G(u) = (zu; Q)_p (xu; Q)_p G(Q^p u).\] Substituting the expansions of \((u; Q)_p\) and \((zu; Q)_p(xu; Q)_p\) and extracting \([u^M]\) (\(M \ge 1\), setting \(a_n := 0\) for \(n < 0\), \(a_0 = 1\)) gives \[(1 - Q^{pM}) a_M = (1 - Q^{p(M-p)}) a_{M-p} + (xz)^p Q^{p(M-2p)} a_{M-2p} + \pi \sum_{j=1}^{2p} \gamma_{M, j} a_{M-j}\] with \(\gamma_{M, j} \in \mathcal{O}_d\). Dividing by \(1 - Q^{pM}\) (which has exact valuation \(1\), while \(v_\pi(1 - Q^{p(M-p)}) \ge 1\)) yields \[v_\pi(a_M) \ge \min\Bigl(\min_{1 \le j \le 2p} v_\pi(a_{M-j}), \; v_\pi(a_{M-2p}) - 1\Bigr) \qquad (M \ge 1).\] By induction on \(M \ge 0\), \(v_\pi(a_M) \ge -\lfloor M / (2p) \rfloor\) (base \(a_0 = 1\); step: \(v_\pi(a_{M-j}) \ge -\lfloor (M-j)/(2p) \rfloor \ge -\lfloor M/(2p) \rfloor\) and \(v_\pi(a_{M-2p}) - 1 \ge -\lfloor (M-2p)/(2p) \rfloor - 1 = -\lfloor M/(2p) \rfloor\)). Multiplying by \((Q; Q)_M\) (valuation \(\lfloor M/p \rfloor\)) gives \(v_\pi(F_M(x, z; Q)) \ge \lfloor M/p \rfloor - \lfloor M/(2p) \rfloor = \lceil \lfloor M/p \rfloor / 2 \rceil\). Setting \(s = M\) (\(x = c Q^M\)) and using \(v_\pi((c; Q)_M) = 0\) gives \(v_\pi(Q_M(z)) \ge \lceil \lfloor M/p \rfloor / 2 \rceil\).
+
+\emph{Step 2 (Proof for \(P_M(z)\)).} Factor \((c Q^{m-j}; Q)_{2M - m} = \frac{(c; Q)_M}{(c; Q)_{m-j}} (c Q^M; Q)_{M - j}\) so that \(P_M(z) = (c; Q)_M H_M(c, c Q^M, z; Q)\), where for fixed \(x = c Q^s\), \begin{gather*}\begin{aligned} & H_M(c, x, z; Q) \\ &\quad := \sum_{m=0}^M z^m \sum_{j=0}^m (-1)^j \begin{bmatrix}M \\ j\end{bmatrix}_Q Q^{\binom{j}{2}} \frac{(x; Q)_{M-j}}{(c; Q)_{m-j}} \in \mathcal{O}_d. \end{aligned}\end{gather*} Writing \(M = j + n + r\) (\(n = m - j \ge 0\), \(r = M - m \ge 0\)) and \(k = n + r\), its generating function \(K(u) := \sum_{M \ge 0} b_M u^M\) with \(b_M := H_M(c, x, z; Q)/(Q; Q)_M\) factors as \(K(u) = (zu; Q)_\infty L(u)\), where \(L(u) := \sum_{k \ge 0} \frac{(x; Q)_k}{(Q; Q)_k} S_k u^k\) and \(S_k := \sum_{n=0}^k \frac{z^n}{(c; Q)_n}\). For every \(k \ge 1\), \begin{gather*}\begin{aligned} & [u^k]\bigl((1 - u) L(u) - (1 - xu) L(Qu)\bigr) \\ &\quad = \frac{(x; Q)_k}{(Q; Q)_{k-1}} (S_k - S_{k-1}) \\ &\quad = \frac{(c Q^s; Q)_k}{(c; Q)_k} \cdot \frac{z^k}{(Q; Q)_{k-1}}. \end{aligned}\end{gather*} Multiplying by \((zu; Q)_\infty\) yields \((1 - u) K(u) - (1 - zu)(1 - xu) K(Qu) = R(u)\), where using \(\frac{(c Q^s; Q)_k}{(c; Q)_k} = \frac{(c Q^k; Q)_s}{(c; Q)_s} = \frac{1}{(c; Q)_s} \sum_{r=0}^s (-1)^r \begin{bmatrix}s \\ r\end{bmatrix}_Q Q^{\binom{r}{2}} c^r Q^{rk}\) and \(\sum_{k=1}^\infty \frac{(Q^r zu)^k}{(Q; Q)_{k-1}} = \frac{Q^r zu}{(Q^r zu; Q)_\infty}\), we obtain the \textbf{exact polynomial identity}: \begin{gather*}\begin{aligned} & R(u) \\ &\quad = \frac{zu}{(c; Q)_s} \sum_{r=0}^s (-1)^r \begin{bmatrix}s \\ r\end{bmatrix}_Q Q^{\binom{r+1}{2}} c^r (zu; Q)_r \in \mathcal{O}_d[u] \end{aligned}\end{gather*} (integral in \(\mathcal{O}_d[u]\) because \((c; Q)_s \in \mathcal{O}_d^\times\)). Iterating \(p\) times gives \begin{gather*}\begin{aligned} & (u; Q)_p K(u) - (zu; Q)_p (xu; Q)_p K(Q^p u) = \widetilde{R}_p(u) \\ &\quad := \sum_{j=0}^{p-1} (zu; Q)_j (xu; Q)_j (Q^{j+1} u; Q)_{p-1-j} R(Q^j u) \in \mathcal{O}_d[u]. \end{aligned}\end{gather*} Now, for \(0 \le M \le p - 1\), \(v_\pi((Q; Q)_M) = 0\) and \(H_M \in \mathcal{O}_d\), so \(v_\pi(b_M) \ge 0\). For \(M \ge p\), extracting \([u^M]\) and dividing by \(1 - Q^{pM}\) (valuation \(1\), while \(v_\pi([u^M]\widetilde{R}_p(u)) \ge 0\)) gives \[v_\pi(b_M) \ge \min\Bigl(-1, \; \min_{1 \le j \le 2p} v_\pi(b_{M-j}), \; v_\pi(b_{M-2p}) - 1\Bigr).\] We deduce by induction on \(M \ge 0\) that \(v_\pi(b_M) \ge -\lceil \lfloor M/p \rfloor / 2 \rceil\): for \(\lfloor M/p \rfloor = 0\) this is \(v_\pi(b_M) \ge 0\); for \(\lfloor M/p \rfloor = 1\) (\(p \le M < 2p\)), \(M - 2p < 0\) so the minimum is \(\ge -1\); for \(a = \lfloor M/p \rfloor \ge 2\), every \(1 \le j \le 2p\) has \(\lfloor (M-j)/p \rfloor \le a\) (so \(v_\pi(b_{M-j}) \ge -\lceil a/2 \rceil\) by induction), \(v_\pi(b_{M-2p}) - 1 \ge -\lceil (a-2)/2 \rceil - 1 = -\lceil a/2 \rceil\), and \(-1 \ge -\lceil a/2 \rceil\). Multiplying by \((Q; Q)_M\) (valuation \(a = \lfloor M/p \rfloor\)) gives \begin{gather*}\begin{aligned} & v_\pi\bigl(H_M(c, c Q^s, z; Q)\bigr) = a + v_\pi(b_M) \\ &\quad \ge a - \left\lceil \frac{a}{2} \right\rceil \\ &\quad = \left\lfloor \frac{a}{2} \right\rfloor \\ &\quad = \left\lfloor \frac{M}{2p} \right\rfloor. \end{aligned}\end{gather*} Setting \(s = M\) gives \(v_\pi(P_M(z)) \ge \lfloor M/(2p) \rfloor\). Finally, since \(\Phi_d(q) \in \mathbb{Z}[q]\) is monic (hence primitive in \(\mathbb{Z}[\omega_3][q]\)) and \(Q_M(z), P_M(z) \in \mathbb{Z}[\omega_3][q]\), Gauss\textquotesingle s lemma in the UFD \(\mathbb{Z}[\omega_3][q]\) lifts divisibility from \(\mathcal{O}_d\) to \(\mathbb{Z}[\omega_3][q]\). \qed
+
+\subsection{The number of iterations and negative bases}
+
+\textbf{Theorem 5.2.} Let \(k = \lfloor \kappa M \rfloor\) with \(\kappa \in (0, \infty)\) be the number of \(q\)-difference iterations in the diagonal \([M/M]\) Padé constructions of Sections 2 to 4, and let \(\mu(\kappa) = E(\kappa) / (E(\kappa) - D(\kappa) + C(\kappa))\) be the resulting irrationality-exponent upper bound (defined where \(\beta(\kappa) := E(\kappa) - D(\kappa) + C(\kappa) > 0\)). Then for every nonzero integer \(b\) with \(|b| \ge 2\) (covering both \(q = +1/b\) and \(q = -1/b\)):
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\item
+  \emph{(Euler\textquotesingle s product \((\pm 1/b; \pm 1/b)_\infty\), Theorem 2.4.)} With \(E(\kappa) = 1 + 2\kappa + \frac{1}{2}\kappa^2\), \(E(\kappa) - D(\kappa) = \kappa\), and \(N_d = \min(\lfloor (M+1)/d \rfloor + \lfloor M/d \rfloor, \lfloor k/d \rfloor)\) over all \(d \ge 1\), the function \(\mu(\kappa)\) attains its \textbf{unique global minimum on \((0, \infty)\) at \(\kappa^* = \frac{3}{2}\)}, yielding \[\mu\bigl((1/b; 1/b)_\infty\bigr) \le \frac{41\pi^2}{21\pi^2 - 30} = 2.2828044509431810\ldots\]
+\item
+  \emph{(Cohen\textquotesingle s \(\sigma^*(\pm 1/b)\), Theorem 2.3.)} With \(E(\kappa) = 2 + 4\kappa + \kappa^2\), \(E(\kappa) - D(\kappa) = 2\kappa\), and \(N_d = \min(\lfloor (M+1)/d \rfloor + \lfloor M/d \rfloor, \lfloor (k + \frac{d-1}{2})/d \rfloor)\) over odd \(d \ge 1\), \(\mu(\kappa)\) attains its \textbf{unique global minimum on \((0, \infty)\) at \(\kappa^* = \frac{3}{2}\)}, yielding \[\mu\bigl(\sigma^*(1/b)\bigr) \le \frac{1025\pi^2}{525\pi^2 - 1622} = 2.8420351911735514\ldots\]
+\item
+  \emph{(Ramanujan\textquotesingle s \(\psi(\pm 1/b), \phi(\pm 1/b), \nu(\pm 1/b)\), Theorem 4.2.)} For \(H_{u_0}(z_0; q^2)\) at general \(k = \lfloor \kappa M \rfloor\), \(D(\kappa) = 2 + 2\kappa + \kappa^2\), \(E(\kappa) = 2 + 4\kappa + \kappa^2\), and the quasi-periodic divisibility of Lemma 4.1(b2) yields \(N_d(M, k) = \lfloor \min(M, k)/p \rfloor\), so \(C(\kappa) = \frac{1}{3} \min(1, \kappa)^2\). The function \(\mu(\kappa)\) attains its \textbf{unique global minimum on \((0, \infty)\) at \(\kappa^* = 1\)}, yielding \[\mu\bigl(\psi(1/b)\bigr), \; \mu\bigl(\phi(1/b)\bigr), \; \mu\bigl(\nu(1/b)\bigr) \le 3.\]
+\item
+  \emph{(Ramanujan\textquotesingle s false theta value \(\Psi_3(\pm 1/b)\), Theorem 4.3.)} Even with the full double odd-\(d\) divisibility \(N_d(M, k) = \min(\lfloor M/d \rfloor + \lfloor (M+1)/d + \frac{1}{2} \rfloor, \lfloor (k + \frac{d-1}{2})/d \rfloor)\) of Lemma 4.1(b), \(\mu(\kappa)\) attains its \textbf{unique global minimum on \((0, \infty)\) at \(\kappa^* = 1\)}, yielding \[\mu\bigl(\Psi_3(1/b)\bigr) \le \frac{7}{3}.\]
+\item
+  \emph{(\(\mathbb{Q}(\sqrt{2})\) Maass companions \(W_2(\pm 1/b)\) and \(L(\pm 1/b)\); an improvement of Proposition 4.5.)} For \(G_{-q^s}(q; q^2)\) (\(s \in \{3, 4\}\)) with the double disjoint cyclotomic divisor \(g_M^{(0)*} \cdot g_{M, k}^{(1)}\) of Lemma 4.4 and Lemma 2.2(a), the exact polynomial degree is \(D(\kappa) = 4 + 2\kappa^2\) (\(\kappa \le 1\)) and \(D(\kappa) = 3 + 2\kappa + \kappa^2\) (\(\kappa \ge 1\)), while \(E(\kappa) = 2 + 4\kappa\). The function \(\mu(\kappa)\) attains its \textbf{unique global minimum on \(\{\kappa > 0 : \beta(\kappa) > 0\}\)} at the interior point \[\kappa^* = \frac{-1 + \sqrt{\frac{35\pi^2 + 96}{3(\pi^2 + 8)}}}{2} = 0.934781795126\ldots < 1,\] proving that for every integer \(b\) with \(|b| \ge 2\), \[\mu\bigl(W_2(1/b)\bigr), \; \mu\bigl(L(1/b)\bigr) \le \frac{4\pi^2}{5\pi^2 + 8 - \sqrt{\frac{(\pi^2 + 8)(35\pi^2 + 96)}{3}}} = 6.503798090119\ldots\] (improving Proposition 4.5\textquotesingle s \(6.5585471059\ldots\)).
+\end{enumerate}
+
+\emph{Proof.} First note the negative-base extension (\(b \le -2\)) common to all five parts: in every family, \(B_{M, k}(q), A_{M, k}(q), g_M(q) \in \mathbb{Z}[q]\) are fixed polynomials independent of the sign of \(b\). Evaluating their reciprocal polynomials at \(q = b\) (\(|b| \ge 2\)) gives exact integer divisibility \(g_M(b) \mid b^{D} B_{M, k}(1/b), b^{D} A_{M, k}(1/b)\), and since the total number of cyclotomic factors (counted with multiplicity) in \(g_M(q)\) is \(\sum_{d \le 2M} O(M/d) = O(M \log M)\), Lemma 5.1(a2) gives \(\log_{|b|}|g_M(b)| = \deg(g_M) + O_b(M \log M) = \deg(g_M) + o(M^2)\). For the remainder \(W_k(1/b) R_M(z_k)\) at \(q = 1/b\) (\(|b| \ge 2\)), the triangle inequality bounds the consecutive term ratio in \(R_M(z_k)\) by:
+
+\begin{itemize}
+\tightlist
+\item
+  for \(G_0(q; q^\delta)\): \(\frac{(1 + |q|^{\delta(M+2)})(1 + |q|^{\delta(M+1)})}{1 - |q|^\delta} |q|^{\delta k + 1} \le \frac{1}{4}\) for all \(k \ge 3\);
+\item
+  for \(G_{-q^s}(q; q^2)\) (\(s \in \{3, 4\}\)): \(\frac{(1 + |q|^2)^2}{(1 - |q|^2)(1 - |q|^s)} |q|^{2k+1} \le \frac{25}{84} < \frac{1}{3}\) for all \(k \ge 1\) (and in \(W_k = (-q^{s-2})^k \prod_{i=0}^{k-1}(1 + q^{2i + 5 - s})\), every factor has \(|1 + q^{2i+5-s}| \ge 1 - |q| \ge \frac{1}{2}\), so \(|W_k(1/b)| = \Theta_b(|b|^{-(s-2)k})\));
+\item
+  for \(H_{u_0}(z_0; q^2)\): the bound \(\le \frac{|q|^{2k+1}}{1 - |q|} \le \frac{1}{4}\) of Lemma 4.1(b1) already used only \(|q| \le 1/2\).
+\end{itemize}
+
+Hence \(|W_k(1/b) R_M(z_k)| = \Theta_b(|b|^{-E(M, k)})\) and \(|B_{M, k}(1/b)| = O_b(M)\) for both \(b \ge 2\) and \(b \le -2\), so Lemma 5.1(a1) yields \(\mu(\xi) \le E(\kappa)/\beta(\kappa)\) for every \(|b| \ge 2\).
+
+We now prove global \(\kappa\)-optimality in each of the five cases using piecewise-quadratic certificates \(f(\kappa) := E(\kappa) - \mu_* \beta(\kappa) \ge 0\) (recall that \(\sum_{d \le Y} \varphi(d) = \frac{3}{\pi^2} Y^2 + O(Y\log Y)\) and \(\sum_{d \le Y,\, d \text{ odd}} \varphi(d) = \frac{2}{\pi^2} Y^2 + O(Y\log Y)\), so a step function with unit jumps at \(x_m\) (\(m \ge 1\)) gives \(C(\kappa) = c_\delta \sum_{m \ge 1} x_m^{-2}\) with \(c_1 = 3/\pi^2\), \(c_2 = 2/\pi^2\)).
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\tightlist
+\item
+  For Euler\textquotesingle s product, \(N_d \sim \min(2\lfloor x \rfloor, \lfloor \kappa x \rfloor)\) (\(x = M/d\)) has unit jumps at \(x_m = \max(\lceil m/2 \rceil, m/\kappa)\) (\(m \ge 1\)), so \(C_1(\kappa) = \frac{3}{\pi^2} \sum_{m \ge 1} \min(\lceil m/2 \rceil^{-2}, \kappa^2 m^{-2})\). Let \(\mu_* := \frac{41\pi^2}{21\pi^2 - 30} = 2.282804\ldots\):
+\end{enumerate}
+
+\begin{itemize}
+\tightlist
+\item
+  On \((0, 1]\): \(m/\kappa \ge m \ge \lceil m/2 \rceil\) for all \(m \ge 1\), so \(C_1(\kappa) = \frac{3}{\pi^2} \kappa^2 \frac{\pi^2}{6} = \frac{1}{2}\kappa^2\) and \(\mu(\kappa) = 1 + \frac{1 + \kappa}{\kappa + \kappa^2/2}\) strictly decreases to \(\mu(1) = \frac{7}{3} > \mu_*\).
+\item
+  On \([1, \frac{3}{2}]\): \(x_1 = 1\), while for \(m \ge 2\), \(m/\kappa \ge \frac{2}{3} m \ge \lceil m/2 \rceil\) (check \(m = 2: \frac{4}{3} > 1\); \(m = 3: 2 \ge 2\); \(m \ge 4: \frac{2}{3} m > \frac{m+1}{2}\)). Thus \(C_1(\kappa) = \frac{3}{\pi^2}(1 + \kappa^2(\frac{\pi^2}{6} - 1)) = \frac{1}{2}\kappa^2 + \frac{3(1 - \kappa^2)}{\pi^2}\) is exact. The quadratic \(f(\kappa) = (1 + 2\kappa + \frac{1}{2}\kappa^2) - \mu_*(\kappa + C_1(\kappa))\) is strictly convex (\(A_1 = \frac{1}{2} - \mu_*(\frac{1}{2} - \frac{3}{\pi^2}) = +0.05249 > 0\)) with \(f(1) = +0.07579 > 0\), \(f(\frac{3}{2}) = 0\), and \(f'(\frac{3}{2}) = -0.12534 < 0\), so \(f(\kappa) > 0\) on \([1, \frac{3}{2})\).
+\item
+  On \([\frac{3}{2}, 2]\): \(x_1 = 1\), \(x_2 = 2/\kappa\), \(x_3 = 2\), and for \(m \ge 4\), \(x_m \ge m/\kappa\), giving the upper bound \(C_1(\kappa) \le \frac{3}{\pi^2}(1 + \frac{1}{4} + \kappa^2(\frac{\pi^2}{6} - 1 - \frac{1}{9})) = \frac{15}{4\pi^2} + \kappa^2(\frac{1}{2} - \frac{10}{3\pi^2})\) (with equality at \(\kappa = \frac{3}{2}\)). The resulting \(f(\kappa)\) is strictly convex (\(A_2 = +0.12959 > 0\)) with \(f(\frac{3}{2}) = 0\) and \(f'(\frac{3}{2}) = +0.10595 > 0\), so \(f(\kappa) > 0\) on \((\frac{3}{2}, 2]\).
+\item
+  On \([2, \infty)\): \(C_1(\kappa) \le \frac{3}{\pi^2} \sum_{m \ge 1} \lceil m/2 \rceil^{-2} = \frac{3}{\pi^2} \cdot 2 \cdot \frac{\pi^2}{6} = 1\), so \(\mu(\kappa) \ge \frac{1 + 2\kappa + \kappa^2/2}{\kappa + 1} \ge \frac{7}{3} > \mu_*\) (at \(\kappa = 2\) the quotient \(\frac{1 + 2\kappa + \kappa^2/2}{\kappa + 1}\) equals \(\frac{7}{3} > \mu_*\), and its derivative \(\frac{(\kappa+2)(\kappa+1) - (1 + 2\kappa + \kappa^2/2)}{(\kappa+1)^2} = \frac{\kappa^2/2 + \kappa + 1}{(\kappa+1)^2} > 0\) for all \(\kappa > 0\)!).
+\end{itemize}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  For Cohen\textquotesingle s \(\sigma^*\), \(N_d \sim \min(2\lfloor x \rfloor, \lfloor \kappa x + \frac{1}{2} \rfloor)\) has unit jumps at \(x_m = \max(\lceil m/2 \rceil, (m - \frac{1}{2})/\kappa)\) and \(C_2(\kappa) = \frac{2}{\pi^2} \sum_{m \ge 1} x_m^{-2}\). Let \(\mu_* := \frac{1025\pi^2}{525\pi^2 - 1622} = 2.842035\ldots\):
+\end{enumerate}
+
+\begin{itemize}
+\tightlist
+\item
+  On \((0, \frac{1}{2}]\): \((m - \frac{1}{2})/\kappa \ge 2m - 1 \ge \lceil m/2 \rceil\) for all \(m \ge 1\), so \(C_2(\kappa) = \frac{2}{\pi^2} \kappa^2 \frac{\pi^2}{2} = \kappa^2\) and \(\mu(\kappa) = \frac{2 + 4\kappa + \kappa^2}{2\kappa + \kappa^2} \ge \frac{17}{5} = 3.4 > \mu_*\).
+\item
+  On \([\frac{1}{2}, \frac{5}{4}]\): \(x_1 = 1\), and for all \(m \ge 2\), \((m - \frac{1}{2})/\kappa \ge \frac{4}{5}(m - \frac{1}{2}) \ge \lceil m/2 \rceil\) (check \(m = 2: \frac{6}{5} > 1\); \(m = 3: 2 \ge 2\); \(m \ge 4: \frac{4}{5}(m - \frac{1}{2}) > \frac{m+1}{2}\)). Hence \(C_2(\kappa) = \kappa^2 + \frac{2 - 8\kappa^2}{\pi^2}\) is exact; \(f = E - \mu_*(2\kappa + C_2)\) is convex (\(A = +0.46163 > 0\)) with \(f(\frac{5}{4}) = +0.04030 > 0\) and \(f'(\frac{5}{4}) = -0.5300 < 0\), so \(f > 0\) on \([\frac{1}{2}, \frac{5}{4}]\).
+\item
+  On \([\frac{5}{4}, \frac{3}{2}]\): \(x_1 = 1\), \(x_3 = 2\), and for \(m \notin \{1, 3\}\), \(x_m = (m - \frac{1}{2})/\kappa\) (check \(m = 2: \frac{3}{2\kappa} \ge 1\); \(m = 4: \frac{7}{2\kappa} \ge \frac{7}{3} > 2\); \(m = 5: \frac{9}{2\kappa} \ge 3 = \lceil 5/2 \rceil\); \(m \ge 6: \frac{m - 1/2}{\kappa} \ge \frac{2m - 1}{3} \ge \lceil m/2 \rceil\)). Hence \(C_2(\kappa) = \frac{2}{\pi^2}(1 + \frac{1}{4} + \kappa^2(\frac{\pi^2}{2} - 4 - \frac{4}{25})) = \frac{5}{2\pi^2} + \kappa^2(1 - \frac{208}{25\pi^2})\) is exact; \(f\) is convex (\(A = +0.55378 > 0\)) with \(f(\frac{3}{2}) = 0\) and \(f'(\frac{3}{2}) = -0.02274 < 0\), so \(f > 0\) on \([\frac{5}{4}, \frac{3}{2})\).
+\item
+  On \([\frac{3}{2}, 2]\): \(x_1 = x_2 = 1\), \(x_3 = 2\), and \(x_m \ge (m - \frac{1}{2})/\kappa\) for \(m \ge 4\) (with equality at \(\kappa = \frac{3}{2}\) since \(x_2 = 1\) and \(x_5 = 3\)), giving \(C_2(\kappa) \le \frac{9}{2\pi^2} + \kappa^2(1 - \frac{2072}{225\pi^2})\); \(f\) is convex (\(A = +0.80974 > 0\)) with \(f(\frac{3}{2}) = 0\) and \(f'(\frac{3}{2}) = +0.74515 > 0\), so \(f > 0\) on \((\frac{3}{2}, 2]\).
+\item
+  On \([2, \infty)\): \(C_2(\kappa) \le \frac{2}{\pi^2} \sum_{m \ge 1} \lceil m/2 \rceil^{-2} = \frac{2}{3}\); \(f(\kappa) = (2 + 4\kappa + \kappa^2) - \mu_*(2\kappa + \frac{2}{3})\) is convex (\(A = 1\)) with \(f(2) = +0.7372 > 0\) and \(f'(2) = +2.3159 > 0\), so \(f > 0\).
+\end{itemize}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{2}
+\item
+  For \(H_{u_0}(z_0; q^2)\) at general \(k = \lfloor \kappa M \rfloor\), from Lemma 4.1(b1), \(\deg_q(e_j (q^{2k} z_0)^j) = (4M + 2k)j - 2j^2 + O(M)\) and \(\deg_q(p_m (q^{2k} z_0)^m) = (4M + 2k)m - 2m^2 + O(M)\) are both strictly increasing on \(0 \le j, m \le M\) for every \(k > 0\), so \(\deg_q Q_M(q^{2k} z_0), \deg_q P_M(q^{2k} z_0) \le 2M^2 + 2Mk + O(M)\). Adding \(\deg_q V_k, \deg_q W_k, \deg_q U_k \le k^2 + O(k)\) yields \(D(\kappa) = 2 + 2\kappa + \kappa^2\), while \(v_q(W_k R_M(q^{2k} z_0)) = (k^2 + 2M^2 + 4Mk) + O(M)\) gives \(E(\kappa) = 2 + 4\kappa + \kappa^2\). In Lemma 4.1(b2), \(V_k(z_0, q) = (-1)^k (z_0; q^2)_k\) supplies \(\lfloor k/p \rfloor\) factors of \(\Phi_d\) while \(R_M(q^{2k} z)\) supplies \(\lfloor M/p \rfloor\) factors, so \(N_d(M, k) = \lfloor \min(M, k)/p \rfloor\) and \(C(\kappa) = \frac{1}{3} \min(1, \kappa)^2 \le \frac{1}{3}\) for all \(\kappa > 0\). Hence \[\mu(\kappa) = \frac{2 + 4\kappa + \kappa^2}{2\kappa + C(\kappa)} \ge \frac{2 + 4\kappa + \kappa^2}{2\kappa + 1/3} = 3 + \frac{(\kappa - 1)^2}{2\kappa + 1/3} \ge 3,\] with equality if and only if \(\kappa = 1\).
+\item
+  For \(\Psi_3(\pm 1/b) = H_q(q; q^2)\), even allowing the full double odd-\(d\) divisibility from both \((q^{2(m-2M)}; q^2)_M\) and \((q; q^2)_{m-M}\) in \(r_m^{\mathrm{full}}\), we have \(N_d(M, k) \sim \min(\lfloor 2x \rfloor, \lfloor \kappa x + \frac{1}{2} \rfloor)\) with unit jumps at \(x_m = \max(m/2, (m - \frac{1}{2})/\kappa)\):
+\end{enumerate}
+
+\begin{itemize}
+\tightlist
+\item
+  On \((0, 1]\): \((m - \frac{1}{2})/\kappa \ge m - \frac{1}{2} \ge m/2\) for all \(m \ge 1\), so \(C(\kappa) = \kappa^2\) and \(\mu(\kappa) = 1 + \frac{2 + 2\kappa}{2\kappa + \kappa^2}\) strictly decreases to \(\frac{7}{3}\) at \(\kappa = 1\).
+\item
+  On \([1, \infty)\): \(x_1 = \frac{1}{2}\) and \(x_m \ge (m - \frac{1}{2})/\kappa\) for \(m \ge 2\), giving \(C(\kappa) \le \frac{8}{\pi^2} + \kappa^2(1 - \frac{8}{\pi^2})\) (equality at \(\kappa = 1\)). Then \(f(\kappa) = (2 + 4\kappa + \kappa^2) - \frac{7}{3}(2\kappa + C_{\mathrm{up}}(\kappa))\) is strictly convex (\(f''(\kappa) = 2 - \frac{14}{3}(1 - \frac{8}{\pi^2}) = +1.116 > 0\)) with \(f(1) = 0\) and \(f'(1) = +0.4493 > 0\), so \(f(\kappa) > 0\) for all \(\kappa > 1\).
+\end{itemize}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{4}
+\tightlist
+\item
+  For \(W_2(\pm 1/b)\) (\(s = 3\)) and \(L(\pm 1/b)\) (\(s = 4\)), Lemma 3.1(a) (whose bounds on \(\deg_q(e_j)\) and \(\deg_q(p_m)\) are independent of \(k\)) gives for every \(1 \le k \le M\):
+\end{enumerate}
+
+\begin{itemize}
+\tightlist
+\item
+  \(\deg_q(e_j z_k^j) = 4M^2 + 2(s - 1)M + (2k + 4 - s)j - j^2 \le 4M^2 + k^2 + 2(s - 1)M + (4 - s)k\) (maximized at \(j = k \le M\)),
+\item
+  \(\deg_q(p_m z_k^m) \le 4M^2 + 2(s - 1)M + (2k + 2 - s)m - m^2 \le 4M^2 + k^2 + 2(s - 1)M - (s - 2)k + (s - 3)\) (maximized at \(m \in \{k - 1, k\}\)),
+\item
+  \(\deg_q V_k = k^2\), \(\deg_q W_k = k^2 + 2k\), \(\deg_q U_k \le k^2 + (s - 3)\).
+\end{itemize}
+
+Combining gives \(\deg_q B_{M, k}, \deg_q A_{M, k} \le D_s(M, k) := 4M^2 + 2k^2 + 2(s - 1)M + (4 - s)k + (s - 3)\) for all \(1 \le k \le M\) (so \(D(\kappa) = 4 + 2\kappa^2\) on \((0, 1]\)). For \(k \ge M\), \(\deg_q(e_j z_k^j)\) is maximized at \(j = M\) with no leading-term cancellation (every \(e_j\) has leading coefficient \(+1\)), giving the exact degree \(D(\kappa) = 3 + 2\kappa + \kappa^2\) on \([1, \infty)\). Meanwhile \(v_q(W_k R_M(z_k)) = 2M^2 + 4Mk + 4M + sk + 1\) gives \(E(\kappa) = 2 + 4\kappa\) for all \(\kappa > 0\).
+
+The pre-acceleration divisor \(g_M^{(0)*}(q)\) of Lemma 4.4 is independent of \(k\) and has degree \(C_0 M^2 + O(M)\) with \(C_0 = \frac{4}{3} - \frac{8}{\pi^2}\), while the coprime post-acceleration odd-\(d\) divisor \(g_{M, k}^{(1)}(q)\) of Lemma 2.2(a) has degree \(C_2(\kappa) M^2 + O(M)\) (the exact same \(C_2(\kappa)\) as in (b)).
+
+\begin{itemize}
+\tightlist
+\item
+  On \([\frac{1}{2}, 1]\): \(C_2(\kappa) = \kappa^2 + \frac{2 - 8\kappa^2}{\pi^2}\) is exact, so \[\beta(\kappa) = (2 + 4\kappa) - (4 + 2\kappa^2) + C_0 + C_2(\kappa) = \left(-\frac{2}{3} - \frac{6}{\pi^2}\right) + 4\kappa - \left(1 + \frac{8}{\pi^2}\right)\kappa^2,\] and \(\mu(\kappa) = \frac{2 + 4\kappa}{\beta(\kappa)}\). Setting \(\frac{d}{d\kappa}\bigl(\frac{2 + 4\kappa}{\beta(\kappa)}\bigr) = 0\) yields the quadratic \[\left(1 + \frac{8}{\pi^2}\right)\kappa^2 + \left(1 + \frac{8}{\pi^2}\right)\kappa - \left(\frac{8}{3} + \frac{6}{\pi^2}\right) = 0,\] whose unique positive root is \[\kappa^* = \frac{-1 + \sqrt{1 + \frac{32\pi^2 + 72}{3(\pi^2 + 8)}}}{2} = \frac{-1 + \sqrt{\frac{35\pi^2 + 96}{3(\pi^2 + 8)}}}{2} = 0.934781795126\ldots \in \left(\tfrac{1}{2}, 1\right),\] giving \(\mu_* := \mu(\kappa^*) = \frac{4\pi^2}{5\pi^2 + 8 - \sqrt{(\pi^2 + 8)(35\pi^2 + 96)/3}} = 6.503798090119\ldots\)
+\item
+  On \((0, \frac{1}{2}]\): \(C_2(\kappa) = \kappa^2\), so \(\beta(\kappa) = -\frac{2}{3} - \frac{8}{\pi^2} + 4\kappa - \kappa^2 \le \frac{13}{12} - \frac{8}{\pi^2} = 0.2727\ldots\) (achieved at \(\kappa = \frac{1}{2}\), where \(\mu(\frac{1}{2}) = 14.66 > \mu_*\), and \(\mu(\kappa)\) decreases on \((0, \frac{1}{2}]\) wherever \(\beta > 0\)).
+\item
+  On \([1, \frac{3}{2}]\): \(D(\kappa) = 3 + 2\kappa + \kappa^2\) and \(C_2(\kappa) \le \kappa^2 + \frac{2 - 8\kappa^2}{\pi^2}\) (exact on \([1, \frac{5}{4}]\) and a strict upper bound on \((\frac{5}{4}, \frac{3}{2}]\)), so \(\beta(\kappa) \le (\frac{1}{3} - \frac{6}{\pi^2}) + 2\kappa - \frac{8}{\pi^2}\kappa^2\). The difference \(f(\kappa) = (2 + 4\kappa) - \mu_* \beta_{\mathrm{up}}(\kappa)\) is strictly convex (\(A = \frac{8\mu_*}{\pi^2} = +5.2718 > 0\)) with \(f(1) = +0.0501 > 0\) and \(f'(1) = +1.5359 > 0\), hence \(f(\kappa) > 0\) on \([1, \frac{3}{2}]\).
+\item
+  On \([\frac{3}{2}, \infty)\): \(C_2(\kappa) \le \frac{2}{3}\), so \(\beta(\kappa) \le (1 - \frac{8}{\pi^2}) + 2\kappa - \kappa^2\) is strictly decreasing on \([\frac{3}{2}, \infty)\) from \(\frac{7}{4} - \frac{8}{\pi^2} = 0.9394\) (turning negative at \(\kappa = 2.092\)), while \(E(\kappa) = 2 + 4\kappa\) increases from \(8\); hence \(\mu(\kappa) \ge \frac{8}{0.9394} = 8.51 > \mu_*\) wherever \(\beta > 0\).
+\end{itemize}
+
+Thus \(\kappa^* = 0.9347817951\ldots\) is the unique global minimum on \((0, \infty)\). Taking \(k = \lfloor \kappa^* M \rfloor\) in the double-cyclotomic construction of Proposition 3.2 / Proposition 4.5 yields the stated bound for \(W_2(1/b)\) and \(L(1/b)\) for every \(|b| \ge 2\). \qed
+
+\emph{Remark (Off-diagonal \([L/M]\) Padé test).} We also tested off-diagonal \([L/M]\) Padé approximants (\(L = \lfloor \lambda M \rfloor\), \(\lambda \neq 1\)) for Euler\textquotesingle s product, \(\sigma^*\), \(\Psi_3\), and \(W_2, L\). For Euler\textquotesingle s product, \(\sigma^*\), and \(\Psi_3\), diagonal \(\lambda = 1\) is already optimal; for \(W_2, L\) (\(G_{-q^s}\)), exact polynomial computation at \([8/6]\), \([10/8]\), \([11/8]\) shows that when \(L > M\), \(p_m\) for \(m > M\) loses the full degree cancellation of Lemma 3.1(a) by \(+2(m - M)^2\), making off-diagonal approximants strictly worse than diagonal \([M/M]\) at \(\kappa^* = 0.93478\ldots\)
+
+\subsection{The mock theta functions $f$, $\omega$, $\chi$, $\rho$}
+
+\textbf{Theorem 5.3.} For every nonzero integer \(b\) with \(|b| \ge 2\), the four remaining third-order mock theta functions of Ramanujan, \begin{gather*}f(q) = \sum_{n \ge 0} \frac{q^{n^2}}{(-q; q)_n^2}, \\ \omega(q) = \sum_{n \ge 0} \frac{q^{2n^2+2n}}{(q; q^2)_{n+1}^2},\end{gather*} \begin{gather*}\chi(q) = \sum_{n \ge 0} \frac{q^{n^2} (-q; q)_n}{(-q^3; q^3)_n}, \\ \rho(q) = \sum_{n \ge 0} \frac{q^{2n^2+2n} (q; q^2)_{n+1}}{(q^3; q^6)_{n+1}},\end{gather*} evaluated at \(q = 1/b\) (covering both \(+1/b\) and \(-1/b\)), are all irrational and satisfy \begin{gather*}\mu\bigl(f(1/b)\bigr) \le 3, \\ \mu\bigl(\omega(1/b)\bigr) \le 3, \\ \mu\bigl(\chi(1/b)\bigr) \le \frac{168}{53} = 3.169811320755\ldots, \\ \mu\bigl(\rho(1/b)\bigr) \le \frac{168}{53} = 3.169811320755\ldots\end{gather*}
+
+\emph{Proof.} \emph{Step 1 (First-order Rogers--Fine representations in terms of \(F_c(z; Q)\)).} Recall the classical Rogers--Fine / Watson--Fine transformations (Fine \cite[Ch. 3, \S \S 26--27]{Fi}; Matala-aho and Väänänen \cite[\S 5]{MV} for \(f, \chi\)), all valid for \(|q| < 1\):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \(f(q) = 2 - \sum_{n \ge 0} \frac{(-q)^n}{(-q; q)_n} = 2 - F_{-q}(-q; q)\) (\(\delta = 1\), \(c = -q\), \(z_0 = -q\)).
+\item
+  \(\omega(q) = \frac{1}{1 - q} \sum_{n \ge 0} \frac{q^n}{(q^3; q^2)_n} = \frac{1}{1 - q} F_{q^3}(q; q^2)\) (\(\delta = 2\), \(c = q^3\), \(z_0 = q\)). \emph{(Short derivation from the Rogers--Fine identity \(\sum_{n \ge 0} \frac{(\alpha; Q)_n}{(\beta; Q)_n} \tau^n = \sum_{n \ge 0} \frac{(\alpha; Q)_n (\alpha \tau Q/\beta; Q)_n \beta^n \tau^n Q^{n^2 - n}(1 - \alpha \tau Q^{2n})}{(\beta; Q)_n (\tau; Q)_{n+1}}\): set \(Q = q^2\), \(\alpha = 0\), \(\beta = q^3\), \(\tau = q\); the LHS is \(F_{q^3}(q; q^2)\) and the RHS is \(\sum_{n \ge 0} \frac{q^{3n} q^n q^{2n^2 - 2n}}{(q^3; q^2)_n (q; q^2)_{n+1}} = (1 - q) \sum_{n \ge 0} \frac{q^{2n^2 + 2n}}{(q; q^2)_{n+1}^2} = (1 - q) \omega(q)\).)}
+\item
+  \(\chi(q) = (1 + \omega_3) - \omega_3 F_{-q\omega_3}(-q\omega_3^2; q)\) (\(\delta = 1\), \(c = -q\omega_3\), \(z_0 = -q\omega_3^2\)). \emph{(Short derivation: in the Rogers--Fine identity with \(Q = q\), \(\alpha = 0\), \(\beta = -q\omega_3\), \(\tau = -q\omega_3^2\), the LHS is \(F_{-q\omega_3}(-q\omega_3^2; q)\) and the RHS is \(\sum_{n \ge 0} \frac{q^{n^2 + n}}{(-q\omega_3; q)_n (-q\omega_3^2; q)_{n+1}}\). Multiplying by \(-\omega_3\) and using \((1 + q\omega_3^2) = -\omega_3 - \omega_3^2(1 + \omega_3 q) \dots\), or shifting \(n \mapsto n - 1\) in \(\sum_{n \ge 1} \frac{q^{n^2}}{(-q\omega_3; q)_n (-q\omega_3^2; q)_n} = \chi(q) - 1\): since \(1 - q^n + q^{2n} = (1 + q^n \omega_3)(1 + q^n \omega_3^2)\) gives \((-q^3; q^3)_n / (-q; q)_n = (-q\omega_3; q)_n (-q\omega_3^2; q)_n\), the identity \((1 + \omega_3) - \omega_3 F_{-q\omega_3}(-q\omega_3^2; q) = \chi(q)\) follows immediately from Fine eq. (26.27).)}
+\item
+  \(\rho(q) = \frac{1}{1 - q\omega_3} F_{q^3 \omega_3}(q \omega_3^2; q^2)\) (\(\delta = 2\), \(c = q^3 \omega_3\), \(z_0 = q\omega_3^2\)). \emph{(Short derivation: in the Rogers--Fine identity with \(Q = q^2\), \(\alpha = 0\), \(\beta = q^3 \omega_3\), \(\tau = q\omega_3^2\), notice \(\beta \tau = q^4\), so the RHS is \(\sum_{n \ge 0} \frac{q^{2n^2 + 2n}}{(q^3\omega_3; q^2)_n (q\omega_3^2; q^2)_{n+1}} = (1 - q\omega_3) \sum_{n \ge 0} \frac{q^{2n^2 + 2n}}{(q\omega_3; q^2)_{n+1} (q\omega_3^2; q^2)_{n+1}} = (1 - q\omega_3) \rho(q)\), since \((1 - q^{6j+3})/(1 - q^{2j+1}) = (1 - q^{2j+1} \omega_3)(1 - q^{2j+1} \omega_3^2)\).)}
+\end{enumerate}
+
+All four satisfy the hypotheses of Lemma 5.1(b) with \(c = \epsilon_c q^{2\delta - 1}\), \(z_0 = \epsilon_z q\), and \(\epsilon_c, \epsilon_z \in \mathbb{Z}[\omega_3]^\times\). We take the optimal iteration count \(k = M\) (\(\kappa^* = 1\) by Lemma 5.1(b2)).
+
+\emph{Step 2 (Pre-acceleration window divisors \(g_M^{(0)}\) for all four functions).} In every coefficient \(e_j\) (\(0 \le j \le M\)) and every summand of \(p_m\) (\(0 \le m \le M\)) of Lemma 5.1(b), there is a block \((c Q^a; Q)_L = \prod_{i=a}^{a+L-1}(1 - c Q^i)\) of \(L \ge M\) consecutive factors (\(L = 2M - j \ge M\) in \(e_j\); \(L = 2M - m \ge M\) in \(p_m\)).
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{For \(f(q)\) (\(1 - c Q^i = 1 + q^{i+1}\)):} For every even \(d = 2r \le M\), \(\Phi_d(q) \mid (1 + q^n) \iff n \equiv r \pmod d\). Any \(L \ge M\) consecutive integers contain at least \(\lfloor M/d \rfloor\) elements in this congruence class, so \(g_M^{(f)}(q) := \prod_{d \le M,\, d \text{ even}} \Phi_d(q)^{\lfloor M/d \rfloor}\) divides every \(e_j\) and \(p_m\), hence both \(B_{M, M}\) and \(A_{M, M}\) in \(\mathbb{Z}[q]\). By Gauss\textquotesingle s identity \(\sum_{d \mid n} \varphi(d) = n\), \[\deg(g_M^{(f)}) = \sum_{n=1}^M \sum_{\substack{d \mid n \\ d \text{ even}}} \varphi(d) = \sum_{n=1}^M \bigl(n - \mathrm{odd}(n)\bigr) = \frac{M^2}{6} + O(M)\] (using \(\sum_{n=1}^M \mathrm{odd}(n) = \frac{1}{3} M^2 + O(M)\) as in Theorem 4.2). With \(\delta = 1\) and \(c_0 = \frac{1}{6}\), Lemma 5.1(a)--(b) gives \(\mu(f(1/b)) \le \frac{7/2}{1 + 1/6} = 3\).
+\item
+  \textbf{For \(\omega(q)\) (\(1 - c Q^i = 1 - q^{2i+3}\)):} For every odd \(d \le M\), since \(\gcd(2, d) = 1\), \(2i + 3 \equiv 0 \pmod d\) is a single congruence class for \(i \bmod d\), hit at least \(\lfloor M/d \rfloor\) times in any \(L \ge M\) consecutive integers. Thus \(g_M^{(\omega)}(q) := \prod_{d \le M,\, d \text{ odd}} \Phi_d(q)^{\lfloor M/d \rfloor}\) divides \(B_{M, M}\) and \(A_{M, M}\) in \(\mathbb{Z}[q]\), with degree \[\deg(g_M^{(\omega)}) = \sum_{n=1}^M \mathrm{odd}(n) = \frac{M^2}{3} + O(M).\] With \(\delta = 2\) and \(c_0 = \frac{1/3}{2} = \frac{1}{6}\), Lemma 5.1(a)--(b) gives \(\mu(\omega(1/b)) \le \frac{7/2}{1 + 1/6} = 3\).
+\item
+  \textbf{For \(\chi(q)\) (\(1 - c Q^i = 1 + \omega_3 q^{i+1}\)):} Let \(6 \mid d \le M\). Over \(\mathbb{Q}(\omega_3)\), \(\Phi_d(q) = \Phi_d^{(+)}(q) \Phi_d^{(-)}(q)\) splits into two coprime factors of degree \(\varphi(d)/2\) according to whether a primitive \(d\)-th root of unity \(\zeta\) satisfies \(\zeta^{d/6} = -\omega_3^2\) (roots of \(\Phi_d^{(+)}\)) or \(\zeta^{d/6} = -\omega_3\) (roots of \(\Phi_d^{(-)}\)). Then \(1 + \omega_3 \zeta^n = 0 \iff \zeta^n = -\omega_3^2\), which holds iff \(n \equiv d/6 \pmod d\) (for \(\Phi_d^{(+)}\)) or \(n \equiv 5d/6 \pmod d\) (for \(\Phi_d^{(-)}\)). Each residue class occurs at least \(\lfloor M/d \rfloor\) times in any \(L \ge M\) consecutive integers, so both \(\bigl(\Phi_d^{(+)}\bigr)^{\lfloor M/d \rfloor}\) and \(\bigl(\Phi_d^{(-)}\bigr)^{\lfloor M/d \rfloor}\) --- hence their product \(\Phi_d(q)^{\lfloor M/d \rfloor} \in \mathbb{Z}[q]\) --- divide \((c Q^a; Q)_L\) in \(\mathbb{Z}[\omega_3][q]\). Thus \(g_M^{(\chi, 0)}(q) := \prod_{6 \mid d \le M} \Phi_d(q)^{\lfloor M/d \rfloor} \in \mathbb{Z}[q]\) divides \(Q_M(z_M)\) and \(P_M(z_M)\) in \(\mathbb{Z}[\omega_3][q]\). Writing \(n = 2^a 3^b u\) (\(\gcd(u, 6) = 1\)), \(\sum_{d \mid n,\, 6 \mid d} \varphi(d) = (2^a - 1)(3^b - 1) u\); equivalently, by inclusion-exclusion on Gauss\textquotesingle s identity: \[\sum_{d \mid n,\, 6 \mid d} \varphi(d) = n - \sum_{d \mid n,\, 2 \nmid d} \varphi(d) - \sum_{d \mid n,\, 3 \nmid d} \varphi(d) + \sum_{d \mid n,\, \gcd(d, 6) = 1} \varphi(d).\] Using \(\sum_{u \le X,\, \gcd(u, 6) = 1} u = \frac{X^2}{6} + O(X)\) and summing over \(2^a 3^b\):
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \(\sum_{n \le M} n = \frac{1}{2} M^2 + O(M)\),
+  \item
+    \(\sum_{n \le M} \sum_{d \mid n,\, 2 \nmid d} \varphi(d) = \frac{1}{3} M^2 + O(M)\),
+  \item
+    \(\sum_{n \le M} \sum_{d \mid n,\, 3 \nmid d} \varphi(d) = \sum_{a, b \ge 0} \frac{2^a}{4^a 9^b} \frac{M^2}{6} + O(M) = \frac{3}{8} M^2 + O(M)\),
+  \item
+    \(\sum_{n \le M} \sum_{d \mid n,\, \gcd(d, 6) = 1} \varphi(d) = \sum_{a, b \ge 0} \frac{1}{4^a 9^b} \frac{M^2}{6} + O(M) = \frac{1}{4} M^2 + O(M)\). Hence \(\deg(g_M^{(\chi, 0)}) = \bigl(\frac{1}{2} - \frac{1}{3} - \frac{3}{8} + \frac{1}{4}\bigr) M^2 + O(M) = \frac{1}{24} M^2 + O(M)\).
+  \end{itemize}
+\item
+  \textbf{For \(\rho(q)\) (\(1 - c Q^i = 1 - \omega_3 q^{2i+3}\)):} For every odd \(d \le M\) with \(3 \mid d\), \(\Phi_d(q) = \Phi_d^{(+)}(q)\Phi_d^{(-)}(q)\) splits according to \(\zeta^{d/3} = \omega_3^2\) vs \(\omega_3\); \(1 - \omega_3 \zeta^{2i+3} = 0\) holds iff \(2i + 3 \equiv d/3 \pmod d\) (for \(\Phi_d^{(+)}\)) or \(2i + 3 \equiv 2d/3 \pmod d\) (for \(\Phi_d^{(-)}\)). Since \(\gcd(2, d) = 1\), each is a single congruence class mod \(d\), hit at least \(\lfloor M/d \rfloor\) times, so \(g_M^{(\rho, 0)}(q) := \prod_{3 \mid d \le M,\, d \text{ odd}} \Phi_d(q)^{\lfloor M/d \rfloor} \in \mathbb{Z}[q]\) divides \(Q_M(z_M)\) and \(P_M(z_M)\) in \(\mathbb{Z}[\omega_3][q]\). By inclusion-exclusion from the sums above, \begin{gather*}\begin{aligned} & \deg(g_M^{(\rho, 0)}) \\ &\quad = \sum_{n=1}^M \left(\sum_{d \mid n,\, 2 \nmid d} \varphi(d) - \sum_{d \mid n,\, \gcd(d, 6) = 1} \varphi(d)\right) \\ &\quad = \left(\frac{1}{3} - \frac{1}{4}\right) M^2 + O(M) = \frac{1}{12} M^2 + O(M). \end{aligned}\end{gather*}
+\end{enumerate}
+
+\emph{Step 3 (Second disjoint divisor \(g_M^{(1)}\) for \(\chi\) and \(\rho\) via Eisenstein resonance, Lemma 5.1(c)).}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{For \(\chi(q)\):} Let \(d \ge 1\) with \(\gcd(d, 6) = 1\), so \(d\) is odd, \(3 \nmid d\), and \(p = d\). At any primitive \(d\)-th root of unity \(\zeta_d\), \((c; q)_n = \prod_{i=0}^{n-1}(1 + \omega_3 q^{i+1})\) is coprime to \(\Phi_d\) (since \(-\omega_3^2\) has order \(6\) and \(\gcd(d, 6) = 1\)), while \(c^d = (-\zeta_d \omega_3)^d = -\omega_3^d\) and \(z_M^d = (-\zeta_d^{M+1} \omega_3^2)^d = -\omega_3^{2d}\), so \[c^d + z_M^d = -(\omega_3^d + \omega_3^{2d}) = 1 \pmod{\Phi_d(q)}\] (since \(3 \nmid d \implies 1 + \omega_3^d + \omega_3^{2d} = 0\)). By Lemma 5.1(c), \(\Phi_d(q)^{\lfloor M/(2d) \rfloor}\) divides both \(Q_M(z_M)\) and \(P_M(z_M)\) in \(\mathbb{Z}[\omega_3][q]\). Thus \(g_M^{(\chi, 1)}(q) := \prod_{d \le M/2,\, \gcd(d, 6) = 1} \Phi_d(q)^{\lfloor M/(2d) \rfloor} \in \mathbb{Z}[q]\) divides both \(B_{M, M}\) and \(A_{M, M}\) in \(\mathbb{Z}[\omega_3][q]\), is coprime to \(g_M^{(\chi, 0)}\) (indices \(3 \nmid d\) vs \(6 \mid d\)), and has degree \[\deg(g_M^{(\chi, 1)}) = \sum_{n=1}^{\lfloor M/2 \rfloor} \sum_{\substack{d \mid n \\ \gcd(d, 6) = 1}} \varphi(d) = \frac{1}{4} \left(\frac{M}{2}\right)^2 + O(M) = \frac{1}{16} M^2 + O(M).\] Hence \(g_M^{(\chi)} := g_M^{(\chi, 0)} g_M^{(\chi, 1)} \in \mathbb{Z}[q]\) divides both \(B_{M, M}\) and \(A_{M, M}\) in \(\mathbb{Z}[\omega_3][q]\), with total degree \(\bigl(\frac{1}{24} + \frac{1}{16}\bigr) M^2 + O(M) = \frac{5}{48} M^2 + O(M)\).
+\item
+  \textbf{For \(\rho(q)\):} Let \(d = 2p \ge 2\) be even with \(3 \nmid d\) (so \(3 \nmid p\) and \(p = d / \gcd(d, 2)\)). At any primitive \(2p\)-th root of unity \(\zeta_{2p}\) (so \(\zeta_{2p}^p = -1\)), \((c; q^2)_n = \prod_{i=0}^{n-1}(1 - \omega_3 q^{2i+3})\) is coprime to \(\Phi_{2p}\) (since \(\omega_3^2\) has order \(3\) and \(3 \nmid 2p\)), while \(c^p = (\zeta_{2p}^3 \omega_3)^p = -\omega_3^p\) and \(z_M^p = (\zeta_{2p}^{2M+1} \omega_3^2)^p = -\omega_3^{2p}\), so \[c^p + z_M^p = -(\omega_3^p + \omega_3^{2p}) = 1 \pmod{\Phi_{2p}(q)}.\] By Lemma 5.1(c), \(\Phi_d(q)^{\lfloor M/(2p) \rfloor} = \Phi_d(q)^{\lfloor M/d \rfloor}\) divides both \(Q_M(z_M)\) and \(P_M(z_M)\) in \(\mathbb{Z}[\omega_3][q]\). Thus \(g_M^{(\rho, 1)}(q) := \prod_{2 \mid d \le M,\, 3 \nmid d} \Phi_d(q)^{\lfloor M/d \rfloor} \in \mathbb{Z}[q]\) divides both \(B_{M, M}\) and \(A_{M, M}\) in \(\mathbb{Z}[\omega_3][q]\), is coprime to \(g_M^{(\rho, 0)}\) (even vs odd indices), and has degree \[\deg(g_M^{(\rho, 1)}) = \sum_{n=1}^M \left(\sum_{d \mid n,\, 3 \nmid d} \varphi(d) - \sum_{d \mid n,\, \gcd(d, 6) = 1} \varphi(d)\right) = \left(\frac{3}{8} - \frac{1}{4}\right) M^2 + O(M) = \frac{1}{8} M^2 + O(M).\] Hence \(g_M^{(\rho)} := g_M^{(\rho, 0)} g_M^{(\rho, 1)} \in \mathbb{Z}[q]\) divides both \(B_{M, M}\) and \(A_{M, M}\) in \(\mathbb{Z}[\omega_3][q]\), with total degree \(\bigl(\frac{1}{12} + \frac{1}{8}\bigr) M^2 + O(M) = \frac{5}{24} M^2 + O(M)\).
+\end{itemize}
+
+\emph{Step 4 (Deduction of \(\mu \le 168/53\) for \(\chi\) and \(\rho\)).} For both \(\chi\) (\(\delta = 1\), \(c_0 = \frac{5}{48}\)) and \(\rho\) (\(\delta = 2\), \(c_0 = \frac{5/24}{2} = \frac{5}{48}\)), evaluating the reciprocal polynomials of \(B_{M, M} / g_M\) and \(A_{M, M} / g_M\) in \(\mathbb{Z}[\omega_3][q]\) at \(q = b\) (\(|b| \ge 2\)) yields reduced Eisenstein integers \((p_M, q_M) \in \mathbb{Z}[\omega_3]^2\) approximating \(F_c(z_0; Q)\) with \(|q_M| \le |b|^{\delta(5/2 - c_0) M^2 + o(M^2)}\) and \(|q_M F_c(z_0; Q) - p_M| = |b|^{-\delta(1 + c_0) M^2 + o(M^2)}\) (using \(\log_{|b|}|g_M(b)| = \deg(g_M) + O_b(M \log M)\) from Lemma 5.1(a2)). Applying Lemma 5.1(a1) to the \(\mathbb{Q}(\omega_3)\)-affine transformations \(\chi(1/b) = (1 + \omega_3) - \omega_3 F_{-q\omega_3}(-q\omega_3^2; q)\) and \(\rho(1/b) = \frac{b}{b - \omega_3} F_{q^3\omega_3}(q\omega_3^2; q^2)\) gives \[\mu\bigl(\chi(1/b)\bigr), \; \mu\bigl(\rho(1/b)\bigr) \le \frac{7/2}{1 + 5/48} = \frac{168}{53} = 3.169811320755\ldots \qquad \square\]
+
+\textbf{Corollary 5.4.} \emph{All seven of Ramanujan\textquotesingle s third-order mock theta functions} \(f, \phi, \psi, \nu, \omega, \chi, \rho\), evaluated at \(q = 1/b\) for every nonzero integer \(b\) with \(|b| \ge 2\) (14 infinite families of real numbers), are irrational and satisfy \begin{gather*}\begin{aligned} & \mu\bigl(f(1/b)\bigr), \; \mu\bigl(\phi(1/b)\bigr), \; \mu\bigl(\psi(1/b)\bigr), \; \mu\bigl(\nu(1/b)\bigr), \; \mu\bigl(\omega(1/b)\bigr) \\ &\quad \le 3, \end{aligned} \\ \mu\bigl(\chi(1/b)\bigr), \; \mu\bigl(\rho(1/b)\bigr) \le \frac{168}{53} = 3.1698\ldots,\end{gather*} improving the bounds of Matala-aho and Väänänen \cite{MV} (\(7/2\) for \(f, \phi, \chi\) and \(2 + \sqrt{2} = 3.4142\ldots\) for \(\psi, \nu\)) and improving \(7/2\) for \(\omega(\pm 1/b)\) and \(\rho(\pm 1/b)\), which are not named in \cite{MV} but are contained in its case \(\sum z^n/(c;q)_n\) in the forms used here.
+
+\section{Computations}
+
+The ancillary files contain, for each of the three groups of results (Sections 2 and 3; Section 4; Section 5), two programs that share no code: the one written together with the proofs, and a second one written separately for checking.
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{anc/v239\_cyclotomic\_irrationality.py}, \texttt{anc/v239\_check.py}: Sections 2 and 3.
+\item
+  \texttt{anc/v240\_mock\_theta\_irrationality.py}, \texttt{anc/v240\_check.py}: Section 4.
+\item
+  \texttt{anc/v243\_opt\_and\_third\_order.py}, \texttt{anc/v243\_check.py}: Section 5.
+\end{itemize}
+
+The corresponding \texttt{.log} files are their outputs. The programs and logs use the labels of the project repository, \url{https://github.com/Quasimondo/mock-theta-census}, where these results were first written down; they correspond to the labels of this paper as follows: Lemmas P320, P321, P322, P323, P324, P328 are Lemmas 2.1, 2.2, 3.1, 4.1, 4.4, 5.1; Theorems 252, 253, 255, 256, 261, 262 are Theorems 2.3, 2.4, 4.2, 4.3, 5.2, 5.3; Theorems 254 and 257 are Propositions 3.2 and 4.5; Corollary 105 is Corollary 5.4. The programs use exact integer polynomial arithmetic (python-flint), exact rational arithmetic and multiprecision floating point (mpmath); the first programs also use sympy. They test: the Padé identities of Lemmas 2.1, 4.1 and 5.1 as exact identities for small \(M\); every divisibility claimed in Lemmas 2.2, 3.1, 4.1, 4.4 and 5.1 in the actual polynomials \(B_{M,k}\), \(A_{M,k}\) (for Lemma 5.1(c) up to \(M=24\), where the bound is attained, so it cannot be raised in general, and where a control with the same \(c\) but without the resonance condition loses the factor); the identity \(B\xi-A=W\!R\) and the sizes of both sides at \(b=\pm2,\pm3\); the degree constants \(C\) of Table 1 by direct summation; and the minimisation over \(\kappa\) of Theorem 5.2 on a grid, with the degrees computed by summation and not from the closed formulas.
+
+At finite \(M\) the exponents \(\log|q_M|/(-\log|q_M\xi-p_M|)+1\) computed from the approximants lie below the bounds and rise slowly toward them; at \(M=24\) they are about \(2.9\) for \(f\), \(2.95\) for \(\omega\) and between \(3.0\) and \(3.1\) for \(\chi\) and \(\rho\).
+
+\section{Remarks and open questions}
+
+\textbf{Remark 7.1 (on the optimal number of iterations).} In Theorem 5.2 the function \(C(\kappa)\) is the degree of the cyclotomic divisor that is proved, not of the greatest common divisor of \(B_{M,k}\) and \(A_{M,k}\). So Theorem 5.2 shows that no other \(\kappa\) improves the bound that these proved divisors give; it does not exclude a larger common factor at another \(\kappa\). In the computations of Section 6 the proved divisor is the full common divisor in \(\mathbb{Z}[q]\) for \(f\), \(\omega\), \(\chi\), \(\rho\) (\(M\le24\)), while for \(W_2\) at \(M=12\) the full common divisor has degree larger by \(17\) for each \(k=9,\dots,14\).
+
+\textbf{Questions.} (1) Are the divisors of Sections 2 to 5 asymptotically the full common divisors? If so, these approximants cannot give better bounds. (2) Extend the bounds to \(q=a/b\) and to algebraic \(q\), as in \cite{MV}. (3) The second-order mock theta functions and Ramanujan\textquotesingle s fifth-order functions are not values of \(G_a\), \(H_u\) or \(F_c\); find approximants for them. (4) Prove \(\mu=2\), or any lower bound above \(2\), for one of the numbers of Theorems 1.1 to 1.4. (5) Hermite-\/-Padé versions, as asked in \cite[Remark 5.7]{K1}.
+
+\section*{Use of AI tools}
+
+The proofs and the text of this paper were produced with AI systems (Gemini, Google; Claude Fable 5.2 and Claude Opus 5.5, Anthropic), which also carried out the literature search and the computations of Section 6. The author directed the project and is responsible for the content.
+
+\begin{thebibliography}{99}
+\bibitem{ADH} G. E. Andrews, F. J. Dyson, D. Hickerson, Partitions and indefinite quadratic forms, Invent. Math. 91 (1988), 391--407.
+\bibitem{Bu} P. Bundschuh, Ein Satz über ganze Funktionen und Irrationalitätsaussagen, Invent. Math. 9 (1969/70), 175--184.
+\bibitem{Co} H. Cohen, $q$-identities for Maass waveforms, Invent. Math. 91 (1988), 409--422.
+\bibitem{CFLZ} D. Corson, D. Favero, K. Liesinger, S. Zubairy, Characters and $q$-series in $\mathbb{Q}(\sqrt2)$, J. Number Theory 107 (2004), 392--405.
+\bibitem{Fi} N. J. Fine, Basic hypergeometric series and applications, Math. Surveys Monogr. 27, Amer. Math. Soc., 1988.
+\bibitem{KY} J. Koizumi, A. Yokoi, Apéry-type approximations and irrationality measures for certain $q$-series, arXiv:2608.26918, 2026.
+\bibitem{K1} S. Krisman, Cyclotomic content of $q$-Padé approximants and the irrationality exponents of Ramanujan's $\sigma(1/b)$ and of the mock theta value $f(1/b)$, Hexagon 2612.01216, 2026.
+\bibitem{K2} S. Krisman, Cyclotomic content of Tschakaloff--Padé approximants and the irrationality exponents of $\theta_3(1/b)$, $\theta_4(1/b)$, $\psi(1/x)$, Hexagon 2612.01210, 2026.
+\bibitem{LL} L. Leinonen, M. Leinonen, On restricted approximation measures of Jacobi's triple product, Ramanujan J. 63 (2024), 1--12.
+\bibitem{LLM} L. Leinonen, M. Leinonen, T. Matala-aho, On approximation measures of $q$-exponential function, arXiv:1412.4115, 2014.
+\bibitem{LNR} Y. Li, H. T. Ngo, R. C. Rhoades, Renormalization and quantum modular forms, Part I: Maass wave forms, arXiv:1311.3043, 2013.
+\bibitem{MV} T. Matala-aho, K. Väänänen, On Diophantine approximations of mock theta functions of third order, Ramanujan J. 4 (2000), 13--28.
+\bibitem{Mi} A. B. Mingarelli, On the irrationality of Ramanujan's mock theta functions and other $q$-series at an infinite number of points, arXiv:0712.4002, 2007.
+\bibitem{Wa} G. N. Watson, The final problem: an account of the mock theta functions, J. London Math. Soc. 11 (1936), 55--80.
+\end{thebibliography}
+
+\end{document}

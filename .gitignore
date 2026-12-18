@@ -9,3 +9,4 @@ literature_candidates.md
 literature_candidates.json
 literature_cache.json
 *.trace.csv
+papers/*/.hexagon-state.json

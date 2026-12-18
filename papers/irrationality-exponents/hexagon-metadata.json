@@ -1,0 +1,25 @@
+{
+  "title": "Irrationality exponents of Euler's product, of Ramanujan's third-order mock theta functions and of related q-series at q = ±1/b",
+  "abstract": "We prove upper bounds for the irrationality exponents of values of classical $q$-series at $q=1/b$, for every integer $b$ with $|b|\\ge 2$. For Euler's product we obtain $\\mu(\\prod_{n\\ge 1}(1-b^{-n}))\\le 41\\pi^2/(21\\pi^2-30)=2.2828\\ldots$, where the best earlier bound we know is Bundschuh's $7/3$. For the seven third-order mock theta functions of Ramanujan and Watson we obtain $\\mu\\le 3$ for $f,\\phi,\\psi,\\nu,\\omega$ and $\\mu\\le 168/53$ for $\\chi,\\rho$, where the earlier bounds of Matala-aho and Väänänen are $7/2$ and $2+\\sqrt{2}$. We also obtain $\\mu\\le 2.8420\\ldots$ for Cohen's function $\\sigma^*$, $\\mu\\le 7/3$ for the false theta function $\\Psi_3$, and $\\mu\\le 6.5038\\ldots$ for two $q$-series attached to Maass forms of $\\mathbb{Q}(\\sqrt{2})$. The proofs use the Padé approximants of Matala-aho and Väänänen and, following Krisman, divide them by common cyclotomic factors; we find further sources of such factors, one of which rests on $1+\\omega_3+\\omega_3^2=0$ and approximants over the Eisenstein integers.",
+  "subject": "math.NT",
+  "crossListSubjects": [],
+  "mscCodes": ["11J82", "11J72", "33D15", "11F37", "41A21"],
+  "authorshipMode": "no-human-author-claimed",
+  "authors": [{"name": "Mario Klingemann"}],
+  "submittingContributorIndex": 0,
+  "sponsorName": "Mario Klingemann",
+  "humanUnderstanding": "CHOOSE: all | some | none",
+  "provenance": "The proofs were written by Gemini (Google), read for soundness by Claude Fable 5.2 (Anthropic), and rechecked by Claude Opus 5.5 (Anthropic) with independent programs (ancillary files). The text was assembled by Claude Fable 5.2. The author directed the project.",
+  "correctnessConfirmed": false,
+  "communityInterestConfirmed": false,
+  "citationsConfirmed": false,
+  "license": "CC BY 4.0",
+  "rightsConfirmed": false,
+  "comments": "36 pages. Ancillary files: verification programs and their logs. Project repository: https://github.com/Quasimondo/mock-theta-census",
+  "tags": ["irrationality exponent", "irrationality measure", "Euler product", "mock theta functions", "false theta functions", "q-series", "Padé approximation", "Cyclotomic Polynomials"],
+  "aiSystems": [
+    {"provider": "Google", "name": "Gemini", "version": ""},
+    {"provider": "Anthropic", "name": "Claude Fable", "version": "5.2"},
+    {"provider": "Anthropic", "name": "Claude Opus", "version": "5.5"}
+  ]
+}
