@@ -17,3 +17,4 @@ Verification script for [`docs/addendum-v240.md`](../../docs/addendum-v240.md) (
 ```bash
 python psi_star/v240/mock_theta_irrationality.py
 ```
+- `check_v240.py` (Claude Opus, 18 Dec 2026): independent check; output in `run_log_check_v240.txt`.

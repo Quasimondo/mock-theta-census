@@ -15,3 +15,4 @@ Verification script for [`docs/addendum-v241.md`](../../docs/addendum-v241.md) (
 ```bash
 python psi_star/v241/v241_verify.py
 ```
+- `check_v241.py` (Claude Opus, 18 Dec 2026): independent check; output in `run_log_check_v241.txt`.

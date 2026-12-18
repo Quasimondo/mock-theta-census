@@ -16,3 +16,4 @@ Verification script for [`docs/addendum-v242.md`](../../docs/addendum-v242.md) (
 ```bash
 python psi_star/v242/g3_boundary_limits.py
 ```
+- `check_v242.py` (Claude Opus, 18 Dec 2026): independent check; output in `run_log_check_v242.txt`.

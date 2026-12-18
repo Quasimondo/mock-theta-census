@@ -1,0 +1,37 @@
+A. Lemma P326 (a)
+PASS P326 (a) at 354 points on the Fermat curve, all primitive q0 of order <= 9: 1.35e-35
+PASS |C_m(q0)| = m^(m/2) for all primitive q0 of order <= 9
+PASS control: 1% off the curve the identity fails (smallest relative miss 0.0082)
+B. Lemma P326 (b)
+PASS (1.1): both identities at random Y, all X0 with X0^m = e^(+-i pi/3), m <= 8: 9.25e-39
+PASS G_m = -T_m(x, 1/x)/(1 - Delta_m) = N_m/(1 + x^{3m}) at test points: 4.27e-39
+PASS (1.2) at 196 cases (m <= 8, both sigma, random A, B), R and C_0 by contour integration: 1.42e-38
+C. Lemma P327
+   case (1, 6, 5, 1, 3, 5) : log|AL| + pi^2/(18 T) at T = 0.08, 0.04, 0.02: [0.7895, 0.7772, 0.7711]
+PASS P327: log|AL_eps| + pi^2/(18 T) stays bounded (|AL| = O(exp(-pi^2/(18 T))), and the exponent is sharp)
+D. Theorem 260
+   (1, 6, 5, 1, 3, 5) k'=5 eps=+1 alpha=5/6  limit (-2.070471164 - 2.780231198j)
+      |g3 - M/2 - limit| at T = 0.08, 0.04, 0.02: 0.228, 0.116, 0.0586
+      with M: 9.02, 13.4, 19.4; with the other sign: 8.98, 13.3, 19.3
+   (1, 6, 4, 3, 2, 5) k'=5 eps=-1 alpha=5/6  limit (0.1281004131 - 0.284621658j)
+      |g3 - M/2 - limit| at T = 0.08, 0.04, 0.02: 0.00446, 0.00225, 0.00113
+      with M: 9.88, 14.0, 19.8; with the other sign: 9.89, 14.0, 19.8
+   (1, 3, 5, 2, 5, 8) k'=4 eps=+1 alpha=5/6  limit (-0.989042611 - 1.960447132j)
+      |g3 - M/2 - limit| at T = 0.08, 0.04, 0.02: 0.0381, 0.0191, 0.00959
+      with M: 8.62, 12.4, 17.6; with the other sign: 0.0381, 0.0191, 0.00959
+   (7, 9, 5, 4, 1, 6) k'=3 eps=-1 alpha=5/6  limit (-0.817972858 + 0.8172354044j)
+      |g3 - M/2 - limit| at T = 0.08, 0.04, 0.02: 0.004, 0.00201, 0.00101
+      with M: 7.64, 10.8, 15.3; with the other sign: 7.64, 10.8, 15.3
+   (5, 6, -2, 3, 1, 5) k'=5 eps=+1 alpha=1/6  limit (-0.5528161682 - 0.6913583011j)
+      |g3 - M/2 - limit| at T = 0.08, 0.04, 0.02: 0.00985, 0.00495, 0.00248
+      with M: 9.86, 14.0, 19.8; with the other sign: 9.85, 14.0, 19.8
+   (7, 12, 4, 1, 1, 2) k'=2 eps=+1 alpha=1/6  limit (-3.19775558 - 3.364422247j)
+      |g3 - M/2 - limit| at T = 0.08, 0.04, 0.02: 0.897, 0.48, 0.248
+      with M: 4.48, 7.43, 11.5; with the other sign: 0.897, 0.48, 0.248
+   (2, 9, -1, 4, 5, 6) k'=3 eps=-1 alpha=1/6  limit (0.3310938067 + 0.1469460101j)
+      |g3 - M/2 - limit| at T = 0.08, 0.04, 0.02: 0.00266, 0.00135, 0.000677
+      with M: 7.64, 10.8, 15.3; with the other sign: 7.64, 10.8, 15.3
+PASS Theorem 260 at 7 new boundary cusps: g3 - M/2 -> C_0 + 3(1/2 - A/B) R, the distance halving with t
+PASS controls: g3 - M (whole M) grows as t -> 0; at odd k' the other sign eps does not give the limit, at even k' it gives the same limit (for even k' both signs satisfy Q_{h,0}^{k'} = -1, as Corollary 104 allows)
+
+9 of 9 checks passed

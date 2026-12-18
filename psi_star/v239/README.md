@@ -17,3 +17,4 @@ Verification script for [`docs/addendum-v239.md`](../../docs/addendum-v239.md) (
 ```bash
 python psi_star/v239/cyclotomic_irrationality.py
 ```
+- `check_v239.py` (Claude Opus, 18 Dec 2026): independent check; output in `run_log_check_v239.txt`.
