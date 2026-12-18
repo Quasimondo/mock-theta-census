@@ -2841,7 +2841,7 @@ Check: check note, `psi_star/v238/check_v238.py`. In the consolidated documents:
 
 ### v239. addendum v239 (cyclotomic content of q-Padé approximants for G_a(z; Q): irrationality exponents of Cohen's σ*(1/b), Euler's (1/b; 1/b)_∞, and the ℚ(√2) Maass companions W₂(1/b) and L(1/b))
 
-Check: **not yet checked**. In the consolidated documents: no.
+Check: no check note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|

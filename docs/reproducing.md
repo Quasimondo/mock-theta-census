@@ -248,6 +248,7 @@ cd ../v235 && python3 mod4_hurwitz.py                         # psi_0, psi_1, f_
 cd ../v236 && python3 antiquantum.py                          # radial limits on the bounded arcs and at the zeros of the amplitude; by Gemini (7 s)
 cd ../v237 && python3 fixed_z_growth.py                       # F(zeta; zeta e^-t) at 5 | m, h = +-1: growth t^(1/2) e^(pi^2/(60 m^2 t)); by Gemini (7 s)
 cd ../v238 && python3 g3_radial_limits.py                    # g_3 at roots of unity: four finite formulas, Conjecture 2.8 of Jang-Loebrich, radial limits for 3 | k'; by Gemini (31 s)
+cd ../v239 && python3 cyclotomic_irrationality.py            # irrationality exponents of sigma*(1/b), Euler's product, W_2(1/b), L(1/b); by Gemini (10 s)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)
