@@ -245,6 +245,7 @@ cd ../v232 && python3 sharp.py                                # the odd-even par
 cd ../v233 && python3 cusps.py                                # psi_1, psi_0 at the odd cusps against the Rogers-Ramanujan representation; the zeros of the amplitude of v231 (15 s)
 cd ../v234 && python3 cyclic.py                               # the amplitude of v231 as a cyclic Rogers-Ramanujan system; Schur's polynomials at roots of unity (45 s)
 cd ../v235 && python3 mod4_hurwitz.py                         # psi_0, psi_1, f_0, f_1 modulo 4 against Hurwitz class numbers; by Gemini (7 s, sympy)
+cd ../v236 && python3 antiquantum.py                          # radial limits on the bounded arcs and at the zeros of the amplitude; by Gemini (7 s)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

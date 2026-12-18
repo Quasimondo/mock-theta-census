@@ -155,7 +155,7 @@ Together: F = (2π/(Tβ))^{1/2}·e^{V_α(X\*)/T}·(𝔤(y)A + O(t)) + e^{Φ\*/T}
 
 2. At m = 1: ζ = 1, A = 1, 𝔤(y) = (w(1 + w)/2)^{1/2}, and the leading term is (1 + w)·w^{1/2}·(π/(t(1 + 2w)))^{1/2}·e^{V_α(X\*)/t}, the prediction Π of `docs/zfamily-theorems-v1.md` (there with W = w, growing saddle). Theorem 13 there gives the growing state integral of Theorem Z for 0 ≤ arg x ≤ ε(a), which does not reach the radius arg x = 90°; Theorem 241 reaches the radius by a different route (the series itself, no state integral).
 
-3. The O(1) is not uniform as α → 0⁺ in this proof (the vertical part gives 1/(πα)); at α = 0 the path is the real axis and there is no vertical part. A bound uniform near α = 0 would need the path to leave the real axis at an angle; not done.
+3. The O(1) is not uniform as α → 0⁺ in this proof (the vertical part gives 1/(πα)); at α = 0 the path is the real axis and there is no vertical part. (For 0 < |α| ≤ ½ the term is evaluated in `addendum-v236.md`, Theorem 247: it is F_{[m]}(z; ζ)/(1 − 2z^m) + O(t), with F_{[m]} the first m terms of F at q = ζ.) A bound uniform near α = 0 would need the path to leave the real axis at an angle; not done.
 
 4. If A = 0, (a) gives F = O(t^{1/2}·e^{Φ\*/(m²t)}) + O(1) only. The next terms of Laplace's method would each have to vanish for F to be bounded.
 
