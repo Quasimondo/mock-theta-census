@@ -32,6 +32,7 @@ The status, the inputs, the check and the Lean declaration of every single state
 * **Negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen (v8, 10 Dec 2026):** [HTML](https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v8.html) · [PDF](docs/draft-blr-negative-coefficients-v8.pdf) · [Markdown](docs/draft-blr-negative-coefficients-v8.md) · [LaTeX](docs/draft-blr-negative-coefficients-v8.tex) (both families)
 * **The $z$-family $\mathfrak{F}(z, y; q)$ (v5, 17 Dec 2026):** [HTML](https://quasimondo.github.io/mock-theta-census/draft-zfamily-v5.html) · [PDF](docs/draft-zfamily-v5.pdf) · [Markdown](docs/draft-zfamily-v5.md) · [LaTeX](docs/draft-zfamily-v5.tex)
 * **Odd–even partitions (v4, 17 Dec 2026):** [HTML](https://quasimondo.github.io/mock-theta-census/draft-odd-even-partitions-v4.html) · [PDF](docs/draft-odd-even-partitions-v4.pdf) · [Markdown](docs/draft-odd-even-partitions-v4.md) · [LaTeX](docs/draft-odd-even-partitions-v4.tex)
+* **Note: odd–even partitions (v4, 30 Nov 2026; status updated through `v232`):** [Markdown](docs/odd-even-partitions-note-v4.md) (expanded standalone note for outside readers on $\mathrm{OE}(n)$, $c(n)$, and the all-roots sum reproducing $\mathrm{OE}(40\,000)$ to 116 digits)
 
 ### Consolidated theorem documents (for referees)
 * **[docs/zfamily-theorems-v1.md](docs/zfamily-theorems-v1.md)** — the whole $z$-family in logical order (Parts 1–13) with a map of the proofs and where a referee should look first (§0.6).
