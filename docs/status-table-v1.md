@@ -2824,7 +2824,7 @@ Check: check note, `psi_star/v237/check_v237.py`. In the consolidated documents:
 
 ### v238. addendum v238 (universal mock theta function g₃: proof and erratum of Jang–Löbrich Conjecture 2.8, four-way rational unification with Schneider's formula, and unified radial limits closing the 3 | k′ case)
 
-Check: **not yet checked**. In the consolidated documents: no.
+Check: no check note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
