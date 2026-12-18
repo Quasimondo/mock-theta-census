@@ -18,3 +18,4 @@ Verification code for `docs/addendum-v243.md` (Lemma P328, Theorems 261–262, C
 source /home/mario/venvs/general/bin/activate
 python psi_star/v243/opt_and_third_order.py
 ```
+- `check_v243.py` (Claude Opus, 18 Dec 2026): independent check; output in `run_log_check_v243.txt`.

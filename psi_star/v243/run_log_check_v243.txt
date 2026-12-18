@@ -1,0 +1,44 @@
+A. Lemma P328 (a2), (b)
+PASS P328 (b): 339 exact identities (q-difference equation, Pade vanishing, closed-form remainder), M <= 6
+PASS P328 (a2): max |log_|b| |Phi_d(b)| - phi(d)| = 1.0 <= C'_2 = 1.792 for b = -2, -3, 2, d <= 300
+B. Step 1 of Theorem 262
+PASS f, omega, chi, rho equal their F_c forms at q = 1/2, 1/3, -1/2, -1/3, 1/7: 3.87e-120
+C. Lemma P328 (c) in the polynomials
+   bound attained in 216 of the (M, d, Q/P) cases; control (no resonance) multiplicities at d = 5, 7: [0, 0, 0]
+PASS P328 (c): Phi_d^{ceil(floor(M/p)/2)} | Q_M(z_M), Phi_d^{floor(M/2p)} | P_M(z_M) for chi (gcd(d,6)=1) and rho (d even, 3 not | d), M <= 24
+PASS control: without the resonance (z_M = -q^{M+1} for chi) Phi_5, Phi_7 do not divide Q_M(z_M)
+D. Theorem 262
+  -- f  extra common Z-content beyond g_M (degrees): [0, 0, 0, 0]
+     (M, b, log|B|, log|WR| + E, mu obs, mu pred): [(6, 2, 2.51, -1.81, 2.5611, 2.5667), (6, 3, 0.82, -0.53, 2.6118, 2.6124), (6, -2, -1.63, 0.28, 2.7131, 2.7342), (6, -3, -0.6, 0.18, 2.6698, 2.6752), (12, 2, 2.51, -1.79, 2.7335, 2.7365), (12, 3, 0.82, -0.53, 2.7612, 2.7618), (12, -2, -1.63, 0.28, 2.8091, 2.8149), (12, -3, -0.6, 0.18, 2.7891, 2.7905), (18, 2, 2.51, -1.79, 2.8243, 2.8261), (18, 3, 0.82, -0.53, 2.8423, 2.8427), (18, -2, -1.63, 0.28, 2.8721, 2.8748), (18, -3, -0.6, 0.18, 2.8602, 2.8608), (24, 2, 2.51, -1.79, 2.8568, 2.8579), (24, 3, 0.82, -0.53, 2.8682, 2.8684), (24, -2, -1.63, 0.28, 2.8864, 2.8879), (24, -3, -0.6, 0.18, 2.8788, 2.8792)]
+PASS f: B xi - A = W R at b = +-2, +-3, L != 0, deg = 5 delta M^2/2 + O(M), g_M | B, A and g_M(b) | the integers
+PASS f: |B(1/b)| = O(M), |W R| = Theta(b^-E), observed exponents within 1/M of those predicted from D, E, log g_M(b)
+  -- omega  extra common Z-content beyond g_M (degrees): [0, 0, 0, 0]
+     (M, b, log|B|, log|WR| + E, mu obs, mu pred): [(6, 2, -1.51, -0.54, 2.8796, 2.9044), (6, 3, -0.45, -0.12, 2.835, 2.8414), (6, -2, 1.04, -0.54, 2.7544, 2.7534), (6, -3, 0.34, -0.12, 2.788, 2.7868), (12, 2, -1.51, -0.54, 2.9446, 2.9515), (12, 3, -0.45, -0.12, 2.9252, 2.9271), (12, -2, 1.04, -0.54, 2.892, 2.8919), (12, -3, 0.34, -0.12, 2.906, 2.9057), (18, 2, -1.51, -0.54, 2.9562, 2.9593), (18, 3, -0.45, -0.12, 2.9449, 2.9457), (18, -2, 1.04, -0.54, 2.9259, 2.9259), (18, -3, 0.34, -0.12, 2.9337, 2.9335), (24, 2, -1.51, -0.54, 2.9712, 2.973), (24, 3, -0.45, -0.12, 2.9642, 2.9647), (24, -2, 1.04, -0.54, 2.9527, 2.9527), (24, -3, 0.34, -0.12, 2.9576, 2.9575)]
+PASS omega: B xi - A = W R at b = +-2, +-3, L != 0, deg = 5 delta M^2/2 + O(M), g_M | B, A and g_M(b) | the integers
+PASS omega: |B(1/b)| = O(M), |W R| = Theta(b^-E), observed exponents within 1/M of those predicted from D, E, log g_M(b)
+  -- chi  extra common Z-content beyond g_M (degrees): [0, 0, 0, 0]
+     (M, b, log|B|, log|WR| + E, mu obs, mu pred): [(6, 2, -1.06, -1.75, 2.8413, 2.9258), (6, 3, -0.37, -0.53, 2.7853, 2.8103), (6, -2, 0.64, 0.26, 2.6355, 2.6166), (6, -3, 0.27, 0.18, 2.6954, 2.685), (12, 2, -1.06, -1.79, 2.9994, 3.025), (12, 3, -0.37, -0.53, 2.9556, 2.9632), (12, -2, 0.64, 0.28, 2.8657, 2.8596), (12, -3, 0.27, 0.18, 2.8991, 2.8959), (18, 2, -1.06, -1.79, 3.0814, 3.0938), (18, 3, -0.37, -0.53, 3.0478, 3.0515), (18, -2, 0.64, 0.28, 2.9796, 2.9767), (18, -3, 0.27, 0.18, 3.0057, 3.0042), (24, 2, -1.06, -1.79, 3.0809, 3.088), (24, 3, -0.37, -0.53, 3.0566, 3.0587), (24, -2, 0.64, 0.28, 3.0095, 3.0078), (24, -3, 0.27, 0.18, 3.0271, 3.0262)]
+PASS chi: B xi - A = W R at b = +-2, +-3, L != 0, deg = 5 delta M^2/2 + O(M), g_M | B, A and g_M(b) | the integers
+PASS chi: |B(1/b)| = O(M), |W R| = Theta(b^-E), observed exponents within 1/M of those predicted from D, E, log g_M(b)
+  -- rho  extra common Z-content beyond g_M (degrees): [0, 0, 0, 0]
+     (M, b, log|B|, log|WR| + E, mu obs, mu pred): [(6, 2, 0.65, -0.54, 2.8417, 2.845), (6, 3, 0.21, -0.12, 2.9047, 2.9049), (6, -2, -0.43, -0.54, 3.0414, 3.0573), (6, -3, -0.15, -0.12, 2.99, 2.994), (12, 2, 0.65, -0.54, 2.9816, 2.9827), (12, 3, 0.21, -0.12, 3.0194, 3.0195), (12, -2, -0.43, -0.54, 3.0903, 3.0947), (12, -3, -0.15, -0.12, 3.0648, 3.0659), (18, 2, 0.65, -0.54, 3.0385, 3.039), (18, 3, 0.21, -0.12, 3.0626, 3.0627), (18, -2, -0.43, -0.54, 3.1085, 3.1106), (18, -3, -0.15, -0.12, 3.0914, 3.0919), (24, 2, 0.65, -0.54, 3.0865, 3.0868), (24, 3, 0.21, -0.12, 3.1033, 3.1034), (24, -2, -0.43, -0.54, 3.1341, 3.1353), (24, -3, -0.15, -0.12, 3.1229, 3.1232)]
+PASS rho: B xi - A = W R at b = +-2, +-3, L != 0, deg = 5 delta M^2/2 + O(M), g_M | B, A and g_M(b) | the integers
+PASS rho: |B(1/b)| = O(M), |W R| = Theta(b^-E), observed exponents within 1/M of those predicted from D, E, log g_M(b)
+   constants at M = 20000: {'f': 0.166691, 'omega': 0.333334, 'chi0': 0.041671, 'chi1': 0.062494, 'rho0': 0.083325, 'rho1': 0.12502}
+PASS degree constants 1/6, 1/3, 1/24, 1/16, 1/12, 1/8 and 7/2 / (1 + 5/48) = 168/53
+E. Theorem 261
+   euler  grid minimum 2.28238 at kappa = 1.5000 (fine: 2.28238 at 1.5000); claimed 2.28280 at 1.50000
+   sigma  grid minimum 2.84189 at kappa = 1.5000 (fine: 2.84186 at 1.4960); claimed 2.84204 at 1.50000
+   psi3   grid minimum 2.33333 at kappa = 1.0000 (fine: 2.33333 at 1.0000); claimed 2.33333 at 1.00000
+   W2     grid minimum 6.50289 at kappa = 0.9375 (fine: 6.50265 at 0.9308); claimed 6.50380 at 0.93478
+PASS Theorem 261 (a), (b), (d), (e): with C(kappa) by direct summation at M = 4000, the minimisers and minima are the stated ones (to 2e-3)
+PASS closed forms kappa* = 0.934781795126, mu* = 6.503798090119
+   W_2 (s=3), L (s=4) at k = floor(kappa* M): (s, M, k, b, log|WR| + E, mu obs, mu pred): [(3, 8, 7, 2, 0.2, 5.1221, 5.1258), (3, 8, 7, -3, -0.5, 5.405, 5.4333), (3, 12, 11, 2, 0.2, 5.2705, 5.272), (3, 12, 11, -3, -0.5, 5.5482, 5.5617), (3, 16, 14, 2, 0.2, 5.7744, 5.775), (3, 16, 14, -3, -0.5, 6.0123, 6.022), (4, 8, 7, 2, 0.2, 5.579, 5.5834), (4, 8, 7, -3, -0.5, 5.3766, 5.4034), (4, 12, 11, 2, 0.2, 5.2831, 5.2853), (4, 12, 11, -3, -0.5, 5.2706, 5.2821), (4, 16, 14, 2, 0.2, 5.6056, 5.6068), (4, 16, 14, -3, -0.5, 5.5839, 5.5918)]
+PASS Theorem 261 (e): at k = floor(kappa* M) the degree bound D_s(M, k), the divisor g0* g1(k), B xi - A = W R (b = 2, -3), sizes and exponents hold
+   W_2, M = 12: (k, deg gcd(B, A), deg of the proved divisor): [(9, 151, 134), (10, 152, 135), (11, 161, 144), (12, 162, 145), (13, 167, 150), (14, 176, 159)]
+PASS the proved divisor divides gcd(B, A) at every k = 9..14 (the true gcd is larger by [17, 17, 17, 17, 17, 17])
+   negative base, M = 12: (b, family, log_|b| |B xi - A|, log_|b| |B|): [(-2, 'euler', -819.4, 0.28), (-2, 'sigma', -1598.1, 0.81), (-2, 'W2', -899.9, 0.56), (-2, 'psi', -1105.1, 0.81), (-2, 'Psi3', -1080.7, 0.81), (-3, 'euler', -819.6, 0.18), (-3, 'sigma', -1597.2, 0.3), (-3, 'W2', -898.5, 0.26), (-3, 'psi', -1105.0, 0.3), (-3, 'Psi3', -1080.8, 0.3)]
+PASS negative base b = -2, -3: |B(1/b)| = O(M) and B xi - A != 0 for Euler, sigma*, W_2, psi, Psi_3 (xi from the definitions at q = 1/b)
+PASS Lemma P323 (b2) at k != M (psi class): Phi_p^{floor(min(M, k)/p)} divides B and A (34 cases)
+
+20 of 20 checks passed
