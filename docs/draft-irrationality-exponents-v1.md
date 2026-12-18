@@ -6,6 +6,8 @@ Mario Klingemann (direction), with AI models: the proofs were written by Gemini 
 
 **Status of this draft.** Every proof behind this announcement was written by an AI model. None has been verified by a mathematician, and nothing here is formalised in a proof assistant. "Proved" below means that a complete argument is written in the repository; it does not mean refereed. The method is not ours: the Padé approximants and their iteration are due to Matala-aho and Väänänen [MV], and the idea of dividing a common cyclotomic factor out of them is due to Krisman [K1] (December 2026). The search of the literature is partial (§5), and nothing here is a claim of priority. Corrections are welcome: [github.com/Quasimondo/mock-theta-census](https://github.com/Quasimondo/mock-theta-census).
 
+**Origin and acknowledgement.** This work was prompted by S. Krisman's preprint [K1] of 11 December 2026 and would not exist without it. Its Remark 5.7 asks for the congruence argument at other parameters; the results below are an answer for the parameters of §3.3, with the same approximants. The Hermite–Padé versions asked for there are not attempted. We thank the authors of [MV] and [K1] for methods written out explicitly enough to be followed step by step.
+
 **Keywords.** irrationality exponent, irrationality measure, Euler's product, q-Pochhammer symbol, partition generating function, mock theta functions, third-order mock theta functions, Ramanujan, false theta functions, q-series, Padé approximation, q-difference equations, cyclotomic polynomials, Eisenstein integers, Maass forms, Diophantine approximation.
 
 ---
@@ -78,7 +80,7 @@ $\sigma^*$ is the companion of Ramanujan's $\sigma$ in the work of Andrews, Dyso
 \mu\bigl(W_2(1/b)\bigr),\ \mu\bigl(L(1/b)\bigr)\le\frac{4\pi^2}{5\pi^2+8-\sqrt{(\pi^2+8)(35\pi^2+96)/3}}=6.50379809\ldots
 ```
 
-**Earlier bounds that we know.** In each row, "earlier" is the best bound we found in the literature (§5); none of our bounds is claimed to be sharp, and the true exponent is expected to be 2 in every case (heuristic).
+**Earlier bounds that we know.** In each row, "earlier" is the best bound we found in the literature (§5); none of our bounds is claimed to be sharp, and the true exponent is expected to be 2 in every case (heuristic; for $\sigma(1/b)$ and $f(1/b)$ this is conjectured in [K1], Remark 5.6).
 
 | value at $q=1/b$ | this announcement | earlier | source |
 |:--|:--|:--|:--|
