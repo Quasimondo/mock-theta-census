@@ -463,7 +463,7 @@ DRAFTS = [
         'Theorem C': ['Corollary 28', 'Theorem 146', 'Theorem 147', 'Theorem 148', 'Corollary 27'],
         'Theorem D': ['Corollary 63'],
         'Theorem E': ['Theorem 214']}),
-    dict(key='zfamily', file='docs/draft-zfamily-v6.md', title='The z-family (draft v6)', stated={
+    dict(key='zfamily', file='docs/draft-zfamily-v7.md', title='The z-family (draft v7)', stated={
         'Theorem 1': ['Theorem Z (v18)'],
         'Theorem 2': ['Theorem Y (v34)', 'Theorem Y′ (v35)'],
         'Theorem 3': ['Theorem 13', 'Theorem 14', 'Theorem 15', 'Theorem 15′', 'Theorem 7′', 'Lemma J (v23)', 'Lemma J (v27)'],

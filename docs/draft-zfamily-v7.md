@@ -1,6 +1,6 @@
 # A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group
 
-**Research announcement. Draft v6, 18 December 2026.** (New against v3 of 6 December: §7, the growth along the radius at every root of unity, Theorems 7, 8 and 9, and the finite description of the amplitude at the end of §7. Sections 1 to 6 are unchanged.)
+**Research announcement. Draft v7, 18 December 2026.** (New against v3 of 6 December: §7, the growth along the radius at every root of unity, Theorems 7, 8 and 9, and the finite description of the amplitude at the end of §7. Sections 1 to 6 are unchanged.)
 
 Mario Klingemann (direction), with AI models: the proofs were written by Claude Fable 5.2 (Anthropic); the numerical statements were rechecked by a second model, Claude Opus 5.5, with separate code, in several adversarial rounds whose reports are in the repository.
 
@@ -204,7 +204,7 @@ The proof of Theorems 7 and 8 does not use the state integrals. With $n=jm+r$ th
 - **The state integrals** are bilinear in a rank-one Nahm sum with a Jacobi variable, of the kind treated by Wheeler [W] and Garoufalidis–Zagier [GZ]. Matrix-valued holomorphic quantum modular forms are theirs, and those of An–Garoufalidis–Li [AGL]; in the examples we found there is no Jacobi variable and no mock theta function.
 - **The laws at $z=1$** are those of Zwegers [Zw] and Gordon–McIntosh [GM]; they are not new. What is announced is the family that contains them and the formula that specialises to them.
 - **Mock and false:** the crossing of the real axis is related to work of Jagadale [J], Costin–Dunne–Saraeb [CDS] and Cheng et al. [CCKPS] on dual false theta functions; the comparison is in the repository.
-- **The radial growth** at $z=1$ is the behaviour of $\psi_1$ at the cusps, which follows from its mock modularity ([Zw], [GM]). For general $z$ on the unit circle we have not searched the literature for Theorems 7 and 8. The finite description of the amplitude follows the method of §4 of Hakimoglu-Brown [HB], where the leading amplitudes of a double sum at a root of unity are treated as the solution line of a cyclic system; at $z=1$ the evaluation is that of Schur [S] for the Rogers–Ramanujan continued fraction at roots of unity (see [BM]). We have not searched the literature for the amplitude formula itself.
+- **The radial growth** at $z=1$ is the behaviour of $\psi_1$ at the cusps, which follows from its mock modularity ([Zw], [GM]). More directly, by [BKLMR] the bilateral series $\psi_1+\tfrac12 f_1$ is a modular form of weight $\tfrac12$ and $f_1$ is continuous at the roots of odd order, so $\psi_1(\zeta e^{-t})$ is a modular form minus $\tfrac12 f_1(\zeta)+o(1)$; this gives the shape of Theorem 9, with its bounded term, and [JL] has further expressions for such radial limits. The constants $c_{h/m}$ at the cusps, and the roots where they vanish, are not computed there. For general $z$ on the unit circle we have not searched the literature for Theorems 7 and 8. The finite description of the amplitude follows the method of §4 of Hakimoglu-Brown [HB], where the leading amplitudes of a double sum at a root of unity are treated as the solution line of a cyclic system; at $z=1$ the evaluation is that of Schur [S] for the Rogers–Ramanujan continued fraction at roots of unity (see [BM]). We have not searched the literature for the amplitude formula itself.
 - **What we did not find** in a partial search (recorded in the repository, 4 December 2026): a treatment of the family $\mathfrak{F}(z,y;q)$ as a whole, of its exact formula, of the volume rule for it, of its frame under $\mathrm{SL}_2(\mathbb{Z})$, or of the passage from $z=-1$ to $z=1$. This is no claim of priority.
 
 ## 9. Where the proofs are
@@ -219,6 +219,7 @@ The proof of Theorems 7 and 8 does not use the state integrals. With $n=jm+r$ th
 
 - [AGL] N. An, S. Garoufalidis, S. Y. Li, Algebraic aspects of holomorphic quantum modular forms, arXiv:2403.02880 (2024).
 - [BF] K. Bringmann, A. Folsom, Quantum Jacobi forms and finite evaluations of unimodal rank generating functions, Arch. Math. 107 (2016).
+- [BKLMR] J. Bajpai, S. Kimport, J. Liang, D. Ma, J. Ricci, Bilateral series and Ramanujan's radial limits, Proc. Amer. Math. Soc. 143 (2015), 479–492; arXiv:2202.12141.
 - [BM] D. Bowman, J. Mc Laughlin, On the divergence of the Rogers–Ramanujan continued fraction on the unit circle, Trans. Amer. Math. Soc. 356 (2004), 3325–3347; arXiv:math/0107043.
 - [CCKPS] M. C. N. Cheng, I. Coman, P. Kucharski, D. Passaro, G. Sgroi, 3d modularity revisited, arXiv:2403.14920 (2024).
 - [CDS] O. Costin, G. V. Dunne, A. Saraeb, Resurgent rigidity of mock theta functions, arXiv:2609.40276 (2026).
@@ -228,10 +229,11 @@ The proof of Theorems 7 and 8 does not use the state integrals. With $n=jm+r$ th
 - [GZ] S. Garoufalidis, D. Zagier, Knots, perturbative series and quantum modularity, SIGMA 20 (2024), 055; arXiv:2111.06645.
 - [HB] C. Hakimoglu-Brown, Three mixed-base Rogers–Ramanujan identities of modulus thirteen, Hexagon repository, hexagon:2612.02952v1 (December 2026).
 - [J] M. Jagadale, Mock modularity, resurgence, and dual false theta functions, arXiv:2610.00516 (2026).
+- [JL] M.-J. Jang, S. Löbrich, Radial limits of the universal mock theta function $g_3$, arXiv:1504.05365 (2015).
 - [S] I. Schur, Ein Beitrag zur additiven Zahlentheorie und zur Theorie der Kettenbrüche, Sitzungsber. Preuss. Akad. Wiss., Phys.-Math. Kl. (1917); quoted here from [BM].
 - [W] C. Wheeler, Modular q-difference equations and quantum invariants of hyperbolic three-manifolds, dissertation, Rheinische Friedrich-Wilhelms-Universität Bonn, 2023.
 - [Zw] S. Zwegers, Mock theta functions, PhD thesis, Universiteit Utrecht, 2002; arXiv:0807.4834.
 
 ## How to cite
 
-M. Klingemann, with Claude Fable 5.2 (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v6, 18 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v6.html
+M. Klingemann, with Claude Fable 5.2 (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v7, 18 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v7.html
