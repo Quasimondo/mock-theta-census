@@ -1969,6 +1969,7 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - Z-FAMILY DRAFT v6 (18 Dec): Theorem 9 text updated (finite proof; the zeros for z != 1). Replaces v5.
 - SCRIPT psi_star/v234/cyclic.py (45 s, 19 checks).
 - OPEN: no further zeros on |z| = 1; even m; F(zeta; q) at 5 | m, h = +-1 bounded?; Theorem 241 for z = q.
+- Checked by the second instance (`check_v234.py`; no gap; M97 (a) extended to odd m <= 41).
 
 - (numbers of v235, by Gemini: Theorem 246, Lemmas P311, P312, P313, Observation M98, Corollary 100)
 

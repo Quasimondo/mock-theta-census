@@ -11,3 +11,4 @@ Script for `docs/addendum-v234.md`: the amplitude A(h/m; z) of Theorem 241 (v231
 - E (Theorem 245 (c), (e), Observation M97): the zero criterion at all roots of T_m(x)/x for m ≤ 27, the reflection, W₁, and all W_j for m ≤ 99.
 
 The check E3 failed in the first run (defect 1.99): the reflection needs the factor (−z)^j, not (−1)^j.
+- `check_v234.py` (Claude Opus, 18 Dec 2026): independent check; output in `run_log_check_v234.txt`.

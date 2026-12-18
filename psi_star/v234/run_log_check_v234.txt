@@ -1,0 +1,16 @@
+A. Lemma P308, P309 (d)
+PASS P308 (a): c_{r+m} = c_r, both saddles, 42 cases: 3.8e-46
+PASS P308 (c): the recurrence of V and V_{j+m} = V_j/(1 + w): 4.5e-42
+PASS P309 (d): S_m + T_{m-1} = 1 and S_m T_{m-1} - S_{m-1} T_m = -x^m: 6.1e-48
+B. Theorem 245
+PASS (b): eigenvector, trace, determinant at 18 random z with |z| up to 4, both saddles: 1.9e-36
+PASS (d): W0 W~0 = m (w + S_m)/((1 + w) z y (1 + y)), same cases: 7.0e-39 (relative)
+PASS (c) at all 44 roots x of T_m(x; zeta), both saddles: A = 0 exactly where S_m = -w (44 cases, |A| <= 2.9e-47 there; elsewhere |A| >= 4.7e-03)
+C. Lemma P310, Corollary 99
+PASS Lemma P310 at all 1356 fractions with odd 3 <= m <= 81
+PASS Corollary 99 (a): |A|^2 = m w (w + S_m)/(y(1 + y)) at all fractions with odd m <= 61
+PASS Corollary 99 (c): A(h/m; 1) = 0 at 60 fractions (all 5 | m, h = +-2), A(h/m; zeta) = 0 at 60 (all 5 | m, h = +-1), odd m <= 61
+D. Observation M97
+PASS M97 (a) for odd m <= 41: 4830 roots of T_m/x; zeros of A on |z| = 1 with |w| < 1: 56, all z = 1 (h = +-2) or z = zeta (h = +-1) at 5 | m (expected 56)
+
+10 of 10 checks passed
