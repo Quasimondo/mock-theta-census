@@ -1,0 +1,78 @@
+=== Check 1: Lemma P323 — symbolic q-diff eq, [M/M] Pade remainder, and p-step recursion ===
+  PASS: Lemma P323 (q-diff eq, [M/M] Pade remainder for M=1..3, p-step recursion for p=1..4) verified symbolically.
+
+=== Check 2: Exact series identities at b = 2, 3 (< 1e-220) ===
+  b=2: all 7 identities (psi(+-1/b), phi(+-1/b), nu(+-1/b), Psi_3(1/b)) match to < 1e-220.
+  b=3: all 7 identities (psi(+-1/b), phi(+-1/b), nu(+-1/b), Psi_3(1/b)) match to < 1e-220.
+  PASS: All series specializations verified.
+
+=== Check 3 & 4: Theorem 255 (psi, phi, nu at +-1/b, mu <= 3) & Theorem 256 (Psi_3(1/b), mu <= 7/3) ===
+
+  [psi(1/2)] (u0=-q^2, z0=+q^1, mode=odd, b=2):
+    M= 4: D=100, E=145, deg(g)=  6 (exact_gcd=True, ex=  6), -log_b|L|=47.9013, mu_obs=3.0028
+    M= 6: D=210, E=301, deg(g)= 14 (exact_gcd=True, ex= 14), -log_b|L|=101.668, mu_obs=2.9493
+    M= 8: D=360, E=513, deg(g)= 22 (exact_gcd=True, ex= 22), -log_b|L|=170.657, mu_obs=2.9993
+    M=10: D=550, E=781, deg(g)= 36 (exact_gcd=True, ex= 36), -log_b|L|=262.608, mu_obs=2.9696
+
+  [psi(-1/2)] (u0=-q^2, z0=-q^1, mode=2odd, b=2):
+    M= 4: D=100, E=145, deg(g)=  6 (exact_gcd=True, ex=  6), -log_b|L|=53.0263, mu_obs=2.7518
+    M= 6: D=210, E=301, deg(g)= 14 (exact_gcd=True, ex= 14), -log_b|L|=107.238, mu_obs=2.8153
+    M= 8: D=360, E=513, deg(g)= 22 (exact_gcd=True, ex= 22), -log_b|L|=177.834, mu_obs=2.8898
+    M=10: D=550, E=781, deg(g)= 36 (exact_gcd=True, ex= 36), -log_b|L|=269.882, mu_obs=2.8972
+
+  [phi(1/2)] (u0=+q^1, z0=-q^2, mode=4all, b=2):
+    M= 4: D=100, E=150, deg(g)=  8 (exact_gcd=True, ex=  8), -log_b|L|=60.5223, mu_obs=2.5153
+    M= 6: D=210, E=308, deg(g)= 14 (exact_gcd=True, ex= 14), -log_b|L|=114.546, mu_obs=2.7084
+    M= 8: D=360, E=522, deg(g)= 28 (exact_gcd=True, ex= 28), -log_b|L|=192.961, mu_obs=2.7168
+    M=10: D=550, E=792, deg(g)= 38 (exact_gcd=True, ex= 38), -log_b|L|=282.962, mu_obs=2.8068
+
+  [phi(-1/2)] (u0=-q^1, z0=-q^2, mode=4all, b=2):
+    M= 4: D=100, E=150, deg(g)=  8 (exact_gcd=True, ex=  8), -log_b|L|=58.4564, mu_obs=2.5688
+    M= 6: D=210, E=308, deg(g)= 14 (exact_gcd=True, ex= 14), -log_b|L|=112.478, mu_obs=2.7398
+    M= 8: D=360, E=522, deg(g)= 28 (exact_gcd=True, ex= 28), -log_b|L|=190.893, mu_obs=2.7354
+    M=10: D=550, E=792, deg(g)= 38 (exact_gcd=True, ex= 38), -log_b|L|=280.894, mu_obs=2.8201
+
+  [nu(1/2)] (u0=+q^1, z0=-q^1, mode=2odd, b=2):
+    M= 4: D= 92, E=137, deg(g)=  6 (exact_gcd=True, ex=  6), -log_b|L|=54.7177, mu_obs=2.5514
+    M= 6: D=198, E=289, deg(g)= 14 (exact_gcd=True, ex= 14), -log_b|L|=108.931, mu_obs=2.677
+    M= 8: D=344, E=497, deg(g)= 22 (exact_gcd=True, ex= 22), -log_b|L|=179.527, mu_obs=2.7829
+    M=10: D=530, E=761, deg(g)= 36 (exact_gcd=True, ex= 36), -log_b|L|=271.574, mu_obs=2.8118
+
+  [nu(-1/2)] (u0=-q^1, z0=+q^1, mode=odd, b=2):
+    M= 4: D= 92, E=137, deg(g)=  6 (exact_gcd=True, ex=  6), -log_b|L|=47.5268, mu_obs=2.8503
+    M= 6: D=198, E=289, deg(g)= 14 (exact_gcd=True, ex= 14), -log_b|L|=101.293, mu_obs=2.838
+    M= 8: D=344, E=497, deg(g)= 22 (exact_gcd=True, ex= 22), -log_b|L|=170.282, mu_obs=2.9097
+    M=10: D=530, E=761, deg(g)= 36 (exact_gcd=True, ex= 36), -log_b|L|=262.233, mu_obs=2.8962
+
+  [Psi_3(1/2)] (u0=+q^1, z0=+q^1, mode=odd_full, b=2):
+    M= 4: D= 92, E=137, deg(g)= 16 (exact_gcd=True, ex= 16), -log_b|L|=61.5356, mu_obs=2.235
+    M= 6: D=198, E=289, deg(g)= 36 (exact_gcd=True, ex= 36), -log_b|L|=127.538, mu_obs=2.2702
+    M= 8: D=344, E=497, deg(g)= 64 (exact_gcd=True, ex= 64), -log_b|L|=217.538, mu_obs=2.2871
+    M=10: D=530, E=761, deg(g)=100 (exact_gcd=False, ex=106), -log_b|L|=331.538, mu_obs=2.297
+
+  [psi(1/3)] (u0=-q^2, z0=+q^1, mode=odd, b=3):
+    M= 6: D=210, E=301, deg(g)= 14 (exact_gcd=True, ex= 14), -log_b|L|=103.832, mu_obs=2.8951
+
+  [Psi_3(1/3)] (u0=+q^1, z0=+q^1, mode=odd_full, b=3):
+    M= 6: D=198, E=289, deg(g)= 36 (exact_gcd=True, ex= 36), -log_b|L|=127.12, mu_obs=2.2744
+  PASS: Theorems 255 and 256 verified (exact Gauss degree formulas & cyclotomic divisibility).
+
+=== Check 5: Lemma P324 & Theorem 257 (W_2, L sharpened to 6.5585...) + rational control ===
+  5a. PASS: Lemma P324 residue inequality verified exhaustively for all p <= 30.
+
+  [W_2(1/2)] sharpened window divisor g0_sharp * g1:
+    M= 4: deg(g_prov)= 19 (g0s= 9, g1=10; exact_gcd= 26), -log2|L|=29.265, mu_obs=4.2303
+    M= 6: deg(g_prov)= 41 (g0s=21, g1=20; exact_gcd= 48), -log2|L|=56.03, mu_obs=4.6011
+    M= 8: deg(g_prov)= 71 (g0s=37, g1=34; exact_gcd= 90), -log2|L|=90.792, mu_obs=4.844
+    M=10: deg(g_prov)= 99 (g0s=53, g1=46; exact_gcd=118), -log2|L|=123.01, mu_obs=5.4452
+
+  [L(1/2)] sharpened window divisor g0_sharp * g1:
+    M= 4: deg(g_prov)= 20 (g0s=10, g1=10; exact_gcd= 22), -log2|L|=26.638, mu_obs=4.7934
+    M= 6: deg(g_prov)= 42 (g0s=22, g1=20; exact_gcd= 44), -log2|L|=52.866, mu_obs=4.9879
+    M= 8: deg(g_prov)= 72 (g0s=38, g1=34; exact_gcd= 78), -log2|L|=87.554, mu_obs=5.1133
+    M=10: deg(g_prov)=104 (g0s=58, g1=46; exact_gcd=106), -log2|L|=122.66, mu_obs=5.541
+
+  Theorem 257 constant: 18*pi^2/(7*(pi^2 - 6)) = 6.55854710587825
+  5c. Planted rational control (7-term truncation of psi(1/2)) at M=10: log2|B*xi_rat - A| = 455.491 (> 0, fails decay cleanly!)
+
+ALL 5 CHECKS PASSED in 5.54s.
