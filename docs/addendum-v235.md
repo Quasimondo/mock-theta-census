@@ -1,8 +1,8 @@
 # Mock theta search: addendum v235 (mod-4 congruences for ψ₀, ψ₁, f₀, f₁ via Hurwitz class numbers and the BLR k = 1 Maass forms F₃(1, 1; q), F₁(1, 1; q), and a complete mod-4 classification covering all 16 coprime residue classes mod 60)
 
-Session of 18 Dec 2026 (Antigravity / Gemini with Mario Klingemann). After `addendum-v235.md`. Task: the open mod-4 congruence pattern for Ramanujan's fifth-order mock theta functions ψ₀, ψ₁, f₀, f₁ in `docs/related-arithmetic.md` §4 and `docs/open-questions.md`.
+Session of 18 Dec 2026 (Antigravity / Gemini with Mario Klingemann). After `addendum-v234.md`. Task: the open mod-4 congruence pattern for Ramanujan's fifth-order mock theta functions ψ₀, ψ₁, f₀, f₁ in `docs/related-arithmetic.md` §4 and `docs/open-questions.md`.
 
-Not yet checked by a second instance. All six computational checks below were run in `psi_star/v235/mod4_hurwitz.py` (output in `psi_star/v235/run_log.txt`, 6.7 s, all passed with 0 mismatches).
+Not yet checked with separate code. **Read for soundness** (Claude Fable 5.2, 18 Dec 2026; the arguments were read, the script was not rerun and no second code was written): no gap found in Lemma P311 (a), Lemma P312, Lemma P313 and in the deduction of Theorem 246 and Corollary 100 from Observation M98; Rédei's criterion was tried on h(−pq) for pq = 15, 35, 39, 51, 55, 87, 95; the references to `addendum-v30.md` (the two dissections) and to Corollary 9 of v105 are right. Lemma P311 (b) and Observation M98 are numerical and were not examined. Corrected in place on that day: the header (after v234), the formula for ψ₀ in the proof of Lemma P312 (c), and the word "unconditionally", which meant "without a further condition on p" or "tested without using Observation M98" and is now written so, because Theorem 246 and Corollary 100 rest on the numerical Observation M98. All six computational checks below were run in `psi_star/v235/mod4_hurwitz.py` (output in `psi_star/v235/run_log.txt`, 6.7 s, all passed with 0 mismatches).
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **classical**, **verified**, **numerical**.
 
@@ -52,14 +52,14 @@ For D > 0 with D ≡ 3 (mod 4), H(D) denotes the Hurwitz class number of discrim
 
    Contrary to the guess in `docs/related-arithmetic.md` §4 that order 5 might avoid definite Hurwitz class numbers because ℤ[√15] is indefinite, both appear simultaneously: H(D) from definite forms of discriminant −D, and A₀, B₁ from the indefinite ℤ[√15] Maass forms F₃, F₁.
 
-4. **Complete mod-4 classification of all even coefficients (Theorem 246, Corollary 100; proved, given Observation M98 and Lemmas P312, P313; verified unconditionally on all 60 001 values n ≤ 30 000, 0 mismatches; §4–§5).** Write D = D₀f² with D₀ squarefree, where D = 60n − 1 (for ψ₀, and f₀ at odd n) or D = 60n + 11 (for ψ₁, and f₁ at even n). Whenever c(n) is even (i.e. whenever D is not of the form p^{4a+1}m² with p prime, gcd(m, p) = 1), its residue mod 4 is completely determined by the prime factorization of D:
+4. **Complete mod-4 classification of all even coefficients (Theorem 246, Corollary 100; proved, given Observation M98 and Lemmas P312, P313; tested directly, without Observation M98, on all 60 001 values n ≤ 30 000, 0 mismatches; §4–§5).** Write D = D₀f² with D₀ squarefree, where D = 60n − 1 (for ψ₀, and f₀ at odd n) or D = 60n + 11 (for ψ₁, and f₁ at even n). Whenever c(n) is even (i.e. whenever D is not of the form p^{4a+1}m² with p prime, gcd(m, p) = 1), its residue mod 4 is completely determined by the prime factorization of D:
    - c(n) ≡ 2 (mod 4) if and only if D₀ = pq (two distinct primes) with v_p(D) ≡ v_q(D) ≡ 1 (mod 4), and either (p, q ≡ ±7, ±17 mod 60 with (p/q) = +1) or (p, q ≢ ±7, ±17 mod 60 with (p/q) = −1).
    - In every other even case, c(n) ≡ 0 (mod 4).
 
    In particular (**Corollary 100**), in addition to the original `related-arithmetic.md` §4 family (`p ≡ ±7, ±17 mod 60`, `p ‖ D`, `(D/p | p) = −1`), we get a **new infinite family** covering all other 12 coprime residue classes mod 60:
-   - For every prime p ≡ 1, 13, 19, 23, 29, 31, 37, 41, 47, 49 (mod 60): p ‖ D and **(D/p | p) = +1** ⟹ c(n) ≡ 0 (mod 4) unconditionally.
+   - For every prime p ≡ 1, 13, 19, 23, 29, 31, 37, 41, 47, 49 (mod 60): p ‖ D and **(D/p | p) = +1** ⟹ c(n) ≡ 0 (mod 4), with no further condition.
    - For p ≡ 11, 59 (mod 60): p ‖ D, D/p ≠ □, and **(D/p | p) = +1** ⟹ c(n) ≡ 0 (mod 4).
-   - Unconditionally, ω(D₀) ≥ 3 or v_p(D) ≡ 3 (mod 4) for any prime p ⟹ c(n) ≡ 0 (mod 4).
+   - With no condition on the classes of the primes: ω(D₀) ≥ 3 or v_p(D) ≡ 3 (mod 4) for any prime p ⟹ c(n) ≡ 0 (mod 4).
 
 ---
 
@@ -131,7 +131,7 @@ In both cases y cancels modulo 4, so (−1)^{n+ν} depends only on x (mod 30). E
 
 (b) The ring of integers of K = ℚ(√15) is 𝒪_K = ℤ[√15] (discriminant 60), with fundamental unit ε = 4 + √15 of norm +1. Its narrow class group Cl⁺(K) ≅ (ℤ/2ℤ)² has four classes sitting in four distinct genera, represented by x² − 15y² (≡ 1, 49 mod 60), 15y² − x² (≡ 11, 59 mod 60), 3x² − 5y² (≡ 7, 43 mod 60), and 5x² − 3y² (≡ 17, 53 mod 60). Every integral ideal 𝔞 ⊂ 𝒪_K of norm D ≡ 11, 59 (mod 60) therefore lies in the unique narrow class of 15y² − x², i.e. 𝔞 = (x + y√15) with 15y² − x² = D. Multiplication by ε = 4 + √15 sends x/y ↦ (4(x/y) + 15)/(x/y + 4), which maps −3 to +3, so each generator modulo ±ε^ℤ has a unique representative with y > 0 and −3y < x < 3y (x ≠ 0 since 15 ∤ D). Conjugation 𝔞 ↦ 𝔞̄ sends x + y√15 to −(x − y√15) = −x + y√15, pairing (−3y, 0) with (0, 3y). Hence the fundamental domain y > 0, 0 < x < 3y contains exactly half of all integral ideals of norm D in 𝒪_K, whose total count is Σ_{d|D} (15/d).
 
-(c) Term by term, ψ₀(q) = qΣ_{m≥0} q^{m(m+1)/2}(−q; q)_m ≡ qΣ_{m≥0} (−1)ᵐq^{m(m+1)/2}(q; q)_m = −F₃(1, 1; q) (mod 2), and similarly ψ₁(q) ≡ F₁(1, 1; q) (mod 2). By (a)–(b), c(ψ₀; n) ≡ A₀(D) − B₀(D) ≡ A₀(D) + B₀(D) = R₀(D) = ½∏_{p^e‖D} R_loc(p^e) (mod 2), where R_loc(p^e) is 0 (inert, e odd), 1 (inert, e even), or e + 1 (split). Since (15/D) = +1 for D ≡ 11, 59 (mod 60), R(D) is odd iff there is a single prime p with e = v_p(D) ≡ 1 (mod 4) and all other primes have even exponent; such p must satisfy p ≡ D·(m²)⁻¹ ≡ 11, 59 (mod 60). The same parity condition holds for H(D) by Hurwitz's formula (§4). ∎
+(c) Term by term, ψ₀(q) = Σ_{m≥0} q^{(m+1)(m+2)/2}(−q; q)_m ≡ Σ_{m≥0} (−1)ᵐq^{(m+1)(m+2)/2}(q; q)_m = −F₃(1, 1; q) (mod 2), and similarly ψ₁(q) ≡ F₁(1, 1; q) (mod 2). By (a)–(b), c(ψ₀; n) ≡ A₀(D) − B₀(D) ≡ A₀(D) + B₀(D) = R₀(D) = ½∏_{p^e‖D} R_loc(p^e) (mod 2), where R_loc(p^e) is 0 (inert, e odd), 1 (inert, e even), or e + 1 (split). Since (15/D) = +1 for D ≡ 11, 59 (mod 60), R(D) is odd iff there is a single prime p with e = v_p(D) ≡ 1 (mod 4) and all other primes have even exponent; such p must satisfy p ≡ D·(m²)⁻¹ ≡ 11, 59 (mod 60). The same parity condition holds for H(D) by Hurwitz's formula (§4). ∎
 
 ---
 
@@ -194,7 +194,7 @@ Note that T(D) = R₀(D) + ½S_χ(D) (for D ≡ 59) or R₁(D) − (1/(2i))S_χ(
 
 ## 5. Complete mod-4 classification and congruence families
 
-**Theorem 246 (proved, given Observation M98 and Lemmas P312, P313; verified unconditionally for all n ≤ 30 000, 60 001 values, 0 mismatches).** Let D = 60n − 1 (c(n) = c(ψ₀; n), n ≥ 1; also c(f₀; n) for odd n) or D = 60n + 11 (c(n) = c(ψ₁; n), n ≥ 0; also c(f₁; n) for even n). Write D = D₀f² with D₀ squarefree. Then:
+**Theorem 246 (proved, given Observation M98 and Lemmas P312, P313; tested directly, without Observation M98, for all n ≤ 30 000, 60 001 values, 0 mismatches).** Let D = 60n − 1 (c(n) = c(ψ₀; n), n ≥ 1; also c(f₀; n) for odd n) or D = 60n + 11 (c(n) = c(ψ₁; n), n ≥ 0; also c(f₁; n) for even n). Write D = D₀f² with D₀ squarefree. Then:
 
 1. c(n) is odd if and only if D₀ = p is prime (necessarily p ≡ 11, 59 mod 60) and v_p(D) ≡ 1 (mod 4).
 2. In every other case c(n) is even, and:
@@ -224,15 +224,15 @@ By Gauss's genus theory, 2^{ω(D₀)−1} | h(−D₀):
     - *p, q ≡ ±7, ±17 (mod 60):* T(D) ≡ 2 (mod 4), so H(D) + T(D) ≡ 0 (mod 4) if (p/q) = −1 and ≡ 2 (mod 4) if (p/q) = +1.
     - *p, q ≢ ±7, ±17 (mod 60):* T(D) ≡ 0 (mod 4), so H(D) + T(D) ≡ 0 (mod 4) if (p/q) = +1 and ≡ 2 (mod 4) if (p/q) = −1. ∎
 
-**Corollary 100 (proved, given Theorem 246; verified unconditionally for all n ≤ 30 000, 0 mismatches).** Let D(n) = 60n − 1 (for ψ₀, and f₀ at odd n) or 60n + 11 (for ψ₁, and f₁ at even n), and p ≥ 7 prime.
+**Corollary 100 (proved, given Theorem 246, hence given Observation M98; tested directly for all n ≤ 30 000, 0 mismatches).** Let D(n) = 60n − 1 (for ψ₀, and f₀ at odd n) or 60n + 11 (for ψ₁, and f₁ at even n), and p ≥ 7 prime.
 
 (a) *(Original pattern of `docs/related-arithmetic.md` §4.)* If p ≡ ±7, ±17 (mod 60), p ‖ D(n), and (D(n)/p | p) = −1, then c(n) ≡ 0 (mod 4).
 
-(b) *(New unconditional family — 10 residue classes mod 60.)* If p ≡ 1, 13, 19, 23, 29, 31, 37, 41, 47, 49 (mod 60), p ‖ D(n), and **(D(n)/p | p) = +1**, then c(n) ≡ 0 (mod 4).
+(b) *(New family, with no further condition — 10 residue classes mod 60.)* If p ≡ 1, 13, 19, 23, 29, 31, 37, 41, 47, 49 (mod 60), p ‖ D(n), and **(D(n)/p | p) = +1**, then c(n) ≡ 0 (mod 4).
 
 (c) *(Remaining 2 residue classes mod 60.)* If p ≡ 11, 59 (mod 60), p ‖ D(n), D(n)/p is not a square, and **(D(n)/p | p) = +1**, then c(n) ≡ 0 (mod 4).
 
-(d) *(Unconditional cube / multi-prime vanishing.)* If ω(D₀(n)) ≥ 3, or if v_p(D(n)) ≡ 3 (mod 4) for any prime p, then c(n) ≡ 0 (mod 4).
+(d) *(Vanishing for cubes and for three or more primes, for all classes.)* If ω(D₀(n)) ≥ 3, or if v_p(D(n)) ≡ 3 (mod 4) for any prime p, then c(n) ≡ 0 (mod 4).
 
 *Proof.* When p ‖ D(n) and D(n)/p ≠ □, we have ω(D₀) ≥ 2. If ω(D₀) ≥ 3 then c(n) ≡ 0 (mod 4) by Theorem 246. If ω(D₀) = 2 with D₀ = pq, then D(n)/p = q·m² (p ∤ m), so (D(n)/p | p) = (q/p) = (p/q), and Theorem 246 gives c(n) ≡ 0 (mod 4) in (a), (b), (c). In (a) and (b), D(n)/p = □ is impossible modulo 60 because p ≢ 11, 59 (mod 60) whereas m² ≡ 1, 49 (mod 60) for gcd(m, 60) = 1. Part (d) is immediate from Theorem 246. ∎
 

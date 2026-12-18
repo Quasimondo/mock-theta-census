@@ -315,7 +315,7 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Theorem 243 | v232 | proved, given | proved, given Lemma P305, Lemma P271 of v218, Lemma P250 of v212, Lemma P267 and Theorem 230 of v217, Theorem 227 of v215, Theorem 226 of v213 | Lemma P305 (v232), Lemma P271 (v218), Lemma P250 (v212), Lemma P267 (v217), Theorem 230 (v217), Theorem 227 (v215), Theorem 226 (v213) |  | — |
 | Theorem 244 | v233 | proved, given | proved, given Lemmas P306, P307, hence given Theorems 16, 17 of [Z] | Lemma P306 (v233), Lemma P307 (v233), Theorem 16 (v24), Theorem 17 (v24) |  | — |
 | Theorem 245 | v234 | proved | proved |  |  | — |
-| Theorem 246 | v235 | proved, given | proved, given Observation M98 and Lemmas P312, P313; verified unconditionally for all n ≤ 30 000, 60 001 values, 0 mismatches | Observation M98 (v235), Lemma P312 (v235), Lemma P313 (v235) |  | — |
+| Theorem 246 | v235 | proved, given | proved, given Observation M98 and Lemmas P312, P313; tested directly, without Observation M98, for all n ≤ 30 000, 60 001 values, 0 mismatches | Observation M98 (v235), Lemma P312 (v235), Lemma P313 (v235) |  | — |
 
 ## 4. All statements, by addendum
 
@@ -2788,9 +2788,9 @@ Check: **not yet checked**. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
-| Theorem 246 | proved, given | proved, given Observation M98 and Lemmas P312, P313; verified unconditionally for all n ≤ 30 000, 60 001 values, 0 mismatches | Observation M98 (v235), Lemma P312 (v235), Lemma P313 (v235) |  | — |
+| Theorem 246 | proved, given | proved, given Observation M98 and Lemmas P312, P313; tested directly, without Observation M98, for all n ≤ 30 000, 60 001 values, 0 mismatches | Observation M98 (v235), Lemma P312 (v235), Lemma P313 (v235) |  | — |
 | Lemma P311 | proved, given | (a) proved, given the classical dissections in `docs/addendum-v30.md`; (b) classical / verified exact to q⁵⁰⁰ |  |  | — |
 | Lemma P312 | proved, given | proved, given Corollary 9 of v105 for k = 1 |  |  | — |
 | Lemma P313 | proved | proved |  |  | — |
 | Observation M98 | numerical | verified for all n < 10 000, i.e. 19 999 values up to D = 599 951, 0 mismatches; open to prove |  |  | — |
-| Corollary 100 | proved, given | proved, given Theorem 246; verified unconditionally for all n ≤ 30 000, 0 mismatches | Theorem 246 (v235) |  | — |
+| Corollary 100 | proved, given | proved, given Theorem 246, hence given Observation M98; tested directly for all n ≤ 30 000, 0 mismatches | Theorem 246 (v235), Observation M98 (v235) |  | — |
