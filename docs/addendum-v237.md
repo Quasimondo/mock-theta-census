@@ -2,7 +2,7 @@
 
 Session of 18 Dec 2026 (Antigravity / Gemini with Mario Klingemann). After `addendum-v236.md`. Task: `docs/addendum-v234.md` §6 item 3 — at an odd root of unity ζ = e(h/m) with 5 | m and h ≡ ±1 (mod 5), the leading amplitude A(h/m; ζ) = W₁ vanishes (Corollary 99 (c) of v234); is the fixed-z function F(ζ; ζe^{−t}) bounded as t → 0⁺?
 
-Not yet checked with separate code. All five computational checks below were run in `psi_star/v237/fixed_z_growth.py` (output in `psi_star/v237/run_log.txt`, 6.7 s, all passed).
+Not yet checked with separate code. **Read for soundness** (Claude Fable 5.2, 18 Dec 2026; the arguments were read, the script was not rerun and no second code was written): no gap found. By hand: Lemma P316 (a) (the shift M_k(ζ⁻¹) = M_{k−1}(1), the inverse of M_m(1) and the product), (c) (Ã(h/m; ζ) = W̃_{−1} = y·W̃₀ because W̃₁ = 0; z·dw/dz = −m/√5); in Theorem 249 the expansion of g (the factor 1 − e^{−v/m}e^{−rt} against A₀ and Σ r·𝔞_r), the Gaussian integral ((1/T)∫e^{−βv²/(2T)}v² dv = (T/β)^{1/2}·(2π)^{1/2}/β), and the identification with z·dA/dz through (z/y)·dy/dz = −1/β. Lemma P316 (b), (d) were read. The theorem uses that ψ₀ is bounded at these roots (Theorem 244 of v233; also a consequence of Bajpai et al., arXiv:2202.12141, see `docs/library.md`). Growth is proved for m = 5; for the other m it needs S_{m−1}′(1; ζ) ≠ 0, which is Observation M99 (numerical). All five computational checks below were run in `psi_star/v237/fixed_z_growth.py` (output in `psi_star/v237/run_log.txt`, 6.7 s, all passed).
 
 Labels: **proved** (a complete argument is written here), **proved, given …**, **classical**, **verified**, **numerical**.
 

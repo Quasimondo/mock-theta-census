@@ -1994,7 +1994,15 @@ is proved, together with its analogues for ψ₀\*, f₁\*, f₀\* and a general
 - CLOSES: the value of the bounded limit of psi_1 in v233; the O(1) of v231. OPEN (v236 section 7): the exponential rate of B on the bounded arcs; F(zeta; q) at 5 | m, h = +-1 (v234 section 6 item 3).
 - v234 and v235 were CHECKED by Opus on 18 Dec (10 and 12 checks, separate code, no gap).
 
-- Next free numbers: addendum v237, Theorem 249, Lemma P316, Observation M99, Corollary 102.
+- (numbers of v237, by Gemini: Theorem 249, Lemma P316, Observation M99)
+
+### v237 (18 Dec 2026, written by GEMINI (Antigravity)): the fixed-z function at a zero of the amplitude (answers v234 section 6 item 3)
+- THEOREM 249 (proved, given Lemmas P300-P302 of v231, Theorem 244 of v233, Corollary 99 of v234, Lemma P316): 5 | m, h = +-1 (mod 5): F(zeta; zeta e^-t) = (2 pi m^2 t/beta)^(1/2) e^{pi^2/(60 m^2 t)} (g(y)/m^2)(z dA/dz)(zeta) + O(t e^{...}); modulus (pi t/(5m))^(1/2) phi^(1/m) |S_{m-1}'(1; zeta)| e^{pi^2/(60 m^2 t)}. NOT bounded (unlike psi_0 = q F(q; q), z moving with q). PROOF IDEA: D = F(zeta; q) - y^-1 psi_0(q)/q = sum zeta^n (1 - y^-1 e^{-nt}) q^{n(n+1)/2}(-q;q)_n; the factor vanishes at the saddle, and so does sum a_r; the Gaussian integral of (A_0' v^2/m + t B_1) gives (g/m^2) z dA/dz (chain rule with (z/y) dy/dz = -1/beta).
+- LEMMA P316: N(zeta^-1; zeta) = M_m(1)^-1 N(1; zeta) M_m(1) = (-1/phi 0; zeta sqrt5 phi) (M_k(x) = (1 x zeta^{k-1}; 1 0)); zeta^-1 S_m'(zeta^-1) + m/sqrt5 = S_{m-1}'(1); z dA/dz at zeta from the derivative of the product formula of Theorem 245 (d). m = 5: S_4'(1; zeta) = zeta^-1 - 1 (growth proved). OBSERVATION M99: S_{m-1}'(1; zeta) != 0 for 5 | m <= 85 (numerical); mirror case F(e^-t; zeta e^-t) at h = +-2.
+- READ BY FABLE (18 Dec) for soundness, not rerun: no gap found (note on line 5 of the addendum).
+- OPEN: S_{m-1}'(1; zeta) != 0 for all 5 | m.
+
+- Next free numbers: addendum v238, Theorem 250, Lemma P317, Observation M100, Corollary 102.
 
 **Round 17 of the stress test (10 Dec 2026, Gemini Neon (high)): the odd-even partitions proof chain (v189, v190, v192).** Report `docs/psi-star-stress-test-v17_neon.md`, script `psi_star/v192/stress_v17_neon.py` (422 s, own code). **Nothing is violated, and no gap was found in the proofs.** Certified 128-bit Arb-ball audit of all 49 printed constants found four harmless wrong-way printed roundings (v189 Lemma P187 (c) line 103 `−0.244` vs `−0.24380`; v189 Theorem 196 line 197 `1.3900` vs `1.390044`, line 201 safely uses `1.391`; v192 Theorem 201 lines 74 & 80 `0.2537` vs `0.253735` and `0.798` vs `0.405·2/V = 0.798075`, true unrounded `(V/4 + 0.151)·2/V = 0.797554 < 0.798`). Extensions beyond the addenda: exact `flint.fmpq` match of Recipe `(R)` vs `v45` formal saddle expansion and parity pattern verified for all `0 ≤ j ≤ 25` (extending `j ≤ 20`); exact integers `OE, c, V₁, p` and `(L1)` verified identically to `n = 10 001` (extending `6401`), with adversarial near-zero checks at `n = 2528` and `n = 9496`, `−2p(n)` tracking `C₂₀` to `2.4·10⁻²⁸`, and `V₁(n)` emerging to 6 digits in `c(n) − C₂₀(n)`. Notes "Stress test (round 17)" added to v189, v190, v192.
 
