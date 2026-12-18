@@ -483,6 +483,12 @@ DRAFTS = [
         'Theorem 8': ['Theorem 242'],
         'Theorem 9': ['Theorem 244', 'Corollary 98', 'Theorem 245', 'Corollary 99', 'Theorem 249', 'Theorem 258', 'Theorem 259'],
         'Theorem 10': ['Theorem 247', 'Lemma P314', 'Theorem 248']}),
+    dict(key='irrationality', file='docs/draft-irrationality-exponents-v1.md', title='Irrationality exponents (draft v1)', stated={
+        'Theorem 1': ['Theorem 253', 'Theorem 261'],
+        'Theorem 2': ['Theorem 252', 'Theorem 256'],
+        'Theorem 3': ['Theorem 255', 'Theorem 262', 'Corollary 105'],
+        'Theorem 4': ['Theorem 257', 'Theorem 254'],
+        '§3 (the divisors)': ['Lemma P321', 'Lemma P322', 'Lemma P323', 'Lemma P324', 'Lemma P328']}),
     dict(key='oddeven', file='docs/draft-odd-even-partitions-v5.md', title='Odd-even partitions (draft v5)', stated={
         'Theorem 1': ['Theorem 243', 'Corollary 97'],
         'Theorem 2': ['Theorem 232', 'Theorem 233', 'Corollary 85', 'Theorem 234', 'Theorem 236', 'Corollary 91'],

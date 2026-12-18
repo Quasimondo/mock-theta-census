@@ -39,6 +39,12 @@ def typeset(text):
 
 SITE = "https://quasimondo.github.io/mock-theta-census/"
 META = {
+    "draft-irrationality-exponents-v1": {
+        "description": "Research announcement (draft): upper bounds for irrationality exponents at q = 1/b, b an integer with |b| >= 2. Euler's product prod(1 - b^-n): 41 pi^2/(21 pi^2 - 30) = 2.2828, against 7/3 (Bundschuh 1970). All seven third-order mock theta functions of Ramanujan and Watson: 3 for f, phi, psi, nu, omega and 168/53 for chi, rho. Cohen's sigma*: 2.8420; the false theta function Psi_3: 7/3; two q-series of Maass forms of Q(sqrt 2): 6.5038. Method: Pade approximants of Matala-aho and Vaananen, iterated q-difference equations, and division by common cyclotomic factors (Krisman), with new sources of such factors. Proofs written by AI models, rechecked by a second model, not verified by a mathematician.",
+        "keywords": "irrationality exponent, irrationality measure, Euler product, q-Pochhammer symbol, partition generating function, mock theta functions, third-order mock theta functions, Ramanujan, false theta functions, q-series, Pade approximation, q-difference equations, cyclotomic polynomials, Eisenstein integers, Maass forms, Diophantine approximation",
+        "author": "Mario Klingemann",
+        "date": "2026-12-18",
+    },
     "draft-zfamily-v9": {
         "description": "Research announcement (draft): the two-variable q-series F(z,y;q) = sum z^n q^(n(n+1)/2) (y;q)_n contains Ramanujan's fifth-order mock theta functions; an exact formula by state integrals of Faddeev's quantum dilogarithm, growth at roots of unity given by the volume of an ideal tetrahedron, the growth along the radius at every root of unity (a threshold at odd order, a finite limit at even order), the classical transformation laws at z = 1, and a matrix-valued holomorphic quantum modular form with Jacobi variables. Proofs written by AI models, not yet verified by a mathematician.",
         "keywords": "mock theta functions, fifth-order mock theta functions, Ramanujan, state integrals, Faddeev quantum dilogarithm, Nahm sums, quantum modular forms, holomorphic quantum modular forms, Jacobi variable, Mordell integral, false theta functions, ideal tetrahedron, Bloch-Wigner dilogarithm, volume conjecture, resurgence, radial limits at roots of unity",
