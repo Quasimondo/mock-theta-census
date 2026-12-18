@@ -1,0 +1,57 @@
+=== Check 1: Exact symbolic identities (Lemma P318) in Q(x, q) ===
+  PASS: Both exact polynomial identities verified symbolically for m = 1..6.
+
+=== Check 2: Four-way identity (Theorem 250) + shift eq + Kang cancellation ===
+  m = 1..12 (all primitive roots, 3 complex x):
+    max |G_m - F_tail/F_fwd/F_Sch| = 3.0199e-58
+    max |shift residual|           = 1.0602e-58
+    max |Kang 3-term sum|          = 1.9482e-58
+    max |G_{3k} - G_{3k,reduced}| = 1.6799e-58
+  PASS: All four-way, shift, Kang, and 3k-reduction checks < 1e-35.
+
+=== Check 3: Corrected Conjecture 2.8 & counterexamples to printed misprint ===
+  Corrected Conj 2.8 over k = 1..8, all primitive q, all x = q^r: max err = 4.9493e-58
+  Counterexample k=2, q=x=zeta_6:
+    printed LHS = (-1.5 - 0.866025403784j) (= -1 - zeta_6)
+    corrected   = (-1.0 - 1.32401093744e-60j) (= -1)
+    RHS         = (-1.0 + 0.0j) (= -1)
+    |printed - RHS| = 1.0
+  Min |printed LHS - RHS| at x = q = zeta_{3k} for k = 2..8: 1.0
+  PASS: Corrected Conjecture 2.8 holds; printed misprint fails for every k = 2..8.
+
+=== Check 4: Exact Lemma 3.6 decomposition (both eps = +-1; checks (q)_inf^2) ===
+  eps=+1: |g3 - (tail + AL + M)| = 2.6809e-40 | with printed (q)_inf: 7.1937
+  eps=-1: |g3 - (tail + AL + M)| = 2.6809e-40 | with printed (q)_inf: 2.6394
+  PASS: Exact eq. (7) holds for both eps = +-1; Lemma 3.6 needs (q)_inf^2.
+
+=== Check 5: Unified radial limit (Theorem 251) in Jang-Lobrich's open 3|k' cases ===
+
+  Case: 3|k', odd k'=3, hB'=1 odd (eps=+1), A=2, B=5, alpha=1/10
+    k'=3, B'=1, eps=+1, ||alpha||=0.1, G_{k'}=(-1.25180667036 - 1.58230714766j)
+    t=0.01: |g3-M-G|=0.72624, |AL|=0.051156, obs_rate=-0.067773 <= -0.066667, |M|=11.803
+    t=0.004: |g3-M-G|=0.44313, |AL|=0.00033625, obs_rate=-0.07293 <= -0.066667, |M|=44.442
+    t=0.002: |g3-M-G|=0.27728, |AL|=7.5692e-8, obs_rate=-0.074759 <= -0.066667, |M|=270.35
+    t=1.0e-5: |tail - G_{k'}| = 0.0019832 (ratio to prev: 0.007152)
+
+  Case: 3|k', odd k'=3, hB'=2 even (eps=-1), A=5>B=2, alpha=9/10
+    k'=3, B'=2, eps=-1, ||alpha||=0.1, G_{k'}=(-1.80901699437 - 1.40125853844j)
+    t=0.02: |g3-M-G|=0.932, |AL|=0.013391, obs_rate=-0.078663 <= -0.066667, |M|=11.983
+    t=0.008: |g3-M-G|=0.52977, |AL|=1.8926e-5, obs_rate=-0.079334 <= -0.066667, |M|=64.991
+    t=0.004: |g3-M-G|=0.31621, |AL|=4.6787e-10, obs_rate=-0.07836 <= -0.066667, |M|=598.16
+    t=2.0e-5: |tail - G_{k'}| = 0.0020613 (ratio to prev: 0.006519)
+
+  Case: 3|k', even k'=6, hB'=1 odd (eps=+1), A=4>B=3, alpha=1/12
+    k'=6, B'=1, eps=+1, ||alpha||=0.083333, G_{k'}=(-2.40682636856 - 1.40791541353j)
+    t=0.004: |g3-M-G|=0.65346, |AL|=0.016833, obs_rate=-0.089389 <= -0.083333, |M|=24.006
+    t=0.002: |g3-M-G|=0.42935, |AL|=0.00026257, obs_rate=-0.090222 <= -0.083333, |M|=88.293
+    t=0.001: |g3-M-G|=0.26072, |AL|=6.7283e-8, obs_rate=-0.090356 <= -0.083333, |M|=839.85
+    t=5.0e-6: |tail - G_{k'}| = 0.0017458 (ratio to prev: 0.006696)
+
+  Case: 3|k', odd k'=3, A=0, B=1, alpha=4/25 (near 1/6)
+    k'=3, B'=1, eps=+1, ||alpha||=0.16, G_{k'}=(-8.52590955244 - 21.8297104999j)
+    t=0.02: |g3-M-G|=19.383, |AL|=0.056071, obs_rate=-0.026273 <= -0.0066667, |M|=10.375
+    t=0.01: |g3-M-G|=17.845, |AL|=0.0016884, obs_rate=-0.029107 <= -0.0066667, |M|=14.895
+    t=0.005: |g3-M-G|=15.928, |AL|=1.4559e-6, obs_rate=-0.030639 <= -0.0066667, |M|=21.695
+    t=2.5e-5: |tail - G_{k'}| = 0.91144 (ratio to prev: 0.05722)
+
+ALL 5 CHECKS PASSED in 30.93s.
