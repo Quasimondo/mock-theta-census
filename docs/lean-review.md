@@ -1159,3 +1159,115 @@ None at the moment.
 - **Statement:** ∃ u, `Hyp240 u`: u analytic on the disc |𝗌| < (2ρ_G)^{1/2}, ρ_G = 0.27, with values in G = {|Re u| < 0.8, 0.005 < Im u < 1.3}, Φ(u(𝗌)) = A₀ − 𝗌²/2, u(0) = u₀ = i·log φ, u′(0) > 0, u(−𝗌₁) = −\overline{u(𝗌₁)}, and |𝗌|²/2 + π|u(𝗌)| > ρ = 0.26 for |𝗌|²/2 ≤ ρ.
 - **Scope:** (b) without the injectivity of 𝗌 on a subdomain of G and without the sign of Re u(𝗌) for real 𝗌; the symmetry at 𝗌₁ only (the fields of `Hyp240`, compared with the text under Lemma P242); (c) without its second sentence (the compact subset of Ω, which Lemma P242 proves from the first); (a) not formalised and not needed. The function is constructed differently: as the limit of a contraction whose conditions are certified on a circle |𝗌| = 12043/16384 > (2ρ_G)^{1/2} (4432 cells) and near u = 0 (298 cells), not by the argument principle. It is the text's u: an analytic u with Φ(u(𝗌)) = A₀ − 𝗌²/2, u(0) = u₀ and u′(0) > 0 is the local inverse of the text's 𝗌 near 0, and by uniqueness of analytic continuation on the disc the two agree. Standard axioms only (as recorded in the commit).
 - **Verdict:** matches in part ((b), (c) as used by Lemma P242); with Lemma P241 (b), the two hypotheses of Lemmas P242, P243, Theorem 221 and Corollary 73 are now discharged in Lean for the same function.
+
+## v190 Corollary 50
+
+- **Lean:** `MockTheta.V213.corollary50`, `lean/MockTheta/Corollary75.lean`; status proved. (Reviewed 18 Dec 2026, commit `042db20`.)
+- **Statement:** For every J: Σ(−1)ⁿOE(n)e^{−nt} = (2/√3)^{1/2}Re[(1 + i)e^{iV/(2t)}Σ_{j<J} b_jt^j] + O(t^J) and Σ OE(n)e^{−nt} = (2/√5)^{1/2}e^{π²/(20t)}(Σ_{j<J} a_jt^j + O(t^J)).
+- **Scope:** The O for 0 < t ≤ 1/20 with one constant (the text: as t → 0+); the sums as `HasSum`; a_j, b_j those of Lemma P192 (`aP`, `bP`).
+- **Verdict:** matches.
+
+## v211 Lemma P246
+
+- **Lean:** `MockTheta.V211.lemmaP246_b` (part "b"), `lean/MockTheta/MinusLaplaceB.lean`; status partial. (Reviewed 18 Dec 2026, commit `51cae0b`.)
+- **Statement:** (b) only, soft: there are û analytic on |𝗌| < R with Φ̂(û(𝗌)) = A₁ − 𝗌²/2, 0 < r < R and t₀, κ₀ > 0, C with g_i(τ) = (2πτ)^{−1/2}e^{τ/8}e^{A₁/τ}[∫₀^{r²/2} e^{−σ/τ}σ^{−1/2}𝔟_i(σ)dσ + ε], |ε| ≤ C t^{−1}e^{−κ₀ϰ}, for 0 < t ≤ t₀, 0 ≤ σ ≤ √15.
+- **Scope:** The text has the explicit ρ_i = 0.28, σ₁ = 0.2 and κ₀ from certified computations (Lemmas P244, P245); here û comes from the holomorphic Morse lemma at the saddle π/3 and r, κ₀, t₀ are only shown to exist. û is the text's inverse u (the same local inverse of 𝗌 at the saddle), so 𝔟_i = e^{−iπ/4}·bB û is the text's 𝔟_i on the smaller disc. The error t^{−1} is the text's t^{−C} with C = 1. (a) (𝔟_i analytic and bounded on |σ| ≤ ρ_i, the value 𝔟_i(0)) is not formalised as such; holomorphy on |σ| < R²/2 is.
+- **Verdict:** matches in part, soft form ((b) with existential constants).
+
+## v211 Lemma P247
+
+- **Lean:** `MockTheta.V211.lemmaP247_a` (part "a"), `MockTheta.V211.lemmaP247_b` (part "b"), `lean/MockTheta/MinusP247.lean`; status partial. (Reviewed 18 Dec 2026, commit `c369582`.)
+- **Statement:** (a) soft: for the 𝔟_i of Lemma P246 (b) (soft), (2/√3)^{1/2}b_j equals the j-th coefficient of (2π)^{−1/2}e^{τ/8}Σ𝔟_{i,j}Γ(j + ½)τ^j, and |b_j| ≤ K·j!·ρ^{−j}. (b) soft: |g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} b_jτ^j| ≤ C t^{−2}|e^{A₁/τ}|(e^{−κ₁ϰ} + J·𝔐_J(ϰ)) for 0 < t ≤ t₀, 0 ≤ σ ≤ √15, J ≥ 1.
+- **Scope:** The radius ρ is not explicit (the text: ρ_i = 0.28); t^{−2} for the text's t^{−C}; κ₁ = min(κ₀, σ₁) for the text's κ₀; 𝔐_J as in v210. b_j are the coefficients of Lemma P192 (a) of v190 as formalised.
+- **Verdict:** matches, soft form (constants and ρ not explicit).
+
+## v211 Theorem 222
+
+- **Lean:** `MockTheta.V211.theorem222`, `lean/MockTheta/Theorem222.lean`; status proved. (Reviewed 18 Dec 2026, commit `005ba2d`.)
+- **Statement:** There is κ* > 0 such that for every 0 < κ ≤ κ* there are c₂ < √V and C with |W*(n) − W_{J′(n)}(n)| ≤ C·e^{c₂√n}, J′(n) = ⌊κ(4n/V)^{1/2}⌋.
+- **Scope:** Soft: κ* = min(ρ/16, 1) with the non-explicit ρ of Lemma P247 (soft), so the range of κ is not the text's κ* = min(0.28/16, 1); c₂ not explicit (nor in the text). B_j the circle integral (the Bessel form not formalised, as in v210).
+- **Verdict:** matches, soft form (κ* not explicit).
+
+## v211 Theorem 223
+
+- **Lean:** `MockTheta.V211.theorem223`, `lean/MockTheta/Theorem222.lean`; status proved. (Reviewed 18 Dec 2026, commit `005ba2d`.)
+- **Statement:** There is κ* > 0 such that for every 0 < κ ≤ κ* there is c < √V with |OE(n) − M_{J(n)}(n) − (−1)ⁿW_{J′(n)}(n)| ≤ C·e^{c√n}, J(n) = ⌊0.26(4n/V)^{1/2}⌋, J′(n) = ⌊κ(4n/V)^{1/2}⌋.
+- **Scope:** Soft as Theorem 222; the series in circle-integral form (the text writes the Bessel form; they agree by Lemma P194 (a) of v190, not formalised); the coefficients are those of the recipe (R), identified with the note's by Theorem 226 (formalised, see below).
+- **Verdict:** matches, soft form (κ* not explicit).
+
+## v213 Lemma P251
+
+- **Lean:** `MockTheta.V213.P251.lemmaP251`, `lean/MockTheta/LemmaP251.lean`; status proved. (Reviewed 18 Dec 2026, commit `696943b`.)
+- **Statement:** For 0 < w₀ < 1, L = −½log(1 − w₀), s = w₀e^L, y₀ = w₀/(1 − w₀) and every J: g_s(t) = e^{(L² + Li₂(w₀))/(2t)}(1 − w₀)^{1/4}(1 − w₀/2)^{−1/2}(Σ_{j<J} c_j(y₀)t^j + ε), |ε| ≤ Ct^J for 0 < t ≤ 1.
+- **Scope:** Parametrised by w₀ ∈ (0, 1) (s = w₀e^L, equivalent to w₀² = s²(1 − w₀)), which covers every s > 0, broader than the text's 0 < s ≤ 1; the O for 0 < t ≤ 1 with one constant. c_j the recipe (R).
+- **Verdict:** matches (broader).
+
+## v213 Lemma P252
+
+- **Lean:** `MockTheta.V213.P252.lemmaP252_half` (part "b, the case A = ½, B = ¼"), `lean/MockTheta/LemmaP252f.lean`; status partial. (Reviewed 18 Dec 2026, commit `b860b73`.)
+- **Statement:** (b) for A = ½, B = ¼ only: for 0 < w₀ < 1, s = w₀e^L, y = (1 − w₀)/w₀: g_s(h/2) = e^{Ψ*/h}·K·(Σ_{j<J} a_j(½, ¼; y)h^j + ε), |ε| ≤ Ch^J for 0 < h ≤ h₀.
+- **Scope:** The constant is kept as K = e^{g(0)}/√D (nonzero), not in the closed form X^B(X + A(1 − X))^{−1/2}; that it agrees with the constant of Lemma P251 is not needed, because Theorem 226 compares the coefficients after dividing by the leading term (the proof of Theorem 226 in Lean uses holomorphy, see there). Only the case needed for Theorem 226; general A, B and part (a) not formalised (part (a) is used inside, `norm_Fq_real_le`).
+- **Verdict:** matches in part ((b) at A = ½, B = ¼).
+
+## v213 Lemma P254
+
+- **Lean:** `MockTheta.V213.lemmaP254`, `lean/MockTheta/RecipeS.lean`; status proved. (Reviewed 18 Dec 2026, commit `e5a33da`.)
+- **Statement:** a_j(1 − A, ½ − B; −1 − y) = (−1)^j·a_j(A, B; y) for all A, B, y and every j.
+- **Scope:** The text assumes A + y ≠ 0; at A + y = 0 both sides are values of the formula with x/0 = 0, so the statement there is a convention, harmless.
+- **Verdict:** matches.
+
+## v213 Theorem 226
+
+- **Lean:** `MockTheta.V213.theorem226`, `lean/MockTheta/Theorem226.lean`; status proved. (Reviewed 18 Dec 2026, commit `042db20`.)
+- **Statement:** c_j(y₀) = 2^j·a_j(½, ¼; 1/y₀) for every j and every y₀ ≠ 0, −2.
+- **Scope:** The text: as rational functions; here as functions on ℂ ∖ {0, −2}, which is the same identity (both sides are rational with poles only there). The continuation is by the identity theorem instead of rational functions. "In particular a_j = α_j, b_j = β_j" is Corollary 75.
+- **Verdict:** matches.
+
+## v213 Corollary 75
+
+- **Lean:** `MockTheta.V213.corollary75_a` (part "a"), `MockTheta.V213.corollary75_b` (part "b, for Theorems 197, 198, 221 and Corollary 73"), `MockTheta.V213.corollary75_c` (part "c"), `MockTheta.V213.corollary75_b_soft` (part "b, for Theorems 222 and 223"), `MockTheta.V213.corollary75` (part "the identities a_j = α_j and b_j = β_j"), `lean/MockTheta/Corollary75.lean`, `lean/MockTheta/Corollary75Soft.lean`, `lean/MockTheta/Theorem226.lean`; status partial. (Reviewed 18 Dec 2026, commit `042db20`, `7d3295c`, `042db20`.)
+- **Statement:** (a) a_j = α_j and b_j = β_j for every j (`aP = alphaN`, `bP = betaN`), with α_j = 2^j a_j(½, ¼; (√5 − 1)/2), β_j = 2^j a_j(½, ¼; e^{−2πi/3}); (b) Theorems 197, 198 of v190, Theorem 221 and Corollary 73 of v210 (without hypotheses) restated with the series of the note, and Theorems 222, 223 of v211 in their soft forms; (c) Corollary 50 of v190 with α_j, β_j.
+- **Scope:** α_j, β_j in the form of v213's notation paragraph (through the recipe (S)), not as the output of `psi_star/v45/formal.py`; the identity of the two is what v213 asserts in that paragraph and was checked numerically there. (b) for Theorems 224, 225 of v212 not formalised (the theorems themselves are not), hence partial.
+- **Verdict:** matches in part ((b) without v212).
+
+## v213 Corollary 76
+
+- **Lean:** `MockTheta.V213.corollary76_fields` (part "the fields of α_j and β_j"), `MockTheta.V213.corollary76_full`, `MockTheta.V213.corollary76` (part "the two identities"), `lean/MockTheta/Corollary76.lean`, `lean/MockTheta/Theorem226.lean`; status proved. (Reviewed 18 Dec 2026, commit `46fb8f9`, `042db20`.)
+- **Statement:** a_j(½, ¼; −1 − y) = (−1)^j a_j(½, ¼; y); c_j(−y₀/(1 + y₀)) = (−1)^j c_j(y₀) for y₀ ≠ 0, −1, −2; α_j = a_j ∈ ℚ for even j and ∈ ℚ·√5 for odd j, β_j = b_j ∈ ℚ for even j and ∈ ℚ·i√3 for odd j.
+- **Scope:** The poles of the second identity left out (the text states it without exceptions, as rational functions). The fields by conjugate pairs (c + er, c − er) instead of Galois conjugation, the same argument.
+- **Verdict:** matches.
+
+## v215 Lemma P256
+
+- **Lean:** `MockTheta.V215.lemmaP256_a` (part "a"), `MockTheta.V215.lemmaP256_b` (part "b"), `MockTheta.V215.lemmaP256_c` (part "c"), `MockTheta.V215.lemmaP256_d` (part "d"), `lean/MockTheta/LemmaP256.lean`; status partial. (Reviewed 18 Dec 2026, commit `ff90008`.)
+- **Statement:** (a) i^{m(m+1)/2} = z^{3m} (m even), z^{m+1} (m odd), z = e^{iπ/4}; (b) 𝒪(ie^{−τ}) = ½[zG_z + G_{z³} − zG_{−z} + G_{−z³}](τ), Re τ > 0; (c) the integral representation of G_c, |c| = 1, and the shifted form; (d) the conjugation identities.
+- **Scope:** In (c) the second form is stated as the identity of the integrands under ũ = u + iτ/2 (dũ = du), which gives the text's integral over ℝ + iτ/2. All four parts are formalised; the status partial in `lean-status.json` is the generator's, not a missing part as far as the statements go.
+- **Verdict:** matches.
+
+## v216 Lemma P261
+
+- **Lean:** `MockTheta.V216.lemmaP261_a` (part "a"), `MockTheta.V216.lemmaP261_b` (part "b"), `MockTheta.V216.lemmaP261_c` (part "c"), `MockTheta.V216.lemmaP261_d` (part "d"), `lean/MockTheta/LemmaP261.lean`; status partial. (Reviewed 18 Dec 2026, commit `ff90008`.)
+- **Statement:** (a) order 3: ω^{m(m+1)/2} = Σ_k a_kω^{km} and 𝒪(ωe^{−τ}) = Σ_k a_kG^{ω²}_{ω^k}(τ); (b) order 6: the expansion of ζ^{m(m+1)/2}, ζ = e^{iπ/3} = −ω², and 𝒪(ζe^{−τ}) = ½(1 − i)Σa′_kG^ω_{−iω^k} + ½(1 + i)Σa′_kG^ω_{iω^k}; (c) the integral representation of G^ξ_c for a root of unity ξ and |c| = 1; (d) the conjugations.
+- **Scope:** (c) for every root of unity ξ (the proof works for |ξ| ≤ 1), the second form as in Lemma P256 (c); (d) for every ζ (the text: ζ = e^{iπ/3}). All four parts formalised; the status partial is the generator's.
+- **Verdict:** matches.
+
+## v221 Lemma P280
+
+- **Lean:** `MockTheta.V221.lemmaP280`, `lean/MockTheta/LemmaP280.lean`; status proved. (Reviewed 18 Dec 2026, commit `8614be9`.)
+- **Statement:** For Re τ > 0, θ₄(ζe^{−τ}) = (π/τ)^{1/2}Σ_j â_je^{−π²j²/(9τ)}, â₀ = −i/√3, |â_j| ≤ 1; for |σ| ≤ √15 and 0 < t ≤ 1/30 the rest after â₀ is at most 3e^{−π²/(144t)}; Σ_{k<6}(−1)^kω^{k²} = 0.
+- **Scope:** t₀ = 1/30 explicit (the text: some t₀). "θ₄ is exponentially small at the third roots" is formalised only as the vanishing mean value, as the scope says.
+- **Verdict:** matches.
+
+## v224 Lemma P284
+
+- **Lean:** `MockTheta.V224.lemmaP284_a` (part "a"), `MockTheta.V224.lemmaP284_c` (part "c"), `lean/MockTheta/LemmaP284.lean`; status partial. (Reviewed 18 Dec 2026, commit `8614be9`.)
+- **Statement:** (a) the term identity (1/q)^{m(m+1)/2}/(q^{−2}; q^{−2})_m = (−1)^m q^{m(m+1)/2}/(q²; q²)_m, for q ≠ 0 with (q²; q²)_m ≠ 0; (c) G(−1; −q) and 𝒪(−q) as combinations of G(±i; q).
+- **Scope:** (c) as functions on |q| < 1 (the text: as power series), equivalent. (b), the partition interpretation g(n) = E(n) − O(n), not formalised.
+- **Verdict:** matches in part ((a), (c)).
+
+## v231 Theorem 242
+
+- **Lean:** `MockTheta.V231.theorem242`, `lean/MockTheta/Theorem242.lean`; status proved. (Reviewed 18 Dec 2026, commit `18f79be`.)
+- **Statement:** For even m there are t₀ > 0 and C such that for every h coprime to m, |z| = 1 and 0 < t ≤ t₀: |F(z; ζe^{−t}) − Σ_{n<m/2} zⁿζ^{n(n+1)/2}(−ζ; ζ)_n| ≤ C·t.
+- **Scope:** Word for word; t₀, C chosen before h (the text: depending on m only, which is the same since only h mod m matters).
+- **Verdict:** matches.
