@@ -1271,3 +1271,17 @@ None at the moment.
 - **Statement:** For even m there are t₀ > 0 and C such that for every h coprime to m, |z| = 1 and 0 < t ≤ t₀: |F(z; ζe^{−t}) − Σ_{n<m/2} zⁿζ^{n(n+1)/2}(−ζ; ζ)_n| ≤ C·t.
 - **Scope:** Word for word; t₀, C chosen before h (the text: depending on m only, which is the same since only h mod m matters).
 - **Verdict:** matches.
+
+## v212 Theorem 224
+
+- **Lean:** `MockTheta.V211.wstar_cut`, `lean/MockTheta/Theorem225.lean`; status partial. (Reviewed 18 Dec 2026, commit `0227d2a`.)
+- **Statement:** |W*(n) − W_{J′(n)}(n)| ≤ C·e^{0.994√n} for n ≥ N, J′(n) = ⌊√n/4⌋.
+- **Scope:** the exponent 0.994 in place of the text's 0.9·√V = 0.9067 (with a power n^C); the proof uses an explicit Morse map (ρ = 0.16, κ₁ ≥ 0.0188, `MinusMorseX.lean`) instead of the computer-assisted Lemma P248 (ρ_i = 0.28), which gives the weaker exponent; 0.994 is what Theorem 225 needs. W*, W_J and b_j as in Theorem 222 (circle-integral form of B_j). C, N not explicit (nor in the text).
+- **Verdict:** matches in part (weaker exponent, enough for Theorem 225).
+
+## v212 Theorem 225
+
+- **Lean:** `MockTheta.V211.theorem225`, `lean/MockTheta/Theorem225.lean`; status proved. (Reviewed 18 Dec 2026, commit `0227d2a`.)
+- **Statement:** |OE(n) − M_{J(n)}(n) − (−1)ⁿW_{J′(n)}(n)| ≤ C·e^{0.994√n} for n ≥ N, with J(n) = ⌊0.26(4n/V)^{1/2}⌋ and J′(n) = ⌊√n/4⌋.
+- **Scope:** the cuts are the text's (J(n) is the text's own definition; its ⌊0.5162√n⌋ is the rounded form, as the text says); the exponent 0.994 as in the text. The two series in circle-integral form (the text writes the Bessel form; they agree by Lemma P194 (a) of v190, not formalised); the coefficients those of the recipe (R), equal to α_j, β_j of the note by Theorem 226 (formalised, reviewed 18 Dec). Proof: `corollary73_a_final` and `wstar_cut`, so no hypotheses.
+- **Verdict:** matches.
