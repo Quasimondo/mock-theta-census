@@ -17,3 +17,4 @@ Verification script for [`docs/addendum-v238.md`](../../docs/addendum-v238.md) (
 ```bash
 python psi_star/v238/g3_radial_limits.py
 ```
+- `check_v238.py` (Claude Opus, 18 Dec 2026): independent check; output in `run_log_check_v238.txt`.

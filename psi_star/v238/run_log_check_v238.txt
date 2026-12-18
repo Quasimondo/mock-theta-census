@@ -1,0 +1,23 @@
+A. Lemma P318
+PASS P318 (a), (b) at 30 random (x, q), m <= 10: 3.9e-40
+B. Lemma P317, Theorem 250
+PASS P317 (b) the shift equation and (c) the cube-root sum at all 72 primitive q of order <= 15: 8.4e-38, 1.7e-39
+PASS Theorem 250: G = F^tail = F^fwd = F^Sch at the same points: 2.6e-38
+PASS Theorem 250: N_m vanishes at every root of 1 + x^m: 5.5e-38
+C. Corollary 102
+PASS Corollary 102 (a): (3.1) = G_{3k} at random x, k <= 6, all primitive q: 2.7e-39
+PASS Corollary 102 (b): corrected (3.2) at every x^{3k} = 1, k <= 6 (and the printed form at k = 1); (3.3) for all m <= 12: 1.8e-38, 3.2e-38
+PASS Corollary 102 (c): at k = 2, q = x = zeta_6 the printed left side is -1 - zeta_6, the right side -1; the printed form fails somewhere for each k = 2..6 (largest miss 5.18)
+D. Lemma P319 (a)
+PASS P319 (a): (4.3) at two generic (X, Q), both signs, own series for g3, j, (Q;Q), AL: 4.4e-39
+PASS errata item 14, Lemma 3.6: with (q)_inf in place of (q)_inf^2 the decomposition fails (miss 3.704)
+E. Theorem 251 and the sign
+   cases (a, b, A, B, h, k; k', B', alpha): [((1, 5, 1, 3, 1, 9), 3, 1, '14/15'), ((2, 5, 5, 2, 11, 12), 6, 1, '9/10'), ((1, 5, 5, 3, 8, 9), 3, 1, '14/15')]
+   (1, 5, 1, 3, 1, 9) k'=3 eps=+1 alpha=14/15: |g3 - M^eps - G_{k'}(X0; Q0)| at k'^2 B t = 0.08, 0.04, 0.02: 0.0867, 0.0469, 0.0245
+   (2, 5, 5, 2, 11, 12) k'=6 eps=+1 alpha=9/10: |g3 - M^eps - G_{k'}(X0; Q0)| at k'^2 B t = 0.08, 0.04, 0.02: 0.412, 0.235, 0.127
+   (1, 5, 5, 3, 8, 9) k'=3 eps=-1 alpha=14/15: |g3 - M^eps - G_{k'}(X0; Q0)| at k'^2 B t = 0.08, 0.04, 0.02: 0.101, 0.0543, 0.0283
+PASS Theorem 251 at 3 new cases with 3 | k' and ||alpha|| < 1/6, both parities of hB': the distance to G_{k'}(X0; Q0) halves with each halving of t (O(t) convergence)
+   with the other sign (+1) where eps = -1: ['2.48e+4; 5.79e+7; 2.21e+14']
+PASS Remark 2: with the sign +1 at k' odd, hB' even, the difference does not tend to G_{k'} (the sign matters)
+
+11 of 11 checks passed
