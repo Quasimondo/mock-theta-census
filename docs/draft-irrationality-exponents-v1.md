@@ -178,9 +178,9 @@ Proved, in the sense of the status note: Theorems 1 to 4. The second model (Clau
 ## References
 
 - [ADH] G. E. Andrews, F. J. Dyson, D. Hickerson, Partitions and indefinite quadratic forms, Invent. Math. 91 (1988) 391–407.
-- [B] P. Bundschuh, Invent. Math. 9 (1969/70) 175–184; quoted here from [LLM] and [LL].
+- [B] P. Bundschuh, Ein Satz über ganze Funktionen und Irrationalitätsaussagen, Invent. Math. 9 (1969/70) 175–184; not seen, quoted here from [LLM] and [LL].
 - [C] H. Cohen, q-identities for Maass waveforms, Invent. Math. 91 (1988) 409–422.
-- [CFLZ] D. Corson, D. Favero, K. Liesinger, S. Zubairy, Characters and q-series in $\mathbb{Q}(\sqrt2)$, J. Number Theory 107 (2004) 392–405 (reference from memory; the series is quoted from [LNR]).
+- [CFLZ] D. Corson, D. Favero, K. Liesinger, S. Zubairy, Characters and q-series in $\mathbb{Q}(\sqrt2)$, J. Number Theory 107 (2004) 392–405; not seen, the series is quoted from [LNR].
 - [K1] S. Krisman, Cyclotomic content of q-Padé approximants and the irrationality exponents of Ramanujan's $\sigma(1/b)$ and of the mock theta value $f(1/b)$, preprint, Hexagon 2612.01216v1, 11 December 2026.
 - [K2] S. Krisman, Cyclotomic content of Tschakaloff–Padé approximants and the irrationality exponents of $\theta_3(1/b)$, $\theta_4(1/b)$, $\psi(1/x)$, preprint, Hexagon 2612.01210v1, 11 December 2026 (abstract seen).
 - [KY] J. Koizumi, A. Yokoi, Apéry-type approximations and irrationality measures for certain q-series, arXiv:2608.26918 (2026; seen in summary only).
