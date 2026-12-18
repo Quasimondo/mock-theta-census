@@ -1,0 +1,23 @@
+[Check 1] Lemma P316 (a)-(c) across 28 fractions (odd 5|m <= 35, h == +-1 mod 5):
+  max |S_{m-1}(z^-1) - z*sqrt(5)| = 4.2669e-47
+  max |x*S_m'(z^-1)+m/sqrt(5) - S_{m-1}'(1)| = 4.8813e-46
+  max |S_{m-1}'(1) - sum formula| = 8.047e-46
+  max |A_tilde(z) - y*conj(A(1))|   = 1.1197e-47
+  max |z*dA/dz - formula|           = 1.2546e-45
+  max |modulus formula diff|        = 6.1736e-47
+[Check 2] Lemma P316 (d) m=5: S_4'(1; zeta) == zeta^-1 - 1 (exact); leading constant = 0.458829297521
+[Check 3] Theorem 249 complex asymptotic at 6 cusps (m^2*t = 0.016 and 0.008):
+  h/m= 1/ 5: |C_pred|=0.4588292975, rel_err(0.016)=0.0019149, rel_err(0.008)=0.00090037, ratio=2.1267
+  h/m= 4/ 5: |C_pred|=0.4588292975, rel_err(0.016)=0.0019149, rel_err(0.008)=0.00090037, ratio=2.1267
+  h/m= 1/15: |C_pred|=0.8201533184, rel_err(0.016)=0.0029651, rel_err(0.008)=0.0011082, ratio=2.6757
+  h/m= 4/15: |C_pred|=0.9359504405, rel_err(0.016)=0.0015884, rel_err(0.008)=0.00086632, ratio=1.8335
+  h/m= 1/25: |C_pred|=1.065201784, rel_err(0.016)=0.0059415, rel_err(0.008)=0.0011386, ratio=5.2185
+  h/m= 6/25: |C_pred|=1.106051288, rel_err(0.016)=0.0059517, rel_err(0.008)=0.0010262, ratio=5.7996
+[Check 4a] Observation M99 (a): S_{m-1}'(1; zeta) != 0 at all 136 fractions (odd 5|m <= 85, h == +-1 mod 5); min |.| = 1.175570505 at 1/5
+[Check 4b] Exact v_{p_5}(S_{m-1}'(1; zeta)) in F_5[z]/(Phi_m): {5: 1, 15: 1, 25: 9, 35: 1, 45: 1, 55: 1, 75: 9}
+[Check 5] Observation M99 (b) mirror F(e^{-t}; zeta*e^{-t}) at 5|m, h == +-2 (mod 5):
+  h/m= 2/ 5: |F|/(sqrt(t)*e^(pi^2/60T)) at 0.016, 0.008 = 0.61129462, 0.61207984
+  h/m= 2/15: |F|/(sqrt(t)*e^(pi^2/60T)) at 0.016, 0.008 = 1.0611179, 1.0637015
+  h/m= 7/15: |F|/(sqrt(t)*e^(pi^2/60T)) at 0.016, 0.008 = 0.91190206, 0.91777446
+
+ALL 5 CHECKS PASSED in 6.68s.
