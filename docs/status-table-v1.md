@@ -2858,7 +2858,7 @@ Check: no check note. In the consolidated documents: no.
 
 ### v240. addendum v240 (quasi-periodic rationality congruence modulo Φ_d^N: irrationality exponents μ ≤ 3 for Ramanujan's third-order mock theta values ψ(±1/b), φ(±1/b), ν(±1/b), μ ≤ 7/3 for the false theta value Ψ₃(1/b), and sharpened window bound 6.5585… for W₂(1/b) and L(1/b))
 
-Check: **not yet checked**. In the consolidated documents: no.
+Check: no check note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
