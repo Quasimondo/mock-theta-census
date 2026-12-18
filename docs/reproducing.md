@@ -250,6 +250,8 @@ cd ../v237 && python3 fixed_z_growth.py                       # F(zeta; zeta e^-
 cd ../v238 && python3 g3_radial_limits.py                    # g_3 at roots of unity: four finite formulas, Conjecture 2.8 of Jang-Loebrich, radial limits for 3 | k'; by Gemini (31 s)
 cd ../v239 && python3 cyclotomic_irrationality.py            # irrationality exponents of sigma*(1/b), Euler's product, W_2(1/b), L(1/b); by Gemini (10 s)
 cd ../v240 && python3 mock_theta_irrationality.py             # irrationality exponents: psi, phi, nu at +-1/b (3), Psi_3(1/b) (7/3), W_2 and L (6.5585); by Gemini (6 s)
+cd ../v241 && python3 v241_verify.py                         # S'_{m-1}(1; zeta) != 0 for 5 | m in characteristic 5; psi_0 at every root of unity; by Gemini (7 s)
+cd ../v242 && python3 g3_boundary_limits.py                  # g_3 at the cusps with ||alpha|| = 1/6: product formula on a Fermat curve, limit of g_3 - M/2; by Gemini (11 s)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

@@ -2873,7 +2873,7 @@ Check: no check note. In the consolidated documents: no.
 
 ### v241. addendum v241 (characteristic-5 proof of S'_{m-1}(1; ζ) ≠ 0 for all odd 5 | m, making v237 Theorem 249 unconditional, and complete radial asymptotic of Ramanujan's ψ₀(q) = q F(q; q) at every root of unity)
 
-Check: **not yet checked**. In the consolidated documents: no.
+Check: no check note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
@@ -2883,7 +2883,7 @@ Check: **not yet checked**. In the consolidated documents: no.
 
 ### v242. addendum v242 (complete resolution of the Jang–Löbrich boundary case ‖k'(a/b + Ah/k)‖ = 1/6 for radial limits of g₃ via a Fermat-curve product identity for Schneider's cyclic sum, closing Rhoades' Question 1.2 at every cusp in ℚ)
 
-Check: **not yet checked**. In the consolidated documents: no.
+Check: no check note. In the consolidated documents: no.
 
 | statement | status | label in the header | declared inputs | later | Lean |
 |---|---|---|---|---|---|
