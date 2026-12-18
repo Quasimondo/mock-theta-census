@@ -96,7 +96,7 @@ structure SaddleData where
   maps : MapsTo uh (ball 0 R) (ball w0 ρ1)
   phi : ∀ s ∈ ball (0 : ℂ) R, PhiW (uh s) = A1 - s ^ 2 / 2
   hd : 0 < d
-  hdρ : d ≤ ρ1 / 4
+  hdρ : d ≤ ρ1 / 2
   sp_norm : ‖sp‖ < R
   sm_norm : ‖sm‖ < R
   sp_eq : uh sp = w0 + d
@@ -202,8 +202,8 @@ theorem exists_saddleData : Nonempty SaddleData := by
   have hpl := (M.left _ hpd).2
   have hml := (M.left _ hmd).2
   refine ⟨⟨fun s ↦ w0 + M.U s, Rm, ρ1, d, (d : ℂ) * M.w d, -(d : ℂ) * M.w (-(d : ℂ)), hRm,
-    min_le_right _ _, hρ1, hcb, ?_, ?_, ?_, hd, min_le_right _ _, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_,
-    ?_, ?_⟩⟩
+    min_le_right _ _, hρ1, hcb, ?_, ?_, ?_, hd, (min_le_right _ _).trans (by linarith), ?_, ?_, ?_,
+    ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩⟩
   · exact (differentiableOn_const _).add (M.diff.mono hsub)
   · intro s hs
     have h := M.maps (hsub hs)
