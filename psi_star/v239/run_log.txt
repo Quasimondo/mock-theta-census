@@ -1,0 +1,48 @@
+=== Check 1: Lemma P320 — symbolic q-difference eq & Padé remainder for G_a(z; Q) ===
+  PASS: Lemma P320 (a) and (b) verified symbolically for M = 1, 2, 3.
+  PASS: Lemma P322 symbolic identities (Q_M(z;0,Q), S_{M,M}(r), palindromic S_{M,m}(r)) verified for M = 2, 3.
+
+=== Check 2: Exact series identities at b = 2, 3 ===
+  b=2: all four identities match to < 1e-220.
+  b=3: all four identities match to < 1e-220.
+  PASS: All four G_a(z; Q) specializations verified.
+
+=== Check 3: Theorem 252 (sigma*) & Theorem 253 (Euler (1/b; 1/b)_inf) ===
+
+  [Euler (1/b; 1/b)_inf = 1 - q G_0(q; q)] (base Q = q^1, b = 2):
+    M= 4, k= 6: D= 75, E=110, deg(g)= 19 (exact gcd!), log_b|B|=55.5644, -log_b|L|=56.0716, mu_obs=1.99096
+    M= 6, k= 9: D=156, E=226, deg(g)= 35 (exact gcd!), log_b|B|=121.275, -log_b|L|=106.481, mu_obs=2.13893
+    M= 8, k=12: D=266, E=383, deg(g)= 60 (exact gcd!), log_b|B|=206.159, -log_b|L|=178.624, mu_obs=2.15415
+    M=10, k=15: D=405, E=581, deg(g)= 90 (exact gcd!), log_b|B|=314.365, -log_b|L|=268.425, mu_obs=2.17115
+
+  [Cohen sigma*(1/b) = -2q G_0(q; q^2)] (base Q = q^2, b = 2):
+    M= 4, k= 6: D=140, E=205, deg(g)= 14 (exact gcd!), log_b|B|=128.178, -log_b|L|=76.6431, mu_obs=2.6724
+    M= 6, k= 9: D=297, E=430, deg(g)= 29 (exact gcd!), log_b|B|=270.427, -log_b|L|=159.396, mu_obs=2.69658
+    M= 8, k=12: D=512, E=737, deg(g)= 46 (exact gcd!), log_b|B|=469.441, -log_b|L|=267.382, mu_obs=2.7557
+    M=10, k=15: D=785, E=1126, deg(g)= 71 (exact gcd!), log_b|B|=717.491, -log_b|L|=408.332, mu_obs=2.75712
+
+  Theorem 252 constant: mu(sigma*(1/b))     <= 1025*pi^2/(525*pi^2 - 1622) = 2.842035191173551
+  Theorem 253 constant: mu((1/b; 1/b)_inf)  <= 41*pi^2/(21*pi^2 - 30)      = 2.282804450943181
+  PASS: Theorems 252 and 253 verified (exact gcd = proved cyclotomic divisor).
+
+=== Check 4: Theorem 254 — Q(sqrt(2)) companions W_2(1/b) and L(1/b) ===
+
+  [CFLZ W_2(1/b)] (a = -q^3, Q = q^2, b = 2):
+    M= 4: D=116, E=125, deg(g_prov)= 18 (g0=8, g1=10; exact gcd=26), -log_b|L|=27.68, mu_obs=4.4725
+    M= 6: D=246, E=259, deg(g_prov)= 38 (g0=18, g1=20; exact gcd=48), -log_b|L|=52.8599, mu_obs=4.877
+    M= 8: D=424, E=441, deg(g_prov)= 64 (g0=30, g1=34; exact gcd=90), -log_b|L|=84.1623, mu_obs=5.2256
+    M=10: D=650, E=671, deg(g_prov)= 92 (g0=46, g1=46; exact gcd=118), -log_b|L|=116.379, mu_obs=5.7553
+
+  [LNR  L(1/b)] (a = -q^4, Q = q^2, b = 2):
+    M= 4: D=121, E=129, deg(g_prov)= 18 (g0=8, g1=10; exact gcd=22), -log_b|L|=24.3161, mu_obs=5.2511
+    M= 6: D=253, E=265, deg(g_prov)= 36 (g0=16, g1=20; exact gcd=44), -log_b|L|=46.4565, mu_obs=5.676
+    M= 8: D=433, E=449, deg(g_prov)= 66 (g0=32, g1=34; exact gcd=78), -log_b|L|=81.1448, mu_obs=5.5171
+    M=10: D=661, E=681, deg(g_prov)= 94 (g0=48, g1=46; exact gcd=106), -log_b|L|=112.555, mu_obs=6.0387
+
+  Theorem 254 constant: mu(W_2(1/b)), mu(L(1/b)) <= 7.274724621191046
+
+=== Check 5: Planted rational control (sigma*(1/2) replaced by rational truncation) ===
+  Planted rational (8-term truncation of sigma*(1/2)) at M=10, k=15: log_2|B|=717.491, log_2|B*xi_rat - A|=638.744 (> 0, fails decay as required!)
+  PASS: Planted rational fails decay hypothesis cleanly.
+
+ALL 5 CHECKS PASSED in 9.81s.
