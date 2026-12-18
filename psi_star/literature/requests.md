@@ -75,3 +75,28 @@ request, the documented host and endpoints; a refusal looks the same with and wi
 between requests, default 1.1) and `--backoff` (first retry after a refusal, default 5 s,
 doubling up to 300 s); for unattended runs, e.g. `--wait 3`. Lists of runs that each lost requests are merged (`--merge CACHE1 CACHE2 --cache OUT`,
 which then reranks), so that what one run lost the other may supply; the header says so.
+
+## Hexagon (second source, from 18 Dec 2026)
+
+Hexagon (https://hexagonmath.org, beta; identifiers `hexagon:YYMM.NNNNN`, which look like
+arXiv ids but are not) is a repository of unrefereed mathematics, much of it written with AI;
+Semantic Scholar does not index it. Requests in `docs/search-requests.md` may add lines
+
+- `hexagon: <phrase>` (one phrase each; run through `search_works`)
+
+which any instance can run itself: the repository's `.mcp.json` registers Hexagon's public,
+read-only MCP server (`https://hexagonmath.org/mcp`, Streamable HTTP, no key, no login) as
+`hexagon`, with the tools `search_works(query, limit)`, `get_work(identifier)`,
+`get_source(identifier, path)` (the deposited TeX source: read it rather than the PDF) and
+`list_subjects(group)`. Without MCP the same data comes from the JSON API, `GET
+https://hexagonmath.org/api/v1/works?q=<phrase>&limit=<n>` (spec:
+`https://hexagonmath.org/api/v1/openapi.json`); PDFs are `https://hexagonmath.org/pdf/<id>`,
+saved to `papers/<id>.pdf` as Hexagon names them, and recorded in `docs/library.md` with the
+`hexagon:` prefix.
+
+The search is not ranked: it matches the phrase literally (at most 50 bytes) in identifier,
+title, abstract and contributor names, so search several short phrases ("mock theta",
+"Rogers-Ramanujan", "Appell-Lerch", "Hecke-type") rather than one long query; there are no
+recommendations or citations. robots.txt disallows `/search` and `/api/query`: do not
+automate those. Each record states whether a human claims authorship and how much of it a
+human has understood (`authorshipMode`, `humanUnderstanding`); give both in a triage.
