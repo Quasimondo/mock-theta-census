@@ -1,0 +1,40 @@
+A. Lemma P314
+PASS P314 (a): f1(z; zeta) summed term by term = 2z F_[m]/(2z^m - 1), odd m <= 21, |z| = 1 and 1.4: 3.9e-48
+   |f1(z; zeta e^-t) - f1(z; zeta)|/t at t = 2e-4 ... 2.5e-5: 164.8, 163.3, 162.5, 162.1 (steps shrink by 0.50)
+   |f1(z; zeta e^-t) - f1(z; zeta)|/t at t = 2e-4 ... 2.5e-5: 2135.7, 2318.5, 2429.5, 2491.6 (steps shrink by 0.56)
+PASS P314 (b): |f1(z; zeta e^{-t}) - f1(z; zeta)|/t converges (O(t)) at 2/9 (z = e(0.31)) and 3/11 (z = 1)
+B. Theorem 247 (b)
+   1/3 alpha=0.150: |F - lim|/t = 29.8, 6.58, 5.02; |B| = 1.2e-01 -> 2.0e-06
+   2/5 alpha=0.450: |F - lim|/t = 2.29, 2.27, 2.27; |B| = 1.4e-28 -> 4.3e-51
+   3/7 alpha=-0.300: |F - lim|/t = 9.44, 9.27, 9.19; |B| = 8.4e-12 -> 1.2e-47
+   4/9 alpha=0.500: |F - lim|/t = 9.16, 9.1, 9.06; |B| = 5.9e-35 -> 7.6e-51
+   5/11 alpha=0.200: |F - lim|/t = 147, 143, 142; |B| = 9.7e-04 -> 1.3e-16
+   1/1 alpha=0.370: |F - lim|/t = 0.142, 0.14, 0.14; |B| = 5.4e-19 -> 8.7e-52
+PASS Theorem 247 (b) at 6 new (h/m, alpha): F -> F_[m]/(1 - 2z^m) with error O(t), and B decreasing
+C. Lemma P315
+PASS P315 (a): B(x) = (pi/t)^{1/2} S D(-1/x) at 4 new points of H: 3.9e-61
+   7/15 m^2t=0.5: ratios 1.000407, 0.999093
+   7/15 m^2t=0.35: ratios 1.000285, 0.999365
+   11/15 m^2t=0.5: ratios 0.999963, 0.999981
+   11/15 m^2t=0.35: ratios 0.999974, 0.999987
+   3/25 m^2t=0.5: ratios 1.000147, 0.999673
+   3/25 m^2t=0.35: ratios 1.000103, 0.999771
+   14/25 m^2t=0.5: ratios 0.999987, 0.999993
+   14/25 m^2t=0.35: ratios 0.999991, 0.999995
+   12/35 m^2t=0.5: ratios 1.000075, 0.999833
+   12/35 m^2t=0.35: ratios 1.000052, 0.999883
+PASS P315 (c): all four decay laws at 5 new cusps, ratios within 1e-2 of 1
+D. Theorem 248
+   2/25: |psi1(zeta e^-t) + (.)_[m](zeta)|/t = 33.53, 33.59
+   13/25: |psi1(zeta e^-t) + (.)_[m](zeta)|/t = 41.82, 41.88
+   12/35: |psi1(zeta e^-t) + (.)_[m](zeta)|/t = 72.17, 72.31
+   1/25: |psi0(zeta e^-t) + (.)_[m](zeta)|/t = 31.89, 31.95
+   11/25: |psi0(zeta e^-t) + (.)_[m](zeta)|/t = 30.61, 30.67
+   16/35: |psi0(zeta e^-t) + (.)_[m](zeta)|/t = 68.17, 68.31
+PASS Theorem 248 (a): psi1 -> -(psi1)_[m] at h = +-2, psi0 -> -(psi0)_[m] at h = +-1, error O(t), m = 25, 35
+PASS Theorem 248 (b): F0(-w) = 1 + (phi0)_[m](w), F1(-w) = w^{-1}(phi1)_[m](w) at all primitive roots of odd order <= 25: 3.3e-48
+E. Corollary 101
+PASS Corollary 101 (a): phi0(-zeta^2) = (psi0)_[m](zeta), phi1(-zeta^2) = -zeta (psi1)_[m](zeta), all primitive roots of odd order <= 31: 3.0e-57
+PASS Corollary 101 (b): F0, chi0 at omega = zeta^2 (h = 1/25) and F1, chi1 (h = 2/25) tend to the stated limits with error O(t): 47.9, 48; 48.6, 48.7
+
+9 of 9 checks passed

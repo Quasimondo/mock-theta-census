@@ -1,0 +1,15 @@
+A. Lemma P316
+PASS P316 (a): N(1/zeta; zeta) = (-1/phi 0; zeta sqrt5 phi) at all 60 fractions, odd 5 | m <= 55, h = +-1: 9.1e-44
+PASS P316 (b): zeta^{-1} S'_m(1/zeta) + m/sqrt5 = S'_{m-1}(1) and the sum formula, same fractions: 2.2e-42, 6.9e-43
+PASS P316 (c): z dA/dz at z = zeta (numerical derivative of the amplitude) = the closed form, 4 fractions: 5.0e-49 (relative)
+PASS P316 (d): S'_4(1; e(1/5)) = zeta^{-1} - 1, modulus 2 sin(pi/5)
+B. Theorem 249
+   11/15: |F|/prediction at m^2t = 0.016, 0.008, 0.004: 1.001569, 0.999163, 0.999581
+   14/25: |F|/prediction at m^2t = 0.016, 0.008, 0.004: 1.002557, 0.999294, 0.999647
+   16/35: |F|/prediction at m^2t = 0.016, 0.008, 0.004: 0.996880, 0.999018, 0.999508
+   19/45: |F|/prediction at m^2t = 0.016, 0.008, 0.004: 1.006370, 0.999319, 0.999659
+PASS Theorem 249 at 4 cusps not used in v237: the ratio tends to 1 (within 2e-3 at m^2t = 0.004)
+C. Observation M99 (a)
+PASS M99 (a): S'_{m-1}(1; zeta) != 0 at all 290 fractions with odd 5 | m <= 125, h = +-1 (min modulus 1.175571)
+
+6 of 6 checks passed

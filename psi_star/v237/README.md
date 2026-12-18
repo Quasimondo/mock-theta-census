@@ -9,3 +9,4 @@ Script for `docs/addendum-v237.md`: radial growth of the fixed-z function F(ζ; 
 - Check 3 (Theorem 249): exact complex asymptotic of F(ζ; ζe^{−t}) at 6 cusps (1/5, 4/5, 1/15, 4/15, 1/25, 6/25) and m²t = 0.016, 0.008.
 - Check 4 (Observation M99 (a)): S_{m−1}′(1; ζ) ≠ 0 across all 136 fractions with odd 5 | m ≤ 85, h ≡ ±1 (mod 5), and exact 𝔭₅-adic valuations in 𝔽₅[z]/(Φ_m(z)) for m = 5, 15, 25, 35, 45, 55, 75.
 - Check 5 (Observation M99 (b)): mirror moving-z perturbation F(e^{−t}; ζe^{−t}) at 5 | m, h ≡ ±2 (mod 5) (h/m = 2/5, 2/15, 7/15).
+- `check_v237.py` (Claude Opus, 18 Dec 2026): independent check; output in `run_log_check_v237.txt`.

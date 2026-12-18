@@ -9,3 +9,4 @@ Script for `docs/addendum-v236.md`: antiquantum identities for the z-family F(z;
 - Check 3 (Lemma P315): exact S-law B(x) = (π/t)^{1/2}·𝒮·D(−1/x) at four points in ℍ; exact decay asymptotics 4(π/(mt))^{1/2}e^{−71π²/(60m²t)} for 2ψ₁ + f₁, 2ψ₀ + f₀ and 2(π/(mt))^{1/2}e^{−71π²/(120m²t)} for φ₀ + F₀(−q) − 1, φ₁ + qF₁(−q) at 5 | m.
 - Check 4 (Theorem 248): reversal identities F₀(−ω) = 1 + (φ₀)_{[m]}(ω), F₁(−ω) = ω⁻¹(φ₁)_{[m]}(ω) (all odd m ≤ 17), and antiquantum radial limits for ψ₁, ψ₀, φ₀, φ₁ at m = 5, 15.
 - Check 5 (Corollary 101): exact finite identities φ₀(−ζ²) = ½f₀(ζ) = (ψ₀)_{[m]}(ζ) and φ₁(−ζ²) = −(ζ/2)f₁(ζ) = −ζ(ψ₁)_{[m]}(ζ) for all primitive odd roots m ≤ 21, plus radial limits of F₀, χ₀, F₁, χ₁ at 5 | m.
+- `check_v236.py` (Claude Opus, 18 Dec 2026): independent check; output in `run_log_check_v236.txt`.

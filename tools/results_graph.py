@@ -405,7 +405,9 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      232: 'Odd-even partitions',
                      233: 'The z-family, roots of unity',
                      234: 'The z-family, roots of unity',
-                     235: 'The Maass forms of BLR, k = 1'}                                   # Conjecture 1 with the sharp exponent
+                     235: 'The Maass forms of BLR, k = 1',
+                     236: 'The z-family, roots of unity',
+                     237: 'The z-family, roots of unity'}                                   # Conjecture 1 with the sharp exponent
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:
