@@ -1,0 +1,20 @@
+[Check 1] Exact f0(2m+1) == psi0(2m+1) (n<1000): mismatches = 0
+[Check 1] Exact f1(2m)   == psi1(2m)   (n<1000): mismatches = 0
+[Check 2] psi0(2m+1) == [(q)_inf J_{2,10} theta4] (mod 4, m<500): mismatches = 0
+[Check 2] psi1(2m)   == [(q)_inf J_{4,10} theta4] (mod 4, m<500): mismatches = 0
+[Check 3] Exact theta4*(F0-1) == 5a^2-6b^2 sum (m<500): mismatches = 0
+[Check 3] Exact theta4*F1     == 5a^2-6b^2 sum (m<500): mismatches = 0
+[Check 4] Exact -F3(1,1;q) == sum(A0-B0)q^n (n<2000): mismatches = 0
+[Check 4] Exact +F1(1,1;q) == sum(A1-B1)q^n (n<2000): mismatches = 0
+[Check 4] Exact R0(60n-1), R1(60n+11) == (1/2)sum(15/d) (n<2000): mismatches = 0, 0
+[Check 5] (M0) psi0(n) == H(60n-1)  + 2*A0(60n-1)  (mod 4, 1<=n<10000): mismatches = 0
+[Check 5] (M1) psi1(n) == H(60n+11) + 2*B1(60n+11) (mod 4, 0<=n<10000): mismatches = 0
+[Check 6] Complete mod-4 classification (n <= 30000, 60,001 values): mismatches = 0
+          Case counts: {'omega>=3': 13146, '2a_0': 4502, '2a_2': 4411, '2b_0': 9602, '2b_2': 9926, '1_v3': 10, '1_odd': 18404}
+          Corollary 100 hits/mismatches:
+            (A) p == +-7,+-17 (mod 60), p||D, (D/p|p)=-1: 15119 hits, 0 mism
+            (B) 10 other non-11/59 classes, p||D, (D/p|p)=+1: 27736 hits, 0 mism
+            (C) p == 11,59 (mod 60), p||D, D/p!=sq, (D/p|p)=+1: 5356 hits, 0 mism
+            (D) any p with v_p(D) == 3 (mod 4): 249 hits, 0 mism
+
+ALL 6 CHECKS PASSED in 6.57s.
