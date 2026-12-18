@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a LaTeX version (amsart) of a draft announcement from its markdown source, and its PDF.
 
-Usage: python3 tools/draft_tex.py docs/draft-odd-even-partitions-v4.md
+Usage: python3 tools/draft_tex.py docs/draft-odd-even-partitions-v5.md
 Writes the .tex next to the .md and runs pdflatex twice (the .pdf next to it; auxiliary files in a temporary folder).
 
 The markdown source is the one of tools/draft_html.py: LaTeX formulas in $...$ and in fenced blocks ```math.

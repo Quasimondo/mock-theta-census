@@ -35,7 +35,7 @@
 
 \author{Mario Klingemann}
 
-\date{Draft v4, 17 December 2026}
+\date{Draft v5, 18 December 2026}
 
 \keywords{odd-even partitions, partitions with alternating parity, partition asymptotics, Nahm sums, asymptotics at roots of unity, circle method, Clausen function, volume of the ideal tetrahedron, state integrals, quantum dilogarithm, Ramanujan's lost notebook}
 
@@ -56,7 +56,7 @@ In one line:
 \section*{Authorship and status}
 Mario Klingemann (direction), with AI models: the mathematics and the text were produced by Claude Fable 5.2 (Anthropic); a second model, Claude Opus 5.5, reread every proof and recomputed the numbers with its own code; its reports are in the repository.
 
-\textbf{Status of this draft.} Theorems 1 and 2 have complete written proofs in the repository (the addenda named in §4), several of them computer-assisted (inequalities certified in ball arithmetic). Every addendum named here was rechecked by the second AI model with its own code, the last on 16 December 2026; no gap was found. A weaker form of Theorem 1, which contains the parity term to every fixed order, is formalised in Lean 4 and accepted by its kernel (§4, at the end); the sharp form of Theorem 1 and Theorem 2 are not. \textbf{No proof has been verified by a mathematician.} Conjecture 3 is open. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: \href{https://github.com/Quasimondo/mock-theta-census}{github.com/Quasimondo/mock-theta-census}.
+\textbf{Status of this draft.} Theorems 1 and 2 have complete written proofs in the repository (the addenda named in §4), several of them computer-assisted (inequalities certified in ball arithmetic). Every addendum named here was rechecked by the second AI model with its own code, the last on 16 December 2026; no gap was found. A weaker form of Theorem 1, with both series cut and an error \(O(e^{0.994\sqrt n})\), and the parity term to every fixed order are formalised in Lean 4 and accepted by its kernel (§4, at the end); the sharp form of Theorem 1 and Theorem 2 are not. \textbf{No proof has been verified by a mathematician.} Conjecture 3 is open. The search of the literature is partial, and nothing here is a claim of priority. Corrections are welcome: \href{https://github.com/Quasimondo/mock-theta-census}{github.com/Quasimondo/mock-theta-census}.
 
 
 \needspace{10\baselineskip}
@@ -244,7 +244,12 @@ In Theorem 1 the certified computations are the regions at \(q=-1\) (v212, v218)
 \[
 \mathrm{OE}(n)=M_{J(n)}(n)+(-1)^n\,W_K(n)+O\big(n^{-3/4-K/2}\,e^{\sqrt{\mathrm{Cl}_2\,n}}\big),
 \]
-in particular with the leading term \((\mathrm{Cl}_2/(6\pi^2))^{1/4}n^{-3/4}e^{\sqrt{\mathrm{Cl}_2 n}}\cos(\sqrt{\mathrm{Cl}_2 n}+3\pi/8)\) of §2 and the error \(O(n^{-5/4}e^{\sqrt{\mathrm{Cl}_2 n}})\); and with the whole contribution of the sector at \(q=-1\) (an integral over an arc) in the place of \(W_K\), the error is \(O(e^{0.994\sqrt n})\). These are Corollary 73 of v210 and the chain v189, v190, v210 behind it, from the definition of \(\mathrm{OE}(n)\) to the end (\href{https://github.com/Quasimondo/mock-theta-census/blob/main/lean/MockTheta/Corollary73Final.lean}{\texttt{lean/\allowbreak MockTheta/\allowbreak Corollary73Final.lean}}). The rechecking session compared each Lean statement with the text (\href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/lean-review.md}{\texttt{docs/\allowbreak lean-\allowbreak review.md}}). Three things are to be read with it. \(\mathrm{OE}(n)\) is defined there as the coefficient of \(\mathcal O(q)\); Andrews' generating function is taken as the definition, the partitions do not occur. The coefficients are defined as the Laplace coefficients at the two saddles, and \(B_j\) as an integral over a circle; that these are the numbers \(\alpha_j,\beta_j\) of §2 (v213) and the Bessel functions is not formalised. And the proofs of the two certified lemmas differ from the written ones (a contraction and the mean value theorem in the place of the argument principle). Not formalised: the error term of Theorem 1 with the term \(F_4\) (v215 to v218, v230, v232), the convergence of \(M\), and Theorem 2.
+in particular with the leading term \((\mathrm{Cl}_2/(6\pi^2))^{1/4}n^{-3/4}e^{\sqrt{\mathrm{Cl}_2 n}}\cos(\sqrt{\mathrm{Cl}_2 n}+3\pi/8)\) of §2 and the error \(O(n^{-5/4}e^{\sqrt{\mathrm{Cl}_2 n}})\). With both series cut, the second after \(J'(n)=\lfloor\sqrt n/4\rfloor\) terms,
+\[
+\mathrm{OE}(n)=M_{J(n)}(n)+(-1)^n\,W_{J'(n)}(n)+O\big(e^{0.994\sqrt n}\big).
+\]
+
+These are Corollary 73 of v210 and Theorem 225 of v212, with the chain v189, v190, v210 to v213 behind them, from the definition of \(\mathrm{OE}(n)\) to the end (\href{https://github.com/Quasimondo/mock-theta-census/blob/main/lean/MockTheta/Corollary73Final.lean}{\texttt{lean/\allowbreak MockTheta/\allowbreak Corollary73Final.lean}}, \href{https://github.com/Quasimondo/mock-theta-census/blob/main/lean/MockTheta/Theorem225.lean}{\texttt{lean/\allowbreak MockTheta/\allowbreak Theorem225.lean}}). The second display is Theorem 1 with a larger error term: \(0.994\) in the place of \(\sqrt{\mathrm{Cl}_2}/2=0.5037\), and without \(F_4\). The rechecking session compared each Lean statement with the text (\href{https://github.com/Quasimondo/mock-theta-census/blob/main/docs/lean-review.md}{\texttt{docs/\allowbreak lean-\allowbreak review.md}}). Three things are to be read with it. \(\mathrm{OE}(n)\) is defined there as the coefficient of \(\mathcal O(q)\); Andrews' generating function is taken as the definition, the partitions do not occur. The coefficients are the numbers \(\alpha_j,\beta_j\) of §2: this identification (Theorem 226 and Corollary 75 of v213) is formalised, and so is the statement that \(\alpha_j\) is rational for even \(j\) and a rational multiple of \(\sqrt5\) for odd \(j\), and \(\beta_j\) likewise with \(\sqrt{-3}\) (Corollary 76); the \(\alpha_j,\beta_j\) are taken there in the form of the saddle-point recipe of v213, not as the output of the program that computes the lists of §2. \(B_j\) is an integral over a circle; that it is the Bessel function of §2 is not formalised. And some proofs differ from the written ones: for the two certified lemmas a contraction and the mean value theorem in the place of the argument principle, and for the cut of the second series an explicit Morse map in the place of a computer-assisted lemma, which is why the exponent there is \(0.994\). Not formalised: the error term of Theorem 1 with the term \(F_4\) (v215 to v218, v230, v232; single lemmas of v215 and v216 are, in part), the convergence of \(M\), and Theorem 2.
 
 \textbf{Two exact identities} (addenda v48 and v49, Propositions K and K′) express \(\mathcal{O}(-q)\) and \(\mathcal{O}(q)\) by state integrals of Faddeev's quantum dilogarithm times q-series in the dual nome. With \(q=e^{-w}\) and \(P=e^{-2\pi^2/w}\):
 \[
@@ -412,7 +417,7 @@ The expansions themselves, truncated at \(w^{12}\), agree with the directly summ
 \item
   The second model's reports: \texttt{docs/\allowbreak psi-\allowbreak star-\allowbreak stress-\allowbreak test-\allowbreak v4.md}, \texttt{-\allowbreak v4b.md}, \texttt{-\allowbreak v5.md}.
 \item
-  The Lean 4 formalisation: \texttt{lean/\allowbreak } (the statements of §4 are \texttt{corollary73\_\allowbreak a\_\allowbreak final}, \texttt{corollary73\_\allowbreak b\_\allowbreak final} and \texttt{corollary73\_\allowbreak c\_\allowbreak final} there); what is formalised, statement by statement: \texttt{lean/\allowbreak lean-\allowbreak status.json} and \texttt{docs/\allowbreak lean-\allowbreak review.md}.
+  The Lean 4 formalisation: \texttt{lean/\allowbreak } (the statements of §4 are \texttt{corollary73\_\allowbreak a\_\allowbreak final}, \texttt{corollary73\_\allowbreak b\_\allowbreak final}, \texttt{corollary73\_\allowbreak c\_\allowbreak final}, \texttt{theorem225}, \texttt{theorem226}, \texttt{corollary75} and \texttt{corollary76\_\allowbreak fields} there); what is formalised, statement by statement: \texttt{lean/\allowbreak lean-\allowbreak status.json} and \texttt{docs/\allowbreak lean-\allowbreak review.md}.
 \end{itemize}
 
 

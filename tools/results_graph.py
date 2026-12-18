@@ -457,7 +457,7 @@ except FileNotFoundError:
 # theorems are proved"). 'stated': the draft's theorem is this result; 'used': in the dependency closure (deps only,
 # not guessed links) of a stated result. Keep in step with the drafts when they change (Claude Opus, 16 Dec 2026).
 DRAFTS = [
-    dict(key='blr', file='docs/draft-blr-negative-coefficients-v8.md', title='Negative coefficients of the BLR forms (draft v8)', stated={
+    dict(key='blr', file='docs/draft-blr-negative-coefficients-v9.md', title='Negative coefficients of the BLR forms (draft v9)', stated={
         'Theorem A': ['Theorem 113', 'Corollary 9'],
         'Theorem B': ['Corollary 29', 'Theorem 213'],
         'Theorem C': ['Corollary 28', 'Theorem 146', 'Theorem 147', 'Theorem 148', 'Corollary 27'],
@@ -474,7 +474,7 @@ DRAFTS = [
         'Theorem 7': ['Theorem 241'],
         'Theorem 8': ['Theorem 242'],
         'Theorem 9': ['Theorem 244', 'Corollary 98', 'Theorem 245', 'Corollary 99']}),
-    dict(key='oddeven', file='docs/draft-odd-even-partitions-v4.md', title='Odd-even partitions (draft v4)', stated={
+    dict(key='oddeven', file='docs/draft-odd-even-partitions-v5.md', title='Odd-even partitions (draft v5)', stated={
         'Theorem 1': ['Theorem 243', 'Corollary 97'],
         'Theorem 2': ['Theorem 232', 'Theorem 233', 'Corollary 85', 'Theorem 234', 'Theorem 236', 'Corollary 91'],
         'Conjecture 3 (evidence)': ['Proposition K (v48)', 'Proposition K′ (v49)']}),
