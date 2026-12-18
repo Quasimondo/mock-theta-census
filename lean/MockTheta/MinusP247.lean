@@ -1049,6 +1049,25 @@ def bd : BD where
     linarith
   diff := (differentiableOn_bB' D.hypL).const_mul _
 
+/-- `bd` with a chosen radius `σ₁ < ρ < R²/2`. -/
+def bdR (ρ : ℝ) (h1 : D.rr ^ 2 / 2 < ρ) (h2 : ρ < D.R ^ 2 / 2) : BD where
+  b σ := cexp (-(π / 4 : ℂ) * I) * V210.bB D.uh σ
+  s1 := D.rr ^ 2 / 2
+  ρ := ρ
+  ρ' := D.R ^ 2 / 2
+  hs1 := by have := D.rr_pos; positivity
+  hs1ρ := h1
+  hρ' := h2
+  diff := (differentiableOn_bB' D.hypL).const_mul _
+
+lemma hFormR (ρ : ℝ) (h1 : D.rr ^ 2 / 2 < ρ) (h2 : ρ < D.R ^ 2 / 2) :
+    ∃ t₀ : ℝ, 0 < t₀ ∧ t₀ ≤ 1 / 2 ∧ (D.bdR ρ h1 h2).HForm t₀ D.κL := by
+  obtain ⟨t₀, C, ht₀, h⟩ := D.laplaceX
+  refine ⟨min t₀ (1 / 2), lt_min ht₀ (by norm_num), min_le_right _ _, C,
+    fun t σ ht ht0 hσ0 hσ ↦ ?_⟩
+  obtain ⟨ε, h1, h2⟩ := h t σ ht (ht0.trans (min_le_left _ _)) hσ0 hσ
+  exact ⟨ε, h1, h2⟩
+
 lemma hForm : ∃ t₀ κ₀ : ℝ, 0 < t₀ ∧ t₀ ≤ 1 / 2 ∧ 0 < κ₀ ∧ D.bd.HForm t₀ κ₀ := by
   obtain ⟨t₀, C, κ₀, ht₀, hκ₀, h⟩ := D.laplace
   refine ⟨min t₀ (1 / 2), κ₀, lt_min ht₀ (by norm_num), min_le_right _ _, hκ₀, C,

@@ -4640,7 +4640,7 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/MinusLaplaceB.lean",
-     "line": 844,
+     "line": 861,
      "scope": "**Lemma P246 (b)** of v211, a soft form: the constants are not explicit."
     }
    ]
@@ -4661,7 +4661,7 @@
      "part": "a",
      "status": "proved",
      "file": "lean/MockTheta/MinusP247.lean",
-     "line": 1071,
+     "line": 1090,
      "scope": "**Lemma P247 (a)** of v211, a soft form."
     },
     {
@@ -4669,7 +4669,7 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/MinusP247.lean",
-     "line": 1087,
+     "line": 1106,
      "scope": "**Lemma P247 (b)** of v211, a soft form."
     }
    ]
@@ -4711,6 +4711,44 @@
    ]
   },
   {
+   "id": "Theorem 224",
+   "v": 212,
+   "kind": "Theorem",
+   "label": "224",
+   "status": "partial",
+   "parts": {
+    "exponent 0.994": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V211.wstar_cut",
+     "part": "exponent 0.994",
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem225.lean",
+     "line": 787,
+     "scope": "**Theorem 224** of v212, with the exponent `0.994` in place of `0.9·√V = 0.9067`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 225",
+   "v": 212,
+   "kind": "Theorem",
+   "label": "225",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V211.theorem225",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Theorem225.lean",
+     "line": 914,
+     "scope": "**Theorem 225** of v212 (Conjecture 1 with explicit cuts)."
+    }
+   ]
+  },
+  {
    "id": "Corollary 75",
    "v": 213,
    "kind": "Corollary",
@@ -4720,6 +4758,7 @@
     "a": "proved",
     "b, for Theorems 197, 198, 221 and Corollary 73": "proved",
     "b, for Theorems 222 and 223": "proved",
+    "b, for Theorems 224 and 225": "proved",
     "c": "proved",
     "the identities a_j = α_j and b_j = β_j": "proved"
    },
@@ -4753,8 +4792,16 @@
      "part": "b, for Theorems 222 and 223",
      "status": "proved",
      "file": "lean/MockTheta/Corollary75Soft.lean",
-     "line": 33,
+     "line": 32,
      "scope": "**Corollary 75 (b)** for Theorems 222 and 223 of v211: the soft forms with the series `M` and `W` of the note."
+    },
+    {
+     "name": "MockTheta.V213.corollary75_b_explicit",
+     "part": "b, for Theorems 224 and 225",
+     "status": "proved",
+     "file": "lean/MockTheta/Corollary75X.lean",
+     "line": 34,
+     "scope": "**Corollary 75 (b)** for Theorems 224 and 225 of v212: the explicit forms with the series `M` and `W` of the note."
     },
     {
      "name": "MockTheta.V213.corollary75",

@@ -27,9 +27,8 @@ open MockTheta.V210
 [formalises: v213 Corollary 75 (b, for Theorems 222 and 223)]
 
 Scope: `V211.theorem222` and `V211.theorem223` (soft: `κ*`, `c₂`, `c` not explicit) with
-`W_J = WJ betaN` and `M_J = MJnote`; `J′(n) = ⌊κ/t_n⌋` (`V211.Jpn`). Theorems 224 and 225 of v212
-(the explicit forms, `κ = √V/8`, `c = 0.994`) are not formalised, so their restatement is not
-either. -/
+`W_J = WJ betaN` and `M_J = MJnote`; `J′(n) = ⌊κ/t_n⌋` (`V211.Jpn`). The explicit forms of
+Theorems 224 and 225 of v212 are restated in `MockTheta/Corollary75X.lean`. -/
 theorem corollary75_b_soft :
     (∃ κs : ℝ, 0 < κs ∧ ∀ κ : ℝ, 0 < κ → κ ≤ κs →
       ∃ c₂ : ℝ, c₂ < √Vcl ∧ ∃ C N : ℝ, ∀ n : ℕ, N ≤ n →

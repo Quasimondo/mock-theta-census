@@ -416,6 +416,10 @@ Each stage uses only what the earlier stages provide.
    v212, towards Theorems 224, 225 (explicit): an explicit Morse map at `π/3` without ball
    arithmetic, on `|𝗌| < 0.57` with `d = 0.35`, in place of Lemma P248
    (`MockTheta/MinusMorseX.lean`).
+   Theorem 225 (`OE(n) = M_{J(n)}(n) + (−1)ⁿW_{⌊√n/4⌋}(n) + O(e^{0.994√n})`) and Theorem 224 with
+   the exponent `0.994` in place of `0.9067`: Lemma P247 with `ρ = 0.16`, `κ₁ ≥ 0.0188`, Stirling
+   for `J𝔐_J` and the partial sums, Lemma P189 (a) for `σ ≥ 1.4` (`MockTheta/Theorem225.lean`).
+   Corollary 75 (b) for them (`MockTheta/Corollary75X.lean`).
    Lemma P224 and Corollary 65 of v203, the formal Bailey transform (`MockTheta/LemmaP224.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,

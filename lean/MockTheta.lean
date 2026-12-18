@@ -159,3 +159,5 @@ public import MockTheta.MinusLaplaceB
 public import MockTheta.MinusP247
 public import MockTheta.Theorem222
 public import MockTheta.Corollary75Soft
+public import MockTheta.Theorem225
+public import MockTheta.Corollary75X

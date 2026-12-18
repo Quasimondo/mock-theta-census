@@ -681,26 +681,32 @@ lemma s_path {t σ : ℝ} (ht : 0 < t) (hσ : 0 ≤ σ) {Pm : ℂ → ℂ}
 lemma gain {g κ₀ κ : ℝ} (hg : κ₀ ≤ g) (hκ : 0 ≤ κ) : Real.exp (-(g * κ)) ≤ Real.exp (-(κ₀ * κ)) :=
   Real.exp_le_exp.2 (by nlinarith)
 
-/-- **Lemma P246 (b)**, soft form, for given `SaddleData`. -/
-theorem laplace (D : SaddleData) : ∃ t₀ C κ₀ : ℝ, 0 < t₀ ∧ 0 < κ₀ ∧ ∀ t σ : ℝ, 0 < t → t ≤ t₀ →
+/-- The decay rate of the remainder of `laplace`: `κ₀ = min(3d²/16, ½, r²/4)`. -/
+def κL (D : SaddleData) : ℝ := min (min (3 / 16 * D.d ^ 2) (1 / 2)) (D.rr ^ 2 / 4)
+
+lemma κL_pos (D : SaddleData) : 0 < D.κL :=
+  lt_min (lt_min (by have := D.hd; positivity) (by norm_num)) (by have := D.rr_pos; positivity)
+
+/-- **Lemma P246 (b)**, soft form, for given `SaddleData`, with `κ₀ = D.κL`. -/
+theorem laplaceX (D : SaddleData) : ∃ t₀ C : ℝ, 0 < t₀ ∧ ∀ t σ : ℝ, 0 < t → t ≤ t₀ →
     0 ≤ σ → σ ≤ √15 → ∃ ε : ℂ,
       V189.gc I ((t : ℂ) * (1 + σ * I)) = (2 * π * ((t : ℂ) * (1 + σ * I))) ^ (-(1 / 2 : ℂ)) *
         cexp ((t : ℂ) * (1 + σ * I) / 8) * cexp (A1 / ((t : ℂ) * (1 + σ * I))) *
         ((∫ x in (0 : ℝ)..(D.rr ^ 2 / 2), cexp (-(x : ℂ) / ((t : ℂ) * (1 + σ * I))) *
           (((√x)⁻¹ : ℝ) : ℂ) * (cexp (-(π / 4 : ℂ) * I) * bB D.uh x)) + ε) ∧
-      ‖ε‖ ≤ C / t * Real.exp (-(κ₀ * (1 / (t * (1 + σ ^ 2))))) := by
+      ‖ε‖ ≤ C / t * Real.exp (-(D.κL * (1 / (t * (1 + σ ^ 2))))) := by
   obtain ⟨MA, ME, MΦ, Ma, hMA0, hME0, hMΦ0, hMa0, hMA, hME, hMΦ, hMa⟩ := D.exists_bounds
   obtain ⟨Ce, hCe⟩ := norm_epsL_le D.hypL D.rr_pos D.rr_lt_R
   have hr := D.rr_pos
   have hd := D.hd
-  set κ₀ := min (min (3 / 16 * D.d ^ 2) (1 / 2)) (D.rr ^ 2 / 4)
+  set κ₀ := D.κL
   have hκ1 : κ₀ ≤ 3 / 16 * D.d ^ 2 := (min_le_left _ _).trans (min_le_left _ _)
   have hκ2 : κ₀ ≤ 1 / 2 := (min_le_left _ _).trans (min_le_right _ _)
   have hκ3 : κ₀ ≤ D.rr ^ 2 / 4 := min_le_right _ _
-  have hκ0 : 0 < κ₀ := lt_min (lt_min (by positivity) (by norm_num)) (by positivity)
+  have hκ0 : 0 < κ₀ := D.κL_pos
   set C := CF + 2 * D.d * MA * Real.exp (MΦ / 2) * CT + MA * Real.exp (MΦ / 2) * (1 + ME) +
     8 * (Ma * (1 + ME)) * D.Rp + max Ce 0 + MA * Real.exp (MΦ / 2) * (1 + ME)
-  refine ⟨D.t0, C, κ₀, D.t0_pos, hκ0, fun t σ ht ht0 hσ0 hσ ↦ ?_⟩
+  refine ⟨D.t0, C, D.t0_pos, fun t σ ht ht0 hσ0 hσ ↦ ?_⟩
   have ht1 : t ≤ 1 / 2 := ht0.trans (min_le_left _ _)
   set τ : ℂ := (t : ℂ) * (1 + σ * I)
   have hτ : 0 < τ.re := by simpa [τ] using ht
@@ -826,6 +832,17 @@ theorem laplace (D : SaddleData) : ∃ t₀ C κ₀ : ℝ, 0 < t₀ ∧ 0 < κ�
   rw [e, norm_mul, norm_inv, hA]
   calc eA⁻¹ * ‖Iline - A * Lap'‖ ≤ eA⁻¹ * (eA * (C / t * Ek)) := by gcongr
     _ = C / t * Ek := by field_simp
+
+/-- **Lemma P246 (b)**, soft form, for given `SaddleData`. -/
+theorem laplace (D : SaddleData) : ∃ t₀ C κ₀ : ℝ, 0 < t₀ ∧ 0 < κ₀ ∧ ∀ t σ : ℝ, 0 < t → t ≤ t₀ →
+    0 ≤ σ → σ ≤ √15 → ∃ ε : ℂ,
+      V189.gc I ((t : ℂ) * (1 + σ * I)) = (2 * π * ((t : ℂ) * (1 + σ * I))) ^ (-(1 / 2 : ℂ)) *
+        cexp ((t : ℂ) * (1 + σ * I) / 8) * cexp (A1 / ((t : ℂ) * (1 + σ * I))) *
+        ((∫ x in (0 : ℝ)..(D.rr ^ 2 / 2), cexp (-(x : ℂ) / ((t : ℂ) * (1 + σ * I))) *
+          (((√x)⁻¹ : ℝ) : ℂ) * (cexp (-(π / 4 : ℂ) * I) * bB D.uh x)) + ε) ∧
+      ‖ε‖ ≤ C / t * Real.exp (-(κ₀ * (1 / (t * (1 + σ ^ 2))))) := by
+  obtain ⟨t₀, C, h1, h⟩ := D.laplaceX
+  exact ⟨t₀, C, D.κL, h1, D.κL_pos, h⟩
 
 end SaddleData
 
