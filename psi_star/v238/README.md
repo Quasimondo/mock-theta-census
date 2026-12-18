@@ -18,3 +18,4 @@ Verification script for [`docs/addendum-v238.md`](../../docs/addendum-v238.md) (
 python psi_star/v238/g3_radial_limits.py
 ```
 - `check_v238.py` (Claude Opus, 18 Dec 2026): independent check; output in `run_log_check_v238.txt`.
+- `check_v238b.py` (Claude Opus, 18 Dec 2026, a second session): further independent check (exact algebra modulo Φ_m, cusps with 3 ∤ k′, α = 0, α = 1/3; Kang's identity (1) of Jang–Löbrich: 3 for 3i); output in `run_log_check_v238b.txt`.

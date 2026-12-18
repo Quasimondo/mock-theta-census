@@ -1,0 +1,70 @@
+A. Exact algebra
+PASS P318 (a), (b) are identities in Q(x, q), m = 1..10
+PASS P317 (a): (-1)^m q^{-3m(m+1)/2} = -1 for primitive m-th roots, m = 1..12
+PASS P317 (b) existence: N_m(xq) + x^3 N_m(x) = -(1 + x^{3m})(x^2 + x) in Q(zeta_m)[x], m = 1..12
+PASS P317 (c): N_m has only powers x^e with 3 not dividing e, so the sum over x, wx, w^2 x is 0, m = 1..12
+PASS Theorem 250: G_m = F^tail = F^Sch = F^fwd in Q(zeta_m)(x), exact, m = 1..12
+PASS Theorem 250: (1 + x^m) divides N_m in Q(zeta_m)[x], m = 1..12
+PASS Corollary 102 (a): the 3k-reduction (3.1) equals G_{3k}, exact, k = 1..4
+B. Numerics at roots of unity
+PASS Theorem 250 at all primitive m-th roots, m <= 18, random x: 6.41e-38
+PASS P317 (c) at the same points: 4.28e-39
+PASS Corollary 102 (b): corrected Conjecture 2.8 at every x = q^r, every primitive 3k-th q, k <= 8: 8.42e-38
+PASS Corollary 102 (c): printed form (q for q^j) fails at q = x = zeta_{3k}, k = 2..8 (min |diff| 1.0)
+PASS Corollary 102 (c) at k = 2, q = x = zeta_6: RHS = -1, printed LHS = -1 - zeta_6
+PASS Corollary 102 (3.3) for every m <= 18 (3 need not divide m), x = q^r: 5.03e-38
+C. Lemma 3.6 at a generic point
+PASS Lemma 3.6 holds with (q)_inf^2 (8.12e-40) and fails with (q)_inf as printed (1.24)
+D. Radial limits
+PASS Kang's identity (1) of JL holds with 3 (4.14e-40), not with 3i as printed (|diff| >= 2.34)
+D. Radial limits: v(t) = g3(X, Q) - (form) at t = tau/(k'^2 B), tau = 0.4, 0.2, 0.1, 0.05; extrapolated to t = 0 (Neville) and compared with G_{k'}(X0; Q0)
+  case 3 does not divide k', odd k', hB' even: (a, b, A, B) = (1, 4, 1, 3), h/k = 2/15, k' = 5, hB' = 2, alpha = 11/12, G = (-1.2483363 - 1.5565333j)
+    M^eps, eps = (-1)^{hB'-1} = -1                 |v - G| = 0.557, 0.364, 0.22, 0.124; extrapolated |v(0) - G| = 0.00842; |AL| = 0.0106, 0.000127, 1.75e-8, 3.22e-16
+PASS Theorem 251 [3 does not divide k', odd k', hB' even]: |v - G| decreasing, extrapolated 0.00842
+PASS   [3 does not divide k', odd k', hB' even]: the tail part -1/X + X^{-2} g~_t -> G with error c k'^2 B t, c = 2.840, 2.889, 2.901 at k'^2 B t = 1/160, 1/640, 1/2560
+PASS   (4.5) [3 does not divide k', odd k', hB' even]: |AL_eps| <= exp(-2 pi^2 (1/6 - |alpha|)/(k'^2 B t)) at all four t
+    M^{-eps} (the other sign)                      |v - G| = 25.4, 98.6, 1.08e+3, 9.36e+4; extrapolated |v(0) - G| = 2.82e+5; |AL| = 24.9, 98.2, 1.08e+3, 9.36e+4
+PASS   M^{-eps} (the other sign) [3 does not divide k', odd k', hB' even]: no limit, |v - G| grows like the Appell-Lerch term
+    Kang form with 3 (JL Theorem 2.6 corrected)    |v - G| = 0.557, 0.364, 0.22, 0.124; extrapolated |v(0) - G| = 0.00842; |AL| = 0.0106, 0.000127, 1.75e-8, 3.22e-16
+PASS corrected JL Theorem 2.6 limit = G [3 does not divide k', odd k', hB' even]: |v - G| decreasing, extrapolated 0.00842
+    Kang form with 3i (as printed)                 |v - G| = 35.6, 139.0, 1.53e+3, 1.32e+5; extrapolated |v(0) - G| = 3.99e+5; |AL| = 35.2, 139.0, 1.53e+3, 1.32e+5
+PASS   Kang form with 3i (as printed) [3 does not divide k', odd k', hB' even]: no limit, |v - G| grows like the Appell-Lerch term
+  case 3 does not divide k', other: (a, b, A, B) = (1, 3, 1, 4), h/k = 1/8, k' = 2, hB' = 1, alpha = 11/12, G = (-1.3660254 - 0.70710678j)
+    M^eps, eps = (-1)^{hB'-1} = +1                 |v - G| = 0.361, 0.234, 0.141, 0.0793; extrapolated |v(0) - G| = 0.00527; |AL| = 0.0127, 0.000149, 2.02e-8, 3.7e-16
+PASS Theorem 251 [3 does not divide k', other]: |v - G| decreasing, extrapolated 0.00527
+PASS   [3 does not divide k', other]: the tail part -1/X + X^{-2} g~_t -> G with error c k'^2 B t, c = 1.811, 1.841, 1.849 at k'^2 B t = 1/160, 1/640, 1/2560
+PASS   (4.5) [3 does not divide k', other]: |AL_eps| <= exp(-2 pi^2 (1/6 - |alpha|)/(k'^2 B t)) at all four t
+    Kang form with 3 (JL Theorem 2.6 corrected)    |v - G| = 0.361, 0.234, 0.141, 0.0793; extrapolated |v(0) - G| = 0.00527; |AL| = 0.0127, 0.000149, 2.02e-8, 3.7e-16
+PASS corrected JL Theorem 2.6 limit = G [3 does not divide k', other]: |v - G| decreasing, extrapolated 0.00527
+    Kang form with 3i (as printed)                 |v - G| = 23.0, 88.8, 974.0, 8.39e+4; extrapolated |v(0) - G| = 2.53e+5; |AL| = 22.7, 88.7, 974.0, 8.39e+4
+PASS   Kang form with 3i (as printed) [3 does not divide k', other]: no limit, |v - G| grows like the Appell-Lerch term
+  case 3 | k', even k': (a, b, A, B) = (3, 7, 1, 2), h/k = 1/12, k' = 6, hB' = 1, alpha = 1/14, G = (2.6241123 + 1.9501084j)
+    M^eps, eps = (-1)^{hB'-1} = +1                 |v - G| = 0.513, 0.319, 0.185, 0.102; extrapolated |v(0) - G| = 0.00441; |AL| = 0.00741, 5.41e-5, 2.75e-9, 6.95e-18
+PASS Theorem 251 [3 | k', even k']: |v - G| decreasing, extrapolated 0.00441
+PASS   [3 | k', even k']: the tail part -1/X + X^{-2} g~_t -> G with error c k'^2 B t, c = 2.254, 2.282, 2.289 at k'^2 B t = 1/160, 1/640, 1/2560
+PASS   (4.5) [3 | k', even k']: |AL_eps| <= exp(-2 pi^2 (1/6 - |alpha|)/(k'^2 B t)) at all four t
+  case 3 | k', odd k', hB' even: (a, b, A, B) = (1, 4, 1, 3), h/k = 4/9, k' = 3, hB' = 4, alpha = 1/12, G = (2.6289164 + 0.10674355j)
+    M^eps, eps = (-1)^{hB'-1} = -1                 |v - G| = 0.457, 0.295, 0.177, 0.0996; extrapolated |v(0) - G| = 0.0065; |AL| = 0.00841, 0.000101, 1.39e-8, 2.56e-16
+PASS Theorem 251 [3 | k', odd k', hB' even]: |v - G| decreasing, extrapolated 0.0065
+PASS   [3 | k', odd k', hB' even]: the tail part -1/X + X^{-2} g~_t -> G with error c k'^2 B t, c = 2.271, 2.309, 2.318 at k'^2 B t = 1/160, 1/640, 1/2560
+PASS   (4.5) [3 | k', odd k', hB' even]: |AL_eps| <= exp(-2 pi^2 (1/6 - |alpha|)/(k'^2 B t)) at all four t
+    M^{-eps} (the other sign)                      |v - G| = 19.9, 76.7, 842.0, 7.26e+4; extrapolated |v(0) - G| = 2.19e+5; |AL| = 19.4, 76.4, 841.0, 7.26e+4
+PASS   M^{-eps} (the other sign) [3 | k', odd k', hB' even]: no limit, |v - G| grows like the Appell-Lerch term
+  case 3 | k', odd k', hB' odd: (a, b, A, B) = (1, 4, 1, 3), h/k = 1/9, k' = 3, hB' = 1, alpha = 1/12, G = (-1.5136444 + 1.0032523j)
+    M^eps, eps = (-1)^{hB'-1} = +1                 |v - G| = 0.433, 0.282, 0.17, 0.0961; extrapolated |v(0) - G| = 0.00649; |AL| = 0.0059, 6.84e-5, 9.24e-9, 1.69e-16
+PASS Theorem 251 [3 | k', odd k', hB' odd]: |v - G| decreasing, extrapolated 0.00649
+PASS   [3 | k', odd k', hB' odd]: the tail part -1/X + X^{-2} g~_t -> G with error c k'^2 B t, c = 2.199, 2.237, 2.247 at k'^2 B t = 1/160, 1/640, 1/2560
+PASS   (4.5) [3 | k', odd k', hB' odd]: |AL_eps| <= exp(-2 pi^2 (1/6 - |alpha|)/(k'^2 B t)) at all four t
+  case alpha = 0 (JL Theorem 2.2): (a, b, A, B) = (0, 1, 1, 2), h/k = 1/3, k' = 3, hB' = 2, alpha = 0, G = (2.0 - 4.187594e-40j)
+    M^eps, eps = (-1)^{hB'-1} = -1                 |v - G| = 0.151, 0.086, 0.0465, 0.0243; extrapolated |v(0) - G| = 0.000172; |AL| = 0.000252, 6.95e-8, 5.07e-15, 7.98e-29
+PASS Theorem 251 [alpha = 0 (JL Theorem 2.2)]: |v - G| decreasing, extrapolated 0.000172
+PASS   [alpha = 0 (JL Theorem 2.2)]: the tail part -1/X + X^{-2} g~_t -> G with error c k'^2 B t, c = 0.506, 0.508, 0.509 at k'^2 B t = 1/160, 1/640, 1/2560
+  case alpha in (1/6, 5/6), 3 | k' (JL Theorem 2.5): (a, b, A, B) = (0, 1, 1, 3), h/k = 1/9, k' = 3, hB' = 1, alpha = 1/3, G = (0.086824089 + 1.4772116j)
+    M = 0                                          |v - G| = 0.0783, 0.0445, 0.024, 0.0125; extrapolated |v(0) - G| = 8.63e-5; |AL| = 13.8, 242.0, 6.32e+4, 3.84e+9
+PASS JL Theorem 2.5 limit = G (Theorem 250) [alpha in (1/6, 5/6), 3 | k' (JL Theorem 2.5)]: |v - G| decreasing, extrapolated 8.63e-5
+
+39 of 39 checks passed
+
+real	15m38,741s
+user	15m37,925s
+sys	0m0,473s
