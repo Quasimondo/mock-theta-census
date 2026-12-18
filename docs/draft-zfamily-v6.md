@@ -1,6 +1,6 @@
 # A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group
 
-**Research announcement. Draft v5, 17 December 2026.** (New against v3 of 6 December: §7, the growth along the radius at every root of unity, Theorems 7, 8 and 9. Sections 1 to 6 are unchanged.)
+**Research announcement. Draft v6, 18 December 2026.** (New against v3 of 6 December: §7, the growth along the radius at every root of unity, Theorems 7, 8 and 9, and the finite description of the amplitude at the end of §7. Sections 1 to 6 are unchanged.)
 
 Mario Klingemann (direction), with AI models: the proofs were written by Claude Fable 5.2 (Anthropic); the numerical statements were rechecked by a second model, Claude Opus 5.5, with separate code, in several adversarial rounds whose reports are in the repository.
 
@@ -180,7 +180,21 @@ where $c_{h/m}$ is an entry of the Rogers–Ramanujan representation of the modu
 
 So $\psi_1$ is bounded along the radius at a root of unity of odd order exactly when $5\mid m$ and $h\equiv\pm2\pmod 5$. The amplitude of Theorem 7 at $z=1$ satisfies $|\mathfrak{g}\,A|=(m/2)^{1/2}\,|c_{h/m}|/(\tfrac{2}{\sqrt5}s_2)$; in particular $A=0$ exactly at these roots. For $\psi_0(q)=q\,F(q;q)$ the same holds with the first two lines of the table exchanged and the last two exchanged.
 
-The error in Theorem 9 is $O(1)$, not a relative error. The proof chains the law of Theorem 4 under $x\to-1/x$: with the two periods it gives an action of $\Gamma_0(2)$ on the pair $(\psi_1,\psi_0)$ by the Rogers–Ramanujan representation, up to Mordell integrals, which are bounded on the whole upper half-plane; a Euclidean descent carries the cusp $h/m$ to 0. The vanishing of $A$ is a finite identity (a sum of $m$ terms in $\mathbb{Q}(\zeta,\varphi^{1/m})$, $\varphi$ the golden ratio); we know no direct proof of it. For $z\ne1$ the zeros of $A$ are not determined.
+The error in Theorem 9 is $O(1)$, not a relative error. The proof chains the law of Theorem 4 under $x\to-1/x$: with the two periods it gives an action of $\Gamma_0(2)$ on the pair $(\psi_1,\psi_0)$ by the Rogers–Ramanujan representation, up to Mordell integrals, which are bounded on the whole upper half-plane; a Euclidean descent carries the cusp $h/m$ to 0.
+
+**The amplitude as a cyclic system** (proved). The amplitude also has a finite description, which gives its size at $z=1$ without asymptotics and without the laws of Theorem 4. Let $c_0=1$, $c_{r+1}=c_r\,zy\,\zeta^{r+1}(1+\zeta^{r+1}y)$; this sequence has period $m$, which is the saddle equation. Let $W_j=\sum_{r \bmod m}c_r\zeta^{jr}$, so that $A=W_0$, and $V_j=(zy)^j\zeta^{j(j+1)/2}W_j$. Then
+
+```math
+V_j=V_{j+1}+z^{-1}\zeta^{-(j+1)}\,V_{j+2},\qquad V_{j+m}=\frac{V_j}{1+w}:
+```
+
+the recurrence of the Rogers–Ramanujan continued fraction at a root of unity, with a solution that is periodic up to a factor. So $(V_0,V_1)$ is an eigenvector of a $2\times2$ matrix of Schur polynomials $S_k(x)=\sum_i x^i q^{i^2}\binom{k-i}{i}_q$ and $T_k(x)=x\,S_{k-1}(xq)$ at $q=\zeta$, $x=1/z$, with trace 1, determinant $-z^{-m}$ and eigenvalues $1+w$, $-w$. Consequently $A=0$ if and only if $T_m(1/z;\zeta)=0$ and $S_m(1/z;\zeta)=-w$, which for each $h/m$ happens for at most $(m-1)/2$ values of $z$. At $z=1$, where $w=1/\varphi$ with $\varphi$ the golden ratio, Schur's evaluation of his polynomials at roots of unity gives $S_m(1;\zeta)=1,\,0,\,\varphi,\,-1/\varphi$ in the four cases of Theorem 9, and
+
+```math
+|A(h/m;1)|^2=\frac{m\,w\,\big(w+S_m(1;\zeta)\big)}{y\,(1+y)},\qquad |\mathfrak{g}\,A|=\Big(\frac m2\Big)^{1/2}\cdot\big(1,\ \varphi^{-1},\ (\sqrt5/\varphi)^{1/2},\ 0\big).
+```
+
+For $z\ne1$ the amplitude also vanishes at $z=\zeta$ when $5\mid m$ and $h\equiv\pm1\pmod 5$. Numerically (odd $m\le27$) these are the only zeros of $A$ on the unit circle; this is not proved.
 
 The proof of Theorems 7 and 8 does not use the state integrals. With $n=jm+r$ the terms of the series are an analytic function of $j$; the sum over $j$ is one integral plus two kernel integrals that are exponentially small; and the real part of the potential is concave along horizontal lines, so the saddle is the only maximum on its line. There is no computer-assisted step. Theorem 8 is elementary: at even order the factor $1+q^{m/2}$ of $(-q;q)_n$ vanishes at the root.
 
@@ -190,17 +204,17 @@ The proof of Theorems 7 and 8 does not use the state integrals. With $n=jm+r$ th
 - **The state integrals** are bilinear in a rank-one Nahm sum with a Jacobi variable, of the kind treated by Wheeler (thesis, Bonn 2023) and Garoufalidis–Zagier (arXiv:2111.06645). Matrix-valued holomorphic quantum modular forms are theirs, and those of An–Garoufalidis–Li (arXiv:2403.02880); in the examples we found there is no Jacobi variable and no mock theta function.
 - **The laws at $z=1$** are those of Zwegers and Gordon–McIntosh; they are not new. What is announced is the family that contains them and the formula that specialises to them.
 - **Mock and false:** the crossing of the real axis is related to work of Jagadale, Costin–Dunne–Saraeb and Cheng et al. on dual false theta functions; the comparison is in the repository.
-- **The radial growth** at $z=1$ is the behaviour of $\psi_1$ at the cusps, which follows from its mock modularity (Zwegers; Gordon–McIntosh). For general $z$ on the unit circle we have not searched the literature for Theorems 7 and 8.
+- **The radial growth** at $z=1$ is the behaviour of $\psi_1$ at the cusps, which follows from its mock modularity (Zwegers; Gordon–McIntosh). For general $z$ on the unit circle we have not searched the literature for Theorems 7 and 8. The finite description of the amplitude follows the method of §4 of C. Hakimoglu-Brown, *Three mixed-base Rogers–Ramanujan identities of modulus thirteen* (Hexagon repository, hexagon:2612.02952v1, December 2026), where the leading amplitudes of a double sum at a root of unity are treated as the solution line of a cyclic system; at $z=1$ the evaluation is that of I. Schur (1917) for the Rogers–Ramanujan continued fraction at roots of unity. We have not searched the literature for the amplitude formula itself.
 - **What we did not find** in a partial search (recorded in the repository, 4 December 2026): a treatment of the family $\mathfrak{F}(z,y;q)$ as a whole, of its exact formula, of the volume rule for it, of its frame under $\mathrm{SL}_2(\mathbb{Z})$, or of the passage from $z=-1$ to $z=1$. This is no claim of priority.
 
 ## 9. Where the proofs are
 
 - Statements, chain of dependencies and proofs in one document: [`docs/zfamily-theorems-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/zfamily-theorems-v1.md). Theorem 1 is Theorem Z there; Theorem 2 is Theorems Y, Y′; Theorem 3 is Theorems 13, 14, 15, 15′ with Theorem 7′ and Lemma J; Theorem 4 is Proposition M and Theorems 16, 17, 19; Theorem 5 is Theorems 20 to 25 and 30 with Proposition T; Theorem 6 is Theorems 26, 28, 29; §6 is Proposition X and Theorems 33 to 35.
-- Theorems 7 and 8 are Theorems 241 and 242 of [`docs/addendum-v231.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v231.md) (16 December 2026). The exponent, the threshold, the amplitude and the place of its zeros at $z=1$ were first found numerically by the second model, which stated them as a conjecture and afterwards checked the proof of Theorems 7 and 8 with its own code. Theorem 9 is Theorem 244 and Corollary 98 of [`docs/addendum-v233.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v233.md) (17 December 2026; not yet checked by the second model).
+- Theorems 7 and 8 are Theorems 241 and 242 of [`docs/addendum-v231.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v231.md) (16 December 2026). The exponent, the threshold, the amplitude and the place of its zeros at $z=1$ were first found numerically by the second model, which stated them as a conjecture and afterwards checked the proof of Theorems 7 and 8 with its own code. Theorem 9 is Theorem 244 and Corollary 98 of [`docs/addendum-v233.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v233.md) (17 December 2026; checked by the second model). The finite description of the amplitude is Theorem 245 and Corollary 99 of [`docs/addendum-v234.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v234.md) (18 December 2026; not yet checked by the second model).
 - The case $z=-1$ in full: [`docs/psi-star-theorems-v1.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/psi-star-theorems-v1.md).
 - The comparison with Garoufalidis–Gu–Mariño–Wheeler: [`docs/related-ggmw.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/related-ggmw.md); the record of the searches: [`docs/novelty-markers.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/novelty-markers.md).
 - The family was found through a computational census of Ramanujan-style q-series; the census, an interactive explorer and a map of all results are at [quasimondo.github.io/mock-theta-census](https://quasimondo.github.io/mock-theta-census/).
 
 ## How to cite
 
-M. Klingemann, with Claude Fable 5.2 (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v5, 17 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v5.html
+M. Klingemann, with Claude Fable 5.2 (Anthropic), *A two-variable family containing the fifth-order mock theta functions: an exact state-integral formula, a tetrahedron-volume rule, and the modular group*, research announcement, draft v6, 18 December 2026. https://quasimondo.github.io/mock-theta-census/draft-zfamily-v6.html

@@ -36,7 +36,7 @@ with M₁, M₀ the kernel integrals of Theorems 16, 17 of `docs/zfamily-theorem
    | 5 \| m, h ≡ ±2 (mod 5) | 0 | 1 |
 
    So at a root of unity of odd order, ψ₁ is bounded along the radius exactly when 5 | m and h ≡ ±2 (mod 5), and ψ₀ exactly when 5 | m and h ≡ ±1 (mod 5); in all other cases they grow like (π/(mt))^{1/2}e^{π²/(60m²t)} with the constant of the table. (At even order both are bounded: Theorem 242 of v231.)
-3. **Corollary 98** (the amplitude of v231; proved, given Theorems 241, 244; §4). For odd m: |𝔤·A(h/m; 1)| = (m/2)^{1/2}·|ϱ(γ)₁₁|/((2/√5)·s₂), that is (m/2)^{1/2} times 1, 1/φ, (√5/φ)^{1/2} = 1.17557 or 0 in the four cases of the table. In particular A(h/m; 1) = 0 exactly when 5 | m and h ≡ ±2 (mod 5). This is part 3 of the conjecture of 16 Dec, and the finite identity it contains (a sum of m terms in ℚ(ζ, φ^{1/m}) is 0) is proved by analysis; a direct proof is not known to me.
+3. **Corollary 98** (the amplitude of v231; proved, given Theorems 241, 244; §4). For odd m: |𝔤·A(h/m; 1)| = (m/2)^{1/2}·|ϱ(γ)₁₁|/((2/√5)·s₂), that is (m/2)^{1/2} times 1, 1/φ, (√5/φ)^{1/2} = 1.17557 or 0 in the four cases of the table. In particular A(h/m; 1) = 0 exactly when 5 | m and h ≡ ±2 (mod 5). This is part 3 of the conjecture of 16 Dec, and the finite identity it contains (a sum of m terms in ℚ(ζ, φ^{1/m}) is 0) is proved here by analysis; a direct, finite proof is in `addendum-v234.md` (Corollary 99).
 4. **How.** The law of ψ₁, ψ₀ under x → −1/x ([Z], Theorem 16) reads Ψ̃(x) = (π/t)^{1/2}·𝒮·Φ̃(−1/x) − ½M(x). Φ̃ has the period 2 and Ψ̃ the period 1, up to diagonal matrices, which are ϱ(T^{−2}) and ϱ(T^{−1}) up to scalars. So Ψ̃(g·x) is ϱ(ι(g))·Ψ̃(x) up to a factor and bounded terms, for every g in Γ₀(2) (Lemma P306); the Mordell integrals M are bounded on all of ℍ. A Euclidean descent carries the cusp h/m to 0, where the law is applied once more and Φ̃ is p^{−1/120}(1, 0)ᵀ up to exponentially small terms.
 5. **What is classical here.** The law of the fifth-order functions and the representation are classical (Watson; Zwegers; Gordon–McIntosh; in [Z] they are proved from the exact formula of the family, given classical identities). The statement of Theorem 244 follows from them; I have not found it stated, and did not search for it. New is the link to Theorem 241: the amplitude of the saddle-point expansion is an entry of this representation in absolute value.
 
@@ -169,7 +169,7 @@ In D1 the scaled values are not yet at their limits because of the O(1) term (th
 
 ## 7. Open
 
-1. A direct proof of the finite identity of remark 2 and of Corollary 98 (b), and the zeros of A(h/m; z) for z ≠ 1 (for general z there is no modular law; A(h/m; z) is then a function of z on each arc).
+1. A direct proof of the finite identity of remark 2 and of Corollary 98 (b): done in `addendum-v234.md` (Corollary 99, through Schur's polynomials at roots of unity). The zeros of A(h/m; z) for z ≠ 1: v234 gives an exact criterion (Theorem 245 (c)) and finds, numerically, only z = ζ for 5 | m, h ≡ ±1 on the unit circle; that there are no others is open.
 2. Theorem 241 for z = q (ψ₀), to have Corollary 98 for the second row.
 3. The same for the other pairs of the family at z = 1 and z = q with y = −q^{1/2} (φ₀, φ₁), where [Z] has the laws.
 

@@ -243,6 +243,7 @@ cd ../v230 && python3 conjugate.py                            # the conjugate sa
 cd ../v231 && python3 radial.py                               # F(z; q) at roots of unity of any order: leading term at odd order, radial limit at even order, the lemmas of v231 (1 minute)
 cd ../v232 && python3 sharp.py                                # the odd-even partitions, Conjecture 1 with the sharp exponent: the graph of steepest descent, the cut series, Theorem 243 against exact OE(n) (80 s)
 cd ../v233 && python3 cusps.py                                # psi_1, psi_0 at the odd cusps against the Rogers-Ramanujan representation; the zeros of the amplitude of v231 (15 s)
+cd ../v234 && python3 cyclic.py                               # the amplitude of v231 as a cyclic Rogers-Ramanujan system; Schur's polynomials at roots of unity (45 s)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

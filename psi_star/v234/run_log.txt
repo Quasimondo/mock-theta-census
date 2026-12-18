@@ -1,0 +1,31 @@
+A. The cyclic system (Lemma P308)
+[ok] A1 c_{r+m} = c_r (7 pairs (m, h), 3 values of z each, both saddles) largest relative defect 2.02e-30
+[ok] A2 W_j = z y zeta^{j+1} W_{j+1} + z y^2 zeta^{j+2} W_{j+2} largest defect 2.42e-30
+[ok] A3 V_j = V_{j+1} + x zeta^{-(j+1)} V_{j+2} and V_{j+m} = V_j/(1+w) largest defect 5.4e-30
+[ok] A4 (V_0, V_1) = (1+w)^{-1} N (V_0, V_1) with N = [[S_m, T_m], [S_{m-1}, T_{m-1}]] largest defect 6.95e-28
+B. The operator, the projector, the matrix N (Lemma P309, Theorem 245)
+[ok] B1 YX = zeta XY and (X + Y)^m = 1 (m = 3, 5, 7, 9, 13) defects 3.24e-34, 3.44e-33
+[ok] B2 rank of (X + Y) - 1 is m - 1 [2, 4, 6, 8, 12]
+[ok] B3 Pi = m W l/(l W), l_k = zeta^k W~_{-k}; l W = m^2/(z y (1+y)); Pi_00 = (w + S_m)/(1 + w) defects 9.49e-33, 3.91e-34
+[ok] B4 trace N = 1 and det N = -x^m at random complex x (odd m <= 41) defects 4.62e-32, 4.01e-32
+C. Schur's polynomials at roots of unity (Lemma P310)
+[ok] C1 S_L(1) = X_0(L), T_L(1) = X_1(L) of Lemma P88 (v107) at q = 0.37 + 0.21i, L <= 60 largest relative defect 1.15e-34
+[ok] C2 S_m(1; zeta) = 1, 0, phi, -1/phi and T_m(1; zeta) = unit monomial or 0; N diagonal for 5 | m (all 1165 fractions, odd m <= 75) largest defect of S_m 2.08e-25
+D. The size of A at z = 1 (Corollary 99); the product formula (Theorem 245 (c))
+[ok] D1 |A(h/m; 1)|^2 = m w (w + S_m)/(y (1 + y)) at all 423 fractions with odd m <= 45 largest defect 3.55e-28
+[ok] D2 |g(y)|^2 = y (1 + y)/2 and |g A|^2 = (m/2) (1, w^2, sqrt5 w, 0): Corollary 98 (a) of v233 defects 7.94e-34, 1.07e-30
+      m=+-1      |g A|/(m/2)^(1/2) between 1.0 and 1.0 (169 fractions)
+      m=+-2      |g A|/(m/2)^(1/2) between 0.61803398875 and 0.61803398875 (174 fractions)
+      5|m,h=+-1  |g A|/(m/2)^(1/2) between 1.17557050458 and 1.17557050458 (40 fractions)
+      5|m,h=+-2  |g A|/(m/2)^(1/2) between 6.15158338156e-35 and 2.64813447906e-32 (40 fractions)
+[ok] D3 A(h/m; 1) = 0 exactly for 5 | m, h = +-2 (mod 5) 40 zeros
+[ok] D4 A(zeta) A(1/zeta) = m (w + S_m(1/z; zeta))/((1 + w) z y (1 + y)) (72 cases, both saddles, |z| = 1 and not) largest relative defect 7.39e-30
+E. Zeros of A; the reflection j -> 1 - j
+[ok] E1 the criterion T_m(1/z) = 0, S_m(1/z) = -w against A at the 1356 roots of T_m(x)/x, odd 3 <= m <= 27 
+[ok] E2 zeros of A(h/m; z) on |z| = 1 with |w| < 1, odd 3 <= m <= 27: only z = 1 (5 | m, h = +-2) and z = zeta (5 | m, h = +-1) 32 zeros, all with 5 | m; with |w| = 1 (alpha = 1/2): [(3, 1, '0.5', '1.0')]
+[ok] E3 (-z)^j zeta^{-j(j-1)/2} V_{1-j}(zeta; w) is proportional to V_j(1/zeta; w') (7 pairs, 3 values of z) largest defect 9.22e-33
+[ok] E4 A(h/m; zeta) = W_1 = 0 exactly for 5 | m, h = +-1 (mod 5); |V_1/V_0| = 1/phi (m = +-1), phi (m = +-2) (odd m <= 45) 40 zeros; ratio defect 1.14e-31
+[ok] E5 z = zeta^j: A(h/m; zeta^j) = W_j vanishes only for j = 0, 1 as above (all 2006 fractions, odd 3 <= m <= 99, all j; double precision) 344 zeros; smallest other |W_j| = 0.0548
+constants: w = 1/phi = 0.61803398875, sqrt5 w = 1.38196601125, (sqrt5 w)^(1/2) = 1.17557050458
+time 44 s
+all checks passed: True
