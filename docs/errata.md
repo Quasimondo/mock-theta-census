@@ -36,9 +36,9 @@ When a library row or an addendum records a new one, add it here as well. Our ow
 
 With (q²; q²)_m it holds exactly to q³⁰⁰⁰. With (−q²; q²)_m it fails at q³. (`docs/addendum-v46.md`, "A remark on (1.9)".)
 
-**2. Agarwal–Andrews–Bressoud 1987, (1.7).** Lemma 1.1 holds with aq/σ in place of ab/σ, checked numerically. Lemma 1.2 holds as printed. (`docs/library.md`.)
+**2. Agarwal–Andrews–Bressoud 1987, (1.7).** Lemma 1.1 holds with aq/σ in place of ab/σ, checked numerically. Lemma 1.2 holds as printed. (`docs/library.md`.) The same correction, where the lemma is quoted in Ding–Sun, was confirmed by Ding and Sun on 18 Dec 2026 (item 3).
 
-**3. Ding–Sun, (6.2) and Lemma 6.1.** In (6.2) the factor (aq/ρσ)_{n−k} should be (a/ρσ)_{n−k}, as in their own β′_n and in the original. This was checked numerically. The ab/σ in Lemma 6.1 is inherited from item 2 and should be aq/σ. (`docs/library.md`.) Sent to the authors on 17 Dec 2026.
+**3. Ding–Sun, (6.2) and Lemma 6.1.** In (6.2) the factor (aq/ρσ)_{n−k} should be (a/ρσ)_{n−k}, as in their own β′_n and in the original. This was checked numerically. The ab/σ in Lemma 6.1 is inherited from item 2 and should be aq/σ. (`docs/library.md`.) Sent to the authors on 17 Dec 2026. **Confirmed by the authors** (X. Ding and L. H. Sun, reply of 18 Dec 2026): both corrections, (a/ρσ)_{n−k} in (6.2) and (aq/σ)_n in Lemma 6.1.
 
 **4. Waldherr, Theorem 4.1.** We read the PDF page itself, as an image. It prints G₃(z) = +Σ(n + ⅓)e^{3πi(n+⅓)²z} and H(τ + 1) with ζ₃ in the (2, 3) and (3, 2) entries. With these the T-law cannot hold: G₂(z − 1) = e^{−πi/3}G₃(z), so the non-holomorphic part of H₂(τ + 1) is −ζ₃ times that of H₃(τ), while F₂(τ + 1) = ζ₃F₃(τ). With −G₃, the printed S- and T-laws hold numerically to 4·10⁻²⁶ (stress test round 10). Zwegers' thesis (2002) was not read for this. **Unsettled:** whether the error is in the restatement or in Zwegers' original. (`docs/addendum-v54.md`, note at the top.)
 
