@@ -65,10 +65,12 @@ Notation. As in `v239`–`v240`: $(x; Q)_n = \prod_{i=0}^{n-1}(1 - x Q^i)$, $\be
 
 **Lemma P328 (proved).**
 (a) *(Irrationality-exponent criterion over $\mathbb{Z}$ and $\mathbb{Z}[\omega_3]$, and negative-base cyclotomic estimate.)*
-1. Let $\mathcal{O} \in \{\mathbb{Z}, \mathbb{Z}[\omega_3]\}$, let $\xi \in \mathbb{R}$, and let $B > 1$. Suppose there exist $\alpha, \beta > 0$ and a sequence $(p_M, q_M) \in \mathcal{O}^2$ ($M \ge M_0$) such that
+
+(a1) Let $\mathcal{O} \in \{\mathbb{Z}, \mathbb{Z}[\omega_3]\}$, let $\xi \in \mathbb{R}$, and let $B > 1$. Suppose there exist $\alpha, \beta > 0$ and a sequence $(p_M, q_M) \in \mathcal{O}^2$ ($M \ge M_0$) such that
    $$|q_M| \le B^{\alpha M^2 + o(M^2)}, \qquad B^{-\beta M^2 - o(M^2)} \le |q_M \xi - p_M| \le B^{-\beta M^2 + o(M^2)} \qquad (M \to \infty).$$
    Then $\xi \notin \mathbb{Q}$ and $\mu(\xi) \le 1 + \alpha/\beta$. Moreover, if $\xi' = r_1 + r_2 \xi \in \mathbb{R}$ with $r_1, r_2 \in \mathrm{Frac}(\mathcal{O})$, $r_2 \neq 0$, then $\xi' \notin \mathbb{Q}$ and $\mu(\xi') \le 1 + \alpha/\beta$.
-2. For every integer $b$ with $|b| \ge 2$, there exists a constant $C'_b > 0$ depending only on $|b|$ such that for every integer $d \ge 1$,
+
+(a2) For every integer $b$ with $|b| \ge 2$, there exists a constant $C'_b > 0$ depending only on $|b|$ such that for every integer $d \ge 1$,
    $$\bigl|\log_{|b|} |\Phi_d(b)| - \varphi(d)\bigr| \le C'_b.$$
 
 (b) *(Master diagonal $[M/M]$ Padé approximants for $F_c(z; Q) := \sum_{n \ge 0} \frac{z^n}{(c; Q)_n}$.)* $F_c(z; Q)$ satisfies $(1 - z) F_c(z; Q) = (1 - c/Q) + (c/Q) F_c(Qz; Q)$. For every integer $M \ge 1$, define $Q_M(z) := \sum_{j=0}^M e_j z^j$ and $P_M(z) := \sum_{m=0}^M p_m z^m$ in $\mathbb{Z}[c, Q][z]$ by
@@ -78,11 +80,13 @@ $$r_m^{\mathrm{full}} = (-1)^M c^M Q^{\frac{M(3M-1)}{2}} \frac{(Q^{m-2M}; Q)_M}{
 Now specialize $Q = q^\delta$ ($\delta \in \{1, 2\}$), $c = \epsilon_c q^{2\delta - 1}$, $z_0 = \epsilon_z q$ with $\epsilon_c, \epsilon_z \in \mathbb{Z}[\omega_3]^\times$ (so $|\epsilon_c| = |\epsilon_z| = 1$ and $c/Q = \epsilon_c q^{\delta - 1}$), and define $W_k, U_k, V_k \in \mathbb{Z}[\omega_3][q]$ by $W_0 = 1, U_0 = 0, V_0 = 1$, and
 $$W_{i+1} = (c/Q) W_i, \qquad U_{i+1} = -(1 - c/Q) W_i + (1 - Q^i z_0) U_i, \qquad V_{i+1} = (1 - Q^i z_0) V_i,$$
 and set $B_{M, k}(q) := Q_M(Q^k z_0) V_k(q)$ and $A_{M, k}(q) := W_k(q) P_M(Q^k z_0) - Q_M(Q^k z_0) U_k(q)$. Then:
-1. *(Degrees and remainder.)* For $k = \lfloor \kappa M \rfloor$ ($\kappa > 0$), $\deg_q B_{M, k}, \deg_q A_{M, k} \le D(\kappa) M^2 + O(M)$ with
+
+(b1) *(Degrees and remainder.)* For $k = \lfloor \kappa M \rfloor$ ($\kappa > 0$), $\deg_q B_{M, k}, \deg_q A_{M, k} \le D(\kappa) M^2 + O(M)$ with
    $$D(\kappa) := \begin{cases} \delta\bigl(2 + \frac{1}{2}\kappa^2\bigr) & (0 < \kappa \le 1), \\ \delta\bigl(1 + \kappa + \frac{1}{2}\kappa^2\bigr) & (\kappa \ge 1), \end{cases}$$
    and at $q = 1/b$ for every integer $b$ with $|b| \ge 2$: $|B_{M, k}(1/b)| = O_b(M)$ and
    $$\bigl|B_{M, k}(1/b) F_c(z_0; Q) - A_{M, k}(1/b)\bigr| = \bigl|W_k(1/b) R_M(Q^k z_0)\bigr| = \Theta_b\bigl(|b|^{-E(\kappa) M^2 + O(M)}\bigr), \qquad E(\kappa) := \delta\bigl(\tfrac{3}{2} + 2\kappa\bigr).$$
-2. *(Strict optimality of $\kappa = 1$.)* If $B_{M, k}$ and $A_{M, k}$ share a $k$-independent cyclotomic divisor $g_M(q) \in \mathbb{Z}[q]$ of degree $\delta c_0 M^2 + O(M)$ with $c_0 \in [0, 3/4)$, then the resulting irrationality-exponent function $\mu(\kappa) = E(\kappa) / (E(\kappa) - D(\kappa) + \delta c_0)$ attains its unique strict global minimum on $\{\kappa > 0 : \beta(\kappa) > 0\}$ at **$\kappa^* = 1$**, with value $\mu(1) = \frac{7/2}{1 + c_0}$.
+
+(b2) *(Strict optimality of $\kappa = 1$.)* If $B_{M, k}$ and $A_{M, k}$ share a $k$-independent cyclotomic divisor $g_M(q) \in \mathbb{Z}[q]$ of degree $\delta c_0 M^2 + O(M)$ with $c_0 \in [0, 3/4)$, then the resulting irrationality-exponent function $\mu(\kappa) = E(\kappa) / (E(\kappa) - D(\kappa) + \delta c_0)$ attains its unique strict global minimum on $\{\kappa > 0 : \beta(\kappa) > 0\}$ at **$\kappa^* = 1$**, with value $\mu(1) = \frac{7/2}{1 + c_0}$.
 
 (c) *(Eisenstein-resonance cyclotomic divisibility.)* Let $Q = q^\delta$ ($\delta \in \{1, 2\}$), $c, z \in \mathbb{Z}[\omega_3][q]$, and let $d \ge 1$ be an integer with $3 \nmid d$ and $p := d / \gcd(d, \delta) \ge 1$. Suppose that:
 - $(c; Q)_n$ is coprime to $\Phi_d(q)$ in $\mathbb{Z}[\omega_3][q]$ for every $n \ge 1$; and

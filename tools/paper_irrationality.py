@@ -50,6 +50,8 @@ TAGS239 = {"2.1": "2.1", "2.2": "2.2", "2.3": "2.3", "3.1": "2.4", "3.2": "2.5",
 EDITS = {
     "239c": [("for **all** $x \\ge 1$!", "for all $x \\ge 1$.", 1), ("Therefore BOTH $B_{M, k}", "Therefore both $B_{M, k}", 1)],
     "239d": [("\n(`v206`) are both irrational and satisfy", "\nare both irrational and satisfy", 1),
+             ("From the recursion in §2:", "From the recursion in Section 2.2:", 1),
+             ("we keep $\\kappa = 1$ for its clean closed form.", "we keep $\\kappa = 1$ here. The optimisation over $\\kappa$, with the larger divisor of Lemma 4.4, is Theorem 5.2(e).", 1),
              (" — **identical leading coefficient $c = 2/\\pi^2$!**", ", with the same leading coefficient $c = 2/\\pi^2$.", 1)],
     "240c": [("We now settle Observation M100(c) of `v239` by including", "We now enlarge the window divisor of Lemma 3.1 by including", 1),
              (" (`v206`, `v239` Proposition 3.2) satisfy", " satisfy", 1),
@@ -148,6 +150,10 @@ def segment(key):
     s = re.sub(r"`v2\d\d` (?=(Theorem|Lemma|Proposition|Corollary))", "", s)
     s = re.sub(r" of `v2\d\d`", "", s)
     s = s.replace("$\\square$", "\\qed")
+    # bold carried over from the addenda: labels ending in ':' become italic, other emphasis becomes plain text;
+    # the statement headers (**Lemma 2.1.** etc.) stay bold
+    s = re.sub(r"\*\*((?:(?!\*\*).)+?:)\*\*", r"*\1*", s)
+    s = re.sub(r"\*\*(?!(?:Lemma|Theorem|Corollary|Proposition) [\d.]+\.\*\*)((?:(?!\*\*).)+?)\*\*", r"\1", s)
     left = re.findall(r"`[^`]*`|P3\d\d|Theorem 2[56]\d|Observation M\d+", s)
     if left: sys.exit("segment %s: left over %r" % (key, sorted(set(left))))
     return s
@@ -166,6 +172,7 @@ def main():
     if r.returncode: sys.exit(r.stderr[-2000:])
     body = r.stdout
     for u, t in UNI.items(): body = body.replace(u, t)
+    body = body.replace("\\textquotesingle ", "'").replace("\\textquotesingle{}", "'")   # pandoc -smart writes a straight quote as \textquotesingle
     body = body.replace("\\texttt{anc/", "\\texttt{anc/")
     rest = sorted(set(ch for ch in body if ord(ch) > 127))
     allowed = set("äöüéèÄÖÜáó")

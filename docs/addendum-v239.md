@@ -95,6 +95,7 @@ Let $\delta \in \{1, 2\}$, $Q = q^\delta$, $z_i := q^{\delta i + 1}$ ($i \ge 0$)
   $$W_{i+1} = q^{\delta(i+1)+1} W_i, \qquad U_{i+1} = W_i - (1 - q^{\delta i + 1}) U_i, \qquad V_{i+1} = -(1 - q^{\delta i + 1}) V_i;$$
 - when $a = -q^s$ ($s \ge 3$, $\delta = 2$):
   $$W_{i+1} = (-q^{s-2} - q^{2i+3}) W_i, \qquad U_{i+1} = -(1 + q^{s-2}) W_i + (1 - q^{2i+1}) U_i, \qquad V_{i+1} = (1 - q^{2i+1}) V_i.$$
+
 In both cases, iterating Lemma P320(a) from $z_0 = q$ to $z_k = q^{\delta k + 1}$ yields the identity of formal power series
 $$W_k(q) G_a(z_k; Q) = U_k(q) + V_k(q) G_a(q; Q),$$
 with $V_k(q) = (\pm 1)^k \prod_{i=0}^{k-1}(1 - q^{\delta i + 1})$. Setting
@@ -133,6 +134,7 @@ Second, work in the localization $\mathcal{O}_d := \mathbb{Q}[q]_{(\Phi_d)}$ of 
   $$Q_M(z_k) G_a^{(L)}(z_k; Q) - P_M(z_k) \equiv 0 \pmod{\Phi_d^{N_d}} \quad \text{in } \mathcal{O}_d. \tag{2.3}$$
 - Multiplying (2.3) by $W_k$, subtracting $Q_M(z_k)$ times (2.2), and using $V_k \equiv 0 \pmod{\Phi_d^{N_d}}$ gives
   $$A_{M, k} = W_k P_M(z_k) - Q_M(z_k) U_k \equiv Q_M(z_k) V_k G_a^{(L)}(q; Q) \equiv 0 \pmod{\Phi_d^{N_d}} \quad \text{in } \mathcal{O}_d.$$
+
 Thus $\Phi_d(q)^{N_d}$ divides $A_{M, k}(q)$ in $\mathbb{Q}[q]$. Since $A_{M, k}(q) \in \mathbb{Z}[q]$ and $\Phi_d(q)^{N_d} \in \mathbb{Z}[q]$ is monic, Gauss's lemma gives $\Phi_d(q)^{N_d} \mid A_{M, k}(q)$ in $\mathbb{Z}[q]$.
 
 (b) By Möbius inversion, $\Phi_d(b) = \prod_{m \mid d} (b^m - 1)^{\mu(d/m)} = b^{\varphi(d)} \prod_{m \mid d} (1 - b^{-m})^{\mu(d/m)} > 0$. Taking $\log_b$ gives
@@ -147,6 +149,7 @@ $$a_M \le (1 + \varepsilon) a_{M-1} \le \frac{1 + \varepsilon}{\beta - \varepsil
   $$\left|\xi - \frac{p}{q}\right| > \frac{1}{2q |q_M|} \ge \frac{1}{2q} e^{-(\alpha + \varepsilon) a_M} \ge \frac{1}{2q} (2q)^{-\frac{(\alpha + \varepsilon)(1 + \varepsilon)}{\beta - \varepsilon}}.$$
 - *Case 2: $q p_M - p q_M = 0$.* Since $\mathcal{L}_M \neq 0$ and $q > 0$, we have $q_M \neq 0$ (else $p_M = 0$ and $\mathcal{L}_M = 0$). Hence $p/q = p_M/q_M$ and
   $$\left|\xi - \frac{p}{q}\right| = \frac{|\mathcal{L}_M|}{|q_M|} \ge \frac{e^{-(\beta + \varepsilon) a_M}}{e^{(\alpha + \varepsilon) a_M}} = e^{-(\alpha + \beta + 2\varepsilon) a_M} \ge (2q)^{-\frac{(\alpha + \beta + 2\varepsilon)(1 + \varepsilon)}{\beta - \varepsilon}}.$$
+
 In both cases the exponent of $q^{-1}$ approaches $1 + \alpha/\beta = (\alpha + \beta)/\beta$ as $\varepsilon \to 0^+$, so $\mu(\xi) \le 1 + \alpha/\beta$. $\square$
 
 ---
