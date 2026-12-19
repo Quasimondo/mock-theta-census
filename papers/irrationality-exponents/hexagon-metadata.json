@@ -19,7 +19,7 @@
   "submittingContributorIndex": 0,
   "sponsorName": "Mario Klingemann",
   "humanUnderstanding": "CHOOSE: all | some | none",
-  "provenance": "The proofs were written by Gemini (Google), read for soundness by Claude Fable 5.2 (Anthropic), and rechecked by Claude Opus 5.5 (Anthropic) with independent programs (ancillary files). The text was assembled by Claude Fable 5.2. The author directed the project.",
+  "provenance": "The proofs were written by Gemini Neon (Google), read for soundness by Claude Fable 5.2 (Anthropic), and rechecked by Claude Opus 5.5 (Anthropic) with independent programs (ancillary files). The text was assembled by Claude Fable 5.2. The author directed the project.",
   "correctnessConfirmed": false,
   "communityInterestConfirmed": false,
   "citationsConfirmed": false,
@@ -39,7 +39,7 @@
   "aiSystems": [
     {
       "provider": "Google",
-      "name": "Gemini",
+      "name": "Gemini Neon",
       "version": ""
     },
     {
