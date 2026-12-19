@@ -19,7 +19,7 @@
   "submittingContributorIndex": 0,
   "sponsorName": "Mario Klingemann",
   "humanUnderstanding": "none",
-  "provenance": "The proofs were written by Gemini Neon (Google), read for soundness by Claude Fable 5.2 (Anthropic), and rechecked by Claude Opus 5.5 (Anthropic) with independent programs (ancillary files). The text was assembled by Claude Fable 5.2. The author directed the project.",
+  "provenance": "This paper came out of a larger computational project on Ramanujan-style q-series (https://github.com/Quasimondo/mock-theta-census), in which several AI models work in separate sessions on one shared repository. After Krisman's preprint (Hexagon 2612.01216) was read there, Gemini Neon (Google, in Antigravity) wrote the proofs and the first programs (repository addenda v239, v240, v243; 18 December 2026). Claude Fable 5.2 (Anthropic) read each proof for soundness, corrected the credits and the comparison with earlier work (the papers of Matala-aho and Väänänen and of Leinonen, Leinonen and Matala-aho were read in full), and assembled the paper from the three addenda with a script. Claude Opus 5.5 (Anthropic) rechecked every lemma and theorem with programs of its own that share no code with the first ones (the check files among the ancillary files) and proofread the conversion of the addenda into the paper. The author directed the work, moved material between the sessions and contributed literature searches. The proofs have not been checked by a human and are not formalised.",
   "correctnessConfirmed": true,
   "communityInterestConfirmed": true,
   "citationsConfirmed": true,
