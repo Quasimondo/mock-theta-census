@@ -3,13 +3,13 @@
 
 The paper has three sources:
   - papers/irrationality-exponents/front.md  (introduction; hand-written)
-  - the proof sections of docs/addendum-v239.md, -v240.md, -v243.md, taken by line ranges,
+  - the proof sections of docs/addendum-v239.md, -v240.md, -v243.md (each found by its first words, up to the next '## ' heading),
     with the repository labels renamed to the numbering of the paper (table LABELS) and
     the references to the repository removed (table EDITS)
   - papers/irrationality-exponents/back.md   (computations, remarks, AI statement, references)
 
 main.tex is generated: change the sources or the tables here, not main.tex.
-The script stops if a line range or an edit no longer fits its addendum.
+The script stops if a segment or an edit no longer fits its addendum.
 
 It also writes hexagon-submission.zip: main.tex and, under anc/, the programs of psi_star/v239, v240, v243
 with their logs (renamed, since the repository of Hexagon takes .py and .log there).
@@ -23,7 +23,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "papers" / "irrationality-exponents"
 NL = "\n"
 
-# (addendum, first line, last line, first words expected on the first line)
+# (addendum, first line, last line, first words of the first line). A segment is found by its first words and runs
+# to the next heading '## '; the line numbers are not used, so lines may be added or removed inside a segment.
 SEG = {
     "239a": ("239", 60, 88, "**Lemma P320 (proved).**"),
     "239b": ("239", 93, 151, "Let $\\delta \\in \\{1, 2\\}$"),
@@ -121,11 +122,13 @@ UNI = {"−": "-", "–": "--", "—": "---", "’": "'", "“": "``", "”": "'
 
 
 def segment(key):
-    v, a, b, first = SEG[key]
+    v, a, b, first = SEG[key]          # a, b: the line numbers on 18 Dec 2026, for orientation only
     L = (ROOT / "docs" / ("addendum-v%s.md" % v)).read_text(encoding="utf-8").split(NL)
-    if not L[a - 1].startswith(first):
-        sys.exit("segment %s: line %d of addendum v%s no longer starts with %r" % (key, a, v, first))
-    s = NL.join(L[a - 1:b])
+    starts = [i for i, ln in enumerate(L) if ln.startswith(first)]
+    if len(starts) != 1:
+        sys.exit("segment %s: %d lines of addendum v%s start with %r, expected one" % (key, len(starts), v, first))
+    end = next((i for i in range(starts[0], len(L)) if L[i].startswith("## ")), len(L))
+    s = NL.join(ln for ln in L[starts[0]:end] if ln.strip() != "---").rstrip()      # the rules between statements are dropped
     # statement headers: drop the status in parentheses
     s = re.sub(r"\*\*(Lemma|Theorem|Corollary) (P?\d+) \((?:proved)[^)]*\)\.\*\*", r"**\1 \2.**", s)
     for old, new in LABELS:

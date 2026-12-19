@@ -244,8 +244,6 @@ For \(a = 0\) and \(Q = q^\delta\) (\(\delta \in \{1, 2\}\)), we record the exac
 
 To compute the cyclotomic degree asymptotics uniformly, recall the classical totient sum estimates \(\sum_{d \le x} \varphi(d) = \frac{3}{\pi^2} x^2 + O(x \log x)\) and \(\sum_{d \le x,\, d \text{ odd}} \varphi(d) = \frac{2}{\pi^2} x^2 + O(x \log x)\) (and hence \(\sum_{d \le x,\, d \text{ even}} \varphi(d) = \frac{1}{\pi^2} x^2 + O(x \log x)\)). If \(S_w(x) := \sum_{d \le x} w(d) = c x^2 + O(x \log x)\) with \(w(d) \ge 0\), and \(f : (0, \infty) \to \mathbb{Z}_{\ge 0}\) is a right-continuous step function vanishing on \((0, 1)\) with positive jumps \(+j_r\) at points \(0 < x_1 < x_2 < \dots\) satisfying \(\sum_{r \ge 1} j_r / x_r < \infty\), then expressing \(f(M/d) = \sum_{x_r \le M/d} j_r\) and swapping sums gives \[\sum_{d \ge 1} w(d) f(M/d) = \sum_{r \ge 1} j_r \, S_w(M / x_r) = c M^2 \sum_{r \ge 1} \frac{j_r}{x_r^2} + O(M \log M). \tag{2.6}\] (For \(\lfloor (M+1)/d \rfloor + \lfloor M/d \rfloor\) versus \(2\lfloor M/d \rfloor\), the difference is \(\mathbf{1}_{d \mid (M+1)}\), which contributes at most \(\sum_{d \mid (M+1)} \varphi(d) = M + 1 = O(M)\).)
 
-\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
-
 \textbf{Theorem 2.3.} For every integer \(b \ge 2\), Cohen\textquotesingle s \(q\)-series value \(\sigma^*(1/b) = 2 \sum_{n \ge 1} \frac{(-1)^n b^{-n^2}}{(1/b; 1/b^2)_n}\) is irrational and satisfies \[\mu\bigl(\sigma^*(1/b)\bigr) \le \frac{1025\pi^2}{525\pi^2 - 1622} = 2.8420351911735514\ldots\]
 
 \emph{Proof.} First, we verify \(\sigma^*(q) = -2q \, G_0(q; q^2)\) for \(|q| < 1\). Consider \(F(z) := 2 \sum_{n \ge 1} \frac{(-1)^n z^n q^{n(n-1)}}{(z; q^2)_n}\). Splitting \((z; q^2)_n^{-1} = (1 - z)^{-1} (z q^2; q^2)_{n-1}^{-1}\) and shifting \(n = m + 1\) (\(m \ge 1\), using \((m + 1)m = 2m + m(m - 1)\)) gives \[(1 - z) F(z) = -2z + 2 \sum_{m \ge 1} \frac{(-1)^{m+1} z^{m+1} q^{2m + m(m-1)}}{(z q^2; q^2)_m} = -2z - z F(z q^2).\] On the other hand, multiplying Lemma 2.1(a) at \(a = 0, Q = q^2\) --- namely \((1 - z) G_0(z; q^2) = 1 - q^2 z G_0(z q^2; q^2)\) --- by \(-2z\) gives \((1 - z)(-2z G_0(z; q^2)) = -2z - z(-2(z q^2) G_0(z q^2; q^2))\). Since both formal power series in \(z\) vanish at \(z = 0\) and the recursion determines every coefficient \([z^n]\) uniquely, \(F(z) = -2z G_0(z; q^2)\) for all \(|z|, |q| < 1\). Setting \(z = q\) yields \(\sigma^*(q) = F(q) = -2q G_0(q; q^2)\).
@@ -265,8 +263,6 @@ Hence \(\mu(\sigma^*(1/b)) = \mu(\xi)\) where \(\xi := G_0(1/b; 1/b^2)\). Apply 
 \end{itemize}
 
 Applying (2.6) with \(c = 2/\pi^2\) and \(\sum_{m \ge 1} \frac{1}{(2m-1)^2} = \frac{\pi^2}{8}\) yields \begin{gather*}\begin{aligned} & \frac{\deg(g_M)}{M^2} \\ &\quad = \frac{2}{\pi^2}\left(\frac{2}{1^2} + \frac{1}{2^2} + \sum_{m=4}^\infty \frac{9}{(2m - 1)^2}\right) + O\left(\frac{\log M}{M}\right) \\ &\quad = \frac{2}{\pi^2}\left(\frac{9}{4} + 9\left(\frac{\pi^2}{8} - 1 - \frac{1}{9} - \frac{1}{25}\right)\right) + o(1) \\ &\quad = \frac{9}{4} - \frac{811}{50\pi^2} + o(1). \end{aligned}\end{gather*} Since \(\sum_{d \le 2M+1} N_d \le \sum_{d \le 2M+1} \frac{2M+1}{d} = O(M \log M)\), Lemma 2.2(b) gives \(\log_b g_M(b) = C_{\sigma^*} M^2 + O_b(M \log M)\) with \(C_{\sigma^*} := \frac{9}{4} - \frac{811}{50\pi^2} = 0.60657040\ldots\). Meanwhile, at \(k = \lfloor 3M/2 \rfloor\), \begin{gather*}D_2(M, k) = \frac{29}{4} M^2 + O(M), \\ E_2(M, k) = \frac{41}{4} M^2 + O(M), \\ E_2(M, k) - D_2(M, k) = 3 M^2 + O(M).\end{gather*} Applying Lemma 2.2(c) with \(a_M = M^2 \log b\), \(\alpha = \frac{29}{4} - C_{\sigma^*}\), and \(\beta = 3 + C_{\sigma^*} > 0\) gives \(\sigma^*(1/b) \notin \mathbb{Q}\) and \begin{gather*}\begin{aligned} & \mu\bigl(\sigma^*(1/b)\bigr) \le 1 + \frac{\alpha}{\beta} \\ &\quad = \frac{41/4}{3 + \frac{9}{4} - \frac{811}{50\pi^2}} \\ &\quad = \frac{1025\pi^2}{525\pi^2 - 1622} = 2.8420351911735514\ldots \qquad \square \end{aligned}\end{gather*}
-
-\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
 \textbf{Theorem 2.4.} For every integer \(b \ge 2\), Euler\textquotesingle s infinite product \((1/b; 1/b)_\infty = \prod_{n \ge 1} (1 - b^{-n})\) is irrational and satisfies \[\mu\bigl((1/b; 1/b)_\infty\bigr) \le \frac{41\pi^2}{21\pi^2 - 30} = 2.2828044509431810\ldots\]
 
@@ -373,8 +369,6 @@ Thus in both cases, any block of \(L\) consecutive integers \(i\) in \(\prod (1 
 \end{itemize}
 
 Hence \(\Phi_{2p}^{n_0(p)}\) divides every \(e_j\) and every \(p_m\) in \(\mathbb{Z}[q]\), so \(g_M^{(0)}(q)\) divides \(Q_M(z_M)\) and \(P_M(z_M)\), and therefore divides both \(B_{M, M} = Q_M(z_M) V_M\) and \(A_{M, M} = W_M P_M(z_M) - Q_M(z_M) U_M\) in \(\mathbb{Z}[q]\). Finally, every cyclotomic factor \(\Phi_{2p}\) of \(g_M^{(0)}\) has even index \(2p\), whereas every factor \(\Phi_d\) of \(g_M^{(1)}\) has odd index \(d\); since distinct cyclotomic polynomials are irreducible in \(\mathbb{Q}[q]\) and monic in \(\mathbb{Z}[q]\), \(\gcd(g_M^{(0)}, g_M^{(1)}) = 1\) in \(\mathbb{Z}[q]\). \qed
-
-\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
 \textbf{Proposition 3.2.} For every integer \(b \ge 2\), the \(\mathbb{Q}(\sqrt{2})\) Maass-form companion values \begin{gather*}W_2(1/b) = \sum_{n \ge 1} \frac{(-1; 1/b^2)_n (-1/b)^n}{(1/b; 1/b^2)_n}, \\ L(1/b) = \sum_{n \ge 1} \frac{(1/b^2; 1/b^2)_{n-1} (1/b)^n}{(-1/b^2; 1/b^2)_n}\end{gather*} are both irrational and satisfy \begin{gather*}\mu\bigl(W_2(1/b)\bigr) \le \frac{54\pi^2}{21\pi^2 - 134} = 7.2747246211910455\ldots, \\ \mu\bigl(L(1/b)\bigr) \le \frac{54\pi^2}{21\pi^2 - 134} = 7.2747246211910455\ldots\end{gather*}
 
@@ -522,8 +516,6 @@ By Lemma 4.1(b2), \(g_M(q)\) divides both \(B_{M, M}(q)\) and \(A_{M, M}(q)\) in
 
 \emph{Step 3 (Conclusion).} Evaluating the reciprocal polynomials \(q^{D(M)} B_{M, M}(1/q)\) and \(q^{D(M)} A_{M, M}(1/q)\) at \(q = b\) and dividing by \(g_M(b)\) produces integers \(q_M, p_M \in \mathbb{Z}\) with \(\mathcal{L}_M := q_M \xi - p_M \neq 0\). Since the sum of multiplicities of \(g_M\) is at most \(\sum_{p \le M} M/p = O(M \log M)\), Lemma 2.2(b) gives \(\log_b g_M(b) = \frac{1}{3} M^2 + O_b(M \log M)\). By Lemma 4.1(b1), \(D(M) = 5M^2 + O(M)\) and \(E(M) = 7M^2 + O(M)\), so \[\limsup_{M \to \infty} \frac{\log_b \max(1, |q_M|)}{M^2} \le 5 - \frac{1}{3} = \frac{14}{3}, \qquad \lim_{M \to \infty} \frac{-\log_b |\mathcal{L}_M|}{M^2} = (7 - 5) + \frac{1}{3} = \frac{7}{3}.\] Applying Lemma 2.2(c) with \(a_M = M^2 \log b\) proves \(\xi \notin \mathbb{Q}\) and \(\mu(\xi) \le 1 + \frac{14/3}{7/3} = 3\). \qed
 
-\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
-
 \textbf{Theorem 4.3.} For every integer \(b \ge 2\), Ramanujan\textquotesingle s false theta value \[\Psi_3(1/b) := \sum_{k=0}^\infty (-1)^k \left(b^{-k(3k+2)} + b^{-(k+1)(3k+1)}\right) = \sum_{n=0}^\infty (1/b; 1/b^2)_n b^{-n} = \sum_{n=0}^\infty \frac{(-1)^n b^{-(n^2+n)}}{(1/b; 1/b^2)_{n+1}}\] is irrational and satisfies \(\mu(\Psi_3(1/b)) \le \frac{7}{3}\).
 
 \emph{Proof.} First, in the proof of Theorem 4.2 we saw \(F_3(z) = \sum_{n \ge 0} \frac{z^n q^{n^2}}{(-z; q^2)_{n+1}} = H_q(-z; q^2)\); evaluating at \(z = -q\) gives \(\sum_{n \ge 0} \frac{(-1)^n q^{n^2+n}}{(q; q^2)_{n+1}} = H_q(q; q^2) = \sum_{n \ge 0} (q; q^2)_n q^n\). For the false theta representation, take \(b \to 0\) in the Rogers--Fine identity \(\sum_{n \ge 0} \frac{(a; Q)_n}{(b; Q)_n} t^n = \sum_{n \ge 0} \frac{(a; Q)_n (atQ/b; Q)_n b^n t^n Q^{n^2-n}(1 - atQ^{2n})}{(b; Q)_n (t; Q)_{n+1}}\), which gives \[\sum_{n \ge 0} (a; Q)_n t^n = \sum_{n \ge 0} (-1)^n a^n t^{2n} Q^{n(3n-1)/2} (1 - atQ^{2n}) \frac{(a; Q)_n}{(t; Q)_{n+1}}\] (or verify directly by observing both sides satisfy \((1 - t) f(t) = 1 - at f(Qt)\) with \(f(0) = 1\): at \(a = t = q, Q = q^2\), the factor \((1 - q^{4n+2})/(1 - q^{2n+1}) = 1 + q^{2n+1}\) cancels \((q; q^2)_n/(q; q^2)_{n+1}\) identically, leaving \(\sum_{n \ge 0} (-1)^n q^{3n^2 + 2n}(1 + q^{2n+1}) = \Psi_3(q)\)).
@@ -612,8 +604,6 @@ Summing \(v_1 + v_2 + v_3 + v_4\), the quotients \(q_j\) and \(q_a\) cancel iden
 \end{itemize}
 
 Thus \(D \ge -1\) in all cases, proving the divisibility. Coprimality with \(g_M^{(1)}\) is immediate since \(g_M^{(0, \mathrm{sharp})}\) uses only even cyclotomic indices. \qed
-
-\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
 \textbf{Proposition 4.5.} For every integer \(b \ge 2\), the \(\mathbb{Q}(\sqrt{2})\) Maass-form companion values \(W_2(1/b)\) and \(L(1/b)\) satisfy \begin{gather*}\mu\bigl(W_2(1/b)\bigr) \le \frac{18\pi^2}{7(\pi^2 - 6)} = 6.55854710587825\ldots, \\ \mu\bigl(L(1/b)\bigr) \le \frac{18\pi^2}{7(\pi^2 - 6)} = 6.55854710587825\ldots\end{gather*}
 
