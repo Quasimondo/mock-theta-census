@@ -24,6 +24,7 @@ The proofs and the text of this paper were produced with AI systems (Gemini Neon
 \bibitem{ADH} G. E. Andrews, F. J. Dyson, D. Hickerson, Partitions and indefinite quadratic forms, Invent. Math. 91 (1988), 391--407.
 \bibitem{Bu} P. Bundschuh, Ein Satz über ganze Funktionen und Irrationalitätsaussagen, Invent. Math. 9 (1969/70), 175--184.
 \bibitem{Bu2} P. Bundschuh, Versch\"arfung eines arithmetischen Satzes von Tschakaloff, Portugaliae Math. 33 (1974), 1--17.
+\bibitem{BS} P. Bundschuh, I. Shiokawa, A measure for the linear independence of certain numbers, Results Math. 7 (1984), 130--144.
 \bibitem{Co} H. Cohen, $q$-identities for Maass waveforms, Invent. Math. 91 (1988), 409--422.
 \bibitem{CFLZ} D. Corson, D. Favero, K. Liesinger, S. Zubairy, Characters and $q$-series in $\mathbb{Q}(\sqrt2)$, J. Number Theory 107 (2004), 392--405.
 \bibitem{Fi} N. J. Fine, Basic hypergeometric series and applications, Math. Surveys Monogr. 27, Amer. Math. Soc., 1988.
