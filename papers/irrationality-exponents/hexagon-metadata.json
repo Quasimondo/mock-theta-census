@@ -51,6 +51,21 @@
       "provider": "Anthropic",
       "name": "Claude Opus",
       "version": "5.5"
+    },
+    {
+      "provider": "FLINT",
+      "name": "python-flint",
+      "version": ""
+    },
+    {
+      "provider": "mpmath",
+      "name": "mpmath",
+      "version": ""
+    },
+    {
+      "provider": "SymPy",
+      "name": "SymPy",
+      "version": ""
     }
   ]
 }
