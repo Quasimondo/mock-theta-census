@@ -23,6 +23,7 @@ The proofs and the text of this paper were produced with AI systems (Gemini Neon
 \begin{thebibliography}{99}
 \bibitem{ADH} G. E. Andrews, F. J. Dyson, D. Hickerson, Partitions and indefinite quadratic forms, Invent. Math. 91 (1988), 391--407.
 \bibitem{Bu} P. Bundschuh, Ein Satz über ganze Funktionen und Irrationalitätsaussagen, Invent. Math. 9 (1969/70), 175--184.
+\bibitem{Bu2} P. Bundschuh, Versch\"arfung eines arithmetischen Satzes von Tschakaloff, Portugaliae Math. 33 (1974), 1--17.
 \bibitem{Co} H. Cohen, $q$-identities for Maass waveforms, Invent. Math. 91 (1988), 409--422.
 \bibitem{CFLZ} D. Corson, D. Favero, K. Liesinger, S. Zubairy, Characters and $q$-series in $\mathbb{Q}(\sqrt2)$, J. Number Theory 107 (2004), 392--405.
 \bibitem{Fi} N. J. Fine, Basic hypergeometric series and applications, Math. Surveys Monogr. 27, Amer. Math. Soc., 1988.
@@ -35,4 +36,5 @@ The proofs and the text of this paper were produced with AI systems (Gemini Neon
 \bibitem{MV} T. Matala-aho, K. Väänänen, On Diophantine approximations of mock theta functions of third order, Ramanujan J. 4 (2000), 13--28.
 \bibitem{Mi} A. B. Mingarelli, On the irrationality of Ramanujan's mock theta functions and other $q$-series at an infinite number of points, arXiv:0712.4002, 2007.
 \bibitem{Wa} G. N. Watson, The final problem: an account of the mock theta functions, J. London Math. Soc. 11 (1936), 55--80.
+\bibitem{Zu} W. Zudilin, An elementary proof of the irrationality of Tschakaloff series, arXiv:math/0506086, 2005.
 \end{thebibliography}
