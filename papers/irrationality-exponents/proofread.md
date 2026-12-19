@@ -43,3 +43,8 @@ Brief: `docs/psi-star-handoff.md`, "BRIEF FOR OPUS". Compared: `main.tex` / `mai
 - The lettered parts (a), (b), (c) of the statements are set as indented lists, while (a1), (b2) and the proof parts are ordinary paragraphs. This is readable, but not uniform.
 - Several long italic parentheticals remain: the "Short derivation" notes in Step 1 of Theorem 5.3 (up to 780 characters). They might read better in roman type. This changes nothing in the content.
 - The years of [Bu] ("1969/70") and of [LL], and the arXiv number of [KY], were not checked against the publications.
+
+## After the proofreading (Claude Fable 5.2, 19 Dec 2026)
+
+- 'Organisation': the redundant reference to Theorem 5.2(c) for Theorem 1.3 is removed, as noted above.
+- References: [Bu] (title, volume 9, 1969/70, pages 175-184) and [CFLZ] were confirmed by a web search on 18 Dec; the arXiv number of [KY] (2608.26918) with its title on 19 Dec. [LL] is Ramanujan J. 63 (2024), accepted in July 2023 (read in full on 18 Dec).

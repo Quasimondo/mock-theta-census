@@ -80,7 +80,7 @@ Our search of the literature after \cite{LL} was limited to web searches and the
 
 \subsection{Organisation and status of the claims}
 
-Sections 2 to 5 contain complete proofs. Theorem 1.1 is Theorem 2.4 for $b\ge2$ and Theorem 5.2(a) in general. Theorem 1.2 is Theorems 2.3 and 4.3 with Theorem 5.2(b), (d). Theorem 1.3 is Theorem 4.2 with Theorem 5.2(c) for $\psi,\phi,\nu$, and Theorem 5.3 for $f,\omega,\chi,\rho$. Theorem 1.4 is Theorem 5.2(e); Propositions 3.2 and 4.5 are two weaker bounds on the way to it, kept because the proof of Theorem 5.2(e) uses their steps. Statements about computations are marked as such; they are collected in Section 6 and are not used in the proofs. Section 7 contains remarks and open questions.
+Sections 2 to 5 contain complete proofs. Theorem 1.1 is Theorem 2.4 for $b\ge2$ and Theorem 5.2(a) in general. Theorem 1.2 is Theorems 2.3 and 4.3 with Theorem 5.2(b), (d). Theorem 1.3 is Theorem 4.2 for $\psi,\phi,\nu$ (it covers both signs of $b$) and Theorem 5.3 for $f,\omega,\chi,\rho$. Theorem 1.4 is Theorem 5.2(e); Propositions 3.2 and 4.5 are two weaker bounds on the way to it, kept because the proof of Theorem 5.2(e) uses their steps. Statements about computations are marked as such; they are collected in Section 6 and are not used in the proofs. Section 7 contains remarks and open questions.
 
 **Acknowledgement.** This work was prompted by the preprint \cite{K1}, whose Remark 5.7 asks for the congruence argument at other parameters.
 
