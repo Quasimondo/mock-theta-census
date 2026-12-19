@@ -48,3 +48,4 @@ Brief: `docs/psi-star-handoff.md`, "BRIEF FOR OPUS". Compared: `main.tex` / `mai
 
 - 'Organisation': the redundant reference to Theorem 5.2(c) for Theorem 1.3 is removed, as noted above.
 - References: [Bu] (title, volume 9, 1969/70, pages 175-184) and [CFLZ] were confirmed by a web search on 18 Dec; the arXiv number of [KY] (2608.26918) with its title on 19 Dec. [LL] is Ramanujan J. 63 (2024), accepted in July 2023 (read in full on 18 Dec).
+- Lemma 5.1(a1) (first point of 'Left for Mario'): the statement now takes a complex ξ and concludes for the real numbers ξ′ = r₁ + r₂ξ; in the proof the passage to ξ′ comes first. Changed in addendum v243, the paper is rebuilt.
