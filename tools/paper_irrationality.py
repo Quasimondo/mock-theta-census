@@ -95,6 +95,7 @@ PREAMBLE = r"""\documentclass[11pt]{amsart}
 \usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
 \providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
 \setlist{leftmargin=2em}
+\setlist[enumerate,1]{wide}   % parts (a), (b), (c) and numbered steps are set like paragraphs, as (a1), (b2) are
 \tolerance=1500
 \emergencystretch=3em
 \allowdisplaybreaks[2]
@@ -150,6 +151,7 @@ def segment(key):
     s = re.sub(r"`v2\d\d` (?=(Theorem|Lemma|Proposition|Corollary))", "", s)
     s = re.sub(r" of `v2\d\d`", "", s)
     s = s.replace("$\\square$", "\\qed")
+    s = re.sub(r"(?m)^(\s*)\*\((Short derivation.*)\)\*$", r"\1(\2)", s)      # long notes in italics read badly: roman
     # bold carried over from the addenda: labels ending in ':' become italic, other emphasis becomes plain text;
     # the statement headers (**Lemma 2.1.** etc.) stay bold
     s = re.sub(r"\*\*((?:(?!\*\*).)+?:)\*\*", r"*\1*", s)
