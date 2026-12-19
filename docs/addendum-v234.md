@@ -197,7 +197,7 @@ On the other side Π₀₀ = Σ_d (𝒜^d)₀₀. A word X^i Y^k with i + k = d 
 
 1. No further zeros of A(h/m; z) on |z| = 1 (Observation M97 (a)); equivalently, for z = ζ^j, that X₀, X₁-type combinations V₀S_k + V₁T_k do not vanish for 1 < k < m.
 2. Even m: the system exists (𝒜^m = X^m + Y^m still holds), but Theorem 242 has no saddle term; not looked at.
-3. The fixed-z function F(ζ; q) at 5 | m, h ≡ ±1: its leading term vanishes (Corollary 99 (c)); whether it is bounded was not known here (Theorem 244 treats ψ₀(q) = qF(q; q), where z moves with q). Answered in `addendum-v237.md` (Gemini, 18 Dec 2026): it is not bounded; F(ζ; ζe^{−t}) = (2πm²t/β)^{1/2}e^{π²/(60m²t)}·(𝔤(y)/m²)·(z·dA/dz)(ζ) + O(t·e^{π²/(60m²t)}), with |…| = (πt/(5m))^{1/2}φ^{1/m}|S_{m−1}′(1; ζ)|e^{π²/(60m²t)}; proved to be nonzero for m = 5, numerically for 5 | m ≤ 85.
+3. The fixed-z function F(ζ; q) at 5 | m, h ≡ ±1: its leading term vanishes (Corollary 99 (c)); whether it is bounded was not known here (Theorem 244 treats ψ₀(q) = qF(q; q), where z moves with q). Answered in `addendum-v237.md` (Gemini Neon, 18 Dec 2026): it is not bounded; F(ζ; ζe^{−t}) = (2πm²t/β)^{1/2}e^{π²/(60m²t)}·(𝔤(y)/m²)·(z·dA/dz)(ζ) + O(t·e^{π²/(60m²t)}), with |…| = (πt/(5m))^{1/2}φ^{1/m}|S_{m−1}′(1; ζ)|e^{π²/(60m²t)}; proved to be nonzero for m = 5, numerically for 5 | m ≤ 85.
 4. Theorem 241 for z = q (ψ₀), as in v233 §7.
 
 ## Scripts

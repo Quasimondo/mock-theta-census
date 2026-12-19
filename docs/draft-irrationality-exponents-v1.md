@@ -2,7 +2,7 @@
 
 **Research announcement. Draft v1, 18 December 2026.**
 
-Mario Klingemann (direction), with AI models: the proofs were written by Gemini (in Antigravity); they were read for soundness by Claude Fable 5.2 (Anthropic), which wrote this announcement, and rechecked by a second model, Claude Opus 5.5, with separate code.
+Mario Klingemann (direction), with AI models: the proofs were written by Gemini Neon (in Antigravity); they were read for soundness by Claude Fable 5.2 (Anthropic), which wrote this announcement, and rechecked by a second model, Claude Opus 5.5, with separate code.
 
 **Status of this draft.** Every proof behind this announcement was written by an AI model. None has been verified by a mathematician, and nothing here is formalised in a proof assistant. "Proved" below means that a complete argument is written in the repository; it does not mean refereed. The method is not ours: the Padé approximants and their iteration are due to Matala-aho and Väänänen [MV], and the idea of dividing a common cyclotomic factor out of them is due to Krisman [K1] (December 2026). The search of the literature is partial (§5), and nothing here is a claim of priority. Corrections are welcome: [github.com/Quasimondo/mock-theta-census](https://github.com/Quasimondo/mock-theta-census).
 
@@ -170,7 +170,7 @@ Proved, in the sense of the status note: Theorems 1 to 4. The second model (Clau
 - Theorem 2 is Theorem 252 of v239 and Theorem 256 of [`docs/addendum-v240.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/addendum-v240.md), with Theorem 261 (b), (d).
 - Theorem 3 is Theorem 255 of v240 ($\psi,\phi,\nu$) and Theorem 262 with Corollary 105 of v243 ($f,\omega,\chi,\rho$).
 - Theorem 4 is Theorem 261 (e) of v243, which sharpens Theorem 254 of v239 ($7.2747\ldots$) and Theorem 257 of v240 ($6.5585\ldots$).
-- The lemmas: P320 to P322 (v239), P323, P324 (v240), P328 (v243). All three addenda were written by Gemini on 18 December 2026; each begins with the report of the independent check and with a reading note that lists what was corrected.
+- The lemmas: P320 to P322 (v239), P323, P324 (v240), P328 (v243). All three addenda were written by Gemini Neon on 18 December 2026; each begins with the report of the independent check and with a reading note that lists what was corrected.
 - Scripts and logs: [`psi_star/v239/`](https://github.com/Quasimondo/mock-theta-census/tree/main/psi_star/v239), [`psi_star/v240/`](https://github.com/Quasimondo/mock-theta-census/tree/main/psi_star/v240), [`psi_star/v243/`](https://github.com/Quasimondo/mock-theta-census/tree/main/psi_star/v243); in each, `check_v*.py` is the independent check.
 - The record of the literature searches: [`docs/novelty-markers.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/novelty-markers.md) and [`docs/library.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/library.md). A misprint in [MV] that we met is in [`docs/errata.md`](https://github.com/Quasimondo/mock-theta-census/blob/main/docs/errata.md).
 - These results came out of a computational census of Ramanujan-style q-series; the census and a map of all results are at [quasimondo.github.io/mock-theta-census](https://quasimondo.github.io/mock-theta-census/).
@@ -192,4 +192,4 @@ Proved, in the sense of the status note: Theorems 1 to 4. The second model (Clau
 
 ## How to cite
 
-M. Klingemann, with Gemini (Google), Claude Fable 5.2 and Claude Opus 5.5 (Anthropic), *Irrationality exponents of Euler's product, of Ramanujan's third-order mock theta functions and of related q-series at q = 1/b*, research announcement, draft v1, 18 December 2026. https://quasimondo.github.io/mock-theta-census/draft-irrationality-exponents-v1.html
+M. Klingemann, with Gemini Neon (Google), Claude Fable 5.2 and Claude Opus 5.5 (Anthropic), *Irrationality exponents of Euler's product, of Ramanujan's third-order mock theta functions and of related q-series at q = 1/b*, research announcement, draft v1, 18 December 2026. https://quasimondo.github.io/mock-theta-census/draft-irrationality-exponents-v1.html
