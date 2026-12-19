@@ -9,7 +9,7 @@ mock theta functions, σ\*, Ψ₃, W₂ and L at q = ±1/b. 36 pages.
 | `main.tex` | the TeX source, **generated** by `tools/paper_irrationality.py`: do not edit it by hand |
 | `front.md`, `back.md` | the hand-written parts: introduction; computations, remarks, the statement on AI tools, references |
 | `hexagon-submission.zip` | what is uploaded: `main.tex` and `anc/` (the programs of `psi_star/v239`, `v240`, `v243` and their logs) |
-| `hexagon-metadata.json` | the fields of the submission form; the declarations in it are left for the author |
+| `hexagon-metadata.json` | the fields of the submission form, with the author's declarations (set by Mario, 19 Dec 2026) |
 
 Sections 2 to 5 are the proof sections of the three addenda (each found by its first words, up to the next `## ` heading) and converted mechanically:
 the labels are renumbered (Lemma P320 → Lemma 2.1, …; the table `LABELS` in the script), references to the
@@ -18,6 +18,6 @@ of a proof is made in the addendum and the paper is rebuilt:
 
     python3 tools/paper_irrationality.py
 
-Before submission the paper needs one proofreading pass of the conversion; the brief is in `docs/psi-star-handoff.md` ("BRIEF FOR OPUS"). To submit: either the web form (upload the ZIP, copy the fields from the JSON file), or
+The conversion was proofread by Claude Opus on 19 Dec 2026 (brief in `docs/psi-star-handoff.md`, "BRIEF FOR OPUS"); the findings, the changes made after them and the second reading are in `proofread.md`. To submit: either the web form (upload the ZIP, copy the fields from the JSON file), or
 `tools/hexagon_submit.py` (untested; it stops before the commit). The short announcement of the same results is
 `docs/draft-irrationality-exponents-v1.md`.
