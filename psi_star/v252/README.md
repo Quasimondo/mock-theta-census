@@ -14,3 +14,7 @@ python proof_volume_uniform.py
 ```
 
 Requires `numpy` and `mpmath`.
+
+## Independent check
+
+`check_v252.py`, `run_log_check_v252.txt`: independent check by the second model (Claude Opus; 14 checks; numpy, scipy, mpmath, python-flint; about 80 seconds).
