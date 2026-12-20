@@ -32,6 +32,8 @@ public import MockTheta.ZSeries
 public import MockTheta.MomentsK1
 public import MockTheta.ThetaE
 public import MockTheta.LemmaP129
+public import MockTheta.BlrP126
+public import MockTheta.BlrP128
 public import MockTheta.LemmaP123
 public import MockTheta.LemmaP130
 public import MockTheta.LemmaP134
