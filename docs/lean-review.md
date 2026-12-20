@@ -1288,14 +1288,21 @@ None at the moment.
 
 ## v239 Lemma P321
 
-- **Lean:** `MockTheta.criterion`, `lean/MockTheta/IrrCriterion.lean`; part (c) only. (Reviewed 20 Dec 2026, commit `b18afa8`; not yet in `lean/lean-status.json`.)
-- **Statement:** if a_M → ∞, a_{M+1} ≤ (1 + ε)a_M eventually for every ε > 0, (P_M, Q_M) ∈ ℤ² with 𝓛_M = Q_Mξ − P_M ≠ 0 eventually, |Q_M| ≤ e^{(α+ε)a_M} and e^{−(β+ε)a_M} ≤ |𝓛_M| ≤ e^{−(β−ε)a_M} eventually for every ε > 0, with α ≥ 0, β > 0, then ξ is irrational and μ(ξ) ≤ 1 + α/β, where μ(ξ) ≤ m means: for every ε > 0, |ξ − p/q| ≥ q^{−(m+ε)} for all p and all large q.
-- **Scope:** the text's limit hypotheses written as eventual bounds for each ε (equivalent, since α ≥ 0 makes log max(1, |q_M|) and log|q_M| interchangeable in the bound); only the upper half of a_M/a_{M−1} → 1 is assumed, so the Lean statement is slightly stronger. Parts (a) and (b) are not formalised.
-- **Verdict:** matches (part (c)).
+- **Lean:** `MockTheta.V239.criterion`, `lean/MockTheta/IrrCriterion.lean` (part (c)); `MockTheta.V239.cyc_pow_dvd_Ap_Bp`, `lean/MockTheta/IrrPade.lean` (part (a) at δ = 1, a = 0). (Part (c) reviewed 20 Dec 2026 at commit `b18afa8`; part (a) reviewed 20 Dec 2026 at commit `e56e285`.)
+- **Statement:** (c) if a_M → ∞, a_{M+1} ≤ (1 + ε)a_M eventually for every ε > 0, (P_M, Q_M) ∈ ℤ² with 𝓛_M = Q_Mξ − P_M ≠ 0 eventually, |Q_M| ≤ e^{(α+ε)a_M} and e^{−(β+ε)a_M} ≤ |𝓛_M| ≤ e^{−(β−ε)a_M} eventually for every ε > 0, with α ≥ 0, β > 0, then ξ is irrational and μ(ξ) ≤ 1 + α/β, where μ(ξ) ≤ m means: for every ε > 0, |ξ − p/q| ≥ q^{−(m+ε)} for all p and all large q. (a) For d ≥ 1 and N ≤ min(⌊k/d⌋, ⌊(M+1)/d⌋ + ⌊M/d⌋), Φ_d^N divides B_{M,k} = Q_M(z_k)V_k and A_{M,k} = W_kP_M(z_k) − Q_M(z_k)U_k in ℤ[X], with W, U, V by the recursion of §2 at δ = 1 (W_{i+1} = X^{i+2}W_i, U_{i+1} = W_i − (1 − X^{i+1})U_i, V_{i+1} = −(1 − X^{i+1})V_i), z_k = X^{k+1}, and Q_M, P_M the Padé pair of Lemma P320 at a = 0, Q = X.
+- **Scope:** (c): the text's limit hypotheses written as eventual bounds for each ε (equivalent, since α ≥ 0 makes log max(1, |q_M|) and log|q_M| interchangeable in the bound); only the upper half of a_M/a_{M−1} → 1 is assumed, so the Lean statement is slightly stronger. (a): only δ = 1, a = 0 (Euler's product), where ν_d(k) = ⌊k/d⌋; divisibility by Φ_d^N for every N ≤ N_d is the same as by Φ_d^{N_d}. The case δ = 2 (odd d, a = 0 or a = −q^s) and part (b) are not formalised.
+- **Verdict:** matches (parts (c) and (a) at δ = 1, a = 0).
+
+## v239 Theorem 253
+
+- **Lean:** `MockTheta.V239.theorem253`, `lean/MockTheta/IrrEuler.lean`. (Reviewed 20 Dec 2026, commit `e56e285`.)
+- **Statement:** for every natural b ≥ 2 there is a real ξ_E that is the limit of the partial products ∏_{n<N}(1 − b^{−(n+1)}), is irrational, and satisfies μ(ξ_E) ≤ 41π²/(21π² − 30), with μ(ξ) ≤ m in the sense of `IrrExpLe`: for every ε > 0, |ξ − p/q| ≥ q^{−(m+ε)} for all integers p and all large natural q.
+- **Scope:** the theorem as stated in v239 (b ≥ 2); the value (1/b; 1/b)_∞ is given as the limit of the partial products. The negative bases b ≤ −2 belong to v243 (Theorem 261 (f)) and are not part of this statement. Only the standard axioms (propext, Classical.choice, Quot.sound).
+- **Verdict:** matches.
 
 ## v239 Lemma P320
 
-- **Lean:** `MockTheta.Sc_eq`, `lean/MockTheta/IrrQBin.lean`; part (b) at a = 0 only. (Reviewed 20 Dec 2026, commit `b18afa8`; not yet in `lean/lean-status.json`.)
+- **Lean:** `MockTheta.V239.Sc_eq`, `lean/MockTheta/IrrQBin.lean`; part (b) at a = 0 only. (Reviewed 20 Dec 2026, commit `b18afa8`.)
 - **Statement:** in every commutative ring, with e_j = (−1)^j x^{C(j,2)} [M; j]_x (x^{M+2−j}; x)_j, the coefficient Σ_{j≤M} e_j (x; x)_{m−j} of z^m in Q_M(z)G_0(z; x) is 0 for M < m ≤ 2M and equals x^{M(M+1)}(x; x)_{m−M}(x^{m−2M}; x)_M for m ≥ 2M + 1.
 - **Scope:** a = 0 and Q = x (Euler's product; σ* with x = q²), which is r_m of (b) at a = 0, since (x; x)_{m−M−1}/(x; x)_{m−2M−1} = (x^{m−2M}; x)_M. The general a, part (a), and the coefficients m ≤ M (which define P_M) are not formalised.
 - **Verdict:** matches (part (b) at a = 0).
