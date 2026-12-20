@@ -1,0 +1,55 @@
+PASS k' = 1: JL value = v242 value (8.31e-61)
+k' = 1  JL value (-0.166666666667 + 0.57735026919j)   v242 value (-0.166666666667 + 0.57735026919j)  R = (-7.2736e-63 + 0.57735j)
+   s=0.02 |g3|=3.56859  g3-JL=3.687  g3-M/2-v242=0.01073  modterm=3.691  identity err=5.37e-186
+PASS   Gordon-McIntosh identity at s = 0.02
+   s=0.01 |g3|=5.03295  g3-JL=5.166  g3-M/2-v242=0.005333  modterm=5.168  identity err=6.78e-330
+PASS   Gordon-McIntosh identity at s = 0.01
+   s=0.005 |g3|=7.12812  g3-JL=7.271  g3-M/2-v242=0.002658  modterm=7.272  identity err=7.54e-618
+PASS   Gordon-McIntosh identity at s = 0.005
+PASS   eta-quotient term grows like s^(-1/2): ratio 1.4072 (sqrt 2 = 1.4142)
+PASS   g3 - M/2 - v242 value = O(s): ratio 2.006
+PASS k' = 2: JL value = v242 value (2.39e-60)
+k' = 2  JL value (-0.455341801261 + 0.622008467928j)   v242 value (-0.455341801261 + 0.622008467928j)  R = (-0.288675 + 0.288675j)
+   s=0.005 |g3|=5.31307  g3-JL=5.14  g3-M/2-v242=0.002818  modterm=5.142  identity err=3.66e-186
+PASS   Gordon-McIntosh identity at s = 0.005
+   s=0.0025 |g3|=7.41021  g3-JL=7.253  g3-M/2-v242=0.001415  modterm=7.254  identity err=4.11e-330
+PASS   Gordon-McIntosh identity at s = 0.0025
+   s=0.00125 |g3|=10.3913  g3-JL=10.25  g3-M/2-v242=0.0007088  modterm=10.25  identity err=2.74e-618
+PASS   Gordon-McIntosh identity at s = 0.00125
+PASS   eta-quotient term grows like s^(-1/2): ratio 1.4124 (sqrt 2 = 1.4142)
+PASS   g3 - M/2 - v242 value = O(s): ratio 1.996
+PASS k' = 4: JL value = v242 value (3.43e-60)
+k' = 4  JL value (-0.901047570291 + 0.779039102362j)   v242 value (-0.901047570291 + 0.779039102362j)  R = (-0.288675 + 1.12779e-61j)
+   s=0.00125 |g3|=8.0704  g3-JL=7.241  g3-M/2-v242=0.004145  modterm=7.245  identity err=5.01e-186
+PASS   Gordon-McIntosh identity at s = 0.00125
+   s=0.000625 |g3|=11.0534  g3-JL=10.24  g3-M/2-v242=0.002104  modterm=10.24  identity err=1.29e-329
+PASS   Gordon-McIntosh identity at s = 0.000625
+   s=0.000312 |g3|=15.2811  g3-JL=14.48  g3-M/2-v242=0.00106  modterm=14.48  identity err=7.45e-618
+PASS   Gordon-McIntosh identity at s = 0.000312
+PASS   eta-quotient term grows like s^(-1/2): ratio 1.4138 (sqrt 2 = 1.4142)
+PASS   g3 - M/2 - v242 value = O(s): ratio 1.985
+PASS k' = 5: JL value = v242 value (2.22e-59)
+k' = 5  JL value (-1.1532490044 + 0.787646212967j)   v242 value (-1.1532490044 + 0.787646212967j)  R = (-0.245562 - 0.0797878j)
+   s=0.0008 |g3|=9.23647  g3-JL=8.092  g3-M/2-v242=0.005101  modterm=8.097  identity err=2.25e-185
+PASS   Gordon-McIntosh identity at s = 0.0008
+   s=0.0004 |g3|=12.5776  g3-JL=11.44  g3-M/2-v242=0.002587  modterm=11.45  identity err=1.24e-329
+PASS   Gordon-McIntosh identity at s = 0.0004
+   s=0.0002 |g3|=17.3087  g3-JL=16.18  g3-M/2-v242=0.001303  modterm=16.18  identity err=2.5e-617
+PASS   Gordon-McIntosh identity at s = 0.0002
+PASS   eta-quotient term grows like s^(-1/2): ratio 1.4139 (sqrt 2 = 1.4142)
+PASS   g3 - M/2 - v242 value = O(s): ratio 1.986
+PASS k' = 7: JL value = v242 value (3.05e-60)
+k' = 7  JL value (-1.63794402509 + 0.593593621825j)   v242 value (-1.63794402509 + 0.593593621825j)  R = (-0.136057 - 0.17061j)
+   s=0.000408 |g3|=11.2342  g3-JL=9.57  g3-M/2-v242=0.006638  modterm=9.576  identity err=3.62e-185
+PASS   Gordon-McIntosh identity at s = 0.000408
+   s=0.000204 |g3|=15.1977  g3-JL=13.54  g3-M/2-v242=0.003362  modterm=13.54  identity err=9.11e-330
+PASS   Gordon-McIntosh identity at s = 0.000204
+   s=0.000102 |g3|=20.8031  g3-JL=19.14  g3-M/2-v242=0.001692  modterm=19.15  identity err=2.39e-617
+PASS   Gordon-McIntosh identity at s = 0.000102
+PASS   eta-quotient term grows like s^(-1/2): ratio 1.4141 (sqrt 2 = 1.4142)
+PASS   g3 - M/2 - v242 value = O(s): ratio 1.987
+all checks passed
+
+real	2m39,675s
+user	2m39,628s
+sys	0m0,035s

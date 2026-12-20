@@ -17,3 +17,4 @@ Verification script for [`docs/addendum-v242.md`](../../docs/addendum-v242.md) (
 python psi_star/v242/g3_boundary_limits.py
 ```
 - `check_v242.py` (Claude Opus, 18 Dec 2026): independent check; output in `run_log_check_v242.txt`.
+- `check_v242_jl44.py` (Claude Opus, 20 Dec 2026): Jang–Löbrich §4.4 against Theorem 260 (k′ = 1, 2, 4, 5, 7); output in `run_log_check_v242_jl44.txt`.
