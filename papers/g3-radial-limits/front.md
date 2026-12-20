@@ -44,7 +44,7 @@ $$\lim_{t\to0^+}\Bigl(g_3(\zeta_b^aq^A,q^B)-\tfrac12M^{\varepsilon}_{a,b,A,B}(q)
 
 *the constant term of the Laurent expansion at $u=0$.*
 
-So at every root of unity one of the five forms $0$, $M^{\pm}$, $\frac12M^{\pm}$ has to be subtracted (Corollary 7.3). In the boundary case both $g_3$ and $M^\varepsilon$ grow like $t^{-1/2}$, in the ratio $1:2$. The proof of Theorem C uses a product formula for the cyclic sum $\sum_{r<m}q_0^r(x_1;q_0)_r(q_0x_2;q_0)_r$ on the Fermat curve $x_1^{-m}+x_2^{-m}=1$ (Lemma 6.1), which may be of interest in itself.
+So at every root of unity one of the five forms $0$, $M^{\pm}$, $\frac12M^{\pm}$ has to be subtracted (Corollary 7.3). In the boundary case both $g_3$ and $M^\varepsilon$ grow like $t^{-1/2}$, in the ratio $1:2$. The proof of Theorem C uses a product formula for the cyclic sum $\sum_{r<m}q_0^r(x_1;q_0)_r(q_0x_2;q_0)_r$ on the Fermat curve $x_1^{-m}+x_2^{-m}=1$ (Lemma 6.1). It is of the same kind as Baxter's summation formula for the chiral Potts model and may be a consequence of it; see Remark 8.2.
 
 **Relation to \cite[§4.4]{JL}.** In \cite[§4.4]{JL} the subfamily $hB'\equiv1\pmod{k'}$ of the boundary case is treated: it is reduced by the functional equation of $g_3$ to $g_3(x,x^6)$ at $x\to\zeta_{6k'}$, an identity of Gordon and McIntosh for $g_3(x,x^6)$ is used, and it is stated that there $g_3$ itself has a radial limit. We find that this needs a correction: the eta quotient in that identity does not vanish at these cusps but grows like $t^{-1/2}$, so $g_3$ is unbounded. The constant given in \cite[§4.4]{JL} is nevertheless the limit of Theorem C, after the subtraction of $\frac12M^\varepsilon$. See Remark 8.1.
 
