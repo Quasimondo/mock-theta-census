@@ -209,5 +209,9 @@ public import MockTheta.IrrV243Crit
 public import MockTheta.IrrV243Kappa
 public import MockTheta.IrrV243Opt
 public import MockTheta.IrrV243Win
+public import MockTheta.IrrV243Defs
+public import MockTheta.IrrV243Deg
+public import MockTheta.IrrV243Pade
+public import MockTheta.IrrV243Series
 public import MockTheta.IrrMockB2
 public import MockTheta.IrrMockThm255

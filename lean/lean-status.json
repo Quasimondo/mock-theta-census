@@ -5582,6 +5582,8 @@
     "a": "proved",
     "a1": "proved",
     "a2": "proved",
+    "b": "proved",
+    "b1, degrees": "proved",
     "b2": "proved"
    },
    "decls": [
@@ -5626,12 +5628,36 @@
      "scope": "**v243 Lemma P328 (a)**: (a1) the criterion over `ℤ[ω₃]` (which contains the case `ℤ`, `crit243_P328a1_int`), and (a2) the cyclotomic estimate at `|b| ≥ 2` (`lemmaP328a2`). [formalises: v243 Lemma P328 (a)]"
     },
     {
+     "name": "MockTheta.V243.natDegree_AF_le",
+     "part": "b1, degrees",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Deg.lean",
+     "line": 241,
+     "scope": "`deg A_{M,k} ≤ D(M, k) = δ(2M² + M(k − M)⁺ + C(k,2) + 4M + 2k)` (v243 Lemma P328 (b1)), for `Q = X^δ`, `deg a + 1 ≤ δ`, `deg z ≤ 1`. [formalises: v243 Lemma P328 (b1, degrees)]"
+    },
+    {
      "name": "MockTheta.V243.lemmaP328b2",
      "part": "b2",
      "status": "proved",
      "file": "lean/MockTheta/IrrV243Opt.lean",
      "line": 47,
      "scope": "**v243 Lemma P328 (b2).** For `0 ≤ c₀ < 3/4`, `κ = 1` is admissible (`β(1) > 0`), gives `μ(1) = (7/2)/(1 + c₀)`, and is the unique strict global minimum of `μ` on `{κ > 0 : β(κ) > 0}`. [formalises: v243 Lemma P328 (b2)]"
+    },
+    {
+     "name": "MockTheta.V243.rF_eq",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Pade.lean",
+     "line": 178,
+     "scope": "**v243 Lemma P328 (b)**, the remainder: for `m > M`, `(c; Q)_m` times the coefficient of `z^m` in `Q_M(z) F_c(z; Q)` is `0` for `M < m ≤ 2M` and `(−1)^M c^M Q^{M(3M−1)/2} (Q^{m−2M}; Q)_M (c; Q)_M` for `m ≥ 2M + 1`, in every commutative ring (`M(3M−1)/2 = C(M,2) + M²`). This is `r_m^full = (−1)^M c^M Q^{M(3M−1)/2} (Q^{m−2M}; Q)_M/(cQ^M; Q)_{m−M}` multiplied by `(c; Q)_m = (c; Q)_M (cQ^M; Q)_{m−M}`."
+    },
+    {
+     "name": "MockTheta.V243.QF_Fser_sub_PF",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Pade.lean",
+     "line": 266,
+     "scope": "**v243 Lemma P328 (b)**: `Q_M(z) F_c(z; Q) − P_M(z) = Σ_{m ≥ 2M+1} r_m^full z^m` with `r_m^full = (−1)^M c^M Q^{M(3M−1)/2} (Q^{m−2M}; Q)_M (c; Q)_M/(c; Q)_m`, as formal power series over any commutative ring in which every `(c; Q)_n` is invertible (`u n` its inverse)."
     }
    ],
    "parts_stated": [
@@ -5710,9 +5736,42 @@
    "label": "262",
    "status": "partial",
    "parts": {
+    "Step 1, f and ω": "proved",
     "f and ω, window divisors": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V243.gF_dvd_BF_AF",
+     "part": "f and ω, window divisors",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Deg.lean",
+     "line": 315,
+     "scope": "The window divisor for `f` (`Q = q`, `a = −1`, `c = −q`): `g_M^{(f)}` divides `B_{M,k}` and `A_{M,k}` for every `k` and `z`. [formalises: v243 Theorem 262 (f and ω, window divisors)]"
+    },
+    {
+     "name": "MockTheta.V243.gZp_dvd_BF_AF",
+     "part": "f and ω, window divisors",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Deg.lean",
+     "line": 322,
+     "scope": "The window divisor for `ω` (`Q = q²`, `a = q`, `c = q³`): `g_M^{(ω)} = gZp M` divides `B_{M,k}` and `A_{M,k}` for every `k` and `z`. [formalises: v243 Theorem 262 (f and ω, window divisors)]"
+    },
+    {
+     "name": "MockTheta.V243.mtf_eq",
+     "part": "Step 1, f and ω",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Series.lean",
+     "line": 305,
+     "scope": "**v243 Theorem 262, Step 1 for `f`**: `f(q) = 2 − F_{−q}(−q; q)` for real `|q| ≤ 1/2`. [formalises: v243 Theorem 262 (Step 1, f and ω)]"
+    },
+    {
+     "name": "MockTheta.V243.mtω_eq",
+     "part": "Step 1, f and ω",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Series.lean",
+     "line": 350,
+     "scope": "**v243 Theorem 262, Step 1 for `ω`**: `(1 − q) ω(q) = F_{q³}(q; q²)` for real `|q| ≤ 1/2`. [formalises: v243 Theorem 262 (Step 1, f and ω)]"
+    },
     {
      "name": "MockTheta.V239.tendsto_gF",
      "part": "f and ω, window divisors",

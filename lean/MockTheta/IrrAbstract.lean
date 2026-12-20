@@ -6,13 +6,14 @@ import Mathlib.Tactic
 /-!
 # An abstract form of the Padé-to-irrationality assembly
 
-`irr_of_pade`: for an integer `b ≥ 2` and `x = 1/b`, polynomials `A_M, B_M ∈ ℤ[X]` of degree at
-most `D(M)` with a monic common divisor `G_M`, such that `|B_M(x)| ≤ K(M+1)`,
-`x^{E(M)}/K ≤ |B_M(x) ξ − A_M(x)| ≤ K x^{E(M)}` and `|log |G_M(x)|| ≤ K M (1 + log M)`, with
+`irr_of_pade_abs`: for an integer `b` with `|b| ≥ 2` and `x = 1/b`, polynomials
+`A_M, B_M ∈ ℤ[X]` of degree at most `D(M)` with a monic common divisor `G_M`, such that
+`|B_M(x)| ≤ K(M+1)`, `|x|^{E(M)}/K ≤ |B_M(x) ξ − A_M(x)| ≤ K |x|^{E(M)}` and
+`|log |G_M(x)|| ≤ K M (1 + log M)`, with
 `D/M² → d₀`, `E/M² → e₀`, `deg G/M² → c₀`, `c₀ < d₀` and `β = e₀ − d₀ + c₀ > 0`: every `ξ'` with
 `u ξ' = v ξ + w` (`u, v ≠ 0`) is irrational with `μ(ξ') ≤ 1 + (d₀ − c₀)/β`. This is the proof of
 v239 Theorems 252–254 (Lemma P321 (c)) with the construction left abstract; v240 Theorems 255,
-256 are instances.
+256 are instances (through `irr_of_pade`, the case `b ≥ 2`).
 -/
 
 @[expose] public section
@@ -55,17 +56,17 @@ lemma ab_tendsto_err {K : ℝ} (hK : 0 < K) (c : ℝ) :
   field_simp
   ring
 
-/-- The abstract assembly (see the module docstring). -/
-theorem irr_of_pade {b : ℤ} (hb : 2 ≤ b) {ξ : ℝ} (Ap Bp G : ℕ → ℤ[X]) (D E : ℕ → ℕ)
+/-- The abstract assembly (see the module docstring), for every integer `b` with `|b| ≥ 2`. -/
+theorem irr_of_pade_abs {b : ℤ} (hb : 2 ≤ |b|) {ξ : ℝ} (Ap Bp G : ℕ → ℤ[X]) (D E : ℕ → ℕ)
     {K d0 e0 c0 : ℝ} (hK : 1 ≤ K)
     (hGm : ∀ M, (G M).Monic) (hGA : ∀ M, G M ∣ Ap M) (hGB : ∀ M, G M ∣ Bp M)
     (hdA : ∀ M, (Ap M).natDegree ≤ D M) (hdB : ∀ M, (Bp M).natDegree ≤ D M)
     (hBv : ∀ M, 1 ≤ M → |(Bp M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹| ≤ K * (M + 1))
-    (hL1 : ∀ M, 1 ≤ M → (b : ℝ)⁻¹ ^ E M / K ≤
+    (hL1 : ∀ M, 1 ≤ M → |(b : ℝ)⁻¹| ^ E M / K ≤
       |(Bp M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹ * ξ - (Ap M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹|)
     (hL2 : ∀ M, 1 ≤ M →
       (|(Bp M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹ * ξ -
-        (Ap M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹|) ≤ K * (b : ℝ)⁻¹ ^ E M)
+        (Ap M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹|) ≤ K * |(b : ℝ)⁻¹| ^ E M)
     (hGv : ∀ M, (G M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹ ≠ 0 ∧
       |log (abs ((G M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹))| ≤ K * M * (1 + log M))
     (hD : Tendsto (fun M : ℕ ↦ (D M : ℝ) / (M : ℝ) ^ 2) atTop (𝓝 d0))
@@ -76,14 +77,11 @@ theorem irr_of_pade {b : ℤ} (hb : 2 ≤ b) {ξ : ℝ} (Ap Bp G : ℕ → ℤ[X
     Irrational ξ' ∧ IrrExpLe ξ' (1 + (d0 - c0) / (e0 - d0 + c0)) := by
   set x : ℝ := (b : ℝ)⁻¹ with hxdef
   set B : ℝ := |(b : ℝ)| with hBdef
-  have hb' : 2 ≤ |b| := hb.trans (le_abs_self b)
+  have hb' : 2 ≤ |b| := hb
   have hBpos : 0 < B := absb_pos hb'
   have hB2 : 2 ≤ B := by rw [hBdef, ← Int.cast_abs]; exact_mod_cast hb'
   have hlogb : 0 < log B := log_pos (by linarith)
-  have hbR : (2 : ℝ) ≤ b := by exact_mod_cast hb
-  have hx0 : 0 < x := inv_pos.2 (by linarith)
-  have hxabs : |x| = x := abs_of_pos hx0
-  have hb0 : b ≠ 0 := by omega
+  have hb0 : b ≠ 0 := by rintro rfl; simp at hb
   have hK0 : 0 < K := by linarith
   -- the reduced degree `D' = D − deg G`
   set Dp : ℕ → ℕ := fun M ↦ D M - (G M).natDegree with hDp
@@ -131,7 +129,7 @@ theorem irr_of_pade {b : ℤ} (hb : 2 ≤ b) {ξ : ℝ} (Ap Bp G : ℕ → ℤ[X
       rwa [one_div (exp _), Real.exp_neg, inv_inv] at this
     have hbD := pow_b_eq hb' (Dp M)
     have hxE := pow_x_eq hb' (E M)
-    rw [← hxdef, hxabs] at hxE
+    rw [← hxdef] at hxE
     have hL1' := hL1 M hM
     have hL2' := hL2 M hM
     have hLpos : 0 < |Lv| := lt_of_lt_of_le (by positivity) hL1'
@@ -152,7 +150,7 @@ theorem irr_of_pade {b : ℤ} (hb : 2 ≤ b) {ξ : ℝ} (Ap Bp G : ℕ → ℤ[X
             rw [hbD, Real.exp_add]; ring
     · rw [hLabs]
       calc |(b : ℝ)| ^ Dp M * |Lv| / |gv| = |(b : ℝ)| ^ Dp M * |Lv| * (1 / |gv|) := by ring
-        _ ≤ |(b : ℝ)| ^ Dp M * (K * x ^ E M) * exp (cK M) := by gcongr
+        _ ≤ |(b : ℝ)| ^ Dp M * (K * |x| ^ E M) * exp (cK M) := by gcongr
         _ = K * exp (((Dp M : ℝ) - E M) * log B + cK M) := by
             rw [hbD, hxE]
             have : ((Dp M : ℝ) - E M) * log B + cK M =
@@ -163,7 +161,7 @@ theorem irr_of_pade {b : ℤ} (hb : 2 ≤ b) {ξ : ℝ} (Ap Bp G : ℕ → ℤ[X
           ≤ exp (((Dp M : ℝ) - E M) * log B - cK M) / K * exp (cK M) := by
             gcongr
             rw [← Real.exp_log hgabs, Real.exp_le_exp]; exact (le_abs_self _).trans hgvlog
-        _ = |(b : ℝ)| ^ Dp M * (x ^ E M / K) := by
+        _ = |(b : ℝ)| ^ Dp M * (|x| ^ E M / K) := by
             rw [hbD, hxE, mul_div_assoc', ← Real.exp_add]
             rw [div_mul_eq_mul_div, ← Real.exp_add, hBdef]; ring_nf
         _ ≤ |(b : ℝ)| ^ Dp M * |Lv| := by gcongr
@@ -328,5 +326,31 @@ theorem irr_of_pade {b : ℤ} (hb : 2 ≤ b) {ξ : ℝ} (Ap Bp G : ℕ → ℤ[X
           rw [Real.exp_le_exp]; linarith
       _ = exp (((Dp M : ℝ) - E M) * log B - cK M) / K := by
           rw [Real.exp_add (-log K), Real.exp_neg, Real.exp_log hK0]; ring
+
+/-- `irr_of_pade_abs` for `b ≥ 2`, where `|x| = x`. -/
+theorem irr_of_pade {b : ℤ} (hb : 2 ≤ b) {ξ : ℝ} (Ap Bp G : ℕ → ℤ[X]) (D E : ℕ → ℕ)
+    {K d0 e0 c0 : ℝ} (hK : 1 ≤ K)
+    (hGm : ∀ M, (G M).Monic) (hGA : ∀ M, G M ∣ Ap M) (hGB : ∀ M, G M ∣ Bp M)
+    (hdA : ∀ M, (Ap M).natDegree ≤ D M) (hdB : ∀ M, (Bp M).natDegree ≤ D M)
+    (hBv : ∀ M, 1 ≤ M → |(Bp M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹| ≤ K * (M + 1))
+    (hL1 : ∀ M, 1 ≤ M → (b : ℝ)⁻¹ ^ E M / K ≤
+      |(Bp M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹ * ξ - (Ap M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹|)
+    (hL2 : ∀ M, 1 ≤ M →
+      (|(Bp M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹ * ξ -
+        (Ap M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹|) ≤ K * (b : ℝ)⁻¹ ^ E M)
+    (hGv : ∀ M, (G M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹ ≠ 0 ∧
+      |log (abs ((G M).eval₂ (Int.castRingHom ℝ) (b : ℝ)⁻¹))| ≤ K * M * (1 + log M))
+    (hD : Tendsto (fun M : ℕ ↦ (D M : ℝ) / (M : ℝ) ^ 2) atTop (𝓝 d0))
+    (hE : Tendsto (fun M : ℕ ↦ (E M : ℝ) / (M : ℝ) ^ 2) atTop (𝓝 e0))
+    (hGd : Tendsto (fun M : ℕ ↦ ((G M).natDegree : ℝ) / (M : ℝ) ^ 2) atTop (𝓝 c0))
+    (hc0 : c0 < d0) (hβ : 0 < e0 - d0 + c0)
+    {ξ' : ℝ} (u v w : ℤ) (hu : u ≠ 0) (hv : v ≠ 0) (huv : (u : ℝ) * ξ' = v * ξ + w) :
+    Irrational ξ' ∧ IrrExpLe ξ' (1 + (d0 - c0) / (e0 - d0 + c0)) := by
+  have hx : |(b : ℝ)⁻¹| = (b : ℝ)⁻¹ :=
+    abs_of_pos (inv_pos.2 (by exact_mod_cast (by omega : (0 : ℤ) < b)))
+  refine irr_of_pade_abs (hb.trans (le_abs_self b)) Ap Bp G D E hK hGm hGA hGB hdA hdB hBv
+    (fun M hM ↦ ?_) (fun M hM ↦ ?_) hGv hD hE hGd hc0 hβ u v w hu hv huv
+  · rw [hx]; exact hL1 M hM
+  · rw [hx]; exact hL2 M hM
 
 end MockTheta.V239
