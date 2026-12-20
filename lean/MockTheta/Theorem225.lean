@@ -775,15 +775,13 @@ lemma Jpn_eq {n : ℝ} (hn : 0 < n) : Jpn (√Vcl / 8) n = ⌊√n / 4⌋₊ := 
 
 /-! ### Theorems 224 (with the exponent 0.994) and 225 -/
 
-/-- **Theorem 224** of v212, with the exponent `0.994` in place of `0.9·√V = 0.9067`.
+/-- Theorem 224 of v212 with the exponent `0.994` in place of `0.9·√V = 0.9067`, the form that
+Theorem 225 needs.
 
-[formalises: v212 Theorem 224 (exponent 0.994)]
-
-Scope: `|W*(n) − W_{J′(n)}(n)| ≤ C·e^{0.994√n}` for `n ≥ N`, `J′(n) = ⌊√n/4⌋` (`= ⌊κ/t_n⌋` with
-`κ = √V/8`, `Jpn_eq`); `W*`, `W_J` and `b_j` as in Theorem 222 (`theorem222`). v212 proves the
-exponent `0.9067` (with a power of `n`) from the computer-assisted Lemma P248 (`ρ_i = 0.28`); here
-the Morse map is the explicit one of `MinusMorseX.lean` (`ρ = 0.16`, `κ₁ ≥ 0.0188`), which
-gives the exponent `0.994` that Theorem 225 needs. The constants `C`, `N` are not explicit. -/
+`|W*(n) − W_{J′(n)}(n)| ≤ C·e^{0.994√n}` for `n ≥ N`, `J′(n) = ⌊√n/4⌋` (`= ⌊κ/t_n⌋` with
+`κ = √V/8`, `Jpn_eq`), with the explicit Morse map of `MinusMorseX.lean` (`ρ = 0.16`,
+`κ₁ ≥ 0.0188`). Theorem 224 itself, with the exponent `0.9·√V`, is `theorem224`
+(`MockTheta/Theorem224.lean`). -/
 theorem wstar_cut : ∃ C N : ℝ, ∀ n : ℕ, N ≤ n →
     ‖Wstar Vcl n - (WJ V190.bP ⌊√(n : ℝ) / 4⌋₊ n : ℂ)‖ ≤ C * Real.exp (0.994 * √(n : ℝ)) := by
   set D := saddleX

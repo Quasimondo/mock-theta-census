@@ -4640,7 +4640,7 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/MinusLaplaceB.lean",
-     "line": 861,
+     "line": 897,
      "scope": "**Lemma P246 (b)** of v211, a soft form: the constants are not explicit."
     }
    ]
@@ -4715,18 +4715,16 @@
    "v": 212,
    "kind": "Theorem",
    "label": "224",
-   "status": "partial",
-   "parts": {
-    "exponent 0.994": "proved"
-   },
+   "status": "proved",
+   "parts": {},
    "decls": [
     {
-     "name": "MockTheta.V211.wstar_cut",
-     "part": "exponent 0.994",
+     "name": "MockTheta.V211.theorem224",
+     "part": null,
      "status": "proved",
-     "file": "lean/MockTheta/Theorem225.lean",
-     "line": 787,
-     "scope": "**Theorem 224** of v212, with the exponent `0.994` in place of `0.9·√V = 0.9067`."
+     "file": "lean/MockTheta/Theorem224.lean",
+     "line": 517,
+     "scope": "**Theorem 224** of v212."
     }
    ]
   },
@@ -4743,7 +4741,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Theorem225.lean",
-     "line": 914,
+     "line": 912,
      "scope": "**Theorem 225** of v212 (Conjecture 1 with explicit cuts)."
     }
    ]
@@ -4800,7 +4798,7 @@
      "part": "b, for Theorems 224 and 225",
      "status": "proved",
      "file": "lean/MockTheta/Corollary75X.lean",
-     "line": 34,
+     "line": 33,
      "scope": "**Corollary 75 (b)** for Theorems 224 and 225 of v212: the explicit forms with the series `M` and `W` of the note."
     },
     {

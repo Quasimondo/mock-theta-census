@@ -419,6 +419,12 @@ Each stage uses only what the earlier stages provide.
    Theorem 225 (`OE(n) = M_{J(n)}(n) + (−1)ⁿW_{⌊√n/4⌋}(n) + O(e^{0.994√n})`) and Theorem 224 with
    the exponent `0.994` in place of `0.9067`: Lemma P247 with `ρ = 0.16`, `κ₁ ≥ 0.0188`, Stirling
    for `J𝔐_J` and the partial sums, Lemma P189 (a) for `σ ≥ 1.4` (`MockTheta/Theorem225.lean`).
+   Theorem 224 with the exponent `0.9·√V` and the factor `n³`: a certified Morse map on
+   `|𝗌| ≤ 0.70` (`Re f″(û₀ + y)/f″(û₀) ≥ m_j` on `|y| ≤ 0.86j/40` by a quadtree in ball arithmetic,
+   `MockTheta/MinusMorseYCert.lean`, `MinusMorseYQ0`–`Q3`, `MinusMorseYTree`; `MinusMorseY.lean`),
+   saddle data with `d = 0.6`, `Re(𝗌^±)² = 0.27` exactly, the cut `s₁ = 1/2` in the Laplace lemma,
+   Lemma P247 with `ρ = 0.244`, `κ₁ ≥ 0.1142` on `0 ≤ σ ≤ 2`, Lemma P189 (a) on `2 ≤ σ ≤ √15`
+   (`MockTheta/Theorem224.lean`).
    Corollary 75 (b) for them (`MockTheta/Corollary75X.lean`).
    Lemma P224 and Corollary 65 of v203, the formal Bailey transform (`MockTheta/LemmaP224.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
