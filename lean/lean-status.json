@@ -5092,6 +5092,14 @@
    },
    "decls": [
     {
+     "name": "MockTheta.V239.rA_eq",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrPadeA.lean",
+     "line": 218,
+     "scope": "**Lemma P320 (b)** of v239 at general `a = Qb`: for `m ≥ M`, `(aQ^M; Q)_{m−M} · Σ_{j ≤ M} e_j c_{m−j} = (b; Q)_M · Sc_M(m)`, with `Sc_M(m)` the `a = 0` coefficient of `Sc_eq` (`0` for `M < m ≤ 2M`, `Q^{M(M+1)} (Q; Q)_{m−M} (Q^{m−2M}; Q)_M` for `m ≥ 2M + 1`), in every commutative ring. Together with `Sc_eq` this is v239's `r_m^{full} = Q^{M(M+1)−1}(Q − a) (Q; Q)_{m−M} (Q; Q)_{m−M−1}/(Q; Q)_{m−2M−1} · (a; Q)_{M−1}/(aQ^M; Q)_{m−M}` (`Q^{−1}(Q − a)(a; Q)_{M−1} = (b; Q)_M`)."
+    },
+    {
      "name": "MockTheta.V239.Sc_eq",
      "part": "b",
      "status": "proved",
@@ -5127,6 +5135,69 @@
      "file": "lean/MockTheta/IrrPade.lean",
      "line": 213,
      "scope": "**Lemma P321 (a)** at `δ = 1`, `a = 0`: `Φ_d^N` divides `A_{M,k}` and `B_{M,k}` in `ℤ[X]` for `N ≤ ⌊k/d⌋` and `N ≤ ⌊(M+1)/d⌋ + ⌊M/d⌋`."
+    },
+    {
+     "name": "MockTheta.V239.cyc_pow_dvd_A2_B2",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrPade2.lean",
+     "line": 175,
+     "scope": "**Lemma P321 (a)** at `δ = 2`, `a = 0`: for odd `d`, `Φ_d^N` divides `A_{M,k}` and `B_{M,k}` in `ℤ[X]` (`Q = X²`, `z_i = X^{2i+1}`) for `N ≤ ν_d(k)` and `N ≤ ⌊(M+1)/d⌋ + ⌊M/d⌋`."
+    },
+    {
+     "name": "MockTheta.V239.cyc_pow_dvd_AA_BA",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrPadeA.lean",
+     "line": 376,
+     "scope": "**Lemma P321 (a)** of v239 at `δ = 2`, `a = −qˢ` (`s ≥ 2`): for odd `d`, `Φ_d^N` divides `A_{M,k}` and `B_{M,k}` in `ℤ[X]` (`Q = X²`, `b = −X^{s−2}`, `z_i = X^{2i+1}`) for `N ≤ ν_d(k) = ⌊(2k + d − 1)/(2d)⌋` and `N ≤ ⌊(M+1)/d⌋ + ⌊M/d⌋`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P322",
+   "v": 239,
+   "kind": "Lemma",
+   "label": "P322",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V239.natDegree_pA_le",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMaassDegree.lean",
+     "line": 469,
+     "scope": "**Lemma P322 (a)** of v239: at `Q = q²`, `a = −qˢ`, `deg p_m ≤ 4M² + 2(s−1)M − m(m+s−1)`."
+    },
+    {
+     "name": "MockTheta.V239.g0_dvd_AA_BA",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMaassWindow.lean",
+     "line": 216,
+     "scope": "**Lemma P322 (b)** of v239: the window divisor `g_M^{(0)}` divides `A_{M,M}` and `B_{M,M}` in `ℤ[X]` (`Q = X²`, `a = −Xˢ`, `z_M = X^{2M+1}`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 252",
+   "v": 239,
+   "kind": "Theorem",
+   "label": "252",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V239.theorem252",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/IrrSigma.lean",
+     "line": 288,
+     "scope": "**Theorem 252** of v239: for every integer `b` with `|b| ≥ 2`, Cohen's `σ*(1/b) = 2 Σ_{n ≥ 1} (−1)ⁿ b^{−n²}/(1/b; 1/b²)_n` is irrational and its irrationality exponent is at most `1025π²/(525π² − 1622) = 2.8420…`."
     }
    ]
   },
@@ -5145,6 +5216,24 @@
      "file": "lean/MockTheta/IrrEuler.lean",
      "line": 379,
      "scope": "**Theorem 253** of v239 (Theorem 1 of the Hexagon paper): for every integer `b` with `|b| ≥ 2`, Euler's product `(1/b; 1/b)_∞ = ∏_{n ≥ 1} (1 − b^{−n})` is irrational and its irrationality exponent is at most `41π²/(21π² − 30) = 2.2828…`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 254",
+   "v": 239,
+   "kind": "Theorem",
+   "label": "254",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V239.theorem254",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMaass.lean",
+     "line": 440,
+     "scope": "**Theorem 254** of v239: for every integer `b ≥ 2`, the `ℚ(√2)` Maass companions `W₂(1/b) = Σ_{n ≥ 1} (−1; q²)_n (−q)ⁿ/(q; q²)_n` and `L(1/b) = Σ_{n ≥ 0} (q²; q²)_n q^{n+1}/(−q²; q²)_{n+1}` (`q = 1/b`) are irrational, with irrationality exponent at most `54π²/(21π² − 134) = 7.2747…`."
     }
    ]
   }

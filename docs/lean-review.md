@@ -1288,22 +1288,43 @@ None at the moment.
 
 ## v239 Lemma P321
 
-- **Lean:** `MockTheta.V239.criterion`, `lean/MockTheta/IrrCriterion.lean` (part (c)); `MockTheta.V239.cyc_pow_dvd_Ap_Bp`, `lean/MockTheta/IrrPade.lean` (part (a) at δ = 1, a = 0). (Part (c) reviewed 20 Dec 2026 at commit `b18afa8`; part (a) reviewed 20 Dec 2026 at commit `e56e285`.)
-- **Statement:** (c) if a_M → ∞, a_{M+1} ≤ (1 + ε)a_M eventually for every ε > 0, (P_M, Q_M) ∈ ℤ² with 𝓛_M = Q_Mξ − P_M ≠ 0 eventually, |Q_M| ≤ e^{(α+ε)a_M} and e^{−(β+ε)a_M} ≤ |𝓛_M| ≤ e^{−(β−ε)a_M} eventually for every ε > 0, with α ≥ 0, β > 0, then ξ is irrational and μ(ξ) ≤ 1 + α/β, where μ(ξ) ≤ m means: for every ε > 0, |ξ − p/q| ≥ q^{−(m+ε)} for all p and all large q. (a) For d ≥ 1 and N ≤ min(⌊k/d⌋, ⌊(M+1)/d⌋ + ⌊M/d⌋), Φ_d^N divides B_{M,k} = Q_M(z_k)V_k and A_{M,k} = W_kP_M(z_k) − Q_M(z_k)U_k in ℤ[X], with W, U, V by the recursion of §2 at δ = 1 (W_{i+1} = X^{i+2}W_i, U_{i+1} = W_i − (1 − X^{i+1})U_i, V_{i+1} = −(1 − X^{i+1})V_i), z_k = X^{k+1}, and Q_M, P_M the Padé pair of Lemma P320 at a = 0, Q = X.
-- **Scope:** (c): the text's limit hypotheses written as eventual bounds for each ε (equivalent, since α ≥ 0 makes log max(1, |q_M|) and log|q_M| interchangeable in the bound); only the upper half of a_M/a_{M−1} → 1 is assumed, so the Lean statement is slightly stronger. (a): only δ = 1, a = 0 (Euler's product), where ν_d(k) = ⌊k/d⌋; divisibility by Φ_d^N for every N ≤ N_d is the same as by Φ_d^{N_d}. The case δ = 2 (odd d, a = 0 or a = −q^s) and part (b) are not formalised.
-- **Verdict:** matches (parts (c) and (a) at δ = 1, a = 0).
+- **Lean:** `MockTheta.V239.criterion`, `lean/MockTheta/IrrCriterion.lean` (part (c)); `MockTheta.V239.cyc_pow_dvd_Ap_Bp`, `lean/MockTheta/IrrPade.lean` (part (a) at δ = 1, a = 0); `MockTheta.V239.cyc_pow_dvd_A2_B2`, `lean/MockTheta/IrrPade2.lean` (part (a) at δ = 2, a = 0); `MockTheta.V239.cyc_pow_dvd_AA_BA`, `lean/MockTheta/IrrPadeA.lean` (part (a) at δ = 2, a = −q^s). (Part (c) reviewed 20 Dec 2026 at commit `b18afa8`; part (a) at δ = 1 at commit `e56e285`, at δ = 2, a = 0 at commit `b0e06dd`, at a = −q^s at commit `36af2ee`.)
+- **Statement:** (c) if a_M → ∞, a_{M+1} ≤ (1 + ε)a_M eventually for every ε > 0, (P_M, Q_M) ∈ ℤ² with 𝓛_M = Q_Mξ − P_M ≠ 0 eventually, |Q_M| ≤ e^{(α+ε)a_M} and e^{−(β+ε)a_M} ≤ |𝓛_M| ≤ e^{−(β−ε)a_M} eventually for every ε > 0, with α ≥ 0, β > 0, then ξ is irrational and μ(ξ) ≤ 1 + α/β, where μ(ξ) ≤ m means: for every ε > 0, |ξ − p/q| ≥ q^{−(m+ε)} for all p and all large q. (a) For d ≥ 1 and N ≤ min(⌊k/d⌋, ⌊(M+1)/d⌋ + ⌊M/d⌋), Φ_d^N divides B_{M,k} = Q_M(z_k)V_k and A_{M,k} = W_kP_M(z_k) − Q_M(z_k)U_k in ℤ[X], with W, U, V by the recursion of §2 at δ = 1 (W_{i+1} = X^{i+2}W_i, U_{i+1} = W_i − (1 − X^{i+1})U_i, V_{i+1} = −(1 − X^{i+1})V_i), z_k = X^{k+1}, and Q_M, P_M the Padé pair of Lemma P320 at a = 0, Q = X. At δ = 2: for odd d and N ≤ min(⌊(2k + d − 1)/(2d)⌋, ⌊(M+1)/d⌋ + ⌊M/d⌋), Φ_d^N divides B_{M,k} and A_{M,k} built the same way with Q = X², z_i = X^{2i+1} (W_{i+1} = X^{2i+3}W_i, U_{i+1} = W_i − (1 − X^{2i+1})U_i, V_{i+1} = −(1 − X^{2i+1})V_i). At a = −q^s (s ≥ 2): the same divisibility for odd d, with b = −X^{s−2} and W_{i+1} = (b − z_{i+1})W_i, the recursion of §2 for a = −q^s.
+- **Scope:** (c): the text's limit hypotheses written as eventual bounds for each ε (equivalent, since α ≥ 0 makes log max(1, |q_M|) and log|q_M| interchangeable in the bound); only the upper half of a_M/a_{M−1} → 1 is assumed, so the Lean statement is slightly stronger. (a): only a = 0, at δ = 1 (Euler's product), where ν_d(k) = ⌊k/d⌋, and at δ = 2 (σ*), where ⌊(2k + d − 1)/(2d)⌋ = ⌊k/d + ½⌋ = ν_d(k) for odd d (2k + d is odd, so never a multiple of 2d) and equals #{0 ≤ i < k : d | 2i + 1}; divisibility by Φ_d^N for every N ≤ N_d is the same as by Φ_d^{N_d}. At a = −q^s the Lean statement allows every s ≥ 2 (v239: s ≥ 3). Part (b) is not formalised.
+- **Verdict:** matches (part (c), and part (a) in all three cases δ = 1, a = 0; δ = 2, a = 0; δ = 2, a = −q^s).
+
+## v239 Lemma P322
+
+- **Lean:** `MockTheta.V239.natDegree_pA_le`, `lean/MockTheta/IrrMaassDegree.lean` (part (a)); `MockTheta.V239.g0_dvd_AA_BA`, `lean/MockTheta/IrrMaassWindow.lean` (part (b), divisibility). (Reviewed 20 Dec 2026, commit `36af2ee`.)
+- **Statement:** (a) at Q = X², a = −X^s, s ≥ 3, 0 ≤ m ≤ M: deg p_m ≤ 4M² + 2(s − 1)M − m(m + s − 1). (b) for s ∈ {3, 4}: g_M^{(0)} = ∏_{1≤p≤M, p ≡ s (mod 2)} Φ_{2p}^{n₀(p)}, n₀(p) = max(⌊M/p⌋, ⌊2M/p⌋ − 2), divides A_{M,M} and B_{M,M} in ℤ[X].
+- **Scope:** (a): the degree bound on p_m, for every s ≥ 3 (v239: s ∈ {3, 4}); the consequence deg B_{M,M}, deg A_{M,M} ≤ D_s(M) is used in the assembly of Theorem 254, not stated separately; the proof differs from v239's (q-adic divisibility plus a mirror symmetry). (b): the divisibility of A_{M,M} and B_{M,M}, which is what Theorem 254 uses; that g_M^{(0)} divides every e_j and p_m, and its coprimality with g_M^{(1)}, are not stated (the coprimality is immediate, the indices being even and odd). g_M^{(0)} is v239's: odd r ≤ M for s = 3, even e with 2 ≤ e ≤ M for s = 4, and ⌊2M/p⌋ − 2 truncated at 0 changes nothing inside the max.
+- **Verdict:** matches ((a), and the divisibility of A_{M,M}, B_{M,M} in (b)).
+
+## v239 Theorem 254
+
+- **Lean:** `MockTheta.V239.theorem254`, `lean/MockTheta/IrrMaass.lean`. (Reviewed 20 Dec 2026, commit `36af2ee`.)
+- **Statement:** for every integer b ≥ 2, W₂(1/b) and L(1/b) are irrational and μ ≤ 54π²/(21π² − 134) for both, where W₂(q) = Σ_{n≥1} (−1; q²)_n (−q)ⁿ/(q; q²)_n and L(q) = Σ_{n≥1} (q²; q²)_{n−1} qⁿ/(−q²; q²)_n (`W2s`, `Ls` in `IrrMaassDefs.lean`, real tsums), and μ(ξ) ≤ m in the sense of `IrrExpLe`.
+- **Scope:** as in v239: b ≥ 2 (v243's negative bases are not included here), the definitions of v206 as quoted in v239 §1, and the bound of v239 (v240 later lowers it to 6.5585…, not formalised). (The docstring first printed the value as 3.5807…; corrected to 7.2747… at commit `8307996`.)
+- **Verdict:** matches.
+
+## v239 Theorem 252
+
+- **Lean:** `MockTheta.V239.theorem252`, `lean/MockTheta/IrrSigma.lean`. (Reviewed 20 Dec 2026, commit `b0e06dd`.)
+- **Statement:** for every integer b with |b| ≥ 2, σ*(1/b) is irrational and μ(σ*(1/b)) ≤ 1025π²/(525π² − 1622), where σ*(q) = 2 Σ_{n≥1} (−1)ⁿ q^{n²}/(q; q²)_n (`sigmaStar` in `IrrSigmaSeries.lean`, a real tsum with (q; q²)_n = ∏_{i<n}(1 − q^{2i+1})), and μ(ξ) ≤ m in the sense of `IrrExpLe`: for every ε > 0, |ξ − p/q| ≥ q^{−(m+ε)} for all integers p and all large natural q.
+- **Scope:** v239 states the theorem for b ≥ 2; the negative bases b ≤ −2 are added by v243 (Theorem 261 (f)). The Lean statement covers both, so it is the v239 statement together with its v243 extension. The definition of σ* is that of v239 §1 (and v101); since the conclusion includes irrationality, a non-summable tsum (value 0) could not satisfy it, so the statement is not vacuous.
+- **Verdict:** matches (with the extension of v243).
 
 ## v239 Theorem 253
 
-- **Lean:** `MockTheta.V239.theorem253`, `lean/MockTheta/IrrEuler.lean`. (Reviewed 20 Dec 2026, commit `e56e285`.)
-- **Statement:** for every natural b ≥ 2 there is a real ξ_E that is the limit of the partial products ∏_{n<N}(1 − b^{−(n+1)}), is irrational, and satisfies μ(ξ_E) ≤ 41π²/(21π² − 30), with μ(ξ) ≤ m in the sense of `IrrExpLe`: for every ε > 0, |ξ − p/q| ≥ q^{−(m+ε)} for all integers p and all large natural q.
-- **Scope:** the theorem as stated in v239 (b ≥ 2); the value (1/b; 1/b)_∞ is given as the limit of the partial products. The negative bases b ≤ −2 belong to v243 (Theorem 261 (f)) and are not part of this statement. Only the standard axioms (propext, Classical.choice, Quot.sound).
-- **Verdict:** matches.
+- **Lean:** `MockTheta.V239.theorem253`, `lean/MockTheta/IrrEuler.lean`. (Reviewed 20 Dec 2026 at commit `e56e285` for b ≥ 2; updated at commit `d22ee11`, now for every integer b with |b| ≥ 2.)
+- **Statement:** for every integer b with |b| ≥ 2 there is a real ξ_E that is the limit of the partial products ∏_{n<N}(1 − b^{−(n+1)}), is irrational, and satisfies μ(ξ_E) ≤ 41π²/(21π² − 30), with μ(ξ) ≤ m in the sense of `IrrExpLe`: for every ε > 0, |ξ − p/q| ≥ q^{−(m+ε)} for all integers p and all large natural q.
+- **Scope:** v239 states the theorem for b ≥ 2; the negative bases b ≤ −2 are added by v243 (Theorem 261 (f)), and the Hexagon paper states both signs. The Lean statement covers both, so it is the v239 statement together with its v243 extension. The value (1/b; 1/b)_∞ is given as the limit of the partial products. Only the standard axioms (propext, Classical.choice, Quot.sound).
+- **Verdict:** matches (with the extension of v243).
 
 ## v239 Lemma P320
 
-- **Lean:** `MockTheta.V239.Sc_eq`, `lean/MockTheta/IrrQBin.lean`; part (b) at a = 0 only. (Reviewed 20 Dec 2026, commit `b18afa8`.)
-- **Statement:** in every commutative ring, with e_j = (−1)^j x^{C(j,2)} [M; j]_x (x^{M+2−j}; x)_j, the coefficient Σ_{j≤M} e_j (x; x)_{m−j} of z^m in Q_M(z)G_0(z; x) is 0 for M < m ≤ 2M and equals x^{M(M+1)}(x; x)_{m−M}(x^{m−2M}; x)_M for m ≥ 2M + 1.
-- **Scope:** a = 0 and Q = x (Euler's product; σ* with x = q²), which is r_m of (b) at a = 0, since (x; x)_{m−M−1}/(x; x)_{m−2M−1} = (x^{m−2M}; x)_M. The general a, part (a), and the coefficients m ≤ M (which define P_M) are not formalised.
-- **Verdict:** matches (part (b) at a = 0).
+- **Lean:** `MockTheta.V239.Sc_eq`, `lean/MockTheta/IrrQBin.lean` (part (b) at a = 0); `MockTheta.V239.rA_eq`, `lean/MockTheta/IrrPadeA.lean` (part (b) for general a). (`Sc_eq` reviewed 20 Dec 2026 at commit `b18afa8`; `rA_eq` at commit `36af2ee`.)
+- **Statement:** `Sc_eq`: in every commutative ring, with e_j = (−1)^j x^{C(j,2)} [M; j]_x (x^{M+2−j}; x)_j, the coefficient Σ_{j≤M} e_j (x; x)_{m−j} of z^m in Q_M(z)G_0(z; x) is 0 for M < m ≤ 2M and equals x^{M(M+1)}(x; x)_{m−M}(x^{m−2M}; x)_M for m ≥ 2M + 1. `rA_eq`: in every commutative ring, for a = Qb and m ≥ M, Σ_{j≤M} ê_j (Q; Q)_{m−j} (aQ^M; Q)_{M−j} (aQ^{m−j}; Q)_j = (b; Q)_M · Sc_M(m), with ê_j the a = 0 coefficient above; the left side is (aQ^M; Q)_{m−M}·r_m, since e_j = ê_j (a; Q)_{2M−j}, c_n = (Q; Q)_n/(a; Q)_n and (a; Q)_{2M−j}(a; Q)_m/((a; Q)_{m−j}(a; Q)_M) = (aQ^M; Q)_{M−j}(aQ^{m−j}; Q)_j.
+- **Scope:** with (b; Q)_M = Q^{−1}(Q − a)(a; Q)_{M−1} and (Q^{m−2M}; Q)_M = (Q; Q)_{m−M−1}/(Q; Q)_{m−2M−1} this is v239's r_m of (b), multiplied by (aQ^M; Q)_{m−M} so that it is a statement about polynomials (the division is made where it is used). The proof is by a q-difference equation in b, not by q-Pfaff–Saalschütz. Part (a) and the coefficients m ≤ M (which define P_M) are not formalised as separate statements.
+- **Verdict:** matches (part (b)).
 

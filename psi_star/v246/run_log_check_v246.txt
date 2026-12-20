@@ -1,0 +1,25 @@
+A. Lemma P334 (1), exactly in Z[zeta_m]
+PASS Lemma P334 (1): c_i in Z[zeta + zeta^{-1}], c_0 = c_d = 1, deg = d; the q-binomial formula; tr N_m(x; zeta) = 1; odd m <= 45 []
+B. Lemma P334 (2)
+PASS Lemma P334 (2): Q_m = (1 + 4u^r)^((p^a-1)/2) Q_r and its reciprocal, mod every prime above p, 97 cases (m <= 135) []
+C. Lemma P334 (3)
+PASS Lemma P334 (3): tr N_{p^a}(x; 1 + pi) - 1 = pi^phi sum_k (1/k) C(p-1-k, k-1) x^{k p^(a-1)} mod pi^(phi+1), 11 cases []
+D. Lemma P335
+PASS Lemma P335: N_{3^a}(-1 + s), Q_{3^a}(-1 + t) for a <= 5 and N_{5^a}(1 + s), Q_{5^a}(1 + t) for a <= 3, every monomial of weight <= target []
+   v_pi(Q_{3^a}(-1)), phi: {2: (4, 6), 3: (10, 18), 4: (28, 54), 5: (82, 162), 6: (244, 486)}
+PASS Lemma P335 (1): v_pi(Q_{3^a}(-1; zeta)) = 3^(a-1) + 1 for a = 2, ..., 6 (m up to 729)
+PASS Theorem 267, cases 2 and 3: Newton polygons of Q_{3^a}(-1 + t) (a = 2..5) and Q_{5^a}(1 + t) (a = 1..3) from the exact valuations []
+E. (star) by finite fields
+   accidental primes (larger gcd at one of the two primes): [(29, [(59, 2), (233, 0)]), (511, [(3067, 0), (6133, 2)])]
+PASS (star): least deg gcd(Q_m, Q_m^*) over F_p (two primes p = 1 mod m) = 1 (m = 3), 2 with gcd (u - eta)(u - eta^{-1}) (5 | m), 0 otherwise, all 500 odd m <= 1001 []
+PASS (star) at the prime powers 625, 729, 2197, 2401 and the family members 1029 = 3*7^3, 1715 = 5*7^3, 1805 = 5*19^2 []
+F. Theorem 268 (1)
+   controls: T_m(1) = 0 at 30 of the 30 m = 0 (mod 5); T_m(-1) = 0 at 0 of the 50 m = 0 (mod 3)
+   29 values were 0 at the first prime by accident and nonzero at a later one
+PASS Theorem 268 (1): T_m(zeta^j) != 0 for 5 not dividing m, T_m(-zeta^j) != 0 for 3 not dividing m, all j, odd m <= 301 []
+G. Theorem 268 (4)
+PASS Theorem 268 (4): where the hypotheses hold at p = 1 (mod r), (star) holds at m = pr, p^2 r (28 cases) []
+H. complex cross-check
+PASS complex: all c_i real; the unit-circle roots of Q_m with |w| < 1 are only z = 1, zeta (5 | m), 240 of them, all h, odd m <= 61 []
+
+11 / 11 checks passed
