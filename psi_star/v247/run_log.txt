@@ -1,0 +1,16 @@
+========================================================================
+ADDENDUM v247 VERIFICATION (Closing Observation M101 of v245)
+========================================================================
+[Check 1 PASS] Theorem 269 exact q-series match to M = 1000 (> 27x valence bound 36 on Gamma');
+               Corollary 110 vanishing classes and mod-8 reps Phi_6 == theta_3*A_{phi,3}, Psi_0 == theta_3*A_{psi,0} (mod 8) verified to k < 250.
+[Check 2 PASS] Theorem 269 mpmath shadow cancellation: max_err(phi)=1.233e-31, max_err(psi)=2.466e-31;
+               weight-3/2 modularity on Gamma' (6 matrices incl. (2/d)=-1): max_rel_err(phi)=2.624e-17, max_rel_err(psi)=1.404e-17.
+[Check 3 PASS] Lemma P336 verified for all 750 values D = 3 mod 8, D <= 6000 (integrality & E_B[D] == 3*H(D) mod 2, 0 mismatches).
+[Check 4 PASS] Theorem 270 exact integer formula for 3*c_D(F_10) matches Pell sum (max_err=2.524e-29 for D <= 400);
+               3*c_D(F_10) == E_B[D] == 3*H(D) (mod 2) verified for all 750 values D <= 6000 (125x threshold D <= 48 from Sturm bound 96 on h^2 in M_4(Gamma_0(160)));
+               M101(2) Hurwitz parity identity & evenness of nh_5(D) verified for all 300 values with (D/5)=+1.
+[Check 5 PASS] Modularity of h in M_2(Gamma_0(160), chi_40) and h^2 in M_4(Gamma_0(160)):
+               max_rel_err(h)=2.927e-18, max_rel_err(h^2)=5.854e-18.
+[Check 6 PASS] Corollary 111 mod-8 Hurwitz congruence verified on 150 values n=8k+2 (phi_10) and 150 values n=8k+4 (psi_10), 0 mismatches.
+========================================================================
+ALL 6 CHECKS PASSED in 2.87 s.
