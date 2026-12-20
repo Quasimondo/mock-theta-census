@@ -56,16 +56,17 @@ GLOBAL = [
 ]
 EDITS = {
     "238b": [("Schneider, arXiv:1608.07842v5, (18) and (35)–(37)", "Schneider \\cite[(18) and (35)–(37)]{Sch}", 1)],
-    "238c": [("Conjecture 2.8 of Jang–Löbrich.)", "Conjecture 2.8 of \\cite{JL}.)", 1),
+    "238c": [("*Remark 1 (", "*Remark 4.2 (", 1), ("Conjecture 2.8 of Jang–Löbrich.)", "Conjecture 2.8 of \\cite{JL}.)", 1),
              ("(Disproof of the misprinted version in arXiv:1504.05365v3, p. 5.)", "(The printed version, \\cite[p. 5]{JL}.)", 1),
              ("(as printed in Conjecture 2.8 of arXiv:1504.05365v3)", "(as printed in \\cite[Conjecture 2.8]{JL})", 1),
              ("a transcription misprint in arXiv:1504.05365v3 (and *Check 3* confirms that", "a misprint in \\cite{JL} (a computation confirms that", 1)],
-    "238d": [("into the identity of Jang–Löbrich (arXiv:1504.05365v3, Proof of Lemma 3.6, p. 8, combining their (2)–(5);", "into the identity of \\cite[proof of Lemma 3.6, p. 8]{JL} (which combines (2)–(5) there;", 1),
+    "238d": [("*Remark 2 (", "*Remark 5.4 (", 1), ("*Remark 3 (", "*Remark 5.5 (", 1), ("into the identity of Jang–Löbrich (arXiv:1504.05365v3, Proof of Lemma 3.6, p. 8, combining their (2)–(5);", "into the identity of \\cite[proof of Lemma 3.6, p. 8]{JL} (which combines (2)–(5) there;", 1),
              ("(arXiv:1504.05365v3, Question 1.2)", "\\cite[Question 1.2]{JL}", 1),
              ("In Theorem 2.2 of arXiv:1504.05365v3", "In \\cite[Theorem 2.2]{JL}", 1),
              ("(as Jang–Löbrich note on p. 4)", "(as noted in \\cite[p. 4]{JL})", 1),
              ("Choi–Lim–Rhoades (arXiv:1504.05365v3, Remark 1.3)", "Choi, Lim and Rhoades \\cite{CLR} (see \\cite[Remark 1.3]{JL})", 1),
              ("left open in Jang–Löbrich §2 and §4.4", "left open in \\cite[§2 and §4.4]{JL}", 1)],
+    "242a": [('$$s_A := \\sum_{i=0}^{m-1} \\left(\\frac{X_0 q_0^i}{1 - X_0 q_0^i} - \\frac{X_0^{-1} q_0^{i+1}}{1 - X_0^{-1} q_0^{i+1}}\\right), \\qquad s_B := \\sum_{i=0}^{m-1} \\left(\\frac{i\\, X_0 q_0^i}{1 - X_0 q_0^i} + \\frac{(i+1)\\, X_0^{-1} q_0^{i+1}}{1 - X_0^{-1} q_0^{i+1}}\\right),$$', '$$\\begin{aligned}s_A &:= \\sum_{i=0}^{m-1} \\left(\\frac{X_0 q_0^i}{1 - X_0 q_0^i} - \\frac{X_0^{-1} q_0^{i+1}}{1 - X_0^{-1} q_0^{i+1}}\\right), \\\\ s_B &:= \\sum_{i=0}^{m-1} \\left(\\frac{i\\, X_0 q_0^i}{1 - X_0 q_0^i} + \\frac{(i+1)\\, X_0^{-1} q_0^{i+1}}{1 - X_0^{-1} q_0^{i+1}}\\right),\\end{aligned}$$', 1)],
     "242b": [("(`v238` (4.2))", "(by (5.2))", 1), ("In the notation of `v238` §4, assume", "In the notation of Section 5, assume", 1)],
     "242c": [("the exact identity `v238` (4.3) holds", "the identity (5.3) holds", 1), ("**cancel identically**!", "cancel identically.", 1),
              ("$$2\\Sigma(t) = -\\frac{1}{X_0} + \\sum_{s=0}^{S_1} e^{-\\frac{1}{2} s^2 T} \\Bigl[ -\\Bigl(1 + \\frac{2(s_B B + s_A A)}{(k')^2 B}\\Bigr) S_{\\mathrm{fwd}}(1)\\, s T - \\frac{2}{3} S_{\\mathrm{fwd}}(1)\\, s^3 T^2 - \\frac{1}{k'}\\left. Y \\frac{d}{dY}(S_{\\mathrm{fwd}} + S_{\\mathrm{tail}})\\right|_{Y=1} s T \\Bigr] + R_{\\mathrm{err}}(t),$$",
@@ -88,7 +89,7 @@ SECTIONS = [
     ("tex", "\\section{Two telescoping identities and the four expressions}"), ("seg", "238b"),
     ("tex", "\\section{The conjecture of Jang and L\\\"obrich}"), ("seg", "238c"),
     ("tex", "\\section{Radial limits for $\\|\\alpha\\|<\\frac16$}"), ("seg", "238d"),
-    ("tex", "\\section{A product formula on the Fermat curve}\n\nPart (a) of the following lemma is a limiting case of a formula of Kashaev, Mangazeev and Stroganov \\cite[(C.8)]{KMS}, the $m$-th power of their star--square relation, with the same constant; see Remark 8.2. The proof given here is a direct one."), ("seg", "242a"),
+    ("tex", "\\section{A product formula on the Fermat curve}\n\nIn Sections 6 and 7, for $q_0$ a primitive $m$-th root of unity, $\\Delta_m(x_1,x_2):=(1-x_1^m)(1-x_2^m)$, so that $\\Delta_m(x)=\\Delta_m(x,x^{-1})$ in the notation of Section 2. Part (a) of the following lemma is a limiting case of a formula of Kashaev, Mangazeev and Stroganov \\cite[(C.8)]{KMS}, the $m$-th power of their star–square relation, with the same constant; see Remark 8.2. The proof given here is a direct one."), ("seg", "242a"),
     ("tex", "\\section{The boundary case $\\|\\alpha\\|=\\frac16$}"), ("seg", "242b"), ("seg", "242c"),
     ("back", None),
 ]
@@ -160,9 +161,9 @@ def convert_displays(s):
             else:
                 tags = [re.search(r" \\tag\{[^}]*\}$", r) for r in rows]
                 rows = [re.sub(r" \\tag\{[^}]*\}$", "", r) for r in rows]
-                cont = all(r.startswith("=") for r in rows[1:])
+                cont = all(r.startswith("=") or r.startswith("+") for r in rows[1:])     # '+' rows: a sum over several lines
                 if cont:
-                    if " = " in rows[0]: rows = [re.sub(r"^(.*?) = ", r"\1 &= ", rows[0], count=1)] + ["&" + r for r in rows[1:]]
+                    if " = " in rows[0]: rows = [re.sub(r"^(.*?) = ", r"\1 &= ", rows[0], count=1)] + [("&" if r.startswith("=") else "&\\quad ") + r for r in rows[1:]]
                     else: rows = ["&" + rows[0]] + ["&\\quad " + r for r in rows[1:]]
                     out.append(ind + "$$\\begin{aligned}" + " \\\\ ".join(rows) + "\\end{aligned}" + "".join(t.group(0) for t in tags if t) + "$$")
                 else:

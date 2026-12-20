@@ -1,0 +1,12 @@
+PASS Theorem 281 at 538 (point, root) choices, m <= 12, every primitive q0, all choices of x2 and gamma (max rel err 4.5e-38); u^m = (-1)^(m-1); |g|^2 = m
+PASS step (i): s(a; q0 z) = ((z-1)/(z a)) s(a; z) (max err 3.5e-40)
+PASS (2.1): Baxter's formula in the limit beta -> 0 (max rel err 2.6e-38)
+PASS Corollary 114 (2.2): g^m (max rel err 8.3e-34)
+PASS Lemma 6.1 (a) = P326 (a) on the curve with C_m; |C_m| = |D_m| = m^(m/2) (max err 1.1e-32)
+PASS Remark 8.2: (C.8) of KMS as printed in the paper holds at random points of its constraint, N <= 10, every primitive root (max rel err 6.3e-35)
+PASS Remark 8.2: T_m = F(0 0; x1/q0, x2|q0) and the limit (8.1) on the Fermat curve (max rel err 1.7e-29)
+PASS (6.1), both identities, m <= 8, every primitive q0, both sigma, random Y (max err 7.1e-38)
+PASS (6.2) with R, C_0 of G_m = N_m/(1 + x^{3m}) at its pole (contour), four (A, B) (max rel err 2.4e-37)
+PASS Corollary 4.1 (4.2) for k <= 6, every primitive 3k-th root, every x = q^r (max err 3.8e-38); printed version at k = 2, q = x = zeta_6: (-1.5 - 0.866025j) = -1 - zeta_6
+
+10 of 10 checks passed in 5.5 s
