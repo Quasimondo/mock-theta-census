@@ -325,45 +325,57 @@ while n * n < N:
     n += 1
 check("Remark 9.1  g_inf = sum Q^(n^2)/(Q)_n, h_inf = sum Q^(n^2+n)/(Q)_n below Q^%d" % (N - 2), ginf[:N - 2] == RR1[:N - 2] and hinf[:N - 2] == RR2[:N - 2])
 
-# ---------- 5. Remark 9.4: the single sums and F_1, F_3 at 1/q, modulo (q)_M -------------------
-# integer polynomials as lists; everything is multiplied by q^E, E = MH^2, to clear negative powers
-MH = 12
-E_ = MH * MH
+# ---------- 5. Theorem 1.5: the two identities in Z[q, 1/q], with their quotients --------------
+# integer polynomials as lists; both sides are multiplied by q^E_, E_ = MH (MH + 1), to clear negative powers
+MH = 14
+E_ = MH * (MH + 1)
 def _pm(a, b):
     r = [0] * (len(a) + len(b) - 1)
     for i, x in enumerate(a):
         if x:
-            for j, yy in enumerate(b):
-                r[i + j] += x * yy
+            for jj, yy in enumerate(b):
+                r[i + jj] += x * yy
     return r
 def _pa(a, b, sb=1):
     r = [0] * max(len(a), len(b))
     for i, x in enumerate(a): r[i] += x
     for i, x in enumerate(b): r[i] += sb * x
     return r
-def _rem(a, b):              # remainder of a by b; the leading coefficient of b is 1 or -1
+def _strip(a):
     a = a[:]
     while a and a[-1] == 0: a.pop()
-    db, lb = len(b) - 1, b[-1]
-    while len(a) - 1 >= db:
-        c = a[-1] * lb       # 1/lb = lb
-        sh = len(a) - 1 - db
-        for i, x in enumerate(b): a[sh + i] -= c * x
-        while a and a[-1] == 0: a.pop()
     return a
 pq = [[1]]
 for k in range(1, MH + 1):
     pq.append(_pm(pq[-1], [1] + [0] * (k - 1) + [-1]))          # (q)_k
-hp = [[1], [2]]
-for m in range(1, MH + 1):
-    hp.append(_pa(_pm([2], hp[m]), _pm([1] + [0] * (m - 1) + [-1], hp[m - 1]), -1))   # h_(m+1) = 2 h_m - (1 - q^m) h_(m-1)
-S1, S3, ok = [0], [0] * E_ + [-1], True
-for M in range(1, MH + 1):
-    n = M - 1
-    S1 = _pa(S1, _pm(pq[n], _pa([0] * (E_ + n + 1) + hp[n], [0] * (E_ - n * (n + 1)) + [1], -1)))
-    S3 = _pa(S3, _pm(pq[M - 1], _pa([0] * (E_ + M) + hp[M], [0] * (E_ - M * M) + [1], -1)))
-    ok = ok and _rem(S1, pq[M]) == [] and _rem(S3, pq[M]) == []
-check("Remark 9.4  the two congruences modulo (q)_M, 1 <= M <= %d" % MH, ok)
+def _bin(m, i):                                                  # Gaussian binomial as a polynomial
+    num = _pm(pq[m], [1]); den = _pm(pq[i], pq[m - i])
+    num = _strip(num); out = [0] * (len(num) - len(den) + 1)
+    while len(num) >= len(den):                                   # exact division, leading coefficient of den is 1 or -1
+        c = num[-1] * den[-1]; sh = len(num) - len(den); out[sh] = c
+        for t, x in enumerate(den): num[sh + t] -= c * x
+        num = _strip(num)
+    assert num == []
+    return out
+def _HS(m, j, e):                                                 # q^e H_m(q^(-j)); e is large enough
+    r = [0]
+    for i in range(m + 1):
+        r = _pa(r, [0] * (e - j * i) + _bin(m, i))
+    return r
+S1, S3, ok = [0], [0], True
+for M in range(0, MH + 1):
+    if M >= 1:
+        n = M - 1
+        S1 = _pa(S1, _pm(pq[n], _pa([0] * (E_ + n + 1) + _HS(n, 0, 0), [0] * (E_ - n * (n + 1)) + [1], -1)))
+        S3 = _pa(S3, _pm(pq[M - 1], _pa([0] * (E_ + M) + _HS(M, 0, 0), [0] * (E_ - M * M) + [1], -1)))
+    R1 = [0]
+    for j_ in range(M):
+        R1 = _pa(R1, _HS(M - 1 - j_, j_, E_ - j_ * (j_ + 1)))
+    R3 = [0]
+    for j_ in range(M + 1):
+        R3 = _pa(R3, _HS(M - j_, j_, E_ - j_ * j_))
+    ok = ok and _strip(_pa(S1, _pm(pq[M], R1))) == [] and _strip(_pa(_pa(S3, _pm(pq[M], R3)), [0] * E_ + [1], -1)) == []
+check("Theorem 1.5  the two identities with their quotients, 0 <= M <= %d" % MH, ok)
 
 print("%d of %d checks passed; %.0f seconds" % (sum(results), len(results), time.time() - t0))
 sys.exit(0 if all(results) else 1)

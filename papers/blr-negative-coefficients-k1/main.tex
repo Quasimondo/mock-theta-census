@@ -42,7 +42,7 @@ Bringmann, Lovejoy and Rolen constructed families of $q$-hypergeometric series w
 \[
 -\tfrac12\sum_{n\ge0}(q;q)_n\,q^{n+1}h_n(q)\qquad\text{and}\qquad\tfrac12\Bigl(1-\sum_{n\ge1}(q;q)_{n-1}\,q^{n}h_n(q)\Bigr),
 \]
-where $h_n(q)=\sum_{i=0}^n\genfrac{[}{]}{0pt}{}{n}{i}_q$ is the Rogers--Szeg\H{o} polynomial at $1$. Equivalently, they are the double sums $-\tfrac12(q;q)_\infty\sum_{a,b\ge1}q^{ab}/(q;q)_{a+b-1}$ and $\tfrac12(q;q)_\infty\bigl(1-\sum_{a,b\ge1}q^{ab}/(q;q)_{a+b}\bigr)$. The statement is an identity between these sums and two Hecke-type sums over a cone of an indefinite binary quadratic form, and the proof uses formal power series only: both sides are embedded in sequences that satisfy the same three-term recurrence, and the two free constants are removed by the growth of the sequences and by a vanishing sum that comes from Kronecker's formula. The identity is formalised in Lean~4.
+where $h_n(q)=\sum_{i=0}^n\genfrac{[}{]}{0pt}{}{n}{i}_q$ is the Rogers--Szeg\H{o} polynomial at $1$. Equivalently, they are the double sums $-\tfrac12(q;q)_\infty\sum_{a,b\ge1}q^{ab}/(q;q)_{a+b-1}$ and $\tfrac12(q;q)_\infty\bigl(1-\sum_{a,b\ge1}q^{ab}/(q;q)_{a+b}\bigr)$. The statement is an identity between these sums and two Hecke-type sums over a cone of an indefinite binary quadratic form, and the proof uses formal power series only: both sides are embedded in sequences that satisfy the same three-term recurrence, and the two free constants are removed by the growth of the sequences and by a vanishing sum that comes from Kronecker's formula. This identity is formalised in Lean~4. We also prove that, if $P_1$ and $P_3$ denote the two single sums above, then $F_1(\zeta^{-1})=-2P_1(\zeta)$ and $F_3(\zeta^{-1})=2P_3(\zeta)$ at every root of unity $\zeta$, where all four series terminate; this is the analogue of Cohen's relation $\sigma(\zeta^{-1})=-\sigma^*(\zeta)$.
 \end{abstract}
 
 \maketitle
@@ -139,18 +139,34 @@ The proof has four steps, and each is an identity or an estimate of orders in $\
 One condition alone does not suffice: the homogeneous recurrence has a solution of order $\kappa(\kappa-1)/2$ in $Q$, which the size at large $\kappa$ does not see (Remark \ref{rem:recessive}).
 
 \subsection{Related work}
-For $\sigma$ and $\sigma^*$ the two halves are due to \cite{ADH,Co}. Li, Ngo and Rhoades \cite{LNR} describe a construction, which they call renormalization and which in some cases is a sum of tails, that produces the other half of the coefficients from a $q$-hypergeometric series $H(q)=\sum_nH_n(q)$: it is $\sum_n\bigl(H_n(q^{-1})-H_\infty(q^{-1})\bigr)$ minus a correction term, and it is defined when $H_n(q^{-1})$ has a limit $H_\infty(q^{-1})$ as a power series. They show that it takes $\sigma$ to $-\sigma^*$, treat in the same way a second pair of series, attached to $\Q(\sqrt2)$, and list ten further $q$-series as open problems. Krauel, Rolen and Woodbury \cite{KRW} show that each of these ten is the positive half of a component of a vector-valued Maass form; for the negative halves they report relations of the form $F^-(q^{-1})=\pm F^+(q)$ between members of the list, found by computer and not proved there, and they name the identification of the other components as an open direction. In all these cases the negative half is again a convergent $q$-hypergeometric series of the same kind. Two later papers work with the same kind of Maass forms: Bringmann and Nazaroglu \cite{BN} obtain quantum modular forms from the real-quadratic double sums of Lovejoy and Osburn through Maass forms built from Zwegers' functions, and Lee \cite{Le} shows that the forms of Cohen and of Li, Ngo and Rhoades are Hecke eigenforms; in both, \cite{BLR} is cited for context, and its series are not treated. For the series of \cite{BLR} the construction of \cite{LNR} is not defined: at $q=1/Q$ the summand of $F_1$ is $Q^{-n(n+1)}(Q)_n$, which has no limit (at roots of unity, where the series terminate, a relation under $q\to1/q$ is visible in computations; see Remark \ref{rem:roots}), and \cite{BLR} report that no suitable Bailey pairs were found. Theorem \ref{thm:main} shows what replaces it for $k=1$: the factor $Q^{-n(n+1)}$ becomes $-\tfrac12Q^{n+1}h_n$.
+For $\sigma$ and $\sigma^*$ the two halves are due to \cite{ADH,Co}. Li, Ngo and Rhoades \cite{LNR} describe a construction, which they call renormalization and which in some cases is a sum of tails, that produces the other half of the coefficients from a $q$-hypergeometric series $H(q)=\sum_nH_n(q)$: it is $\sum_n\bigl(H_n(q^{-1})-H_\infty(q^{-1})\bigr)$ minus a correction term, and it is defined when $H_n(q^{-1})$ has a limit $H_\infty(q^{-1})$ as a power series. They show that it takes $\sigma$ to $-\sigma^*$, treat in the same way a second pair of series, attached to $\Q(\sqrt2)$, and list ten further $q$-series as open problems. Krauel, Rolen and Woodbury \cite{KRW} show that each of these ten is the positive half of a component of a vector-valued Maass form; for the negative halves they report relations of the form $F^-(q^{-1})=\pm F^+(q)$ between members of the list, found by computer and not proved there, and they name the identification of the other components as an open direction. In all these cases the negative half is again a convergent $q$-hypergeometric series of the same kind. Two later papers work with the same kind of Maass forms: Bringmann and Nazaroglu \cite{BN} obtain quantum modular forms from the real-quadratic double sums of Lovejoy and Osburn through Maass forms built from Zwegers' functions, and Lee \cite{Le} shows that the forms of Cohen and of Li, Ngo and Rhoades are Hecke eigenforms; in both, \cite{BLR} is cited for context, and its series are not treated. For the series of \cite{BLR} the construction of \cite{LNR} is not defined: at $q=1/Q$ the summand of $F_1$ is $Q^{-n(n+1)}(Q)_n$, which has no limit (at roots of unity, where the series terminate, there is such a relation: Theorem \ref{thm:roots}), and \cite{BLR} report that no suitable Bailey pairs were found. Theorem \ref{thm:main} shows what replaces it for $k=1$: the factor $Q^{-n(n+1)}$ becomes $-\tfrac12Q^{n+1}h_n$.
 
 We found no earlier statement of \eqref{eq:P1}, \eqref{eq:P3} or of a $q$-hypergeometric form of the negative coefficients of any of the forms of \cite{BLR}. Our search covered the papers that cite \cite{BLR} as listed by Semantic Scholar in December 2026, read by title and abstract; \cite{KRW} and \cite{LNR}, read in full; \cite{BN}, of which we saw a summary of the full text; and \cite{Le}, by its abstract. It is not exhaustive.
 
 \subsection{Scope and status of the claims}
-Sections \ref{sec:double} to \ref{sec:proof} contain complete proofs of Theorems \ref{thm:main} and \ref{thm:all}. Classical facts that are used are named where they enter: the Jacobi triple product, Euler's pentagonal number theorem, the $q$-binomial theorem, and Kronecker's formula (a case of Ramanujan's ${}_1\psi_1$ summation). The $q$-Mehler formula is proved in the form needed. The identity of Theorem \ref{thm:all}, the identities $y_0=2P_1$, $y_1=2QP_3$ and the first equalities in \eqref{eq:P1}, \eqref{eq:P3} are formalised in Lean~4 with Mathlib (Section \ref{sec:comp}).
+Sections \ref{sec:double} to \ref{sec:proof} contain complete proofs of Theorems \ref{thm:main}, \ref{thm:all} and \ref{thm:roots}. Classical facts that are used are named where they enter: the Jacobi triple product, Euler's pentagonal number theorem, the $q$-binomial theorem, and Kronecker's formula (a case of Ramanujan's ${}_1\psi_1$ summation). The $q$-Mehler formula is proved in the form needed. The identity of Theorem \ref{thm:all}, the identities $y_0=2P_1$, $y_1=2QP_3$ and the first equalities in \eqref{eq:P1}, \eqref{eq:P3} are formalised in Lean~4 with Mathlib (Section \ref{sec:comp}).
 
 Two things are not in this paper. First, there is an earlier proof of Theorem \ref{thm:main} through the transformation law of the pair $(u_3,u_1)$ and the period functions of Lewis and Zagier; it is longer and analytic, and it is not reproduced. Second, for $k\ge2$ the negative coefficients of all components of the first family of \cite{BLR}, and of the families $F_2$, $F_4$, are obtained from the sequence $A_{-\kappa}$ of Theorem \ref{thm:all} by an explicit rule; this is written out in the project repository (Section \ref{sec:comp}) and will be the subject of a separate paper.
 
 \begin{remark}\label{rem:reading}
 The description \eqref{eq:u} and the identities \eqref{eq:pos} are our reading of \cite{BLR}: the parameters are those of the proof of \cite[Theorem 1.1]{BLR}, the function $\Phi_{a,b}$ is \cite[Theorem 2.5]{BLR}, quoted from \cite{Zw}, and \eqref{eq:pos} for $F_1$ is in the proof of the main theorem of \cite{BLR}. We checked \eqref{eq:pos} as identities of power series up to $q^{60}$ (Section \ref{sec:comp}), and we checked numerically, to 30 digits at three points $\tau$, that the pair $(u_3,u_1)$ defined by \eqref{eq:u} transforms under $\tau\mapsto-1/\tau$ by a constant matrix.
 \end{remark}
+
+\subsection{The two halves at roots of unity}
+For $\sigma$ and $\sigma^*$ Cohen observed that $\sigma(\zeta^{-1})=-\sigma^*(\zeta)$ at every root of unity $\zeta$, where both series terminate (see \cite{LNR}, Section 1.2). The series $F_1$, $F_3$ and the single sums of Theorem \ref{thm:main} terminate at every root of unity as well, and the same relation holds. Let $H_m(x)=\sum_{i=0}^m\qbin{m}{i}x^i$ be the Rogers--Szeg\H{o} polynomials (with base $q$), so that $h_m=H_m(1)$. Since $(q^{-1};q^{-1})_n=(-1)^nq^{-n(n+1)/2}(q)_n$, the terms of $F_1$ and $F_3$ at $1/q$ are $q^{-n(n+1)}(q)_n$ and $-q^{-n^2}(q)_{n-1}$.
+
+\begin{theorem}\label{thm:roots}
+For every $M\ge0$, in $\Z[q,q^{-1}]$,
+\begin{align}
+\sum_{n=0}^{M-1}(q)_n\bigl(q^{n+1}h_n-q^{-n(n+1)}\bigr)&=-(q)_M\sum_{j=0}^{M-1}q^{-j(j+1)}H_{M-1-j}(q^{-j}),\label{eq:cong}\\
+\sum_{n=1}^{M}(q)_{n-1}\bigl(q^{n}h_n-q^{-n^2}\bigr)&=1-(q)_M\sum_{j=0}^{M}q^{-j^2}H_{M-j}(q^{-j}).\label{eq:cong3}
+\end{align}
+Consequently, at every root of unity $\zeta$,
+\[F_1(\zeta^{-1})=-2P_1(\zeta),\qquad F_3(\zeta^{-1})=2P_3(\zeta),\]
+where $P_1(\zeta)$ and $P_3(\zeta)$ denote the values at $Q=\zeta$ of the single sums in \eqref{eq:P1} and \eqref{eq:P3}, which terminate there.
+\end{theorem}
+
+In other words, the series $\sum_n(q)_nq^{n+1}h_n$ and $\sum_nq^{-n(n+1)}(q)_n$ define the same element of the completion of $\Z[q,q^{-1}]$ with respect to the ideals $((q)_M)$, the Habiro ring, and likewise for the second pair. The proof, in Section \ref{sec:proof}, is a telescoping sum and is independent of Theorems \ref{thm:main} and \ref{thm:all}. The values $P_1(\zeta)$, $P_3(\zeta)$ of the terminating sums are not the radial limits of the series $P_1$, $P_3$; see Remark \ref{rem:roots}.
 
 \subsection*{Acknowledgement} The question answered here is that of Bringmann, Lovejoy and Rolen \cite{BLR}.
 
@@ -573,6 +589,24 @@ By Proposition \ref{prop:start}, $d_1=2QP_3+QA_{-1}$ is divisible by $Q$. If $Q^
 By Theorem \ref{thm:all}, $2P_1=y_0=-A_0$ and $2QP_3=y_1=-QA_{-1}$. The forms of $A_0$ and $A_{-1}$ are those stated after \eqref{eq:defs} and in Lemma \ref{lem:single}.
 \end{proof}
 
+\begin{proof}[Proof of Theorem \ref{thm:roots}]
+The rule $\qbin{m}{i}=\qbin{m-1}{i}+q^{m-i}\qbin{m-1}{i-1}$ gives, for $m\ge1$,
+\begin{equation}\label{eq:RS}
+H_m(x)=H_{m-1}(x)+x\,q^{m-1}H_{m-1}(x/q).
+\end{equation}
+Write $R_M=-\sum_{j=0}^{M-1}q^{-j(j+1)}H_{M-1-j}(q^{-j})$, so that \eqref{eq:cong} says that its left side, $S_M$, equals $(q)_MR_M$. This holds for $M=0$, where both are $0$. Fix $M\ge0$ and put $U_j=q^{-j(j+1)}H_{M-j}(q^{-j})$ for $0\le j\le M$. By \eqref{eq:RS} with $m=M-j$ and $x=q^{-j}$,
+\begin{align*}q^{-j(j+1)}H_{M-1-j}(q^{-j})&=U_j-q^{M-1-2j-j(j+1)}H_{M-1-j}(q^{-j-1})\\&=U_j-q^{M+1}U_{j+1}\qquad(0\le j\le M-1).\end{align*}
+Hence $R_M=-\sum_{j=0}^{M-1}U_j+q^{M+1}\sum_{j=1}^{M}U_j$, while $R_{M+1}=-\sum_{j=0}^{M}U_j$, and
+\[(1-q^{M+1})R_{M+1}-R_M=q^{M+1}U_0-U_M=q^{M+1}h_M-q^{-M(M+1)}.\]
+Multiplied by $(q)_M$ this is $(q)_{M+1}R_{M+1}-(q)_MR_M=S_{M+1}-S_M$, and \eqref{eq:cong} follows by induction.
+
+For \eqref{eq:cong3} write $R'_M=-\sum_{j=0}^{M}q^{-j^2}H_{M-j}(q^{-j})$; the claim is that the left side, $S'_M$, equals $1+(q)_MR'_M$, which holds for $M=0$ since $R'_0=-1$. Put $W_j=q^{-j^2}H_{M+1-j}(q^{-j})$ for $0\le j\le M+1$. By \eqref{eq:RS} with $m=M+1-j$ and $x=q^{-j}$, $q^{-j^2}H_{M-j}(q^{-j})=W_j-q^{M+1}W_{j+1}$ for $0\le j\le M$, so that $R'_M=-\sum_{j=0}^{M}W_j+q^{M+1}\sum_{j=1}^{M+1}W_j$ and
+\[(1-q^{M+1})R'_{M+1}-R'_M=q^{M+1}W_0-W_{M+1}=q^{M+1}h_{M+1}-q^{-(M+1)^2}.\]
+Multiplied by $(q)_M$ this is $S'_{M+1}-S'_M$.
+
+Let $\zeta$ be a root of unity of order $N$, so that $(\zeta)_n=0$ for $n\ge N$. Then $F_1(\zeta^{-1})=\sum_{n<N}\zeta^{-n(n+1)}(\zeta)_n$ and $-2P_1(\zeta)=\sum_{n<N}(\zeta)_n\zeta^{n+1}h_n(\zeta)$, and their difference is the left side of \eqref{eq:cong} with $M=N$ at $q=\zeta$, which is $(\zeta)_NR_N(\zeta)=0$. In the same way $F_3(\zeta^{-1})=-\sum_{n=1}^{N}\zeta^{-n^2}(\zeta)_{n-1}$ and $2P_3(\zeta)=1-\sum_{n=1}^{N}(\zeta)_{n-1}\zeta^{n}h_n(\zeta)$, and \eqref{eq:cong3} with $M=N$ gives $2P_3(\zeta)-F_3(\zeta^{-1})=0$.
+\end{proof}
+
 \section{Remarks}\label{sec:rem}
 
 \begin{remark}[the recessive solution]\label{rem:recessive}
@@ -591,19 +625,12 @@ The second condition is the value at $w=1$ of the generating function $\sum_\kap
 For $\kappa\ge2$ the series $A_{-\kappa}$ are determined by $A_0$, $A_{-1}$ and the recurrence. They are the input for the forms of \cite{BLR} with $k\ge2$: in the project repository the negative coefficients are written there as sums, over the inner summation indices of the polynomials $H_n(k,\ell;b;q)$, of linear combinations of the series $Q^\kappa A_{-\kappa}$. This is not proved in the present paper. In this sense Theorem \ref{thm:all}, and not only its cases $\kappa=0,1$, is what the families of \cite{BLR} need.
 \end{remark}
 
-\begin{remark}[roots of unity]\label{rem:roots}
-For $\sigma$ and $\sigma^*$ Cohen observed that $\sigma(\zeta^{-1})=-\sigma^*(\zeta)$ at every root of unity $\zeta$, where both series terminate (see \cite{LNR}, Section 1.2). The single sums of Theorem \ref{thm:main} terminate at every root of unity as well, and so do $F_1$ and $F_3$. Since $(q^{-1};q^{-1})_n=(-1)^nq^{-n(n+1)/2}(q)_n$, the terms of $F_1$ and $F_3$ at $1/q$ are $q^{-n(n+1)}(q)_n$ and $-q^{-n^2}(q)_{n-1}$. We find, by exact division of polynomials, that for $1\le M\le12$
-\begin{equation}\label{eq:cong}
-\sum_{n=0}^{M-1}(q)_n\bigl(q^{n+1}h_n-q^{-n(n+1)}\bigr)\equiv0,\qquad
-\sum_{n=1}^{M}(q)_{n-1}\bigl(q^{n}h_n-q^{-n^2}\bigr)\equiv1\pmod{(q)_M}
-\end{equation}
-in $\Z[q,q^{-1}]$. We have no proof of \eqref{eq:cong} for all $M$. If it holds for all $M$, then at every root of unity $\zeta$
-\[F_1(\zeta^{-1})=-2P_1(\zeta),\qquad F_3(\zeta^{-1})=2P_3(\zeta),\]
-where $P_1(\zeta)$ and $P_3(\zeta)$ denote the terminating single sums of \eqref{eq:P1} and \eqref{eq:P3}; for the roots of order at most $12$ this follows from the cases of \eqref{eq:cong} that were checked. More precisely, \eqref{eq:cong} for all $M$ says that the two relations hold in the completion of $\Z[q,q^{-1}]$ with respect to the ideals $((q)_M)$, the Habiro ring. This would be the relation between the two halves under $q\to1/q$ that $\sigma$ and $\sigma^*$ have. The values of the terminating sums are not the radial limits of the series: numerically $P_1(Q)\to-1$ as $Q\to1^-$ and $P_1(Q)\to-3$ as $Q\to-1^+$, while the terminating sums are $-\tfrac12$ and $-\tfrac32$; in these two cases the radial limit is $-F_1(\zeta^{-1})$, twice the value of the terminating sum.
+\begin{remark}[radial limits]\label{rem:roots}
+The values $P_1(\zeta)$, $P_3(\zeta)$ in Theorem \ref{thm:roots} are those of the terminating sums. They are not the radial limits of the series: numerically $P_1(Q)\to-1$ as $Q\to1^-$ and $P_1(Q)\to-3$ as $Q\to-1^+$, while the terminating sums are $-\tfrac12$ and $-\tfrac32$. In these two cases the radial limit is $-F_1(\zeta^{-1})$, twice the value of the terminating sum. We have not proved this, and we have no explanation of the factor $2$. The quotients in \eqref{eq:cong} and \eqref{eq:cong3} involve the Rogers--Szeg\H{o} polynomials at the points $x=q^{-j}$; compare question (2) below.
 \end{remark}
 
 \begin{remark}[questions]
-(1) Is there a proof of Theorem \ref{thm:main} by Bailey pairs, parallel to the proof of \eqref{eq:pos} in \cite{BLR}? (2) The series $\sum_n(Q)_nQ^{n+1}h_n$ is the value at $x=1$ of $\sum_n(Q)_nQ^{n+1}\sum_i\qbin{n}{i}x^i$; is there a second variable in the cone sums that corresponds to $x$? (3) Do the single sums of Theorem \ref{thm:main} have a combinatorial meaning, as $\sigma$ and $\sigma^*$ have for partitions into distinct parts \cite{ADH}? (4) Prove the congruences \eqref{eq:cong} of Remark \ref{rem:roots} for all $M$, and explain the factor $2$ between the radial limits and the terminating sums.
+(1) Is there a proof of Theorem \ref{thm:main} by Bailey pairs, parallel to the proof of \eqref{eq:pos} in \cite{BLR}? (2) The series $\sum_n(Q)_nQ^{n+1}h_n$ is the value at $x=1$ of $\sum_n(Q)_nQ^{n+1}\sum_i\qbin{n}{i}x^i$; is there a second variable in the cone sums that corresponds to $x$? (3) Do the single sums of Theorem \ref{thm:main} have a combinatorial meaning, as $\sigma$ and $\sigma^*$ have for partitions into distinct parts \cite{ADH}? (4) Do the radial limits of $P_1$, $P_3$ at every root of unity equal twice the terminating sums of Theorem \ref{thm:roots}, as in Remark \ref{rem:roots}, and why?
 \end{remark}
 
 \section{Computations and formalisation}\label{sec:comp}
