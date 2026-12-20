@@ -2840,10 +2840,10 @@
    "v": 196,
    "kind": "Lemma",
    "label": "P208",
-   "status": "proved",
+   "status": "partial",
    "parts": {
     "i": "proved",
-    "ii": "proved"
+    "ii, d_k power series": "proved"
    },
    "decls": [
     {
@@ -2856,7 +2856,7 @@
     },
     {
      "name": "MockTheta.ZS.lemmaP208_ii2",
-     "part": "ii",
+     "part": "ii, d_k power series",
      "status": "proved",
      "file": "lean/MockTheta/Corollary57.lean",
      "line": 194,
@@ -4751,15 +4751,15 @@
    "v": 211,
    "kind": "Lemma",
    "label": "P247",
-   "status": "proved",
+   "status": "partial",
    "parts": {
-    "a": "proved",
-    "b": "proved"
+    "a, soft": "proved",
+    "b, soft": "proved"
    },
    "decls": [
     {
      "name": "MockTheta.V211.lemmaP247_a",
-     "part": "a",
+     "part": "a, soft",
      "status": "proved",
      "file": "lean/MockTheta/MinusP247.lean",
      "line": 1090,
@@ -4767,7 +4767,7 @@
     },
     {
      "name": "MockTheta.V211.lemmaP247_b",
-     "part": "b",
+     "part": "b, soft",
      "status": "proved",
      "file": "lean/MockTheta/MinusP247.lean",
      "line": 1106,

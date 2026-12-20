@@ -190,7 +190,7 @@ whose products `c_mp^{mN}` and `c_{k+1}p^{k(k+1)}` are power series, the cases u
 sides as `HasSum` with one value. From (i) in base `Q` (`P208_base`) by `s ↦ s²` and the exchange
 of v196 (sums over the antidiagonals of `ℕ × ℕ`).
 
-[formalises: v196 Lemma P208 (ii)] -/
+[formalises: v196 Lemma P208 (ii, d_k power series)] -/
 theorem lemmaP208_ii2 (d : ℕ → K⟦X⟧) : ∃ S : K⟦X⟧,
     HasSum (fun m : ℕ ↦ PQ2 * P2 (m + 1) *
       ∑ k ∈ range (m + 1), d k * X ^ (4 * (k + 1) * (m + 1 - k))) S ∧

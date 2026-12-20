@@ -1079,7 +1079,7 @@ end SaddleData
 
 /-- **Lemma P247 (a)** of v211, a soft form.
 
-[formalises: v211 Lemma P247 (a)]
+[formalises: v211 Lemma P247 (a, soft)]
 
 Scope: there are `𝔟_i = e^{−iπ/4}·bB û` (of `lemmaP246_b`; `BD`: holomorphic on `|σ| < ρ′`,
 `0 < σ₁ < ρ < ρ′`) such that the identity of formal series
@@ -1095,7 +1095,7 @@ theorem lemmaP247_a : ∃ B : BD, (∀ j : ℕ, ((√(2 / √3) : ℝ) : ℂ) * 
 
 /-- **Lemma P247 (b)** of v211, a soft form.
 
-[formalises: v211 Lemma P247 (b)]
+[formalises: v211 Lemma P247 (b, soft)]
 
 Scope: there are `B : BD` (as in (a)), `t₀, κ₁ > 0` and `C` such that for `0 < t ≤ t₀`,
 `0 ≤ σ ≤ λ = √15`, `τ = t(1 + iσ)`, `ϰ = Re(1/τ)` and every `J ≥ 1`:
