@@ -5577,7 +5577,7 @@
    "v": 243,
    "kind": "Lemma",
    "label": "P328",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "a1": "proved",
@@ -5585,7 +5585,8 @@
     "b": "proved",
     "b1, degrees": "proved",
     "b1, remainder": "proved",
-    "b2": "proved"
+    "b2": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -5635,6 +5636,30 @@
      "file": "lean/MockTheta/IrrV243Deg.lean",
      "line": 241,
      "scope": "`deg A_{M,k} ≤ D(M, k) = δ(2M² + M(k − M)⁺ + C(k,2) + 4M + 2k)` (v243 Lemma P328 (b1)), for `Q = X^δ`, `deg a + 1 ≤ δ`, `deg z ≤ 1`. [formalises: v243 Lemma P328 (b1, degrees)]"
+    },
+    {
+     "name": "MockTheta.V243.fe243_P328c_complex",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Eis.lean",
+     "line": 910,
+     "scope": "**v243 Lemma P328 (c)** over `ℂ[q]`. [formalises: v243 Lemma P328 (c)]"
+    },
+    {
+     "name": "MockTheta.V243.fe243_P328c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Eis.lean",
+     "line": 942,
+     "scope": "**v243 Lemma P328 (c)** over a subring `S ⊆ ℂ` (given by an injective `ι : S →+* ℂ`): `Q = q^δ`, `p = d/gcd(d, δ)`, `c^p + z^p ≡ 1 mod Φ_d`. Then `Φ_d^{⌈⌊M/p⌋/2⌉} ∣ Q_M(z)`, and, if `c ≠ 1` (e.g. when `(c; Q)_M` is coprime to `Φ_d`, `M ≥ 1`), `Φ_d^{⌊M/(2p)⌋} ∣ P_M(z)`. The hypothesis `3 ∤ d` of the paper is not needed. [formalises: v243 Lemma P328 (c)]"
+    },
+    {
+     "name": "MockTheta.V243.fe243_P328c_coprime",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Eis.lean",
+     "line": 972,
+     "scope": "**v243 Lemma P328 (c)**, with the paper's hypothesis that `(c; Q)_M` is coprime to `Φ_d`. [formalises: v243 Lemma P328 (c)]"
     },
     {
      "name": "MockTheta.V243.lemmaP328b2",
