@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Upload a paper to Hexagon (hexagonmath.org) through its submission API, up to the preview.
 
-UNTESTED: written from the public API description (https://hexagonmath.org/api/v1/openapi.json) by a session
-that could not reach the submission endpoints. The description does not give the shapes of the answers, so the
-script prints every answer and stops at the first thing it does not understand.
+Tested up to the preview on 20 Dec 2026 (BLR k = 1 paper): draft, upload, expansion and compilation all work.
+--commit has not been used yet. The script prints every answer and stops at the first refusal. A draft expires
+after 24 hours; then delete .hexagon-state.json in the paper's folder and start again.
 
 The token is read from the environment, never from a file or the command line:
     export HEXAGON_TOKEN=...        (an account-issued credential with submissions:write)
@@ -22,7 +22,8 @@ BASE = "https://hexagonmath.org"
 
 
 def call(method, path, body=None, raw=None, headers=None):
-    h = {"Authorization": "Bearer " + os.environ["HEXAGON_TOKEN"], "Accept": "application/json"}
+    h = {"Authorization": "Bearer " + os.environ["HEXAGON_TOKEN"], "Accept": "application/json",
+         "User-Agent": "mock-theta-research/1.0"}   # Cloudflare refuses the default Python-urllib one (error 1010)
     data = None
     if body is not None: data = json.dumps(body).encode("utf-8"); h["Content-Type"] = "application/json"
     if raw is not None: data = raw; h["Content-Type"] = "application/octet-stream"
@@ -57,6 +58,8 @@ def main():
     if "HEXAGON_TOKEN" not in os.environ: sys.exit("set HEXAGON_TOKEN in the environment first")
     folder = pathlib.Path(sys.argv[1]); commit = "--commit" in sys.argv
     meta = json.loads((folder / "hexagon-metadata.json").read_text(encoding="utf-8"))
+    # the form calls this field "name", the API "model"
+    meta["aiSystems"] = [{("model" if k == "name" else k): v for k, v in s.items()} for s in meta.get("aiSystems", [])]
     state_file = folder / ".hexagon-state.json"            # not committed: holds the draft id of this machine
     state = json.loads(state_file.read_text()) if state_file.exists() else {"key": str(uuid.uuid4())}
     if commit:

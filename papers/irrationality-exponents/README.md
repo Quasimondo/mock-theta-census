@@ -22,5 +22,5 @@ of a proof is made in the addendum and the paper is rebuilt:
     python3 tools/paper_irrationality.py
 
 The conversion was proofread by Claude Opus on 19 Dec 2026 (brief in `docs/psi-star-handoff.md`, "BRIEF FOR OPUS"); the findings, the changes made after them and the second reading are in `proofread.md`. To submit: either the web form (upload the ZIP, copy the fields from the JSON file), or
-`tools/hexagon_submit.py` (untested; it stops before the commit). The short announcement of the same results is
+`tools/hexagon_submit.py` (works up to the preview since 20 Dec 2026; it stops before the commit). The short announcement of the same results is
 `docs/draft-irrationality-exponents-v1.md`.
