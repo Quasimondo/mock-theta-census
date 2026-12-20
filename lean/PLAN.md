@@ -489,3 +489,10 @@ Each stage uses only what the earlier stages provide.
 
 Statements of class B are left until the theory they need exists, in Mathlib or here; class C
 and D are out of scope.
+
+**BLR k = 1 paper (21 Dec 2026).** Everything the paper proves is formalised: v149 Lemmas P126, P128
+(`BlrP126.lean`, `BlrP128.lean`), v195 Lemma P207 (`BlrP207.lean`), Theorem 1.5 = v249 Theorem 273,
+Corollary 113, v250 Lemma P338, Theorem 274 (`BlrRoots.lean`), Lemma 8.1 and Theorem 1.6 = v250
+Lemma P339, Theorem 275 (`BlrRadial*.lean`), Lemma 2.2 = v197 Corollary 58 (a), (b) (`BlrCor58.lean`,
+`BlrRadialCone.lean`). Not formalised: Corollary 58 (c) (needs v151 Corollary 27), and the paper's
+Corollary 1.2, which quotes the Hecke-type formulas N⁺₃ = F₁, N⁺₁ = −F₃ of BLR.
