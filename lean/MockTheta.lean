@@ -70,6 +70,7 @@ public import MockTheta.ForMathlib.ValuedNonarchimedean
 public import MockTheta.Theorem213
 public import MockTheta.EulerDeriv
 public import MockTheta.LemmaP207iii
+public import MockTheta.BlrP207
 public import MockTheta.LemmaP217
 public import MockTheta.Theorem212
 public import MockTheta.LemmaP215a
