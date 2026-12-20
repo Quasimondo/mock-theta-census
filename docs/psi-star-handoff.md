@@ -2274,7 +2274,8 @@ From the owner's brief: label every claim **proved / verified / inference** (plu
 - Theorem 267: proves gcd(Q_m, Q_m*) = u + 1 (m = 3), (u - eta)(u - eta^-1) (p = 5), or 1 (p >= 7 or p = 3, a >= 2) — hence both Observation M97(a) and M97(b) — unconditionally for ALL odd prime powers m = p^a.
 - Theorem 268: proves M97(b) for ALL odd 5 nmid m (prime or composite, via sqrt(5) not in Q(zeta_m)), Q_m(-1) != 0 for all 3 nmid m, M97(a) for all m = 3 p^a and 5 p^a (p >= 7) by Hensel's lemma, and a general lifting criterion from r to p^a r.
 - Corollary 109: exact F_p-gcd certification of gcd(Q_m, Q_m*) (hence both M97(a) and M97(b)) for all 250 odd orders 3 <= m <= 501 (51,032 fractions h/m, 8,511,350 roots of T_m/x).
-- Verification script: `psi_star/v246/proof_amplitude_zeros.py` (`run_log.txt`, 5/5 checks passed in 1.69 s). Not yet checked by the second instance.
+- Verification script: `psi_star/v246/proof_amplitude_zeros.py` (`run_log.txt`, 5/5 checks passed in 1.69 s).
+- Checked by the second instance (`check_v246.py`; separate code from the recurrence of P309; no gap; P334 (2) mod every prime above p for 97 pairs; P335 weighted expansions to a <= 5 (p = 3), a <= 3 (p = 5), v_pi(Q_{3^a}(-1)) to a = 6; Newton polygons from exact valuations; (star) over F_p at two primes for all odd m <= 1001 and at 625, 729, 2197, 2401, 1029, 1715, 1805; Theorem 268 (1) for m <= 301, (4) in 28 cases; complex cross-check m <= 61).
 - Next free numbers: addendum v247, Theorem 269, Lemma P336, Observation M102, Corollary 110.
 
 

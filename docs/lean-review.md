@@ -1295,10 +1295,10 @@ None at the moment.
 
 ## v239 Theorem 253
 
-- **Lean:** `MockTheta.V239.theorem253`, `lean/MockTheta/IrrEuler.lean`. (Reviewed 20 Dec 2026, commit `e56e285`.)
-- **Statement:** for every natural b ≥ 2 there is a real ξ_E that is the limit of the partial products ∏_{n<N}(1 − b^{−(n+1)}), is irrational, and satisfies μ(ξ_E) ≤ 41π²/(21π² − 30), with μ(ξ) ≤ m in the sense of `IrrExpLe`: for every ε > 0, |ξ − p/q| ≥ q^{−(m+ε)} for all integers p and all large natural q.
-- **Scope:** the theorem as stated in v239 (b ≥ 2); the value (1/b; 1/b)_∞ is given as the limit of the partial products. The negative bases b ≤ −2 belong to v243 (Theorem 261 (f)) and are not part of this statement. Only the standard axioms (propext, Classical.choice, Quot.sound).
-- **Verdict:** matches.
+- **Lean:** `MockTheta.V239.theorem253`, `lean/MockTheta/IrrEuler.lean`. (Reviewed 20 Dec 2026 at commit `e56e285` for b ≥ 2; updated at commit `d22ee11`, now for every integer b with |b| ≥ 2.)
+- **Statement:** for every integer b with |b| ≥ 2 there is a real ξ_E that is the limit of the partial products ∏_{n<N}(1 − b^{−(n+1)}), is irrational, and satisfies μ(ξ_E) ≤ 41π²/(21π² − 30), with μ(ξ) ≤ m in the sense of `IrrExpLe`: for every ε > 0, |ξ − p/q| ≥ q^{−(m+ε)} for all integers p and all large natural q.
+- **Scope:** v239 states the theorem for b ≥ 2; the negative bases b ≤ −2 are added by v243 (Theorem 261 (f)), and the Hexagon paper states both signs. The Lean statement covers both, so it is the v239 statement together with its v243 extension. The value (1/b; 1/b)_∞ is given as the limit of the partial products. Only the standard axioms (propext, Classical.choice, Quot.sound).
+- **Verdict:** matches (with the extension of v243).
 
 ## v239 Lemma P320
 
