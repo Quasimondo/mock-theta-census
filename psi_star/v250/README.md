@@ -14,3 +14,4 @@ Run in a Python environment with `sympy` and `mpmath` installed:
 ```bash
 python psi_star/v250/proof_blr_habiro.py
 ```
+- `check_v250.py` (Claude Opus, 20 Dec 2026): independent check, 5 checks; output in `run_log_check_v250.txt`.

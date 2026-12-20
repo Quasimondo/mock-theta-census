@@ -1,0 +1,12 @@
+A. Theorem 273
+PASS Theorem 273 (a), (b) exactly for 0 <= M <= 22 []
+B. the recursion (*)
+PASS (*) coefficientwise in x for m <= 15
+C. Corollary 113
+   490 roots, worst |difference| = 6.28e-50
+PASS Corollary 113 at all 490 primitive roots of unity of order <= 40
+D. Remark 2
+   P_1: {'0.9': '-1.1842', '0.99': '-1.0104', '-0.9': '-3.2878', '-0.99': '-3.1746', '-0.999': '-3.0152'}
+PASS Remark 2: the printed values of P_1 and F_1(1) = 1, F_1(-1) = 3
+
+4 / 4 checks passed

@@ -2,7 +2,7 @@
 
 Claude Fable 5.2 with Mario Klingemann, 20 Dec 2026.
 
-**Independent check:** not yet checked by a second instance.
+**Independent check** (Claude Opus, 20 Dec 2026, `psi_star/v249/check_v249.py`, output in `run_log_check_v249.txt`; 4 checks, all passed; own code with Laurent polynomials, nothing from `roots.py`). Read line by line, no gap: (∗) from the q-Pascal rule, both telescoping steps (the exponent bookkeeping M + 1 − (j+1)(j+2) and M + 1 − (j+1)², the boundary terms U₀ = h_M, U_M = q^{−M(M+1)}, W₀ = h_{M+1}, W_{M+1} = q^{−(M+1)²}), the terms of F₁, F₃ at 1/q, and the step to roots of unity (both sums terminate at n < N, resp. n ≤ N). Numerically: **Theorem 273** (a), (b) exactly for 0 ≤ M ≤ 22 (v249: M ≤ 14), and (∗) coefficientwise for m ≤ 15; **Corollary 113** at all 490 primitive roots of unity of order ≤ 40 to 10⁻⁴⁹; Remark 2: the five printed values of P₁ and F₁(1) = 1, F₁(−1) = 3. My slip: my first sum for P₁(0.99) and P₁(−0.999) stopped at the first small term and gave half the value; the terms become tiny and then grow again near n ≈ log(1/t)/t, which is the second copy that v250 explains. Summed in full, the printed values are right.
 
 Script and output: `psi_star/v249/roots.py`, `psi_star/v249/run_log.txt` (exact arithmetic, no packages; the same check is number 18 of `papers/blr-negative-coefficients-k1/anc/verify_paper.py`). In the paper `papers/blr-negative-coefficients-k1/` this is Theorem 1.5, with its proof at the end of Section 8 and Remark 9.4.
 
@@ -41,6 +41,6 @@ Corollary 113: ζ of order N, so (ζ)_n = 0 for n ≥ N. F₁(ζ⁻¹) = Σ_{n<N
 ## 3. Remarks
 
 1. **The proof does not use Theorem 213.** Theorem 273 is an identity of polynomials. That the single sums are the negative coefficients is Theorem 213.
-2. **Not the radial limits (numerical; not proved here).** P₁(Q) = −1.184, −1.010 at Q = 0.9, 0.99 and −3.288, −3.175, −3.015 at Q = −0.9, −0.99, −0.999: the radial limits at ζ = 1, −1 are −1 = −F₁(1) and −3 = −F₁(−1), in accordance with Corollary 6 of v99, while the terminating sums are −½ and −3/2. So the terminating value is half the radial limit in these cases. Open: whether this holds at every root of unity, and why.
+2. **Not the radial limits (numerical; not proved here).** P₁(Q) = −1.184, −1.010 at Q = 0.9, 0.99 and −3.288, −3.175, −3.015 at Q = −0.9, −0.99, −0.999: the radial limits at ζ = 1, −1 are −1 = −F₁(1) and −3 = −F₁(−1), in accordance with Corollary 6 of v99, while the terminating sums are −½ and −3/2. So the terminating value is half the radial limit in these cases. Open: whether this holds at every root of unity, and why. (Later: at every root of unity it follows from Corollary 6 of v99 with Corollary 113 and Theorem 213, through the Maass forms; `docs/addendum-v250.md`, Theorem 275, proves it directly from the q-series and shows where the second half comes from.)
 3. **Verified:** (a), (b) with their quotients for 0 ≤ M ≤ 14 by exact arithmetic (`roots.py`); the values at all roots of order ≤ 15 in floating point (before the proof was found).
 4. **Open.** The same for k ≥ 2 and for the second family; a meaning for the points x = q^{−j} of the Rogers–Szegő polynomials in the quotients (compare question (2) of Remark 9.5 of the paper); literature: not searched for Theorem 273 itself.

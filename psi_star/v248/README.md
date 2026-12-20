@@ -18,3 +18,4 @@ All-orders Laplace asymptotics for the state integrals of the $z$-family, explic
 ```bash
 python psi_star/v248/proof_forward_second_term.py
 ```
+- `check_v248.py` (Claude Opus, 20 Dec 2026): independent check, 7 checks; output in `run_log_check_v248.txt`. Own formal Laplace expansion; the forward law against the exact finite sums.
