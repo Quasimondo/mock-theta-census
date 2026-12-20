@@ -1304,7 +1304,7 @@ None at the moment.
 
 - **Lean:** `MockTheta.V239.theorem254`, `lean/MockTheta/IrrMaass.lean`. (Reviewed 20 Dec 2026, commit `36af2ee`.)
 - **Statement:** for every integer b ≥ 2, W₂(1/b) and L(1/b) are irrational and μ ≤ 54π²/(21π² − 134) for both, where W₂(q) = Σ_{n≥1} (−1; q²)_n (−q)ⁿ/(q; q²)_n and L(q) = Σ_{n≥1} (q²; q²)_{n−1} qⁿ/(−q²; q²)_n (`W2s`, `Ls` in `IrrMaassDefs.lean`, real tsums), and μ(ξ) ≤ m in the sense of `IrrExpLe`.
-- **Scope:** as in v239: b ≥ 2 (v243's negative bases are not included here), the definitions of v206 as quoted in v239 §1, and the bound of v239 (v240 later lowers it to 6.5585…, not formalised). The docstring (and so the scope line in `lean/lean-status.json`) prints the value as "3.5807…"; the number in the statement, 54π²/(21π² − 134), is 7.2747…, as in v239, so this is a misprint in the comment only.
+- **Scope:** as in v239: b ≥ 2 (v243's negative bases are not included here), the definitions of v206 as quoted in v239 §1, and the bound of v239 (v240 later lowers it to 6.5585…, not formalised). (The docstring first printed the value as 3.5807…; corrected to 7.2747… at commit `8307996`.)
 - **Verdict:** matches.
 
 ## v239 Theorem 252
