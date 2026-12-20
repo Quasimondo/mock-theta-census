@@ -5762,6 +5762,7 @@
    "status": "partial",
    "parts": {
     "Step 1, f and ω": "proved",
+    "Step 1, χ and ρ": "proved",
     "f and ω": "proved",
     "f and ω, window divisors": "proved"
    },
@@ -5797,6 +5798,22 @@
      "file": "lean/MockTheta/IrrV243Series.lean",
      "line": 350,
      "scope": "**v243 Theorem 262, Step 1 for `ω`**: `(1 − q) ω(q) = F_{q³}(q; q²)` for real `|q| ≤ 1/2`. [formalises: v243 Theorem 262 (Step 1, f and ω)]"
+    },
+    {
+     "name": "MockTheta.V243.mtχ_eq",
+     "part": "Step 1, χ and ρ",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243SeriesChi.lean",
+     "line": 145,
+     "scope": "**v243 Theorem 262, Step 1 for `χ`**: `χ(q) = (1 + ω) − ω F_{−qω}(−qω²; q)` for real `|q| ≤ 1/2`, `ω = ω₃`. [formalises: v243 Theorem 262 (Step 1, χ and ρ)]"
+    },
+    {
+     "name": "MockTheta.V243.mtρ_eq",
+     "part": "Step 1, χ and ρ",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243SeriesChi.lean",
+     "line": 230,
+     "scope": "**v243 Theorem 262, Step 1 for `ρ`**: `(1 − qω) ρ(q) = F_{q³ω}(qω²; q²)` for real `|q| ≤ 1/2`, `ω = ω₃`. [formalises: v243 Theorem 262 (Step 1, χ and ρ)]"
     },
     {
      "name": "MockTheta.V243.theorem262_f_ω",
