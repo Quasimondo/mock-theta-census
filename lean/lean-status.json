@@ -5579,6 +5579,8 @@
    "label": "P328",
    "status": "partial",
    "parts": {
+    "a": "proved",
+    "a1": "proved",
     "a2": "proved",
     "b2": "proved"
    },
@@ -5590,6 +5592,38 @@
      "file": "lean/MockTheta/IrrV243.lean",
      "line": 102,
      "scope": "**v243 Lemma P328 (a2)** — for every integer `b` with `|b| ≥ 2` there is `C'_b > 0` with `|log_{|b|} |Φ_d(b)| − φ(d)| ≤ C'_b` for every `d ≥ 1`. [formalises: v243 Lemma P328 (a2)]"
+    },
+    {
+     "name": "MockTheta.V239.crit243_P328a1",
+     "part": "a1",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Crit.lean",
+     "line": 214,
+     "scope": "**Lemma P328 (a1)** of v243: the irrationality-exponent criterion over a subring `𝒪 ⊆ ℂ` whose nonzero elements have norm `≥ 1`."
+    },
+    {
+     "name": "MockTheta.V239.crit243_P328a1_int",
+     "part": "a1",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Crit.lean",
+     "line": 278,
+     "scope": "**Lemma P328 (a1)** of v243 for `𝒪 = ℤ`: integer `p_M, q_M`, real `ξ`, and `ξ' = r₁ + r₂ ξ` with `r₁, r₂ ∈ ℚ`, `r₂ ≠ 0`."
+    },
+    {
+     "name": "MockTheta.V239.crit243_P328a1_eis",
+     "part": "a1",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Crit.lean",
+     "line": 357,
+     "scope": "**Lemma P328 (a1)** of v243 for `𝒪 = ℤ[ω₃]`: `p_M, q_M ∈ ℤ[ω₃]`, complex `ξ`, and real `ξ' = r₁ + r₂ ξ` with `r₁ = a₁/d₀`, `r₂ = a₂/d₀` in `ℚ(ω₃)` (`a₁, a₂, d₀ ∈ ℤ[ω₃]`, `a₂, d₀ ≠ 0`)."
+    },
+    {
+     "name": "MockTheta.V239.lemmaP328a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Crit.lean",
+     "line": 371,
+     "scope": "**v243 Lemma P328 (a)**: (a1) the criterion over `ℤ[ω₃]` (which contains the case `ℤ`, `crit243_P328a1_int`), and (a2) the cyclotomic estimate at `|b| ≥ 2` (`lemmaP328a2`). [formalises: v243 Lemma P328 (a)]"
     },
     {
      "name": "MockTheta.V243.lemmaP328b2",
@@ -5604,6 +5638,42 @@
     "a",
     "b",
     "c"
+   ]
+  },
+  {
+   "id": "Theorem 262",
+   "v": 243,
+   "kind": "Theorem",
+   "label": "262",
+   "status": "partial",
+   "parts": {
+    "f and ω, window divisors": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V239.tendsto_gF",
+     "part": "f and ω, window divisors",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Win.lean",
+     "line": 50,
+     "scope": "`deg g_M^{(f)} / M² → 1/6`. [formalises: v243 Theorem 262 (f and ω, window divisors)]"
+    },
+    {
+     "name": "MockTheta.V239.gF_dvd_apoch",
+     "part": "f and ω, window divisors",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Win.lean",
+     "line": 124,
+     "scope": "**v243 Theorem 262, Step 2, `f`.** `g_M^{(f)} = ∏_{d ≤ M even} Φ_d^{⌊M/d⌋}` divides every block `(c Q^a; Q)_L = ∏_{i < L} (1 + q^{a+i+1})` with `L ≥ M` (`c = −q`, `Q = q`). [formalises: v243 Theorem 262 (f and ω, window divisors)]"
+    },
+    {
+     "name": "MockTheta.V239.gZp_dvd_apoch_w",
+     "part": "f and ω, window divisors",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Win.lean",
+     "line": 135,
+     "scope": "**v243 Theorem 262, Step 2, `ω`.** `g_M^{(ω)} = ∏_{d ≤ M odd} Φ_d^{⌊M/d⌋}` (`= gZp M`) divides every block `(c Q^a; Q)_L = ∏_{i < L} (1 − q^{2(a+i)+3})` with `L ≥ M` (`c = q³`, `Q = q²`). [formalises: v243 Theorem 262 (f and ω, window divisors)]"
+    }
    ]
   }
  ]
