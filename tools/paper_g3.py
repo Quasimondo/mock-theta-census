@@ -256,7 +256,8 @@ def main():
            ("v242/check_v242_jl44.py", "v242_check_jl44.py"), ("v242/run_log_check_v242_jl44.txt", "v242_check_jl44.log"),
            ("v253/factor.py", "v253_factor.py"), ("v253/run_log.txt", "v253_factor.log"),
            ("v253/kms.py", "v253_kms.py"), ("v253/run_log_kms.txt", "v253_kms.log"),
-           ("v253/fm.py", "v253_fm.py"), ("v253/run_log_fm.txt", "v253_fm.log")]
+           ("v253/fm.py", "v253_fm.py"), ("v253/run_log_fm.txt", "v253_fm.log"),
+           ("v253/check_fm.py", "v253_check_fm.py"), ("v253/run_log_check_fm.txt", "v253_check_fm.log")]
     with zipfile.ZipFile(OUT / "hexagon-submission.zip", "w", zipfile.ZIP_DEFLATED) as z:
         info = zipfile.ZipInfo("main.tex", date_time=(2026, 12, 20, 0, 0, 0)); info.compress_type = zipfile.ZIP_DEFLATED
         z.writestr(info, tex.encode("utf-8"))
