@@ -3,7 +3,7 @@
 **Draft of 20 Dec 2026, not yet proofread, not submitted.** A full paper from addenda v238 and v242 (Gemini Neon):
 the four finite expressions for g₃ at a root of unity are one rational function G_m (Theorem 250), the conjecture of
 Jang and Löbrich in corrected form (Corollary 102), the radial limits for ‖α‖ < 1/6 (Theorem 251) and at the
-boundary ‖α‖ = 1/6 (Theorem 260, with the Fermat-curve product formula, Lemma P326), and from v253 the factorisation of the cyclic sum (Theorem 281 = Proposition 8.2, in `back.md`). 21 pages.
+boundary ‖α‖ = 1/6 (Theorem 260, with the Fermat-curve product formula, Lemma P326), and from v253 the identification of Lemma P326 (a) as a limiting case of the star–square relation of Kashaev–Mangazeev–Stroganov (Remark 8.2, in `back.md`). 20 pages.
 
 | file | what it is |
 |---|---|

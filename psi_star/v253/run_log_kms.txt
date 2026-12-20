@@ -1,0 +1,8 @@
+PASS  1. (A.6)   largest deviation 2.32e-38
+PASS  2. (C.7)   largest deviation 1.37e-34
+PASS  3. (B.10)   largest deviation 1.91e-37
+PASS  4. (C.8)   largest deviation 2.29e-36
+PASS  5. T_m = F(0 0; x1/omega, x2|omega) and the limit of (C.8)   largest deviation 2.07e-35
+PASS  6. the limit is Lemma P326 (a) with the constant C_m   largest deviation 3.68e-36
+PASS  7. (C.8) at x = u = 1e-12 against the limit (tolerance 1e-9)   largest deviation 1.35e-10
+62 parameter sets (N <= 10, every primitive root, 2 each); 1 seconds

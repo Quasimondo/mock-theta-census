@@ -88,7 +88,7 @@ SECTIONS = [
     ("tex", "\\section{Two telescoping identities and the four expressions}"), ("seg", "238b"),
     ("tex", "\\section{The conjecture of Jang and L\\\"obrich}"), ("seg", "238c"),
     ("tex", "\\section{Radial limits for $\\|\\alpha\\|<\\frac16$}"), ("seg", "238d"),
-    ("tex", "\\section{A product formula on the Fermat curve}\n\nPart (a) of the following lemma is a degenerate case of the star--square relation of the Bazhanov--Baxter model \\cite[(A.19)]{SMS}; see Remark 8.3. The proof given here is direct."), ("seg", "242a"),
+    ("tex", "\\section{A product formula on the Fermat curve}\n\nPart (a) of the following lemma is a limiting case of a formula of Kashaev, Mangazeev and Stroganov \\cite[(C.8)]{KMS}, the $m$-th power of their star--square relation, with the same constant; see Remark 8.2. The proof given here is a direct one."), ("seg", "242a"),
     ("tex", "\\section{The boundary case $\\|\\alpha\\|=\\frac16$}"), ("seg", "242b"), ("seg", "242c"),
     ("back", None),
 ]
@@ -253,7 +253,8 @@ def main():
            ("v242/g3_boundary_limits.py", "v242_g3_boundary_limits.py"), ("v242/run_log.txt", "v242_g3_boundary_limits.log"),
            ("v242/check_v242.py", "v242_check.py"), ("v242/run_log_check_v242.txt", "v242_check.log"),
            ("v242/check_v242_jl44.py", "v242_check_jl44.py"), ("v242/run_log_check_v242_jl44.txt", "v242_check_jl44.log"),
-           ("v253/factor.py", "v253_factor.py"), ("v253/run_log.txt", "v253_factor.log")]
+           ("v253/factor.py", "v253_factor.py"), ("v253/run_log.txt", "v253_factor.log"),
+           ("v253/kms.py", "v253_kms.py"), ("v253/run_log_kms.txt", "v253_kms.log")]
     with zipfile.ZipFile(OUT / "hexagon-submission.zip", "w", zipfile.ZIP_DEFLATED) as z:
         info = zipfile.ZipInfo("main.tex", date_time=(2026, 12, 20, 0, 0, 0)); info.compress_type = zipfile.ZIP_DEFLATED
         z.writestr(info, tex.encode("utf-8"))
