@@ -5088,9 +5088,18 @@
    "label": "P320",
    "status": "partial",
    "parts": {
+    "a": "proved",
     "b": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V239.Gser_func",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrLemmas239.lean",
+     "line": 41,
+     "scope": "**Lemma P320 (a)** of v239: `(1 − z) G_a(z; Q) = (1 − a/Q) + (a/Q − Qz) G_a(Qz; Q)`."
+    },
     {
      "name": "MockTheta.V239.rA_eq",
      "part": "b",
@@ -5117,6 +5126,7 @@
    "status": "partial",
    "parts": {
     "a": "proved",
+    "b": "proved",
     "c": "proved"
    },
    "decls": [
@@ -5127,6 +5137,14 @@
      "file": "lean/MockTheta/IrrCriterion.lean",
      "line": 68,
      "scope": "**Lemma P321 (c)** of v239: the irrationality-exponent criterion."
+    },
+    {
+     "name": "MockTheta.V239.abs_logb_cyc_prod_le",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrLemmas239.lean",
+     "line": 145,
+     "scope": "**Lemma P321 (b)** of v239: for every integer `b ≥ 2` and every `g = ∏_{d ∈ S} Φ_d^{n_d}`, `|log_b |g(b)| − deg g| ≤ C_b Σ_{d ∈ S} n_d`, `C_b = Σ_{m ≥ 1} |log_b (1 − b^{−m})| < ∞`."
     },
     {
      "name": "MockTheta.V239.cyc_pow_dvd_Ap_Bp",
@@ -5165,6 +5183,14 @@
     "b": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V239.isCoprime_g0_gM2",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMaass.lean",
+     "line": 42,
+     "scope": "The coprimality in **Lemma P322 (b)** of v239: the window divisor `g_M^{(0)}` (even cyclotomic indices) and the odd-index divisor `g_M^{(1)}` are coprime."
+    },
     {
      "name": "MockTheta.V239.natDegree_pA_le",
      "part": "a",
@@ -5232,7 +5258,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/IrrMaass.lean",
-     "line": 440,
+     "line": 447,
      "scope": "**Theorem 254** of v239: for every integer `b ≥ 2`, the `ℚ(√2)` Maass companions `W₂(1/b) = Σ_{n ≥ 1} (−1; q²)_n (−q)ⁿ/(q; q²)_n` and `L(1/b) = Σ_{n ≥ 0} (q²; q²)_n q^{n+1}/(−q²; q²)_{n+1}` (`q = 1/b`) are irrational, with irrationality exponent at most `54π²/(21π² − 134) = 7.2747…`."
     }
    ]

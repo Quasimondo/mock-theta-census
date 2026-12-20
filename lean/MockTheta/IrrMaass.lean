@@ -32,7 +32,14 @@ lemma natDegree_gT (s M : ℕ) :
     (gT s M).natDegree = (g0 s M).natDegree + (gM2 M M).natDegree :=
   (g0_monic s M).natDegree_mul (gM2_monic M M)
 
-lemma isCoprime_g0_gM2 (s M : ℕ) :
+/-- The coprimality in **Lemma P322 (b)** of v239: the window divisor `g_M^{(0)}` (even
+cyclotomic indices) and the odd-index divisor `g_M^{(1)}` are coprime.
+
+[formalises: v239 Lemma P322 (b)]
+
+Over `ℚ` (Bézout); both are monic products of distinct cyclotomic polynomials, so this is the
+paper's coprimality in `ℤ[q]` (no common factor). -/
+theorem isCoprime_g0_gM2 (s M : ℕ) :
     IsCoprime ((g0 s M).map (Int.castRingHom ℚ)) ((gM2 M M).map (Int.castRingHom ℚ)) := by
   rw [g0, gM2, Polynomial.map_prod, Polynomial.map_prod]
   refine IsCoprime.prod_left fun p _ ↦ IsCoprime.prod_right fun d hd ↦ ?_

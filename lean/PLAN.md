@@ -450,6 +450,9 @@ Each stage uses only what the earlier stages provide.
    the window divisor `g_M^{(0)}` and `deg g_M/M² → 7/3 − 134/(9π²)` (`IrrMaassWindow.lean`);
    (2.1) and the sizes at `a = −xˢ` (`IrrMaassReal.lean`); Fine's transformation for `W₂`, `L`
    (`IrrMaassSeries.lean`); definitions (`IrrMaassDefs.lean`).
+   Lemma P320 (a) as an identity of formal power series over a field, and Lemma P321 (b) with
+   `C_b = Σ_{m ≥ 1} |log_b (1 − b^{−m})|` (`IrrLemmas239.lean`). All of v239 except the
+   numerical Observation M100 is formalised.
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
    Theorem 192).

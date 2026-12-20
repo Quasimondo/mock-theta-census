@@ -190,3 +190,4 @@ public import MockTheta.IrrMaassWindow
 public import MockTheta.IrrMaassDegree
 public import MockTheta.IrrMaassReal
 public import MockTheta.IrrMaass
+public import MockTheta.IrrLemmas239
