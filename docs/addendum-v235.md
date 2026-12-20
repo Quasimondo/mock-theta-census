@@ -36,13 +36,13 @@ For D > 0 with D ≡ 3 (mod 4), H(D) denotes the Hurwitz class number of discrim
 
    associated to the diagonal ternary form 5a² + 6b² + 120k² = D of square determinant 60² (rationally equivalent to u² + v² + w²). On the mock halves (F₀(q) − 1 and F₁(q)), multiplying by θ₄(0, q) yields exact Hecke–Rogers double sums over 5a² − 6b².
 
-2. **Exact link to the BLR k = 1 Maass forms (Lemma P312; proved, given Corollary 9 of `docs/blr-components-theorems-v1.md` for k = 1; §2).** The linear change of variables (X̃, Ỹ) = (5y − x, 3y − x) gives a bijection between the cone sums of `docs/blr-components-theorems-v1.md` and the fundamental domain of 15y² − x² = D:
+2. **Exact link to the BLR k = 1 Maass forms (Lemma P312; proved; part (a) also follows from Lemma P329 (b) of `docs/addendum-v244.md` without Corollary 9 of `docs/blr-components-theorems-v1.md`; §2).** The linear change of variables (X̃, Ỹ) = (5y − x, 3y − x) gives a bijection between the cone sums of `docs/blr-components-theorems-v1.md` and the fundamental domain of 15y² − x² = D:
 
        −F₃(1, 1; q) = Σ_{n≥1} (A₀(60n − 1) − B₀(60n − 1)) qⁿ,    F₁(1, 1; q) = Σ_{n≥0} (A₁(60n + 11) − B₁(60n + 11)) qⁿ,
 
    and R₀(60n − 1) = ½Σ_{d | (60n−1)} (15/d), R₁(60n + 11) = ½Σ_{d | (60n+11)} (15/d). Since ψ₀(q) ≡ −F₃(1, 1; q) (mod 2) and ψ₁(q) ≡ F₁(1, 1; q) (mod 2) term by term, Wang's parity theorems for ψ₀, ψ₁, f₀, f₁ follow in two lines.
 
-3. **Master mod-4 congruences (Observation M98; verified for all n < 10 000, 19 999 values, 0 mismatches; open to prove; §3).**
+3. **Master mod-4 congruences (Observation M98; verified here for all n < 10 000, 19 999 values, 0 mismatches; proved, given Theorem 263 of `docs/addendum-v244.md`; §3).**
 
        (M0)  c(ψ₀; n) ≡ H(60n − 1)  + 2·A₀(60n − 1)  (mod 4)    (n ≥ 1),
        (M1)  c(ψ₁; n) ≡ H(60n + 11) + 2·B₁(60n + 11) (mod 4)    (n ≥ 0).
@@ -54,7 +54,7 @@ For D > 0 with D ≡ 3 (mod 4), H(D) denotes the Hurwitz class number of discrim
 
    Contrary to the guess in `docs/related-arithmetic.md` §4 that order 5 might avoid definite Hurwitz class numbers because ℤ[√15] is indefinite, both appear simultaneously: H(D) from definite forms of discriminant −D, and A₀, B₁ from the indefinite ℤ[√15] Maass forms F₃, F₁.
 
-4. **Complete mod-4 classification of all even coefficients (Theorem 246, Corollary 100; proved, given Observation M98 and Lemmas P312, P313; tested directly, without Observation M98, on all 60 001 values n ≤ 30 000, 0 mismatches; §4–§5).** Write D = D₀f² with D₀ squarefree, where D = 60n − 1 (for ψ₀, and f₀ at odd n) or D = 60n + 11 (for ψ₁, and f₁ at even n). Whenever c(n) is even (i.e. whenever D is not of the form p^{4a+1}m² with p prime, gcd(m, p) = 1), its residue mod 4 is completely determined by the prime factorization of D:
+4. **Complete mod-4 classification of all even coefficients (Theorem 246, Corollary 100; proved, given Observation M98 (proved in v244, Theorem 263) and Lemmas P312, P313; tested directly, without Observation M98, on all 60 001 values n ≤ 30 000, 0 mismatches; §4–§5).** Write D = D₀f² with D₀ squarefree, where D = 60n − 1 (for ψ₀, and f₀ at odd n) or D = 60n + 11 (for ψ₁, and f₁ at even n). Whenever c(n) is even (i.e. whenever D is not of the form p^{4a+1}m² with p prime, gcd(m, p) = 1), its residue mod 4 is completely determined by the prime factorization of D:
    - c(n) ≡ 2 (mod 4) if and only if D₀ = pq (two distinct primes) with v_p(D) ≡ v_q(D) ≡ 1 (mod 4), and either (p, q ≡ ±7, ±17 mod 60 with (p/q) = +1) or (p, q ≢ ±7, ±17 mod 60 with (p/q) = −1).
    - In every other even case, c(n) ≡ 0 (mod 4).
 
@@ -99,7 +99,7 @@ Since θ₄(0, q) = 1 + 2Σ_{k≥1} (−1)ᵏq^{k²} satisfies θ₄(0, q)² ≡
 
 ## 2. Bijection with the BLR k = 1 Maass forms
 
-**Lemma P312 (proved, given Corollary 9 of v105 for k = 1).**
+**Lemma P312 (proved; for k = 1 part (a) is Corollary 9 of v105, and since v244 also Lemma P329 (b) of `docs/addendum-v244.md`, whose proof is self-contained).**
 
 (a) As exact power series in ℤ[[q]]:
 
@@ -115,7 +115,7 @@ Since θ₄(0, q) = 1 + 2Σ_{k≥1} (−1)ᵏq^{k²} satisfies θ₄(0, q)² ≡
 
 (c) *(Wang's parity theorems, two-line consequence.)* c(ψ₀; n) ≡ R₀(60n − 1) ≡ H(60n − 1) (mod 2) and c(ψ₁; n) ≡ R₁(60n + 11) ≡ H(60n + 11) (mod 2). In particular c(ψ₀; n) is odd iff 60n − 1 = p^{4a+1}m² with p ≡ 11, 59 (mod 60) prime and p ∤ m (and similarly 60n + 11 for ψ₁).
 
-*Proof.* (a) By Corollary 9 of `docs/blr-components-theorems-v1.md` at k = 1 (p = 5, p′ = 3, β = 1, α ∈ {1, 3}, Laurent polynomial 0):
+*Proof.* (a) (A self-contained proof through two Bailey pairs is Lemma P329 (b) of `docs/addendum-v244.md`.) By Corollary 9 of `docs/blr-components-theorems-v1.md` at k = 1 (p = 5, p′ = 3, β = 1, α ∈ {1, 3}, Laurent polynomial 0):
 
     𝒩⁺_{(α,1)}(q) = Σ_{3|X| > 5|Y|} (−1)^{n+ν} q^{(3X² − 5Y² − (3α² − 5))/120},
 
@@ -139,7 +139,7 @@ In both cases y cancels modulo 4, so (−1)^{n+ν} depends only on x (mod 30). E
 
 ## 3. Master mod-4 congruences
 
-**Observation M98 (verified for all n < 10 000, i.e. 19 999 values up to D = 599 951, 0 mismatches; open to prove).**
+**Observation M98 (verified here for all n < 10 000, i.e. 19 999 values up to D = 599 951, 0 mismatches; proved, given Theorem 263 of `docs/addendum-v244.md`).**
 
     (M0)  c(ψ₀; n) ≡ H(60n − 1)  + 2·A₀(60n − 1)  (mod 4)    (n ≥ 1),
     (M1)  c(ψ₁; n) ≡ H(60n + 11) + 2·B₁(60n + 11) (mod 4)    (n ≥ 0).
@@ -196,7 +196,7 @@ Note that T(D) = R₀(D) + ½S_χ(D) (for D ≡ 59) or R₁(D) − (1/(2i))S_χ(
 
 ## 5. Complete mod-4 classification and congruence families
 
-**Theorem 246 (proved, given Observation M98 and Lemmas P312, P313; tested directly, without Observation M98, for all n ≤ 30 000, 60 001 values, 0 mismatches).** Let D = 60n − 1 (c(n) = c(ψ₀; n), n ≥ 1; also c(f₀; n) for odd n) or D = 60n + 11 (c(n) = c(ψ₁; n), n ≥ 0; also c(f₁; n) for even n). Write D = D₀f² with D₀ squarefree. Then:
+**Theorem 246 (proved, given Theorem 263 of v244 (= Observation M98) and Lemmas P312, P313; tested directly, without Observation M98, for all n ≤ 30 000, 60 001 values, 0 mismatches).** Let D = 60n − 1 (c(n) = c(ψ₀; n), n ≥ 1; also c(f₀; n) for odd n) or D = 60n + 11 (c(n) = c(ψ₁; n), n ≥ 0; also c(f₁; n) for even n). Write D = D₀f² with D₀ squarefree. Then:
 
 1. c(n) is odd if and only if D₀ = p is prime (necessarily p ≡ 11, 59 mod 60) and v_p(D) ≡ 1 (mod 4).
 2. In every other case c(n) is even, and:
@@ -226,7 +226,7 @@ By Gauss's genus theory, 2^{ω(D₀)−1} | h(−D₀):
     - *p, q ≡ ±7, ±17 (mod 60):* T(D) ≡ 2 (mod 4), so H(D) + T(D) ≡ 0 (mod 4) if (p/q) = −1 and ≡ 2 (mod 4) if (p/q) = +1.
     - *p, q ≢ ±7, ±17 (mod 60):* T(D) ≡ 0 (mod 4), so H(D) + T(D) ≡ 0 (mod 4) if (p/q) = +1 and ≡ 2 (mod 4) if (p/q) = −1. ∎
 
-**Corollary 100 (proved, given Theorem 246, hence given Observation M98; tested directly for all n ≤ 30 000, 0 mismatches).** Let D(n) = 60n − 1 (for ψ₀, and f₀ at odd n) or 60n + 11 (for ψ₁, and f₁ at even n), and p ≥ 7 prime.
+**Corollary 100 (proved, given Theorem 246; tested directly for all n ≤ 30 000, 0 mismatches).** Let D(n) = 60n − 1 (for ψ₀, and f₀ at odd n) or 60n + 11 (for ψ₁, and f₁ at even n), and p ≥ 7 prime.
 
 (a) *(Original pattern of `docs/related-arithmetic.md` §4.)* If p ≡ ±7, ±17 (mod 60), p ‖ D(n), and (D(n)/p | p) = −1, then c(n) ≡ 0 (mod 4).
 
@@ -268,10 +268,10 @@ By Gauss's genus theory, 2^{ω(D₀)−1} | h(−D₀):
 
 ## 7. Open
 
-1. **Prove Observation M98 ((M0) and (M1)).** Two natural routes:
+1. **Prove Observation M98 ((M0) and (M1)).** Done in `docs/addendum-v244.md` (Theorem 263, 20 Dec 2026), by the unified route below: Bailey pairs for θ₄ψ₀, θ₄ψ₁ and the holomorphic projection of θ₄(15τ)ℋ̂(τ). The two routes as first written:
    - *Modular halves (n = 2m + 1 for ψ₀, n = 2m for ψ₁):* prove the mod-2 congruence between the explicit weight-3/2 holomorphic modular form ½((q; q)∞ J_{2,10}(q) θ₄(0, q) − H₅₉(q)) and the weight-1 dihedral Maass form ½(R₀ − F₃(1, 1))|_{n=2m+1} (and similarly for ψ₁).
    - *Mock halves (or unified):* adapt the Chen–Garvan (2022) / Chen–Chen (*Ramanujan J.*) Bailey-pair and Hecke–Rogers framework from the exact 5a² − 6b² sums of Lemma P311 (b) and the proved Kronecker–Hurwitz congruence (q; q)∞³ Σ_{m≥0} H(8m + 7) q^{m+1} ≡ Σ_{j≥0} q^{(2j+1)(j+1)}/(1 + q^{2j+1}) (mod 4).
-2. **Independent second-instance review** of Lemmas P311–P313, Observation M98, Theorem 246, and Corollary 100.
+2. **Independent second-instance review** of Lemmas P311–P313, Observation M98, Theorem 246, and Corollary 100. Done on 18 Dec 2026 (`psi_star/v235/check_v235.py`; note on line 5); the proof of Observation M98 in v244 was checked on 20 Dec (`psi_star/v244/check_v244.py`).
 
 ## Scripts
 
