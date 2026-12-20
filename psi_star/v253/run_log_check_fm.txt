@@ -1,0 +1,9 @@
+PASS 1. the fourth expression (Folsom-Metacarpa, Prop. 3.1) = G_m, 138 points (max rel err 5.08e-39)
+PASS 2. Lovejoy's identity as printed, random b, z (max rel err 1.09e-38)
+PASS 3. q -> 1/q, b = x/q, z = x: the identity itself, and it is 'fourth sum = x^m/(1-x) first sum' (max err 6.9e-38)
+PASS 4. q -> 1/q, b = z = 1/x: right side = x^(1-m) (third sum); left side = (3.2) of FM at q/x; G_m(q/x) = G_m(x) (max err 5.8e-39)
+PASS 5. Zagier's identity as printed, |q|, |x| < 1, 12 random points (max err 6.0e-36)
+PASS 6. block ratios x^m(1-x^m) and -x^(3m) exactly, the closed form of the truncated sum, and -1/x + P/(x(1+x^(3m))) = G_m (max err 2.06e-31)
+PASS 7. at x^m = -0.8 (|x| < 1): |x^m (1 - x^m)| = 1.44, 1.44, 1.44, 1.44, 1.44 > 1 (m = 1, 2, 3, 6, 12), so the left side diverges there; 'for |x| < 1' should read 'for small |x|'
+
+7 of 7 checks passed in 28.9 s
