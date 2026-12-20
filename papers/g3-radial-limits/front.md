@@ -28,7 +28,7 @@ $$-\frac1x+\frac{1}{x^2(1-\Delta_m(x))}\sum_{j=1}^m(q/x;q)_{j-1}(x;q)_j\,q^j,\qq
 
 *Its only poles in $\mathbb{C}^\times$ are simple poles at the points where $x^m$ is a primitive sixth root of unity.*
 
-The first expression at $x^m=1$ is the limit in \cite[Theorem 2.2]{JL}, the second is the limit of \cite[Theorem 2.5]{JL}, and the third is the finite formula of Schneider \cite[Theorem 6]{Sch}. The identity of \cite[Conjecture 2.8]{JL} is the equality of $G_{3k}$ with the first expression at $x^{3k}=1$ (Corollary 4.1). As printed in \cite{JL} it has $q$ where $q^j$ is meant, and in that form it holds for $k=1$ only; with $q^j$ it holds for all $k$.
+The first expression at $x^m=1$ is the limit in \cite[Theorem 2.2]{JL}, the second is the limit of \cite[Theorem 2.5]{JL}, and the third is the finite formula of Schneider \cite[Theorem 6]{Sch}, who obtains it from the second \cite[(35)--(37)]{Sch}. New here are the function $G_m$ with its shift equation, and the equality of the first expression with the other two for all $x$. The identity of \cite[Conjecture 2.8]{JL} is the equality of $G_{3k}$ with the first expression at $x^{3k}=1$ (Corollary 4.1). As printed in \cite{JL} it has $q$ where $q^j$ is meant, and in that form it holds for $k=1$ only; with $q^j$ it holds for all $k$.
 
 **Theorem B** (Theorem 5.2, with \cite[Theorem 2.5]{JL}). *Let $\varepsilon=(-1)^{hB'-1}$. If $\|\alpha\|<\frac16$, then*
 

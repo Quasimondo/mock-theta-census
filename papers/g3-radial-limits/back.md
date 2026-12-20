@@ -27,5 +27,5 @@ The proofs and the text of this paper were produced with AI systems: Gemini Neon
 \bibitem{JL} M.-J. Jang, S. Löbrich, Radial limits of the universal mock theta function $g_3$, Proc. Amer. Math. Soc. 145 (2017), no. 3, 925--935; arXiv:1504.05365v3.
 \bibitem{McP} C. McPhail-Snyder, arXiv:2611.16987, 2026.
 \bibitem{Rh} R. C. Rhoades, On Ramanujan's definition of mock theta function, Proc. Natl. Acad. Sci. USA 110 (2013), 7592--7594.
-\bibitem{Sch} R. Schneider, Jacobi's triple product, mock theta functions, unimodal sequences and the $q$-bracket, arXiv:1608.07842v5, 2017.
+\bibitem{Sch} R. Schneider, Jacobi's triple product, mock theta functions, unimodal sequences and the $q$-bracket, Int. J. Number Theory 14 (2018), no. 7, 1961--1981; arXiv:1608.07842v5 (the numbering used here is that of the arXiv version).
 \end{thebibliography}
