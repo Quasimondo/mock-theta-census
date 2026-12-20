@@ -5424,6 +5424,48 @@
    ]
   },
   {
+   "id": "Lemma P323",
+   "v": 240,
+   "kind": "Lemma",
+   "label": "P323",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "a, the q-difference equation": "proved",
+    "b1, degrees": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V239.natDegree_AH_le",
+     "part": "b1, degrees",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMockDegree.lean",
+     "line": 185,
+     "scope": "`deg A_{M,M} ≤ D(M) = 5M² + (2u_p + 2z_p − 1)M` (v240 Lemma P323 (b1)). [formalises: v240 Lemma P323 (b1, degrees)]"
+    },
+    {
+     "name": "MockTheta.V239.rH_eq",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMockPade.lean",
+     "line": 97,
+     "scope": "**Lemma P323 (a)** of v240: for `m > M`, the coefficient `r_m = Σ_{j ≤ M} e_j (u; Q)_{m−j}` of `z^m` in `Q_M(z) H_u(z; Q)` is `0` for `M < m ≤ 2M` and `u^M Q^{M²} (Q^{m−2M}; Q)_M (u; Q)_{m−M}` for `m ≥ 2M + 1`, in every commutative ring."
+    },
+    {
+     "name": "MockTheta.V239.Hser_func",
+     "part": "a, the q-difference equation",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMockPade.lean",
+     "line": 165,
+     "scope": "The `q`-difference equation of **Lemma P323 (a)** of v240: `(1 − z) H_u(z; Q) = 1 − u z H_u(Qz; Q)`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
    "id": "Lemma P324",
    "v": 240,
    "kind": "Lemma",
