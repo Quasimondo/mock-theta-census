@@ -1,7 +1,7 @@
 # Irrationality exponents: the full paper (for Hexagon)
 
-**Submitted to Hexagon by Mario on 19 Dec 2026 (web form): hexagon:2612.04450.** Awaiting moderation on that date, so not
-yet public. Do not submit it again.
+**Published on Hexagon on 20 Dec 2026 as hexagon:2612.04450v1: https://hexagonmath.org/2612.04450v1** (submitted by Mario
+on 19 Dec 2026 through the web form; CC BY 4.0). Do not submit it again; a correction goes in as a new version.
 
 The full paper with proofs on the results of addenda v239, v240, v243: Euler's product, the seven third-order
 mock theta functions, σ\*, Ψ₃, W₂ and L at q = ±1/b. 36 pages.
