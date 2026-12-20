@@ -32,7 +32,7 @@ We read \cite{KMS} from a scan. The program `anc/v253_kms.py` tests the formulas
 
 **Remark 8.3** (symmetry, and the range of Lemma 7.1). Since $g_3(X,Q)=g_3(Q/X,Q)$ and $G_m(x;q)=G_m(q/x;q)$, the replacement of $X$ by $Q/X$ sends $\alpha$ to $1-\alpha$ and $A$ to $B-A$; the right side of Theorem 7.2 is invariant, because the residue of $G_{k'}$ changes sign and its constant term does not. The proof of Lemma 7.1 gives exponential decay of the Appell–Lerch term for all $\|\alpha\|<(3-\sqrt3)/6=0.2113\ldots$, beyond the boundary value $\frac16$.
 
-**Questions.** (1) The star–square relation enters here in a limiting case and governs the residue of $G_m$ at its poles; is there a reason for this in the Bazhanov–Baxter model? (2) The function $G_m(x;q)$ is defined for every root of unity $q$; do the functions $G_m(\,\cdot\,;\zeta)$ form a quantum Jacobi form in the sense of Bringmann and Folsom, and what is its transformation law? (3) Is there an analogue of Theorems B and C for the even-order function $g_2$ in which the limit function is characterised by a shift equation?
+**Questions.** (1) The star–square relation enters here in a limiting case and governs the residue of $G_m$ at its poles; is there a reason for this in the Bazhanov–Baxter model? (2) The function $G_m(x;q)$ is defined for every root of unity $q$; do the functions $G_m(\,\cdot\,;\zeta)$ form a quantum Jacobi form, as Carroll, Corbett, Folsom and Thieu \cite{CCFT} prove for families built from the even-order function $g_2$, and what is the transformation law? (3) Is there an analogue of Theorems B and C for the even-order function $g_2$ in which the limit function is characterised by a shift equation?
 
 \section*{Use of AI tools}
 
@@ -42,7 +42,9 @@ The proofs and the text of this paper were produced with AI systems: Gemini Neon
 \bibitem{AP} H. Au-Yang, J. H. H. Perk, The many faces of the chiral Potts model, Int. J. Mod. Phys. B 11 (1997), 11--26; arXiv:q-alg/9609003.
 \bibitem{Ba} R. J. Baxter, Free energy of the solvable chiral Potts model, J. Stat. Phys. 52 (1988), nos. 3/4, 639--667.
 \bibitem{BR} K. Bringmann, L. Rolen, Radial limits of mock theta functions, Res. Math. Sci. 2 (2015), Art. 17; arXiv:1409.3782.
+\bibitem{CCFT} G. Carroll, J. Corbett, A. Folsom, E. Thieu, Universal mock theta functions as quantum Jacobi forms, Res. Math. Sci. 6 (2019), Art. 6.
 \bibitem{CLR} D. Choi, S. Lim, R. C. Rhoades, Mock modular forms and quantum modular forms, Proc. Amer. Math. Soc. 144 (2016), no. 6, 2337--2349.
+\bibitem{FM} A. Folsom, D. Metacarpa, Quantum $q$-series and mock theta functions, Res. Math. Sci. (2024), doi:10.1007/s40687-024-00447-w.
 \bibitem{GM} B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, $q$-series, and modular forms, Dev. Math. 23, Springer, New York, 2012, 95--144.
 \bibitem{JL} M.-J. Jang, S. Löbrich, Radial limits of the universal mock theta function $g_3$, Proc. Amer. Math. Soc. 145 (2017), no. 3, 925--935; arXiv:1504.05365v3.
 \bibitem{KMS} R. M. Kashaev, V. V. Mangazeev, Yu. G. Stroganov, Star-square and tetrahedron equations in the Baxter--Bazhanov model, Int. J. Mod. Phys. A 8 (1993), 1399--1409.
