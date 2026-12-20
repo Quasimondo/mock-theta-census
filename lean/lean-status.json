@@ -5573,6 +5573,24 @@
    ]
   },
   {
+   "id": "Corollary 105",
+   "v": 243,
+   "kind": "Corollary",
+   "label": "105",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V243.corollary105",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Cor105.lean",
+     "line": 38,
+     "scope": "**v243 Corollary 105**: all seven third-order mock theta functions `f, φ, ψ, ν, ω, χ, ρ` at `q = 1/b`, for every integer `b` with `|b| ≥ 2`, are irrational, with irrationality exponent at most `3` for `f, φ, ψ, ν, ω` and at most `168/53` for `χ, ρ`. [formalises: v243 Corollary 105]"
+    }
+   ]
+  },
+  {
    "id": "Lemma P328",
    "v": 243,
    "kind": "Lemma",
@@ -5732,6 +5750,12 @@
     "d": "proved",
     "d, negative base": "proved",
     "d, κ-optimality": "proved",
+    "e, b ≥ 2": "proved",
+    "e, degrees": "proved",
+    "e, denominator size": "proved",
+    "e, divisors": "proved",
+    "e, remainder": "proved",
+    "e, the construction at κ*": "proved",
     "e, κ-optimality": "proved"
    },
    "decls": [
@@ -5784,6 +5808,62 @@
      "scope": "**v243 Theorem 261 (e), the optimisation over `κ`.** For `W₂` and `L`, `μ(κ)` has its unique global minimum on `{κ > 0 : β(κ) > 0}` at `κ* = (−1 + √((35π² + 96)/(3(π² + 8))))/2`, with value `4π²/(5π² + 8 − √((π² + 8)(35π² + 96)/3))`. [formalises: v243 Theorem 261 (e, κ-optimality)]"
     },
     {
+     "name": "MockTheta.V243.mk243_g_dvd",
+     "part": "e, divisors",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243MaassDiv.lean",
+     "line": 97,
+     "scope": "`g_{M,k}` divides `A_{M,k}` and `B_{M,k}`. [formalises: v243 Theorem 261 (e, divisors)]"
+    },
+    {
+     "name": "MockTheta.V243.mk243_natDegree_BA_le",
+     "part": "e, degrees",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243MaassDiv.lean",
+     "line": 191,
+     "scope": "`deg B_{M,k} ≤ D_s(M, k)`. [formalises: v243 Theorem 261 (e, degrees)]"
+    },
+    {
+     "name": "MockTheta.V243.mk243_natDegree_AA_le",
+     "part": "e, degrees",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243MaassDiv.lean",
+     "line": 203,
+     "scope": "`deg A_{M,k} ≤ D_s(M, k)`. [formalises: v243 Theorem 261 (e, degrees)]"
+    },
+    {
+     "name": "MockTheta.V243.mk243_WA_RA_bounds",
+     "part": "e, remainder",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243MaassReal.lean",
+     "line": 31,
+     "scope": "`x^{E_s(M,k)}/64 ≤ |W_k R_M(z_k)| ≤ 64 x^{E_s(M,k)}` for `k ≥ 1`. [formalises: v243 Theorem 261 (e, remainder)]"
+    },
+    {
+     "name": "MockTheta.V243.mk243_abs_BA_le",
+     "part": "e, denominator size",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243MaassReal.lean",
+     "line": 128,
+     "scope": "`|B_{M,k}| ≤ 768 (M + 1)` at `Q = x²`, `a = −xˢ`. [formalises: v243 Theorem 261 (e, denominator size)]"
+    },
+    {
+     "name": "MockTheta.V243.mk243_irr_of_GA",
+     "part": "e, the construction at κ*",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243MaassThm.lean",
+     "line": 218,
+     "scope": "For `ξ_s = G_{−xˢ}(x; x²)`, `x = 1/b`, `b ≥ 2`, `s ∈ {3, 4}`: every `ξ'` with `u ξ' = v ξ_s` (`u, v ≠ 0`) is irrational with `μ(ξ') ≤ μ*`. [formalises: v243 Theorem 261 (e, the construction at κ*)]"
+    },
+    {
+     "name": "MockTheta.V243.theorem261e",
+     "part": "e, b ≥ 2",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243MaassThm.lean",
+     "line": 299,
+     "scope": "**v243 Theorem 261 (e)**: for every integer `b ≥ 2`, the `ℚ(√2)` Maass companions `W₂(1/b)` and `L(1/b)` (as in v239 Theorem 254) are irrational, with irrationality exponent at most `4π²/(5π² + 8 − √((π² + 8)(35π² + 96)/3)) = 6.5037…`."
+    },
+    {
      "name": "MockTheta.V243.theorem261a",
      "part": "a",
      "status": "proved",
@@ -5829,15 +5909,41 @@
    "v": 243,
    "kind": "Theorem",
    "label": "262",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "Step 1, f and ω": "proved",
     "Step 1, χ and ρ": "proved",
     "f and ω": "proved",
     "f and ω, window divisors": "proved",
-    "χ and ρ, divisor degrees": "proved"
+    "χ and ρ": "proved",
+    "χ and ρ, divisor degrees": "proved",
+    "χ and ρ, divisors": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V243.gχ_dvd_BA",
+     "part": "χ and ρ, divisors",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243ChiDiv.lean",
+     "line": 327,
+     "scope": "**v243 Theorem 262**, Steps 2–3 for `χ`: `g^{(χ)} = g^{(χ,0)} g^{(χ,1)}` divides `B_{M,M+1}` and `A_{M,M+1}` in `ℤ[ω₃][q]`. [formalises: v243 Theorem 262 (χ and ρ, divisors)]"
+    },
+    {
+     "name": "MockTheta.V243.gρ_dvd_BA",
+     "part": "χ and ρ, divisors",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243ChiDiv.lean",
+     "line": 336,
+     "scope": "**v243 Theorem 262**, Steps 2–3 for `ρ`: `g^{(ρ)} = g^{(ρ,0)} g^{(ρ,1)}` divides `B_{M,M}` and `A_{M,M}` in `ℤ[ω₃][q]`. [formalises: v243 Theorem 262 (χ and ρ, divisors)]"
+    },
+    {
+     "name": "MockTheta.V243.theorem262",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Cor105.lean",
+     "line": 27,
+     "scope": "**v243 Theorem 262**: for every integer `b` with `|b| ≥ 2`, `f(1/b)`, `ω(1/b)` are irrational with `μ ≤ 3`, and `χ(1/b)`, `ρ(1/b)` are irrational with `μ ≤ 168/53`. [formalises: v243 Theorem 262]"
+    },
     {
      "name": "MockTheta.V243.gF_dvd_BF_AF",
      "part": "f and ω, window divisors",
@@ -5941,6 +6047,14 @@
      "file": "lean/MockTheta/IrrV243Thm262.lean",
      "line": 67,
      "scope": "**v243 Theorem 262** for `f` and `ω`: for every integer `b` with `|b| ≥ 2`, `f(1/b)` and `ω(1/b)` are irrational with irrationality exponent at most `3`. [formalises: v243 Theorem 262 (f and ω)]"
+    },
+    {
+     "name": "MockTheta.V243.theorem262_χ_ρ",
+     "part": "χ and ρ",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Thm262Chi.lean",
+     "line": 60,
+     "scope": "**v243 Theorem 262** for `χ` and `ρ`: for every integer `b` with `|b| ≥ 2`, `χ(1/b)` and `ρ(1/b)` are irrational with irrationality exponent at most `168/53`. [formalises: v243 Theorem 262 (χ and ρ)]"
     },
     {
      "name": "MockTheta.V239.tendsto_gF",

@@ -226,3 +226,6 @@ public import MockTheta.IrrMockB2
 public import MockTheta.IrrMockThm255
 public import MockTheta.IrrMockThm256N
 public import MockTheta.IrrV243Thm261
+public import MockTheta.IrrV243MaassDiv
+public import MockTheta.IrrV243MaassReal
+public import MockTheta.IrrV243MaassThm
