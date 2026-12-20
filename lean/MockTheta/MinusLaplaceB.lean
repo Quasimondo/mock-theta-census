@@ -11,12 +11,12 @@ For `0 < t ≤ t₀`, `0 ≤ σ ≤ λ`:
 `|ε| ≤ C·t^{−1}·e^{−κ₀ϰ}`, with `𝔟_i = e^{−iπ/4}·bB û` holomorphic on a disc of radius `> σ₁`.
 The proof of v211: Lemma P184 on `Im u = t/2`; the far part `|Re u − x₀| ≥ d` by the
 bound (★) of v189 at each point and Lemma P245 (e); on the near part the integrand is
-`e^{−iπ/4}𝔪 + O(e^{−ϰ/2})` (Lemma P244 (b)) with the model
-`𝔪(û) = A(û)e^{Φ̂(û)/τ}(1 + ∫₀¹ e^{−s/τ}E(û, s) ds)`, holomorphic on the disc about `π/3`; its
+`e^{−iπ/4}𝔪 + O(e^{−ϰ/4})` (Lemma P244 (b)) with the model
+`𝔪(û) = A(û)e^{Φ̂(û)/τ}(1 + ∫₀^{1/2} e^{−s/τ}E(û, s) ds)`, holomorphic on the disc about `π/3`; its
 integral is moved by a primitive to: two vertical pieces down to `π/3 ± d = û(𝗌^±)`, and the
 image under `û` of the path `𝗌⁻ → −a⁻ → −r → r → a⁺ → 𝗌⁺` in the `𝗌`-plane. On the pieces
-other than `[−r, r]` the gain comes from the cones of `SaddleData` (in place of the arcs of
-Lemma P245 (c), (d)); on `[−r, r]` it is `piece_eqL`.
+other than `[−r, r]` the gain is `min(Re 𝗌⁺², Re 𝗌⁻²)/2` (`gp`; the cones of `SaddleData` give the
+signs, in place of the arcs of Lemma P245 (c), (d)); on `[−r, r]` it is `piece_eqL`.
 -/
 
 @[expose] public section
@@ -60,16 +60,16 @@ lemma re_div_tau_le {z : ℂ} {t σ : ℝ} (ht : 0 < t) :
 
 /-! ### The bound on the real line -/
 
-/-- `K₀ = (3/128)(π/6)²`. -/
-def K0 : ℝ := 3 / 128 * (π / 6) ^ 2
+/-- `K₀ = (1/256)(π/6)²`. -/
+def K0 : ℝ := 1 / 256 * (π / 6) ^ 2
 
-/-- `κ = 3/256`. -/
-def kap0 : ℝ := 3 / 256
+/-- `κ = 1/512`. -/
+def kap0 : ℝ := 1 / 512
 
 lemma hPhi_bound (v : ℝ) {t σ : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hσ0 : 0 ≤ σ)
     (hσ : σ ^ 2 ≤ 15) {c : ℝ} (hc0 : 0 ≤ c) (hc : c ≤ (v + π / 6) ^ 2) :
     (V189.PhiI v / ((t : ℂ) * (1 + σ * I))).re ≤
-      (A1 / ((t : ℂ) * (1 + σ * I))).re - 3 / 16 * c * (1 / (t * (1 + σ ^ 2))) + K0 -
+      (A1 / ((t : ℂ) * (1 + σ * I))).re - 11 / 32 * c * (1 / (t * (1 + σ ^ 2))) + K0 -
         kap0 * v ^ 2 := by
   have h := re_PhiI_sub_A1 v ht hσ0
   have e : (V189.PhiI v / ((t : ℂ) * (1 + σ * I))).re =
@@ -83,7 +83,8 @@ lemma hPhi_bound (v : ℝ) {t σ : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hσ0 :
   set X := (v + π / 6) ^ 2
   have hX : v ^ 2 / 2 - (π / 6) ^ 2 ≤ X := by
     simp only [X]; nlinarith [sq_nonneg (v + 2 * (π / 6))]
-  have h2 : 3 / 16 * X * κ ≥ 3 / 128 * X := by nlinarith [sq_nonneg (v + π / 6)]
+  have h2 : 1 / 32 * X * κ ≥ 1 / 256 * X := by nlinarith [sq_nonneg (v + π / 6)]
+  have h3 : c * κ ≤ X * κ := mul_le_mul_of_nonneg_right hc (by linarith)
   unfold K0 kap0
   nlinarith
 
@@ -114,7 +115,7 @@ def t0 : ℝ := min (1 / 2) (D.ρ1 / 2)
 
 lemma t0_pos : 0 < D.t0 := lt_min (by norm_num) (by linarith [D.hρ1])
 
-/-- The model `𝔪(û) = A(û)e^{Φ̂(û)/τ}(1 + ∫₀¹ e^{−s/τ}E(û, s) ds)`. -/
+/-- The model `𝔪(û) = A(û)e^{Φ̂(û)/τ}(1 + ∫₀^{1/2} e^{−s/τ}E(û, s) ds)`. -/
 def mW (τ w : ℂ) : ℂ := V210.Aamp w * cexp (PhiW w / τ) * brW τ w
 
 lemma differentiableOn_mW (τ : ℂ) : DifferentiableOn ℂ (mW τ) GdW := fun w hw ↦ by
@@ -127,14 +128,14 @@ lemma closedBall_sub : closedBall w0 D.ρ1 ⊆ GdW := D.hball
 
 lemma exists_bounds : ∃ MA ME MΦ Ma : ℝ, 0 ≤ MA ∧ 0 ≤ ME ∧ 0 ≤ MΦ ∧ 0 ≤ Ma ∧
     (∀ w ∈ closedBall w0 D.ρ1, ‖V210.Aamp w‖ ≤ MA) ∧
-    (∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) 1, ‖Econv (w, (x : ℂ))‖ ≤ ME) ∧
+    (∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) (1 / 2), ‖Econv (w, (x : ℂ))‖ ≤ ME) ∧
     (∀ w ∈ closedBall w0 D.ρ1, ∀ z ∈ closedBall w0 D.ρ1, ‖PhiW z - PhiW w‖ ≤ MΦ * ‖z - w‖) ∧
     (∀ s ∈ closedBall (0 : ℂ) D.Rp, ‖aS D.uh s‖ ≤ Ma) := by
   have hK := isCompact_closedBall w0 D.ρ1
   obtain ⟨MA, hMA⟩ := hK.exists_bound_of_continuousOn (f := V210.Aamp) fun w hw ↦
     (differentiableAt_Aamp' (D.hball hw).1).continuousAt.continuousWithinAt
   have hcE : ContinuousOn (fun p : ℂ × ℝ ↦ Econv (p.1, (p.2 : ℂ)))
-      (closedBall w0 D.ρ1 ×ˢ Icc 0 1) :=
+      (closedBall w0 D.ρ1 ×ˢ Icc 0 (1 / 2)) :=
     fun p hp ↦ (ContinuousAt.comp (g := Econv) (f := fun p : ℂ × ℝ ↦ ((p.1, (p.2 : ℂ)) : ℂ × ℂ))
       (V210.continuousAt_Econv (mem_Omega_of (D.hball hp.1)
         (by rw [Complex.norm_real, Real.norm_of_nonneg hp.2.1]; exact hp.2.2))) (by fun_prop))
@@ -159,17 +160,20 @@ lemma exists_bounds : ∃ MA ME MΦ Ma : ℝ, 0 ≤ MA ∧ 0 ≤ ME ∧ 0 ≤ M�
 
 
 lemma norm_brW_le {ME : ℝ}
-    (hME : ∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) 1, ‖Econv (w, (x : ℂ))‖ ≤ ME)
+    (hME : ∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) (1 / 2), ‖Econv (w, (x : ℂ))‖ ≤ ME)
     {w : ℂ} (hw : w ∈ closedBall w0 D.ρ1) {t σ : ℝ} (ht : 0 < t) :
     ‖brW ((t : ℂ) * (1 + σ * I)) w‖ ≤ 1 + ME := by
   refine (norm_add_le _ _).trans ?_
   rw [norm_one]
   gcongr
-  have h := intervalIntegral.norm_integral_le_of_norm_le_const (a := 0) (b := 1) (C := ME)
+  have h := intervalIntegral.norm_integral_le_of_norm_le_const (a := 0) (b := 1 / 2) (C := ME)
     (f := fun x : ℝ ↦ cexp (-(x : ℂ) / ((t : ℂ) * (1 + σ * I))) * Econv (w, (x : ℂ))) ?_
-  · simpa using h
+  · have hM0 : 0 ≤ ME := (norm_nonneg _).trans (hME w hw 0 ⟨le_rfl, by norm_num⟩)
+    refine h.trans ?_
+    rw [sub_zero, abs_of_pos (by norm_num : (0 : ℝ) < 1 / 2)]
+    linarith
   · intro x hx
-    rw [uIoc_of_le zero_le_one] at hx
+    rw [uIoc_of_le (by norm_num : (0 : ℝ) ≤ 1 / 2)] at hx
     rw [norm_mul, V210.norm_cexp_neg_div, V210.re_inv_tau ht]
     have hκ : 0 < 1 / (t * (1 + σ ^ 2)) := by positivity
     have h1 : Real.exp (-(1 / (t * (1 + σ ^ 2))) * x) ≤ 1 :=
@@ -179,7 +183,7 @@ lemma norm_brW_le {ME : ℝ}
       _ = ME := one_mul _
 
 lemma norm_mW_le {MA ME : ℝ} (hMA : ∀ w ∈ closedBall w0 D.ρ1, ‖V210.Aamp w‖ ≤ MA)
-    (hME : ∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) 1, ‖Econv (w, (x : ℂ))‖ ≤ ME)
+    (hME : ∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) (1 / 2), ‖Econv (w, (x : ℂ))‖ ≤ ME)
     {w : ℂ} (hw : w ∈ closedBall w0 D.ρ1) {t σ : ℝ} (ht : 0 < t) :
     ‖mW ((t : ℂ) * (1 + σ * I)) w‖ ≤
       MA * Real.exp ((PhiW w / ((t : ℂ) * (1 + σ * I))).re) * (1 + ME) := by
@@ -258,24 +262,24 @@ lemma FI_line_le {t σ : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hσ0 : 0 ≤ σ)
     (v : ℝ) {c : ℝ} (hc0 : 0 ≤ c) (hc : c ≤ (v + π / 6) ^ 2) :
     ‖FI ((t : ℂ) * (1 + σ * I)) (v + ((t / 2 : ℝ) : ℂ) * I)‖ ≤
       4 / t * Real.exp (K0 + 1 / 16 + 3 / 4 + 16 / 3 + 1 / (8 * kap0)) *
-        Real.exp ((A1 / ((t : ℂ) * (1 + σ * I))).re - 3 / 16 * c * (1 / (t * (1 + σ ^ 2)))) *
+        Real.exp ((A1 / ((t : ℂ) * (1 + σ * I))).re - 11 / 32 * c * (1 / (t * (1 + σ ^ 2)))) *
         Real.exp (-(kap0 / 2) * v ^ 2) := by
   have hσ2 : σ ^ 2 ≤ 15 := by
     have := pow_le_pow_left₀ hσ0 hσ 2; rwa [Real.sq_sqrt (by norm_num)] at this
-  set X := (A1 / ((t : ℂ) * (1 + σ * I))).re - 3 / 16 * c * (1 / (t * (1 + σ ^ 2)))
+  set X := (A1 / ((t : ℂ) * (1 + σ * I))).re - 11 / 32 * c * (1 / (t * (1 + σ ^ 2)))
   have hΦ := hPhi_bound v ht ht1 hσ0 hσ2 hc0 hc
   have h := V189.integrand_le_pt (c := I) (by simp) (E := t * X) (K := K0) (κ := kap0) ht ht1
     (by rw [abs_of_nonneg hσ0]; exact hσ) (by norm_num [kap0]) (v := v) (by
       rw [mul_div_cancel_left₀ _ ht.ne']; exact hΦ.trans (le_of_eq (by ring)))
   rwa [mul_div_cancel_left₀ _ ht.ne'] at h
 
-/-- The far part: `|∫_ℝ − ∫_{x₀−d}^{x₀+d}| ≤ C_F·t^{−1}·|e^{A₁/τ}|·e^{−(3/16)d²ϰ}`. -/
+/-- The far part: `|∫_ℝ − ∫_{x₀−d}^{x₀+d}| ≤ C_F·t^{−1}·|e^{A₁/τ}|·e^{−(11/32)d²ϰ}`. -/
 lemma line_split {t σ : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hσ0 : 0 ≤ σ) (hσ : σ ≤ √15) :
     ‖(∫ v : ℝ, FI ((t : ℂ) * (1 + σ * I)) (v + ((t / 2 : ℝ) : ℂ) * I)) -
         ∫ v in (-D.d)..D.d, FI ((t : ℂ) * (1 + σ * I))
           (((-(π / 6) + v : ℝ) : ℂ) + ((t / 2 : ℝ) : ℂ) * I)‖ ≤
       CF / t * Real.exp ((A1 / ((t : ℂ) * (1 + σ * I))).re) *
-        Real.exp (-(3 / 16 * D.d ^ 2 * (1 / (t * (1 + σ ^ 2))))) := by
+        Real.exp (-(11 / 32 * D.d ^ 2 * (1 / (t * (1 + σ ^ 2))))) := by
   set τ : ℂ := (t : ℂ) * (1 + σ * I)
   have hτ : 0 < τ.re := by simpa [τ] using ht
   set L : ℝ := t / 2
@@ -285,7 +289,7 @@ lemma line_split {t σ : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hσ0 : 0 ≤ σ)
   set H : ℝ → ℂ := fun v ↦ FI τ (v + (L : ℂ) * I)
   have hk : 0 < kap0 / 2 := by norm_num [kap0]
   -- integrability of `H`
-  set B0 : ℝ → ℝ := fun v ↦ 4 / t * Mk * Real.exp ((A1 / τ).re - 3 / 16 * 0 * κ) *
+  set B0 : ℝ → ℝ := fun v ↦ 4 / t * Mk * Real.exp ((A1 / τ).re - 11 / 32 * 0 * κ) *
     Real.exp (-(kap0 / 2) * v ^ 2)
   have hB0 : Integrable B0 := (integrable_exp_neg_mul_sq hk).const_mul _
   have hHi : Integrable H := hB0.mono' (continuous_FI_line hτ hL).aestronglyMeasurable
@@ -294,7 +298,7 @@ lemma line_split {t σ : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hσ0 : 0 ≤ σ)
   set G : ℝ → ℂ := fun v ↦ H (x0 + v)
   have hG : Integrable G := hHi.comp_add_left x0
   have hHG : ∫ v, H v = ∫ v, G v := (integral_add_left_eq_self H x0).symm
-  set B : ℝ → ℝ := fun v ↦ 4 / t * Mk * Real.exp ((A1 / τ).re - 3 / 16 * D.d ^ 2 * κ) *
+  set B : ℝ → ℝ := fun v ↦ 4 / t * Mk * Real.exp ((A1 / τ).re - 11 / 32 * D.d ^ 2 * κ) *
     Real.exp (-(kap0 / 2) * (x0 + v) ^ 2)
   have hBi : Integrable B :=
     ((integrable_exp_neg_mul_sq hk).comp_add_left x0).const_mul _
@@ -305,7 +309,7 @@ lemma line_split {t σ : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hσ0 : 0 ≤ σ)
       · nlinarith [D.hd]
       · nlinarith [D.hd]
     exact FI_line_le ht ht1 hσ0 hσ (x0 + v) (sq_nonneg _) hc
-  have hIB : ∫ v, B v = 4 / t * Mk * Real.exp ((A1 / τ).re - 3 / 16 * D.d ^ 2 * κ) *
+  have hIB : ∫ v, B v = 4 / t * Mk * Real.exp ((A1 / τ).re - 11 / 32 * D.d ^ 2 * κ) *
       √(π / (kap0 / 2)) := by
     simp only [B]
     rw [integral_const_mul]
@@ -313,7 +317,7 @@ lemma line_split {t σ : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hσ0 : 0 ≤ σ)
     rw [integral_add_left_eq_self (fun v ↦ Real.exp (-(kap0 / 2) * v ^ 2)) x0, integral_gaussian]
   rw [hHG]
   refine hT.trans (le_of_eq ?_)
-  rw [hIB, CF, show (A1 / τ).re - 3 / 16 * D.d ^ 2 * κ = (A1 / τ).re + -(3 / 16 * D.d ^ 2 * κ)
+  rw [hIB, CF, show (A1 / τ).re - 11 / 32 * D.d ^ 2 * κ = (A1 / τ).re + -(11 / 32 * D.d ^ 2 * κ)
     by ring, Real.exp_add]
   ring
 
@@ -337,7 +341,7 @@ lemma near_model {t σ : ℝ} (ht : 0 < t) (ht0 : t ≤ D.t0) (hσ0 : 0 ≤ σ) 
         cexp (-(π / 4 : ℂ) * I) * (Pm (w0 + D.d + ((t / 2 : ℝ) : ℂ) * I) -
           Pm (w0 - D.d + ((t / 2 : ℝ) : ℂ) * I))‖ ≤
       2 * D.d * (MA * Real.exp ((A1 / ((t : ℂ) * (1 + σ * I))).re + MΦ / 2) *
-        (CT * Real.exp (-(1 / (t * (1 + σ ^ 2))) / 2))) := by
+        (CT * Real.exp (-(1 / (t * (1 + σ ^ 2))) / 4))) := by
   set τ : ℂ := (t : ℂ) * (1 + σ * I)
   have hτ : 0 < τ.re := by simpa [τ] using ht
   have ht1 : t ≤ 1 / 2 := ht0.trans (min_le_left _ _)
@@ -380,7 +384,7 @@ lemma near_model {t σ : ℝ} (ht : 0 < t) (ht0 : t ≤ D.t0) (hσ0 : 0 ≤ σ) 
   rw [← intervalIntegral.integral_sub hFi (hmi.const_mul _)]
   have hb : ∀ v ∈ Ι (-D.d) D.d, ‖FI τ (((-(π / 6) + v : ℝ) : ℂ) + (L : ℂ) * I) -
       cexp (-(π / 4 : ℂ) * I) * mW τ (ŵ v)‖ ≤
-      MA * Real.exp ((A1 / τ).re + MΦ / 2) * (CT * Real.exp (-(1 / (t * (1 + σ ^ 2))) / 2)) := by
+      MA * Real.exp ((A1 / τ).re + MΦ / 2) * (CT * Real.exp (-(1 / (t * (1 + σ ^ 2))) / 4)) := by
     intro v hv
     have hv' : v ∈ [[-D.d, D.d]] := uIoc_subset_uIcc hv
     have hvd : |v| ≤ D.d := by rw [uIcc_of_le (by linarith [D.hd])] at hv'; exact abs_le.2 hv'
@@ -390,10 +394,11 @@ lemma near_model {t σ : ℝ} (ht : 0 < t) (ht0 : t ≤ D.t0) (hσ0 : 0 ≤ σ) 
     rw [FI_eq hτ him, hu, mW, brW]
     have e : cexp (-(π / 4 : ℂ) * I) * V210.Aamp (ŵ v) * cexp (PhiW (ŵ v) / τ) *
         (1 + V210.LapE τ (ŵ v)) - cexp (-(π / 4 : ℂ) * I) * (V210.Aamp (ŵ v) *
-          cexp (PhiW (ŵ v) / τ) * (1 + ∫ x in (0 : ℝ)..1, cexp (-(x : ℂ) / τ) *
+          cexp (PhiW (ŵ v) / τ) * (1 + ∫ x in (0 : ℝ)..(1 / 2), cexp (-(x : ℂ) / τ) *
             Econv (ŵ v, (x : ℂ)))) =
         cexp (-(π / 4 : ℂ) * I) * V210.Aamp (ŵ v) * cexp (PhiW (ŵ v) / τ) *
-          (V210.LapE τ (ŵ v) - ∫ x in (0 : ℝ)..1, cexp (-(x : ℂ) / τ) * Econv (ŵ v, (x : ℂ))) := by
+          (V210.LapE τ (ŵ v) - ∫ x in (0 : ℝ)..(1 / 2), cexp (-(x : ℂ) / τ) *
+            Econv (ŵ v, (x : ℂ))) := by
       ring
     rw [e, norm_mul, norm_mul, norm_mul]
     have hc4 : ‖cexp (-(π / 4 : ℂ) * I)‖ = 1 := by
@@ -478,7 +483,7 @@ lemma differentiableAt_gS (τ : ℂ) {s : ℂ} (hs : s ∈ ball (0 : ℂ) D.R) :
 lemma s_seg {t σ : ℝ} (ht : 0 < t) (hσ : 0 ≤ σ) {Pm : ℂ → ℂ}
     (hPm : ∀ z ∈ ball w0 D.ρ1, HasDerivAt Pm (mW ((t : ℂ) * (1 + σ * I)) z) z) {Ma ME : ℝ}
     (hMa : ∀ s ∈ closedBall (0 : ℂ) D.Rp, ‖aS D.uh s‖ ≤ Ma)
-    (hME : ∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) 1, ‖Econv (w, (x : ℂ))‖ ≤ ME)
+    (hME : ∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) (1 / 2), ‖Econv (w, (x : ℂ))‖ ≤ ME)
     {p q : ℂ} {m : ℝ} (hseg : ∀ θ ∈ Icc (0 : ℝ) 1, p + θ * (q - p) ∈ closedBall (0 : ℂ) D.Rp ∧
       m ≤ (p + θ * (q - p)).re ^ 2 - (p + θ * (q - p)).im ^ 2 ∧
       0 ≤ (p + θ * (q - p)).re * (p + θ * (q - p)).im) :
@@ -501,7 +506,7 @@ lemma s_seg {t σ : ℝ} (ht : 0 < t) (hσ : 0 ≤ σ) {Pm : ℂ → ℂ}
 lemma u_vert {t σ : ℝ} (ht : 0 < t) (ht0 : t ≤ D.t0) (hσ : 0 ≤ σ) {Pm : ℂ → ℂ}
     (hPm : ∀ z ∈ ball w0 D.ρ1, HasDerivAt Pm (mW ((t : ℂ) * (1 + σ * I)) z) z) {MA ME MΦ : ℝ}
     (hMA : ∀ w ∈ closedBall w0 D.ρ1, ‖V210.Aamp w‖ ≤ MA)
-    (hME : ∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) 1, ‖Econv (w, (x : ℂ))‖ ≤ ME)
+    (hME : ∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) (1 / 2), ‖Econv (w, (x : ℂ))‖ ≤ ME)
     (hMΦ : ∀ w ∈ closedBall w0 D.ρ1, ∀ z ∈ closedBall w0 D.ρ1, ‖PhiW z - PhiW w‖ ≤ MΦ * ‖z - w‖)
     (hMΦ0 : 0 ≤ MΦ) {v : ℝ} (hv : |v| ≤ D.d) :
     ‖Pm (w0 + v + ((t / 2 : ℝ) : ℂ) * I) - Pm (w0 + v)‖ ≤
@@ -530,22 +535,45 @@ lemma u_vert {t σ : ℝ} (ht : 0 < t) (ht0 : t ≤ D.t0) (hσ : 0 ≤ σ) {Pm :
       have hre := D.re_PhiW_le hMΦ hMΦ0 hreal hz ht hσ hzv
       have hMA0 : 0 ≤ MA := (norm_nonneg _).trans (hMA _ hz)
       have hME0 : 0 ≤ 1 + ME := by
-        have := (norm_nonneg _).trans (hME _ hz 0 ⟨le_rfl, zero_le_one⟩); linarith
+        have := (norm_nonneg _).trans (hME _ hz 0 ⟨le_rfl, by norm_num⟩); linarith
       gcongr
   refine hb.trans (le_of_eq ?_)
   rw [add_sub_cancel_left, norm_mul, Complex.norm_real, Complex.norm_I, mul_one,
     Real.norm_of_nonneg (by positivity)]
 
 
+/-- The gain on the `𝗌`-plane path: `min(Re 𝗌⁺², Re 𝗌⁻²)`. -/
+def gp : ℝ := min (D.sp.re ^ 2 - D.sp.im ^ 2) (D.sm.re ^ 2 - D.sm.im ^ 2)
+
+lemma gp_le_rr : D.gp ≤ D.rr ^ 2 := by
+  have h1 : D.gp ≤ D.sp.re ^ 2 := (min_le_left _ _).trans (by nlinarith [sq_nonneg D.sp.im])
+  have h2 : D.gp ≤ D.sm.re ^ 2 := (min_le_right _ _).trans (by nlinarith [sq_nonneg D.sm.im])
+  have hr := D.rr_pos
+  rcases min_cases D.sp.re (-D.sm.re) with ⟨h, -⟩ | ⟨h, -⟩
+  · rw [rr, h]; exact h1
+  · rw [rr, h, neg_sq]; exact h2
+
+lemma rr_le_gp : D.rr ^ 2 / 2 ≤ D.gp := by
+  have hr := D.rr_pos
+  have h1 : D.rr ≤ D.sp.re := min_le_left _ _
+  have h2 : D.rr ≤ -D.sm.re := min_le_right _ _
+  have hc1 := D.sp_cone
+  have hc2 := D.sm_cone
+  refine le_min ?_ ?_
+  · nlinarith
+  · nlinarith
+
+lemma gp_pos : 0 < D.gp := lt_of_lt_of_le (by have := D.rr_pos; positivity) D.rr_le_gp
+
 lemma s_seg2 {t σ : ℝ} (ht : 0 < t) (hσ : 0 ≤ σ) {Pm : ℂ → ℂ}
     (hPm : ∀ z ∈ ball w0 D.ρ1, HasDerivAt Pm (mW ((t : ℂ) * (1 + σ * I)) z) z) {Ma ME : ℝ}
     (hMa : ∀ s ∈ closedBall (0 : ℂ) D.Rp, ‖aS D.uh s‖ ≤ Ma) (hMa0 : 0 ≤ Ma) (hME0 : 0 ≤ 1 + ME)
-    (hME : ∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) 1, ‖Econv (w, (x : ℂ))‖ ≤ ME)
+    (hME : ∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) (1 / 2), ‖Econv (w, (x : ℂ))‖ ≤ ME)
     {p q : ℂ} (hseg : ∀ θ ∈ Icc (0 : ℝ) 1, p + θ * (q - p) ∈ closedBall (0 : ℂ) D.Rp ∧
-      D.rr ^ 2 / 2 ≤ (p + θ * (q - p)).re ^ 2 - (p + θ * (q - p)).im ^ 2 ∧
+      D.gp ≤ (p + θ * (q - p)).re ^ 2 - (p + θ * (q - p)).im ^ 2 ∧
       0 ≤ (p + θ * (q - p)).re * (p + θ * (q - p)).im) :
     ‖Pm (D.uh q) - Pm (D.uh p)‖ ≤ Real.exp ((A1 / ((t : ℂ) * (1 + σ * I))).re) *
-      (Real.exp (-(D.rr ^ 2 / 2 / 2 * (1 / (t * (1 + σ ^ 2))))) * (Ma * (1 + ME))) *
+      (Real.exp (-(D.gp / 2 * (1 / (t * (1 + σ ^ 2))))) * (Ma * (1 + ME))) *
         (2 * D.Rp) := by
   refine (D.s_seg ht hσ hPm hMa hME hseg).trans ?_
   have hp := (hseg 0 ⟨le_rfl, zero_le_one⟩).1
@@ -586,14 +614,14 @@ lemma central {τ : ℂ} {Pm : ℂ → ℂ} (hPm : ∀ z ∈ ball w0 D.ρ1, HasD
 lemma s_path {t σ : ℝ} (ht : 0 < t) (hσ : 0 ≤ σ) {Pm : ℂ → ℂ}
     (hPm : ∀ z ∈ ball w0 D.ρ1, HasDerivAt Pm (mW ((t : ℂ) * (1 + σ * I)) z) z) {Ma ME : ℝ}
     (hMa : ∀ s ∈ closedBall (0 : ℂ) D.Rp, ‖aS D.uh s‖ ≤ Ma) (hMa0 : 0 ≤ Ma) (hME0 : 0 ≤ 1 + ME)
-    (hME : ∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) 1, ‖Econv (w, (x : ℂ))‖ ≤ ME) :
+    (hME : ∀ w ∈ closedBall w0 D.ρ1, ∀ x ∈ Icc (0 : ℝ) (1 / 2), ‖Econv (w, (x : ℂ))‖ ≤ ME) :
     ‖Pm (D.uh D.sp) - Pm (D.uh D.sm) - cexp (A1 / ((t : ℂ) * (1 + σ * I))) *
         ∫ s in (-D.rr)..D.rr, D.gS ((t : ℂ) * (1 + σ * I)) s‖ ≤
       4 * (Real.exp ((A1 / ((t : ℂ) * (1 + σ * I))).re) *
-        (Real.exp (-(D.rr ^ 2 / 2 / 2 * (1 / (t * (1 + σ ^ 2))))) * (Ma * (1 + ME))) *
+        (Real.exp (-(D.gp / 2 * (1 / (t * (1 + σ ^ 2))))) * (Ma * (1 + ME))) *
           (2 * D.Rp)) := by
   set B := Real.exp ((A1 / ((t : ℂ) * (1 + σ * I))).re) *
-    (Real.exp (-(D.rr ^ 2 / 2 / 2 * (1 / (t * (1 + σ ^ 2))))) * (Ma * (1 + ME))) * (2 * D.Rp)
+    (Real.exp (-(D.gp / 2 * (1 / (t * (1 + σ ^ 2))))) * (Ma * (1 + ME))) * (2 * D.Rp)
   have hr := D.rr_pos
   have h1 := D.rr_le_sp
   have h2 := D.rr_le_sm
@@ -606,6 +634,9 @@ lemma s_path {t σ : ℝ} (ht : 0 < t) (hσ : 0 ≤ σ) {Pm : ℂ → ℂ}
   have hsr := re_le_norm D.sp
   have hsr' : -D.sm.re ≤ ‖D.sm‖ := by have := abs_re_le_norm D.sm; rw [abs_le] at this; linarith
   have hz := fun (z : ℂ) ↦ norm_nonneg z
+  have hg1 : D.gp ≤ D.sp.re ^ 2 - D.sp.im ^ 2 := min_le_left _ _
+  have hg2 : D.gp ≤ D.sm.re ^ 2 - D.sm.im ^ 2 := min_le_right _ _
+  have hgr := D.gp_le_rr
   -- the four pieces
   have P1 := D.s_seg2 ht hσ hPm hMa hMa0 hME0 hME (p := (D.sp.re : ℂ)) (q := D.sp) fun θ hθ ↦ by
     rw [seg_re, seg_im]
@@ -681,11 +712,15 @@ lemma s_path {t σ : ℝ} (ht : 0 < t) (hσ : 0 ≤ σ) {Pm : ℂ → ℂ}
 lemma gain {g κ₀ κ : ℝ} (hg : κ₀ ≤ g) (hκ : 0 ≤ κ) : Real.exp (-(g * κ)) ≤ Real.exp (-(κ₀ * κ)) :=
   Real.exp_le_exp.2 (by nlinarith)
 
-/-- The decay rate of the remainder of `laplace`: `κ₀ = min(3d²/16, ½, r²/4)`. -/
-def κL (D : SaddleData) : ℝ := min (min (3 / 16 * D.d ^ 2) (1 / 2)) (D.rr ^ 2 / 4)
+/-- The decay rate of the remainder of `laplace`: `κ₀ = min(11d²/32, ¼, g/2)`, `g = gp`. -/
+def κL (D : SaddleData) : ℝ := min (min (11 / 32 * D.d ^ 2) (1 / 4)) (D.gp / 2)
 
 lemma κL_pos (D : SaddleData) : 0 < D.κL :=
-  lt_min (lt_min (by have := D.hd; positivity) (by norm_num)) (by have := D.rr_pos; positivity)
+  lt_min (lt_min (by have := D.hd; positivity) (by norm_num)) (by have := D.gp_pos; positivity)
+
+/-- The rate in terms of `r` alone (as used for `saddleX`). -/
+lemma κL_ge (D : SaddleData) : min (min (11 / 32 * D.d ^ 2) (1 / 4)) (D.rr ^ 2 / 4) ≤ D.κL :=
+  min_le_min_left _ (by linarith [D.rr_le_gp])
 
 /-- **Lemma P246 (b)**, soft form, for given `SaddleData`, with `κ₀ = D.κL`. -/
 theorem laplaceX (D : SaddleData) : ∃ t₀ C : ℝ, 0 < t₀ ∧ ∀ t σ : ℝ, 0 < t → t ≤ t₀ →
@@ -700,9 +735,10 @@ theorem laplaceX (D : SaddleData) : ∃ t₀ C : ℝ, 0 < t₀ ∧ ∀ t σ : �
   have hr := D.rr_pos
   have hd := D.hd
   set κ₀ := D.κL
-  have hκ1 : κ₀ ≤ 3 / 16 * D.d ^ 2 := (min_le_left _ _).trans (min_le_left _ _)
-  have hκ2 : κ₀ ≤ 1 / 2 := (min_le_left _ _).trans (min_le_right _ _)
-  have hκ3 : κ₀ ≤ D.rr ^ 2 / 4 := min_le_right _ _
+  have hκ1 : κ₀ ≤ 11 / 32 * D.d ^ 2 := (min_le_left _ _).trans (min_le_left _ _)
+  have hκ2 : κ₀ ≤ 1 / 4 := (min_le_left _ _).trans (min_le_right _ _)
+  have hκ3 : κ₀ ≤ D.gp / 2 := min_le_right _ _
+  have hgr := D.gp_le_rr
   have hκ0 : 0 < κ₀ := D.κL_pos
   set C := CF + 2 * D.d * MA * Real.exp (MΦ / 2) * CT + MA * Real.exp (MΦ / 2) * (1 + ME) +
     8 * (Ma * (1 + ME)) * D.Rp + max Ce 0 + MA * Real.exp (MΦ / 2) * (1 + ME)
@@ -761,10 +797,10 @@ theorem laplaceX (D : SaddleData) : ∃ t₀ C : ℝ, 0 < t₀ ∧ ∀ t σ : �
         (Pm (w0 - D.d + ((t / 2 : ℝ) : ℂ) * I) - Pm (w0 - D.d))‖ ≤
       2 * (MA * Real.exp ((A1 / τ).re - 3 / 8 * D.d ^ 2 * κ + MΦ / 2) * (1 + ME) * (t / 2)) :=
     (norm_sub_le _ _).trans (by linarith)
-  have hsum : ‖Iline - A * Lap'‖ ≤ CF / t * eA * Real.exp (-(3 / 16 * D.d ^ 2 * κ)) +
-      2 * D.d * (MA * Real.exp ((A1 / τ).re + MΦ / 2) * (CT * Real.exp (-κ / 2))) +
+  have hsum : ‖Iline - A * Lap'‖ ≤ CF / t * eA * Real.exp (-(11 / 32 * D.d ^ 2 * κ)) +
+      2 * D.d * (MA * Real.exp ((A1 / τ).re + MΦ / 2) * (CT * Real.exp (-κ / 4))) +
       2 * (MA * Real.exp ((A1 / τ).re - 3 / 8 * D.d ^ 2 * κ + MΦ / 2) * (1 + ME) * (t / 2)) +
-      4 * (eA * (Real.exp (-(D.rr ^ 2 / 2 / 2 * κ)) * (Ma * (1 + ME))) * (2 * D.Rp)) +
+      4 * (eA * (Real.exp (-(D.gp / 2 * κ)) * (Ma * (1 + ME))) * (2 * D.Rp)) +
       eA * (Ce * Real.exp (-(D.rr ^ 2 / 2 * κ))) := by
     rw [hdec]
     refine (norm_add_le _ _).trans (add_le_add (norm_add₄_le.trans ?_) ?_)
@@ -777,18 +813,18 @@ theorem laplaceX (D : SaddleData) : ∃ t₀ C : ℝ, 0 < t₀ ∧ ∀ t σ : �
   have hCT : 0 < CT := by unfold CT; positivity
   have h1t : 1 ≤ 1 / t := by rw [le_div_iff₀ ht]; linarith
   have hKe : ∀ K : ℝ, 0 ≤ K → K ≤ K / t := fun K hK ↦ le_div_self hK ht (by linarith)
-  have T1 : CF / t * eA * Real.exp (-(3 / 16 * D.d ^ 2 * κ)) ≤ eA * (CF / t * Ek) := by
-    have := gain hκ1 hκ (g := 3 / 16 * D.d ^ 2)
-    rw [show CF / t * eA * Real.exp (-(3 / 16 * D.d ^ 2 * κ)) =
-      eA * (CF / t * Real.exp (-(3 / 16 * D.d ^ 2 * κ))) by ring]
+  have T1 : CF / t * eA * Real.exp (-(11 / 32 * D.d ^ 2 * κ)) ≤ eA * (CF / t * Ek) := by
+    have := gain hκ1 hκ (g := 11 / 32 * D.d ^ 2)
+    rw [show CF / t * eA * Real.exp (-(11 / 32 * D.d ^ 2 * κ)) =
+      eA * (CF / t * Real.exp (-(11 / 32 * D.d ^ 2 * κ))) by ring]
     gcongr
-  have T2 : 2 * D.d * (MA * Real.exp ((A1 / τ).re + MΦ / 2) * (CT * Real.exp (-κ / 2))) ≤
+  have T2 : 2 * D.d * (MA * Real.exp ((A1 / τ).re + MΦ / 2) * (CT * Real.exp (-κ / 4))) ≤
       eA * (2 * D.d * MA * Real.exp (MΦ / 2) * CT / t * Ek) := by
-    have h := gain hκ2 hκ (g := 1 / 2)
-    rw [show -(1 / 2 * κ) = -κ / 2 by ring] at h
+    have h := gain hκ2 hκ (g := 1 / 4)
+    rw [show -(1 / 4 * κ) = -κ / 4 by ring] at h
     have hK := hKe (2 * D.d * MA * Real.exp (MΦ / 2) * CT) (by positivity)
     rw [Real.exp_add]
-    calc _ = eA * (2 * D.d * MA * Real.exp (MΦ / 2) * CT * Real.exp (-κ / 2)) := by ring
+    calc _ = eA * (2 * D.d * MA * Real.exp (MΦ / 2) * CT * Real.exp (-κ / 4)) := by ring
       _ ≤ eA * (2 * D.d * MA * Real.exp (MΦ / 2) * CT / t * Ek) := by gcongr
   have T3 : 2 * (MA * Real.exp ((A1 / τ).re - 3 / 8 * D.d ^ 2 * κ + MΦ / 2) * (1 + ME) *
       (t / 2)) ≤ eA * (MA * Real.exp (MΦ / 2) * (1 + ME) / t * Ek) := by
@@ -802,15 +838,15 @@ theorem laplaceX (D : SaddleData) : ∃ t₀ C : ℝ, 0 < t₀ ∧ ∀ t σ : �
           by ring
       _ ≤ eA * (MA * Real.exp (MΦ / 2) * (1 + ME) * (1 / t) * Ek) := by gcongr
       _ = _ := by ring
-  have T4 : 4 * (eA * (Real.exp (-(D.rr ^ 2 / 2 / 2 * κ)) * (Ma * (1 + ME))) * (2 * D.Rp)) ≤
+  have T4 : 4 * (eA * (Real.exp (-(D.gp / 2 * κ)) * (Ma * (1 + ME))) * (2 * D.Rp)) ≤
       eA * (8 * (Ma * (1 + ME)) * D.Rp / t * Ek) := by
-    have h := gain (show κ₀ ≤ D.rr ^ 2 / 2 / 2 by linarith) hκ
+    have h := gain (show κ₀ ≤ D.gp / 2 by linarith) hκ
     have hRp : 0 ≤ D.Rp := (norm_nonneg _).trans (le_max_left _ _)
     have hK := hKe (8 * (Ma * (1 + ME)) * D.Rp) (by positivity)
-    calc _ = eA * (8 * (Ma * (1 + ME)) * D.Rp * Real.exp (-(D.rr ^ 2 / 2 / 2 * κ))) := by ring
+    calc _ = eA * (8 * (Ma * (1 + ME)) * D.Rp * Real.exp (-(D.gp / 2 * κ))) := by ring
       _ ≤ eA * (8 * (Ma * (1 + ME)) * D.Rp / t * Ek) := by gcongr
   have T5 : eA * (Ce * Real.exp (-(D.rr ^ 2 / 2 * κ))) ≤ eA * (max Ce 0 / t * Ek) := by
-    have h := gain (show κ₀ ≤ D.rr ^ 2 / 2 by linarith [sq_nonneg D.rr]) hκ
+    have h := gain (show κ₀ ≤ D.rr ^ 2 / 2 by linarith [hκ3, hgr, sq_nonneg D.rr]) hκ
     have hK := hKe (max Ce 0) (le_max_right _ _)
     refine mul_le_mul_of_nonneg_left ?_ heA.le
     calc Ce * Real.exp (-(D.rr ^ 2 / 2 * κ)) ≤ max Ce 0 * Real.exp (-(D.rr ^ 2 / 2 * κ)) := by

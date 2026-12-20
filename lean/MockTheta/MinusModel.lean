@@ -14,7 +14,7 @@ gives the map `û(𝗌)` with `Φ̂(û(𝗌)) = A₁ − 𝗌²/2` on a disc, an
 `û(𝗌^±) = π/3 ± d` whose coordinates `𝗌^±` lie in the cones `0 < Im 𝗌⁺`, `2(Im 𝗌⁺)² ≤ (Re 𝗌⁺)²`
 (and the reflected one for `𝗌⁻`): `SaddleData`. The integrand of Lemma P184 at `c = i` on the
 line `Im u = t/2` is `e^{−iπ/4}A(û)e^{Φ_i(u)/τ}(1 + ∫₀^∞ e^{−s/τ}E(û, s) ds)` (Lemma P239 (b)),
-and the part `s > 1` of the integral is `O(e^{−ϰ/2})` (Lemma P244 (b)).
+and the part `s > 1/2` of the integral is `O(e^{−ϰ/4})` (Lemma P244 (b)).
 -/
 
 @[expose] public section
@@ -32,8 +32,8 @@ def A1 : ℂ := V210.Vcl / 2 * I
 /-- `Φ̂(û) = Φ_i(û − π/2)`, with the continuation of `Li₂`. -/
 def PhiW (w : ℂ) : ℂ := V189.PhiIc (w - π / 2)
 
-/-- Where `A`, `Φ̂` are holomorphic and `(û, s) ∈ Ω` for `|s| ≤ 1`. -/
-def GdW : Set ℂ := {w | 1 - cexp (I * w) ∈ slitPlane ∧ 1 < π * infDist w V210.S2pi}
+/-- Where `A`, `Φ̂` are holomorphic and `(û, s) ∈ Ω` for `|s| ≤ 1/2` (the cut `s₁ = 1/2`). -/
+def GdW : Set ℂ := {w | 1 - cexp (I * w) ∈ slitPlane ∧ 1 / 2 < π * infDist w V210.S2pi}
 
 /-- `û₀ = π/3`. -/
 def w0 : ℂ := ((π / 3 : ℝ) : ℂ)
@@ -96,7 +96,7 @@ structure SaddleData where
   maps : MapsTo uh (ball 0 R) (ball w0 ρ1)
   phi : ∀ s ∈ ball (0 : ℂ) R, PhiW (uh s) = A1 - s ^ 2 / 2
   hd : 0 < d
-  hdρ : d ≤ ρ1 / 2
+  hdρ : d < 3 * ρ1 / 4
   sp_norm : ‖sp‖ < R
   sm_norm : ‖sm‖ < R
   sp_eq : uh sp = w0 + d
@@ -202,8 +202,8 @@ theorem exists_saddleData : Nonempty SaddleData := by
   have hpl := (M.left _ hpd).2
   have hml := (M.left _ hmd).2
   refine ⟨⟨fun s ↦ w0 + M.U s, Rm, ρ1, d, (d : ℂ) * M.w d, -(d : ℂ) * M.w (-(d : ℂ)), hRm,
-    min_le_right _ _, hρ1, hcb, ?_, ?_, ?_, hd, (min_le_right _ _).trans (by linarith), ?_, ?_, ?_,
-    ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩⟩
+    min_le_right _ _, hρ1, hcb, ?_, ?_, ?_, hd, (min_le_right _ _).trans_lt (by linarith), ?_, ?_,
+    ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩⟩
   · exact (differentiableOn_const _).add (M.diff.mono hsub)
   · intro s hs
     have h := M.maps (hsub hs)
@@ -258,7 +258,7 @@ lemma FI_eq {τ u : ℂ} (hτ : 0 < τ.re) (hu : 0 < u.im) :
     rw [← Complex.exp_add]; congr 1; ring
   rw [← e1, ← e2]; ring
 
-/-! ### Lemma P244 (b): the part `s > 1` of the Laplace integral -/
+/-! ### Lemma P244 (b): the part `s > 1/2` of the Laplace integral -/
 
 lemma cz_le_line {w : ℂ} {t : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hw : w.im = t / 2) :
     V210.cz (cexp (I * w)) ≤ 2 / (3 * t) := by
@@ -273,12 +273,13 @@ lemma cz_le_line {w : ℂ} {t : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hw : w.im
 /-- The constant of Lemma P244 (b). -/
 def CT : ℝ := 64 / 3 * Real.exp (64 / 3)
 
-/-- **Lemma P244 (b)**, the tail: on `Im û = t/2`, `|∫₁^∞ e^{−s/τ}E(û, s) ds| ≤ C·e^{−ϰ/2}`. -/
+/-- **Lemma P244 (b)**, the tail: on `Im û = t/2`, `|∫_{1/2}^∞ e^{−s/τ}E(û, s) ds| ≤ C·e^{−ϰ/4}`. -/
 lemma lapE_tail {w : ℂ} {t σ : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hσ : σ ^ 2 ≤ 15)
     (hw : w.im = t / 2) :
     ‖V210.LapE ((t : ℂ) * (1 + σ * I)) w -
-        ∫ s in (0 : ℝ)..1, cexp (-(s : ℂ) / ((t : ℂ) * (1 + σ * I))) * V210.Econv (w, (s : ℂ))‖ ≤
-      CT * Real.exp (-(1 / (t * (1 + σ ^ 2))) / 2) := by
+        ∫ s in (0 : ℝ)..(1 / 2), cexp (-(s : ℂ) / ((t : ℂ) * (1 + σ * I))) *
+          V210.Econv (w, (s : ℂ))‖ ≤
+      CT * Real.exp (-(1 / (t * (1 + σ ^ 2))) / 4) := by
   set τ : ℂ := (t : ℂ) * (1 + σ * I)
   have hτ : 0 < τ.re := by simpa [τ] using ht
   have hw0 : 0 < w.im := by rw [hw]; positivity
@@ -299,18 +300,20 @@ lemma lapE_tail {w : ℂ} {t σ : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hσ : �
     have : c = c * (1 / κ) * κ := by field_simp
     nlinarith
   have hi := V210.integrableOn_lapE hw0 hτ
-  have hsplit : V210.LapE τ w - ∫ s in (0 : ℝ)..1, cexp (-(s : ℂ) / τ) * V210.Econv (w, (s : ℂ)) =
-      ∫ s in Ioi (1 : ℝ), cexp (-(s : ℂ) / τ) * V210.Econv (w, (s : ℂ)) := by
-    rw [V210.LapE, ← Ioc_union_Ioi_eq_Ioi zero_le_one, setIntegral_union (Ioc_disjoint_Ioi le_rfl)
+  have h12 : (0 : ℝ) ≤ 1 / 2 := by norm_num
+  have hsplit : V210.LapE τ w - ∫ s in (0 : ℝ)..(1 / 2), cexp (-(s : ℂ) / τ) *
+      V210.Econv (w, (s : ℂ)) =
+        ∫ s in Ioi (1 / 2 : ℝ), cexp (-(s : ℂ) / τ) * V210.Econv (w, (s : ℂ)) := by
+    rw [V210.LapE, ← Ioc_union_Ioi_eq_Ioi h12, setIntegral_union (Ioc_disjoint_Ioi le_rfl)
       measurableSet_Ioi (hi.mono_set Ioc_subset_Ioi_self)
-      (hi.mono_set (Ioi_subset_Ioi zero_le_one)), intervalIntegral.integral_of_le zero_le_one]
+      (hi.mono_set (Ioi_subset_Ioi h12)), intervalIntegral.integral_of_le h12]
     ring
   rw [hsplit]
   set K := c * Real.exp (64 / 3)
-  have hint := (exp_neg_integrableOn_Ioi 1 (by positivity : 0 < κ / 2)).const_mul K
+  have hint := (exp_neg_integrableOn_Ioi (1 / 2) (by positivity : 0 < κ / 2)).const_mul K
   refine (norm_integral_le_of_norm_le hint ?_).trans ?_
   · refine (ae_restrict_iff' measurableSet_Ioi).2 (ae_of_all _ fun s hs ↦ ?_)
-    have hs0 : 0 ≤ s := zero_le_one.trans (le_of_lt hs)
+    have hs0 : 0 ≤ s := h12.trans (le_of_lt hs)
     rw [norm_mul, V210.norm_cexp_neg_div, hκre]
     have h1 := V210.norm_Econv_real_le hz s
     rw [abs_of_nonneg hs0] at h1
@@ -323,13 +326,13 @@ lemma lapE_tail {w : ℂ} {t σ : ℝ} (ht : 0 < t) (ht1 : t ≤ 1 / 2) (hσ : �
           rw [Real.exp_add, show -(κ / 2) * s = -κ * s + κ / 2 * s by ring, Real.exp_add]; ring
   · rw [integral_const_mul, integral_exp_mul_Ioi (by linarith) _, neg_div_neg_eq]
     simp only [K, CT]
-    have e : Real.exp (-(κ / 2) * 1) = Real.exp (-κ / 2) := by ring_nf
+    have e : Real.exp (-(κ / 2) * (1 / 2)) = Real.exp (-κ / 4) := by ring_nf
     rw [e]
     have hc' : c * (1 / (κ / 2)) ≤ 64 / 3 := by rw [mul_one_div]; exact hcκ
-    calc c * Real.exp (64 / 3) * (Real.exp (-κ / 2) / (κ / 2))
-        = c * (1 / (κ / 2)) * Real.exp (64 / 3) * Real.exp (-κ / 2) := by ring
-      _ ≤ 64 / 3 * Real.exp (64 / 3) * Real.exp (-κ / 2) := by gcongr
-      _ = 64 / 3 * Real.exp (64 / 3) * Real.exp (-(1 / (t * (1 + σ ^ 2))) / 2) := by
+    calc c * Real.exp (64 / 3) * (Real.exp (-κ / 4) / (κ / 2))
+        = c * (1 / (κ / 2)) * Real.exp (64 / 3) * Real.exp (-κ / 4) := by ring
+      _ ≤ 64 / 3 * Real.exp (64 / 3) * Real.exp (-κ / 4) := by gcongr
+      _ = 64 / 3 * Real.exp (64 / 3) * Real.exp (-(1 / (t * (1 + σ ^ 2))) / 4) := by
           rw [hκ]
 
 /-! ### The real axis (Lemma P245 (e)) -/

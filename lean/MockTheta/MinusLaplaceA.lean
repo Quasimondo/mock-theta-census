@@ -7,7 +7,8 @@ import Mathlib.Tactic
 # v211: the piece `Γ₀` and the function `𝔟_i` (Lemma P246 (a) and part of (b))
 
 For a map `û(𝗌)`, holomorphic on `|𝗌| < R ≤ 1` with values in `GdW` (`HypL`), and `0 < r < R`,
-`σ₁ = r²/2`: the integral over `[−r, r]` of `e^{−𝗌²/(2τ)}a(𝗌)(1 + ∫₀¹ e^{−s/τ}E(û(𝗌), s) ds)` is
+`σ₁ = r²/2`: the integral over `[−r, r]` of `e^{−𝗌²/(2τ)}a(𝗌)(1 + ∫₀^{1/2} e^{−s/τ}E(û(𝗌), s) ds)`
+is
 `∫₀^{σ₁} e^{−σ/τ}σ^{−1/2}𝔟(σ) dσ + ε′` with `|ε′| ≤ C·e^{−σ₁ϰ}` (`piece_eqL`, `norm_epsL_le`),
 as in the proof of Lemma P242 of v210 (fold, split at `s = σ₁ − 𝗌²/2`, Fubini, `σ = W²/2`); and
 `𝔟 = bB û` (the definitions of v210) is holomorphic on `|σ| < R²/2`.
@@ -33,7 +34,7 @@ structure HypL (u : ℂ → ℂ) (R : ℝ) : Prop where
 
 variable {u : ℂ → ℂ} {R : ℝ}
 
-lemma mem_Omega_of {w : ℂ} (hw : w ∈ GdW) {x : ℂ} (hx : ‖x‖ ≤ 1) :
+lemma mem_Omega_of {w : ℂ} (hw : w ∈ GdW) {x : ℂ} (hx : ‖x‖ ≤ 1 / 2) :
     ((w, x) : ℂ × ℂ) ∈ Omega := by
   change ‖x‖ < π * infDist w V210.S2pi
   linarith [hw.2]
@@ -50,7 +51,7 @@ lemma neg_mem_ball {s : ℂ} (hs : s ∈ ball (0 : ℂ) R) : -s ∈ ball (0 : �
 
 lemma continuousAt_mS' {X : Type*} [TopologicalSpace X] (hu : HypL u R)
     {f g : X → ℂ} {x0 : X} (hf : ContinuousAt f x0) (hg : ContinuousAt g x0)
-    (hs : f x0 ∈ ball (0 : ℂ) R) (hx : ‖g x0‖ ≤ 1) :
+    (hs : f x0 ∈ ball (0 : ℂ) R) (hx : ‖g x0‖ ≤ 1 / 2) :
     ContinuousAt (fun x ↦ mS u (f x) (g x)) x0 := by
   have hb' := neg_mem_ball hs
   have hu1 : ContinuousAt u (f x0) :=
@@ -73,20 +74,45 @@ lemma continuousAt_mS' {X : Type*} [TopologicalSpace X] (hu : HypL u R)
         hf.neg).prodMk hg)
   exact (c1.mul c3).add (c2.mul c4)
 
-/-! ### The bracket `1 + ∫₀¹ e^{−s/τ}E(û, s) ds` -/
+/-! ### The bracket `1 + ∫₀^{1/2} e^{−s/τ}E(û, s) ds` (the cut `s₁ = 1/2`) -/
 
 /-- The bracket of the model `𝔪`. -/
-def brW (τ w : ℂ) : ℂ := 1 + ∫ x in (0 : ℝ)..1, cexp (-(x : ℂ) / τ) * Econv (w, (x : ℂ))
+def brW (τ w : ℂ) : ℂ :=
+  1 + ∫ x in (0 : ℝ)..(1 / 2), cexp (-(x : ℂ) / τ) * Econv (w, (x : ℂ))
+
+lemma brW_eq (τ w : ℂ) : brW τ w =
+    1 + (1 / 2 : ℂ) * ∫ y in (0 : ℝ)..1, cexp (-((y : ℂ) / 2) / τ) * Econv (w, (y : ℂ) / 2) := by
+  rw [brW]
+  congr 1
+  have h := intervalIntegral.integral_comp_div
+    (fun x : ℝ ↦ cexp (-(x : ℂ) / τ) * Econv (w, (x : ℂ))) (a := 0) (b := 1) two_ne_zero
+  simp only [zero_div, ofReal_div, ofReal_ofNat] at h
+  rw [h, Complex.real_smul]
+  push_cast
+  ring
 
 lemma differentiableOn_brW (τ : ℂ) : DifferentiableOn ℂ (brW τ) GdW := by
-  have hk : DifferentiableOn ℂ (fun p : ℂ × ℂ ↦ cexp (-p.2 / τ) * Econv p) Omega := by
+  set g : ℂ × ℂ → ℂ × ℂ := fun p ↦ (p.1, p.2 / 2)
+  have hg : Continuous g := by fun_prop
+  have hV : IsOpen (g ⁻¹' Omega) := V210.isOpen_Omega.preimage hg
+  have hk : DifferentiableOn ℂ (fun p : ℂ × ℂ ↦ cexp (-(p.2 / 2) / τ) * Econv (g p))
+      (g ⁻¹' Omega) := by
     intro p hp
     refine DifferentiableAt.differentiableWithinAt ?_
-    exact (by fun_prop : DifferentiableAt ℂ (fun p : ℂ × ℂ ↦ cexp (-p.2 / τ)) p).mul
-      ((V210.lemmaP239_a.1 p hp).differentiableAt (V210.isOpen_Omega.mem_nhds hp))
-  have h := V210.integral_holo V210.isOpen_Omega hk isOpen_GdW fun w hw y hy ↦
-    mem_Omega_of hw (by rw [Complex.norm_real, Real.norm_of_nonneg hy.1]; exact hy.2)
-  exact (differentiableOn_const 1).add h
+    have hE := (V210.lemmaP239_a.1 _ hp).differentiableAt (V210.isOpen_Omega.mem_nhds hp)
+    exact (by fun_prop : DifferentiableAt ℂ (fun p : ℂ × ℂ ↦ cexp (-(p.2 / 2) / τ)) p).mul
+      (DifferentiableAt.comp (g := Econv) (f := g) p hE (by fun_prop))
+  have h := V210.integral_holo hV hk isOpen_GdW fun w hw y hy ↦ by
+    change ((w, (y : ℂ) / 2) : ℂ × ℂ) ∈ Omega
+    refine mem_Omega_of hw ?_
+    rw [show (y : ℂ) / 2 = ((y / 2 : ℝ) : ℂ) by push_cast; ring, Complex.norm_real,
+      Real.norm_of_nonneg (by linarith [hy.1])]
+    linarith [hy.2]
+  have e : brW τ = fun w ↦
+      1 + (1 / 2 : ℂ) * ∫ y in (0 : ℝ)..1, cexp (-((y : ℂ) / 2) / τ) * Econv (w, (y : ℂ) / 2) :=
+    funext (brW_eq τ)
+  rw [e]
+  exact (differentiableOn_const 1).add (h.const_mul _)
 
 /-! ### The part `r + s ≤ σ₁` of the double integral -/
 
@@ -99,7 +125,7 @@ lemma isCompact_RsetR (r : ℝ) : IsCompact (RsetR r) :=
 lemma W_sq_le' {r W : ℝ} (h0 : 0 ≤ W) (h1 : W ≤ r) : W ^ 2 / 2 ≤ r ^ 2 / 2 := by
   have := pow_le_pow_left₀ h0 h1 2; linarith
 
-lemma sg_le_one (hu : HypL u R) {r : ℝ} (hr : 0 < r) (hrR : r < R) : r ^ 2 / 2 ≤ 1 := by
+lemma sg_le_one (hu : HypL u R) {r : ℝ} (hr : 0 < r) (hrR : r < R) : r ^ 2 / 2 ≤ 1 / 2 := by
   have := hu.le1; nlinarith
 
 lemma continuousOn_Fz' (hu : HypL u R) {r : ℝ} (hr : 0 < r) (hrR : r < R) (τ : ℂ) :
@@ -291,7 +317,7 @@ lemma main_eq' (u : ℂ → ℂ) {r : ℝ} (hr : 0 < r) (τ : ℂ) :
 
 /-- The part `r + s > σ₁` of the double integral at `W`. -/
 def FarL (u : ℂ → ℂ) (τ : ℂ) (r W : ℝ) : ℂ :=
-  ∫ x in (r ^ 2 / 2 - W ^ 2 / 2)..1, cexp (-(x : ℂ) / τ) * mS u W x
+  ∫ x in (r ^ 2 / 2 - W ^ 2 / 2)..(1 / 2), cexp (-(x : ℂ) / τ) * mS u W x
 
 /-- `ε′ = ∫₀^r e^{−W²/(2τ)}·(the part r + s > σ₁) dW`. -/
 def epsL (u : ℂ → ℂ) (τ : ℂ) (r : ℝ) : ℂ :=
@@ -301,7 +327,7 @@ lemma real_mem_ball {r s : ℝ} (hrR : r < R) (hs : |s| ≤ r) : (s : ℂ) ∈ b
   rw [mem_ball_zero_iff, Complex.norm_real, Real.norm_eq_abs]; linarith
 
 lemma continuousOn_E_line (hu : HypL u R) {s : ℂ} (hs : s ∈ ball (0 : ℂ) R) (τ : ℂ) :
-    ContinuousOn (fun x : ℝ ↦ cexp (-(x : ℂ) / τ) * Econv (u s, (x : ℂ))) (Icc 0 1) :=
+    ContinuousOn (fun x : ℝ ↦ cexp (-(x : ℂ) / τ) * Econv (u s, (x : ℂ))) (Icc 0 (1 / 2)) :=
   fun x hx ↦ ((by fun_prop : Continuous fun x : ℝ ↦ cexp (-(x : ℂ) / τ)).continuousAt.mul
     (ContinuousAt.comp (g := Econv) (f := fun x : ℝ ↦ ((u s, (x : ℂ)) : ℂ × ℂ))
       (V210.continuousAt_Econv (mem_Omega_of (hu.good hs)
@@ -309,7 +335,7 @@ lemma continuousOn_E_line (hu : HypL u R) {s : ℂ} (hs : s ∈ ball (0 : ℂ) R
     |>.continuousWithinAt
 
 lemma continuousOn_mS_line (hu : HypL u R) {W : ℝ} (hW : (W : ℂ) ∈ ball (0 : ℂ) R) (τ : ℂ) :
-    ContinuousOn (fun x : ℝ ↦ cexp (-(x : ℂ) / τ) * mS u W x) (Icc 0 1) := fun x hx ↦
+    ContinuousOn (fun x : ℝ ↦ cexp (-(x : ℂ) / τ) * mS u W x) (Icc 0 (1 / 2)) := fun x hx ↦
   ((by fun_prop : Continuous fun x : ℝ ↦ cexp (-(x : ℂ) / τ)).continuousAt.mul
     (continuousAt_mS' hu (f := fun _ : ℝ ↦ (W : ℂ)) (g := fun x : ℝ ↦ (x : ℂ))
       continuousAt_const (by fun_prop) hW
@@ -345,23 +371,24 @@ lemma piece_eqL (hu : HypL u R) {r : ℝ} (hr : 0 < r) (hrR : r < R) (τ : ℂ) 
     have hb : (W : ℂ) ∈ ball (0 : ℂ) R := real_mem_ball hrR (by rw [abs_of_nonneg hW.1]; exact hW.2)
     have hb' := neg_mem_ball hb
     have hX0 : 0 ≤ r ^ 2 / 2 - W ^ 2 / 2 := by linarith [W_sq_le' hW.1 hW.2]
-    have hX1 : r ^ 2 / 2 - W ^ 2 / 2 ≤ 1 := by nlinarith [sq_nonneg W]
-    have i1 := (continuousOn_E_line hu hb τ).intervalIntegrable_of_Icc (μ := volume) zero_le_one
-    have i2 := (continuousOn_E_line hu hb' τ).intervalIntegrable_of_Icc (μ := volume) zero_le_one
-    have i3 := (continuousOn_mS_line hu hb τ).intervalIntegrable_of_Icc (μ := volume) zero_le_one
-    have hsplit : ∫ x in (0 : ℝ)..1, cexp (-(x : ℂ) / τ) * mS u W x =
+    have hX1 : r ^ 2 / 2 - W ^ 2 / 2 ≤ 1 / 2 := by nlinarith [sq_nonneg W]
+    have h12 : (0 : ℝ) ≤ 1 / 2 := by norm_num
+    have i1 := (continuousOn_E_line hu hb τ).intervalIntegrable_of_Icc (μ := volume) h12
+    have i2 := (continuousOn_E_line hu hb' τ).intervalIntegrable_of_Icc (μ := volume) h12
+    have i3 := (continuousOn_mS_line hu hb τ).intervalIntegrable_of_Icc (μ := volume) h12
+    have hsplit : ∫ x in (0 : ℝ)..(1 / 2), cexp (-(x : ℂ) / τ) * mS u W x =
         NfR u τ r W + FarL u τ r W := by
-      have hs1 : [[(0 : ℝ), r ^ 2 / 2 - W ^ 2 / 2]] ⊆ [[(0 : ℝ), 1]] := by
-        rw [uIcc_of_le hX0, uIcc_of_le zero_le_one]; exact Icc_subset_Icc le_rfl hX1
-      have hs2 : [[r ^ 2 / 2 - W ^ 2 / 2, 1]] ⊆ [[(0 : ℝ), 1]] := by
-        rw [uIcc_of_le hX1, uIcc_of_le zero_le_one]; exact Icc_subset_Icc hX0 le_rfl
+      have hs1 : [[(0 : ℝ), r ^ 2 / 2 - W ^ 2 / 2]] ⊆ [[(0 : ℝ), 1 / 2]] := by
+        rw [uIcc_of_le hX0, uIcc_of_le h12]; exact Icc_subset_Icc le_rfl hX1
+      have hs2 : [[r ^ 2 / 2 - W ^ 2 / 2, 1 / 2]] ⊆ [[(0 : ℝ), 1 / 2]] := by
+        rw [uIcc_of_le hX1, uIcc_of_le h12]; exact Icc_subset_Icc hX0 le_rfl
       rw [NfR, FarL, intervalIntegral.integral_add_adjacent_intervals (i3.mono_set hs1)
         (i3.mono_set hs2)]
-    have hm : ∫ x in (0 : ℝ)..1, cexp (-(x : ℂ) / τ) * mS u W x =
-        aS u W * (∫ x in (0 : ℝ)..1, cexp (-(x : ℂ) / τ) * Econv (u W, (x : ℂ))) +
-        aS u (-W) * ∫ x in (0 : ℝ)..1, cexp (-(x : ℂ) / τ) * Econv (u (-W), (x : ℂ)) := by
-      have e : (∫ x in (0 : ℝ)..1, cexp (-(x : ℂ) / τ) * mS u W x) =
-          ∫ x in (0 : ℝ)..1, (aS u W * (cexp (-(x : ℂ) / τ) * Econv (u W, (x : ℂ))) +
+    have hm : ∫ x in (0 : ℝ)..(1 / 2), cexp (-(x : ℂ) / τ) * mS u W x =
+        aS u W * (∫ x in (0 : ℝ)..(1 / 2), cexp (-(x : ℂ) / τ) * Econv (u W, (x : ℂ))) +
+        aS u (-W) * ∫ x in (0 : ℝ)..(1 / 2), cexp (-(x : ℂ) / τ) * Econv (u (-W), (x : ℂ)) := by
+      have e : (∫ x in (0 : ℝ)..(1 / 2), cexp (-(x : ℂ) / τ) * mS u W x) =
+          ∫ x in (0 : ℝ)..(1 / 2), (aS u W * (cexp (-(x : ℂ) / τ) * Econv (u W, (x : ℂ))) +
             aS u (-W) * (cexp (-(x : ℂ) / τ) * Econv (u (-W), (x : ℂ)))) :=
         intervalIntegral.integral_congr fun x _ ↦ by simp only [mS]; ring
       rw [e, intervalIntegral.integral_add (i1.const_mul _) (i2.const_mul _),
@@ -406,7 +433,7 @@ lemma norm_epsL_le (hu : HypL u R) {r : ℝ} (hr : 0 < r) (hrR : r < R) :
       ‖epsL u ((t : ℂ) * (1 + σ * I)) r‖ ≤
         C * Real.exp (-(r ^ 2 / 2 * (1 / (t * (1 + σ ^ 2))))) := by
   have hs1 := sg_le_one hu hr hrR
-  have hc : ContinuousOn (fun p : ℝ × ℝ ↦ mS u p.1 p.2) (Icc 0 r ×ˢ Icc 0 1) := by
+  have hc : ContinuousOn (fun p : ℝ × ℝ ↦ mS u p.1 p.2) (Icc 0 r ×ˢ Icc 0 (1 / 2)) := by
     rintro p ⟨⟨h1, h2⟩, ⟨h3, h4⟩⟩
     refine (continuousAt_mS' hu (f := fun p : ℝ × ℝ ↦ (p.1 : ℂ))
       (g := fun p : ℝ × ℝ ↦ (p.2 : ℂ)) (by fun_prop) (by fun_prop)
@@ -425,12 +452,12 @@ lemma norm_epsL_le (hu : HypL u R) {r : ℝ} (hr : 0 < r) (hrR : r < R) :
     rw [uIoc_of_le hr.le] at hW
     have hW0 := hW.1.le
     have hX0 : 0 ≤ r ^ 2 / 2 - W ^ 2 / 2 := by linarith [W_sq_le' hW0 hW.2]
-    have hX1 : r ^ 2 / 2 - W ^ 2 / 2 ≤ 1 := by nlinarith [sq_nonneg W]
+    have hX1 : r ^ 2 / 2 - W ^ 2 / 2 ≤ 1 / 2 := by nlinarith [sq_nonneg W]
     rw [norm_mul, V210.norm_gauss_W t σ W ht, ← hκ]
     have hF : ‖FarL u τ r W‖ ≤ Mm * Real.exp (-κ * (r ^ 2 / 2 - W ^ 2 / 2)) * 1 := by
       rw [FarL]
       have h := intervalIntegral.norm_integral_le_of_norm_le_const (a := r ^ 2 / 2 - W ^ 2 / 2)
-        (b := 1) (C := Mm * Real.exp (-κ * (r ^ 2 / 2 - W ^ 2 / 2)))
+        (b := 1 / 2) (C := Mm * Real.exp (-κ * (r ^ 2 / 2 - W ^ 2 / 2)))
         (f := fun x : ℝ ↦ cexp (-(x : ℂ) / τ) * mS u W x) ?_
       · refine h.trans ?_
         gcongr
@@ -525,7 +552,7 @@ lemma mem_VgL (hu : HypL u R) {w : ℂ} (hw : w ∈ ball (0 : ℂ) R) {y : ℝ}
     rw [mem_ball_zero_iff, hny]; nlinarith [norm_nonneg w, hy.1, hy.2]
   have hs' := neg_mem_ball hs
   have hR1 := hu.le1
-  have hx : ‖(1 - (y : ℂ) ^ 2) * w ^ 2 / 2‖ ≤ 1 := by
+  have hx : ‖(1 - (y : ℂ) ^ 2) * w ^ 2 / 2‖ ≤ 1 / 2 := by
     rw [show (1 - (y : ℂ) ^ 2) = ((1 - y ^ 2 : ℝ) : ℂ) by push_cast; ring, norm_div, norm_mul,
       Complex.norm_real, Real.norm_of_nonneg (by nlinarith [hy.1, hy.2]), norm_pow]
     simp only [RCLike.norm_ofNat]

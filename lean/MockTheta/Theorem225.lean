@@ -757,7 +757,7 @@ lemma BX_κ₁ : 0.0188 ≤ min saddleX.κL BX.s1 := by
   obtain ⟨h1, h2⟩ := saddleX_rr
   have hs : BX.s1 = saddleX.rr ^ 2 / 2 := rfl
   have hd : saddleX.d = 0.35 := rfl
-  refine le_min ?_ (by rw [hs]; nlinarith)
+  refine le_min (le_trans ?_ saddleX.κL_ge) (by rw [hs]; nlinarith)
   refine le_min (le_min ?_ (by norm_num)) (by nlinarith)
   rw [hd]; norm_num
 
