@@ -651,10 +651,10 @@ None at the moment.
 
 ## v196 Lemma P208
 
-- **Lean:** `MockTheta.ZS.lemmaP208_i` (part "i"), `MockTheta.ZS.lemmaP208_ii2` (part "ii"), `lean/MockTheta/Corollary57.lean`; status proved since commit `149e506`, but see the verdict. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Lean:** `MockTheta.ZS.lemmaP208_i` (part "i"), `MockTheta.ZS.lemmaP208_ii2` (part "ii"), `lean/MockTheta/Corollary57.lean`; status partial: (ii) is tagged "ii, d_k power series" since commit `13097e8`. (Reviewed 16 Dec 2026, commit `0d25b92`.)
 - **Statement:** (i) Σ_{N>k} Q^{(k+1)N}(Q^{N+1})∞ = Q^{k(k+1)}Σ_{n≥k} Q^{n+1}(Q)_n[n; k]; (ii) the exchanged double sum in base p = Q² for any sequence d_k = c_{k+1}p^{k(k+1)} of power series.
 - **Scope:** K[[s]], any field; both sides as one `HasSum` value. (ii) is stated for the d_k that are power series, which covers the uses in v196 (Theorem 206 (a), (c)) but not a c_m with c_m·p^{mN} a Laurent series for small N.
-- **Verdict:** matches (i); (ii) matches for the sequences d_k that are power series, which is all that v196 uses. The tag of `lemmaP208_ii2` is the bare "ii", so the generator now reports the lemma as proved; a qualified tag ("ii, d_k power series") would keep it partial, which is the accurate status.
+- **Verdict:** matches (i); (ii) matches for the sequences d_k that are power series, which is all that v196 uses. Tagged accordingly since commit `13097e8`, so the status is partial.
 
 ## v196 Lemma P209
 
@@ -1176,10 +1176,10 @@ None at the moment.
 
 ## v211 Lemma P247
 
-- **Lean:** `MockTheta.V211.lemmaP247_a` (part "a"), `MockTheta.V211.lemmaP247_b` (part "b"), `lean/MockTheta/MinusP247.lean`; status proved since commit `149e506`, but see the verdict. (Reviewed 18 Dec 2026, commit `c369582`.)
+- **Lean:** `MockTheta.V211.lemmaP247_a` (part "a"), `MockTheta.V211.lemmaP247_b` (part "b"), `lean/MockTheta/MinusP247.lean`; status partial: tagged "a, soft" and "b, soft" since commit `13097e8`. (Reviewed 18 Dec 2026, commit `c369582`.)
 - **Statement:** (a) soft: for the 𝔟_i of Lemma P246 (b) (soft), (2/√3)^{1/2}b_j equals the j-th coefficient of (2π)^{−1/2}e^{τ/8}Σ𝔟_{i,j}Γ(j + ½)τ^j, and |b_j| ≤ K·j!·ρ^{−j}. (b) soft: |g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} b_jτ^j| ≤ C t^{−2}|e^{A₁/τ}|(e^{−κ₁ϰ} + J·𝔐_J(ϰ)) for 0 < t ≤ t₀, 0 ≤ σ ≤ √15, J ≥ 1.
 - **Scope:** The radius ρ is not explicit (the text: ρ_i = 0.28); t^{−2} for the text's t^{−C}; κ₁ = min(κ₀, σ₁) for the text's κ₀; 𝔐_J as in v210. b_j are the coefficients of Lemma P192 (a) of v190 as formalised.
-- **Verdict:** matches, soft form (constants and ρ not explicit). The two tags are the bare "a" and "b", so the generator now reports the lemma as proved; tags such as "a, soft" and "b, soft" would keep it partial, which is the accurate status.
+- **Verdict:** matches, soft form (constants and ρ not explicit). Tagged accordingly since commit `13097e8`, so the status is partial.
 
 ## v211 Theorem 222
 
@@ -1328,3 +1328,44 @@ None at the moment.
 - **Scope:** with (b; Q)_M = Q^{−1}(Q − a)(a; Q)_{M−1} and (Q^{m−2M}; Q)_M = (Q; Q)_{m−M−1}/(Q; Q)_{m−2M−1} this is v239's r_m of (b), multiplied by (aQ^M; Q)_{m−M} so that it is a statement about polynomials (the division is made where it is used). The proof is by a q-difference equation in b, not by q-Pfaff–Saalschütz. Part (a) is stated over any field where the denominators do not vanish, which contains v239's setting ℚ(a, Q). The coefficients m ≤ M (which define P_M) need no statement of their own.
 - **Verdict:** matches (parts (a) and (b)).
 
+## v240 Lemma P323
+
+- **Lean:** `MockTheta.V239.Hser_func` (part "a, the q-difference equation") and `rH_eq` (part "a"), `lean/MockTheta/IrrMockPade.lean`; `natDegree_AH_le` (part "b1, degrees"), `lean/MockTheta/IrrMockDegree.lean`; `irr_of_H` (part "b1"), `lean/MockTheta/IrrMockThm.lean`; `lemmaP323b` (part "b"), `lean/MockTheta/IrrMockThm255.lean`; `AH_BH_eq_zero_quasi` (part "b2"), `lean/MockTheta/IrrMockB2.lean`. (Reviewed 20 Dec 2026, commits `559d4e7`, `568951c`, `7ec699f`.)
+- **Statement:** (a) over any commutative ring, (1 − z)H_u(z; Q) = 1 − uzH_u(Qz; Q) as formal power series, and for m > M the coefficient r_m = Σ_{j≤M} e_j (u; Q)_{m−j} of z^m in Q_M H_u is 0 for m ≤ 2M and u^M Q^{M²}(Q^{m−2M}; Q)_M (u; Q)_{m−M} for m ≥ 2M + 1, with e_j = (−1)^j Q^{C(j,2)}[M; j]_Q (uQ^{M+1−j}; Q)_j and p_m = Σ_{j≤m} e_j (u; Q)_{m−j} as in v240. (b) `lemmaP323b`, at Q = q², u₀ = ±q^{u_p}, z₀ = ±q^{z_p}, u_p, z_p ∈ {1, 2}, M ≥ 1: deg A_{M,M}, deg B_{M,M} ≤ D(M) = 5M² + (2u_p + 2z_p − 1)M; for every real x ∈ (0, ½], B ξ − A = W_M R_M(q^{2M}z₀) at q = x with |B| ≤ 4096(M + 1) and x^{E(M)}/64 ≤ |W_M R_M| ≤ 64x^{E(M)}, E(M) = 7M² + (2u_p + 3z_p + 1)M + z_p; and Φ_d^{⌊M/p⌋} divides A_{M,M} and B_{M,M} whenever d | 2p and Φ_d | (z₀; q²)_p. `AH_BH_eq_zero_quasi` is (b2) over any commutative ring (ε^N = 0, ε | Q^p − 1, ε | (z₀; Q)_p, u, z₀ units ⇒ A = B = 0 for N ≤ ⌊M/p⌋), of which the ℤ[q] statement is the case ℤ[q]/(Φ_d^N).
+- **Scope:** W, U, V, A, B are those of v240 (W_{i+1} = u₀q^{2i}z₀W_i, U_{i+1} = W_i − (1 − q^{2i}z₀)U_i, V_{i+1} = −(1 − q^{2i}z₀)V_i). The sizes of (b1) are stated with explicit constants, uniformly in x ∈ (0, ½], which is stronger than O_b(M) and Θ_b(b^{−E}) at x = 1/b. `irr_of_H` is the assembly of the irrationality criterion for ξ = H_{u₀}(z₀; q²) with a given family of monic divisors; it is a consequence of (b1) and Lemma P321 (c) of v239, not a statement of the lemma, so its tag "b1" is generous but harmless (the part is carried by `lemmaP323b` and `natDegree_AH_le`).
+- **Verdict:** matches ((a), (b1), (b2)).
+
+## v240 Lemma P324
+
+- **Lean:** `MockTheta.V239.g0s_dvd_eA` and `g0s_dvd_pA`, `lean/MockTheta/IrrMaassSharp.lean`. (Reviewed 20 Dec 2026, commit `bb0a23f`.)
+- **Statement:** for s ∈ {3, 4}, the sharp window divisor g_M^{(0,♯)} = ∏_{1≤p≤M, p ≡ s (mod 2)} Φ_{2p}^{n₀^♯(p)}, n₀^♯(p) = max(⌊M/p⌋, ⌊2M/p⌋ − 1), divides every e_j (j ≤ M) and every p_m (m ≤ M) of the Padé approximant at Q = X², a = −X^s, in ℤ[X].
+- **Scope:** the divisor is v240's (odd r ≤ M for s = 3, even e with 2 ≤ e ≤ M for s = 4). The consequences "hence divides B_{M,M} and A_{M,M}" and "coprime to g_M^{(1)}" are not stated as separate declarations; they are immediate (B, A are combinations of the e_j, p_m with polynomial coefficients; even against odd cyclotomic indices) and are used inside the proof of Theorem 257.
+- **Verdict:** matches.
+
+## v240 Theorem 255
+
+- **Lean:** `MockTheta.V239.theorem255`, `lean/MockTheta/IrrMockThm255.lean`. (Reviewed 20 Dec 2026, commit `7ec699f`.)
+- **Statement:** for every integer b ≥ 2, the six values ψ(±1/b), φ(±1/b), ν(±1/b) are irrational with μ ≤ 3, where ψ(q) = Σ_{n≥1} q^{n²}/(q; q²)_n, φ(q) = Σ_{n≥0} q^{n²}/(−q²; q²)_n, ν(q) = Σ_{n≥0} q^{n(n+1)}/(−q; q²)_{n+1} (`psi3`, `phi3`, `nu3` in `IrrMockDefs.lean`, real tsums), and μ in the sense of `IrrExpLe`.
+- **Scope:** the definitions are those of v240 §1; b ≥ 2 as in v240 (the bases q = ±1/b are both covered, as the theorem states). Since irrationality is part of the conclusion, a non-summable tsum could not satisfy it.
+- **Verdict:** matches.
+
+## v240 Theorem 256
+
+- **Lean:** `MockTheta.V239.theorem256`, `lean/MockTheta/IrrMockThm.lean`. (Reviewed 20 Dec 2026, commit `568951c`.)
+- **Statement:** for every integer b ≥ 2, Ψ₃(1/b) = Σ_{k≥0} (−1)^k (b^{−k(3k+2)} + b^{−(k+1)(3k+1)}) (`Psi3`) is irrational and μ(Ψ₃(1/b)) ≤ 7/3.
+- **Scope:** the first of v240's three forms of Ψ₃ is the definition; the other two are used in the proof. As in v240.
+- **Verdict:** matches.
+
+## v240 Theorem 257
+
+- **Lean:** `MockTheta.V239.theorem257`, `lean/MockTheta/IrrMaassSharpThm.lean`. (Reviewed 20 Dec 2026, commit `bb0a23f`.)
+- **Statement:** for every integer b ≥ 2, W₂(1/b) and L(1/b) (`W2s`, `Ls`, as in Theorem 254 of v239) are irrational with μ ≤ 18π²/(7(π² − 6)) = 6.5585….
+- **Scope:** as in v240; the improvement 6.5038… of v243 (Theorem 261, κ ≠ 1) is not formalised.
+- **Verdict:** matches.
+
+## v243 Lemma P328
+
+- **Lean:** `MockTheta.V239.lemmaP328a2` (part "a2"), `lean/MockTheta/IrrV243.lean`; status partial. (Reviewed 20 Dec 2026, commit `dabde84`.)
+- **Statement:** (a2) for every integer b with |b| ≥ 2 there is C > 0 with |log_{|b|}|Φ_d(b)| − φ(d)| ≤ C for every d ≥ 1.
+- **Scope:** (a2) as in v243. (a1) (the criterion over ℤ[ω₃]), (b), (b1), (b2) and (c) are not formalised.
+- **Verdict:** matches (part (a2)).
