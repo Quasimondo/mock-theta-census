@@ -475,6 +475,26 @@ except FileNotFoundError:
 # theorems are proved"). 'stated': the draft's theorem is this result; 'used': in the dependency closure (deps only,
 # not guessed links) of a stated result. Keep in step with the drafts when they change (Claude Opus, 16 Dec 2026).
 DRAFTS = [
+    # The three full papers on Hexagon (added by Claude Fable 5.2, 20 Dec 2026, at Mario's remark that the filter was behind).
+    # 'stated' uses the labels of the papers; the concordances are tools/paper_irrationality.py (LABELS), tools/paper_g3.py (LABELS)
+    # and papers/blr-negative-coefficients-k1/README.md. selfcontained=True: the paper proves everything it states, so no
+    # 'used' results are derived for it (the references between addenda would mark the earlier analytic proof of the BLR
+    # identity, over 200 results, as used by the k = 1 paper, which is proved by power series alone).
+    dict(key='paper-irr', selfcontained=True, file='papers/irrationality-exponents/main.pdf', title='PAPER: Irrationality exponents (published, hexagon:2612.04450)', stated={
+        'Theorem 2.3': ['Theorem 252'], 'Theorem 2.4': ['Theorem 253'], 'Proposition 3.2': ['Theorem 254'],
+        'Theorem 4.2': ['Theorem 255'], 'Theorem 4.3': ['Theorem 256'], 'Proposition 4.5': ['Theorem 257'],
+        'Theorem 5.2': ['Theorem 261'], 'Theorem 5.3': ['Theorem 262'], 'Corollary 5.4': ['Corollary 105'],
+        'Lemmas 2.1, 2.2, 3.1, 4.1, 4.4, 5.1': ['Lemma P320', 'Lemma P321', 'Lemma P322', 'Lemma P323', 'Lemma P324', 'Lemma P328']}),
+    dict(key='paper-blr1', selfcontained=True, file='papers/blr-negative-coefficients-k1/main.pdf', title='PAPER: BLR negative coefficients, k = 1 (in review, hexagon:2612.04997)', stated={
+        'Theorem 1.1': ['Theorem 213'],   # not Theorem 103: that is the earlier proof through period functions, which the paper does not use
+        'Theorem 1.3': ['Theorem 144', 'Theorem 212'],
+        'Theorem 1.5': ['Theorem 273', 'Corollary 113'],
+        'Theorem 1.6': ['Theorem 275', 'Lemma P339'],
+        'Sections 3 to 7 (lemmas)': ['Lemma P123', 'Lemma P126', 'Lemma P127', 'Lemma P128', 'Lemma P129', 'Lemma P130', 'Lemma P207', 'Lemma P214', 'Lemma P215', 'Lemma P216', 'Lemma P217', 'Lemma P218']}),
+    dict(key='paper-g3', selfcontained=True, file='papers/g3-radial-limits/main.pdf', title='PAPER: Radial limits of g_3 (in review, hexagon:2612.05061)', stated={
+        'Theorem A': ['Theorem 251', 'Corollary 103', 'Lemma P319'],
+        'Theorem B': ['Theorem 260', 'Corollary 104', 'Lemma P326', 'Lemma P327'],
+        'Theorem C': ['Lemma P317', 'Lemma P318', 'Theorem 250', 'Corollary 102']}),
     dict(key='blr', file='docs/draft-blr-negative-coefficients-v9.md', title='Negative coefficients of the BLR forms (draft v9)', stated={
         'Theorem A': ['Theorem 113', 'Corollary 9'],
         'Theorem B': ['Corollary 29', 'Theorem 213'],
@@ -510,6 +530,7 @@ for D in DRAFTS:
         for i in ids:
             if i not in nodes: print(D['file'] + ': no result', repr(i), 'in the map'); continue
             seen[i] = ('stated', lab); stack.append(i)
+    if D.get('selfcontained'): stack = []
     while stack:
         for d in nodes[stack.pop()]['deps']:
             if d in nodes and d not in seen: seen[d] = ('used', None); stack.append(d)
