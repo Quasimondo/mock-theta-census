@@ -414,7 +414,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      241: 'The z-family, roots of unity',
                      242: 'The z-family, roots of unity',                          # g_3 at the boundary cusps
                      243: 'The Maass forms of BLR, k = 1',                         # irrationality exponents continued
-                     244: 'The Maass forms of BLR, k = 1'}                         # Observation M98 proved
+                     244: 'The Maass forms of BLR, k = 1',                         # Observation M98 proved
+                     245: 'The Maass forms of BLR, k = 1'}                         # tenth-order phi_10, psi_10 mod 4 and mod 8
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

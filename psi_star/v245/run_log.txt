@@ -1,0 +1,10 @@
+Check 1 PASSED (Lemma P332: S_r symbolic r<=10, both Bailey pairs n<=14 to q^199, and exact Hecke-Rogers + f_{2,3,2} to q^2399, 0 mismatches) [0.75s]
+Check 2 PASSED (Theorem 264 & Corollary 107: 88 square + 4711 non-square indices for phi_10 & psi_10 up to n<2400, plus 1339 prime-divisibility cases, 0 mismatches) [0.01s]
+Check 3 PASSED (Theorem 265: all 10 exact 8-dissection product identities verified to K=300 terms [q^2399, > 5.5x Sturm bound B=54], 0 mismatches) [0.05s]
+Check 4 PASSED (Theorem 265 modularity: Theta_phi_hat & Theta_psi_hat on Gamma_0(20) [max err 1.41e-23], and all 10 weight-9/2 forms on Gamma_0(40) cap {d == +-1 mod 5} [max err 8.52e-22]) [2.27s]
+Check 5 PASSED (Corollary 108: all mod-8 congruences & linear families verified to n<2400, 0 mismatches) [0.00s]
+Check 6 PASSED (Lemma P333: exact rational identity for all 600 values D<=6000 [Sturm bound D<=120]; E_2^{chi_5,1} err 5.33e-23, G_5 on Gamma_0(80) err 5.81e-21) [0.35s]
+Check 7 PASSED (Theorem 266: mod-8 Hurwitz+Eisenstein+Maass congruence verified on 299 genuine mock points [D==7 mod 8] and 300 modular points [D==3 mod 8] up to n<1200, 0 mismatches) [0.00s]
+Check 8 PASSED (Observation M101: Q(sqrt(10)) Hecke-Rogers for theta_4*phi_{10,even} & theta_4*psi_{10,even} to M=1000 [q^1999], plus odd-j Hurwitz parity identity on 300 values D<=6000, 0 mismatches) [0.01s]
+
+ALL 8 CHECKS PASSED in 3.46s.
