@@ -1,0 +1,24 @@
+=== Check 1: Lemma P340 (two-variable congruences for u_{-kappa} & pi_kappa(1; q) = pi_kappa) ===
+  PASS: Lemma P340 verified (2-var congruence 0 <= kappa <= 6, M <= 6; pi_kappa(1; q) = pi_kappa to kappa=12; exact finite boundary terms).
+=== Check 2: Theorem 276 (u_{-kappa} Habiro congruences & factor-1 / factor-2 radial limits) ===
+  m=1 (t=0.005): max rel err of 2 u_{-kappa} vs 2 G_kappa (kappa=0..4) = 0.00519; max err at x=0.5 (kappa=0..2, factor 1) = 0.0193
+  m=2 (t=0.005): max rel err of 2 u_{-kappa} vs 2 G_kappa (kappa=0..4) = 0.0693; max err at x=0.5 (kappa=0..2, factor 1) = 0.018
+  m=3 (t=0.005): max rel err of 2 u_{-kappa} vs 2 G_kappa (kappa=0..4) = 0.131; max err at x=0.5 (kappa=0..2, factor 1) = 0.0286
+  PASS: Theorem 276 verified (Habiro congruences kappa <= 8, M <= 12; radial limits factor 1 for |x|<1 and factor 2 at x=1).
+=== Check 3: Lemma P341 (two-variable Cohen/KZ congruences, exact quotient, & finite-product bound) ===
+  PASS: Two-variable Cohen/KZ & exact Cohen quotient verified (M <= 8, KZ M <= 16);
+        Finite-product bound verified at 8980 points (max ratio 1.3534e-01 <= 1); factor-1 limits of sigma, sigma*, U(-1) confirmed.
+=== Check 4: Theorem 277 (second-family lattice sequence V_{-kappa} mod (q^2; q^2)_M & factor-1 radial limits) ===
+  m=1: max |V_{-kappa}(zeta e^-t) - F_{-kappa}(zeta)| (kappa=0..4): t=0.01 -> 2.198e-02, t=0.002 -> 4.073e-03
+  m=2: max |V_{-kappa}(zeta e^-t) - F_{-kappa}(zeta)| (kappa=0..4): t=0.01 -> 2.198e-02, t=0.002 -> 4.073e-03
+  m=3: max |V_{-kappa}(zeta e^-t) - F_{-kappa}(zeta)| (kappa=0..4): t=0.01 -> 1.884e+00, t=0.002 -> 2.298e-01
+  m=4: max |V_{-kappa}(zeta e^-t) - F_{-kappa}(zeta)| (kappa=0..4): t=0.01 -> 3.402e-01, t=0.002 -> 5.294e-02
+  PASS: Theorem 277 verified (mod (q^2; q^2)_M for kappa <= 8, M <= 8; factor-1 radial limits confirmed).
+=== Check 5: Theorem 278 (1) (BLR first family F_1, F_3 for k = 2, 3 mod (q)_M) ===
+  PASS: k=2 (all ell=1..2, 1 <= M <= 5): exact (q)_c divisibility and Habiro congruences for both F_1 and F_3.
+  PASS: k=3 (all ell=1..3, 1 <= M <= 4): exact (q)_c divisibility and Habiro congruences for both F_1 and F_3.
+=== Check 6: Theorem 278 (2) (BLR second family F_2, F_4 for k = 2, 3 mod (q^2; q^2)_M) ===
+  PASS: k=2 (all ell=1..2, 1 <= M <= 4): exact (q)_c divisibility and mod (q^2; q^2)_M congruences for both F_2 and F_4.
+  PASS: k=3 (all ell=1..3, 1 <= M <= 3): exact (q)_c divisibility and mod (q^2; q^2)_M congruences for both F_2 and F_4.
+
+ALL 6 CHECKS PASSED in 10.62s.
