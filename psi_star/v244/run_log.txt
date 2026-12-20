@@ -1,0 +1,9 @@
+Check 1 PASSED (Lemma P329: symbolic recurrences r<=12 + both Bailey pairs n<=10 to q^150) [9.75s]
+Check 2 PASSED (Lemma P329: all 4 exact Hecke-Rogers identities to q^1000, 0 mismatches) [0.02s]
+Check 3 PASSED (Lemma P330: exact rational identity for all 200 values D <= 2000 with D==3(4), (D/5)=+1; Sturm bound = 480) [0.02s]
+Check 4 PASSED (Lemma P330 modularity: H_hat err=6.42e-12, F_15 on Gamma_0(240) all 16 classes err=1.55e-19, proj on Gamma_0(1200) err=2.24e-8) [0.76s]
+Check 5 PASSED (Lemma P331: H(D - 15 y^2) in 2Z for all 1330 pairs with D <= 6000, D==11,59 mod 60, y odd) [0.06s]
+Check 6 PASSED (Theorem 263: exact pointwise sign identity on all 2133 lattice points D <= 60000) [0.00s]
+Check 7 PASSED (Theorem 263: end-to-end (M0) and (M1) for n <= 1000, 2001 values, 0 mismatches) [2.04s]
+
+ALL 7 CHECKS PASSED in 12.65s
