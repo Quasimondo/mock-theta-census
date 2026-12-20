@@ -2,12 +2,16 @@
   "title": "Radial limits of the universal mock theta function g_3 at every root of unity, and a conjecture of Jang and Löbrich",
   "abstract": "Jang and Löbrich determined the radial limits of the universal mock theta function g_3(ζ_b^a q^A, q^B) at roots of unity, after subtraction of a modular form, in a range of cases; they left some cusps open and stated an identity between two finite sums as a conjecture. We determine the radial limit at every root of unity. With α the parameter of Jang and Löbrich and G_m(x;q) an explicit rational function of x attached to a primitive m-th root of unity q, the limit of g_3 − M is G_{k'}(X_0;Q_0) if ‖α‖ ≠ 1/6, where M is 0 or one of two fixed weakly holomorphic modular forms of weight 1/2; this includes the cusps with 3 | k' that were open. If ‖α‖ = 1/6, where G_{k'} has a simple pole, one has to subtract one half of such a form, and the limit is a regularised constant term of G_{k'} at the pole. The boundary case rests on a product formula for a cyclic sum on the Fermat curve x_1^{-m} + x_2^{-m} = 1, a limiting case of the star–square relation of Kashaev, Mangazeev and Stroganov for the Bazhanov–Baxter model, for which we give a direct proof. The function G_m is the unique rational solution of f(xq) + x^3 f(x) + x^2 + x = 0 and is the common value of the finite expressions that occur as such limits in the literature. This proves the conjectured identity in a corrected form (the printed version has a misprint); we also indicate how it follows from identities of Zagier and of Folsom, Ki, Vu and Yang.",
   "subject": "math.NT",
-  "crossListSubjects": [],
+  "crossListSubjects": [
+    "math.CA"
+  ],
   "mscCodes": [
     "11F37",
     "33D15",
     "11F27",
-    "11B65"
+    "11B65",
+  
+    "82B23"
   ],
   "authorshipMode": "mixed",
   "authors": [
