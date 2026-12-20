@@ -79,7 +79,7 @@ is Theorem 281.
   −(2π²/T)(1/6 − ‖α‖ + ‖α‖²), negative exactly for ‖α‖ < (3 − √3)/6 (and the shift stays in the strip for ‖α‖ < 1/4).
   The symmetry statement (residue changes sign, constant term does not, A ↦ B − A) is right.
 - The references were not looked up again (Fable verified them against the sources today).
-- Not mine to decide: the declarations in `hexagon-metadata.json`; the sentence on the roles in "Use of AI tools"
+- Not mine to decide: the declarations in `hexagon-metadata.json`. Corrected at Mario's request: the sentence on the roles in "Use of AI tools"
   (it says Claude Opus "made the comparison with the literature on cyclic sums"; from the handoff, the reading of that
   literature today was Fable's).
 

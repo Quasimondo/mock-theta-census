@@ -36,7 +36,7 @@ We read \cite{KMS} from a scan. The program `anc/v253_kms.py` tests the formulas
 
 \section*{Use of AI tools}
 
-The proofs and the text of this paper were produced with AI systems: Gemini Neon (Google) found and wrote the proofs; Claude Opus 5.5 (Anthropic) checked them with separate programs and made the comparison with \cite[§4.4]{JL} and with the literature on cyclic sums; Claude Fable 5.2 (Anthropic) read the proofs of Sections 6 and 7, compared the paper with its sources and assembled it. The author directed the work. The proofs have not been checked by a human mathematician.
+The proofs and the text of this paper were produced with AI systems: Gemini Neon (Google) found and wrote the proofs; Claude Opus 5.5 (Anthropic) checked them with separate programs, made the comparison with \cite[§4.4]{JL} and proofread the paper; Claude Fable 5.2 (Anthropic) read the proofs of Sections 6 and 7, made the comparison with the literature on cyclic sums (Remark 8.2), compared the paper with its sources and assembled it. The author directed the work. The proofs have not been checked by a human mathematician.
 
 \begin{thebibliography}{99}
 \bibitem{AP} H. Au-Yang, J. H. H. Perk, The many faces of the chiral Potts model, Int. J. Mod. Phys. B 11 (1997), 11--26; arXiv:q-alg/9609003.
