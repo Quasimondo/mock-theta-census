@@ -1,0 +1,30 @@
+A. Lemma P332
+PASS P332: theta_4 phi_10 = Choi's double sum = the norm-cone sum, to q^4000
+PASS P332: theta_4 psi_10 = q * Choi's double sum = the norm-cone sum, to q^4000
+B. Theorem 264, Corollary 107
+PASS the mod-8 series agree with the exact ones to q^4000
+   mismatches: {'phi': 0, 'psi': 0}
+PASS Theorem 264: c(phi_10; n), c(psi_10; n) mod 4 as classified, all n <= 40000
+PASS Corollary 107 (1), (2): c = 0 mod 4 in all the stated cases, n <= 40000
+C. Theorem 265, Corollary 108
+PASS Theorem 265: all ten product identities (Phi_0,1,2,4,5 and Psi_2,3,4,6,7) exactly to q^1000 []
+PASS control: the components Phi_3, Phi_6, Phi_7, Psi_0, Psi_1, Psi_5 match none of the five product forms
+PASS Corollary 108 (1)-(4) as congruences mod 8 to q^5000; the zeros off the squares; the counts of (3) for k <= 1000 [True, True, True, True]
+D. Lemma P333
+PASS Lemma P333 exactly for all 20000 D = 3 (mod 4), (D/5) = +1, D <= 200000 (0 mismatches)
+PASS control: at (D/5) = -1 the same identity fails (400 of 500 D < 4000)
+E. Theorem 266, its parity steps, Observation M101 (2)
+PASS theta_4 f mod 8 agrees with the exact products to q^4000
+   mismatches: {'phi': 0, 'psi': 0}
+PASS Theorem 266 on all 10000 admissible n <= 40000 (D <= 200001)
+PASS proof of Theorem 266: H(D) odd <=> D = p^(4e+1)u^2 <=> #{(k, x)} odd, and H(D) + nh_5(D) even, on the same D
+PASS Observation M101 (2): the congruence also on n = 8k+2 (phi_10), 8k+4 (psi_10): 10000 values, 0 mismatches
+PASS Observation M101 (2): the Hurwitz parity identity for all 10000 D = 3 (mod 8), (D/5) = +1, D <= 200000
+F. Observation M101 (1)
+PASS Observation M101 (1): both Q(sqrt 10) identities exactly to q^1000
+PASS theta_4 f_even vanishes on m = 1, 2 (mod 4) (phi_10) and m = 2, 3 (mod 4) (psi_10), m <= 1000
+G. Consequences stated in Corollary 108 (1), (3), and the count identity in the proof of Theorem 266
+PASS Corollary 108: c = 0 mod 8 on 24n+8, 24n+18, on the nonresidue progressions for p <= 23, and in the inert-prime case of (3)
+PASS proof of Theorem 266: #{(k, x): 20k^2 - x^2 = D, 0 < x < 4k} = N_+(D) exactly for all D = 7 (mod 8), (D/5) = +1, D <= 200000
+
+19 / 19 checks passed
