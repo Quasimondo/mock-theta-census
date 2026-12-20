@@ -430,7 +430,7 @@ theorem irr_of_GA {b : ℤ} (hb : 2 ≤ b) {s : ℕ} (hs : s = 3 ∨ s = 4)
 /-- **Theorem 254** of v239: for every integer `b ≥ 2`, the `ℚ(√2)` Maass companions
 `W₂(1/b) = Σ_{n ≥ 1} (−1; q²)_n (−q)ⁿ/(q; q²)_n` and
 `L(1/b) = Σ_{n ≥ 0} (q²; q²)_n q^{n+1}/(−q²; q²)_{n+1}` (`q = 1/b`) are irrational, with
-irrationality exponent at most `54π²/(21π² − 134) = 3.5807…`.
+irrationality exponent at most `54π²/(21π² − 134) = 7.2747…`.
 
 [formalises: v239 Theorem 254]
 
