@@ -88,7 +88,7 @@ SECTIONS = [
     ("tex", "\\section{Two telescoping identities and the four expressions}"), ("seg", "238b"),
     ("tex", "\\section{The conjecture of Jang and L\\\"obrich}"), ("seg", "238c"),
     ("tex", "\\section{Radial limits for $\\|\\alpha\\|<\\frac16$}"), ("seg", "238d"),
-    ("tex", "\\section{A product formula on the Fermat curve}"), ("seg", "242a"),
+    ("tex", "\\section{A product formula on the Fermat curve}\n\nPart (a) of the following lemma is a degenerate case of the star--square relation of the Bazhanov--Baxter model \\cite[(A.19)]{SMS}; see Remark 8.3. The proof given here is direct."), ("seg", "242a"),
     ("tex", "\\section{The boundary case $\\|\\alpha\\|=\\frac16$}"), ("seg", "242b"), ("seg", "242c"),
     ("back", None),
 ]
