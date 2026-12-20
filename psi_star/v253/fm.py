@@ -7,6 +7,12 @@ Check 2: G_m(x;q) = q^(-1) x^(1-m)/(1-x^m-x^(-m)) * sum_{n<m} (x/q;1/q)_n (x/q)^
 Check 3: at x^m = 1: G_m(x;q) = -1/x + x^(-2)(1-x) F(x;1/q), F(w;q) = sum_{n<m} w^(n+1)(wq;q)_n
          (their Theorem 1.2), and = -1/x + x^(-2) sum_{j=1}^m (q/x;q)_{j-1}(x;q)_j q^j
          (first expression of Theorem A; their identity (1.2)).
+Check 4: Lovejoy's polynomial identity as quoted in Folsom-Metacarpa, arXiv:2507.03824v2, (2.11):
+         sum_{n<m} (b;q)_n z^n = b^(m-1) sum_{n<m} (b;q)_n (q/z;q)_n (z/b)^n q^(-n^2-n), random b, z.
+Check 5: its case (q -> 1/q, b = x/q, z = x): sum_{n<m} x^(n+1)(x/q;1/q)_n = x^m/(1-x) * sum_{j=1}^m (q/x;q)_{j-1}(x;q)_j q^j
+         (fourth expression = first expression of Theorem A, for general x).
+Check 6: its case (q -> 1/q, b = z = 1/x) with (3.2) of FM: sum_{n<m} q^n (x;q)_n (q/x;q)_n = Delta_m(x) * sum_{j=1}^m q^(j(j-1))/((x;q)_j (q/x;q)_j)
+         (third expression = second expression, for general x).
 40 digits; all primitive m-th roots q for m <= 12; random x with a fixed seed. Written by Claude Fable 5.2, 20 Dec 2026.
 """
 import random
@@ -55,7 +61,30 @@ for m in range(1, 13):
             x = exp(2j * pi * mpf(a) / m)
             g = G(m, h, x)
             w3 = max(w3, abs(g - (-1 / x + (1 - x) * kz(m, h, x) / x ** 2)), abs(g - first(m, h, x))); n3 += 1
+def poch(a, h, m, n, e=1):
+    p = mpf(1)
+    for i in range(n): p *= 1 - a * root(h, m, e * i)
+    return p
+w4 = w5 = w6 = mpf(0); n4 = 0
+for m in range(1, 13):
+    for h in range(1, m + 1):
+        if gcd(h, m) != 1: continue
+        for _ in range(3):
+            b_ = mpc(random.uniform(-1.3, 1.3), random.uniform(-1.3, 1.3)); z = mpc(random.uniform(-1.3, 1.3), random.uniform(-1.3, 1.3))
+            q = root(h, m)
+            L = sum(poch(b_, h, m, n) * z ** n for n in range(m))
+            R = b_ ** (m - 1) * sum(poch(b_, h, m, n) * poch(q / z, h, m, n) * (z / b_) ** n * root(h, m, -n * n - n) for n in range(m))
+            w4 = max(w4, abs(L - R) / max(1, abs(L)))
+            x = z
+            S1 = sum(poch(q / x, h, m, j - 1) * poch(x, h, m, j) * root(h, m, j) for j in range(1, m + 1))
+            w5 = max(w5, abs(kz(m, h, x) - x ** m * S1 / (1 - x)) / max(1, abs(S1)))
+            S3 = sum(root(h, m, n) * poch(x, h, m, n) * poch(q / x, h, m, n) for n in range(m))
+            g3t = sum(root(h, m, j * (j - 1)) / (poch(x, h, m, j) * poch(q / x, h, m, j)) for j in range(1, m + 1))
+            w6 = max(w6, abs(S3 - (1 - x ** m) * (1 - x ** (-m)) * g3t) / max(1, abs(S3))); n4 += 1
 ok = lambda w: "PASS" if w < mpf(10) ** (-30) else "FAIL"
 print("Check 1 (Proposition 3.1 of FM = G_m), %d points, largest deviation %s: %s" % (n1, mp.nstr(w1, 3), ok(w1)))
 print("Check 2 (equation (3.2) of FM), %d points, largest deviation %s: %s" % (n1, mp.nstr(w2, 3), ok(w2)))
 print("Check 3 (x^m = 1: Theorem 1.2 of FM and the first expression), %d points, largest deviation %s: %s" % (n3, mp.nstr(w3, 3), ok(w3)))
+print("Check 4 (Lovejoy's identity as quoted in arXiv:2507.03824v2, (2.11)), %d points, largest deviation %s: %s" % (n4, mp.nstr(w4, 3), ok(w4)))
+print("Check 5 (fourth expression = first expression, general x), %d points, largest deviation %s: %s" % (n4, mp.nstr(w5, 3), ok(w5)))
+print("Check 6 (third expression = second expression, general x), %d points, largest deviation %s: %s" % (n4, mp.nstr(w6, 3), ok(w6)))

@@ -32,7 +32,11 @@ The first expression at $x^m=1$ is the limit in \cite[Theorem 2.2]{JL}, the seco
 
 $$G_m(x;q)=-\frac1x-\frac{x^{-m-2}(1-x)}{1-x^m-x^{-m}}\sum_{n=0}^{m-1}x^{n+1}(x/q;1/q)_n$$
 
-(the two sides were compared numerically for $m\le12$, `anc/v253_fm.py`), and at $x^m=1$ their Theorem 1.2, with the identity (1.2) there, contains the equality of the first two expressions. New here, as far as we know, are the function $G_m$ with its shift equation and its closed formula, and the equality of the first expression with the other two for general $x$. The identity of \cite[Conjecture 2.8]{JL} is the equality of $G_{3k}$ with the first expression at $x^{3k}=1$ (Corollary 4.1). As printed in \cite{JL} (and in \cite[Conjecture II.11]{Ja}) it has $q$ where $q^j$ is meant, and in that form it holds for $k=1$ only; with $q^j$ it holds for all $k$.
+(the two sides were compared numerically for $m\le12$, `anc/v253_fm.py`). With it, the equalities among the three expressions of Theorem A, for general $x$, are consequences of one polynomial identity of Lovejoy for a primitive $m$-th root of unity $q$ \cite[(2.45)]{Lo}, which we know from its quotation in \cite[(2.11)]{FM2}:
+
+$$\sum_{n=0}^{m-1}(b;q)_nz^n=b^{m-1}\sum_{n=0}^{m-1}(b;q)_n(q/z;q)_n\,(z/b)^nq^{-n^2-n}.$$
+
+After $q\mapsto1/q$, the case $b=x/q$, $z=x$ turns the sum in the fourth expression into the sum in the first, and the case $b=z=1/x$ turns the sum in the third into the truncated sum in the second (this case is \cite[(3.2)]{FM}); both were checked numerically in the same program. So the equalities among these expressions are not new, and Section 3 gives another proof of them. What is new in Theorem A, as far as we know, is the function $G_m$ itself: its closed formula and its characterisation by the shift equation. The identity of \cite[Conjecture 2.8]{JL} is the equality of $G_{3k}$ with the first expression at $x^{3k}=1$ (Corollary 4.1). As printed in \cite{JL} (and in \cite[Conjecture II.11]{Ja}) it has $q$ where $q^j$ is meant, and in that form it holds for $k=1$ only; with $q^j$ it holds for all $k$.
 
 **Theorem B** (Theorem 5.2, with \cite[Theorem 2.5]{JL}). *Let $\varepsilon=(-1)^{hB'-1}$. If $\|\alpha\|<\frac16$, then*
 

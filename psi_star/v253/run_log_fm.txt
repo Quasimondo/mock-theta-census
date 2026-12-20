@@ -1,3 +1,6 @@
 Check 1 (Proposition 3.1 of FM = G_m), 138 points, largest deviation 5.67e-40: PASS
 Check 2 (equation (3.2) of FM), 138 points, largest deviation 3.98e-40: PASS
 Check 3 (x^m = 1: Theorem 1.2 of FM and the first expression), 375 points, largest deviation 2.01e-39: PASS
+Check 4 (Lovejoy's identity as quoted in arXiv:2507.03824v2, (2.11)), 138 points, largest deviation 2.21e-37: PASS
+Check 5 (fourth expression = first expression, general x), 138 points, largest deviation 3.96e-39: PASS
+Check 6 (third expression = second expression, general x), 138 points, largest deviation 1.05e-39: PASS
