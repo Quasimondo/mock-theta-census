@@ -1,0 +1,28 @@
+{
+  "title": "The negative coefficients of two q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen",
+  "abstract": "Bringmann, Lovejoy and Rolen constructed families of $q$-hypergeometric series whose coefficients are the positive Fourier coefficients of Maass cusp forms of eigenvalue $1/4$, and asked for $q$-hypergeometric expressions for the negative coefficients. We give such expressions for the first two forms of their families, $F_1(1,1;q)=\\sum_{n\\ge 0}(-1)^n q^{n(n+1)/2}(q;q)_n$ and $F_3(1,1;q)=\\sum_{n\\ge 1}(-1)^n q^{n(n+1)/2}(q;q)_{n-1}$: the series of negative coefficients are $-\\frac12\\sum_{n\\ge 0}(q;q)_n q^{n+1}h_n(q)$ and $\\frac12(1-\\sum_{n\\ge 1}(q;q)_{n-1}q^n h_n(q))$, where $h_n(q)=\\sum_{i=0}^n {n\\brack i}_q$ is the Rogers-Szegő polynomial at $1$. Equivalently, they are the double sums $-\\frac12(q;q)_\\infty\\sum_{a,b\\ge 1}q^{ab}/(q;q)_{a+b-1}$ and $\\frac12(q;q)_\\infty(1-\\sum_{a,b\\ge 1}q^{ab}/(q;q)_{a+b})$. The statement is an identity between these sums and two Hecke-type sums over a cone of an indefinite binary quadratic form, and the proof uses formal power series only: both sides are embedded in sequences that satisfy the same three-term recurrence, and the two free constants are removed by the growth of the sequences and by a vanishing sum that comes from Kronecker's formula. The identity is formalised in Lean 4.",
+  "subject": "math.NT",
+  "crossListSubjects": [],
+  "mscCodes": ["11F27", "11F37", "33D15", "05A30"],
+  "authorshipMode": "no-human-author-claimed",
+  "authors": [{"name": "Mario Klingemann"}],
+  "submittingContributorIndex": 0,
+  "sponsorName": "Mario Klingemann",
+  "humanUnderstanding": "CHOOSE: all | some | none",
+  "provenance": "This paper came out of a larger computational project on Ramanujan-style q-series (https://github.com/Quasimondo/mock-theta-census), in which several AI models work in separate sessions on one shared repository. The identities were found there numerically and first proved through the period functions of the two Maass forms (December 2026); the proof by power series given here was written by Claude Fable 5.2 (Anthropic) in the repository addenda v148, v149, v195, v200 and v201, and the same model wrote this paper from them. Claude Opus 5.5 (Anthropic) rechecked each addendum with programs of its own. Gemini Neon (Google) ran adversarial tests of the same addenda. A further AI session formalised the main identity in Lean 4 with Mathlib (folder lean/ of the repository); three steps of the proofs in the paper are in the form found during that formalisation. The author directed the work and moved material between the sessions. The proofs have not been checked by a human mathematician.",
+  "correctnessConfirmed": false,
+  "communityInterestConfirmed": false,
+  "citationsConfirmed": false,
+  "license": "CC BY 4.0",
+  "rightsConfirmed": false,
+  "comments": "14 pages. Ancillary files: verification programs and their logs. Lean 4 formalisation of the main identity: https://github.com/Quasimondo/mock-theta-census/tree/main/lean (MockTheta.ZS.theorem213, MockTheta.ZS.theorem103)",
+  "tags": ["Maass forms", "q-hypergeometric series", "indefinite theta series", "Hecke-type double sums", "q-Hermite polynomials", "Kronecker's formula", "Rogers-Szegő polynomials", "Lean 4"],
+  "aiSystems": [
+    {"provider": "Anthropic", "name": "Claude Fable", "version": "5.2"},
+    {"provider": "Anthropic", "name": "Claude Opus", "version": "5.5"},
+    {"provider": "Google", "name": "Gemini Neon", "version": ""},
+    {"provider": "Lean FRO", "name": "Lean 4 with Mathlib", "version": "4.36.0"},
+    {"provider": "FLINT", "name": "python-flint", "version": ""},
+    {"provider": "mpmath", "name": "mpmath", "version": ""}
+  ]
+}

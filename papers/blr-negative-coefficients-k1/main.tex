@@ -1,0 +1,618 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\setlist{leftmargin=2.2em}
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\qbin}[2]{\genfrac{[}{]}{0pt}{}{#1}{#2}}
+\newcommand{\CT}{\operatorname{CT}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\RR}{\mathcal{R}}
+\newcommand{\Qi}{(Q)_\infty}
+
+\title[Negative coefficients of two $q$-hypergeometric Maass forms]{The negative coefficients of two $q$-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{20 December 2026}
+\subjclass[2020]{Primary 11F27; Secondary 11F37, 33D15, 05A30}
+\keywords{Maass forms, $q$-hypergeometric series, indefinite theta series, Hecke-type double sums, $q$-Hermite polynomials, Kronecker's formula}
+
+\begin{document}
+
+\begin{abstract}
+Bringmann, Lovejoy and Rolen constructed families of $q$-hypergeometric series whose coefficients are the positive Fourier coefficients of Maass cusp forms of eigenvalue $1/4$, and asked for $q$-hypergeometric expressions for the negative coefficients. We give such expressions for the first two forms of their families, $F_1(1,1;q)=\sum_{n\ge0}(-1)^nq^{n(n+1)/2}(q;q)_n$ and $F_3(1,1;q)=\sum_{n\ge1}(-1)^nq^{n(n+1)/2}(q;q)_{n-1}$: the series of negative coefficients are
+\[
+-\tfrac12\sum_{n\ge0}(q;q)_n\,q^{n+1}h_n(q)\qquad\text{and}\qquad\tfrac12\Bigl(1-\sum_{n\ge1}(q;q)_{n-1}\,q^{n}h_n(q)\Bigr),
+\]
+where $h_n(q)=\sum_{i=0}^n\genfrac{[}{]}{0pt}{}{n}{i}_q$ is the Rogers--Szeg\H{o} polynomial at $1$. Equivalently, they are the double sums $-\tfrac12(q;q)_\infty\sum_{a,b\ge1}q^{ab}/(q;q)_{a+b-1}$ and $\tfrac12(q;q)_\infty\bigl(1-\sum_{a,b\ge1}q^{ab}/(q;q)_{a+b}\bigr)$. The statement is an identity between these sums and two Hecke-type sums over a cone of an indefinite binary quadratic form, and the proof uses formal power series only: both sides are embedded in sequences that satisfy the same three-term recurrence, and the two free constants are removed by the growth of the sequences and by a vanishing sum that comes from Kronecker's formula. The identity is formalised in Lean~4.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\subsection{The question}
+Andrews, Dyson and Hickerson \cite{ADH} and Cohen \cite{Co} showed that the coefficients of Ramanujan's series $\sigma(q)=\sum_{n\ge0}q^{n(n+1)/2}/(-q;q)_n$ and of its companion $\sigma^*(q)=2\sum_{n\ge1}(-1)^nq^{n^2}/(q;q^2)_n$ are the positive and the negative Fourier coefficients of one Maass form of eigenvalue $1/4$. Both halves are $q$-hypergeometric series, and they are related by $q\mapsto1/q$ at roots of unity. Bringmann, Lovejoy and Rolen \cite{BLR} constructed four families $F_j(k,\ell;q)$ of $q$-hypergeometric series with the same property for the positive coefficients: each is, up to a power of $q$, the series of positive coefficients of a Maass cusp form of eigenvalue $1/4$ \cite[Theorem 1.1]{BLR}. In the last section of their paper they ask for $q$-hypergeometric interpretations of the negative coefficients of these forms, and they report that the passage $q\mapsto1/q$, which works for $\sigma$, was not found to give them.
+
+This paper answers the question for the two forms with $k=\ell=1$ of the families $F_1$ and $F_3$,
+\begin{equation}\label{eq:F}
+F_1(q)=\sum_{n\ge0}(-1)^nq^{n(n+1)/2}(q;q)_n,\qquad F_3(q)=\sum_{n\ge1}(-1)^nq^{n(n+1)/2}(q;q)_{n-1}
+\end{equation}
+(for $k=1$ the polynomials $H_n(k,\ell;b;q)$ of \cite{BLR} are $1$).
+
+\subsection{The two forms and their cone sums}
+Let $\alpha\in\{1,3\}$. For $(n,\nu)\in\Z^2$ put $X=10n+\alpha$, $Y=6\nu+1$, and
+\begin{align}
+N^+_\alpha(q)&=\sum_{3|X|>5|Y|}(-1)^{n+\nu}\,q^{(3X^2-5Y^2-3\alpha^2+5)/120},\label{eq:Nplus}\\
+N^-_\alpha(Q)&=\sum_{|X|\le|Y|}w(X,Y)\,(-1)^{n+\nu}\,Q^{(5Y^2-3X^2+3\alpha^2-5)/120},\label{eq:Nminus}
+\end{align}
+where $w(X,Y)=\tfrac12$ if $|X|=|Y|$ and $w(X,Y)=1$ otherwise. All exponents are non-negative integers, and each exponent occurs finitely often, so $N^+_\alpha\in\Z[[q]]$ and $N^-_\alpha\in\tfrac12\Z[[Q]]$. We write
+\[
+P_1=N^-_3,\qquad P_3=N^-_1 ;
+\]
+their expansions begin $P_1=-\tfrac12Q-Q^2-\tfrac12Q^3-Q^4+\tfrac12Q^5-\dots$ and $P_3=\tfrac12-Q-\tfrac32Q^2-Q^3-Q^4-\tfrac12Q^6+\dots$.
+
+The series \eqref{eq:Nplus}, \eqref{eq:Nminus} are the two halves of the Fourier expansion of a Maass form. With $\tau=u+iv$, $e(x)=e^{2\pi ix}$, the Bessel function $K_0$ and $\mathcal{Q}(X,Y)=X^2/40-Y^2/24$, let
+\begin{equation}\label{eq:u}
+u_\alpha(\tau)=v^{1/2}\sum_{(n,\nu)\in\Z^2}\omega(X,Y)\,(-1)^{n+\nu}\,K_0\bigl(2\pi|\mathcal{Q}(X,Y)|v\bigr)\,e\bigl(\mathcal{Q}(X,Y)u\bigr),
+\end{equation}
+where $\omega(X,Y)=1$ if $3|X|>5|Y|$, $\omega(X,Y)=w(X,Y)$ if $|X|\le|Y|$, and $\omega(X,Y)=0$ otherwise. The terms with $\mathcal{Q}>0$ have the coefficients of $q^{c_\alpha}N^+_\alpha(q)$ and those with $\mathcal{Q}<0$ the coefficients of $Q^{-c_\alpha}N^-_\alpha(Q)$, where $c_\alpha=\alpha^2/40-1/24$ (so $c_3=11/60$, $c_1=-1/60$). In \cite{BLR} the forms are given as functions $\Phi_{a,b}$ of Zwegers \cite{Zw}; the description \eqref{eq:u} is what the definition of $\Phi_{a,b}$ gives for the parameters of \cite{BLR} at $k=\ell=1$, and
+\begin{equation}\label{eq:pos}
+N^+_3(q)=F_1(q),\qquad N^+_1(q)=-F_3(q)
+\end{equation}
+are the Hecke-type formulas for $F_1$, $F_3$ that \cite{BLR} obtain from Bailey pairs (see Remark \ref{rem:reading}). So the question of \cite{BLR} for these two forms is: find $q$-hypergeometric expressions for $P_1$ and $P_3$.
+
+\subsection{Results}
+Throughout, $Q$ is an indeterminate, $(x)_n=(x;Q)_n=\prod_{i=0}^{n-1}(1-xQ^i)$, $(x)_\infty=\prod_{i\ge0}(1-xQ^i)$, and $\qbin{n}{i}=(Q)_n/((Q)_i(Q)_{n-i})$ for $0\le i\le n$ (and $0$ otherwise). Let
+\[
+h_n=\sum_{i=0}^{n}\qbin{n}{i}\in\Z[Q],
+\]
+the Rogers--Szeg\H{o} polynomial at $1$ ($h_0=1$, $h_1=2$, $h_2=3+Q$).
+
+\begin{theorem}\label{thm:main}
+In $\Q[[Q]]$,
+\begin{align}
+P_1&=-\frac12\,\Qi\sum_{a,b\ge1}\frac{Q^{ab}}{(Q)_{a+b-1}}=-\frac12\sum_{n\ge0}(Q)_n\,Q^{n+1}\,h_n,\label{eq:P1}\\
+P_3&=\frac12\,\Qi\Bigl(1-\sum_{a,b\ge1}\frac{Q^{ab}}{(Q)_{a+b}}\Bigr)=\frac12\Bigl(1-\sum_{n\ge1}(Q)_{n-1}\,Q^{n}\,h_n\Bigr).\label{eq:P3}
+\end{align}
+\end{theorem}
+
+Compared with \eqref{eq:F}, the single sums on the right have the same factors $(Q)_n$ and $(Q)_{n-1}$, with $Q^{n+1}h_n$ and $Q^nh_n$ in the place of $(-1)^nq^{n(n+1)/2}$. Since $h_n=\sum_{i+j=n}(Q)_n/((Q)_i(Q)_j)$, they are the double sums $\sum_{i,j\ge0}(Q)_{i+j}^2Q^{i+j+1}/((Q)_i(Q)_j)$ and $\sum_{i+j\ge1}(Q)_{i+j-1}(Q)_{i+j}Q^{i+j}/((Q)_i(Q)_j)$.
+
+\begin{corollary}\label{cor:maass}
+Let $u_3$, $u_1$ be the functions \eqref{eq:u}. Their coefficients at the terms with $\mathcal{Q}>0$ are those of $q^{11/60}F_1(q)$ and $-q^{-1/60}F_3(q)$, and their coefficients at the terms with $\mathcal{Q}<0$ are those of
+\[
+-\frac12\,Q^{-11/60}\sum_{n\ge0}(Q)_n\,Q^{n+1}h_n\qquad\text{and}\qquad \frac12\,Q^{1/60}\Bigl(1-\sum_{n\ge1}(Q)_{n-1}\,Q^{n}h_n\Bigr).
+\]
+\end{corollary}
+
+Corollary \ref{cor:maass} is Theorem \ref{thm:main} together with \eqref{eq:pos}. That $u_3$ and $u_1$ are the Maass cusp forms of \cite[Theorem 1.1]{BLR} for $F_1(1,1;q)$ and $F_3(1,1;q)$ is the content of \cite{BLR} and \cite{Zw}; nothing in the proofs below depends on it.
+
+Theorem \ref{thm:main} is the case $\kappa=0,1$ of an identity for a whole sequence. Let $s=Q^{1/2}$, let $\RR=\Q[z,z^{-1}][[s]]$, and write $\CT$ for the constant term in $z$. In $\RR$ let
+\begin{gather*}
+\Theta(z)=\Qi\,(z^2)_\infty\,(z^{-2})_\infty,\qquad E(z)=\frac{1}{(sz)_\infty\,(s/z)_\infty},\qquad H_\kappa(z)=\sum_{m=0}^{\kappa}\qbin{\kappa}{m}z^{\kappa-2m},\\
+L(x)=\sum_{a,b\ge0}Q^{ab}x^{a+b+1}=\sum_{n\ge1}\gamma_nx^n,
+\end{gather*}
+with $\gamma_n=\sum_{b=0}^{n-1}Q^{b(n-1-b)}$; the $H_\kappa$ are the continuous $q$-Hermite polynomials in the variable $z+z^{-1}$. Define, for $\kappa\ge0$ and $j\in\Z$,
+\begin{equation}\label{eq:defs}
+y_\kappa=s^{\kappa}\,\CT\bigl[\Theta(z)\,E(z)\,H_\kappa(z)\,L(sz)\bigr],\qquad A_j=\sum_{N\ge0}(Q^{N+1})_\infty\,\Omega(N+j),
+\end{equation}
+where $\Omega(r)=Q^r\gamma_r$ and $\Omega(-r)=-\gamma_r$ for $r\ge0$ (with $\gamma_0=0$). So $A_0=\Qi\sum_{a,b\ge1}Q^{ab}/(Q)_{a+b-1}$ and $A_{-1}=\Qi\bigl(\sum_{a,b\ge1}Q^{ab}/(Q)_{a+b}-1\bigr)$.
+
+\begin{theorem}\label{thm:all}
+For every $\kappa\ge0$, $y_\kappa\in\Z[[Q]]$ and
+\[
+y_\kappa=-Q^{\kappa}A_{-\kappa}.
+\]
+Moreover $y_0=2P_1$ and $y_1=2Q\,P_3$.
+\end{theorem}
+
+\subsection{The proof in outline}
+The proof has four steps, and each is an identity or an estimate of orders in $\Q[[Q]]$.
+
+(1) \emph{The cone sums are constant terms} (Section \ref{sec:start}). $\Theta E$ is a product of two theta series, and $\CT[\Theta E\,z^N]$ is a single monomial or a difference of two. Folding the quadrant $a,b\ge0$ of $L$ along its diagonal gives the cone of $P_1$ for $H_0$ and that of $P_3$ for $H_1$: $y_0=2P_1$, $y_1=2QP_3$.
+
+(2) \emph{One recurrence for both sequences} (Sections \ref{sec:double}, \ref{sec:rec}). Both $y_\kappa$ and $a_\kappa=-Q^\kappa A_{-\kappa}$ satisfy $X_{\kappa+2}=Q^{\kappa+2}(X_\kappa+2)+Q\,X_{\kappa+1}$. For $A_j$ this is summation by parts. For $y_\kappa$ it comes from $\gamma_{n+2}=Q^n\gamma_n+2$: the moments of $L(sz)$ against $\Theta$ alone satisfy a recurrence with two terms, and the $q$-Mehler formula carries it over to the weight $\Theta E$.
+
+(3) \emph{Two conditions} (Sections \ref{sec:size}, \ref{sec:kron}). The difference $d_\kappa=y_\kappa-a_\kappa$ is a solution of the homogeneous recurrence, a space of dimension two. First, $Q^{-\kappa}y_\kappa$ and $Q^{-\kappa}a_\kappa$ both equal $2\kappa-1-2\cD+O(Q^{\kappa-1})$ with $\cD=\sum_{n\ge1}Q^n/(1-Q^n)$. Second, $\sum_\kappa y_\kappa/(Q)_\kappa=0=\sum_\kappa a_\kappa/(Q)_\kappa$: for $a_\kappa$ by an antisymmetry, for $y_\kappa$ because the generating function of the $H_\kappa$ turns the weight into $\Theta E^2$, which by Kronecker's formula is $(z^{-1}-z)$ times the odd part of a Lambert series.
+
+(4) \emph{The determinant} (Section \ref{sec:proof}). The two conditions are independent: their determinant is a power series with constant term $-1$.
+
+One condition alone does not suffice: the homogeneous recurrence has a solution of order $\kappa(\kappa-1)/2$ in $Q$, which the size at large $\kappa$ does not see (Remark \ref{rem:recessive}).
+
+\subsection{Related work}
+For $\sigma$ and $\sigma^*$ the two halves are due to \cite{ADH,Co}. Li, Ngo and Rhoades \cite{LNR} study the passage from the positive to the negative half for $\sigma$ and related series, and list ten further $q$-series for which they ask for a relation to indefinite theta functions (we know \cite{LNR} only through \cite{KRW} and its abstract). Krauel, Rolen and Woodbury \cite{KRW} show that each of these ten is the positive half of a component of a vector-valued Maass form; for the negative halves they report relations of the form $F^-(q^{-1})=\pm F^+(q)$ between members of the list, found by computer and not proved there, and they name the identification of the other components as an open direction. In all these cases the negative half is again a convergent $q$-hypergeometric series of the same kind. For the series of \cite{BLR} this fails: at $q=1/Q$ the summand of $F_1$ is $Q^{-n(n+1)}(Q)_n$, which does not give a convergent series, and \cite{BLR} report that no suitable Bailey pairs were found. Theorem \ref{thm:main} shows what replaces it for $k=1$: the factor $Q^{-n(n+1)}$ becomes $-\tfrac12Q^{n+1}h_n$.
+
+We found no earlier statement of \eqref{eq:P1}, \eqref{eq:P3} or of a $q$-hypergeometric form of the negative coefficients of any of the forms of \cite{BLR}. Our search covered the papers that cite \cite{BLR} as listed by Semantic Scholar in December 2026, read by title and abstract, and \cite{KRW}, read in full; it is not exhaustive.
+
+\subsection{Scope and status of the claims}
+Sections \ref{sec:double} to \ref{sec:proof} contain complete proofs of Theorems \ref{thm:main} and \ref{thm:all}. Classical facts that are used are named where they enter: the Jacobi triple product, Euler's pentagonal number theorem, the $q$-binomial theorem, and Kronecker's formula (a case of Ramanujan's ${}_1\psi_1$ summation). The $q$-Mehler formula is proved in the form needed. The identity of Theorem \ref{thm:all}, the identities $y_0=2P_1$, $y_1=2QP_3$ and the first equalities in \eqref{eq:P1}, \eqref{eq:P3} are formalised in Lean~4 with Mathlib (Section \ref{sec:comp}).
+
+Two things are not in this paper. First, there is an earlier proof of Theorem \ref{thm:main} through the transformation law of the pair $(u_3,u_1)$ and the period functions of Lewis and Zagier; it is longer and analytic, and it is not reproduced. Second, for $k\ge2$ the negative coefficients of all components of the first family of \cite{BLR}, and of the families $F_2$, $F_4$, are obtained from the sequence $A_{-\kappa}$ of Theorem \ref{thm:all} by an explicit rule; this is written out in the project repository (Section \ref{sec:comp}) and will be the subject of a separate paper.
+
+\begin{remark}\label{rem:reading}
+The description \eqref{eq:u} and the identities \eqref{eq:pos} are our reading of \cite{BLR}: the parameters are those of the proof of \cite[Theorem 1.1]{BLR}, the function $\Phi_{a,b}$ is \cite[Theorem 2.5]{BLR}, quoted from \cite{Zw}, and \eqref{eq:pos} for $F_1$ is in the proof of the main theorem of \cite{BLR}. We checked \eqref{eq:pos} as identities of power series up to $q^{60}$ (Section \ref{sec:comp}), and we checked numerically, to 30 digits at three points $\tau$, that the pair $(u_3,u_1)$ defined by \eqref{eq:u} transforms under $\tau\mapsto-1/\tau$ by a constant matrix.
+\end{remark}
+
+\subsection*{Acknowledgement} The question answered here is that of Bringmann, Lovejoy and Rolen \cite{BLR}.
+
+\section{Notation and conventions}\label{sec:not}
+
+All identities are in $\Q[[Q]]$, in $\Q[[s]]$ with $s^2=Q$, or in $\RR=\Q[z,z^{-1}][[s]]$, the ring of power series in $s$ whose coefficients are Laurent polynomials in $z$. A series is $O(Q^m)$ if it is divisible by $Q^m$; sums and limits are taken coefficientwise, and a family is summable if only finitely many members contribute to each power. The products $\Theta$, $E$ and the series $L(sz)$, $L(s/z)$ lie in $\RR$. We use
+\begin{equation}\label{eq:qbin}
+(x)_\infty=\sum_{j\ge0}\frac{(-1)^jQ^{j(j-1)/2}}{(Q)_j}x^j,\qquad\frac1{(x)_\infty}=\sum_{j\ge0}\frac{x^j}{(Q)_j},\qquad(x)_m=\sum_{i=0}^m\qbin{m}{i}(-1)^iQ^{i(i-1)/2}x^i
+\end{equation}
+(Euler; the $q$-binomial theorem), the Jacobi triple product
+\begin{equation}\label{eq:jtp}
+\Qi\,(x)_\infty\,(Q/x)_\infty=\sum_{k\in\Z}(-1)^kQ^{k(k-1)/2}x^k,
+\end{equation}
+and Euler's pentagonal number theorem $\Qi=\sum_{m\in\Z}(-1)^mQ^{m(3m+1)/2}$. The numbers $\gamma_n$ satisfy
+\begin{equation}\label{eq:gamma}
+\gamma_0=0,\quad\gamma_1=1,\qquad\gamma_{n+2}=Q^n\gamma_n+2\quad(n\ge0),
+\end{equation}
+because in $\gamma_{n+2}=\sum_{b=0}^{n+1}Q^{b(n+1-b)}$ the terms $b=0$ and $b=n+1$ are $1$, and for $b=b'+1$ with $0\le b'\le n-1$ the exponent is $b'(n-1-b')+n$. Hence $\gamma_n=2+\rho_n$ for $n\ge2$ with
+\begin{equation}\label{eq:rho}
+\rho_n=\sum_{b=1}^{n-2}Q^{b(n-1-b)}=O(Q^{n-2}),\quad\ \sum_{n\ge2}\rho_n=\sum_{b,c\ge1}Q^{bc}=\cD,\quad\ L(Q)=\sum_{a,b\ge0}Q^{(a+1)(b+1)}=\cD,
+\end{equation}
+where $\cD=\sum_{n\ge1}Q^n/(1-Q^n)$. Further,
+\begin{equation}\label{eq:D}
+\sum_{n\ge0}\frac{n\,Q^n}{(Q)_n}=\frac{\cD}{\Qi},\qquad\sum_{j\ge0}\frac{(-1)^jQ^{j(j+1)/2}}{(Q)_j}=\Qi,\qquad\sum_{j\ge0}\frac{(-1)^j\,j\,Q^{j(j+1)/2}}{(Q)_j}=-\Qi\,\cD:
+\end{equation}
+the second identity is the first of \eqref{eq:qbin} at $x=Q$; the first and the third come from applying $x\,\frac{d}{dx}$ to the second and to the first identity of \eqref{eq:qbin}, with $x\frac{d}{dx}(x)_\infty=-(x)_\infty\sum_{i\ge0}xQ^i/(1-xQ^i)$, and putting $x=Q$.
+
+\section{The double sums}\label{sec:double}
+
+Recall $\Omega(r)=Q^r\gamma_r$ and $\Omega(-r)=-\gamma_r$ for $r\ge0$, and $A_j=\sum_{N\ge0}(Q^{N+1})_\infty\,\Omega(N+j)$. Since $\Omega(M)=O(Q^M)$ for $M\ge0$, the sum converges and $A_j\in\Z[[Q]]$. As $(Q^{N+1})_\infty=\Qi/(Q)_N$ and, for $r\ge1$, $Q^r\gamma_r=\sum_{a+b=r+1,\ a,b\ge1}Q^{ab}$, we get the forms of $A_0$ and $A_{-1}$ stated after \eqref{eq:defs} (for $A_{-1}$ the term $N=0$ is $\Qi\,\Omega(-1)=-\Qi$).
+
+\begin{lemma}\label{lem:A}
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $\Omega(M+1)=Q^{M+1}\bigl(\Omega(M-1)+2\bigr)$ for every $M\in\Z$.
+\item $A_{j+1}=Q^{j+1}\bigl(A_{j-1}-A_j+2\bigr)$ for every $j\in\Z$. Hence $a_\kappa=-Q^\kappa A_{-\kappa}$ satisfies
+\[
+a_{\kappa+2}=Q^{\kappa+2}(a_\kappa+2)+Q\,a_{\kappa+1}\qquad(\kappa\ge0).
+\]
+\item $A_{-\kappa}=-2\kappa+1+2\cD+O(Q^{\kappa-1})$ for every $\kappa\ge1$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) For $M\ge1$ this is \eqref{eq:gamma} with $n=M-1$, multiplied by $Q^{M+1}$. For $M=0$: $\Omega(1)=Q=Q(\Omega(-1)+2)$. For $M=-1$: $\Omega(0)=0=\Omega(-2)+2$, as $\gamma_2=2$. For $M=-r-1$ with $r\ge1$: $Q^{-r}(\Omega(-r-2)+2)=Q^{-r}(2-\gamma_{r+2})=-\gamma_r=\Omega(-r)$, again by \eqref{eq:gamma}.
+
+(ii) By (i) with $M=N+j$, $A_{j+1}=Q^{j+1}\sum_{N\ge0}Q^N(Q^{N+1})_\infty X_N$ with $X_N=\Omega(N+j-1)+2$. Now $Q^N(Q^{N+1})_\infty=(Q^{N+1})_\infty-(Q^{N})_\infty$, and $(Q^0)_\infty=0$. Summation by parts gives, for every $K\ge1$,
+\[
+\sum_{N=0}^{K}\bigl[(Q^{N+1})_\infty-(Q^N)_\infty\bigr]X_N=(Q^{K+1})_\infty X_K+\sum_{N=0}^{K-1}(Q^{N+1})_\infty\,(X_N-X_{N+1}).
+\]
+For $K\to\infty$, $X_K\to2$, and $X_N-X_{N+1}=\Omega(N+j-1)-\Omega(N+j)$, so the right side tends to $2+A_{j-1}-A_j$. With $j=-\kappa-1$ this reads $A_{-\kappa-2}=A_{-\kappa-1}+Q^\kappa A_{-\kappa}-2$, and multiplying by $-Q^{\kappa+2}$ gives the relation for $a_\kappa$.
+
+(iii) Split the sum $A_{-\kappa}=\sum_{N\ge0}(Q^{N+1})_\infty\Omega(N-\kappa)$ at $N=\kappa$. For $N=\kappa+M$ with $M\ge1$ the term is $(Q^{\kappa+M+1})_\infty Q^M\gamma_M=Q^M\gamma_M+O(Q^{\kappa+2})$, and the term $M=0$ is $0$; so this part is $L(Q)+O(Q^{\kappa+2})=\cD+O(Q^{\kappa+2})$ by \eqref{eq:rho}. For $N=\kappa-r$ with $1\le r\le\kappa$ the term is $-(Q^{\kappa-r+1})_\infty\gamma_r$. With $\gamma_1=1$ and $\gamma_r=2+\rho_r$ for $r\ge2$,
+\[
+\sum_{r=1}^{\kappa}(Q^{\kappa-r+1})_\infty\gamma_r=(Q^\kappa)_\infty+2\sum_{i=1}^{\kappa-1}(Q^i)_\infty+\sum_{r=2}^{\kappa}(Q^{\kappa-r+1})_\infty\rho_r .
+\]
+Here $(Q^\kappa)_\infty=1+O(Q^\kappa)$. Next, $1-(Q^i)_\infty=\sum_{n\ge i}\bigl[(Q^{n+1})_\infty-(Q^n)_\infty\bigr]=\sum_{n\ge i}Q^n(Q^{n+1})_\infty=O(Q^i)$, so
+\[
+\sum_{i\ge1}\bigl[1-(Q^i)_\infty\bigr]=\sum_{n\ge1}n\,Q^n(Q^{n+1})_\infty=\Qi\sum_{n\ge1}\frac{nQ^n}{(Q)_n}=\cD
+\]
+by \eqref{eq:D}, and $2\sum_{i=1}^{\kappa-1}(Q^i)_\infty=2(\kappa-1)-2\cD+O(Q^\kappa)$. Finally $\bigl(1-(Q^{\kappa-r+1})_\infty\bigr)\rho_r=O(Q^{\kappa-r+1+r-2})=O(Q^{\kappa-1})$ and $\sum_{r>\kappa}\rho_r=O(Q^{\kappa-1})$, so the last sum is $\cD+O(Q^{\kappa-1})$ by \eqref{eq:rho}. Together, $A_{-\kappa}=\cD-\bigl(1+2(\kappa-1)-2\cD+\cD\bigr)+O(Q^{\kappa-1})$.
+\end{proof}
+
+The second equalities in \eqref{eq:P1} and \eqref{eq:P3} are the following.
+
+\begin{lemma}\label{lem:single}
+$A_0=\sum_{n\ge0}(Q)_n\,Q^{n+1}h_n$ and $A_{-1}=\sum_{n\ge1}(Q)_{n-1}\,Q^nh_n-1$.
+\end{lemma}
+
+\begin{proof}
+For a power series $y$ without constant term, $\sum_{j\ge0}\qbin{i+j}{j}y^j=1/(y)_{i+1}$, hence $\sum_{n\ge0}h_ny^n=\sum_{i,j\ge0}\qbin{i+j}{j}y^{i+j}=\sum_{i\ge0}y^i/(y)_{i+1}$. For $y=Q^{r+1}$ we have $1/(Q^{r+1})_{i+1}=(Q)_r/(Q)_{r+i+1}$. Since $(Q)_n=\Qi/(Q^{n+1})_\infty=\Qi\sum_{r\ge0}Q^{(n+1)r}/(Q)_r$,
+\[
+\sum_{n\ge0}(Q)_nQ^{n+1}h_n=\Qi\sum_{r\ge0}\frac{Q^{r+1}}{(Q)_r}\sum_{n\ge0}h_nQ^{(r+1)n}=\Qi\sum_{r,i\ge0}\frac{Q^{(r+1)(i+1)}}{(Q)_{r+i+1}},
+\]
+which is $A_0$ with $a=r+1$, $b=i+1$. In the same way $(Q)_{n-1}=\Qi\sum_{r\ge0}Q^{nr}/(Q)_r$ for $n\ge1$ gives
+\begin{align*}
+\sum_{n\ge1}(Q)_{n-1}Q^nh_n&=\Qi\sum_{r\ge0}\frac1{(Q)_r}\Bigl(\sum_{i\ge0}\frac{Q^{(r+1)i}(Q)_r}{(Q)_{r+i+1}}-1\Bigr)\\
+&=\Qi\sum_{r\ge0}\Bigl(\frac1{(Q)_{r+1}}-\frac1{(Q)_r}\Bigr)+\Qi\sum_{\substack{r\ge0\\ i\ge1}}\frac{Q^{(r+1)i}}{(Q)_{r+i+1}} .
+\end{align*}
+The first sum telescopes to $1/\Qi-1$, and the second is $\sum_{a,b\ge1}Q^{ab}/(Q)_{a+b}$. So the left side is $1-\Qi+\Qi\sum_{a,b\ge1}Q^{ab}/(Q)_{a+b}=1+A_{-1}$.
+\end{proof}
+
+\section{The recurrence of the constant terms}\label{sec:rec}
+
+In this section we prove that $y_\kappa$ satisfies the relation of Lemma \ref{lem:A} (ii). For $m\ge0$ and $j\in\Z$ put
+\begin{gather*}
+e_{m,j}=(Q^j)_m+Q^j\,(Q^{j+1})_m,\qquad\varphi_m=\sum_{j\ge0}(-1)^jQ^{j(j+1)/2}\qbin{m+j}{j},\\
+x_m=s^m\,\CT\bigl[\Theta(z)\,H_m(z)\,L(sz)\bigr].
+\end{gather*}
+
+\begin{lemma}\label{lem:theta}
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $\Theta(z)=\sum_{k\in\Z}(-1)^kQ^{k(k-1)/2}(1+Q^k)\,z^{2k}$.
+\item For $m\ge0$ and every $j\in\Z$, $\CT\bigl[\Theta\,H_m\,z^{m+2j}\bigr]=(-1)^jQ^{j(j-1)/2}e_{m,j}$, and $\CT[\Theta\,H_m\,z^N]=0$ if $N\not\equiv m\pmod 2$.
+\item $e_{m,j}=(1-Q^{m+2j})\,(Q)_{m+j-1}/(Q)_j$ for $j\ge1$; $e_{m,0}=(Q)_m$ for $m\ge1$ and $e_{0,0}=2$; and $e_{m,j}=0$ for $-m<j<0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) $\Theta(z)=(1-z^{2})\,\Qi(Qz^{2})_\infty(z^{-2})_\infty$, and by \eqref{eq:jtp} with $x=z^{-2}$ the product $\Qi(z^{-2})_\infty(Qz^2)_\infty$ is $\sum_k(-1)^kQ^{k(k-1)/2}z^{-2k}$. The coefficient of $z^{2m}$ in $\Theta$ is therefore $(-1)^mQ^{m(m+1)/2}+(-1)^mQ^{m(m-1)/2}$.
+
+(ii) The formula of (i) is symmetric under $k\to-k$, so $\CT[\Theta z^{2k}]$ is the coefficient of $z^{2k}$ in $\Theta$, and $\CT[\Theta z^N]=0$ for odd $N$; this gives the second statement. With $H_m(z)=\sum_{i}\qbin{m}{i}z^{2i-m}$,
+\[
+\CT\bigl[\Theta H_mz^{m+2j}\bigr]=\sum_{i}\qbin{m}{i}(-1)^{j+i}Q^{(j+i)(j+i-1)/2}\bigl(1+Q^{j+i}\bigr).
+\]
+Since $(j+i)(j+i-1)/2=j(j-1)/2+i(i-1)/2+ji$, this is $(-1)^jQ^{j(j-1)/2}\sum_i\qbin{m}{i}(-1)^iQ^{i(i-1)/2}\bigl(Q^{ji}+Q^j\,Q^{(j+1)i}\bigr)$, and the last identity of \eqref{eq:qbin} gives $(Q^j)_m+Q^j(Q^{j+1})_m$.
+
+(iii) For $j\ge1$, $(Q^j)_m=(Q)_{m+j-1}/(Q)_{j-1}$ and $(Q^{j+1})_m=(Q)_{m+j}/(Q)_j$, and $(1-Q^j)+Q^j(1-Q^{m+j})=1-Q^{m+2j}$. For $j=0$, $(Q^0)_m=0$ if $m\ge1$. For $-m<j<0$ both products contain the factor $1-Q^0$.
+\end{proof}
+
+\begin{lemma}\label{lem:x}
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $x_m=Q^m\sum_{j\ge0}(-1)^jQ^{j(j+1)/2}\,e_{m,j}\,\gamma_{m+2j}$; in particular $x_m\in\Z[[Q]]$ and $x_m=O(Q^m)$.
+\item $x_{m+2}=Q^{m+2}x_m+2\,Q^{m+2}\,(Q)_m\,\varphi_m$ for every $m\ge0$.
+\item $\sum_{m\ge i}\qbin{m}{i}Q^m\varphi_m=Q^i$ for every $i\ge0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) $L(sz)=\sum_{n\ge1}\gamma_ns^nz^n$. By Lemma \ref{lem:theta} (ii), (iii), $\CT[\Theta H_mz^n]$ with $n\ge1$ is not zero only for $n=m+2j$ with $j\ge0$. So $x_m=s^m\sum_{j\ge0}\gamma_{m+2j}\,s^{m+2j}(-1)^jQ^{j(j-1)/2}e_{m,j}$, and $s^{2m+2j}=Q^{m+j}$. (For $m=j=0$ the factor $\gamma_0$ is $0$.)
+
+(ii) We use the identity, for $j\ge1$ and $m\ge0$,
+\begin{equation}\label{eq:C}
+e_{m+2,j-1}+Q^{m+j}e_{m,j}=(Q)_m\Bigl(\qbin{m+j-1}{j-1}+Q^{m+3j}\qbin{m+j}{j}\Bigr).
+\end{equation}
+By Lemma \ref{lem:theta} (iii) the left side is $\frac{(Q)_{m+j-1}}{(Q)_j}(1-Q^{m+2j})\bigl((1-Q^{m+j})(1-Q^j)+Q^{m+j}\bigr)$ (for $j=1$ the first term is $e_{m+2,0}=(Q)_{m+2}$, which this formula gives too), and the right side is $\frac{(Q)_{m+j-1}}{(Q)_j}\bigl((1-Q^j)+Q^{m+3j}(1-Q^{m+j})\bigr)$. Both brackets, the first with its factor $1-Q^{m+2j}$, equal $1-Q^j+Q^{m+3j}-Q^{2m+4j}$. For $j=0$ and $m\ge1$, \eqref{eq:C} holds if $e_{m+2,-1}$ and $\qbin{m-1}{-1}$ are read as $0$: both sides are $Q^m(Q)_m$.
+
+By (i), with the index $j-1$ in $x_{m+2}$,
+\[
+x_{m+2}-Q^{m+2}x_m=Q^{m+2}\sum_{j\ge0}(-1)^{j-1}Q^{j(j-1)/2}\,\gamma_{m+2j}\,\bigl(e_{m+2,j-1}+Q^{m+j}e_{m,j}\bigr)
+\]
+(the term $j=0$ of the first sum is absent, in accordance with $e_{m+2,-1}=0$; for $m=j=0$ the factor $\gamma_0$ is $0$). Put $\varphi_{m,j}=(-1)^jQ^{j(j+1)/2}\qbin{m+j}{j}$, and $\varphi_{m,-1}=0$. By \eqref{eq:C} the summand is $(Q)_m\,\gamma_{m+2j}\,\bigl(\varphi_{m,j-1}-Q^{m+2j}\varphi_{m,j}\bigr)$, so, shifting the index in the first part,
+\[
+x_{m+2}-Q^{m+2}x_m=Q^{m+2}(Q)_m\sum_{j\ge0}\varphi_{m,j}\bigl(\gamma_{m+2j+2}-Q^{m+2j}\gamma_{m+2j}\bigr)=2\,Q^{m+2}(Q)_m\sum_{j\ge0}\varphi_{m,j}
+\]
+by \eqref{eq:gamma}.
+
+(iii) $\qbin{m}{i}\qbin{m+l}{l}=(Q)_{m+l}/\bigl((Q)_i(Q)_{m-i}(Q)_l\bigr)$. With $m=i+r$ and $N=r+l$ the left side of (iii) is
+\[
+Q^i\sum_{N\ge0}\qbin{i+N}{N}Q^N\sum_{l=0}^{N}\qbin{N}{l}(-1)^lQ^{l(l-1)/2},
+\]
+and the inner sum is $(1)_N$ by \eqref{eq:qbin}, which is $0$ for $N\ge1$. All rearrangements are of summable families.
+\end{proof}
+
+\begin{lemma}[the $q$-Mehler formula]\label{lem:mehler}
+Let $R_\kappa(t,u)=\sum_{i=0}^{\kappa}\qbin{\kappa}{i}t^iu^{\kappa-i}$. As power series in $t$, $u$ whose coefficients are Laurent polynomials in $z$ over $\Q[[Q]]$,
+\[
+\sum_{\kappa\ge0}\frac{H_\kappa(z)\,R_\kappa(t,u)}{(Q)_\kappa}=\frac{(tu)_\infty}{(tz)_\infty\,(t/z)_\infty\,(uz)_\infty\,(u/z)_\infty}.
+\]
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:qbin}, $1/((ty)_\infty(uy)_\infty)=\sum_\kappa R_\kappa(t,u)\,y^\kappa/(Q)_\kappa$. Call this $R(y)$. From $R(Qy)=(1-ty)(1-uy)R(y)$ we get $R_{\kappa+1}=(t+u)R_\kappa-tu(1-Q^\kappa)R_{\kappa-1}$, and for $t=z$, $u=1/z$: $H_{\kappa+1}=(z+z^{-1})H_\kappa-(1-Q^\kappa)H_{\kappa-1}$. Let $D_uf(u)=(f(u)-f(Qu))/u$; then $D_uR_\kappa(t,u)=(1-Q^\kappa)R_{\kappa-1}(t,u)$. Let $F(u)$ be the left side of the lemma. Then
+\[
+D_uF=\sum_\kappa\frac{H_{\kappa+1}R_\kappa}{(Q)_\kappa}=(z+z^{-1})F-\sum_\kappa\frac{H_\kappa R_{\kappa+1}}{(Q)_\kappa},\qquad\sum_\kappa\frac{H_\kappa R_{\kappa+1}}{(Q)_\kappa}=(t+u)F-tu\,D_uF,
+\]
+the first by the recurrence of the $H_\kappa$ and the second by that of the $R_\kappa$. Hence $(1-tu)D_uF=(z+z^{-1}-t-u)F$, that is $F(Qu)=F(u)\,(1-uz)(1-u/z)/(1-tu)$. Since $F(0)=\sum_\kappa H_\kappa(z)t^\kappa/(Q)_\kappa=1/((tz)_\infty(t/z)_\infty)$, iteration gives the right side.
+\end{proof}
+
+\begin{lemma}\label{lem:M}
+For $i\ge0$ let $M_i=\sum_{\kappa=0}^{i}\qbin{i}{\kappa}(-1)^{i-\kappa}Q^{(i-\kappa)(i-\kappa+1)/2}\,y_\kappa$. Then $M_i=\sum_{l\ge0}x_{i+l}/(Q)_l$.
+\end{lemma}
+
+\begin{proof}
+Put $t=s$, $u=sw$ in Lemma \ref{lem:mehler}: $R_\kappa(s,sw)=s^\kappa r_\kappa(w)$ with $r_\kappa(w)=\sum_i\qbin{\kappa}{i}w^{\kappa-i}$, and $tu=Qw$. Since $1/((swz)_\infty(sw/z)_\infty)=\sum_\kappa H_\kappa(z)(sw)^\kappa/(Q)_\kappa$, the formula reads
+\[
+(Qw)_\infty\,E(z)\sum_{\kappa\ge0}\frac{H_\kappa(z)\,s^\kappa w^\kappa}{(Q)_\kappa}=\sum_{n\ge0}\frac{s^n\,r_n(w)\,H_n(z)}{(Q)_n},
+\]
+an identity in $\Q[w][z,z^{-1}][[s]]$. Multiply by $\Theta(z)L(sz)$ and take the constant term in $z$:
+\[
+(Qw)_\infty\sum_{\kappa\ge0}\frac{y_\kappa\,w^\kappa}{(Q)_\kappa}=\sum_{n\ge0}\frac{r_n(w)\,x_n}{(Q)_n}.
+\]
+The coefficient of $w^i$, multiplied by $(Q)_i$, is the claim: on the left $(Qw)_\infty=\sum_l(-1)^lQ^{l(l+1)/2}w^l/(Q)_l$, and on the right $\qbin{n}{i}(Q)_i/(Q)_n=1/(Q)_{n-i}$.
+\end{proof}
+
+\begin{lemma}\label{lem:inv}
+Let $v_0,v_1,\dots$ and $c$ be elements of $\Q[[Q]]$, and $B_i=\sum_{\kappa=0}^{i}\qbin{i}{\kappa}(-1)^{i-\kappa}Q^{(i-\kappa)(i-\kappa+1)/2}\,v_\kappa$. Then
+\[
+v_{\kappa+2}=Q^{\kappa+2}(v_\kappa-c)+Q\,v_{\kappa+1}\quad\text{for all }\kappa\ge0
+\]
+if and only if
+\[
+B_{i+2}+Q^{i+2}B_{i+1}-Q^{i+2}B_i=-c\,Q^{i+2}(Q)_i\quad\text{for all }i\ge0 .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $U(w)=\sum_\kappa v_\kappa w^\kappa/(Q)_\kappa$, $e(w)=1/(Qw)_\infty=\sum_\kappa Q^\kappa w^\kappa/(Q)_\kappa$ and $V=U/e$; by \eqref{eq:qbin}, $V=\sum_iB_iw^i/(Q)_i$. Let $Tf(w)=f(Qw)$ and $D=(1-T)/w$, so that $D(w^\kappa/(Q)_\kappa)=w^{\kappa-1}/(Q)_{\kappa-1}$ and $TD=Q^{-1}DT$. Comparing coefficients of $w^\kappa/(Q)_\kappa$, the relation for the $v_\kappa$ is
+\[
+(D^2-Q\,D-Q^2T)\,U=-c\,Q^2\,e .
+\]
+Since $Te=(1-Qw)e$, we have $D(eV)=e\,(D+QT)V$ and $T(eV)=e\,(1-Qw)TV$, and the relation becomes $\mathcal{L}V=-c\,Q^2$ with
+\[
+\mathcal{L}=(D+QT)^2-Q(D+QT)-Q^2(1-Qw)T=D^2+(1+Q)DT-Q\,D+Q^2T^2-2Q^2T+Q^3wT .
+\]
+The coefficient of $w^{i-2}$, multiplied by $(Q)_{i-2}$, is, for $i\ge2$ (with $B_{-1}=0$),
+\begin{equation}\label{eq:R4}
+B_i+(Q^{i-1}+Q^i-Q)B_{i-1}+(Q^{2i-2}-2Q^i)B_{i-2}+Q^i(1-Q^{i-2})B_{i-3}=-c\,Q^2\,\delta_{i,2}.
+\end{equation}
+Let $\Delta_i=B_i+Q^iB_{i-1}-Q^iB_{i-2}+c\,Q^i(Q)_{i-2}$ for $i\ge2$. The left side of \eqref{eq:R4} minus its right side is $\Delta_2$ for $i=2$ and $\Delta_i+(Q^{i-1}-Q)\Delta_{i-1}$ for $i\ge3$; the terms with $c$ cancel because $Q^i(Q)_{i-2}+(Q^{i-1}-Q)Q^{i-1}(Q)_{i-3}=0$. So \eqref{eq:R4} for all $i\ge2$ is equivalent to $\Delta_i=0$ for all $i\ge2$.
+\end{proof}
+
+\begin{proposition}\label{prop:rec}
+$y_\kappa\in\Z[[Q]]$, and $y_{\kappa+2}=Q^{\kappa+2}(y_\kappa+2)+Q\,y_{\kappa+1}$ for every $\kappa\ge0$.
+\end{proposition}
+
+\begin{proof}
+By Lemma \ref{lem:M} and Lemma \ref{lem:x} (i), $M_i\in\Z[[Q]]$. Since $(Qw)_\infty\sum_\kappa Q^\kappa w^\kappa/(Q)_\kappa=1$, the definition of the $M_i$ is inverted by $y_\kappa=\sum_{i=0}^{\kappa}\qbin{\kappa}{i}Q^{\kappa-i}M_i$; so $y_\kappa\in\Z[[Q]]$. By Lemma \ref{lem:M} and Lemma \ref{lem:x} (ii),
+\[
+M_{i+2}=\sum_{l\ge0}\frac{x_{i+l+2}}{(Q)_l}=Q^{i+2}\sum_{l\ge0}\frac{Q^l\,x_{i+l}}{(Q)_l}+2\,Q^{i+2}(Q)_i\sum_{l\ge0}Q^l\qbin{i+l}{l}\varphi_{i+l}.
+\]
+In the first sum write $Q^l=1-(1-Q^l)$: it is $M_i-M_{i+1}$. The second sum is $Q^{-i}\sum_{m\ge i}\qbin{m}{i}Q^m\varphi_m=1$ by Lemma \ref{lem:x} (iii). Hence $M_{i+2}+Q^{i+2}M_{i+1}-Q^{i+2}M_i=2\,Q^{i+2}(Q)_i$ for every $i\ge0$, and Lemma \ref{lem:inv} with $v=y$ and $c=-2$ gives the recurrence.
+\end{proof}
+
+\section{The starting values}\label{sec:start}
+
+\begin{lemma}\label{lem:thetaE}
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $\Theta(z)\,E(z)=(1-z^{-2})\Bigl[\sum_{m\in\Z}(-1)^mQ^{m^2-m}z^{2m}\Bigr]\Bigl[\sum_{l\in\Z}s^{l^2}z^l\Bigr]\Big/(Q^2;Q^2)_\infty$.
+\item For $N\in\Z$ let $\tau(N)=(-1)^{\lfloor N/3\rfloor}s^{N(N+2)/3}$ if $N\not\equiv2\pmod3$ and $\tau(N)=0$ if $N\equiv2\pmod3$. Then
+\[
+\theta_N:=\CT\bigl[\Theta(z)E(z)z^N\bigr]=\tau(N)-\tau(N-2),\qquad\theta_{-N}=\theta_N .
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) $(z^2;Q)_\infty=(z^2;Q^2)_\infty(Qz^2;Q^2)_\infty$ and $(Qz^2;Q^2)_\infty=(sz;Q)_\infty(-sz;Q)_\infty$, so $(z^2;Q)_\infty/(sz;Q)_\infty=(z^2;Q^2)_\infty(-sz;Q)_\infty$, and the same holds with $1/z$. Hence $\Theta E=(z^2;Q^2)_\infty(z^{-2};Q^2)_\infty\cdot\Qi(-sz;Q)_\infty(-s/z;Q)_\infty$. By \eqref{eq:jtp} with $x=-sz$ the second factor is $\sum_ls^{l^2}z^l$, and by \eqref{eq:jtp} in the base $Q^2$, $(z^2;Q^2)_\infty(z^{-2};Q^2)_\infty=(1-z^{-2})(z^2;Q^2)_\infty(Q^2z^{-2};Q^2)_\infty=(1-z^{-2})\sum_m(-1)^mQ^{m^2-m}z^{2m}/(Q^2;Q^2)_\infty$.
+
+(ii) The constant term of $z^N$ times the product of the two theta series is $\sum_m(-1)^mQ^{m^2-m}s^{(N+2m)^2}=\sum_m(-1)^mQ^{3m^2+(2N-1)m+N^2/2}$. Write $2N-1=6j+\epsilon$ with $\epsilon\in\{1,-1,3\}$, that is $N=3j+1,\ 3j,\ 3j+2$. Then $3m^2+(6j+\epsilon)m=3(m+j)^2+\epsilon(m+j)-3j^2-\epsilon j$, and $\sum_m(-1)^mQ^{3m^2+\epsilon m}$ is $(Q^2;Q^2)_\infty$ for $\epsilon=\pm1$ (the pentagonal number theorem in the base $Q^2$) and $0$ for $\epsilon=3$ ($m\to-m-1$ changes the sign). So the sum is $(Q^2;Q^2)_\infty(-1)^jQ^{N^2/2-3j^2-\epsilon j}$, and $N^2/2-3j^2-\epsilon j=N(N+2)/6$ in both cases; this is $(Q^2;Q^2)_\infty\,\tau(N)$. The factor $1-z^{-2}$ gives $\tau(N)-\tau(N-2)$. The symmetry holds because $\Theta$ and $E$ are invariant under $z\to1/z$.
+\end{proof}
+
+So $\theta_0=2$, $\theta_1=s$, $\theta_2=-1$, $\theta_3=-s-s^5$.
+
+\begin{proposition}\label{prop:start}
+$y_0=2P_1$ and $y_1=2Q\,P_3$.
+\end{proposition}
+
+\begin{proof}
+Since $L(sz)=\sum_{a,b\ge0}Q^{ab}s^nz^n$ with $n=a+b+1$, and $H_0=1$, $H_1=z+z^{-1}$,
+\[
+y_0=\sum_{a,b\ge0}Q^{ab}s^{n}\,\theta_n,\qquad y_1=\sum_{a,b\ge0}Q^{ab}s^{n+1}\bigl(\theta_{n+1}+\theta_{n-1}\bigr).
+\]
+By Lemma \ref{lem:thetaE}, $\theta_n=\tau(n)-\tau(n-2)$ and $\theta_{n+1}+\theta_{n-1}=\tau(n+1)-\tau(n-3)$, so the two double sums consist of four families of terms. Each term depends on $a,b$ only through $ab$ and $a+b$, so $\sum_{a,b\ge0}=\sum_{a\ge b\ge0}$ with the weight $2$ for $a>b$ and $1$ for $a=b$. We show that the terms with $a\ge b\ge0$, with half these weights, are exactly the terms of the cone sums \eqref{eq:Nminus}: those of $y_0$ give $P_1$ ($\alpha=3$), and those of $y_1$ give $Q\,P_3$ ($\alpha=1$). To a term we assign $X$ and $|Y|$ as follows, and $Y=\pm|Y|$ with the sign for which $Y\equiv1\pmod 6$.
+
+\begin{center}
+\small
+\begin{tabular}{llllll}
+\toprule
+row & term & not zero for & sign of the term & $X$ & $|Y|$ \\
+\midrule
+1 ($y_0$) & $\tau(n)$ & $n\not\equiv2\ (3)$ & $(-1)^{\lfloor n/3\rfloor}$ & $-(10b+7)$ & $2a+8b+7$ \\
+2 ($y_0$) & $-\tau(n-2)$ & $n\not\equiv1\ (3)$ & $-(-1)^{\lfloor(n-2)/3\rfloor}$ & $10b+3$ & $2a+8b+3$ \\
+3 ($y_1$) & $\tau(n+1)$ & $n\not\equiv1\ (3)$ & $(-1)^{\lfloor(n+1)/3\rfloor}$ & $-(10b+9)$ & $2a+8b+9$ \\
+4 ($y_1$) & $-\tau(n-3)$ & $n\not\equiv2\ (3)$ & $-(-1)^{\lfloor(n-3)/3\rfloor}$ & $10b+1$ & $2a+8b+1$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\emph{Exponents.} With $n=a+b+1$, the exponent of $Q$ in the term of row 1 is $ab+n/2+n(n+2)/6$, and
+\[
+120\bigl(ab+\tfrac n2+\tfrac{n(n+2)}6\bigr)=20a^2+20b^2+160ab+140a+140b+120=5(2a+8b+7)^2-3(10b+7)^2+22 .
+\]
+In the same way $120(ab+\frac n2+\frac{n(n-2)}6)=5(2a+8b+3)^2-3(10b+3)^2+22$ for row 2, $120(ab+\frac{n+1}2+\frac{(n+1)(n+3)}6)=5(2a+8b+9)^2-3(10b+9)^2+118$ for row 3, and $120(ab+\frac{n+1}2+\frac{(n-1)(n-3)}6)=5(2a+8b+1)^2-3(10b+1)^2+118$ for row 4. These are the exponents of \eqref{eq:Nminus}: $22=3\cdot9-5$ for $\alpha=3$, and $118=120+3-5$ for $\alpha=1$, the extra $120$ being the factor $Q$ of $Q\,P_3$.
+
+\emph{The cone.} In every row $|Y|-|X|=2(a-b)$. So $a\ge b$ is $|X|\le|Y|$, and $a=b$ is the edge $|X|=|Y|$, where the weight is $\tfrac12$.
+
+\emph{One to one.} In every row $X\equiv\alpha\pmod{10}$. Since $2a+8b=2n+6b-2$, $|Y|\equiv2n-1,\ 2n+1,\ 2n+1,\ 2n-1\pmod 6$ in rows 1 to 4, so $|Y|\equiv\pm1\pmod6$ exactly for the residues of $n$ modulo $3$ for which the term is not zero (the excluded residue gives $|Y|\equiv3$). Conversely let $(X,Y)$ be a point of the cone of \eqref{eq:Nminus}. If $X>0$ take row 2 (for $\alpha=3$) or row 4 (for $\alpha=1$) with $b=(X-\alpha)/10$; if $X<0$ take row 1 or row 3 with $b=(-X-10+\alpha)/10$. In both cases $b\ge0$ is an integer, and $a=(|Y|-|X|)/2+b$ is an integer with $a\ge b$, because $X$ and $Y$ are odd. Then $|Y|\equiv\pm1\pmod 6$ forces the residue of $n$ to be one for which the term is not zero. So the terms that are not zero correspond one to one to the points of the cone.
+
+\emph{Signs.} In \eqref{eq:Nminus} the sign is $(-1)^{n'+\nu}$ with $X=10n'+\alpha$, $Y=6\nu+1$. Here $n'=b$ for $X>0$ and $n'=-b-1$ for $X<0$, and $\nu$ follows from $|Y|$; the table lists the cases, with $n=3k+1$, $3k$ or $3k+2$.
+
+\begin{center}
+\small
+\begin{tabular}{lllll}
+\toprule
+row & $n$ & $\nu$ & $(-1)^{n'+\nu}$ & sign of the term \\
+\midrule
+1 & $3k+1$ & $k+b+1$ & $(-1)^k$ & $(-1)^k$ \\
+1 & $3k$ & $-(k+b+1)$ & $(-1)^k$ & $(-1)^k$ \\
+2 & $3k$ & $k+b$ & $(-1)^k$ & $-(-1)^{k-1}$ \\
+2 & $3k+2$ & $-(k+b+1)$ & $(-1)^{k+1}$ & $-(-1)^{k}$ \\
+3 & $3k$ & $k+b+1$ & $(-1)^k$ & $(-1)^k$ \\
+3 & $3k+2$ & $-(k+b+2)$ & $(-1)^{k+1}$ & $(-1)^{k+1}$ \\
+4 & $3k+1$ & $k+b$ & $(-1)^k$ & $-(-1)^{k-1}$ \\
+4 & $3k$ & $-(k+b)$ & $(-1)^k$ & $-(-1)^{k-1}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+For example, in row 1 with $n=3k+1$: $|Y|=2n+6b+5=6(k+b+1)+1$, so $Y=|Y|$, $\nu=k+b+1$, $n'=-b-1$ and $(-1)^{n'+\nu}=(-1)^k=(-1)^{\lfloor n/3\rfloor}$; with $n=3k$: $|Y|=6(k+b+1)-1$, so $Y=-|Y|$ and $\nu=-(k+b+1)$. The other rows are checked in the same way. So the two double sums agree term by term with $2P_1$ and $2Q\,P_3$.
+\end{proof}
+
+\section{The size of the constant terms}\label{sec:size}
+
+Let $E(z)=\sum_{i\in\Z}E_iz^i$ and $E(z)L(sz)=\sum_{N\in\Z}f_Nz^N$ in $\RR$, and
+\begin{gather*}
+S(i)=\sum_{j\ge0}(-1)^jQ^{j(j+1)/2+ji}\quad(i\ge0),\\
+\phi(N)=\Qi^2\,s^{-N}f_N\quad(N\ge1),\qquad\psi(N)=\Qi^2\,s^{-N}f_{-N}\quad(N\ge0).
+\end{gather*}
+
+\begin{lemma}\label{lem:EL}
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $E_i=E_{-i}=s^{|i|}\,S(|i|)/\Qi^2$, and $S(i)=1-Q^{i+1}S(i+1)$ for $i\ge0$; in particular $S(i)=1+O(Q^{i+1})$.
+\item $\phi(N)=2N-1+\cD+O(Q^{N-1})$ for $N\ge1$.
+\item $\psi(N)=\cD+O(Q^{N+2})$ for $N\ge0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) By \eqref{eq:qbin}, $E(z)=\sum_{a,b\ge0}s^{a+b}z^{a-b}/((Q)_a(Q)_b)$, so for $i\ge0$: $E_i=E_{-i}=s^i\sum_{b\ge0}Q^b/((Q)_b(Q)_{b+i})$. With $1/(Q)_{b+i}=(Q^{b+i+1})_\infty/\Qi$ and the first identity of \eqref{eq:qbin},
+\[
+\sum_{b\ge0}\frac{Q^b}{(Q)_b(Q)_{b+i}}=\frac1{\Qi}\sum_{j\ge0}\frac{(-1)^jQ^{j(j-1)/2+j(i+1)}}{(Q)_j}\sum_{b\ge0}\frac{Q^{b(j+1)}}{(Q)_b},
+\]
+and $\sum_bQ^{b(j+1)}/(Q)_b=1/(Q^{j+1})_\infty=(Q)_j/\Qi$. This gives $S(i)/\Qi^2$. In $S(i)$ the term $j=0$ is $1$, and for $j=j'+1$ the exponent is $(i+1)+j'(j'+1)/2+(i+1)j'$; this is the recurrence.
+
+(ii) $f_N=\sum_{n\ge1}\gamma_ns^nE_{N-n}$, and $s^n\cdot s^{|N-n|}$ is $s^N$ for $n\le N$ and $s^NQ^{n-N}$ for $n>N$. So
+\[
+\phi(N)=\sum_{n=1}^{N}\gamma_n\,S(N-n)+\sum_{d\ge1}\gamma_{N+d}\,Q^d\,S(d).
+\]
+Apply $S(i)=1-Q^{i+1}S(i+1)$ to every term of the first sum and put $d=N-n+1$:
+\[
+\phi(N)=\sum_{n=1}^{N}\gamma_n+\sum_{d\ge1}\bigl(\gamma_{N+d}-[d\le N]\,\gamma_{N+1-d}\bigr)Q^d\,S(d).
+\]
+Every term of the second sum is $O(Q^{N-1})$: for $d\le N-1$ both indices are at least $2$ and $\gamma_{N+d}-\gamma_{N+1-d}=\rho_{N+d}-\rho_{N+1-d}=O(Q^{N-1-d})$ by \eqref{eq:rho}, which the factor $Q^d$ brings to $O(Q^{N-1})$; for $d\ge N$ the factor $Q^d$ suffices. And $\sum_{n=1}^N\gamma_n=1+2(N-1)+\sum_{n=2}^N\rho_n=2N-1+\cD+O(Q^{N-1})$.
+
+(iii) $f_{-N}=\sum_{n\ge1}\gamma_ns^nE_{-N-n}$, so $\psi(N)=\sum_{n\ge1}\gamma_nQ^nS(N+n)=\sum_{n\ge1}\gamma_nQ^n\bigl(1+O(Q^{N+n+1})\bigr)=L(Q)+O(Q^{N+3})$, and $L(Q)=\cD$ by \eqref{eq:rho}.
+\end{proof}
+
+\begin{proposition}\label{prop:size}
+For every $\kappa\ge1$,
+\[
+Q^{-\kappa}y_\kappa=2\kappa-1-2\cD+O(Q^{\kappa-1}),\qquad Q^{-\kappa}a_\kappa=2\kappa-1-2\cD+O(Q^{\kappa-1}).
+\]
+\end{proposition}
+
+\begin{proof}
+The second statement is Lemma \ref{lem:A} (iii). For the first, $y_\kappa=s^\kappa\sum_Nf_N\CT[\Theta H_\kappa z^N]$ (each power of $s$ in $E(z)L(sz)$ has a Laurent polynomial in $z$ as its coefficient). By Lemma \ref{lem:theta} (ii), (iii) and the invariance of $\Theta$ and $H_\kappa$ under $z\to1/z$, $\CT[\Theta H_\kappa z^N]$ equals $(-1)^jQ^{j(j-1)/2}e_{\kappa,j}$ for $N=\pm(\kappa+2j)$ with $j\ge0$ and is $0$ otherwise; for $\kappa\ge1$ the two signs give different $N$. So, as $s^{-\kappa}\cdot s^{\kappa+2j}=Q^j$,
+\begin{equation}\label{eq:ysum}
+\Qi^2\,Q^{-\kappa}y_\kappa=\sum_{j\ge0}(-1)^jQ^{j(j+1)/2}\,e_{\kappa,j}\,\bigl(\phi(\kappa+2j)+\psi(\kappa+2j)\bigr).
+\end{equation}
+By Lemma \ref{lem:theta} (iii), $e_{\kappa,j}=\bigl(\Qi/(Q)_j\bigr)\bigl(1+O(Q^\kappa)\bigr)$ for $j\ge0$, and by Lemma \ref{lem:EL}, $\phi(\kappa+2j)+\psi(\kappa+2j)=2\kappa+4j-1+2\cD+O(Q^{\kappa-1})$. Hence, by \eqref{eq:D},
+\begin{align*}
+\Qi\,Q^{-\kappa}y_\kappa&=\sum_{j\ge0}\frac{(-1)^jQ^{j(j+1)/2}}{(Q)_j}\bigl(2\kappa+4j-1+2\cD\bigr)+O(Q^{\kappa-1})\\
+&=\Qi\bigl(2\kappa-1+2\cD-4\cD\bigr)+O(Q^{\kappa-1}),
+\end{align*}
+and dividing by the unit $\Qi$ does not change the order of the error.
+\end{proof}
+
+\section{Kronecker's formula and two vanishing sums}\label{sec:kron}
+
+\begin{lemma}\label{lem:kron}
+In $\RR$,
+\[
+\Theta(z)\,E(z)^2=\frac{(z^{-1}-z)\,\bigl(L(sz)-L(s/z)\bigr)}{s\,\Qi}.
+\]
+\end{lemma}
+
+\begin{proof}
+Kronecker's formula, the case $a=y$, $b=yQ$ of Ramanujan's ${}_1\psi_1$ summation \cite[(5.2.1)]{GR}, states for complex $Q$, $x$, $y$ with $|Q|<|x|<1$ and $y\notin Q^{\Z}$:
+\[
+\sum_{n\in\Z}\frac{x^n}{1-yQ^n}=\frac{\Qi^2\,(xy)_\infty\,(Q/(xy))_\infty}{(x)_\infty(Q/x)_\infty(y)_\infty(Q/y)_\infty}.
+\]
+Put $x=y=t$ with $|Q|<|t|<1$, and $\vartheta(x)=(x)_\infty(Q/x)_\infty$. For $n\ge0$, $t^n/(1-tQ^n)=\sum_{a\ge0}Q^{na}t^{n+a}$; for $n=-c<0$, $t^{-c}/(1-tQ^{-c})=-\sum_{a\ge0}Q^{c(a+1)}t^{-c-a-1}$. So $t\sum_nt^n/(1-tQ^n)=\sum_{n,a\ge0}Q^{na}t^{n+a+1}-\sum_{c,a'\ge1}Q^{ca'}t^{1-c-a'}=L(t)-L(Q/t)$, that is
+\[
+L(t)-L(Q/t)=t\,\Qi^2\,\vartheta(t^2)/\vartheta(t)^2 .
+\]
+With $t=sz$: $E(z)=1/\vartheta(t)$ and $\Theta(z)=\Qi\,(t^2/Q)_\infty(Q/t^2)_\infty=\Qi\,(1-t^2/Q)\,\vartheta(t^2)$. So $\Theta E^2=\Qi(1-t^2/Q)\vartheta(t^2)/\vartheta(t)^2=(1/t-t/Q)\bigl(L(t)-L(Q/t)\bigr)/\Qi$, and $1/t-t/Q=(z^{-1}-z)/s$. Both sides of the lemma are analytic in $|s|<|z|<1/|s|$, $|s|<1$, where their Laurent expansions in $z$ are the series in $\RR$; so the coefficients agree as functions of $s$ and hence as power series.
+\end{proof}
+
+\begin{lemma}\label{lem:vanish}
+\[
+\sum_{\kappa\ge0}\frac{y_\kappa}{(Q)_\kappa}=0,\qquad\sum_{\kappa\ge0}\frac{a_\kappa}{(Q)_\kappa}=-\sum_{\kappa\ge0}\frac{Q^\kappa A_{-\kappa}}{(Q)_\kappa}=0 .
+\]
+\end{lemma}
+
+\begin{proof}
+Both families are summable, since $y_\kappa$ and $a_\kappa$ are $O(Q^\kappa)$ (Proposition \ref{prop:size}).
+
+For the first sum, $\sum_\kappa s^\kappa H_\kappa(z)/(Q)_\kappa=E(z)$ by \eqref{eq:qbin}. So $\sum_\kappa y_\kappa/(Q)_\kappa=\CT[\Theta E^2L(sz)]$, which by Lemma \ref{lem:kron} is
+\[
+\frac1{s\,\Qi}\CT\bigl[(z^{-1}-z)L(sz)^2\bigr]-\frac1{s\,\Qi}\CT\bigl[(z^{-1}-z)L(sz)L(s/z)\bigr].
+\]
+$L(sz)^2$ contains only the powers $z^2,z^3,\dots$, so the first constant term is $0$. $L(sz)L(s/z)$ is invariant under $z\to1/z$, so its coefficients of $z$ and of $z^{-1}$ are equal, and the second constant term is $0$.
+
+For the second sum, $A_{-\kappa}=\Qi\sum_{N\ge0}\Omega(N-\kappa)/(Q)_N$, so
+\[
+\sum_{\kappa\ge0}\frac{Q^\kappa A_{-\kappa}}{(Q)_\kappa}=\Qi\sum_{\kappa,N\ge0}G(\kappa,N),\qquad G(\kappa,N)=\frac{Q^\kappa\,\Omega(N-\kappa)}{(Q)_\kappa(Q)_N}.
+\]
+$G(\kappa,N)$ has order at least $\max(\kappa,N)$, so the family is summable and may be rearranged. It is antisymmetric: $G(\kappa,\kappa)=0$, and for $N=\kappa+r$ with $r\ge1$, $Q^\kappa\Omega(N-\kappa)=Q^{\kappa+r}\gamma_r=Q^N\gamma_r=-Q^N\Omega(\kappa-N)$, with the same denominator, so $G(\kappa,N)=-G(N,\kappa)$. The sum over all pairs is therefore $0$.
+\end{proof}
+
+\section{Proof of the theorems}\label{sec:proof}
+
+Let $(g_\kappa)$ and $(h_\kappa)$ be the sequences in $\Z[Q]$ with
+\[
+X_{\kappa+2}=X_{\kappa+1}+Q^\kappa X_\kappa\quad(\kappa\ge0),\qquad(g_0,g_1)=(0,1),\quad(h_0,h_1)=(1,0).
+\]
+Since $X_{\kappa+2}-X_{\kappa+1}=O(Q^\kappa)$, both converge coefficientwise; let $g_\infty$, $h_\infty$ be the limits. As $g_2=h_2=1$, both limits have constant term $1$. (They are the two Rogers--Ramanujan series, by Schur's polynomial identities; this is not used.) Further let
+\[
+g^*=\sum_{\kappa\ge0}\frac{Q^\kappa g_\kappa}{(Q)_\kappa},\qquad h^*=\sum_{\kappa\ge0}\frac{Q^\kappa h_\kappa}{(Q)_\kappa};
+\]
+their constant terms are $g_0=0$ and $h_0=1$.
+
+\begin{proof}[Proof of Theorem \ref{thm:all}]
+By Proposition \ref{prop:rec} and Lemma \ref{lem:A} (ii), $y_\kappa\in\Z[[Q]]$ and $d_\kappa=y_\kappa-a_\kappa$ satisfies
+\[
+d_{\kappa+2}=Q^{\kappa+2}d_\kappa+Q\,d_{\kappa+1}\qquad(\kappa\ge0).
+\]
+By Proposition \ref{prop:start}, $d_1=2QP_3+QA_{-1}$ is divisible by $Q$. If $Q^\kappa$ divides $d_\kappa$ and $Q^{\kappa+1}$ divides $d_{\kappa+1}$, then $Q^{\kappa+2}$ divides $d_{\kappa+2}$; so by induction $\delta_\kappa=Q^{-\kappa}d_\kappa$ is a power series for every $\kappa$, and
+\[
+\delta_{\kappa+2}=\delta_{\kappa+1}+Q^\kappa\delta_\kappa,\qquad\text{hence}\qquad\delta_\kappa=\delta_0\,h_\kappa+\delta_1\,g_\kappa .
+\]
+
+\emph{First condition.} By Proposition \ref{prop:size}, $\delta_\kappa=O(Q^{\kappa-1})$ for $\kappa\ge1$. Letting $\kappa\to\infty$ gives $h_\infty\,\delta_0+g_\infty\,\delta_1=0$.
+
+\emph{Second condition.} By Lemma \ref{lem:vanish}, $\sum_\kappa Q^\kappa\delta_\kappa/(Q)_\kappa=\sum_\kappa(y_\kappa-a_\kappa)/(Q)_\kappa=0$, that is $h^*\,\delta_0+g^*\,\delta_1=0$.
+
+\emph{The determinant.} $h_\infty\,g^*-g_\infty\,h^*$ has constant term $1\cdot0-1\cdot1=-1$, so it is a unit of $\Q[[Q]]$. Hence $\delta_0=\delta_1=0$, and $\delta_\kappa=0$ for every $\kappa$. This is $y_\kappa=a_\kappa=-Q^\kappa A_{-\kappa}$. The statements $y_0=2P_1$, $y_1=2QP_3$ are Proposition \ref{prop:start}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{thm:main}]
+By Theorem \ref{thm:all}, $2P_1=y_0=-A_0$ and $2QP_3=y_1=-QA_{-1}$. The forms of $A_0$ and $A_{-1}$ are those stated after \eqref{eq:defs} and in Lemma \ref{lem:single}.
+\end{proof}
+
+\section{Remarks}\label{sec:rem}
+
+\begin{remark}[the recessive solution]\label{rem:recessive}
+Let $F(x)=\sum_{n\ge0}x^nQ^{n^2}/(Q)_n$ and $r_\kappa=(-1)^\kappa Q^{\kappa(\kappa-1)/2}F(Q^\kappa)$. From $F(x)-F(xQ)=xQ\,F(xQ^2)$ one gets $r_{\kappa+2}=r_{\kappa+1}+Q^\kappa r_\kappa$, so $r_\kappa$ is a solution of the homogeneous recurrence, of order $\kappa(\kappa-1)/2$. The first condition in the proof of Theorem \ref{thm:all} cannot exclude a multiple of it; this is why a second condition is needed. With $r_0=F(1)$, $r_1=-F(Q)$ one has $r_\kappa=F(1)h_\kappa-F(Q)g_\kappa$, and
+\[
+\sum_{\kappa\ge0}\frac{Q^\kappa r_\kappa}{(Q)_\kappa}=\sum_{n\ge0}\frac{Q^{n^2}}{(Q)_n}\,(Q^{n+1})_\infty=\Qi\sum_{n\ge0}\frac{Q^{n^2}}{(Q)_n^2}=1
+\]
+by \eqref{eq:qbin} and the Durfee square identity. So $F(1)h^*-F(Q)g^*=1$. Since $r_\kappa\to0$, also $F(1)h_\infty=F(Q)g_\infty$, and by Schur's polynomial identities (classical) $g_\infty=F(1)$ and $h_\infty=F(Q)$, the two Rogers--Ramanujan series. Hence $h_\infty g^*-g_\infty h^*=-1$ exactly.
+\end{remark}
+
+\begin{remark}[why the point $w=1$]
+The second condition is the value at $w=1$ of the generating function $\sum_\kappa y_\kappa w^\kappa/(Q)_\kappa$. At this point the kernel $\sum_\kappa H_\kappa(z)(sw)^\kappa/(Q)_\kappa$ is $E(z)$ itself, the weight becomes $\Theta E^2$, and by Lemma \ref{lem:kron} this is $(z^{-1}-z)$ times the part of $L$ that is odd under $t\to Q/t$. On the side of the double sums the same point is where $1/((t)_\infty(Qw/t)_\infty)$ becomes symmetric under $t\to Q/t$, against the antisymmetry of $\sum_K\Omega(K)t^{-K}=L(Q/t)-L(t)$. At $w=-1$, for instance, neither sum vanishes (numerically).
+\end{remark}
+
+\begin{remark}[the whole sequence]
+For $\kappa\ge2$ the series $A_{-\kappa}$ are determined by $A_0$, $A_{-1}$ and the recurrence. They are the input for the forms of \cite{BLR} with $k\ge2$: in the project repository the negative coefficients are written there as sums, over the inner summation indices of the polynomials $H_n(k,\ell;b;q)$, of linear combinations of the series $Q^\kappa A_{-\kappa}$. This is not proved in the present paper. In this sense Theorem \ref{thm:all}, and not only its cases $\kappa=0,1$, is what the families of \cite{BLR} need.
+\end{remark}
+
+\begin{remark}[questions]
+(1) Is there a proof of Theorem \ref{thm:main} by Bailey pairs, parallel to the proof of \eqref{eq:pos} in \cite{BLR}? (2) The series $\sum_n(Q)_nQ^{n+1}h_n$ is the value at $x=1$ of $\sum_n(Q)_nQ^{n+1}\sum_i\qbin{n}{i}x^i$; is there a second variable in the cone sums that corresponds to $x$? (3) Do the single sums of Theorem \ref{thm:main} have a combinatorial meaning, as $\sigma$ and $\sigma^*$ have for partitions into distinct parts \cite{ADH}?
+\end{remark}
+
+\section{Computations and formalisation}\label{sec:comp}
+
+\subsection*{Formalisation} The statements of Sections \ref{sec:double} to \ref{sec:proof} are formalised in Lean~4 (version 4.36.0, with Mathlib) in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{lean/}, over $K[[s]]$ for a field $K$ in which $2\ne0$. The main declarations are \texttt{MockTheta.ZS.theorem213} (Theorem \ref{thm:all}: $y_\kappa=-Q^\kappa A_{-\kappa}$; file \texttt{MockTheta/Kronecker.lean}), \texttt{lemmaP130} (Proposition \ref{prop:start}; \texttt{MockTheta/LemmaP130.lean}), \texttt{theorem144\_}$\gamma$ (Proposition \ref{prop:rec}; \texttt{MockTheta/LemmaP129.lean}), \texttt{theorem212} (Proposition \ref{prop:size}) and \texttt{theorem103} (the first equalities of \eqref{eq:P1} and \eqref{eq:P3}, with the cone sums \eqref{eq:Nminus}, the second in the form $P_3=-\tfrac12A_{-1}$; \texttt{MockTheta/Theorem103.lean}). In the formal proof Lemma \ref{lem:kron} is derived inside the ring of formal series, without the analytic form of Kronecker's formula. Not formalised: Lemma \ref{lem:single}, Corollary \ref{cor:maass} and everything about Maass forms. Three steps of the proofs above are in the form found during the formalisation: the antisymmetry argument in Lemma \ref{lem:vanish}, the termwise cancellation in Lemma \ref{lem:EL} (ii), and the divisibility induction in the proof of Theorem \ref{thm:all}.
+
+\subsection*{Computations} The ancillary files contain programs in exact arithmetic that test the statements from their definitions. \texttt{anc/verify\_paper.py} (17 checks, a few seconds, no packages needed) checks, below $Q^{60}$: Theorem \ref{thm:main} in all four forms against the cone sums \eqref{eq:Nminus}; the identities \eqref{eq:pos}; Lemma \ref{lem:A} for $-34\le j\le1$; the second sum of Lemma \ref{lem:vanish}; and the determinant and the limits of Remark \ref{rem:recessive}. With $y_\kappa$ computed from the definition \eqref{eq:defs} as a constant term, it checks below $Q^{30}$: Theorem \ref{thm:all} and Proposition \ref{prop:start} for $\kappa\le8$, and the recurrence of Proposition \ref{prop:rec}. The other files are programs from the repository, with their logs: those written with the proofs (\texttt{anc/v149\_proof.py} for Sections \ref{sec:rec} and \ref{sec:start}, \texttt{anc/v201\_first.py} for Sections \ref{sec:size} to \ref{sec:proof}) and an independent check of the first, written separately by a second model (\texttt{anc/v149\_check.py}; it tests Proposition \ref{prop:start} point by point on the cone). The second model's check of the second program is in the repository (\texttt{psi\_star/v201/check\_v201.py}); it needs other files there and is not included. These programs use python-flint and mpmath. They use the labels of the repository: Theorem \ref{thm:all} is Theorem 213 there, Theorem \ref{thm:main} is Theorem 103, Propositions \ref{prop:rec} and \ref{prop:start} are Theorem 144 and Lemma P130, Lemmas \ref{lem:theta} to \ref{lem:inv} are Lemmas P126 to P129, Lemma \ref{lem:thetaE} is Lemma P123, Lemma \ref{lem:A} is Lemma P207, Lemma \ref{lem:EL} and Proposition \ref{prop:size} are Lemmas P214, P215, P218 and Theorem 212, and Lemmas \ref{lem:kron}, \ref{lem:vanish} are Lemmas P216, P217; $A_j$ and $\Omega$ are written $A'_j$ and $\Omega'$ there.
+
+\section*{Use of AI tools}
+
+The proofs and the text of this paper were produced with AI systems (Claude Fable 5.2 and Claude Opus 5.5, Anthropic; Gemini Neon, Google), which also wrote the formalisation, the programs of Section \ref{sec:comp} and carried out the literature search. The author directed the project and is responsible for the content.
+
+\begin{thebibliography}{99}
+\bibitem{ADH} G. E. Andrews, F. J. Dyson, D. Hickerson, Partitions and indefinite quadratic forms, Invent. Math. 91 (1988), 391--407.
+\bibitem{BLR} K. Bringmann, J. Lovejoy, L. Rolen, On some special families of $q$-hypergeometric Maass forms, Int. Math. Res. Not. IMRN 2018, no. 18, 5537--5561; arXiv:1603.01783.
+\bibitem{Co} H. Cohen, $q$-identities for Maass waveforms, Invent. Math. 91 (1988), 409--422.
+\bibitem{GR} G. Gasper, M. Rahman, Basic hypergeometric series, 2nd ed., Encyclopedia Math. Appl. 96, Cambridge Univ. Press, 2004.
+\bibitem{KRW} M. Krauel, L. Rolen, M. Woodbury, On a relation between certain $q$-hypergeometric series and Maass waveforms, Proc. Amer. Math. Soc. 145 (2017), 543--557; arXiv:1512.04452.
+\bibitem{LNR} Y. Li, H. T. Ngo, R. C. Rhoades, Renormalization and quantum modular forms, Part I: Maass wave forms, arXiv:1311.3043.
+\bibitem{Zw} S. Zwegers, Mock Maass theta functions, Q. J. Math. 63 (2012), 753--770.
+\end{thebibliography}
+
+\end{document}
