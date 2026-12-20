@@ -418,7 +418,9 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      245: 'The Maass forms of BLR, k = 1',                         # tenth-order phi_10, psi_10 mod 4 and mod 8
                      246: 'The z-family, roots of unity',                          # Observation M97: amplitude zeros on |z| = 1
                      247: 'The Maass forms of BLR, k = 1',                         # Observation M101 proved unconditionally
-                     248: 'The z-family, roots of unity'}                          # all-orders Laplace & second term -2pi i sbar_1/X
+                     248: 'The z-family, roots of unity',                          # all-orders Laplace & second term -2pi i sbar_1/X
+                     249: 'The Maass forms of BLR, k = 1',                         # F_1(1/zeta) = -2 P_1(zeta), F_3(1/zeta) = 2 P_3(zeta)
+                     250: 'The Maass forms of BLR, k = 1'}                         # two-variable refinement & direct q-series proof of factor-2 limits
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:
