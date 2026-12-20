@@ -5641,6 +5641,69 @@
    ]
   },
   {
+   "id": "Theorem 261",
+   "v": 243,
+   "kind": "Theorem",
+   "label": "261",
+   "status": "partial",
+   "parts": {
+    "a, κ-optimality": "proved",
+    "b, κ-optimality": "proved",
+    "c, κ-optimality": "proved",
+    "d, κ-optimality": "proved",
+    "e, κ-optimality": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V243.kap243_thm261a",
+     "part": "a, κ-optimality",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Kappa.lean",
+     "line": 200,
+     "scope": "**v243 Theorem 261 (a), the optimisation over `κ`.** For Euler's product, `μ(κ)` has its unique global minimum on `{κ > 0 : β(κ) > 0}` at `κ* = 3/2`, with value `41π²/(21π² − 30)`. [formalises: v243 Theorem 261 (a, κ-optimality)]"
+    },
+    {
+     "name": "MockTheta.V243.kap243_thm261b",
+     "part": "b, κ-optimality",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Kappa.lean",
+     "line": 311,
+     "scope": "**v243 Theorem 261 (b), the optimisation over `κ`.** For Cohen's `σ*`, `μ(κ)` has its unique global minimum on `{κ > 0 : β(κ) > 0}` at `κ* = 3/2`, with value `1025π²/(525π² − 1622)`. [formalises: v243 Theorem 261 (b, κ-optimality)]"
+    },
+    {
+     "name": "MockTheta.V243.kap243_thm261c",
+     "part": "c, κ-optimality",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Kappa.lean",
+     "line": 369,
+     "scope": "**v243 Theorem 261 (c), the optimisation over `κ`.** For `ψ`, `φ`, `ν`, `μ(κ)` has its unique global minimum on `κ > 0` at `κ* = 1`, with value `3`. [formalises: v243 Theorem 261 (c, κ-optimality)]"
+    },
+    {
+     "name": "MockTheta.V243.kap243_thm261d",
+     "part": "d, κ-optimality",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Kappa.lean",
+     "line": 432,
+     "scope": "**v243 Theorem 261 (d), the optimisation over `κ`.** For `Ψ₃`, `μ(κ)` has its unique global minimum on `{κ > 0 : β(κ) > 0}` at `κ* = 1`, with value `7/3`. [formalises: v243 Theorem 261 (d, κ-optimality)]"
+    },
+    {
+     "name": "MockTheta.V243.kap243_thm261e",
+     "part": "e, κ-optimality",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Kappa.lean",
+     "line": 515,
+     "scope": "**v243 Theorem 261 (e), the optimisation over `κ`.** For `W₂` and `L`, `μ(κ)` has its unique global minimum on `{κ > 0 : β(κ) > 0}` at `κ* = (−1 + √((35π² + 96)/(3(π² + 8))))/2`, with value `4π²/(5π² + 8 − √((π² + 8)(35π² + 96)/3))`. [formalises: v243 Theorem 261 (e, κ-optimality)]"
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ]
+  },
+  {
    "id": "Theorem 262",
    "v": 243,
    "kind": "Theorem",

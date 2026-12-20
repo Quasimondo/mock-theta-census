@@ -206,6 +206,7 @@ public import MockTheta.IrrMockThm
 public import MockTheta.IrrMockGDeg
 public import MockTheta.IrrV243
 public import MockTheta.IrrV243Crit
+public import MockTheta.IrrV243Kappa
 public import MockTheta.IrrV243Opt
 public import MockTheta.IrrV243Win
 public import MockTheta.IrrMockB2
