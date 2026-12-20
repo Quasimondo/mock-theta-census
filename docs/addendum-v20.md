@@ -123,7 +123,7 @@ Notes.
 
 1. Odd X and general roots of unity e^{2πih/k}: these correspond to x → h/k, where the dual nome tends to another root of unity; the formula of v12 still holds for Im x > 0, but the limits of W, W₃ and the size of the integrals are different. Not looked at.
 2. The same for the z-family (needs the growing integral for a ≠ ½, v19 §6.3, and a bound for J(a/b) at real x).
-3. The second-order term of Theorem 10.
+3. The second-order term of Theorem 10 (proved to all orders in v248, Theorems 271–272).
 4. The remaining items of v19 §8.
 
 ---

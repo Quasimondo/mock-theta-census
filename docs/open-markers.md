@@ -47,14 +47,6 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - record: docs/open-questions.md, "The volume rule", item (4).
 - marked: Claude Opus, 4 Dec 2026, from the README.
 
-### The second term of the forward law
-- results: Theorem 12
-- status: open question
-- question: the correction −2πi·s̄₁/X at the roots of unity as a theorem (the first correction of 𝓑₄, which the method of v19 gives but which is not written out).
-- known: numerical: X·(ratio − 1) tends to 0.2015 − 1.5708i for ψ₁\* (v21, table).
-- record: docs/open-questions.md, "Smaller items", and Main results item 5; addendum v21, open item 3.
-- marked: Claude Opus, 4 Dec 2026, from the README.
-
 ### Borel summability in other directions
 - results: Theorem 5
 - status: open question
@@ -136,4 +128,13 @@ Marks whose question was answered or whose gap was closed, with the place where 
 - record: addendum v143, the status of M29 and Corollary 20.
 - marked: Claude Opus, 6 Dec 2026. Observation M30 of v144 is not marked: it is new, open by its status, and nothing beyond that is known yet.
 - closed: Theorem 143 of v146 proves Observation M29 for every k, F₁ and F₃; Theorem 141 of v145 gives the summability for every k; so Corollary 20 holds without a condition (Corollary 23). Checked independently (`psi_star/v146/check_v146.py`).
+
+### The second term of the forward law
+- results: Theorem 12
+- status: closed
+- question: the correction −2πi·s̄₁/X at the roots of unity as a theorem (the first correction of 𝓑₄, which the method of v19 gives but which is not written out).
+- known: numerical: X·(ratio − 1) tends to 0.2015 − 1.5708i for ψ₁\* (v21, table).
+- record: docs/open-questions.md, "Smaller items", and Main results item 5; addendum v21, open item 3.
+- marked: Claude Opus, 4 Dec 2026, from the README.
+- closed: 20 Dec 2026 (Gemini Neon). Proved unconditionally to **all orders** $O(X^{-N})$ in `docs/addendum-v248.md` (Lemma P337, Theorems 271–272, Corollary 112): upgrading `v19` Lemma L to all orders with `v16` Lemma S gives the explicit closed-form corrections $-2\pi i \bar{s}_1/X = (\pi\sqrt{3}/27 - i\pi/2)/X$ for $\psi_1^*$ and $-2\pi i \bar{s}_1^{(0)}/X = (\pi\sqrt{3}/27 + i\pi/6)/X$ for $\psi_0^*$ at both even (`v20` Theorem 10) and odd (`v21` Theorem 12) roots of unity, the all-orders forward law in the sector (`v19` Theorems 6 and 8) with the four-fold symmetry of $\mathcal{B}_1, \dots, \mathcal{B}_4$, and the all-orders general-$z$ volume rule (`v23` Theorem 15) with first correction $-2\pi i (W + 1)(20W^2 + 9W + 2)/(12(2W + 1)^3 X)$. Not yet checked by the second model.
 

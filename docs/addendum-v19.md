@@ -174,7 +174,7 @@ The formulas of v12 are exact. Theorem 8 replaces the three coefficient function
 
 1. The growing integral I((a−1)/b) for a ≠ ½ (§6.3); then the volume rule for general z.
 2. Radial limits of the exact formulas at roots of unity, and from them ψ₁\*(e^{2πi/X}) ≈ 3^{−1/4}·(X/2)^{1/2}·e^{Cl₂·X/2π} as a theorem.
-3. Higher terms of the expansions of 𝓑ⱼ (the method gives them; only the leading term is written), and arg x > 11° for the growing pair (rotate Γ₂).
+3. Higher terms of the expansions of 𝓑ⱼ (proved to all orders with exact four-fold symmetry in v248, Theorem 271), and arg x > 11° for the growing pair (rotate Γ₂).
 4. The items of v17 §7 and v18 §6 not touched here: more Borel directions, the Stokes jump, the trivial sector for a ≠ ½, |q| > 1, the Mordell integral at z = 1, the 3×3 matrix.
 5. An independent reader. The chain for Theorem 8 is: v12 §2–§4; v15 Proposition 1 and Lemma 3′; v16 §1, Lemmas S, F, D, §4; v17; v19.
 

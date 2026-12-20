@@ -85,7 +85,7 @@ The integrals at real x are computed as in v20 (double precision, Faddeev's inte
 
 1. Roots e^{2πih/k} with h ≠ 1: x → h/k is not small, so the asymptotics of v15–v19 do not apply directly. The exact formula of v12 still holds for Im x > 0.
 2. X = 3 (x = ⅓ is outside the range |x| ≤ ¼ in which the bounds of v16 were proved; the formula presumably holds, not checked).
-3. The second-order term −2πi·s̄₁/X as a theorem (it is the first correction of 𝓑₄, which the method of v19 gives but which is not written out).
+3. The second-order term −2πi·s̄₁/X as a theorem (proved to all orders in v248, Theorems 271–272).
 4. The remaining items of v19 §8 and v20 §5.
 
 ---
