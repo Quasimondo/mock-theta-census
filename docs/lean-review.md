@@ -1274,10 +1274,10 @@ None at the moment.
 
 ## v212 Theorem 224
 
-- **Lean:** `MockTheta.V211.wstar_cut`, `lean/MockTheta/Theorem225.lean`; status partial. (Reviewed 18 Dec 2026, commit `0227d2a`.)
-- **Statement:** |W*(n) − W_{J′(n)}(n)| ≤ C·e^{0.994√n} for n ≥ N, J′(n) = ⌊√n/4⌋.
-- **Scope:** the exponent 0.994 in place of the text's 0.9·√V = 0.9067 (with a power n^C); the proof uses an explicit Morse map (ρ = 0.16, κ₁ ≥ 0.0188, `MinusMorseX.lean`) instead of the computer-assisted Lemma P248 (ρ_i = 0.28), which gives the weaker exponent; 0.994 is what Theorem 225 needs. W*, W_J and b_j as in Theorem 222 (circle-integral form of B_j). C, N not explicit (nor in the text).
-- **Verdict:** matches in part (weaker exponent, enough for Theorem 225).
+- **Lean:** `MockTheta.V211.theorem224`, `lean/MockTheta/Theorem224.lean`; status proved. (Reviewed 20 Dec 2026, commit `dcd59b6`; earlier review of 18 Dec, commit `0227d2a`, was of the weaker form with exponent 0.994 in `Theorem225.lean`.)
+- **Statement:** there are C, N with |W*(n) − W_{J′(n)}(n)| ≤ C·n³·e^{0.9√V√n} for n ≥ N, J′(n) = ⌊√n/4⌋.
+- **Scope:** the text's exponent 0.9·√V = 0.9067 and its cut ⌊√n/4⌋ (= ⌊κ/t_n⌋ with κ = √V/8); the text's power n^C is n³ here. W*, W_J and b_j as in Theorem 222 (circle-integral form of B_j). The Morse map is the certified one of `MinusMorseY.lean` (ρ = 0.244, κ₁ ≥ 0.1142) in place of the computer-assisted Lemma P248, which the text cites. C, N not explicit (nor in the text).
+- **Verdict:** matches.
 
 ## v212 Theorem 225
 
@@ -1285,3 +1285,18 @@ None at the moment.
 - **Statement:** |OE(n) − M_{J(n)}(n) − (−1)ⁿW_{J′(n)}(n)| ≤ C·e^{0.994√n} for n ≥ N, with J(n) = ⌊0.26(4n/V)^{1/2}⌋ and J′(n) = ⌊√n/4⌋.
 - **Scope:** the cuts are the text's (J(n) is the text's own definition; its ⌊0.5162√n⌋ is the rounded form, as the text says); the exponent 0.994 as in the text. The two series in circle-integral form (the text writes the Bessel form; they agree by Lemma P194 (a) of v190, not formalised); the coefficients those of the recipe (R), equal to α_j, β_j of the note by Theorem 226 (formalised, reviewed 18 Dec). Proof: `corollary73_a_final` and `wstar_cut`, so no hypotheses.
 - **Verdict:** matches.
+
+## v239 Lemma P321
+
+- **Lean:** `MockTheta.criterion`, `lean/MockTheta/IrrCriterion.lean`; part (c) only. (Reviewed 20 Dec 2026, commit `b18afa8`; not yet in `lean/lean-status.json`.)
+- **Statement:** if a_M → ∞, a_{M+1} ≤ (1 + ε)a_M eventually for every ε > 0, (P_M, Q_M) ∈ ℤ² with 𝓛_M = Q_Mξ − P_M ≠ 0 eventually, |Q_M| ≤ e^{(α+ε)a_M} and e^{−(β+ε)a_M} ≤ |𝓛_M| ≤ e^{−(β−ε)a_M} eventually for every ε > 0, with α ≥ 0, β > 0, then ξ is irrational and μ(ξ) ≤ 1 + α/β, where μ(ξ) ≤ m means: for every ε > 0, |ξ − p/q| ≥ q^{−(m+ε)} for all p and all large q.
+- **Scope:** the text's limit hypotheses written as eventual bounds for each ε (equivalent, since α ≥ 0 makes log max(1, |q_M|) and log|q_M| interchangeable in the bound); only the upper half of a_M/a_{M−1} → 1 is assumed, so the Lean statement is slightly stronger. Parts (a) and (b) are not formalised.
+- **Verdict:** matches (part (c)).
+
+## v239 Lemma P320
+
+- **Lean:** `MockTheta.Sc_eq`, `lean/MockTheta/IrrQBin.lean`; part (b) at a = 0 only. (Reviewed 20 Dec 2026, commit `b18afa8`; not yet in `lean/lean-status.json`.)
+- **Statement:** in every commutative ring, with e_j = (−1)^j x^{C(j,2)} [M; j]_x (x^{M+2−j}; x)_j, the coefficient Σ_{j≤M} e_j (x; x)_{m−j} of z^m in Q_M(z)G_0(z; x) is 0 for M < m ≤ 2M and equals x^{M(M+1)}(x; x)_{m−M}(x^{m−2M}; x)_M for m ≥ 2M + 1.
+- **Scope:** a = 0 and Q = x (Euler's product; σ* with x = q²), which is r_m of (b) at a = 0, since (x; x)_{m−M−1}/(x; x)_{m−2M−1} = (x^{m−2M}; x)_M. The general a, part (a), and the coefficients m ≤ M (which define P_M) are not formalised.
+- **Verdict:** matches (part (b) at a = 0).
+
