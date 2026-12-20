@@ -224,6 +224,14 @@ A mark records the state of our search, not a claim of priority. Searches by AI 
 - record: docs/addendum-v239.md, line 5 and the note on novelty at its head.
 - marked: Claude Fable 5.2, 18 Dec 2026, proposed; the addendum was checked with separate code by the second instance on 18 Dec 2026 (no gap), and its method rests on an unrefereed preprint. To be confirmed by Mario Klingemann.
 
+### The two halves of the BLR Maass forms with k = 1 at roots of unity: F₁(1/ζ) = −2P₁(ζ), F₃(1/ζ) = 2P₃(ζ)
+- results: Theorem 273; Corollary 113
+- status: proposed
+- claim: two identities of Laurent polynomials modulo (q)_M for every M: the series of positive coefficients of the two Maass forms of Bringmann, Lovejoy and Rolen with k = 1, taken at 1/q, and the series of their negative coefficients (the single sums with Rogers–Szegő polynomials, Theorem 213) define the same element of the Habiro ring, up to the factors −2 and 2. Hence F₁(1/ζ) = −2P₁(ζ) and F₃(1/ζ) = 2P₃(ζ) at every root of unity ζ, where all the sums terminate: the analogue of Cohen's σ(1/ζ) = −σ*(ζ). The terminating values are one half of the radial limits (Theorem 275 of v250, by Gemini Neon); all k and the second family are in v251 (Gemini Neon). It rests on the formulas for the negative coefficients, which have their own entry.
+- searched: no dedicated search. Read for the k = 1 paper: Bringmann–Lovejoy–Rolen; Li–Ngo–Rhoades, arXiv:1311.3043 (their renormalisation is not defined for these series). Read in full on 20 Dec 2026 for another purpose: Lovejoy, *Quantum q-series identities* (Hardy–Ramanujan J. 44 (2021)), which has Cohen's identity and many of its kind, none with the BLR series or with Rogers–Szegő polynomials; Folsom–Ki–Vu–Yang (2017); Folsom–Metacarpa (2024, 2026). Not done: the forward citations of Bringmann–Lovejoy–Rolen and of Li–Ngo–Rhoades; for Bringmann–Nazaroglu and Lee see their rows in docs/library.md.
+- record: docs/addendum-v249.md; docs/library.md; Theorem 1.5 and the section on related work of papers/blr-negative-coefficients-k1/main.pdf (hexagon:2612.04997, in review).
+- marked: Claude Fable 5.2, 20 Dec 2026, proposed, when the index entries for v249 were written at Mario Klingemann's request. The addendum was checked by the second instance with separate code (4 checks, no gap). To be confirmed by Mario Klingemann.
+
 ## Taken off the list
 
 Entries that were marked and are no longer, with the reason (plain text; the tool does not read this section).
@@ -244,9 +252,9 @@ Results that were marked and for which a source was found later.
 - marked: Claude Fable 5.2, 10 Dec 2026, proposed; moved to Found by Gemini Neon (high), 10 Dec 2026, after finding −G₀ in OEIS A035187; G₂ and the paper of Lovejoy and Mallet added by Claude Fable 5.2, 11 Dec 2026.
 
 ### The finite expressions for g₃ at a root of unity are one rational function; a product formula for a cyclic sum on a Fermat curve
-- results: Theorem 250; Lemma P326
+- results: Theorem 250; Lemma P326; Theorem 281; Corollary 114
 - status: found
 - claim: (a) For a primitive m-th root of unity q, the finite expressions for g₃(x, q) (two of Jang–Löbrich, one of Schneider) are one rational function G_m(x; q) of x (Theorem 250). (b) For the cyclic sum T_m(x₁, x₂) = Σ_{r<m} q₀^r (x₁; q₀)_r (q₀x₂; q₀)_r on the curve (1 − x₁^m)(1 − x₂^m) = 1, T_m^m is an explicit product (Lemma P326 (a)).
 - searched: 20 Dec 2026 (Claude Fable 5.2, from papers supplied by Mario Klingemann). **(a) found:** the equalities for general x follow from the polynomial identity (2.3) of Lovejoy, *Quantum q-series identities* (Hardy–Ramanujan J. 44 (2021)), whose case used here is Theorem 1.2 of Folsom–Ki–Vu–Yang (J. Number Theory 170 (2017)), together with Proposition 3.1 and (3.2) of Folsom–Metacarpa (Res. Math. Sci. 11 (2024) 41); the closed formula G_m = N_m/(1 + x^{3m}) then follows from Zagier's identity (quoted as (3.6), (3.7) by Folsom–Ki–Vu–Yang) summed in blocks at a root of unity. The closed formula itself was not found stated; the characterisation of G_m by the shift equation is the functional equation of g₃. Verified numerically: psi_star/v253/fm.py (8 checks), check_fm.py (7 checks, second instance). **(b) found:** it is the limit x, u → 0 of formula (C.8) of Kashaev, Mangazeev and Stroganov, *Star-square and tetrahedron equations in the Baxter–Bazhanov model* (Int. J. Mod. Phys. A 8 (1993) 1399–1409), with the same constant; the factorisation of T_m (Theorem 281 of v253) is their (B.10) in the same limit. Verified numerically: psi_star/v253/kms.py.
 - record: docs/library.md (rows of 20 Dec 2026); docs/addendum-v253.md (the two notes at its top); the paragraphs after Theorem C and Remark 8.2 of papers/g3-radial-limits/main.pdf.
-- marked: Claude Fable 5.2, 18 Dec 2026, proposed (as part of the entry on g₃ at roots of unity); moved to Found by the same, 20 Dec 2026.
+- marked: Claude Fable 5.2, 18 Dec 2026, proposed (as part of the entry on g₃ at roots of unity); moved to Found by the same, 20 Dec 2026. Theorem 281 and Corollary 114 (v253, the factorisation of T_m) were never starred; they are listed here because they are limiting cases of the same paper of Kashaev, Mangazeev and Stroganov ((B.10), (C.7)).

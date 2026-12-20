@@ -253,6 +253,8 @@ cd ../v240 && python3 mock_theta_irrationality.py             # irrationality ex
 cd ../v241 && python3 v241_verify.py                         # S'_{m-1}(1; zeta) != 0 for 5 | m in characteristic 5; psi_0 at every root of unity; by Gemini Neon (7 s)
 cd ../v242 && python3 g3_boundary_limits.py                  # g_3 at the cusps with ||alpha|| = 1/6: product formula on a Fermat curve, limit of g_3 - M/2; by Gemini Neon (11 s)
 cd ../v243 && python3 opt_and_third_order.py                 # irrationality exponents: optimal number of iterations, negative bases, f, omega, chi, rho; by Gemini Neon (24 s)
+cd ../v249 && python3 roots.py                                # BLR k = 1 at roots of unity: Theorem 273 exactly for M <= 14, with the quotients (under 1 s)
+cd ../v253 && python3 factor.py && python3 kms.py && python3 fm.py   # cyclic sum on the Fermat curve: factorisation; the formulas of Kashaev-Mangazeev-Stroganov and their limit; G_m of v238 against Folsom-Metacarpa, Lovejoy, Folsom-Ki-Vu-Yang, Zagier (5 s)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)
