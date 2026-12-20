@@ -17,7 +17,7 @@ Complete unconditional proofs of both parts of Observation M101 (v245):
       to n = 8k + 2 (phi_10) and n = 8k + 4 (psi_10).
 
 Run:
-    source /home/mario/venvs/general/bin/activate && python psi_star/v247/proof_m101.py
+    python3 psi_star/v247/proof_m101.py
 """
 
 import math

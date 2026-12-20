@@ -16,6 +16,5 @@ Unconditional proofs of both parts of Observation M101 of `docs/addendum-v245.md
 ## Usage
 
 ```bash
-source /home/mario/venvs/general/bin/activate
 python psi_star/v247/proof_m101.py
 ```
