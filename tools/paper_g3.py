@@ -252,7 +252,8 @@ def main():
            ("v238/check_v238b.py", "v238_check_b.py"), ("v238/run_log_check_v238b.txt", "v238_check_b.log"),
            ("v242/g3_boundary_limits.py", "v242_g3_boundary_limits.py"), ("v242/run_log.txt", "v242_g3_boundary_limits.log"),
            ("v242/check_v242.py", "v242_check.py"), ("v242/run_log_check_v242.txt", "v242_check.log"),
-           ("v242/check_v242_jl44.py", "v242_check_jl44.py"), ("v242/run_log_check_v242_jl44.txt", "v242_check_jl44.log")]
+           ("v242/check_v242_jl44.py", "v242_check_jl44.py"), ("v242/run_log_check_v242_jl44.txt", "v242_check_jl44.log"),
+           ("v253/factor.py", "v253_factor.py"), ("v253/run_log.txt", "v253_factor.log")]
     with zipfile.ZipFile(OUT / "hexagon-submission.zip", "w", zipfile.ZIP_DEFLATED) as z:
         info = zipfile.ZipInfo("main.tex", date_time=(2026, 12, 20, 0, 0, 0)); info.compress_type = zipfile.ZIP_DEFLATED
         z.writestr(info, tex.encode("utf-8"))

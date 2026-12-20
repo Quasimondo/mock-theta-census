@@ -1,0 +1,7 @@
+PASS  1. Theorem 281 (factorisation)   largest deviation 4.26e-38
+PASS  2. u^m = (-1)^(m-1), |g|^2 = m   largest deviation 3.37e-28
+PASS  3. (2.1) the m-th power of s   largest deviation 1.26e-26
+PASS  4. (2.2) the m-th power of g   largest deviation 1.1e-28
+PASS  5a. Lemma P326 (a) of v242   largest deviation 6.1e-29
+PASS  5b. (2.1), (2.2) and Theorem 281 give Lemma P326 (a)   largest deviation 1.25e-26
+138 points (m <= 12, every primitive root, 3 points each); 1 seconds
