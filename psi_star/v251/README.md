@@ -6,6 +6,7 @@ Verification script for [addendum v251](../../docs/addendum-v251.md): Habiro con
 
 - `proof_blr_habiro_allk.py`: six independent checks covering Lemma P340, Theorem 276, Lemma P341, Theorem 277, and Theorem 278 (1)–(2) (both families at $k = 2, 3$ and all $\ell$).
 - `run_log.txt`: recorded output of `python psi_star/v251/proof_blr_habiro_allk.py`.
+- `check_v251.py`, `run_log_check_v251.txt`: independent check by the second model (Claude Opus; 18 checks, python-flint and numpy, about 45 seconds).
 
 ## Usage
 

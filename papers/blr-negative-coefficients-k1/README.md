@@ -21,4 +21,4 @@ Rogers–Szegő polynomials), Remark 9.1. The concordance of labels is in Sectio
 After a change of `main.tex`: compile twice with pdflatex, copy the PDF here, and rebuild the ZIP
 (`main.tex` and every file of `anc/`, with `main.tex` at the top level).
 
-Added after the proofreading (20 Dec, evening): Theorem 1.6 (radial limits) with Lemma 8.1 and its proof at the end of Section 8, Remark 9.4 rewritten, checks 19 and 20; this part is not yet proofread. Proofread by Claude Opus on 20 Dec 2026 (brief in `docs/psi-star-handoff.md`, "BRIEF FOR OPUS"): findings and the one change (Remark 9.4, question (4) removed) in `proofread.md`.
+Added after the proofreading (20 Dec, evening): Theorem 1.6 (radial limits) with Lemma 8.1 and its proof at the end of Section 8, Remark 9.4 rewritten, checks 19 and 20; this part was proofread in a second round (same file). Proofread by Claude Opus on 20 Dec 2026 (brief in `docs/psi-star-handoff.md`, "BRIEF FOR OPUS"): findings and the one change (Remark 9.4, question (4) removed) in `proofread.md`.

@@ -1,0 +1,81 @@
+A. Lemma P340, Theorem 276 (1)
+PASS Lemma P340 (1): v_k^(M)(x) = pi_k(x) + x^k sum_{n<M} (q)_n q^{-n(n+1)-kn} x^n mod (q)_M, coefficientwise in x, 81 cases (k <= 8, M <= 9)
+PASS Lemma P340 (2): pi_k(1; q) = pi_k of v154 (pi_{k+2} = q^{k+2} pi_k + q pi_{k+1} + q^{k+2}(1 + h_k)) for k <= 40
+PASS Theorem 276 (1): 2u_{-k}^(M) = G_k^(M) mod (q)_M for k <= 10, M <= 14 (154 cases)
+PASS v_k(1; Q) - pi_k = 2u_{-k} as power series below Q^60, k <= 8, with u_0 = -P_1, u_{-1} = -Q P_3 from the single sums of the paper and 2u_{-k-2} = Q^{k+2}(2u_{-k} - 2) + Q 2u_{-k-1}
+B. Theorem 276 (2), (3) numerically
+PASS v_k^(m)(x; zeta) = zeta^k sum_{l<m} (zeta)_l zeta^{l+1} H_{k+l}(x; zeta) = pi_k(x; zeta) + x^k sum_{n<m} ... (Lemma P340 at q = zeta), every primitive zeta of order <= 5, k <= 5, x = 1/2, 0.7i, 1
+PASS 2u_{-k-2} = Q^{k+2}(2u_{-k} - 2) + Q 2u_{-k-1} with 2u = v_k(1; Q) - pi_k summed in full at the radial points
+   m=1 h=0 x=0.5: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.49, t=0.001: 0.051, t=0.0001: 0.0011
+   m=1 h=0 x=0.7j: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.25, t=0.001: 0.026
+   m=1 h=0 x=1.0: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.022, t=0.001: 0.002, t=0.0001: 0.0002
+   m=2 h=1 x=0.5: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.14, t=0.001: 0.014, t=0.0001: 0.00035
+   m=2 h=1 x=0.7j: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.038, t=0.001: 0.004
+   m=2 h=1 x=1.0: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.55, t=0.001: 0.047, t=0.0001: 0.0038
+   m=3 h=1 x=0.5: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.14, t=0.001: 0.014, t=0.0001: 0.00055
+   m=3 h=1 x=0.7j: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.19, t=0.001: 0.019
+   m=3 h=1 x=1.0: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 2.9, t=0.001: 0.18, t=0.0001: 0.014
+   m=3 h=2 x=0.5: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.14, t=0.001: 0.014, t=0.0001: 0.00055
+   m=3 h=2 x=0.7j: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.22, t=0.001: 0.022
+   m=3 h=2 x=1.0: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 2.9, t=0.001: 0.18, t=0.0001: 0.014
+   m=4 h=1 x=0.5: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.11, t=0.001: 0.011, t=0.0001: 0.00057
+   m=4 h=1 x=0.7j: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.38, t=0.001: 0.031
+   m=4 h=1 x=1.0: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 7.7, t=0.001: 0.45, t=0.0001: 0.043
+   m=4 h=3 x=0.5: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.11, t=0.001: 0.011, t=0.0001: 0.00057
+   m=4 h=3 x=0.7j: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.28, t=0.001: 0.023
+   m=4 h=3 x=1.0: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 7.7, t=0.001: 0.45, t=0.0001: 0.043
+   m=5 h=1 x=0.5: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.11, t=0.001: 0.0099
+   m=5 h=1 x=0.7j: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.33, t=0.001: 0.033
+   m=5 h=1 x=1.0: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 11, t=0.001: 0.96
+   m=5 h=2 x=0.5: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.12, t=0.001: 0.0093
+   m=5 h=2 x=0.7j: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.23, t=0.001: 0.023
+   m=5 h=2 x=1.0: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 10, t=0.001: 0.92
+   m=5 h=3 x=0.5: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.12, t=0.001: 0.0093
+   m=5 h=3 x=0.7j: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.3, t=0.001: 0.029
+   m=5 h=3 x=1.0: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 10, t=0.001: 0.92
+   m=5 h=4 x=0.5: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.11, t=0.001: 0.0099
+   m=5 h=4 x=0.7j: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 0.3, t=0.001: 0.029
+   m=5 h=4 x=1.0: max_k |v_k - limit| (x != 1), |2u_{-k} - 2G_k^(m)(zeta)| (x = 1): t=0.01: 11, t=0.001: 0.96
+PASS Theorem 276 (2), (3): |x| < 1 tends to v_k^(m)(x; zeta) (factor 1), x = 1 to 2 G_k^(m)(zeta) (factor 2), errors falling about like t
+C. Lemma P341
+PASS Lemma P341 (1): x-congruence, sigma^(M)(1/q) = 2 sum (q)_i q^{-i(i+1)/2} + (q)_M q^{-M(M+1)/2} exactly, Cohen sigma^(M)(1/q) + sigma*^(M)(q) = 0 and U(-1) = sum (1/q; 1/q)_i mod (q)_M, M <= 12
+PASS Lemma P341 (2) block bound log|(zeta e^-t)_n| <= log(2^{m-1} e^{2m/c_m} prod_s (1 - e^{-m^2 s t})) at 65075 points (m <= 8, every primitive root, t from 1/m down to 0.002/m), max(lhs - rhs) = 0
+   max error of sigma, sigma*, x-family (|x| = 1, 4 points) at t = 1e-2/1e-3/1e-4:
+     m=1 h=0: 2.1e-02/2.0e-03/2.0e-04
+     m=2 h=1: 1.1e-01/1.1e-02/1.1e-03
+     m=3 h=1: 7.7e-01/5.8e-02/5.6e-03
+     m=3 h=2: 7.7e-01/5.8e-02/5.6e-03
+     m=4 h=1: 1.4e+00/1.2e-01/1.2e-02
+     m=4 h=3: 2.1e+00/1.4e-01/1.4e-02
+     m=5 h=1: 4.1e+00/2.8e-01/2.7e-02
+     m=5 h=2: 4.1e+00/2.8e-01/2.7e-02
+     m=5 h=3: 4.1e+00/2.8e-01/2.7e-02
+     m=5 h=4: 5.6e+00/3.4e-01/3.2e-02
+     m=6 h=1: 3.4e+00/4.8e-01/5.1e-02
+     m=6 h=5: 6.3e+00/6.7e-01/6.3e-02
+PASS sigma^term(zeta) = -sigma*^term(1/zeta) and sigma*^term(zeta) = -sigma^term(1/zeta), terminating at level m, m <= 6
+PASS Lemma P341 (2): factor-1 radial limits of sigma, sigma*, and of sum (Q)_n Q^{n+1} (-xQ)_n at |x| = 1 (incl. U(-1) at x = -1), m <= 6
+D. Theorem 277
+PASS Theorem 277 (1): 2V_{-k}^(M) = 2F_{-k}^(M) mod (q^2; q^2)_M, k <= 10, M <= 9
+   max_k<=6 |V_{-k}(zeta e^-t) - F_{-k}^(m)(zeta)| at t = 1e-2/1e-3/1e-4:
+     m=1 h=0: 2.2e-02/2.0e-03/2.0e-04
+     m=2 h=1: 2.2e-02/2.0e-03/2.0e-04
+     m=3 h=1: 2.3e+00/1.3e-01/1.3e-02
+     m=3 h=2: 2.3e+00/1.3e-01/1.3e-02
+     m=4 h=1: 4.0e-01/3.0e-02/2.9e-03
+     m=4 h=3: 4.0e-01/3.0e-02/2.9e-03
+     m=5 h=1: 1.5e+00/6.6e-01/5.8e-02
+     m=5 h=2: 1.9e+00/9.1e-01/8.0e-02
+     m=5 h=3: 1.9e+00/9.1e-01/8.0e-02
+     m=5 h=4: 1.5e+00/6.6e-01/5.8e-02
+     m=6 h=1: 1.9e+00/1.1e-01/1.0e-02
+     m=6 h=5: 1.9e+00/1.1e-01/1.0e-02
+PASS Theorem 277 (2): V_{-k}(zeta e^-t) -> F_{-k}^(m)(zeta) (factor 1), k <= 6, m <= 6, errors falling about like t
+E. Theorem 278
+PASS Theorem 278: 2R_{k,l}^(M) = F_1^(M)(k,l;1/q) mod (q)_M, inner j-sums divisible by (q)_c; 45 cases, k <= 4 (largest M per k: k=1: 9, k=2: 6, k=3: 4, k=4: 3)
+PASS Theorem 278: 2R^(3)_{k,l}^(M) = F_3^(M)(k,l;1/q) mod (q)_M, inner j-sums divisible by (q)_c; 45 cases, k <= 4 (largest M per k: k=1: 9, k=2: 6, k=3: 4, k=4: 3)
+PASS Theorem 278: 2 rule^(M)(F_2(k,l)) = 2F_2^(M)(k,l;1/q) mod (q^2;q^2)_M, inner j-sums divisible by (q)_c; 41 cases, k <= 4 (largest M per k: k=1: 9, k=2: 6, k=3: 4, k=4: 2)
+PASS Theorem 278: rule^(M)(F_4(k,l)) = F_4^(M)(k,l;1/q) mod (q^2;q^2)_M, inner j-sums divisible by (q)_c; 41 cases, k <= 4 (largest M per k: k=1: 9, k=2: 6, k=3: 4, k=4: 2)
+PASS controls fail as they should: R (not 2R) against F_1 (k = 2, M = 4); 2 rule(F_4) against F_4 (k = 2, M = 4)
+
+18 of 18 checks passed in 45.3 s

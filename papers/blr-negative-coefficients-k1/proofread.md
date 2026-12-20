@@ -69,3 +69,32 @@ weaker statement is the one of v201 Lemma P218 and is all that is used.
 
 - `hexagon-metadata.json`: the abstract there does not mention radial limits, so nothing to change.
 - The literature (Section 1, Related work) was not searched again.
+
+## Second round (20 Dec 2026, evening): Theorem 1.6, Lemma 8.1 and their proof
+
+Brief: the short "BRIEF FOR OPUS" of 20 Dec, evening, in `docs/psi-star-handoff.md`. Read as new text against v250
+(Lemma P339, Theorem 275), line by line.
+
+- **Lemma 8.1.** The expansion of log|(Q^n)∞| (the exchange of sums is fine for |Q| < 1); the terms m | d are all ≤ 0
+  and the term d = m gives −e^{−mnt}/(m²t) by 1 − e^{−mt} ≤ mt; the terms m ∤ d are bounded by e^{−ndt}/(cd) with c the
+  distance from 1 to the segments [0, ξ], so C = 1/c (C = 0 for m = 1). Second part: with K = C + 3 and
+  e^{−mSt} = Km²t log(1/t), for n ≤ S the bound is −K log(1/t) + C log(2/t) (using 1 − e^{−nt} ≥ 1 − e^{−t} ≥ t/2) =
+  −3 log(1/t) + C log 2; for n > S, e^{−nt} ≤ (Km²t log(1/t))^{1/m} ≤ 1/2 by the condition ≤ 2^{−m}. St → ∞ and
+  S ≤ log(1/t)/(mt) (from Km² log(1/t) ≥ 1) are right. All conditions on t are used and suffice.
+- **Proof of Theorem 1.6.** (8.3) from the double sums of Theorem 1.1 ((Q)∞/(Q)_n = (Q^{n+1})∞); the row identity (8.4)
+  (r = a + b − 1 + δ, ab = ar − a(a − 1 + δ), b ≥ 1 ⟺ r ≥ a + δ, Euler's identity); the limits of the rows and Λ₀ =
+  F₁(ζ⁻¹), Λ₁ = −F₃(ζ⁻¹) with the forms before Theorem 1.5; the split H + V + I covers every pair once, and V = H − (a
+  finite sum) by the symmetry. Part I: fewer than S² pairs with a + b + δ ≤ S, each ≤ 2^C t³, giving
+  2^C t log²(1/t)/m²; for a + b > S₁ the factor 2 from the symmetry and β(a) = max(a, S₁ − a) are right; on
+  m < a ≤ S₁/2 the minimum of a(S₁ − a) is at a = m + 1, the identity e^{−(m+1)(S₁−m−1)t} = e^{(m+1)(m+1+δ)t}·
+  (Km²t log(1/t))^{1+1/m} holds, and Σ (1 + 1/(at)) ≤ (4/t) log(1/t) holds (S₁ ≤ 1/t², 1 + log S₁ ≤ 3 log(1/t));
+  on a > S₁/2, at > 1 and the bound 8e^{−S₁²t/4} is right (the geometric factor is at most 1/(1 − e^{−1}) < 2). The
+  conclusion with (Q)∞ → 0 is right. No gap; the constants and the count of pairs are correct.
+- Numerically the statement is also covered by my check of v250 (`psi_star/v250/check_v250.py`: orders ≤ 4, every
+  primitive root, t down to 10⁻⁴, the case x = 1) and by `check_v251.py` (orders ≤ 5, through 2u_{−κ}, κ ≤ 5).
+- The abstract sentence, the paragraph after Theorem 1.6 and Section 10 (checks 19, 20; the numbers agree with
+  `anc/verify_paper.log`) are consistent with the proof.
+- **Changed:** Remark 9.4 said that for |x| < 1 "one expects" the radial limit to be the terminating sum. That is
+  proved (v250 Theorem 275 (2), checked; extended to all κ in v251 Theorem 276 (2), checked today), so it now says
+  so, and "worked out" became "proved". PDF (17 pages, no warnings) and ZIP rebuilt (the logs taken over from the
+  previous ZIP; the `anc/` scripts are identical to the folder).
