@@ -203,3 +203,5 @@ public import MockTheta.IrrMockPsi3Div
 public import MockTheta.IrrMockReal
 public import MockTheta.IrrMockSeries
 public import MockTheta.IrrMockThm
+public import MockTheta.IrrMockGDeg
+public import MockTheta.IrrV243
