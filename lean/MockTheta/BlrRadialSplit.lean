@@ -1,7 +1,7 @@
 module
 
 public import MockTheta.BlrRadialEst
-import Mathlib
+import Mathlib.Tactic
 
 /-!
 # BLR `k = 1` paper, radial limits: the double sums `T_δ(x; Q)` and their three parts

@@ -1,7 +1,8 @@
 module
 
 public import MockTheta.BlrRadialBound
-import Mathlib
+import Mathlib.Tactic
+import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # BLR `k = 1` paper, radial limits: estimates near `t = 0`

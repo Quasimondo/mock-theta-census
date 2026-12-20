@@ -1,7 +1,7 @@
 module
 
 public import MockTheta.BlrRadialSplit
-import Mathlib
+import Mathlib.Tactic
 
 /-!
 # BLR `k = 1` paper, radial limits: the part `a, b > m` of `T_δ` tends to `0`

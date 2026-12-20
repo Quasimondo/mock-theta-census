@@ -3,7 +3,8 @@ module
 public import MockTheta.BlrRadialProd
 public import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 public import Mathlib.RingTheory.RootsOfUnity.Complex
-import Mathlib
+import Mathlib.Tactic
+import Mathlib.Topology.Algebra.InfiniteSum.Field
 
 /-!
 # BLR `k = 1` paper, Lemma 8.1 (v250 Lemma P339 (1)): the size of `(Qⁿ; Q)_∞` near a root of unity
@@ -98,12 +99,12 @@ lemma bld_norm_pinf_eq_exp {Q : ℂ} (hQ : ‖Q‖ < 1) {n : ℕ} (hn : 1 ≤ n)
   rw [bld_pinf, Multipliable.norm_tprod (bld_mult hQ n), Real.rexp_tsum_eq_tprod hpos hs]
 
 /-- The main estimate behind Lemma P339 (1), with `C = 1/c`. -/
-lemma bld_sum_log_le (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) {c : ℝ} (hc : 0 < c)
-    (hcD : ∀ D : ℕ, ¬ m ∣ D → ∀ y : ℝ, 0 ≤ y → c ≤ ‖1 - ζ ^ D * y‖) {t : ℝ} (ht : 0 < t)
+lemma bld_sum_log_le (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) {c : ℝ} (hc : 0 ≤ c)
+    (hcD : ∀ D : ℕ, ¬ m ∣ D → ∀ y : ℝ, 0 ≤ y → ‖1 - ζ ^ D * y‖⁻¹ ≤ c) {t : ℝ} (ht : 0 < t)
     {n : ℕ} (hn : 1 ≤ n) :
     ∑' k : ℕ, Real.log ‖1 - (ζ * (Real.exp (-t) : ℂ)) ^ (n + k)‖ ≤
       -(Real.exp (-t) ^ (n * m) / (m * (1 - Real.exp (-t) ^ m))) +
-        c⁻¹ * -Real.log (1 - Real.exp (-t) ^ n) := by
+        c * -Real.log (1 - Real.exp (-t) ^ n) := by
   set r := Real.exp (-t) with hr
   set Q : ℂ := ζ * (r : ℂ) with hQdef
   have hr0 : 0 < r := Real.exp_pos _
@@ -155,15 +156,15 @@ lemma bld_sum_log_le (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) {c : ℝ} (hc : 0
   rw [hS]
   -- termwise lower bound for `Re a_d`
   set A : ℝ := r ^ (n * m) / (m * (1 - r ^ m)) with hA
-  set g : ℕ → ℝ := fun d ↦ (if d = m - 1 then A else 0) - c⁻¹ * ((r ^ n) ^ (d + 1) / (d + 1))
+  set g : ℕ → ℝ := fun d ↦ (if d = m - 1 then A else 0) - c * ((r ^ n) ^ (d + 1) / (d + 1))
     with hgdef
   have hlogs := Real.hasSum_pow_div_log_of_abs_lt_one
     (x := r ^ n) (by rw [abs_of_pos (by positivity)]; exact pow_lt_one₀ hr0.le hr1 (by omega))
-  have hgs : HasSum g (A - c⁻¹ * -Real.log (1 - r ^ n)) :=
-    (hasSum_ite_eq (m - 1) A).sub (hlogs.mul_left c⁻¹)
+  have hgs : HasSum g (A - c * -Real.log (1 - r ^ n)) :=
+    (hasSum_ite_eq (m - 1) A).sub (hlogs.mul_left c)
   have hle : ∀ d, g d ≤ (a d).re := by
     intro d
-    have hpos : 0 ≤ c⁻¹ * ((r ^ n) ^ (d + 1) / (d + 1)) := by positivity
+    have hpos : 0 ≤ c * ((r ^ n) ^ (d + 1) / (d + 1)) := by positivity
     by_cases hmd : m ∣ d + 1
     · -- `Q^{d+1} = r^{d+1}` is real
       have hz : ζ ^ (d + 1) = 1 := by
@@ -189,14 +190,14 @@ lemma bld_sum_log_le (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) {c : ℝ} (hc : 0
         linarith
     · have hd : d ≠ m - 1 := fun h ↦ hmd ⟨1, by omega⟩
       simp only [hgdef, hd, ↓reduceIte, zero_sub]
-      have hD : c ≤ ‖1 - Q ^ (d + 1)‖ := by
+      have hD : ‖1 - Q ^ (d + 1)‖⁻¹ ≤ c := by
         rw [hQdef, mul_pow, ← Complex.ofReal_pow]; exact hcD _ hmd _ (by positivity)
       have hd1 : ‖((d : ℂ) + 1)‖ = d + 1 := by
         rw [show ((d : ℂ) + 1) = ((d + 1 : ℕ) : ℂ) by push_cast; ring, Complex.norm_natCast]
         push_cast; ring
-      have hnorm : ‖a d‖ ≤ c⁻¹ * ((r ^ n) ^ (d + 1) / (d + 1)) := by
+      have hnorm : ‖a d‖ ≤ c * ((r ^ n) ^ (d + 1) / (d + 1)) := by
         simp only [ha, norm_mul, norm_div, norm_inv, norm_pow, hQn, hd1, ← pow_mul]
-        rw [mul_comm c⁻¹]
+        rw [mul_comm c]
         gcongr
       linarith [neg_abs_le (a d).re, Complex.abs_re_le_norm (a d)]
   have h2 := hasSum_le hle hgs (Complex.hasSum_re hsa.hasSum)
@@ -234,22 +235,18 @@ lemma bld_norm_pinf_le_exp (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) :
     exact Real.exp_lt_one_iff.mpr (by linarith)
   rw [bld_norm_pinf_eq_exp hQ hn]
   gcongr
-  refine (bld_sum_log_le hm hζ hc hcD ht hn).trans ?_
+  refine (bld_sum_log_le hm hζ (inv_nonneg.mpr hc.le) (fun D hD y hy ↦
+    inv_anti₀ hc (hcD D hD y hy)) ht hn).trans ?_
   have e : Real.exp (-t) ^ n = Real.exp (-(n * t)) := by
     rw [← Real.exp_nat_mul]; congr 1; ring
   rw [e, one_div, Real.log_inv]
   linarith [bld_A_ge hm ht n]
 
-/-- **Lemma P339 (1)** (v250; paper Lemma 8.1, first statement): for a primitive `m`-th root of
-unity `ζ` and `Q = ζ e^{−t}` there is `C ≥ 0` with
-`log ‖(Qⁿ; Q)_∞‖ ≤ −e^{−mnt}/(m² t) + C log(1/(1 − e^{−nt}))` for all `n ≥ 1`, `t > 0`.
-
-Scope: `ζ ∈ ℂ`, `(Qⁿ; Q)_∞ = bld_pinf Q n` the convergent product. The constant `C` is shown to
-exist (as in the paper, `C = 1/c` with `c = ∏_{0<j<m} c(ζ^j) > 0`); the addendum's explicit
-`C = 1/c_m` with `c_m = sin(2π/m)` (`m ≥ 5`), `C = 0` for `m = 1`, is not formalised, nor is part
-(2) (the three regimes); the proofs below use part (1) directly.
-
-[formalises: v250 Lemma P339 (1, with an unspecified constant)] -/
+/-- Lemma P339 (1) (v250; paper Lemma 8.1, first statement) with an unspecified constant: for a
+primitive `m`-th root of unity `ζ` and `Q = ζ e^{−t}` there is `C ≥ 0` with
+`log ‖(Qⁿ; Q)_∞‖ ≤ −e^{−mnt}/(m² t) + C log(1/(1 − e^{−nt}))` for all `n ≥ 1`, `t > 0`
+(`C = 1/c`, `c = ∏_{0<j<m} c(ζ^j) > 0`). The explicit constant `1_{m≥2}/c_m` and part (2) are in
+`MockTheta.BlrRadial.lemmaP339` (BlrRadialP339.lean), which carries the tag. -/
 theorem lemmaP339_1 (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) :
     ∃ C : ℝ, 0 ≤ C ∧ ∀ t : ℝ, 0 < t → ∀ n : ℕ, 1 ≤ n →
       Real.log ‖bld_pinf (ζ * (Real.exp (-t) : ℂ)) n‖ ≤

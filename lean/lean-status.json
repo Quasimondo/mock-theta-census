@@ -6159,18 +6159,16 @@
    "v": 250,
    "kind": "Lemma",
    "label": "P339",
-   "status": "partial",
-   "parts": {
-    "1, with an unspecified constant": "proved"
-   },
+   "status": "proved",
+   "parts": {},
    "decls": [
     {
-     "name": "MockTheta.BlrRadial.lemmaP339_1",
-     "part": "1, with an unspecified constant",
+     "name": "MockTheta.BlrRadial.lemmaP339",
+     "part": null,
      "status": "proved",
-     "file": "lean/MockTheta/BlrRadialBound.lean",
-     "line": 253,
-     "scope": "**Lemma P339 (1)** (v250; paper Lemma 8.1, first statement): for a primitive `m`-th root of unity `ζ` and `Q = ζ e^{−t}` there is `C ≥ 0` with `log ‖(Qⁿ; Q)_∞‖ ≤ −e^{−mnt}/(m² t) + C log(1/(1 − e^{−nt}))` for all `n ≥ 1`, `t > 0`."
+     "file": "lean/MockTheta/BlrRadialP339.lean",
+     "line": 375,
+     "scope": "**Lemma P339** (v250; paper Lemma 8.1). Let `ζ` be a primitive `m`-th root of unity, `Q = ζ e^{−t}`, `c_m = 1` for `m ≤ 4` and `c_m = sin(2π/m)` for `m ≥ 5`. (1) For `n ≥ 1`, `t > 0`: `log ‖(Qⁿ; Q)_∞‖ ≤ −e^{−mnt}/(m² t) + (1_{m≥2}/c_m) log(1/(1 − e^{−nt}))`. (2) With `S₀(t) = (1/(mt)) log(1/(3m² t log(1/t)))` there is `t₀ > 0` such that for `0 < t ≤ t₀`: (A) `‖(Qⁿ; Q)_∞‖ ≤ exp(−1/(2m²√t)) ≤ e t³` for `1 ≤ n ≤ (1/(2mt)) log(1/t)`; (B) `‖(Qⁿ; Q)_∞‖ ≤ e t³` for `(1/(2mt)) log(1/t) < n ≤ S₀(t)`; (C) `‖(Qⁿ; Q)_∞‖ ≤ e` for `n > S₀(t)`."
     }
    ]
   },
@@ -6199,34 +6197,34 @@
    "label": "275",
    "status": "partial",
    "parts": {
-    "1, row sums, closed form": "proved",
-    "2, double sums": "proved",
-    "3, double sums": "proved"
+    "1": "proved",
+    "2": "proved",
+    "3": "proved"
    },
    "decls": [
     {
-     "name": "MockTheta.BlrRadial.theorem275_rows",
-     "part": "1, row sums, closed form",
+     "name": "MockTheta.BlrRadial.theorem275_1",
+     "part": "1",
      "status": "proved",
-     "file": "lean/MockTheta/BlrRadialLimit.lean",
-     "line": 222,
-     "scope": "**Theorem 275 (1)**, the closed form of the row sums (paper (8.2)): for `‖Q‖ < 1`, `a ≥ 1`, `Q^{a(a−1+δ)} Σ_{b ≥ 1} Q^{ab} (Q^{a+b+δ}; Q)_∞ = (Q; Q)_{a−1} − Σ_{r=0}^{a−1+δ} Q^{ar} (Q^{r+1}; Q)_∞`."
+     "file": "lean/MockTheta/BlrRadialThm275.lean",
+     "line": 162,
+     "scope": "**Theorem 275 (1)** (v250; paper (8.1)–(8.2)). For `‖Q‖ < 1`, `‖x‖ ≤ 1`, the single sums `G₁(x; Q) = Σ_n (Q)_n Q^{n+1} H_n(x; Q)`, `G₃(x; Q) = Σ_{n≥1} (Q)_{n−1} Qⁿ H_n(x; Q)` converge absolutely and `G₁ = Σ_{a,b≥1} x^{a−1} Q^{ab} (Q^{a+b})_∞ = (Q)_∞ Σ_{a,b≥1} x^{a−1} Q^{ab}/(Q)_{a+b−1}`, `G₃ = 1 − (Q)_∞ + Σ_{a,b≥1} x^a Q^{ab} (Q^{a+b+1})_∞ = 1 − (Q)_∞ + (Q)_∞ Σ x^a Q^{ab}/(Q)_{a+b}`, `G₃(x) = G₁(Qx) + x G₁(x)`; for `a ≥ 1` the row sums `R_a^{(1)} = Σ_{b≥1} Q^{ab} (Q^{a+b})_∞ = Σ_{n≥a−1} (Q)_n Q^{n+1} [n; a−1] = (Q)_{a−1} Q^{−a(a−1)} − (Q)_∞ Q^{−a(a−1)} Σ_{r<a} Q^{ar}/(Q)_r` and `R_a^{(3)} = Σ_{b≥1} Q^{ab} (Q^{a+b+1})_∞ = Σ_{n≥a} (Q)_{n−1} Qⁿ [n; a] = (Q)_{a−1} Q^{−a²} − (Q)_∞ Q^{−a²} Σ_{r≤a} Q^{ar}/(Q)_r`."
     },
     {
      "name": "MockTheta.BlrRadial.theorem275_2",
-     "part": "2, double sums",
+     "part": "2",
      "status": "proved",
-     "file": "lean/MockTheta/BlrRadialLimit.lean",
-     "line": 243,
-     "scope": "**Theorem 275 (2)** (v250) for the double sums: for `‖x‖ < 1` and a primitive `m`-th root of unity `ζ`, as `t → 0⁺`, `G₁(x; ζ e^{−t}) → Σ_{i<m} (ζ)_i ζ^{−i(i+1)} x^i` and `G₃(x; ζ e^{−t}) → 1 + Σ_{i=1}^m (ζ)_{i−1} ζ^{−i²} x^i`."
+     "file": "lean/MockTheta/BlrRadialThm275.lean",
+     "line": 218,
+     "scope": "**Theorem 275 (2)** (v250). For a primitive `m`-th root of unity `ζ` and `‖x‖ < 1`, as `t → 0⁺`, `G₁(x; ζe^{−t}) → Σ_{i<m} (ζ)_i ζ^{−i(i+1)} xⁱ = Σ_{n<m} (ζ)_n ζ^{n+1} H_n(x; ζ)` and `G₃(x; ζe^{−t}) → 1 + Σ_{i=1}^m (ζ)_{i−1} ζ^{−i²} xⁱ = Σ_{n=1}^m (ζ)_{n−1} ζⁿ H_n(x; ζ)`."
     },
     {
      "name": "MockTheta.BlrRadial.theorem275_3",
-     "part": "3, double sums",
+     "part": "3",
      "status": "proved",
-     "file": "lean/MockTheta/BlrRadialLimit.lean",
-     "line": 275,
-     "scope": "**Theorem 275 (3)** (v250; the paper's Theorem 1.6): for a primitive `m`-th root of unity `ζ`, as `t → 0⁺`, `G₁(1; ζ e^{−t}) → 2 F₁(ζ⁻¹)`, `1 − G₃(1; ζ e^{−t}) → 2 F₃(ζ⁻¹)`, and hence `P₁(ζ e^{−t}) → −F₁(ζ⁻¹)`, `P₃(ζ e^{−t}) → F₃(ζ⁻¹)`."
+     "file": "lean/MockTheta/BlrRadialThm275.lean",
+     "line": 247,
+     "scope": "**Theorem 275 (3)** (v250; the paper's Theorem 1.6). For a primitive `m`-th root of unity `ζ`, as `t → 0⁺`: `G₁(1; ζe^{−t}) → 2F₁(ζ⁻¹)`, `1 − G₃(1; ζe^{−t}) → 2F₃(ζ⁻¹)`; `P₁(ζe^{−t}) → −F₁(ζ⁻¹) = 2P₁^term(ζ)`, `P₃(ζe^{−t}) → F₃(ζ⁻¹) = 2P₃^term(ζ)`; and the single-sum tails `Σ_{n≥m} (Q)_n Q^{n+1} h_n(Q) → F₁(ζ⁻¹)`, `Σ_{n≥m+1} (Q)_{n−1} Qⁿ h_n(Q) → −F₃(ζ⁻¹)`."
     }
    ]
   }

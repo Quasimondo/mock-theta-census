@@ -1,7 +1,7 @@
 module
 
 public import MockTheta.BlrRadialInt
-import Mathlib
+import Mathlib.Tactic
 
 /-!
 # BLR `k = 1` paper, Theorem 1.6 (v250 Theorem 275 (2), (3)): radial limits of the double sums
@@ -208,17 +208,10 @@ noncomputable def bld_P1 (Q : ℂ) : ℂ := -bld_T 0 1 Q / 2
 /-- The double sum `P₃ = ((Q; Q)_∞ − T₁(1; Q))/2` of the paper's Theorem 1.2 (paper (8.1)). -/
 noncomputable def bld_P3 (Q : ℂ) : ℂ := (bld_pinf Q 1 - bld_T 1 1 Q) / 2
 
-/-- **Theorem 275 (1)**, the closed form of the row sums (paper (8.2)): for `‖Q‖ < 1`, `a ≥ 1`,
+/-- The closed form of the row sums (paper (8.2)): for `‖Q‖ < 1`, `a ≥ 1`,
 `Q^{a(a−1+δ)} Σ_{b ≥ 1} Q^{ab} (Q^{a+b+δ}; Q)_∞ =
-(Q; Q)_{a−1} − Σ_{r=0}^{a−1+δ} Q^{ar} (Q^{r+1}; Q)_∞`.
-
-Scope: `Q ∈ ℂ`, `‖Q‖ < 1`, any `δ ≥ 0` (the addendum's `R^{(1)}`, `R^{(3)}` are `δ = 0, 1`);
-`(Q)_∞/(Q)_r` is written `(Q^{r+1}; Q)_∞`, and the identity is multiplied by `Q^{a(a−1+δ)}`.
-Euler's sum `Σ_r Q^{ar} (Q^{r+1}; Q)_∞ = (Q; Q)_{a−1}` is proved from `U_{a+1} = (1 − Q^a) U_a`.
-The single-sum forms `Σ_n (Q)_n Q^{n+1} [n; a−1]` and the identities for `G₁`, `G₃` of part (1)
-are not formalised.
-
-[formalises: v250 Theorem 275 (1, row sums, closed form)] -/
+(Q; Q)_{a−1} − Σ_{r=0}^{a−1+δ} Q^{ar} (Q^{r+1}; Q)_∞`, any `δ ≥ 0`. Part of v250 Theorem 275 (1),
+which is `theorem275_1` (`BlrRadialThm275.lean`). -/
 theorem theorem275_rows {Q : ℂ} (hQ : ‖Q‖ < 1) (δ a : ℕ) (ha : 1 ≤ a) :
     Q ^ (a * (a - 1 + δ)) * ∑' b : ℕ, Q ^ (a * (b + 1)) * bld_pinf Q (a + b + 1 + δ) =
       ∏ k ∈ range (a - 1), (1 - Q ^ (k + 1)) -
@@ -230,17 +223,11 @@ theorem theorem275_rows {Q : ℂ} (hQ : ‖Q‖ < 1) (δ a : ℕ) (ha : 1 ≤ a)
   congr 2
   ring
 
-/-- **Theorem 275 (2)** (v250) for the double sums: for `‖x‖ < 1` and a primitive `m`-th root of
-unity `ζ`, as `t → 0⁺`, `G₁(x; ζ e^{−t}) → Σ_{i<m} (ζ)_i ζ^{−i(i+1)} x^i` and
-`G₃(x; ζ e^{−t}) → 1 + Σ_{i=1}^m (ζ)_{i−1} ζ^{−i²} x^i`.
-
-Scope: `ζ, x ∈ ℂ`; `G₁`, `G₃` are taken in their double-sum forms of part (1),
-`G₁ = T₀(x; Q) = Σ_{a,b ≥ 1} x^{a−1} Q^{ab} (Q^{a+b}; Q)_∞` and
-`G₃ = 1 − (Q; Q)_∞ + T₁(x; Q)`; the single-sum definitions and their equality with these (part
-(1)) are not formalised, nor the second forms `Σ_n (ζ)_n ζ^{n+1} H_n(x; ζ)` of the limits.
-
-[formalises: v250 Theorem 275 (2, double sums)] -/
-theorem theorem275_2 (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) {x : ℂ} (hx : ‖x‖ < 1) :
+/-- Theorem 275 (2) for the double sums: for `‖x‖ < 1` and a primitive `m`-th root of unity `ζ`,
+as `t → 0⁺`, `T₀(x; ζ e^{−t}) → Σ_{i<m} (ζ)_i ζ^{−i(i+1)} x^i` and
+`1 − (Q; Q)_∞ + T₁(x; ζ e^{−t}) → 1 + Σ_{i=1}^m (ζ)_{i−1} ζ^{−i²} x^i`. The theorem for the single
+sums `G₁`, `G₃` is `theorem275_2` (`BlrRadialThm275.lean`). -/
+theorem theorem275_2_double (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) {x : ℂ} (hx : ‖x‖ < 1) :
     Tendsto (fun t ↦ bld_T 0 x (bld_Q ζ t)) (𝓝[>] 0)
         (𝓝 (∑ i ∈ range m, (∏ k ∈ range i, (1 - ζ ^ (k + 1))) * (ζ ^ (i * (i + 1)))⁻¹ * x ^ i)) ∧
       Tendsto (fun t ↦ 1 - bld_pinf (bld_Q ζ t) 1 + bld_T 1 x (bld_Q ζ t)) (𝓝[>] 0)
@@ -260,19 +247,11 @@ theorem theorem275_2 (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) {x : ℂ} (hx : �
     refine sum_congr rfl fun i _ ↦ ?_
     rw [sq]; ring
 
-/-- **Theorem 275 (3)** (v250; the paper's Theorem 1.6): for a primitive `m`-th root of unity
-`ζ`, as `t → 0⁺`, `G₁(1; ζ e^{−t}) → 2 F₁(ζ⁻¹)`, `1 − G₃(1; ζ e^{−t}) → 2 F₃(ζ⁻¹)`, and hence
-`P₁(ζ e^{−t}) → −F₁(ζ⁻¹)`, `P₃(ζ e^{−t}) → F₃(ζ⁻¹)`.
-
-Scope: `ζ ∈ ℂ`; `F₁(ζ⁻¹)`, `F₃(ζ⁻¹)` are the terminating sums `bld_F1inv`, `bld_F3inv`;
-`G₁(1; Q) = T₀(1; Q)`, `1 − G₃(1; Q) = (Q; Q)_∞ − T₁(1; Q)`, and `P₁`, `P₃` are taken in the
-double-sum forms `−T₀/2`, `((Q; Q)_∞ − T₁)/2` of the paper's Theorem 1.2 (paper (8.1); formal
-version Theorem 103). Not formalised: the equality of these double sums with the analytic series
-of negative coefficients, the identification `F₁(ζ⁻¹) = 2 P₁^term(ζ)`, `F₃(ζ⁻¹) = 2 P₃^term(ζ)`
-(Theorem 274), and the limits of the single-sum tails.
-
-[formalises: v250 Theorem 275 (3, double sums)] -/
-theorem theorem275_3 (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) :
+/-- Theorem 275 (3) for the double sums: for a primitive `m`-th root of unity `ζ`, as `t → 0⁺`,
+`T₀(1; ζ e^{−t}) → 2 F₁(ζ⁻¹)`, `(Q; Q)_∞ − T₁(1; ζ e^{−t}) → 2 F₃(ζ⁻¹)`, and the double-sum forms
+`−T₀/2 → −F₁(ζ⁻¹)`, `((Q; Q)_∞ − T₁)/2 → F₃(ζ⁻¹)` (`F₁(ζ⁻¹)`, `F₃(ζ⁻¹)` as `bld_F1inv`,
+`bld_F3inv`). The theorem for the series themselves is `theorem275_3` (`BlrRadialThm275.lean`). -/
+theorem theorem275_3_double (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) :
     Tendsto (fun t ↦ bld_T 0 1 (bld_Q ζ t)) (𝓝[>] 0) (𝓝 (2 * bld_F1inv m ζ)) ∧
       Tendsto (fun t ↦ bld_pinf (bld_Q ζ t) 1 - bld_T 1 1 (bld_Q ζ t)) (𝓝[>] 0)
         (𝓝 (2 * bld_F3inv m ζ)) ∧

@@ -236,3 +236,5 @@ public import MockTheta.IrrV243MaassNeg
 public import MockTheta.BlrRoots
 public import MockTheta.BlrRadialBound
 public import MockTheta.BlrRadialLimit
+public import MockTheta.BlrRadialP339
+public import MockTheta.BlrRadialThm275
