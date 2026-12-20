@@ -46,6 +46,7 @@ The proofs and the text of this paper were produced with AI systems: Gemini Neon
 \bibitem{CLR} D. Choi, S. Lim, R. C. Rhoades, Mock modular forms and quantum modular forms, Proc. Amer. Math. Soc. 144 (2016), no. 6, 2337--2349.
 \bibitem{FM} A. Folsom, D. Metacarpa, Quantum $q$-series and mock theta functions, Res. Math. Sci. (2024), doi:10.1007/s40687-024-00447-w.
 \bibitem{GM} B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, $q$-series, and modular forms, Dev. Math. 23, Springer, New York, 2012, 95--144.
+\bibitem{Ja} M.-J. Jang, Mock theta functions and asymptotics for partition-theoretic functions, PhD thesis, Universität zu Köln, 2018.
 \bibitem{JL} M.-J. Jang, S. Löbrich, Radial limits of the universal mock theta function $g_3$, Proc. Amer. Math. Soc. 145 (2017), no. 3, 925--935; arXiv:1504.05365v3.
 \bibitem{KMS} R. M. Kashaev, V. V. Mangazeev, Yu. G. Stroganov, Star-square and tetrahedron equations in the Baxter--Bazhanov model, Int. J. Mod. Phys. A 8 (1993), 1399--1409.
 \bibitem{McP} C. McPhail-Snyder, A lift of Baxter's cyclic summation identity with applications to quantum topology, arXiv:2611.16987, 2026.
