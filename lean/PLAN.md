@@ -453,6 +453,12 @@ Each stage uses only what the earlier stages provide.
    Lemma P320 (a) as an identity of formal power series over a field, and Lemma P321 (b) with
    `C_b = Σ_{m ≥ 1} |log_b (1 − b^{−m})|` (`IrrLemmas239.lean`). All of v239 except the
    numerical Observation M100 is formalised.
+   v240 (the Hexagon paper, §4): Theorem 257, `μ(W₂(1/b)), μ(L(1/b)) ≤ 18π²/(7(π² − 6))` for
+   `b ≥ 2` (`MockTheta/IrrMaassSharpThm.lean`), with Lemma P324, the sharp window divisor
+   (`IrrMaassSharp.lean`, `IrrMaassSharpDeg.lean`); the assembly of Theorem 254 is now generic in
+   the window divisor (`WinDiv`, `irr_maass` in `IrrMaass.lean`). In progress: Lemma P323 and
+   Theorems 255, 256 (`IrrMockDefs.lean`, `IrrMockDiv.lean`: the iteration and the odd divisor
+   for `Ψ₃`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
    Theorem 192).

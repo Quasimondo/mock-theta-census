@@ -5328,7 +5328,7 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/IrrMaass.lean",
-     "line": 42,
+     "line": 62,
      "scope": "The coprimality in **Lemma P322 (b)** of v239: the window divisor `g_M^{(0)}` (even cyclotomic indices) and the odd-index divisor `g_M^{(1)}` are coprime."
     },
     {
@@ -5418,8 +5418,52 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/IrrMaass.lean",
-     "line": 447,
+     "line": 501,
      "scope": "**Theorem 254** of v239: for every integer `b ≥ 2`, the `ℚ(√2)` Maass companions `W₂(1/b) = Σ_{n ≥ 1} (−1; q²)_n (−q)ⁿ/(q; q²)_n` and `L(1/b) = Σ_{n ≥ 0} (q²; q²)_n q^{n+1}/(−q²; q²)_{n+1}` (`q = 1/b`) are irrational, with irrationality exponent at most `54π²/(21π² − 134) = 7.2747…`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P324",
+   "v": 240,
+   "kind": "Lemma",
+   "label": "P324",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V239.g0s_dvd_eA",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMaassSharp.lean",
+     "line": 326,
+     "scope": "**Lemma P324** of v240: the sharp window divisor `g_M^{(0,♯)}` divides every denominator coefficient `e_j` (`j ≤ M`) of the Padé approximant at `Q = X²`, `a = −Xˢ`."
+    },
+    {
+     "name": "MockTheta.V239.g0s_dvd_pA",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMaassSharp.lean",
+     "line": 336,
+     "scope": "**Lemma P324** of v240: the sharp window divisor `g_M^{(0,♯)}` divides every numerator coefficient `p_m` (`m ≤ M`) of the Padé approximant at `Q = X²`, `a = −Xˢ`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 257",
+   "v": 240,
+   "kind": "Theorem",
+   "label": "257",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V239.theorem257",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMaassSharpThm.lean",
+     "line": 46,
+     "scope": "**Theorem 257** of v240: for every integer `b ≥ 2`, the `ℚ(√2)` Maass companions `W₂(1/b)` and `L(1/b)` (as in Theorem 254 of v239) are irrational, with irrationality exponent at most `18π²/(7(π² − 6)) = 6.5585…`."
     }
    ]
   }

@@ -143,4 +143,12 @@ def n0 (M p : ℕ) : ℕ := max (M / p) (2 * M / p - 2)
 noncomputable def g0 (s M : ℕ) : ℤ[X] :=
   ∏ p ∈ (Icc 1 M).filter (fun p ↦ p % 2 = s % 2), cyclotomic (2 * p) ℤ ^ n0 M p
 
+/-- The sharp window multiplicity `n₀^♯(p) = max(⌊M/p⌋, ⌊2M/p⌋ − 1)` of v240 Lemma P324. -/
+def n0s (M p : ℕ) : ℕ := max (M / p) (2 * M / p - 1)
+
+/-- The sharp window divisor `g_M^{(0,♯)} = ∏ Φ_{2p}^{n₀^♯(p)}` over `p ≤ M`, `p ≡ s (mod 2)`
+(v240 Lemma P324). -/
+noncomputable def g0s (s M : ℕ) : ℤ[X] :=
+  ∏ p ∈ (Icc 1 M).filter (fun p ↦ p % 2 = s % 2), cyclotomic (2 * p) ℤ ^ n0s M p
+
 end MockTheta.V239

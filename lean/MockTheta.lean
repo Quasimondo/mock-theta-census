@@ -191,3 +191,8 @@ public import MockTheta.IrrMaassDegree
 public import MockTheta.IrrMaassReal
 public import MockTheta.IrrMaass
 public import MockTheta.IrrLemmas239
+public import MockTheta.IrrMaassSharp
+public import MockTheta.IrrMaassSharpDeg
+public import MockTheta.IrrMaassSharpThm
+public import MockTheta.IrrMockDefs
+public import MockTheta.IrrMockDiv
