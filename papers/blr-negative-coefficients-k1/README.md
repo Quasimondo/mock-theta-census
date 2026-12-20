@@ -10,7 +10,7 @@ power series alone. 17 pages.
 | `main.pdf` | compiled here for reading |
 | `anc/` | `verify_paper.py` (20 checks from the definitions, 5 seconds, no packages) with its log; `v149_proof.py`, `v149_check.py`, `v201_first.py` with their logs (copies from `psi_star/v149`, `psi_star/v201`) |
 | `hexagon-submission.zip` | what is uploaded: `main.tex` and `anc/` |
-| `hexagon-metadata.json` | the fields of the submission form; the declarations are left for the author |
+| `hexagon-metadata.json` | the fields of the submission form; the author's declarations are set as for the first paper (Mario, 20 Dec 2026) |
 
 The proofs are those of addenda v148 (Lemma P123), v149 (Lemmas P126–P130, Theorem 144), v195 (Lemma P207),
 v200 (Lemmas P214, P215) and v201 (Lemmas P216–P218, Theorems 212, 213), rewritten in LaTeX and in one
