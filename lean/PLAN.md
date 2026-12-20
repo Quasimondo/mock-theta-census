@@ -461,7 +461,11 @@ Each stage uses only what the earlier stages provide.
    (`IrrMockDegree.lean`, `IrrMockReal.lean`), the identifications of `ψ, φ, ν, Ψ₃` with
    `H_{u₀}(z₀; q²)` (`IrrMockSeries.lean`), the divisor `∏_{d odd} Φ_d^{ν_d(M)}`
    (`IrrMockDiv.lean`, `IrrMockPsi3Div.lean`) and an abstract assembly `irr_of_pade`
-   (`IrrAbstract.lean`). In progress: Lemma P323 (b2) and Theorem 255.
+   (`IrrAbstract.lean`). Theorem 255, `μ ≤ 3` for
+   `ψ(±1/b), φ(±1/b), ν(±1/b)` (`IrrMockThm255.lean`), with Lemma P323 (b2)
+   (`IrrMockB2.lean`, proved algebraically: `H` is rational modulo `Φ_dⁿ` by induction on `n`,
+   with no derivatives) and the divisor degrees `M²/3` (`IrrMockGDeg.lean`). All of v240 is
+   formalised. v243: Lemma P328 (a2) (`IrrV243.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
    Theorem 192).

@@ -205,3 +205,5 @@ public import MockTheta.IrrMockSeries
 public import MockTheta.IrrMockThm
 public import MockTheta.IrrMockGDeg
 public import MockTheta.IrrV243
+public import MockTheta.IrrMockB2
+public import MockTheta.IrrMockThm255

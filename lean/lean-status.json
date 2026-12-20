@@ -5428,14 +5428,24 @@
    "v": 240,
    "kind": "Lemma",
    "label": "P323",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "a, the q-difference equation": "proved",
+    "b": "proved",
     "b1": "proved",
-    "b1, degrees": "proved"
+    "b1, degrees": "proved",
+    "b2": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V239.AH_BH_eq_zero_quasi",
+     "part": "b2",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMockB2.lean",
+     "line": 282,
+     "scope": "**Lemma P323 (b2)** of v240 over any commutative ring: if `ε^N = 0`, `ε ∣ Q^p − 1`, `ε ∣ (z₀; Q)_p` and `u`, `z₀` are units, then `A_{M,M} = B_{M,M} = 0` for `N ≤ ⌊M/p⌋`."
+    },
     {
      "name": "MockTheta.V239.natDegree_AH_le",
      "part": "b1, degrees",
@@ -5467,6 +5477,14 @@
      "file": "lean/MockTheta/IrrMockThm.lean",
      "line": 40,
      "scope": "The assembly for `ξ = H_{u₀}(z₀; q²)`, `q = 1/b` (see the module docstring). Its hypotheses are discharged by all of Lemma P323 (b1): the degrees `natDegree_AH_le`, `natDegree_BH_le`, the identity `BH_Hs_sub_AH`, and the sizes `abs_BH_le`, `WH_RH_bounds`. [formalises: v240 Lemma P323 (b1)]"
+    },
+    {
+     "name": "MockTheta.V239.lemmaP323b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMockThm255.lean",
+     "line": 28,
+     "scope": "**v240 Lemma P323 (b)**, collected: at `Q = q²`, `u₀ = ±q^{u_p}`, `z₀ = ±q^{z_p}` (`u_p, z_p ∈ {1, 2}`), (b1) the degrees of `A_{M,M}`, `B_{M,M}` are at most `D(M)`, and at `q = x ∈ (0, 1/2]` (in particular `x = 1/b`) `B ξ − A = W_M R_M(q^{2M} z₀)` with `|B| ≤ 4096 (M + 1)` and `x^{E(M)}/64 ≤ |W_M R_M| ≤ 64 x^{E(M)}`; (b2) if `d ∣ 2p` and `Φ_d ∣ (z₀; q²)_p`, then `Φ_d^{⌊M/p⌋}` divides `A_{M,M}` and `B_{M,M}`. [formalises: v240 Lemma P323 (b)]"
     }
    ],
    "parts_stated": [
@@ -5497,6 +5515,24 @@
      "file": "lean/MockTheta/IrrMaassSharp.lean",
      "line": 336,
      "scope": "**Lemma P324** of v240: the sharp window divisor `g_M^{(0,♯)}` divides every numerator coefficient `p_m` (`m ≤ M`) of the Padé approximant at `Q = X²`, `a = −Xˢ`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 255",
+   "v": 240,
+   "kind": "Theorem",
+   "label": "255",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V239.theorem255",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMockThm255.lean",
+     "line": 68,
+     "scope": "**v240 Theorem 255** — for every integer `b ≥ 2`, the six values `ψ(±1/b)`, `φ(±1/b)`, `ν(±1/b)` of Ramanujan's third-order mock theta functions are irrational with irrationality exponent at most `3`. [formalises: v240 Theorem 255]"
     }
    ]
   },
@@ -5534,6 +5570,31 @@
      "line": 46,
      "scope": "**Theorem 257** of v240: for every integer `b ≥ 2`, the `ℚ(√2)` Maass companions `W₂(1/b)` and `L(1/b)` (as in Theorem 254 of v239) are irrational, with irrationality exponent at most `18π²/(7(π² − 6)) = 6.5585…`."
     }
+   ]
+  },
+  {
+   "id": "Lemma P328",
+   "v": 243,
+   "kind": "Lemma",
+   "label": "P328",
+   "status": "partial",
+   "parts": {
+    "a2": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V239.lemmaP328a2",
+     "part": "a2",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243.lean",
+     "line": 102,
+     "scope": "**v243 Lemma P328 (a2)** — for every integer `b` with `|b| ≥ 2` there is `C'_b > 0` with `|log_{|b|} |Φ_d(b)| − φ(d)| ≤ C'_b` for every `d ≥ 1`. [formalises: v243 Lemma P328 (a2)]"
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   }
  ]
