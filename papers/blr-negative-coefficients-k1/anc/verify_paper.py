@@ -377,5 +377,53 @@ for M in range(0, MH + 1):
     ok = ok and _strip(_pa(S1, _pm(pq[M], R1))) == [] and _strip(_pa(_pa(S3, _pm(pq[M], R3)), [0] * E_ + [1], -1)) == []
 check("Theorem 1.5  the two identities with their quotients, 0 <= M <= %d" % MH, ok)
 
+# ---------- 6. Theorem 1.6: the row sums (8.4) exactly, and the radial limits in floating point --
+ok = True
+for dl in (0, 1):
+    for a_ in range(1, 7):
+        lhs = [F(0)] * N                      # Q^(a(a-1+dl)) rho_a = sum_b Q^(ab + a(a-1+dl)) (Q^(a+b+dl))_inf
+        b_ = 1
+        while a_ * b_ + a_ * (a_ - 1 + dl) < N:
+            e = a_ * b_ + a_ * (a_ - 1 + dl)
+            tailp = mul(Qinf, ipoch(a_ + b_ + dl - 1), N)
+            lhs = add(lhs, [F(0)] * e + tailp[:N - e])
+            b_ += 1
+        rhs = poch(a_ - 1)
+        for r_ in range(0, a_ + dl):
+            e = a_ * r_
+            rhs = add(rhs, [F(0)] * e + mul(Qinf, ipoch(r_), N)[:N - e], -1)
+        ok = ok and lhs == rhs
+check("identity (8.4) for the rows a <= 6 of both double sums, below Q^%d" % N, ok)
+
+import cmath, math
+def _radial(tt, m, j):
+    z = cmath.exp(2j * cmath.pi * j / m); zi = 1 / z
+    Qc = z * math.exp(-tt)
+    KM = int(40 / tt)
+    tp = [1] * (KM + 3)                        # tp[n] = (Q^n)_infinity
+    for k in range(KM + 1, 0, -1):
+        tp[k] = tp[k + 1] * (1 - Qc ** k)
+    T0 = T1 = 0
+    for a_ in range(1, KM + 1):
+        Qa = Qc ** a_; x = 1
+        for b_ in range(1, KM // a_ + 1):
+            x *= Qa
+            n = a_ + b_
+            T0 += x * (tp[n] if n <= KM else 1)
+            T1 += x * (tp[n + 1] if n + 1 <= KM else 1)
+    def qp(q, n):
+        r = 1
+        for k in range(1, n + 1): r *= 1 - q ** k
+        return r
+    F1v = sum((-1) ** n * zi ** (n * (n + 1) // 2) * qp(zi, n) for n in range(m))
+    F3v = sum((-1) ** n * zi ** (n * (n + 1) // 2) * qp(zi, n - 1) for n in range(1, m + 1))
+    return max(abs(-T0 / 2 + F1v), abs((tp[1] - T1) / 2 - F3v))
+ok, worst = True, 0.0
+for m_, j_ in ((1, 1), (2, 1), (3, 1), (3, 2)):
+    e1, e2 = _radial(1 / 200, m_, j_), _radial(1 / 800, m_, j_)
+    ok = ok and e2 < 0.1 and e2 < e1 / 2
+    worst = max(worst, e2)
+check("Theorem 1.6 (floating point)  |P_1 + F_1(1/zeta)|, |P_3 - F_3(1/zeta)| at Q = zeta e^(-t), orders 1, 2, 3: below 0.1 at t = 1/800 and less than half of t = 1/200", ok, "largest %.3f" % worst)
+
 print("%d of %d checks passed; %.0f seconds" % (sum(results), len(results), time.time() - t0))
 sys.exit(0 if all(results) else 1)

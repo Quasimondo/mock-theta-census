@@ -42,7 +42,7 @@ Bringmann, Lovejoy and Rolen constructed families of $q$-hypergeometric series w
 \[
 -\tfrac12\sum_{n\ge0}(q;q)_n\,q^{n+1}h_n(q)\qquad\text{and}\qquad\tfrac12\Bigl(1-\sum_{n\ge1}(q;q)_{n-1}\,q^{n}h_n(q)\Bigr),
 \]
-where $h_n(q)=\sum_{i=0}^n\genfrac{[}{]}{0pt}{}{n}{i}_q$ is the Rogers--Szeg\H{o} polynomial at $1$. Equivalently, they are the double sums $-\tfrac12(q;q)_\infty\sum_{a,b\ge1}q^{ab}/(q;q)_{a+b-1}$ and $\tfrac12(q;q)_\infty\bigl(1-\sum_{a,b\ge1}q^{ab}/(q;q)_{a+b}\bigr)$. The statement is an identity between these sums and two Hecke-type sums over a cone of an indefinite binary quadratic form, and the proof uses formal power series only: both sides are embedded in sequences that satisfy the same three-term recurrence, and the two free constants are removed by the growth of the sequences and by a vanishing sum that comes from Kronecker's formula. This identity is formalised in Lean~4. We also prove that, if $P_1$ and $P_3$ denote the two single sums above, then $F_1(\zeta^{-1})=-2P_1(\zeta)$ and $F_3(\zeta^{-1})=2P_3(\zeta)$ at every root of unity $\zeta$, where all four series terminate; this is the analogue of Cohen's relation $\sigma(\zeta^{-1})=-\sigma^*(\zeta)$.
+where $h_n(q)=\sum_{i=0}^n\genfrac{[}{]}{0pt}{}{n}{i}_q$ is the Rogers--Szeg\H{o} polynomial at $1$. Equivalently, they are the double sums $-\tfrac12(q;q)_\infty\sum_{a,b\ge1}q^{ab}/(q;q)_{a+b-1}$ and $\tfrac12(q;q)_\infty\bigl(1-\sum_{a,b\ge1}q^{ab}/(q;q)_{a+b}\bigr)$. The statement is an identity between these sums and two Hecke-type sums over a cone of an indefinite binary quadratic form, and the proof uses formal power series only: both sides are embedded in sequences that satisfy the same three-term recurrence, and the two free constants are removed by the growth of the sequences and by a vanishing sum that comes from Kronecker's formula. This identity is formalised in Lean~4. We also prove that, if $P_1$ and $P_3$ denote the two single sums above, then $F_1(\zeta^{-1})=-2P_1(\zeta)$ and $F_3(\zeta^{-1})=2P_3(\zeta)$ at every root of unity $\zeta$, where all four series terminate; this is the analogue of Cohen's relation $\sigma(\zeta^{-1})=-\sigma^*(\zeta)$. The radial limits of the two series of negative coefficients at $\zeta$ are $-F_1(\zeta^{-1})$ and $F_3(\zeta^{-1})$, twice the values of the terminating sums.
 \end{abstract}
 
 \maketitle
@@ -144,7 +144,7 @@ For $\sigma$ and $\sigma^*$ the two halves are due to \cite{ADH,Co}. Li, Ngo and
 We found no earlier statement of \eqref{eq:P1}, \eqref{eq:P3} or of a $q$-hypergeometric form of the negative coefficients of any of the forms of \cite{BLR}. Our search covered the papers that cite \cite{BLR} as listed by Semantic Scholar in December 2026, read by title and abstract; \cite{KRW} and \cite{LNR}, read in full; \cite{BN}, of which we saw a summary of the full text; and \cite{Le}, by its abstract. It is not exhaustive.
 
 \subsection{Scope and status of the claims}\label{sec:intro-scope}
-Sections \ref{sec:double} to \ref{sec:proof} contain complete proofs of Theorems \ref{thm:main}, \ref{thm:all} and \ref{thm:roots}. Classical facts that are used are named where they enter: the Jacobi triple product, Euler's pentagonal number theorem, the $q$-binomial theorem, and Kronecker's formula (a case of Ramanujan's ${}_1\psi_1$ summation). The $q$-Mehler formula is proved in the form needed. The identity of Theorem \ref{thm:all}, the identities $y_0=2P_1$, $y_1=2QP_3$ and the first equalities in \eqref{eq:P1}, \eqref{eq:P3} are formalised in Lean~4 with Mathlib (Section \ref{sec:comp}).
+Sections \ref{sec:double} to \ref{sec:proof} contain complete proofs of Theorems \ref{thm:main}, \ref{thm:all}, \ref{thm:roots} and \ref{thm:radial}. Classical facts that are used are named where they enter: the Jacobi triple product, Euler's pentagonal number theorem, the $q$-binomial theorem, and Kronecker's formula (a case of Ramanujan's ${}_1\psi_1$ summation). The $q$-Mehler formula is proved in the form needed. The identity of Theorem \ref{thm:all}, the identities $y_0=2P_1$, $y_1=2QP_3$ and the first equalities in \eqref{eq:P1}, \eqref{eq:P3} are formalised in Lean~4 with Mathlib (Section \ref{sec:comp}).
 
 Two things are not in this paper. First, there is an earlier proof of Theorem \ref{thm:main} through the transformation law of the pair $(u_3,u_1)$ and the period functions of Lewis and Zagier; it is longer and analytic, and it is not reproduced. Second, for $k\ge2$ the negative coefficients of all components of the first family of \cite{BLR}, and of the families $F_2$, $F_4$, are obtained from the sequence $A_{-\kappa}$ of Theorem \ref{thm:all} by an explicit rule; this is written out in the project repository (Section \ref{sec:comp}) and will be the subject of a separate paper.
 
@@ -166,7 +166,15 @@ Consequently, at every root of unity $\zeta$,
 where $P_1(\zeta)$ and $P_3(\zeta)$ denote the values at $Q=\zeta$ of the single sums in \eqref{eq:P1} and \eqref{eq:P3}, which terminate there.
 \end{theorem}
 
-In other words, the series $\sum_n(q)_nq^{n+1}h_n$ and $\sum_nq^{-n(n+1)}(q)_n$ define the same element of the completion of $\Z[q,q^{-1}]$ with respect to the ideals $((q)_M)$, the Habiro ring, and likewise for the second pair. The proof, in Section \ref{sec:proof}, is a telescoping sum and is independent of Theorems \ref{thm:main} and \ref{thm:all}. The values $P_1(\zeta)$, $P_3(\zeta)$ of the terminating sums are not the radial limits of the series $P_1$, $P_3$; see Remark \ref{rem:roots}.
+In other words, the series $\sum_n(q)_nq^{n+1}h_n$ and $\sum_nq^{-n(n+1)}(q)_n$ define the same element of the completion of $\Z[q,q^{-1}]$ with respect to the ideals $((q)_M)$, the Habiro ring, and likewise for the second pair. The proof, in Section \ref{sec:proof}, is a telescoping sum and is independent of Theorems \ref{thm:main} and \ref{thm:all}. The values $P_1(\zeta)$, $P_3(\zeta)$ of the terminating sums are not the radial limits of the series $P_1$, $P_3$:
+
+\begin{theorem}\label{thm:radial}
+Let $\zeta$ be a root of unity. As $t\to0^+$,
+\[P_1(\zeta e^{-t})\to-F_1(\zeta^{-1})=2P_1(\zeta),\qquad P_3(\zeta e^{-t})\to F_3(\zeta^{-1})=2P_3(\zeta),\]
+where on the left $P_1$, $P_3$ are the series of negative coefficients and on the right $P_1(\zeta)$, $P_3(\zeta)$ are the terminating sums of Theorem \ref{thm:roots}.
+\end{theorem}
+
+So the series of negative coefficients have, up to sign, the values of $F_1$ and $F_3$ at $\zeta^{-1}$ as radial limits, and the terminating single sums give half of them. The limits also follow from the transformation law of the pair $(u_3,u_1)$ (the analytic proof mentioned in Section \ref{sec:intro-scope}). The proof given in Section \ref{sec:proof} is elementary and uses the double sums of Theorem \ref{thm:main}: the rows $a\le m$, where $m$ is the order of $\zeta$, tend to the terminating sum, the columns $b\le m$ give a second copy by the symmetry $a\leftrightarrow b$, and the rest tends to $0$.
 
 \subsection*{Acknowledgement} The question answered here is that of Bringmann, Lovejoy and Rolen \cite{BLR}.
 
@@ -607,6 +615,55 @@ Multiplied by $(q)_M$ this is $S'_{M+1}-S'_M$.
 Let $\zeta$ be a root of unity of order $N$, so that $(\zeta)_n=0$ for $n\ge N$. Then $F_1(\zeta^{-1})=\sum_{n<N}\zeta^{-n(n+1)}(\zeta)_n$ and $-2P_1(\zeta)=\sum_{n<N}(\zeta)_n\zeta^{n+1}h_n(\zeta)$, and their difference is the left side of \eqref{eq:cong} with $M=N$ at $q=\zeta$, which is $(\zeta)_NR_N(\zeta)=0$. In the same way $F_3(\zeta^{-1})=-\sum_{n=1}^{N}\zeta^{-n^2}(\zeta)_{n-1}$ and $2P_3(\zeta)=1-\sum_{n=1}^{N}(\zeta)_{n-1}\zeta^{n}h_n(\zeta)$, and \eqref{eq:cong3} with $M=N$ gives $2P_3(\zeta)-F_3(\zeta^{-1})=0$.
 \end{proof}
 
+\subsection*{Radial limits}
+Throughout, $\zeta$ is a primitive $m$-th root of unity and $Q=\zeta e^{-t}$ with $t>0$.
+
+\begin{lemma}\label{lem:tail}
+There is a constant $C=C_m\ge0$ such that for all $n\ge1$ and $t>0$
+\begin{equation}\label{eq:tail}
+\log\bigl|(Q^n)_\infty\bigr|\le-\frac{e^{-mnt}}{m^2t}+C\log\frac1{1-e^{-nt}}.
+\end{equation}
+Let $K=C+3$, and for $0<t\le1/e$ with $Km^2t\log(1/t)\le2^{-m}$ define $S=S(t)>0$ by $e^{-mSt}=Km^2\,t\log(1/t)$. Then for these $t$
+\[\bigl|(Q^n)_\infty\bigr|\le2^C\,t^3\quad(1\le n\le S),\qquad\bigl|(Q^n)_\infty\bigr|\le2^C\quad(n>S).\]
+Moreover $S(t)\,t\to\infty$ as $t\to0^+$ and $S(t)\le\frac1{mt}\log\frac1t$. In particular $(Q^n)_\infty\to0$ as $t\to0^+$ for every fixed $n$.
+\end{lemma}
+\begin{proof}
+Since $\sum_{k\ge n}\sum_{d\ge1}|Q|^{kd}/d<\infty$, the logarithms can be expanded and the sums exchanged:
+\[\log\bigl|(Q^n)_\infty\bigr|=\operatorname{Re}\sum_{k\ge n}\log(1-Q^k)=-\sum_{d\ge1}\frac{e^{-ndt}}{d}\operatorname{Re}\frac{\zeta^{nd}}{1-\zeta^de^{-dt}}.\]
+For $m\mid d$ the term of $d$ is $e^{-ndt}/\bigl(d(1-e^{-dt})\bigr)>0$, and the term $d=m$ is at least $e^{-mnt}/(m^2t)$, because $1-e^{-mt}\le mt$. For $m\nmid d$ the point $\zeta^d\ne1$ is one of finitely many, and $|1-r\zeta^d|\ge c$ for all $0\le r\le1$ with a constant $c=c_m>0$ (the distance from $1$ to the segments from $0$ to the $m$-th roots of unity other than $1$). So these terms are at most $\frac1c\,e^{-ndt}/d$ in absolute value, and their sum is at most $\frac1c\log\frac1{1-e^{-nt}}$. This is \eqref{eq:tail} with $C=1/c$ ($C=0$ if $m=1$).
+
+Now let $t$ be as in the statement; then $\log(1/t)\ge1$ and $1-e^{-nt}\ge1-e^{-t}\ge t/2$. For $n\le S$ we have $e^{-mnt}\ge e^{-mSt}$, so the first term of \eqref{eq:tail} is at most $-K\log(1/t)$ and the second at most $C\log(2/t)$; the sum is $-3\log(1/t)+C\log2$. For $n>S$ the first term is negative and $e^{-nt}<e^{-St}=\bigl(Km^2t\log(1/t)\bigr)^{1/m}\le\frac12$, so the second term is at most $C\log2$. Finally $St=\frac1m\log\bigl(1/(Km^2t\log(1/t))\bigr)\to\infty$, and $S\le\frac1{mt}\log\frac1t$ because $Km^2\log(1/t)\ge1$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{thm:radial}]
+For $\delta\in\{0,1\}$ and $|Q|<1$ let
+\[T_\delta(Q)=\sum_{a,b\ge1}Q^{ab}\,(Q^{a+b+\delta})_\infty.\]
+The double series converges absolutely. Since $\Qi/(Q)_n=(Q^{n+1})_\infty$, the double sums of Theorem \ref{thm:main} say that
+\begin{equation}\label{eq:PT}
+P_1=-\tfrac12\,T_0,\qquad P_3=\tfrac12\bigl(\Qi-T_1\bigr).
+\end{equation}
+
+\emph{Rows.} For $a\ge1$ let $\rho_a(Q)=\sum_{b\ge1}Q^{ab}(Q^{a+b+\delta})_\infty$. With $r=a+b-1+\delta$ we have $ab=ar-a(a-1+\delta)$ and $(Q^{a+b+\delta})_\infty=\Qi/(Q)_r$, so $\rho_a=\Qi\,Q^{-a(a-1+\delta)}\sum_{r\ge a+\delta}Q^{ar}/(Q)_r$. By Euler's identity $\sum_{r\ge0}Q^{ar}/(Q)_r=1/(Q^a)_\infty=(Q)_{a-1}/\Qi$, hence
+\begin{equation}\label{eq:row}
+\rho_a(Q)=Q^{-a(a-1+\delta)}\Bigl((Q)_{a-1}-\sum_{r=0}^{a-1+\delta}Q^{ar}\,(Q^{r+1})_\infty\Bigr).
+\end{equation}
+Now let $Q=\zeta e^{-t}$. By Lemma \ref{lem:tail} each of the finitely many $(Q^{r+1})_\infty$ tends to $0$, so $\rho_a(Q)\to\zeta^{-a(a-1+\delta)}(\zeta)_{a-1}$, and
+\[\sum_{a=1}^m\rho_a(Q)\ \to\ \Lambda_\delta:=\sum_{a=1}^m\zeta^{-a(a-1+\delta)}(\zeta)_{a-1}=\begin{cases}F_1(\zeta^{-1})&(\delta=0),\\-F_3(\zeta^{-1})&(\delta=1),\end{cases}\]
+by the form of the terms of $F_1$, $F_3$ at $1/q$ given before Theorem \ref{thm:roots} (for $\delta=0$ put $n=a-1$; the terms with $n\ge m$, resp. $n>m$, vanish).
+
+\emph{The three parts.} Split $T_\delta=H+V+I$, where $H$ is the sum over $a\le m$ (and all $b$), $V$ the sum over $b\le m<a$, and $I$ the sum over $a,b>m$. The summand is symmetric in $a$ and $b$, so $V$ equals the sum over $a\le m<b$, that is
+\[V=H-\sum_{a,b\le m}Q^{ab}(Q^{a+b+\delta})_\infty,\]
+and the finite sum tends to $0$ by Lemma \ref{lem:tail}. Since $H=\sum_{a\le m}\rho_a\to\Lambda_\delta$, it remains to show that $I\to0$; then $T_\delta\to2\Lambda_\delta$.
+
+\emph{The part $I$.} Let $S=S(t)$ be as in Lemma \ref{lem:tail}, $S_1=S-\delta$, and let $t$ be so small that $S_1\ge2m+2$ and $S_1t\ge2$. We have $|I|\le\sum_{a,b>m}e^{-abt}\,|(Q^{a+b+\delta})_\infty|$. There are fewer than $S^2$ pairs with $a+b+\delta\le S$, and for them the lemma gives a contribution of at most $2^Ct^3S^2\le2^C\,t\log^2(1/t)/m^2$. For the pairs with $a+b>S_1$ the lemma gives the bound $2^Ce^{-abt}$ for the term, and by symmetry
+\[\sum_{\substack{a,b>m\\a+b>S_1}}e^{-abt}\le2\sum_{a>m}\ \sum_{b\ge\beta(a)}e^{-abt}\le2\sum_{a>m}\frac{e^{-a\beta(a)t}}{1-e^{-at}},\qquad\beta(a)=\max(a,S_1-a).\]
+For $m<a\le S_1/2$ we have $a\beta(a)=a(S_1-a)\ge(m+1)(S_1-m-1)$ and $1/(1-e^{-at})\le1+1/(at)$, and
+\begin{align*}e^{-(m+1)(S_1-m-1)t}&=e^{(m+1)(m+1+\delta)t}\bigl(Km^2t\log(1/t)\bigr)^{1+1/m},\\\sum_{a\le S_1/2}\Bigl(1+\frac1{at}\Bigr)&\le\frac{S_1}2+\frac{1+\log S_1}{t}\le\frac4t\log\frac1t,\end{align*}
+so that this range contributes $O\bigl(t^{1/m}\log^{2+1/m}(1/t)\bigr)$. For $a>S_1/2$ we have $\beta(a)=a$, $at\ge1$ and $a^2t\ge aS_1t/2$, so this range contributes at most $2\sum_{a>S_1/2}2e^{-aS_1t/2}\le8e^{-S_1^2t/4}$, which tends to $0$ because $S_1^2t=(S_1t)\,S_1\to\infty$. Hence $I\to0$.
+
+\emph{Conclusion.} By \eqref{eq:PT} and $\Qi\to0$, $P_1(\zeta e^{-t})\to-\Lambda_0=-F_1(\zeta^{-1})$ and $P_3(\zeta e^{-t})\to-\Lambda_1=F_3(\zeta^{-1})$. By Theorem \ref{thm:roots} these are $2P_1(\zeta)$ and $2P_3(\zeta)$.
+\end{proof}
+
 \section{Remarks}\label{sec:rem}
 
 \begin{remark}[the recessive solution]\label{rem:recessive}
@@ -625,8 +682,8 @@ The second condition is the value at $w=1$ of the generating function $\sum_\kap
 For $\kappa\ge2$ the series $A_{-\kappa}$ are determined by $A_0$, $A_{-1}$ and the recurrence. They are the input for the forms of \cite{BLR} with $k\ge2$: in the project repository the negative coefficients are written there as sums, over the inner summation indices of the polynomials $H_n(k,\ell;b;q)$, of linear combinations of the series $Q^\kappa A_{-\kappa}$. This is not proved in the present paper. In this sense Theorem \ref{thm:all}, and not only its cases $\kappa=0,1$, is what the families of \cite{BLR} need.
 \end{remark}
 
-\begin{remark}[radial limits]\label{rem:roots}
-The values $P_1(\zeta)$, $P_3(\zeta)$ in Theorem \ref{thm:roots} are those of the terminating sums. They are not the radial limits of the series: $P_1(Q)\to-1$ as $Q\to1^-$ and $P_1(Q)\to-3$ as $Q\to-1^+$, while the terminating sums are $-\tfrac12$ and $-\tfrac32$. At every root of unity $\zeta$ the radial limits are $-F_1(\zeta^{-1})=2P_1(\zeta)$ and $F_3(\zeta^{-1})=2P_3(\zeta)$, twice the values of the terminating sums. This follows from the transformation law of the pair $(u_3,u_1)$ (the analytic proof mentioned in Section \ref{sec:intro-scope}), and it has an elementary proof from the double sums of Theorem \ref{thm:main}, which we do not reproduce; both are in the project repository (Section \ref{sec:comp}). In the elementary proof, at $Q=\zeta e^{-t}$ with $\zeta$ of order $m$ and $t\to0^+$, the part $a\le m$ of the double sum tends to the terminating sum, the part $a,b>m$ tends to $0$, and the part $b\le m<a$ is, by the symmetry $a\leftrightarrow b$, a second copy of the first; if $Q^{ab}$ is weighted by $x^{a-1}$ with $|x|<1$, as in question (2) below, this second copy disappears. The quotients in \eqref{eq:cong} and \eqref{eq:cong3} involve the Rogers--Szeg\H{o} polynomials at the points $x=q^{-j}$; compare question (2) below.
+\begin{remark}[the factor $2$ and a second variable]\label{rem:roots}
+For example, $P_1(Q)\to-1$ as $Q\to1^-$ and $P_1(Q)\to-3$ as $Q\to-1^+$, while the terminating sums are $-\tfrac12$ and $-\tfrac32$. In the proof of Theorem \ref{thm:radial} the factor $2$ comes from the symmetry $a\leftrightarrow b$ of the double sums. If the term $Q^{ab}$ is weighted by $x^{a-1}$, the single sum becomes $\sum_n(Q)_nQ^{n+1}H_n(x)$, the series of question (2) below; for $|x|<1$ the columns $b\le m$ are then damped and one expects the radial limit to be the terminating sum itself, with no factor $2$. This, and a version of Theorem \ref{thm:roots} with the variable $x$, are worked out in the project repository and are not part of this paper. The quotients in \eqref{eq:cong} and \eqref{eq:cong3} involve the Rogers--Szeg\H{o} polynomials at the points $x=q^{-j}$.
 \end{remark}
 
 \begin{remark}[questions]
@@ -637,7 +694,7 @@ The values $P_1(\zeta)$, $P_3(\zeta)$ in Theorem \ref{thm:roots} are those of th
 
 \subsection*{Formalisation} The statements of Sections \ref{sec:double} to \ref{sec:proof} are formalised in Lean~4 (version 4.36.0, with Mathlib) in the project repository \url{https://github.com/Quasimondo/mock-theta-census}, folder \texttt{lean/}, over $K[[s]]$ for a field $K$ in which $2\ne0$. The main declarations are \texttt{MockTheta.ZS.theorem213} (Theorem \ref{thm:all}: $y_\kappa=-Q^\kappa A_{-\kappa}$; file \texttt{MockTheta/Kronecker.lean}), \texttt{lemmaP130} (Proposition \ref{prop:start}; \texttt{MockTheta/LemmaP130.lean}), \texttt{theorem144\_}$\gamma$ (Proposition \ref{prop:rec}; \texttt{MockTheta/LemmaP129.lean}), \texttt{theorem212} (Proposition \ref{prop:size}) and \texttt{theorem103} (the first equalities of \eqref{eq:P1} and \eqref{eq:P3}, with the cone sums \eqref{eq:Nminus}, the second in the form $P_3=-\tfrac12A_{-1}$; \texttt{MockTheta/Theorem103.lean}). In the formal proof Lemma \ref{lem:kron} is derived inside the ring of formal series, without the analytic form of Kronecker's formula. Not formalised: Lemma \ref{lem:single}, Corollary \ref{cor:maass} and everything about Maass forms. Three steps of the proofs above are in the form found during the formalisation: the antisymmetry argument in Lemma \ref{lem:vanish}, the termwise cancellation in Lemma \ref{lem:EL} (ii), and the divisibility induction in the proof of Theorem \ref{thm:all}.
 
-\subsection*{Computations} The ancillary files contain programs in exact arithmetic that test the statements from their definitions. \texttt{anc/verify\_paper.py} (18 checks, a few seconds, no packages needed) checks, below $Q^{60}$: Theorem \ref{thm:main} in all four forms against the cone sums \eqref{eq:Nminus}; the identities \eqref{eq:pos}; Lemma \ref{lem:A} for $-34\le j\le1$; the second sum of Lemma \ref{lem:vanish}; and the determinant and the limits of Remark \ref{rem:recessive}. With $y_\kappa$ computed from the definition \eqref{eq:defs} as a constant term, it checks below $Q^{30}$: Theorem \ref{thm:all} and Proposition \ref{prop:start} for $\kappa\le8$, and the recurrence of Proposition \ref{prop:rec}. The other files are programs from the repository, with their logs: those written with the proofs (\texttt{anc/v149\_proof.py} for Sections \ref{sec:rec} and \ref{sec:start}, \texttt{anc/v201\_first.py} for Sections \ref{sec:size} to \ref{sec:proof}) and an independent check of the first, written separately by a second model (\texttt{anc/v149\_check.py}; it tests Proposition \ref{prop:start} point by point on the cone). The second model's check of the second program is in the repository (\texttt{psi\_star/v201/check\_v201.py}); it needs other files there and is not included. These programs use python-flint and mpmath. They use the labels of the repository: Theorem \ref{thm:all} is Theorem 213 there, Theorem \ref{thm:main} is Theorem 103, Propositions \ref{prop:rec} and \ref{prop:start} are Theorem 144 and Lemma P130, Lemmas \ref{lem:theta} to \ref{lem:inv} are Lemmas P126 to P129, Lemma \ref{lem:thetaE} is Lemma P123, Lemma \ref{lem:A} is Lemma P207, Lemma \ref{lem:EL} and Proposition \ref{prop:size} are Lemmas P214, P215, P218 and Theorem 212, and Lemmas \ref{lem:kron}, \ref{lem:vanish} are Lemmas P216, P217; $A_j$ and $\Omega$ are written $A'_j$ and $\Omega'$ there.
+\subsection*{Computations} The ancillary files contain programs in exact arithmetic that test the statements from their definitions. \texttt{anc/verify\_paper.py} (20 checks, a few seconds, no packages needed) checks, below $Q^{60}$: Theorem \ref{thm:main} in all four forms against the cone sums \eqref{eq:Nminus}; the identities \eqref{eq:pos}; Lemma \ref{lem:A} for $-34\le j\le1$; the second sum of Lemma \ref{lem:vanish}; and the determinant and the limits of Remark \ref{rem:recessive}. With $y_\kappa$ computed from the definition \eqref{eq:defs} as a constant term, it checks below $Q^{30}$: Theorem \ref{thm:all} and Proposition \ref{prop:start} for $\kappa\le8$, and the recurrence of Proposition \ref{prop:rec}. The other files are programs from the repository, with their logs: those written with the proofs (\texttt{anc/v149\_proof.py} for Sections \ref{sec:rec} and \ref{sec:start}, \texttt{anc/v201\_first.py} for Sections \ref{sec:size} to \ref{sec:proof}) and an independent check of the first, written separately by a second model (\texttt{anc/v149\_check.py}; it tests Proposition \ref{prop:start} point by point on the cone). The second model's check of the second program is in the repository (\texttt{psi\_star/v201/check\_v201.py}); it needs other files there and is not included. These programs use python-flint and mpmath. They use the labels of the repository: Theorem \ref{thm:all} is Theorem 213 there, Theorem \ref{thm:main} is Theorem 103, Propositions \ref{prop:rec} and \ref{prop:start} are Theorem 144 and Lemma P130, Lemmas \ref{lem:theta} to \ref{lem:inv} are Lemmas P126 to P129, Lemma \ref{lem:thetaE} is Lemma P123, Lemma \ref{lem:A} is Lemma P207, Lemma \ref{lem:EL} and Proposition \ref{prop:size} are Lemmas P214, P215, P218 and Theorem 212, and Lemmas \ref{lem:kron}, \ref{lem:vanish} are Lemmas P216, P217; $A_j$ and $\Omega$ are written $A'_j$ and $\Omega'$ there. It also checks the two identities of Theorem \ref{thm:roots} exactly for $M\le14$ and the row identity \eqref{eq:row} for $a\le6$, and it evaluates $P_1$, $P_3$ in floating point at $Q=\zeta e^{-t}$ for the roots of order at most $3$ and $t=1/200$, $1/800$ (Theorem \ref{thm:radial}; the differences from the limits are at most $0.07$ at $t=1/800$ and fall roughly like $t$). In the repository, Theorem \ref{thm:roots} is Theorem 273, and Theorem \ref{thm:radial} is the case $x=1$ of Theorem 275, which has a second variable; the proof given here uses one threshold in place of the three ranges used there.
 
 \section*{Use of AI tools}
 
