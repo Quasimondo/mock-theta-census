@@ -470,7 +470,9 @@ Each stage uses only what the earlier stages provide.
    (`IrrV243Defs.lean`, `IrrV243Pade.lean`), (b1) degrees for every `k` (`IrrV243Deg.lean`);
    `irr_of_pade_abs` (`IrrAbstract.lean`) for every `|b| ≥ 2`;
    Theorem 262 Step 1, `f = 2 − F_{−q}(−q; q)` and `(1 − q)ω = F_{q³}(q; q²)` by Rogers–Fine
-   (`IrrV243Series.lean`); Theorem 262 window divisors for f and ω
+   (`IrrV243Series.lean`); (b1) remainder bounds at `|q| ≤ 1/2` (`IrrV243Real.lean`); **Theorem 262 for
+   `f` and `ω`**: `μ ≤ 3` at `q = ±1/b` (`IrrV243Thm262.lean`). Next: Lemma P328 (c), then `χ`, `ρ`
+   over `ℤ[ω₃]` and Corollary 105. Theorem 262 window divisors for f and ω
    (`IrrV243Win.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,

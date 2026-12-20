@@ -5584,6 +5584,7 @@
     "a2": "proved",
     "b": "proved",
     "b1, degrees": "proved",
+    "b1, remainder": "proved",
     "b2": "proved"
    },
    "decls": [
@@ -5658,6 +5659,30 @@
      "file": "lean/MockTheta/IrrV243Pade.lean",
      "line": 266,
      "scope": "**v243 Lemma P328 (b)**: `Q_M(z) F_c(z; Q) − P_M(z) = Σ_{m ≥ 2M+1} r_m^full z^m` with `r_m^full = (−1)^M c^M Q^{M(3M−1)/2} (Q^{m−2M}; Q)_M (c; Q)_M/(c; Q)_m`, as formal power series over any commutative ring in which every `(c; Q)_n` is invertible (`u n` its inverse)."
+    },
+    {
+     "name": "MockTheta.V243.BF_Fs_sub_AF",
+     "part": "b1, remainder",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Real.lean",
+     "line": 252,
+     "scope": "**v243 Lemma P328 (b1)**: `B_{M,k} F_c(z) − A_{M,k} = W_k R_M(Q^k z)` for `c = aQ`. [formalises: v243 Lemma P328 (b1, remainder)]"
+    },
+    {
+     "name": "MockTheta.V243.WF_RF_bounds",
+     "part": "b1, remainder",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Real.lean",
+     "line": 396,
+     "scope": "**v243 Lemma P328 (b1)**: at `‖Q‖ = r^δ`, `‖a‖ = r^{δ−1}`, `‖z‖ = r` (`0 < r ≤ 1/2`, `δ ≥ 1`), `r^{E}/96 ≤ ‖W_k R_M(Q^k z)‖ ≤ 96 r^{E}` for `M ≥ 1`, `δk ≥ 2`. [formalises: v243 Lemma P328 (b1, remainder)]"
+    },
+    {
+     "name": "MockTheta.V243.norm_BF_le",
+     "part": "b1, remainder",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Real.lean",
+     "line": 488,
+     "scope": "`‖B_{M,k}‖ ≤ 576 (M + 1)` for `‖aQ‖, ‖Q‖, ‖z‖ ≤ 1/2`. [formalises: v243 Lemma P328 (b1, remainder)]"
     }
    ],
    "parts_stated": [
@@ -5737,6 +5762,7 @@
    "status": "partial",
    "parts": {
     "Step 1, f and ω": "proved",
+    "f and ω": "proved",
     "f and ω, window divisors": "proved"
    },
    "decls": [
@@ -5771,6 +5797,14 @@
      "file": "lean/MockTheta/IrrV243Series.lean",
      "line": 350,
      "scope": "**v243 Theorem 262, Step 1 for `ω`**: `(1 − q) ω(q) = F_{q³}(q; q²)` for real `|q| ≤ 1/2`. [formalises: v243 Theorem 262 (Step 1, f and ω)]"
+    },
+    {
+     "name": "MockTheta.V243.theorem262_f_ω",
+     "part": "f and ω",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Thm262.lean",
+     "line": 67,
+     "scope": "**v243 Theorem 262** for `f` and `ω`: for every integer `b` with `|b| ≥ 2`, `f(1/b)` and `ω(1/b)` are irrational with irrationality exponent at most `3`. [formalises: v243 Theorem 262 (f and ω)]"
     },
     {
      "name": "MockTheta.V239.tendsto_gF",
