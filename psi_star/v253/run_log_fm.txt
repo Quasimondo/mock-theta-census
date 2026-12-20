@@ -4,5 +4,5 @@ Check 3 (x^m = 1: Theorem 1.2 of FM and the first expression), 375 points, large
 Check 4 (Lovejoy's identity as quoted in arXiv:2507.03824v2, (2.11)), 138 points, largest deviation 2.21e-37: PASS
 Check 5 (fourth expression = first expression, general x), 138 points, largest deviation 3.96e-39: PASS
 Check 6 (third expression = second expression, general x), 138 points, largest deviation 1.05e-39: PASS
-Check 7 (the power series identity attributed to Zagier, |q| < 1), 12 points, largest deviation 1.27e-40: PASS
+Check 7 (Zagier's identity as quoted in Folsom-Ki-Vu-Yang (3.6), (3.7), |q| < 1), 12 points, largest deviation 1.27e-40: PASS
 Check 8 (the same at roots of unity: closed form of the truncated Kontsevich-Zagier sum), 138 points, largest deviation 2.35e-40: PASS

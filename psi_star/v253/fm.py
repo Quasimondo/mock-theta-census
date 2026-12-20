@@ -13,10 +13,10 @@ Check 5: its case (q -> 1/q, b = x/q, z = x): sum_{n<m} x^(n+1)(x/q;1/q)_n = x^m
          (fourth expression = first expression of Theorem A, for general x).
 Check 6: its case (q -> 1/q, b = z = 1/x) with (3.2) of FM: sum_{n<m} q^n (x;q)_n (q/x;q)_n = Delta_m(x) * sum_{j=1}^m q^(j(j-1))/((x;q)_j (q/x;q)_j)
          (third expression = second expression, for general x).
-         Check 5 is the identity of Folsom-Ki-Vu-Yang in the form (1.18) of Lovejoy, Quantum q-series identities;
+         Check 5 is Theorem 1.2 of Folsom-Ki-Vu-Yang, J. Number Theory 170 (2017) 315-346 (= (1.18) of Lovejoy, Quantum q-series identities);
          check 4 is (2.3) there.
 Check 7: (1-x) sum_{n>=0} x^n (xq;q)_n = sum_{n>=0} (-1)^n x^(3n) q^(n(3n+1)/2) (1 - x^2 q^(2n+1)) for |q| < 1, |x| < 1
-         (attributed to Zagier, Topology 40 (2001); stated from memory, the source was not at hand), 12 random points.
+         (Zagier, Topology 40 (2001), as quoted in Folsom-Ki-Vu-Yang, (3.6), (3.7); Zagier's paper itself was not at hand), 12 random points.
 Check 8: the same at a primitive m-th root of unity, summed in blocks of m: with rho = 1/q,
          sum_{n<m} x^(n+1)(x rho;rho)_n = x (1 - x^m + x^(2m)) / ((1-x)(1 + x^(3m))) * sum_{n<m} (-1)^n x^(3n) rho^(n(3n+1)/2) (1 - x^2 rho^(2n+1));
          with check 1 this is the closed formula G_m.
@@ -113,5 +113,5 @@ print("Check 3 (x^m = 1: Theorem 1.2 of FM and the first expression), %d points,
 print("Check 4 (Lovejoy's identity as quoted in arXiv:2507.03824v2, (2.11)), %d points, largest deviation %s: %s" % (n4, mp.nstr(w4, 3), ok(w4)))
 print("Check 5 (fourth expression = first expression, general x), %d points, largest deviation %s: %s" % (n4, mp.nstr(w5, 3), ok(w5)))
 print("Check 6 (third expression = second expression, general x), %d points, largest deviation %s: %s" % (n4, mp.nstr(w6, 3), ok(w6)))
-print("Check 7 (the power series identity attributed to Zagier, |q| < 1), 12 points, largest deviation %s: %s" % (mp.nstr(w7, 3), ok(w7)))
+print("Check 7 (Zagier's identity as quoted in Folsom-Ki-Vu-Yang (3.6), (3.7), |q| < 1), 12 points, largest deviation %s: %s" % (mp.nstr(w7, 3), ok(w7)))
 print("Check 8 (the same at roots of unity: closed form of the truncated Kontsevich-Zagier sum), %d points, largest deviation %s: %s" % (n8, mp.nstr(w8, 3), ok(w8)))
