@@ -100,3 +100,9 @@ title, abstract and contributor names, so search several short phrases ("mock th
 recommendations or citations. robots.txt disallows `/search` and `/api/query`: do not
 automate those. Each record states whether a human claims authorship and how much of it a
 human has understood (`authorshipMode`, `humanUnderstanding`); give both in a triage.
+
+**Regular search for new papers:** `python3 tools/hexagon_sweep.py --since YYYY-MM-DD` (about 15 seconds, standard
+library only, no key) runs 45 phrases and lists the papers from that day on which no tracked file mentions, those with a
+project-specific phrase first; `--abstracts` adds the abstracts of these. Start from the day of the last search
+(the last full one: 20 Dec 2026, entry in `docs/library.md`), and record what was read, and how far, in `docs/library.md`,
+so that the paper is not listed again.
