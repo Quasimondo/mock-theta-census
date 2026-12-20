@@ -5789,7 +5789,8 @@
     "Step 1, f and ω": "proved",
     "Step 1, χ and ρ": "proved",
     "f and ω": "proved",
-    "f and ω, window divisors": "proved"
+    "f and ω, window divisors": "proved",
+    "χ and ρ, divisor degrees": "proved"
    },
    "decls": [
     {
@@ -5807,6 +5808,54 @@
      "file": "lean/MockTheta/IrrV243Deg.lean",
      "line": 322,
      "scope": "The window divisor for `ω` (`Q = q²`, `a = q`, `c = q³`): `g_M^{(ω)} = gZp M` divides `B_{M,k}` and `A_{M,k}` for every `k` and `z`. [formalises: v243 Theorem 262 (f and ω, window divisors)]"
+    },
+    {
+     "name": "MockTheta.V243.tendsto_gχ0",
+     "part": "χ and ρ, divisor degrees",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243GChi.lean",
+     "line": 402,
+     "scope": "`deg g^{(χ,0)}/M² → 1/24`. [formalises: v243 Theorem 262 (χ and ρ, divisor degrees)]"
+    },
+    {
+     "name": "MockTheta.V243.tendsto_gχ1",
+     "part": "χ and ρ, divisor degrees",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243GChi.lean",
+     "line": 416,
+     "scope": "`deg g^{(χ,1)}/M² → 1/16`. [formalises: v243 Theorem 262 (χ and ρ, divisor degrees)]"
+    },
+    {
+     "name": "MockTheta.V243.tendsto_gρ0",
+     "part": "χ and ρ, divisor degrees",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243GChi.lean",
+     "line": 429,
+     "scope": "`deg g^{(ρ,0)}/M² → 1/12`. [formalises: v243 Theorem 262 (χ and ρ, divisor degrees)]"
+    },
+    {
+     "name": "MockTheta.V243.tendsto_gρ1",
+     "part": "χ and ρ, divisor degrees",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243GChi.lean",
+     "line": 440,
+     "scope": "`deg g^{(ρ,1)}/M² → 1/8`. [formalises: v243 Theorem 262 (χ and ρ, divisor degrees)]"
+    },
+    {
+     "name": "MockTheta.V243.tendsto_gχ",
+     "part": "χ and ρ, divisor degrees",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243GChi.lean",
+     "line": 451,
+     "scope": "`deg g^{(χ)}/M² → 5/48`. [formalises: v243 Theorem 262 (χ and ρ, divisor degrees)]"
+    },
+    {
+     "name": "MockTheta.V243.tendsto_gρ",
+     "part": "χ and ρ, divisor degrees",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243GChi.lean",
+     "line": 460,
+     "scope": "`deg g^{(ρ)}/M² → 5/24`. [formalises: v243 Theorem 262 (χ and ρ, divisor degrees)]"
     },
     {
      "name": "MockTheta.V243.mtf_eq",

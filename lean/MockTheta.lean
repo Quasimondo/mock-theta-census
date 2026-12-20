@@ -217,6 +217,7 @@ public import MockTheta.IrrV243SeriesChi
 public import MockTheta.IrrV243Real
 public import MockTheta.IrrV243Thm262
 public import MockTheta.IrrV243EisAbs
+public import MockTheta.IrrV243GChi
 public import MockTheta.IrrV243Eis
 public import MockTheta.IrrMockB2
 public import MockTheta.IrrMockThm255
