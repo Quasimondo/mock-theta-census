@@ -11,7 +11,7 @@ boundary ‖α‖ = 1/6 (Theorem 260, with the Fermat-curve product formula, Lem
 | `preamble.tex` | LaTeX preamble with title and abstract: hand-written |
 | `main.tex`, `main.pdf` | **generated** by `python3 tools/paper_g3.py` (from the repository root); do not edit |
 | `hexagon-submission.zip` | generated: `main.tex` and, under `anc/`, the programs of `psi_star/v238`, `psi_star/v242` with their logs |
-| `hexagon-metadata.json` | the fields of the submission form; the author's declarations are left open |
+| `hexagon-metadata.json` | the fields of the submission form; the author's declarations as always: authorship mixed, understanding some, the four confirmations |
 
 Sections 2 to 7 are the proof sections of the two addenda, taken over by the script: labels and equation numbers
 renamed (Lemma P317 = 2.1, P318 = 3.1, Theorem 250 = 3.2, Corollary 102 = 4.1, P319 = 5.1, Theorem 251 = 5.2,
