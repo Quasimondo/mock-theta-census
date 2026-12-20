@@ -442,7 +442,7 @@ Generated from `lean/lean-status.json` (written by the Lean instance; status fro
 | Lemma P121 | v146 | Lean: in part (the generating function of the cuttings) ([file](../lean/MockTheta/Paths.lean#L382); [review](../docs/lean-review.md#v146-lemma-p121)) |
 | Lemma P122 | v146 | Lean: in part (ii and iii, summed over the paths) ([file](../lean/MockTheta/Paths.lean#L669); [review](../docs/lean-review.md#v146-lemma-p122)) |
 | Theorem 143 | v146 | Lean: proved ([file](../lean/MockTheta/Corollary23.lean#L443); [review](../docs/lean-review.md#v146-theorem-143)) |
-| Lemma P123 | v148 | Lean: in part (i; ii) ([file](../lean/MockTheta/LemmaP123.lean#L327); [review](../docs/lean-review.md#v148-lemma-p123)) |
+| Lemma P123 | v148 | Lean: proved ([file](../lean/MockTheta/LemmaP123.lean#L327); [review](../docs/lean-review.md#v148-lemma-p123)) |
 | Lemma P124 | v148 | Lean: in part (i, recurrence) ([file](../lean/MockTheta/MomentsK1.lean#L177); [review](../docs/lean-review.md#v148-lemma-p124)) |
 | Lemma P126 | v149 | Lean: in part (i; ii, N ≢ m mod 2; ii, j ≥ 0; ii, −m < j < 0; iii, j ≥ 0) ([file](../lean/MockTheta/MomentsK1.lean#L135); [review](../docs/lean-review.md#v149-lemma-p126)) |
 | Lemma P127 | v149 | Lean: proved ([file](../lean/MockTheta/MomentsK1.lean#L561); [review](../docs/lean-review.md#v149-lemma-p127)) |

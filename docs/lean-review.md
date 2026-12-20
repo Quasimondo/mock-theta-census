@@ -328,11 +328,11 @@ None at the moment.
 
 ## v148 Lemma P123
 
-- **Lean:** `MockTheta.ZS.lemmaP123_i` (part "i") and `MockTheta.ZS.lemmaP123_ii` (part "ii"), `lean/MockTheta/LemmaP123.lean`; status partial (no whole tag).
+- **Lean:** `MockTheta.ZS.lemmaP123_i` (part "i") and `MockTheta.ZS.lemmaP123_ii` (part "ii"), `lean/MockTheta/LemmaP123.lean`; status proved since commit `149e506` (both parts (i), (ii) tagged and proved).
 - **Definitions:** E = 1/((sz; Q)∞(s/z; Q)∞) (`E`), θ_N = CT[Θ(z)E(z)z^N] (`θN`), τ(N) = (−1)^{⌊N/3⌋}s^{N(N+2)/3} = (−1)^{⌊N/3⌋}Q^{N(N+2)/6} for N ≢ 2 mod 3 and 0 otherwise (`τ`; Lean's integer division and remainder are the floor and the nonnegative remainder, so N = −1 gives 0, as it should). The two theta series have the coefficients (−1)^mQ^{m²−m} (`c1`, written s^{4·m(m−1)/2}) and s^{l²} (`c2`). All as in v148.
 - **Statements:** (i) (Q²; Q²)∞·Θ(z)E(z) = (1 − z⁻²)·S₁·S₂ (the division by (Q²; Q²)∞ written as a product); (ii) θ_N = τ(N) − τ(N − 2) for every integer N, and θ_{−N} = θ_N. As in v148.
-- **Not formalised:** the list of values θ₀ = 2, …, θ₅ = s⁵ (a direct evaluation of (ii); the docstring says so). This is the only reason there is no whole tag; a one-line corollary would close it.
-- **Verdict:** matches in part, as stated in `lean-status.json`.
+- **Not formalised:** the list of values θ₀ = 2, …, θ₅ = s⁵ (a direct evaluation of (ii); the docstring says so). Not a lettered part, so the generator counts the lemma as proved; it is a direct evaluation of (ii).
+- **Verdict:** matches ((i), (ii); the list of six values is an evaluation of (ii), not stated).
 
 ## v148 Lemma P124
 
@@ -651,10 +651,10 @@ None at the moment.
 
 ## v196 Lemma P208
 
-- **Lean:** `MockTheta.ZS.lemmaP208_i` (part "i"), `MockTheta.ZS.lemmaP208_ii2` (part "ii"), `lean/MockTheta/Corollary57.lean`; status partial. (Reviewed 16 Dec 2026, commit `0d25b92`.)
+- **Lean:** `MockTheta.ZS.lemmaP208_i` (part "i"), `MockTheta.ZS.lemmaP208_ii2` (part "ii"), `lean/MockTheta/Corollary57.lean`; status proved since commit `149e506`, but see the verdict. (Reviewed 16 Dec 2026, commit `0d25b92`.)
 - **Statement:** (i) Σ_{N>k} Q^{(k+1)N}(Q^{N+1})∞ = Q^{k(k+1)}Σ_{n≥k} Q^{n+1}(Q)_n[n; k]; (ii) the exchanged double sum in base p = Q² for any sequence d_k = c_{k+1}p^{k(k+1)} of power series.
 - **Scope:** K[[s]], any field; both sides as one `HasSum` value. (ii) is stated for the d_k that are power series, which covers the uses in v196 (Theorem 206 (a), (c)) but not a c_m with c_m·p^{mN} a Laurent series for small N.
-- **Verdict:** matches in part, as recorded.
+- **Verdict:** matches (i); (ii) matches for the sequences d_k that are power series, which is all that v196 uses. The tag of `lemmaP208_ii2` is the bare "ii", so the generator now reports the lemma as proved; a qualified tag ("ii, d_k power series") would keep it partial, which is the accurate status.
 
 ## v196 Lemma P209
 
@@ -1085,17 +1085,17 @@ None at the moment.
 
 ## v210 Lemma P242
 
-- **Lean:** `MockTheta.V210.lemmaP242_b` (part "b"), `MockTheta.V210.lemmaP242_a` (part "a"), `lean/MockTheta/LemmaP242.lean`; status partial. (Reviewed 16 Dec 2026, commit `de0a786`.)
+- **Lean:** `MockTheta.V210.lemmaP242_b` (part "b"), `MockTheta.V210.lemmaP242_a` (part "a"), `lean/MockTheta/LemmaP242.lean`; status proved since commit `149e506`. (Reviewed 16 Dec 2026, commit `de0a786`; updated 20 Dec.)
 - **Statement:** (a) 𝔟 analytic and bounded on |σ| ≤ ρ = 0.26, 𝔟(0) = √2·φ^{1/2}(1 + φ/2)^{−1/2}, 𝔟(0)Γ(½)/(2π)^{1/2} = (2/√5)^{1/2}; (b) the Laplace form of g₁ with |ε₁| ≤ Ct·e^{−σ₁ϰ}, |ε₂| ≤ Ct^{−1/2}e^{0.2445/t}, for 0 < t ≤ 1/2 (t₀ explicit), |σ| ≤ √15.
 - **Scope:** given the hypotheses `Hyp240` and `Hyp241b`, which are the certified computations of Lemmas P240 (b), (c) and P241 (b), as the text says ("proved, given Lemmas P239, P240, P241"). I compared the hypotheses with the text: `Hyp240` is P240 (b) (u analytic on the disc |𝗌| < (2ρ_G)^{1/2} with values in G, Φ(u(𝗌)) = A₀ − 𝗌²/2, u(0) = u₀, u′(0) > 0), the symmetry only at 𝗌₁ (weaker than the text's for all 𝗌, so the Lean statement is stronger) and P240 (c); `Hyp241b` is P241 (b) word for word. Lemmas P184, P238, P239, P241 (a) are used as formalised. 𝔟 is written in the variable ϑ = y², the same function.
-- **Verdict:** matches, given the two certified lemmas (status partial for that reason).
+- **Verdict:** matches. The declarations still take `Hyp240 u`, `Hyp241b u` as hypotheses, but both are now proved for the function `uL` of Lemma P240 (`hyp240_uL`, `hyp241b_uL`, as used in `Corollary73Final.lean`), so (a) and (b) hold for it without hypotheses. The docstrings still call the two inputs "certified computations, not formalised"; that is out of date.
 
 ## v210 Lemma P243
 
-- **Lean:** `MockTheta.V210.lemmaP243_a` (part "a"), `MockTheta.V210.lemmaP243_b` (part "b"), `lean/MockTheta/LemmaP243.lean`; status partial. (Reviewed 16 Dec 2026, commit `7dfe100`.)
+- **Lean:** `MockTheta.V210.lemmaP243_a` (part "a"), `MockTheta.V210.lemmaP243_b` (part "b"), `lean/MockTheta/LemmaP243.lean`; status proved since commit `149e506`. (Reviewed 16 Dec 2026, commit `7dfe100`; updated 20 Dec.)
 - **Statement:** (a) the identity of formal series (2/√5)^{1/2}Σa_jτ^j = (2π)^{−1/2}e^{τ/8}Σ𝔟_jΓ(j + ½)τ^j, coefficientwise as (2/√5)^{1/2}a_j = Σ_{i+m=j} c_i/(8^m m!), c_i = (2π)^{−1/2}𝔟_iΓ(i + ½) (the coefficient of τ^j of the product, checked), and |a_j| ≤ K·j!·ρ^{−j}, ρ = 0.26; (b) the bound for g₁ minus the cut series with 𝔐_J as in the text, σ₁ = 1/4, for 0 < t ≤ 1/2, |σ| ≤ √15, every J ≥ 1, with one constant C for all J.
 - **Scope:** a_j are the coefficients of Lemma P192 (b) of v190 as formalised (`aP`), 𝔟_j the Taylor coefficients of 𝔟 of Lemma P242. Given the hypotheses `Hyp240`, `Hyp241b` of Lemma P242 (the certified Lemmas P240 (b), (c), P241 (b); reviewed there), as in the text ("proved, given Lemma P242").
-- **Verdict:** matches, given the two certified lemmas (status partial for that reason).
+- **Verdict:** matches. As for Lemma P242: the hypotheses `Hyp240`, `Hyp241b` are proved for `uL` (`hyp240_uL`, `hyp241b_uL`), so the statements hold without hypotheses.
 
 ## v189 Lemma P186
 
@@ -1176,10 +1176,10 @@ None at the moment.
 
 ## v211 Lemma P247
 
-- **Lean:** `MockTheta.V211.lemmaP247_a` (part "a"), `MockTheta.V211.lemmaP247_b` (part "b"), `lean/MockTheta/MinusP247.lean`; status partial. (Reviewed 18 Dec 2026, commit `c369582`.)
+- **Lean:** `MockTheta.V211.lemmaP247_a` (part "a"), `MockTheta.V211.lemmaP247_b` (part "b"), `lean/MockTheta/MinusP247.lean`; status proved since commit `149e506`, but see the verdict. (Reviewed 18 Dec 2026, commit `c369582`.)
 - **Statement:** (a) soft: for the 𝔟_i of Lemma P246 (b) (soft), (2/√3)^{1/2}b_j equals the j-th coefficient of (2π)^{−1/2}e^{τ/8}Σ𝔟_{i,j}Γ(j + ½)τ^j, and |b_j| ≤ K·j!·ρ^{−j}. (b) soft: |g_i(τ) − (2/√3)^{1/2}e^{A₁/τ}Σ_{j<J} b_jτ^j| ≤ C t^{−2}|e^{A₁/τ}|(e^{−κ₁ϰ} + J·𝔐_J(ϰ)) for 0 < t ≤ t₀, 0 ≤ σ ≤ √15, J ≥ 1.
 - **Scope:** The radius ρ is not explicit (the text: ρ_i = 0.28); t^{−2} for the text's t^{−C}; κ₁ = min(κ₀, σ₁) for the text's κ₀; 𝔐_J as in v210. b_j are the coefficients of Lemma P192 (a) of v190 as formalised.
-- **Verdict:** matches, soft form (constants and ρ not explicit).
+- **Verdict:** matches, soft form (constants and ρ not explicit). The two tags are the bare "a" and "b", so the generator now reports the lemma as proved; tags such as "a, soft" and "b, soft" would keep it partial, which is the accurate status.
 
 ## v211 Theorem 222
 
@@ -1239,16 +1239,16 @@ None at the moment.
 
 ## v215 Lemma P256
 
-- **Lean:** `MockTheta.V215.lemmaP256_a` (part "a"), `MockTheta.V215.lemmaP256_b` (part "b"), `MockTheta.V215.lemmaP256_c` (part "c"), `MockTheta.V215.lemmaP256_d` (part "d"), `lean/MockTheta/LemmaP256.lean`; status partial. (Reviewed 18 Dec 2026, commit `ff90008`.)
+- **Lean:** `MockTheta.V215.lemmaP256_a` (part "a"), `MockTheta.V215.lemmaP256_b` (part "b"), `MockTheta.V215.lemmaP256_c` (part "c"), `MockTheta.V215.lemmaP256_d` (part "d"), `lean/MockTheta/LemmaP256.lean`; status proved since commit `149e506`. (Reviewed 18 Dec 2026, commit `ff90008`.)
 - **Statement:** (a) i^{m(m+1)/2} = z^{3m} (m even), z^{m+1} (m odd), z = e^{iπ/4}; (b) 𝒪(ie^{−τ}) = ½[zG_z + G_{z³} − zG_{−z} + G_{−z³}](τ), Re τ > 0; (c) the integral representation of G_c, |c| = 1, and the shifted form; (d) the conjugation identities.
-- **Scope:** In (c) the second form is stated as the identity of the integrands under ũ = u + iτ/2 (dũ = du), which gives the text's integral over ℝ + iτ/2. All four parts are formalised; the status partial in `lean-status.json` is the generator's, not a missing part as far as the statements go.
+- **Scope:** In (c) the second form is stated as the identity of the integrands under ũ = u + iτ/2 (dũ = du), which gives the text's integral over ℝ + iτ/2. All four parts are formalised; status proved since commit `149e506` (before, partial for want of a whole tag).
 - **Verdict:** matches.
 
 ## v216 Lemma P261
 
-- **Lean:** `MockTheta.V216.lemmaP261_a` (part "a"), `MockTheta.V216.lemmaP261_b` (part "b"), `MockTheta.V216.lemmaP261_c` (part "c"), `MockTheta.V216.lemmaP261_d` (part "d"), `lean/MockTheta/LemmaP261.lean`; status partial. (Reviewed 18 Dec 2026, commit `ff90008`.)
+- **Lean:** `MockTheta.V216.lemmaP261_a` (part "a"), `MockTheta.V216.lemmaP261_b` (part "b"), `MockTheta.V216.lemmaP261_c` (part "c"), `MockTheta.V216.lemmaP261_d` (part "d"), `lean/MockTheta/LemmaP261.lean`; status proved since commit `149e506`. (Reviewed 18 Dec 2026, commit `ff90008`.)
 - **Statement:** (a) order 3: ω^{m(m+1)/2} = Σ_k a_kω^{km} and 𝒪(ωe^{−τ}) = Σ_k a_kG^{ω²}_{ω^k}(τ); (b) order 6: the expansion of ζ^{m(m+1)/2}, ζ = e^{iπ/3} = −ω², and 𝒪(ζe^{−τ}) = ½(1 − i)Σa′_kG^ω_{−iω^k} + ½(1 + i)Σa′_kG^ω_{iω^k}; (c) the integral representation of G^ξ_c for a root of unity ξ and |c| = 1; (d) the conjugations.
-- **Scope:** (c) for every root of unity ξ (the proof works for |ξ| ≤ 1), the second form as in Lemma P256 (c); (d) for every ζ (the text: ζ = e^{iπ/3}). All four parts formalised; the status partial is the generator's.
+- **Scope:** (c) for every root of unity ξ (the proof works for |ξ| ≤ 1), the second form as in Lemma P256 (c); (d) for every ζ (the text: ζ = e^{iπ/3}). All four parts formalised; status proved since commit `149e506`.
 - **Verdict:** matches.
 
 ## v221 Lemma P280
