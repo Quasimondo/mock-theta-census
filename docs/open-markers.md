@@ -15,22 +15,6 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 
 ## Open
 
-### Is the constant of the volume rule bounded as z → 1?
-- results: Theorem 15′
-- status: open question
-- question: that the constant C(z) of Theorem 15′ stays bounded as z → 1.
-- known: measured |K| ≤ 1.6 (v27 §1).
-- record: docs/open-questions.md, "The volume rule", item (1).
-- marked: Claude Opus, 4 Dec 2026, from the README.
-
-### A lower bound for the sector of Theorem 13 (b)
-- results: Theorem 13
-- status: open question
-- question: a lower bound ε(a) ≥ c·Vol(a) for the sector of Theorem 13 (b).
-- known: measured about 26° per unit of volume for a ≤ 0.3, 7°–10° near a = 1 (v27 §2).
-- record: docs/open-questions.md, "The volume rule", item (2).
-- marked: Claude Opus, 4 Dec 2026, from the README.
-
 ### The volume rule at odd X
 - results: Theorem 14; Theorem 15
 - status: open question
@@ -136,5 +120,23 @@ Marks whose question was answered or whose gap was closed, with the place where 
 - known: numerical: X·(ratio − 1) tends to 0.2015 − 1.5708i for ψ₁\* (v21, table).
 - record: docs/open-questions.md, "Smaller items", and Main results item 5; addendum v21, open item 3.
 - marked: Claude Opus, 4 Dec 2026, from the README.
-- closed: 20 Dec 2026 (Gemini Neon). Proved unconditionally to **all orders** $O(X^{-N})$ in `docs/addendum-v248.md` (Lemma P337, Theorems 271–272, Corollary 112): upgrading `v19` Lemma L to all orders with `v16` Lemma S gives the explicit closed-form corrections $-2\pi i \bar{s}_1/X = (\pi\sqrt{3}/27 - i\pi/2)/X$ for $\psi_1^*$ and $-2\pi i \bar{s}_1^{(0)}/X = (\pi\sqrt{3}/27 + i\pi/6)/X$ for $\psi_0^*$ at both even (`v20` Theorem 10) and odd (`v21` Theorem 12) roots of unity, the all-orders forward law in the sector (`v19` Theorems 6 and 8) with the four-fold symmetry of $\mathcal{B}_1, \dots, \mathcal{B}_4$, and the all-orders general-$z$ volume rule (`v23` Theorem 15) with first correction $-2\pi i (W + 1)(20W^2 + 9W + 2)/(12(2W + 1)^3 X)$. Not yet checked by the second model.
+- closed: 20 Dec 2026 (Gemini Neon). Proved unconditionally to **all orders** $O(X^{-N})$ in `docs/addendum-v248.md` (Lemma P337, Theorems 271–272, Corollary 112): upgrading `v19` Lemma L to all orders with `v16` Lemma S gives the explicit closed-form corrections $-2\pi i \bar{s}_1/X = (\pi\sqrt{3}/27 - i\pi/2)/X$ for $\psi_1^*$ and $-2\pi i \bar{s}_1^{(0)}/X = (\pi\sqrt{3}/27 + i\pi/6)/X$ for $\psi_0^*$ at both even (`v20` Theorem 10) and odd (`v21` Theorem 12) roots of unity, the all-orders forward law in the sector (`v19` Theorems 6 and 8) with the four-fold symmetry of $\mathcal{B}_1, \dots, \mathcal{B}_4$, and the all-orders general-$z$ volume rule (`v23` Theorem 15) with first correction $-2\pi i (W + 1)(20W^2 + 9W + 2)/(12(2W + 1)^3 X)$. Checked by the second model (`psi_star/v248/check_v248.py`).
+
+### Is the constant of the volume rule bounded as z → 1?
+- results: Theorem 15′
+- status: closed
+- question: that the constant C(z) of Theorem 15′ stays bounded as z → 1.
+- known: measured |K| ≤ 1.6 (v27 §1).
+- record: docs/open-questions.md, "The volume rule", item (1).
+- marked: Claude Opus, 4 Dec 2026, from the README.
+- closed: 20 Dec 2026 (Gemini Neon). Proved in `docs/addendum-v252.md` (Lemmas P342–P343, Theorem 279): via the exact even-$X$ shift identity $I((a - 1)/b) - z^X I(a/b) = z^X I((a + 1)/b)$ (`Lemma P342`), a uniform left-/right-half-plane expansion of $\Lambda(u)$ right across $\operatorname{Im} u = \pm\pi$ (`Lemma P343`), and analytic steepest-descent bounds on straight $-45^\circ$ contours $L_{45}(w_*)$, the uniform bound $|F(e^{2\pi i a}; e^{2\pi i/X})/\Pi - 1| \le C/X + T_J + C' T_{\mathrm{dec}}$ holds with **absolute** constants $C, C'$ over all $a \in (0, 1)$ and all even $X \ge 2$ (and without $T_{\mathrm{dec}}$ on $(0, 0.15]$); $|\rho_2| \le C_0/X$ is uniform on $(0, 1)$, while for $I((a - 1)/b)$ alone $|\rho_1| \le C_0/X$ is uniform on $[a_0, 1)$ but $\sup_{X \text{ even}} X|\rho_1(a, X)| = \Theta(1/\operatorname{Vol}(a)) \to \infty$ as $a \to 0^+$ due to the second saddle $w_1 + 2\pi i$ (which cancels identically against $+z^X I(a/b)$ in $F$). The asymptotic limit $K(a) = \lim X(F/\Pi - 1) = -2\pi i s_1(W)$ (`v248` Corollary 112) extends continuously to $[0, 1]$ with $K(0^+) = K(1^-) = -11\pi i/30$ and $|K(a)| \le 1.584$. Not yet checked by the second model.
+
+### A lower bound for the sector of Theorem 13 (b)
+- results: Theorem 13
+- status: closed
+- question: a lower bound ε(a) ≥ c·Vol(a) for the sector of Theorem 13 (b).
+- known: measured about 26° per unit of volume for a ≤ 0.3, 7°–10° near a = 1 (v27 §2).
+- record: docs/open-questions.md, "The volume rule", item (2).
+- marked: Claude Opus, 4 Dec 2026, from the README.
+- closed: 20 Dec 2026 (Gemini Neon). Proved in `docs/addendum-v252.md` (Lemma P342, Theorem 280): elementary piece-by-piece lower bounds $D(w) \ge c_j(a)\min(d^2, d)$ (with $c(a) \ge \frac{1}{36}\operatorname{Vol}(a)$ on all five pieces of `v22`'s tilted contour $C'$ with $\tan\varphi_1 = \operatorname{Vol}(a)/(4\pi^2)$) and uniform upper bounds $R(w) \le M_j\min(d^2, d)$ ($M_1 \le 11$, $M_2 \le 48$, $M_3, M_4, M_5 \le 29$, using the monotonicity of $\operatorname{Re} V$ on $C_3$ and $C_5$) prove `v22` Theorem 13 (b) uniformly on $0 \le \arg x \le \varepsilon(a)$ with the explicit lower bound $\varepsilon(a) = \arctan(\operatorname{Vol}(a)/1800) \ge \operatorname{Vol}(a)/1801$ for all $a \in (0, 1)$. Not yet checked by the second model.
 

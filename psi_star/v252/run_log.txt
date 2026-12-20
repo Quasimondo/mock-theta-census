@@ -1,0 +1,22 @@
+Check 1: Lemma P342 (saddle bounds & exact even-X shift identity)
+  PASS: 1000 saddle points (sym err 7.4e-16, min Im(W)/Vol=0.8533, min dist(w0,C2')=0.481212);
+        integrand shift err 1.8e-14, F - E_J = -i P e^(-pi i a) z^X I((a+1)/b) rel err 4.0e-09.
+Check 2: Lemma P343 (uniform left-/right-half-plane expansion across Im u = +-pi)
+  PASS: max |E_K(u; 1/X)| / |t|^(2K-1) across Im u in [-pi-0.3, pi+0.15] (incl. exact Im u = pi):
+        K=1: 0.17522, K=2: 0.34526, K=3: 1.72583;
+        at X=64, max |E_K / next_Bernoulli_term - 1|: K=1: 0.0108, K=2: 0.0567, K=3: 0.1619.
+Check 3: Theorem 279 analytic (L1) bounds on L45(w*)
+  PASS: I((a+1)/b) (0,0.15]: cross+pi>=0.1777, H''<=-1.5030, H'-sqrt(2)|r|>=2.1489;
+        I(a/b)     (0,0.15]: H''<=-0.9585;
+        I((a-1)/b) [0.85,1): H''<=-0.9140;
+        I(a/b)     [0.85,1): cross+pi>=0.4812, H''<=-1.5009, H'-sqrt(2)|r|>=1.4609.
+Check 4: Theorem 279 (uniform error bounds for F, I((a+1)/b), I((a-1)/b), I(a/b) & rho1 blowup)
+  PASS: max X|rho_+|=1.2224, max X|rho1|(a>=0.85)=1.1597, max X|rho2|=0.1514;
+        I((a-1)/b) blowup at kappa~0.68: a=0.09: X|rho1|=6.7 (|rho1|/Tdec=1.03), a=0.045: X|rho1|=11.9 (|rho1|/Tdec=0.92), a=0.0225: X|rho1|=26.5 (|rho1|/Tdec=1.02)
+        36 pairs (a,X): max |F/Pi-1|/(1.8/X + T_J + 1.1 T_dec) = 0.8887; on (0,0.15] without T_dec: 0.6665.
+Check 5 & 6: Theorem 280 piece-by-piece D(w), R(w) bounds and (L1) at tau = Vol(a)/1800
+  PASS (Check 5): min c_j/Vol = C1p:0.2380, C2p:0.2380, C3:0.3146, C4:0.1183, C5:0.1183
+                  max M_j     = C1p:3.142, C2p:3.106, C3:2.277, C4:3.555, C5:3.555 (M4[a<=0.25]=3.555, M4[a>=0.5]=1.984)
+  PASS (Check 6): at tau = Vol(a)/1800, sup (H_tau - H_tau(w0))/(Vol*min(d^2,d)) = -0.11794 <= -1/72 = -0.01389.
+
+ALL 6 CHECKS PASSED in 46.32 s.
