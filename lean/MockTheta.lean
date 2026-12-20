@@ -213,6 +213,7 @@ public import MockTheta.IrrV243Defs
 public import MockTheta.IrrV243Deg
 public import MockTheta.IrrV243Pade
 public import MockTheta.IrrV243Series
+public import MockTheta.IrrV243SeriesChi
 public import MockTheta.IrrV243Real
 public import MockTheta.IrrV243Thm262
 public import MockTheta.IrrMockB2
