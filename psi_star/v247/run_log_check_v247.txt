@@ -1,0 +1,22 @@
+A. Theorem 269
+PASS Theorem 269: theta_4 phi_10,even and theta_4 psi_10,even equal the Q(sqrt 10) cone sums exactly to q^3000
+PASS Theorem 269, Step 2: the two-sided sums over x = 1, resp. -3 (mod 10) with (sgn(3x - 10y) + sgn(3x + 10y))/2 equal the cone sums
+B. Corollary 110
+   a_psi(0) = 0 (the constant term; Psi_0 starts at k = 0 with c(psi_10; 0) = 0 )
+PASS Corollary 110: vanishing classes to m <= 3000; A_{phi,3}, A_{psi,0} even and the two mod-8 representations for k <= 749
+C. parity of 3H(d), d = 3 (mod 4)
+PASS 3H(d) odd <=> d = p^(4e+1) u^2 (p = 3 mod 4) for all 50000 d = 3 (mod 4), d <= 200000
+D. Lemma P336
+PASS Lemma P336: E_B vanishes at even n and n = 1, 7 (mod 8); closed form (D < 2000); integral and = 3H(D) mod 2 for all 25000 D = 3 (mod 8), D <= 200000
+E. Theorem 270 (1)
+PASS Theorem 270, Step 1: the orbit sums (1/2) sum (sqrt(5/2) j - m) over all solutions equal (5j_0 - 3m_0)/6 summed over the fundamental domain (135 values D <= 3000)
+   (3c_D(F_10), c_D(E_B)) at D = 3, ..., 43: [(1, 1), (1, -5), (3, -9), (8, 10), (6, -6), (9, 11)]
+PASS Theorem 270, Step 2: 3c_D(F_10) as printed; c_D(E_B) = 1, -5, -9, 10, -6, 11 from the divisor sums and from the closed form (v247 prints -1 and -12 at D = 3, 35); all six pairs agree mod 2
+PASS Theorem 270 (1): 3c_D(F_10) = 3H(D) (mod 2) for all 25000 D = 3 (mod 8), D <= 200000 (v247: 750, D <= 6000)
+F. Theorem 270 (2), Corollary 111
+PASS Theorem 270 (2): Pell sum empty, nh_5(D) even, sum 3H((D - 5j^2)/2) = H(D) + nh_5(D) (mod 2), all 10000 D <= 200000
+PASS Corollary 111: the congruence of Theorem 266 on n = 8k + 2 (phi_10) and 8k + 4 (psi_10), all 9998 n <= 39990
+G. Step 3, the descent
+PASS no solution of 5j^2 - 2m^2 = D in the domain when (D/5) = +1 (D <= 200000); for comparison 632 D < 20000 with (D/5) = -1 have one
+
+11 / 11 checks passed

@@ -18,3 +18,5 @@ Unconditional proofs of both parts of Observation M101 of `docs/addendum-v245.md
 ```bash
 python psi_star/v247/proof_m101.py
 ```
+
+- `check_v247.py` (Claude Opus, 20 Dec 2026): independent check, 11 checks; output in `run_log_check_v247.txt`. Uses `../v244/hurwitz12.c`, which it compiles itself.

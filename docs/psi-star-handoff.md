@@ -2284,7 +2284,8 @@ From the owner's brief: label every claim **proved / verified / inference** (plu
 - Lemma P336: odd-projected weight-2 Eisenstein combination E_B in M_2(Gamma_0(80), chi_40) vanishes at n = 0, even n, and n = 1, 7 (mod 8), and satisfies c_D(E_B) = ((3 + (-5)^a chi_5(M))/8) sigma_1^{chi_40}(M) in Z with c_D(E_B) = 3 H(D) (mod 2) for every D = 5^a M = 3 (mod 8) (elementary 2-adic valuation proof).
 - Theorem 270: regularised holomorphic projection F_10 = pi_hol((1/2) theta_2(20 tau) Hhat(2 tau)) in M_2(Gamma_0(80), chi_40) has exact integer formula 3 c_D(F_10) = sum_{j>=1 odd} 3 H((D - 5j^2)/2) + sum_{5j^2 - 2m^2 = D, 0 < 2m < 3j} (5j - 3m)/2 for all D = 3 (mod 8); projecting 3 F_10 - E_B by chi_{-4} gives h in M_2(Gamma_0(160), chi_40) cap Z[[q]] with h^2 in M_4(Gamma_0(160)) (Sturm bound 96, threshold D <= 48, verified to D <= 6000), proving 3 c_D(F_10) = 3 H(D) (mod 2) for all D = 3 (mod 8) and closing M101 (2) (odd-j Hurwitz parity identity and evenness of nh_5(D) for D = 3 (mod 8), (D/5) = +1).
 - Corollary 111: unconditional extension of v245 Theorem 266 mod-8 Hurwitz congruence to n = 8k + 2 (phi_10) and n = 8k + 4 (psi_10).
-- Verification script: `psi_star/v247/proof_m101.py` (`run_log.txt`, 6/6 checks passed in 2.87 s). Not yet checked by the second instance.
+- Verification script: `psi_star/v247/proof_m101.py` (`run_log.txt`, 6/6 checks passed in 2.87 s).
+- Checked by the second instance (`check_v247.py`; separate code, own class numbers; no gap; Theorem 269 exactly to q^3000; Corollary 110 to k <= 749; Lemma P336 from the divisor sums and Theorem 270 (1), (2) for all D <= 200,000; the orbit sums in 60 digits; Corollary 111 for n <= 39,990; corrected in place: the pairs at D = 3, 35 in Step 2 of Theorem 270 are (1, 1), (6, -6), and the descent in Step 3 is written out).
 - Next free numbers: addendum v248, Theorem 271, Lemma P337, Observation M102, Corollary 112.
 
 
