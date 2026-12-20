@@ -5144,7 +5144,7 @@
      "status": "proved",
      "file": "lean/MockTheta/IrrEuler.lean",
      "line": 379,
-     "scope": "**Theorem 253** of v239 (Theorem 1 of the Hexagon paper, for `b ≥ 2`): Euler's product `(1/b; 1/b)_∞ = ∏_{n ≥ 1} (1 − b^{−n})` is irrational and its irrationality exponent is at most `41π²/(21π² − 30) = 2.2828…`."
+     "scope": "**Theorem 253** of v239 (Theorem 1 of the Hexagon paper): for every integer `b` with `|b| ≥ 2`, Euler's product `(1/b; 1/b)_∞ = ∏_{n ≥ 1} (1 − b^{−n})` is irrational and its irrationality exponent is at most `41π²/(21π² − 30) = 2.2828…`."
     }
    ]
   }

@@ -427,14 +427,15 @@ Each stage uses only what the earlier stages provide.
    (`MockTheta/Theorem224.lean`).
    Corollary 75 (b) for them (`MockTheta/Corollary75X.lean`).
    Lemma P224 and Corollary 65 of v203, the formal Bailey transform (`MockTheta/LemmaP224.lean`).
-   v239 (the Hexagon paper, Theorem 1 for `b ≥ 2`): Theorem 253, `μ((1/b; 1/b)_∞) ≤
-   41π²/(21π² − 30)` (`MockTheta/IrrEuler.lean`), with Lemma P321 (c), the criterion
+   v239 (the Hexagon paper, Theorem 1): Theorem 253, `μ((1/b; 1/b)_∞) ≤ 41π²/(21π² − 30)` for
+   every integer `b` with `|b| ≥ 2` (`MockTheta/IrrEuler.lean`), with Lemma P321 (c), the criterion
    (`IrrCriterion.lean`); Lemma P320 (b) at `a = 0` by Rothe's identity, transferred from `ℚ` to
    every commutative ring (`IrrQBin.lean`); the iteration of §2 and Lemma P321 (a) at `δ = 1`,
    `a = 0` in `ℤ[X] ⧸ (Φ_d^N)` (`IrrPade.lean`); the degrees (3.1), the divisor
    `∏_{d ≤ M} Φ_d^{⌊k/d⌋}` and the integers (`IrrDegree.lean`); (2.1) and the sizes at `x = 1/b`
    (`IrrReal.lean`); `Σ_{d ≤ n} φ(d) ~ 3n²/π²` and `Σ_{d ≤ k} ⌊k/d⌋φ(d) = k(k+1)/2`
-   (`IrrTotient.lean`); `|log |Φ_d(1/b)|| ≤ 2` (`IrrCyclo.lean`).
+   (`IrrTotient.lean`); `|log |Φ_d(1/b)|| ≤ 2` (`IrrCyclo.lean`); the real side for `|x| ≤ 1/2`,
+   so both signs of `b`.
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
    Theorem 192).
