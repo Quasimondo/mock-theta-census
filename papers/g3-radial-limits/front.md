@@ -1,0 +1,51 @@
+\section{Introduction}
+
+**Notation.** $(a;q)_n=\prod_{i=0}^{n-1}(1-aq^i)$, $(a_1,\dots,a_r;q)_n=\prod_i(a_i;q)_n$, $j(x,q)=(x,q/x,q;q)_\infty$, $\zeta_m^h=e^{2\pi ih/m}$, $\{u\}=u-\lfloor u\rfloor$ and $\|u\|=\min(\{u\},1-\{u\})$. The universal mock theta function of odd order of Gordon and McIntosh \cite{GM} is
+
+$$g_3(x,q)=\sum_{n\ge1}\frac{q^{n(n-1)}}{(x;q)_n\,(q/x;q)_n}\qquad(|q|<1).$$
+
+Ramanujan's mock theta functions of odd order are specialisations of $g_3$ up to modular forms, and Ramanujan's observation that a mock theta function has finite limits at roots of unity after subtraction of a suitable modular form becomes, for $g_3$, the following question, stated as Question 1.2 in the paper \cite{JL} of Jang and Löbrich and attributed there to Rhoades: for fixed integers $a,b,A,B$, is there a finite set of weakly holomorphic modular forms such that at every root of unity the function $g_3(\zeta_b^aq^A,q^B)$ minus one of them has a finite radial limit, and what are the limits? By \cite{JL} a positive answer follows from the work of Bringmann and Rolen \cite{BR} on the even-order function $g_2$; what was asked for is a direct answer with explicit forms and limits. Jang and Löbrich gave one in a range of cases and left one family of cusps open (\cite[Remark 2.7 and §4.4]{JL}). They also met an identity between two finite sums at roots of unity which they could not prove, and wrote: "We challenge the interested reader to find a proof for this identity" \cite[Conjecture 2.8]{JL}.
+
+This paper proves that identity, in a corrected form, and answers the question at every root of unity.
+
+**The setting.** Let $a,b,A,B$ be integers with $b,B>0$, $(a,b)=1$, and $B\nmid A$ if $b=1$. Let $h/k$ be a reduced fraction, $k'=k/(k,B)$, $B'=B/(k,B)$, and $q=\zeta_k^he^{-t}$ with $t>0$. Put
+
+$$X=\zeta_b^aq^A,\qquad Q=q^B,\qquad X_0=\zeta_b^a\zeta_k^{hA},\qquad Q_0=\zeta_{k'}^{hB'},\qquad \alpha=\Bigl\{k'\Bigl(\frac ab+\frac{Ah}k\Bigr)\Bigr\},$$
+
+so that $Q_0$ is a primitive $k'$-th root of unity and $X_0^{k'}=e^{2\pi i\alpha}$. For $\varepsilon=\pm1$ let
+
+$$M^{\varepsilon}_{a,b,A,B}(q)=\frac{(Q;Q)_\infty^2\;j(\varepsilon q^{B/2},Q)^2}{X\;j(\varepsilon Xq^{B/2},Q)^2\;j(X,Q)},$$
+
+two weakly holomorphic modular forms of weight $\frac12$ that do not depend on $h/k$.
+
+**The limit function.** For $m\ge1$ and a primitive $m$-th root of unity $q$ let
+
+$$G_m(x;q)=\frac1{1+x^{3m}}\sum_{j=1}^m(-1)^jx^{3j-2}q^{-(3j+1)j/2}\,(q^j+x).$$
+
+**Theorem A** (Lemma 2.1, Theorem 3.2). *$G_m(x;q)$ is the unique rational function $f$ of $x$ with $f(xq)+x^3f(x)+x^2+x=0$. It is equal to each of the following three expressions, with $\Delta_m(x)=(1-x^m)(1-x^{-m})$:*
+
+$$-\frac1x+\frac{1}{x^2(1-\Delta_m(x))}\sum_{j=1}^m(q/x;q)_{j-1}(x;q)_j\,q^j,\qquad \frac{1}{1-\Delta_m(x)^{-1}}\sum_{j=1}^m\frac{q^{j(j-1)}}{(x,q/x;q)_j},\qquad \frac{1}{1-x^m-x^{-m}}\sum_{n=0}^{m-1}q^n(x;q)_n(q/x;q)_n.$$
+
+*Its only poles in $\mathbb{C}^\times$ are simple poles at the points where $x^m$ is a primitive sixth root of unity.*
+
+The first expression at $x^m=1$ is the limit in \cite[Theorem 2.2]{JL}, the second is the limit of \cite[Theorem 2.5]{JL}, and the third is the finite formula of Schneider \cite[Theorem 6]{Sch}. The identity of \cite[Conjecture 2.8]{JL} is the equality of $G_{3k}$ with the first expression at $x^{3k}=1$ (Corollary 4.1). As printed in \cite{JL} it has $q$ where $q^j$ is meant, and in that form it holds for $k=1$ only; with $q^j$ it holds for all $k$.
+
+**Theorem B** (Theorem 5.2, with \cite[Theorem 2.5]{JL}). *Let $\varepsilon=(-1)^{hB'-1}$. If $\|\alpha\|<\frac16$, then*
+
+$$\lim_{t\to0^+}\Bigl(g_3(\zeta_b^aq^A,q^B)-M^{\varepsilon}_{a,b,A,B}(q)\Bigr)=G_{k'}(X_0;Q_0),$$
+
+*and if $\frac16<\alpha<\frac56$, then $\lim_{t\to0^+}g_3(\zeta_b^aq^A,q^B)=G_{k'}(X_0;Q_0)$.*
+
+The second statement is \cite[Theorem 2.5]{JL} together with Theorem A. The first statement contains the case $\alpha=0$ of \cite[Theorem 2.2]{JL}, is compared with \cite[Theorem 2.6]{JL} in Section 5, and includes the case $3\mid k'$, $\alpha\ne0$, which was open.
+
+**Theorem C** (Theorem 7.2). *If $\|\alpha\|=\frac16$, then $X_0$ is a simple pole of $G_{k'}(x;Q_0)$, and*
+
+$$\lim_{t\to0^+}\Bigl(g_3(\zeta_b^aq^A,q^B)-\tfrac12M^{\varepsilon}_{a,b,A,B}(q)\Bigr)=\bigl[u^0\bigr]\Bigl(e^{3(\frac12-\frac AB)u}\,G_{k'}(X_0e^u;Q_0)\Bigr),$$
+
+*the constant term of the Laurent expansion at $u=0$.*
+
+So at every root of unity one of the five forms $0$, $M^{\pm}$, $\frac12M^{\pm}$ has to be subtracted (Corollary 7.3). In the boundary case both $g_3$ and $M^\varepsilon$ grow like $t^{-1/2}$, in the ratio $1:2$. The proof of Theorem C uses a product formula for the cyclic sum $\sum_{r<m}q_0^r(x_1;q_0)_r(q_0x_2;q_0)_r$ on the Fermat curve $x_1^{-m}+x_2^{-m}=1$ (Lemma 6.1), which may be of interest in itself.
+
+**Relation to \cite[§4.4]{JL}.** In \cite[§4.4]{JL} a subfamily of the boundary case is treated (in the present notation $a/b=0$, $A=1$, $B=6$, $h/k=1/(6k')$), through an identity of Gordon and McIntosh for $g_3(x,x^6)$, and it is stated that there $g_3$ itself has a radial limit. We find that this needs a correction: the eta quotient in that identity does not vanish at these cusps but grows like $t^{-1/2}$, so $g_3$ is unbounded. The constant given in \cite[§4.4]{JL} is nevertheless the limit of Theorem C, after the subtraction of $\frac12M^\varepsilon$. See Remark 8.1.
+
+**Organisation and status.** Sections 2 to 4 are algebraic and prove Theorem A and the conjecture. Section 5 proves the first part of Theorem B, starting from an identity in the proof of \cite[Lemma 3.6]{JL}. Sections 6 and 7 prove Theorem C. All proofs are complete in the text, given the results of \cite{JL} that are quoted. Section 8 describes the computations that accompany the proofs, and what was and was not compared with the literature. We read \cite{JL} in the arXiv version 3 and have not seen the journal version.

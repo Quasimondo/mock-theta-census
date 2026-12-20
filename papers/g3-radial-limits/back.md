@@ -1,0 +1,30 @@
+\section{Computations, and comparison with the literature}
+
+**Programs.** The ancillary files contain the programs that were written with the proofs and independent checks of them, with their logs. For Sections 2 to 5: `anc/v238_g3_radial_limits.py` (written with the proofs; mpmath and SymPy), `anc/v238_check.py` (11 checks) and `anc/v238_check_b.py` (39 checks), two checks written separately from the first program and from each other. For Sections 6 and 7: `anc/v242_g3_boundary_limits.py` and the separate check `anc/v242_check.py` (9 checks). They test, among other things: Lemma 3.1 as an identity of rational functions for $m\le10$; Theorem 3.2 at every primitive root of unity of order at most $18$; the corrected identity (4.2) for $k\le8$ and the failure of the printed one for $2\le k\le8$; the decomposition (5.3) and the rate (5.5); Theorem 5.2 in cases with $3\mid k'$; Lemma 6.1 on and off the curve; and Theorem 7.2 for several $(a,b,A,B)$ and cusps with $\alpha\in\{\frac16,\frac56\}$, where the difference from the limit is seen to fall like $t$. The file `anc/v242_check_jl44.py` (30 checks) belongs to Remark 8.1. The checks need mpmath only, except `v238_check_b.py`, which also uses SymPy.
+
+**Remark 8.1** (the case of \cite[§4.4]{JL}). In the notation of the introduction, \cite[§4.4]{JL} treats $a/b=0$, $A=1$, $B=6$, $h/k=1/(6k')$, where $\varepsilon=+1$, $\|\alpha\|=\frac16$ and $A/B=\frac16$. The argument there uses the identity of Gordon and McIntosh
+
+$$g_3(x,x^6)=-\frac1{2x}+\frac x2\,g_3(x^3,x^6)+\frac{(x^2;x^2)_\infty^4}{2x\,(x;x)_\infty^2\,(x^6;x^6)_\infty}$$
+
+and the statement that the last term vanishes as $x\to\zeta_{6k'}$. As a quotient of eta functions, $\eta(2\tau)^4/(\eta(\tau)^2\eta(6\tau))$, this term has weight $\frac12$ and order $0$ at every cusp of denominator $6k'$, so it grows like $t^{-1/2}$ there, and $g_3$ is unbounded; numerically the term grows by the factor $\sqrt2$ when $t$ is halved ($k'=1,2,4,5,7$). The constant stated in \cite[§4.4]{JL} agrees with the right side of Theorem 7.2 to $10^{-58}$ for these $k'$, and $g_3-\frac12M^{+}$ minus that constant is $O(t)$ numerically. So the limit of \cite[§4.4]{JL} is correct as the limit of $g_3-\frac12M^{+}$, not of $g_3$. This remark rests on the computation in `anc/v242_check_jl44.py` and on the order of the eta quotient; we have not seen the journal version of \cite{JL}.
+
+**Remark 8.2** (Lemma 6.1 and the literature). The nearest published identity that we found is Baxter's cyclic analogue of the ${}_1\psi_1$ summation \cite{Ba} (in the form of \cite[(35)]{AP}; a single-valued form is in \cite{McP}, which we read in part). Its sums are sums of ratios of cyclic Pochhammer symbols with parameters on a curve $(1-a)/(1-b)=c$. The sum of Lemma 6.1 has a product $(x_1;q_0)_r(q_0x_2;q_0)_r$ and no denominator; rewriting one factor as a reciprocal introduces a quadratic phase $q_0^{r(r+1)/2}$ that Baxter's sum does not have. We did not find a change of variables that makes Lemma 6.1 a case of it, and we do not claim that there is none. The papers of Kashaev and of Bazhanov and Reshetikhin on the cyclic quantum dilogarithm were not consulted.
+
+**Remark 8.3** (symmetry, and the range of Lemma 7.1). Since $g_3(X,Q)=g_3(Q/X,Q)$ and $G_m(x;q)=G_m(q/x;q)$, the replacement of $X$ by $Q/X$ sends $\alpha$ to $1-\alpha$ and $A$ to $B-A$; the right side of Theorem 7.2 is invariant, because the residue of $G_{k'}$ changes sign and its constant term does not. The proof of Lemma 7.1 gives exponential decay of the Appell--Lerch term for all $\|\alpha\|<(3-\sqrt3)/6=0.2113\ldots$, beyond the boundary value $\frac16$.
+
+**Questions.** (1) Is Lemma 6.1 a case of a known cyclic summation, for instance of Baxter's? (2) The function $G_m(x;q)$ is defined for every root of unity $q$; do the functions $G_m(\,\cdot\,;\zeta)$ form a quantum Jacobi form in the sense of Bringmann and Folsom, and what is its transformation law? (3) Is there an analogue of Theorems B and C for the even-order function $g_2$ in which the limit function is characterised by a shift equation?
+
+\section*{Use of AI tools}
+
+The proofs and the text of this paper were produced with AI systems: Gemini Neon (Google) found and wrote the proofs; Claude Opus 5.5 (Anthropic) checked them with separate programs and made the comparison with \cite[§4.4]{JL} and with the literature on cyclic sums; Claude Fable 5.2 (Anthropic) read the proofs of Sections 6 and 7 and assembled the paper. The author directed the work. The proofs have not been checked by a human mathematician.
+
+\begin{thebibliography}{99}
+\bibitem{AP} H. Au-Yang, J. H. H. Perk, The chiral Potts models revisited, arXiv:q-alg/9609003, 1996.
+\bibitem{Ba} R. J. Baxter, Free energy of the solvable chiral Potts model, J. Stat. Phys. 52 (1988), 639--667.
+\bibitem{BR} K. Bringmann, L. Rolen, Radial limits of mock theta functions, Res. Math. Sci. 2 (2015), Art. 17.
+\bibitem{CLR} D. Choi, S. Lim, R. C. Rhoades, Mock modular forms and quantum modular forms, Proc. Amer. Math. Soc. 144 (2016), 2337--2349.
+\bibitem{GM} B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, $q$-series, and modular forms, Dev. Math. 23, Springer, 2012, 95--144.
+\bibitem{JL} M.-J. Jang, S. Löbrich, Radial limits of the universal mock theta function $g_3$, arXiv:1504.05365v3; Proc. Amer. Math. Soc. 145 (2017), 925--935.
+\bibitem{McP} C. McPhail-Snyder, arXiv:2611.16987, 2026.
+\bibitem{Sch} R. Schneider, Jacobi's triple product, mock theta functions, unimodal sequences and the $q$-bracket, arXiv:1608.07842v5, 2017.
+\end{thebibliography}

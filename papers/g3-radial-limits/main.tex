@@ -1,0 +1,577 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage[a4paper,margin=1.1in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\setlist{leftmargin=2em}
+\setlist[enumerate,1]{wide}   % parts (a), (b), (c) and numbered steps are set like paragraphs, as (a1), (b2) are
+\tolerance=1500
+\emergencystretch=3em
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+\makeatletter
+\def\subsection{\@startsection{subsection}{2}{\z@}{.8\linespacing\@plus.4\linespacing}{.4\linespacing}{\normalfont\bfseries}}
+\makeatother
+
+\title[Radial limits of $g_3$ at every root of unity]{Radial limits of the universal mock theta function $g_3$ at every root of unity, and a conjecture of Jang and L\"obrich}
+\author{Mario Klingemann}
+\address{Munich, Germany}
+\date{20 December 2026}
+\subjclass[2020]{Primary 11F37; Secondary 33D15, 11F27, 11B65}
+\keywords{universal mock theta function, radial limits, roots of unity, quantum modular forms, Appell--Lerch sums, $q$-series, Fermat curve}
+
+\begin{document}
+
+\begin{abstract}
+Jang and L\"obrich determined the radial limits of the universal mock theta function $g_3(\zeta_b^aq^A,q^B)$ at roots of unity, after subtraction of a modular form, in a range of cases; they left one family of cusps open and stated an identity between two finite sums as a conjecture. We prove that for a primitive $m$-th root of unity $q$ the finite expressions that occur as such limits (two of Jang and L\"obrich, one of Schneider) are one and the same rational function $G_m(x;q)$ of $x$, the unique rational solution of $f(xq)+x^3f(x)+x^2+x=0$. This proves the conjectured identity, in which the printed version has a misprint. We then determine the radial limit at every root of unity: with $\alpha$ the parameter of Jang and L\"obrich, the limit of $g_3-M$ is $G_{k'}(X_0;Q_0)$, where $M$ is $0$ or one of two fixed weakly holomorphic modular forms of weight $\frac12$, if $\|\alpha\|\ne\frac16$; and if $\|\alpha\|=\frac16$, where $G_{k'}$ has a simple pole, one has to subtract one half of such a form, and the limit is a regularised constant term of $G_{k'}$ at the pole. The boundary case rests on a product formula for a cyclic sum on the Fermat curve $x_1^{-m}+x_2^{-m}=1$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\textbf{Notation.} \((a;q)_n=\prod_{i=0}^{n-1}(1-aq^i)\), \((a_1,\dots,a_r;q)_n=\prod_i(a_i;q)_n\), \(j(x,q)=(x,q/x,q;q)_\infty\), \(\zeta_m^h=e^{2\pi ih/m}\), \(\{u\}=u-\lfloor u\rfloor\) and \(\|u\|=\min(\{u\},1-\{u\})\). The universal mock theta function of odd order of Gordon and McIntosh \cite{GM} is
+
+\[g_3(x,q)=\sum_{n\ge1}\frac{q^{n(n-1)}}{(x;q)_n\,(q/x;q)_n}\qquad(|q|<1).\]
+
+Ramanujan's mock theta functions of odd order are specialisations of \(g_3\) up to modular forms, and Ramanujan's observation that a mock theta function has finite limits at roots of unity after subtraction of a suitable modular form becomes, for \(g_3\), the following question, stated as Question 1.2 in the paper \cite{JL} of Jang and Löbrich and attributed there to Rhoades: for fixed integers \(a,b,A,B\), is there a finite set of weakly holomorphic modular forms such that at every root of unity the function \(g_3(\zeta_b^aq^A,q^B)\) minus one of them has a finite radial limit, and what are the limits? By \cite{JL} a positive answer follows from the work of Bringmann and Rolen \cite{BR} on the even-order function \(g_2\); what was asked for is a direct answer with explicit forms and limits. Jang and Löbrich gave one in a range of cases and left one family of cusps open (\cite[Remark 2.7 and \S 4.4]{JL}). They also met an identity between two finite sums at roots of unity which they could not prove, and wrote: "We challenge the interested reader to find a proof for this identity" \cite[Conjecture 2.8]{JL}.
+
+This paper proves that identity, in a corrected form, and answers the question at every root of unity.
+
+\textbf{The setting.} Let \(a,b,A,B\) be integers with \(b,B>0\), \((a,b)=1\), and \(B\nmid A\) if \(b=1\). Let \(h/k\) be a reduced fraction, \(k'=k/(k,B)\), \(B'=B/(k,B)\), and \(q=\zeta_k^he^{-t}\) with \(t>0\). Put
+
+\[X=\zeta_b^aq^A,\qquad Q=q^B,\qquad X_0=\zeta_b^a\zeta_k^{hA},\qquad Q_0=\zeta_{k'}^{hB'},\qquad \alpha=\Bigl\{k'\Bigl(\frac ab+\frac{Ah}k\Bigr)\Bigr\},\]
+
+so that \(Q_0\) is a primitive \(k'\)-th root of unity and \(X_0^{k'}=e^{2\pi i\alpha}\). For \(\varepsilon=\pm1\) let
+
+\[M^{\varepsilon}_{a,b,A,B}(q)=\frac{(Q;Q)_\infty^2\;j(\varepsilon q^{B/2},Q)^2}{X\;j(\varepsilon Xq^{B/2},Q)^2\;j(X,Q)},\]
+
+two weakly holomorphic modular forms of weight \(\frac12\) that do not depend on \(h/k\).
+
+\textbf{The limit function.} For \(m\ge1\) and a primitive \(m\)-th root of unity \(q\) let
+
+\[G_m(x;q)=\frac1{1+x^{3m}}\sum_{j=1}^m(-1)^jx^{3j-2}q^{-(3j+1)j/2}\,(q^j+x).\]
+
+\textbf{Theorem A} (Lemma 2.1, Theorem 3.2). \emph{\(G_m(x;q)\) is the unique rational function \(f\) of \(x\) with \(f(xq)+x^3f(x)+x^2+x=0\). It is equal to each of the following three expressions, with \(\Delta_m(x)=(1-x^m)(1-x^{-m})\):}
+
+\begin{gather*}-\frac1x+\frac{1}{x^2(1-\Delta_m(x))}\sum_{j=1}^m(q/x;q)_{j-1}(x;q)_j\,q^j, \\ \frac{1}{1-\Delta_m(x)^{-1}}\sum_{j=1}^m\frac{q^{j(j-1)}}{(x,q/x;q)_j}, \\ \frac{1}{1-x^m-x^{-m}}\sum_{n=0}^{m-1}q^n(x;q)_n(q/x;q)_n.\end{gather*}
+
+\emph{Its only poles in \(\mathbb{C}^\times\) are simple poles at the points where \(x^m\) is a primitive sixth root of unity.}
+
+The first expression at \(x^m=1\) is the limit in \cite[Theorem 2.2]{JL}, the second is the limit of \cite[Theorem 2.5]{JL}, and the third is the finite formula of Schneider \cite[Theorem 6]{Sch}. The identity of \cite[Conjecture 2.8]{JL} is the equality of \(G_{3k}\) with the first expression at \(x^{3k}=1\) (Corollary 4.1). As printed in \cite{JL} it has \(q\) where \(q^j\) is meant, and in that form it holds for \(k=1\) only; with \(q^j\) it holds for all \(k\).
+
+\textbf{Theorem B} (Theorem 5.2, with \cite[Theorem 2.5]{JL}). \emph{Let \(\varepsilon=(-1)^{hB'-1}\). If \(\|\alpha\|<\frac16\), then}
+
+\[\lim_{t\to0^+}\Bigl(g_3(\zeta_b^aq^A,q^B)-M^{\varepsilon}_{a,b,A,B}(q)\Bigr)=G_{k'}(X_0;Q_0),\]
+
+\emph{and if \(\frac16<\alpha<\frac56\), then \(\lim_{t\to0^+}g_3(\zeta_b^aq^A,q^B)=G_{k'}(X_0;Q_0)\).}
+
+The second statement is \cite[Theorem 2.5]{JL} together with Theorem A. The first statement contains the case \(\alpha=0\) of \cite[Theorem 2.2]{JL}, is compared with \cite[Theorem 2.6]{JL} in Section 5, and includes the case \(3\mid k'\), \(\alpha\ne0\), which was open.
+
+\textbf{Theorem C} (Theorem 7.2). \emph{If \(\|\alpha\|=\frac16\), then \(X_0\) is a simple pole of \(G_{k'}(x;Q_0)\), and}
+
+\[\lim_{t\to0^+}\Bigl(g_3(\zeta_b^aq^A,q^B)-\tfrac12M^{\varepsilon}_{a,b,A,B}(q)\Bigr)=\bigl[u^0\bigr]\Bigl(e^{3(\frac12-\frac AB)u}\,G_{k'}(X_0e^u;Q_0)\Bigr),\]
+
+\emph{the constant term of the Laurent expansion at \(u=0\).}
+
+So at every root of unity one of the five forms \(0\), \(M^{\pm}\), \(\frac12M^{\pm}\) has to be subtracted (Corollary 7.3). In the boundary case both \(g_3\) and \(M^\varepsilon\) grow like \(t^{-1/2}\), in the ratio \(1:2\). The proof of Theorem C uses a product formula for the cyclic sum \(\sum_{r<m}q_0^r(x_1;q_0)_r(q_0x_2;q_0)_r\) on the Fermat curve \(x_1^{-m}+x_2^{-m}=1\) (Lemma 6.1), which may be of interest in itself.
+
+\textbf{Relation to \cite[\S 4.4]{JL}.} In \cite[\S 4.4]{JL} a subfamily of the boundary case is treated (in the present notation \(a/b=0\), \(A=1\), \(B=6\), \(h/k=1/(6k')\)), through an identity of Gordon and McIntosh for \(g_3(x,x^6)\), and it is stated that there \(g_3\) itself has a radial limit. We find that this needs a correction: the eta quotient in that identity does not vanish at these cusps but grows like \(t^{-1/2}\), so \(g_3\) is unbounded. The constant given in \cite[\S 4.4]{JL} is nevertheless the limit of Theorem C, after the subtraction of \(\frac12M^\varepsilon\). See Remark 8.1.
+
+\textbf{Organisation and status.} Sections 2 to 4 are algebraic and prove Theorem A and the conjecture. Section 5 proves the first part of Theorem B, starting from an identity in the proof of \cite[Lemma 3.6]{JL}. Sections 6 and 7 prove Theorem C. All proofs are complete in the text, given the results of \cite{JL} that are quoted. Section 8 describes the computations that accompany the proofs, and what was and was not compared with the literature. We read \cite{JL} in the arXiv version 3 and have not seen the journal version.
+
+\section{The cyclic shift equation}
+
+Throughout Sections 2 to 4, \(m\ge1\) is an integer and \(q\) is a primitive \(m\)-th root of unity. Let \(\Delta_m(x)=(1-x^m)(1-x^{-m})=2-x^m-x^{-m}\), so that \(1-\Delta_m(x)=x^m+x^{-m}-1=x^{-m}(1-x^m+x^{2m})\), and define four rational functions in \(\mathbb{Q}(q)(x)\): \begin{align*}
+G_m(x;q)&=\frac{N_m(x;q)}{1+x^{3m}},\qquad N_m(x;q)=\sum_{j=1}^m(-1)^jx^{3j-2}q^{-(3j+1)j/2}\,(q^j+x),\\
+F_m^{\mathrm{tail}}(x;q)&=-x^{-1}+\frac{x^{-2}}{1-\Delta_m(x)}\sum_{j=1}^m(q/x;q)_{j-1}(x;q)_j\,q^j,\\
+F_m^{\mathrm{fwd}}(x;q)&=\frac1{1-\Delta_m(x)^{-1}}\sum_{j=1}^m\frac{q^{j(j-1)}}{(x,q/x;q)_j},\\
+F_m^{\mathrm{Sch}}(x;q)&=\frac1{1-x^m-x^{-m}}\sum_{n=0}^{m-1}q^n(x;q)_n(q/x;q)_n.
+\end{align*} Here \(F_m^{\mathrm{fwd}}\) is the block-resummed formula of \cite[Theorem 2.5]{JL}, \(F_m^{\mathrm{tail}}\) at \(x^m=1\) (where \(\Delta_m(x)=0\)) is the right-hand side of \cite[Theorem 2.2 and Conjecture 2.8]{JL}, and \(F_m^{\mathrm{Sch}}\) is the finite formula of Schneider \cite[Theorem 6]{Sch}.
+
+\textbf{Lemma 2.1.} \emph{Let \(m \ge 1\) be an integer and \(q\) be a primitive \(m\)-th root of unity.} \emph{(a) For every \(m \ge 1\), \((-1)^m q^{-3m(m+1)/2} = -1\).} \emph{(b) The rational function \(G_m(x; q) \in \mathbb{Q}(q)(x)\) is the unique solution in \(\mathbb{Q}(q)(x)\) of the cyclic shift equation}
+
+\[f(xq) + x^3 f(x) + x^2 + x = 0. \tag{2.1}\]
+
+\emph{(c) In \(\mathbb{Q}(q, \zeta_3)(x)\), \(G_m(x; q) + G_m(\zeta_3 x; q) + G_m(\zeta_3^2 x; q) = 0\).}
+
+\emph{Proof.}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\item
+  If \(m\) is odd, then \((-1)^m = -1\) and \(2 \mid (m+1)\), so \(q^{-3m(m+1)/2} = (q^m)^{-3(m+1)/2} = 1\), giving product \(-1\). If \(m\) is even, then \((-1)^m = +1\), \(2 \nmid (m+1)\), and since \(q\) is a \emph{primitive} \(m\)-th root of unity we have \(q^{m/2} = -1\), so \(q^{-3m(m+1)/2} = (q^{m/2})^{-3(m+1)} = (-1)^{-3(m+1)} = -1\), again giving product \(-1\).
+\item
+  \emph{Uniqueness.} Suppose \(f \in \mathbb{Q}(q)(x)\) satisfies (2.1). Replacing \(x\) by \(x q^{-1}\) gives
+\end{enumerate}
+
+\[f(x) = -(x^2 q^{-2} + x q^{-1}) - (x q^{-1})^3 f(x q^{-1}).\]
+
+Iterating this \(m\) times and noting \(\sum_{r=1}^{j-1} 3r = 3j(j-1)/2\), the \(j\)-th inhomogeneous term (\(1 \le j \le m\)) is
+
+\[(-1)^j x^{3(j-1)} q^{-3j(j-1)/2} (x^2 q^{-2j} + x q^{-j}) = (-1)^j x^{3j-2} q^{-(3j+1)j/2} (x + q^j),\]
+
+and the remainder after \(m\) steps is \((-1)^m x^{3m} q^{-3m(m+1)/2} f(x q^{-m}) = -x^{3m} f(x)\) by (a) and \(q^m = 1\). Moving \(-x^{3m} f(x)\) to the left yields \((1 + x^{3m}) f(x) = N_m(x; q) := \sum_{j=1}^m (-1)^j x^{3j-2} q^{-(3j+1)j/2}(q^j + x)\). Since \(1 + x^{3m} \neq 0\) in \(\mathbb{Q}(q)[x]\), \(f(x) = G_m(x; q)\) is unique.
+
+\emph{Existence.} Substituting \(x \mapsto xq\) in \(N_m(x; q)\) and reindexing \(i = j - 1\) (\(0 \le i \le m - 1\)), we observe that for \(j = i + 1\),
+
+\[-(3j+1)j/2 + (3j - 2) = -(3i^2 + 7i + 4)/2 + 3i + 1 = -(3i+1)i/2 - 1,\]
+
+while \(q^j + xq = q(q^i + x)\). The factors \(q^{-1}\) and \(q\) cancel, giving
+
+\[N_m(xq; q) = \sum_{i=0}^{m-1} (-1)^{i+1} x^{3i+1} q^{-(3i+1)i/2} (q^i + x).\]
+
+Adding \(x^3 N_m(x; q) = \sum_{i=1}^m (-1)^i x^{3i+1} q^{-(3i+1)i/2}(q^i + x)\), every term \(1 \le i \le m - 1\) cancels identically, leaving only \(i = 0\) from \(N_m(xq; q)\) and \(i = m\) from \(x^3 N_m(x; q)\):
+
+\[N_m(xq; q) + x^3 N_m(x; q) = -x(1 + x) + (-1)^m x^{3m+1} q^{-(3m+1)m/2} (q^m + x).\]
+
+Since \(-(3m+1)m/2 = m - 3m(m+1)/2\), part (a) and \(q^m = 1\) give \((-1)^m q^{-(3m+1)m/2} = -1\). Thus \(N_m(xq; q) + x^3 N_m(x; q) = -(1 + x^{3m})(x^2 + x)\). Dividing by \(1 + x^{3m}\) (which is invariant under \(x \mapsto xq\)) proves (2.1) for \(G_m\).
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{2}
+\tightlist
+\item
+  Every monomial \(x^{3j-2}\) or \(x^{3j-1}\) in \(N_m(x; q)\) has degree \(\equiv 1\) or \(2 \pmod 3\), so its average over \(\{x, \zeta_3 x, \zeta_3^2 x\}\) vanishes, while the denominator \(1 + x^{3m}\) is invariant under \(x \mapsto \zeta_3 x\). \qed
+\end{enumerate}
+
+\section{Two telescoping identities and the four expressions}
+
+\textbf{Lemma 3.1.} \emph{For every integer \(m \ge 1\) and indeterminates \(x, q\), set \(S_m(x, q) := \sum_{j=1}^m (q/x; q)_{j-1} (x; q)_j q^j\) and \(T_m(x, q) := \sum_{n=0}^{m-1} q^n (x; q)_n (q/x; q)_n\). Then in \(\mathbb{Q}(x, q)\):}
+
+\emph{(a)} \(S_m(xq, q) + x^3 q^2 S_m(x, q) + x^3 q^2 - xq = q(1 - x^2 q)(q/x; q)_{m-1}(x; q)_{m+1}.\)
+
+\emph{(b)} \(S_m(x, q) + x^2 T_m(x, q) = x\bigl(1 - (x; q)_m (q/x; q)_m\bigr).\)
+
+\emph{Proof.}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\tightlist
+\item
+  Induct on \(m \ge 1\). Let \(A_m\) and \(B_m\) denote the left- and right-hand sides. For \(m = 1\):
+\end{enumerate}
+
+\[\begin{aligned}A_1 &= (1 - xq)q + x^3q^3(1 - x) + x^3q^2 - xq \\ &= q(1 - x - xq + x^3q + x^3q^2 - x^4q^2) \\ &= q(1 - x^2q)(1 - x)(1 - xq) \\ &= B_1.\end{aligned}\]
+
+For \(m \ge 2\), use \((1/x; q)_{m-1} = (1 - x^{-1})(q/x; q)_{m-2}\), \((xq; q)_m = (x; q)_{m+1}/(1 - x)\), and \((1 - x^{-1})/(1 - x) = -x^{-1}\) to obtain
+
+\[\begin{aligned}A_m - A_{m-1} &= (1/x; q)_{m-1}(xq; q)_m q^m + x^3q^2(q/x; q)_{m-1}(x; q)_m q^m \\ &= q^m (q/x; q)_{m-2}(x; q)_m [ -x^{-1}(1 - xq^m) + x^3q^2(1 - q^{m-1}/x) ] \\ &= q^m (q/x; q)_{m-2}(x; q)_m [ -x^{-1} + q^m + x^3q^2 - x^2q^{m+1} ].\end{aligned}\]
+
+On the other hand,
+
+\[\begin{aligned}B_m - B_{m-1} &= q(1 - x^2q)(q/x; q)_{m-2}(x; q)_m [ (1 - q^{m-1}/x)(1 - xq^m) - 1 ] \\ &= q^m (q/x; q)_{m-2}(x; q)_m (1 - x^2q)(-x^{-1} - xq + q^m) \\ &= q^m (q/x; q)_{m-2}(x; q)_m [ -x^{-1} + q^m + x^3q^2 - x^2q^{m+1} ],\end{aligned}\]
+
+since the \(\pm xq\) terms cancel identically. Hence \(A_m = B_m\) for all \(m \ge 1\).
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  Reindexing \(j = n + 1\) (\(0 \le n \le m - 1\)) in \(S_m(x, q)\) and writing \((x; q)_{n+1} = (x; q)_n (1 - x q^n)\):
+\end{enumerate}
+
+\[\begin{aligned}S_m(x, q) + x^2 T_m(x, q) &= \sum_{n=0}^{m-1} (x; q)_n (q/x; q)_n [ q^{n+1}(1 - xq^n) + x^2q^n ] \\ &= x \cdot  \sum_{n=0}^{m-1} (x; q)_n (q/x; q)_n [ x^{-1}q^{n+1} - q^{2n+1} + xq^n ] \\ &= x \cdot  \sum_{n=0}^{m-1} (x; q)_n (q/x; q)_n [ 1 - (1 - xq^n)(1 - x^{-1}q^{n+1}) ] \\ &= x \cdot  \sum_{n=0}^{m-1} [ (x; q)_n (q/x; q)_n - (x; q)_{n+1} (q/x; q)_{n+1} ] \\ &= x (1 - (x; q)_m (q/x; q)_m).  \qquad\square \end{aligned}\]
+
+\textbf{Theorem 3.2.} \emph{For every integer \(m \ge 1\) and every primitive \(m\)-th root of unity \(q\), the four rational functions are identically equal in \(\mathbb{Q}(q)(x)\):}
+
+\[G_m(x; q) = F_m^{\mathrm{tail}}(x; q) = F_m^{\mathrm{Sch}}(x; q) = F_m^{\mathrm{fwd}}(x; q). \tag{3.1}\]
+
+\emph{In particular, \((1 + x^m)\) divides \(N_m(x; q) = \sum_{j=1}^m (-1)^j x^{3j-2} q^{-(3j+1)j/2}(q^j + x)\) in \(\mathbb{Q}(q)[x]\) for every \(m \ge 1\), so the only poles of \(G_m(x; q)\) in \(\mathbb{C}^\times\) are the points where \(1 - x^m + x^{2m} = 0\) (\(x^m\) a primitive sixth root of unity).}
+
+\emph{Proof.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  \(F_m^{\mathrm{tail}} = G_m\). Since \(q\) is a primitive \(m\)-th root of unity, \((a; q)_m = 1 - a^m\), so \((x; q)_m(q/x; q)_m = (1 - x^m)(1 - x^{-m}) = \Delta_m(x)\), which is invariant under \(x \mapsto xq\). Moreover,
+
+  \[\begin{aligned}(q/x; q)_{m-1}(x; q)_{m+1} &= (q/x; q)_m (x; q)_m \cdot  (1 - xq^m)/(1 - q^m/x) \\ &= \Delta_m(x) \cdot  (1 - x)/(1 - x^{-1}) \\ &= -x \cdot  \Delta_m(x).\end{aligned}\]
+
+  Hence, multiplying \(F_m^{\mathrm{tail}}(xq) + x^3 F_m^{\mathrm{tail}}(x) + x^2 + x\) by \(x^2 q^2 (1 - \Delta_m(x))\) and applying Lemma 3.1 (a):
+
+  \[\begin{aligned}&x^2q^2(1 - \Delta_m(x))(F_m^{\mathrm{tail}}(xq) + x^3F_m^{\mathrm{tail}}(x) + x^2 + x) \\ &\quad = (1 - \Delta_m(x))(x^3q^2 - xq) + S_m(xq, q) + x^3q^2 S_m(x, q) \\ &\quad = -\Delta_m(x) xq(x^2q - 1) + q(1 - x^2q)(-x \cdot  \Delta_m(x)) = 0.\end{aligned}\]
+
+  Thus \(F_m^{\mathrm{tail}}(x; q)\) satisfies (2.1), so \(F_m^{\mathrm{tail}} = G_m\) by Lemma 2.1 (b).
+\item
+  \(F_m^{\mathrm{tail}} = F_m^{\mathrm{Sch}}\). Dividing Lemma 3.1 (b) by \(x^2(1 - \Delta_m(x))\) (using \((x; q)_m(q/x; q)_m = \Delta_m(x)\) and \(1 - x^m - x^{-m} = -(1 - \Delta_m(x))\)) gives
+
+  \[\begin{aligned}-x^{-1} + x^{-2}(1 - \Delta_m(x))^{-1} S_m(x, q) &= -(1 - \Delta_m(x))^{-1} T_m(x, q) \\ &= F_m^{\mathrm{Sch}}(x; q).\end{aligned}\]
+\item
+  \(F_m^{\mathrm{fwd}} = F_m^{\mathrm{Sch}}\) (the reversal argument of Schneider \cite[(18) and (35)--(37)]{Sch}, valid for any primitive \(m\)-th root of unity \(q\)). For each \(0 \le i \le n - 1\),
+
+  \[\begin{aligned}(1 - xq^i)(1 - x^{-1}q^{i+1}) &= (-xq^i)(1 - x^{-1}q^{-i})(-x^{-1}q^{i+1})(1 - xq^{-i-1}) \\ &= q^{2i+1}(1 - x^{-1}q^{-i})(1 - xq^{-i-1}).\end{aligned}\]
+
+  Taking the product over \(0 \le i \le n - 1\) gives \((x; q)_n(q/x; q)_n = q^{n^2}(x^{-1}; q^{-1})_n(xq^{-1}; q^{-1})_n\), so \(q^{n(n-1)}/((x; q)_n(q/x; q)_n) = q^{-n}/((x^{-1}; q^{-1})_n(xq^{-1}; q^{-1})_n)\). Since \(q^m = 1\), for every \(1 \le r \le m\) and indeterminate \(a\),
+
+  \[\begin{aligned}(a; q^{-1})_r &= (1 - a) \cdot  \prod_{i=1}^{r-1} (1 - a q^{m-i}) \\ &= (1 - a)(a; q)_m / (a; q)_{m-r+1} \\ &= (1 - a)(1 - a^m)/(a; q)_{m-r+1}.\end{aligned}\]
+
+  Setting \(r = m - n\) (\(0 \le n \le m - 1\)) with \(a = x^{-1}\) and \(a = x q^{-1}\), noting \((x^{-1}; q)_{n+1} = (1 - x^{-1})(q/x; q)_n\) and \((xq^{-1}; q)_{n+1} = (1 - xq^{-1})(x; q)_n\), the factors \((1 - x^{-1})(1 - xq^{-1})\) cancel and we obtain
+
+  \[q^{-(m-n)} / ((x^{-1}; q^{-1})_{m-n}(xq^{-1}; q^{-1})_{m-n}) = q^n (q/x; q)_n (x; q)_n / \Delta_m(x).\]
+
+  Summing over \(n = 0, \dots, m - 1\) and multiplying by \((1 - \Delta_m(x)^{-1})^{-1} = -\Delta_m(x)/(1 - \Delta_m(x)) = \Delta_m(x)/(1 - x^m - x^{-m})\) gives \(F_m^{\mathrm{fwd}}(x; q) = F_m^{\mathrm{Sch}}(x; q)\).
+\item
+  Denominator. Since \(F_m^{\mathrm{Sch}}(x; q) = -x^m(1 - x^m + x^{2m})^{-1} T_m(x, q)\) has no pole at the roots of \(1 + x^m = 0\) (as \(\gcd(1 + x^m, 1 - x^m + x^{2m}) = 1\) in \(\mathbb{Q}[x]\)), the identity \(N_m(x; q)/(1 + x^{3m}) = F_m^{\mathrm{Sch}}(x; q)\) with \(1 + x^{3m} = (1 + x^m)(1 - x^m + x^{2m})\) implies \((1 + x^m) \mid N_m(x; q)\) in \(\mathbb{Q}(q)[x]\). \qed
+\end{enumerate}
+
+\section{The conjecture of Jang and L\"obrich}
+
+\textbf{Corollary 4.1.} \emph{Let \(k \ge 1\) be an integer and \(q\) be a primitive \(3k\)-th root of unity.}
+
+\emph{(a) (Exact \(3k\)-reduction.) Identically in \(\mathbb{Q}(q)(x)\),}
+
+\[G_{3k}(x; q) = (1 - x^{3k} + x^{6k})^{-1} \cdot  \sum_{j=1}^{k} (-1)^j x^{3j-2} q^{-(3j+1)j/2} ( q^j (1 + x^{3k} q^k) + x (1 + x^{3k} q^{2k}) ). \tag{4.1}\]
+
+\emph{(b) (Proof of the corrected Conjecture 2.8 of \cite{JL}.) For every \(x \in \mathbb{C}^\times\) with \((x, q/x; q)_\infty = 0\) (equivalently \(x^{3k} = 1\), which automatically implies \(x^{3k}\) is not a primitive sixth root of unity),}
+
+\[\begin{aligned}&(1 - x^{3k} + x^{6k})^{-1} \cdot  \sum_{j=1}^{k} (-1)^j x^{3j-2} q^{-(3j+1)j/2} ( q^j (1 + x^{3k} q^k) + x (1 + x^{3k} q^{2k}) ) \\ &\quad = -x^{-1} + x^{-2} \cdot  \sum_{j=1}^{3k} (q/x; q)_{j-1} (x; q)_j q^j.\end{aligned} \tag{4.2}\]
+
+\emph{More generally, for every integer \(m \ge 1\) (without requiring \(3 \mid m\)), every primitive \(m\)-th root of unity \(q\), and every \(x\) with \(x^m = 1\),}
+
+\[(1/2) \cdot  \sum_{j=1}^{m} (-1)^j x^{3j-2} q^{-(3j+1)j/2} (q^j + x) = -x^{-1} + x^{-2} \cdot  \sum_{j=1}^{m} (q/x; q)_{j-1} (x; q)_j q^j. \tag{4.3}\]
+
+\emph{(c) (The printed version, \cite[p. 5]{JL}.) If \(q^j\) inside the parenthesis of (4.2) is replaced by \(q\) (as printed in \cite[Conjecture 2.8]{JL}), the equality holds for \(k = 1\) (where \(j = 1\)) and fails for \(k = 2\): at \(q = \zeta_6\), \(x = \zeta_6\), the right-hand side of (4.2) is \(-1\) whereas the printed left-hand side is \(-1 - \zeta_6 = -\frac{3}{2} - \frac{\sqrt{3}}{2} i \neq -1\).}
+
+\emph{Proof.}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\tightlist
+\item
+  Split the \(3k\)-term numerator \(N_{3k}(x; q) = \sum_{j=1}^{3k} (a_j x^{3j-2} + b_j x^{3j-1})\) into three blocks \(j, j + k, j + 2k\) (\(1 \le j \le k\)), where \(a_j := (-1)^j q^{-j(3j-1)/2}\) and \(b_j := (-1)^j q^{-j(3j+1)/2}\). Since \(q^{3k} = 1\), we have \(q^{-3jk} = 1\), and therefore
+\end{enumerate}
+
+\[a_{j+k} / a_j = (-1)^k q^{-k(3k-1)/2} = (-1)^k q^{2k - 3k(k+1)/2},\]
+
+\[b_{j+k} / b_j = (-1)^k q^{-k(3k+1)/2} = (-1)^k q^{k - 3k(k+1)/2}.\]
+
+To evaluate the sign \((-1)^k q^{-3k(k+1)/2}\) for a primitive \(3k\)-th root of unity \(q\):
+
+\begin{itemize}
+\tightlist
+\item
+  If \(k\) is odd, \((-1)^k = -1\) and \(2 \mid (k+1)\), so \(q^{-3k(k+1)/2} = (q^{3k})^{-(k+1)/2} = 1\); product \(= -1\).
+\item
+  If \(k\) is even, \((-1)^k = +1\) and \(2 \nmid (k+1)\), while \(q^{3k/2} = -1\) (as \(q\) is primitive of order \(3k\)), so \(q^{-3k(k+1)/2} = (q^{3k/2})^{-(k+1)} = (-1)^{-(k+1)} = -1\); product \(= -1\).
+\end{itemize}
+
+Hence for every \(k \ge 1\) and every \(j\), \(a_{j+k}/a_j = -q^{2k}\) and \(b_{j+k}/b_j = -q^k\), independent of \(j\). Applying each ratio twice gives \(a_{j+2k}/a_j = q^{4k} = q^k\) and \(b_{j+2k}/b_j = q^{2k}\). Because \(q^k\) is a primitive cube root of unity, \(1 + q^k + q^{2k} = 0\), so \(1 + q^k = -q^{2k}\) and \(1 + q^{2k} = -q^k\). Therefore
+
+\begin{gather*}\begin{aligned} & a_j x^{3j-2} + a_{j+k} x^{3j-2+3k} + a_{j+2k} x^{3j-2+6k} \\ &\quad = a_j x^{3j-2} (1 - q^{2k} x^{3k} + q^k x^{6k}) \\ &\quad = a_j x^{3j-2} (1 + x^{3k})(1 + x^{3k} q^k), \end{aligned}\end{gather*}
+
+\begin{gather*}\begin{aligned} & b_j x^{3j-1} + b_{j+k} x^{3j-1+3k} + b_{j+2k} x^{3j-1+6k} \\ &\quad = b_j x^{3j-1} (1 - q^k x^{3k} + q^{2k} x^{6k}) \\ &\quad = b_j x^{3j-1} (1 + x^{3k})(1 + x^{3k} q^{2k}). \end{aligned}\end{gather*}
+
+Summing over \(j = 1, \dots, k\) and dividing by \(1 + x^{9k} = (1 + x^{3k})(1 - x^{3k} + x^{6k})\) cancels \((1 + x^{3k})\) and yields (4.1).
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{1}
+\item
+  For a primitive \(m\)-th root of unity \(q\), the product \((x, q/x; q)_\infty\) vanishes (i.e. some factor \(1 - x q^r\) or \(1 - q^{r+1}/x\) vanishes) if and only if \(x = q^s\) for some \(s \in \mathbb{Z}\), equivalently \(x^m = 1\). Then \(\Delta_m(x) = 0\), \(1 + x^{3m} = 2\), and \(1 - x^{3k} + x^{6k} = 1\) (when \(m = 3k\)). Evaluating Theorem 3.2 (\(G_m = F_m^{\mathrm{tail}}\)) at \(x^m = 1\) gives (4.3), and combining with (4.1) for \(m = 3k\) gives (4.2).
+\item
+  At \(k = 2\), \(q = \zeta_6\), \(x = q\): \(q/x = 1\), so \((q/x; q)_{j-1} = 0\) for \(j \ge 2\) and the right-hand side is \(-q^{-1} + q^{-2}(1 - q)q = -1\). On the printed left-hand side, \(x^6 = 1\), \(1 - x^6 + x^{12} = 1\), \(q^2 + q^4 = -1\), so \(q(1 + q^2) + q(1 + q^4) = q(2 - 1) = q\). The sum \(\sum_{j=1}^2 (-1)^j q^{3j-2-(3j+1)j/2} = -q^{-1} + q^{-3} = -q^{-1} - 1\) (since \(q^3 = -1\)). Multiplying by \(q\) yields \(-1 - q = -1 - \zeta_6 \neq -1\). \qed
+\end{enumerate}
+
+\emph{Remark 1 (Why Conjecture 2.8 retained \(x^{3k}\) and excluded primitive sixth roots of unity).} Equation (4.1) holds for \emph{arbitrary} \(x \in \mathbb{C}^\times\) (not just \(x^{3k} = 1\)): it is the exact "naive formula" of \cite[Remark 2.7]{JL} for \(3 \mid k'\), whose denominator \(1 - x^{3k} + x^{6k}\) vanishes precisely when \(x^{3k}\) is a primitive sixth root of unity. In the overlap case \(x^{3k} = 1\) of Conjecture 2.8, \(1 - x^{3k} + x^{6k} = 1\) automatically; the printed \(q\) for \(q^j\) is a misprint in \cite{JL} (a computation confirms that the printed formula fails at \(x = q = \zeta_{3k}\) for every \(k = 2, \dots, 8\), with discrepancy \(\ge 1\), while the corrected formula (4.2) matches to \(4.9 \times 10^{-58}\) across all \(k = 1, \dots, 8\), all primitive \(3k\)-th roots \(q\), and all \(x = q^r\)).
+
+\section{Radial limits for $\|\alpha\|<\frac16$}
+
+Let \(a, b, A, B \in \mathbb{Z}\) with \(b, B > 0\), \((a, b) = 1\), and \(B \nmid A\) whenever \(b = 1\) (the standing assumption of \cite[\S 2]{JL} ensuring \(g_3(\zeta_b^a q^A, q^B)\) has no pole on \(0 < |q| < 1\)). Let \(h/k \in \mathbb{Q}\) with \(k > 0\), \((h, k) = 1\), and set \(k' := k / (k, B)\), \(B' := B / (k, B)\) so \((k', h B') = 1\). For \(q = e^{2\pi i \tau}\) with \(\tau = \frac{h}{k} + \frac{i t}{2\pi}\) (\(t > 0\), so \(q = \zeta_k^h e^{-t}\)), set
+
+\[Q := q^B = Q_0 e^{-Bt}, \qquad Q_0 := \zeta_{k'}^{hB'}, \qquad X := \zeta_b^a q^A = X_0 e^{-At}, \qquad X_0 := \zeta_b^a \zeta_k^{hA},\]
+
+\[\alpha  := \{ k'(a/b + Ah/k) \} \in  [0, 1), \qquad \|\alpha \| := \min(\alpha , 1 - \alpha ) \in  [0, 1/2],\]
+
+so that \(Q_0\) is a primitive \(k'\)-th root of unity and \(X_0^{k'} = e^{2\pi i \alpha}\). Define \(q^{B/2} := e^{\pi i B \tau} = e^{\pi i h B'/k' - Bt/2}\) on \(\mathbb{H}\), and define the two fixed weight-\(\frac{1}{2}\) weakly holomorphic modular forms (in the sense of \cite[Remark 2.1]{JL}, by their Lemma 3.1):
+
+\[M_{a,b,A,B}^{\varepsilon}(q) := \frac{(q^B; q^B)_\infty^2\; j(\varepsilon q^{B/2}, q^B)^2}{\zeta_b^a q^A\; j(\varepsilon \zeta_b^a q^{A + B/2}, q^B)^2\; j(\zeta_b^a q^A, q^B)} \qquad (\varepsilon \in \{+1, -1\}). \tag{5.1}\]
+
+For a given cusp \(h/k\), set \(\varepsilon := (-1)^{hB' - 1} \in \{+1, -1\}\) (i.e. \(\varepsilon = +1\) when \(hB'\) is odd --- which holds automatically whenever \(k'\) is even --- and \(\varepsilon = -1\) when \(hB'\) is even, which forces \(k'\) odd since \((k', hB') = 1\)). Then \(Q_h := \varepsilon q^{B/2} = Q_{h,0} e^{-Bt/2}\) satisfies
+
+\[Q_{h,0}^{k'} = \varepsilon ^{k'} e^{\pi  i h B'} = (-1)^{(hB' - 1)k' + hB'} = -1 \tag{5.2}\]
+
+in both parities of \(hB'\), and \(Q_h^2 = Q\).
+
+\textbf{Lemma 5.1.} \emph{In the notation above, assume \(\|\alpha\| < \frac{1}{6}\), i.e. \(\alpha \in [0, \frac{1}{6}) \cup (\frac{5}{6}, 1)\), and set \(\varepsilon = (-1)^{hB'-1}\) and \(Q_h = \varepsilon q^{B/2}\).}
+
+\emph{(a) (Exact decomposition and exponential decay of the Appell--Lerch term.) For all \(t > 0\),}
+
+\[g_3(X, Q) - M_{a,b,A,B}^{\varepsilon }(q) = -X^{-1} + X^{-2} \tilde g _t(X, Q) + \mathrm{AL}_\varepsilon (X, Q), \tag{5.3}\]
+
+\emph{where \(\widetilde{g}_t(X, Q) := \sum_{n \ge 1} (Q/X; Q)_{n-1}(X; Q)_n Q^n\) and}
+
+\[\mathrm{AL}_\varepsilon(X, Q) := \frac{j(X, Q)}{X^3\, (Q; Q)_\infty\, j(X Q_h, Q)} \sum_{n \in \mathbb{Z}} \frac{(-X)^n Q_h^{n^2}}{1 - X^{-1} Q_h^{-1} Q^n}. \tag{5.4}\]
+
+\emph{As \(t \to 0^+\),}
+
+\[\mathrm{AL}_\varepsilon (X, Q) = O( \exp( -(2\pi ^2 / ((k')^2 B t)) \cdot  (1/6 - \|\alpha \|) ) ) \to  0. \tag{5.5}\]
+
+\emph{(b) (Dominated convergence of the tail sum.) As \(t \to 0^+\),}
+
+\[\lim_{t \to  0^+} (-X^{-1} + X^{-2} \tilde g _t(X, Q)) = F_{k'}^{\mathrm{tail}}(X_0; Q_0). \tag{5.6}\]
+
+\emph{Proof.}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\tightlist
+\item
+  \emph{Exact decomposition (5.3).} First check non-vanishing of the denominators for \(t > 0\): if \(j(X, Q) = 0\) then \(X = Q^n\) for some \(n \in \mathbb{Z}\), forcing \(e^{-At} = e^{-nBt}\) (\(A = nB\)) and \(\zeta_b^a = 1\) (\(b = 1\)), contradicting \(B \nmid A\) when \(b = 1\); if \(j(X Q_h, Q) = 0\) then \((X_0 Q_{h,0})^{k'} = 1\), whereas by (5.2) \((X_0 Q_{h,0})^{k'} = -e^{2\pi i \alpha} \neq 1\) (since \(\|\alpha\| < \frac{1}{6}\) implies \(\alpha \neq \frac{1}{2}\)). Now substitute \(z = X Q_h\) into the identity of \cite[proof of Lemma 3.6, p. 8]{JL} (which combines (2)--(5) there; note that Lemma 3.6 as printed has \((q)_\infty\) in place of \((q)_\infty^2\), whereas the proof and eq. (7) have \((q)_\infty^2\)):
+\end{enumerate}
+
+\[g_3(X, Q) = -X^{-1} + X^{-2} \tilde g _t(X, Q)\]
+
+\[+ (j(X, Q)/(X^3(Q)_\infty j(z, Q))) \cdot  \sum_{n \in  \mathbb{Z}} (-z)^n Q^{n(n-1)/2} / (1 - X^{-2} z Q^{n-1})\]
+
+\[+ z (Q)_\infty^2 j(X z^{-1}, Q) j(X^{-1} z, Q) / (X^3 j(z, Q) j(X^{-1}, Q) j(X^{-2} z, Q)).\]
+
+With \(z = X Q_h\) and \(Q_h^2 = Q\):
+
+\begin{itemize}
+\tightlist
+\item
+  \((-z)^n Q^{n(n-1)/2} = (-X)^n Q_h^n Q_h^{n(n-1)} = (-X)^n Q_h^{n^2}\), and \(X^{-2} z Q^{n-1} = X^{-1} Q_h^{-1} Q^n\), giving \(\mathrm{AL}_\varepsilon(X, Q)\).
+\item
+  \(X z^{-1} = Q_h^{-1}\) gives \(j(Q_h^{-1}, Q) = -Q_h^{-1} j(Q_h, Q)\) (from \(j(Q u, Q) = -u^{-1} j(u, Q)\) with \(u = Q_h^{-1}\)), \(X^{-1} z = Q_h\), \(j(X^{-1}, Q) = -X^{-1} j(X, Q)\), and \(X^{-2} z = Q/(X Q_h)\) gives \(j(X^{-2} z, Q) = j(X Q_h, Q)\). Substituting these cancels the signs and \(Q_h\), yielding \(M_{a,b,A,B}^\varepsilon(q)\) and proving (5.3).
+\end{itemize}
+
+\emph{Bound on the Appell--Lerch sum.} For every \(n \in \mathbb{Z}\) and \(t > 0\), set \(w_n := X^{-1} Q_h^{-1} Q^n\). By (5.2), \(w_n^{k'} = -e^{-2\pi i \alpha} |w_n|^{k'}\). Since \(\|\alpha\| < \frac{1}{6}\), \(\cos(2\pi\alpha) > \frac{1}{2} > 0\), so \(\mathrm{Re}(w_n^{k'}) = -|w_n|^{k'} \cos(2\pi\alpha) < 0\), and hence \(|1 - w_n^{k'}| > 1\). If \(|w_n| \le 2\), then \(|1 + w_n + \dots + w_n^{k'-1}| \le 2^{k'} - 1\), giving \(|1 - w_n| = |1 - w_n^{k'}| / |1 + \dots + w_n^{k'-1}| \ge (2^{k'} - 1)^{-1}\); if \(|w_n| > 2\), then \(|1 - w_n| \ge |w_n| - 1 > 1 \ge (2^{k'} - 1)^{-1}\). Therefore, uniformly in \(n \in \mathbb{Z}\) and \(t > 0\), \(|1 - w_n| \ge (2^{k'} - 1)^{-1}\), and since \(|(-X)^n Q_h^{n^2}| = e^{-t(B n^2/2 + A n)}\),
+
+\[|\sum_{n \in  \mathbb{Z}} (-X)^n Q_h^{n^2} / (1 - w_n)| \le  (2^{k'} - 1) \cdot  e^{A^2t/(2B)} \sum_{n \in  \mathbb{Z}} e^{-(Bt/2)(n + A/B)^2} = O(t^{-1/2}). \tag{5.7}\]
+
+\emph{Modular asymptotics of the theta prefactor.} Let \(\tau_B := B\tau = \frac{hB'}{k'} + \frac{iBt}{2\pi}\) so \(Q = e^{2\pi i \tau_B}\). Since \((k', hB') = 1\), pick \(\gamma = \begin{pmatrix} p & r \\ k' & -hB' \end{pmatrix} \in \mathrm{SL}_2(\mathbb{Z})\); then \(k'\tau_B - hB' = \frac{i k' B t}{2\pi}\), \(\tau' := \gamma \tau_B = \frac{p}{k'} + \frac{2\pi i}{(k')^2 B t}\), and \(|Q'| := |e^{2\pi i \tau'}| = \exp(-\frac{4\pi^2}{(k')^2 B t})\). By the classical \(\mathrm{SL}_2(\mathbb{Z})\) transformation of Dedekind's \(\eta\) and the Jacobi theta function \(\vartheta(u; \tau_B) := \sum_{m \in \mathbb{Z}} e^{\pi i (m+\frac{1}{2})^2 \tau_B + 2\pi i (m+\frac{1}{2})(u+\frac{1}{2})} = -i Q^{1/8} e^{-\pi i u} j(e^{2\pi i u}, Q)\):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  \(|(Q; Q)_\infty| = e^{Bt/24} |\eta(\tau_B)| = \left(\frac{2\pi}{k' B t}\right)^{1/2} |Q'|^{1/24} (1 + O(t))\).
+\item
+  For any \(u = u_0 + \frac{i\lambda t}{2\pi}\) with \(u_0, \lambda \in \mathbb{R}\), write \(k' u_0 = N + \theta\) with \(N \in \mathbb{Z}\) and \(\theta = \{k' u_0\} \in [0, 1)\). Under \(\gamma\),
+
+  \[|\vartheta (u; \tau _B)| = (2\pi  / (k' B t))^{1/2} \cdot  |e^{-\pi  i k' u^2 / (k' \tau _B - hB')}| \cdot  |\vartheta (u / (k' \tau _B - hB'); \tau ')|.\]
+
+  Here \(\mathrm{Re}\!\left(-\frac{\pi i k' u^2}{k'\tau_B - hB'}\right) = -\frac{2\pi^2 u_0^2}{Bt} + \frac{\lambda^2 t}{2B} = -\frac{2\pi^2(N+\theta)^2}{(k')^2 B t} + O(t)\), giving modulus \(|Q'|^{\frac{1}{2}(N+\theta)^2}(1 + O(t))\), while \(u' := \frac{u}{k'\tau_B - hB'} = \frac{\lambda}{k' B} - (N + \theta)\frac{2\pi i}{(k')^2 B t}\) has \(|e^{2\pi i u'}| = |Q'|^{-(N+\theta)}\). Multiplying the \(m\)-th summand of \(\vartheta(u'; \tau')\) by \(|Q'|^{\frac{1}{2}(N+\theta)^2}\) yields modulus \(|Q'|^{\frac{1}{2}(m + \frac{1}{2} - N - \theta)^2}\). Shifting \(m \mapsto m + N\) and using \(|j(e^{2\pi i u}, Q)| = e^{-Bt/8 - \lambda t/2} |\vartheta(u; \tau_B)|\) gives
+
+  \[|j(e^{2\pi  i u}, Q)| = (2\pi  / (k' B t))^{1/2} \cdot  |\sum_{m \in  \mathbb{Z}} c_m |Q'|^{(m + 1/2 - \theta )^2/2}| \cdot  (1 + O(t)), \qquad |c_m| = 1.\]
+
+  \begin{itemize}
+  \tightlist
+  \item
+    If \(\theta \in (0, 1)\), \(m = 0\) is the unique minimizer of \((m + \frac{1}{2} - \theta)^2\), so \(|j(e^{2\pi i u}, Q)| = \left(\frac{2\pi}{k' B t}\right)^{1/2} |Q'|^{\frac{1}{2}(\theta - \frac{1}{2})^2} (1 + o(1))\).
+  \item
+    If \(\theta = 0\), \(m = 0\) and \(m = -1\) share the minimum \(\frac{1}{8}\), giving the upper bound \(|j(e^{2\pi i u}, Q)| \le 2\left(\frac{2\pi}{k' B t}\right)^{1/2} |Q'|^{1/8}(1 + o(1))\).
+  \end{itemize}
+\end{enumerate}
+
+Apply this to \(j(X, Q)\) (\(\theta = \alpha\), \(|\theta - \frac{1}{2}| = \frac{1}{2} - \|\alpha\|\)) and to \(j(X Q_h, Q)\) (by (5.2), \(\theta' = \{\alpha + \frac{1}{2}\} \in (\frac{1}{3}, \frac{2}{3}) \subset (0, 1)\), so there is no cancellation in the denominator and \(|\theta' - \frac{1}{2}| = \|\alpha\|\)). Combining with (5.7) --- the powers of \(t^{1/2}\) cancel completely --- gives
+
+\[\begin{aligned}|\mathrm{AL}_\varepsilon (X, Q)| &= O( |Q'|^{ (1/2 - \|\alpha \|)^2/2 - 1/24 - \|\alpha \|^2/2 } ) \\ &= O( |Q'|^{ (1/6 - \|\alpha \|)/2 } ) \\ &= O( \exp( -(2\pi ^2/((k')^2 B t))(1/6 - \|\alpha \|) ) ),\end{aligned}\]
+
+proving (5.5).
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  \emph{Dominated convergence of \(\widetilde{g}_t(X, Q)\).} Write \(n = s k' + j\) with \(s \ge 0\) and \(1 \le j \le k'\), and set \(s_1 := \lceil |A| / (k' B) \rceil\). For each \(s \ge s_1\), define the \(s\)-th block product
+\end{enumerate}
+
+\[P_s(t) := \prod_{i=0}^{k'-1} (1 - X_0 Q_0^i e^{-(A + iB)t} y_s)(1 - X_0^{-1} Q_0^{i+1} e^{(A - (i+1)B)t} y_s), \qquad y_s := e^{-s k' B t} \in  (0, 1].\]
+
+Since \(s \ge s_1\), every exponent \(-(A + (sk' + i)B)\) and \(A - (sk' + i + 1)B\) is \(\le 0\). At \(t = 0\), \(P_s(0) = (1 - X_0^{k'} y_s^{k'})(1 - X_0^{-k'} y_s^{k'}) = 1 - 2c y_s^{k'} + y_s^{2k'}\) where \(c := \cos(2\pi\alpha) \in (\frac{1}{2}, 1]\) (as \(\|\alpha\| < \frac{1}{6}\)). Expanding \(P_s(t) - P_s(0) = \sum_{r=1}^{2k'} d_r(t) y_s^r\) with smooth \(d_r(t)\) vanishing at \(t = 0\) yields a constant \(C = C(k', A, B) > 0\) such that \(|P_s(t) - P_s(0)| \le C y_s t\) for all \(s \ge s_1\) and \(t \in (0, 1]\).
+
+On \(Y \in [0, 1]\), the quadratic \(1 - 2cY + Y^2 = 1 - Y(2c - Y)\) satisfies \(0 \le 1 - 2cY + Y^2 \le 1\), and on \(Y \in [\frac{1}{2}, 1]\) it is bounded above by \(\rho_0 := \max(\frac{5}{4} - c, 2 - 2c) < 1\). Set \(\rho := \frac{1 + \rho_0}{2} \in (\rho_0, 1)\) and \(t_0 := \min(1, \frac{1 - \rho_0}{2C})\). For \(0 < t \le t_0\), let \(S_0(t) := \lfloor \frac{\log 2}{(k')^2 B t} \rfloor\); for all \(t\) small enough that \(S_0(t) \ge s_1 + \frac{\log 2}{2(k')^2 B t}\):
+
+\begin{itemize}
+\item
+  For \(s_1 \le s \le S_0(t)\), \(y_s^{k'} \ge \frac{1}{2}\), so \(|P_s(t)| \le \rho_0 + C t \le \rho < 1\).
+\item
+  For \(s > S_0(t)\), \(|P_s(t)| \le 1 + C y_s t\), and therefore
+
+  \[\prod_{s = S_0(t)+1}^{\infty} (1 + C y_s t) \le  \exp( C t \sum_{s=0}^{\infty} e^{-s k' B t} ) = \exp( C t / (1 - e^{-k' B t}) ) \le  \exp( 2C / (k' B) ) =: K_1,\]
+
+  uniformly for small \(t > 0\).
+\end{itemize}
+
+Now each summand \(u_{sk'+j}(t) := (Q/X; Q)_{sk'+j-1}(X; Q)_{sk'+j} Q^{sk'+j}\) factors as \(\left(\prod_{r=0}^{s-1} P_r(t)\right)\) times a partial block of length \(j \le k'\) times \(Q^{sk'+j}\). The product over \(0 \le r < s_1\) and the partial block of length \(j \le k'\) are uniformly bounded for \(t \in (0, 1]\) by a constant \(K_0 = K_0(k', A, B)\). Hence:
+
+\begin{itemize}
+\tightlist
+\item
+  On \(s_1 \le s \le S_0(t)\): \(|u_{sk'+j}(t)| \le K_0 \rho^{s - s_1} \in \ell^1\) (independent of \(t\)).
+\item
+  On \(s > S_0(t)\): \(|u_{sk'+j}(t)| \le K_0 K_1 \rho^{S_0(t) - s_1 + 1} e^{-(sk'+j)Bt}\), whose total sum over all \(s > S_0(t)\) and \(1 \le j \le k'\) is bounded by \(K_0 K_1 \rho^{S_0(t)-s_1+1} (1 - e^{-Bt})^{-1} = O(t^{-1} e^{-c'/t}) \to 0\) with \(c' = \frac{(\log(1/\rho))\log 2}{2(k')^2 B} > 0\).
+\end{itemize}
+
+Since each fixed summand \(u_n(t)\) converges to \((Q_0/X_0; Q_0)_{n-1}(X_0; Q_0)_n Q_0^n\) as \(t \to 0^+\) and \(\sum_{r=0}^{s_1-1}\) is finite, dominated convergence on \(n \le (S_0(t)+1)k'\) plus the vanishing tail on \(n > (S_0(t)+1)k'\) gives
+
+\[\begin{aligned}\lim_{t \to  0^+} \tilde g _t(X, Q) &= \sum_{n=1}^{\infty} (Q_0/X_0; Q_0)_{n-1}(X_0; Q_0)_n Q_0^n \\ &= (1 - \Delta_{k'}(X_0))^{-1} \cdot  \sum_{j=1}^{k'} (Q_0/X_0; Q_0)_{j-1}(X_0; Q_0)_j Q_0^j,\end{aligned}\]
+
+where the geometric block sum converges absolutely because \(|\Delta_{k'}(X_0)| = 2 - 2\cos(2\pi\alpha) < 1\). Substituting into \(-X^{-1} + X^{-2}\widetilde{g}_t(X, Q)\) yields (5.6). \qed
+
+\textbf{Theorem 5.2.} \emph{Let \(a, b, A, B \in \mathbb{Z}\) with \(b, B > 0\), \((a, b) = 1\), and \(B \nmid A\) whenever \(b = 1\). Let \(h/k \in \mathbb{Q}\) with \(k > 0\), \((h, k) = 1\), \(k' = k/(k, B)\), \(B' = B/(k, B)\), \(Q_0 = \zeta_{k'}^{hB'}\), \(X_0 = \zeta_b^a \zeta_k^{hA}\), and \(\alpha = \{k'(\frac{a}{b} + \frac{Ah}{k})\}\). If \(\|\alpha\| < \frac{1}{6}\) (i.e. \(\alpha \in [0, \frac{1}{6}) \cup (\frac{5}{6}, 1)\) --- whether or not \(3 \mid k'\) and whether or not \(\alpha = 0\)), then with \(\varepsilon := (-1)^{hB'-1}\),}
+
+\[\begin{aligned}\lim_{t \to  0^+} ( g_3(\zeta_b^a q^A, q^B) - M_{a,b,A,B}^{\varepsilon }(q) ) &= G_{k'}(X_0; Q_0) \\ &= F_{k'}^{\mathrm{tail}}(X_0; Q_0) \\ &= F_{k'}^{\mathrm{Sch}}(X_0; Q_0) \\ &= F_{k'}^{\mathrm{fwd}}(X_0; Q_0),\end{aligned} \tag{5.8}\]
+
+\emph{where \(q = \zeta_k^h e^{-t}\) and \(M_{a,b,A,B}^{\varepsilon}(q)\) is defined in (5.1). In particular, when \(3 \mid k'\) (\(k' = 3\ell\)), the radial limit equals the corrected "naive formula" (4.1) of \cite[Remark 2.7]{JL}.}
+
+\emph{Proof.} Immediate from Lemma 5.1 (a)--(b) and Theorem 3.2. \qed
+
+\textbf{Corollary 5.3.} \emph{For every choice of \(a, b, A, B\) as in Theorem 5.2 and every cusp \(h/k \in \mathbb{Q}\) with \(\{k'(\frac{a}{b} + \frac{Ah}{k})\} \notin \{\frac{1}{6}, \frac{5}{6}\}\), there is a weakly holomorphic modular form \(M_{k, h} \in \{0, M_{a,b,A,B}^+, M_{a,b,A,B}^-\}\) (from a fixed set of at most three modular forms, independent of \(h, k\)) such that}
+
+\[\lim_{q \to  \zeta_k^h} ( g_3(\zeta_b^a q^A, q^B) - M_{k,h}(q) ) = G_{k'}(X_0; Q_0).\]
+
+\emph{In particular, Rhoades' Question 1.2 \cite[Question 1.2]{JL} is answered directly for all cusps outside the boundary set \(\{k'(\frac{a}{b} + \frac{Ah}{k})\} \in \{\frac{1}{6}, \frac{5}{6}\}\), closing the entire \(3 \mid k'\) regime left open in \cite[\S 2 and \S 4.4]{JL}.}
+
+\emph{Proof.} For \(\alpha \in (\frac{1}{6}, \frac{5}{6})\), take \(M_{k, h} = 0\); \cite[Theorem 2.5]{JL} gives the radial limit \(F_{k'}^{\mathrm{fwd}}(X_0; Q_0)\), which equals \(G_{k'}(X_0; Q_0)\) by Theorem 3.2. For \(\alpha \in [0, \frac{1}{6}) \cup (\frac{5}{6}, 1)\), take \(M_{k, h} = M_{a,b,A,B}^{(-1)^{hB'-1}}\) and apply Theorem 5.2. \qed
+
+\emph{Remark 2 (Role of the sign \(\varepsilon\) and comparison with \cite[Theorem 2.2]{JL}).} In \cite[Theorem 2.2]{JL} (\(\alpha = 0\), \(X_0^{k'} = 1\)), \(X_0\) is a power of \(Q_0\), so \(j(\varepsilon Q^{1/2}, Q)\) and \(j(\varepsilon X Q^{1/2}, Q)\) vanish to the same order if \((\varepsilon Q_0^{1/2})^{k'} = +1\); their ratio in \(M_{a,b,A,B}^\varepsilon\) is therefore independent of \(\varepsilon\) at \(\alpha = 0\) (as noted in \cite[p. 4]{JL}). For \(\alpha \neq 0\), \(X_0\) is not a power of \(Q_0\), so the wrong sign of \(\varepsilon\) (when \(k'\) is odd and \(hB'\) is even) causes \(j(+Q^{1/2}, Q) \to 0\) exponentially while \(j(+X Q^{1/2}, Q)\) does not, making \(M_{a,b,A,B}^+ \to 0\) and leaving \(\mathrm{AL}_+\) growing. Choosing \(\varepsilon = (-1)^{hB'-1}\) ensures \((\varepsilon Q_0^{1/2})^{k'} = -1\) at every cusp, keeping the total set of modular forms bounded by three (\(\{0, M^+, M^-\}\)). For even \(k'\), \(hB'\) is always odd, so both signs \(\varepsilon = \pm 1\) satisfy (5.2) and give identical decay.
+
+\emph{Remark 3 (Comparison with \cite[Theorem 2.6]{JL} when \(3 \nmid k'\)).} When \(3 \nmid k'\) and \(\alpha \in (0, \frac{1}{6}) \cup (\frac{5}{6}, 1)\), Theorem 2.6 subtracts Kang's modular form \(M_{\mathrm{Kang}}\) and obtains \(-F_{k'}^{\mathrm{fwd}}(\zeta_3 X_0; Q_0) - F_{k'}^{\mathrm{fwd}}(\zeta_3^2 X_0; Q_0)\). By Theorem 3.2 and Lemma 2.1 (c), this equals \(-G_{k'}(\zeta_3 X_0; Q_0) - G_{k'}(\zeta_3^2 X_0; Q_0) = G_{k'}(X_0; Q_0)\), agreeing with Theorem 5.2 as required by the uniqueness theorem of Choi, Lim and Rhoades \cite{CLR} (see \cite[Remark 1.3]{JL}).
+
+\section{A product formula on the Fermat curve}
+
+\textbf{Lemma 6.1.} Let \(m \ge 1\) and let \(q_0\) be a primitive \(m\)-th root of unity. Put \(T_m(x_1, x_2) := \sum_{r=0}^{m-1} q_0^r (x_1; q_0)_r (q_0 x_2; q_0)_r\) and \(P_m(x_1, x_2) := \prod_{i=0}^{m-1} (1 - x_1 q_0^i)^i (1 - x_2 q_0^{i+1})^{i+1}\).
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\item
+  \emph{(Fermat-curve product identity.)} For every \((x_1, x_2) \in (\mathbb{C}^\times)^2\) satisfying \((1 - x_1^m)(1 - x_2^m) = 1\), \[T_m(x_1, x_2)^m \cdot P_m(x_1, x_2) = C_m(q_0) \cdot x_1^{\frac{m(m-3)}{2}} x_2^{\frac{m(m+1)}{2}},\] where \(C_m(q_0) := (-1)^{\binom{m+1}{2}} q_0^{\frac{m(m+1)(2m+1)}{6}} \prod_{i=1}^{m-1} (1 - q_0^i)^i\) satisfies \(|C_m(q_0)| = m^{m/2} \neq 0\).
+\item
+  \emph{(Two-variable reversal, telescoping, and tangent derivative at \(X_0^m = e^{\pm i\pi/3}\).)} Let \(X_0 \in \mathbb{C}^\times\) satisfy \(X_0^m = \frac{1}{2} + \sigma\frac{i\sqrt{3}}{2}\) (\(\sigma \in \{+1, -1\}\)), so \(\Delta_m(X_0, X_0^{-1}) = 1\). Define for \(Y \in \mathbb{C}^\times\): \begin{gather*}S_{\mathrm{fwd}}(Y) := \sum_{j=0}^{m-1} \frac{q_0^{j(j+1)} Y^{2j+1}}{(X_0 Y; q_0)_{j+1} (q_0 Y/X_0; q_0)_{j+1}}, \\ S_{\mathrm{tail}}(Y) := X_0^{-2} Y \sum_{j=1}^{m} (q_0 Y/X_0; q_0)_{j-1} (X_0 Y; q_0)_j q_0^j.\end{gather*} Then identically in \(Y\): \begin{gather*}S_{\mathrm{fwd}}(Y) = \frac{Y^{-1} T_m(X_0 Y^{-1}, X_0^{-1} Y^{-1})}{\Delta_m(X_0 Y^{-1}, X_0^{-1} Y^{-1})}, \\ S_{\mathrm{tail}}(Y) = \frac{1 - \Delta_m(X_0 Y, X_0^{-1} Y)}{X_0} - Y\, T_m(X_0 Y, X_0^{-1} Y). \tag{6.1}\end{gather*} Moreover, writing \(G_m(X_0 e^u; q_0) = \frac{R}{u} + C_0 + O(u)\) as \(u \to 0\), \(D_+ := x_1 \partial_{x_1} + x_2 \partial_{x_2}\), \begin{gather*}s_A := \sum_{i=0}^{m-1} \left(\frac{X_0 q_0^i}{1 - X_0 q_0^i} - \frac{X_0^{-1} q_0^{i+1}}{1 - X_0^{-1} q_0^{i+1}}\right), \\ \begin{aligned} & s_B \\ &\quad := \sum_{i=0}^{m-1} \left(\frac{i\, X_0 q_0^i}{1 - X_0 q_0^i} + \frac{(i+1)\, X_0^{-1} q_0^{i+1}}{1 - X_0^{-1} q_0^{i+1}}\right), \end{aligned}\end{gather*} we have for every \(A \in \mathbb{Z}\) and \(B \in \mathbb{Z}_{>0}\), at \((x_1, x_2) = (X_0, X_0^{-1})\): \begin{gather*}\begin{aligned} & \frac{1}{2}\left( -\frac{1}{X_0} - \left(\frac{7}{3} + \frac{2(s_B B + s_A A)}{m^2 B}\right) S_{\mathrm{fwd}}(1) - \frac{1}{m} \left. Y \frac{d}{dY}\bigl(S_{\mathrm{fwd}}(Y) + S_{\mathrm{tail}}(Y)\bigr)\right|_{Y=1} \right) \\ &\quad = C_0 + 3\left(\frac{1}{2} - \frac{A}{B}\right) R. \end{aligned} \tag{6.2}\end{gather*}
+\end{enumerate}
+
+\emph{Proof.}
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\tightlist
+\item
+  The equation \((1 - x_1^m)(1 - x_2^m) = 1\) is equivalent to \(x_1^{-m} + x_2^{-m} = 1\). Setting \(x_1 = W/U\) and \(x_2 = W/V\) in homogeneous coordinates \([U : V : W] \in \mathbb{P}^2\) defines the smooth projective Fermat curve \(\mathcal{C}: U^m + V^m = W^m\), which is a compact connected Riemann surface (a cyclic \(m\)-sheeted cover of \(\mathbb{P}^1_{[U:V]}\) totally ramified at the \(m\) points \(U^m + V^m = 0\)). Consider the meromorphic function on \(\mathcal{C}\): \[\Phi(x_1, x_2) := \frac{T_m(x_1, x_2)^m \cdot P_m(x_1, x_2)}{x_1^{\frac{m(m-3)}{2}} x_2^{\frac{m(m+1)}{2}}}.\]
+\end{enumerate}
+
+\emph{Step 1: Shift invariance.} Let \(c_r(x_1, x_2) := q_0^r (x_1; q_0)_r (q_0 x_2; q_0)_r\). On \(\mathcal{C}\), \(c_m = q_0^m (1 - x_1^m)(1 - x_2^m) c_0 = c_0\). Shifting \((x_1, x_2) \mapsto (x_1 q_0, x_2 q_0)\) (an automorphism of \(\mathcal{C}\)) gives \begin{gather*}\begin{aligned} & c_r(x_1 q_0, x_2 q_0) \\ &\quad = q_0^r \frac{(x_1; q_0)_{r+1}}{1 - x_1} \frac{(q_0 x_2; q_0)_{r+1}}{1 - q_0 x_2} \\ &\quad = \frac{q_0^{-1}}{(1 - x_1)(1 - q_0 x_2)} c_{r+1}(x_1, x_2), \end{aligned}\end{gather*} so summing over \(r = 0, \dots, m - 1\) (with \(c_m = c_0\)) gives \(T_m(x_1 q_0, x_2 q_0) = \frac{q_0^{-1}}{(1 - x_1)(1 - q_0 x_2)} T_m(x_1, x_2)\). Meanwhile, reindexing \(j = i + 1\) in \(P_m(x_1 q_0, x_2 q_0)\) gives \begin{gather*}\prod_{i=0}^{m-1} (1 - x_1 q_0^{i+1})^i = \frac{(1 - x_1)^m}{1 - x_1^m} \prod_{j=0}^{m-1} (1 - x_1 q_0^j)^j, \\ \prod_{i=0}^{m-1} (1 - x_2 q_0^{i+2})^{i+1} = \frac{(1 - q_0 x_2)^m}{1 - x_2^m} \prod_{j=0}^{m-1} (1 - x_2 q_0^{j+1})^{j+1}.\end{gather*} Since \((1 - x_1^m)(1 - x_2^m) = 1\), we get \(P_m(x_1 q_0, x_2 q_0) = (1 - x_1)^m (1 - q_0 x_2)^m P_m(x_1, x_2)\). Also \((x_1 q_0)^{m(m-3)/2} (x_2 q_0)^{m(m+1)/2} = q_0^{m(m-1)} x_1^{m(m-3)/2} x_2^{m(m+1)/2} = x_1^{m(m-3)/2} x_2^{m(m+1)/2}\). Thus \(\Phi(x_1 q_0, x_2 q_0) = \Phi(x_1, x_2)\) identically on \(\mathcal{C}\).
+
+\emph{Step 2: Pole-freeness on \(\mathcal{C}\).} Because \(T_m\) and \(P_m\) are polynomials in \((x_1, x_2)\), \(\Phi\) can have poles only along the three coordinate lines \(W = 0\), \(U = 0\), and \(V = 0\) on \(\mathcal{C}\):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \emph{Points \(W = 0\) (\(x_1 = x_2 = 0\), \(U^m + V^m = 0\), local parameter \(w = x_1\), \(x_2 = \eta w\) with \(\eta^m = -1\)):} By the \(q\)-binomial theorem, \((x_1; q_0)_r (q_0 x_2; q_0)_r = \sum_{a, b \ge 0} (-1)^{a+b} q_0^{\binom{a}{2} + \binom{b+1}{2}} \begin{bmatrix} r \\ a \end{bmatrix}_{q_0} \begin{bmatrix} r \\ b \end{bmatrix}_{q_0} x_1^a x_2^b\). For each fixed \(a, b\) with \(a + b \le m - 2\), \(q_0^r \begin{bmatrix} r \\ a \end{bmatrix}_{q_0} \begin{bmatrix} r \\ b \end{bmatrix}_{q_0}\) is a linear combination of \((q_0^r)^k\) with \(1 \le k \le 1 + a + b \le m - 1\), each of which sums to \(0\) over \(r = 0, \dots, m - 1\). Hence \(T_m(x_1, x_2)\) contains no monomial of total degree \(\le m - 2\), so \(\operatorname{ord}_{w=0}(T_m^m) \ge m(m - 1)\). Since \(P_m(0, 0) = 1\) and \(\operatorname{ord}_{w=0}(x_1^{m(m-3)/2} x_2^{m(m+1)/2}) = m(m - 1)\), we get \(\operatorname{ord}_{W=0}(\Phi) \ge 0\).
+\item
+  \emph{Points \(U = 0\) (\(x_1 = \infty\), \(x_2^m = 1\)):} These \(m\) points form one orbit under \((x_1, x_2) \mapsto (x_1 q_0, x_2 q_0)\), so by Step 1 it suffices to check \(x_1 = \infty\), \(x_2 = q_0^{-1}\) with local parameter \(u = 1/x_1\) (where \(1 - x_2^m = (1 - x_1^m)^{-1} = -u^m + O(u^{2m})\), so \(1 - q_0 x_2\) vanishes to order \(m\) in \(u\)). In \(T_m = \sum_{r=0}^{m-1} q_0^r (x_1; q_0)_r (q_0 x_2; q_0)_r\), the \(r = 0\) term is \(1\) while each \(r \ge 1\) term has order \(-r + m \ge 1\), so \(T_m = 1 + O(u)\) has order \(0\). In \(P_m\), \(\prod_{i=0}^{m-1} (1 - x_1 q_0^i)^i\) has order \(-\binom{m}{2}\) while \(\prod_{i=0}^{m-1} (1 - x_2 q_0^{i+1})^{i+1}\) has order \(+m\) (solely from the \(i = 0\) factor \((1 - q_0 x_2)^1\)), giving \(\operatorname{ord}_{u=0}(P_m) = -\binom{m}{2} + m = -\frac{m(m-3)}{2}\). The denominator \(x_1^{m(m-3)/2} x_2^{m(m+1)/2}\) also has order \(-\frac{m(m-3)}{2}\), so \(\operatorname{ord}_{U=0}(\Phi) = 0\).
+\item
+  \emph{Points \(V = 0\) (\(x_2 = \infty\), \(x_1^m = 1\)):} Again one orbit under Step 1; check \(x_2 = \infty\), \(x_1 = 1\) with local parameter \(v = 1/x_2\) (where \(1 - x_1\) vanishes to order \(m\) in \(v\)). For \(r \ge 1\), the \(r\)-th term of \(T_m\) has order \(m - r \ge 1\), so \(T_m = 1 + O(v)\). In \(P_m\), the \(i = 0\) factor \((1 - x_1)^0 = 1\) contributes order \(0\), so \(\prod_{i=0}^{m-1} (1 - x_1 q_0^i)^i \to \prod_{i=1}^{m-1} (1 - q_0^i)^i\), while \(x_2^{-\frac{m(m+1)}{2}} \prod_{i=0}^{m-1} (1 - x_2 q_0^{i+1})^{i+1} = \prod_{i=0}^{m-1} (v - q_0^{i+1})^{i+1} \to (-1)^{\binom{m+1}{2}} q_0^{\sum_{i=1}^m i^2}\). Hence \(\operatorname{ord}_{V=0}(\Phi) = 0\) and \(\Phi(1, \infty) = C_m(q_0)\).
+\end{enumerate}
+
+By Liouville's theorem on the compact connected Riemann surface \(\mathcal{C}\), \(\Phi\) is identically equal to \(C_m(q_0)\). Finally, pairing \(i\) with \(m - i\) (\(1 \le i \le m - 1\)) using \(|1 - q_0^{m-i}| = |1 - q_0^i|\) gives \(|C_m(q_0)|^2 = \prod_{i=1}^{m-1} |1 - q_0^i|^m = m^m\), so \(|C_m(q_0)| = m^{m/2}\).
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  \emph{Proof of (6.1).} For the reversal identity, for any \(x_1, x_2\) and \(0 \le i \le n - 1\), \((1 - x_1 q_0^i)(1 - x_2 q_0^{i+1}) = (x_1 x_2) q_0^{2i+1} (1 - x_1^{-1} q_0^{-i})(1 - x_2^{-1} q_0^{-i-1})\). Multiplying over \(0 \le i \le n - 1\) with \(x_1 = X_0 Y, x_2 = X_0^{-1} Y\) (\(x_1 x_2 = Y^2\)) and using \((a; q_0^{-1})_{m-r} = (1 - a)(1 - a^m)/(a; q_0)_{r+1}\) for \(0 \le r \le m - 1\) (as in Theorem 3.2 step 3) yields \begin{gather*}\begin{aligned} & \frac{q_0^{(m-r)(m-r-1)} Y^{2(m-r)-1}}{(X_0 Y; q_0)_{m-r} (q_0 Y/X_0; q_0)_{m-r}} \\ &\quad = \frac{q_0^r Y^{-1} (X_0 Y^{-1}; q_0)_r (q_0 X_0^{-1} Y^{-1}; q_0)_r}{\Delta_m(X_0 Y^{-1}, X_0^{-1} Y^{-1})}. \end{aligned}\end{gather*} Summing over \(r = 0, \dots, m - 1\) (with \(j = m - 1 - r\)) gives the first identity of (6.1). For the telescoping identity, put \(x_1 = X_0 Y\), \(x_2 = X_0^{-1} Y\); then \((q_0 x_2; q_0)_{j-1} (x_1; q_0)_j \cdot (x_2 q_0^j) = (q_0 x_2; q_0)_{j-1} (x_1; q_0)_{j-1} (1 - x_1 q_0^{j-1}) - (q_0 x_2; q_0)_j (x_1; q_0)_j\). Summing over \(j = 1, \dots, m\) telescopes to \begin{gather*}\begin{aligned} & x_2 \sum_{j=1}^m (q_0 x_2; q_0)_{j-1} (x_1; q_0)_j q_0^j \\ &\quad = 1 - (q_0 x_2; q_0)_m (x_1; q_0)_m - x_1 T_m(x_1, x_2) \\ &\quad = 1 - \Delta_m(x_1, x_2) - x_1 T_m(x_1, x_2). \end{aligned}\end{gather*} Multiplying by \(X_0^{-1}\) (since \(X_0^{-1} x_2 = X_0^{-2} Y\) and \(X_0^{-1} x_1 = Y\)) gives the second identity of (6.1).
+\end{enumerate}
+
+\emph{Proof of (6.2).} Write \(T_0 := T_m(X_0, X_0^{-1}) = S_{\mathrm{fwd}}(1)\) (since \(\Delta_m(X_0, X_0^{-1}) = 1\)). Since \(\Delta_m(X_0 Y, X_0^{-1} Y) = 1 - Y^m + Y^{2m}\) has \(Y\frac{d}{dY}\Delta_m\big|_{Y=1} = m\), differentiating (6.1) at \(Y = 1\) gives \[\left. Y \frac{d}{dY} S_{\mathrm{fwd}}(Y)\right|_{Y=1} = (m - 1) T_0 - D_+ T_m, \qquad \left. Y \frac{d}{dY} S_{\mathrm{tail}}(Y)\right|_{Y=1} = -\frac{m}{X_0} - T_0 - D_+ T_m.\] Substituting into the left-hand side of (6.2) cancels \(-\frac{1}{X_0}\) and yields \[\mathrm{LHS}(6.2) = \frac{1}{m} D_+ T_m + \left(-\frac{5}{3} + \frac{1}{m} - \frac{s_B}{m^2} - \frac{s_A}{m^2} \frac{A}{B}\right) T_0.\] Next, compute \((R, C_0)\) from \(G_m(X_0 e^u; q_0) = -T_m(X_0 e^u, X_0^{-1} e^{-u}) / (1 - \Delta_m(X_0 e^u, X_0^{-1} e^{-u}))\) (Theorem 3.2). With \(X_0^m = \frac{1}{2} + \sigma\frac{i\sqrt{3}}{2}\), we have \(1 - \Delta_m(X_0 e^u, X_0^{-1} e^{-u}) = X_0^m e^{mu} + X_0^{-m} e^{-mu} - 1 = \sigma i \sqrt{3} m u + \frac{1}{2} m^2 u^2 + O(u^3)\), whence (writing \(D_- := x_1 \partial_{x_1} - x_2 \partial_{x_2}\)): \[R = \frac{\sigma i}{\sqrt{3} m} T_0 \quad (T_0 = -\sigma i \sqrt{3} m R), \qquad C_0 = \frac{\sigma i}{\sqrt{3} m} D_- T_m - \frac{1}{6} T_0.\] For the \(A/B\) term: \(s_A = \frac{m X_0^m}{1 - X_0^m} - \frac{m X_0^{-m}}{1 - X_0^{-m}} = m \frac{X_0^m + 1}{1 - X_0^m} = \sigma i \sqrt{3} m\), so \(-\frac{s_A}{m^2} T_0 = -\frac{(\sigma i \sqrt{3} m)(-\sigma i \sqrt{3} m R)}{m^2} = -3 R\).
+
+For the \(A = 0\) term: put \(v_1 := 1 - \sigma\frac{i}{\sqrt{3}}\) and \(v_2 := 1 + \sigma\frac{i}{\sqrt{3}}\). Then \(v_1 X_0^{-m} + v_2 X_0^m = 2\operatorname{Re}\bigl((1 - \sigma\frac{i}{\sqrt{3}})(\frac{1}{2} - \sigma\frac{i\sqrt{3}}{2})\bigr) = 2(\frac{1}{2} - \frac{1}{2}) = 0\), so \(v_1 x_1 \partial_{x_1} + v_2 x_2 \partial_{x_2} = D_+ - \sigma\frac{i}{\sqrt{3}} D_-\) is tangent to \(\mathcal{C}: x_1^{-m} + x_2^{-m} = 1\) at \((X_0, X_0^{-1})\). Applying this tangent logarithmic derivative to the constant identity of part (a) gives \begin{gather*}\begin{aligned} & m \frac{(D_+ - \sigma\frac{i}{\sqrt{3}} D_-) T_m}{T_0} - \sum_{i=0}^{m-1} \left(v_1 \frac{i z_i}{1 - z_i} + v_2 \frac{(i+1) w_i}{1 - w_i}\right) \\ &\quad = v_1 \frac{m(m-3)}{2} + v_2 \frac{m(m+1)}{2}, \end{aligned}\end{gather*} where \(z_i = X_0 q_0^i\), \(w_i = X_0^{-1} q_0^{i+1}\). The right-hand side equals \(m(m - 1) + \sigma\frac{2i}{\sqrt{3}} m\). In the sum on the left, pairing \(i\) with \(j = m - 1 - i\) (so \(w_j = z_i^{-1}\), \(j + 1 = m - i\)) and using \(\frac{z}{1-z} + \frac{z^{-1}}{1-z^{-1}} = -1\) and \(\frac{X_0^{-m}}{1 - X_0^{-m}} = \frac{1}{X_0^m - 1} = -\frac{1}{2} - \sigma\frac{i\sqrt{3}}{2}\) gives \begin{gather*}\begin{aligned} & \sum_{i=0}^{m-1} \left(v_1 \frac{i z_i}{1 - z_i} + v_2 \frac{(i+1) w_i}{1 - w_i}\right) \\ &\quad = s_B - \sigma\frac{i}{\sqrt{3}} \left(-\frac{m(m-1)}{2} - m^2\left(-\frac{1}{2} - \sigma\frac{i\sqrt{3}}{2}\right)\right) \\ &\quad = s_B + \frac{1}{2} m^2 - \sigma\frac{i}{2\sqrt{3}} m. \end{aligned}\end{gather*} Adding the two pieces and dividing by \(m^2\) yields \begin{gather*}\begin{aligned} & \frac{1}{m}\left(D_+ - \sigma\frac{i}{\sqrt{3}} D_-\right) T_m \\ &\quad = \left(\frac{s_B}{m^2} + \frac{3}{2} - \frac{1}{m} + \sigma\frac{i\sqrt{3}}{2 m}\right) T_0, \end{aligned}\end{gather*} and rearranging gives \(\frac{1}{m} D_+ T_m + (-\frac{5}{3} + \frac{1}{m} - \frac{s_B}{m^2}) T_0 = \frac{\sigma i}{\sqrt{3} m} D_- T_m + (-\frac{1}{6} + \sigma\frac{i\sqrt{3}}{2m}) T_0 = C_0 + \frac{3}{2} R\). Adding the \(-3 \frac{A}{B} R\) term completes the proof of (6.2). \(\blacksquare\)
+
+\section{The boundary case $\|\alpha\|=\frac16$}
+
+\textbf{Lemma 7.1.} In the notation of Section 5, assume \(\alpha = \{k'(\frac{a}{b} + \frac{Ah}{k})\} \in \{\frac{1}{6}, \frac{5}{6}\}\), and set \(\varepsilon = (-1)^{hB'-1}\), \(Q_h = \varepsilon q^{B/2}\), and \(T = (k')^2 B t\). Then as \(t \to 0^+\), \[\mathrm{AL}_\varepsilon(X, Q) = O\!\left(\exp\!\left(-\frac{\pi^2}{18 T}\right)\right) = O\!\left(\exp\!\left(-\frac{\pi^2}{18 (k')^2 B t}\right)\right) \longrightarrow 0.\]
+
+\emph{Proof.} First, the theta-prefactor estimate of Lemma 5.1(a) applies verbatim at \(\alpha \in \{\frac{1}{6}, \frac{5}{6}\}\): here \(\theta = \alpha \in \{\frac{1}{6}, \frac{5}{6}\} \subset (0, 1)\) (\(|\theta - \frac{1}{2}| = \frac{1}{3}\)) and \(\theta' = \{\alpha + \frac{1}{2}\} \in \{\frac{2}{3}, \frac{1}{3}\} \subset (0, 1)\) (\(|\theta' - \frac{1}{2}| = \frac{1}{6}\)), so there is no leading-term cancellation in the denominator \(j(X Q_h, Q)\) and the \(|Q'|\)-exponent is \(\frac{1}{2}(\frac{1}{3})^2 - \frac{1}{24} - \frac{1}{2}(\frac{1}{6})^2 = 0\), giving \[\left|\frac{j(X, Q)}{X^3 (Q; Q)_\infty j(X Q_h, Q)}\right| = O(t^{1/2}).\]
+
+Next, split the Appell--Lerch sum over \(n = m k' + r\) (\(m \in \mathbb{Z}\), \(0 \le r < k'\)). Since \(Q_{h, 0}^{k'} = -1\) (by (5.2)) and \(m + m^2\) is even for every \(m \in \mathbb{Z}\), \[(-X)^{m k' + r} Q_h^{(m k' + r)^2} = (-X_0)^r Q_{h, 0}^{r^2} \cdot (-1)^{(m + m^2)k' + 2mr} \cdot (X_0^{k'})^m \cdot e^{-\frac{1}{2} T (m + r/k')^2 - A t (m k' + r)},\] with \((X_0^{k'})^m = e^{2\pi i \alpha_0 m}\), where \(\alpha_0 := +\frac{1}{6}\) if \(\alpha = \frac{1}{6}\) and \(\alpha_0 := -\frac{1}{6}\) if \(\alpha = \frac{5}{6}\). Likewise \(w_{m k' + r} = X^{-1} Q_h^{-1} Q^{m k' + r} = w_{0, r}\, e^{-k' B t (m + r/k') + (A + B/2) t}\), where \(w_{0, r} := X_0^{-1} Q_{h, 0}^{-1} Q_0^r\) has \(|w_{0, r}| = 1\) and \(w_{0, r}^{k'} = -e^{-2\pi i \alpha_0} = e^{\pm 2\pi i / 3}\). Hence for each \(0 \le r < k'\), \(k' \arg(w_{0, r}) \equiv \pm \frac{2\pi}{3} \pmod{2\pi}\), so \(|\arg(w_{0, r}) \pmod{2\pi}| \ge \frac{2\pi}{3 k'}\).
+
+Define for \(z \in \mathbb{C}\): \[g_r(z) := e^{2\pi i \alpha_0 z}\, \frac{e^{-\frac{1}{2} T (z + r/k')^2 - A t (k' z + r)}}{1 - w_{0, r}\, e^{-k' B t (z + r/k') + (A + B/2) t}}.\] Poles of \(g_r(z)\) occur only where \(k' B t \operatorname{Im}(z) \equiv \arg(w_{0, r}) \pmod{2\pi}\), so \(g_r(z)\) is holomorphic in the horizontal strip \(|\operatorname{Im} z| < \frac{2\pi}{3 T}\) and decays like \(O(e^{-\frac{1}{2} T (\operatorname{Re} z)^2 + C|\operatorname{Re} z|})\) uniformly on \(|\operatorname{Im} z| \le \frac{\pi}{3 T}\). By Poisson summation, \(\sum_{m \in \mathbb{Z}} g_r(m) = \sum_{\nu \in \mathbb{Z}} I_\nu\), where \(I_\nu = \int_{\mathbb{R}} e^{-2\pi i \nu z} g_r(z)\, dz\). For each \(\nu \in \mathbb{Z}\), shift the integration line to \(z = x + i y_\nu\) with \(y_\nu := \operatorname{sgn}(\alpha_0 - \nu)\frac{\pi}{3 T}\) (inside the strip \(|\operatorname{Im} z| < \frac{2\pi}{3 T}\)). On this line:
+
+\begin{itemize}
+\tightlist
+\item
+  The argument of \(w_{0, r} e^{-i k' B t y_\nu}\) shifts by \(\pm \frac{\pi}{3 k'}\), so \(k' \arg \equiv \pm \frac{2\pi}{3} \pm \frac{\pi}{3} \in \{\pm \frac{\pi}{3}, \pi\} \pmod{2\pi}\); hence \(|\arg \pmod{2\pi}| \ge \frac{\pi}{3 k'}\) and therefore \(|1 - w_{0, r} e^{-k' B t (x + r/k' + i y_\nu) + (A + B/2) t}| \ge \sin(\frac{\pi}{3 k'}) > 0\) uniformly for all \(x \in \mathbb{R}\) and \(t > 0\).
+\item
+  The real part of the numerator exponent is \begin{gather*}\begin{aligned} & -2\pi |\alpha_0 - \nu|\frac{\pi}{3 T} + \frac{1}{2} T \left(\frac{\pi}{3 T}\right)^2 - \frac{1}{2} T\left(x + \frac{r}{k'} + \frac{A}{k' B}\right)^2 \\ & \qquad + \frac{A^2 t}{2 B} \\ &\quad = -\frac{\pi^2}{18 T}\bigl(12|\alpha_0 - \nu| - 1\bigr) - \frac{1}{2} T\left(x + \frac{r}{k'} + \frac{A}{k' B}\right)^2 + \frac{A^2 t}{2 B}. \end{aligned}\end{gather*}
+\end{itemize}
+
+For \(\nu = 0\), \(12|\alpha_0| - 1 = 1\); for \(|\nu| \ge 1\), \(12|\alpha_0 - \nu| - 1 \ge 12|\nu| - 3 \ge 9\). Integrating over \(x \in \mathbb{R}\) and summing over \(\nu \in \mathbb{Z}\) and \(0 \le r < k'\) yields \[\left|\sum_{n \in \mathbb{Z}} \frac{(-X)^n Q_h^{n^2}}{1 - w_n}\right| \le \frac{k' e^{A^2 t/(2B)}}{\sin(\pi/(3k'))} \sqrt{\frac{2\pi}{T}} \left(e^{-\frac{\pi^2}{18 T}} + 2 \sum_{\nu=1}^\infty e^{-\frac{\pi^2}{18 T}(12\nu - 3)}\right) = O\!\left(t^{-1/2} e^{-\frac{\pi^2}{18 T}}\right).\] Multiplying by the theta-prefactor bound \(O(t^{1/2})\) completes the proof. \(\blacksquare\)
+
+\textbf{Theorem 7.2.} Let \(a, b, A, B \in \mathbb{Z}\) with \(b, B > 0\), \((a, b) = 1\), and \(B \nmid A\) whenever \(b = 1\). Let \(h/k \in \mathbb{Q}\) with \(k > 0\), \((h, k) = 1\), \(k' = k/(k, B)\), \(B' = B/(k, B)\), \(Q_0 = \zeta_{k'}^{hB'}\), \(X_0 = \zeta_b^a \zeta_k^{hA}\), and assume \(\alpha := \{k'(\frac{a}{b} + \frac{Ah}{k})\} \in \{\frac{1}{6}, \frac{5}{6}\}\). Put \(\varepsilon := (-1)^{hB'-1}\) and write the Laurent expansion of \(G_{k'}(x; Q_0)\) at its simple pole \(x = X_0\) in logarithmic coordinates as \begin{gather*}G_{k'}(X_0 e^u; Q_0) = \frac{R(X_0; Q_0)}{u} + C_0(X_0; Q_0) + O(u) \\ (u \to 0).\end{gather*} Then as \(t \to 0^+\) along \(q = \zeta_k^h e^{-t}\): \begin{gather*}\begin{aligned} & \lim_{t \to 0^+} \left(g_3(\zeta_b^a q^A, q^B) - \frac{1}{2} M_{a,b,A,B}^\varepsilon(q)\right) \\ &\quad = C_0(X_0; Q_0) + 3\left(\frac{1}{2} - \frac{A}{B}\right) R(X_0; Q_0) \\ &\quad = [u^0]\!\left(e^{3(\frac{1}{2} - \frac{A}{B}) u}\, G_{k'}(X_0 e^u; Q_0)\right). \end{aligned}\end{gather*}
+
+\emph{Proof.} Since \(\alpha \in \{\frac{1}{6}, \frac{5}{6}\}\), neither \(j(X, Q)\) nor \(j(X Q_h, Q)\) vanishes for \(t > 0\), so the identity (5.3) holds for all \(t > 0\): \[g_3(X, Q) - M_{a,b,A,B}^\varepsilon(q) = \bigl(-X^{-1} + X^{-2} \widetilde{g}_t(X, Q)\bigr) + \mathrm{AL}_\varepsilon(X, Q).\] Rewriting as \[g_3(X, Q) - \frac{1}{2} M_{a,b,A,B}^\varepsilon(q) = \frac{1}{2}\Bigl(g_3(X, Q) + \bigl(-X^{-1} + X^{-2} \widetilde{g}_t(X, Q)\bigr)\Bigr) + \frac{1}{2} \mathrm{AL}_\varepsilon(X, Q),\] and noting \(\mathrm{AL}_\varepsilon(X, Q) \to 0\) by Lemma 7.1, it remains to evaluate the limit of \(\Sigma(t) := \frac{1}{2}\bigl(g_3(X, Q) + (-X^{-1} + X^{-2}\widetilde{g}_t(X, Q))\bigr)\) as \(t \to 0^+\).
+
+Set \(T := (k')^2 B t\), \(S_1 := \lfloor T^{-7/12} \rfloor\), \(s_1 := \lceil |A|/(k' B) \rceil\), and take \(t\) small enough that \(S_1 > s_1\) and \(S_1 T \le \frac{1}{4}\). For each block \(r \ge 0\), let \begin{gather*}\begin{aligned} & P_r(t) := (X Q^{r k'}; Q)_{k'} (Q^{r k' + 1}/X; Q)_{k'} \\ &\quad = \prod_{i=0}^{k'-1} \bigl(1 - X_0 Q_0^i e^{-(r k' B + i B + A) t}\bigr) \bigl(1 - X_0^{-1} Q_0^{i+1} e^{-(r k' B + (i+1) B - A) t}\bigr). \end{aligned}\end{gather*} Since \(X_0^{k'} = e^{\pm i\pi/3}\), setting \(Y_r := e^{-r T} \in (0, 1]\) gives \(P_r^{(0)} := (1 - X_0^{k'} Y_r)(1 - X_0^{-k'} Y_r) = 1 - Y_r + Y_r^2 \in [\frac{3}{4}, 1]\).
+
+\emph{Step 1: Tail bounds (\(s > S_1\)).} As in Lemma 5.1(b), for all \(r \ge s_1\) all exponents in \(P_r(t)\) are \(\le 0\), so \(|P_r(t) - P_r^{(0)}| \le C y_r t\) with \(y_r = e^{-r k' B t}\). Since \(P_r^{(0)} \ge \frac{3}{4}\), for \(t\) sufficiently small (\(\frac{4}{3} C t \le \frac{1}{2}\)):
+
+\begin{itemize}
+\tightlist
+\item
+  For \(\widetilde{g}_t(X, Q)\): \(|P_r(t)| \le P_r^{(0)}(1 + \frac{4}{3} C y_r t)\) for \(r \ge s_1\), and \(\prod_{r=s_1}^\infty (1 + \frac{4}{3} C y_r t) \le K_1\) uniformly in \(t\). On \(s_1 \le r \le S_1\), \(r T \le \frac{1}{4}\) implies \(P_r^{(0)} = 1 - e^{-rT} + e^{-2rT} \le e^{-\frac{3}{4} r T}\), so for every \(s > S_1\), \(\prod_{r=0}^{s-1} |P_r(t)| \le K_2 e^{-\frac{3}{8} S_1^2 T} = K_2 e^{-\frac{3}{8} T^{-1/6}}\). Summing \(|u_{sk'+j}^{\mathrm{tail}}(t)| \le K_3 e^{-\frac{3}{8} T^{-1/6}} e^{-(sk'+j)Bt}\) over \(s > S_1, 1 \le j \le k'\) gives \(O(T^{-1} e^{-\frac{3}{8} T^{-1/6}}) \to 0\).
+\item
+  For \(g_3(X, Q)\): note the elementary inequality \(P_r^{(0)} = 1 - Y_r + Y_r^2 = Y_r + (1 - Y_r)^2 \ge Y_r = e^{-r T}\) for every \(r \ge 0\). Hence for \(r \ge s_1\), \(|P_r(t)| \ge P_r^{(0)}(1 - \frac{4}{3} C y_r t) \ge e^{-rT}(1 - \frac{4}{3} C y_r t)\), and \(\prod_{r=s_1}^\infty (1 - \frac{4}{3} C y_r t) \ge K_4 > 0\) uniformly in \(t\). Since \(\prod_{r=0}^{s_1-1} P_r(t) \to 1\), we obtain \(|\prod_{r=0}^{s-1} P_r(t)|^{-1} \le K_5 e^{\frac{s(s-1)}{2} T}\) for all \(s > S_1\). Moreover, for \(s > S_1 > s_1\), every partial-block factor \(1 - z_i e^{-(sk'+i)Bt \mp At}\) has \(|\arg(z_i) \pmod{2\pi}| \ge \frac{\pi}{3 k'}\) and thus modulus \(\ge \sin(\frac{\pi}{3 k'})\). Multiplying by \(|Q^{(sk'+j)(sk'+j+1)}| \le e^{-s^2 T}\) yields \(|u_{sk'+j}^{\mathrm{fwd}}(t)| \le K_6 e^{-\frac{1}{2} s^2 T}\). Summing over \(s > S_1, 0 \le j < k'\) gives \(O(T^{-1/2} e^{-\frac{1}{2} T^{-1/6}}) \to 0\).
+\end{itemize}
+
+\emph{Step 2: Main range (\(0 \le s \le S_1\)).} Because \(z_i = X_0 Q_0^i\) and \(w_i = X_0^{-1} Q_0^{i+1}\) stay bounded away from \(1\), Taylor-expanding \(\log(1 - z e^{-w/k' - \eta t}) = \log(1 - z e^{-w/k'}) + \frac{z}{1 - z} \eta t + O(w t + t^2)\) uniformly for \(w = r T \in [0, T^{5/12}]\) and using \(\log(1 - e^{-w} + e^{-2w}) = -w + w^2 + O(w^3)\) gives \begin{gather*}\log P_r(t) = -r T + r^2 T^2 + (s_B B + s_A A) t + O(r^3 T^3 + r T^2 + T^2) \\ (0 \le r \le S_1).\end{gather*} Summing over \(0 \le r \le s - 1\) (using \(\sum_{r=0}^{s-1} r = \frac{s^2 - s}{2}\) and \(\sum_{r=0}^{s-1} r^2 = \frac{s^3}{3} + O(s^2)\)): \begin{gather*}\sum_{r=0}^{s-1} \log P_r(t) = -\frac{1}{2} s^2 T + \psi(s) + O(s^4 T^3 + s^2 T^2 + s T^2), \\ \psi(s) := \frac{1}{2} s T + \frac{1}{3} s^3 T^2 + s(s_B B + s_A A) t.\end{gather*} On \(0 \le s \le S_1 = \lfloor T^{-7/12} \rfloor\), \(|\psi(s)| = O(T^{1/4}) \to 0\) uniformly, so \(\exp(\pm\psi(s) + O(s^4 T^3 + s^2 T^2 + s T^2)) = 1 \pm \psi(s) + O(s^2 T^2 + s^4 T^3 + s^6 T^4)\).
+
+Now expand the partial blocks inside both sums uniformly on \(0 \le s \le S_1\) (noting \(Q_0^{(sk'+j)(sk'+j+1)} = Q_0^{j(j+1)}\) identically):
+
+\begin{itemize}
+\tightlist
+\item
+  For \(X^{-2} \widetilde{g}_t(X, Q)\): writing \(Y = e^{-sT/k'}\) and \(S_{\mathrm{tail}}(Y)\) as in Lemma 6.1(b), \[X^{-2} \sum_{j=1}^{k'} (Q^{sk'+1}/X; Q)_{j-1} (X Q^{sk'}; Q)_j Q^{sk'+j} = S_{\mathrm{tail}}(1) - \frac{s T}{k'} \left. Y \frac{d}{dY} S_{\mathrm{tail}}(Y)\right|_{Y=1} + O(s^2 T^2 + T).\]
+\item
+  For \(g_3(X, Q)\): multiplying \(e^{-s^2 T}\) by \(\bigl(\prod_{r=0}^{s-1} P_r(t)\bigr)^{-1}\) converts \(e^{+\frac{1}{2} s^2 T}\) into \(e^{-\frac{1}{2} s^2 T}\), while \(e^{-(sk'+j)(sk'+j+1)Bt} = e^{-s^2 T} Y^{2j+1}(1 + O(T))\) gives \[e^{+s^2 T} \sum_{j=0}^{k'-1} \frac{Q^{(sk'+j)(sk'+j+1)}}{(X Q^{sk'}; Q)_{j+1} (Q^{sk'+1}/X; Q)_{j+1}} = S_{\mathrm{fwd}}(1) - \frac{s T}{k'} \left. Y \frac{d}{dY} S_{\mathrm{fwd}}(Y)\right|_{Y=1} + O(s^2 T^2 + T).\]
+\end{itemize}
+
+By Lemma 6.1(b) eq. (6.1), \(S_{\mathrm{fwd}}(1) = T_m(X_0, X_0^{-1})\) and \(S_{\mathrm{tail}}(1) = -S_{\mathrm{fwd}}(1)\). Hence when we add the \(s\)-th blocks of \(g_3(X, Q)\) and \(X^{-2}\widetilde{g}_t(X, Q)\), the leading \(O(1)\) Gaussian coefficients \(S_{\mathrm{fwd}}(1) + S_{\mathrm{tail}}(1) = 0\) cancel identically. Collecting the remaining terms on \(0 \le s \le S_1\): \[\begin{aligned}2\Sigma(t) = -\frac{1}{X_0} + \sum_{s=0}^{S_1} e^{-\frac{1}{2} s^2 T} \Bigl[ &-\Bigl(1 + \frac{2(s_B B + s_A A)}{(k')^2 B}\Bigr) S_{\mathrm{fwd}}(1)\, s T - \frac{2}{3} S_{\mathrm{fwd}}(1)\, s^3 T^2 \\ &- \frac{1}{k'}\, Y \frac{d}{dY}(S_{\mathrm{fwd}} + S_{\mathrm{tail}})\Big|_{Y=1} s T \Bigr] + R_{\mathrm{err}}(t),\end{aligned}\] where \(|R_{\mathrm{err}}(t)| \le C \sum_{s=0}^{S_1} e^{-\frac{1}{2} s^2 T}(T + s^2 T^2 + s^4 T^3 + s^6 T^4) + o(1) = O(T^{1/2}) + o(1) \to 0\).
+
+Finally, extending the sums over \(0 \le s \le S_1\) to \(s \ge 0\) incurs \(O(e^{-\frac{1}{2} T^{-1/6}})\), and standard Riemann-sum / Euler--Maclaurin convergence gives \[\lim_{T \to 0^+} \sum_{s=0}^\infty s T\, e^{-\frac{1}{2} s^2 T} = \int_0^\infty \sigma e^{-\sigma^2/2}\, d\sigma = 1, \qquad \lim_{T \to 0^+} \sum_{s=0}^\infty s^3 T^2\, e^{-\frac{1}{2} s^2 T} = \int_0^\infty \sigma^3 e^{-\sigma^2/2}\, d\sigma = 2.\] Therefore \(\lim_{t \to 0^+} \Sigma(t)\) equals the left-hand side of (6.2) (with \(m = k'\) and \(q_0 = Q_0\), where \(-1 - \frac{2}{3} \cdot 2 = -\frac{7}{3}\)). Applying Lemma 6.1(b) gives \(C_0(X_0; Q_0) + 3(\frac{1}{2} - \frac{A}{B}) R(X_0; Q_0)\). \(\blacksquare\)
+
+\textbf{Corollary 7.3.} Let \(a, b, A, B \in \mathbb{Z}\) with \(b, B > 0\), \((a, b) = 1\), and \(B \nmid A\) whenever \(b = 1\). Then for every cusp \(h/k \in \mathbb{Q}\) (with no excluded values of \(\alpha = \{k'(\frac{a}{b} + \frac{Ah}{k})\} \in [0, 1)\)), there exists a weakly holomorphic modular form \(M_{k, h}\) from the fixed set of at most five forms \[\left\{0,\; M_{a,b,A,B}^+,\; M_{a,b,A,B}^-,\; \frac{1}{2} M_{a,b,A,B}^+,\; \frac{1}{2} M_{a,b,A,B}^-\right\}\] (independent of \(h, k\)) such that \[\lim_{q \to \zeta_k^h} \bigl(g_3(\zeta_b^a q^A, q^B) - M_{k, h}(q)\bigr) = \begin{cases} G_{k'}(X_0; Q_0) & \text{if } \|\alpha\| \neq \frac{1}{6}, \\[4pt] [u^0]\!\left(e^{3(\frac{1}{2} - \frac{A}{B}) u}\, G_{k'}(X_0 e^u; Q_0)\right) & \text{if } \|\alpha\| = \frac{1}{6}. \end{cases}\] Specifically, \(M_{k, h} = 0\) for \(\|\alpha\| > \frac{1}{6}\), \(M_{k, h} = M_{a,b,A,B}^{(-1)^{hB'-1}}\) for \(\|\alpha\| < \frac{1}{6}\), and \(M_{k, h} = \frac{1}{2} M_{a,b,A,B}^{(-1)^{hB'-1}}\) for \(\|\alpha\| = \frac{1}{6}\). This answers Rhoades' Question 1.2 \cite{JL} completely at every cusp in \(\mathbb{Q}\).
+
+\emph{Proof.} Combine Corollary 5.3 (for \(\|\alpha\| \neq \frac{1}{6}\)) with Theorem 7.2 (for \(\|\alpha\| = \frac{1}{6}\)). \(\blacksquare\)
+
+\section{Computations, and comparison with the literature}
+
+\textbf{Programs.} The ancillary files contain the programs that were written with the proofs and independent checks of them, with their logs. For Sections 2 to 5: \texttt{anc/v238\_g3\_radial\_limits.py} (written with the proofs; mpmath and SymPy), \texttt{anc/v238\_check.py} (11 checks) and \texttt{anc/v238\_check\_b.py} (39 checks), two checks written separately from the first program and from each other. For Sections 6 and 7: \texttt{anc/v242\_g3\_boundary\_limits.py} and the separate check \texttt{anc/v242\_check.py} (9 checks). They test, among other things: Lemma 3.1 as an identity of rational functions for \(m\le10\); Theorem 3.2 at every primitive root of unity of order at most \(18\); the corrected identity (4.2) for \(k\le8\) and the failure of the printed one for \(2\le k\le8\); the decomposition (5.3) and the rate (5.5); Theorem 5.2 in cases with \(3\mid k'\); Lemma 6.1 on and off the curve; and Theorem 7.2 for several \((a,b,A,B)\) and cusps with \(\alpha\in\{\frac16,\frac56\}\), where the difference from the limit is seen to fall like \(t\). The file \texttt{anc/v242\_check\_jl44.py} (30 checks) belongs to Remark 8.1. The checks need mpmath only, except \texttt{v238\_check\_b.py}, which also uses SymPy.
+
+\textbf{Remark 8.1} (the case of \cite[\S 4.4]{JL}). In the notation of the introduction, \cite[\S 4.4]{JL} treats \(a/b=0\), \(A=1\), \(B=6\), \(h/k=1/(6k')\), where \(\varepsilon=+1\), \(\|\alpha\|=\frac16\) and \(A/B=\frac16\). The argument there uses the identity of Gordon and McIntosh
+
+\[g_3(x,x^6)=-\frac1{2x}+\frac x2\,g_3(x^3,x^6)+\frac{(x^2;x^2)_\infty^4}{2x\,(x;x)_\infty^2\,(x^6;x^6)_\infty}\]
+
+and the statement that the last term vanishes as \(x\to\zeta_{6k'}\). As a quotient of eta functions, \(\eta(2\tau)^4/(\eta(\tau)^2\eta(6\tau))\), this term has weight \(\frac12\) and order \(0\) at every cusp of denominator \(6k'\), so it grows like \(t^{-1/2}\) there, and \(g_3\) is unbounded; numerically the term grows by the factor \(\sqrt2\) when \(t\) is halved (\(k'=1,2,4,5,7\)). The constant stated in \cite[\S 4.4]{JL} agrees with the right side of Theorem 7.2 to \(10^{-58}\) for these \(k'\), and \(g_3-\frac12M^{+}\) minus that constant is \(O(t)\) numerically. So the limit of \cite[\S 4.4]{JL} is correct as the limit of \(g_3-\frac12M^{+}\), not of \(g_3\). This remark rests on the computation in \texttt{anc/v242\_check\_jl44.py} and on the order of the eta quotient; we have not seen the journal version of \cite{JL}.
+
+\textbf{Remark 8.2} (Lemma 6.1 and the literature). The nearest published identity that we found is Baxter's cyclic analogue of the \({}_1\psi_1\) summation \cite{Ba} (in the form of \cite[(35)]{AP}; a single-valued form is in \cite{McP}, which we read in part). Its sums are sums of ratios of cyclic Pochhammer symbols with parameters on a curve \((1-a)/(1-b)=c\). The sum of Lemma 6.1 has a product \((x_1;q_0)_r(q_0x_2;q_0)_r\) and no denominator; rewriting one factor as a reciprocal introduces a quadratic phase \(q_0^{r(r+1)/2}\) that Baxter's sum does not have. We did not find a change of variables that makes Lemma 6.1 a case of it, and we do not claim that there is none. The papers of Kashaev and of Bazhanov and Reshetikhin on the cyclic quantum dilogarithm were not consulted.
+
+\textbf{Remark 8.3} (symmetry, and the range of Lemma 7.1). Since \(g_3(X,Q)=g_3(Q/X,Q)\) and \(G_m(x;q)=G_m(q/x;q)\), the replacement of \(X\) by \(Q/X\) sends \(\alpha\) to \(1-\alpha\) and \(A\) to \(B-A\); the right side of Theorem 7.2 is invariant, because the residue of \(G_{k'}\) changes sign and its constant term does not. The proof of Lemma 7.1 gives exponential decay of the Appell-\/-Lerch term for all \(\|\alpha\|<(3-\sqrt3)/6=0.2113\ldots\), beyond the boundary value \(\frac16\).
+
+\textbf{Questions.} (1) Is Lemma 6.1 a case of a known cyclic summation, for instance of Baxter's? (2) The function \(G_m(x;q)\) is defined for every root of unity \(q\); do the functions \(G_m(\,\cdot\,;\zeta)\) form a quantum Jacobi form in the sense of Bringmann and Folsom, and what is its transformation law? (3) Is there an analogue of Theorems B and C for the even-order function \(g_2\) in which the limit function is characterised by a shift equation?
+
+\section*{Use of AI tools}
+
+The proofs and the text of this paper were produced with AI systems: Gemini Neon (Google) found and wrote the proofs; Claude Opus 5.5 (Anthropic) checked them with separate programs and made the comparison with \cite[\S 4.4]{JL} and with the literature on cyclic sums; Claude Fable 5.2 (Anthropic) read the proofs of Sections 6 and 7 and assembled the paper. The author directed the work. The proofs have not been checked by a human mathematician.
+
+\begin{thebibliography}{99}
+\bibitem{AP} H. Au-Yang, J. H. H. Perk, The chiral Potts models revisited, arXiv:q-alg/9609003, 1996.
+\bibitem{Ba} R. J. Baxter, Free energy of the solvable chiral Potts model, J. Stat. Phys. 52 (1988), 639--667.
+\bibitem{BR} K. Bringmann, L. Rolen, Radial limits of mock theta functions, Res. Math. Sci. 2 (2015), Art. 17.
+\bibitem{CLR} D. Choi, S. Lim, R. C. Rhoades, Mock modular forms and quantum modular forms, Proc. Amer. Math. Soc. 144 (2016), 2337--2349.
+\bibitem{GM} B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, $q$-series, and modular forms, Dev. Math. 23, Springer, 2012, 95--144.
+\bibitem{JL} M.-J. Jang, S. Löbrich, Radial limits of the universal mock theta function $g_3$, arXiv:1504.05365v3; Proc. Amer. Math. Soc. 145 (2017), 925--935.
+\bibitem{McP} C. McPhail-Snyder, arXiv:2611.16987, 2026.
+\bibitem{Sch} R. Schneider, Jacobi's triple product, mock theta functions, unimodal sequences and the $q$-bracket, arXiv:1608.07842v5, 2017.
+\end{thebibliography}
+
+\end{document}

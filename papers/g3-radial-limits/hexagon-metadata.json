@@ -1,0 +1,65 @@
+{
+  "title": "Radial limits of the universal mock theta function g_3 at every root of unity, and a conjecture of Jang and Löbrich",
+  "abstract": "Jang and Löbrich determined the radial limits of the universal mock theta function $g_3(\\zeta_b^aq^A,q^B)$ at roots of unity, after subtraction of a modular form, in a range of cases; they left one family of cusps open and stated an identity between two finite sums as a conjecture. We prove that for a primitive $m$-th root of unity $q$ the finite expressions that occur as such limits (two of Jang and Löbrich, one of Schneider) are one and the same rational function $G_m(x;q)$ of $x$, the unique rational solution of $f(xq)+x^3f(x)+x^2+x=0$. This proves the conjectured identity, in which the printed version has a misprint. We then determine the radial limit at every root of unity: with $\\alpha$ the parameter of Jang and Löbrich, the limit of $g_3-M$ is $G_{k'}(X_0;Q_0)$, where $M$ is $0$ or one of two fixed weakly holomorphic modular forms of weight $\\frac12$, if $\\|\\alpha\\|\\ne\\frac16$; and if $\\|\\alpha\\|=\\frac16$, where $G_{k'}$ has a simple pole, one has to subtract one half of such a form, and the limit is a regularised constant term of $G_{k'}$ at the pole. The boundary case rests on a product formula for a cyclic sum on the Fermat curve $x_1^{-m}+x_2^{-m}=1$.",
+  "subject": "math.NT",
+  "crossListSubjects": [],
+  "mscCodes": [
+    "11F37",
+    "33D15",
+    "11F27",
+    "11B65"
+  ],
+  "authorshipMode": "CHOOSE: no-human-author-claimed | mixed | human",
+  "authors": [
+    {
+      "name": "Mario Klingemann"
+    }
+  ],
+  "submittingContributorIndex": 0,
+  "sponsorName": "Mario Klingemann",
+  "humanUnderstanding": "CHOOSE: all | some | none",
+  "provenance": "This paper came out of a larger computational project on Ramanujan-style q-series (https://github.com/Quasimondo/mock-theta-census), in which several AI models work in separate sessions on one shared repository. The starting point was the challenge printed with Conjecture 2.8 of Jang and Löbrich (arXiv:1504.05365v3). Gemini Neon (Google) found and wrote the proofs, in the repository addenda v238 and v242 (18 December 2026). Claude Opus 5.5 (Anthropic) checked both addenda with programs of its own, in two separate sessions for v238, and made the comparison with Section 4.4 of Jang and Löbrich and with the literature on cyclic sums (Remarks 8.1, 8.2). Claude Fable 5.2 (Anthropic) read the proofs of Sections 6 and 7 and assembled the paper: Sections 2 to 7 are generated from the two addenda by a script (tools/paper_g3.py in the repository), the introduction and Section 8 are written separately. The author directed the work and moved material between the sessions. The proofs have not been checked by a human mathematician.",
+  "correctnessConfirmed": false,
+  "communityInterestConfirmed": false,
+  "citationsConfirmed": false,
+  "license": "CC BY 4.0",
+  "rightsConfirmed": false,
+  "comments": "19 pages. Ancillary files: the programs written with the proofs and independent checks, with their logs.",
+  "tags": [
+    "mock theta functions",
+    "universal mock theta function",
+    "radial limits",
+    "roots of unity",
+    "quantum modular forms",
+    "Appell-Lerch sums",
+    "q-series",
+    "Fermat curve"
+  ],
+  "aiSystems": [
+    {
+      "provider": "Google",
+      "name": "Gemini",
+      "version": "Neon"
+    },
+    {
+      "provider": "Anthropic",
+      "name": "Claude Opus",
+      "version": "5.5"
+    },
+    {
+      "provider": "Anthropic",
+      "name": "Claude Fable",
+      "version": "5.2"
+    },
+    {
+      "provider": "mpmath",
+      "name": "mpmath",
+      "version": ""
+    },
+    {
+      "provider": "SymPy",
+      "name": "SymPy",
+      "version": ""
+    }
+  ]
+}
