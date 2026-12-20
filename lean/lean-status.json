@@ -5080,6 +5080,73 @@
      "scope": "**Theorem 242**: let `m` be even, `gcd(h, m) = 1`, `ζ = e^{2πih/m}`, `|z| = 1`. There are `t₀ > 0` and `C` depending on `m` only such that for `0 < t ≤ t₀` `|F(z; ζe^{−t}) − Σ_{n=0}^{m/2−1} zⁿζ^{n(n+1)/2}(−ζ; ζ)_n| ≤ C·t`."
     }
    ]
+  },
+  {
+   "id": "Lemma P320",
+   "v": 239,
+   "kind": "Lemma",
+   "label": "P320",
+   "status": "partial",
+   "parts": {
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V239.Sc_eq",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrQBin.lean",
+     "line": 304,
+     "scope": "**Lemma P320 (b)** at `a = 0` (`Q = x`), in every commutative ring: for `M < m ≤ 2M` the coefficient of `z^m` in `Q_M(z) G(z)` is `0`, and for `m = M + 1 + n ≥ 2M + 1` it is `x^{M(M+1)} (x; x)_{n+1} (x^{n+1−M}; x)_M`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P321",
+   "v": 239,
+   "kind": "Lemma",
+   "label": "P321",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V239.criterion",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrCriterion.lean",
+     "line": 68,
+     "scope": "**Lemma P321 (c)** of v239: the irrationality-exponent criterion."
+    },
+    {
+     "name": "MockTheta.V239.cyc_pow_dvd_Ap_Bp",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrPade.lean",
+     "line": 213,
+     "scope": "**Lemma P321 (a)** at `δ = 1`, `a = 0`: `Φ_d^N` divides `A_{M,k}` and `B_{M,k}` in `ℤ[X]` for `N ≤ ⌊k/d⌋` and `N ≤ ⌊(M+1)/d⌋ + ⌊M/d⌋`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 253",
+   "v": 239,
+   "kind": "Theorem",
+   "label": "253",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V239.theorem253",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/IrrEuler.lean",
+     "line": 379,
+     "scope": "**Theorem 253** of v239 (Theorem 1 of the Hexagon paper, for `b ≥ 2`): Euler's product `(1/b; 1/b)_∞ = ∏_{n ≥ 1} (1 − b^{−n})` is irrational and its irrationality exponent is at most `41π²/(21π² − 30) = 2.2828…`."
+    }
+   ]
   }
  ]
 }

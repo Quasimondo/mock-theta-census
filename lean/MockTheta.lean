@@ -171,3 +171,9 @@ public import MockTheta.Theorem224
 public import MockTheta.Corollary75X
 public import MockTheta.IrrCriterion
 public import MockTheta.IrrQBin
+public import MockTheta.IrrPade
+public import MockTheta.IrrDegree
+public import MockTheta.IrrReal
+public import MockTheta.IrrTotient
+public import MockTheta.IrrCyclo
+public import MockTheta.IrrEuler
