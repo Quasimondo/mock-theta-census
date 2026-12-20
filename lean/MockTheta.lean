@@ -221,3 +221,5 @@ public import MockTheta.IrrV243GChi
 public import MockTheta.IrrV243Eis
 public import MockTheta.IrrMockB2
 public import MockTheta.IrrMockThm255
+public import MockTheta.IrrMockThm256N
+public import MockTheta.IrrV243Thm261

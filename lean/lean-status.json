@@ -5723,13 +5723,26 @@
    "label": "261",
    "status": "partial",
    "parts": {
+    "a": "proved",
     "a, κ-optimality": "proved",
+    "b": "proved",
     "b, κ-optimality": "proved",
+    "c": "proved",
     "c, κ-optimality": "proved",
+    "d": "proved",
+    "d, negative base": "proved",
     "d, κ-optimality": "proved",
     "e, κ-optimality": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.V239.theorem256_neg",
+     "part": "d, negative base",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMockThm256N.lean",
+     "line": 66,
+     "scope": "**v240 Theorem 256 at negative bases**: for every integer `b ≥ 2`, `Ψ₃(−1/b)` is irrational with `μ ≤ 7/3`. [formalises: v243 Theorem 261 (d, negative base)]"
+    },
     {
      "name": "MockTheta.V243.kap243_thm261a",
      "part": "a, κ-optimality",
@@ -5769,6 +5782,38 @@
      "file": "lean/MockTheta/IrrV243Kappa.lean",
      "line": 515,
      "scope": "**v243 Theorem 261 (e), the optimisation over `κ`.** For `W₂` and `L`, `μ(κ)` has its unique global minimum on `{κ > 0 : β(κ) > 0}` at `κ* = (−1 + √((35π² + 96)/(3(π² + 8))))/2`, with value `4π²/(5π² + 8 − √((π² + 8)(35π² + 96)/3))`. [formalises: v243 Theorem 261 (e, κ-optimality)]"
+    },
+    {
+     "name": "MockTheta.V243.theorem261a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Thm261.lean",
+     "line": 37,
+     "scope": "**v243 Theorem 261 (a)**: Euler's product `(1/b; 1/b)_∞`, `μ ≤ 41π²/(21π² − 30)` for every `|b| ≥ 2`, and `κ* = 3/2` is the unique minimum. [formalises: v243 Theorem 261 (a)]"
+    },
+    {
+     "name": "MockTheta.V243.theorem261b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Thm261.lean",
+     "line": 47,
+     "scope": "**v243 Theorem 261 (b)**: Cohen's `σ*(1/b)`, `μ ≤ 1025π²/(525π² − 1622)` for every `|b| ≥ 2`, and `κ* = 3/2` is the unique minimum. [formalises: v243 Theorem 261 (b)]"
+    },
+    {
+     "name": "MockTheta.V243.theorem261c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Thm261.lean",
+     "line": 56,
+     "scope": "**v243 Theorem 261 (c)**: `ψ(1/b)`, `φ(1/b)`, `ν(1/b)` have `μ ≤ 3` for every `|b| ≥ 2`, and `κ* = 1` is the unique minimum. [formalises: v243 Theorem 261 (c)]"
+    },
+    {
+     "name": "MockTheta.V243.theorem261d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Thm261.lean",
+     "line": 73,
+     "scope": "**v243 Theorem 261 (d)**: `Ψ₃(1/b)` has `μ ≤ 7/3` for every `|b| ≥ 2`, and `κ* = 1` is the unique minimum even with the full double divisibility. [formalises: v243 Theorem 261 (d)]"
     }
    ],
    "parts_stated": [

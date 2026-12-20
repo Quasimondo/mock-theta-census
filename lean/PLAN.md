@@ -474,7 +474,9 @@ Each stage uses only what the earlier stages provide.
    `f` and `ω`**: `μ ≤ 3` at `q = ±1/b` (`IrrV243Thm262.lean`). Lemma P328 (c) (`IrrV243Eis.lean`; at
    each primitive `d`-th root in `ℂ[X]`, lifted to any domain in `ℂ`; `3 ∤ d` not needed), so
    **Lemma P328 is complete**; Step 1 for `χ`, `ρ` (`IrrV243SeriesChi.lean`); the assembly over
-   `ℤ[ω₃]` (`IrrV243EisAbs.lean`). Next: `χ`, `ρ` divisors and assembly, Corollary 105. Theorem 262 window divisors for f and ω
+   `ℤ[ω₃]` (`IrrV243EisAbs.lean`). Theorem 261 (a)–(d) for every `|b| ≥ 2`
+   with `κ`-optimality (`IrrV243Thm261.lean`; `Ψ₃(−1/b)` in `IrrMockThm256N.lean`). Next: `χ`, `ρ`
+   divisors and assembly, Corollary 105; Theorem 261 (e). Theorem 262 window divisors for f and ω
    (`IrrV243Win.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
