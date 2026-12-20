@@ -234,6 +234,7 @@ public import MockTheta.IrrV243MaassReal
 public import MockTheta.IrrV243MaassThm
 public import MockTheta.IrrV243MaassNeg
 public import MockTheta.BlrRoots
+public import MockTheta.BlrCor58
 public import MockTheta.BlrRadialCone
 public import MockTheta.BlrRadialBound
 public import MockTheta.BlrRadialLimit

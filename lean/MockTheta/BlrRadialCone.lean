@@ -6,7 +6,7 @@ public import MockTheta.BlrRadialBridge
 import Mathlib.Tactic
 
 /-!
-# The single sums are the cone sums: paper Lemma 2.2, v197 Corollary 58 (a), (b)
+# The single sums are the cone sums: paper Lemma 2.2, v197 Corollary 58 (b)
 
 In `K[[s]]`, `Q = s²`: `A′₀ = 𝔖₀ := Σ_n Q^{n+1}(Q)_n h_n` and `A′₋₁ = 𝔖₁ − 1`,
 `𝔖₁ := Σ_n Q^{n+1}(Q)_n h_{n+1}`; with Theorem 103 (`MockTheta.ZS.theorem103`),
@@ -256,26 +256,12 @@ lemma bld_coeff_Sf (c m : ℕ) : PowerSeries.coeff m (bld_Sf K c) = (bld_e c m :
       simp [bld_e, this]
   rw [h2.unique (PowerSeries.DiscreteTopology.hasSum_C_mul_X_pow _), coeff_mk]
 
-/-- **Corollary 58 (a)** (v197; the BLR paper's Lemma 2.2): `A′₀ = 𝔖₀` and `A′₋₁ = 𝔖₁ − 1`, where
-`𝔖₀ = Σ_{n≥0} Q^{n+1}(Q)_n h_n(Q)` and `𝔖₁ = Σ_{n≥0} Q^{n+1}(Q)_n h_{n+1}(Q)`.
-
-Scope: in `K[[s]]` (`K` any field), `Q = s²`; `A′_j` is `Ap j` (v195, `Theorem213.lean`),
-`h_n = blc_h`, `𝔖_c = bld_Sf K c`. Not v197's proof (Theorem 207 and the three-term relation at
-`j = 0`) nor the paper's (generating functions), but the row sums of Lemma P208 (`P208_base`).
-Not formalised: the consequence drawn in (a) that every `u_j` is `𝔞_j𝔖₀ + 𝔟_j𝔖₁ + 𝔠_j` (it
-needs the three-term relation for `j ≥ 0`, of which only `j ≤ −1` is formalised).
-
-[formalises: v197 Corollary 58 (a, the two identities)] -/
-theorem corollary58_a : (Ap 0 : K⟦X⟧) = bld_Sf K 0 ∧ (Ap (-1) : K⟦X⟧) = bld_Sf K 1 - 1 :=
-  bld_Ap_eq_Sf
-
 /-- **Corollary 58 (b)** (v197): `P₁ = −½𝔖₀` and `P₃ = ½ − ½𝔖₁` for the cone sums `P₁`, `P₃`.
 
 Scope: in `K[[s]]` (`K` a field with `2 ≠ 0`), `Q = s²`; `P₁ = 𝒩⁻_{(3,1)}`, `P₃ = 𝒩⁻_{(1,1)}` the
 cone sums `Nminus 3 1`, `Nminus 1 1` of Theorem 103 (`MockTheta.ZS.theorem103`), stated as
-`2P₁ = −𝔖₀`, `2P₃ = 1 − 𝔖₁`; given Theorem 103, as in v197. Nothing omitted.
-
-[formalises: v197 Corollary 58 (b)] -/
+`2P₁ = −𝔖₀`, `2P₃ = 1 − 𝔖₁`; given Theorem 103, as in v197. Nothing omitted. The tag is
+on `corollary58` (`BlrCor58.lean`), together with (a). -/
 theorem corollary58_b (h2 : (2 : K) ≠ 0) :
     2 * (Nminus 3 1 : K⟦X⟧) = -bld_Sf K 0 ∧ 2 * (Nminus 1 1 : K⟦X⟧) = 1 - bld_Sf K 1 := by
   obtain ⟨⟨D, hD, h1⟩, h3⟩ := theorem103 h2

@@ -2993,25 +2993,25 @@
    "label": "58",
    "status": "partial",
    "parts": {
-    "a, the two identities": "proved",
+    "a": "proved",
     "b": "proved"
    },
    "decls": [
     {
-     "name": "MockTheta.BlrRadial.corollary58_a",
-     "part": "a, the two identities",
+     "name": "MockTheta.BlrRadial.corollary58",
+     "part": "a",
      "status": "proved",
-     "file": "lean/MockTheta/BlrRadialCone.lean",
-     "line": 269,
-     "scope": "**Corollary 58 (a)** (v197; the BLR paper's Lemma 2.2): `A′₀ = 𝔖₀` and `A′₋₁ = 𝔖₁ − 1`, where `𝔖₀ = Σ_{n≥0} Q^{n+1}(Q)_n h_n(Q)` and `𝔖₁ = Σ_{n≥0} Q^{n+1}(Q)_n h_{n+1}(Q)`."
+     "file": "lean/MockTheta/BlrCor58.lean",
+     "line": 161,
+     "scope": "**Corollary 58** (v197), parts (a) and (b): `A′₀ = 𝔖₀`, `A′₋₁ = 𝔖₁ − 1` and every lattice value `u_j` is `𝔞_j𝔖₀ + 𝔟_j𝔖₁ + 𝔠_j` with Laurent polynomials in `Q` from the three-term relation; `P₁ = −½𝔖₀`, `P₃ = ½ − ½𝔖₁`."
     },
     {
-     "name": "MockTheta.BlrRadial.corollary58_b",
+     "name": "MockTheta.BlrRadial.corollary58",
      "part": "b",
      "status": "proved",
-     "file": "lean/MockTheta/BlrRadialCone.lean",
-     "line": 279,
-     "scope": "**Corollary 58 (b)** (v197): `P₁ = −½𝔖₀` and `P₃ = ½ − ½𝔖₁` for the cone sums `P₁`, `P₃`."
+     "file": "lean/MockTheta/BlrCor58.lean",
+     "line": 161,
+     "scope": "**Corollary 58** (v197), parts (a) and (b): `A′₀ = 𝔖₀`, `A′₋₁ = 𝔖₁ − 1` and every lattice value `u_j` is `𝔞_j𝔖₀ + 𝔟_j𝔖₁ + 𝔠_j` with Laurent polynomials in `Q` from the three-term relation; `P₁ = −½𝔖₀`, `P₃ = ½ − ½𝔖₁`."
     }
    ]
   },
