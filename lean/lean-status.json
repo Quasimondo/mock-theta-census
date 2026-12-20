@@ -2987,6 +2987,35 @@
    ]
   },
   {
+   "id": "Corollary 58",
+   "v": 197,
+   "kind": "Corollary",
+   "label": "58",
+   "status": "partial",
+   "parts": {
+    "a, the two identities": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.BlrRadial.corollary58_a",
+     "part": "a, the two identities",
+     "status": "proved",
+     "file": "lean/MockTheta/BlrRadialCone.lean",
+     "line": 269,
+     "scope": "**Corollary 58 (a)** (v197; the BLR paper's Lemma 2.2): `A′₀ = 𝔖₀` and `A′₋₁ = 𝔖₁ − 1`, where `𝔖₀ = Σ_{n≥0} Q^{n+1}(Q)_n h_n(Q)` and `𝔖₁ = Σ_{n≥0} Q^{n+1}(Q)_n h_{n+1}(Q)`."
+    },
+    {
+     "name": "MockTheta.BlrRadial.corollary58_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/BlrRadialCone.lean",
+     "line": 279,
+     "scope": "**Corollary 58 (b)** (v197): `P₁ = −½𝔖₀` and `P₃ = ½ − ½𝔖₁` for the cone sums `P₁`, `P₃`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P211",
    "v": 198,
    "kind": "Lemma",
@@ -6207,7 +6236,7 @@
      "part": "1",
      "status": "proved",
      "file": "lean/MockTheta/BlrRadialThm275.lean",
-     "line": 162,
+     "line": 191,
      "scope": "**Theorem 275 (1)** (v250; paper (8.1)–(8.2)). For `‖Q‖ < 1`, `‖x‖ ≤ 1`, the single sums `G₁(x; Q) = Σ_n (Q)_n Q^{n+1} H_n(x; Q)`, `G₃(x; Q) = Σ_{n≥1} (Q)_{n−1} Qⁿ H_n(x; Q)` converge absolutely and `G₁ = Σ_{a,b≥1} x^{a−1} Q^{ab} (Q^{a+b})_∞ = (Q)_∞ Σ_{a,b≥1} x^{a−1} Q^{ab}/(Q)_{a+b−1}`, `G₃ = 1 − (Q)_∞ + Σ_{a,b≥1} x^a Q^{ab} (Q^{a+b+1})_∞ = 1 − (Q)_∞ + (Q)_∞ Σ x^a Q^{ab}/(Q)_{a+b}`, `G₃(x) = G₁(Qx) + x G₁(x)`; for `a ≥ 1` the row sums `R_a^{(1)} = Σ_{b≥1} Q^{ab} (Q^{a+b})_∞ = Σ_{n≥a−1} (Q)_n Q^{n+1} [n; a−1] = (Q)_{a−1} Q^{−a(a−1)} − (Q)_∞ Q^{−a(a−1)} Σ_{r<a} Q^{ar}/(Q)_r` and `R_a^{(3)} = Σ_{b≥1} Q^{ab} (Q^{a+b+1})_∞ = Σ_{n≥a} (Q)_{n−1} Qⁿ [n; a] = (Q)_{a−1} Q^{−a²} − (Q)_∞ Q^{−a²} Σ_{r≤a} Q^{ar}/(Q)_r`."
     },
     {
@@ -6215,7 +6244,7 @@
      "part": "2",
      "status": "proved",
      "file": "lean/MockTheta/BlrRadialThm275.lean",
-     "line": 218,
+     "line": 247,
      "scope": "**Theorem 275 (2)** (v250). For a primitive `m`-th root of unity `ζ` and `‖x‖ < 1`, as `t → 0⁺`, `G₁(x; ζe^{−t}) → Σ_{i<m} (ζ)_i ζ^{−i(i+1)} xⁱ = Σ_{n<m} (ζ)_n ζ^{n+1} H_n(x; ζ)` and `G₃(x; ζe^{−t}) → 1 + Σ_{i=1}^m (ζ)_{i−1} ζ^{−i²} xⁱ = Σ_{n=1}^m (ζ)_{n−1} ζⁿ H_n(x; ζ)`."
     },
     {
@@ -6223,7 +6252,7 @@
      "part": "3",
      "status": "proved",
      "file": "lean/MockTheta/BlrRadialThm275.lean",
-     "line": 247,
+     "line": 277,
      "scope": "**Theorem 275 (3)** (v250; the paper's Theorem 1.6). For a primitive `m`-th root of unity `ζ`, as `t → 0⁺`: `G₁(1; ζe^{−t}) → 2F₁(ζ⁻¹)`, `1 − G₃(1; ζe^{−t}) → 2F₃(ζ⁻¹)`; `P₁(ζe^{−t}) → −F₁(ζ⁻¹) = 2P₁^term(ζ)`, `P₃(ζe^{−t}) → F₃(ζ⁻¹) = 2P₃^term(ζ)`; and the single-sum tails `Σ_{n≥m} (Q)_n Q^{n+1} h_n(Q) → F₁(ζ⁻¹)`, `Σ_{n≥m+1} (Q)_{n−1} Qⁿ h_n(Q) → −F₃(ζ⁻¹)`."
     }
    ]

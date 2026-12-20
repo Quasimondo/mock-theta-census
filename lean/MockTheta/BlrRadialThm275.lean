@@ -1,6 +1,6 @@
 module
 
-public import MockTheta.BlrRadialBridge
+public import MockTheta.BlrRadialCone
 import Mathlib.Tactic
 
 /-!
@@ -124,6 +124,35 @@ lemma bld_P1an_eq {Q : ℂ} (hQ : ‖Q‖ < 1) : bld_P1an Q = -(1 / 2) * bld_G1 
 lemma bld_P3an_eq {Q : ℂ} (hQ : ‖Q‖ < 1) : bld_P3an Q = 1 / 2 * (1 - bld_G3 1 Q) := by
   rw [bld_P3an, (bld_bridge hQ le_rfl).tsum_eq, bld_G3]
 
+lemma bld_even_ext {f : ℕ → ℂ} {g : ℕ → ℂ} {a : ℂ} (h : HasSum g a)
+    (he : ∀ k, f (2 * k) = g k) (ho : ∀ m, ¬ Even m → f m = 0) : HasSum f a := by
+  rw [← (mul_right_injective₀ (two_ne_zero (α := ℕ))).hasSum_iff fun m hm ↦ ho m fun ⟨r, hr⟩ ↦
+    hm ⟨r, by simp only; omega⟩]
+  exact h.congr_fun fun k ↦ he k
+
+/-- The cone sums `P₁ = Nminus 3 1`, `P₃ = Nminus 1 1` of Theorem 103 (in `ℂ[[s]]`, `Q = s²`),
+evaluated at `s` with `‖s²‖ < 1`: `Σ_m [s^m]P₁ · s^m = P₁(s²)`, likewise `P₃`. -/
+lemma bld_hasSum_cone {s : ℂ} (hs : ‖s ^ 2‖ < 1) :
+    HasSum (fun m : ℕ ↦ PowerSeries.coeff m (MockTheta.ZS.Nminus 3 1 : PowerSeries ℂ) * s ^ m)
+        (bld_P1an (s ^ 2)) ∧
+      HasSum (fun m : ℕ ↦ PowerSeries.coeff m (MockTheta.ZS.Nminus 1 1 : PowerSeries ℂ) * s ^ m)
+        (bld_P3an (s ^ 2)) := by
+  have hb0 := (bld_bridge hs (c := 0) zero_le_one).summable.hasSum
+  have hb1 := (bld_bridge hs le_rfl).summable.hasSum
+  have hodd : ∀ c m, ¬ Even m → bld_e c m = 0 := fun c m hm ↦ by simp [bld_e, hm]
+  have hev : ∀ c k, bld_e c (2 * k) = PowerSeries.coeff k (bld_Gf c) := fun c k ↦ by simp [bld_e]
+  constructor
+  · refine bld_even_ext (hb0.mul_left (-(1 / 2))) (fun k ↦ ?_) fun m hm ↦ ?_
+    · rw [(bld_coeff_Nminus two_ne_zero (2 * k)).1, hev, pow_mul]; ring
+    · rw [(bld_coeff_Nminus two_ne_zero m).1, hodd 0 m hm]; simp
+  · have h := ((hasSum_ite_eq 0 (1 : ℂ)).sub hb1).mul_left (1 / 2)
+    rw [bld_P3an]
+    refine bld_even_ext h (fun k ↦ ?_) fun m hm ↦ ?_
+    · rw [(bld_coeff_Nminus two_ne_zero (2 * k)).2, hev, pow_mul]
+      rcases k with _ | k <;> simp <;> ring
+    · have hm0 : m ≠ 0 := by rintro rfl; exact hm ⟨0, rfl⟩
+      rw [(bld_coeff_Nminus two_ne_zero m).2, hodd 1 m hm]; simp [hm0]
+
 /-- The tails `Σ_{n ≥ m} (Q)_n Q^{n+1} h_{n+c}(Q)` converge to `G(1; ζ) − head(ζ)`. -/
 lemma bld_tail_tendsto (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) {c : ℕ} (hc : c ≤ 1) {L : ℂ}
     (hL : Tendsto (fun t ↦ ∑' n : ℕ, (bld_Q ζ t; bld_Q ζ t)_n * bld_Q ζ t ^ (n + 1) *
@@ -238,10 +267,11 @@ Scope: `ζ ∈ ℂ`, `m ≥ 1`, `Q = ζe^{−t}` (`bld_Q ζ t`), limits along `�
 `q`-series `P₁(Q) = −½ Σ_k c_k Q^k`, `P₃(Q) = ½(1 − Σ_k c'_k Q^k)`, where `c_k`, `c'_k` are the
 coefficients of the formal series `G₁(1; X) = Σ_n (X)_n X^{n+1} h_n(X)` and
 `G₃(1; X) = Σ_n (X)_n X^{n+1} h_{n+1}(X)` in `ℤ⟦X⟧` (`bld_Gf`, with `bld_hasSum_Gf`); these
-series are shown to converge absolutely to `−½G₁(1; Q)`, `½(1 − G₃(1; Q))` for `‖Q‖ < 1`. That
-these formal series are `−2P₁`, `1 − 2P₃` for the cone sums `P₁`, `P₃` of Theorem 103
-(`MockTheta.ZS.theorem103`, there in `Q = s²`) is the addendum's citation of v96/v201 and is not
-formalised here. The tails are over `n ↦ n + m`.
+series are shown to converge absolutely to `−½G₁(1; Q)`, `½(1 − G₃(1; Q))` for `‖Q‖ < 1`. These
+are the cone sums `P₁ = Nminus 3 1`, `P₃ = Nminus 1 1` of Theorem 103 (`MockTheta.ZS.theorem103`,
+in `ℂ[[s]]`, `Q = s²`) evaluated analytically: for `‖s²‖ < 1`, `Σ_m [s^m]P₁ · s^m` sums to
+`P₁(s²)` and likewise `P₃` (via `corollary58_b`, v197 Corollary 58). The tails are over
+`n ↦ n + m`.
 
 [formalises: v250 Theorem 275 (3)] -/
 theorem theorem275_3 (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) :
@@ -250,6 +280,11 @@ theorem theorem275_3 (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) :
     (∀ Q : ℂ, ‖Q‖ < 1 →
       HasSum (fun k ↦ ((PowerSeries.coeff k (bld_Gf 0) : ℤ) : ℂ) * Q ^ k) (bld_G1 1 Q) ∧
       HasSum (fun k ↦ ((PowerSeries.coeff k (bld_Gf 1) : ℤ) : ℂ) * Q ^ k) (bld_G3 1 Q)) ∧
+    (∀ s : ℂ, ‖s ^ 2‖ < 1 →
+      HasSum (fun m : ℕ ↦ PowerSeries.coeff m (MockTheta.ZS.Nminus 3 1 : PowerSeries ℂ) * s ^ m)
+        (bld_P1an (s ^ 2)) ∧
+      HasSum (fun m : ℕ ↦ PowerSeries.coeff m (MockTheta.ZS.Nminus 1 1 : PowerSeries ℂ) * s ^ m)
+        (bld_P3an (s ^ 2))) ∧
     Tendsto (fun t ↦ bld_P1an (bld_Q ζ t)) (𝓝[>] 0) (𝓝 (-blc_F1 ζ⁻¹ m)) ∧
     -blc_F1 ζ⁻¹ m = 2 * blc_P1 ζ m ∧
     Tendsto (fun t ↦ bld_P3an (bld_Q ζ t)) (𝓝[>] 0) (𝓝 (blc_F3 ζ⁻¹ m)) ∧
@@ -268,7 +303,7 @@ theorem theorem275_3 (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) :
     have := bld_bridge hQ (c := 0) zero_le_one
     simp only [add_zero] at this
     exact this
-  refine ⟨h1, h3, hbr, ?_, by rw [c1]; ring, ?_, c3, ?_, ?_⟩
+  refine ⟨h1, h3, hbr, fun s hs ↦ bld_hasSum_cone hs, ?_, by rw [c1]; ring, ?_, c3, ?_, ?_⟩
   · have := h1.const_mul (-(1 / 2) : ℂ)
     rw [show -(1 / 2 : ℂ) * (2 * blc_F1 ζ⁻¹ m) = -blc_F1 ζ⁻¹ m by ring] at this
     refine this.congr' ?_
