@@ -1,0 +1,81 @@
+0. the Faddeev function
+PASS Lambda: quadrature = residue sum / inversion beyond the threshold max(70/X, 0.6) (X = 8 ... 256), and the functional equation by quadrature (max err 3.7e-10)
+F1. Theorem 14 of v22 and Lemma P342 (2) by quadrature
+PASS v22 Theorem 14 reproduced: F = i P e^{-pi i a}[J - I((a-1)/b) + z^X I(a/b)], X = 8 ... 64, seven a (max rel err 3.1e-09)
+PASS Lemma P342 (2): I((a-1)/b) - z^X I(a/b) = z^X I((a+1)/b) by quadrature, each integral on the -45 degree line through its saddle, 12 cases (X = 8 ... 64, a = 0.02, 0.07, 0.12; for larger a that line for I((a+1)/b) crosses poles; max rel err 4.8e-09)
+F2. Theorem 279 (2)
+   X= 16 a=0.005 kappa=   0.04: X|rho_2| = 0.002, X|rho_+| = 1.151, X|rho_1| = 24.959 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.04
+   X= 16 a=0.010 kappa=   0.08: X|rho_2| = 0.005, X|rho_+| = 1.151, X|rho_1| = 22.998 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.04
+   X= 16 a=0.020 kappa=   0.15: X|rho_2| = 0.010, X|rho_+| = 1.150, X|rho_1| = 19.320 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.02
+   X= 16 a=0.050 kappa=   0.38: X|rho_2| = 0.025, X|rho_+| = 1.153, X|rho_1| = 10.844 (direct - via F: 0.0e+00), |rho_1|/T_dec = 0.907
+   X= 16 a=0.100 kappa=   0.76: X|rho_2| = 0.050, X|rho_+| = 1.171, X|rho_1| = 6.276 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.13
+   X= 16 a=0.150 kappa=   1.12: X|rho_2| = 0.078, X|rho_+| = 1.206, X|rho_1| = 3.090 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.17
+   X= 16 a=0.300 kappa=   2.05: X|rho_2| = 0.179, X|rho_+| = 1.432, X|rho_1| = 1.532 (direct - via F: 2.4e-12), |rho_1|/T_dec = 4.2
+   X= 16 a=0.500 kappa=   2.58: X|rho_2| = 0.167, X|rho_+| = 1.761, X|rho_1| = 1.732 (direct - via F: 2.6e-12), |rho_1|/T_dec = 19
+   X= 16 a=0.700 kappa=   2.05: X|rho_2| = 0.171, X|rho_+| = 1.367, X|rho_1| = 1.210 (direct - via F: 5.8e-13), |rho_1|/T_dec = 6.2
+   X= 16 a=0.850 kappa=   1.12: X|rho_2| = 0.143, X|rho_+| = 1.995, X|rho_1| = 1.156 (direct - via F: 5.3e-13), |rho_1|/T_dec = 1.06
+   X= 16 a=0.900 kappa=   0.76: X|rho_2| = 0.101, X|rho_+| = 2.822, X|rho_1| = 1.153 (direct - via F: 8.6e-13), |rho_1|/T_dec = 0.524
+   X= 16 a=0.950 kappa=   0.38: X|rho_2| = 0.052, X|rho_+| = 3.582, X|rho_1| = 1.151 (direct - via F: 2.4e-12), |rho_1|/T_dec = 0.25
+   X= 16 a=0.990 kappa=   0.08: X|rho_2| = 0.011, X|rho_+| = 9.292, X|rho_1| = 1.152 (direct - via F: 7.1e-12), |rho_1|/T_dec = 0.136
+   X= 32 a=0.005 kappa=   0.08: X|rho_2| = 0.002, X|rho_+| = 1.152, X|rho_1| = 45.423 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.02
+   X= 32 a=0.010 kappa=   0.15: X|rho_2| = 0.005, X|rho_+| = 1.151, X|rho_1| = 39.191 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.03
+   X= 32 a=0.020 kappa=   0.31: X|rho_2| = 0.010, X|rho_+| = 1.152, X|rho_1| = 28.508 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.02
+   X= 32 a=0.050 kappa=   0.77: X|rho_2| = 0.025, X|rho_+| = 1.157, X|rho_1| = 10.445 (direct - via F: 0.0e+00), |rho_1|/T_dec = 0.941
+   X= 32 a=0.100 kappa=   1.52: X|rho_2| = 0.051, X|rho_+| = 1.178, X|rho_1| = 1.547 (direct - via F: 0.0e+00), |rho_1|/T_dec = 0.637
+   X= 32 a=0.150 kappa=   2.25: X|rho_2| = 0.079, X|rho_+| = 1.217, X|rho_1| = 1.627 (direct - via F: 0.0e+00), |rho_1|/T_dec = 2.92
+   X= 32 a=0.300 kappa=   4.09: X|rho_2| = 0.189, X|rho_+| = 1.445, X|rho_1| = 1.455 (direct - via F: 8.6e-12), |rho_1|/T_dec = 119
+   X= 32 a=0.500 kappa=   5.17: X|rho_2| = 0.182, X|rho_+| = 1.644, X|rho_1| = 1.644 (direct - via F: 1.0e-11), |rho_1|/T_dec = 1.59e+03
+   X= 32 a=0.700 kappa=   4.09: X|rho_2| = 0.190, X|rho_+| = 1.225, X|rho_1| = 1.218 (direct - via F: 1.6e-12), |rho_1|/T_dec = 187
+   X= 32 a=0.850 kappa=   2.25: X|rho_2| = 0.149, X|rho_+| = 1.371, X|rho_1| = 1.159 (direct - via F: 4.0e-12), |rho_1|/T_dec = 5.02
+   X= 32 a=0.900 kappa=   1.52: X|rho_2| = 0.104, X|rho_+| = 0.880, X|rho_1| = 1.154 (direct - via F: 4.5e-12), |rho_1|/T_dec = 1.2
+   X= 32 a=0.950 kappa=   0.77: X|rho_2| = 0.053, X|rho_+| = 3.580, X|rho_1| = 1.152 (direct - via F: 9.4e-12), |rho_1|/T_dec = 0.269
+   X= 32 a=0.990 kappa=   0.15: X|rho_2| = 0.011, X|rho_+| = 15.692, X|rho_1| = 1.152 (direct - via F: 3.5e-11), |rho_1|/T_dec = 0.0792
+   X= 64 a=0.005 kappa=   0.15: X|rho_2| = 0.002, X|rho_+| = 1.152, X|rho_1| = 75.216 (direct - via F: 0.0e+00), |rho_1|/T_dec = 0.988
+   X= 64 a=0.010 kappa=   0.31: X|rho_2| = 0.005, X|rho_+| = 1.152, X|rho_1| = 56.085 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1
+   X= 64 a=0.020 kappa=   0.62: X|rho_2| = 0.010, X|rho_+| = 1.153, X|rho_1| = 31.181 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.03
+   X= 64 a=0.050 kappa=   1.54: X|rho_2| = 0.025, X|rho_+| = 1.158, X|rho_1| = 5.923 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.24
+   X= 64 a=0.100 kappa=   3.04: X|rho_2| = 0.051, X|rho_+| = 1.182, X|rho_1| = 0.960 (direct - via F: 0.0e+00), |rho_1|/T_dec = 4.14
+   X= 64 a=0.150 kappa=   4.49: X|rho_2| = 0.080, X|rho_+| = 1.222, X|rho_1| = 1.235 (direct - via F: 0.0e+00), |rho_1|/T_dec = 98.9
+   X= 64 a=0.300 kappa=   8.19: X|rho_2| = 0.194, X|rho_+| = 1.449, X|rho_1| = 1.449 (direct - via F: 4.8e-11), |rho_1|/T_dec = 2.14e+05
+   X= 64 a=0.500 kappa=  10.34: X|rho_2| = 0.191, X|rho_+| = 1.610, X|rho_1| = 1.610 (direct - via F: 4.2e-11), |rho_1|/T_dec = 2.4e+07
+   X= 64 a=0.700 kappa=   8.19: X|rho_2| = 0.201, X|rho_+| = 1.222, X|rho_1| = 1.222 (direct - via F: 2.7e-12), |rho_1|/T_dec = 3.37e+05
+   X= 64 a=0.850 kappa=   4.49: X|rho_2| = 0.151, X|rho_+| = 1.164, X|rho_1| = 1.160 (direct - via F: 5.9e-12), |rho_1|/T_dec = 224
+   X= 64 a=0.900 kappa=   3.04: X|rho_2| = 0.105, X|rho_+| = 1.063, X|rho_1| = 1.155 (direct - via F: 7.6e-12), |rho_1|/T_dec = 12.6
+   X= 64 a=0.950 kappa=   1.54: X|rho_2| = 0.054, X|rho_+| = 2.997, X|rho_1| = 1.152 (direct - via F: 2.8e-12), |rho_1|/T_dec = 0.625
+   X= 64 a=0.990 kappa=   0.31: X|rho_2| = 0.011, X|rho_+| = 21.537, X|rho_1| = 1.152 (direct - via F: 1.5e-10), |rho_1|/T_dec = 0.0539
+   X=128 a=0.005 kappa=   0.31: X|rho_2| = 0.002, X|rho_+| = 1.152, X|rho_1| = 112.992 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.01
+   X=128 a=0.010 kappa=   0.62: X|rho_2| = 0.005, X|rho_+| = 1.152, X|rho_1| = 60.140 (direct - via F: 0.0e+00), |rho_1|/T_dec = 0.995
+   X=128 a=0.020 kappa=   1.23: X|rho_2| = 0.010, X|rho_+| = 1.153, X|rho_1| = 18.670 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.06
+   X=128 a=0.050 kappa=   3.07: X|rho_2| = 0.025, X|rho_+| = 1.159, X|rho_1| = 1.355 (direct - via F: 0.0e+00), |rho_1|/T_dec = 3.05
+   X=128 a=0.100 kappa=   6.08: X|rho_2| = 0.051, X|rho_+| = 1.183, X|rho_1| = 1.184 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.12e+03
+   X=128 a=0.150 kappa=   8.98: X|rho_2| = 0.080, X|rho_+| = 1.225, X|rho_1| = 1.225 (direct - via F: 0.0e+00), |rho_1|/T_dec = 3.91e+05
+   X=128 a=0.300 kappa=  16.37: X|rho_2| = 0.196, X|rho_+| = 1.450, X|rho_1| = 1.450 (direct - via F: 2.7e-10), |rho_1|/T_dec = 1.38e+12
+   X=128 a=0.500 kappa=  20.68: X|rho_2| = 0.196, X|rho_+| = 1.596, X|rho_1| = 1.596 (direct - via F: 1.3e-10), |rho_1|/T_dec = 1.13e+16
+   X=128 a=0.700 kappa=  16.37: X|rho_2| = 0.207, X|rho_+| = 1.223, X|rho_1| = 1.223 (direct - via F: 1.5e-11), |rho_1|/T_dec = 2.18e+12
+   X=128 a=0.850 kappa=   8.98: X|rho_2| = 0.153, X|rho_+| = 1.160, X|rho_1| = 1.160 (direct - via F: 1.7e-11), |rho_1|/T_dec = 8.94e+05
+   X=128 a=0.900 kappa=   6.08: X|rho_2| = 0.106, X|rho_+| = 1.155, X|rho_1| = 1.155 (direct - via F: 1.8e-11), |rho_1|/T_dec = 2.76e+03
+   X=128 a=0.950 kappa=   3.07: X|rho_2| = 0.054, X|rho_+| = 1.188, X|rho_1| = 1.153 (direct - via F: 1.9e-11), |rho_1|/T_dec = 6.74
+   X=128 a=0.990 kappa=   0.62: X|rho_2| = 0.011, X|rho_+| = 22.855, X|rho_1| = 1.152 (direct - via F: 4.6e-10), |rho_1|/T_dec = 0.0499
+   X=256 a=0.005 kappa=   0.62: X|rho_2| = 0.002, X|rho_+| = 1.152, X|rho_1| = 120.422 (direct - via F: 0.0e+00), |rho_1|/T_dec = 0.997
+   X=256 a=0.010 kappa=   1.23: X|rho_2| = 0.005, X|rho_+| = 1.152, X|rho_1| = 34.733 (direct - via F: 0.0e+00), |rho_1|/T_dec = 0.985
+   X=256 a=0.020 kappa=   2.46: X|rho_2| = 0.010, X|rho_+| = 1.153, X|rho_1| = 2.147 (direct - via F: 0.0e+00), |rho_1|/T_dec = 0.714
+   X=256 a=0.050 kappa=   6.14: X|rho_2| = 0.025, X|rho_+| = 1.160, X|rho_1| = 1.159 (direct - via F: 0.0e+00), |rho_1|/T_dec = 606
+   X=256 a=0.100 kappa=  12.17: X|rho_2| = 0.051, X|rho_+| = 1.184, X|rho_1| = 1.184 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.08e+08
+   X=256 a=0.150 kappa=  17.97: X|rho_2| = 0.080, X|rho_+| = 1.226, X|rho_1| = 1.226 (direct - via F: 0.0e+00), |rho_1|/T_dec = 1.24e+13
+   X=256 a=0.300 kappa=  32.75: X|rho_2| = 0.197, X|rho_+| = 1.451, X|rho_1| = 1.451 (direct - via F: 9.4e-10), |rho_1|/T_dec = 1.15e+26
+   X=256 a=0.500 kappa=  41.35: X|rho_2| = 0.199, X|rho_+| = 1.590, X|rho_1| = 1.590 (direct - via F: 6.4e-10), |rho_1|/T_dec = 5.14e+33
+   X=256 a=0.700 kappa=  32.75: X|rho_2| = 0.210, X|rho_+| = 1.224, X|rho_1| = 1.224 (direct - via F: 1.4e-10), |rho_1|/T_dec = 1.82e+26
+   X=256 a=0.850 kappa=  17.97: X|rho_2| = 0.153, X|rho_+| = 1.161, X|rho_1| = 1.161 (direct - via F: 9.4e-11), |rho_1|/T_dec = 2.84e+13
+   X=256 a=0.900 kappa=  12.17: X|rho_2| = 0.106, X|rho_+| = 1.155, X|rho_1| = 1.155 (direct - via F: 9.1e-11), |rho_1|/T_dec = 2.66e+08
+   X=256 a=0.950 kappa=   6.14: X|rho_2| = 0.054, X|rho_+| = 1.152, X|rho_1| = 1.153 (direct - via F: 9.2e-11), |rho_1|/T_dec = 1.56e+03
+   X=256 a=0.990 kappa=   1.23: X|rho_2| = 0.011, X|rho_+| = 13.003, X|rho_1| = 1.152 (direct - via F: 4.2e-10), |rho_1|/T_dec = 0.0855
+PASS Theorem 279 (2): max X|rho_2| = 0.210 (all a), max X|rho_+| = 1.226 (a <= 0.15, where rho_+ is the theorem's quantity), max X|rho_1| = 3.090 (a >= 0.15), X <= 256; rho_1 from I((a-1)/b) directly (a >= 0.3) agrees with F - E_J - E_dec (X x diff <= 9.4e-10)
+   a = 0.020, X(a) = 72: X|rho_1| = 28.09, 1.3/Vol = 21.51, |rho_1| = 0.390
+   a = 0.010, X(a) = 144: X|rho_1| = 58.83, 1.3/Vol = 43.00, |rho_1| = 0.409
+   a = 0.005, X(a) = 288: X|rho_1| = 115.76, 1.3/Vol = 85.99, |rho_1| = 0.402
+PASS Theorem 279 (2): X(a)|rho_1(a, X(a))| >= 1.3/Vol(a), growing as a -> 0
+F3. Theorem 279 Step 2: the bounds (L2) and the local expansion on the -45 degree lines
+   max over the lines of log(|e^{Q/t}/Phi_b|/|e^{V_eff/t}|) - 0.08|s| (left half): 0.001; on the right half: 0.005; max |beta|/|t| for |s| <= 0.2: 0.150
+PASS Theorem 279 Step 2: (L2) with bounded constants on both halves, and |beta| <= C_2 |t| near the saddle (X = 64, 256, 1024)
+
+6 of 6 checks passed in 69.3 s
