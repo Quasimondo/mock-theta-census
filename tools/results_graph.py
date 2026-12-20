@@ -295,7 +295,7 @@ for v, raw in fulltext.items():
 SOFT = ('verified', 'derivation', 'heuristic', 'conjecture', 'stated')
 proves = {(a, b) for a, b in proves if nodes[a]['kind'] not in ('Observation', 'Conjecture')
           and (nodes[b]['kind'] in ('Observation', 'Conjecture') or nodes[b]['status'] in SOFT)}
-for a, b in proves:
+for a, b in sorted(proves, key=lambda e: (str(e[0]), str(e[1]))):   # sorted: a set's order varies between runs
     edges.discard((a, b)); guesses.discard((a, b))
     nodes[a].setdefault('proves', []).append(b); nodes[b].setdefault('provedBy', []).append(a)
 for a, b in edges:
@@ -515,6 +515,14 @@ out = dict(lean=lean_info, novelty=novelty, openq=openq, drafts=draft_info, buil
            addenda={v: titles[v] for v in titles}, topics=[t[2] for t in TOPICS], nodes=[nodes[i] for i in order])
 for n in out['nodes']:
     n['deps'] = sorted(set(n['deps']), key=order.index); n['guess'] = sorted(set(n['guess']), key=order.index); n.pop('_from_summary', None)
+# keep the old time stamp when nothing else changed, so that regenerating does not change the file (and two
+# instances regenerating in turn do not conflict over it)
+try:
+    _prev = json.load(open('docs/results-graph.json', encoding='utf-8'))
+    if {k: v for k, v in _prev.items() if k != 'built'} == json.loads(json.dumps({k: v for k, v in out.items() if k != 'built'}, ensure_ascii=False)):
+        out['built'] = _prev.get('built', out['built'])
+except (OSError, ValueError):
+    pass
 json.dump(out, open('docs/results-graph.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 from collections import Counter
 print(len(out['nodes']), 'results,', len(edges), 'references (', len(guesses), 'resolved by guess ),', len(proves), 'upgrades,',
