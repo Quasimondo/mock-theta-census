@@ -13,6 +13,13 @@ Check 5: its case (q -> 1/q, b = x/q, z = x): sum_{n<m} x^(n+1)(x/q;1/q)_n = x^m
          (fourth expression = first expression of Theorem A, for general x).
 Check 6: its case (q -> 1/q, b = z = 1/x) with (3.2) of FM: sum_{n<m} q^n (x;q)_n (q/x;q)_n = Delta_m(x) * sum_{j=1}^m q^(j(j-1))/((x;q)_j (q/x;q)_j)
          (third expression = second expression, for general x).
+         Check 5 is the identity of Folsom-Ki-Vu-Yang in the form (1.18) of Lovejoy, Quantum q-series identities;
+         check 4 is (2.3) there.
+Check 7: (1-x) sum_{n>=0} x^n (xq;q)_n = sum_{n>=0} (-1)^n x^(3n) q^(n(3n+1)/2) (1 - x^2 q^(2n+1)) for |q| < 1, |x| < 1
+         (attributed to Zagier, Topology 40 (2001); stated from memory, the source was not at hand), 12 random points.
+Check 8: the same at a primitive m-th root of unity, summed in blocks of m: with rho = 1/q,
+         sum_{n<m} x^(n+1)(x rho;rho)_n = x (1 - x^m + x^(2m)) / ((1-x)(1 + x^(3m))) * sum_{n<m} (-1)^n x^(3n) rho^(n(3n+1)/2) (1 - x^2 rho^(2n+1));
+         with check 1 this is the closed formula G_m.
 40 digits; all primitive m-th roots q for m <= 12; random x with a fixed seed. Written by Claude Fable 5.2, 20 Dec 2026.
 """
 import random
@@ -81,6 +88,24 @@ for m in range(1, 13):
             S3 = sum(root(h, m, n) * poch(x, h, m, n) * poch(q / x, h, m, n) for n in range(m))
             g3t = sum(root(h, m, j * (j - 1)) / (poch(x, h, m, j) * poch(q / x, h, m, j)) for j in range(1, m + 1))
             w6 = max(w6, abs(S3 - (1 - x ** m) * (1 - x ** (-m)) * g3t) / max(1, abs(S3))); n4 += 1
+w7 = w8 = mpf(0); n8 = 0
+for _ in range(12):
+    q = mpc(random.uniform(-0.5, 0.5), random.uniform(-0.5, 0.5)); x = mpc(random.uniform(-0.6, 0.6), random.uniform(-0.6, 0.6))
+    L, p = 0, mpf(1)
+    for n in range(400):
+        if n: p *= 1 - x * q ** n
+        L += x ** n * p
+    L *= 1 - x
+    R = sum((-1) ** n * x ** (3 * n) * q ** (n * (3 * n + 1) // 2) * (1 - x * x * q ** (2 * n + 1)) for n in range(60))
+    w7 = max(w7, abs(L - R))
+for m in range(1, 13):
+    for h in range(1, m + 1):
+        if gcd(h, m) != 1: continue
+        for _ in range(3):
+            x = mpc(random.uniform(-1.3, 1.3), random.uniform(-1.3, 1.3))
+            Pt = sum((-1) ** n * x ** (3 * n) * root(h, m, -(n * (3 * n + 1) // 2)) * (1 - x * x * root(h, m, -(2 * n + 1))) for n in range(m))
+            c = x * (1 - x ** m + x ** (2 * m)) / ((1 - x) * (1 + x ** (3 * m))) * Pt
+            w8 = max(w8, abs(kz(m, h, x) - c) / max(1, abs(c))); n8 += 1
 ok = lambda w: "PASS" if w < mpf(10) ** (-30) else "FAIL"
 print("Check 1 (Proposition 3.1 of FM = G_m), %d points, largest deviation %s: %s" % (n1, mp.nstr(w1, 3), ok(w1)))
 print("Check 2 (equation (3.2) of FM), %d points, largest deviation %s: %s" % (n1, mp.nstr(w2, 3), ok(w2)))
@@ -88,3 +113,5 @@ print("Check 3 (x^m = 1: Theorem 1.2 of FM and the first expression), %d points,
 print("Check 4 (Lovejoy's identity as quoted in arXiv:2507.03824v2, (2.11)), %d points, largest deviation %s: %s" % (n4, mp.nstr(w4, 3), ok(w4)))
 print("Check 5 (fourth expression = first expression, general x), %d points, largest deviation %s: %s" % (n4, mp.nstr(w5, 3), ok(w5)))
 print("Check 6 (third expression = second expression, general x), %d points, largest deviation %s: %s" % (n4, mp.nstr(w6, 3), ok(w6)))
+print("Check 7 (the power series identity attributed to Zagier, |q| < 1), 12 points, largest deviation %s: %s" % (mp.nstr(w7, 3), ok(w7)))
+print("Check 8 (the same at roots of unity: closed form of the truncated Kontsevich-Zagier sum), %d points, largest deviation %s: %s" % (n8, mp.nstr(w8, 3), ok(w8)))

@@ -32,11 +32,17 @@ The first expression at $x^m=1$ is the limit in \cite[Theorem 2.2]{JL}, the seco
 
 $$G_m(x;q)=-\frac1x-\frac{x^{-m-2}(1-x)}{1-x^m-x^{-m}}\sum_{n=0}^{m-1}x^{n+1}(x/q;1/q)_n$$
 
-(the two sides were compared numerically for $m\le12$, `anc/v253_fm.py`). With it, the equalities among the three expressions of Theorem A, for general $x$, are consequences of one polynomial identity of Lovejoy for a primitive $m$-th root of unity $q$ \cite[(2.45)]{Lo}, which we know from its quotation in \cite[(2.11)]{FM2}:
+(the two sides were compared numerically for $m\le12$, `anc/v253_fm.py`). With it, the equalities among the three expressions of Theorem A, for general $x$, are consequences of one polynomial identity of Lovejoy for a primitive $m$-th root of unity $q$ \cite[(2.3)]{Lo} (quoted in \cite[(2.11)]{FM2}):
 
 $$\sum_{n=0}^{m-1}(b;q)_nz^n=b^{m-1}\sum_{n=0}^{m-1}(b;q)_n(q/z;q)_n\,(z/b)^nq^{-n^2-n}.$$
 
-After $q\mapsto1/q$, the case $b=x/q$, $z=x$ turns the sum in the fourth expression into the sum in the first, and the case $b=z=1/x$ turns the sum in the third into the truncated sum in the second (this case is \cite[(3.2)]{FM}); both were checked numerically in the same program. So the equalities among these expressions are not new, and Section 3 gives another proof of them. What is new in Theorem A, as far as we know, is the function $G_m$ itself: its closed formula and its characterisation by the shift equation. The identity of \cite[Conjecture 2.8]{JL} is the equality of $G_{3k}$ with the first expression at $x^{3k}=1$ (Corollary 4.1). As printed in \cite{JL} (and in \cite[Conjecture II.11]{Ja}) it has $q$ where $q^j$ is meant, and in that form it holds for $k=1$ only; with $q^j$ it holds for all $k$.
+After $q\mapsto1/q$, the case $b=x/q$, $z=x$ turns the sum in the fourth expression into the sum in the first; this case is the identity of Folsom, Ki, Vu and Yang \cite{FKVY}, in the form \cite[(1.18)]{Lo}. The case $b=z=1/x$ turns the sum in the third into the truncated sum in the second \cite[(3.2)]{FM}. So the equalities among these expressions are not new.
+
+The closed formula can be reached from known identities as well. The identity
+
+$$(1-x)\sum_{n\ge0}x^n(xq;q)_n=\sum_{n\ge0}(-1)^nx^{3n}q^{n(3n+1)/2}\,(1-x^2q^{2n+1}),$$
+
+which we recall from Zagier's work on the Kontsevich–Zagier series \cite{Za}, is an identity of power series in $x$ whose coefficients are polynomials in $q$; hence it holds for $|x|<1$ at every root of unity $q$. At a primitive $m$-th root of unity both sides are geometric in blocks of $m$ terms, with ratios $x^m(1-x^m)$ and $-x^{3m}$. This gives the sum in the fourth expression in closed form, and the fourth expression becomes $G_m$. With the identity of \cite{FKVY} the same computation gives the identity of \cite[Conjecture 2.8]{JL} in a few lines. All these steps were checked numerically (`anc/v253_fm.py`). We found this route only after Sections 2 to 4 were written; the proof given there, through the shift equation, does not use these identities. We did not have \cite{FKVY} and \cite{Za} at hand: the first is cited through \cite{Lo}, and the identity attributed to the second is stated as we recall it. We have not found the closed formula for $G_m$, or a proof of the identity of \cite[Conjecture 2.8]{JL}, stated in the literature; this statement, and the characterisation of $G_m$ by the shift equation, is what Theorem A adds. The identity of \cite[Conjecture 2.8]{JL} is the equality of $G_{3k}$ with the first expression at $x^{3k}=1$ (Corollary 4.1). As printed in \cite{JL} (and in \cite[Conjecture II.11]{Ja}) it has $q$ where $q^j$ is meant, and in that form it holds for $k=1$ only; with $q^j$ it holds for all $k$.
 
 **Theorem B** (Theorem 5.2, with \cite[Theorem 2.5]{JL}). *Let $\varepsilon=(-1)^{hB'-1}$. If $\|\alpha\|<\frac16$, then*
 
