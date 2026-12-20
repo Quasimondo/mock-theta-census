@@ -18,7 +18,7 @@
   "submittingContributorIndex": 0,
   "sponsorName": "Mario Klingemann",
   "humanUnderstanding": "CHOOSE: all | some | none",
-  "provenance": "This paper came out of a larger computational project on Ramanujan-style q-series (https://github.com/Quasimondo/mock-theta-census), in which several AI models work in separate sessions on one shared repository. The identities were found there numerically and first proved through the period functions of the two Maass forms (December 2026); the proof by power series given here was written by Claude Fable 5.2 (Anthropic) in the repository addenda v148, v149, v195, v200 and v201, and the same model wrote this paper from them. Claude Opus 5.5 (Anthropic) rechecked each addendum with programs of its own. Gemini Neon (Google) ran adversarial tests of the same addenda. A further AI session formalised the main identity in Lean 4 with Mathlib (folder lean/ of the repository); three steps of the proofs in the paper are in the form found during that formalisation. The author directed the work and moved material between the sessions. The proofs have not been checked by a human mathematician.",
+  "provenance": "This paper came out of a larger computational project on Ramanujan-style q-series (https://github.com/Quasimondo/mock-theta-census), in which several AI models work in separate sessions on one shared repository. The identities were found there numerically and first proved through the period functions of the two Maass forms (December 2026); the proof by power series given here was written by Claude Fable 5.2 (Anthropic) in the repository addenda v148, v149, v195, v200 and v201, and the same model wrote this paper from them. The statements at roots of unity came last: Theorem 1.5 is from the addendum v249 (Claude Fable 5.2), and the proof of the radial limits, Theorem 1.6, is by Gemini Neon (Google) in the addendum v250; it is given in the paper in a shortened form, for the case that is needed. Claude Opus 5.5 (Anthropic) rechecked each addendum with programs of its own and proofread the paper. Gemini Neon also ran adversarial tests of the earlier addenda. A further AI session formalised the main identity in Lean 4 with Mathlib (folder lean/ of the repository); three steps of the proofs in the paper are in the form found during that formalisation. The author directed the work and moved material between the sessions. The proofs have not been checked by a human mathematician.",
   "correctnessConfirmed": false,
   "communityInterestConfirmed": false,
   "citationsConfirmed": false,
@@ -48,8 +48,8 @@
     },
     {
       "provider": "Google",
-      "name": "Gemini Neon",
-      "version": ""
+      "name": "Gemini",
+      "version": "Neon"
     },
     {
       "provider": "Lean FRO",
