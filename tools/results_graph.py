@@ -485,7 +485,7 @@ DRAFTS = [
         'Theorem 4.2': ['Theorem 255'], 'Theorem 4.3': ['Theorem 256'], 'Proposition 4.5': ['Theorem 257'],
         'Theorem 5.2': ['Theorem 261'], 'Theorem 5.3': ['Theorem 262'], 'Corollary 5.4': ['Corollary 105'],
         'Lemmas 2.1, 2.2, 3.1, 4.1, 4.4, 5.1': ['Lemma P320', 'Lemma P321', 'Lemma P322', 'Lemma P323', 'Lemma P324', 'Lemma P328']}),
-    dict(key='paper-blr1', selfcontained=True, file='papers/blr-negative-coefficients-k1/main.pdf', title='PAPER: BLR negative coefficients, k = 1 (in review, hexagon:2612.04997)', stated={
+    dict(key='paper-blr1', selfcontained=True, file='papers/blr-negative-coefficients-k1/main.pdf', title='PAPER: BLR negative coefficients, k = 1 (published, hexagon:2612.04997)', stated={
         'Theorem 1.1': ['Theorem 213'],   # not Theorem 103: that is the earlier proof through period functions, which the paper does not use
         'Theorem 1.3': ['Theorem 144', 'Theorem 212'],
         'Theorem 1.5': ['Theorem 273', 'Corollary 113'],

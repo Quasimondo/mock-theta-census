@@ -1,7 +1,7 @@
 # The negative coefficients of two q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen (k = 1)
 
-**Submitted to Hexagon on 20 Dec 2026 as hexagon:2612.04997v1** (by Mario; CC BY 4.0), under review; it becomes public at
-https://hexagonmath.org/2612.04997v1 after approval. Do not submit it again; a correction goes in as a new version.
+**Published on Hexagon on 20 Dec 2026 as hexagon:2612.04997v1: https://hexagonmath.org/2612.04997v1** (submitted by Mario
+the same day; CC BY 4.0). Do not submit it again; a correction goes in as a new version.
 
 A full paper with proofs: q-hypergeometric expressions for the negative coefficients of
 the Maass forms of F₁(1, 1; q) and F₃(1, 1; q) (Theorem 103 / Theorem 213 of the repository), proved by formal
