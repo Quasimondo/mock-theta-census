@@ -20,3 +20,5 @@ Rogers–Szegő polynomials), Remark 9.1. The concordance of labels is in Sectio
 
 After a change of `main.tex`: compile twice with pdflatex, copy the PDF here, and rebuild the ZIP
 (`main.tex` and every file of `anc/`, with `main.tex` at the top level).
+
+Proofread by Claude Opus on 20 Dec 2026 (brief in `docs/psi-star-handoff.md`, "BRIEF FOR OPUS"): findings and the one change (Remark 9.4, question (4) removed) in `proofread.md`.
