@@ -90,6 +90,12 @@
      "line": 214,
      "scope": "**Proposition C2 (i)** (v29): for `B = F + G`, the Casoratian of `B` equals that of `G`, `B·σF − σB·F = G·σF − σG·F`."
     }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii",
+    "iv"
    ]
   },
   {
@@ -320,6 +326,11 @@
      "line": 305,
      "scope": "**Theorem 31 (b)** (v41): `G(i·r^J)·G(−i·r^{J+1}) + G(i·r^{J+1})·G(−i·r^J) = 2` for every `J ≥ 0` (here for every `i ∈ K`; the identity does not use `i² = −1`)."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -634,6 +645,12 @@
      "line": 281,
      "scope": "**Theorem 72 (b)** for `ν` (v76): `L(ν)_i = ν_i − ν_{i+1} + q^{i+1}ν_{i+2} = 0` for every `i ∈ ℤ`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
    ]
   },
   {
@@ -1334,6 +1351,11 @@
      "line": 80,
      "scope": "**Corollary 28** (v153). For every `k ≥ 2`, Observation M15 of v105 holds for all `2k(k+1)` series `A_α(k, ℓ)`, `B_α(k, ℓ)`, and Observation M30 (a), (b) of v144 holds for every component: (a) `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(2k+3−2r, β)}` for `1 ≤ r ≤ k + 1`; (b) the collapsed forms `Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r]` and `−Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]` are the right sides of Observation M15."
     }
+   ],
+   "parts_stated": [
+    "c",
+    "a",
+    "b"
    ]
   },
   {
@@ -1427,6 +1449,11 @@
      "line": 696,
      "scope": "**Corollary 23 (a)** (v146), the parts for `R_{k,ℓ}` and the rules of `B_α` and `A_α`: `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}·𝔐_ρ`, `rule(B_α) = Σ_ρ C_{ℓ,ρ}·𝔐_ρ[ψ_r]`, `rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -1485,6 +1512,11 @@
      "line": 669,
      "scope": "**Lemmas P121 and P122** (v146) together: the path sum of the strip `[1, w+1]` over the paths with `R′ + 1` factors is `t^{R′σ + R′(R′−1)/2}` times the sum over the paths of `[1, w]` with the number of their cuttings into `R′ + 1` blocks."
     }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
    ]
   },
   {
@@ -1547,7 +1579,7 @@
    "v": 148,
    "kind": "Lemma",
    "label": "P123",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
     "ii": "proved"
@@ -1569,6 +1601,10 @@
      "line": 367,
      "scope": "**Lemma P123 (ii)** (v148): `θ_N = CT[Θ(z)E(z)z^N] = τ(N) − τ(N − 2)` for every integer `N`, and `θ_{−N} = θ_N`."
     }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
    ]
   },
   {
@@ -1589,6 +1625,10 @@
      "line": 177,
      "scope": "**Lemma P124 (i)** (v148): `γ₁ = 1`, `γ₂ = 2`, `γ_{n+2} = Qⁿγ_n + 2`."
     }
+   ],
+   "parts_stated": [
+    "ii",
+    "i"
    ]
   },
   {
@@ -1645,6 +1685,11 @@
      "line": 221,
      "scope": "**Lemma P126 (ii)** (v149), `j ≥ 0`: `CT[Θ(z)H_m(z)z^{m+2j}] = (−1)ʲQ^{j(j−1)/2}e_{m,j}`."
     }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
    ]
   },
   {
@@ -1711,6 +1756,10 @@
      "line": 338,
      "scope": "**Lemma P128 (ii)** (v149): with `G_i = Σ_{κ≤i} [i; κ](−1)^{i−κ}Q^{(i−κ)(i−κ+1)/2}ỹ_κ`, `G_i = Σ_{l≥0} x_{i+l}/(Q)_l`."
     }
+   ],
+   "parts_stated": [
+    "ii",
+    "i"
    ]
   },
   {
@@ -1859,6 +1908,12 @@
      "line": 153,
      "scope": "**Lemma P135 (iv)** (v151), the bound: `ord Y_κ(r, ρ) ≥ (κ − |r| − 5k − 2)/2` in `Q`."
     }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii",
+    "iv"
    ]
   },
   {
@@ -2664,6 +2719,11 @@
      "line": 252,
      "scope": "**Lemma P194 (c)** of v190."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -2747,6 +2807,12 @@
      "line": 137,
      "scope": "**Lemma P207 (ii)** (v195) at `j = −κ − 1`, the form the proof of Theorem 213 uses: `A′_{−κ−2} = A′_{−κ−1} + Q^κ·A′_{−κ} − 2` for every `κ ≥ 0`. By summation by parts and Euler's `Σ_N Q^N/(Q)_N = 1/(Q)∞`, as in v195 (Lemma P203 there)."
     }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii",
+    "iv"
    ]
   },
   {
@@ -2774,7 +2840,7 @@
    "v": 196,
    "kind": "Lemma",
    "label": "P208",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
     "ii": "proved"
@@ -2796,6 +2862,10 @@
      "line": 194,
      "scope": "**Lemma P208 (ii)** (v196), in base `Q²` and with `d_k = c_{k+1}Q^{2k(k+1)}`: `Σ_{N≥1} (Q^{2N+2}; Q²)∞·Σ_{k<N} d_k·Q^{2(k+1)(N−k)} = Σ_{n≥0} Q^{2n+2}(Q²; Q²)_n·Σ_{k≤n} d_k[n; k]_{Q²}` for every sequence `d` (over `N = m + 1`)."
     }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
    ]
   },
   {
@@ -2825,6 +2895,11 @@
      "line": 268,
      "scope": "**Lemma P209 (iii)** (v196), with the even case (Lemma P204 of v195 in base `Q²`, through Lemma P209 (ii)) proved in the same way: `−𝒜_{−κ} = κ − 2𝔇(Q²) + O(Q^{κ−1})` for every `κ ≥ 1` (for odd `κ` this is `𝒜_{−κ} = −κ + 2𝔇(Q²) + O(Q^{κ−1})`, that is (iii))."
     }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii"
    ]
   },
   {
@@ -4336,7 +4411,7 @@
    "v": 210,
    "kind": "Corollary",
    "label": "73",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
@@ -4415,6 +4490,11 @@
      "line": 64,
      "scope": "**Corollary 73 (c)** of v210 for `OE(n)`: `OE(n) = M_{J(n)}(n) + (−1)ⁿ(V/(6π²))^{1/4}n^{−3/4}e^{√(Vn)}[cos(√(Vn) + 3π/8) + O(n^{−1/2})]`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -4518,6 +4598,11 @@
      "line": 77,
      "scope": "**Lemma P240 (b), (c)** of v210: the inverse `u(𝗌)` (`Hyp240`), certified in ball arithmetic."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -4525,7 +4610,7 @@
    "v": 210,
    "kind": "Lemma",
    "label": "P241",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved"
@@ -4547,6 +4632,10 @@
      "line": 49,
      "scope": "**Lemma P241 (b)** of v210, for the function `u` of Lemma P240, with `|u₁ − (0.53995962 + 0.43208402i)| < 10⁻⁸`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
@@ -4554,7 +4643,7 @@
    "v": 210,
    "kind": "Lemma",
    "label": "P242",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved"
@@ -4576,6 +4665,10 @@
      "line": 1692,
      "scope": "**Lemma P242 (a)** of v210, from the hypothesis `Hyp240`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
@@ -4583,7 +4676,7 @@
    "v": 210,
    "kind": "Lemma",
    "label": "P243",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved"
@@ -4605,6 +4698,10 @@
      "line": 1259,
      "scope": "**Lemma P243 (b)** of v210, from the hypotheses `Hyp240`, `Hyp241b`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
@@ -4643,6 +4740,10 @@
      "line": 897,
      "scope": "**Lemma P246 (b)** of v211, a soft form: the constants are not explicit."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
@@ -4650,7 +4751,7 @@
    "v": 211,
    "kind": "Lemma",
    "label": "P247",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved"
@@ -4672,6 +4773,10 @@
      "line": 1106,
      "scope": "**Lemma P247 (b)** of v211, a soft form."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
@@ -4809,6 +4914,11 @@
      "line": 339,
      "scope": "**Corollary 75**: the coefficients `a_j` (Lemma P192 (b), `aP`) and `b_j` (Lemma P192 (a), `bP`) of the proved expansions are the coefficients of the note, `α_j = 2^j·a_j(½, ¼; (√5 − 1)/2)` and `β_j = 2^j·a_j(½, ¼; e^{−2πi/3})`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -4884,6 +4994,10 @@
      "line": 347,
      "scope": "**Lemma P252 (b)** for `A = ½`, `B = ¼`: for `0 < w₀ < 1`, `s = w₀e^L` and `y = (1 − w₀)/w₀`, `g_s(h/2) = e^{Ψ*/h}·K·(Σ_{j<J} a_j(½, ¼; y)h^j + O(h^J))` as `h → 0+`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
@@ -4927,7 +5041,7 @@
    "v": 215,
    "kind": "Lemma",
    "label": "P256",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
@@ -4967,6 +5081,12 @@
      "line": 296,
      "scope": "**Lemma P256 (d)**: `G_{c̄}(τ̄) = conj G_c(τ)`; `z̄³ = −z` and `−z̄³ = z`, so `G_{z³}(τ) = conj G_{−z}(τ̄)` and `G_{−z³}(τ) = conj G_z(τ̄)`; and `𝒪(−i·e^{−τ}) = conj 𝒪(i·e^{−τ̄})`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
    ]
   },
   {
@@ -4974,7 +5094,7 @@
    "v": 216,
    "kind": "Lemma",
    "label": "P261",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
@@ -5014,6 +5134,12 @@
      "line": 188,
      "scope": "**Lemma P261 (d)**: `G^{ξ̄}_{c̄}(τ̄) = conj G^ξ_c(τ)`, and `𝒪(ζ̄·e^{−τ}) = conj 𝒪(ζ·e^{−τ̄})`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
    ]
   },
   {
@@ -5061,6 +5187,11 @@
      "line": 96,
      "scope": "**Lemma P284 (c)**: for `|q| < 1`, `G(−1; −q) = ½(1 − i)·G(i; q) + ½(1 + i)·G(−i; q)` and `𝒪(−q) = ½(1 + i)·G(i; q) + ½(1 − i)·G(−i; q)`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -5086,7 +5217,7 @@
    "v": 239,
    "kind": "Lemma",
    "label": "P320",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved"
@@ -5116,6 +5247,10 @@
      "line": 304,
      "scope": "**Lemma P320 (b)** at `a = 0` (`Q = x`), in every commutative ring: for `M < m ≤ 2M` the coefficient of `z^m` in `Q_M(z) G(z)` is `0`, and for `m = M + 1 + n ≥ 2M + 1` it is `x^{M(M+1)} (x; x)_{n+1} (x^{n+1−M}; x)_M`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
@@ -5123,7 +5258,7 @@
    "v": 239,
    "kind": "Lemma",
    "label": "P321",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
@@ -5170,6 +5305,11 @@
      "line": 376,
      "scope": "**Lemma P321 (a)** of v239 at `δ = 2`, `a = −qˢ` (`s ≥ 2`): for odd `d`, `Φ_d^N` divides `A_{M,k}` and `B_{M,k}` in `ℤ[X]` (`Q = X²`, `b = −X^{s−2}`, `z_i = X^{2i+1}`) for `N ≤ ν_d(k) = ⌊(2k + d − 1)/(2d)⌋` and `N ≤ ⌊(M+1)/d⌋ + ⌊M/d⌋`."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -5177,7 +5317,7 @@
    "v": 239,
    "kind": "Lemma",
    "label": "P322",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved"
@@ -5200,13 +5340,33 @@
      "scope": "**Lemma P322 (a)** of v239: at `Q = q²`, `a = −qˢ`, `deg p_m ≤ 4M² + 2(s−1)M − m(m+s−1)`."
     },
     {
+     "name": "MockTheta.V239.g0_dvd_eA",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMaassWindow.lean",
+     "line": 201,
+     "scope": "**Lemma P322 (b)** of v239: the window divisor `g_M^{(0)}` divides every denominator coefficient `e_j` (`j ≤ M`) of the Padé approximant at `Q = X²`, `a = −Xˢ`."
+    },
+    {
+     "name": "MockTheta.V239.g0_dvd_pA",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMaassWindow.lean",
+     "line": 211,
+     "scope": "**Lemma P322 (b)** of v239: the window divisor `g_M^{(0)}` divides every numerator coefficient `p_m` (`m ≤ M`) of the Padé approximant at `Q = X²`, `a = −Xˢ`."
+    },
+    {
      "name": "MockTheta.V239.g0_dvd_AA_BA",
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/IrrMaassWindow.lean",
-     "line": 216,
+     "line": 224,
      "scope": "**Lemma P322 (b)** of v239: the window divisor `g_M^{(0)}` divides `A_{M,M}` and `B_{M,M}` in `ℤ[X]` (`Q = X²`, `a = −Xˢ`, `z_M = X^{2M+1}`)."
     }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {

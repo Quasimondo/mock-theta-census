@@ -194,12 +194,20 @@ lemma natDegree_g0 (s M : ℕ) : (g0 s M).natDegree =
   refine sum_congr rfl fun p _ ↦ ?_
   rw [natDegree_pow, natDegree_cyclotomic]
 
+/-- **Lemma P322 (b)** of v239: the window divisor `g_M^{(0)}` divides every denominator
+coefficient `e_j` (`j ≤ M`) of the Padé approximant at `Q = X²`, `a = −Xˢ`.
+
+[formalises: v239 Lemma P322 (b)] -/
 theorem g0_dvd_eA {s M j : ℕ} (hs : s = 3 ∨ s = 4) (hj : j ≤ M) :
     g0 s M ∣ eA ((X : ℤ[X]) ^ 2) (-(X ^ s)) M j :=
   g0_dvd_of fun p hp ↦ by
     obtain ⟨h1, h2⟩ := mem_filter.1 hp
     exact cyc_pow_dvd_eA hs hj (mem_Icc.1 h1).1 h2
 
+/-- **Lemma P322 (b)** of v239: the window divisor `g_M^{(0)}` divides every numerator
+coefficient `p_m` (`m ≤ M`) of the Padé approximant at `Q = X²`, `a = −Xˢ`.
+
+[formalises: v239 Lemma P322 (b)] -/
 theorem g0_dvd_pA {s M m : ℕ} (hs : s = 3 ∨ s = 4) (hm : m ≤ M) :
     g0 s M ∣ pA ((X : ℤ[X]) ^ 2) (-(X ^ s)) M m :=
   g0_dvd_of fun p hp ↦ by

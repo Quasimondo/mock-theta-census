@@ -18,6 +18,9 @@ Quot.sound), "sorry" if the proof depends on `sorry` anywhere underneath, and "o
 
 Per result, `status` is
   "proved"   a declaration tagged with the whole statement is proved;
+  "proved"   or: every part that the statement in the addendum lists, (a), (b), ... or (i), (ii), ...,
+             has a proved declaration tagged with exactly that part (`parts_stated` lists them; a tag
+             with a qualified part such as "b, for ν" does not count as the whole part);
   "partial"  only parts are tagged, and at least one of them is proved (`parts` says which);
   "stated"   tagged declarations exist, but none is proved (statements with `sorry`).
 
@@ -101,6 +104,29 @@ def verdict(ax):
     if "sorryAx" in ax: return "sorry"
     return "proved" if set(ax) <= STANDARD else "other axioms"
 
+KINDS = "Theorem|Lemma|Proposition|Corollary|Observation|Conjecture"
+PART_MARK = re.compile(r"(?:^|\n|\*\*|[.;:])[ \t]*(?:[-*][ \t]+)?\(([a-h]|[ivx]+)\)\s")
+STATEMENT_END = re.compile(r"^\s*(\*Proof|\*\*(" + KINDS + r")\s|---|#)")
+
+def stated_parts(v, kind, label):
+    """The top-level parts (a), (b), ... (else (i), (ii), ...) of the statement in docs/addendum-vN.md, in order:
+    markers at the start of a line, right after the bold header, or after '.', ';' or ':'; the statement ends
+    at '*Proof', the next result, '---' or a heading. None if the addendum or the header is not found."""
+    path = os.path.join(ROOT, "docs", f"addendum-v{v}.md")
+    if not os.path.exists(path): return None
+    lines = open(path, encoding="utf-8").read().split("\n")
+    hdr = re.compile(r"^\s*\*\*" + re.escape(kind) + r"\s+" + re.escape(label) + r"(?=[\s.:(*])")
+    start = next((i for i, l in enumerate(lines) if hdr.match(l)), None)
+    if start is None: return None
+    block = [lines[start]]
+    for l in lines[start + 1:]:
+        if STATEMENT_END.match(l): break
+        block.append(l)
+    found = PART_MARK.findall("\n".join(block))
+    letters = [f for f in found if re.fullmatch("[a-h]", f)]
+    parts = letters or [f for f in found if re.fullmatch("[ivx]+", f)]
+    return list(dict.fromkeys(parts))
+
 def viewer_ids():
     path = os.path.join(ROOT, "docs", "results-graph.json")
     try: nodes = json.load(open(path, encoding="utf-8"))["nodes"]
@@ -126,13 +152,17 @@ def main():
     out = []
     for key in sorted(results):
         r = results[key]
+        stated = None
         if "proved" in r["whole"]: st = "proved"
-        elif "proved" in r["parts"].values(): st = "partial"
+        elif "proved" in r["parts"].values():
+            stated = stated_parts(r["v"], r["kind"], r["label"])
+            st = "proved" if stated and all(r["parts"].get(x) == "proved" for x in stated) else "partial"
         else: st = "stated"
         rid = ids.get((r["kind"], r["label"], r["v"])) if ids is not None else None
         if rid is None: rid = f"{r['kind']} {r['label']}"; unresolved = True
         else: unresolved = False
         item = dict(id=rid, v=r["v"], kind=r["kind"], label=r["label"], status=st, parts=dict(sorted(r["parts"].items())), decls=r["decls"])
+        if stated: item["parts_stated"] = stated
         if unresolved: item["id_unresolved"] = True
         out.append(item)
     toolchain = open(os.path.join(LEAN, "lean-toolchain")).read().strip()
