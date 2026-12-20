@@ -231,3 +231,4 @@ public import MockTheta.IrrV243MaassDiv
 public import MockTheta.IrrV243MaassReal
 public import MockTheta.IrrV243MaassThm
 public import MockTheta.IrrV243MaassNeg
+public import MockTheta.BlrRoots
