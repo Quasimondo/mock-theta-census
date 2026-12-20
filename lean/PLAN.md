@@ -456,9 +456,12 @@ Each stage uses only what the earlier stages provide.
    v240 (the Hexagon paper, §4): Theorem 257, `μ(W₂(1/b)), μ(L(1/b)) ≤ 18π²/(7(π² − 6))` for
    `b ≥ 2` (`MockTheta/IrrMaassSharpThm.lean`), with Lemma P324, the sharp window divisor
    (`IrrMaassSharp.lean`, `IrrMaassSharpDeg.lean`); the assembly of Theorem 254 is now generic in
-   the window divisor (`WinDiv`, `irr_maass` in `IrrMaass.lean`). In progress: Lemma P323 and
-   Theorems 255, 256 (`IrrMockDefs.lean`, `IrrMockDiv.lean`: the iteration and the odd divisor
-   for `Ψ₃`).
+   the window divisor (`WinDiv`, `irr_maass` in `IrrMaass.lean`). Theorem 256,
+   `μ(Ψ₃(1/b)) ≤ 7/3` (`IrrMockThm.lean`), with Lemma P323 (a) (`IrrMockPade.lean`), (b1)
+   (`IrrMockDegree.lean`, `IrrMockReal.lean`), the identifications of `ψ, φ, ν, Ψ₃` with
+   `H_{u₀}(z₀; q²)` (`IrrMockSeries.lean`), the divisor `∏_{d odd} Φ_d^{ν_d(M)}`
+   (`IrrMockDiv.lean`, `IrrMockPsi3Div.lean`) and an abstract assembly `irr_of_pade`
+   (`IrrAbstract.lean`). In progress: Lemma P323 (b2) and Theorem 255.
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
    Theorem 192).

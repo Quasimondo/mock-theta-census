@@ -5432,6 +5432,7 @@
    "parts": {
     "a": "proved",
     "a, the q-difference equation": "proved",
+    "b1": "proved",
     "b1, degrees": "proved"
    },
    "decls": [
@@ -5458,6 +5459,14 @@
      "file": "lean/MockTheta/IrrMockPade.lean",
      "line": 165,
      "scope": "The `q`-difference equation of **Lemma P323 (a)** of v240: `(1 − z) H_u(z; Q) = 1 − u z H_u(Qz; Q)`."
+    },
+    {
+     "name": "MockTheta.V239.irr_of_H",
+     "part": "b1",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMockThm.lean",
+     "line": 40,
+     "scope": "The assembly for `ξ = H_{u₀}(z₀; q²)`, `q = 1/b` (see the module docstring). Its hypotheses are discharged by all of Lemma P323 (b1): the degrees `natDegree_AH_le`, `natDegree_BH_le`, the identity `BH_Hs_sub_AH`, and the sizes `abs_BH_le`, `WH_RH_bounds`. [formalises: v240 Lemma P323 (b1)]"
     }
    ],
    "parts_stated": [
@@ -5488,6 +5497,24 @@
      "file": "lean/MockTheta/IrrMaassSharp.lean",
      "line": 336,
      "scope": "**Lemma P324** of v240: the sharp window divisor `g_M^{(0,♯)}` divides every numerator coefficient `p_m` (`m ≤ M`) of the Padé approximant at `Q = X²`, `a = −Xˢ`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 256",
+   "v": 240,
+   "kind": "Theorem",
+   "label": "256",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V239.theorem256",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/IrrMockThm.lean",
+     "line": 132,
+     "scope": "**v240 Theorem 256** — for every integer `b ≥ 2`, Ramanujan's false theta value `Ψ₃(1/b) = Σ_{k ≥ 0} (−1)^k (b^{−k(3k+2)} + b^{−(k+1)(3k+1)})` is irrational and `μ(Ψ₃(1/b)) ≤ 7/3`. [formalises: v240 Theorem 256]"
     }
    ]
   },

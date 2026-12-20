@@ -200,3 +200,6 @@ public import MockTheta.IrrMockPade
 public import MockTheta.IrrMockDegree
 public import MockTheta.IrrAbstract
 public import MockTheta.IrrMockPsi3Div
+public import MockTheta.IrrMockReal
+public import MockTheta.IrrMockSeries
+public import MockTheta.IrrMockThm

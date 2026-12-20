@@ -129,4 +129,16 @@ def DH (up zp M : ℕ) : ℕ := 5 * M ^ 2 + (2 * up + 2 * zp - 1) * M
 /-- `E(M) = 7M² + (2u_pow + 3z_pow + 1)M + z_pow` (v240 Lemma P323 (b1)). -/
 def EH (up zp M : ℕ) : ℕ := 7 * M ^ 2 + (2 * up + 3 * zp + 1) * M + zp
 
+/-- The divisor of Theorem 255 for `z₀ = q`: `∏_{p ≤ M odd} Φ_p^{⌊M/p⌋}`. -/
+noncomputable def gZp (M : ℕ) : ℤ[X] :=
+  ∏ p ∈ (Icc 1 M).filter Odd, cyclotomic p ℤ ^ (M / p)
+
+/-- The divisor of Theorem 255 for `z₀ = −q`: `∏_{p ≤ M odd} Φ_{2p}^{⌊M/p⌋}`. -/
+noncomputable def gZm (M : ℕ) : ℤ[X] :=
+  ∏ p ∈ (Icc 1 M).filter Odd, cyclotomic (2 * p) ℤ ^ (M / p)
+
+/-- The divisor of Theorem 255 for `z₀ = −q²`: `∏_{p ≤ M even} Φ_{2p}^{⌊M/p⌋}`. -/
+noncomputable def gZ2 (M : ℕ) : ℤ[X] :=
+  ∏ p ∈ (Icc 1 M).filter Even, cyclotomic (2 * p) ℤ ^ (M / p)
+
 end MockTheta.V239
