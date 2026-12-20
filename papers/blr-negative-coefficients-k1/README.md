@@ -2,13 +2,13 @@
 
 A full paper with proofs, prepared for Hexagon: q-hypergeometric expressions for the negative coefficients of
 the Maass forms of F₁(1, 1; q) and F₃(1, 1; q) (Theorem 103 / Theorem 213 of the repository), proved by formal
-power series alone. 14 pages.
+power series alone. 15 pages.
 
 | file | what it is |
 |---|---|
 | `main.tex` | the TeX source, **written by hand** (not generated): edit it directly |
 | `main.pdf` | compiled here for reading |
-| `anc/` | `verify_paper.py` (17 checks from the definitions, 5 seconds, no packages) with its log; `v149_proof.py`, `v149_check.py`, `v201_first.py` with their logs (copies from `psi_star/v149`, `psi_star/v201`) |
+| `anc/` | `verify_paper.py` (18 checks from the definitions, 5 seconds, no packages) with its log; `v149_proof.py`, `v149_check.py`, `v201_first.py` with their logs (copies from `psi_star/v149`, `psi_star/v201`) |
 | `hexagon-submission.zip` | what is uploaded: `main.tex` and `anc/` |
 | `hexagon-metadata.json` | the fields of the submission form; the declarations are left for the author |
 

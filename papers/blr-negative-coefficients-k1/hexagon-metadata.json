@@ -15,7 +15,7 @@
   "citationsConfirmed": false,
   "license": "CC BY 4.0",
   "rightsConfirmed": false,
-  "comments": "14 pages. Ancillary files: verification programs and their logs. Lean 4 formalisation of the main identity: https://github.com/Quasimondo/mock-theta-census/tree/main/lean (MockTheta.ZS.theorem213, MockTheta.ZS.theorem103)",
+  "comments": "15 pages. Ancillary files: verification programs and their logs. Lean 4 formalisation of the main identity: https://github.com/Quasimondo/mock-theta-census/tree/main/lean (MockTheta.ZS.theorem213, MockTheta.ZS.theorem103)",
   "tags": ["Maass forms", "q-hypergeometric series", "indefinite theta series", "Hecke-type double sums", "q-Hermite polynomials", "Kronecker's formula", "Rogers-Szegő polynomials", "Lean 4"],
   "aiSystems": [
     {"provider": "Anthropic", "name": "Claude Fable", "version": "5.2"},
