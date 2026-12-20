@@ -1636,7 +1636,7 @@
    "v": 149,
    "kind": "Lemma",
    "label": "P126",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
     "ii, N ≢ m mod 2": "proved",
@@ -1645,6 +1645,14 @@
     "iii, j ≥ 0": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP126",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/BlrP126.lean",
+     "line": 135,
+     "scope": "**Lemma P126** (v149): (i) `Θ(z) = Σ_k (−1)ᵏQ^{k(k−1)/2}(1 + Qᵏ)z^{2k}`; (ii) for `m ≥ 0` and every integer `j`, `CT[Θ(z)H_m(z)z^{m+2j}] = (−1)ʲQ^{j(j−1)/2}e_{m,j}`, and `CT[Θ·H_m·z^N] = 0` for `N ≢ m mod 2`; (iii) `e_{m,j} = (1 − Q^{m+2j})(Q)_{m+j−1}/(Q)_j` for `j ≥ 1`, `e_{m,0} = (Q)_m` for `m ≥ 1`, `e_{0,0} = 2`, `e_{m,j} = 0` for `−m < j < 0`."
+    },
     {
      "name": "MockTheta.ZS.CT_Θ_H_odd",
      "part": "ii, N ≢ m mod 2",
@@ -1685,11 +1693,6 @@
      "line": 221,
      "scope": "**Lemma P126 (ii)** (v149), `j ≥ 0`: `CT[Θ(z)H_m(z)z^{m+2j}] = (−1)ʲQ^{j(j−1)/2}e_{m,j}`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {
@@ -1743,11 +1746,28 @@
    "v": 149,
    "kind": "Lemma",
    "label": "P128",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "i": "proved",
     "ii": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.ZS.bla_mehler",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/BlrP128.lean",
+     "line": 320,
+     "scope": "**Lemma P128 (i)** (v149), the q-Mehler formula: with `h_κ(t, u) = Σ_i [κ; i]tⁱu^{κ−i}`, `Σ_κ H_κ(z)·h_κ(t, u)/(Q)_κ = (tu; Q)∞/((tz)∞(t/z)∞(uz)∞(u/z)∞)`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP128",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/BlrP128.lean",
+     "line": 440,
+     "scope": "**Lemma P128** (v149): (i) the q-Mehler formula; (ii) with `G_i = Σ_{κ≤i} [i; κ](−1)^{i−κ}Q^{(i−κ)(i−κ+1)/2}ỹ_κ`, `G_i = Σ_{l≥0} x_{i+l}/(Q)_l`."
+    },
     {
      "name": "MockTheta.ZS.lemmaP128_ii",
      "part": "ii",
@@ -1756,10 +1776,6 @@
      "line": 338,
      "scope": "**Lemma P128 (ii)** (v149): with `G_i = Σ_{κ≤i} [i; κ](−1)^{i−κ}Q^{(i−κ)(i−κ+1)/2}ỹ_κ`, `G_i = Σ_{l≥0} x_{i+l}/(Q)_l`."
     }
-   ],
-   "parts_stated": [
-    "ii",
-    "i"
    ]
   },
   {
@@ -2785,12 +2801,20 @@
    "v": 195,
    "kind": "Lemma",
    "label": "P207",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "ii, j ≤ −1": "proved",
     "iii": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP207",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/BlrP207.lean",
+     "line": 455,
+     "scope": "**Lemma P207** (v195), all four parts: (i) the recurrence of `Ω′`; (ii) the three-term relation of `A′_j` for every integer `j`; (iii) `A′_{−κ} = −2κ + 1 + 2𝔇 + O(Q^{κ−1})`; (iv) `Ĝ(−Q^k) = ½·Q^{−k}·A′_k` for every integer `k`, and `A′₀ = 𝔐`."
+    },
     {
      "name": "MockTheta.ZS.lemmaP207_iii",
      "part": "iii",
@@ -2807,12 +2831,6 @@
      "line": 137,
      "scope": "**Lemma P207 (ii)** (v195) at `j = −κ − 1`, the form the proof of Theorem 213 uses: `A′_{−κ−2} = A′_{−κ−1} + Q^κ·A′_{−κ} − 2` for every `κ ≥ 0`. By summation by parts and Euler's `Σ_N Q^N/(Q)_N = 1/(Q)∞`, as in v195 (Lemma P203 there)."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii",
-    "iv"
    ]
   },
   {
@@ -6079,6 +6097,136 @@
      "file": "lean/MockTheta/IrrV243Win.lean",
      "line": 135,
      "scope": "**v243 Theorem 262, Step 2, `ω`.** `g_M^{(ω)} = ∏_{d ≤ M odd} Φ_d^{⌊M/d⌋}` (`= gZp M`) divides every block `(c Q^a; Q)_L = ∏_{i < L} (1 − q^{2(a+i)+3})` with `L ≥ M` (`c = q³`, `Q = q²`). [formalises: v243 Theorem 262 (f and ω, window divisors)]"
+    }
+   ]
+  },
+  {
+   "id": "Corollary 113",
+   "v": 249,
+   "kind": "Corollary",
+   "label": "113",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.BlrRoots.corollary113",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/BlrRoots.lean",
+     "line": 478,
+     "scope": "**v249 Corollary 113** (paper Theorem 1.5): at every root of unity `ζ` (`ζ^N = 1`, `N ≥ 1`), `F₁(ζ⁻¹) = −2P₁(ζ)` and `F₃(ζ⁻¹) = 2P₃(ζ)`, where all four sums terminate: their truncations at any `L ≥ N` agree with those at `N`. Equivalently, in the Habiro ring, the congruences: for every `M ≤ L`, `(q)_M` divides `Σ_{n<L} (q)_n(q^{n+1}h_n − q^{−n(n+1)})` and `Σ_{n=1}^{L} (q)_{n−1}(qⁿh_n − q^{−n²}) − 1` in `ℤ[q, q⁻¹]`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 273",
+   "v": 249,
+   "kind": "Theorem",
+   "label": "273",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.BlrRoots.theorem273",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/BlrRoots.lean",
+     "line": 174,
+     "scope": "**v249 Theorem 273**: for every `M ≥ 0`, (a) `Σ_{n<M} (q)_n(q^{n+1}h_n − q^{−n(n+1)}) = −(q)_M Σ_{j<M} q^{−j(j+1)}H_{M−1−j}(q^{−j})`; (b) `Σ_{n=1}^{M} (q)_{n−1}(qⁿh_n − q^{−n²}) = 1 − (q)_M Σ_{j≤M} q^{−j²}H_{M−j}(q^{−j})`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P338",
+   "v": 250,
+   "kind": "Lemma",
+   "label": "P338",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.BlrRoots.lemmaP338",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/BlrRoots.lean",
+     "line": 327,
+     "scope": "**v250 Lemma P338**: (1) `S₁(0, M) = 1 − (q)_M` and `S₁(i, M) = (1 − qⁱ)q^{−2i}S₁(i − 1, M) − (q)_M q^{−i}[M; i]` for `i ≥ 1`; (2) `S₁(i, M) = (q)_i q^{−i(i+1)} − (q)_M R₁(i, M)`; (3) `S₂(i, M) = qⁱS₁(i, M) + S₁(i − 1, M) = (q)_{i−1}q^{−i²} − (q)_M R₂(i, M)` for `i ≥ 1`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P339",
+   "v": 250,
+   "kind": "Lemma",
+   "label": "P339",
+   "status": "partial",
+   "parts": {
+    "1, with an unspecified constant": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.BlrRadial.lemmaP339_1",
+     "part": "1, with an unspecified constant",
+     "status": "proved",
+     "file": "lean/MockTheta/BlrRadialBound.lean",
+     "line": 253,
+     "scope": "**Lemma P339 (1)** (v250; paper Lemma 8.1, first statement): for a primitive `m`-th root of unity `ζ` and `Q = ζ e^{−t}` there is `C ≥ 0` with `log ‖(Qⁿ; Q)_∞‖ ≤ −e^{−mnt}/(m² t) + C log(1/(1 − e^{−nt}))` for all `n ≥ 1`, `t > 0`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 274",
+   "v": 250,
+   "kind": "Theorem",
+   "label": "274",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.BlrRoots.theorem274",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/BlrRoots.lean",
+     "line": 437,
+     "scope": "**v250 Theorem 274**: (1) for every `M`, in `ℤ[q, q⁻¹, x]`, `Σ_{n<M} (q)_n q^{n+1}H_n(x) = Σ_{i<M} (q)_i q^{−i(i+1)}xⁱ − (q)_M Σ_{i<M} R₁(i, M)xⁱ` and `Σ_{n=1}^{M} (q)_{n−1}qⁿH_n(x) = 1 + Σ_{i=1}^{M} (q)_{i−1}q^{−i²}xⁱ − (q)_M(1 + Σ_{i=1}^{M} R₂(i, M)xⁱ)`; (2) the quotient identities `Σ_{i<M} R₁(i, M) = Σ_{j<M} q^{−j(j+1)}H_{M−1−j}(q^{−j})` and `1 + Σ_{i=1}^{M} R₂(i, M) = Σ_{j≤M} q^{−j²}H_{M−j}(q^{−j})` in `ℤ[q, q⁻¹]`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 275",
+   "v": 250,
+   "kind": "Theorem",
+   "label": "275",
+   "status": "partial",
+   "parts": {
+    "1, row sums, closed form": "proved",
+    "2, double sums": "proved",
+    "3, double sums": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.BlrRadial.theorem275_rows",
+     "part": "1, row sums, closed form",
+     "status": "proved",
+     "file": "lean/MockTheta/BlrRadialLimit.lean",
+     "line": 222,
+     "scope": "**Theorem 275 (1)**, the closed form of the row sums (paper (8.2)): for `‖Q‖ < 1`, `a ≥ 1`, `Q^{a(a−1+δ)} Σ_{b ≥ 1} Q^{ab} (Q^{a+b+δ}; Q)_∞ = (Q; Q)_{a−1} − Σ_{r=0}^{a−1+δ} Q^{ar} (Q^{r+1}; Q)_∞`."
+    },
+    {
+     "name": "MockTheta.BlrRadial.theorem275_2",
+     "part": "2, double sums",
+     "status": "proved",
+     "file": "lean/MockTheta/BlrRadialLimit.lean",
+     "line": 243,
+     "scope": "**Theorem 275 (2)** (v250) for the double sums: for `‖x‖ < 1` and a primitive `m`-th root of unity `ζ`, as `t → 0⁺`, `G₁(x; ζ e^{−t}) → Σ_{i<m} (ζ)_i ζ^{−i(i+1)} x^i` and `G₃(x; ζ e^{−t}) → 1 + Σ_{i=1}^m (ζ)_{i−1} ζ^{−i²} x^i`."
+    },
+    {
+     "name": "MockTheta.BlrRadial.theorem275_3",
+     "part": "3, double sums",
+     "status": "proved",
+     "file": "lean/MockTheta/BlrRadialLimit.lean",
+     "line": 275,
+     "scope": "**Theorem 275 (3)** (v250; the paper's Theorem 1.6): for a primitive `m`-th root of unity `ζ`, as `t → 0⁺`, `G₁(1; ζ e^{−t}) → 2 F₁(ζ⁻¹)`, `1 − G₃(1; ζ e^{−t}) → 2 F₃(ζ⁻¹)`, and hence `P₁(ζ e^{−t}) → −F₁(ζ⁻¹)`, `P₃(ζ e^{−t}) → F₃(ζ⁻¹)`."
     }
    ]
   }
