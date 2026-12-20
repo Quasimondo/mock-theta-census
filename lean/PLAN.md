@@ -436,6 +436,13 @@ Each stage uses only what the earlier stages provide.
    (`IrrReal.lean`); `Σ_{d ≤ n} φ(d) ~ 3n²/π²` and `Σ_{d ≤ k} ⌊k/d⌋φ(d) = k(k+1)/2`
    (`IrrTotient.lean`); `|log |Φ_d(1/b)|| ≤ 2` (`IrrCyclo.lean`); the real side for `|x| ≤ 1/2`,
    so both signs of `b`.
+   Theorem 252, `μ(σ*(1/b)) ≤ 1025π²/(525π² − 1622)` for every integer `b` with `|b| ≥ 2`
+   (`MockTheta/IrrSigma.lean`), with the iteration at `δ = 2` and Lemma P321 (a) for odd `d`
+   (`IrrPade2.lean`); the degrees at `Q = X²` and the odd divisor
+   `∏_{d ≤ M odd} Φ_d^{min(ν_d(k), 2⌊M/d⌋)}` (`IrrDegree2.lean`); (2.1) at `δ = 2` and the
+   integers (`IrrSigmaReal.lean`); `Σ_{d odd} ν_d(k) φ(d) = k²` and
+   `Σ_{d ≤ n odd} φ(d) ~ 2n²/π²` (`IrrTotientOdd.lean`); `σ*(q) = −2q G_0(q; q²)`
+   (`IrrSigmaSeries.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
    Theorem 192).

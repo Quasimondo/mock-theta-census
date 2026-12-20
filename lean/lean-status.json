@@ -5127,6 +5127,32 @@
      "file": "lean/MockTheta/IrrPade.lean",
      "line": 213,
      "scope": "**Lemma P321 (a)** at `δ = 1`, `a = 0`: `Φ_d^N` divides `A_{M,k}` and `B_{M,k}` in `ℤ[X]` for `N ≤ ⌊k/d⌋` and `N ≤ ⌊(M+1)/d⌋ + ⌊M/d⌋`."
+    },
+    {
+     "name": "MockTheta.V239.cyc_pow_dvd_A2_B2",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrPade2.lean",
+     "line": 175,
+     "scope": "**Lemma P321 (a)** at `δ = 2`, `a = 0`: for odd `d`, `Φ_d^N` divides `A_{M,k}` and `B_{M,k}` in `ℤ[X]` (`Q = X²`, `z_i = X^{2i+1}`) for `N ≤ ν_d(k)` and `N ≤ ⌊(M+1)/d⌋ + ⌊M/d⌋`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 252",
+   "v": 239,
+   "kind": "Theorem",
+   "label": "252",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V239.theorem252",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/IrrSigma.lean",
+     "line": 288,
+     "scope": "**Theorem 252** of v239: for every integer `b` with `|b| ≥ 2`, Cohen's `σ*(1/b) = 2 Σ_{n ≥ 1} (−1)ⁿ b^{−n²}/(1/b; 1/b²)_n` is irrational and its irrationality exponent is at most `1025π²/(525π² − 1622) = 2.8420…`."
     }
    ]
   },

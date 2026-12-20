@@ -177,3 +177,9 @@ public import MockTheta.IrrReal
 public import MockTheta.IrrTotient
 public import MockTheta.IrrCyclo
 public import MockTheta.IrrEuler
+public import MockTheta.IrrPade2
+public import MockTheta.IrrDegree2
+public import MockTheta.IrrSigmaReal
+public import MockTheta.IrrTotientOdd
+public import MockTheta.IrrSigmaSeries
+public import MockTheta.IrrSigma
