@@ -443,6 +443,13 @@ Each stage uses only what the earlier stages provide.
    integers (`IrrSigmaReal.lean`); `Σ_{d odd} ν_d(k) φ(d) = k²` and
    `Σ_{d ≤ n odd} φ(d) ~ 2n²/π²` (`IrrTotientOdd.lean`); `σ*(q) = −2q G_0(q; q²)`
    (`IrrSigmaSeries.lean`).
+   Theorem 254, `μ(W₂(1/b)), μ(L(1/b)) ≤ 54π²/(21π² − 134)` for every integer `b ≥ 2`
+   (`MockTheta/IrrMaass.lean`), with Lemma P320 (b) at `a = Qb` via the shift equation and
+   Lemma P321 (a) at `a = −qˢ` for odd `d` (`IrrPadeA.lean`); Lemma P322 (a), the degree bound
+   `D_s` by a valuation bound and the mirror symmetry (`IrrMaassDegree.lean`); Lemma P322 (b),
+   the window divisor `g_M^{(0)}` and `deg g_M/M² → 7/3 − 134/(9π²)` (`IrrMaassWindow.lean`);
+   (2.1) and the sizes at `a = −xˢ` (`IrrMaassReal.lean`); Fine's transformation for `W₂`, `L`
+   (`IrrMaassSeries.lean`); definitions (`IrrMaassDefs.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
    Theorem 192).

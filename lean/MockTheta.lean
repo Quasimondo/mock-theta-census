@@ -183,3 +183,10 @@ public import MockTheta.IrrSigmaReal
 public import MockTheta.IrrTotientOdd
 public import MockTheta.IrrSigmaSeries
 public import MockTheta.IrrSigma
+public import MockTheta.IrrMaassDefs
+public import MockTheta.IrrPadeA
+public import MockTheta.IrrMaassSeries
+public import MockTheta.IrrMaassWindow
+public import MockTheta.IrrMaassDegree
+public import MockTheta.IrrMaassReal
+public import MockTheta.IrrMaass
