@@ -1,0 +1,26 @@
+A. Lemma P329
+PASS P329 (a): S_r = R_r^(1) (r <= 40) and T_r = R_r^(0) (1 <= r <= 40) as exact polynomials
+PASS P329 (a): both Bailey-pair sums equal beta_n (1, resp. 0 then 1) to q^400 for n <= 25
+PASS P329 (b): theta_4 psi_0 = the cone sum with sgn(10r+1)(-1)^s, to q^3000
+PASS P329 (b): theta_4 psi_1 = the cone sum with sgn(10r+3)(-1)^s, to q^3000
+PASS P329 (b): -F_3(1,1) = N+_(1,1), to q^3000
+PASS P329 (b): F_1(1,1) = N+_(3,1), to q^3000
+PASS class numbers: H(3) = 1/3, H(4) = 1/2, H(23) = 3, H(59) = 3, H(71) = 7
+B. Lemma P330
+   off the stated range (D <= 20000): (cases, failures): {'(D/5) = -1': [2000, 1393]}
+PASS P330: sum_y (-1)^y H(D - 15y^2) = sum_F(D) (-1)^(y-1)(3y - x) exactly, all 20000 D = 3 (4), (D/5) = +1, D <= 200000
+C. Step 3 of P330
+PASS Step 3: orbit sums = (-1)^y0 (3y0 - x0) (1.31e-21) and the full lattice sum folds to F(D) (4.5e-21)
+D. Step 1 of P330 (modularity of G)
+   (a, b, c, d, chi60(d), relative error): [(1, 0, 240, 1, 1, '2.66e-17'), (13, 2, 240, 37, -1, '3.01e-16'), (293, 47, 480, 77, 1, '6.74e-16'), (173, -31, 240, -43, 1, '3.64e-17'), (677, 122, 960, 173, 1, '4.69e-17'), (103, 1, 720, 7, 1, '2.8e-16')]
+PASS G = theta_4(15 tau) Hhat(tau) satisfies G(gamma tau) = chi_60(d)(c tau + d)^2 G(tau) at six gamma in Gamma_0(240)
+E. Lemma P331
+PASS P331: H(D - 15y^2) is an even integer for all 256592 pairs (D = 11, 59 mod 60, D <= 200000, y odd)
+PASS Hurwitz's formula as written in the proof of P331 agrees with the form count for all 10000 N <= 20000
+F. Theorem 263
+   failures: {'M0': 0, 'M1': 0, "M0'": 0, "M1'": 0} ; points of F(D) outside the eight residues: 0
+PASS Theorem 263: (M0), (M1), (M0'), (M1') for all n <= 3000 (D up to 180011)
+G. Corollary 106 (1)
+PASS Corollary 106 (1): c(n) odd iff D_0 = p prime with v_p(D) = 1 mod 4, all n <= 3000
+
+14 of 14 checks passed
