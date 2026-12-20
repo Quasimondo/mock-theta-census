@@ -5579,7 +5579,8 @@
    "label": "P328",
    "status": "partial",
    "parts": {
-    "a2": "proved"
+    "a2": "proved",
+    "b2": "proved"
    },
    "decls": [
     {
@@ -5589,6 +5590,14 @@
      "file": "lean/MockTheta/IrrV243.lean",
      "line": 102,
      "scope": "**v243 Lemma P328 (a2)** — for every integer `b` with `|b| ≥ 2` there is `C'_b > 0` with `|log_{|b|} |Φ_d(b)| − φ(d)| ≤ C'_b` for every `d ≥ 1`. [formalises: v243 Lemma P328 (a2)]"
+    },
+    {
+     "name": "MockTheta.V243.lemmaP328b2",
+     "part": "b2",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243Opt.lean",
+     "line": 47,
+     "scope": "**v243 Lemma P328 (b2).** For `0 ≤ c₀ < 3/4`, `κ = 1` is admissible (`β(1) > 0`), gives `μ(1) = (7/2)/(1 + c₀)`, and is the unique strict global minimum of `μ` on `{κ > 0 : β(κ) > 0}`. [formalises: v243 Lemma P328 (b2)]"
     }
    ],
    "parts_stated": [
