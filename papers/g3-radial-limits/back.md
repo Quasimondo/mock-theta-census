@@ -22,7 +22,7 @@ The proofs and the text of this paper were produced with AI systems: Gemini Neon
 \bibitem{AP} H. Au-Yang, J. H. H. Perk, The chiral Potts models revisited, arXiv:q-alg/9609003, 1996.
 \bibitem{Ba} R. J. Baxter, Free energy of the solvable chiral Potts model, J. Stat. Phys. 52 (1988), 639--667.
 \bibitem{BR} K. Bringmann, L. Rolen, Radial limits of mock theta functions, Res. Math. Sci. 2 (2015), Art. 17; arXiv:1409.3782.
-\bibitem{CLR} D. Choi, S. Lim, R. C. Rhoades, Mock modular forms and quantum modular forms, Proc. Amer. Math. Soc. 144 (2016), 2337--2349.
+\bibitem{CLR} D. Choi, S. Lim, R. C. Rhoades, Mock modular forms and quantum modular forms, Proc. Amer. Math. Soc. 144 (2016), no. 6, 2337--2349.
 \bibitem{GM} B. Gordon, R. J. McIntosh, A survey of classical mock theta functions, in: Partitions, $q$-series, and modular forms, Dev. Math. 23, Springer, New York, 2012, 95--144.
 \bibitem{JL} M.-J. Jang, S. Löbrich, Radial limits of the universal mock theta function $g_3$, Proc. Amer. Math. Soc. 145 (2017), no. 3, 925--935; arXiv:1504.05365v3.
 \bibitem{McP} C. McPhail-Snyder, arXiv:2611.16987, 2026.
