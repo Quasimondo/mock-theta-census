@@ -465,7 +465,8 @@ Each stage uses only what the earlier stages provide.
    `ψ(±1/b), φ(±1/b), ν(±1/b)` (`IrrMockThm255.lean`), with Lemma P323 (b2)
    (`IrrMockB2.lean`, proved algebraically: `H` is rational modulo `Φ_dⁿ` by induction on `n`,
    with no derivatives) and the divisor degrees `M²/3` (`IrrMockGDeg.lean`). All of v240 is
-   formalised. v243: Lemma P328 (a2) (`IrrV243.lean`), (b2) (`IrrV243Opt.lean`).
+   formalised. v243: Lemma P328 (a2) (`IrrV243.lean`), (b2) (`IrrV243Opt.lean`); Theorem 262 window divisors for f and ω
+   (`IrrV243Win.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,
    Theorem 192).
