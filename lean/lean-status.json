@@ -5739,7 +5739,7 @@
    "v": 243,
    "kind": "Theorem",
    "label": "261",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "a, κ-optimality": "proved",
@@ -5750,7 +5750,7 @@
     "d": "proved",
     "d, negative base": "proved",
     "d, κ-optimality": "proved",
-    "e, b ≥ 2": "proved",
+    "e": "proved",
     "e, degrees": "proved",
     "e, denominator size": "proved",
     "e, divisors": "proved",
@@ -5832,6 +5832,14 @@
      "scope": "`deg A_{M,k} ≤ D_s(M, k)`. [formalises: v243 Theorem 261 (e, degrees)]"
     },
     {
+     "name": "MockTheta.V243.theorem261e_abs",
+     "part": "e",
+     "status": "proved",
+     "file": "lean/MockTheta/IrrV243MaassNeg.lean",
+     "line": 752,
+     "scope": "**v243 Theorem 261 (e)**: for every integer `b` with `|b| ≥ 2`, the `ℚ(√2)` Maass companions `W₂(1/b)` and `L(1/b)` (as in v239 Theorem 254) are irrational, with irrationality exponent at most `4π²/(5π² + 8 − √((π² + 8)(35π² + 96)/3)) = 6.5037…`."
+    },
+    {
      "name": "MockTheta.V243.mk243_WA_RA_bounds",
      "part": "e, remainder",
      "status": "proved",
@@ -5854,14 +5862,6 @@
      "file": "lean/MockTheta/IrrV243MaassThm.lean",
      "line": 218,
      "scope": "For `ξ_s = G_{−xˢ}(x; x²)`, `x = 1/b`, `b ≥ 2`, `s ∈ {3, 4}`: every `ξ'` with `u ξ' = v ξ_s` (`u, v ≠ 0`) is irrational with `μ(ξ') ≤ μ*`. [formalises: v243 Theorem 261 (e, the construction at κ*)]"
-    },
-    {
-     "name": "MockTheta.V243.theorem261e",
-     "part": "e, b ≥ 2",
-     "status": "proved",
-     "file": "lean/MockTheta/IrrV243MaassThm.lean",
-     "line": 299,
-     "scope": "**v243 Theorem 261 (e)**: for every integer `b ≥ 2`, the `ℚ(√2)` Maass companions `W₂(1/b)` and `L(1/b)` (as in v239 Theorem 254) are irrational, with irrationality exponent at most `4π²/(5π² + 8 − √((π² + 8)(35π² + 96)/3)) = 6.5037…`."
     },
     {
      "name": "MockTheta.V243.theorem261a",

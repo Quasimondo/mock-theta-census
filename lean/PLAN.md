@@ -479,7 +479,9 @@ Each stage uses only what the earlier stages provide.
    (`μ ≤ 168/53`; `IrrV243ChiDiv.lean`, `IrrV243Thm262Chi.lean`), so **Theorem 262 and Corollary 105
    are complete** (`IrrV243Cor105.lean`). Theorem 261 (e) for `b ≥ 2`
    (`IrrV243MaassDiv.lean`, `IrrV243MaassReal.lean`, `IrrV243MaassThm.lean`: depth
-   `k = ⌊κ* M⌋`, divisor `g0s · gM2 M k`); left: (e) at `b ≤ −2` (the real bounds assume `x > 0`). Theorem 262 window divisors for f and ω
+   `k = ⌊κ* M⌋`, divisor `g0s · gM2 M k`); (e) for every `|b| ≥ 2`
+   (`IrrV243MaassNeg.lean`: bounds with `|x|`, Fine's transformation for `|q| ≤ 1/2`). **All of
+   v243 is formalised**, so every result of the Hexagon irrationality paper is proved in Lean. Theorem 262 window divisors for f and ω
    (`IrrV243Win.lean`).
 6. **The classes of the rank-2 census and later addenda.** v159–v175 (Lemmas P155–P159,
    P163, P169, Theorems 153–157, 172, Corollary 32) and v182–v187 (Lemmas P176, P181–P183,

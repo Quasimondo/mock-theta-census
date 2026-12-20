@@ -22,8 +22,8 @@ The construction of v239 Theorem 254 / v240 Theorem 257 for `ξ_s = G_{−qˢ}(q
 * the abstract criterion `irr_of_pade` gives `μ ≤ E(κ*)/β(κ*) = μ_E(κ*)`, which is the closed form
   by the `κ`-optimisation `kap243_thm261e`.
 
-Scope: `b ≥ 2` (the real bounds of `IrrV243MaassReal` use `0 < 1/b`); v243's extension to
-`b ≤ −2` is not formalised here.
+Scope: `b ≥ 2` (the real bounds of `IrrV243MaassReal` use `0 < 1/b`); `IrrV243MaassNeg` redoes
+them in absolute value and proves the statement for every `|b| ≥ 2` (`theorem261e_abs`).
 -/
 
 @[expose] public section
@@ -286,16 +286,14 @@ theorem mk243_irr_of_GA {b : ℤ} (hb : 2 ≤ b) {s : ℕ} (hs : s = 3 ∨ s = 4
         positivity
     nlinarith
 
-/-- **v243 Theorem 261 (e)**: for every integer `b ≥ 2`, the `ℚ(√2)` Maass companions
-`W₂(1/b)` and `L(1/b)` (as in v239 Theorem 254) are irrational, with irrationality exponent at
-most `4π²/(5π² + 8 − √((π² + 8)(35π² + 96)/3)) = 6.5037…`.
-
-[formalises: v243 Theorem 261 (e, b ≥ 2)]
+/-- v243 Theorem 261 (e) for `b ≥ 2`: the `ℚ(√2)` Maass companions `W₂(1/b)` and `L(1/b)` (as in
+v239 Theorem 254) are irrational, with irrationality exponent at most
+`4π²/(5π² + 8 − √((π² + 8)(35π² + 96)/3)) = 6.5037…`.
 
 The construction of v239 Theorem 254 / v240 Theorem 257 at depth `k = max(1, ⌊κ* M⌋)`,
 `κ* = (−1 + √((35π² + 96)/(3(π² + 8))))/2`, with the divisor `g_M^{(0,♯)} g_{M,k}^{(1)}`
-(`mk243_irr_of_GA`). Scope: `b ≥ 2`; the paper's statement for `|b| ≥ 2` also covers `b ≤ −2`,
-which is not formalised here. -/
+(`mk243_irr_of_GA`). Scope: `b ≥ 2`; the full statement for `|b| ≥ 2` is `theorem261e_abs`
+(`IrrV243MaassNeg`). -/
 theorem theorem261e {b : ℤ} (hb : 2 ≤ b) :
     (Irrational (W2s (b : ℝ)⁻¹) ∧ IrrExpLe (W2s (b : ℝ)⁻¹)
       (4 * π ^ 2 / (5 * π ^ 2 + 8 - √((π ^ 2 + 8) * (35 * π ^ 2 + 96) / 3)))) ∧
