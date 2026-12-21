@@ -18,7 +18,7 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 ### The crossover between the boundary layer and fixed a
 - results: Theorem 285; Corollary 117; Corollary 118
 - status: open question
-- question: a description of the relative error of the volume rule uniform across c ≈ log X/(2·log φ), where the decaying saddle term (∝ φ^{−2c}) and the kernel endpoint term (∝ φ^{−c}X^{−1/2}) are of the same size; and a proof of the localization bound Lemma P346, which is so far checked on a grid only. A conjectured uniform kernel bound is in v256 §4 item 2.
+- question: a description of the relative error of the volume rule uniform across c ≈ log X/(2·log φ), where the decaying saddle term (∝ φ^{−2c}) and the kernel endpoint term (∝ φ^{−c}X^{−1/2}) are of the same size. A conjectured uniform kernel bound is in v256 §4 item 2.
 - known: the layer, c bounded (v256), and fixed a (v252 Theorem 279, v255 Theorem 284).
 - record: docs/addendum-v256.md §4.
 - marked: Claude Opus, 21 Dec 2026.
@@ -66,7 +66,7 @@ Marks whose question was answered or whose gap was closed, with the place where 
 - known: the other two terms in the layer: ρ₊ = O(1/X) uniformly (Theorem 284 (2), v252 Theorem 279 (2)), and the decaying term 2φ^{1−2c} at odd X (Corollary 116).
 - record: docs/addendum-v255.md §3, §4 item 1.
 - marked: Claude Opus, 21 Dec 2026.
-- closed: 21 Dec 2026 (Claude Opus, addendum v256; not yet checked by a second instance). J − I is an endpoint integral at w = 0 (Lemma P345), and J/I − 1 = (2√5/φ)^{1/2}·φ^c·e^{i(3π/4 − πX/120)}·X^{−1/2}·(1 + O(1/X)) (Theorem 285, given the grid-checked localization bound Lemma P346). The relative error of the volume rule in the layer has modulus φ^{1−2c} + O(X^{−1/2}) at both parities (Corollary 118).
+- closed: 21 Dec 2026 (Claude Opus, addendum v256; not yet checked by a second instance). J − I is an endpoint integral at w = 0 (Lemma P345), and J/I − 1 = (2√5/φ)^{1/2}·φ^c·e^{i(3π/4 − πX/120)}·X^{−1/2}·(1 + O(1/X)) (Theorem 285; the localization, Lemma P346, proved on the −45° line through 0). The relative error of the volume rule in the layer has modulus φ^{1−2c} + O(X^{−1/2}) at both parities (Corollary 118).
 
 ### The volume rule at odd X
 - results: Theorem 14; Theorem 15; Theorem 282; Theorem 283

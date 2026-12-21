@@ -37,7 +37,7 @@ PASS 3. Corollary 117: X^{1/2}|P(J - I)|/|Pi| = kappa_e phi^{1-c}(1 + O(1/X)) (m
    3.0  401   0.1006   0.0902 (0.0902)    0.0319        0.00287          0.0875        0.00287
    3.0  801   0.0673   0.0902 (0.0902)    0.0237        0.00144          0.1130        0.00144
 PASS 4. Corollary 118: S_X/Pi - 1 (odd X) and F/Pi - 1 (even X) = e^{-2 pi i c} E_0/Pi (1 + O(X^{-1/2})) with |E_0/Pi| -> phi^{1-2c}; with the explicit X^{-1/2} term the remainder is O(1/X) at both parities
-   max psi(w)/|w| on the -45 degree segment: -0.0780;  max psi on the arcs and on L, 1 <= |w| <= 18: -0.0632
-PASS 5. Lemma P346 (grid): psi <= -0.05|w| on the segment, psi <= -0.05 on the arcs and on L up to |w| = 18
+   max psi(w)/(beta|w|) on the -45 degree line through 0, |w| <= 30: -1.00015 (beta = log 2/(2 pi sqrt2) = 0.07801); max |sigma(s)| e^{-min(Re s, 0)}: 1.0694
+PASS 5. Lemma P346 (proved in the addendum; here on a grid as a check): psi <= -beta|w| on the whole -45 degree line through 0, and |sigma(s)| <= 1.075 e^{min(Re s, 0)} there
 
-5 of 5 checks passed in 71.3 s
+5 of 5 checks passed in 70.7 s

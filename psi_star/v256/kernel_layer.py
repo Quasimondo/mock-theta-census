@@ -8,9 +8,9 @@ The proofs do not use this script. Checks:
  3. Corollary 117: |P(J - I)|/|Pi| against (2 sqrt5/phi)^{1/2} phi^{1-c} X^{-1/2}.
  4. Corollary 118: S_X/Pi - 1 (odd X) and F/Pi - 1 (even X) against e^{-2 pi i c} E_0/Pi, with and without the
     X^{-1/2} term; moduli against phi^{1-2c}.
- 5. Lemma P346 (numerical, on a grid): the rate psi(w) = -Im G_0(w)/(2 pi) + min(Re w, 0) of the endpoint integrand
-    satisfies psi <= -0.05|w| on the -45 degree segment |w| <= 1, and psi <= -0.05 on the arcs |w| = 1 joining it
-    to L = e^{-i 10 deg} R and on L for 1 <= |w| <= 18 (where |Im w| < pi).
+ 5. Lemma P346 (proved in the addendum; checked here on a grid): the rate psi(w) = -Im G_0(w)/(2 pi) + min(Re w, 0)
+    of the endpoint integrand satisfies psi <= -beta|w|, beta = log 2/(2 pi sqrt 2), on the whole -45 degree line
+    through 0, and |sigma(s)| <= 1.075 e^{min(Re s, 0)} there.
 State integrals from psi_star/v254/faddeev.py; S_X and F in python-flint ball arithmetic.
 """
 import sys, os, time, math, cmath, warnings
@@ -102,20 +102,17 @@ good4 &= all(abs(r4[(c, 801)][0][1] - PHI**(1 - 2*c)) < 0.01 for c in (0.3, 1.0,
 ok(good4, "4. Corollary 118: S_X/Pi - 1 (odd X) and F/Pi - 1 (even X) = e^{-2 pi i c} E_0/Pi (1 + O(X^{-1/2})) with |E_0/Pi| -> phi^{1-2c}; with the explicit X^{-1/2} term the remainder is O(1/X) at both parities")
 # ---------------------------------------------------------------- 5
 import mpmath as mp
-def G0(w):
-    return -w*w/2 + complex(mp.polylog(2, -mp.exp(mp.mpc(w.real, w.imag))))
+def G0(w):        # principal Li_2(-e^w) for Re w <= 0, the inversion form for Re w > 0 (equal in the strip)
+    if w.real <= 0:
+        return -w*w/2 + complex(mp.polylog(2, -mp.exp(mp.mpc(w.real, w.imag))))
+    return -w*w - PI**2/6 - complex(mp.polylog(2, -mp.exp(mp.mpc(-w.real, -w.imag))))
 def psi(w):
     return -G0(w).imag/(2*PI) + min(w.real, 0.0)
-d45 = cmath.exp(-1j*PI/4); worst_seg = -1e9; worst_rest = -1e9
-for r in np.concatenate([np.linspace(-1, -1e-4, 2000), np.linspace(1e-4, 1, 2000)]):
-    w = r*d45; worst_seg = max(worst_seg, psi(w)/abs(w))
-for th in np.linspace(-PI/4, -PI/18, 300):                    # right arc |w| = 1
-    worst_rest = max(worst_rest, psi(cmath.exp(1j*th)))
-for th in np.linspace(3*PI/4, PI - PI/18, 300):               # left arc |w| = 1
-    worst_rest = max(worst_rest, psi(cmath.exp(1j*th)))
-dL = cmath.exp(-1j*PI/18)
-for r in np.concatenate([np.linspace(-18, -1, 1500), np.linspace(1, 18, 1500)]):
-    worst_rest = max(worst_rest, psi(r*dL))
-print("   max psi(w)/|w| on the -45 degree segment: %.4f;  max psi on the arcs and on L, 1 <= |w| <= 18: %.4f" % (worst_seg, worst_rest))
-ok(worst_seg <= -0.05 and worst_rest <= -0.05, "5. Lemma P346 (grid): psi <= -0.05|w| on the segment, psi <= -0.05 on the arcs and on L up to |w| = 18")
+d45 = cmath.exp(-1j*PI/4); BETA = math.log(2)/(2*PI*2**0.5)
+worst = -1e9; rs = np.concatenate([-np.geomspace(30, 1e-4, 4000), np.geomspace(1e-4, 30, 4000)])
+for r in rs:
+    worst = max(worst, psi(r*d45)/(BETA*abs(r)))
+sig = max(abs(1/(1 + cmath.exp(-r*d45))) if r > 0 else abs(cmath.exp(r*d45)/(1 + cmath.exp(r*d45)))/math.exp((r*d45).real) for r in np.linspace(-40, 40, 80001))
+print("   max psi(w)/(beta|w|) on the -45 degree line through 0, |w| <= 30: %.5f (beta = log 2/(2 pi sqrt2) = %.5f); max |sigma(s)| e^{-min(Re s, 0)}: %.4f" % (worst, BETA, sig))
+ok(worst <= -0.9999 and sig <= 1.075, "5. Lemma P346 (proved in the addendum; here on a grid as a check): psi <= -beta|w| on the whole -45 degree line through 0, and |sigma(s)| <= 1.075 e^{min(Re s, 0)} there")
 print("\n%d of %d checks passed in %.1f s" % (N_OK, N_ALL, time.time() - T0))
