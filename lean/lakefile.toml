@@ -1,7 +1,7 @@
 name = "MockTheta"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["MockTheta"]
+defaultTargets = ["MockTheta", "QSeries"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
@@ -25,3 +25,8 @@ rev = "dd2ad2fe532b84a189812a30e3d3aec15a87eb60"
 
 [[lean_lib]]
 name = "MockTheta"
+
+# General-purpose results extracted from MockTheta, cleaned up and documented (see QSeries/README.md).
+# Must not import MockTheta.
+[[lean_lib]]
+name = "QSeries"
