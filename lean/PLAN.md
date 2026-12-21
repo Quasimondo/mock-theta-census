@@ -496,3 +496,8 @@ Corollary 113, v250 Lemma P338, Theorem 274 (`BlrRoots.lean`), Lemma 8.1 and The
 Lemma P339, Theorem 275 (`BlrRadial*.lean`), Lemma 2.2 = v197 Corollary 58 (a), (b) (`BlrCor58.lean`,
 `BlrRadialCone.lean`). Not formalised: Corollary 58 (c) (needs v151 Corollary 27), and the paper's
 Corollary 1.2, which quotes the Hecke-type formulas N⁺₃ = F₁, N⁺₁ = −F₃ of BLR.
+
+**Palomar registry (21 Dec 2026).** Wrappers for Palomar live in the separate public repository
+https://github.com/Quasimondo/Quasimondo-Lean (one folder per entry; status table in its
+`NOTES.md`). First entry: `IrrationalityCor54` (irrationality paper Corollary 5.4), pinned to
+mock-theta-census `e56de13`, Comparator-checked locally; not yet submitted.
