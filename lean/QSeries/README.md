@@ -85,6 +85,10 @@ RogersRamanujan, never `MockTheta`.
   `M² ≤ 3T(M) ≤ M² + 2M`; degrees of the odd and even window divisors `~ M²/3`, `~ M²/6`.
 - `LogBound.lean`: `|log |Φ_n(x)|| ≤ 2` for real `|x| ≤ 1/2`, hence
   `|log |∏_{d∈S} Φ_{f(d)}(x)^{⌊M/d⌋}|| ≤ 2M(1 + log M)` for `S ⊆ [1, M]`.
+- `Pade.lean`: cyclotomic factors of the Padé approximants of Fine's series
+  (`QSeries.Identities.Pade`) with `Q = q^δ`: if `Φ_d ∣ cᵖ + zᵖ − 1`, `p = d/gcd(d, δ)`, then
+  `Φ_d^{⌈⌊M/p⌋/2⌉} ∣ Q_M(z)` and (for `c ≠ 1`) `Φ_d^{⌊M/(2p)⌋} ∣ P_M(z)`, over `ℂ[q]` and over
+  `S[q]` for every domain `S ↪ ℂ` (`cyclotomic_pow_dvd_padeDenom_padeNum`).
 
 ### Analytic q-series (`QSeries/Analytic/`)
 
