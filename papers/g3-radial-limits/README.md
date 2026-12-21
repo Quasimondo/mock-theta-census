@@ -1,7 +1,7 @@
 # Radial limits of the universal mock theta function g₃ at every root of unity
 
-**Submitted to Hexagon on 20 Dec 2026 as hexagon:2612.05061v1** (by Mario; CC BY 4.0), under review; it becomes public at
-https://hexagonmath.org/2612.05061v1 after approval. Do not submit it again; a correction goes in as a new version.
+**Published on Hexagon on 21 Dec 2026 as hexagon:2612.05061v1: https://hexagonmath.org/2612.05061v1** (submitted by Mario
+on 20 Dec 2026; CC BY 4.0). Do not submit it again; a correction goes in as a new version.
 Proofread by Claude Opus on 20 Dec 2026 in two rounds (`proofread.md`); 22 pages. A full paper from addenda v238 and v242 (Gemini Neon):
 the four finite expressions for g₃ at a root of unity are one rational function G_m (Theorem 250), the conjecture of
 Jang and Löbrich in corrected form (Corollary 102), the radial limits for ‖α‖ < 1/6 (Theorem 251) and at the
