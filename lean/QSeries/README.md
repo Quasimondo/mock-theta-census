@@ -86,6 +86,22 @@ RogersRamanujan, never `MockTheta`.
 - `LogBound.lean`: `|log |Φ_n(x)|| ≤ 2` for real `|x| ≤ 1/2`, hence
   `|log |∏_{d∈S} Φ_{f(d)}(x)^{⌊M/d⌋}|| ≤ 2M(1 + log M)` for `S ⊆ [1, M]`.
 
+### Analytic q-series (`QSeries/Analytic/`)
+
+- `QPochhammerInf.lean`: RogersRamanujan's `qPochhammerInf a q` in a complete normed field
+  (`‖q‖ < 1`) is the convergent product `∏(1 − aqⁱ)`, the limit of `(a; q)_n`;
+  `(a; q)_∞ = (1 − a)(aq; q)_∞ = (a; q)_n(aqⁿ; q)_∞`, `‖(a; q)_∞‖ ≤ exp(‖a‖/(1 − ‖q‖))`,
+  `(a; q)_∞ → 1` as `a → 0`, and Euler's sum `Σ_r q^{(i+1)r}(q^{r+1}; q)_∞ = (q; q)_i`.
+- `RootOfUnity.lean`: `(Qⁿ; Q)_∞` for `Q = ζe^{−t}` near a primitive `m`-th root of unity:
+  `‖1 − ζ^D y‖ ≥ c_m` (`c_m = sin(2π/m)` for `m ≥ 5`, `1` for `m ≤ 4`) for `m ∤ D`, `y ≥ 0`;
+  `log ‖(Qⁿ; Q)_∞‖ ≤ −e^{−mnt}/(m²t) + C_m log(1/(1 − e^{−nt}))`; the three regimes in `n`
+  (`≤ e t³` up to `S₀(t)`, `≤ e` beyond); a bound for all `t > 0`; `(Qⁿ; Q)_∞ → 0` radially.
+- `FormalToAnalytic.lean`: if `f = Σ_i p_i` coefficientwise (`p_i` polynomials) and
+  `Σ_{i,k} ‖[X^k]p_i‖‖Q‖^k < ∞` (e.g. from a majorant), then `Σ_k ([X^k]f)Q^k` converges
+  absolutely to `Σ_i p_i(Q)`; also for `ℤ[X]`, `ℤ⟦X⟧`, and for sums over the even numbers.
+- `RealBounds.lean`: `1/(1 − e^{−s}) ≤ 1 + 1/s`, `(1/t)^N e^{−a/t} → 0`, `t^ρ(A − log t) → 0`
+  as `t → 0⁺`, and `Σ_{i,j≥0} e^{−l(i+1)(j+1)} ≤ (1 + log(1 + 1/l))/l`.
+
 ## Licence
 
 MIT, as the rest of the repository (`../../LICENSE`).

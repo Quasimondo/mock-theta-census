@@ -17,6 +17,10 @@ public import QSeries.Cyclotomic.Divisor
 public import QSeries.Cyclotomic.Totient
 public import QSeries.Cyclotomic.Degree
 public import QSeries.Cyclotomic.LogBound
+public import QSeries.Analytic.QPochhammerInf
+public import QSeries.Analytic.RealBounds
+public import QSeries.Analytic.RootOfUnity
+public import QSeries.Analytic.FormalToAnalytic
 
 /-!
 # QSeries
