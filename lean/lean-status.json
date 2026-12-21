@@ -6224,7 +6224,7 @@
    "v": 250,
    "kind": "Theorem",
    "label": "275",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "2": "proved",
@@ -6254,6 +6254,14 @@
      "file": "lean/MockTheta/BlrRadialThm275.lean",
      "line": 277,
      "scope": "**Theorem 275 (3)** (v250; the paper's Theorem 1.6). For a primitive `m`-th root of unity `ζ`, as `t → 0⁺`: `G₁(1; ζe^{−t}) → 2F₁(ζ⁻¹)`, `1 − G₃(1; ζe^{−t}) → 2F₃(ζ⁻¹)`; `P₁(ζe^{−t}) → −F₁(ζ⁻¹) = 2P₁^term(ζ)`, `P₃(ζe^{−t}) → F₃(ζ⁻¹) = 2P₃^term(ζ)`; and the single-sum tails `Σ_{n≥m} (Q)_n Q^{n+1} h_n(Q) → F₁(ζ⁻¹)`, `Σ_{n≥m+1} (Q)_{n−1} Qⁿ h_n(Q) → −F₃(ζ⁻¹)`."
+    },
+    {
+     "name": "MockTheta.BlrRadial.theorem275",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/BlrRadialThm275.lean",
+     "line": 343,
+     "scope": "**v250 Theorem 275**, all three parts: (1) the single-sum, double-sum and row forms of `G₁`, `G₃` (`theorem275_1`), (2) their radial limits at a primitive `m`-th root of unity for `‖x‖ < 1` (`theorem275_2`), and (3) the limits at `x = 1`, those of the cone sums `P₁`, `P₃` of Theorem 103, `−F₁(ζ⁻¹) = 2P₁^term(ζ)` and `F₃(ζ⁻¹) = 2P₃^term(ζ)`, and of the single-sum tails (`theorem275_3`)."
     }
    ]
   }

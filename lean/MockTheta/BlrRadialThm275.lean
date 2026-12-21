@@ -329,4 +329,19 @@ theorem theorem275_3 (hm : 0 < m) (hζ : IsPrimitiveRoot ζ m) :
     rw [e3, show 1 - 2 * blc_F3 ζ⁻¹ m - (1 - blc_F3 ζ⁻¹ m) = -blc_F3 ζ⁻¹ m by ring] at this
     simpa only [blc_h] using this
 
+/-- **v250 Theorem 275**, all three parts: (1) the single-sum, double-sum and row forms of
+`G₁`, `G₃` (`theorem275_1`), (2) their radial limits at a primitive `m`-th root of unity for
+`‖x‖ < 1` (`theorem275_2`), and (3) the limits at `x = 1`, those of the cone sums `P₁`, `P₃` of
+Theorem 103, `−F₁(ζ⁻¹) = 2P₁^term(ζ)` and `F₃(ζ⁻¹) = 2P₃^term(ζ)`, and of the single-sum tails
+(`theorem275_3`).
+
+Scope: as in the three parts (`Q, x, ζ ∈ ℂ`, `‖Q‖ < 1`, `Q = ζe^{−t}` with `t → 0⁺`); the
+statements are those of `theorem275_1`, `theorem275_2`, `theorem275_3`, quantified over all their
+arguments. Nothing omitted.
+
+[formalises: v250 Theorem 275] -/
+theorem theorem275 :
+    type_of% @theorem275_1 ∧ type_of% @theorem275_2 ∧ type_of% @theorem275_3 :=
+  ⟨@theorem275_1, @theorem275_2, @theorem275_3⟩
+
 end MockTheta.BlrRadial
