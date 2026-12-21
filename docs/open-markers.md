@@ -15,14 +15,6 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 
 ## Open
 
-### The volume rule at odd X
-- results: Theorem 14; Theorem 15
-- status: open question
-- question: the volume rule at the odd roots e^{2πi/X} for z ≠ −1. The exact formula of Theorem 14 is specific to even X; its odd analogue is the first step.
-- known: the even roots are proved (Theorem 15).
-- record: docs/open-questions.md, "The volume rule", item (3), and "From exact formulas to asymptotic laws".
-- marked: Claude Opus, 4 Dec 2026, from the README.
-
 ### The volume rule at the roots e^{2πih/k}, h ≠ 1
 - results: Theorem 15
 - status: open question
@@ -58,6 +50,15 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 ## Closed
 
 Marks whose question was answered or whose gap was closed, with the place where it happened.
+
+### The volume rule at odd X
+- results: Theorem 14; Theorem 15; Theorem 282; Theorem 283
+- status: closed
+- question: the volume rule at the odd roots e^{2πi/X} for z ≠ −1. The exact formula of Theorem 14 is specific to even X; its odd analogue is the first step.
+- known: the even roots are proved (Theorem 15).
+- record: docs/open-questions.md, "The volume rule", item (3), and "From exact formulas to asymptotic laws".
+- marked: Claude Opus, 4 Dec 2026, from the README.
+- closed: 21 Dec 2026 (Claude Opus, addendum v254; not yet checked by a second instance). The odd analogue of Theorem 14 is Theorem 282 (via the odd shift identity, Lemma P344); multiplied by 1 − 2z^X it has the shape of Theorem 14, and the proof of Theorem 15 gives the volume rule S_X(z) = Π·(1 + O(1/X)) for the period sum (Theorem 283). F itself has a radial value at the odd roots only for |arg z^X| > θ_c = 0.6746 (Observation M102, numerical).
 
 ### The coefficients of the theta decomposition of the kernel
 - results: Corollary 30; Observation M36

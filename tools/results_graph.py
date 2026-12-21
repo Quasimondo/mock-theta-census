@@ -423,7 +423,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      250: 'The Maass forms of BLR, k = 1',                         # two-variable refinement & direct q-series proof of factor-2 limits
                      251: 'BLR for general k: the components',                     # Habiro congruences & radial limits for u_{-kappa}, V_{-kappa}, F_2, F_4, all k >= 1
                      252: 'The z-family, roots of unity',                          # uniform volume rule as z -> 1 & explicit sector bound eps(a) >= Vol(a)/1801
-                     253: 'The z-family, roots of unity'}                          # g_3 boundary: P326 (a) = Gauss sum x Baxter's cyclic sums (KMS limit)
+                     253: 'The z-family, roots of unity',                          # g_3 boundary: P326 (a) = Gauss sum x Baxter's cyclic sums (KMS limit)
+                     254: 'The z-family, roots of unity'}                          # odd X: Theorem 282 (odd Theorem 14), Theorem 283 (odd volume rule), Stokes line M102
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:
