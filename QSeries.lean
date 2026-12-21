@@ -1,0 +1,32 @@
+module
+
+public import QSeries.Irrationality.Basic
+public import QSeries.Irrationality.Pade
+public import QSeries.Irrationality.Eisenstein
+public import QSeries.Ball.Basic
+public import QSeries.Ball.Series
+public import QSeries.Identities.RogersSzego
+public import QSeries.Identities.Mehler
+public import QSeries.Identities.RogersFine
+public import QSeries.Identities.Pade
+public import QSeries.Cyclotomic.Window
+public import QSeries.Cyclotomic.Factors
+public import QSeries.Cyclotomic.QPochhammer
+public import QSeries.Cyclotomic.Product
+public import QSeries.Cyclotomic.Divisor
+public import QSeries.Cyclotomic.Totient
+public import QSeries.Cyclotomic.Degree
+public import QSeries.Cyclotomic.LogBound
+public import QSeries.Cyclotomic.Pade
+public import QSeries.Analytic.QPochhammerInf
+public import QSeries.Analytic.RealBounds
+public import QSeries.Analytic.RootOfUnity
+public import QSeries.Analytic.FormalToAnalytic
+
+/-!
+# QSeries
+
+General-purpose Lean 4 results on q-series, irrationality exponents and certified numerics,
+extracted from the mock theta census formalisation (`MockTheta`) and cleaned up for reuse.
+Depends only on Mathlib and RogersRamanujan. See `QSeries/README.md`.
+-/

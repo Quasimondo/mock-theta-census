@@ -1,0 +1,111 @@
+# QSeries
+
+General-purpose Lean 4 material extracted from the `MockTheta` formalisation of this repository,
+cleaned up and documented so that it can be used on its own. None of it was available in Mathlib
+or in [RogersRamanujan](https://github.com/AxiomMath/RogersRamanujan) (the q-series library we
+build on) when it was written.
+
+The library is meant to become a separate repository later; until then it lives here as its own
+Lake library (`lean_lib QSeries` in `../lakefile.toml`). It imports only Mathlib and
+RogersRamanujan, never `MockTheta`.
+
+## Conventions
+
+- Namespace `QSeries.<Area>`; file names in `UpperCamelCase` under `QSeries/<Area>/`.
+- Finite and infinite q-Pochhammer symbols are RogersRamanujan's `qPochhammer a q n` and
+  `qPochhammerInf a q` wherever they fit; a local definition (e.g. for analytic infinite products
+  over `ℂ`) states its relation to them.
+- Statements in the generality the proof allows (any commutative ring, any field, any normed
+  field), with general names; no project prefixes, no fixed `Q = s²` or `q = 1/b`.
+- Every file has a module docstring (what, sources, what is not covered); every public theorem a
+  docstring with the mathematical statement and, for classical identities, a reference.
+- No `sorry`, no `native_decide`, no warnings; axioms only `propext`, `Classical.choice`,
+  `Quot.sound`; lines at most 100 characters.
+
+## Contents
+
+(filled in per area)
+
+### Irrationality exponents (`QSeries/Irrationality/`)
+
+- `Basic.lean`: `ExponentLE ξ m` (`μ(ξ) ≤ m`), its link to Mathlib's `LiouvilleWith`, and the
+  criterion `irrational_and_exponentLE_of_approx`: approximations `p_M, q_M` in a subring
+  `𝒪 ⊆ ℂ` whose nonzero elements have norm `≥ 1` (`ℤ`, the Eisenstein integers, …) with
+  `|q_M| ≤ e^{(α+o(1))a_M}`, `|q_Mξ − p_M| = e^{−(β+o(1))a_M}` give `ξ ∉ ℚ`, `μ(ξ) ≤ 1 + α/β`;
+  `…_int` for `𝒪 = ℤ`.
+- `Pade.lean`: the method of Padé-type approximants with a cancelled common divisor at `q = 1/b`,
+  `|b| ≥ 2`: `irrational_and_exponentLE_of_pade` (over `𝒪`) and `…_pade_int` (over `ℤ`) give
+  `μ ≤ 1 + (d₀ − c₀)/(e₀ − d₀ + c₀)` from degree, remainder and divisor growth rates
+  `d₀M², e₀M², c₀M²`.
+- `Eisenstein.lean`: `ℤ[ω]` as a `Subring ℂ` with `‖x‖ ≥ 1` on nonzero elements.
+
+### Ball arithmetic (`QSeries/Ball/`)
+
+- `Basic.lean`: complex balls with integer centre and radius at the fixed scale `2⁶⁴`, with
+  `add`, `neg`, `mul`, `divInt`, `mulI`, conjugation, rationals, `π`, and the checks `absGe`,
+  `absLe`; each operation has a membership lemma, so a `Bool` check evaluated by
+  `decide +kernel` proves a numerical statement without `native_decide`.
+- `Series.lean`: `e^z` (`expB`, `expB8`), the series `Σ z^{j+1}/(j+1)^e` with the geometric tail
+  (`polylogSeries`: `Li₂`, `−log(1 − z)`), polynomials; two worked examples.
+
+### Classical q-series identities (`QSeries/Identities/`)
+
+- `RogersSzego.lean`: Rogers–Szegő polynomials `rogersSzego q m x = Σ [m; i]_q xⁱ` with
+  `H_{m+1}(qx) = H_m(qx) + q^{m+1}x H_m(x)` (and the form with `x/q`), continuous q-Hermite
+  polynomials `qHermite q ζ n = Σ [n; i]_q ζ^{n−2i}` with the three-term recurrence; any
+  commutative ring.
+- `Mehler.lean`: in `B⟦X⟧` (any commutative ring `B`), the generating function
+  `Σ tⁿH_n(z)/(Q)_n = 1/((tz)_∞(t/z)_∞)` and the **q-Mehler formula**
+  `Σ H_κ(z) h_κ(t,u)/(Q)_κ = (tu)_∞/((tz)_∞(t/z)_∞(uz)_∞(u/z)_∞)`.
+- `RogersFine.lean`: Fine's function `fineF Q c z = Σ zⁿ/(c; Q)_n` over `ℝ`/`ℂ` and the
+  **Rogers–Fine identity** for `a = 0`, `‖Q‖, ‖c‖, ‖z‖ ≤ 1/2`.
+- `Pade.lean`: explicit `[M/M]` **Padé approximants** of `Σ zⁿ/(c; Q)_n` with the closed-form
+  remainder (q-Chu–Vandermonde through Rothe), the homogeneous Rothe identity, and the
+  q-difference equation of `F_c` with its iteration; any commutative ring.
+
+### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
+
+- `Window.lean`: counting in windows of consecutive indices: `c^{#}` divides `∏_{i<L} f(a+i)`
+  when `c ∣ f i` on a residue class (`pow_dvd_prod_window`, `pow_div_dvd_prod_window`), and a
+  periodic predicate that holds somewhere holds `⌊n/p⌋` times in `[0, n)`.
+- `Factors.lean`: `Φ_d ∣ 1 − Xⁿ` for `d ∣ n`; `Φ_{2r} ∣ 1 + Xⁿ` for `n ≡ r (mod 2r)`.
+- `QPochhammer.lean`: `Φ_d^{#{i<n : d ∣ s+δi}} ∣ (Xˢ; X^δ)_n`,
+  `Φ_{2r}^{#{i<n : s+δi ≡ r (2r)}} ∣ (−Xˢ; X^δ)_n`, and `Φ_d^{⌊M/d⌋}` divides every such window
+  of length `n ≥ M` once the congruence is solvable (RogersRamanujan's `qPochhammer`).
+- `Product.lean`: products `∏ Φ_{f(d)}^{e(d)}` of distinct cyclotomic polynomials: divisibility
+  from the factors (in `ℤ[X]` and in `K[X]`, `char K = 0`), monic, degree `Σ e(d)φ(f(d))`;
+  `Φ_d^e ∣ P` from multiplicity `≥ e` at every primitive `d`-th root; the root-level window count;
+  descent of a monic integer divisor along an injective ring map (e.g. `ℤ[ω] → ℂ`).
+- `Divisor.lean`: `∏_{d ∈ S} Φ_d^{⌊M/d⌋} ∣ (Xˢ; X^δ)_n` and the `(−Xˢ; X^δ)_n` version for all
+  windows of length `n ≥ M`; the cases `∏_{d ≤ M odd} Φ_d^{⌊M/d⌋} ∣ (Xˢ; X²)_n` and
+  `∏_{d ≤ M even} Φ_d^{⌊M/d⌋} ∣ (−Xˢ; X)_n`.
+- `Totient.lean`: Gauss's `Σ_{d≤k} ⌊k/d⌋φ(d) = k(k+1)/2`; `Σ_{d≤n} φ(d) ~ 3n²/π²`;
+  `Σ_{d≤n odd} φ(d) ~ 2n²/π²`; `Σ_{d odd} ν_d(k)φ(d) = k²`.
+- `Degree.lean`: `∏_{d≤M} Φ_d^{⌊M/d⌋} = ∏_{n≤M}(Xⁿ − 1)`; `T(M) = Σ_{d≤M odd} ⌊M/d⌋φ(d)` with
+  `M² ≤ 3T(M) ≤ M² + 2M`; degrees of the odd and even window divisors `~ M²/3`, `~ M²/6`.
+- `LogBound.lean`: `|log |Φ_n(x)|| ≤ 2` for real `|x| ≤ 1/2`, hence
+  `|log |∏_{d∈S} Φ_{f(d)}(x)^{⌊M/d⌋}|| ≤ 2M(1 + log M)` for `S ⊆ [1, M]`.
+- `Pade.lean`: cyclotomic factors of the Padé approximants of Fine's series
+  (`QSeries.Identities.Pade`) with `Q = q^δ`: if `Φ_d ∣ cᵖ + zᵖ − 1`, `p = d/gcd(d, δ)`, then
+  `Φ_d^{⌈⌊M/p⌋/2⌉} ∣ Q_M(z)` and (for `c ≠ 1`) `Φ_d^{⌊M/(2p)⌋} ∣ P_M(z)`, over `ℂ[q]` and over
+  `S[q]` for every domain `S ↪ ℂ` (`cyclotomic_pow_dvd_padeDenom_padeNum`).
+
+### Analytic q-series (`QSeries/Analytic/`)
+
+- `QPochhammerInf.lean`: RogersRamanujan's `qPochhammerInf a q` in a complete normed field
+  (`‖q‖ < 1`) is the convergent product `∏(1 − aqⁱ)`, the limit of `(a; q)_n`;
+  `(a; q)_∞ = (1 − a)(aq; q)_∞ = (a; q)_n(aqⁿ; q)_∞`, `‖(a; q)_∞‖ ≤ exp(‖a‖/(1 − ‖q‖))`,
+  `(a; q)_∞ → 1` as `a → 0`, and Euler's sum `Σ_r q^{(i+1)r}(q^{r+1}; q)_∞ = (q; q)_i`.
+- `RootOfUnity.lean`: `(Qⁿ; Q)_∞` for `Q = ζe^{−t}` near a primitive `m`-th root of unity:
+  `‖1 − ζ^D y‖ ≥ c_m` (`c_m = sin(2π/m)` for `m ≥ 5`, `1` for `m ≤ 4`) for `m ∤ D`, `y ≥ 0`;
+  `log ‖(Qⁿ; Q)_∞‖ ≤ −e^{−mnt}/(m²t) + C_m log(1/(1 − e^{−nt}))`; the three regimes in `n`
+  (`≤ e t³` up to `S₀(t)`, `≤ e` beyond); a bound for all `t > 0`; `(Qⁿ; Q)_∞ → 0` radially.
+- `FormalToAnalytic.lean`: if `f = Σ_i p_i` coefficientwise (`p_i` polynomials) and
+  `Σ_{i,k} ‖[X^k]p_i‖‖Q‖^k < ∞` (e.g. from a majorant), then `Σ_k ([X^k]f)Q^k` converges
+  absolutely to `Σ_i p_i(Q)`; also for `ℤ[X]`, `ℤ⟦X⟧`, and for sums over the even numbers.
+- `RealBounds.lean`: `1/(1 − e^{−s}) ≤ 1 + 1/s`, `(1/t)^N e^{−a/t} → 0`, `t^ρ(A − log t) → 0`
+  as `t → 0⁺`, and `Σ_{i,j≥0} e^{−l(i+1)(j+1)} ≤ (1 + log(1 + 1/l))/l`.
+
+## Licence
+
+MIT, as the rest of the repository (`../../LICENSE`).
