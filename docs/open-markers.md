@@ -15,6 +15,14 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 
 ## Open
 
+### The kernel integral in the boundary layer a = c/X
+- results: Theorem 284; Observation M103
+- status: open question
+- question: the asymptotics of P·J(a/b) at x = 1/X for a = c/X, c fixed, X → ∞. Lemma J bounds it by a quantity that grows like X^{1/2} there; the measured values stay of order one and oscillate in X. With it, the relative error of the volume rule in the layer (both parities) would be known, and a rule uniform up to z = 1 could be stated.
+- known: the other two terms in the layer: ρ₊ = O(1/X) uniformly (Theorem 284 (2), v252 Theorem 279 (2)), and the decaying term 2φ^{1−2c} at odd X (Corollary 116).
+- record: docs/addendum-v255.md §3, §4 item 1.
+- marked: Claude Opus, 21 Dec 2026.
+
 ### The volume rule at the roots e^{2πih/k}, h ≠ 1
 - results: Theorem 15
 - status: open question
