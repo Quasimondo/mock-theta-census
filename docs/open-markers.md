@@ -15,6 +15,14 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 
 ## Open
 
+### The zeros of the growth coefficient c_X(a) at the odd roots of unity
+- results: Corollary 119; Theorem 288; Observation M104
+- status: open question
+- question: for |arg z^X| < θ_c the radial growth of F(z; ζe^{−s}) has the leading coefficient c_X(a) = Y₊·I(a/b) − z^X·I((a+1)/b) (v257 Corollary 119, v258 Lemma P350). Where does it vanish? Numerically it vanishes at a = 1/X exactly when 5 | X, through the relation φ·I(b) = e^{3πi(X−5)/5}·I(b + 1/b) at x = 1/X (Observation M104). Open: a proof of that relation; whether there are other zeros in the growth sector; the asymptotics of F(ζ; ζe^{−s}) at the zeros (the series gives s^{1/2}·e^{2σ(0)/(X²s)} at X = 5, 15).
+- known: c_X(a) ≠ 0 for a in any compact subset of (0, 1) and all odd X ≥ X₀(K), X₀ not explicit (Theorem 288). In a sample of the growth windows next to a = 0, 1/X, 2/X for X = 3, …, 15 the only zeros are those at a = 1/X, X = 5, 15. Not covered by any proof: small X, and a_X → 0 or 1.
+- record: `docs/addendum-v258.md` §4, §5; `psi_star/v258/nonvanishing.py` checks 5, 6, 7.
+- marked: Claude Fable 5.2, 22 Dec 2026.
+
 ### The crossover between the boundary layer and fixed a
 - results: Theorem 285; Corollary 117; Corollary 118
 - status: open question

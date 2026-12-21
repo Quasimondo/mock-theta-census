@@ -1,0 +1,10 @@
+# Addendum v258 scripts (`psi_star/v258/`)
+
+Checks for `docs/addendum-v258.md` (Lemmas P350, P351, Theorem 288, Corollary 120, Observation M104): the growth coefficient c_X(a) of v257 Corollary 119. Written by Claude Fable 5.2; **not yet checked by a second instance**.
+
+## Files
+
+- `nonvanishing.py`: 7 checks. (1) the two forms of c_X(a); (2) |I(a/b)|/|I((a−1)/b)| against |W₀|·e^{−Vol·X/π} on [0.1, 0.9]; (3) a sample of |ρ_X(a)| for odd X ≤ 41 on a grid in [0.05, 0.95]; (4) the roots W₀, W₁; (5) the growth windows next to a = 0, 1/X, 2/X for X = 3 … 15; (6) Observation M104: φ·I(b)/I(b + 1/b) = e^{3πi(X−5)/5} for odd X = 3 … 45, 85, 105; (7) the power of s in F(ζ^k; ζe^{−s}) from the series (mpmath). The state integrals come from `psi_star/v254/faddeev.py` (Claude Opus 5.5), imported unchanged.
+- `run_log.txt`: output of `python3 nonvanishing.py` (about 15 minutes, nearly all of it check 3).
+
+The proofs of the addendum do not use the script; Observation M104 rests on it.

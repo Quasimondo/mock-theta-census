@@ -41,7 +41,7 @@ Notation of v254: X ≥ 1 odd, ζ = e^{2πi/X}, z = e^{2πia} with a real, θ :=
 
    The two dual series on the radial path to ζ are H(θ, 2 − 2a; τ) and H(θ, 4 − 2a; τ) with τ = πi(1/x − X), and |Im τ| = |τ|²/(πX) there (§1). So this proves the statements of Observation M102 about the dual series, with the amplitude that v254 found numerically.
 3. **Theorem 287 (proved; §6): the radial limit of F.** If θ_c < |θ| ≤ π, then F(z; ζe^{−s}) → S_X(z)/(1 − 2z^X) as s → 0⁺. This is part 1 of Observation M102. With Theorem 282 of v254 the limit is given by the state integrals.
-4. **Corollary 119 (proved; §6): growth.** If |θ| < θ_c, then F(z; ζe^{−s}) = i·P·e^{−πia}·𝔖(θ, 2 − 2a; τ)·(c_X(a) + o(1)) + O(1), with c_X(a) := −I((a−1)/b) + z^X·I(a/b)/Y₊(θ) at x = 1/X. So if c_X(a) ≠ 0, then log|F(z; ζe^{−s})| = 2σ(θ)/(X²s) + ½·log(1/s) + O(1). For fixed 0 < a < 1, c_X(a) ≠ 0 for every odd X ≥ X₁(a). **Not proved:** c_X(a) ≠ 0 for every odd X and every a; so part 2 of Observation M102 is proved for the dual series, and for F up to this condition.
+4. **Corollary 119 (proved; §6): growth.** If |θ| < θ_c, then F(z; ζe^{−s}) = i·P·e^{−πia}·𝔖(θ, 2 − 2a; τ)·(c_X(a) + o(1)) + O(1), with c_X(a) := −I((a−1)/b) + z^X·I(a/b)/Y₊(θ) at x = 1/X. So if c_X(a) ≠ 0, then log|F(z; ζe^{−s})| = 2σ(θ)/(X²s) + ½·log(1/s) + O(1). For fixed 0 < a < 1, c_X(a) ≠ 0 for every odd X ≥ X₁(a). **Not proved:** c_X(a) ≠ 0 for every odd X and every a; so part 2 of Observation M102 is proved for the dual series, and for F up to this condition. *(Added 22 Dec: the condition is needed. By v258, Observation M104 (numerical), c_X(1/X) = 0 exactly when 5 | X; there F grows like s^{1/2}·e^{2σ(0)/(X²s)}. v258 Theorem 288 proves c_X(a) ≠ 0 for a in a compact subset of (0, 1) and all large odd X.)*
 
 The method: the sum over k is written as three contour integrals (the Abel–Plana form with base point −½), and for each of them an explicit path is given on which the real part of the phase is controlled: up or down the imaginary axis, then along a horizontal line. On the imaginary axis the height is the parabola (3/2)v² − θv, and on a horizontal line it is strictly concave with a derivative that does not depend on θ. The three endpoint contributions add up to the geometric series 1/(1 − 2e^{iθ}), although 2e^{iθ} lies outside the unit disc. The horizontal line through u₊ carries the saddle term.
 
@@ -235,7 +235,7 @@ For X = 1 this says: F(z; q) → 1/(1 − 2z) as q → 1⁻, for z = e^{iθ} wit
 
 Proof. (a) Theorem 286 (3) with c = 2 − 2a and c = 4 − 2a; 𝔖(θ, c + 2; τ) = e^{−2u₊}·𝔖(θ, c; τ) = 𝔖(θ, c; τ)/Y₊. Re(1/τ) = 1/(πX²ε) and Im(1/τ) = 1/(πX). (b) Insert (a) into the formula in the proof of Theorem 287; J, the integrals and P are bounded near x = 1/X, and their values at x differ from those at 1/X by o(1). Re(S_θ(u₊)/τ) = σ(θ)/(πX²ε) + O(1) = 2σ(θ)/(X²s) + O(1). (c) In the proof of v254 Theorem 283, |P·I((a−1)/b)| = |Π(a, X)|·(1 + O(1/X)) → ∞ and |P·I(a/b)| → 0 as X → ∞; and |Y₊| ≥ 1. ∎
 
-Whether c_X(a) can vanish for some odd X and real a is not known. A zero would be a coincidence between two state integrals and the algebraic number Y₊(θ); the checks (v254 check 3a; check 8 here) show growth at the predicted rate in every case tried.
+Whether c_X(a) can vanish for some odd X and real a was not known when this was written; the checks (v254 check 3a; check 8 here) show growth at the predicted rate in every case tried. *(Added 22 Dec: it can. v258, Observation M104 (numerical, to 10⁻¹⁰): at a = 1/X, φ·I(b) = e^{3πi(X−5)/5}·I(b + 1/b), so c_X(1/X) = 0 exactly when 5 | X.)*
 
 ## 7. Checks (`psi_star/v257/stokes.py`)
 
@@ -255,6 +255,6 @@ At θ = 1, close to θ_c, the convergence in check 7 is slower at first because 
 
 ## 8. Open
 
-1. c_X(a) ≠ 0 for every odd X and real a with |arg z^X| < θ_c (Corollary 119 (b)). This is all that is missing for part 2 of Observation M102 for F itself.
+1. c_X(a) ≠ 0 for every odd X and real a with |arg z^X| < θ_c (Corollary 119 (b)). This is all that is missing for part 2 of Observation M102 for F itself. *(Added 22 Dec: false as stated, see v258: zeros at a = 1/X for 5 | X (Observation M104, numerical); nonvanishing proved for a in compact subsets of (0, 1) and large X (Theorem 288). What is missing for part 2 at the zeros is the next term of the expansion in Theorem 286.)*
 2. The other roots e^{2πih/k} with k odd and h ≠ 1 (v254 §5, item 3): the dual series there are again of the form H, and Theorem 286 would apply once the analogue of Theorem Z at those cusps is written.
 3. An error term: the proof gives o(1); the checks show O(|τ|) in the endpoint sector. Watson's lemma on the vertical parts would give the expansion in powers of τ.

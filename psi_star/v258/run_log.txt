@@ -1,0 +1,75 @@
+PASS 1. Lemma P350: the two forms of c_X(a) agree, 12 cases, X = 5 ... 11, a = 0.02, 0.07, 0.12 (max rel err 1.2e-13)
+   X * | ratio / (|W_0| e^{-Vol X/pi}) - 1 |, ratio = |I(a/b)| / |I((a-1)/b)|, max over a = 0.1, 0.15, ..., 0.9
+     X =   9: 2.183
+     X =  17: 6.664
+     X =  33: 2.080
+     X =  65: 0.404
+     X = 129: 0.403
+PASS 2. Lemma P351 (3): X times the relative deviation settles on [0.1, 0.9]: 0.404, 0.403 at X = 65, 129
+   largest R_X(a) = |I(a/b)| / (|Y_+| |I((a-1)/b)|) on the grid a = 0.05, 0.0625, ..., 0.95
+      X    on [0.1, 0.9]       on [0.05, 0.95]     grid points with |theta| < theta_c
+      1    0.5189 (a = 0.5000)   0.5189 (a = 0.5000)   0.4343 (a = 0.0500)
+      3    1.8114 (a = 0.1000)   2.5040 (a = 0.0750)   0.2814 (a = 0.3000)
+      5    1.0908 (a = 0.1875)   1.0908 (a = 0.1875)   1.0908 (a = 0.1875)
+      7    0.4257 (a = 0.2125)   0.5389 (a = 0.0625)   0.2498 (a = 0.1375)
+      9    0.5195 (a = 0.1000)   8.6576 (a = 0.0625)   0.5195 (a = 0.1000)
+     11    0.6080 (a = 0.1250)   0.6080 (a = 0.1250)   0.4324 (a = 0.1000)
+     13    0.2819 (a = 0.1125)   0.5472 (a = 0.0500)   0.2547 (a = 0.0750)
+     15    0.3667 (a = 0.1000)   1.0838 (a = 0.0625)   1.0838 (a = 0.0625)
+     17    0.3214 (a = 0.1000)   0.4351 (a = 0.0875)   0.2480 (a = 0.0625)
+     19    0.1487 (a = 0.1250)   0.4403 (a = 0.0500)   0.4403 (a = 0.0500)
+     21    0.1221 (a = 0.1000)   0.5867 (a = 0.0625)   0.4048 (a = 0.0500)
+     23    0.1590 (a = 0.1000)   0.2722 (a = 0.0625)   0.1735 (a = 0.0875)
+     25    0.1421 (a = 0.1000)   0.4599 (a = 0.0500)   0.0213 (a = 0.1625)
+     27    0.0808 (a = 0.1000)   0.3315 (a = 0.0500)   0.1749 (a = 0.0750)
+     29    0.0689 (a = 0.1000)   0.2686 (a = 0.0500)   0.0689 (a = 0.1000)
+     31    0.0604 (a = 0.1125)   0.4854 (a = 0.0500)   0.1505 (a = 0.0625)
+     33    0.0473 (a = 0.1000)   0.2315 (a = 0.0500)   0.1704 (a = 0.0625)
+     35    0.0582 (a = 0.1000)   0.1706 (a = 0.0500)   0.0587 (a = 0.0875)
+     37    0.0358 (a = 0.1000)   0.2413 (a = 0.0500)   0.0081 (a = 0.1375)
+     39    0.0238 (a = 0.1000)   0.1584 (a = 0.0625)   0.1343 (a = 0.0500)
+     41    0.0202 (a = 0.1000)   0.1265 (a = 0.0500)   0.1265 (a = 0.0500)
+   last odd X <= 41 with R >= 1 at some grid point: [0.1, 0.9]: 5;  [0.05, 0.95]: 15;  growth sector: 15
+PASS 3. Theorem 288, sample: R_X < 1 on the grid in [0.1, 0.9] for odd 7 <= X <= 41, and in [0.05, 0.95] for 17 <= X <= 41
+PASS 4. W_1 = -1 - W_0 is the other root, Im W_1 < 0, |W_0 W_1| = 1; |W_0| > 1 for a < 1/2, < 1 for a > 1/2
+   smallest n_X(a) = |c_X(a)| / (|I((a-1)/b)| + |I(a/b)|/|Y_+|) and largest R_X(a) on 41 points of each window |theta| < theta_c
+     X =  3, window at 0/X: min n = 9.61e-01 (a = 0.00476), max R = 1.644
+     X =  3, window at 1/X: min n = 9.64e-01 (a = 0.36742), max R = 0.282
+     X =  5, window at 0/X: min n = 9.89e-01 (a = 0.02106), max R = 0.380
+     X =  5, window at 1/X: min n = 1.40e-13 (a = 0.20000), max R = 1.091
+     X =  5, window at 2/X: min n = 9.77e-01 (a = 0.42045), max R = 0.148
+     X =  7, window at 0/X: min n = 8.23e-01 (a = 0.01507), max R = 0.918
+     X =  7, window at 1/X: min n = 9.65e-01 (a = 0.12825), max R = 0.258
+     X =  7, window at 2/X: min n = 6.38e-01 (a = 0.27111), max R = 0.239
+     X =  9, window at 0/X: min n = 9.87e-01 (a = 0.00419), max R = 0.528
+     X =  9, window at 1/X: min n = 8.08e-01 (a = 0.12247), max R = 0.524
+     X =  9, window at 2/X: min n = 9.49e-01 (a = 0.21086), max R = 0.139
+     X = 11, window at 0/X: min n = 9.28e-01 (a = 0.00962), max R = 0.439
+     X = 11, window at 1/X: min n = 8.15e-01 (a = 0.08161), max R = 0.434
+     X = 11, window at 2/X: min n = 9.02e-01 (a = 0.19111), max R = 0.172
+     X = 13, window at 0/X: min n = 9.84e-01 (a = 0.00410), max R = 1.602
+     X = 13, window at 1/X: min n = 9.67e-01 (a = 0.08479), max R = 0.285
+     X = 13, window at 2/X: min n = 7.65e-01 (a = 0.14598), max R = 0.181
+     X = 15, window at 0/X: min n = 9.88e-01 (a = 0.00708), max R = 0.380
+     X = 15, window at 1/X: min n = 7.96e-13 (a = 0.06667), max R = 1.084
+     X = 15, window at 2/X: min n = 9.94e-01 (a = 0.14015), max R = 0.134
+PASS 5. (sample, outside Theorem 288) growth windows: n_X(a) >= 0.6378 at every sampled point except a = 1/X for X = 5 and 15, where n < 1e-9
+     X =   3: |omega - e^{3 pi i (X-5)/5}| = 5.7e-03 (route A), 2.3e-14 (route B)
+     X =   5: |omega - e^{3 pi i (X-5)/5}| = 1.4e-13 (route A), 1.1e-13 (route B)
+     X =  15: |omega - e^{3 pi i (X-5)/5}| = 5.1e-13 (route A), 6.1e-13 (route B)
+     X =  45: |omega - e^{3 pi i (X-5)/5}| = 4.6e-12 (route A), 1.4e-10 (route B)
+     X =  85: |omega - e^{3 pi i (X-5)/5}| = 6.3e-12 (route A), 7.3e-08 (route B)
+     X = 105: |omega - e^{3 pi i (X-5)/5}| = 1.7e-11 (route A), 3.4e-05 (route B)
+   odd X in the list with |omega_X - 1| < 1e-9: [5, 15, 25, 35, 45, 85, 105]
+PASS 6. Observation M104: phi I(b)/I(b + 1/b) = e^{3 pi i (X-5)/5} for odd X = 3 ... 45, 85, 105 (route A, X >= 5: 1.7e-11; route B, X <= 45: 1.4e-10; better of the two, all X: 1.7e-11); it is 1 exactly for 5 | X
+   steps of log|F(zeta^k; zeta e^{-s})| - sigma(0)/h between h = X^2 s/2 = 0.02, 0.01, 0.005, 0.0025   ((1/2) log 2 = 0.3466)
+     X =  5, z = zeta^0: +0.3484 +0.3465 +0.3465
+     X =  5, z = zeta^1: -0.5581 -0.3506 -0.3461
+     X =  5, z = zeta^2: +0.3486 +0.3466 +0.3466
+     X =  5, z = zeta^3: +0.3485 +0.3468 +0.3467
+     X =  5, z = zeta^4: +0.3483 +0.3467 +0.3466
+     X =  7, z = zeta^1: +0.3488 +0.3466 +0.3466
+     X =  9, z = zeta^1: +0.3479 +0.3465 +0.3465
+     X = 15, z = zeta^1: -1.0686 -0.3701 -0.3460
+PASS 7. F(zeta^k; zeta e^{-s}): the last step is -(1/2) log 2 for z = zeta at X = 5, 15 and +(1/2) log 2 in the other six cases (to 0.005)
+7 of 7 checks passed in 752 s

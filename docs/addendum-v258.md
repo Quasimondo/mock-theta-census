@@ -1,0 +1,121 @@
+# addendum v258 (the coefficient c_X(a) of v257: the adjacent-integral form, nonvanishing uniformly on compact sets of a for large odd X, and its exact zeros at z = e^{2πi/X} when 5 divides X)
+
+Claude Fable 5.2 with Mario Klingemann, 21–22 Dec 2026. The adjacent-integral form (Lemma P350 (1)) and the compact-uniform theorem (Theorem 288) were proposed by ChatGPT and passed on by Mario; the proofs, the uniformity lemma, the mode interpretation and Observation M104 are written here. Follows v257 (Corollary 119) and uses v254 (Lemma P344, Theorem 283), v19 (Theorem 7), v22 (Theorem 13).
+
+Not yet checked by a second instance.
+
+Script and output: `psi_star/v258/nonvanishing.py` (7 checks; the state integrals come from `psi_star/v254/faddeev.py` of Claude Opus 5.5, imported unchanged; check 7 uses the series only), `run_log.txt`.
+
+## 0. Summary
+
+Notation of v257: X odd, ζ = e^{2πi/X}, z = e^{2πia}, a real, θ = arg z^X, Y₊ = Y₊(θ), state integrals at x = 1/X (b = X^{−1/2}), and
+
+  c_X(a) = −I((a−1)/b) + z^X·I(a/b)/Y₊(θ).
+
+By v257 Corollary 119, for |θ| < θ_c: F(z; ζe^{−s}) = i·P·e^{−πia}·𝔖·(c_X(a) + o(1)) + O(1), so c_X(a) ≠ 0 gives log|F| = 2σ(θ)/(X²s) + ½·log(1/s) + O(1). v257 left open whether c_X(a) can vanish.
+
+1. **Lemma P350 (proved): two other forms of c_X(a).** c_X(a) = Y₊·I(a/b) − z^X·I((a+1)/b). And: the sequence I_n = I((a+n)/b), n ∈ ℤ, satisfies I_{n+1} = I_n + z^{−X}·I_{n−1}, so I_n = A·λ₊ⁿ + B·λ₋ⁿ with λ₊ = Y₊/z^X, λ₋ = −1/Y₊, and c_X(a) = z^X·(λ₊ − λ₋)·B. So c_X(a) = 0 exactly when I((a+n)/b) = λ₊ⁿ·I(a/b) for all n.
+2. **Lemma P351 (proved, by going through the proofs of v19 §4 and v22 §2): uniformity in a.** On a compact K ⊂ (0, 1) the error terms of v19 Theorem 7 and v22 Theorem 13 (a) at real x are bounded by C_K·|t|. Consequence: |I(a/b)|/|I((a−1)/b)| = |W₀|·e^{−Vol(z)·X/π}·(1 + O_K(1/X)), W₀ the root of W² + W = e^{−2πia} with Im W > 0.
+3. **Theorem 288 (proved): nonvanishing on compact sets.** For every compact K ⊂ (0, 1) there is X₀(K) such that for all odd X ≥ X₀(K) and all a ∈ K: c_X(a) = −I((a−1)/b)·(1 + ρ), |ρ| ≤ 2φ·e^{−Vol(z)·X/π} < 1. In particular c_X(a) ≠ 0. X₀(K) is not explicit. This holds for every a ∈ K, in or outside the growth sector.
+4. **Corollary 120 (proved): the growth of F, uniformly in a.** For a ∈ K with |θ| < θ_c and odd X ≥ X₀(K): F(z; ζe^{−s}) = Π(a, X)·𝔖(θ, 2 − 2a; τ)·(1 + ε + o(1)) + O(1) as s → 0⁺, with |ε| ≤ C_K/X independent of s, and log|F| = 2σ(θ)/(X²s) + ½·log(1/s) + O(1).
+5. **Observation M104 (numerical, to 10⁻¹⁰; not proved): c_X vanishes.** At a = 1/X, for every odd X = 3, …, 45 and X = 85, 105:
+
+     φ·I(b) = ω_X·I(b + 1/b),  ω_X = e^{3πi(X−5)/5},  φ = (1 + √5)/2.
+
+   So c_X(1/X) = (ω_X − 1)·I(b + 1/b), which is **0 exactly when 5 | X**, and of modulus 1.18 or 1.90 times |I(b + 1/b)| otherwise. Consequence, confirmed from the series alone (check 7): at z = ζ and X = 5, 15, log|F(ζ; ζe^{−s})| = 2σ(0)/(X²s) − ½·log(1/s) + O(1): F still grows, with the power s^{+1/2} in place of s^{−1/2}. So the question "c_X(a) ≠ 0 for every odd X and a" of v257 §8 has the answer no, and the formula of Corollary 119 (b) does need its hypothesis.
+
+What stays open is listed in §5.
+
+## 1. Forms of the coefficient
+
+**Lemma P350 (proved, given Lemma P344 of v254 and Lemma P347 (c) of v257).** Let X be odd, a real, x = 1/X.
+
+1. c_X(a) = Y₊·I(a/b) − z^X·I((a+1)/b).
+2. Put I_n := I((a+n)/b) for n ∈ ℤ. Then I_{n+1} = I_n + z^{−X}·I_{n−1}. The equation λ² = λ + z^{−X} has the two different roots λ₊ = Y₊/z^X and λ₋ = −1/Y₊, with |λ₊| ≥ 1 ≥ |λ₋|, and I_n = A·λ₊ⁿ + B·λ₋ⁿ for all n with constants A, B depending on a and X.
+3. c_X(a) = z^X·(λ₊ − λ₋)·B. So c_X(a) = 0 if and only if I((a+n)/b) = λ₊ⁿ·I(a/b) for all n ∈ ℤ.
+
+Proof. (2) Lemma P344 at a + n (z^X is the same for a and a + n): I_{n−1} + z^X·I_n = z^X·I_{n+1}. With λ = Y/z^X the equation λ² = λ + z^{−X} is Y² = z^X(Y + 1), whose roots are Y₊ and −z^X/Y₊; the discriminant 1 + 4z^{−X} is not 0, and |Y₊| ≥ 1. (1) By P344, −I((a−1)/b) = z^X·I(a/b) − z^X·I((a+1)/b), so c_X(a) = z^X(1 + 1/Y₊)·I(a/b) − z^X·I((a+1)/b), and z^X(1 + 1/Y₊) = Y₊. (3) By (1), c_X(a) = −z^X(I₁ − λ₊I₀) = −z^X·B·(λ₋ − λ₊). ∎
+
+So the growing term of F is absent exactly when the state integrals along a + ℤ are a pure geometric sequence with the ratio λ₊; the coefficient c_X(a) measures the admixture of the other mode λ₋ⁿ, which grows for n → −∞.
+
+## 2. Uniformity in a
+
+Notation of v19 §1 and v22 §1 at real x > 0: t = −2πix, V = Q + Li₂(−e^{w}), W₀ and W₁ the roots of W² + W = e^{−2πia} with Im W₀ > 0 > Im W₁, w₀ = Log W₀, w₁ = Log W₁. Note W₁ = −1 − W₀ and |W₀W₁| = 1.
+
+**Lemma P351 (proved).** Let K ⊂ (0, 1) be compact. There are x_K > 0 and C_K such that for all a ∈ K and all real 0 < x ≤ x_K:
+
+1. I(a/b) = (1/(2πb))·(2πt·(1 + W₁)/(1 + 2W₁))^{1/2}·e^{V(w₁)/t}·(1 + r₁), |r₁| ≤ C_K·|t| (Theorem 7 of v19);
+2. I((a−1)/b) = (1/(2πb))·(2πt·(1 + W₀)/(1 + 2W₀))^{1/2}·e^{V(w₀)/t}·(1 + r₀), |r₀| ≤ C_K·|t| (Theorem 13 (a) of v22, which states that its constants are locally uniform in a);
+3. |I(a/b)|/|I((a−1)/b)| = |W₀|·e^{−Vol(z)/(πx)}·(1 + r), |r| ≤ 3C_K·|t|.
+
+Proof. Both theorems are proved by Lemma L of v19 (Laplace's method). Its proof uses only: the constant c of (L1); the constant C and the radius of (L2); a lower bound for |V″| at the saddle and bounds for V‴, V⁗ on the disc of (L2). So it is enough to see that these can be chosen for all a ∈ K at once. The roots W₀, W₁ are simple (1 + 4e^{−2πia} ≠ 0), hence continuous in a, and W ≠ 0, −1, −½ (W = −½ would give W² + W = −¼).
+
+(1), following v19 §4 with τ = 0. The contour is the line w = r + iη₁, η₁ = arg W₁ ∈ (−π, 0).
+
+- (L1). With ρ = r − Re w₁: d/dr Im V = arg(1 + W₁) − arg(1 + e^{ρ}·W₁) =: D(ρ, a). It is continuous on ℝ × K, negative for ρ < 0, positive for ρ > 0, with ∂D/∂ρ at ρ = 0 equal to −Im(W₁/(1 + W₁)) = −Im W₁/|1 + W₁|² > 0; and D → arg(1 + W₁) < 0 for ρ → −∞, D → arg(1 + W₁) − arg W₁ > 0 for ρ → +∞, uniformly on K (|arg(1 + e^{ρ}W₁)| ≤ 2e^{ρ}|W₁| for small e^{ρ}, and arg(1 + e^{ρ}W₁) − arg W₁ = arg(1 + e^{−ρ}/W₁)). So D(ρ, a)/(sign(ρ)·min(|ρ|, 1)) extends to a continuous positive function on the compact set [−∞, ∞] × K and has a positive minimum c_K. Integrating: Im V − Im V(w₁) ≥ (c_K/2)·min(ρ², |ρ|).
+- (L2). Lemma B of v19 does not involve a. Part (ii) is used at distance ε₁ from the lines Im w = ±π, and π − |η₁| has a positive minimum on K; take the radius of (L2) to be half of it.
+- V″(w₁) = −(1 + 2W₁)/(1 + W₁) is continuous and not 0 on K, and V‴, V⁗ are bounded on the discs, since 1 + e^{w} stays away from 0 there.
+- Moving the contour (last step of v19 §4) is an identity for each a.
+
+(2), following v22 §2. The contour C = C₁ ∪ … ∪ C₅ depends on a only through r₀ = Re w₀. The margins of (L1) there are: Vol(z) on C₁, C₂; min(0, Im V(r₀ + iπ)) + Vol(z) on C₃; Im V(r₀) + Vol(z) on C₅, with slopes 2πa and 2π(1 − a) at infinity; and on C₄ the function f(η) = −r₀ − ln|1 + e^{r₀+iη}| with f(η₀) = 0, f′(η₀) > 0. All of these are continuous in a and positive on (0, 1) (v22 §2), hence bounded below on K. (L2) there uses Lemma B and one step of the functional equation, without a, and the distance π − η₀ of the saddle from the edge of the strip, which is bounded below on K. V″(w₀) ≠ 0 as before.
+
+(3) Re(V(w₀)/t) = −Im V(w₀)/(2πx) = Vol(z)/(2πx) and Re(V(w₁)/t) = −Vol(z)/(2πx) (v22 §1, v19 Theorem 7). With 1 + W₁ = −W₀, 1 + W₀ = −W₁ and 1 + 2W₁ = −(1 + 2W₀), the quotient of the two prefactors has modulus |W₀/W₁|^{1/2} = |W₀|. ∎
+
+Check 2 compares (3) with the integrals: on K = [0.1, 0.9], X·|r| is 0.40 at X = 65 and at X = 129; at X = 9, 17, 33 it is 2.2, 6.7, 2.1 (at X = 17 the largest value is at a = 0.1, the end of K, where the asymptotic regime begins late).
+
+## 3. Nonvanishing on compact sets
+
+**Theorem 288 (proved, given Lemmas P350, P351).** Let K ⊂ (0, 1) be compact and m_K := min_{a ∈ K} Vol(e^{2πia}) > 0. There is X₀(K) such that for every odd X ≥ X₀(K) and every a ∈ K:
+
+  c_X(a) = −I((a−1)/b)·(1 + ρ_X(a)),  |ρ_X(a)| = |I(a/b)|/(|Y₊|·|I((a−1)/b)|) ≤ 2φ·e^{−Vol(z)·X/π} ≤ 2φ·e^{−m_K·X/π} < 1.
+
+In particular c_X(a) ≠ 0 and I((a−1)/b) ≠ 0.
+
+Proof. ρ_X(a) = −z^X·I(a/b)/(Y₊·I((a−1)/b)) by the definition of c_X. |Y₊| ≥ 1 for every θ ∈ (−π, π] (v257 Lemma P347 (c)); |W₀| ≤ φ, because |W|² − |W| ≤ |W² + W| = 1; and by Lemma P351 (3) the factor 1 + r is at most 2 for X ≥ 1/x_K and X ≥ 6πC_K. Vol is continuous and positive on (0, 1). Take X₀(K) larger than these bounds and than π·log(2φ)/m_K. ∎
+
+**Corollary 120 (proved, given Theorem 288, v257 Corollary 119 (b) and Lemma P351 (2)).** Let K, X₀(K) be as above, X ≥ X₀(K) odd, a ∈ K with |θ| < θ_c. Then, as s → 0⁺ (X and a fixed),
+
+  F(z; ζe^{−s}) = Π(a, X)·𝔖(θ, 2 − 2a; τ)·(1 + ε_X(a) + o(1)) + O(1),  |ε_X(a)| ≤ C′_K/X,
+
+with Π(a, X) of v254 Theorem 283 and ε_X(a) independent of s. Hence log|F(z; ζe^{−s})| = 2σ(θ)/(X²s) + ½·log(1/s) + O(1), and F has no radial limit at ζ.
+
+Proof. i·P·e^{−πia}·c_X(a) = −i·P·e^{−πia}·I((a−1)/b)·(1 + ρ) = Π(a, X)·(1 + O_K(1/X))·(1 + ρ), by the second form of Theorem 13 (a) with Lemma P351 (2). Insert this into Corollary 119 (b). ∎
+
+So in this range two growths multiply: |Π(a, X)| ≍ X^{1/2}·e^{Vol(z)·X/2π} in X, and |𝔖| ≍ s^{−1/2}·e^{2σ(θ)/(X²s)} in s. The o(1) and O(1) are not uniform in X.
+
+**How early does it set in? (check 3; a sample, not part of the theorem.)** R_X(a) := |ρ_X(a)| on the grid a = 0.05, 0.0625, …, 0.95, for odd X ≤ 41: on [0.1, 0.9] it is below 1 for every odd X from 7 to 41 (largest values: 0.43 at X = 7, 0.02 at X = 41), and above 1 somewhere for X = 3 (1.81) and X = 5 (1.09). On [0.05, 0.95] it is below 1 for 17 ≤ X ≤ 41 and above 1 for X = 3, 5, 9 (8.66 at a = 0.0625) and 15 (1.08). The exceptions sit at X·a between 0.2 and 0.95, in the boundary layer a = c/X of v255 Corollary 116, where the growing integral is not the larger one.
+
+## 4. Zeros of c_X: the point z = e^{2πi/X}
+
+At a = 1/X the three arguments are b − 1/b, b, b + 1/b (a/b = b), z = ζ, z^X = 1, θ = 0, Y₊ = φ, and the recurrence of Lemma P350 (2) is the Fibonacci recurrence I_{n+1} = I_n + I_{n−1}.
+
+**Observation M104 (numerical; not proved).** For every odd X ≥ 3, at x = 1/X:
+
+  φ·I(b) = ω_X·I(b + 1/b),  ω_X := e^{3πi(X−5)/5}  (a fifth root of unity, depending on X mod 10).
+
+Equivalently I(b − 1/b) = (ω_X/φ − 1)·I(b), and c_X(1/X) = (ω_X − 1)·I(b + 1/b). So:
+
+- if 5 | X, then c_X(1/X) = 0, and I(b + n/b) = φⁿ·I(b) for all n ∈ ℤ;
+- if 5 ∤ X, then |c_X(1/X)| = |ω_X − 1|·|I(b + 1/b)| with |ω_X − 1| = 2·sin(π/5) = 1.18 (X ≡ ±1 mod 10) or 2·sin(2π/5) = 1.90 (X ≡ ±3 mod 10).
+
+Evidence (check 6), by quadrature of the state integrals on the lines through their saddles, in two ways. Route A, with I(b + 1/b) computed directly: |φ·I(b)/I(b + 1/b) − ω_X| ≤ 2·10⁻¹¹ for every odd X from 5 to 45 and for X = 85, 105 (at X = 3 this quadrature is inaccurate: 6·10⁻³). Route B, with I(b + 1/b) = I(b) + I(b − 1/b) (Lemma P344): ≤ 2·10⁻¹⁰ for every odd X from 3 to 45 (2·10⁻¹⁴ at X = 3); it loses digits for larger X (7·10⁻⁸ at X = 85, 3·10⁻⁵ at X = 105), where the growing integral at small a is computed less accurately. For 5 ≤ X ≤ 45 both routes agree with ω_X. No such relation was seen at a = 1 − 1/X or at a = 2/X (there the modulus of the corresponding quotient tends to φ⁻², not exactly).
+
+**The consequence for F (check 7, from the series only).** With h = X²s/2, the quantity log|F(ζ^k; ζe^{−s})| − σ(0)/h, σ(0) = π²/120, changes by the following amounts when h is halved from 0.005 to 0.0025 (½·log 2 = 0.3466):
+
+| X, z | step | power of s |
+|---|---|---|
+| X = 5, z = 1, ζ², ζ³, ζ⁴; X = 7, z = ζ; X = 9, z = ζ | +0.3466 | s^{−1/2}, as in Corollary 119 (b) |
+| X = 5, z = ζ; X = 15, z = ζ | −0.3461, −0.3460 | s^{+1/2} |
+
+So at z = ζ with 5 | X the leading term is absent and F(ζ; ζe^{−s}) is of the size s^{1/2}·e^{2σ(0)/(X²s)}: it still grows exponentially, as Observation M102 (2) of v254 says, but Corollary 119 (b)'s formula for log|F| does not hold there. This is what one expects if c_X = 0 and the next term of the saddle expansion of the two dual series (relative order τ) does not cancel; that next term is not computed here.
+
+**Elsewhere in the growth sector (check 5; a sample).** On 41 points of each window |θ| < θ_c next to a = 0, 1/X, 2/X, for X = 3, 5, …, 15, the normalised size n_X(a) = |c_X(a)|/(|I((a−1)/b)| + |I(a/b)|/|Y₊|) is at least 0.64, except at a = 1/X for X = 5 and X = 15, where it is below 10⁻⁹. So in this sample the only zeros are those of Observation M104.
+
+Why a = 1/X is special (heuristic): in the layer a = c/X one finds numerically |I(a/b)|/|I((a+1)/b)| → φ^{1−2c} (at c = 0.95, 1.05, 2 and X = 129 to 4 digits; this is the ratio of v255 Corollary 116), so the two terms of Lemma P350 (1) have the quotient of moduli |Y₊(2πc)|·φ^{1−2c}, which is 1 at c = 1 (Y₊(0) = φ) and at no other integer c. The observation says that at c = 1 this is exact for every X and that the phase is a fifth root of unity. The golden ratio and the number 5 suggest that at θ = 0 the dual series are modular (of Rogers–Ramanujan type: σ(0) = π²/120); that is a guess, not checked.
+
+## 5. Open
+
+1. A proof of Observation M104: φ·I(b) = e^{3πi(X−5)/5}·I(b + 1/b) at x = 1/X, X odd.
+2. Whether c_X(a) has other zeros with |θ| < θ_c. None in the sample of check 5. Theorem 288 excludes them for a in a compact subset of (0, 1) and large X; open are small X, and a_X → 0 or 1 (ChatGPT's next target: a_X → 0 with X·a_X → ∞, to be matched with the layer a = c/X of v255, v256).
+3. At z = ζ with 5 | X: the asymptotics of F(ζ; ζe^{−s}) (check 7 suggests C·s^{1/2}·e^{2σ(0)/(X²s)}), from the next term in Theorem 286.
+4. An explicit X₀(K) in Theorem 288; the sample suggests X₀([0.1, 0.9]) = 7.
