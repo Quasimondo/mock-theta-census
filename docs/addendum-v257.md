@@ -158,7 +158,7 @@ For Γ₀ = Γ(v°) with 0 < v° ≤ 0.53·θ: on its vertical part, by (3.1) an
 
   V₀ → A₀ := i∫_0^∞ e^{L(−½+iy)} dy = −e^{−L/2}/L.
 
-*The sum of the three limits.* For Re L < 0 and |Im L| < 2π, Lemma P349 for f(κ) = e^{Lκ} with Γ₀ = [−½, ∞) and vertical Γ_± gives Σ_k e^{Lk} = 1/(1 − e^L) = −e^{−L/2}/L + A₊(L) + A₋(L). Both sides are analytic in L on {|Im L| < 2π} \ {0}. So the identity holds there, and at L = log 2 + iθ:
+*The sum of the three limits.* For Re L < 0 and |Im L| < 2π, Lemma P349 for f(κ) = e^{Lκ} with Γ₀ = [−½, ∞) and Γ_± = Γ(±Y)·(the vertical segment to −½ ± iY, then the horizontal ray), in the limit Y → ∞, gives Σ_k e^{Lk} = 1/(1 − e^L) = −e^{−L/2}/L + A₊(L) + A₋(L): on the horizontal rays |e^{Lκ}·kernel| ≤ 2e^{Re L·x}·e^{(|Im L| − 2π)Y}, which tends to 0 after integration over x. The integrals A₊(L) and A₋(L) converge for Im L > −2π and Im L < 2π respectively, so both sides are analytic in L on {|Im L| < 2π} \ {0}. So the identity holds there, and at L = log 2 + iθ:
 
   A₀ + A₊ + A₋ = 1/(1 − 2e^{iθ}).  (5.1)
 
