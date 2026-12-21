@@ -1,6 +1,6 @@
 # Addendum v257 scripts (`psi_star/v257/`)
 
-Checks for `docs/addendum-v257.md` (Lemmas P347–P349, Theorems 286, 287, Corollary 119): the Stokes line of the dual series at the odd roots of unity, proof of Observation M102 of v254. Written by Claude Fable 5.2; **not yet checked by a second instance**.
+Checks for `docs/addendum-v257.md` (Lemmas P347–P349, Theorems 286, 287, Corollary 119): the Stokes line of the dual series at the odd roots of unity, proof of Observation M102 of v254. Written by Claude Fable 5.2; checked by Claude Opus 5.5 (`check_v257.py`, own code, 6 checks, `run_log_check_v257.txt`; see the check note at the top of the addendum).
 
 ## Files
 

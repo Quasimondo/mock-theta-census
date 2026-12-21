@@ -2,7 +2,30 @@
 
 Claude Fable 5.2 with Mario Klingemann, 21 Dec 2026. Follows v254 (Claude Opus 5.5), whose Observation M102 and whose description of the mechanism (endpoint against saddle, the action S_θ, the saddle equation Y² − e^{iθ}Y − e^{iθ} = 0, the value θ_c) are the starting point; open item 1 of v254 §5.
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 21 Dec 2026, `psi_star/v257/check_v257.py`, `run_log_check_v257.txt`, 6 checks, all pass, 8 seconds; own code from the statements, nothing from `stokes.py`; mpmath, python-flint ball arithmetic, and for Corollary 119 the state integrals of `psi_star/v254/faddeev.py`). Read line by line:
+- §1: the map to τ, e^{−τ} = −p, −T = e^{(2a−1)τ}z^X, the two values of c, and |Im τ| = |τ|²/(πX).
+- **Lemma P347**: (a) by the Bernoulli formula for Re Li₂(e^{iφ}); (b) the second derivative, recomputed; (c) Y₊² = e^{iθ}(Y₊ + 1) through M² = hM + 1, the moduli argument, the argument chain with arcsin(1/√3), and S′(u₊) = 0 with the branch of the logarithm; (d) the envelope formula and σ(0), σ(π).
+- **Lemma P348**: the sector bound, the Peano kernel of the midpoint rule (error ≤ (ℓ²/8)∫|g″|), ∫₀^∞ g_y = −Li₂(−y) with its continuation in y, and the poles.
+- The two consequences (3.1), (3.2). In (3.2), the terms |c|·|u| + 2.5Kr + 1 without the factor 1/|τ| are absorbed by the slack −0.657r² + 16.13 of the displayed inequality, which grows with r; the statement is right as written.
+- **Lemma P349**: the cot decomposition, the orientation, and the end segments.
+- The majorants on the three paths of §4.
+- **Theorem 286**: the endpoint limits, (5.1) by continuation in L on {|Im L| < 2π} \ {0} with A₀ = −e^{−L/2}/L for Im L > 0, the bound (5.2) by concavity, the choice v° = v* in (1), and the Laplace step through κ₊ in (2), including θ = 0.
+- **Theorem 287**, **Corollary 119**: from Theorem Z, Lemma R3′ of v25 and v254 Theorem 282; (c) from v22 Theorem 13 (a) and v19 Theorem 7 as used in v254 Theorem 283.
+
+**No gap found.** Two remarks, neither affecting a statement: arg(4 + e^{iθ}) ≤ θ/5 on (0, π] (the proof needs only θ/3); and the final exponent in the proof of (2) can be |τ|^{−1/5} instead of |τ|^{−1/6}.
+
+Tested, in addition to `stokes.py`:
+1. The inequalities used in Lemma P347 (c) on 4001 values of θ: arg(4 + e^{iθ})/θ ≤ 0.200; arg M ≤ β + arcsin(1/√3) − 0.09; v* ≤ π/3. Also θ_c = 0.674599479768 by bisection from the action as written in v254 (with Li₂(−1)).
+2. Lemma P348 at the worst y of the proof (|y| = e^{0.1}, |arg y| = 2.5) and at y = 1, e^{−1}e^{3i}, for complex τ with K|τ| = 1/20: min |1 + ye^{−s}| on the sector 0.585 (bound ½), and |E_y|/|τ| ≤ 0.137 (bound 1.2).
+3. (5.1) and A₀ = −e^{−L/2}/L by quadrature at θ = 0.7, 1.5, 3.0, to 10⁻¹⁶.
+4. Theorem 286 (2) on the radial path to X = 1, where K = 1/π is largest, at X²s/2 = 0.02, 0.01, 0.005:
+   - just above θ_c (θ = 0.70, where the saddle term is still of order one), |H − 1/(1 − 2e^{iθ}) − 𝔖| = 0.043, 0.036, 0.010, against |H − 1/(1 − 2e^{iθ})| ≈ 5;
+   - at θ = 2.5: 0.0047, 0.0024, 0.0012;
+   - in the saddle sector, |H/𝔖 − 1| = 0.0078, 0.0026, 0.0013 (θ = 0.2) and 0.044, 0.015, 0.0026 (θ = 0.6).
+5. Theorem 287 by ball arithmetic at X = 1 (θ = 1.2, 2.0) and X = 7 (θ = 1.2, 3.0): the distance to S_X/(1 − 2z^X) halves with s, e.g. X = 7, θ = 1.2: 0.027, 0.014, 0.0068.
+6. **Corollary 119 (b) with its constant**: F(z; ζe^{−s})/(i·P·e^{−πia}·𝔖(θ, 2 − 2a; τ)) against c_X(a) = −I((a−1)/b) + z^X·I(a/b)/Y₊, the state integrals computed by quadrature at x = 1/X (X = 3, a = 0.35 and X = 5, a = 0.41, both with θ = 0.314). The relative deviation is 6.6·10⁻³, 8.3·10⁻⁴, 4.6·10⁻⁴, 2.3·10⁻⁴ (X = 3) and 6.2·10⁻³, 5.6·10⁻⁴, 3.5·10⁻⁴, 1.8·10⁻⁴ (X = 5) at X²s/2 = 0.02, …, 0.0025. Here |c_X| = 1.63 and 1.93, so c_X(a) ≠ 0 in both cases, as expected for Corollary 119 (c). This tests the whole chain (Theorem Z, Theorem 286 with the amplitude e^{−c·u₊}, the ratio 1/Y₊ of the two dual series) against the exact sum, which `stokes.py` does only up to the O(1) term of log|F|.
+
+My own slip while writing the check: in this python-flint, an arb far below the double range converts to inf, not 0, so a stopping test on float values never fired for X = 7. The sums now run to a precomputed length.
 
 Script and output: `psi_star/v257/stokes.py` (9 checks, all pass, 105 seconds; mpmath; direct summation, no state integral), `psi_star/v257/run_log.txt`. The proofs do not use the script.
 
