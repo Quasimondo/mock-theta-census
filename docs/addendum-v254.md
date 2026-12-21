@@ -61,7 +61,7 @@ Remarks.
 
 ## 3. On the unit circle: the Stokes line (Observation M102) and the volume rule (Theorem 283)
 
-**Observation M102 (verified; not proved).** Let X be odd, z = e^{2πia} with a real, θ = arg z^X ∈ (−π, π].
+**Observation M102 (verified; not proved).** Let X be odd, z = e^{2πia} with a real, θ = arg z^X ∈ (−π, π]. *(Added 21 Dec: v257 proves part 1 (Theorem 287), and both parts for the dual series (Theorem 286); part 2 for F is proved there up to the condition c_X(a) ≠ 0 (Corollary 119), which holds for large X.)*
 
 1. If |θ| > θ_c = 0.674599479768…, then F(z; ζ·e^{−s}) → S_X(z)/(1 − 2z^X) as s → 0⁺ (and then, by Theorem 282, the radial value is given by the state integrals); the dual series tend to 1/(1 − 2z^X).
 2. If |θ| < θ_c, F(z; ζ·e^{−s}) grows exponentially as s → 0⁺, and so do 𝒲(T), 𝒲(p²T).
@@ -106,6 +106,6 @@ It treats only the dual series. What holds: the reduction to the reduced series 
 
 ## 5. Open
 
-1. A proof of Observation M102: the radial limit of F (or of the dual series, which is the same kind of series) in the sector |θ| > θ_c, and the growth for |θ| < θ_c. For the sector, a proof would have to deform the sum into a contour and control the endpoint as in Lemma P34 of v71, with a complex phase.
+1. (Largely done in v257: the sector for F and both sectors for the dual series; open there: c_X(a) ≠ 0 for all X.) A proof of Observation M102: the radial limit of F (or of the dual series, which is the same kind of series) in the sector |θ| > θ_c, and the growth for |θ| < θ_c. For the sector, a proof would have to deform the sum into a contour and control the endpoint as in Lemma P34 of v71, with a complex phase.
 2. The uniform versions of the volume rule near z = 1 (v27 §1, v252 Theorems 279–280) at odd X.
 3. The other roots e^{2πih/k} with h ≠ 1 (item (4) of the volume rule): the block multiplier at a primitive k-th root with k odd is again 2z^k, so the same picture is expected.

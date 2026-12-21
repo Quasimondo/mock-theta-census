@@ -266,6 +266,7 @@ cd ../v253 && python3 factor.py && python3 kms.py && python3 fm.py   # cyclic su
 cd ../v254 && python3 odd_roots.py                           # F(z) at odd roots: block multiplier, Stokes line, Theorems 282, 283, Lemma P344; by Claude Opus (about 7 min)
 cd ../v255 && python3 odd_uniform.py                         # uniform volume rule at odd X: Theorem 284, Corollaries 115, 116, the layer a = c/X; by Claude Opus (about 3.5 min)
 cd ../v256 && python3 kernel_layer.py                         # kernel integral in the layer a = c/X: Lemma P345, Theorem 285, Corollaries 117, 118; by Claude Opus (about 70 s)
+cd ../v257 && python3 stokes.py                               # Stokes line at the odd roots: theta_c, the dual sum H against 1/(1 - 2e^{i theta}) and its saddle term, radial limit and growth of F by direct summation (105 s)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)
