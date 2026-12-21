@@ -425,7 +425,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      252: 'The z-family, roots of unity',                          # uniform volume rule as z -> 1 & explicit sector bound eps(a) >= Vol(a)/1801
                      253: 'The z-family, roots of unity',                          # g_3 boundary: P326 (a) = Gauss sum x Baxter's cyclic sums (KMS limit)
                      254: 'The z-family, roots of unity',                          # odd X: Theorem 282 (odd Theorem 14), Theorem 283 (odd volume rule), Stokes line M102
-                     255: 'The z-family, roots of unity'}                          # uniform volume rule at odd X: doubled decaying term, K(a) unchanged
+                     255: 'The z-family, roots of unity',                          # uniform volume rule at odd X: doubled decaying term, K(a) unchanged
+                     256: 'The z-family, roots of unity'}                          # kernel integral in the layer a = c/X: endpoint at w = 0, phi^{1-2c} at both parities
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

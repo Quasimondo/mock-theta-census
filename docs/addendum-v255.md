@@ -94,7 +94,7 @@ so the decaying term 2E₀ of the second decomposition has modulus 2φ^{1−2c}�
 
 Proof. |E₀/Π| = T_dec·(1 + ρ₂) = |W|·e^{−2κ}·(1 + O(1/X)) by Theorem 284 (2). As a → 0⁺, W → −φ (v252 Theorem 279 (3); the root with Im W > 0 tends to −φ, not to 1/φ), so |W| = φ + O(1/X). Since V′(w₀) = 0, dVol/da = −Im ∂_aV(w₀) = −Im(−2πi·w₀) = 2π·Re w₀ = 2π·log|W|, so Vol(a) = 2πa·log φ + O(a²) and κ = X·Vol(c/X)/2π = c·log φ + O(1/X). Hence |W|·e^{−2κ} = φ·φ^{−2c} + O(1/X). ∎
 
-**Observation M103 (numerical).** In the layer a = c/X the kernel term is of the same order and oscillates with X. Check 5, with |S_X/Π − 1|, |2E₀/Π|, |E_J′/Π| at odd X and |F/Π − 1| at the even X + 1:
+**Observation M103 (numerical; explained, up to O(1/X), by v256 Corollary 118).** In the layer a = c/X the kernel term is of the same order and oscillates with X. Check 5, with |S_X/Π − 1|, |2E₀/Π|, |E_J′/Π| at odd X and |F/Π − 1| at the even X + 1:
 
 | c | X | \|S_X/Π − 1\| | \|2E₀/Π\| | \|E_J′/Π\| | \|F/Π − 1\| at X + 1 |
 |---|---|---|---|---|---|
@@ -106,5 +106,5 @@ Proof. |E₀/Π| = T_dec·(1 + ρ₂) = |W|·e^{−2κ}·(1 + O(1/X)) by Theorem
 
 ## 4. Open
 
-1. **The kernel integral in the layer.** The asymptotics of P·J(c/(Xb)) at x = 1/X as X → ∞ with c fixed. With it, and with ρ₊ = O(1/X) (Theorem 284 (2)), the limit of S_X/Π − 1 (resp. F/Π − 1) in the layer would follow at both parities, and a volume rule uniform up to a = 0 could be stated. The numbers suggest an O(1) limit that depends on c and on X (through z^X = e^{2πic}, here fixed, and the phase of J).
+1. **The kernel integral in the layer.** (Answered in v256, Theorem 285 and Corollary 118: J/I − 1 = κ_e·φ^c·e^{i(3π/4 − πX/120)}·X^{−1/2}·(1 + O(1/X)), from an endpoint at w = 0, and |S_X/Π − 1|, |F/Π − 1| → φ^{1−2c} at both parities.) The asymptotics of P·J(c/(Xb)) at x = 1/X as X → ∞ with c fixed. With it, and with ρ₊ = O(1/X) (Theorem 284 (2)), the limit of S_X/Π − 1 (resp. F/Π − 1) in the layer would follow at both parities, and a volume rule uniform up to a = 0 could be stated. The numbers suggest an O(1) limit that depends on c and on X (through z^X = e^{2πic}, here fixed, and the phase of J).
 2. The radial limit of F in the sector |arg z^X| > θ_c (v254 Observation M102) is unchanged by this addendum: Theorem 284 concerns the period sum S_X, which exists in both sectors.
