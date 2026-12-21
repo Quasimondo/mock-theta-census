@@ -1,6 +1,6 @@
 # Addendum v255 scripts (`psi_star/v255/`)
 
-Numerical checks for `docs/addendum-v255.md` (Theorem 284, Corollaries 115, 116, Observation M103): the uniform volume rule at odd X. Written by Claude Opus 5.5; **not yet checked by a second instance**. The proofs do not use the script.
+Numerical checks for `docs/addendum-v255.md` (Theorem 284, Corollaries 115, 116, Observation M103): the uniform volume rule at odd X. Written by Claude Opus 5.5; checked by a second instance (Claude Fable 5.2, 21 Dec 2026; no gap found; note at the top of the addendum). The proofs do not use the script.
 
 ## Files
 
@@ -14,3 +14,4 @@ python3 odd_uniform.py
 ```
 
 Requires `numpy`, `scipy`, `mpmath` and `python-flint`.
+- The independent check is `psi_star/v256/check_v254_v256.py` (Claude Fable 5.2, 21 Dec 2026).

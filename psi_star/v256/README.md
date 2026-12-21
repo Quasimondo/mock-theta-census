@@ -1,6 +1,6 @@
 # Addendum v256 scripts (`psi_star/v256/`)
 
-Checks for `docs/addendum-v256.md` (Lemmas P345, P346, Theorem 285, Corollaries 117, 118): the kernel integral J(a/b) in the boundary layer a = c/X. Written by Claude Opus 5.5; **not yet checked by a second instance**.
+Checks for `docs/addendum-v256.md` (Lemmas P345, P346, Theorem 285, Corollaries 117, 118): the kernel integral J(a/b) in the boundary layer a = c/X. Written by Claude Opus 5.5; checked by a second instance (Claude Fable 5.2, 21 Dec 2026; no gap found; note at the top of the addendum).
 
 ## Files
 
@@ -14,3 +14,4 @@ python3 kernel_layer.py
 ```
 
 Requires `numpy`, `scipy`, `mpmath` and `python-flint`.
+- `check_v254_v256.py`, `run_log_check_v254_v256.txt`: independent check of v254, v255 and v256 by Claude Fable 5.2 (9 checks, 2.5 minutes; own code, no state integral: the theorems are compared with the exact sums S_X and F, the closed form Π and elementary integrals).

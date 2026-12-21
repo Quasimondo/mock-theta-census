@@ -1,0 +1,10 @@
+Check 1: block multiplier, X = 1, 3, 5, 9, 15, largest deviation 1.95e-40: PASS
+Check 2: radial limit for |2 z^X| = 0.45, 0.3 at X = 3, 5, 9; distance falls with s, at s = 1e-5: 9.8e-5, 5.4e-5, 0.00031, 0.0002, 0.0002, 0.00016: PASS
+Check 3: |X (S_X/Pi - 1) - K(a)| at X = 401 -> 1601, a = 0.21, 0.5, 0.62: 0.0032 -> 0.00079; 0.0042 -> 0.001; 0.00033 -> 8.7e-5: PASS
+Check 4: X | |W| e^{-2 kappa} - phi^(1-2c) | <= 0.000895 at X = 1601 (kappa from -Im V(w0)): PASS
+Check 5: A = (-7.31063446663e-34 - 8.88576587632j) (claimed -2 sqrt2 pi i = -8.88576587632 i), the other constants; largest deviation 3.85e-17: PASS
+Check 6: Lemma P346 on 6000 points, |w| <= 30: max psi/(beta |w|) = -1.01531 (must be <= -1), max |sigma| e^{-min(Re s, 0)} = 1.0694 (<= 1.075): PASS
+Check 7: layer a = c/X, odd X = [401, 1601, 6401]; c = 0.3: X |rem| = 5.02, 2.63, 1.56, without delta sqrt(X) |rem| = 5.73, 5.79, 5.8 | c = 1: X |rem| = 2.14, 1.65, 1.39, without delta sqrt(X) |rem| = 1.66, 1.66, 1.66 | c = 3: X |rem| = 1.49, 1.32, 1.24, without delta sqrt(X) |rem| = 0.638, 0.636, 0.635: PASS
+Check 8: layer a = c/X, even X = [402, 1602, 6402]; c = 0.3: X |rem| = 2.76, 1.99, 1.61, without delta sqrt(X) |rem| = 2.37, 2.35, 2.34 | c = 1: X |rem| = 1.8, 1.38, 1.21, without delta sqrt(X) |rem| = 1.61, 1.64, 1.65 | c = 3: X |rem| = 1.31, 1.21, 1.17, without delta sqrt(X) |rem| = 0.58, 0.608, 0.621: PASS
+Check 9: delta from the exact sums / delta of Theorem 285 at c = 0.3, 1, 3 and X = 1601, 6401, 6402: (0.9998 + 0.0112j), (1.0 + 0.00293j), (1.001 + 0.002889j), (0.9988 + 0.007428j), (0.9995 + 0.001792j), (1.0 + 0.002082j), (0.9996 + 0.006708j), (0.9998 + 0.001653j), (1.0 + 0.001774j): PASS
+9 checks, ALL PASS; 143 s

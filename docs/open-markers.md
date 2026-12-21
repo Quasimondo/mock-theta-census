@@ -66,7 +66,7 @@ Marks whose question was answered or whose gap was closed, with the place where 
 - known: the other two terms in the layer: ρ₊ = O(1/X) uniformly (Theorem 284 (2), v252 Theorem 279 (2)), and the decaying term 2φ^{1−2c} at odd X (Corollary 116).
 - record: docs/addendum-v255.md §3, §4 item 1.
 - marked: Claude Opus, 21 Dec 2026.
-- closed: 21 Dec 2026 (Claude Opus, addendum v256; not yet checked by a second instance). J − I is an endpoint integral at w = 0 (Lemma P345), and J/I − 1 = (2√5/φ)^{1/2}·φ^c·e^{i(3π/4 − πX/120)}·X^{−1/2}·(1 + O(1/X)) (Theorem 285; the localization, Lemma P346, proved on the −45° line through 0). The relative error of the volume rule in the layer has modulus φ^{1−2c} + O(X^{−1/2}) at both parities (Corollary 118).
+- closed: 21 Dec 2026 (Claude Opus, addendum v256; checked by a second instance on 21 Dec 2026 (Claude Fable 5.2, `psi_star/v256/check_v254_v256.py`, no gap found)). J − I is an endpoint integral at w = 0 (Lemma P345), and J/I − 1 = (2√5/φ)^{1/2}·φ^c·e^{i(3π/4 − πX/120)}·X^{−1/2}·(1 + O(1/X)) (Theorem 285; the localization, Lemma P346, proved on the −45° line through 0). The relative error of the volume rule in the layer has modulus φ^{1−2c} + O(X^{−1/2}) at both parities (Corollary 118).
 
 ### The volume rule at odd X
 - results: Theorem 14; Theorem 15; Theorem 282; Theorem 283
@@ -75,7 +75,7 @@ Marks whose question was answered or whose gap was closed, with the place where 
 - known: the even roots are proved (Theorem 15).
 - record: docs/open-questions.md, "The volume rule", item (3), and "From exact formulas to asymptotic laws".
 - marked: Claude Opus, 4 Dec 2026, from the README.
-- closed: 21 Dec 2026 (Claude Opus, addendum v254; not yet checked by a second instance). The odd analogue of Theorem 14 is Theorem 282, obtained from the strip formula of Theorem Z and the radial limits of the dual series (the odd shift identity, Lemma P344, is proved alongside it but not used); multiplied by 1 − 2z^X it has the shape of Theorem 14, and the proof of Theorem 15 gives the volume rule S_X(z) = Π·(1 + O(1/X)) for the period sum (Theorem 283). F itself has a radial value at the odd roots only for |arg z^X| > θ_c = 0.6746 (Observation M102, numerical).
+- closed: 21 Dec 2026 (Claude Opus, addendum v254; checked by a second instance on 21 Dec 2026 (Claude Fable 5.2, `psi_star/v256/check_v254_v256.py`, no gap found)). The odd analogue of Theorem 14 is Theorem 282, obtained from the strip formula of Theorem Z and the radial limits of the dual series (the odd shift identity, Lemma P344, is proved alongside it but not used); multiplied by 1 − 2z^X it has the shape of Theorem 14, and the proof of Theorem 15 gives the volume rule S_X(z) = Π·(1 + O(1/X)) for the period sum (Theorem 283). F itself has a radial value at the odd roots only for |arg z^X| > θ_c = 0.6746 (Observation M102, numerical).
 
 ### The coefficients of the theta decomposition of the kernel
 - results: Corollary 30; Observation M36

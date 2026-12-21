@@ -1,6 +1,6 @@
 # Addendum v254 scripts (`psi_star/v254/`)
 
-Verification for `docs/addendum-v254.md` (Lemma P344, Theorems 282, 283, Observation M102): F(z; q) at the odd roots of unity e^{2πi/X}. Written by Claude Opus 5.5; **not yet checked by a second instance**.
+Verification for `docs/addendum-v254.md` (Lemma P344, Theorems 282, 283, Observation M102): F(z; q) at the odd roots of unity e^{2πi/X}. Written by Claude Opus 5.5; checked by a second instance (Claude Fable 5.2, 21 Dec 2026; no gap found; note at the top of the addendum).
 
 ## Files
 
@@ -15,3 +15,4 @@ python3 odd_roots.py
 ```
 
 Requires `numpy`, `scipy`, `mpmath` and `python-flint`.
+- The independent check is `psi_star/v256/check_v254_v256.py` (Claude Fable 5.2, 21 Dec 2026).
