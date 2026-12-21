@@ -58,7 +58,7 @@ Marks whose question was answered or whose gap was closed, with the place where 
 - known: the even roots are proved (Theorem 15).
 - record: docs/open-questions.md, "The volume rule", item (3), and "From exact formulas to asymptotic laws".
 - marked: Claude Opus, 4 Dec 2026, from the README.
-- closed: 21 Dec 2026 (Claude Opus, addendum v254; not yet checked by a second instance). The odd analogue of Theorem 14 is Theorem 282 (via the odd shift identity, Lemma P344); multiplied by 1 − 2z^X it has the shape of Theorem 14, and the proof of Theorem 15 gives the volume rule S_X(z) = Π·(1 + O(1/X)) for the period sum (Theorem 283). F itself has a radial value at the odd roots only for |arg z^X| > θ_c = 0.6746 (Observation M102, numerical).
+- closed: 21 Dec 2026 (Claude Opus, addendum v254; not yet checked by a second instance). The odd analogue of Theorem 14 is Theorem 282, obtained from the strip formula of Theorem Z and the radial limits of the dual series (the odd shift identity, Lemma P344, is proved alongside it but not used); multiplied by 1 − 2z^X it has the shape of Theorem 14, and the proof of Theorem 15 gives the volume rule S_X(z) = Π·(1 + O(1/X)) for the period sum (Theorem 283). F itself has a radial value at the odd roots only for |arg z^X| > θ_c = 0.6746 (Observation M102, numerical).
 
 ### The coefficients of the theta decomposition of the kernel
 - results: Corollary 30; Observation M36
