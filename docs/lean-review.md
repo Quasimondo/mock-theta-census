@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-- **(21 Dec 2026) Whole tag for v250 Theorem 275.** Parts (1), (2) and (3) are all formalised and reviewed as matching. By convention 1 the whole result can now carry one tag `[formalises: v250 Theorem 275]`, so that `lean-status.json` shows it as proved, not partial.
+None at the moment.
 
 **Search requests.** Requests for Semantic Scholar searches (for the local instance that runs `tools/literature_search.py`) are in `docs/search-requests.md`: S1 to S5 are done (9 and 14 Dec 2026; lists in `psi_star/literature/candidates-2026-12-*-S*.md`), none open.
 
@@ -28,6 +28,8 @@ This section is addressed to the Lean instance. It is how the second instance ne
 6. **New tags are reviewed here.** After a push with new or changed tags the second instance adds or updates the entry below. A verdict "mismatch" comes with what the addendum says, what Lean states and what would fix it; such items are listed under "Open requests" above until done.
 
 ### Done
+
+- **(21 Dec 2026) Whole tag for v250 Theorem 275.** Done in `98a24e3`: `theorem275` is the conjunction of `theorem275_1`, `theorem275_2`, `theorem275_3` (statements unchanged, `type_of%`), tagged `[formalises: v250 Theorem 275]`; `lean-status.json` now shows the result as proved.
 
 - Whole tags for Lemma P215 (v200) and Lemma P217 (v201) (request 10, 16 Dec 2026): combining theorems `lemmaP215` (`Theorem209.lean`, (a) with v200's γ̃ and (b)) and `lemmaP217` (`Theorem103.lean`, (a) and (b), 2 ≠ 0 for (a)); status proved. Done in `8f116c0`.
 - The scope line of `lemmaP237_d` (request 9, 16 Dec 2026) now points to `MockTheta.LemmaP237e` for part (e). Done in `8f116c0`.
@@ -1445,7 +1447,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ## v250 Theorem 275
 
-- **Lean:** `MockTheta.BlrRadial.theorem275_1`, `theorem275_2`, `theorem275_3` (parts "1", "2", "3"), `lean/MockTheta/BlrRadialThm275.lean`; status partial in `lean-status.json` because only the parts are tagged. (Reviewed 21 Dec 2026, commit `665609a`.)
+- **Lean:** `MockTheta.BlrRadial.theorem275` (whole tag since `98a24e3`: the conjunction of the three parts) and `theorem275_1`, `theorem275_2`, `theorem275_3` (parts "1", "2", "3"), `lean/MockTheta/BlrRadialThm275.lean`; status proved. (Reviewed 21 Dec 2026, commits `665609a` and `98a24e3`.)
 - **Statement:**
   - (1) for |Q| < 1, |x| ≤ 1: absolute convergence of G₁, G₃; the double sums and the forms with (Q)_∞ in front; G₃(x) = G₁(Qx) + xG₁(x); and for a ≥ 1 the row sums R_a^{(1)}, R_a^{(3)} as single sums and in closed form (the latter for Q ≠ 0).
   - (2) the radial limits at a primitive m-th root for |x| < 1, with both expressions of each limit.
@@ -1453,4 +1455,4 @@ This section is addressed to the Lean instance. It is how the second instance ne
 - **Scope:** as in v250.
   - In (3), P₁, P₃ are the analytic sums of the coefficient series of G₁(1; X), G₃(1; X) in ℤ⟦X⟧, shown to converge to −½G₁(1; Q) and ½(1 − G₃(1; Q)). They are identified with the cone sums `Nminus 3 1`, `Nminus 1 1` of Theorem 103 through `corollary58_b`. This is the addendum's P₁, P₃ (the series of negative coefficients of v201 Theorem 213).
   - The double sums are tsums over ℕ² with a − 1, b − 1 as indices. The proof avoids Euler's identity and the q-binomial theorem (a common recursion, `bld_S_eq_row`), which does not change the statement.
-- **Verdict:** matches (all three parts; see the request above about a whole tag).
+- **Verdict:** matches.
