@@ -63,6 +63,29 @@ RogersRamanujan, never `MockTheta`.
   remainder (q-Chu–Vandermonde through Rothe), the homogeneous Rothe identity, and the
   q-difference equation of `F_c` with its iteration; any commutative ring.
 
+### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
+
+- `Window.lean`: counting in windows of consecutive indices: `c^{#}` divides `∏_{i<L} f(a+i)`
+  when `c ∣ f i` on a residue class (`pow_dvd_prod_window`, `pow_div_dvd_prod_window`), and a
+  periodic predicate that holds somewhere holds `⌊n/p⌋` times in `[0, n)`.
+- `Factors.lean`: `Φ_d ∣ 1 − Xⁿ` for `d ∣ n`; `Φ_{2r} ∣ 1 + Xⁿ` for `n ≡ r (mod 2r)`.
+- `QPochhammer.lean`: `Φ_d^{#{i<n : d ∣ s+δi}} ∣ (Xˢ; X^δ)_n`,
+  `Φ_{2r}^{#{i<n : s+δi ≡ r (2r)}} ∣ (−Xˢ; X^δ)_n`, and `Φ_d^{⌊M/d⌋}` divides every such window
+  of length `n ≥ M` once the congruence is solvable (RogersRamanujan's `qPochhammer`).
+- `Product.lean`: products `∏ Φ_{f(d)}^{e(d)}` of distinct cyclotomic polynomials: divisibility
+  from the factors (in `ℤ[X]` and in `K[X]`, `char K = 0`), monic, degree `Σ e(d)φ(f(d))`;
+  `Φ_d^e ∣ P` from multiplicity `≥ e` at every primitive `d`-th root; the root-level window count;
+  descent of a monic integer divisor along an injective ring map (e.g. `ℤ[ω] → ℂ`).
+- `Divisor.lean`: `∏_{d ∈ S} Φ_d^{⌊M/d⌋} ∣ (Xˢ; X^δ)_n` and the `(−Xˢ; X^δ)_n` version for all
+  windows of length `n ≥ M`; the cases `∏_{d ≤ M odd} Φ_d^{⌊M/d⌋} ∣ (Xˢ; X²)_n` and
+  `∏_{d ≤ M even} Φ_d^{⌊M/d⌋} ∣ (−Xˢ; X)_n`.
+- `Totient.lean`: Gauss's `Σ_{d≤k} ⌊k/d⌋φ(d) = k(k+1)/2`; `Σ_{d≤n} φ(d) ~ 3n²/π²`;
+  `Σ_{d≤n odd} φ(d) ~ 2n²/π²`; `Σ_{d odd} ν_d(k)φ(d) = k²`.
+- `Degree.lean`: `∏_{d≤M} Φ_d^{⌊M/d⌋} = ∏_{n≤M}(Xⁿ − 1)`; `T(M) = Σ_{d≤M odd} ⌊M/d⌋φ(d)` with
+  `M² ≤ 3T(M) ≤ M² + 2M`; degrees of the odd and even window divisors `~ M²/3`, `~ M²/6`.
+- `LogBound.lean`: `|log |Φ_n(x)|| ≤ 2` for real `|x| ≤ 1/2`, hence
+  `|log |∏_{d∈S} Φ_{f(d)}(x)^{⌊M/d⌋}|| ≤ 2M(1 + log M)` for `S ⊆ [1, M]`.
+
 ## Licence
 
 MIT, as the rest of the repository (`../../LICENSE`).

@@ -9,6 +9,14 @@ public import QSeries.Identities.RogersSzego
 public import QSeries.Identities.Mehler
 public import QSeries.Identities.RogersFine
 public import QSeries.Identities.Pade
+public import QSeries.Cyclotomic.Window
+public import QSeries.Cyclotomic.Factors
+public import QSeries.Cyclotomic.QPochhammer
+public import QSeries.Cyclotomic.Product
+public import QSeries.Cyclotomic.Divisor
+public import QSeries.Cyclotomic.Totient
+public import QSeries.Cyclotomic.Degree
+public import QSeries.Cyclotomic.LogBound
 
 /-!
 # QSeries
