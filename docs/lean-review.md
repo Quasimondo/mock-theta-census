@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded. Commits `8f116c0` and `e54f027` (Lemma P237 (c), whole tags for P215, P217, P237) reviewed the same day, and eleven more (v189 Lemmas P184, P185, P187–P189, v190 Lemmas P190–P192, v210 Lemmas P238, P239, P241) at commit `e5a6b0b`.
+Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded. Commits `8f116c0` and `e54f027` (Lemma P237 (c), whole tags for P215, P217, P237) reviewed the same day, and eleven more (v189 Lemmas P184, P185, P187–P189, v190 Lemmas P190–P192, v210 Lemmas P238, P239, P241) at commit `e5a6b0b`. Ten more (v197 Corollary 58, v243 Theorems 261, 262 and Corollary 105, v249 Theorem 273 and Corollary 113, v250 Lemmas P338, P339, Theorems 274, 275) reviewed 21 Dec 2026 against commit `665609a`; all match (Corollary 58 in parts (a), (b)).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-None at the moment.
+- **(21 Dec 2026) Whole tag for v250 Theorem 275.** Parts (1), (2) and (3) are all formalised and reviewed as matching. By convention 1 the whole result can now carry one tag `[formalises: v250 Theorem 275]`, so that `lean-status.json` shows it as proved, not partial.
 
 **Search requests.** Requests for Semantic Scholar searches (for the local instance that runs `tools/literature_search.py`) are in `docs/search-requests.md`: S1 to S5 are done (9 and 14 Dec 2026; lists in `psi_star/literature/candidates-2026-12-*-S*.md`), none open.
 
@@ -676,6 +676,13 @@ None at the moment.
 - **Statement:** (a) at x = 1 in the variable p = Q²: Σ_N (p^{N+1}; p)∞Σ_{m=1}^{N} p^{m(2N+1−m)/2} = Σ_n p^{n+1}(p²; p²)_n; (c) second form: 𝒜₋₁ = −σ(−Q).
 - **Scope:** K[[s]], any field. Not formalised: (a) for general x, (b), the first form of (c).
 - **Verdict:** matches in part, as recorded.
+
+## v197 Corollary 58
+
+- **Lean:** `MockTheta.BlrRadial.corollary58` (parts "a", "b"; also `corollary58_a`, `corollary58_b`), `lean/MockTheta/BlrCor58.lean`; status partial. (Reviewed 21 Dec 2026, commit `665609a`.)
+- **Statement:** in K[[s]], Q = s² (K a field, 2 ≠ 0 for (b)): (a) A′₀ = 𝔖₀ and A′₋₁ = 𝔖₁ − 1 with 𝔖₀ = Σ Q^{n+1}(Q)_n h_n, 𝔖₁ = Σ Q^{n+1}(Q)_n h_{n+1}, and for every j ∈ ℤ, A′_j = a_j𝔖₀ + b_j𝔖₁ + c_j with explicit (a_j, b_j, c_j) ∈ ℤ[Q]³ from the three-term relation, and Q^{j+c_j}·u_j = ½Q^{2c_j}(a_j𝔖₀ + b_j𝔖₁ + c_j) (so 𝔞_j = ½Q^{−j}a_j etc.); (b) 2P₁ = −𝔖₀ and 2P₃ = 1 − 𝔖₁, with P₁, P₃ the cone sums `Nminus 3 1`, `Nminus 1 1` of Theorem 103.
+- **Scope:** as in v197 §0 item 2. The statement about u_j is multiplied by Q^{j+c_j} (c_j = j² for j < 0) so that no negative power occurs; this is the addendum's statement with the factor cleared, via Lemma P207 (iv). The Laurent polynomials are given explicitly, which is more than the addendum's "given by the three-term relation". Part (c) (the negative cone sums of the first family, through Corollary 27 of v151) is not formalised.
+- **Verdict:** matches (parts (a) and (b)).
 
 ## v198 Lemma P211
 
@@ -1369,3 +1376,81 @@ None at the moment.
 - **Statement:** (a2) for every integer b with |b| ≥ 2 there is C > 0 with |log_{|b|}|Φ_d(b)| − φ(d)| ≤ C for every d ≥ 1.
 - **Scope:** (a2) as in v243. (a1) (the criterion over ℤ[ω₃]), (b), (b1), (b2) and (c) are not formalised.
 - **Verdict:** matches (part (a2)).
+
+## v243 Theorem 261
+
+- **Lean:** `MockTheta.V243.theorem261a`–`theorem261d` (`lean/MockTheta/IrrV243Thm261.lean`) and `theorem261e_abs` (`IrrV243MaassNeg.lean`) for the bounds; `kap243_thm261a`–`kap243_thm261e` (`IrrV243Kappa.lean`) for the optimisation over κ; the steps of (e) separately (`mk243_g_dvd`, `mk243_natDegree_BA_le`, `mk243_natDegree_AA_le`, `mk243_WA_RA_bounds`, `mk243_abs_BA_le`, `mk243_irr_of_GA`); `theorem256_neg` for the negative bases of (d). (Reviewed 21 Dec 2026, commit `665609a`.)
+- **Statement:** for every integer b with |b| ≥ 2:
+  - (a) (1/b; 1/b)_∞ is irrational with μ ≤ 41π²/(21π² − 30);
+  - (b) σ*(1/b) with μ ≤ 1025π²/(525π² − 1622);
+  - (c) ψ, φ, ν at 1/b with μ ≤ 3;
+  - (d) Ψ₃(1/b) with μ ≤ 7/3;
+  - (e) W₂(1/b), L(1/b) with μ ≤ 4π²/(5π² + 8 − √((π² + 8)(35π² + 96)/3)).
+
+  In each part, μ(κ) = E(κ)/β(κ) has its unique minimum over {κ > 0, β(κ) > 0} at κ* = 3/2, 3/2, 1, 1 and (−1 + √((35π² + 96)/(3(π² + 8))))/2 respectively, with the stated value there.
+- **Scope:** E, D and C are defined as in v243. For C, the Lean side takes the closed forms the addendum derives: C₁(κ) = (3/π²)Σ_{m≥1} min(⌈m/2⌉⁻², κ²m⁻²) (`kap243_C1`, with `kap243_ceil m` = ⌈(m+1)/2⌉), C₂ = (2/π²)Σ x_m⁻², C = min(1, κ)²/3 in (c), and C₀ + C₂ with C₀ = 4/3 − 8/π² in (e). The step from the counts N_d to these series (the density of Σφ(d)) is the addendum's derivation; the Lean statement starts from the series. So the optimality statements are about the same functions μ(κ) as in v243. The irrationality bounds are proved for the constructions at κ*.
+- **Verdict:** matches.
+
+## v243 Theorem 262
+
+- **Lean:** `MockTheta.V243.theorem262` (`lean/MockTheta/IrrV243Cor105.lean`), from `theorem262_f_ω` (`IrrV243Thm262.lean`) and `theorem262_χ_ρ` (`IrrV243Thm262Chi.lean`); the steps of the proof are tagged separately: Step 1 (`mtf_eq`, `mtω_eq`, `mtχ_eq`, `mtρ_eq`), the window divisors and their degrees for f, ω (`gF_dvd_apoch`, `gZp_dvd_apoch_w`, `gF_dvd_BF_AF`, `gZp_dvd_BF_AF`, `tendsto_gF`), the divisors and degrees for χ, ρ (`gχ_dvd_BA`, `gρ_dvd_BA`, `tendsto_gχ0`, …, `tendsto_gρ`). (Reviewed 21 Dec 2026, commit `665609a`.)
+- **Statement:** for every integer b with |b| ≥ 2, f(1/b), ω(1/b) are irrational with μ ≤ 3, and χ(1/b), ρ(1/b) are irrational with μ ≤ 168/53. The definitions `mtf`, `mtω`, `mtχ`, `mtρ` are v243's four series (`apoch c Q 0 n` = (c; Q)_n); μ in the sense of `IrrExpLe`.
+- **Scope:** as in v243; b negative is included, so both ±1/b are covered. The steps:
+  - Step 1 is proved for real |q| ≤ ½, where v243 states it for |q| < 1; that is all the theorem uses (q = 1/b).
+  - The degree limits are those of v243 (1/24, 1/16, 1/12, 1/8, 5/48, 5/24 for χ, ρ; 1/6 for f).
+  - One difference inside the proof: for χ the Lean side uses the approximant with k = M + 1 (`gχ_dvd_BA` divides B_{M,M+1}, A_{M,M+1}), where v243 writes B_{M,M}, A_{M,M}. This does not touch the statement: the exponent 168/53 comes out the same (`theorem262_χ_ρ`).
+- **Verdict:** matches.
+
+## v243 Corollary 105
+
+- **Lean:** `MockTheta.V243.corollary105`, `lean/MockTheta/IrrV243Cor105.lean`. (Reviewed 21 Dec 2026, commit `665609a`.)
+- **Statement:** for every integer b with |b| ≥ 2, all seven third-order mock theta functions f, φ, ψ, ν, ω, χ, ρ at 1/b are irrational, μ ≤ 3 for f, φ, ψ, ν, ω and μ ≤ 168/53 for χ, ρ (`phi3`, `psi3`, `nu3` as in the v240 Theorem 255 entry).
+- **Scope:** as in v243. The comparison with Matala-aho–Väänänen in the addendum is a remark, not part of the statement.
+- **Verdict:** matches.
+
+## v249 Theorem 273
+
+- **Lean:** `MockTheta.BlrRoots.theorem273`, `lean/MockTheta/BlrRoots.lean`. (Reviewed 21 Dec 2026, commit `665609a`.)
+- **Statement:** for every M ≥ 0, (a) Σ_{n<M} (q)_n(q^{n+1}h_n − q^{−n(n+1)}) = −(q)_M Σ_{j<M} q^{−j(j+1)}H_{M−1−j}(q^{−j}); (b) Σ_{n=1}^{M} (q)_{n−1}(qⁿh_n − q^{−n²}) = 1 − (q)_M Σ_{j≤M} q^{−j²}H_{M−j}(q^{−j}), with H the Rogers–Szegő polynomial (`blc_H`) and h_n = H_n(1).
+- **Scope:** in every commutative ring with q·q⁻¹ = 1 (`qi`), which contains ℤ[q, q⁻¹]; (b) with the index shifted n ↦ n + 1. Broader than the addendum's ℤ[q, q⁻¹].
+- **Verdict:** matches.
+
+## v249 Corollary 113
+
+- **Lean:** `MockTheta.BlrRoots.corollary113`, `lean/MockTheta/BlrRoots.lean`. (Reviewed 21 Dec 2026, commit `665609a`.)
+- **Statement:** (i) for ζ in a field with 2 ≠ 0, ζ^N = 1, N ≥ 1 and every L ≥ N: F₁(ζ⁻¹) = −2P₁(ζ) and F₃(ζ⁻¹) = 2P₃(ζ), all four sums truncated at L, and the truncations do not depend on L ≥ N; (ii) in ℤ[q, q⁻¹], for every M ≤ L, (q)_M divides Σ_{n<L} (q)_n(q^{n+1}h_n − q^{−n(n+1)}) and Σ_{n=1}^{L} (q)_{n−1}(qⁿh_n − q^{−n²}) − 1.
+- **Scope:** P₁ = −½Σ(ζ)_nζ^{n+1}h_n(ζ) and P₃ = ½(1 − Σ_{n≥1}(ζ)_{n−1}ζⁿh_n(ζ)) are v249's definitions (§1). ζ need not be primitive. The Habiro-ring form is stated, as the docstring says, through its defining congruences modulo every (q)_M. That is what "equality in the completion" means.
+- **Verdict:** matches.
+
+## v250 Lemma P338
+
+- **Lean:** `MockTheta.BlrRoots.lemmaP338`, `lean/MockTheta/BlrRoots.lean`. (Reviewed 21 Dec 2026, commit `665609a`.)
+- **Statement:** (1) S₁(0, M) = 1 − (q)_M and S₁(i, M) = (1 − qⁱ)q^{−2i}S₁(i − 1, M) − (q)_M q^{−i}[M; i] for i ≥ 1; (2) S₁(i, M) = (q)_i q^{−i(i+1)} − (q)_M R₁(i, M); (3) S₂(i, M) = qⁱS₁(i, M) + S₁(i − 1, M) = (q)_{i−1}q^{−i²} − (q)_M R₂(i, M) for i ≥ 1; S₁, S₂, R₁, R₂ as in v250.
+- **Scope:** in every commutative ring with q·q⁻¹ = 1, and for every i (the addendum's 0 ≤ i ≤ M is not needed: S₁(i, M) = 0 for i ≥ M from [n; i] = 0, which also gives the addendum's convention S₁(M, M) = 0). Broader.
+- **Verdict:** matches.
+
+## v250 Theorem 274
+
+- **Lean:** `MockTheta.BlrRoots.theorem274`, `lean/MockTheta/BlrRoots.lean`. (Reviewed 21 Dec 2026, commit `665609a`.)
+- **Statement:** (1) the two expansions of Σ_{n<M} (q)_n q^{n+1}H_n(x) and Σ_{n=1}^{M} (q)_{n−1}qⁿH_n(x) with the remainders −(q)_M Σ R₁(i, M)xⁱ and −(q)_M(1 + Σ R₂(i, M)xⁱ), in every commutative ring with q·q⁻¹ = 1 and any x; (2) the two quotient identities in ℤ[T, T⁻¹].
+- **Scope:** (1) for every M (the addendum has M ≥ 1; M = 0 is trivial), with the sums over 1 ≤ n, i ≤ M shifted by one; the congruence form "≡ … mod (q)_M" follows from the displayed equality. The specialisation x = 1 of part 2 of the addendum (recovering v249) is `theorem273`, `corollary113`.
+- **Verdict:** matches.
+
+## v250 Lemma P339
+
+- **Lean:** `MockTheta.BlrRadial.lemmaP339`, `lean/MockTheta/BlrRadialP339.lean`. (Reviewed 21 Dec 2026, commit `665609a`.)
+- **Statement:** for ζ a primitive m-th root of unity, Q = ζe^{−t}: (1) log|(Qⁿ; Q)_∞| ≤ −e^{−mnt}/(m²t) + (1_{m≥2}/c_m)·log(1/(1 − e^{−nt})) for n ≥ 1, t > 0, with c_m = 1 for m ≤ 4 and sin(2π/m) for m ≥ 5; (2) there is t₀ > 0 such that for 0 < t ≤ t₀ the three regimes A, B, C hold with the addendum's bounds and ranges (S₀(t) = (1/(mt))·log(1/(3m²t·log(1/t)))).
+- **Scope:** as in v250; (Qⁿ; Q)_∞ is the convergent product `bld_pinf`. Regime C is stated for every natural n > S₀(t), without n ≥ 1; for small t, S₀(t) > 0, so this is the addendum's statement.
+- **Verdict:** matches.
+
+## v250 Theorem 275
+
+- **Lean:** `MockTheta.BlrRadial.theorem275_1`, `theorem275_2`, `theorem275_3` (parts "1", "2", "3"), `lean/MockTheta/BlrRadialThm275.lean`; status partial in `lean-status.json` because only the parts are tagged. (Reviewed 21 Dec 2026, commit `665609a`.)
+- **Statement:**
+  - (1) for |Q| < 1, |x| ≤ 1: absolute convergence of G₁, G₃; the double sums and the forms with (Q)_∞ in front; G₃(x) = G₁(Qx) + xG₁(x); and for a ≥ 1 the row sums R_a^{(1)}, R_a^{(3)} as single sums and in closed form (the latter for Q ≠ 0).
+  - (2) the radial limits at a primitive m-th root for |x| < 1, with both expressions of each limit.
+  - (3) at x = 1: the limits 2F₁(ζ⁻¹) and 2F₃(ζ⁻¹); P₁, P₃ → −F₁(ζ⁻¹) = 2P₁^term(ζ) and F₃(ζ⁻¹) = 2P₃^term(ζ); and the two tails.
+- **Scope:** as in v250.
+  - In (3), P₁, P₃ are the analytic sums of the coefficient series of G₁(1; X), G₃(1; X) in ℤ⟦X⟧, shown to converge to −½G₁(1; Q) and ½(1 − G₃(1; Q)). They are identified with the cone sums `Nminus 3 1`, `Nminus 1 1` of Theorem 103 through `corollary58_b`. This is the addendum's P₁, P₃ (the series of negative coefficients of v201 Theorem 213).
+  - The double sums are tsums over ℕ² with a − 1, b − 1 as indices. The proof avoids Euler's identity and the q-binomial theorem (a common recursion, `bld_S_eq_row`), which does not change the statement.
+- **Verdict:** matches (all three parts; see the request above about a whole tag).
