@@ -95,14 +95,14 @@ $$c_m := \begin{cases} 1 & \text{if } m \in \{1, 2, 3, 4\}, \\ \sin(2\pi/m) & \t
 
 *Proof.*
 **(1)** For $t > 0$ and $n \ge 1$, $\sum_{k=n}^\infty \sum_{d=1}^\infty \frac{|Q|^{kd}}{d} = \sum_{d=1}^\infty \frac{e^{-ndt}}{d(1 - e^{-dt})} \le \frac{-\log(1 - e^{-nt})}{1 - e^{-t}} < \infty$. Expanding $\log(1 - Q^k) = -\sum_{d=1}^\infty Q^{kd}/d$ and interchanging sums unconditionally yields
-$$\log\bigl|(Q^n)_\infty\bigr| = \operatorname{Re}\sum_{k=n}^\infty \log(1 - Q^k) = -\sum_{d=1}^\infty \frac{e^{-ndt}}{d}\,\operatorname{Re}\!\left(\frac{\zeta^{nd}}{1 - \zeta^d e^{-dt}}\right).$$
+$$\log\bigl|(Q^n)_\infty\bigr| = \mathrm{Re}\,\sum_{k=n}^\infty \log(1 - Q^k) = -\sum_{d=1}^\infty \frac{e^{-ndt}}{d}\,\mathrm{Re}\,\!\left(\frac{\zeta^{nd}}{1 - \zeta^d e^{-dt}}\right).$$
 Split the sum over $d \ge 1$ into $m \mid d$ and $m \nmid d$:
 - For $d = m j$ ($j \ge 1$), $\zeta^{mj} = 1$, so every term is strictly positive; dropping $j \ge 2$ and using $1 - e^{-mt} \le m t$ gives
   $$\sum_{j=1}^\infty \frac{e^{-m n j t}}{m j (1 - e^{-m j t})} \ge \frac{e^{-m n t}}{m (1 - e^{-mt})} \ge \frac{e^{-m n t}}{m^2 t}.$$
 - For $m \nmid d$ (empty if $m = 1$), write $\zeta^d = e^{i\theta}$ with $\theta \in (0, 2\pi)$ a multiple of $2\pi/m$, and $r = e^{-dt} \in (0, 1)$. Then
   $$|1 - r e^{i\theta}|^2 = (1 - r\cos\theta)^2 + r^2 \sin^2\theta = (r - \cos\theta)^2 + \sin^2\theta.$$
-  If $\cos\theta \le 0$ then $1 - r\cos\theta \ge 1 \ge c_m$; if $\cos\theta > 0$ (which occurs only for $m \ge 5$) then $|1 - r e^{i\theta}| \ge |\sin\theta| \ge \sin(2\pi/m) = c_m$. Hence $\left|\operatorname{Re}\frac{\zeta^{nd}}{1 - \zeta^d e^{-dt}}\right| \le c_m^{-1}$, so
-  $$\left|\sum_{\substack{d \ge 1 \\ m \nmid d}} \frac{e^{-ndt}}{d}\,\operatorname{Re}\!\left(\frac{\zeta^{nd}}{1 - \zeta^d e^{-dt}}\right)\right| \le \frac{1}{c_m}\sum_{d=1}^\infty \frac{e^{-ndt}}{d} = \frac{1}{c_m}\log\!\left(\frac{1}{1 - e^{-nt}}\right).$$
+  If $\cos\theta \le 0$ then $1 - r\cos\theta \ge 1 \ge c_m$; if $\cos\theta > 0$ (which occurs only for $m \ge 5$) then $|1 - r e^{i\theta}| \ge |\sin\theta| \ge \sin(2\pi/m) = c_m$. Hence $\left|\mathrm{Re}\,\frac{\zeta^{nd}}{1 - \zeta^d e^{-dt}}\right| \le c_m^{-1}$, so
+  $$\left|\sum_{\substack{d \ge 1 \\ m \nmid d}} \frac{e^{-ndt}}{d}\,\mathrm{Re}\,\!\left(\frac{\zeta^{nd}}{1 - \zeta^d e^{-dt}}\right)\right| \le \frac{1}{c_m}\sum_{d=1}^\infty \frac{e^{-ndt}}{d} = \frac{1}{c_m}\log\!\left(\frac{1}{1 - e^{-nt}}\right).$$
 Combining the two bounds proves part (1).
 
 **(2)** Choose $t_0(m) \in (0, e^{-1})$ small enough that for all $0 < t \le t_0(m)$:

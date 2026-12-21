@@ -3018,7 +3018,7 @@ Check: check note, `psi_star/v251/check_v251.py`. In the consolidated documents:
 | Lemma P340 | proved, given | proved, given `v250` Theorem 274 | Theorem 274 (v250) |  | — |
 | Lemma P341 | proved, given | proved, given `v250` Lemma P338, `v250` Lemma P339, and `v196` Theorem 206 (a) | Lemma P338 (v250), Lemma P339 (v250), Theorem 206 (v196) |  | — |
 
-### v252. addendum v252 (Uniform volume rule as $z \to 1$ and explicit linear-in-volume sector bound $\varepsilon(a) \ge c \cdot \operatorname{Vol}(a)$ for Theorem 13 (b))
+### v252. addendum v252 (Uniform volume rule as $z \to 1$ and explicit linear-in-volume sector bound $\varepsilon(a) \ge c \cdot \mathrm{Vol}(a)$ for Theorem 13 (b))
 
 Check: check note, `psi_star/v252/check_v252.py`. In the consolidated documents: no.
 

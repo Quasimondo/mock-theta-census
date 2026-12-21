@@ -1,6 +1,6 @@
 # Addendum v252 scripts (`psi_star/v252/`)
 
-Verification for `docs/addendum-v252.md` (Lemmas P342–P343, Theorems 279–280): closing the two open markers on the general-$z$ volume rule (`Theorem 15′` uniform error bound as $z \to 1$, and `Theorem 13 (b)` explicit lower bound $\varepsilon(a) \ge c \cdot \operatorname{Vol}(a)$).
+Verification for `docs/addendum-v252.md` (Lemmas P342–P343, Theorems 279–280): closing the two open markers on the general-$z$ volume rule (`Theorem 15′` uniform error bound as $z \to 1$, and `Theorem 13 (b)` explicit lower bound $\varepsilon(a) \ge c \cdot \mathrm{Vol}(a)$).
 
 ## Files
 

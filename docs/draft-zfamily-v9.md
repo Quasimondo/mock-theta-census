@@ -38,7 +38,7 @@ For $|q|<1$ put $F(z;q)=\mathfrak{F}(z,-q;q)=\sum_{n\ge0}z^nq^{n(n+1)/2}(-q;q)_n
 
 and with $U(z;r)=\mathfrak{F}(z,-r;r^2)=\sum_n z^nr^{n(n+1)}(-r;r^2)_n$: $\varphi_0(r)=U(1/r;r)$, $\varphi_1(r)=r\,U(r;r)$.
 
-**Notation.** $q=e^{2\pi ix}$ with $\operatorname{Im}x>0$; $b=\sqrt x$, $t=-2\pi ix$, $p=e^{-\pi i/x}$; $z=e^{2\pi ia}$ and $T=e^{\pi i(2a-1)/x}$. Faddeev's quantum dilogarithm [F] and the two integrals are
+**Notation.** $q=e^{2\pi ix}$ with $\mathrm{Im}\,x>0$; $b=\sqrt x$, $t=-2\pi ix$, $p=e^{-\pi i/x}$; $z=e^{2\pi ia}$ and $T=e^{\pi i(2a-1)/x}$. Faddeev's quantum dilogarithm [F] and the two integrals are
 
 ```math
 \begin{aligned}
@@ -56,7 +56,7 @@ along a contour $L$ specified in the repository, and $P=2^{-1/2}e^{\pi^2/(12t)+t
 
 ## 2. The exact formula
 
-**Theorem 1** (proved). For every $a\in\mathbb{C}$ and $\operatorname{Im}x>0$,
+**Theorem 1** (proved). For every $a\in\mathbb{C}$ and $\mathrm{Im}\,x>0$,
 
 ```math
 \begin{aligned}
@@ -86,7 +86,7 @@ For $z=e^{2\pi ia}$, $0<a<1$, let $W$ be the root of
 W^2+W=\frac1z
 ```
 
-with $\operatorname{Im}W>0$, and $\mathrm{Vol}(z)=|D(-W)|$ with the Bloch–Wigner dilogarithm $D$. This is the volume of the ideal tetrahedron with shape $W$; $\mathrm{Vol}(-1)=\mathrm{Cl}_2(\pi/3)=1.0149416\ldots$, and $\mathrm{Vol}(z)\to0$ as $z\to1$.
+with $\mathrm{Im}\,W>0$, and $\mathrm{Vol}(z)=|D(-W)|$ with the Bloch–Wigner dilogarithm $D$. This is the volume of the ideal tetrahedron with shape $W$; $\mathrm{Vol}(-1)=\mathrm{Cl}_2(\pi/3)=1.0149416\ldots$, and $\mathrm{Vol}(z)\to0$ as $z\to1$.
 
 **Theorem 3** (proved). For even $X$, $x=1/X$ and $q_0=e^{2\pi i/X}$ the series is a finite sum, and with the integrals taken at real $b$
 
@@ -137,10 +137,10 @@ The same kernel integrals continue to $|q|>1$. There the transformation law has 
 In Theorem 3 the variable $q$ is a root of unity and its order grows. Here the root is fixed and $q$ tends to it along the radius. Let $\zeta=e^{2\pi ih/m}$ with $\gcd(h,m)=1$, let $z=e^{2\pi ia}$ with real $a$, and let $\alpha\in(-\tfrac12,\tfrac12]$ be $ma$ modulo 1, so that $z^m=e^{2\pi i\alpha}$. For $|\alpha|<\tfrac12$ the equation $w^2+w=z^{-m}$ (the shape equation of §3 for $z^m$) has exactly one root $w$ in the open unit disc. Put
 
 ```math
-V(\alpha)=\mathrm{Li}_2(-w)-\tfrac12\log^2w-2\pi i\alpha\,\log w+\frac{\pi^2}{12},\qquad R(\alpha)=\operatorname{Re}V(\alpha),
+V(\alpha)=\mathrm{Li}_2(-w)-\tfrac12\log^2w-2\pi i\alpha\,\log w+\frac{\pi^2}{12},\qquad R(\alpha)=\mathrm{Re}\,V(\alpha),
 ```
 
-with principal logarithms. This is the value of the potential $2\pi i\alpha X-X^2/2+\mathrm{Li}_2(-e^{-X})+\pi^2/12$ at its saddle $X=-\log w$. Its imaginary part is the volume of §3: $\operatorname{Im}V(\alpha)=D(-w)$ and $|D(-w)|=\mathrm{Vol}(z^m)$, because $\arg w+\arg(1+w)=-2\pi\alpha$, the other root of the shape equation is $-1-w$, and $D(1+w)=-D(-w)$. The real part $R$ is even, strictly decreasing on $[0,\tfrac12)$ from $R(0)=\pi^2/60$ to $-\pi^2/3$, and has exactly one zero, $a_0=0.1073658\ldots$
+with principal logarithms. This is the value of the potential $2\pi i\alpha X-X^2/2+\mathrm{Li}_2(-e^{-X})+\pi^2/12$ at its saddle $X=-\log w$. Its imaginary part is the volume of §3: $\mathrm{Im}\,V(\alpha)=D(-w)$ and $|D(-w)|=\mathrm{Vol}(z^m)$, because $\arg w+\arg(1+w)=-2\pi\alpha$, the other root of the shape equation is $-1-w$, and $D(1+w)=-D(-w)$. The real part $R$ is even, strictly decreasing on $[0,\tfrac12)$ from $R(0)=\pi^2/60$ to $-\pi^2/3$, and has exactly one zero, $a_0=0.1073658\ldots$
 
 **Theorem 7** (odd order; proved). Let $m$ be odd and $|\alpha|<\tfrac12$, and let $y=w^{1/m}$ (principal root). As $t\to0^+$,
 

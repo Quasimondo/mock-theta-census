@@ -49,7 +49,7 @@ The two series are
 ```math
 \begin{aligned}
 M(n)&=\sqrt{2/\sqrt5}\;\sum_{j\ge 0}\alpha_j\,B_j(A_0,n),\\
-W_J(n)&=\operatorname{Re}\Big\{(1+i)\sqrt{2/\sqrt3}\;\sum_{0\le j<J}\beta_j\,B_j(A_1,n)\Big\},
+W_J(n)&=\mathrm{Re}\,\Big\{(1+i)\sqrt{2/\sqrt3}\;\sum_{0\le j<J}\beta_j\,B_j(A_1,n)\Big\},
 \end{aligned}
 ```
 
@@ -74,7 +74,7 @@ where $F_4$ is the contribution of the fourth roots of unity,
 
 ```math
 \begin{aligned}
-F_4(n)&=2\operatorname{Re}\Big\{i^{-n}\big[\,i\,a_+B_0(i\,\mathrm{Cl}_2/8,n)+a_-B_0(-i\,\mathrm{Cl}_2/8,n)\big]\Big\}\\
+F_4(n)&=2\mathrm{Re}\,\Big\{i^{-n}\big[\,i\,a_+B_0(i\,\mathrm{Cl}_2/8,n)+a_-B_0(-i\,\mathrm{Cl}_2/8,n)\big]\Big\}\\
 &=\frac{\mathrm{Cl}_2^{1/4}}{2^{3/4}\sqrt\pi}\;n^{-3/4}e^{w}\Big[a_+\cos\!\big(w+\tfrac{5\pi}{8}-\tfrac{\pi n}{2}\big)+a_-\cos\!\big(w+\tfrac{\pi}{8}+\tfrac{\pi n}{2}\big)\Big]\big(1+O(n^{-1/2})\big),
 \end{aligned}
 ```
@@ -105,7 +105,7 @@ P(q)=\sum_{m\ge 1}(-1)^{m-1}\frac{q^{2m^2}}{(-q;q^2)_{2m}}
 
 ```math
 \begin{aligned}
-C(n)&=(-1)^n\sqrt\pi\,\operatorname{Re}\Big\{(1+i)\sqrt{2/\sqrt3}\;\sum_{k\ge 0}\beta_k\Big(\frac{A_1}{n}\Big)^{(2k+1)/4}I_{k+1/2}\big(2\sqrt{A_1n}\big)\Big\}\\
+C(n)&=(-1)^n\sqrt\pi\,\mathrm{Re}\,\Big\{(1+i)\sqrt{2/\sqrt3}\;\sum_{k\ge 0}\beta_k\Big(\frac{A_1}{n}\Big)^{(2k+1)/4}I_{k+1/2}\big(2\sqrt{A_1n}\big)\Big\}\\
 &\sim(-1)^n\,3^{-1/4}\,n^{-1/2}\,e^{\sqrt{\mathrm{Cl}_2\,n}}\cos\!\big(\sqrt{\mathrm{Cl}_2\,n}+\tfrac{\pi}{4}\big),
 \end{aligned}
 ```
@@ -231,7 +231,7 @@ where $J_0$, $J_2$ are two values of one state integral. They rest on a statemen
 ## 5. Where the formulas come from
 
 - **$q=1$.** $\mathcal{O}(e^{-\varepsilon})=\sqrt{2/\sqrt5}\;e^{\pi^2/(20\varepsilon)}\sum_j\alpha_j\varepsilon^j$. The saddle of the Nahm sum is $X=(3-\sqrt5)/2$, the root of $X^{1/2}+X=1$.
-- **$q=-1$.** For real $\varepsilon$, $\mathcal{O}(-e^{-\varepsilon})=\operatorname{Re}[(1+i)\,G(\varepsilon)]$ with $G(\varepsilon)=\sum_m i^m e^{-\varepsilon m(m+1)/2}/(e^{-2\varepsilon};e^{-2\varepsilon})_m=\sqrt{2/\sqrt3}\;e^{i\,\mathrm{Cl}_2/(2\varepsilon)}\sum_j\beta_j\varepsilon^j$. The twist by $i$ moves the saddle to $X=e^{-\pi i/3}$, a root of $(1-X)^2=-X$, and the exponent becomes purely imaginary. On the radius, $\mathcal{O}$ is bounded at $q=-1$ and oscillates: $\mathcal{O}(-e^{-\varepsilon})\approx 2\cdot3^{-1/4}\cos(\mathrm{Cl}_2/(2\varepsilon)+\pi/4)$.
+- **$q=-1$.** For real $\varepsilon$, $\mathcal{O}(-e^{-\varepsilon})=\mathrm{Re}[(1+i)\,G(\varepsilon)]$ with $G(\varepsilon)=\sum_m i^m e^{-\varepsilon m(m+1)/2}/(e^{-2\varepsilon};e^{-2\varepsilon})_m=\sqrt{2/\sqrt3}\;e^{i\,\mathrm{Cl}_2/(2\varepsilon)}\sum_j\beta_j\varepsilon^j$. The twist by $i$ moves the saddle to $X=e^{-\pi i/3}$, a root of $(1-X)^2=-X$, and the exponent becomes purely imaginary. On the radius, $\mathcal{O}$ is bounded at $q=-1$ and oscillates: $\mathcal{O}(-e^{-\varepsilon})\approx 2\cdot3^{-1/4}\cos(\mathrm{Cl}_2/(2\varepsilon)+\pi/4)$.
 - **The coefficients** come from the standard formal procedure: Euler–Maclaurin for the q-Pochhammer symbol, the sum over $m$ replaced by an integral, Laplace expansion at the saddle. As a test, the same program returns exactly the known expansions of the two Rogers–Ramanujan functions.
 - **From generating function to coefficients:** $\frac{1}{2\pi i}\int\varepsilon^j e^{B/\varepsilon+n\varepsilon}\,d\varepsilon=(B/n)^{(j+1)/2}I_{j+1}(2\sqrt{Bn})$, applied term by term at each point. For Conjecture 3 the same procedure is applied at every root of unity; which saddles are present was decided numerically.
 

@@ -25,8 +25,8 @@ Notation. As in `docs/addendum-v235.md`:
 We prove **Observation M98 of `docs/addendum-v235.md`** in full — both the modular half and the mock half simultaneously — by multiplying both sides by $\theta_4(0, q)$ and matching their exact indefinite Hecke–Rogers double sums over the **same** fundamental domain $\mathcal{F}(D)$ of $15y^2 - x^2 = D$:
 
 1. **Elementary Bailey pairs and exact Hecke–Rogers identities for $\theta_4\psi_0, \theta_4\psi_1, -F_3(1, 1), F_1(1, 1)$ (Lemma P329; proved, given Bailey's lemma and Bailey inversion; §1).** Using a six-line coupled polynomial induction, we prove from scratch the two Bailey pairs $(\alpha^{(1)}_r, 1)$ relative to $a = q$ and $(\alpha^{(0)}_r, \mathbf{1}_{n \ge 1})$ relative to $a = 1$. Specializing Bailey's lemma at $\rho_2 \to \infty$ with $\rho_1 = -q, -1$ yields the exact identities in $\mathbb{Z}[[q]]$
-   $$\theta_4(0, q)\psi_0(q) = \sum_{3|10r+1| > 5|6s+1|} \operatorname{sgn}(10r + 1)(-1)^s q^{(5r^2 + r - 3s^2 - s)/2},$$
-   $$\theta_4(0, q)\psi_1(q) = \sum_{3|10r+3| > 5|6s+1|} \operatorname{sgn}(10r + 3)(-1)^s q^{(5r^2 + 3r - 3s^2 - s)/2}.$$
+   $$\theta_4(0, q)\psi_0(q) = \sum_{3|10r+1| > 5|6s+1|} \mathrm{sgn}(10r + 1)(-1)^s q^{(5r^2 + r - 3s^2 - s)/2},$$
+   $$\theta_4(0, q)\psi_1(q) = \sum_{3|10r+3| > 5|6s+1|} \mathrm{sgn}(10r + 3)(-1)^s q^{(5r^2 + 3r - 3s^2 - s)/2}.$$
    Specializing the **same** two Bailey pairs at $\rho_1 = q$ and $\rho_1 \to 1$ simultaneously gives a self-contained proof of $-F_3(1, 1; q) = \mathcal{N}^+_{(1, 1)}(q)$ and $F_1(1, 1; q) = \mathcal{N}^+_{(3, 1)}(q)$, removing the dependence of `v235` Lemma P312 (a) on Corollary 9 of `v105`.
 
 2. **Exact Hurwitz–Hecke–Rogers class number relation (Lemma P330; proved, given Zagier's completion of $\mathcal{H}$, Shimura's theta/twist laws, regularized holomorphic projection at weight $2$, and the valence formula on $X_0(1200)$; §2).** For every positive integer $D \equiv 3 \pmod 4$ with $\left(\frac{D}{5}\right) = +1$ (in particular all $D = 60n - 1$, $n \ge 1$, and $D = 60n + 11$, $n \ge 0$),
@@ -54,8 +54,8 @@ Then $(\alpha^{(1)}_r, 1)$ is a Bailey pair relative to $a = q$, and $(\alpha^{(
 $$\sum_{r=0}^n \frac{\alpha^{(1)}_r}{(q; q)_{n-r}(q^2; q)_{n+r}} = 1, \qquad \sum_{r=0}^n \frac{\alpha^{(0)}_r}{(q; q)_{n-r}(q; q)_{n+r}} = \begin{cases} 0 & (n = 0), \\ 1 & (n \ge 1). \end{cases}$$
 
 (b) *(Exact Hecke–Rogers identities in $\mathbb{Z}[[q]]$.)* As formal power series in $\mathbb{Z}[[q]]$ (and absolutely convergent for $|q| < 1$),
-$$\theta_4(0, q)\psi_0(q) = \sum_{3|10r+1| > 5|6s+1|} \operatorname{sgn}(10r + 1)(-1)^s q^{(5r^2 + r - 3s^2 - s)/2},$$
-$$\theta_4(0, q)\psi_1(q) = \sum_{3|10r+3| > 5|6s+1|} \operatorname{sgn}(10r + 3)(-1)^s q^{(5r^2 + 3r - 3s^2 - s)/2},$$
+$$\theta_4(0, q)\psi_0(q) = \sum_{3|10r+1| > 5|6s+1|} \mathrm{sgn}(10r + 1)(-1)^s q^{(5r^2 + r - 3s^2 - s)/2},$$
+$$\theta_4(0, q)\psi_1(q) = \sum_{3|10r+3| > 5|6s+1|} \mathrm{sgn}(10r + 3)(-1)^s q^{(5r^2 + 3r - 3s^2 - s)/2},$$
 and simultaneously (recovering `v235` Lemma P312 (a) without Corollary 9 of `v105`),
 $$-F_3(1, 1; q) = \sum_{3|10r+1| > 5|6s+1|} (-1)^{r+s} q^{(5r^2 + r - 3s^2 - s)/2},$$
 $$F_1(1, 1; q) = \sum_{3|10r+3| > 5|6s+1|} (-1)^{r+s} q^{(5r^2 + 3r - 3s^2 - s)/2}.$$
@@ -136,13 +136,13 @@ $$c_D(F_{15}) = \sum_{y \in \mathbb{Z}} (-1)^y H(D - 15y^2) - \sum_{(x, y) \in \
 
 **Step 4 (Projection to $\Gamma_0(1200)$ and finite valence-formula check).** We project $F_{15} \in M_2(\Gamma_0(240), \chi_{60})$ onto the exponents $D \equiv 3 \pmod 4$ with $\left(\frac{D}{5}\right) = +1$:
 - First, $F_{15,\mathrm{odd}}(\tau) := \frac{1}{2}\bigl(F_{15}(\tau) - F_{15}(\tau + \tfrac{1}{2})\bigr)$ lies in $M_2(\Gamma_0(240), \chi_{60})$: conjugating $\gamma = \begin{pmatrix}a & b \\ c & d\end{pmatrix} \in \Gamma_0(240)$ by $\begin{pmatrix}1 & 1/2 \\ 0 & 1\end{pmatrix}$ gives $\begin{pmatrix}a + c/2 & b + (d-a)/2 - c/4 \\ c & d - c/2\end{pmatrix} \in \Gamma_0(240)$ (as $4 \mid c$ and $a, d$ are odd) with $60 \mid (c/2)$, so $\chi_{60}(d - c/2) = \chi_{60}(d)$.
-- Second, twisting by the primitive character $\chi_{-4}$ of conductor $m = 4$ gives $F_{15} \otimes \chi_{-4} \in M_2(\Gamma_0(N_1), \chi_{60}\chi_{-4}^2)$ with $N_1 = \operatorname{lcm}(240, 4^2, 4 \cdot 60) = 240$ (Shimura, *Introduction to the Arithmetic Theory of Automorphic Functions*, Prop. 3.64; Miyake, Lemma 4.3.10). Hence $g := \frac{1}{2}(F_{15,\mathrm{odd}} - F_{15} \otimes \chi_{-4}) = \sum_{D \equiv 3(4)} c_D(F_{15}) q^D \in M_2(\Gamma_0(240), \chi_{60})$.
-- Third, since $5 \mid 240$, the Hecke operator $U_5$ maps $M_2(\Gamma_0(240), \chi_{60})$ into itself and $V_5 : f(\tau) \mapsto f(5\tau)$ maps it to $M_2(\Gamma_0(1200), \chi_{60})$, while twisting $g$ by the primitive character $\chi_5 = (\cdot/5)$ of conductor $5$ gives $g \otimes \chi_5 \in M_2(\Gamma_0(N_2), \chi_{60})$ with $N_2 = \operatorname{lcm}(240, 5^2, 5 \cdot 60) = 1200$.
+- Second, twisting by the primitive character $\chi_{-4}$ of conductor $m = 4$ gives $F_{15} \otimes \chi_{-4} \in M_2(\Gamma_0(N_1), \chi_{60}\chi_{-4}^2)$ with $N_1 = \mathrm{lcm}(240, 4^2, 4 \cdot 60) = 240$ (Shimura, *Introduction to the Arithmetic Theory of Automorphic Functions*, Prop. 3.64; Miyake, Lemma 4.3.10). Hence $g := \frac{1}{2}(F_{15,\mathrm{odd}} - F_{15} \otimes \chi_{-4}) = \sum_{D \equiv 3(4)} c_D(F_{15}) q^D \in M_2(\Gamma_0(240), \chi_{60})$.
+- Third, since $5 \mid 240$, the Hecke operator $U_5$ maps $M_2(\Gamma_0(240), \chi_{60})$ into itself and $V_5 : f(\tau) \mapsto f(5\tau)$ maps it to $M_2(\Gamma_0(1200), \chi_{60})$, while twisting $g$ by the primitive character $\chi_5 = (\cdot/5)$ of conductor $5$ gives $g \otimes \chi_5 \in M_2(\Gamma_0(N_2), \chi_{60})$ with $N_2 = \mathrm{lcm}(240, 5^2, 5 \cdot 60) = 1200$.
 Therefore
 $$h(\tau) := \frac{1}{2}\Bigl(g(\tau) - (V_5 U_5 g)(\tau) + (g \otimes \chi_5)(\tau)\Bigr) = \sum_{\substack{D \equiv 3 \pmod 4 \\ (D/5) = +1}} c_D(F_{15})\,q^D \in M_2(\Gamma_0(1200), \chi_{60}).$$
-Its square $h(\tau)^2$ lies in $M_4(\Gamma_0(1200))$ (trivial character, since $\chi_{60}^2 = 1$). Because $-I \in \Gamma_0(1200)$, the index of $\Gamma_0(1200)$ in $\operatorname{SL}_2(\mathbb{Z})$ is
-$$[\operatorname{SL}_2(\mathbb{Z}) : \Gamma_0(1200)] = 1200 \prod_{p \in \{2, 3, 5\}} \left(1 + \frac{1}{p}\right) = 1200 \cdot \frac{3}{2} \cdot \frac{4}{3} \cdot \frac{6}{5} = 2880.$$
-By the valence formula on $X_0(1200)$, any nonzero form in $M_4(\Gamma_0(1200))$ has total order of vanishing $\frac{4}{12} \cdot 2880 = 960$, so if $c_D(h) = 0$ for all $D \le 480$ then $\operatorname{ord}_\infty(h^2) \ge 962 > 960$, forcing $h^2 \equiv 0$ and hence $h \equiv 0$.
+Its square $h(\tau)^2$ lies in $M_4(\Gamma_0(1200))$ (trivial character, since $\chi_{60}^2 = 1$). Because $-I \in \Gamma_0(1200)$, the index of $\Gamma_0(1200)$ in $\mathrm{SL}_2(\mathbb{Z})$ is
+$$[\mathrm{SL}_2(\mathbb{Z}) : \Gamma_0(1200)] = 1200 \prod_{p \in \{2, 3, 5\}} \left(1 + \frac{1}{p}\right) = 1200 \cdot \frac{3}{2} \cdot \frac{4}{3} \cdot \frac{6}{5} = 2880.$$
+By the valence formula on $X_0(1200)$, any nonzero form in $M_4(\Gamma_0(1200))$ has total order of vanishing $\frac{4}{12} \cdot 2880 = 960$, so if $c_D(h) = 0$ for all $D \le 480$ then $\mathrm{ord}_\infty(h^2) \ge 962 > 960$, forcing $h^2 \equiv 0$ and hence $h \equiv 0$.
 
 Exact rational computation in `psi_star/v244/proof_m98.py` (Check 3) verifies $c_D(h) = 0$ for all $D \le 2000$ with $D \equiv 3 \pmod 4$ and $(D/5) = +1$ (all $200$ values, over $4\times$ the bound $480$, $0$ mismatches). Thus $h \equiv 0$, proving the identity for all $D \equiv 3 \pmod 4$ with $(D/5) = +1$. $\square$
 

@@ -330,12 +330,12 @@ F(z;q)=i\,P\,e^{-\pi ia}\Big[J\big(\tfrac ab\big)-I\big(\tfrac{a-1}b\big)\,\math
 
 **Shape, volume and the predicted growth** (`docs/addendum-v18.md` §2, `v22.md`, `v23.md`):
 
-$$W^2+W=\frac1z,\ \ \operatorname{Im}W>0,\qquad \mathrm{Vol}(z)=|D(-W)|,\qquad D(u)=\operatorname{Im}\mathrm{Li}_2(u)+\arg(1-u)\,\log|u|$$
+$$W^2+W=\frac1z,\ \ \mathrm{Im}\,W>0,\qquad \mathrm{Vol}(z)=|D(-W)|,\qquad D(u)=\mathrm{Im}\,\mathrm{Li}_2(u)+\arg(1-u)\,\log|u|$$
 
-$$F(z;e^{2\pi i/X})=(1+W)\,W^{1/2}\Big(\frac{\pi}{t(1+2W)}\Big)^{1/2}e^{(V(w_0)+\pi^2/12)/t}\,(1+O(1/X)),\qquad t=-\frac{2\pi i}{X},\ \ w_0=\operatorname{Log}W,\ \ V(w)=-\frac{w^2}2-2\pi i(a-1)w+\mathrm{Li}_2(-e^w)$$
+$$F(z;e^{2\pi i/X})=(1+W)\,W^{1/2}\Big(\frac{\pi}{t(1+2W)}\Big)^{1/2}e^{(V(w_0)+\pi^2/12)/t}\,(1+O(1/X)),\qquad t=-\frac{2\pi i}{X},\ \ w_0=\mathrm{Log}\,W,\ \ V(w)=-\frac{w^2}2-2\pi i(a-1)w+\mathrm{Li}_2(-e^w)$$
 
 ```latex
-W^2+W=\frac1z,\quad \operatorname{Im}W>0,\qquad \mathrm{Vol}(z)=|D(-W)|,\qquad D(u)=\operatorname{Im}\mathrm{Li}_2(u)+\arg(1-u)\log|u|
+W^2+W=\frac1z,\quad \mathrm{Im}\,W>0,\qquad \mathrm{Vol}(z)=|D(-W)|,\qquad D(u)=\mathrm{Im}\,\mathrm{Li}_2(u)+\arg(1-u)\log|u|
 F(z;e^{2\pi i/X})=(1+W)\,W^{1/2}\Big(\frac{\pi}{t(1+2W)}\Big)^{1/2}e^{(V(w_0)+\pi^2/12)/t}\,(1+O(1/X)),\qquad
 V(w)=-\frac{w^2}2-2\pi i(a-1)w+\mathrm{Li}_2(-e^w)
 ```

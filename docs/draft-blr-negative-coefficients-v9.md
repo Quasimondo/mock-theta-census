@@ -141,9 +141,9 @@ with polynomials $\pi_\kappa$ in $Q$ given by $\pi_0=0$, $\pi_1=Q$ and $\pi_{\ka
 \Lambda[x^j]=u_j,\qquad \Lambda'[x^j]=Q^{j-1}u_{j-1}\qquad(j\in\mathbb{Z}).
 ```
 
-For a series $S$ among the $A_\alpha$, $B_\alpha$, $\operatorname{rule}(S)$ is the sum over $n_1,\dots,n_{k-1}$ of $\Lambda[R]$ (for $B_\alpha$) or $\Lambda'[R]$ (for $A_\alpha$): the divergent sum over $n$ is replaced by the value of the functional. It is a summable family of power series in $Q$ (proved for every $k$).
+For a series $S$ among the $A_\alpha$, $B_\alpha$, $\mathrm{rule}(S)$ is the sum over $n_1,\dots,n_{k-1}$ of $\Lambda[R]$ (for $B_\alpha$) or $\Lambda'[R]$ (for $A_\alpha$): the divergent sum over $n$ is replaced by the value of the functional. It is a summable family of power series in $Q$ (proved for every $k$).
 
-**What the rule is, and what it is not.** Three things are to be kept apart: the series $S$, which converges for $|q|<1$; its summand at $q=1/Q$, which does not give a convergent series; and $\operatorname{rule}(S)$, which is an algebraic operation defined here. Nothing is claimed about an analytic continuation of $S$ across the unit circle. Theorem C says that this operation, applied to the series of positive coefficients, gives the series of negative coefficients.
+**What the rule is, and what it is not.** Three things are to be kept apart: the series $S$, which converges for $|q|<1$; its summand at $q=1/Q$, which does not give a convergent series; and $\mathrm{rule}(S)$, which is an algebraic operation defined here. Nothing is claimed about an analytic continuation of $S$ across the unit circle. Theorem C says that this operation, applied to the series of positive coefficients, gives the series of negative coefficients.
 
 The functional is not chosen freely. The identity $(Q)_n=(Q)_{n-1}(1-Q^n)$ of the summands is the three-term relation above, and $\Lambda'$ is $\Lambda$ after the shift $n\to n+1$. A functional that respects this identity is determined by its values on two monomials, so the only input of the rule is two power series, $u_0$ and $u_{-1}$, and Theorem B fixes them by the case $k=1$. Moreover the $u_{-\kappa}$ are the moments of a convergent series against the q-Hermite polynomials (step 2 of §4), and this is how the functional meets the sums over the other indices.
 
@@ -151,12 +151,12 @@ The functional is not chosen freely. The identity $(Q)_n=(Q)_{n-1}(1-Q^n)$ of th
 
 ```math
 \begin{aligned}
-\operatorname{rule}(A_\alpha(k,\ell))&=+\mathcal{N}^{-}_{(\alpha,\beta)}(Q)-\sum_{i=1}^{d-1}Q^{i(d-i)},\\
-\operatorname{rule}(B_\alpha(k,\ell))&=-\mathcal{N}^{-}_{(\alpha,\beta)}(Q)+\sum_{i=0}^{e}Q^{i(e-i)}.
+\mathrm{rule}(A_\alpha(k,\ell))&=+\mathcal{N}^{-}_{(\alpha,\beta)}(Q)-\sum_{i=1}^{d-1}Q^{i(d-i)},\\
+\mathrm{rule}(B_\alpha(k,\ell))&=-\mathcal{N}^{-}_{(\alpha,\beta)}(Q)+\sum_{i=0}^{e}Q^{i(e-i)}.
 \end{aligned}
 ```
 
-In particular $\operatorname{rule}(F_1(k,\ell))=-\mathcal{N}^{-}_{(2k+1,\beta)}$ and $\operatorname{rule}(F_3(k,\ell))=+\mathcal{N}^{-}_{(1,\beta)}$: for the forms of the paper, the series of positive coefficients, read at $1/q$ through the rule, is minus the series of negative coefficients.
+In particular $\mathrm{rule}(F_1(k,\ell))=-\mathcal{N}^{-}_{(2k+1,\beta)}$ and $\mathrm{rule}(F_3(k,\ell))=+\mathcal{N}^{-}_{(1,\beta)}$: for the forms of the paper, the series of positive coefficients, read at $1/q$ through the rule, is minus the series of negative coefficients.
 
 So the pair (series, rule of the series) is $(\mp\mathcal{N}^{+},\pm\mathcal{N}^{-})$, up to one Laurent polynomial read at $q$ and at $1/q$. The input is the two double sums of $k=1$; the theorem says that these two suffice for all $2k(k+1)$ series of every $k$. For $k=1$ itself the statement is Theorem B and the three-term relation.
 
@@ -214,12 +214,12 @@ V_{-2\kappa-1}&=-\tfrac12\,Q^{2\kappa+1}\Big((-Q;Q^2)_{\kappa}\,\sigma(-Q)+2\sum
 
 In the repository the $V_j$ are defined as double sums, $V_j=\tfrac12 Q^{-j}\sum_{N\ge0}(Q^{2N+2};Q^2)_\infty\,\Omega'(2N+j)$ with $\Omega'(K)=\sum_{a=1}^{K}Q^{a(K+1-a)}$ (suitably continued to $K<0$), and the two starting values are a theorem there.
 
-Let $\Lambda_2[x^j]=V_j$ and $\Lambda_2'[x^j]=Q^{j-1}V_{j-1}$. As in §3, $\operatorname{rule}(F_2)$ is the sum over $n_1,\dots,n_{k-1}$ of $\Lambda_2[R]$, and $\operatorname{rule}(F_4)$ is the sum of $-2\Lambda_2'[R]$.
+Let $\Lambda_2[x^j]=V_j$ and $\Lambda_2'[x^j]=Q^{j-1}V_{j-1}$. As in §3, $\mathrm{rule}(F_2)$ is the sum over $n_1,\dots,n_{k-1}$ of $\Lambda_2[R]$, and $\mathrm{rule}(F_4)$ is the sum of $-2\Lambda_2'[R]$.
 
 **Theorem D** (proved; the chain of dependencies is listed in §3 of the addendum v200 named in §7). For every $k\ge1$ and $1\le\ell\le k$, with $\beta=2k-2\ell+1$ and the cone sums of $(p,p')=(2k+2,2k+1)$:
 
 ```math
-\operatorname{rule}(F_2(k,\ell))=-\tfrac12\,\mathcal{N}^{-}_{(2k,\beta)}(Q),\qquad \operatorname{rule}(F_4(k,\ell))=+\mathcal{N}^{-}_{(0,\beta)}(Q).
+\mathrm{rule}(F_2(k,\ell))=-\tfrac12\,\mathcal{N}^{-}_{(2k,\beta)}(Q),\qquad \mathrm{rule}(F_4(k,\ell))=+\mathcal{N}^{-}_{(0,\beta)}(Q).
 ```
 
 So again the pair (series, rule of the series) is $(\tfrac12\mathcal{N}^{+},-\tfrac12\mathcal{N}^{-})$ and $(-\mathcal{N}^{+},+\mathcal{N}^{-})$: the series of positive coefficients, read at $1/q$ through the rule, is minus the series of negative coefficients. There is no correction polynomial. By the formulas for $V_{-\kappa}$ above, each term of the rule is linear in $\sigma^*(Q^2)$, $\sigma(-Q)$ and 1, with finite q-hypergeometric expressions as coefficients; so for every $k$ the negative coefficients of the forms of $F_2$ and $F_4$ are multiple sums built on Ramanujan's two functions.
@@ -249,12 +249,12 @@ These are formulas of Hecke type for $\sigma$ and $\sigma^*$ with a quadratic fo
 \omega_r(x)=\sum_{t=0}^{\lfloor (r-1)/2\rfloor}(-1)^t\,q^{-t^2-2tm-m(m+1)/2}\,(-q;q)_m\,\genfrac{[}{]}{0pt}{}{r-1-t}{t}_{q^2}\,x^{-m},\qquad m=r-1-2t,
 ```
 
-so $\omega_1=1$, $\omega_2=(1+q)/(qx)$, $\omega_3=(1+q)(1+q^2)/(q^3x^2)-1/q$, and let $T_r(k,\ell)$ be the formal sum $\sum_{n\ge0}(-1)^n(q^2;q^2)_n\,\omega_r(q^n)\,H_n(k,\ell;0;q)$, with $T_1=F_2$. Its summand at $q=1/Q$ has the shape of that of $F_2$, and $\operatorname{rule}(T_r)$ is defined as for $F_2$. Put $\tilde\gamma_m=\sum_{b=0}^{m-1}Q^{b(2m-1-b)/2}$ for $m\ge1$ and $\tilde\gamma_m=0$ for $m\le0$.
+so $\omega_1=1$, $\omega_2=(1+q)/(qx)$, $\omega_3=(1+q)(1+q^2)/(q^3x^2)-1/q$, and let $T_r(k,\ell)$ be the formal sum $\sum_{n\ge0}(-1)^n(q^2;q^2)_n\,\omega_r(q^n)\,H_n(k,\ell;0;q)$, with $T_1=F_2$. Its summand at $q=1/Q$ has the shape of that of $F_2$, and $\mathrm{rule}(T_r)$ is defined as for $F_2$. Put $\tilde\gamma_m=\sum_{b=0}^{m-1}Q^{b(2m-1-b)/2}$ for $m\ge1$ and $\tilde\gamma_m=0$ for $m\le0$.
 
 **Theorem E** (proved, with the same chain). For every $k\ge1$, $1\le\ell\le k$ and $1\le r\le k+1$:
 
 ```math
-\operatorname{rule}(T_r(k,\ell))=-\tfrac12\,\mathcal{N}^{-}_{(2k+2-2r,\,\beta)}(Q)+\tilde\gamma_{r-\ell}.
+\mathrm{rule}(T_r(k,\ell))=-\tfrac12\,\mathcal{N}^{-}_{(2k+2-2r,\,\beta)}(Q)+\tilde\gamma_{r-\ell}.
 ```
 
 So every one of the $k(k+1)$ forms $u_{\alpha,\beta}$ has a series whose rule gives its negative coefficients, up to a polynomial; $r=1$ is $F_2$, and $r=k+1$ is a second series for the form of $F_4$. The weights $\omega_r$ are produced by the relation of the lattice values, and they are also the weights that Bailey's lemma, applied formally to the Bailey pair of the paper, assigns to the coset $\alpha=2k+2-2r$. But for $r\ge2$ the terms of $T_r$ grow like $q^{-(r-1)n}$: the lemma is used outside its range and the series diverges for $|q|<1$. For these forms the half at $1/Q$ is a statement about a series, and the half at $q$ is not; no q-hypergeometric series for their positive coefficients is given here.
