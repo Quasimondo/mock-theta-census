@@ -2,7 +2,7 @@
 Conjecture), where it is stated, its status, and the earlier results its statement and proof cite.
 Written by Claude Opus 5.5 (4 Dec 2026). Run from the repository root:  python3 tools/results_graph.py
 The extraction reads prose, so it is approximate: a reference that is not by name ("the lemma above") is missed, and a letter label
-(Lemma L, Proposition M) without "of vNN" is resolved to the nearest earlier declaration and marked as a guess."""
+(Lemma L, Proposition M) without "of vNN" (or a version written before it, "`v19` Lemma B") is resolved to the nearest earlier declaration and marked as a guess."""
 import re, json, glob, os, datetime
 KINDS = r'(Theorem|Lemma|Corollary|Proposition|Observation|Conjecture)'
 KPL = {'Theorems': 'Theorem', 'Lemmas': 'Lemma', 'Corollaries': 'Corollary', 'Propositions': 'Proposition', 'Observations': 'Observation', 'Conjectures': 'Conjecture'}
@@ -15,11 +15,26 @@ REFN = re.compile(r"\b(Theorems|Lemmas|Corollaries|Propositions|Observations|Con
 # Corollary B.3 of v63) and Theorem 48 (Theorem 48.1 to 48.4 in v65, v66). Checked against every dotted reference in the
 # addenda on 6 Dec 2026 (Claude Opus); add a label here if a later result numbers its parts.
 DOTTED_PARTS = {('Theorem', '48')}
+PRE_V = re.compile(r"`?(v\d+)`?\s+$")
+def pre_v(text, start):
+    """the version written before a reference: '`v19` Lemma B', 'v19 Lemma B' (equivalent to 'Lemma B of v19')"""
+    m = PRE_V.search(text[max(0, start - 10):start])
+    return m.group(1) if m else None
+class _Ref:
+    """a REF1 match whose group(4) ('of vNN') falls back to a version written before the reference"""
+    def __init__(self, m, text): self.m, self.pv = m, pre_v(text, m.start())
+    def group(self, i): return self.m.group(i) if i != 4 else (self.m.group(4) or self.pv)
+    def start(self, *a): return self.m.start(*a)
+    def end(self, *a): return self.m.end(*a)
+def refn(text):
+    """REFN matches as (kind word, labels, version), with a version written before the reference as fallback"""
+    for m in REFN.finditer(text):
+        yield m.group(1), m.group(2), (m.group(3) or pre_v(text, m.start()))
 def ref1(text):
     for m in REF1.finditer(text):
         if re.match(r'\.\d', text[m.end(2):m.end(2) + 2]) and re.fullmatch(r'\d+', m.group(2)) and (m.group(1), m.group(2)) not in DOTTED_PARTS:
             continue
-        yield m
+        yield _Ref(m, text)
 HEAD = re.compile(r"^#{1,4} ")
 def norm(lab): return lab.replace("'", "′")
 def status_of(paren, kind):
@@ -146,12 +161,12 @@ def resolve(kind, lab, ofv, here_v):
 # within one addendum, a letter label that is cited once with "of vNN" means that addendum wherever it is cited without it
 alias = {}
 for nid, v, text in blocks:
-    for m in REF1.finditer(text):
+    for m in ref1(text):
         if m.group(4) and not re.search(r'\d', m.group(2)): alias.setdefault(v, {})[(m.group(1), norm(m.group(2)))] = m.group(4)
-    for m in REFN.finditer(text):
-        if m.group(3):
-            for lab in re.split(r', | and | or |–', m.group(2)):
-                if lab and not re.search(r'\d', lab): alias.setdefault(v, {})[(KPL[m.group(1)], norm(lab))] = m.group(3)
+    for kw, labs, ofv_n in refn(text):
+        if ofv_n:
+            for lab in re.split(r', | and | or |–', labs):
+                if lab and not re.search(r'\d', lab): alias.setdefault(v, {})[(KPL[kw], norm(lab))] = ofv_n
 # statuses of the parts: "(a) (proved, given Theorem 68) …  (b) (derivation; verified) …" inside the statement
 PART = re.compile(r"(?:^|[\s—–-])\(([a-h]|i{1,3}|iv|v|vi{0,3})\)\s*(?:\*\*)?\((?:(?:(?!proved|derivation|verified|heuristic|classical)[^;()]){0,40};\s*)?((?:proved|derivation|verified|heuristic|classical|conjecture|from memory|literature|not proved)[^()]{0,200}?(?:\([^()]*\)[^()]{0,100}?)*)\.?\)")
 for nid, v, text in blocks:
@@ -207,9 +222,9 @@ for (nid, v, text), from_summary in zip(blocks, block_summary):
     parts = [(text[:cut], True), (text[cut:], False)] if cut >= 0 else [(text, False)]
     for chunk, in_proof in parts:
         for m in ref1(chunk): refs.append((m.group(1), m.group(2), m.group(4), in_proof))
-        for m in REFN.finditer(chunk):
-            kind = KPL[m.group(1)]
-            for lab in re.split(r', | and | or |–', m.group(2)): refs.append((kind, lab, m.group(3), in_proof))
+        for kw, labs, ofv_n in refn(chunk):
+            kind = KPL[kw]
+            for lab in re.split(r', | and | or |–', labs): refs.append((kind, lab, ofv_n, in_proof))
     for kind, lab, ofv, in_proof in refs:
         if not lab or re.match(r'^\d+\.\d', lab): continue
         if not ofv and not re.search(r'\d', lab) and (kind, norm(lab)) not in [(k, l) for (k, l) in decl_index if any(w == v for w, _ in decl_index[(k, l)])]:
@@ -232,8 +247,8 @@ for a, b in list(proof_edges):
 proves = set()
 for nid, v, seg in upgrades:
     refs = [(m.group(1), m.group(2), m.group(4)) for m in ref1(seg)]
-    for m in REFN.finditer(seg):
-        refs += [(KPL[m.group(1)], lab, m.group(3)) for lab in re.split(r', | and | or |–', m.group(2))]
+    for kw, labs, ofv_n in refn(seg):
+        refs += [(KPL[kw], lab, ofv_n) for lab in re.split(r', | and | or |–', labs)]
     for kind, lab, ofv in refs:
         tgt, _ = resolve(kind, lab, ofv, v)
         if tgt and tgt != nid and nodes[tgt]['v'] <= v: proves.add((nid, tgt))

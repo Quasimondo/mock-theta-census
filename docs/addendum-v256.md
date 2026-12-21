@@ -47,7 +47,7 @@ Remarks.
 
 ## 2. The endpoint asymptotics
 
-**Lemma P346 (proved): localization on the −45° line through 0.** Let ℓ := e^{−iπ/4}ℝ, oriented like L. Define G₀ on ℓ by the principal Li₂(−e^w) for Re w ≤ 0 and by the inversion form G₀(w) = −w² − π²/6 − Li₂(−e^{−w}) for Re w ≥ 0 (the two agree in the strip |Im w| < π). Let ψ(w) := −Im G₀(w)/(2π) + min(Re w, 0) and β := log 2/(2π√2) = 0.0780… Then, for every w ∈ ℓ:
+**Lemma P346 (proved).** Localization on the −45° line through 0. Let ℓ := e^{−iπ/4}ℝ, oriented like L. Define G₀ on ℓ by the principal Li₂(−e^w) for Re w ≤ 0 and by the inversion form G₀(w) = −w² − π²/6 − Li₂(−e^{−w}) for Re w ≥ 0 (the two agree in the strip |Im w| < π). Let ψ(w) := −Im G₀(w)/(2π) + min(Re w, 0) and β := log 2/(2π√2) = 0.0780… Then, for every w ∈ ℓ:
 
 1. ψ(w) ≤ −β·|w|;
 2. |σ(s)| ≤ 1.075·e^{min(Re s, 0)} for s ∈ ℓ.

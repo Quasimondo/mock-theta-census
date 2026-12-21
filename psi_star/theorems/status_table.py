@@ -105,7 +105,8 @@ for it in items.values():
     it["shown"] = "superseded" if it["superseded"] else it["cls"]
 # ---------------------------------------------------------------- declared inputs
 NAME = r"(?:[A-Z]{1,2}\d+|\d+[′']?|[A-Z][′']?\d?)(?![A-Za-z])(?:\s*\([a-z]+\))?"
-REF = re.compile(r"(Theorem|Lemma|Proposition|Observation)s?\s+(" + NAME + r"(?:\s*(?:,|and|–)\s*" + NAME + r")*)(?:\s+of\s+v(\d+))?")
+# the version may follow ("Lemma B of v19") or precede ("`v19` Lemma B", "v19 Lemma B"); without one, resolve() takes the latest earlier definition
+REF = re.compile(r"(?:`?v(\d+)`?\s+)?(Theorem|Lemma|Proposition|Observation)s?\s+(" + NAME + r"(?:\s*(?:,|and|–)\s*" + NAME + r")*)(?:\s+of\s+v(\d+))?")
 def split_names(txt):
     out = []
     for part in re.split(r"\s*(?:,|\band\b)\s*", txt):
@@ -129,8 +130,8 @@ for key, it in items.items():
         txt = it["label"][it["label"].lower().index("given") + 5:]
         it["given_txt"] = txt.strip(" ,;:")
         for m in REF.finditer(txt):
-            kind = m.group(1); v_of = int(m.group(3)) if m.group(3) else None
-            for name in split_names(m.group(2)):
+            kind = m.group(2); v_of = int(m.group(4) or m.group(1)) if (m.group(4) or m.group(1)) else None
+            for name in split_names(m.group(3)):
                 src = resolve(kind, name, it["v"], v_of)
                 ref = (src, kind, name)
                 if src is not None and ref in items and ref != key and ref not in it["given"]: it["given"].append(ref)
@@ -151,10 +152,10 @@ for key, it in items.items():
     for txt in (it["label"], it["descr"]):
         if not txt: continue
         for m in REF.finditer(txt.split("given")[0] if "given" in txt else txt):
-            v_of = int(m.group(3)) if m.group(3) else None
-            for name in split_names(m.group(2)):
-                src = resolve(m.group(1), name, it["v"], v_of)
-                ref = (src, m.group(1), name)
+            v_of = int(m.group(4) or m.group(1)) if (m.group(4) or m.group(1)) else None
+            for name in split_names(m.group(3)):
+                src = resolve(m.group(2), name, it["v"], v_of)
+                ref = (src, m.group(2), name)
                 if src is not None and ref in items and src < it["v"] and key not in later_refs[ref]: later_refs[ref].append(key)
 def nm(key): return "%s %s (v%d)" % (key[1], key[2], key[0])
 def mentioned_in_notes(it):
