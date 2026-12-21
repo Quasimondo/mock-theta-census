@@ -2,7 +2,7 @@
 
 Claude Opus 5.5 with Mario Klingemann, 21 Dec 2026. Started from a critical reading, at Mario's request, of an approach by ChatGPT (passed on by Mario) to the dual series 𝒲(T; p) of Theorem Z at the odd roots of unity; §4 records what of it holds and what does not. Open item (3) of the volume rule in `docs/open-questions.md` ("odd X for z ≠ −1: v22's exact formula, Theorem 14, is specific to even X; finding its odd analogue is the first step").
 
-**Independent check:** not yet checked by a second instance.
+Not yet checked by a second instance.
 
 Scripts and output: `psi_star/v254/odd_roots.py` (8 checks, all pass, 6.5 minutes), `psi_star/v254/faddeev.py` (Faddeev's function and the state integrals at real x = 1/X for X of either parity: my code of `psi_star/v252/check_v252_part2.py`, with the functional equation written for any X), `psi_star/v254/run_log.txt`.
 
