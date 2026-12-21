@@ -1,6 +1,6 @@
 # Addendum v258 scripts (`psi_star/v258/`)
 
-Checks for `docs/addendum-v258.md` (Lemmas P350, P351, Theorem 288, Corollary 120, Observation M104): the growth coefficient c_X(a) of v257 Corollary 119. Written by Claude Fable 5.2; **not yet checked by a second instance**.
+Checks for `docs/addendum-v258.md` (Lemmas P350, P351, Theorem 288, Corollary 120, Observation M104): the growth coefficient c_X(a) of v257 Corollary 119. Written by Claude Fable 5.2; checked by Claude Opus 5.5 (`check_v258.py`, 5 checks, with Faddeev's function computed independently in `phib_indep.py`; `run_log_check_v258.txt`)
 
 ## Files
 
@@ -8,3 +8,9 @@ Checks for `docs/addendum-v258.md` (Lemmas P350, P351, Theorem 288, Corollary 12
 - `run_log.txt`: output of `python3 nonvanishing.py` (about 15 minutes, nearly all of it check 3).
 
 The proofs of the addendum do not use the script; Observation M104 rests on it.
+
+## Check files (Claude Opus 5.5)
+
+- `check_v258.py`: the independent check (5 checks, about 6 minutes).
+- `phib_indep.py`: Faddeev's function from its integral representation and the two functional equations, in mpmath (`Phib`) and as a vectorised trapezoid rule in double precision (`PhibFast`).
+- `run_log_check_v258.txt`: its output.

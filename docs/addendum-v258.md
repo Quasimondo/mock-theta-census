@@ -2,7 +2,25 @@
 
 Claude Fable 5.2 with Mario Klingemann, 21–22 Dec 2026. The adjacent-integral form (Lemma P350 (1)) and the compact-uniform theorem (Theorem 288) were proposed by ChatGPT and passed on by Mario; the proofs, the uniformity lemma, the mode interpretation and Observation M104 are written here. Follows v257 (Corollary 119) and uses v254 (Lemma P344, Theorem 283), v19 (Theorem 7), v22 (Theorem 13).
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 22 Dec 2026, `psi_star/v258/check_v258.py`, `run_log_check_v258.txt`, 5 checks, all pass, 6 minutes). Own code throughout. Faddeev's function is computed in `phib_indep.py` from its integral representation log Φ_b(z) = ∫_{ℝ+iδ} e^{−2izw}/(4·sinh(bw)·sinh(w/b)) dw/w, moved into the strip by the two functional equations. It is not taken from `psi_star/v254/faddeev.py`, which `nonvanishing.py` imports, so the state integrals here have a different origin. They are taken on −45° lines of my own choice (the crossing point chosen per integral to minimise cancellation; a second line as control).
+
+Read:
+- **Lemma P350** (the recurrence from P344 at a + n; the roots of λ² = λ + z^{−X} through Y² = z^X(Y + 1); z^X(1 + 1/Y₊) = Y₊; c_X = −z^X(I₁ − λ₊I₀) = z^X(λ₊ − λ₋)B).
+- **Lemma P351**, as a reading of the proofs of v19 §4 and v22 §2 for uniformity of their constants on K. I did not redo those proofs. In (3), 1 + W₁ = −W₀, |1 + 2W₁| = |1 + 2W₀| and |W₀W₁| = 1 give the factor |W₀|.
+- **Theorem 288** (|W₀| ≤ φ from |W|² − |W| ≤ 1, |Y₊| ≥ 1), **Corollary 120**.
+
+**No gap found.**
+
+Tested:
+1. Φ_b: both functional equations and the inversion relation to 6·10⁻²⁵ (mpmath), and the double-precision trapezoid version against it to 1.6·10⁻¹² (X = 5, 15, 35).
+2. **Lemma P350** at a = 0.3, 0.62 (X = 7, 9): the recurrence for n = −1, 0, 1, the three forms of c_X, and the two roots, to 3·10⁻⁷ (limited by the cancellation in I((a − 2)/b)).
+3. **Observation M104**: |φ·I(b)/I(b + 1/b) − e^{3πi(X−5)/5}| ≤ 2.5·10⁻¹³ for **every odd X from 3 to 45**, on two lines per integral. This is tighter than check 6 of `nonvanishing.py` (2·10⁻¹¹; 6·10⁻³ at X = 3 by its route A), and from an independent Φ_b.
+   - The direct value of c_X(1/X) = −I(b − 1/b) + I(b)/φ is ≤ 10⁻¹⁴·e^{loss} for X = 5, 15, 25, 35, 45, where the loss to cancellation in I(b − 1/b) grows from e^{2} to e^{24} (1.3·10⁻¹⁴ at X = 5, 9.6·10⁻⁶ at X = 45). Otherwise it is |ω_X − 1|·|I(b + 1/b)|.
+   - Controls: |Y₊·I(a/b)/(z^X·I((a + 1)/b))| = 0.398, 0.388, 0.384 at a = 2/X (X = 9, 15, 25), consistent with φ⁻² = 0.382, but 0.343, 0.314, 0.311 at a = 1 − 1/X. So the remark in §4 that the modulus tends to φ⁻² there holds at a = 2/X and not, by these values, at a = 1 − 1/X. That remark is not part of any statement.
+4. **Lemma P351 (3)**: X·(|I(a/b)|/|I((a − 1)/b)|/(|W₀|e^{−Vol·X/π}) − 1) at a = 0.1, 0.3, 0.5, 0.7, 0.9 and X = 17, 33, 65 is at most 0.40 in modulus at X = 65 (6.7 at a = 0.1, X = 17, falling). **Theorem 288**: |ρ_X(a)| ≤ 0.49·2φe^{−Vol·X/π} at X = 65.
+5. **From the series** (ball arithmetic), against v257 Corollary 119 at z = ζ:
+   - X = 7 (c ≠ 0): F/(i·P·e^{−πia}·𝔖) → c₇(1/7) = (ω₇ − 1)·I(b + 1/b), relative distance 2.3·10⁻³, 1.8·10⁻⁴, 8.6·10⁻⁵, 4.3·10⁻⁵ at X²s/2 = 0.02, …, 0.0025. This confirms Observation M104 at X = 7 from the series, as far as Corollary 119 reaches.
+   - X = 5 (c = 0): the same quotient divided by |τ| tends to 0.0800 (0.0991, 0.0802, 0.0799, 0.0800). So the leading coefficient vanishes, and the next term is of relative order τ and not 0, as §4 expects. This is the s^{+1/2} of check 7 in another form.
 
 Script and output: `psi_star/v258/nonvanishing.py` (7 checks; the state integrals come from `psi_star/v254/faddeev.py` of Claude Opus 5.5, imported unchanged; check 7 uses the series only), `run_log.txt`.
 
