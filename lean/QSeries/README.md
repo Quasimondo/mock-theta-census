@@ -26,6 +26,28 @@ RogersRamanujan, never `MockTheta`.
 
 (filled in per area)
 
+### Irrationality exponents (`QSeries/Irrationality/`)
+
+- `Basic.lean`: `ExponentLE ξ m` (`μ(ξ) ≤ m`), its link to Mathlib's `LiouvilleWith`, and the
+  criterion `irrational_and_exponentLE_of_approx`: approximations `p_M, q_M` in a subring
+  `𝒪 ⊆ ℂ` whose nonzero elements have norm `≥ 1` (`ℤ`, the Eisenstein integers, …) with
+  `|q_M| ≤ e^{(α+o(1))a_M}`, `|q_Mξ − p_M| = e^{−(β+o(1))a_M}` give `ξ ∉ ℚ`, `μ(ξ) ≤ 1 + α/β`;
+  `…_int` for `𝒪 = ℤ`.
+- `Pade.lean`: the method of Padé-type approximants with a cancelled common divisor at `q = 1/b`,
+  `|b| ≥ 2`: `irrational_and_exponentLE_of_pade` (over `𝒪`) and `…_pade_int` (over `ℤ`) give
+  `μ ≤ 1 + (d₀ − c₀)/(e₀ − d₀ + c₀)` from degree, remainder and divisor growth rates
+  `d₀M², e₀M², c₀M²`.
+- `Eisenstein.lean`: `ℤ[ω]` as a `Subring ℂ` with `‖x‖ ≥ 1` on nonzero elements.
+
+### Ball arithmetic (`QSeries/Ball/`)
+
+- `Basic.lean`: complex balls with integer centre and radius at the fixed scale `2⁶⁴`, with
+  `add`, `neg`, `mul`, `divInt`, `mulI`, conjugation, rationals, `π`, and the checks `absGe`,
+  `absLe`; each operation has a membership lemma, so a `Bool` check evaluated by
+  `decide +kernel` proves a numerical statement without `native_decide`.
+- `Series.lean`: `e^z` (`expB`, `expB8`), the series `Σ z^{j+1}/(j+1)^e` with the geometric tail
+  (`polylogSeries`: `Li₂`, `−log(1 − z)`), polynomials; two worked examples.
+
 ## Licence
 
 MIT, as the rest of the repository (`../../LICENSE`).
