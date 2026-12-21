@@ -112,7 +112,7 @@ Finally, for $\pi < |\mathrm{Im} u| \le 3\pi$ with $\mathrm{Re} u \le -\delta$, 
 
 Recall `v27` Theorem 15′: for even $X \ge 2$, $0 < a < 1$, $z = e^{2\pi i a}$, $\kappa = X\mathrm{Vol}(a)/(2\pi)$, and $\Pi = (1 + W)W^{1/2}(\pi/(t(1 + 2W)))^{1/2} e^{(V(w_0) + \pi^2/12)/t}$,
 $$F(z; e^{2\pi i/X}) = \Pi\cdot(1 + \rho_1) + E_J + E_{\mathrm{dec}},$$
-where $\Pi\cdot(1 + \rho_1) = -i P e^{-\pi i a} I((a - 1)/b)$, $|E_J|/|\Pi| \le T_J := e^{-\kappa}|(1 + 2W)/(1 + W)|^{1/2}/(2 X^{1/2}\sin\pi a)$, and $|E_{\mathrm{dec}}|/|\Pi| = T_{\mathrm{dec}}\cdot|1 + \rho_2|$ with $T_{\mathrm{dec}} := |W| e^{-2\kappa}$.
+where $\Pi\cdot(1 + \rho_1) = -i P e^{-\pi i a} I((a - 1)/b)$, $|E_J|/|\Pi| \le T_J := e^{-\kappa}|(1 + 2W)/(1 + W)|^{1/2}/(2 X^{1/2}\sin\pi a)$, and $|E_{\mathrm{dec}}|/|\Pi| = T_{\mathrm{dec}}\cdot|1 + \rho_2|$ with $T_{\mathrm{dec}} := |W| e^{-2\kappa}$ (only the modulus of $E_{\mathrm{dec}}$ enters; the bounds on $\rho_2$ below come from the complex relative remainder $\rho_2^c$ of the saddle-point expression for $I(a/b)$, and $||1 + \rho_2| - 1| \le |\rho_2^c|$; clarification added in v255).
 
 **Theorem 279 (proved, given `v22` Theorem 14, `v23` Lemma J, `v25` Theorem 18 (c), `v16` Lemma F, and `v19` Lemma B).**
 1. *(Uniform volume rule.)* There exist absolute constants $C, C' > 0$, independent of $a \in (0, 1)$ and even $X \ge 2$, such that

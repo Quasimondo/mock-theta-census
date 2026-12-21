@@ -5,7 +5,7 @@ The proof of Theorem 284 does not use this script. Checks:
     where the -45 degree line through w_0 still serves as a contour) of S_X (Theorem 282 times 1 - 2z^X, with and without Lemma P344):
       S_X = Pi(1 + rho_1) + E_0 + E_J',  S_X = Pi(1 + rho_+) + 2 E_0 + E_J'.
  2. The relative errors of the three state integrals, X|rho_1| on [0.15, 1), X|rho_+| on (0, 0.15], and
-    X | |E_0|/(|Pi| T_dec) - 1 | (a lower bound for X|rho_2|) on (0, 1), at odd X: bounded.
+    X|rho_2| = X | |E_0|/(|Pi| T_dec) - 1 | (rho_2 real, as in the addendum) on (0, 1), at odd X: bounded.
  3. The sharpened kernel bound |E_J'| <= |1 - 2z^X| T_J |Pi|, and the bound of Theorem 284 (1):
     X(|S_X/Pi - 1| - |1 - 2z^X| T_J - m T_dec |1 + rho_2|) bounded, m = 2 on (0, 0.15], m = 1 on [0.15, 1).
  4. The leading correction: X(S_X/Pi - 1) -> K(a) (Theorem 284 (2)), and X(X(S_X/Pi - 1) - K(a)) bounded.

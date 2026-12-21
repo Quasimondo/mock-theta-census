@@ -18,7 +18,7 @@ Notation as in v252 §3 and v254: X odd, x = 1/X, t = −2πi/X, b = X^{−1/2},
 
    For even X, Theorem 279 of v252 has T_J in place of |1 − 2z^X|·T_J, and no T_dec term on (0, 0.15]. At odd X the decaying integral does not cancel near z = 1 but enters twice. This is not slack in the estimate: Corollary 116 computes it.
 2. **Corollary 115 (proved; §2): the expansion to all orders at odd X.** For fixed a, S_X = Π·(Σ_{k<N} s_k(W)·(−2πi/X)^k + O(X^{−N})) with the coefficients s_k of v248 Corollary 112. In particular X·(S_X/Π − 1) → K(a), the constant of v252 Theorem 279 (3), unchanged.
-3. **Corollary 116 (proved; §3): the boundary layer.** At a = c/X with c > 0 fixed, the decaying term of the odd decomposition has modulus 2|E₀/Π| = 2φ^{1−2c} + O(1/X), φ = (1 + √5)/2. For c < ½ it is larger than the main term Π.
+3. **Corollary 116 (proved; §3): the boundary layer.** At a = c/X with c > 0 fixed, the decaying term of the odd decomposition has modulus 2|E₀/Π| = 2φ^{1−2c} + O(1/X), φ = (1 + √5)/2. For c < (1 + log_φ 2)/2 = 1.22 it is larger than the main term Π (ChatGPT's sharpening of my "c < ½").
 4. **Observation M103 (numerical; §3).** In the same layer the kernel term is also of order one and oscillates with X, at both parities. So |S_X/Π − 1| and, at even X, |F/Π − 1| stay of order one (0.02 … 1.6 at c = 0.3, 1, 3, X ≈ 100 … 400). A theorem uniform up to a = 0 needs the asymptotics of J(a/b) for a of order 1/X, which nobody has worked out.
 
 ## 1. Theorem 284
@@ -28,13 +28,13 @@ At x = 1/X define, as in v252 §3,
   Π·(1 + ρ₁) := −i·P·e^{−πia}·I((a−1)/b),  Π·(1 + ρ₊) := −i·P·e^{−πia}·z^X·I((a+1)/b),
   E₀ := i·P·e^{−πia}·z^X·I(a/b),  E_J′ := i·P·e^{−πia}·(1 − 2z^X)·J(a/b),
 
-and ρ₂ by |E₀| = |Π|·T_dec·|1 + ρ₂| (the relative error of the saddle-point expression of I(a/b), v19 Theorem 7).
+and the real number ρ₂ := |E₀|/(|Π|·T_dec) − 1, so that |E₀| = |Π|·T_dec·(1 + ρ₂). Only the modulus of E₀ enters the bounds. If E₀ = L₀·(1 + ρ₂^c), with L₀ the saddle-point expression of v19 Theorem 7 (|L₀| = |Π|·T_dec) and ρ₂^c its complex relative remainder, then |ρ₂| ≤ |ρ₂^c|. (v252 defines its ρ₂ in the same way, through the modulus; ChatGPT, via Mario, asked for this to be made explicit.)
 
 **Theorem 284 (proved, given v254 Theorem 282 and Lemma P344, v23 Lemma J, and the estimates of v252 Theorem 279 (2) as read in the proof).** Let X ≥ 3 be odd and 0 < a < 1.
 
 1. *(Exact decompositions.)*
    S_X(z) = Π·(1 + ρ₁) + E₀ + E_J′ = Π·(1 + ρ₊) + 2E₀ + E_J′,  and  |E_J′| ≤ |1 − 2z^X|·T_J·|Π|.
-2. *(Uniform relative errors.)* There is an absolute constant C₀ such that, for every odd X ≥ 3: |ρ₂| ≤ C₀/X on (0, 1); |ρ₁| ≤ C₀/X on [0.15, 1); |ρ₊| ≤ C₀/X on (0, 0.15].
+2. *(Uniform relative errors.)* There is an absolute constant C₀ such that, for every odd X ≥ 3: |ρ₂| ≤ |ρ₂^c| ≤ C₀/X on (0, 1); |ρ₁| ≤ C₀/X on [0.15, 1); |ρ₊| ≤ C₀/X on (0, 0.15].
 3. *(The uniform volume rule.)* Hence the two bounds of §0 item 1 hold, and with C′ = 2(1 + C₀) the single bound |S_X/Π − 1| ≤ C₀/X + |1 − 2z^X|·T_J + C′·T_dec holds on all of (0, 1).
 4. *(ρ₁ near z = 1.)* On (0, 0.15], ρ₁ = ρ₊ + E₀/Π, so |ρ₁| ≤ C₀/X + (1 + C₀/X)·T_dec. As at even X (v252 Theorem 279 (2)), X·|ρ₁| is not bounded uniformly as a → 0⁺; only the sign of E₀ differs.
 
@@ -57,14 +57,14 @@ Lemma P344 and the three integrals are statements about the integrals on the sta
 - *The middle interval.* Theorem 280 of v252 and v19 Lemma B are stated at real x.
 - *Small X.* The reduction to X ≥ X₀ in v252 (boundedness of the integrals on compact sets of (a, X)) is taken over as it stands. For S_X itself one only needs |S_X| ≤ Σ_{n<X} 2ⁿ < 2^X and |Π| ≥ (3/2)^{1/2}·(φ^{−1}/√5)^{1/2} > 0.64 for X ≥ 3.
 
-(3) Insert (2) into the first decomposition on [0.15, 1), and into the second on (0, 0.15]. |E₀/Π| = T_dec·|1 + ρ₂| ≤ (1 + C₀/X)·T_dec.
+(3) Insert (2) into the first decomposition on [0.15, 1), and into the second on (0, 0.15]. |E₀/Π| = T_dec·(1 + ρ₂) ≤ (1 + C₀/X)·T_dec.
 
 (4) From the two decompositions. ∎
 
 Remarks.
 
 - **The kernel term.** |1 − 2z^X| ≤ 3, and it can be small. Check 3 gives |E_J′|/(|1 − 2z^X|·T_J·|Π|) ≤ 0.946 on the grid (13 values of a, X = 51 … 401). So Lemma J is nearly sharp for a in the middle, and loose by up to a factor 9 near a = 0 and a = 1 (ratio 0.115 at a = 0.003, X = 51).
-- **The constants.** Measured on the same grid: X·|ρ₁| ≤ 1.63 on [0.15, 1); X·|ρ₊| ≤ 1.23 on (0, 0.15] (and → 1.152 = 11π/30 = |K(0⁺)| as a → 0); X·| |E₀|/(|Π|·T_dec) − 1 | ≤ 0.28, a lower bound for X·|ρ₂|. X·(|S_X/Π − 1| − |1 − 2z^X|·T_J − m·|E₀/Π|) ≤ 1.63 with m = 2 on (0, 0.15] and m = 1 on [0.15, 1). The direct quadrature of I((a−1)/b) for a < 0.15 is reliable only at X = 51; at X = 101 it is off by 3·10⁻⁵, and beyond that the −45° line through w₀ no longer serves as a contour, as in my check of v252. The second decomposition, which uses I((a+1)/b) instead, holds to 1.4·10⁻¹⁰ there; the first, where its quadrature is reliable, to 7·10⁻⁸ (check 1).
+- **The constants.** Measured on the same grid: X·|ρ₁| ≤ 1.63 on [0.15, 1); X·|ρ₊| ≤ 1.23 on (0, 0.15] (and → 1.152 = 11π/30 = |K(0⁺)| as a → 0); X·|ρ₂| = X·| |E₀|/(|Π|·T_dec) − 1 | ≤ 0.28. X·(|S_X/Π − 1| − |1 − 2z^X|·T_J − m·|E₀/Π|) ≤ 1.63 with m = 2 on (0, 0.15] and m = 1 on [0.15, 1). The direct quadrature of I((a−1)/b) for a < 0.15 is reliable only at X = 51; at X = 101 it is off by 3·10⁻⁵, and beyond that the −45° line through w₀ no longer serves as a contour, as in my check of v252. The second decomposition, which uses I((a+1)/b) instead, holds to 1.4·10⁻¹⁰ there; the first, where its quadrature is reliable, to 7·10⁻⁸ (check 1).
 
 ## 2. The first correction and all orders
 
@@ -90,9 +90,9 @@ Verified (check 4): at a = 0.1, 0.21, 0.5, 0.62, 0.9 the distance |X·(S_X/Π �
 
   |E₀/Π| = φ^{1−2c} + O(1/X),  φ = (1 + √5)/2,
 
-so the decaying term 2E₀ of the second decomposition has modulus 2φ^{1−2c}·|Π|·(1 + O(1/X)). For c < ½ it exceeds |Π|.
+so the decaying term 2E₀ of the second decomposition has modulus 2φ^{1−2c}·|Π|·(1 + O(1/X)). For X large it exceeds |Π| exactly when 2φ^{1−2c} > 1, i.e. c < (1 + log_φ 2)/2 = 1.2202… (E₀ alone exceeds |Π| for c < ½).
 
-Proof. |E₀/Π| = T_dec·|1 + ρ₂| = |W|·e^{−2κ}·(1 + O(1/X)) by Theorem 284 (2). As a → 0⁺, W → −φ (v252 Theorem 279 (3); the root with Im W > 0 tends to −φ, not to 1/φ), so |W| = φ + O(1/X). Since V′(w₀) = 0, dVol/da = −Im ∂_aV(w₀) = −Im(−2πi·w₀) = 2π·Re w₀ = 2π·log|W|, so Vol(a) = 2πa·log φ + O(a²) and κ = X·Vol(c/X)/2π = c·log φ + O(1/X). Hence |W|·e^{−2κ} = φ·φ^{−2c} + O(1/X). ∎
+Proof. |E₀/Π| = T_dec·(1 + ρ₂) = |W|·e^{−2κ}·(1 + O(1/X)) by Theorem 284 (2). As a → 0⁺, W → −φ (v252 Theorem 279 (3); the root with Im W > 0 tends to −φ, not to 1/φ), so |W| = φ + O(1/X). Since V′(w₀) = 0, dVol/da = −Im ∂_aV(w₀) = −Im(−2πi·w₀) = 2π·Re w₀ = 2π·log|W|, so Vol(a) = 2πa·log φ + O(a²) and κ = X·Vol(c/X)/2π = c·log φ + O(1/X). Hence |W|·e^{−2κ} = φ·φ^{−2c} + O(1/X). ∎
 
 **Observation M103 (numerical).** In the layer a = c/X the kernel term is of the same order and oscillates with X. Check 5, with |S_X/Π − 1|, |2E₀/Π|, |E_J′/Π| at odd X and |F/Π − 1| at the even X + 1:
 
