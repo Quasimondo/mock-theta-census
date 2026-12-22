@@ -514,9 +514,9 @@ list whenever a fork reports a blocker or a piece is built.
 
 | Piece | Size | Waiting on it | Status |
 |---|---|---|---|
-| Jacobi's identity `(Q)∞³ = Σ(−1)ⁿ(2n+1)Q^{n(n+1)/2}` | small | v158 Lemma P153 (ii), Theorem 152, Corollary 31; v157 | in progress (QSeries/Identities) |
-| A symmetric z-series whose moments all vanish is 0 | small | v154 Corollary 29 (a), (c) | in progress |
-| Ring of Laurent series in `z` with Gaussian decay (no zero divisors, `z → s^{±1}y`) | medium | v156 Lemmas P149, P150, Theorem 150, Corollary 30; v157 | design pending |
+| Jacobi's identity `(Q)∞³ = Σ(−1)ⁿ(2n+1)Q^{n(n+1)/2}` | — | v158 | done: already in RogersRamanujan (`jacobi_identity`); v158 P153, P154, Theorem 152 proved |
+| A symmetric z-series whose moments all vanish is 0 | small | v154 Corollary 29 | done (`km_unique`, 10c1614) |
+| Ring of Laurent series in `z` with Gaussian decay | not needed | v156 done in `ZR K` with slope-one cones (8b13c7d): Lemma P149 (ii), P150, Theorem 150, Corollary 30 (a)–(c) | done (P149 (i), (iii), Λ₂ expansion, Corollary 30 (d) open) |
 | Fine's transformation in general (via Heine) | small | QSeries; future uses | open |
 | Hecke-type formulas `N⁺₃ = F₁`, `N⁺₁ = −F₃` (Bailey pairs) | medium | BLR paper Corollary 1.2 | open |
 | v151 Corollary 27 | medium | v197 Corollary 58 (c) | open |
