@@ -90,7 +90,7 @@ where `S_fwd` is defined (`Δ_m(X₀Y, X₀^{−1}Y) ≠ 0`); the identities hol
 addendum's `X₀^m = e^{±iπ/3}` is not needed. Not formalised: the derivative identity (1.2) of
 part (b) (and part (a)).
 
-[formalises: v242 Lemma P326 (b)] -/
+[formalises: v242 Lemma P326 (b, identities (1.1))] -/
 theorem lemmaP326_b_11 (hm : 0 < m) (hq : IsPrimitiveRoot q m) {X₀ Y : K} (hX : X₀ ≠ 0)
     (hY : Y ≠ 0) :
     (g3_Δ2 m (X₀ * Y) (X₀⁻¹ * Y) ≠ 0 →
