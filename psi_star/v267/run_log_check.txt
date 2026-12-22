@@ -1,0 +1,30 @@
+PASS  1. 65 boxes x 3 values of a, about 12000 points on each contour: min of Im D/min(dist^2, dist) = 0.169 (at a = 0.30 on the piece 'ray'; certified: >= 0.05), max of Re D/min(dist^2, dist) = -0.404 (certified: <= 0); no point in the wedge, none with Re w > 0 and Im w >= pi, all with 0 <= Im w < 3 pi
+PASS  2. mean value enclosures of g on 300 random boxes (s, a) of the line: 0 of 6000 sampled values outside (largest radius of an enclosure 0.128)
+   a | arg x | |x| | |T_grow| | |G/T_grow - 1|/|t| | (the same with G over the -45 degree line)
+   0.30  10.0  1/40  4.174e-01   0.232   0.232
+   0.30  10.0  1/80  9.002e-02   0.231   0.231
+   0.30  35.0  1/40  2.144e-08   0.235   0.235
+   0.30  35.0  1/80  2.375e-16   0.233   0.233
+   0.30  60.0  1/40  3.637e-14   0.238   0.238
+   0.30  60.0  1/80  6.835e-28   0.234   0.234
+   0.50  10.0  1/40  5.191e+01   0.259   0.259
+   0.50  10.0  1/80  1.121e+03   0.255   0.255
+   0.50  35.0  1/40  4.099e-03   0.258   0.258
+   0.50  35.0  1/80  6.994e-06   0.255   0.255
+   0.50  60.0  1/40  1.140e-06   0.257   0.257
+   0.50  60.0  1/80  5.413e-13   0.255   0.255
+   0.75  10.0  1/40  1.337e+02   0.189   0.189
+   0.75  10.0  1/80  6.705e+03   0.189   0.189
+   0.75  35.0  1/40  1.017e+01   0.190   0.190
+   0.75  35.0  1/80  3.882e+01   0.190   0.190
+   0.75  60.0  1/40  6.427e-01   0.191   0.191
+   0.75  60.0  1/80  1.550e-01   0.190   0.190
+   0.95  10.0  1/40  1.128e+01   0.184   0.184
+   0.95  10.0  1/80  4.732e+01   0.184   0.184
+   0.95  35.0  1/40  1.336e+01   0.185   0.185
+   0.95  35.0  1/80  6.635e+01   0.184   0.184
+   0.95  60.0  1/40  1.250e+01   0.186   0.186
+   0.95  60.0  1/80  5.809e+01   0.185   0.185
+PASS  3. Theorem 299 at 24 points: |G/T_grow - 1| <= 0.259 |t|; from |x| = 1/40 to 1/80 this quotient changes by at most the factor 1.00 (an O(t) term)
+PASS  4. G over C_a and over the -45 degree line through w_0 (the line used in v265) agree at all 24 points: relative difference <= 2.8e-06 (two quadratures with steps 0.004)
+ALL CHECKS PASS  (23 s)

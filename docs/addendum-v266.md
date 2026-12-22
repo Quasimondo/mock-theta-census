@@ -57,4 +57,4 @@ What the tests do not show: constants, the rate at the saddle, and anything outs
 
 ## 3. Open
 
-Statement (G) with an explicit contour, as described in §0 item 4. The natural first case is a ≥ 0.3 with one contour for 0 ≤ ε ≤ 60°; with v265 Corollary 132 that would give the full law of v264 for these a: F(z; q) = T_grow·(1 + O(t)) + T_ker·(1 + O(t)) + 1/(1 − 2z) + O(|x|).
+Statement (G) with an explicit contour, as described in §0 item 4. *(22 Dec 2026: done in v267 for 0.30 ≤ a ≤ 0.95 and 0 ≤ ε ≤ 60°, Theorem 299, with a certified contour of the kind of Lemma P361 (ii).)* The natural first case is a ≥ 0.3 with one contour for 0 ≤ ε ≤ 60°; with v265 Corollary 132 that would give the full law of v264 for these a: F(z; q) = T_grow·(1 + O(t)) + T_ker·(1 + O(t)) + 1/(1 − 2z) + O(|x|).
