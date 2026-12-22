@@ -519,6 +519,42 @@
    ]
   },
   {
+   "id": "Corollary B (v63)",
+   "v": 63,
+   "kind": "Corollary",
+   "label": "B",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V63.corollaryB",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V63PropB.lean",
+     "line": 241,
+     "scope": "**Corollary B** (v63), with `t = q²`, `Π = (−t; t²)∞`: 1. (B) of v62: `4t·B_o(t) = Π⁸(t²;t²)∞ − μ(t²) + 4A(−t²)`; 2. `Ω₀ = μ(t²)/Π² − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π² − ¼Π⁶(t²;t²)∞`; 3. for any `s₀`, `Δ`, with `W = s₀ + Π·(¼μ(−t) − A(t))`: (I4) `W − Δ = Ω₀` holds if and only if (I4′) `s₀ − Δ = μ(t²)/Π² − ½Π·μ(−t) − ½(t²;t⁴)⁵∞(t⁴;t⁴)∞/Π²` holds."
+    }
+   ]
+  },
+  {
+   "id": "Proposition B (v63)",
+   "v": 63,
+   "kind": "Proposition",
+   "label": "B",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V63.propositionB",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V63PropB.lean",
+     "line": 194,
+     "scope": "**Proposition B** (v63), with `t = q²`: `μ(t²) + 2t·B_o(t) = ½(−t;t²)⁸∞(t²;t²)∞ + ½(t²;t⁴)⁵∞(t⁴;t⁴)∞` and `B_e(t) = (t²;t²)⁵∞/(t;t)⁴∞`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P36",
    "v": 72,
    "kind": "Lemma",
