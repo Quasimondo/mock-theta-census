@@ -63,8 +63,8 @@ Counted through the declared inputs, transitively. This is the order in which a 
 | Lemma P267 (v217) | proved, given | 24 | Lemma P185 (v189), Lemma P187 (v189), Lemma P189 (v189), Lemma P190 (v190), Lemma P191 (v190), Lemma P192 (v190), Lemma P266 (v217) |
 | Theorem 226 (v213) | proved, given | 23 | Lemma P251 (v213), Lemma P252 (v213), Lemma P253 (v213) |
 | Lemma P247 (v211) | proved, given | 22 | Lemma P246 (v211), Lemma P192 (v190) |
+| Theorem 16 (v24) | proved, given | 21 | Proposition M (v24) |
 | Lemma P88 (v107) | proved | 21 | — |
-| Lemma P135 (v151) | proved, given | 21 | Lemma P126 (v149) |
 
 ## 3. The numbered theorems
 
@@ -3117,4 +3117,4 @@ Check: check note, `psi_star/v259/check_v259.py`. In the consolidated documents:
 | Lemma P352 | proved, given | proved, given (M) |  |  | — |
 | Corollary 121 | proved, given | proved, given Theorems 289, 290 and Lemma R3′ of v25 | Theorem 289 (v259), Theorem 290 (v259), Lemma R3 (v20) |  | — |
 | Corollary 122 | proved | proved; the table is a computation |  |  | — |
-| Corollary 123 | proved, given | proved, given Theorem Z of v18 and Theorem 289 | Theorem Z (v18), Theorem 289 (v259) |  | — |
+| Corollary 123 | proved, given | proved, given Theorem Z of v18 and Theorem 289; in another normalisation this is Theorem 16 of v24 | Theorem Z (v18), Theorem 289 (v259), Theorem 16 (v24) |  | — |

@@ -177,7 +177,7 @@ So at the points a = k/X, the centres of the growth sector (θ = 0), the leading
 
 At a = 0 and on the diagonal a = x one has T = p in Theorem Z of v18, and (v18 §3.1) 𝒲(1/p) = φ₀(−p), p·𝒲(p) = −φ₁(−p), 𝒢₀(p) = F₀(p), 𝒢₁(p) = F₁(p), with Ramanujan's φ₀(q) = Σ q^{n²}(−q; q²)ₙ, φ₁(q) = Σ q^{(n+1)²}(−q; q²)ₙ, F₀(q) = Σ q^{2n²}/(q; q²)ₙ, F₁(q) = Σ q^{2n²+2n}/(q; q²)ₙ₊₁. On the diagonal F(q; q) = ψ₀(q)/q and F̌(1/q) = Σ q^{n²}/(−q; q)ₙ = f₀(q); at a = 0, F(1) = ψ₁(q), F̌(1) = f₁(q).
 
-**Corollary 123 (proved, given Theorem Z of v18 and Theorem 289).** For Im x > 0, with I(0) = e^{−πi/4}·e^{−πi(x+1/x)/30}/(2·sin(π/5)) and I(b) = φ⁻¹·e^{−3πix/5}·I(0):
+**Corollary 123 (proved, given Theorem Z of v18 and Theorem 289; in another normalisation this is Theorem 16 of v24).** For Im x > 0, with I(0) = e^{−πi/4}·e^{−πi(x+1/x)/30}/(2·sin(π/5)) and I(b) = φ⁻¹·e^{−3πix/5}·I(0):
 
   ψ₁(q) = i·P·[ J(0) + I(0)·(φ₀(−p) − 1 + φ⁻¹·e^{2πi/(5x)}·φ₁(−p)) ],
 
