@@ -539,7 +539,7 @@ DRAFTS = [
         'Theorem 9': ['Theorem 244', 'Corollary 98', 'Theorem 245', 'Corollary 99', 'Theorem 249', 'Theorem 258', 'Theorem 259'],
         '§7': ['Theorem 267', 'Theorem 268', 'Corollary 109', 'Theorem 286', 'Corollary 119', 'Lemma P350', 'Theorem 288', 'Theorem 290', 'Corollary 121'],
         'Theorem 11': ['Corollary 112', 'Theorem 279', 'Theorem 282', 'Theorem 283', 'Theorem 284', 'Corollary 115'],
-        'Theorem 12': ['Theorem 285', 'Corollary 117', 'Corollary 118', 'Lemma P356', 'Theorem 294', 'Theorem 295', 'Corollary 128', 'Corollary 129'],
+        'Theorem 12': ['Theorem 285', 'Corollary 117', 'Corollary 118', 'Lemma P356', 'Theorem 294', 'Theorem 295', 'Corollary 128', 'Corollary 129', 'Lemma P357', 'Theorem 296', 'Theorem 297', 'Corollary 130', 'Corollary 131'],
         'Theorem 13': ['Theorem 291', 'Theorem 292', 'Corollary 124', 'Lemma P354', 'Theorem 293', 'Corollary 125', 'Corollary 126', 'Lemma P355'],
         'Theorem 10': ['Theorem 247', 'Lemma P314', 'Theorem 248']}),
     dict(key='irrationality', file='docs/draft-irrationality-exponents-v1.md', title='Irrationality exponents (draft v1)', stated={
