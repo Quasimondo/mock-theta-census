@@ -943,7 +943,12 @@
    "status": "partial",
    "parts": {
     "i": "proved",
-    "iii": "proved"
+    "ii": "proved",
+    "iii": "proved",
+    "iv": "proved",
+    "iv, C(1)": "proved",
+    "iv, 𝔇": "proved",
+    "iv, 𝔐": "proved"
    },
    "decls": [
     {
@@ -959,8 +964,48 @@
      "part": "iii",
      "status": "proved",
      "file": "lean/MockTheta/V92T95.lean",
-     "line": 118,
+     "line": 119,
      "scope": "**Theorem 95 (iii)** (v92): `𝔐 = Σ_{j≥0} h_j·D_j`, `h_j = (−1)ʲQ^{−j(j+1)/2}/(Q)_j`, `D_j = Σ_{A,B>j} Q^{AB}`."
+    },
+    {
+     "name": "MockTheta.V92.theorem95_iv_M",
+     "part": "iv, 𝔐",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T95.lean",
+     "line": 288,
+     "scope": "**Theorem 95 (iv)** (v92), first form: `𝔐 = Σ_{A≥1} Q^{A²}·(1 + Q^A)/(1 − Q^A)·H_{A−1}`."
+    },
+    {
+     "name": "MockTheta.V92.theorem95_iv_D",
+     "part": "iv, 𝔇",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T95.lean",
+     "line": 317,
+     "scope": "**Theorem 95 (iv)** (v92), second form: `𝔇 = Σ_{A≥1} Q^{A²}·H_{A−1}`."
+    },
+    {
+     "name": "MockTheta.V92.theorem95_iv_C",
+     "part": "iv, C(1)",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T95.lean",
+     "line": 345,
+     "scope": "**Theorem 95 (iv)** (v92), third form: `C(1) = −Σ_{A≥1} Q^{A²}·H_{A−1}/(1 − Q^A)`, stated for `2C(1) = Hi(−1)Tt(1) + Hi(1)Tt(−1)`."
+    },
+    {
+     "name": "MockTheta.V92.theorem95_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T95.lean",
+     "line": 361,
+     "scope": "**Theorem 95 (iv)** (v92): the three forms."
+    },
+    {
+     "name": "MockTheta.V92.theorem95_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T95.lean",
+     "line": 463,
+     "scope": "**Theorem 95 (ii)** (v92): `𝔐 = Σ_{m≥1} w_m·Φ_{m−1}` with `w_m = (Q)∞Q^{m²}/(Q)_m²`, and `Σ_{m≥0} w_m = 1`."
     }
    ],
    "parts_stated": [
