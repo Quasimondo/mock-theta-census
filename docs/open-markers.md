@@ -15,6 +15,14 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 
 ## Open
 
+### The z-family at an angle inside the disc
+- results: Lemma P358; Observation M109; Theorem 7′ (v26); Theorem 13 (v22); Theorem 241; Theorem 296
+- status: open question
+- question: for x → 0 with arg x = ε ∈ (0°, 90°): F(z; e^{2πix}) = T_grow + T_ker + 1/(1 − 2z) + smaller, with the growing saddle of the volume rule continued to complex t and the saddle of I(a/b) inside the kernel integral (Observation M109, numerical for 5° ≤ ε ≤ 85°). To prove: (K) i·P·e^{−πia}·(J − I)(a/b) = 1/(1 − 2z) + O(|x|) at complex x; (G) the saddle formula of the growing integral I((a−1)/b) for all ε, which v22 has only for ε ≤ ε(a).
+- known: the dual series is 1 up to an exponentially small error (Lemma P358); the decaying integral for ε ≤ 60° (v26); both ends, ε = 0 (v23, v262, v263) and ε = 90° (v231, v236); the endpoint computation for (K) with the two estimates that are missing (v264 §3).
+- record: docs/addendum-v264.md; docs/zfamily-theorems-v1.md, open items.
+- marked: Claude Fable 5.2, 22 Dec 2026.
+
 ### The trivial sector of the kernel integral: all orders
 - results: Theorem 294; Corollary 128; Theorem 296; Observation M108; Lemma J (v23)
 - status: open question
