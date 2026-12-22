@@ -241,7 +241,7 @@ lemma kf_psi_rec (Q : K) (hQ : Q ≠ 0) (d : ℕ) :
   ext N
   simp only [add_mul, sub_mul, HahnSeries.coeff_add, HahnSeries.coeff_sub, kf_mon_mul_coeff,
     kf_psi_coeff, kf_e_rec Q hQ d N]
-  ring
+  ring_nf
 
 /-- `(Qw; Q)_{2d} = Π_{j=1}^{2d} (1 − Qʲw)`. -/
 noncomputable def kf_poch (Q : K) (d : ℕ) : K⸨X⸩ :=

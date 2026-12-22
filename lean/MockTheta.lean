@@ -271,3 +271,11 @@ public import MockTheta.V63PropB
 public import MockTheta.K158T152b
 public import MockTheta.K156Cor30
 public import MockTheta.G3RadialExact
+public import MockTheta.K142P115
+public import MockTheta.K142T137c
+public import MockTheta.K142T138
+public import MockTheta.K140T135
+public import MockTheta.K140C17
+public import MockTheta.K141P113
+public import MockTheta.K141T136
+public import MockTheta.K137Series
