@@ -6243,6 +6243,24 @@
    ]
   },
   {
+   "id": "Corollary 103",
+   "v": 238,
+   "kind": "Corollary",
+   "label": "103",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.G3.corollary103",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/G3Radial.lean",
+     "line": 631,
+     "scope": "**v238 Corollary 103**: given the cited results of Jang–Löbrich, for every `a, b, A, B` as in Theorem 251 and every cusp `h/k` with `α = {k′(a/b + Ah/k)} ∉ {1/6, 5/6}` there is `M ∈ {0, M⁺, M⁻}` (a fixed set of three functions of `q`, independent of `h, k`) with `g₃(ζ_b^a q^A, q^B) − M(q) → F_{k′}^{Sch}(X₀; Q₀)` (`g3_corollary103`), and the limit is `G_{k′}(X₀; Q₀)` when moreover `α ≠ 1/2` (`g3_corollary103_G`)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P317",
    "v": 238,
    "kind": "Lemma",
@@ -6342,6 +6360,62 @@
    ]
   },
   {
+   "id": "Lemma P319",
+   "v": 238,
+   "kind": "Lemma",
+   "label": "P319",
+   "status": "partial",
+   "parts": {
+    "a, (4.3)": "proved",
+    "a, (4.3) and (4.5) up to a factor e^{K/√t}": "proved",
+    "a, (4.5) up to a factor e^{K/√t}": "proved",
+    "a, b; (4.5) up to a factor e^{K/√t}": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.G3.lemmaP319_a_decomp",
+     "part": "a, (4.3)",
+     "status": "proved",
+     "file": "lean/MockTheta/G3Radial.lean",
+     "line": 320,
+     "scope": "**v238 Lemma P319 (a)**, the exact decomposition (4.3): for every `t > 0`, `g₃(X, Q) − M^ε(q) = −X⁻¹ + X⁻² g̃_t(X, Q) + AL_ε(X, Q)` with `X = ζ_b^a q^A`, `Q = q^B`, `q = ζ_k^h e^{−t}`, `Q_h = εq^{B/2}`, `ε = (−1)^{hB′−1}`."
+    },
+    {
+     "name": "MockTheta.G3.lemmaP319_a_decay",
+     "part": "a, (4.5) up to a factor e^{K/√t}",
+     "status": "proved",
+     "file": "lean/MockTheta/G3Radial.lean",
+     "line": 346,
+     "scope": "**v238 Lemma P319 (a)**, the decay (4.5) of the Appell–Lerch term, with a loss `e^{K/√t}`: there are `C, K > 0` with `|AL_ε(X, Q)| ≤ C exp(−(2π²/(k′²Bt))(1/6 − ‖α‖) + K/√t)` for `0 < t ≤ 1`; in particular `AL_ε(X, Q) → 0` as `t → 0⁺`."
+    },
+    {
+     "name": "MockTheta.G3.lemmaP319_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/G3Radial.lean",
+     "line": 379,
+     "scope": "**v238 Lemma P319 (b)**, (4.6): `−X⁻¹ + X⁻² g̃_t(X, Q) → F_{k′}^{tail}(X₀; Q₀)` as `t → 0⁺`."
+    },
+    {
+     "name": "MockTheta.G3.lemmaP319_a",
+     "part": "a, (4.3) and (4.5) up to a factor e^{K/√t}",
+     "status": "proved",
+     "file": "lean/MockTheta/G3Radial.lean",
+     "line": 399,
+     "scope": "**v238 Lemma P319 (a)**: the exact decomposition (4.3) (`lemmaP319_a_decomp`) and the decay (4.5) of the Appell–Lerch term (`lemmaP319_a_decay`)."
+    },
+    {
+     "name": "MockTheta.G3.lemmaP319",
+     "part": "a, b; (4.5) up to a factor e^{K/√t}",
+     "status": "proved",
+     "file": "lean/MockTheta/G3Radial.lean",
+     "line": 410,
+     "scope": "**v238 Lemma P319**, both parts: (a) (4.3) and (4.5) (`lemmaP319_a`), (b) (4.6) (`lemmaP319_b`)."
+    }
+   ]
+  },
+  {
    "id": "Theorem 250",
    "v": 238,
    "kind": "Theorem",
@@ -6356,6 +6430,24 @@
      "file": "lean/MockTheta/G3RatFunc.lean",
      "line": 256,
      "scope": "**v238 Theorem 250**: for every `m ≥ 1` and every primitive `m`-th root of unity `q`, the four rational functions `G_m`, `F_m^{tail}`, `F_m^{Sch}`, `F_m^{fwd}` are equal — pointwise (`theorem250_pt`, at every `x ≠ 0` with `1 + x^{3m} ≠ 0`, and `x^m ≠ 1` for `F_m^{fwd}`) and as elements of `K(X)` (`theorem250_ratFunc`); and `(1 + X^m)` divides `N_m(X; q)` in `K[X]`, with `G_m = −X^m T_m / (1 − X^m + X^{2m})` (`theorem250_dvd`)."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 251",
+   "v": 238,
+   "kind": "Theorem",
+   "label": "251",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.G3.theorem251",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/G3Radial.lean",
+     "line": 447,
+     "scope": "**v238 Theorem 251**, with the identification of the limit (4.8): under the assumptions of `g3_theorem251`, `g₃(ζ_b^a q^A, q^B) − M^ε(q) → G_{k′}(X₀; Q₀)` as `t → 0⁺`, and `G_{k′}(X₀; Q₀) = F_{k′}^{tail}(X₀; Q₀) = F_{k′}^{Sch}(X₀; Q₀)`, and `= F_{k′}^{fwd}(X₀; Q₀)` when `α ≠ 0`."
     }
    ]
   },
