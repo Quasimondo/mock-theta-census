@@ -524,7 +524,7 @@ DRAFTS = [
         'Theorem C': ['Corollary 28', 'Theorem 146', 'Theorem 147', 'Theorem 148', 'Corollary 27'],
         'Theorem D': ['Corollary 63'],
         'Theorem E': ['Theorem 214']}),
-    dict(key='zfamily', file='docs/draft-zfamily-v9.md', title='The z-family (draft v9)', stated={
+    dict(key='zfamily', file='docs/draft-zfamily-v10.md', title='The z-family (draft v10)', stated={
         'Theorem 1': ['Theorem Z (v18)'],
         'Theorem 2': ['Theorem Y (v34)', 'Theorem Y′ (v35)'],
         'Theorem 3': ['Theorem 13', 'Theorem 14', 'Theorem 15', 'Theorem 15′', 'Theorem 7′', 'Lemma J (v23)', 'Lemma J (v27)'],
@@ -535,6 +535,10 @@ DRAFTS = [
         'Theorem 7': ['Theorem 241'],
         'Theorem 8': ['Theorem 242'],
         'Theorem 9': ['Theorem 244', 'Corollary 98', 'Theorem 245', 'Corollary 99', 'Theorem 249', 'Theorem 258', 'Theorem 259'],
+        '§7': ['Theorem 267', 'Theorem 268', 'Corollary 109', 'Theorem 286', 'Corollary 119', 'Lemma P350', 'Theorem 288', 'Theorem 290', 'Corollary 121'],
+        'Theorem 11': ['Corollary 112', 'Theorem 279', 'Theorem 282', 'Theorem 283', 'Theorem 284', 'Corollary 115'],
+        'Theorem 12': ['Theorem 285', 'Corollary 117', 'Corollary 118'],
+        'Theorem 13': ['Theorem 291', 'Theorem 292', 'Corollary 124', 'Lemma P354', 'Theorem 293', 'Corollary 125', 'Corollary 126', 'Lemma P355'],
         'Theorem 10': ['Theorem 247', 'Lemma P314', 'Theorem 248']}),
     dict(key='irrationality', file='docs/draft-irrationality-exponents-v1.md', title='Irrationality exponents (draft v1)', stated={
         'Theorem 1': ['Theorem 253', 'Theorem 261'],

@@ -45,11 +45,11 @@ META = {
         "author": "Mario Klingemann",
         "date": "2026-12-18",
     },
-    "draft-zfamily-v9": {
+    "draft-zfamily-v10": {
         "description": "Research announcement (draft): the two-variable q-series F(z,y;q) = sum z^n q^(n(n+1)/2) (y;q)_n contains Ramanujan's fifth-order mock theta functions; an exact formula by state integrals of Faddeev's quantum dilogarithm, growth at roots of unity given by the volume of an ideal tetrahedron, the growth along the radius at every root of unity (a threshold at odd order, a finite limit at even order), the classical transformation laws at z = 1, and a matrix-valued holomorphic quantum modular form with Jacobi variables. Proofs written by AI models, not yet verified by a mathematician.",
         "keywords": "mock theta functions, fifth-order mock theta functions, Ramanujan, state integrals, Faddeev quantum dilogarithm, Nahm sums, quantum modular forms, holomorphic quantum modular forms, Jacobi variable, Mordell integral, false theta functions, ideal tetrahedron, Bloch-Wigner dilogarithm, volume conjecture, resurgence, radial limits at roots of unity",
         "author": "Mario Klingemann",
-        "date": "2026-12-18",
+        "date": "2026-12-22",
     },
     "draft-odd-even-partitions-v5": {
         "description": "Research announcement (draft) on the number OE(n) of odd-even partitions of Andrews: after Jang's main term, a parity term of size exp(sqrt(Cl2 n)) with Cl2 the volume of the regular ideal tetrahedron. Theorem 1: OE(n) = M(n) + (-1)^n W_J(n) + F_4(n) + O(n^(-5/4) exp((sqrt(Cl2)/2) sqrt n)) with a convergent Bessel series M, a second Bessel series cut after floor(sqrt(n)/2) terms and an explicit term of the fourth roots of unity. Theorem 2: the theta-weighted sums c(n) are led by the tetrahedron term, down to the sixth roots of unity. A conjecture for all roots of unity with dual terms. Proofs by AI models, rechecked by a second model, not verified by a mathematician.",

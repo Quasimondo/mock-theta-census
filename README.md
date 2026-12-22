@@ -32,7 +32,7 @@ Exact state-integral formula; growth at roots of unity given by an ideal tetrahe
 - **Status:** Proved (the classical laws given known identities)
 - **Lean 4:** Theorem 242 (`v231`, even-order radial limit) completely proved; plus supporting results of `v28`–`v42` (Propositions N, C1, C2, X, H, Lemmas W, W2, Theorems 31, 32) and some lemmas of `v60`–`v78`; not the state-integral or odd-order theorems
 - **Stress tests:** Rounds 1–12, 16d (`v231`, `v233` not yet)
-- **Where to read:** [zfamily-theorems-v1.md](docs/zfamily-theorems-v1.md) · [Draft v6 (HTML)](https://quasimondo.github.io/mock-theta-census/draft-zfamily-v9.html)
+- **Where to read:** [zfamily-theorems-v1.md](docs/zfamily-theorems-v1.md) · [Draft v10 (HTML)](https://quasimondo.github.io/mock-theta-census/draft-zfamily-v10.html)
 
 ### 2. Sign twists (z = −1)
 
@@ -105,7 +105,7 @@ The status, the inputs, the check and the Lean declaration of every single state
 
 ### Research announcements (drafts)
 * **Negative coefficients of the Maass forms of Bringmann, Lovejoy and Rolen (v9, 18 Dec 2026):** [HTML](https://quasimondo.github.io/mock-theta-census/draft-blr-negative-coefficients-v9.html) · [PDF](docs/draft-blr-negative-coefficients-v9.pdf) · [Markdown](docs/draft-blr-negative-coefficients-v9.md) · [LaTeX](docs/draft-blr-negative-coefficients-v9.tex) (both families)
-* **The $z$-family $\mathfrak{F}(z, y; q)$ (v9, 18 Dec 2026):** [HTML](https://quasimondo.github.io/mock-theta-census/draft-zfamily-v9.html) · [PDF](docs/draft-zfamily-v9.pdf) · [Markdown](docs/draft-zfamily-v9.md) · [LaTeX](docs/draft-zfamily-v9.tex)
+* **The $z$-family $\mathfrak{F}(z, y; q)$ (v10, 22 Dec 2026):** [HTML](https://quasimondo.github.io/mock-theta-census/draft-zfamily-v10.html) · [PDF](docs/draft-zfamily-v10.pdf) · [Markdown](docs/draft-zfamily-v10.md) · [LaTeX](docs/draft-zfamily-v10.tex)
 * **Full paper with proofs (20 Dec 2026; proofread by a second instance, including Theorem 1.6, no gap found; published on Hexagon on 20 Dec 2026 as [hexagon:2612.04997](https://hexagonmath.org/2612.04997v1)): the negative coefficients of two q-hypergeometric Maass forms of Bringmann, Lovejoy and Rolen ($k = 1$; 17 pages):** [PDF](papers/blr-negative-coefficients-k1/main.pdf) · [TeX](papers/blr-negative-coefficients-k1/main.tex) · [folder](papers/blr-negative-coefficients-k1/)
 * **Full paper with proofs (20 Dec 2026; proofread by a second instance, no mathematical error found; published on Hexagon on 21 Dec 2026 as [hexagon:2612.05061](https://hexagonmath.org/2612.05061v1)): radial limits of the universal mock theta function $g_3$ at every root of unity, and the conjecture of Jang and Löbrich (22 pages):** [PDF](papers/g3-radial-limits/main.pdf), folder [`papers/g3-radial-limits/`](papers/g3-radial-limits/). From addenda v238 and v242.
 * **Full paper with proofs: irrationality exponents of Euler's infinite product $\prod(1 - b^{-n})$, of the third-order mock theta functions and of related $q$-series (36 pages, 19 Dec 2026; published on Hexagon on 20 Dec 2026 as [hexagon:2612.04450](https://hexagonmath.org/2612.04450v1); every numbered result formalised in Lean):** [PDF](papers/irrationality-exponents/main.pdf) · [TeX](papers/irrationality-exponents/main.tex) · [folder](papers/irrationality-exponents/)
