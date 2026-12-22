@@ -106,7 +106,7 @@ So F_k = 𝒲_{[h]}(T₀; p₀)·Π·(1 + O(h/k)) + O(1) + O(e^{−Vol·k/(πh)}
 
 Proof. (1), (2) from Theorem 292 and log|Π(z; h/k)| = Vol(z)·k/(2πh) + ½·log k + O(1). (3) (p; p²)₁ = 1 − p and p^{2} has modulus 1; |1 − p| = √3. ∎
 
-**Observation M105 (computed; not proved).** For every odd 3 ≤ h ≤ 31 and every primitive h-th root of unity p, no root of the polynomial T ↦ 𝒲_{[h]}(T; p) (of degree (h − 1)/2) lies on the unit circle. The distance of the closest root from the circle is 0.42, 0.034, 0.015, 0.048, 0.059, 0.0059, 0.0033, 0.0071, 0.011, 0.0053, 0.0049, 0.00061, 0.0024, 0.00076, 0.0024 for h = 3, 5, …, 31 (roots by mpmath's `polyroots` at 40 digits; check 5). So for these h the amplitude is bounded away from 0 on the circle, and by Corollary 124 (2) the volume rule (1/k)·log|F_k(z)| → Vol(z)/(2πh) holds for every z ≠ 1, with the relative error O(h/k).
+**Observation M105 (computed; not proved).** *(Added 22 Dec: proved in v261, Corollary 125, for all odd prime powers h, for h = 3ℓ^a, and with an exact computation for every odd h ≤ 9999.)* For every odd 3 ≤ h ≤ 31 and every primitive h-th root of unity p, no root of the polynomial T ↦ 𝒲_{[h]}(T; p) (of degree (h − 1)/2) lies on the unit circle. The distance of the closest root from the circle is 0.42, 0.034, 0.015, 0.048, 0.059, 0.0059, 0.0033, 0.0071, 0.011, 0.0053, 0.0049, 0.00061, 0.0024, 0.00076, 0.0024 for h = 3, 5, …, 31 (roots by mpmath's `polyroots` at 40 digits; check 5). So for these h the amplitude is bounded away from 0 on the circle, and by Corollary 124 (2) the volume rule (1/k)·log|F_k(z)| → Vol(z)/(2πh) holds for every z ≠ 1, with the relative error O(h/k).
 
 Remarks.
 
@@ -128,6 +128,6 @@ Remarks.
 ## 5. Open
 
 1. Odd k. Then p₀ = e^{−πik/h} = −(a primitive h-th root), of order 2h, the factors of (p; p²)ₙ do not vanish, and the dual series is of the growing type of v254, v257 with an extra root of unity. Not treated.
-2. A proof that 𝒲_{[h]}(T; p) has no zero on |T| = 1 for every odd h and every primitive h-th root p (Observation M105), or the zeros if there are any.
+2. A proof that 𝒲_{[h]}(T; p) has no zero on |T| = 1 for every odd h and every primitive h-th root p (Observation M105), or the zeros if there are any. *(v261: proved for prime powers, h = 3ℓ^a and all odd h ≤ 9999; open for all h.)*
 3. Uniformity in h: here h is fixed and the constants depend on it (C of Lemma P353 as proved grows like e^{4h/sin(π/h)}; the values found in check 1, 1.0, 15.6, 55.9, 129, 242 for h = 1, …, 9, grow only polynomially).
 4. The other approach to these roots: q → e^{2πih/k} along the radius for fixed k is v231; the interior of the disc at an angle is open (theorems document §0.7).

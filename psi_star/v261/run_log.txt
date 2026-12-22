@@ -1,0 +1,15 @@
+PASS 1. Lemma P354: l | Norm(c_n) exactly for n > (r-1)/2, h = l^a r in {9, 15, 21, 25, 45}
+   N_r = Norm of Res_T(A_r, B_r), A_r = W_[r](T; rho), B_r = T^d W_[r](1/T; 1/rho):
+     r =  3: N_r = 4 = 2^2
+     r =  5: N_r = 841 = 29^2
+     r =  7: N_r = 7341368574016 = 2^6 * 338687^2
+     r =  9: N_r = 231317848751869514063881 = 512009^2 * 939349^2
+     r = 11: N_r = (56 digits) = 19997^2 * 2564930611^2 * 104869399204747^2
+     r = 13: N_r = (82 digits) = (41 digits)^2
+     r = 15: N_r = (73 digits) = 419^2 * 906539^2 * 1589743711^2 * (19 digits)^2
+PASS 2. N_3 = 4 (R_3 = -2), N_5 = 29^2, N_7 = 2^6 338687^2; N_9, ..., N_15 not 0
+PASS 3. good(r, l) agrees with 'l does not divide N_r' for r = 3 ... 15 and the 531 odd primes l < 400 prime to r
+   odd h <= 9999: 4999 numbers, 1267 prime powers; pairs (r, l) tested in characteristic l: 3600; pairs that fail: [(5, 29), (15, 419), (21, 41), (21, 167), (21, 211), (23, 47), (25, 349), (27, 53), (27, 109), (27, 271), (41, 163), (49, 197), (57, 7), (69, 137)]; 36.7 s
+PASS 4. every odd h with 3 <= h <= 9999 is certified (not certified: [])
+PASS 5. min |W_[h]| on 20000 points of |T| = 1, all primitive p: h = 15: 7.45e-02, h = 21: 2.10e-01, h = 45: 2.43e-02, h = 105: 5.45e-02
+5 of 5 checks passed in 43 s

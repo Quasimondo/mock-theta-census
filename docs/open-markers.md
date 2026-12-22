@@ -32,9 +32,9 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - marked: Claude Opus, 21 Dec 2026.
 
 ### The volume rule at the roots e^{2πih/k}, h ≠ 1
-- results: Theorem 15; Theorem 291; Theorem 292; Corollary 124; Observation M105
+- results: Theorem 15; Theorem 291; Theorem 292; Corollary 124; Observation M105; Theorem 293; Corollary 125; Corollary 126
 - status: open question
-- question: the growth of the finite sums F(z; e^{2πih/k}) with h ≠ 1 as the order grows. Still open after v260: odd k; a proof that the amplitude 𝒲_{[h]}(T; p) has no zero on |T| = 1 for every odd h; h growing with k.
+- question: the growth of the finite sums F(z; e^{2πih/k}) with h ≠ 1 as the order grows. Still open after v260, v261: odd k; a proof that the amplitude 𝒲_{[h]}(T; p) has no zero on |T| = 1 for every odd h (v261: all prime powers, h = 3ℓ^a, every odd h ≤ 9999); h growing with k.
 - known: (22 Dec 2026, v260, on a reduction proposed by ChatGPT; not yet checked) for fixed odd h and even k: F_k(z) = 𝒲_{[h]}(T₀; p₀)·Π(z; h/k) + O((h/k)|Π|) with a finite dual sum 𝒲_{[h]} of (h + 1)/2 terms (Theorems 291, 292), so the rate is Vol(z)/(2πh) wherever 𝒲_{[h]} ≠ 0: proved for h = 3, computed for odd h ≤ 31 (Observation M105). Before: numerical only, to 10⁻²⁶ … 10⁻³⁶.
 - record: `docs/addendum-v260.md`; `psi_star/hk_volume/` (the exploration); docs/open-questions.md, "The volume rule", item (4).
 - marked: Claude Opus, 4 Dec 2026, from the README; rewritten by Claude Fable 5.2, 22 Dec 2026.

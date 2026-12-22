@@ -1,0 +1,96 @@
+# addendum v261 (the finite dual sum 𝒲_{[h]}(T; p) has no zero on the unit circle: proof for all prime powers h, for h = 3ℓ^a, and for every odd h ≤ 9999; Observation M105 of v260; the volume rule at e^{2πih/k} for these h)
+
+Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026 (Mario: "Can we prove observation M105?"). Follows v260.
+
+**Searched first** (rule of 22 Dec; `tools/results_find.py --topic "roots of unity"`, keyword searches "zeros", "reciprocal", "resultant"): the polynomial 𝒲_{[h]} first occurs in v260; nothing on its zeros. Related and used as a model: v246 (Gemini Neon), which excludes unit-circle zeros of another polynomial of this project, the amplitude of v231, by reducing modulo primes and comparing a polynomial with its reciprocal. The argument here is of that kind and much shorter, because here every prime ℓ | h makes most coefficients vanish.
+
+Not yet checked by a second instance.
+
+Script and output: `psi_star/v261/no_zeros.py` (5 checks, 43 seconds; exact arithmetic in finite fields with python-flint for the certification, mpmath for the norms), `run_log.txt`.
+
+## 0. Summary
+
+h ≥ 3 odd, p a primitive h-th root of unity, d = (h − 1)/2, and
+
+  𝒲_{[h]}(T; p) = Σ_{n=0}^{d} c_n·Tⁿ,  c_n = (−1)ⁿ·p^{n(n+1)}·(p; p²)ₙ ∈ ℤ[p],  c₀ = 1,
+
+the amplitude of v260 Theorem 292. Observation M105 of v260 said, from a computation of roots, that it has no zero on |T| = 1 for h ≤ 31.
+
+1. **Lemma P354 (proved).** If ℓ is a prime divisor of h and h = ℓ^a·r with ℓ ∤ r, then modulo every prime above ℓ the coefficients c_n with n > (r − 1)/2 vanish and the others become those of 𝒲_{[r]}: 𝒲_{[h]}(T; p) ≡ 𝒲_{[r]}(T; p_r), where p_r is the part of p of order r.
+2. **Theorem 293 (proved): a criterion.** Let N_r ∈ ℤ be the norm of the resultant of 𝒲_{[r]}(T; ρ) and its conjugate reciprocal T^{(r−1)/2}·𝒲_{[r]}(1/T; ρ⁻¹) (N₁ = 1). If some prime ℓ | h, h = ℓ^a·r, has ℓ ∤ N_r, then 𝒲_{[h]}(T; p) ≠ 0 for all |T| = 1 and all primitive p.
+3. **Corollary 125 (proved; (3) and (4) with exact computations).** No zero on the unit circle for:
+   - (1) every odd prime power h = ℓ^a;
+   - (2) every h = 3·ℓ^a (N₃ = 4);
+   - (3) every h = 5·ℓ^a with ℓ ≠ 29 and every h = 7·ℓ^a with ℓ ≠ 338687 (N₅ = 29², N₇ = 2⁶·338687²);
+   - (4) every odd h with 3 ≤ h ≤ 9999.
+4. **Corollary 126 (proved, given v260).** For these h, every z ≠ 1 on the unit circle and even k prime to h: F(z; e^{2πih/k}) = 𝒲_{[h]}(T₀; p₀)·Π(z; h/k)·(1 + O(h/k)), and (1/k)·log|F(z; e^{2πih/k})| → Vol(z)/(2πh).
+
+So Observation M105 is now a theorem, in a much larger range. Not proved: all odd h. The criterion can fail for one prime of h (it does for 14 pairs (r, ℓ) with ℓ·r ≤ 9999) and then another prime of h has always worked.
+
+## 1. The reduction
+
+**Two standard facts** (cyclotomic fields; e.g. Washington, *Introduction to cyclotomic fields*, §1–2, quoted from memory). Let ξ be a root of unity of order N > 1 and 𝔓 a prime ideal of the ring ℤ̄ of all algebraic integers, containing the prime number ℓ.
+
+- (C1) If N is a power of ℓ, then 1 − ξ ∈ 𝔓. (Π over the primitive N-th roots of (1 − ξ′) = Φ_N(1) = ℓ, and each 1 − ξ′ is a unit multiple of 1 − ξ; so (1 − ξ)^{φ(N)} ∈ 𝔓.)
+- (C2) If ℓ ∤ N, then 1 − ξ ∉ 𝔓. (Π_{j=1}^{N−1}(1 − ξ^j) = N, so 1 − ξ divides N, and N ∉ 𝔓.)
+
+**Lemma P354 (proved).** Let ℓ be a prime divisor of h, h = ℓ^a·r with ℓ ∤ r, and write p = p_r·p_ℓ with p_r of order r and p_ℓ of order ℓ^a. Let 𝔓 ⊂ ℤ̄ be a prime ideal containing ℓ. Then:
+
+- (i) p ≡ p_r (mod 𝔓), and p_r has order exactly r modulo 𝔓;
+- (ii) c_n ∈ 𝔓 for (r − 1)/2 < n ≤ (h − 1)/2;
+- (iii) c_n ≡ (−1)ⁿ·p_r^{n(n+1)}·(p_r; p_r²)ₙ (mod 𝔓) for 0 ≤ n ≤ (r − 1)/2.
+
+So 𝒲_{[h]}(T; p) ≡ 𝒲_{[r]}(T; p_r) (mod 𝔓) coefficient by coefficient, with 𝒲_{[1]} := 1. The same holds for p⁻¹ in place of p, with p_r⁻¹.
+
+Proof. (i) p_ℓ ≡ 1 by (C1); the powers p_r^j, 0 ≤ j < r, are different modulo 𝔓 by (C2). (ii) For n > (r − 1)/2 the product (p; p²)ₙ contains the factor with j = (r − 1)/2, which is 1 − p^r = 1 − p_ℓ^r, and p_ℓ^r has order ℓ^a; (C1). (iii) from (i). ∎
+
+Check 1 confirms the pattern of divisibility on the norms of the c_n for h = 9, 15, 21, 25, 45.
+
+## 2. The criterion
+
+For odd r ≥ 1 and a primitive r-th root of unity ρ put d_r = (r − 1)/2 and
+
+  A_r(T) := 𝒲_{[r]}(T; ρ),  B_r(T) := T^{d_r}·𝒲_{[r]}(1/T; ρ⁻¹),  R_r := Res_T(A_r, B_r) ∈ ℤ[ρ],  N_r := Norm_{ℚ(ρ)/ℚ}(R_r) ∈ ℤ.
+
+B_r is monic of degree d_r (its leading coefficient is the constant term 1 of 𝒲_{[r]}), so R_r = ±Π_{B_r(β)=0} A_r(β). N_r does not depend on ρ. For r = 1: A₁ = B₁ = 1, R₁ = N₁ = 1.
+
+**Theorem 293 (proved, given Lemma P354).** Let h ≥ 3 be odd. Suppose there is a prime ℓ | h, h = ℓ^a·r with ℓ ∤ r, such that ℓ ∤ N_r. Then for every primitive h-th root of unity p there is no pair T, T′ with 𝒲_{[h]}(T; p) = 0, 𝒲_{[h]}(T′; p⁻¹) = 0 and T·T′ = 1. In particular 𝒲_{[h]}(T; p) ≠ 0 for |T| = 1.
+
+Proof. If |T| = 1 and 𝒲_{[h]}(T; p) = 0, then T′ := T̄ = 1/T satisfies 𝒲_{[h]}(T′; p⁻¹) = 0, because the conjugates of the coefficients c_n(p) are c_n(p⁻¹). So it is enough to exclude such pairs.
+
+Let T, T′ be such a pair. Since c₀ = 1, the number 1/T is a root of the monic polynomial Σ c_n·X^{d−n} with coefficients in ℤ̄; so 1/T ∈ ℤ̄, and likewise 1/T′ ∈ ℤ̄. As T = 1/T′ and T′ = 1/T, both T and T′ are units of ℤ̄.
+
+Take a prime ideal 𝔓 of ℤ̄ containing ℓ, and write x̃ for the class of x in the field ℤ̄/𝔓. By Lemma P354, 0 = 𝒲_{[h]}(T; p) ≡ 𝒲_{[r]}(T̃; p̃_r) and 0 = 𝒲_{[h]}(T′; p⁻¹) ≡ 𝒲_{[r]}(T̃⁻¹; p̃_r⁻¹). For r = 1 the first says 0 = 1: impossible. For r ≥ 3, T̃ ≠ 0 is a common root of the reductions of A_r and B_r formed with ρ = p_r. The roots β of the monic polynomial B_r are algebraic integers, and their classes are the roots of its reduction, so T̃ = β̃ for one of them and R_r = ±Π A_r(β) ≡ 0 (mod 𝔓). Hence R_r lies in the prime ideal 𝔓 ∩ ℤ[p_r] above ℓ, and ℓ divides its norm N_r. This contradicts the assumption. ∎
+
+The proof for a prime power is one line: modulo a prime above ℓ, 𝒲_{[ℓ^a]}(T; p) ≡ 1 for every algebraic integer T, and a zero on the unit circle is an algebraic integer.
+
+**Corollary 125 (proved; (3), (4) with the exact computations of §3).** 𝒲_{[h]}(T; p) has no zero on |T| = 1, for every primitive h-th root of unity p, in each of the following cases:
+
+1. h = ℓ^a, ℓ an odd prime, a ≥ 1;
+2. h = 3·ℓ^a, ℓ ≥ 5 prime, a ≥ 1;
+3. h = 5·ℓ^a with ℓ ∉ {5, 29}, and h = 7·ℓ^a with ℓ ∉ {7, 338687};
+4. every odd h with 3 ≤ h ≤ 9999.
+
+Proof. (1) r = 1. (2) r = 3: A₃ = 1 − c·T with c = ρ²(1 − ρ), B₃ = T − c′ with c′ = ρ⁻²(1 − ρ⁻¹), R₃ = 1 − c·c′ = 1 − (1 − ρ)(1 − ρ⁻¹) = 1 − 3 = −2, N₃ = 4, and ℓ is odd. (3) N₅ = 29² and N₇ = 2⁶·338687² (§3). (4) §3. ∎
+
+**Corollary 126 (proved, given Corollary 125 and Theorem 292, Corollary 124 of v260).** Let h be as in Corollary 125 and 0 < a < 1, z = e^{2πia}. Then m_h := min over |T| = 1 and the primitive h-th roots p of |𝒲_{[h]}(T; p)| is positive, and as k → ∞ through the even numbers prime to h:
+
+  F(z; e^{2πih/k}) = 𝒲_{[h]}(T₀; p₀)·Π(z; h/k)·(1 + O_{a,h}(h/k)),  (1/k)·log|F(z; e^{2πih/k})| → Vol(z)/(2πh).
+
+So for these numerators the volume rule holds at every z ≠ 1 on the unit circle, without exceptional sequences of denominators.
+
+## 3. The computations (`psi_star/v261/no_zeros.py`)
+
+**The norms N_r** (check 2). R_r is an algebraic integer, so N_r is an integer; it is computed as the product over the φ(r) embeddings of the Sylvester determinant, at a precision of 60 + 6r(r − 1) digits, and rounded (the distance to the nearest integer is below 10⁻⁴⁰ in each case). N₃ = 4, N₅ = 841 = 29², N₇ = 7341368574016 = 2⁶·338687², N₉ = 512009²·939349², N₁₁ = 19997²·2564930611²·104869399204747², N₁₃ = (a number of 41 digits)², N₁₅ = 419²·906539²·1589743711²·(19 digits)². All are squares, as they must be: complex conjugation sends R_r to ±R_r.
+
+**The test in characteristic ℓ** (checks 3, 4). ℓ ∤ N_r is equivalent to: for every primitive r-th root of unity ρ in an algebraic closure of 𝔽_ℓ, the polynomials A_r, B_r formed with ρ are coprime. (R_r lies in a prime above ℓ exactly when the reductions have a common root; the primes above ℓ correspond to the orbits of ρ under ρ ↦ ρ^ℓ.) This is decided exactly: in 𝔽_{ℓ^f}, f the order of ℓ modulo r, one representative ρ of each orbit, and the gcd of two polynomials of degree (r − 1)/2 (python-flint, `fq_default_poly`). For r ≤ 15 and the 531 odd primes ℓ < 400 prime to r the test agrees with the divisibility of the integers N_r above (check 3).
+
+**Odd h ≤ 9999** (check 4). For each of the 4999 numbers, the primes ℓ | h are tried in the order of increasing cofactor r; 1267 are prime powers. 3600 pairs (r, ℓ) were tested; 14 of them fail: (5, 29), (15, 419), (21, 41), (21, 167), (21, 211), (23, 47), (25, 349), (27, 53), (27, 109), (27, 271), (41, 163), (49, 197), (57, 7), (69, 137). In each of these cases the other prime of h, or one of the others, passes; for example h = 145 = 5·29 is certified through ℓ = 5, r = 29, and h = 399 = 57·7 through ℓ = 3 or 19. No odd h ≤ 9999 is left.
+
+Check 5 (floating point, only a sanity test): the minimum of |𝒲_{[h]}| on 20000 points of the circle is 0.075, 0.21, 0.024, 0.054 for h = 15, 21, 45, 105.
+
+## 4. Open
+
+1. All odd h. Theorem 293 needs, for one prime ℓ of h, that ℓ ∤ N_r for the cofactor r. For h with two prime factors, h = ℓ₁^a·ℓ₂^b, this could fail only if ℓ₁ | N_{ℓ₂^b} and ℓ₂ | N_{ℓ₁^a} at the same time; no such pair exists below 10⁴. Whether one exists at all is not known. A proof for all h would need a second argument for such pairs, for example one that uses both primes, or the size of the roots.
+2. N_r ≠ 0 for every r (it is the statement itself, for r, in the stronger form "no pair of reciprocal roots"); known for r ≤ 9999 only through Corollary 125 (4), which certifies the weaker statement for each h and the stronger one for the cofactors that pass.
+3. The size of m_h, the minimum of |𝒲_{[h]}| on the circle (it enters the constant of Corollary 126): 0.73 for h = 3; the roots come as close as 6·10⁻⁴ to the circle at h = 25 (v260).
