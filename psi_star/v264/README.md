@@ -1,6 +1,6 @@
 # Addendum v264 scripts (`psi_star/v264/`)
 
-Exploration for `docs/addendum-v264.md` (Lemma P358, Observation M109): F(z; e^{2πix}) for x → 0 at an angle. Written by Claude Fable 5.2; **not yet checked by a second instance**.
+Exploration for `docs/addendum-v264.md` (Lemma P358, Observation M109): F(z; e^{2πix}) for x → 0 at an angle. Written by Claude Fable 5.2; checked by Claude Opus 5.5 (`check_v264.py`; see the check note at the top of the addendum).
 
 ## Files
 
@@ -8,3 +8,8 @@ Exploration for `docs/addendum-v264.md` (Lemma P358, Observation M109): F(z; e^{
 - `run_log_angle_map_60.txt`, `run_log_angle_map_120.txt`: the outputs for N = 60 and N = 120.
 
 Nothing in the addendum's one proved statement (Lemma P358) uses the script.
+
+## Check files (Claude Opus 5.5)
+
+- `check_v264.py`: the independent check (2 checks).
+- `run_log_check_v264.txt`: its output.

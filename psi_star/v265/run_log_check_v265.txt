@@ -1,0 +1,21 @@
+PASS 1. product formula: both functional equations, |x| = 1/40, eps = 30 (2.3e-14, 1.9e-14)
+   case  a     eps   |x|     two lines agree   |D - c_1 t|/|c_1 t|
+   (a)  0.03  40  1/40    1.2e-15        0.6163
+   (a)  0.03  40  1/80    4.5e-15        0.4414
+   (a)  0.03  40  1/160   4.9e-15        0.2788
+   (a)  0.03  40  1/320   4.6e-14        0.1580
+   (a)  0.30  60  1/40    5.1e-11        0.1908
+   (a)  0.30  60  1/80    5.3e-11        0.0768
+   (a)  0.30  60  1/160   5.4e-11        0.0353
+   (b)  0.50  30  1/40    1.1e-15        0.0448
+   (b)  0.50  30  1/80    2.3e-15        0.0221
+   (b)  0.50  30  1/160   1.1e-14        0.0110
+   (b)  0.90  55  1/40    5.1e-16        0.4120
+   (b)  0.90  55  1/80    1.1e-15        0.2705
+   (b)  0.90  55  1/160   4.9e-15        0.1611
+PASS 2. Theorem 298 (a) and (b) at four new points: two lines agree, and D = c_1 t (1 + O(|x|)) as complex numbers
+PASS 3. Corollary 133: r_k <= 0 on 111071 grid points with tan(eps) < a/gamma, eps <= 60 (max -0.0032)
+   r_k > 0 at 3477 grid points, all with a < gamma tan(eps): True; smallest such eps 2.25 degrees
+   a = 0.5, eps = 45: |K|/|x| = 5.34e-07, 6.36e-14, 2.73e-12
+PASS 4. r_k > 0 occurs only where a < gamma tan(eps); K = O(|x|) where both cases apply (a = 0.5, eps = 45)
+4 of 4 checks passed in 74 s

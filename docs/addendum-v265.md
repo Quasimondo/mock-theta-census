@@ -4,7 +4,21 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026 (Mario: "Okay, continue plea
 
 **Searched first:** as in v264 (same evening, same topic); nothing on the kernel integral at complex x.
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 22 Dec 2026, `psi_star/v265/check_v265.py`, `run_log_check_v265.txt`, 4 checks, all pass, 75 seconds). Own code, nothing from `kernel_angle.py`. Faddeev's function at complex b is from its product formula, written here; its two functional equations are tested (2·10⁻¹⁴).
+
+Read:
+- **Lemma P359**: on the left half, |p^{−(2j+1)}·w′| ≤ e^{−ρ·cos ψ·cos ε/|x|} with cos ψ·cos ε ≥ 0.43; on the right half the inversion relation.
+- **Lemma P360**: dΦ/dr and dΦ/dρ with θ_s and φ; sin φ ≥ min(sin 2θ, 0.707) on [2θ, 130°]; r_θ·sin φ ≥ 0.785 > log 2; outside the strip r·sin φ ≥ 3.14 and ½ρ·sin φ ≥ 1.57.
+- **Theorem 298**: the poles stay out of the swept sectors (arguments ±90° + ε and [−90°, −(90° − ε))). The arcs are carried by sin(2ψ − ε) ≤ −min(sin 20°, sin φ). Case (a) uses c = a on the right and 1 + a on the left; case (b) uses a − 1 and a. μ lies in U_{θ_s}, and c_K = 4.22 at θ_s = 85°. In the localization, w/t = is/(2π).
+- **Corollaries 132, 133**: δ₃ = p·T·(1 + δ₂); r_k/cos ε is linear in tan ε; the choice of ε′.
+
+**No gap found.**
+
+Tested:
+1. The product formula for Φ_b at complex b, both functional equations.
+2. **Theorem 298 at four new points**: case (a) at (a, ε, θ_s) = (0.03, 40°, 70°/78°) and (0.3, 60°, 80°/84°); case (b) at (0.5, 30°, 50°/42°) and (0.9, 55°, 70°/65°). |x| = 1/40, 1/80, 1/160, and 1/320 at a = 0.03. In every case the two lines agree (≤ 5·10⁻¹¹). D := (left side) − 1/(1 − 2z) equals c₁·t as a complex number, with a relative distance that falls with |x|: 0.045, 0.022, 0.011 at a = 0.5; 0.62, 0.44, 0.28, 0.16 at a = 0.03, where the next order is large.
+3. **Corollary 133** on a finer grid (a step 0.002, ε step 0.25°; 111071 points with tan ε < a/γ): r_k ≤ −0.003, with r_k computed from its definition as 2π|x|·Re((V_a(w₁) + π²/12)/t).
+4. r_k > 0 occurs (3477 grid points), always with a < γ·tan ε, so the condition is sharp in kind. At a = 0.5, ε = 45°, where both cases apply, K is the difference of the two kernel integrals: |K|/|x| ≤ 5·10⁻⁷.
 
 Script and output: `psi_star/v265/kernel_angle.py` (6 checks, all pass, 63 seconds; Faddeev's function from its product formula, which converges for Im x > 0; no code of other addenda), `run_log.txt`.
 

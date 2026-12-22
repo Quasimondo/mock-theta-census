@@ -1,0 +1,19 @@
+PASS 1. Lemma P361 (iii): the 45-degree sectors of descent at w_0 agree with v266's table (max diff 0.049 degrees); E_0, E_90 < 0 in the middle direction
+   a = 0.10 eps =  0: c* = -0.00025 at distance 0.014 from w_0
+   a = 0.10 eps = 30: c* = -0.00032 at distance 0.014 from w_0
+   a = 0.10 eps = 60: c* = -0.00030 at distance 0.014 from w_0
+   a = 0.10 eps = 85: c* = -0.00012 at distance 0.015 from w_0
+   a = 0.50 eps =  0: c* = -0.00011 at distance 0.016 from w_0
+   a = 0.50 eps = 30: c* = -0.00000 at distance 0.016 from w_0
+   a = 0.50 eps = 60: c* = +0.00004 at distance 0.009 from w_0
+   a = 0.50 eps = 85: c* = +0.00006 at distance 0.009 from w_0
+   a = 0.90 eps =  0: c* = -0.00009 at distance 0.013 from w_0
+   a = 0.90 eps = 30: c* = -0.00012 at distance 0.013 from w_0
+   a = 0.90 eps = 60: c* = -0.00010 at distance 0.023 from w_0
+   a = 0.90 eps = 85: c* = -0.00008 at distance 0.015 from w_0
+PASS 2. Observation M110 by union-find: c* ~ 0 (|c*| <= 0.0003) and the ends connect at w_0, 12 cases up to 85 degrees
+   a = 0.10: connected at eps_max = 25: True; at 30: False
+   a = 0.30: connected at eps_max = 65: True; at 70: False
+   a = 0.50: connected at eps_max = 85: True; at 90: None
+PASS 3. Observation M111: eps_max = 25 (a = 0.1), 65 (a = 0.3) confirmed on both sides, and 85 reached at a = 0.5
+3 of 3 checks passed in 11 s

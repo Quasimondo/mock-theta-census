@@ -11,7 +11,13 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026 (Mario: "What about the 'awa
 - `zfamily-theorems-v1.md`, open items: "the interior of the disk at an angle for z ≠ −1". (The open marker "The growth law away from one ray" is about the BLR components, another family.)
 Nothing on the kernel integral or on F at an angle for general z.
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 22 Dec 2026, `psi_star/v264/check_v264.py`, `run_log_check_v264.txt`, 2 checks, both pass, seconds). Own code, nothing from `angle_map.py`.
+
+Read: **Lemma P358**: |p| ≤ e^{−π} from |x| ≤ sin ε; |T|·|p|² = e^{−π(3−2a)·sin ε/|x|} ≤ e^{−π·sin ε/|x|}; |p|^{n(n+1)} ≤ |p|^{2n}; |(p; p²)ₙ| ≤ e^{|p|/(1−|p|²)} ≤ 1.05; |p·T| = e^{−2π(1−a)·sin ε/|x|}. **No gap found.** §3 is a plan; its statement (K) is proved in v265, checked there.
+
+Tested:
+1. **Lemma P358** against the dual series summed directly at ε = 10°, 30°, 60°, 85°, at |x| = sin ε (the edge of the lemma), sin ε/2 and sin ε/5, a = 0.05, 0.5, 0.95: |𝒲(T; p) − 1| and |𝒲(p²T; p) − 1| are at most 0.51 times the stated bounds.
+2. **Observation M109 at |x| = 1/90** (v264: 1/60, 1/120) and at 36 points off its grid (a = 0.04, 0.07, 0.25, 0.45, 0.7, 0.85; ε = 10°, 25°, 40°, 55°, 70°, 80°), with F from its q-series and T_grow, T_ker from the definitions of §0: res2 ≤ 1.63. Without T_ker the quotient reaches 450. So T_ker is needed, and the three-term form holds there too.
 
 Script and output: `psi_star/v264/angle_map.py`, `run_log_angle_map_60.txt`, `run_log_angle_map_120.txt` (F from its series with mpmath at 40 to 140 digits).
 

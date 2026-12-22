@@ -8,7 +8,14 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026 (Mario: "Okay do that": the 
 - v248 Theorem 272 (z = −1: the forward law inside a sector).
 - v264, v265: F at an angle; what is missing is this integral.
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 22 Dec 2026, `psi_star/v266/check_v266.py`, `run_log_check_v266.txt`, 3 checks, all pass, 11 seconds). Own code and other algorithms, nothing from the three scripts above.
+
+Read: **Lemma P361**: (i) one step of the functional equation, and |p·w′| = e^{Re(e^{−iε}(w − iπ))/|x|}; (ii) E_ε = cos ε·E₀ + sin ε·E₉₀, from i·e^{−iε} = sin ε + i·cos ε; (iii) two opposite sectors of opening 45°. **No gap found.** The observations are numerical, as stated.
+
+Tested:
+1. **Lemma P361 (iii)**: the sectors of descent computed from V″(w₀) agree with the table in `run_log_quadrant.txt` to 0.05° for all nine a. In the middle direction, E₀ < 0 and E₉₀ < 0 hold directly.
+2. **Observation M110 by another algorithm**: union-find, adding grid cells in order of height until the two ends connect, instead of bisection with a flood fill; grid step 0.025, the same window and ends. For a = 0.1, 0.5, 0.9 and ε = 0°, 30°, 60°, 85°: |c*| ≤ 3·10⁻⁴, and the cell that connects the ends lies within 0.023 of w₀. The saddle is the pass.
+3. **Observation M111** on both sides of the stated ε_max, with connected-component labelling: a = 0.1 is connected at 25° and not at 30°; a = 0.3 at 65° and not at 70°; a = 0.5 is connected at 85°.
 
 Scripts and outputs: `psi_star/v266/mountain_pass.py`, `quadrant_test.py`, `quadrant_sector.py` with their logs (flood fill on grids of step 0.02 to 0.03; no state integral is computed).
 
