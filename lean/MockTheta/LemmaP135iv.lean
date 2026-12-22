@@ -147,7 +147,7 @@ lemma dvd_term (k κ : ℕ) (r ρ j : ℤ) (hρ : |ρ| ≤ k)
 Scope: in `K[[s]]` (`Q = s²`), `K` any field, every `k`, `κ`, every integer `r` and every
 `|ρ| ≤ k` (the text has `1 ≤ ρ ≤ k`); stated as `s^{κ−|r|−5k−2} ∣ Y_κ(r, ρ)` (`toNat` of the
 exponent). The proof is that of the text with `(Q)_κ` in place of `(Q)_∞`. The convergence of
-`𝒳_{r,ρ}` and the statements about it are not formalised here.
+`𝒳_{r,ρ}` and the statements about it are in `lemmaP135_iv_whole` (`K157U.lean`).
 
 [formalises: v151 Lemma P135 (iv, the bound)] -/
 theorem lemmaP135_iv (k κ : ℕ) (r ρ : ℤ) (hρ : |ρ| ≤ k) :

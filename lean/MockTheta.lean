@@ -293,3 +293,12 @@ public import MockTheta.V85T86
 public import MockTheta.G3Fermat
 public import MockTheta.V89P62
 public import MockTheta.V92T94
+public import MockTheta.K157P152
+public import MockTheta.K157P151
+public import MockTheta.K157U
+public import MockTheta.K157T151
+public import MockTheta.K158Cor31
+public import MockTheta.K156Cor30d
+public import MockTheta.K156Lam
+public import MockTheta.K156P149
+public import MockTheta.K156P149iii

@@ -146,8 +146,8 @@ ord_Q ξ_{d₀} + ((d₀ + 2(k−1)n)² − d₀²)/(4(k−1))` when `ξ_{d₀} 
 Scope: in `K[z, z⁻¹][[s]]`, `K` a field with `2 ≠ 0`, `Q = s²`; `ξ_d = km_ξ k ρ d`, the
 relations in `K((s))` (`km_Lp`). The statements hold for `k = 1` as well (with `k − 1 = 0`;
 `d mod 0 = d`). The consequence "determined by the `ξ_{d₀}` with `0 ≤ d₀ ≤ k − 1`,
-`d₀ ≡ ρ − 1`" in (b) is (b) with Theorem 150 and is not stated separately; part (d) is not
-formalised (its second half needs `𝒳_{r,ρ} = U_{r−1}𝒳_{1,ρ}`).
+`d₀ ≡ ρ − 1`" in (b) is (b) with Theorem 150 and is not stated separately; part (d) is
+`corollary30_d` (`K156Cor30d.lean`).
 
 [formalises: v156 Corollary 30 (a)]
 [formalises: v156 Corollary 30 (b)]

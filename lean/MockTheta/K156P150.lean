@@ -314,8 +314,7 @@ Scope: in `K[z, z⁻¹][[s]]`, `K` a field with `2 ≠ 0`, `Q = s²`, `k ≥ 1`,
 bounds of Lemma P149 (i), (iii) by slope-one bounds: forward sums for the divisions by
 `1 − z⁻²` and `1 − Qz⁻²`, and for the division by `1 − Qz²` the vanishing of
 `Σ_i Q^{−i}(A₃)_{d+2i}` from Lemma P149 (ii) at `m = −1`; then the symmetry of `N₂`. The
-expansion of `Λ₂` as a double `q`-binomial series is not formalised (only `Λ₂ = 1/L` and the
-orders of its coefficients).
+expansion of `Λ₂` as a double `q`-binomial series is in `lemmaP150_whole` (`K156Lam.lean`).
 
 [formalises: v156 Lemma P150 (without the expansion of Λ₂)] -/
 theorem lemmaP150 (h2 : (2 : K) ≠ 0) (k : ℕ) (ρ : ℤ) (hρ1 : 1 ≤ ρ) (hρ : ρ ≤ k) :
