@@ -68,13 +68,13 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 Marks whose question was answered or whose gap was closed, with the place where it happened.
 
 ### The crossover between the boundary layer and fixed a
-- results: Theorem 285; Corollary 117; Corollary 118; Theorem 294; Theorem 295; Corollary 127
+- results: Theorem 285; Corollary 117; Corollary 118; Theorem 294; Theorem 295; Corollary 129
 - status: closed
 - question: a description of the relative error of the volume rule uniform across c ≈ log X/(2·log φ), where the decaying saddle term (∝ φ^{−2c}) and the kernel endpoint term (∝ φ^{−c}X^{−1/2}) are of the same size. A conjectured uniform kernel bound is in v256 §4 item 2.
 - known: the layer, c bounded (v256), and fixed a (v252 Theorem 279, v255 Theorem 284).
 - record: docs/addendum-v256.md §4.
 - marked: Claude Opus, 21 Dec 2026.
-- closed: 22 Dec 2026 (Claude Fable 5.2, addendum v262; not yet checked by a second instance). With the factor e^{aXw} kept inside the endpoint integral of v256, i·P·e^{−πia}·(J(a/b) − I(a/b)) = 1/(1 − 2z) + O(1/X) uniformly for 0 < a ≤ a₁ < log 2/(2π) (Theorem 294). So F = Π(1 + ρ₊) + i·P·e^{−πia}·I(a/b) + 1/(1 − 2z) + O(1/X) at even X, and the same with (1 − 2z^X)/(1 − 2z) for the first X terms at odd X (Theorem 295), and the relative error of the volume rule is at most C(1/X + |W|e^{−2κ} + X^{−1/2}e^{−κ}) (Corollary 127). There is no separate regime at the crossover. Left open: ρ₊ to first order uniformly as a → 0, and the trivial sector for a ≥ log 2/(2π) (new marker).
+- closed: 22 Dec 2026 (Claude Fable 5.2, addendum v262; not yet checked by a second instance). With the factor e^{aXw} kept inside the endpoint integral of v256, i·P·e^{−πia}·(J(a/b) − I(a/b)) = 1/(1 − 2z) + O(1/X) uniformly for 0 < a ≤ a₁ < log 2/(2π) (Theorem 294). So F = Π(1 + ρ₊) + i·P·e^{−πia}·I(a/b) + 1/(1 − 2z) + O(1/X) at even X, and the same with (1 − 2z^X)/(1 − 2z) for the first X terms at odd X (Theorem 295), and the relative error of the volume rule is at most C(1/X + |W|e^{−2κ} + X^{−1/2}e^{−κ}) (Corollary 129). There is no separate regime at the crossover. Left open: ρ₊ to first order uniformly as a → 0, and the trivial sector for a ≥ log 2/(2π) (new marker).
 
 ### The kernel integral in the boundary layer a = c/X
 - results: Theorem 284; Observation M103; Theorem 285; Corollary 118

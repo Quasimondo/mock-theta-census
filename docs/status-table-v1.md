@@ -3161,5 +3161,5 @@ Check: **not yet checked**. In the consolidated documents: family.
 | Theorem 295 | proved, given | proved, given Theorem 294, v252 Theorem 279 (2) and v255 Theorem 284 | Theorem 294 (v262), Theorem 279 (v252), Theorem 284 (v255) |  | — |
 | Lemma P356 | proved | proved |  |  | — |
 | Observation M108 | numerical | numerical; `crossover.py` check 6 |  |  | — |
-| Corollary 127 | proved, given | proved, given Theorem 295 | Theorem 295 (v262) |  | — |
 | Corollary 128 | proved, given | proved, given Theorem 294 and v255 Theorem 284 (2), v252 Theorem 279 (2) | Theorem 294 (v262), Theorem 284 (v255), Theorem 279 (v252) |  | — |
+| Corollary 129 | proved, given | proved, given Theorem 295 | Theorem 295 (v262) |  | — |

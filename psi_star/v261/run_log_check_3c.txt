@@ -1,0 +1,6 @@
+PASS 1. phi_0(-z) = W(1/z; z), phi_1(-z) = -z W(z; z): 788 roots of odd order <= 61, max error 8.55e-77
+PASS 2. the last term has modulus sqrt(h), and the sum of the other terms exceeds sqrt(h):
+     h = 51, k = 13: |last| = 7.14143, sqrt(h) = 7.141, |sum of the others| = 10.344, |phi_0(-z)| = 3.2107
+     h = 201, k = 100: |last| = 14.1774, sqrt(h) = 14.177, |sum of the others| = 25.555, |phi_0(-z)| = 11.557
+     h = 801, k = 400: |last| = 28.3019, sqrt(h) = 28.302, |sum of the others| = 52.23, |phi_0(-z)| = 24.709
+PASS 3. smallest moduli over all primitive roots of odd order h <= 151: |phi_0(-z)| = 0.1051 at h = 135, k = 112; |phi_1(-z)| = 0.1573 at h = 55, k = 29

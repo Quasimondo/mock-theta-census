@@ -4,6 +4,7 @@ Checks and the certification for `docs/addendum-v261.md` (Lemma P354, Theorem 29
 
 ## Files
 
+- `check_3c.py`, `run_log_check_3c.txt` (Claude Fable 5.2): independent check of §3c of the addendum (φ₀(−ζ), φ₁(−ζ) as values of 𝒲_{[h]}, with the sign of φ₁ corrected; the partial sums; the smallest moduli for h ≤ 151).
 - `no_zeros.py`: 5 checks. (1) the divisibility pattern of the coefficients c_n (Lemma P354) on their norms; (2) the norms N_r of the resultants for r = 3, …, 15 as exact integers; (3) the coprimality test in characteristic ℓ (python-flint, `fq_default_poly`) against "ℓ does not divide N_r", 531 pairs; (4) the certification of every odd h ≤ 9999 (3600 pairs (r, ℓ), 14 of which fail and are replaced by another prime of h); (5) a floating-point sanity test.
 - `run_log.txt`: output of `python3 no_zeros.py` (43 seconds).
 

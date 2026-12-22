@@ -48,7 +48,7 @@ PASS 3. Theorem 295, even X: F: |X R/Pi - K(a)| is at most 0.60 of the tolerance
      0.08   401  -0.087-1.169i  -0.086-1.170i  2.92e-03  7.95e-14  2.96e-08
      0.08   801  -0.086-1.170i  -0.086-1.170i  1.46e-03  4.27e-27  4.86e-15
 PASS 4. Theorem 295, odd X: S_X: |X R/Pi - K(a)| is at most 0.73 of the tolerance 22 m/|Pi| + 40/X on the 18 points; at X = 800 it is <= 0.114
-PASS 5. Corollary 127: |F/Pi - 1|/(1/X + |W|e^{-2 kappa} + X^{-1/2}e^{-kappa}) <= 1.29 (even), 2.04 (odd); T_J of v252 is up to 10 times this bound on these points
+PASS 5. Corollary 129: |F/Pi - 1|/(1/X + |W|e^{-2 kappa} + X^{-1/2}e^{-kappa}) <= 1.29 (even), 2.04 (odd); T_J of v252 is up to 10 times this bound on these points
    Observation M108: X|v - c_0| and 2 pi |c_1|, v = i P e^{-pi i a} J(a/b), X = 100, 200:
      a = 0.20  2.893  2.731   2.581
      a = 0.35  0.967  0.957   0.946
@@ -57,4 +57,4 @@ PASS 5. Corollary 127: |F/Pi - 1|/(1/X + |W|e^{-2 kappa} + X^{-1/2}e^{-kappa}) <
      a = 0.80  2.337  2.450   2.581
      a = 0.95  10.691  12.223   14.415
 PASS 6. Observation M108 (not proved): for a = 0.2 ... 0.95, X|i P e^{-pi i a} J - 1/(1 - 2z)| is within 15% of 2 pi |c_1| at X = 200
-6 of 6 checks passed in 78 s
+6 of 6 checks passed in 75 s

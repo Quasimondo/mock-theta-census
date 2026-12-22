@@ -13,7 +13,7 @@ volume rule through the crossover. The proofs do not use this script.
      2 pi |c_1| <= 18.85 by check 2); the second allows rho_+ = K(a)/X + O(1/X^2), K(a) of v252 Theorem 279 (3),
      which is proved for fixed a only.
   4. The same at odd X with S_X, the term (1 - 2z^X)/(1 - 2z) and m = |1 - 2z^X|.
-  5. Corollary 127: |F/Pi - 1| against 1/X + |W| e^{-2 kappa} + X^{-1/2} e^{-kappa}, on the same points and both
+  5. Corollary 129: |F/Pi - 1| against 1/X + |W| e^{-2 kappa} + X^{-1/2} e^{-kappa}, on the same points and both
      parities, and against the bound with T_J of v252 (which is larger by the factor 1/sin(pi a)).
   6. Observation M108: i P e^{-pi i a} J(a/b) against 1/(1 - 2z) + c_1 t for a = 0.2, 0.35, 0.5, 0.65, 0.8, 0.95
      (outside the range of the proof).
@@ -87,7 +87,7 @@ for par, name, num in ((0, "even X: F", 3), (1, "odd X: S_X", 4)):
     ok(worst34 < 1, "%d. Theorem 295, %s: |X R/Pi - K(a)| is at most %.2f of the tolerance 22 m/|Pi| + 40/X on the 18 points; at X = 800 it is <= %.3f" % (num, name, worst34, dev))
     if par == 0: r5 = [rat, ratJ]
     else: r5 += [rat, ratJ]
-ok(max(r5[0], r5[2]) < 3, "5. Corollary 127: |F/Pi - 1|/(1/X + |W|e^{-2 kappa} + X^{-1/2}e^{-kappa}) <= %.2f (even), %.2f (odd); T_J of v252 is up to %.0f times this bound on these points" % (r5[0], r5[2], max(r5[1], r5[3])))
+ok(max(r5[0], r5[2]) < 3, "5. Corollary 129: |F/Pi - 1|/(1/X + |W|e^{-2 kappa} + X^{-1/2}e^{-kappa}) <= %.2f (even), %.2f (odd); T_J of v252 is up to %.0f times this bound on these points" % (r5[0], r5[2], max(r5[1], r5[3])))
 
 # ---------------------------------------------------------------- 6
 print("   Observation M108: X|v - c_0| and 2 pi |c_1|, v = i P e^{-pi i a} J(a/b), X = 100, 200:")

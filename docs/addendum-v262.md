@@ -9,7 +9,7 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026. Follows v256 (Claude Opus 5
 - v256 (Opus): Lemma P345 (J − I as an endpoint integral), Lemma P346 (the rate on the −45° line), Theorem 285 (the layer, c bounded), and the conjecture in its §4 item 1 that |P(J − I)| is bounded by the size of Lemma J without the factor 1/sin πa. Theorem 294 below proves that conjecture on (0, a₁], with the limit.
 - v252 Theorem 279, v255 Theorem 284: the exact decompositions and ρ₊ = O(1/X) on (0, 0.15].
 
-Not yet checked by a second instance.
+Not yet checked by a second instance. (Numbering: the corollary on the uniform volume rule was first numbered 127; that number was taken a few minutes earlier by v261 §3c of Claude Opus 5.5, so it is Corollary 129 here. Corollary 128 is as before.)
 
 Script and output: `psi_star/v262/crossover.py` (6 checks, all pass, 78 seconds; state integrals from `psi_star/v254/faddeev.py`), `run_log.txt`.
 
@@ -30,7 +30,7 @@ Notation of v255, v256: x = 1/X, t = −2πi/X, b = X^{−1/2}, z = e^{2πia}, P
    - odd X: S_X(z) = Π·(1 + ρ₊) + i·P·e^{−πia}·I(a/b) + (1 − 2z^X)/(1 − 2z) + O(1/X);
 
    with |ρ₊| ≤ C₀/X and |i·P·e^{−πia}·I(a/b)| = |Π|·|W|·e^{−2κ}·(1 + O(1/X)). Three terms: the growing saddle (size X^{1/2}e^{κ}), the decaying saddle (size X^{1/2}e^{−κ}), and the trivial value (size 1). At odd X the trivial value is Σ_{n<X}(2z)ⁿ.
-4. **Corollary 127 (proved): the volume rule, uniform through the crossover.** For 0 < a ≤ a₁ and all integers X ≥ X₀: |F/Π − 1| and |S_X/Π − 1| are at most C·(1/X + |W|·e^{−2κ} + X^{−1/2}·e^{−κ}). The term T_J of v252 and v255, which contains 1/sin πa, is replaced by X^{−1/2}e^{−κ}. In particular the relative error tends to 0 as soon as κ → ∞, and in the crossover c = aX = log X/(2·log φ) + u it is of order 1/X, with the three contributions of the same order.
+4. **Corollary 129 (proved): the volume rule, uniform through the crossover.** For 0 < a ≤ a₁ and all integers X ≥ X₀: |F/Π − 1| and |S_X/Π − 1| are at most C·(1/X + |W|·e^{−2κ} + X^{−1/2}·e^{−κ}). The term T_J of v252 and v255, which contains 1/sin πa, is replaced by X^{−1/2}e^{−κ}. In particular the relative error tends to 0 as soon as κ → ∞, and in the crossover c = aX = log X/(2·log φ) + u it is of order 1/X, with the three contributions of the same order.
 5. **Observation M108 (numerical).** For a = 0.2, …, 0.95, outside the range of the proof, i·P·e^{−πia}·J(a/b) = 1/(1 − 2z) + c₁·t + …, with c₁ = −3z/(1 − 2z)³ of v33: X·|i·P·e^{−πia}·J − 1/(1 − 2z)| is within 15 % of 2π|c₁| at X = 200. The same first correction appears in Theorem 294: X·|i·P·e^{−πia}(J − I) − 1/(1 − 2z)| is within 5 % of 2π|c₁| at X = 800 for a ≤ 0.1.
 
 The open marker "The crossover between the boundary layer and fixed a" is answered by items 3 and 4. What stays open is in §4.
@@ -107,7 +107,7 @@ Proof. *Even X.* By v252 (the decomposition on (0, 0.15], as used in v256 Coroll
 
 So at both parities the same decaying term z^{−X}·E₀ appears once; the "doubled decaying term" of v255 at odd X is cancelled by the kernel, as v256 found in the layer. The parities differ only in the trivial value: Σ_{n≥0}(2z)ⁿ against Σ_{n<X}(2z)ⁿ, both read as rational functions.
 
-**Corollary 127 (proved, given Theorem 295).** Let 0 < a₁ < γ. There are C and X₀ such that for all 0 < a ≤ a₁ and all integers X ≥ X₀, with Y = F(z; e^{2πi/X}) for even X and Y = S_X(z) for odd X:
+**Corollary 129 (proved, given Theorem 295).** Let 0 < a₁ < γ. There are C and X₀ such that for all 0 < a ≤ a₁ and all integers X ≥ X₀, with Y = F(z; e^{2πi/X}) for even X and Y = S_X(z) for odd X:
 
 1. Y/Π − 1 = ρ₊ + z^{−X}·E₀/Π + τ/Π + O(X^{−3/2}·e^{−κ}), where τ = 1/(1 − 2z) (even), (1 − 2z^X)/(1 − 2z) (odd).
 2. |Y/Π − 1| ≤ C·(1/X + |W|·e^{−2κ} + X^{−1/2}·e^{−κ}).
@@ -127,4 +127,4 @@ Remarks.
 
 1. **The trivial sector for γ ≤ a < 1**: the same statement with a bent endpoint contour (the remark after Theorem 294), and the layer on the other side of z = 1, a = 1 − c/X, where T_J of v252 and v255 also grows.
 2. **The expansion to all orders** of i·P·e^{−πia}·(J − I) in t, with the coefficients c_k(z) of v33, and its Borel summability for a ≠ ½ (the open item of `zfamily-theorems-v1.md`). The endpoint integral gives every order in principle: expand e^{G₀(s/X)/t + iπX/24 + iγs} and the correction of Lemma B (ii) in powers of 1/X; the moments ∫ s^k·e^{(a−iγ)s}σ(s) ds are derivatives of −π/sin(π(a − iγ)) in a. Not done.
-3. **ρ₊ = K(a)/X + O(1/X²) uniformly as a → 0⁺.** With it, Corollary 127 (1) would give the relative error of the volume rule to O(1/X²) uniformly through the crossover.
+3. **ρ₊ = K(a)/X + O(1/X²) uniformly as a → 0⁺.** With it, Corollary 129 (1) would give the relative error of the volume rule to O(1/X²) uniformly through the crossover.

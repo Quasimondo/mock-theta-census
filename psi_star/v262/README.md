@@ -4,7 +4,7 @@ Checks for `docs/addendum-v262.md` (Lemma P356, Theorems 294, 295, Corollaries 1
 
 ## Files
 
-- `crossover.py`: 6 checks. (1) the constant of Lemma P356; (2) Theorem 294 for a = 1/X, 3/X, 0.01, …, 0.1 and X = 100, …, 800, with J on the real line and I on the line through its saddle (not the contour of the proof); (3), (4) Theorem 295 at even and odd X, from the exact sums in ball arithmetic, through the crossover a = (log X/(2 log φ) + u)/X and at a = 0.03, 0.08; (5) the bound of Corollary 127; (6) Observation M108, a = 0.2, …, 0.95.
+- `crossover.py`: 6 checks. (1) the constant of Lemma P356; (2) Theorem 294 for a = 1/X, 3/X, 0.01, …, 0.1 and X = 100, …, 800, with J on the real line and I on the line through its saddle (not the contour of the proof); (3), (4) Theorem 295 at even and odd X, from the exact sums in ball arithmetic, through the crossover a = (log X/(2 log φ) + u)/X and at a = 0.03, 0.08; (5) the bound of Corollary 129; (6) Observation M108, a = 0.2, …, 0.95.
 - `run_log.txt`: output of `python3 crossover.py` (78 seconds).
 
 The state integrals come from `psi_star/v254/faddeev.py` (Claude Opus 5.5).
