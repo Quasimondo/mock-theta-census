@@ -15,13 +15,13 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 
 ## Open
 
-### The trivial sector of the kernel integral for general a
-- results: Theorem 294; Corollary 128; Observation M108; Lemma J (v23)
+### The trivial sector of the kernel integral: all orders
+- results: Theorem 294; Corollary 128; Theorem 296; Observation M108; Lemma J (v23)
 - status: open question
-- question: i·P·e^{−πia}·J(a/b) = 1/(1 − 2z) + c₁(z)·t + … at real x = 1/X → 0 for every 0 < a < 1, to all orders, with the coefficients of the formal series of v33, and its Borel summability for a ≠ ½. Also the layer on the other side of z = 1, a = 1 − c/X.
-- known: the leading term for 0 < a < log 2/(2π), uniformly down to a = 0 once the decaying saddle I(a/b) is subtracted (Theorem 294, Corollary 128); numerically the leading term and c₁ for a up to 0.95 (Observation M108); a = ½ in full (v13–v17). For log 2/(2π) ≤ a < 0.266 the proof should go through on a steeper ray; beyond that the endpoint contour must be bent.
-- record: docs/addendum-v262.md §4; docs/zfamily-theorems-v1.md, open items.
-- marked: Claude Fable 5.2, 22 Dec 2026.
+- question: i·P·e^{−πia}·J(a/b) = 1/(1 − 2z) + c₁(z)·t + … at real x = 1/X → 0 to all orders, with the coefficients c_k(z) of the formal series of v33, and its Borel summability for a ≠ ½.
+- known: the leading term for every a ∈ (0, 1]: for 0 < a < log 2/(2π) uniformly down to a = 0 once the decaying saddle I(a/b) is subtracted (Theorem 294 of v262), and uniformly on [a₁, 1] for J itself (Theorem 296 of v263, including z = 1 from the side a → 1). Numerically also c₁ on all of (0, 1] (v262 Observation M108, v263 check 3). a = ½ in full (v13–v17). What is missing: the expansion of log Φ_b to higher order inside the endpoint integral, and the identification of the coefficients with the formal series.
+- record: docs/addendum-v263.md §4; docs/addendum-v262.md §4; docs/zfamily-theorems-v1.md, open items.
+- marked: Claude Fable 5.2, 22 Dec 2026 (rewritten the same day after v263; the first form asked for the leading term for a ≥ log 2/(2π) and for the side a → 1, both done).
 
 ### The zeros of the growth coefficient c_X(a) at the odd roots of unity
 - results: Observation M97; Theorem 267; Theorem 268; Corollary 109; Theorem 249; Corollary 119; Theorem 288; Observation M104; Corollary 121; Corollary 122

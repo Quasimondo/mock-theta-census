@@ -142,6 +142,6 @@ Remarks.
 
 ## 4. Open
 
-1. **The trivial sector for γ ≤ a < 1**: the same statement with a bent endpoint contour (the remark after Theorem 294), and the layer on the other side of z = 1, a = 1 − c/X, where T_J of v252 and v255 also grows.
+1. **The trivial sector for γ ≤ a < 1**: the same statement with a bent endpoint contour (the remark after Theorem 294), and the layer on the other side of z = 1, a = 1 − c/X, where T_J of v252 and v255 also grows. *(Done the same day in v263, without a bent contour: for J itself, in place of J − I, every line ℓ_θ with tan θ < a/γ works; Theorems 296, 297, Corollaries 130, 131.)*
 2. **The expansion to all orders** of i·P·e^{−πia}·(J − I) in t, with the coefficients c_k(z) of v33, and its Borel summability for a ≠ ½ (the open item of `zfamily-theorems-v1.md`). The endpoint integral gives every order in principle: expand e^{G₀(s/X)/t + iπX/24 + iγs} and the correction of Lemma B (ii) in powers of 1/X; the moments ∫ s^k·e^{(a−iγ)s}σ(s) ds are derivatives of −π/sin(π(a − iγ)) in a. Not done.
 3. **ρ₊ = K(a)/X + O(1/X²) uniformly as a → 0⁺.** With it, Corollary 129 (1) would give the relative error of the volume rule to O(1/X²) uniformly through the crossover.
