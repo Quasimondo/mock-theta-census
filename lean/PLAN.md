@@ -521,6 +521,6 @@ list whenever a fork reports a blocker or a piece is built.
 | Hecke-type formulas `N⁺₃ = F₁`, `N⁺₁ = −F₃` (Bailey pairs) | medium | BLR paper Corollary 1.2 | open |
 | v151 Corollary 27 | medium | v197 Corollary 58 (c) | open |
 | Function fields of curves / an algebraic proof of v242 Lemma P326 (a) | large (or a new proof) | v242 Lemma P326 (a), (1.2); Lemma P327, Theorem 260, Corollary 104 | open |
-| Appell–Lerch decomposition of `g₃` (Jang–Löbrich eq. (7)) | cited; hypothesis | v238 Lemma P319, Theorem 251, Corollary 103 | used as explicit hypothesis (in progress) |
+| Appell–Lerch decomposition of `g₃` (Jang–Löbrich eq. (7)) | cited; hypothesis | v238 Lemma P319, Theorem 251, Corollary 103 | used as explicit hypothesis `g3_JL7` (with Theorem 2.5 as `g3_JL25`); P319, Theorem 251, Corollary 103 formalised; the rate (4.5) only up to a factor e^{K/√t} |
 | Modular transformation laws (`τ → −1/τ`), indefinite theta series, Appell–Lerch sums, Macdonald identities | large | the class-B results of `classification.json` (about 33) | open |
 

@@ -262,3 +262,7 @@ public import MockTheta.K142T137
 public import MockTheta.Bailey13
 public import MockTheta.Bailey13Series
 public import MockTheta.Bailey135
+public import MockTheta.G3RadialDefs
+public import MockTheta.G3RadialTail
+public import MockTheta.G3RadialDecay
+public import MockTheta.G3Radial
