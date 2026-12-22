@@ -6,7 +6,7 @@ Verdicts: **matches** (the formal statement is the addendum's, possibly in a bro
 
 A note that applies to the entries on q-series (v28, v30, v41, v42, v60, v61 P15 and Theorem 44, v72, v73, v76, v78, v104 P83, Theorems 111, 112, Corollary 8, v105 Theorems 113, 114, 115, Corollary 9, v107 Theorem 118, v109 P89, v148 P123, P124, v149 P126–P130, Theorem 144, v150 P134, v151 P135–P137, Theorem 146, v152 P138, P139, Theorem 147). The Lean statements are identities of formal power series (in ζ, y, z or r^{1/2}). The addenda state them for complex |q| < 1 (or |r| < 1). In every case below both sides are power series that converge absolutely in the region of the addendum (the coefficients carry a factor q^{n²/4} or q^{n(n+1)/2}, or the variable is r itself), so an identity of the coefficients gives the identity of the functions. This step, elementary but not formalised, is the whole difference between the two settings. Where Lean needs fewer hypotheses than the addendum (y ≠ 0 in Theorem 32, i² = −1 in Theorem 31 (b)), the formal statement is broader. The entries on integer matrices (v33, v37), on laws under τ ↦ −1/τ (v38, v39, v93), on recursions and finite sums (v29, v61, v92) and the polynomial identities (v104 P82, v105 P84, v107 P87, P88) are stated in the addendum's own setting, or in a more general one (any involution, any ring), and need no such step.
 
-Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded. Commits `8f116c0` and `e54f027` (Lemma P237 (c), whole tags for P215, P217, P237) reviewed the same day, and eleven more (v189 Lemmas P184, P185, P187–P189, v190 Lemmas P190–P192, v210 Lemmas P238, P239, P241) at commit `e5a6b0b`. Ten more (v197 Corollary 58, v243 Theorems 261, 262 and Corollary 105, v249 Theorem 273 and Corollary 113, v250 Lemmas P338, P339, Theorems 274, 275) reviewed 21 Dec 2026 against commit `665609a`; all match (Corollary 58 in parts (a), (b)).
+Reviewed 9 Dec 2026 against `lean/` at commit 0ca863a (seventy-five results). Fifty-six more (v96, v102, v195 to v209) reviewed 16 Dec 2026 against commit `0d25b92`; the Lean build itself was not repeated (the mathlib cache is not reachable from the second instance's machine), so "proved" is the status the Lean instance recorded. Commits `8f116c0` and `e54f027` (Lemma P237 (c), whole tags for P215, P217, P237) reviewed the same day, and eleven more (v189 Lemmas P184, P185, P187–P189, v190 Lemmas P190–P192, v210 Lemmas P238, P239, P241) at commit `e5a6b0b`. Ten more (v197 Corollary 58, v243 Theorems 261, 262 and Corollary 105, v249 Theorem 273 and Corollary 113, v250 Lemmas P338, P339, Theorems 274, 275) reviewed 21 Dec 2026 against commit `665609a`; all match (Corollary 58 in parts (a), (b)). Twenty-four more (v137 Lemmas P109, P110, Theorem 131; v138 Lemma P111, Theorem 132; v139 Lemma P112, Theorems 133, 134; v142 Lemma P114, Theorem 137, Corollary 18; v154 Lemmas P145–P147, Theorem 149, Corollary 29; v155 Lemma P148; v158 Lemmas P153, P154; v238 Lemmas P317, P318, Theorem 250, Corollary 102; v242 Lemma P326) reviewed 22 Dec 2026 against commit `95d6454`, from the tags in the Lean files: `lean-status.json` had not yet been regenerated for them, so their status there is to be checked once it is. No `sorry`, `axiom`, `admit` or `native_decide` in the files. All match, except that the tag of Lemma P326 claims all of part (b) where only (1.1) is formalised (open request above).
 
 ## For the Lean instance: requests and conventions
 
@@ -14,7 +14,7 @@ This section is addressed to the Lean instance. It is how the second instance ne
 
 ### Open requests
 
-None at the moment.
+- **(open, 22 Dec 2026) v242 Lemma P326: the tag of `lemmaP326_b_11` claims the whole part (b).** In `lean/MockTheta/G3P326.lean` the tag reads `[formalises: v242 Lemma P326 (b)]`. Part (b) of the addendum has two statements: the identities (1.1) and the tangent-derivative identity (1.2). The theorem proves (1.1) only, and its docstring says so. Under the rules of `lean_status.py`, the unqualified tag counts as the whole part, so `lean-status.json` would list part (b) as proved. Please qualify the tag, e.g. `[formalises: v242 Lemma P326 (b, identities (1.1))]`, as in the commit message of `46df6cf`.
 
 **Search requests.** Requests for Semantic Scholar searches (for the local instance that runs `tools/literature_search.py`) are in `docs/search-requests.md`: S1 to S5 are done (9 and 14 Dec 2026; lists in `psi_star/literature/candidates-2026-12-*-S*.md`), none open.
 
@@ -1456,3 +1456,182 @@ None at the moment.
   - In (3), P₁, P₃ are the analytic sums of the coefficient series of G₁(1; X), G₃(1; X) in ℤ⟦X⟧, shown to converge to −½G₁(1; Q) and ½(1 − G₃(1; Q)). They are identified with the cone sums `Nminus 3 1`, `Nminus 1 1` of Theorem 103 through `corollary58_b`. This is the addendum's P₁, P₃ (the series of negative coefficients of v201 Theorem 213).
   - The double sums are tsums over ℕ² with a − 1, b − 1 as indices. The proof avoids Euler's identity and the q-binomial theorem (a common recursion, `bld_S_eq_row`), which does not change the statement.
 - **Verdict:** matches.
+
+## v137 Lemma P109
+
+- **Lean:** `kf_lemmaP109a` (part "a, coefficientwise"), `kf_lemmaP109b` ("b"), `kf_lemmaP109c` ("c, truncated"), `kf_lemmaP109d` ("d, truncated"), `lean/MockTheta/K137T131.lean`, with the series in `K137P109.lean`, `K137Basic.lean`; status partial (qualified parts).
+- **Definitions:** `kf_R`, `kf_S` are R_d = Σ Q^{2a²}[d; 2a]wᵃ and S_d = −Σ Q^{2a²−2a+1}[d; 2a−1]wᵃ; `kf_psi d` = 1/((Qw; Q)_{2d}(1 − z)), with coefficients Q^{2d²−d−2dN}[N; 2d]; `kf_FD Q j c D` = Σ_{d<D} Q^{cd}wʲR_d/((Qw; Q)_{2d}(1 − z)), which is F_m/(1 − z) truncated at (j, c) = (m, 2m + 1). H_m is the same with S_d and c = 2m + 2.
+- **Statement:** (a) the coefficient of zⁱ of the truncations is K(i, m), J(i, m) once D > i + m. (b) all of (b), with the index of (R) shifted by one (R_{d+2} = (1 + Q)R_{d+1} − Q(1 − Q^{2d+1}w)R_d). (c) Q·F_m − (1 + Q)F_{m+1} + F_{m+2} = wᵐ(Q − w)(1 − w) + Q^{2m+2}(F_m − H_m) and Q·H_m − (1 + Q)H_{m+1} + H_{m+2} = Q^{2m+3}(H_m − Q·F_{m+1}), divided by 1 − z, between truncations at D + 1 and D. This is (a), (b) of the addendum rearranged (Q(1 − w/Q) = Q − w). (d) F₀ − F₁ − H₀ − (1 − w) and H₁ − (1 + Q)H₀ + Q²F₀, truncated, are the certificates G_A, G_B, whose coefficients of zᴺ vanish for N < D.
+- **Scope:** Laurent series in z over a field; the infinite sums over d are not formed, but every coefficient of them is reached by the truncations.
+- **Verdict:** matches in part (the four parts in coefficientwise or truncated form).
+
+## v137 Lemma P110
+
+- **Lean:** `kf_C1`, `kf_C2`, `kf_C3` (`K137P110.lean`), `kf_C4` and the whole `kf_lemmaP110` (`K139.lean`); status proved.
+- **Definitions:** `kf_P Q ε δ M κ` = Σ_{a,d ≤ M} Q^E·[d + ε; 2a + ε]·[M + a + ε + δ; 2d + ε + δ] with E = 2(a² − ad + d²) + (ε − δ)a + (ε + 2δ − κ)d (`kf_E`), [n; k] = 0 outside 0 ≤ k ≤ n (`kf_gb`). The range a, d ≤ M contains every nonzero term (2a ≤ d and 2d ≤ M + a give d ≤ 2M/3), and for M < 0 only a = d = 0 remains, where the second binomial vanishes.
+- **Statement:** (C1) for M ≥ −ε − δ, (C2), (C3) with the extra term [M + δ; δ], and (C4) for i ≥ 0, as in v137 §4.
+- **Scope:** over a field `K` with `Q ≠ 0` (the addendum: Laurent polynomials in `Q`, which is the case `K = ℚ(Q)`); Lean has (C1) for all integers ε, broader than the addendum's ε ∈ {0, 1}.
+- **Verdict:** matches.
+
+## v137 Theorem 131
+
+- **Lean:** `kf_thm131a`, `kf_thm131b`, `kf_thm131c`, `kf_thm131d_all`, `kf_thm131e` and the whole `kf_theorem131`, `lean/MockTheta/K137T131.lean`; status proved.
+- **Definitions:** K(i, m) = `kf_P Q 0 0 (i + m) (2i)`, J(i, m) = P − L (`kf_J`, L with [d + 1; 2a]). `kf_seq` is the system of (b), and a, c, b, e are its components with the addendum's initial values (1, 0), (1, −Q²) and (0, 1), (−1, 1 + Q).
+- **Statement:** (a) (A) for i ≠ −1, (B) for all i, (a) for i ≥ −m, (b) for all i: the addendum's ranges. (b) for i ≥ 0. (c) a_m = C_m, b_m = C_m − D_m, J(i, 0) = −v_i, the rank-two formula, and the minor K(0, 0)K(1, 1) − K(0, 1)K(1, 0) = 1. (d) K(i, m)(Q) = K(m, i)(Q⁻¹) and the symmetric form. (e).
+- **Scope:** over a field `K` with `Q ≠ 0` (the addendum: Laurent polynomials in `Q`, which is the case `K = ℚ(Q)`); "rank exactly 2" is the formula with the nonzero minor (no `Matrix.rank`), which is what the addendum proves.
+- **Verdict:** matches.
+
+## v138 Lemma P111
+
+- **Lean:** `kf_lemmaP111a` ("a, coefficientwise"), the truncated system ("b, truncated"), the certificate ("c"), `kf_certO` ("d, truncated"), `lean/MockTheta/K138.lean`; status partial.
+- **Definitions:** ℱ_m/(1 − z), ℋ_m/(1 − z) are `kf_FD (m + 1) (2m + 2)`, `kf_HD (m + 1) (2m + 3)`. `kf_TO` is T_d with the four terms c₁Q^{2d}R_d, c₂wQ^{4d}R_d, c₃Q^{3d}S_d, c₄wQ^{5d}S_d, and `kf_GO e` is G_{e+1} (index shifted by one: Q^{2e+3}, (Qw; Q)_{2e}). c₁, c₂ are as in (c).
+- **Statement:** (a) as in v137, with D > i + m + 1. (b) is the addendum's system rearranged: Qℱ_m − (1 + Q)ℱ_{m+1} + ℱ_{m+2} = w^{m+1}(Q − w)(1 − w) + Q^{2m+3}(ℱ_m − ℋ_m) and Qℋ_m − (1 + Q)ℋ_{m+1} + ℋ_{m+2} = Q^{2m+4}(ℋ_m − Qℱ_{m+1}). (c) T_{d+1} = G_{d+2} − G_{d+1}. (d) is the telescoped sum Σ_{d≤D} T_d = c₁ + c₂w − G₁ + G_{D+1} for all c₃, c₄. Its cases (Q, 0), (0, Q) are (A°), (B°), whose right sides are not simplified as series. Their coefficients are Theorem 132 (a).
+- **Scope:** Laurent series in z over a field; truncations in place of the infinite sums.
+- **Verdict:** matches in part.
+
+## v138 Theorem 132
+
+- **Lean:** `kf_thm132a` to `kf_thm132d` and the whole `kf_theorem132`, `lean/MockTheta/K138.lean`; status proved.
+- **Definitions:** K°(i, m) = `kf_P Q 0 0 (i + m + 1) (2i + 1)`, J° = `kf_J` at the same indices. `kf_seqO` has the recurrences of (b) (Q^{2m+2}, Q^{2m+3}, Q^{2m+6}), and A, c°, B, e° have the initial values (1, 1 + Q − Q²), (0, 1 + Q − Q⁴) and (0, −1), (1, −1 − Q²).
+- **Statement:** (a) with (A°), (B°) for i ≠ −1, −2, (a°) for i ≥ −m − 1, (b°) for all i. (b) for i ≥ 0. (c) the four values, the determinant 1, A_m = V₁K°(0, m) − V₀K°(1, m), B_m = K°(1, m) − U₁K°(0, m). (d) the reflection.
+- **Scope:** over a field `K` with `Q ≠ 0` (the addendum: Laurent polynomials in `Q`, which is the case `K = ℚ(Q)`); rank as in Theorem 131.
+- **Verdict:** matches.
+
+## v139 Lemma P112
+
+- **Lean:** `kf_P112_gen` ("generating function, coefficientwise"), `kf_P112_series` ("series relation, coefficientwise"), `kf_P112` ("J° identity"), `lean/MockTheta/K139.lean`; status partial.
+- **Statement:** the coefficient of zᴺ of the truncated ℋ₋₁/(1 − z) is J°(N, −1) = J_{N,2N+1}. Coefficientwise, (ℋ₋₁ − ℋ₀)/(1 − z) = (Qℱ₀ + Q(1 − w))/(1 − z): J°(N, −1) − J°(N, 0) = Q·U_N + Q([N ≥ 0] − [N ≥ −1]), which is the coefficient of zᴺ of Q(1 − w)/(1 − z). And J°(i, −1) = J°(i, 0) + Q·U_i for i ≥ 0.
+- **Scope:** over a field `K` with `Q ≠ 0` (the addendum: Laurent polynomials in `Q`, which is the case `K = ℚ(Q)`); added hypothesis Q ≠ 1, used in the proof as in the addendum's. An identity for all Q ∉ {0, 1} in every field gives the identity of Laurent polynomials.
+- **Verdict:** matches in part (the three claims coefficientwise).
+
+## v139 Theorem 133
+
+- **Lean:** `kf_thm133a`, `kf_thm133b`, `kf_thm133c` and the whole `kf_theorem133`, `lean/MockTheta/K139.lean`; status proved.
+- **Definitions:** g_m = Q^{−m−2}(c_m − c_{m+1}) and h_m likewise (`kf_g`, `kf_h`). g°₀ = 1, h°₀ = 0 and g°_{m+1} = Q^{−m−3}(c°_m − c°_{m+1}) (`kf_go`, `kf_ho`), as in v139.
+- **Statement:** (a) (E) and (O) for all integers i, with J°(i, m − 1) = J_{i+m,2i+1}, also at m = 0. (b) for i ≥ 0, with (O₀). (c) the minors at i, m ∈ {0, 1}: P_{0,0}P_{2,2} − P_{1,0}P_{1,2} = Q² (even κ) and P_{0,1}P_{2,3} − P_{1,1}P_{1,3} = 1 (odd κ), for P = P^{(1,0)}. These are the entries (i, m) of the two arrays.
+- **Scope:** over a field `K` with `Q ≠ 0` (the addendum: Laurent polynomials in `Q`, which is the case `K = ℚ(Q)`); added hypothesis Q ≠ 1 (through Lemma P112), harmless as above.
+- **Verdict:** matches.
+
+## v139 Theorem 134
+
+- **Lean:** `kf_thm134a`, `kf_thm134b`, `kf_thm134c` and the whole `kf_theorem134`, `lean/MockTheta/K139.lean`; status proved.
+- **Definitions:** G_n, H_n, G°_n, H°_n are `kf_G`, `kf_H`, `kf_Go`, `kf_Ho` at n′ = n + 1. Checked: Q^{−n−3} = Q^{−n′−2}, g_{n+2} − g_{n+1} = g_{n′+1} − g_{n′}, a_{n+2} = a_{n′+1}; and for the odd case Q^{−n−2} = Q^{−n′−1}, A_{n+1} = A_{n′}.
+- **Statement:** (a) (★) for all κ and M ≥ 0. (b) for i ≥ 0, n′ ≥ 0. (c) the minors Q⁴ − Q² − Q and −Q at the right entries.
+- **Scope:** over a field `K` with `Q ≠ 0` (the addendum: Laurent polynomials in `Q`, which is the case `K = ℚ(Q)`); Q ≠ 1 for odd κ, through Theorem 133 (b).
+- **Verdict:** matches.
+
+## v142 Lemma P114
+
+- **Lean:** `kf_lemmaP114a` to `kf_lemmaP114f` (with `kf_R1` for (c)) and the whole `kf_lemmaP114`, `lean/MockTheta/K142P114.lean`; status proved.
+- **Definitions:** Y_L(u, v) = Σᶠ_k Q^{20k²+uk}[L; v − 5k] (`kf_Y`, a finite sum) and X_L(r, s) as in §1 (`kf_X`, with integer division, so it is defined for all L, r, s).
+- **Statement:** (a) to (f) as in v142 §1. Where the addendum defines X_L(r, s) only for L ≡ r − s mod 2, that congruence is an explicit hypothesis: in (b) for X_L(−r, −s) and X_L(0, s), in (c), (e), (f), and in (d) for X₀(r, s) = δ_{rs}. The other claims are stated without it, which is broader.
+- **Scope:** over a field `K` with `Q ≠ 0` (the addendum: Laurent polynomials in `Q`, which is the case `K = ℚ(Q)`).
+- **Verdict:** matches.
+
+## v142 Theorem 137
+
+- **Lean:** `kf_thm137a`, `kf_thm137b`, `kf_thm137d`, `lean/MockTheta/K142T137.lean`; status partial (parts a, b, d).
+- **Statement:** (a) the eight identities. (b) all forms of g, h, g°, h°, G, H, G° + (1 + Q)H°, H°, including the forms valid for n ≥ 0 (as `n′ = j + 1 → …`). Checked term by term with `kf_xs Q σ r s m` = X_{2m+σ}(r, s) and n′ = n + 1, e.g. Q^{−n}X_{2n+3}(4, 1) = Q^{1−n′}·`kf_xs Q 1 4 1 n′` and −Q^{−n−3}X_{2n+3}(4, 3) = −Q^{−n′−2}·`kf_xs Q 1 4 3 n′`. (d) the four first-order relations. (c), the one-formula version with coef_{ℓ,j}, is not formalised.
+- **Scope:** over a field `K` with `Q ≠ 0` (the addendum: Laurent polynomials in `Q`, which is the case `K = ℚ(Q)`).
+- **Verdict:** matches in part (a, b, d).
+
+## v142 Corollary 18
+
+- **Lean:** `kf_cor18`, `lean/MockTheta/K142T137.lean`; status proved.
+- **Statement:** both first-order relations for i, m ≥ 0, with Q^{2m+1} (even) and Q^{2m+2} (odd).
+- **Scope:** over a field `K` with `Q ≠ 0` (the addendum: Laurent polynomials in `Q`, which is the case `K = ℚ(Q)`).
+- **Verdict:** matches.
+
+## v154 Lemma P145
+
+- **Lean:** `lemmaP145`, `lean/MockTheta/K154Moments.lean`; status proved.
+- **Definitions:** `km_y (n + 1) κ` = 2y^{(n)}_κ = Q^{κ/2}CT[Θ·H_κ·𝓔_n], `km_En m` = E·`km_D m`, ρ_n = (Q)∞·(1/(Q)_n)² (`km_ρ`). H_m(1) = Σ_j[m; j] and h_m = Σ_j[m; j]Qʲ (`km_Hn`, `km_h`).
+- **Statement:** (i), (ii), (iii) doubled, with X^{2(2n+1)} = Q^{2n+1} and so on. At κ = 0 the term with κ − 1 carries the factor 1 − Q⁰ = 0. Lean adds the case n = 0, y^{(0)}_κ = Q⁻¹(1 − (Q)∞h_κ), the constant of Step C of the proof.
+- **Scope:** in `K[z, z⁻¹][[s]]` (`ZR K`), `Q = s²`; constant terms and moments are doubled to avoid the ½, and infinite sums are `HasSum`s in the coefficientwise topology.
+- **Verdict:** matches (one conjunct more than the addendum).
+
+## v154 Lemma P146
+
+- **Lean:** `lemmaP146`, `lean/MockTheta/K154Thm.lean`; status proved.
+- **Statement:** (i) s^κ·CT[Θ·H_κ·E·S] = 2v_κ, and v_κ = Σ_l Q^κ(Q)_lQ^{l+1}H_{κ+l}(1) as a `HasSum`. (ii) the recurrence of v_κ.
+- **Scope:** in `K[z, z⁻¹][[s]]` (`ZR K`), `Q = s²`; constant terms and moments are doubled to avoid the ½, and infinite sums are `HasSum`s in the coefficientwise topology.
+- **Verdict:** matches.
+
+## v154 Lemma P147
+
+- **Lean:** `lemmaP147`, `lean/MockTheta/K154Thm.lean`; status proved.
+- **Statement:** v₀ = 2u₀ and v₁ = 2u₋₁ + Q, with u₀ = −P₁, u₋₁ = −Q·P₃ from the cone sums (`uK 0`, `uK 1`). Lemma P80 enters as Theorem 103.
+- **Scope:** in `K[[s]]`, `2 ≠ 0`.
+- **Verdict:** matches.
+
+## v154 Theorem 149
+
+- **Lean:** `theorem149`, `lean/MockTheta/K154Thm.lean`; status proved.
+- **Statement:** ½·s^κ·CT[Θ·H_κ·E·S] = 2u_{−κ} + π_κ for every κ. π_κ (`km_π`) has π₀ = 0, π₁ = Q and the recurrence with Q^{κ+2}(1 + h_κ).
+- **Scope:** in `K[z, z⁻¹][[s]]` (`ZR K`), `Q = s²`; constant terms and moments are doubled to avoid the ½, and infinite sums are `HasSum`s in the coefficientwise topology, `2 ≠ 0`.
+- **Verdict:** matches.
+
+## v154 Corollary 29
+
+- **Lean:** `corollary29_a`, `corollary29_c` (`K154Cor29.lean`, with the uniqueness from moments `km_unique` in `K154Uniq.lean`), `corollary29_b` (`K154Thm.lean`) and the whole `corollary29`; status proved (whole tag since `10c1614`).
+- **Statement:** (a) Σ_κ H_κ·s^{−κ}π_κ/(Q)_κ = E·(S + L(sz) + L(s/z)), with `km_πs κ` = s^{−κ}π_κ. (b) 2u_{−κ} + π_κ = Σ_l Q^κ(Q)_lQ^{l+1}H_{κ+l}(1), and the two sums for −2P₁ (with 1/((Q)_i(Q)_j)) and 1 − 2P₃. (c) E·S = Σ_κ H_κ·s^κ/(Q)_κ·w_κ.
+- **Scope:** in `K[z, z⁻¹][[s]]` (`ZR K`), `Q = s²`; constant terms and moments are doubled to avoid the ½, and infinite sums are `HasSum`s in the coefficientwise topology, `2 ≠ 0`.
+- **Verdict:** matches.
+
+## v155 Lemma P148
+
+- **Lean:** `lemmaP148`, `lean/MockTheta/K155P148.lean`; status proved.
+- **Statement:** for k ≥ 1, 1 ≤ ℓ ≤ k, every integer r and f in the cone: Σ_κ Σ_ρ C_{ℓ,ρ}·Y_κ(r, ρ)·CT[Θ·H_κ·E·f]/(Q)_κ = CT[f·(z^r − z^{−r})·z⁻¹·B_β]. This is the addendum's identity doubled on both sides, with Q^{−κ/2}·Q^{κ/2} cancelled and ½·s^{r−1}⟨f⟩_r = ½·CT[f·θ_r].
+- **Scope:** `K[z, z⁻¹][[s]]`, `2 ≠ 0`. "Symmetric series" is `IsCone f` (the coefficient of zᴺ has order ≥ |N| in s), which is the addendum's degree condition; the symmetry z ↦ 1/z is not needed. ⟨f⟩_r is not introduced.
+- **Verdict:** matches.
+
+## v158 Lemma P153
+
+- **Lean:** `lemmaP153_i`, `lemmaP153_ii` and the whole `lemmaP153`, `lean/MockTheta/K158P153.lean`; status proved.
+- **Definitions:** h(μ) = Σ(−1)ⁿQ^{n(n+1)/2+nμ} (`km_hh`). r_{−μ} = h(μ), and r_m = Q^m·h(m) for m ≥ 1 (`km_rr`), which is the addendum's −Σ_{n≥1}(−1)ⁿQ^{n(n−1)/2+nm} after n ↦ n + 1. T_c = (−1)^cQ^{c(c+1)/2}.
+- **Statement:** (i) Q^m r_m + Q·r_{m−1} = Q^m in K((s)), for every integer m. (ii) Σ_c T_c·r_{N−c} = (Q)∞³ for N = 0 and 0 otherwise. Jacobi's identity is taken from the RogersRamanujan library, so nothing is assumed.
+- **Scope:** `K` any field, `Q = s²`.
+- **Verdict:** matches.
+
+## v158 Lemma P154
+
+- **Lean:** `lemmaP154_i` to `lemmaP154_iv` and the whole `lemmaP154`, `lean/MockTheta/K158P154.lean`, `K158P154iv.lean`; status proved.
+- **Definitions:** t_i(n) = (Q)_nQ^{n+1}/((Q)_{n−i}(Q)_{n+i+1}) for n ≥ i, else 0; G_i(n) as in (i), with G_i(i) = 0; σ_i = Σ_n t_i(n); w_i = (−1)ⁱQ^{i(i+1)/2}σ_i; 𝒫_i = Σ_{|m|≤i}(−1)^mQ^{m(3m−1)/2}.
+- **Statement:** (i), (ii) (with σ₀ = 1/(Q)∞ − 1), and (iii) multiplied by Q^{3i(i+1)/2} and Q^{i(i+1)}. (iv) the coefficient of z^N of S is s^{|N|}Σ w_iQ^{i|N|}, and S = Σ w_i·(1/(1 − sQⁱz) + 1/(1 − sQⁱ/z) − 1). The latter is the addendum's Σ w_i(1 − Q^{2i+1})/((1 − sQⁱz)(1 − sQⁱ/z)).
+- **Scope:** `K` any field, `Q = s²`; (i)–(iii) in `K⟦s⟧`, (iv) in `K[z, z⁻¹][[s]]`.
+- **Verdict:** matches.
+
+## v238 Lemma P317
+
+- **Lean:** `lemmaP317_a`, `lemmaP317_b_pt`, `lemmaP317_b`, `lemmaP317_b_ratFunc` (all tagged "b"), `lemmaP317_c` and the whole `lemmaP317`, `lean/MockTheta/G3Shift.lean`, `G3RatFunc.lean`; status proved.
+- **Definitions:** N_m = Σ_j (−1)^j x^{3j−2}q^{−(3j+1)j/2}(q^j + x), via c_{j+1} = −c_jq^{−(3j+2)}, and G_m = (1 + x^{3m})⁻¹N_m.
+- **Statement:** (a) (−1)^m q^{−3m(m+1)/2} = −1 for primitive q. (b) in K(X), f solves (1.1) ⟺ f = G_m. There is also a pointwise form along orbits, and one in any field with a substitution σ. (c) G_m(x) + G_m(ζ₃x) + G_m(ζ₃²x) = 0, for arbitrary q (broader).
+- **Scope:** `q` in a field `K` (the addendum's ℚ(q) is a special case), m ≥ 1.
+- **Verdict:** matches.
+
+## v238 Lemma P318
+
+- **Lean:** `lemmaP318_a`, `lemmaP318_b` and the whole `lemmaP318`, `lean/MockTheta/G3Unify.lean`; status proved.
+- **Statement:** (a) and (b) as in v238, for nonzero x, q in a field and m ≥ 1. The addendum has indeterminates, the case K = ℚ(x, q).
+- **Verdict:** matches.
+
+## v238 Theorem 250
+
+- **Lean:** `theorem250_pt`, `theorem250_ratFunc`, `theorem250_dvd` and the whole `theorem250`, `lean/MockTheta/G3Unify.lean`, `G3RatFunc.lean`; status proved.
+- **Statement:** G_m = F^tail = F^Sch = F^fwd in K(X). Pointwise also at every x ≠ 0 with 1 + x^{3m} ≠ 0, and x^m ≠ 1 for F^fwd, whose definition divides by Δ_m. (1 + X^m) divides N_m in K[X]. The "only poles" clause is the reduced form G_m = −T_m^♯/(1 − X^m + X^{2m}) with a polynomial T_m^♯.
+- **Scope:** `q` in a field `K` (the addendum's ℚ(q) is a special case), m ≥ 1.
+- **Verdict:** matches.
+
+## v238 Corollary 102
+
+- **Lean:** `corollary102_a`, `corollary102_b`, `corollary102_c` and the whole `corollary102`, `lean/MockTheta/G3Cor102.lean`; status proved.
+- **Statement:** (a) (3.1) pointwise where 1 + x^{9k} ≠ 0, and in K(X). (b) (∃n, (x; q)_n(q/x; q)_n = 0) ⟺ x^m = 1 for x ≠ 0; (3.3) for every m; (3.2) for m = 3k, where 1 − x^{3k} + x^{6k} = 1. (c) the printed version equals the corrected one at k = 1 for all q, x. At k = 2, q = x = ζ₆, the right side is −1 and the printed left side is −1 − ζ₆ ≠ −1.
+- **Scope:** `q` in a field `K` (the addendum's ℚ(q) is a special case) with 2 ≠ 0. (x, q/x; q)_∞ = 0 is read as the vanishing of a finite product, which is the meaning at a root of unity.
+- **Verdict:** matches.
+
+## v242 Lemma P326
+
+- **Lean:** `lemmaP326_b_11`, tagged "b", `lean/MockTheta/G3P326.lean`; status partial.
+- **Statement:** for a primitive m-th root q₀ and nonzero X₀, Y, the two identities (1.1): S_fwd(Y) = Y⁻¹T_m(X₀Y⁻¹, X₀⁻¹Y⁻¹)/Δ_m(X₀Y⁻¹, X₀⁻¹Y⁻¹) where Δ_m(X₀Y, X₀⁻¹Y) ≠ 0, and the formula for S_tail(Y). Δ_m(X₀Y⁻¹, X₀⁻¹Y⁻¹) = Y^{−2m}Δ_m(X₀Y, X₀⁻¹Y), so the hypothesis is the one needed. The definitions of T_m, Δ_m, S_fwd, S_tail are the addendum's.
+- **Scope:** a field `K`; the identities hold for every X₀ ≠ 0 (the addendum's X₀^m = e^{±iπ/3} is not needed); "identically in Y" is read pointwise. Not formalised: part (a), and the derivative identity (1.2) of part (b).
+- **Verdict:** matches as a statement of (1.1). **The tag claims the whole part (b)** and should be qualified (open request above).
