@@ -2982,18 +2982,16 @@
    "v": 147,
    "kind": "Observation",
    "label": "M33",
-   "status": "partial",
-   "parts": {
-    "integer coefficients in s; only powers of Q = s² not stated": "proved"
-   },
+   "status": "proved",
+   "parts": {},
    "decls": [
     {
      "name": "MockTheta.V152.kf_observationM33",
-     "part": "integer coefficients in s; only powers of Q = s² not stated",
+     "part": null,
      "status": "proved",
      "file": "lean/MockTheta/K147M33.lean",
-     "line": 157,
-     "scope": "**Observation M33** (v147), all of it: `u′_{−κ} = Q^{κ/2}·CT[½Θ(z)E(z)S(z)H_κ(z)]` is a power series with integer coefficients and `u′_{−κ} = 2u_{−κ} + π_κ` for every `κ`, with `π_κ` given by the recurrence; `π₂ = 3Q²`, `π₃ = 5Q³ + 2Q⁴`, `π₄ = 7Q⁴ + 3Q⁵ + 5Q⁶`; `π_κ(1) = 2^κ − 1`; in particular `CT[½ΘES] = 2u₀ = −2P₁` and `s·CT[½ΘES·(z + z⁻¹)] = 2u₋₁ + Q = −2Q·P₃ + Q`."
+     "line": 199,
+     "scope": "**Observation M33** (v147), all of it: `u′_{−κ} = Q^{κ/2}·CT[½Θ(z)E(z)S(z)H_κ(z)]` is a power series in `Q` with integer coefficients and `u′_{−κ} = 2u_{−κ} + π_κ` for every `κ`, with `π_κ` given by the recurrence; `π₂ = 3Q²`, `π₃ = 5Q³ + 2Q⁴`, `π₄ = 7Q⁴ + 3Q⁵ + 5Q⁶`; `π_κ(1) = 2^κ − 1`; in particular `CT[½ΘES] = 2u₀ = −2P₁` and `s·CT[½ΘES·(z + z⁻¹)] = 2u₋₁ + Q = −2Q·P₃ + Q`."
     }
    ]
   },
@@ -3002,9 +3000,10 @@
    "v": 148,
    "kind": "Corollary",
    "label": "24",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "i": "proved"
+    "i": "proved",
+    "ii": "proved"
    },
    "decls": [
     {
@@ -3012,13 +3011,25 @@
      "part": "i",
      "status": "proved",
      "file": "lean/MockTheta/K148C24.lean",
-     "line": 69,
+     "line": 70,
      "scope": "**Corollary 24 (i)** (v148): for every `κ ≥ 0`, `u_{−κ} = −½·Q^{κ/2}·Σ_{m=0}^{κ} [κ; m]·Σ_{a,b≥0} Q^{ab+n/2}·θ_{n+κ−2m}` (`n = a + b + 1`); in particular `2P₁ = Σ_{a,b≥0} Q^{ab+n/2}·θ_n` and `2Q·P₃ = Σ_{a,b≥0} Q^{ab+(n+1)/2}·(θ_{n+1} + θ_{n−1})`."
+    },
+    {
+     "name": "MockTheta.ZS.corollary24_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/K148C24b.lean",
+     "line": 121,
+     "scope": "**Corollary 24 (ii)** (v148): the dual sequence of the lattice values (v147 §1), defined by `Q^{−⌊κ/2⌋}·u_{−κ} = Σ_{0≤r≤κ, r≡κ mod 2} û_r·[κ; (κ − r)/2]`, is `û₀ = −½·Σ_{a,b≥0} Q^{ab+n/2}θ_n` and, for `r ≥ 1`, `û_r = −½·Q^{[r odd]/2}·Σ_{a,b≥0} Q^{ab+n/2}(θ_{n+r} + θ_{n−r})` (`n = a + b + 1`)."
+    },
+    {
+     "name": "MockTheta.ZS.corollary24",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K148C24b.lean",
+     "line": 138,
+     "scope": "**Corollary 24** (v148), (i) and (ii)."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii"
    ]
   },
   {
@@ -3149,6 +3160,24 @@
      "file": "lean/MockTheta/K148M34.lean",
      "line": 146,
      "scope": "**Observation M34** (v148), (a) and (b): (a) both forms of `u_{−κ}`, with `L(sz)` and with `g = −(L(sz) + L(s/z))`; (b) `Π(z) = E(z)·(S(z) + L(sz) + L(s/z)) = E(z)·(S(z) − g(z))`, and the coefficients `g_r` of `g`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 25",
+   "v": 149,
+   "kind": "Corollary",
+   "label": "25",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.ZS.corollary25",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K149C25.lean",
+     "line": 67,
+     "scope": "**Corollary 25** (v149): for every `κ ≥ 0`, `Q^κ·(Q)∞·Σ_{n≥1} γ_n·(Qⁿ/(Q)_{κ+n} − 1/(Q)_{κ−n}) = −ỹ_κ = −Q^{κ/2}·Σ_{m=0}^{κ} [κ; m]·Σ_{n≥1} γ_n·Q^{n/2}·θ_{n+κ−2m}`; for `κ = 0`, `(Q)∞·Σ_{n≥1} γ_nQⁿ/(Q)_n = −Σ_{n≥1} γ_nQ^{n/2}θ_n = −2P₁`."
     }
    ]
   },
