@@ -858,9 +858,11 @@
    "v": 92,
    "kind": "Theorem",
    "label": "94",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
+    "b": "proved",
+    "b, k < 0": "proved",
     "b, k ≥ 0": "proved",
     "c": "proved",
     "c, first half": "proved",
@@ -906,12 +908,31 @@
      "file": "lean/MockTheta/V92T94b.lean",
      "line": 408,
      "scope": "**Theorem 94 (b)** (v92), `k ≥ 0`: for the rule `Θr(±1) = ∓½Q^{1/4}` and `Θr(ζ) − ζQ^{−3/4}·Θr(ζQ^{−1/2}) = 1` on the lattice `ζ = ±Q^{j/2}`, `j ∈ ℤ`,"
+    },
+    {
+     "name": "MockTheta.V92.theorem94_b_neg",
+     "part": "b, k < 0",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T94b.lean",
+     "line": 501,
+     "scope": "**Theorem 94 (b)** (v92), `k < 0` (here `k = −(j+1)`): with the rule and the relation of `theorem94_b_nonneg`,"
+    },
+    {
+     "name": "MockTheta.V92.theorem94_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T94b.lean",
+     "line": 536,
+     "scope": "**Theorem 94 (b)** (v92): both cases, `k ≥ 0` and `k < 0`."
+    },
+    {
+     "name": "MockTheta.V92.theorem94",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V92T94b.lean",
+     "line": 555,
+     "scope": "**Theorem 94** (v92): (a), (b) and (c)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -921,7 +942,8 @@
    "label": "95",
    "status": "partial",
    "parts": {
-    "i": "proved"
+    "i": "proved",
+    "iii": "proved"
    },
    "decls": [
     {
@@ -931,6 +953,14 @@
      "file": "lean/MockTheta/V92T94.lean",
      "line": 437,
      "scope": "**Theorem 95 (i)** (v92): `𝔐 = Σ_{n≥0} Q^{−n(n+1)}·[(Q)ₙ − (Q)∞·Σ_{N=0}^{n} Q^{(n+1)N}/(Q)_N]`."
+    },
+    {
+     "name": "MockTheta.V92.theorem95_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T95.lean",
+     "line": 118,
+     "scope": "**Theorem 95 (iii)** (v92): `𝔐 = Σ_{j≥0} h_j·D_j`, `h_j = (−1)ʲQ^{−j(j+1)/2}/(Q)_j`, `D_j = Σ_{A,B>j} Q^{AB}`."
     }
    ],
    "parts_stated": [
