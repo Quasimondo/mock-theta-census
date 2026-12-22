@@ -280,3 +280,12 @@ public import MockTheta.K141P113
 public import MockTheta.K141T136
 public import MockTheta.K137Series
 public import MockTheta.V75P43
+public import MockTheta.K141T136d
+public import MockTheta.K151C27
+public import MockTheta.K145Misc
+public import MockTheta.K148C24
+public import MockTheta.K148P125
+public import MockTheta.K148M34
+public import MockTheta.K143T140
+public import MockTheta.K151M36
+public import MockTheta.K145T142
