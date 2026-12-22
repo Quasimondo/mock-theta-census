@@ -22,6 +22,7 @@ public import QSeries.Analytic.QPochhammerInf
 public import QSeries.Analytic.RealBounds
 public import QSeries.Analytic.RootOfUnity
 public import QSeries.Analytic.FormalToAnalytic
+public import QSeries.Identities.QGauss
 
 /-!
 # QSeries
@@ -30,4 +31,3 @@ General-purpose Lean 4 results on q-series, irrationality exponents and certifie
 extracted from the mock theta census formalisation (`MockTheta`) and cleaned up for reuse.
 Depends only on Mathlib and RogersRamanujan. See `QSeries/README.md`.
 -/
-public import QSeries.Identities.QGauss
