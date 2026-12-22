@@ -84,7 +84,7 @@ For a primitive $m$-th root of unity $q$, the finite expressions of Jang–Löbr
 Upper bounds for every integer $\lvert b \rvert \ge 2$: Euler's infinite product $\prod_{n \ge 1}(1 - b^{-n})$: $41\pi^2/(21\pi^2 - 30) = 2.2828\ldots$ (the best earlier bound we found: $7/3$, Bundschuh 1969/70); all seven third-order mock theta functions: $3$ for $f, \phi, \psi, \nu, \omega$ and $168/53$ for $\chi, \rho$ (earlier $7/2$ and $2 + \sqrt2$; $f(1/b) \le 3$ for $b \ge 2$ is Krisman's); Cohen's $\sigma^*$: $2.8420\ldots$; the false theta function $\Psi_3$: $7/3$; the $\mathbb{Q}(\sqrt2)$ series $W_2$, $L$: $6.5038\ldots$.
 
 - **Status:** Proved (`v239`, `v240`, `v243`; written by Gemini Neon, rechecked by the second model; the paper proofread against the addenda)
-- **Lean 4:** Every numbered result of the paper (`v239`, `v240`, `v243`): `lean/MockTheta/Irr*.lean`; Corollary 5.4 submitted to the [Palomar registry](https://palomar-registry.org/) ([Quasimondo-Lean](https://github.com/Quasimondo/Quasimondo-Lean)).
+- **Lean 4:** Every numbered result of the paper (`v239`, `v240`, `v243`): `lean/MockTheta/Irr*.lean`; Corollary 5.4 published in the Palomar registry as [PALOMAR-2026-12-22-000038](https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000038&version=1) (accepted 22 Dec 2026) ([Quasimondo-Lean](https://github.com/Quasimondo/Quasimondo-Lean)).
 - **Stress tests:** Not yet
 - **Where to read:** [The full paper (PDF)](papers/irrationality-exponents/main.pdf)
 

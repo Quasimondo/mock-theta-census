@@ -501,5 +501,7 @@ Corollary 1.2, which quotes the Hecke-type formulas N⁺₃ = F₁, N⁺₁ = �
 https://github.com/Quasimondo/Quasimondo-Lean (one folder per entry; status table in its
 `NOTES.md`). First entry: `IrrationalityCor54` (irrationality paper Corollary 5.4), pinned to
 the tag `lean-root-e56de13` (`ad5901e`, a parentless commit whose tree is `lean/` of `e56de13`:
-Palomar ignores Lake `subDir`), Comparator-checked locally; submitted 21 Dec 2026.
+Palomar ignores Lake `subDir`), Comparator-checked locally; submitted 21 Dec 2026, accepted and published 22 Dec 2026 as
+PALOMAR-2026-12-22-000038 version 1
+(https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000038&version=1).
 Do not delete `lean-root-*` tags: registered entries depend on them.
