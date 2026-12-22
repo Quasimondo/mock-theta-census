@@ -2756,23 +2756,36 @@
    "v": 145,
    "kind": "Lemma",
    "label": "P119",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved"
    },
    "decls": [
     {
-     "name": "MockTheta.V152.lemmaP119_a",
+     "name": "MockTheta.V152.kf_lemmaP119_a",
      "part": "a",
      "status": "proved",
-     "file": "lean/MockTheta/K145Misc.lean",
-     "line": 62,
-     "scope": "**Lemma P119 (a)** (v145): `ord u_{−κ} ≥ κ` for every `κ ≥ 0`, and `u_j ∈ K[[Q]]` for every `j`."
+     "file": "lean/MockTheta/K145P119.lean",
+     "line": 100,
+     "scope": "**Lemma P119 (a)** (v145), with \"power series in `Q`\": `ord u_{−κ} ≥ κ` and `u_{−κ} ∈ K[[Q]]` for every `κ ≥ 0`, and `u_j ∈ K[[Q]]` for every `j`."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP119",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K145P119.lean",
+     "line": 114,
+     "scope": "**Lemma P119** (v145), (a) and (b)."
+    },
+    {
+     "name": "MockTheta.V152.lemmaP119_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/K145P119b.lean",
+     "line": 191,
+     "scope": "**Lemma P119 (b)** (v145): for `1 ≤ r ≤ k` and `1 ≤ s ≤ k`, `X_L(r, s) ∈ ℤ[Q]`; for every integer `r` and `1 ≤ s ≤ k`, `deg X_L(r, s) ≤ (L² − (r − s)²)/4`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
@@ -3466,7 +3479,7 @@
      "part": "a",
      "status": "proved",
      "file": "lean/MockTheta/K145Misc.lean",
-     "line": 94,
+     "line": 92,
      "scope": "**Corollary 26 (a)** (v150): Observation M11 for `k = 2`: `R_{2,ℓ} = T_{2,ℓ} = −𝒩⁻_{(5,β)}` and `R^{(3)}_{2,ℓ} = T^{(3)}_{2,ℓ} = +𝒩⁻_{(1,β)}`, `β = 5 − 2ℓ`."
     },
     {
@@ -3474,7 +3487,7 @@
      "part": "c",
      "status": "proved",
      "file": "lean/MockTheta/K145Misc.lean",
-     "line": 107,
+     "line": 105,
      "scope": "**Corollary 26 (c)** (v150): Observation M30 (a) of v144 for `k = 2`: `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(7−2r,β)}` for `r = 1, 2, 3`, `β = 5 − 2ℓ`."
     }
    ],
@@ -3516,7 +3529,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/K145Misc.lean",
-     "line": 77,
+     "line": 75,
      "scope": "**Theorem 145** (v150): for `k = 2`, `ℓ = 1, 2` and `β = 5 − 2ℓ`, `rule(F₁(2, ℓ)) = −𝒩⁻_{(5,β)}`, `rule(A₃(2, ℓ)) = +𝒩⁻_{(3,β)}`, `rule(F₃(2, ℓ)) = +𝒩⁻_{(1,β)}`."
     }
    ]
@@ -3681,9 +3694,10 @@
    "v": 151,
    "kind": "Observation",
    "label": "M36",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved"
    },
    "decls": [
     {
@@ -3693,11 +3707,23 @@
      "file": "lean/MockTheta/K151M36.lean",
      "line": 32,
      "scope": "**Observation M36 (a)** (v151): for `k ≥ 1`, `1 ≤ ρ ≤ k` and every integer `d`, `ξ_{d+2(k−1)} = Q^{d+k−1}·ξ_d`, `ξ_d` the coefficient of `z^d` in `𝒳_{1,ρ}`."
+    },
+    {
+     "name": "MockTheta.KM.observationM36_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/K151M36b.lean",
+     "line": 107,
+     "scope": "**Observation M36 (b)** (v151): for `k = 3`, `(Q)∞·ξ^{(1,ρ)}_d` is a power of `Q` times an Ising character of `M(3, 4)` normalised to begin with `1`: `ρ = 1`: `Q^{d²/8}χ_{1,1}` (`d ≡ 0 mod 4`), `Q^{(d²+4)/8}χ_{1,3}` (`d ≡ 2`); `ρ = 2`: `Q^{(d²−1)/8}χ_{1,2}` (`d` odd); `ρ = 3`: `Q^{d²/8}χ_{1,3}` (`d ≡ 0`), `Q^{(d²−4)/8}χ_{1,1}` (`d ≡ 2`); the other `ξ_d` vanish."
+    },
+    {
+     "name": "MockTheta.KM.observationM36",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K151M36b.lean",
+     "line": 142,
+     "scope": "**Observation M36** (v151), (a) and (b): `observationM36_a` for every `k`, `ρ`, `d`, and `observationM36_b`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
