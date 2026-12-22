@@ -3445,15 +3445,32 @@
    "v": 151,
    "kind": "Lemma",
    "label": "P135",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "i": "proved",
     "ii": "proved",
     "iii": "proved",
+    "iv": "proved",
     "iv, the bound": "proved",
     "iv, Θ·𝒳 = G": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.KM.lemmaP135_iv_whole",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/K157U.lean",
+     "line": 75,
+     "scope": "**Lemma P135 (iv)** (v151), whole: `ord Y_κ(r, ρ) ≥ (κ − |r| − 5k − 2)/2`; `𝒳_{r,ρ}` converges coefficient by coefficient, the coefficient of `z^d` has order `≥ (|d| − |r| − 5k − 2)/2`; `Θ·𝒳_{r,ρ} = G_{r,ρ}`; `𝒳_{r,ρ} = U_{r−1}·𝒳_{1,ρ}` for `r ≥ 1` and `𝒳_{0,ρ} = 0`."
+    },
+    {
+     "name": "MockTheta.KM.lemmaP135_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K157U.lean",
+     "line": 98,
+     "scope": "**Lemma P135** (v151), all four parts: (i) the finitized character at `1/Q` times `Q^{(κ²−(ρ−r)²)/4}` is the polynomial `Y_κ(r, ρ)`; (ii) the moments `μ_{N,κ}`; (iii) the coefficients of `G_{r,ρ}` as sums of `Y_κ(r, ρ)μ_{N,κ}/(Q)_κ`; (iv) as in `lemmaP135_iv_whole`."
+    },
     {
      "name": "MockTheta.KM.km_Θ_Xk",
      "part": "iv, Θ·𝒳 = G",
@@ -3494,12 +3511,6 @@
      "line": 153,
      "scope": "**Lemma P135 (iv)** (v151), the bound: `ord Y_κ(r, ρ) ≥ (κ − |r| − 5k − 2)/2` in `Q`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii",
-    "iv"
    ]
   },
   {
@@ -4069,11 +4080,12 @@
    "v": 156,
    "kind": "Corollary",
    "label": "30",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
-    "c": "proved"
+    "c": "proved",
+    "d": "proved"
    },
    "decls": [
     {
@@ -4099,13 +4111,23 @@
      "file": "lean/MockTheta/K156Cor30.lean",
      "line": 155,
      "scope": "**Corollary 30** (v156), parts (a)–(c) and the case `k = 1`. For `k ≥ 1`, `1 ≤ ρ ≤ k`: (a) `ξ_{d₀+2(k−1)n} = Q^{(k−1)n²+d₀n}·ξ_{d₀}` for all integers `d₀`, `n`, and the expansion `𝒳_{1,ρ} = Σ_{d₀=0}^{2k−3} ξ_{d₀}·Σ_n Q^{(k−1)n²+d₀n}z^{d₀+2(k−1)n}` in the form of its coefficients: `ξ_d = Q^{(k−1)n²+d₀n}·ξ_{d₀}` with `d₀ = d mod 2(k−1)`, `n = d div 2(k−1)`; (b) `ξ_{2(k−1)−d₀} = Q^{k−1−d₀}·ξ_{d₀}`; (c) the orders, as valuations in `K((s))`: `v(ξ_{d₀+2(k−1)n}) = s^{2((k−1)n²+d₀n)}·v(ξ_{d₀})`, that is `ord_Q ξ_{d₀+2(k−1)n} = ord_Q ξ_{d₀} + ((d₀ + 2(k−1)n)² − d₀²)/(4(k−1))` when `ξ_{d₀} ≠ 0`; and for `k = 1`, `𝒳_{1,1} = 1` (from `N = Θ″`)."
+    },
+    {
+     "name": "MockTheta.KM.corollary30_d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/K156Cor30d.lean",
+     "line": 125,
+     "scope": "**Corollary 30 (d)** (v156): with `C` at least `d₀²/(4(k−1)) − ord ξ_{d₀}` for every `0 ≤ d₀ ≤ 2k − 3` with `ξ_{d₀} ≠ 0` (in particular the maximum of the text): `ord ξ_d ≥ d²/(4(k−1)) − C` for every `d`, and `ord Y_κ(r, ρ) ≥ (κ − r + 1)²/(4(k−1)) − C` for `r ≥ 1`, `κ ≥ r − 1`."
+    },
+    {
+     "name": "MockTheta.KM.corollary30_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K156Cor30d.lean",
+     "line": 142,
+     "scope": "**Corollary 30** (v156), all parts: (a)–(c) and `k = 1` as in `corollary30`, (d) as in `corollary30_d`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
@@ -4113,9 +4135,11 @@
    "v": 156,
    "kind": "Lemma",
    "label": "P149",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "ii": "proved"
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved"
    },
    "decls": [
     {
@@ -4125,12 +4149,31 @@
      "file": "lean/MockTheta/K156N.lean",
      "line": 185,
      "scope": "**Lemma P149 (ii)** (v156): `N(s^m) = N(−s^m) = 0` for every integer `m`, as `Σ_e (±1)^e s^{me}·N_e = 0` in `K((s))` (the sign `(−1)^{be}`, `b = 0` or `1`)."
+    },
+    {
+     "name": "MockTheta.KM.lemmaP149_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/K156P149.lean",
+     "line": 212,
+     "scope": "**Lemma P149 (i)** (v156): if `A ∈ 𝒢` and `A(s^{−m}) = A(−s^{−m}) = 0`, then `B_d = Σ_{n≥0} Q^{mn}·A_{d−2n}` converges, `B ∈ 𝒢` and `(1 − Q^m z²)·B = A`; mirrored, if `A(s^m) = A(−s^m) = 0`, then `B_d = Σ_{n≥0} Q^{mn}·A_{d+2n}` converges, `B ∈ 𝒢` and `(1 − Q^m z⁻²)·B = A`."
+    },
+    {
+     "name": "MockTheta.KM.lemmaP149_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/K156P149iii.lean",
+     "line": 152,
+     "scope": "**Lemma P149 (iii)** (v156): there is `N₂ ∈ 𝒢` with `N = (1 − z⁻²)(1 − Qz²)(1 − Qz⁻²)·N₂`."
+    },
+    {
+     "name": "MockTheta.KM.lemmaP149",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K156P149iii.lean",
+     "line": 166,
+     "scope": "**Lemma P149** (v156), all three parts: (i) as in `lemmaP149_i`, (ii) as in `lemmaP149_ii`, (iii) as in `lemmaP149_iii`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {
@@ -4138,17 +4181,25 @@
    "v": 156,
    "kind": "Lemma",
    "label": "P150",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "without the expansion of Λ₂": "proved"
    },
    "decls": [
     {
+     "name": "MockTheta.KM.lemmaP150_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K156Lam.lean",
+     "line": 75,
+     "scope": "**Lemma P150** (v156), whole: the parts of `lemmaP150` and the expansion `Λ₂ = (1/(Q)∞)·Σ_{a,b≥0} Q^{2(a+b)}·z^{2(a−b)}/((Q)_a(Q)_b)`."
+    },
+    {
      "name": "MockTheta.KM.lemmaP150",
      "part": "without the expansion of Λ₂",
      "status": "proved",
      "file": "lean/MockTheta/K156P150.lean",
-     "line": 321,
+     "line": 320,
      "scope": "**Lemma P150** (v156): `Θ″·𝒳_{1,ρ} = N`; `Θ″ = (1 − z⁻²)(1 − Qz⁻²)(1 − Qz²)·L` with `L = (Q)∞(Q²z⁻²; Q)∞(Q²z²; Q)∞`; `Λ₂ = 1/L` has coefficients of `ord_Q ≥ |N|` at `z^N`; `𝒳_{1,ρ} = Λ₂·N₂` with `N₂ = L·𝒳_{1,ρ}`, `N = (1 − z⁻²)(1 − Qz⁻²)(1 − Qz²)·N₂`; and `ord_Q ξ_d ≥ |d| − C` with the explicit constant `C = 4k + 4` (as `s^{2|d|} ∣ s^{2C}·ξ_d`)."
     }
    ]
@@ -4168,6 +4219,78 @@
      "file": "lean/MockTheta/K156T150.lean",
      "line": 296,
      "scope": "**Theorem 150** (v156): for `k ≥ 1`, `1 ≤ ρ ≤ k` and every integer `d`: `ξ_{d+2(k−1)} = Q^{d+k−1}·ξ_d`, `ξ_{−d} = ξ_d`, and `ξ_d = 0` unless `d ≡ ρ − 1 mod 2`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P151",
+   "v": 157,
+   "kind": "Lemma",
+   "label": "P151",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.KM.lemmaP151",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K157P151.lean",
+     "line": 240,
+     "scope": "**Lemma P151** (v157): for every `κ ≥ 0`, `a_κ = s^κ·CT[𝒜·H_κ]` and `b_κ = s^κ·CT[ℬ·H_κ]`, with `ℬ = s⁻¹·(s·ℬ)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P152",
+   "v": 157,
+   "kind": "Lemma",
+   "label": "P152",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.KM.lemmaP152",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K157P152.lean",
+     "line": 155,
+     "scope": "**Lemma P152** (v157): for `d = ρ − 1 + 2u` (every `d ≡ ρ − 1 mod 2`), `(Q)∞³·ξ_d = Σ_i N_{d+2i}·r_{−i} = Σ_j (Q^{aE(ρ,j)}·r_{u+(k+1)j} − Q^{aE(−ρ,j)}·r_{u+ρ+(k+1)j})` with `aE(ρ, j) = (k+1)j² − ρj`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 151",
+   "v": 157,
+   "kind": "Theorem",
+   "label": "151",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.KM.theorem151",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K157T151.lean",
+     "line": 150,
+     "scope": "**Theorem 151** (v157): (i) `𝔑_{r,ρ}[a] = CT[𝒜·𝒳_{r,ρ}] = Σ_d ξ^{(r)}_d·α(d)` and `𝔑_{r,ρ}[b] = CT[ℬ·𝒳_{r,ρ}] = Σ_d ξ^{(r)}_d·β(d)`, `ξ^{(r)}_d = Σ_{i<r} ξ_{d−(r−1)+2i}`; (ii) for `k ≥ 2`, `𝔑_{r,ρ}[a] = Σ_{d₀<2k−2} ξ_{d₀}·𝔞_{r,d₀}`, `𝔞_{r,d₀} = Σ_n Q^{(k−1)n²+d₀n}·Σ_{i<r} α(d₀ + 2(k−1)n + r − 1 − 2i)`, and the same for `b`; (iii) `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ}[a] = CT[𝒜·U_{r−1}·𝒟_ℓ]`, `𝒟_ℓ = Σ_ρ C_{ℓ,ρ}·𝒳_{1,ρ}`, the same for `b`, and `𝒟_ℓ(Qz) = Q^{1−k}z^{−2(k−1)}𝒟_ℓ(z)` (coefficientwise: `[z^{d+2(k−1)}]𝒟_ℓ = Q^{d+k−1}[z^d]𝒟_ℓ`)."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 31",
+   "v": 158,
+   "kind": "Corollary",
+   "label": "31",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.KM.corollary31",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K158Cor31.lean",
+     "line": 222,
+     "scope": "**Corollary 31** (v158): (a) `k = 2`: `𝔑_{r,ρ}[a] = 𝔞_{r,ρ−1}/(Q)∞`, `𝔑_{r,ρ}[b] = 𝔟_{r,ρ−1}/(Q)∞` with the single theta series `𝔞`, `𝔟` of Theorem 151 (ii) (`(Q)∞ξ_{ρ−1} = 1`); (b) `k = 3`: `𝔑_{r,ρ}[a] = Σ_{d₀=0}^{3} ξ_{d₀}·𝔞_{r,d₀}` (and the same for `b`) with `ξ₀ = χ₊/(Q)∞`, `ξ₂ = Q·χ₋/(Q)∞` for `ρ = 1`; `ξ₁ = (−Q; Q)∞/(Q)∞`, `ξ₃ = Q·ξ₁` for `ρ = 2`; `ξ₀ = χ₋/(Q)∞`, `ξ₂ = χ₊/(Q)∞` for `ρ = 3`; the other `ξ_{d₀}` vanish."
     }
    ]
   },
