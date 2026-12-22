@@ -318,3 +318,8 @@ public import MockTheta.R162
 public import MockTheta.R163
 public import MockTheta.V92T96
 public import MockTheta.V115P96
+public import MockTheta.K145T142b
+public import MockTheta.K101M11
+public import MockTheta.K105P85
+public import MockTheta.K159P155
+public import MockTheta.K143T140b
