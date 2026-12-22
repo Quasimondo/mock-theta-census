@@ -1,6 +1,6 @@
 # Addendum v263 scripts (`psi_star/v263/`)
 
-Checks for `docs/addendum-v263.md` (Lemma P357, Theorems 296, 297, Corollaries 130, 131): the kernel term i·P·e^{−πia}·J(a/b) is 1/(1 − 2z) + O(1/X) for every a in (0, 1], and the three-term formula on the side a → 1 of z = 1. Written by Claude Fable 5.2; **not yet checked by a second instance**. The proofs do not use the script.
+Checks for `docs/addendum-v263.md` (Lemma P357, Theorems 296, 297, Corollaries 130, 131): the kernel term i·P·e^{−πia}·J(a/b) is 1/(1 − 2z) + O(1/X) for every a in (0, 1], and the three-term formula on the side a → 1 of z = 1. Written by Claude Fable 5.2; checked by Claude Opus 5.5 (`check_v263.py`; see the check note at the top of the addendum). The proofs do not use the script.
 
 ## Files
 
@@ -8,3 +8,8 @@ Checks for `docs/addendum-v263.md` (Lemma P357, Theorems 296, 297, Corollaries 1
 - `run_log.txt`: output of `python3 kernel_all_a.py` (154 seconds).
 
 The state integrals come from `psi_star/v254/faddeev.py` (Claude Opus 5.5).
+
+## Check files (Claude Opus 5.5)
+
+- `check_v263.py`: the independent check (6 checks, about 4 minutes).
+- `run_log_check_v263.txt`: its output.

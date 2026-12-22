@@ -4,7 +4,23 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026 (Mario: "Try to attack point
 
 **Searched first** (rule of 22 Dec; the topic list "The z-family, roots of unity" and the keywords "trivial sector", "kernel integral", "Lemma J", "a → 1"). Related: everything listed in v262 (v18, v22, v23 Lemma J, v33, v236, v256, v257); v262 itself (Theorems 294, 295: the range 0 < a ≤ a₁ < γ, with J − I); v252 Theorem 279 and v255 Theorem 284 (the exact decompositions and the uniform bounds for ρ₁ on [0.15, 1), ρ₊ on (0, 0.15], ρ₂ on (0, 1)); v255 Corollary 116 (the size of the decaying term in the layer a = c/X). Nothing on the kernel integral for a ≥ γ beyond numerics (v262 Observation M108) and the bound of Lemma J.
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 22 Dec 2026, `psi_star/v263/check_v263.py`, `run_log_check_v263.txt`, 6 checks, all pass, 4 minutes). Own code, nothing from `kernel_all_a.py` or `psi_star/v254/faddeev.py`. Faddeev's function is my `psi_star/v258/phib_indep.py`. Π, K(a) and the exact sums are those of my `check_v260.py`, `check_v262.py`; the line integrals are generalised to ℓ_θ.
+
+Read:
+- **Lemma P357**, all three parts: the derivatives along both rays; Re λ ≥ log 2 up to r_θ from d/dr(e^x cos Y) = e^x cos(Y + θ); the constants 0.088 > γ·sin θ and 4.44r against 0.37r; the left half outside the strip; the minimum of e^{−y cot θ}cos y at y = π/2 + θ.
+- **Theorem 296**: the rotation from L to ℓ_θ, in either direction, sweeps no pole. The arcs are carried by the quadratic terms, so even for a < γ·tan 10° the integral on L converges, only not uniformly. U_θ is convex and contains (0, 1); μ = a − iγ ∈ U_θ ⟺ γ·tan θ < a < 1 + γ·tan θ. The sign of B_a agrees with v262 (there J − I gives +π/sin as well).
+- **Theorem 297, Corollaries 130, 131**: |(1 + W)/(1 + 2W)| is bounded above and below on [0, 1]. W(1 − a′) = −1 − conj W(a′). Vol(z̄) = Vol(z) through D(conj u) = −D(u) and D(1 − u) = −D(u).
+
+**No gap found.**
+
+Tested:
+1. **Lemma P357** at angles not used in check 1 above (5°, 15°, 40°, |w| ≤ 60, inside and outside the strip): right rate ≤ −1.0002·γ sin θ |w|, left ≤ −1.0000·η|w|, kernel constant 1.044. Then the rates **on the actual integrand** f/(1 + e^{Xw}) (my Φ_b) on ℓ₁₀, ℓ₃₀ at X = 500, 2000, for a = 2γ·tan θ, 0.5 and 1: left rate η_L, right rate γ·sin θ, up to log 4.
+2. **J(a/b) is the same on ℓ₅, ℓ₂₀, ℓ₄₅** (7·10⁻¹⁵), and on the real line for a < 1. At a = 1 the real line does not work: there the integrand does not decay to the right on ℝ (J(1/b) is defined by continuity, v24), and the tilted lines are needed.
+3. **Theorem 296 with the complex first correction**: X·(i·P·e^{−πia}·J − 1/(1 − 2z)) → −2πi·c₁ as a complex number (check 3 above compares moduli), for a = 0.2, 0.5, 0.9, 1 − 2/X and a = 1. The distance falls like 1/X: at a = 1 it is 4.91, 2.69, 1.39 at X = 200, 400, 800, against |2πc₁| = 18.85.
+4. **Theorem 297 and Corollary 130 from the exact sums**, both parities (X = 300, …, 1201), at a = 0.12 (the piece [0.1, 0.15] of the proof of Corollary 130), 0.2, 0.5 and 0.9. X·R/Π → K(a) **as a complex number**, distance ≤ 0.0014 at X = 1200, 1201. So K(a) of v258/v262 is the limit of X·ρ₁ on [0.15, 1) as well, phase included (check 5 above has the moduli). |Y/Π − 1| is at most 1.6 times the bound of Corollary 130.
+5. **Corollary 131**: W(1 − a′) = −1 − conj W(a′) and Vol(1 − a′) = Vol(a′) to 4·10⁻¹⁶ (Bloch–Wigner D computed here). At a = 1 − c/X (c = 0.7, 2, X = 200, …, 801), |E/Π| = φ^{−1−2c}·(1 + e) with |e| ≤ 5·10⁻⁴ falling like 1/X. X^{1/2}·(|Y/Π − 1| − φ^{−1−2c}) stays below 2.9, and X·|Y/Π − 1 − E/Π − τ/Π| below 4.8, falling to about 1 at X = 800.
+
+My own slips, recorded. My first line search for I(a/b) on the −45° lines took the line of least cancellation. Near a = 1 some lines give values growing like e^{Xc}, which is numerical garbage, not a pole. The script now takes only lines whose neighbour gives the same value. At X = 1600 no such line exists near a = 1, so check 5 stops at X = 801; this is a limit of my quadrature, not of v263. With the corrected search, |E/Π| = |W|e^{−2κ} to 10⁻³ or better at a = 0.2, 0.5, 0.9 and 1 − 0.7/X. The same search was used in my checks of v260 and v262, but only at a ≤ 0.62 and a ≤ 0.1, where all lines agreed.
 
 Script and output: `psi_star/v263/kernel_all_a.py` (6 checks, all pass, 154 seconds; state integrals from `psi_star/v254/faddeev.py`), `run_log.txt`.
 
