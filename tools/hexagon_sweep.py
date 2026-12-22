@@ -10,7 +10,7 @@ Usage (from anywhere inside the repository):
   python3 tools/hexagon_sweep.py --phrase "mock theta" --phrase Maass      own phrases instead of the list below
   python3 tools/hexagon_sweep.py --json tmp/hexagon.json      also save the raw records
 "Core" phrases are specific to the project; "wide" ones match many unrelated papers. Papers with a core hit come first.
-Exit code 1 if any phrase could not be searched completely. Last full search: 20 Dec 2026 (docs/library.md)."""
+Exit code 1 if any phrase could not be searched completely. Last full search: 22 Dec 2026, covering 20–22 Dec (docs/library.md)."""
 import argparse, concurrent.futures as cf, json, re, subprocess, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
