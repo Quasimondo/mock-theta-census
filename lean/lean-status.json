@@ -1549,11 +1549,38 @@
    "v": 136,
    "kind": "Observation",
    "label": "M27",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved",
+    "c": "proved",
+    "d": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.K4.kf_M27b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/K136M27.lean",
+     "line": 114,
+     "scope": "**Observation M27 (b)** (v136): for even `κ` and for odd `κ` separately, the rows `(T_ℓ[s, κ])_κ`, `ℓ = 1, …, 4`, `s ≥ 0`, span a space of dimension exactly `2`: every row is a combination of `w, w′` (even `κ = 2i`) or of `v, v′` (odd `κ = 2i + 1`), these pairs are rows themselves (`T₁[0, ·], T₁[2, ·]` and `T₁[1, ·], T₁[3, ·]`), and each pair is linearly independent."
+    },
+    {
+     "name": "MockTheta.K4.kf_M27c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/K136M27.lean",
+     "line": 137,
+     "scope": "**Observation M27 (c)** (v136): the rows `T₁[0, ·]`, `T₁[2, ·]` (that is `w`, `w′`) span the even part and `T₁[1, ·]`, `T₁[3, ·]` (that is `v`, `v′`) the odd part: `T_ℓ[s, 2i] = A_{ℓ,s}·w_i + B_{ℓ,s}·w′_i`, `T_ℓ[s, 2i+1] = A°_{ℓ,s}·v_i + B°_{ℓ,s}·v′_i`."
+    },
+    {
+     "name": "MockTheta.K4.kf_M27",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K136M27.lean",
+     "line": 158,
+     "scope": "**Observation M27** (v136), all four parts for `k = 4`: (a) the closed form of the terms `T_ℓ[s, κ]` (Theorem 135, `kf_theorem135`); (b) rank two for each parity of `κ` (`kf_M27b`); (c) the basis rows `T₁[0, ·], T₁[2, ·]` and `T₁[1, ·], T₁[3, ·]` (`kf_M27c`); (d) the collapse of `R_{4,ℓ}` onto four single sums (Theorem 136 (c), `kf_thm136c`, in the basis `𝔏₁, …, 𝔏₄`)."
+    },
     {
      "name": "MockTheta.K4.kf_theorem135",
      "part": "a",
@@ -1561,13 +1588,15 @@
      "file": "lean/MockTheta/K140T135.lean",
      "line": 307,
      "scope": "**Theorem 135** (v140): for `k = 4`, every `ℓ` and all `s, κ ≥ 0`, `(−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] = Q^F·P^{(χ₁,χ₂)}_{M,κ}` with `M = (s + κ − χ)/2` when `s + κ − χ` is even and non-negative, and `T_ℓ[s, κ] = 0` otherwise."
+    },
+    {
+     "name": "MockTheta.K4.kf_thm136",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/K141T136d.lean",
+     "line": 330,
+     "scope": "**Theorem 136** (v141), all four parts, for `k = 4` and `ℓ = 1, …, 4`: (a) summability and grouping of the rule; (b) the coefficients `T_ℓ[s, κ]` as functions of `s` (the table `kf_gab`); (c) the collapse `R_{4,ℓ} = Σ_j Λ_{ℓ,j}𝔏_j`, and equivalently `R_{4,ℓ} = Σ_κ h_κ(ℓ)u_{−κ}` (`kf_thm136c_h`); (d) the two minors are `±1 + O(Q)`, and for each parity of `κ` the vectors `(h_κ(ℓ))_κ` span a space of dimension exactly `2` (`kf_thm136d_dim`: every row lies in the span of two independent sequences, and the rows `ℓ = 1, 2` are independent)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
@@ -2243,8 +2272,8 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/K141T136d.lean",
-     "line": 173,
-     "scope": "**Theorem 136** (v141), all four parts, for `k = 4` and `ℓ = 1, …, 4`: (a) summability and grouping of the rule; (b) the coefficients `T_ℓ[s, κ]` as functions of `s` (the table `kf_gab`); (c) the collapse `R_{4,ℓ} = Σ_j Λ_{ℓ,j}𝔏_j`; (d) the two minors are `±1 + O(Q)`."
+     "line": 330,
+     "scope": "**Theorem 136** (v141), all four parts, for `k = 4` and `ℓ = 1, …, 4`: (a) summability and grouping of the rule; (b) the coefficients `T_ℓ[s, κ]` as functions of `s` (the table `kf_gab`); (c) the collapse `R_{4,ℓ} = Σ_j Λ_{ℓ,j}𝔏_j`, and equivalently `R_{4,ℓ} = Σ_κ h_κ(ℓ)u_{−κ}` (`kf_thm136c_h`); (d) the two minors are `±1 + O(Q)`, and for each parity of `κ` the vectors `(h_κ(ℓ))_κ` span a space of dimension exactly `2` (`kf_thm136d_dim`: every row lies in the span of two independent sequences, and the rows `ℓ = 1, 2` are independent)."
     }
    ]
   },
@@ -2953,16 +2982,18 @@
    "v": 147,
    "kind": "Observation",
    "label": "M33",
-   "status": "proved",
-   "parts": {},
+   "status": "partial",
+   "parts": {
+    "integer coefficients in s; only powers of Q = s² not stated": "proved"
+   },
    "decls": [
     {
-     "name": "MockTheta.V152.observationM33",
-     "part": null,
+     "name": "MockTheta.V152.kf_observationM33",
+     "part": "integer coefficients in s; only powers of Q = s² not stated",
      "status": "proved",
-     "file": "lean/MockTheta/K145Misc.lean",
-     "line": 136,
-     "scope": "**Observation M33** (v147): `u′_{−κ} = Q^{κ/2}·CT[½Θ(z)E(z)S(z)H_κ(z)] = 2u_{−κ} + π_κ` for every `κ`, with `π₂ = 3Q²`, `π₃ = 5Q³ + 2Q⁴`, `π₄ = 7Q⁴ + 3Q⁵ + 5Q⁶`; in particular `CT[½ΘES] = −2P₁`."
+     "file": "lean/MockTheta/K147M33.lean",
+     "line": 157,
+     "scope": "**Observation M33** (v147), all of it: `u′_{−κ} = Q^{κ/2}·CT[½Θ(z)E(z)S(z)H_κ(z)]` is a power series with integer coefficients and `u′_{−κ} = 2u_{−κ} + π_κ` for every `κ`, with `π_κ` given by the recurrence; `π₂ = 3Q²`, `π₃ = 5Q³ + 2Q⁴`, `π₄ = 7Q⁴ + 3Q⁵ + 5Q⁶`; `π_κ(1) = 2^κ − 1`; in particular `CT[½ΘES] = 2u₀ = −2P₁` and `s·CT[½ΘES·(z + z⁻¹)] = 2u₋₁ + Q = −2Q·P₃ + Q`."
     }
    ]
   },
@@ -3096,28 +3127,28 @@
    },
    "decls": [
     {
-     "name": "MockTheta.V152.observationM34_a",
+     "name": "MockTheta.V152.kf_M34_a",
      "part": "a",
      "status": "proved",
-     "file": "lean/MockTheta/K145Misc.lean",
-     "line": 122,
-     "scope": "**Observation M34 (a)** (v148): for every `κ ≥ 0`, `u_{−κ} = −½·Q^{κ/2}·CT[Θ(z)·E(z)·H_κ(z)·L(sz)]`."
+     "file": "lean/MockTheta/K148M34.lean",
+     "line": 85,
+     "scope": "**Observation M34 (a)**, both forms: `u_{−κ} = −½·Q^{κ/2}·CT[ΘEH_κL(sz)] = ¼·Q^{κ/2}·CT[ΘEH_κg]` with `g = −(L(sz) + L(s/z))`; the two are equal since `Θ, E, H_κ` are symmetric under `z ↦ 1/z`."
     },
     {
-     "name": "MockTheta.V152.observationM34_b",
+     "name": "MockTheta.V152.kf_M34_b",
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/K148M34.lean",
-     "line": 33,
-     "scope": "**Observation M34 (b)** (v148): `Π(z) = E(z)·(S(z) + L(sz) + L(s/z))`, where `Π(z) = Σ_κ H_κ(z)·Q^{−κ/2}π_κ/(Q)_κ`."
+     "line": 131,
+     "scope": "**Observation M34 (b)** (v148): `Π(z) = E(z)·(S(z) + L(sz) + L(s/z)) = E(z)·(S(z) − g(z))` (so the coefficient of `z^r` in `S − Π/E` is that of `g`), and the coefficients `g_r` of `g`."
     },
     {
      "name": "MockTheta.V152.observationM34",
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/K148M34.lean",
-     "line": 43,
-     "scope": "**Observation M34** (v148), (a) and (b): `observationM34_a` and `observationM34_b`."
+     "line": 146,
+     "scope": "**Observation M34** (v148), (a) and (b): (a) both forms of `u_{−κ}`, with `L(sz)` and with `g = −(L(sz) + L(s/z))`; (b) `Π(z) = E(z)·(S(z) + L(sz) + L(s/z)) = E(z)·(S(z) − g(z))`, and the coefficients `g_r` of `g`."
     }
    ]
   },
@@ -5080,10 +5111,11 @@
    "v": 197,
    "kind": "Corollary",
    "label": "58",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
-    "b": "proved"
+    "b": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -5091,7 +5123,7 @@
      "part": "a",
      "status": "proved",
      "file": "lean/MockTheta/BlrCor58.lean",
-     "line": 161,
+     "line": 162,
      "scope": "**Corollary 58** (v197), parts (a) and (b): `A′₀ = 𝔖₀`, `A′₋₁ = 𝔖₁ − 1` and every lattice value `u_j` is `𝔞_j𝔖₀ + 𝔟_j𝔖₁ + 𝔠_j` with Laurent polynomials in `Q` from the three-term relation; `P₁ = −½𝔖₀`, `P₃ = ½ − ½𝔖₁`."
     },
     {
@@ -5099,8 +5131,24 @@
      "part": "b",
      "status": "proved",
      "file": "lean/MockTheta/BlrCor58.lean",
-     "line": 161,
+     "line": 162,
      "scope": "**Corollary 58** (v197), parts (a) and (b): `A′₀ = 𝔖₀`, `A′₋₁ = 𝔖₁ − 1` and every lattice value `u_j` is `𝔞_j𝔖₀ + 𝔟_j𝔖₁ + 𝔠_j` with Laurent polynomials in `Q` from the three-term relation; `P₁ = −½𝔖₀`, `P₃ = ½ − ½𝔖₁`."
+    },
+    {
+     "name": "MockTheta.V152.corollary58_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/K197C58.lean",
+     "line": 244,
+     "scope": "**Corollary 58 (c)** (v197): every negative cone sum `𝒩⁻_{(2k+1,β)}`, `𝒩⁻_{(3,β)}`, `𝒩⁻_{(1,β)}` of the first family is `𝔞𝔖₀ + 𝔟𝔖₁ + 𝔠`, with `𝔞, 𝔟, 𝔠` multiple sums of Gaussian binomials: the rules of `F₁`, `A₃`, `F₃` taken with the lattice values `u^a, u^b, u^c` in place of `u` (`𝒩⁻_{(2k+1,β)} = −rule(F₁)`, `𝒩⁻_{(3,β)} = rule(A₃)`, `𝒩⁻_{(1,β)} = rule(F₃)`)."
+    },
+    {
+     "name": "MockTheta.V152.corollary58_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K197C58.lean",
+     "line": 271,
+     "scope": "**Corollary 58** (v197), (a), (b) and (c): `A′₀ = 𝔖₀`, `A′₋₁ = 𝔖₁ − 1` and every `A′_j` (so every lattice value) is `a_j𝔖₀ + b_j𝔖₁ + c_j`; `P₁ = −½𝔖₀`, `P₃ = ½ − ½𝔖₁`; every negative cone sum `𝒩⁻_{(2k+1,β)}`, `𝒩⁻_{(3,β)}`, `𝒩⁻_{(1,β)}` is `𝔞𝔖₀ + 𝔟𝔖₁ + 𝔠`."
     }
    ]
   },
