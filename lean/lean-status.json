@@ -1366,18 +1366,97 @@
    ]
   },
   {
+   "id": "Observation M27",
+   "v": 136,
+   "kind": "Observation",
+   "label": "M27",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.K4.kf_theorem135",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K140T135.lean",
+     "line": 307,
+     "scope": "**Theorem 135** (v140): for `k = 4`, every `ℓ` and all `s, κ ≥ 0`, `(−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] = Q^F·P^{(χ₁,χ₂)}_{M,κ}` with `M = (s + κ − χ)/2` when `s + κ − χ` is even and non-negative, and `T_ℓ[s, κ] = 0` otherwise."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
+   "id": "Corollary 15",
+   "v": 137,
+   "kind": "Corollary",
+   "label": "15",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.K4.kf_cor15",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K140C17.lean",
+     "line": 211,
+     "scope": "**Corollary 15** (v137): `T₁[2m, 2i] = A_m·w_i + B_m·w′_i` for all `i, m ≥ 0`, with `A_m = Q^{m²}(2C_m − D_m)/(Q)_{2m}`, `B_m = Q^{m²−1}(Q)₂(D_m − C_m)/(Q)_{2m}`, `C_m = K(0, m)`, `D_m = K(1, m)`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P109",
    "v": 137,
    "kind": "Lemma",
    "label": "P109",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a, coefficientwise": "proved",
     "b": "proved",
+    "c": "proved",
     "c, truncated": "proved",
+    "d": "proved",
     "d, truncated": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.K4.kf_lemmaP109a_sum",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K137Series.lean",
+     "line": 113,
+     "scope": "**Lemma P109 (a)** (v137): `Σ_i zⁱ·K(i, m) = F_m/(1 − z)` and `Σ_i zⁱ·J(i, m) = H_m/(1 − z)`, with `F_m/(1 − z) = Σ_{d≥0} Q^{(2m+1)d}wᵐR_d/((Qw; Q)_{2d}(1 − z))` and `H_m/(1 − z)` likewise (`S_d`, `Q^{(2m+2)d}`) as `X`-adically convergent sums."
+    },
+    {
+     "name": "MockTheta.K4.kf_lemmaP109c_sum",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/K137Series.lean",
+     "line": 133,
+     "scope": "**Lemma P109 (c)** (v137), for the sums: the system in `m`, `Q·F_m − (1 + Q)F_{m+1} + F_{m+2} = wᵐ(Q − w)(1 − w) + Q^{2m+2}(F_m − H_m)` and `Q·H_m − (1 + Q)H_{m+1} + H_{m+2} = Q^{2m+3}(H_m − Q·F_{m+1})`, all divided by `1 − z`."
+    },
+    {
+     "name": "MockTheta.K4.kf_lemmaP109d_sum",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/K137Series.lean",
+     "line": 169,
+     "scope": "**Lemma P109 (d)** (v137), for the sums: (A) `F₁ = F₀ − H₀ − (1 − w)` and (B) `H₁ = (1 + Q)H₀ − Q²F₀`, all divided by `1 − z`."
+    },
+    {
+     "name": "MockTheta.K4.kf_lemmaP109",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K137Series.lean",
+     "line": 197,
+     "scope": "**Lemma P109** (v137), all four parts: (a) the generating functions `F_m/(1 − z)`, `H_m/(1 − z)` as sums over `d` with the coefficients `K(i, m)`, `J(i, m)`; (b) the polynomials `R_d`, `S_d` and the recurrence (R); (c) the system in `m`; (d) the initial relations (A), (B)."
+    },
     {
      "name": "MockTheta.K4.kf_lemmaP109a",
      "part": "a, coefficientwise",
@@ -1410,12 +1489,6 @@
      "line": 382,
      "scope": "**Lemma P109 (d)**, truncated: `F₀ − F₁ − H₀ − (1 − w)` and `H₁ − (1 + Q)H₀ + Q²F₀`, summed over `d < D + 1` and divided by `1 − z`, are boundary terms `G_A`, `G_B` whose coefficients of `zᴺ` vanish for `N < D`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
@@ -1538,18 +1611,71 @@
    ]
   },
   {
+   "id": "Corollary 16",
+   "v": 138,
+   "kind": "Corollary",
+   "label": "16",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.K4.kf_cor16",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K140C17.lean",
+     "line": 266,
+     "scope": "**Corollary 16** (v138): `T₁[2m+1, 2i+1] = A°_m·v_i + B°_m·v′_i` for all `i, m ≥ 0`, with `A°_m = Q^{m²+m}(Q)₁·A_m/(Q)_{2m+1}`, `B°_m = Q^{m²+m−2}(Q)₃·B_m/(Q)_{2m+1}`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P111",
    "v": 138,
    "kind": "Lemma",
    "label": "P111",
-   "status": "partial",
+   "status": "proved",
    "parts": {
+    "a": "proved",
     "a, coefficientwise": "proved",
+    "b": "proved",
     "b, truncated": "proved",
     "c": "proved",
+    "d": "proved",
     "d, truncated": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.K4.kf_lemmaP111a_sum",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K137Series.lean",
+     "line": 230,
+     "scope": "**Lemma P111 (a)** (v138): `Σ_i zⁱ·K°(i, m) = ℱ_m/(1 − z)` and `Σ_i zⁱ·J°(i, m) = ℋ_m/(1 − z)`, with `ℱ_m/(1 − z) = Σ_{d≥0} Q^{(2m+2)d}w^{m+1}R_d/((Qw; Q)_{2d}(1 − z))` and `ℋ_m/(1 − z)` likewise (`S_d`, `Q^{(2m+3)d}`) as `X`-adically convergent sums."
+    },
+    {
+     "name": "MockTheta.K4.kf_lemmaP111b_sum",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/K137Series.lean",
+     "line": 250,
+     "scope": "**Lemma P111 (b)** (v138), for the sums: the system in `m`, `Q·ℱ_m − (1 + Q)ℱ_{m+1} + ℱ_{m+2} = w^{m+1}(Q − w)(1 − w) + Q^{2m+3}(ℱ_m − ℋ_m)` and `Q·ℋ_m − (1 + Q)ℋ_{m+1} + ℋ_{m+2} = Q^{2m+5}(ℋ_m − Q·ℱ_{m+1})`, all divided by `1 − z`."
+    },
+    {
+     "name": "MockTheta.K4.kf_lemmaP111d_sum",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/K137Series.lean",
+     "line": 331,
+     "scope": "**Lemma P111 (d)** (v138): the two initial relations (A°) `Q·ℋ₀ = (1 + Q − Q²)ℱ₀ − ℱ₁ + (w − 1)(w + Q² − Q)` and (B°) `Q·ℋ₁ = (1 + Q − Q⁴)ℱ₀ − (1 + Q²)ℱ₁ + (w − 1)((1 + Q²)w + Q² − Q)`, all divided by `1 − z`."
+    },
+    {
+     "name": "MockTheta.K4.kf_lemmaP111",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K137Series.lean",
+     "line": 366,
+     "scope": "**Lemma P111** (v138), all four parts: (a) the generating functions `ℱ_m/(1 − z)`, `ℋ_m/(1 − z)` as sums over `d` with the coefficients `K°(i, m)`, `J°(i, m)`; (b) the system in `m`; (c) the certificate `T_{d+1} = G_{d+2} − G_{d+1}`; (d) the initial relations (A°), (B°)."
+    },
     {
      "name": "MockTheta.K4.kf_certO_step",
      "part": "c",
@@ -1582,12 +1708,6 @@
      "line": 417,
      "scope": "**Lemma P111 (b)**, truncated: with `ℱ_m`, `ℋ_m` summed over `d < D + 1` on the left and over `d < D` on the right (all divided by `1 − z`), `Q·ℱ_m − (1 + Q)ℱ_{m+1} + ℱ_{m+2} = w^{m+1}(Q − w)(1 − w) + Q^{2m+3}(ℱ_m − ℋ_m)` and `Q·ℋ_m − (1 + Q)ℋ_{m+1} + ℋ_{m+2} = Q^{2m+4}(ℋ_m − Q·ℱ_{m+1})`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
@@ -1646,17 +1766,43 @@
    ]
   },
   {
+   "id": "Corollary 17",
+   "v": 139,
+   "kind": "Corollary",
+   "label": "17",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.K4.kf_cor17",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K140C17.lean",
+     "line": 339,
+     "scope": "**Corollary 17** (v139): for `k = 4`, every `ℓ = 1, …, 4` and every `s ≥ 0` there are `A, B, A°, B°`, free of `i`, with `T_ℓ[s, 2i] = A·w_i + B·w′_i` and `T_ℓ[s, 2i+1] = A°·v_i + B°·v′_i` for all `i ≥ 0`. These are parts (b) and (c) of Observation M27 of v136 (the spanning; that the rank is exactly 2 is Theorems 131 (c), 132 (c))."
+    }
+   ]
+  },
+  {
    "id": "Lemma P112",
    "v": 139,
    "kind": "Lemma",
    "label": "P112",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "J° identity": "proved",
     "generating function, coefficientwise": "proved",
     "series relation, coefficientwise": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.K4.kf_lemmaP112_whole",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K137Series.lean",
+     "line": 403,
+     "scope": "**Lemma P112** (v139), the whole statement: with `ℋ₋₁ = Σ_{d≥0} Q^d·S_d/(Qw; Q)_{2d}`, `Σ_{i≥0} zⁱ·J°(i, −1) = ℋ₋₁/(1 − z)`, `ℋ₋₁ − ℋ₀ = Q·ℱ₀ + Q(1 − w)`, and hence `J°(i, −1) = J°(i, 0) + Q·U_i` for all `i ≥ 0`."
+    },
     {
      "name": "MockTheta.K4.kf_P112_gen",
      "part": "generating function, coefficientwise",
@@ -1776,6 +1922,143 @@
    ]
   },
   {
+   "id": "Theorem 135",
+   "v": 140,
+   "kind": "Theorem",
+   "label": "135",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.K4.kf_theorem135",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K140T135.lean",
+     "line": 307,
+     "scope": "**Theorem 135** (v140): for `k = 4`, every `ℓ` and all `s, κ ≥ 0`, `(−1)ˢ(Q)_s(Q)_κ·T_ℓ[s, κ] = Q^F·P^{(χ₁,χ₂)}_{M,κ}` with `M = (s + κ − χ)/2` when `s + κ − χ` is even and non-negative, and `T_ℓ[s, κ] = 0` otherwise."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P113",
+   "v": 141,
+   "kind": "Lemma",
+   "label": "P113",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.K4.kf_lemmaP113a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K141P113.lean",
+     "line": 210,
+     "scope": "**Lemma P113 (a)** (v141): with `(g, α, β)` of the table of Theorem 136 (b) (`kf_gab`), `ord(q^g·α)` and `ord(q^g·β)` are at least `s²/4 − s − 5`, for `ℓ = 1, …, 4` and all `s ≥ 0`."
+    },
+    {
+     "name": "MockTheta.K4.kf_lemmaP113b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/K141P113.lean",
+     "line": 269,
+     "scope": "**Lemma P113 (b)** (v141), the orders of the weights: `ord(q^{i²−i}K(i, 0)), ord(q^{i²−i}K(i, 1)) ≥ i²/3 − i` and `ord(q^{i²}U_i), ord(q^{i²}V_i) ≥ i²/3 − 2i/3 − 1/6` (`U_i = K°(i, 0)`, `V_i = K°(i, 1)`)."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "id": "Observation M28",
+   "v": 141,
+   "kind": "Observation",
+   "label": "M28",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.K4.kf_theorem138",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K142T138.lean",
+     "line": 48,
+     "scope": "**Theorem 138** (v142): `(q)∞·Λ_{ℓ,j} = η_{ℓ,j}·N(ρ_j, 2ℓ)` for `ℓ, j = 1, …, 4`. This is Observation M28 (a) of v141."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
+   "id": "Theorem 136",
+   "v": 141,
+   "kind": "Theorem",
+   "label": "136",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "b, even κ": "proved",
+    "b, odd κ": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.K4.kf_thm136b_even",
+     "part": "b, even κ",
+     "status": "proved",
+     "file": "lean/MockTheta/K141T136.lean",
+     "line": 88,
+     "scope": "**Theorem 136 (b)** (v141), even `κ = 2i`: with `(g, α, β)` of the table (`kf_gab`), `T_ℓ[s, 2i] = (−1)ˢ(Q^g/(Q)_s)·Q^{i²−i}(α·K(i, 0) + β·J(i, 0))/(Q)_{2i}` for `s` in the column \"even κ\" (`s + ℓ` odd), and `T_ℓ[s, 2i] = 0` otherwise."
+    },
+    {
+     "name": "MockTheta.K4.kf_thm136b_odd",
+     "part": "b, odd κ",
+     "status": "proved",
+     "file": "lean/MockTheta/K141T136.lean",
+     "line": 179,
+     "scope": "**Theorem 136 (b)** (v141), odd `κ = 2i+1`: with `(g, α, β)` of the table (`kf_gab`), `T_ℓ[s, 2i+1] = (−1)ˢ(Q^g/(Q)_s)·Q^{i²}(α·U_i + β·V_i)/(Q)_{2i+1}` for `s` in the column \"odd κ\" (`s + ℓ` even), and `T_ℓ[s, 2i+1] = 0` otherwise."
+    },
+    {
+     "name": "MockTheta.K4.kf_thm136b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/K141T136.lean",
+     "line": 269,
+     "scope": "**Theorem 136 (b)** (v141): both columns (`kf_thm136b_even`, `kf_thm136b_odd`)."
+    },
+    {
+     "name": "MockTheta.K4.kf_thm136a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K141T136.lean",
+     "line": 300,
+     "scope": "**Theorem 136 (a)** (v141): for `k = 4`, the exponent of every term of the rule for `F₁(4, ℓ)` is `≤ 0` in `s` (`E ≥ 0` in `Q`), the terms form a summable family, and `R_{4,ℓ} = Σ_{s,κ≥0} T_ℓ[s, κ]·u_{−κ}` as a sum over `ℕ × ℕ`."
+    },
+    {
+     "name": "MockTheta.K4.kf_thm136c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/K141T136.lean",
+     "line": 418,
+     "scope": "**Theorem 136 (c)** (v141), the collapse: for `k = 4` and `ℓ = 1, …, 4` the sixteen series `Λ_{ℓ,j}` and the four lattice sums `𝔏_j` converge, and `R_{4,ℓ} = Λ_{ℓ,1}𝔏₁ + Λ_{ℓ,2}𝔏₂ + Λ_{ℓ,3}𝔏₃ + Λ_{ℓ,4}𝔏₄`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
    "id": "Corollary 18",
    "v": 142,
    "kind": "Corollary",
@@ -1867,14 +2150,33 @@
    ]
   },
   {
+   "id": "Lemma P115",
+   "v": 142,
+   "kind": "Lemma",
+   "label": "P115",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.K4.kf_lemmaP115",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K142P115.lean",
+     "line": 306,
+     "scope": "**Lemma P115** (v142), divided by `q^{(r−s)²/4}`: for every base `q` and all integers `r, s`, `Σ_{L≥0, L≡r−s mod 2} q^{(L²−(r−s)²)/4}·X_L(r, s)/(q)_L = N(s, 2r)/(q)∞`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 137",
    "v": 142,
    "kind": "Theorem",
    "label": "137",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
+    "c": "proved",
     "d": "proved"
    },
    "decls": [
@@ -1901,6 +2203,14 @@
      "file": "lean/MockTheta/K142T137.lean",
      "line": 548,
      "scope": "**Theorem 137 (b)**: for all `m ≥ 0` and `n ≥ −1` (`n' = n + 1 ≥ 0`), with `kf_xs Q σ r s m = X_{2m+σ}(r, s)`: `g_m = X_{2m+1}(2, 1)`, `h_m = −Q⁻¹·X_{2m+1}(2, 3)`, `g°_m + (1 + Q)h°_m = X_{2m}(2, 2)`, `h°_m = Q⁻¹·X_{2m}(2, 4)`, and the formulas for `G_n`, `H_n`, `G°_n + (1 + Q)H°_n`, `H°_n` (each in all its forms). Over a field `K` with `Q ≠ 0`; the sequences are those of Theorems 133 (b) and 134 (b)"
+    },
+    {
+     "name": "MockTheta.K4.kf_thm137c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/K142T137c.lean",
+     "line": 87,
+     "scope": "**Theorem 137 (c)** (v142): for `ℓ, j = 1, …, 4` and every `s ≥ 0`, `(−1)ˢ·Q^g·coef_{ℓ,j}(s) = η_{ℓ,j}·Q^{(s²−(ℓ−ρ_j)²)/4}·X_s(ℓ, ρ_j)` when `s ≡ ℓ − ρ_j mod 2`, that is for `s` in the column of `j`, and both sides vanish otherwise."
     }
    ],
    "parts_stated": [
@@ -1908,6 +2218,24 @@
     "b",
     "c",
     "d"
+   ]
+  },
+  {
+   "id": "Theorem 138",
+   "v": 142,
+   "kind": "Theorem",
+   "label": "138",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.K4.kf_theorem138",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K142T138.lean",
+     "line": 48,
+     "scope": "**Theorem 138** (v142): `(q)∞·Λ_{ℓ,j} = η_{ℓ,j}·N(ρ_j, 2ℓ)` for `ℓ, j = 1, …, 4`. This is Observation M28 (a) of v141."
+    }
    ]
   },
   {
