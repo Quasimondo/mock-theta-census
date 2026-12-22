@@ -89,8 +89,20 @@ So for these numerators the volume rule holds at every z ≠ 1 on the unit circl
 
 Check 5 (floating point, only a sanity test): the minimum of |𝒲_{[h]}| on 20000 points of the circle is 0.075, 0.21, 0.024, 0.054 for h = 15, 21, 45, 105.
 
+## 3a. Another form of the statement, and why two failures at once are unlikely (added 22 Dec, after Mario's question "What about odd h?")
+
+**Lemma P355 (proved).** Let Q = p², again a primitive h-th root of unity, and G_d(x; Q) := Σ_{m=0}^{d} Q^{m²}·x^m/(Q; Q)_m, the Rogers–Ramanujan series in x cut off at m = d = (h − 1)/2. Then
+
+  𝒲_{[h]}(T; p) = (Q; Q)_d·T^d·G_d(p/T; Q).
+
+So the statement "𝒲_{[h]} has no zero on |T| = 1" is the same as: **the cut-off Rogers–Ramanujan sum Σ_{m ≤ (h−1)/2} Q^{m²}x^m/(Q; Q)_m has no zero on |x| = 1, for every primitive h-th root of unity Q, h odd.**
+
+Proof. Q^{(h+1)/2} = p^{h+1} = p, so p^{2j+1} = Q^{j+d+1} and (p; p²)ₙ = Π_{i=d+1}^{d+n}(1 − Q^i). With 1 − Q^i = −Q^{i−h}·(1 − Q^{h−i}) and h − i running from d down to d + 1 − n: (p; p²)ₙ = (−1)ⁿ·Q^{−nd+n(n−1)/2}·(Q; Q)_d/(Q; Q)_{d−n}. Hence c_n = Q^{n(n−d)}·(Q; Q)_d/(Q; Q)_{d−n}. Put m = d − n: n(n − d) = m(m − d) = m² − md and Q^{−d} = p^{1−h} = p, so c_n·Tⁿ = (Q; Q)_d·T^d·Q^{m²}(p/T)^m/(Q; Q)_m. ∎ (Checked in floating point for h = 5, 9, 15, 21: differences below 10⁻¹².)
+
+**Observation M106 (computed, with a one-line proof of its consequence).** Of the 14 pairs (r, ℓ) with ℓ·r ≤ 9999 at which the criterion fails, 13 have ℓ ≡ ±1 (mod r); the exception is (57, 7), where 7 has order 3 modulo 57. The primes found in N_r for r ≤ 15 are of the same kind (29 ≡ −1 mod 5; 338687 ≡ −1 mod 7; 512009 ≡ −1, 939349 ≡ 1 mod 9; 19997 ≡ −1 mod 11; 419 ≡ −1 mod 15), next to 2 | N₇, where 2 has order 3. This is what one expects if R_r behaves like a random integer of the real subfield of ℚ(ρ): a prime ℓ divides its norm with a chance of about 1/ℓ for each prime ideal of degree one. *Consequence (proved):* for h = ℓ₁^a·ℓ₂^b the two conditions ℓ₁ ≡ ±1 (mod ℓ₂^b) and ℓ₂ ≡ ±1 (mod ℓ₁^a) cannot hold together (they give ℓ₁ ≥ ℓ₂ − 1 and ℓ₂ ≥ ℓ₁ − 1, and two odd primes do not differ by 1). So a number with two prime factors can escape Theorem 293 only through a failure of the rare second kind. This is a reason to expect that the criterion always works; it is not a proof.
+
 ## 4. Open
 
-1. All odd h. Theorem 293 needs, for one prime ℓ of h, that ℓ ∤ N_r for the cofactor r. For h with two prime factors, h = ℓ₁^a·ℓ₂^b, this could fail only if ℓ₁ | N_{ℓ₂^b} and ℓ₂ | N_{ℓ₁^a} at the same time; no such pair exists below 10⁴. Whether one exists at all is not known. A proof for all h would need a second argument for such pairs, for example one that uses both primes, or the size of the roots.
+1. All odd h. Theorem 293 needs, for one prime ℓ of h, that ℓ ∤ N_r for the cofactor r. For h with two prime factors, h = ℓ₁^a·ℓ₂^b, this could fail only if ℓ₁ | N_{ℓ₂^b} and ℓ₂ | N_{ℓ₁^a} at the same time; no such pair exists below 10⁴. Whether one exists at all is not known. A proof for all h would need a second argument for such pairs, for example one that uses both primes, or the size of the roots. What was tried on 22 Dec and did not give a proof: an argument from sizes (the roots come within 6·10⁻⁴ of the circle, so there is no margin); a closed form for R_r (R₃ = −2, but N₅ = 29² shows no pattern); induction over the prime factors (the reduction gives a common root in characteristic ℓ only, not in characteristic 0). The form of Lemma P355 is the one to show to a number theorist or to look for in the literature.
 2. N_r ≠ 0 for every r (it is the statement itself, for r, in the stronger form "no pair of reciprocal roots"); known for r ≤ 9999 only through Corollary 125 (4), which certifies the weaker statement for each h and the stronger one for the cofactors that pass.
 3. The size of m_h, the minimum of |𝒲_{[h]}| on the circle (it enters the constant of Corollary 126): 0.73 for h = 3; the roots come as close as 6·10⁻⁴ to the circle at h = 25 (v260).
