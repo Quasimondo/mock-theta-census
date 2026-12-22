@@ -6265,15 +6265,17 @@
    "v": 238,
    "kind": "Corollary",
    "label": "103",
-   "status": "proved",
-   "parts": {},
+   "status": "partial",
+   "parts": {
+    "limits; modularity of M^± cited, not formalised": "proved"
+   },
    "decls": [
     {
      "name": "MockTheta.G3.corollary103",
-     "part": null,
+     "part": "limits; modularity of M^± cited, not formalised",
      "status": "proved",
      "file": "lean/MockTheta/G3Radial.lean",
-     "line": 631,
+     "line": 666,
      "scope": "**v238 Corollary 103**: given the cited results of Jang–Löbrich, for every `a, b, A, B` as in Theorem 251 and every cusp `h/k` with `α = {k′(a/b + Ah/k)} ∉ {1/6, 5/6}` there is `M ∈ {0, M⁺, M⁻}` (a fixed set of three functions of `q`, independent of `h, k`) with `g₃(ζ_b^a q^A, q^B) − M(q) → F_{k′}^{Sch}(X₀; Q₀)` (`g3_corollary103`), and the limit is `G_{k′}(X₀; Q₀)` when moreover `α ≠ 1/2` (`g3_corollary103_G`)."
     }
    ]
@@ -6464,8 +6466,8 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/G3Radial.lean",
-     "line": 447,
-     "scope": "**v238 Theorem 251**, with the identification of the limit (4.8): under the assumptions of `g3_theorem251`, `g₃(ζ_b^a q^A, q^B) − M^ε(q) → G_{k′}(X₀; Q₀)` as `t → 0⁺`, and `G_{k′}(X₀; Q₀) = F_{k′}^{tail}(X₀; Q₀) = F_{k′}^{Sch}(X₀; Q₀)`, and `= F_{k′}^{fwd}(X₀; Q₀)` when `α ≠ 0`."
+     "line": 507,
+     "scope": "**v238 Theorem 251**, whole: the limit (4.8) with the identification of `G_{k′} = F^{tail} = F^{Sch} = F^{fwd}` (`theorem251_main`) and, for `3 ∣ k′`, the corrected naive formula (3.1) as the limit (`theorem251_3k`)."
     }
    ]
   },
