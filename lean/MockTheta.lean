@@ -308,3 +308,4 @@ public import MockTheta.K147M33
 public import MockTheta.G3FermatDeriv
 public import MockTheta.K149C25
 public import MockTheta.K148C24b
+public import MockTheta.V92T94b
