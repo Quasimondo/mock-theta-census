@@ -63,7 +63,8 @@ particular `2P₁ = Σ_{a,b≥0} Q^{ab+n/2}·θ_n` and
 Scope: in `K[z, z⁻¹][[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`; `u_{−κ}` is `uK κ` (cone sums and
 three-term relation), `θ_N` is `θN` (Lemma P123), `[κ; m]` is `qChoose` at `Q`; the inner double
 sum over `(a, b) ∈ ℕ × ℕ` is a `HasSum` whose value is named `CT[ΘE·z^{κ−2m}·L(sz)]`. The two
-special cases are Lemma P130 (`lemmaP130`). Part (ii) (the dual sequence) is not formalised.
+special cases are Lemma P130 (`lemmaP130`). Part (ii) (the dual sequence) is `corollary24_ii`
+in `K148C24b.lean`.
 
 [formalises: v148 Corollary 24 (i)] -/
 theorem corollary24_i (h2 : (2 : K) ≠ 0) (κ : ℕ) :
