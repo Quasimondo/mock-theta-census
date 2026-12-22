@@ -8017,10 +8017,12 @@
    "v": 242,
    "kind": "Lemma",
    "label": "P326",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
-    "b, identities (1.1)": "proved"
+    "b": "proved",
+    "b, identities (1.1)": "proved",
+    "b, identity (1.2)": "proved"
    },
    "decls": [
     {
@@ -8032,6 +8034,30 @@
      "scope": "**v242 Lemma P326 (a)**, the Fermat-curve product identity: for `m ≥ 1`, a primitive `m`-th root of unity `q₀` and `(x₁, x₂) ∈ (ℂ^×)²` with `(1 − x₁^m)(1 − x₂^m) = 1`, `T_m(x₁, x₂)^m P_m(x₁, x₂) = C_m(q₀) x₁^{m(m−3)/2} x₂^{m(m+1)/2}` with `C_m(q₀) = (−1)^{m(m+1)/2} q₀^{m(m+1)(2m+1)/6} Π_{i=1}^{m−1} (1 − q₀^i)^i`, and `|C_m(q₀)| = m^{m/2}`."
     },
     {
+     "name": "MockTheta.G3.lemmaP326_b_12",
+     "part": "b, identity (1.2)",
+     "status": "proved",
+     "file": "lean/MockTheta/G3FermatDeriv.lean",
+     "line": 684,
+     "scope": "**Identity (1.2).** Let `X₀^m = 1/2 + σ i√3/2` (`σ = ±1`), so `Δ_m(X₀, X₀^{−1}) = 1`. The Laurent expansion `G_m(X₀e^u; q₀) = R/u + C₀ + o(1)` (`u → 0`, `u ≠ 0`) exists, and for every such `R, C₀`, every `A ∈ ℤ` and `B ∈ ℤ_{>0}`, identity (1.2) holds, with `Y d/dY (S_fwd + S_tail)|_{Y=1}` written as `deriv … 1`."
+    },
+    {
+     "name": "MockTheta.G3.lemmaP326_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/G3FermatDeriv.lean",
+     "line": 707,
+     "scope": "**Lemma P326 (b)**: the identities (1.1) for every `Y ≠ 0` (the first one where `Δ_m(X₀Y, X₀^{−1}Y) ≠ 0`), `Δ_m(X₀, X₀^{−1}) = 1`, and (1.2)."
+    },
+    {
+     "name": "MockTheta.G3.lemmaP326",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/G3FermatDeriv.lean",
+     "line": 733,
+     "scope": "**Lemma P326**: (a) and (b)."
+    },
+    {
      "name": "MockTheta.G3.lemmaP326_b_11",
      "part": "b, identities (1.1)",
      "status": "proved",
@@ -8039,10 +8065,6 @@
      "line": 95,
      "scope": "**v242 Lemma P326 (b)**, the identities (1.1): for a primitive `m`-th root of unity `q₀` and nonzero `X₀, Y` with `Δ_m(X₀Y, X₀^{−1}Y) ≠ 0`, `S_fwd(Y) = Y^{−1} T_m(X₀Y^{−1}, X₀^{−1}Y^{−1}) / Δ_m(X₀Y^{−1}, X₀^{−1}Y^{−1})`, and for all nonzero `X₀, Y`, `S_tail(Y) = (1 − Δ_m(X₀Y, X₀^{−1}Y))/X₀ − Y T_m(X₀Y, X₀^{−1}Y)`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b"
    ]
   },
   {
