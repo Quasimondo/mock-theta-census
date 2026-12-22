@@ -1626,6 +1626,43 @@
    ]
   },
   {
+   "id": "Lemma P97",
+   "v": 116,
+   "kind": "Lemma",
+   "label": "P97",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V116.lemmaP97_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/V116P97.lean",
+     "line": 81,
+     "scope": "Lemma P97 (i): `a_n(−p₀) = ½·Σ_{σ=±1} (1 − σi(−1)ⁿ)·W(σi·p₀^{n+1})` for every `n ∈ ℤ`."
+    },
+    {
+     "name": "MockTheta.V116.lemmaP97_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/V116P97.lean",
+     "line": 123,
+     "scope": "Lemma P97 (ii): `G(ε) = Σ_{r≥0} ε^r c_r a_{−r−1}`, `c_r = p^{r²+r}/(p³; p²)_r`; at `p = −p₀`, `c_r = p₀^{r²+r}/(−p₀³; Q)_r`, which tends to `2^{−r}` as `p₀ → 1`."
+    },
+    {
+     "name": "MockTheta.V116.lemmaP97",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V116P97.lean",
+     "line": 154,
+     "scope": "Lemma P97, (i) and (ii)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P104",
    "v": 128,
    "kind": "Lemma",
