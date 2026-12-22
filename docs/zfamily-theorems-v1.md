@@ -298,7 +298,7 @@ See `docs/referee-questions-v1.md` §7.
 
 - **Odd X for z ≠ −1.** By the census (README item 10) F(z) then grows only when z^X is close to 1. The dual nome tends to −1 there, and 𝒲(T) needs the treatment of v21 with the extra variable T.
 - **Other roots of unity e^{2πih/k}, h ≠ 1, and the interior of the disk at an angle for z ≠ −1.**
-- **The trivial sector for a ≠ ½:** the asymptotic expansion of P·J(a/b) (expected to start with 1/(1 − 2z)) and its Borel summability, as in v13–v17 for a = ½.
+- **The trivial sector for a ≠ ½:** the asymptotic expansion of P·J(a/b) (expected to start with 1/(1 − 2z)) and its Borel summability, as in v13–v17 for a = ½. *(22 Dec 2026: the leading term is proved at real x = 1/X for 0 < a < log 2/(2π), uniformly down to a = 0 after the decaying saddle is taken out: i·P·e^{−πia}·(J(a/b) − I(a/b)) = 1/(1 − 2z) + O(1/X), `docs/addendum-v262.md` Theorem 294. Open: the other a, all orders, Borel summability.)*
 - **Uniform constants** in a (§0.6, items 2 and 3).
 - **A direct proof of Theorem 17,** which would be a new proof of the fifth-order transformation laws.
 - **Structure:** whether 𝒲(T; p) is an Appell–Lerch sum in T; z = qᵐ for other m.

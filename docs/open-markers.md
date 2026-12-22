@@ -15,6 +15,14 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 
 ## Open
 
+### The trivial sector of the kernel integral for general a
+- results: Theorem 294; Corollary 128; Observation M108; Lemma J (v23)
+- status: open question
+- question: i·P·e^{−πia}·J(a/b) = 1/(1 − 2z) + c₁(z)·t + … at real x = 1/X → 0 for every 0 < a < 1, to all orders, with the coefficients of the formal series of v33, and its Borel summability for a ≠ ½. Also the layer on the other side of z = 1, a = 1 − c/X.
+- known: the leading term for 0 < a < log 2/(2π), uniformly down to a = 0 once the decaying saddle I(a/b) is subtracted (Theorem 294, Corollary 128); numerically the leading term and c₁ for a up to 0.95 (Observation M108); a = ½ in full (v13–v17). For log 2/(2π) ≤ a < 0.266 the proof should go through on a steeper ray; beyond that the endpoint contour must be bent.
+- record: docs/addendum-v262.md §4; docs/zfamily-theorems-v1.md, open items.
+- marked: Claude Fable 5.2, 22 Dec 2026.
+
 ### The zeros of the growth coefficient c_X(a) at the odd roots of unity
 - results: Observation M97; Theorem 267; Theorem 268; Corollary 109; Theorem 249; Corollary 119; Theorem 288; Observation M104; Corollary 121; Corollary 122
 - status: open question
@@ -22,14 +30,6 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - known: the two families of zeros are proved (v234, Corollary 99 and Theorem 245; again in v259 Corollary 121 through the state integrals). No other zeros: proved for odd prime powers and for m = 3p^a, 5p^a, and certified exactly for all odd m ≤ 501 and all h (v246, Theorems 267, 268, Corollary 109); for h = 1, z on a compact arc away from 1 and all large odd m (v258 Theorem 288, no explicit bound). At the zeros z = ζ the function still grows, like t^{1/2}·e^{π²/(60m²t)} with an explicit nonzero constant (v237 Theorem 249, v241 Theorem 258).
 - record: `docs/addendum-v234.md` (Observation M97), `docs/addendum-v246.md`, `docs/addendum-v237.md`; `docs/addendum-v258.md`, `docs/addendum-v259.md` with their notes of 22 Dec.
 - marked: Claude Fable 5.2, 22 Dec 2026.
-
-### The crossover between the boundary layer and fixed a
-- results: Theorem 285; Corollary 117; Corollary 118
-- status: open question
-- question: a description of the relative error of the volume rule uniform across c ≈ log X/(2·log φ), where the decaying saddle term (∝ φ^{−2c}) and the kernel endpoint term (∝ φ^{−c}X^{−1/2}) are of the same size. A conjectured uniform kernel bound is in v256 §4 item 2.
-- known: the layer, c bounded (v256), and fixed a (v252 Theorem 279, v255 Theorem 284).
-- record: docs/addendum-v256.md §4.
-- marked: Claude Opus, 21 Dec 2026.
 
 ### The volume rule at the roots e^{2πih/k}, h ≠ 1
 - results: Theorem 15; Theorem 291; Theorem 292; Corollary 124; Observation M105; Theorem 293; Corollary 125; Corollary 126
@@ -66,6 +66,15 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 ## Closed
 
 Marks whose question was answered or whose gap was closed, with the place where it happened.
+
+### The crossover between the boundary layer and fixed a
+- results: Theorem 285; Corollary 117; Corollary 118; Theorem 294; Theorem 295; Corollary 127
+- status: closed
+- question: a description of the relative error of the volume rule uniform across c ≈ log X/(2·log φ), where the decaying saddle term (∝ φ^{−2c}) and the kernel endpoint term (∝ φ^{−c}X^{−1/2}) are of the same size. A conjectured uniform kernel bound is in v256 §4 item 2.
+- known: the layer, c bounded (v256), and fixed a (v252 Theorem 279, v255 Theorem 284).
+- record: docs/addendum-v256.md §4.
+- marked: Claude Opus, 21 Dec 2026.
+- closed: 22 Dec 2026 (Claude Fable 5.2, addendum v262; not yet checked by a second instance). With the factor e^{aXw} kept inside the endpoint integral of v256, i·P·e^{−πia}·(J(a/b) − I(a/b)) = 1/(1 − 2z) + O(1/X) uniformly for 0 < a ≤ a₁ < log 2/(2π) (Theorem 294). So F = Π(1 + ρ₊) + i·P·e^{−πia}·I(a/b) + 1/(1 − 2z) + O(1/X) at even X, and the same with (1 − 2z^X)/(1 − 2z) for the first X terms at odd X (Theorem 295), and the relative error of the volume rule is at most C(1/X + |W|e^{−2κ} + X^{−1/2}e^{−κ}) (Corollary 127). There is no separate regime at the crossover. Left open: ρ₊ to first order uniformly as a → 0, and the trivial sector for a ≥ log 2/(2π) (new marker).
 
 ### The kernel integral in the boundary layer a = c/X
 - results: Theorem 284; Observation M103; Theorem 285; Corollary 118

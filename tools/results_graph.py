@@ -446,7 +446,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      258: 'The z-family, roots of unity',                          # the growth coefficient c_X(a): nonvanishing for large X, zeros at z = zeta when 5 | X
                      259: 'The z-family, roots of unity',                          # the state integral on the lattice b Z + Z/b (Theorem 289 = v24 Proposition M); M104 proved
                      260: 'The z-family, roots of unity',                          # the volume rule at e^{2 pi i h/k}, h odd fixed, k even
-                     261: 'The z-family, roots of unity'}                          # the finite dual sum W_[h] has no zero on the circle: prime powers, 3 l^a, odd h <= 9999
+                     261: 'The z-family, roots of unity',
+                     262: 'The z-family, roots of unity'}                          # the finite dual sum W_[h] has no zero on the circle: prime powers, 3 l^a, odd h <= 9999
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:
