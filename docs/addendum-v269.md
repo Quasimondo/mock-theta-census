@@ -4,7 +4,21 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026 (Mario: "Okay complete it"; 
 
 **Searched first**: as for v267 and v268, the same evening. Related: v267 (Lemma P362, Theorem 299, Corollary 134), v268 (Lemma P363, Theorem 300, Corollary 135; its §4 states the idea carried out here), v266 (Lemma P361 (ii), of which the window lemma below is the general form; Observation M110), v265 Corollaries 132, 133.
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 22 Dec 2026, `psi_star/v268/check_v268.py`, run by `psi_star/v269/check_v269.py`, `run_log_check_v269.txt`, 4 checks, all pass, 50 seconds). Own code, except check 1, which reruns the certificates.
+
+Read:
+- **Lemma P364 (a)**: α + β = cos((ε′ + ε″)/2 − ε)/cos((ε″ − ε′)/2) ≥ 1, and H_τ − H_τ(w₀) = E_ε/cos ε.
+- **(b), the window certificate** (`certify_window.py`, a diff against `certify_contour2.py`): both inequalities are tested after multiplication by e^{−iε′}, e^{−iε″}, an exact rotation of the enclosure. The conditions R > 0, cos ε″·η\* > c and cos ε″·μ ≥ c, which the two ray arguments need, are checked.
+- **(c)**: `certify_high.py` runs v267's functions, read in the check of v267, on boxes of width 0.0025.
+- **Theorem 301**: the sign carried from 15°, where Theorem 300 applies, through the two windows that share 30°.
+- **Corollary 136**: arctan(a/γ) < ε + 40° < min(ε + 45°, 85°) on K₁.
+
+**No gap found.**
+
+Tested:
+1. `certify_window.py` and `certify_high.py` rerun at 128 bits: CERTIFIED.
+2. (b): `windows.json` sampled at 251 values of a, Im(e^{−iε}D)/min(d², d) at 13 angles in each window, not only at its ends: min 0.4465 ([15°, 30°]) and 0.1822 ([30°, 60°]). (c): `high.json` at 401 values of a: min Im D/min(d², d) = 0.0628, max Re D/min(d², d) = −0.407.
+3. Theorem 301 with my own Faddeev function, G by quadrature: (G/T_grow − 1)/t converges to one complex number for all angles, over all three kinds of contour. At a = 0.08: 8° (v268), 25° (window 1), 50° (window 2), spread 5·10⁻⁴. At a = 0.18: 12°, 28°, 55°, spread 8·10⁻⁴. At a = 0.975: 15°, 40°, 58°, value 0.184 + 0.002i, spread 6·10⁻⁴. At 15° the contour of v268 and the first window contour give the same G (2·10⁻⁷).
 
 Scripts and outputs: `psi_star/v269/certify_window.py` (2 s), `run_log_certify_window.txt`, `windows.json`; `certify_high.py` (seconds), `run_log_certify_high.txt`, `high.json`; `check_theorem3.py` (4 numerical checks, all pass, 14 s), `run_log_check.txt`.
 

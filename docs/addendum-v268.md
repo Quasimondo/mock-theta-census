@@ -4,7 +4,20 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026 (Mario: "Okay do 1": the fir
 
 **Searched first**: the same topic and keywords as for v267, an hour earlier. Related: v267 (Lemma P362, Theorem 299: the same statement for a ≥ 0.30, with a contour that stops working below about 0.27); v266 (Lemma P361; Observation M111: how far one contour can reach, 15°, 25°, 30°, 40°, 55° at a = 0.05, 0.1, 0.15, 0.2, 0.25); v22 §2, §3 (a contour through iπ and along a tilted ray, at real x and small angles); v265 Corollary 132.
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 22 Dec 2026, `psi_star/v268/check_v268.py`, `run_log_check_v268.txt`, 4 checks, all pass, 50 seconds; one script for v268 and v269, whose window contours have this shape). Own code, except check 1, which reruns the certificates.
+
+Read:
+- **Lemma P363, the certificate script** (`certify_contour2.py`), for soundness: the core as in v267; on the segments with a moving end, ∂D/∂a = V′(w)·(1 − u)·w₀′(a) − 2πi(w − w₀) and ∂D/∂u = V′(w)·(B − w₀ − σd); the targets at the largest distance in each box.
+- **The geometry**: Y → X has λ ≤ 0 and Re w < 0, so it crosses Im w = π where −e^w ∈ (0, 1), off the cut. The pieces X → M, the core and K → R stay below π by convexity. The starting points of the rays are certified at the outer bounds R_L ≤ −0.5 and R ≥ −0.4, with μ ≥ c and η\* ≥ c.
+- **Theorem 300**: (L2) above π with α ∈ [90° + ε_m, 180°]; the root through the direction −d of the core.
+- **Corollary 135**: arctan(a′/γ) = 24.4°, 42.2°, 53.7°, 61.1°, 66.2° on the steps.
+
+**No gap found.**
+
+Tested:
+1. The certificate rerun at 128 bits instead of 64: CERTIFIED.
+2. `contours2.json` sampled with my own dilogarithm at 501 values of a, every piece out to |Re w| = 40, both boxes at the ends of the steps: min Im D/min(d², d) = 0.0605 (at least 0.02), max Re D/min(d², d) = −0.117; the facts of (ii) hold.
+3. Theorem 300 with Faddeev's function from my product formula, G by quadrature over C_a: at a = 0.08 (8°) and 0.18 (12°, 28°), (G/T_grow − 1)/t converges as |x| = 1/40, 1/80, 1/160, to the same complex number as at the larger angles of v269 (0.186 − 0.014i at a = 0.08, 0.199 − 0.029i at a = 0.18; spread over the angles ≤ 8·10⁻⁴). At 15°, where this contour and the first window contour of v269 both apply, the two give the same G (2·10⁻⁷ at a = 0.12, |x| = 1/80).
 
 Scripts and outputs: `psi_star/v268/certify_contour2.py` (the certificate; 1 s), `run_log_certify.txt`, `contours2.json`, `check_theorem2.py` (3 numerical checks, all pass, 14 s), `run_log_check.txt`.
 
