@@ -119,7 +119,7 @@ Proof. arctan(a/γ) ≥ arctan(0.30/γ) = 69.8° > 60° ≥ ε, so part (2) of C
 
 ## 4. Open
 
-- **a < 0.30.** A contour of another shape (Observation M111: up to 10°, 25°, 40° at a = 0.03, 0.1, 0.2). For larger angles at small a the saddle term is exponentially smaller than 1/(1 − 2z), and an upper bound for G would be enough for the law of F; that needs a contour that depends on ε (Observation M110).
+- **a < 0.30.** A contour of another shape (Observation M111: up to 10°, 25°, 40° at a = 0.03, 0.1, 0.2). *(22 Dec 2026: done in v268 for 0.05 ≤ a ≤ 0.30 in a sector of 15° to 50°, Theorem 300.)* For larger angles at small a the saddle term is exponentially smaller than 1/(1 − 2z), and an upper bound for G would be enough for the law of F; that needs a contour that depends on ε (Observation M110).
 - **a > 0.95.** Move the right-hand ray below the real axis (on Im w = −h the rate is η\* + h instead of η\*).
 - **60° < arg x < 90°.** The bounds for Φ_b (v19 Lemma B) stop at 60°.
 - The term p·T·T_ker in Corollary 134 for arg x below arctan(a/γ) − 45°: negligible numerically (Observation M109), not proved (v265 §4 item 3).

@@ -452,7 +452,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      264: 'The z-family, roots of unity',                          # F at an angle inside the disc: the dual series drops out; three terms numerically
                      265: 'The z-family, roots of unity',                          # the kernel term at an angle, 0 <= arg x <= 60 degrees
                      266: 'The z-family, roots of unity',                          # the growing integral at an angle: the saddle is the pass; one contour per sector
-                     267: 'The z-family, roots of unity'}                          # the growing integral at an angle proved for 0.30 <= a <= 0.95 by a certified contour
+                     267: 'The z-family, roots of unity',
+                     268: 'The z-family, roots of unity'}                          # the growing integral at an angle proved for 0.30 <= a <= 0.95 by a certified contour
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

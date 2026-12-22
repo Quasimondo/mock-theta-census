@@ -1,0 +1,17 @@
+PASS  1. 25 boxes x 3 values of a, about 15000 points on each contour: min of Im D/min(dist^2, dist) = 0.060 (at a = 0.05 on the piece 'Y->X'; certified: >= 0.02), max of Re D/min(dist^2, dist) = -0.117 (certified: <= 0); per wedge angle the minima are 15 deg: 0.060, 20 deg: 0.128, 30 deg: 0.115, 40 deg: 0.116, 50 deg: 0.137; no point in the wedge, none with Re w > 0 and Im w >= pi, all with 0 <= Im w < 3 pi
+   a | arg x | |x| | |T_grow| | |G/T_grow - 1|/|t|
+   0.05   6  1/40  4.938e-03   0.181
+   0.05   6  1/80  1.461e-05   0.185
+   0.05  15  1/40  1.302e-07   0.185
+   0.05  15  1/80  1.016e-14   0.185
+   0.10  20  1/40  8.422e-09   0.189
+   0.10  20  1/80  4.195e-17   0.189
+   0.17  30  1/40  7.137e-11   0.200
+   0.17  30  1/80  2.918e-21   0.199
+   0.22  40  1/40  1.652e-12   0.212
+   0.22  40  1/80  1.512e-24   0.210
+   0.27  50  1/40  2.737e-13   0.227
+   0.27  50  1/80  3.984e-26   0.225
+PASS  2. Theorem 300 at 12 points: |G/T_grow - 1| <= 0.227 |t|; from |x| = 1/40 to 1/80 this quotient changes by at most the factor 1.02 (an O(t) term)
+PASS  3. with c = 0.2 the certificate refuses the box [0.05, 0.06] (ray fails at (0.6813335418701172, 0.68133544921875, 0.05, 0.)
+ALL CHECKS PASS  (14 s)
