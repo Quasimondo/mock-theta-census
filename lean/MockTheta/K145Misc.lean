@@ -55,10 +55,8 @@ lemma kf_uN_coe (n : ℕ) : ∃ f : K⟦X⟧, uN n = 𝓛 f := by
 
 Scope: in `K((s))`, `Q = s²`, `K` any field; `u_{−κ}` is `uK κ` (from the cone sums `P₁`, `P₃` and
 the three-term relation), `u_j` for `j ∈ ℤ` is `uZ j`; "`ord ≥ κ` in `Q`" is divisibility by
-`s^{2κ}`, and "a power series in `Q`" is stated as a power series in `s` (the parity of the
-exponents is not stated).
-
-[formalises: v145 Lemma P119 (a)] -/
+`s^{2κ}`, and "a power series in `Q`" is stated here as a power series in `s`. The tagged
+form, with only even powers of `s`, is `kf_lemmaP119_a` in `K145P119.lean`. -/
 theorem lemmaP119_a :
     (∀ κ : ℕ, (X : K⟦X⟧) ^ (2 * κ) ∣ uK κ) ∧ ∀ j : ℤ, ∃ f : K⟦X⟧, uZ j = 𝓛 f := by
   refine ⟨dvd_uK, fun j ↦ ?_⟩
