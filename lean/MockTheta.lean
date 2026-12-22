@@ -270,3 +270,4 @@ public import MockTheta.Bailey135T130
 public import MockTheta.V63PropB
 public import MockTheta.K158T152b
 public import MockTheta.K156Cor30
+public import MockTheta.G3RadialExact

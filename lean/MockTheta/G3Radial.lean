@@ -1,6 +1,6 @@
 module
 
-public import MockTheta.G3RadialDecay
+public import MockTheta.G3RadialExact
 import Mathlib.Tactic
 
 /-!
@@ -331,28 +331,27 @@ theorem lemmaP319_a_decomp (hJL : g3_JL7) {a : ℤ} {b : ℕ} (hb : 0 < b) (hab 
   rw [g3_X_eq, g3_q_pow_B hk, g3_Qh_eq]
   exact g3_decomp_norm hJL hk0 hq hX hs hXs hQh2 hQhm A hB hpole ht
 
-/-- **v238 Lemma P319 (a)**, the decay (4.5) of the Appell–Lerch term, with a loss
-`e^{K/√t}`: there are `C, K > 0` with
-`|AL_ε(X, Q)| ≤ C exp(−(2π²/(k′²Bt))(1/6 − ‖α‖) + K/√t)` for `0 < t ≤ 1`; in particular
+/-- **v238 Lemma P319 (a)**, the decay (4.5) of the Appell–Lerch term: there are `C, t₀ > 0` with
+`|AL_ε(X, Q)| ≤ C exp(−(2π²/(k′²Bt))(1/6 − ‖α‖))` for `0 < t ≤ t₀`; in particular
 `AL_ε(X, Q) → 0` as `t → 0⁺`.
 
-Scope: assumptions as in `lemmaP319_a_decomp` (`hJL` is not needed here). The addendum's
-(4.5) is `O(exp(−(2π²/(k′²Bt))(1/6 − ‖α‖)))`; the proof here avoids modular transformations
-(it uses `(x; Q)∞ = exp(−Σ xⁿ/(n(1 − Qⁿ)))` and `Re Li₂(e(θ)) = π²B₂(θ)`) and loses the
-factor `e^{K/√t}`, which does not affect the limit `0`. The decay rate itself is weaker than
-the addendum's by that factor; nothing else omitted.
+Scope: assumptions as in `lemmaP319_a_decomp` (`hJL` is not needed here); `O(·)` as `t → 0⁺` is
+stated with explicit `C` and `t₀`. The proof avoids modular transformations: it determines
+`‖(x; Q)∞‖` up to bounded factors from `σ = Σ xⁿ/(n(1 − Qⁿ))`, the Mittag-Leffler expansion of
+`1/(1 − e^{−u})`, summation by parts and `Re Li₂(e(θ)) = π²B₂(θ)` (`MockTheta.G3RadialExact`).
+Nothing omitted.
 
-[formalises: v238 Lemma P319 (a, (4.5) up to a factor e^{K/√t})] -/
+[formalises: v238 Lemma P319 (a, (4.5))] -/
 theorem lemmaP319_a_decay {a : ℤ} {b : ℕ} (hb : 0 < b) (hab : IsCoprime a b)
     (A : ℤ) {B : ℕ} (hB : 0 < B) (hBA : b = 1 → ¬ (B : ℤ) ∣ A) {h : ℤ} {k : ℕ} (hk : 0 < k)
     (hhk : IsCoprime h k) (hα : g3_alpha a b A B h k < 1 / 6 ∨ 5 / 6 < g3_alpha a b A B h k) :
-    (∃ C > 0, ∃ K > 0, ∀ t : ℝ, 0 < t → t ≤ 1 →
+    (∃ C > 0, ∃ t₀ > 0, ∀ t : ℝ, 0 < t → t ≤ t₀ →
       ‖g3_AL (g3_e ((a : ℝ) / b) * g3_q h k t ^ A) (g3_q h k t ^ B) (g3_Qh B h k t)‖ ≤
         C * Real.exp (-(2 * π ^ 2 / (g3_kp k B ^ 2 * B * t)) *
-          (1 / 6 - min (g3_alpha a b A B h k) (1 - g3_alpha a b A B h k)) + K / √t)) ∧
+          (1 / 6 - min (g3_alpha a b A B h k) (1 - g3_alpha a b A B h k)))) ∧
     Tendsto (fun t ↦ g3_AL (g3_e ((a : ℝ) / b) * g3_q h k t ^ A) (g3_q h k t ^ B)
       (g3_Qh B h k t)) (𝓝[>] 0) (𝓝 0) := by
-  obtain ⟨hk0, hq, hX, ⟨s, hs, hXs, hsα⟩, hQh2, hQhm, -⟩ :=
+  obtain ⟨hk0, hq, hX, ⟨s, hs, hXs, hsα⟩, hQh2, hQhm, hpole⟩ :=
     g3_orig_hyps hb hab A hBA hk hhk hα
   have hQ1 : ‖g3_Q0 B h k‖ = 1 := hq.norm'_eq_one hk0.ne'
   have hQh : ‖g3_eps h k B * g3_e (h * g3_Bp k B / (2 * g3_kp k B))‖ = 1 := by
@@ -365,8 +364,8 @@ theorem lemmaP319_a_decay {a : ℤ} {b : ℕ} (hb : 0 < b) (hab : IsCoprime a b)
         (g3_Qht (g3_eps h k B * g3_e (h * g3_Bp k B / (2 * g3_kp k B))) B t) := fun t ↦ by
     rw [g3_X_eq, g3_q_pow_B hk, g3_Qh_eq]
   refine ⟨?_, ?_⟩
-  · obtain ⟨C, hC, K, hK, hb'⟩ := g3_AL_decay hk0 hq hX hs hXs hQh hQhm A hB
-    refine ⟨C, hC, K, hK, fun t ht0 ht1 ↦ ?_⟩
+  · obtain ⟨C, hC, t₀, ht₀, hb'⟩ := g3_AL_decay_exact hk0 hq hX hs hXs hQh hQhm A hB hpole
+    refine ⟨C, hC, t₀, ht₀, fun t ht0 ht1 ↦ ?_⟩
     rw [e, ← hsα]; exact hb' t ht0 ht1
   · simp only [e]; exact g3_AL_tendsto hk0 hq hX hs hXs hQh hQhm A hB
 
@@ -392,10 +391,10 @@ theorem lemmaP319_b {a : ℤ} {b : ℕ} (hb : 0 < b) (hab : IsCoprime a b)
 (4.5) of the Appell–Lerch term (`lemmaP319_a_decay`).
 
 Scope: as in the parts: the identity (7) of Jang–Löbrich (arXiv:1504.05365v3, proof of
-Lemma 3.6, p. 8) is the explicit hypothesis `g3_JL7` of the decomposition, and the decay bound
-carries an extra factor `e^{K/√t}` compared with (4.5).
+Lemma 3.6, p. 8) is the explicit hypothesis `g3_JL7` of the decomposition; the statements are
+those of the parts, quantified over all their arguments.
 
-[formalises: v238 Lemma P319 (a, (4.3) and (4.5) up to a factor e^{K/√t})] -/
+[formalises: v238 Lemma P319 (a)] -/
 theorem lemmaP319_a :
     type_of% @lemmaP319_a_decomp ∧ type_of% @lemmaP319_a_decay :=
   ⟨@lemmaP319_a_decomp, @lemmaP319_a_decay⟩
@@ -403,10 +402,10 @@ theorem lemmaP319_a :
 /-- **v238 Lemma P319**, both parts: (a) (4.3) and (4.5) (`lemmaP319_a`), (b) (4.6)
 (`lemmaP319_b`).
 
-Scope: as in the parts (cited identity `g3_JL7` as hypothesis of (4.3); (4.5) with an extra
-factor `e^{K/√t}`); the statements are those of the parts, quantified over all their arguments.
+Scope: as in the parts (cited identity `g3_JL7` as hypothesis of (4.3)); the statements are
+those of the parts, quantified over all their arguments.
 
-[formalises: v238 Lemma P319 (a, b; (4.5) up to a factor e^{K/√t})] -/
+[formalises: v238 Lemma P319] -/
 theorem lemmaP319 : type_of% @lemmaP319_a ∧ type_of% @lemmaP319_b :=
   ⟨@lemmaP319_a, @lemmaP319_b⟩
 
