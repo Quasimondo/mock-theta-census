@@ -505,3 +505,22 @@ Palomar ignores Lake `subDir`), Comparator-checked locally; submitted 21 Dec 202
 PALOMAR-2026-12-22-000038 version 1
 (https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000038&version=1).
 Do not delete `lean-root-*` tags: registered entries depend on them.
+
+## Missing infrastructure (blockers), 22 Dec 2026
+
+"Blocked" means: not yet, because a piece below is missing. The order of work is: first all
+results reachable now, then these pieces, most results unblocked per effort first. Update this
+list whenever a fork reports a blocker or a piece is built.
+
+| Piece | Size | Waiting on it | Status |
+|---|---|---|---|
+| Jacobi's identity `(Q)∞³ = Σ(−1)ⁿ(2n+1)Q^{n(n+1)/2}` | small | v158 Lemma P153 (ii), Theorem 152, Corollary 31; v157 | in progress (QSeries/Identities) |
+| A symmetric z-series whose moments all vanish is 0 | small | v154 Corollary 29 (a), (c) | in progress |
+| Ring of Laurent series in `z` with Gaussian decay (no zero divisors, `z → s^{±1}y`) | medium | v156 Lemmas P149, P150, Theorem 150, Corollary 30; v157 | design pending |
+| Fine's transformation in general (via Heine) | small | QSeries; future uses | open |
+| Hecke-type formulas `N⁺₃ = F₁`, `N⁺₁ = −F₃` (Bailey pairs) | medium | BLR paper Corollary 1.2 | open |
+| v151 Corollary 27 | medium | v197 Corollary 58 (c) | open |
+| Function fields of curves / an algebraic proof of v242 Lemma P326 (a) | large (or a new proof) | v242 Lemma P326 (a), (1.2); Lemma P327, Theorem 260, Corollary 104 | open |
+| Appell–Lerch decomposition of `g₃` (Jang–Löbrich eq. (7)) | cited; hypothesis | v238 Lemma P319, Theorem 251, Corollary 103 | used as explicit hypothesis (in progress) |
+| Modular transformation laws (`τ → −1/τ`), indefinite theta series, Appell–Lerch sums, Macdonald identities | large | the class-B results of `classification.json` (about 33) | open |
+
