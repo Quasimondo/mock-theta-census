@@ -1453,6 +1453,70 @@
    ]
   },
   {
+   "id": "Lemma P96",
+   "v": 115,
+   "kind": "Lemma",
+   "label": "P96",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved",
+    "iv": "proved",
+    "v": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V115.lemmaP96_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/V115P96.lean",
+     "line": 125,
+     "scope": "**Lemma P96 (i)** (v115): `(1 − z)·f(z) = 1 − pz·f(p²z)` and `f(z) = (p; p²)∞·Σ_{j≥0} pʲ/((p²; p²)_j(1 − zp^{2j}))`."
+    },
+    {
+     "name": "MockTheta.V115.lemmaP96_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/V115P96.lean",
+     "line": 300,
+     "scope": "Lemma P96 (ii): `ℱ̃(y) = −(1 − p)·y⁻¹·f(−p/y) = (1 − p)·Σ_{n≥1} (−1)ⁿp^{n−1}(p; p²)_{n−1}y^{−n}` for `|y| > |p|` (the sum written from `n = N + 1`)."
+    },
+    {
+     "name": "MockTheta.V115.lemmaP96_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/V115P96.lean",
+     "line": 361,
+     "scope": "Lemma P96 (iii): `G′(ε) = (1 − p)·Σ_{n,s≥0} (−ε)^{n+1}p^{n+sn+s(s+3)/2}(p; p²)_n/(p²; p²)_s`."
+    },
+    {
+     "name": "MockTheta.V115.lemmaP96_v",
+     "part": "v",
+     "status": "proved",
+     "file": "lean/MockTheta/V115P96.lean",
+     "line": 390,
+     "scope": "Lemma P96 (v): `G′(ε) = −ε(1 − p)(p; p²)∞·Σ_{s,j≥0} p^{s(s+3)/2+j}/((p²; p²)_s(p²; p²)_j (1 + εp^{s+2j+1}))`."
+    },
+    {
+     "name": "MockTheta.V115.lemmaP96_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/V115P96.lean",
+     "line": 484,
+     "scope": "Lemma P96 (iv): `G′(ε) = (1 − p)·Σ_n (−ε)^{n+1}pⁿ(p; p²)_n·a_n` with `a_n = ω₀(p^{n+1})`, `a_n = a_{n+2} + p^{n+2}a_{n+1}` and `a_n → 1`."
+    },
+    {
+     "name": "MockTheta.V115.lemmaP96",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V115P96.lean",
+     "line": 518,
+     "scope": "Lemma P96, all of (i)–(v)."
+    }
+   ]
+  },
+  {
    "id": "Lemma P104",
    "v": 128,
    "kind": "Lemma",
