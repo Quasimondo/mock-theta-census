@@ -1,0 +1,45 @@
+PASS 1. Lemma P360: the rate over its bound is <= -1.0000 on both halves, 108 admissible (theta, eps, a)
+PASS 2. the same integral on two admissible lines: max relative difference 7.1e-13
+   case (a), D = i P e^{-pi i a}(J - I) - 1/(1 - 2z):  a | eps | theta_s | |D|/|x| at |x| = 1/40, 1/80 | 2 pi |c_1| | |D - c_1 t|/|c_1 t| at 1/40, 1/80
+     0.05  15   40.0     11.465   14.294     14.415   0.792 0.565
+     0.05  45   60.0      9.391   11.868     14.415   0.631 0.444
+     0.10  30   60.0      8.705    9.707      8.046   0.810 0.510
+     0.20  30   70.0      4.217    3.190      2.581   0.709 0.236
+     0.30  45   78.0      1.462    1.304      1.210   0.208 0.077
+     0.50  45   81.0      0.720    0.709      0.698   0.045 0.022
+     0.50  60   81.0      0.726    0.712      0.698   0.046 0.022
+     0.80  60   84.0      2.330    2.491      2.581   0.261 0.145
+     0.95  60   84.5      7.536    9.642     14.415   0.484 0.338
+PASS 3. Theorem 298 (a): |D|/|x| <= 1.63 times 2 pi |c_1|, and |D - c_1 t|/|c_1 t| shrinks by the factor 0.71 or better from |x| = 1/40 to 1/80 (9 cases)
+   case (b), D = i P e^{-pi i a} J - 1/(1 - 2z):  a | eps | theta_s | |D|/|x| at |x| = 1/40, 1/80 | 2 pi |c_1| | |D - c_1 t|/|c_1 t| at 1/40, 1/80
+     0.20  15   35.0      3.580    3.084      2.581   0.485 0.208
+     0.30  30   50.0      1.408    1.299      1.210   0.176 0.076
+     0.50  45   62.0      0.720    0.709      0.698   0.045 0.022
+     0.60  60   70.0      0.817    0.809      0.797   0.066 0.033
+     0.80  30   55.0      2.154    2.357      2.581   0.228 0.132
+     0.90  60   72.0      5.230    6.326      8.046   0.419 0.275
+     1.00  45   65.0      9.516   12.425     18.850   0.555 0.399
+PASS 4. Theorem 298 (b): |D|/|x| <= 1.39 times 2 pi |c_1|, and |D - c_1 t|/|c_1 t| shrinks by the factor 0.72 or better from |x| = 1/40 to 1/80 (7 cases)
+   K = i P e^{-pi i a} I(a/b) as (J on one line) - (J - I on another), against the saddle value T_ker:  a | eps | |x| | |K| | |K/T_ker - 1|/|t|
+     0.20  30  1/20  2.954e-01   0.026
+     0.20  30  1/40  4.444e-02   0.026
+     0.30  30  1/20  5.048e-02   0.039
+     0.30  30  1/40  1.316e-03   0.040
+     0.50  45  1/20  1.559e-04   0.081
+     0.50  45  1/40  1.335e-08   0.085
+     0.60  60  1/20  1.199e-06   0.090
+     0.60  60  1/40  8.491e-13   0.097
+PASS 5. Corollary 133: max of r_k(a, eps) over tan(eps) < a/gamma, eps <= 60 deg is -1.54e-02 (negative); K from two lines falls by the factor 0.15 or more from |x| = 1/20 to 1/40 and equals the saddle value of v26 Theorem 7' within 0.10 |t|
+   F against G + K + 1/(1 - 2z):  a | eps | |x| | |F| | |F - G - K - c0|/|x| | |K|
+     0.05  45  1/40  3.818e+00     0.013  3.510e+00
+     0.05  45  1/80  5.333e+00     0.014  4.456e+00
+     0.10  30  1/40  1.418e+00     0.008  7.953e-01
+     0.10  30  1/80  1.054e+00     0.004  2.308e-01
+     0.30  45  1/40  4.348e-01     0.000  6.921e-04
+     0.30  45  1/80  4.160e-01     0.000  1.760e-07
+     0.50  45  1/40  3.459e-01     0.000  1.328e-08
+     0.50  45  1/80  3.396e-01     0.000  7.143e-17
+     0.80  60  1/40  2.344e+00     0.000  3.777e-20
+     0.80  60  1/80  2.908e+00     0.000  7.754e-40
+PASS 6. Corollary 132: |F - G - K - i P e^{-pi i a}(J - I)| <= 0.01 |t| (|K| + 1), all three integrals numerical except K (saddle value)
+6 of 6 checks passed in 63 s

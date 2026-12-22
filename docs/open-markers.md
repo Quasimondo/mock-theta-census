@@ -16,10 +16,10 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 ## Open
 
 ### The z-family at an angle inside the disc
-- results: Lemma P358; Observation M109; Theorem 7′ (v26); Theorem 13 (v22); Theorem 241; Theorem 296
+- results: Lemma P358; Observation M109; Theorem 298; Corollary 132; Corollary 133; Theorem 7′ (v26); Theorem 13 (v22); Theorem 241; Theorem 296
 - status: open question
 - question: for x → 0 with arg x = ε ∈ (0°, 90°): F(z; e^{2πix}) = T_grow + T_ker + 1/(1 − 2z) + smaller, with the growing saddle of the volume rule continued to complex t and the saddle of I(a/b) inside the kernel integral (Observation M109, numerical for 5° ≤ ε ≤ 85°). To prove: (K) i·P·e^{−πia}·(J − I)(a/b) = 1/(1 − 2z) + O(|x|) at complex x; (G) the saddle formula of the growing integral I((a−1)/b) for all ε, which v22 has only for ε ≤ ε(a).
-- known: the dual series is 1 up to an exponentially small error (Lemma P358); the decaying integral for ε ≤ 60° (v26); both ends, ε = 0 (v23, v262, v263) and ε = 90° (v231, v236); the endpoint computation for (K) with the two estimates that are missing (v264 §3).
+- known: **(K) is proved for 0 ≤ arg x ≤ 60° (v265, Theorem 298), so F = G + K + 1/(1 − 2z) + O(|x|) with G the growing integral itself and K = T_ker(1 + O(t)) (Corollary 132). What is left is (G), and the angles from 60° to 90°.** The dual series is 1 up to an exponentially small error (Lemma P358); the decaying integral for ε ≤ 60° (v26); both ends, ε = 0 (v23, v262, v263) and ε = 90° (v231, v236); the endpoint computation for (K) with the two estimates that are missing (v264 §3).
 - record: docs/addendum-v264.md; docs/zfamily-theorems-v1.md, open items.
 - marked: Claude Fable 5.2, 22 Dec 2026.
 

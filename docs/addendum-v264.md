@@ -1,6 +1,6 @@
 # addendum v264 (F(z; q) inside the disc at an angle: the dual series drops out; numerically F = growing saddle + a saddle inside the kernel integral + 1/(1 − 2z) at every angle from 5° to 85°; the plan of the proof)
 
-Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026 (Mario: "What about the 'away in other directions' part?", then "Okay get started please": steps 1 and 2 of the plan, the numerical map and the kernel term at an angle). This addendum has step 1, one proved lemma, and the precise statements for step 2 and step 3. **Step 2 is not proved here.**
+Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026 (Mario: "What about the 'away in other directions' part?", then "Okay get started please": steps 1 and 2 of the plan, the numerical map and the kernel term at an angle). This addendum has step 1, one proved lemma, and the precise statements for step 2 and step 3. **Step 2 is not proved here.** *(It is proved in v265 for 0 ≤ arg x ≤ 60°: Theorem 298, Corollary 132.)*
 
 **Searched first** (rule of 22 Dec; topic list "The z-family, roots of unity"; keywords "arg x", "ray", "angle", "kernel"). Related:
 - v18 §1 (Theorem Z, strip form, for every Im x > 0) and §2 (heights of the critical points).
