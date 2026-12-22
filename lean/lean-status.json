@@ -782,6 +782,42 @@
    ]
   },
   {
+   "id": "Lemma P62",
+   "v": 89,
+   "kind": "Lemma",
+   "label": "P62",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V89.lemmaP62",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V89P62.lean",
+     "line": 38,
+     "scope": "**Lemma P62** (v89): if `L₋₁u = 0` on an open set `U` with `U/B ⊆ U`, `u` holomorphic there, and `ℓ(z/B) = ℓ(z) + 1` on `U`, then `L₋₁[(z∂_z + ℓ)u] = (z/B²)·u(z/B²)` on `U`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 1",
+   "v": 92,
+   "kind": "Corollary",
+   "label": "1",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V92.corollary1",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V92T94.lean",
+     "line": 406,
+     "scope": "**Corollary 1** (v92): Observation M2 (i) of v85, `C(1) =` (open cone sum), is equivalent to (open cone sum) `= −½(𝔐 + 𝔇)`; and if the boundary sum is `𝔇` (M2 (ii)), then M2 is equivalent to `P = −½𝔐`, `P` = open cone + ½·boundary."
+    }
+   ]
+  },
+  {
    "id": "Lemma P68",
    "v": 92,
    "kind": "Lemma",
@@ -815,6 +851,85 @@
      "line": 187,
      "scope": "**Lemma P69** (v92). `R₁`, `R₂` are involutions of `ℤ²`; they act on `(X, Y)` by `(−4X − 5Y, 3X + 4Y)` and `(−4X + 5Y, −3X + 4Y)`; they preserve `3X² − 5Y²` and the parity of `n + ν`; the fixed points are `X = −Y` and `X = Y`; on `5Y² > 3X²` they preserve the sign of `Y`; and they map the open cone `|X| < |Y|` into its complement (`|X′| > |Y′|`)."
     }
+   ]
+  },
+  {
+   "id": "Theorem 94",
+   "v": 92,
+   "kind": "Theorem",
+   "label": "94",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "c": "proved",
+    "c, first half": "proved",
+    "c, second half": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V92.theorem94_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T94.lean",
+     "line": 158,
+     "scope": "**Theorem 94 (a)** (v92): `C(ζ) = −(Q)∞·Σ_{b≥a≥1} ζ^{2(a−1)}·Q^{ab}/(Q)_{a+b−1}`, with `2C(ζ) = Hi(−ζ)·Tt(ζ) + Hi(ζ)·Tt(−ζ)` (`ve_C2`)."
+    },
+    {
+     "name": "MockTheta.V92.theorem94_c1",
+     "part": "c, first half",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T94.lean",
+     "line": 304,
+     "scope": "**Theorem 94 (c)** (v92), first half: `C(1) = −½(𝔐 + 𝔇)`, stated as `Hi(−1)·Tt(1) + Hi(1)·Tt(−1) = −(𝔐 + 𝔇)`."
+    },
+    {
+     "name": "MockTheta.V92.theorem94_c2",
+     "part": "c, second half",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T94.lean",
+     "line": 358,
+     "scope": "**Theorem 94 (c)** (v92), second half: `Ĝ(−1) = ½·𝔐` for the rule `Θr(±1) = ∓½Q^{1/4}`."
+    },
+    {
+     "name": "MockTheta.V92.theorem94_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T94.lean",
+     "line": 375,
+     "scope": "**Theorem 94 (c)** (v92): `C(1) = −½(𝔐 + 𝔇)` and `Ĝ(−1) = ½·𝔐`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "Theorem 95",
+   "v": 92,
+   "kind": "Theorem",
+   "label": "95",
+   "status": "partial",
+   "parts": {
+    "i": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V92.theorem95_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T94.lean",
+     "line": 437,
+     "scope": "**Theorem 95 (i)** (v92): `𝔐 = Σ_{n≥0} Q^{−n(n+1)}·[(Q)ₙ − (Q)∞·Σ_{N=0}^{n} Q^{(n+1)N}/(Q)_N]`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii",
+    "iii",
+    "iv",
+    "v"
    ]
   },
   {
