@@ -7,4 +7,6 @@ Checks and the certification for `docs/addendum-v261.md` (Lemma P354, Theorem 29
 - `no_zeros.py`: 5 checks. (1) the divisibility pattern of the coefficients c_n (Lemma P354) on their norms; (2) the norms N_r of the resultants for r = 3, …, 15 as exact integers; (3) the coprimality test in characteristic ℓ (python-flint, `fq_default_poly`) against "ℓ does not divide N_r", 531 pairs; (4) the certification of every odd h ≤ 9999 (3600 pairs (r, ℓ), 14 of which fail and are replaced by another prime of h); (5) a floating-point sanity test.
 - `run_log.txt`: output of `python3 no_zeros.py` (43 seconds).
 
+- `zero_geometry_a.py` (argument: largest h; `python3 zero_geometry_a.py 33`), `zero_geometry_b.py`, with `run_log_zero_geometry_a.txt`, `run_log_zero_geometry_b.txt`: Observation M107 of §3b (floating point, mpmath roots; exploration, no proof rests on it): for each h and Q = e^{2πij/h} the number of zeros of P_{h,Q} inside the unit circle, the distance of the nearest zero from the circle, and the smallest mirror distance; part b: j = 1, 2 for h up to 111.
+
 Corollary 125 (3), (4) of the addendum rest on checks 2 and 4; the rest of the addendum does not use the script.

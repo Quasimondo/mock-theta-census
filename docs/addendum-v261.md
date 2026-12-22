@@ -101,6 +101,26 @@ Proof. Q^{(h+1)/2} = p^{h+1} = p, so p^{2j+1} = Q^{j+d+1} and (p; p²)ₙ = Π_{
 
 **Observation M106 (computed, with a one-line proof of its consequence).** Of the 14 pairs (r, ℓ) with ℓ·r ≤ 9999 at which the criterion fails, 13 have ℓ ≡ ±1 (mod r); the exception is (57, 7), where 7 has order 3 modulo 57. The primes found in N_r for r ≤ 15 are of the same kind (29 ≡ −1 mod 5; 338687 ≡ −1 mod 7; 512009 ≡ −1, 939349 ≡ 1 mod 9; 19997 ≡ −1 mod 11; 419 ≡ −1 mod 15), next to 2 | N₇, where 2 has order 3. This is what one expects if R_r behaves like a random integer of the real subfield of ℚ(ρ): a prime ℓ divides its norm with a chance of about 1/ℓ for each prime ideal of degree one. *Consequence (proved):* for h = ℓ₁^a·ℓ₂^b the two conditions ℓ₁ ≡ ±1 (mod ℓ₂^b) and ℓ₂ ≡ ±1 (mod ℓ₁^a) cannot hold together (they give ℓ₁ ≥ ℓ₂ − 1 and ℓ₂ ≥ ℓ₁ − 1, and two odd primes do not differ by 1). So a number with two prime factors can escape Theorem 293 only through a failure of the rare second kind. This is a reason to expect that the criterion always works; it is not a proof.
 
+## 3b. The zeros as h grows: no argument from the shape of the zero set alone (added 22 Dec; three directions proposed by ChatGPT, relayed by Mario: sizes of the coefficients, a reciprocal relation, the winding number)
+
+Notation of Lemma P355: P_{h,Q}(x) = Σ_{m=0}^{d} a_m·x^m, a_m = Q^{m²}/(Q; Q)_m, Q any primitive h-th root of unity, h odd. The conjecture is for **every** primitive Q.
+
+**Remark (proved; it is in the proof of Theorem 293).** A zero of P_{h,Q} on the circle gives a pair of zeros x, x′ of P_{h,Q} with x′ = 1/x̄ (a pair mirrored in the circle; x′ = x on the circle), and this is the vanishing of the resultant R_h. R_h = 0 does not depend on the choice of Q (the Galois group of ℚ(Q) permutes the choices). So **it is enough to show, for one primitive Q of one's choice, that P_{h,Q} has no mirrored pair of zeros**; this then gives the statement for all Q of order h. A proof may use a particular root, at the price of the stronger property.
+
+**Observation M107 (computed; `psi_star/v261/zero_geometry_a.py`, `zero_geometry_b.py`, roots with mpmath at 40 and 60 digits).**
+
+- (a) For Q = e^{2πi/h} the number of zeros of P_{h,Q} in |x| < 1 is ⌊h/5⌋ for all odd 5 ≤ h ≤ 71 and h = 81, 91, 101, 111, **except h = 39, 49, 59, 69, where it is ⌊h/5⌋ + 1**. For Q = e^{4πi/h} it is about h/10. For the other Q it varies irregularly (h = 31: between 2 and 7).
+- (b) The exceptions come from one zero that lies close to the circle near x = Q^{1/2}·(1 + O(1/h)), that is near T = −1 in the variable of 𝒲: |x| − 1 = −0.002, −0.004, −0.004, −0.005 at h = 39, 49, 59, 69, and +0.009, +0.006 at h = 53, 63. As h grows, zeros move through the circle there.
+- (c) The smallest mirror distance min |x·x̄′ − 1| over pairs of zeros is, for the best Q, between 0.07 and 0.54 for h ≤ 33; for Q = e^{2πi/h} it is of the size c/h with c between 0.12 and 3.3 (h ≤ 111). It is always attained by one zero near the circle, not by two different zeros.
+
+**What this means for the three directions (assessment).**
+
+1. *Sizes of the coefficients.* |a_m/a_{m−1}| = 1/(2|sin(πjm/h)|) for Q = e^{2πij/h}. For every Q some m ≤ d has jm/h close to an integer, so the sizes jump by factors of order h; no coefficient dominates on the circle, and the zeros come within 6·10⁻⁴ of it (v260). No sector or dominance argument was found.
+2. *A reciprocal relation.* The conjugate reciprocal of P_{h,Q} is P_{h,1/Q}, a polynomial of the same kind and not a multiple of P_{h,Q}; no relation between the two beyond the Remark above was found.
+3. *Winding number.* By (a), (b) the winding number of P_{h,Q}(e^{it}) is not a fixed function of h such as ⌊h/5⌋: zeros cross the circle as h grows. So there is no deformation in h that keeps the circle free of zeros, and a proof by Rouché's theorem uniform in h is excluded. An analytic proof for Q = e^{2πi/h} would have to locate one zero near T = −1 to better than its distance from the circle (below 0.1/h); the statement is of arithmetic kind there, not of geometric kind.
+
+So the reduction modulo the primes of h (Theorem 293) stays the only argument that proves anything, and the three directions give no proof. What they give is the Remark (one Q is enough) and the picture (a), (b).
+
 ## 4. Open
 
 1. All odd h. Theorem 293 needs, for one prime ℓ of h, that ℓ ∤ N_r for the cofactor r. For h with two prime factors, h = ℓ₁^a·ℓ₂^b, this could fail only if ℓ₁ | N_{ℓ₂^b} and ℓ₂ | N_{ℓ₁^a} at the same time; no such pair exists below 10⁴. Whether one exists at all is not known. A proof for all h would need a second argument for such pairs, for example one that uses both primes, or the size of the roots. What was tried on 22 Dec and did not give a proof: an argument from sizes (the roots come within 6·10⁻⁴ of the circle, so there is no margin); a closed form for R_r (R₃ = −2, but N₅ = 29² shows no pattern); induction over the prime factors (the reduction gives a common root in characteristic ℓ only, not in characteristic 0). The form of Lemma P355 is the one to show to a number theorist or to look for in the literature.
