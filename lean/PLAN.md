@@ -519,8 +519,8 @@ list whenever a fork reports a blocker or a piece is built.
 | Ring of Laurent series in `z` with Gaussian decay | not needed | v156 done in `ZR K` with slope-one cones (8b13c7d): Lemma P149 (ii), P150, Theorem 150, Corollary 30 (a)–(c) | done (P149 (i), (iii), Λ₂ expansion, Corollary 30 (d) open) |
 | Fine's transformation in general (via Heine) | small | QSeries; future uses | open |
 | Hecke-type formulas `N⁺₃ = F₁`, `N⁺₁ = −F₃` (Bailey pairs) | medium | BLR paper Corollary 1.2 | open |
-| v151 Corollary 27 | medium | v197 Corollary 58 (c) | open |
-| Function fields of curves / an algebraic proof of v242 Lemma P326 (a) | large (or a new proof) | v242 Lemma P326 (a), (1.2); Lemma P327, Theorem 260, Corollary 104 | open |
+| v151 Corollary 27 | — | v197 Corollary 58 (c) | done (491c9dd); Corollary 58 (c) in progress |
+| Function fields of curves / an algebraic proof of v242 Lemma P326 (a) | — | v242 Lemma P326 (a) | done: algebraic proof without Liouville (74c9d62, `G3Fermat.lean`); (1.2), P327, Theorem 260, Corollary 104 in progress |
 | Appell–Lerch decomposition of `g₃` (Jang–Löbrich eq. (7)) | cited; hypothesis | v238 Lemma P319, Theorem 251, Corollary 103 | used as explicit hypothesis `g3_JL7` (with Theorem 2.5 as `g3_JL25`); P319, Theorem 251, Corollary 103 formalised; the rate (4.5) only up to a factor e^{K/√t} |
 | (K5) of Gordon–McIntosh and Andrews' relation (second-order mock theta identities) | large (Appell–Lerch) | v63 Proposition B, Corollary B (now proved with them as hypotheses) | cited hypotheses |
 | Modularity of `M^±` (Jang–Löbrich Lemma 3.1) | large (modular forms) | v238 Corollary 103 (the limits are proved) | cited, not formalised |
