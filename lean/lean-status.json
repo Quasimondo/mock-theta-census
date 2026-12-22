@@ -1306,8 +1306,26 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/Bailey135.lean",
-     "line": 726,
+     "line": 625,
      "scope": "**Lemma P108** (v135): for every integer `a`, with `r = X`, `Q = X²`, `Π_r = (−r; Q)∞/(Q)∞`, `Π_Q = (−Q; Q)∞/(Q)∞` and `1/(Q)_m = 0` for `m < 0` (`bp_ι`): (D) `Σ_i r^{i²}(−r; Q)_i/((Q)_{i−a}(Q)_{i+a}) = r^{a²}Π_r`; (V) `Σ_i r^{i²}(−r; Q)_{i+1}/((Q)_{i−a}(Q)_{i+a+1}) = (r^{a²} + r^{(a+1)²})Π_r`; (H) `H_a = Σ_i r^{i²−2i}(1 − Q^{2i+1})(−r; Q)_i/((Q)_{i−a}(Q)_{i+a+1}) = r⁻¹(r^{(a−1)²} + r^{a²} + r^{(a+1)²} + r^{(a+2)²})Π_r`; (S) `Σ_i Q^{i(i+1)/2}(−Q; Q)_i/((Q)_{i−a}(Q)_{i+a+1}) = Q^{a(a+1)/2}Π_Q`; (E) `Σ_i Q^{i(i−1)/2}(−Q; Q)_i/((Q)_{i−a}(Q)_{i+a}) = (Q^{a(a−1)/2} + Q^{a(a+1)/2})Π_Q`; (K) `K_a = Σ_i Q^{i(i−3)/2}(1 − Qⁱ)(−Q; Q)_i/((Q)_{i−a}(Q)_{i+a}) = Q⁻¹(Q^{(a−1)(a−2)/2} + Q^{a(a−1)/2} + Q^{a(a+1)/2} + Q^{(a+1)(a+2)/2})Π_Q`; and `H_a − H_{a+1} = r⁻¹(r^{(a−1)²} − r^{(a+3)²})Π_r`, `K_a − K_{a+1} = Q⁻¹(Q^{(a−1)(a−2)/2} − Q^{(a+2)(a+3)/2})Π_Q`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 130",
+   "v": 135,
+   "kind": "Theorem",
+   "label": "130",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.Bailey13.theorem130",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/Bailey135T130.lean",
+     "line": 571,
+     "scope": "**Theorem 130** (v135): the table of Observation M26 (c), `𝔘[a] = Π_r·N(1,1)`, `𝔘[b] = Π_r·r·N(3,1)`, `𝔘°[a] = Π_Q·Q³·N(4,1)`, `𝔘°[b] = Π_Q·N(2,1)`, `𝔙[a] = Π_r·r³·N(4,4)`, `𝔙[b] = Π_r·N(2,4)`, `𝔙°[a] = Π_Q·N(1,4)`, `𝔙°[b] = Π_Q·Q⁻¹·N(3,4)`."
     }
    ]
   },
