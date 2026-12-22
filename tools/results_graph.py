@@ -454,8 +454,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      266: 'The z-family, roots of unity',                          # the growing integral at an angle: the saddle is the pass; one contour per sector
                      267: 'The z-family, roots of unity',                          # the growing integral at an angle proved for 0.30 <= a <= 0.95 by a certified contour
                      268: 'The z-family, roots of unity',                          # the growing integral at an angle for 0.05 <= a <= 0.30 in a sector, contour past i pi
-                     269: 'The z-family, roots of unity',
-                     270: 'The z-family, roots of unity'}                          # the growing integral at an angle completed for 0.05 <= a <= 0.99, 0 <= arg x <= 60
+                     269: 'The z-family, roots of unity',                          # the growing integral at an angle completed for 0.05 <= a <= 0.99, 0 <= arg x <= 60
+                     270: 'The z-family, roots of unity'}                          # the growing integral up to z = 1: 0.95 <= a <= 1, right-hand ray below the real axis
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

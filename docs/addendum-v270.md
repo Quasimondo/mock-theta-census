@@ -4,7 +4,26 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026 (Mario: "Ok do that one firs
 
 **Searched first** (topic "The z-family, roots of unity"; keywords "z = 1", "layer", "a → 1"). Related: v269 (Lemma P364 (c): the contour of v267 up to a = 0.99; its §4 names the obstacle: the rate η\* = 2π(1 − a) on the real axis); v267 (Lemma P362, Theorem 299); v265 (Theorem 298, which holds for 0 < a ≤ 1, and Corollaries 132, 133); v263 and v258 (z → 1 at real x: there the decaying saddle is not negligible in the layer a = 1 − c/X); v24 Proposition M (the value of I(0), which is the integral of this addendum at a = 1).
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 23 Dec 2026, `psi_star/v270/check_v270.py`, `run_log_check_v270.txt`, 4 checks, all pass, 70 seconds). Own code, except check 1, which reruns the certificate.
+
+Read:
+- **Lemma P365, the certificate script** (`certify_z1.py`), for soundness. It patches the root W₀ of v267's module to the analytic branch (−1 + (1 + 4e^{−2πia})^{1/2})/2; the module's w₀ and w₀′ then use it, and Re(1 + 4e^{−2πia}) > 1 on [0.95, 1] makes the principal root that branch. The core and both line pieces are certified by v267's unchanged functions (read in the check of v267). The right ray is certified at the point R_k − i, where R_k is a lower bound of the corner over the box, so every point of the true ray r ≥ corner is reached from it.
+- **The ray argument**: arg(1 + e^{r−ih}) ∈ (−h, 0) is equivalent to sin h > 0. So Im V′ ≥ h and Re V′ ≤ −r, and along the ray Im D grows by at least h = 1 per unit length while |w − w₀| grows by at most 1.
+- **(ii)**: η_L ≤ 1.307 < π − 1.8 keeps the contour off the cuts of Li₂(−e^w) at Im w = ±π.
+- **Theorem 302**: the right-hand arc for ε > 0, and for ε = 0 the rate 2/|t| from η = −1 at a = 1; the sign at a = 1 by continuity.
+- **Corollary 137**: the four numbers of the proof (0.0140, 0.0771, 0.0563 ≥ 0.054, 0.0955 ≥ 0.095), and θ = 84.5° − ε ∈ [24.5°, 44.5°] within the range θ ≤ 45° of Lemmas P357, P360.
+
+**No gap found.**
+
+Tested:
+1. The certificate rerun at 128 bits instead of 64: CERTIFIED.
+2. The contours rebuilt from `z1.json` and sampled with my own dilogarithm: 830 contours (801 values of a, the box ends and a = 1, both boxes at shared ends), every piece out to Re w = ±40. Min Im D/min(d², d) = 0.5151 (at least 0.05 is needed), max Re D/min(d², d) = −0.4065. (ii) and (iii) hold, and on the ray r − i (51 values of a) Im V′ ≥ 1 and Re V′ ≤ −r.
+3. Theorem 302 with Faddeev's function from my product formula and G by quadrature over C_a, with W₀ as the analytic branch. At a = 0.955, 0.985 and 1, (G/T_grow − 1)/t converges as |x| = 1/40, 1/80, 1/160 to one complex number for 10°, 25°, 40° and 60°: 0.1835 + 0.003i, 0.1837 + 0.0007i and 0.1836 − 0.0005i. The spread over the angles is at most 6·10⁻⁴. At a = 0.96 (30°, |x| = 1/80) the contour of v270 and that of v269 (c) give the same G, to 1.5·10⁻⁷.
+4. Corollary 137 (i), with F from its q-series, at a = 0.96, 0.99 and 1, at 42°, 50° and 58°, and at |x| = 1/40, 1/80, 1/160: |F − T_grow − 1/(1 − 2z)|/(|x|(|T_grow| + 1)) ≤ 1.96, and it falls as |x| decreases (to 1.03–1.17 at 1/160).
+
+*My slips:*
+- My first run of check 3 included the real direction 0°, where the product formula for Φ_b is not defined; I replaced it by 10°.
+- The comparison of the two contours first gave 2·10⁻⁶. The cause was the trapezoid error at the corners; a finer step (0.0008) gives 1.5·10⁻⁷.
 
 Scripts and outputs: `psi_star/v270/certify_z1.py` (the certificate; seconds), `run_log_certify.txt`, `z1.json`, `check_z1.py` (4 numerical checks, all pass, 10 s), `run_log_check.txt`.
 
