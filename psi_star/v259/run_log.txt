@@ -1,0 +1,25 @@
+PASS 1. sum q^(j^2+j)/(q)_2j = G(-q)/(q;q^2), sum q^(j^2+2j)/(q)_(2j+1) = H(q^4)/(q;q^2), sum q^(n^2)/(q^4;q^4)_n = G(q)/(-q^2;q^2), sum q^(n^2+2n)/(q^4;q^4)_n = H(q)/(-q^2;q^2): exact to order 240
+PASS 2. (g, h) under S, T and gamma: 6.4e-36, 6.7e-36, 1.2e-35; 2 c s1 s2 - 1 = 2.4e-35, s2/s1 - phi = 0.0
+PASS 3. Lemma P352: D(0), D(1/b), D(b), D(b + 1/b) are the stated multiples of B/((q;q^2)(-r^2;r^2)), four points x (max rel err 1.0e-34)
+PASS 4. Theorem 289 from the series: I(1/b) = e^{-3 pi i/(5x)} I(0)/phi, I(b) = e^{-3 pi i x/5} I(0)/phi, I(b + 1/b) = -e^{-3 pi i (x + 1/x)/5} I(0), four points x (max rel err 1.2e-34)
+PASS 6. Theorem 290: lambda_{m,n} from the recurrences = I(m b + n/b)/I(0) from the series, |m|, |n| <= 3 at x = 0.3 + 0.2i (max rel err 1.4e-31)
+   zeros of c_X(k/X), odd X <= 75, 0 <= k < X: [(5, 1), (15, 1), (25, 1), (35, 1), (45, 1), (55, 1), (65, 1), (75, 1)]
+   smallest nonzero normalised value |c|/(phi |j_k| + |l_k|): 0.4339 at (X, k) = (7, 2)
+PASS 7a. Corollary 123: among a = k/X the coefficient c_X vanishes exactly at k = 1, 5 | X (odd X <= 75)
+     X =  5: rel err of I(b)/I(0), I(b + 1/b)/I(0), I(0): 1.7e-13 3.0e-13 1.5e-13
+     X =  7: rel err of I(b)/I(0), I(b + 1/b)/I(0), I(0): 8.7e-14 7.9e-14 3.3e-14
+     X =  9: rel err of I(b)/I(0), I(b + 1/b)/I(0), I(0): 1.1e-13 1.4e-13 1.4e-13
+     X = 15: rel err of I(b)/I(0), I(b + 1/b)/I(0), I(0): 6.3e-14 5.1e-13 3.3e-14
+     X = 25: rel err of I(b)/I(0), I(b + 1/b)/I(0), I(0): 1.9e-13 1.5e-12 2.3e-13
+PASS 5, 9b. Theorem 289 (0), (2), (3) at x = 1/X by quadrature, X = 5, 7, 9, 15, 25 (max rel err 1.5e-12)
+     X =  7, k = 2: c_X(k/X)/I(0) = 0.00550730+0.98524840i (recurrence), rel distance to quadrature 2.4e-13
+     X =  7, k = 3: c_X(k/X)/I(0) = -1.80728270-2.19976787i (recurrence), rel distance to quadrature 9.4e-14
+     X =  9, k = 2: c_X(k/X)/I(0) = -0.08200365-2.05345980i (recurrence), rel distance to quadrature 1.5e-13
+     X =  9, k = 4: c_X(k/X)/I(0) = -3.74306094+0.57435694i (recurrence), rel distance to quadrature 2.2e-13
+     X = 15, k = 2: c_X(k/X)/I(0) = 2.04274974-0.90949078i (recurrence), rel distance to quadrature 2.4e-13
+     X = 15, k = 3: c_X(k/X)/I(0) = -1.80901699+1.31432778i (recurrence), rel distance to quadrature 7.6e-14
+PASS 7b. c_X(k/X)/I(0) from the recurrence against quadrature, six cases (max rel err 2.4e-13)
+PASS 8. G(q)H(-q) + G(-q)H(q) = 2/(q^2;q^4)^2 exactly to order 240; (q;q^2)(p;p^2) = sqrt2 q^{1/24} p^{1/24} (max rel err 3.9e-35)
+PASS 9a. Theorem 289 (0): c D(0) = e^{-pi i/4} e^{-pi i (x + 1/x)/30}/(2 sin(pi/5)) from the series, four points x (max rel err 3.3e-35)
+PASS 10. Corollary 123 with J eliminated: psi_1 + f_1/2 and e^{pi i x} psi_0/q + e^{-pi i x} f_0/2, three points x (max rel err 1.7e-34)
+11 of 11 checks passed in 6 s

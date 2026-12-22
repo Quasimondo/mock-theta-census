@@ -107,7 +107,7 @@ So in this range two growths multiply: |Π(a, X)| ≍ X^{1/2}·e^{Vol(z)·X/2π}
 
 At a = 1/X the three arguments are b − 1/b, b, b + 1/b (a/b = b), z = ζ, z^X = 1, θ = 0, Y₊ = φ, and the recurrence of Lemma P350 (2) is the Fibonacci recurrence I_{n+1} = I_n + I_{n−1}.
 
-**Observation M104 (numerical; not proved).** For every odd X ≥ 3, at x = 1/X:
+**Observation M104 (numerical; not proved).** *(Added 22 Dec: proved in v259, Corollary 121, as the case x = 1/X of the identity I(b + 1/b) = −φ·e^{−3πi/(5x)}·I(b), which holds for every x in the upper half-plane and for real 0 < x ≤ 1; there also I(0) ≠ 0, so c_X(1/X) = 0 exactly when 5 | X.)* For every odd X ≥ 3, at x = 1/X:
 
   φ·I(b) = ω_X·I(b + 1/b),  ω_X := e^{3πi(X−5)/5}  (a fifth root of unity, depending on X mod 10).
 
@@ -133,7 +133,7 @@ Why a = 1/X is special (heuristic): in the layer a = c/X one finds numerically |
 
 ## 5. Open
 
-1. A proof of Observation M104: φ·I(b) = e^{3πi(X−5)/5}·I(b + 1/b) at x = 1/X, X odd.
+1. A proof of Observation M104: φ·I(b) = e^{3πi(X−5)/5}·I(b + 1/b) at x = 1/X, X odd. *(Done in v259, Theorem 289 and Corollary 121. At the points a = k/X, v259 Corollary 122 finds no other zero for odd X ≤ 75.)*
 2. Whether c_X(a) has other zeros with |θ| < θ_c. None in the sample of check 5. Theorem 288 excludes them for a in a compact subset of (0, 1) and large X; open are small X, and a_X → 0 or 1 (ChatGPT's next target: a_X → 0 with X·a_X → ∞, to be matched with the layer a = c/X of v255, v256).
 3. At z = ζ with 5 | X: the asymptotics of F(ζ; ζe^{−s}) (check 7 suggests C·s^{1/2}·e^{2σ(0)/(X²s)}), from the next term in Theorem 286.
 4. An explicit X₀(K) in Theorem 288; the sample suggests X₀([0.1, 0.9]) = 7.

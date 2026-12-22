@@ -235,7 +235,7 @@ For X = 1 this says: F(z; q) → 1/(1 − 2z) as q → 1⁻, for z = e^{iθ} wit
 
 Proof. (a) Theorem 286 (3) with c = 2 − 2a and c = 4 − 2a; 𝔖(θ, c + 2; τ) = e^{−2u₊}·𝔖(θ, c; τ) = 𝔖(θ, c; τ)/Y₊. Re(1/τ) = 1/(πX²ε) and Im(1/τ) = 1/(πX). (b) Insert (a) into the formula in the proof of Theorem 287; J, the integrals and P are bounded near x = 1/X, and their values at x differ from those at 1/X by o(1). Re(S_θ(u₊)/τ) = σ(θ)/(πX²ε) + O(1) = 2σ(θ)/(X²s) + O(1). (c) In the proof of v254 Theorem 283, |P·I((a−1)/b)| = |Π(a, X)|·(1 + O(1/X)) → ∞ and |P·I(a/b)| → 0 as X → ∞; and |Y₊| ≥ 1. ∎
 
-Whether c_X(a) can vanish for some odd X and real a was not known when this was written; the checks (v254 check 3a; check 8 here) show growth at the predicted rate in every case tried. *(Added 22 Dec: it can. v258, Observation M104 (numerical, to 10⁻¹⁰): at a = 1/X, φ·I(b) = e^{3πi(X−5)/5}·I(b + 1/b), so c_X(1/X) = 0 exactly when 5 | X.)*
+Whether c_X(a) can vanish for some odd X and real a was not known when this was written; the checks (v254 check 3a; check 8 here) show growth at the predicted rate in every case tried. *(Added 22 Dec: it can. v258, Observation M104 (numerical, to 10⁻¹⁰; proved in v259, Corollary 121): at a = 1/X, φ·I(b) = e^{3πi(X−5)/5}·I(b + 1/b), so c_X(1/X) = 0 exactly when 5 | X.)*
 
 ## 7. Checks (`psi_star/v257/stokes.py`)
 

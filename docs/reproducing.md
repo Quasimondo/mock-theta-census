@@ -268,6 +268,7 @@ cd ../v255 && python3 odd_uniform.py                         # uniform volume ru
 cd ../v256 && python3 kernel_layer.py                         # kernel integral in the layer a = c/X: Lemma P345, Theorem 285, Corollaries 117, 118; by Claude Opus (about 70 s)
 cd ../v257 && python3 stokes.py                               # Stokes line at the odd roots: theta_c, the dual sum H against 1/(1 - 2e^{i theta}) and its saddle term, radial limit and growth of F by direct summation (105 s)
 cd ../v258 && python3 nonvanishing.py                         # the coefficient c_X(a): two forms, uniform ratio of the state integrals, sample of nonvanishing, zeros at a = 1/X for 5 | X, power of s from the series (about 15 minutes)
+cd ../v259 && python3 lattice.py                              # the state integral on the lattice b Z + Z/b: I(0) elementary, the golden-ratio relations, zeros of c_X(k/X), fifth-order relations (6 s)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)
