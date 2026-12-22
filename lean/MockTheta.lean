@@ -240,8 +240,11 @@ public import MockTheta.BlrRadialBound
 public import MockTheta.BlrRadialLimit
 public import MockTheta.BlrRadialP339
 public import MockTheta.BlrRadialThm275
+public import MockTheta.K154Moments
 public import MockTheta.G3Shift
 public import MockTheta.G3Unify
 public import MockTheta.G3RatFunc
 public import MockTheta.G3Cor102
 public import MockTheta.G3P326
+public import MockTheta.K154Thm
+public import MockTheta.K155P148
