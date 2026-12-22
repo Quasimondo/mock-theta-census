@@ -107,7 +107,7 @@ So in this range two growths multiply: |Π(a, X)| ≍ X^{1/2}·e^{Vol(z)·X/2π}
 
 At a = 1/X the three arguments are b − 1/b, b, b + 1/b (a/b = b), z = ζ, z^X = 1, θ = 0, Y₊ = φ, and the recurrence of Lemma P350 (2) is the Fibonacci recurrence I_{n+1} = I_n + I_{n−1}.
 
-**Observation M104 (numerical; not proved).** *(Added 22 Dec: proved in v259, Corollary 121, as the case x = 1/X of the identity I(b + 1/b) = −φ·e^{−3πi/(5x)}·I(b), which holds for every x in the upper half-plane and for real 0 < x ≤ 1; there also I(0) ≠ 0, so c_X(1/X) = 0 exactly when 5 | X.)* For every odd X ≥ 3, at x = 1/X:
+**Observation M104 (numerical; not proved).** *(Added 22 Dec: proved in v259, Corollary 121 (and already a consequence of Proposition M of v24, of which v259's Theorem 289 is a restatement; noted in the check of v259), as the case x = 1/X of the identity I(b + 1/b) = −φ·e^{−3πi/(5x)}·I(b), which holds for every x in the upper half-plane and for real 0 < x ≤ 1; there also I(0) ≠ 0, so c_X(1/X) = 0 exactly when 5 | X.)* For every odd X ≥ 3, at x = 1/X:
 
   φ·I(b) = ω_X·I(b + 1/b),  ω_X := e^{3πi(X−5)/5}  (a fifth root of unity, depending on X mod 10).
 

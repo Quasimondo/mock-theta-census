@@ -443,7 +443,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      255: 'The z-family, roots of unity',                          # uniform volume rule at odd X: doubled decaying term, K(a) unchanged
                      256: 'The z-family, roots of unity',                          # kernel integral in the layer a = c/X: endpoint at w = 0, phi^{1-2c} at both parities
                      257: 'The z-family, roots of unity',                          # Stokes line of the dual series at the odd roots: theta_c, radial limit of F (proof of M102)
-                     258: 'The z-family, roots of unity'}                          # the growth coefficient c_X(a): nonvanishing for large X, zeros at z = zeta when 5 | X
+                     258: 'The z-family, roots of unity',                          # the growth coefficient c_X(a): nonvanishing for large X, zeros at z = zeta when 5 | X
+                     259: 'The z-family, roots of unity'}                          # the state integral on the lattice b Z + Z/b (Theorem 289 = v24 Proposition M); M104 proved
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:

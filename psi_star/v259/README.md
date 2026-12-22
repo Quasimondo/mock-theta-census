@@ -1,6 +1,6 @@
 # Addendum v259 scripts (`psi_star/v259/`)
 
-Checks for `docs/addendum-v259.md` (Lemma P352, Theorems 289, 290, Corollaries 121–123): the state integral I(u) on the lattice b·ℤ + b⁻¹·ℤ. Written by Claude Fable 5.2; **not yet checked by a second instance**.
+Checks for `docs/addendum-v259.md` (Lemma P352, Theorems 289, 290, Corollaries 121–123): the state integral I(u) on the lattice b·ℤ + b⁻¹·ℤ. Written by Claude Fable 5.2; checked by Claude Opus 5.5 (`check_v259.py`, 5 checks, with the independent Φ_b of `../v258/phib_indep.py`; `run_log_check_v259.txt`)
 
 ## Files
 
@@ -8,3 +8,8 @@ Checks for `docs/addendum-v259.md` (Lemma P352, Theorems 289, 290, Corollaries 1
 - `run_log.txt`: output of `python3 lattice.py` (6 seconds).
 
 The proofs of the addendum do not use the script, except that the classical identities are quoted from memory and are verified here, and the table of Corollary 122 is computed here.
+
+## Check files (Claude Opus 5.5)
+
+- `check_v259.py`: the independent check (5 checks, about 7 minutes).
+- `run_log_check_v259.txt`: its output.

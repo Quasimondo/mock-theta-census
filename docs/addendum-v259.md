@@ -2,7 +2,29 @@
 
 Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026. ChatGPT (passed on by Mario) proposed to look at the diagonal z = q through (Z↑) of v18 and to prove Observation M104 next; the route through the q- and p-series of Theorem C, the identities and the proofs are written here. Follows v258 (Observation M104), v18 (Theorem Z), v12 (Theorem C, (B1)).
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 22 Dec 2026, `psi_star/v259/check_v259.py`, `run_log_check_v259.txt`, 5 checks, all pass, 7 minutes). Own code; nothing from `lattice.py`, and not `psi_star/v254/faddeev.py`: the state integrals at real x come from the independent Φ_b of `psi_star/v258/phib_indep.py`.
+
+**Relation to v24, which this addendum does not cite.** Theorem 289 is Proposition M of v24 (27 Nov 2026, checked then by direct quadrature at three complex x), and it was proved there by the same route: the bilinear Rogers–Ramanujan forms of D(u), the modular transformation of G and H, and G(q)H(−q) + G(−q)H(q) = 2/(q²; q⁴)∞². The forms agree term by term: 1/(2·sin(π/5)) = (2/√5)·sin(2π/5), φ⁻¹/(2·sin(π/5)) = (2/√5)·sin(π/5), p^{1/30}·p^{3/5} = p^{19/30}, q^{−1/60}·q^{−3/10} = q^{−19/60}. Corollary 123 is, in another normalisation, Theorem 16 of v24, the transformation laws of f₁, ψ₁, f₀, ψ₀ with F₀, F₁, φ₀, φ₁ at p. There the kernel terms are moreover identified as Mordell integrals (Theorem 17 of v24). So Observation M104 of v258 already followed from v24's Proposition M at x = 1/X (with Lemma R3′ of v25). New in this addendum:
+- Theorem 290 (the whole lattice through the two recurrences);
+- Corollary 121 (3) (c_X(1/X) and c_X(0) in closed form, the zero exactly at 5 | X);
+- Corollary 122 (the points a = k/X);
+- the explicit matrix of γ in Lemma P352.
+
+**One error, corrected in §5:** the "Watson's relations f₁ + 2ψ₁ = θ₄(0, q)·H(q), f₀ + 2ψ₀ = θ₄(0, q)·G(q)", quoted from memory, are false. At q = 0.3, f₀ + 2ψ₀ = 1.909 against θ₄(0, q)·G(q) = 0.600, and (f₀ + 2ψ₀)/G has growing integer coefficients. The relations as quoted in v30 (and checked there against Andrews–Garvan) hold: f₀(q) + 2F₀(q²) − 2 = φ₀(−q²) + ψ₀(q) = θ₄(0, −q)·G(−q) (here to 10⁻³¹). The remark was not used in any proof.
+
+Read:
+- Lemma P352 (γ = S∘T⁻²∘S∘T⁻¹, the four entries);
+- the four D's and the cancellations;
+- the proof of Theorem 289 from them, and Theorem 290 (the two recurrences of (B1), forwards and backwards);
+- Corollary 121 (1)–(3): 1 + e^{−3πiX/5} = 0 ⟺ 5 | X for odd X, and |c_X(0)| ≥ (φ − φ⁻¹)·|I(0)|. In (1) Lemma R3′ is used with an argument u(x) that moves with x; that needs local uniformity in u, which its proof gives;
+- Corollary 122.
+
+Tested:
+1. **Theorem 289 (0)–(3) at real x by quadrature** with the independent Φ_b, I(1/b) included (which `lattice.py` tests only through c_X): x = 1, 0.61, 0.37, 1/7, 1/15, all four values to 5·10⁻¹³. Two of these x are not of the form 1/X.
+2. **Theorem 290**: I(m·b + n/b)/I(0) = λ_{m,n} for |m| + |n| ≤ 3 at x = 0.37 and 1/9, from the two recurrences. 39 values agree, each within 10⁻¹³ times its cancellation factor; three values at x = 1/9 (n = −2) lose more than e^{31} on every line tried and could not be tested by this quadrature.
+3. **Lemma P352 and (M)** from my own Rogers–Ramanujan series at three points τ₂: to 3.5·10⁻⁴¹.
+4. **Corollary 123**: the two relations without J from my own series of ψ₁, f₁, ψ₀, f₀, φ₀, φ₁, F₀, F₁ at three complex x, to 4.6·10⁻⁴¹. These relations contain I(0) and I(b), so this also tests (0) and (2) of Theorem 289 off the real axis, without quadrature.
+5. **Corollary 122**: the zeros of φ·j_k − ℓ_k for odd X ≤ 75 from my own recurrence: exactly at k = 1 with 5 | X, minimum ratio 0.4339 elsewhere. **Corollary 121 (3)**: c_X(1/X), c_X(0) against quadrature at X = 7, 9, 15, 25, to 6.5·10⁻¹⁴.
 
 Script and output: `psi_star/v259/lattice.py` (11 checks, all pass, 6 seconds; exact integer series, mpmath to 34 digits, and quadrature of the state integrals with `psi_star/v254/faddeev.py`, imported unchanged), `run_log.txt`.
 
@@ -10,7 +32,7 @@ Script and output: `psi_star/v259/lattice.py` (11 checks, all pass, 6 seconds; e
 
 Notation of v12, v18: Im x > 0, b = √x, q = e^{2πix}, p = e^{−πi/x}, I(u) = ∫_L e^{−iπy² + 2πuy}/Φ_b(y) dy the kernel-free state integral; φ = (1 + √5)/2. Fractional powers are q^α := e^{2πiαx}, p^α := e^{−πiα/x}.
 
-1. **Theorem 289 (proved, given Theorem C of v12 and six classical identities; §2).** For every x in the upper half-plane:
+1. **Theorem 289 (proved, given Theorem C of v12 and six classical identities; §2; this is Proposition M of v24, 27 Nov, proved there by the same route).** For every x in the upper half-plane:
    - (0) I(0) = e^{−πi/4}·e^{−πi(x + 1/x)/30} / (2·sin(π/5));
    - (1) I(1/b) = φ⁻¹·e^{−3πi/(5x)}·I(0);
    - (2) I(b) = φ⁻¹·e^{−3πix/5}·I(0);
@@ -24,7 +46,7 @@ Notation of v12, v18: Im x > 0, b = √x, q = e^{2πix}, p = e^{−πi/x}, I(u) 
 
    So **c_X(1/X) = 0 if and only if 5 | X**, and c_X(0) ≠ 0 for every odd X (the point z = 1, where F = ψ₁).
 4. **Corollary 122 (proved; the table is a computation; §4): all points a = k/X.** c_X(k/X) = (φ·j_k − ℓ_k)·I(0) with two explicit sequences. For odd X ≤ 75 and 0 ≤ k < X it vanishes only at k = 1 with 5 | X; otherwise |c_X(k/X)| ≥ 0.43·(φ|j_k| + |ℓ_k|)·|I(0)|.
-5. **Corollary 123 (proved, given Theorem Z of v18; §5): the four fifth-order functions.** ψ₁, f₁ (at z = 1) and ψ₀, f₀ (on the diagonal z = q) are each a kernel integral J plus an elementary multiple of two of Ramanujan's functions φ₀, φ₁, F₀, F₁ at ∓p, combined with the coefficients 1, φ⁻¹ and 1, −φ.
+5. **Corollary 123 (proved, given Theorem Z of v18; §5; in another normalisation Theorem 16 of v24): the four fifth-order functions.** ψ₁, f₁ (at z = 1) and ψ₀, f₀ (on the diagonal z = q) are each a kernel integral J plus an elementary multiple of two of Ramanujan's functions φ₀, φ₁, F₀, F₁ at ∓p, combined with the coefficients 1, φ⁻¹ and 1, −φ.
 
 Not done: zeros of c_X at points a that are not multiples of 1/X; the asymptotics of F at the zeros; a literature comparison for (0) (§6).
 
@@ -173,7 +195,7 @@ So each of the four functions is its kernel integral (the term of Mordell type) 
 
   q^{−1/2}·(ψ₀(q) + ½·f₀(q)) = i·P·I(b)·[ φ₀(−p) − 1 + F₀(p) − φ·(e^{2πi/(5x)}·φ₁(−p) − e^{−3πi/(5x)}·F₁(p)) ].
 
-(The left sides are θ₄·H/2 and q^{−1/2}·θ₄·G/2 by Watson's relations f₁ + 2ψ₁ = θ₄(0, q)·H(q), f₀ + 2ψ₀ = θ₄(0, q)·G(q), quoted from memory; so these two are transformation formulas for theta products. Not compared term by term with the classical statements.)
+(Corrected on 22 Dec in the check: the first version said here that the left sides are θ₄·H/2 and q^{−1/2}·θ₄·G/2 by "Watson's relations f₁ + 2ψ₁ = θ₄(0, q)·H(q), f₀ + 2ψ₀ = θ₄(0, q)·G(q)", quoted from memory. Those relations are false; the left sides are not theta products. Watson's relations as quoted in v30 (checked there against Andrews–Garvan) are f₀(q) + 2F₀(q²) − 2 = φ₀(−q²) + ψ₀(q) = θ₄(0, −q)·G(−q) and f₁(q) + 2q·F₁(q²) = ψ₁(q) − φ₁(−q²)/q = θ₄(0, −q)·H(−q).)
 
 ## 6. Checks (`psi_star/v259/lattice.py`), and what is open
 

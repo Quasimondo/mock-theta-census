@@ -1,0 +1,17 @@
+   x        |I(0)/formula - 1|   I(1/b)    I(b)      I(b+1/b)   (relative errors of (1), (2), (3))
+   1.0000   5.0e-13            3.6e-14   3.6e-14   4.6e-14   (max cancellation e^1.1)
+   0.6100   5.1e-13            1.9e-14   9.2e-15   9.2e-14   (max cancellation e^0.9)
+   0.3700   2.0e-13            1.0e-14   1.4e-15   1.1e-14   (max cancellation e^0.8)
+   0.1429   2.0e-13            2.5e-14   7.0e-16   2.3e-14   (max cancellation e^0.7)
+   0.0667   2.0e-13            5.5e-14   1.5e-15   5.3e-14   (max cancellation e^0.7)
+PASS 1. Theorem 289 (0)-(3) at real x = 1, 0.61, 0.37, 1/7, 1/15 by quadrature with an independent Phi_b (max rel. err 5.1e-13)
+   worst lattice value: x = 0.1111, (m, n) = (-2, 1), rel. err 1.8e-14 with cancellation e^0.5
+   not testable here (cancellation above e^25 on every line tried): [(0.1111, -1, -2, np.float64(36.1)), (0.1111, 0, -2, np.float64(34.8)), (0.1111, 1, -2, np.float64(31.3))]
+PASS 2. Theorem 290: I(m b + n/b)/I(0) = lambda_{m,n}, |m| + |n| <= 3, x = 0.37, 1/9: 39 values, each within 10^-13 e^{cancellation} (max ratio 0.11)
+PASS 3. Lemma P352 (the matrix of gamma) and (M) from own Rogers-Ramanujan series at three points (max err 3.5e-41)
+   v259 section 5 quotes f_1 + 2 psi_1 = theta_4 H and f_0 + 2 psi_0 = theta_4 G (not used in any proof): at q = 0.3 the differences are 1.3090 and 3.4583, so these are false as stated
+PASS 4. Corollary 123: the two relations without J from own series at three complex x (max rel. err 4.6e-41)
+   zeros (X, k): [(5, 1), (15, 1), (25, 1), (35, 1), (45, 1), (55, 1), (65, 1), (75, 1)]; min |phi j - l|/(phi|j| + |l|) elsewhere: 0.4339
+PASS 5. Corollary 122: zeros exactly at k = 1, 5 | X for odd X <= 75, minimum ratio 0.4339 elsewhere; Corollary 121 (3) against quadrature, X = 7, 9, 15, 25 (6.5e-14)
+
+5 of 5 checks passed in 422.2 s
