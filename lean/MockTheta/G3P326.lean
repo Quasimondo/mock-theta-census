@@ -18,7 +18,8 @@ for `X₀, Y`,
 `S_fwd(Y) = Y^{−1} T_m(X₀Y^{−1}, X₀^{−1}Y^{−1}) / Δ_m(X₀Y^{−1}, X₀^{−1}Y^{−1})` and
 `S_tail(Y) = (1 − Δ_m(X₀Y, X₀^{−1}Y))/X₀ − Y T_m(X₀Y, X₀^{−1}Y)`.
 Part (a) (the Fermat-curve product identity, proved in the addendum by Liouville's theorem on the
-Fermat curve) and the derivative identity (1.2) of part (b) are not formalised.
+Fermat curve) is formalised in `G3Fermat.lean` by an algebraic argument; the derivative identity
+(1.2) of part (b) is not formalised here.
 -/
 
 @[expose] public section
