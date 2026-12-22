@@ -15,3 +15,5 @@ Corollary 125 (3), (4) of the addendum rest on checks 2 and 4; the rest of the a
 
 - `check_v261.py`: the independent check (5 checks, about 2.5 minutes; own arithmetic in 𝔽_ℓ[x]/(g)).
 - `run_log_check_v261.txt`: its output.
+- `check_v261_sec3.py`: the independent check of §3a, §3b (6 checks, 10 s; argument principle, roots by eigenvalues and Newton at 60 digits).
+- `run_log_check_v261_sec3.txt`: its output.

@@ -22,6 +22,16 @@ Tested:
 4. **Lemma P354** through the reduction map itself: p ↦ ρ of order r in 𝔽_ℓ[x]/(g), for h = 15, 21, 45, 63, 75 and every prime ℓ | h. The coefficients c_n vanish for n > (r − 1)/2 and equal those of 𝒲_{[r]} otherwise.
 5. **Floating point**: the closest root to the circle for odd h ≤ 31, as in v260 Observation M105 (6.1·10⁻⁴ at h = 25).
 
+**Sections 3a, 3b** (added after the check above; second check, same day, `check_v261_sec3.py`, `run_log_check_v261_sec3.txt`, 6 checks, 10 s; own code, nothing from `zero_geometry_a.py`, `zero_geometry_b.py`). Read: the proof of **Lemma P355** (Q^{(h+1)/2} = p, Σ(i − h) = −nd + n(n − 1)/2, (d + 1)·n(n + 1) ≡ n(n + 1)/2 mod h, Q^{−d} = p); the consequence in **Observation M106** (ℓ₁ ≥ ℓ₂^b − 1 and ℓ₂ ≥ ℓ₁^a − 1 force |ℓ₁ − ℓ₂| ≤ 1); the **Remark** of 3b (complex conjugation commutes with the Galois group of ℚ(Q), so R_h = 0 for one Q gives it for all). No gap in these. Tested:
+1. Lemma P355 at 50 digits for every primitive p, odd h ≤ 41, three T each (1068 cases): relative error 7·10⁻⁴⁸.
+2. M106: 13 of the 14 failing pairs have ℓ ≡ ±1 (mod r), and 7 has order 3 mod 57. Every prime listed in §3 for N₇, N₉, N₁₁, N₁₅ is ±1 mod r, except 2, which has order 3 mod 7. Those below 10⁷ divide N_r by my finite-field test.
+3. M107 (a) by the argument principle on |x| = 1 (4·10⁵ points), which agrees with the root counts: ⌊h/5⌋ zeros inside, one more at h = 39, 49, 59, 69; for h = 31 the count runs from 2 to 7 over the primitive Q.
+4. M107 (b): the zero nearest the circle lies at x = −p (T = −1) to O(1/h), with |x| − 1 as stated.
+5. M107 (c): roots by numpy eigenvalues, Newton-polished at 60 digits, cross-checked with mpmath's polyroots. **Two corrections**, made in (c): the constant c reaches 4.0 for h ≤ 33, and at h = 47, 81, 91 the minimum is a pair of different zeros, not one zero near the circle. Neither affects the assessment: crossings in (a), (b) already rule out a Rouché argument uniform in h.
+6. Assessment item 1: |a_m/a_{m−1}| = 1/(2|sin(πjm/h)|). Item 2: **corrected**. P_{h,1/Q} is the coefficientwise conjugate; the conjugate reciprocal is its reversal, and it is not a multiple of P_{h,Q}.
+
+The literature note: the abstract of arXiv:2106.12953 (M. El Bachraoui, *On the vanishing of some mock theta functions at odd roots of unity*) was read through a page reader. Besides the conjecture, it seems to also state a vanishing result for large odd n, which reads as if it conflicts with the conjecture. Not resolved without the paper; added to the library row.
+
 Script and output: `psi_star/v261/no_zeros.py` (5 checks, 43 seconds; exact arithmetic in finite fields with python-flint for the certification, mpmath for the norms), `run_log.txt`.
 
 ## 0. Summary
@@ -127,12 +137,12 @@ Notation of Lemma P355: P_{h,Q}(x) = Σ_{m=0}^{d} a_m·x^m, a_m = Q^{m²}/(Q; Q)
 
 - (a) For Q = e^{2πi/h} the number of zeros of P_{h,Q} in |x| < 1 is ⌊h/5⌋ for all odd 5 ≤ h ≤ 71 and h = 81, 91, 101, 111, **except h = 39, 49, 59, 69, where it is ⌊h/5⌋ + 1**. For Q = e^{4πi/h} it is about h/10. For the other Q it varies irregularly (h = 31: between 2 and 7).
 - (b) The exceptions come from one zero that lies close to the circle near x = Q^{1/2}·(1 + O(1/h)), that is near T = −1 in the variable of 𝒲: |x| − 1 = −0.002, −0.004, −0.004, −0.005 at h = 39, 49, 59, 69, and +0.009, +0.006 at h = 53, 63. As h grows, zeros move through the circle there.
-- (c) The smallest mirror distance min |x·x̄′ − 1| over pairs of zeros is, for the best Q, between 0.07 and 0.54 for h ≤ 33; for Q = e^{2πi/h} it is of the size c/h with c between 0.12 and 3.3 (h ≤ 111). It is always attained by one zero near the circle, not by two different zeros.
+- (c) The smallest mirror distance min |x·x̄′ − 1| over pairs of zeros is, for the best Q, between 0.07 and 0.54 for h ≤ 33; for Q = e^{2πi/h} it is of the size c/h with c between 0.12 and 3.3 for 35 ≤ h ≤ 111, and between 0.15 and 4.0 for h ≤ 33 (4.0 at h = 17; corrected by Opus's check, which took the range over all h). It is attained by one zero near the circle, except at h = 47, 81, 91 (Q = e^{2πi/h}). There the minimum comes from two different zeros with nearly the same argument, one at |x| ≈ 0.42–0.47 and one at |x| ≈ 2.1–2.3 (gap 0.050, 0.038, 0.012 against 0.054, 0.040, 0.034 for the zero nearest the circle; corrected by Opus's check, which recomputed the roots with two root finders). So R_h is also made small by mirrored pairs away from the circle.
 
 **What this means for the three directions (assessment).**
 
 1. *Sizes of the coefficients.* |a_m/a_{m−1}| = 1/(2|sin(πjm/h)|) for Q = e^{2πij/h}. For every Q some m ≤ d has jm/h close to an integer, so the sizes jump by factors of order h; no coefficient dominates on the circle, and the zeros come within 6·10⁻⁴ of it (v260). No sector or dominance argument was found.
-2. *A reciprocal relation.* The conjugate reciprocal of P_{h,Q} is P_{h,1/Q}, a polynomial of the same kind and not a multiple of P_{h,Q}; no relation between the two beyond the Remark above was found.
+2. *A reciprocal relation.* The coefficientwise conjugate of P_{h,Q} is P_{h,1/Q}, so the conjugate reciprocal of P_{h,Q} is the reversed polynomial x^d·P_{h,1/Q}(1/x) (corrected by Opus's check; it said P_{h,1/Q} itself). It is not a multiple of P_{h,Q}, since then every zero would lie in a mirrored pair; no relation between the two beyond the Remark above was found.
 3. *Winding number.* By (a), (b) the winding number of P_{h,Q}(e^{it}) is not a fixed function of h such as ⌊h/5⌋: zeros cross the circle as h grows. So there is no deformation in h that keeps the circle free of zeros, and a proof by Rouché's theorem uniform in h is excluded. An analytic proof for Q = e^{2πi/h} would have to locate one zero near T = −1 to better than its distance from the circle (below 0.1/h); the statement is of arithmetic kind there, not of geometric kind.
 
 So the reduction modulo the primes of h (Theorem 293) stays the only argument that proves anything, and the three directions give no proof. What they give is the Remark (one Q is enough) and the picture (a), (b).
