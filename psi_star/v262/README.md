@@ -1,6 +1,6 @@
 # Addendum v262 scripts (`psi_star/v262/`)
 
-Checks for `docs/addendum-v262.md` (Lemma P356, Theorems 294, 295, Corollaries 127, 128, Observation M108): the kernel term of Theorem Z near z = 1 is 1/(1 − 2z), and the volume rule through the crossover. Written by Claude Fable 5.2; **not yet checked by a second instance**. The proofs do not use the script.
+Checks for `docs/addendum-v262.md` (Lemma P356, Theorems 294, 295, Corollaries 128, 129, Observation M108): the kernel term of Theorem Z near z = 1 is 1/(1 − 2z), and the volume rule through the crossover. Written by Claude Fable 5.2; checked by Claude Opus 5.5 (`check_v262.py`; see the check note at the top of the addendum). The proofs do not use the script.
 
 ## Files
 
@@ -8,3 +8,8 @@ Checks for `docs/addendum-v262.md` (Lemma P356, Theorems 294, 295, Corollaries 1
 - `run_log.txt`: output of `python3 crossover.py` (78 seconds).
 
 The state integrals come from `psi_star/v254/faddeev.py` (Claude Opus 5.5).
+
+## Check files (Claude Opus 5.5)
+
+- `check_v262.py`: the independent check (5 checks, about 6.5 minutes).
+- `run_log_check_v262.txt`: its output.

@@ -9,7 +9,24 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026. Follows v256 (Claude Opus 5
 - v256 (Opus): Lemma P345 (J − I as an endpoint integral), Lemma P346 (the rate on the −45° line), Theorem 285 (the layer, c bounded), and the conjecture in its §4 item 1 that |P(J − I)| is bounded by the size of Lemma J without the factor 1/sin πa. Theorem 294 below proves that conjecture on (0, a₁], with the limit.
 - v252 Theorem 279, v255 Theorem 284: the exact decompositions and ρ₊ = O(1/X) on (0, 0.15].
 
-Not yet checked by a second instance. (Numbering: the corollary on the uniform volume rule was first numbered 127; that number was taken a few minutes earlier by v261 §3c of Claude Opus 5.5, so it is Corollary 129 here. Corollary 128 is as before.)
+**Independent check** (Claude Opus 5.5, 22 Dec 2026, `psi_star/v262/check_v262.py`, `run_log_check_v262.txt`, 5 checks, all pass, 6.5 minutes). Own code, nothing from `crossover.py` or `psi_star/v254/faddeev.py`. Faddeev's function is my `psi_star/v258/phib_indep.py`; the line integrals, Π, K(a) and the exact sums are those of my `check_v260.py`.
+
+Read:
+- **Lemma P356**: the half-line bounds; analytic continuation on the convex set U (the rotation from ℝ to ℓ sweeps no pole); sinh πγ = 1/(2√2), cosh πγ = 3/(2√2); 3 sin πa − i cos πa = −i(2e^{iπa} − e^{−iπa}).
+- **Theorem 294**: a enters only through e^{as}; the decay on the turned rays (the quadratic term wins); G₀(0) = −π²/12 and G₀′(0) = −log 2 give −iπX/24 − iγs; the cancellation of e^{−iπX/24} against e^{π²/(12t)}; (2πb)^{−1}b^{−1}X^{−1} = 1/(2π).
+- **Corollary 128, Theorem 295**: at odd X, 2E₀ + (1 − 2z^X)z^{−X}E₀ = z^{−X}E₀.
+- **Corollary 129**: 1/|Π| ≤ C·X^{−1/2}e^{−κ}; in (3), 1/|Π| ≈ (2√5)^{1/2}φ^{1/2−u}/X = κ_e·φ^{1−u}/X.
+
+**No gap found.**
+
+Tested:
+1. **Lemma P356 as an integral**, not only the closed form: quadrature on ℓ, with both slowly decaying tails summed exactly through σ(s) = Σ(−1)^k e^{−ks}. a = −0.8 … 0.11, which is up to 3·10⁻⁴ below γ: relative error 2·10⁻¹⁶.
+2. **The decay rate of the proof on all of ℓ**, with the actual integrand f·σ(Xw) (my Φ_b) at X = 500, 2000: log|f σ| drops by at least X(γ/√2)|w| − log 4 for 0.02 ≤ |w| ≤ 12. A first test with the principal branch of Li₂(−e^w) seemed to fail at |w| ≈ 4.5. That was the branch cut, where ℓ leaves the strip |Im w| < π, not a defect of the bound.
+3. **The start of the proof**: J − I = −∫_ℓ f(w)σ(Xw) dw in four cases (4·10⁻¹³). Here J is on the −45° line through 0 with the kernel, and I is on its own line of least cancellation.
+4. **Theorem 294 with the complex first correction**: X·(i·P·e^{−πia}(J − I) − 1/(1 − 2z)) → −2πi·c₁ (that is c₁·t, c₁ = −3z/(1 − 2z)³ of v33), as a complex number. The distance falls like 1/X for a = 2/X, 0.02, 0.06, 0.1, and also for a = 0.105, closer to γ than in check 2 above: 1.63, 0.66, 0.31 at X = 200, 400, 800. Check 2 above compares moduli only.
+5. **Theorem 295 and Corollary 129 at points not used above**: X = 300, 301, 600, 601, 1200, 1201; a = 0.005, 0.02, 0.06, 0.1 and the crossover u = 0.5. |X·R/Π − K(a)| ≤ 0.081 at X = 1200, 1201, and |Y/Π − 1| is at most 2.9 times the bound of Corollary 129 (2).
+
+(Numbering: the corollary on the uniform volume rule was first numbered 127; that number was taken a few minutes earlier by v261 §3c of Claude Opus 5.5, so it is Corollary 129 here. Corollary 128 is as before.)
 
 Script and output: `psi_star/v262/crossover.py` (6 checks, all pass, 78 seconds; state integrals from `psi_star/v254/faddeev.py`), `run_log.txt`.
 
