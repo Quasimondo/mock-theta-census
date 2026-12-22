@@ -7,7 +7,7 @@ public import QSeries.Identities.Theta
 import Mathlib.Tactic
 
 /-!
-# v115 Lemma P96 (i): the series `f(z) = Σ (p; p²)ₙ zⁿ`
+# v115 Lemma P96: the series `f(z) = Σ (p; p²)ₙ zⁿ`, `ℱ̃` and the double sums `G′(ε)`
 
 Formal setting: `p = X` (`pp`) in `K⸨X⸩` and `z ∈ K⸨X⸩` with `v(z) < 1`, which is `|p| < 1`,
 `|z| < 1` for `X`-adic sums.
