@@ -275,6 +275,7 @@ cd ../v262 && python3 crossover.py                            # the kernel term 
 cd ../v263 && python3 kernel_all_a.py                         # the kernel term is 1/(1 - 2z) for every a in (0, 1]; three terms on the side a -> 1; the layer a = 1 - c/X (154 s)
 cd ../v264 && python3 angle_map.py 60                         # F at an angle inside the disc against two saddles and 1/(1 - 2z) (exploration; 1 min; N = 120: 6 min)
 cd ../v265 && python3 kernel_angle.py                         # the kernel term at an angle (complex x, product formula for Phi_b); F against G + K + 1/(1 - 2z) (63 s)
+cd ../v266 && python3 mountain_pass.py && python3 quadrant_sector.py   # the growing integral at an angle: the saddle is the pass; one contour for a sector (exploration; 2 + 2 min)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

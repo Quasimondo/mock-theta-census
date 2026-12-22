@@ -450,7 +450,8 @@ TOPIC_OF_ADDENDUM = {126: 'The remaining relation: double sums, tetrahedron',   
                      262: 'The z-family, roots of unity',                          # the kernel term near z = 1 is 1/(1 - 2z); the volume rule through the crossover
                      263: 'The z-family, roots of unity',
                      264: 'The z-family, roots of unity',
-                     265: 'The z-family, roots of unity'}                          # the kernel term is 1/(1 - 2z) for every a in (0, 1]; one bound for the volume rule on (0, 1)
+                     265: 'The z-family, roots of unity',
+                     266: 'The z-family, roots of unity'}                          # the kernel term is 1/(1 - 2z) for every a in (0, 1]; one bound for the volume rule on (0, 1)
 def topic_of(v):
     if v in TOPIC_OF_ADDENDUM: return TOPIC_OF_ADDENDUM[v]
     for a, b, name in TOPICS:
