@@ -482,4 +482,91 @@ theorem theorem94_b_nonneg (hK : (2 : K) ≠ 0) (Θr : K⸨X⸩ → K⸨X⸩) (h
     rw [(ht.mul_left 2).tsum_add hD, tsum_mul_left]
     field_simp
 
+lemma ve_summable_window (hK : (2 : K) ≠ 0) {ζ : K⸨X⸩} (hζ : ζ ≠ 0) (m : ℤ) :
+    Summable (fun a : ℤ ↦ ve_Z ζ a (a - 1 - m)) := by
+  have h2 := ve_two_ne hK
+  have := ((ve_hasSum_window hζ m).mul_left (2⁻¹ : K⸨X⸩)).summable
+  simpa [← mul_assoc, inv_mul_cancel₀ h2] using this
+
+/-- **Theorem 94 (b)** (v92), `k < 0` (here `k = −(j+1)`): with the rule and the relation of
+`theorem94_b_nonneg`,
+
+`Ĝ(−Qᵏ) = (Q)∞·Σ_{a≥1} Σ_{b≥a} Q^{k(a−1)+ab}/(Q)_{a+b−1}
+  − ½(Q)∞·Σ_{a∈ℤ} Σ_{b=a}^{a−2k} Q^{k(a−1)+ab}/(Q)_{a+b−1}`, `1/(Q)ₙ = 0` for `n < 0`.
+
+Scope: as `theorem94_b_nonneg`; the finite inner sum is written with `b = a + i`,
+`0 ≤ i ≤ −2k = 2j + 2`.
+
+[formalises: v92 Theorem 94 (b, k < 0)] -/
+theorem theorem94_b_neg (hK : (2 : K) ≠ 0) (Θr : K⸨X⸩ → K⸨X⸩) (h1 : Θr 1 = -(pp / 2))
+    (hm1 : Θr (-1) = pp / 2)
+    (hΘ : ∀ j : ℤ, ∀ ε ∈ ({1, -1} : Set K⸨X⸩), Θr (ε * pp ^ (2 * j)) -
+      ve_a3 * (ε * pp ^ (2 * j)) * Θr (ve_b * (ε * pp ^ (2 * j))) = 1)
+    {ε : K⸨X⸩} (hε : ε ∈ ({1, -1} : Set K⸨X⸩)) (j : ℕ) :
+    ve_Ghat Θr (ε * pp ^ (2 * (-((j : ℤ) + 1)))) =
+      ve_E * ∑' a : ℕ, (∑' b : ℤ, if (a : ℤ) + 1 ≤ b then
+        ve_Zk (-((j : ℤ) + 1)) ((a : ℤ) + 1) b else 0) -
+      ve_E / 2 * ∑' a : ℤ, ∑ i ∈ range (2 * j + 3), ve_Zk (-((j : ℤ) + 1)) a (a + i) := by
+  have h2 := ve_two_ne hK
+  obtain ⟨hε2, hb, hr⟩ := ve_setup h1 hm1 hΘ hε
+  have hε' : -ε ∈ ({1, -1} : Set K⸨X⸩) := by rcases hε with rfl | rfl <;> simp
+  obtain ⟨hε2', hb', hr'⟩ := ve_setup h1 hm1 hΘ hε'
+  change ve_Ghat Θr (ve_lp ε (-((j : ℤ) + 1))) = _
+  have hζ := ve_lp_ne hε2 (-((j : ℤ) + 1))
+  have hneg : -ve_lp ε (-((j : ℤ) + 1)) = ve_lp (-ε) (-((j : ℤ) + 1)) := by simp [ve_lp]
+  have hA := ve_Θ_neg h2 hε2 hb hr (j + 1)
+  have hB := ve_Θ_neg h2 hε2' hb' hr' (j + 1)
+  push_cast at hA hB
+  have hG := ve_Ghat_gen hK Θr hζ (range (2 * (j + 1) + 1)) (fun i : ℕ ↦ -1 - (i : ℤ))
+    (-(2 : K⸨X⸩)⁻¹) hA (by rw [hneg, hB])
+  have hsum := hasSum_sum (s := range (2 * (j + 1) + 1)) fun i _ ↦
+    (ve_summable_window hK hζ (-1 - (i : ℤ))).hasSum
+  rw [hG, ← Finset.mul_sum, ← hsum.tsum_eq,
+    tsum_congr fun N ↦ ve_T_lp hε2 (-((j : ℤ) + 1)) N]
+  simp only [ve_Z_lp hε2, ve_tsum_ge, show 2 * (j + 1) + 1 = 2 * j + 3 by ring]
+  have e : ∀ (a : ℤ) (i : ℕ), a - 1 - (-1 - (i : ℤ)) = a + i := fun a i ↦ by ring
+  simp only [e]
+  ring
+
+/-- **Theorem 94 (b)** (v92): both cases, `k ≥ 0` and `k < 0`.
+
+Scope: as `theorem94_b_nonneg` and `theorem94_b_neg`.
+
+[formalises: v92 Theorem 94 (b)] -/
+theorem theorem94_b (hK : (2 : K) ≠ 0) (Θr : K⸨X⸩ → K⸨X⸩) (h1 : Θr 1 = -(pp / 2))
+    (hm1 : Θr (-1) = pp / 2)
+    (hΘ : ∀ j : ℤ, ∀ ε ∈ ({1, -1} : Set K⸨X⸩), Θr (ε * pp ^ (2 * j)) -
+      ve_a3 * (ε * pp ^ (2 * j)) * Θr (ve_b * (ε * pp ^ (2 * j))) = 1)
+    {ε : K⸨X⸩} (hε : ε ∈ ({1, -1} : Set K⸨X⸩)) :
+    (∀ k : ℕ, ve_Ghat Θr (ε * pp ^ (2 * (k : ℤ))) = ve_E / 2 * ∑' a : ℕ,
+      ((∑' b : ℤ, if (a : ℤ) + 1 ≤ b then ve_Zk k ((a : ℤ) + 1) b else 0) +
+        ∑' b : ℤ, if (a : ℤ) + 1 + 1 - 2 * k ≤ b then ve_Zk k ((a : ℤ) + 1) b else 0)) ∧
+    ∀ j : ℕ, ve_Ghat Θr (ε * pp ^ (2 * (-((j : ℤ) + 1)))) =
+      ve_E * ∑' a : ℕ, (∑' b : ℤ, if (a : ℤ) + 1 ≤ b then
+        ve_Zk (-((j : ℤ) + 1)) ((a : ℤ) + 1) b else 0) -
+      ve_E / 2 * ∑' a : ℤ, ∑ i ∈ range (2 * j + 3), ve_Zk (-((j : ℤ) + 1)) a (a + i) :=
+  ⟨theorem94_b_nonneg hK Θr h1 hm1 hΘ hε, theorem94_b_neg hK Θr h1 hm1 hΘ hε⟩
+
+/-- **Theorem 94** (v92): (a), (b) and (c).
+
+Scope: as `theorem94_a`, `theorem94_b` and `theorem94_c`.
+
+[formalises: v92 Theorem 94] -/
+theorem theorem94 (hK : (2 : K) ≠ 0) (Θr : K⸨X⸩ → K⸨X⸩) (h1 : Θr 1 = -(pp / 2))
+    (hm1 : Θr (-1) = pp / 2)
+    (hΘ : ∀ j : ℤ, ∀ ε ∈ ({1, -1} : Set K⸨X⸩), Θr (ε * pp ^ (2 * j)) -
+      ve_a3 * (ε * pp ^ (2 * j)) * Θr (ve_b * (ε * pp ^ (2 * j))) = 1) :
+    (ve_C2 : K⸨X⸩⟦X⟧) = C 2 * ve_Cd ∧
+    (∀ ε ∈ ({1, -1} : Set K⸨X⸩),
+      (∀ k : ℕ, ve_Ghat Θr (ε * pp ^ (2 * (k : ℤ))) = ve_E / 2 * ∑' a : ℕ,
+        ((∑' b : ℤ, if (a : ℤ) + 1 ≤ b then ve_Zk k ((a : ℤ) + 1) b else 0) +
+          ∑' b : ℤ, if (a : ℤ) + 1 + 1 - 2 * k ≤ b then ve_Zk k ((a : ℤ) + 1) b else 0)) ∧
+      ∀ j : ℕ, ve_Ghat Θr (ε * pp ^ (2 * (-((j : ℤ) + 1)))) =
+        ve_E * ∑' a : ℕ, (∑' b : ℤ, if (a : ℤ) + 1 ≤ b then
+          ve_Zk (-((j : ℤ) + 1)) ((a : ℤ) + 1) b else 0) -
+        ve_E / 2 * ∑' a : ℤ, ∑ i ∈ range (2 * j + 3), ve_Zk (-((j : ℤ) + 1)) a (a + i)) ∧
+    (ve_HiE (-1) * ve_TtE 1 + ve_HiE 1 * ve_TtE (-1) = -((ve_M : K⸨X⸩) + ve_D) ∧
+      ve_Ghat Θr 1 = ve_M / 2) :=
+  ⟨theorem94_a, fun _ hε ↦ theorem94_b hK Θr h1 hm1 hΘ hε, theorem94_c hK Θr h1 hm1⟩
+
 end MockTheta.V92
