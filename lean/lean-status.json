@@ -1096,6 +1096,24 @@
    ]
   },
   {
+   "id": "Observation M11",
+   "v": 101,
+   "kind": "Observation",
+   "label": "M11",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.observationM11",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K101M11.lean",
+     "line": 47,
+     "scope": "**Observation M11** (v101): `R_{2,ℓ} = T_{2,ℓ}` (`ℓ = 1, 2`), `R_{3,ℓ} = T_{3,ℓ}` (`ℓ = 1, 2, 3`), `R^{(3)}_{2,ℓ} = T^{(3)}_{2,ℓ}`, `R^{(3)}_{3,ℓ} = T^{(3)}_{3,ℓ}`: the ten identities."
+    }
+   ]
+  },
+  {
    "id": "Lemma P80",
    "v": 102,
    "kind": "Lemma",
@@ -1112,6 +1130,24 @@
      "file": "lean/MockTheta/LemmaP80.lean",
      "line": 199,
      "scope": "**Lemma P80** (v102) at `k = 0` and `k = −1`: `2u_k = Q^{−k}A′_k`, that is `u_k = ½Q^{−k}(Q)∞·[Σ_{a,B≥1} − Σ_{a,B≤0}] Q^{aB}/(Q)_{a+B−k−1}`, with `u_k = Ĝ(−Q^k)` the double sums of Theorem 94 (b) of v92."
+    }
+   ]
+  },
+  {
+   "id": "Observation M13",
+   "v": 102,
+   "kind": "Observation",
+   "label": "M13",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.observationM13",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K101M11.lean",
+     "line": 56,
+     "scope": "**Observation M13** (v102): `R_{k,ℓ} = T_{k,ℓ}` and `R^{(3)}_{k,ℓ} = T^{(3)}_{k,ℓ}` for `k = 4, 5` and `1 ≤ ℓ ≤ k`."
     }
    ]
   },
@@ -1278,6 +1314,24 @@
      "file": "lean/MockTheta/SchurForms.lean",
      "line": 239,
      "scope": "**Lemma P84** (v105): for `i ≥ 0`, sums over `n ∈ ℤ`, (E1′) `e_{2i} = Σ_n (q^{10n²−3n}[2i; i−5n] − q^{10n²+7n+1}[2i; i−5n−1])`, (E2′) `D_{2i} = Σ_n (q^{10n²+n}[2i; i−5n−1] − q^{10n²+11n+3}[2i; i−5n−2])`, (O1′) `e_{2i+1} = Σ_n (q^{10n²−3n}[2i+1; i−5n+2] − q^{10n²+7n+1}[2i+1; i−5n−2])`, (O2′) `D_{2i+1} = Σ_n (q^{10n²+n}[2i+1; i−5n+1] − q^{10n²+11n+3}[2i+1; i−5n−3])`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P85",
+   "v": 105,
+   "kind": "Lemma",
+   "label": "P85",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.K105.lemmaP85",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K105P85.lean",
+     "line": 35,
+     "scope": "**Lemma P85** (v105): with `Y′ = M − 3(X − Y)/2`, `X′ = 5(X − Y)/2 − M`, `S = (7Y − 5X)/2`, `14M² + 21Y² − 15X² = 6S² + 35Y′² − 21X′²` and `Y − X = −(Y′ + X′)`; the inverse is `M = (5Y′ + 3X′)/2`, `Y = S + 5(Y′ + X′)/2`, `X = S + 7(Y′ + X′)/2`, and the determinant is `±1`."
     }
    ]
   },
@@ -2770,7 +2824,8 @@
    "label": "140",
    "status": "partial",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b, M29 (a) for k = 4 and the four weights": "proved"
    },
    "decls": [
     {
@@ -2780,6 +2835,14 @@
      "file": "lean/MockTheta/K143T140.lean",
      "line": 34,
      "scope": "**Theorem 140 (a)** (v143): for `k = 2`, Observation M29 (a) and (b) hold for all `ℓ, s, κ`."
+    },
+    {
+     "name": "MockTheta.V152.kf_theorem140_b",
+     "part": "b, M29 (a) for k = 4 and the four weights",
+     "status": "proved",
+     "file": "lean/MockTheta/K143T140b.lean",
+     "line": 107,
+     "scope": "**Theorem 140 (b)** (v143), Observation M29 (a) for `k = 4` and the four weights: for all `1 ≤ ℓ ≤ 4`, `s`, `κ`, M29 (a) holds, and `K(i, 0) = X̃_{2i}(1, 1)`, `J(i, 0) = −X̃_{2i}(1, 3)`, `U_i = X̃_{2i+1}(1, 2)`, `V_i − (1 + Q)U_i = X̃_{2i+1}(1, 4)`."
     }
    ],
    "parts_stated": [
@@ -2896,6 +2959,31 @@
    ]
   },
   {
+   "id": "Corollary 22",
+   "v": 145,
+   "kind": "Corollary",
+   "label": "22",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V104.corollary22_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K145T142b.lean",
+     "line": 314,
+     "scope": "**Corollary 22 (a)** (v145): `(Q)∞·(z₀₀, z₀₁, z₁₀, z₁₁) = N(1, 2), N(2, 2), N(2, 4), N(1, 4)` with `N = N^{(2)}`, `N(ρ, σ) = Σ_n [Q^{n(15n+5ρ−3σ)} − Q^{(3n+ρ)(5n+σ)}]` (`kf_N2`), the numerators of the characters of `M(3, 5)`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
    "id": "Lemma P119",
    "v": 145,
    "kind": "Lemma",
@@ -2992,9 +3080,11 @@
    "v": 145,
    "kind": "Theorem",
    "label": "142",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "a": "proved"
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
    },
    "decls": [
     {
@@ -3004,12 +3094,31 @@
      "file": "lean/MockTheta/K145T142.lean",
      "line": 88,
      "scope": "**Theorem 142 (a)** (v145): for `k = 3` and all `i ≥ 0`, `X_{2i}(1, 1) + r·X_{2i}(1, 3) = (−r; Q)_i`, `X_{2i+1}(1, 2) = X_{2i}(2, 2) = (−Q; Q)_i`, `X_{2i+1}(2, 3) + r·X_{2i+1}(2, 1) = (−r; Q)_{i+1}`, `Q^{−i}X_{2i}(3, 3) + r·Q^{1−i}X_{2i}(3, 1) = (−r; Q)_i`, `X_{2i+1}(3, 2) = Qⁱ(−Q; Q)_i`."
+    },
+    {
+     "name": "MockTheta.Bailey13.theorem142_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/K145T142b.lean",
+     "line": 199,
+     "scope": "**Theorem 142 (b)** (v145): the coefficient series of v125 are characters of `M(4, 7)`: `(Q)∞Z₁ = N(1, 2) + r·Q·N(3, 2)`, `(Q)∞Z₂ = r·N(3, 4) + Q·N(1, 4)`, `(Q)∞Z₃ = r·N(3, 6) + Q³·N(1, 6)`; `(Q)∞ζ₁ = N(2, 2)`, `(Q)∞ζ₂ = N(2, 4)`, `(Q)∞ζ₃ = Q·N(2, 6)`, with `N = N^{(3)}`, `N(ρ, σ) = Σ_n [Q^{n(28n+7ρ−4σ)} − Q^{(4n+ρ)(7n+σ)}]` (`kf_N`)."
+    },
+    {
+     "name": "MockTheta.V152.theorem142_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/K145T142b.lean",
+     "line": 338,
+     "scope": "**Theorem 142 (c)** (v145): for `k = 3` the rules collapse, `R_{3,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ` and `R^{(3)}_{3,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ` (Corollaries 20 and 21 for `k = 3`)."
+    },
+    {
+     "name": "MockTheta.V152.theorem142",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K145T142b.lean",
+     "line": 354,
+     "scope": "**Theorem 142** (v145), whole: (a) the finitized characters of `M(3, 4)` are finite products (`theorem142_a`); (b) `(Q)∞Z_ℓ` and `(Q)∞ζ_ℓ` are characters of `M(4, 7)` (`theorem142_b`); (c) the collapse `R_{3,ℓ} = Σ_ρ C_{ℓ,ρ}𝔐_ρ`, `R^{(3)}_{3,ℓ} = −Q^{1/2}Σ_ρ C_{ℓ,ρ}𝔐³_ρ` (`theorem142_c`)."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -4689,6 +4798,24 @@
      "file": "lean/MockTheta/K158T152b.lean",
      "line": 381,
      "scope": "**Theorem 152** (v158), both parts: `k = 2` (`theorem152_k2`) and `k = 3` (`theorem152_k3`)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P155",
+   "v": 159,
+   "kind": "Lemma",
+   "label": "P155",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.K159.lemmaP155",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K159P155.lean",
+     "line": 148,
+     "scope": "**Lemma P155** (v159). Let `N` be odd, `ζ` a primitive `N`-th root of unity, `a ≡ d`, `c ≡ e mod 2`. (i) `(−ζ; ζ)_{Nk+r} = 2ᵏ(−ζ; ζ)_r` and `(−ζ; ζ)_r ≠ 0`. (ii) `ζ^{E(m+N,n)} = ζ^{E(m,n+N)} = ζ^{E(m,n)}`, and `s^{Nk+r} = sᵏsʳ` for `s = ±1`. (iii) For `F₁ = 1/(−q)_m`, `F₂ = 1/(−q)_n` the series `f(ζ)` converges absolutely and equals `f°(ζ)`."
     }
    ]
   },
