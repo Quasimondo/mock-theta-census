@@ -240,7 +240,7 @@ theorem kf_lemmaP111a_sum (Q : K) (hQ : Q ≠ 0) (m : ℕ) :
 
 /-- **Lemma P111 (b)** (v138), for the sums: the system in `m`,
 `Q·ℱ_m − (1 + Q)ℱ_{m+1} + ℱ_{m+2} = w^{m+1}(Q − w)(1 − w) + Q^{2m+3}(ℱ_m − ℋ_m)` and
-`Q·ℋ_m − (1 + Q)ℋ_{m+1} + ℋ_{m+2} = Q^{2m+5}(ℋ_m − Q·ℱ_{m+1})`, all divided by `1 − z`.
+`Q·ℋ_m − (1 + Q)ℋ_{m+1} + ℋ_{m+2} = Q^{2m+4}(ℋ_m − Q·ℱ_{m+1})`, all divided by `1 − z`.
 
 Scope: Laurent series in `z` over a field `K` with `Q ≠ 0`; `ℱ_m/(1 − z)`, `ℋ_m/(1 − z)` are the
 `X`-adic sums `kf_Fs`, `kf_Hs` (Lemma P111 (a)); the identities are the limits of the truncated
