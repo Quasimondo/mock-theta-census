@@ -1017,6 +1017,41 @@
    ]
   },
   {
+   "id": "Theorem 96",
+   "v": 92,
+   "kind": "Theorem",
+   "label": "96",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V92.theorem96_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T96.lean",
+     "line": 78,
+     "scope": "**Theorem 96 (a)** (v92): for `|Q| < |x| < |Q|⁻¹` the series `F(x)` converges (absolutely: it is an `X`-adic family with terms tending to `0`), `F(1/x) = F(x)`, `F(1) = 𝔐`, and the constant term of `F` (the terms `a = b`) is `𝔇`."
+    },
+    {
+     "name": "MockTheta.V92.theorem96_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T96.lean",
+     "line": 159,
+     "scope": "**Theorem 96 (b)** (v92): for `1 < |x| < |Q|⁻¹`, `F(xQ) = Q·x²·F(x) + Q·x·(Q)∞·[1/(1/x;Q)∞ − 1/(xQ;Q)∞]`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
    "id": "Lemma P70",
    "v": 93,
    "kind": "Lemma",
@@ -4590,6 +4625,142 @@
      "file": "lean/MockTheta/K158T152b.lean",
      "line": 381,
      "scope": "**Theorem 152** (v158), both parts: `k = 2` (`theorem152_k2`) and `k = 3` (`theorem152_k3`)."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 32",
+   "v": 161,
+   "kind": "Corollary",
+   "label": "32",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.corollary32",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/R161.lean",
+     "line": 367,
+     "scope": "**Corollary 32** (v161): in the class of d1151, with `D = 𝔉(0, 0)` (d1151), `X = 𝔉(2, 2)` (d1243), `f₀ = Φ(0)`, `f₁ = Φ(2)`: `𝔉(−2, 2) = 2f₁`, `𝔉(−2, 0) = 2f₀ + 2f₁ − D`, `2𝔉(0, 2) = 4f₀ + 4f₁ − 4 − D − (1 − q)X`, `q𝔉(0, 4) = 𝔉(0, 2) + X − 2f₁`, `(1 − q)q𝔉(2, 4) = 2f₀ + 2f₁ − 4 − q𝔉(0, 4)`, `(1 − q³)𝔉(4, 4) = 4Φ(4) + 4f₁ − 4 − X − 2𝔉(2, 4)`, `qΦ(4) = f₀ + f₁ − 2`, and (f) `D = (1 + q)X + 2q(1 − q)𝔉(2, 4) − 4(f₁ − 1)`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P156",
+   "v": 161,
+   "kind": "Lemma",
+   "label": "P156",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP156",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/R161.lean",
+     "line": 311,
+     "scope": "**Lemma P156** (v161): for a positive definite form `(a, b, c)` and `d ≡ a`, `e ≡ c mod 2`, (R1) `𝔉(d, e) + 𝔉(d + 2, e) = 2Φ_{c,s₂}(e) + s₁q^{(a+d)/2}𝔉(d + 2a, e + 2b)`, (R2) `𝔉(d, e) + 𝔉(d, e + 2) = 2Φ_{a,s₁}(d) + s₂q^{(c+e)/2}𝔉(d + 2b, e + 2c)`, and `Φ_{c,s}(e) + Φ_{c,s}(e + 2) = 2 + s·q^{(c+e)/2}·Φ_{c,s}(e + 2c)` (`c > 0`, `e ≡ c`)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P157",
+   "v": 161,
+   "kind": "Lemma",
+   "label": "P157",
+   "status": "partial",
+   "parts": {
+    "algebraic part": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP157_alg",
+     "part": "algebraic part",
+     "status": "proved",
+     "file": "lean/MockTheta/R161.lean",
+     "line": 451,
+     "scope": "**Lemma P157** (v161), the algebraic part: for `a = c = 2`, `b = −1`, `s₁ = s₂ = 1`: (i) the solutions of `x²/y = 1 + x`, `y²/x = 1 + y` with `xy ≠ 0` are exactly `x = (−1 ± i)/2`, `y = x̄`; (ii) the solutions of `x² = 1 + x` are real."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
+   ]
+  },
+  {
+   "id": "Theorem 153",
+   "v": 162,
+   "kind": "Theorem",
+   "label": "153",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.theorem153",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/R162.lean",
+     "line": 581,
+     "scope": "**Theorem 153** (v162): for `X = d1243 = 𝔉(2, 2)` of the class of d1151, with `T_d(j) = Σ_{n≥0} q^{n²+(d+j)n}/((−q)_n (−q)_{n+d})`, `f = T₀(0)`, `g = T₀(1)`: (a) `X = T₀(2) + 2·Σ_{d≥1} q^{d²+d}·T_d(2)`; (b) `T_d(1) = Σ_{i>d} q^{(i−d−1)(i+d)/2}·S_i` for every `d ≥ 0`, and `g = −ϑ_p·f − 2·Σ_{i≥1} (−1)^i q^{i(i−1)/2}·P_i`; (c) `(1 − q)·X = 4 − f − 2g + 4·Σ_{d≥1} q^{d²}/(−q)_{d−1} − 2·Σ_{d≥1} q^{d²}(T_{d−1}(1) + T_d(1))`; (d) `(1 − q)·X = Θ·f + 4R`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P158",
+   "v": 163,
+   "kind": "Lemma",
+   "label": "P158",
+   "status": "partial",
+   "parts": {
+    "i and ii, not iii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.RK.lemmaP158",
+     "part": "i and ii, not iii",
+     "status": "proved",
+     "file": "lean/MockTheta/R163.lean",
+     "line": 86,
+     "scope": "**Lemma P158** (v163), (i) and (ii): (i) `σ_r := Φ_{1,+}(2r − 1) = (−1)^{r−1}(σ − 2Q_{r−1})/(q; q)_{r−1}` for `r ≥ 1`; (ii) `π_k := Φ_{1,−}(2k − 1)`, `k ∈ ℤ`, satisfies `π_{k−1} = 2 − (1 + q^{k−1})·π_k`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 154",
+   "v": 163,
+   "kind": "Theorem",
+   "label": "154",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.RK.theorem154",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/R163.lean",
+     "line": 219,
+     "scope": "**Theorem 154** (v163), class B `= (1, 1, 2; +, +)`: for `d = 2r − 1` (`r = k + 1`) and `e = 2e'`, `𝔉_B(d, e) = Σ_{n≥0} (−1)^{r+n−1} q^{n²+en/2}(σ − 2Q_{r+n−1})/((−q)_n (q)_{r+n−1})`, and for `d = 1`, `𝔉_B(1, e) = (q^{1+e/2}; q²)_∞·σ − 2·Σ_{n≥1} (−1)^n q^{n²+en/2}Q_n/(q²; q²)_n`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 155",
+   "v": 163,
+   "kind": "Theorem",
+   "label": "155",
+   "status": "partial",
+   "parts": {
+    "except the value of C₀": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.RK.theorem155",
+     "part": "except the value of C₀",
+     "status": "proved",
+     "file": "lean/MockTheta/R163.lean",
+     "line": 305,
+     "scope": "**Theorem 155** (v163), class A `= (1, −1, 2; −, +)`, without the value of `C₀`: `𝔉_A(1, e) = C_e·π + Σ_{n≥1} q^{n(n+1+e)/2}·ρ̃_n/(−q)_n` with `C_e = 1 + 2·Σ_{n≥1} (−1)^n q^{n(n+1+e)/2}/(1 + q^n)` and the polynomials `ρ̃_n` (`ρ̃₀ = 0`, `ρ̃_n = 2q^{n(n−1)/2} − (1 + q^{n−1})·ρ̃_{n−1}`)."
     }
    ]
   },
