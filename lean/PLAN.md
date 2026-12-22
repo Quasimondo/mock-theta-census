@@ -524,5 +524,6 @@ list whenever a fork reports a blocker or a piece is built.
 | Appell–Lerch decomposition of `g₃` (Jang–Löbrich eq. (7)) | cited; hypothesis | v238 Lemma P319, Theorem 251, Corollary 103 | used as explicit hypothesis `g3_JL7` (with Theorem 2.5 as `g3_JL25`); P319, Theorem 251, Corollary 103 formalised; the rate (4.5) only up to a factor e^{K/√t} |
 | (K5) of Gordon–McIntosh and Andrews' relation (second-order mock theta identities) | large (Appell–Lerch) | v63 Proposition B, Corollary B (now proved with them as hypotheses) | cited hypotheses |
 | Modularity of `M^±` (Jang–Löbrich Lemma 3.1) | large (modular forms) | v238 Corollary 103 (the limits are proved) | cited, not formalised |
+| Macdonald identity of type C₄ (Rosengren–Schlosser determinant form, Prop. 6.1) | large | v142 Theorem 139, Corollary 19 | open |
 | Modular transformation laws (`τ → −1/τ`), indefinite theta series, Appell–Lerch sums, Macdonald identities | large | the class-B results of `classification.json` (about 33) | open |
 
