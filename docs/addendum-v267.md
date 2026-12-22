@@ -8,7 +8,31 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026 (after the check of v264 to 
 - v265 Lemma P359 (size of the integrand on sectors) and Corollary 132 (F at an angle, with G left as it is); v266 Lemma P361 and Observations M110, M111 (the plan carried out here).
 - v122 (an earlier certificate by interval arithmetic in this repository).
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 22 Dec 2026, `psi_star/v267/check_v267.py`, `run_log_check_v267.txt`, 4 checks, all pass, 36 seconds). Own code, except check 2, which reruns the certificate.
+
+Read:
+- **Lemma P362, the mathematics**: on the left ray Im V′ ≤ −(η_L − η\*) + arcsin(e^{R_L}) = −μ and Re V′ > 0 for r < log(1/φ); on the real axis Im V′ = η\*.
+- **The certificate script**, for soundness:
+  - the core: Im(d²V″) ≥ 2c gives Im g ≥ c·s², through g = ∫(s − σ)d²V″ dσ with nonnegative weights for both signs of s;
+  - the mean-value enclosures are valid for complex values, because Arb's rectangles are convex;
+  - ∂g/∂a = V′(w)·w₀′ − 2πi·s·d, using V′(w₀) = 0, and on the ray ∂/∂a = −2πi(w − w₀);
+  - the target is taken at the largest distance in each box, which is conservative;
+  - the ranges S_L, S_R, U₀, U₁ are outer bounds over each box, and μ is evaluated at a_lo, which makes it a lower bound;
+  - a box that straddles a branch cut of log(1 + e^w) gets a non-finite enclosure and cannot pass; Lemma P362 (ii) keeps the contour off the cuts.
+- **Theorem 299**:
+  - (L1) through E₀ + tan ε·E₉₀;
+  - (L2) above the strip: λ ≤ 0 gives arg(w − iπ) ∈ [150°, 180°], so cos(α − ε) ≤ 0 up to 60°;
+  - no pole between L and C_a: the pole rays from −iπ(2n + 1) point in the direction ε − 90° and do not enter the swept sectors, and 1/Φ_b has only zeros in the upper half-plane;
+  - the root, by continuity in ε.
+- **Corollary 134**: the angles 69.8° − 45° = 24.8° and 83.4° − 45° = 38.4°.
+
+**No gap found.**
+
+Tested:
+1. python-flint's `z.polylog(2)` is Li₂(z), not Li_z(2) (against mpmath, 2·10⁻¹⁶). V′(w₀) = 0 with the principal branches on 1301 values of a, so w₀ is the saddle. Im w₀ ≤ 2.595 < π − ½.
+2. The certificate rerun at 128 bits instead of 64 gives the same verdict, CERTIFIED (a check on rounding, not on the logic).
+3. The contours of `contours.json`, sampled with my own dilogarithm (scipy) at 1301 values of a, step 0.0005 (v267: three per box), every piece out to |Re w| = 40: min Im D/min(d², d) = 0.1692 (at least 0.05), max Re D/min(d², d) = −0.404, and the facts of (ii) hold.
+4. **Theorem 299 with the first correction as a complex number.** I used Faddeev's function from my product formula and G by quadrature over C_a, at a = 0.4, 0.62, 0.88, arg x = 20°, 45°, 55°, |x| = 1/40, 1/80, 1/160. (G/T_grow − 1)/t converges at each angle to one complex number, the same for all three angles, as an expansion in powers of t requires: 0.2077 + 0.0430i at a = 0.62, where the angles agree to 10⁻⁴; 0.258 − 0.012i at a = 0.4; 0.184 + 0.009i at a = 0.88. Check 3 above has only the modulus.
 
 Scripts and outputs: `psi_star/v267/certify_contour.py` (the certificate; seconds), `run_log_certify.txt`, `contours.json` (the table of the contours), `check_theorem.py` (4 numerical checks, all pass, 23 s), `run_log_check.txt`.
 
