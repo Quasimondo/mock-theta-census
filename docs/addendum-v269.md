@@ -87,7 +87,7 @@ Proof. On [0.05, 0.99], arctan(a/γ) lies between 24.4° and 83.7°. The set K�
 
 ## 4. Open
 
-- **a < 0.05 and a > 0.99**, and a statement uniform up to z = 1 (for a → 1 compare v263, which has the real direction for every a).
+- **a < 0.05 and a > 0.99**, and a statement uniform up to z = 1 (for a → 1 compare v263, which has the real direction for every a). *(22 Dec 2026: for the growing integral a ≤ 1 is done in v270, Theorem 302; for F near z = 1 see Corollary 137 there.)*
 - **60° < arg x < 90°**: needs bounds for Φ_b beyond v19 Lemma B.
 - In the whole chain v265 to v269 the angle ε₀ > 0 in the law of F is fixed; the passage arg x → 0, where the dual series stop being small, is the subject of v256 to v263 at arg x = 0 only.
 - The z-family draft v10 has no section on these results (v264 to v269).
