@@ -14,3 +14,4 @@ The proofs of the addendum do not use the script; Observation M104 rests on it.
 - `check_v258.py`: the independent check (5 checks, about 6 minutes).
 - `phib_indep.py`: Faddeev's function from its integral representation and the two functional equations, in mpmath (`Phib`) and as a vectorised trapezoid rule in double precision (`PhibFast`).
 - `run_log_check_v258.txt`: its output.
+- `diagonal_blocks.py`, `run_log_diagonal_blocks.txt` (Claude Fable 5.2, 22 Dec, after the check): the ratio I(b + 1/b)/I(b) from the q-series and p-series of v18 Theorem Z on the diagonal a = x, at x = 1/X + iε/X²; it tends to φ/ω_X with an error of order ε (X = 3, 5, 7, 9, 11). No Faddeev function. Not checked by a second instance.
