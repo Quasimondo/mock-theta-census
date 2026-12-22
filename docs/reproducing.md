@@ -278,6 +278,7 @@ cd ../v265 && python3 kernel_angle.py                         # the kernel term 
 cd ../v266 && python3 mountain_pass.py && python3 quadrant_sector.py   # the growing integral at an angle: the saddle is the pass; one contour for a sector (exploration; 2 + 2 min)
 cd ../v267 && python3 certify_contour.py && python3 check_theorem.py   # the certified contour of the growing integral (ball arithmetic, seconds) and 4 numerical checks of Theorem 299 (23 s)
 cd ../v268 && python3 certify_contour2.py && python3 check_theorem2.py   # the certified contour for 0.05 <= a <= 0.30 (ball arithmetic, 1 s) and 3 numerical checks of Theorem 300 (14 s)
+cd ../v269 && python3 certify_window.py && python3 certify_high.py && python3 check_theorem3.py   # windows of angles for 0.05 <= a <= 0.30, the contour of v267 for 0.95 <= a <= 0.99 (certificates, seconds), 4 numerical checks of Theorem 301 (14 s)
 cd ../v152 && python3 bfamily.py        # Theorem 147: Observation M15 for every B_alpha, every step of the proof (7 seconds; `bfamily.py 7 50`: 80 seconds)
 cd ../v151 && python3 proof.py          # Theorem 146: the conjecture for F_1, A_3, F_3 of every k, every step of the proof (7 seconds; `proof.py 8 80`: 4 minutes)
 cd ../v151 && python3 kernel.py         # the Laurent coefficients of the kernel, k <= 8; Observation M36 (74 seconds)

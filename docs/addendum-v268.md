@@ -71,5 +71,5 @@ Proof. For a ≥ 0.30 this is Corollary 134. On a step [a′, a″] of the stair
 
 ## 4. Open
 
-- **Larger angles for a < 0.30** (above ε₁(a), up to 60°): one contour for each window of angles [ε′, ε″], inside {E_{ε′} < 0} ∩ {E_{ε″} < 0}; by Observation M110 the saddle is the pass at every angle, so such windows exist. There T_grow is exponentially smaller than 1/(1 − 2z), so this is needed only to complete the law of F, not for its leading term where F grows.
+- **Larger angles for a < 0.30** (above ε₁(a), up to 60°; *22 Dec 2026: done in v269, Theorem 301, with the two windows [15°, 30°] and [30°, 60°]; a > 0.95 up to 0.99 is done there too*): one contour for each window of angles [ε′, ε″], inside {E_{ε′} < 0} ∩ {E_{ε″} < 0}; by Observation M110 the saddle is the pass at every angle, so such windows exist. There T_grow is exponentially smaller than 1/(1 − 2z), so this is needed only to complete the law of F, not for its leading term where F grows.
 - **a < 0.05** and **a > 0.95**; **60° < arg x < 90°** (v267 §4).

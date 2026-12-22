@@ -1,0 +1,11 @@
+certificate: a in [0.95, 0.99], wedge angle 60 degrees, c = 0.05, boxes of width 0.0025
+box | case | direction of d (deg) | eta_L | core |s|<= | line s in [-S_R, S_L] | axis from | left ray from | mu
+[0.9500, 0.9525]  A  152.4  1.306  1.00  [-0.491, 2.355]  -0.064  -2.542  0.91
+[0.9575, 0.9600]  A  152.6  1.259  1.00  [-0.420, 2.340]  -0.128  -2.533  0.91
+[0.9650, 0.9675]  A  152.7  1.212  1.00  [-0.348, 2.324]  -0.193  -2.523  0.91
+[0.9725, 0.9750]  A  152.9  1.165  1.00  [-0.275, 2.309]  -0.258  -2.513  0.91
+[0.9800, 0.9825]  A  153.1  1.118  1.00  [-0.201, 2.293]  -0.324  -2.503  0.91
+[0.9875, 0.9900]  A  153.2  1.071  1.00  [-0.126, 2.278]  -0.391  -2.492  0.91
+boxes evaluated: core 144, line 48, ray 0, points 32;  0 s
+CERTIFIED: on C_a, Im D >= 0.05 min(dist^2, dist) and Re D <= 0, for all a in [0.95, 0.99], wedge angle 60 degrees
+the table of the contours is written to high.json
