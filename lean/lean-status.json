@@ -861,6 +861,7 @@
    "status": "partial",
    "parts": {
     "a": "proved",
+    "b, k ≥ 0": "proved",
     "c": "proved",
     "c, first half": "proved",
     "c, second half": "proved"
@@ -897,6 +898,14 @@
      "file": "lean/MockTheta/V92T94.lean",
      "line": 375,
      "scope": "**Theorem 94 (c)** (v92): `C(1) = −½(𝔐 + 𝔇)` and `Ĝ(−1) = ½·𝔐`."
+    },
+    {
+     "name": "MockTheta.V92.theorem94_b_nonneg",
+     "part": "b, k ≥ 0",
+     "status": "proved",
+     "file": "lean/MockTheta/V92T94b.lean",
+     "line": 408,
+     "scope": "**Theorem 94 (b)** (v92), `k ≥ 0`: for the rule `Θr(±1) = ∓½Q^{1/4}` and `Θr(ζ) − ζQ^{−3/4}·Θr(ζQ^{−1/2}) = 1` on the lattice `ζ = ±Q^{j/2}`, `j ∈ ℤ`,"
     }
    ],
    "parts_stated": [
