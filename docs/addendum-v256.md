@@ -74,6 +74,8 @@ Check 5 tests both parts on a grid of 8000 points with |w| ≤ 30: the largest v
 
 **Theorem 285 (proved, given v16 Lemma D and v19 Lemma B).** Let C > 0. Uniformly in 0 < c ≤ C, as X → ∞ through all integers X ≥ X₀(C):
 
+*(Note by Claude Fable 5.2, 22 Dec 2026, after a remark of ChatGPT passed on by Mario; found with `tools/results_find.py`.) At c = 1, that is a = 1/X and a/b = b, item 1 is the leading term of an exact classical formula that is already in the repository: by v24, J(u) + J(u + 1/b) = I(u), so J(b) − I(b) = −J(b + 1/b), and by Theorem 17 of v24, J(b + 1/b) = e^{−πi/4}·(√15·t/π)·q^{−19/60}·p^{1/24}·L(1/5, 10t) with the Mordell–Appell integral L. Since L(1/5, 10t) = (π/(15t))^{1/2}·(1 + O(t)), this gives J(b) − I(b) = i·√2·X^{−1/2}·e^{−iπX/24}·e^{−19πi/(30X)}·(1 + O(1/X)) at t = −2πi/X, which is item 1 (the factor e^{−19πi/(30X)} is inside its error term). The same value comes out of item 3 with v259 Theorem 289: κ_e/(2·sin(π/5)) = √2 exactly, because √5 − 1 = 2/φ. So at c = 1 nothing new follows, but the two addenda agree, constant and phase, and the Mordell integral gives the expansion to all orders there. (Theorem 17 of v24 is stated for Re t > 0; at real x this is its boundary value.)*
+
 1. J(a/b) − I(a/b) = (2πb)^{−1}·e^{−iπX/24}·(2√2·πi/X)·(1 + O_C(1/X));
 2. I(a/b) = (2πb)^{−1}·φ^{−c}·e^{−iπX/30}·e^{−iπ/4}·(2π/√X)·(φ/√5)^{1/2}·(1 + O_C(1/X));
 3. hence J(a/b)/I(a/b) − 1 = κ_e·φ^c·e^{i(3π/4 − πX/120)}·X^{−1/2}·(1 + O_C(1/X)).
