@@ -655,6 +655,24 @@
    ]
   },
   {
+   "id": "Lemma P43",
+   "v": 75,
+   "kind": "Lemma",
+   "label": "P43",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V75.lemmaP43",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V75P43.lean",
+     "line": 761,
+     "scope": "**Lemma P43** (v75): `𝒰(−1) = ϑ̂·A₁` and `𝒰(−r²) = −ϑ̂·A₂/r`, where `𝒰(z) = Σ_{n∈ℤ} zⁿ r^{n(n+1)} (−r; r²)_n` (`ve_bU`, with `(−r; r²)_{−m} = r^{m²}/(−r; r²)_m`), `ϑ̂ = (r; r²)∞(r⁴; r⁴)∞/(−r; r²)∞ = (r²; r²)∞/(−r; r²)∞²` (`ve_vth`, `ve_vth_weber`), `A₁ = Σ ε_m r^{m(m+1)/2}/(r²; r²)_m`, `A₂ = Σ ε'_m r^{m(m+3)/2}/(r²; r²)_m` with `ε = (+, +, −, −)`, `ε' = (+, −, −, +)` of period 4."
+    }
+   ]
+  },
+  {
    "id": "Theorem 72",
    "v": 76,
    "kind": "Theorem",
