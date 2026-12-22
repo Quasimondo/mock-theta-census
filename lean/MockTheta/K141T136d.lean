@@ -162,14 +162,171 @@ theorem kf_thm136d :
         Valuation.map_neg]; exact h2)
     rw [h, neg_zero, map_zero] at this; exact zero_ne_one this
 
+/-! ## Theorem 136 (c) in the form `R = Σ_κ h_κ·u_{−κ}`, and (d) as "dimension exactly 2" -/
+
+/-- `Q^{i²−i}K(i, 0)/(Q)_{2i}`. -/
+noncomputable def kf_xe (i : ℕ) : K⸨X⸩ :=
+  𝐐 ^ ((i : ℤ) ^ 2 - i) * kf_K 𝐐 i 0 / ((𝐐 : K⸨X⸩); 𝐐)_(2 * i)
+
+/-- `Q^{i²−i}J(i, 0)/(Q)_{2i}`. -/
+noncomputable def kf_ye (i : ℕ) : K⸨X⸩ :=
+  𝐐 ^ ((i : ℤ) ^ 2 - i) * kf_Jm 𝐐 i 0 / ((𝐐 : K⸨X⸩); 𝐐)_(2 * i)
+
+/-- `Q^{i²}U_i/(Q)_{2i+1}`, `U_i = K°(i, 0)`. -/
+noncomputable def kf_xo (i : ℕ) : K⸨X⸩ :=
+  𝐐 ^ ((i : ℤ) ^ 2) * kf_Ko 𝐐 i 0 / ((𝐐 : K⸨X⸩); 𝐐)_(2 * i + 1)
+
+/-- `Q^{i²}(V_i − (1 + Q)U_i)/(Q)_{2i+1}`, `V_i = K°(i, 1)`. -/
+noncomputable def kf_yo (i : ℕ) : K⸨X⸩ :=
+  𝐐 ^ ((i : ℤ) ^ 2) * (kf_Ko 𝐐 i 1 - (1 + 𝐐) * kf_Ko 𝐐 i 0) / ((𝐐 : K⸨X⸩); 𝐐)_(2 * i + 1)
+
+/-- `h_κ(ℓ)` of Theorem 136 (c): `h_{2i} = Λ_{ℓ,1}x_i + Λ_{ℓ,2}y_i`,
+`h_{2i+1} = Λ_{ℓ,3}x°_i + Λ_{ℓ,4}y°_i` (`x, y, x°, y°` = `kf_xe`, `kf_ye`, `kf_xo`, `kf_yo`). -/
+noncomputable def kf_hk (ℓ κ : ℕ) : K⸨X⸩ :=
+  if κ % 2 = 0 then kf_Lam 𝐐 ℓ 1 * kf_xe (κ / 2) + kf_Lam 𝐐 ℓ 2 * kf_ye (κ / 2)
+  else kf_Lam 𝐐 ℓ 3 * kf_xo (κ / 2) + kf_Lam 𝐐 ℓ 4 * kf_yo (κ / 2)
+
+lemma kf_h_even (ℓ i : ℕ) :
+    kf_hk (K := K) ℓ (2 * i) = kf_Lam 𝐐 ℓ 1 * kf_xe i + kf_Lam 𝐐 ℓ 2 * kf_ye i := by
+  simp [kf_hk]
+
+lemma kf_h_odd (ℓ i : ℕ) :
+    kf_hk (K := K) ℓ (2 * i + 1) = kf_Lam 𝐐 ℓ 3 * kf_xo i + kf_Lam 𝐐 ℓ 4 * kf_yo i := by
+  have h : (2 * i + 1) % 2 ≠ 0 := by omega
+  simp only [kf_hk, h, ↓reduceIte]
+  rw [show (2 * i + 1) / 2 = i by omega]
+
+/-- **Theorem 136 (c)**, the form with `h_κ`: `R_{4,ℓ} = Σ_κ h_κ(ℓ)·u_{−κ}`. -/
+theorem kf_thm136c_h (ℓ : ℕ) (hℓ1 : 1 ≤ ℓ) (hℓ : ℓ ≤ 4) :
+    HasSum (fun κ : ℕ ↦ kf_hk (K := K) ℓ κ * uZ (-(κ : ℤ))) (ruleB 2 ℓ 1) := by
+  obtain ⟨hc, hR⟩ := kf_thm136c (K := K) ℓ hℓ1 hℓ
+  have h1 := (hc 1 le_rfl (by norm_num)).2
+  have h2 := (hc 2 (by norm_num) (by norm_num)).2
+  have h3 := (hc 3 (by norm_num) (by norm_num)).2
+  have h4 := (hc 4 (by norm_num) le_rfl).2
+  have hE := (h1.mul_left (kf_Lam 𝐐 ℓ 1)).add (h2.mul_left (kf_Lam 𝐐 ℓ 2))
+  have hO := (h3.mul_left (kf_Lam 𝐐 ℓ 3)).add (h4.mul_left (kf_Lam 𝐐 ℓ 4))
+  have hS : HasSum (Sum.elim
+      (fun i ↦ kf_Lam 𝐐 ℓ 1 * kf_Lx 1 i + kf_Lam 𝐐 ℓ 2 * kf_Lx (K := K) 2 i)
+      (fun i ↦ kf_Lam 𝐐 ℓ 3 * kf_Lx 3 i + kf_Lam 𝐐 ℓ 4 * kf_Lx (K := K) 4 i))
+      ((kf_Lam 𝐐 ℓ 1 * kf_frakL 1 + kf_Lam 𝐐 ℓ 2 * kf_frakL 2) +
+      (kf_Lam 𝐐 ℓ 3 * kf_frakL 3 + kf_Lam 𝐐 ℓ 4 * kf_frakL (K := K) 4)) :=
+    HasSum.sum (f := Sum.elim
+      (fun i ↦ kf_Lam 𝐐 ℓ 1 * kf_Lx 1 i + kf_Lam 𝐐 ℓ 2 * kf_Lx (K := K) 2 i)
+      (fun i ↦ kf_Lam 𝐐 ℓ 3 * kf_Lx 3 i + kf_Lam 𝐐 ℓ 4 * kf_Lx (K := K) 4 i)) hE hO
+  rw [hR, show kf_Lam 𝐐 ℓ 1 * kf_frakL 1 + kf_Lam 𝐐 ℓ 2 * kf_frakL 2 +
+      kf_Lam 𝐐 ℓ 3 * kf_frakL 3 + kf_Lam 𝐐 ℓ 4 * kf_frakL (K := K) 4 =
+      (kf_Lam 𝐐 ℓ 1 * kf_frakL 1 + kf_Lam 𝐐 ℓ 2 * kf_frakL 2) +
+      (kf_Lam 𝐐 ℓ 3 * kf_frakL 3 + kf_Lam 𝐐 ℓ 4 * kf_frakL (K := K) 4) by ring]
+  have he : ∀ i, kf_hk (K := K) ℓ (2 * i) * uZ (-((2 * i : ℕ) : ℤ)) =
+      kf_Lam 𝐐 ℓ 1 * kf_Lx 1 i + kf_Lam 𝐐 ℓ 2 * kf_Lx 2 i := fun i ↦ by
+    rw [kf_h_even]
+    simp only [kf_Lx, kf_xe, kf_ye]
+    ring
+  have ho : ∀ i, kf_hk (K := K) ℓ (2 * i + 1) * uZ (-((2 * i + 1 : ℕ) : ℤ)) =
+      kf_Lam 𝐐 ℓ 3 * kf_Lx 3 i + kf_Lam 𝐐 ℓ 4 * kf_Lx 4 i := fun i ↦ by
+    rw [kf_h_odd]
+    simp only [kf_Lx, kf_xo, kf_yo]
+    ring
+  rw [← Equiv.natSumNatEquivNat.hasSum_iff]
+  refine hS.congr_fun fun x ↦ ?_
+  rcases x with i | i
+  · exact he i
+  · exact ho i
+
+lemma kf_xy_minor_even : kf_xe (K := K) 0 * kf_ye 1 - kf_xe 1 * kf_ye 0 ≠ 0 := by
+  have hQ : (𝐐 : K⸨X⸩) ≠ 0 := sL2_ne_zero
+  have hJ := (kf_thm131c (𝐐 : K⸨X⸩) hQ).2.2.1
+  have e : kf_xe (K := K) 0 * kf_ye 1 - kf_xe 1 * kf_ye 0 = -(1 / ((𝐐 : K⸨X⸩); 𝐐)_2) := by
+    have h2 := kf_Qs_poch_ne (K := K) 2
+    simp only [kf_xe, kf_ye, Nat.cast_zero, Nat.cast_one, ne_eq, OfNat.ofNat_ne_zero,
+      not_false_eq_true, zero_pow, one_pow, sub_self, zpow_zero, mul_zero, mul_one,
+      qPochhammer_zero, one_mul, div_one]
+    rw [hJ 0 le_rfl, hJ 1 (by norm_num), kf_K00, kf_K01, kf_K10, kf_K11]
+    field_simp
+    ring
+  rw [e]
+  exact neg_ne_zero.2 (one_div_ne_zero (kf_Qs_poch_ne 2))
+
+lemma kf_xy_minor_odd : kf_xo (K := K) 0 * kf_yo 1 - kf_xo 1 * kf_yo 0 ≠ 0 := by
+  have hQ : (𝐐 : K⸨X⸩) ≠ 0 := sL2_ne_zero
+  have hc := kf_thm132c (𝐐 : K⸨X⸩) hQ
+  have e : kf_xo (K := K) 0 * kf_yo 1 - kf_xo 1 * kf_yo 0 =
+      𝐐 / (((𝐐 : K⸨X⸩); 𝐐)_1 * ((𝐐 : K⸨X⸩); 𝐐)_3) := by
+    have hs : (sL : K⸨X⸩) ≠ 0 := sL_ne_zero
+    have h1 := kf_Qs_poch_ne (K := K) 1
+    have h3 := kf_Qs_poch_ne (K := K) 3
+    simp only [kf_xo, kf_yo, Nat.cast_zero, Nat.cast_one, ne_eq, OfNat.ofNat_ne_zero,
+      not_false_eq_true, zero_pow, one_pow, zpow_zero, zpow_one, mul_zero, mul_one, zero_add,
+      one_mul, show 2 * 1 + 1 = 3 from rfl]
+    rw [hc.1, hc.2.1, hc.2.2.1, hc.2.2.2.1]
+    field_simp
+    ring
+  rw [e]
+  exact div_ne_zero hQ (mul_ne_zero (kf_Qs_poch_ne 1) (kf_Qs_poch_ne 3))
+
+/-- Two sequences with a nonzero `2 × 2` minor are linearly independent. -/
+lemma kf_indep2 {x y : ℕ → K⸨X⸩} (h : x 0 * y 1 - x 1 * y 0 ≠ 0) (a b : K⸨X⸩)
+    (hab : ∀ i, a * x i + b * y i = 0) : a = 0 ∧ b = 0 := by
+  have h0 := hab 0
+  have h1 := hab 1
+  constructor
+  · refine (mul_eq_zero.1 (?_ : (x 0 * y 1 - x 1 * y 0) * a = 0)).resolve_left h
+    linear_combination y 1 * h0 - y 0 * h1
+  · refine (mul_eq_zero.1 (?_ : (x 0 * y 1 - x 1 * y 0) * b = 0)).resolve_left h
+    linear_combination x 0 * h1 - x 1 * h0
+
+/-- If `(x, y)` are independent and `det M ≠ 0`, the rows `M_{1,1}x + M_{1,2}y`,
+`M_{2,1}x + M_{2,2}y` are independent. -/
+lemma kf_rows_indep {x y : ℕ → K⸨X⸩} (h : x 0 * y 1 - x 1 * y 0 ≠ 0) {m11 m12 m21 m22 : K⸨X⸩}
+    (hm : m11 * m22 - m12 * m21 ≠ 0) (a b : K⸨X⸩)
+    (hab : ∀ i, a * (m11 * x i + m12 * y i) + b * (m21 * x i + m22 * y i) = 0) :
+    a = 0 ∧ b = 0 := by
+  obtain ⟨h1, h2⟩ := kf_indep2 h (a * m11 + b * m21) (a * m12 + b * m22) fun i ↦ by
+    linear_combination hab i
+  constructor
+  · refine (mul_eq_zero.1 (?_ : (m11 * m22 - m12 * m21) * a = 0)).resolve_left hm
+    linear_combination m22 * h1 - m21 * h2
+  · refine (mul_eq_zero.1 (?_ : (m11 * m22 - m12 * m21) * b = 0)).resolve_left hm
+    linear_combination m11 * h2 - m12 * h1
+
+/-- **Theorem 136 (d)**, dimension: for each parity of `κ` the vectors `(h_κ(ℓ))_κ`,
+`ℓ = 1, …, 4`, span a space of dimension exactly `2`: all lie in the span of the two sequences
+`x, y` (resp. `x°, y°`), these are independent, and the rows `ℓ = 1, 2` are independent. -/
+theorem kf_thm136d_dim :
+    ((∀ ℓ i : ℕ, kf_hk (K := K) ℓ (2 * i) = kf_Lam 𝐐 ℓ 1 * kf_xe i + kf_Lam 𝐐 ℓ 2 * kf_ye i) ∧
+      (∀ a b : K⸨X⸩, (∀ i, a * kf_xe i + b * kf_ye i = 0) → a = 0 ∧ b = 0) ∧
+      ∀ a b : K⸨X⸩, (∀ i, a * kf_hk (K := K) 1 (2 * i) + b * kf_hk 2 (2 * i) = 0) →
+        a = 0 ∧ b = 0) ∧
+    ((∀ ℓ i : ℕ, kf_hk (K := K) ℓ (2 * i + 1) = kf_Lam 𝐐 ℓ 3 * kf_xo i + kf_Lam 𝐐 ℓ 4 * kf_yo i) ∧
+      (∀ a b : K⸨X⸩, (∀ i, a * kf_xo i + b * kf_yo i = 0) → a = 0 ∧ b = 0) ∧
+      ∀ a b : K⸨X⸩, (∀ i, a * kf_hk (K := K) 1 (2 * i + 1) + b * kf_hk 2 (2 * i + 1) = 0) →
+        a = 0 ∧ b = 0) := by
+  obtain ⟨-, -, d1, d2⟩ := kf_thm136d (K := K)
+  refine ⟨⟨kf_h_even, kf_indep2 kf_xy_minor_even, fun a b hab ↦ ?_⟩,
+    ⟨kf_h_odd, kf_indep2 kf_xy_minor_odd, fun a b hab ↦ ?_⟩⟩
+  · exact kf_rows_indep kf_xy_minor_even d1 a b fun i ↦ by
+      rw [← kf_h_even, ← kf_h_even]; exact hab i
+  · exact kf_rows_indep kf_xy_minor_odd d2 a b fun i ↦ by
+      rw [← kf_h_odd, ← kf_h_odd]; exact hab i
+
 /-- **Theorem 136** (v141), all four parts, for `k = 4` and `ℓ = 1, …, 4`: (a) summability and
 grouping of the rule; (b) the coefficients `T_ℓ[s, κ]` as functions of `s` (the table `kf_gab`);
-(c) the collapse `R_{4,ℓ} = Σ_j Λ_{ℓ,j}𝔏_j`; (d) the two minors are `±1 + O(Q)`.
+(c) the collapse `R_{4,ℓ} = Σ_j Λ_{ℓ,j}𝔏_j`, and equivalently `R_{4,ℓ} = Σ_κ h_κ(ℓ)u_{−κ}`
+(`kf_thm136c_h`); (d) the two minors are `±1 + O(Q)`, and for each parity of `κ` the vectors
+`(h_κ(ℓ))_κ` span a space of dimension exactly `2` (`kf_thm136d_dim`: every row lies in the span
+of two independent sequences, and the rows `ℓ = 1, 2` are independent).
 
 Scope: in `K⸨X⸩` with `Q = s²`; as in the parts `kf_thm136a`, `kf_thm136b`, `kf_thm136c`,
 `kf_thm136d` (`R_{4,ℓ} = ruleB 2 ℓ 1`, `T_ℓ[s, κ] = kf_T`, `Λ_{ℓ,j} = kf_Lam`, `𝔏_j = kf_frakL`).
+As Observation M27 (d) of v136: the four single sums of (d) are `𝔏₁ = Σ w_iu_{−2i}`,
+`𝔏₃ = −(Q)₁Σ v_iu_{−2i−1}`, and `𝔏₂`, `𝔏₄` are the sums with the weights `w_i − Q⁻¹(Q)₂w′_i` and
+`−(Q)₃Q⁻²v′_i + (1 + Q)(Q)₁v_i` (`J(i, 0) = K(i, 0) − K(i, 1)`, `V_i − (1 + Q)U_i`), an
+invertible change of basis; the coefficients `λ, λ′, μ, μ′` are the corresponding combinations of
+the `Λ_{ℓ,j}`, which are the sums over `s` of (c) (`kf_thm136c`).
 
-[formalises: v141 Theorem 136] -/
+[formalises: v141 Theorem 136]
+[formalises: v136 Observation M27 (d)] -/
 theorem kf_thm136 :
     (∀ ℓ : ℕ, (∀ (e : ℕ → ℕ) (j : ℤ), j ≤ cN ℓ 0 e 2 → expo ℓ 0 2 e j ≤ 0) ∧
       Summable (ruleBt (K := K) (K' := 2) ℓ 1) ∧
@@ -193,7 +350,11 @@ theorem kf_thm136 :
     (Valued.v (kf_Lam 𝐐 1 1 * kf_Lam 𝐐 2 2 - kf_Lam 𝐐 1 2 * kf_Lam 𝐐 2 1 - 1) ≤ exp (-2) ∧
       Valued.v (kf_Lam 𝐐 1 3 * kf_Lam 𝐐 2 4 - kf_Lam 𝐐 1 4 * kf_Lam 𝐐 2 3 + 1) ≤ exp (-2) ∧
       kf_Lam (K := K) 𝐐 1 1 * kf_Lam 𝐐 2 2 - kf_Lam 𝐐 1 2 * kf_Lam 𝐐 2 1 ≠ 0 ∧
-      kf_Lam (K := K) 𝐐 1 3 * kf_Lam 𝐐 2 4 - kf_Lam 𝐐 1 4 * kf_Lam 𝐐 2 3 ≠ 0) :=
-  ⟨kf_thm136a, fun ℓ s i h1 h2 ↦ kf_thm136b ℓ s i h1 h2, kf_thm136c, kf_thm136d⟩
+      kf_Lam (K := K) 𝐐 1 3 * kf_Lam 𝐐 2 4 - kf_Lam 𝐐 1 4 * kf_Lam 𝐐 2 3 ≠ 0) ∧
+    (∀ ℓ : ℕ, 1 ≤ ℓ → ℓ ≤ 4 →
+      HasSum (fun κ : ℕ ↦ kf_hk (K := K) ℓ κ * uZ (-(κ : ℤ))) (ruleB 2 ℓ 1)) ∧
+    type_of% (kf_thm136d_dim (K := K)) :=
+  ⟨kf_thm136a, fun ℓ s i h1 h2 ↦ kf_thm136b ℓ s i h1 h2, kf_thm136c, kf_thm136d,
+    kf_thm136c_h, kf_thm136d_dim⟩
 
 end MockTheta.K4

@@ -115,10 +115,8 @@ theorem corollary26_c (h2 : (2 : K) ≠ 0) (ℓ r : ℕ) (hℓ1 : 1 ≤ ℓ) (h�
 `u_{−κ} = −½·Q^{κ/2}·CT[Θ(z)·E(z)·H_κ(z)·L(sz)]`.
 
 Scope: in `K[z, z⁻¹][[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`; `u_{−κ}` is `uK κ`, `L(sz)` is
-`Lsz`. This is Theorem 144 of v149 (`theorem144`); the second form with
-`g(z) = −(L(sz) + L(s/z))` is not stated.
-
-[formalises: v148 Observation M34 (a)] -/
+`Lsz`. This is Theorem 144 of v149 (`theorem144`), the first of the two forms; (a) with both
+forms is `kf_M34_a` in `K148M34.lean`, which carries the tag. -/
 theorem observationM34_a (h2 : (2 : K) ≠ 0) (κ : ℕ) :
     (uK κ : K⟦X⟧) = -(C (2⁻¹ : K) * (X ^ κ * CT (Θ * (E * (H κ * Lsz))))) := by
   rw [(theorem144 h2 κ).1, (theorem144 h2 κ).2]
@@ -129,10 +127,8 @@ for every `κ`, with `π₂ = 3Q²`, `π₃ = 5Q³ + 2Q⁴`, `π₄ = 7Q⁴ + 3Q
 
 Scope: in `K[z, z⁻¹][[s]]`, `Q = s²`, `K` a field with `2 ≠ 0`; `S` is `km_S`, `π_κ` is `km_π κ`
 (defined by the recurrence of the text), `P₁ = 𝒩⁻_{(3,1)}` (`Nminus 3 1`). From Theorem 149 of
-v154 (`theorem149`). Not stated: that `u′_{−κ}` has integer coefficients, `π_κ(1) = 2^κ − 1`,
-and the second "in particular" (`κ = 1`).
-
-[formalises: v147 Observation M33] -/
+v154 (`theorem149`). The whole observation (integer coefficients, `π_κ(1) = 2^κ − 1` and the
+case `κ = 1` added) is `kf_observationM33` in `K147M33.lean`, which carries the tag. -/
 theorem observationM33 (h2 : (2 : K) ≠ 0) :
     (∀ κ : ℕ, C (2⁻¹ : K) * (X ^ κ * CT (Θ * (H κ * (E * km_S)))) =
       2 * uK κ + (km_π κ : K⟦X⟧)) ∧

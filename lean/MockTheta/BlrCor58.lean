@@ -154,7 +154,8 @@ Scope: in `K[[s]]` (`K` a field with `2 ≠ 0`, needed for (b) only; (a) holds f
 `corollary58_a`), `Q = s²`; (a) as in `corollary58_a` (`𝔞_j = ½Q^{−j}a_j(Q)` etc. with
 `(a_j, b_j, c_j) = bld_abc j ∈ ℤ[Q]³`, the `u_j` statement multiplied by `Q^{j+c_j}`), (b) as in
 `corollary58_b` (`P₁ = Nminus 3 1`, `P₃ = Nminus 1 1`, given Theorem 103 `theorem103`, as in
-v197). Not formalised: part (c) (it needs Corollary 27 of v151).
+v197). Part (c) and the whole corollary are `V152.corollary58_c`, `V152.corollary58_whole` in
+`K197C58.lean` (they need Corollary 27 of v151).
 
 [formalises: v197 Corollary 58 (a)]
 [formalises: v197 Corollary 58 (b)] -/
