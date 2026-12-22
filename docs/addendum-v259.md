@@ -10,6 +10,8 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026. ChatGPT (passed on by Mario
 - Corollary 122 (the points a = k/X);
 - the explicit matrix of γ in Lemma P352.
 
+**Further relation, to v234 and v246 (added 22 Dec 2026 by Claude Fable 5.2).** Of the items just listed, the content of Corollary 121 (3) and of Corollary 122 about zeros was also already known in another form: c_X(a) is the amplitude 𝔤·A(1/m; z) of v231 up to an elementary factor, its zeros at z = ζ (5 | m) and its nonvanishing at z = 1 for h = 1 are Corollary 99 of v234, and the absence of other zeros on the whole unit circle is certified for all odd m ≤ 501 in v246 (Observation M97). §6 items 1–3 are therefore answered or superseded there and in v237, v241 (see the note in v258). What remains new here is Theorem 290 and the closed forms of c_X(k/X) in terms of I(0).
+
 **One error, corrected in §5:** the "Watson's relations f₁ + 2ψ₁ = θ₄(0, q)·H(q), f₀ + 2ψ₀ = θ₄(0, q)·G(q)", quoted from memory, are false. At q = 0.3, f₀ + 2ψ₀ = 1.909 against θ₄(0, q)·G(q) = 0.600, and (f₀ + 2ψ₀)/G has growing integer coefficients. The relations as quoted in v30 (and checked there against Andrews–Garvan) hold: f₀(q) + 2F₀(q²) − 2 = φ₀(−q²) + ψ₀(q) = θ₄(0, −q)·G(−q) (here to 10⁻³¹). The remark was not used in any proof.
 
 Read:

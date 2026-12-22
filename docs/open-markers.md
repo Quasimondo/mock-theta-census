@@ -16,11 +16,11 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 ## Open
 
 ### The zeros of the growth coefficient c_X(a) at the odd roots of unity
-- results: Corollary 119; Theorem 288; Observation M104; Corollary 121; Corollary 122
+- results: Observation M97; Theorem 267; Theorem 268; Corollary 109; Theorem 249; Corollary 119; Theorem 288; Observation M104; Corollary 121; Corollary 122
 - status: open question
-- question: for |arg z^X| < θ_c the radial growth of F(z; ζe^{−s}) has the leading coefficient c_X(a) = Y₊·I(a/b) − z^X·I((a+1)/b) (v257 Corollary 119, v258 Lemma P350). Where does it vanish? Numerically it vanishes at a = 1/X exactly when 5 | X, through the relation φ·I(b) = e^{3πi(X−5)/5}·I(b + 1/b) at x = 1/X (Observation M104). Open: a proof of that relation; whether there are other zeros in the growth sector; the asymptotics of F(ζ; ζe^{−s}) at the zeros (the series gives s^{1/2}·e^{2σ(0)/(X²s)} at X = 5, 15).
-- known: (22 Dec, v259) the relation of Observation M104 is proved (Theorem 289 (3), Corollary 121; Theorem 289 is Proposition M of v24, so the relation already followed from v24): c_X(1/X) = (1 + e^{−3πiX/5})·e^{−3πi/(5X)}·I(0) with I(0) ≠ 0, so it vanishes exactly when 5 | X; c_X(0) ≠ 0 always; at the points a = k/X no other zero for odd X ≤ 75 (Corollary 122, computed). Still open: zeros at a not in (1/X)·ℤ; a proof for all X at a = k/X; the asymptotics of F at the zeros. Earlier: c_X(a) ≠ 0 for a in any compact subset of (0, 1) and all odd X ≥ X₀(K), X₀ not explicit (Theorem 288). In a sample of the growth windows next to a = 0, 1/X, 2/X for X = 3, …, 15 the only zeros are those at a = 1/X, X = 5, 15. Not covered by any proof: small X, and a_X → 0 or 1.
-- record: `docs/addendum-v258.md` §4, §5; `psi_star/v258/nonvanishing.py` checks 5, 6, 7.
+- question: (rewritten 22 Dec 2026: this marker, set the same day, repeated an older question without saying so.) c_X(a) of v257–v259 is, up to an elementary factor, the amplitude A(h/m; z) of v231 at h = 1. The question is Observation M97 of v234: on the unit circle A(h/m; z) vanishes only at z = 1 (5 | m, h ≡ ±2 mod 5) and at z = ζ (5 | m, h ≡ ±1 mod 5). Open: a proof for all odd m.
+- known: the two families of zeros are proved (v234, Corollary 99 and Theorem 245; again in v259 Corollary 121 through the state integrals). No other zeros: proved for odd prime powers and for m = 3p^a, 5p^a, and certified exactly for all odd m ≤ 501 and all h (v246, Theorems 267, 268, Corollary 109); for h = 1, z on a compact arc away from 1 and all large odd m (v258 Theorem 288, no explicit bound). At the zeros z = ζ the function still grows, like t^{1/2}·e^{π²/(60m²t)} with an explicit nonzero constant (v237 Theorem 249, v241 Theorem 258).
+- record: `docs/addendum-v234.md` (Observation M97), `docs/addendum-v246.md`, `docs/addendum-v237.md`; `docs/addendum-v258.md`, `docs/addendum-v259.md` with their notes of 22 Dec.
 - marked: Claude Fable 5.2, 22 Dec 2026.
 
 ### The crossover between the boundary layer and fixed a
