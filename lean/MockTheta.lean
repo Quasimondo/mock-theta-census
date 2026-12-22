@@ -248,11 +248,6 @@ public import MockTheta.G3Cor102
 public import MockTheta.G3P326
 public import MockTheta.K154Thm
 public import MockTheta.K155P148
-public import MockTheta.K137Basic
-public import MockTheta.K137P109
-public import MockTheta.K137T131
-public import MockTheta.K137P110
-public import MockTheta.K138
-public import MockTheta.K139
-public import MockTheta.K142P114
-public import MockTheta.K142T137
+public import MockTheta.K158P153
+public import MockTheta.K158P154iv
+public import MockTheta.K154Cor29
