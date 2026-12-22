@@ -62,6 +62,10 @@ RogersRamanujan, never `MockTheta`.
 - `Pade.lean`: explicit `[M/M]` **Padé approximants** of `Σ zⁿ/(c; Q)_n` with the closed-form
   remainder (q-Chu–Vandermonde through Rothe), the homogeneous Rothe identity, and the
   q-difference equation of `F_c` with its iteration; any commutative ring.
+- `QGauss.lean`: in `K⸨X⸩` (any field `K`, `X`-adic valuation), the **q-Gauss sum in the limit
+  `b → ∞`** (`₁φ₁`): `Σ (A; q)_i(−1)ⁱq^{C(i,2)}Bⁱ/((q; q)_i(AB; q)_i) = (B; q)_∞/(AB; q)_∞` for
+  `v(q) < 1`, `v(A), v(B) ≤ 1`, `v(AB) < 1`; the finite identity `Σ [N; i](A)_i A^{N−i} = 1` (any
+  commutative ring); `v((a; b)_n) = 1` and the convergence criterion `tendsto_zero_of_valuation_le`.
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 

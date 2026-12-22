@@ -1,7 +1,7 @@
 module
 
 public import MockTheta.Bailey13Series
-import MockTheta.Theorem218
+import QSeries.Identities.QGauss
 import Mathlib.Tactic
 
 /-!
@@ -9,7 +9,7 @@ import Mathlib.Tactic
 
 In formal Laurent series `K⸨X⸩` with `r = X`, `Q = X²`: the limiting q-Gauss sum (`bp_phi11`, the
 case `A → ∞` of Heine's sum) and the six sums of Lemma P108. Theorem 130 (the eight pairings with
-`a_κ`, `b_κ` from Lemma P82) is not formalised here.
+`a_κ`, `b_κ` from Lemma P82) is in `MockTheta/Bailey135T130.lean`.
 -/
 
 open Finset Filter WithZero Function
@@ -25,117 +25,15 @@ variable {K : Type*} [Field K]
 
 /-! ### The limiting q-Gauss sum -/
 
-lemma bp_v_poch_le {a q : K⸨X⸩} (ha : Valued.v a ≤ 1) (hq : Valued.v q ≤ 1) (n : ℕ) :
-    Valued.v ((a; q)_n) ≤ 1 := by
-  induction n with
-  | zero => simp [qPochhammer_zero]
-  | succ n ih =>
-    rw [qPochhammer_succ', map_mul]
-    refine mul_le_one' ih (Valuation.map_sub_le _ (by simp) ?_)
-    rw [map_mul, map_pow]
-    exact mul_le_one' ha (pow_le_one' hq _)
-
-lemma bp_choose_le (n : ℕ) : n ≤ n.choose 2 + 1 := by
-  have h := bp_choose_two n
-  rcases Nat.lt_or_ge n 3 with hn | hn
-  · interval_cases n <;> simp
-  · have : (n : ℤ) ≤ (n.choose 2 : ℕ) + 1 := by nlinarith
-    omega
-
 /-- **The limiting q-Gauss sum** (the case `A → ∞` of Heine's sum, `₁φ₁`): for a base `q` and
-`v(A), v(B) ≤ 1`, `v(AB) < 1`,
+`v(A), v(B) ≤ 1`, `v(AB) < 1`; the general form is `QSeries.Identities.hasSum_qGauss_limit`,
 `Σ_i (A; q)_i(−1)ⁱq^{i(i−1)/2}Bⁱ/((q)_i(AB; q)_i) = (B; q)∞/(AB; q)∞`. -/
 theorem bp_phi11 {q : K⸨X⸩} {d : ℤ} (hB : IsBase q d) {A B : K⸨X⸩} (hA : Valued.v A ≤ 1)
     (hBv : Valued.v B ≤ 1) (hAB : Valued.v (A * B) ≤ exp (-1)) :
     HasSum (fun i ↦ (A; q)_i * (-1) ^ i * q ^ i.choose 2 * B ^ i / ((q; q)_i * (A * B; q)_i))
-      ((B; q)_∞ / (A * B; q)_∞) := by
-  have hq := hB.isTopNil
-  have hABn : IsTopologicallyNilpotent (A * B) := isTopNil_of_v hAB
-  have hAB1 : Valued.v (A * B) < 1 := hAB.trans_lt (by rw [← exp_zero, exp_lt_exp]; norm_num)
-  have hq1 : Valued.v q ≤ 1 := hB.v_lt_one.le
-  set P := (A * B; q)_∞ with hPdef
-  have hP0 : P ≠ 0 := (isUnit_qPochhammerInf hABn hq).ne_zero
-  have hPi : ∀ i, P = (A * B; q)_i * (A * B * q ^ i; q)_∞ := fun i ↦
-    qPochhammerInf_eq_qPochhammer_mul_qPochhammerInf i hq
-  have hABi : ∀ i, (A * B; q)_i ≠ 0 := fun i ↦ qPoch_ne_zero' hAB1 hq1 i
-  set c : ℕ × ℕ → K⸨X⸩ := fun x ↦ (A; q)_x.1 * B ^ x.1 * A ^ x.2 * B ^ x.2 *
-    (-1) ^ (x.1 + x.2) / ((q; q)_x.1 * (q; q)_x.2) * q ^ (x.1 + x.2).choose 2 with hc_def
-  have hc : Summable c := by
-    apply NonarchimedeanAddGroup.summable_of_tendsto_cofinite_zero
-    refine LaurentSeries.tendsto_zero_of_valuation_le fun D ↦ ?_
-    have hfin : {x : ℕ × ℕ | ((x.1 + x.2).choose 2 : ℤ) < D}.Finite := by
-      refine ((Set.finite_Iio (D.toNat + 1)).prod (Set.finite_Iio (D.toNat + 1))).subset
-        fun x hx ↦ ?_
-      simp only [Set.mem_ofPred_eq] at hx
-      simp only [Set.mem_prod, Set.mem_Iio]
-      have := bp_choose_le (x.1 + x.2)
-      omega
-    filter_upwards [hfin.eventually_cofinite_notMem] with x hx
-    simp only [not_lt] at hx
-    simp only [hc_def, map_mul, map_div₀, hB.v_poch, hB.v_pow, map_pow, Valuation.map_neg,
-      map_one, one_pow, mul_one, div_one]
-    calc Valued.v ((A; q)_x.1) * Valued.v B ^ x.1 * Valued.v A ^ x.2 * Valued.v B ^ x.2 *
-          exp (-(d * ((x.1 + x.2).choose 2 : ℕ)))
-        ≤ 1 * 1 * 1 * 1 * exp (-(d * ((x.1 + x.2).choose 2 : ℕ))) := by
-          gcongr
-          · exact bp_v_poch_le hA hq1 _
-          · exact pow_le_one' hBv _
-          · exact pow_le_one' hA _
-          · exact pow_le_one' hBv _
-      _ ≤ exp (-D) := by
-          rw [one_mul, one_mul, one_mul, one_mul, exp_le_exp]
-          have := hB.1
-          nlinarith
-  have hrow : ∀ i, HasSum (fun k ↦ c (i, k)) (P * ((A; q)_i * (-1) ^ i * q ^ i.choose 2 * B ^ i /
-      ((q; q)_i * (A * B; q)_i))) := by
-    intro i
-    have e := (hasSum_qPochhammerInf (A * B * q ^ i) hq).mul_left
-      ((A; q)_i * (-1) ^ i * q ^ i.choose 2 * B ^ i / (q; q)_i)
-    have hv : P * ((A; q)_i * (-1) ^ i * q ^ i.choose 2 * B ^ i / ((q; q)_i * (A * B; q)_i)) =
-        (A; q)_i * (-1) ^ i * q ^ i.choose 2 * B ^ i / (q; q)_i * (A * B * q ^ i; q)_∞ := by
-      rw [hPi i]
-      have := hABi i
-      have := hB.poch_ne_zero i
-      field_simp
-    rw [hv]
-    convert e using 1
-    funext k
-    have hk := hB.poch_ne_zero k
-    have hi := hB.poch_ne_zero i
-    rw [hc_def, qPochhammerInfInner, (isUnit_iff_ne_zero.mpr hk).bInv_eq_inv_unit]
-    simp only [IsUnit.unit_spec, Units.val_inv_eq_inv_val]
-    rw [V208.choose_two_add_mul, neg_pow (A * B * q ^ i), mul_pow, mul_pow, ← pow_mul, pow_add,
-      pow_add, pow_add]
-    field_simp
-  have h1 := hc.hasSum.prod_fiberwise hrow
-  have hsig :=
-    ((Finset.HasAntidiagonal.sigmaAntidiagonalEquivProd (A := ℕ)).hasSum_iff.mpr hc.hasSum).sigma
-    fun m ↦ (hasSum_fintype _).congr_fun fun _ ↦ rfl
-  have hterm : ∀ N, ∑ x : antidiagonal N, c x = qPochhammerInfInner (-B) q N := by
-    intro N
-    rw [Finset.sum_coe_sort (antidiagonal N) c, Finset.Nat.sum_antidiagonal_eq_sum_range_succ_mk]
-    have hN := hB.poch_ne_zero N
-    rw [qPochhammerInfInner, (isUnit_iff_ne_zero.mpr hN).bInv_eq_inv_unit]
-    simp only [IsUnit.unit_spec, Units.val_inv_eq_inv_val]
-    rw [← mul_one ((q; q)_N)⁻¹, ← V208.sum_qChoose_poch_pow q A N, mul_sum, sum_mul]
-    refine sum_congr rfl fun i hi ↦ ?_
-    have hi' : i ≤ N := by simp at hi; omega
-    have hc' := qChoose_mul_qPochhammer_mul_qPochhammer (q := q) hi'
-    have := hB.poch_ne_zero i
-    have := hB.poch_ne_zero (N - i)
-    simp only [hc_def]
-    have eB : B ^ i * B ^ (N - i) = B ^ N := by rw [← pow_add]; congr 1; omega
-    have hqc : qChoose q N i ≠ 0 := fun h ↦ hN (by rw [← hc', h]; ring)
-    rw [show i + (N - i) = N by omega, ← hc', neg_pow B N, ← eB]
-    field_simp
-  have h2 := hasSum_qPochhammerInf B hq
-  rw [← funext hterm] at h2
-  have hL := hsig.unique h2
-  rw [hL] at h1
-  have h3 := h1.div_const P
-  convert h3 using 1
-  funext i
-  field_simp
+      ((B; q)_∞ / (A * B; q)_∞) :=
+  QSeries.Identities.hasSum_qGauss_limit hB.v_lt_one hA hBv
+    (hAB.trans_lt (by rw [← exp_zero, exp_lt_exp]; norm_num))
 
 /-! ### Lemma P108 -/
 
@@ -450,7 +348,8 @@ noncomputable def bp_tK (k : ℕ) (y : K⸨X⸩) (i : ℕ) : K⸨X⸩ :=
     bp_ι ((i : ℤ) + k)
 
 lemma bp_v_pochNegQ (n : ℕ) : Valued.v ((-(pp : K⸨X⸩) ^ 2; (pp : K⸨X⸩) ^ 2)_n) ≤ 1 :=
-  bp_v_poch_le (by rw [Valuation.map_neg]; exact bp_v_pow_le 2) (bp_v_pow_le 2) n
+  QSeries.Identities.valuation_qPochhammer_le
+    (by rw [Valuation.map_neg]; exact bp_v_pow_le 2) (bp_v_pow_le 2) n
 
 lemma bp_summable_tK (k : ℕ) {y : K⸨X⸩} (hy : Valued.v y ≤ exp 3) : Summable (bp_tK k y) := by
   refine bp_summ_quad 3 fun i ↦ ?_
