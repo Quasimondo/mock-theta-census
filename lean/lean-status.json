@@ -2019,13 +2019,14 @@
    "v": 141,
    "kind": "Theorem",
    "label": "136",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a": "proved",
     "b": "proved",
     "b, even κ": "proved",
     "b, odd κ": "proved",
-    "c": "proved"
+    "c": "proved",
+    "d": "proved"
    },
    "decls": [
     {
@@ -2067,13 +2068,23 @@
      "file": "lean/MockTheta/K141T136.lean",
      "line": 418,
      "scope": "**Theorem 136 (c)** (v141), the collapse: for `k = 4` and `ℓ = 1, …, 4` the sixteen series `Λ_{ℓ,j}` and the four lattice sums `𝔏_j` converge, and `R_{4,ℓ} = Λ_{ℓ,1}𝔏₁ + Λ_{ℓ,2}𝔏₂ + Λ_{ℓ,3}𝔏₃ + Λ_{ℓ,4}𝔏₄`."
+    },
+    {
+     "name": "MockTheta.K4.kf_thm136d",
+     "part": "d",
+     "status": "proved",
+     "file": "lean/MockTheta/K141T136d.lean",
+     "line": 149,
+     "scope": "**Theorem 136 (d)** (v141): `Λ_{1,1}Λ_{2,2} − Λ_{1,2}Λ_{2,1} = 1 + O(Q)` and `Λ_{1,3}Λ_{2,4} − Λ_{1,4}Λ_{2,3} = −1 + O(Q)`; in particular both minors are nonzero."
+    },
+    {
+     "name": "MockTheta.K4.kf_thm136",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K141T136d.lean",
+     "line": 173,
+     "scope": "**Theorem 136** (v141), all four parts, for `k = 4` and `ℓ = 1, …, 4`: (a) summability and grouping of the rule; (b) the coefficients `T_ℓ[s, κ]` as functions of `s` (the table `kf_gab`); (c) the collapse `R_{4,ℓ} = Σ_j Λ_{ℓ,j}𝔏_j`; (d) the two minors are `±1 + O(Q)`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c",
-    "d"
    ]
   },
   {
@@ -2257,6 +2268,26 @@
    ]
   },
   {
+   "id": "Corollary 20",
+   "v": 143,
+   "kind": "Corollary",
+   "label": "20",
+   "status": "partial",
+   "parts": {
+    "collapse": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.corollary20_collapse",
+     "part": "collapse",
+     "status": "proved",
+     "file": "lean/MockTheta/K143T140.lean",
+     "line": 56,
+     "scope": "**Corollary 20** (v143), the collapse: `R_{k,ℓ} = Σ_ρ C_{ℓ,ρ}·𝔐_ρ` and `R^{(3)}_{k,ℓ} = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P116",
    "v": 143,
    "kind": "Lemma",
@@ -2357,6 +2388,30 @@
      "line": 571,
      "scope": "**Theorem 143 (b) of v146 for `F₃`, that is Observation M29 (b) of v143**, for the grouped coefficients `Tgen ℓ 1`: `(−1)ˢ(Q)_s(Q)_κ·Tgen(s + κ, κ) = Σ_ρ Q^{E}·X_s(ℓ, ρ)·X̃_κ(1, k + 1 − ρ)`, `E = (s² + κ² + ℓ² + 2ℓ − 2ℓρ + 2(k − 1)ρ − k²)/4`."
     }
+   ]
+  },
+  {
+   "id": "Theorem 140",
+   "v": 143,
+   "kind": "Theorem",
+   "label": "140",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.theorem140_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K143T140.lean",
+     "line": 34,
+     "scope": "**Theorem 140 (a)** (v143): for `k = 2`, Observation M29 (a) and (b) hold for all `ℓ, s, κ`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
@@ -2468,6 +2523,30 @@
    ]
   },
   {
+   "id": "Lemma P119",
+   "v": 145,
+   "kind": "Lemma",
+   "label": "P119",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.lemmaP119_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K145Misc.lean",
+     "line": 62,
+     "scope": "**Lemma P119 (a)** (v145): `ord u_{−κ} ≥ κ` for every `κ ≥ 0`, and `u_j ∈ K[[Q]]` for every `j`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
+   ]
+  },
+  {
    "id": "Theorem 141",
    "v": 145,
    "kind": "Theorem",
@@ -2520,6 +2599,31 @@
      "line": 201,
      "scope": "**Theorem 141 (c)** (v145), for the rules of `A_α`: if Observation M29 (b) holds for `k` and `ℓ`, then `rule(A_α) = −Q^{1/2}·Σ_ρ C_{ℓ,ρ}·𝔐³_ρ[φ_α]` for every `α = 2n + 1`."
     }
+   ]
+  },
+  {
+   "id": "Theorem 142",
+   "v": 145,
+   "kind": "Theorem",
+   "label": "142",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.Paths.theorem142_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K145T142.lean",
+     "line": 88,
+     "scope": "**Theorem 142 (a)** (v145): for `k = 3` and all `i ≥ 0`, `X_{2i}(1, 1) + r·X_{2i}(1, 3) = (−r; Q)_i`, `X_{2i+1}(1, 2) = X_{2i}(2, 2) = (−Q; Q)_i`, `X_{2i+1}(2, 3) + r·X_{2i+1}(2, 1) = (−r; Q)_{i+1}`, `Q^{−i}X_{2i}(3, 3) + r·Q^{1−i}X_{2i}(3, 1) = (−r; Q)_i`, `X_{2i+1}(3, 2) = Qⁱ(−Q; Q)_i`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c"
    ]
   },
   {
@@ -2684,6 +2788,48 @@
    ]
   },
   {
+   "id": "Observation M33",
+   "v": 147,
+   "kind": "Observation",
+   "label": "M33",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.observationM33",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K145Misc.lean",
+     "line": 136,
+     "scope": "**Observation M33** (v147): `u′_{−κ} = Q^{κ/2}·CT[½Θ(z)E(z)S(z)H_κ(z)] = 2u_{−κ} + π_κ` for every `κ`, with `π₂ = 3Q²`, `π₃ = 5Q³ + 2Q⁴`, `π₄ = 7Q⁴ + 3Q⁵ + 5Q⁶`; in particular `CT[½ΘES] = −2P₁`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 24",
+   "v": 148,
+   "kind": "Corollary",
+   "label": "24",
+   "status": "partial",
+   "parts": {
+    "i": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.corollary24_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/K148C24.lean",
+     "line": 69,
+     "scope": "**Corollary 24 (i)** (v148): for every `κ ≥ 0`, `u_{−κ} = −½·Q^{κ/2}·Σ_{m=0}^{κ} [κ; m]·Σ_{a,b≥0} Q^{ab+n/2}·θ_{n+κ−2m}` (`n = a + b + 1`); in particular `2P₁ = Σ_{a,b≥0} Q^{ab+n/2}·θ_n` and `2Q·P₃ = Σ_{a,b≥0} Q^{ab+(n+1)/2}·(θ_{n+1} + θ_{n−1})`."
+    }
+   ],
+   "parts_stated": [
+    "i",
+    "ii"
+   ]
+  },
+  {
    "id": "Lemma P123",
    "v": 148,
    "kind": "Lemma",
@@ -2738,6 +2884,80 @@
    "parts_stated": [
     "ii",
     "i"
+   ]
+  },
+  {
+   "id": "Lemma P125",
+   "v": 148,
+   "kind": "Lemma",
+   "label": "P125",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.ZS.lemmaP125_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/K148P125.lean",
+     "line": 26,
+     "scope": "**Lemma P125 (i)** (v148): for every `w` and `y_κ = CT[w·H_κ]`, `y_{κ+2} − s·y_{κ+1} − Q^{κ+1}·y_κ = CT[w·((z + z⁻¹ − s)·H_{κ+1} − H_κ)]`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP125_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/K148P125.lean",
+     "line": 48,
+     "scope": "**Lemma P125 (ii)** (v148): Observation M34 (a) holds for every `κ` if and only if (α) `P₁ = ½·CT[Θ·E·L(sz)]`, (β) `Q·P₃ = ½·s·CT[Θ·E·(z + z⁻¹)·L(sz)]` and (γ) `CT[Θ·E·L(sz)·((z + z⁻¹ − s)·H_{κ+1} − H_κ)] = 2Q·s^κ` for every `κ ≥ 0`."
+    },
+    {
+     "name": "MockTheta.ZS.lemmaP125",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K148P125.lean",
+     "line": 77,
+     "scope": "**Lemma P125** (v148), (i) and (ii): `lemmaP125_i` and `lemmaP125_ii`."
+    }
+   ]
+  },
+  {
+   "id": "Observation M34",
+   "v": 148,
+   "kind": "Observation",
+   "label": "M34",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.observationM34_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K145Misc.lean",
+     "line": 122,
+     "scope": "**Observation M34 (a)** (v148): for every `κ ≥ 0`, `u_{−κ} = −½·Q^{κ/2}·CT[Θ(z)·E(z)·H_κ(z)·L(sz)]`."
+    },
+    {
+     "name": "MockTheta.V152.observationM34_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/K148M34.lean",
+     "line": 33,
+     "scope": "**Observation M34 (b)** (v148): `Π(z) = E(z)·(S(z) + L(sz) + L(s/z))`, where `Π(z) = Σ_κ H_κ(z)·Q^{−κ/2}π_κ/(Q)_κ`."
+    },
+    {
+     "name": "MockTheta.V152.observationM34",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K148M34.lean",
+     "line": 43,
+     "scope": "**Observation M34** (v148), (a) and (b): `observationM34_a` and `observationM34_b`."
+    }
    ]
   },
   {
@@ -2971,6 +3191,41 @@
    ]
   },
   {
+   "id": "Corollary 26",
+   "v": 150,
+   "kind": "Corollary",
+   "label": "26",
+   "status": "partial",
+   "parts": {
+    "a": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V152.corollary26_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K145Misc.lean",
+     "line": 94,
+     "scope": "**Corollary 26 (a)** (v150): Observation M11 for `k = 2`: `R_{2,ℓ} = T_{2,ℓ} = −𝒩⁻_{(5,β)}` and `R^{(3)}_{2,ℓ} = T^{(3)}_{2,ℓ} = +𝒩⁻_{(1,β)}`, `β = 5 − 2ℓ`."
+    },
+    {
+     "name": "MockTheta.V152.corollary26_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/K145Misc.lean",
+     "line": 107,
+     "scope": "**Corollary 26 (c)** (v150): Observation M30 (a) of v144 for `k = 2`: `Σ_ρ C_{ℓ,ρ}·𝔑_{r,ρ} = −Q^{(r−1)/2}·𝒩⁻_{(7−2r,β)}` for `r = 1, 2, 3`, `β = 5 − 2ℓ`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  {
    "id": "Lemma P134",
    "v": 150,
    "kind": "Lemma",
@@ -2985,6 +3240,42 @@
      "file": "lean/MockTheta/LemmaP134.lean",
      "line": 659,
      "scope": "**Lemma P134** (v150): for `P = 2k + 1 ≥ 3`, `0 ≤ j ≤ k`, `α = P − 2j` and `β = P − 2ℓ` (`1 ≤ ℓ ≤ k`, that is `β` odd with `1 ≤ β ≤ P − 2`), `2·Q^{j/2}·𝒩⁻_{(α,β)} = Σ_{a,b≥0} Q^{ab+n/2}·(b_β(n + j) − b_β(n − j − 2))`, `n = a + b + 1`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 145",
+   "v": 150,
+   "kind": "Theorem",
+   "label": "145",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.theorem145",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K145Misc.lean",
+     "line": 77,
+     "scope": "**Theorem 145** (v150): for `k = 2`, `ℓ = 1, 2` and `β = 5 − 2ℓ`, `rule(F₁(2, ℓ)) = −𝒩⁻_{(5,β)}`, `rule(A₃(2, ℓ)) = +𝒩⁻_{(3,β)}`, `rule(F₃(2, ℓ)) = +𝒩⁻_{(1,β)}`."
+    }
+   ]
+  },
+  {
+   "id": "Corollary 27",
+   "v": 151,
+   "kind": "Corollary",
+   "label": "27",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.V152.corollary27",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K151C27.lean",
+     "line": 49,
+     "scope": "**Corollary 27** (v151). Let `k = K' + 2 ≥ 2`, `1 ≤ ℓ ≤ k`, `β = 2k + 1 − 2ℓ`. (a) `rule(F₁(k, ℓ)) = −𝒩⁻_{(2k+1,β)}`, `rule(A₃(k, ℓ)) = +𝒩⁻_{(3,β)}`, `rule(F₃(k, ℓ)) = +𝒩⁻_{(1,β)}`. (b) Observation M11 for every `k`: `R_{k,ℓ} = T_{k,ℓ} = −𝒩⁻_{(2k+1,β)}` and `R^{(3)}_{k,ℓ} = T^{(3)}_{k,ℓ} = +𝒩⁻_{(1,β)}`. (c) Observation M15 for `B_{2k+1} = F₁`, `A₃`, `A₁ = F₃` (the polynomial parts are `0`), and Observation M30 (b) for these three rows (the collapsed forms equal the same cone sums)."
     }
    ]
   },
@@ -3112,6 +3403,30 @@
      "line": 384,
      "scope": "**Lemma P137** (v151), all three parts: (i) `lemmaP137_i`, (ii) `lemmaP137_ii`, (iii) `lemmaP137_iii`."
     }
+   ]
+  },
+  {
+   "id": "Observation M36",
+   "v": 151,
+   "kind": "Observation",
+   "label": "M36",
+   "status": "partial",
+   "parts": {
+    "a": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.KM.observationM36_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/K151M36.lean",
+     "line": 32,
+     "scope": "**Observation M36 (a)** (v151): for `k ≥ 1`, `1 ≤ ρ ≤ k` and every integer `d`, `ξ_{d+2(k−1)} = Q^{d+k−1}·ξ_d`, `ξ_d` the coefficient of `z^d` in `𝒳_{1,ρ}`."
+    }
+   ],
+   "parts_stated": [
+    "a",
+    "b"
    ]
   },
   {
