@@ -800,6 +800,26 @@
    ]
   },
   {
+   "id": "Lemma P64",
+   "v": 90,
+   "kind": "Lemma",
+   "label": "P64",
+   "status": "partial",
+   "parts": {
+    "R_μ in the form of v89 Remark 1": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V90.lemmaP64",
+     "part": "R_μ in the form of v89 Remark 1",
+     "status": "proved",
+     "file": "lean/MockTheta/V90P64.lean",
+     "line": 164,
+     "scope": "Lemma P64: `R_μ(z) = −μ·Ψ(μ, μz)/(θ₁(μz)·(μ; Q)∞)`."
+    }
+   ]
+  },
+  {
    "id": "Corollary 1",
    "v": 92,
    "kind": "Corollary",
