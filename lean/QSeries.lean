@@ -23,6 +23,8 @@ public import QSeries.Analytic.RealBounds
 public import QSeries.Analytic.RootOfUnity
 public import QSeries.Analytic.FormalToAnalytic
 public import QSeries.Identities.QGauss
+public import QSeries.Identities.QPochhammerSplit
+public import QSeries.Identities.Theta
 
 /-!
 # QSeries

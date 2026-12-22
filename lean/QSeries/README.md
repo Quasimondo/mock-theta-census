@@ -66,6 +66,13 @@ RogersRamanujan, never `MockTheta`.
   `b → ∞`** (`₁φ₁`): `Σ (A; q)_i(−1)ⁱq^{C(i,2)}Bⁱ/((q; q)_i(AB; q)_i) = (B; q)_∞/(AB; q)_∞` for
   `v(q) < 1`, `v(A), v(B) ≤ 1`, `v(AB) < 1`; the finite identity `Σ [N; i](A)_i A^{N−i} = 1` (any
   commutative ring); `v((a; b)_n) = 1` and the convergence criterion `tendsto_zero_of_valuation_le`.
+- `QPochhammerSplit.lean`: in a complete strong non-archimedean ring, `q` topologically
+  nilpotent, `(a; q)_∞ = (a; q²)_∞ (aq; q²)_∞` and `(a; q)_∞ (−a; q)_∞ = (a²; q²)_∞` (with the
+  finite versions over any commutative ring).
+- `Theta.lean`: Ramanujan's `φ(q) = Σ q^{n²} = (q²;q²)_∞(−q;q²)_∞²` (Jacobi's triple product)
+  and its 2-dissection `(q²;q²)(−q;q²)² = (q⁸;q⁸)(−q⁴;q⁸)² + 2q(q⁸;q⁸)(−q⁸;q⁸)²` in a complete
+  strong non-archimedean ring; `φ(q)² + φ(−q)² = 2φ(q²)²` in product form in `K⸨X⸩`; the split of
+  a sum over `ℤ` into even and odd indices (`HasSum.int_even_odd`).
 
 ### Cyclotomic factors of q-Pochhammer windows (`QSeries/Cyclotomic/`)
 
