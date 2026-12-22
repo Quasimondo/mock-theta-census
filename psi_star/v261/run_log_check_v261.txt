@@ -1,0 +1,12 @@
+   N_3 = 4, N_5 = 841 = {29: 2}, N_7 = 7341368574016 = {2: 6, 338687: 2}, N_9 = 231317848751869514063881 = {512009: 2, 939349: 2}
+PASS 1. N_3 = 4, N_5 = 29^2, N_7 = 2^6 338687^2, N_9 = 512009^2 939349^2 exactly (sympy)
+PASS 2. own finite-field test agrees with l | N_r for r = 3, 5, 7, 9 and all odd primes l < 400 prime to r
+   1267 prime powers; 3600 pairs (r, l) tested; failing pairs: [(5, 29), (15, 419), (21, 41), (21, 167), (21, 211), (23, 47), (25, 349), (27, 53), (27, 109), (27, 271), (41, 163), (49, 197), (57, 7), (69, 137)]; 142 s
+PASS 3. Corollary 125 (4): every odd h <= 9999 certified (3600 pairs tested); failing pairs met: 14, equal to v261's list of 14
+   pairs in v261's list not met here: []; met here and not in v261's list: []
+   direct test of v261's 14 pairs: [((5, 29), False), ((15, 419), False), ((21, 41), False), ((21, 167), False), ((21, 211), False), ((23, 47), False), ((25, 349), False), ((27, 53), False), ((27, 109), False), ((27, 271), False), ((41, 163), False), ((49, 197), False), ((57, 7), False), ((69, 137), False)]
+PASS 4. Lemma P354 through the reduction map p -> rho (order r) in F_l[x]/(g), h = 15, 21, 45, 63, 75, every prime l | h
+   closest root to |T| = 1: h=3: 0.42, h=5: 0.034, h=7: 0.015, h=9: 0.048, h=11: 0.059, h=13: 0.0059, h=15: 0.0033, h=17: 0.0071, h=19: 0.011, h=21: 0.0053, h=23: 0.0049, h=25: 0.00061, h=27: 0.0024, h=29: 0.00076, h=31: 0.0024
+PASS 5. no root on the circle for odd h <= 31 (closest 0.00061, at h = 25, as in v260)
+
+5 of 5 checks passed in 147.1 s

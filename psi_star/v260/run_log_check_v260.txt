@@ -1,0 +1,22 @@
+   h   K    max|(p;p^2)_n|/|tau| at |tau| = 1e-3, 1e-4, 1e-5      max|W - W_[h]|/|tau|^{1/2}
+    3  0        15.5     15.6     15.6                  0.734 0.232 0.073
+    3  3        15.5     15.6     15.6                  0.734 0.232 0.073
+    5  0        54.6     55.8     55.9                  3.528 1.117 0.353
+    5  3        54.6     55.8     55.9                  3.527 1.117 0.353
+    7  0       143.5    148.8    149.3                  10.257 3.401 1.084
+    7  3       143.5    148.8    149.3                  10.259 3.401 1.084
+    9  0       330.8    352.7    355.0                  24.824 8.625 2.739
+    9  3       330.8    352.7    355.0                  24.819 8.625 2.739
+   11  0       637.3    704.3    711.4                  54.493 19.227 6.068
+   11  3       637.4    704.3    711.4                  54.492 19.227 6.068
+PASS 1. Lemma P353 off the radial path (K = 3) and on it (K = 0): |(p;p^2)_n|/|tau| levels off (within 2% from 1e-4 to 1e-5) and |W - W_[h]|/|tau|^{1/2} does not grow, h = 3, ..., 11
+PASS 2. Theorem 291: eight cases, h = 3, 5, 7, 9, k <= 22, a up to 0.86 (max rel. err 5.1e-13, max cancellation e^0.8)
+   h    a     (k/h)(F_k/(W_[h] Pi) - 1) at the largest k, and its distance to K(a), for growing k
+   3   0.30   -0.21964-1.43404i  K = -0.21296-1.43538i   |.-K| = 2.79e-02, 1.37e-02, 6.81e-03
+   3   0.62   0.26987-1.30489i  K = 0.27000-1.30443i   |.-K| = 1.35e-03, 8.50e-04, 4.77e-04
+   9   0.30   -0.23325-1.43095i  K = -0.21296-1.43538i   |.-K| = 1.43e-01, 4.50e-02, 2.08e-02
+   9   0.62   0.26980-1.30553i  K = 0.27000-1.30443i   |.-K| = 3.18e-02, 1.84e-03, 1.12e-03
+PASS 3. Theorem 292: the first correction is K(a)(h/k) as a complex number, for h = 3 and 9 (distance falling with k)
+PASS 4. Corollary 124 (3): min |W_[3]| on the circle = 0.73205082 = sqrt3 - 1
+
+4 of 4 checks passed in 182.7 s

@@ -4,7 +4,23 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026 (Mario: "Can we prove observ
 
 **Searched first** (rule of 22 Dec; `tools/results_find.py --topic "roots of unity"`, keyword searches "zeros", "reciprocal", "resultant"): the polynomial 𝒲_{[h]} first occurs in v260; nothing on its zeros. Related and used as a model: v246 (Gemini Neon), which excludes unit-circle zeros of another polynomial of this project, the amplitude of v231, by reducing modulo primes and comparing a polynomial with its reciprocal. The argument here is of that kind and much shorter, because here every prime ℓ | h makes most coefficients vanish.
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 22 Dec 2026, `psi_star/v261/check_v261.py`, `run_log_check_v261.txt`, 5 checks, all pass, 2.5 minutes). Own code, nothing from `no_zeros.py`; the finite fields are built here as 𝔽_ℓ[x]/(g) for each irreducible factor g of Φ_r mod ℓ (python-flint `nmod_poly`, its factorisation and xgcd), with my own Euclid for A_r, B_r over them, not `fq_default_poly`.
+
+Read:
+- (C1), (C2).
+- **Lemma P354**: in (ii) the factor j = (r − 1)/2 is 1 − p_ℓ^r, and p_ℓ^r has order ℓ^a.
+- **Theorem 293**: a zero on the circle is a unit of ℤ̄ (1/T and 1/T′ are roots of monic reversed polynomials); the reduction of the resultant against the monic B_r; the norm.
+- **Corollary 125** (1), (2): R₃ = 1 − (1 − ρ)(1 − ρ⁻¹) = −2.
+- **Corollary 126**.
+
+**No gap found.**
+
+Tested:
+1. **N₃, N₅, N₇, N₉ exactly** with sympy, as Res_ρ(Φ_r, Res_T(A_r, B_r) mod Φ_r): 4, 29², 2⁶·338687², 512009²·939349², as in §3.
+2. The finite-field test agrees with ℓ | N_r for r = 3, 5, 7, 9 and all odd primes ℓ < 400 prime to r.
+3. **Corollary 125 (4)**: every odd h ≤ 9999 is certified, 1267 of them prime powers. The same 3600 pairs (r, ℓ) are tested, and exactly the same 14 fail as listed in §3.
+4. **Lemma P354** through the reduction map itself: p ↦ ρ of order r in 𝔽_ℓ[x]/(g), for h = 15, 21, 45, 63, 75 and every prime ℓ | h. The coefficients c_n vanish for n > (r − 1)/2 and equal those of 𝒲_{[r]} otherwise.
+5. **Floating point**: the closest root to the circle for odd h ≤ 31, as in v260 Observation M105 (6.1·10⁻⁴ at h = 25).
 
 Script and output: `psi_star/v261/no_zeros.py` (5 checks, 43 seconds; exact arithmetic in finite fields with python-flint for the certification, mpmath for the norms), `run_log.txt`.
 

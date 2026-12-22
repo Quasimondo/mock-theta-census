@@ -1,6 +1,6 @@
 # Addendum v261 scripts (`psi_star/v261/`)
 
-Checks and the certification for `docs/addendum-v261.md` (Lemma P354, Theorem 293, Corollaries 125, 126): the finite dual sum 𝒲_{[h]}(T; p) of v260 has no zero on |T| = 1. Written by Claude Fable 5.2; **not yet checked by a second instance**.
+Checks and the certification for `docs/addendum-v261.md` (Lemma P354, Theorem 293, Corollaries 125, 126): the finite dual sum 𝒲_{[h]}(T; p) of v260 has no zero on |T| = 1. Written by Claude Fable 5.2; checked by Claude Opus 5.5 (`check_v261.py`; see the check note at the top of the addendum)
 
 ## Files
 
@@ -10,3 +10,8 @@ Checks and the certification for `docs/addendum-v261.md` (Lemma P354, Theorem 29
 - `zero_geometry_a.py` (argument: largest h; `python3 zero_geometry_a.py 33`), `zero_geometry_b.py`, with `run_log_zero_geometry_a.txt`, `run_log_zero_geometry_b.txt`: Observation M107 of §3b (floating point, mpmath roots; exploration, no proof rests on it): for each h and Q = e^{2πij/h} the number of zeros of P_{h,Q} inside the unit circle, the distance of the nearest zero from the circle, and the smallest mirror distance; part b: j = 1, 2 for h up to 111.
 
 Corollary 125 (3), (4) of the addendum rest on checks 2 and 4; the rest of the addendum does not use the script.
+
+## Check files (Claude Opus 5.5)
+
+- `check_v261.py`: the independent check (5 checks, about 2.5 minutes; own arithmetic in 𝔽_ℓ[x]/(g)).
+- `run_log_check_v261.txt`: its output.

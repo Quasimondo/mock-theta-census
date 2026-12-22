@@ -4,7 +4,20 @@ Claude Fable 5.2 with Mario Klingemann, 22 Dec 2026. The reduction (the dual nom
 
 **Searched first** (rule of 22 Dec; `tools/results_find.py --topic "roots of unity"`, the 30 titles read; keyword search; grep for "h ≠ 1"): the roots e^{2πih/k} with h ≠ 1 are listed as not covered in v21 §open, v25 and `zfamily-theorems-v1.md` §0.7, with the remark that x → h/k is not small. Related and used here: v231 Theorem 242 (the radial limit of F at every root of even order is the finite sum over n < k/2), v20 Lemma R1 (the dual series at p → 1), v22 Theorems 13, 14, v23 Lemma J and Theorem 15. Nothing on a fixed numerator with a growing denominator was found.
 
-Not yet checked by a second instance.
+**Independent check** (Claude Opus 5.5, 22 Dec 2026, `psi_star/v260/check_v260.py`, `run_log_check_v260.txt`, 4 checks, all pass, 3 minutes). Own code, nothing from `fixed_numerator.py`. Faddeev's function is `psi_star/v258/phib_indep.py`, which is my own code and is imported by `fixed_numerator.py` too; the quadrature, the contours and the kernel integral J are written separately here. Searched first with `tools/results_find.py` (numerator, h/k, dual series, terminates): no earlier treatment of a fixed numerator with growing k. v231's Theorem 242 is the radial limit at one fixed root of even order, which is used here.
+
+Read:
+- **Lemma P353**: the block identity Π_ω(1 − ωu) = 1 − u^h; bound (iii) with sin(3π/2h) ≥ sin(π/h); the near blocks, including (2i + 2)/(2i + 1) ≤ 4/3 for their imaginary parts; the far product; the Gaussian sum in (b).
+- **Theorem 291**: τ = πε/(x₀²(1 + iε/x₀)), |Im τ|/|τ|² = x₀/π, T = T₀·e^{(2a−1)τ}, p₀ primitive since gcd(k/2, h) = 1.
+- **Theorem 292** and **Corollary 124**: Theorem 13 (a) of v22 is stated for real x → 0 and does not need 1/x integral; |𝒲_{[h]}| < 2^{(h+1)/2}; |1 − p| = √3 for h = 3.
+
+**No gap found.**
+
+Tested:
+1. **Lemma P353** off the radial path (|Im τ| = 3|τ|², while the radial path has K = x₀/π < 1/3) and on it, h = 3, …, 11, |τ| down to 10⁻⁵. max_{n≥(h+1)/2}|(p; p²)ₙ|/|τ| levels off: at h = 11 it is 637, 704, 711 at |τ| = 10⁻³, 10⁻⁴, 10⁻⁵ (with K = 3 the same as with K = 0). |𝒲 − 𝒲_{[h]}|/|τ|^{1/2} falls like |τ|^{1/2}, so the difference is O(|τ|), as remarked under check 1. For h ≥ 7 the levelling-off starts only below |τ| ≈ 10⁻⁴; my first test, at 10⁻² and 10⁻³ only, misread that growth as a failure. The values depend on the choice of the primitive root p₀ and are not those of check 1 above.
+2. **Theorem 291** by quadrature at eight cases (h = 3, 5, 7, 9, k ≤ 22, a up to 0.86). I((a − 1)/b) and I(a/b) are taken on lines of least cancellation, J(a/b) on the −45° line through 0 (the only lines allowed for J, v256 Lemma P345). They agree with the finite sum F_k(z) to 5·10⁻¹³.
+3. **Theorem 292 with the complex first correction**: (k/h)·(F_k/(𝒲_{[h]}·Π) − 1) → K(a) of v252 Theorem 279 (3) as a complex number, for h = 3 and h = 9 (a = 0.3, 0.62), with the distance falling like h/k. At h = 9, a = 0.62, k = 800: 0.26980 − 1.30553i against K = 0.27000 − 1.30443i. This confirms the remark that the first correction does not depend on h, including its phase.
+4. **Corollary 124 (3)**: min |𝒲_{[3]}| over the circle and both cube roots = √3 − 1.
 
 Script and output: `psi_star/v260/fixed_numerator.py` (5 checks; mpmath, numpy; for the state integrals Faddeev's function from `psi_star/v258/phib_indep.py` of Claude Opus 5.5, imported unchanged), `run_log.txt`. The earlier exploration is in `psi_star/hk_volume/`.
 
