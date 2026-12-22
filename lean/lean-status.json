@@ -736,6 +736,52 @@
    ]
   },
   {
+   "id": "Theorem 86",
+   "v": 85,
+   "kind": "Theorem",
+   "label": "86",
+   "status": "proved",
+   "parts": {
+    "a": "proved",
+    "b": "proved",
+    "c": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V85.theorem86_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/V85T86.lean",
+     "line": 191,
+     "scope": "**Theorem 86 (a)** (v85): `Σ (−z)ⁿ Q^{−n(n+1)} (Q;Q)ₙ = ½[Hi(−ζ)𝒯°(ζ) + Hi(ζ)𝒯°(−ζ)]` at `z = −ζ²`, as formal power series in `ζ` (stated without the `½`)."
+    },
+    {
+     "name": "MockTheta.V85.theorem86_b",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/V85T86.lean",
+     "line": 217,
+     "scope": "**Theorem 86 (b)** (v85): `Hi(ζ)Hi(−ζ′) + Hi(ζ′)Hi(−ζ) = 2`, `Tt(ζ) − c·Tt(ζ′) = (Q;Q)∞ − Hi(ζ′)` and, formally, `Θ(ζ) − c·Θ(ζ′) = 1`, with `ζ′ = ζQ^{−1/2}`, `c = ζQ^{−3/4}`."
+    },
+    {
+     "name": "MockTheta.V85.theorem86_c",
+     "part": "c",
+     "status": "proved",
+     "file": "lean/MockTheta/V85T86.lean",
+     "line": 380,
+     "scope": "**Theorem 86 (c)** (v85): if `Λ` is closed under `ζ ↦ −ζ` and `ζ ↦ ζQ^{−1/2}` and `Θr(ζ) − ζQ^{−3/4}·Θr(ζQ^{−1/2}) = 1` on `Λ`, then `Ĝ(z) = 1 + (z/Q)·Ĝ(z/Q) − (z/Q²)·Ĝ(z/Q²)` for `ζ ∈ Λ`, `z = −ζ²` (`z/Q` is the value at `ζQ^{−1/2}`, `z/Q²` at `ζ/Q`)."
+    },
+    {
+     "name": "MockTheta.V85.theorem86",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V85T86.lean",
+     "line": 435,
+     "scope": "**Theorem 86** (v85), all three parts: (a) `theorem86_a`, (b) `theorem86_b`, (c) `theorem86_c`."
+    }
+   ]
+  },
+  {
    "id": "Lemma P68",
    "v": 92,
    "kind": "Lemma",
@@ -1676,7 +1722,7 @@
      "status": "proved",
      "file": "lean/MockTheta/K137Series.lean",
      "line": 250,
-     "scope": "**Lemma P111 (b)** (v138), for the sums: the system in `m`, `Q·ℱ_m − (1 + Q)ℱ_{m+1} + ℱ_{m+2} = w^{m+1}(Q − w)(1 − w) + Q^{2m+3}(ℱ_m − ℋ_m)` and `Q·ℋ_m − (1 + Q)ℋ_{m+1} + ℋ_{m+2} = Q^{2m+5}(ℋ_m − Q·ℱ_{m+1})`, all divided by `1 − z`."
+     "scope": "**Lemma P111 (b)** (v138), for the sums: the system in `m`, `Q·ℱ_m − (1 + Q)ℱ_{m+1} + ℱ_{m+2} = w^{m+1}(Q − w)(1 − w) + Q^{2m+3}(ℱ_m − ℋ_m)` and `Q·ℋ_m − (1 + Q)ℋ_{m+1} + ℋ_{m+2} = Q^{2m+4}(ℋ_m − Q·ℱ_{m+1})`, all divided by `1 − z`."
     },
     {
      "name": "MockTheta.K4.kf_lemmaP111d_sum",
@@ -7687,15 +7733,24 @@
    "label": "P326",
    "status": "partial",
    "parts": {
+    "a": "proved",
     "b, identities (1.1)": "proved"
    },
    "decls": [
+    {
+     "name": "MockTheta.G3.lemmaP326_a",
+     "part": "a",
+     "status": "proved",
+     "file": "lean/MockTheta/G3Fermat.lean",
+     "line": 999,
+     "scope": "**v242 Lemma P326 (a)**, the Fermat-curve product identity: for `m ≥ 1`, a primitive `m`-th root of unity `q₀` and `(x₁, x₂) ∈ (ℂ^×)²` with `(1 − x₁^m)(1 − x₂^m) = 1`, `T_m(x₁, x₂)^m P_m(x₁, x₂) = C_m(q₀) x₁^{m(m−3)/2} x₂^{m(m+1)/2}` with `C_m(q₀) = (−1)^{m(m+1)/2} q₀^{m(m+1)(2m+1)/6} Π_{i=1}^{m−1} (1 − q₀^i)^i`, and `|C_m(q₀)| = m^{m/2}`."
+    },
     {
      "name": "MockTheta.G3.lemmaP326_b_11",
      "part": "b, identities (1.1)",
      "status": "proved",
      "file": "lean/MockTheta/G3P326.lean",
-     "line": 94,
+     "line": 95,
      "scope": "**v242 Lemma P326 (b)**, the identities (1.1): for a primitive `m`-th root of unity `q₀` and nonzero `X₀, Y` with `Δ_m(X₀Y, X₀^{−1}Y) ≠ 0`, `S_fwd(Y) = Y^{−1} T_m(X₀Y^{−1}, X₀^{−1}Y^{−1}) / Δ_m(X₀Y^{−1}, X₀^{−1}Y^{−1})`, and for all nonzero `X₀, Y`, `S_tail(Y) = (1 − Δ_m(X₀Y, X₀^{−1}Y))/X₀ − Y T_m(X₀Y, X₀^{−1}Y)`."
     }
    ],
