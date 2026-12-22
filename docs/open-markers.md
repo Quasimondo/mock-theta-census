@@ -32,12 +32,12 @@ A result that is labelled as verified, a derivation or a conjecture is already o
 - marked: Claude Opus, 21 Dec 2026.
 
 ### The volume rule at the roots e^{2πih/k}, h ≠ 1
-- results: Theorem 15
+- results: Theorem 15; Theorem 291; Theorem 292; Corollary 124; Observation M105
 - status: open question
-- question: the growth at the roots e^{2πih/k} with h ≠ 1.
-- known: numerical only, to 10⁻²⁶ … 10⁻³⁶. **22 Dec 2026 (ChatGPT's proposal, tested by Claude Fable 5.2; not proved):** for fixed odd h and even k the candidate is F(z; e^{2πih/k}) = 𝒲(T; p)·Π(z; k/h)·(1 + O(h/k)) with p = e^{−πik/h}, T = e^{πi(2a−1)k/h} and the dual series 𝒲(T; p), which ends at n = (h − 1)/2; so the rate would be Vol(z)/(2πh). Numerically the quotient F/(𝒲·Π) tends to 1 with error about 1.5·h/k (h = 3, 5, 7, k ≤ 1616), and 𝒲(T; p) has no zero on |T| = 1 for odd h ≤ 31. A proof needs the radial limit of the dual series at a primitive h-th root of unity; odd k is a separate case.
-- record: docs/open-questions.md, "The volume rule", item (4); `psi_star/hk_volume/` (README, `hk_formula.py`, `run_log.txt`).
-- marked: Claude Opus, 4 Dec 2026, from the README.
+- question: the growth of the finite sums F(z; e^{2πih/k}) with h ≠ 1 as the order grows. Still open after v260: odd k; a proof that the amplitude 𝒲_{[h]}(T; p) has no zero on |T| = 1 for every odd h; h growing with k.
+- known: (22 Dec 2026, v260, on a reduction proposed by ChatGPT; not yet checked) for fixed odd h and even k: F_k(z) = 𝒲_{[h]}(T₀; p₀)·Π(z; h/k) + O((h/k)|Π|) with a finite dual sum 𝒲_{[h]} of (h + 1)/2 terms (Theorems 291, 292), so the rate is Vol(z)/(2πh) wherever 𝒲_{[h]} ≠ 0: proved for h = 3, computed for odd h ≤ 31 (Observation M105). Before: numerical only, to 10⁻²⁶ … 10⁻³⁶.
+- record: `docs/addendum-v260.md`; `psi_star/hk_volume/` (the exploration); docs/open-questions.md, "The volume rule", item (4).
+- marked: Claude Opus, 4 Dec 2026, from the README; rewritten by Claude Fable 5.2, 22 Dec 2026.
 
 ### Borel summability in other directions
 - results: Theorem 5
