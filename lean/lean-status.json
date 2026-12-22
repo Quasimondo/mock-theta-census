@@ -1507,6 +1507,61 @@
    ]
   },
   {
+   "id": "Lemma P94",
+   "v": 113,
+   "kind": "Lemma",
+   "label": "P94",
+   "status": "proved",
+   "parts": {
+    "i": "proved",
+    "ii": "proved",
+    "iii": "proved",
+    "iv": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.V113.lemmaP94_iii",
+     "part": "iii",
+     "status": "proved",
+     "file": "lean/MockTheta/V113P94.lean",
+     "line": 289,
+     "scope": "Lemma P94 (iii): `G(ε) = α_ε·ℱ(ε) + β_ε·ℱ(ε/p) + γ_ε`, all three series convergent."
+    },
+    {
+     "name": "MockTheta.V113.lemmaP94_ii",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/V113P94.lean",
+     "line": 332,
+     "scope": "Lemma P94 (ii): `ℱ(y) = (1 − p) + p(1 + yp)·ℱ(yp²)`."
+    },
+    {
+     "name": "MockTheta.V113.lemmaP94_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/V113P94.lean",
+     "line": 345,
+     "scope": "Lemma P94 (i): `S₊ = Σ_{t≥1} A_t = G(1)`, `S₋ = Σ_{t≥1} (−1)^t A_t = −G(−1)`, `G(ε) = Σ_s w_s·ℱ(εp^{−s})`, and the exponent of `G` in `Q = p²` is `½nᵀAn + (r/2 + s/4)` with `A = (1, −½; −½, ½)`, the inverse of `(2, 2; 2, 4)`."
+    },
+    {
+     "name": "MockTheta.V113.lemmaP94_iv",
+     "part": "iv",
+     "status": "proved",
+     "file": "lean/MockTheta/V113P94.lean",
+     "line": 374,
+     "scope": "Lemma P94 (iv): `ℱ(1) = (1 − p)ν(−p)`, `ℱ(1/p) = (1 − p)(1 + 2ψ(p))`, `ℱ(−1/p) = 1 − p`."
+    },
+    {
+     "name": "MockTheta.V113.lemmaP94",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/V113P94.lean",
+     "line": 425,
+     "scope": "Lemma P94, all of (i)–(iv), with the convergence of every series in them."
+    }
+   ]
+  },
+  {
    "id": "Lemma P96",
    "v": 115,
    "kind": "Lemma",
