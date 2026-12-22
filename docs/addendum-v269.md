@@ -38,7 +38,7 @@ Consequences used below: H_τ(w) − H_τ(w₀) = E_ε/cos ε ≤ −c·m (condi
 
 Proof. The certificate of Lemma P363 with the two inequalities of the window in place of Im D ≥ c·m, Re D ≤ 0: on the core Im(e^{−iε}·d²·V″) ≥ 0.1 for ε = ε′, ε″; on the segments the same mean value enclosures, tested after multiplication by e^{−iε′} and e^{−iε″}. The infinite rays: on the real axis d/dr Im(e^{−iε}D) = cos ε·η\* + sin ε·(r + log(1 + e^r)) ≥ cos ε″·η\* ≥ 0.05 for r ≥ R > 0; on the left ray d/dr Im(e^{−iε}D) = cos ε·Im V′ − sin ε·Re V′ ≤ −cos ε″·μ ≤ −0.05 (Im V′ ≤ −μ, Re V′ > 0 as in Lemma P362; the script checks cos ε″·μ ≥ 0.05 and cos ε″·η\* > 0.05). So the inequalities at the first points of the rays, which the script certifies in the form ≥ 0.05·d, extend along them. ∎
 
-**Lemma P364 (c) (proved, given the certificate `certify_high.py`).** The statements of Lemma P362 hold for 0.95 ≤ a ≤ 0.99, with "|s| ≥ 0.12 on both sides" in (iii).
+**Lemma P364 (c) (proved, given the certificate `certify_high.py`).** The statements of Lemma P362 hold for 0.95 ≤ a ≤ 0.99, with "|s| ≥ 0.09 on both sides" in (iii) (at a = 0.99 the line reaches the real axis at s = −0.10).
 
 Proof. `certify_high.py` runs the functions of `psi_star/v267/certify_contour.py` unchanged on 16 boxes of width 0.0025 (with boxes of width 0.01 the enclosures of the geometry were too wide there). The line reaches the real axis at points R ≥ −0.391, above log(1/φ) = −0.481, and η\* ≥ 2π·0.01 = 0.063 ≥ 0.05, so the argument for the real axis in Lemma P362 applies. ∎
 
