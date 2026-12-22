@@ -429,7 +429,7 @@ lemma g3_X0_pow {a : ℤ} {b : ℕ} (A : ℤ) (B : ℕ) (h : ℤ) (k : ℕ) :
     g3_X0 a b A h k ^ g3_kp k B = g3_e (g3_alpha a b A B h k) := by
   rw [g3_X0, g3_e_pow, g3_alpha, Int.fract, sub_eq_add_neg, ← Int.cast_neg, g3_e_add_int]
 
-/-- **v238 Theorem 251**, with the identification of the limit (4.8): under the assumptions of
+/-- **v238 Theorem 251**, the limit (4.8): under the assumptions of
 `g3_theorem251`, `g₃(ζ_b^a q^A, q^B) − M^ε(q) → G_{k′}(X₀; Q₀)` as `t → 0⁺`, and
 `G_{k′}(X₀; Q₀) = F_{k′}^{tail}(X₀; Q₀) = F_{k′}^{Sch}(X₀; Q₀)`, and `= F_{k′}^{fwd}(X₀; Q₀)`
 when `α ≠ 0`.
@@ -441,10 +441,8 @@ the limit is the radial one, `q = ζ_k^h e^{−t}`, `t → 0⁺`; `M^ε(q)` is t
 identity (7) of Jang–Löbrich (arXiv:1504.05365v3, proof of Lemma 3.6, p. 8) is the explicit
 hypothesis `hJL : g3_JL7`, the cited result. At `α = 0` the expression `F^{fwd}` has
 `Δ_{k′}(X₀) = 0` in a denominator, so the last equality is stated for `α ≠ 0`. The final
-remark about `3 ∣ k′` and (3.1) is not formalised separately.
-
-[formalises: v238 Theorem 251] -/
-theorem theorem251 (hJL : g3_JL7) {a : ℤ} {b : ℕ} (hb : 0 < b) (hab : IsCoprime a b)
+remark about `3 ∣ k′` is `theorem251_3k`; both together are `theorem251`. -/
+theorem theorem251_main (hJL : g3_JL7) {a : ℤ} {b : ℕ} (hb : 0 < b) (hab : IsCoprime a b)
     (A : ℤ) {B : ℕ} (hB : 0 < B) (hBA : b = 1 → ¬ (B : ℤ) ∣ A) {h : ℤ} {k : ℕ} (hk : 0 < k)
     (hhk : IsCoprime h k) (hα : g3_alpha a b A B h k < 1 / 6 ∨ 5 / 6 < g3_alpha a b A B h k) :
     Tendsto (fun t ↦ g3_g3 (g3_e ((a : ℝ) / b) * g3_q h k t ^ A) (g3_q h k t ^ B) -
@@ -473,6 +471,41 @@ theorem theorem251 (hJL : g3_JL7) {a : ℤ} {b : ℕ} (hb : 0 < b) (hab : IsCopr
     have a2 : (N : ℝ) < ((1 : ℤ) : ℝ) := by push_cast; linarith
     have := Int.cast_lt.1 a1; have := Int.cast_lt.1 a2; omega
   exact h0 (by rw [hN, this]; simp)
+
+/-- The last clause of **v238 Theorem 251**: when `3 ∣ k′`, `k′ = 3ℓ`, the radial limit is the
+corrected naive formula (3.1) of Jang–Löbrich Remark 2.7,
+`G_{3ℓ}(X₀; Q₀) = (1 − X₀^{3ℓ} + X₀^{6ℓ})⁻¹ M_ℓ(X₀; Q₀)` (`corollary102_a`; here
+`1 + X₀^{9ℓ} ≠ 0` because `‖α‖ < 1/6`). -/
+theorem theorem251_3k (hJL : g3_JL7) {a : ℤ} {b : ℕ} (hb : 0 < b) (hab : IsCoprime a b)
+    (A : ℤ) {B : ℕ} (hB : 0 < B) (hBA : b = 1 → ¬ (B : ℤ) ∣ A) {h : ℤ} {k : ℕ} (hk : 0 < k)
+    (hhk : IsCoprime h k) (hα : g3_alpha a b A B h k < 1 / 6 ∨ 5 / 6 < g3_alpha a b A B h k)
+    {ℓ : ℕ} (hℓ : g3_kp k B = 3 * ℓ) :
+    Tendsto (fun t ↦ g3_g3 (g3_e ((a : ℝ) / b) * g3_q h k t ^ A) (g3_q h k t ^ B) -
+      g3_Mf (g3_e ((a : ℝ) / b) * g3_q h k t ^ A) (g3_q h k t ^ B) (g3_Qh B h k t))
+      (𝓝[>] 0) (𝓝 ((1 - g3_X0 a b A h k ^ (3 * ℓ) + g3_X0 a b A h k ^ (6 * ℓ))⁻¹ *
+        g3_M ℓ (g3_Q0 B h k) (g3_X0 a b A h k))) := by
+  obtain ⟨hk0, hq, hX, ⟨s, hs, hXs, -⟩, -, -, -⟩ := g3_orig_hyps hb hab A hBA hk hhk hα
+  have h3 : 1 + g3_X0 a b A h k ^ (3 * g3_kp k B) ≠ 0 := by
+    rw [mul_comm, pow_mul, hXs]
+    exact g3_one_add_cube_ne (g3_norm_e s) (g3_e_re_gt hs)
+  have hℓ0 : 0 < ℓ := by omega
+  rw [hℓ] at hq h3
+  have hlim := (theorem251_main hJL hb hab A hB hBA hk hhk hα).1
+  rw [hℓ, (corollary102_a hℓ0 hq).1 _ h3] at hlim
+  exact hlim
+
+/-- **v238 Theorem 251**, whole: the limit (4.8) with the identification of
+`G_{k′} = F^{tail} = F^{Sch} = F^{fwd}` (`theorem251_main`) and, for `3 ∣ k′`, the corrected
+naive formula (3.1) as the limit (`theorem251_3k`).
+
+Scope: as in `theorem251_main` (`‖α‖ < 1/6`, radial limits; the identity (7) of Jang–Löbrich,
+arXiv:1504.05365v3, proof of Lemma 3.6, p. 8, is the explicit hypothesis `g3_JL7`; `M^ε` is the
+expression (4.1), its modularity is not formalised; `= F^{fwd}` for `α ≠ 0`). The statements are
+those of the parts, quantified over all their arguments.
+
+[formalises: v238 Theorem 251] -/
+theorem theorem251 : type_of% @theorem251_main ∧ type_of% @theorem251_3k :=
+  ⟨@theorem251_main, @theorem251_3k⟩
 
 /-! ### Corollary 103 -/
 
@@ -625,9 +658,11 @@ identity (7) of Jang–Löbrich (arXiv:1504.05365v3, proof of Lemma 3.6, p. 8), 
 `α ∈ (1/6, 5/6)`). `G_{k′}` in the addendum is the rational function; Lean's `g3_G` is the
 unreduced quotient with `1 + x^{3k′}` in the denominator, which vanishes at `α = 1/2`, so there
 the limit is stated as `F_{k′}^{Sch}`, equal to `G_{k′}` in `K(X)` (`theorem250_ratFunc`). The
-modularity of `M^±` and the remark on Rhoades' Question 1.2 are not formalised.
+modularity of `M^±` (Jang–Löbrich Lemma 3.1: they are weakly holomorphic modular forms) is
+cited, not formalised: `M^±` are the explicit functions (4.1). The remark on Rhoades'
+Question 1.2 is not formalised.
 
-[formalises: v238 Corollary 103] -/
+[formalises: v238 Corollary 103 (limits; modularity of M^± cited, not formalised)] -/
 theorem corollary103 :
     type_of% @g3_corollary103 ∧ type_of% @g3_corollary103_G :=
   ⟨@g3_corollary103, @g3_corollary103_G⟩
