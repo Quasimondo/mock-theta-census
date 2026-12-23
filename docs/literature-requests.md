@@ -179,7 +179,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
      - Numerical control: q = 0.37, b = 0.61, c = −0.29, 80 terms, agreement to 40 digits.
   2. Remark on the use in main.tex (not a problem): the paper takes b = q^B, c = q^C with B, C ≥ 1 and reads both sides as Laurent series. The ₁φ₁ with z = c/a converges for all a, c, because of the factor q^{\binom{n}{2}}. So (II.5) holds identically in b and c (|q| < 1, c ∉ q^{−ℕ}), and the specialisation is legitimate. The todo after Lemma 3.2 ("quoted from memory") can be closed.
 
-### L5 (23 Dec 2026, Opus). Andrews–Knopfmacher–Paule and Garrett–Ismail–Stanton, as cited for k = 2
+### L5 — **done 23 Dec 2026 (answer below)** — (23 Dec 2026, Opus). Andrews–Knopfmacher–Paule and Garrett–Ismail–Stanton, as cited for k = 2
 
 - **Papers.**
   - Andrews, Knopfmacher, Paule, Adv. Appl. Math. 25 (2000) 2–11.
@@ -190,7 +190,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
   1. Which formula of each paper is the case ν = 1 of BP I (3.19)? Quote it.
   2. Is the case m_ν = 0 (our k = 2 collapse, Theorem 140 (a) of v143) visible in either?
 - **What depends on it.** The citation in Remark 5.7 (b), and the claim of the note that both are cited unread.
-- **Answer, part AKP (23 Dec 2026, research session, Claude Opus 5.5). GIS still open: the paper is not local (Mario has been asked).** Local copy `papers/AndrewsKnopfmacherPaule_AdvApplMath25_2000.pdf`, read **from the page images** pp. 2–7 (200 dpi). Checked with `psi_star/literature/check_akp_image.py` (seconds; all pass).
+- **Answer, part AKP (23 Dec 2026, research session, Claude Opus 5.5).** Local copy `papers/AndrewsKnopfmacherPaule_AdvApplMath25_2000.pdf`, read **from the page images** pp. 2–7 (200 dpi). Checked with `psi_star/literature/check_akp_image.py` (seconds; all pass).
   1. **What AKP contain.**
      - The Schur polynomials (3), (4) (p. 4–5), d_m = Σ_k (−1)^k q^{k(5k−3)/2}[m − 1; ⌊(m+1−5k)/2⌋] and e_m = Σ_k (−1)^k q^{k(5k+1)/2}[m − 1; ⌊(m−1−5k)/2⌋], "where the initial values are defined as d₀ = 1 and e₀ = 0", with (5) c_{m+2} = c_{m+1} + q^m c_m (m ≥ 0).
      - (8) (p. 5), "the elegant Rogers–Ramanujan generalization found by Garrett et al. [5, (3.5)]: For m ≥ 0, Σ_{n≥0} q^{n²+mn}/(q; q)_n = (−1)^m q^{−\binom{m}{2}} d_m/((q; q⁵)_∞(q⁴; q⁵)_∞) − (−1)^m q^{−\binom{m}{2}} e_m/((q²; q⁵)_∞(q³; q⁵)_∞)."
@@ -205,6 +205,18 @@ If a formula disagrees with ours, do not change our document: say so here and in
      - Not as a statement. For ν = 1, s = b = 0, m₁ = L − 2t, so the part m₁ = 0 is the single term t = L/2 of (1.14). In AKP's (13) this is the term j = (k − 1)/2, where [(k−1)/2; (k−1)/2] = 1.
      - AKP do not single it out. For k = 2 our collapse (Theorem 140 (a) of v143) has characters of M(2, 3), which are monomials, so there is nothing more to see.
   - **For Remark 5.7 (b):** "[AKP]" can stay, now read. A more exact pointer is "[AKP, Proposition 1]" (with BP's index shift). "[GIS]" is still cited unread (through AKP's and BP's quotations of its (3.5)), and the draft note should keep saying so until GIS is read.
+- **Answer, part GIS (23 Dec 2026, research session, Claude Opus 5.5).** Local copy `papers/GarrettIsmailStanton_AdvApplMath23_1999.pdf` (26 pages; the text layer is garbled). Read **from the page images** pp. 279–280 (PDF pp. 6–7, 200 dpi; (3.5) also as a 600 dpi crop). Checked with `psi_star/literature/check_gis_image.py` (seconds; all pass in the sense below).
+  1. **(3.4) and (3.5), as printed.**
+     - (3.4): Σ_{n≥0} q^{n²+mn}/(q; q)_n = (1/(q; q)_∞)·Σ_{s=0}^{m} [m; s]_q q^{2s(s−m)}(q⁵, q^{3+4s−2m}, q^{2−4s+2m}; q⁵)_∞, from the q-Hermite integral (3.3). Verified, m ≤ 6.
+     - (3.5): Σ_{n≥0} q^{n²+mn}/(q; q)_n = **(−1)ⁿ** q^{−\binom{m}{2}} a_m(q)/(q, q⁴; q⁵)_∞ + (−1)^{m+1} q^{−\binom{m}{2}} b_m(q)/(q², q³; q⁵)_∞, "for some Laurent polynomials a_m(q) and b_m(q)".
+     - **The first sign is printed (−1)ⁿ (600 dpi crop), with n the summation index of the left side.** That cannot be meant. The identity holds with **(−1)^m** (m ≤ 6, verified with a_m, b_m of (3.6)). With a first sign independent of m it fails for half the m.
+     - AKP (8) quote it with (−1)^m. So it is an evident typo, corrected tacitly by the later literature. **Not an erratum for us to report**; we cite AKP's form or "(3.5) with (−1)^m".
+     - (3.6): a_m = Σ_λ (−1)^λ q^{λ(5λ−3)/2}[m − 1; ⌊(m+1−5λ)/2⌋], b_m = Σ_λ (−1)^λ q^{λ(5λ+1)/2}[m − 1; ⌊(m−1−5λ)/2⌋]. These are Schur's polynomials, with a_{m+2} = a_{m+1} + q^m a_m, the same for b, and a₀ = 1 = b₁, a₁ = b₀ = 0. So a_m = d_m and b_m = e_m of AKP (verified, m ≤ 11).
+     - (3.7) (Andrews): a_m = Σ_j q^{j²+j}[m − j − 2; j], b_m = Σ_j q^{j²}[m − j − 1; j]. Holds for m ≥ 1 for a_m and for all m ≥ 0 for b_m. At m = 0 the formula gives a₀ = 0 against the initial value a₀ = 1 (with [n; k] = 0 for n < 0); the page states no range. Harmless.
+     - Text, p. 280: "Andrews' proof … consists of first showing that the left-hand side l_m of (3.6) satisfies the recurrence relation l_m − l_{m+1} = q^{m+1}l_{m+2}". This holds for the left side of (3.5) (a one-line check), so "(3.6)" there means (3.5). Harmless.
+  2. **Which formula is the case ν = 1 of BP I (3.19)?** GIS have **no finite (L-dependent) form**. (3.5) is the limit L → ∞ of BP I (1.13) = AKP Proposition 1 (13), in the form with m ≥ 0. BP I (1.12) is its extension to negative m (by BP's (1.10), not in GIS). So for (3.19) with ν = 1 the right citation is AKP (finite) and BP I; GIS is the infinite version.
+  3. **The part m₁ = 0:** not visible in GIS. They have no finite sums, and the part m₁ = 0 is a single term of the finite sum.
+  - **For Remark 5.7 (b):** "For k = 2 compare also [AKP, GIS]" is now read and right as a pointer. More exact: "[AKP, Proposition 1] (finite) and [GIS, (3.5)] (the limit)". The draft note's statement that both are cited unread can be removed. Theorem 3.1 (3.9) of GIS (an inverse family) is not related to our question.
 
 ### L6 — **done 23 Dec 2026 (answer below)** — (23 Dec 2026, Fable). Bringmann–Lovejoy–Rolen, Proposition 3.2 and the proof of Theorem 1.1 for F₂, F₄ (stage 5 of the all-k paper)
 
@@ -268,6 +280,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
 
 ## Done
 
+- L5 (23 Dec 2026): answered under the request above (AKP and GIS both read).
 - L4 (23 Dec 2026): answered under the request above.
 - L3 (23 Dec 2026): answered under the request above.
 - L2 (23 Dec 2026): answered under the request above.
