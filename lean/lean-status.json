@@ -830,7 +830,7 @@
      "part": null,
      "status": "proved",
      "file": "lean/MockTheta/V90P65.lean",
-     "line": 403,
+     "line": 367,
      "scope": "**v90 Lemma P65** (the connection formula at `μ = r = Q^{1/2}`): `R_r(z) = ½J·[Hi(−ζ)/j_r(−ζQ^{−1/4}) + Hi(ζ)/j_r(ζQ^{−1/4})]`, `z = −ζ²`."
     }
    ]
@@ -1713,7 +1713,7 @@
      "part": "a",
      "status": "proved",
      "file": "lean/MockTheta/K131T126.lean",
-     "line": 546,
+     "line": 543,
      "scope": "**Observation M26 (a)** (v125): `det 𝐙 = −1`."
     }
    ],
@@ -1758,42 +1758,45 @@
    "v": 131,
    "kind": "Theorem",
    "label": "126",
-   "status": "partial",
+   "status": "proved",
    "parts": {
-    "i, at x = Q^j": "proved",
-    "ii, at x = Q^j": "proved",
+    "i": "proved",
+    "ii": "proved",
     "iii": "proved"
    },
    "decls": [
-    {
-     "name": "MockTheta.K131.theorem126_i",
-     "part": "i, at x = Q^j",
-     "status": "proved",
-     "file": "lean/MockTheta/K131T126.lean",
-     "line": 501,
-     "scope": "**Theorem 126 (i)** (v131), at `x = Q^j`: (e1) `E(x) − O(Qx) − (1 + Qx)·E(Q²x) + O(Q³x) = 0`, (e2) `Q·O(x) − E(Qx) − Q(1 + Qx)·O(Q²x) + E(Q³x) = 0`, (e3) `C(x) − C(Qx) − Q(1 + x)·C(Q²x) + Q·C(Q³x) = 0`."
-    },
-    {
-     "name": "MockTheta.K131.theorem126_ii",
-     "part": "ii, at x = Q^j",
-     "status": "proved",
-     "file": "lean/MockTheta/K131T126.lean",
-     "line": 519,
-     "scope": "**Theorem 126 (ii)** (v131), at `x = Q^j`: `D(x) = −1`, with `D(x) = det [E₀, O₀, C₁; Q·O₋₁, E₋₁, C₀; Q·O₁, E₁, Q·C₂]` (subscript `i`: the argument `Qⁱx`)."
-    },
     {
      "name": "MockTheta.K131.theorem126_iii",
      "part": "iii",
      "status": "proved",
      "file": "lean/MockTheta/K131T126.lean",
-     "line": 529,
+     "line": 526,
      "scope": "**Theorem 126 (iii)** (v131): `det 𝐙 = −1`, hence `𝐙⁻¹ = −adj 𝐙`."
+    },
+    {
+     "name": "MockTheta.K131.theorem126_i_all",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/K131T126x.lean",
+     "line": 260,
+     "scope": "**Theorem 126 (i)** (v131): for all `x`, (e1) `E(x) − O(Qx) − (1 + Qx)·E(Q²x) + O(Q³x) = 0`, (e2) `Q·O(x) − E(Qx) − Q(1 + Qx)·O(Q²x) + E(Q³x) = 0`, (e3) `C(x) − C(Qx) − Q(1 + x)·C(Q²x) + Q·C(Q³x) = 0`."
+    },
+    {
+     "name": "MockTheta.K131.theorem126_ii_all",
+     "part": "ii",
+     "status": "proved",
+     "file": "lean/MockTheta/K131T126x.lean",
+     "line": 276,
+     "scope": "**Theorem 126 (ii)** (v131): `D(x) = −1` for all `x`, with `D(x) = det [E₀, O₀, C₁; Q·O₋₁, E₋₁, C₀; Q·O₁, E₁, Q·C₂]` (subscript `i`: the argument `Qⁱx`)."
+    },
+    {
+     "name": "MockTheta.K131.theorem126",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/K131T126x.lean",
+     "line": 285,
+     "scope": "**Theorem 126** (v131): (i) `theorem126_i_all`, (ii) `theorem126_ii_all`, (iii) `theorem126_iii`."
     }
-   ],
-   "parts_stated": [
-    "i",
-    "ii",
-    "iii"
    ]
   },
   {
@@ -3942,6 +3945,7 @@
    "status": "partial",
    "parts": {
     "a": "proved",
+    "b": "proved",
     "b, (★) for 𝔲±": "proved",
     "c": "proved"
    },
@@ -3969,6 +3973,14 @@
      "file": "lean/MockTheta/K150Bridge.lean",
      "line": 335,
      "scope": "**Corollary 26 (b)** (v150), the identity (★) of v104: `𝔲₊ = −z₁₀𝒩⁻_{(5,3)} − z₀₁𝒩⁻_{(5,1)}` and `𝔲₋ = −Q·z₁₁𝒩⁻_{(5,3)} − z₀₀𝒩⁻_{(5,1)}`."
+    },
+    {
+     "name": "MockTheta.V152.corollary26_b_whole",
+     "part": "b",
+     "status": "proved",
+     "file": "lean/MockTheta/K150W.lean",
+     "line": 218,
+     "scope": "**Corollary 26 (b)** (v150): (★) of v104, `𝔲₊ = −z₁₀𝒩⁻_{(5,3)} − z₀₁𝒩⁻_{(5,1)}`, `𝔲₋ = −Q·z₁₁𝒩⁻_{(5,3)} − z₀₀𝒩⁻_{(5,1)}`, and its analogues: (★₃) of v105, `𝔴₊ = −Q·z₁₁𝒩⁻_{(3,3)} − z₀₀𝒩⁻_{(3,1)}`, `𝔴₋ = −Q·z₁₀𝒩⁻_{(3,3)} − Q·z₀₁𝒩⁻_{(3,1)}`, and for `𝔳_±`: `𝔳₊ = −Q²z₁₀𝒩⁻_{(1,3)} − Q²z₀₁𝒩⁻_{(1,1)}`, `𝔳₋ = −Q³z₁₁𝒩⁻_{(1,3)} − Q²z₀₀𝒩⁻_{(1,1)}` (the rules of `F₃(2, ℓ)` of Theorem 111 solved for `𝔳_±`)."
     }
    ],
    "parts_stated": [
