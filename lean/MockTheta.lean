@@ -485,3 +485,6 @@ public import MockTheta.Z8Sum
 public import MockTheta.Z8Lap
 public import MockTheta.Z8Est
 public import MockTheta.Z8Thm241
+public import MockTheta.N1Cert
+public import MockTheta.N1Cor125
+public import MockTheta.N1P194

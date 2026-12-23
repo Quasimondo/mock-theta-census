@@ -128,6 +128,9 @@ RogersRamanujan, never `MockTheta`.
   convergent Laurent-type sums pick out the `z^{−1}` coefficients.
 - `MidpointCauchy.lean`: `|f″| ≤ 4M/r²` by Cauchy's estimate twice, the midpoint rule
   `|∫_{c−½}^{c+½} f − f(c)| ≤ M/r²` for holomorphic `f`, and elementary sum/exponential bounds.
+- `HankelPath.lean`: the fundamental theorem along paths in the slit plane that are
+  differentiable off a countable set (so piecewise C¹), and a lemma excluding `|g(γ)| ≥ δ` at the
+  ends of an infinite path with integrable `g(γ)γ′`; used for Hankel contours in general.
 
 ### Arithmetic (`QSeries/Arithmetic/`)
 
