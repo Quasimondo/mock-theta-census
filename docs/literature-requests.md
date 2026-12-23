@@ -135,7 +135,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
   - "Proposition 5.6 is their argument for this part": right in substance (shift = linear term, cut at one vertex, one piece at 1/q), as in 4.
   - The todo of the remark can be closed for [Wa], [BP1], [BP2]. [AKP], [GIS] are still unread; they are not local.
 
-### L3 (23 Dec 2026, Opus). Cohen (8): the Hecke formula for σ*(Q²)
+### L3 — **done 23 Dec 2026 (answer below)** — (23 Dec 2026, Opus). Cohen (8): the Hecke formula for σ*(Q²)
 
 - **Paper.** H. Cohen, *q-identities for Maass waveforms*, Invent. Math. 91 (1988). Fable read it from an upload (a scan without a text layer). The PDF is open access at Springer, `10.1007/BF01241143`.
 - **Our statement.** `main.tex` of the all-k paper, after Theorem 2.7:
@@ -145,6 +145,25 @@ If a formula disagrees with ours, do not change our document: say so here and in
   1. Quote the two Hecke-type forms of σ* in (8).
   2. Does ours follow from one of them by an elementary change of variables (a change of cone, n ↦ −n − 1/2 type substitutions)? If yes, give the substitution.
 - **What depends on it.** The draft note after Theorem 2.7, and whether the formula needs a citation or a one-line proof.
+
+- **Answer (23 Dec 2026, research session, Claude Opus 5.5).** The source is the local scan `papers/Cohen_InventMath91_1988.pdf` (SUB Göttingen digitisation; no text layer). Read from the page image of p. 412 (sheet 5) at 300 dpi; (8) also as a 600 dpi crop. Checked with `psi_star/literature/check_cohen8_image.py` (a few seconds).
+  1. **(8), as printed.** It is introduced by "Using Lemma 3 of [4] and plugging in the explicit formulas for χ₂ and χ₃ in (6), one obtains new combinatorial formulas for φ(q) (hence for σ(q) and σ*(q)). The ones for σ(q) are formulas 6.3 and 6.4 of [4]. For σ*(q) we obtain:"
+     - σ*(q) = Σ_{|j| ≧ |6n+1|/8, j,n∈ℤ} (−1)^j q^{3j² − n(3n+1)/2}
+     - σ*(q) = Σ_{|j| ≧ |6n+1|/6, j,n∈ℤ} (−1)^{n(n+1)/2 + j} q^{2j² − n(3n+1)/2}
+     - Here σ*(q) = 2Σ_{n≥1}(−1)ⁿq^{n²}/((1−q)(1−q³)⋯(1−q^{2n−1})) = −2Σ_{n≥0}q^{n+1}(1−q²)⋯(1−q^{2n}) (his (2), p. 409), so with the factor 2. The cone boundaries are never reached (6n + 1 is odd).
+     - The first line comes from χ₂ on ℤ[√2], the second from χ₃ on ℤ[√3] (Theorem 2.1 (i), (ii), p. 411). Since 72j² − (6n+1)² = −(X² − 2(6j)²) and 48j² − (6n+1)² = −(X² − 3(4j)²), the exponents are (1 − N)/24 with N the norm.
+     - **Both lines verified as read**, against σ* from (2), to q¹⁶⁰.
+  2. **Does ours follow by an elementary change of variables? No such substitution was found, and it is not a term-by-term rewriting.**
+     - Ours, σ*(Q²) = Σ_{|8n+2|<|6ν+1|}(−1)^{ν+n}Q^{ν(3ν+1)/2−n(2n+1)}, is correct (to Q³²⁰). It is a series in Q whose **odd powers of Q cancel among themselves**: 242 terms with odd exponent and 242 with even exponent up to Q³²⁰. So it is not (8) with q = Q² and new names for the indices.
+     - It lives in the same field as the second line: with X = 6ν + 1, Y = 4n + 1, the exponent is (X² − 3Y² + 2)/24, i.e. norms from ℤ[√3]. X and Y are both odd, so X + Y√3 is divisible by 1 + √3 (norm −2). The even-exponent terms are exactly as many as the terms of Cohen's second line (242 = 242 to q¹⁶⁰), and the norms match after division by 1 + √3.
+     - However, **no single map z ↦ ε·z/(1+√3) (or its conjugate), with a unit ε = ±(2+√3)^k, |k| ≤ 3, sends all our terms of even exponent to Cohen's terms with the right sign and cone. This is true even on one residue class of (ν mod 4, n mod 2).** The unit has to change with the region of the cone.
+     - So the relation is Cohen's own D₄/Hecke argument (equality of the theta series of a Hecke character in two coordinates), not an elementary rewriting.
+     - I did not search wider families of substitutions, so "no elementary substitution" is a statement about the family tried, not a proof that none exists.
+- **Recommendation for the note after Theorem 2.7 (Fable's; nothing changed):**
+  - Do not say ours "follows from [Co, (8)]". Say "compare [Co, (8)], where σ* has two Hecke-type forms over ℤ[√2] and ℤ[√3] with other cones".
+  - Ours is not claimed new, but it needs its own justification. In the paper it is the case k = 1 of Theorem thm:D, provided the k = 1 value of the rule is −½σ*(Q²) independently of the theorem. If that value is by definition of the rule, the identity is circular as a proof of the formula and must be proved or cited separately.
+  - Possible separate routes: Cohen's negative coefficients T(n), n < 0, of φ with his (6), via ℤ[√3]; or the Zwegers completion of the k = 1 indefinite theta function. Neither is written out here.
+  - The numerical check stays: `review/check_sections_1_4_opus.py` test 8, and this script.
 
 ### L4 (23 Dec 2026, Opus). Gasper–Rahman (II.5)
 
@@ -228,6 +247,7 @@ If a formula disagrees with ours, do not change our document: say so here and in
 
 ## Done
 
+- L3 (23 Dec 2026): answered under the request above.
 - L2 (23 Dec 2026): answered under the request above.
 - L1 (23 Dec 2026): answered under the request above.
 - L6 (23 Dec 2026): answered under the request above.
