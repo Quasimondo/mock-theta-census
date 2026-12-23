@@ -2861,7 +2861,7 @@ Check: check note, `psi_star/v236/check_v236.py`. In the consolidated documents:
 | Theorem 248 | proved, given | proved, given Lemmas P314, P315 | Lemma P314 (v236), Lemma P315 (v236) |  | — |
 | Lemma P314 | proved | proved |  |  | — |
 | Lemma P315 | proved, given | proved, given Theorem 16 of v24 and Lemma P307 of v233 | Theorem 16 (v24), Lemma P307 (v233) |  | — |
-| Corollary 101 | proved, given | proved, given Lemma P314, Theorem 248, and Watson's relations in `docs/addendum-v30.md` §1 | Lemma P314 (v236), Theorem 248 (v236) |  | Lean: in part (a, given Lemma P314; b, given Lemma P314 and Theorem 248), given more than the tag names (the hypotheses are listed above) ([file](../lean/MockTheta/N6C101.lean#L244); [review](../docs/lean-review.md#v236-corollary-101)) |
+| Corollary 101 | proved, given | proved, given Lemma P314, Theorem 248, and Watson's relations in `docs/addendum-v30.md` §1 | Lemma P314 (v236), Theorem 248 (v236) |  | Lean: in part (a, given Lemma P314, Watson's relations, θ₄/G/H bounds; b, given P314, Theorem 248, Watson's relations, θ₄/G/H bounds), given more than the tag names (the hypotheses are listed above) ([file](../lean/MockTheta/N6C101.lean#L244); [review](../docs/lean-review.md#v236-corollary-101)) |
 
 ### v237. addendum v237 (the fixed-z function F(ζ; ζe^{−t}) at 5 | m, h ≡ ±1 mod 5 is not bounded: it grows like (πt/(5m))^{1/2}·φ^{1/m}·|S_{m−1}′(1; ζ)|·e^{π²/(60m²t)}, answering v234 §6 item 3)
 
