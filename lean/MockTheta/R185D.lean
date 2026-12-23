@@ -154,19 +154,81 @@ lemma rk_P181b : HasSum (rk_En (K := K)) (rk_F 1 (-1) 3 (-1 : K) 1 1 (-1) + rk_U
   · funext n; ring
   · ring
 
+/-! ### Lemma P181 (a) for every `z ∈ K((q))` -/
+
+lemma rk_v_bound (z : K⸨X⸩) : ∃ k : ℕ, Valued.v z ≤ exp (k : ℤ) := by
+  rcases eq_or_ne (Valued.v z) 0 with h | h
+  · exact ⟨0, by rw [h]; exact zero_le⟩
+  obtain ⟨a, ha⟩ := WithZero.ne_zero_iff_exists.1 h
+  refine ⟨(Multiplicative.toAdd a).toNat, ?_⟩
+  rw [← ha, show (a : WithZero (Multiplicative ℤ)) = exp (Multiplicative.toAdd a) from rfl]
+  exact exp_le_exp.2 (by omega)
+
+lemma rk_v_z_pp {z : K⸨X⸩} {k : ℕ} (hk : Valued.v z ≤ exp (k : ℤ)) :
+    Valued.v (z * (pp : K⸨X⸩) ^ k) ≤ 1 := by
+  rw [map_mul, ← zpow_natCast, rk_v_pp_zpow]
+  calc _ ≤ exp (k : ℤ) * exp (-(k : ℤ)) := by gcongr
+    _ = 1 := by rw [← exp_add, add_neg_cancel, exp_zero]
+
+lemma rk_summable_Ft_all (z : K⸨X⸩) : Summable (rk_Ft z) := by
+  obtain ⟨k, hk⟩ := rk_v_bound z
+  refine rk_summable_nat (fun m ↦ (((m + 1).choose 2 : ℕ) : ℤ) - k * m) ((k : ℤ) ^ 2 + 1)
+    (fun m ↦ ?_) fun m ↦ ?_
+  · rw [rk_Ft, map_div₀, map_mul, rk_p, rk_v_poch, div_one, ← zpow_natCast (pp : K⸨X⸩),
+      rk_v_pp_zpow, map_pow, Valuation.map_neg]
+    calc _ ≤ exp (k : ℤ) ^ m * exp (-(((m + 1).choose 2 : ℕ) : ℤ)) := by gcongr
+      _ = _ := by rw [← exp_nsmul, ← exp_add]; congr 1; simp only [nsmul_eq_mul]; ring
+  · have := rk_two_choose m
+    have h2 : (2 : ℤ) * (((m + 1).choose 2 : ℕ) : ℤ) = ((m + 1) * m : ℕ) := by exact_mod_cast this
+    push_cast at h2
+    nlinarith [sq_nonneg ((m : ℤ) - k - 1)]
+
+lemma rk_summable_Rt_all (z : K⸨X⸩) : Summable (rk_Rt z) := by
+  obtain ⟨k, hk⟩ := rk_v_bound z
+  obtain ⟨c, hc⟩ := rk_v_bound ((-(z * pp); (pp : K⸨X⸩))_k)
+  refine (summable_nat_add_iff k).1 (rk_summable_nat (fun j ↦ (j : ℤ) + k + 1 - c) c
+    (fun j ↦ ?_) fun j ↦ by omega)
+  rw [rk_Rt, qPochhammer_add, map_mul, map_mul, map_mul, rk_v_neg_one_pow, one_mul,
+    ← zpow_natCast (pp : K⸨X⸩), rk_v_pp_zpow]
+  have h1 : Valued.v ((-(z * pp) * pp ^ k; (pp : K⸨X⸩))_j) ≤ 1 := by
+    rw [show -(z * pp) * pp ^ k = -(z * pp ^ k * pp) by ring]
+    exact rk_v_poch_le (by simpa using rk_v_le_one_pp (rk_v_z_pp hk) 1) j
+  calc _ ≤ exp (-(((j + k + 1 : ℕ) : ℤ))) * (exp (c : ℤ) * 1) := by gcongr
+    _ = _ := by rw [mul_one, ← exp_add]; congr 1; push_cast; ring
+
+/-- Lemma P181 (a) for every `z ∈ K((q))`. -/
+lemma rk_P181_all (z : K⸨X⸩) : rk_FF z = rk_RR z := by
+  obtain ⟨k, hk⟩ := rk_v_bound z
+  suffices H : ∀ t : ℕ, t ≤ k → rk_FF (z * (pp : K⸨X⸩) ^ (k - t)) = rk_RR (z * pp ^ (k - t)) by
+    simpa using H k le_rfl
+  intro t
+  induction t with
+  | zero => intro _; simpa using rk_P181 (rk_v_z_pp hk)
+  | succ t ih =>
+    intro ht
+    have hw : z * (pp : K⸨X⸩) ^ (k - (t + 1)) * pp = z * pp ^ (k - t) := by
+      rw [mul_assoc, ← pow_succ, show k - (t + 1) + 1 = k - t by omega]
+    have e1 := rk_FF_eq' (rk_summable_Ft_all (z * (pp : K⸨X⸩) ^ (k - (t + 1))))
+      (rk_summable_Ft_all _)
+    have e2 := rk_RR_eq' (rk_summable_Rt_all (z * (pp : K⸨X⸩) ^ (k - (t + 1))))
+    rw [hw, ih (by omega)] at e1
+    rw [hw] at e2
+    linear_combination e1 - e2
+
 /-- **Lemma P181** (v185), whole: (a) `Σ_{m≥0} (−z)^m q^{m(m+1)/2}/(−q; q)_m =
 1 − z·Σ_{j≥0} (−1)^j q^{j+1}(−zq; q)_j`; (b) `d437 = E(q) − U(q)·V₀(q)` with
 `U = Σ_{j≥0} (−1)^j q^{j+1}(−q; q)_j`, `V₀ = 1 + 2Σ_{n≥1} (−1)^n q^{n²}/(1 + q^n)` and
 `E = Σ_{n≥0} (q^{(3n²−n)/2}/(−q; q)_n)·(1 − Σ_{j<n} (−1)^j q^{j+1−n}(−q^{1−n}; q)_j)`.
 
-Scope: in `K((q))`, `K` any field. (a) for every `z` with `v(z) ≤ 1` and for every `z = q^{−n}`
-(the `z` that occur in (b)); the text has `|q| < 1` and all complex `z`. In (b),
+Scope: in `K((q))`, `K` any field. (a) holds for every `z ∈ K((q))`; `z` plays the role of the
+independent variable, both series converge for every such `z`, and no denominator vanishes
+(the text has `|q| < 1` and all complex `z`; a constant `z ∈ K` is the case `v(z) ≤ 1`). In (b),
 `d437 = rk_F 1 (−1) 3 (−1) 1 1 (−1)` (the class `(1, −1, 3; −, +)`, `d = 1`, `e = −1`), the
 series `E` converges, and `q^{j+1−n}` is written `q^{−n}·q^{j+1}`.
 
-[formalises: v185 Lemma P181 (identity for v(z) ≤ 1 and z = q^{−n}, not every complex z)] -/
+[formalises: v185 Lemma P181] -/
 theorem lemmaP181_whole :
-    (∀ z : K⸨X⸩, (Valued.v z ≤ 1 ∨ ∃ n : ℕ, z = (pp : K⸨X⸩) ^ (-(n : ℤ))) →
+    (∀ z : K⸨X⸩,
       ∑' m : ℕ, (-z) ^ m * (pp : K⸨X⸩) ^ (m + 1).choose 2 / rk_p m =
         1 - z * ∑' j : ℕ, (-1) ^ j * (pp : K⸨X⸩) ^ (j + 1) * (-(z * pp); pp)_j) ∧
     HasSum (fun n : ℕ ↦ (pp : K⸨X⸩) ^ ((3 * (n : ℤ) ^ 2 - n) / 2) / rk_p n *
@@ -176,10 +238,7 @@ theorem lemmaP181_whole :
         (∑' j : ℕ, (-1) ^ j * (pp : K⸨X⸩) ^ (j + 1) * (-pp; pp)_j) *
         (1 + ∑' j : ℕ, 2 * (-1) ^ (j + 1) * (pp : K⸨X⸩) ^ (((j : ℤ) + 1) ^ 2) /
           (1 + pp ^ (j + 1)))) := by
-  refine ⟨fun z hz ↦ ?_, ?_⟩
-  · rcases hz with hz | ⟨n, rfl⟩
-    · exact rk_P181 hz
-    · exact rk_P181_neg n
+  refine ⟨fun z ↦ rk_P181_all z, ?_⟩
   · have h := rk_P181b (K := K)
     simp only [rk_Uf, rk_V0, rk_Rt, rk_c, one_mul, zero_mul, add_zero] at h
     refine h.congr_fun fun n ↦ ?_
