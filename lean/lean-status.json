@@ -309,6 +309,24 @@
    ]
   },
   {
+   "id": "Theorem 20",
+   "v": 30,
+   "kind": "Theorem",
+   "label": "20",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_theorem20",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27DThm20.lean",
+     "line": 334,
+     "scope": "**Theorem 20** of v30. For `Im x > 0` and every `a ∈ ℂ`: `𝐉̃(a; x)·𝐒(a, x) = Δ(a, x)·𝐉(a; x)`, that is `𝐒 = 𝐉̃⁻¹·Δ·𝐉`; here `δ = i·P·c·e^{−πia − πia²/(2x)} = (e^{πi/4}/(2b))·q^{−5/24}·p^{1/24}·e^{−πia − πia²/(2x)}`. Moreover `det 𝐒 = 𝒾₀(a)𝒾₁(a+x) − 𝒾₀(a+x)𝒾₁(a) = −(i/(2x))·q^{−7/6}·p^{7/12}·e^{−3πia + πia/x − πia²/x}`."
+    }
+   ]
+  },
+  {
    "id": "Lemma B (v33)",
    "v": 33,
    "kind": "Lemma",
@@ -528,6 +546,34 @@
    ]
   },
   {
+   "id": "Proposition T (v39)",
+   "v": 39,
+   "kind": "Proposition",
+   "label": "T",
+   "status": "proved",
+   "parts": {
+    "i": "proved"
+   },
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_propT_i",
+     "part": "i",
+     "status": "proved",
+     "file": "lean/MockTheta/N27DPropT.lean",
+     "line": 235,
+     "scope": "**Proposition T (i)** of v39: for `Im τ < 0`, `M(τ)·V₊(P) = ρ₊·V₊(R)`, with `V₊(t) = (A₁(t), t·A₀(t))`, `P = e^{πi/τ}` (the `R̃` of v39), `R = e^{−πiτ}`, `ρ₊ = i·e^{πi/4}τ^{−1/2}·(R/P)^{1/6} = e^{3πi/4}τ^{−1/2}R^{1/6}R̃^{−1/6}`."
+    },
+    {
+     "name": "MockTheta.N27.n27_propositionT",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27DPropT.lean",
+     "line": 547,
+     "scope": "**Proposition T** of v39: for `Im τ < 0`, with `P = e^{πi/τ}` (the text's `R̃`), `R = e^{−πiτ}`, `V(t) = V₊(t) = (A₁(t), t·A₀(t))`, `x = 1/τ`: (i) `M(τ)·V(P) = ρ·V(R)`, `ρ = ρ₊ = e^{3πi/4}τ^{−1/2}R^{1/6}R̃^{−1/6}`; (ii) `det M(τ) = −x·R^{4/3}·R̃^{−4/3}`; (iii) `E = M(τ)·M(−1/τ)` has trace `0` and determinant `−1`, `E·V(R) = V(R)`, and `V(R)` spans the `(+1)`-eigenspace of `E`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 31",
    "v": 41,
    "kind": "Theorem",
@@ -670,6 +716,150 @@
      "file": "lean/MockTheta/N26P8.lean",
      "line": 320,
      "scope": "**Lemma P8** (v54): for `Im z > 0`, `h₃(−1/z) = −(−iz)^{3/2}·ρ₃·h₃(z)`, where `h₃ = (g₁, g₀, −g₂)ᵀ`, `g₀(z) = Σ_{n∈ℤ} (−1)ⁿ(n + ⅓)e^{3πi(n+⅓)²z}`, `g₁(z) = −Σ_{n∈ℤ} (n + ⅙)e^{3πi(n+⅙)²z}`, `g₂(z) = Σ_{n∈ℤ} (n + ⅓)e^{3πi(n+⅓)²z}` and `ρ₃ = [0, 1, 0; 1, 0, 0; 0, 0, −1]`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P10",
+   "v": 55,
+   "kind": "Lemma",
+   "label": "P10",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_lemmaP10",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27CP10.lean",
+     "line": 366,
+     "scope": "**Lemma P10 of v55.** For `Im x < 0`, `P = e^{πi/x}`, `r₀ = 1/(P; P²)_∞`, `ρ_k = ρ_k(1)`, `ρ″_k` (`n27_rho`, `n27_rho2`):"
+    }
+   ]
+  },
+  {
+   "id": "Lemma P9",
+   "v": 55,
+   "kind": "Lemma",
+   "label": "P9",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_lemmaP9",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27AEuler.lean",
+     "line": 411,
+     "scope": "**Lemma P9** of v55: for `Im x < 0` and every `a`, `J(a/b) = b·Σ_{j≥0} c_j·𝒦(a + jx)` and `I(a/b) = b·Σ_{j≥0} c_j·𝒦″(a + jx)`, `c_j = Q^{j²/2}/(Q;Q)_j`, both sums convergent."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 37",
+   "v": 55,
+   "kind": "Theorem",
+   "label": "37",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_theorem37",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27T38.lean",
+     "line": 89,
+     "scope": "**Theorem 37** (v55): for `Im x < 0` and all `a ∈ ℂ`, with `z = e^{2πia}`, `J(a/b) = b·{N_Q(1/z)·[r₀·μ(a) + C(a)·μ(a − ½) + E(a)] + r₀·𝒬₀(a) + C(a)·𝒬₁(a)}` and `I(a/b) = b·{N_Q(1/z)·[C″(a)·μ(a − ½) + E″(a)] + C″(a)·𝒬₁(a)}`, `r₀ = 1/(P; P²)_∞`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 38",
+   "v": 56,
+   "kind": "Theorem",
+   "label": "38",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_theorem38",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27T38.lean",
+     "line": 45,
+     "scope": "**Theorem 38** (v56): let `Im x < 0`, `c₀ ∈ ℂ`, `w̃ = e^{2πic₀/x}` with `w̃·P^{2k+1} ≠ 1` for all `k ≥ 0`, and `κ̂ = Im(c₀ + x/2)/Im x`. For every `a₁ ∈ ℂ` (the text's `a` is `a₁ + c₀`) and every `η` with `max(κ̂ − 1, −½) < η < min(κ̂, ½)`, `J(a₁/b; w̃) = b·{N_Q(1/z₁)·[r̂₀·μ(a) + C_{w̃}(a₁)·μ(a₁ − ½) + E_{w̃}(a₁)] + r̂₀·𝒬₀^{c₀}(a) + C_{w̃}(a₁)·𝒬₁(a₁)}`, `r̂₀ = e^{πic₀²/x+2πia₁c₀/x}/(Pw̃; P²)_∞`."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P12",
+   "v": 59,
+   "kind": "Lemma",
+   "label": "P12",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_lemmaP12",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27FBase.lean",
+     "line": 197,
+     "scope": "**Lemma P12 of v59**: for `j ≥ 0` and `Im τ < 0`, `μ((j + ½)τ) = ½·R^{(j+½)²}·[(iτ)^{−1/2} + i·θ_j(R)]`, `R^{(j+½)²} = e^{−πiτ(j+½)²}` (`= n27_Qp τ ((j + ½)²/2)`), `θ_j(R) = Σ_{|n|≤j} R^{−n²}`."
+    }
+   ]
+  },
+  {
+   "id": "Proposition T′ (v59)",
+   "v": 59,
+   "kind": "Proposition",
+   "label": "T′",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_propositionT2",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27DPropT.lean",
+     "line": 277,
+     "scope": "**Proposition T′** of v59: for `Im τ < 0`, `M(τ)·V₋(P) = ρ₋·V₋(R)`, with `V₋(t) = (B₁(t), −t·B₀(t))`, `ρ₋ = c(τ)·(R/P)^{1/6}`, `c(τ) = e^{πi/4}τ^{−1/2}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 40",
+   "v": 59,
+   "kind": "Theorem",
+   "label": "40",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_theorem40",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27T40.lean",
+     "line": 57,
+     "scope": "**Theorem 40** (v59): for `Im τ < 0`, `N = ν·b·{Λ·𝐧(R) − i·𝐪₀(R)/(−P; P²)_∞ + i·R^{1/4}·C(P)·𝐪₁(R)}`, with `𝐧 = (𝔑(R), −R²·𝔑(R³))`, the vectors `𝐪₀`, `𝐪₁` of single sums weighted by `ψ_j`, `θ_j`, `C(P) = −i·P^{−1/4}·S_P[1]/(P²; P²)_∞` and `Λ = −i·R^{1/4}·μ(½; τ)/(−P; P²)_∞ + ½·R^{1/4}P^{−1/4}·[S_P[1] − c·S_P[θ]]/(P²; P²)_∞`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 41",
+   "v": 59,
+   "kind": "Theorem",
+   "label": "41",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_theorem41",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27Pair.lean",
+     "line": 72,
+     "scope": "**Theorem 41** (v59): for `Im τ < 0`, `N = n₊·V₊(R) + n₋·V₋(R)` with `n₋ = ½[𝔱(R) − ρ₋·𝔱(P)]`, `n₊ = ½[W(R) − ρ₊·W(P)]`. Also the first two items of its Corollary: `N = G(R) − M·G(P)` with `G = ½𝔱·V₋ + ½W·V₊`, and (S1) `N + M·N′ = 𝔱(R)·V₋(R)`, `N′ = N(−1/τ)`."
     }
    ]
   },
@@ -830,6 +1020,42 @@
    ]
   },
   {
+   "id": "Theorem 45",
+   "v": 61,
+   "kind": "Theorem",
+   "label": "45",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_theorem45",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27Pair.lean",
+     "line": 96,
+     "scope": "**Theorem 45** (v61): for `Im τ < 0`, with `N = n₊·V₊(R) + n₋·V₋(R)`: (i) `n₋ = ½[𝔱(R) − ρ₋𝔱(P)]`; (ii) `n₊ = R^{1/6}𝔣(u)^{−2}·μ(½; τ) + ½Δ(R) − ½ρ₊Δ(P)`, and `n₊ + ρ₊·n₊′ = 0`; (iii) `N + M·N′ = 𝔱(R)·V₋(R)` (Observation S1 of v57), and `(1 + E)(N + M·N′) = 0` with `E = M·M′` (Observation T of v39). A prime means \"at `−1/τ`\"."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 46",
+   "v": 61,
+   "kind": "Theorem",
+   "label": "46",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_theorem46",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27Pair.lean",
+     "line": 148,
+     "scope": "**Theorem 46** (v61): let `Ω₀(t) = [μ(t²) − 4A(−t²) − 4t·B_o(t)]/(4(−t; t²)∞²)` and `W* = Ω₀ + Δ`. Then `n₊ = ½[W*(R) − ρ₊W*(P)]`, `N = G*(R) − M·G*(P)`, `G* = ½𝔱·V₋ + ½W*·V₊`. The solutions of the continued law `G = N + M·G′` are exactly `G*(R) + s(τ)·V₊(R)` with `s(τ) = ρ₊(τ)·s(−1/τ)`."
+    }
+   ]
+  },
+  {
    "id": "Corollary B (v63)",
    "v": 63,
    "kind": "Corollary",
@@ -942,7 +1168,7 @@
    "v": 64,
    "kind": "Theorem",
    "label": "48",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "1": "proved",
     "1 to 3 and G = G* of 4": "proved",
@@ -990,6 +1216,50 @@
      "file": "lean/MockTheta/N26T48c.lean",
      "line": 131,
      "scope": "**Theorem 48** (v64), parts 1, 2, 3 and the clause `G = G*` of part 4: 1. `𝔪(q) = ½μ(q) − (q; q)∞⁵/(4(q²; q²)∞⁴) = ¼μ(q) − A(−q)`; 2. `s₀ − Δ = μ(t²)/Π² − ½Π·μ(−t) − ½(t²; t⁴)∞⁵(t⁴; t⁴)∞/Π²`; 3. `W − Δ = Ω₀`, that is `W = W*`; 4. `G = G*`."
+    },
+    {
+     "name": "MockTheta.N27.n27_theorem48",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27T84.lean",
+     "line": 140,
+     "scope": "**Theorem 48** (v64), all four parts: (1) `𝔪(q) = ½μ(q) − (q; q)∞⁵/(4(q²; q²)∞⁴) = ¼μ(q) − A(−q)`; (2) (I4′) of v62; (3) (I4) of v59, `W − Δ = Ω₀`, that is `W = W*`; (4) `G = G*`, and `N(τ) = G(R) − M(τ)·G(R̃)` with `G = ½𝔱·V₋ + ½W·V₊` (Observation S2 of v57 in the form of v58)."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P20",
+   "v": 65,
+   "kind": "Lemma",
+   "label": "P20",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_lemmaP20",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27EBasic.lean",
+     "line": 296,
+     "scope": "**Lemma P20** (v65 §1): for `Im σ > 0`, (a) `h(w) + h(w + 1) = 2(−iσ)^{−1/2}·e^{πi(w+½)²/σ}`; (b) `h(w) + e^{−2πiw−πiσ}·h(w + σ) = 2e^{−πiw−πiσ/4}`; (c) an entire `d` with `d(w + 1) = −d(w)` and `d(w + σ) = −e^{2πiw+πiσ}·d(w)` vanishes."
+    }
+   ]
+  },
+  {
+   "id": "Lemma P21",
+   "v": 65,
+   "kind": "Lemma",
+   "label": "P21",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_lemmaP21",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27EBasic.lean",
+     "line": 545,
+     "scope": "**Lemma P21** (v65 §2): for `Im σ > 0`, (i) `A(w + 1) = −A(w)`, `A(w + σ) = q^{1/2}e^{πiw}·Θ₀ + q^{1/2}e^{2πiw}·A(w)`; (ii) `B(w + σ) = −B(w)`, `B(w + 1) = e^{−πiw/σ}·Θ₁ − e^{−2πiw/σ}·B(w)`; (iii) `Res_{w=0} A = −1/(2πi)`, `Res_{w=0} B = −σ/(2πi)`."
     }
    ]
   },
@@ -1008,6 +1278,60 @@
      "file": "lean/MockTheta/N14P22.lean",
      "line": 54,
      "scope": "**Lemma P22** (v65): for `ζ ∉ q^ℤ`, `m(1, q, ζ) = 𝔪(q) + [P(ζ; q) − P(−1; q)]/(q; q)∞³`; in particular `m(1, q, q^{1/2}) = 𝔪(q) − φ(q^{1/2})⁴/(4(q; q)∞³)`."
+    }
+   ]
+  },
+  {
+   "id": "Proposition M (v65)",
+   "v": 65,
+   "kind": "Proposition",
+   "label": "M",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_propositionM",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27EPropM.lean",
+     "line": 323,
+     "scope": "**Proposition M** (v65 §2): for `Im σ > 0` and all `w`, `h(w − ½) = −2i·q^{−1/8}·A(w)/Θ₀ + 2·q̃^{1/8}·(−iσ)^{−1/2}·e^{πi(w−½)²/σ}·B(w)/Θ₁`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 49",
+   "v": 65,
+   "kind": "Theorem",
+   "label": "49",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_theorem49",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27ETheorem49.lean",
+     "line": 80,
+     "scope": "**Theorem 49** (v65 §4): for `Im τ < 0`, with `R = e^{−πiτ}`, `P = e^{πi/τ}`, `c = e^{πi/4}τ^{−1/2}`, `μ(½; τ) = R^{−1/4}·𝔪(R²) − i·c·P^{−1/4}·m(1, P², P)` `= R^{−1/4}·𝔪(R²) − i·c·P^{−1/4}·[𝔪(P²) − φ(P)⁴/(4(P²; P²)∞³)]` `= R^{−1/4}·𝔪(R²) − i·c·P^{−1/4}·𝔪(P²) − R^{−1/4}·φ(R)⁴/(4(R²; R²)∞³)`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 50",
+   "v": 65,
+   "kind": "Theorem",
+   "label": "50",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_theorem50",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27Pair.lean",
+     "line": 124,
+     "scope": "**Theorem 50** (v65): let `W(t) = s₀(t) + (−t; t²)∞·𝔪(−t)`. For `Im τ < 0`: `n₊ = ½[W(R) − ρ₊W(P)]`, `N = G(R) − M·G(P)`, `G = ½𝔱·V₋ + ½W·V₊`. The solutions of the continued law `G = N + M·G′` are exactly `G(R) + s(τ)·V₊(R)` with `s(τ) = ρ₊(τ)·s(−1/τ)`."
     }
    ]
   },
@@ -1130,6 +1454,24 @@
    ]
   },
   {
+   "id": "Lemma P41",
+   "v": 73,
+   "kind": "Lemma",
+   "label": "P41",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_lemmaP41",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27T67.lean",
+     "line": 60,
+     "scope": "**Lemma P41** (v73): with `𝐧 = (ν₀, −Qν₁)`, `𝐯₀ = Q^{−1/8}·(−Ψ₀, Q·Ψ₁)`, `𝐯₁ = i·Q^{−1/8}·(Υ₀, −Q·Υ₁)`, `C = C(½)`, `C″ = C″(½)`, `𝒜 = r₀μ(½) + ½γ(0)C + E(½)`, `𝒜″ = ½γ(0)C″ + E″(½)`: (i) `𝒩 = P₀b·{𝒜·𝐧 + r₀·𝐯₀ + C·𝐯₁}`; (ii) `(c_a·I(a/b))_{a=½,½+x} = P₀b·{𝒜″·𝐧 + C″·𝐯₁}`, and this vector is `P` times the second column of `ℳ`; (iii) `P₀b·r₀ = Q^{1/8}/(2(−Q; Q)∞)`, `C = −P^{−1/4}𝔱(−P)/(P; P)∞`, `C″ = P^{−1/4}A₁(−P)/(P; P)∞`, `½γ(0)C + E(½) = ½(ix)^{−1/2}P^{−1/4}·Π·Δ(−P)`, `𝒜″ = ½(ix)^{−1/2}P^{−1/4}·Π·B₁(−P)`."
+    }
+   ]
+  },
+  {
    "id": "Proposition U (v73)",
    "v": 73,
    "kind": "Proposition",
@@ -1158,6 +1500,42 @@
    ]
   },
   {
+   "id": "Theorem 64",
+   "v": 73,
+   "kind": "Theorem",
+   "label": "64",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_theorem64",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27KThm64.lean",
+     "line": 327,
+     "scope": "**Theorem 64** of v73 (Observation E of v72). For `Im x < 0`: `ℳ(x)·V₊(−P) = κ₊·U₊(Q)` and `ℳ(x)·V₋(−P) = κ₋·U₋(Q)`, with `κ₊ = −(ix)^{−1/2}Q^{5/24}P^{−1/6}` and `κ₋ = i·Q^{−1/4}·κ₊`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 65",
+   "v": 73,
+   "kind": "Theorem",
+   "label": "65",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_theorem65",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27T67.lean",
+     "line": 88,
+     "scope": "**Theorem 65** (v73, the rigid half): with `𝒩 = n₊·U₊ + n₋·U₋`, `n₋ = Y − ½κ₋·𝔱(−P)` and `n₊ = ½Q^{1/8}(Q; Q²)²∞·μ(½) − ½κ₊·Δ(−P) + 𝒮/(Q²; Q²)∞`."
+    }
+   ]
+  },
+  {
    "id": "Theorem 66",
    "v": 73,
    "kind": "Theorem",
@@ -1172,6 +1550,24 @@
      "file": "lean/MockTheta/N18T66.lean",
      "line": 768,
      "scope": "**Theorem 66** (v73): the free component `X = 𝔰 + (−q; q)∞·𝔐` of v72 is `X = 𝒮/(q²; q²)∞ + ½(q; q²)∞²·[𝔪(q) − φ_ev(q)/(4(q; q)∞³)]`, and also `X = Σ_{k≥0} (−1)ᵏq^{k²}·m(q^{2k}, q², q)/(q; q)_{2k}`."
+    }
+   ]
+  },
+  {
+   "id": "Theorem 67",
+   "v": 73,
+   "kind": "Theorem",
+   "label": "67",
+   "status": "proved",
+   "parts": {},
+   "decls": [
+    {
+     "name": "MockTheta.N27.n27_theorem67",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27T67.lean",
+     "line": 114,
+     "scope": "**Theorem 67** (v73, Observation S3 of v72): `n₊ = X − ½κ₊·W(−P)`, and `Ψ = 𝒩 + ℳ·G(−P) = X·U₊ + Y·U₋`."
     }
    ]
   },
@@ -1433,7 +1829,7 @@
    "v": 77,
    "kind": "Theorem",
    "label": "75",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "a second equality, b and c": "proved",
     "a, second equality": "proved",
@@ -1472,12 +1868,15 @@
      "file": "lean/MockTheta/N26T75a.lean",
      "line": 448,
      "scope": "**Theorem 75** (v77), without the first equality of (a): with `Ψ̂_i = Ψ_i − (𝔪 − ĉ)·ν_i`, `ĉ = φ_ev/(4J₁³)` and `q = Q`:"
+    },
+    {
+     "name": "MockTheta.N27.n27_theorem75",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27T67.lean",
+     "line": 137,
+     "scope": "**Theorem 75** (v77), all parts: with `Ψ̂_i = Ψ_i − (𝔪 − ĉ)·ν_i`, `q = Q`: (a) `(Ψ₁°, Ψ₀°) = X·U₊ + Y·U₋ = (−Ψ̂₀, Q·Ψ̂₁)/(2(−Q; Q)∞)`; (b) the generating function of `q^{i(i−1)/2}·Ψ̂_i` for `|q| < |z| < 1` and `𝔪 − ĉ = ½[m(1, q, q^{1/2}) + m(1, q, −q^{1/2})]`; (c) `q^{i(i−1)/2}·Ψ̂_i = ĉ·q^{i(i−1)/2}·ν_i − ((−1)ⁱ/(2ψ))·Λ_i` for all `i ∈ ℤ`."
     }
-   ],
-   "parts_stated": [
-    "a",
-    "b",
-    "c"
    ]
   },
   {
@@ -1917,7 +2316,7 @@
    "v": 84,
    "kind": "Theorem",
    "label": "84",
-   "status": "partial",
+   "status": "proved",
    "parts": {
     "given Theorem 50 and the law of V₊": "proved",
     "the law of ε": "proved"
@@ -1938,6 +2337,14 @@
      "file": "lean/MockTheta/N26T84.lean",
      "line": 266,
      "scope": "**Theorem 84** (v84): let `Im u > 0`, `R = e^{πiu}`, `R̃ = e^{−πi/u}`, `β ∉ ℤ + uℤ`, `ν = e^{2πiβ}`, `ν̃ = e^{−2πiβ/u}`, `𝐠_ν(R) = (g_ν(−1), g_ν(−1/R²))`. Then the continued law of the pair holds for the Borel sums: `N = 𝐠_ν(R) − M·𝐠_ν̃(R̃)`, that is `n₊ = ½[W_{[β]}(u) − ρ₊·W_{[−β/u]}(−1/u)]`, equivalently `ε[β](u) = ρ₊·ε[−β/u](−1/u)`."
+    },
+    {
+     "name": "MockTheta.N27.n27_theorem84",
+     "part": null,
+     "status": "proved",
+     "file": "lean/MockTheta/N27T84.lean",
+     "line": 103,
+     "scope": "**Theorem 84** (v84): let `Im u > 0`, `R = e^{πiu}`, `R̃ = e^{−πi/u}`, `β ∉ ℤ + uℤ`, `ν = e^{2πiβ}`, `ν̃ = e^{−2πiβ/u}`, `𝐠_ν(R) = (g_ν(−1), g_ν(−1/R²))` for the pair at the nome `R` and `𝐠_ν̃(R̃)` the same at the nome `R̃`. Then the continued law of the pair holds for them: `N = 𝐠_ν(R) − M·𝐠_ν̃(R̃)`, that is `n₊ = ½[W_{[β]}(u) − ρ₊·W_{[−β/u]}(−1/u)]`."
     }
    ]
   },
